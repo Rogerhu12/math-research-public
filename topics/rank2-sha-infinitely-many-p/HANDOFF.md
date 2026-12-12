@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d551bf5f6279d1c82041c886d307afa93f4e73fb
+最近读过的提交：1fca78f3cf3dca6dac3126ba21576220d28dbb9a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2595：Multiplicative correlations on the original ordinary ray and a global upper bound for its trivial-tame Weierstrass degree
-
-用两共轭格短向量与范一旋转乘法计数控制真 theta 圆柱相关，再在两处做顶层阶 $p$ Fourier。若第 $h$ 层有非零原始周期，$h=2$ 时 $\lambda\le(5/8+o(1))(p-1)$，$h\ge3$ 时 $\lambda\le(1/2+o(1))\varphi(p^{h-1})$。第四层无条件真非零，故全体大普通 $p$ 得 $(1/2+o(1))p^2(p-1)$ 上界。[完整证明](results/R2595-multiplicative-correlations-on-the-original-ordinary-ray-and-a-global-upper-bound-for-its-trivial-tame-weierstrass-degree.md)。
-
 ### R2596：Balanced two-point determinants with sharp loss at every sufficiently large study prime
 
 两型所有大 $p$，任预定点序 $(R,S)$ 及 $e>w_p(S)-1$，有好分裂 $q$ 使 $R$ 两槽主阶精确 $p^{2e}$。用有理倍数 $A=([p^e]R)_p$ 和 $S$ 的通常 Kummer 行 $B$，权重赋值加行列式赋值至多 $w_p(S)-1$。留数刚性去除密度例外。待消通常行与第一行间的 $\gamma=(\psi-1)/p^{2e}$。[完整证明](results/R2596-balanced-two-point-determinants-with-sharp-loss-at-every-sufficiently-large-study-prime.md)。
+
+### R2597：The divided central value identity for the two inert companion points in the entire norm quotient
+
+在 R2593 的整双范数商环，真实伴曲点商 $\Theta$ 满足 $(\Theta\Theta^\dagger)=(\det C_{\rm tr}(A;q,\ell))$。两处同时分歧的 Gross–Zagier 比消共同 $B$ 导数，$A,C$ 两份 Robert 元各除去 $XY$ 后，参考 $C$ 端为单位。交换探针允许任意深度，向 $\ell$ 增广保留完整整理想。[完整证明](results/R2597-the-divided-central-value-identity-for-the-two-inert-companion-points-in-the-entire-norm-quotient.md)。
