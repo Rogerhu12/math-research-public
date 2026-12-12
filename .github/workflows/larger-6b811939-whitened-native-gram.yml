@@ -1,0 +1,184 @@
+name: Enclose the physical Gram tensor in native material frames
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-whitened-native-gram.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  enclose:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      SECTION: ${{ matrix.part }}
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the immutable reference geometry and read current rules
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          rev=58cb89055d4b3db6a0f0e52c40f9cc21cc1ee06c
+          root=topics/visible-flex-larger-amplitude
+          git clone -q --sparse --depth=1 --filter=blob:none --single-branch https://github.com/Rogerhu12/math-research-public.git source
+          git -C source pull -q --rebase origin main
+          git -C source fetch -q --depth=1 --filter=blob:none origin "$rev"
+          git -C source diff "$rev" origin/main -- README.md "$root/README.md"
+          for p in r2150/enclose.py r2142/fit.py r2122/fixed.py; do
+            mkdir -p "scripts/$(dirname "$p")"
+            git -C source show "$rev:$root/scripts/$p" > "scripts/$p"
+          done
+          python3 scripts/r2150/enclose.py > frozen.py
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - name: Bound the whitened defect and initial metric on every native test block
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > white.py <<'WHITE'
+          import ctypes
+          import json
+          import os
+          import subprocess
+          import time
+          from pathlib import Path
+          import numpy as np
+          from frozen import (angles, corrections, exact, physical_coeff, radial_tables, times, xk, yk)
+          
+          # A symmetric three-entry representation (11,12,22).
+          def spectral(a,b,c):
+              return .5*(np.abs(a+c)+np.hypot(a-c,2*b))
+          
+          def whiten(a,b,c,w):
+              u,v,z=w
+              return (a*u*u+2*b*u*v+c*v*v,
+                      a*u*v+b*(u*z+v*v)+c*v*z,
+                      a*v*v+2*b*v*z+c*z*z)
+          
+          def frame(V,Q):
+              # Least squares only chooses coefficients. The dyadic coefficients define the frame.
+              j=V.shape[1]//2
+              E=np.stack((V[:3,j].T,V[3:,j].T),axis=2)
+              G=E.transpose(0,2,1)@E
+              lam,U=np.linalg.eigh(G)
+              assert np.min(lam)>0.
+              inv=(U/np.sqrt(lam[:,None,:]))@U.transpose(0,2,1)
+              degree=8
+              C=Q[0,0:2*degree+1:2].T
+              S=Q[1,2:2*degree+1:2].T
+              entries=[];sums=[]
+              for p,k,D in ((0,0,C),(0,1,S),(1,1,C)):
+                  a=np.rint(np.linalg.lstsq(D,inv[:,p,k],rcond=None)[0]*2.**34)/2.**34
+                  sums.append(float(np.sum(abs(a))))
+                  entries.append(D@a)
+              mass=np.sqrt(sums[0]**2+2*sums[1]**2+sums[2]**2)+1.e-9
+              assert mass<32.
+              return np.ascontiguousarray(entries),mass
+          
+          kernel=r"""
+          #include <math.h>
+          double largest(const double *E,const double *G,const double *W,long N,long M,long Q){
+              double best=0;
+              for(long j=0;j<N;j++){
+                  long g=j%M,k=j%Q;
+                  double a=0,b=0,c=0;
+                  for(int i=0;i<3;i++){
+                      double x=E[i*N+j],y=E[(3+i)*N+j];
+                      a+=x*x;b+=x*y;c+=y*y;
+                  }
+                  a-=G[g];b-=G[g+M];c-=G[g+2*M];
+                  double u=W[k],v=W[k+Q],z=W[k+2*Q];
+                  double A=a*u*u+2*b*u*v+c*v*v,B=a*u*v+b*(u*z+v*v)+c*v*z,C=a*v*v+2*b*v*z+c*z*z;
+                  double size=.5*(fabs(A+C)+hypot(A-C,2*B));
+                  if(!isfinite(size))return -1.;
+                  if(best<size)best=size;
+              }
+              return best;
+          }
+          """
+          def machine():
+              Path('white.c').write_text(kernel)
+              subprocess.run(['cc','-O3','-std=c11','-fPIC','-shared','-ffp-contract=off','white.c','-lm','-o','white.so'],check=True)
+              f=ctypes.CDLL('./white.so').largest
+              f.argtypes=[ctypes.c_void_p]*3+[ctypes.c_long]*3
+              f.restype=ctypes.c_double
+              return f
+          
+          def nodes(P,C,T,Q,tab,f):
+              X0,X1,Y=tab
+              nr=len(Y);nq=Q.shape[-1]
+              A=np.zeros((6,58,141,nr))
+              A[:3,:26,:27]=P[:3]@X0.T
+              A[3:,:26,:27]=P[3:]@X1.T
+              A[:,:,27:]=(C@Y.T).reshape(6,58,114,nr)
+              B=np.ascontiguousarray(A.transpose(0,3,1,2)).reshape(-1,141)
+              H=(B@T.T).reshape(6,nr,58,len(T))
+              V=H[:,:,:,0]@Q
+              G=np.ascontiguousarray([(V[:3]**2).sum(0),(V[:3]*V[3:]).sum(0),(V[3:]**2).sum(0)])
+              W,b=frame(V,Q)
+              a,h,c=whiten(*G,W)
+              K=float(np.max(spectral(a-1,h,c-1)))
+              # The computed initial transformed tangent has operator norm below sqrt(2);
+              # the old relative estimate bounds the true current transformed tangent as well.
+              assert K<1.
+              raw=0.
+              for i in range(1,len(T),24):
+                  xx=H[:,:,:,i:i+24].transpose(0,3,1,2).reshape(6,-1,58)
+                  xx=np.ascontiguousarray(xx@Q)
+                  val=f(xx.ctypes.data,G.ctypes.data,W.ctypes.data,xx.size//6,nr*nq,nq)
+                  assert val>=0.
+                  raw=max(raw,val)
+              # sqrt(6)*7e-12*b plus conversion of the frame and its short products.
+              e=1.72e-11*b+2.e-13*(1+b)
+              err=6.1*e+2.e-13*(1+b*b)
+              return raw,K,err,b
+          
+          def main(part):
+              slab=part//4;disk=(part//2)%2;parity=part%2
+              knots=(yk if disk else xk)
+              T=times(slab,768);Q=angles(192);C,cm=corrections(disk);f=machine()
+              assert cm<.022
+              # sec(146*pi/768) * sec(52*pi/192) < 1.85.
+              # Time multiplier 1.021 * sec(322*pi/1536) < 1.30.
+              rows=[]
+              for j in range(parity,len(knots)-1,2):
+                  left=exact(knots[j]);h=exact(knots[j+1])-left
+                  v=1
+                  if disk and j:
+                      while h*8>left*v:v+=1
+                  assert h*(1 if disk else 2)/(2*exact(knots[-1])*v)<exact(.011)
+                  P,pm=physical_coeff(slab,disk,j,h,left)
+                  assert pm<7.22
+                  for u in range(v):
+                      tab=radial_tables(disk,j,knots,h,left,u,v,96)
+                      raw,K,err,b=nodes(P,C,T,Q,tab,f)
+                      delta=1.265626 if disk and j else 1.
+                      kg=delta*(1.85*(K+err)+1.e-14)
+                      hh=delta*(1.85*1.30*(raw+err)+1.e-14)
+                      old=(.03 if disk else .38)*1.e-6
+                      upper=min(old,hh/(1.-kg)) if kg<1. else old
+                      rows.append([j,u,v,raw,K,err,b,kg,upper])
+              import hashlib
+              out=Path('white-%d.json'%part)
+              out.write_text(json.dumps(dict(part=part,cells=rows),separators=(',',':'))+'\n')
+              print('WHITE_CERT',part,len(rows),max(z[-1] for z in rows),max(z[-2] for z in rows),max(z[3] for z in rows),
+                    hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':
+              main(int(os.environ['SECTION']))
+          WHITE
+          python -u white.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2259-native-whitened-${{ matrix.part }}
+          path: ${{ runner.temp }}/white-${{ matrix.part }}.json
