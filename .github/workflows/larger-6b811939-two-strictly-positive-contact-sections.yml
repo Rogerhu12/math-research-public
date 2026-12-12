@@ -1,0 +1,166 @@
+name: Exact two positive physical times against any common initial metric
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-two-strictly-positive-contact-sections.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Bound both positive-time sections of the entire convex hull
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > two_times.py <<'TWOTIME'
+          """Two strictly positive material sections of the entire physical twelve-field convex family."""
+          import hashlib,json
+          from fractions import Fraction
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          import continuous as T
+          
+          def model():
+              cfg,bases,zs=P.model();cfg.append((74,71,40))
+              with np.load('fourspace/fourth-basis.npz',allow_pickle=False) as f:
+                  bases.append([f['m%d'%m] for m in range(72)])
+              for j in range(3):
+                  with np.load('path%d/coupled-state.npz'%j,allow_pickle=False) as f:
+                      zs.append((f['U'],f['t'],'all'))
+              return cfg,bases,zs
+          def sub(a,b):return [u-v for u,v in zip(a,b)]
+          def main():
+              ctx.prec=320;path=Path('witness/convex-hull-witness.json')
+              assert hashlib.sha256(path.read_bytes()).hexdigest()=='1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6'
+              cases=json.loads(path.read_text())
+              times=sorted(set([0.,1/1024,1/512,1/256,2/256,3/256,1/32,1/16,1/8,.25,.5,.75,1.]+[c['time'] for c in cases]))
+              cfg,bases,zs=model();exact=E.exact_coefficients(times,cfg,bases,zs)
+              banks=[]
+              for level in range(3):
+                  _,kn,ts,Z,_=T.states(level)
+                  total,m=P.functional(kn,[0.,0.,1.,0.,1],True);m=m[0]
+                  pivot=max(m,key=lambda i:abs(float(m[i])))
+                  assert total==Z.shape[1]
+                  defect=[P.value(m,z)/m[pivot] for z in Z]
+                  blend=[P.blends(ts,t) for t in times]
+                  banks.append((kn,Z,pivot,defect,blend))
+              output=[]
+              for case in cases:
+                  weights=[P.aq(Fraction(w)) for w in case['exact_weights']]
+                  assert sum(Fraction(w) for w in case['exact_weights'])==1 and all(w>0 for w in weights)
+                  tables=[[[arb(0) for _ in range(13)] for _ in range(3)] for _ in times]
+                  for point,weight in zip(case['contacts'],weights):
+                      x,q,u,v,sign=point
+                      def jets(it):
+                          old=E.jet_old(times[it],x,q,u,v)
+                          vec=[E.jet_series(f,x,q,u,v) for f in exact[it]]
+                          return [sum(a) for a in zip(old,*vec[:3])],vec[3:]
+                      b0,_=jets(0);g=E.dot(b0,b0);assert g>0
+                      saved=[]
+                      for kn,Z,pivot,defect,blend in banks:
+                          _,rs=P.functional(kn,point)
+                          vts=[[P.value(r,z)-r.get(pivot,arb(0))*d for r in rs] for z,d in zip(Z,defect)]
+                          saved.append((vts,blend))
+                      for it,t in enumerate(times):
+                          base,directions=jets(it);disps=[[arb(0)]*3]+directions
+                          for vts,blend in saved:
+                              for row in blend[it]:
+                                  disps.append([sum(i*d[h] for i,d in zip(row,vts)) for h in range(3)])
+                          assert len(disps)==13
+                          root=E.dot(base,base)/g-1
+                          for k,d in enumerate(disps):
+                              lin=root+2*E.dot(base,d)/g;quad=E.dot(d,d)/g
+                              lower=lin if sign>0 else -(lin+quad)
+                              upper=(lin+quad) if sign>0 else -lin
+                              for j,value in enumerate([lower,upper,lin+quad]):
+                                  tables[it][j][k]+=weight*value
+                  def mn(xs):return min(float(z.lower()) for z in xs)-1.e-22
+                  def mx(xs):return max(float(z.upper()) for z in xs)+1.e-22
+                  coarse=[]
+                  for i,t in enumerate(times):
+                      lo,hi,cap=tables[i];a,b,c=mn(lo),mx(hi),mx(cap)
+                      assert all(z.rad()<arb('1.e-20') for block in tables[i] for z in block)
+                      assert all(z>E.ex(a) for z in lo) and all(z<E.ex(b) for z in hi) and all(z<E.ex(c) for z in cap)
+                      coarse.append([a,b,c])
+                  tau=times.index(case['time'])
+                  keep=[]
+                  for i,t in enumerate(times):
+                      if not t or t==case['time']:continue
+                      D=E.ex(coarse[tau][0])-E.ex(coarse[i][1])
+                      den=2+E.ex(coarse[tau][2])+E.ex(coarse[i][2])
+                      lower=D/den
+                      ppb=float(lower.lower()*10**9)-1.e-10
+                      assert lower>E.ex(ppb)/10**9
+                      keep.append([t,ppb])
+                  print('TWOCLOCK',case['time'],json.dumps(keep),flush=True)
+                  output.append(dict(time=case['time'],contacts=case['contacts'],weights=case['exact_weights'],times=times,
+                                     coarse=coarse,vertex_balls=[[[str(z) for z in block] for block in table] for table in tables],
+                                     lower_ppb=keep))
+              out=Path('two-positive.json');out.write_text(json.dumps(output,separators=(',',':'))+'\n')
+              print('TWOCLK_DATA',out.stat().st_size,hashlib.sha256(out.read_bytes()).hexdigest())
+          if __name__=='__main__':main()
+          TWOTIME
+          python -u two_times.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2247-two-positive-times
+          path: ${{ runner.temp }}/two-positive.json
