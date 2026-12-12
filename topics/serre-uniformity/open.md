@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings**](results/R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings.md) 已证明。取两个小素数处的标量粘合和六个自由标记，直接得到原域范数一 theta 乘积比。真极点处减一深度为 (t−s+1)/(2f) 乘原来的单位深度，重数 p^{o(1)}。除乘积约化外非单位必来自全分裂处的自由偶标记消失。
+
+实处主项包含两个角变量，单独固定一个粘合尚不能排除相消；还需处理普通或超奇异乘积约化。 联合两个粘合，取竖直级数行列式消掉一个角变量，证明自由标记值对所有高度的秩。
+
 [**R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target**](results/R2119-exponentially-many-bounded-valuations-on-completely-split-primes-by-moving-the-anharmonic-target.md) 已证明。固定一个合适的奇粘合交比，移动有理目标，即在任意高度得到 exp(cH/√p) 个独立模 p 范数一类，支撑在同一扭好且 F 全分裂的大素数。选取的非零赋值绝对值有绝对常数界，根式在所有有理椭圆分点域上仍有满秩。证明用射影距离按素数计数。
 
 指数秩来自移动目标，没有把原先固定的三个标记的秩放大。一般等变交比也适用，必须把素数或同余进一步同原曲线紧密关联。 用辅助扭点域的原始元替换有理目标，检验能否强制原 p 分点全分裂；并继续原自由标记的消失条件。
