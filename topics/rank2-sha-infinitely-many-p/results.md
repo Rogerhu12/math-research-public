@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2317（The integral relative zero-cycle of a Sha torsor, its norm kernel and universal incidence）**。周期 $p^e$ 的通常类在对称幂 Abel 泛纤维上给相对零循环。对任意带点光滑射影曲线，首项归一的范数商嵌入描述实循环，至 Rost 杯的核被 $p^{e-1}$ 杀死。标记循环在挠子万有除子对应下整系数恒零，未假定高指数约化范数猜想。[完整证明](results/R2317-the-integral-relative-zero-cycle-of-a-sha-torsor-its-norm-kernel-and-universal-incidence.md)。
+
 - **R2316（Dividing the generic K3 cycle on curve covers forces a Prym congruence with an explicit height bound）**。任意常数不变盖 $C\to T$ 上若实际 K3 循环可 $p^{e+s}$ 除，$f^*$ 与整个有理 Hom 格的 Rosati 配对可 $p^s$ 除。格内容不足时强迫 $E[p^{s-t}]$ 嵌入同源部与正交余因子之交，联合受同一 Jacobian 显式高度约束。属一盖必有 $p^{2s}\mid\deg f$。[完整证明](results/R2316-dividing-the-generic-k3-cycle-on-curve-covers-forces-a-prym-congruence-with-an-explicit-height-bound.md)。
 
 - **R2315（A factorial correction below the Gaussian threshold and an order-two entire test with only genuine first-digit denominator primes）**。固定 Euler 原函数乘 $\lfloor(n+1)/5\rfloor!^2$ 得十阶双 Laplace 整函数。用二分中央二项递推则保留二阶、型 $2^{16/5}\kappa$。两者约分分母精确给 $n\pm1$ 中原一导为单位的素数乘积，消去全部非主背景，无固定素数转嫁。[完整证明](results/R2315-a-factorial-correction-below-the-gaussian-threshold-and-an-order-two-entire-test-with-only-genuine-first-digit-denominator-primes.md)。
