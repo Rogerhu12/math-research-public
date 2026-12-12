@@ -1,0 +1,203 @@
+name: Integrate locally orthogonal Cartesian frames in genuine whole-sphere position spaces
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-integrate-orthogonal-corrected-cartesian-frames-on-the-entire-native-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3]
+      max-parallel: 3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Develop closed Cartesian rings and audit quintic interpolants on shifted material grids
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > physical_ring.py <<'RING'
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          import scipy.linalg as la
+          from flint import ctx
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def grid(nx,ny,nq,shift):
+              def nodes(n,z):
+                  u=np.linspace(0.,1.,n) if not shift else np.r_[0.,(np.arange(n-2)+z)/(n-2),1.]
+                  return .5*(1-np.cos(np.pi*u))
+              return nodes(nx,.317)*S.X,nodes(ny,.439)[::-1],(np.linspace(0.,1.,nq) if not shift else np.r_[0.,(np.arange(nq-2)+.673)/(nq-2),1.])*np.pi/2
+          def tr(a):return a.swapaxes(-1,-2)
+          def root(g):
+              j=g[...,1:3,:]
+              return np.linalg.inv(np.linalg.cholesky(j@tr(j)))
+          def prices(f,w):
+              u=w@f[...,1:3,:];a=u@tr(u)-np.eye(2)
+              return np.max(abs(np.linalg.eigvalsh(a)),axis=-1)*1e9
+          def frame(f,w):
+              u=w@f[...,1:3,:];a=u@tr(u)-np.eye(2)
+              e,v=np.linalg.eigh(a)
+              s=np.sqrt(1+e);k=-e/(s*(1+s));l=(v*k[...,None,:])@tr(v)
+              return l@u
+          def full(grid,L,D,K,curve,t):
+              orig=S.operators(grid,L,59,32)
+              f=orig.baseline(t)+orig.real(curve(t));r=orig.baseline(0.)+orig.real(curve(0.))
+              return f,r,S.Operator(*grid,D[0],D[1],K)
+          def blocks(op,W,sample_weight):
+              out=[]
+              for h in range(3):
+                  a,b=op.B[h],op.Q[h];cols=op.col[h].stop-op.col[h].start
+                  x=np.einsum('mrc,mq->rqmc',a[1],b[1],optimize=True).reshape(W.shape[:2]+(cols,))
+                  q=np.einsum('mrc,mq->rqmc',a[2],b[2],optimize=True).reshape(x.shape)
+                  x0=x*W[:,:,0,0,None]
+                  x1=q*W[:,:,1,1,None]+x*W[:,:,1,0,None]
+                  A=np.stack((x0,x1),axis=2).reshape(-1,cols)
+                  A*=sample_weight[:,None]
+                  scale=np.maximum(np.linalg.norm(A,axis=0),.001)
+                  A/=scale
+                  H=A.T@A;H.flat[::cols+1]+=1e-9
+                  out.append((A,la.cho_factor(H,lower=True,check_finite=False),scale))
+              return out
+          def measure_loops(grid,W,r,f):
+              x,y,q=grid;nx=len(x);n=len(x)+len(y);R=S.geom.R
+              d=np.linalg.solve(W,frame(f,W))
+              # d = pointwise polar correction to this very same physical candidate.
+              # Its continuous circulation equals that of its normalized frame because the candidate differential is exact.
+              ar=d[:,:,0,:].copy();aq=d[:,:,1,:].copy();aq[nx:]*=(y*R)[:,None,None]
+              ur=r[:,:,1,:];uq=r[:,:,2,:].copy();uq[nx:]*=(y*R)[:,None,None]
+              rho=np.r_[x,R*y];dr=np.diff(rho);dr[nx-1]=0.;dq=np.diff(q)
+              e=.5*(ar[1:]+ar[:-1])*dr[:,None,None]
+              h=.5*(aq[:,1:]+aq[:,:-1])*dq[None,:,None]
+              le=.5*(np.linalg.norm(ur[1:],axis=-1)+np.linalg.norm(ur[:-1],axis=-1))*abs(dr[:,None])
+              lh=.5*(np.linalg.norm(uq[:,1:],axis=-1)+np.linalg.norm(uq[:,:-1],axis=-1))*dq[None]
+              def accum(a,axis):
+                  shape=list(a.shape);shape[axis]=1
+                  return np.concatenate((np.zeros(shape),np.cumsum(a,axis=axis)),axis=axis)
+              re,rh=accum(e,0),accum(h,1);pe,ph=accum(le,0),accum(lh,1)
+              best=(0.,[]);best_seam=(0.,[])
+              for i in (1,2,4,8,16,24,32,48,64):
+                  if i>=n:continue
+                  for j in (1,2,4,8,12,24,36):
+                      if j>=len(q):continue
+                      b=(re[i:]-re[:-i])[:,:-j]+(rh[i:,j:]-rh[i:,:-j])-(re[i:]-re[:-i])[:,j:]-(rh[:-i,j:]-rh[:-i,:-j])
+                      l=(pe[i:]-pe[:-i])[:,:-j]+(ph[i:,j:]-ph[i:,:-j])+(pe[i:]-pe[:-i])[:,j:]+(ph[:-i,j:]-ph[:-i,:-j])
+                      a=np.linalg.norm(b,axis=-1)/np.maximum(l,1.e-12)*1e9
+                      ij=np.unravel_index(np.argmax(a),a.shape);v=float(a[ij]);entry=[int(ij[0]),int(ij[1]),i,j]
+                      if v>best[0]:best=(v,entry)
+                      begin=max(0,nx-i);end=min(nx,n-i)
+                      if begin<end:
+                          a0=a[begin:end];ii=np.unravel_index(np.argmax(a0),a0.shape);v=float(a0[ii])
+                          if v>best_seam[0]:best_seam=(v,[int(ii[0]+begin),int(ii[1]),i,j])
+              return best,best_seam
+          def solve(t,level,L,curve):
+              base=[(S.L0,S.d,S.k),(S.Lo,S.Do,S.Ko)][level]
+              g=grid(*[(45,29,33),(69,43,47)][level],False);h=grid(117,75,83,True)
+              f,r,op=full(g,L,base[:2],base[2],curve,t)
+              rf,rr,hop=full(h,L,base[:2],base[2],curve,t)
+              W=root(r);Wh=root(rr);P=prices(f,W)
+              # Positive weights keep the entire sphere in the objective while emphasizing the original active cells.
+              weights=np.repeat(np.sqrt(.1+(P.ravel()/max(1e-30,P.max()))**2),2)
+              ds=blocks(op,W,weights)
+              coeff=np.zeros(op.N);directions=[];record=[]
+              for it in range(17):
+                  J=f+op.real(coeff);target=frame(J,W)
+                  if it in (0,1,2,4,8,16):
+                      K=rf+hop.real(coeff);peak=prices(K,Wh);k=np.unravel_index(np.argmax(peak),peak.shape)
+                      loops=measure_loops(h,Wh,rr,K)
+                      record.append(dict(it=it,ppb=float(peak[k]),shoulder=float(np.max(peak[:len(h[0])])),disk=float(np.max(peak[len(h[0]):])),edge_loops=loops,ij=[int(x) for x in k],displacement=float(np.max(np.linalg.norm(K[:,:,0]-rf[:,:,0],axis=-1))),co=coeff.tolist()))
+                  if it==16:break
+                  inc=np.zeros(op.N)
+                  for a,(A,factor,scale) in enumerate(ds):
+                      y=target[:,:,:,a].ravel()*weights
+                      inc[op.col[a]]=la.cho_solve(factor,A.T@y,check_finite=False)/scale
+                  directions.append(inc.copy())
+                  if it in (3,7,11,15):
+                      # Accelerate in the span of the discovered globally integrable displacements.
+                      D=np.stack([W@op.real(p)[:,:,1:3] for p in directions],axis=-1)
+                      u=W@J[:,:,1:3];R=u@tr(u)-np.eye(2)
+                      A=np.einsum('rqah,rqbhk->rqabk',u,D);A+=A.swapaxes(2,3).copy()
+                      B=A.reshape(-1,len(directions));v=R.ravel()
+                      row=np.repeat(np.sqrt(.05+(prices(J,W).ravel()/max(1.e-20,prices(J,W).max()))**2),4)
+                      B=B*row[:,None];v=v*row;scale=np.maximum(np.linalg.norm(B,axis=0),1e-20)
+                      z=la.lstsq(B/scale,-v,cond=1.e-6,check_finite=False)[0]/scale
+                      extra=np.stack(directions,axis=1)@z
+                      cands=[inc,extra,.5*extra,.25*extra]
+                      vals=[prices(J+op.real(c),W).max() for c in cands]
+                      coeff+=cands[np.argmin(vals)];directions=[]
+                  else:coeff+=inc
+              return record
+          def main(case):
+              ctx.prec=320;L,curve=C.previous();S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              t=(.015225380246798,.5,.972,.9857955337261094)[case];results=[]
+              for lv in (0,1):
+                  rows=solve(t,lv,L,curve);results.append(rows)
+                  print('GLOBAL_FRAME',case,t,lv,json.dumps([[v['it'],v['ppb'],v['shoulder'],v['disk'],v['edge_loops'],v['displacement']] for v in rows],separators=(',',':')),flush=True)
+              f=Path('global-frame-%d.json'%case);f.write_text(json.dumps(dict(t=t,results=results),separators=(',',':'))+'\n')
+              print('GLOBAL_FRAME_DONE',case,hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          RING
+          python -u physical_ring.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2655-global-cartesian-frame-${{ matrix.part }}
+          path: ${{ runner.temp }}/global-frame-*.json
