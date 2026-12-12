@@ -22,6 +22,7 @@ def physical(sc,n,z):
     m0=.5*sc.s/u**2*(a+c-(a*p*p+2*b*p*q+c*q*q)/sq)
     gd=u*(a*c-b*b)/w**3
     A=A0+2*sc.d*m0+sc.d**2*gd;M=m0+sc.d*gd
+    if np.min(u)<=0 or np.min(A)<=0:raise ArithmeticError('nonpositive radial profile or parallel Jacobian')
     X=sc.s*n/u[:,None]+sc.d*N
     k=M/A;root=np.sqrt(np.maximum(0,k*k-gd/A))
     return X,N,np.stack((A,M,np.maximum(gd,0),gd),axis=1),np.maximum(abs(k+root),abs(k-root))
@@ -57,7 +58,8 @@ def select_folds(axes,sc,rays,eq,excluded,cfg):
     if len(excluded): priority[np.max(c@excluded.T,axis=1)>np.cos(.30)]=0
     ids=[]
     for j in np.argsort(-priority):
-        if priority[j]<1e-8 or cl[j]<cfg['minimum_hull']:break
+        if priority[j]<1e-8:break
+        if cl[j]<cfg['minimum_hull']:continue
         if any(c[j]@c[i]>np.cos(.21) for i in ids):continue
         ids.append(j)
         if len(ids)>=cfg['folds']:break
@@ -81,7 +83,7 @@ def correct(dA,dM,parts):
     p,q=parts
     return -dM/p['mean'],(-dA+dM*p['v']/p['mean'])/q['w']
 
-def price_donors(parts,lam,eq):
+def price_donors(parts,lam):
     radius=np.inf;room=np.inf;support=np.inf;movement=0.
     for j,(p,v) in enumerate(zip(parts,lam)):
         for arm in (0,1):
@@ -89,7 +91,7 @@ def price_donors(parts,lam,eq):
             R=p['R'][arm]+k*p['Q'];ev=np.linalg.eigvalsh(R)
             if np.any((np.linalg.det(R)>0)!=(arm==1)):return -1.,-1.,-1.,np.inf
             rr=np.min(abs(ev));X=p['X'][arm]+k*p['D']
-            radius=min(radius,rr);room=min(room,np.min(pair.interior(X,eq)))
+            radius=min(radius,rr);room=min(room,p['room'][arm]-abs(k)*max(norm(p['D'])))
             support=min(support,np.min(np.sum(X*p['N'],axis=1)))
             movement=max(movement,abs(k)*max(norm(p['D'])))
     return radius,room,support,movement
@@ -123,6 +125,7 @@ def main():
             d1=donors(sc,axes,rr,cfg,8,28);d2=donors(sc,axes,rr,cfg,14,44)
             if d1 is None or d2 is None:continue
         except ArithmeticError:continue
+        for pp in d2:pp['room']=[min(pair.interior(original,eq)) for original in pp['X']]
         excl=np.vstack([z['geomrays'] for z in d2])[::5]
         folds=select_folds(axes,sc,rays,eq,excl,cfg);best=None
         for center,direction,tr,clear,detzero in folds:
@@ -130,22 +133,22 @@ def main():
                 grids=[]
                 for nr,na in ((12,40),(22,74)):
                     ns,ww=pair.disk(center,angle,nr,na);j=curvature_jet(axes,sc,ns);f=odd_radial_jet(ns,center,direction,angle)
-                    xyz,no,dens,ks=physical(sc,ns,j);grids.append((ns,ww,j,f,xyz,dens))
+                    xyz,no,dens,ks=physical(sc,ns,j);grids.append((ns,ww,j,f,xyz,dens,min(pair.interior(xyz,eq))))
                 for am in cfg['amplitudes']:
                     for amp in (am,-am):
                         costs=[];safety=None
-                        for ix,(ns,ww,j,f,xyz,dens0) in enumerate(grids):
+                        for ix,(ns,ww,j,f,xyz,dens0,oldroom) in enumerate(grids):
                             X,N,dens,kap=physical(sc,ns,j+amp*f);ch=ww@(dens-dens0);dd=d1 if ix==0 else d2;coeff=correct(*ch[:2],dd)
                             costs.append((ch,coeff))
-                            if ix==1:safety=(1/max(kap),min(pair.interior(X,eq)),min(np.sum(X*N,axis=1)),max(norm(X-xyz)))
+                            if ix==1:safety=(1/max(kap),oldroom-max(norm(X-xyz)),min(np.sum(X*N,axis=1)),max(norm(X-xyz)))
                         ch,coeff=costs[1];chlo,colo=costs[0]
                         if (target-mm[-1][2])*ch[2]<=0:continue
-                        rad,clear0,sup,debit=price_donors(d2,coeff,eq)
+                        rad,clear0,sup,debit=price_donors(d2,coeff)
                         radius=min(rad,safety[0]);room=min(safety[1],clear0);support=min(sup,safety[2])
                         if min(radius,support)<=cfg['radius'] or room<=.001:continue
                         delta=abs(mm[-1][2]-target)-abs(mm[-1][2]+ch[2]-target)
                         if best is not None and delta<=best['mass_distance_gain']:continue
-                        check=chlo[:2]+[colo[0]*0+coeff[0]*d1[0]['v']+coeff[1]*d1[1]['w'],coeff[0]*d1[0]['mean']]
+                        check=chlo[:2]+[coeff[0]*d1[0]['v']+coeff[1]*d1[1]['w'],coeff[0]*d1[0]['mean']]
                         best=dict(t=t,target=target,source_positive_mass=mm[-1][2],mass_distance_gain=delta,mass_delta=ch[2],
                                   lesser_grid_mass_delta=chlo[2],signed_delta=ch[3],center=center.tolist(),direction=direction.tolist(),
                                   transversality=tr,det_at_zero=detzero,angle=angle,amplitude=amp,pre_clearance=clear,area_mean_raw=ch[:2].tolist(),
