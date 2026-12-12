@@ -467,3 +467,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.830.** [One marked factor with unmodified frame, arithmetic inversion and exact scaling at all weights](results/R57-830.md). 将椭圆输入限制在第一旋转格后，只需三项一次矩阵差分。所有二进方向保留原标架与精确伸缩，普通双变量整级数在惰性处有单位支撑，在分裂处有逐环零质量。三方向及整值插入恢复原格。
 
 - **R57.831.** [The two row projections and arbitrary transverse orders](results/R57-831.md). 两种幺幂矩阵各取二阶差分，混合像仍精确保留所有原指数。局部高阶差分的对偶是双次数受限的多项式，加入单位对角后可达 (p−χ)/2 阶，下一阶出现真实中权障碍。
+
+- **R57.832.** [A global high-order transfer preserving the actual two-row indices](results/R57-832.md). 第 k 级用 O(k³) 个整矩阵作圆周平均，在所有 p−χ>2k 的合格素数处精确保留一重、二重标记的通常指数，含 p=2k+1 惰性端点。平均分母介于一与二个阶乘量级。
