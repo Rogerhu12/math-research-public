@@ -348,3 +348,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - [椭圆真球任两端重标仍须误差>3400 ppm；移动扭率球的未标内蕴时间钟](results/R940-unmarked-intrinsic-separations-for-the-elliptic-bridge-and-the-travelling-torsion-sphere.md) 初.29真测球面积/π>.09111869734而全可容末球<.09109546081；另一真球沿K极小弧的可识别长度从.00601084增至.39911792，任两不同相不等距。
 
 - 2026-12-12 17:02:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [受力峰物的全部局部刚体对称](results/R940-any-continuous-local-rigid-symmetry-on-the-charged-sphere-forces-a-round-piece.md) 任何非零连续刚体对称开片必为半径R球片。横切投影无需活动线连续，可排两号两线密换的粗螺面。
+
+- 2026-12-12 19:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三镜方域与大圆的整物计价](results/R940-true-great-circle-lengths-recover-the-whole-three-mirror-sphere-metric-with-a-second-order-tail-and-harmonic-chart-error.md)。T18的真实24向7姿及JT54/T18积分转接49012505638已含完整原生依赖。另49013897335以21个面积观测和两混合伴随改变9个全世界形场，可保持同一电影的全管与双宏。实算待回；连续阶数与图误差已证明，整体1 ppm未过。
