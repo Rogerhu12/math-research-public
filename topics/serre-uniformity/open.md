@@ -1,80 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible**](results/R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible.md) 已证明。虚二次域中每类任选一个多项式范数理想，以主理想取生成元的乘法延拓为值。证明其类群乘法表在任何 D^{-o(1)} 密度的边集上都不能满足固定秩分解。用多重 Cauchy 方盒得到交换矩阵和同一有界扩域上的特征值，再由分式理想乘法能量排除，不需要固定阶类群挠的幂节省。
+[**R2119-from-short-ideal-columns-to-the-full-class-multiplication-table**](results/R2119-from-short-ideal-columns-to-the-full-class-multiplication-table.md) 已证明。证明任意范数 ≤D^β、β>1/4、数量 D^{β−o(1)} 的小理想列与全部普通类行的乘法表，在 D^{-o(1)} 密度上已有任意固定阶非零子式。以类差二阶矩选取每个平移的一对列，线性消元恢复全类群两边的稠密秩分解，继而矛盾。
 
-原矩阵的列仅来自小范数理想。要把这些列上的秩约束传至整个类群，须保留同一理想在多条边上的重复值。 对小理想列的差比做二阶计数，利用每个标号的多种表示和有限次线性消元，将秩界传至全类群。
-
-[**R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate**](results/R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate.md) 已证明。对同一非主 Cartan 域的全部增强乘积，证明 P≪_εD^{49/116+ε}，整 j 时原层乘积 P₀≪_εD^{49/232+ε}。行空间与共轭相加时，不同理想在每个新维数上各给一份因子，含二处分歧。
-
-这个高度比较仍然允许判别式无界增长。需要不依赖特定秩大小的排除，并寻找对原曲线反向控制判别式的办法。 将公共行空间的稠密部分补成类群乘法表上的有界秩表示，检查相同比例平移能否迫使理想乘法能量过大。
-
-[**R2119-extending-the-translated-ideal-rows-on-one-lattice-and-the-projective-minor-height**](results/R2119-extending-the-translated-ideal-rows-on-one-lattice-and-the-projective-minor-height.md) 已证明。对近临界增强乘积的公共平移理想，构造同一有理列格及 K 行空间 V，使 D^{1/2−o(1)} 个不同类的行各自在稠密子集上延拓到 V。用子格指数和最大子式的同步稳定，把可变类的理想范数下界转入 V 的加权射影高度，额外节省 D^{1/4}。
-
-还要证明 V 与共轭的交具有足够大的高度，并在所有允许秩同时比较两个界。 用分歧处的不同理想因子和每一有理行的整除性压缩允许的增强判别式指数。
-
-[**R2119-nonproportional-rows-and-bounded-rank-for-the-translated-dual-ideals**](results/R2119-nonproportional-rows-and-bounded-rank-for-the-translated-dual-ideals.md) 已证明。若增强乘积 P≥D^{2/5}，把公共读数理想乘以范数 D^β 的原始小理想，可取任意固定多行、D^{β−o(1)} 列共同标记。任意两行在 K 上不成比例，即使删到任一同指数列子集。整数列秩 t 和 K 秩 s 满足显式上下界，统一排除 t≤2 和 s=t。
-
-须进一步排除有限秩但各行不成比例的中间维数。仍没有把任大判别式转化成绝对异常素界。 在相同标记上追踪列格与行格的共轭交及短线性组合，检验原理想可除条件是否与中间秩相容。
-
-[**R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths**](results/R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths.md) 已证明。同时处理连接理想的两个坐标。借助两条短线性形式和三维不定二次型，证明同一非主实际域全部增强层乘积 P≪_ε D^{7/16+ε}，整 j 时 P₀≪_ε D^{7/32+ε}。仅排除少量能用小平方范数代表的差类，保留任意复合模数和公因子。
-
-同一稠密理想集合的每一对都受约束，但对固定差类的计数仍允许判别式远超原层。需利用多个差类同时成立或转向上界。 检查多个连接理想形成的三角关系及原迹平面的短向量。继续寻找适用于任意判别式的全局约束。
-
-[**R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching**](results/R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching.md) 已证明。实际二挠 S₃ 的二次域等于 Cartan 域且二处惰性时，精确给出三次相对方向在本位和二处的两个检验。每个相消方向均有 1≪(DZU_s)^ε h_K√D(p^{-n}+ZU_s/p^{2n+k})。两方向都相消、小判别式、所有极点双深时，D²U≥p^{(8n−2)(1−o(1))}，其中 U 是全部非立方正接触素数乘积。
-
-一处仅有一个方向时另一处可能不匹配。任大三次乘积、真极点和非主类大判别式仍需统一处理。 对跨类对偶理想改用整族关联并核对分歧处的 Gaussian 接触，寻找能给 D 上界的原曲线约束。
-
-[**R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product**](results/R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product.md) 已证明。任意同一实际非主 Cartan 域 K 的全部异常层，增强乘积 P≪_ε D^{9/20+ε}。特别整 j 或全部极点双深时原层乘积 P₀≪D^{9/40+ε}。取任意可变曲线和不同素数的不同深度，无相对同余假设。由跨类对偶理想配对突破平方根界。
-
-实际判别式仍可无界。需将 D 的新下界同原曲线的上界相接，或用更高阶理想关联排除任大 D。类数一和积分点仍未统一解决。 研究连接理想的全体短范数和原对偶理想的额外局部限制，接着处理二处 Steinberg 的相对角族。
-
-[**R2119-many-small-dual-ideals-sharing-one-enhanced-artin-value**](results/R2119-many-small-dual-ideals-sharing-one-enhanced-artin-value.md) 已证明。若同一变化实际域的增强乘积 P≥D^{2/5}，则至少 D^{1/2−o(1)} 个不同普通理想类各有范数 ≤D^{1+o(1)} 的整理想，其增强 Artin 读数与范数同余由同一小整数确定。保留分母，不要求其与 P 互素。用 Burgess 把实际分裂迹样本压到 D^{0.79} 以内。
-
-要把同一读数的全体小理想按类差配对，控制生成元剩余数并代入连接理想二次曲线。 利用本原非平方范数差类和理想分解，突破原增强乘积的平方根判别式上界。
-
-[**R2119-a-conic-count-for-dual-norms-in-two-different-trace-planes**](results/R2119-a-conic-count-for-dual-norms-in-two-different-trace-planes.md) 已证明。比较两个迹平面的对偶理想范数。固定本原连接理想 J 和生成元模 P 的读数后，用 J 的整除性和配重有理逼近把候选数压到 D^{o(1)}(1+√(DL)/P)(1+D/(P^{3/2}L^{1/4}))，L=NJ≤O(√D) 非平方。允许复合 P、迹分母与 P 不互素。
-
-需证明有足够多原迹平面，且同一差类与相同分母的连接生成元只有次幂多种剩余读数。 用短区间中的分裂素数供给和原增强特征构造跨类连接，改进非主实际域的判别式指数。
-
-[**R2119-a-true-pole-only-conductor-at-twice-the-original-depth-with-no-coefficient-prime-exception**](results/R2119-a-true-pole-only-conductor-at-twice-the-original-depth-with-no-coefficient-prime-exception.md) 已证明。二处分歧且符号相消时，任意原深度 n，奇深真极点和深度未达 2n 的真极点并集乘积 C 满足 1≪(DC)^ε h_K√D(p^{-n}+C/p^{2n+k})，k 是最浅 p 深度截到 2n−1。无本位约化和同余例外。若 D≤p^{(1−δ)n} 则 DC≥p^{(2n+k)(1−o(1))}，只含真极点。
-
-当 h_K>1 时已有判别式下界使这一计数未达实际范围。类数一时仍须排除任大单个真极点和任深分母。 对另一个二处局部型实施同样的原分点角族，直接计数两个相对三次方向并检查 p 处的相消选择。
-
-[**R2119-wild-toric-nonvanishing-by-fourier-separation-of-the-inducing-line**](results/R2119-wild-toric-nonvanishing-by-fourier-separation-of-the-inducing-line.md) 已证明。对 p 处匹配的原始野超尖点型，在所有变化二次域上给出全角族的中心非消失判据。若二处符号型或 Steinberg 匹配且全部中心值为零，则 1≪s(Dc)^ε h_K√D(1/m+c/(rm²))，其中 s 是方向核大小，m|r|m²/p。无类数、导子次数或分歧重合限制。
-
-须在原曲线上确立整个方向特征族的局部匹配，同时区分哪些极点激活 p 幂导子。 由原分点表示构造最大的无外分歧方向商，按真极点最浅深度推出实际判据。
-
-[**R2119-direction-and-norm-counting-for-all-pairs-of-moving-quadratic-ideal-classes**](results/R2119-direction-and-norm-counting-for-all-pairs-of-moving-quadratic-ideal-classes.md) 已证明。任意变化的二处不分裂虚二次域和任意奇导子 c，对每一对普通理想类任意指定一个 p 进方向，证明模 m 的嵌入重合且模 r 的方向相同的非平凡有序对至多 (Dc)^ε h_K²√D(c/m+c²/(rm²))，m=p^n，m|r|m²。适用于非平方自由导子和分歧素数。
-
-要把全体匹配野特征的中心零点同时变成上述方向受限的重合，尤其要保留理想类权重与二处相位。 在定四元数的类集上构造任意深度的单坐标匹配周期，证明重合稀疏就有非零中心值。
-
-[**R2119-both-actual-binary-orientations-at-a-matched-wild-steinberg-system**](results/R2119-both-actual-binary-orientations-at-a-matched-wild-steinberg-system.md) 已证明。若二挠 S₃ 域的二次子域是实际 Cartan 域，则有真极点时，每个匹配水平 2p^{4n} 的新形式在任一指定相对三次方向都有非零有理化分量。二处惰性且乘积特征未分歧、平方阶大于二时，全部相应中心值为零。无需三整除角阶。
-
-必须在同一 p 型和二处局部型上给出非零周期，且处理真极点带入的任大导子。 转向匹配 p 型的定四元数周期。先分离极小诱导直线上的有向最优嵌入，再利用整族角特征分离更深的重合。
-
-[**R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system**](results/R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system.md) 已证明。若有真极点，匹配角特征平方阶大于二时，所有水平 p^{4n} 及符号型 4p^{4n} 的匹配新形式在实际角特征处的 Rankin 中心值同时为零。允许 p 处完全抵消和二处共同分歧。另证二处 Steinberg 的联合零秩判据。
-
-要用实际野特征在同一匹配型中构造一个非零周期。真极点可以改变角导子，不能套用无共同分歧的 Euler 因子比较。 补全二处 Steinberg 的实际标记，再做定四元数上匹配诱导直线与全类群的碰撞估计。
-
-[**R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient**](results/R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient.md) 已证明。在任意实际 Cartan 深度 n，原点一旦有真极点，每个 p 处匹配的野超尖点新形式在指定联合嵌入的实际角特征中都有非零 Mordell–Weil 分量。适用 p^{4n} 及 4p^{4n} 二挠符号型，不限判别式、极点素数和分母深度。靠有限型互异、最优商饱和与分点域无挠处理 q=2p^n+1 的边界。
-
-真实匹配特征在浅极点本身有 p 幂导子。要在同一匹配型上无条件给出一个零秩系统，且仍需处理整原点。 将野超尖点匹配的有理非零分量传到每个联合 Rankin 中心值，继而在定四元数上做全标记碰撞估计。
-
-[**R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field**](results/R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field.md) 已证明。对任意实际 Cartan 深度 n、任意真极点 q，原 2p^{2n} 分点域不含 q 次单位根域。由 p 处野超尖点惯性在模 q 下保持绝对不可约，所有匹配深度新形式的有理商在该分点域上均无 q 阶挠。包括 q=2p^n+1 且极点深度恰为 p^n 的边界。
-
-还要把单个联合嵌入的零秩扩展为有理最优商上的实际消失，不能默认 Hecke 幂等元在 q 处整。 用有限层诱导型的互异性分离其余共轭，在有理最优商的切空间比较原标记及尖点。
-
-[**R2119-the-matched-character-at-twice-the-cartan-depth-and-every-primitive-cusp-digit**](results/R2119-the-matched-character-at-twice-the-cartan-depth-and-every-primitive-cusp-digit.md) 已证明。任意实际 Cartan 深度 n，在模 p^{2n} 的 Cartan 线性部分上有匹配特征。其导出超尖点型在每一条有序尖点的幺幂作用下各原始加法频率重数一，匹配直线恰占模 p^n 的一个可逆剩余类。归一化投影的首项系数为 1/p^n，其余非零系数之比为单位根。真极点处野角阶也精确确定。
-
-须将该局部直线与同一实际标记、同一特征零新形式和真实有理点的 Mordell–Weil 投影连接，在原点的分点域排除极点剩余特征的挠。 证明所有这种深度新形式的最优商在原标记域上都没有真极点特征的挠，并以好约化处的饱和微分处理对数首末同阶。
-
-[**R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields**](results/R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields.md) 已证明。在 p≡3 模四的相对密度一素数层，对任意预定 p^{o(1)} 判别式范围和二处分歧、二挠符号相消的所有实际 Cartan 域，必须有奇深真极点落在相对任何可解 Frobenius 条件密度 ≤exp(−p^{1/√loglog p}) 的同一集合。无小阶同余例外。固定少量层损失可改用固定正幂的判别式和指数。
-
-密度一仍允许稀疏的任大异常素数，且随层移动的极小集合可以包含个别曲线的极点。尚未统一处理二进未匹配、变化大判别式或整原点。 转向 p² 层实际角标记的第一系数和全分歧导子，研究指定位数的极点能否与同一个新形式上的消失相容。
-
-[**R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums**](results/R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums.md) 已证明。模二双有限和的乘法自相关满足五项恒等式。只要自相关非零，全部双非零特征的阶的最小公倍数 d 满足 d⁴≫p 及 d³R≫p，其中 R 是双非零特征个数。对 p≡3 模四的相对密度一素数，存在满足二处非平凡和双非零条件、阶大于 p^{1/√loglog p} 的特征。
-
-密度一仍允许无穷多个例外层，最小公倍数下界不能直接替代单个大阶特征。须把这些标号用于变化域的实际原点。 用大阶因子在剩余域给出的指数下界，迫使密度一层的实际奇二次导子含不可约极端因子，允许判别式和删除因子一起增长。
+须把实际增强特征在所有小理想列上的模 P 约束提升为有界复秩，并让原迹样本在 P 仅稍超 D^{3/8} 时仍能给出公共读数。 把短列不可能定理用于整个增强乘积，重选 Burgess 区间并处理所有分母与 P 的公因子。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -169,3 +97,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-the-actual-three-adic-rank-of-the-rotation-and-partition-ine-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-a-five-term-identity-and-the-period-of-the-paired-binary-sum-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-from-short-ideal-columns-to-the-full-class-multiplication-ta-20261212.md)。
