@@ -103,3 +103,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.903.** [A simultaneous bound for exceptions in all angular weights and all class characters at the ramified prime](results/R57-903.md). 真实微分迹给偶解析函数，原点阶 m 在 2 与 2ν+2 之间。全部正权和全部类扭合计至多 O(√p log p) 个中心值为零，权参数与类数互素时均非零。
 
 - **R57.904.** [Integral ramified Kummer planes and a bound for the local order by the angular weight zero](results/R57-904.md). 两种奇偶列各有自正交整平面，在底层和所有对应本原层均为完整通常 Kummer 像。完整迹的局部类非零，其 T 阶至多为权变量原点阶 m。
+
+- **R57.905.** [A corank bound by the exact ramified angular zero at the trivial character](results/R57-905.md). 全局 Heegner 导数在趋于平凡的无限阶特化上下降。复共轭使第一次变分换号，故两符号通常余秩最大值减一≤局部 T 阶≤m。m=2 即证原 Ш[p∞] 有限，允许 ν>0。
