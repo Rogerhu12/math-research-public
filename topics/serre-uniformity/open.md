@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-simultaneous-first-moment-with-the-full-binary-artin-representation**](results/R2119-a-simultaneous-first-moment-with-the-full-binary-artin-representation.md) 已证明。用整个 S3 标准表示作 Rankin 扭曲。二次子域为虚、二在二挠域不分歧且在符号域惰性，或二处惯性二阶时，对 C≤p^{1/4} 的标准表示导子，偶主系中未检出中心非零的角角色至多 Oε(C^{2+ε}p^ε)。保留二旧修正、真实局部符号和所有公因子。有效版本把 C 指数改为 5/2。
+
+这一步是中心值估计，仍须把标准表示的非零投影接到同一原点的有理秩和分母首项。 以反圆分三次角色的 Selmer 消失和二挠标记层实际整格处理原点，在有利二进型给原三次域的判别式下界。
+
 [**R2119-moving-angular-moments-and-a-nearly-cubic-discriminant-product-at-integral-points**](results/R2119-moving-angular-moments-and-a-nearly-cubic-discriminant-product-at-integral-points.md) 已证明。把角均方推广到两个变化 Hecke 指标。对任一可用行和 D≤p^{3−ε}，一个最大阶型内有至少 p^{1−o(1)}D^{−1/3} 个有挠投影系统，原无穷高度至多 p^{1+o(1)}D^{1/3}。故整点必有 D|disc K|^{3/2}≥p^{3−o(1)}。全有理点在固定 K 上导子至少 p^{7/3−o(1)}，密度一时至少 p^{3−o(1)}。
 
 变化 K 时新的整点判据允许两个判别式同时增长。固定 K 时仍须排除任意大导子及根号错误的分支。 考察非交换二挠标准表示对普通二次行失效时的限制，同时扩充其余辅助层的角均方。
