@@ -28,7 +28,7 @@ function actualNeutral(t,nodes=768){
  }
  const neutral=initial(groove.straight+groove.bend).x/2,ref=closed.makeClosedHuReference(groove,initial,nodes,.94);
  const props={uniform:true,similarity:false,neutralOrigin:neutral};
- return {base:groove,neutral,ref,start:closed.makeFullyRollingHuMovie(groove,initial,ref,0,props),film:closed.makeFullyRollingHuMovie(groove,initial,ref,.48*t,props)};
+ return {base:groove,neutral,ref,section:initial,start:closed.makeFullyRollingHuMovie(groove,initial,ref,0,props),film:closed.makeFullyRollingHuMovie(groove,initial,ref,.48*t,props)};
 }
 function prove(){
  const g=geometry(100,0,true);
