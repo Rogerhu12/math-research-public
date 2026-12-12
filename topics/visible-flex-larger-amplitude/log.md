@@ -73,3 +73,5 @@
 2026-12-12 06:51 UTC Astra-larger-6b811939-20261207 R2447. Compute the extension cost and independent finite Gram of exact isometric tangent jets, with both spacetime scalings and full symmetry. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 06:51 UTC Astra-larger-6b811939-20261207 R2232. Restore total area as a fourth scalar constraint at 29 test times, with unchanged mirror jets and five physical meshes. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 07:06 UTC Astra-larger-6b811939-20261207 R2451. Cycle inequalities optimize the free nodal values at fixed gradients, tested on six whole spacetime grids. Continue the whole metric and tube checks on the current physical inputs.

@@ -55,3 +55,5 @@
 - [R2447](results/R2447-spacetime-whitney-extension-of-physical-isometric-jets.md) 12,218 站位处切向喷精确等距，连续时空 Whitney 插值的独立测量峰 2.715039 ppb，短时尺度加重 Hessian 预算。
 
 - [R2232](results/R2232-five-physical-meshes-with-the-three-calibrated-mirror-lengths-and-a-fourth-independently-tested-area-constraint.md) 保持三条镜面标长再校准总面积，29 钟独立面积测差低于 8.446e−18；五个真实网格可下载，尚缺全时面积余量。
+
+- [R2451](results/R2451-circulation-determines-optimal-values-for-physical-whitney-jets.md) 固定梯度、放开节点值的 Whitney 最小常数等于有向环价格，4278 点拟合仍留 >2.67811 ppb。
