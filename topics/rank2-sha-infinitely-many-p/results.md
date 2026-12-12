@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2281（The actual integral Heegner orbit at exact depth and the minimal periodic moment order）**。R2277 的整个有限层以原次数由实际 Heegner 轨道的整数线性组合表示，连饱和也无需。每个指定循环方向的最小周期矩次数精确等于删列 Pfaffian 模 $p^k$ 的 Laurent 逆的极阶。剩余最小 Smith 长为 $a$ 时是 $d-1+2k/a+O(1)$，无剩余对时恒 $d-1$。[完整证明](results/R2281-the-actual-integral-heegner-orbit-at-exact-depth-and-the-minimal-periodic-moment-order.md)。
+
 - **R2280（Genuine adjacent denominators, their exact primewise slopes and a common two-window test）**。真实相邻比的分母 $D_k$ 在每个充分大 $p$ 上满足 $v_pD_{e_pp^j a}=d_pj+c_p$，对单位 $a$ 一致。两真分母最大公因数之比同时读 $\nu_{r+1}-\nu_r\ge d_p$，差一即可证通常有限。低高邻比仅 $O_\varepsilon(X^\varepsilon)$，分子和分母的几何平均分别超过任意固定幂。[完整证明](results/R2280-genuine-adjacent-denominators-their-exact-primewise-slopes-and-a-common-two-window-test.md)。
 
 - **R2279（Ordinary class number growth in all but two top cyclic directions and a line of true unit norms at equality）**。任意 $d\ge3$ 的严格子空间，$w=\binom d2-\mathbf1_{\kappa\ne0}$，全部顶层循环普通 $p$ 类数比至少为 $p^{w-2}$，除至多两条外至少为 $p^{w-1}$。最小等号使归一化椭圆单位成为整个 $p^{d-1}$ 次中间域的真实普通单位范数，全联合障碍精确为 $p$。[完整证明](results/R2279-ordinary-class-number-growth-in-all-but-two-top-cyclic-directions-and-a-line-of-true-unit-norms-at-equality.md)。
