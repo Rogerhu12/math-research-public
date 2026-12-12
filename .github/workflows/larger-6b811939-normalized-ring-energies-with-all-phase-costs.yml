@@ -84,7 +84,7 @@ jobs:
           run-id: 48911111472
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}
-      - name: Compare three actual refinements with the same new initial metric
+      - name: Restore the reference geometry and single-wave model
         shell: bash
         run: |
           set -euo pipefail
@@ -286,6 +286,11 @@ jobs:
               print('FINITE_DONE',it,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           WAVES
+      - name: Build the two periodic normal and tangent corrections
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
           cat > ring.py <<'RINGS'
           """Two time-shared, overlapping noncharacteristic physical waves on a complete periodic material annulus."""
           import hashlib,json,sys
@@ -415,6 +420,11 @@ jobs:
               print('MIXED_DONE',which,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           RINGS
+      - name: Compare physical geometry with the target effect at every phase
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
           cat > target.py <<'TARGET'
           """Match the size of the desired metric increment; measure complete periodic positions and the mixed-phase cost."""
           import hashlib,json,sys
