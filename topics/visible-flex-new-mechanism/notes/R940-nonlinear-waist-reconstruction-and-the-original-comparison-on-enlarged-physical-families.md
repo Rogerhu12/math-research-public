@@ -274,3 +274,24 @@ Apply [positive reconstruction](../results/R940-a-positive-reconstruction-of-all
 |48051|1152|0.00216544076|0.00216559643|1.00002808|1.00005931|0.0743945981|0.0551166856|0.995993058|
 
 On the last grid at the largest N the modified tensor and focal maximum samples are at $(t,v,\phi)=(0.181750509, 0.127954830, 0.120937710)$ and $(0.375866380, 0.0475999600, 0.372443220)$. The modified focal ratio remains above one. The smaller ordinary grid on 85 intervals would miss the issue. In particular the new test does not certify the parent. These calculations use floating point and finite spatial grids.
+
+## Knot insertion at fixed time and fixed central metric for the positive parameter spline
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/484363a43b64a32fda7d3f1e2415576e3effadc1/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/484363a43b64a32fda7d3f1e2415576e3effadc1/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48909893684. Rescale each half-clock from $[0,18]$ to $[0,36]$, doubling all existing internal knots. Insert the missing integer knots in $2,\ldots,34$, including those inside the two long end spans. This is exact for the whole parameter vector by the B-spline refinement identity. Recomputing all nonlinear geometric data therefore starts at the same physical path. The largest observed parameter discrepancy at 313 times was $8.89\cdot10^{-16}$ or less. Optimize the 36 independent noncentral rows with the central disk and polar product unchanged. Its stored middle-row drift is zero. The input sampled training maximum and focal ratio were .002329863 and 1.043975, respectively.
+
+Input annulus/half-1.npz SHA-256 05ff3726dc3a4a170cfe73f7d020141080b704c096607bdbf01525aa52628e2a from archive 16587049759 SHA-256 6afb6828db8c25490d851baea485fc858b4f7f8672df0c30b00b7d1a64dc1b4b. archive 16589124654 SHA-256 0d8272b8198c2856c6b4558ff7ee44c0457235bf3ac8eadf524a109435cd1221. half-0.npz SHA-256 e136ff5b2234fb6c5a7833755bec1b631428c1bb317b316c0b466f07c9968b3f. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|336|0.00336334068|0.973328708|0.119975902|1.49352060|
+|2|375|0.00262404816|0.973328708|0.119914097|1.49337619|
+|3|308|0.00219793735|0.973328708|0.119921665|1.49321272|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|289|0.00231970886|0.996527778, 0.0598550910, 1.35910131|1.00234316|1.49321273|0.898163058|0.883677865|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0841877100, 1.30417837, 1.00000000)$. The minimum divided vertical speed is 0.0817252694, the minimum divided area is 0.381767834 and the minimum sampled cylinder margin is 0.109651321. 
+The maximum over the local best relative directional differences is 3.49739e-9. The last finite free-comparison window is 0.00206782530 to 0.00206784530, with active pair sampled at 0.000000 and 1.000000. The source sets the focal radius to .29878. The independent focal sample still exceeds one and the largest independent tensor sample occurs very near the end. Relative to the earlier independent .00232987 the decrease is small. This single time refinement gives no convergence evidence at the requested tolerance.
