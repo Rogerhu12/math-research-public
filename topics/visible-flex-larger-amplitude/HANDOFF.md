@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b96e6929d2414615c937c5960a60e8b8a9cd1701
+Latest README comparison: e7420eb13c87f56bdd4f345011b8e09e4cc6aa5a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/14f3fd3bcf23c7b7fdf700f4c4922f26cc946395/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -57,3 +57,5 @@ Latest README comparison: b96e6929d2414615c937c5960a60e8b8a9cd1701
 [R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 双波允许近似渐近坐标。给出 h=1/20000 的显式充分条件，余项全谱 <4.002×10⁻¹²，主曲率 <3.006，位移代价 <5.001×10⁻⁹。实际基面和振幅须另验。
 
 [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) R2151 同一物理球与同一初度量的全时全域谱误差严格 <7.400849 ppb。1,788 个时空块全部通过，三段盘界均 <4.286 ppb。
+
+[R2152](results/R2152-a-signed-radial-darboux-integral-controls-the-physical-polar-metric.md) 固定 R2151 可作高度图的盘，发展后径向度量恒等，其余两项由 Darboux 缺陷的一阶带符号径向积分控制，包含极点。

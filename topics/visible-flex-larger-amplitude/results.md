@@ -39,3 +39,5 @@
 - [R2242](results/R2242-a-finite-scale-metric-and-curvature-test-for-double-waves.md) 双波允许近似渐近坐标。给出 h=1/20000 的显式充分条件，余项全谱 <4.002×10⁻¹²，主曲率 <3.006，位移代价 <5.001×10⁻⁹。实际基面和振幅须另验。
 
 - [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) R2151 同一物理球与同一初度量的全时全域谱误差严格 <7.400849 ppb。1,788 个时空块全部通过，三段盘界均 <4.286 ppb。
+
+- [R2152](results/R2152-a-signed-radial-darboux-integral-controls-the-physical-polar-metric.md) 固定 R2151 可作高度图的盘，发展后径向度量恒等，其余两项由 Darboux 缺陷的一阶带符号径向积分控制，包含极点。
