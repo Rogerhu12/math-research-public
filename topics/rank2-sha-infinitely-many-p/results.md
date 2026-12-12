@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2726（Near-full orders after deleting one fixed rational pair and an exact cancellation with positive root number）**。给定 $M,\epsilon,\eta$，某固定 $-1$ 子进度与一对固定有理标记，在相对上密度至少 $1-\eta$ 的 $q$ 上，被删一对和其余全部原项的张量阶都至少 $q^{1-\epsilon}$。正号秩四曲线 $234446\mathrm a1$ 在 $q\equiv-1\bmod420$ 上可使两量严格相消。[完整证明](results/R2726-near-full-orders-after-deleting-one-fixed-rational-pair-and-an-exact-cancellation-with-positive-root-number.md)。
+
 - **R2725（A single integral scalar for all silent modular-symbol quadratics and the actual Poincaré regulator）**。固定 $389\mathrm a1$ 的普通非异常大素 $p$，所有静默素导子的原二阶模符号皆为同一个整标量 $\gamma_p$ 乘真实点调节子与显式因子。任意多静默导子的混合式共用此标量，其赋值恰为整个通常主部的长度，允许为无穷。[完整证明](results/R2725-a-single-integral-scalar-for-all-silent-modular-symbol-quadratics-and-the-actual-poincare-regulator.md)。
 
 - **R2724（One global CM divisor tensor whose toric reduction recovers the split Brandt product）**。取 $K$ 分裂而在固定第二虚二次域惰的 $q$，在切换 Jacobian 上用该第二域的 CM 点构成一枚全局除子张量。导子均 $\ll q$，局部落连通分量，环面特征读出分裂 Brandt 乘积在 $n=\gcd(q-1,q+1+a_q(B))_{(6)'}$ 上的张量。[完整证明](results/R2724-one-global-cm-divisor-tensor-whose-toric-reduction-recovers-the-split-brandt-product.md)。
