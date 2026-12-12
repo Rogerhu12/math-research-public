@@ -100,3 +100,18 @@ $$
 Thus the left side of (1) exceeds its right side by **more than $.10394567340$** at the required terminal radius. This excludes a completion for either orientation and every topology. The stations on the edge also apply to any surface attaching with continuous tangent plane there. By continuity the strict inequalities survive moving the selected stations slightly into the interior of the same strip. The proof does not require that an individual cross-sign pair fail.
 
 The [interval calculation](../scripts/r940_compare_the_two_signed_center_variances_on_the_changed_screw_before_any_closure.js) uses the authenticated original geometry blob; run it from the checkout at **c44ba6659c6b9595550372e3faa6a94252c5a3cc**. Individual same-time marked motions and intrinsic isometry of the open screw retain their original statements.
+
+## Both center families must admit one normal through a spatial probe
+
+At a spatial probe $x$, retain any exterior centers with $u_i=c_i^+-x$, and any interior centers with $u_i=x-c_i^-$. Use at least one of each sign, and retain only those with $q_i=4R^2-|u_i|^2>0$. A closed realization forces $x$ into its true two-sided open tube. Its two actual centers on the normal through $x$ have the form $x-aN$ and $x+bN$ with $a+b=2R$, $a,b>0$, and the same unit $N$. Opposite-center separation gives, respectively,
+$$
+ a\ \text{or}\ b\ \ge H_i(u_i\cdot N),\qquad H_i(z)=\sqrt{z^2+q_i}-z .
+$$
+Thus the sum of the maxima of $H_i$ in the two sign groups, minimized over the closed unit ball of possible vectors, cannot exceed $2R$. The minimization is convex. For any probabilities $p_i$ summing to one **within each group**, and for any $v_i\in[0,2]$, this implies the elementary finite condition
+$$
+ \sum_i p_i\sqrt{q_i v_i(2-v_i)}
+ -\left|\sum_i p_i v_i u_i\right| \ \le 2R ,
+$$
+with both sums extending over both sign groups. Indeed $H_i(z)\ge -v_i z+\sqrt{q_iv_i(2-v_i)}$ by Cauchy–Schwarz. The second sum pays the worst normal once across all feet. All coordinates of the probe and all weights may be chosen rationally after a strict numerical separation.
+
+The [three-variable probe solver](../scripts/r940_price_one_common_normal_at_a_spatial_probe_of_two_signed_rolling_center_clouds.js) minimizes a smoothed version and returns the active groups and slopes. Rounded probabilities must be normalized separately on each side and the last displayed expression re-evaluated on the real enclosed physical centers before it certifies a violation. Both the second-moment test and this directional test are necessary for a closed completion. An independent global condition is that every prescribed exterior center must belong to the unbounded component of the complement of all prescribed interior open $2R$ balls: the full exterior deep region is connected by normal retraction and avoids all those balls.
