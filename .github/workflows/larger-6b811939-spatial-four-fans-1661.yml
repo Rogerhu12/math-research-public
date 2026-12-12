@@ -511,7 +511,7 @@ jobs:
               y,J,idx,_,_,_=geo(jets(coeff,dr,qx+dq),idx);P=inv(J)
               if P is None:return dict(seed=[r,q],reason='singular')
               P=[[v.mid() for v in row] for row in P];v=[A.dot(x,y) for x in P]
-              for m in (67,58,50,42,34,26):
+              for m in (26,34,42,50,58,67):
                   rad=arb(2)**-m
                   if A.abssup(dr)+rad>margin:continue
                   st=dr+arb(0,rad);sb=qx+dq+arb(0,rad)
@@ -533,152 +533,263 @@ jobs:
           if __name__=='__main__':run(int(sys.argv[1]))
           GODRON
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-      - name: Certify complete true finite disks by the signed native fourth derivative and projected Hessian
+      - name: Evaluate complete finite physical disks with signed centered native two-jets
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           cat > exactdisk.py <<'EXACTDISK'
-          """Directed finite-width logarithmic patch bounds on the immutable material polar jets."""
+          """Centered true native two-jets on finite exact isometric godron disks and logarithmic C2 transition annuli."""
           from pathlib import Path
-          import sys,json,hashlib
-          from math import comb,factorial
-          from itertools import product
+          import json,hashlib,sys
           import numpy as np
-          from flint import arb
-          import cap_read as A
           import godron as G
-          ex=A.ex
-          sup=lambda z:abs(z).upper()
-          def high(*a):
-              v=a[0].upper()
-              for x in a[1:]:v=((v+x.upper()+abs(v-x.upper()))/2).upper()
-              return v
-          def mat(A,B):return [[sum((u*v for u,v in zip(row,col)),arb(0)) for col in zip(*B)] for row in A]
-          def tran(A):return list(map(list,zip(*A)))
-          def gram(A):return mat(A,tran(A))
-          def norm(v):return sum((sup(x)**2 for x in v),arb(0)).sqrt()
-          def op(a):
-              m=(a[0][0]+a[1][1])/2;d=(a[0][0]-a[1][1])/2
-              return (sup(m)+(sup(d)**2+sup(a[0][1])**2).sqrt()).upper()
-          def delta(A,B):return [[u-v for u,v in zip(x,y)] for x,y in zip(A,B)]
-          def inv2(a):
-              h=a[0][0]*a[1][1]-a[0][1]*a[1][0];assert h>0
-              return [[a[1][1]/h,-a[0][1]/h],[-a[1][0]/h,a[0][0]/h]]
-          def chol_inv(g):
-              x=g[0][0].sqrt();y=g[0][1]/x;z=(g[1][1]-y*y).sqrt()
-              return [[1/x,arb(0)],[-y/(x*z),1/z]]
-          def native(coeff,dr,q):
-              out={(i,j):[arb(0)]*3 for i in range(6) for j in range(6-i)}
-              for (h,m),p in coeff.items():
-                  cs=(m*q).cos();sn=(m*q).sin()
-                  trig=(cs,-sn,-cs,sn,cs,-sn) if h!=1 else (sn,cs,-sn,-cs,sn,cs)
-                  for i in range(6):
-                      z=A.horner([v*(factorial(k)//factorial(k-i)) for k,v in enumerate(p) if k>=i],dr)
-                      for j in range(6-i):out[i,j][h]+=z*(m**j)*trig[j]
-              return out
-          def xx(j,W,ids,world=None,rr=0,qq=0):
-              z=[arb(0)]*3
-              for dirs in product((0,1),repeat=len(ids)):
-                  p=arb(1)
-                  for a,b in zip(ids,dirs):p*=W[a][b]
-                  k=sum(dirs);term=j[rr+len(dirs)-k,qq+k];z=[x+p*y for x,y in zip(z,term)]
-              return [A.dot(row,z) for row in world] if world is not None else z
-          def allh(j,W,w,n):return [xx(j,W,ids,w) for ids in product((0,1),repeat=n)]
-          def ff(v,coordinates):return norm([p[i] for p in v for i in coordinates]).upper()
-          def center(raw0,rawt,t,r,q):
-              c0,mg0=A.node_data(0.,r,raw0);ct,mgt=A.node_data(t,r,rawt);mg=ex(min(mg0,mgt))
-              J=[native(z,arb(0),ex(q)) for z in (c0,ct)];j0=[J[0][1,0],J[0][0,1]];W=chol_inv(gram(j0))
-              xs=[mat(W,[j[1,0],j[0,1]]) for j in J];g=gram(xs[1]);I=[[arb(int(i==j)) for j in range(2)] for i in range(2)]
-              d=(g[0][0]*g[1][1]-g[0][1]**2).sqrt();k=(g[0][0]+g[1][1]+2*d).sqrt()
-              s=[[(g[i][j]+d*I[i][j])/k for j in range(2)] for i in range(2)];si=inv2(s)
-              worlds=[]
-              for x in (xs[0],mat(si,xs[1])):
-                  n=A.cross(*x);n=[v/A.dot(n,n).sqrt() for v in n];worlds.append([*x,n])
-              h=[allh(j,W,w,2) for j,w in zip(J,worlds)]
-              B=[[[row[i*2+k][2] for k in range(2)] for i in range(2)] for row in h]
-              kt=op(mat(mat(si,B[1]),si));k0=op(B[0])
-              tau=op(delta(s,I));smin=(1-tau).lower();smax=(1+tau).upper();assert smin>.99
-              mix=high(kt,k0)*(1+tau*tau/(4*smin))
-              grnorm=[norm([row[k] for row in W]) for k in range(2)]
-              return dict(C=[c0,ct],J=J,W=W,world=worlds,tau=tau,mix=mix,H0=h,smin=smin,smax=smax,
-                          axes=grnorm,gap=mg,cap=(mg*ex(.80)/grnorm[0]).lower(),k0=k0,kt=kt)
-          def metric_der(js,W,i,j):
-              def entry(jets,a,b):
-                  z=arb(0)
-                  for c in range(i+1):
-                      for d in range(j+1):
-                          x=xx(jets,W,(a,),rr=c,qq=d);y=xx(jets,W,(b,),rr=i-c,qq=j-d)
-                          z+=comb(i,c)*comb(j,d)*A.dot(x,y)
-                  return z
-              return [[entry(js[1],a,b)-entry(js[0],a,b) for b in range(2)] for a in range(2)]
-          def ingredients(data,r,q,R):
-              W=data['W'];du,dv=[R*z for z in data['axes']];assert du<data['gap']
-              J=[native(c,arb(0,du),ex(q)+arb(0,dv)) for c in data['C']]
-              ed=arb(0)
-              for k in range(5):
-                  for i in range(k+1):
-                      j=k-i;D=metric_der(data['J'] if k<4 else J,W,i,j)
-                      ed+=op(D)*du**i*dv**j/(factorial(i)*factorial(j))
-              h=[allh(j,W,w,2) for j,w in zip(J,data['world'])]
-              d=[[u-v for u,v in zip(p,q)] for p,q in zip(h[0],h[1])]
-              dh=ff(d,range(3));dt=ff(d,(0,1));dn=ff(d,(2,))
-              H=high(*(ff(z,range(3)) for z in h));HN=high(*(ff(z,(2,)) for z in h))
-              H3=high(*(ff(allh(j,W,w,3),range(3)) for j,w in zip(J,data['world'])))
-              return ed,dh,dt,dn,H,HN,H3
-          def price(data,R,L,geom):
-              ed,dh,dt,dn,H,HN,H3=geom
-              tau,sm,sM=data['tau'],data['smin'],data['smax']
-              # All entries are upper bounds, with R and L exact dyadics or exact integers.
-              v=arb(15)/(8*L);a=10/(arb(3).sqrt()*L**2)+v
-              b=H*R+v*(tau+dh*R/2);assert b<sm and H*R<1
-              N=(HN+v*dn/2)/(sm-b)
-              D=tau+dh*R;V=tau+dh*R/2
-              U=(sM+H*R)*(tau+dt*R/2)+HN*dn*R*R/2
-              base=ed/(1-H*R)**2
-              E=base+(D*D/4+2*v*U+v*v*V*V)/(1-H*R)**2
-              HB=H3*R+N*R*H+2*v*(dn+N*D)+a*(dn/2+N*V)
-              K=(data['mix']+HB/sm**2)/(1-b/sm)**2
-              ri=R*(-L).exp()
-              return dict(outer=A.hi(R),inner_intrinsic_lower=A.low(ri*(1-H*R)),length_log=A.hi(L),
-                          gram_ppb=A.hi(arb(10)**9*E),old_gram_ppb=A.hi(arb(10)**9*base),curvature=A.hi(K),
-                          normal_second_change=A.hi(dn),tangential_second_change=A.hi(dt),
-                          moving_normal_slope=A.hi(N),true_displacement_upper=A.hi(R*V),margin=A.low(sm-b))
+          import cap_read as A
+          import material as M
+          def trans(x):return np.swapaxes(x,-1,-2)
+          def mm(x):return x@trans(x)
+          def symbolic(t,raw,r,q):
+              c,margin=A.node_data(t,r,raw)
+              sz=max(map(len,c.values()));modes=1+max(k[1] for k in c)
+              a=np.zeros((sz,modes,3),complex)
+              for (axis,m),p in c.items():
+                  a[:len(p),m,axis]=[float(x) for x in p]
+                  if axis==1:a[:,m,axis]*=-1j
+              m=np.arange(modes)
+              a*=np.exp(1j*m*q)[None,:,None]
+              assert np.isfinite(a).all()
+              return a,float(margin)
+          def trimmed(a,dr):
+              d=np.arange(len(a));pt=np.max(abs(a),axis=(1,2))
+              # Bound all omitted position, first and second derivative entries, at the largest radius used.
+              scale=d.astype(float)**2+1
+              tail=pt*dr**np.maximum(d-2,0)*scale*(1+a.shape[1])**3
+              k=np.flatnonzero(tail>1.e-24)
+              stop=min(len(a),max(7,1+int(k.max(initial=0))))
+              assert tail[stop:].sum()<1.e-20
+              return a[:stop]
+          def matrixpoly(u,a):
+              b=u[:,None]**np.arange(len(a))[None,:]
+              return (b@a.reshape(len(a),-1)).reshape((len(u),)+a.shape[1:])
+          def jets(a,z,W):
+              delta=z@W;dr,dq=delta.T;m=np.arange(a.shape[1]);fac=1j*m
+              e=np.exp(1j*dq[:,None]*m);em=np.expm1(1j*dq[:,None]*m)
+              deg=np.arange(len(a));c=a[0]
+              A0=matrixpoly(dr,a[1:])*dr[:,None,None];P0=c+A0
+              P1=matrixpoly(dr,a[1:]*deg[1:,None,None])
+              P2=matrixpoly(dr,a[2:]*(deg[2:]*(deg[2:]-1))[:,None,None])
+              def ev(ex,co):return np.einsum('nm,nmc->nc',ex,co).real
+              dF=ev(e,A0)+(em@c).real
+              J=np.stack((ev(e,P1),ev(e*fac,P0)),axis=1)
+              rr=ev(e,P2);rq=ev(e*fac,P1);qq=ev(e*fac**2,P0)
+              H=np.stack((rr,rq,rq,qq),axis=1).reshape(-1,2,2,3)
+              return dF,W@J,np.einsum('ij,njkc,lk->nilc',W,H,W)
+          def orth(J):
+              n=np.cross(J[:,0],J[:,1]);return n/np.linalg.norm(n,axis=1,keepdims=True)
+          def shape(J,H):
+              n=orth(J);b=np.einsum('nc,nijc->nij',n,H);g=mm(J)
+              w=np.linalg.inv(np.linalg.cholesky(g));return M.spec(w@b@trans(w)),b
+          def frame(raw0,rawt,r,q,t):
+              a,c=symbolic(0.,raw0,r,q);b,other_margin=symbolic(t,rawt,r,q)
+              z=np.zeros((1,2));I=np.eye(2);J=jets(a[:6],z,I)[1][0]
+              W=np.linalg.inv(np.linalg.cholesky(J@J.T))
+              n=np.linalg.norm(W[:,0]);out=.80*min(c,other_margin)/n
+              assert out>0.
+              a=trimmed(a,out*n);b=trimmed(b,out*n)
+              _,j0,h0=jets(a,z,W);_,j,h=jets(b,z,W)
+              ew,ov=np.linalg.eigh(mm(j)[0]);S=(ov*np.sqrt(ew)[None,:])@ov.T
+              U=np.linalg.solve(S,j[0]);Q0=np.vstack((j0[0],orth(j0)[0]))
+              Qt=np.vstack((U,orth(j)[0]));Rot=Q0.T@Qt
+              # Enforce an exact binary64 rotation to the precision of an SVD.
+              A1,_,A2=np.linalg.svd(Rot);Rot=A1@A2
+              assert np.linalg.det(Rot)>.9999999999 and np.max(abs(Rot.T@Rot-I3))<2.e-14
+              k0,B0=shape(j0@Rot,h0@Rot);kt,Bt=shape(j,h)
+              angles=2*np.pi*np.arange(720)/720
+              v=np.stack((np.cos(angles),np.sin(angles)),axis=1);km=0.
+              for u in np.linspace(0.,1.,101):
+                  G1=u*np.eye(2)+(1-u)*S
+                  bv=u*B0[0]+(1-u)*Bt[0]
+                  km=max(km,float(np.max(abs(np.sum((v@bv)*v,axis=1))/np.sum((v@G1)**2,axis=1))))
+              info=dict(gram_ppb=float(max(abs(ew-1))*1e9),reference_k=float(k0[0]),current_k=float(kt[0]),
+                        central_signed_mix_max=km,shape_change=float(M.spec(Bt-B0)[0]),
+                        chart_radial_factor=n,native_knot_clearance=min(c,other_margin),native_degree=[len(a),len(b)])
+              return a,b,Rot,W,out,info
+          I3=np.eye(3)
+          def make_samples(outer,L,level):
+              nr,na,off=((49,64,.427),(76,101,.712))[level]
+              h=np.unique(np.r_[0.,.125,.25,.5,.75,.875,1.,(np.arange(nr)+off)/nr])
+              # h=0 is the outer radius and h=1 is the core boundary. Add positive-radius exact-core and outside witnesses.
+              h=np.r_[-.005,h,1.02];r=outer*np.exp(-h*L)
+              angles=2*np.pi*(np.arange(na)+off)/na
+              u=np.tile(np.stack((np.cos(angles),np.sin(angles)),axis=1),(len(r),1))
+              h=np.repeat(h,na);r=np.repeat(r,na);return h,r,u,r[:,None]*u
+          def price(a,b,R,W,outer,L,level):
+              h,r,v,z=make_samples(outer,L,level);old,j0,h0=jets(a,z,W);f,jt,ht=jets(b,z,W)
+              old=old@R;j0=j0@R;h0=h0@R;delta=old-f;D=j0-jt;dH=h0-ht
+              w,dw,ddw=M.flat(h);wr=-dw/(L*r);wrr=(ddw/L**2+dw/L)/r**2
+              vv=v[:,:,None]*v[:,None,:];grad=wr[:,None]*v
+              hs=wrr[:,None,None]*vv+(wr/r)[:,None,None]*(np.eye(2)-vv)
+              jj=jt+w[:,None,None]*D+grad[:,:,None]*delta[:,None,:]
+              # The potentially large tangent part of the blend Hessian is never constructed.
+              n=orth(jj);bs=np.einsum('nc,nijc->nij',n,ht+w[:,None,None,None]*dH)
+              dn=np.einsum('nc,nic->ni',n,D);v2=np.einsum('nc,nc->n',n,delta)
+              bs+=grad[:,:,None]*dn[:,None,:]+dn[:,:,None]*grad[:,None,:]+v2[:,None,None]*hs
+              g=mm(jj);g0=mm(j0);wt=np.linalg.inv(np.linalg.cholesky(g));w0=np.linalg.inv(np.linalg.cholesky(g0))
+              e=M.spec(w0@(g-g0)@trans(w0))*1e9
+              e0=M.spec(w0@(mm(jt)-g0)@trans(w0))*1e9
+              kap=M.spec(wt@bs@trans(wt));kt=shape(jt,ht)[0]
+              moved=np.linalg.norm(delta,axis=1)*w
+              mask0=h>=1.;mask1=(h>=0.)&(h<=1.)
+              ir=int(np.argmax(e*mask1));ik=int(np.argmax(kap*mask1))
+              return dict(outer=outer,core=outer*np.exp(-L),L=L,level=level,old=float(e0[mask1].max()),
+                          gram=float(e[mask1].max()),core_gram=float(e[mask0].max()),curvature=float(kap[mask1].max()),
+                          old_curvature=float(kt[mask1].max()),move=float(moved.max()),peak_log_fractions=[float(h[ir]),float(h[ik])])
           def run(part):
               t=(5/256,.31640625,.443359375,.703125,1.)[part];raw,_,_=A.setup_body([0.,t]);rows=[]
               for i,clk in enumerate((0.,t)):
                   cs,summary=G.candidates(clk,206)
                   for rr,qq,ss in cs:
                       proof=G.price(clk,raw[i],rr,qq)
-                      if 'contraction' not in proof:
-                          rows.append(dict(clock=clk,seed=[rr,qq],unresolved=proof));continue
-                      r,q=proof['r_mid'],proof['q_mid'];z=center(*raw,t,r,q)
-                      wd=ex(proof['box_radius']+2*max(abs(np.spacing(r)),abs(np.spacing(q))))
-                      # Both segment endpoints are within this whitened material distance of the binary64 center.
-                      xi=mat(inv2(z['W']),[[arb(1),arb(0)],[arb(0),arb(1)]])
-                      err=wd*norm([abs(xi[0][j])+abs(xi[1][j]) for j in range(2)])
-                      report=[];cap=A.low(z['cap'])
-                      for k in range(8,26):
-                          R=arb(2)**-k
-                          if not R<cap:continue
-                          geom=ingredients(z,r,q,R)
-                          for m in (2,4,8,12,18):
-                              node=price(z,R,arb(m),geom);node['contains_true_tangency']=bool(R*(-arb(m)).exp()>err)
-                              report.append(node)
-                          if report and report[-1]['gram_ppb']<.011 and report[-1]['curvature']<3.02295:break
-                      top=[u for u in report if u['contains_true_tangency'] and u['curvature']<3.02295]
-                      best=[max([v for v in top if v['gram_ppb']<e],key=lambda v:v['inner_intrinsic_lower'],default=None)
-                            for e in (.01,.03,.1,.3,1.,3.,7.4)]
-                      row=dict(time=t,source=clk,r=r,q=q,tangency_chart_uncertainty=A.hi(err),central_mix=A.hi(z['mix']),
-                               central_k=[A.hi(z['k0']),A.hi(z['kt'])],central_tangent_mismatch=A.hi(z['tau']),radial_clearance=A.low(z['gap']),
-                               best_core_by_gram=best,certificates=report)
-                      rows.append(row);print('CERTIFIED_TANGENCY_PATCH',part,clk,r,q,'mix',row['central_mix'],'best',json.dumps(best),flush=True)
-              p=Path('strict-tangency-disks-%d.json'%part);p.write_text(json.dumps(dict(t=t,rows=rows),allow_nan=False))
-              print('STRICT_DISKS_END',part,t,len(rows),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+                      r,q=(proof['r_mid'],proof['q_mid']) if 'contraction' in proof else (rr,qq)
+                      a,b,R,W,cap,info=frame(raw[0],raw[1],r,q,t)
+                      # Every radius, including the outside test row, stays in the native cell.
+                      best=[];allrows=[]
+                      for size in (1.,.25,.0625,.015625):
+                          out=.91*size*cap
+                          for ratio in (1.4,2.5,4.,6.,9.,12.):
+                              if out*np.exp(-ratio)<3.e-11:continue
+                              u=price(a,b,R,W,out,ratio,0);allrows.append(u)
+                          choices=[z for z in allrows if z['outer']==out]
+                          if not choices:continue
+                          for v in (min(choices,key=lambda v:v['gram']),
+                                    min(choices,key=lambda v:(max(v['curvature']-3.02295,0.),max(v['gram']-1.05*v['old'],0.),-v['core'])),
+                                    min(choices,key=lambda v:v['curvature'])):
+                              if any(z['outer']==out and z['L']==v['L'] for z in best):continue
+                              best.append(price(a,b,R,W,out,v['L'],1))
+                      row=dict(clock=clk,r=r,q=q,theta=ss,isolated=('contraction' in proof),max_radius=cap,centre=info,rough=allrows,independent=best)
+                      rows.append(row);print('EXACT_TANGENCY_CORE',part,clk,r,q,json.dumps(info),json.dumps(best),flush=True)
+              p=Path('exact-tangency-disk-%d.json'%part);p.write_text(json.dumps(dict(t=t,rows=rows),allow_nan=False))
+              print('EXACT_TANGENCY_DISKS_END',part,t,len(rows),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           EXACTDISK
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
-          python -u exactdisk.py ${{ matrix.part }}
+      - name: Optimize the finite material radial blend under the true signed curvature gate
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > optimaldisk.py <<'OPTIMALDISK'
+          """Optimize the true radial splice on one disk with exact angle-dependent first/second derivatives of its profile."""
+          from pathlib import Path
+          from math import comb
+          import sys,json,hashlib
+          import numpy as np
+          from scipy.optimize import linprog
+          import exactdisk as X
+          import cap_read as A
+          import godron as G
+          import material as M
+          def Bt(u,n):
+              return np.array([comb(n,i)*u**i*(1-u)**(n-i) for i in range(n+1)]).T
+          def functions(h,L,n):
+              u=np.clip(h,0.,1.);v=Bt(u,n);du=Bt(u,n-1)@(n*np.diff(np.eye(n+1),axis=0));dd=Bt(u,n-2)@(n*(n-1)*np.diff(np.eye(n+1),n=2,axis=0))
+              du[(h<=0)|(h>=1)]=0.;dd[(h<=0)|(h>=1)]=0.
+              return v,-du/L,dd/L**2
+          def initial(n):
+              b=np.array([0.,0.,0.,1.,1.,1.])
+              while len(b)<n+1:
+                  a=np.arange(1,len(b))/len(b);b=np.r_[b[0],a*b[:-1]+(1-a)*b[1:],b[-1]]
+              return b
+          def vv(z,q):return np.einsum('ni,nic->nc',q,z)
+          def hh(z,q,p):return np.einsum('ni,nijc,nj->nc',q,z,p)
+          def sample(a,b,R,W,outer,L,level,n):
+              h,r,v,x=X.make_samples(outer,L,level);w=np.stack((-v[:,1],v[:,0]),axis=1)
+              old,j0,h0=X.jets(a,x,W);f,jt,ht=X.jets(b,x,W);delta=(old@R-f)/r[:,None];j0=j0@R;h0=h0@R
+              D=j0-jt;Z=h0-ht;V,U=vv(jt,v),vv(jt,w);dv,dw=vv(D,v),vv(D,w)
+              T=np.stack((V,U),axis=1);T0=np.stack((vv(j0,v),vv(j0,w)),axis=1);df=np.stack((dv,dw),axis=1)
+              E=np.stack((delta,0.*delta),axis=1);mr=X.mm(T0);wh=np.linalg.inv(np.linalg.cholesky(mr))
+              def pair(A,B):
+                  e=A@X.trans(B);return e+X.trans(e)
+              def wt(e):return wh@e@X.trans(wh)*1e9
+              cs=np.array([wt(X.mm(T)-mr),wt(pair(T,df)),wt(pair(T,E)),wt(X.mm(df)),wt(pair(df,E)),wt(X.mm(E))])
+              sp=functions(h,L,n)
+              return dict(c=cs,sp=sp,h=h,r=r,v=V,u=U,D=delta,dv=dv,dw=dw,H=[hh(ht,v,v),hh(ht,v,w),hh(ht,w,w)],
+                          DeltaH=[hh(Z,v,v),hh(Z,v,w),hh(Z,w,w)],size=len(h))
+          def truth(d,coef,calc_cur=True):
+              a,b,c=[w@coef for w in d['sp']];K=d['c']
+              weights=(a,b,a*a,a*b,b*b)
+              E=K[0]+sum(w[:,None,None]*p for w,p in zip(weights,K[1:]));er=M.spec(E)
+              if not calc_cur:return E,er,None
+              r=d['r'];D=d['D'];v=d['v']+a[:,None]*d['dv']+b[:,None]*D;u=d['u']+a[:,None]*d['dw']
+              q=np.stack((v,u),axis=1);N=X.orth(q)
+              vv,vw,ww=[hh0+a[:,None]*dh for hh0,dh in zip(d['H'],d['DeltaH'])]
+              dot=lambda z:np.einsum('nc,nc->n',N,z)
+              nn=dot(D);hv=dot(vv)+(2*b*dot(d['dv'])+(c-b)*nn)/r;hm=dot(vw)+b*dot(d['dw'])/r;hw=dot(ww)+b*nn/r
+              B=np.stack((hv,hm,hm,hw),axis=1).reshape(-1,2,2);wh=np.linalg.inv(np.linalg.cholesky(X.mm(q)))
+              cur=M.spec(wh@B@X.trans(wh));return E,er,cur
+          def output(sets,coef):
+              E,e,k=truth(sets,coef);mask=(sets['h']>=0)&(sets['h']<=1);exact=sets['h']>=1
+              old=M.spec(sets['c'][0]);return dict(gram=float(e[mask].max()),old=float(old[mask].max()),cur=float(k[mask].max()),
+                  core_check=float(e[exact].max()),grad=float(max(abs(sets['sp'][1]@coef))),max_accel=float(max(abs(sets['sp'][2]@coef))))
+          def solve(d,z,cap):
+              free=np.arange(3,len(z)-3);dif=np.diff(np.eye(len(z)),axis=0)
+              for step in range(12):
+                  E,e,cur=truth(d,z);top=np.argsort(e)[-min(1050,len(e)):]
+                  ev,vec=np.linalg.eigh(E[top]);K=d['c'][:,top]
+                  x,dx,_=d['sp'];a=(x@z)[top];b=(dx@z)[top]
+                  ka=K[1]+2*a[:,None,None]*K[3]+b[:,None,None]*K[4]
+                  kb=K[2]+a[:,None,None]*K[4]+2*b[:,None,None]*K[5]
+                  mats=[];rhs=[]
+                  for j in (0,1):
+                      p=vec[:,:,j];pa=np.einsum('ni,nij,nj->n',p,ka,p);pb=np.einsum('ni,nij,nj->n',p,kb,p)
+                      grad=pa[:,None]*x[top][:,free]+pb[:,None]*dx[top][:,free]
+                      sg=np.where(ev[:,j]>=0,1.,-1.);mats.append(np.c_[sg[:,None]*grad,-np.ones(len(top))]);rhs.append(-abs(ev[:,j]))
+                  mats.append(np.c_[-dif[:,free],np.zeros(len(dif))]);rhs.append(dif@z)
+                  # Linearize the real curvature only on currently expensive samples. Recheck every accepted step on the entire fitting set.
+                  ci=np.flatnonzero(cur>cap-.1)
+                  if len(ci):
+                      ci=ci[np.argsort(cur[ci])[-min(380,len(ci)):]]
+                      def clip(d):
+                          return dict(c=d['c'][:,ci],sp=[v[ci] for v in d['sp']],h=d['h'][ci],r=d['r'][ci],size=len(ci),
+                                      **{k:d[k][ci] for k in ('v','u','D','dv','dw')},
+                                      H=[x[ci] for x in d['H']],DeltaH=[x[ci] for x in d['DeltaH']])
+                      small=clip(d);gc=[]
+                      for j in free:
+                          bump=z.copy();bump[j]+=1.e-5;gc.append((truth(small,bump)[2]-cur[ci])/1.e-5)
+                      mats.append(np.c_[np.asarray(gc).T,np.zeros(len(ci))]);rhs.append(np.maximum(cap-cur[ci],0.))
+                  stepcap=.27*.93**step;obj=np.r_[np.zeros(len(free)),1.]
+                  lp=linprog(obj,A_ub=np.concatenate(mats),b_ub=np.concatenate(rhs),bounds=[(-stepcap,stepcap)]*len(free)+[(0.,None)],method='highs')
+                  if not lp.success:break
+                  dz=np.zeros_like(z);dz[free]=lp.x[:-1];options=[]
+                  for frac in (1.,.75,.5,.25,.125,.0625,.03125,0.):
+                      nz=z+frac*dz
+                      if np.min(np.diff(nz))< -2.e-8:continue
+                      stats=output(d,nz);loss=(max(stats['cur']-cap,0.),stats['gram']);options.append((loss,-frac,nz,stats))
+                  if not options:break
+                  loss,neg,nz,stats=min(options,key=lambda v:(v[0],v[1]))
+                  if neg==0 or np.max(abs(z-nz))<2.e-6:break
+                  z=nz
+              return z
+          def run(part):
+              t=(5/256,.31640625,.443359375,.703125,1.)[part];raw,_,_=A.setup_body([0.,t]);rows=[]
+              for i,clk in enumerate((0.,t)):
+                  cs,summary=G.candidates(clk,206)
+                  for rr,qq,ss in cs:
+                      proof=G.price(clk,raw[i],rr,qq);r=proof.get('r_mid',rr);q=proof.get('q_mid',qq)
+                      a,b,Q,W,cap,info=X.frame(raw[0],raw[1],r,q,t)
+                      for scale in (1.,.125,.015625):
+                          outer=.91*scale*cap
+                          for L in (2.,4.,7.):
+                              n=11;rough=sample(a,b,Q,W,outer,L,0,n);held=sample(a,b,Q,W,outer,L,1,n)
+                              base=initial(n);z=solve(rough,base.copy(),3.02295);old=output(held,base);new=output(held,z)
+                              row=dict(src=clk,r=r,q=q,theta=ss,isolated=('contraction' in proof),outer=outer,core=outer*np.exp(-L),L=L,
+                                       coefficients=z.tolist(),baseline=old,independent=new,training=output(rough,z))
+                              rows.append(row);print('OPTIMAL_TANGENCY_CUTOFF',part,clk,outer,L,json.dumps(new),json.dumps(old),flush=True)
+              p=Path('tangency-optimal-'+str(part)+'.json');p.write_text(json.dumps(dict(t=t,rows=rows),allow_nan=False))
+              print('OPTIMAL_TANGENCY_END',part,t,len(rows),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          OPTIMALDISK
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+          python -u optimaldisk.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: strict-godron-disks-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/strict-tangency-disks-*
+          name: optimal-godron-disks-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/tangency-optimal-*
