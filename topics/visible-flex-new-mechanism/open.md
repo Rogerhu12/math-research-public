@@ -16,9 +16,7 @@
 
 [调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。 [五实盘共选十一阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#successive-projection-of-the-five-first-spans-with-a-full-return-to-their-original-caps) 带宽1/16谱1.12e−13、内焦.97572，回接焦1.06907。独立缩短二阶导数的回接。
 
-[三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。
-
-[联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。
+物理三次与邻时细分的旧数值见下方时钟记录。
 
 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。
 
@@ -32,15 +30,11 @@
 
 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。
 
-[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。 [十八次母盘的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inverse-autocorrelation-on-the-parent-degree-eighteen-motion) 管改.29887，1152阶修正焦1.00005931。用已修峰的实物复价。 [双峰修复后的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#all-four-positive-reconstruction-tests-on-the-corrected-degree-eighteen-motion) 48051材点，N=1152时谱.00195418、充分焦.990808，四检都过；尚缺空间包围。
-
-[全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。 [正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。
+[旧正三次、九段联解、角极限和正定恢复问题](notes/R940-earlier-questions-on-the-physical-clocks-before-the-five-disk-enclosure.md)。
 
 [五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。 [共同尺度及非线性改步](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonlinear-correction-of-the-three-relative-metric-entries-with-a-common-spatial-scale) 独网谱.00022708，内焦.98450但真腰1.06830。已在全腰保留边节点。
 
-[九段邻时联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-single-moving-central-metric-and-a-coupled-clock-across-both-shoulders) 289时谱.00341760，焦1.371降至1.0571仍越界，初半径过。按全函数细分加内点。 [十八次保中心双峰再解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-fixed-degree-eighteen-middle-disk-after-adding-both-actual-contact-neighborhoods) 325时谱.00195229，另61854材点整时估.00196157、焦.990064；检验正定恢复与离网峰。 [同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。
-
-[掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。 [对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。 [对角镜9135维联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#physical-disks-through-a-moving-diagonal-waist-harmonic) 中盘正弦.032时独谱.00066785、内网焦.99481，腰线本身1.05333越界。把边界代数约束入解。
+改变角模必须同验腰线二喷、整肩、极限两向度量与同刻材料签。
 
 整时直弦从联动新中心核全域，原中心的高模端点与正三次的整段加密各沿自己的冻结度量。变号腰查五个实姿及整条标记子午线，另用连续控制修复时间间隙。需同一族取得固定全度量整时谱≤1 ppm和冻结后加密、全域管及同刻双签。
 
