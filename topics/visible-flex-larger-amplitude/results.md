@@ -69,3 +69,5 @@
 - [R2252](results/R2252-two-sided-metric-certificates-on-the-entire-physical-r2200-shoulder-at-four-clocks.md) R2200 第四层四时刻整肩双边验证，末时刻 .53 至 .892138 ppb。
 
 - [R2543](results/R2543-removing-isolated-persistent-labels-from-continuous-time-material-estimates.md) 负曲率光滑片上孤立持续特征点仍有全时正则增益，需验实际零集。
+
+- [R2542](results/R2542-joint-time-weights-of-three-complete-spline-layers.md) 三层联合调权在中点附近可到 .0971 ppb，但四个输入在 .972 均超过 20 ppb。
