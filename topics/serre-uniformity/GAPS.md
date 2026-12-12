@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-quartic-inertia-at-all-cusps-and-removal-of-every-residual-radical-loss**](results/R2119-quartic-inertia-at-all-cusps-and-removal-of-every-residual-radical-loss.md) 已证明。对四次惯性的剩余主系列，在全部尖点将单位频率与高阶频率分开。前者对每个二次扭完全相同，后者的符号由两条实际整迹承担。因此若所有真极点在所选域均分裂，多域乘积界右端可删去 B 的全部附加因子。整点有 P²≤82944 S·4^{d−1}。
+
+对于多域在不同真极点有不同惰性符号的情形，还须对其采用不同的降层特征并保持公用的局部展开。
+
 [**R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster**](results/R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster.md) 已证明。设 S 为原 j 的非三倍正接触和 j−1728 的奇正接触在五以上的素数积。同一二次域的全部原 Cartan 层数值之积 P 在整点满足 P²≤82944 S。任意分母时，惰性真极点 q 直接给 2P≤q+1，全部分裂时每个极点只在右端添 (q+1)/2。多个不同域有共同的按秩计因子的乘积界。
 
 真极点大小与两组正接触的根基仍可随原点无界增长。尚须把这条界同降层后能删去的极点和真实有理点的算术联系起来。
