@@ -481,3 +481,5 @@
 - R940 已证明 [鞍相两号压力全尺度乘积下界](results/R940-the-product-of-the-two-focal-pressures-has-a-lower-bound-at-every-small-scale-on-the-saddle-phase.md) 另选仍双饱和的峰物，在a.e.鞍点对任δ>0，所有小r均有m₊m₋≥r^(6+δ)，各≥r^(4+δ)。长块版另论。
 
 - [A changed initial screw pitch after the four-center obstruction](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md) — Independent rational meridian, signed nonzero starting pitch, directed initial inward hull <8.654943 for budget 8.7 and actual endpoint discrepancies >2.73691813/2.95633733. Complete closure remains open.
+
+- R940 已证明 [七网与首短三次体积](results/R940-the-first-short-cubic-has-a-positive-volume-slope-and-seven-synchronized-meshes.md) 以s=72(1−t)≤.032887，体积增量>.07877518s，材差>.3000000059D₀，嵌入时无标>.0011217sD₀。中面无标>.0149872958D₀。
