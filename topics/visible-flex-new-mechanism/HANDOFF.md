@@ -2,15 +2,15 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9b781bd0eff8d46e8011a10a7a5c2ca31eb38e2d。
+最近已读公开根与本题 README 的提交：533ec8186199ec72a1fda233b503b40216c02546。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。
+物理三次插值的焦峰在肩部，详见 open。
 
-[联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。
+联动钟直接原样细分未降误差。
 
 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。
 
@@ -18,21 +18,21 @@
 
 [固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。
 
-**校正中。下列7.5、3.25、.81 ppm端球、相应全管与面积、6270/4540/2848 ppm整时球的严格性暂撤，含后续依赖。** 偶阶角原函数不能直接抵消两端余项。新算法以19阶重包常数，不能包含的片重算。独立五姿首形腰上焦约1.028，真修首跨二喷乘.948；固定修后中盘给整时精确厚环，尚未闭合。另在独立十八次全程运动上取66非匀物理弦验整球谱。
+[半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。
 
 [同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。
 
 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。
 
-[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。
+[同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。
 
-[正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。
+正三次参数钟的肩焦1.00234超限。
 
-偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。
+五姿腰二喷改.948。十八次时间插值改取66弦查整时谱。 配额中断后按退避恢复。
 
 [对角镜9135维联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#physical-disks-through-a-moving-diagonal-waist-harmonic) 中盘正弦.032时独谱.00066785、内网焦.99481，腰线本身1.05333越界。把边界代数约束入解。
 
-[双峰修复后的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#all-four-positive-reconstruction-tests-on-the-corrected-degree-eighteen-motion) 48051材点，N=1152时谱.00195418、充分焦.990808，四检都过；尚缺空间包围。
+十八次修峰解已做正定恢复，现验非匀整弦。
 
 ## B global　完整闭球的材料与补面
 

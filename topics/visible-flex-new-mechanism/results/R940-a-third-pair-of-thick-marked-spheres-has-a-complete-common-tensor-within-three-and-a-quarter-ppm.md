@@ -1,6 +1,6 @@
 # A third pair of thick marked spheres with full relative error below 3.25 ppm
 
-> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step.
 
 **Proved.** There are two $C^2$ embeddings of the same marked closed sphere, with a single positive metric $g$ on the entire sphere, satisfying
 $$
@@ -26,6 +26,6 @@ are positive definite. There are **356,172 accepted leaves**, maximum radial sub
 
 The horizontal marked half-chord lengths at the first and last images have difference
 $$
- .899921112753600705888908035017805867994483\ \pm\ 5.88\cdot10^{-43}.
+ .899921112753600705888908035017805867957717\ \pm\ 6.65\cdot10^{-43}.
 $$
 The triangle inequality for the two antipodal marks therefore leaves more than $.00322111275$ beyond $.3(2.989)$ for every rigid comparison. The two waist turns are positive and the positive first nonconstant curvature amplitudes differ by $.004/1.0477$. [Saddle recovery](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) and the arclength harmonic invariant exclude any congruence between the closed images. The full-motion comparison with this single $g$, the 1 ppm tolerance and refinement with a fixed solution remain separate requirements.

@@ -1,6 +1,6 @@
 # Two physical spheres with one common tensor within 7.5 ppm
 
-> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step.
 
 **Proved by ball arithmetic.** There are two $C^2$ embeddings $F_0,F_1$ of one marked sphere with
 $$
@@ -39,4 +39,4 @@ The angular radius is now $\pi/4096$. The [Bernstein and Taylor enclosure proof]
 
 Consequently the [cylindrical criterion](./R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) proves the two embedding and reach statements. The last test gives the asserted common metric inequality directly.
 
-The half-chord difference is enclosed by $.901894879048782003420417493709322459341537\pm2.18\cdot10^{-43}$. Thus even the upper bound $2(1.4945)$ on the initial diameter leaves margin greater than .00519487 for either sign of the alignment. As in the first pair, vertical monotonicity and the saddle waist identify the equator up to a rigid motion, and the positive first curvature harmonics differ by $.004/C$. Hence the two images are noncongruent.
+The half-chord difference is enclosed by $.901894879048782003420417493709322458801033\pm1.95\cdot10^{-43}$. Thus even the upper bound $2(1.4945)$ on the initial diameter leaves margin greater than .00519487 for either sign of the alignment. As in the first pair, vertical monotonicity and the saddle waist identify the equator up to a rigid motion, and the positive first curvature harmonics differ by $.004/C$. Hence the two images are noncongruent.

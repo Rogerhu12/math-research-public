@@ -1,6 +1,6 @@
 # A single fixed full tensor on an entire thick motion by physical chords
 
-> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated.
+> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step.
 
 **Proved.** There is a continuous path in the $C^2$ topology of $C^2$ embeddings of one closed sphere with a single metric $g$ satisfying
 $$
@@ -61,6 +61,6 @@ All 480 angular panels passed, with 2135269 accepted spatial leaves across all 1
 
 ## Both witnesses at the same time
 
-The terminal image is congruent to the initial one. For the two opposite material points on the waist at angles $0,\pi$, the difference of the initial and terminal half-chord lengths lies in $[0.898814059575246466624021825727527840781356 +/- 4.03e-43]$. This strictly exceeds $.3D_0$ and lower bounds the aligned uniform error even allowing reflections. The strict inequality persists at all sufficiently late times.
+The terminal image is congruent to the initial one. For the two opposite material points on the waist at angles $0,\pi$, the difference of the initial and terminal half-chord lengths lies in $[0.8988140595752464666240218257275166659513488 +/- 7.88e-44]$. This strictly exceeds $.3D_0$ and lower bounds the aligned uniform error even allowing reflections. The strict inequality persists at all sufficiently late times.
 
 Take such a time strictly inside the last segment. The two adjacent waist maps have angular velocities of norm $C$ and distinct first angle coefficients, hence their velocities differ on an open arc. The waist length of the interpolated map is strictly less than $2\pi C$ by the strict triangle inequality there. Positive waist curvature and negative Gaussian curvature on the waist persist from the terminal map by compactness and $C^2$ continuity. The [mirror waist recovery lemma](./R940-the-saddle-sign-recovers-the-moving-oval-from-any-closed-mirrored-image-without-a-common-metric.md) therefore rules out congruence to the initial surface. Compactness of the images then gives a strictly positive unmarked distance at this same time.

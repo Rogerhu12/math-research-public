@@ -1,5 +1,7 @@
 # One initial area form through a complete thick motion of the third pair of mirrored spheres
 
+> **Corrected certificate.** The [order-19 primitive and affected-panel retest](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) completes the interval proof below. Use its angular constants and retested panels in place of the original even-order half-turn step.
+
 **Proved.** A $C^2$-continuous family of $C^2$ embeddings of one closed sphere has
 $$
  D_0<2.989,\qquad \operatorname{reach}(F_t)\ge .29897\quad (0\le t\le 1),\qquad

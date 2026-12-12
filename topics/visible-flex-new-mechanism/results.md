@@ -310,11 +310,11 @@
 
 [跨抛物折叠的正向切微分](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md)从给定材法图与g直接恢复位置一形式；其相位绕数和环流对有限误差均有显式界。 [真实球的两次联合物形修正](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#two-further-physical-steps-moving-both-the-intrinsic-mass-and-the-registered-tensor)在独立33钟把正Gauss质量距初最大值1.10820降至1.01327，冻结初张量应变.51917降至.51613，整管与全时共g各待。
 
-- **暂撤严格性** 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。
+- R940 已证明 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。
 
 - [双坡 Hu 帽的字面标记与两种刚体误差的有理下界](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#双坡帽的两种刚体误差都有有理下界)。在同一首末材料对应上，正刚签与反刚签分别至少 .813615699998 和 1.063465699998，均超过 .3D₀。该实际帽的焦比仍为18.35724。
 
-- R940 已证明 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。
+- R940 已证明 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。
 
 - R940 已证明 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。
 
