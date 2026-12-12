@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-growing-cuspidal-norm-character-on-an-original-small-line-divisor**](results/R2119-a-growing-cuspidal-norm-character-on-an-original-small-line-divisor.md) 已证明。在 p 处好超奇异的实际原点，固定辅助级 2 或 7 的一条原直线标准除子，在由实分圆尖点域得到的局部范数商中阶 ≫√log p。以两个固定级的模单位及复绝对值排除所有小阶。配对定义于全局除子类，满足好 Hecke Eisenstein 关系。
+
+还需处理 p 处潜在好但非好的源，并区分全局直线标准分量与几何分支群允许的高阶。 用特殊 j 的固定复乘自同源核和二次扭把素于 p 的范数检测推广到每个实际异常点。
+
 [**R2119-a-five-quarters-branch-bound-by-counting-critical-value-collisions**](results/R2119-a-five-quarters-branch-bound-by-counting-critical-value-collisions.md) 已证明。在全部原椭圆挠点级，非幂提升的不同分支值下界提高到 p^{5/4} 量级，分支多项式高度加次数 ≫p^{3/2}。同时改变对数分支和椭圆标记，靠临界值对数的混合导数控制重合。在原标记曲线上到任一此类中间曲线的次数 ≪p^{3/4}。
 
 这些估计仍不能把一个给定的低次点从整体纤维中分离出来。需补充作用于实际原像的约束。 回到原二挠与 Cartan 符号相同时的三次根式问题，检验所有原挠点域中的额外提升究竟可能来自哪些惯性。
