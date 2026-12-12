@@ -425,3 +425,5 @@
 - R940 已证明 [平终脸的整长精确出生](results/R940-a-terminal-flat-Hu-face-has-an-exact-positive-width-isometric-shoulder-along-its-entire-straight-edge.md) 对八阶负曲率出生换 \(H=v^5f\)，沿有限直缝缩放横向解析坐标接续，给新旧Hu初度量各自正宽的终时精确肩，和硬平面两喷一致。其他时刻、远壳及闭帽尚待连接。
 
 - R940 已证明 [材料位置网接成真路径](results/R940-linking-position-nets-of-thick-spheres-with-only-quadratic-added-metric-error.md) 固定真实中面g，单姿误E、相邻C⁰差≤E²即可接成E+O(E²)，全域管损O(E)、二导统一有界、可定住中面。尚需同输入实链与有效常数。
+
+- R940 [三维周期傅里叶改形后的全时法管](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)　完整435段、两号无余，双材料见证>.3088610/.5771388D，固定共形靶独网峰.31948443。

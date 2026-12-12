@@ -436,3 +436,13 @@ For the initial placement, the first two derivatives with respect to \(f\) of \(
  \operatorname{reach}(Y)\ge \min\{r-v_0,(1-2a)^2/(r^{-1}+4(b+a/r))\}\qquad(2a<1).
 \]
 The existing strict initial diameter margin makes a finite odd degree sufficient for the normalized tube. Both signed material distances and the unmarked distance lose at most \(2v_0\) before normalization. The fixed-target error increases by at most \((2a+a^2)(1+E_X)\). These estimates allow curvature and metric arithmetic to be chosen independently of rounding the new exponential world coordinates.
+
+## A periodic Cartesian displacement improves both sampled spectral signs and retains the entire rolling tube
+
+We held the 9 by 11 logarithmic conformal factor, its marked material coordinates and the two reference control surfaces fixed. The starting immersion was the certified physical crossover. We added periodic Fourier displacements in all three world coordinates with nineteen independently variable time knots. The finite minimax problem included both extreme metric eigenvalues, the two principal-curvature signs and both signs of the ordinary rolling-ball inequalities. The coefficients were rounded before the independent comparisons. Nine complete candidate worlds were evaluated.
+
+The retained full step has initial diameter at most \(258694419/10^8\) and reach at least \(0.258694419\) at every time. Its two directed material witnesses exceed \(0.30886101612D_0\) and \(0.57713887381D_0\). The geometric verifier started from the new initial diameter and passed each of the 435 time intervals. All 435 focal rows and all 435 two-point rows have zero remaining boxes. The endpoint certificate also supplies a positive unmarked witness.
+
+On the independently shifted material grids augmented by the old peak locations, at 871 times, the two extremal eigenvalues relative to the same target were \(0.6805155733191\) and \(1.317938630414\) to the displayed precision. The finite maximum error was \(0.319484426681\). A separate candidate reached \(0.318904060537\) on that grid. Only the first world above passed the acceptance procedure and was stored as the continuing physical state. A complete spectral upper bound for this new world remains open. Its geometric proof and its finite metric evaluation use the returned coordinates directly.
+
+The retained external arrays are in run 48975943412, job 150637307243, artifact 16618292141, archive SHA-256 `ef23eafe55775f1bad41e453cddc85b4531d63ae90510907558799f3c4b71304`. The corresponding physical source is `r940_move_all_three_true_cartesian_components_of_the_certified_conformal_torus_with_both_signed_nonlocal_ball_and_curvature_loads.py` at commit `2dd3cd1ef7aee1057006ab088cb0d341ad87917c`.
