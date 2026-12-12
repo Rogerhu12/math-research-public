@@ -75,3 +75,5 @@
 - [R2274](results/R2274-certified-characteristic-compressions-and-an-infinite-negative-subspace-on-the-fine-sphere.md) R2151 同一初面六时均有真实渐近余向的相对应变 <−.25 ppb，可用一条双波路线严格降低六时平方能量，各时位置 Hessian 都有无限维负子空间。
 
 - [R2278](results/R2278-a-negative-ritz-direction-on-the-curvature-controlled-input.md) 固定 R2230 第 0 张，在 .31640625 的有阻尼最低 Ritz 读数 −1.076740。独立格均方根 .200569→.197674 ppb，粗格同钟的谱峰反升。
+
+- [R2282](results/R2282-two-one-sided-asymptotic-constraints-on-the-moving-material-splines.md) 原 R2151 三钟两格，放开鞍区而改拟两条单侧条件，仅细格 5/256 的外部和零向超额同时降低。其真实位置峰仍 50.16629 ppb。
