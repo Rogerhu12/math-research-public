@@ -18,7 +18,7 @@
 
 [同一7.5ppm两端已接成全时厚球](results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md)。D₀<2.989、reach≥.299、末两号>.901894879且δE>0；两端全盘对同一g误差<7.5ppm，腰与两极在全时精确。修复后的25/49钟[实际面积积分](notes/R940-the-actual-cartesian-polar-disk-on-the-new-five-frequency-oval-and-its-independent-spectrum.md#actual-repaired-tensor-all-latitudes-and-intrinsic-area-of-the-tube-path)范围25.04754754389至25.22040969698，表明任重登记估计误差至少.00343881396，尚待有向积分；该路径内盘尚无全时1ppm界。
 
-[37个姿态间36段真实位置弦已严过整球全时固定张量](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md)：ε=.00627，D₀<2.9838、reach≥.2984，同一时刻两签>.3D₀且δE>0。另[0.81ppm两端及全时逐材面积密度](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md)严得D₀<2.98、reach≥.298、两号>.89981294492、δE>0；全时单独两主伸长仍欠。
+[37个姿态间36段真实位置弦的整球固定张量计算](results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md)：原报6270 ppm、D₀<2.9838、reach≥.2984及同刻两签与像差。6270、4540、2848 ppm三项的整时证均正复核半周端值差所用偶阶Taylor余项，须等整角板重包再定；五姿与奇阶体积计算分别计。另[0.81ppm两端及全时逐材面积密度](results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md)严得D₀<2.98、reach≥.298、两号>.89981294492、δE>0；全时单独两主伸长仍欠。
 
 [真实两端的光滑球图与十八步物形](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#smooth-centered-charts-on-the-certified-family-and-a-separate-physical-continuation)。42段全管球两端的独网协方差谱差.07322578，1ppm旋转必要预算同网.03965816；此无标信号需整域包围。另18步真实物改独网全谱.09851至10.42549，两号材幅2.44240/2.91773，不能继承父证。
 
