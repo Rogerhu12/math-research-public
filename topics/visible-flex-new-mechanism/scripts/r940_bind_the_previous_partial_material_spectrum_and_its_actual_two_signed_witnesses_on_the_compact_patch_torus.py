@@ -1,0 +1,3 @@
+RUN=48976297535
+ZIP='80e1d0c66515ddc0d60368ad77f018d3c535739fed66fb8a181a5e533063d3cc'
+REPORT='frozen_conformal_torus_complete_metric_spectrum_after_the_accepted_physical_eigenvector_patch.json'
