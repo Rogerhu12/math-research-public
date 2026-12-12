@@ -1,68 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-a-finite-kummer-test-for-nonzero-wild-support-in-a-designated-residual-system**](results/R2119-a-finite-kummer-test-for-nonzero-wild-support-in-a-designated-residual-system.md) 已证明。浅极点 q 降层的 p 除点还有指定约化。分裂处由 (F−1)κ(F)、惰性处由 κ(F²) 非零可强制指定剩余系统上有非零野投影，即使相应 Euler 算子高度整除。用行列式奇偶拆开 Hecke 消去元，避免把交换分支的算子误作与野平移交换。
+[**R2119-simultaneous-inert-kummer-detection-beyond-the-full-lower-torsion-tower**](results/R2119-simultaneous-inert-kummer-detection-beyond-the-full-lower-torsion-tower.md) 已证明。每个在温和域上绝对不可约、行列式圆分且原迹 Kummer 类非零的二维剩余商，在加入整个低层 Jacobian 的全部 p 幂挠点和 H_p 后仍保留非零 Kummer 同态。指定惰性共轭后，两两不同至剩余共轭的 s 个系统同时检出的相对比例至少 (1−1/p)^s。
 
-需在实际浅极点上检出一个非零向量，或从所有系统上的零向量恢复更强的整体限制。高层野对数约束仍然保留。 研究任意深度整个低层扭点域上的 Kummer 独立性，并在检出单一权后控制全部局部候选。
-
-[**R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise**](results/R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise.md) 已证明。固定实际旋转商、反射和一个 Tate 尖点后，只要有一个匹配的野权点空间为一维，该处极点阶至多两种，深极点至多一种。阈值为 (3/4+o(1))p²，不依赖局部对数大小。超过两种就强制每个匹配系统两方向至少各两维，且相应复乘野差为主除子。
-
-高秩备选仍未排除。两种深度结论固定商、反射和尖点，未限制不同商同时变化或单个最大深度。 把任意同一标记下的局部解总数和确切深度条件分开，并检测可能出现第二种深度时的整除代价。
-
-[**R2119-all-shallow-digits-and-single-valued-recovery-at-the-middle-pair**](results/R2119-all-shallow-digits-and-single-valued-recovery-at-the-middle-pair.md) 已证明。实际浅极点的每一对相反首位 a,p−a 都满足整 Hecke 恒等式，强制 T_a 作用后的负向系数被 q^{e−1−2⌊ae/p⌋} 整除。偶 e 时全部半数方向同时受限。中间对只差一位，若相应首项赋值小于 e−k_a，则由 CM 数据唯一恢复整个局部 Tate 参数，包括 e=1。
-
-须统一检出中间对或足够多的其他方向，或排除同时高整除的另一支。唯一恢复仍依赖实际域、标记和极点阶。 进一步用两个相邻指标消去单位，并去掉预先固定 e 的假设。
-
-[**R2119-unconditional-integral-hecke-transport-of-the-two-opposite-shallow-jets**](results/R2119-unconditional-integral-hecke-transport-of-the-two-opposite-shallow-jets.md) 已证明。任一实际浅极点 q，写极点阶 pe、d 为 e 的最小正模 p 余数。满标记 CM 迹的第 p−d 方向除以相应分歧因子后，在整个整微分格上被 q^{e−1−2⌊e/p⌋} 整除。零投影与秩一投影同时成立，不损失 Hecke 同余指数。e≥2 时无条件得到一个指定纯极部，唯一边界有 Cartier 修正。
-
-指定极部是否为主仍须判别。e=1 时两方向不强制单独消失，但在整个整格上必须由同一个 Hecke 算子和一个局部单位相联。 把 e=1 的两项首系数写成可在剩余域直接计算的条件，并研究更多首位进展。
-
-[**R2119-ramified-cm-lifts-in-both-gaussian-orientations-and-the-common-unit-residue**](results/R2119-ramified-cm-lifts-in-both-gaussian-orientations-and-the-common-unit-residue.md) 已证明。反射素数 r 的两种 i 稳定标记分别由判别式 −r、−4r 的主类提升。每个碰撞把同一个单位指数 a 限定到显式离散对数，含不能除去类数的情形。p≡1 mod8 时有 h_f a≡c_{r,f} mod4，p≡5 mod8 时有模二式且导子二须修正定标。
-
-局部对数条件还需实际强制不相容。另一方面浅极点的每一野方向已有精确极部，可和实际极点处的分离级数联立。 把零投影与秩一投影统一为整 Hecke 算子，检测分歧处野迹的必要消失。
-
-[**R2119-all-tame-principal-parts-of-the-wild-difference-at-a-shallow-pole**](results/R2119-all-tame-principal-parts-of-the-wild-difference-at-a-shallow-pole.md) 已证明。在每个浅极点 q，高层野差为主除子会给出 p−1 个指定极部的函数；第 j 个在各父点有纯 j(q−χ_K(q))/p 阶极部，系数保留野方向。模 q 全部检验等价于在分歧整数环模 q 上平凡，特征零有收敛级数的充要判据。含 q=2p−1 和惰性父点相交。
-
-普通点处高阶系数和超奇点处变形参数仍须作非零检测，特别 q 远大于亏格时普通次数界已无效。 研究带方向的微分系数，并把分歧处 CM 单位与实际整点相比较。
-
-[**R2119-a-class-number-formula-for-the-unit-of-the-actual-maximal-order-trace**](results/R2119-a-class-number-formula-for-the-unit-of-the-actual-maximal-order-trace.md) 已证明。p≡1 mod4 的二次模单位在每个惰性最大阶迹上的指数由 h(p)h(−pd) 与定标项精确给出，尤其适用于实际符号域。单个点相对平均值的偏差为全局单位，各实对数由部分理想 ζ 和给出。p≡1 mod8 时定标函数本身是范数一函数的平方。
-
-必须保留偏离平均值的相对单位。整点在分歧素数处与指定 CM 单点相交，并未被证明具有整个迹的平均值。 在反射素数处联立两个方向与相对单位，并研究浅导子处的野差首项。
-
-[**R2119-the-exact-rank-of-gaussian-unit-values-and-one-exponent-at-all-contacts**](results/R2119-the-exact-rank-of-gaussian-unit-values-and-one-exponent-at-all-contacts.md) 已证明。每个 p≡1 mod4，二次特征模单位在 1728 的 e 个 i 稳定标记处，模 Q(√p) 的乘法秩精确为 e−1。最后的二次权由高斯两条轴上的判别式商检出。所有整点碰撞必须满足同一个单位指数；任意两个不相容的余数均可由正密度反射素数集强制。任意标记也有统一的排除。
-
-这些局部限制尚不能迫使实际 j−1728 有两个互不相容的素因子。须将全局单位指数和实际域的类数及实处大小联系起来。 对最大阶 CM 迹计算二次模单位指数，并与分歧处的单点比较。
-
-[**R2119-all-dyadic-depths-at-actual-gaussian-collisions**](results/R2119-all-dyadic-depths-at-actual-gaussian-collisions.md) 已证明。p≡1 mod8 时，整点在 1728 上的 i 稳定标记碰撞通过前 k−1 层检验后，第 k 层仍有正密度的严格新排除，允许事先指定有限阿贝尔完全分裂。对固定附加域，在相应单位根式分裂素数中可通过比例为 O_p,L(2^{−k})。
-
-此比例相对于变化的分裂域，不能直接推断全部素因子的密度。还须处理反射素数和任意标记，并把不同素数联立。 取二次特征的单位，将所有碰撞约束在同一个全局指数上。
-
-[**R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field**](results/R2119-arbitrary-division-at-one-shallow-prime-with-the-required-wild-field.md) 已证明。固定实际温和商后，对分裂与惰性两型各有正密度的单个浅导子使满标记迹被任意预定 p 次幂整除。若 p 不除类数，还能同时实现指定 p 处野特征与该浅处分歧的二面体扩张。故仅用低层整除及这些域条件不能去掉浅极点。
-
-这不实现有理椭圆曲线。仍须利用高层的野特征本身、实际提升矩阵或真实极点的其他条件，整点的最大阶也未被这个构造处理。 在高层上检验主除子与浅导子分歧，另查整点的椭圆接触条件。
-
-[**R2119-a-full-level-division-test-with-the-actual-shallow-euler-factors**](results/R2119-a-full-level-division-test-with-the-actual-shallow-euler-factors.md) 已证明。首个双倍层的野投影全消失，强制原层满标记迹扣尖点后在实际温和域上可被 p 整除。浅极点恰给出算子 T_q−1−χ_K(q)，没有未知的类群平移。推到原正规化子，整 j 时得到最大阶复乘迹在有理点群上的整除性。
-
-单用 q≡χ_K(q) mod p 及分裂极点在温和域分裂，可能让整除算子本身在模 p 时消失。整点需直接检验最大阶迹。 检验哪些低层整除性被局部条件自动满足，并回到高层主除子的野分歧。
-
-[**R2119-the-vanishing-of-the-last-wild-torsion-class-by-inertia-at-the-cusps**](results/R2119-the-vanishing-of-the-last-wild-torsion-class-by-inertia-at-the-cusps.md) 已证明。在首个双倍层 p²、h_K>1、任意浅极点导子下，野差 (σ−1)D 的类只要是挠点就精确为零。用补偿复乘基变换后的惯性在全部尖点上传递，迫使这条类下降，再排除下一层的两个可能剩余特征。故 t<gonality 即有野支撑。
-
-大类数下剩下单个差是主除子的可能。此条件还会迫使原层的同一标记迹具有 p 除点，须保留实际导子限制。 把刚得到的不变性用于 D 自身，研究原层除点及实际浅极点作用。
-
-[**R2119-a-torsion-free-wild-difference-after-one-adjacent-rotation**](results/R2119-a-torsion-free-wild-difference-after-one-adjacent-rotation.md) 已证明。当 h_K>1，若野旋转 σ（阶 p）方向的 CM 投影全消失，则 (1+τ)(σ−1)D 精确为主除子，τ 为任一旋转生成元，D 为 CM 迹。消除了 Hecke 邻点和平移常数，未相加时最多余一个 p 阶二次特征。故野支撑的条件可降至 2t<gonality。
-
-大类数下仍需排除这个具体主除子。相邻平移保留两倍质量，需计算其在野约化分支的首项及沿相交点的延拓。 在 Hermitian 分支上计算主除子的有理函数和首个非恒定项，并检查相邻分支能否以同一函数延拓。
-
-[**R2119-separated-wild-fourier-progressions-and-a-one-sided-heegner-logarithm-bound**](results/R2119-separated-wild-fourier-progressions-and-a-one-sided-heegner-logarithm-bound.md) 已证明。双倍深度的秩一投影必在匹配的新层 p^{4n} 上。选取联合共轭后，在任一给定尖点两个 Fourier 方向的指标分属 ±1 mod pⁿ。实际极点 q 处固定 Heegner 对数之差 v_q(B₋)−v_q(B₊) 至少为 (pⁿ−2)(−v_q(j))/p^{2n}，包括极点阶恰为 pⁿ 和 q=2pⁿ−1 的边界。整点也有逐盘非恒定方程。
-
-新界不再含两个 Heegner 对数线性组合的抵消，但仍需限制单项的相对整除深度。对数方程也尚未给出整点的全局排除。 比较同一特征轨道的多个尖点指数和局部解的唯一性，并分析大类数时追迹是否可在野层的切向上消失。
-
-[**R2119-a-quartic-class-number-range-for-the-diagonal-at-twice-the-attained-depth**](results/R2119-a-quartic-class-number-range-for-the-diagonal-at-twice-the-attained-depth.md) 已证明。原像只在 pⁿ 层正规化时，对 n≤k≤2n 在 pᵏ 层除去反线性方向，得到 gonality ≫p^{2n+k} 且保留同一实际旋转的有理曲线。若极点阶都被 p^{2n} 整除（包括整 j），h_K=o(p^{4n}) 即有野特征的非挠 CM 投影及两个秩一方向。浅极点的代价精确计为环类数乘子。
-
-尚须在反线性商上验证实际点的两个 Fourier 对数有非零微分，尤其是不同尖点处的一阶项。类数仍可大于新范围。 计算反线性不变量与野环面特征在局部型上的共同重数，并用高阶尖点参数比较实际点和 Heegner 迹。
-
-[**R2119-rank-over-the-actual-sign-field-and-a-single-reciprocity-product-at-weight-two**](results/R2119-rank-over-the-actual-sign-field-and-a-single-reciprocity-product-at-weight-two.md) 已证明。p≡9 mod16 时，若实际符号域使指定素级二进 Eisenstein 因子或其 p 扭增秩，则判别式须含一个二类投影平凡的素数或两个二类投影阶二的素数。n=4 另容一个阶二素数 u 且 (u/(D/u))=−1。整点且 n≥16 时必有八次幂素因子 ≥4p²+1。n=8 时或有这种素因子，或至少两个四次非八次素因子。
-
-原点在原雅可比有非挠投影不保证对应因子在实际符号域上增秩。需从定向标记、同源或反不变对应产生有理点以外的标记贡献。 比较反不变模形式与实际除法域上可供检测的投影，在高权分歧素数上寻找与八次约束兼容的迹条件。
+要把这些正密度检出条件变成对实际极点的强制条件。仍需证明实际迹的 Kummer 非整除，或避开该输入。 利用单一匹配权限制同一局部标记的全部可行原点，并考察所有极点均避开检测的情形。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -189,3 +129,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-exact-inert-prime-traces-and-all-principal-dyadic-twist-rank-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-rank-over-the-actual-sign-field-and-a-single-reciprocity-pro-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-simultaneous-inert-kummer-detection-beyond-the-full-lower-to-20261212.md)。
