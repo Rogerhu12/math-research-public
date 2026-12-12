@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-multiplying-rational-rank-bounds-at-each-individual-inertia-order**](results/R2119-multiplying-rational-rank-bounds-at-each-individual-inertia-order.md) 已证明。每有 N 个在模 s^v（s^v∥p−1）分量中独立、已去挠的 Hecke 向量，原自由模每一种允许的 s 幂惯性阶 d 均贡献至少 N·[Q(ζ_d+ζ_d⁻¹):Q] 维。由其余阶的迹多项式投影保留完整末层，再用行列式长度，含二次扭与二幂超尖点。
+
 - [**R2119-every-dyadic-inertia-system-in-each-deep-primitive-layer**](results/R2119-every-dyadic-inertia-system-in-each-deep-primitive-layer.md) 已证明。实际充分深原除法层亦强制所有二幂惯性系统。p≡1 mod4 时含全部素级二次扭及阶 4 至 2^{v₂(p−1)−1} 的全部主系列，p≡3 mod4 时含阶 2^{v₂(p+1)} 的全部超尖点系统；计数与惯性迹行列式长度恰相等。
 
 - [**R2119-every-odd-prime-power-principal-system-in-each-deep-primitive-layer**](results/R2119-every-odd-prime-power-principal-system-in-each-deep-primitive-layer.md) 已证明。对每个奇 s^v∥p−1，实际满辅助除法塔每一深层必出现全部惯性阶 s^j（1≤j≤v）的主系列特征零本征形式，无一遗漏。惯性迹减二的行列式长度与菱形覆盖给出的维数恰相等，含 s=3 顶层分歧。
