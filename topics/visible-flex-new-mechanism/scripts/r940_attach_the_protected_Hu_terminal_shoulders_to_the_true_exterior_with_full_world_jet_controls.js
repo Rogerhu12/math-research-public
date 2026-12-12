@@ -201,7 +201,7 @@ function priceHuSectionAt(base,seed,field,gauge,t,radial=173,longitudinal=19){
  return {t,metric,regular,ordinary,pairs};
 }
 function computeHuTransitionFieldBasis(base,gauge,s,v,bern,options){
- const inner=.069,outer=options.extent,ns=options.ns,nv=options.nv;
+ const inner=options.inner??.069,outer=options.extent,ns=options.ns,nv=options.nv;
  const side=v<=base.straight+base.bend+base.straight/2?1:-1,dist=side===1?v-base.straight:base.period-v;
  if(dist<=0||dist>=base.bend)return [];
  const g=gauge(s,v),d=side===1?g.w-base.straight:base.period-g.w;if(d<=inner||d>=outer)return [];
