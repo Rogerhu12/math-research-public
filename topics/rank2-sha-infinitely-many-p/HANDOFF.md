@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：45fc8badbb78d73dda0129cf1d12873c1fb76a45
+最近读过的提交：369442c45950e5843c7d72373d32c32e4b56d76a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2493：The joint distribution on every inert Brandt subproduct with independent borders at both types
-
-两型及任意有限研究窗，同批惰性辅助的所有偶子积真整数矩理想按逐次密度服从同一随机交替矩阵的主子式分布。固定旧块 Smith 长度为原群，新增右上块和右下交替块独立均匀。给任意偶阶整矩为单位的精确概率。[完整证明](results/R2493-the-joint-distribution-on-every-inert-brandt-subproduct-with-independent-borders-at-both-types.md)。
-
 ### R2494：Reading a complete optimal Hilbert derivative from Frobenius counts without a class-number or orbit-degree denominator
 
 大劈裂 $p$ 处 $E_{225}$ 完整 Hilbert 导数非零即 $\mathrm{Sel}_p$ 维二，去掉 $p\nmid h_F$。用射影 Frobenius 分离任意适格 $F$ 的整包，AS 扭覆盖计数给 $\sum a M_a(d)/d$，先作整数整除，亦容 $p\mid d$。[完整证明](results/R2494-reading-a-complete-optimal-hilbert-derivative-from-frobenius-counts-without-a-class-number-or-orbit-degree-denominator.md)。
+
+### R2495：One point-independent split ray prime gives the calibrated original ordinary digit in an exact finite group
+
+在单字符域模 $r^3$ 预定射线类可取 $q\le\exp(O_F(r^2\log r))$，$E_1(\mathbf F_q)[r^\infty]=(\mathbf Z/r^2)^2$。原参考投影为阶 $r^2$ 生成元，原分子投影为它的 $rs$ 倍，$I_C'(0)/I_V(0)\equiv-(r-1)s\bmod r$。[完整证明](results/R2495-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md)。
