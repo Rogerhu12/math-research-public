@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2350（Isolating the native prime power in the true numerator gcd with small Eisenstein rotations and the exact cost of the filter）**。以范数至多 $\exp(C\log P\log\log\log P/\log\log P)$ 的 Eisenstein 小角整数列，在每型 $\gg P/\log^2P$ 个主素处，真分子联合公因子的原始部分恰为 $p^{\min(B,\nu_{p,1})}$。模 $p^2$ 格点无碰撞给出筛列本身恰贡献 $p^B$，外素与真因数层全消。[完整证明](results/R2350-isolating-the-native-prime-power-in-the-true-numerator-gcd-with-small-eisenstein-rotations-and-the-exact-cost-of-the-filter.md)。
+
 - **R2349（A characteristic-ell jet bound for saturated split primes of the original numerator gcd）**。若分裂 $\ell\equiv1\bmod 6m$ 整除原真比整条步长 $6m$ 的约分子公因子，则 $\log\ell\ll\varphi(6m)\log(2m)$。用短 CM 提升和关于一个准周期变量的 Wronskian，直接排除特征前整段零。两型各有无穷实际主权使每个饱和分裂外素的对数至多 $O(p\log p/\log\log p)$。[完整证明](results/R2349-a-characteristic-ell-jet-bound-for-saturated-split-primes-of-the-original-numerator-gcd.md)。
 
 - **R2348（One-sided CM division, a square ray modulus, and the exact torsor test at one moving prime）**。非异常分裂 $p$，单侧标记素的单处有理扭存在等价于 $e_\chi[w]=0$ 于 $\mathrm{Cl}_{\mathfrak P^2}(F)/p$。首权射线域就是完整单侧 Selmer 评价域。正号秩二的通常 $\Sha[p]$ 维数恰为 $2\lfloor(h-1)/2\rfloor$，$h$ 是完整普通类群首权维数。[完整证明](results/R2348-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md)。

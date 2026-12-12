@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：791ab070628710b55eac5369f50d3408c2a87e63
+最近读过的提交：e4e4d8dfc31776545a26c316489c90ce11d2f8a9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2342、R2352 须界真类群跳跃。R2349、R2353 约束原公分子全部外�
 
 ## 新增数学结论
 
-### R2348：One-sided CM division, a square ray modulus, and the exact torsor test at one moving prime
-
-非异常分裂 $p$，单侧标记素的单处有理扭存在等价于 $e_\chi[w]=0$ 于 $\mathrm{Cl}_{\mathfrak P^2}(F)/p$。首权射线域就是完整单侧 Selmer 评价域。正号秩二的通常 $\Sha[p]$ 维数恰为 $2\lfloor(h-1)/2\rfloor$，$h$ 是完整普通类群首权维数。[完整证明](results/R2348-one-sided-cm-division-a-square-ray-modulus-and-the-exact-torsor-test-at-one-moving-prime.md)。
-
 ### R2349：A characteristic-ell jet bound for saturated split primes of the original numerator gcd
 
 若分裂 $\ell\equiv1\bmod 6m$ 整除原真比整条步长 $6m$ 的约分子公因子，则 $\log\ell\ll\varphi(6m)\log(2m)$。用短 CM 提升和关于一个准周期变量的 Wronskian，直接排除特征前整段零。两型各有无穷实际主权使每个饱和分裂外素的对数至多 $O(p\log p/\log\log p)$。[完整证明](results/R2349-a-characteristic-ell-jet-bound-for-saturated-split-primes-of-the-original-numerator-gcd.md)。
+
+### R2350：Isolating the native prime power in the true numerator gcd with small Eisenstein rotations and the exact cost of the filter
+
+以范数至多 $\exp(C\log P\log\log\log P/\log\log P)$ 的 Eisenstein 小角整数列，在每型 $\gg P/\log^2P$ 个主素处，真分子联合公因子的原始部分恰为 $p^{\min(B,\nu_{p,1})}$。模 $p^2$ 格点无碰撞给出筛列本身恰贡献 $p^B$，外素与真因数层全消。[完整证明](results/R2350-isolating-the-native-prime-power-in-the-true-numerator-gcd-with-small-eisenstein-rotations-and-the-exact-cost-of-the-filter.md)。
