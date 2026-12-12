@@ -127,3 +127,20 @@ For the changing phase coordinates the two *transverse* direction derivatives ha
  |\nabla_wv|=\frac{|\sin\angle(v,w)|}{4}\,|v(\log(-K))| .
 \]
 Switching the two families gives the other transverse bound. In particular their Lie bracket is controlled by \(\nabla\log(-K)\) even if other first derivatives of the shape operator become large. For commuting coordinate fields \(a v,b_0 w\), the equations for \(w(\log a)\) and \(v(\log b_0)\) are respectively the \(v\)-coefficient and the negative \(w\)-coefficient of \([v,w]\) in that basis. The preceding \(C^1\) curvature estimate thus controls these opposite-family scale derivatives when the angle gap is uniform. Bounds along each direction itself, and the higher derivatives needed on changing charts, still require additional input.
+
+
+## A sharp finite wavelength bound for unequal curvature margins
+
+Fix one unit covector \(\xi\) at a strictly feasible physical point, with the radius requirement \(r>0\). The exact interval of coefficients \(z\) for the frozen rank-one change \(b+z\,\xi\otimes\xi\) is \([-a,b_+]\), where
+\[
+ a^{-1}=\xi^\top(g/r+b)^{-1}\xi,\qquad
+ b_+^{-1}=\xi^\top(g/r-b)^{-1}\xi .
+\]
+This follows by taking the rank-one Schur complement in both focal inequalities. Let a scalar carrier normal slope \(u\) of period \(T\) have mean zero. Up to reversing the sign of \(u\), the leading curvature condition is \(-a\le u'\le b_+\). Its possible mean metric increment satisfies the sharp inequality
+\[
+       \frac1T\int_0^T u^2\,ds
+       \ \le\ \frac1{12}\left(\frac{T a b_+}{a+b_+}\right)^2 .
+\]
+Indeed write \(H=T/(1/a+1/b_+)\) and \(h=\max u-\min u\). Each regular intermediate value is crossed at least once in each direction, giving the occupation measure on the range of \(u\) a lower bound \((1/a+1/b_+)\,dv/T\). This can equally be proved by integrating along a passage from the minimum to the maximum and a return passage. Thus \(h\le H\). About the midpoint of the range, the forced uniform part contributes \(h^3/(12H)\) to the second moment and the remaining mass contributes at most \((1-h/H)h^2/4\). The variance is at most their sum \(h^2/4-h^3/(6H)\), maximized at \(h=H\). A triangular slope with the two constant allowed derivative values reaches that variance; smoothing it periodically preserves the pointwise slope inequalities and approaches the supremum.
+
+A smooth periodic waveform \(f\) with mean zero can be used in the single-phase formula. With \(F'=f\) and \(J'=(f')^2-\langle(f')^2\rangle\) periodic, choose the normal displacement \(Af(\lambda\phi)/\lambda\) and the two tangential fields \(-AF(\lambda\phi)dX(W)/\lambda^2\) and \(-A^2 J(\lambda\phi)dX(\nabla_g\phi)/(2\lambda)\). Their leading metric is \(A^2\langle(f')^2\rangle d\phi^2\). The preceding bound quantifies the tradeoff for its leading curvature and metric terms only. Variable frames, second derivatives of envelopes, intersecting carriers, and the actual global normal tube have their own costs. In particular it cannot certify a finite corrugation using just two pointwise curvature margins.
