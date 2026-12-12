@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible**](results/R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible.md) 已证明。虚二次域中每类任选一个多项式范数理想，以主理想取生成元的乘法延拓为值。证明其类群乘法表在任何 D^{-o(1)} 密度的边集上都不能满足固定秩分解。用多重 Cauchy 方盒得到交换矩阵和同一有界扩域上的特征值，再由分式理想乘法能量排除，不需要固定阶类群挠的幂节省。
+
+原矩阵的列仅来自小范数理想。要把这些列上的秩约束传至整个类群，须保留同一理想在多条边上的重复值。
+
 [**R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate**](results/R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate.md) 已证明。对同一非主 Cartan 域的全部增强乘积，证明 P≪_εD^{49/116+ε}，整 j 时原层乘积 P₀≪_εD^{49/232+ε}。行空间与共轭相加时，不同理想在每个新维数上各给一份因子，含二处分歧。
 
 这个高度比较仍然允许判别式无界增长。需要不依赖特定秩大小的排除，并寻找对原曲线反向控制判别式的办法。

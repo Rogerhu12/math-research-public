@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible**](results/R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible.md) 已证明。虚二次域中每类任选一个多项式范数理想，以主理想取生成元的乘法延拓为值。证明其类群乘法表在任何 D^{-o(1)} 密度的边集上都不能满足固定秩分解。用多重 Cauchy 方盒得到交换矩阵和同一有界扩域上的特征值，再由分式理想乘法能量排除，不需要固定阶类群挠的幂节省。
+
 - [**R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate**](results/R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate.md) 已证明。对同一非主 Cartan 域的全部增强乘积，证明 P≪_εD^{49/116+ε}，整 j 时原层乘积 P₀≪_εD^{49/232+ε}。行空间与共轭相加时，不同理想在每个新维数上各给一份因子，含二处分歧。
 
 - [**R2119-extending-the-translated-ideal-rows-on-one-lattice-and-the-projective-minor-height**](results/R2119-extending-the-translated-ideal-rows-on-one-lattice-and-the-projective-minor-height.md) 已证明。对近临界增强乘积的公共平移理想，构造同一有理列格及 K 行空间 V，使 D^{1/2−o(1)} 个不同类的行各自在稠密子集上延拓到 V。用子格指数和最大子式的同步稳定，把可变类的理想范数下界转入 V 的加权射影高度，额外节省 D^{1/4}。
