@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-counting-connected-ordinary-triples-over-the-two-odd-scalar-gluings**](results/R2119-counting-connected-ordinary-triples-over-the-two-odd-scalar-gluings.md) 已证明。两符号间有界次数同源在三个椭圆因子间连通时，普通三椭圆积的参数和判别式对总数至多 p^{1/2+o(1)}。用三个可逆理想的小代表把半线性作用有理化，再按二列式计数。去掉这些项后仍有半次幂规模匹配。
+
+非连通时单边分量的两个理想类不一定同时有小代表。需处理这两个互相关联的理想和相应的变系数表示问题。
+
 [**R2119-half-power-residual-mordell-rank-at-every-height-by-formal-division**](results/R2119-half-power-residual-mordell-rank-at-every-height-by-formal-division.md) 已证明。任意高度及任意极点集，实际标记的伴随曲线上的有理三分点在立方扭直和与共同根式域中均有 ≥p^{1/2−o(1)} 的模 p 秩。有限处占优时用小参数修改，在固定 μ 内保留全部点数的 1/2−o(1)；实处占优时对任意多项式规模独立子集保留同比例。
 
 所证秩分布在可变立方扭上，未给出同一有理曲线上不可容纳的下界。需要利用共同三下降类及其分歧来限制这些扭。

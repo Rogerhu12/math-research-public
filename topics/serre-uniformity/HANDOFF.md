@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：204aa2a7873cc45804651ca9e168dd097c74b1b9。
+最近读过 README 的提交：be79eb4a29b48a6f69d815b71bf25c68602f985a。
 
 ## 近期已证明
+
+- [**R2119-counting-connected-ordinary-triples-over-the-two-odd-scalar-gluings**](results/R2119-counting-connected-ordinary-triples-over-the-two-odd-scalar-gluings.md) 已证明。两符号间有界次数同源在三个椭圆因子间连通时，普通三椭圆积的参数和判别式对总数至多 p^{1/2+o(1)}。用三个可逆理想的小代表把半线性作用有理化，再按二列式计数。去掉这些项后仍有半次幂规模匹配。
 
 - [**R2119-half-power-residual-mordell-rank-at-every-height-by-formal-division**](results/R2119-half-power-residual-mordell-rank-at-every-height-by-formal-division.md) 已证明。任意高度及任意极点集，实际标记的伴随曲线上的有理三分点在立方扭直和与共同根式域中均有 ≥p^{1/2−o(1)} 的模 p 秩。有限处占优时用小参数修改，在固定 μ 内保留全部点数的 1/2−o(1)；实处占优时对任意多项式规模独立子集保留同比例。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple**](results/R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple.md) 已证明。二挠局部作用含三循环的普通三椭圆积，若自由标记消失则 |Δ|≤4f⁸。两符号间的 f² 极化同源在模二酉标架上的一个四步复合非标量。结合投影迹估计，删去所有此类普通素数后自由标记的半次幂秩和匹配数不变。
 
-- [**R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings**](results/R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings.md) 已证明。六自由标记乘积在 K 分裂而 F 不全分裂的普通素数处，椭圆乘不可分曲面时赋值为零；三椭圆积时，对每个实际 CM 判别式，绝对赋值乘 log q 之和 ≤576 log(fp)。用共轭投影迹作为两边 Serre–Tate 非对角项的共同整数界，独立于类数及接触深度。
-
 ## 当前缺口和工作文件
 
-所证秩分布在可变立方扭上，未给出同一有理曲线上不可容纳的下界。需要利用共同三下降类及其分歧来限制这些扭。
+非连通时单边分量的两个理想类不一定同时有小代表。需处理这两个互相关联的理想和相应的变系数表示问题。
 
-检查反不变点的 Cardano 类是否固定，追踪每个新扭素数在原二挠中的分裂；继续普通三椭圆积计数。
+用孤立因子和半线性不动格把剩余对换分支压到两个显式整二次型计数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
