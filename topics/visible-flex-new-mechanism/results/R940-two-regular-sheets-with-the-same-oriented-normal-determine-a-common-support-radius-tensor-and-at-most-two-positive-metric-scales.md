@@ -287,3 +287,18 @@ The strict inequality uses the rational, non-dyadic cap. All marked and unmarked
 In each open spatial quintic cell, \(\det(G_t-\lambda g)\) is a polynomial in the two local material coordinates. At a fixed time, vanishing on positive area forces that polynomial to vanish on the closed cell. A single point in its closure with both relative eigenvalues between \(1-e_*\) and \(1+e_*\) therefore excludes both globally active levels there, whenever an independently attained witness gives \(E>e_*\). For the actual third half-step choose \(e_*=741/2000\). The point may differ between cells and subintervals. For a material point with whitened or unwhitened endpoint coframes \(T_0,T_1\), the lower Gram across a straight world segment is a degree-two Bernstein matrix polynomial. It suffices to check its two endpoints and the symmetric mixed Gram coefficient against the lower target. The upper Gram bound needs only the two endpoints. Dyadic bisection preserves the full physical time interval. The supplied verifier uses the four corners and, on demand, the four edge midpoints and the center. All derivative stencils and all spectral determinants are integer quantities. This test concerns global peak supports of the existing object and does not by itself construct a new physical movie.
 
 An independent source and two-ledger audit of the \(211/512\) continuous scale result verified the original dyadic controls and all 435 clock intervals, the three frozen metric coefficients, and the one-to-one recovery of the 121 unrounded addresses. The two rational Rayleigh witnesses give \((u-l)/(u+l)=.41492059487675\ldots\) on the unchanged body. The audit checked the native ledgers without repeating the accepted subcells.
+
+### All three components of a static tensor and a nonscalar physical step with a preserved rolling bound
+
+Let \(g=U^*e\) be the two-section reference realized in \(\mathbb R^6\). Use one static tensor \(\widetilde g=(1+a)g+h\), with \(a\) constant and all three symmetric components of \(h\) independent periodic material splines. Define the first-kind Christoffel covectors \(\gamma_{ij,k}=(1+a)\langle U_{ij},U_k\rangle+(h_{jk,i}+h_{ik,j}-h_{ij,k})/2\). Where \(\widetilde g\) is positive, its Gaussian curvature has numerator
+\[
+\begin{split}
+\det(\widetilde g)K &= (1+a)(\langle U_{11},U_{22}\rangle-|U_{12}|^2)
++h_{12,12}-\tfrac12(h_{11,22}+h_{22,11})\\
+&\quad-\gamma_{11}^T\widetilde g^{-1}\gamma_{22}
++\gamma_{12}^T\widetilde g^{-1}\gamma_{12}.
+\end{split}
+\]
+The third derivatives of the base immersion cancel from the second-derivative combination of metric components. In particular the curvature derivative with respect to all three static fields requires the two-jets of the original sections, the spline basis and their first two material derivatives. The program also checks that derivative against a centered perturbation of the actual full tensor.
+
+For the attained free-terminal physical matrix field, take \(Q'_t=Q_t+\sum_i b_i(t)(|v_i|^2 I+v_i v_i^T)\), where \(v_i\) are integer three-vectors, \(b_i\ge0\) and \(b_i(0)=0\). Each increment has largest eigenvalue twice its smallest. Consequently \(2\lambda_{\min}(Q'_t)-\lambda_{\max}(Q'_t)\ge 2\lambda_{\min}(Q_t)-\lambda_{\max}(Q_t)\) throughout each time interval. The starting surface and its diameter bound remain fixed. The terminal matrix may move, with both marked tests and the unmarked witness recomputed by directed Cholesky using that actual endpoint. At a prescribed relative tolerance, testing the three full Gram entries for \(Q'_t\) and \(\widetilde g\) gives linear two-sided matrix inequalities. The implementation checks new candidates and their physical predecessor on the very same new tensor and reports the marked period price separately.
