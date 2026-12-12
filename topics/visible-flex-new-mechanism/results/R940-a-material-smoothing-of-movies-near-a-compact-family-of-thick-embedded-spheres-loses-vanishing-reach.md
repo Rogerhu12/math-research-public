@@ -99,3 +99,16 @@ For the proof, take the same \(g\)-geodesic as above. The two remainders \(B_i\)
  |V|\ge\ell_*^2,\quad |V'|\le2\beta d,\quad |V''|\le2d^2 .
 \]
 For \(N=V/|V|\) and tangent projection \(\Pi\), \(N''=\Pi V''/|V|-2(N\cdot V')N'/|V|-|N'|^2N\). This gives \(|N''|\le2K_N d^2\) and hence \(|N(s)-\bar N|\le aK_Nd^2\). Insert these bounds into the same covariance identity for \(E\), add the exact old chord variance, and divide by \(|\Delta Z|^2\ge(c-md)^2\ell^2\). This proves the two ordered ball inequalities. The companion bound in the previous section uses exact isometry and requires no \(b\).
+
+## Applying the chord price to two distinct physical movies
+
+The [degree-eighteen T18 motion](R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) and the [joint-time cubic JT54 motion](R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md) were evaluated at the 649 physical clocks used in the latter report. The proposed new motion joins successive positions by straight chords in material Cartesian coordinates. Quarter-turn reversal reduces its 648 time intervals to 324. For each adjacent pair the computation evaluated the first derivatives, round covariant Hessians and both jet differences on the same material sphere, including regular polar limits.
+
+| Actual controls | Spatial rule per radial interval and quadrant | Largest first derivative difference | Largest covariant Hessian difference | Largest one-quarter squared first difference | Smallest radius supplied by the chord price |
+|---|---|---:|---:|---:|---:|
+| T18 | 4 radial, 120 angular | .01176193 | .551517 | .000034586 | .00732717 |
+| T18 | 7 radial, 240 angular | .01176164 | .551820 | .000034585 | .00729026 |
+| JT54 | 4 radial, 120 angular | .01175626 | .552386 | .000034553 | .00733443 |
+| JT54 | 7 radial, 240 angular | .01175593 | .552713 | .000034551 | .00729756 |
+
+The inherited-radius column evaluates the sufficient inequality above assuming radius .298832 at the endpoints of each chord. It is a finite material evaluation of that inequality. The finer T18 rule finds singular values from .4874604 to 3.384224 and a largest round Hessian norm of 102.7722. These values account for the large discrepancy between the small registered one-quarter Gram decrement and the weak radius estimate. This particular sufficient test does not establish the required .2988-radius geometry for either chord replacement. T18's existing continuous certificate concerns its original degree-eighteen positions. The physical two-jet price used the coefficients and evaluated actual world positions of both movies separately. [Run 48985796558](https://github.com/Rogerhu12/math-research-public/actions/runs/48985796558), job 150668843224, artifact 16623757082, SHA-256 d661daaa8b08919e1288539eccfd272109200d3853b23d4159f4eab57d19f710.
