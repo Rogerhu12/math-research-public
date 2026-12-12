@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a4d5f8cc26cd9d4f170e64b84bcd4346efba30e4
+最近读过的提交：b8eb46ff4c9b2b9c12e5aaa18f628a040958ce1f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2524：One order-p anti-invariant Brauer lift density detects the whole usual primary on a fixed family of primes
-
-一个规范单阶 $p$ 反不变 Brauer 类的实际单处扭子提升密度 $D_1>p^{-4}$ 恰等价原通常主部有限。亦等价于某个有限全局阶上限已过此门槛，且 $D_{j+1}/D_j=p^{-3-\delta_p}$。[完整证明](results/R2524-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md)。
-
 ### R2525：A power-saving classical weight cutoff for the entire inert Hilbert test by four rational phases
 
 $p,q\equiv11\bmod120,\ p\mid q+1,\ q\le p^C$。两个固定平方类的四个 CRT 根至少一个允许短惯素倍增，使完整非零惰性域导数保真降到指标 $O(pq\,p^{-2\delta})$。任意 $\delta<1/24$，固定水平 $16N$、权 $O(pq\,p^{-\delta})$ 即检出所有此类模 $p$ 非零，$q\ge p^2$ 时可取 $\delta<1/12$。[完整证明](results/R2525-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md)。
+
+### R2526：The old forward two-isogeny operator and the trace-fifteen shell for every maximal Heegner field
+
+以层 $6075$ 上的旧有向二步 $2$-同源段及生成元 $(\pm15+\sqrt{-d})/2$，范数 $(d+225)/4$。原处 $p$ 只增至对数精度即可强迫真迹 $\pm15$，由基本判别式得极大性。一项固定正向 $U_2$ 幂乘良 Hecke 壳精确读出完整 Hilbert 陪集。[完整证明](results/R2526-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md)。

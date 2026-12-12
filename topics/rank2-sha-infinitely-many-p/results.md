@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2526（The old forward two-isogeny operator and the trace-fifteen shell for every maximal Heegner field）**。以层 $6075$ 上的旧有向二步 $2$-同源段及生成元 $(\pm15+\sqrt{-d})/2$，范数 $(d+225)/4$。原处 $p$ 只增至对数精度即可强迫真迹 $\pm15$，由基本判别式得极大性。一项固定正向 $U_2$ 幂乘良 Hecke 壳精确读出完整 Hilbert 陪集。[完整证明](results/R2526-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md)。
+
 - **R2525（A power-saving classical weight cutoff for the entire inert Hilbert test by four rational phases）**。$p,q\equiv11\bmod120,\ p\mid q+1,\ q\le p^C$。两个固定平方类的四个 CRT 根至少一个允许短惯素倍增，使完整非零惰性域导数保真降到指标 $O(pq\,p^{-2\delta})$。任意 $\delta<1/24$，固定水平 $16N$、权 $O(pq\,p^{-\delta})$ 即检出所有此类模 $p$ 非零，$q\ge p^2$ 时可取 $\delta<1/12$。[完整证明](results/R2525-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md)。
 
 - **R2524（One order-p anti-invariant Brauer lift density detects the whole usual primary on a fixed family of primes）**。一个规范单阶 $p$ 反不变 Brauer 类的实际单处扭子提升密度 $D_1>p^{-4}$ 恰等价原通常主部有限。亦等价于某个有限全局阶上限已过此门槛，且 $D_{j+1}/D_j=p^{-3-\delta_p}$。[完整证明](results/R2524-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md)。
