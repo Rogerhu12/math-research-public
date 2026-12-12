@@ -57,3 +57,5 @@
 - [R2232](results/R2232-five-physical-meshes-with-the-three-calibrated-mirror-lengths-and-a-fourth-independently-tested-area-constraint.md) 保持三条镜面标长再校准总面积，29 钟独立面积测差低于 8.446e−18；五个真实网格可下载，尚缺全时面积余量。
 
 - [R2451](results/R2451-circulation-determines-optimal-values-for-physical-whitney-jets.md) 固定梯度、放开节点值的 Whitney 最小常数等于有向环价格，4278 点拟合仍留 >2.67811 ppb。
+
+- [R2506](results/R2506-full-time-embedding-and-both-displacements-for-six-spline-spheres.md) 六条完整候选样条运动全时位移增量 <.000194，肩盘切向增量 <.003/.0082；全时嵌入、D₀<3.306938、材料>.6632665、像距>.0649665，法管只剩曲率。
