@@ -59,3 +59,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.881.** [One extra order in both splitting types, the quintic restriction and an automatic zero](results/R57-881.md). 对所有大 p，第一行在 X(X+π)(π,X)^(s−1) 中。原主部无限强制五次项成比例 1、15、50、60、24。R880 序列的移动素数整除恒成立，不能用它的普通非零推出 G1。
 
 - **R57.882.** [The entire inert angular orbit and fixed Kronecker theta coefficients](results/R57-882.md). 所有大惰性 p，j≡1 mod 4 的整族至少 p/8+s_p−o(p) 个固定高权中心系数模 p 非零，扣掉非本原时另有更精细上界。两条原 Coleman 行给出延至 p−3 阶的非中心值约束。
+
+- **R57.883.** [Exact Frobenius reciprocity for the first surviving coefficients on the two inert rows](results/R57-883.md). 对所有大惰性 p，b_s=a_{s+1}^p=−i a_{s+1}。一个辅助分裂素数校准两组首个齐次项的全部比例。R882 的两组非中心值和满足 U₂=iW₂，首项非零问题合一。
