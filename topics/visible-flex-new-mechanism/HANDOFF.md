@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f68334f4f5782e0b9851427c91cc0340dcf6b14b。
+最近已读公开根与本题 README 的提交：a87f091aa4873618a77d9f5410f487923b9b5120。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -32,7 +32,7 @@
 
 [实盘经速投影](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#hard-radial-projection-on-the-nineteen-real-controls) 径向离散误<3e−15，谱.002189，粗焦.982漏独检1.076，近v=.000074。改含腰求积。
 
-[三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
+[整钟单压力方程](results/R940-one-pressure-parameter-and-a-stationary-phase-for-correcting-the-whole-closed-motion.md) G=g+λQ、⟨S,Q⟩=t时势导=−λ，对g导恰S。给弱球不动点和真带标量逆。余全帽增广支与时范数。
 
 [整时应力矩全可控](results/R940-one-static-tensor-can-prescribe-the-entire-stress-moment-on-an-exact-thick-hyperbolic-motion.md) 半宽.425精确双曲实带仍有管.29869和两签。实张量给任意光滑矩，H^(14+3k)→C^k。余含帽补方程与非线性。配额恢复。
 

@@ -424,3 +424,5 @@
 - R940 已证明 [66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
 
 - R940 已证明 [整时应力矩全可控](results/R940-one-static-tensor-can-prescribe-the-entire-stress-moment-on-an-exact-thick-hyperbolic-motion.md) 半宽.425精确双曲实带仍有管.29869和两签。实张量给任意光滑矩，H^(14+3k)→C^k。余含帽补方程与非线性。配额恢复。
+
+- R940 已证明 [整钟单压力方程](results/R940-one-pressure-parameter-and-a-stationary-phase-for-correcting-the-whole-closed-motion.md) G=g+λQ、⟨S,Q⟩=t时势导=−λ，对g导恰S。给弱球不动点和真带标量逆。余全帽增广支与时范数。

@@ -433,3 +433,5 @@
 - 2026-12-12 06:32:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 三次实桥两次梯度误.07257，第二次误触空闲阻尼，续用实体系数雅可比。修正全局逆交换式的显示与固定五姿输入生成位置。
 
 - 2026-12-12 06:37:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时应力矩全可控](results/R940-one-static-tensor-can-prescribe-the-entire-stress-moment-on-an-exact-thick-hyperbolic-motion.md) 半宽.425精确双曲实带仍有管.29869和两签。实张量给任意光滑矩，H^(14+3k)→C^k。余含帽补方程与非线性。配额恢复。
+
+- 2026-12-12 06:40:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整钟单压力方程](results/R940-one-pressure-parameter-and-a-stationary-phase-for-correcting-the-whole-closed-motion.md) G=g+λQ、⟨S,Q⟩=t时势导=−λ，对g导恰S。给弱球不动点和真带标量逆。余全帽增广支与时范数。
