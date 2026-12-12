@@ -37,21 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16605520276/zip" > parent.zip; then break; fi
           done
-          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
+          echo '61cc56d0a3d5e310147fe5d3c92ef351683bb07794c4a9f2b591ec480200d24c  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
-          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16609485263
-          for delay in 0 60 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
-          done
-          echo 'cd98991594eeb0597c9bf93d48eae07b8e82724702c4b29f35e30a19f49c7f57  previous.zip' | sha256sum -c -
-          unzip -p previous.zip 'local-1.npz' > 'annulus/local-1.npz'
-          printf '%s  %s\n' '9e97df2535f6577bbedd729837e633694c552fa68d3fa6bb88d858153ae5dbb1' 'annulus/local-1.npz' | sha256sum -c -
-      - name: Check the actual seventeen disks across all cells and the two cubic corrections
+          unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
+          echo 'd42e47d6f1adba6dd8cfc9d06b4b595509417b6bf1fabe0e03ceaf07a2a23544  annulus/arrow-1.npz' | sha256sum -c -
+      - name: Enclose the new analytic waist in time by the second derivative integral
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
