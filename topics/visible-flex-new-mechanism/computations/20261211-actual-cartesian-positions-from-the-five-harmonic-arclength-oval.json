@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Return only support tests. On the actual five maps prove X.N>R and normalized support>.203. On entirely new piecewise linear bridges between actual neighboring maps, also test X.N>.14 and normalized support>.097, with N unit. No tube conclusion for these new bridges from the tests here.",
+  "continuation": "Use gradient (X,Y,Z/32) instead of Euclidean radius. Prove positive transversality on all nodes and even on all four actual straight bridges. The corrected gradient only enters the support tests. The five positions keep all previously verified tube and spectral tests.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -253,9 +253,9 @@
   ],
   "limit": 0.0000312,
   "ng": 1,
-  "quadrant": 384,
-  "depth": 17,
-  "max_angle": 12,
+  "quadrant": 256,
+  "depth": 11,
+  "max_angle": 7,
   "order": 17,
   "trial_depth": 22,
   "mark_tolerance": 1e-10,
@@ -263,7 +263,9 @@
   "waist": 12,
   "point_pressure": 112,
   "introduce": false,
-  "ratio": 0.203,
-  "bridge_ratio": 0.097,
-  "bridge_R": 0.14
+  "ratio": 0.009,
+  "bridge_ratio": 0.006,
+  "bridge_R": 0.002,
+  "kappa": 0.03125,
+  "clear": 0.003
 }
