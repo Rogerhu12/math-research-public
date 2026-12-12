@@ -45,3 +45,5 @@
 - [R2486](results/R2486-finer-radial-and-angular-tests-on-the-same-full-normal-reference.md) 固定 R2438 第 1 组初度量十一钟比较，末钟峰 .302914 降至 .088936 ppb，细径向与高角阶两组最高都回到 .972 的肩部。
 
 - [R2469](results/R2469-two-isolated-simple-cap-contacts-at-two-clocks.md) 初时和 5/256 的四个盘内特征相切点均经 320 位区间收缩证为单根，得到非零斜率差导数。
+
+- [R2439](results/R2439-complete-ambient-position-refinement-on-the-actual-closed-movie.md) 真实整球三维样条在去重 148 钟峰 2.562352、2.472486、2.267588 ppb，24 nm 控制盒保全时几何。
