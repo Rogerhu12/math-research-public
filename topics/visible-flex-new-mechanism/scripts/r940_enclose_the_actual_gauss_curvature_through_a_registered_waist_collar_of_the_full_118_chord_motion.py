@@ -914,6 +914,61 @@ def coupled_mirror_moments(options,cfg,V,K,n,scale,report,weights,shared):
     (report/'positive-mirror-and-diagonal-five-quantity-fit.json').write_text(json.dumps(out,indent=2)+'\n')
 
 
+def price_closed_five_integrals(options,report,raw,times,X,N,lengths,mark,axis):
+    from scipy.optimize import minimize_scalar
+    from math import pi
+    B=np.full((4,4),4.);np.fill_diagonal(B,0.)
+    B[0,:]=2*pi;B[:,0]=2*pi;B[0,0]=4*pi
+    V=np.tile(lengths,(len(times),1))
+    bound=np.column_stack((raw[:,1],V))
+    dual=np.linalg.solve(B,bound.T).T
+    J=raw[:,0]-np.einsum('ij,ij->i',dual,bound)
+    if min(J)<=0:raise ArithmeticError(('opposite quadratic signs',min(J),max(J)))
+    scale=np.sqrt(J[0]/J)
+    increments=np.linalg.solve(B,(bound[0]-scale[:,None]*bound).T).T
+    if np.max(abs(increments[:,1]-increments[:,2]))>1e-12:raise ValueError('long mirror symmetry lost')
+    smallest=np.maximum(0,-np.min(increments[:,1:],axis=0))
+    old_radius=.29872095
+    X=X.reshape(-1,3);N=N.reshape(-1,3)
+    trials=[]
+    for guard in options['single_root_moments']['width_guards']:
+        width=smallest+guard
+        def diameter(z0):
+            y=np.abs(X+z0*N)+width
+            return 2*np.sqrt(np.einsum('ij,ij->i',y,y).max())
+        def required(z0):
+            return np.max((diameter(z0)/10+abs(z0+increments[:,0]))/scale)
+        limit=options['single_root_moments']['offset_search']
+        fit=minimize_scalar(required,bounds=(-limit,limit),method='bounded',
+                            options={'xatol':1e-12,'maxiter':80})
+        z0=min([fit.x,0.,-limit,limit],key=required)
+        u=increments+np.r_[z0,width]
+        r0=diameter(z0)/10
+        four=scale[:,None]*bound+u@B
+        area=scale**2*raw[:,0]+2*scale*np.einsum('ij,ij->i',bound,u)+np.einsum('ij,ij->i',u@B,u)
+        intercepts=scale[:,None]*axis+u[:,0,None]+u[:,1:3]
+        spot=np.argmin(scale*old_radius-abs(u[:,0]))
+        result=dict(width_guard=guard,initial_normal_offset=z0,initial_widths=width.tolist(),
+                    initial_diameter=10*r0,marked_margin=mark-.3*10*r0,
+                    required_original_radius=required(z0),
+                    required_original_inner=float(np.max((r0-u[:,0])/scale)),
+                    required_original_outer=float(np.max((r0+u[:,0])/scale)),
+                    smallest_transferred_radius=float(np.min(scale*old_radius-abs(u[:,0]))),
+                    worst_transfer_time=float(times[spot]),reach_margin=float(np.min(scale*old_radius-abs(u[:,0]))-r0),
+                    first_chord_intercept_change=(intercepts[4]-intercepts[0]).tolist(),
+                    max_absolute_five_residual=float(max(np.max(abs(four-four[0])),np.max(abs(area-area[0])))),
+                    targets=[*four[0].tolist(),area[0]],minimum_width=np.min(u[:,1:],axis=0).tolist(),
+                    maximum_width=np.max(u[:,1:],axis=0).tolist(),
+                    normal_offsets=[min(u[:,0]),max(u[:,0])])
+        trials.append(result)
+        np.savez_compressed(report/('single-root-physical-five-integrals-'+str(len(trials))+'.npz'),
+                            times=times,invariants=J,scale=scale,u=u,raw_moments=raw,intercepts=intercepts)
+    row=dict(all_clocks=len(times),minimum_invariant=min(J),maximum_invariant=max(J),
+             initial_invariant=J[0],scale_range=[min(scale),max(scale)],trials=trials)
+    print('TRUE FIVE INTEGRALS FROM ONE POSITIVE SQUARE ROOT',json.dumps(row),flush=True)
+    (report/'five-physical-integrals-and-the-diameter-required-by-the-real-positive-widths.json').write_text(json.dumps(row,indent=2)+'\n')
+
+
 def mirror_expansion(options,root,cfg,V,K,n,scale,report,shared):
     from scipy.optimize import minimize,brentq
     from math import comb,pi
@@ -928,7 +983,8 @@ def mirror_expansion(options,root,cfg,V,K,n,scale,report,shared):
     nt=options['diameter_angle'];nr=options['diameter_radial']
     u=np.arange(nr+1)/nr
     B=np.array([comb(5,k)*u**k*(1-u)**(5-k) for k in range(6)]).T
-    H=trig_jets(np.asarray(V[0][:n],dtype=float),shared,cfg['top'],float(cfg['C']),options['fft_count'],nt)[0]
+    harmonics=trig_jets(np.asarray(V[0][:n],dtype=float),shared,cfg['top'],float(cfg['C']),options['fft_count'],nt)
+    H=harmonics[0]
     C=np.array(src.bernstein(cfg,V[0][n:],K).tolist(),dtype=float).reshape(len(cfg['mesh'])-1,3,6,-1)
     field=np.einsum('jk,dimk->dimj',H.T,C,optimize=True)
     X0=np.einsum('vm,dimj->dvji',B,field,optimize=True)*float(scale)*np.exp(axes)
@@ -936,6 +992,28 @@ def mirror_expansion(options,root,cfg,V,K,n,scale,report,shared):
     if not .89704<mark0<.89708:raise ValueError(('different true macro',mark0))
     vlength=4*2.286170309431882;wlength=4*1.5932973804618084
     lengths=np.array([vlength,vlength,wlength]);a=AM[:,0];m=AM[:,1]
+    if options.get('single_root_moments'):
+        mesh=np.asarray(cfg['mesh'],dtype=float);sp=np.diff(mesh)
+        bu=np.array([comb(4,k)*u**k*(1-u)**(4-k) for k in range(5)]).T
+        xu=np.einsum('vm,dimj->dvji',bu,5*np.diff(field,axis=2)/sp[:,None,None,None],optimize=True)
+        aa=np.einsum('jk,dimk->dimj',harmonics[1].T,C,optimize=True)
+        xa=np.einsum('vm,dimj->dvji',B,aa,optimize=True)
+        diagonal=float(scale)*np.exp(axes)
+        N=np.cross(xa*diagonal,xu*diagonal)
+        norm=np.linalg.norm(N,axis=-1)
+        if min(norm[:-1].ravel())<1e-10 or min(norm[-1,:-1].ravel())<1e-10:raise ArithmeticError('nonpolar singular sample')
+        N[-1,-1,:,:]=[0,0,1];norm[-1,-1,:]=1;N/=norm[:,:,:,None]
+        marks=[]
+        for pose in V:
+            hj=trig_jets(np.array(pose[:n],dtype=float),shared,cfg['top'],float(cfg['C']),options['fft_count'],nt)[0]
+            mat=np.array(src.bernstein(cfg,pose[n:],K).tolist(),dtype=float)[:18:6]
+            vals=mat@hj*float(scale)
+            marks.append([vals[0,0],vals[1,-1]])
+        mk=np.asarray(arc.cardinal_rows(cfg),dtype=float)@np.array(marks)
+        oldaxes=np.column_stack([np.interp(stamps,np.arange(len(mk)),mk[:,i]) for i in range(2)])
+        oldaxes*=np.exp(np.array(src_data['actual_scale_roots'])[:,:2])
+        if np.max(abs(oldaxes[0]-[X0[0,0,0,0],X0[0,0,-1,1]]))>1e-8:raise ArithmeticError('wrong true marked axes')
+        return price_closed_five_integrals(options,report,AM,stamps,X0,N,lengths,mark0,oldaxes)
     radius=.29872095;old_radius=np.max(np.linalg.norm(X,axis=1))
     def wholeD(s):
         return 2*np.sqrt(np.max(np.sum((X+s)**2,axis=1)))
