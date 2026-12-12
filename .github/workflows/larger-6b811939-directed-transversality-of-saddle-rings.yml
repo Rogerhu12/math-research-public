@@ -1,0 +1,209 @@
+name: Certify material transversality at both asymptotic roots on complete rings
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-directed-transversality-of-saddle-rings.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      matrix:
+        part: [0,1]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 230
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - name: Bound both positive-time sections of the entire convex hull
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > negative.py <<'NEGATIVE'
+          """Directed curvature signs on closed native shoulder rectangles at actual positive times."""
+          import hashlib,json,math,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.ndimage import distance_transform_edt,label
+          from flint import arb,arb_mat,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          TIMES=(5/256,.015225383132953851)
+          NQ=192
+          def diff(c):
+              z=[arb(0) for _ in c]
+              for i,v in enumerate(c):
+                  for j in range(i-1,-1,-2):z[j]+=i*(1 if j==0 else 2)*v
+              return z
+          def exact_setup(t):
+              cfg,bases,zs=P.model()
+              bank=E.exact_coefficients([t],cfg,bases,zs)[0][:3]
+              X=E.ex(S.X);polys=[]
+              for a in range(3):
+                  ls=[]
+                  for m in range(58):
+                      c=[arb(0) for _ in range(60)]
+                      for grp in bank:
+                          for l,v in enumerate(grp[a].get(m,[])):c[l]+=v
+                      d=[2/X*v for v in diff(c)]
+                      dd=[2/X*v for v in diff(d)]
+                      ls.append((c,d,dd))
+                  polys.append(ls)
+              slab=0 if t<=.25 else (1 if t<=.75 else 2)
+              ts=[0,.25,.75,1];s=(E.ex(t)-E.ex(ts[slab]))/(E.ex(ts[slab+1])-E.ex(ts[slab]))
+              ww=[E.ex(v)*math.comb(25,k)*s**k*(1-s)**(25-k) for k,v in enumerate(S.wt[slab])]
+              norm=sum(ww);ww=[q/norm for q in ww]
+              knots=np.empty((len(S.xk),3,26,3),dtype=object);s0,s1=map(E.ex,S.seam)
+              for j in range(len(S.xk)):
+                  for a in range(3):
+                      for m in range(int(a!=2),26,2):
+                          src=S.U0[slab,:,j,:,m,a] if j+1<len(S.xk) else S.V0[slab,:,-1,:,m,a]
+                          val=[sum(v*E.ex(z) for v,z in zip(ww,src[:,i])) for i in range(3)]
+                          if j+1==len(S.xk):val=[val[0],s0*val[1],s0*s0*val[2]+s1*val[1]]
+                          knots[j,:,m,a]=val
+              return polys,knots
+          
+          def angular():
+              arcs=[(arb.pi()*j/(2*NQ)).union(arb.pi()*(j+1)/(2*NQ)) for j in range(NQ)]
+              ops=[]
+              for axis in range(3):
+                  mats=[[],[],[]]
+                  for m in range(58):
+                      angles=[a*m for a in arcs]
+                      y=[q.sin() if axis==1 else q.cos() for q in angles]
+                      d=[m*(q.cos() if axis==1 else -q.sin()) for q in angles]
+                      for rows,ls in zip(mats,(y,d,[-m*m*v for v in y])):rows.append(ls)
+                  ops.append([arb_mat(v) for v in mats])
+              return ops
+          def horner(c,x):
+              y=arb(0)
+              for a in reversed(c):y=y*x+a
+              return y
+          def old(co0,co1,h,z):
+              a,d,e=co0;b,f,g=co1
+              A=h*d;B=h*h*e/2;i=b-a-A-B;k=h*f-A-2*B;l=h*h*g/2-B
+              c=[a,A,B,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l]
+              return [horner(c,z),horner([k*c[k] for k in range(1,6)],z)/h,
+                      horner([k*(k-1)*c[k] for k in range(2,6)],z)/(h*h)]
+          def radial(j,polys,knots,Q):
+              X=E.ex(S.X);lo=E.ex(S.xk[j]);hi=E.ex(S.xk[j+1]);h=hi-lo
+              ends=[(2*x/X-1).acos() for x in (lo,hi)]
+              theta=ends[0].union(ends[1]);T=arb_mat([[(i*theta).cos()] for i in range(60)])
+              z=arb(0).union(arb(1));result=[]
+              for a in range(3):
+                  v=[[arb(0) for _ in range(58)] for k in range(3)]
+                  for m in range(int(a!=2),58,2):
+                      w=(arb_mat(polys[a][m])*T).tolist()
+                      l=old(knots[j,:,m,a],knots[j+1,:,m,a],h,z) if m<26 else [arb(0)]*3
+                      for k in range(3):v[k][m]=w[k][0]+l[k]
+                  M=arb_mat(v);V=M*Q[a][0];D=M*Q[a][1];D2=M*Q[a][2]
+                  result.append([[V[1,k],D[0,k],V[2,k],D[1,k],D2[0,k]] for k in range(NQ)])
+              return result
+          def cross(a,b):return [a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]]
+          def regions(mask):
+              labs,n=label(mask);q=np.arange(NQ+1)*np.pi/(2*NQ);regions=[]
+              for j in range(1,n+1):
+                  m=labs==j;depth=distance_transform_edt(np.pad(m,1))[1:-1,1:-1]
+                  x,y=np.unravel_index(depth.argmax(),depth.shape);k=0
+                  while x-k-1>=0 and y-k-1>=0 and x+k+1<m.shape[0] and y+k+1<NQ and m[x-k-1:x+k+2,y-k-1:y+k+2].all():k+=1
+                  x0,x1,y0,y1=x-k,x+k+1,y-k,y+k+1
+                  rad=.5*min(S.xk[x1]-S.xk[x0],q[y1]-q[y0])*.227
+                  regions.append(dict(count=int(m.sum()),box_indices=[int(z) for z in (x0,x1,y0,y1)],
+                                      radial=[S.xk[x0],S.xk[x1]],angles=[q[y0],q[y1]],material_radius=float(rad)))
+              return sorted(regions,key=lambda a:-a['count'])
+          def run(part):
+              ctx.prec=256;t=TIMES[part];p,k=exact_setup(t);Q=angular()
+              mask=np.zeros((len(S.xk)-1,NQ),dtype=bool);mild=mask.copy()
+              sign=np.zeros_like(mask,dtype=np.int8);gap=np.zeros_like(mask,dtype=float)
+              for j in range(mask.shape[0]):
+                  R=radial(j,p,k,Q)
+                  for i in range(NQ):
+                      x,y,b,d,e=zip(*(R[a][i] for a in range(3)));n=cross(x,y)
+                      det=E.dot(n,n)
+                      if not det>0:continue
+                      A,B,C=[E.dot(n,v) for v in (b,d,e)];disc=A*C-B**2
+                      mask[j,i]=bool(disc+arb(3)/100*det**2<0)
+                      mild[j,i]=bool(disc+arb(6)/1000*det**2<0)
+                      if not mild[j,i] or not (abs(C)>0):continue
+                      zx,zq=x[2],y[2];T=C*zx-B*zq;Q0=C*zx*zx-2*B*zx*zq+A*zq*zq
+                      if not (C*Q0>0):continue
+                      sig=1 if C*T>0 else (-1 if C*T<0 else 0)
+                      if not sig:continue
+                      root=(-disc).sqrt()
+                      # The product and sum give a positive lower bound even if the
+                      # direct difference of interval square roots is inconclusive.
+                      hi=(abs(T)+abs(zq)*root)/abs(C)
+                      ratio=(abs(B)+root)/abs(C)
+                      norm=(E.dot(x,x).sqrt()+ratio*E.dot(y,y).sqrt())**2
+                      bound=abs(Q0/C)/(hi*norm)
+                      val=float(bound.lower())*(1.-1.e-10)-1.e-14
+                      if val>0 and bound>E.ex(val):
+                          sign[j,i]=sig;gap[j,i]=val
+                  if j%32==31:print('NATIVE_ROWS',j+1,int(mask[:j+1].sum()),flush=True)
+              core=regions(mask);collar=regions(mild)
+              bands=[]
+              for name,ok in [('core',mask),('mild',mild)]:
+                  for sig in (-1,1):
+                      row=np.all(ok&(sign==sig),axis=1)
+                      edges=np.flatnonzero(np.diff(np.r_[False,row,False].astype(int)))
+                      for lo,hi in edges.reshape(-1,2):
+                          bands.append(dict(region=name,sign=sig,j=[int(lo),int(hi)],x=[S.xk[lo],S.xk[hi]],margin=float(gap[lo:hi].min())))
+              out=Path('negative-%d.npz'%part);np.savez_compressed(out,t=t,core=mask,mild=mild,x=S.xk,sign=sign,gap=gap)
+              report=Path('negative-%d.json'%part);report.write_text(json.dumps(dict(time=t,nq=NQ,core=core,mild=collar,bands=bands),separators=(',',':'))+'\n')
+              print('MATERIAL_RINGS',t,json.dumps(bands),flush=True)
+              print('CERTIFIED_NEGATIVE',t,int(mask.sum()),int(mild.sum()),json.dumps(core[:5]),hashlib.sha256(out.read_bytes()).hexdigest(),hashlib.sha256(report.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          NEGATIVE
+          python -u negative.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2299-negative-components-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/negative-${{ matrix.part }}.npz
+            ${{ runner.temp }}/negative-${{ matrix.part }}.json
