@@ -1,0 +1,16 @@
+{
+  "diameter_grid": 768,
+  "pieces": 16,
+  "moment_grid": 64,
+  "subwindows": 2,
+  "time_depth": 2,
+  "spatial": [
+    96,
+    192,
+    384,
+    768,
+    1536,
+    3072
+  ],
+  "angular_cap": 8500
+}
