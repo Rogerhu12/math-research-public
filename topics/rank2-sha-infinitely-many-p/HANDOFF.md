@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fa3b77bad4ee40aa74c96df1765a6a29455d7bc0
+最近读过的提交：e55e08e2bb3676bc707ae260b61d0b90e7868d38
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,14 +29,10 @@
 
 ## 新增数学结论
 
-### R2222：A solvable mixed-point quotient with precisely the original divisible directions at an ordinary prime
-
-每个大普通 $p$，原 Selmer 仿射域与独立驯反圆分阿贝尔域的混合点商全部可除子群和 Tate 模精确来自原通常群。反射域给有理正号，矩形差的有限块误差不含可除方向。[完整证明](results/R2222-a-solvable-mixed-point-quotient-with-precisely-the-original-divisible-directions-at-an-ordinary-prime.md)。
-
-### R2223：The exact real cubic field and a single rational ray trace for the common scalar
-
-两型共同常数 $\kappa=\sqrt[3]5\,q$，$q\in\mathbf Q_{>0}$，严格三次。两曲线完整 90 阶坐标域同为 $[F:K]=648$ 的射线域，$q$ 为式 (7) 的两枚有理迹之比，只用一个反实本原 90 阶点及 91 除法多项式。并得两行范数平方比与有限 Heisenberg 平移和之比。[完整证明](results/R2223-the-exact-real-cubic-field-and-a-single-rational-ray-trace-for-the-common-scalar.md)。
-
 ### R2220：One rational coefficient for both types by tracing a single fixed rotation potential
 
 固定 $g=(2+\sqrt{-3})/(2-\sqrt{-3})$，对同一旋转原函数取一次有限求和的一个系数，加原 $u_N/N^2$。所得有理数分母与 $N$ 取 gcd，素因子只来自通常主部有限处，每个此类保留素数最终皆出现。完全不用第一格、局部生成元选择或素数分型，允许任意异常提升。[完整证明](results/R2220-one-rational-coefficient-for-both-types-by-tracing-a-single-fixed-rotation-potential.md)。
+
+### R2224：Integral point saturation, independent abelian conductor relations, and a uniform height threshold
+
+普通两步可解塔中，$E(V)$ 的整饱和模去指定除点给整个通常主部。独立阿贝尔导子塔的饱和指数 $I_j=\prod_{i<j}|\Sha[p^i]|$，二阶对数差最终为原可除余秩。全 $K^{\rm ab}$ 任一非零原类的厚度 $n$ 代表去迹后标准高度至少 $(1-p^{-a})\beta_E p^{2n}/2$。[完整证明](results/R2224-integral-point-saturation-independent-abelian-conductor-relations-and-a-uniform-height-threshold.md)。
