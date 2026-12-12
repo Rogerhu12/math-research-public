@@ -435,3 +435,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.814.** [Near-factorial height on long intervals at every second center of a whole-plane lift](results/R57-814.md). 对任意满足 R802 的整函数解，三条强制序列各自的指数生成函数在任意非零复中心，即使删去有限项且整体缩放，若导数列落在固定数域，在任意大的若干段 [M,δM log M] 上其高度乘相对次数均超过 cN log N，任取 c<1。高斯有理时适用于公分母。
 
 - **R57.815.** [A determinant projection through arbitrary rational mixing and a uniform cubic-pole Fourier estimate](results/R57-815.md). 改用固定三阶极因子，保留 R813 的全部中心读数，分裂核上每个四次单位不变的 Fourier 和绝对值均与 L 的 3/2 次方可比。推行列式消去矩阵项的任意分母。固定行列式素支撑时，即使允许整个有理特殊酉群，一次差分原像的前 N 阶公分母对数也至少为常数乘 N log N。
+
+- **R57.816.** [Four fixed integral matrices realize the entire ordinary rotation lattice by mixed differences](results/R57-816.md). 两份 SL₂(Z) 各用同一对生成元，分别作用于两列标记。用次数不超过原截断常数倍的等变多项式恢复全部局部整格。给出有限整点网格、直和因子、同时指数及两行每个素数的精确阶，不再需要随截断变化的角或层。
