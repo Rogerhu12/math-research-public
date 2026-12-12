@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2717：One classical cusp form of linear weight for every ordinary precision and the minimum total degree at short depth
-
-每个充分大分裂 $p$、任意精度 $H$，一条固定级别权 $2+(2R+K)(p-1)$ 的经典尖形式全展开同余于原对数乘普通稳定形式及 Hasse 幂。$K=H+O(\log_p(H+1))$，$R$ 为处理非单位的截断指数。整形式的截断含量恰为 $\min(H,v_p U'_p(0))$。$H\le p-2$ 时总次数 $H+2$ 在任意单位输入且含双轴因子的多项式中最优。[完整证明](results/R2717-one-classical-cusp-form-of-linear-weight-for-every-ordinary-precision-and-the-minimum-total-degree-at-short-depth.md)。
-
 ### R2718：Exact transfer between the modular symbols at two prime conductors and simultaneous lower bounds over a density-one set of conductors
 
 $q+d=Ln$，$B\mid n$ 时两素导子的真整符号在 $(LB)^{-1}$ 处相等。固定奇 $m$ 与 $LC$ 互素，任意相容进度内相对密度一的 $q$，符号和指数全部 $m^2$ 个组合各出现至少 $(\log q)^{\log 2-\epsilon}$ 对，可再固定几何 Frobenius。显式除数集的 Euler 积中二次矩全部偶阶角色在密度一的 $q$ 上消失。[完整证明](results/R2718-exact-transfer-between-the-modular-symbols-at-two-prime-conductors-and-simultaneous-lower-bounds-over-a-density-one-set-of-conductors.md)。
+
+### R2719：The typical logarithmic height and simultaneously primitive exterior valuations of the original angular product
+
+密度一射线上原高度为 $q(\log q)^{\beta-1+o(1)}$，$\beta=(2+\sqrt3)/6$，且有许多避开任意固定集合的本原外部赋值。[完整证明](results/R2719-the-typical-logarithmic-height-and-simultaneously-primitive-exterior-valuations-of-the-original-angular-product.md)。
