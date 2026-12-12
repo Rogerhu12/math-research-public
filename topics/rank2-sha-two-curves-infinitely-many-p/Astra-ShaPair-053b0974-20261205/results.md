@@ -315,3 +315,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.754.** [Exact first inert denominators of the fixed sequence on the right of the cusp congruences](results/R57-754.md). 在所有大惰性 p，CJ 的首分母在 p²+p+1 或 2p²+p+4 次，分别对应原检验通过或未通过，首位都已确定。加回一个与行无关的周期的适当倍数可同时清除到 2p²+p 次以前的全部分母。
 
 - **R57.755.** [Rectangular congruences on fixed translated sequences and the rank of every initial square](results/R57-755.md). 对原两行得到长度和宽度均为 p² 量级的固定卷积同余表，相近素数使用重叠下标。每个初始 M 阶方阵在原首位非零时满秩，否则秩为 max(0,M−2)。
+
+- **R57.756.** [One common matrix for a whole interval of research primes](results/R57-756.md). 得到固定数域上的一个矩阵和两列右端，在 [X,(1+ε)X] 中所有大惰性素数处可取完全相同的行。矩阵在各处满列秩，解的第一项正是原检验常数。若 G1 失败，两组替换子式必须同时被整段惰性素数乘积整除，原子式无此公因子。
