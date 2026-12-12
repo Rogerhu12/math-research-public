@@ -43,3 +43,5 @@
 - [R2393](results/R2393-the-complete-physical-initial-sphere-has-no-flat-point.md) 全初面至少一个主曲率绝对值大于 .00298043，肩部大于 .13444826，覆盖两极和所有缝。
 
 - [R2322](results/R2322-avoiding-characteristic-parabolic-arcs-at-every-positive-time-while-keeping-the-initial-sphere.md) 高度室内总正曲率小于 4π 时可一次排好全部分量。五阶多项式微扰全时排除特征抛物段，保持原初面。
+
+- [R2335](results/R2335-the-paid-two-wave-periodic-rings-at-fixed-metric-effect.md) 按理想效应定标的两支共相位真波，公开实测全环余项仍超目标改变量。
