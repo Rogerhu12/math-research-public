@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：96086d291b29c10b41bfcbfc51a1adfa0eedc370。
+最近已读公开根与本题 README 的提交：86f7d4d33c7fd88e09bdbf9d6918e5675a39af4c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [有限实姿一般满射](results/R940-the-simultaneous-free-metric-derivative-is-onto-for-a-generic-finite-tuple-of-immersions.md) 可独立微调的有限整闭面组，四喷脱共根、有限阶Airy多项式排应力。给全局线性解，不控微扰前后或时网常数。
 
-[半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。
+[五姿新中心](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-low-turns-on-the-actual-five-position-sphere) 低转目标.028，独谱26.4752 ppm、焦.98802、腰标.89643597，查31.2 ppm整域。
 
 [66弦全时2095 ppm](results/R940-the-full-thick-sphere-at-2095-ppm-on-sixty-six-physical-time-intervals.md) 23075331叶无余，D₀<2.98804、整管≥.29887。末1/8640两签>.8976613且除有限时去标正。续全域压谱和固定g精化。
 
