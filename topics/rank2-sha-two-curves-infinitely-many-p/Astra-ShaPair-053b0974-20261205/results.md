@@ -379,3 +379,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.786.** [A forced coefficient growth rate for arbitrarily slow infinite arrays](results/R57-786.md). 选择一次足够慢的指数上界 B 后，每个非零正组在无穷多个次数上必须支付至少 (log|2+i|+E log|3+2i|)/2 乘 n/B(n) 的对数代价，按上极限计。此界同时适用于两个原行和全部固定组。
 
 - **R57.787.** [Removing the factor two in simultaneous integral rounding](results/R57-787.md). 把双行整核分为两个短一格的单行核，再按共用的次指数公因子传递普通和。每个固定正组的算术舍入开销在首常数上达到 R786 的下界。
+
+- **R57.788.** [Sharp growth of actual integral series after adding a sparse set of angles](results/R57-788.md). 在每组方格增加 O(B log² B) 个标签，若 G1 失败则同时存在开圆盘整解，每一固定非零正组的 B(n)/n 倍系数对数上极限恰为两基高度之和的一半。因而角网和解析尾项本身不能把成本再提高。
