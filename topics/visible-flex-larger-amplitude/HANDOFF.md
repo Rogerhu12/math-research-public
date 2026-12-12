@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 24fc7957320ffd42871fb4b733c5b09a25db923e
+Latest README comparison: caba4b807c330c215510bf1a7191895a669f1928
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/14f3fd3bcf23c7b7fdf700f4c4922f26cc946395/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -23,3 +23,5 @@ Latest README comparison: 24fc7957320ffd42871fb4b733c5b09a25db923e
 [R2136](results/R2136-a-strict-waist-load-excess-on-the-continuous-terminal-trial.md) 64 段连续径向试函数的两条终迹与任意极迹搭配，3.014 预算仍严格超出 .0556、.0727。
 
 [R2243](results/R2243-three-spatial-refinements-of-one-redesigned-physical-initial-sphere.md) 另行冻结一个共同初面。三层空间精化在 88 钟测得 1.571575453、1.567866320、1.565512427 ppb，整段全域 <.997 ppm，reach >.3307958。
+
+[R2329](results/R2329-whole-time-exact-material-disks-at-any-finite-set-on-the-thick-sphere.md) 任意有限标点可各得正宽固定材料盘，全时精确同度量。整域 <.39 ppm，reach >.330799。盘外无趋零保证。

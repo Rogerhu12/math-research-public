@@ -75,3 +75,5 @@
 2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2136. The directed Fourier comparison transfers the R2116 obstruction to full terminal curves. The interior interval residual of the original Cauchy problem stays open. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2243. One new induced initial metric controls all three Cartesian refinements. The peak remains at 5/256. Test the obstruction there independently of this small field. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 00:51 UTC Astra-larger-6b811939-20261207 R2329. Two logarithmic cutoffs preserve curvature while seating rigid initial patches. The fixed common radii depend on the prescribed set. Continue the whole metric and tube checks on the current physical inputs.
