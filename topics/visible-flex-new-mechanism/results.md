@@ -355,3 +355,7 @@
 - [两条新435段实物](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md)分别改全结点增益与时空143个混合系数，均严格全管、双宏。后者初径≤2.58693155、管≥.258693155，双签>.308878/.577110D₀，固定靶独网误差.318255。
 
 - R940 已证明 [精确C²路径的有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md) 固定g和R，稀网链各级通过⇔C¹,¹精确连通集；加空间二阶系数振幅及各尺度遍历块数⇔C²真运动。等号可留，待实链。
+
+- [第五球法向二阶修正](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md#固定八分步初面校正实际双足处的法向二阶导数)在固定实际初面和同一加密网上把焦、普通足、柱足由 1.086779、1.057285、1.008621 降至 1.070812、1.042204、1.007984，谱误 .572430 未降。
+
+- [Hu 闭平截面的限制](results/R940-planar-closed-geodesic-sections-of-a-warped-Hu-annulus-force-a-cylinder-or-a-surface-of-revolution.md)。对闭横截逐处近似平面且有共同正下界的整闭法管，半开实际指数芯有严格正的联合谱误/厚度间隙，尚无 1 ppm 数值。新[终肩外接](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#fitting-the-exterior-of-the-protected-terminal-strip)经 120 个世界系数将独网焦比从 2.05464 降到 1.26153。
