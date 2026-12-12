@@ -1,4 +1,4 @@
-name: Fit continuous physical radial squared gains to the whole original R2151 motion and bound their curvature
+name: Price physical radial polynomials on the actual complete 393-clock R2151 path
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,15 +8,9 @@ permissions:
   actions: read
 jobs:
   polar:
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        part: [0,1,2,3]
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 345
     env:
-      SECTION: '${{ matrix.part }}'
       OPENBLAS_CORETYPE: 'Haswell'
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -39,131 +33,255 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          pattern: signed-gauss-*
+          run-id: 48916814913
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
+          path: normal
       - uses: actions/download-artifact@v4
         with:
-          name: common-scaled-envelope
-          run-id: 48977667362
+          pattern: physical393-geometry-*
+          run-id: 48985324151
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/shared-scales
-      - name: Solve the physical radial gains and evaluate their exact rank-one Gram term
+          path: geom
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole393-true-differential
+          run-id: 48977807956
+          github-token: ${{ github.token }}
+          path: coarse
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-near-*
+          run-id: 48985260262
+          github-token: ${{ github.token }}
+          path: near
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-far-*
+          run-id: 48985260262
+          github-token: ${{ github.token }}
+          path: far
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: state
+      - name: Enclose every material direction and every real clock after a global ambient radial change
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > radial_world.py <<'RADIAL'
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3
+          cat > profile.py <<'WORLD'
+          import hashlib
+          import json
+          from functools import lru_cache
           from pathlib import Path
-          from fractions import Fraction as Fr
-          import hashlib,json,math,os
+          
           import numpy as np
-          from scipy.interpolate import BSpline
           from scipy.optimize import linprog
-          import three,fixed_local as S
-          den=2**55
-          ppb=10**9
-          sizes=[4,8,16]
-          def mesh(kind):
-              nx,ny,nq,off=[(125,85,71,.281),(197,139,113,.637),(231,167,137,.411)][kind]
-              def cheb(n,u):return (1-np.cos(np.pi*(np.arange(n)+u)/n))/2
-              x=np.unique(np.r_[0.,S.X*cheb(nx,off),S.xk[kind::4],S.X])
-              y=np.unique(np.r_[0.,cheb(ny,1-off),S.yk[kind::4]/S.geom.R,1.])
-              q=np.r_[0.,np.pi*(np.arange(nq)+off)/(2*nq),np.pi/2]
-              return x,y,q
-          def geometry(grid,L,curve):
-              O=S.operators(grid,L,59,32);I=O.baseline(0.)+O.real(curve(0.))
-              x,y,q=grid;pos=np.r_[x,y];side=np.r_[np.zeros(len(x),int),np.ones(len(y),int)]
-              sid,angle=np.broadcast_arrays(side[:,None],q[None,:]);rad,_=np.broadcast_arrays(pos[:,None],angle)
-              labels=np.stack((sid,rad,angle),axis=-1).reshape(-1,3);I=I.reshape(-1,6,3)
-              def dot(a,b):return np.einsum('ij,ij->i',a,b)
-              ia,ib=I[:,1],I[:,2];a=np.sqrt(dot(ia,ia));c=dot(ia,ib)/(a*a);b=np.sqrt(dot(ib-ia*c[:,None],ib-ia*c[:,None]))
-              assert min(a.min(),b.min())>.2
-              X=ia/a[:,None];Z=(ib-ia*c[:,None])/b[:,None]
-              grp=(labels[:,0].astype(int)*80+np.minimum(np.floor(labels[:,1]/np.where(labels[:,0]==1,1.,S.X)*10),9).astype(int)*8+np.minimum(np.floor(labels[:,2]*16/np.pi),7).astype(int))
-              blocks=[np.flatnonzero(grp==j) for j in np.unique(grp)]
-              def data(t):
-                  J=O.baseline(float(t))+O.real(curve(float(t)));P,fx,fq=np.moveaxis(J.reshape(-1,6,3)[:,:3],1,0)
-                  dx=(fx-ia)/a[:,None];dz=(fq-ib-(fx-ia)*c[:,None])/b[:,None];U=X+dx;V=Z+dz
-                  R=np.stack((dot(dx,U+X),dot(dx,V)+dot(X,dz),dot(dz,V+Z)),axis=1)*ppb
-                  y=dot(P,P)/4;assert y.max()<1 and y.min()>=0
-                  p=dot(P,U);q=dot(P,V);return y,R,p,q
-              return labels,blocks,data
-          def spline(y,n):
-              T=np.r_[[0.]*3,np.arange(n+1)/n,[1.]*3];M=np.zeros((n+3,n+1));M[:n,:n]=np.eye(n);M[n:,-1]=1.
-              fun=BSpline(T,M,3);return fun(y),fun.derivative()(y)
-          def values(obs,B,D,z):
-              y,R,p,q=obs;w=B@z;dw=D@z;u=1+w/ppb
-              rank=.5*dw+y*dw**2/(4*ppb*u)
-              P=R*u[:,None];P[:,0]+=w+rank*p*p;P[:,1]+=rank*p*q;P[:,2]+=w+rank*q*q
-              mid=(P[:,0]+P[:,2])/2;gap=np.hypot((P[:,0]-P[:,2])/2,P[:,1]);th=.5*np.arctan2(2*P[:,1],P[:,0]-P[:,2])
-              return mid+gap,gap-mid,th,w,dw
-          def detail(obs,lab,B,D,z):
-              hi,lo,th,w,dw=values(obs,B,D,z);i=int(np.maximum(hi,lo).argmax());positive=hi[i]>=lo[i];v=th[i]+(0 if positive else np.pi/2);y,R,p,q=obs
-              ray=(p[i]*np.cos(v)+q[i]*np.sin(v))**2
-              quadratic=float(y[i]*dw[i]**2*ray/(4*(ppb+w[i])))
-              return [float(max(hi[i],lo[i])),*lab[i].tolist(),int(positive),float(v),float(y[i]),float(w[i]),float(dw[i]),quadratic]
-          def solve(obs,lab,part,n):
-              y,R,p,q=obs;B,D=spline(y,n);z=np.zeros(n+1);best=z.copy();costbest=np.inf;terms=[];rhs=[];trace=[]
-              for it in range(16):
-                  hi,lo,theta,w,dw=values(obs,B,D,z);cost=max(hi.max(),lo.max())
-                  if cost<costbest:best=z.copy();costbest=cost
-                  for sign,vals in ((1,hi),(-1,lo)):
-                      ids=np.unique(np.r_[np.argpartition(vals,-20)[-20:],[ix[np.argmax(vals[ix])] for ix in part]])
-                      ang=theta[ids]+(0 if sign==1 else np.pi/2);v=np.cos(ang);s=np.sin(ang);M=R[ids]
-                      G=1+(M[:,0]*v*v+2*M[:,1]*v*s+M[:,2]*s*s)/ppb;ray=(p[ids]*v+q[ids]*s)**2
-                      wt=w[ids];d=dw[ids];a=G-ray*y[ids]*d*d/(4*(ppb+wt)**2);b=ray*(.5+y[ids]*d/(2*(ppb+wt)))
-                      row=sign*(a[:,None]*B[ids]+b[:,None]*D[ids]);terms.append(np.c_[row,-np.ones(len(ids))]);rhs.append(row@z-vals[ids])
-                  lp=linprog(np.r_[np.zeros(n+1),1.],A_ub=np.vstack(terms),b_ub=np.concatenate(rhs),bounds=[(-24.,24.)]*(n+1)+[(0,None)],method='highs')
-                  assert lp.success;trace.append([float(cost),float(lp.fun)])
-                  if it>=5 and cost<lp.fun+3e-6:break
-                  z=lp.x[:-1]
-              hi,lo,_,_,_=values(obs,B,D,z);cost=max(hi.max(),lo.max())
-              if cost<costbest:best=z
-              return np.rint(best*(den/ppb)).astype(np.int64),trace
-          def budgets(n,controls):
-              # The last three Bernstein controls agree. The radial law extends as a constant of class C2.
-              z=[Fr(int(i),den) for i in controls];full=z[:-1]+[z[-1]]*3;A=max(map(abs,full));step=max(abs(b-a) for a,b in zip(full,full[1:]));B=3*n*step;C=12*n*n*step;m=1-A
-              L=A+B/m;H=Fr(3,2)*B/m+C/m+B*B/(2*m**3);k=((1+L)*Fr('3.0229')+H)/(1-L)**2
-              reserve=Fr('.11476')-2*A-2*L*(Fr('1.805447')+2*Fr('.3308'));assert L<Fr('.01') and reserve>0 and k<Fr('3.02424')
-              residual=(1+Fr('7.400849e-9'))*(A+2*B+B**2/m)+Fr('7.400849e-9')
-              return [math.nextafter(float(v),math.inf) for v in (A,B,C,L,H,k,residual*ppb)]
-          def clocks():
-              rows=[0.,.25,.5,.75,1.,.012001338359569583,.0133805901580126,.0147,.015225383132953851,5/256,.1618723,.17,.18,.1889995,5/8,.637884375,31/48,.735,.916,.972]
-              for a,b in zip([0.,.25,.75],[.25,.75,1.]):rows.extend(a+(b-a)*(1-np.cos(np.pi*np.arange(13)/12))/2)
-              return np.unique(rows)
-          def run(part):
-              L,curve,_,_=three.geometry();ts=clocks();seams=np.array([0.,.25,.5,.75,1.]);lo,hi=seams[part:part+2]
-              owned=np.flatnonzero((ts[:-1]>=lo)&(ts[1:]<=hi));assert ts[owned[0]]==lo and ts[owned[-1]+1]==hi
-              ids=np.r_[owned,owned[-1]+1];tables={};traces=[];sf=next(Path('../shared-scales').rglob('common-node-global-scale.json'))
-              assert hashlib.sha256(sf.read_bytes()).hexdigest()=='77b75d8d93fb60239eabc008499843aa3dcc7e3d1df3926c02ac04bf394482d3';sq=json.loads(sf.read_text());assert sq['D']==2**56
-              common=dict(zip(seams,[round(Fr(sq['scale_numerators'][k],2)) for k in (0,3840,5760,7680,11520)]));assert common[0.]==common[1.]==0
-              lab,groups,field=geometry(mesh(0),L,curve)
-              for j in ids:
-                  obs=field(ts[j])
-                  for n in sizes:
-                      if ts[j] in common:z=np.full(n+1,common[ts[j]],np.int64);trace=[]
-                      else:z,trace=solve(obs,lab,groups,n)
-                      tables[n,j]=z;traces.append([int(j),n,trace,budgets(n,z)])
-              del field,lab,groups,obs
-              import gc;gc.collect();tests=[]
-              for grid in (1,2):
-                  lab,_,field=geometry(mesh(grid),L,curve)
-                  for j in owned:
-                      for u in (0.,.31,.67,1.):
-                          t=float((1-u)*ts[j]+u*ts[j+1]);obs=field(t);r=[]
-                          for n in sizes:
-                              z=((1-u)*tables[n,j]+u*tables[n,j+1])*(ppb/den);B,D=spline(obs[0],n)
-                              r.append([detail(obs,lab,B,D,np.zeros_like(z)),detail(obs,lab,B,D,z)])
-                          tests.append(dict(grid=grid,j=int(j),u=u,t=t,rows=r))
-                      print('ACTUAL_RADIAL_WORLD_INTERVAL',part,grid,j,tests[-2]['rows'],flush=True)
-                  del field,lab,obs;gc.collect()
-              out=Path('radial-world-%d.json'%part);out.write_text(json.dumps(dict(part=part,knots=ts.tolist(),controls=[(n,int(j),tables[n,j].tolist()) for n in sizes for j in ids],den=den,trials=tests,geometry=traces),separators=(',',':'))+'\n')
-              print('CLOSED_RADIAL_WORLD_PART',part,hashlib.sha256(out.read_bytes()).hexdigest())
-          if __name__=='__main__':run(int(os.environ['SECTION']))
-          RADIAL
-          python -u radial_world.py &
+          
+          
+          def sha(path):
+              return hashlib.sha256(path.read_bytes()).hexdigest()
+          
+          
+          def read(path):
+              return json.loads(path.read_text())
+          
+          
+          def up(x):
+              return np.nextafter(x, np.inf)
+          
+          
+          def down(x):
+              return np.nextafter(x, -np.inf)
+          
+          
+          def abs_lower(a, b):
+              return np.maximum(np.maximum(a, -b), 0.)
+          
+          
+          def squared_upper(a):
+              x = up(a*a)
+              return up(up(x[:, 0]+x[:, 1])+x[:, 2])
+          
+          
+          def squared_lower(a):
+              x = down(a*a)
+              return np.maximum(0., down(down(x[:, 0]+x[:, 1])+x[:, 2]))
+          
+          
+          def radial_boxes(val, position, angle):
+              p, q, n, m = val[:, 2:5], val[:, 5:8], val[:, 8:11], val[:, 11:14]
+              assert np.all(p <= q) and np.all(n <= m)
+              pl = down(np.sqrt(squared_lower(abs_lower(p, q))))
+              ph = np.minimum(up(np.sqrt(squared_upper(np.maximum(abs(p), abs(q))))), 1.80544700001)
+              yl = down(down(np.maximum(0., down(pl-position))**2)/4)
+              yh = up(up(up(ph+position)**2)/4)
+              products = np.stack([p*n, p*m, q*n, q*m])
+              lo, hi = down(products.min(0)), up(products.max(0))
+              lo = down(down(lo[:, 0]+lo[:, 1])+lo[:, 2])
+              hi = up(up(hi[:, 0]+hi[:, 1])+hi[:, 2])
+              nz = squared_upper(np.maximum(abs(n), abs(m)))
+              assert min(nz) > 0
+              orth = abs_lower(lo, hi)
+              tangent = up(up(ph*ph)-down(down(orth*orth)/nz))
+              assert min(tangent) > -1e-10
+              ht = up(up(up(np.sqrt(np.maximum(0., tangent)))+position)+up(ph*angle))
+              dh = np.minimum(yh, up(up(ht*ht)/4))
+              return np.maximum(0, np.floor(64*yl)).astype(int), np.ceil(64*yh).astype(int), np.ceil(64*dh).astype(int)
+          
+          
+          def main():
+              maps = sorted(Path('normal').rglob('signed-gauss-*.npz'))
+              geoms = sorted(Path('geom').rglob('geometric393-*.json'))
+              near = sorted(Path('near').rglob('physical-393-near-*.json'))
+              far = sorted(Path('far').rglob('physical-393-far-*.json'))
+              coarse = next(Path('coarse').rglob('whole393-true-differential.json'))
+              state = next(Path('state').rglob('canonical-physical-393.npz'))
+              assert tuple(map(len, [maps, geoms, near, far])) == (8, 8, 32, 32)
+              assert sha(coarse) == 'decb15ba0e1c5e940f01320400257fc3936ec8d5e2ac7a49d5ffcacdbecd60ae'
+              assert sha(state) == 'f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+              knots = np.load(state)['fine_knots']
+              assert len(knots) == 393
+              geometry = [read(f) for f in geoms]
+              native, grids = {}, []
+              for side in (0, 1):
+                  rows = [v for z in geometry if z['disk'] == side for v in z['records']]
+                  for v in rows:
+                      k = (side, v['native'])
+                      a, b = native.get(k, (np.inf, -np.inf))
+                      native[k] = min(a, v['r'][0]), max(b, v['r'][1])
+                  indices = sorted(j for sd, j in native if sd == side)
+                  assert indices == list(range(len(indices)))
+                  edges = [native[side, j][0] for j in indices]+[native[side, indices[-1]][1]]
+                  assert all(native[side, j][1] == edges[j+1] for j in indices)
+                  grids.append(np.asarray(edges))
+              remainder = max(z['e'] for z in read(coarse)['rows'])
+              derivative = max(v['max_relative_first'] for g in geometry for v in g['records'])
+              # Translate the complete Q6 map to agree with the original at one marked
+              # waist point. Reach and Gram are unchanged. The two physical path lengths
+              # bound how far any material point can lie from this anchor in the fixed g.
+              length = 1.555*(grids[0][-1]+3.142)+3.085*grids[1][-1]+.00001
+              assert (remainder+derivative)*length < .00029
+              assert (remainder+derivative)/np.sqrt(1-7.401e-9) < .000012
+              position, angle = .0003, .000013
+              # The projection of every new unit tangent onto the original normal has
+              # absolute value at most nu/(1-nu). Normal orientation is immaterial.
+              boxes = {}
+              for path in maps:
+                  with np.load(path) as arch:
+                      keys, vals = arch['key'], arch['val']
+                      sel = (keys[:, -1] >= 0) & (keys[:, -1] < 12)
+                      keys, vals = keys[sel], vals[sel]
+                  yl, yh, dh = radial_boxes(vals, position, angle)
+                  assert max(yh) <= 64 and max(dh) <= 64
+                  rows = np.unique(np.stack([keys[:, 0], keys[:, 1], keys[:, -1], yl, yh, dh], axis=-1), axis=0)
+                  for sd, j, it, a, b, d in rows.tolist():
+                      boxes.setdefault((sd, j, it), set()).add((a, b, d))
+              assert set(boxes) == {(sd, j, it) for sd, j in native for it in range(12)}
+              bands = sorted(native)
+              numbering = {v:j for j, v in enumerate(bands)}
+              signed = np.full((len(bands), 392, 2), -np.inf)
+              for group in (near, far):
+                  files = [read(f) for f in group]
+                  assert len({tuple(z['tracked']) for z in files}) == 1
+                  for z in files:
+                      sd, times = z['chart'], z['tracked']
+                      edges = grids[sd]
+                      for v in z['rows']:
+                          a, b = v['r']
+                          affected = np.flatnonzero((edges[:-1] < b) & (edges[1:] > a))
+                          assert len(affected) and edges[min(affected)] <= a and edges[max(affected)+1] >= b
+                          for j in affected:
+                              k = numbering[sd, int(j)]
+                              signed[k, times] = np.maximum(signed[k, times], v['signed'])
+              assert np.isfinite(signed).all() and np.max(signed) < 2.034544
+              quarters = [0., 1/16, 2/16, 3/16, .25, .375, .5, .625, .75, .8125, .875, .9375, 1.]
+          
+              @lru_cache(maxsize=32)
+              def features(times):
+                  grouped = []
+                  for sd, j in bands:
+                      radial = set().union(*(boxes[sd, j, t] for t in times))
+                      points = set()
+                      # The Bernstein coefficients of A+B*(y+2d)+C*(y*y+4yd) cover
+                      # each y interval and both ends of the d interval in exact dyadics.
+                      for a, b, h in radial:
+                          for d in (0, h):
+                              points.update(((2*a+4*d, a*a+4*a*d), (a+b+4*d, a*b+2*(a+b)*d), (2*b+4*d, b*b+4*b*d)))
+                      grouped.append(points)
+                  unique = sorted(set().union(*grouped))
+                  index = {v:i for i, v in enumerate(unique)}
+                  rr, cc = [], []
+                  for r, group in enumerate(grouped):
+                      for k in group:
+                          rr.append(r)
+                          cc.append(index[k])
+                  return np.asarray(rr), np.asarray(cc), np.asarray(unique)/np.array([128., 4096.])
+          
+              tables = []
+              for i, (a, b) in enumerate(zip(knots, knots[1:])):
+                  times = tuple(j for j in range(12) if quarters[j] <= b and quarters[j+1] >= a)
+                  r, c, g = features(times)
+                  p = np.full((len(g), 2), -np.inf)
+                  for sign in (0, 1):
+                      np.maximum.at(p[:, sign], c, signed[r, i, sign])
+                  assert np.isfinite(p).all()
+                  tables.append((g, p))
+          
+              def cost(i, x):
+                  g, p = tables[i]
+                  h = x[0]+g[:, 0]*x[1]+g[:, 1]*x[2]
+                  return max(float(np.max(p[:, 0]-h)), float(np.max(p[:, 1]+h)))
+          
+              stages = []
+              for degree in (0, 1, 2):
+                  den = 2**25
+                  weights = np.zeros((393, 3), dtype=np.int64)
+                  for i in range(1, 392):
+                      g0, p0 = tables[i-1]
+                      g1, p1 = tables[i]
+                      g, p = np.vstack((g0, g1)), np.vstack((p0, p1))
+                      matrix = np.column_stack((np.ones(len(g)), g))
+                      x = np.zeros(3)
+                      constraints, rhs = [], []
+                      bounds = [(-8., 8.), (-12., 12.) if degree >= 1 else (0., 0.), (-12., 12.) if degree == 2 else (0., 0.), (0., 8.)]
+                      for it in range(60):
+                          h = x[0]+g[:, 0]*x[1]+g[:, 1]*x[2]
+                          worst = 0.
+                          for side, sign in ((0, -1), (1, 1)):
+                              v = p[:, side]+sign*h
+                              j = int(v.argmax())
+                              worst = max(worst, float(v[j]))
+                              constraints.append([*(sign*matrix[j]), -1.])
+                              rhs.append(-p[j, side])
+                          res = linprog([0., 0., 0., 1.], A_ub=constraints, b_ub=rhs, bounds=bounds, method='highs')
+                          if not res.success or (it and worst <= res.x[-1]+1e-8):
+                              break
+                          x = res.x[:3]
+                      weights[i] = np.rint(x*den).astype(np.int64)
+                  assert np.all(np.max(np.abs(weights), axis=0) <= np.array([8, 12, 12])*den)
+                  # For fixed real P and tangent v in this interval the support expression
+                  # is affine in the three controls. Its time-dependent values are bounded
+                  # by those of both endpoint controls against all of this same interval.
+                  vals = [up(max(cost(i, x/den) for x in weights[i:i+2])+1.7e-6) for i in range(392)]
+                  # The positive square is y*d*(B+2Cy)^2/(1e9+w) <=1296/(1e9-32) ppb.
+                  # Multiplying by the old stretch adds at most
+                  # 2.034544*(32+72+.000002)/1e9 ppb. Their sum is below 1.51e-6.
+                  # Features and controls are dyadic; 1.9e-7 ppb covers evaluation roundoff.
+                  stages.append(dict(degree=degree, upper=max(vals), worst=int(np.argmax(vals)), per_clock=vals, weights=weights.tolist(), active=int(np.count_nonzero(weights[:, 1:]))))
+                  print('COMPLETE_Q6_WORLD_PROFILE', degree, max(vals), int(np.argmax(vals)), stages[-1]['active'], flush=True)
+              out = dict(reference='R2151 native initial Gram', weight_denominator=2**25, den_y=64, stages=stages, position_inflation=position, normal_projection_inflation=angle, old_true_relative_differential=remainder, correction_relative_differential=derivative, length_upper=length, inputs=[sha(p) for p in maps+geoms+near+far+[state, coarse]])
+              path = Path('complete-Q6-radial-world-positions.json')
+              path.write_text(json.dumps(out, separators=(',', ':'))+'\n')
+              print('ALL_392_FULL_RADIAL_POSITION_BOUNDS', [(v['degree'],v['upper']) for v in stages], sha(path))
+          
+          
+          if __name__ == '__main__':
+              main()
+          WORLD
+          python -u profile.py &
           child=$!
           while kill -0 "$child" 2>/dev/null; do
             for j in $(seq 1 250); do
@@ -177,45 +295,7 @@ jobs:
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: full-radial-gain-${{ matrix.part }}
+          name: complete-radial-393-position
           path: |
-            ${{ runner.temp }}/data/radial-world-*.json
-            ${{ runner.temp }}/data/radial_world.py
-  reduce:
-    needs: polar
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: full-radial-gain-*
-          path: output
-      - run: |
-          python - <<'JOIN'
-          import json,hashlib,math
-          from fractions import Fraction as F
-          from pathlib import Path
-          fs=sorted(Path('output').rglob('radial-world-*.json'));assert len(fs)==4;docs=[json.loads(f.read_text()) for f in fs]
-          ts=docs[0]['knots'];assert all(x['knots']==ts for x in docs)
-          ctr={}
-          for d in docs:
-              for n,j,z in d['controls']:
-                  if (n,j) in ctr:assert ctr[n,j]==z
-                  ctr[n,j]=z
-          rows=[r for d in docs for r in d['trials']];geometry=[r for d in docs for r in d['geometry']]
-          assert len(rows)==8*(len(ts)-1) and all(ctr[n,0]==ctr[n,len(ts)-1]==[0]*(n+1) for n in (4,8,16))
-          stages=[]
-          for k,n in enumerate((4,8,16)):
-              a,b=[max(rows,key=lambda r:r['rows'][k][i][0]) for i in (0,1)]
-              allz=[[F(t,2**55) for t in ctr[n,j]] for j in range(len(ts))]
-              A=max(abs(x) for z in allz for x in z);step=max(abs(a-b) for z in allz for a,b in zip(z,z[1:]));B=3*n*step;C=12*n*n*step;m=1-A
-              L=A+B/m;H=F(3,2)*B/m+C/m+B*B/(2*m**3);cur=((1+L)*F('3.0229')+H)/(1-L)**2
-              re=(1+F('7.400849e-9'))*(A+2*B+B**2/m)+F('7.400849e-9');assert cur<F('3.02424') and F('.11476')>2*A+2*L*(F('1.805447')+2*F('.3308'))
-              g=[math.nextafter(float(v),math.inf) for v in (A,B,C,L,H,cur,re*10**9)]
-              stages.append(dict(n=n,base=[a['t'],a['rows'][k][0]],actual=[b['t'],b['rows'][k][1]],global_geometry=g))
-          out=Path('physical-radial-world-all-time.json');out.write_text(json.dumps(dict(knots=ts,stages=stages,controls={str(n):[ctr[n,j] for j in range(len(ts))] for n in (4,8,16)},den=2**55,sources=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n')
-          print('FULL_PHYSICAL_RADIAL_WORLD_GAINS',stages,hashlib.sha256(out.read_bytes()).hexdigest())
-          JOIN
-      - uses: actions/upload-artifact@v4
-        with:
-          name: physical-radial-world-all-time
-          path: physical-radial-world-all-time.json
+            complete-Q6-radial-world-positions.json
+            profile.py
