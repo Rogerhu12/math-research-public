@@ -48,9 +48,9 @@
 
 ## C exact jet extension
 
-[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。邻腰、邻极的周期材料实弦六增益择3/4，初g变化≤2e−15；三Gram .57097860、焦1.05980968、普通1.04885710、硬1.01223400、整圈亏.00219010。后续恢复此物，初相保持凸包，释放后时弦的两号。
+[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。邻腰、邻极的实弦六增益择3/4，初g变化≤2e−15；三Gram .57097860、焦1.05980968、普通1.04885710、硬1.01223400、整圈亏.00219010。下一步恢复此实物，初相保持凸包，后时弦放开两号。
 
-[双坡 Hu 整管与初内距](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)。原末横芯的硬外/软内滚珠给reach≤.18375<.27。新U壁和高度1.52末帽各有reach≥.270259，初径<2.70259、两签>.86918、无标>.576；真实同纬回弧<.94772，迫任已展开末姿的共同误>.7242。须换初帽的短回路或芯，不续此类凸回壁。
+[双坡 Hu 初内距](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)。原凸U回壁迫展开端共同误>.7242。新沟截以真轴滑动守中央整圈三Gram，全时有共同正宽1ppm领及.270259法管，仅含该领自身两足。四喷修正在 .004 截面独谱 .66432 ppm；[真周长与弧材图](results/R940-a-complete-Hu-groove-section-bends-through-all-angles-with-exact-longitudinal-length-and-a-common-positive-width-metric-collar.md)在 .4 仍有谱 .907772、焦8.52943，待补整宽与两端闭帽。
 
 ## D cap　Bour 环面的共同度量
 
