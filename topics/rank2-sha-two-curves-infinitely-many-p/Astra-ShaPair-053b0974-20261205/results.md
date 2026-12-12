@@ -401,3 +401,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.797.** [Transferring the rotation obstruction to entire theta functions of order at most two](results/R57-797.md). 原多项式的固定旋转解在 theta 框下是阶至多二的整函数，四次商后阶至多二分之一。两行、多方向、所有横向移位与导数仍联合代数独立，证明用有限覆盖上的去极点投影和热核。
 
 - **R57.798.** [A factorial-square lower bound for the actual common denominator, up to a logarithmic loss per degree](results/R57-798.md). 对任意固定正移位和，删去任意有限素集后，仍有无界 N 使前 N 项公分母的对数至少 2N log N−2N loglog N−O(N)。用了消去一阶联络项的整线性微分式及首批独立行。
+
+- **R57.799.** [Which characters pay for the actual elliptic denominator at a nongenerating rotation?](results/R57-799.md). 对固定或变动角给出所有角色的分母公式。主对数深度一时逐阶精确，更深时有统一误差界。分裂非平凡项取最大跳跃，惰性项取累积赋值，平凡项单独读通常主部。
