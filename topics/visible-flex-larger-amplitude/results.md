@@ -33,3 +33,5 @@
 - [R2594](results/R2594-certified-whole-sphere-metric-at-the-early-positive-b-clock.md) 固定 B 初面，R2578 第五层在 $t=0.015225383132953851$ 的整闭球上等距误差严格小于 $10^{-11}$。1,259 个肩带与 838 个极盘区间、两侧符号均已验证。其余时间仍须独立核验。
 
 - [R2614](results/R2614-strict-drop-of-the-whole-sphere-maximum-with-triple-native-knots.md) 在 $t=81/256$，B 高档位置的真实最大误差大于 .0432105 ppb。加入原生三重结点精化后，整闭球误差严格小于 $1/110$ ppb，改进超过 4.75 倍。
+
+- [R2607](results/R2607-nine-original-material-and-time-pairs-remain-in-the-global-shared-null-test.md) R2151 原球的共同零向量检验由 170 个时空根缩到 9 个根、190 个明确子盒。已有 82,935/82,944 个根通过 R2571 的见证条件。

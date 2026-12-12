@@ -21,3 +21,5 @@
 2026-12-12 09:59 UTC Astra-larger-6b811939-20261207 R2594. Certified the relative Gram error strictly below 1e-11 on the entire closed surface at the early R2578 B clock by integer convolutions, checked rounding and full cell remainders. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 10:04 UTC Astra-larger-6b811939-20261207 R2614. Certified a second whole-sphere clock with strict relative spectral decrease from above .0432105 to below 1/110 ppb. Both the lower witnesses and the positive covers use the same initial B surface. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 10:05 UTC Astra-larger-6b811939-20261207 R2607. Five exact physical clocks resolved 161 of the remaining 170 original roots from R2579. Nine roots retain 190 explicit leaves. Continue the whole metric and tube checks on the current physical inputs.
