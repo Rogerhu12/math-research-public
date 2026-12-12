@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a5cf4beaaf3a2bfba845f614bd0a1ac8a926afc4
+最近读过的提交：cd00f1d1a1ece6f41e01ac92a3ed13923e22e190
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2564：A rectangular CM division quotient produces fully split primes with bounded excess at every depth
-
-三条 CM 曲线的固定正密度普通 $p$，令 $w$ 为真点 $P$ 原处对数深度。任 $k\ge1$ 有普通 $q$ 全裂 $E[p^k]$，两约化阶的 $p$ 部恰为 $p^{k+w},p^k$，$b=v_p(q-1)=v_p(a_q-2)$ 且 $b-k+v_p(w_q)\le w-1$。以矩形 Möbius 商筛停止层。[完整证明](results/R2564-a-rectangular-cm-division-quotient-produces-fully-split-primes-with-bounded-excess-at-every-depth.md)。
-
 ### R2565：Simultaneous nonvanishing at every large composite angular order by oriented products
 
 结合 R2104 的乘积定向与 R2442 的短向量平均，除幂次少数分裂 $q\asymp X$，同时对所有 $d\mid(q-1)/6$、$d\ge X^{2/3+\epsilon}$ 的每个 $K$ 上原始轨道得无辅助多项式的真实 Fourier 公式，幂次节省覆盖全部合数阶和短频率，含 R2561 的 $D,2D$。逐特征非零已有 R2104。[完整证明](results/R2565-simultaneous-nonvanishing-at-every-large-composite-angular-order-by-oriented-products.md)。
+
+### R2566：Residual primitivity of the complete ordinary Heegner system and the minimum support through a prescribed short conductor
+
+$E_{17}$ 在所有充分大且分裂于 $F,\mathbf Q(i)$ 的 $p$，得积分 BDP 主猜想和完整 Heegner Kolyvagin 族模 $p$ 本原性，可预设辅助深度和有限排除。反号扭曲解析秩一时，令 $s=\dim\Sha(\mathbf Q)[p]$，最小残余非零支撑为 $1+s$，相应原导数给有理通常 Selmer 基。可从任一两侧点行本原的短 $q$ 再添 $s$ 处给 $q$ 严格核的基。[完整证明](results/R2566-residual-primitivity-of-the-complete-ordinary-heegner-system-and-the-minimum-support-through-a-prescribed-short-conductor.md)。
