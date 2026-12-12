@@ -51,3 +51,5 @@
 - [R2314](results/R2314-eighteen-elliptic-neighborhoods-with-injective-curvature-pencils-throughout-time.md) 18 个实物材料点附近存在全时正曲率开片，二次型复根严格单射。320 位逐段包围时间导数。
 
 - [R2397](results/R2397-one-explicit-polynomial-smoothing-preserves-the-common-initial-surface-and-three-refinement-levels.md) 同一球面多项式核平滑前三层，得到共用新解析初面且保留既有独立格下降的三层。
+
+- [R2318](results/R2318-two-physical-characteristic-waves-on-a-complete-shoulder-annulus.md) 两实际渐近波闭绕整环。六组四分之一度量修正均改善核心，过渡区却使整环峰值超过 10 ppb。
