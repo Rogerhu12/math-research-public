@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-all-height-free-theta-product-rank-by-eliminating-one-angle**](results/R2119-all-height-free-theta-product-rank-by-eliminating-one-angle.md) 已证明。任意高度下六个自由偶标记的原域乘积比有 p^{1/2−o(1)} 秩，匹配同规模原域分裂素数，实际标记消失且非乘积时全分裂。实处联合两个粘合得到一元行列式，在指定频率上系数为无零的 Jacobi 乘积。
+
+非全分裂处若为乘积仍可有多重消失，尚不能把这一批全数限定在光滑超椭圆约化上。
+
 [**R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings**](results/R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings.md) 已证明。取两个小素数处的标量粘合和六个自由标记，直接得到原域范数一 theta 乘积比。真极点处减一深度为 (t−s+1)/(2f) 乘原来的单位深度，重数 p^{o(1)}。除乘积约化外非单位必来自全分裂处的自由偶标记消失。
 
 实处主项包含两个角变量，单独固定一个粘合尚不能排除相消；还需处理普通或超奇异乘积约化。

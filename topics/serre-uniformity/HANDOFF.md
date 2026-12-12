@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e1e8b68f0f2a338db5e5695612fbf33b64d84af7。
+最近读过 README 的提交：c7cfa0eb91e95e19da8d817e0323f2e126df7b12。
 
 ## 近期已证明
+
+- [**R2119-all-height-free-theta-product-rank-by-eliminating-one-angle**](results/R2119-all-height-free-theta-product-rank-by-eliminating-one-angle.md) 已证明。任意高度下六个自由偶标记的原域乘积比有 p^{1/2−o(1)} 秩，匹配同规模原域分裂素数，实际标记消失且非乘积时全分裂。实处联合两个粘合得到一元行列式，在指定频率上系数为无零的 Jacobi 乘积。
 
 - [**R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings**](results/R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings.md) 已证明。取两个小素数处的标量粘合和六个自由标记，直接得到原域范数一 theta 乘积比。真极点处减一深度为 (t−s+1)/(2f) 乘原来的单位深度，重数 p^{o(1)}。除乘积约化外非单位必来自全分裂处的自由偶标记消失。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching**](results/R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching.md) 已证明。新原域匹配可全部落在同一有理二次扭的好素数上。对每个参数，分裂且四阶惯性处三标记全不消失，三或六阶惯性处绝对赋值的总对数代价 ≤96 log(fp)。用高斯格模二的特征向量及 Eisenstein 三椭圆积的联合形变理想证明，秩下界不变。
 
-- [**R2119-a-single-frobenius-lift-through-the-full-two-primary-class-tower**](results/R2119-a-single-frobenius-lift-through-the-full-two-primary-class-tower.md) 已证明。同号辅助 ℓ≡3 mod4 在原 K 惰性时，每个分歧 r（包括二、三）均为模 ℓ 平方。设 d=v₂(ℓ+1)，原二类群中每个阶 2^k≥4 的循环因子再给出次数 2^{min(k,d)−1} 的独立 Kummer 扩张，所有 Frobenius 像被唯一指定。三分歧时另给三挠的理想平方检验。
-
 ## 当前缺口和工作文件
 
-实处主项包含两个角变量，单独固定一个粘合尚不能排除相消；还需处理普通或超奇异乘积约化。
+非全分裂处若为乘积仍可有多重消失，尚不能把这一批全数限定在光滑超椭圆约化上。
 
-联合两个粘合，取竖直级数行列式消掉一个角变量，证明自由标记值对所有高度的秩。
+处理普通乘积处两符号的共轭投影及有界次数同源，检验三椭圆积的贡献。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
