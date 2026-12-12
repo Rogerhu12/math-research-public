@@ -23,13 +23,16 @@ class Fifth:
         self.clock=reg.Clock(m,reg.Kernel(c['sites'],m[1],float(c['rate'])));self.clock.steps=list(c['controls'])
 
     def image(self,t,q):
+        return self.geometry(t,q)[0]
+
+    def geometry(self,t,q):
         S=self.old.sample(t,q);z=self.params;ends=z['time_ends'];h=z['coeff']
         ww=np.where(ends==0,1-t,t);interior=(ends>0)&(ends<1);tau=ends[interior]
         ww[interior]=t*(1-t)/(tau*(1-tau))*np.exp(-.5*((t-tau)/self.width)**2)
         coeff=z['directions']*(ww*h)[:,None]
         ns=[np.interp(t,z['time'],z['normalizations'][:,k]) for k in (0,1)]
         F=sel.mover.WorldFields(S[0],z['centers'],float(z['width']))
-        return sel.peakfit.material_price((S[0],S[1]),F,coeff,ns)[0]
+        return sel.peakfit.material_price((S[0],S[1]),F,coeff,ns)
 
     def rays(self,t,p):
         return self.old.model.model.site(float(t),self.clock(float(t),p))[1]
@@ -85,7 +88,7 @@ def adjust(sphere,q,edges,pinned,reference,steps,rounds,trust):
     return q,path,L,err,rows
 
 
-def price_fans(sphere,q,faces,edges,path,L,steps,sub):
+def price_fans(sphere,q,faces,edges,path,L,steps,sub,charges=False):
     eidx={tuple(v):i for i,v in enumerate(edges)};f=len(faces)
     A,B,C=faces.T
     j=np.array([eidx[tuple(sorted((b,c)))] for b,c in zip(B,C)])
@@ -105,9 +108,15 @@ def price_fans(sphere,q,faces,edges,path,L,steps,sub):
     G[...,0,1]=G[...,1,0]=(ridx[:,None]*ell[None,:]*ellp[None,:]).reshape(shape)
     G[...,1,1]=((ridx[:,None]*ellp[None,:])**2+sch[None,:]*ratio**2).reshape(shape)
     flat=radial[sidx,:,:3].reshape(-1,3);K=sphere.differential(flat,np.zeros_like(flat))[2].reshape(shape)
-    return G,K*ell.reshape(1,f,-1)**2,dict(endpoint=float(max(err)),orientation=float(min(orientation)),
+    meta=dict(endpoint=float(max(err)),orientation=float(min(orientation)),
              jacobi=float(radial[1:,:,6].min()),schur=float(min(sch)),ell_min=float(min(ell)),
              determinant=float(np.linalg.det(G).min()))
+    scaled=K*ell.reshape(1,f,-1)**2
+    if not charges:return G,scaled,meta
+    be=np.sqrt(np.maximum(sch,0.));j1=radial[-1,:,6];dj=radial[-1,:,7]
+    moment=(be/ell*(1-dj/j1)).reshape(f,-1)
+    primitive=((be/ell)[None,:]*(ratio/ridx[:,None]-1)).reshape(shape)
+    return G,scaled,meta,moment,primitive
 
 
 def interval_prices(grams):
