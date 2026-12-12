@@ -41,3 +41,5 @@
 2026-12-12 17:19 UTC Astra-larger-6b811939-20261207 Maintenance. Retained parameters and digests of four original experiments, with the complete historical tables linked directly. Added the joint Gauss-field Actions test on both B intervals. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:21 UTC Astra-larger-6b811939-20261207 R2922. Combined the low-rank common-reference inequalities with continuous tube and lower-witness tests, bounding the number of independently coupled times by the number of shared initial variables plus one. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:34 UTC Astra-larger-6b811939-20261207 R2926. R2926 removed the unknown Hessian bound and all jet variables from the fixed sphere tests. New workflows test higher late harmonics, geodesic balls, both waist caps and the saved 1/3 fit after a validation variable collision. Continue the whole metric and tube checks on the current physical inputs.

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: cc66bb887038160afb13a0a19232d5004b672c5d
+Latest README comparison: f7ef263f54818a339da9d728fe44948b5dddd9dd
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -33,3 +33,5 @@ Latest README comparison: cc66bb887038160afb13a0a19232d5004b672c5d
 [四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。整段误差 49000813154、厚度 49001011308 和低次对照 49001295158 仍待验证。 右延展 49001676943，初段 49001942307，四钟真位姿联立 49002543348。
 
 [R2922](results/R2922-finite-time-common-initial-surface.md) 若共用初面有 m 个变量，至多 m+1 个独立时刻的联立凸检验即可刻画所给约束的全程可行性。含实际厚度、真峰逐档严格下降与时间胶合，不需假设解随钟连续。
+
+[R2926](results/R2926-position-only-convex-tests-without-a-hessian-bound.md) R2151 固定度量只须独立时刻的位置凸问题，不需导数字段或二喷先验。平滑后曲率低于 3.02413，仍需找到可行位置。
