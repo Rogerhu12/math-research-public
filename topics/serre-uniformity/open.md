@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-fixed-cm-reduction-test-for-all-poles-and-rational-cm-contacts**](results/R2119-fixed-cm-reduction-test-for-all-poles-and-rational-cm-contacts.md) 已证明。固定 CM 秩一商的共同约化检验不需要未知 Mordell–Weil 格指数。所有极点或与有理 CM 点碰撞的好素数须共享足够多 Hecke 因子，两种情形的必要秩分别至少 p^(1/8−1/(16√e)−o(1))、p^(3/8−o(1))，后者要求 p 顶点不同。
+
+在指定 Frobenius 集内有指数相对密度上界，仍需迫使实际极点或 CM 接触包含不能通过检验的素数。 研究如何把普通小素数、Hecke 轨道与 CM 接触检验联结，并继续处理三模四旋转域。
+
 [**R2119-one-common-field-for-all-one-mod-four-coefficients-at-the-quadratic-transition**](results/R2119-one-common-field-for-all-one-mod-four-coefficients-at-the-quadratic-transition.md) 已证明。对 r≡1 mod 4，W(g)≪(rV)^(1/4+ε) 对一切固定 K_r 的符号成立。非立方 VT≤P^(2+b) 时每个该类 r≥TP^c 且共享唯一商域。
 
 余下至少两个宏观字段只含 3 mod 4 系数，其二次 Hecke 因子的判别式损失需进一步消去。 结合三模四的二面体正级数与补符号探针，并推导多场限制。
