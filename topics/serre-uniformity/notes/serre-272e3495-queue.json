@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-three-isolated-hurwitz-double-cosets-at-the-ramified-cubic-prime",
+  "summary": "在 Hurwitz 序上，以范数 1、9、81 算子的三个指定双陪集分别隔离三处的零、一、二层。配对先除自由三阶单位轨道，余下的目标系数为 4，模三非零。任一带单位首项的四次以内偶数最高次数多项式作用后，跨指定角余类的剩余配对仍有高秩。",
+  "gap": "还需把带二处及三处实际特征的整格与这三个未标记的初始列精确相接，避免三处增广格的模三退化。",
+  "more": "在两种二进型及三处野标记的左右对偶格上分别降到这三个算子，代入支撑秩矛盾。",
+  "msg": "Isolate three Hurwitz double cosets in the divided pairing in characteristic three"
+ }
+]
