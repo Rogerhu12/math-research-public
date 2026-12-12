@@ -61,3 +61,5 @@
 - [R2506](results/R2506-full-time-embedding-and-both-displacements-for-six-spline-spheres.md) 六条完整候选样条运动全时位移增量 <.000194，肩盘切向增量 <.003/.0082；全时嵌入、D₀<3.306938、材料>.6632665、像距>.0649665，法管只剩曲率。
 
 - [R2236](results/R2236-the-complete-three-length-calibrated-thick-sphere-stays-within-35-751-ppb-of-its-original-metric.md) 三条镜边等长标定全程误差 <35.751 ppb，reach>.33079998。
+
+- [R2473](results/R2473-no-entirely-parabolic-knot-circle-at-any-time.md) 原面全时全径向结点都有角见证 |K|>.12567，非退化结点圆抛物点有限。
