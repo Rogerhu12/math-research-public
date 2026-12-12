@@ -491,3 +491,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.842.** [Arbitrary congruence cohomology is fixed while the two Kummer tables vary freely](results/R57-842.md). 全部合同层紧曲线及去尖点曲线的整上同调在 R841 共同核上恒等。R840 的未变形群环模也恒等，而两条曲线所有有理类仍然可同时赋值。
 
 - **R57.843.** [An exact scalar function of the unperturbed congruence action](results/R57-843.md). 未变形作用的每个纤维上，算术迹都是原行列式乘固定标量。商可由一个固定矩阵读出，在固定扭点子群上与方向无关。
+
+- **R57.844.** [Which unramified old blocks cannot carry the trace variation of R840](results/R57-844.md). 整分离的射影直线置换模旧分量在全部群环坐标上一阶迹消失，尖点也消失。固定层与原曲线正交而辅助 Hecke 值为单位的椭圆分量满足条件。
