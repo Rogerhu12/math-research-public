@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-actual-ternary-rankin-first-moment-at-each-principal-type**](results/R2119-the-actual-ternary-rankin-first-moment-at-each-principal-type.md) 已证明。对实际三次商的 C≤p^{1/6−δ}，任意指定 p 正则主系、三处四阶尖系都有层 9p² 的平凡中心权二新形式，使该真实四次张量的中心值非零。逐 p 型估计以二元范数 Poisson 求和和锥曲线 Weil 界完成。
+
+中心非零给出原三挠标准部秩零。还要在同一真实极点上选取成功的非 CM 有限型，比较原标记的形式积分。 合并三挠标准投影和 p 处真正规化子投影，去掉阶数至多四的可能 CM 例外。
+
 [**R2119-an-ordinary-prime-for-the-actual-artin-rank-zero-implication-at-overlapping-level**](results/R2119-an-ordinary-prime-for-the-actual-artin-rank-zero-implication-at-overlapping-level.md) 已证明。原三挠的奇二面体商 ρ 与非 CM 权二平凡中心 g 即使在同一素数分歧，只要 L(g⊗ρ,1) 非零，A_g 在该分裂域上的 ρ 部分秩就为零。证明同时满足普通性、可区别性及 Euler 系统大像条件。
 
 尚需对变化的实际三次号控制非零中心值，不能仅按固定扭推断，也须保持指定的各处有限型。 在 Z[ζ₃] 上按范数展开权一系数，核对 p 处的非退化锥曲线和以及所有其余模数的总损失。
