@@ -156,6 +156,27 @@ def two_ends(x,y,q,directions):
     if e<=1e-13:return out
     den=2**35;err=Q(1,10**8)
     rows=np.rint(minus[ids]*den).astype(np.int64).tolist()
+    # At one ppm the unweighted smallest singular value gives a direct lower
+    # bound on how far the uncorrected direction columns must leave this world.
+    gram=[[Q(sum(z[i]*z[j] for z in rows),len(rows)*den*den) for j in range(8)] for i in range(8)]
+    radius=Q(int(.95e9*np.sqrt(max(0.,np.linalg.eigvalsh(np.asarray(gram,float))[0]))),10**9)
+    check=[r.copy() for r in gram]
+    for j in range(8):check[j][j]-=radius**2
+    proof=[]
+    for k in range(8):
+        val=check[k][k]
+        if val<=0:break
+        proof.append(str(val))
+        for i in range(k+1,8):
+            for j in range(k+1,8):check[i][j]-=check[i][k]*check[k][j]/val
+    if len(proof)==8:
+        eps=Q(1,10**6)
+        # sup row coordinate rounding error is <=2^-36 and sqrt(8)<3.
+        distance=(radius-3*eps)/(3*(1+eps))-Q(1,2*den)
+        if distance>0:
+            out['one_ppm_nonlinear_repair']=dict(normalized_minimum_singular_value=str(radius),
+                     minimum_direction_column_change=str(distance),minimum_direction_velocity_change=str(min(distance/5,Q(1,10))),
+                     ldl_pivots=proof)
     for gain in (.94,.8,.45,.18):
         threshold=Q(int(np.floor(gain*np.sqrt(e)*1e8)),10**8)
         if threshold<=0:continue
