@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Use gradient (X,Y,Z/32) instead of Euclidean radius. Prove positive transversality on all nodes and even on all four actual straight bridges. The corrected gradient only enters the support tests. The five positions keep all previously verified tube and spectral tests.",
+  "continuation": "Use gradient (X,Y,Z/32) instead of Euclidean radius. Prove positive transversality on all nodes and even on all four actual straight bridges. The corrected gradient only enters the support tests. The five positions keep all previously verified tube and spectral tests. Keep the already validated 640-panel angular turn primitive and include an explicit pointwise counterexample to the earlier radial chart.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -253,7 +253,7 @@
   ],
   "limit": 0.0000312,
   "ng": 1,
-  "quadrant": 256,
+  "quadrant": 640,
   "depth": 11,
   "max_angle": 7,
   "order": 17,
