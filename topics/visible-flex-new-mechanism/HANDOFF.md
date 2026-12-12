@@ -46,6 +46,6 @@
 
 [381段初面靶](results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md)已严证三Gram误差由旧物≥.7662597039937降到新物≤49/64。再改物保此全域窗，双签>.30029896/.57025532D₀、去标>.15688785、管≥.259866897。最新保标应力步自证全管，同靶独网峰.75679722→.75658558，标记H、40波及(1,−1)差同降。
 
-[435段五次环](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)冻结原两端截面和的度量，原物全域 $g/2\preceq G_t\preceq3g/2$。两件真实后继各自全管≥.258686377：整体应力半步双签>.30893776/.57705222D₀、去标>.18924530，同靶全域误差已严降至≤7/16，原物有向实点>.44304324（独网.43878743→.37055084）。另一局部满步独网峰.38466841。原物另取真实随时尺度后，同靶全域误差≤211/512，严低于全部恒定尺度的>.41492059，仍保自有管及双宏。应力半步再放末仿射，独网峰.36083065，47/128尚余1079盒。完整同一度量到1ppm仍欠。[其余实物与任注册下界](open.md)。
+[435段五次环](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)冻结原两端截面和的度量，原物全域 $g/2\preceq G_t\preceq3g/2$。两件真实后继各自全管≥.258686377：整体应力半步双签>.30893776/.57705222D₀、去标>.18924530，同靶全域误差已严降至≤7/16，原物有向实点>.44304324（独网.43878743→.37055084）。另一局部满步独网峰.38466841。原物另取真实随时尺度后，同靶全域误差≤211/512，严低于全部恒定尺度的>.41492059，仍保自有管及双宏。再放末仿射又严降至≤379/1024，父物有向下界>.37051928480；新管>.26067609、两签>.30893793/.57705244D₀、去标>.19070195。完整同一度量到1ppm仍欠。[其余实物与任注册下界](open.md)。
 
 [零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。待实族验证、定量迭代。
