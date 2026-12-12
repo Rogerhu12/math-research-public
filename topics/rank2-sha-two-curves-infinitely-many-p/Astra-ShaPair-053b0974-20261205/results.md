@@ -495,3 +495,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.844.** [Which unramified old blocks cannot carry the trace variation of R840](results/R57-844.md). 整分离的射影直线置换模旧分量在全部群环坐标上一阶迹消失，尖点也消失。固定层与原曲线正交而辅助 Hecke 值为单位的椭圆分量满足条件。
 
 - **R57.845.** [The actual CM quotient reduces to the simultaneous split differences, at ordinary and supersingular study primes](results/R57-845.md). R552 的具体范数核 A 在分裂层有一条本原 Hom 格。模 T 的商映射恰是原模参数化各分裂差的乘积。用有限平坦群微分检验，研究素数普通和超奇异均适用。
+
+- **R57.846.** [The integral CM quotient on the nonsplit Cartan curve realizes the actual multi-derivative torsor](results/R57-846.md). 每一组非零 Gaussian 指数所给 A 都有有理同态 u，从定向环面商的 Jacobian 映至 A，且 (p/T)u 在 p 扭点上恰为多重导数映射乘单位。商次数含 p 时仍无损。
