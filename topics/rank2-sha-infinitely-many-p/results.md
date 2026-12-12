@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2722（Polynomial orders for complete divisor sums of the original rank-two modular symbols in every minus-one progression）**。对 $389\mathrm a1$ 每条 $-1$ 进度，固定旧素分母及有限固定 $L$ 的完整除数矩阶的最小公倍数在正下密度 $q$ 上至少 $q^{1-\epsilon}$。一个固定无重数除数筛条件在正上密度达到此界，全张量余项抵消仍待排除。[完整证明](results/R2722-polynomial-orders-for-complete-divisor-sums-of-the-original-rank-two-modular-symbols-in-every-minus-one-progression.md)。
+
 - **R2721（The integral Kato cofactor and the usual Selmer determinant on the whole silent tame group ring）**。$389\mathrm a1$ 在普通非异常大素数的全静默驯群环上，原实周期 Kato 类是松弛矩阵余子式的单位倍。补入奇异定位行，真实加号元素生成通常 Selmer 对偶的第零 Fitting 理想，含全部非本原面。[完整证明](results/R2721-the-integral-kato-cofactor-and-the-usual-selmer-determinant-on-the-whole-silent-tame-group-ring.md)。
 
 - **R2720（Resolving the signs of the actual divided point on cyclotomic orbits）**。实际整除点的群环商与三次 Brandt 表在深度一生成同一理想。若模 $p$ 首非零次数小于 $p$ 则任意深度成立。最优方向上，$2k$ 维时 $k<p$ 可取所有深度，一般可取 $h>1+(k-1)/(p-1)$。[完整证明](results/R2720-resolving-the-signs-of-the-actual-divided-point-on-cyclotomic-orbits.md)。
