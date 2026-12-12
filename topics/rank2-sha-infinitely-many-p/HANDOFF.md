@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2654：Two exact three-primary groups over real cubic fields of unbounded discriminant and unchanged rank two
-
-同一有理秩二 Fermat 曲线，每 $J\ge3$ 有无穷实三次域 $L$ 点群不变，整个通常 $\Sha(E/L)[3^\infty]$ 可分别精确为 $(\mathbf Z/3)^{2J-2}$ 或 $(\mathbf Z/9)^2\oplus(\mathbf Z/3)^{2J-6}$。任意大初等三次塔的全部非平凡研究扭同时消，固定塔各层 $3$ 主部有限，真有理来源子群维数 $J_t-t$。[完整证明](results/R2654-two-exact-three-primary-groups-over-real-cubic-fields-of-unbounded-discriminant-and-unchanged-rank-two.md)。
-
 ### R2655：Denominator-free positive integer traces of the mixed Robert product recover the original ordinary central derivative
 
 真混合 Robert 积 $-J^2c_{\eta,A} c_{\eta^{-1},A_0}/p^{i+1}$ 除正谱差逐层取迹，所得 $D_i\in p^{i-1}\mathbf Z_{\ge0}$，$i\ge2$ 严格正，无外素分母。互逆角 Gauss 积恰 $p^{i+1}$，余因子为 $\beta=\alpha_A\alpha_{A_0}$ 的 $i+1$ 次。正整数数字 $D_i/p^{i-1}$ 在 $z=p/\beta$ 处的级数等于固定单位乘 $U'_p(0)^2$。[完整证明](results/R2655-denominator-free-positive-integer-traces-of-the-mixed-robert-product-recover-the-original-ordinary-central-derivative.md)。
+
+### R2656：The unsquared Selmer Pfaffian in the actual two-source Heegner point lattice at short split conductors
+
+所有 $p>\sqrt s+1$、$p\mid s-1$ 的好分裂素 $s$，实际 $B$ 自由双源点格内 $(\Theta_s)=(\operatorname{Pf}N_s)$。$p>s^{2/3+\epsilon}$ 时每一本原角色真非零，有限通常 Selmer 长度 $2m_s$，最小生成数为原维数 $d$，$d/2\le m_s\le(p-1)/2$。幂次多个不同短导子，尚须 $m_s=1$。[完整证明](results/R2656-the-unsquared-selmer-pfaffian-in-the-actual-two-source-heegner-point-lattice-at-short-split-conductors.md)。
