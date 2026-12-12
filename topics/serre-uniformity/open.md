@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-inertia-orbits-of-the-thirty-six-even-divisors**](results/R2119-the-inertia-orbits-of-the-thirty-six-even-divisors.md) 已证明。实际偶 theta 标记中 12 个稳定子平凡。整 j 时它们强制 (24+o(1))H 的总正质量只能来自 2、p、可分解纤维或在整个双切域全分裂的素数。另有 12 个同时排除 q>3 的 Cartan 分歧不可分解纤维。按六种标记写出分解群限制。上一条第四节统一为权八归一化，二进微分修正上界为 24。
+
+权重可落在相同素数的不同共轭位置。特别是可分解纤维的多个消失标记和高重数，仍可能承担要求的质量。全分裂条件不限制单个素数的重数。 在普通及超奇异可分解约化上分别利用小自同态和二挠模结构缩小可能支撑。再比较二进和 p 处的重数模式。
+
 [**R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field**](results/R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field.md) 已证明。整 j 时每个保留的极化都有 36 个独立计量的偶 theta 常数值，定义在同一个次数 ≤12 的原双切域内。取十六次幂并除去椭圆判别式平方后，每个数的有限正赋值总量为 2H+O(H/r+log p)，分母只含有界二次幂。奇数好特征处四类几何纤维分别有 0、1、6、9 个消失。用乘子线丛的四次平凡化降到单个特征的定义域。
 
 这些都是带重数的估计，可能集中于少数地方，需排除可分解、二进和 p 处同时承担大部分质量。非整点无穷处接近内部零因子时还需不同下界。 对 36 类一起使用实际惯性和 Frobenius 置换。强制一批质量在 Cartan 分歧以外，分析可分解特殊纤维对应的短自同态。
