@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-an-absolute-exponent-for-all-squarefree-auxiliary-cuspidal-units**](results/R2119-an-absolute-exponent-for-all-squarefree-auxiliary-cuspidal-units.md) 已证明。任意至少两个素因子的平方自由辅助级 N，在实际射影直线合成域上一切尖点单位的 24 次幂均为单素级判别式比的拉回乘积乘常数。因此在所有退化推前的公共核上范数配对指数整除 gcd(24,e)，包括不连通分支，无满像限制。
+
+须控制整旧新交叠，或构造不经尖点单位的独立全局泛函。
+
 [**R2119-unconditional-line-kummer-classes-with-exact-local-powers-and-ray-relations**](results/R2119-unconditional-line-kummer-classes-with-exact-local-powers-and-ray-relations.md) 已证明。任意 5≤r<p，原直线增广格有等变循环下降类 T₀，在每个 p 位模 e 次幂恰等于 p 的显式幂，在真极点为 Merel 对数乘判别式赋值的负数，别处赋值为零模 e。无满像、Merel 或整性限制，含 2 和 3 主部，给出射线类等式，满像时 p 赋值商至少含 r−1 个满阶循环因子。
 
 约束射线类等式同时实现的可能性，尤其考虑 p 分裂型、同一原点的不同辅助级及共同模单位。
