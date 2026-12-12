@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-at-least-nine-nontorsion-contact-pairs-on-every-actual-plane-quartic",
+  "summary": "对充分大的实际 p，每条四次曲线的双切线接触点之差给同一个三维簇的 Kummer 商上至少九个互异的非挠点，均在原二挠域与 Cartan 域的同一合成域上有理。除 K=Q(i) 且四分点模正负号的域恰为该合成域外，所有真正双切线都给非挠差，至少十六个。唯一有理双切线若非超拐切线，给有理非挠 Kummer 点。证明用射影挠点的共同域、二倍典范线系的分歧和轨道长度。",
+  "gap": "每对接触的符号仍可不同，不同极化所得点之间也未证明独立。单条曲线上的非挠差尚未给出固定扭曲上的秩矛盾。",
+  "more": "研究两两相同 Kummer 点对极化的约束及接触二次类的局部分歧，继续寻求统一排除。",
+  "msg": "force nine distinct nontorsion contact pairs per quartic over the same small bitangent field"
+ }
+]
