@@ -420,3 +420,27 @@ For a single registered metric on this changed family take the initial metric of
  w_z<23.5501[(1.0003052)^2-.9999930]/(2\cdot6.285)<.001157 .
 \]
 On the \(y\) branch use \(w_y=P_z(0)(q-p)/4\), \(P_z(0)<6.30001\), so \(w_y<.001899\). All final lengths lie between \(1/[kq(1+w/h)]\) and \(k(1+w/h)/q\). Bounding numerator and denominator independently suffices on the \(z\) branch. On the \(y\) branch the upper ratio \([1+(6.30001/(4h))(q-p_{\min})]/q\) increases with \(q\), so both extremes are bounded using \(q=1.00090\). The two squared length limits fit inside \([.98880,1.00770]\), with room for equivariant \(C^2\) material smoothing on the same physical images. Taking the arithmetic midpoint times the reference metric gives a **whole-time, whole-surface relative error below .00948**. A further arbitrarily small smooth approximation of the reference is possible inside that strict bound. The stronger normal radius and the exact two physical invariants belong to the same changed movie; a 1 ppm metric on it remains unproved.
+
+## Five integral quantities on the two actual 649-clock movies
+
+We evaluated the common area, integrated mean curvature and three mirror perimeter equations simultaneously. The input for each movie is its own measured vector \(a_t=(M_t,P_{x,t},P_{y,t},P_{z,t})\) and area \(A_t\). Use the symmetric matrix \(B\) for a signed parallel offset followed by three mirror widths. In this order \(B_{00}=4\pi\), \(B_{0i}=B_{i0}=2\pi\); the width-by-width block has off-diagonal entries four and diagonal zero. With \(u=(z,w_x,w_y,w_z)\), scale \(d>0\), the four linear quantities become \(da+Bu\), and the area becomes \(d^2A+2d\,a\cdot u+u^TBu\). Thus \(J=A-a^TB^{-1}a\) transforms by \(d^2\). Each calculation selects the true branch \(d_t=\sqrt{J_0/J_t}\) in its own measured data, then uses \(u_t=u_0+B^{-1}(a_0-d_ta_t)\). A common offset in the three initial widths makes every measured width strictly positive.
+
+Write \(D_b=D+2|w_0|\), let \(B_i\) and \(C_o\) be the minimum transferred inner and outer radius before adding the common initial parallel \(z_0\), and let \(G\) bound the marked displacement below after accounting for the exchange of mirror widths. The radius is at least \(\min(B_i+z_0,C_o-z_0)\); the initial diameter is at most \(D_b+2z_0\). To maximize the smaller of the radius margin and the marked margin, the rising linear bound meets the first of the two falling bounds at
+\[
+ z_0=\min\{(C_o-B_i)/2,\ (G-B_i-0.2D_b)/1.4\}.
+\]
+
+| Finer quadrature, 649 clocks per movie | T18 | JT54 |
+|---|---:|---:|
+| Range of measured \(J_t\) | .3396475284 to .3408983200 | .3392934639 to .3408354057 |
+| Positive scale \(d_t\) | .9984664309 to 1.0003032258 | .9977354324 to 1 |
+| Initial signed parallel | −.00115525171 | −.00070991016 |
+| Initial diameter estimate | 2.987804633 | 2.987045491 |
+| Transferred radius estimate | .2995293876 | .2979459897 |
+| Radius minus one tenth initial diameter | **+.00074892436** | **−.00075855932** |
+| Marked displacement minus three tenths initial diameter | +.00074892436 | +.00096113112 |
+| Endpoint volume-difference estimate | .00000450680 | .00000450934 |
+
+The coarser independent T18 and JT54 estimates of the radius margin were +.00074941869 and −.00075845050. The largest algebraic residual of the five held outputs was below \(7.2\,10^{-14}\). This residual checks the solution of the five equations for the measured integrals. Quadrature and interpolation errors in the inputs remain separate. For T18 the clearance available to enclose all five functions is about \(7.49\,10^{-4}\) on this choice of widths and signed parallel. JT54 still needs a stronger tube estimate or different physical parameters for this five-quantity construction. Its single-quantity area correction has an independent certificate and budget.
+
+Run **49027373974**, job **150802989847**, artifact **16642251497**. [Physical input and five-quantity computation](https://github.com/Rogerhu12/math-research-public/actions/runs/49027373974)
