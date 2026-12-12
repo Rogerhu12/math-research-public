@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-rank-zero-with-any-prescribed-regular-types-at-squarefree-level**](results/R2119-rank-zero-with-any-prescribed-regular-types-at-squarefree-level.md) 已证明。奇无平方 n 上逐个指定任意正则主系和深度零尖系。对与 n 互素且导子至多 n^{1/2−δ} 的二次扭，只要扭后总根数为正，就有恰为所选全部局部型且扭后解析秩零的权二新形式（n 充分大）。用局部矩阵系数的平方和同时处理任意多个尖系。
+
+单个非裂正规化子固定线在不扭时总根数为负。变号又保留原点有理性的实际二次角色未必满足导子界。 将这些指定局部型用于实际极点上的多素数三次商和更小的实际稳定群，同时检查固定线的符号障碍。
+
 [**R2119-an-absolute-bound-for-the-support-of-all-real-nonsplit-quadratic-relations**](results/R2119-an-absolute-bound-for-the-support-of-all-real-nonsplit-quadratic-relations.md) 已证明。同一有理非 CM 曲线上，任意多个奇素数的非裂正规化子所给实二次角色若乘积平凡，参与素数的乘积有绝对上界。允许任意分母和变化二次域。证明用一个指定有限尖系和其余偶主系的中央非消失及实际真极点首系数。
 
 这排除了多素数的实二次关系，尚不排除没有这种关系的孤立大异常素数。须同时审查三次商和更一般的联合像。 用同一真极点的多素数三次角和联合单点传递性，限制全部辅助层与原异常素数的交域。
