@@ -21,3 +21,5 @@
 - [R2498](results/R2498-joint-wavelength-selection-and-the-physical-curvature-of-the-reconstructed-cells.md) t=.51953125 窄带三只实物局部二喷的完整谱误差均 <.00811 ppb，曲率 <2.302。长波和过渡仍失败。
 
 - [R2455](results/R2455-six-physical-gradient-freedoms-and-a-variable-spacetime-clock.md) 加入六个真实梯度自由度和非线性时标，降低节点延拓价格，独立肩峰仍 >2.59 ppb。
+
+- [R2495](results/R2495-certified-intrinsic-ball-of-the-actual-gauss-compatible-cubic-shoulder.md) 原峰时刻的三次肩面在初度量内半径 .00444263146 的整球上误差严格低于 .008509080 ppb。
