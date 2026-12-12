@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：2e4ba1c4a135fe95407c950f8743e7be4ac1256e。
+最近读过 README 的提交：86950a7e8c758e0cafe0e7a2bf66a8791fa78894。
 
 ## 近期已证明
+
+- [**R2119-reading-the-pole-valuations-from-rank-correlations-and-a-triple-exponential-height-test**](results/R2119-reading-the-pole-valuations-from-rank-correlations-and-a-triple-exponential-height-test.md) 已证明。从实际二无穷 Selmer 余秩的联合分布中，对每个非平凡 Frobenius 型 v 精确读出该型全部真极点 q 的 v_p(q−ε_p(q)) 总和，同时适用于全部实际异常素数。令 n 为这些真幂的积，m 为符号域合成次数。若斜率分布在任一单值之外都保留固定正质量，则极点数至少 exp exp(c φ(n)/m)，分母至少三重指数。单一符号时不损失其他域的因子。
 
 - [**R2119-the-joint-two-infinity-selmer-law-over-all-actual-cartan-fields-and-simultaneous-sha-transport**](results/R2119-the-joint-two-infinity-selmer-law-over-all-actual-cartan-fields-and-simultaneous-sha-transport.md) 已证明。取任意一组实际异常素数，令 M 为全部符号域合成，X 为其二次特征群。在有符号平方自由扭曲族中，密度一的整个 X 组的二无穷 Selmer 余秩为仿射线性函数，斜率分布由真极点独立局部概率的有限傅里叶公式给出。M 上总余秩只取 0、[M:Q]/2、[M:Q]。给出正密度子族的精确密度，其全部有理秩为零且各实际异常幂上的两侧 Sha 核同时相同，整 j 时密度为一半。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients**](results/R2119-everywhere-unramified-common-division-fields-and-relative-class-group-quotients.md) 已证明。匹配有理扭曲可同时在任意预选有限地点集上取平凡局部平方类和局部 n 倍点。加入原 n 挠点和两个扭曲符号后，公共 n 除点扩张在所有有限处不分歧、在指定处全分裂，给相对理想类群的满 E[n] 商，两条曲线的同一有理点对实现。对 X^{1/(g+1)}/log²X 量级的独立平方类可一起实现，并在共同合成域上得独立的类群商。
 
-- [**R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists**](results/R2119-identical-division-point-fields-over-the-rationals-on-two-different-elliptic-twists.md) 已证明。给出有理数域上的等价命题。每个充分大的实际异常素数 p 都迫使无穷多对同 j、互为非平凡二次扭曲的有理曲线，各有一个有理点，其选定 p 除点在未加任何挠点时已生成同一个 p² 次域；满像时绝不可能。对同一 Cartan 域的所有真水平 n 同时给出 n² 次公共域和全部挠点域上的精确图关系。固定 n 有 ≫X^{1/(g+1)}/log²X 个独立平方类，g 为所构造超椭圆曲线亏格。
-
 ## 当前缺口和工作文件
 
-余秩定理的密度一例外集仍可包含已构造的全部匹配有理点。共同 Sha 核在这个正密度族上也可能全零。
+集中在单一斜率不矛盾，尤其是整 j 或极点全分裂时。高度不受控时仍可能有很多不同的真极点。
 
-结合所有极点同时满足的模条件，限制余秩相关性显著偏离的原曲线高度和极点总数。
+改用变化域上的点与相对类群的比较，尝试在已知的原高度或导子界内直接排除这种实际集中。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端曾中断，其间远程稀疏检出逐条推送，现已恢复本地部分克隆。
