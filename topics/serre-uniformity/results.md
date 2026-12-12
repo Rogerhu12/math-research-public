@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign**](results/R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign.md) 已证明。当原二挠符号域为奇判别式实二次域或符号平凡时，在带原完整二挠标记的有向模曲线上构造无穷多有理 CM 支撑函数，其反向比在原始 K 点处给出乘法独立的范数一元素。逐个选取完全分裂的普通约化素数，把原标记提升到典范 CM 点，并用环类域上的二挠奇偶性证明正反闭轨道不同。由交数矩阵保证每一个主关系在原点上都被检出。
+
 - [**R2119-a-local-square-test-for-a-real-conjugate-of-every-cm-point-on-the-actual-twist**](results/R2119-a-local-square-test-for-a-real-conjugate-of-every-cm-point-on-the-actual-twist.md) 已证明。实际反向扭曲的任一 CM 闭点有实嵌入，当且仅当每个水平素数的局部反交换共轭算子能取范数一。给出全深度的平方类公式，包含标记与 CM 代数部分重合及导子坏处。单素数幂层、给定阶且无额外单位时数出两类标记的精确比例。水平处有坏判别式的 CM 阶总能通过该处检验。
 
 - [**R2119-complex-conjugation-and-simultaneous-reversal-on-all-oriented-cm-orbits**](results/R2119-complex-conjugation-and-simultaneous-reversal-on-all-oriented-cm-orbits.md) 已证明。对任意奇合数水平及所有 CM 导子，证明非分裂 Cartan 有向曲线上所有 CM 与尖点的轨道除子，在水平素数处不分歧且复共轭居中的系数域上，复共轭作用等于同时反向。阿贝尔系数域可放宽到惯性阶为奇数。实际符号扭曲后，任一此类闭点的剩余域都不能含在水平处不分歧的 CM 子域。给出 CM 支撑函数取值及 Jacobian 上迹的直接推论。

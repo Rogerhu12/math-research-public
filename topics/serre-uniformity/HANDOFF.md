@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：5bfed58c0bb1e566f82423f6cdd77d092057930b。
+最近读过 README 的提交：e6d2f17f03ed0087e4f626475096bfcb0eb27468。
 
 ## 近期已证明
+
+- [**R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign**](results/R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign.md) 已证明。当原二挠符号域为奇判别式实二次域或符号平凡时，在带原完整二挠标记的有向模曲线上构造无穷多有理 CM 支撑函数，其反向比在原始 K 点处给出乘法独立的范数一元素。逐个选取完全分裂的普通约化素数，把原标记提升到典范 CM 点，并用环类域上的二挠奇偶性证明正反闭轨道不同。由交数矩阵保证每一个主关系在原点上都被检出。
 
 - [**R2119-a-local-square-test-for-a-real-conjugate-of-every-cm-point-on-the-actual-twist**](results/R2119-a-local-square-test-for-a-real-conjugate-of-every-cm-point-on-the-actual-twist.md) 已证明。实际反向扭曲的任一 CM 闭点有实嵌入，当且仅当每个水平素数的局部反交换共轭算子能取范数一。给出全深度的平方类公式，包含标记与 CM 代数部分重合及导子坏处。单素数幂层、给定阶且无额外单位时数出两类标记的精确比例。水平处有坏判别式的 CM 阶总能通过该处检验。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-entire-large-prime-principally-polarized-isogeny-class-over-two-fixed-fields**](results/R2119-the-entire-large-prime-principally-polarized-isogeny-class-over-two-fixed-fields.md) 已证明。在两个固定底域之一对原平方簇作循环四次扭曲 W。完整分类所有与 W 由仅含大于 37 的素数的同源相连的主极化底域簇。除 W 外，按同一符号的真实导子乘积的每个非平凡因子 n 分层，恰为高斯整数环导子 n 的理想类群的主齐性空间。每一项都是底域单的二亏格 Jacobian，底域自同态环恰为 Z+niZ，底域主极化唯一。给出不使用高度的双向等价命题。
 
-- [**R2119-a-cyclic-quartic-criterion-over-two-fixed-bases-and-one-descended-division-field**](results/R2119-a-cyclic-quartic-criterion-over-two-fixed-bases-and-one-descended-division-field.md) 已证明。给出两个固定底域 Q(i)、Q(√−2) 上只用一个点及其循环共轭的等价命题。任一实际符号下每个 n>1 都迫使某一固定底域 F 上的无穷多个循环四次扩张 N，存在原曲线上的 P，γ²P=−P，P 与 γP 在每个 p|n 模 p 独立，所有本原组合的相容 n 除点在 N 上生成同一个 n² 次域，且该域从 F 下降。满像时次数必为 p⁴。相对判别式范数至多 X 时至少有 ≫X^{1/6}/log⁷X 个这样的 N。
-
 ## 当前缺口和工作文件
 
-实嵌入的局部检验可分开若干 CM 轨道，但不能据此排除一个没有 CM 的真实有理标记。
+这证明了真实取值的无限秩，但新素数有意选在 K 的分裂处，允许出现新估值。还须控制主关系的指标，处理负符号和二进分歧。
 
-增加低水平的有理标记，构造不被同时反向固定的特殊轨道，检验其主除子关系在原点的取值。
+比较同一构造所得秩与取值的整饱和，用更精确的局部符号和标记解决未覆盖支。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
