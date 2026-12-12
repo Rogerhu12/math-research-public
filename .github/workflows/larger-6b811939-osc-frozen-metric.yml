@@ -1,4 +1,4 @@
-name: Enclose the entire genuine rational 393-knot refinement on only the remaining native material-time boxes
+name: Enclose two physical reflected waist refinements on the complete original R2151 sphere and clock bands
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -10,15 +10,15 @@ jobs:
   polar:
     strategy:
       fail-fast: false
-      max-parallel: 3
       matrix:
         part: [0,1,2,3,4,5,6,7]
-        chart: [0,1]
+        patch: [0,1]
     runs-on: ubuntu-latest
     timeout-minutes: 355
     env:
       SECTION: '${{ matrix.part }}'
-      CHART: '${{ matrix.chart }}'
+      CHART: '0'
+      PATCH: '${{ matrix.patch }}'
       PARTS: '8'
       REGION: near
       OPENBLAS_CORETYPE: 'Haswell'
@@ -79,36 +79,10 @@ jobs:
           path: ${{ runner.temp }}/algebraic
       - uses: actions/download-artifact@v4
         with:
-          pattern: closed393-*-${{ matrix.chart }}-*
-          run-id: 48985260262
+          name: true-393-reflected-waist-${{ matrix.patch }}
+          run-id: 48988571672
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/priorframe
-      - uses: actions/download-artifact@v4
-        with:
-          name: whole393-true-differential
-          run-id: 48977807956
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/coarse
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: physical-native-time393-*
-          run-id: 48985289028
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/earlypaid
-      - uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          pattern: physical-native-time393-*
-          run-id: 48997755090
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/signedtime
-      - uses: actions/download-artifact@v4
-        continue-on-error: true
-        with:
-          pattern: true393-early-interval-${{ matrix.chart }}-*
-          run-id: 48991120289
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/paidnative
+          path: ${{ runner.temp }}/newpatch
       - name: Extend the signed physical Gram comparison over each entire native cell
         run: |
           set -euo pipefail
@@ -296,6 +270,43 @@ jobs:
               assert load<.05,load
               return z,None
           
+          def reflected(kn):
+              patch=int(os.environ['PATCH'])
+              docfile=next(Path('../newpatch').glob('reflected-393-*.json'))
+              assert sha(docfile)==('56500e3a9858bedc410a92814ea88e1ed3f5e8dd0c2d93d5c41ca9246588b76b','1f3bebfcfcf1814b3caef73632466dbd172658dd0d8c62c707c43bb1dad07221')[patch]
+              p=docfile.with_suffix('.npz');assert sha(p)==json.loads(docfile.read_text())['field']
+              z=np.load(p);idx=int(z['index']);assert idx in (20,24) and np.array_equal(z['clock'],kn[idx-2:idx+3]);levels=[]
+              for i,(lo,hi,n,m) in enumerate(z['spec']):
+                  n,m=int(n),int(m);assert lo==-hi and n%2==0 and m<=64
+                  half=np.array([nearest(ex(hi)*arb(2*j)/n) for j in range(n//2+1)])
+                  T=np.r_[-half[:0:-1],half]
+                  assert np.array_equal(T,-T[::-1]) and np.all(T[1:]>T[:-1]) and T[-1]==hi
+                  pad=np.r_[lo-np.array([3.,2.,1.]),T,hi+np.array([1.,2.,3.])]
+                  h=z['C%d'%i].copy();assert h.shape==(5,3*m+1,n-3) and not np.any(h[[0,-1]])
+                  # Reassert exact even/odd symmetry by copying one binary control to its mate.
+                  for a in range(n-3):
+                      if a>n-4-a:
+                          h[:,:2*m,a]=h[:,:2*m,n-4-a]
+                          h[:,2*m:,a]=-h[:,2*m:,n-4-a]
+                      if a==n-4-a:h[:,2*m:,a]=0.
+                  levels.append((T,list(map(ex,pad)),m,h))
+              return idx,levels
+          def add_reflected(C,rr,mid,levels,idx):
+              times=slice(idx-2,idx+3);load=0.
+              for T,pad,m,h in levels:
+                  j=int(np.searchsorted(T,float(mid.mid()),side='right')-1)
+                  if j<0 or j>=len(T)-1:continue
+                  # rr is a decreasing radial array. Select by its open native stripe.
+                  assert rr[0]<=ex(T[j+1])+arb(2)**-140 and rr[-1]>=ex(T[j])-arb(2)**-140
+                  ids=np.arange(j-3,j+1);good=(ids>=0)&(ids<h.shape[-1])
+                  B=np.array([[[nearest(b),nearest(d)] for b,d in basis(x,pad,j+3)] for x in rr])[:,good]
+                  for a in range(3):
+                      q=np.arange(int(a!=2),2*m+1,2);base=(0,m,2*m)[a]
+                      H=h[:,base:base+len(q)][:,:,ids[good]].transpose(0,2,1)
+                      V=B[:,:,0]@H;D=B[:,:,1]@H
+                      pos=C[times,a];ang=C[times,a+3];pos[:,:,q]+=D;ang[:,:,q]+=V*q
+                      load+=max(float((abs(B[:,:,0])@abs(H)*q).sum(-1).max()),float((abs(B[:,:,1])@abs(H)).sum(-1).max()))
+              assert load<.005,load
           def cap_maps(rr,mid,rk,book,RB,ns,Kfields,aff,endpoint):
               ri=int(np.searchsorted(rk,float(rr[-1].mid()),side='right')-1);width=ex(rk[ri+1])-ex(rk[ri]);zero=(rr[-1]==0)
               ww=[powers((r-ex(rk[ri]))/width) for r in rr];q=np.arange(129)
@@ -391,18 +402,19 @@ jobs:
               Cnative=np.load(dataset/'native393-spectra.npz')['C'][disk];assert abs(Cnative).sum((1,3)).max()<.0221
               zbook=Path('../algebraic/physical-algebraic-393.json');zfile=zbook.with_suffix('.npz');zd=json.loads(zbook.read_text());assert sha(zfile)==zd['weights'];zf=np.load(zfile);src=zf['weights'];gaps=zf['relative']
               assert src.shape==(392,17,141) and len(gaps)==392 and np.max(gaps)<.01
-              NQ=520;NT=68;Q=trig(NQ);w,u=timed(NT);f=machine()
+              NQ=792;NT=88;Q=trig(NQ);w,u=timed(NT);f=machine()
               T=src.transpose(0,2,1)@w.T;T=T.transpose(0,2,1)
               assert np.max(abs(T[:,:,:26]).sum(2))<3.05 and np.max(abs(T[:,:,27:]).sum(2))<63.
               end=np.zeros((393,141));end[:-1]=src[:,0];end[-1]=src[-1,-1]
               es=np.r_[slabs,slabs[-1]];native=S.yk if disk else S.xk
+              idx,levels=reflected(kn);patch=int(os.environ['PATCH']);assert not disk
               if disk:
                   cut=[rk[0]]
                   for l,r in zip(rk,rk[1:]):
                       n=1 if l==0 else max(1,int(np.ceil(np.log(r/l)/np.log(1.06))))
                       cut+=np.geomspace(l,r,n+1)[1:-1].tolist() if l and n>1 else [];cut.append(r)
                   cut=np.asarray(cut)
-              else:cut=np.unique(np.r_[S.xk,*[k[(k>=0)&(k<=S.X)] for k in ck],.12,.24])
+              else:cut=np.unique(np.r_[S.xk,*[k[(k>=0)&(k<=S.X)] for k in ck],*[x[x>=0] for x,_,_,_ in levels],.12,.24])
               clearance=Path('../clearance/finite-physical-maximum-clearance.json')
               assert sha(clearance)=='af29f9cef1ec5b2b97d8db0b7cc91a3e7f3e272570455e6062296aedd089d4b7'
               dark=json.loads(clearance.read_text())['slabs'][0]['remaining']
@@ -413,36 +425,8 @@ jobs:
                   ix=[i for i,(l,r) in enumerate(zip(kn,kn[1:])) if not(ex(r)<aa or ex(l)>bb)]
                   start=max(0,min(ix)-3);stop=min(391,max(ix)+3);focus.update(range(start,stop+1))
                   ranges.append([a,b,min(ix),max(ix),start,stop])
-              mode='trueall';tracked=list(range(392))
-              coarse=next(Path('../coarse').rglob('whole393-true-differential.json'))
-              assert sha(coarse)=='decb15ba0e1c5e940f01320400257fc3936ec8d5e2ac7a49d5ffcacdbecd60ae'
-              ee={z['i']:z['e'] for z in json.loads(coarse.read_text())['rows']};assert set(ee)==set(tracked)
-              srefs=[]
-              for fref in list(Path('../earlypaid').rglob('physical-time-remainder-*.json'))+list(Path('../signedtime').rglob('physical-time-remainder-*.json')):
-                  dref=json.loads(fref.read_text())
-                  if dref['part']%2==disk:
-                      srefs.append(sha(fref))
-                      for z in dref['rows']:ee[z['i']]=min(ee[z['i']],z['relative'])
-              pr=sorted(Path('../priorframe').rglob('physical-393-*.json'));assert len(pr)==32
-              cache={}
-              for fref in pr:
-                  ds=json.loads(fref.read_text());assert ds['chart']==disk and ds['common']==sha(dataset/'native393-book.json')
-                  for row0 in ds['rows']:
-                      i0=row0['i'];item=cache.setdefault(i0,dict(r=row0['r'],s=np.full((392,2),np.nan),df=0.))
-                      assert item['r']==row0['r'];item['df']=max(row0['update_relative_first'],item['df'])
-                      for j,b,sg in zip(ds['tracked'],row0['prices'],row0['signed']):
-                          assert not np.isfinite(item['s'][j]).any()
-                          eps=ee[j];delta=1e9*eps*(2*(1+b*1e-9)+eps)*(1+2e-12)+1.e-9
-                          item['s'][j]=np.array(sg)+delta
-              assert len(cache)==len(cut)-1 and all(np.isfinite(v['s']).all() for v in cache.values())
-              nativepaid=[]
-              for fref in Path('../paidnative').rglob('physical-393-near-*.json'):
-                  prior16=json.loads(fref.read_text());assert prior16['chart']==disk and prior16['common']==sha(dataset/'native393-book.json')
-                  nativepaid.append(sha(fref))
-                  for v in prior16['rows']:
-                      rec=cache[v['i']];assert rec['r']==v['r']
-                      for jj,pval,sg2 in zip(prior16['tracked'],v['prices'],v['signed']):rec['s'][jj]=np.minimum(rec['s'][jj],np.minimum(pval,sg2))
-              threshold=2.48
+              mode='reflected%d'%patch;tracked=list(range(idx-2,idx+2))
+              time_ends=sorted(set(tracked)|{i+1 for i in tracked})
               owned=[i for i in range(len(cut)-1) if i%nparts==part]
               if os.environ.get('PILOT')=='1':
                   candidates=[(.317 if not disk else .76*float(S.geom.R)),(.013 if not disk else 0.),(1.3969 if not disk else .99*float(S.geom.R))]
@@ -453,12 +437,7 @@ jobs:
               def P(j,sl):return ar_nodes(None,j,disk,sl)
               for i in queue:
                   l,r=map(float,cut[i:i+2]);jm=int(np.clip(np.searchsorted(native,l,side='right')-1,0,len(native)-2))
-                  c0=cache[i];assert c0['r']==[l,r];signed_old=c0['s'].copy();keep=np.flatnonzero(signed_old.max(axis=1)>=threshold).tolist()
-                  if not keep:
-                      prices=signed_old.max(axis=1);rows.append(dict(i=i,r=[l,r],upper=float(prices.max()),update_relative_first=c0['df'],prices=prices.tolist(),signed=signed_old.tolist(),directly_checked=0))
-                      continue
-                  time_ends=sorted(set(keep)|{j+1 for j in keep})
-                  tdeg=analytic_degree(l,r,disk);degree=2*max(8,tdeg+(6 if disk else 0));NR=max(36,int(np.ceil(degree*2.8)))
+                  tdeg=analytic_degree(l,r,disk);degree=2*max(8,tdeg+(6 if disk else 0));NR=max(36,int(np.ceil(degree*3.9)))
                   cr=[(arb.pi()*j/NR).cos() for j in range(NR+1)]
                   tab,rr,mid=per_nodes(data,disk,jm,l,r,cr)
                   A=[body_matrices(P(jm,sl),Cnative,tab,disk,l==0) for sl in range(3)]
@@ -468,9 +447,11 @@ jobs:
                       ep=np.empty((393,6,NR+1,58))
                       for sl in range(3):ep[es==sl]=fixed_at(A[sl],end[es==sl])
                       C,_=cap_maps(rr,mid,rk,book,data,ns,kfields,aff,ep)
-                  else:C,_=corrections_shoulder(rr,mid,ck,kfields,anchor)
+                  else:
+                      C,_=corrections_shoulder(rr,mid,ck,kfields,anchor)
+                      add_reflected(C,rr,mid,levels,idx)
                   mx=0.;loc=-1;peaks=[];signnodes=[];osc=[]
-                  for it in keep:
+                  for it in tracked:
                       sl=slabs[it]
                       coeff=np.zeros((6,NT+1,NR+1,129))
                       coeff[:,:,:,:58]=(A[sl]@T[it].T).transpose(0,3,1,2)
@@ -482,7 +463,7 @@ jobs:
                   # Native raw P coefficient mass <7.23, spectral mass <.0221, signed time masses <3.05 and <63.
                   # Gamma_410 covers radial, time, and angular dots; extra margins cover node conversion, frame, and source rounding.
                   # All correction basis absolute products are tested <.05; fitted cap source is multiplied by |aff|<.001.
-                  e0=4.0e-13;et=1.7e-12
+                  e0=4.0e-13;et=1.72e-12
                   gram0=3.1*(2.45*mass*e0+4e-14*(1+mass))+1.e-14*(1+mass**2)
                   gramt=3.1*(2.45*mass*et+4e-14*(1+mass))+1.e-14*(1+mass**2)
                   sf=float((1/(arb(degree)*arb.pi()/(2*NR)).cos()/(arb(288)*arb.pi()/(4*NQ)).cos()).upper())*(1+1e-12)
@@ -520,15 +501,14 @@ jobs:
                   rawbound=np.minimum(norm,(price*1e-9)*(1-kk)+1e-13)
                   signed2=np.maximum(0.,np.array(signnodes)+gram0+gramt+oscRT[:,None]+qeta*rawbound[:,None]+3e-14)*1e9/(1-kk)+5e-5
                   signed=np.minimum(np.minimum(price[:,None],signed),signed2)
-                  interp=price.copy();gerr=np.array([gaps[j] for j in keep])
+                  interp=price.copy();gerr=np.array([gaps[j] for j in tracked])
                   # The exact full native coframe plus the frozen position field uses the same actual initial metric.
                   transfer=1e9*gerr*(2*(1+interp*1e-9)+gerr)*(1+2e-12)+1e-10
                   price=interp+transfer;signed+=transfer[:,None]
-                  for ix,j in enumerate(keep):signed_old[j]=np.minimum(signed_old[j],np.minimum(signed[ix],price[ix]))
-                  pp=signed_old.max(axis=1)
-                  row=dict(i=i,r=[l,r],upper=float(pp.max()),update_relative_first=c0['df'],prices=pp.tolist(),signed=signed_old.tolist(),directly_checked=len(keep))
-                  rows.append(row);print('SPARSE_TRUE_NATIVE_SPHERE_STRIPE',disk,part,i,len(keep),max(keep),row['upper'],flush=True)
-              out=Path('physical-393-%s-%d-%d.json'%(mode,disk,part));doc=dict(chart=disk,part=part,tracked=tracked,focus=ranges,total=len(cut)-1,pilot=os.environ.get('PILOT'),q=NQ,t=NT,common=sha(dataset/'native393-book.json'),coarse=sha(coarse),signed_jet=srefs,paid_native=nativepaid,inherited=[sha(pfile) for pfile in pr],worst=max(r['upper'] for r in rows),rows=rows)
+                  low=max(0.,(mx-gram0-gramt)/(1+kk)*1e9-max(transfer))
+                  row=dict(i=i,r=[l,r],nr=NR,degree=degree,peak_clock=loc,t=kn[loc:loc+2].tolist(),frame=kk,node=mx*1e9,upper=float(price.max()),lower=low,charge=(gram0+gramt)*1e9,mass=mass,update_relative_first=float(diff),prices=price.tolist(),signed=signed.tolist(),source_error_ppb=float(transfer.max()));rows.append(row)
+                  print('CLOSED_393_NATIVE_STRIPE',disk,part,i,len(rows),len(owned),{k:v for k,v in row.items() if k not in ('prices','signed')},flush=True)
+              out=Path('physical-393-%s-%d-%d.json'%(mode,disk,part));doc=dict(chart=disk,part=part,tracked=tracked,focus=ranges,total=len(cut)-1,pilot=os.environ.get('PILOT'),q=NQ,t=NT,common=sha(dataset/'native393-book.json'),worst=max(r['upper'] for r in rows),rows=rows)
               out.write_text(json.dumps(doc,separators=(',',':'))+'\n');print('ENTIRE_393_STRIPES',disk,part,doc['worst'],sha(out))
           if __name__=='__main__':run()
           
@@ -552,9 +532,9 @@ jobs:
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: true393-sparse-rational-continuum-${{ matrix.chart }}-${{ matrix.part }}
+          name: reflected393-interval-${{ matrix.patch }}-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/physical-393-trueall-*.json
+            ${{ runner.temp }}/data/physical-393-reflected*.json
             ${{ runner.temp }}/data/price393.py
             ${{ runner.temp }}/data/price393.c
   reduce:
@@ -563,25 +543,39 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          pattern: true393-sparse-rational-continuum-*
-          path: results
+          pattern: reflected393-interval-*
+          path: shoulder
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-near-1-*
+          run-id: 48985260262
+          github-token: ${{ github.token }}
+          path: cap
       - run: |
           python - <<'SUM'
-          import json,hashlib
+          import hashlib,json,math
           from pathlib import Path
-          fs=sorted(Path('results').rglob('physical-393-trueall-*.json'));assert len(fs)==16
-          doc=[json.loads(f.read_text()) for f in fs];assert len({tuple(z['tracked']) for z in doc})==1 and len({z['common'] for z in doc})==1
-          for side in (0,1):
-              sh=[z for z in doc if z['chart']==side]
-              assert {a['i'] for z in sh for a in z['rows']}==set(range(sh[0]['total']))
-          t=doc[0]['tracked'];assert t==list(range(392));rows=[]
-          for j,i in enumerate(t):
-              r=[a for z in doc for a in z['rows']]
-              rows.append(dict(i=i,hi=max(a['prices'][j] for a in r),hi_minus=max(a['signed'][j][0] for a in r),hi_plus=max(a['signed'][j][1] for a in r),relative_D=max(a['update_relative_first'] for a in r)))
-          p=Path('genuine-rational-native-393-all-time.json');p.write_text(json.dumps(dict(rows=rows,focus=doc[0]['focus'],common=doc[0]['common'],sources=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n')
-          print('TRUE_393_CONTINUOUS_ORIGINAL_CLOCK',max(v['hi'] for v in rows),max(v['relative_D'] for v in rows),len(rows),hashlib.sha256(p.read_bytes()).hexdigest())
+          def records(files):
+              doc=[json.loads(f.read_text()) for f in files]
+              assert len({z['common'] for z in doc})==1 and len({tuple(z['tracked']) for z in doc})==1
+              raw=[r for z in doc for r in z['rows']];assert len(raw)==len(set(r['i'] for r in raw))==doc[0]['total']
+              return doc[0]['tracked'],raw
+          fs=sorted(Path('cap').rglob('physical-393-near-1-*.json'));assert len(fs)==16
+          times,r=records(fs);rows=[]
+          for patch in range(2):
+              g=sorted(Path('shoulder').rglob('physical-393-reflected%d-0-*.json'%patch));assert len(g)==8
+              tt,rr=records(g);assert len(tt)==4;fs+=g
+              for p,i in enumerate(tt):
+                  s=max(a['prices'][p] for a in rr)
+                  d=max(a['prices'][times.index(i)] for a in r)
+                  # First native time slab: exact rational minus degree-six cap first relative coframe <3.559e-16.
+                  cap=math.nextafter(d+.00000072,math.inf)
+                  rows.append(dict(patch=patch,interval=i,central=p in (1,2),shoulder=s,cap=cap,whole=max(s,cap)))
+          out=Path('genuine-reflected-waist-intervals.json')
+          out.write_text(json.dumps(dict(rows=rows,inputs=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n')
+          print('WHOLE_FIXED_R2151_REFLECTED',rows,hashlib.sha256(out.read_bytes()).hexdigest())
           SUM
       - uses: actions/upload-artifact@v4
         with:
-          name: native-rational-393-whole-fixed-sphere
-          path: genuine-rational-native-393-all-time.json
+          name: enclosed-reflected-waist-position-time-bands
+          path: genuine-reflected-waist-intervals.json
