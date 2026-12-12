@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-marked-periods-at-the-ramified-ternary-quotient-with-a-large-p-angle**](results/R2119-marked-periods-at-the-ramified-ternary-quotient-with-a-large-p-angle.md) 已证明。在判别式 3 的定四元数代数上保留三处四阶剩余特征与 p 处完整标记。对三处分歧的虚二次域、三处未歧的环类角、p 惰性且局部角指数 B，得到每个指数 A 的正则主系列有 ≫min{√(p/((A+B)h_c)),p/(c√D)} 个非零系统。阶大于四的主系列在同一嵌入消去相应有理点分量。
+
 - [**R2119-a-class-number-test-for-every-detectable-rotation-order**](results/R2119-a-class-number-test-for-every-detectable-rotation-order.md) 已证明。给出每个满足孤立不等式的实际旋转阶 d 的判据。去掉二与 p 的环导子 c、对应阶类数 h_c、Λ=max(1,h_K² log p/√D) 满足 h_cΛ²≫d 或 c√DΛ≫p。若 h_c≤c₀d 且 c√D≤c₀p，则原 j 整且高至多常数倍 p² log p·max{√(h_c/d),c√D/p}。在此前大旋转各支上得到明确的对数损失。
 
 - [**R2119-simultaneous-primitive-frequencies-by-isolation-of-a-single-cusp-direction**](results/R2119-simultaneous-primitive-frequencies-by-isolation-of-a-single-cusp-direction.md) 已证明。任意 m|p−1、d|p+1，令 E₀=2(p−1)(p+1)·2^{ω(m)+ω(d)}/(md)。若 E₀<p，固定真尖的首项在阶恰为 m 与 d 的频率上必有非零项，权重可取任意非零数。复单位权时这些项的平均模方与 p 之差至多 E₀。这消去了大旋转时主系列指数上的次幂损失。
