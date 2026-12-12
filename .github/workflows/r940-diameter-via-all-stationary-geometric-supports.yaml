@@ -1,0 +1,50 @@
+name: Certify every possible initial diameter pair using physical support stationarity
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-the-whole-initial-diameter-from-the-real-surface-normals-and-their-first-derivatives.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261212-the-whole-initial-diameter-from-the-real-surface-normals-and-their-first-derivatives.json
+            /topics/visible-flex-new-mechanism/scripts/r940_interval_geometric_rays_for_four_successive_spherical_deformations.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_centered_angular_second_derivatives_for_the_geometric_ray_cover.hpp
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_diameter_by_second_order_support_stationarity_on_actual_geometric_ray_boxes.cpp
+            /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_diameter_by_second_order_support_stationarity_on_actual_geometric_ray_boxes.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install NumPy
+        run: python -m pip -q install numpy
+      - name: Restore the enclosed coefficients and the original physical cube-cell partition
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p parent
+          tmpfile="$(mktemp)"
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/16607377018/zip" > "$tmpfile"; then
+              echo "49ed6a7e89752a6e635cd79307375a7250ce12955ab316e35986e142fb3c03e6  $tmpfile" | sha256sum -c -
+              unzip -q "$tmpfile" -d parent
+              rm -f "$tmpfile"
+              exit 0
+            fi
+          done
+          exit 1
+      - name: Examine the actual coefficients on geometric ray cells
+        run: OPENBLAS_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_enclose_the_diameter_by_second_order_support_stationarity_on_actual_geometric_ray_boxes.py topics/visible-flex-new-mechanism/computations/20261212-the-whole-initial-diameter-from-the-real-surface-normals-and-their-first-derivatives.json parent report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-initial-diameter-by-stationary-supports-with-directed-ray-data
+          path: report/
