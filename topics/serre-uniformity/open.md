@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-exact-normal-closure-of-pole-inertia-in-the-entire-torsion-field**](results/R2119-the-exact-normal-closure-of-pole-inertia-in-the-entire-torsion-field.md) 已证明。真极点 q 的 pro-p 惯性 p^a 次幂在全部分点域的正规闭包恰为纯 p 位 SL₂ 主核 U_p(s+a) 与一个纯 q 位因子的直积，s 是极点阶的 p 赋值。给出同时约束所有 q 上位分歧指数的最大正规子域。特别不能用任意其他挠层抵消浅极点在第二层的贡献。
+
+这排除了用多种辅助挠点相互抵消原极点 p 主惯性的办法。仍需在不消除这些惯性的情况下控制变化大导子，或用不在分点域内的点。 结合多层射影之外的全局点及三维极化在判别式处的退化，寻找独立于导子的障碍。
+
 [**R2119-a-fixed-power-below-three-eighths-for-every-actual-enhanced-product**](results/R2119-a-fixed-power-below-three-eighths-for-every-actual-enhanced-product.md) 已证明。存在绝对 c>0，对任意非 CM 有理曲线和同一类数大于一的实际 Cartan 域，全部增强层乘积 P≪D^{3/8−c}。整 j 或极点全双深时 P₀≪D^{3/16−c/2}。按任意小幂尺度的理想是否充足分开，用正卷积缩短素数区间，稀少支改用两个尺度逐类相减与标量二次型。
 
 这是对全部实际非主域的统一固定幂节省，仍不能排除 D 超多项式增长。类数一及孤立大素数的绝对排除仍缺。 研究能跨过 D 任大限制的实际导子和极点约束，并检查在几何特化处强迫的原点关系。
