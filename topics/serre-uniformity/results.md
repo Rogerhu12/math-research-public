@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-direction-and-norm-counting-for-all-pairs-of-moving-quadratic-ideal-classes**](results/R2119-direction-and-norm-counting-for-all-pairs-of-moving-quadratic-ideal-classes.md) 已证明。任意变化的二处不分裂虚二次域和任意奇导子 c，对每一对普通理想类任意指定一个 p 进方向，证明模 m 的嵌入重合且模 r 的方向相同的非平凡有序对至多 (Dc)^ε h_K²√D(c/m+c²/(rm²))，m=p^n，m|r|m²。适用于非平方自由导子和分歧素数。
+
 - [**R2119-both-actual-binary-orientations-at-a-matched-wild-steinberg-system**](results/R2119-both-actual-binary-orientations-at-a-matched-wild-steinberg-system.md) 已证明。若二挠 S₃ 域的二次子域是实际 Cartan 域，则有真极点时，每个匹配水平 2p^{4n} 的新形式在任一指定相对三次方向都有非零有理化分量。二处惰性且乘积特征未分歧、平方阶大于二时，全部相应中心值为零。无需三整除角阶。
 
 - [**R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system**](results/R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system.md) 已证明。若有真极点，匹配角特征平方阶大于二时，所有水平 p^{4n} 及符号型 4p^{4n} 的匹配新形式在实际角特征处的 Rankin 中心值同时为零。允许 p 处完全抵消和二处共同分歧。另证二处 Steinberg 的联合零秩判据。
