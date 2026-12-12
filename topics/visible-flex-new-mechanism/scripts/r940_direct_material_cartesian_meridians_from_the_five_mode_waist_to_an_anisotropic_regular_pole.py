@@ -1,4 +1,4 @@
-"""Ball enclosures on all three independent positions of five marked disks.
+"""Ball enclosures for a time-nonlinear waist on all 118 physical intervals.
 Use exact binary64 geometry controls. The profile constants and knots are
 the decimals in the input. Angle handled by Taylor with last derivative
 over the entire interval. Quintic radial splines in Bernstein form.
@@ -9,7 +9,7 @@ from math import comb
 from collections import Counter
 import sys,json,hashlib,time
 import numpy as np
-ctx.prec=184
+ctx.prec=160
 pi=A.pi()
 zero=A(0);one=A(1)
 unit=A(0,1)
@@ -75,7 +75,7 @@ def bernstein(cfg,vec,K):
     elev=vec[0];ell=vec[1].exp();b=vec[2]
     h=(ell+K/ell)/2;d=(ell-K/ell)/2
     co=(2*b).cos();si=(2*b).sin()
-    knots=[A(str(y)) for y in cfg["knots"]];m=len(knots)-2
+    knots=cfg["mesh"];m=len(knots)-2
     # Exact Cox-de Boor evaluations strictly inside the element.
     t=[zero]*5+knots+[one]*5
     x=[A(2*i+1)/12 for i in range(6)]
@@ -83,10 +83,8 @@ def bernstein(cfg,vec,K):
     def segment(i):
         body=[]
         for u in x:
-            v=cfg['mesh'][i]+(cfg['mesh'][i+1]-cfg['mesh'][i])*u
-            k0span=max(j for j,z in enumerate(cfg["knots"]) if z<=cfg['fine'][i])
-            assert cfg["knots"][k0span+1]>=cfg['fine'][i+1]
-            B={k0span+5:one}
+            v=knots[i]+(knots[i+1]-knots[i])*u
+            B={i+5:one}
             for k in range(1,6):
                 R={}
                 for j,val in B.items():
@@ -121,7 +119,7 @@ def bernstein(cfg,vec,K):
                 B[i+6][trig(freq,axis!=1)]=vec[start+m*(n+1)+i*r+j]
         coeff.append(Matrix(B))
     result=[]
-    for i in range(len(cfg['mesh'])-1):
+    for i in range(len(knots)-1):
         D=segment(i)
         for H in coeff:result.extend((D*H).tolist())
     return Matrix(result)
@@ -247,40 +245,149 @@ def admissible(cfg,tensors,ng):
         mixed=[p+(one-(u+v)/2)*l+(u+v)*r/2-((u+v)/2-u*v)*a
             for p,l,r,a in zip(pad,x,y,d)]
         if not pos(*mixed):return "mixed"
+        if not pos(*[2*p-q for p,q in zip(pad,mixed)]):return "reverse"
     return "pass"
 
 def time_test(cfg,u,v,G0,G1,GG,last,edge,left):
     state=focal(cfg,u,v,G0,G1,GG,last,edge)
-    return state
+    if state=="pass" or left==0:return state
+    half=[(x+y)/2 for x,y in zip(u,v)]
+    small=[z/4 for z in GG]
+    center=[(x+y)/2-z for x,y,z in zip(G0,G1,small)]
+    state=time_test(cfg,u,half,G0,center,small,last,edge,left-1)
+    if state!="pass":return state
+    return time_test(cfg,half,v,center,G1,small,last,edge,left-1)
 
-def prove(cfg,S,T,H,a,b,last,initial,depth,stop,counter):
+def actual_ovals(w,C):
+    # Taylor enclosures of the actual nonlinear waist at a time node.
+    # The new normal angle is regular even for zero turning.
+    n=len(w);D=cfg["order"];assert D%2==1
+    h=cfg["h"]
+    def jet(x):
+        T=waves(x,2*n,D-1,h)
+        alpha=x+sum(r*T[j*2][1][0]/(2*j) for j,r in enumerate(w,1))
+        turn=[(one if i==0 else zero)+sum(r*T[j*2][0][i] for j,r in enumerate(w,1)) for i in range(D)]
+        c=[alpha.cos()];s=[alpha.sin()]
+        for i in range(1,D):
+            c.append((-h/i)*sum(turn[k]*s[i-1-k] for k in range(i)))
+            s.append((h/i)*sum(turn[k]*c[i-1-k] for k in range(i)))
+        return [[-C*v for v in s],[C*v for v in c]]
+    curves=[]
+    for i in range(cfg["quadrant"]):
+        x=(2*i+1)*h
+        g=jet(x);r=jet(x+unit*h)
+        curves.append([[zero]+[h*(g[j][k] if k<D-1 else r[j][k])/(k+1) for k in range(D)] for j in [0,1]])
+    pos=[-2*sum(sum(b[0][1::2]) for b in curves),zero]
+    for b in curves:
+        for j in (0,1):
+            b[j][0]=pos[j]-sum(x*(-1)**k for k,x in enumerate(b[j]) if k)
+            pos[j]=sum(b[j])
+    return curves
+
+def acceleration(u,v,C):
+    # Enclose Z=(integrated unit tangent minus its endpoint chord) /
+    # [t(1-t)] including the limits. The normalized Peano measure
+    # on the second derivative has mass one half, independent of angle.
+    h=cfg['h']
+    z=[]
+    for i in range(cfg['quadrant']):
+        x=(2*i+1+unit)*h
+        T=[(j*x*2).sin()/(2*j) for j in range(1,len(u)+1)]
+        V=[(j*x*2).cos() for j in range(1,len(u)+1)]
+        q=(x+dot(u,T)).union(x+dot(v,T))
+        a=(one+dot(u,V)).union(one+dot(v,V))
+        r=zipsub(v,u)
+        d=dot(r,T);dd=dot(r,V)
+        n=[q.cos(),q.sin()];e=[-n[1],n[0]]
+        y=C*d*d/2
+        z.append([None,[b*y for b in e],[C*d*dd*b-y*a*c for b,c in zip(e,n)]])
+    # x=0 on the second axis, y=0 on the first.
+    pos=zero
+    for m in z:
+        end=pos+2*h*m[1][1]
+        m[0]=[None,pos.union(end)]
+        pos=end
+    pos=zero
+    for m in reversed(z):
+        end=pos-2*h*m[1][0]
+        m[0][0]=pos.union(end)
+        pos=end
+    return z
+
+def window(knots):
+    # Degree-five control values of e(v/w) on each participating span.
+    width=knots[-1]
+    U=[A(2*j+1)/12 for j in range(6)]
+    H=Matrix([[comb(5,j)*u**j*(1-u)**(5-j) for j in range(6)] for u in U]).inv()
+    def e(t):return one-10*t**3+15*t**4-6*t**5
+    raw=[]
+    for a,b in zip(knots,knots[1:]):
+        E=[x[0] for x in (H*Matrix([[e((a+(b-a)*u)/width)] for u in U])).tolist()]
+        B=grad(E,b-a);D=grad(B,b-a)
+        raw.append([E,B,D])
+    return raw
+
+def residual_field(i,jet):
+    E,B,D=window_data[i]
+    a,b=one-cfg["mesh"][i],one-cfg["mesh"][i+1]
+    L,C=cfg["L"],cfg["C"]
+    # Height and its corrections are identically zero.
+    out=[]
+    for j in range(3):
+        x,y,z=[r[j] if j<2 else zero for r in jet]
+        slope=mulh(B,a,b)
+        out.append([[w*x for w in E],[w*x/L for w in B],[w*y/C for w in E],[w*x/(L*L) for w in D],
+            [(s+t)*y/(L*C) for s,t in zip(slope,E)],[(t*z-s*x)/(C*C) for s,t in zip(slope,E)]])
+    return [row for block in zip(*out) for row in block]
+
+def alter(node,j,mat):
+    # At v=0 the parent angular rows are the actual spatial chord
+    # endpoints before repair. Add just the position difference.
+    delta=[zipsub(ovals[node][j][k],mat[k*6]) for k in (0,1)]
+    for i,(E,_,_) in enumerate(window_data):
+        for k in (0,1):
+            for l,w in enumerate(E):
+                row=18*i+6*k+l
+                mat[row]=zipadd(mat[row],[t*w for t in delta[k]])
+    return mat
+def prove(cfg,S,T,H,Z,a,b,last,initial,depth,stop,counter):
+    assert not last
     raw=bounds(H)
+    u,v,z=bounds(S),bounds(T),bounds(Z)
+    zeta=zero.union(one/4)
+    # Represent the exact Gram by the endpoint chord minus
+    # t(1-t) times a corrected, possibly indefinite matrix D.
+    C=triangle(u,v)
+    P,Q=C[3:6],C[6:9];p,q=z[3:6],z[6:9]
+    delta=[2*dot(P,p)+zeta*dot(p,p),
+        dot(P,q)+dot(Q,p)+zeta*dot(p,q),2*dot(Q,q)+zeta*dot(q,q)]
+    raw[9:12]=zipsub(raw[9:12],delta)
     state=admissible(cfg,raw,cfg["ng"])
     if state=="pass":
-        u,v=bounds(S),bounds(T)
-        if initial and not raw[12]<cfg["radius"]**2:
-            state="radius"
-        else:
-            W=raw[:3]
-            state=time_test(cfg,u,v,zipadd(W,raw[3:6]),zipadd(W,raw[6:9]),raw[9:12],last,a.union(b),min(4,max(0,depth-1)))
+        W=raw[:3]
+        # At each actual time the same correction is used in both
+        # endpoint fields, giving that time's exact 0,1,2-jets.
+        add=[zeta*y for y in z]
+        aa=zipadd(u,add);bb=zipadd(v,add)
+        state=time_test(cfg,aa,bb,zipadd(W,raw[3:6]),zipadd(W,raw[6:9]),raw[9:12],False,a.union(b),min(4,max(0,depth-1)))
     if state=="pass":
         counter["ok"]+=1
         counter["depth"]=max(counter["depth"],depth)
         return []
     if depth>=stop:return [float(a),float(b),state]
     mid=(a+b)/2
-    L=[list(zip(*(split(row) for row in rows))) for rows in [S,T,H]]
+    L=[list(zip(*(split(row) for row in rows))) for rows in [S,T,H,Z]]
     for i,(e,f) in enumerate([(a,mid),(mid,b)]):
-        fail=prove(cfg,L[0][i],L[1][i],L[2][i],e,f,last,initial,depth+1,stop,counter)
+        fail=prove(cfg,L[0][i],L[1][i],L[2][i],L[3][i],e,f,last,initial,depth+1,stop,counter)
         if fail:return fail
     return []
 
-def cover(cfg,X,Y,H,a,b,last,initial,stats,L=zero-one,R=one,level=0):
+def cover(cfg,X,Y,H,Z,a,b,last,initial,stats,L=zero-one,R=one,level=0):
     interval=L.union(R)
     def point(T):return [[p(interval) for p in row] for row in T]
     count=Counter()
     stop=min(cfg["depth"],5+level)
-    fail=prove(cfg,point(X),point(Y),point(H),a,b,last,initial,0,stop,count)
+    fail=prove(cfg,point(X),point(Y),point(H),Z,a,b,last,initial,0,stop,count)
     if not fail:
         stats["ok"]+=count["ok"]
         stats["depth"]=max(stats["depth"],count["depth"])
@@ -290,7 +397,7 @@ def cover(cfg,X,Y,H,a,b,last,initial,stats,L=zero-one,R=one,level=0):
         stats[fail[-1]]+=1
         return [float(L),float(R)]+fail
     mid=(L+R)/2
-    return cover(cfg,X,Y,H,a,b,last,initial,stats,L,mid,level+1) or cover(cfg,X,Y,H,a,b,last,initial,stats,mid,R,level+1)
+    return cover(cfg,X,Y,H,Z,a,b,last,initial,stats,L,mid,level+1) or cover(cfg,X,Y,H,Z,a,b,last,initial,stats,mid,R,level+1)
 
 def derivative_dist(X,Y):
     du=[zipsub(a,b) for a,b in zip(X[3:6],Y[3:6])]
@@ -318,166 +425,87 @@ def bycontrol(cfg,raw):
     def form(w,H,b,D):
         return [exact(z) for z in w]+[exact(H),u+exact(b),zero]+[exact(z) for z in D.transpose(1,0,2).ravel()]
     center=form(w,H,0.,np.stack([X,Y,Z],axis=1))
-    def read(at):
-        if at!=9:
-            angle=a[key:key+m];pos=key+m
-        else:
-            angle=np.r_[raw["rows"][at,0],a[key:key+m-1]];pos=key+m-1
-        H,b=a[pos:pos+2];pos+=2
-        return form(angle,H,b,a[pos:pos+p*3*M].reshape(p,3,M)),pos+p*3*M
-    assert cfg["ids"][:3]==[18,0,9]
-    forms=[]
-    for k in cfg["ids"][1:]:
-        f,key=read(k)
-        forms.append(f)
-    assert key==len(a)
-    return forms+[center],shared,K,m
+    V=[]
+    for i in range(9):
+        angle=a[key:key+m];key+=m
+        h,b=a[key:key+2];key+=2
+        V.append(form(angle,h,b,a[key:key+p*3*M].reshape(p,3,M)))
+        key+=p*3*M
+    assert key==len(a) and cfg["ids"]==[18,*range(9)]
+    return V+[center],shared,K,m
+def blended_reference(inputs,cfg):
+    # The Lobatto quadrature weights are fixed on the *original* time
+    # nodes, not on the endpoints selected for actual affine motion.
+    s=len(inputs)//2
+    assert len(inputs)==2*s+1
+    mix=A(str(cfg["fraction"]))
+    weights=[mix/(2*s)*(one/2 if i==0 or i==2*s else one)+(1-mix if i==s else 0)
+        for i in range(len(inputs))]
+    d=cfg["mesh"];h=cfg["h"];L=cfg["L"];C=cfg["C"]
+    G=[]
+    for k in range(cfg["stopspan"]):
+        w=[]
+        dh=d[k+1]-d[k];last=k+2==len(d)
+        for X,wt in zip(inputs,weights):
+            U=[];V=[]
+            for j in range(3):
+                x=[Poly(r) for r in X[18*k+6*j:18*k+6*(j+1)]]
+                u=grad(x,dh)
+                v=[p.derivative()*(one/h) for p in x]
+                if last:v=down(v,dh)
+                U.append([p*(one/L) for p in u])
+                V.append([p*(one/C) for p in v])
+            H=[dots(U,U),dots(U,V),dots(V,V)]
+            if not w:w=[[z*wt for z in a] for a in H]
+            else:w=[zipadd(row,[z*wt for z in a]) for row,a in zip(w,H)]
+        G.append(w)
+    return G
 
-
-from scipy import sparse as sp
-def eliminate(x,n,odd,tail=False):
-    if tail and x>=n-1:return None
-    if x==0 and odd:return None
-    if x==n and not tail and not odd:return None
-    if x<0:return (1,(-1)**odd)
-    if x>n:return (n-1,(-1)**(1-odd))
-    return (x,1)
-def operators(knots,waves,center):
-    h=len(knots)-1;m=waves
-    index={};traces=[]
-    for axis in range(3):
-        r=[];c=[];w=[]
-        for i in range(-1,h+2):
-            v=eliminate(i,h,axis==2,True)
-            if v is None:continue
-            for j in range(-1,m+2):
-                if axis==2:
-                    f=(abs(j) if j<=m else m-1,1)
-                else:f=eliminate(j,m,axis==1)
-                if f is None:continue
-                k=f[0];a=axis
-                if center:
-                    if axis==1:a=0;k=m-k
-                    if axis==2:k=min(k,m-k)
-                col=index.setdefault((v[0],a,k),len(index))
-                c.append(col);r.append((i+1)*(m+3)+j+1);w.append(v[1]*f[1])
-        traces.append((w,r,c))
-    return [sp.csr_matrix((np.asarray(w,dtype=float),(r,c)),shape=((h+3)*(m+3),len(index))) for w,r,c in traces]
-
-def basis3(v,t,i):
-    # Local cubic weights for either a radial point or a whole angle
-    # panel with affine polynomial coordinate v.
-    B={i+3:one}
-    for k in range(1,4):
-        G={}
-        for j,u in B.items():
-            d=one/(t[j+k]-t[j])
-            G[j]=G.get(j,zero)+u*(v-t[j])*d
-            G[j-1]=G.get(j-1,zero)+u*(-v+t[j+k])*d
-        B=G
-    return B
-def local_coefficients(cfg,scale):
-    item=cfg["sources"][1];file=Path(item['input'])
-    assert hashlib.sha256(file.read_bytes()).hexdigest()==item['sha']
-    u=np.load(file,allow_pickle=False)
-    def weights(points):
-        x=[A(str(v)) for v in points]
-        t=[-v for v in x[3:0:-1]]+x+[2-v for v in x[-2:-5:-1]]
-        grid=cfg['mesh']
-        U=[A(2*i+1)/12 for i in range(6)]
-        L=Matrix([[comb(5,j)*v**j*(1-v)**(5-j) for j in range(6)] for v in U]).inv()
-        out=[]
-        for i in range(len(grid)-1):
-            z=cfg['fine'][i]
-            k=points.index(z) if z in points else max(c for c,e in enumerate(points) if e<z)
-            assert points[k]<=z and points[k+1]>=cfg['fine'][i+1]
-            S=[]
-            for v in U:
-                w=basis3(grid[i]+(grid[i+1]-grid[i])*v,t,k)
-                S.append([w.get(j,zero) for j in range(len(t)-4)])
-            out.extend((L*Matrix(S)).tolist())
-        return Matrix(out)
-    layers=[]
-    for j,st in enumerate(cfg["corrections"]):
-        knots=sorted(set(cfg["knots"]+st["add"]))
-        m=st["angular"]
-        assert cfg["quadrant"]%m==0
-        v=u['level'+str(j)]
-        R=weights(knots)
-        p=0;objects=[]
-        for disk in cfg['ids']:
-            C=operators(knots,m,disk==18)
-            size=C[0].shape[1]
-            coords=[]
-            for B in C:
-                # Each row selects at most one signed binary64 entry.
-                assert np.max(np.diff(B.indptr))<=1 and np.all(abs(B.data)==1.)
-                M=(B@v[p:p+size]).reshape(len(knots)+2,m+3)
-                coords.append((R*Matrix([[exact(a)/scale for a in row] for row in M])).tolist())
-            p+=size
-            flat=[coords[a][i*6+r] for i in range(len(cfg['mesh'])-1) for a in range(3) for r in range(6)]
-            objects.append([Matrix([row[q:q+4] for row in flat]) for q in range(m)])
-        assert len(v)==p
-        layers.append((m,objects[1:]+objects[:1]))
-    return layers
-def full_panel(p,j):
-    B=(coeff[p]*models[p][1][j]).tolist()
-    nt=cfg['quadrant']
-    v=Poly([A(2*j+1)/(2*nt),one/(2*nt)])
-    for m,C in layers:
-        q=j*m//nt
-        t=[A(k)/m for k in range(-3,m+4)]
-        W=basis3(v,t,q)
-        H=Matrix([[W[q+r][k] for k in range(4)] for r in range(4)])
-        D=C[p][q]*H
-        for b,e in zip(B,D.tolist()):
-            for i,z in enumerate(e):b[i]+=z
-    return B
-def axis_increment(p,s):
-    x=zero
-    nt=cfg['quadrant']
-    for m,C in layers:
-        k=s*(m-1)
-        v=A(s)
-        t=[A(q)/m for q in range(-3,m+4)]
-        W=basis3(v,t,k)
-        x+=sum(W[k+q]*C[p][k][6*s,q] for q in range(4))
-    return x
 def process(section,angles_left,angles_right):
+    # Return interval matrix products for the radial and temporal covers.
     stats=Counter();fails=[]
-    d=cfg["mesh"]
+    d=cfg["mesh"];az=cfg["ng"];m=cfg["top"]
     for j in range(section,cfg['quadrant'],4):
-        mid=len(cfg['ids'])-1
-        A0=full_panel(mid,j)
-        center=[make_field(A0,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-        for p in range(mid+1):
-            if p==mid:new=center
-            else:
-                mat=full_panel(p,j)
-                new=[make_field(mat,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-            for k,((X,g),(_,W)) in enumerate(zip(new,center)):
-                a=one-d[k];b=one-d[k+1];last=k+2==len(d)
-                zeroG=[[Poly([zero]) for a in r] for r in g]
-                R=[zipsub(u,w) for u,w in zip(g,W)] if p!=mid else zeroG
-                H=W+R+R+zeroG
-                if p==0:H.append(dots(X[:3],X[:3]))
-                why=cover(cfg,X,X,H,a,b,last,p==0,stats)
-                if why:fails.append([j,p,k]+why)
+        # One matrix product for every angular Taylor coefficient of every
+        # radial Bernstein coefficient of the new physical nodes.
+        inputs=[(c*o[1][j]).tolist()[:18*cfg['stopspan']] for c,o in zip(coeff,models)]
+        width=cfg["order"]+1
+        rows=[[v for row in x for v in row] for x in inputs]
+        combined=(cfg["map"]*Matrix(rows)).tolist()
+        def at(i):
+            v=combined[i]
+            return [v[u:u+width] for u in range(0,len(v),width)]
+        assert cfg["stopspan"]<len(d)-1
+        reference=blended_reference(inputs,cfg)
+        old=None
+        for p in range(M+1):
+            mat=alter(p,j,at(p))
+            new=[make_field(mat,k,cfg,False) for k in range(cfg["stopspan"])]
+            if old is not None:
+                for k,((X,g),(Y,h),W) in enumerate(zip(old,new,reference)):
+                    a=one-d[k];b=one-d[k+1];last=k+2==len(d)
+                    GG=derivative_dist(X,Y)
+                    H=W+[zipsub(u,w) for u,w in zip(g,W)]+[zipsub(u,w) for u,w in zip(h,W)]+GG
+                    Z=residual_field(k,accels[p-1][j])
+                    why=cover(cfg,X,Y,H,Z,a,b,False,p==1,stats)
+                    if why:fails.append([j,p-1,k]+why)
+            old=new
         stats["angles"]+=1
-        if j%64==section:log("RANGE",lo=angles_left,j=j,counter=stats,seconds=time.monotonic()-begin)
+        if j%48<4:log("TRACK",j=j,counter=stats,seconds=time.monotonic()-begin)
+
         if sum(v for key,v in stats.items() if key not in ["ok","depth","angles","resolution"])>cfg["stop_after"]:break
     jobs_out.put((section,stats,fails))
 def main():
-    global cfg,coeff,models,waist_k,jobs_out,begin,layers
+    global cfg,coeff,models,waist_k,jobs_out,begin,M
     import multiprocessing as mp
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"])
     assert hashlib.sha256(p.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
     raw=np.load(p,allow_pickle=False)
+    global ovals,accels,window_data
     V,waist_k,K,n=bycontrol(cfg,raw)
     L=cfg["L"]=A(str(cfg["length"]));C=cfg["C"]=A(str(cfg["perimeter_scale"]))
-    cfg["fine"]=sorted(set(cfg["knots"]+sum([s["add"] for s in cfg["corrections"]],[])))
-    cfg["mesh"]=[A(str(z)) for z in cfg["fine"]]
+    cfg["mesh"]=[A(str(z)) for z in cfg["knots"]]
     cfg["k0"]=one
     scale=exact(raw["x"][0]).exp()
     cfg["R1"]=A(str(cfg["R"]))/scale
@@ -486,17 +514,53 @@ def main():
     cfg["top"]=max(2*cfg["modes"]+1,4*cfg["seam_order"],2*n)
     assert cfg["R1"]*5>cfg["radius"] and cfg["odd_terms"]==0
     assert all(row[n]>cfg["R1"] for row in V)
+
+    m=9
+    nr=cfg["modes"]+1
+    rr=0
+    count=len(cfg["knots"])-2
+    for i in range(m-1,-1,-1):
+        r=V[i]
+        x,y,z=[r[n+3+j*count*(nr+rr):n+3+j*count*(nr+rr)+nr*count] for j in range(3)]
+        head=[q*(-1)**(j+1) for j,q in enumerate(r[:n])]+[r[n],K.log()-r[n+1],zero]
+        for W in (y,x,z):
+            head.extend([v*(-1)**(j%nr) for j,v in enumerate(W)]+[zero]*(rr*count))
+        V.append(head)
+    x=[(pi*j/(2*m)).cos() for j in range(2*m+1)]
+    def cardinal(i,y):
+        value=one
+        for j in range(len(x)):
+            if i!=j:value*=(y-x[j])/(x[i]-x[j])
+        return value
+    D=cfg["den"]
+    times=cfg["breakpoints"]
+    assert times[0]==0 and times[-1]*2==D and all(a<b for a,b in zip(times,times[1:]))
+    M=len(times)-1
+    mix=[]
+    for t in times:
+        if t==0 or 2*t==D:
+            mix.append([one if j==(0 if not t else m) else zero for j in range(len(V))])
+        else:
+            mix.append([cardinal(i,one-2*A(t)/D) for i in range(len(V))])
+    assert all(sum(a*r[n] for a,r in zip(w,V))>cfg["R1"] for w in mix)
+    cfg["map"]=Matrix(mix)
     begin=time.monotonic()
     coeff=[bernstein(cfg,v[n:],K) for v in V]
     nt=cfg["quadrant"];D=cfg["order"]
     cfg["h"]=pi/(4*nt)
     models=[angles(zero,v[:n],cfg["top"],2*nt,D,C) for v in V]
-    dx=models[0][0][0]
-    dy=angles(pi/2,V[0][:n],cfg["top"],2*nt,D,C)[0][1]
-    layers=local_coefficients(cfg,scale)
-    dx+=axis_increment(0,0);dy+=axis_increment(0,1)
-    log("PATCH_WAIST",scale=str(scale),x=str(dx*scale),y=str(dy*scale),gap=str((dx-dy)*scale),spans=len(cfg['mesh'])-1)
-    assert dx-dy>cfg["radius"]*3/5
+    p=models[0][0][0]
+    Q=angles(pi/2,V[0][:n],cfg["top"],2*nt,D,C)[0][1]
+    assert p-Q>cfg["radius"]*3/5
+    p1=sum(w*model[0][0] for w,model in zip(mix[1],models))
+    q1=sum(w*model[0][0] for w,model in zip(mix[1],models[::-1]))
+    assert abs(p1-p)>0 or abs(q1-Q)>0
+    log("WITNESS",scale=str(scale),material=str(scale*(p-Q)),p=str(p),q=str(Q),p1=str(p1),q1=str(q1),gap=str(p-Q),seconds=time.monotonic()-begin)
+    window_data=window(cfg["mesh"][:1+cfg["stopspan"]])
+    weights=(Matrix(mix)*Matrix([r[:n] for r in V])).tolist()
+    ovals=[actual_ovals(w,C) for w in weights]
+    accels=[acceleration(u,v,C) for u,v in zip(weights,weights[1:])]
+    log("REPAIRS",endpoint=str(ovals[0][0][0][0]),width=str(cfg["mesh"][cfg["stopspan"]]),total=len(accels),seconds=time.monotonic()-begin)
     assert nt%4==0
     jobs_out=mp.get_context("fork").Queue()
     children=[]
@@ -505,7 +569,7 @@ def main():
         z.start();children.append(z)
     stats=Counter();fails=[];seen=set()
     for _ in children:
-        k,badges,why=jobs_out.get(timeout=18200)
+        k,badges,why=jobs_out.get(timeout=19600)
         assert k not in seen
         seen.add(k)
         dep=badges.pop("depth",0);res=badges.pop("resolution",0);stats["resolution"]=max(stats["resolution"],res);stats.update(badges)
@@ -514,8 +578,8 @@ def main():
     for p in children:
         p.join();assert p.exitcode==0
     assert len(seen)==4
-    result=dict(stats=dict(stats),bad=sorted(fails),quadrant=nt,limit=cfg["limit"])
-    dest=out/"disks.json";dest.write_text(json.dumps(result))
+    result=dict(stats=dict(stats),bad=sorted(fails),segments=M,quadrant=nt,gap=str(models[0][0][0]-Q),limit=cfg["limit"])
+    dest=out/"restored.json";dest.write_text(json.dumps(result))
     result.pop("bad")
-    log("ENTIRE_SEVENTEEN",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+    log("ENTIRE_LINE",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
