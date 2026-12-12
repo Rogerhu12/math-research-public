@@ -533,3 +533,22 @@ On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0
 The maximum over the local best relative directional differences is 7.30564e-9. The last finite free-comparison window is 0.00180404002 to 0.00180406002, with active pair sampled at 0.000000 and 0.1373626. 
 
 The independent 729-time cosine grid gives peak $.0019216423$ rounded upward at $t=0,v=.301948658,\phi=.120476916$. Its focal ratio reaches $1.01008191$ at $t=.420504358,v=.0778512,\phi=.816265893$. The last optimization grid had focal peak $.97494214$. This missed contact prevents using the degree-26 result as a thick improvement.
+
+## Inserting two physical disks on the near side of the five position clock
+
+**Numerical evidence.** Start with the three independent positions of the lower dimensional five-pose fit. Form the two conjugates by reflecting the turn and polar signs and interchanging the two Cartesian coefficient arrays with the Fourier signs. Use the Lobatto index clock on these five full parameter rows. Insert slots 4 and 13 at the new abscissae $\cos(\pi/8)$ and $\cos(3\pi/8)$ between successive positive-half nodes, respectively. The largest safe tested fraction of the degree-four prediction relative to the local chord was .25 and 0, respectively. Their first harmonics are 1.173613665 and .486613701. Keep every existing control exactly at insertion. On this new nine-position object first keep all 941 center parameters fixed and only then admit common shape changes. The maximum parameter changes on that center in the two free solves were .68912 and .17047 respectively.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/1af804d10b81bc509d1ef1d3a48b08539a6ad55a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1af804d10b81bc509d1ef1d3a48b08539a6ad55a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48914481125. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16592494298 SHA-256 7850986b4a3724908ed3ad4df0f3037268b7c88f9871c9340f787f090240217a. pivot-0.npz SHA-256 8e44728f22d892817f906ccecc96e15ecc2e17ef85df5a3fa1bd3ae3075f7ad3, pivot-1.npz SHA-256 671813940db90f26a945253191c2e01d9c9a7dd65ae485be845b27268db6d2d5, pivot-2.npz SHA-256 88656f2cad6b81c2836b69e395184f111f0062fd2bf432bedf912cb08a22ac06. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 209 angles and 16 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|orbit bound|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|13|0.13348463|0.17128000|0.56719583|4|1.123222|0.0002000000|1.570796|1.493072200|0.8978305114|
+|0|13|0.0060083824|0.18025600|0.58347352|13|1.093798|0.1526800|0.8032222|1.493151601|0.8977973553|
+|1|4|0.0025909011|0.031925000|0.16839262|13|1.008225|0.01446250|0.000000|1.493418144|0.8976297468|
+|2|0|0.0023945235|0.029175000|0.16025378|4|1.003763|0.1619800|0.2416422|1.493573718|0.8972833864|
+
+Maximum of the best relative directional gradient discrepancies 2.584696e-8. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0199666894,0.280686434,-0.609513855,0.537806040,-0.154078789,0.120712852,-0.0531025406,-0.507690606)$. The smallest sampled divided area is 0.40914254. Finite stages give neither an all-time path nor a reach bound.
+
+After the last stage the interior focal peak is in the newly inserted slot 4. On the boundary, a direct evaluation of $R C |\sum k_j\cos(4j\phi)|/(\exp(s) q(\phi))$ at $\phi=12638\pi/40000$ in the same slot gives approximately $1.07458$. Here $s$ is the shared log scale. Inserting both new physical shapes exposes the importance of fitting their true seam curvature along with the whole shoulder.

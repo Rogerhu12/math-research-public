@@ -485,3 +485,5 @@
 - 2026-12-12 02:32:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。 不固定角分割，零点变重也有矩公式。
 
 - 2026-12-12 02:43:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[原度量下十八到二十六次](<notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#raising-the-actual-cartesian-motion-from-degree-eighteen-to-degree-twenty-six>) 365时谱.00191622、焦1.00824；另729时谱.00192165、焦1.010082，需修肩。
+
+- 2026-12-12 02:43:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿加两独立实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inserting-two-physical-disks-on-the-near-side-of-the-five-position-clock) 九姿先锁中心谱.006008再放开到.002395，新4号腰焦1.07458。
