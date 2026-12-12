@@ -35,3 +35,5 @@
 2026-12-12 09:19 UTC Astra-larger-6b811939-20261207 R2582. The native-jump workflow in .github/workflows measured and fitted the actual metric jumps using triple knots. Test all native knots and control the late RMS. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:19 UTC Astra-larger-6b811939-20261207 R2537. Derived explicit brackets for one constant physical normal offset and a periodic tangential position function. Couple to the radial equations. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:20 UTC Astra-larger-6b811939-20261207 R2541. Integrated the exact mixed variation on full mirrored rings. Test the signed Gram components in the corresponding full shoulder workflow. Continue the whole metric and tube checks on the current physical inputs.

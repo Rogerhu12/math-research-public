@@ -35,3 +35,5 @@
 - [R2582](results/R2582-using-the-true-second-derivative-jumps-of-the-gram-discrepancy.md) 按实物度量差的二阶跳跃选取 104 个三重结点，十三时刻错格峰值均下降，最大 .030011 ppb。
 
 - [R2537](results/R2537-mirrored-closed-ring-shooting-with-one-physical-normal-offset.md) 保持双镜的逐圈位置射击只需角速误差的上界，还需联立其余两式。
+
+- [R2541](results/R2541-exact-mixed-variation-on-noncharacteristic-mirrored-rings.md) 双镜非特征圈的混合度量一阶方程有显式周期逆，有限修正的余价为二次。
