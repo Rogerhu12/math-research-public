@@ -15,5 +15,8 @@
   "stop_after": 4,
   "local_original_radius": ".29905",
   "local_relative_metric": ".0002",
-  "initial_diameter_budget": "2.987208792"
+  "initial_diameter_budget": "2.987208792",
+  "time_depth": 4,
+  "local_radial_depth": 3,
+  "actual_per_chord": true
 }
