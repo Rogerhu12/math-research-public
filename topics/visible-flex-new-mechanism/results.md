@@ -385,3 +385,5 @@
 - R940 [Hu 真实同材径线两端切向](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md#recovering-both-registered-endpoint-tangents-rules-out-the-synchronized-placement-at-time-8)排同步转轴的一 ppm 补面，终相需要长 >1.10949413，初形给 <1.07084169；同一摆位的全时片间净距 >.54560619。
 
 - R940 [第五球实际切向八分步](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md#actual-tangent-first-jets-on-the-focal-corrected-quarter) 固定初谱误 .572430→.569769，焦与普通弦同步改善，柱足比升至1.011757；已启动从同一八分步调整柱足实际位置与一阶导的全时独立检验。
+
+- R940 [自由螺旋频率的真双肩](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)同一初形、p到.4、ω到2.4，远片三Gram精确，两有序足/焦<.628510，全部时间两片净距>.54355156。实体补环168系数后终态独网谱/焦/普通足 .334813/1.200847/1.178077，仍缺全环及两端帽。
