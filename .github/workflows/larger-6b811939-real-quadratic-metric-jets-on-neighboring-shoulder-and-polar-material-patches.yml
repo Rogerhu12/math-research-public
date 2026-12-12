@@ -1,0 +1,231 @@
+name: Extend exact metric values and gradients along fixed material tracks on the complete physical movie
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-real-quadratic-metric-jets-on-neighboring-shoulder-and-polar-material-patches.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+      max-parallel: 6
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Restore the immutable full-body physical jet and power-center computations
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          pinned=0fea36fa37493546ca6ed950998ed2bf30df63ab
+          git -C rules-main fetch --quiet --depth=1 --filter=blob:none origin "$pinned"
+          git -C rules-main show "$pinned:.github/workflows/larger-6b811939-optimal-spacetime-whitney-extension-of-real-physical-isometry-jets.yml" > exact-whitney.yml
+          python - <<'FIXEDSOURCE'
+          from pathlib import Path
+          from textwrap import dedent
+          src=Path('exact-whitney.yml').read_text()
+          for filename,marker in [('exact_cone.py','EXACTCONE'),('separated.py','DIFFEOGRAM'),('whitney.py','WHITNEYMOVIE')]:
+              head="          cat > "+filename+" <<'"+marker+"'\n"
+              assert src.count(head)==1
+              body=src.split(head,1)[1].split("\n          "+marker+"\n",1)[0]
+              Path(filename).write_text(dedent(body)+'\n')
+          FIXEDSOURCE
+      - name: Rebuild the same physical sphere and measure the complete neighboring-jet coverage
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > cardinal.py <<'MOVINGQUADRATIC'
+          """Compact cardinal quadratic physical position fields along every time of the actual R2151 movie."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.sparse import coo_matrix,diags
+          from scipy.sparse.csgraph import connected_components
+          from scipy.sparse.linalg import spsolve
+          from scipy.spatial import cKDTree
+          import whitney as U
+          F=U.F;S=U.S
+          def ind(rad,angles,grid,side):
+              x,y,q=grid;r=x if side==0 else y
+              i=np.searchsorted(r,rad)+(0 if side==0 else len(x));j=np.searchsorted(q,angles)
+              return (i[:,None]*len(q)+j).ravel()
+          def grids(level,train):
+              n=(3,5,9)[level];x0=1.3541385696887518;y0=.8019022051627388;qa=.5131268000863328;qb=.8063421144213802
+              if train:
+                  xx=np.unique(np.r_[np.linspace(0,S.X,53),x0]);yy=np.unique(np.r_[np.linspace(0,1,37),y0]);qq=np.unique(np.r_[np.linspace(0,np.pi/2,47),qa,qb])
+                  u=np.linspace(-1,1,n)
+              else:
+                  xx,yy,qq=F.coords(79,51,55,True)
+                  u=np.unique(np.r_[(np.arange(-12,12)+.41)/12,0.,[-.20,-.1,-.05,-.025,-.0125,.0125,.025,.05,.1,.20]])
+              patches=[(x0+.085*u,qa+.085*u),(y0+.052*u,qb+.11*u)]
+              g=(np.unique(np.r_[xx,patches[0][0]]),np.unique(np.r_[yy,patches[1][0]]),np.unique(np.r_[qq,patches[0][1],patches[1][1]]))
+              native=np.r_[ind(xx,qq,g,0),ind(yy,qq,g,1)]
+              special=[ind(*v,g,s) for s,v in enumerate(patches)]
+              center=[int(ind([x0],[qa],g,0)[0]),int(ind([y0],[qb],g,1)[0])]
+              return g,native,special,center
+          def operators(grid,L,curve):
+              op=S.operators(grid,L,59,32)
+              def ev(t):return (op.baseline(float(t))+op.real(curve(float(t)))).reshape(-1,6,3)
+              return ev
+          def anchors(z,z0):
+              g=F.gram(z0);W=np.linalg.inv(np.linalg.cholesky(g));_,_,A=U.true_jets(z,g,W)
+              V=z[:,1:3,:];v0=z0[:,1:3,:];B=z[:,3:6,:];b0=z0[:,3:6,:]
+              T=V+1e-9*V@A.swapaxes(-1,-2);C=B+1.e-9*B@A.swapaxes(-1,-2)
+              """Preserve the two intrinsic material connection components; normal curvature is free."""
+              delta=(v0@b0.swapaxes(-1,-2)-T@C.swapaxes(-1,-2))*1.e9
+              corr=T.swapaxes(-1,-2)@np.linalg.solve(g,delta)
+              rr=np.linalg.solve(V@V.swapaxes(-1,-2),V);cc=corr[:,:,[0,1,1,2]].reshape(-1,3,2,2)
+              H=np.einsum('naj,ncab,nbl->ncjl',rr,cc,rr,optimize=True)
+              return A,H
+          def orbits(p,ids):
+              label=[];sg=[]
+              for i in ids:
+                  for k in U.orbit(p[i]):label.append(i);sg.append(U.signs[k])
+              return np.array(label),np.array(sg)
+          def fixed_edges(p):
+              tree=cKDTree(p);_,nb=tree.query(p,k=min(14,len(p)));e=np.unique(np.sort(np.c_[np.repeat(np.arange(len(p)),nb.shape[1]-1),nb[:,1:].ravel()],axis=1),axis=0)
+              for _ in range(50):
+                  i,j=e.T;B=coo_matrix((np.tile([-1.,1.],len(i)),(np.repeat(np.arange(len(i)),2),e.ravel())),shape=(len(i),len(p))).tocsr()
+                  k,lab=connected_components(abs(B).T@abs(B),directed=False)
+                  if k==1:return B,i,j
+                  ia=np.flatnonzero(lab==0);ib=np.flatnonzero(lab!=0);d,jj=cKDTree(p[ib]).query(p[ia]);a=int(np.argmin(d));e=np.vstack((e,[ia[a],ib[jj[a]]]))
+              raise RuntimeError('unable to connect physical anchor graph')
+          def values(p,A,H,edges,syms):
+              B,i,j=edges;r=p[j]-p[i];d=np.sum(r*r,axis=1);w=1/(d+1.e-8)**2
+              b=.5*np.einsum('eki,ei->ek',A[i]+A[j],r)
+              b+=np.einsum('ekij,ei,ej->ek',H[i]-H[j],r,r,optimize=True)/12
+              L=B.T@(diags(w)@B);rhs=B.T@(w[:,None]*b)
+              f=np.zeros_like(p);f[1:]=spsolve(L[1:,1:].tocsc(),rhs[1:]);f-=f.mean(axis=0)
+              return np.mean([f[idx]*s for idx,s in syms],axis=0)
+          def field(zz,p,A,H,f,rad,tree):
+              queries=zz[:,0];K=4;n=len(zz);balls=tree.query_ball_point(queries,float(rad.max())*(1+1.e-12));sizes=list(map(len,balls))
+              if not sum(sizes):return np.zeros((n,3)),np.zeros((n,3,3)),np.zeros((n,3,3))
+              dst=np.repeat(np.arange(n),sizes);ii=np.concatenate([np.asarray(a,dtype=int) for a in balls])
+              rr=queries[dst]-p[ii];ds=np.sum(rr*rr,axis=1);ok=ds<rad[ii]**2
+              d,i,r,s=(a[ok] for a in (dst,ii,rr,ds))
+              def accum(val):
+                  flat=val.reshape(len(d),-1);mat=np.stack([np.bincount(d,weights=v,minlength=n) for v in flat.T],axis=1)
+                  return mat.reshape((n,)+val.shape[1:])
+              if not len(d):return np.zeros((n,3)),np.zeros((n,3,3)),np.zeros((n,3,3))
+              hits=np.flatnonzero(s<1.e-25);s=np.maximum(s,1.e-25);gap=rad[i]**2-s;lw=K*(np.log(gap)-np.log(s))
+              mx=np.zeros(n);np.maximum.at(mx,d,lw);ow=np.exp(lw-mx[d]);den=np.exp(-mx)+np.bincount(d,weights=ow,minlength=n);w=ow/den[d]
+              lp=-K*(1/gap+1/s);lpp=K*(1/s**2-1/gap**2);lg=2*lp[:,None]*r
+              Hr=np.einsum('ncij,nj->nci',H[i],r);dP=A[i]+Hr
+              P=f[i]+np.einsum('ncj,nj->nc',A[i]+.5*Hr,r);Y=accum(w[:,None]*P)
+              dy=accum(w[:,None,None]*(dP+(P-Y[d])[:,:,None]*lg[:,None,:]));V=zz[d,1:3,:]
+              terms=[]
+              for k,j in ((0,0),(0,1),(1,1)):
+                  u=V[:,k];v=V[:,j];lu=np.sum(lg*u,axis=1);lv=np.sum(lg*v,axis=1);tu=np.sum(r*u,axis=1);tv=np.sum(r*v,axis=1)
+                  d2=np.einsum('ncij,ni,nj->nc',H[i],u,v,optimize=True)
+                  dd=dP-dy[d];d2+=np.einsum('ncj,nj->nc',dd,u)*lv[:,None]+np.einsum('ncj,nj->nc',dd,v)*lu[:,None]
+                  d2+=(P-Y[d])*(2*lp*np.sum(u*v,axis=1)+4*lpp*tu*tv+lu*lv)[:,None];terms.append(accum(w[:,None]*d2))
+              d2=np.stack(terms,axis=1)
+              if len(hits):
+                  a=d[hits];b=i[hits];Y[a]=f[b];dy[a]=A[b];vu=zz[a,1:3]
+                  for h,(u,v) in enumerate(((0,0),(0,1),(1,1))):d2[a,h]=np.einsum('ncij,ni,nj->nc',H[b],vu[:,u],vu[:,v])
+              return Y,dy,d2
+          def evalbody(z,z0,p,A,H,f,r,tree):
+              g=F.gram(z0);W=np.linalg.inv(np.linalg.cholesky(g));res=[];base=[];cur=[];shift=[];grad=[]
+              for i in range(0,len(z),128):
+                  s=slice(i,i+128);a=z[s];y,b,h=field(a,p,A,H,f,r,tree)
+                  J=W[s]@a[:,1:3];R=F.cong(W[s],F.gram(a)-g[s])*1.e9;V=J@b.swapaxes(-1,-2);d=J@V.swapaxes(-1,-2)
+                  res.extend(F.spec(R+d+d.swapaxes(-1,-2)+1.e-9*V@V.swapaxes(-1,-2)));base.extend(F.spec(R))
+                  q=a.copy();q[:,0]+=y*1.e-9;q[:,1:3]+=1.e-9*(q[:,1:3]@b.swapaxes(-1,-2));q[:,3:]+=1.e-9*(q[:,3:]@b.swapaxes(-1,-2)+h)
+                  cur.extend(F.curvature(q));shift.extend(np.linalg.norm(y,axis=1));grad.extend(np.linalg.norm(b,axis=(1,2)))
+              return tuple(map(np.asarray,(res,base,cur,shift,grad)))
+          def main(part):
+              level,slab=divmod(part,4);bounds=[0.,.0625,.375,.75,1.]
+              extra=[.0078125,.01171875,.015225383132953851,5/256,6/256,.2730435313490123,.4453125,.51953125,.703125,.7566990905482439]
+              ts=np.unique(np.r_[np.linspace(bounds[slab],bounds[slab+1],6),[v for v in extra if bounds[slab]<=v<=bounds[slab+1]]])
+              L,curve=F.C.previous();S.L0=F.X.repaired(S.L0,S.d,S.k);S.Lo=F.X.repaired(S.Lo,S.Do,S.Ko);L=F.X.repaired(L,59,32)
+              g,native,patch,cent=grids(level,True);ev=operators(g,L,curve);z0=ev(0.);pp=z0[:,0]
+              sel,_=U.landmarks(pp[native],(21,43,79)[level])
+              ids=np.unique(np.r_[native[sel],*patch]);label,sg=orbits(pp,ids);pt=sg*pp[label];kt=cKDTree(pt)
+              assert np.min(kt.query(pt,k=2)[0][:,1])>1.e-8
+              near=kt.query(pt,k=7)[0][:,-1];rads=np.clip(2.3*near,.024,1.35)
+              edges=fixed_edges(pt);syms=[(kt.query(pt*s)[1],s) for s in U.signs]
+              gh,nh,ph,ch=grids(level,False);test=np.unique(np.r_[nh,*ph,*ch]);maps=[np.searchsorted(test,x) for x in ph]
+              cm=np.searchsorted(test,ch);he=operators(gh,L,curve);h0=he(0.)[test];rows=[]
+              for t in ts:
+                  z=ev(t);a,H=anchors(z[label],z0[label]);p=sg*z[label,0];a*=sg[:,:,None]*sg[:,None,:];H*=sg[:,:,None,None]*sg[:,None,:,None]*sg[:,None,None,:]
+                  if t==0.:a[:]=0.;H[:]=0.
+                  tree=cKDTree(p);zz=he(t)[test];rec=[]
+                  for num in (1,2):
+                      h=H if num==2 else np.zeros_like(H);ff=values(p,a,h,edges,syms)
+                      for fm in (0,1):
+                          f=ff if fm else np.zeros_like(ff);e,old,k,ds,dd=evalbody(zz,h0,p,a,h,f,rads,tree)
+                          patches=[]
+                          for c,ix in zip(cm,maps):
+                              dist=np.linalg.norm(zz[ix,0]-zz[c,0],axis=1);rg=[]
+                              for r in (.001,.002,.004,.008,.016,.032,.064,.10):
+                                  use=dist<=r;rg.append([r,int(use.sum()),float(e[ix[use]].max())])
+                              patches.append(dict(raw=float(old[ix].max()),price=float(e[ix].max()),count=int((e[ix]<=.01).sum()),total=len(ix),radii=rg))
+                          result=dict(num=num,values=fm,whole=float(e.max()),baseline=float(old.max()),curvature=float(k.max()),displacement_nm=float(ds.max()),gradient_nm=float(dd.max()),patches=patches)
+                          rec.append(result);print('CARDINAL_COST',part,t,json.dumps(result,separators=(',',':')),flush=True)
+                  rows.append(dict(t=t,results=rec))
+              path=Path('cardinal-%d.json'%part);path.write_text(json.dumps(dict(level=level,slab=slab,materials=ids.tolist(),radius=rads.tolist(),rows=rows),separators=(',',':'))+'\n')
+              print('CARDINAL_DONE',part,len(label),len(test),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          MOVINGQUADRATIC
+          python -u cardinal.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2467-moving-cardinal-twojets-${{ matrix.part }}
+          path: ${{ runner.temp }}/cardinal-${{ matrix.part }}.json
