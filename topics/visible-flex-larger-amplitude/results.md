@@ -43,3 +43,5 @@
 - [R2521](results/R2521-exact-scalar-gluing-of-two-physical-cauchy-charts.md) 实物双图拼合的点态最小谱差恰为小特征值的绝对值，还需四次根可积性与跨带积分条件。
 
 - [R2525](results/R2525-two-free-functions-for-physical-rings-of-prescribed-material-speed.md) 逐圈实物可用两个自由函数实现精确角速，给出周期主法向高度存在唯一的显式充分条件。
+
+- [R2559](results/R2559-all-clock-intrinsic-core-on-the-actual-shoulder-sphere.md) 同一肩点全时共同内蕴球半径 1.2938278e−6，三次位置修正后严格小于 .002189 ppb，尚缺拼合。
