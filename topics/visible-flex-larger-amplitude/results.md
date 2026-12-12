@@ -45,3 +45,5 @@
 - [R2990](results/R2990-terminal-octic-refinement.md) R2698 同一初面末段 [.972,1] 的整球全时峰，四次粗网 >3.471、八次中网在 (.55384,2.15) ppb。
 
 - [R2863](results/R2863-a-strict-whole-material-decrease-on-both-adjacent-original-b-intervals.md) 固定 B、同一三端姿，在 [5/8,2/3] 全段有理本体加八次位移的整球峰值降至 .735781 ppb 以下，至少下降 .045739。
+
+- [R2998](results/R2998-four-further-changed-knot-tubes.md) B 的真厚度只余 (7/12,.622) 与 (2/3,.697)。改初面另闭合 .697、.703125、.735、.951 四处位姿替换。
