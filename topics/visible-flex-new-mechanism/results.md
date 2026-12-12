@@ -407,3 +407,5 @@
 - R940 已证明 [应力势有向面积](results/R940-a-signed-area-identity-excludes-balanced-peak-measures-even-with-open-saturation-on-a-thick-sphere.md) 单姿C¹,¹，正误不降须同号双极值落在非严格椭圆处或异号双峰的(F·n,n)围零。适用于两自由环正平台，容许开峰和奇异应力，仍需控几何余、梯度与二择。
 
 - R940 已证明 [固定近一权消去面积条件](results/R940-a-fixed-arbitrarily-small-weight-on-the-two-annuli-reduces-positive-plateaux-to-loss-of-compactness-or-thickness.md) 同一g、精确腰极与全时，环境微分同胚搜索。加权误与真误任意近等价，若正平台则失几何余或P=dFg⁻¹dFᵀ的预定模，尤须诱导g梯度无界。待控后二项。
+
+- R940 已证明 [凸合新初肩的特征曲率界](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#the-changed-initial-shoulder-with-its-original-exponential-face) 在真实指数近脸的一个中时强迫 \(R|\mathrm{II}_{\rho\rho}|>1.00873976\)；全区间有向证验证了单侧比较所需的单调性。已经释放近脸的实坡仍可改形。
