@@ -413,3 +413,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.803.** [A forced transcendental series on three edges of the binary lift](results/R57-803.md). 任何满足 R802 的整解，其 U 修正项三条固定边的指定组合均有超越的普通生成函数。分裂素数同余迫使非零，而惰性处线性增长的整除会迫使代数解的整段抽取为多项式。
 
 - **R57.804.** [A necessary loss of elliptic integrality on almost the full split prime sum](results/R57-804.md). 两项整解都不可能在对数调和和发散的分裂素集上椭圆整。U 修正项的实际分母斜率与 1/(p−1) 相差可求和，两个原像也有正比例下界。
+
+- **R57.805.** [A linear lower bound for transverse orders on every fixed finite set of Gaussian directions](results/R57-805.md). 用对角元 3 的全平面版本，U 修正项在无穷多 L 的每个次数 n=(L+3)L^h 上均不能由指定有限方向及低于 L^h 阶的横向展开组成。另两项不受方向限制。
