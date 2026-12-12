@@ -47,3 +47,5 @@
 - [R2382](results/R2382-freeing-the-waist-in-paired-complete-physical-solves.md) R2246 同一第三组初面上，三层五时刻逐对放开腰标位移。标点实际可动约 1.6 微单位，峰变动均小于 .000029 ppb，45/64 仍有 .226 ppb 以上 RMS。
 
 - [R2395](results/R2395-the-two-characteristic-marginals-of-the-real-finite-wave-metric-remainder.md) 七个真时刻、两环各六点。全强度 .375 窄环两条线平均占变换后 H 平方范数 75.88% 至近 100%，终时宽环则从 4.67% 到近 100%。
+
+- [R2399](results/R2399-characteristic-stress-prices-of-the-even-and-odd-parts-of-the-physical-wave-remainder.md) 七时刻两环的真实余项分奇偶检验。.375 窄环三个标签的最高全价读数约 .4632 至 .6593 ppb，偶部可行读数小于 .000476 ppb。
