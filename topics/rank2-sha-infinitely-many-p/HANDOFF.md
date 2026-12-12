@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2765：One coefficient of a Siegel symbol in the rational Picard group and its simultaneous finite field tests
-
-对 $389\mathrm a1$ 和 $n\mid q-1$，一枚 $Y(389qn^2)$ 双 Siegel 单位符号用行列式根去扭，保留 $q$ 分量取首导，得到 $H^2(E,\mu_n)^-$ 中 Brauer 像为零的真有理 Picard 类。在一枚 $r\equiv1\bmod q$ 的合格有限域上同时读全部有理点坐标，余处欧拉因子显式。所得点阶的素支撑在固定例外外恰为通常主部有限的素数集。[完整证明](results/R2765-one-coefficient-of-a-siegel-symbol-in-the-rational-picard-group-and-its-simultaneous-finite-field-tests.md)。
-
 ### R2766：Many jointly independent minimal splitting points on one rational CM torsor at one prime
 
 同一原周期 $p$ 挠子上移动真度 $p$ 线丛，固定正规闭包的标记只能共一 CM 仿射线。在密度一可用素数处有至少 $p^{3/2-\epsilon}$ 个联合独立的交错群闭包，限制原像高度为 $O(p\log p)$ 仍有 $\gg p\log p$ 个。固定多二次基变换后可超任意固定幂。[完整证明](results/R2766-many-jointly-independent-minimal-splitting-points-on-one-rational-cm-torsor-at-one-prime.md)。
+
+### R2767：The whole marked Heisenberg tower survives the common new spectrum and recovers the tester's own diagonal
+
+同时消去全部正则新谱的一个绝对 Galois 元还可独立规定每个大素数的真 Heisenberg 中心。有限组可用同一枚测试素数，既投影原旧谱又按给定标量读测试素数自身对角。[完整证明](results/R2767-the-whole-marked-heisenberg-tower-survives-the-common-new-spectrum-and-recovers-the-testers-own-diagonal.md)。
