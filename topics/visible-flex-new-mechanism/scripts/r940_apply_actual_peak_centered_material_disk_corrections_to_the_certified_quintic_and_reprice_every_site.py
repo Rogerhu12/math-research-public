@@ -17,6 +17,7 @@ def main():
     old=json.loads((p/'released_terminal_material_labels_on_the_certified_two_end_physical_torus.json').read_text())
     if old['physical_world']!=chart.ID or old['physical_zip']!=chart.ZIP or old['world_choice']!=pick or old['reference']!=ref:
         raise ValueError('wrong physical world for the returned endpoint-free chart')
+    print('directed parent strain witnesses on the actual returned chart',old.get('initial_rational_strain_witnesses'),[s.get('accepted_rational_strain_witnesses') for s in old.get('steps',[]) if s.get('accepted_rational_strain_witnesses')],flush=True)
     nodes=np.asarray(old['nodes']);guards=old['guards'];layers=[]
     if old['retained_layers']:
         with np.load(p/MEMBER,allow_pickle=False) as z:
