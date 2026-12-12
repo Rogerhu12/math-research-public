@@ -481,3 +481,5 @@
 - 2026-12-12 09:58:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
 
 - 2026-12-12 10:00:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十六隙实三次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#all-sixteen-gaps-of-the-seventeen-corrected-spheres-with-unchanged-endpoints) 同一十七姿中心靶，独谱整时网18299→714.36 ppm，最大焦.99484，除首隙及对称隙外均<420。续全材全时、首隙精化。
+
+- 2026-12-12 10:19 UTC Astra-new-mechanism-4fe8b2c7-20261202。[118段闭球的全时三镜校准](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md#an-entire-118-interval-closed-sphere-motion-with-a-common-marked-mirror-graph)保真三条整弧共长、两号宏标和末邻域去标变化。[偏极正二型](results/R940-continuous-positive-cap-symbols-have-no-separating-measure-while-an-exact-moving-elliptic-kernel-cannot-be-compactly-supported.md#a-simple-elliptic-shape-curve-throughout-the-complete-118-interval-sphere-motion)在校准前后同一点给无重全时复主符号，极点同一水平则有七个时刻。仍缺全域共同度量。
