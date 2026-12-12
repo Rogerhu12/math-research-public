@@ -49,3 +49,5 @@
 - [R2742](results/R2742-a-common-embedded-homotopy-of-the-three-physical-time-refinements.md) R2586、R2642、R2682 的三条实物路径以及逐时凸组合都为全时嵌入，保同一初面、全部原时刻节点和两种位移余量。对这整个同伦只需另验局部曲率即可判厚度。
 
 - [R2746](results/R2746-the-original-eighth-degree-crossing-through-the-later-interior-peak.md) 原第 13 整段的四次时间误差实点高于 1.37657 ppm，八次真整球全时已低于 .931 ppm。连同十六次与有理时间律，真峰三次严格下降。
+
+- [R2605](results/R2605-a-common-time-denominator-for-spatially-closed-meridian-and-latitude-corrections.md) 原初面两次子午积分可保全球共同时间分母，端点仍精确闭合，再接纬向积分后全度量可用 61686 次多项式检验。
