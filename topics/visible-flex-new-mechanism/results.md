@@ -401,3 +401,5 @@
 [Hu 初环径向平滑后的精确双片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)在同一新初度量上实现整长近片与远侧变直纹可展片的全时精确等距，近肩各 .072，半径 .270259 的初环全足和运动两片全足闭合。远片最坏比 <.915371，片间距 >.54202741。补环两层实际末态有限谱误 .255668、焦比 1.164081、普通足比 1.159251；两帽与全环仍待构造。
 
 - R940 已证明 [整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
+
+[闭 Hu 初体的两端圆盖与全部滚珠](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)给同一整闭球的初径 <2.60848984 和双侧 reach ≥.270259。原变直纹背位在此绝对半径下迫固定初谱误 >.04956759。改后近远分离 >.54816560，第三层 240 个实体坐标把末环的独网谱误降至 .26674956，焦 1.16023926、普通足 1.14088802。整电影仍需修复。
