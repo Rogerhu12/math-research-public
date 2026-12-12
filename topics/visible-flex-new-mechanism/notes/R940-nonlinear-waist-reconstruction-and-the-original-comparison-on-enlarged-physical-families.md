@@ -163,3 +163,27 @@ The solve has 17473 variables. The maximum over the per-block best relative dire
 |test 1|289|0.0034175927|1.0570525|0.040202608|0.024597037|1.4945922|0.89709542|
 
 The last independent tensor maximum sample has $(v,\phi,t)=(0.062079339, 0.20028253, 0.0000000)$ and the focal maximum sample has $(v,\phi,t)=(0.0027549091, 0.79982311, 0.15972222)$. The six common Gauss data at the waist and the common log polar curvature in that order are -0.37493779, 0.35590631, -0.16161066, 0.23049385, -0.071471104, 0.076493562, -1.5999010. The final independent relative tensor peak is worse than the input. The near-pole curvature peak was reduced, but the new limiting ratio at the waist exceeds one and $5R$ is below the observed radius. Subdivision is being carried out on the corrections, with the whole cubic function held as a base. Changes to the central disk make this a design search.
+
+## A positive cubic clock on the parameters with nonlinear reconstruction
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/403a8098340ef48fa241b1eb78f8c66609c390a2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/403a8098340ef48fa241b1eb78f8c66609c390a2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48900122408. Take 19 control rows for the first half, including the shared center. Use a clamped cubic B-spline clock with interior knots 2 through 16 on the interval from 0 to 18. Apply it to the angular coefficients, Cartesian free terms, height and logarithmic polar curvature. Reintegrate the unit waist tangent and rebuild both boundary jets at each time. Jointly change the center and all other controls. The comparison for each test is the metric of the physical middle disk of that test. The focal ratio uses .29878.
+
+Input annulus/half-1.npz SHA-256 1c39b01667ac4ae155ec97c3b52d9f97e5bd66e3b24b193a10bae34e751e1c71 from archive 16578909487 SHA-256 3f3ce15210d3bf4f6eecd14d99bd97f3d8c9d0a529017bba8cf712fcbf5ac742. archive 16587049759 SHA-256 6afb6828db8c25490d851baea485fc858b4f7f8672df0c30b00b7d1a64dc1b4b. half-0.npz SHA-256 02792f666ac174473787023ca69cddf1c134c61f70441737b8f8e9cbf8482352, half-1.npz SHA-256 05ff3726dc3a4a170cfe73f7d020141080b704c096607bdbf01525aa52628e2a. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|473|0.00371241120|0.971927922|0.192865865|1.49379206|
+|2|522|0.00255003262|0.973369965|0.144950781|1.49350705|
+|3|612|0.00292762017|0.973713460|0.122189910|1.49382672|
+|4|683|0.00229922292|0.975973529|0.119607588|1.49352615|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|217|0.00255540513|1.00000000, 0.300651978, 1.45796262|1.03115418|1.49384667|0.897988376|0.889552837|
+|1|217|0.00232986958|0.00000000, 0.289500530, 0.00000000|1.04392040|1.49360312|0.898029621|0.888481840|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.180291040, 1.11744034, 0.708333333)$. The minimum divided vertical speed is 0.0817252694, the minimum divided area is 0.381871348 and the minimum sampled cylinder margin is 0.110846950. 
+The maximum over the local best relative directional differences is 8.69565e-9. The last finite free-comparison window is 0.00215827570 to 0.00215829570, with active pair sampled at 0.000000 and 1.000000. 
+On the independent grid both saved stages exceed the curvature budget even though neither work grid displays this. The second peak is near the shoulder rather than at the first near-waist contact. The finite error decrease includes changes of the reference. No all-time bound follows from these tests.
