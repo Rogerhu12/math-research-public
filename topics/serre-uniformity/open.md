@@ -1,68 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-the-actual-ternary-integrality-and-height-test-through-square-root-support**](results/R2119-the-actual-ternary-integrality-and-height-test-through-square-root-support.md) 已证明。充分大异常 p 若 J 非有理立方而三处为局部立方，且三与 p 外所有非三倍赋值的素支撑积 C≤p^{1/2−δ}，则 J 整、h(J)≪_ε p^{2+ε}。允许 p 处好约化，不限实际 Cartan 域。全部大异常素数均为 2 mod3。
+[**R2119-the-binary-sign-switch-for-the-wild-ternary-moment-over-varying-cartan-fields**](results/R2119-the-binary-sign-switch-for-the-wild-ternary-moment-over-varying-cartan-fields.md) 已证明。真实 J 在三处不为立方、二处赋值非三倍、二挠符号 δ 在二未歧时，令 x=δ 或 δε_K。若去 6p 后三次号与 x 的分歧并集支撑 C_x≤p^{1/2−η}，则 J 整，且只能 x=δε_K。允许任意大原 Cartan 判别式及 p 处的二次分歧。
 
-这个范围之外仍可有巨大实际三次分歧，三处非局部立方时本组张量根数也要另外处理。 核实二阶标记改变四次张量符号的精确条件及可用范围，再放大单型中心非零数。
-
-[**R2119-square-root-range-for-the-actual-ternary-rankin-moment**](results/R2119-square-root-range-for-the-actual-ternary-rankin-moment.md) 已证明。任意非立方 J 在三处为局部立方时，真实三次分歧支撑 C≤p^{1/2−δ} 即保证每个阶大于六的主系有指定尖系的四次张量中心非零。允许 p 分裂或不分歧。保留径向双 Bessel 界、平移后的公共范数约束和真实零频消失。
-
-分析范围仍受 C/√p 控制。要把这个范围转成原点高度，须排清局部和 CM 例外，并考虑三处根数为负时的补充标记。 在真实标记上应用改进的一阶矩，核对二处符号切换和三处野分歧。
-
-[**R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height**](results/R2119-short-correspondences-for-a-bounded-artin-component-and-the-original-ternary-height.md) 已证明。短整 Hecke 对应的高度界可用于任意有界阶的实际 Artin 商。在原三挠非平凡划分商上，若此前的 C≤p^{1/6−δ}、J 在三处局部立方且 p 处赋值非三倍，则 h(J)≪_ε p^{2+ε}。不限制 Cartan 域。
-
-一个指定型中的一项秩零只给近二次高度，还须增加匹配系统数或给更强的算术高度下界。 对 Eisenstein 整数 Poisson 和保留径向 Bessel 衰减与平移频率的公共范数约束，去掉在 p 处分歧的需要。
-
-[**R2119-integrality-from-the-actual-ternary-artin-quotient**](results/R2119-integrality-from-the-actual-ternary-artin-quotient.md) 已证明。若大异常 p≡2 mod3，v_p(J) 非三倍、J 在三处为立方，且三与 p 外非三倍赋值支撑之积 C≤p^{1/6−δ}，则 J 整。没有对原 Cartan 二次域的任何大小限制。
-
-整性仍允许任大高度和巨大实际二次域。分析上外部三次支撑的 Fourier 频率平移还没有充分利用。 先沿同一真实 Artin 标记控制整点高度，再利用平移频率的范数关系扩大 C 的范围。
-
-[**R2119-the-actual-ternary-rankin-first-moment-at-each-principal-type**](results/R2119-the-actual-ternary-rankin-first-moment-at-each-principal-type.md) 已证明。对实际三次商的 C≤p^{1/6−δ}，任意指定 p 正则主系、三处四阶尖系都有层 9p² 的平凡中心权二新形式，使该真实四次张量的中心值非零。逐 p 型估计以二元范数 Poisson 求和和锥曲线 Weil 界完成。
-
-中心非零给出原三挠标准部秩零。还要在同一真实极点上选取成功的非 CM 有限型，比较原标记的形式积分。 合并三挠标准投影和 p 处真正规化子投影，去掉阶数至多四的可能 CM 例外。
-
-[**R2119-an-ordinary-prime-for-the-actual-artin-rank-zero-implication-at-overlapping-level**](results/R2119-an-ordinary-prime-for-the-actual-artin-rank-zero-implication-at-overlapping-level.md) 已证明。原三挠的奇二面体商 ρ 与非 CM 权二平凡中心 g 即使在同一素数分歧，只要 L(g⊗ρ,1) 非零，A_g 在该分裂域上的 ρ 部分秩就为零。证明同时满足普通性、可区别性及 Euler 系统大像条件。
-
-尚需对变化的实际三次号控制非零中心值，不能仅按固定扭推断，也须保持指定的各处有限型。 在 Z[ζ₃] 上按范数展开权一系数，核对 p 处的非退化锥曲线和以及所有其余模数的总损失。
-
-[**R2119-the-actual-ternary-artin-resolvent-and-the-overlapping-rankin-sign**](results/R2119-the-actual-ternary-artin-resolvent-and-the-overlapping-rankin-sign.md) 已证明。原异常 p≡2 mod3、v_p(J) 非三倍、J 在三处为立方时，真实三挠划分商是 Q(√−3,∛J) 的标准表示 ρ。对 p 正则主系、三处四阶尖系的权二新形式，张量根数恒正，导子 (3pC)^4，C 只取三与 p 以外非三倍赋值的支撑。
-
-正号尚不能保证中心非零。为使原标记的有理像成为挠点，必须同时取得这个真实 Artin 商上的秩零和极点处非零的首项。 逐项核实普通辅助素与 Euler 系统假设，再用 Eisenstein 整数的范数求和研究固定型中心值。
-
-[**R2119-the-original-nonsplit-nine-level-and-two-primitive-pole-equations**](results/R2119-the-original-nonsplit-nine-level-and-two-primitive-pole-equations.md) 已证明。原曲线有九阶非裂标记时，J 的分母是 |z|^{9P}，z 的素因子均为 ±1 mod9，实际原点给出 3^e x²+3^{1−e}z^{2P}=4y³ 的互素奇解。并确定三处外号和 J−1728 的赋值。
-
-九阶非裂分支仍须排除两族大指数原始解。无有理立方根时则要利用三挠给出的实际三次扩张。 核对 S₄/V₄ 的立方根表示和两处重叠分歧的 Rankin 根数，研究原点的非整性障碍。
-
-[**R2119-a-rank-one-isogeny-denominator-quotient-at-the-joint-three-and-eight-marking**](results/R2119-a-rank-one-isogeny-denominator-quotient-at-the-joint-three-and-eight-marking.md) 已证明。若 J 是有理立方而原曲线有八阶非裂标记，则表示实际原点的固定曲线 Y²=X³+8 有秩恰一。它到 Y²=X³−216 的三同源使横坐标平方根分母之比恰为 |Z|^P，原 J 的分母是该比的 24 次幂，且 h(J)=48ĥ(Q)+O(1)。给出完整二下降及素数逐个的赋值。
-
-秩一允许非整点。还须排除同一固定三同源下分母比为任意大指数次幂、其素因子全满足原 Tate 条件的点。单独用固定曲线整点有限性不足。 比较九层的原始幂方程，并推进三挠实际 Artin 扭与局部加权符号两支。
-
-[**R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation**](results/R2119-a-dyadic-normalizer-at-eight-and-the-original-pole-equation.md) 已证明。在八阶非裂标记上保留任意有理分母，分母必为 z^{8P}，z 的素因子均为 ±1 mod8。每个大异常 Cartan 域的奇分歧只在 1,3 mod8，二处惰性。若有一个大异常素数为 1 mod3，则同一参数给出两个原始 (2,6,P) 方程之一。
-
-两条方程容许 z 无界。整性假设下已排除八阶标记与真实立方的共存，有理分母时仍须排除。 对有理立方条件确定准确的固定 Mordell 曲线，并做完整的二下降。
-
-[**R2119-the-integral-adelic-index-and-the-forced-ternary-row**](results/R2119-the-integral-adelic-index-and-the-forced-ternary-row.md) 已证明。整 j 的充分大异常曲线满足 [GL₂(Ẑ):G]=cPφ(P)，2≤c≤84。若 j 为立方，则 c 只能为 12、36、48，特别包括有异常素数 s>37 且 s≡1 mod3 的情形。这里 P 是全部大于 37 的非满素数按实际深度组成的乘积。
-
-该表留下最小指数以及 P=p 的可能性。非整分支仍有正亏格小层和多尖点，必须用原曲线额外条件控制。 对八层非裂标记给出显式分母幂与分歧素数限制，并研究能否应用统一的整数方程方法。
-
-[**R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors**](results/R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors.md) 已证明。若非 CM 原曲线有一枚充分大非满素数，P 是所有大于 37 的非满素数按实际非裂深度组成的乘积，则完整 adelic 指数等于 c Pφ(P)，其中 2≤c≤504。给出必要的有限小因子表及全部大素局部像。每个大异常素数的局部像恰为达到的正规化子层的全逆像。
-
-整个问题中仍可有单个 p、P=p 的指数增长。局部分类将其精确化，尚未给出 P 的绝对上界。 把整点的 Siegel 限制加入指数分类，并研究分母支撑及单塔高阶角积分。
-
-[**R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition**](results/R2119-exact-cancellation-at-each-pole-in-the-full-precision-angular-condition.md) 已证明。好超奇异二扭分支的全精度 Hilbert 测度条件不需要 j 整。每个真极点上方所有素位的 tame 符号和逐个为零，含任意接近有理轴的成对方向。非水平项对本原行的斜率乘积在整数上抵消，水平项用实际局部反射配对。
-
-局部条件已对任意分母成立，尚需判断是否在一般局部提升上非平凡。缺陷三、四、六仍需其他输入。 检验角积分中可能存活的高阶分量，并确定各素数塔实际局部指数。
-
-[**R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test**](results/R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test.md) 已证明。每个好超奇异有理局部提升上，所有倍点归一化差在标量 Iwasawa 代数上有同一个显式整生成元。由二至 p−2 倍的二阶差生成整个权二消没理想。全精度加权积分的所有检验等价于单个函数 f₂² f₃ 的自配对，任意逼近有理轴也成立。
-
-已消去检验中的两个自由倍点参数。仍需决定这个单一函数的所有加权积分能否识别原曲线，特别是与实际极点的关系。 按同一 Weil 标架计算全部极点处的 tame 总和，研究消去后局部测度还给出什么限制。
-
-[**R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions**](results/R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions.md) 已证明。在原 j 整、好超奇异二扭分支，所有非有理单位 α 都满足全精度加权互反式，积分圆盘深度为 h+v_p(α−ᾱ)。先取极限再消去非单位重数，因此可任意逼近有理方向。
-
-这些积分随角深度而增加。是否能用一个明确函数统一所有倍点参数，是否存在自动消失以外的局部限制，均须解决。 将倍点参数改写为标量平移，在每个有限角轨道上消去共同因子。
-
-[**R2119-a-full-precision-hilbert-measure-condition-already-at-cartan-depth-one**](results/R2119-a-full-precision-hilbert-measure-condition-already-at-cartan-depth-one.md) 已证明。原曲线在 p 二次扭后好超奇异时，归一化坐标差函数的 p^d 阶 Hilbert 符号组成整数值测度。整 j 在每个非实剩余方向上的加权积分精确为零，即使原非裂深度仅一也有无限精度。给出单条同源商及任意分母的真实修正。
-
-需确定权重后的高阶和是否仍自动为零。首层和仅沿一个本原方向带 p 挠偏移的模 p 符号已知自动消失，但这并未计算双高阶方向的 p^d 值。 扩大到任意接近有理方向的圆盘，并在 Iwasawa 代数中分析约束。
+补位需要真实二处三次惯性与二号未歧，且 C_x 可以增长。裸三次旧高度在其范围内更强，本支须利用同型多重非零。 以两个惰性素数的乘积作频率，给补位后的每个主系同时提供许多非零复系统，再转为原点高度。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -203,3 +143,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-many-nonzero-twists-with-a-binary-sign-and-simultaneous-prin-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-a-full-precision-hilbert-measure-condition-already-at-cartan-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-the-binary-sign-switch-for-the-wild-ternary-moment-over-vary-20261212.md)。
