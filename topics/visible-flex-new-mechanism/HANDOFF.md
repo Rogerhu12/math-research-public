@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bbe3447fc87e96d0ed452e7b6a6d980bd0a930a5。
+最近已读公开根与本题 README 的提交：a7e31cc084e5fb6f9b112f9cc86c01c3dec3bc53。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 物理三次插值的焦峰在肩部，详见 open。
 
-联动钟直接原样细分未降误差。
+[前十行加到87波](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#extra-waves-supported-on-ten-radial-controls-of-the-five-real-disks) 五姿独网谱.00029363，真腰1.05829。加腰接触与共同尺度。
 
 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。
 
