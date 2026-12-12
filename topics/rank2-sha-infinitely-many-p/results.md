@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2376（A uniform half-length bound for every rational character block in the ordinary CM division class group）**。充分大分裂 $p$、每个 $d\mid p-1,d>1$，恰 $d$ 阶全部角色的通常类群总 $p$ 长度至多 $\varphi(d)[1/2+(\log(\varphi(d)/d)+O(\log\log p))/\log p]$。渐近至少半数分量全零，尚须压到指定分量。[完整证明](results/R2376-a-uniform-half-length-bound-for-every-rational-character-block-in-the-ordinary-cm-division-class-group.md)。
+
 - **R2375（Integral corestriction lifts of the full elliptic Selmer group to every prescribed finite precision in a ring class tower）**。任给精度 $m$，可选无限初等环类塔使全体 $a\le m$ 的通常 $\operatorname{Sel}_{r^a}$ 在各层为底层整系数诱导，保留全部有限因子、反射有理部分和固定范数核精确长度。群环过滤及有限平移差分给齐次选取。[完整证明](results/R2375-integral-corestriction-lifts-of-the-full-elliptic-selmer-group-to-every-prescribed-finite-precision-in-a-ring-class-tower.md)。
 
 - **R2374（The center and the degree of the normal closure of small divided points recover the subgroup of usual classes）**。固定底域 $F_0=K^{ab}$ 添加全部旧点的全部除点。实际独立小纤维点再取除点的合成域相对次数恰为 $(\prod n_i)|\langle z_i\rangle|$，正规闭包的中心与所选通常类子群对偶。全层次数除去纤维次数读出整个 $\Sha[p^m]$ 的阶。[完整证明](results/R2374-the-center-and-the-degree-of-the-normal-closure-of-small-divided-points-recover-the-subgroup-of-usual-classes.md)。
