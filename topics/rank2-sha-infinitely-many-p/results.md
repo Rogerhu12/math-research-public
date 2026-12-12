@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2604（A nonzero central commutator of two genuine global point products at every large prime）**。两类充分大 $p$，固定 Poincaré 1-motive 及独立有理源 $P,Q$，有限函数表中同一函数在两源的真辅助 Frobenius 积，其中心交换子阶恰 $p^{e-w_p(U)-w_p(V)+2}$。源交换取逆，相等则为一。存在一对真实支撑上的带权中心同样大，尚需回到原角矩。[完整证明](results/R2604-a-nonzero-central-commutator-of-two-genuine-global-point-products-at-every-large-prime.md)。
+
 - **R2603（Minimal analytic rank for every primitive second wild layer at split and inert primes）**。两型充分大 $p$，任意相容驯角及导子 $p^3$ 原始阶 $p^2$ 野角，真实自对偶 CM Hecke 函数在中心皆达符号最小阶零或一。带对数截断逆引入一枚标记素数，临界角格线筛掉除至多两枚外的小素因子，并逐素幂控制重数。[完整证明](results/R2603-minimal-analytic-rank-for-every-primitive-second-wild-layer-at-split-and-inert-primes.md)。
 
 - **R2602（The whole study-primary ideal class group vanishes in a growing quartic radical field for density-one primes）**。密度一的 $p$，$\mathbf Q(i,p^{1/4},q^{1/4}:q\le c\log\log p)$ 及每个子域的整个 $p$ 类群全零。用非实四次反射域、相对类数公式及全导子零密度。分裂研究素数合并野分域塔后，四次标记块中 $15/16$ 的分量每层整零，其余全局非平凡分量至多两生成元。[完整证明](results/R2602-the-whole-study-primary-ideal-class-group-vanishes-in-a-growing-quartic-radical-field-for-density-one-primes.md)。
