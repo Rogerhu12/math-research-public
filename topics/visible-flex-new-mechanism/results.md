@@ -386,3 +386,5 @@
 - R940 已证明 [九闭球499 ppm](results/R940-nine-whole-thick-disks-at-499-ppm-and-their-exact-common-waist-motion.md) 5652014叶全清，初径<2.98642、管≥.29867、末标>.89683498471。全钟精确带，需接外盘。
 
 - R940 已证明 [五闭球49.5 ppm](results/R940-five-full-thick-spheres-with-one-center-metric-at-49-5-ppm.md) 3038668叶全清，初径<2.98622、管≥0.298654、末标>.89643603312。精确带贯穿全钟，仍缺外盘跨隙。
+
+- R940 已证明 [三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
