@@ -163,3 +163,40 @@ The change in \((M,P_x,P_y)\) from inserting widths \(w\) is the invertible line
  d^2 C_t+2d h_z Z_t=C_0+2h_z Z_0,\qquad C=A-2P\cdot\eta+\eta^TB\eta .
 \]
 The coefficients are true functionals of the physical input. A positive simple root near one gives the fourth complete quantity. The horizontal initial widths do not affect the root and may be raised afterwards to make their minima strictly positive. Each candidate requires a positive third width, its own initial diameter and the time-scaled tube. The terminal transfer and volume factor above also apply if the simple scale branch returns to \(d=1\) at the exchanged endpoint. The unmeasured fifth quantity on the interior is the horizontal mirror perimeter. Finite evaluations alone do not certify the continuum root or the continuous geometric budgets.
+
+
+## A complete exactly equal-area sphere with a second exact moment on 55 certified time neighborhoods
+
+**Proved on the actual T18 images.** There is a changed closed motion with exact common area, a fixed metric with whole-spectrum error below .00730, its own initial diameter below 2.989938 and whole-time reach greater than .29901999. Its terminal marked displacement exceeds \(.30004D_0\) for both alignment signs and its unmarked discrepancy exceeds .000111 in physical length. At **55 distinct physical times and throughout an explicit neighborhood of each**, the total mean curvature is also exactly its initial value.
+
+The ten Lobatto clocks of [run 48997741101](https://github.com/Rogerhu12/math-research-public/actions/runs/48997741101), job 150706878464, completed all ten full spatial integrations. The later assertion for a different coarse quadratic comparison failed. The ten complete area and mean-curvature enclosures were already recorded in the job log and in artifact 16630459888, SHA-256 `f1c28acbcda0db5e0e6c0e6e322f2b0e9586287192490b396641d15fd481b304`. Together with the 18 other directed clocks of [run 48990536191](https://github.com/Rogerhu12/math-research-public/actions/runs/48990536191), these give every even index from 0 through 54, and all 54 nodes on the full \(\varphi=2\theta\) circle by reflection. The two initial integrals satisfy
+\[
+ 23.548645811\le A_0\le23.548646189,\qquad
+ 18.1068482\le M_0\le18.1069518 .
+\]
+
+Area minus the degree-18 trace energy lies in \([-.00000439,0]\). Reconstruct the energy with \(V=(27F_{27}-18F_{18})/9\). The discrete absolute mean is at most five, and \(18+26<54\) gives exact reproduction. Center the bounded discrepancy in its interval. Adding its contribution \(3(.00000439)\), five times the worst input radius, the initial node radius and the off-grid derivative remainder gives the signed bounds
+\[
+                 -.00015682850813<A_t-A_0<.00063412755872
+\]
+on the full continuum. The largest input radius on area was .000000560. The [directed integer replay](../scripts/r940_bound_the_whole_time_mean_curvature_of_the_degree_eighteen_sphere_by_a_degree_45_schlafli_primitive.mjs) accepts both extracted directories without the odd-node run. Only its 55-node mode uses the degree-45 mean-curvature reconstruction.
+
+For the new movie take the two half-widths of the preceding construction, still with \(b=.0006\) on each mirror at the initial time. Set
+\[
+ c_t=\max(-.0012,\min(.00093,M_t-M_0)),\qquad
+ S=w_y+w_z=2b-c_t/(2\pi).
+\]
+Choose \(w_y\) by the exact area equation and put \(w_z=S-w_y\). The signed differences at the two bounding widths are
+\[
+\begin{aligned}
+ A_*-(A_t+2P_z S)
+  &=2b(P_{y,0}-P_{z,0})+8b^2-\Delta A-4b\Delta P_z+P_zc_t/\pi,\\
+ (A_t+2P_y S)-A_*
+  &=2b(P_{y,0}-P_{z,0})-8b^2+\Delta A+4b\Delta P_y-P_yc_t/\pi .
+\end{aligned}
+\]
+The [true initial vertical section](R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-specified-terminal-volume-witness-on-the-whole-610-ppm-motion) has area \(>6.5828\); the planar isoperimetric inequality gives \(P_{y,0}>9.09\). The [old whole-area proof](R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-complete-exactly-equal-area-thick-sphere-movie-from-one-sided-time-interpolation) gives \(P_{y,0}<16.898\). The horizontal perimeter starts at \(2\pi(1.0477)\exp(x_0)\in(6.29,6.30)\) by the uniform physical waist speed. Every old mirror length stays between its initial value times \(1/k\) and \(k\), where \(k<1.000611\) from the proved original tensor window. The first endpoint margin is \(>.00027\). For the second keep the common initial vertical period in the coefficient \(2b-4b(1-1/k)-k(.00093)/\pi>.00090\), then use \(P_{y,0}>9.09\). This gives a strictly positive margin even with the coarse upper bound on \(P_{y,0}\). Both positive widths therefore exist uniquely and continuously on the whole physical movie. The area is exactly \(A_*\). The total mean curvature minus its initial value equals \(\Delta M-c_t\).
+
+Across the 28 directed first-half nodes the changes in total mean curvature lie between -.00082751 and .00061489, including error at both clocks. The Schläfli derivative estimate gives \(|\partial_\varphi M|<.434\), using \(9(.000610)(23.58)/[.29902(1-.000610)]\). Consequently the clipping has no effect whenever the \(\varphi\)-distance to any of the 55 full physical nodes is at most .00070. These are closed one-sided neighborhoods at the two endpoints and two-sided neighborhoods elsewhere, with uniform positive slack for the arbitrarily small equivariant preparation. The preparation can be made before the two exact integral equations, and its mean and area changes converge uniformly in time by the bounded second forms on the shrinking mirror collars.
+
+The physical radius, marked half-chord, and material Fermi map estimates above use only the bound on \(S\) and the initial widths. The terminal total mean curvature and area of the old input are exchanged exactly, so the two-width volume separation \(>.00263\) also applies. The enlarged coarse initial perimeter bound still gives \(A_*<23.579\); at distance .000111 the one-sided tube volume bound stays below .00263. Arbitrary independent material re-registration and the desired global one-ppm price remain open.
