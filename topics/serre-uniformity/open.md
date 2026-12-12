@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-strict-fourth-power-for-every-nontrivial-sign-over-the-eisenstein-field**](results/R2119-strict-fourth-power-for-every-nontrivial-sign-over-the-eisenstein-field.md) 已证明。任意商域符号乘积 λ 在爱森斯坦域非平凡，则 D_λ T≫W_λ^(4+b)，W_λ 是该域上 λ 为负时其余负号完整层的最小乘积，b 绝对正。可按任意符号子空间取几何平均。
+
+该下界仍以商域导子及非立方接触为输入，很多独立小层可能只各自付出很少。 把有正倒数质量的三循环素数与有理整数二矩结合，处理所有层都分散的情形。
+
 [**R2119-two-level-four-moment-forms-test-all-ordinary-cm-traces**](results/R2119-two-level-four-moment-forms-test-all-ordinary-cm-traces.md) 已证明。普通 CM 迹的奇偶 Frobenius 矩各自形成 Γ₀(4) 尖点形式，和为一级。f/H 在两椭圆点为零时，全分裂判别式的普通迹消失等价于 D<2p(p+1) 的本原迹消失。
 
 这一有限测试仍未证明对每个充分大的 p 都能恢复来源 f。 研究低权及 Γ(2) 上 Cartier 迹的特殊值，对照第一提升惰性迹的核。
