@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2263（One simultaneous norm and the split-prime formula for the cubic class conic）**。全部严格线的联合域上 Hasse 范数障碍只有平方特征。一个三次椭圆单位是联合范数，解可移至至多 $d$ 个完全分裂素位，除子第一矩与平方 Artin 类给出 R2260 的二次式。[完整证明](results/R2263-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md)。
+
 - **R2262（The entire saturated Kummer lattice on close cyclic directions and unequal orders）**。从一组循环方向逐层分开的数目读其饱和迹零点格中全部原可除 Selmer 标记。约化部分为零时第 $i$ 条的长度恰为 $B-c_i$，$c_i+1$ 是首次能区别 $i$ 条方向的层数。两条不同阶的可除类可用同一轨道同时达到阶数乘积的次数下界。[完整证明](results/R2262-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md)。
 
 - **R2261（The field of one original mark and the height on the high-conductor characters detected by its binary derivatives）**。单点代表的稳定子受一阶催化矩阵控制，避开有理正规曲线即迫使域次至少 $p^{2b-O_p(1)}$。各阶混合收缩强制真实高层角色同时检测指定惯性，并在这些角色上承载导子高度下界。[完整证明](results/R2261-the-field-of-one-original-mark-and-the-height-on-the-high-conductor-characters-detected-by-its-binary-derivatives.md)。
