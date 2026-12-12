@@ -851,7 +851,7 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                                 signed_report=None
                                                                 signed_gain=None
                                                                 if config.get('release_later_signed_chords_after_the_returned_material_cover'):
-                                                                    name='fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'
+                                                                    name=config['signed_material_chord_parent_member']
                                                                     candidates=list(directory.rglob(name))
                                                                     if len(candidates)!=1:raise ValueError(f'expected one {name} in {directory}, found {candidates}')
                                                                     signed_report=candidates[0]
