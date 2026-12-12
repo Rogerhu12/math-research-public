@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ccd25f9207d7eefd35e2d7b9b088e58e339ba228。
+最近读过 README 的提交：a279a3c1a59c83657329a6d8b4b43f3d93023ecc。
 
 ## 近期已证明
+
+- [**R2119-no-positive-sign-supersingular-product-supports-a-swapped-free-ratio**](results/R2119-no-positive-sign-supersingular-product-supports-a-swapped-free-ratio.md) 已证明。在所有 q>3、q≠p 的超奇异可分解匹配，实际 Cartan 域必不分歧且惰性，每个 Frobenius 提升在二挠上都是换位，且都有二元行有理独立的固定椭圆投影。新论证用两条二元轴的次数模四，再比较第一处乘积分解提升失败的混合障碍，排除所有正号。
 
 - [**R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound**](results/R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound.md) 已证明。设实际虚二次域判别式绝对值 D 的最大和次大奇素因子指数极限为 λ₁、λ₂，b=min(1/4,max(λ₁/2,λ₂))。b>0 时实际增强乘积的指数严格小于 1/4+b/2，b=0 时至多 1/4+o(1)。给出允许差分次数增长的特征和界。无需对早期分裂素数作稀疏假设。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios**](results/R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios.md) 已证明。若无穷处占固定正比例高度，或固定正比例分母高度落在 s 个极点，自由标记比值在次数至多十二的原双切域内模 p 次幂的秩（后一情形加 s）至少 p^{1/2−o(1)}。故原域 p 类群或赋值不被 p 整除的素数匹配至少有相应大小。纯交换存在时只需类群负部。
 
-- [**R2119-frobenius-fixed-projections-and-the-supersingular-product-test**](results/R2119-frobenius-fixed-projections-and-the-supersingular-product-test.md) 已证明。q>3、q≠p 且原 E 或共同二次扭在 q 好超奇异时，若 q 在 K 分裂，主极化可分解有完全的二次阶表示判据，阶为 Frobenius 中心化子，特别 q≤p²/r。q 惰性时，要么 q<2p 且有独立投影行，要么有反交换 Frobenius 的带标记迹零自同态和相应四元数局部符号限制。后者也足以构造分解。
-
 ## 当前缺口和工作文件
 
-判别式含一个或两个大素因子时，上界仍可能高于四分之一次方。即使增强乘积指数降到四分之一，也须对可变域得到独立于 D 的上界。
+剩下的超奇异匹配要求固定投影的两条二元映射独立，且 q<p/2。普通分解非全分裂处只有三因子的一行有贡献，不能由此排除全分裂处。
 
-直接在两个接近平方根的尺度相减，尝试量化平滑判别式的分裂素数供应。同时排除可分解匹配的正号超奇异纤维。
+利用实际独立投影的整数矩阵及 E[2] 的换位限制剩余超奇异行。同时计算每条模曲线中真正超椭圆标记的加权次数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

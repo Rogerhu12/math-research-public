@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-no-positive-sign-supersingular-product-supports-a-swapped-free-ratio**](results/R2119-no-positive-sign-supersingular-product-supports-a-swapped-free-ratio.md) 已证明。在所有 q>3、q≠p 的超奇异可分解匹配，实际 Cartan 域必不分歧且惰性，每个 Frobenius 提升在二挠上都是换位，且都有二元行有理独立的固定椭圆投影。新论证用两条二元轴的次数模四，再比较第一处乘积分解提升失败的混合障碍，排除所有正号。
+
+剩下的超奇异匹配要求固定投影的两条二元映射独立，且 q<p/2。普通分解非全分裂处只有三因子的一行有贡献，不能由此排除全分裂处。 利用实际独立投影的整数矩阵及 E[2] 的换位限制剩余超奇异行。同时计算每条模曲线中真正超椭圆标记的加权次数。
+
 [**R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound**](results/R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound.md) 已证明。设实际虚二次域判别式绝对值 D 的最大和次大奇素因子指数极限为 λ₁、λ₂，b=min(1/4,max(λ₁/2,λ₂))。b>0 时实际增强乘积的指数严格小于 1/4+b/2，b=0 时至多 1/4+o(1)。给出允许差分次数增长的特征和界。无需对早期分裂素数作稀疏假设。
 
 判别式含一个或两个大素因子时，上界仍可能高于四分之一次方。即使增强乘积指数降到四分之一，也须对可变域得到独立于 D 的上界。 直接在两个接近平方根的尺度相减，尝试量化平滑判别式的分裂素数供应。同时排除可分解匹配的正号超奇异纤维。
