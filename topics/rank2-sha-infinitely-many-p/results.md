@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2747（The two old traces of the actual tame logarithmic form and the original diagonal as its entire old trace）**。真单点去因子权二形式两条旧迹精确为 $\operatorname{Tr}F=0$、$\operatorname{Tr}WF=d_q f^*$。同时落入两迹核当且仅当 $d_q=0$。[完整证明](results/R2747-the-two-old-traces-of-the-actual-tame-logarithmic-form-and-the-original-diagonal-as-its-entire-old-trace.md)。
+
 - **R2746（A uniform quadratic height gap for every nonzero usual Sha class on one fixed totally split field）**。任意固定 $E$ 及一个良处 $\ell$，在同一 $\ell$ 全裂域中，每个通常非零 $\Sha[p^m]$ 类都有次数恰为其阶 $t$ 的点代表。避开 $\ell N_\ell$ 后任一代表离共轭重心的规范高度至少 $c_{E,\ell}(1-1/t)p^{2m}/2$。[完整证明](results/R2746-a-uniform-quadratic-height-gap-for-every-nonzero-usual-sha-class-on-one-fixed-totally-split-field.md)。
 
 - **R2745（A four by four Frobenius determinant for the entire integral tame regulator and its exact square on split division fields）**。$389\mathrm a1$ 真约化指数修正调节子由四阶 Frobenius 行列式 $\det[[F-I,V],[V^tJF,C]]$ 读取，$C-C^t=V^tJV$。在 $E[m]$ 全裂处恰为两条点 Kummer 列的 $\det(V)^2$，同一枚导子可将任意有限组大素数与预订深度的几何读数同时调成一。[完整证明](results/R2745-a-four-by-four-frobenius-determinant-for-the-entire-integral-tame-regulator-and-its-exact-square-on-split-division-fields.md)。
