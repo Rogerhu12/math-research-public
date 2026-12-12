@@ -421,3 +421,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.807.** [Almost every degree requires high transverse order in the whole-plane lift](results/R57-807.md). 对角元 3 版本中，每组固定高斯方向的次线性阶展开仅在密度零的次数可能成立。两行可同时取任意接近一的覆盖密度和固定正线性下界，证明用两条核线的 Fourier 对偶、共轭赋值和联合插值。
 
 - **R57.808.** [Exact common representatives for edge constraints and their two natural boundaries](results/R57-808.md). 任一固定偶宽在整核下可变动的理想恰由一个二项式公因数给出。两行的强制余数可按固定有理比例在所有次数同时对齐，规范代表和还原后的级数各有显式自然边界。
+
+- **R57.809.** [A simultaneous edge image theorem at growing width and a single lift with sparse edge sequences](results/R57-809.md). 同奇偶各宽的像在 p 大于最大宽度的二十倍时为逐项理想的直积。在次数超过宽度平方的一千倍时，其余素数的指数至多一。全部固定偶宽可在同一解中于密度一的次数同时消失。
