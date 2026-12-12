@@ -389,3 +389,5 @@
 - R940 已证明 [全向真实大圆恢复三镜球的单一度量](results/R940-true-great-circle-lengths-recover-the-whole-three-mirror-sphere-metric-with-a-second-order-tail-and-harmonic-chart-error.md)。有限斜圆物理调节雅可比为对角；整球有限Funk反演有显式二阶尾，两个真实方形混合能量给共形图误差。T18的两次固定椭圆求解给全时误能<5.2×10⁻²⁰。另以真初腰等分面积对所有圆形比较度量严限误差>.30166。
 
 - [一个完整圆管开领锁住整张连通曲面的Bonnet伙伴；闭圆管环面类在任意重标下刚性](results/R940-one-complete-circular-tube-collar-determines-a-connected-immersion-with-the-same-metric-and-signed-mean-curvature.md) 比较面可自由嵌入，给定同g与有号H即可。另一主向的整圆积分迫原中心恒曲率，螺线万有覆上的另一二型因非零轴向周期不能单值。两个闭圆管的半径由K正负极值直接识别。
+
+- R940 已证明 [两张Lip分支也不行](results/R940-transmitting-signed-focal-pressure-across-Lipschitz-foliations-and-excluding-two-Lipschitz-branches.md) 余率有隙时，两张Lipschitz候选即使K不同也不能承压。移动折线探针得横压力连续，无需叶标二阶导。
