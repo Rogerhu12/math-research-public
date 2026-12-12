@@ -4,6 +4,7 @@
 - [三层实体横剪](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)把同一固定g两侧降至.31552376/.31588796，两签>.30643877/.57551414D₀，去标差>.18986703；新整管待证。
 - [四步改形后的全域材料同伦和两号材幅](results/R940-the-material-isotopy-and-the-two-signed-displacements-persist-after-a-true-change-of-the-two-integral-sphere.md)。新物严证双号>2.43744939/2.96168994、像差>.13080；原42步球任何1ppm解须至少一端未标记改形>.000993。进一步32步独网对数谱2.08755→.86840，已另验实际焦足。
 
+- [双坡Hu上下帽的五时实际改形](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#independent-time-sections-cross-both-signed-material-windows)在同一对初末物上得到两刚签数值下界 .81361585/1.05296084，超过初径上界的三成 .810777。全谱 2.515006、焦比 18.35724，均须继续改变物形。
 - [闭合双模球的外圆标记与全径长](results/R940-a-complete-thick-reference-with-two-flat-ports-can-preserve-the-tight-two-mode-core-and-have-positive-meridian-excess.md)：短参考材幅比<0.179；大坡参考有两个严格全局无穷小弯曲，但1ppm时同外壳的任两张帽材幅≤0.783223，任意外壳重登记也不足0.30D。
 - [保留真实内端的第二外坡](results/R940-two-strong-excursions-of-the-full-hu-meridian-change-the-fixed-exterior-material-obstruction.md) 已配两个外端自然模，微小闭体有0.592ppm与正去标距。四个真物的完整直径<2.774474。父15的全部匀弧材相位位移≤.133240；497列新八步实物的独网谱差 .095641。相同既定径规在1ppm下允许任逐纬倾圆，但该整类材幅<.029805。
 
