@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-free-valuation-matrix-at-a-supersingular-product**](results/R2119-the-free-valuation-matrix-at-a-supersingular-product.md) 已证明。惰性超奇异乘积的六个自由赋值由换位反对称性确定为三个数 P,Q,H。椭圆乘曲面时仅 P 或 Q 一项非零。三因子全固定时仅 Q 非零。交换两因子时 Q=0，P 非零，H 非零等价于 q≡1 mod4。故 q≡3 mod4 时只有同一行或同一列非零。
+
+还要限制这些非零项的实际深度，特别是只有三个椭圆因子中两因子为奇时的额外消失。分解群全平凡的普通和超椭圆赋值仍无整体控制。 由 Frobenius 固定投影的非实二次阶自同态不能提升至过深的混合特征层给出深度上界。继续处理两个水平除子在实际点上的共同赋值。
+
 [**R2119-uniform-small-height-of-every-horizontal-elliptic-parameter**](results/R2119-uniform-small-height-of-every-horizontal-elliptic-parameter.md) 已证明。所有水平 theta 零点的椭圆 j 值在 p 外整，每个 p 进赋值至少 −8p/(p−1)。高度一致为 O(p/log p)，对密度一的极化为 O_ε(p^{3/4+ε})，包括全部光滑超椭圆零点。其高度相对于原异常点均趋于零。
 
 每个水平目标小于原高度，但目标个数为 p² 量级。不同共轭根与同一原点在不同位分别接近，单个目标的高度上界尚未给出总矛盾。 对两个标记的水平公共零因子建立多项式余项的高度估计，控制特殊纤维中碰撞导致的同时深交。再看剩余超奇异二挠矩阵。
