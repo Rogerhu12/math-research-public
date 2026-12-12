@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1]
+        part: [0,1,2,3]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -39,6 +39,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
+        if: matrix.part >= 2
         with:
           artifact-ids: 16587483860
           merge-multiple: true
@@ -46,6 +47,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data/tile
       - uses: actions/download-artifact@v4
+        if: matrix.part >= 2
         with:
           artifact-ids: 16595668723
           merge-multiple: true
@@ -53,6 +55,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data/stairs
       - uses: actions/download-artifact@v4
+        if: matrix.part >= 2
         with:
           artifact-ids: 16601326007
           merge-multiple: true
@@ -60,7 +63,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data/adapt
       - uses: actions/download-artifact@v4
-        if: matrix.part == 0
+        if: matrix.part == 2
         with:
           artifact-ids: 16604669077
           merge-multiple: true
@@ -68,7 +71,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data/previous
       - uses: actions/download-artifact@v4
-        if: matrix.part == 0
+        if: matrix.part == 2
         with:
           artifact-ids: 16610290937
           merge-multiple: true
@@ -76,7 +79,7 @@ jobs:
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data/fine
       - uses: actions/download-artifact@v4
-        if: matrix.part == 1
+        if: matrix.part == 3
         with:
           artifact-ids: 16609797856
           merge-multiple: true
@@ -102,7 +105,7 @@ jobs:
               return '\n'.join(lines[n.lineno-1:next(v.end_lineno for v in n.body if getattr(v,'name','')=='real')])
           Path('bmodel.py').write_text('import numpy as np\nfrom scipy.sparse import csr_matrix\nfrom scipy.interpolate import BSpline\n'+'\n'.join(source(k) for k in ('spline','geom_knots','rawbasis','Band'))+'\n')
           BMODEL
-      - name: Price the unavoidable residual on actual physical equal-coordinate material traces
+      - name: Normalize every complete physical meridian and audit both transverse costs and boundary jets
         env:
           PART: ${{ matrix.part }}
         run: |
@@ -120,112 +123,175 @@ jobs:
           READ_SOURCE
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           cat > affine.py <<'AFFINE'
-          """Two-point physical lower prices for all three independent scalar axis deformations."""
+          """Complete physical meridian primitive and signed transverse audit on two original and two B clocks."""
           from pathlib import Path
           import hashlib,json,sys
           import numpy as np
+          from numpy.polynomial import Polynomial
+          from numpy.lib.format import open_memmap
           import projection as P
           
-          def radii(part,side):
-              k='yk' if side else 'xk';a=P.S.yk if side else P.S.xk
-              return np.unique(np.r_[a,P.BWORDS[3][k],P.BWORDS[4]['y' if side else 'x'] if part==0 else []])
+          def dot(a,b):return np.einsum('...i,...i->...',a,b)
+          def tr(A):return A.swapaxes(-1,-2)
+          def norm(v):return np.sqrt(dot(v,v))
+          def profile(p,u):
+              h=np.linalg.norm(p[...,:2],axis=-1);z=np.clip((h-.025)/.025,0.,1.)
+              w=z**3*(10-15*z+6*z*z);dr=dot(p[...,:2],u[...,:2])/np.maximum(h,1.e-190)
+              return w,30*z*z*(1-z)**2*dr/.025
+          def modes(v,qshift,order):
+              n=v.shape[1];m=np.rint(np.fft.fftfreq(n,1/n));s=np.exp(1j*m*(2*np.pi*qshift/n))*(1j*m)**order
+              if n%2==0 and order%2:s[n//2]=0.
+              return np.fft.ifft(np.fft.fft(v,axis=1)*s.reshape((1,n)+(1,)*(v.ndim-2)),axis=1).real
+          def difference(u,z):
+              # Signed squared norm difference before rounding the small quotient.
+              a=(z-u).astype(np.longdouble);b=(z+u).astype(np.longdouble)
+              return np.asarray(np.sum(a*b,axis=-1),float)
+          def material(part,d):
+              k='yk' if d else 'xk';base=P.S.yk if d else P.S.xk
+              if part<2:return np.asarray(base)
+              src=P.BWORDS;return np.unique(np.r_[base,src[3][k],src[4]['y' if d else 'x'] if part==2 else []])
+          def linsteps(x,block):return np.array_split(np.arange(len(x)),max(1,(len(x)+block-1)//block))
+          def align(geom,t):
+              q=np.array([0.,np.pi/2]);f,b=geom(np.array([0.]),q,t,True)
+              v=np.array([f[0,0,1,0],f[0,1,1,1]]);z=np.array([b[0,0,1,0],b[0,1,1,1]])
+              return np.r_[(z-v)/v,0.]
+          def jets(geom,s,q,t,d,L):
+              f,b=geom(s,q,t,bool(d));z=f+f*L
+              return z,b,f
+          def basepack(z,b,d):
+              U=z[:,:,1];U0=b[:,:,1];a=norm(U);a0=norm(U0);T=(1-2*d)*U/a[...,None]
+              k=difference(U,U0)/(a*(a0+a));w,dw=profile(z[:,:,0],U)
+              return np.concatenate((T,a0[...,None],k[...,None],w[...,None]),axis=-1)
+          def root_values(a,lam):
+              v=a[...,2];w=a[...,5];k=a[...,4];h=w*lam;s=2*h*v+h*h;den=np.sqrt(1+s);nu=-s/(den*(1+den))
+              return a[...,3]*(k*v/(1+k)+nu*v+h/den),a[...,3]*w*np.maximum(0.,1-v*v)/den**3
+          def perturb(a,lam,d):
+              T=a[...,:3];a0=a[...,3];k=a[...,4];h=lam*a[...,5];s=2*h*T[...,2]+h*h;den=np.sqrt(1+s);nu=-s/(den*(1+den))
+              v=(k/(1+k)+nu)[...,None]*T;v[...,2]+=h/den
+              return (1-2*d)*a0[...,None]*v
+          def derivative(z,b,d,lam):
+              pack=basepack(z,b,d);Dw=perturb(pack,lam,d);T=pack[...,:3];a0=pack[...,3];k=pack[...,4];w=pack[...,5]
+              A=z[:,:,1];D=z[:,:,3];A0=b[:,:,1];D0=b[:,:,3];a=norm(A);Aad=dot(A,D);a0d=dot(A0,D0)/a0
+              dh=dot((A0-A).astype(np.longdouble),D0.astype(np.longdouble))+dot(A.astype(np.longdouble),(D0-D).astype(np.longdouble))
+              kp=(np.asarray(dh,float)-(2*k+k*k)*Aad)/(a*a0);Tp=(1-2*d)*D/a[...,None]-T*(Aad/(a*a))[...,None]
+              _,ww=profile(z[:,:,0],A);h=lam*w;hp=lam*ww;s=2*h*T[...,2]+h*h;den=np.sqrt(1+s);nu=-s/(den*(1+den))
+              nup=-((T[...,2]+h)*hp+h*Tp[...,2])/den**3
+              extra=nu[...,None]*T;extra[...,2]+=h/den
+              ep=nup[...,None]*T+nu[...,None]*Tp;ep[...,2]+=hp/den+h*nup
+              D2=kp[...,None]*A+k[...,None]*D+(1-2*d)*(a0d[...,None]*extra+a0[...,None]*ep)
+              return Dw,D2
+          def prepare(part,lv,t,q,L,geo,nodes,weights):
+              data=[];knots=[]
+              for d in (0,1):
+                  s=material(part,d);knots.append(s);span=np.diff(s);nr=len(span)
+                  name='field-%d-%d.npy'%(lv,d);save=open_memmap(name,mode='w+',dtype='float64',shape=(nr,len(nodes),len(q),6))
+                  for ix in linsteps(span,max(1,19//len(nodes))):
+                      r=(s[ix,None]+span[ix,None]*nodes).ravel();z,b,_=jets(geo,r,q,t,d,L)
+                      save[ix]=basepack(z,b,d).reshape(len(ix),len(nodes),len(q),6)
+                  save.flush();data.append(save)
+              def moment(lam):
+                  g=np.zeros(len(q));v=g.copy()
+                  for d,aa in enumerate(data):
+                      sp=np.diff(knots[d])
+                      for ix in linsteps(sp,12):
+                          h,j=root_values(aa[ix],lam);use=sp[ix,None]*weights
+                          g+=np.einsum('rn,rnq->q',use,h);v+=np.einsum('rn,rnq->q',use,j)
+                  return g,v
+              lam=np.zeros(len(q));m0,j0=moment(lam);assert min(j0)>.001
+              for it in range(3):
+                  v,w=moment(lam);lam-=v/w
+              v,w=moment(lam);assert max(abs(lam))<.005 and max(abs(v))<3.e-14
+              diag=dict(source=float(abs(m0).max()),slope=[float(j0.min()),float(j0.max())],lambda_range=[float(lam.min()),float(lam.max())],remaining=float(abs(v).max()),slope_final=float(w.min()))
+              return data,knots,lam,diag
           
-          def mirror(part,t,lev):
-              out={i:[(1.e12,None),(-1.e12,None),0.] for i in range(3)}
-              def price(i,v,v0,sd,r,q):
-                  h=np.abs(v[:,i]);h0=np.abs(v0[:,i]);assert np.all(h0>0.)
-                  g=1.e9*((h-h0)/h0)*((h+h0)/h0)
-                  lo,hi,off=out[i];p=int(g.argmin());w=int(g.argmax())
-                  def site(a):return [sd,float(r[a]),float(q[a]),float(h[a]),float(h0[a])]
-                  ratio=float(np.max(abs(np.delete(v,i,axis=-1))/h[:,None]))
-                  out[i]=[(float(g[p]),site(p)) if g[p]<lo[0] else lo,(float(g[w]),site(w)) if g[w]>hi[0] else hi,max(off,ratio)]
-              nq=(1024,1931)[lev];q=np.linspace(0.,np.pi/2,nq+1)
-              f,z=P.mixed_geom(np.array([0.]),q,t,False);price(2,f[0,:,1],z[0,:,1],0,np.zeros_like(q),q)
-              for sd in (0,1):
-                  a=radii(part,sd);r=np.unique(np.r_[a,a[:-1]+(.311,.679)[lev]*np.diff(a)])
-                  for ix in np.array_split(np.arange(len(r)),max(1,(len(r)+29)//30)):
-                      w=r[ix];q=np.array([0.,np.pi/2]);f,z=P.mixed_geom(w,q,t,bool(sd))
-                      for i,j in ((1,0),(0,1)):price(i,f[:,j,2],z[:,j,2],sd,w,np.full(len(w),q[j]))
-              ans={}
-              for i,(lo,hi,off) in out.items():
-                  bound=(hi[0]-lo[0])/(2+1.e-9*(hi[0]+lo[0]))
-                  ans[i]=dict(lo=lo,hi=hi,price=bound,transverse_off=off)
-                  print('ALL_COORDINATE_FUNCTION_MIRROR_COST',part,lev,i,bound,lo,hi,off,flush=True)
-              return ans
+          def tab(nodes,y):
+              pol=[]
+              for j in range(len(nodes)):
+                  others=np.delete(nodes,j);p=Polynomial.fromroots(others)/np.prod(nodes[j]-others);p=p.integ();pol.append(p(y)-p(0.))
+              return np.asarray(pol)
+          def integrals(data,span,lam,d,rule,frac):
+              n=len(span);nq=len(lam);I=np.empty((n+1,nq,3));I[0]=0.;S=np.empty((n,nq,3))
+              for ix in linsteps(span,12):
+                  a=perturb(data[ix],lam,d);b=span[ix,None,None]*np.einsum('h,rhqi->rqi',rule,a)
+                  s=span[ix,None,None]*np.einsum('h,rhqi->rqi',frac,a);pre=I[ix[0]]+np.cumsum(b,axis=0)
+                  S[ix]=np.concatenate((I[ix[0]][None,...],pre[:-1]))+s;I[ix+1]=pre
+              return I,S
           
-          def spectral(C,q,der=False):
-              m=np.arange(1,len(C)-1);Z=np.exp(1j*q[:,None]*m)
-              if der:
-                  return 2*(Z@(1j*m[:,None]*C[1:-1])).real-(len(C)-1)*np.sin((len(C)-1)*q)[:,None]*C[-1].real
-              return C[0].real+2*(Z@C[1:-1]).real+np.cos((len(C)-1)*q)[:,None]*C[-1].real
-          
-          def entries(jet,axis):
-              U=jet[:,3:9].reshape(-1,2,3);Z=jet[:,9:15].reshape(-1,2,3)
-              g=Z@Z.swapaxes(-1,-2);W=np.linalg.inv(np.linalg.cholesky(g));B=W@U
-              A=W@jet[:,[15,16,16,17]].reshape(-1,2,2)@W.swapaxes(-1,-2)
-              a,b=B[:,:,(axis+1)%3],B[:,:,(axis+2)%3]
-              a=a[:,[1,0]]*[-1,1];b=b[:,[1,0]]*[-1,1]
-              na=np.linalg.norm(a,axis=-1);nb=np.linalg.norm(b,axis=-1)
-              good=(na>1.e-5)&(nb>1.e-5);a/=np.maximum(1.e-100,na[:,None]);b/=np.maximum(1.e-100,nb[:,None])
-              rr=np.einsum('ni,nij,nj->n',a,A,b)
-              gain=np.einsum('ni,ni->n',a,B[:,:,axis])*np.einsum('ni,ni->n',b,B[:,:,axis])
-              return good,rr,gain
-          
-          def compare(part,t,lev):
-              n=(1024,1152)[lev];q=2*np.pi*np.arange(n)/n;block=n//4+1
-              target=np.arange(1,361)*(2.05/361);allr={};match=0.;tail=0.;nused=0
-              for sd in (0,1):
-                  a=radii(part,sd);ix=np.unique(np.rint(np.linspace(1,len(a)-2,(93,122)[lev])).astype(int))
-                  rr=a[ix]+(.152,.723)[lev]*(a[ix+1]-a[ix])
-                  for batch in np.array_split(rr,max(1,len(rr)//7)):
-                      F,B=P.mixed_geom(batch,q,t,bool(sd))
-                      for r,f,g in zip(batch,F,B):
-                          U,Z=f[:,1:3],g[:,1:3];D=(U-Z).astype(np.longdouble);S=(U+Z).astype(np.longdouble)
-                          tr=lambda x:x.swapaxes(-1,-2)
-                          R=np.asarray(.5e9*(D@tr(S)+S@tr(D)),float)
-                          data=np.concatenate((f[:,0],U.reshape(n,6),Z.reshape(n,6),R[:,0,:],R[:,1,1,None]),axis=1)
-                          C=np.fft.rfft(data,axis=0)/n
-                          # Direct raw floating jets can add high-frequency noise at the small ppb scale.
-                          # Report its l1 norm. The underlying fixed B fields have angular degree <=185, their Grams <=370.
-                          tail=max(tail,float(abs(C[385:]).sum(axis=0).max()))
-                          for axis in range(3):
-                              z=f[:block,0,axis];keep=np.flatnonzero((target>=min(abs(z).min(),abs(z[:-1]+z[1:]).min()/2)-.001)&(target<abs(z).max()))
-                              if not len(keep):continue
-                              jj=[];tt=[];ss=[]
-                              for sign in (-1.,1.):
-                                  diff=z[:,None]-sign*target[keep];j,l=np.where((diff[:-1]<=0)&(diff[1:]>0)|(diff[:-1]>=0)&(diff[1:]<0))
-                                  jj.extend(j);tt.extend(keep[l]);ss.extend([sign]*len(j))
-                              if not len(jj):continue
-                              j=np.array(jj);label=np.array(tt);val=target[label]*np.array(ss);a0=q[j].copy();b0=q[j+1].copy();za=z[j]-val
-                              u=a0+(b0-a0)*(val-z[j])/(z[j+1]-z[j]);A=C[:,axis:axis+1]
-                              for _ in range(5):
-                                  v=spectral(A,u)[:,0]-val;dd=spectral(A,u,True)[:,0];ok=abs(v)<1.e-13
-                                  right=(za*v<=0);b0=np.where(right&~ok,u,b0);a0=np.where(~right&~ok,u,a0);za=np.where(~right&~ok,v,za)
-                                  cand=u-v/np.where(abs(dd)>1.e-15,dd,1.e-15)
-                                  u=np.where(ok,u,np.where((cand>a0)&(cand<b0),cand,(a0+b0)*.5))
-                              labs=spectral(C,u);err=abs(labs[:,axis]-val);match=max(match,float(err[err<2.e-11].max(initial=0.)))
-                              good,v,k=entries(labs,axis);good&=(err<2.e-11)
-                              for idx in np.flatnonzero(good):
-                                  key=(axis,int(label[idx]));allr.setdefault(key,[]).append([float(v[idx]),float(k[idx]),int(sd),float(r),float(u[idx]),float(labs[idx,axis]),float(err[idx])]);nused+=1
-              best={i:[0.,None] for i in range(3)}
-              for (axis,label),a in allr.items():
-                  m=np.array(a);v,k=m[:,0],m[:,1];den=abs(k[:,None])+abs(k[None,:]);num=abs(v[:,None]*k[None,:]-v[None,:]*k[:,None])
-                  bound=np.divide(num,den,out=np.zeros_like(den),where=den>1.e-6)
-                  ii,jj=np.unravel_index(bound.argmax(),bound.shape)
-                  if bound[ii,jj]>best[axis][0]:best[axis]=[float(bound[ii,jj]),[float(target[label]),a[ii],a[jj]]]
-              print('CARTESIAN_LEVEL_SET_PRICES',part,lev,nused,match,tail,best,flush=True)
-              return dict(best=best,match=match,discarded_fourier=tail,accepted=nused)
+          def metric(base,f,v):
+              r=base[:,:,1:3];u=f[:,:,1:3];j=v[:,:,1:3];G=r@tr(r);e,h,g=G[:,:,0,0],G[:,:,0,1],G[:,:,1,1];c=g-h*h/e
+              W=np.zeros_like(G);W[:,:,0,0]=1/np.sqrt(e);W[:,:,1,0]=-h/e/np.sqrt(c);W[:,:,1,1]=1/np.sqrt(c)
+              a=(u-r).astype(np.longdouble);b=(u+r).astype(np.longdouble)
+              res=np.asarray(.5*(a@tr(b)+b@tr(a)),float)+u@tr(j)+j@tr(u)+j@tr(j)
+              gram=1.e9*(W@res@tr(W));eig=np.linalg.eigvalsh(gram)
+              uf=u+j;nn=np.cross(uf[:,:,0],uf[:,:,1]);nn/=norm(nn)[...,None];K=np.linalg.inv(np.linalg.cholesky(uf@tr(uf)))
+              H=np.einsum('...ki,...i->...k',f[:,:,3:]+v[:,:,3:],nn)[:,:,[0,1,1,2]].reshape(W.shape)
+              cur=np.max(abs(np.linalg.eigvalsh(K@H@tr(K))),axis=-1)
+              return gram,eig,cur
+          def start():
+              return dict(n=0,rms=0.,peak=0.,at=None,entries=[0.,0.,0.],lo=[1.e6]*3,hi=[-1.e6]*3,K=0.,whereK=None,change=0.,jet=[0.]*6)
+          def report(stats,d,rr,q,f,b,v):
+              G,e,K=metric(b,f,v);m=np.max(abs(e),axis=-1);idx=np.unravel_index(m.argmax(),m.shape)
+              if m[idx]>stats['peak']:stats['peak']=float(m[idx]);stats['at']=[d,float(rr[idx[0]]),float(q[idx[1]]),float(e[idx][0]),float(e[idx][1])]
+              for i,(h,l) in enumerate(((0,0),(0,1),(1,1))):
+                  z=G[:,:,h,l];stats['entries'][i]=max(stats['entries'][i],float(abs(z).max()));stats['lo'][i]=min(stats['lo'][i],float(z.min()));stats['hi'][i]=max(stats['hi'][i],float(z.max()))
+              i,j=np.unravel_index(K.argmax(),K.shape)
+              if K[i,j]>stats['K']:stats['K']=float(K[i,j]);stats['whereK']=[d,float(rr[i]),float(q[j])]
+              stats['n']+=int(m.size);stats['rms']+=float(np.sum(G*G));stats['change']=max(stats['change'],float(norm(v[:,:,0]).max()))
+              stats['jet']=np.maximum(stats['jet'],np.max(norm(v),axis=(0,1))).tolist()
+          def radial_surface(part,lv,t,geo):
+              n=((376,560) if part<2 else (832,1088))[lv];q=np.arange(n)*2*np.pi/n;cut=(.273,.697)[lv];shift=(.319,.753)[lv]
+              p,w=np.polynomial.legendre.leggauss((4,7)[lv]);p=(1+p)/2;w=w/2;L=align(geo,t)
+              data,ss,lam,diag=prepare(part,lv,t,q,L,geo,p,w);words=[integrals(z,np.diff(s),lam,d,w,tab(p,cut)) for d,(s,z) in enumerate(zip(ss,data))]
+              offset=words[1][0][-1]-words[0][0][-1]
+              for j in (0,1):words[0][j][:]+=offset
+              probes={};stats={a:{z:start() for z in ('all','shoulder','disk','central')} for a in ('raw','meridian')};marks={}
+              Lz=L[None,None,None,:]
+              for d in (0,1):
+                  a=ss[d];J,M=words[d];rr=np.r_[a,a[:-1]+cut*np.diff(a)];I=np.concatenate((J,M))
+                  tol=3.e-13;order=np.argsort(rr);rr=rr[order];I=I[order];qs=q+shift*2*np.pi/n
+                  for ix in linsteps(rr,9):
+                      rad=rr[ix];z,b,f0=jets(geo,rad,q,t,d,L);v,dd=derivative(z,b,d,lam);pos=I[ix]
+                      src=np.stack((pos,v,np.zeros_like(v),dd,np.zeros_like(v),np.zeros_like(v)),axis=2)
+                      src[:,:,2]=modes(pos,0.,1);src[:,:,4]=modes(v,0.,1);src[:,:,5]=modes(pos,0.,2)
+                      if d:
+                          nz=rad>0
+                          src[nz,:,2]/=rad[nz,None,None];src[nz,:,4]=(src[nz,:,4]-src[nz,:,2])/rad[nz,None,None]
+                          src[nz,:,5]=src[nz,:,5]/rad[nz,None,None]**2+v[nz]/rad[nz,None,None];src[~nz]=0.
+                      code=modes(src,shift,0);f,b=geo(rad,qs,t,bool(d));vs=code+f*Lz
+                      for name,out in (('raw',np.zeros_like(vs)),('meridian',vs)):
+                          report(stats[name]['all'],d,rad,qs,f,b,out);report(stats[name]['disk' if d else 'shoulder'],d,rad,qs,f,b,out)
+                          inner=(rad<=a[-1]/12) if d else np.zeros(len(rad),bool)
+                          if np.any(inner):report(stats[name]['central'],d,rad[inner],qs,f[inner],b[inner],out[inner])
+                      for j,radial in enumerate(rad):
+                          if radial==a[0] or radial==a[-1]:
+                              label=('pole' if d else 'waist') if radial==a[0] else ('disk' if d else 'shoulder')
+                              probes[label]=(f[j],vs[j],code[j]);marks[label]=np.max(norm(code[j]),axis=0).tolist()
+              def close(src,cap):
+                  a,b=map(float,P.S.seam);R=ss[1][-1];z=cap.copy()
+                  z[:,1]=a*cap[:,1];z[:,2]=R*cap[:,2];z[:,3]=a*a*cap[:,3]+b*cap[:,1];z[:,4]=a*(cap[:,2]+R*cap[:,4]);z[:,5]=R*R*cap[:,5]-R*cap[:,1]
+                  return np.max(norm(z-src),axis=0).tolist()
+              S,D=probes['shoulder'],probes['disk'];wa=probes['waist'][1];pp=probes['pole'][2]
+              check=dict(seam_raw=close(S[0],D[0]),seam_increment=close(S[1],D[1]),waist_reflection=[float(abs(wa[:,0,2]).max()),float(abs(wa[:,1,:2]).max()),float(abs(wa[:,3,2]).max())],pole_relative_to_alignment=np.max(norm(pp),axis=0).tolist(),boundary_jets=marks)
+              for name,slots in stats.items():
+                  for key,v in slots.items():
+                      v['rms']=float(np.sqrt(v['rms']/v['n']))
+                      print('TRUE_MERIDIONAL_POSITION',part,lv,name,key,v['peak'],v['entries'],v['K'],v['at'],v['rms'],flush=True)
+              print('TRUE_MERIDIAN_JOINTS',part,lv,t,diag,check,flush=True)
+              path=Path('true-meridian-%d-%d.npz'%(part,lv));np.savez_compressed(path,q=q,lam=lam,alignment=L,x=ss[0],y=ss[1],shoulder=words[0][0][:,::max(1,n//80)],disk=words[1][0][:,::max(1,n//80)])
+              for d,z in enumerate(data):
+                  z._mmap.close();Path('field-%d-%d.npy'%(lv,d)).unlink()
+              return dict(t=t,n=n,gl=len(p),diag=diag,joints=check,results=stats,sha=hashlib.sha256(path.read_bytes()).hexdigest())
           def main(part):
-              times,hashes=P.load_B(part);t=times[0]
-              mirror_faces=[mirror(part,t,l) for l in range(2)]
-              level_sets=[compare(part,t,l) for l in range(2)]
-              path=Path('physical-axis-lower-%d.json'%part);path.write_text(json.dumps(dict(t=t,inputs=hashes,mirror=mirror_faces,level=level_sets),allow_nan=False)+'\n')
-              print('ALL_AXIAL_FUNCTION_WITNESS_SHA256',part,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+              if part<2:t=(5/256,.703125)[part];geo=P.native_geom;hashes=['R2151 original frozen new-fit-input 48899753979']
+              else:ts,hashes=P.load_B(part-2);t=ts[0];geo=P.mixed_geom
+              levels=[radial_surface(part,lv,t,geo) for lv in range(2)]
+              o=Path('true-meridian-%d.json'%part);o.write_text(json.dumps(dict(t=t,inputs=hashes,levels=levels),allow_nan=False)+'\n')
+              print('TRUE_COMPLETE_MERIDIAN_SHA256',part,t,hashlib.sha256(o.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':main(int(sys.argv[1]))
           AFFINE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
           python -u affine.py "$PART"
       - uses: actions/upload-artifact@v4
         with:
-          name: physical-axis-lower-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/physical-axis-lower-*
+          name: true-meridian-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/true-meridian-*
