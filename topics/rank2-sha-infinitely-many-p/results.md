@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2503（Optimal inert Brandt pairs read the genuine ordinary central derivative at every finite precision）**。强普通处，任意 $a\ge n+1$ 两惯性辅助使旧点行列式为单位、Brandt 阶赋值为 $(a-t_r)_+$，兼读 $D_r\bmod r^n$。三枚仅靠旧点和局部 Artin 指定，二阶差分商给整个有限群环的 $I_C/I_V$。有限研究窗可共用。[完整证明](results/R2503-optimal-inert-brandt-pairs-read-the-genuine-ordinary-central-derivative-at-every-finite-precision.md)。
+
 - **R2502（All Witt depths of the full Heegner derivative on the same study-prime quaternion lattice）**。任意深 $m$、$p^m\mid q+1$，完整 Hilbert 一阶导数等于同格单一谐 theta 的基本系数除 $2(-d)^{L/2}$，不升 $p$ 水平。$2\le m\le p-2$ 取 $L=p^{m-1}-1$，一般取充分大 $p^M-1$。非零含非单位即原主部有限。[完整证明](results/R2502-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md)。
 
 - **R2501（One harmonic lift on the two local dual lattices reads inert and ramified full Heegner traces）**。取 R2498 的物理二阶导数定调和提升，同一权 $7/2$ 整级数在 $p$ 局部对偶格有整伴随 $p^{-1}U_p$。基本指标 $d,pd$ 分别读惰性、分歧辅助域的实际完整 Hilbert 导数，分歧公式为 $[T^{pd}]\Theta/p=(d/2)S_{pd}$，保第二位且不除类数。任一读数非零即原主部为零。[完整证明](results/R2501-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md)。
