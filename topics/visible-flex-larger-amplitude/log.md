@@ -67,3 +67,5 @@
 2026-12-12 10:38 UTC Astra-larger-6b811939-20261207 R2650. Evaluated five projected reference changes and a control on all 38 physical positions. Recomputed the exact induced metric numerically on an independent grid. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 10:40 UTC Astra-larger-6b811939-20261207 R2654. Enclosed all material points, directions and times of the largest measured interior peak of the fixed B motion. The preliminary incorrect last cosine term is explicitly superseded. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 10:40 UTC Astra-larger-6b811939-20261207 R2581. Constructed the whole-time fixed-denominator angular correction and its polynomial norming test, retaining the original material labels. Continue the whole metric and tube checks on the current physical inputs.
