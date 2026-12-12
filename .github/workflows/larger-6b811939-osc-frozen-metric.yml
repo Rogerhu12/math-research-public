@@ -262,7 +262,7 @@ jobs:
                           z(mx)*(z(mq)*xx+xq)+z(g1*fq)*px,qq+2*z(mq)*xq+z(mq*mq)*xx+z(g*fqq)*px),axis=1).reshape(shape+(6,3))
               def grid(self,x,q):return self(*np.meshgrid(x,q,indexing='ij'))
           def radial_basis(x,n):
-              knots=np.r_[[0.]*4,np.linspace(0,END,n-2)[1:-1],[S.X]*4];sp=BSpline(knots,np.eye(n),3,axis=0)
+              knots=np.r_[[0.]*4,np.linspace(0,END,n-2)[1:-1],[END]*4];sp=BSpline(knots,np.eye(n),3,axis=0)
               wd=.15;u=np.clip(x/wd,0.,1.);z=np.clip((END-x)/wd,0.,1.)
               f=lambda s:s**3*(10-15*s+6*s*s)
               df=lambda s:30*s*s*(1-s)**2
