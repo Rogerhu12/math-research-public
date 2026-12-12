@@ -222,3 +222,42 @@ Consequently, with \(\tau=\|\nu_1-\nu_0\|_{\dot H^{-1}(S^2)}\),
 Optimizing the integer \(d\) gives order \(\sqrt{AH\tau}\) at small \(\tau\) for fixed positive \(A,H\). A lower bound for the initial \(\rho_0\) converts this to relative error on one fixed initial metric. A certified finite load test requires temporal and spatial enclosures of the observed moments as well as the tail. Twenty sampled moments alone give only the lower part of the negative Sobolev norm.
 
 The area loads can be evaluated without approximating the world by flat triangles. The [Cartesian-jet evaluator](../scripts/r940_price_the_equal_area_t18_harmonic_loads_from_its_actual_cartesian_first_derivatives.py) integrates the true Gram tensor and area density on a common rectangular material grid, merges the coincident polar nodes, and solves both conforming bilinear mixed problems. It fits directly to the weights in the identity above after dividing by the physical area before taking its derivative. It checks the two-coordinate energy excess against the quadrature of the nonnegative squared Cauchy–Riemann defect. For arbitrary admissible trial coordinates the continuum identity follows from \(\int_Q dU\wedge dV=1\) with positive square orientation. Mixed boundary traces force the oriented boundary integral to one even for a folded trial map. An enclosure of the squared defect on the **true** world therefore bounds the energy error without cancellation between two quantities near two. Floating-point quadrature of that defect is an internal check until enclosed.
+
+
+## All-time control of the nonlinear loads of the actual time polynomial
+
+The T18 physical positions are degree eighteen in \(1-2t=\cos\theta\). Although its mixed harmonic coordinates involve inverting an elliptic operator and are not finite trigonometric polynomials, their normalized area loads have an explicit exponential time tail. This section concerns the original T18 positions and their positive area rescalings. The nine added sine fields alter this time dependence and require a new strip estimate.
+
+Use the static true square of the initial sphere. In its orthonormal frame the tensor \(I+H_\theta\) of the physical time \(\theta\), relative to \(G_0\), satisfies \(\|H_\theta\|\le e_0=2e/(1-e)\) with \(e=.000610\). Each matrix entry has time degree at most 36 on the whole real circle. For \(|\operatorname{Im}\theta|\le\eta\) the complex operator norm is therefore at most \(u=e_0\exp(36\eta)\) for \(H_\theta\). Apply the maximum principle to each scalar polynomial obtained by fixing two unit complex test vectors and multiplying the corresponding Laurent polynomial by the appropriate monomial. This works in every material frame with a common bound.
+
+Put \(v=2u+u^2\) and take \(v<1\). The determinant is in the complex disk of radius \(v\) about one. Take the square root positive on the real locus. The complex conductivity relative to the initial square obeys
+\[
+ C=\frac{I+\operatorname{cof}H}{\sqrt{\det(I+H)}},\qquad
+ \|C-I\|\le \delta=\frac{1+u}{\sqrt{1-v}}-1 .
+\]
+For \(\delta<1\), the mixed zero-trace Dirichlet forms are invertible by a single Neumann series in the initial energy space. Both complex square potentials are holomorphic in that space, and \(\|\nabla(U_\theta-U_0)\|_2,\|\nabla(V_\theta-V_0)\|_2\le s=\delta/(1-\delta)\). The initial potentials are the ordinary real square coordinates. Neither their Dirichlet data nor the space of zero-trace tests varies with time.
+
+For completeness, a square function \(h\) vanishing on its two Dirichlet sides satisfies \(\|h\|_p\le2\sqrt p\,\|\nabla h\|_2/\pi\) for \(p\ge2\). Extend it oddly through these sides and evenly through the other sides to the flat torus of side two and normalized area. The extension has mean zero. Hausdorff–Young and Cauchy–Schwarz with the gradient weights give the factor \(\big(\sum_{k\ne0}|k|^{-2p/(p-2)}\big)^{1/2-1/p}/\pi\); the \(p=2\) case uses Poincaré. The lattice square shells contain \(8j\) points of radius at least \(j\), giving a sum bounded by \(2p+4\). Applying the bound to each potential difference and expanding the hyperbolic cosine yields
+\[
+ \int_Q \exp\{\pi[n|U_\theta-U_0|+m|V_\theta-V_0|]\}
+ \le2\exp\{8(n+m)^2s^2\}.
+\]
+Indeed \((2j)!\ge j!\,j^j\). This absolute integrability also justifies holomorphic dependence of each cosine product integral by its locally uniformly convergent expansion in the energy-space functions. The initial area density in the square is at most \(4L_0^2 B_0^2\), where \(\lambda_0\le B_0\) is the initial true round density factor. The complex relative area multiplier has modulus at most \(\sqrt{1+v}\) and its real part is at least \(\sqrt{1-v}\), so the normalized total area denominator has no zero. Consequently each normalized load on the strip has modulus bounded by
+\[
+ M_{nm}=\frac{32L_0^2 B_0^2}{A_0}
+          \sqrt{\frac{1+v}{1-v}}\,\exp\{8(n+m)^2s^2\}.
+\]
+
+Here all constants can be priced without an accurate prior computation of the initial chart. The physical cap bound above gives \(B_0^2<\exp(68)\) for \(R=.29902,\ A_0<23.548647\). To check, put \(x=a/(2\pi R^2)\) in that bound. From 0 to 1 the Bol expression gives an integral at most \(\log 2\). The upper integration limit is less than 21. On the five ranges with endpoints \(1,2,4,7,11,21\), bound \(\min(\pi,\operatorname{arcosh}(1+x))\) below by \(1.30,1.75,2.28,2.75,\pi\) and drop the negative integrand term. The remaining integral is less than \(67.10-\log2\). The initial prefactor \(A_0/(8\pi)<1\). For \(\eta=.0838\), these bounds give \(u<.02494,\delta<.05184,s<.05468\) and \(M_{nm}<\exp(72)\) for all \(0\le m\le n\le5\).
+
+A bounded holomorphic strip function has Fourier coefficients bounded by \(M_{nm}e^{-|j|\eta}\). The exact T18 exchange of the two vertical axes sends the square coordinates to \((V,U)\) up to the natural three mirrors. Hence \(R_{nm}(\pi-\theta)=R_{mn}(\theta)=(-1)^{n+m}R_{nm}(\theta)\); \(R_{nm}(-\theta)=R_{nm}(\theta)\) follows from the physical time polynomial. Exactly 649 equally spaced values on \([0,\pi/2]\) therefore fill a 2,592-point circle including the shared endpoints. Use the kernel
+\[
+ V=\frac{1395F_{1395}-1190F_{1190}}{1395-1190}
+\]
+where \(F_j\) is the normalized Fejér kernel with multipliers \((1-|k|/j)_+\). The discrete convolution has norm at most \(2585/205<12.61\) at every real angle, since both nonnegative Fejér kernels have discrete mass one at any shift. It reproduces every Fourier mode through 1190 since \(1190+1395<2592\). If each measured load at the 649 physical times has absolute error at most \(b\), the reconstructed continuous trace has uniform error at most
+\[
+ 12.61\, b+
+ (1+2585/205)\frac{2\exp(72-1191\cdot.0838)}{1-\exp(-.0838)}
+ < 12.61\,b+2.9\cdot10^{-10}.
+\]
+This is a sampling theorem for the *true normalized harmonic loads*. It does not use the previously sampled areas or mirror perimeters as harmonic data. An independently bounded \(B_0\) can substantially reduce the required number of harmonic solves. For the JT54 raw cubic movie the same strip argument applies separately to every physical cubic span after writing its local parameter as \((1-\cos\theta)/2\). The relative Gram degree is then six, and the corresponding \(e=.000457\) and its own initial chart must be used.
