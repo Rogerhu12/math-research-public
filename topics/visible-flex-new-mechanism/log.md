@@ -343,3 +343,5 @@
 - 2026-12-12 11:28:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 原五次、首批实盘日志及开口分卷。两符号峰检验与实际118弦同列，续十七姿全域及曲腰双帽的固定同靶步骤。
 
 - 2026-12-12 11:29:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十七闭球282 ppm](results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) 新中面同g，12918136叶过，D₀<2.986404、管≥.298648、末腰差>.89673294540。五次补隙独网255.72 ppm但两隙焦失守，续密时及三次全域。
+
+- 2026-12-12 11:33:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [余两环有限方向真降](results/R940-finite-direction-descent-on-both-remaining-annuli-of-one-thick-motion-with-exact-collars.md) 实腰带及双盘精确保留，自由环单径多项式化后固定g。若正误平台，递增有限搜索必失几何余、空间时间紧性或Gram统一径解析界之一。待证明控制。
