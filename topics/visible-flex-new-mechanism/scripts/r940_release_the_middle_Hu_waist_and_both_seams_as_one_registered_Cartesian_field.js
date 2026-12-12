@@ -21,13 +21,18 @@ function huRegisteredGaugeAt(base,registration,options,s,v,t,initial,bernstein){
  return {J:g.J,vs,vz,vss:-(wss+2*wsv*vs+wvv*vs*vs)/wv,vsz:-(wsv+wvv*vs)/(wv*wv*g.H),vzz:-wvv/(wv**3*g.H**2)-g.H1/(wv*g.H**3)};
 }
 function composeHuGaugeJet(row,g){const [p,s,v,ss,sv,vv]=row;return [p,s+g.vs*v,g.vz*v,ss+2*g.vs*sv+g.vs*g.vs*vv+g.vss*v,g.vz*(sv+g.vs*vv)+g.vsz*v,g.vz*g.vz*vv+g.vzz*v];}
-function prepareHuWaistRelease(base,balanced,open,build,evaluate,bernstein,initial,seed,ns,nv,span,times,nx,ny,phase){
+function prepareHuWaistRelease(base,balanced,open,build,evaluate,bernstein,initial,seed,ns,nv,span,times,nx,ny,phase,retained=[]){
  const ss=Array.from({length:nx},(_,i)=>.8*(i+phase)/nx-.4);ss.push(-.4,0,.4);
  const vs=Array.from({length:ny},(_,i)=>base.period*(i+phase)/ny);for(const u of [0,.15,.3,.46,.5,.7,.85,seed.options.cut,1])vs.push(base.straight+base.bend*u,base.period-base.bend*u);vs.push(base.straight/2,base.straight+base.bend+base.straight/2);
  const physical=vs.flatMap(v=>ss.map(s=>({s,v,b:huWaistBasis(base,s,v,ns,nv,span,bernstein)})));
- const sheets=times.map(t=>{const F=evaluate(base,balanced,open,build,seed,t),frames=vs.map(v=>F.at(v));return {t,alpha:[t,4*t*(1-t)],pts:physical.map((x,i)=>{
+ for(const [s,v] of retained){
+  if(!(s>=-.4&&s<=.4&&v>=0&&v<=base.period))throw Error('invalid material contact');
+  if(!physical.some(p=>p.s===s&&p.v===v))physical.push({s,v,b:huWaistBasis(base,s,v,ns,nv,span,bernstein)});
+ }
+ const sheets=times.map(t=>{const F=evaluate(base,balanced,open,build,seed,t),frames=new Map();return {t,alpha:[t,4*t*(1-t)],pts:physical.map(x=>{
   const {s,v,b}=x,g=huRegisteredGaugeAt(base,seed.registration,seed.options,s,v,t,initial,bernstein);
-  const physicalJet=frames[Math.floor(i/ss.length)].at(s),coords=[0,1,2].map(j=>composeHuGaugeJet(physicalJet.map(r=>r[j]),g));
+  if(!frames.has(v))frames.set(v,F.at(v));
+  const physicalJet=frames.get(v).at(s),coords=[0,1,2].map(j=>composeHuGaugeJet(physicalJet.map(r=>r[j]),g));
   const convert=a=>{if(!a)return null;const out=new Float64Array(a.length);for(let i=0;i<a.length;i+=6)out.set(composeHuGaugeJet(a.subarray(i,i+6),g),i);return out;};
   return {s,v,side:1,J:g.J,orig:physicalJet.map((r,i)=>coords.map(z=>z[i])),b:convert(b?.mid),bEnd:convert(b?.end)};
  })};});
@@ -54,17 +59,25 @@ if(require.main===module){
  const initial=G.modifyHuInitialSection(base,bal.make(0,22),...seed.initialShoulder);
  const build=G.buildHuClosedShoulderAverage(B.makeHuLongitudinalNearBuild(seed.near),initial,seed.initialShoulder);
  const ns=6,nv=17,span=.032+.985*base.bend,n=(ns+1)*(nv-5),rounds=Number(process.argv[3]||22);
- const cfg={trainTimes:[.15,.33,.5,.66,.84,1],checkTimes:[.24,.4,.57,.73,.92,1],nx:8,ny:42,gScale:.72,floor:.974,top:18,audit:true};
+ let cfg={trainTimes:[.15,.33,.5,.66,.84,1],checkTimes:[.24,.4,.57,.73,.92,1],nx:8,ny:42,gScale:.72,floor:.974,top:18,audit:true};
  if(!M.certifyMeridianJacobian(reg).positive)throw Error('nonpositive material meridian');
- const mesh=(times,nx,ny,phase)=>prepareHuWaistRelease(base,bal,open,build,J.evaluateHuCartesianFilm,J.bernsteinJets,initial,seed,ns,nv,span,times,nx,ny,phase);
+ const previous=process.argv[5]?JSON.parse(fs.readFileSync(process.argv[5],'utf8')):null,retained=[];
+ if(previous){
+  if(!previous.metric||!previous.geometry||previous.nd!==ns||previous.md!==nv||previous.span!==span)throw Error('complete whole-waist parent required');
+  cfg={...cfg,gScale:.79,top:24,trainTimes:[.15,.33,.5,2/3,5/6,1],checkTimes:[.24,.4,7/12,.73,.92,1]};
+  const feet=[[previous.metric.registered[2],previous.metric.registered[3]],[previous.geometry.focal[2],previous.geometry.focal[3]],[previous.geometry.ordinary[4],previous.geometry.ordinary[5]],[seed.metric.registered[2],seed.metric.registered[3]]];
+  for(const [s,v] of feet)for(const [ds,dv] of [[0,0],[.025,0],[-.025,0],[0,.012],[0,-.012],[.018,.009],[-.018,-.009]]){
+   const x=Math.max(-.4,Math.min(.4,s+ds));if(!retained.some(z=>z[0]===x&&z[1]===v+dv))retained.push([x,v+dv]);}
+ }
+ const mesh=(times,nx,ny,phase)=>prepareHuWaistRelease(base,bal,open,build,J.evaluateHuCartesianFilm,J.bernsteinJets,initial,seed,ns,nv,span,times,nx,ny,phase,retained);
  let result;
- if(process.argv[4]){
+ if(process.argv[4]&&process.argv[4]!=='-'){
   result=JSON.parse(fs.readFileSync(process.argv[4],'utf8'));
   if(result.nd!==ns||result.md!==nv||result.span!==span)throw Error('wrong waist basis');
  }else{
   const tr=mesh(cfg.trainTimes,cfg.nx,cfg.ny,.374),te=mesh(cfg.checkTimes,cfg.nx+2,cfg.ny+4,.698),zero=Array(3*n).fill(0);
-  result=S.advanceHuPhysicalMovie(K(base,bal,null,{diagonalFloor:.02}),tr,te,{x:zero},rounds,cfg,zero);
-  Object.assign(result,{nd:ns,md:nv,span,cfg});
+  result=S.advanceHuPhysicalMovie(K(base,bal,null,{diagonalFloor:.02}),tr,te,previous||{x:zero},rounds,cfg,previous?previous.mid:zero);
+  Object.assign(result,{nd:ns,md:nv,span,cfg,retained});
  }
  const evaluate=(a,b,c,d,e,t)=>evaluateHuWaistReleasedFilm(a,b,c,d,e,result,t,J.bernsteinJets,J.evaluateHuCartesianFilm);
  result.metric=G.independentlyPriceChangedHuMetric(base,bal,open,build,seed,reg,initial,J.bernsteinJets,evaluate,13,145,15);
