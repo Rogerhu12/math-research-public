@@ -41,7 +41,7 @@ def restore(options, folder):
     for X,Y in zip(nodes,nodes[1:]):
         jets=[[Poly([v,w-v]) for v,w in zip(a,q)] for a,q in zip(X[:2],Y[:2])]
         g,h,k=[v-w for v,w in zip(gram(jets),W)]
-        aa=g/W[0];ab=(h/d-c*aa)/b;bb=(k-2*c*b*ab-c*c*aa)/(b*b)
+        aa=g*(1/W[0]);ab=(h*(1/d)-aa*c)*(1/b);bb=(k-ab*(2*c*b)-aa*(c*c))*(1/(b*b))
         signals.append((500*(aa-bb),1000*ab))
     ticks=[A(i)/cfg['den'] for i in cfg['breakpoints']]
     ticks+= [1-v for v in ticks[-2::-1]]
