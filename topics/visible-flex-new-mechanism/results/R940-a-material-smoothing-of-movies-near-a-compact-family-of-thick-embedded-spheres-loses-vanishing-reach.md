@@ -78,3 +78,24 @@ and \(|N_Y-N_X|\le\sqrt2\delta\) give
 Use the first estimate up to \(\ell=R\sqrt{6\delta}\) and the second beyond it. The weighted old squared chords equal the new squared chord plus \(a|\Delta Y-\Delta X|^2\). Its excess is at most \(a\delta^2\ell^2\). Hence the two ordered normal inequalities yield the displayed reach bound. At the endpoint times the original bound applies directly. When \(\delta=0\), the maps differ by a translation on the connected domain and the conclusion is exact.
 
 The identity for the two endpoint Grams extends to arbitrary input maps by replacing \(g\) with their weighted mean. The stated \(\delta^{3/2}\) reach estimate uses the common Levi-Civita connection when expressing \(B_X,B_Y\) as integrated *normal* accelerations. Two measured small metric residuals alone do not verify that premise.
+
+## A quadratic interpolation budget from physical position two-jets
+
+For two arbitrary \(C^2\) embeddings \(X,Y\) of the same closed material surface with fixed smooth metric \(g\), suppose each has reach at least \(R\), and all singular values of their differentials relative to \(g\) belong to \([\alpha,\beta]\). Record
+\[
+ d=\|dY-dX\|,\quad b=\|\nabla_g^2(Y-X)\|,\quad
+ H=\max(\|\nabla_g^2X\|,\|\nabla_g^2Y\|).
+\]
+Use uniform operator norms. Set \(c=\min(2\alpha/\pi,2R/\operatorname{diam}_g M)\), \(\ell_*=\alpha-d/2\), and \(K_N=\ell_*^{-2}+6\beta^2\ell_*^{-4}\). Assume \(d<\alpha\) and \(c>m d\). With \(a,m,Z\) as above one has
+\[
+ \frac1{\operatorname{reach} Z(M)}
+ \le \frac1R+
+ \frac{a}{(c-md)^2}\left(\frac{d^2}R+K_N H d^2+\frac{\sqrt2}{\alpha}db\right).
+\]
+It is enough to bound the endpoint jets and their differences on space. If both differences are \(O(\Delta t)\), the loss is \(O(\Delta t^2)\) throughout the entire new chord. Its exact Gram matrix is \((1-s)G_X+sG_Y-a(dY-dX)^T(dY-dX)\).
+
+For the proof, take the same \(g\)-geodesic as above. The two remainders \(B_i\) have norm at most \(H\ell^2/2\) and their difference at most \(b\ell^2/2\), by covariant integration of the two actual material jets. The old chord-arc bound and the lower stretch \(\alpha\) give the secant constant \(c\) even though the old induced metrics may differ. The two foot normals differ by at most \(\sqrt2 d/\alpha\), using tangent projection and continuation without rank loss. To compare the averaged unit normals with the unit normal of the averaged tangent map, write \(V(s)\) for the cross product of its columns in a \(g\)-orthonormal frame. The least singular value of that map is at least \(\ell_*\), by comparison with the nearer endpoint. Consequently
+\[
+ |V|\ge\ell_*^2,\quad |V'|\le2\beta d,\quad |V''|\le2d^2 .
+\]
+For \(N=V/|V|\) and tangent projection \(\Pi\), \(N''=\Pi V''/|V|-2(N\cdot V')N'/|V|-|N'|^2N\). This gives \(|N''|\le2K_N d^2\) and hence \(|N(s)-\bar N|\le aK_Nd^2\). Insert these bounds into the same covariance identity for \(E\), add the exact old chord variance, and divide by \(|\Delta Z|^2\ge(c-md)^2\ell^2\). This proves the two ordered ball inequalities. The companion bound in the previous section uses exact isometry and requires no \(b\).
