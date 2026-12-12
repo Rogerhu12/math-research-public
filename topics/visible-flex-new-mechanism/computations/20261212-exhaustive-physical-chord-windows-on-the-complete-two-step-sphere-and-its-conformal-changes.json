@@ -1,0 +1,19 @@
+{
+  "order": 64,
+  "measure_order": 32,
+  "search_level": 3,
+  "verify_level": 4,
+  "azimuths": 8,
+  "amplitude": [
+    0.008,
+    0.025,
+    0.047
+  ],
+  "conditional_radius": 0.70537,
+  "cover_slack": [
+    0,
+    0.04,
+    0.1,
+    0.18
+  ]
+}
