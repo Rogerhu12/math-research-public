@@ -429,3 +429,5 @@
 - 2026-12-12 01:05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。 实盘验证入口接原冻结盘父系及2848 ppm参数。
 
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 以九个物理型面自己的剩余角时胞封完全法管，连同该物已证两签、去标与双积分。[完整九剖面球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#complete-normal-tube-of-the-nine-profile-hersch-sphere)。
+
+- 2026-12-12 01:11:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：581910490efdcd12c4e9d0b3364a2a9370d6c062。
+最近已读公开根与本题 README 的提交：a2da74c9a10e8f8fbaaffc1eff153d17939a95ea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。
 
-[掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。
+[整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。
 
 [固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。
 
