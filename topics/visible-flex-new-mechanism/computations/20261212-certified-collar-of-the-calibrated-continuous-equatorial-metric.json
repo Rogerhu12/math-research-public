@@ -1,53 +1,36 @@
 {
-  "precision": 192,
+  "precision": 160,
   "angular_order": 17,
   "quadrant": 192,
-  "joint_time_sections": {
-    "radial_add": [
-      0.004,
-      0.014,
-      0.025,
-      0.033,
-      0.044,
-      0.051,
-      0.063,
-      0.071,
-      0.082,
-      0.087,
-      0.096,
-      0.104,
-      0.116,
-      0.125,
-      0.144,
-      0.169,
-      0.192,
-      0.222,
-      0.297,
-      0.356,
-      0.62,
-      0.936,
-      0.991
+  "radial_splits": 4,
+  "calibration_archive": {
+    "id": 16610932007,
+    "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
+  },
+  "priced_constrained_archive": {
+    "id": 16617426580,
+    "zip": "d5a6167a7b19bc701ffdcda4111b9c51328c95c34fc1be891235970885ea405f"
+  },
+  "constrained_focal_boxes": {
+    "angle_panels": [
+      50,
+      51
     ],
-    "angular": 60,
-    "extra_width": ".00003",
-    "correction": {
-      "id": 16619300918,
-      "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
-      "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
-    },
-    "physical_integrals": {
-      "temporal_subdivisions": 6,
-      "spatial": [
-        [
-          4,
-          120
-        ],
-        [
-          7,
-          240
-        ]
-      ],
-      "gauge_radius": ".298832"
-    }
+    "radial_spans": [
+      19,
+      20
+    ],
+    "chords": [
+      0,
+      59
+    ],
+    "radius": ".298721",
+    "depth": [
+      8,
+      3,
+      4
+    ],
+    "visit_limit": 150000,
+    "first_failure": true
   }
 }
