@@ -27,3 +27,5 @@
 - [R2345](results/R2345-continuous-selection-of-the-new-spline-positions-on-the-whole-fixed-time-interval.md) 507 钟连续位置选择从 1.46836204 降至 1.35806787 ppb。三层新场在新峰 7/512 均取零。
 
 - [R2226](results/R2226-full-time-local-openness-of-any-finite-gram-moment-map.md) 固定任意有限个有界密度的 Gram 矩，可实现任意充分小的连续改变量，空间 C² 代价为其平方根阶。R2151 可全时同率收缩这些矩并保持管厚和标点邻域。
+
+- [R2251](results/R2251-frozen-physical-plane-controls-and-the-former-simplex-contacts.md) 33 钟实际位移控制的第三层峰值 1.333037473 ppb，旧三点有向加权应变降到 .863668873 ppb。第四层在旧检验上再降而全格反升。
