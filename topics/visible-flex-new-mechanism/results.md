@@ -441,3 +441,5 @@
 - R940 已证明 [异号面积部分互斥](results/R940-opposite-signs-cannot-both-carry-area-density-at-a-focal-pressure-point.md) 用更疏频选择同峰，若双号密度在正面积重合，长尺度块上Codazzi给整方格小协变导，与非零曲率对易矛盾。奇异双号另论。
 
 - R940 已证明 [面积点也反求受力方向](results/R940-focal-direction-concentration-at-area-points-and-roundness-from-one-sided-measure-comparison.md) 纵使焦压无面积密度，疏频尺度归一压力也集中到真极线。任一号在开片被另一号有限倍支配即整片为球。
+
+- R940 已证明 [每个非球片必付换号代价](results/R940-a-necessary-divergence-law-for-switching-the-pressure-sign-on-every-nonround-patch.md) 设f=面积压力密度×(k²+K)，局部1/(f√log(e+1/f))可积即球片。用跨号点对与整块二次焦亏。
