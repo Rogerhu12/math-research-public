@@ -1,4 +1,4 @@
-name: Enclose the efficiency of four ambient metric corrections through the complete fixed movement
+name: Refine the signed total mean curvature with a centered derivative enclosure on the complete initial sphere
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        part: [0,1,2,3,4,5,6,7]
+        part: [0,1,2,3]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -83,115 +83,98 @@ jobs:
           def total(a):
               return add(add((a[0][...,0],a[1][...,0]),(a[0][...,1],a[1][...,1])),(a[0][...,2],a[1][...,2]))
           def component(a,i):return a[0][:,i],a[1][:,i]
-          def price(l,h,chart,rlo,rhi):
-              s=1.418e-8
-              # R2236 encloses every calibrated diagonal entry within this interval.
-              lowp=lo(np.minimum(l*(1-s),l*(1+s)));upp=hi(np.maximum(h*(1-s),h*(1+s)))
-              p,u,v=[(lowp[:,i,:],upp[:,i,:]) for i in range(3)]
-              normal=cross(u,v);n2=total(sq(normal));amin=(.74390 if chart else .05187)*(1-3*s)
-              area=np.maximum(amin,lo(np.sqrt(np.maximum(0,n2[0])))),hi(np.sqrt(n2[1]))
-              assert np.all(area[0]>0)
-              den=inv(area);n=prod(normal,(den[0][:,None],den[1][:,None]));out=[*area]
-              for w in widths:
-                  sig=(lo(w*w),hi(w*w));F=[];G=[]
-                  for k in range(3):
-                      q=component(p,k);q2=sq(q)
-                      # z/(w²+z) is monotone. The derivative in the signed coordinate changes monotonicity only at +/- w/sqrt(3).
-                      f=(lo(q2[0]/hi(q2[0]+sig[1])),hi(q2[1]/lo(q2[1]+sig[0])))
-                      def derivative(y):
-                          y=(y,y);d=inv(add(sq(y),sig));return prod(prod(prod((2.,2.),sig),y),sq(d))
-                      d0,d1=derivative(q[0]),derivative(q[1]);crit=w/np.sqrt(3.)
-                      mag=hi(9/(8*np.sqrt(3.)*w)*(1+1e-14))
-                      elo=np.minimum(d0[0],d1[0]);ehi=np.maximum(d0[1],d1[1])
-                      elo=np.where((q[0]<=-crit+1e-14)&(q[1]>=-crit-1e-14),np.minimum(elo,-mag),elo)
-                      ehi=np.where((q[0]<=crit+1e-14)&(q[1]>=crit-1e-14),np.maximum(ehi,mag),ehi)
-                      F.append(f);G.append((elo,ehi))
-                  beta=prod(prod(F[0],F[1]),F[2])
-                  gg=[prod(G[k],prod(F[(k+1)%3],F[(k+2)%3])) for k in range(3)]
-                  g=tuple(np.stack([v[t] for v in gg],axis=-1) for t in (0,1))
-                  pg=prod(prod((2.,2.),beta),sub((3.,3.),add(add(F[0],F[1]),F[2])))
-                  pt=sub(pg,prod(dot(p,n),dot(g,n)))
-                  # Same tangential pairing computed from the unnormalized normal as a second outward bound.
-                  pg2=prod(dot(cross(p,normal),cross(g,normal)),sq(den))
-                  denom=add(prod((2.,2.),beta),(np.maximum(pt[0],pg2[0]),np.minimum(pt[1],pg2[1])))
-                  assert np.all(denom[0]<=denom[1]);out.extend(prod(denom,area))
-                  # Norm of the full derivative of the relative Gram at parameter zero bounded on this cell.
-                  pn=hi(np.sqrt(total(sq(p))[1]));gn=hi(np.sqrt(total(sq(g))[1]))
-                  full=hi(hi(2*beta[1]+np.maximum(abs(pg[0]),abs(pg[1])))+hi(pn*gn))
-                  out.extend((np.zeros_like(full),full))
-              return np.column_stack(out)
+          def signed(l,h,side):
+              def vec(a):return a[0][:,None],a[1][:,None]
+              def scale(a,v):return prod(vec(a),v)
+              def twice(a):return prod((2.,2.),a)
+              def core(l,h):
+                  u,v,a,b,c=[(l[:,j],h[:,j]) for j in range(5)]
+                  n=cross(u,v);z=total(sq(n));E,G,F=total(sq(u)),total(sq(v)),dot(u,v)
+                  L,M,N=dot(n,a),dot(n,b),dot(n,c)
+                  valid=z[0]>1e-14;D=np.maximum(z[0],1e-14),z[1];den=inv(twice(D))
+                  num=sub(add(prod(G,L),prod(E,N)),twice(prod(F,M)))
+                  I=prod(num,den)
+                  return I,valid,(u,v,a,b,c,n,D,den,E,F,G,L,M,N)
+              I,valid,r=core(l,h);u,v,a,b,c,n,D,den,E,F,G,L,M,N=r
+              # The differential is evaluated on the whole rectangular hull, not only at realized surface jets.
+              Z=sub(add(scale(G,a),scale(E,c)),scale(twice(F),b))
+              Z=sub(Z,scale(prod((4.,4.),I),n))
+              gu=scale(den,add(cross(v,Z),sub(scale(twice(N),u),scale(twice(M),v))))
+              gv=scale(den,add(cross(Z,u),sub(scale(twice(L),v),scale(twice(M),u))))
+              grad=[gu,gv,scale(prod(den,G),n),scale(prod(den,prod((-2.,-2.),F)),n),scale(prod(den,E),n)]
+              center=(l+h)/2;ii,_,_=core(center,center);rad=hi(np.maximum(abs(center-l),abs(h-center)))
+              loss=np.zeros(len(l))
+              for k,g in enumerate(grad):
+                  err=hi(rad[:,k]*np.maximum(abs(g[0]),abs(g[1])))
+                  loss=hi(loss+hi(hi(err[:,0]+err[:,1])+err[:,2]))
+              y=total(sq(n));aa=np.maximum(lo(np.sqrt(np.maximum(0,y[0]))),.74390 if side else .05187),hi(np.sqrt(y[1]))
+              H=np.maximum(np.where(valid,np.maximum(I[0],lo(ii[0]-loss)),-np.inf),-3.023*aa[1]-1e-12),np.minimum(np.where(valid,np.minimum(I[1],hi(ii[1]+loss)),np.inf),3.023*aa[1]+1e-12)
+              assert np.all(H[0]<=H[1])
+              if side:H=-H[1],-H[0]
+              return np.stack((aa[0],aa[1],H[0],H[1]),axis=1)
           def run(shard):
-              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);wa=np.array([a[0] for a in angles]);f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
-              am=[matrices(v,2) for v in wa];tm=[matrices(v,2) for v in wt];out=[];keys=[]
-              for side,(r,body) in enumerate(((x,U),(y,V))):
-                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:cor=v['bounds'].copy()
-                  for j in range(shard,len(r)-1,8):
-                      for t in range(3):
-                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr);rm=matrices(wr,2);A=np.empty((12,26,51,nr,3,3))
-                          for c in range(3):
-                              for k in range(3):
-                                  tab=g if (c==1)^(k in (2,4)) else f
-                                  A[:,:,:,:,k,c]=(a[:,:,k,c]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
-                          assert np.max(abs(A))<100 and np.min(wt[t])*np.min(wa)*min(wr)>1.e-12
-                          for q in range(12):
-                              ar=A[q].reshape(26,51,nr,9)
-                              for ia,M in enumerate(am[q]):
-                                  B=np.einsum('ij,tjrs->tirs',M,ar,optimize=True)
-                                  for ir,R in enumerate(rm):
-                                      C=np.einsum('ij,tqjs->tqis',R,B,optimize=True)
-                                      l=C.min(axis=(1,2));h=C.max(axis=(1,2))
-                                      raw=[]
-                                      for u,P in enumerate(tm[t]):
-                                          raw.append((4*t+u,u,(P@l).min(axis=0),(P@h).max(axis=0)))
-                                      if t==0:raw.append((-1,0,l[0],h[0]))
-                                      if t==2:raw.append((12,3,l[-1],h[-1]))
-                                      ls=[];hs=[]
-                                      for it,u,ll,hh in raw:
-                                          ll=ll.reshape(3,3).copy();hh=hh.reshape(3,3).copy()
-                                          # R2245 common old Cartesian control allowance is 5.2e-8; enlarge for every positive matrix contraction.
-                                          ll-=8.e-8;hh+=8.e-8
-                                          # R2151 all-time all-material Euclidean displacement from R2118.
-                                          ll[0]-=.000670496;hh[0]+=.000670496
-                                          ll[1:]=lo(ll[1:]+cor[0,4*t+u,j,q,:2]);hh[1:]=hi(hh[1:]+cor[1,4*t+u,j,q,:2])
-                                          ls.append(ll);hs.append(hh);keys.append([side,j,ir,q,ia,it])
-                                      out.extend(price(np.array(ls),np.array(hs),side,lo(r[j]),hi(r[j+1])))
-                      if j%24==shard:print('GAUSS_RADIAL',shard,side,j,len(out),flush=True)
-              K=np.array(keys,dtype=np.int16);v=np.array(out);assert len(K)==len(v) and np.isfinite(v).all()
+              import math
               from flint import arb,ctx
               ctx.prec=192
-              def exact(v):
-                  a,b=float(v).as_integer_ratio();return arb(a)/b
-              def weights(key):
-                  side,j,ir,q,ia,it=map(int,key);rv=y if side else x
-                  a0,b0=exact(rv[j]),exact(rv[j+1]);h=(b0-a0)/4
-                  a,b=a0+ir*h,a0+(ir+1)*h
-                  rad=(b*b-a*a)/2 if side else b-a
-                  left=arb(4*q+ia)/48;right=arb(4*q+ia+1)/48
-                  weight=16*rad*(right.atan()-left.atan())
-                  return [lo(float(weight.lower())*(1-1e-13)),hi(float(weight.upper())*(1+1e-13))]
-              unique={tuple(k[:5]):weights(k) for k in K[::1] if k[-1]==0}
-              wt=np.array([unique[tuple(k[:5])] for k in K]);rows=[]
-              for it in [-1]+list(range(12))+[12]:
-                  mask=K[:,-1]==it;vv=v[mask];ww=wt[mask];bounds=[]
-                  for j in range(vv.shape[1]//2):
-                      if j and j%2==0:
-                          bounds.append([0.,float(vv[:,2*j+1].max())]);continue
-                      a=prod(tuple(ww.T),(vv[:,2*j],vv[:,2*j+1]))
-                      bounds.append([float(a[0].sum()-3e-11*abs(a[0]).sum()-1e-12),
-                                     float(a[1].sum()+3e-11*abs(a[1]).sum()+1e-12)])
-                  rows.append(dict(time=it,area=bounds[0],response=bounds[1::2],gram_slope=bounds[2::2],cells=int(mask.sum())))
-              st='sharp-area-response-%d'%shard;path=Path(st+'.json')
-              path.write_text(json.dumps(dict(widths=widths,rows=rows),separators=(',',':'))+'\n')
-              print('AREA_PATCH',shard,json.dumps(rows),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+              def ex(a):
+                  x,y=float(a).as_integer_ratio();return arb(x)/y
+              x,y,U,V,wt,seam=H.loadbody();assert seam[0]<0
+              angle=H.angles(12);aw=np.array([v[0] for v in angle]);f,g=[np.vstack([a[1][i] for a in angle]) for i in range(2)]
+              # Check both full refinements on the same finite controls and multiply the signed density by exact angular weights.
+              rows=[]
+              for ad,rd in ((4,3),(5,4)):
+                  nt=2**ad;nr=2**rd
+                  am=np.array([matrices(v,ad) for v in aw]);av=[]
+                  for q in range(12):
+                      v=[]
+                      for j in range(nt):
+                          l=arb(nt*q+j)/(12*nt);r=arb(nt*q+j+1)/(12*nt)
+                          dt=16*(r.atan()-l.atan())
+                          v.append([lo(float(dt.lower())*(1-1e-13)),hi(float(dt.upper())*(1+1e-13))])
+                      av.append(v)
+                  av=np.array(av);summ=[];count=0
+                  for side,(r,body) in enumerate(((x,U),(y,V))):
+                      with np.load('correction%d.npz'%side,allow_pickle=False) as z:cor=z['bounds'].copy()
+                      for j in range(shard,len(r)-1,4):
+                          ax,wr=H.finite_radial(r,body[0],j,side,V[0],seam);a=ax[0];ns=len(wr);rm=np.array(matrices(wr,rd))
+                          tab=np.empty((12,51,ns,5,3))
+                          for c in range(3):
+                              for k in range(1,6):
+                                  v=g if (c==1)^(k in (2,4)) else f
+                                  tab[:,:,:,k-1,c]=(a[:,k,c]@v.T).reshape(ns,12,51).transpose(1,2,0)
+                          assert np.max(abs(tab))<100
+                          left=ex(r[j]);dh=(ex(r[j+1])-left)/nr
+                          rad=[]
+                          for u in range(nr):
+                              l=left+u*dh;h=l+dh;z=(h*h-l*l)/2 if side else dh
+                              rad.append([lo(float(z.lower())*(1-1e-13)),hi(float(z.upper())*(1+1e-13))])
+                          rad=np.array(rad);rr=[]
+                          for q in range(12):
+                              B=np.einsum('zij,jrs->zirs',am[q],tab[q].reshape(51,ns,15),optimize=True)
+                              for aj,b in enumerate(B):
+                                  T=np.einsum('wkj,ijs->wiks',rm,b,optimize=True)
+                                  low=lo(T.min(axis=(1,2)).reshape(-1,5,3)-8e-8+cor[0,0,j,q])
+                                  hig=hi(T.max(axis=(1,2)).reshape(-1,5,3)+8e-8+cor[1,0,j,q])
+                                  vals=signed(low,hig,side);ww=prod(tuple(rad.T),tuple(av[q,aj]))
+                                  block=[]
+                                  for k in range(2):
+                                      z=prod(ww,(vals[:,2*k],vals[:,2*k+1]));block.extend([math.fsum(z[0])-1e-14,math.fsum(z[1])+1e-14])
+                                  rr.append(block);count+=len(vals)
+                          summ.append([math.fsum(k) for k in zip(*rr)])
+                  vals=[math.fsum(k)+(-1 if j%2==0 else 1)*2e-9 for j,k in enumerate(zip(*summ))]
+                  rows.append(dict(angular=nt,radial=nr,cells=count,area=vals[:2],total_mean_curvature=vals[2:]))
+                  print('NATIVE_MEAN_PART',shard,rows[-1],flush=True)
+              p=Path('taylor-native-mean-%d.json'%shard);p.write_text(json.dumps(rows,separators=(',',':'))+'\n')
+              print('NATIVE_MEAN_DIGEST',shard,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           GAUSS
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
           python -u parallel.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: sharp-area-response-${{ matrix.part }}
+          name: taylor-native-mean-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/sharp-area-response-*.json
+            ${{ runner.temp }}/data/taylor-native-mean-*.json
             ${{ runner.temp }}/data/parallel.py
   reduce:
     needs: science
@@ -199,27 +182,25 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with:
-          pattern: sharp-area-response-*
-          path: parts
-      - name: Sum the physical areas and the four signed area variations over the complete sphere
+          pattern: taylor-native-mean-*
+          path: results
+      - name: Price the complete-time gap using the rational variation theorem
         run: |
           python - <<'REDUCE'
-          from pathlib import Path
           import json,math,hashlib
-          files=sorted(Path('parts').rglob('sharp-area-response-*.json'));assert len(files)==8
-          parts=[json.loads(f.read_text()) for f in files];rows=[]
-          for k in range(14):
-              jj=[p['rows'][k] for p in parts];t=jj[0]['time'];assert all(j['time']==t for j in jj)
-              area=[math.fsum(j['area'][h] for j in jj)+[-1e-10,1e-10][h] for h in (0,1)]
-              fr=[]
-              for i in range(4):
-                  a=[math.fsum(j['response'][i][h] for j in jj)+[-1e-9,1e-9][h] for h in (0,1)]
-                  fr.append([min(z/w for z in a for w in area)-1e-11,max(z/w for z in a for w in area)+1e-11])
-              rows.append(dict(slab=t,area=area,normalized=fr,gram_slope=[max(j['gram_slope'][i][1] for j in jj) for i in range(4)]))
-          out=Path('sharp-area-locked-mirrors.json');out.write_text(json.dumps(dict(widths=parts[0]['widths'],rows=rows),separators=(',',':'))+'\n')
-          print('WHOLE_AREA_RESPONSE',json.dumps(rows),hashlib.sha256(out.read_bytes()).hexdigest())
+          from pathlib import Path
+          paths=sorted(Path('results').rglob('taylor-native-mean-*.json'));assert len(paths)==4
+          j=[json.loads(p.read_text()) for p in paths];out=[]
+          for i in range(2):
+              A=[math.fsum(k[i]['area'][l] for k in j)+(-1 if l==0 else 1)*1e-9 for l in range(2)]
+              I=[math.fsum(k[i]['total_mean_curvature'][l] for k in j)+(-1 if l==0 else 1)*1e-9 for l in range(2)]
+              ia=0. if I[0]*I[1]<=0 else min(abs(v) for v in I)
+              d=7.400849e-9;lower=max(0.,ia-.000074*A[1])**2/((1+d)*A[1])-4*math.pi-1e-9
+              out.append(dict(initial_area=A,initial_total_mean=I,all_time_minkowski_gap_lower=lower))
+          p=Path('taylor-complete-minkowski-gap.json');p.write_text(json.dumps(out,separators=(',',':'))+'\n')
+          print('TOTAL_MEAN_GAP',json.dumps(out),hashlib.sha256(p.read_bytes()).hexdigest())
           REDUCE
       - uses: actions/upload-artifact@v4
         with:
-          name: whole-sharp-area-locked-mirrors
-          path: sharp-area-locked-mirrors.json
+          name: taylor-entire-time-total-mean-gap
+          path: taylor-complete-minkowski-gap.json
