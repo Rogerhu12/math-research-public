@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-cm-divisor-of-degree-one-and-nonvanishing-in-the-original-rational-support**](results/R2119-a-cm-divisor-of-degree-one-and-nonvanishing-in-the-original-rational-support.md) 已证明。每个 p>37 的原曲线有支撑于 p 惰性极大序 CM 点的有理整系数一次除子。任意该域类数 h 的 CM 迹在基级有模 m/gcd(m,h) 的自由 Eisenstein 支撑。每个检出的主系列满足 L′(f,1)L(f⊗χ_K,1)≠0。因此基级秩下界在没有非 CM 有理点时也成立。
+
 - [**R2119-both-rational-cusp-signs-and-the-old-new-intersection-at-every-prime**](results/R2119-both-rational-cusp-signs-and-the-old-new-intersection-at-every-prime.md) 已证明。任意 r≥5 不等于 p，Y_r 的有理尖点子群去掉 2、3 后，负号为阶 e 和 p(r−1) 的两循环因子直和，正号为阶 gcd(e,(r+1)S) 的循环群。负号全在新对偶，正号与新对偶之交阶 gcd(e,r+1)。负号首因子过极化核恰损失 m。给出原点上两符号普通 Kummer 类。
 
 - [**R2119-the-exact-local-kummer-class-of-every-original-isogeny-path**](results/R2119-the-exact-local-kummer-class-of-every-original-isogeny-path.md) 已证明。原有理标记出发的任意不同度数、任意长素于 p 同源路径，目标的任一零次组合 Z 的局部 T₀ 恰为 p 的 −B∑nⱼlog Φ(Eⱼ)/Φ(E₀) 次幂。模 m 次幂给出原 Jacobian 有理尖点生成元的普通 Kummer 配对。每个 q≠p 的有理迹差都给 p^{36(q−1)log q}。
