@@ -456,3 +456,5 @@
 - R940 已证明 [一次四元数场刚性](results/R940-one-moving-conjugate-pole-pair-in-a-material-rotation-field-cannot-bend-a-closed-immersion.md) 时极点随材料变也只给刚动，含切轴与零轴。改用多极点或直接物理插值。限流后已恢复双仓工作。
 
 - [十步真实四次闭球已得完整所需法管](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#the-complete-requested-tube-on-the-ten-step-physical-sphere)。原66个剩余时间窗在251个实际时钟的连续包络下全部通过，全时reach≥D₀/10，两签、像差及正材料图严格；该物49钟张量误差仍为.30408004。
+
+- [Hu 双帽的水平弦修正与开盘替换](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#copying-whole-terminal-support-disks-into-the-initial-hu-surface)在独立网将所需法向面积从 .414119 降至 .369033，现有初帽正定材料量仍小于 .216463。[第五球两种整帽实际改形](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球两种整帽材料载荷的实际非零比较)中，镜带与柱弯的非零步均未改进原关联盘留下的共同谱和双侧厚度。
