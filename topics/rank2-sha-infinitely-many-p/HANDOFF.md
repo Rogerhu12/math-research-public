@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2611：First wild vanishing forces every nontrivial angular character in a fixed exterior unramified class group
-
-原一次野轨若零，固定分裂 $\ell\ge7$，$M=K(E[\lambda])$，$D/K$ 为导子 $p^2$ 次数 $p$ 原环类层。$\mathrm{Cl}_S(MD)/\ell$ 指定 CM 角包含 $C_p$ 整个增广表示，维至少 $p-1$，可令 $2,3,5,\ell,p$ 上所有处全分裂。充分大失败 $p$ 的相应不分歧 $\ell$ 塔无限。[完整证明](results/R2611-first-wild-vanishing-forces-every-nontrivial-angular-character-in-a-fixed-exterior-unramified-class-group.md)。
-
 ### R2612：The exact old Eisenstein function and its Robert smoothing in a nonzero two-source center
 
 对 $E_{225}$ 可直接取旧 $648$ 次 $G=B(1/x^3)$ 或其原 $(11)$ 平滑，保留完整 $90$ 标记，给两源中心精确阶。用单侧差消旧极点并主化两组留数。若两源均改为固定挠点，所有大 $p$ 的真实辅助积行全消。[完整证明](results/R2612-the-exact-old-eisenstein-function-and-its-robert-smoothing-in-a-nonzero-two-source-center.md)。
+
+### R2613：The entire real norm kernel at prime power depth and the index of one original inert orbit
+
+$p^m\mid q+1$，$q$ 检测固定伴点，原单源迹在各非平凡角色均非零时，实 $p^m$ 次域至有理域的整范数核 $V_m$ 点秩 $p^m-1$，整个通常主部有限。单 CM 槽上真迹轨道在饱和核的指数长度，恰等于所有次大 Pfaffian 的整商长度，均为 $\log_p|\Sha(V_m/\mathbf Q)[p^\infty]|$ 的一半，无分层归一误差。[完整证明](results/R2613-the-entire-real-norm-kernel-at-prime-power-depth-and-the-index-of-one-original-inert-orbit.md)。
