@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 017e62062b75f22f73c1cd09d3e98d87eea85c2f
+Latest README comparison: 5edde79487a42166b42e98f05a470abd8bd64422
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/6bcb2d5ebcf5c00266fd4e4d9b1c2df3a097d480/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -51,3 +51,5 @@ Latest README comparison: 017e62062b75f22f73c1cd09d3e98d87eea85c2f
 [R2304](results/R2304-whole-movie-geometric-descent-above-point1123779035-ppb-on-the-original-marked-sphere.md) R2151 原初面 393 钟真峰下降 >.1123779035 至 <2.8482766210 ppb，端点不变，整时 reach>.330655。
 
 [R3002](results/R3002-three-refinements-with-room-for-time-interpolation.md) 新共同初面在 31/48、1/3、17/48 三钟全方向整球真峰各由 >1/35 降至 <1/185、1/185、1/166 ppb。
+
+[R3006](results/R3006-whole-time-reach-of-the-rational-B-motion.md) B 初面 26 段的有理末档和十六次档，以及任意逐时连续凸组合，已证全时 reach>.3307。末档全时整球误差 <16.2 ppb，仍须联合加密。

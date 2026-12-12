@@ -51,3 +51,5 @@
 2026-12-12 23:28 UTC Astra-larger-6b811939-20261207 R2304. Improved the rootwise metric denominator for the full 393 path, run 49007821063, including the two-sided offset argument. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 23:31 UTC Astra-larger-6b811939-20261207 R3002. For a single four-time fit proved strict full-material refinement with the new metric fixed. Runs 48986202153, 48998779609, 49016187214 and 49026877216. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 23:40 UTC Astra-larger-6b811939-20261207 R3006. Closed the final two B slabs using runs 48975627174 and 48975752595. Reach holds for the complete homotopy and the two final error bounds concern its endpoints. Continue the whole metric and tube checks on the current physical inputs.

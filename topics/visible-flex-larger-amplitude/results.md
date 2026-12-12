@@ -53,3 +53,5 @@
 - [R2304](results/R2304-whole-movie-geometric-descent-above-point1123779035-ppb-on-the-original-marked-sphere.md) R2151 原初面 393 钟真峰下降 >.1123779035 至 <2.8482766210 ppb，端点不变，整时 reach>.330655。
 
 - [R3002](results/R3002-three-refinements-with-room-for-time-interpolation.md) 新共同初面在 31/48、1/3、17/48 三钟全方向整球真峰各由 >1/35 降至 <1/185、1/185、1/166 ppb。
+
+- [R3006](results/R3006-whole-time-reach-of-the-rational-B-motion.md) B 初面 26 段的有理末档和十六次档，以及任意逐时连续凸组合，已证全时 reach>.3307。末档全时整球误差 <16.2 ppb，仍须联合加密。
