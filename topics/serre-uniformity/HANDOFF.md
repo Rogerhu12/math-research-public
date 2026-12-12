@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9c70a8f99f8feb8c4f9413c236b0b2d75b0d9c13。
+最近读过 README 的提交：d0f014e26595cde218fa43edc0ea353457c5e771。
 
 ## 近期已证明
+
+- [**R2119-all-negative-rational-torsion-on-the-one-line-curve-away-from-six-p**](results/R2119-all-negative-rational-torsion-on-the-one-line-curve-away-from-six-p.md) 已证明。单线 Jacobian 负号全部有理挠在 6p 外恰为已知 D、Z 两个尖点因子，且均属对偶新核，含剩余特征 r。把除去 J₀(r) 后的类提升，(t−1)e_U 消去提升歧义并给出迹零 Borel 类。
 
 - [**R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources**](results/R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources.md) 已证明。同时允许任意多个不同有理超奇异约化点，原有理 Jacobian 的自由秩下界提高到 ≫_ε k p^{1/4−ε}/log p。若要求每个起点同一整段素数均可用（留一素数），可取指数 1/6−ε。用 Frobenius 反交换格从碰撞同源恢复源核。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six**](results/R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six.md) 已证明。整个单线 Jacobian 的正号有理挠在 6 外恰为 D₊ 生成的循环群。两处满基上的变换与尖点首项比较给出 Borel 空间维数上界，无需预设 U_r 本征值。
 
-- [**R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p**](results/R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p.md) 已证明。任意辅助 r≥5、r≠p，正号 r-new 的 r 与 rp² 权二新形式均无剩余特征 p 的次数系统。由中间尖点严格分母界和 Hasse 除法推得；从而对偶新核正号在 6 外全部有理挠阶恰为 gcd(e,r+1)′。
-
 ## 当前缺口和工作文件
 
-仍不能分辨 p 处同一超奇异分量内的有理点，也未限制可能提供这些自由点的全部有理本征因子。
+剩余特征 p 下 Z 有额外 p 因子，对偶新核的负号还有无其他 p 挠尚须控制。
 
-比较除法塔强制的全部特征零本征因子与原有理迹所支持的那部分。
+继续检查 r 处环面及其在满射影基上的表示，结合实际除法塔被强制的本征因子。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
