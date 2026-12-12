@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2635（An exterior-independent Robert derivative and a polynomial threshold for deciding the original first wild orbit）**。构造与外 $\ell$ 无关的 $A_j\in D_p$，Fourier 系数 $c_\eta$ 为原中心值固定常数乘 $p^2$。两处连通整角色迹给 $J c_\eta/p$ 为代数整数，范数积 $N_p$ 判原野一层。$|N_p|^{1/[2(p-1)]}\le p^{5/4+o(1)}$。每个 $\ell>p^{5/4+\epsilon}$ 且 $\operatorname{ord}_p(\ell)=p-1$ 的指定类群角精确判决原野一层；非零时全部原根例外外素之积亦有同一上界。[完整证明](results/R2635-an-exterior-independent-robert-derivative-and-a-polynomial-threshold-for-deciding-the-original-first-wild-orbit.md)。
+
 - **R2634（A fixed cubic twist with two-dimensional three-Selmer has all five native sextic shifts zero at infinitely many primes）**。从固定有限列表共选两侧非零三同源类的评价基，固定有限选项 $D$ 使三个真二次混合扭及两纯三次扭全 $\mathrm{Sel}_3=0$。由抽屉有一固定 $C_{65D}$ 全 $\mathrm{Sel}_3$ 维二，正上密度 $p$ 的五个原生六次非平凡扭整个 $\mathrm{Sel}_{p^\infty}/K$ 同时为零。原未移位方向及 $C_{65D}$ 秩二未定。[完整证明](results/R2634-a-fixed-cubic-twist-with-two-dimensional-three-selmer-has-all-five-native-sextic-shifts-zero-at-infinitely-many-primes.md)。
 
 - **R2633（One three-generator CM orbit with full inert spectrum and the exact original restriction kernel）**。设 $s_p=2k+2\ge4,\ k<p$（涵盖所有充分大普通及密度一惯性候选）。每 $n=p^m$ 有同一 $C_n^3$ 域，实反射域上原整个 Weil–Châtelet 限制核恰 $\Sha[n]$，点秩 $2+n^2(n-1)$。同一真 CM 点在惯性非平凡的全部角色精确占一秩，惯性平凡的其余新角色全零秩。三个参数同时校正全部混合初等因子，任意下层相容。[完整证明](results/R2633-one-three-generator-cm-orbit-with-full-inert-spectrum-and-the-exact-original-restriction-kernel.md)。
