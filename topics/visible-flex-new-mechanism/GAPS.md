@@ -6,6 +6,10 @@
 
 [真测地三角的三边与有号曲率积分](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md)从各姿自己的径向Jacobi场恢复整张三Gram。短凸片上普通高斯曲率差可给显式相对谱界；也可只界两条有号径向原函数和对边Dirichlet原函数，从而保留高频抵消。整圈共享边按真弧长接，实际三角划分、连续钟和每个全片的实界仍需验证。
 
+[六层物的真测地扇与有号曲率](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md#a-joint-physical-and-geodesic-change-with-a-frozen-initial-target)在固定初形下8个联合物步，独立9姿全扇谱由[.02164,19.25156]变为[.04004,17.26109]，有号曲率矩峰.9081131→.7918784。保守初径所给半径的采样焦达1.036645，尚欠自身全时管。
+
+[五闭姿9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md)已在同一中心度量和2552256叶胞上全域严证；真闭时间隙、1 ppm和固定输入精化仍待。
+
 [118段闭球全时914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md)已在同一物全时严证D₀<2.98712、管≥.298725。当前仍须到1 ppm及冻结输入精化。
 
 [四姿实张量消去静态靶](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md)给动态正定二维张量的严格共同容差判别，需在同一真实材图的所有时刻与材点验四姿式。
