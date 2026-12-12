@@ -165,6 +165,8 @@ def four_quantity_prices(root, out, data):
 def run(options, root, out, cfg, raw):
     ctx.prec = options['precision']
     settings = options['joint_time_sections']['all_time_mirror_perimeters']
+    if settings.get('five_quantity_only'):
+        return five_quantity_prices(root,out,options['joint_time_sections']['area_extrema_archive'])
     if 'area_extrema_archive' in options['joint_time_sections']:
         four_quantity_prices(root,out,options['joint_time_sections']['area_extrema_archive'])
     depth = int(settings['curve_subdivisions'])
@@ -247,3 +249,68 @@ def run(options, root, out, cfg, raw):
     (out/'all-time-directed-t18-meridian-perimeters.json').write_text(json.dumps(report,indent=2)+'\n')
     print('T18 COMPLETE PHYSICAL MERIDIAN PERIMETERS THROUGHOUT TIME',
           json.dumps({k:(v['initial'],v['change']) for k,v in perimeters.items()}),flush=True)
+
+
+def five_quantity_prices(root, out, settings):
+    """Reuse the actual full-time integral tables with the certified signed T18 tube."""
+    import numpy as np
+    B = np.array([[4*np.pi,2*np.pi,2*np.pi,2*np.pi],
+                  [2*np.pi,0,4,4],[2*np.pi,4,0,4],[2*np.pi,4,4,0]])
+    result = {}
+    for member in settings['members']:
+        with np.load(root/member,allow_pickle=False) as body:
+            rows = body['records'][:,:5]
+        assert rows.shape==(325,5)
+        dual = rows[-2::-1].copy()
+        dual[:,[2,3]] = dual[:,[3,2]]
+        rows = np.vstack((rows,dual))
+        A = rows[:,0]
+        a = rows[:,1:5]
+        b = a@np.linalg.inv(B)
+        J = A-np.sum(b*a,axis=1)
+        if np.any(J*J[0]<=0):
+            result[member] = dict(sign_change=True,invariant=[float(min(J)),float(max(J))])
+            continue
+        d = np.sqrt(J[0]/J)
+        delta = b[0]-d[:,None]*b
+        shift = (a[0,2]-a[0,1])/4
+        D,Rin,Rout,G,section = {
+            'T18':(2.98824,.30075,.302,.897115241073,2.2569),
+            'JT54':(2.98818,.298832,.298832,.897112540319,2.2549)
+        }[member.split('-')[0]]
+        widths = np.maximum(1e-7,1e-7-np.min(delta[:,1:],axis=0))
+        diff = widths[0]+shift-widths[1]
+        if abs(diff)<1e-6:
+            x,y = widths.copy(),widths.copy()
+            x[0]+=1e-6-diff
+            y[1]+=1e-6+diff
+            widths = x if np.linalg.norm(x)<np.linalg.norm(y) else y
+        # All three quantities entering the clearance are affine in the base parallel.
+        raw_diameter = D+2*np.linalg.norm(widths)
+        Bi = float(np.min(d*Rin+delta[:,0]))
+        Co = float(np.min(d*Rout-delta[:,0]))
+        marked = G-abs(shift)
+        z0 = min((Co-Bi)/2,(marked-Bi-.2*raw_diameter)/1.4)
+        controls = delta+np.r_[z0,widths]
+        target = a[0]+B@controls[0]
+        changed_a = d[:,None]*a+controls@B
+        final_A = d*d*A+2*d*np.sum(a*controls,axis=1)+np.sum((controls@B)*controls,axis=1)
+        D0 = raw_diameter+2*z0
+        radius = min(Bi+z0,Co-z0)
+        diff = abs(widths[0]+shift-widths[1])
+        volume = diff*(2*(section-abs(z0*(a[0,2]-a[0,1])))
+                    -4*(3+2*abs(z0))*(abs(shift)+widths[2])-8*widths[2]*abs(shift))
+        error = max(np.max(abs(changed_a-target)),np.ptp(final_A))
+        if error>1e-10 or np.min(controls[:,1:])<.999e-7:
+            raise ArithmeticError('five exact observables or positive width test')
+        row = dict(clocks=len(A),initial_invariant=float(J[0]),invariant_range=[float(min(J)),float(max(J))],
+                   scale_range=[float(min(d)),float(max(d))],initial_controls=controls[0].tolist(),
+                   control_ranges=np.column_stack((controls.min(axis=0),controls.max(axis=0))).tolist(),
+                   diameter_upper=float(D0),signed_tube_lower=float(radius),
+                   reach_margin=float(radius-D0/10),marked_margin=float(marked-.3*D0),
+                   marked_lower=float(marked),volume_difference_lower=float(volume),
+                   numerical_integral_error=float(error),initial_y_period=float(a[0,2]))
+        result[member] = row
+        print('FIVE TRUE T18 OR JT54 INTEGRALS AND BEST SIGNED PARALLEL',member,json.dumps(row),flush=True)
+    (out/'all-five-with-the-actual-signed-radius-and-optimal-initial-parallel.json').write_text(
+        json.dumps(result,indent=2)+'\n')
