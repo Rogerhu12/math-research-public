@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7fdc2ee4ae2a0c44f98cd3d18d7fc4fbfa677e51
+最近读过的提交：3b815ff582a9ac3d6d3f7eb270c8c447bf5c0628
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358–89 对密度一研究素数证明实际联合环类元最低次数恰为
 
 ## 新增数学结论
 
-### R2382：Everywhere unramified alternating extensions carrying the small points and local splitting over the fixed old-division field
-
-小除点联合正规闭包在有限二次符号底上处处未分歧，群恰 $Z^*\times\prod A_{n_i}$，指定有限处全分裂。正余秩时用严格提升在有限 $K$-阿贝尔底上得到至少 $r_p$ 个 $p^m$ 阶中心因子。[完整证明](results/R2382-everywhere-unramified-alternating-extensions-carrying-the-small-points-and-local-splitting-over-the-fixed-old-division-field.md)。
-
 ### R2383：Ring class Selmer lifts and a fixed nonzero toric slice at arbitrarily large cyclic character orders
 
 任给 $h,m$，可取无限独立的 $r^h$ 阶方向，所有混合 $av+w$ 的真周期 $r$ 赋值恰为 $\kappa/(r-1)$。各子域上 $\operatorname{Sel}_{r^j}$（$j\le m$）及固定范数核主部均为群环诱导。纯方向有随原 Selmer 长度增长的整除。[完整证明](results/R2383-ring-class-selmer-lifts-and-a-fixed-nonzero-toric-slice-at-arbitrarily-large-cyclic-character-orders.md)。
+
+### R2384：The exact dimension of a torus carrying original CM torsion at many primes and arbitrary depths
+
+同倍区间多素数、多独立不同深度的原 CM 扭点整子商所需环面最小维数，$K$ 上单侧恰 $D=\sum_p\varphi(p-1)\sum_i p^{b_{pi}-1}$，$\mathbf Q$ 上全曲线恰 $2D$。覆盖任意非交换有限像，并有逐野惯性区间的 Artin 导子下界。[完整证明](results/R2384-the-exact-dimension-of-a-torus-carrying-original-cm-torsion-at-many-primes-and-arbitrary-depths.md)。
