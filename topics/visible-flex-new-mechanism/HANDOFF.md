@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0b7dcc2aa4e12b330c296f3845bb44df189c4099。
+最近已读公开根与本题 README 的提交：79128cd255a9c20e801f0897a408ed3782cb641e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [十七闭球696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶全清，D₀<2.98638、管≥.298648、腰标>.89683046990。整时开腰精确，十六隙补盘中。
 
-[非线性局部开](results/R940-nonlinear-local-solvability-for-simultaneous-metric-errors-at-finitely-many-immersions.md) 逃逸且无应力的光滑有限组可严格解附近误差，给H¹⁴初误、H¹¹⁴上界的截断迭代。余实物半径与跨钟同g。
+[定径角图唯一](results/R940-the-angular-equation-at-fixed-radii-is-locally-invertible-and-globally-unique-with-three-mirrors.md) 三镜整球正支撑给半径和共形类则角图至多一，角微分与共形乘子标量式均可逆。待在同一整时物把Φ时差降为零。
 
 [固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
 

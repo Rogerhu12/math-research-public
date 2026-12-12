@@ -377,3 +377,5 @@
 - 2026-12-12 07:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双端三标改形](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)九步样点初径7.09605、双签2.190575、三边六距皆过，独焦1.002985；旧六步另有严管>.384975和去标>.096788的完整接桥。[测度压力与两姿显式修正](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)用两连接差消共切场的全部导数，横渐近曲线不承载联合荷。闭球全钟应变与固定输入精化仍欠。
 
 - 2026-12-12 06:58:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实球角校正](results/R940-even-angular-recovery-with-a-signed-round-potential-and-a-first-derivative-tube-bound.md) 旧方向图上作带符号积分，容角K尖峰，显式控新实位Gram和管需的一导。31.2 ppm母实物已启动平方径与角标量联解。 共用整球 workflow 改接母五姿实际半径和两级角势，求联解后的真实两签焦。
+
+- 2026-12-12 07:03:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [定径角图唯一](results/R940-the-angular-equation-at-fixed-radii-is-locally-invertible-and-globally-unique-with-three-mirrors.md) 三镜整球正支撑给半径和共形类则角图至多一，角微分与共形乘子标量式均可逆。待在同一整时物把Φ时差降为零。
