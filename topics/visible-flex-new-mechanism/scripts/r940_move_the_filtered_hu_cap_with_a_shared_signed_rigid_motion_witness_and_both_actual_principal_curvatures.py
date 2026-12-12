@@ -182,11 +182,30 @@ def select(A,b,kind,x,y,D,trust,penalty):
     rows=np.c_[M,-np.ones(len(b))];rhs=-(b-target)/scale*factor
     n=len(D);c=np.zeros(n);ws=[shared.make_weights(x,y,sg,48) for sg in (1,-1)]
     cost=np.r_[np.full(n,.002),1.]
-    for _ in range(20):
+    poses={}
+    if penalty>10:
+        for sg in (1,-1):
+            abc=whole_pose.coefficients(x,y,sg);ids=whole_pose.select_bank(abc,.34)
+            witness,_,_=whole_pose.solve_pose(abc,ids,.40)
+            poses[sg]=[np.zeros(3),witness,*np.eye(3)*.20,*(-np.eye(3)*.20)]
+    for iteration in range(8 if poses else 20):
         extra=[];bounds=[]
         for sg,w in zip((1,-1),ws):
-            s,ds=constraints(x,y,D,w,sg,c)
-            extra.append(np.r_[-penalty*ds,-1.]);bounds.append(penalty*(s-.810777**2))
+            if not poses:
+                s,ds=constraints(x,y,D,w,sg,c)
+                extra.append(np.r_[-penalty*ds,-1.]);bounds.append(penalty*(s-.810777**2))
+                continue
+            X=x.copy();X[:,2]*=sg;trial=y+np.einsum('a,apj->pj',c,D)
+            if iteration:
+                abc=whole_pose.coefficients(x,trial,sg);ids=whole_pose.select_bank(abc,.34)
+                weakest,_,_=whole_pose.solve_pose(abc,ids,.40)
+                poses[sg]=[weakest]
+            for h in poses[sg]:
+                RX=X+2*(np.cross(h,X)+np.cross(h,np.cross(h,X)))/(1+h@h)
+                sq=np.sum((trial-RX)**2,axis=1);j=int(np.argmax(sq))
+                diff=y[j]-RX[j]
+                ds=2*(D[:,j]@diff);s=diff@diff
+                extra.append(np.r_[-penalty*ds,-1.]);bounds.append(penalty*(s-.810777**2))
         rows=np.vstack((rows,extra));rhs=np.r_[rhs,bounds]
         answer=linprog(cost,A_ub=np.vstack((rows,np.r_[np.ones(n),0.])),b_ub=np.r_[rhs,trust],
                        bounds=[(0.,trust)]*n+[(None,None)],method='highs')
