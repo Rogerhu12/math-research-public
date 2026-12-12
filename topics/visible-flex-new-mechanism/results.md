@@ -471,3 +471,5 @@
 - [八步相对中心闭球全时法管](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#the-full-tube-on-the-eight-step-relative-center-sphere)已达本物D₀/10，同时过双签及去标；固定登记65钟独峰.27345608。[六步后继](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#further-physical-changes-with-all-fifth--and-sixth-degree-material-harmonics)独峰.25864015、整管≥.099D₀。
 
 - R940 已证明 [肩峰修复后的整时球](results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md) 同一固定g全域谱<.00454，2594094叶0余，D₀<2.98524、整时管≥.29855、临末同刻双签。继续新中心及加密。
+
+- [第二环面扩大空间与时间检验](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md#the-enlarged-spatial-and-temporal-check>)给同靶谱峰.386891597、焦1.001040811，原实体的严双签保留；新的全坐标位置样条按自己的初径重价。
