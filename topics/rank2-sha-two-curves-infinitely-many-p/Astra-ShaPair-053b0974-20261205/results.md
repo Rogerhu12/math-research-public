@@ -203,3 +203,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.698.** [Gaussian annihilation of the fixed point at arbitrary good split primes](results/R57-698.md). 对全部充分大的分裂辅助素数，给出固定半阿贝尔点被高斯 Frobenius 差送入环面后的完整对数。正坐标在全扭点有理的深度精确保留两点 Weil 配对，负坐标在该深度为零。
 
 - **R57.699.** [One split torus coordinate compares with the complete quaternion product, including singular Frobenius](results/R57-699.md). 去掉R697对局部扭点的排除。四元数乘积的阶在各大研究素数处等于高斯 Frobenius 差的正环面坐标阶扣去通常主部半长后截断，原始矩对应两坐标阶的最小公倍数。
+
+- **R57.700.** [The order law without any local sieve on the split ray](results/R57-700.md). 在整条分裂射线上，用两个互斥的标量同余深度和独立的二阶行列式给出两行各素数的联合阶分布。给定通常主部半长后，完整乘积阶指数仍有显式几何尾。
