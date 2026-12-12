@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5a63f77697be5b9575e536f60281c7b1ae8766a2
+Latest README comparison: cc66bb887038160afb13a0a19232d5004b672c5d
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -31,3 +31,5 @@ Latest README comparison: 5a63f77697be5b9575e536f60281c7b1ae8766a2
 [R2918](results/R2918-terminal-arc-lower-witnesses.md) R2698 末段两档全实物的真峰下界和最高档中钟下界。原 .986 位置即使任择公共度量仍须 >.01802648 ppb，需改位置。
 
 [四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。整段误差 49000813154、厚度 49001011308 和低次对照 49001295158 仍待验证。 右延展 49001676943，初段 49001942307，四钟真位姿联立 49002543348。
+
+[R2922](results/R2922-finite-time-common-initial-surface.md) 若共用初面有 m 个变量，至多 m+1 个独立时刻的联立凸检验即可刻画所给约束的全程可行性。含实际厚度、真峰逐档严格下降与时间胶合，不需假设解随钟连续。
