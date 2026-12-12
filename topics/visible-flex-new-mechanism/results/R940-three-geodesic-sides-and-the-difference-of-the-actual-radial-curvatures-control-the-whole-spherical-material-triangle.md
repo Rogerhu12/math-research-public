@@ -110,3 +110,46 @@ With the same \(E,P,a,b\) and side differences as above,
  Y=b_0+Z_0+EV/4
 \]
 bound \(\|\Delta v\|_\infty,\|\Delta Y\|_\infty\). This follows from the two Dirichlet estimates applied only to the final remainder, whose absolute value is at most \(2EV\). In the coframe test (1) use \(e_1=Y/a^2\), \(e_{12}=C(V+e_1)/(mb)\), and \(z=(|\delta_L|+2V)/(2b^2)+Z\). The resulting two-sided tensor bound can use cancellation in both coordinate directions. It does not infer pointwise curvature agreement from a small metric error. The finite vertex and shooting computation still needs independent checks of its integration, short geodesics and full cell bounds.
+
+## One signed Gauss density and three edge lengths
+
+There is a formulation in which the two unknown Jacobi weights cancel entirely. In each actual fan choose the orientation so that its area element is positive. Put \(\mu=K\sqrt{\det G}\), the signed Gauss density in coordinates \((x,s)\). For the convention \(S=dN\) this is also the oriented Gauss area density \(N\cdot(N_x\times N_s)\) in a positively oriented physical fan. Put \(w=\sqrt{\det G}/\ell\) and \(b_e=\sqrt{L^2-\ell'^2}\). Then
+\[
+ w_{xx}=-\ell\mu,\quad w(0)=0,\quad w(1)=b_e,\qquad
+ w(x,s)=x b_e+\ell(s)\int_0^1G_D(x,z)\mu(z,s)\,dz ,
+\]
+where \(G_D(x,z)=\min(x,z)[1-\max(x,z)]\) is the positive Dirichlet Green kernel of \(-\partial_x^2\). The endpoint derivative gives \(w_x(1)=b_e-\ell C(s)\), \(C(s)=\int_0^1 z\mu(z,s)\,dz\). Substituting in (2) eliminates the radial Jacobi fields:
+\[
+ Y''=\lambda^2-\sqrt{2\lambda^2Y-(Y')^2}\ C(s),\qquad
+ Y(0)={|AB|^2\over2H^2},\quad Y(1)={|AC|^2\over2H^2}.
+ \tag{3}
+\]
+The recovered full metric is \(d(x\ell)^2+w^2ds^2\). Thus three sides and one ordinary signed curvature measure suffice in this specific geodesic gauge. The measure can change if the vertices and hence the geodesic fans change, even on a fixed physical image.
+
+Here is an explicit signed comparison requiring no pointwise proximity of the two curvatures. Write \(A_i=\sqrt{2\lambda_i^2Y_i-(Y_i')^2}\), so \(ab\le A_i\le1\) under the previously stated shape bounds. Compute the solution of the one-dimensional Dirichlet problem
+\[
+ z''=\delta_L-A_0(C_1-C_0),\qquad z(0)=z(1)=0,
+ \qquad Z_0=\|z\|_\infty,\quad Z_1=\|z'\|_\infty.
+\]
+Set \(c=\|C_1\|_\infty/(2ab)\) and require \(5c/4<1\). If
+\[
+ B={c[2(b_0+Z_0)+|\delta_L|+2(b_1+Z_1)]\over1-5c/4},\quad
+ Y=b_0+Z_0+B/8,\quad U=b_1+Z_1+B/2,\quad V=U/a+Y/a^2 ,
+\]
+then \(\|\Delta Y\|\le Y,\ \|\Delta Y'\|\le U,\ \|\Delta v\|\le V\). Indeed the residual in (3) after subtracting \(z''\) is \(-C_1(A_1-A_0)\), whose absolute norm is at most \(c(2\|\Delta Y\|+|\delta_L|+2\|\Delta Y'\|)\), using \(|Y_i'|\le1\). The elementary Dirichlet bounds absorb this residual.
+
+For \(\mathcal P[h]=x^{-1}\int_0^1G_D(x,z)h(z,s)dz\), take \(M=\|\mathcal P[\mu_0]\|_\infty,\ d=\|\mathcal P[\mu_1-\mu_0]\|_\infty\). A lower bound \(\beta>0\) for \(w_0/(Hx)\) may be checked directly, or taken as \(bm/C\) from the earlier absolute curvature comparison (here \(C,m\) are its Volterra constants). With \(e_1=Y/a^2\), the relative coframe now satisfies
+\[
+ |T_{11}-1|\le e_1,\quad
+ |T_{12}|\le(V+e_1)/\beta,\quad
+ |T_{22}-1|\le \big[(|\delta_L|+2V)/(2b)+d+MY/a\big]/\beta .
+\]
+The Frobenius norm of these three bounds gives the same multiplicative singular-value and full tensor estimates. This form uses only linear signed integrals of the difference of the two physical Gauss densities. Small curvature-size and positive fan shape ensure the contraction on sufficiently short, shape-regular triangles. For example \(|C_i|\le\kappa C/(3m)\) if \(H^2 |K_i|\le\kappa\), since \(\sqrt{\det G_i}/H^2\le x C/m\). Exact equality of the three sides and the signed densities in this gauge gives exact equality of all metric entries.
+
+These charges can be measured by Gauss-image boundary data on any normal patch avoiding one spherical antipode. If \(d\omega=\mu\,dx\wedge ds\) is the pullback of a regular spherical area primitive, then
+\[
+ \int G_D\mu\,dz=-\int(\partial_zG_D)\omega_s\,dz
+                   -\partial_s\int G_D\omega_z\,dz,\quad
+ C(s)=\omega_s(1,s)-\int\omega_s dz-\partial_s\int z\omega_z dz.
+\]
+The integrals are at fixed \(s\); the kernel is split at \(x=z\). Normal patches may be subdivided and their boundary contributions retained. These identities concern one actual matched fan. Three side lengths and an unregistered total Gaussian mass alone do not determine a material metric.
