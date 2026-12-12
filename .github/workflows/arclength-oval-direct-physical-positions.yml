@@ -43,15 +43,35 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
           echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16636607032
+          id=16620128550
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo '3f2f6a47eb155cf0334c742cf2ccb61e8f5eefbd419a551a77f4025e52b9951f  previous.zip' | sha256sum -c -
+          echo '132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
-          printf '%s  %s\n' '26e3edce00de500c7a6c47f5ae05843496fc3d7f45376748a7a4d597f8c9c2c6' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Integrate the actual areas with the same moving central embedding at the real equator and both disks
+          printf '%s  %s\n' '9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77' 'annulus/local-0.npz' | sha256sum -c -
+          ports_id=16611555276
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
+          done
+          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
+          unzip bridges.zip 'port-*.npz'
+          quarter_id=16619333440
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$quarter_id/zip" > quarters.zip; then break; fi
+          done
+          echo '3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633  quarters.zip' | sha256sum -c -
+          unzip quarters.zip 'quarters-*.npz'
+          for delay in 0 75 180 450 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16637882982/zip" > moving.zip; then break; fi
+          done
+          echo 'c168caba227f200220fc5cb3cc040e82aa954fb429f6a9d51b81d0e04deae227  moving.zip' | sha256sum -c -
+          unzip moving.zip 'link-*.npz'
+      - name: Enclose every angle, radius and continuous time on the forty-three new physical chords
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
