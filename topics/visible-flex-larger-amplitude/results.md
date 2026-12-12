@@ -61,3 +61,5 @@
 - [R2262](results/R2262-a-shared-height-on-a-moving-transverse-field-with-independent-position-corrections.md) 共用一个标量高度，叠加各时独立的实位移。六张初面的误差峰均在末时。第 3 张 21 钟峰 .423697 ppb，格上曲率峰 3.013496，位置改动 <.00007554。
 
 - [R2267](results/R2267-two-further-oblique-position-refinements-on-the-same-redesigned-sphere.md) 同一 R2243 初面上斜坐标更新三步，88 钟独立峰依次 1.432178、1.405800、1.409896 ppb。限导数版全域 <.999 ppm，两版整时法管 >.33079。
+
+- [R2266](results/R2266-three-position-resolutions-on-the-first-curvature-constrained-initial-surface.md) 固定 R2230 第 0 张新初面，十六正钟实测 .659757→.467831→.410801 ppb，三层最坏同在 .31640625。末时 .099680 ppb，曲率峰均 <3.014074。
