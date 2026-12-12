@@ -74,3 +74,21 @@ The other three tests in order are the divided vertical derivative, the divided 
 Sampled minima 0.00036715656, 0.075322245, 0.13017341, 0.0037574899. Lower estimates including time interiors 0.00036533641, 0.075282724, 0.13017341, 0.0037574898.
 
 The worst focal sample on the first independent grid lies very close to one. Its time .6631944444 and normalized radial variable .20886457 are both interior. The other grid, despite its finer time sampling, misses this spatial peak. In a further test both variables and the longitude must be varied continuously near the observed sites. The active two-time lower estimate on the finite grid already exceeds .00204, so reducing the error on this branch requires changing the actual positions.
+
+## An exact lift of the five positions before adding new physical waves
+
+**Numerical evidence.** Resume pivot-1.npz of the smooth five-position solve. Retain the first and last three knot intervals and insert twelve interior knots, leaving both radial two-jet functions unchanged. Insert knots into each free body coefficient spline. Extend each Cartesian block from 21 to 28 angular functions, the normal angle from eight to twelve harmonics and the shared waist Gauss curvature series from six to eight coefficients by zero padding. The second pose pair keeps its first harmonic fixed. Before any optimization the old and new boundary data agree at the tested angles and the largest absolute discrepancy among the six unscaled free-body jets is $6.15\cdot10^{-13}$ or less. This expands the 4,613-dimensional joint problem to 8,653 dimensions.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/7b034a8a53833077962e7f3f111e28ce31d95b76/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7b034a8a53833077962e7f3f111e28ce31d95b76/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48904649683. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16585753769 SHA-256 65a1ea8357e8bb1d5be41e62be8f2a6f83c0385cb58d6e4ee44c67c51fc80579. pivot-0.npz SHA-256 a4e4894748d732e0ba4b8276ed0b42f75272c56994d7bd3b112efc43d90389e9, pivot-1.npz SHA-256 6ebe3cdcfa7e8220de7d129c98285f0291a9f98ad93318ba449b001d2e20b427. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 253 angles and 19 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|half-chord gap|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.00058033855|0.028677684|0.19196258|0|1.002775|0.0001507368|0.9930061|1.493078964|0.8977955788|
+|0|9|0.00056327303|0.028677684|0.21699519|18|1.007273|0.02173032|0.06679952|1.493075503|0.8977972858|
+|1|9|0.00039132631|0.029835579|0.22325334|9|0.9858873|0.01747042|0.1418974|1.493063744|0.8977953351|
+
+Maximum of the best relative directional gradient discrepancies 6.336262e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.173137917,-0.151399924,-0.151854957,0.705862659,-0.493376846,0.219447262,-0.0250495754,0.0178372344,0.262126764)$. The smallest sampled divided area is 0.32618371. Finite stages give neither an all-time path nor a reach bound.
+
+The largest sampled focal ratio on the first output is 1.00727 in the reference disk. On the second it is below .986 on the shifted audit grid. The initial radius and half-chord gap still leave a strict sampled margin. The reference varies through this optimization, so this decrease does not demonstrate convergence for a fixed metric. In the next trial the full inward location of the mark may move.

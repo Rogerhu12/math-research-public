@@ -401,3 +401,5 @@
 - 2026-12-12 00:20:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次固定中心加真峰时点](<notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#holding-the-degree-eighteen-center-and-training-at-the-interior-peak-times>) 289时独谱.00216485、焦.999777；另55900材点整时估.00216746。最紧两时价.00204794，续改实际物形。 继续联合找真实焦峰和物形修复。
 
 - 2026-12-12 00:34:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三面镜的精确对齐与异像](results/R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md) 变号腰同样可用。五姿末件轴向弦差二阶>16.8，腰内标点严格增强。限流与环境重置后恢复双仓工作。 改用整轴极值重算真正标幅。
+
+- 2026-12-12 00:41:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。 校正实盘入口的父系数据及频率参数。
