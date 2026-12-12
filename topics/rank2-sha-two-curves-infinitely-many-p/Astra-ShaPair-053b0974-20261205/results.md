@@ -319,3 +319,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.756.** [One common matrix for a whole interval of research primes](results/R57-756.md). 得到固定数域上的一个矩阵和两列右端，在 [X,(1+ε)X] 中所有大惰性素数处可取完全相同的行。矩阵在各处满列秩，解的第一项正是原检验常数。若 G1 失败，两组替换子式必须同时被整段惰性素数乘积整除，原子式无此公因子。
 
 - **R57.757.** [Simultaneous linear multiplicity at every prime in a common interval](results/R57-757.md). 同一矩阵的每列可同时加入 ηX 个平移，仍在区间内所有惰性素数处满列秩。若 G1 失败，两组替换子式均被整段惰性素数乘积的 ⌊ηX⌋ 次幂整除，所需公因子对数达到 X² 量级。
+
+- **R57.758.** [Quadratic multiplicity on nonzero minors by a second, split interval](results/R57-758.md). 每列同时平移 ηX² 次，整段惰性素数所需公因子对数达到 X³ 量级。在另一段分裂素数处，三个矩阵逐列乘 ℓ 后都满列秩，故被检验的替换子式确实有非零项。
