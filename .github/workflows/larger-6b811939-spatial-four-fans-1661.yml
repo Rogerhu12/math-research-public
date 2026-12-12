@@ -1,4 +1,4 @@
-name: Certify all affine changes of six physical positions at 31 over 48 from original angular contacts
+name: Enclose the native rational motion and released physical center across both full time intervals at material contacts
 on:
   push:
     branches: [larger-6b811939-spatial-four-fans-1661]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0]
+        part: [2,3]
       max-parallel: 2
     runs-on: ubuntu-latest
     timeout-minutes: 240
@@ -22,7 +22,7 @@ jobs:
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
       LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
-      OPENBLAS_NUM_THREADS: '3'
+      OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
     steps:
@@ -91,7 +91,7 @@ jobs:
         run: |
           set -eu
           cat > coupled.py <<'INLINE_PROGRAM'
-          """Test entire physical time intervals by interval-normed Cartesian tangents and a continuous polynomial correction."""
+          """Certify both signs of the complete Gram difference at a fixed positive physical time."""
           import numpy as np, os,time,hashlib,json,math,io
           from pathlib import Path
           from scipy.special import eval_jacobi
@@ -128,6 +128,7 @@ jobs:
           from flint import arb,arb_mat,ctx
           ctx.prec=640
           def q(a):
+              if isinstance(a,arb):return a
               u,v=float(a).as_integer_ratio()
               return arb(u)/v
           def middle(a):
@@ -243,11 +244,12 @@ jobs:
                   return [corrected([f[f"g{g}_m{m}"] for m in range(M+1)],D,K) for g,(D,M,K) in enumerate(cfgs)]
           
           
-          
+          case=int(os.environ["SECTION"])//2
+          late=[]
           
           from flint import arb_poly, fmpz_poly
           from functools import lru_cache
-          tstar=.015225383132953851
+          tstar=0.
           X0,R0=X,geom.R
           old,told,zinit,zold=retrieve()
           tfine,zfine=saved()
@@ -256,6 +258,43 @@ jobs:
           def mulweights(row,M):
               assert len(row)==len(M)
               return [sum((w*q(u) for w,u in zip(row,col) if w!=0),arb(0)) for col in M.T]
+          def bary(points,t):
+              for i,y in enumerate(points):
+                  if q(t)==q(y):return [arb(int(k==i)) for k in range(len(points))]
+              a=[(arb((-1)**j)/(q(t)-q(u)))/(2 if j in (0,len(points)-1) else 1) for j,u in enumerate(points)]
+              return [b/sum(a) for b in a]
+          def fixed_parameters(t):
+              assert len(told)%2==len(tfine)%2==1
+              w=bary(told,t)
+              return [[w[0]*q(a) for a in zinit],mulweights(w[1:],zold),mulweights(bary(tfine,t),zfine)]
+          def classes():
+              return [(h,2*j+(h!=2)) for h in range(3) for j in range(105)]
+          def spectral_position(side,t,mats):
+              sets=fixed_parameters(t)
+              f={}
+              Lx=arb_poly([-1,2/q(X)])
+              Y=arb_poly([0,1/q(geom.R)])
+              Y2=Y*Y
+              for (D,M,K),blocks,v in zip(cfgs,mats,sets):
+                  cheb=[arb_poly([1]),Lx]
+                  for j in range(2,D+1):cheb.append(2*Lx*cheb[-1]-cheb[-2])
+                  pos=0
+                  for h in range(3):
+                      for m in range(int(h!=2),M+1,2):
+                          T=blocks[m];n=T.ncols()
+                          z=T*arb_mat([[vv] for vv in v[pos:pos+n]])
+                          pos+=n
+                          if side:
+                              z0=arb_poly([0])
+                              for j in range(K):
+                                  G=sum((math.comb(j,u)*math.comb(j+m,j-u)*(Y2-1)**(j-u)*Y2**u for u in range(j+1)),arb_poly([0]))
+                                  z0+=G*z[D+1+j,0]
+                              a=z0*Y**m
+                          else:
+                              a=sum((cheb[j]*z[j,0] for j in range(D+1)),arb_poly([0]))
+                          f[h,m]=f.get((h,m),arb_poly([0]))+a
+                  assert pos==len(v)
+              return f
           def cardinal(ts,t):
               if t==0. or t in ts:return [arb(int(t==s)) for s in np.r_[0.,ts]]
               j=int(np.searchsorted(ts,t))
@@ -263,6 +302,23 @@ jobs:
               p=[0.]+list(ts)
               a=(q(t)-q(p[j]))/(q(p[j+1])-q(p[j]))
               return [sum(c*math.comb(3,i)*a**i*(1-a)**(3-i) for i,c in enumerate(col)) for col in zip(*w)]
+          def raw_layers():
+              fields=[profile(c)[1] for c in (cases[0],layers[1],["Adapt",2,16601326007,"3c91f218db437e833283c47211647f54e464b09306bdea3a8a3125fa347f0966",8,"7c3efac5a42d2cdbdf31f1da4183986630d50f303d2e27618cc994958d45d321"])]
+              cols=[[],[]]
+              for f in fields:
+                  w=cardinal(f["ts"],tstar)
+                  if "ini" in f:cols[0].append((f["ini"],f["peak"],list(map(q,f["z0"])),None))
+                  if "ini" in f and w[0]!=0:cols[1].append((f["ini"],f["peak"],[w[0]*q(x) for x in f["z0"]],None))
+                  cols[1].append((f["cfg"],f["peak"],mulweights(w[1:],f["Z"]),None))
+              for aid,sha,n,inside in late:
+                  data=get_file(aid,sha).read("coupled-state.npz")
+                  assert hashlib.sha256(data).hexdigest()==inside
+                  with np.load(io.BytesIO(data)) as f:
+                      j=list(f["ts"]).index(tstar)
+                      xy=[list(map(q,f[a if a in f else a+'k'])) for a in ('x','y')]
+                      cols[1].append((f["cfg"],-1,list(map(q,f["Z"][j])),xy))
+              return cols
+          
           def shape(side,config,pitch,z,reals):
               nx,ny,L=map(int,config)
               N=nx+ny+7
@@ -272,7 +328,9 @@ jobs:
               else:g,r=reals
               for arr,K in [(g,X),(r,geom.R)]:
                   assert arr[0]==0 and arr[-1]==q(K)
-                  assert all(x<y for x,y in zip(arr,arr[1:]))
+                  assert all(x<y or x==y for x,y in zip(arr,arr[1:]))
+                  assert all(x<y for x,y in zip(arr,arr[3:]))
+                  assert arr[0]<arr[1] and arr[-2]<arr[-1]
               if side:
                   v[-2][0]=v[-3][0]*r[1]/(r[1]+r[2])
                   v[-2][L]=v[-3][L]*r[1]/(r[1]+r[2])
@@ -300,7 +358,7 @@ jobs:
               return lo
           def spline(K,L,v,c,d):
               # De Boor transformation of all three components into powers of the local variable.
-              i=interval(K,c+d/2)
+              i=interval(K,d/2 if c==0 else c)
               H=[K[0]]*5+K+[K[-1]]*5
               B=[arb_poly([1])]
               for k in range(1,6):
@@ -312,509 +370,324 @@ jobs:
                       C[l+1]+=a*g
                   B=C
               return arb_mat([[p[j] for p in B] for j in range(6)]) * arb_mat(v[i:i+6])
+          def native(side,t,control=None):
+              slab=0 if t<.25 else (1 if t<.75 else 2)
+              u,v=U0[slab],V0[slab]
+              k=[0.,.25,.75,1.]
+              s=(q(t)-q(k[slab]))/q(k[slab+1]-k[slab])
+              W=[math.comb(25,j)*q(a)*s**j*(1-s)**(25-j) for j,a in enumerate(wt[slab])]
+              W=[v/sum(W) for v in W] if control is None else [arb(int(k==control)) for k in range(26)]
+              a,b=map(q,seam)
+              @lru_cache(maxsize=5)
+              def pose(i):
+                  def get(h,m,k):
+                      A=v if side or i==len(xk)-1 else u
+                      j=-1 if (not side and i==len(xk)-1) else i
+                      return sum((f*q(x) for f,x in zip(W,A[:,j,k,m,h]) if not f==0),arb(0))
+                  out=[]
+                  for h,m in labels:
+                      if m>25:continue
+                      V,R,S=(get(h,m,k) for k in range(3))
+                      if not side and i==len(xk)-1:R,S=a*R,b*R+a*a*S
+                      out.append((V,R,S))
+                  return out
+              K=list(map(q,yk if side else xk))
+              def build(c,d):
+                  j=interval(K,d/2 if c==0 else c)
+                  h=K[j+1]-K[j]
+                  P=pose(j);Q=pose(j+1)
+                  z=arb_poly([(c-K[j])/h,d/h])
+                  cols=[]
+                  for (a,b,e),(A,B,E) in zip(P,Q):
+                      f=b*h;g=e*h*h/2
+                      m=A-a-f-g;n=B*h-f-2*g;o=E*h*h/2-g
+                      cols.append([a,f,g,10*m-4*n+o,-15*m+7*n-2*o,6*m-3*n+o])
+                  T=[z**k for k in range(6)]
+                  return arb_mat([[p[j] for p in T] for j in range(6)])*arb_mat([list(row) for row in zip(*cols)])
+              return build
+          labels=classes()
+          def translated(P,c,d):
+              D=119
+              g=arb_poly([c**j/math.factorial(j) for j in range(D+1)])
+              h=[d**j/math.factorial(j) for j in range(D+1)]
+              for key,f in P.items():
+                  a=g*f
+                  yield key,[a[D-j]*h[j] for j in range(D+1)]
+          def reverse(P):
+              assert max(z.degree() for z in P.values())<=119
+              return {k:arb_poly([p[j]*math.factorial(j) for j in reversed(range(120))]) for k,p in P.items()}
+          def coefficients(side,data,c,d,origin):
+              base,poly,extra=data
+              rows={k:v for k,v in translated(poly,c,d)}
+              N=base(c,d)
+              for col,k in enumerate([k for k in labels if k[1]<=25]):
+                  for i in range(6):rows[k][i]+=N[i,col]
+              for K,L,v in extra:
+                  F=spline(K,L,v,c,d)
+                  for h in range(3):
+                      for j in range(L):
+                          m=2*j+int(h!=2)
+                          r=rows.setdefault((h,m),[arb(0)]*6)
+                          for u in range(6):r[u]+=F[u,h*L+j]
+              for (h,m),z in rows.items():
+                  rr=[j*a/d for j,a in enumerate(z) if j]
+                  coeff=m*(1 if h==1 else -1)
+                  if origin:
+                      assert not m or abs(z[0])<arb("1e-45")
+                      qq=[a*coeff/d for a in z[1:]]
+                  else:
+                      den=c if side else arb(1)
+                      qq=[a*coeff/den for a in z]
+                  yield h,m,rr,qq
           
-          channels=[[16604669077,"cc6fd63b4ed6b021b66da622df0a4c341d067f23705e2d3a7605cbc857f4237c",5,"afb00d7b79a1775b988ad82582f1d114272100bf6fe587c616eeb130a9c78c6b"],[16605490831,"20f0bba69a724acbe88c73c766fd68259e0bb2745b82535b41b9f24141b928c5",4,"e84c3e30296c67cbae0f942382dc24da4d80d4215f4ced91d5766661bd66c7df"],[16605196770,"cd50f82ad341f3b03ce32d79e1ef65f747ad30ccf03416486c275dfe38579855",4,"661e3c77a4e71d3f339a7abc0cae2275f75a71cd54c6c7f6209a746f95b4c436"],[16607883122,"79dc7074fecb554ab7454bdf752ca8f940e4c36d8bffb9c213a4d5eb32f1563e",4,"7f5792b0685f3401250cb9971957a49fbb5460bb156b18bde01cba0a337ba310"],[16609540807,"108972b123320c666f69a2deb0698c2e13cb7c97d435a6548791ab69f6eccec7",4,"8ca35cf45bb9bb2b4e9f28df9865572c9803f1fa416a0750bd9c9b92741e2ce7"],[16609311668,"2c828bfc591e7b278b13da5ab2571951ec3f6f99016c740aa85341d0524010b4",4,"7c7f4059cceb00a088d0d29a82bf8dceb3be9b700cba4b5ca271d93af5a884a2"],[16608363960,"f4fb37f59ce2411fccfca2d277b755ead50825a3e90c54fb90373e55b29e51e6",4,"28dd2cbe42a60c08d13c80c8cb0059494ec0bdbd0a47b2a8ee56c5ae1ed76889"],[16609707397,"e3e5e03500c9d8a4e5969f23dab39936d6dbf1d7f175e0a83d3392cbff4d8783",4,"4cb1892ef0b270dff1de38bb9eb33c1ee2a1ce30f2ed8bdc951feb6c4b13ee69"],[16609780297,"3d5e74e40ca96bc584fbdb8566564cd9e4b75b21d83167718c76a0e9751f95e1",4,"eb1a9c3fd2b5816a367bcf67289563d3ce83a96df2a60b4a4ed3aa42a75caa51"],[16609797856,"e3fe2d12bd290c81fc61d9c92484d47a5dc78bb37dba134fd54ae21fa1e8688a",4,"934078c3a89ce54bf2419055d0f4e16cf5f7b77df1c5d45c437ae68abbde3511"],[16609994466,"23ca7fa1bf16451b1a362e33ea5413505c72ee24784a46b1924e7d785a631cad",4,"561f94faacfc92a1d797dd7abb571fdbf9eff359c39ed3b66a56c0059b60c086"],[16611265571,"6e4ccb6055ad77e363aab25f87a76e0f984f8dfef5216c1ac914efcc07bd0ace",4,"cc3e70217e20d698399ce972960b844ec4fe290fdfd2b97a4832bf06afaf145e"],[16610592724,"473413140ddcfe8e4a8c911848c0caa885c86d5e0830b9e47be4e9f05585d4f5",4,"602c2dd4c83c7cae974b2ec7251e09f361ddd73973e64d78f95d659506af99a2"],[16610536862,"db0882e5adf883d292c54dac47a184a90e0d8e7f6fc6fc7ebb98240cc254d82c",3,"0ccbaf59b71c35efda73e061365a7d7c3ea9a72ea3575a1fcae928c7da0c13c8"],[16610024016,"9f4f9333cc3df3eee9aa3152a01289827f540ce27de830d8274edbcff92b8e0a",3,"cb1f040458733b51c1f6deb9f382e6fc485efc0f88e4d635b4000014f412d0d3"],[16611829016,"048f3c0b70f2f97757557ce8c710cbccd3b66f4a6c0a34623760a0e8ea2721e9",3,"d3fd67ea32acf63b699f477357dd7438d7e0d7b32ebee9814a3b54bb12be6aef"]]
-          
+          def actual(d,side,coord,angle):
+              c=(q(coord)+(1 if coord<.8 else -1)*arb(2)**-40)*(q(geom.R) if side else 1)
+              assert not side or c>0
+              angle=q(angle)
+              # Extract the centre derivative. At x=0 the known first segment is selected.
+              for ls in [yk if side else xk]+[z[0] for z in d[2]]:
+                  if c==0:assert ls[1]>2.**-43
+                  else:assert all((q(z) if isinstance(z,np.floating) else z)<c or (q(z) if isinstance(z,np.floating) else z)>c for z in ls)
+              A=[arb(0) for k in range(3)];B=A.copy()
+              for h,m,u,v in coefficients(side,d,c,arb(1)/(2**44),False):
+                  z=angle*m
+                  A[h]+=u[0]*(z.sin() if h==1 else z.cos())
+                  B[h]+=v[0]*(z.cos() if h==1 else z.sin())
+              E=sum(x*x for x in A)
+              F=sum(x*y for x,y in zip(A,B))
+              G=sum(y*y for y in B)
+              assert E>0 and E*G-F*F>0
+              return E,F,G
+          stage=int(os.environ['SECTION'])>=2
+          channels=[[[16604633254,"a1b9c58fc65fea8d0a0ca45fd61bfe8695b99486981659a7315b2c654c4a34c6",5,"07e3da5a1f6a82f12ab4262984f83cbb0e3a73df413b0f9bea892ee90d80322f"],[16603499034,"cf8ef3bc8751ca8252453e1308d4e4ce8fc00e4e0e62a64d13f53b8663707c61",4,"fbd29caea89a2a95b787a2ea3c1b17d87dd51e972aa910e508ba5c61fe9e1f48"],[16604606300,"9bb412bdc793ed5d4118f99153b7b9385871269920c70ff28eb4f1778544801e",4,"e3922aae906d60ac576681ec4f15ed87043f2d4a93df778ec1f3e7abfd41ee58"],[16607253084,"c0615e303a53f6fee02b9b45201152f435f5efb43b81f39f113597bdae1115fa",5,"a20e4a946decba8b8c8eaa1dd62403ded500b10ba1a2f752b696624298812140"],[16607835477,"1741331bb4ac8fa7dbc6a364831bd2d7170e2864a7c3f03d3f1d363e20c6c046",4,"3f86d90760a34656fb930dfabbd96156b4f08edd8ba443bcd88d1ef2f7028409"],[16608240582,"019ee5488ed098c57e5e7fa1699f311873fbe810d7907712c90d93470d0a01fa",4,"f2904aeb0d5f5b7142614719502924c183f08014ccca8d9d1386adc013c1b363"],[16608715211,"c9319c1b28f5dd20a0d9e2e1857eefcd6559727c2e287e202c98acb75525f994",4,"c273eaad1683a23ad54071753a226a3358bfd38c521a069d531d94eac1687bb3"],[16607926996,"5a77bd4c8ac66128828b5a9d76c8617c3c1bf8318738b71d532ef0d86e4fdd4c",4,"cba794b34e5182dfcd3655589717b9b347e8d7ec83520201b89fd69744b8447f"],[16608571061,"8b8f4abb58eba3c81fcc3f3e241c2492be5b5d5884204010c3506632be7db319",4,"a1bad9f94e1a40eb56dfee5caefda4f3f6b8ef3be27319a61886e788eedab564"]],[[16604669077,"cc6fd63b4ed6b021b66da622df0a4c341d067f23705e2d3a7605cbc857f4237c",5,"afb00d7b79a1775b988ad82582f1d114272100bf6fe587c616eeb130a9c78c6b"],[16605490831,"20f0bba69a724acbe88c73c766fd68259e0bb2745b82535b41b9f24141b928c5",4,"e84c3e30296c67cbae0f942382dc24da4d80d4215f4ced91d5766661bd66c7df"],[16605196770,"cd50f82ad341f3b03ce32d79e1ef65f747ad30ccf03416486c275dfe38579855",4,"661e3c77a4e71d3f339a7abc0cae2275f75a71cd54c6c7f6209a746f95b4c436"],[16607883122,"79dc7074fecb554ab7454bdf752ca8f940e4c36d8bffb9c213a4d5eb32f1563e",4,"7f5792b0685f3401250cb9971957a49fbb5460bb156b18bde01cba0a337ba310"],[16609540807,"108972b123320c666f69a2deb0698c2e13cb7c97d435a6548791ab69f6eccec7",4,"8ca35cf45bb9bb2b4e9f28df9865572c9803f1fa416a0750bd9c9b92741e2ce7"],[16609311668,"2c828bfc591e7b278b13da5ab2571951ec3f6f99016c740aa85341d0524010b4",4,"7c7f4059cceb00a088d0d29a82bf8dceb3be9b700cba4b5ca271d93af5a884a2"],[16608363960,"f4fb37f59ce2411fccfca2d277b755ead50825a3e90c54fb90373e55b29e51e6",4,"28dd2cbe42a60c08d13c80c8cb0059494ec0bdbd0a47b2a8ee56c5ae1ed76889"],[16609707397,"e3e5e03500c9d8a4e5969f23dab39936d6dbf1d7f175e0a83d3392cbff4d8783",4,"4cb1892ef0b270dff1de38bb9eb33c1ee2a1ce30f2ed8bdc951feb6c4b13ee69"],[16609780297,"3d5e74e40ca96bc584fbdb8566564cd9e4b75b21d83167718c76a0e9751f95e1",4,"eb1a9c3fd2b5816a367bcf67289563d3ce83a96df2a60b4a4ed3aa42a75caa51"],[16609797856,"e3fe2d12bd290c81fc61d9c92484d47a5dc78bb37dba134fd54ae21fa1e8688a",4,"934078c3a89ce54bf2419055d0f4e16cf5f7b77df1c5d45c437ae68abbde3511"],[16609994466,"23ca7fa1bf16451b1a362e33ea5413505c72ee24784a46b1924e7d785a631cad",4,"561f94faacfc92a1d797dd7abb571fdbf9eff359c39ed3b66a56c0059b60c086"],[16611265571,"6e4ccb6055ad77e363aab25f87a76e0f984f8dfef5216c1ac914efcc07bd0ace",4,"cc3e70217e20d698399ce972960b844ec4fe290fdfd2b97a4832bf06afaf145e"],[16610592724,"473413140ddcfe8e4a8c911848c0caa885c86d5e0830b9e47be4e9f05585d4f5",4,"602c2dd4c83c7cae974b2ec7251e09f361ddd73973e64d78f95d659506af99a2"],[16610536862,"db0882e5adf883d292c54dac47a184a90e0d8e7f6fc6fc7ebb98240cc254d82c",3,"0ccbaf59b71c35efda73e061365a7d7c3ea9a72ea3575a1fcae928c7da0c13c8"],[16610024016,"9f4f9333cc3df3eee9aa3152a01289827f540ce27de830d8274edbcff92b8e0a",3,"cb1f040458733b51c1f6deb9f382e6fc485efc0f88e4d635b4000014f412d0d3"],[16611829016,"048f3c0b70f2f97757557ce8c710cbccd3b66f4a6c0a34623760a0e8ea2721e9",3,"d3fd67ea32acf63b699f477357dd7438d7e0d7b32ebee9814a3b54bb12be6aef"]]][stage]
+          config=[244,142,69] if not stage else [434,284,83]
           def source():
               global xnew,ynew
               Z={}
-              for i,(aid,sha,count,inside) in enumerate(channels):
+              for i,(aid,sha,count,inside) in enumerate(channels[8:11]):
                   r=get_file(aid,sha).read('coupled-state.npz')
                   assert hashlib.sha256(r).hexdigest()==inside
                   with np.load(io.BytesIO(r)) as f:
-                      assert list(f['cfg'])==[434,284,83] and len(f['Z'])==len(f['ts'])==count
+                      assert list(f['cfg'])==config and len(f['Z'])==len(f['ts'])==count
                       if i:assert np.array_equal(f['xk'],xnew) and np.array_equal(f['yk'],ynew)
                       xnew,ynew=f['xk'].copy(),f['yk'].copy()
                       for t,z in zip(f['ts'],f['Z']):
                           assert t not in Z
                           Z[t]=z.copy()
-              assert len(Z)==62
-              Z[0.]=np.zeros_like(Z[1.])
+              assert stage and len(Z)>=3
+              Z[0.]=np.zeros_like(next(iter(Z.values())))
               return Z
           
-          bridges=[[16615491506,"9be3ddc2b54cae5ce7409e753e22a63ec4880241e31703441b8526a58e2d10a5",2,"de3815a4728f7ba8ba6a7802494f3611cc6ef3fcbf0bbf7b366026c75cb20dc2"],[16615491506,"9be3ddc2b54cae5ce7409e753e22a63ec4880241e31703441b8526a58e2d10a5",2,"de3815a4728f7ba8ba6a7802494f3611cc6ef3fcbf0bbf7b366026c75cb20dc2"],[16614589178,"ccddf67fd1dd4170f42a95a72588ecae3909f13cd01e33440499454a4f2fbf02",2,"c95f49460cef898a4eb012c964eebef2c5aebd272367f39d02fff8b95aa18a63"],[16614589178,"ccddf67fd1dd4170f42a95a72588ecae3909f13cd01e33440499454a4f2fbf02",2,"c95f49460cef898a4eb012c964eebef2c5aebd272367f39d02fff8b95aa18a63"]]
-          
-          orders=[[0,0.013671875,21,24,25],[0.013671875,0.015225383132953851,8,10,11],[0.015225383132953851,0.01953125,10,13,14],[0.01953125,0.08333333333333333,32,37,39],[0.08333333333333333,0.16666666666666666,29,34,35],[0.16666666666666666,0.25,25,30,32],[0.01953125,0.041666666666666664,19,24,25],[0.041666666666666664,0.08333333333333333,23,28,29],[0.08333333333333333,0.125,20,25,26],[0.125,0.16666666666666666,19,23,24],[0.16666666666666666,0.20833333333333334,18,22,23],[0.20833333333333334,0.25,17,21,22],[0.01953125,0.020833333333333332,8,9,10],[0.020833333333333332,0.041666666666666664,19,23,24],[0.041666666666666664,0.0625,16,21,22],[0.0625,0.08333333333333333,15,19,20],[0.08333333333333333,0.10416666666666667,15,18,19],[0.10416666666666667,0.125,14,18,19],[0.125,0.14583333333333334,14,17,18],[0.14583333333333334,0.16666666666666666,13,17,18],[0.16666666666666666,0.1875,13,17,18],[0.1875,0.20833333333333334,13,16,17],[0.20833333333333334,0.22916666666666666,13,16,17],[0.22916666666666666,0.25,14,16,17],[0.25,0.31640625,21,26,27],[0.31640625,0.3333333333333333,11,14,15],[0.3333333333333333,0.4166666666666667,23,28,29],[0.4166666666666667,0.5,23,28,29],[0.5,0.51953125,12,15,16],[0.51953125,0.5833333333333334,20,24,25],[0.5833333333333334,0.622,16,20,21],[0.622,0.6666666666666666,17,21,22],[0.6666666666666666,0.697,14,18,19],[0.697,0.703125,8,10,11],[0.703125,0.735,15,19,20],[0.735,0.75,11,14,15],[0.25,0.2916666666666667,17,21,22],[0.2916666666666667,0.31640625,13,17,17],[0.3333333333333333,0.375,16,20,21],[0.375,0.4166666666666667,16,20,21],[0.4166666666666667,0.4583333333333333,16,20,21],[0.4583333333333333,0.5,16,20,21],[0.51953125,0.5416666666666666,12,16,16],[0.5416666666666666,0.5833333333333334,16,20,21],[0.622,0.625,8,8,9],[0.625,0.6666666666666666,16,20,21],[0.703125,0.7083333333333334,8,10,11],[0.7083333333333334,0.735,14,17,18],[0.25,0.2708333333333333,12,16,17],[0.2708333333333333,0.2916666666666667,12,16,17],[0.2916666666666667,0.3125,12,16,16],[0.3125,0.31640625,8,9,10],[0.3333333333333333,0.3541666666666667,12,15,16],[0.3541666666666667,0.375,12,15,16],[0.375,0.3958333333333333,12,15,16],[0.3958333333333333,0.4166666666666667,12,15,16],[0.4166666666666667,0.4375,12,15,16],[0.4375,0.4583333333333333,12,15,16],[0.4583333333333333,0.4791666666666667,12,15,16],[0.4791666666666667,0.5,12,15,16],[0.51953125,0.5208333333333334,8,8,8],[0.5208333333333334,0.5416666666666666,12,15,16],[0.5416666666666666,0.5625,12,15,16],[0.5625,0.5833333333333334,12,15,16],[0.5833333333333334,0.6041666666666666,12,15,16],[0.6041666666666666,0.622,11,15,15],[0.625,0.6458333333333334,12,15,16],[0.6458333333333334,0.6666666666666666,12,16,16],[0.6666666666666666,0.6875,12,16,16],[0.6875,0.697,9,12,13],[0.7083333333333334,0.7291666666666666,12,16,17],[0.7291666666666666,0.735,8,10,11],[0.75,0.776,15,18,19],[0.776,0.8333333333333334,21,26,27],[0.8333333333333334,0.856,14,18,19],[0.856,0.916,24,29,31],[0.916,0.9166666666666666,8,8,8],[0.9166666666666666,0.951,21,25,26],[0.951,0.972,18,23,24],[0.972,1,27,31,32],[0.776,0.7916666666666666,12,15,16],[0.7916666666666666,0.8333333333333334,18,22,23],[0.856,0.875,13,17,18],[0.875,0.916,20,25,26],[0.951,0.9583333333333334,11,14,15],[0.9583333333333334,0.972,15,19,20],[0.75,0.7708333333333334,14,17,17],[0.7708333333333334,0.776,9,11,12],[0.7916666666666666,0.8125,13,17,18],[0.8125,0.8333333333333334,13,17,18],[0.8333333333333334,0.8541666666666666,14,17,18],[0.8541666666666666,0.856,8,8,9],[0.875,0.8958333333333334,14,18,19],[0.8958333333333334,0.916,15,19,19],[0.9166666666666666,0.9375,16,20,21],[0.9375,0.951,14,17,18],[0.972,0.9791666666666666,12,16,17],[0.9791666666666666,1,24,28,29]]
-          from math import comb
-          from functools import cmp_to_key
-          import ctypes,subprocess
-          exact=q
-          ctx.prec=384
-          eps=arb(2)**-52
-          def rnd(y):
-              s=float(y)
-              assert abs(y-exact(s)) < eps*abs(y)+arb(2)**-142, str(y)
-              return s
-          def rndv(y):
-              s=float(y)
-              assert abs(y-exact(s)) < eps, str(y)
-              return s
-          def lin(a):
-              return arb_mat([[exact(v) for v in x] for x in a])
-          def cosrow(i,n):
-              return (arb.pi()*i/n).cos()
-          def card(t,x):
-              prod=[arb(1)]
-              for y in x:prod.append(prod[-1]*(t-y))
-              a=arb(1)
-              L=len(x)-1
-              for j in range(L,-1,-1):
-                  prod[j]=prod[j]*a*((-1)**j)/(2 if j==L or not j else 1)
-                  a*=t-x[j]
-              den=sum(prod[:-1])
-              out=[p/den for p in prod[:-1]]
-              assert sum(map(abs,out))<10
-              return out
-          def bern(ww,s):
-              return [w*comb(25,k)*s**k*(1-s)**(25-k) for k,w in enumerate(ww)]
-          def angles(n):
-              out=np.empty((6,166,n+1))
-              for j in range(166):
-                  for k in range(n+1):
-                      a=arb.pi()*(j*k)/(2*n)
-                      c,s=map(rndv,[a.cos(),a.sin()])
-                      out[:,j,k]=[c,s,c,-s,c,-s]
-              return out
-          def convert(D,M,K,disk):
-              # columns of the T-coefficient maps for each radial/angular derivative
-              if not disk:
-                  a=[[int(i<l and (l-i)%2==1)*(1 if not i else 2)*l for l in range(D+1)] for i in range(D+1)]
-                  b=[[M*int(i==l) for l in range(D+1)] for i in range(D+1)]
-                  return arb_mat(a)*(2/exact(X)),arb_mat(b)
-              s=max(M+2*(K-1),1)
-              a=[[0]*K for i in range(s)]
-              b=[[0]*K for i in range(s)]
-              for j in range(K):
-                  # p(z)= sum_{u=0}^j binom(j,u) binom(j+m,j-u) (z-1)^(j-u) z^u
-                  for u in range(j+1):
-                      g=comb(j,u)*comb(j+M,j-u)
-                      for v in range(j-u+1):
-                          h=M+2*(u+v)
-                          if not h:continue
-                          A=g*comb(j-u,v)*(-1)**(j-u-v)
-                          L=h-1
-                          for w in range(L//2+1):
-                              l=L-2*w
-                              U=A*comb(L,w)*(1 if not l else 2)*(1<<(s-L))
-                              a[l][j]+=h*U;b[l][j]+=M*U
-              c=(arb(1)/(1<<s))/exact(geom.R)
-              return arb_mat(a)*c,arb_mat(b)*c
-          def physical_coeff(slab,disk,j,h,left):
-              # physical derivatives from the true endpoint data, including the exact seam
-              P=V0 if disk else U0
-              p=np.zeros((6,26,27,6))
-              A,B=map(exact,seam)
-              for ti in range(27):
-                  s,t=(slab,ti) if ti<26 else (0,0)
-                  for l in range(26):
-                      for a in ([0,1] if l%2 else [2]):
-                          y0,d0,f0=map(exact,P[s,t,j,:,l,a])
-                          if not disk and j+2==len(xk):
-                              y1,v,w=map(exact,V0[s,t,-1,:,l,a])
-                              d1=A*v;f1=A*A*w+B*v
-                          else:y1,d1,f1=map(exact,P[s,t,j+1,:,l,a])
-                          c=h*f0/2
-                          i=(y1-y0)/h-d0-c;k=d1-d0-2*c;v=h*f1/2-c
-                          coeff=[d0,c,10*i-4*k+v,-15*i+7*k-2*v,6*i-3*k+v]
-                          p[a,l,ti,:5]=[rnd((u+1)*z) for u,z in enumerate(coeff)]
-                          if not l:continue
-                          if disk:
-                              if not j:assert y0==0
-                              p[a+3,l,ti,0]=rnd(l*y0/left) if j else 0.
-                              p[a+3,l,ti,1:]=[rnd(l*z) for z in coeff]
-                          else:
-                              p[a+3,l,ti,0]=rnd(l*y0)
-                              p[a+3,l,ti,1:]=[rnd(l*h*z) for z in coeff]
-              mass=float(abs(p).sum(axis=(1,3)).max())
-              assert mass<120,(mass,disk,j)
-              return p,mass
-          
-          def spectral(side):
+          inputs=[[[16612239029,"0a64b00556ffc8983a142c8776502c1f44a317d8bc73edcbafefda5f05b21c8d",3,"cd40fa4444aa8d231108feb72d2d03e26a42c555fcbbc3bee940849b44cbf0bc"],"36e39fa747b5962e0081368fcbb7896910a20630b42c3e0110b3dad71db2c916",21,7],[[16614571276,"e5a08c499cd109b87a7e3cf323f7e5c66727a235fea13102d40970ef2c17cdb9",2,"277859a2d91bb3973872b1241481d82e5907716846b2ecdcf21107041edab04a"],"1f21dfc14f86b9e05b71bea39fd13043a8b02d3022e0d29d0750806cc4a59fab",12,7],[[16615491506,"9be3ddc2b54cae5ce7409e753e22a63ec4880241e31703441b8526a58e2d10a5",2,"de3815a4728f7ba8ba6a7802494f3611cc6ef3fcbf0bbf7b366026c75cb20dc2"],"6778cdc1337e16152432ed5dcc72c6a6940e0db9b73008c587349f320d552c95",36,7],[[16615491506,"9be3ddc2b54cae5ce7409e753e22a63ec4880241e31703441b8526a58e2d10a5",2,"de3815a4728f7ba8ba6a7802494f3611cc6ef3fcbf0bbf7b366026c75cb20dc2"],"6778cdc1337e16152432ed5dcc72c6a6940e0db9b73008c587349f320d552c95",37,7],[[16614589178,"ccddf67fd1dd4170f42a95a72588ecae3909f13cd01e33440499454a4f2fbf02",2,"c95f49460cef898a4eb012c964eebef2c5aebd272367f39d02fff8b95aa18a63"],"490c82309c9fb380b385e400b8840705e4d0d76e836204b0d6ec4e5207d75614",20,7],[[16614589178,"ccddf67fd1dd4170f42a95a72588ecae3909f13cd01e33440499454a4f2fbf02",2,"c95f49460cef898a4eb012c964eebef2c5aebd272367f39d02fff8b95aa18a63"],"490c82309c9fb380b385e400b8840705e4d0d76e836204b0d6ec4e5207d75614",21,7]]
+          def run(part):
+              global tstar
               mats=load_inputs()
-              out=np.zeros((6,58,114,120))
-              for g,((D,M,K),V,r) in enumerate(zip(cfgs,[zinit.reshape(1,-1),zold,zfine],[0,1,17])):
-                  pos=0
-                  for h in range(3):
-                      for m in range(int(h!=2),M+1,2):
-                          B=mats[g][m]
-                          n=B.ncols()
-                          C=lin(V[:,pos:pos+n])*B.transpose()
-                          pos+=n
-                          Q=arb_mat([a[D+1:] if side else a[:D+1] for a in C.tolist()])
-                          for b,P in enumerate(convert(D,m,K,side)):
-                              W=Q*P.transpose()
-                              out[3*b+h,m,r:r+len(V),:W.ncols()]=[[rnd(u) for u in z] for z in W.tolist()]
-                  assert pos==V.shape[1]
-              mass=float(abs(out).sum(axis=(1,3)).max())
-              print("TANGENT_MASS",mass,flush=True)
-              assert mass<.08
-              return out
-          def columns(side,index):
               Z=source()
-              stamp=np.array(sorted(Z));a,b=stamp[index:index+2]
-              cfg=[434,284,83]
-              static=[profile(c)[1] for c in (cases[0],layers[1],["Adapt",2,16601326007,"3c91f218db437e833283c47211647f54e464b09306bdea3a8a3125fa347f0966",8,"7c3efac5a42d2cdbdf31f1da4183986630d50f303d2e27618cc994958d45d321"])]
+              word,sha,j,n=inputs[part]
+              aid,z,N,inner=word
+              box=get_file(aid,z)
+              raw=box.read('coupled-state.npz')
+              report=box.read('coupled-report.json')
+              assert hashlib.sha256(raw).hexdigest()==inner and hashlib.sha256(report).hexdigest()==sha
+              with np.load(io.BytesIO(raw)) as data:
+                  kn=data["ts"].copy();assert N==len(data["ids"]) and list(data["ids"])==[36,37]
+                  pairC=data["C"].copy()
+                  C=data['C'][list(data['ids']).index(j)].copy()
+              logs=next(x[1] for x in json.loads(report) if x[0]==j)
+              a,b=kn[j:j+2]
+              assert a>0 and not C[0].any() and not C[-1].any()
               xy=[list(map(q,e)) for e in (xnew,ynew)]
-              def moving(z):return shape(side,cfg,-1.,list(map(q,z)),xy)
-              def initial(t):
-                  pieces=[]
-                  for f in static:
-                      w=cardinal(f['ts'],t)
-                      if 'ini' in f and w[0]!=0:
-                          pieces.append(shape(side,f['ini'],f['peak'],[w[0]*q(v) for v in f['z0']],None))
-                      if t:pieces.append(shape(side,f['cfg'],f['peak'],mulweights(w[1:],f['Z']),None))
-                  if t:pieces.append(moving(Z[t]))
-                  return pieces
-              T=[initial(0.),initial(a),initial(b)]
-              aid,sha,n,inside=bridges[[36,37,20,21].index(index)]
-              raw=get_file(aid,sha).read("coupled-state.npz")
-              assert hashlib.sha256(raw).hexdigest()==inside
-              with np.load(io.BytesIO(raw),allow_pickle=False) as f:
-                  assert np.array_equal(stamp,f['ts'])
-                  assert n==len(f['C'])
-                  C=f['C'][list(f['ids']).index(index)]
-                  assert not C[0].any() and not C[-1].any()
-                  T.extend([[moving(z)] for z in C[1:-1]])
-              return a,b,T
-          def clock(index,a,b,h):
-              sl=0 if b<=.25 else 1 if b<=.75 else 2
-              ta,tb=map(q,[0.,.25,.75,1.][sl:sl+2])
-              assert ta<=q(a)<q(b)<=tb
-              d=next(x[2] for x in orders if x[0]==a and x[1]==b)
-              N=2*(max(d,h)+h)
-              assert h in (8,16)
-              ref=np.zeros(141);ref[[26,27,44]]=1.
-              T=[ref];F=[np.eye(h+2)[0]]
-              for i in range(N+1):
-                  u=(1-cosrow(i,N))/2 if i not in (0,N,N//2) else q(i/N)
-                  t=q(a)*(1-u)+q(b)*u
-                  row=bern(list(map(q,wt[sl])),(t-ta)/(tb-ta))
-                  T.append([rndv(s/sum(row)) for s in row]+[0.]+list(map(rndv,card(t,list(map(q,told)))+card(t,list(map(q,tfine))))))
-                  # Actual polynomial of degree h on ideal cosine extrema.
-                  weights=[]
-                  for j in range(1,h):
-                      weights.append((1+2*sum(cosrow(i*k,N)*cosrow(j*k,h) for k in range(1,h))+(-1)**j*cosrow(i*h,N))/h)
-                  assert sum(map(abs,weights))<6
-                  F.append([0.,rndv(1-u),rndv(u)]+list(map(rndv,weights)))
-              return sl,N,np.array(T),np.array(F)
-          def union(K,V,side):
-              H=K[:]
-              for row in V:
-                  for grid,L,v in row:H+=grid
-              def compare(x,y):
-                  if x is y or x==y:return 0
-                  if x<y:return -1
-                  if x>y:return 1
-                  raise ArithmeticError((x,y))
-              H.sort(key=cmp_to_key(compare))
-              S=[]
-              for y in H:
-                  if S:
-                      x=S[-1]
-                      if not x<y:continue
-                      if side and x!=0:
-                          while y>x*q(1.125):
-                              x=x*q(1.12)
-                              S.append(x)
-                  S.append(y)
-              return S
-          
-          def tangents(fields,c,d,side):
-              # Exact polynomial evaluation in z=(r-c)/d. Angular regular disk row uses r^{-1}.
-              V=np.zeros((len(fields),6,166,6))
-              total=np.zeros_like(V)
-              origin=c==0
-              for label,row in enumerate(fields):
-                  for K,L,v in row:
-                      V.fill(0.)
-                      F=spline(K,L,v,c,d)
+              cfg=config
+              def at(t):
+                  global tstar
+                  tstar=t
+                  p,v=raw_layers()
+                  v.append((cfg,-1.,list(map(q,Z[t])),xy))
+                  return p,v
+              ini,L=at(a);ini2,R=at(b)
+              dt=arb(2)**-44
+              def sx(rows,s,c,qang):
+                  ans=[arb(0) for k in range(6)]
+                  for K,L,V in rows:
+                      A=spline(K,L,V,c,dt)
                       for h in range(3):
                           for j in range(L):
-                              m=j*2+int(h!=2)
-                              k=h*L+j
-                              for i in range(1,6):
-                                  f=F[i,k]
-                                  V[label,h,m,i-1]+=rnd(i*f/d)
-                                  if m:V[label,3+h,m,i]+=rnd(m*f/(d if side else 1))
-                              if m:
-                                  f=F[0,k]
-                                  if side and origin:assert abs(f)<arb("1e-45")
-                                  else:V[label,3+h,m,0]+=rnd(m*f/(c if side else 1))
-                      assert np.max(abs(V).sum(axis=(2,3)))<.25
-                      total+=V
-              V=total
-              top=float(np.max(abs(V).sum(axis=(2,3))))
-              assert top<.25,top
-              return V,top
-          def radial(side,K,j,left,h,a,d,N):
-              U=[];V=[];R=[];L=[];B=[]
-              right=q(geom.R if side else X)
-              half=d/right/(2 if side else 1)
-              assert half<q(.005)
-              # The common regular frame at zero removes the constant polar mode analytically.
-              for i in range(N+1):
-                  w=(1-cosrow(i,N))/2 if i not in (0,N,N//2) else q(i/N)
-                  r=a+d*w;z=(r-left)/h
-                  t=r/right if side else 2*r/right-1
-                  A=[arb(1),t]
-                  for k in range(2,120):A.append(2*t*A[-1]-A[-2])
-                  R.append(list(map(rndv,A)))
-                  Xp=[z**k for k in range(6)]
-                  Zp=[w**k for k in range(6)]
-                  U.append(list(map(rndv,Xp)))
-                  L.append(list(map(rndv,Zp)))
-                  if side:
-                      if j:Xp=[left/r]+[h*p/r for p in Xp[1:]]
-                      else:Xp=[arb(0)]+Xp[:5]
-                      if a!=0:Zp=[a/r]+[d*p/r for p in Zp[1:]]
-                      else:Zp=[arb(0)]+Zp[:5]
-                  V.append(list(map(rndv,Xp)))
-                  B.append(list(map(rndv,Zp)))
-              return np.array([U]*3+[V]*3),np.array(R),np.array([L]*3+[B]*3)
-          kernel=r"""
-          #include <math.h>
-          #include <algorithm>
-          static double spec(double a,double b,double c){
-              return .5*(fabs(a+c)+hypot(a-c,2*b));
-          }
-          extern "C" void scan(double *A,double *B,double *W,int nt,int nr,int na,double *out){
-              int stride=nr*na,block=nt*stride;
-              double worst=0,speed=0,frame=0;
-              int at=0;
-              for(int i=0;i<stride;i++){
-                  int j=i%na;
-                  const double a=W[j],b=W[j+na],c=W[j+2*na];
-                  double old[3]={};
-                  for(int l=0;l<nt;l++){
-                      double u=0,v=0,w=0,mass=0;
-                      double e=0,f=0,g=0;
-                      for(int h=0;h<3;h++){
-                          int k=h*block+l*stride+i;
-                          const double x=A[k]*a+A[k+3*block]*b,y=A[k]*b+A[k+3*block]*c;
-                          const double p=B[k]*a+B[k+3*block]*b,q=B[k]*b+B[k+3*block]*c;
-                          mass+=p*p+q*q;
-                          e+=(x+p)*(x+p);f+=(x+p)*(y+q);g+=(y+q)*(y+q);
-                          u+=(2*x+p)*p;v+=p*y+x*q+p*q;w+=(2*y+q)*q;
-                      }
-                      speed=std::max(speed,mass);
-                      if(!l){
-                          old[0]=u;old[1]=v;old[2]=w;
-                          frame=std::max(frame,spec(e-1.,f,g-1.));
-                      } else {
-                          double val=spec(u-old[0],v-old[1],w-old[2]);
-                          if(val>worst){worst=val;at=l*stride+i;}
-                      }
-                  }
-              }
-              out[0]=worst;out[1]=frame;out[2]=sqrt(speed);out[3]=at;
-          }
-          """
-          def machine():
-              Path("matrix.cpp").write_text(kernel)
-              subprocess.check_call("g++ -march=native -O3 -fno-fast-math -ffp-contract=off -fPIC -shared -o matrix.so matrix.cpp".split())
-              lib=ctypes.CDLL("./matrix.so")
-              f=lib.scan;pt=np.ctypeslib.ndpointer(dtype='float64',flags='C_CONTIGUOUS')
-              f.argtypes=[pt,pt,pt,ctypes.c_int,ctypes.c_int,ctypes.c_int,pt]
-              f.restype=None
-              return f
-          def precond(T,Q):
-              # The coefficients define the exact test matrix. The quality of the fit is checked afterward.
-              J=T.reshape(2,3,-1)
-              E=np.einsum('hkn,jkn->nhj',J,J)
-              v,L=np.linalg.eigh(E)
-              assert np.min(v)>.01
-              W=(L/np.sqrt(v[:,None,:]))@L.transpose(0,2,1)
-              rows=[]
-              for i,j,k in [(0,0,0),(0,1,1),(1,1,0)]:
-                  M=Q[k,(2 if k else 0):17:2]
-                  y=np.linalg.lstsq(M.T,W[:,i,j],rcond=None)[0]
-                  rows.append(y)
-              mass=math.sqrt(sum((1+(i==1))*np.abs(v).sum()**2 for i,v in enumerate(rows)))
-              assert mass<28
-              return np.array([v@Q[k,(2 if k else 0):17:2] for k,v in zip([0,1,0],rows)]),mass
-          def radial_eval(C,tab):
-              # C is 6 x nt x m x d, tab is 6 x r x d
-              h,t,m,d=C.shape
-              return (C.reshape(h,t*m,d)@tab.transpose(0,2,1)).reshape(h,t,m,-1).transpose(0,1,3,2)
-          def product(s,N,old,spectra,C,Q,r,rad,sp):
-              nt=len(s)
-              F=radial_eval(C,sp)
-              # Native and spectral parts stay separate until after radial evaluation.
-              D=radial_eval(old,r)
-              A=radial_eval(spectra,np.broadcast_to(rad,(6,*rad.shape)))
-              A[:,:,:,:26]+=D
-              P=(A.reshape(6,-1,58)@Q[:,:58]).reshape(6,nt,N+1,-1)
-              B=(F.reshape(6,-1,166)@Q).reshape(6,nt,N+1,-1)
-              assert np.all(np.isfinite(P)) and np.all(np.isfinite(B))
-              return P,B
-          
-          def public_npz(aid,sha,inside):
-              with get_file(aid,sha) as arc:raw=arc.read("coupled-state.npz")
-              assert hashlib.sha256(raw).hexdigest()==inside
-              return np.load(io.BytesIO(raw))
-          def cell(K,r):
-              if r==K[0]:return 0
-              if r==K[-1]:return len(K)-2
-              lo,hi=0,len(K)-1
-              while hi>lo+1:
-                  j=(lo+hi)//2
-                  if K[j]<=r:lo=j
-                  elif r<K[j]:hi=j
-                  else:raise ArithmeticError(('unordered point',str(K[j]),str(r)))
-              assert K[lo]<=r<=K[hi]
-              return lo
-          def angular(m,h,theta):
-              c=(m*theta).cos();s=(m*theta).sin()
-              return (s,c) if h==1 else (c,-s)
-          def Z3():return [arb(0),arb(0),arb(0)]
-          def add(U,V):return [[u+v for u,v in zip(a,b)] for a,b in zip(U,V)]
-          def direct_native(t,side,r,theta):
-              sl=0 if t<.25 else 1 if t<.75 else 2
-              t0,t1=map(q,[0.,.25,.75,1.][sl:sl+2])
-              w=bern(list(map(q,wt[sl])),(q(t)-t0)/(t1-t0))
-              d=sum(w);w=[v/d for v in w]
-              K=list(map(q,yk if side else xk));j=cell(K,r);h=K[j+1]-K[j];z=(r-K[j])/h
-              P=V0 if side else U0
-              def pick(arr):
-                  return sum((v*q(f) for v,f in zip(w,arr) if v!=0),arb(0))
-              S=[Z3(),Z3()]
-              for l in range(26):
-                  for a0 in ([0,1] if l%2 else [2]):
-                      x,v,k=[pick(P[sl,:,j,k0,l,a0]) for k0 in range(3)]
-                      if not side and j+2==len(K):
-                          y,b,c=[pick(V0[sl,:,-1,k0,l,a0]) for k0 in range(3)]
-                          b,c=q(seam[0])*b,q(seam[0])**2*c+q(seam[1])*b
-                      else:y,b,c=[pick(P[sl,:,j+1,k0,l,a0]) for k0 in range(3)]
-                      D=h*v;K0=h*h*k/2
-                      i=y-x-D-K0;f=h*b-D-2*K0;g=h*h*c/2-K0
-                      p=[x,D,K0,10*i-4*f+g,-15*i+7*f-2*g,6*i-3*f+g]
-                      pos=sum(b*z**n for n,b in enumerate(p))
-                      dr=sum(n*p[n]*z**(n-1)/h for n in range(1,6))
-                      co,si=angular(l,a0,theta)
-                      S[0][a0]+=co*dr
-                      if l:S[1][a0]+=si*l*(dr if side and r==0 else pos/r if side else pos)
-              return S
-          def old_spectral(t,side,M):
-              s=card(q(t),list(map(q,told)))
-              f=card(q(t),list(map(q,tfine)))
-              V=[[s[0]*q(v) for v in zinit],mulweights(s[1:],zold),mulweights(f,zfine)]
-              out=[]
-              for g,((D,N,K),A,zz) in enumerate(zip(cfgs,M,V)):
-                  k=0
-                  for h in range(3):
-                      for m in range(int(h!=2),N+1,2):
-                          B=A[m];n=B.ncols()
-                          coef=B*arb_mat([[z] for z in zz[k:k+n]]);k+=n
-                          local=arb_mat([[coef[j,0]] for j in (range(D+1,D+K+1) if side else range(D+1))])
-                          a,b=convert(D,m,K,side)
-                          out.append((h,m,[z[0] for z in (a*local).tolist()],[z[0] for z in (b*local).tolist()]))
-                  assert k==len(zz)
-              return out
-          def spec_point(modes,side,r,theta):
-              z=r/q(geom.R) if side else 2*r/q(X)-1
-              T=[arb(1),z]
-              for k in range(2,124):T.append(2*z*T[-1]-T[-2])
-              V=[Z3(),Z3()]
-              for h,m,A,B in modes:
-                  c,s=angular(m,h,theta)
-                  V[0][h]+=c*sum(a*b for a,b in zip(A,T))
-                  V[1][h]+=s*sum(a*b for a,b in zip(B,T))
-              return V
-          def spline_point(field,side,r,theta):
-              K,L,v=field;i=cell(K,r);lo=K[i];d=K[i+1]-lo
-              A=spline(K,L,v,lo,d);z=(r-lo)/d;V=[Z3(),Z3()]
-              for h in range(3):
-                  for j in range(L):
-                      m=2*j+int(h!=2);k=h*L+j
-                      dr=sum(i*A[i,k]*z**(i-1) for i in range(1,6))/d
-                      val=sum(A[i,k]*z**i for i in range(6))
-                      c,s=angular(m,h,theta)
-                      V[0][h]+=dr*c
-                      if m:V[1][h]+=s*m*(dr if side and r==0 else val/r if side else val)
-              return V
-          
-          def dot3(a,b):return sum(x*y for x,y in zip(a,b))
-          def direction(P,w):
-              m=dot3(P[1],P[1]);f=dot3(P[0],P[1])
-              d=dot3(P[0],P[0])-f*f/m
-              a,b=map(q,w);n=(a*a+b*b).sqrt()
-              return a/(d.sqrt()*n),b/(m.sqrt()*n)-a*f/(m*d.sqrt()*n)
-          def state(S,ij):
-              a,b=ij;return [a*x+b*y for x,y in zip(*S)]
-          def run(part):
-              import gc
-              assert part==0
-              with get_file(16619432179,'d827e87e5c93f802ab8a80c19edfccbafe986a43e9f35695f99336d9164f5318') as z:
-                  b=z.read("true-global-affine-1.json")
-              assert hashlib.sha256(b).hexdigest()=="2b7feff317745548b2beec31305c7eca1c7f7db50651b25e7f065bbd46be02c8"
-              report=json.loads(b);t=report['t'];dual=report['dual'];assert t==31/48 and dual
-              free=[16615708887,"9c23977d79f6eed9701181bf40e1ce783083bfa3d3dd8affd4b5541c83f3ec20","4ac4a27e61e4b032b77a616007d133a08c19ccd1f7191f13ae54b290781036a5"]
-              with public_npz(*free) as f:
-                  Z=f['Z'].copy();Xn=[list(map(q,f[k])) for k in ('xk','yk')];cfg=f['cfg'].tolist()
-                  assert len(Z)==6 and float(f['t'])==t and cfg==[434,284,83]
-              aid,sha,n,ins=channels[9]
-              with public_npz(aid,sha,ins) as f:
-                  assert np.array_equal(Z[0],f['Z'][list(f['ts']).index(t)])
-              fam=[profile(v)[1] for v in (cases[0],layers[1],["Adapt",2,16601326007,"3c91f218db437e833283c47211647f54e464b09306bdea3a8a3125fa347f0966",8,"7c3efac5a42d2cdbdf31f1da4183986630d50f303d2e27618cc994958d45d321"])]
-              M=load_inputs()
-              contacts=[(int(site[0]),float(site[1]),float(site[2]),v) for _,site,sg,v in dual]
-              n=len(contacts)
-              contacts.extend([(1,0.,0.,[1.,0.]),(1,0.,0.,[0.,1.]),(0,0.,0.,[1.,0.])])
-              jets={};dirs={}
-              for side in (0,1):
-                  labels=[i for i,(s,*_) in enumerate(contacts) if s==side]
-                  for it,clock in enumerate([0.,t]):
-                      spec=old_spectral(clock,side,M)
-                      B={}
-                      for i in labels:
-                          _,r,th,_=contacts[i];r,th=q(r),q(th)
-                          B[i]=add(direct_native(clock,side,r,th),spec_point(spec,side,r,th))
-                      for f in fam:
-                          w=cardinal(f['ts'],clock)
-                          data=[]
-                          if 'ini' in f and w[0]!=0:data.append((f['ini'],[w[0]*q(v) for v in f['z0']]))
-                          if clock:data.append((f['cfg'],mulweights(w[1:],f['Z'])))
-                          for cfg2,coef in data:
-                              field=shape(side,cfg2,f['peak'],coef,None)
-                              for i in labels:
-                                  _,r,th,_=contacts[i]
-                                  B[i]=add(B[i],spline_point(field,side,q(r),q(th)))
-                      if not it:
-                          for i in labels:dirs[i]=direction(B[i],contacts[i][3])
-                      else:
-                          for k,z in enumerate(Z):
-                              field=shape(side,cfg,-1.,list(map(q,z)),Xn)
-                              for i in labels:
-                                  _,r,th,_=contacts[i]
-                                  jets[i,k]=state(add(B[i],spline_point(field,side,q(r),q(th))),dirs[i])
-                      print('DIRECTED_POINTS',side,clock,len(labels),flush=True);gc.collect()
-              output=[]
-              for k in range(6):
-                  wt=[q(v[0]) for v in dual];sg=[q(v[2]) for v in dual]
-                  slopes=[[sg[i]*u*u for u in jets[i,k]] for i in range(n)]
-                  b=[sg[i]*10**9*(dot3(jets[i,k],jets[i,k])-1) for i in range(n)]
-                  balance=[sum(w*v[h] for w,v in zip(wt,slopes)) for h in range(3)]
-                  value=sum(x*y for x,y in zip(wt,b));mass=sum(wt);fees=[]
-                  for h in range(3):
-                      vv=jets[n+h,k]
-                      for j in range(3):
-                          if j!=h:assert vv[j].contains(0) and abs(vv[j])<arb('1e-40')
-                      u=vv[h]**2
-                      assert u>q(.99)
-                      b0=10**9*(u-1)
-                      m=(balance[h]**2+arb('1e-75')).sqrt()
-                      plus=(m-balance[h])/(2*u);minus=(m+balance[h])/(2*u)
-                      # |balance| <= m, so these nonnegative weights cancel this diagonal entry exactly.
-                      mass+=plus+minus;value+=(plus-minus)*b0;fees.append(str(plus+minus))
-                  lb=value/mass
-                  force=[2*sum(w*e*dot3(jets[i,0],[a-b for a,b in zip(jets[i,k],jets[i,0])]) for i,(w,e) in enumerate(zip(wt,sg))),
-                         sum(w*e*sum((a-b)**2 for a,b in zip(jets[i,k],jets[i,0])) for i,(w,e) in enumerate(zip(wt,sg)))]
-                  rec=dict(candidate=k,lower_ppb=str(lb),repair_mass=fees,old_contact_physical_update_ppb=[str(10**9*x) for x in force],bare=[str(v) for v in b])
-                  output.append(rec)
-                  print('AFFINE_DIRECTIONAL_FLOOR',k,rec,flush=True)
-              Path('coupled-report.json').write_text(json.dumps(dict(t=t,contacts=contacts,old_dual=dual,poses=output),indent=1)+'\n')
-              if not arb(output[0]['lower_ppb'])>q(.18):print('REVIEW_FIRST_MOMENT',output[0]['lower_ppb'],flush=True)
-              print('AFFINE_DIRECTED_DONE',hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
+                              m=2*j+int(h!=2);phi=qang*m
+                              e=phi.sin() if h==1 else phi.cos()
+                              g=phi.cos() if h==1 else phi.sin()
+                              ans[h]+=e*A[1,h*L+j]/dt
+                              ans[3+h]+=g*(m if h==1 else -m)*A[0,h*L+j]/(c if s else 1)
+                  return ans
+              def base_native(s,t,c,qang,control=None):
+                  M=native(s,t,control)(c,dt)
+                  ans=[arb(0) for k in range(6)]
+                  for j,(h,m) in enumerate(k for k in labels if k[1]<=25):
+                      phi=qang*m;f=phi.sin() if h==1 else phi.cos();g=phi.cos() if h==1 else phi.sin()
+                      ans[h]+=f*M[1,j]/dt
+                      ans[3+h]+=g*(m if h==1 else -m)*M[0,j]/(c if s else 1)
+                  return ans
+              def spectral_node_tables(s,c,angle):
+                  banks=[]
+                  for (D,M,K),blocks,S in zip(cfgs,mats,(np.atleast_2d(zinit),zold,zfine)):
+                      pos=0;out=[[arb(0) for j in range(6)] for i in range(len(S))]
+                      once={}
+                      for h in range(3):
+                          for m in range(int(h!=2),M+1,2):
+                              if m not in once:
+                                  rv=[arb(0)]*(D+1+K);dr=rv.copy()
+                                  if not s:
+                                      v=2*c/q(X)-1;rv[0]=arb(1);rv[1]=v;dr[1]=2/q(X)
+                                      for j in range(2,D+1):
+                                          rv[j]=2*v*rv[j-1]-rv[j-2];dr[j]=4*rv[j-1]/q(X)+2*v*dr[j-1]-dr[j-2]
+                                  else:
+                                      R0=q(geom.R);v=c/R0;w=v*v-1
+                                      for j in range(K):
+                                          for kk in range(j+1):
+                                              l=j-kk;n=2*kk+m;f=math.comb(j,kk)*math.comb(j+m,j-kk)
+                                              rv[D+1+j]+=f*w**l*v**n
+                                              if n:dr[D+1+j]+=f*n*w**l*v**(n-1)/R0
+                                              if l:dr[D+1+j]+=f*2*l*w**(l-1)*v**(n+1)/R0
+                                  T=blocks[m];V=arb_mat([dr,rv])*T
+                                  once[m]=arb_mat([[V[0,j],V[1,j]] for j in range(V.ncols())])
+                              B=once[m];n=B.nrows()
+                              W=arb_mat([[q(x) for x in row] for row in S[:,pos:pos+n]])*B
+                              pos+=n
+                              z=angle*m;P=z.sin() if h==1 else z.cos();Q=(z.cos() if h==1 else z.sin())*(m if h==1 else -m)/(c if s else 1)
+                              for i in range(len(S)):
+                                  out[i][h]+=P*W[i,0];out[i][3+h]+=Q*W[i,1]
+                      assert pos==S.shape[1];banks.append(out)
+                  return banks
+              def project(P,w):
+                  return [sum((z*v[j] for z,v in zip(w,P)),arb(0)) for j in range(6)]
+              def tnode(n,i):
+                  if i==0:return arb(0)
+                  if i==n:return arb(1)
+                  if 2*i==n:return arb(1)/2
+                  return (1-(arb.pi()*i/n).cos())/2
+              def relative(Y,B):
+                  def ip(x,y):return sum((v*w for v,w in zip(x,y)),arb(0))
+                  X,V=Y[:3],Y[3:];I,J=B[:3],B[3:]
+                  E,F,G=ip(I,I),ip(I,J),ip(J,J);c=F/E;h=G-c*F
+                  a,b,d=ip(X,X)-E,ip(X,V)-F,ip(V,V)-G
+                  e=a/E;f=(b-c*a)/(E*h).sqrt();g=(d-2*c*b+c*c*a)/h
+                  return (abs(e+g)+((e-g)**2+4*f*f).sqrt())*500000000
+              N=512;freq=[(arb.pi()*k/N).cos() for k in range(2*N)]
+              def cardinal_cos(n,i):
+                  if i%(N//n)==0:return [arb(int(j==i//(N//n))) for j in range(n+1)]
+                  rows=[]
+                  for j in range(n+1):
+                      w=1+(-1)**j*freq[(i*n)%(2*N)]+2*sum((freq[(i*k)%(2*N)]*freq[(j*k*(N//n))%(2*N)] for k in range(1,n)),arb(0))
+                      rows.append(w/(n*(2 if j in (0,n) else 1)))
+                  return rows
+              # Original binary knot values and original endpoint weights define each rational basis.
+              g8=.5-.5*np.cos(np.pi*np.arange(9)/8);g8[4]=.5
+              L8=list(map(q,g8))
+              def dcard(j):
+                  v=[arb((-1)**i)/(2 if i in (0,8) else 1) for i in range(9)]
+                  a=[v[i]/(v[j]*(L8[j]-L8[i])) if i!=j else arb(0) for i in range(9)]
+                  a[j]=-sum(a)
+                  return a
+              def barden(x,K):
+                  p=[arb(1)]
+                  for c in K:p.append(p[-1]*(x-c))
+                  right=arb(1);V=[arb(0)]*len(K)
+                  for i in reversed(range(len(K))):
+                      V[i]=p[i]*right*((-1)**i)/(2 if not i or i==len(K)-1 else 1)
+                      right*=x-K[i]
+                  den=sum(V)
+                  assert not den.contains(0)
+                  return [v/den for v in V],den
+              T1=list(map(q,told));T2=list(map(q,tfine));bt=list(map(q,wt[1]))
+              lo,mid,hi=map(q,kn[36:39]);side_time=j-36;assert side_time in (0,1)
+              dl,dr=mid-lo,hi-mid
+              span=dr if side_time else -dl
+              t_other=float(hi if not side_time else lo)
+              _,extra_endpoint=at(t_other)
+              free_word=[16615708887,"9c23977d79f6eed9701181bf40e1ce783083bfa3d3dd8affd4b5541c83f3ec20","4ac4a27e61e4b032b77a616007d133a08c19ccd1f7191f13ae54b290781036a5"]
+              rr=get_file(*free_word[:2]).read('coupled-state.npz');assert hashlib.sha256(rr).hexdigest()==free_word[2]
+              with np.load(io.BytesIO(rr)) as f:
+                  assert len(f['Z'])==6 and np.array_equal(f['Z'][0],Z[kn[37]])
+                  offset=[q(x)-q(y) for x,y in zip(f['Z'][4],f['Z'][0])]
+              Vshift=mulweights(dcard(0),pairC[1]);VL=mulweights(dcard(8),pairC[0])
+              gapcoef=[(r/dr-l/dl)*span*(1 if not side_time else -1)/2 for l,r in zip(VL,Vshift)]
+              site0=[]
+              for row in sorted(logs,key=lambda v:-v[2][-1][0]):
+                  ir,rad,ang=row[2][-1][-1];surface=int(ir>=config[0]*n+2)
+                  if rad<.0001 or rad>(.9999 if surface else 3.1999):continue
+                  if any(surface==ss and abs(r-rad)<.02 and abs(g-ang)<.08 for ss,r,g in site0):continue
+                  site0.append((surface,rad,ang))
+                  if len(site0)==2:break
+              sites=site0+[(0,1.40448,.86013),(0,1.9669762128121957,.3139210211860207),(0,2.203266297269382,1.1699848291050903)]
+              # For all rational denominators, prefix/suffix evaluation also covers exact old knot clocks.
+              d0=25+len(T1)-1+len(T2)-1+8
+              degGram=2*(d0+8)
+              N=2048;neq=4
+              osc=(arb.pi()*degGram/(2*N)).cos()
+              oscD=(arb.pi()*(2*d0)/(2*N)).cos()
+              grid=[]
+              for sub in range(neq):
+                  packet=[];dens=[];use=[]
+                  for k in range(N+1):
+                      frac=tnode(N,k)
+                      u=(sub+frac)/neq
+                      clock=q(a)+(q(b)-q(a))*u
+                      s8,den8=barden(u,L8)
+                      w1,d1=barden(clock,T1);w2,d2=barden(clock,T2)
+                      y=(clock-q(.25))/q(.5)
+                      nativew=[bb*math.comb(25,k)*y**k*(1-y)**(25-k) for k,bb in enumerate(bt)]
+                      den0=sum(nativew);nativew=[v/den0 for v in nativew]
+                      packet.append(nativew+w1+w2+s8);dens.append(den0*d1*d2*den8);use.append(u)
+                  center=dens[N//2];assert not center.contains(0)
+                  values=[(v/center)**2 for v in dens]
+                  mi=q(min(float(v) for v in values));ma=q(max(float(v) for v in values));pulse=(mi+ma)/2
+                  bound=max(abs(v-pulse).upper() for v in values)/oscD
+                  lowD=pulse-bound
+                  assert lowD>0
+                  grid.append((use,arb_mat(packet),values,lowD))
+                  print('RATIONAL_DENOMINATOR',j,sub,str(lowD),str(pulse+bound),degGram,N,flush=True)
+              cache={};out=[]
+              for side,rad,ang in sites:
+                  c=(q(rad)+(1 if rad<.8 else -1)*arb(2)**-40)*(q(geom.R) if side else 1);angle=q(ang)
+                  if side not in cache:
+                      def shapes(z):return [shape(side,*col) for col in z]
+                      all_ends=[shapes(z) for z in (ini,L,R,extra_endpoint)]
+                      aux=[shapes([(cfg,-1.,z,xy)]) for z in (offset,gapcoef)]
+                      for z in C:aux.append(shapes([(cfg,-1.,list(map(q,z)),xy)]) if np.any(z) else [])
+                      cache[side]=(all_ends,aux)
+                  all_ends,aux=cache[side]
+                  ini0,lcl,rcl,ocl=[sx(e,side,c,angle) for e in all_ends]
+                  ds,zz,*small=[sx(e,side,c,angle) for e in aux]
+                  A0,B0,C0=(lcl,rcl,ocl) if not side_time else (ocl,lcl,rcl)
+                  D0=[span*(1 if not side_time else -1)*((x-y)/dr-(y-z)/dl)/2+w for x,y,z,w in zip(C0,B0,A0,zz)]
+                  banks=spectral_node_tables(side,c,angle)
+                  native_rows=[base_native(side,q(.5),c,angle,control=k) for k in range(26)]
+                  tables=native_rows+banks[0]+banks[1]+banks[2]+small
+                  ref=[w+x+y+z for w,x,y,z in zip(base_native(side,arb(0),c,angle),banks[0][0],banks[2][0],ini0)]
+                  assert len(tables)==26+len(T1)+len(T2)+9
+                  loc=[]
+                  for g,(uv,weights_,dens,lowD) in enumerate(grid):
+                      vals=weights_*arb_mat(tables)
+                      gains=[[] for t in range(3)]
+                      for i,u in enumerate(uv):
+                          sout=u if side_time else 1-u;h0=(1-sout)**2*(1+2*sout);h1=sout*(1-sout)**2
+                          y=[vals[i,k]+(1-u)*lcl[k]+u*rcl[k] for k in range(6)]
+                          f=[x+h0*d for x,d in zip(y,ds)]
+                          k1=[x+h1*d for x,d in zip(f,D0)]
+                          for n_,v in enumerate([y,f,k1]):gains[n_].append(relative(v,ref))
+                      prices=[]
+                      for bs in gains:
+                          it=max(range(len(bs)),key=lambda i:float(bs[i]))
+                          li=math.floor(float(bs[it])*1e7-1)/1e7
+                          numer=max((v*n).upper() for v,n in zip(bs,dens))
+                          bound=numer/(lowD*osc)
+                          hh=math.ceil(float(bound)*1e7+1)/1e7
+                          assert q(li)<bs[it] and bound<q(hh)
+                          prices.append([li,hh,float(uv[it])])
+                      loc.append(prices)
+                  rec=dict(side=side,rad=rad,angle=ang,sub=loc,whole=[[max(row[k][0] for row in loc),max(row[k][1] for row in loc)] for k in range(3)])
+                  out.append(rec);print('TRUE_RATIONAL_WELD_CONTACT',j,rec,flush=True)
+                  Path('coupled-report.json').write_text(json.dumps(dict(pair=j,degree_limit=degGram,n=N,cells=neq,sites=out))+'\n')
+              print('RATIONAL_WELD_SHA',j,hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -835,7 +708,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: true-affine-pressure-on-six-poses
+          name: true-rational-weld-contact-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
