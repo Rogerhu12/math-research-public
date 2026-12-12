@@ -419,3 +419,5 @@
 - [C 的独立相链刚性回环](results/R940-a-rigid-twisted-return-band-links-the-exact-screw-strip-and-keeps-one-common-metric-on-two-positive-width-parts-of-a-closed-torus.md) 13个真姿位的刚回环与原共g螺带全时严格分开，初原带与回环双序R=.718有向封，初整D<7.12、两签与末跨弦>7.79558。两个正宽片均保真固定三Gram，两连接区仍需整谱/全时厚度。
 
 - R940 已证明 [焦压放大](results/R940-the-three-pressure-blowups-and-the-normal-jet-on-their-entire-support-plane.md) 任切测度只可沿受力线平移不变、常面密度或双零线乘积之和。双向载荷处真二喷为谱符号乘k。续定号奇异部分。
+
+- C. [Widened screw crossing and six independent rigid controls in every return gap](results/R940-an-exact-screw-band-can-be-widened-at-its-two-crossing-strands-and-an-oblique-return-ribbon-has-six-independent-rigid-controls-in-each-gap.md) — exact whole-band metric, initial diameter <6.976110, both marked signs >2.37932, and a forbidden old initial return neighborhood. Substantive geometry and source included.
