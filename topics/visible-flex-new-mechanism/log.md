@@ -405,3 +405,5 @@
 - 2026-12-12 00:41:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。 校正实盘入口的父系数据及频率参数。
 
 - 2026-12-12 00:42:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定五姿中心相向续解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#opposite-continuations-at-a-fixed-middle-metric) 同首谐的两处相遇仍差.1113/.0378，过渡独谱.06696、焦1.140。改行相邻时间联解。 实盘计算入口用四路独立推进及全段复价。
+
+- 2026-12-12 00:42:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次三坐标寻峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#searching-the-physical-degree-eighteen-polynomial-in-all-three-coordinates) 谱.00216554，焦升到.99996065，初半径1.493719。加第二处近腰活跃区。 在实盘入口改用相同的独立点求值及局部搜索。
