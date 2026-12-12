@@ -39,3 +39,5 @@
 - [R2647](results/R2647-tangent-normal-and-curvature-at-physical-interfaces.md) 三类界面能量同时拟合在 .972 降逾十倍，整肩峰值仍升。
 
 - [R2585](results/R2585-exact-full-sphere-pricing-of-physical-cartesian-axis-changes.md) 整球仿射降至三轴标量，非线性轴形变的测度对偶和 reach 预算。
+
+- [R2678](results/R2678-one-common-refinement-crosses-the-threshold-on-nine-material-spheres.md) 固定 B 同一末层在九个正钟各有整球真峰跨过 $10^{-11}$，前两钟同四层严格递降。

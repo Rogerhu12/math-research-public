@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b5684953d5a9dac8ecb0de7d6fbe7ddb1596bd9e
+Latest README comparison: a2b6a8409650beda1e766c1742c4f08bed83d07c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/896c6510f91b308826e0c6a3e9db4c149758880b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -25,3 +25,5 @@ Latest README comparison: b5684953d5a9dac8ecb0de7d6fbe7ddb1596bd9e
 [R2647](results/R2647-tangent-normal-and-curvature-at-physical-interfaces.md) 三类界面能量同时拟合在 .972 降逾十倍，整肩峰值仍升。
 
 [R2585](results/R2585-exact-full-sphere-pricing-of-physical-cartesian-axis-changes.md) 整球仿射降至三轴标量，非线性轴形变的测度对偶和 reach 预算。
+
+[R2678](results/R2678-one-common-refinement-crosses-the-threshold-on-nine-material-spheres.md) 固定 B 同一末层在九个正钟各有整球真峰跨过 $10^{-11}$，前两钟同四层严格递降。
