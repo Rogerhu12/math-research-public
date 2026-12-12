@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：da3facb31cb63150d9dad58222dc31db2068ac9c。
+最近读过 README 的提交：432e678b9e9179f6dfc126e557f8f804cfde4fec。
 
 ## 近期已证明
+
+- [**R2119-tensoring-the-short-columns-on-dense-edges-at-every-positive-exponent**](results/R2119-tensoring-the-short-columns-on-dense-edges-at-every-positive-exponent.md) 已证明。消除类群乘法表短列的 1/4 门槛。对任意固定 β>0，若范数 ≤D^β 有 D^{β−o(1)} 个理想，则乘法表在任意 D^{-o(1)} 密度的边集上有任意固定阶非零子式。用同一标签在交换两个因子前后的读数，把稠密边上的有界秩分解反复传到有序乘积列。
 
 - [**R2119-three-eighths-for-every-enhanced-product-by-excluding-the-entire-common-ideal-fibre**](results/R2119-three-eighths-for-every-enhanced-product-by-excluding-the-entire-common-ideal-fibre.md) 已证明。对同一非主实际域任意全部异常层证明 P≪_ε D^{3/8+ε}，整 j 时 P₀≪_ε D^{3/16+ε}。更一般地，模数超过 D^{3/8+ε} 时，多项式角特征在范数 D^{1+o(1)} 上的一个固定小分母读数不能占据 D^{1/2−o(1)} 个类。用类群整张乘法表代替逐秩排除。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths**](results/R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths.md) 已证明。同时处理连接理想的两个坐标。借助两条短线性形式和三维不定二次型，证明同一非主实际域全部增强层乘积 P≪_ε D^{7/16+ε}，整 j 时 P₀≪_ε D^{7/32+ε}。仅排除少量能用小平方范数代表的差类，保留任意复合模数和公因子。
 
-- [**R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching**](results/R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching.md) 已证明。实际二挠 S₃ 的二次域等于 Cartan 域且二处惰性时，精确给出三次相对方向在本位和二处的两个检验。每个相消方向均有 1≪(DZU_s)^ε h_K√D(p^{-n}+ZU_s/p^{2n+k})。两方向都相消、小判别式、所有极点双深时，D²U≥p^{(8n−2)(1−o(1))}，其中 U 是全部非立方正接触素数乘积。
-
 ## 当前缺口和工作文件
 
-无界判别式和类数一仍可能容纳孤立的任大异常素数。两次出现 1/4 阈值，分别来自迹样本供给和短理想比的二阶矩。
+Burgess 仍只无条件给出 β>1/4 的满指数理想供给。还须在更短区间获得实际分裂素数迹，或避开先求迹平面的步骤。
 
-检查能否用多次平移或不同尺寸的理想绕开 1/4 阈值，同时回到原曲线导子和判别式的反向限制。
+把任意正指数短列结论用于无界判别式，分别检查小分裂素数丰富和稀少的情况。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

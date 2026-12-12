@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-tensoring-the-short-columns-on-dense-edges-at-every-positive-exponent**](results/R2119-tensoring-the-short-columns-on-dense-edges-at-every-positive-exponent.md) 已证明。消除类群乘法表短列的 1/4 门槛。对任意固定 β>0，若范数 ≤D^β 有 D^{β−o(1)} 个理想，则乘法表在任意 D^{-o(1)} 密度的边集上有任意固定阶非零子式。用同一标签在交换两个因子前后的读数，把稠密边上的有界秩分解反复传到有序乘积列。
+
+Burgess 仍只无条件给出 β>1/4 的满指数理想供给。还须在更短区间获得实际分裂素数迹，或避开先求迹平面的步骤。 把任意正指数短列结论用于无界判别式，分别检查小分裂素数丰富和稀少的情况。
+
 [**R2119-three-eighths-for-every-enhanced-product-by-excluding-the-entire-common-ideal-fibre**](results/R2119-three-eighths-for-every-enhanced-product-by-excluding-the-entire-common-ideal-fibre.md) 已证明。对同一非主实际域任意全部异常层证明 P≪_ε D^{3/8+ε}，整 j 时 P₀≪_ε D^{3/16+ε}。更一般地，模数超过 D^{3/8+ε} 时，多项式角特征在范数 D^{1+o(1)} 上的一个固定小分母读数不能占据 D^{1/2−o(1)} 个类。用类群整张乘法表代替逐秩排除。
 
 无界判别式和类数一仍可能容纳孤立的任大异常素数。两次出现 1/4 阈值，分别来自迹样本供给和短理想比的二阶矩。 检查能否用多次平移或不同尺寸的理想绕开 1/4 阈值，同时回到原曲线导子和判别式的反向限制。
