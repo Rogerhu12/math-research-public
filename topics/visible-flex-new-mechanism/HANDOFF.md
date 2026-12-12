@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：cf4046682069364147bf5827821f34c5438b57da。
+最近已读公开根与本题 README 的提交：68159cbc526a77889c88dc460568596501e8db45。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [17姿同靶严格降到127](results/R940-seventeen-closed-poses-strictly-improved-on-the-same-center-to-127-ppm.md) E₂>256.19401816、115.56282062<E₃<127 ppm，23912234叶全过，D₀<2.986448、管≥.298648，末腰差>.8965401057568。续64隙。
 
-[联动中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-the-central-embedding-with-all-other-independent-poses-at-seventeen-times) 17真姿连中面同移，复价95.445→84.496 ppm、训练71.977。新靶，须补足高误差点并重查面积。
+[首隙角结超界](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-angular-knot-exposes-an-overshoot-on-the-repaired-fourth-short-interval) 原修补第四短隙π/16处焦约1.00039，另加四层未稳。改联立时间焦约束；已证半域不受影响。
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
