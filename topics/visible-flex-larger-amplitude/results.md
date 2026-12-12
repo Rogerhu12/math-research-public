@@ -47,3 +47,5 @@
 - [R2590](results/R2590-exact-tangency-and-finite-enrichment-for-one-common-initial-metric.md) 共同初面线性化的投影下界在原点一阶准确，增加实际候选的一列即可沿整条直线准确。
 
 - [R2579](results/R2579-possible-shared-null-vectors-in-170-original-material-and-time-cells.md) 原 82,944 个材料及时段原胞中只余 170 个可能有共同零向量，其中有 784 个子盒待核。
+
+- [R2545](results/R2545-physical-parabolic-two-gram-development-and-the-single-radial-curvature-price.md) 定高水平投影满足正性条件时可在整环带精确实现角、混两项，径向度量价由一个曲率源控制。
