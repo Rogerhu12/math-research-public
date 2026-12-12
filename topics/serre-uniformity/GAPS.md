@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-height-free-upper-bounds-for-the-three-small-primitive-angular-indices**](results/R2119-height-free-upper-bounds-for-the-three-small-primitive-angular-indices.md) 已证明。对 d=3,4,6 整除 p+1 的各层，实际精确阶角单位指数至多 O(p⁴ log²p)，常数不依赖高度、符号域及导子。反射负方向的基本单位高度至少为常数乘 H/(p log p)。
+
+小次数指数上界能把类数和实际高度联系起来，仍未排除大判别式的实际变化域。
+
 [**R2119-the-rational-point-and-single-coordinate-fields-at-every-torsion-depth**](results/R2119-the-rational-point-and-single-coordinate-fields-at-every-torsion-depth.md) 已证明。在 Q(P_n)、Q(x(P_n)) 上，H_n 内 p 全分裂最大商均为阶 p^{max(0,n−h)} 的实圆分扩张，任意分母都处处未分歧。两域的最大绝对阿贝尔子域精确为 (K Q(μ_{p^{min(n,h)}}))⁺，且 K(P_n) 对 Q(P_n) 有限位未分歧。
 
 圆分商增长本身仍与单点域次数相容。更大的商可在整个无限分点塔中检出。同步时磁盘写满，保留改动、腾出空间后已恢复推送。
