@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-splitting-on-the-first-lift-direction-and-many-independent-inert-cm-traces**](results/R2119-a-splitting-on-the-first-lift-direction-and-many-independent-inert-cm-traces.md) 已证明。Frobenius 对称仿射提升函数精确分裂为特殊纤维函数与权 p−1 尖点形式的显式扭转副本。惰性 CM 迹在该副本上的秩至少 p^{2/3−o(1)}，通过小基本判别式碰撞计数与一阶插值证明。
+
+尚不能排除所有仿射特征系，也未证明真实角度边必为仿射。须处理同一特殊点上的多个提升和更高次数。 利用两个 CM 作用在同一提升上可同时实现对四元数交换子的限制，加强提升迹的独立性。
+
 [**R2119-the-class-number-cost-of-a-mixed-period-after-restriction-of-scalars**](results/R2119-the-class-number-cost-of-a-mixed-period-after-restriction-of-scalars.md) 已证明。若数域 F 上阿贝尔簇含虚二次域 K 的椭圆 CM 因子且几何重数为 m，则 [FK:K]m²≥h_K，类群像指数整除 m。单个周期生成的最小子簇只要碰到该 CM 部分就有 m=1，其定义域与 K 合成后包含 Hilbert 类域。
 
 把 R2065 的单周期放进任意 Weil 限制，无法借大维数消掉类数损失。多周期估计或绕过该比较的下界仍开放。 研究多周期与实际 Cartan 旋转的联合约束，继续检验角度边消失的范围。
