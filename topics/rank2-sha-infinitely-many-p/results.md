@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2468（One arbitrarily sparsely ramified multiquadratic field realizes all finite original reduction patterns with seven-prime generators）**。一个固定全实多二次域可用单个二次生成域实现任意奇 $M$ 和充分大各 $\ell$ 的任意有限原曲线、逆曲线局部元组。每个生成域至多七处分歧，彼此支撑不交，总支撑计数可任意稀疏，生成域扭秩及二次 Selmer 维数一致有界。[完整证明](results/R2468-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md)。
+
 - **R2467（A large-order bound for the two CM Frobenius roots and the local range of the genuine angular rows）**。$r\mid q-1$、$r\ge X^\beta$ 分裂 CM 对，剩余 Frobenius 根阶至多 $H$ 只占 $O_\beta(H^2(\sqrt X+X^{1-\beta}))$ 对。正比例大因子族除幂次少数外，根阶 $>X^{1/4-\epsilon}$，相应小阶扭看不到原真角的剩余读数。[完整证明](results/R2467-a-large-order-bound-for-the-two-cm-frobenius-roots-and-the-local-range-of-the-genuine-angular-rows.md)。
 
 - **R2466（A strict Selmer rank bound from the initial length of an actual Heegner trace and growth along its new prime factors）**。真实惯性 Heegner 多导子迹，新轴全取首导数。令 $b_s$ 为第一轴亏维、$k$ 为在旧处严格的原正 Selmer 维数。真惯性读数和互反律迫使 $k\le b_s$ 或 $b_s+1$，后一等号时真末向量在原严格群。单导子迹给 $d\le p+1-m$。[完整证明](results/R2466-a-strict-selmer-rank-bound-from-the-initial-length-of-an-actual-heegner-trace-and-growth-along-its-new-prime-factors.md)。
