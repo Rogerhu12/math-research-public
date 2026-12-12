@@ -1,4 +1,4 @@
-name: Select nonnegative characteristic energies inside the global physical position solve
+name: Solve the unregularized material response with a separate input order and refinement index
 on:
   push:
     branches: [main]
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 936f2d6c548b62f021e1a14bc21fc779609b6b73
+      NEW_SOURCE: 7e401c520eff5b26eeadbd14908fb06ab0f87382
       LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-loadfit-${{ matrix.part }}
+          name: coupled-complete-cap-krylov3-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
