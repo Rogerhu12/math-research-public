@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2615：A single Tate-module quotient of the exterior unramified Iwasawa module from failure on the original first wild orbit
-
-原一次野轨若消失，每个外分裂 $\ell$ 的同一单侧 CM 塔有处处不分歧且指定处全分裂的相容商 $T_\lambda A\otimes I(C_p)$，各层得 $(\mathbf Z/\ell^j)^{p-1}$ 指定商。外特征理想含指定位根因子，几何特征空间维数至少 $p-1$。[完整证明](results/R2615-a-single-tate-module-quotient-of-the-exterior-unramified-iwasawa-module-from-failure-on-the-original-first-wild-orbit.md)。
-
 ### R2616：A bounded sixfold nonzero Galois trace of the actual original-kernel source coefficient
 
 R2612 归一中心在固定相位为非零 $a_p\in M_p$，次数素于 $p$，普通 $O(p)$、惯性 $O(p^2)$。存在六个真实共轭的积全迹非零，赋值普通 $O(p)$、惯性 $O(p^2/\log p)$；若有阶与三互素或奇阶的支撑，分别二重或三重即够。[完整证明](results/R2616-a-bounded-sixfold-nonzero-galois-trace-of-the-actual-original-kernel-source-coefficient.md)。
+
+### R2617：The exact minimum at all real norm depths and its slope for the original divisible primary
+
+原 Selmer 余秩 $2u$，有限余群成对正长度 $a_i$ 升序，$s_j=\sum_{i\le j}a_i$。检测两固定点的惯性辅助中，实 $p^m$ 全范数核单源轨道指数长度的最小值最终恰为 $m(u-1)+\sum_j s_j$，给出浅层精确理想公式。任意长有限层窗均有正密度同一 $q$ 同时取等。故这些真有限主部半长的最小值斜率恰为原可除余秩的一半。[完整证明](results/R2617-the-exact-minimum-at-all-real-norm-depths-and-its-slope-for-the-original-divisible-primary.md)。
