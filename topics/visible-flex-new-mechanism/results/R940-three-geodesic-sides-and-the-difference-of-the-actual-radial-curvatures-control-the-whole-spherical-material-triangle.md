@@ -70,3 +70,43 @@ It follows on the full angular star that the differential is within \(30e\) in o
 Smooth the resulting map on a fixed material sphere by positive averaging at small scale in smooth charts, then use a smooth target projection. In a sufficiently small chart the averaged derivatives differ by an arbitrarily small uniform amount from averages of the one-sided derivatives in fixed orthonormal frames. Partition derivatives and the target projection give a uniformly vanishing error as the smoothing radius tends to zero. For a convex average \(\bar A\), its Gram is the mean Gram minus the matrix variance. Where smoothing meets an edge or vertex the variance is at most \((30e)^2 I+o(1)\), using the single rotation above. On compact subsets of open cells it tends uniformly to zero. Uniformity in time follows from the continuous smooth physical charts and compactness, including their nondegenerate sector data at the finitely many vertices. Thus for arbitrary positive \(\zeta\) the space-smooth, time-continuous family can be taken in the relative metric window \([1-e-900e^2-\zeta,1+e+\zeta]\). For \(e\) small enough that its lower bound is positive and \(30e<\sqrt{1-e}\), orientation and degree one give a diffeomorphism. Finitely many prescribed vertices can be sent to their original images by smooth local corrections with vanishing \(C^1\) cost, using disjoint target neighborhoods. An exact isometry given by the equalities above is a distance isometry of the whole smooth metrics and hence smooth.
 
 This conditional criterion applies to free material registration on complete physical spheres. It still requires verified triangles, their true side lengths, the full scaled curvature comparisons, a common reference, and the separate reach and displacement certificates on the same movie. The numerical graph distances of the sixth-degree sphere do not supply these continuous comparisons. Dyer, Vegter and Wintraecken give a different curvature-size bound for individual Karcher triangulations in their Theorems 11 and 14. [Riemannian Simplices and Triangulations, SoCG 2015](https://doi.org/10.4230/LIPIcs.SOCG.2015.255).
+
+## Removing the unknown interior ray lengths from a curvature comparison
+
+The criterion also works with the ordinary Gaussian curvature fields compared at the same fractional fan coordinates. Suppose \(H^2|K_i|\le\kappa\le1/4\) and \(H^2\sup|\Delta K|\le\delta\). Use \(k=\kappa\) in the constants above and denote by \(f\) the value of \(F\) computed with \(d=1\). Thus \(F=f d\). Define
+\[
+ B_*=\{(1+E)t+2E(b_1/a+b_0/a^2)\}/P .
+\]
+The actual unknown \(d=\|\Delta(\ell^2K)\|_\infty\) satisfies \(d\le\delta+2\kappa\|\Delta Y\|_\infty\). From (2),
+\[
+ d\le \delta+2\kappa b_0+\kappa B_*/4+\kappa f d/(4P).
+\]
+If \(\kappa f<4P\), division gives an explicit upper bound for \(d\) involving only the three measured edge lengths, the shape margins and the pulled-back ordinary curvature difference. In particular, equal sides and equal curvature fields in the true fans suffice for an exact isometry of the triangle. This comparison uses no time or space derivative of curvature.
+
+## Signed radial and angular curvature integrals
+
+Oscillations of curvature need not prevent the full tensor from agreeing to a prescribed finite tolerance. With \(k_i=\ell_i^2K_i\) let
+\[
+ F_s(x)=\frac{\int_0^x (k_1-k_0)j_1 j_0\,dz}{j_1(x,s)j_0(x,s)},\quad
+ u_i(s)=j_{i,x}(1,s)/j_i(1,s)-1 .
+\]
+The Wronskian gives \(u_1-u_0=-F_s(1)\) and
+\[
+ \log{Q_1(x,s)\over Q_0(x,s)}=\int_x^1 F_s(z)\,dz .
+\]
+Set \(Z=\sup_{x,s}|\int_x^1F_s(z)\,dz|\). These are signed integrals of the physical curvature on each ray, weighted by the two physical Jacobi fields. Bounded curvature and \(j_i(x)\sim x\) ensure integrability at the apex. One can measure the first scalar from the two endpoint logarithmic derivatives, and the second directly from the two normalized Jacobi fields.
+
+There is also cancellation along the opposite side. Write \(\delta_L=\lambda_1^2-\lambda_0^2\), keep its sign, and define
+\[
+  p(s)=\delta_L(1+u_1(s))-F_s(1)(\lambda_0^2-v_0(s)^2).
+\]
+Let \(z''=p,\ z(0)=z(1)=0\), and bound \(\|z\|_\infty\le Z_0,\ \|z'\|_\infty\le Z_1\) from the two one-dimensional signed Dirichlet integrals. The remaining equation is
+\[
+ \Delta Y''=p-u_1(v_1^2-v_0^2).
+\]
+With the same \(E,P,a,b\) and side differences as above,
+\[
+ V=\frac{(b_1+Z_1)/a+(b_0+Z_0)/a^2}{P},\qquad
+ Y=b_0+Z_0+EV/4
+\]
+bound \(\|\Delta v\|_\infty,\|\Delta Y\|_\infty\). This follows from the two Dirichlet estimates applied only to the final remainder, whose absolute value is at most \(2EV\). In the coframe test (1) use \(e_1=Y/a^2\), \(e_{12}=C(V+e_1)/(mb)\), and \(z=(|\delta_L|+2V)/(2b^2)+Z\). The resulting two-sided tensor bound can use cancellation in both coordinate directions. It does not infer pointwise curvature agreement from a small metric error. The finite vertex and shooting computation still needs independent checks of its integration, short geodesics and full cell bounds.
