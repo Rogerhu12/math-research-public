@@ -51,3 +51,5 @@
 - [R2211](results/R2211-a-second-order-material-net-for-nonlinear-corrections-to-the-complete-fixed-sphere.md) proves a whole-movie bound below .998 ppm. Four spatial resolutions give 1.572715496, 1.527682981, 1.490169659 and 1.426946485 ppb on the same 263 times.
 
 - [R2202](results/R2202-one-affine-matrix-test-for-every-curvature-direction.md) gives a convex test for both Gram bounds, every normal curvature and the full tube near R2151. The lost curvature reserve is quadratic in the first and second derivative changes.
+
+- [R2120](results/R2120-a-value-tube-suffices-for-continuation-of-the-true-waist-cauchy-problem.md) proves that a separated characteristic value enclosure alone continues the actual smooth waist Cauchy solution. A weighted angular derivative cancels the apparent quadratic steepening, and an explicit residual inequality connects a trial field to the R2116 traction tolerance.
