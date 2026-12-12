@@ -280,8 +280,34 @@ def run(orig, winner, grid, contact, r, folder):
     banks=[]
     rim=np.c_[np.zeros(377),np.arange(377)/377]
     center=np.zeros((len(knots),n))
+    restored_co=[]
+    old_exchanges=[]
+    if cylinder_release and json.loads(settings.read_text()).get('restore_two_completed_cylinder_foot_exchanges'):
+        matches=list(archive_root.rglob(path.name))
+        if len(matches)!=1:
+            raise ValueError(('expected one partially completed cylinder exchange',matches))
+        saved=json.loads(matches[0].read_text())
+        for key in ('centers','widths','material_axes','material_powers','world_direction_index','knots'):
+            if not np.array_equal(np.asarray(saved[key]),np.asarray(doc[key])):
+                raise ValueError(('changed cylinder design',key))
+        latest=np.asarray(saved['controls'],dtype=float)
+        attained=np.asarray(saved['actual_centers_after_exchange'],dtype=float)
+        old_exchanges=saved['exchange']
+        if len(old_exchanges)==2:
+            first_center=(attained-.125*latest)/.875
+            restored_co=[8*first_center,latest]
+        elif len(old_exchanges)==1:
+            restored_co=[latest]
+        else:
+            raise ValueError(('unexpected completed exchanges',len(old_exchanges)))
+        if any(v.shape!=center.shape or not np.all(np.isfinite(v)) or np.any(v[0]!=0) for v in restored_co):
+            raise ValueError('invalid retained cylinder controls')
+        print('RESTORED CYLINDER EXCHANGES',len(restored_co),[r['peak'] for r in old_exchanges],flush=True)
     for turn in range(3 if cylinder_release else 2):
-        q=hull.sec.canonical(grid(17+4*turn,37+8*turn,(.427+.291*turn) if advanced else (.283+.381*turn),labels))
+        phase=((.427+.291*turn) if advanced else (.283+.381*turn))%1.
+        q=hull.sec.canonical(grid(17+4*turn,37+8*turn,phase,labels))
+        if not np.all(np.isfinite(q)) or np.min(q[:,0])<0 or np.max(q[:,0])>1:
+            raise ValueError(('outside the fixed spherical chart',turn,q[:,0].min(),q[:,0].max()))
         ref=orig(0.,q)
         W=patch_basis(q,design)
         for t in times:
@@ -308,9 +334,14 @@ def run(orig, winner, grid, contact, r, folder):
         M=hstack([A,-csr_matrix(scale[k,None])],format='csr')
         cost=np.r_[np.zeros(len(knots)*n),1.]
         bounds=[(0.,0.)]*n+[(-cap,cap)]*((len(knots)-1)*n)+[(0.,None)]
-        sol=linprog(cost,A_ub=M,b_ub=limits[k]-e,bounds=bounds,method='highs')
-        if not sol.success:raise ArithmeticError(sol.message)
-        co=sol.x[:-1].reshape(-1,n)
+        if turn<len(restored_co):
+            co=restored_co[turn]
+            slack=float(old_exchanges[turn]['slack'])
+        else:
+            sol=linprog(cost,A_ub=M,b_ub=limits[k]-e,bounds=bounds,method='highs')
+            if not sol.success:raise ArithmeticError(sol.message)
+            co=sol.x[:-1].reshape(-1,n)
+            slack=float(sol.fun)
         if cylinder_release:
             center=center+.125*(co-center)
         # Literal true trials add addresses to the next full fit; co[0] is exactly zero.
@@ -321,7 +352,11 @@ def run(orig, winner, grid, contact, r, folder):
             y=actual(t,q2)
             rr,_=hull.old.measured(y,ref2,q2,t,actual,contact,r,hull.mid.perimeter(orig(t,rim)))
             labels.extend(hull.old.labels(rr));trial.append(rr)
-        doc['exchange'].append(dict(peak=[max(a[k] for a in trial) for k in hull.keys],slack=float(sol.fun)))
+        peak=[max(a[k] for a in trial) for k in hull.keys]
+        if turn<len(restored_co) and np.max(np.abs(np.asarray(peak)-old_exchanges[turn]['peak']))>1.e-8:
+            raise ValueError(('restored exchange failed its independent contacts',turn,peak,old_exchanges[turn]['peak']))
+        doc['exchange'].append(dict(peak=peak,slack=slack))
+        print('PHYSICAL EXCHANGE',turn,peak,flush=True)
         doc['controls']=co.tolist()
         if cylinder_release:
             doc['actual_centers_after_exchange']=center.tolist()
@@ -332,12 +367,18 @@ def run(orig, winner, grid, contact, r, folder):
     W=patch_basis(fine,design)
     gains=(0.,.0625,.125,.25,.5,1.)
     doc['independent']=[dict(gain=g,rows=[]) for g in gains]
+    if cylinder_release:
+        doc['independent'].append(dict(gain=1.,coefficients='actual_centers_after_exchange',rows=[]))
     for t in np.unique(np.r_[times,.29*times[:-1]+.71*times[1:],.73*times[:-1]+.27*times[1:]]):
         z=orig(t,fine);delta=change(t,W,co);hard=hull.mid.perimeter(orig(t,rim))
+        recentered=change(t,W,center) if cylinder_release else None
         for row in doc['independent']:
             g=row['gain']
-            actual=lambda ti,p:candidates(ti,p,co,g)
-            a,_=hull.old.measured(z+g*delta,ref,fine,t,actual,contact,r,hard)
+            is_center=row.get('coefficients')=='actual_centers_after_exchange'
+            weight=center if is_center else co
+            physical_delta=recentered if is_center else delta
+            actual=lambda ti,p:candidates(ti,p,weight,g)
+            a,_=hull.old.measured(z+g*physical_delta,ref,fine,t,actual,contact,r,hard)
             row['rows'].append(a)
         hull.fields.loc.save(path,doc)
     for row in doc['independent']:
