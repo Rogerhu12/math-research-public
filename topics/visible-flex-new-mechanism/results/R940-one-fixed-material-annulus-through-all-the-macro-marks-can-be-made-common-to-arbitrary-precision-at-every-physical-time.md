@@ -1,0 +1,115 @@
+# A common material annulus through every marked point of a thick moving sphere
+
+Let \(X_t:M\to\mathbb R^3\), \(0\le t\le1\), be a smooth family of embedded oriented spheres with reach at least \(R>0\). Piecewise smooth time dependence with matching position and spatial derivatives suffices. Let \(p_1,\ldots,p_m\) be any finite set, including all material points in both signed displacement witnesses. There is a time-dependent orientation-preserving diffeomorphism \(\Psi_t\) with \(\Psi_0=\mathrm{id}\) fixing every \(p_j\), and one embedded material circle \(\Gamma\) through all the \(p_j\), such that
+\[
+ \left.(X_t\circ\Psi_t)^*e\right|_p
+       =\left.X_0^*e\right|_p \quad(t\in[0,1],\ p\in\Gamma).
+\]
+The equality is of the entire two-dimensional quadratic forms at each point. The chart and circle can be fixed before choosing an error tolerance. For every \(\varepsilon>0\) there is a positive-width annulus about this same circle on which the relative full-tensor error is at most \(\varepsilon\) at every time. Cutting a short gap through the annulus away from the marks gives a closed disk containing all the marks; its complement on the sphere is a disk. All spatial images, their normal tubes, the initial diameter, and the actual marked positions throughout the motion remain the same.
+
+## Matching the true subarc lengths
+
+Write \(g_t=X_t^*e\). Begin with any smooth simple circle through all the distinct marks in a chosen cyclic order. On the sphere one explicit choice uses an axis for which the marks have distinct longitudes and avoid both poles. Interpolate their latitudes by a smooth single-valued periodic function of longitude, flat near each listed longitude. If fewer than two marks are prescribed, add two auxiliary ones. Fix one small rectangular material chart in the interior of each successive arc. Its coordinates \((x,y)\) put the arc at \(y=0\); the rectangles have disjoint closures and avoid all marked points. On a compact subrectangle the actual functions \(U=\partial_xX_t,\ V=\partial_yX_t,\ U_y,\ V_y\) are bounded, and \(v_*=\inf|V|>0\) uniformly in time.
+
+Replace that part of the arc by \(y=a h_N(x)\), where \(|h_N|\le1\), \(h_N\) is smooth with compact support there, and \(Q_N=\int|h_N'|\,dx\to\infty\). For example multiply a sine of frequency \(N\) by one fixed smooth nonzero bump. This remains a simple graph throughout the amplitude range. Take \(a_{\max}>0\) so small that the new graph stays in the rectangle and \(a_{\max}\sup|V_y|<v_*/2\). Write \(v^*=\sup|V|\) and choose \(0<a_{\min}<a_{\max}v_*/(2v^*)\). For the full subarc length \(L_t(a)\), the triangle inequality gives
+\[
+      a v_* Q_N-C \ \le L_t(a)\le\ a v^* Q_N+C
+\]
+with \(C\) independent of \(N\) and \(t\). It includes the length of the unmodified part of this arc. At a point of the new graph put \(S=U+a h_N'V\), \(\widehat S=S/|S|\); immersivity gives \(S\ne0\). For \(a\ge a_{\min}\),
+\[
+  \widehat S\cdot h_N' V
+   =(|S|-\widehat S\cdot U)/a
+   \ge |h_N'||V|-2|U|/a .
+\]
+The other two terms in \(\partial_a|S|\) are \(\widehat S\cdot(h_NU_y+a h_N h_N'V_y)\). Integration gives \(L_t'(a)\ge v_*Q_N/2-C'\) uniformly, with \(C'\) independent of \(N\). Hence for one sufficiently large finite frequency the subarc is strictly increasing in amplitude, and
+\[
+       \max_t L_t(a_{\min})<\min_t L_t(a_{\max}).
+\]
+Choose a fixed length strictly between these two numbers. Its unique amplitude \(a(t)\) varies smoothly with the input. This construction is independent on the disjoint rectangles and keeps the joining pieces smooth. It yields a smooth simple material curve \(\Gamma_t\) for which each true \(g_t\)-subarc between consecutive marks has the same length throughout time.
+
+## One material chart and a quantitative width test
+
+Parametrize \(\Gamma_t\) by its \(g_t\)-arclength \(s\), starting at the same marked point and using the continued orientation. Every mark has the same \(s\) for all times. Let \(H_t(s,y)\) follow the \(g_t\)-unit normal geodesic of this material curve by signed distance \(y\) inside \(M\). There is a uniform positive collar radius for the compact smooth family of embedded circles: local invertibility is uniform at \(y=0\), and two feet with parameters separated by a fixed positive arclength have a uniform positive separation by compactness. Take a slightly smaller closed collar. The local chart \(H_t\circ H_0^{-1}\) is an isotopy fixing exactly the prescribed positions of the marks. Its time derivative gives a material velocity field on its moving image. Multiply it by a smooth cutoff equal to one on the smaller collar and zero near the outer edge of the larger collar, then integrate in time. This gives a global diffeomorphism \(\Psi_t\) agreeing with the stated local chart there and fixing each prescribed mark. If the original parameters do not vary smoothly at finitely many time joins, construct the isotopy on successive smooth intervals and compose the maps.
+
+In this chart the actual first forms are \(dy^2+j_t(s,y)^2ds^2\), with
+\[
+ j_t(s,0)=1,\quad \partial_y j_t(s,0)=-k_{g,t}(s),\quad
+ \partial_y^2 j_t=-K_t(H_t)j_t .
+\]
+Reach gives \(|K_t|\le R^{-2}\). Let \(B=\max_{s,t}|k_{g,t}(s)|\), finite for the constructed finite-frequency curves. The absolute-value majorant in the integral Jacobi equation, on either side, gives
+\[
+ |j_t-1|\le\eta(h)=\cosh(h/R)-1+BR\sinh(h/R),\qquad |y|\le h .
+\]
+Consequently the two relative eigenvalues of the re-registered metric against \(X_0^*e\) are 1 and \((j_t/j_0)^2\). Any \(h\) within the collar for which
+\[
+             \eta(h)\le
+             \frac{\sqrt{1+\varepsilon}-1}{\sqrt{1+\varepsilon}+1}
+\]
+suffices for both sides of the relative error. This construction pays the whole normal direction and mixed term exactly along the moving common circle. The width depends on the requested error and on the chosen corrugations.
+
+## Application to a returned closed sphere
+
+The [actual two-step normal-field sphere](R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#the-complete-normal-tube-of-the-two-step-normal-field-sphere) is a fixed smooth physical movie with \(R=.70997655669546\) available (one may use the smaller rational \(R=.70997\)). Use the union of the supports of the two true endpoint witness weights for the \(p_j\). The resulting registration has its two signed terminal bounds \(>2.13421624,\ >2.61282249\), its unmarked gap \(>.21568750\), and the same full time normal tube. Taking \(\varepsilon=10^{-6}\) gives a connected, positive-width, all-time material annulus containing every one of those actual marks and using the frozen initial metric. This is an existence and width criterion. No numerical annulus radius for that returned sphere or tensor estimate on its complementary disks follows from it. A strict initial/half-time difference of positive Gaussian mass is already known on this same object and continues to obstruct exact common-metric convergence under the appropriate compactness hypotheses.
+
+
+## A \(C^2\) graph with any prescribed finite cell structure
+
+Choose a finite smoothly embedded graph on \(M\) containing the marks as vertices, with pairwise distinct tangent rays at each vertex. Subdivision inserts any additional marks and vertices needed. The spatial curves between the vertices may be changed within their isotopy classes. The assertion is not that the original arbitrary edge lengths already match. The construction below arranges one new initial graph, fixed after this choice, on which the full first form agrees throughout the movie.
+
+Choose at every vertex \(v\) a smoothly varying linear isometry from \(T_v(M,g_0)\) to \(T_v(M,g_t)\), equal to the identity initially. In small disjoint vertex neighborhoods make the edges near their ends unit-speed metric geodesic rays at the corresponding fixed angles \(\theta_i\). These rays can be attached to a smooth embedded evolving graph: extend the orientation-preserving maps from the vertex exponential disks by a cutoff of the isotopy velocity, and apply that global map to the initial edges. Use the interior corrugations proved above on the middle parts of the edges. They preserve all the geodesic spokes and give each complete edge its own fixed length. Its arclength parameter, measured from either vertex, agrees with the original radial distance on each of the unchanged end spokes.
+
+There is a compatible full material two-jet at every vertex, even when the actual curvatures at this vertex differ between times. In the two corresponding geodesic polar charts write the metrics \(dr^2+J_0(r,\theta)^2d\theta^2\) and \(dr^2+J_t(r,\theta)^2d\theta^2\), with \(J(0)=0,\ J_r(0)=1\). Pick smooth periodic functions \(H_i\) with \(H_i(\theta_j)=0,\ H_i'(\theta_j)=\delta_{ij}\). Use the local map
+\[
+ (r,\theta)\longmapsto
+ \left(r,\theta+\sum_iH_i(\theta)
+        \left[\frac{J_0(r,\theta_i)}{J_t(r,\theta_i)}-1\right]\right).
+\]
+Along every designated ray it fixes the angle, has radial angular derivative zero, and changes the angular speed by precisely \(J_0/J_t\). Its pullback thus agrees with the entire initial tensor there. For smooth input, \(J=r-K_t(v)r^3/6+O(r^4)\) along each of the finitely many spokes, with uniform differentiated Taylor bounds. The bracket is \(O(r^2)\), its first two radial derivatives are \(O(r)\) and \(O(1)\), and the angle remains strictly increasing on a sufficiently small disk for all times. In exponential Cartesian coordinates the change from the linear tangent isometry has value \(O(r^3)\), first derivative \(O(r^2)\) and second derivative \(O(r)\). It extends with zero additional two-jet at the center. This yields a true \(C^2\) registration there without prescribing a common vertex curvature.
+
+Use the edge Fermi maps away from the vertices. The vertex map and the edge map have the same position and differential on each common spoke: each maps the oriented unit tangent and its oriented unit normal to their chosen counterparts isometrically. In a small overlap away from the vertex interpolate the two maps in one smooth target chart, using a cutoff on the longitudinal coordinate. The position and derivative on the centerline remain unchanged. In a thin enough edge tube this interpolation is locally invertible, uniformly throughout the compact time interval. Different edges have disjoint overlaps outside each vertex disk. The resulting local map is an embedding on a uniform neighborhood of the graph: a hypothetical sequence of coincident pairs tending to the graph contradicts either its injectivity on the graph or local invertibility at a common limit. Extending the corresponding velocity again gives a single global material isotopy. The same construction with smooth time parameters has continuous spatial second derivatives also for the velocity across each vertex. On a sufficiently thin fixed neighborhood, continuity then gives the prescribed relative tensor error at all times.
+
+In particular a one-face spine through all the marks leaves a single complementary disk on any closed oriented surface. On a sphere an embedded tree suffices. Alternatively choose a sufficiently fine initial triangulation with any specified finite set of vertices. The equal-length corrugations can be confined to arbitrarily small material neighborhoods of the original edges, by choosing higher finite frequencies after the transverse width is fixed. Thus the remaining complementary material disks can each be made arbitrarily small in the initial intrinsic diameter by choosing a fine triangulation first. This changes the graph and registration with the requested mesh diameter; it gives no common error estimate inside those disks and no derivative bound uniform under mesh refinement.
+
+
+## Exact area density on the whole closed sphere with the same protected marks
+
+Assume in addition that the physical area \(\int_M dA_t\) is constant, as it is on the two-step sphere. Keep a long open arc of the common circle containing all the marks; choose its two ends in a gap between successive marks and extend the arc slightly beyond the protected closed subarc. In its two Fermi collars use the map
+\[
+       (s,y)\longmapsto(s,Y_t(s,y)),\qquad
+       \int_0^{Y_t(s,y)} j_t(s,z)\,dz=\int_0^y j_0(s,z)\,dz .
+\]
+The positive density gives a unique smooth \(Y_t\) on a uniform smaller neighborhood. This local map preserves the area form exactly. At \(y=0\) it has \(Y_t=0,\ (Y_t)_y=1,\ (Y_t)_s=0\), so both full forms agree on the whole marked arc. Its support can be protected on a closed disk with smooth boundary contained strictly inside this coordinate chart.
+
+There is also an explicit full-tensor width check for this area-preserving choice. On a larger collar \(|z|\le h_*\), choose \(\eta<1\) with \(|j_i-1|\le\eta\) and \(L\) with \(|(j_i)_s(s,z)|\le L|z|\) for all \(i,t\). Such an \(L\) exists because the \(s\) parameter is true arclength for every curve and \((j_i)_s(s,0)=0\). Put \(q=(1+\eta)/(1-\eta)\). At \(|y|\le h\), \(qh<h_*\), comparison of the two integrals gives \(|Y_t|\le qh\). Set \(A=j_t(s,Y_t)/j_0(s,y)\) and \(B=(Y_t)_s/j_0(s,y)\). In orthonormal frames the two columns of the differential are \((A,B)\) and \((0,A^{-1})\). Hence the larger relative metric eigenvalue is at most \(1+\varepsilon\) exactly when
+\[
+                      (A-A^{-1})^2+B^2\le\varepsilon^2/(1+\varepsilon).
+\]
+The lower eigenvalue is its reciprocal. Here \(|A-A^{-1}|\le q-1/q\) and
+\[
+                      |B|\le L(1+q^2)h^2/[2(1-\eta)^2]
+\]
+by differentiating the two integrals in \(s\). Shrinking the larger collar first and then the smaller collar yields any requested positive tolerance.
+
+Extend this local isotopy globally as above, agreeing with it on a neighborhood of the chosen closed disk. Write \(\nu_t\) for the resulting global pullback area form. The difference \(\sigma_t=\nu_t-\nu_0\) has total integral zero and compact support in the complementary open disk, uniformly in \(t\). In coordinates identifying that disk with \(\mathbb R^2\), write \(\sigma_t=f(x,y)\,dx\wedge dy\) and choose a compactly supported smooth \(\rho\) with \(\int\rho=1\). Let
+\[
+ g(y)=\int f(x,y)\,dx,\quad G(y)=\int_{-\infty}^y g(v)\,dv,\quad
+ P(x,y)=\int_{-\infty}^x (f(u,y)-\rho(u)g(y))\,du .
+\]
+The one-form \(\alpha_t=P\,dy-\rho(x)G(y)\,dx\) is compactly supported in these coordinates and \(d\alpha_t=\sigma_t\). For \(0\le a\le1\) solve
+\[
+ \iota_{V_{a,t}}(\nu_0+a\sigma_t)=-\alpha_t .
+\]
+The convex combination of the two positive forms stays positive, and the auxiliary-time flow is the identity on the protected disk. Differentiating its pullback of \(\nu_0+a\sigma_t\) gives zero; at \(a=1\) its pullback of \(\nu_t\) is exactly \(\nu_0\). Composing it with the prior material map preserves the whole protected disk estimate and gives equality of the area density at every material point of the closed sphere for every physical time. The resulting two-by-two relative Gram determinants are identically one, globally. On the remaining material disk the missing common-metric bound is entirely a bound for the ratio of the two singular values. Preserving the entire two-sided closed annulus instead would in general require matching both complementary areas; the selected open arc avoids this extra restriction.
+
+
+One can also keep the whole closed annulus while enforcing global pointwise area equality. First choose an area-matching registration fixing all the marked points. For instance take any smoothly time-dependent primitive of \(dA_t-dA_0\) on the closed sphere (solve a scalar Poisson equation with zero mean relative to the fixed initial area form). For each of the finitely many distinct marked points subtract the differential of a compact local function with the same first derivative there. The primitive now vanishes at every marked point. The auxiliary-time construction just given furnishes the required registration and fixes those points. Work in this new initial material area form, which is the same at every time.
+
+Choose the corrugation rectangles with this common area form \(dx\wedge dy\), leaving the original edge \(y=0\); one obtains \(y\) by integrating the positive local density along the transverse coordinate starting at that edge. Take the bump even about the middle of its interval and the oscillatory factor odd. Then \(\int h_N(x)\,dx=0\) exactly whereas \(\int|h_N'|\,dx\to\infty\). Every length correction now sweeps zero oriented material area, for every amplitude. Thus \(\Gamma_t\) separates the two sphere components with exactly the same respective areas for all \(t\). The local cumulative-\(j_t\) map is area preserving throughout the closed annulus. Each of the two remaining open disks has area error of total integral zero after global isotopy extension, since its associated component inside the centerline already had the right area and the intervening annular region is matched pointwise. Perform the compact-primitive correction separately in the two disks. This strengthens the conclusion on the same physical two-step sphere to global exact area density and a whole closed positive-width common annulus through every marked witness, at any chosen tolerance. Each of the two complementary physical disks now comes with matched boundary data and the correct total area; their interior shear remains to be controlled.
+
+
+A direct spherical chart implements the area-balanced choice before solving for the lengths. In a pole frame with distinct marked longitudes \(\phi_i\), use \(z=\cos v\) and write \(dA_t=\rho_t(\phi,z)\,d\phi\,dz\). Define \(B_t(\phi,z)=\int_{-1}^z\rho_t(\phi,\zeta)\,d\zeta,\ m_t(\phi)=B_t(\phi,1)\). Then \((\phi,y=B_t(\phi,z))\) are area coordinates off the poles. Choose disjoint smooth longitude bumps \(w_i\) with \(0\le w_i\le1,\ w_i(\phi_i)=1\), supported close to the marks and away from the central corrugation subintervals. Write \(s_i=B_t(\phi_i,z_i)/m_t(\phi_i)\), \(b_i=\int w_i m_t\,d\phi\), and \(A=\int m_t\,d\phi\). The graph
+\[
+  y=m_t(\phi)\left[c_t+\sum_i w_i(\phi)(s_i-c_t)\right],\qquad
+  c_t=\frac{A/2-\sum_i s_i b_i}{A-\sum_i b_i}
+\]
+contains exactly the prescribed mark on each marked longitude and divides the physical area into equal halves. The bump supports may be chosen uniformly small enough that \(c_t\) remains in a compact subinterval of \((0,1)\). On each central interval the graph has uniform positive clearance from the ends of its area column. Adding a sufficiently small zero-integral graph in \(y\) retains both true half-areas. The earlier subarc estimates apply in this smooth, time-dependent chart, with a uniform lower bound on the physical derivative in \(y\). This replaces a global preliminary coordinate solve by one-dimensional cumulative area, one scalar balance per time, and one monotone scalar length equation per marked arc.
