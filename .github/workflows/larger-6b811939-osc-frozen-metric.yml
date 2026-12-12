@@ -843,7 +843,7 @@ jobs:
               cs,sn=np.cos(angle),np.sin(angle)
               e=np.stack((cs*horizontal[:,0]-sn*horizontal[:,1],sn*horizontal[:,0]+cs*horizontal[:,1]),axis=1)
               perp=np.stack((-e[:,1],e[:,0]),axis=1)
-              freq=np.arange(1,5)
+              freq=np.arange(1,8,2)
               modes=np.stack([fn(k*q)/k**2 for k in freq for fn in (np.cos,np.sin)])
               w=V[:,2]+a[8:]@modes
               square=v*v-w*w
@@ -883,6 +883,8 @@ jobs:
                   if discrepancy>2.e-5:raise DomainExit(('original heading control mismatch',discrepancy))
               return out,dict(horizontal_closure=float(np.linalg.norm(residual)*2*np.pi),vertical_closure=float(abs(np.mean(w))*2*np.pi),
                               normal_branch=float(np.min(gap)),mixed_change=float(np.max(abs(out[1]))),
+                              central_tangent=float(np.max(abs(T+np.roll(T,len(q)//2,axis=0)))),
+                              central_conormal=float(np.max(abs(D-np.roll(D,len(q)//2,axis=0)))),
                               conormal_error=float(np.max(abs(dot(K,D)-kg))),closure_correction=corr.tolist())
           def propagate(dstar,P,M,t,nq,a,normalizers,deriv):
               C=Cauchy(dstar,nq,65);C.t=np.array([[t]])
