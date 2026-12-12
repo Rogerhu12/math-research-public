@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-cubic-dyadic-disk-and-the-real-kummer-bit**](results/R2119-the-cubic-dyadic-disk-and-the-real-kummer-bit.md) 已证明。整点 p≡1 mod8、二处超奇异时，若射影惯性平凡则 v₂(j)≥15 且是三的倍数。三阶惯性时只余 4 或 ≥13 且三不整除，分别与判别式 −12、−3 的有理 CM 标记模四、模十六相等，并确定实 Kummer 位。
+
+要把实位、p 位和所有反射素数的同一个单位指数联立，需明确二次模单位的平方类。 计算反不变模单位的有理平方类及二进圆盘上的精确首项。
+
 [**R2119-a-simultaneous-unipotent-with-arbitrarily-deep-euler-divisibility-on-the-entire-lower-jacobian**](results/R2119-a-simultaneous-unipotent-with-arbitrarily-deep-euler-divisibility-on-the-entire-lower-jacobian.md) 已证明。对剩余像阶被 p 整除的一组不可约系统，可同步提升非平凡幺幂元，使下层整个 Jacobian 上 T_q−2 被预定 p 次幂整除。相应分裂素数的提升同时强制全部指定非零野投影的比例至少 ∏(1−1/Q_i)。不要求不同表示的高阶像独立。
 
 这仍是哪些 Frobenius 条件可迫使野支撑。须让它在实际曲线的极点中出现，或直接用实际点的乘法信息。 比较环类域与实际二倍层的 Kummer 根式，并检验整点时的单位和类群。
