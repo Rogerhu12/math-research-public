@@ -10,6 +10,8 @@
 
 ## A root　同一真实闭球上的两向度量
 
+[五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。
+
 [固定同一中盘的真实径向九阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-actual-first-span-cauchy-recurrence-on-the-two-noncentral-disks) 首跨1/16谱≤1.55e−11，1/8焦1.09756，紧支回接过焦。改中盘高阶喷。
 
 [调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。
