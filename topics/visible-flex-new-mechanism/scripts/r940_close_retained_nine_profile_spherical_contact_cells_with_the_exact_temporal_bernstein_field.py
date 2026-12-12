@@ -15,12 +15,16 @@ def main():
     state=get('new-quartic-world-and-positive-postmap-on-the-joined-hersch-sphere.npz')
     assert list(state['layer_kinds'])==[0,1,1] and list(state['physical_bernstein_indices'])==[1,3,5,7]
     ep=json.loads(next(root.rglob('directed-full-composed-endpoints-of-the-nine-profile-hersch-sphere.json')).read_text())
-    data=get(cfg['start_member']);hist=data['history'];prev=data['remaining'];assert sum(int(x[4]) for x in prev)==cfg['old_remaining']
+    data=get(cfg['start_member'])
     old=get('complete-three-integral-contact-corrected-spherical-motion.npz');bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     P=state['physical'];axes=state['axes'];S=mass.build_samples(axes,np.vstack((P,old['coeff'][[0]])));F=np.moveaxis(S[:,:,:len(P)],2,0)
     assert len(F)==9 and np.max(abs(F))<4
     (A0,M0),_,_=nine.initial.price.true_moments(S[:,:,-1]);ref=M0*M0-4*arb.pi()*A0
     R=arb(ep['radius']);base=dy(float(bal['offset']))+M0/(4*arb.pi())
+    refine(F,R,base,ref,data,cfg,out,'nine-profile-retained-time-and-normal-cells.npz','nine-profile-whole-radius-and-lower-fractions.json')
+
+def refine(F,R,base,ref,data,cfg,out,retained_member,summary_member):
+    hist=data['history'];prev=data['remaining'];assert sum(int(x[4]) for x in prev)==cfg['old_remaining']
     oldwindows={(q[0],q[1]):q[2:4] for q in hist}
     by=defaultdict(list)
     for l,h,n,start,length in prev:by[l,h,int(n)].append((int(start),int(length)))
@@ -39,7 +43,7 @@ def main():
     history={};remaining=[];rates=np.array([.999,.995,.99,.975,.95,.9]);failure=np.zeros(len(rates),dtype=np.int64)
     probe=mass.WorldGrid.axes(None,192,False,False)
     def save():
-        np.savez_compressed(out/'nine-profile-retained-time-and-normal-cells.npz',history=np.array([(*k,*v) for k,v in sorted(history.items())]),remaining=remaining)
+        np.savez_compressed(out/retained_member,history=np.array([(*k,*v) for k,v in sorted(history.items())]),remaining=remaining)
     for it,((l,h,n0),ranges) in enumerate(sorted(by.items())):
         ids=np.unique(np.concatenate([np.arange(s,s+k,dtype=np.int64) for s,k in ranges]))
         old=oldwindows[l,h];work=[(l,h,ids)];V=[nine.combine(F,w)[0] for w in nine.controls(9,l,h)[0]]
@@ -78,7 +82,7 @@ def main():
                     remaining.append([a,b,n,int(group[0]),len(group)])
             for a,b,c in work:test(a,b,c,0)
             work=nex
-        if it%8==0:save();print('RETAINED NINE-PROFILE PARENT',it+1,len(by),sum(int(z[4]) for z in remaining),flush=True)
-    save();print('NINE-PROFILE COMPLETE RETAINED CELL CHECK',len(by),len(cache),sum(int(z[4]) for z in remaining),rates.tolist(),failure.tolist(),flush=True)
-    (out/'nine-profile-whole-radius-and-lower-fractions.json').write_text(json.dumps(dict(radius=str(R),fractions=rates.tolist(),unresolved=failure.tolist())))
+        if it%8==0:save();print('RETAINED SPACETIME PARENT',it+1,len(by),sum(int(z[4]) for z in remaining),flush=True)
+    save();print('COMPLETE RETAINED SPACETIME CELL CHECK',len(by),len(cache),sum(int(z[4]) for z in remaining),rates.tolist(),failure.tolist(),flush=True)
+    (out/summary_member).write_text(json.dumps(dict(radius=str(R),fractions=rates.tolist(),unresolved=failure.tolist())))
 if __name__=='__main__':main()
