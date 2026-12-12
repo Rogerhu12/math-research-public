@@ -19,3 +19,5 @@
 - [R2386](results/R2386-three-fixed-reference-refinements-across-eighteen-physical-times.md) 固定 R2354 第二个初面，三档径向、角向和两层预测时刻加密，18 个相同检验时刻的整球实测峰值依次为 1.961798、.575235、.257695 ppb。最细档在 .776、.856、.916 有较宽剩余。另列第一初面的独立对照。
 
 - [R2208](results/R2208-the-full-fixed-metric-on-all-twelve-edges-of-one-thick-physical-mirror-sphere.md) 用同一个随时间连续的 C² 配准，在 R2204 的厚闭球上把三条镜圈、十二条边和六个交点的完整度量精确还原。保留两种位移和厚度，八个内部仍待控制。
+
+- [R2431](results/R2431-uniform-global-geometry-for-four-exactly-affine-ambient-frame-updates.md) 任选四层正交坐标变换，样条系数均在 185 ppb 内时，R2151 同初面全时整球误差小于 .747403 ppm，reach>.33079，两项位移>.6636537、.0653537。逐层实际 Gram 对该层控制仿射。
