@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：48636f19580cf6568ee4197352c3a08ac6885249。
+最近读过 README 的提交：3e9cad978109c31ea69426e5a632c99bc45641b5。
 
 ## 近期已证明
+
+- [**R2119-all-tame-principal-parts-of-the-wild-difference-at-a-shallow-pole**](results/R2119-all-tame-principal-parts-of-the-wild-difference-at-a-shallow-pole.md) 已证明。在每个浅极点 q，高层野差为主除子会给出 p−1 个指定极部的函数；第 j 个在各父点有纯 j(q−χ_K(q))/p 阶极部，系数保留野方向。模 q 全部检验等价于在分歧整数环模 q 上平凡，特征零有收敛级数的充要判据。含 q=2p−1 和惰性父点相交。
 
 - [**R2119-a-class-number-formula-for-the-unit-of-the-actual-maximal-order-trace**](results/R2119-a-class-number-formula-for-the-unit-of-the-actual-maximal-order-trace.md) 已证明。p≡1 mod4 的二次模单位在每个惰性最大阶迹上的指数由 h(p)h(−pd) 与定标项精确给出，尤其适用于实际符号域。单个点相对平均值的偏差为全局单位，各实对数由部分理想 ζ 和给出。p≡1 mod8 时定标函数本身是范数一函数的平方。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-torsion-free-wild-difference-after-one-adjacent-rotation**](results/R2119-a-torsion-free-wild-difference-after-one-adjacent-rotation.md) 已证明。当 h_K>1，若野旋转 σ（阶 p）方向的 CM 投影全消失，则 (1+τ)(σ−1)D 精确为主除子，τ 为任一旋转生成元，D 为 CM 迹。消除了 Hecke 邻点和平移常数，未相加时最多余一个 p 阶二次特征。故野支撑的条件可降至 2t<gonality。
 
-- [**R2119-separated-wild-fourier-progressions-and-a-one-sided-heegner-logarithm-bound**](results/R2119-separated-wild-fourier-progressions-and-a-one-sided-heegner-logarithm-bound.md) 已证明。双倍深度的秩一投影必在匹配的新层 p^{4n} 上。选取联合共轭后，在任一给定尖点两个 Fourier 方向的指标分属 ±1 mod pⁿ。实际极点 q 处固定 Heegner 对数之差 v_q(B₋)−v_q(B₊) 至少为 (pⁿ−2)(−v_q(j))/p^{2n}，包括极点阶恰为 pⁿ 和 q=2pⁿ−1 的边界。整点也有逐盘非恒定方程。
-
 ## 当前缺口和工作文件
 
-必须保留偏离平均值的相对单位。整点在分歧素数处与指定 CM 单点相交，并未被证明具有整个迹的平均值。
+普通点处高阶系数和超奇点处变形参数仍须作非零检测，特别 q 远大于亏格时普通次数界已无效。
 
-在反射素数处联立两个方向与相对单位，并研究浅导子处的野差首项。
+研究带方向的微分系数，并把分歧处 CM 单位与实际整点相比较。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
