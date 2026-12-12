@@ -32,7 +32,7 @@
 
 [第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球两种整帽材料载荷的实际非零比较)保D₀<2.065、材幅余>.00252292、去标见证>.30944491。已恢复的关联盘第一步独网谱差.616681717、焦1.05265747、普通足1.05193811。镜带非零物步谱差.61669851，两坐标柱弯探步焦>1.65；保留关联盘末场，续用非平行圆锥母线。
 
-[双坡Hu实体](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#copying-whole-terminal-support-disks-into-the-initial-hu-surface)的水平弦改形把所需法向面积.414119降至.369033，独网正/反签.762784/1.06附近、谱差2.690740、焦3.98036。原初正定材料量仅<.216463；新路线以真实末面暴露材料盘同时替换初帽，取变化后的初拉回为共同靶，冻结全圈材料钟再核过渡环。目标正签>.810777以及全帽共度量与全管均待补。
+[双坡Hu实体](results/R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#copying-whole-terminal-support-disks-into-the-initial-hu-surface)的水平弦改形把所需法向面积.414119降至.369033，独网正/反签.762784/1.051716、谱差2.690740、焦3.98036。原初正定材料量仅<.216463；新路线以真实末面暴露材料盘同时替换初帽，取变化后的初拉回为共同靶，冻结全圈材料钟再核过渡环。目标正签>.810777以及全帽共度量与全管均待补。
 
 ## D cap　Bour 环面的共同度量
 
