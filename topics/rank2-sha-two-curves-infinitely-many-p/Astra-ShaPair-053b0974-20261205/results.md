@@ -509,3 +509,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.851.** [An intrinsic residual map on the split difference kernel after the compulsory division](results/R57-851.md). 分裂点必有的一次 T 可在旧差映射的连通核上整除掉。除后剩余商满射，由原 p 扭点、Gaussian 对数和剩余 Hecke 方程唯一确定。
 
 - **R57.852.** [Inert first obstructions with the congruence Frobenius held fixed](results/R57-852.md). 两行可同时指定严格空间上的交替配对。一因子可指定可除方向，二因子可令中心值阶恰为 s，额外剩余类存在时也可令其至少 s+2。
+
+- **R57.853.** [A prescribed integral Selmer direction through a horizontal tower](results/R57-853.md). 任意精度的原可除方向落入辅助总范数核的可除部。每个原始层的系数环余秩一，原方向在 p 有非零定位时，至多 2f+h 层失去定位。
