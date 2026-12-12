@@ -59,3 +59,5 @@
 - [R2349](results/R2349-a-short-fixed-input-movie-and-the-positive-two-wave-decomposition-on-its-saddle-patches.md) R2151 全时同初面严格微缩后整域 <22.202547 ppb。负曲率开集上的正短缺可由一个慢法图和两根正波修正到主阶。
 
 - [R2262](results/R2262-a-shared-height-on-a-moving-transverse-field-with-independent-position-corrections.md) 共用一个标量高度，叠加各时独立的实位移。六张初面的误差峰均在末时。第 3 张 21 钟峰 .423697 ppb，格上曲率峰 3.013496，位置改动 <.00007554。
+
+- [R2267](results/R2267-two-further-oblique-position-refinements-on-the-same-redesigned-sphere.md) 同一 R2243 初面上斜坐标更新三步，88 钟独立峰依次 1.432178、1.405800、1.409896 ppb。限导数版全域 <.999 ppm，两版整时法管 >.33079。
