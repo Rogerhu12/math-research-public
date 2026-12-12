@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-pairing-arbitrary-local-points-on-the-original-normalizer**](results/R2119-pairing-arbitrary-local-points-on-the-original-normalizer.md) 已证明。任意两个 X_ns⁺(p)(Q_p) 点之差的普通 Kummer 配对为 p^{−3log(Φ₁/Φ₂)} 模 m 次幂。无特征零同源和原域好约化要求。利用 p 级惯性排除形变参数赋值小于一，再在闭圆盘上比较。全局有理点对给出所有相遇素数上的幂剩余条件。
+
 - [**R2119-the-rational-cusp-invariants-including-two-and-three**](results/R2119-the-rational-cusp-invariants-including-two-and-three.md) 已证明。计入 2、3 后原曲线的几何尖点子群有理不动部分仍为循环群，精确阶 gcd(e/d,dθ′(1))，d=12/gcd(12,p+1)，θ 为 Carlucci 元。由主除子模的余不变量及分母精确阶得到。
 
 - [**R2119-no-residual-eisenstein-system-in-characteristic-p-at-level-p-squared**](results/R2119-no-residual-eisenstein-system-in-characteristic-p-at-level-p-squared.md) 已证明。对每个 p≥5，权二平凡特征 p² 新形式不存在模 p 迹 T_q≡1+q 的系统。控制中间尖点的严格分母，再以低于 Hasse 滤过的权作一级迹。故 p>37 时原 Jacobian 的全部素于六有理扭点恰为阶 m 的有理尖点循环群。
