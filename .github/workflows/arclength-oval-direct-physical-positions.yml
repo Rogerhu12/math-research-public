@@ -37,13 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600409257/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16587564723/zip" > parent.zip; then break; fi
           done
-          echo '09cea52d35cff3a1637b8fd378d0e103251106e3fd783e1d40af977f7a2642be  parent.zip' | sha256sum -c -
+          echo 'c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'fixed-2.npz' > 'annulus/fixed-2.npz'
-          echo '4406707e8baa2b1459b8ad45fd2cbe17a1b1ccb42b614726d437396e77970364  annulus/fixed-2.npz' | sha256sum -c -
-      - name: Solve successive nested corrections over one unchanged middle disk
+          unzip -p parent.zip 'half-0.npz' > 'annulus/half-0.npz'
+          echo 'cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c  annulus/half-0.npz' | sha256sum -c -
+      - name: Bound enclosed volumes and emit matched material PLYs
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
