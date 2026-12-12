@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ffcd1748fd826aad8605d75ed43d528e7e11db53
+最近读过的提交：0f727ec2577f8ab25648e26065db543f0b457417
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2290：An iterated-logarithmic height gain on fixed windows of the genuine theta ratios
-
-原正权相邻比除 $O_\varepsilon(X^\varepsilon)$ 个外有高度至少 $c_\varepsilon 2^{\log^*X/8}\log X$。用普通去 Euler 的批次回复给满秩有理见证，固定惯性扩盘给一致零点界。即使删去固定有限好素集，分子与分母分别在比例区间贡献 $\gg X\log X\cdot 2^{\log^*X/8}$。[完整证明](results/R2290-an-iterated-logarithmic-height-gain-on-fixed-windows-of-the-genuine-theta-ratios.md)。
-
 ### R2291：Both reflection groups and the sharp minima at every coefficient precision in all full cyclic fields
 
 三对角循环反射域中，正号通常群约化部分各对长度恰 $a_i+\min(m,s_{i-1})$，负扭为 $\min(m,s_i)$ 再加 $\delta$ 个 $m$。在所有全谱循环域和任意系数精度上，这两组同时取截断长度最小值。给出正号约化部分的限制及余限制映射。[完整证明](results/R2291-both-reflection-groups-and-the-sharp-minima-at-every-coefficient-precision-in-all-full-cyclic-fields.md)。
@@ -41,3 +37,7 @@
 ### R2292：A quartic dichotomy inside the derived group of the actual unramified tower
 
 光滑锥上四次关系若为零，全部 $p+1$ 原轴各有真四阶差分四次类域。若非零，实际类四未分歧域度 $p^{15}$，第二导群恰一条四次标记，原平方二维类域在 $Y$ 上有非交换 Heisenberg 提升。另给低次关系反例说明仅亚交换上界不足。[完整证明](results/R2292-a-quartic-dichotomy-inside-the-derived-group-of-the-actual-unramified-tower.md)。
+
+### R2293：Prescribed alternating matrices multiply the genuine modular-symbol moments on every face of an old auxiliary conductor
+
+对有限批 $p^e$ 的任意交替矩阵 $B$ 同时实现全部旧新子集的 $S(c\ell_J)=S(c)\oplus\ker B_J$，真整矩 $M(c\ell_J)=M(c)(\prod w_i)\det(-B_J)$。还得四槽消元式和混合网格的二阶子式关系。高阶非消失且原群局部行张成至多二维可证通常有限。[完整证明](results/R2293-prescribed-alternating-matrices-multiply-the-genuine-modular-symbol-moments-on-every-face-of-an-old-auxiliary-conductor.md)。

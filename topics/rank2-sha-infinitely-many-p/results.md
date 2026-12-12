@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2293（Prescribed alternating matrices multiply the genuine modular-symbol moments on every face of an old auxiliary conductor）**。对有限批 $p^e$ 的任意交替矩阵 $B$ 同时实现全部旧新子集的 $S(c\ell_J)=S(c)\oplus\ker B_J$，真整矩 $M(c\ell_J)=M(c)(\prod w_i)\det(-B_J)$。还得四槽消元式和混合网格的二阶子式关系。高阶非消失且原群局部行张成至多二维可证通常有限。[完整证明](results/R2293-prescribed-alternating-matrices-multiply-the-genuine-modular-symbol-moments-on-every-face-of-an-old-auxiliary-conductor.md)。
+
 - **R2292（A quartic dichotomy inside the derived group of the actual unramified tower）**。光滑锥上四次关系若为零，全部 $p+1$ 原轴各有真四阶差分四次类域。若非零，实际类四未分歧域度 $p^{15}$，第二导群恰一条四次标记，原平方二维类域在 $Y$ 上有非交换 Heisenberg 提升。另给低次关系反例说明仅亚交换上界不足。[完整证明](results/R2292-a-quartic-dichotomy-inside-the-derived-group-of-the-actual-unramified-tower.md)。
 
 - **R2291（Both reflection groups and the sharp minima at every coefficient precision in all full cyclic fields）**。三对角循环反射域中，正号通常群约化部分各对长度恰 $a_i+\min(m,s_{i-1})$，负扭为 $\min(m,s_i)$ 再加 $\delta$ 个 $m$。在所有全谱循环域和任意系数精度上，这两组同时取截断长度最小值。给出正号约化部分的限制及余限制映射。[完整证明](results/R2291-both-reflection-groups-and-the-sharp-minima-at-every-coefficient-precision-in-all-full-cyclic-fields.md)。
