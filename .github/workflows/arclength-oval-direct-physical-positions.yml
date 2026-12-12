@@ -77,7 +77,7 @@ jobs:
           done
           echo 'dfc0f84c18e3a6e951dfb3823d8284a60f0b8eb317fe396e05bbc170c277c64f  fourth.zip' | sha256sum -c -
           unzip fourth.zip 'fourth-0.npz'
-      - name: Reconstruct the actual material vertices and continuous volume for the 64 short cubics
+      - name: Enclose the real physical cubics on the corrected quarter positions
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
