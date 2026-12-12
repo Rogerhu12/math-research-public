@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4bc49752dbfca22071515cf273d83c5067094c7e
+最近读过的提交：20c98bc9c33b586b1b475576255fa1f9028466f4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2454：A height bound on the number of independent field factors carrying nonzero usual classes of one point
-
-互素素次域合成中同一真点 $Q$，各域同在固定良处全分裂时，子域点群分块的活动块数至多 $CH$，$H=\operatorname{Var}(Q)/n$。对联合不交的全对称域，混合秩至少 $(p_{\min}-1)^2(s-CH)$，同窗晚素数全活动且高度有界迫使混合秩 $\gg X^3/\log X$。[完整证明](results/R2454-a-height-bound-on-the-number-of-independent-field-factors-carrying-nonzero-usual-classes-of-one-point.md)。
-
 ### R2455：The global division depth of the actual faithful tame component and a half-primitive bound
 
 在非零强分裂射线上，两向忠实分量至少 $(1/2-o(1))\varphi(r-1)$ 枚在全阿贝尔域原始。真 Teich 指定分量除深至多 $(1+O(\log\log r/\log r))\varphi(r-1)/2$。除尽后在原轨道域上可加任意有限阿贝尔分裂条件检出。[完整证明](results/R2455-the-global-division-depth-of-the-actual-faithful-tame-component-and-a-half-primitive-bound.md)。
+
+### R2456：Exact simultaneous minimum point-field degrees for mixed periods at arbitrarily many study primes
+
+任意多两型通常阶乘积 $N$ 在奇数次逐处模拟域上给精确最低次数与真分裂等价。无平方因子 $N$ 或同一二倍区间内各阶至多 $p^2$ 时，对任意非正规域最低次数亦为 $N$。[完整证明](results/R2456-exact-simultaneous-minimum-point-field-degrees-for-mixed-periods-at-arbitrarily-many-study-primes.md)。
