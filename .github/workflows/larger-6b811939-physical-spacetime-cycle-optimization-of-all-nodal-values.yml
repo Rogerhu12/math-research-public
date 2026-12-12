@@ -140,7 +140,7 @@ jobs:
               amax=float(np.ptp(f));gmax=float(np.linalg.norm(g,axis=1).max());rad=(3*gmax+np.sqrt(9*gmax*gmax+4*amax*threshold))/threshold
               high=0.;todo=[];tail=0.
               for i in range(len(x)):
-                  vv=np.asarray(tree.query_ball_point(x,rad*(1+1.e-9)),int);j=vv[vv>i]
+                  vv=np.asarray(tree.query_ball_point(x[i],rad*(1+1.e-9)),int);j=vv[vv>i]
                   if not len(j):continue
                   r=x[j]-x[i];ds=np.sum(r*r,axis=1);a=(2*(f[i]-f[j])+np.einsum('ij,ij->i',g[i]+g[j],r))/ds
                   b=np.sum((g[i]-g[j])**2,axis=1)/ds
