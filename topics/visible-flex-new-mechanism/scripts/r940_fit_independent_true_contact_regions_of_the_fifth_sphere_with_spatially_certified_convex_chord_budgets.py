@@ -104,7 +104,7 @@ def returned(orig,report):
     return actual,best
 
 
-def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None,signed_report=None,signed_parent_gain=None):
+def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None,signed_report=None,signed_parent_gain=None,ordinary_report=None):
     orig,_=hull.restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,merit)
     shape,win=returned(orig,report)
     polar=None
@@ -125,4 +125,15 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report
         if win['gain']!=signed_parent_gain:
             raise ValueError('the selected physical parent gain was not recovered')
         print('RESTORED FULL MATERIAL CHORD WORLD FOR SIGNED LATER SECTIONS',win['gain'],Path(signed_report).name,flush=True)
-    return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],polar=polar,material=material,signed_later=signed_later)
+    if ordinary_report is not None:
+        if not signed_later:
+            raise ValueError('the actual signed quarter step requires its preceding material layer')
+        shape, win = returned(shape, ordinary_report)
+        if win['gain'] != .25:
+            raise ValueError('expected the measured signed quarter step')
+        worst = max(win['rows'], key=lambda row: row['ordinary'])
+        print('RESTORED SIGNED QUARTER STEP AND ITS TWO ORDINARY FEET',
+              win['gain'], worst, flush=True)
+    return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],
+                             polar=polar,material=material,signed_later=signed_later,
+                             separate_feet=ordinary_report is not None)
