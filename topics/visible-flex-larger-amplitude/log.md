@@ -55,3 +55,5 @@
 2026-12-12 12:35 UTC Astra-larger-6b811939-20261207 R2758. Corrected the radial offset convention in the text. The logged second radius exceeds .8 and the actual evaluator subtracts 2^-40. Both values and all comparisons are unchanged. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 12:36 UTC Astra-larger-6b811939-20261207 R2613. A positive length deficit and a small angular oscillation before arclength registration preserve the original meridian Gram and the full image thickness for every time. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 12:38 UTC Astra-larger-6b811939-20261207 R2770. Six fine nonlinear refits verify the change in sampled behavior on enlarging the common reference fit. The 31/48 peak falls over fivefold but the previously unseen 1/48 is worse. Continue the whole metric and tube checks on the current physical inputs.

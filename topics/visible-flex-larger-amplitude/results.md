@@ -42,3 +42,5 @@
 - [R2758](results/R2758-two-joint-refinements-strictly-lower-the-continuous-peak-on-the-same-closed-interval.md) 同一 B 初面在 [5/8,31/48] 同时加密空间和时间两次，真最大值依次 >566.448、(321.785,557)、(.78190,10.3) ppb。末层的四次到八次也有真下降。
 
 - [R2613](results/R2613-exact-original-meridian-speed-with-a-certified-thick-image-throughout-the-movie.md) 原 R2151 整时保持每条原子午线的精确速度和管径 >.33079。允许材料镜线在肩部偏离镜面，最终像只受常线性变换。混合和角分量仍待控制。
+
+- [R2770](results/R2770-six-physical-tests-outside-the-original-thirteen-clock-fit.md) 共同初面在 31/48 的双网峰由 .16640 降至 .02909 ppb 以下，但 1/48 恶化。六个额外钟中每组仅 29/48 的两网都达标。
