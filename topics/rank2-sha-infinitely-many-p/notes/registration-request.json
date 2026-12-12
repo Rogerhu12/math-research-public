@@ -2,60 +2,60 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2487,
-      "source": "notes/2026-12-12-a-quadratic-point-of-logarithmic-height-isolates-the-original-ordinary-place-in-the-global-root-discriminant.md",
-      "result": "results/R2487-a-quadratic-point-of-logarithmic-height-isolates-the-original-ordinary-place-in-the-global-root-discriminant.md",
-      "title": "A quadratic point of logarithmic height isolates the original ordinary place in the global root discriminant",
-      "summary": "同一 $E_1$ 上高度 $\\le(9/2)\\log r+O_F(1)$ 的二次点吸收所有非目标嵌入真角分歧，保原分点阶。全局 $\\log(\\mathrm{rd}(T_rM_r)/\\mathrm{rd}(T_r))$ 为零或 $\\log r/(r[F:\\mathbf Q])$，后者等价 $\\lambda_r=2$。"
+      "number": 2495,
+      "source": "notes/2026-12-12-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md",
+      "result": "results/R2495-one-point-independent-split-ray-prime-gives-the-calibrated-original-ordinary-digit-in-an-exact-finite-group.md",
+      "title": "One point-independent split ray prime gives the calibrated original ordinary digit in an exact finite group",
+      "summary": "在单字符域模 $r^3$ 预定射线类可取 $q\\le\\exp(O_F(r^2\\log r))$，$E_1(\\mathbf F_q)[r^\\infty]=(\\mathbf Z/r^2)^2$。原参考投影为阶 $r^2$ 生成元，原分子投影为它的 $rs$ 倍，$I_C'(0)/I_V(0)\\equiv-(r-1)s\\bmod r$。"
     },
     {
-      "number": 2488,
-      "source": "notes/2026-12-12-all-finite-selmer-depths-on-a-fixed-density-half-family-of-inert-primes-and-the-sharp-three-place-coverage-threshold.md",
-      "result": "results/R2488-all-finite-selmer-depths-on-a-fixed-density-half-family-of-inert-primes-and-the-sharp-three-place-coverage-threshold.md",
-      "title": "All finite Selmer depths on a fixed density-half family of inert primes and the sharp three-place coverage threshold",
-      "summary": "密度 $1/2$ 的固定高斯惰性素数族，每 $p$ 只用三处 $p\\mid\\ell+1$，无旧点相位。两原曲线全深度误报至多 $2p^{-2}$。独立采样 $(p-1)(\\log p+c\\log\\log p)$ 次的短缺率渐近 $(\\log p)^{2-c}/(2p)$，横向可求和恰需 $c>2$。"
+      "number": 2496,
+      "source": "notes/2026-12-12-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md",
+      "result": "results/R2496-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md",
+      "title": "One height-bounded rational prime classifies every original finite depth throughout any finite study window",
+      "summary": "任意有限研究窗，同一枚高斯分裂有理素数无误标出两个固定原曲线全部真实有限深度平台。共同单坐标系数域度 $\\le8D$，一次射线类取 $\\log\\ell\\ll D\\log(2Q)$。存在性允许最小正旗未知，逐深度可扫遍有限有界素数。"
     },
     {
-      "number": 2489,
-      "source": "notes/2026-12-12-the-unsquared-inert-brandt-ideal-and-the-exact-order-of-the-two-logarithm-integer-tensor.md",
-      "result": "results/R2489-the-unsquared-inert-brandt-ideal-and-the-exact-order-of-the-two-logarithm-integer-tensor.md",
-      "title": "The unsquared inert Brandt ideal and the exact order of the two-logarithm integer tensor",
-      "summary": "任意偶数个惯性辅助的真整数表除每处一个增广因子后，在逐处范数商生成横截 Pfaffian 与反向乘积的理想。特别 $a=\\min_i v_r(q_i+1)$，两惯性对的 $v_r(\\operatorname{ord} W_{EE})=(a-t_r-2d)_+$，$d$ 为两点约化行列式赋值。两型、全深、任意对，完全去掉平方损失。"
+      "number": 2497,
+      "source": "notes/2026-12-12-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md",
+      "result": "results/R2497-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md",
+      "title": "The whole usual primary from the scalar distribution at one arbitrarily high fixed order",
+      "summary": "固定任意一个偶阶 $n\\ge d=\\dim\\mathrm{Sel}_r$，只用全 $n$ 元 Brandt 整数矩的标量赋值逐次分布，无需子集或单位参考，即唯一恢复原通常主部。精度 $2j+1$ 反求长度至少 $j+1$ 的个数。给每步频率差闭式，只有旧块内的二维剩余核贡献。"
     },
     {
-      "number": 2490,
-      "source": "notes/2026-12-12-prescribing-the-hilbert-traces-on-complete-ramified-ideal-subgroups-and-boxes-of-split-ideal-translates.md",
-      "result": "results/R2490-prescribing-the-hilbert-traces-on-complete-ramified-ideal-subgroups-and-boxes-of-split-ideal-translates.md",
-      "title": "Prescribing the Hilbert traces on complete ramified ideal subgroups and boxes of split ideal translates",
-      "summary": "在同一极大 CM 域指定劈裂理想幂盒和全分歧理想子群的真一阶导数相位，完整 $AD$ 迹非零。可令 $[\\mathrm{Cl}_F[2]:A]$ 一致有界，但剩余商仍至少 $|\\mathrm{disc}F|^{1/2-o(1)}$。"
+      "number": 2498,
+      "source": "notes/2026-12-12-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md",
+      "result": "results/R2498-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md",
+      "title": "The full first Heegner derivative as one harmonic quadratic ternary theta series at the study prime itself",
+      "summary": "研究素数 $p$ 对辅助域惰性且 $p\\nmid\\#E(\\mathbf F_{p^2})$ 时，权 $7/2$ 的完整 Hilbert 读数扩展到普通非异常情形。超奇异 Cartan 标记至少 $1-2/(p-1)$ 有非零斜率，各给每个第一层读数无穷多个极大 CM 实现。"
     },
     {
-      "number": 2491,
-      "source": "notes/2026-12-12-weak-ramification-at-the-original-ordinary-place-in-one-cyclic-character-field-and-the-strict-ray-class-quotient.md",
-      "result": "results/R2491-weak-ramification-at-the-original-ordinary-place-in-one-cyclic-character-field-and-the-strict-ray-class-quotient.md",
-      "title": "Weak ramification at the original ordinary place in one cyclic character field and the strict ray class quotient",
-      "summary": "单字符域第 $j$ 层相对次数 $(r-1)r^{j-1}$，给完整惯性阶和严格理想类群商。未除二级类在原处 $\\lambda_r=2$ 恰为弱分歧且导子平方，失败时全裂。唯一可能图关系仅来自原有理严格类。"
+      "number": 2499,
+      "source": "notes/2026-12-12-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md",
+      "result": "results/R2499-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md",
+      "title": "One exterior prime reads the genuine ordinary central derivative to every prescribed precision",
+      "summary": "真实稳定 CM 塔的中心积分一阶项由预定射线类中一个一次素数的有限域真点平移和给出，有限研究窗全部精度可共用。任一高位非零即全主部有限，单 $r$ 时 $\\log q\\ll_F(r-1)r^{2n-1}(n+1)\\log r$。"
     },
     {
-      "number": 2492,
-      "source": "notes/2026-12-12-a-deterministic-height-cutoff-for-all-original-finite-selmer-depths-from-one-gaussian-ray-character.md",
-      "result": "results/R2492-a-deterministic-height-cutoff-for-all-original-finite-selmer-depths-from-one-gaussian-ray-character.md",
-      "title": "A deterministic height cutoff for all original finite Selmer depths from one Gaussian ray character",
-      "summary": "两高斯曲线共同的有限辅助集合，$d=p-1$（普通）或 $p^2-1$（惰性），至多 $Cd$ 个分裂素数 $\\ell\\le\\exp(Cd\\log p)$ 使全 $\\mathrm{Sel}_p$ 同时单射，确定性检验全部真实下降层。假设 ERH 高度界可降至 $Cd^2\\log^2p$。"
+      "number": 2500,
+      "source": "notes/2026-12-12-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md",
+      "result": "results/R2500-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md",
+      "title": "One-place Gaussian point realization and the necessary reduction index and height of any common obstruction",
+      "summary": "单个高斯地方可给两条曲线全深度检验。任何局部失败的研究素数集强制 $T=\\prod p^{t_p}$ 整除约化指数，真点秩四给 $\\ell\\gg T\\log^2(2T)$。指定共同槽的八个独立点给 $\\ell\\gg T\\log^4(2T)$。"
     },
     {
-      "number": 2493,
-      "source": "notes/2026-12-12-the-joint-distribution-on-every-inert-brandt-subproduct-with-independent-borders-at-both-types.md",
-      "result": "results/R2493-the-joint-distribution-on-every-inert-brandt-subproduct-with-independent-borders-at-both-types.md",
-      "title": "The joint distribution on every inert Brandt subproduct with independent borders at both types",
-      "summary": "两型及任意有限研究窗，同批惰性辅助的所有偶子积真整数矩理想按逐次密度服从同一随机交替矩阵的主子式分布。固定旧块 Smith 长度为原群，新增右上块和右下交替块独立均匀。给任意偶阶整矩为单位的精确概率。"
+      "number": 2501,
+      "source": "notes/2026-12-12-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md",
+      "result": "results/R2501-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md",
+      "title": "One harmonic lift on the two local dual lattices reads inert and ramified full Heegner traces",
+      "summary": "取 R2498 的物理二阶导数定调和提升，同一权 $7/2$ 整级数在 $p$ 局部对偶格有整伴随 $p^{-1}U_p$。基本指标 $d,pd$ 分别读惰性、分歧辅助域的实际完整 Hilbert 导数，分歧公式为 $[T^{pd}]\\Theta/p=(d/2)S_{pd}$，保第二位且不除类数。任一读数非零即原主部为零。"
     },
     {
-      "number": 2494,
-      "source": "notes/2026-12-12-reading-a-complete-optimal-hilbert-derivative-from-frobenius-counts-without-a-class-number-or-orbit-degree-denominator.md",
-      "result": "results/R2494-reading-a-complete-optimal-hilbert-derivative-from-frobenius-counts-without-a-class-number-or-orbit-degree-denominator.md",
-      "title": "Reading a complete optimal Hilbert derivative from Frobenius counts without a class-number or orbit-degree denominator",
-      "summary": "大劈裂 $p$ 处 $E_{225}$ 完整 Hilbert 导数非零即 $\\mathrm{Sel}_p$ 维二，去掉 $p\\nmid h_F$。用射影 Frobenius 分离任意适格 $F$ 的整包，AS 扭覆盖计数给 $\\sum a M_a(d)/d$，先作整数整除，亦容 $p\\mid d$。"
+      "number": 2502,
+      "source": "notes/2026-12-12-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md",
+      "result": "results/R2502-all-witt-depths-of-the-full-heegner-derivative-on-the-same-study-prime-quaternion-lattice.md",
+      "title": "All Witt depths of the full Heegner derivative on the same study-prime quaternion lattice",
+      "summary": "任意深 $m$、$p^m\\mid q+1$，完整 Hilbert 一阶导数等于同格单一谐 theta 的基本系数除 $2(-d)^{L/2}$，不升 $p$ 水平。$2\\le m\\le p-2$ 取 $L=p^{m-1}-1$，一般取充分大 $p^M-1$。非零含非单位即原主部有限。"
     }
   ],
   "read_results": []
