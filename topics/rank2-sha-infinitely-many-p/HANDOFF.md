@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：566af585d7ba8473c657806959893913ce264161
+最近读过的提交：4a3f5151ff81b22bfc559f377ee755c60cc30160
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@
 
 ## 新增数学结论
 
-### R2271：One rational prime carries the cubic norm conics at any finite set of study primes
-
-任意有限批完全分裂研究素数和各自两个共轭槽的 $Y$ 的完整 $p$ 主理想类可由一个有理素数两侧独立同时指定。联合整范数方程保持原单位，全部分母仅用 $\lceil\max d/2\rceil$ 个相同有理素数。三维配对秩二时所有实际锥的尖锐 $0/1/2$ 个有效项尽落同一辅助有理素数，其同时分裂强制 $1200\prod p^2\mid\#E(\mathbf F_q)$。[完整证明](results/R2271-one-rational-prime-carries-the-cubic-norm-conics-at-any-finite-set-of-study-primes.md)。
-
 ### R2272：Saturation at low multiplier degree and one projective saving in the original integer window
 
 仅对 $m$ 个正权做 $m-1$ 次插值，在质量处除以同一有理单位释放一整份径向模数，把 R2250 上界的 $m\sum k\log p$ 换成 $(m-1)\sum k\log p$，仍保 R2264 宽段近最小估值。低次饱和空间的四节点 Plücker 比恰 $U/(1+U)^2$，整个原 theta 对角因子抵消，饱和高度至少 $\log(1+A^N)$。若 $k(m-s-1)\ge m$，$k$ 列同时低次且每组 $k$ 行独立时，其 Reed–Solomon 对偶恒等行列式迫使整数 $A^N$ 整除相邻真实整数子式积。[完整证明](results/R2272-saturation-at-low-multiplier-degree-and-one-projective-saving-in-the-original-integer-window.md)。
+
+### R2273：Two rank-two twists cover every primary divisor of the auxiliary conductor and their two moments come from level 24
+
+Ota 定理给 $p^e\parallel q-1$ 的整二次矩充分判据。Yoshida 两条确秩二扭 $E(39),E(-14)$ 在 $\mathbf Q(\sqrt{-546})$ 的每个惰性 $q$，覆盖 $q-1$ 的每个充分大 $p$ 的全部指数。两行来自同一层 $24$ 形式的实、虚周期。原题反设强制某一整条素数同余类上 $(q-1)/2$ 同时整除两行保护矩。[完整证明](results/R2273-two-rank-two-twists-cover-every-primary-divisor-of-the-auxiliary-conductor-and-their-two-moments-come-from-level-24.md)。
