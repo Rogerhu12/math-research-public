@@ -1,5 +1,5 @@
 {
-  "entry": "r940_complete_the_2888_true_focal_rectangles_of_the_returned_refined_metric_torus_and_choose_its_smallest_late_physical_dilation.py",
+  "entry": "r940_change_the_actual_rolling_ellipsoid_torus_by_the_exact_signed_affine_stress_at_seven_distinct_world_points.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1917,60 +1917,48 @@
       "@/r940_bind_the_two_separately_accepted_435_span_tori_produced_by_scalar_knot_clocks_and_full_spatial_gain_fields.py",
       "318f340b60476fb1bfd2ebba963b0df135c8b176"
     ],
-    "r940_couple_the_two_new_closed_tori_to_a_single_finer_static_metric_and_include_the_early_material_point_omitted_by_regular_spectral_samples.py": [
-      "@/r940_couple_the_two_new_closed_tori_to_a_single_finer_static_metric_and_include_the_early_material_point_omitted_by_regular_spectral_samples.py",
-      "42f4fd31ee523cbb503a54a1b20b727ce6baf868"
+    "r940_simultaneously_change_the_full_spatial_ellipsoid_and_a_positive_material_chart_of_the_accepted_two_sign_torus_on_one_fixed_metric.py": [
+      "@/r940_simultaneously_change_the_full_spatial_ellipsoid_and_a_positive_material_chart_of_the_accepted_two_sign_torus_on_one_fixed_metric.py",
+      "6592916434f92339a739225b270f5b51fcbb5e08"
     ],
-    "restored_refined_shape_driver.py": [
-      "@/r940_couple_the_two_new_closed_tori_to_a_single_finer_static_metric_and_include_the_early_material_point_omitted_by_regular_spectral_samples.py",
-      "42f4fd31ee523cbb503a54a1b20b727ce6baf868"
+    "selected_ellipsoid_movie.py": [
+      "@/r940_bind_the_selected_true_rolling_ellipsoid_and_its_saved_material_chart.py",
+      "2db64645079f8bb3e2dbefd56c34921fb686a5a3"
     ],
-    "r940_complete_the_remaining_rolling_tests_of_the_nine_saved_coupled_torus_worlds_on_their_refined_frozen_metrics.py": [
-      "@/r940_complete_the_remaining_rolling_tests_of_the_nine_saved_coupled_torus_worlds_on_their_refined_frozen_metrics.py",
-      "adab889295401c3d518c4ed8f907b52c04ff1612"
+    "physical_ellipsoid_material_chart.py": [
+      "@/r940_simultaneously_change_the_full_spatial_ellipsoid_and_a_positive_material_chart_of_the_accepted_two_sign_torus_on_one_fixed_metric.py",
+      "6592916434f92339a739225b270f5b51fcbb5e08"
     ],
-    "actual_nine_matrix_shape_loads.py": [
-      "@/r940_free_all_nine_spatial_changes_of_the_initial_and_terminal_frozen_metric_torus_and_couple_them_to_the_second_actual_world.py",
-      "de758dc1f3505e1bbfa15c8a59740329ea1c12d6"
+    "r940_certify_the_complete_changed_positive_ellipsoid_and_material_chart_torus_in_three_fixed_metric_windows.py": [
+      "@/r940_certify_the_complete_changed_positive_ellipsoid_and_material_chart_torus_in_three_fixed_metric_windows.py",
+      "8c3df79cabf5a4876b2a84bd949694e2511def5d"
     ],
-    "local_core_repair.hpp": [
-      "@/r940_refine_the_saved_quintic_focal_box_addresses_and_recheck_the_two_adjusted_nonlocal_reach_slabs.hpp",
-      "1e4da1f4219d57a6e14b097cd722c81049d39ab0"
+    "frozen_positive_chart_ellipsoids.hpp": [
+      "@/r940_interval_gram_of_a_composed_periodic_material_chart_and_positive_world_ellipsoids.hpp",
+      "7bc2366f61b360967d21b6a743ac9b9c01b8f1f4"
     ],
-    "selected_harmonic_and_unfinished_matrix_runs.py": [
-      "@/r940_bind_the_harmonic_shape_half_step_and_the_two_late_unresolved_slabs_of_the_nine_matrix_bank.py",
-      "4cb43ad70c00f8db1ca152f857d2627bb3be8938"
+    "r940_change_the_actual_rolling_ellipsoid_torus_by_the_exact_signed_affine_stress_at_seven_distinct_world_points.py": [
+      "@/r940_change_the_actual_rolling_ellipsoid_torus_by_the_exact_signed_affine_stress_at_seven_distinct_world_points.py",
+      "5987bf4823cff0efc4f3a1fcd32adf1829494a0a"
     ],
-    "r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py": [
-      "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
-      "21e293501cb0a5293a9fb5d7b72ddb1f841a5a5d"
-    ],
-    "local_two_slab_geometry.py": [
-      "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
-      "21e293501cb0a5293a9fb5d7b72ddb1f841a5a5d"
-    ],
-    "r940_complete_the_2888_true_focal_rectangles_of_the_returned_refined_metric_torus_and_choose_its_smallest_late_physical_dilation.py": [
-      "@/r940_complete_the_2888_true_focal_rectangles_of_the_returned_refined_metric_torus_and_choose_its_smallest_late_physical_dilation.py",
-      "d43204d03fa204caaad5f8129e484eb1ae124836"
+    "simultaneous_site_tangents.py": [
+      "@/r940_correct_all_three_metric_entries_at_separated_true_torus_sites_by_a_time_local_ambient_deformation.py",
+      "3e9a0c2eab5bee358f4bdf6dbe84087ce0a97240"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Close the 2,888 original late focal cells of the recovered refined torus and reprice its physical dilation",
+  "subject": "Remove an exact seven-foot affine stress on the actual rolling ellipsoid torus using disjoint physical deformations",
   "additional_previous": [
     [
       16620710144,
       "ecc251f1d553474c0fb6837bf71af52b295939d1881489b95e3cacd99c32f2cb"
     ],
     [
-      16620290222,
-      "6c98a1c2292415813b4a4ed79b908ce12da310bc5ba2348b07354db1fd6cc4fb"
-    ],
-    [
-      16630149374,
-      "590ccdbe17c6e4444b5de1f8bd38c907d69ce30b47e385ad017b35b258e71299"
+      16628590923,
+      "5603c83b08844d25199a3137018d48da5f9b7ee6afc528a8a141fdbba08132c6"
     ]
   ],
   "restore_members": [],
@@ -1983,14 +1971,9 @@
       "spatially_independent_physical_blends_of_the_accepted_patch_and_fourier_tori_on_their_frozen_tensor.json",
       "retained_rolling_torus_after_spatial_blending_of_patch_and_fourier_displacements.npz"
     ],
-    "16620290222": [
-      "new_physical_clock_for_the_cartesian_patches_across_the_entire_conformal_crossover.json",
-      "actual_retained_cartesian_patches_with_independent_gain_at_every_physical_knot.npz"
-    ],
-    "16630149374": [
-      "true_cartesian_factor_and_spatially_refined_common_metric_on_the_two_accepted_full_torus_repairs.json",
-      "coupled-material-scale-2-continuous-new-full-step-slab-counts.txt",
-      "coupled-material-scale-2-remaining-full-step-focal.txt"
+    "16628590923": [
+      "physical_ellipsoid_and_common_endpoint_material_chart_on_the_complete_spatial_blend_torus.json",
+      "positive_physical_ellipsoids_and_registered_material_charts_over_the_full_accepted_torus.npz"
     ]
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
