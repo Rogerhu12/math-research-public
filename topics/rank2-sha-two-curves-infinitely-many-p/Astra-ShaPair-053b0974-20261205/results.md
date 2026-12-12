@@ -49,3 +49,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.876.** [Integral control at all coefficient primes of the two split angular twists](results/R57-876.md). 两辅助簇的整个 Ш 有限，阶的乘积至多为整点指数乘 C^k，涵盖 p−1 是二次幂时的二进损失。原 Ш[p] 的维数至多为正向辅助簇 Ш 阶的 p 进赋值。
 
 - **R57.877.** [The reciprocal tame period and a uniform totient bound on both original Selmer dimensions](results/R57-877.md). 所有充分大的 p 同时有 s_{p,d}≤(1/4+o(1))φ(p−χ₋₄(p))≤(1/8+o(1))p。分裂处正向辅助簇整个 Ш 的阶至多 p^((1/4+o(1))φ(p−1))。两种分解型各有两行同时次线性的子列。
+
+- **R57.878.** [A common quartic restriction on Coleman coefficients, and the extra digit on the other inert line](results/R57-878.md). 原主部无限强制完整 Coleman 展开的四个归一化系数模 p 成比例 1、7、12、6，含全零情形。两种投影的第 j 项都至少有 s_p−j 位，惰性本原椭圆和的估值至少 s_p+1/(p+1)。
