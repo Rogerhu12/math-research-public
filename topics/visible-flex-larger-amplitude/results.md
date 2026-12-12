@@ -65,3 +65,5 @@
 - [R2206](results/R2206-common-normal-heights-and-the-curvature-cost-of-smoothing.md) proves gradient cancellation for a common moving normal graph, a three-row obstruction and a curvature bound that survives spatial smoothing.
 
 - [R2128](results/R2128-a-complete-time-interval-of-cap-independent-frozen-waist-overload.md) tests all 65 frozen waist clocks. Two fixed material fields exclude every time from stored clock 28 through 35 on the path interpolating adjacent full traces, independently of all polar boundary data at ceiling 3.014.
+
+- [R2235](results/R2235-bivariate-cubic-corrections-on-three-world-coordinate-planes.md) lowers the peak to 1.333037473 ppb on 28 independent phases at the third spacing and rebounds to 1.434289467 at the fourth.

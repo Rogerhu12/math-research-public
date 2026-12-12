@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 013794457f6a64747d70deb576b62b1aa99f23df
+Latest README comparison: fccc240415cdfb9559dc93b08cb1b5bf2ff212f8
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/5809f5dbd1fb091eca54a5dadb9ccbab26bfec36/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -47,3 +47,5 @@ Latest README comparison: 013794457f6a64747d70deb576b62b1aa99f23df
 [R2206](results/R2206-common-normal-heights-and-the-curvature-cost-of-smoothing.md) proves gradient cancellation for a common moving normal graph, a three-row obstruction and a curvature bound that survives spatial smoothing.
 
 [R2128](results/R2128-a-complete-time-interval-of-cap-independent-frozen-waist-overload.md) tests all 65 frozen waist clocks. Two fixed material fields exclude every time from stored clock 28 through 35 on the path interpolating adjacent full traces, independently of all polar boundary data at ceiling 3.014.
+
+[R2235](results/R2235-bivariate-cubic-corrections-on-three-world-coordinate-planes.md) lowers the peak to 1.333037473 ppb on 28 independent phases at the third spacing and rebounds to 1.434289467 at the fourth.
