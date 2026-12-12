@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-entire-lie-algebra-from-one-primitive-division-layer**](results/R2119-the-entire-lie-algebra-from-one-primitive-division-layer.md) 已证明。任意实际非 CM 点、任意奇辅助素数 r≠p，只要 r^{k−1}>2p(p−1)，同父靶点差的 p 进对数已张成原 Jacobian 的整个 Lie 空间，无需满像或先作 Hecke 平移。由扩大 Legendre 超奇异圆盘和积分零点计数推出，故实际层包含全部特征零系统。
+
+坐标方向全部出现是在除法扩域中；还需控制固定可解塔中每一条线以及有理点本身的约束。 按每个 Galois 轨道计数，将结果用于 2、3 可解塔的每条单线域，并考察同一零点计数对原点的限制。
+
 [**R2119-one-cm-generator-for-a-large-rank-one-quotient-at-every-prime**](results/R2119-one-cm-generator-for-a-large-rank-one-quotient-at-every-prime.md) 已证明。每个充分大 p 上由一个 CM 迹生成的原有理商，秩等于维数；每种允许的素数幂惯性阶 d 贡献至少 ≫_ε [Q(ζ_d+ζ_d⁻¹):Q] p^{1/2−1/(8√e)−ε} 维，p≡3 mod4 时指数 1/2。任意实际有理点在该商的投影由同一 CM 迹乘唯一的系数域元给出。
 
 商的有理秩等于维数，不直接给出通常 Chabauty 的严格不等式。尚不能限制实际点的系数，或保证其在所选商上投影非零。 从有理点的分量或局部解析关系限制系数，并比较已知解析秩一商与全谱的有理部分。
