@@ -59,3 +59,5 @@
 - [R2659](results/R2659-exact-elimination-of-world-rotations-and-convex-selection-over-all-times.md) 实三维位置的最优微旋转精确消元，整时钟凸选取余项及四钟实测。
 
 - [R2593](results/R2593-nine-physical-meridian-normalizations-and-a-uniform-full-metric-test.md) 在原整球上九族子午速度一致控制完整度量，逐族能全时精确归一，联合相容性待解。
+
+- [R2702](results/R2702-full-time-geometry-under-rational-interpolation-of-actual-position-controls.md) 两处有理插值也证全时嵌入、两位移与焦半径归约，利用相位节点上真实导数的带符号抵消。
