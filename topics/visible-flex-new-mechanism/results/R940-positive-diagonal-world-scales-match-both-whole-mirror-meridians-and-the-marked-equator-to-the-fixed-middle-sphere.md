@@ -126,3 +126,30 @@ On each quarter of a physical time chord, convexity bounds \(L(u)\) above by the
 The largest absolute corrected log scale over the full movie is below .000353630451. On each time cell use its actual interval \(x\) to bound the reach loss \(e^{\max x-2\min x}\), then use only the initial scale box for the changed diameter. The marked half-chord difference is computed directly from the original opposite intercepts times their respective enclosed horizontal scales. The corrected adjacent positive initial-axis intercept changes by more than .0083026341, hence the corrected reversed final chord also has different endpoint intercepts. The original spatial immersion is strict, the diagonal scales are positive, and the physical equator remains the entire zero-height section. On the last chord its intercept function is real analytic: each uncorrected tangent is affine in time, its norm stays uniformly positive, and both the integral and the nondegenerate three-scale root are locally analytic in time. The function is therefore nonconstant in every final neighborhood. The [finite-placement lemma](./R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md#finitely-many-placements-within-an-unmarked-congruence-class) leaves times arbitrarily close to the endpoint with a noncongruent image. Continuity preserves the positive marked margin, which at the terminal pose exceeds .0008856602.
 
 The [whole-time calculation](../scripts/r940_calibrate_the_three_complete_mirror_arcs_on_every_time_of_the_certified_118_chord_motion.py) used the [original controls for this run](https://github.com/Rogerhu12/math-research-public/blob/d4a1ad993b4ea7ebde35031d2212e7757af8c0e9/topics/visible-flex-new-mechanism/computations/20261212-all-time-three-arc-correction-on-the-118-piece-closed-motion.json) with 180-bit balls and 96 angular panels. Run 48960273783 produced archive 16610932007 with SHA-256 71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b. Its per-chord bounds distinguish the calibrated motion from the original 914 ppm movie and from the five separately corrected near-center poses.
+
+## A positive whole-sphere implementation of the three mirror clocks
+
+Use the octant coordinates \(n_i\ge0\) of the round material sphere. On the \(ij\) mirror write \(n_i=\cos a,n_j=\sin a\), and let \(k\) be the missing index. The arclength clock \(f\) and the orthogonal transverse speed ratio \(\lambda\) specify the three logarithms
+\[
+ S_i=\log(\cos f/\cos a),\qquad S_j=\log(\sin f/\sin a),\qquad S_k=\log\lambda .
+\]
+At an endpoint use the corresponding one-sided derivative of \(f\). The three edge vectors have mutually consistent vertex values \(V_i\) for the exact lengths, as proved above. Set \(w_i=n_i^2,\ A_{ij}=w_i+w_j,\ a_{ij}=\operatorname{atan2}(|n_j|,|n_i|)\). Define
+\[
+ L=\sum_iw_iV_i+\sum_{i<j}A_{ij}^3
+ [S^{ij}(a_{ij})-\cos^2(a_{ij})V_i-\sin^2(a_{ij})V_j],
+ \quad P_i=n_i e^{L_i},\quad n' =P/|P|.
+\]
+Use zero for the corresponding summand at \(A_{ij}=0\). Clamped even endpoints of the edge cubics give a reflection-equivariant \(C^2\) field. At the opposite vertex the summand has size \(O(A_{ij}^3)\), and its derivatives through order two tend to zero. The adjustment from an adjacent mirror vanishes quadratically in its missing angular coordinate at these mirror traces. On an \(ij\) edge the resulting map sends \(a\) to \(f(a)\). Differentiation in \(n_k\) gives speed \(\lambda\), since the tangent-plane projection leaves the \(k\) direction unchanged and the two nonzero unnormalized components there have squared sum one. This proves the common full one-jet for the exact edge data; a finite cubic interpolation of those data has its own error.
+
+The global positivity check is simple. If a unit tangent \(u\) lies in the kernel of \(d(P/|P|)\), then \(u+\operatorname{diag}(n)dL(u)=cn\). Projecting onto \(n^\perp\) would give \(1\le\|dL\|\). A bound \(<1\), valid also on the continuous interpolation from zero to \(L\), gives a positive diffeomorphism. The implementation bounds each derivative of an edge cubic by its coefficients on the entire span, then sums the contributions of the three edges. This is a finite-coefficient estimate, evaluated in binary64.
+
+On the two actual corrected five-pose inputs, each vector trace used 1,440 cubic spans. The table gives the negative and positive spectral errors in ppm at independent points. The edge check used 8,643 nonvertex sites per independent pose. The full-grid check used 237 by 257 offset samples, together with exact mirrors and additional polar latitudes. The middle stayed fixed; the other two poses in each family follow by reflection.
+
+| frozen family and pose | estimated bound on \(\|dL\|\) | edge errors | full-grid errors |
+|---|---:|---:|---:|
+| two position corrections, 0 | .001943 | .13475 / .11566 | 96.357 / 104.011 |
+| two position corrections, 9 | .002133 | .23747 / .20579 | 99.543 / 101.580 |
+| with the 84-angle correction, 0 | .001710 | .13368 / .11450 | 89.235 / 97.782 |
+| with the 84-angle correction, 9 | .001807 | .22651 / .19430 | 106.576 / 106.755 |
+
+The full-grid strain rose above the original registration. No proposed clamped \(22\)-by-\(24\) interior update lowered both the training and guard tests. The exact mirror graph has therefore been implemented on the whole sphere, but these cubic maps do not establish the required bound in the eight open faces. The position and image geometry are unaffected by the positive reparametrization. The [implementation](../scripts/r940_rebuild_the_entire_mirror_graph_clock_and_adjust_only_the_open_faces_of_the_calibrated_spheres.py) and its two changed world inputs produced run 48962208024, archive 16611493284, SHA-256 4df6834e59fb42f2bbb921bc7b477ad5c4e628cee629ff390af8cfab3d0ad2be.
