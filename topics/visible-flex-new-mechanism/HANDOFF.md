@@ -42,9 +42,9 @@
 
 ## C exact jet extension
 
-[第五球同一近材弦与中时尺度](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球近材弦积分和固定两端的整时间尺度)在材距1e−12的足上得积分比.364497，直接减法误报5.28e8。保原双宏，独网全谱.616682→.612580；焦1.05312、普通1.03879、柱角窗尚欠.000345。以此物释放末竖尺度，继求保持或使用两条末腰弦余量的完整仿射像。
+[第五球两真腰弦与末竖尺度](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#保两条末腰弦的真实轴向调节) 材距1e−12的弦积分消去减法假峰。保原双宏，实际非零末竖平方尺度.990862令全谱.612580→.607771，焦1.06250、普通1.06046。全工作格自由逐足竖尺度仍≥.45254。接完整仿射、三坐标场和不扩初径的新初g。
 
-[双坡Hu字面双签](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#双坡帽的两种刚体误差都有有理下界)47不交材料盒和64硬足给δmat≥.813615699998>.3D₀，D₀≤2.70259。该物谱2.515006、焦18.35724，另须解决同g/管。较缓物13初片把正曲率量.17235→.57266、谱2.847744→2.847466，边支持升至1.01615。整纬正径图和相位接实际返件。
+[双坡Hu字面双签](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#双坡帽的两种刚体误差都有有理下界) 47不交材料盒及64硬足给δmat≥.813615699998>.3D₀，D₀≤2.70259。该物谱2.515006、焦18.35724；两端短弦和任法向检验定须动哪些标。缓物13曲率盘全谱2.847466，边支持1.01615；用整纬正径、角钟和累计面积分位周长继续。
 
 ## D cap　Bour 环面的共同度量
 
