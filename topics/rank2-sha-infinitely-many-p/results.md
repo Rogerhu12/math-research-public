@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2341（One new prime divides a prescribed usual class and realizes the largest index defect on its own base）**。指定任意通常类 $\xi$ 可构造 $p^e\eta=\xi$，仅在一枚新标记素局部阶 $p^e$，算出素数相对密度及除根障碍像。取 $\operatorname{ord}\xi=p^e$，则在 $k(T_\xi)$ 上新曲线周期 $p^e$、指标 $p^{2e}$，尽管只一处局部不解。指定各槽可用不同新素或在同素给两个方向。[完整证明](results/R2341-one-new-prime-divides-a-prescribed-usual-class-and-realizes-the-largest-index-defect-on-its-own-base.md)。
+
 - **R2340（The exact density of one-place genus-one torsors gives a sharp finite-level test for usual primary finiteness）**。标记分裂素中有单处局部全周期扭子的密度等于通常 $\Sha[n]$ 对偶随机两元生成循环群的概率。通常主部有限等价于某层超过 $C_p/n+(1-C_p)/n^4$，首层阈值 $1/p+1/p^2-1/p^3$。若度小于 $n^2$ 的辅助域使每个一次标记素均有单处扭也足够。[完整证明](results/R2340-the-exact-density-of-one-place-genus-one-torsors-gives-a-sharp-finite-level-test-for-usual-primary-finiteness.md)。
 
 - **R2339（A quarter-level progression estimate for the physical theta tests and two almost-prime neighbours of the extreme rational weights）**。原能量乘 CM 小频率测试在任意 $\theta<1/4$ 有 $\tau(d)^2$ 加权的全剩余类平均误差 $O(X\exp(-\gamma\sqrt{\log X}))$。双维正筛使每个大二进窗内真有理比仍有两向极值，且两邻数均仅有有界多个大素因子。[完整证明](results/R2339-a-quarter-level-progression-estimate-for-the-physical-theta-tests-and-two-almost-prime-neighbours-of-the-extreme-rational-weights.md)。
