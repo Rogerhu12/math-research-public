@@ -116,3 +116,19 @@ The radius test can retain distinct inward and outward budgets. Suppose the old 
 For \(p_i=0\) use \(N_i(p)=0\). Summing, adding the old ball inequality and retaining the nonnegative extra squared chord gives the new one in each sign. The prepared cylindrical and flat neighborhoods give embedded joins and carry the folded normal. In particular a lower bound on the new symmetric reach is \(\min_t\min(dI_t+s,dO_t-s)\). The initial diameter is bounded above by \(D_0+2s_0+2w_0\). For \(s_0<0\), any center on the inward parallel has its radius-\(|s_0|\) ball in the old body, and the inward offset of a supporting foot attains the shifted support plane. Thus the parallel diameter shift \(2s_0\) is valid for either sign. Both budgets and the new fixed material metric require their own estimates.
 
 The cylindrical tube criterion admits the same asymmetry. If the only vertical normals are the two oppositely oriented axis poles, assume \(z_+-z_-\ge2I\), \(X_h\cdot N_h\ge I|N_h|^2\), and \(-1/O\le\kappa_j\le1/I\) in the outward-positive convention. On \(-I<u<O\) all parallels are immersed, the two polar heights stay ordered, and \((X+uN)_h\cdot N_h\ge(I+u)|N_h|^2\). At fixed height and azimuth the radius increases strictly with \(u\). The one-sheet proof on the open cylinder therefore supplies exactly the signed tube used above.
+
+
+## Two complete directed areas exclude one ppm for the joint cubic under every registration
+
+On the actual half-time interval 47 at physical-time fraction \(1/6\), directed order-six quadrature gives \(A=[23.548585299\pm6.76\cdot10^{-10}]\) and \(M=[18.106737\pm7.02\cdot10^{-7}]\). On interval 39 at fraction \(4/6\), it gives \(A=[23.549013723\pm6.71\cdot10^{-10}]\) and \(M=[18.106343\pm8.51\cdot10^{-7}]\). Indices begin at zero. The time parameters are approximately .4012719967 and .2975370344. Each integral covers the entire physical sphere by reflection, including the polar cap. The 240 angular panels and all 53 radial elements took respectively 24,116 and 24,156 positive leaves. The spatial setup uses 184-bit Arb arithmetic, 17 angular Taylor orders, and the independently evaluated tensor Gaussian remainder.
+
+For every common positive definite metric and every independent orientation-preserving or reversing material registration of these two entire spheres, \((1-\varepsilon)g\preceq G_t\preceq(1+\varepsilon)g\) implies the same relative window for total area. Hence, with exact integer arithmetic,
+\[
+ \varepsilon\ \ge\
+ \frac{23.549013722329-23.548585299676}{23.549013722329+23.548585299676}
+ =\frac{428422653}{47097599022005}
+ >9.09648606\cdot10^{-6}.
+\]
+This needs only two actual time values. The denser sweep was used to choose them. A physical change of the joint cubic is therefore necessary for one ppm; changing its clock, material registration or common tensor alone cannot attain the target. Both areas refer to the position cubic interpolated at \(0,1/3,2/3,1\) **in physical time** on each interval, plus the saved physical not-a-knot correction including its nonzero initial increment. The original eighteenth-degree motion and all further physical refinements have their own area profiles.
+
+Run 48985420910, job 150667645985, artifact 16622902657, ZIP SHA-256 a7391794d5c196f3f8a1109454221dd9701e1ddc025bb627b302ae209bb9d805. The two directed full-disk records are in `minimum/` and `maximum/` in that archive.
