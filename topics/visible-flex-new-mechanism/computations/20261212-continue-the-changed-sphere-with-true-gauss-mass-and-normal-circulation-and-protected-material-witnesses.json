@@ -1,0 +1,41 @@
+{
+  "quad": 96,
+  "mass_recheck": 175,
+  "grid": 4,
+  "times": [
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "check_times": 17,
+  "loop_times": [
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "nloop": 5,
+  "loop_angles": 113,
+  "degrees": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "steps": 6,
+  "sites": 30,
+  "focal_sites": 11,
+  "fd": 0.000001,
+  "trust": 0.0007,
+  "mass_weight": 0.37,
+  "gram_weight": 0.38,
+  "loop_weight": 0.25,
+  "radius": 0.709976457,
+  "mark_floor": 2.13035,
+  "focal_work": 0.99985
+}
