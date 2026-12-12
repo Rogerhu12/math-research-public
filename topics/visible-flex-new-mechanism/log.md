@@ -327,3 +327,5 @@
 - 2026-12-12 03:38:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 将 A 的早期时间与子午线问题移至 [旧案](notes/R940-the-older-time-and-meridian-tests-before-the-full-sphere-scalar-formulation.md)，现查同一张量的真实全域。
 
 - 2026-12-12 03:39:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球116 ppm](results/R940-five-scaled-closed-spheres-with-a-single-full-metric-at-116-ppm.md) 全域严证，D₀<2.98626、管≥.298665，末材>.89779994003。全钟精确腰带且各姿短时闭族，缺跨隙与1 ppm。
+
+- 2026-12-12 03:40:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[全十九控加权共同g](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-symmetric-comparison-moving-all-nineteen-physical-controls) 325时独谱.00181335、焦.98643，另64296点谱.00181366、同物单中盘.00203959。查整弦。

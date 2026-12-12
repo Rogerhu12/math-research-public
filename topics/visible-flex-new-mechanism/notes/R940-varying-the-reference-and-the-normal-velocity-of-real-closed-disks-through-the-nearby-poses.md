@@ -173,3 +173,38 @@ Individual reports.
 - audits-2.json SHA-256 91ee2caceca73077297a8f4b31ba58d83d1d949ffbad7765920dbeb25ae3e7d2, invalid checked amplitudes 0.
 
 Worst of the minimum relative directional discrepancies 3.1409027e-8. The final full step has focal ratio .99902333, but the middle position itself reaches 1.01675614 and the excursion reaches 1.01776228 at $\alpha=.014578125$, $v=.0159695$, $\phi=.139119892$. This is three eighths of the realized excursion. The opposite waist pair is separated by a half-chord change .8977957 and the sampled initial radius is 1.493114. Retain both parity fields, include that intermediate amplitude and another at .72, and introduce the missed spatial sites. A decrease in the linear residual alone does not suffice for the tube.
+
+## A symmetric comparison moving all nineteen physical controls
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/8476e7f24e96aa84e99c369c94c4b52d523ab498/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8476e7f24e96aa84e99c369c94c4b52d523ab498/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48920809610. Start from the actual nineteen Cartesian control positions of the degree-eighteen path. Previously each center row was fixed. Here vary every physical control, including the middle one. In the center project the physical increment onto its quarter-symmetric subspace. If $s_l=(-1)^l$ replace the horizontal pair at frequency index $l$ by $(u,s_l u)$ with $u=(X_l+s_lY_l)/2$, delete the odd-index vertical entries, and delete the odd-index turns and logarithmic anisotropy increment. This is a self-adjoint projection in these coefficient coordinates, so apply it also before mapping the adjoint through the transposed triangular preconditioner. Reconstruct the other half by the material quarter shift and the opposite spatial rotation. The temporal interpolant acts on the actual positions.
+
+For fitted physical controls $P_0,\ldots,P_{18}$ set $G_i=P_i^*e$. At each stage use the single comparison
+$$
+ g=(1-\rho)G_9+\frac{\rho}{18}\left(\tfrac12G_0+\sum_{j=1}^{17}G_j+\tfrac12G_{18}\right).
+$$
+The stage weights are $.25,.3$. No material sampling enters this definition. In fact if the derivative of the movie in a fixed material frame is $\sum_{l=0}^{18}A_lT_l(1-2t)$, the second tensor in this mixture before multiplying by $\rho$ is
+$$
+ A_0^T A_0+\tfrac12\sum_{l=1}^{17}A_l^T A_l+A_{18}^T A_{18}
+$$
+by discrete cosine orthogonality. In particular the last weight differs from that of the continuous arcsine mean. For a simple eigenvalue $\lambda$ of $(G(t),g)$ with vector $u$ of unit $g$ length, differentiate as $u^T(dG(t)-\lambda\,dg)u$. Accumulate the second term over all sampled times before distributing it to the contributing physical positions with their fixed weights. In the mirror contribution reverse the angular index and change the sign of the mixed metric entry. The optimization changes the metric as well as the positions. At verification the metric of each saved movie is held fixed for all times.
+
+Input annulus/half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c from archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. archive 16596120587 SHA-256 138e35a1b0a1548a5aac4790e68ff0c4844bc5384325d1a6a51aa47351f7b0c1. half-0.npz SHA-256 5cb84b8fc3abd28e11c5b16122ab0d2e13d49b595ab665622962ad1bd54420c9, half-1.npz SHA-256 4f31c7ca366914fb6c0b71edda684302ec00936b03aee2e17c423fd1d5452e20. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|240|0.00265049051|0.973662840|0.128656044|1.49386064|
+|2|302|0.00218628467|0.971823955|0.124119417|1.49371169|
+|3|300|0.00248279056|0.978085863|0.120321126|1.49385288|
+|4|370|0.00201222814|0.975057333|0.119115974|1.49365115|
+|5|380|0.00181387926|0.974079480|0.119351703|1.49354763|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|325|0.00218226672|0.00000000, 0.299143114, 0.112632926|1.00890706|1.49374052|0.897996201|0.886107134|
+|1|325|0.00181334903|0.00000000, 0.305037114, 0.112632926|0.986422244|1.49354272|0.898091197|0.886829839|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.153461200, 0.426792192, 0.916666667)$. The minimum divided vertical speed is 0.0339378955, the minimum divided area is 0.474831770 and the minimum sampled cylinder margin is 0.0772287139. 
+The maximum over the local best relative directional differences is 2.51019e-8. The last finite free-comparison window is 0.00175074045 to 0.00175076045, with active pair sampled at 0.000000 and 0.1296296. 
+The two changes of central coefficients have norms .03663481 and .02826582. Comparing to the new middle disk alone on each independent grid gives .0022228904 and .0020395863 respectively. Thus for the final physical object the free comparison sample above leaves relatively little room for further improvement by changing only the comparison. With the prescribed .30 mixture, the separate degree-eighteen check on 64296 sites with subdivision parameter 648 saw .00181365742 near $t=1$, $v=.302337662$, $\phi=1.45934358$, and focal ratio .98556971 near $t=.05210102$. The motion and reference both changed from the input. No continuum or fixed-input convergence assertion is made. Next compute physical chords for the moved fields with the same .30 metric.

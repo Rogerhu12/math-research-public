@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ecdf252e9913bc34916d565732f40a23cb3fd743。
+最近已读公开根与本题 README 的提交：f983cebe3377d3af29fe1a28bdeb3bafd4a1c4c5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,7 +38,7 @@
 
 对角镜中盘.046内焦.99218。
 
-十八次修峰解已做正定恢复，现验非匀整弦。
+[全十九控加权共同g](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-symmetric-comparison-moving-all-nineteen-physical-controls) 325时独谱.00181335、焦.98643，另64296点谱.00181366、同物单中盘.00203959。查整弦。
 
 ## B global　完整闭球的材料与补面
 
