@@ -37,3 +37,5 @@
 - [R2639](results/R2639-periodic-primitive-and-radial-price-on-the-physical-patches.md) 真位置角原函数和径向平移六钟仍高于原肩带峰值。
 
 - [R2647](results/R2647-tangent-normal-and-curvature-at-physical-interfaces.md) 三类界面能量同时拟合在 .972 降逾十倍，整肩峰值仍升。
+
+- [R2585](results/R2585-exact-full-sphere-pricing-of-physical-cartesian-axis-changes.md) 整球仿射降至三轴标量，非线性轴形变的测度对偶和 reach 预算。
