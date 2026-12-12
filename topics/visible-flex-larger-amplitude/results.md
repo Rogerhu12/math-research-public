@@ -19,3 +19,5 @@
 - [R2555](results/R2555-continuous-time-estimates-across-native-joins-and-cartesian-poles.md) 原生拼缝、极点的 Lipschitz 二型足以延续时间平均增益，仍须核对特征假设。
 
 - [R2256](results/R2256-exact-area-density-on-the-full-moving-sphere-with-the-original-metric-on-all-twelve-mirror-edges.md) 全时整球精确面积元、十二镜边全度量和厚度已同时满足，内部两项无迹形变仍待约束。
+
+- [R2546](results/R2546-all-time-embedding-and-amplitudes-of-the-solved-two-resolution-position-fields.md) R2530 两套实物的两层节点和三次控制凸包全时嵌入且两项位移通过，曲率上界 3.0238 足以通过厚度。
