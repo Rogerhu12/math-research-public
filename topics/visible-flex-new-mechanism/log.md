@@ -439,3 +439,5 @@
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 [全圈抛物折点的共同法速](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#a-common-normal-speed-moves-all-ordinary-curvature-folds-in-the-same-direction)使正Gauss质量的一变在每条普通折叠弧同号。紧时间族有统一的小质量调节窗，真实面积与总均曲率可按原双积分恢复。
 
 - 2026-12-12 01:20:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。 实盘入口已接内点导数、前序高模父盘与新工件。
+
+- 2026-12-12 01:20:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 主索引已近100KB，将薄负带绕数至三正边界次数的原连续条目转入[单卷](notes/2026-12-12-results-index-from-thin-saddle-winding-through-three-boundary-degrees.md)，仅修正相对链接。
