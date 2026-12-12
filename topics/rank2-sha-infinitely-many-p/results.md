@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2227（Two restricted powers force four independent jets and a density bound for complete ordinary measures）**。同时有两型原曲率的非零六重整扰动 $D(0)=0$ 若阶小于二，则 $z,D,D',D'',D'''$ 代数独立。若对加权素数密度 $\eta$ 的普通处有完整整测度，必有 $\rho(D)(1-\eta)\ge 3/4$。故 R2229 的一阶扰动至多在半数普通处保留完整测度，全普通处时阶至少 $3/2$ 且临界最小型亦不可能。[完整证明](results/R2227-two-restricted-powers-force-four-independent-jets-and-a-density-bound-for-complete-ordinary-measures.md)。
+
 - **R2226（The irreducible projective jet locus, its affine cone and algebraic independence at polynomial weights）**。任意有限组同线 theta 截面的正六倍权射影闭包不可约，真实仿射轨道闭包为权直线乘射影锥。导数线性无关的多项式权抽样使原 $E_{225}$ 导数列代数独立。有限符号关系和射线迹使标准化 $5625$ 参考十六个系数全有理。[完整证明](results/R2226-the-irreducible-projective-jet-locus-its-affine-cone-and-algebraic-independence-at-polynomial-weights.md)。
 
 - **R2225（A height bound for ordinary Artin coverage and a linear multiplier criterion）**。纯原始理想所见 Artin 类在严格对偶商中的比例至多 $O_E((1+\widehat h(W))/(m\log p\cdot|\Sha[p^m]|))$。线性乘数的正比例覆盖即可迫使原残余群为零。给有限窗口的纯端全实现，利用 Streng 证明各深度互异原始支撑存在。[完整证明](results/R2225-a-height-bound-for-ordinary-artin-coverage-and-a-linear-multiplier-criterion.md)。

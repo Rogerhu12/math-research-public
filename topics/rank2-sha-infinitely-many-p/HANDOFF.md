@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b79ee4ab14512c3ddb8edbf974fa198cc5a772ad
+最近读过的提交：ffaf4d1aa3597638f0abdf5b4520341793f2bcb5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2220：One rational coefficient for both types by tracing a single fixed rotation potential
-
-固定 $g=(2+\sqrt{-3})/(2-\sqrt{-3})$，对同一旋转原函数取一次有限求和的一个系数，加原 $u_N/N^2$。所得有理数分母与 $N$ 取 gcd，素因子只来自通常主部有限处，每个此类保留素数最终皆出现。完全不用第一格、局部生成元选择或素数分型，允许任意异常提升。[完整证明](results/R2220-one-rational-coefficient-for-both-types-by-tracing-a-single-fixed-rotation-potential.md)。
-
 ### R2224：Integral point saturation, independent abelian conductor relations, and a uniform height threshold
 
 普通两步可解塔中，$E(V)$ 的整饱和模去指定除点给整个通常主部。独立阿贝尔导子塔的饱和指数 $I_j=\prod_{i<j}|\Sha[p^i]|$，二阶对数差最终为原可除余秩。全 $K^{\rm ab}$ 任一非零原类的厚度 $n$ 代表去迹后标准高度至少 $(1-p^{-a})\beta_E p^{2n}/2$。[完整证明](results/R2224-integral-point-saturation-independent-abelian-conductor-relations-and-a-uniform-height-threshold.md)。
@@ -45,3 +41,7 @@
 ### R2226：The irreducible projective jet locus, its affine cone and algebraic independence at polynomial weights
 
 任意有限组同线 theta 截面的正六倍权射影闭包不可约，真实仿射轨道闭包为权直线乘射影锥。导数线性无关的多项式权抽样使原 $E_{225}$ 导数列代数独立。有限符号关系和射线迹使标准化 $5625$ 参考十六个系数全有理。[完整证明](results/R2226-the-irreducible-projective-jet-locus-its-affine-cone-and-algebraic-independence-at-polynomial-weights.md)。
+
+### R2227：Two restricted powers force four independent jets and a density bound for complete ordinary measures
+
+同时有两型原曲率的非零六重整扰动 $D(0)=0$ 若阶小于二，则 $z,D,D',D'',D'''$ 代数独立。若对加权素数密度 $\eta$ 的普通处有完整整测度，必有 $\rho(D)(1-\eta)\ge 3/4$。故 R2229 的一阶扰动至多在半数普通处保留完整测度，全普通处时阶至少 $3/2$ 且临界最小型亦不可能。[完整证明](results/R2227-two-restricted-powers-force-four-independent-jets-and-a-density-bound-for-complete-ordinary-measures.md)。
