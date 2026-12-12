@@ -105,3 +105,23 @@ Take three mutually disjoint open subdisks in the certified region. The first co
 to \(s\) restores the area exactly and leaves the other terms fixed. All corrections tend to zero in every required norm with the two prescribed matrices. Consequently the hull, signed material Gauss measure and total mean curvature remain fixed, while the two centers have independent prescribed changes of their Gauss-coordinate signed-radius matrices. Their positions and normals remain fixed.
 
 On either sheet the linearization of \(R\mapsto R^2\) is invertible precisely when its two eigenvalues and their sum are nonzero. This always holds on the positive branch. On a negative branch it holds away from zero mean curvature. Under these hypotheses the two entire first forms at the central material points are independently prescribable near their original values. A common support on both sheets is the special case \(d=0\). Exact integral control at finitely many points can likewise use fixed correction disks away from these points; it does not supply the tensor field between them.
+
+### An actual changed spherical movie with the complete normal tube
+
+Take the second normal near \((.910456,.170178,.376973)\). The two physical inverse sheets exist on the complete gnomonic square \(|v_i|\leq1/64\) throughout \(1023/1024=t_0\leq t\leq1\). With \(\delta=1/64\), \(f_j=(1-|v|^2/\delta^2)_+^j\), and \(w_t=\operatorname{tr}(R_+-R_-)\), put
+\[
+ b(t)=\frac{\int f_6w_t\,d\sigma}{\int f_7w_t\,d\sigma},\qquad
+ h_t=2^{-25}\eta\!\left(\frac{t-t_0}{1-t_0}\right)(f_6-b(t)f_7),
+ \quad \eta(s)=10s^3-15s^4+6s^5.
+\]
+Below \(t_0\) use \(h=0\). Add \(h_t n+\nabla h_t\) on the two preimages and keep the rest of the sphere fixed relative to its original motion. Opposite signs of the Gauss Jacobians cancel the quadratic area and total mean-curvature changes. The exact integral ratio removes the remaining linear area change. The cutoff gives a \(C^2\) physical join in space and in time.
+
+A \(32\times32\) interval subdivision over the full time strip gives contraction below .111006, absolute principal radii above .74944723 and support \(X\cdot N>1.16126711\) on both original sheets. The original convex hull also contains a ball of radius .05291628 around every physical point in both enclosures. For this last bound the normal sphere is partitioned into cube-face cones. On each cone one actual anchor bounds support at the four corner directions; convex combinations and convexity of the norm extend the ball inclusion to every intervening direction. Thus the unchanged exposed points still generate the full hull after the correction.
+
+Over the strip \(1.03650<b(t)<4.47286\). The displacement is below .000142525, and the complete support Hessian bound leaves both signed radii and radial support above .709976457. At the remaining points the [six-step full-radius calculation](R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#full-requested-tube-for-the-six-step-physical-sphere) uses the identical jets. Every parallel with \(|s|<D_0/10\) has positive radial projection of degree one, and on each ray the radius increases strictly with \(s\). This gives **all-time embeddedness and reach at least \(D_0/10\)** for the changed movie. Its initial diameter is below 7.09976457, the two signed displacements at its terminal time exceed **2.13436291** and **2.61250718**, and its unmarked endpoint separation exceeds **.21624** by the unchanged hull diameters.
+
+The change in the terminal material first form is nonzero. At the central normal the position moves by \(2^{-25}(1-b(1))n_0\), of magnitude greater than \(1.0878\,10^{-9}\). The two signed radius matrices acquire \(qI\), where
+\[
+ q=2^{-25}\left[1-b(1)+\frac{14b(1)-12}{\delta^2}\right]\geq2^{-24}/\delta^2 .
+\]
+The positive sheet's trace bound and \(|q/r_i|<1/2\) give a relative first-form change exceeding **0.00010245898** from its parent at the terminal foot. Independent numerical evaluation of the same two first forms gave relative eigenvalues .99881179 and .99947072. A uniform decrease against the fixed common tensor remains to be established. The physical changes and directed spacetime enclosures are in run 48909710239, artifact 16588643329, ZIP SHA-256 `7350c51662f91ece55e6659c36280a76e2c284bab1006d87e80130b5e8579539`.
