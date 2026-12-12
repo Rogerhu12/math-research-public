@@ -168,7 +168,7 @@ The nine saved integer-control candidates from the joint Cartesian and static-me
 
 The continuation restores only these 2,888 original focal addresses with their slab ledger. It keeps the recovered body, the original signed endpoint tests, the actual refined tensor, and the 433 previously closed intervals. If the stronger late focal and ordinary two-foot checks succeed at a smaller radius, a positive dilation on intervals 430 and 431 restores the original physical radius. The dilation ramps on 429 and 432 and fixes both endpoints. Its spectral price must be evaluated on the changed world and its own static tensor. The saved input comes from run 48997276046, artifact 16630149374, ZIP SHA-256 `590ccdbe17c6e4444b5de1f8bd38c907d69ce30b47e385ad017b35b258e71299`.
 
-### Correcting all three metric entries in a single rolling section
+## Correcting all three metric entries in a single rolling section
 
 When the selected time lies inside an interval with a directed affine reach margin \(S>1\), the same material sites admit simultaneous tensor corrections in all directions. Let \(T:\mathbb R^2\to\mathbb R^3\) be the actual unscaled tangent map at one site, \(G=T^TT\), and write
 \[
@@ -181,3 +181,22 @@ Choose \(J>0\) to bound every \(\|H\|\) using the two directed \(2\times2\) comp
  0<\tau\le\min\!\left(1,\frac{1-1/S}{(3+72R/h)J}\right).
 \]
 Indeed \((1-m)^2\ge1-2m\ge(1+m)/S+72Rm/h\). This proves the complete rolling bound with the common constant scale \(\alpha\). On the original affine time grid, endpoint lower and upper eigenvalue bounds \(L_j,U_j\) give \(S^2\ge\min_j(2L_j-1)/U_j\) as an available transfer factor. On each edge, \(\lambda_{\min}(P)\) is concave, \(\lambda_{\max}(P)\) is convex, and \(\lambda_{\min}(P)^2\ge2\lambda_{\min}(P)-1\). The implementation also uses the earlier coefficient-sum bound and takes the better lower bound. A time pulse supported inside this interval returns to the original body at its ends. Only the central time asserts the exact factor \(1-\tau\) at the seven chosen sites. Whole-movie spectral prices are recorded separately.
+
+## A certified 2743/8192 error on the complete marked-density world
+
+The selected anchored-density torus and its direct physical predecessor use exactly the same 436 material times, the same two reference sections, the same fixed positive weight, and the same nine-by-eleven conformal factor. Each has independently closed focal and two-point tests on all 435 intervals. The two integer Cartesian arrays have different verified SHA-256 values. Both admissible normalization factors were exactly one.
+
+On the direct predecessor a dyadic material point and a nonzero integer tangent direction give a directed relative squared-length error greater than \(0.33484460257\). On the selected world the directed rays give \(E>0.32474994010\). Point and direction selection uses floating optimization, followed by exact cardinal derivatives, exact rational contractions and directed evaluation of the fixed exponential factor at the selected point.
+
+For the selected world the complete continuous comparison gives
+\[
+ (1-2743/8192)g\ \preceq\ G_t\ \preceq\ (1+2743/8192)g
+ \qquad (0\le t\le435)
+\]
+at every material point. Thus \(E\le0.3348388671875\), a strict whole-domain reduction of more than \(0.00000573538\) relative to its direct predecessor on the same \(g\). The earlier \(345/1024\) on the crossover world was an upper bound for that separate body.
+
+The outward interval computation covered all 9,797 material cells and all time edges. It visited 556,984,500 rectangles. The four terminal counts, in order of the three error tolerances \(329/1024,\ 2743/8192,\ 345/1024\) and the unproved class, were \(11,404,741,\ 267,180,583,\ 0,\ 0\). Inherited grades are retained when a later test is skipped. The 6,574 rectangles recorded by the finest-window pending writer are accounted for within those final grades. There is a strict point violation of \(329/1024\) on material cell \((3,70)\), at local coordinates \((0.749969482421875,0.47113037109375)\), slab zero and time fraction \(0.9998779296875\).
+
+The selected initial diameter is at most \(2.58575411\), and the two-sided rolling radius is at least \(0.258575411\). The two signed normalized motions exceed \(0.30869280987\) and \(0.57707921473\). The unmarked normalized image bound exceeds \(0.19078187773\). The conformal target already has a directed absolute curvature bound at the larger crossover diameter and positive curvature mass greater than \(17.79542737\).
+
+The checked control arrays are `01cb66a0c6b868c39fed42021c4d93f32742414d58bd6245b61423211671fe77` for the selected world and `a343bc9575be0f385c575b5e254ed26bae5d6aa14a0a18a2230896b541ffed76` for its predecessor. The coverage and directed-ray output are in run 48996126366, job 150701635102, artifact 16632041832, ZIP SHA-256 `655338ad58bd28e49ab0f021fb9c7337b933b59e349fba89e6cabe937aac543a`.

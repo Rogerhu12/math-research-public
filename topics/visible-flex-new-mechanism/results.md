@@ -462,3 +462,5 @@
 - R940 已证明 [峰物正K开片](results/R940-the-gaussian-curvature-of-the-saturated-peak-cannot-stay-in-any-open-positive-subinterval.md) 同峰物任开片K>0 a.e.即每子片ess sup K=R⁻²，故实际K不能连续。未把近靶当同K。须控双号双饱和。
 
 - R940 已证明 [T18全时共同面积及55个有宽度的双矩时窗](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#a-complete-exactly-equal-area-sphere-with-a-second-exact-moment-on-55-certified-time-neighborhoods)。28个完整时钟给连续面积差∈(−.000156829,.000634128)。新电影的整管>.29901999、初径<2.989938、终双签>.30004D₀、去标距>.000111、静靶误差<.00730。55处|Δφ|≤.00070均再有精确总均曲。八个开面仍须全域1 ppm。
+
+- R940 已证明[锚定密度的实环面逐材逐时严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)。435段同一固定靶的全域谱误差≤2743/8192，直接父的有向下界>.33484460257。全9,797格、556,984,500次访问，粗于329/1024的两档无余；新管、双宏和去标同物成立。

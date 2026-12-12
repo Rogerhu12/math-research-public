@@ -44,6 +44,6 @@
 
 ## D cap　Bour 环面的共同度量
 
-[381段固定初面靶](results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md)已严过781/1024、管≥.259866897、双签>.30029896/.57025532D₀。[435段固定两端Gram和](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)原误差>.44304324；应力步3/8<E≤25/64，续改末端仿射使E≤379/1024，管>.26067609、双签>.30893793/.57705244D₀、去标>.19070195。
+[锚定密度环面的全域严格改进](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)已在同一固定9×11共形靶得 .32474994010<E≤2743/8192=.3348388671875，直接形父真下界>.33484460257；435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
 
-[同一固定9×11共形靶上的实际世界](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md)已严证r²|K|<.999964711、全正曲率积分>17.79542737。交叉父两件E>.3378804389/.3568025591；新物.32227528218<E≤345/1024（正确二阶核、271127410叶）。正峰零面积且管径有余，可再作实际严格下降。整数平移平均的新物D₀≤2.586851178169、全管≥.2586851178169、双签>.30340035/.57204404D₀，有限价.321288。正椭球与公共端材图另有435段真全管、材图位移Lip∞<.0375。矩阵3号与谐形5号各只放大晚两段至4097/4096、1025/1024，均已严闭全管与双签，独网峰.338631/.335500。[其余真物、全域待证项](open.md)。1 ppm及机器精度仍待证。
+[另两端Gram和、固定初面靶](open.md)分别已证379/1024、49/64；共同共形靶的交叉物已证345/1024。整数移位平均实物全管、有限价.321288；正椭球与公共端材图另有435段真全管。细化靶2号的两处焦余盒共2888，双足皆闭。[逐物全域待证项](open.md)。1 ppm及机器精度仍待证。
