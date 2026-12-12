@@ -427,3 +427,5 @@
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 在六步球末时条上实改两张藏片，保面积、总均曲率、凸包与全时法管，并重价两签与终足的真实第一形式。[构造与有向覆盖](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#an-actual-changed-spherical-movie-with-the-complete-normal-tube)。
 
 - 2026-12-12 01:05:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。 实盘验证入口接原冻结盘父系及2848 ppm参数。
+
+- 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 以九个物理型面自己的剩余角时胞封完全法管，连同该物已证两签、去标与双积分。[完整九剖面球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#complete-normal-tube-of-the-nine-profile-hersch-sphere)。
