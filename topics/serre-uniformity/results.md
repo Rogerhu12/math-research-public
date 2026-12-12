@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity**](results/R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity.md) 已证明。单个大异常素数 p 若在二挠符号 δ 中分歧，δ 或 δε 的导子剥去 p 后不超过 c√p 即迫使 j 整。包括任意二进导子和两种奇偶。关键是 p 处正则主系和尖系经同一二次行列式扭后的根数相反。
+
 - [**R2119-only-constants-have-the-degree-system-on-all-supersingular-lifts-modulo-p-squared**](results/R2119-only-constants-have-the-degree-system-on-all-supersingular-lifts-modulo-p-squared.md) 已证明。在所有几何超奇异曲线的模 p² 提升上，计入每个循环同源的实际仿射平移后，共同特征值 ℓ+1 的函数只有常数，允许删去任意有限多个素数。最高次数由权过滤约束到 p+1 的倍数，再由 Hasse 导数和精确质量消去。
 
 - [**R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure**](results/R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure.md) 已证明。存在绝对 B。任一非 CM 有理曲线只要有一枚超过 B 的非满素数，其所有大于 37 的完整分点塔在阿贝尔闭包上同时独立，并且独立于全部小素数完整分点塔的合成。无整性或共同域假设。关键是两个固定域支撑上的复合层高度矛盾。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity**](results/R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity.md) 已证明。单个大异常素数 p 若在二挠符号 δ 中分歧，δ 或 δε 的导子剥去 p 后不超过 c√p 即迫使 j 整。包括任意二进导子和两种奇偶。关键是 p 处正则主系和尖系经同一二次行列式扭后的根数相反。
+
+导子界仍未覆盖所有实际四次缺陷。整点上要给出同一型的可见重叠和谱重数，并处理 p 在二挠符号未分歧的分支。 把单素数两种局部型的一阶矩转成同型重数，代入整对应与实际 Cartan 域的周期比较。
+
 [**R2119-only-constants-have-the-degree-system-on-all-supersingular-lifts-modulo-p-squared**](results/R2119-only-constants-have-the-degree-system-on-all-supersingular-lifts-modulo-p-squared.md) 已证明。在所有几何超奇异曲线的模 p² 提升上，计入每个循环同源的实际仿射平移后，共同特征值 ℓ+1 的函数只有常数，允许删去任意有限多个素数。最高次数由权过滤约束到 p+1 的倍数，再由 Hasse 导数和精确质量消去。
 
 需将未平滑的真实横向符号置于这个模 p² 函数空间，特别要证明与共轭模型配对后的缩放律和各类常数项。 展开平滑函数的首项与除法恒等式，检验全部横向符号是否自动消失。
