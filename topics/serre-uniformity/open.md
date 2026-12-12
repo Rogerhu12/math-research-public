@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-geometric-separation-across-all-powers-of-the-three-two-root-curves**](results/R2119-geometric-separation-across-all-powers-of-the-three-two-root-curves.md) 已证明。同一实际剖面上任意预先固定有限个不同正幂和三对根的全部曲线两两几何不同源。不同幂的稳定高度主项相差线性量，次数有界的定义域上同源定理仅允许对数差。这也覆盖二挠的循环三次情形。
+
+几何分离只给固定数域上的开像，合成全部有理曲线的挠点域后能否保留开像需要额外证明。 按同一射影剩余核筛出有限多个有理 j，再用共轭和李代数排除因子消失。
+
 [**R2119-all-fixed-covers-admitting-lifts-of-a-raw-pair-on-the-elliptic-torsion-tower**](results/R2119-all-fixed-covers-admitting-lifts-of-a-raw-pair-on-the-elliptic-torsion-tower.md) 已证明。对整个原椭圆挠点塔，原始有序对商能沿无界 p 提升的固定连通覆盖恰为次数整除 16 的幂映射。对相容十六次根则只有一次覆盖，所有固定 Galois 覆盖保持全群。三个局部极限均为指数函数的 Möbius 变换且遗漏值交集为空。
 
 此为几何全群，不能直接推出有理特殊点全群。若希望由固定覆盖得出一致性，须强迫实际点独有的额外提升。 分析完整共轭二根曲线在全部有理分点塔上的联合像，同时寻找区别于通用模函数的原始点限制。
