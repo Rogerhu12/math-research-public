@@ -405,3 +405,5 @@
 - 2026-12-12 05:35:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
 
 - 2026-12-12 05:45:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十七姿跨隙](results/R940-quadratic-and-cubic-position-bridges-for-the-seventeen-real-waists.md) 每隙任单条二次位置桥在原g上均超1 ppm。三次实腰全隙<.01177 ppm，余帽的奇偶矩阵联解。
+
+- 2026-12-12 06:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两渐近波与混项](results/R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md#two-simultaneous-phases-and-a-slow-normal-displacement)由同一真实法高消交叉。另[终端物形六步](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md#moving-the-actual-terminal-chord-while-its-shortcut-graph-also-changes)提高两标半弦差，独网仍有更短竞争路。
