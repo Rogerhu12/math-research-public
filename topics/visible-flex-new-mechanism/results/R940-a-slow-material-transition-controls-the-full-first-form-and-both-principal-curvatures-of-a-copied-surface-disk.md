@@ -129,3 +129,38 @@ To evaluate arbitrary phases without assuming off-grid angular input values, the
 两者均大于 \(0.810777=0.3\times 2.70259\)。初软片的中心球和原硬片仍给 \(D_0\le2.70259\)。因此该具体材料运动的两端确有 \(\delta_{\rm mat}>0.3D_0\)。在独立时空网格上，有限盒安装的最大位置改量为 \(7.22\times10^{-12}\) 以下，所得全谱误差2.51500611、焦比18.35723930、普通法弦比17.90035632。这些超限值保留在同一几何上。[字面标记与两组有理四元数矩阵](../scripts/r940_enforce_exact_dyadic_marks_on_the_two_true_hu_caps_and_certify_both_rigid_components_with_rational_matrices.py)
 
 在另一张曲率较缓的帽上，13个初片保持受保护材料标记。未加片、半幅和全幅时初截面的正曲率量数值分别为 .17235317、.24376078 和 .57265815，全幅的边界法向支持比升至1.01615210。全谱误差由2.84774376降到2.84746632，而焦峰3.22942656及普通法弦峰3.14334488仍在。随后的正权径角位置平均只保留原系数；独立重定价得到全谱2.84746629，两种标记下界的数值为 .73061257 和 1.07393426。此前的严格标记证书属于上段的47盒帽。[初片和受保护标记](../scripts/r940_add_gentle_initial_hu_cap_curvature_on_disjoint_true_material_disks_avoiding_the_measured_signed_marks.py)。[径角正权实物平均](../scripts/r940_change_the_two_returned_hu_images_by_positive_radial_and_angular_material_averages_and_price_their_shared_metric.py)。
+
+### 两个材料坐标同时自由的整纬检验
+
+令初张量为 \(\left(\begin{smallmatrix}e&f\\f&g\end{smallmatrix}\right)\)，另一实际帽在所选 \((R,\theta+\beta)\) 处为 \(\left(\begin{smallmatrix}E&F\\F&G\end{smallmatrix}\right)\)。令 \(k=e-f^2/g>0,\ K=E-F^2/G>0,\ w=\beta'+(F/G)R'-f/g\)。若 \((R(r),\theta+\beta(r))\) 是正材料图，在基 \((\partial_r-(f/g)\partial_\theta,\partial_\theta)\) 中拉回张量恰为 \(\left(\begin{smallmatrix}K R'^2+G w^2&Gw\\Gw&G\end{smallmatrix}\right)\)，初张量是 \({\rm diag}(k,g)\)。在 \(0<l g<G<u g\) 时，整个 \(l g_0\preceq G_{\rm pull}\preceq u g_0\) 等价于
+\[
+ \left\|\left(\sqrt{lk},\sqrt{lgG/(G-lg)}\, w\right)\right\|_2\le\sqrt K\,R',
+ \qquad
+ K R'^2+\frac{ugG}{ug-G}w^2\le uk.
+\]
+第一式用到 \(R'>0\)。侧边等号时按原二阶矩阵判，需要 \(w=0\)。当 \(l=0\) 时正则性已给下窗。每个真角给一个凸速度窗，所有角必须共享同一 \(R',\beta'\)。实算以等价的迹与行列式求每条候选状态边的两个广义特征值。离散径网回溯的路径再由每个径胞的五次光步安装成实际 \(C^2\) 圆盘图。若节点的径坐标偏移为 \(d_i\)，全胞径导有下界 \(1+(15/8)\min(0,(d_{i+1}-d_i)/\Delta r)\)。最后重新求真实位置与全部二喷。[同一实际双坡帽的双坐标求解](../scripts/r940_release_both_the_radial_coordinate_and_the_latitude_phase_on_the_attained_double_hu_cap_by_exact_velocity_cones.py)。
+
+还可完全放开每纬上的正角钟。对同一个以两指定纬圈为边的环，按径的累计面积分数记 \(v\)，纬周长记 \(L\)。在每条纬上用 \(m=|X_\theta|\)、\(J=|X_r\times X_\theta|\) 定义两条概率密度 \(p=m/\int m\)、\(q=J/\int J\)，并记 \(B=\int\sqrt{pq}\)、\(W=(\max J/m)/(\min J/m)\)。在任保纬的正材料同胚下，\(B,W\) 均不随经度坐标改变，故可用于测试一般的 \((R(r),\eta(r,\theta))\)。
+
+若拉回后的所有切长与初截面的比均在 \([a,b]\) 中，则对应两纬满足
+\[
+ a\le L_t/L_0\le b,\quad
+ (a/b)^2\le \frac{v_t/(1-v_t)}{v_0/(1-v_0)}\le(b/a)^2,\quad
+ a/b\le W_t/W_0\le b/a .
+\]
+中式把选中纬两侧的实际面积分别比较。末式用 \(J/m=\min_c |X_r+cX_\theta|\)；同一 \(R'>0\) 在最大与最小的商中消去。拉回的两种概率分别由未归一权 \([a,b]\) 及 \([a^2,b^2]\) 重归一而得。对 \(L\le w\le U\)，\(\int\sqrt{w}\,dp/\sqrt{\int w\,dp}\ge 2(LU)^{1/4}/(\sqrt L+\sqrt U)\)，可取平方根在两端的割线再对均值极小化。因此
+\[
+ |B_t-B_0|\le
+ \sqrt{2-2\,{\rm sech}(\log(b/a)/4)}+
+ \sqrt{2-2\,{\rm sech}(\log(b/a)/2)}.
+\]
+积分式对完整环域成立。程序报告使用实际曲面一喷数值积分得到的分位曲线；要由这些数值排除所有连续径状态，仍须包围径区间内的积分和极值。
+
+
+### 双端已定位大振幅材料标的短弦路径检验
+
+两条实际硬赤道直径给 \(D_0\ge2.70\)。取 \(r=.269999\) 及 \(K=100000100001/100000000000>\sqrt{(1+10^{-6})/(1-10^{-6})}\)。在一端以同一批材料标及其对跖点作顶点。当两点世界弦上界 \(c<2r\) 时，以 \(2r\arcsin(c/(2r))\) 的向上舍入作边权。每条图路都给该端真内距上界，只以该端假定具规定的 reach 为前提。若另一端真实弦下界超过这条上界的 \(K\) 倍，所给首末标位置与共同 1 ppm 度量及规定厚度不能同时成立；任意重新补全两标之间的曲面也不能解除这一矛盾。交换两端再作相同检验。对 Dyadic 软标使用整数平方根，对硬圈小盒付足两端误差。十项交错正弦下界单边验证每个上取整弧长，整数全对最短路保留真实前驱。
+
+若路径两时任一已用真标的允许世界位移均不大于 \(\eta\)，初末可各自另选刚姿。即使两枚初始直径硬标也允许移动，新初直径仍至少 \(2.7-2\eta\)。所以取 \(r_\eta=r-\eta/5\)；把初路径每条上弦加 \(2\eta\)，把末弦下界减去 \(2\eta\)。在所有上弦仍严格小于 \(2r_\eta\) 时，尚有的严格矛盾给真实必动幅度下界。[有理标、双端路径及刚签保留量](../scripts/r940_test_the_actual_dyadic_macro_marks_of_the_double_hu_cap_against_every_short_chord_path_on_both_closed_endpoints.py)。
+
+在同一组位置还可把一点的未知单位法向全部消去。固定足 \(x\)，令 \(a_j=2r(x_j-x)/|x_j-x|^2\)。所有真足都要求 \(|n\cdot a_j|\le1\)。若 \({\rm conv}\{\pm a_j\}\) 严格包含单位球，则不存在这样的法向。代码先选一小组约束，再对有向 dyadic 近似的每个支撑三点面用整数叉积、点积检验面离原点的下界；向量包的半径由反演距离恒等式 \(|d/|d|^2-e/|e|^2|=|d-e|/(|d||e|)\) 支付。所得证书针对这些物理点本身，允许另选任意表面填补和材料法向。
