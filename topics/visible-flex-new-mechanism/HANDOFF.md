@@ -52,4 +52,4 @@
 
 [第二环382结点双五次实物](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)内区修复后381段全嵌入，reach≥.258846757≥.1D₀，两签>.30688817/.57578661D₀、去标>.18947875。旧与初形靶峰.34472338/.87195351。另件改首末2号的自身初靶峰.86138851，独立整管待证。
 
-[三层横剪](results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md)两侧.31552376/.31588796。[75段两层世界三次场](<results/R940-a-trivariate-world-spline-lowers-the-held-full-tensor-peaks-of-the-registered-quartic-torus.md>)383时两靶峰1.906472/1.884075，双签>.31834173/.38844297D₀、去标>.02586587，已证管>.13642154。两内剪与第三空间场无受理。[各实物和严格边界](open.md)。
+[六层横剪](results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md)两侧.31448764/.31507161，双签>.30524796/.57449889D₀。[75段两层世界三次场](<results/R940-a-trivariate-world-spline-lowers-the-held-full-tensor-peaks-of-the-registered-quartic-torus.md>)383时两靶峰1.906472/1.884075，双签>.31834173/.38844297D₀、去标>.02586587，已证管>.13642154。两内剪与第三空间场无受理。[各实物和严格边界](open.md)。
