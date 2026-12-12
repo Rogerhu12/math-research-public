@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2606：Strict primitive class-number bounds in the original split and inert CM division fields
-
-自然密度一集合，固定两秩二 CM 曲线实际分裂和惯性除点域的 $d\le\log p/(\log\log p)^5$ 次子域，本原 $p$ 类长严格小于 $b\varphi(d)/2$，$b=1,2$。分裂二、三、四、六次单边群零，惯性 $p\equiv-1\bmod d$ 时相应槽全野层零。高斯实际双轴四次域全 $p$ 类群至多 $(\mathbf Z/p)^3$。[完整证明](results/R2606-strict-primitive-class-number-bounds-in-the-original-split-and-inert-cm-division-fields.md)。
-
 ### R2607：Integral Mordell–Weil stabilization at the first ordinary anticyclotomic layer and a gap for every exterior Selmer corank
 
 充分大普通 $p$，原 $E_{225}$ 在反圆分全塔的点群等于第一层，任一素数的离散 Selmer 与通常群的最大可除部分在各有限高层相同。若第一层原轨消失，各奇辅助 $\ell$（含 $p$）的反射域新 Selmer 余秩至少 $2(p-1)$，在 $K_1$ 上加倍，$\ell=2$ 界折半。[完整证明](results/R2607-integral-mordell-weil-stabilization-at-the-first-ordinary-anticyclotomic-layer-and-a-gap-for-every-exterior-selmer-corank.md)。
+
+### R2608：Arbitrary abelian markings and disjoint supporting prime sets for genuine two-source centers
+
+给有限阿贝尔 $M/K$ 及固定 $s$，两型大 $p$ 的每个 $e>d$ 有 $s$ 对互不交支撑素数集，均在 $M,E[p^{2e}]$ 全裂，真实带权中心阶至少 $p^{e-d}$。另有单一 adelic 对在 $G_{K^{ab}}$ 的中心交换子同时给各 $d_p$，所有经阿贝尔塔作用的原一阶上同调类及 Taylor 系数皆消于此中心。[完整证明](results/R2608-arbitrary-abelian-markings-and-disjoint-supporting-prime-sets-for-genuine-two-source-centers.md)。
