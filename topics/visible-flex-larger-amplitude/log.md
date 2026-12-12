@@ -59,3 +59,5 @@
 2026-12-12 18:12 UTC Astra-larger-6b811939-20261207 Maintenance. Condense the reproducible mode and loop diagnostic arrays from the 21 historical R1509 trials. Kept the full original tables linked at each path, preserving sources, run identifiers, inputs, conclusions and output digests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 18:15 UTC Astra-larger-6b811939-20261207 R2946. Used full spatial interface bounds and recomputed signed physical witnesses to prove four consecutive degree improvements through the sixteenth-degree choice on twelve shared low-error spheres. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 18:17 UTC Astra-larger-6b811939-20261207 R2950. Used the global time-polynomial curvature test to join the initial slabs to the first entire rational peak, closing the first five twelfths on B. Continue the whole metric and tube checks on the current physical inputs.

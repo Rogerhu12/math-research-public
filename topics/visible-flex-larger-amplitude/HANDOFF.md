@@ -4,13 +4,13 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 60492dfc2c7239ea5368046f6cd2ac8dc30df075
+Latest README comparison: 3d7717ac12ba526de93a5572cc4bbd25f8e5ee81
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/a6808f16470a435e5c4e667b0c7a3def1dd2adc5/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
-**Fixed B refinement.** R2246 section 3, R2354 section 1 and R2426 section 2 on R2151 define the initial metric in R2506. R2874 gives five successive strict time decreases on the entire material sphere and full time domain ending below 16.2 ppb. R2742 covers embedding and amplitude. R2790, R2814 and R2826 establish several continuous reach slabs. R2838 proves two joint radial, angular and temporal decreases on [1/3,3/8] and [5/8,2/3], ending below 9.86 ppb. R2866 on the middle mesh gives 10 and 14.1 ppb on the same two regions. Complete the curvature and joint refinement tests in 48975627174, 48975752595 and 48980356348. R2718 and R2671 have eleven passing positive clocks on B. R2695 requires other than a pure normal graph at .972 and 1. R2707 tests actual tangent changes. R2296 excludes the final quarter for the original R2151 peak.
+**Fixed B refinement.** R2246 section 3, R2354 section 1 and R2426 section 2 on R2151 define the initial metric in R2506. R2822 proves four strict time decreases on intervals 8 and 13 from quadratic to R2682. R2742 covers embedding and amplitude. R2790, R2814 and R2826 establish several continuous reach slabs. R2838 proves two joint radial, angular and temporal decreases on [1/3,3/8] and [5/8,2/3], ending below 9.86 ppb. R2866 on the middle mesh gives 10 and 14.1 ppb on the same two regions. Check all remaining times in 48963797912, 48975627174, 48975752595 and 48980356348. R2718 and R2671 have eleven passing positive clocks on B. R2695 requires other than a pure normal graph at .972 and 1. R2707 tests actual tangent changes. R2296 excludes the final quarter for the original R2151 peak.
 
 **Other open routes.** For the original metric R2551 and R2579 reduce the possible persistent characteristic set. The three signed windows, global time projections R2591 and R2595, exact tilted disk R1028, ring development R2537 and R2541, common cap/shoulder and the flat-band constructions must each be checked at the actual full amplitude. R2208 solves the mirrors and R2256 the area. Eight interiors remain. R2565 allows a nonrigid change of prescribed principal curvatures at both exact poles. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -47,3 +47,5 @@ Latest README comparison: 60492dfc2c7239ea5368046f6cd2ac8dc30df075
 [R2787](results/R2787-original-B36-entire-sphere-and-time-below-one-ppb.md) B 第 36 段全时空四次 >59.2772 ppb、八次 <.86592，恢复原有理本体后 .78152009<E<.87035。
 
 [R2946](results/R2946-twelve-poses-and-degree-sixteen.md) R2698 的同一度量上，十二个整球合格钟不动，全时真实最大值按 1、2、4、8、16 次连续严格下降。第 8 档另换有理插值可达全时 <183 ppb。
+
+[R2950](results/R2950-continuous-first-five-twelfths.md) B 的真实初段 [0,5/12] 已全时 reach>.3307；十二钟改初面的末两路在这一段只余 81/256 的开支撑。
