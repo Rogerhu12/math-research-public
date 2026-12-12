@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 98d0ed086bd963ac0c00f9d428c6db00554cae6c
+Latest README comparison: 5ec7b0a753757366d38857781de4e7391bfe9fcd
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -63,3 +63,5 @@ Latest README comparison: 98d0ed086bd963ac0c00f9d428c6db00554cae6c
 [R2300](results/R2300-a-whole-movie-decrease-on-the-same-marked-R2151-sphere.md) 原 R2151 的同一固定初面，393 钟实物全时峰严格下降 >.08145695 ppb，保 reach 与端点。另一路全时 <2.01889939 ppb，厚度待核。
 
 [R2974](results/R2974-three-joint-physical-refinements.md) 同一 X 在 1/3、17/48 与 31/48 三个实物钟的整球最大谱误差都从 >.02 严格降至 (1/110,.01) ppb。前者已与 31/48 接入同一嵌入运动。
+
+[两难钟的有号分解](notes/2026-12-12-quadratic-cost-of-hard-positive-time-responses.md) 70C 的镜腰新峰主要来自真实三维位移平方，两个时刻分别约 4.57、3.00 ppb。
