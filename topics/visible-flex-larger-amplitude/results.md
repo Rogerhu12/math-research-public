@@ -51,3 +51,5 @@
 - [R2994](results/R2994-a-continuous-accurate-arc-with-reach.md) 固定 R2698 初面在 [.697,.703125] 首次证整球整时峰从 >100 经 (2,26.2) 降至 <.00870 ppb，三档全段 reach>.3307。外侧仍须同样压低。
 
 - [R2304](results/R2304-whole-movie-geometric-descent-above-point1123779035-ppb-on-the-original-marked-sphere.md) R2151 原初面 393 钟真峰下降 >.1123779035 至 <2.8482766210 ppb，端点不变，整时 reach>.330655。
+
+- [R3002](results/R3002-three-refinements-with-room-for-time-interpolation.md) 新共同初面在 31/48、1/3、17/48 三钟全方向整球真峰各由 >1/35 降至 <1/185、1/185、1/166 ppb。

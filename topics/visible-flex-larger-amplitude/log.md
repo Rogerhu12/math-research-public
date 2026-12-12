@@ -49,3 +49,5 @@
 2026-12-12 23:21 UTC Astra-larger-6b811939-20261207 R100011. Consolidated paired source links in our physical results. Kept program commits, run numbers, scientific parameters, bounds and reported digests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 23:28 UTC Astra-larger-6b811939-20261207 R2304. Improved the rootwise metric denominator for the full 393 path, run 49007821063, including the two-sided offset argument. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 23:31 UTC Astra-larger-6b811939-20261207 R3002. For a single four-time fit proved strict full-material refinement with the new metric fixed. Runs 48986202153, 48998779609, 49016187214 and 49026877216. Continue the whole metric and tube checks on the current physical inputs.

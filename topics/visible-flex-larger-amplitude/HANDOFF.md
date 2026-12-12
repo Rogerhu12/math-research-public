@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 57f4d6c3eead66d4be707f2f421c3727e6a2e0a3
+Latest README comparison: 017e62062b75f22f73c1cd09d3e98d87eea85c2f
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/6bcb2d5ebcf5c00266fd4e4d9b1c2df3a097d480/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -49,3 +49,5 @@ Latest README comparison: 57f4d6c3eead66d4be707f2f421c3727e6a2e0a3
 [R2994](results/R2994-a-continuous-accurate-arc-with-reach.md) 固定 R2698 初面在 [.697,.703125] 首次证整球整时峰从 >100 经 (2,26.2) 降至 <.00870 ppb，三档全段 reach>.3307。外侧仍须同样压低。
 
 [R2304](results/R2304-whole-movie-geometric-descent-above-point1123779035-ppb-on-the-original-marked-sphere.md) R2151 原初面 393 钟真峰下降 >.1123779035 至 <2.8482766210 ppb，端点不变，整时 reach>.330655。
+
+[R3002](results/R3002-three-refinements-with-room-for-time-interpolation.md) 新共同初面在 31/48、1/3、17/48 三钟全方向整球真峰各由 >1/35 降至 <1/185、1/185、1/166 ppb。
