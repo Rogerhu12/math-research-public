@@ -99,3 +99,28 @@ The first true opening used \((\gamma_1,\gamma_2)=(0,-1/4)\) above. Twenty addit
 A different front has curvature \(k(1-t)/(1-t+t e^{6s})\), with tangent angle \(k[s-\log(1+t(e^{6s}-1))/6]\). The planar directrix is obtained by integrating this unit tangent, and its vertical extrusion has exactly the original flat metric. Its half-time curvature ranges from less than \(0.084k\) to greater than \(0.916k\). The two ramps now have independent middle-time world controls; 15 fitted updates gave registered spectral error \(0.29731480\), focal ratio \(1.16859808\) and ordinary two-foot ratio \(1.15863198\) on the independent net. Both ordinary-foot scans evaluated 77,682,540 ordered pairs. These finite fields fail the sampled geometric targets. [World update and exact two-jet composition](../scripts/r940_open_the_actual_Hu_near_cylinder_with_a_nonconstant_longitudinal_curvature_and_refit_the_full_ramps.js) · [Saved intermediate coefficients](../computations/20261212-hu-moving-near-curvature-front-and-independent-ramp-updates.json)
 
 For the latter opening a separate calculation solves the Gauss–Codazzi Cauchy system in the domain cut out by its two *actual* incoming characteristics. Their material speeds per unit \(v\) are \((c-m)/(Jn)\) on the left and \((-c-m)/(Jn)\) on the right. On the rescaled moving interval, the transport terms use that same mesh speed. Along each mesh line the solver integrates \(F\), the unit meridian and longitudinal tangents, and the unit normal. Independent longitudinal differences of the resulting positions check the complete first form. At \(v=.63L,\ t=1/2\) the two boundaries on the 320-interval grid were \(-.300530042806\) and \(.088732122376\). Refinement from 80 to 160 to 320 spatial intervals gave focal peaks \(2.74656500,2.74656422,2.74656416\), respectively; the 320-grid first-form discrepancy was below \(2.44\,10^{-9}\). More than \(0.02\) in material arclength inside both moving boundaries, the sampled peak still exceeded \(2.49866\). The limiting ordinary differential frame stayed orthonormal to the reported numerical precision. This is a converging finite construction of a local patch and evidence of a focal obstruction for this front. A directed enclosure of the Cauchy solver would be needed to obtain the same exclusion proved for the curvature band. [Actual moving-boundary and Cartesian solver](../scripts/r940_solve_both_moving_Cauchy_characteristics_and_the_actual_Cartesian_frame_on_a_Hu_negative_ramp.js)
+
+## A homogeneous flat near face may also tilt its axis
+
+Let the initial and final longitudinal normal curvatures on the near face be \(k\) and zero. At intermediate times allow arbitrary continuous spatially homogeneous second-form traces on the near seam, including an arbitrary mixed curvature and any rigid pose. The flat face may in particular be a cylinder whose spatial axis and material ruling direction both vary. There is no spatially \(C^2\), \(C^2\)-continuous-in-time exact opening of this type with the original ramp and two-sided reach \(R\).
+
+Choose a continuous normal agreeing with the positive initial longitudinal curvature. At some time the homogeneous longitudinal entry equals \(h=k/2\). Write \(m_0\) for the mixed entry on the near face. Since this face has zero Gauss curvature, its other entry is \(m_0^2/h\). Its nonzero principal curvature is \(h+m_0^2/h\). The assumed tube therefore gives \(m_0^2\le M^2=h(1/R-h)\), for either sign of \(m_0\).
+
+There is a homogeneous reference with these same data, given by
+\[
+ m={m_0\over J^2},\qquad n={\sqrt{h^2+m_0^2(1-J^{-2})-(J')^2}\over J},
+ \qquad l={m^2-c^2\over n}.
+\]
+Indeed the Codazzi equations reduce to \((J^2m)'=0\) and \(((Jn)^2)'=2JJ'(m^2-c^2)\). Here \(J^2\) denotes the square, and the differentiations are with respect to meridian arclength. The weak–strong comparison in the first part applies unchanged: both \(r_\pm\) now start at \(m_0/h\), their differences still start at zero, and \(q-\bar q\) has zero trace. No division by \(m_0\) is used.
+
+On the first \(.67L\) of the ramp one has \(J\ge1\) and \(h^2>(J')^2\). Per unit \(v\), the two characteristic speeds are \((c-m)/(Jn)\) and \((-c-m)/(Jn)\). Move the left boundary only inward by the positive part of the larger speed, and the right boundary only inward by the negative part of the smaller speed. The total width lost is at most
+\[
+ \int_0^{.67L}{2\sqrt{J''/J}+M\over\sqrt{h^2-(J')^2}}\,dv < .719521 < .8.
+\]
+Thus the common solution reaches an interior longitudinal interval. The initial interval may be chosen strictly inside the face and the sides may have positive speed allowances. At the terminal station the uniform lower bound is
+\[
+ R|l|\ge
+ {R\bigl[(k/b)B(.67)\cos\theta/J-M^2\bigr]\over
+       \sqrt{h^2+M^2(1-J^{-2})}}>1.04063 .
+\]
+For both estimates use 64 right-end rectangles for the upper turning angle and \(J\le1+\int k\theta\,dv\). Use the positive lower bound \(1-\theta^2/2\) for the cosine and integers rounded upward for every square root in an upper estimate. The source linked above checks the decimal inequalities against their exact rational counterparts. The contradiction concerns exact equal first forms with the specified ramp. The longitudinally varying front in the preceding computation has different trace data.
