@@ -443,3 +443,5 @@
 - R940 已证明 [面积点也反求受力方向](results/R940-focal-direction-concentration-at-area-points-and-roundness-from-one-sided-measure-comparison.md) 纵使焦压无面积密度，疏频尺度归一压力也集中到真极线。任一号在开片被另一号有限倍支配即整片为球。
 
 - R940 已证明 [每个非球片必付换号代价](results/R940-a-necessary-divergence-law-for-switching-the-pressure-sign-on-every-nonround-patch.md) 设f=面积压力密度×(k²+K)，局部1/(f√log(e+1/f))可积即球片。用跨号点对与整块二次焦亏。
+
+- R940 已证明 [稠缝也排变心弧族](results/R940-no-positive-measure-family-of-contact-arcs-with-moving-centers-even-across-dense-gaps.md) 正测度横参紧集上的双Lip真接触圆弧族，球心导a.e.为零。将振荡移给仅支于该集的导数，避开全部补隙。

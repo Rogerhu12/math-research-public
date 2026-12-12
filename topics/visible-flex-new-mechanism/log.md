@@ -418,3 +418,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 18:20:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [每个非球片必付换号代价](results/R940-a-necessary-divergence-law-for-switching-the-pressure-sign-on-every-nonround-patch.md) 设f=面积压力密度×(k²+K)，局部1/(f√log(e+1/f))可积即球片。用跨号点对与整块二次焦亏。
 
 - 2026-12-12 18:26:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保留短三次与真接触极限的完整问题链接](notes/2026-12-12-shortened-real-time-cubics-and-the-initial-contact-limit.md)，继续首隙联合纠正和压力签分解。
+
+- 2026-12-12 18:42:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [稠缝也排变心弧族](results/R940-no-positive-measure-family-of-contact-arcs-with-moving-centers-even-across-dense-gaps.md) 正测度横参紧集上的双Lip真接触圆弧族，球心导a.e.为零。将振荡移给仅支于该集的导数，避开全部补隙。
