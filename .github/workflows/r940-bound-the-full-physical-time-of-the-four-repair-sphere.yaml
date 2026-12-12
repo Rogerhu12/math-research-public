@@ -66,6 +66,7 @@ jobs:
           restore 16592290430 91cb93c61fb7033b5509d1379b608f4451ea93b877c33e8af5b039ee07381e97 parent/released-both
           restore 16594097424 872f8f857b471b16220202ebe82ac350ac878018e18275177219f5901a93a833 parent/certified-initial
           restore 16593878611 5664b0448eb1284f63dbd4a5679168b6d9e525b459546afa09440243316c88ab parent/four-focal-repairs
+          restore 16595435058 f08563889cdb6242835bb0b38f9091ebfffc51a61edf074bd38386677af1c068 parent/prior-certified-prefix
       - name: Evaluate the full temporal Bernstein nets and directed moment expansions
         run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_bound_the_physical_time_moments_of_the_repaired_degree_ten_sphere_with_piecewise_analytic_continuation.py topics/visible-flex-new-mechanism/computations/20261212-bound-the-two-continuous-time-steiner-moments-of-the-four-repair-sphere.json parent report
       - uses: actions/upload-artifact@v4
