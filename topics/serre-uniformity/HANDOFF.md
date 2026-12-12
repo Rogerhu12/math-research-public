@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：24530154b2cc38df73cc0142ba8d99222fbdf782。
+最近读过 README 的提交：9ea8a2a96f863419d221cc9054ea62e86701dd4c。
 
 ## 近期已证明
+
+- [**R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime**](results/R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime.md) 已证明。对每个充分大实际异常 p、任意整或非整 j，通过奇标量粘合在原虚二次域 K 内得到 p^{1/2+o(1)} 个范数一值，乘法秩 p^{1/2+o(1)}，并匹配同规模 K 分裂素数。实处完整竖直级数中一个独占频率保证至多常数个参数例外。无高度、极点数量或小分裂素数假设。
 
 - [**R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field**](results/R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field.md) 已证明。奇标量粘合的三个典范偶标记归一化乘积与共轭之商 W_r 属于原域 K，范数一且 h(W_r)≪H。任一真极点 q 有 v_q(W_r−1)=b_r(−v_q(j)/p)，其中 b_r=(r+μ²−fμ)/(2f)≈√p，首项系数为显式非零分圆差。无小分裂素数前提。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half**](results/R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half.md) 已证明。通过投影图的实部把反交换格的差限制在同一个秩一矩阵族，再按齐次短方向控制变模迹同余。超奇异关联的幂节省扩至 1/5≤u<1/2，故任意 1/4<u<1/2 的 p^{u+o(1)} 族均有几乎全高结论，整非整皆可。
 
-- [**R2119-the-auxiliary-cubic-cover-at-five-and-all-small-primes-inert-in-the-real-field**](results/R2119-the-auxiliary-cubic-cover-at-five-and-all-small-primes-inert-in-the-real-field.md) 已证明。扭五号给出不可约三次式 Y³+15Y−5(13v−14u)/(u+v)，其分裂域为射影五等分的 S₃ 商，三次环类导子恰由 u+v 中指数非三倍的 r>5 组成。对每个 q<P₀²/4 且 (5/q)=−1 均有局部根，在辅助号域分裂时完全分裂，并给出相应实二次根式的局部立方条件。
-
 ## 当前缺口和工作文件
 
-有限极点深度对每个 p 均够多；整点或实部占主导时需排除三项完整椭圆级数的极小值。
+已无条件把半次幂秩降至原 K，但匹配素数可以来自好约化处的水平相交，尚无与该秩矛盾的支撑上界。
 
-在实处把最短二元项按竖直频率分组，用不共享的单个频率控制解析函数的零点。
+研究新共轭商在乘积分解、CM 反射及低阶分解群上的限制，并比较原二挠域的赋值。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
