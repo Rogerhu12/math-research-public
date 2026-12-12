@@ -353,3 +353,5 @@
 2026-12-12 06:05:29 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2323。真 $C$ 的 $b_n=|u_n|^2/(n!a^n)$ 满足强裂射线 $N\pi\le cX$ 上 $\sum_{n\le X} b_n(\pi/\bar\pi)^n=(\lfloor X\rfloor+1)\mu/\pi+O_C(\sqrt X\log^3 X)$，固定六倍进度的前缀误差为 $O_{M,\varepsilon}(X^{1/2+\varepsilon})$。
 
 2026-12-12 06:05:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2324。一切整非退化同源令 $\ell_i=|\det M|/\gcd(\mathrm{row}_i)$，则 $\operatorname{ord}M^*z=p^{e-\min(e,v_p\ell_1,v_p\ell_2)}$，恰为剩余所见阶，最小消类次数 $n^2$。双标记半阿贝尔群中通常类在 WC 群内任意深可除，固定有限支撑的相容根链恰检测通常可除部。
+
+2026-12-12 06:05:34 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2325。扭 Fourier–Mukai 与局部化给出属一 Brauer 类的约化范数模常数恰由逐点指标整除刻画。数域上通常 Sha 等价于函数域全部元素都是约化范数。模常数的范数商指数恰为通常 Sha 外的阶，非平凡时一族互异二次纤维各给一个满阶独立直和因子。
