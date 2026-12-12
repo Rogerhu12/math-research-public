@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2731：Near-linear exterior Kummer rank on the original star-eligible prime rows for almost all moving study primes
 
 $X^{2/5+\epsilon}\le T\le X^{1/2-\epsilon}$ 时，几乎每个 $t\asymp T$ 的 $t\parallel q-1$ 合格行在短提升之外有 $\gg X/(t\log^3X)$ 的真 Kummer 秩。[完整证明](results/R2731-near-linear-exterior-kummer-rank-on-the-original-star-eligible-prime-rows-for-almost-all-moving-study-primes.md)。
+
+### R2732：Recovering the characteristic-zero split table from small CM reductions at density-one primes
+
+固定 $32/17<A_0<2$，对几乎每个 $R<p\le2R$，在 $R^{A_0}$ 量级的许多 $q$ 上，固定有限个 CM 嵌入对之一的环面卷积可逆。模 $p$ 真约化逐项恢复特征零整表。[完整证明](results/R2732-recovering-the-characteristic-zero-split-table-from-small-cm-reductions-at-density-one-primes.md)。
