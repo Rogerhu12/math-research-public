@@ -4,6 +4,8 @@
 
 ## 目前最接近的闭球
 
+十八次及其54段半时三次后继已在[649个真实钟测五个全物积分](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)。两者的面积必要误差数值分别为16.0639和9.09652 ppm，尚待有向全盘求积。三次物使用正相似和平行偏置同时消面积和总平均曲率变化后，其对原固定靶的样点峰升至7834 ppm。对具有开平片的单个极限球，[一侧平片扰动严格保原管径和直径](results/R940-one-sided-variations-on-a-planar-disk-keep-the-full-original-reach-and-diameter-of-a-closed-sphere.md)，可实现有限共形观测的二次正锥。跨时、近平而焦饱和的邻物和全域谱仍要另付。
+
 | 实际输入 | 已证范围 | 剩余工作 |
 |---|---|---|
 | [单一十八次时间多项式的整时厚球](results/R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) | 全时全材610 ppm，539,939,637个正叶、零余；初径<2.98824、整管≥.298832。真腰两轴之差>.897115241073，末邻域除有限时刻外同刻双宏。 | 该固定靶的1 ppm与固定输入加密。用这四个端标、任刚姿对齐时，[单段三次时间多项式的误差必超过2.44 ppm](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)。 |
