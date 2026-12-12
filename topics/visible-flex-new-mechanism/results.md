@@ -398,3 +398,5 @@
 - R940 已证明 [实带接动极帽](results/R940-the-full-belt-and-two-changing-positive-polar-disks-with-one-common-connection-and-one-scalar-curl.md) 宽.425与两张半径.27实极帽同g，有向法面积、平行相位、切向闭合全域真同。余过渡一标量旋度和成形几何。
 
 - R940 已证明 [118弦全域914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md) 24996542叶全过，D₀<2.98712、全管≥.298725、末1/2250腰标>.89624，除有限时去标正。续三次体积和固定g整钟。
+
+- [同一全管环面的末端物理改形降低固定初靶两侧误差，另件法帽初形保持全部宽度](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)。

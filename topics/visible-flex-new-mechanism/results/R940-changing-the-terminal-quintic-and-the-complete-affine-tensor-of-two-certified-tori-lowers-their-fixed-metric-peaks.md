@@ -61,3 +61,26 @@ $$-\frac{4cy^3+3dy^4}{4-d},\qquad \frac{12(1+c)y^2-28cy^3-15dy^4}{4-d}.$$
 Both lie in $[-1,1]$. The first decreases from 0 to $-1$. For the second, its value at each fixed $y$ is a positive weighted average of the endpoint expressions $4y^2-5y^4$ and $6y^2-7y^3$, whose respective ranges are $[-1,4/5]$ and $[-1,32/49]$. The antipodal cap flips both signs. The gradient displacement $W_h$ is even, so the earlier diameter and double-normal argument applies at every partial amplitude.
 
 Suppose a baseline odd support uses a global normal-radius allowance $r\delta$, and on cap pair $i$ every parent principal curvature satisfies $|\kappa|^{-1}\ge r(1+\delta+b_i)$. Then for arbitrary overlapping caps, $\sum_i |a_i|/b_i\le1$ suffices for the new total support $r\sum a_i h_i$. At any covered normal the **largest** of the certified active $b_i$ bounds the sum of active amplitudes from above and is available from below as a curvature reserve at that normal. Elsewhere the old bound suffices. A cell with tangent cross product $U$ is rigorously outside the caps for an integer axis $v$ when $(v\cdot U)^2<c^2|v|^2|U|^2$ throughout the cell. This test permits the stronger focal certificate to visit only material/time boxes that can meet the caps; the preceding whole-tube proof covers their complement. Certified mark losses use the centered weighted root-mean-square of the new support displacements in each actual signed test. Every candidate remains a different physical initial world even when its diameter is exactly unchanged.
+
+## Changing the late physical surface with its initial tensor fixed
+
+The initial odd cubic support of candidate 1 was held fixed. The late quintic control points could change both the tangent planes and the positions of the terminal marks. Each retained candidate passed the interval focal and nonlocal two-point tests on every changed slab. The previously certified surface and scale coincide on every complementary slab. The following comparisons use the same frozen initial tensor and independent stations.
+
+| Physical control net | Smallest relative eigenvalue | Largest relative eigenvalue | 40-mode area discrepancy | Marked harmonic log discrepancy |
+|---|---:|---:|---:|---:|
+| Original | .493654945253 | 1.773025176639 | .060640030767 | .099760985473 |
+| Candidate 12 | .495127968576 | 1.769233423761 | .060632104022 | .099728560560 |
+| Candidate 7 | .493620138880 | 1.769274339809 | .060629364301 | .099741283800 |
+| Candidate 2 | .493523602057 | 1.769275787758 | .060633604665 | .099748463504 |
+
+For candidate 12 all 381 time intervals have reach at least .259866897 and the initial diameter is at most 2.59866897. The two terminal marked lower bounds exceed .30049511 and .57004714 times the initial diameter. The unmarked lower bound exceeds .15636710 in world units. Its numerical relative metric peak is .769233423761. The exact integer net is in [the retained native parameter archive](https://github.com/Rogerhu12/math-research-public/actions/runs/48950581559/artifacts/16606763738), SHA-256 `305cc59561664f5f0cb325476a0ad5c18d9eea7fa991c66b37195b6afc746ac1`.
+
+## A separately changed initial tensor on twelve Gauss caps
+
+On the preceding surface, before applying the late deformation, the directed focal tests gave twelve extra curvature reserves in units of 1/4096, respectively 32,32,32,96,2,2,96,96,96,96,32,96. Candidate 1 used the odd cap coefficients (0,−36060,0,9059,1653,0,0,0,0,0,0,0) divided by 2²⁴. The physical initial surface changed while every directional width, hence the initial diameter, stayed fixed. The full 381-interval reach lower bound is .259866897. The terminal witnesses exceed .30047586 and .57007522 times the initial diameter, with an unmarked displacement greater than .15638623.
+
+At 1,050 times and 20,535 material sites the upper relative eigenvalue changed from 1.77302518 to 1.77051737, with lower endpoint .49365495. Pricing the preceding movie against this same newly induced initial tensor gave the same maximum to the displayed precision. This comparison isolates the contribution of the changed reference. The early and late constructions above have disjoint time supports, and the quantitative price of their combination requires evaluating the combined movie. [Integer cap coefficients and certificate data](https://github.com/Rogerhu12/math-research-public/actions/runs/48951457022/artifacts/16606763948), SHA-256 `8394a9df6be333a6a16c4b92bebae68480edc64721434b91083213cdf470a5e9`.
+
+## Full transition collars on the independent stationary comparison surface
+
+A separate movie used the previously fixed comparison tensor of the stationary three-layer torus. All 15 proposed time-dependent physical and material laws were evaluated at 1,216 times and 19,951 sites. The original spectrum on that grid was [.47120143,1.52889730]. The first change of the material coordinates gave [.43567498,1.52803407], and a combined physical and material trial gave [.44653560,2.00855860]. None lowered the larger of the two deviations from one. The previously attained physical movie was retained. [The tested fields and full comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48950937552/artifacts/16606794298), SHA-256 `7b80a0e48f6d5f2233dc203c8bc0accc4b0aec1469dc5a4dbd183ba88b051621`.
