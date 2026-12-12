@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8dd887865a50830a9fb0a514028e42a2ae0a1cdf。
+最近已读公开根与本题 README 的提交：afbb5a29981893bab99cab19154312e4761bb0b7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
 
-[双分支无隙版](results/R940-two-Lipschitz-choices-force-roundness-even-at-double-curvature-and-fat-switch-sets.md) 两个局部Lipschitz候选形算子即迫整开片同球，含双饱和、重合和无内点正面积切换。续一般可测压力。
+[变径图平均](results/R940-a-necessary-quadratic-scale-budget-for-focal-defects-using-a-moving-graph-average.md) 同峰物焦亏的h³ᐟ²项消去，任两个连续超疏频间整块可取C K_l^.75 h²。续在双向受力处以Codazzi与曲率对易检验。
 
 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
 
