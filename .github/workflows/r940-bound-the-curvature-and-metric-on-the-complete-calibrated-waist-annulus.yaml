@@ -69,10 +69,12 @@ jobs:
               assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
               with zipfile.ZipFile(archive) as z:
                   if spec is sample:
-                      name=sample['member']
-                      matches=[n for n in z.namelist() if Path(n).name==name]
-                      assert len(matches)==1
-                      (root/name).write_bytes(z.read(matches[0]))
+                      names=sample['members'] if 'members' in sample else [sample['member']]
+                      for name in names:
+                          assert Path(name).name==name
+                          matches=[n for n in z.namelist() if Path(n).name==name]
+                          assert len(matches)==1
+                          (root/name).write_bytes(z.read(matches[0]))
                       continue
                   if spec is continuation:
                       if options.get('joint_time_sections'):
