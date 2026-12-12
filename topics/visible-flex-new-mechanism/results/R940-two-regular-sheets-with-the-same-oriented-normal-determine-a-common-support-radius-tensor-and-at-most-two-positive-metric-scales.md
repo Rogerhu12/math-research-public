@@ -182,3 +182,19 @@ For this 435-slab movie let \(u\) be the actual smoothstep blend parameter betwe
 The full physical tensor lies in the symmetric relative window of width \(\epsilon\) exactly when \((1-\epsilon)d(u)g\preceq G_t\preceq(1+\epsilon)d(u)g\). If one true material direction has a donor quotient \(U\) and another has \(L\le U\), then every single constant spatial scale has error at least \((U-L)/(U+L)\) against this fixed metric. Thus directed witnesses on the original torus can distinguish an improvement accessible to a continuous physical scale law from a uniform change of units. [The physical scale and full tensor computation](../scripts/r940_solve_the_true_positive_scale_at_every_quarter_of_each_material_time_slab_on_the_complete_product_metric_torus.py) uses four pieces per slab and binary-rational reciprocal squared scales.
 
 The first projection search tested 180 plane rotations in the pilot calculation. Its best proposed pilot error was 0.34444192, compared with 0.36537961 on the pilot predecessor. None of the 16 independently tested projected physical worlds qualified for the full contact calculation. The retained geometry and frozen metric certificate are consequently still those of the original 435-slab world. The actual trials, identified by the two axes and exact integer rotation parameters, are in artifact 16611681237 of calculation 48960606576, SHA-256 `73b1b43d7e57c5234ffa6febfd4cc8821355d122c213a2cd4ee9f0ce4e06393c`. [The new independent-extremum exchange](../scripts/r940_mix_the_actual_opposite_time_worlds_after_exchanging_both_spectral_extrema_on_the_large_independent_material_grid.py) uses the true fine-grid sites and time brackets from the preceding trials and excludes every already tested physical matrix.
+
+### An anisotropic change of the actual world throughout the movie
+
+Let \(X_t\) have rolling radius at least \(r\) at all times and initial diameter at most \(D\). Choose a positive reciprocal squared scale \(d(t)\) and a positive definite spatial tensor \(Q(t)\), both continuous. Write \(d(0)=d(1)=d_0\) and \(Q(0)=Q(1)=\beta I\). Set \(Y_t=Q(t)^{1/2}X_t/\sqrt{d(t)}\). On a parameter interval let \(\delta=\max d/d_0\). At its endpoints impose
+\[
+\delta\lambda_{\max}(Q)\ \le\ 2\lambda_{\min}(Q)-\beta .
+\]
+Affine interpolation of \(Q\) preserves this inequality by convexity of the maximum eigenvalue and concavity of the minimum. Since \(\beta(2\lambda_{\min}-\beta)\le\lambda_{\min}^2\), the affine image rolling-radius bound gives
+\[
+\operatorname{reach}(Y_t)\ \ge\
+\frac{\lambda_{\min}(Q)}{\sqrt{d(t)\lambda_{\max}(Q)}}r
+\ \ge\ \sqrt{\beta/d_0}\,r .
+\]
+Both complete endpoint worlds undergo the same positive similarity. Thus the new initial diameter is at most \(\sqrt{\beta/d_0}\,D\), the two signed ratios retain their lower bounds, and the absolute unmarked separation scales by \(\sqrt{\beta/d_0}\).
+
+For the fixed comparison metric from the two original embedded sections, let \(T_t\) denote the original material coframe with two rows and three world columns. The complete nonlinear tensor test for this physical change is the pair of affine inequalities \((1-\epsilon)d(t)g\preceq T_tQ(t)T_t^\top\preceq(1+\epsilon)d(t)g\). The program includes the marked harmonic response when choosing the six physical tensor entries, verifies all six shape derivatives by centered differences, and uses integer principal minors for the rolling-radius condition. Its continuous material verifier encloses the extra term \(T_t(Q-I)T_t^\top\) in both the direct and the correlated tensor expressions. [Physical spatial matrices](../scripts/r940_fit_a_time_dependent_full_spatial_metric_to_the_rescaled_product_torus_with_its_exact_global_rolling_radius_cone.py) and [continuous tensor verification](../scripts/r940_enclose_the_true_spatial_matrix_and_reciprocal_scale_together_on_every_registered_quintic_material_cell.py).
