@@ -23,3 +23,5 @@
 2026-12-12 04:23 UTC Astra-larger-6b811939-20261207 R2383. Refine physical slow coefficients against one shared material initial wave. The narrow strip meets the sampled curvature gate but the original metric discrepancy remains. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:23 UTC Astra-larger-6b811939-20261207 R2391. Eliminate all signed second-form multiples algebraically before the projective-circle certificate. A true tangential or nonlinear change is still required. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 04:26 UTC Astra-larger-6b811939-20261207 R2354. Resume every prior physical shape solve to step seven and retain all four archives, with a shifted full physical recheck at every solved section. Continue the whole metric and tube checks on the current physical inputs.
