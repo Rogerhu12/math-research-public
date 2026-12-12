@@ -265,3 +265,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.729.** [Simultaneous newform lifts with an untouched square-root length prefix, and four independent initial values](results/R57-729.md). 原两行若同时消失，则几乎每个对数只需改 O(L p^−1/2 log²p) 个斜率的代表，就能同时得到真正 L 新形式并保持前 c√L 项完全不变。四个初值来自乘法独立的固定高斯数，短族上无高度 X^0.067 内的模 p 线性关系。
 
 - **R57.730.** [One rational rank-one projector through all ordinary congruence weights](results/R57-730.md). 将完整 theta 迹在取原点前求和，给出显式左右本征向量。所有 L−1 整除 m 的大分裂 L 处，剩余 CM 本征值为单根，投影分母 N_m 是单位，补空间剩余谱仅有 0、±1。
+
+- **R57.731.** [Removing every local unit condition: fixed Gaussian products and a cubic difference at all indices](results/R57-731.md). 两个固定高斯数对序列均无局部整除筛选。三次差分在任意指标为研究位置单位，精确给野主部及全部奇驯阶；跨素数同一个 (U⁴−1)³ 差分在 G1 失败下逐层满足全指标同余，筛后射线上只需取四次幂。
