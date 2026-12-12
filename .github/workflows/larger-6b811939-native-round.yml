@@ -1,0 +1,211 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-840]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-840
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              assert git("remote","get-url","--push","origin",cwd=repo)==url
+              assert git("rev-parse","HEAD^",cwd=repo)==git("rev-parse","origin/"+branch,cwd=repo)
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s in [topic+k for k in ["log.md","results.md","HANDOFF.md"]] or re.fullmatch(topic+r"results/R[0-9a-zA-Z_.-]+\.md",s) or s in [spec[1] for spec in research if spec[0]==branch] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2378":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.\n\n**Fixed B refinement.** The different B initial surface is R2246 section 3, R2354 section 1 and R2426 section 2 applied to R2151, exactly as in R2506. Use all time controls at all three layers and never change the initial metric within a sequence. [R2530](results/R2530-two-synchronous-radial-and-angular-refinements-of-the-complete-physical-spheres.md) fourth layer and R2566 gave 26 and 38 positive clocks. [R2574](results/R2574-direct-time-interpolation-of-the-thirteen-accurate-spheres-misses-one-ppm.md) rules out sparse direct interpolation numerically. R2586 solves for actual extra positions between successive physical clocks with frozen endpoints. Refine with 48956613643, 48957662686 and 48960150860. R2558 and R2570 justify the common phase tests. They still require spatial estimates. The 62-clock grid is in 48949350509. For the fifth spatial layer R2554, [R2578](results/R2578-angular-enrichment-of-the-fixed-b-sphere-at-thirteen-clocks.md) and [R2582](results/R2582-using-the-true-second-derivative-jumps-of-the-gram-discrepancy.md) test distinct physical spaces. R2594 encloses the early R2578 clock strictly below 1e-11 on the entire surface. Use 48959203985, 48959285178 and 48958709226 for signed witnesses and independent upper bounds. Further temporal and spatial control is needed, especially at 31/48 and .972. Keep the continuous curves, tube and metrics separate. R2546 covers its stated hull, not every new field. R2590, R2602, 48958922286 and 48959962530 handle common initial changes separately. R2610 tests both curvature signs, with open cells remaining.\n\n**Other open routes.** For the original metric R2551 and R2579 reduce the possible persistent characteristic set. The three signed windows, global time projections R2591 and R2595, exact tilted disk R1028, ring development R2537 and R2541, common cap/shoulder and the flat-band constructions must each be checked at the actual full amplitude. R2208 solves the mirrors and R2256 the area. Eight interiors remain. R2565 allows a nonrigid change of prescribed principal curvatures at both exact poles. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              h=re.sub(r'\n2026-12-12 UTC\. Terminal reconnected[^\n]*', '', h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2679,"message":"Opposite initial perturbations reduce the old B contact but create a larger negative contact at time .972","entry":"[R2679](results/R2679-opposite-initial-perturbations-reduce-the-old-b-contact-but-create-a-larger-negative-contact-at-time-0972.md) 在原 B 的 .972 钟，反向初面求解后配平初面能改善旧接触，但出现更大的新负接触，三张峰值均超过 .022 ppb。","log":"Opposite initial perturbations cancel exactly in physical position at the original B reference. Their .972 mixtures improve the previous contact but the maximum increases on both meshes.","files":[{"path":"results/R2679-opposite-initial-perturbations-reduce-the-old-b-contact-but-create-a-larger-negative-contact-at-time-0972.md","body":"# R2679. Opposite initial perturbations reduce the old B contact but create a larger negative contact at time .972\n\nUse the fixed reference position $F$ of B. The alternative initial position $F+D$ and its positive-time position $P$ are the pair certified in R2698. For each $s=-1/2,-1,-2$, fix the entire opposite initial position $F+sD$ and refit its actual positive-time position $N_s$. The starting B member $Y$ is R2663 candidate 3 at the original time .972. Initialize at $Y+s(P-Y)$, run the eight stored physical Newton updates, and retain iterates 1, 3, 5 and 8. They use the same 92-pair, 1,229/768 radial Cartesian spline space.\n\nSet $a=-s/(1-s)$ and $Z=aP+(1-a)N_s$. The initial position of this combination is exactly $F$ at every material point. Writing $R_P=g_P-g_{F+D}$ and $R_s=g_{N_s}-g_{F+sD}$, direct expansion gives\n\n$$\ng_Z-g_F=aR_P+(1-a)R_s+\na(1-a)\\{(1-s)^2 dD^TdD-d(P-N_s)^T d(P-N_s)\\}.\n$$\n\nAll components are evaluated in the original B metric. The next table reports two independent whole-material meshes, with angular/radial shifts .317 and .863. The first column of numbers is the actual positive spectral norm of $Z$. The last two columns are the signed contribution of the brace, including its prefactor, in the extremal direction of the new contact. All values are in ppb after eight steps.\n\n| $s$ | Actual peak, .317 / .863 | Variance, .317 | Variance, .863 |\n|---:|---:|---:|---:|\n| -0.5 | 0.0223780 / 0.0226899 | -0.00003273 | -0.00024671 |\n| -1 | 0.0224659 / 0.0227732 | -0.00055746 | -0.00056131 |\n| -2 | 0.0229354 / 0.0232061 | -0.00144340 | -0.00144685 |\n\nOn the .863 mesh the old signed contact of $-.01821585$ improves to $-.01525782,-.01527630,-.01526746$, respectively. At the three new contacts the signed mean terms are $-.02244323,-.02221198,-.02175916$. The quadratic variance adds to each negative error. The largest full-mesh discrepancy between direct and decomposed Gram evaluation is below .0000017 ppb at the eighth iterates. No tested nonzero opposite-branch average at the four saved checkpoints lowers the two-mesh peak below the original .01814954/.01821585 ppb. This is a test of these specific averages with their original labels; R2671 supplies the independent whole-sphere upper bound for $Y$.\n\n[Exact workflow, initialization and all input hashes](https://github.com/Rogerhu12/math-research-public/blob/fe8d185fff4bfdd06e1747755dc8a345ba7bb4b2/.github/workflows/larger-6b811939-recover-the-original-b-initial-surface-by-averaging-opposite-solved-physical-perturbations.yml) · [public run 48970194844](https://github.com/Rogerhu12/math-research-public/actions/runs/48970194844). The `coupled-state.npz` and `coupled-report.json` SHA-256 values are\n\n| $s$ | State | Report |\n|---:|---|---|\n| -0.5 | `86a344be2e54402b8aa9d4f6a68733fe29c3830707023039da89577420f8a6c4` | `fea399ecad82f9202526075659e1279303924a76aeea461c5883bb02be5f5018` |\n| -1 | `ec6b592ed647abd4b016d947f40fb0184c96d8febf376ef910007e912db4c188` | `0e3f8f96caee0a3cd691b14da3acd7620ab60267e078c7bcf3c77ed3f0d39f46` |\n| -2 | `1bb00c9d6f21716cdbb5db5d2e19391cca84c0c307212726e5c2139814bfa83a` | `46af4f27511dd2201268d526a38d3629be53c370d5985f09e8b9ce1a550c7e99` |\n"}]},{"num":2292,"message":"The fixed original movie has full-time relative metric error below 4.337335 ppb","entry":"[R2292](results/R2292-the-fixed-original-movie-has-full-time-relative-metric-error-below-4337335-ppb.md) R2151 原球全时上界 4.33733415 ppb，端点不动的实伸缩全时上界 4.32862769 ppb。两个上界不判定实降。末四分之一仅剩负肩部十一盒。","log":"The fixed original sphere satisfies the uniform 4.33733415 ppb bound. Every positive scale law costs more than 2.1782293 ppb. A separate signed cover localizes the only possible late crossings above 2.58 ppb.","files":[{"path":"results/R2292-the-fixed-original-movie-has-full-time-relative-metric-error-below-4337335-ppb.md","body":"# R2292. The fixed original movie has full-time relative metric error below 4.337335 ppb\n\nOn the original R2151 closed sphere, with the original rational time law, material labels and physical initial metric $g_*=F_0^*e$, the uniform relative spectral Gram error over $S^2\\times[0,1]$ is below **4.33733415 ppb**. For the single explicit family $Y_t=\\sqrt{c(t)}F_t$ it is below **4.32862769 ppb**. Its two endpoint maps agree exactly with those of $F_t$. Conversely every positive homogeneous scale law for this original family, even with unrestricted endpoint scales, has maximum error greater than **2.1782293 ppb**. The two upper bounds enclose different suprema and do not order their exact values.\n\n**Scale and geometry.** The archived 3841 entries of $c$ are joined linearly in physical time. They are squared position scales. They lie in $[0.9999999998655248,1.0000000001072410]$, so $|\\sqrt c-1|<7\\cdot10^{-11}$. The family is continuous in the $C^2$ topology. Each reach is multiplied by $\\sqrt c$. The all-time .3308 original tube bound therefore gives reach greater than .33079999997. Both terminal displacement certificates from R2151 carry over without any loss, and R2194 gives $D_0<3.30655$. In particular this concrete position change preserves the requested reach and both motion thresholds.\n\n**Signed fixed-metric bounds.** Write $m(t),M(t)$ for the spatial minimum and maximum eigenvalues of $g_*^{-1}(F_t^*e-g_*)$, taking all nonzero tangent directions. The full-sphere verifier uses the three native time slabs, both regular charts, both radial parities, 160 radial Lobatto intervals per retained subcell, 384 angular intervals per quadrant, and 1280 time-angle intervals per slab. R2259 supplies checked whole-cell budgets. Cells below .91 ppb retain those bounds. On the other cells a degree-16 angular polynomial frame whitens the initial Gram tensor. The two generalized eigenvalues are computed relative to that tensor. Centering the signed matrix at the midpoint of the two sampled extremes gives a radial-angular norming bound for the remaining radius. The cap uses the regular center form and subdivides away from the center to enclose the radial denominator. The R2259 native tangent allowance and binary64 contraction allowances are included before taking the spectral extrema.\n\nThe native denominator can be cleared and flattened by a positive factor between .9899 and 1.0101. Its signed Gram numerator in the time angle has degree at most 322. Linear interpolation between successive time angles costs at most $(322\\pi/1280)^2/8$ times the flattened supremum. The reduction takes the union of all spatial cells before bounding every intervening time. For an enclosure $\\ell\\le m(t)\\le M(t)\\le h$ and a squared scale interval $[c_-,c_+]$, the two errors are bounded by $1-(1+\\ell)c_-$ and $(1+h)c_+-1$. The stored law tapers to 1 at both endpoints. At a fixed time the optimal free squared scale is $2/(2+m+M)$, with error $(M-m)/(2+m+M)$. The certified material point tests in the two opposite directions give the stated lower bound for every scalar law.\n\n[Exact global program](https://github.com/Rogerhu12/math-research-public/blob/f6a90ec80e6124f3d959a2defeb7e7961eaaa80c/.github/workflows/larger-6b811939-osc-frozen-metric.yml) · [Public run 48960814943](https://github.com/Rogerhu12/math-research-public/actions/runs/48960814943) · [Final reduction job 150619572419](https://github.com/Rogerhu12/math-research-public/actions/runs/48960814943/job/150619572419)\n\n| Output in artifact `full-time-signed-scale` | SHA-256 |\n|---|---|\n| `global-signed-scale.json` | `bf0a03c17a8158060fce338ee1b17936f56a5475ca6ac6af8639ea9fcb4ace84` |\n| `endpoint-fixed-scale-law.npz` | `f79a28821db8149a85f20a3894c782b52871e06bb6f0c048d83d092ae3e45102` |\n\nA separate full-space enclosure at threshold 2.58 ppb also excludes *every* positive signed crossing on $[.75,1]$. The only late cells still admitting a negative crossing are eleven shoulder boxes, all inside the time-angle indices 17 through 23 of 192 on that slab, hence $t\\in[.7548047752,.7587478471]$. Both late polar charts are clear. This localization leaves the early time interval and parts of the middle one open. Global solver-tolerance convergence remains open.\n\n[Signed-contact program](https://github.com/Rogerhu12/math-research-public/blob/fb01e44df06afcce4629745f67ff0d4740027184/.github/workflows/larger-6b811939-osc-frozen-metric.yml) · [Run 48965908886](https://github.com/Rogerhu12/math-research-public/actions/runs/48965908886) · [Time-cover job 150624035265, output SHA-256 7c5fe8f1305b066c246b85d4c347b66992e7ddfd95d13f1808a49142492bd6ad](https://github.com/Rogerhu12/math-research-public/actions/runs/48965908886/job/150624035265)\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
