@@ -2,32 +2,60 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2451,
-      "source": "notes/2026-12-12-an-integral-cm-fourier-reader-of-controlled-canonical-height-and-at-most-two-global-divisions.md",
-      "result": "results/R2451-an-integral-cm-fourier-reader-of-controlled-canonical-height-and-at-most-two-global-divisions.md",
-      "title": "An integral CM Fourier reader of controlled canonical height and at most two global divisions",
-      "summary": "在固定 CM 椭圆幂上以 $O(\\sqrt r)$ 锯齿整系数取真点读原普通二次项，Fourier 乘子 $O(r\\log r)$，典范高度 $O(r^2\\log^3r)$。强分裂射线上除每二倍区间 $O(\\log\\log x)$ 个可能例外，此点非挠且在整个 $F^{\\rm ab}$ 不被所选素元三次整除。"
+      "number": 2455,
+      "source": "notes/2026-12-12-the-global-division-depth-of-the-actual-faithful-tame-component-and-a-half-primitive-bound.md",
+      "result": "results/R2455-the-global-division-depth-of-the-actual-faithful-tame-component-and-a-half-primitive-bound.md",
+      "title": "The global division depth of the actual faithful tame component and a half-primitive bound",
+      "summary": "在非零强分裂射线上，两向忠实分量至少 $(1/2-o(1))\\varphi(r-1)$ 枚在全阿贝尔域原始。真 Teich 指定分量除深至多 $(1+O(\\log\\log r/\\log r))\\varphi(r-1)/2$。除尽后在原轨道域上可加任意有限阿贝尔分裂条件检出。"
     },
     {
-      "number": 2452,
-      "source": "notes/2026-12-12-the-full-inert-period-exponent-up-to-a-fixed-additive-constant-for-reductions-over-arbitrary-point-fields.md",
-      "result": "results/R2452-the-full-inert-period-exponent-up-to-a-fixed-additive-constant-for-reductions-over-arbitrary-point-fields.md",
-      "title": "The full inert period exponent up to a fixed additive constant for reductions over arbitrary point fields",
-      "summary": "惰性射影域 $T_t$ 原标记不可检测核 $\\ell_O\\le t-1+C_p$。任意非正规点域 $L$ 中模拟通常阶 $p^a$ 必有 $v_p([L:K])\\ge a-C_p$，而实际分裂上界为 $a$，故最小次数指数的渐近斜率恰为一。常数依赖固定 $p$。"
+      "number": 2456,
+      "source": "notes/2026-12-12-exact-simultaneous-minimum-point-field-degrees-for-mixed-periods-at-arbitrarily-many-study-primes.md",
+      "result": "results/R2456-exact-simultaneous-minimum-point-field-degrees-for-mixed-periods-at-arbitrarily-many-study-primes.md",
+      "title": "Exact simultaneous minimum point-field degrees for mixed periods at arbitrarily many study primes",
+      "summary": "任意多两型通常阶乘积 $N$ 在奇数次逐处模拟域上给精确最低次数与真分裂等价。无平方因子 $N$ 或同一二倍区间内各阶至多 $p^2$ 时，对任意非正规域最低次数亦为 $N$。"
     },
     {
-      "number": 2453,
-      "source": "notes/2026-12-12-the-halfway-gap-and-a-sparse-integral-gauss-quotient-for-the-actual-tame-period.md",
-      "result": "results/R2453-the-halfway-gap-and-a-sparse-integral-gauss-quotient-for-the-actual-tame-period.md",
-      "title": "The halfway gap and a sparse integral Gauss quotient for the actual tame period",
-      "summary": "真阶 $r$ 环类和，令 $g=(q-1)/(3r)$、$h=(r-1)/2$，$g=o(\\sqrt r)$。非零周期阶 $w$ 要么 $\\le h-(1-o(1))\\sqrt r$，要么为 $h+O_E(g^2)$。后一情形是二次 Gauss 和卷积至多 $O_E(g^2)$ 支撑的整向量，$w>h$ 时真系数除 $O_E(g^2)$ 项全偶。正比例辅助上整个辅助通常主部维数 $\\le h+O(r^{0.96})$。"
+      "number": 2457,
+      "source": "notes/2026-12-12-a-power-saving-energy-bound-and-a-large-entry-of-the-same-integral-one-sided-self-correlation.md",
+      "result": "results/R2457-a-power-saving-energy-bound-and-a-large-entry-of-the-same-integral-one-sided-self-correlation.md",
+      "title": "A power-saving energy bound and a large entry of the same integral one-sided self-correlation",
+      "summary": "单侧秩二真标记的整自相关 $S$，在 $q\\asymp X$、$r=P^+(q-1)>X^\\beta$、$2/3<\\beta<0.6759$ 上除幂次节省的例外，两处分裂位置同时有 $\\max|S_i|\\gg\\sqrt q$ 及 $\\sum|S_i|^2\\ll_\\epsilon q^{1+\\epsilon}(q/r)^{1/3}$。证明在全部单侧导子用八次矩大筛，再在原素阶子群内与二次矩插值。"
     },
     {
-      "number": 2454,
-      "source": "notes/2026-12-12-a-height-bound-on-the-number-of-independent-field-factors-carrying-nonzero-usual-classes-of-one-point.md",
-      "result": "results/R2454-a-height-bound-on-the-number-of-independent-field-factors-carrying-nonzero-usual-classes-of-one-point.md",
-      "title": "A height bound on the number of independent field factors carrying nonzero usual classes of one point",
-      "summary": "互素素次域合成中同一真点 $Q$，各域同在固定良处全分裂时，子域点群分块的活动块数至多 $CH$，$H=\\operatorname{Var}(Q)/n$。对联合不交的全对称域，混合秩至少 $(p_{\\min}-1)^2(s-CH)$，同窗晚素数全活动且高度有界迫使混合秩 $\\gg X^3/\\log X$。"
+      "number": 2458,
+      "source": "notes/2026-12-12-a-positive-proportion-of-the-residual-orbit-of-the-actual-shifted-prime-heegner-trace.md",
+      "result": "results/R2458-a-positive-proportion-of-the-residual-orbit-of-the-actual-shifted-prime-heegner-trace.md",
+      "title": "A positive proportion of the residual orbit of the actual shifted-prime Heegner trace",
+      "summary": "原 $\\ell+1=pg$、$p>X^{.67}$ 非挠 Heegner 部分迹在 $E(D)/p$ 中循环维数至少 $(1/134-o(1))(p-1)$。同一 $p$ 多导子联合维数至少 $\\sum(k_\\ell-1)$。取迹前每个大 $p$ 都有真实邻点轨道维数至少 $(1/2-o(1))(p-1)$。"
+    },
+    {
+      "number": 2459,
+      "source": "notes/2026-12-12-simultaneous-integral-kummer-control-of-the-exact-angular-rows-with-one-digit-separation-from-the-old-points.md",
+      "result": "results/R2459-simultaneous-integral-kummer-control-of-the-exact-angular-rows-with-one-digit-separation-from-the-old-points.md",
+      "title": "Simultaneous integral Kummer control of the exact angular rows with one-digit separation from the old points",
+      "summary": "强分裂射线真实忠实行除尽后，两定向全部 $\\varphi(r-1)$ 行在 $G_{F^{\\rm ab}}$ 上的联合 Kummer 像满整 Tate 乘积。可在任一阿贝尔分裂条件内让两原点双向读数为零至任意精度，仅留真正 $\\omega$ 行的 $r$ 倍指定单位。仅两个镜面型可能损一位。"
+    },
+    {
+      "number": 2460,
+      "source": "notes/2026-12-12-quantitative-escape-and-simultaneous-short-imaginary-quadratic-realizations-of-original-selmer-reductions.md",
+      "result": "results/R2460-quantitative-escape-and-simultaneous-short-imaginary-quadratic-realizations-of-original-selmer-reductions.md",
+      "title": "Quantitative escape and simultaneous short imaginary quadratic realizations of original Selmer reductions",
+      "summary": "固定非几何混合原类，单处最小二次实现判别式 $d(\\ell)$ 的 $\\limsup d(\\ell)/(\\log\\log\\ell\\log\\log\\log\\ell)\\ge1/\\log2$。任意 $s$ 个局部模 $M$ 余类有真正虚二次点同时实现，判别式 $\\ll\\min(Q^3,(CM^2)^{3s}Q^{3/2}\\log^3(2Q))$。"
+    },
+    {
+      "number": 2461,
+      "source": "notes/2026-12-12-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md",
+      "result": "results/R2461-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md",
+      "title": "A strict quarter bound with a square-root gap for the actual one-sided period and the original Selmer dimension",
+      "summary": "正下对数密度的研究素数 $r$，各有幂次多个分裂辅助 $q$，两侧原标记周期阶 $u$ 同时满足 $\\dim\\mathrm{Sel}_r(E/\\mathbf Q)\\le u\\le(r-1)/4-(1-o(1))\\sqrt r/2$。R2457 的真大系数与稀疏整 Gauss 商矛盾，排除整个四分之一以上范围。"
+    },
+    {
+      "number": 2462,
+      "source": "notes/2026-12-12-an-arbitrary-number-of-genuine-first-derivative-axes-from-one-residual-heegner-orbit-at-the-same-prime.md",
+      "result": "results/R2462-an-arbitrary-number-of-genuine-first-derivative-axes-from-one-residual-heegner-orbit-at-the-same-prime.md",
+      "title": "An arbitrary number of genuine first derivative axes from one residual Heegner orbit at the same prime",
+      "summary": "始于同一 $p$ 阶 $m>0$ 的真实 Heegner 残余轨道，可添任意多导子使真迹 $D_{p-m}^{(1)}\\prod_{i\\ge2}D_1^{(i)}U_s\\ne0$，轨道维数至少 $m(p-1)^{s-1}$。以最高不变向量的实际下降选 Chebotarev 素数，新轴全取首导数。"
     }
   ],
   "read_results": []
