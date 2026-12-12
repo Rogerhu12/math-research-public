@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c4f6c3edc8b1c5fee539a72b1063830a898f6770
+Latest README comparison: 8b394a808fa3b81ef60dbfa902aa1dbe665f8aec
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -30,7 +30,7 @@ Latest README comparison: c4f6c3edc8b1c5fee539a72b1063830a898f6770
 
 [R2918](results/R2918-terminal-arc-lower-witnesses.md) R2698 末段两档全实物的真峰下界和最高档中钟下界。原 .986 位置即使任择公共度量仍须 >.01802648 ppb，需改位置。
 
-[四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。整段误差 49000813154、厚度 49001011308 和低次对照 49001295158 仍待验证。 右延展 49001676943，初段 49001942307，四钟真位姿联立 49002543348。
+[四次实物桥](notes/2026-12-12-short-common-reference-quartic.md) R2698 同一度量在 [.697,.703125] 两独网 22 钟的最大采样误差从 217.344 经 4.635 到 <.003681 ppb。R2970 已闭合全段厚度；整段误差 49000813154 和低次对照 49001295158 陆续返回。 右延展 49001676943，初段 49001942307，四钟真位姿联立 49002543348。
 
 [R2922](results/R2922-finite-time-common-initial-surface.md) 若共用初面有 m 个变量，至多 m+1 个独立时刻的联立凸检验即可刻画所给约束的全程可行性。含实际厚度、真峰逐档严格下降与时间胶合，不需假设解随钟连续。
 
@@ -57,3 +57,5 @@ Latest README comparison: c4f6c3edc8b1c5fee539a72b1063830a898f6770
 [R2962](results/R2962-a-support-alternative-for-whole-movie-descent.md) 初面固定时，若在每个正钟有一点在所有双接触切面内侧、各同号重根接触切面外侧，则全程峰可严格下降。允许整片双接触与奇异应力。
 
 [R2966](results/R2966-no-constant-open-stretch-on-the-whole-quintic-refinement-class.md) 任意镜面对称、分片径五次和有限角频的物理增量，连初面也可预先改动。冻结改后初面，任一正钟任何相对特征值都不能在开片恒定；全程正峰总能经同类加密严格下降，尚缺累计降幅。
+
+[R2970](results/R2970-all-thirteen-and-a-thick-quartic.md) R2698 同一初面已将 13 钟同时接入四次严格下降的全程运动。另可在 [.697,.703125] 换成 reach>.3307 的真实四次修正，段内含端点共 13 个整球均小于 .00625 ppb。两种路径的全程误差分开。

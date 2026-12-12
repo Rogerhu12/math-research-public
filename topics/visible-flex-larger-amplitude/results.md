@@ -27,3 +27,5 @@
 - [R2962](results/R2962-a-support-alternative-for-whole-movie-descent.md) 初面固定时，若在每个正钟有一点在所有双接触切面内侧、各同号重根接触切面外侧，则全程峰可严格下降。允许整片双接触与奇异应力。
 
 - [R2966](results/R2966-no-constant-open-stretch-on-the-whole-quintic-refinement-class.md) 任意镜面对称、分片径五次和有限角频的物理增量，连初面也可预先改动。冻结改后初面，任一正钟任何相对特征值都不能在开片恒定；全程正峰总能经同类加密严格下降，尚缺累计降幅。
+
+- [R2970](results/R2970-all-thirteen-and-a-thick-quartic.md) R2698 同一初面已将 13 钟同时接入四次严格下降的全程运动。另可在 [.697,.703125] 换成 reach>.3307 的真实四次修正，段内含端点共 13 个整球均小于 .00625 ppb。两种路径的全程误差分开。
