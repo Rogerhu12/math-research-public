@@ -79,3 +79,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.891.** [Exact separation of the odd and even residual Kummer lines and a uniform lower bound in every Gaussian direction](results/R57-891.md). 第一层取反分圆方向时偶层给互补剩余线，其余方向两线的行列式恰一阶。每个 n≥2 的通常 Selmer 维数至少为 pⁿ−1 减同奇偶性本原次数和再加原维数 s。
 
 - **R57.892.** [One tame angular length bounds the total excess of all primitive anticyclotomic coranks](results/R57-892.md). 第一角长度 e₁ 至少为原余秩 r、反分圆行列式 μ 及各本原层超出奇偶下界的余秩之和。e₁≤(1/4+o(1))φ(p+1)。
+
+- **R57.893.** [Uniform nonvanishing on every primitive anticyclotomic orbit of odd level at least three](results/R57-893.md). 用短平方自由方向的差分乘积精确消去小范数项。两原曲线每个充分大惰性 p、每个奇 n≥3、每个阶 pⁿ 反分圆 χ 都有 L(ψχ,1) 非零。
