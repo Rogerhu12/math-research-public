@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-two-independent-characters-at-every-gaussian-mark-and-the-1728-sieve**](results/R2119-two-independent-characters-at-every-gaussian-mark-and-the-1728-sieve.md) 已证明。所有 p≡1 mod8 时，1728 上被四阶自同构保持的各非分裂标记按旋转奇偶恰给出两个独立二次 Kummer 特征。即使预先规定全部高斯射影除法数据及任意有限个有理二次符号，完全分裂类仍排除恰 1/4，符合条件的反射类排除恰一半。整 j 时反射素因子的允许值只剩三个共同符号参数。
+
+这约束了 j−1728 每个奇重素因子，但不能保证存在取到禁号的素数。需把剩余条件与 j、分母及 p 处同一射影标记相联。 把高斯标记特征写成显式类域条件，并把三次 gonality 范围内的 CM 投影转为实际满标记微分约束。
+
 [**R2119-a-cubic-class-number-range-for-actual-rotation-support-on-full-markings**](results/R2119-a-cubic-class-number-range-for-actual-rotation-support-on-full-markings.md) 已证明。全射影标记模曲线有一个几何上等于 X(p) 的有理模型，CM 标记仍在同一个导子 p 环类域上。取 5 处 Frobenius 精确杀挠，以单个下降 5 同源靶点排除主除子抵消。由此 h_K=o(p³) 已强制某个非二次实际旋转特征有非挠 CM 投影，h_K≤p^{3−ε} 可取满阶 m。
 
 三次范围允许出现 p² 级形式，须在同一局部表示中把检测到的特征和实际点相匹配。单有非挠投影尚不能当作对数行列式非零的证明。 计算满标记上实际旋转与 Heegner 投影的有限群对应，并对原 j 在 1728 附近的相遇作符号检验。
