@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2638（Five native sextic shifts vanish at the study prime of one fixed Fermat cubic of rational rank at least two）**。用通过 $C_{65}$ 两独立点的圆锥及范数四次盖特化出固定秩至少二的 $C_n$，正上密度分裂 $p$ 同时有全部五个非平凡原生六次扭全 $\operatorname{Sel}_3=0$、解析秩零且 $K$ 上整个 $\operatorname{Sel}_{p^\infty}=0$。点群、通常 $p$ 主 Selmer 及通常主部在 $K(\sqrt[6]p)/K$ 不增，十个非平凡 CM 平移的类群及单边射线分量皆零。未控平凡槽。[完整证明](results/R2638-five-native-sextic-shifts-vanish-at-the-study-prime-of-one-fixed-fermat-cubic-of-rational-rank-at-least-two.md)。
+
 - **R2637（The whole relative primary and the actual three-generator orbit quotient are free at the prescribed exponent）**。R2633 三生成域，$n=p^m,\ s_p=2k+2\le p+1$，$b=\sum_{j=1}^k j^2$。惯性范数核上的实际单轨道单槽余群恰 $(O/n)^b$，实相对范数核整个通常主部恰 $(\mathbf Z/n)^{2b}$。更精确地，后者的单槽模型是前者两份，保留完整群环作用。由交替三变量初项的几何余维三和两种自由分解直接得到。[完整证明](results/R2637-the-whole-relative-primary-and-the-actual-three-generator-orbit-quotient-are-free-at-the-prescribed-exponent.md)。
 
 - **R2636（One toric center reconstructs the original fine point class and the sharp cost of usual norm lifts）**。一个秩二环面的 Poincaré 1-motive 以两真中心坐标重建 $z_Q/z_P$ 和非零 fine 类。正号反圆塔整 usual Selmer 格自某层 $N$ 后稳定，深层余限制为乘 $p^{n-N}$，给定底类最小分母为 $(n-N-v(x))_+$；非零底值大类必须最终离开 usual 局部条件。[完整证明](results/R2636-one-toric-center-reconstructs-the-original-fine-point-class-and-the-sharp-cost-of-usual-norm-lifts.md)。
