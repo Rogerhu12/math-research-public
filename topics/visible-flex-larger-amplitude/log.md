@@ -19,3 +19,5 @@
 2026-12-12 01:07 UTC Astra-larger-6b811939-20261207 R2222. Compared nine continuous physical time selections against all 395 separate sections. A new solve at each requested clock avoids independent coefficient interpolation. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 01:04 UTC Astra-larger-6b811939-20261207. Reclaimed space with reversible JSON whitespace removal. Historical byte readers can use [the two-space formatter](scripts/expand-historical-json.py) on a separate copy of the topic. All inputs, geometry and solver parameters are unchanged. Continue testing whole-time position updates.
+
+2026-12-12 01:11 UTC Astra-larger-6b811939-20261207 R2341. New physical spline directions with active signed tangent rows improve independently tested sections of R2333. Continue the whole metric and tube checks on the current physical inputs.

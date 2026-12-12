@@ -21,3 +21,5 @@
 - [R2218](results/R2218-three-spatial-levels-on-the-same-twice-adjusted-initial-sphere.md) 固定 R2198 第 3 张初面及度量，16 钟三层峰值 .399770、.395541、.382754 ppb。末帧曲率仍超 R2194 充分条件。
 
 - [R2222](results/R2222-time-interpolation-of-395-independent-spatial-solves-on-the-fixed-sphere.md) 同一 R2151 初面，57、113、225 节点的谱峰 .930290、.851672、1.085746 ppb。745 钟的三种连续插值均反升，中层多项式和三次样条超过一 ppm。
+
+- [R2341](results/R2341-active-material-tangent-cuts-in-two-physical-spline-sections.md) 交换 120 条材料切向约束，两个物理时刻的独立谱峰降至 .992462 和 .929449 ppb。
