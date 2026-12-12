@@ -819,7 +819,12 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                         import r940_repair_the_fifth_sphere_affine_metric_witnesses_by_a_three_coordinate_world_field_that_fixes_its_whole_hard_cylinder as nonlinear_world
                                         aff=list(directory.rglob('terminal-chord-preserving-complete-affine-metrics-of-the-actual-fifth-sphere.json'))
                                         if len(aff)!=1:raise ValueError('the actually attained complete affine fifth movie is required')
-                                        return nonlinear_world.run(parent,trials[0],runs[0],applied[0],aff[0],grid,cylinder,contact,r,out/'nonlinear-world-with-fixed-waist',times,merit)
+                                        resolved=nonlinear_world.run(parent,trials[0],runs[0],applied[0],aff[0],grid,cylinder,contact,r,out/'nonlinear-world-with-fixed-waist',times,merit)
+                                        if config.get('release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls'):
+                                            import r940_release_the_true_initial_fifth_sphere_without_enlarging_its_diameter_by_supporting_plane_contractions_and_fit_every_time_against_its_induced_metric as joint_initial
+                                            real=out/'nonlinear-world-with-fixed-waist'/'nonlinear-fifth-world-beyond-both-affine-and-conformal-endpoint-windows.json'
+                                            return joint_initial.run(parent,trials[0],runs[0],applied[0],aff[0],real,grid,cylinder,contact,r,out/'new-induced-initial-world',times,merit)
+                                        return resolved
                                     return chord_affine.run(parent,trials[0],runs[0],applied[0],grid,cylinder,contact,r,out/'full-affine-with-protected-chords',times,merit)
                                 return axial.run(parent,trials[0],runs[0],grid,cylinder,contact,r,out/'free-terminal-axial-scale',times,merit)
                             return scaling.run(parent,trials[0],grid,cylinder,contact,r,out/'physical-middle-scale',times,merit)
