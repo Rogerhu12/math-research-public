@@ -57,3 +57,5 @@
 - [R2698](results/R2698-one-common-initial-surface-crosses-the-late-clock-barrier-on-the-whole-sphere.md) 在 .972 原 B 末层真峰高于 .02295347 ppb，共同初面修正并重解后整球严格低于 1/152 ppb，分别使用各自固定度量。
 
 - [R2659](results/R2659-exact-elimination-of-world-rotations-and-convex-selection-over-all-times.md) 实三维位置的最优微旋转精确消元，整时钟凸选取余项及四钟实测。
+
+- [R2593](results/R2593-nine-physical-meridian-normalizations-and-a-uniform-full-metric-test.md) 在原整球上九族子午速度一致控制完整度量，逐族能全时精确归一，联合相容性待解。

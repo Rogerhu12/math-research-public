@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5de1c608ab31d8a867fabb429c7a173dcc7a9e95
+Latest README comparison: 97ab801f7b2b61f8f0763ea182dc53e4b966a146
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/896c6510f91b308826e0c6a3e9db4c149758880b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -43,3 +43,5 @@ Latest README comparison: 5de1c608ab31d8a867fabb429c7a173dcc7a9e95
 [R2698](results/R2698-one-common-initial-surface-crosses-the-late-clock-barrier-on-the-whole-sphere.md) 在 .972 原 B 末层真峰高于 .02295347 ppb，共同初面修正并重解后整球严格低于 1/152 ppb，分别使用各自固定度量。
 
 [R2659](results/R2659-exact-elimination-of-world-rotations-and-convex-selection-over-all-times.md) 实三维位置的最优微旋转精确消元，整时钟凸选取余项及四钟实测。
+
+[R2593](results/R2593-nine-physical-meridian-normalizations-and-a-uniform-full-metric-test.md) 在原整球上九族子午速度一致控制完整度量，逐族能全时精确归一，联合相容性待解。
