@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2710：The complete prime-power distribution of the integral tame regulator at unrestricted good prime conductors
-
-对 $389\mathrm a1$ 真整 Poincaré 张量 $R_q$，Cayley 变换给出所有 $F$、所有精度及任意互素进度的概率律。未筛单位密度为 $1/p-1/[p^2(p^2-1)]$，精确 $p$ 阶数指数 $j\ge1$ 的密度为 $p^{-j}H_p$。任意固定 $q\equiv-1\bmod M$ 的素数中，该几何张量以相对密度一非零并有任意给定个数的超阈满次因子。原 $T_q$ 仍取决于 $\gamma_p$。[完整证明](results/R2710-the-complete-prime-power-distribution-of-the-integral-tame-regulator-at-unrestricted-good-prime-conductors.md)。
-
 ### R2711：A square-root logarithmic lower bound for the mean height of the original angular values in every exterior progression
 
 任给 $(H,30)=1$ 和单位 $u$，在 $\pi\equiv1\bmod720,\ q\equiv u\bmod H$ 的全体上，原高度均值 $\gg_{H,u} X/(\log X)^{1-\gamma_*}$，$\gamma_*\ge1/2$。增长由 $\ell>q/2$ 的完整有向赋值贡献。Kane 二素数定理的任意对数幂例外使有限倍数窗 Hecke 抽取可在真实素数差上实现。[完整证明](results/R2711-a-square-root-logarithmic-lower-bound-for-the-mean-height-of-the-original-angular-values-in-every-exterior-progression.md)。
+
+### R2712：A globally divided actual companion point whose two residue reductions test the entire original primary
+
+同一正异常 $q$ 有 $\pi_B\equiv1+p^h\bmod p^{h+1}$，$Q$ 生两半约化且通常 $\Sha(B/L_q)[p^\infty]=0$。原分子 $U_q$ 的 $D U_q/p^h$ 是实际全局 $p$ 整点。两半约化差 $y_q$ 满足 $\min(h,2v_p y_q)=\min(h,2v_p\log M(q))$，原通常主部有限当且仅当某 $h,q$ 有 $2v_p y_q<h$，有限时任意 $h>t_p$ 可达到 $v_p y_q=t_p/2$。[完整证明](results/R2712-a-globally-divided-actual-companion-point-whose-two-residue-reductions-test-the-entire-original-primary.md)。
