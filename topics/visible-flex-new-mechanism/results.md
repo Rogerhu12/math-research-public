@@ -407,6 +407,8 @@
 
 [Hu 整闭球的四个恒定积分](results/R940-one-closed-rolling-Hu-motion-with-both-endpoint-displacements-preserves-area-and-integrated-mean-curvature-on-every-longitudinal-slice.md)保同一面积、总平均曲率及正负 Gauss 总量，整管 ≥.270259。两签 >.30098526D₀、无标 >.07751552D₀；静谱误 <.348546。较小谱界 .155300 的缩放物由总面积迫任配准误差 >.07681343。
 
+[保持全主曲率联合分布的闭球运动](results/R940-a-thick-closed-Hu-sphere-moves-by-more-than-thirty-percent-with-an-identical-area-weighted-distribution-of-both-principal-curvatures.md)对所有有界 Borel 函数精确保面积加权积分。新初径 <2.642592、整管 ≥.270259、两签 >.30676596D₀、去标 >.08012652D₀；全局静谱误 <.778650。
+
 - R940 已证明 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
 
 - R940 已证明 [五真姿同靶降到2.898以内](results/R940-five-complete-poses-at-2-898-ppm-and-a-strict-decrease-below-both-preceding-levels.md) 5224262叶全过，2.65885097<E₈<2.898<2.90058432<E₇，另E₈<3.20106415<E₆。管≥.298654、双宏同刻。现标任靶>1.32942 ppm，需改物、补隙及精化。
