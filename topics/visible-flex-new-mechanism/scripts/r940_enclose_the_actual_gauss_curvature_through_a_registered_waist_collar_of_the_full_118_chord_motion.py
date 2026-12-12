@@ -840,7 +840,14 @@ def coupled_mirror_moments(options,cfg,V,K,n,scale,report,weights,shared):
     eq=np.zeros((1,Vn));eq[0,2+ng-1]=null[-1,0]-null[-1,1]
     lp=linprog(np.r_[.35,.3,np.zeros(ng),1],A_ub=rows,b_ub=rhs,
                A_eq=eq,b_eq=[part[-1,1]-part[-1,0]],bounds=Bnd,method='highs')
-    if not lp.success:raise ArithmeticError(('positive width linear program',lp.message,min(sv)))
+    if not lp.success:
+        out=dict(clocks=ng,grid=options['coupled_quadrature'],linear_program=False,message=lp.message,
+                 min_projected_singular=min(sv),max_projected_singular=max(sv),
+                 maximum_required_particular=float(np.max(abs(part))*.001))
+        np.savez_compressed(report/'projected-five-quantity-response.npz',times=stamps,part=part,null=null,stretch=stretch,singular=sv)
+        (report/'positive-mirror-and-diagonal-five-quantity-fit.json').write_text(json.dumps(out,indent=2)+'\n')
+        print('FIVE COMMON INTEGRALS OF THE JOINT MIRROR AND DIAGONAL MOVIE',json.dumps(out),flush=True)
+        return
     base=np.array([lp.x[0],lp.x[0],lp.x[1]])*.001;arcs=per+E@base
     area=vals[0][0]+2*per@base+8*(base[0]*base[1]+base[0]*base[2]+base[1]*base[2])
     mean=vals[0][1]+2*pi*sum(base);world=[];worst=0.
