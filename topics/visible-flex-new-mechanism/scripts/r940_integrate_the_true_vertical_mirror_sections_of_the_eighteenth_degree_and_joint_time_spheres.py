@@ -306,6 +306,9 @@ def directed_full_disk(options,root,out,cfg,raw):
                      for j in range(19)]
         controls=None
     else:raise ValueError('unknown physical family')
+    if (first==0 and num==0) or (first==53 and num==den):
+        pose=0 if first==0 else 9
+        weights=[A(int(i==pose)) for i in range(19)]
     for v,w in zip(V,weights):
         if w==0:continue
         base.append((jt.bernstein(cfg,v[n:],K)*w,jt.angles(A(0),v[:n],cfg['top'],2*nt,order,cfg['C'])[1]))
