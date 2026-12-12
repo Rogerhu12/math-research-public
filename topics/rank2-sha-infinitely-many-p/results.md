@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2524（One order-p anti-invariant Brauer lift density detects the whole usual primary on a fixed family of primes）**。一个规范单阶 $p$ 反不变 Brauer 类的实际单处扭子提升密度 $D_1>p^{-4}$ 恰等价原通常主部有限。亦等价于某个有限全局阶上限已过此门槛，且 $D_{j+1}/D_j=p^{-3-\delta_p}$。[完整证明](results/R2524-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md)。
+
 - **R2523（The exact skew-Hermitian compatibility law for one regular auxiliary at an inert CM study prime）**。在惰性 $r$ 的 $k=\mathbf F_{r^2}$ 上合并原类与共轭对偶类。单枚真实辅助素数可实现所有严格纤维上给定元组，当且仅当 $\lambda(t)=-\sigma\lambda(\tau t)$ 在 $D\cap\tau D$ 成立。必要性用杯积对称部的全局 Kummer 字符，充分性用交换子生成全部反 Hermitian 扰动。[完整证明](results/R2523-the-exact-skew-hermitian-compatibility-law-for-one-regular-auxiliary-at-an-inert-cm-study-prime.md)。
 
 - **R2522（Every complete two-prime Heegner reading in one supersingular Brandt operator after a weight-two Sturm bound）**。对任意 $7$ 分裂极大 Heegner 域，以回返同源、标量深度及 $p$ 切型精确提取完整 Hilbert 两导数的各深度读数，容许 $p$ 整除类数。以余类三元 theta 乘 unary theta 的权二 Sturm 界，把全部合格域检出压到单个公共素数 $L$ 的 Brandt 矩阵和有限个泛函。仍须无穷变 $p$ 非零。[完整证明](results/R2522-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md)。
