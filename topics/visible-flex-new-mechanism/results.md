@@ -430,3 +430,5 @@
 - [六层物的真测地扇与有号曲率](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md#a-joint-physical-and-geodesic-change-with-a-frozen-initial-target)。8次联合改真实位置及所有未钉顶点，完整边、三Gram、有号曲率矩和径向原函数同时重算。六标原样，固定初形的有限谱仍距1 ppm很远。
 
 - R940 已证明 [过零通量与实平段](results/R940-transport-and-signed-boundary-work-of-the-polar-response-across-a-change-of-type.md) 正帽边界功正且对称，系数行列式av⁴/J。通量穿零，平段可按入射一喷唯一显式推进。余匹配正负两段。
+
+- [Hu 弯肘两组任意刚姿的三材路下界](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md#对面直段与平台不能各自只改刚姿)迫共同谱误 >.0428。改由[独立远侧纵曲率和单参数整周闭合](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)保留保护芯展开、同一初度量及整宽外部真圆面；两条过渡宽 .80425。
