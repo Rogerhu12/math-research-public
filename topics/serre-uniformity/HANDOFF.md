@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a1750feea0deb6d5a8633f63daa1ef203c43c768。
+最近读过 README 的提交：dc5f7d22c0c4f88153c0a079478ccc549d367557。
 
 ## 近期已证明
+
+- [**R2119-a-growing-matching-on-completely-split-primes-beyond-height-five-fourths**](results/R2119-a-growing-matching-on-completely-split-primes-beyond-height-five-fourths.md) 已证明。对任意固定 ε>0，若 H≥p^{5/4+ε}，原自由比值强制在同一个双切域完全分裂的不同素数与不同极化间存在幂规模匹配。设 t=liminf(log_p H−1)>1/4，匹配数指数下限至少 min(1/2,2t/3,2t−1/2)，故 t≥3/4 即有半次幂。无整性或极点数限制。
 
 - [**R2119-many-even-minima-and-long-free-theta-depths-in-the-actual-negative-genus**](results/R2119-many-even-minima-and-long-free-theta-depths-in-the-actual-negative-genus.md) 已证明。固定 1/4<u<1/2，实际原三维簇有 p^{u+o(1)} 个不同主极化，二元最小值为 2m、p^u<m≤2p^u，并且原自由比值在共同位置的首项深度 A 与 p^{1−u} 同阶。以 Burgess 和固定模八特征的卷积在指定的负属中数原始理想，无小分裂素数假设。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-first-transverse-slot-in-a-quotient-of-four-marked-theta-values**](results/R2119-the-first-transverse-slot-in-a-quotient-of-four-marked-theta-values.md) 已证明。在环面二挠标签 c 的位置，四个标记构成的 W_{b,a,c}/R_{a,c} 共用短方向的整段椭圆级数。消去后，首项深度按上特征第三位为零或一分别恰为 l₂/2 或 l₁/2。有限极点和无穷处都成立，后者允许模长固定。
 
-- [**R2119-an-elliptic-two-by-two-theta-determinant-at-the-quarter-period**](results/R2119-an-elliptic-two-by-two-theta-determinant-at-the-quarter-period.md) 已证明。模长可固定时，两个上特征相反的椭圆 theta 函数在相差原始 p 阶实位移、虚部为负四分之一周期的点上组成二阶行列式，任取两项之间正负号均不消失。其绝对值及倒数至多 exp(O(L+log p))。两个零点分别位于实轴和半虚周期线上。
-
 ## 当前缺口和工作文件
 
-即使首项深至 p^{3/4−ε}，在 H 仅为 p 量级时仍小于非全分裂赋值质量的 O(p) 总上界。较高 H 时可用同族随机符号和首项主导比较。
+只控制匹配位置和个数。高度可小至 p 的常数倍，完全分裂素数还可支撑单个任意深的超椭圆零值。须找出这些深度之间的实际算术联系。
 
-用这一批及平衡批给出随 H 变化的完全分裂匹配下界，并在多项式大高度情形估计所有自由标记的共同赋值。
+由整化单个标记按 j 取范数，直接控制两个不同标记之商的平面方程高度，定量估计高原高度下完全分裂处的总质量。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

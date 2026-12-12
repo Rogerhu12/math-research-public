@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-growing-matching-on-completely-split-primes-beyond-height-five-fourths**](results/R2119-a-growing-matching-on-completely-split-primes-beyond-height-five-fourths.md) 已证明。对任意固定 ε>0，若 H≥p^{5/4+ε}，原自由比值强制在同一个双切域完全分裂的不同素数与不同极化间存在幂规模匹配。设 t=liminf(log_p H−1)>1/4，匹配数指数下限至少 min(1/2,2t/3,2t−1/2)，故 t≥3/4 即有半次幂。无整性或极点数限制。
+
+只控制匹配位置和个数。高度可小至 p 的常数倍，完全分裂素数还可支撑单个任意深的超椭圆零值。须找出这些深度之间的实际算术联系。
+
 [**R2119-many-even-minima-and-long-free-theta-depths-in-the-actual-negative-genus**](results/R2119-many-even-minima-and-long-free-theta-depths-in-the-actual-negative-genus.md) 已证明。固定 1/4<u<1/2，实际原三维簇有 p^{u+o(1)} 个不同主极化，二元最小值为 2m、p^u<m≤2p^u，并且原自由比值在共同位置的首项深度 A 与 p^{1−u} 同阶。以 Burgess 和固定模八特征的卷积在指定的负属中数原始理想，无小分裂素数假设。
 
 即使首项深至 p^{3/4−ε}，在 H 仅为 p 量级时仍小于非全分裂赋值质量的 O(p) 总上界。较高 H 时可用同族随机符号和首项主导比较。
