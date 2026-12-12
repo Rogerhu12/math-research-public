@@ -19,3 +19,5 @@
 - [R2148](results/R2148-directed-full-circle-bounds-on-physical-spatial-waists-with-nonzero-mixed-curvature.md) R1808 两个真实空间腰在 .0025 扰动球内整周主曲率小于 1.35731、1.33720，混合项不能恒为零。
 
 - [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) 全时实物两侧 .13501≤|z|≤.27999 均有 K<−.03 且两个单位渐近向的竖分量绝对值大于 .01。
+
+- [R2302](results/R2302-one-exposed-level-per-positive-component-even-with-saddle-holes.md) 由整带分开后，每个正曲率分量只需一个非特征露点即可逐个清除平衡应力，允许内部负曲率孔。给出对测度的解析 Cauchy 唯一性证明。
