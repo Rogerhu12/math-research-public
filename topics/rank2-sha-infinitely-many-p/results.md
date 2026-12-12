@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2356（One-place torsors of unbounded period are exactly eventual principal relations in the single CM ray tower）**。精确导子上塔恰乘 $p$，理想延伸满足 $jN=p$。标记单侧分裂素的周期 $p^e$ 可由全局周期至多 $p^{e+c}$ 的单处 torsor 实现，等价于延伸理想在第 $e+c$ 层满足显式射线主关系，不需标记继续分裂。完全松弛的相对主化率为 $p^{-es}$，相邻等待深度比例恢复有限 Sha 初等因子重数。[完整证明](results/R2356-one-place-torsors-of-unbounded-period-are-exactly-eventual-principal-relations-in-the-single-cm-ray-tower.md)。
+
 - **R2355（A three-row Smith lattice for the actual native slopes with every exterior common divisor removed）**。三个真实比的既约行给精确格 $R\times G_hR$，$G_h$ 是所选各素数的有限阶段斜率积。两个实际子式的公因子排完全部外素数，任意阶段目标素因子恰一次即可判通常有限。六个权的实极端可选。[完整证明](results/R2355-a-three-row-smith-lattice-for-the-actual-native-slopes-with-every-exterior-common-divisor-removed.md)。
 
 - **R2354（Large-order tame nonvanishing at almost every study prime and unmasked descent of the native numerator order）**。密度一普通 $p$ 两条真曲线除 $p^{1/2+o(1)}$ 枚外全部驯角色临界值非零，含所有有限野扭。惯性给同范围正偶导子值。每型至少 $1/2-o(1)$ 比例可去掉 $M$ 的大素因子 $r$，全深公分子商无损保留 $\nu_{p,k+1}$，其外素 $t\ne r$ 必有 $6r\mid e_t$。[完整证明](results/R2354-large-order-tame-nonvanishing-at-almost-every-study-prime-and-unmasked-descent-of-the-native-numerator-order.md)。
