@@ -68,3 +68,13 @@ $$
 one obtains **$h>0.0000958(1-t)$ for every $0\le t<1$**. The case $h\ge r$ meets the same lower bound. At $t=1$ the two arrays coincide. The two movies are compared at common material times, with each allowed any rigid pose and any registration.
 
 Run 49035798340, job 150830222120, artifact 16644929421 with SHA-256 `392fb74f61cde43b644742a014970f2a5e9b188fdc2795f23870c1b59beb6617` records the rational volume coefficients, the area and Hausdorff enclosures, and the new complete first-interval spectral certificate.
+
+## A whole simplex of initial Cartesian surfaces
+
+The two preceding movies end their first time interval at exactly the same physical quintic surface. Call the endpoint frames $A$, $B$ and $C$ at each material point, where $A,B$ come from the two initial surfaces and $C$ from their common knot 1. Interpolating the initial net at fraction $s$ and following the ordinary first edge at time $t$ gives the tangent frame
+$$
+ (1-t)(1-s)A+(1-t)sB+tC .
+$$
+The coefficients cover the entire closed probability triangle as $s,t$ vary from zero to one. This gives a two-parameter material metric test with no time discretization. For the upper window, convexity of the squared norm reduces the check to the three vertices. For the lower window, form the three diagonal Gram tensors and three mixed tensors $\operatorname{sym}(A_i A_j^T)$. If each exceeds the lower target in matrix order, their quadratic Bernstein convex combination proves the lower window everywhere on the triangle. The same test applies after subdividing the triangle by its three midpoints. Each interval calculation uses a common invertible material frame and the true exponential of the fixed cardinal log metric. The endpoint caps give the same diameter cap for every intermediate initial shape by convexity of chord length.
+
+This test also permits three distinct physical movies with initial mixing fractions $1/4,1/2,3/4$ to be evaluated separately. The other 434 time intervals coincide as material surfaces. For a full physical result at any fraction, its own initial weights, full first-slab focal and ordinary two-point conditions still have to pass. Exact signed volume on each initial shape provides an independent way to distinguish their images.
