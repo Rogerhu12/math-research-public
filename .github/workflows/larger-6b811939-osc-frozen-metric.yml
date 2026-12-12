@@ -376,7 +376,7 @@ jobs:
               times=slice(None);load=0.
               for T,pad,m,h in levels:
                   h=h[ids-(idx-2)]
-                  j=int(np.searchsorted(T,float(mid.mid()),side='right')-1)
+                  j=int(np.searchsorted(T,float(rr[-1].mid()),side='right')-1)
                   if j<0 or j>=len(T)-1:continue
                   # rr is a decreasing radial array. Select by its open native stripe.
                   assert rr[0]<=ex(T[j+1])+arb(2)**-140 and rr[-1]>=ex(T[j])-arb(2)**-140
@@ -400,9 +400,9 @@ jobs:
           def mean_delta(P,Cnative,clock,K,j,rr,l,r,disk,rad,co):
               rr=np.array([float(x.mid()) for x in rr]);h=K[j+1]-K[j]
               mon=(clock[:,:27]@P[2,0]);spec=(clock[:,27:]@Cnative[2,0])
-              mpos=POL.polyint(mon,axis=1);p=POL.polyval((rr-K[j])/h,mpos.T).T-POL.polyval((l-K[j])/h,mpos.T)[:,None]
+              mpos=POL.polyint(mon,axis=1);p=POL.polyval((rr-K[j])/h,mpos.T)-POL.polyval((l-K[j])/h,mpos.T)[:,None]
               alpha=K[-1] if disk else K[-1]/2;offset=0 if disk else -1
-              sc=CH.chebint(spec,axis=1);v=CH.chebval(rr/alpha+offset,sc.T).T-CH.chebval(l/alpha+offset,sc.T)[:,None]
+              sc=CH.chebint(spec,axis=1);v=CH.chebval(rr/alpha+offset,sc.T)-CH.chebval(l/alpha+offset,sc.T)[:,None]
               return h*p+alpha*v+co@primitives(rad,rr,r-l).T
           def coords(obs,a):return obs[:,[0,1,11][a]]
           def rule(n):
