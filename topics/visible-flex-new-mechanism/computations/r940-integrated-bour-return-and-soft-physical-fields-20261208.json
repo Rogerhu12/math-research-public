@@ -1,5 +1,5 @@
 {
-  "entry": "r940_compare_the_actual_fixed_torus_in_a_certified_auxiliary_flat_chart_and_move_each_true_world_using_its_harmonic_transport_and_normal_density_forces.py",
+  "entry": "r940_change_the_certified_marked_density_torus_by_an_inverse_ellipsoid_path_and_price_both_ends_of_each_whole_time_edge.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1957,32 +1957,20 @@
       "@/r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py",
       "a41b036046b7c6d76dfb40c41302a732558e0413"
     ],
-    "r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py": [
-      "@/r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py",
-      "8b67aee5353242869cfd1d3e93ab7fbc001073eb"
+    "anchored_complete_metric.py": [
+      "@/r940_enclose_the_whole_fixed_metric_and_reprice_both_physical_spectra_of_the_new_anchored_density_torus.py",
+      "a41b036046b7c6d76dfb40c41302a732558e0413"
     ],
-    "marked_period_rank_on_a_real_torus.py": [
-      "@/r940_certify_two_independent_marked_period_changes_and_the_area_response_at_every_time_of_the_actual_rolling_torus.py",
-      "c4552a2df0394bba98f2f28a17b16887fc922d53"
-    ],
-    "actual_anchored_shape_driver.py": [
-      "@/r940_change_the_anchored_torus_using_independent_period_and_area_loads_supported_away_from_its_active_material_strain.py",
-      "8b67aee5353242869cfd1d3e93ab7fbc001073eb"
-    ],
-    "r940_compare_the_actual_fixed_torus_in_a_certified_auxiliary_flat_chart_and_move_each_true_world_using_its_harmonic_transport_and_normal_density_forces.py": [
-      "@/r940_compare_the_actual_fixed_torus_in_a_certified_auxiliary_flat_chart_and_move_each_true_world_using_its_harmonic_transport_and_normal_density_forces.py",
-      "d42e782cb23b106bf0c5762755dcdfeefd743987"
-    ],
-    "auxiliary_chart_and_world_lipschitz.cpp": [
-      "@/r940_certify_a_degree_one_quintic_diffeomorphism_to_an_auxiliary_flat_torus_without_estimating_the_uniformizing_conformal_factor.cpp",
-      "92697fe7db4ea29bf01df09d2ee2574dd96ef49c"
+    "r940_change_the_certified_marked_density_torus_by_an_inverse_ellipsoid_path_and_price_both_ends_of_each_whole_time_edge.py": [
+      "@/r940_change_the_certified_marked_density_torus_by_an_inverse_ellipsoid_path_and_price_both_ends_of_each_whole_time_edge.py",
+      "288f11ca4f625775a17a02da8cb491a0e4ad5a72"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Continue the saved true harmonic chart with an outward upper square-root bound and actual spatial deformation",
+  "subject": "Change the 2743/8192 certified physical torus by a whole-edge inverse ellipsoid law and the shared endpoint scale",
   "additional_previous": [
     [
       16621292180,
@@ -2005,12 +1993,8 @@
       "b90a3fecc056bc19c00735f356880fe01a74202c56173fed0e681ecd36f55bc3"
     ],
     [
-      16624928943,
-      "2cdb1e6faf29f17a0f3fff09871e9117dbaae20cc01d86e824753fb10f5f811b"
-    ],
-    [
-      16631620373,
-      "a776d8e4722f97b5cfd485e8667d18d74350e038602d61749fbccae73e5a89aa"
+      16632041832,
+      "655338ad58bd28e49ab0f021fb9c7337b933b59e349fba89e6cabe937aac543a"
     ]
   ],
   "restore_members": [],
@@ -2037,11 +2021,8 @@
     "16619275730": [
       "positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json"
     ],
-    "16624928943": {
-      "certified_material_residual_flat_factor_and_registered_world_displacement_of_the_actual_fixed_metric.json": "retained_initial_ellipticity_and_conditional_flat_coordinate_window.json"
-    },
-    "16631620373": [
-      "closed_auxiliary_flat_torus_and_periodic_harmonic_trial.npz"
+    "16632041832": [
+      "three_directed_material_windows_and_exact_early_rays_of_the_anchored_flat_density_torus.json"
     ]
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"

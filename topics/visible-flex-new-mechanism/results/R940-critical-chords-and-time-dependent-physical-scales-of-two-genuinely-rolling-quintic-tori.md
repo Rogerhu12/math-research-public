@@ -214,3 +214,21 @@ On both the anchored-density torus and the crossover torus, exact integer cardin
 Twelve new Cartesian candidates balanced normal loads from those intrinsic quantities against both signed metric errors. None passed the complete rolling test. Trial 7 had finite score \(0.3181703110\). Trial 2 had finite score \(0.3229840757\), both signed motions above \(0.30868174198\) and \(0.57705560706\), and only interval zero still had undecided focal cells, numbering 4,953. All modified intervals passed the ordinary two-point test for that trial. Its unchanged intervals carry the original rolling proof. These receive no full-domain metric bound. The saved coefficients and the interval ledgers are in run 48996527774, artifact 16631837451, ZIP SHA-256 `a97f0f698704343ab86ac40fb9a5b621e525c9ad02a6396b29aad42a11d7026d`.
 
 The auxiliary harmonic-chart computation separately produced actual dyadic control coefficients. Its distortion calculation stopped before evaluating physical displacements. The function \(1+(e+\sqrt{e(4+e)})/2\) is increasing for nonnegative \(e\). The original code passed \([0,e_{\max}]\) to a square-root routine requiring a strictly positive lower endpoint. The corrected code uses the exact value at zero, encloses the square root at the upper endpoint when it is positive, and restores the true range lower bound of one. It recovers the saved chart coefficients before carrying out the remaining chart and physical evaluations. The saved chart comes from run 48998522514, artifact 16631620373, ZIP SHA-256 `a776d8e4722f97b5cfd485e8667d18d74350e038602d61749fbccae73e5a89aa`.
+
+## Interpolating inverse squared ellipsoids on the physically certified world
+
+Start from the anchored torus with \(E\le2743/8192\). On each original Cartesian time edge let \(y(u)=(1-u)y_0+uy_1\) be one physical material tangent. Choose a spatially constant positive matrix path \(A(u)=(1-u)A_0+uA_1\). The new three-dimensional world is \(A(u)^{-1/2}X(u,p)\) and its squared length on that tangent is \(v(u)=y(u)^TA(u)^{-1}y(u)\). The upper bound on \(v\) over the closed edge is exactly the larger of its two endpoint values by joint convexity. The full upper Gram inequality therefore needs only all materials at the 436 knots.
+
+The lower inequality on each fixed material direction also has a test at just two endpoints. Let \(u_*\) minimize \(v\) and \(z=A(u_*)^{-1}y(u_*)\). The linear function \(b(u)=2z^Ty(u)-z^TA(u)z\) touches \(v\) at \(u_*\). It has derivative \(v'(u_*)\), which is zero at an interior minimizer and of the inward nonnegative sign at an endpoint minimizer. Consequently
+\[
+ \min_{0\le u\le1}v(u)=
+ \max_z\min_{j=0,1}\{2z^Ty_j-z^TA_jz\}.
+\]
+The same \(z\) at the two endpoints is essential. Once this supporting vector has been obtained on an earlier physical path, the two sufficient lower constraints are affine in the next pair of inverse matrices. The upper side has affine constraints for every choice of test vector. For exact checking over all material directions at once, put \(C=T_1\times T_2\), where the two \(T_i\) are the time-affine material derivatives. The lower principal diagonal polynomials of \(T^T\operatorname{adj}(A)T-\ell\det(A)g\) have degree at most four in time. Dividing its determinant by the positive \(\det(A)\) gives
+\[
+ C^T A C-\ell\,\mathrm{tr}\!\left(\operatorname{adj}(g)T^T\operatorname{adj}(A)T\right)
+       +\ell^2\det(A)\det(g),
+\]
+of degree at most five.
+
+For the actual construction take \(A_j=sI-\sum b_{jh}(3I-e_he_h^T)/2\), with fixed unit directions \(e_h\), \(b_{jh}\ge0\), total \(b_j\le s/2\), and zero coefficients at both endpoints of the movie. Between knots the same constraints hold. The eigenvalues are in \([s-3b/2,s-b]\); the inequality \(s(s-3b/2)\ge(s-b)^2\) follows from \(b\le s/2\). The full affine rolling transfer therefore gives a radius at least the original radius divided by \(\sqrt{s}\), exactly the factor applied to the initial diameter and to both endpoint images. The source checks the curvature condition on the unchanged material target at the new diameter. It records all trial inverse coefficients and an independent finite spectral evaluation; a new whole-domain metric conclusion requires a directed check on the retained array.
