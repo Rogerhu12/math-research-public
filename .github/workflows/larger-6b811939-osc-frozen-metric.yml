@@ -1,4 +1,4 @@
-name: Compensate the early full physical sphere with smooth nonlinear world-coordinate maps on its actual positions
+name: Prove a quantitative whole-movie improvement with physical corrections supported on the certified early native slab
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,17 +8,11 @@ permissions:
   actions: read
 jobs:
   polar:
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [19,24]
     runs-on: ubuntu-latest
-    timeout-minutes: 355
+    timeout-minutes: 345
     env:
-      SECTION: '${{ matrix.part }}'
-      REGION: near
       OPENBLAS_CORETYPE: 'Haswell'
-      OPENBLAS_NUM_THREADS: '3'
+      OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
     steps:
       - name: Pull main and read the governing README differences
@@ -39,479 +33,443 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          name: full-time-signed-scale
+          run-id: 48960814943
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
+          path: scale
       - uses: actions/download-artifact@v4
         with:
-          name: actual-secant-movie-3
-          run-id: 48946298906
+          name: global-high-clock-cover
+          run-id: 48965908886
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/seed
-      - uses: actions/download-artifact@v4
-        with:
-          name: canonical-393-physical-position-movie
-          run-id: 48971977412
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/upper
-      - uses: actions/download-artifact@v4
-        with:
-          name: native-393-closed-basis
-          run-id: 48976802459
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/compiled
+          path: cover
       - uses: actions/download-artifact@v4
         with:
           name: explicit-signed-time-clearance
           run-id: 48973941298
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/clearance
+          path: signed
       - uses: actions/download-artifact@v4
         with:
-          pattern: exact-algebraic-native-clock-*
-          run-id: 48984884974
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/algebraic
-      - name: Extend the signed physical Gram comparison over each entire native cell
+          path: movie
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-near-*
+          run-id: 48985260262
+          github-token: ${{ github.token }}
+          path: near
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          github-token: ${{ github.token }}
+          path: rootcurv
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole393-true-differential
+          run-id: 48977807956
+          github-token: ${{ github.token }}
+          path: coarse
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-native-time393-*
+          run-id: 48985289028
+          github-token: ${{ github.token }}
+          path: signedtime
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-early-common-contact
+          run-id: 48979550675
+          github-token: ${{ github.token }}
+          path: hard
+      - uses: actions/download-artifact@v4
+        with:
+          name: common-scaled-envelope
+          run-id: 48977667362
+          github-token: ${{ github.token }}
+          path: optimal
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          github-token: ${{ github.token }}
+          path: geocells
+      - uses: actions/download-artifact@v4
+        with:
+          name: all-time-geometric-step-for-four-real-fields
+          run-id: 48968686027
+          github-token: ${{ github.token }}
+          path: connection
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: native
+      - name: Pick a safe real position step at every canonical knot
         run: |
-          set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cd "$RUNNER_TEMP/algebraic"
-          python - <<'SUM'
+          python -m pip install --quiet python-flint==0.8.0 numpy==2.2.6
+          python - <<'END'
           from pathlib import Path
-          import json,hashlib
+          import hashlib,json
+          from flint import arb
+          fs=sorted(Path('geocells').rglob('geometric393-*.json'));assert len(fs)==8
+          s=[json.loads(f.read_text()) for f in fs]
+          for j in (0,1):
+              vv=[z for z in s if z['disk']==j];assert set(range(vv[0]['total']))=={r['i'] for z in vv for r in z['records']}
+          rec=[r for z in s for r in z['records']];peak={k:max(r[k] for r in rec) for k in ('max_position','max_flat_first','max_flat_hessian','max_relative_first','max_covariant_hessian')};c=arb(peak['max_relative_first']);h=arb(peak['max_covariant_hessian']);lo=0;hi=2**24
+          while lo<hi:
+              m=(lo+hi+1)//2;v=arb(m)/2**24
+              if v*c<1 and (arb('3.0229')+v*h)<arb('3.02424')*(1-v*c)**2 and v*peak['max_flat_first']<.008 and v*peak['max_position']<.001:lo=m
+              else:hi=m-1
+          doc=dict(bounds=peak,scale=[lo,2**24],curvature=3.02424,reach=.330655,source=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]);Path('geometry').mkdir(exist_ok=True);p=Path('geometry/393-true-native-common-geometry.json');p.write_text(json.dumps(doc,separators=(',',':'))+'\n');print('WHOLE393_TRUE_NATIVE_GEOMETRY',peak,doc['scale'],hashlib.sha256(p.read_bytes()).hexdigest())
+          END
+          cat > root_curv393.py <<'LOCAL'
+          from fractions import Fraction as F
+          from pathlib import Path
+          import hashlib,json,math
           import numpy as np
-          fs=sorted(Path('.').rglob('algebraic-393-*.json'));assert len(fs)==4
-          rr=[];A=np.empty((392,17,141))
-          for f in fs:
-              z=json.loads(f.read_text());p=f.with_suffix('.npz');assert hashlib.sha256(p.read_bytes()).hexdigest()==z['weights']
-              dat=np.load(p);ids=dat['index'];assert ids.tolist()==[v['i'] for v in z['rows']];A[ids]=dat['weights'];rr+=z['rows']
-          rr.sort(key=lambda v:v['i']);assert [v['i'] for v in rr]==list(range(392))
-          q=Path('physical-algebraic-393.npz');np.savez_compressed(q,weights=A,relative=[v['relative'] for v in rr])
-          worst=max(rr,key=lambda v:v['relative']);p=Path('physical-algebraic-393.json');p.write_text(json.dumps(dict(worst=worst,rows=rr,weights=hashlib.sha256(q.read_bytes()).hexdigest(),inputs=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs]),separators=(',',':'))+'\n')
-          print('COMPLETE_TRUE_CLOCK_16',worst,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          SUM
-          cd "$RUNNER_TEMP/data"
-          cp ../compiled/native393.py native393.py
-          cat > price393.py <<'ENTIRE'
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          def load(f):return json.loads(f.read_text())
+          def ceiling(v):return math.nextafter(float(v),math.inf)
+          def floor(v):return math.nextafter(float(v),-math.inf)
+          prior=sorted(Path('rootcurv').rglob('fourthreach*.json'));sources=sorted(Path('geocells').rglob('geometric393-*.json'));exact=sorted(Path('signedtime').rglob('physical-time-remainder-*.json'))
+          assert (len(prior),len(sources),len(exact))==(24,8,2)
+          mat=Path('movie/canonical-physical-393.npz');assert sha(mat)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+          knots=np.load(mat)['fine_knots'];assert len(knots)==393
+          roots=[]
+          for f in prior:
+              z=load(f);assert z['columns'][-5:]==['sigma_min','sigma_max','hess','connection','base_k'];roots.extend(z['roots'])
+          R=np.asarray(roots);assert len(R)==20736 and len(set(map(tuple,R[:,:4])))==20736
+          rr={}
+          for f in sources:
+              z=load(f);side=z['disk']
+              for v in z['records']:
+                  key=(side,v['native']);a=np.array([v[k] for k in ('max_position','max_flat_first','max_flat_hessian')])
+                  rr[key]=np.maximum(rr.get(key,np.zeros(3)),a)
+          assert set(rr)=={tuple(row[:2]) for row in R}
+          pos,D,H=np.array([rr[tuple(w[:2])] for w in R]).T
+          ep={}
+          for f in exact:
+              z=load(f);sd=z['part']%2
+              for r in z['rows']:
+                  key=(r['i'],sd);assert key not in ep;ep[key]=r
+          assert len(ep)>0 and all((i,0) in ep and (i,1) in ep for i,s in ep)
+          length=1.555*(max(v['r'][1] for p in sources for z in [load(p)] if z['disk']==0 for v in z['records'])+3.142)+3.085*max(v['r'][1] for p in sources for z in [load(p)] if z['disk']==1 for v in z['records'])
+          assert length>0
+          K=3.02424;den=2**30;rows=[];pcounts=[];qcounts=[]
+          def step(i,Q):
+              a,b=knots[i:i+2];times=[sl for sl,(l,r) in enumerate(zip([0.,.25,.75],[.25,.75,1.])) if a<r and b>l]
+              ix=np.flatnonzero(np.isin(R[:,2],times));side=R[ix,0].astype(int)
+              d0=np.array([ep[i,s]['first'] if Q else 0. for s in (0,1)])
+              h0=np.array([ep[i,s]['second'] if Q else 0. for s in (0,1)])
+              e0=max(ep[i,s]['relative'] for s in (0,1)) if Q else 0.
+              # Radius and both curvature signs are certified separately at every old space-time root.
+              s=R[ix,11];conn=R[ix,14];k=R[ix,15]+1e-12
+              up=lambda z:np.nextafter(z,np.inf)
+              dn=lambda z:np.nextafter(z,-np.inf)
+              df=up(D[ix]+up(2.4500000001*d0[side]));hh=up(H[ix]+up(3.4650000001*h0[side]))
+              c=up(df/s);cov=up(up(hh+up(conn*df))/dn(s*s));pp=up(pos[ix]+up(e0*(length+1e-10)))
+              assert np.all(s>.22) and np.all(conn>=0) and np.all(k<K)
+              def tests(v):
+                  vc=up(v*c);v1=np.maximum(0,dn(1-vc));lhs=up(k+up(v*cov));rhs=dn(dn(K)*dn(v1*v1))
+                  return np.maximum.reduce([up(lhs-rhs),up(vc-1),up(up(v*df)-dn(.008)),up(up(v*pp)-dn(.001))])
+              l=0;r=den
+              while l<r:
+                  m=(l+r+1)//2
+                  if np.all(tests(m/den)<-1e-12):l=m
+                  else:r=m-1
+              data=tests(l/den);j=int(data.argmax());assert data[j]<-1e-12
+              return l,int((tests(1.)< -1e-12).sum()),len(ix),[int(v) for v in R[ix[j],:4]],ceiling(float(data[j]))
+          for i in range(392):
+              p=step(i,False);q=step(i,True) if (i,0) in ep and (i,1) in ep else (0,0,p[2],p[3],0.)
+              rows.append(dict(i=i,t=knots[i:i+2].tolist(),native_step=p[0],polynomial_step=q[0],native_full_roots=p[1],polynomial_full_roots=q[1],roots=p[2],native_worst=p[3:],polynomial_worst=q[3:]))
+          out=dict(den=den,minimum=[min(v[k] for v in rows) for k in ('native_step','polynomial_step')],full_counts=[sum(v[k]==den for v in rows) for k in ('native_step','polynomial_step')],length_upper=ceiling(length+1e-10),rows=rows,curvature=K,support_tube=.3308,original_diameter_upper=3.30655,sources=dict(prior=[sha(f) for f in prior],geometry=[sha(f) for f in sources],time=[sha(f) for f in exact],movie=sha(mat)))
+          z=Path('rootwise-physical-393-safety.json');z.write_text(json.dumps(out,separators=(',',':'))+'\n')
+          print('ROOTWISE_REAL_393_GEOMETRIC_MOTION',out['minimum'],out['full_counts'],sha(z),flush=True)
+          LOCAL
+          python -u root_curv393.py
+          cat > blend393.py <<'REAL'
+          import hashlib,json,math,bisect
+          from fractions import Fraction as F
           from pathlib import Path
-          import numpy as np, ctypes,hashlib,json,os,subprocess,math
-          from functools import lru_cache
+          import numpy as np
           from flint import arb,ctx
-          import native393 as N
-          import fixed_local as S
-          ctx.prec=320
-          ex=N.exact
-          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
-          def nearest(v):
-              z=float(v.mid())
-              assert abs(v-ex(z))<arb(2)**-52*abs(v)+arb(2)**-135
-              return z
-          def basis(x,k,j):
-              a={j:(arb(1),arb(0))}
-              for d in range(1,4):
-                  out={}
-                  for i in range(j-d,j+1):
-                      u=v=arb(0)
-                      for ix,l,h,s in ((i,i,i+d,1),(i+1,i+1,i+d+1,-1)):
-                          if ix not in a or k[h]==k[l]:continue
-                          p,f=a[ix];dd=s/(k[h]-k[l]);z=(x-k[l] if s==1 else k[h]-x)/(k[h]-k[l])
-                          u+=z*p;v+=dd*p+z*f
-                      out[i]=(u,v)
-                  a=out
-              return list(a.values())
-          def cut(x,w,active):
-              if not active:return arb(0),arb(0)
-              u=x/ex(w);return 1-u**3*(10-15*u+6*u*u),-30*u*u*(1-u)**2/ex(w)
-          def hermite(a,b,h):
-              f,p,c=a[0],h*a[1],h*h*a[2]/2
-              e=b[0]-f-p-c;k=h*b[1]-p-2*c;l=h*h*b[2]/2-c
-              return [f,p,c,10*e-4*k+l,-15*e+7*k-2*l,6*e-3*k+l]
-          def powers(z):
-              return [arb(1),z,z*z,z**3,z**4,z**5]
-          def timed(n):
-              u0=[(1-(arb.pi()*i/16).cos())/2 for i in range(17)]
-              w=[];raw=[]
-              for j in range(n+1):
-                  t=(1-(arb.pi()*j/n).cos())/2;raw.append(nearest(t));row=[]
-                  for i,x in enumerate(u0):
-                      v=arb(1)
-                      for k,y in enumerate(u0):
-                          if i!=k:v*=(t-y)/(x-y)
-                      row.append(nearest(v))
-                  w.append(row)
-              return np.array(w),np.array(raw)
-          def trig(n):
-              angles=[arb.pi()*i/(2*n) for i in range(4*n)]
-              c=np.array([nearest(v.cos()) for v in angles]);s=np.array([nearest(v.sin()) for v in angles])
-              ix=np.arange(129)[:,None]*np.arange(n+1)[None,:]%(4*n)
-              return np.ascontiguousarray([c[ix],s[ix],c[ix],-s[ix],c[ix],-s[ix]])
-          def sp(a,b,c):
-              return abs((a+c)*.5)+np.hypot((a-c)*.5,b)
-          def frame(ref,Q):
-              v=ref[:,len(ref[0])//2,:];t=np.stack([v[:3].T,v[3:].T],axis=1)
-              g=t@t.swapaxes(-1,-2);val,U=np.linalg.eigh(g);T=(U/np.sqrt(val)[:,None,:])@U.swapaxes(-1,-2)
-              w=[];m=[]
-              for i,j in ((0,0),(0,1),(1,1)):
-                  A=Q[0,0:17:2].T if i==j else Q[1,2:17:2].T
-                  coef=np.rint(np.linalg.lstsq(A,T[:,i,j],rcond=None)[0]*2**34)/2**34
-                  w.append(A@coef);m.append(np.abs(coef).sum())
-              return np.ascontiguousarray(w),float(np.sqrt(m[0]**2+2*m[1]**2+m[2]**2))*(1+1e-12)+1e-15
-          def grams(v):
-              return np.array([(v[:3]**2).sum(axis=0),(v[:3]*v[3:]).sum(axis=0),(v[3:]**2).sum(axis=0)])
-          def white(v,W):
-              a,b,c=v;u,y,z=W;return a*u*u+2*b*u*y+c*y*y,a*u*y+b*(u*z+y*y)+c*y*z,a*y*y+2*b*y*z+c*z*z
-          def machine():
-              s=r'''
-              #include <math.h>
-              #include <stdlib.h>
-              double price(const double* E,const double* G,const double* W,long nt,long nr,long nq,double* out){
-                const long m=nr*nq,sz=nt*m; double best=-1.;
-                double *H=malloc(sizeof(double)*3*sz);if(!H)return -4.;
-                for(long it=0;it<nt;it++){
-                  double hi=0,positive=-1.,negative=-1.;
-                  for(long r=0;r<nr;r++)for(long q=0;q<nq;q++){
-                    const long k=r*nq+q,j=it*m+k;
-                    double a=-G[k],b=-G[m+k],c=-G[2*m+k];
-                    for(int i=0;i<3;i++){double x=E[i*sz+j],y=E[(3+i)*sz+j];a+=x*x;b+=x*y;c+=y*y;}
-                    const double u=W[q],y=W[nq+q],z=W[2*nq+q];
-                    const double A=a*u*u+2*b*u*y+c*y*y,B=a*u*y+b*(u*z+y*y)+c*y*z,C=a*y*y+2*b*y*z+c*z*z;
-                    const double mid=.5*(A+C),gap=.5*sqrt((A-C)*(A-C)+4*B*B),h=fabs(mid)+gap;
-                    positive=fmax(positive,mid+gap);negative=fmax(negative,-mid+gap);
-                    if(!isfinite(h)){free(H);return -2.;}if(h>hi)hi=h;H[3*j]=A;H[3*j+1]=B;H[3*j+2]=C;
-                  }out[5*it]=hi;out[5*it+1]=negative;out[5*it+2]=positive;if(hi>best)best=hi;
-                }
-                for(long it=0;it<nt;it++){
-                  double ur=0.,ut=0.;
-                  for(long r=0;r<nr;r++)for(long q=0;q<nq;q++){
-                    const double *a=H+3*(it*m+r*nq+q);
-                    const double *b=H+3*(it*m+(nr/2)*nq+q);
-                    const double *d=H+3*((nt/2)*m+r*nq+q);
-                    double x=a[0]-b[0],y=a[1]-b[1],z=a[2]-b[2];
-                    ur=fmax(ur,.5*(fabs(x+z)+sqrt((x-z)*(x-z)+4*y*y)));
-                    x=a[0]-d[0];y=a[1]-d[1];z=a[2]-d[2];
-                    ut=fmax(ut,.5*(fabs(x+z)+sqrt((x-z)*(x-z)+4*y*y)));
-                  }out[5*it+3]=ur;out[5*it+4]=ut;
-                }free(H);return best;
-              }'''
-              Path('price393.c').write_text(s)
-              subprocess.run(['cc','-O3','-march=native','-fno-math-errno','-ffp-contract=off','-shared','-fPIC','price393.c','-lm','-o','price393.so'],check=True)
-              f=ctypes.CDLL('./price393.so').price;f.argtypes=[ctypes.c_void_p]*3+[ctypes.c_long]*3+[ctypes.c_void_p];f.restype=ctypes.c_double;return f
-          def cdot(k,t,s):
-              if s==len(k)-1:s-=1
-              e=(t-k[s])/(k[s+1]-k[s]);return e
-          def words(Craw,n,m):
-              out=np.zeros((len(Craw),n,3,129));j=0
-              for a in range(3):
-                  for k in range(int(a!=2),2*m+1,2):out[:,:,a,k]=Craw[:,j,:];j+=1
-              assert j==Craw.shape[1];return out
-          def rim_data(axis,n,spec):
-              t=np.empty((3,n),dtype=object);t.fill(arb(0))
-              for i,jets in spec:
-                  for l,(a,b) in enumerate(jets):t[l,i]=arb(a)/b
-              return t
-          def per_nodes(dataset,disk,j,l,r,cr):
-              K=S.yk if disk else S.xk;L=ex(l);R=ex(r);h=ex(K[j+1])-ex(K[j])
-              rr=[R if i==0 else (L if i+1==len(cr) else (L+R+(R-L)*u)/2) for i,u in enumerate(cr)]
-              mid=(L+R)/2;first=(l==0.)
-              X=[];X1=[];rad=[];xf=[];rf=[]
-              for x in rr:
-                  z=(x-ex(K[j]))/h;pow=powers(z);X.append([nearest(v) for v in pow])
-                  if not disk:A=pow
-                  elif j:A=[ex(K[j])/mid]+[h*v/mid for v in pow[1:]]
-                  elif first:A=[arb(0)]+pow[:5]
-                  else:A=[arb(0)]+[h*v/mid for v in pow[1:]]
-                  X1.append([nearest(v) for v in A])
-                  u=x/ex(K[-1]) if disk else 2*x/ex(K[-1])-1
-                  t=[arb(1),u]
-                  while len(t)<120:t.append(2*u*t[-1]-t[-2])
-                  rad.append([nearest(v) for v in t])
-                  xf.append(nearest(x/mid) if disk and not first else 1.)
-                  rf.append(nearest(x if first else mid) if disk else 1.)
-              return list(map(np.array,(X,X1,rad,xf,rf))),rr,mid
-          def corrections_shoulder(rr,mid,ks,all_fields,anchors):
-              # Return 393 Fourier coframes on this native radial stripe.
-              ns=len(rr);z=np.zeros((len(anchors),6,ns,129));q=np.arange(129)
-              U=[];V=[]
-              for x in rr:
-                  f,df=cut(x,.24,mid<ex(.24));U.append(list(map(nearest,[df,df*x+f])));V.append(list(map(nearest,[f,f*x])))
-              for a in range(3):
-                  c=anchors[:,0,a,:];d=anchors[:,1,a,:]
-                  z[:,a]=np.array(U)[None,:,0,None]*c[:,None]+np.array(U)[None,:,1,None]*d[:,None]
-                  z[:,3+a]=q*(np.array(V)[None,:,0,None]*c[:,None]+np.array(V)[None,:,1,None]*d[:,None])
-              load=float(np.abs(z).sum(axis=-1).max())
-              for k,C in zip(ks,all_fields):
-                  ik=int(np.searchsorted(k,float(rr[-1].mid()),side='right')-1)
-                  ixs=np.arange(ik-3,ik+1);k=list(map(ex,k))
-                  B=[];Bx=[]
-                  for x in rr:
-                      cb,db=cut(x,.12,mid<ex(.12));b=basis(x,k,ik)
-                      B.append([nearest((1-cb)*a) for a,v in b]);Bx.append([nearest((1-cb)*v-db*a) for a,v in b])
-                  B=np.array(B);Bx=np.array(Bx)
-                  # C[nclock,4,3,129] exact dyed controls on this stripe.
-                  A=C[:,ixs].reshape(len(anchors),4,-1)
-                  v=(B@A).reshape(len(anchors),ns,3,129).transpose(0,2,1,3)
-                  d=(Bx@A).reshape(len(anchors),ns,3,129).transpose(0,2,1,3)
-                  load+=max(float((abs(B)@abs(A)).reshape(len(anchors),ns,3,129).__mul__(q).sum(-1).max()),
-                            float((abs(Bx)@abs(A)).reshape(len(anchors),ns,3,129).sum(-1).max()))
-                  z[:,:3]+=d;z[:,3:]+=q*v
-              assert load<.05,load
-              return z,None
-          
-          def cap_maps(rr,mid,rk,book,RB,ns,Kfields,aff,endpoint):
-              ri=int(np.searchsorted(rk,float(rr[-1].mid()),side='right')-1);width=ex(rk[ri+1])-ex(rk[ri]);zero=(rr[-1]==0)
-              ww=[powers((r-ex(rk[ri]))/width) for r in rr];q=np.arange(129)
-              def sample(a,b,per=False):
-                  co=hermite(a,b,width);f=[];d=[];ang=[]
-                  for r,w in zip(rr,ww):
-                      f.append(nearest(sum(c*y for c,y in zip(co,w))))
-                      d.append(nearest(sum(i*co[i]*w[i-1] for i in range(1,6))/width))
-                      if per:
-                          if zero:
-                              assert ri==0 and co[0]==0
-                              ang.append(nearest(sum(co[i]*w[i-1] for i in range(1,6))/width))
-                          else:ang.append(nearest(sum(c*y for c,y in zip(co,w))/mid))
-                  return f,d,ang
-              count=len(rr);af=RB['affcap']
-              p,dp,_=sample(list(map(ex,af[ri])),list(map(ex,af[ri+1])))
-              p=np.array(p);dp=np.array(dp);assert max(abs(dp))<10000 and max(abs(p))<2
-              zs=np.zeros((len(aff),6,count,129));load=0.
-              for it,(n,store,C) in enumerate(zip(ns,[RB['cap%d'%i] for i in range(3)],Kfields)):
-                  lo=store[ri];hi=store[ri+1];right=(ri+2==len(rk));rim=rim_data(it,n,book['exact_cap_rim'][it]) if right else None
-                  who=np.any(lo!=0,axis=0)|np.any(hi!=0,axis=0)
-                  if right:
-                      for j,_ in book['exact_cap_rim'][it]:who[j]=True
-                  cols=np.flatnonzero(who)
-                  if not len(cols):continue
-                  bb=[];bg=[]
-                  for ix in cols:
-                      end=list(rim[:,ix]) if right else list(map(ex,hi[:,ix]))
-                      f,d,g=sample(list(map(ex,lo[:,ix])),end,True);bb.append(d);bg.append(g)
-                  B=np.asarray(bb).T;G=np.asarray(bg).T;A=C[:,cols].reshape(len(aff),len(cols),-1)
-                  for loc,T,fac in [(0,B,1),(3,G,q)]:
-                      v=(T@A).reshape(len(aff),count,3,129).transpose(0,2,1,3)
-                      zs[:,loc:loc+3]+=v*fac
-                      load+=float(((abs(T)@abs(A)).reshape(len(aff),count,3,129)*fac).sum(-1).max())
-              assert load<.05,load
-              assert np.max(np.abs(aff))<.001
-              # endpoint[t,6,nr,58] contains unsigned native Fourier coframe coefficients.
-              # For nonzero horizontal harmonics its fourth/sixth rows equal m times position divided by the local coordinate scale.
-              radius=np.array([nearest(r if zero else mid) for r in rr]);k=np.arange(58);inv=np.zeros(58);inv[1:]=1/k[1:]
-              for ax in range(2):
-                  z=endpoint[:,3+ax]*(radius[:,None]*inv[None])
-                  zs[:,ax,:,:58]+=aff[:,ax,None,None]*(p[None,:,None]*endpoint[:,ax]+dp[None,:,None]*z)
-                  zs[:,3+ax,:,:58]+=aff[:,ax,None,None]*p[None,:,None]*endpoint[:,3+ax]
-              assert np.abs(zs).sum(-1).max()<.05
-              return zs,None
-          def analytic_degree(l,r,disk):
-              from flint import arb_poly
-              L,R=ex(l),ex(r);size=ex((S.yk if disk else S.xk)[-1])
-              c=(L+R)/(2*size) if disk else (L+R)/size-1
-              d=(R-L)/(2*size) if disk else (R-L)/size
-              n=119 if disk else 59;v=[arb(0) for _ in range(39)];a=arb_poly([c,d]);p=arb_poly([1]);q=a
-              for k in range(2,n+1):
-                  p,q=q,2*a*q-p;t=arb(0)
-                  for j in range(k,0,-1):
-                      t+=abs(q[j])
-                      if j-1<len(v):v[j-1]+=t
-              return next(i for i in range(5,len(v)) if v[i]/50<arb('1e-18'))
-          def body_matrices(P,C,tab,disk,first):
-              X,U,R,XF,_=tab;nr=len(X)
-              full=np.zeros((6,nr,58,141))
-              for off,B in [(0,X),(3,U)]:
-                  modes=P[off:off+3]@B.T
-                  full[off:off+3,:,:26,:27]=modes.transpose(0,3,1,2)
-              v=(C.reshape(-1,120)@R.T).reshape(6,58,114,nr).transpose(0,3,1,2)
-              if disk and not first:v[3:]*=XF[None,:,None,None]
-              full[:,:,:,27:]=v
-              return full
-          def fixed_at(A,T):
-              return (A@T.T).transpose(3,0,1,2)
-          def ar_nodes(H,j,disk,sl):
-              K=S.yk if disk else S.xk;le=ex(K[j]);h=ex(K[j+1])-le
-              p,m=N.physical_coeff(sl,disk,j,h,le);assert m<7.23
-              return p
-          def source_states():
-              st=np.load('../upper/canonical-physical-393.npz');s=np.load('seed/secant-movie-3.npz')
-              kn=st['fine_knots'];old=st['old_knots'];assert len(kn)==393 and np.array_equal(old,kn[::2])
-              ns=[int(s['n']),165,209];ms=[int(s['m']),40,47];compact=[]
-              for a in (s['feedback'].swapaxes(1,2),st['stage1'],st['stage2']):
-                  if len(a)==393:out=a.copy()
-                  else:
-                      out=np.empty((393,)+a.shape[1:]);out[::2]=a
-                      t=(kn[1::2]-old[:-1])/(old[1:]-old[:-1]);out[1::2]=(1-t[:,None,None])*a[:-1]+t[:,None,None]*a[1:]
-                  out[0]=0
-                  compact.append(out)
-              return [words(C,n,m) for C,n,m in zip(compact,ns,ms)],ns,ms
-          def fields(d):
-              return [(a,i,k-i) for k in range(d+1) for a in (0,1) for i in range(k+1)]+[(2,0,0)]
-          
-          def derivatives(x,y,spec):
-              a,i,j=spec
-              if a==2:return 0.,0.
-              f=x if a==0 else y;u=x*x/4;v=y*y/4
-              val=u**i*v**j
-              dx=(val if a==0 else 0.)+(f*i*x*.5*u**(i-1)*v**j if i else 0.)
-              dy=(val if a==1 else 0.)+(f*j*y*.5*u**i*v**(j-1) if j else 0.)
-              return dx,dy
-          
-          def apply_map(obs,c,specs):
-              x,y=obs[:,0],obs[:,1];U,V=obs[:,2:5],obs[:,5:8];z=np.zeros((len(x),5))
-              for val,spec in zip(c,specs):
-                  if not val:continue
-                  a=spec[0]
-                  if a==2:z[:,4]+=val;continue
-                  dx,dy=derivatives(x,y,spec);z[:,2*a]+=val*dx;z[:,2*a+1]+=val*dy
-              def push(p):
-                  return np.column_stack((z[:,0]*p[:,0]+z[:,1]*p[:,1],z[:,2]*p[:,0]+z[:,3]*p[:,1],z[:,4]*p[:,2]))
-              E=push(U);H=push(V)
-              dot=lambda a,b:np.einsum('ij,ij->i',a,b)
-              p=obs[:,8]+2*dot(U,E)+1e-9*dot(E,E)
-              q=obs[:,9]+dot(U,H)+dot(V,E)+1e-9*dot(E,H)
-              r=obs[:,10]+2*dot(V,H)+1e-9*dot(H,H)
-              s=.5*(p+r);d=np.hypot(.5*(p-r),q)
-              return s+d,d-s,.5*np.arctan2(2*q,p-r),E,H
-          
-          def measure(obs,c,specs,meta,level):
-              high,neg,theta,_,_=apply_map(obs,c,specs);e=np.maximum(high,neg);j=int(e.argmax())
-              return [float(e[j]),*map(float,meta[j]),int(1 if high[j]>=neg[j] else -1),float(theta[j]+(0. if high[j]>=neg[j] else np.pi/2)),level]
-          
-          def select(data,meta,c,specs,prior,epochs=17):
-              from scipy.optimize import linprog
-              best=c.copy();record=[];held=[];ids=[];angles=[];signs=[]
-              old=measure(data,c,specs,meta,0)[0];bestval=old
-              def add(n,theta,sign):
-                  ntop=min(36,len(n));k=list(np.argpartition(n,-ntop)[-ntop:])
-                  # Add the highest directional tension of each material subregion to avoid duplicate near-maximal rows only.
-                  group=meta[:,0].astype(int)*44+np.minimum(10,(meta[:,1]*3).astype(int))*4+np.minimum(3,(meta[:,2]*8/np.pi).astype(int))
-                  for g in np.unique(group):
-                      ix=np.flatnonzero(group==g);k.append(ix[n[ix].argmax()])
-                  k=np.unique(k);ids.extend(k.tolist());angles.extend(theta[k].tolist());signs.extend([sign]*len(k))
-              for t in range(epochs):
-                  high,neg,th,E,H=apply_map(data,c,specs);add(high,th,1.);add(neg,th+np.pi/2,-1.)
-                  I=np.array(ids);sn=np.sin(angles);cs=np.cos(angles);sg=np.array(signs)
-                  o=data[I];V=cs[:,None]*o[:,2:5]+sn[:,None]*o[:,5:8];dv=cs[:,None]*E[I]+sn[:,None]*H[I];present=V+dv*1e-9
-                  area=o[:,8]*(cs*cs)+2*o[:,9]*cs*sn+o[:,10]*(sn*sn)+2*(V*dv).sum(axis=1)+(dv*dv).sum(axis=1)*1e-9
-                  cols=[]
-                  for f in specs:
-                      a=f[0]
-                      if a==2:m=V[:,2]
-                      else:
-                          fx,fy=derivatives(o[:,0],o[:,1],f);m=fx*V[:,0]+fy*V[:,1]
-                      cols.append(2*present[:,a]*m*sg)
-                  A=np.column_stack(cols);b=A@c-sg*area
-                  lp=linprog([0.]*len(c)+[1.],A_ub=np.column_stack((A,-np.ones(len(A)))),b_ub=b,bounds=[(-48.,48.)]*len(c)+[(0,None)],method='highs')
-                  assert lp.success,lp.message
-                  trial=lp.x[:-1];price=measure(data,trial,specs,meta,0)[0]
-                  if price<bestval:best=trial.copy();bestval=price
-                  record.append([t,price,lp.fun,len(I)])
-                  c=trial
-                  if t>6 and price<lp.fun+1.e-5:break
-              quant=np.rint(best*(2**55/1e9)).astype(np.int64)
-              result=quant.astype(float)*(1e9/2**55)
-              return result,quant,record
-          
-          def reach_scale(c,specs):
-              # Bounds hold on the entire ball of radius 1.81. The reference R2151 movie is within the ball by R2371 plus .001.
-              a=h=0.
-              for weight,(axis,i,j) in zip(c,specs):
-                  n=1+2*(i+j);z=abs(weight)*1e-9
-                  a+=z*n*.906**(n-1)
-                  h+=z*n*(n-1)*.5*.906**max(0,n-2)
-              a=a*(1+1e-12)+1e-16;h=h*(1+1e-12)+1e-16
-              low=0;hi=2**24
-              while low<hi:
-                  m=(low+hi+1)//2;v=m/2**24;reach=(1-v*a)**2/((1+v*a)*3.02424+v*h)
-                  if reach>.330655000001:low=m
+          ctx.prec=224
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          def verified(path,hash):
+              p=Path(path);assert sha(p)==hash
+              return json.loads(p.read_text())
+          def up(v):return math.nextafter(float(v),math.inf)
+          def down(v):return math.nextafter(float(v),-math.inf)
+          D=F('4.33733415');B=F('2.6171193955');T=F('2.58');EPS=F(18,2**40);N=3840;PPB=10**9
+          doc=verified('hard/actual-early-common-clock-contact.json','a6deb0187aaae31262b74a08190551e6757c8f846b85e58a249718ef0ab028fa');assert F(doc['best'][0])>B
+          st=verified('signed/finite-physical-maximum-clearance.json','af29f9cef1ec5b2b97d8db0b7cc91a3e7f3e272570455e6062296aedd089d4b7')
+          cover=verified('cover/global-peak-clock-cover.json','7c5fe8f1305b066c246b85d4c347b66992e7ddfd95d13f1808a49142492bd6ad')['slabs']
+          original=verified('scale/global-signed-scale.json','bf0a03c17a8158060fce338ee1b17936f56a5475ca6ac6af8639ea9fcb4ace84')['rows']
+          movie=Path('movie/canonical-physical-393.npz');assert sha(movie)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+          kn=np.load(movie)['fine_knots'];A=st['squared_scale_nodes'];pad=st['angular_denominator']//N
+          nodes=[k for k,v in A];values=[v for k,v in A]
+          def at(k):
+              if k==nodes[-1]:return values[-1]
+              j=bisect.bisect_right(nodes,k)-1
+              return values[j]+F(k-nodes[j],nodes[j+1]-nodes[j])*(values[j+1]-values[j])
+          def clip(z,m):return (max(-m,z[0]),min(m,z[1]))
+          def price(z,lo,hi):return max(PPB-lo*(PPB+z[0]),hi*(PPB+z[1])-PPB)
+          drift=400*arb('4.33733415')*arb.pi()/(N*pad)
+          eps=arb(18)/2**40
+          assert eps*(1-arb('4.33733415e-9'))*10**9>arb('.0163709') and arb('2.58')+drift+eps*(1+arb('4.33733415e-9'))*10**9<arb('2.6171193955')-arb('.0163709')
+          delta=F('.0163709');signed_small=[[],[]];scale_boxes=[[],[]];us=[];ls=[];p0=[];p1=[]
+          for sl in range(3):
+              ta,tb=[arb(0),arb(1)/4,arb(3)/4,arb(1)][sl:sl+2];ct=[ta+(tb-ta)*(1-(arb.pi()*i/N).cos())/2 for i in range(N+1)]
+              caps=[[any(a<=j<b for a,b in cover[sl]['bands'][sg]['integers']) for j in range(192)] for sg in (0,1)]
+              dark=st['slabs'][sl]['remaining']
+              for ix in range(N):
+                  j=sl*N+ix;k=(j*pad,(j+1)*pad);start,end=map(lambda x:bisect.bisect_left(nodes,x),k)
+                  ts=[at(k[0]),at(k[1])]+values[start:end]
+                  lower,upper=1+EPS*min(ts),1+EPS*max(ts);sig=[F(original[sl]['lo'][ix//3])*PPB,F(original[sl]['hi'][ix//3])*PPB]
+                  if not caps[0][ix//20]:sig[0]=max(sig[0],-T)
+                  if not caps[1][ix//20]:sig[1]=min(sig[1],T)
+                  absolute=price(clip(sig,D),lower,upper)
+                  # The clipped scale bound is (1+EPS)-Lipschitz in the unknown original extremum.
+                  relative=price(clip(sig,B),lower,upper)+EPS*(D-B)
+                  isdark=any(a<=ix<b for a,b in dark)
+                  def each(z,lo,hi):return [PPB-lo*(PPB+z[0]),hi*(PPB+z[1])-PPB]
+                  sr=each(clip(sig,B),lower,upper);sa=each(clip(sig,D),lower,upper)
+                  p1.append(min(absolute,D-(0 if isdark else delta)))
+                  p0.append(min(absolute,relative,B-(0 if isdark else delta)))
+                  scale_boxes[0].append((lower,upper))
+                  signed_small[0].append([min(p0[-1],v+EPS*(D-B)) for v in sr]+[min(p1[-1],v) for v in sa])
+                  ls.append(down(ct[ix].lower()));us.append(up(ct[ix+1].upper()))
+          op=verified('optimal/common-node-global-scale.json','77b75d8d93fb60239eabc008499843aa3dcc7e3d1df3926c02ac04bf394482d3');Dopt=op['D'];Opt=op['scale_numerators'];eps2=max(abs(F(w,Dopt)) for w in Opt)
+          assert len(Opt)==3*N+1 and len(op['prices'])==3*N
+          v0=[];v1=[]
+          for sl in range(3):
+              caps=[[any(a<=j<b for a,b in cover[sl]['bands'][sg]['integers']) for j in range(192)] for sg in (0,1)]
+              for ix in range(N):
+                  j=sl*N+ix;lo=1+F(min(Opt[j:j+2]),Dopt);hi=1+F(max(Opt[j:j+2]),Dopt)
+                  sig=[F(original[sl]['lo'][ix//3])*PPB,F(original[sl]['hi'][ix//3])*PPB]
+                  if not caps[0][ix//20]:sig[0]=max(sig[0],-T)
+                  if not caps[1][ix//20]:sig[1]=min(sig[1],T)
+                  ab=F(op['prices'][j]);v1.append(ab);v0.append(min(ab,price(clip(sig,B),lo,hi)+eps2*(D-B)))
+                  sr=each(clip(sig,B),lo,hi);sa=each(clip(sig,D),lo,hi)
+                  scale_boxes[1].append((lo,hi))
+                  signed_small[1].append([min(v0[-1],v+eps2*(D-B)) for v in sr]+[min(v1[-1],v) for v in sa])
+          signed_old=[[],[]];alpha_boxes=[[],[]]
+          c0=[];c1=[];opt0=[];opt1=[]
+          for a,b in zip(kn,kn[1:]):
+              i=bisect.bisect_left(us,float(a));j=bisect.bisect_right(ls,float(b));assert i<j
+              for dd,rows in zip(alpha_boxes,scale_boxes):dd.append((min(v[0] for v in rows[i:j]),max(v[1] for v in rows[i:j])))
+              for ds,rows in zip(signed_old,signed_small):ds.append([max(v[h] for v in rows[i:j]) for h in range(4)])
+              c0.append(max(p0[i:j]));c1.append(max(p1[i:j]));opt0.append(max(v0[i:j]));opt1.append(max(v1[i:j]))
+          clips=sorted(Path('near').rglob('physical-393-near-*.json'))
+          if Path('far').is_dir():clips+=sorted(Path('far').rglob('physical-393-far-*.json'))
+          assert len(clips) in (32,64)
+          C=[json.loads(f.read_text()) for f in clips];assert len({c['common'] for c in C})==1
+          H={};J={};polysigned={}
+          for scope in ('near','far'):
+              group=[z for z,f in zip(C,clips) if ('-'+scope+'-') in f.name]
+              if not group:continue
+              assert len(group)==32 and len({tuple(v['tracked']) for v in group})==1
+              for s in (0,1):
+                  g=[z for z in group if z['chart']==s]
+                  assert len(g)==16 and {v['i'] for z in g for v in z['rows']}==set(range(g[0]['total']))
+              for v in group:
+                  for r in v['rows']:
+                      for i,sgn in zip(v['tracked'],r['signed']):polysigned[i]=[max(a,F(b)) for a,b in zip(polysigned.get(i,[F(0),F(0)]),sgn)]
+                      for i,h in zip(v['tracked'],r['prices']):
+                          H[i]=max(H.get(i,F(0)),F(h));J[i]=max(J.get(i,F(0)),F(r['update_relative_first']))
+          Gp=Path('geometry/393-true-native-common-geometry.json');geometry=json.loads(Gp.read_text());maxeps=max(EPS,eps2);smax=F(*geometry['scale'])*(1-maxeps)
+          reach=(1-maxeps)*min(F('.3308'),1/F('3.02424'));assert reach>F('.330655')
+          errs={}
+          pc=next(Path('coarse').rglob('whole393-true-differential.json'));coarse=json.loads(pc.read_text())
+          for v in coarse['rows']:errs[v['i']]=F(v['e'])
+          sg=sorted(Path('signedtime').rglob('physical-time-remainder-*.json'))
+          assert len(sg)==2
+          assert {sha(f) for f in sg}=={'b268e9df6349bb9176f8e56dd95e82a3d5ae37656c47bdac0177b48b92a40dcd','4b2bdefd03bc545531a7c0b9fc6fad3bea205ac0548a07a6cd5cac4876d45fa4'}
+          ep={};signed_by_chart={}
+          for s in sg:
+              z=json.loads(s.read_text());assert z['source']['native393-basis.npz']
+              for a in z['rows']:
+                  ep.setdefault(a['i'],[]).append(F(a['relative']));signed_by_chart[a['i'],z['part']%2]=a
+          assert set(errs)==set(range(392)) and set(H)<=set(ep) and all(len(a)==2 for a in ep.values())
+          E={k:min(errs[k],max(ep[k])) for k in ep}
+          # True clock plus the same frozen correction avoids any second-spatial-derivative charge from time interpolation.
+          priceP={i:H[i]+PPB*E[i]*(2*(1+H[i]/PPB)+E[i]) for i in H}
+          cov={i:PPB*(J[i]+maxeps*(1+D/PPB))**2 for i in H}
+          upper={i:priceP[i]+cov[i] for i in H}
+          unit=2**34
+          def opt(j):
+              if j in (0,392) or j-1 not in H or j not in H:return 0
+              left,right=j-1,j;maxnum=int(smax*unit)
+              slope=[upper[k]-c0[k] for k in (left,right)]
+              choices={0,maxnum}
+              if slope[0]!=slope[1]:
+                  v=(c0[right]-c0[left])/(slope[0]-slope[1]);u=math.floor(v*unit)
+                  choices|={max(0,min(maxnum,w)) for w in (u,u+1)}
+              return min(choices,key=lambda n:(max(c0[k]+F(n,unit)*sl for k,sl in zip((left,right),slope)),n))
+          weights=[opt(i) for i in range(393)]
+          def segment(i,old):
+              if i not in H:
+                  assert max(weights[i:i+2])==0;return old
+              l,r=sorted(F(w,unit) for w in weights[i:i+2]);choices=[l,r];b=priceP[i]-old+cov[i]
+              if cov[i]:choices.append(max(l,min(r,b/(2*cov[i]))))
+              return max(old+s*(b-s*cov[i]) for s in choices)
+          rel=[segment(i,c0[i]) for i in range(392)];ab=[segment(i,c1[i]) for i in range(392)]
+          out=dict(guaranteed_new_absolute_upper_ppb=up(max(ab)),guaranteed_whole_decrease_ppb=down(B-max(rel)),old_strict_floor_ppb=down(B),reach_lower=down(reach),diameter_upper=3.30655)
+          out.update(dict(weights=weights,denominator=unit,old_squared_scale_epsilon=[18,2**40],all392_absolute=[up(v) for v in ab],all392_relative=[up(v) for v in rel],new_shape_scale=[smax.numerator,smax.denominator],direct_maximum=max(map(up,H.values())),native_plus_field_maximum=max(map(up,priceP.values())),max_update_covariance_ppb=max(map(up,cov.values())),worst=list(sorted(range(392),key=lambda i:rel[i],reverse=True)[:8]),inputs=[sha(f) for f in clips+sg+[pc,Gp]],geometry=geometry))
+          from itertools import combinations
+          pair=PPB*((eps2+EPS)*(1+D/PPB))**2
+          def lines(j,kind):
+              q=[]
+              for k in (j-1,j):
+                  if not 0<=k<392:continue
+                  for old,new,off in ((c0[k],opt0[k],kind[0]),(c1[k],opt1[k],kind[1])):
+                      if off is None:continue
+                      q.append((old+off,new-old,(upper.get(k,old)-old)))
+              return q
+          def choose3(j,kind):
+              S=(int(min(capsafe[j-1],capsafe[j])*unit) if j not in (0,392) and j-1 in H and j in H else 0)
+              cap=F(S,unit);planes=lines(j,kind)
+              # Coordinates b and s weight the optimized scalar sphere and the true corrected sphere.
+              # Every exact epigraph minimum is at a feasible vertex from domain faces and equal-price lines.
+              eq=[(1,0,0),(0,1,0),(0,1,cap),(1,1,1)]
+              for a,d in combinations(planes,2):eq.append((a[1]-d[1],a[2]-d[2],d[0]-a[0]))
+              pairs={(0,0),(unit,0),(0,S),(unit-S,S)}
+              for (a,b,c),(d,e,f) in combinations(eq,2):
+                  den=a*e-b*d
+                  if not den:continue
+                  u=F(c*e-b*f,den);v=F(a*f-c*d,den)
+                  if u<0 or v<0 or v>cap or u+v>1:continue
+                  uu=math.floor(u*unit);vv=math.floor(v*unit)
+                  for k in (uu,uu+1):
+                      for h in (vv,vv+1):
+                          if k>=0 and 0<=h<=S and k+h<=unit:pairs.add((k,h))
+              return min(pairs,key=lambda p:(max(z[0]+(p[0]*z[1]+p[1]*z[2])/unit for z in planes),p[1],p[0]))
+          def bound3(i,wt,old,extra):
+              ww=wt[i:i+2]
+              def cost(u):
+                  b,s=[(ww[0][h]+(ww[1][h]-ww[0][h])*u)/unit for h in (0,1)];a=1-s-b
+                  return a*old+b*extra+s*priceP.get(i,0)+s*(1-s)*cov.get(i,0)+a*b*pair
+              p,q,r=[cost(F(v,2)) for v in (0,1,2)];aa=2*(r-2*q+p);bb=r-p-aa
+              if aa<0:
+                  h=-bb/(2*aa)
+                  if 0<h<1:return max(p,r,cost(h))
+              return max(p,r)
+          capsafe={i:smax for i in H};vv=[]
+          for label,kind in [('absolute',(None,F(0))),('relative',(F(0),None)),('balanced',(F(0),F(0))),('tilted',(F(0),F('-.03')))]:
+              wt=[choose3(j,kind) for j in range(393)];assert all(s<=int(smax*unit) for b,s in wt) and wt[0][1]==wt[-1][1]==0
+              a=[bound3(k,wt,c1[k],opt1[k]) for k in range(392)];rr=[bound3(k,wt,c0[k],opt0[k]) for k in range(392)]
+              vv.append(dict(choice=label,weights=wt,absolute_upper_ppb=up(max(a)),decrease_ppb=down(B-max(rr)),worst_absolute=int(max(range(392),key=lambda k:a[k])),worst_relative=int(max(range(392),key=lambda k:rr[k]))))
+          out['two_scales_and_actual_field']=vv;out['second_scale_source']='77b75d8d93fb60239eabc008499843aa3dcc7e3d1df3926c02ac04bf394482d3';out['scalar_pair_covariance_ppb']=up(pair)
+          print('THREE_POSITION_ENTIRE_WORLD_PRICES',[(v['choice'],v['absolute_upper_ppb'],v['decrease_ppb']) for v in vv],flush=True)
+          gsrc=sorted(Path('geocells').rglob('geometric393-*.json'));assert len(gsrc)==8
+          assert sorted(sha(p) for p in gsrc)==sorted(geometry['source'])
+          cells=[[v for p in gsrc for z in [json.loads(p.read_text())] if z['disk']==side for v in z['records']] for side in (0,1)]
+          native=verified('connection/whole-time-true-field-step.json','ad4fae4f07a66f0b3a8018adae9736086b7870f133eee5a3c75acb729689e939')['native_cells']
+          length=F('1.555')*(max(F(v['r'][1]) for v in cells[0])+F('3.142'))+F('3.085')*max(F(v['r'][1]) for v in cells[1])
+          # Walk first on the waist from the common marked longitude, then along the material meridian.
+          # Translating F_poly-F to vanish at this point preserves the Gram, the spatial Hessian and curvature.
+          sides=[]
+          for d,ss in enumerate(cells):
+              sides.append(dict(maxB=max(map(F,native[d])),maxcov=max(F(v['max_covariant_hessian']) for v in ss),maxc=max(F(v['max_relative_first']) for v in ss),maxp=max(F(v['max_position']) for v in ss),maxf=max(F(v['max_flat_first']) for v in ss)))
+          sqcap={}
+          for i in H:
+              geomlim=[]
+              for sd,sig in enumerate((F('.22777'),F('.86250'))):
+                  rr=signed_by_chart[i,sd];z=sides[sd];f=F('2.45')*F(rr['first']);h=F('3.465')*F(rr['second']);c=f/sig
+                  geomlim.append((z['maxc']+c,z['maxcov']+(h+c*z['maxB'])/sig**2,z['maxp']+E[i]*length,z['maxf']+f))
+              lo=0;hi=2**28
+              while lo<hi:
+                  m=(lo+hi+1)//2;s=F(m,2**28)
+                  if all(s*c<1 and F('3.0229')+s*h<F('3.02424')*(1-s*c)**2 and s*p<F('.001') and s*f<F('.008') for c,h,p,f in geomlim):lo=m
                   else:hi=m-1
-              return low/2**24,[a,h]
-          
-          def run():
-              global Cnative
-              dataset=Path('../compiled');book=json.loads((dataset/'native393-book.json').read_text());assert all(sha(dataset/p)==d for p,d in book['sha'].items())
-              assert sha('../upper/canonical-physical-393.npz')==book['controls'] and sha('seed/secant-movie-3.npz')==book['seed']
-              fields0,ns,ms=source_states();data=dict(np.load(dataset/'native393-basis.npz'));anc=np.load(dataset/'native393-anchor.npz')
-              idx=int(os.environ['SECTION']);ids=np.arange(idx-1,idx+2);F=[v[ids].copy() for v in fields0];del fields0
-              aff=anc['aff'][ids];anchor=anc['waist'][ids];rk=data['cap_knots'];ck=[data['sk%d'%i] for i in range(3)];kn=data['time'];slabs=data['slab'];K0=np.zeros(141);K0[[26,27,44]]=1.
-              zbook=Path('../algebraic/physical-algebraic-393.json');zfile=zbook.with_suffix('.npz');assert sha(zfile)==json.loads(zbook.read_text())['weights'];src=np.load(zfile)['weights']
-              assert src.shape==(392,17,141) and len(set(slabs[idx-1:idx+1]))==1;sl=int(slabs[idx])
-              NQ=176;qc=trig(NQ);W,rom=timed(6);take=[0,2,3,4,6]
-              times=[];clock=[];pseq=[];fracs=[]
-              end=np.array([src[j,0] for j in ids])
-              for sr,it in enumerate([idx-1,idx]):
-                  for ix in take[int(sr>0):]:
-                      u=float(rom[ix]);times.append(float((1-u)*kn[it]+u*kn[it+1]));clock.append(W[ix]@src[it]);pseq.append(sr);fracs.append(u)
-              assert len(times)==9 and times[4]==kn[idx];clock=np.array(clock)
-              store=[[] for j in range(9)];metas=[];fits=[];tests=[]
-              radnodes=[arb(1),arb('.63'),arb('.28'),arb(0),-arb('.41'),-arb('.77'),-arb(1)]
-              Fspec=np.load(dataset/'native393-spectra.npz')['C']
-              for disk in (0,1):
-                  Cnative=Fspec[disk];native=S.yk if disk else S.xk;cut=rk if disk else np.unique(np.r_[S.xk,*[k[(k>=0)&(k<=S.X)] for k in ck],.12,.24])
-                  @lru_cache(maxsize=6)
-                  def physical(j,s):return ar_nodes(None,j,disk,s)
-                  for i in range(len(cut)-1):
-                      l,r=map(float,cut[i:i+2]);jm=int(np.clip(np.searchsorted(native,l,side='right')-1,0,len(native)-2))
-                      tab,rr,mid=per_nodes(data,disk,jm,l,r,radnodes);A=body_matrices(physical(jm,sl),Cnative,tab,disk,l==0)
-                      first=body_matrices(physical(jm,0),Cnative,tab,disk,l==0) if sl else A
-                      ref=(first@K0)@qc[:,:58];U,V=ref[:3],ref[3:];a=np.sqrt((U*U).sum(axis=0));c=(U*V).sum(axis=0)/a**2;b=np.sqrt(((V-U*c)**2).sum(axis=0))
-                      assert min(a.min(),b.min())>1e-5
-                      X=U/a;Z=(V-U*c)/b
-                      ep=fixed_at(A,end)
-                      if disk:C,_=cap_maps(rr,mid,rk,book,data,ns,F,aff,ep)
-                      else:C,_=corrections_shoulder(rr,mid,ck,F,anchor)
-                      v=fixed_at(A,clock);count=len(rr);Q=np.arange(NQ+1)*np.pi/(2*NQ)
-                      radii=np.array([float(x.mid()) for x in rr]);R,Y=np.meshgrid(radii,Q,indexing='ij')
-                      rr2=np.broadcast_to(np.arange(count)[:,None],R.shape);qa=np.broadcast_to(np.arange(NQ+1)[None,:],R.shape)
-                      fits.append((np.isin(rr2,[0,3,6])&(qa%2==0)).ravel());tests.append((np.isin(rr2,[0,1,2,4,5,6])&((qa%2==1)|(qa==0)|(qa==NQ))).ravel())
-                      metas.append(np.column_stack((np.full(R.size,disk),R.ravel(),Y.ravel())))
-                      inv=np.zeros(129);inv[1:]=1/np.arange(1,129);radius=(radii if l==0 else np.full(count,float(mid.mid()))) if disk else np.ones(count)
-                      for jt,(sr,fv) in enumerate(zip(pseq,fracs)):
-                          co=(1-fv)*C[sr]+fv*C[sr+1];co[:,:,:58]+=v[jt]
-                          raw=co@qc;uu=raw[:3]/a;vv=(raw[3:]-raw[:3]*c)/b
-                          px=(co[3]*(radius[:,None]*inv[None]))@qc[0];py=(co[4]*(radius[:,None]*inv[None]))@qc[1]
-                          assert np.max(px*px+py*py)<1.81**2
-                          ra=((uu-X)*(uu+X)).sum(axis=0)*1e9;rb=((uu-X)*vv+X*(vv-Z)).sum(axis=0)*1e9;rc=((vv-Z)*(vv+Z)).sum(axis=0)*1e9
-                          store[jt].append(np.stack((px,py,*uu,*vv,ra,rb,rc),axis=-1).reshape(-1,11))
-              meta=np.concatenate(metas);train=np.concatenate(fits);held=np.concatenate(tests);S0=[np.concatenate(v) for v in store];del store
-              center=S0[4];c=None;previous=[];records=[];saved={}
-              for d in (0,1,2,3):
-                  fs=fields(d)
-                  start=np.zeros(len(fs)) if c is None else np.array([c[previous.index(f)] if f in previous else 0. for f in fs])
-                  c,quant,hist=select(center[train],meta[train],start,fs,previous)
-                  previous=fs;sc,geometry=reach_scale(c,fs)
-                  weights=np.array([0.,.25,.5,.75,1.,.75,.5,.25,0.])
-                  rows=[]
-                  for it,scale in enumerate(weights):
-                      val=S0[it];entry=dict(clock=times[it],old=measure(val[held],np.zeros_like(c),fs,meta[held],d),train=measure(val[train],scale*c,fs,meta[train],d),held=measure(val[held],scale*c,fs,meta[held],d),safe=measure(val[held],sc*scale*c,fs,meta[held],d))
-                      rows.append(entry)
-                  records.append(dict(degree=2*d+1,terms=fs,center_gain=quant.tolist(),safe_scale=sc,radius=geometry,rows=rows,lp=hist))
-                  print('WHOLE_REAL_WORLD_POLYNOMIAL',idx,2*d+1,rows[4],max(r['held'][0] for r in rows),sc,flush=True)
-              p=Path('closed-polynomial-%d.json'%idx);p.write_text(json.dumps(dict(index=idx,times=times,denominator=2**55,records=records,canonical=book['controls'],sample_counts=[int(train.sum()),int(held.sum())]),separators=(',',':'))+'\n')
-              print('TRUE_HORIZONTAL_WORLD_FIT',idx,[(r['degree'],r['rows'][4]['held'][0],r['rows'][4]['safe'][0]) for r in records],sha(p))
-          if __name__=='__main__':run()
-          ENTIRE
-          python -u price393.py &
-          child=$!
-          while kill -0 "$child" 2>/dev/null; do
-            for j in $(seq 1 250); do
-              if ! kill -0 "$child" 2>/dev/null; then break; fi
-              sleep 9
-            done
-            if kill -0 "$child" 2>/dev/null; then
-              (
-                cd "$RUNNER_TEMP/readout-repo"
-                until git pull --rebase origin main; do sleep 10; done
-                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
-                echo "READ_HEAD $(git rev-parse origin/main)"
-              )
-            fi
-          done
-          wait "$child"
+              sqcap[i]=(1-maxeps)*F(lo,2**28)
+          pp=priceP.copy();cc=cov.copy();sbase={k:smax for k in H}
+          cq={i:PPB*(J[i]+E[i]+maxeps*(1+D/PPB))**2 for i in H}
+          roots=verified('rootwise-physical-393-safety.json',sha(Path('rootwise-physical-393-safety.json')))
+          assert len(roots['rows'])==392 and [a['i'] for a in roots['rows']]==list(range(392))
+          for i in H:
+              rt=roots['rows'][i];sbase[i]=max(sbase[i],(1-maxeps)*F(rt['native_step'],roots['den']))
+              sqcap[i]=max(sqcap[i],(1-maxeps)*F(rt['polynomial_step'],roots['den']))
+          out['rootwise_geometry_source']=sha(Path('rootwise-physical-393-safety.json'))
+          def solve_variant(label,mask):
+              for i in H:
+                  priceP[i]=H[i] if i in mask else pp[i];cov[i]=cq[i] if i in mask else cc[i]
+                  capsafe[i]=sqcap[i] if i in mask else sbase[i];upper[i]=priceP[i]+cov[i]
+              res=[]
+              for tag,kind in [('absolute',(None,F(0))),('relative',(F(0),None)),('balanced',(F(0),F(0)))]:
+                  wt=[choose3(j,kind) for j in range(393)]
+                  a=[bound3(k,wt,c1[k],opt1[k]) for k in range(392)];rr=[bound3(k,wt,c0[k],opt0[k]) for k in range(392)]
+                  res.append(dict(choice=tag,weights=wt,absolute_upper_ppb=up(max(a)),decrease_ppb=down(B-max(rr)),worst_absolute=int(max(range(392),key=lambda k:a[k])),worst_relative=int(max(range(392),key=lambda k:rr[k]))))
+              print('POLYNOMIAL_OR_TRUE_WHOLE_SPHERES',label,[(v['absolute_upper_ppb'],v['decrease_ppb']) for v in res],flush=True)
+              return dict(polynomial_intervals=sorted(mask),results=res)
+          adaptive={i for i in H if sqcap[i]*max(F(0),min(c0[i],opt0[i])-H[i]-cq[i])>=sbase[i]*max(F(0),min(c0[i],opt0[i])-pp[i]-cc[i])}
+          out['spatially_exact_join_at_every_clock']={key:solve_variant(key,g) for key,g in [('all_polynomial',set(H)),('adaptive',adaptive)]}
+          out['polynomial_safety_steps']={k:[v.numerator,v.denominator] for k,v in sqcap.items()};out['length_upper']=up(length);out['second_derivative_sources']=[sha(f) for f in gsrc]
+          # The covariance of a convex combination of actual tangent frames is negative semidefinite.
+          # Its norm prices only contraction. One additional common squared similarity is chosen at each true knot.
+          stepden=2**30;deltaunit=2**55;lim=F(8);pairs=range(65)
+          def signed_run(baseline,mask,criterion):
+              sc=signed_old[baseline];safe={i:(sqcap[i] if i in mask else sbase[i]) for i in H}
+              hh={i:[v+(0 if i in mask else pp[i]-H[i]) for v in polysigned[i]] for i in H}
+              jj={i:(cq[i] if i in mask else cc[i]) for i in H}
+              slopes=[(0,1)] if criterion=='relative' else ([(2,3)] if criterion=='absolute' else [(0,1),(2,3)])
+              def values(i,s,side,off):
+                  u=sc[i][off+side]
+                  if not s:return u
+                  h=hh[i][side];return (1-s)*u+s*h+(s*(1-s)*jj[i] if side==0 else 0)
+              def choose(j):
+                  if j in (0,392):return (0,0)
+                  ix=(j-1,j);maxs=int(min(safe.get(k,F(0)) for k in ix)*stepden)
+                  best=None
+                  for n in sorted({v*maxs//64 for v in pairs}):
+                      s=F(n,stepden);neg=max(values(i,s,0,a) for i in ix for a,_ in slopes);pos=max(values(i,s,1,a) for i in ix for a,_ in slopes)
+                      d=max(-lim,min(lim,(neg-pos)/2));k=round(d*deltaunit/PPB);d=F(k*PPB,deltaunit)
+                      # The exact quadratic check below prices every point between knots.
+                      val=max(neg-d,pos+d);c=(val,n,abs(k),k)
+                      if best is None or c<best:best=c
+                  return (best[1],best[3])
+              wt=[choose(i) for i in range(393)]
+              def bound(i,off):
+                  vv=wt[i:i+2];ss=[F(v[0],stepden) for v in vv];ds=[F(v[1],deltaunit) for v in vv]
+                  assert max(ss)<=safe.get(i,0) and max(map(abs,ds))<=F(9,PPB)
+                  def point(t,side):
+                      s=ss[0]+t*(ss[1]-ss[0]);d=ds[0]+t*(ds[1]-ds[0])
+                      return values(i,s,side,off)+(PPB*d if side else -PPB*d)
+                  out=[]
+                  for side in (0,1):
+                      p,q,r=[point(F(a,2),side) for a in range(3)];m=max(p,r)
+                      b=2*(r-2*q+p);a=r-p-b
+                      if b<0 and 0<-a/(2*b)<1:m=max(m,point(-a/(2*b),side))
+                      out.append(m)
+                  # The signed correction after applying 1+d is d times the true already blended residual.
+                  # Relative certificates compare with the fixed unknown M; the true absolute norm in this product suffices.
+                  delt=max(map(abs,ds));oldnorm=max(sc[i][2:]);newnorm=max(hh.get(i,[F(0),F(0)]))
+                  norm=max(oldnorm,newnorm) + (jj.get(i,F(0))/4 if any(ss) else F(0))
+                  return max(out)+delt*norm
+              ab=[bound(i,2) for i in range(392)];rr=[bound(i,0) for i in range(392)]
+              return dict(absolute=up(max(ab)),decrease=down(B-max(rr)),worst_absolute=int(np.argmax(ab)),worst_relative=int(np.argmax(rr)),weights=wt,baseline=baseline,criterion=criterion,polynomial_intervals=sorted(mask))
+          runs=[]
+          for src in (0,1):
+              for key,mask in [('polynomial',set(H)),('native',set()),('adaptive',adaptive)]:
+                  for objective in ('relative','absolute'):
+                      runs.append(signed_run(src,mask,objective))
+          out['signed_scale_after_physical_step']=dict(records=runs,step_denominator=stepden,squared_scale_denominator=deltaunit,reach_lower=down((1-F(9,PPB))*reach),signed_price_sources=[sha(x) for x in clips])
+          assert (1-F(9,PPB))*reach>F('.330655')
+          print('SIGNED_SCALE_AFTER_TRUE_POSITION',[(r['baseline'],r['criterion'],r['absolute'],r['decrease']) for r in runs],flush=True)
+          f=Path('whole-time-genuine-393-position-descent.json');f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+          print('TRUE_ENTIRE_393_POSITION_STEP',out['guaranteed_whole_decrease_ppb'],out['guaranteed_new_absolute_upper_ppb'],out['native_plus_field_maximum'],out['max_update_covariance_ppb'],out['new_shape_scale'],out['worst'],sha(f),flush=True)
+          REAL
+          python -u blend393.py
       - uses: actions/upload-artifact@v4
         with:
-          name: complete-393-nonlinear-world-polynomial-${{ matrix.part }}
+          name: early-supported-all-time-393-position
           path: |
-            ${{ runner.temp }}/data/closed-polynomial-*.json
-            ${{ runner.temp }}/data/price393.py
+            whole-time-genuine-393-position-descent.json
+            blend393.py
+            root_curv393.py
+            rootwise-physical-393-safety.json
