@@ -2,11 +2,11 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2203,
-      "source": "notes/2026-12-12-geometric-weight-interpolation-for-the-native-slopes-and-removal-of-exterior-poles-before-calibration.md",
-      "result": "results/R2203-geometric-weight-interpolation-for-the-native-slopes-and-removal-of-exterior-poles-before-calibration.md",
-      "title": "Geometric weight interpolation for the native slopes and removal of exterior poles before calibration",
-      "summary": "用范一 CM 相位的幂作全局插值节点，两型真精度在所有阶提升至 $s(1+v_pW)+v_p((2s)!/s!)$。固定节点后可扩充 $W$ 使所有良的几何外极被原比率逐项吸收。未校准有理数的高度至多原比率行射影高度加 $O_Q(s)$，旧坏处的几何分母仅多项式。"
+      "number": 2205,
+      "source": "notes/2026-12-12-torsion-witnesses-for-arbitrary-weil-chatelet-classes-in-geometric-powers-of-the-fixed-curve.md",
+      "result": "results/R2205-torsion-witnesses-for-arbitrary-weil-chatelet-classes-in-geometric-powers-of-the-fixed-curve.md",
+      "title": "Torsion witnesses for arbitrary Weil–Châtelet classes in geometric powers of the fixed curve",
+      "summary": "固定 $E_{225}$ 的任意 $\\mathrm{WC}[p]$ 子空间由一个几何幂中的有理挠点同时见证。分裂 $p$、$2d\\le p$ 时精确最小维数 $1+2d(p-1)$。惰性单类 $p^2-p+1\\le g_{\\min}\\le p^2$，相对 Sylow 阿贝尔时精确 $p^2$。次数 $p$ 的通常分裂域给每一独立类一个本原的迹零新点。"
     }
   ],
   "read_results": []
