@@ -41,3 +41,5 @@
 - [R2858](results/R2858-positive-mixtures-of-twelve-rational-bridges-on-each-peak.md) B 的 38 段路径在两峰各有 12 种有理位置，正分母混合的全时嵌入、位移和厚度归约均保留。
 
 - [R2747](results/R2747-three-full-grid-tests-of-two-further-position-corrections-with-the-original-b-metric.md) 原 B 在 .972、1 的三套独立网分别降至 .01405、.01186 ppb 以下，仍超标。
+
+- [R2862](results/R2862-ten-validated-material-meshes.md) R2742 和 R2818 各五帧可下载，逐帧闭合、外向、无自交，915479 字节，顶点误差小于 $1.51\cdot10^{-13}$。
