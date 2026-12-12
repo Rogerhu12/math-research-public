@@ -252,6 +252,9 @@ def main():
     pole=polar_labels(V,n,scale,K,rows)
     (out/'actual-polar-elliptic-symbol-across-all-118-time-segments.json').write_text(json.dumps(pole,indent=2)+'\n')
     print('ACTUAL WHOLE POLAR ELLIPTIC SHAPE',json.dumps({k:v for k,v in pole.items() if k!='physical_polar_curvatures'}),flush=True)
+    if c.get('symbol_angles'):
+        import r940_trace_the_complete_elliptic_curvature_shape_arcs_of_the_actual_118_piece_sphere as shape
+        shape.run(c,cfg,V,n,K,shared,rows,out)
     if c.get('polar_only'):return
     pos=[];intercepts=[]
     for v in V:
