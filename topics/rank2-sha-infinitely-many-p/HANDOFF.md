@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2759：The original tame diagonal from a linear-size window of complete off-diagonal angular products
-
-固定倍数 $C$ 下，只用 $n\le Cq$ 且 $q\nmid n$ 的完整全局角乘积和固定小项可恢复真对角。系数与角读数无关，所有深度共用。[完整证明](results/R2759-the-original-tame-diagonal-from-a-linear-size-window-of-complete-off-diagonal-angular-products.md)。
-
-### R2760：The opposite CM orientations on an inert switch read the original single-inert trace index in both Steinberg signs
-
-同一惯素 $q$ 的旧分量周期在奇角上全零，反向 CM 取向的连通环面读数则在两 Steinberg 符号、每个本原角特征上同时给出 $1+\nu_A$ 的精确赋值。[完整证明](results/R2760-the-opposite-cm-orientations-on-an-inert-switch-read-the-original-single-inert-trace-index-in-both-steinberg-signs.md)。
-
 ### R2761：The first tame derivative of the global Kato vector is a rational point combination at every prime conductor
 
 任意大 $p$ 和 $m=p^a\mid q-1$ 上真全局 Kato 类首导恰为有理点 $\pm\gamma_p P\operatorname{adj}(H_q)\lambda$ 的 Kummer 类，$\lambda=(N_p/p)\log P^t$。证明扰动奇异定位的整余子式，严格行消指标。所有原导数恰遍历 $p^{h_p+\min v_p\lambda_i}$ 倍有理点子群，定向静默导子上等分布。[完整证明](results/R2761-the-first-tame-derivative-of-the-global-kato-vector-is-a-rational-point-combination-at-every-prime-conductor.md)。
+
+### R2762：Both CM components of rational usual classes and almost quadratic heights in solvable splitting fields
+
+原有理 CM 通常类在普通处分裂后两分量均保留完整阶。平方次数、无挠差、超多项式闭包和密度一的交错或对称群扩至两型。可解正规闭包的度 $p$ 主化点实像高度至少 $c_\epsilon p^{2-\epsilon}$。[完整证明](results/R2762-both-cm-components-of-rational-usual-classes-and-almost-quadratic-heights-in-solvable-splitting-fields.md)。

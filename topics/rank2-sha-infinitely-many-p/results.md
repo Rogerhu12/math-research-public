@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2762（Both CM components of rational usual classes and almost quadratic heights in solvable splitting fields）**。原有理 CM 通常类在普通处分裂后两分量均保留完整阶。平方次数、无挠差、超多项式闭包和密度一的交错或对称群扩至两型。可解正规闭包的度 $p$ 主化点实像高度至少 $c_\epsilon p^{2-\epsilon}$。[完整证明](results/R2762-both-cm-components-of-rational-usual-classes-and-almost-quadratic-heights-in-solvable-splitting-fields.md)。
+
 - **R2761（The first tame derivative of the global Kato vector is a rational point combination at every prime conductor）**。任意大 $p$ 和 $m=p^a\mid q-1$ 上真全局 Kato 类首导恰为有理点 $\pm\gamma_p P\operatorname{adj}(H_q)\lambda$ 的 Kummer 类，$\lambda=(N_p/p)\log P^t$。证明扰动奇异定位的整余子式，严格行消指标。所有原导数恰遍历 $p^{h_p+\min v_p\lambda_i}$ 倍有理点子群，定向静默导子上等分布。[完整证明](results/R2761-the-first-tame-derivative-of-the-global-kato-vector-is-a-rational-point-combination-at-every-prime-conductor.md)。
 
 - **R2760（The opposite CM orientations on an inert switch read the original single-inert trace index in both Steinberg signs）**。同一惯素 $q$ 的旧分量周期在奇角上全零，反向 CM 取向的连通环面读数则在两 Steinberg 符号、每个本原角特征上同时给出 $1+\nu_A$ 的精确赋值。[完整证明](results/R2760-the-opposite-cm-orientations-on-an-inert-switch-read-the-original-single-inert-trace-index-in-both-steinberg-signs.md)。
