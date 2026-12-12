@@ -74,3 +74,70 @@ There is also a polynomial estimate for the genuinely nonlinear load response. O
 Outside the cores nothing changes. Thus for \(|z|_2\) small enough that \(Cn^2|z|_2\) is small, the change in its Beltrami coefficient in the old round chart is \(O(n^4|z|_2^2)\) in supremum norm and the derivative in the control vector costs \(O(n^4|z|_2)\). In fixed \(W^{1,p}\) for \(p>2\), the small \(L^\infty\) coefficient multiplies the first derivative as a bounded operator to \(L^p\). The normalized inverse of \(\bar\partial\) and Sobolev embedding consequently give the same orders for the \(C^0\) round-map displacement and its control derivative (the three point evaluations are continuous in this space). Area has its usual \(2\kappa_1 f_z\) linear density with quadratic remainder \(O(n^4|z|_2^2)\). Pairing with a unit \(L^2\) test polynomial costs \(O(n)\) for evaluation and \(O(n^2)\) for displacement of its argument. After normalizing area this bounds the nonlinear error in the output vector by \(Cn^6|z|_2^2\); on \(|z|_2\le c n^{-6}\) the derivative differs from the identity by at most \(Cn^6|z|_2\). A contraction with the derivative frozen at zero supplies a continuous physical correction for every continuous time trace of size at most \(c' n^{-6}\) about the actual base trace, uniformly in time. By reducing \(c'\) once, the \(C^2\) field cost remains inside the available physical margin. Exact nonlinear preservation of all five other observables is independent of this bound; their linearized changes under these interior zero-mean loads vanish.
 
 This produces a family of genuine physical inputs for which the condition number of the finite area-observation block stays bounded in its \(L^2\) normalization as the degree increases. The new patches and their locations are part of the construction for that degree. Neither a uniform lower bound on the reachable size of the full infinite trace nor convergence on the same original position data follows. The result still requires a physical bound putting the desired constant traces inside the stated radii.
+
+
+## Signed spherical patches and the price of a complete density variation
+
+Fix \(R_0=.29902,\ R_1=.29890,\ c=1/.29896\). Write \(S=dN\) for the outward shape operator of the original T18, \(H=\operatorname{tr}S/2,\ K=\det S,\ d\mu=dA/A\). All assertions below hold at every time. Normalize the conformal sphere by the same axis marks and mirrors as above. Perturbing the physical film gives smooth positive and negative spherical patches of radii \(1/c\). Their physical probability areas, tested against continuous functions of the **actual normalized conformal position**, can approximate the following two measures as closely as desired, uniformly in time:
+\[
+ p_+\,d\mu,\quad p_-\,d\mu,\qquad
+ p_\pm={\det(cI\pm S)\over4c^2},\quad
+ P=p_++p_-={1+K/c^2\over2},\quad Q=p_+-p_-={H\over c}.
+\]
+The approximation is simultaneous for every prescribed compact family of continuous tests. The new films converge in spatial \(C^1\) to T18, retain full reach \(R_1\), their six physical axis marks, both same-time strict marked witnesses and a positive unmarked witness, and have static-tensor error below .000612. The original and modified films have different physical normal derivatives.
+
+Here is a construction of the two patch measures. Use the spatially disjoint material cells, smooth time-dependent frames, and two normal graph waves from the [two-curvature construction](R940-both-principal-curvatures-can-saturate-almost-everywhere-in-limits-near-any-strictly-thick-smooth-closed-surface.md). Freeze the first two jets at each center. With \(\lambda_1,\lambda_2\) the two frozen rates, the \(i\)-th one-dimensional periodic second derivative has target final rate \(+c\) on a fraction \((1+\lambda_i/c)/2\), target \(-c\) on its complement, and a smooth changeover of arbitrarily small relative measure. Its graph increment has mean-zero second derivative; subtracting a constant from its primitive derivative gives a periodic graph. In orthogonal phase coordinates the two duties multiply. Thus the like-sign plateaus have the stated fractions. The strict gap \(c-1/R_0>0\) bounds both one-dimensional duties away from zero uniformly. An arbitrarily small frozen trace-free perturbation at each cell center avoids eigenvalue collisions throughout the one-dimensional analytic time curve, with negligible off-diagonal error when the perturbation is removed. The frame may then be rotated continuously in time. Reflect the choices into the other chambers.
+
+On the interiors of the like-sign rectangles the true graph has shape within an arbitrarily small tolerance of \(\pm c I\). Replace its center value and tangent germ by the sphere with this signed curvature. On a square of side \(\ell\) contained in the plateau, the two graph heights differ by \(O(e\ell^2),O(e\ell),O(e)\) respectively in orders zero, one and two, by integrating the second jet difference. Here \(e\) can be made arbitrarily small by the original cell size and wave errors. A cutoff in a collar of fixed relative width \(\tau\ell\) costs at most \(C_\tau e\) in second derivatives. Alternatively work directly on each plateau rectangle; the constant then also depends on the positive lower duty and the chosen ratio of the two wavelengths. Choose \(\tau\) first and then the jet errors. The core in each rectangle occupies a fraction tending to one as \(\tau\) decreases. No logarithmic cutoff ratio depending exponentially on the focal slack is required. A time-dependent rectangle can be treated using its own phase coordinates. Keep a finite lattice large enough for all its rotations, and turn its change on by a smooth scalar cutoff in its cell-center coordinates, equal to one when the whole rectangle lies in the cell interior where both waves have full amplitude, zero before any part reaches the wave transition. The intermediate scalar multiples still cost \(C_\tau e\). The discarded outer cell layers, partial periods and smoothed phase transitions together have arbitrarily small area, uniformly in time, by choosing the wave periods sufficiently short relative to the fixed cell sizes. One can first work with a smooth baseline approximation in spatial \(C^2\) preserving the mirror marks and all strict geometric margins. These choices and the near-foot and far-foot estimates in the first section give actual embedded \(C^2\) films with the claimed tube. Uniform convergence of the actual normalized conformal maps and area follows from the compact \(C^1\) construction and the Beltrami argument above. The weighted Riemann sums therefore give both asserted weak patch measures.
+
+The two measures give a global limiting response problem with an explicit minimizer. For physical normal velocities \(f_\pm\) supported on the two types of spherical patch write \(g_\pm=\pm2c f_\pm\). Their first conductivity variation vanishes pointwise. Leave the three mirror curves untouched. For a prescribed density derivative \(h\,d\mu\), with \(\int h\,d\mu=0\), preserving total area and integrated mean curvature requires
+\[
+ p_+g_++p_-g_-=h,\qquad
+ \int(p_+g_+-p_-g_-)\,d\mu=0.
+\]
+The first identity specifies all continuous area loads simultaneously. Set
+\[
+ r=Q/P,\qquad J=\int P(1-r^2)\,d\mu,\qquad I_h=\int hr\,d\mu .
+\]
+Then the exact least squared physical speed in this two-sign response is
+\[
+ 4c^2\inf\int (p_+f_+^2+p_-f_-^2)\,d\mu
+     =\int{h^2\over P}\,d\mu+{I_h^2\over J},
+ \qquad
+ g_\sigma={h\over P}-(\sigma-r){I_h\over J}
+ \quad(\sigma=\pm1).
+\]
+Indeed the two functions \(1,\sigma-r\) on each signed fiber are orthogonal for masses \(p_\pm\). The first weighted component is forced by \(h\); the sole remaining scalar integral is realized with least norm by a constant multiplier of \(\sigma-r\). The same computation in dual form gives, for a test \(v\),
+\[
+  \min_{a,b}\int\sum_{\sigma=\pm1}p_\sigma(v-a-\sigma b)^2\,d\mu
+   =\operatorname{Var}_{P}(v)
+      -{\operatorname{Cov}_{P}(v,r)^2\over J+\operatorname{Var}_{P}(r)}.
+\]
+These variances and covariances are the integrals against \(P\,d\mu\) after removing its normalized mean. There are two constants for the entire sphere, one for each signed population. For any **fixed finite independent set** of nonconstant tests modulo constants the finite physical least-squares Gram converges to the displayed covariance. To see this, use cutoffs equal to one on the slightly smaller exact cores and smooth zero extensions beyond them, with arbitrarily small fraction lost. Integrals of these cutoffs and of their squares have the same limits. Subtract the two actual physical signed means and invert the resulting finite matrix. This yields exact first variations on a single smooth perturbed film at every time, with RMS cost arbitrarily close to the computed finite-dimensional limiting cost. Compactness in time makes the inverse continuous. Smooth approximations to square-integrable controls give the same upper bound for each finite list of pairings of a prescribed \(h\). This argument does not create infinitely many distributed spherical patches on one fixed smooth physical input.
+
+There is already an all-time numerical bound using the original certified tube and [directed original area and integrated mean curvature](R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#both-physical-moments-are-exactly-constant-throughout-the-entire-closed-motion). Set \(s=(cR_0)^{-1}\). Then \(P\ge(1-s^2)/2>.00020063\). For \(x=\kappa_1/c,\ y=\kappa_2/c\) the integrand of \(J\) is
+\[
+ F(x,y)={(1-x^2)(1-y^2)\over2(1+xy)}.
+\]
+It is separately concave: \(P-Q^2/P\) is concave in the affine pair \((P,Q)\) when either \(x\) or \(y\) is fixed. Apply the chord lower estimate twice on \([-s,s]\). The combined weight of its two same-sign corners after area integration is \(\theta=(1+4\pi R_0^2/A)/2\) by Gauss–Bonnet. Therefore
+\[
+ J\ge\theta{(1-s^2)^2\over 2(1+s^2)}
+           +(1-\theta){1-s^2\over2}>.00009555 .
+\]
+For the last inequality use \(A>23.54\). The denominator in the dual relative variance estimate is
+\[
+  J+\operatorname{Var}_{P}(r)=\bar P-\bar Q^2/\bar P,\qquad
+  \bar P=(1+4\pi/(Ac^2))/2,\quad \bar Q=M/(Ac).
+\]
+Using \(23.54<A<23.56,\ 18.10<M<18.12\) gives \(\bar P-\bar Q^2/\bar P<.4232\). All these strict decimal comparisons follow already with \(3.14159<\pi<3.14160\). Cauchy–Schwarz now gives a dual response at least \(.000225\,\operatorname{Var}_{P}(v)\), and hence more than \(4.5\,10^{-8}\operatorname{Var}_{\mu}(v)\) for nonconstant tests. In physical length units the full-density RMS normal speed satisfies
+\[
+                    \|f\|_{\mathrm{RMS}} < 18.59\,\|h\|_{L^2(\mu)}
+\]
+for nonzero \(h\), uniformly over original T18 time. These constants use no sampled curvature or conformal chart estimates. An independent upper enclosure for \(\int H^2dA\) could strengthen the same computation via \(J\ge\bar P-\sqrt{\int H^2dA/(Ac^2)}\).
+
+This also gives a static-target pricing problem for data in the actual common round chart. If \(\rho_t\,d\sigma=d\mu_t\) and \(\rho_*\,d\sigma\) is any chosen probability target, substitute \(h=(\rho_*-\rho_t)/\rho_t\) in the squared price. Apart from \(4c^2\) it is
+\[
+  \int{(\rho_*-\rho_t)^2\over\rho_t P_t}\,d\sigma
+  +{1\over J_t}\left(\int(\rho_*-\rho_t)r_t\,d\sigma\right)^2.
+\]
+The supremum over times is convex in the single target density \(\rho_*\). All weights are evaluated on their own actual time's conformal sphere. This formula prices the entire normalized density difference in one quadratic integral and one scalar moment. The RMS first variation allows very fine supported controls. The quantitative second-derivative cost of those controls on each actual smooth film, the nonlinear size of the requested constant trace, and fixed-input refinement remain separate requirements.
