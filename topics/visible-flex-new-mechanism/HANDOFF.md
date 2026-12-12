@@ -40,9 +40,9 @@
 
 ## C exact jet extension
 
-[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。实际 .75、.25 后接有序双足八分之一步，初度量改变 .084074。独网谱 .57051712、焦 1.05783645、普通 1.04870951、硬柱 1.00825483；焦仍超界。
+[第五球的可变初形与双足](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。.75、.25 后的八分之一步改变初度量 .084074；独网谱 .57051712、焦 1.05783645、普通足 1.04870951、硬柱 1.00825483。下一修正在该实际初度量上固定初形。
 
-[Hu 半展近柱的 C² 焦障碍](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)。纵齐近柱焦比 >1.1379；任连续近柱曲率落在 [k/4,3k/4] 时，侧移 <.392558、焦比 >1.07527；任倾向齐柱亦在一中时强迫焦比 >1.04063。[各相联合约束所有凸初子午](results/R940-all-pure-cylindrical-Hu-phases-together-bound-the-growth-of-every-convex-initial-meridian.md)，每相总宽 .34 的齐口已足以排原尺寸。此为精确同 g 门。[变螺距远开壳](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)仍可用。零偏航[55步实坡系数](computations/20261212-hu-zero-yaw-55-physical-ramp-updates.json)独网三Gram .292953、焦 1.147549、足 1.147470。行进开口双坡的登记谱 .297315、焦 1.168599、普通足 1.158632；[初截面凸组合与16步双坡](computations/20261212-hu-hull-preserving-initial-meridian-and-its-two-physical-ramp-fields.json)对新初度量的独网谱 .287028，焦 1.170763、普通足 1.158564；同一初度量的[八步双缝实场](computations/20261212-hu-waist-and-both-seams-actual-eight-steps.json)三项依次为 .299144、1.164738、1.155795。
+[Hu 双坡的 C² 单侧特征](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)：原初肩的真实指数开口一相有 \(R|\mathrm{II}_{\rho\rho}|>1.01630\)，凸合新初肩保持同样指数脸也有 >1.00873。[联合所有近柱相位](results/R940-all-pure-cylindrical-Hu-phases-together-bound-the-growth-of-every-convex-initial-meridian.md)还限制任何凸初子午的出生斜率。以上均为精确等距必要条件。[中时释放近脸和两缝的真场](computations/20261212-hu-two-seam-world-after-the-independent-contact-exchange.json)在共同新初度量上独网谱 .28475310、焦 1.16044676、足 1.14645349；加[九个真实刚姿](computations/20261212-hu-nine-physical-rigid-poses-and-direct-seventeen-time-tube-pricing.json)得 .28254538、1.16087851、1.14691980。紧支14步的独网焦升到1.19005，仍从九姿继续；外帽及全管待闭合。
 
 ## D cap　Bour 环面的共同度量
 
