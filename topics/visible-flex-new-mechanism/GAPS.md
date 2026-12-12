@@ -7,6 +7,7 @@
 | 实际输入 | 已证范围 | 剩余工作 |
 |---|---|---|
 | [118段真闭球运动](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md) | 整时全材914 ppm，真实初径<2.98712，整时reach≥.298725，宏观标距已证。 | 对同一固定张量把全时全域降到1 ppm，保同一时刻两宏及整时管。 |
+| [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) | 118段整时同一静g，双极开盘及曲率为1/7的开腰带精确，全闭面1460 ppm、管>.29872、两宏。其[转角母](results/R940-the-118-interval-sphere-with-exact-angular-arclength-at-every-time-and-two-exact-polar-disks.md)由5789998个正叶付全程全域，初径<2.98712。 | 同一基准下将剩余两个环域实际接至1 ppm及固定输入精化。 |
 | [五张完整真球](results/R940-five-whole-spheres-at-7-48-ppm-retaining-the-entire-previous-central-metric.md) | 同一冻结中心度量、4664980正叶，五姿全域7.48 ppm。真实初径<2.986228、五姿管≥.298654、腰标差>.89645109378。 | 五个离散时刻之间的实体路径，五姿本身的1 ppm及固定输入精化。 |
 | 两端微误差实物 | 两端0.81 ppm与有厚度的中间连接已经分别复核；[偶阶余项补证](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md)。 | 中间真实张量仍有剪切；端点结论和整时等面积尚不能支付整条运动的同一度量。 |
 | [三种真弧精确等长的118段改形](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md) | 对实际三轴缩放后，初径<2.987208792、原材料图全时全域<1622.158 ppm、末双签>.8970482977；末邻域去标差为正。全时管现有下界>.2985234614，按自身初径所需上取值为.298721。 | 全时加强法管的第二半覆盖及八张开面与统一材料图。 |
@@ -14,7 +15,7 @@
 
 对同一实体同时修位置和材料图时，可用[四姿实Gram的精确共同靶判据](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md)消去静张量。需要覆盖整连续时间和全部材料足。五姿三镜图上的新增九步材修正虽使留存网误降到6–11 ppm，另独立细网峰达29–40 ppm；已保留四个真实材料场，后续须对连续峰而非工作网作价。
 
-[曲面面积与总均曲率的两个真实修正方向](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#two-real-shape-changes-control-total-area-and-integrated-mean-curvature-off-the-protected-neighborhood)可在保持三镜核心时精确实现足够小的整时双目标，导数来自真腰柱总转角与整球高斯–博内。另一件未插柱的真实118段三轴物，十二面荷细格把面积和总均曲率相对它自己初值的差收至约6.92/3.23 ppm，细格焦率3.36033已超目标半径的允许值，固定W两谱 .97872–1.03190。应改实体的全场方向及分享荷，并在自己的全管和整体静张量下重价。
+[曲面面积与总均曲率的两个真实修正方向](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#two-real-shape-changes-control-total-area-and-integrated-mean-curvature-off-the-protected-neighborhood)可在保持三镜核心时精确实现足够小的整时双目标，导数来自真腰柱总转角与整球高斯–博内。另一件未插柱的真实118段三轴物，十二面荷细格把面积和总均曲率相对它自己初值的差收至约6.92/3.23 ppm，细格焦率3.36033已超目标半径的允许值，固定W两谱 .97872–1.03190。应改用支撑更广的真实法向位移，并在自己的全管和整体静张量下重价。
 
 ## 正帽与跨型带如何接成整球
 
