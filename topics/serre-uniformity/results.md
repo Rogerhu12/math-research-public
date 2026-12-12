@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level**](results/R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level.md) 已证明。在全部惰性 p 上，对两种配对排除构造共同素数集，漏掉的密度小于 p 的任意负幂，九倍层另去掉 ±1。允许其中 φ(p−1)/(4 log²p) 个不同三次素因子，并可另加任意多个全可逆素因子，仍得 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。用初始配对子式的单项式指数分配损失，不要求各剩余系统可逆。
+
 - [**R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series**](results/R2119-an-all-level-concentration-bound-for-weighted-singular-principal-series.md) 已证明。对每个惰性 p 给各原始主系列内的剩余系统分配总量至多一的任意非负权。模三奇异系统的跨主系列总权超过 y 时，素数相对密度至多 exp(−c y log y/log p)，其中 log²p≤y≤p。可加任意可解域条件，九倍层的可约系统另去掉 ±1。证明合并惯性比的 Frobenius 轨道，轨道间由有限单群的独立性给出指数尾界。
 
 - [**R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels**](results/R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels.md) 已证明。K=Q(√−3) 时，除至多 X^{o(1)} 个 p≤X 外，所有原始主系列、五种低层的模三可逆性在密度至少 1−2/(p−1)−O_A(p^{−A}) 的同一素数集上成立。二处分歧的四种低层连 2/(p−1) 也可去掉。允许任意多个分解或惰性三次素数，适用于整性判据及两种跨角配对。大像误差在任意给定可解 Frobenius 条件下仍一致。
