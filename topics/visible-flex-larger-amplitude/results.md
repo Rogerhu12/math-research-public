@@ -31,3 +31,5 @@
 - [R2470](results/R2470-a-compact-physical-rim-correction-on-both-sides-of-the-actual-seam.md) 固定两张候选初面逐一拟合含接缝的 4% 双侧带，末时两独立网带内峰分别低于 .02316 及 .03140 ppb，肩侧低于 .01，主峰转至盘侧支撑边。
 
 - [R2461](results/R2461-two-independent-amplitudes-on-physical-shoulder.md) 实际双波独立振幅在早肩核心降至 .108116 ppb，整片仍由椭圆过渡取得最低 5.768426 ppb，另核对三阶压力。
+
+- [R2224](results/R2224-the-limit-of-the-best-signed-cell-energies-over-all-marked-material-registrations.md) 等面积固定像三标点配准的细胞最优价趋于 1 当且仅当标记等距，另给能量测度与单调 Lipschitz 映射极小式。
