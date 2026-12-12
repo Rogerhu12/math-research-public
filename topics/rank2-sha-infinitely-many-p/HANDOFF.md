@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：461df003bd292297a8af642fea4bbaa232b84d94
+最近读过的提交：4ef7c66b58c17001543ad5a18fe1064e3d8e618b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2507：A fixed semiabelian point for the original ordinary mixed CM height and an effective uniform valuation bound
-
-固定四维半阿贝尔 $J/K$ 的固定全有限处紧点 $\Gamma$ 由 $L(\log_r\Gamma)$ 给真混合高度 $b_r$，共轭分量局部除尽深度为 $v_r(b_r)-1$。用 CM 和 Fuchs–Pham 得 $1\le v_r(b_r)\ll r^{12}(1+\log r)^7$ 有效界。[完整证明](results/R2507-a-fixed-semiabelian-point-for-the-original-ordinary-mixed-cm-height-and-an-effective-uniform-valuation-bound.md)。
-
 ### R2508：A genuine two-place point compatibility test for every study prime with an unconditional rational-prime-pair tail
 
 高斯固定族两处真点分别满而共同实现不足，单槽概率 $(Q+1)/Q^4$，额外 $h$ 个真 Selmer 类仍可共同实现再乘 $Q^{-h}$。两型 $p$ 的实际有理素数对分布均有无条件无限乘积。[完整证明](results/R2508-a-genuine-two-place-point-compatibility-test-for-every-study-prime-with-an-unconditional-rational-prime-pair-tail.md)。
+
+### R2509：All-depth fixed-level contractions and separation of the unary residues without raising the level
+
+任意 $m,\ p^m\mid q+1$，一辅助的完整 Hilbert 导数按一元变量 $n\bmod p$ 的正负对可逐一分离，仍只用与 $p,q,m$ 无关的固定水平。以次数 $c p^M$ 逼近零并用有限 Weil 商在模 $p^m$ 下降，精确保留每个同余块的高位。任一非零即整个通常主部有限。[完整证明](results/R2509-all-depth-fixed-level-contractions-and-separation-of-the-unary-residues-without-raising-the-level.md)。
