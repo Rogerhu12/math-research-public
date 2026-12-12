@@ -412,7 +412,7 @@
 
 - R940 [435段交叉物与同靶两父](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-crossover-now-beats-both-complete-worlds-on-the-same-frozen-log-metric)。交叉物全管和宏量、两父点态下界已证。二阶取数错误使345/1024的86盒补算无效，正在原址重验。
 
-- R940 已证明 [整域99个共形靶胞与435段真正下降](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-actual-frozen-metric-has-null-positive-spectral-levels-at-every-time)，任时任正谱水平集均为零面积且归一管有严格余，薄峰定理给同靶真物理下降，能否达到1 ppm仍待证。独立6维投影物在1699/4096的55盒补算因同一底层差分错误待重验。
+- R940 已证明 [整域99个共形靶胞的正谱水平集](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-actual-frozen-metric-has-null-positive-spectral-levels-at-every-time)，任时任正谱水平集均为零面积且归一管有严格余，全域误差<1将给薄峰定理的真实下降，1 ppm待证。独立6维投影物在1699/4096的55盒补算因同一底层差分错误待重验。
 
 - R940 已证明 [物理面上双侧热重标](results/R940-a-two-sided-parabolic-relabeling-of-thick-spheres-with-error-loss-linear-in-heat-time.md) 光滑任意厚球，正向上墙和逆向上墙同受控。真谱只增Cs，C只需两侧曲率，像与厚度不动，标位移O(√s)。续统一寿命、正热时紧性及控累计损。
 
