@@ -46,7 +46,7 @@ function evaluateHuWaistReleasedFilm(base,balanced,open,build,seed,load,t,bernst
   }};
  }};
 }
-module.exports={huWaistBasis,prepareHuWaistRelease,evaluateHuWaistReleasedFilm};
+module.exports={huWaistBasis,prepareHuWaistRelease,evaluateHuWaistReleasedFilm,huRegisteredGaugeAt,composeHuGaugeJet};
 if(require.main===module){
  const fs=require('fs'),base=require('./r940_bend_a_complete_closed_section_of_the_Hu_groove_through_its_true_material_axial_sliding_and_price_every_spatial_jet.js');
  const bal=require('./r940_balance_each_Hu_groove_curvature_birth_inside_its_own_ramp_and_keep_two_complete_width_sectors_exact.js')(base);
