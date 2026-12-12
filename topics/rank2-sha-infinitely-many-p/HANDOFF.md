@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3b815ff582a9ac3d6d3f7eb270c8c447bf5c0628
+最近读过的提交：25e07d958f700f026254a469dbc32f63228f49b8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358–89 对密度一研究素数证明实际联合环类元最低次数恰为
 
 ## 新增数学结论
 
-### R2383：Ring class Selmer lifts and a fixed nonzero toric slice at arbitrarily large cyclic character orders
-
-任给 $h,m$，可取无限独立的 $r^h$ 阶方向，所有混合 $av+w$ 的真周期 $r$ 赋值恰为 $\kappa/(r-1)$。各子域上 $\operatorname{Sel}_{r^j}$（$j\le m$）及固定范数核主部均为群环诱导。纯方向有随原 Selmer 长度增长的整除。[完整证明](results/R2383-ring-class-selmer-lifts-and-a-fixed-nonzero-toric-slice-at-arbitrarily-large-cyclic-character-orders.md)。
-
 ### R2384：The exact dimension of a torus carrying original CM torsion at many primes and arbitrary depths
 
 同倍区间多素数、多独立不同深度的原 CM 扭点整子商所需环面最小维数，$K$ 上单侧恰 $D=\sum_p\varphi(p-1)\sum_i p^{b_{pi}-1}$，$\mathbf Q$ 上全曲线恰 $2D$。覆盖任意非交换有限像，并有逐野惯性区间的 Artin 导子下界。[完整证明](results/R2384-the-exact-dimension-of-a-torus-carrying-original-cm-torsion-at-many-primes-and-arbitrary-depths.md)。
+
+### R2385：Exact division of the full usual primary Selmer group across every successful tame step
+
+成功循环层上通常 $r^\infty$ Selmer 与整个 $r$ 主 Sha 的限制均单射，像恰为上层的 $r$ 倍，核限制满射。上层有限商将下层每个非零初等因子长度加一，再补一阶因子，总数恰为 $d-c$，$c$ 为下层 Selmer 余秩。密度一原素数处可从任一短辅助域的约化有限商的 $r$ 秩精确读原余秩。[完整证明](results/R2385-exact-division-of-the-full-usual-primary-selmer-group-across-every-successful-tame-step.md)。
