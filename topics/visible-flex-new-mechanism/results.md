@@ -434,3 +434,5 @@
 - R940 已证明 [两条刚臂与真空间弯桥](results/R940-a-spatially-bending-round-bridge-carries-two-macroscopic-rigid-arms-and-its-full-circle-registration-has-a-quantitative-obstruction.md)有整管≥.270259、D₀<2.687369、两签>.30732437D₀、去标>.15041819D₀。若指定材纬仍是空间轴上的完整法圆，则任变半径、任角钟及自由端框在共同1 ppm下配准全体位移<.00002623；下一补面须放开这些圆纬。
 
 - R940 已证明 [短触弦真圆弧化](results/R940-every-short-two-point-contact-is-a-probability-of-focal-variations-on-a-real-circle.md) 任弦<2R的极值法球两足之间整条劣圆弧在真面上，其变分精确等于弧上焦变分的正概率平均。保二阶强校准，余对径纯零阶。
+
+- R940 已证明 [正定世界矩阵的射影时间插值](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md) 保留同一环面全435段法管与两端宏标，已接受实物中间一相的包围体积严格改变。完整相对三Gram在每边的极值由两个三维广义特征根显式给出。
