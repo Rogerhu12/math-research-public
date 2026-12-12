@@ -1,4 +1,4 @@
-name: Compare the actual whole sphere spectra in all eight mirror parities under four physical position laws
+name: Compare marked physical torsion in seven different mirror domains on four genuine sphere shapes
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -371,7 +371,7 @@ jobs:
               f=Path('area-registration-%d.json'%part);f.write_text(json.dumps(rows,separators=(',',':'))+'\n');print('PHYSICAL_AREA_MAP_DIGEST',hashlib.sha256(f.read_bytes()).hexdigest())
           if __name__=='__main__':main()
           DENSITY
-          cat > physical_spectrum.py <<'SPECTRAL'
+          cat > physical_torsion.py <<'SPECTRAL'
           """Paired Rayleigh differences of the actual original, position-corrected and mirror/area calibrated closed spheres."""
           from pathlib import Path
           import os,hashlib,json
@@ -412,7 +412,15 @@ jobs:
               k=(sx^sy)+2*np.arange(m);k+=2*int(sy and k[0]==0)
               f=np.sin(q[:,None]*k) if sy else np.cos(q[:,None]*k)
               df=k*(np.cos(q[:,None]*k) if sy else -np.sin(q[:,None]*k))
-              return k,(f,df,-f*k*k)
+              rows=[f,df,-f*k*k]
+              from numpy.polynomial import Polynomial
+              h=Polynomial([0.,0.,1.])*Polynomial([1.,-1.])**3
+              for dirichlet,side in ((sy,False),(sx,True)):
+                  if not dirichlet:continue
+                  s=(1-q/Q) if side else q/Q;scale=(-1 if side else 1)/Q
+                  for j in range(3):rows[j]=np.column_stack((rows[j],h.deriv(j)(s)*scale**j))
+                  k=np.r_[k,999]
+              return k,rows
           def restriction(n,ks,sz):
               m=len(ks);i0=[];j0=[]
               for k,mode in enumerate(ks):
@@ -428,7 +436,7 @@ jobs:
               return csr_matrix((np.ones(len(idx)),(i0,idx)),shape=(n*m,idx.max()+1))
           def pencils(x,wx,q,wq,data,kn,sign,m):
               n=len(kn)-6;sp=BSpline(kn,np.eye(n),5);B,Bx=sp(x),sp(x,1)
-              k,H=sector(sign,m,q);v,d=H[:2];Rmat=restriction(n,k,sign[2])
+              k,H=sector(sign,m,q);m=len(k);v,d=H[:2];Rmat=restriction(n,k,sign[2])
               def multiply(a,w,b):
                   return np.einsum('qa,xq,qb->xab',a,w*wq[None],b,optimize=True).reshape(len(x),m*m)*wx[:,None]
               p=[]
@@ -460,56 +468,53 @@ jobs:
                   c=(-dot(uu,v)-dot(u,uv)-L*ax+2*dot(u,uv)-H*aq)/a
                   pieces.append(np.stack((a,K,L,H,b,c),axis=0))
               return np.concatenate(pieces,axis=1)
-          def eval_residual(rp,kn,sg,m,vec,lam,test):
-              x,w,q,vq=test;a,K,L,H,b,c=rp;n=len(kn)-6;sp=BSpline(kn,np.eye(n),5);B=[sp(x,j) for j in range(3)];_,Qf=sector(sg,m,q)
-              mats=[B[i]@vec.reshape(n,m)@Qf[j].T for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
-              z,ux,uq,uxx,uxq,uqq=mats;Lu=-(K*uxx+2*L*uxq+H*uqq+b*ux+c*uq)/a
-              mass=a*w[:,None]*vq[None];res=Lu-lam*z;scale=np.max(abs(z))
-              if np.sum(z*mass)<0:z=-z;Lu=-Lu
-              mask=z>scale*1e-6
-              return dict(relative_l2=float(np.sqrt(np.sum(res*res*mass)/np.sum(z*z*mass))/lam),
-                  signed_range=[float(z.min()/scale),float(z.max()/scale)],barta_sample=[float((Lu[mask]/z[mask]).min()),float((Lu[mask]/z[mask]).max())])
+          def load_vector(law,data,kn,sg,m,E):
+              x,wx,q,wq=law;_,H=sector(sg,m,q);n=len(kn)-6;B=BSpline(kn,np.eye(n),5)(x);vec=[]
+              for block in data:
+                  v=B.T@((block[:,: ,0]*wq[None])@H[0]*wx[:,None])
+                  vec.append(E.T@v.ravel())
+              return vec
+          def residual(rp,kn,sg,m,coef,test):
+              x,wx,q,wq=test;a,K,L,H,b,c=rp;n=len(kn)-6;sp=BSpline(kn,np.eye(n),5);B=[sp(x,j) for j in range(3)];ks,Q0=sector(sg,m,q)
+              Z=[B[i]@coef.reshape(n,len(ks))@Q0[j].T for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
+              z,ux,uq,uxx,uxq,uqq=Z;Lu=-(K*uxx+2*L*uxq+H*uqq+b*ux+c*uq)/a
+              w=a*wx[:,None]*wq[None];r=1-Lu;err=np.sqrt(np.sum(w*r*r)/w.sum());ind=np.unravel_index(abs(r).argmax(),r.shape)
+              return dict(relative_l2=float(err),peak=float(abs(r).max()),where=[float(x[ind[0]]),float(q[ind[1]])],mass=float(w.sum()),torsion=float(np.sum(z*w)))
           def run(part):
+              from scipy.sparse.linalg import spsolve
               t=[.015225383132953851,5/256,.5,1.][part];L,curve,_,_=M.V.geometry();init=M.FullSurface(L,curve,0.);cur=M.FullSurface(L,curve,t)
               pos=R.Shape(init,cur,1,part,L,curve,t);area=R.Shape(init,cur,2,part,L,curve,t)
-              audit=C.rules(3,89);rp=pde_data(init,audit);rows=[];books=[]
-              for lv,(n,m,order,nq) in enumerate(((37,5,2,57),(61,8,3,85),(93,12,5,121),(129,16,6,161))):
-                  law=C.rules(order,nq);x,wx,q,wq=law;D0=datasets(init,cur,pos,area.sc,area.sigma,law)
-                  kn=native_knots(n);clock=[];coefs={}
-                  for sx in (0,1):
-                      for sy in (0,1):
-                          for sz in (0,1):
-                              sg=(sx,sy,sz);name=''.join(map(str,sg));pencil,E=pencils(x,wx,q,wq,D0,kn,sg,m);K,M0=pencil[0]
-                              vals,V=eigsh(K,k=8,M=M0,sigma=-.2,which='LM',tol=2e-12,v0=np.cos(np.arange(K.shape[0])*.511))
-                              perm=vals.argsort();vals,V=vals[perm],V[:,perm];V/=np.sqrt(np.sum(V*(M0@V),axis=0))[None,:]
-                              start=int(sg==(0,0,0));rels=[];masses=[];energies=[]
-                              for dk,dm in pencil[1:]:
-                                  dE=np.sum(V*(dk@V),axis=0);dM=np.sum(V*(dm@V),axis=0)
-                                  energies.append((dE[start:]/vals[start:]).tolist());masses.append(dM[start:].tolist())
-                                  rels.append(((dE[start:]-vals[start:]*dM[start:])/vals[start:]).tolist())
-                              f=np.asarray(E@V[:,start]).ravel();res=eval_residual(rp,kn,sg,m,f,vals[start],audit);coefs['ground_'+name]=f.reshape(n,m)
-                              row=dict(sector=name,initial=vals[start:].tolist(),relative=rels,energy=energies,mass=masses,ground_audit=res)
-                              clock.append(row);print('SPECTRUM_SECTOR',part,lv,name,vals[start],np.asarray(rels)[:,0],res['relative_l2'],flush=True)
-                  ranked=sorted((v,rr['sector'],j,[r[j] for r in rr['relative']]) for rr in clock for j,v in enumerate(rr['initial']))[:24]
-                  tail=min(rr['initial'][-1] for rr in clock);ranked=[r for r in ranked if r[0]<tail*(1-1e-11)]
-                  rows.append(dict(time=t,level=lv,radial=n,harmonics=m,quadrature=[order,nq],sectors=clock,complete_low=ranked));books.append(coefs)
-                  np.savez_compressed('physical-spectrum-modes-%d-%d.npz'%(part,lv),knots=kn,**coefs)
-                  print('FULL_FIRST_SPECTRAL_RESPONSE',part,lv,json.dumps(ranked[:6]),flush=True);del D0
-              out=Path('physical-spectrum-%d.json'%part);out.write_text(json.dumps(rows,separators=(',',':'))+'\n')
-              print('SPECTRAL_DIGEST',part,hashlib.sha256(out.read_bytes()).hexdigest())
+              audit=C.rules(4,119);rp=pde_data(init,audit);rows=[]
+              for lv,(n,m,order,nq) in enumerate(((39,6,2,57),(69,10,3,85),(105,15,5,121),(149,22,6,169))):
+                  law=C.rules(order,nq);x,wx,q,wq=law;D0=datasets(init,cur,pos,area.sc,area.sigma,law);kn=native_knots(n);secs=[];coefs={}
+                  for sg in [(0,0,1),(1,0,0),(0,1,0),(1,1,0),(1,0,1),(0,1,1),(1,1,1)]:
+                      name=''.join(map(str,sg));pencils0,E=pencils(x,wx,q,wq,D0,kn,sg,m);K,M0=pencils0[0]
+                      loads=load_vector(law,D0,kn,sg,m,E);v=spsolve(K,loads[0]);tau=loads[0]@v
+                      res=residual(rp,kn,sg,m,np.asarray(E@v).ravel(),audit);physical=[];coefs['torsion_'+name]=np.asarray(E@v).reshape(n,-1)
+                      for (dk,dm),dl in zip(pencils0[1:],loads[1:]):
+                          rhs=dl-dk@v;dv=spsolve(K+dk,rhs)
+                          work_mass=2*float(dl@v)/tau;work_energy=float(v@(dk@v))/tau;cor=float(dv@rhs)/tau
+                          physical.append(dict(mass=work_mass,energy=work_energy,first=work_mass-work_energy,positive_remainder=cor,
+                                               relative=work_mass-work_energy+cor))
+                      row=dict(sector=name,initial=float(tau),audit=res,physical=physical);secs.append(row)
+                      print('ACTUAL_TORSION',part,lv,name,res['relative_l2'],[f['relative'] for f in physical],flush=True)
+                  rows.append(dict(time=t,level=lv,radial=n,harmonics=m,sectors=secs))
+                  np.savez_compressed('torsion-trials-%d-%d.npz'%(part,lv),knots=kn,**coefs);del D0
+              out=Path('physical-torsion-%d.json'%part);out.write_text(json.dumps(rows,separators=(',',':'))+'\n')
+              print('TORSION_DIGEST',part,hashlib.sha256(out.read_bytes()).hexdigest())
           if __name__=='__main__':run(int(os.environ['SECTION']))
           SPECTRAL
-          python -m py_compile physical_spectrum.py area_registration.py area_movie.py mirror_lengths.py minimax.py
+          python -m py_compile physical_torsion.py area_registration.py area_movie.py mirror_lengths.py minimax.py
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u physical_spectrum.py
+          python -u physical_torsion.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: whole-physical-spectrum-${{ matrix.section }}
+          name: whole-physical-torsion-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/physical-spectrum-*.json
-            ${{ runner.temp }}/data/physical-spectrum-modes-*.npz
-            ${{ runner.temp }}/data/physical_spectrum.py
+            ${{ runner.temp }}/data/physical-torsion-*.json
+            ${{ runner.temp }}/data/torsion-trials-*.npz
+            ${{ runner.temp }}/data/physical_torsion.py
             ${{ runner.temp }}/data/area_registration.py
             ${{ runner.temp }}/data/area_movie.py
             ${{ runner.temp }}/data/mirror_lengths.py
