@@ -187,3 +187,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.690.** [One rational rotation average for an entire interval of inert primes](results/R57-690.md). 为整段Y到2Y的惰性素数构造同一个有理旋转平均，独立于截断阶N，角度数O(Y²/log Y)。若G1失败，平均后两行区间分母对数都至多(1+o(1))N/Y。未平均时原函数分母对数无条件至少2N log N−O(N)。
 
 - **R57.691.** [A single rational second primitive modulo one line detects a full block of both types of primes](results/R57-691.md). 在整个Y到2Y素数段，两行共用有理平均。二次原函数平均两次后模去固定有理直线，若G1失败，区间分母对数至多(2+o(1))N/Y。若有一个通常主部有限，则该量相对N/Y的下极限至少(2−o(1))log Y。两种素数均有精确斜率。
+
+- **R57.692.** [One fixed rational diagonal operator with exact ordinary denominators at both types of primes](results/R57-692.md). 构造独立于曲线、素数和截断阶的有理乘子。对任意整输入，输出普通系数分母恰为输入在二次差分商中的阶。两条原级数无需区间筛选和直线商，G1失败等价于同一整数换元后两行系数全整。乘子本身的分母及大小有显式公式。
