@@ -64,3 +64,30 @@ For the [balanced curvature birth](../scripts/r940_balance_each_Hu_groove_curvat
 The nonzero denominator holds throughout the interval. Starting the continuation wedge inside $|s|\le .39$ leaves room for a strictly positive speed allowance and an interior terminal point. All displayed inequalities are checked with rational arithmetic after squaring positive quantities. [Exact sector and focal bounds](../scripts/r940_bound_the_actual_causal_width_and_forced_principal_curvature_born_from_the_half_opened_Hu_cylinder.js)
 
 A two-sided reach of at least $R$ requires $R|\kappa_i|\le1$ at each point. It therefore fails at the indicated half-time station for every exact completion preserving these near-face data. One possible new input is a unit-speed planar directrix with curvature depending on $s$ during opening. Its extrusion is still exactly flat and keeps the near metric, while the intermediate homogeneous Cauchy data used here change.
+
+## An arbitrary continuous longitudinal curvature in a whole band
+
+The same fixed ramp excludes every spatially \(C^2\) exact continuation at any time when the entire near cylinder has \(k/4\le\kappa(s)\le3k/4\) for \(-.4\le s\le.4\). The near directrix may have arbitrary curvature variation within this band. On this face \(n(s,0)=\kappa(s)\), \(m(s,0)=l(s,0)=0\). Reverse the common normal if needed. The conclusion is \(R\max_i|\kappa_i|>1.07527\) on the ramp. This statement applies to the true two-mode intermediate opening with \(\kappa/k=(1-t)+t(1-t)[\gamma_1\cos(\pi s/.4)+\gamma_2\cos(2\pi s/.4)]\) and \(|\gamma_1|+|\gamma_2|\le1\) at \(t=1/2\).
+
+On the positive-\(n\) part put \(P=q+w/c,\ Q=q-w/c\). Pull the previous characteristics back to material \(s\). Their speeds per unit \(\tau\) are \(cQ\) and \(-cP\) respectively. Along the corresponding paths,
+\[
+ D_+P=aQ(1+c^2P^2)+{c_\tau\over 2c}(Q-P),\qquad
+ D_-Q=aP(1+c^2Q^2)+{c_\tau\over 2c}(P-Q).
+\]
+Both functions have the continuous initial trace \(1/\kappa(s)\). To check the division by \(c\), the unscaled characteristic sources are \(-a r_\mp(1+r_\pm^2)\pm c_\tau q\). The speeds are bounded on the initial neighborhood, \(q\) is continuous, and \(c\) increases from zero. Integration and Gronwall first give \(\sup|r_\pm|=O(c)\). Along either path reaching \((s,\tau)\), the integral of \(c_\tau q\) is \(c(\tau)q(s,0)+o(c(\tau))\) uniformly on compact subintervals. The integral of the other term is \(o(c(\tau))\). Thus the claimed trace also holds when position is only \(C^2\).
+
+The coefficient \(a\) is nonnegative. The coefficient \(c_\tau\) remains nonnegative through \(v_1=.63L\). Indeed \(c^2=kB(v/L)\cos\theta/(bJ)\). For \(0<x\le1/2\), the logarithmic derivative of each positive binomial tail term is at least \(8/x-7/(1-x)\ge2\). For \(1/2\le x\le.63\), \(B'(x)=8\binom{15}8[x(1-x)]^7>3/2\) and \(B\le1\). Throughout this range \(\theta<.192424,\ \tan\theta<1/5,\ J\ge1,\ J'\le k\theta\). Hence \((\log B(v/L))_v\ge(3/2)/L\) exceeds \(\tan(\theta)\theta'+J'/J\).
+
+For a homogeneous trace \(h\), both comparison functions equal \(q_h=J/\sqrt{h^2-(J')^2}\). On the causal interval the coupled equations preserve
+\[
+                  q_{3k/4}\ \le\ P,Q\ \le\ q_{k/4}.
+\]
+Here is a direct comparison argument. Start at a small positive \(\epsilon\). At a point with the greatest positive excess of either component over the upper solution, the mixing term is nonpositive. The remaining smooth term has upper excess at most a bounded constant times the greatest positive excess, because on bounded positive sets it increases with the other component. Apply the characteristic integral maximum estimate or add a strict barrier of size \(\eta e^{C\tau}\) to both upper components. Subtract the same type of barrier for the lower solution. The initial excess tends to zero as \(\epsilon\downarrow0\). The singular mixing coefficient requires no exponential loss. Start on a slightly narrowed width at the seam, then use the characteristic-speed upper bound \(c q_{k/4}\) plus a strict allowance for the sides in material \(s\). Continuity extends comparison while the wedge has positive width. The lower and upper component bounds keep \(n=2/(P+Q)>0\) and preserve the regular mass coordinate on this wedge.
+
+In meridian distance the largest required side speed is at most \(\sqrt{J''/J}/\sqrt{(k/4)^2-(J')^2}\). Sixty-four equal subintervals with right-end upper sums for \(B,\theta\), \(J\ge1\), \(J'\le k\theta\), and upward square roots give total travel \(<.392558<.4\). There is room for the initial narrowing and the strict side allowance. At \(v_1\) the harmonic mean of \(P,Q\) bounds the actual normal curvature from below:
+\[
+ R|l|=Rc^2\,{2PQ\over P+Q}
+ \ \ge R\,{J''\over\sqrt{(3k/4)^2-(J')^2}}
+ \ \ge {4R\over3b}B(.63)(1-\theta(.63L)^2/2)>1.07527.
+\]
+The preceding program now checks these three thresholds with integer arithmetic. This obstruction uses the fixed intrinsic ramp and the full near-face trace. A change of initial metric or an intermediate trace lying outside the band requires a new comparison. It gives no uniform finite-error lower bound without an additional stability estimate.
