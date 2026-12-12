@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2241（A fixed division-point field bounds the whole usual primary by its virtual units and true capitulation）**。取 $P=(-6,3)$，用其度 $N=p^m$ 的单槽除点域 $J$ 的类群及真主化核上界 $|\Sha[N]|$。用全除点域 $J_0$ 上的严格虚单位给无附加因子的上界。首层 $V_p^0(J)=0$ 或 $\dim V_p^0(J_0)\le1$ 即证整个通常主部为零。[完整证明](results/R2241-a-fixed-division-point-field-bounds-the-whole-usual-primary-by-its-virtual-units-and-true-capitulation.md)。
+
 - **R2240（A positive Hölder quotient of original weights for both usual primary sets and two-weight recovery of the central order）**。用 $m$ 个真实正权比构造 $0<H_m<1$。窗口中的非简单中心满足 $v_p H_m\ge m!$，单位值只出现在简单中心且在那里 $H_m\to 1$。另以两个正权恢复中央阶。若通常有限素数有限，则约分分母的对数至少为 $(1-o(1))Em$，可预先避开任意给定外区间。[完整证明](results/R2240-a-positive-holder-quotient-of-original-weights-for-both-usual-primary-sets-and-two-weight-recovery-of-the-central-order.md)。
 
 - **R2239（Two independent original classes from one abelian point orbit cost the product of their orders）**。在阿贝尔域中，一条实际点轨道及其饱和若表示两条独立阶 $p^a,p^b$ 的原通常类，则 $p^{a+b}$ 必整除域次数。几何角色重数至多 $k$ 时，任意 $s>k$ 条独立类的长度和至多为群阶赋值的 $s-1$ 倍。循环域中一轨道可表示的全部标记长度至多为群阶赋值。[完整证明](results/R2239-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md)。
