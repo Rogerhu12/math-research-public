@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5a9016970362d39e7116dc7884e155651a5fabdd
+最近读过的提交：0a2461d4d3bdd3b15aa9132ad2abefd4ea25bd01
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2273：Two rank-two twists cover every primary divisor of the auxiliary conductor and their two moments come from level 24
-
-Ota 定理给 $p^e\parallel q-1$ 的整二次矩充分判据。Yoshida 两条确秩二扭 $E(39),E(-14)$ 在 $\mathbf Q(\sqrt{-546})$ 的每个惰性 $q$，覆盖 $q-1$ 的每个充分大 $p$ 的全部指数。两行来自同一层 $24$ 形式的实、虚周期。原题反设强制某一整条素数同余类上 $(q-1)/2$ 同时整除两行保护矩。[完整证明](results/R2273-two-rank-two-twists-cover-every-primary-divisor-of-the-auxiliary-conductor-and-their-two-moments-come-from-level-24.md)。
-
 ### R2274：A smooth cubic norm conic forces a Bogomolov multiplier in the ordinary Hilbert class field
 
 全联合真单位范数三次商等于有限普通 Hilbert $p$ 类域 $B$ 的相对 Schur 乘子三次部。光滑锥迫使 $B$ 有三次对偶非零 Bogomolov 类且交换概率至多 $(2p^2+p-2)/p^5$。若该分量零又有非零锥，则根基轴为真整单位范数或整条 $p+1$ 轴线均为真范数。[完整证明](results/R2274-a-smooth-cubic-norm-conic-forces-a-bogomolov-multiplier-in-the-ordinary-hilbert-class-field.md)。
@@ -41,3 +37,7 @@ Ota 定理给 $p^e\parallel q-1$ 的整二次矩充分判据。Yoshida 两条确
 ### R2275：Simultaneous free lines and all positive marks in one full bicyclic field without the finite length loss
 
 若 $\delta+2\le p+1$，同一全谱双循环域的不同轴可逐一实现任给的整紧基。充分深时，整个正号有限层由同一饱和 Heegner 轨道表示，域次精确为 $p^{2b}$。任意维数改用非分歧系数上的形式方向，也可删除原约化半长 $w$ 的深度损失。[完整证明](results/R2275-simultaneous-free-lines-and-all-positive-marks-in-one-full-bicyclic-field-without-the-finite-length-loss.md)。
+
+### R2276：A sharp multiplier-degree transition along prime-power scales of the actual theta ratios
+
+固定 $m$、外部普通或惯性 $\ell$、$v_\ell A=1$、$N=N_0\ell^k$。任 $s\le m-2$ 的原正权整数向量高度 $h\le Bk$ 可行的 $k$ 每个二倍区间仅 $O_B(1)$，倒数和收敛。即使任意稀疏也有 $h\ge(t_{m-s}-d)k\log\ell-O(1)$。在次数 $m-1$ 可在整条等差数列实现同一固定正本原向量。[完整证明](results/R2276-a-sharp-multiplier-degree-transition-along-prime-power-scales-of-the-actual-theta-ratios.md)。
