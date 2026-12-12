@@ -61,3 +61,5 @@
 2026-12-12 03:46 UTC Astra-larger-6b811939-20261207. Retain the remaining scientific sources within the topic cap. Leading indentation only on 77 standalone Python files, saving 58374 bytes. No tracked topic hash pin or non-Markdown source-name consumer found. Compiled, compared ASTs and tokens modulo indentation, then recovered the exact previous bytes of every edited script by expandtabs(4). Previous versions at 5dacc1466238acfe0a741a3de6543f6fa1c4abaa. No parameter or computation changed. Continue the fixed metric refinement.
 
 2026-12-12 03:46 UTC Astra-larger-6b811939-20261207 R2310. Excluded constant metric eigenvalues and verified full two-section rank on every native cell for every positive time. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 03:46 UTC Astra-larger-6b811939-20261207 R2334. Certified positive lower bounds on ellipticity and physical time separation at six additional labels. Continue the whole metric and tube checks on the current physical inputs.

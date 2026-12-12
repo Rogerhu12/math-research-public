@@ -61,3 +61,5 @@
 - [R2363](results/R2363-the-actual-affine-core-keeps-both-asymptotic-lines-and-pays-two-strictly-positive-loads.md) 最宽实物仿射压缩核精确保留两渐近线，有显式双正能量和法高的全时界。
 
 - [R2310](results/R2310-full-rank-and-strict-whole-movie-descent-on-the-fine-physical-sphere.md) 12096 次满次数模素互素检验覆盖全部正时刻和 576 条原生区间。固定 R2151 初面可严格降低真正全时全域峰值，未给统一步长。
+
+- [R2334](results/R2334-six-quantitative-all-time-separation-bounds-for-the-elliptic-curvature-root.md) 两个候选窗内六处真材料标号的复根有严格全时分离速率。盘上模方导数 >6.9407，肩上实部导数 >.0018095。
