@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2268（The exact minimum number of split primes in the joint norm conic）**。严格维数三、交替秩二时，联合范数解最少有效完全分裂素位数由同一二次式确定。零式为零，分裂二次式为一，其余为二。有效位为零尚不足以成为全局单位范数。[完整证明](results/R2268-the-exact-minimum-number-of-split-primes-in-the-joint-norm-conic.md)。
+
 - **R2267（Every usual class has a cyclic splitting field of its period and an exact Weil–Châtelet kernel）**。任意原通常类包括有限约化部分，都能在次数恰等于周期的驯循环域中消失，整个 Weil–Châtelet 核正是给定循环群。由一条实际 Heegner 迹的饱和轨道可指定任一本原正号有限 Selmer 向量，两独立类同时达到两阶乘积的下界。[完整证明](results/R2267-every-usual-class-has-a-cyclic-splitting-field-of-its-period-and-an-exact-weil-chatelet-kernel.md)。
 
 - **R2266（Large admissible study primes and the exact average required of the tame quaternion moment）**。独立核实 $E_{34}$ 秩至少二及大可用素因子的对数总量 $X/4+o(X)$。在尚未独立证明的 Jaswal 检验与密度命题下，写出精确计数好素数的加权平均。未把该预印本的非消失检验作为已证输入。[完整证明](results/R2266-large-admissible-study-primes-and-the-exact-average-required-of-the-tame-quaternion-moment.md)。
