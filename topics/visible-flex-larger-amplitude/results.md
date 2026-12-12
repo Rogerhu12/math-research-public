@@ -37,3 +37,5 @@
 - [R2501](results/R2501-zeroth-order-continuation-for-the-exact-metric-on-a-material-annulus.md) 两渐近斜率的加权导数消除二次项，零阶上界和分离即可逐片延拓，给出有号误差传播。
 
 - [R2518](results/R2518-physical-second-variation-of-the-projected-gram-residual.md) 八个实物截面中所测最大抵消约 4.11%，.972 上投影压力选出二次回缩，独立峰却升至 .15525 ppb。
+
+- [R2497](results/R2497-global-scale-of-thirty-physical-material-spline-fields.md) 三十个真实位置增量的共同尺度 .005983402174619785 保留全时全域一 ppm。
