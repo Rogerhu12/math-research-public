@@ -455,3 +455,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.824.** [Sharp continuity and finite variation bounds for the actual real mixed equation](results/R57-824.md). 局部谱隙给长度对数且中间乘积有界的字。实群上存在同一紧支撑分布解，对凹模 η 连续的充要条件为 ∫₀¹η(u)log(1/u)du/u 收敛。指数权的最小截断变差为 (log log D)² 量级。
 
 - **R57.825.** [Optimal exponential variation at all truncations in a single compatible arithmetic solution](results/R57-825.md). 若一原行在集外通常主部全无限，则可取同一相容整解达到每阶最优 (log log D)² 变差。给定指数权，实群上它由 R824 的紧支撑分布和任意小的光滑齐次修正表示。
+
+- **R57.826.** [A three-quarter factorial bound in every direction and simultaneous half-degree bounds in all rational directions](results/R57-826.md). 若一原行在集外通常主部全无限，则同一个相容整解每个次数 r 的代价可降至 (r!)^{3/4} 乘指数，全部固定有理方向同时保留半次数阶乘界。矩阵指数生成函数为至多四阶整函数。
