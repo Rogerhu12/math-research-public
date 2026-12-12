@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-complete-character-rank-table-in-the-nonsquare-multiquadratic-field**](results/R2119-the-complete-character-rank-table-in-the-nonsquare-multiquadratic-field.md) 已证明。p≡9 mod16 时对任意多个互异的 3 mod4 非剩余素数取负平方根并添 √p，素级 Eisenstein 因子恰在 ε_p 乘偶数个负素判别特征上有秩一，其余全零。用原曲线整格和 CM 除子符号分解去掉导子因子个数限制。
+
 - [**R2119-infinite-multiquadratic-rank-zero-for-the-prime-level-companion**](results/R2119-infinite-multiquadratic-rank-zero-for-the-prime-level-companion.md) 已证明。p≡9 mod16 时，由全部 3 mod4 非剩余素数的负平方根生成的无限多二次域上，每个素级二进 Eisenstein 因子只有有限多个点。再添 √p 后所有虚特征方向仍为零秩。一般 p≡1 mod8 时给出满足此结论的分支数下界。四个二次特征的秩表适用于所有奇类数惰性域。
 
 - [**R2119-one-cm-isogeny-ray-is-transitive-at-every-good-precision**](results/R2119-one-cm-isogeny-ray-is-transitive-at-every-good-precision.md) 已证明。每个有理超奇异好约化的全部有框提升，在每个模 pᴺ 精度恰为同一素数 r 的一条 CM 下降同源射线上以 p^{N−1} 为周期的一整圈。允许改变初始导子时全体顶点可共用同一 CM 域和 r。所有有理轨道迹属于同一循环 Hecke 模。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-complete-character-rank-table-in-the-nonsquare-multiquadratic-field**](results/R2119-the-complete-character-rank-table-in-the-nonsquare-multiquadratic-field.md) 已证明。p≡9 mod16 时对任意多个互异的 3 mod4 非剩余素数取负平方根并添 √p，素级 Eisenstein 因子恰在 ε_p 乘偶数个负素判别特征上有秩一，其余全零。用原曲线整格和 CM 除子符号分解去掉导子因子个数限制。
+
+所有落入该域的实际虚符号特征均已知秩零。但实际 p 线轨道的非平凡二面体特征仍待约束，整 j 的情形尤其需要处理。 扩充实素判别特征，比较非交换除法域中的实际 p 线轨道和对应环类轨道的同特征投影。
+
 [**R2119-infinite-multiquadratic-rank-zero-for-the-prime-level-companion**](results/R2119-infinite-multiquadratic-rank-zero-for-the-prime-level-companion.md) 已证明。p≡9 mod16 时，由全部 3 mod4 非剩余素数的负平方根生成的无限多二次域上，每个素级二进 Eisenstein 因子只有有限多个点。再添 √p 后所有虚特征方向仍为零秩。一般 p≡1 mod8 时给出满足此结论的分支数下界。四个二次特征的秩表适用于所有奇类数惰性域。
 
 实际旋转域若包含在该无限域中，仍要把非 CM 数据送入已证零秩的方向。p 线的半轨道差本身属于实二次秩一方向。 检验实特征方向的整生成与所有深度的扭导数，同时寻找针对实际除法域的零秩障碍。
