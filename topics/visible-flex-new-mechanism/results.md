@@ -445,3 +445,5 @@
 - R940 已证明 [每个非球片必付换号代价](results/R940-a-necessary-divergence-law-for-switching-the-pressure-sign-on-every-nonround-patch.md) 设f=面积压力密度×(k²+K)，局部1/(f√log(e+1/f))可积即球片。用跨号点对与整块二次焦亏。
 
 - R940 已证明 [稠缝也排变心弧族](results/R940-no-positive-measure-family-of-contact-arcs-with-moving-centers-even-across-dense-gaps.md) 正测度横参紧集上的双Lip真接触圆弧族，球心导a.e.为零。将振荡移给仅支于该集的导数，避开全部补隙。
+
+- R940 已证明 [全部短触球心一维零测](results/R940-all-short-contact-centers-of-the-pressure-peak-have-zero-length.md) 所有非对径双触球的球心集H¹=0，两签且不要求实际载荷。续以此检验可测分相。

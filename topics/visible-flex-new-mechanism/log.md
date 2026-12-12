@@ -420,3 +420,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 18:26:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保留短三次与真接触极限的完整问题链接](notes/2026-12-12-shortened-real-time-cubics-and-the-initial-contact-limit.md)，继续首隙联合纠正和压力签分解。
 
 - 2026-12-12 18:42:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [稠缝也排变心弧族](results/R940-no-positive-measure-family-of-contact-arcs-with-moving-centers-even-across-dense-gaps.md) 正测度横参紧集上的双Lip真接触圆弧族，球心导a.e.为零。将振荡移给仅支于该集的导数，避开全部补隙。
+
+- 2026-12-12 18:47:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全部短触球心一维零测](results/R940-all-short-contact-centers-of-the-pressure-peak-have-zero-length.md) 所有非对径双触球的球心集H¹=0，两签且不要求实际载荷。续以此检验可测分相。
