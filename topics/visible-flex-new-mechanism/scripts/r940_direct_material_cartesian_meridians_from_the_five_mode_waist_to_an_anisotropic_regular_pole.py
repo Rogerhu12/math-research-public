@@ -444,36 +444,131 @@ def axis_increment(p,s):
         W=basis3(v,t,k)
         x+=sum(W[k+q]*C[p][k][6*s,q] for q in range(4))
     return x
-def process(section,angles_left,angles_right):
-    stats=Counter();fails=[]
-    d=cfg["mesh"]
-    for j in range(section,cfg['quadrant'],4):
-        mid=len(cfg['ids'])-1
-        A0=full_panel(mid,j)
-        center=[make_field(A0,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-        for p in range(mid+1):
-            if p==mid:new=center
-            else:
-                mat=full_panel(p,j)
-                new=[make_field(mat,k,cfg,k+2==len(d)) for k in range(len(d)-1)]
-            for k,((X,g),(_,W)) in enumerate(zip(new,center)):
-                a=one-d[k];b=one-d[k+1];last=k+2==len(d)
-                zeroG=[[Poly([zero]) for a in r] for r in g]
-                R=[zipsub(u,w) for u,w in zip(g,W)] if p!=mid else zeroG
-                H=W+R+R+zeroG
-                if p==0:H.append(dots(X[:3],X[:3]))
-                why=cover(cfg,X,X,H,a,b,last,p==0,stats)
-                if why:fails.append([j,p,k]+why)
-        stats["angles"]+=1
-        if j%64==section:log("RANGE",lo=angles_left,j=j,counter=stats,seconds=time.monotonic()-begin)
-        if sum(v for key,v in stats.items() if key not in ["ok","depth","angles","resolution"])>cfg["stop_after"]:break
-    jobs_out.put((section,stats,fails))
-def watched(*args):
-    try:process(*args)
+
+from functools import lru_cache
+@lru_cache(None)
+def bern(n):
+    # Bernstein coefficients on [0,1] to powers of x in [-1,1].
+    L=Poly([one/2,-one/2]);R=Poly([one/2,one/2])
+    def po(P,a):return P**a if a else Poly([one])
+    col=[po(R,k)*po(L,n-k)*comb(n,k) for k in range(n+1)]
+    return Matrix([[p[j] for p in col] for j in range(n+1)])
+@lru_cache(None)
+def shrink(n,side,transpose):
+    v=[[A(comb(i,j)*side**(i-j))/(2**i) if i>=j else zero for i in range(n)] for j in range(n)]
+    return Matrix([list(t) for t in zip(*v)] if transpose else v)
+@lru_cache(None)
+def nodes(n):
+    # Bisection certificates with disjoint isolating intervals.
+    t=Poly([zero,one]);p=Poly([one]);q=t
+    for i in range(1,n):
+        p,q=q,((2*i+1)*t*q-i*p)*(one/(i+1))
+    out=[]
+    for r in np.polynomial.legendre.leggauss(n)[0]:
+        a=exact(r)-A("1e-12");b=exact(r)+A("1e-12")
+        assert a>-1 and b<1 and q(a)*q(b)<0
+        assert not out or a>out[-1][0]
+        for _ in range(83):
+            m=(a+b)/2
+            if q(a)*q(m)<0:b=m
+            elif q(m)*q(b)<0:a=m
+            else:raise ValueError("uncertain polynomial sign")
+        z=a.union(b)
+        weight=one/((1-z*z)*q.derivative()(z)**2)
+        out.append((z,weight))
+    assert sum(w for x,w in out)>A(".9999999999") and sum(w for x,w in out)<A("1.0000000001")
+    return out
+@lru_cache(None)
+def rule(n,d,transpose):
+    rows=[[x**j if j else one for j in range(d)] for x,w in nodes(n)]
+    return Matrix([list(v) for v in zip(*rows)] if transpose else rows)
+def norm(a):
+    return sum(x*x for x in a).sqrt()
+def quad_price(fields,top,low,final,depth=0):
+    global stats
+    n=cfg['method']
+    u0=[M[0,0] for M in fields[:3]]
+    v0=[M[0,0] for M in fields[3:]]
+    w0=norm(cross(u0,v0))
+    dr=zero;da=zero;rad=[];E=[]
+    for M in fields:
+        c=zero;rr=zero
+        for i,L in enumerate(M.tolist()):
+            for j,x in enumerate(L):
+                rr+=2*x.rad()
+                if i+j:
+                    d=(2**(i+j))*abs(x)
+                    c+=d
+                    if i:dr+=d
+                    else:da+=d
+        rad.append(c);E.append(rr)
+    du=norm(rad[:3]);dv=norm(rad[3:])
+    nu=norm(u0)+du;nv=norm(v0)+dv
+    change=du*nv+norm(u0)*dv
+    if not (change*5<w0*2):
+        if depth>15:raise RuntimeError("analytic radius")
+        def shift(side):
+            if dr>da:return [shrink(M.nrows(),side,False)*M for M in fields]
+            return [M*shrink(M.ncols(),side,True) for M in fields]
+        if dr>da:
+            mid=(top+low)/2
+            return (quad_price(shift(-1),top,mid,final,depth+1)+quad_price(shift(1),mid,low,final,depth+1))/2
+        return (quad_price(shift(-1),top,low,final,depth+1)+quad_price(shift(1),top,low,final,depth+1))/2
+    stats["leaves"]+=1;stats["depth"]=max(stats["depth"],depth)
+    def sample(M):
+        return (rule(n,M.nrows(),False)*M*rule(n,M.ncols(),True)).tolist()
+    a,b,c,d,e,f=map(sample,fields)
+    result=zero;pts=nodes(n)
+    for i,(x,w) in enumerate(pts):
+        length=((1-x)*top+(1+x)*low)/2 if final else one
+        acc=zero
+        for j,(_,w2) in enumerate(pts):
+            l=b[i][j]*f[i][j]-c[i][j]*e[i][j]
+            m=c[i][j]*d[i][j]-a[i][j]*f[i][j]
+            p=a[i][j]*e[i][j]-b[i][j]*d[i][j]
+            acc+=w2*(l*l+m*m+p*p).sqrt()
+        result+=length*w*acc
+    # For any fixed real choice in the coefficient boxes the square
+    # root is analytic for both complex coordinates of modulus <= 2.
+    # A product Gauss rule integrates each degree through 2n-1.
+    # Sum the one-variable Chebyshev tail on the 7/2 ellipse twice,
+    # with the positive rule of total mass one.
+    rho=A(7)/2
+    mult=2*top if final else one
+    err=8*mult*(2*w0)/(rho**(2*n)*(1-1/rho))
+    # Replace the fixed polynomial at every integration point by
+    # the actual Taylor remainders in their coefficient enclosures.
+    err+=mult*(norm(E[:3])*nv+nu*norm(E[3:]))
+    return result+unit*err
+def cell(B,j):
+    a=one-cfg['mesh'][j];b=one-cfg['mesh'][j+1]
+    last=j+2==len(cfg['mesh'])
+    h=cfg['h'];dv=a-b
+    U=[];V=[]
+    for k in range(3):
+        row=[Poly(v) for v in B[18*j+6*k:18*j+6*(k+1)]]
+        u=grad(row,dv)
+        v=[z.derivative()*(one/h) for z in row]
+        if last:v=down(v,dv)
+        U.append(bern(4)*Matrix([[z[i] for i in range(cfg['order']+1)] for z in u]))
+        V.append(bern(len(v)-1)*Matrix([[z[i] for i in range(cfg['order'])] for z in v]))
+    return quad_price(U+V,a,b,last)*dv*2*h
+def process(section):
+    global stats
+    stats=Counter()
+    try:
+        total=[zero for _ in cfg["ids"]]
+        for j in range(section,cfg["quadrant"],4):
+            for p in range(len(total)):
+                B=full_panel(p,j)
+                total[p]+=sum(cell(B,z) for z in range(len(cfg["mesh"])-1))
+            stats["panels"]+=1
+            if j%24==section:log("A_PROGRESS",panel=j,stats=stats,seconds=time.monotonic()-begin)
+        jobs_out.put((section,[str(z) for z in total],dict(stats)))
     except BaseException:
         import traceback
         traceback.print_exc()
-        jobs_out.put((args[0],None,None))
+        jobs_out.put((section,None,None))
         raise
 def main():
     global cfg,coeff,models,waist_k,jobs_out,begin,layers
@@ -502,58 +597,35 @@ def main():
     dx=models[0][0][0]
     dy=angles(pi/2,V[0][:n],cfg["top"],2*nt,D,C)[0][1]
     allfields=local_coefficients(cfg,scale)
-    records=[]
-    for k0,(v0,ang) in enumerate(cfg["witnesses"]):
-        i=[0,4][k0]
-        j=int(ang*2*nt/np.pi)
-        k=max(l for l,r in enumerate(cfg["fine"]) if r<=v0)
-        y=A(str(ang))/cfg["h"]-(2*j+1)
-        assert y>-1 and y<1
-        u=(A(str(v0))-cfg["mesh"][k])/(cfg["mesh"][k+1]-cfg["mesh"][k])
-        assert u>0 and u<1
-        def value(P):
-            d=len(P)-1
-            return sum(c(y)*comb(d,h)*u**h*(1-u)**(d-h) for h,c in enumerate(P))
-        def tensor(p):
-            X,G=make_field(full_panel(p,j),k,cfg,False)
-            return [value(row) for row in G]
-        layers=allfields
-        a,b,c=tensor(len(V)-1)
-        det=a*c-b*b
-        assert det>0 and a>0
-        for count in (6,):
-            layers=allfields[:count]
-            X,Y,Z=tensor(i)
-            mid=(X*c+Z*a-2*Y*b)/(2*det)
-            diff=(mid*mid-(X*Z-Y*Y)/det).sqrt()
-            entry=dict(label=k0,pose=cfg['ids'][i+1],powers=count,
-                high=str((mid+diff-1)*1000000),low=str((1-mid+diff)*1000000))
-            records.append(entry)
-            log("TRUE_PEAK",**entry)
+
     layers=allfields
-    dx+=axis_increment(0,0);dy+=axis_increment(0,1)
-    log("PATCH_WAIST",scale=str(scale),x=str(dx*scale),y=str(dy*scale),gap=str((dx-dy)*scale),spans=len(cfg['mesh'])-1)
-    assert dx-dy>cfg["radius"]*3/5
-    assert nt%4==0
+    nodes(cfg["method"])
     jobs_out=mp.get_context("fork").Queue()
     children=[]
     for k in range(4):
-        z=mp.get_context("fork").Process(target=watched,args=(k,k*nt//4,(k+1)*nt//4))
+        z=mp.get_context("fork").Process(target=process,args=(k,))
         z.start();children.append(z)
-    stats=Counter();fails=[];seen=set()
+    total=[zero for _ in V]
+    records=[]
     for _ in children:
-        k,badges,why=jobs_out.get(timeout=18200)
-        if badges is None:raise RuntimeError(k)
-        assert k not in seen
-        seen.add(k)
-        dep=badges.pop("depth",0);res=badges.pop("resolution",0);stats["resolution"]=max(stats["resolution"],res);stats.update(badges)
-        stats["depth"]=max(stats["depth"],dep)
-        fails+=why
+        j,vals,stat=jobs_out.get(timeout=18500)
+        if vals is None:
+            for p in children:p.terminate()
+            raise RuntimeError(j)
+        records.append(dict(section=j,values=vals,stats=stat))
+        total=[p+A(q) for p,q in zip(total,vals)]
     for p in children:
         p.join();assert p.exitcode==0
-    assert len(seen)==4
-    result=dict(stats=dict(stats),bad=sorted(fails),quadrant=nt,limit=cfg["limit"])
-    dest=out/"disks.json";dest.write_text(json.dumps(result))
-    result.pop("bad")
-    log("ENTIRE_SEVENTEEN",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+    assert sorted(q["section"] for q in records)==list(range(4))
+    assert sum(q["stats"]["panels"] for q in records)==nt
+    areas=[p*scale*scale*8 for p in total]
+    labels=cfg['ids'][1:]+[18]
+    table=[]
+    for j,area in enumerate(areas):
+        row=dict(label=labels[j],area=str(area),ppm=str((area/areas[-1]-1)*1000000))
+        table.append(row)
+        log("AREA_CERT",**row)
+    path=out/"quadrature.json"
+    path.write_text(json.dumps(dict(sections=sorted(records,key=lambda x:x["section"]),rows=table),sort_keys=True))
+    log("AREA_END",sha=hashlib.sha256(path.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
