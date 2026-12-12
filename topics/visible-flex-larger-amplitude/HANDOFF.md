@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 73bf6c9b1b25113c93918ce572b641613d0e10eb
+Latest README comparison: 2ebe1af22854c173b3cbd3d3a1be069de0977070
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/82766989d057a51eed7ba7739e440af3a1db9584/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -44,3 +44,5 @@ Latest README comparison: 73bf6c9b1b25113c93918ce572b641613d0e10eb
 [R2699](results/R2699-two-global-tangent-fields-lower-rms-strain-while-transferring-the-late-b-maximum-to-the-shoulder.md) 原 B 的 .972 与 1，法高消元后的两切场能降均方，但整球峰转到肩部并上升。
 
 [R2617](results/R2617-a-round-sphere-error-bound-for-the-true-marked-conformal-dilation.md) 三镜归一的真共形差图在 R2151 原球上弦位移 RMS <6.12e−9、导数 RMS <9.68e−9。由候选面积密度和曲率给出真伸缩因子的逐点界。
+
+[R2786](results/R2786-the-terminal-sphere-passes-the-full-metric-test-on-the-same-modified-initial-input.md) R2698 共同初面的终点 1 和 .776 也严格低于 .01 ppb，连同 R2754 共九个完整球面。原 B 末态的下界不移借给新初面。
