@@ -1,4 +1,4 @@
-name: Test undamped material strain using band solves as preconditioners
+name: Enclose shared phase normal-curvature ratios on the full fixed time interval
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5]
+        part: [0,1,2]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 2b42d9f5b6eddf02b48df64ba7a3e7b2168fc6e7
+      NEW_SOURCE: 0b5d23510aca1957e7a8fa555dfd6f4cd42c26f2
       LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-krylov-${{ matrix.part }}
+          name: coupled-complete-cap-ratio-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
