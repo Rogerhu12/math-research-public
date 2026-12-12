@@ -105,7 +105,7 @@ def geometric_rows(z,fields,r):
     return np.array(rows),np.asarray(vals)
 
 
-def fit(K,tk,den,bank,B,geo,H,nodes,scales,r,trust):
+def fit(K,tk,den,bank,B,geo,H,nodes,scales,r,trust,extra_rows=()):
     d=bank.shape[1];wl=np.linalg.inv(np.linalg.cholesky(H));rows=[];rhs=[]
     def add(A,b):
         rows.extend(A);rhs.extend(b)
@@ -121,6 +121,7 @@ def fit(K,tk,den,bank,B,geo,H,nodes,scales,r,trust):
         z=sigma*geo.jets(C);w=np.array([sigma*geo.jets(v) for v in V])
         m,price=geometric_rows(z,w,r)
         add(np.c_[m,np.zeros(len(m))],np.maximum(0.,.99965-price))
+    for gradients,bounds in extra_rows:add(np.c_[gradients,np.zeros(len(gradients))],bounds)
     sol=linprog([*np.zeros(d),1],A_ub=np.asarray(rows),b_ub=np.asarray(rhs),
                 bounds=[(-trust,trust)]*d+[(0.,2.)],method='highs')
     if not sol.success:raise ArithmeticError(sol.message)
@@ -156,15 +157,17 @@ def certify(K,Y,den,ep,cap,cells,scales,stop,o):
                 inherited_cells=len(cells)-len(active),visited=proof)
 
 
-def main():
+def main(read_world=read, field_builder=None, direction_builder=None, anchor_test=None,
+         source=RUN, digest=HASH, choice=CHOICE, report=OUT, parameters=PAR):
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);ctx.prec=180
-    K,tk,den,ep,R,cap,guards,cells,nodes,scales,old=read(p);r=float(cap/10)
+    K,tk,den,ep,R,cap,guards,cells,nodes,scales,old=read_world(p);r=float(cap/10)
     site=parent.core.parent.points;Basis=parent.core.parent.geom.Basis;nx,ny=K.shape[1:3]
-    peak=np.array(old['worst'][CHOICE])[:,1:]
+    peak=np.array(old['worst'][choice])[:,1:]
     q=np.unique(np.vstack([site((39,43),.31),site((31,37),.609),peak]),axis=0)
     extra=[v['q'] for v in R.get('witnesses',[]) if isinstance(v,dict) and np.asarray(v.get('q')).shape==(2,) and np.all(np.isfinite(v['q']))]
     zq=np.unique(np.vstack([site((37,41),.337),site((31,35),.791),peak,*([np.array(extra)] if extra else [])]),axis=0)
-    bank,centers=build(K,tk,den,peak,zq,Basis)
+    if field_builder is None:bank,centers=build(K,tk,den,peak,zq,Basis)
+    else:bank,centers=field_builder(K,tk,den,peak,zq,Basis,ep,guards)
     B=Basis(q,nx,ny,1);geo=Basis(zq,nx,ny,2);T0=B.jets(K[0].astype(float)/den)[:,1:3];H=T0@T0.swapaxes(1,2)
     # Check the focal linearization on the actual terminal surface at a simple principal curvature.
     sigma=float(scales[-1])/UNIT
@@ -177,10 +180,14 @@ def main():
     fd_h=2.**-16
     finite=(frame(z[idx:idx+1]+fd_h*dz[idx:idx+1])[3][0,1]-frame(z[idx:idx+1]-fd_h*dz[idx:idx+1])[3][0,1])/(2*fd_h)
     if abs(finite-derivative)>1.e-6*(1+abs(derivative)):raise ArithmeticError(('terminal curvature derivative',finite,derivative))
-    dirs=[];lin=[]
-    for tr in (.025,.085):
-        d,val=fit(K,tk,den,bank,B,geo,H,nodes,scales,r,tr);dirs.append(d);lin.append(val)
-    simple=np.zeros(len(dirs[0]));simple[1]=.06;dirs.append(simple)
+    if direction_builder is None:
+        dirs=[];lin=[]
+        for tr in (.025,.085):
+            d,val=fit(K,tk,den,bank,B,geo,H,nodes,scales,r,tr);dirs.append(d);lin.append(val)
+        simple=np.zeros(len(dirs[0]));simple[1]=.06;dirs.append(simple)
+    else:dirs,lin=direction_builder(K,tk,den,bank,B,geo,H,nodes,scales,r,old)
+    changes=[np.tensordot(bank,d,axes=(1,0)) for d in dirs]
+    del bank
     q0=np.unique(np.vstack([q,site((47,53),.565)]),axis=0);b0=Basis(q0,nx,ny,1)
     v=b0.jets(K[0].astype(float)/den)[:,1:3];white=np.linalg.inv(np.linalg.cholesky(v@v.swapaxes(1,2)))
     early=np.unique(np.r_[tk[tk>=.76],(nodes[:-1][nodes[:-1]>=.77]+nodes[1:][nodes[:-1]>=.77])/2,np.linspace(.77,1.,53)])
@@ -190,28 +197,29 @@ def main():
             s=np.interp(t,nodes,scales)/UNIT;Z=s*(white@b0.jets(source_at(Y,t,tk)/den)[:,1:3]);lo,hi=contraction.generalized(Z)
             m=min(m,lo.min());M=max(M,hi.max())
         return float(max(1-m,M-1))
-    reference=pre(K);meta=[];pending=[];candidates=[]
-    for j,d in enumerate(dirs):
-        dK=np.tensordot(bank,d,axes=(1,0))
+    reference=pre(K);meta=[];pending=[]
+    for j,dK in enumerate(changes):
         for f in (1.,.5,.25,.125,.0625):
             Y=K+np.rint(f*den*dK).astype(np.int64)
             if np.max(abs(Y))>=2**53 or not np.array_equal(Y[0],K[0]):raise ValueError('bad new dyadic world')
+            if anchor_test is not None:anchor_test(K,Y,den,ep,guards)
             cost=pre(Y);end=contraction.endpoint_prices(Y,den,ep,guards)(int(scales[-1]))
             idx=len(meta);meta.append(dict(direction=j,fraction=f,pre=cost,endpoint=end))
-            if cost<reference-1.e-7 and end['valid']:pending.append((cost,idx));candidates.append((idx,Y))
-    D=dict(finished=False,source=RUN,sha256=HASH,parent_choice=CHOICE,initial_diameter_upper=ep['D_rational'],
+            if cost<reference-1.e-7 and end['valid']:pending.append((cost,idx))
+    D=dict(finished=False,source=source,sha256=digest,parent_choice=choice,initial_diameter_upper=ep['D_rational'],
            unchanged_true_scale_law=True,curvature_differential=[float(derivative),float(finite)],centers=centers.tolist(),linearized=lin,pre_parent=reference,trials=meta)
-    def save():(o/OUT).write_text(json.dumps(D))
+    def save():(o/report).write_text(json.dumps(D))
     save()
     if not pending:D.update(finished=True,selected=None);save();print('no directional world passed the endpoint and peak pretest',meta,flush=True);return
     stop=int(os.environ['BOUR_SCIENCE_START'])+308*60
     cover=base.repair.cover;cover.DEN=den;cover.OUT=o;cover.prove(K,ep,[],stop,{},lambda:None)
-    valid=[];worlds=dict(candidates)
+    valid=[];worlds={}
     for _,i in sorted(pending):
         if time.time()>stop-40*60:break
-        test=certify(K,worlds[i],den,ep,cap,cells,scales,stop-35*60,o);meta[i]['tube']=test;save()
+        Y=K+np.rint(meta[i]['fraction']*den*changes[meta[i]['direction']]).astype(np.int64)
+        test=certify(K,Y,den,ep,cap,cells,scales,stop-35*60,o);meta[i]['tube']=test;save()
         if test['complete']:
-            valid.append(i)
+            valid.append(i);worlds[i]=Y
             if len(valid)>=3:break
     D['tested_geometry']=[i for _,i in pending if 'tube' in meta[i]]
     D['unpriced_geometry']=[i for _,i in pending if 'tube' not in meta[i]]
@@ -240,7 +248,7 @@ def main():
                        waves=max(v[1] for v in vals),period=max(v[2] for v in vals),sections=vals)
     ok=[j for j in valid if result[j]['peak']<result[-1]['peak']-1e-7]
     selected=min(ok,key=lambda j:result[j]['peak'],default=None)
-    if selected is not None:np.savez_compressed(o/PAR,source=RUN,zip=HASH,choice=selected,denominator=den,controls=worlds[selected],times=tk,scale_knots=nodes,scale_units=scales)
+    if selected is not None:np.savez_compressed(o/parameters,source=source,zip=digest,choice=selected,denominator=den,controls=worlds[selected],times=tk,scale_knots=nodes,scale_units=scales)
     D.update(finished=True,selected=selected,independent=[len(ts),len(qf)],actual=result);save()
     for j in [-1,*valid]:print('true directed terminal world with continuous tube',j,result[j]['lower'],result[j]['upper'],result[j]['waves'],result[j]['period'],result[j]['worst'],flush=True)
     if selected is not None:print('selected certified directional world',selected,meta[selected]['tube']['changed_cells'],meta[selected]['endpoint'],flush=True)
