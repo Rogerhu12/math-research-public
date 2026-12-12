@@ -166,13 +166,19 @@ def run(options,root,out,cfg,V,K,n,scale,shared,old):
         A0=src.angles(A(0),pose[:n],cfg['top'],2*nang,degree,cfg['C'])[1]
         fields.append((B,A0))
     rule=gauss_rule(ng);constant=A(4**ng)/((2*ng+1)*comb(2*ng,ng)**2)
+    def panel_coefficients(j):
+        ma=fields[0][0]*fields[0][1][j]
+        for b,a in fields[1:]:ma+=b*a[j]
+        return ma.tolist()
+    return integrate_position_panels(spec,out,cfg,nang,ng,rule,constant,diag,index,frac,panel_coefficients)
+
+
+def integrate_position_panels(spec,out,cfg,nang,ng,rule,constant,diag,index,frac,panel_coefficients):
     total=[A(0),A(0)];leaves=0;last=len(cfg['mesh'])-2
     first,end=spec.get('panels',[0,nang])
     if not 0<=first<end<=nang:raise ValueError('invalid angular sector')
     for j in range(first,end):
-        ma=fields[0][0]*fields[0][1][j]
-        for b,a in fields[1:]:ma+=b*a[j]
-        raw=ma.tolist()
+        raw=panel_coefficients(j)
         for k,(left,right) in enumerate(zip(cfg['mesh'],cfg['mesh'][1:])):
             dw=right-left
             M=[r[:] for r in raw[18*k:18*k+18]]
