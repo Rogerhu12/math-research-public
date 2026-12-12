@@ -37,3 +37,5 @@
 - [R2531](results/R2531-the-entire-sphere-outside-a-finite-semialgebraic-curve-set.md) 原面全部 576 径片、577 边圈和两条子午线通过结式筛，持续特征点至多占有限条半代数曲线和孤点。
 
 - [R2535](results/R2535-exact-elimination-of-nonvertical-persistent-characteristic-curves-on-four-native-bands.md) 肩盘各两条径带三个时间段均严格排除随半径变化的持续特征曲线。
+
+- [R2517](results/R2517-two-physical-later-clock-wave-tests-on-the-canonical-third-initial-surface.md) 原 .71 结点的半幅波在 .31640625 将整环降至 .677 ppb，.703125 的旧时间插值误差仍大。
