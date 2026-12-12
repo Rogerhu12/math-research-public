@@ -63,3 +63,5 @@
 - [R2236](results/R2236-the-complete-three-length-calibrated-thick-sphere-stays-within-35-751-ppb-of-its-original-metric.md) 三条镜边等长标定全程误差 <35.751 ppb，reach>.33079998。
 
 - [R2473](results/R2473-no-entirely-parabolic-knot-circle-at-any-time.md) 原面全时全径向结点都有角见证 |K|>.12567，非退化结点圆抛物点有限。
+
+- [R2477](results/R2477-all-time-transverse-material-annulus.md) 原面 x 在 [.273232,1.056029] 内整环全时两支都满足 dx(v)dz(v)>1/16。
