@@ -78,15 +78,19 @@ def source_meta(p):
         meta={k:w[k] for k in ('spatial_denominator','reference_controls','reference_spatial_denominator','log_metric','log_metric_denominator','initial_product','clock')}
         if K.shape!=(436,97,101,3) or any(not np.array_equal(v,cif[k]) for k,v in meta.items() if k!='spatial_denominator') or any(not np.array_equal(v,old[k]) for k,v in meta.items()):raise ValueError('different frozen tensor or clock')
     return K,ref,meta,sha,row
-def main():
+def main(field_builder=modes,prepare=None,report_name=OUT,parameter_name=PAR,description="off_peak_period_area"):
     ctx.prec=196;p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);K,cross,meta,sha,row=source_meta(p);d=int(meta['spatial_denominator']);rd=int(meta['reference_spatial_denominator']);ref=meta['reference_controls'];f=meta['log_metric'];fd=int(meta['log_metric_denominator']);pr=meta['initial_product'];w=F(int(pr[0]),8);c=F(int(pr[1]),int(pr[2]))
-    info=dict(finished=False,source=ANCHOR_RUN,archive=ANCHOR_ZIP,control=sha,model=check_model(),rank={},trials=[],selected=None)
-    def save():(out/OUT).write_text(json.dumps(info))
+    info=dict(finished=False,source=ANCHOR_RUN,archive=ANCHOR_ZIP,control=sha,physical_basis=description,trials=[],selected=None)
+    def save():(out/report_name).write_text(json.dumps(info))
     save()
-    for name,Y in (('new_anchored_torus',K),('complete_conformal_crossover',cross)):
-        windows,left=check(Y);full=sum(sum(F(b-a,den) for a,b,den,_,_ in v)==1 for v in windows)
-        info['rank'][name]=dict(complete_slabs=full,windows=windows,unresolved=left)
-        print('all-times isothermic closure defect on the actual physical torus',name,full,len(left),flush=True);save()
+    if prepare is None:
+        info.update(model=check_model(),rank={})
+        for name,Y in (('new_anchored_torus',K),('complete_conformal_crossover',cross)):
+            windows,left=check(Y);full=sum(sum(F(b-a,den) for a,b,den,_,_ in v)==1 for v in windows)
+            info['rank'][name]=dict(complete_slabs=full,windows=windows,unresolved=left)
+            print('all-times isothermic closure defect on the actual physical torus',name,full,len(left),flush=True);save()
+    else:
+        info['auxiliary_chart']=prepare(meta,sha,row);save()
     del cross
     def white(q):return anchor.previous.target(q,ref,rd,float(w),float(c),f,fd)
     cert=law.parent.certified;cover=law.parent.cover;law.DEN=d;cert.DEN=d;cover.DEN=d;cert.prepare()
@@ -103,7 +107,7 @@ def main():
     flat=np.linalg.inv(W);target=quantities(np.concatenate([flat,np.zeros((len(grid),2,1))],axis=2),sh)
     fields=[];jac=[];value=[];report=[]
     for k in knots:
-        v,z,j,res,mask=modes(K[k]/d,B,W,full,WF,sh);fields.append(v);jac.append(j);value.append(z)
+        v,z,j,res,mask=field_builder(K[k]/d,B,W,full,WF,sh);fields.append(v);jac.append(j);value.append(z)
         report.append(dict(knot=k,shape_response=j.tolist(),period_area=z.tolist(),response_singular=np.linalg.svd(j[:,:3],compute_uv=False).tolist(),poisson_residual=res,free_controls=mask))
     fields=np.array(fields);BQ=law.Basis(q,*law.SH,1);der={k:np.stack([Wq@BQ.jets(z)[:,1:3] for z in fields[pos[k]]],axis=1) for k in knots}
     info.update(knots=knots,loads=report,target=target.tolist());save()
@@ -154,13 +158,13 @@ def main():
             seen.add(coef.tobytes());Y=build(coef);hi=cert.diameter(Y[0]);ep=law.endpoints(Y,raw,hi)
             val=law.prices(Y,bf,wf);rays=price_early(Y);rank_values=measure(Y)
             score=max(val['peak'],max(z[1] for z in rays));j=len(info['trials']);rec=dict(coefficients=coef.tolist(),trust=trust,penalty=weight,gain=gain,endpoint=ep,spectrum=val,early_rays=rays,periods_and_logarea=rank_values,comparison=score);info['trials'].append(rec);save()
-            print('integrated off-peak normal loads and true shape peak',j,score,hi,ep['signed'],flush=True)
+            print(description,'true shape peak',j,score,hi,ep['signed'],flush=True)
             if ep['valid'] and score<oldscore-1.e-9:pending.append((score,j,hi,coef))
     stop=int(os.environ['BOUR_SCIENCE_START'])+308*60
     for _,j,hi,z in sorted(pending,key=lambda v:v[0]):
         Y=build(z);s={k for k in knots if not np.array_equal(Y[k],K[k])};inh={k:0 for k in range(435) if hi<=cap and k not in s and k+1 not in s};rec=info['trials'][j];tube=dict(inherited=inh);rec['tube']=tube;save()
-        if not movie.geometry(cover,Y,rec['endpoint'],inh,[min(434,int(z[0])) for z in rec['spectrum']['arg']],stop,tube,save,'off-peak-period-shape-'+str(j)):continue
+        if not movie.geometry(cover,Y,rec['endpoint'],inh,[min(434,int(z[0])) for z in rec['spectrum']['arg']],stop,tube,save,description+'-'+str(j)):continue
         info['selected']=j
-        np.savez_compressed(out/PAR,controls=Y,choice=j,coefficients=z,nodes=np.array(knots),world_sha256=hashlib.sha256(Y.tobytes(order='C')).hexdigest(),**meta);save();break
-    info['finished']=True;save();print('selected actual torus with low-strain intrinsic pressure controls',info['selected'],flush=True)
+        np.savez_compressed(out/parameter_name,controls=Y,choice=j,coefficients=z,nodes=np.array(knots),world_sha256=hashlib.sha256(Y.tobytes(order='C')).hexdigest(),**meta);save();break
+    info['finished']=True;save();print('selected actual torus',description,info['selected'],flush=True)
 if __name__=='__main__':main()
