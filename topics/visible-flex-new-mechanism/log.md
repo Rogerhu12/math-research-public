@@ -402,3 +402,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 21:24:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 移存前段日志与结论索引，保留入口。执行进程重置后已由主干、研究分支与原生计算续上，无需重跑已完成的核验。
 
 - [Central curve alone pays both rigid-motion signs](results/R940-the-central-material-curve-alone-certifies-both-motions-on-an-arbitrarily-narrow-open-screw-band.md) — On the revised screw movie every positive strip width preserves true material end bounds >2.6285638967/2.8465608104 against a complete initial diameter budget of 8.7.
+
+- 2026-12-12 21:26:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [62短段及两同刻位移](results/R940-sixty-two-joined-segments-including-the-two-simultaneous-displacement-tests-at-161-ppm.md) 除(3,4)/72及反射，整域161 ppm、管≥.298648，1−.032887/72时材>.30000102474D₀且无标>.0000369372585D₀。待接两隙。 首四段带末段替换的原生核验含两个焦余胞，仅用前三段。

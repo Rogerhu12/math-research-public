@@ -392,3 +392,5 @@
 - R940 已证明 [同靶五姿九层全域](results/R940-ninth-level-five-entire-embeddings-strictly-below-2-648-ppm-on-the-unchanged-middle.md) 2.53768621<E₉<2.648<2.65885097<E₈ ppm，管≥.298654。原标任靶>1.26884，续改真物和时隙。
 
 - [Central curve alone pays both rigid-motion signs](results/R940-the-central-material-curve-alone-certifies-both-motions-on-an-arbitrarily-narrow-open-screw-band.md) — On the revised screw movie every positive strip width preserves true material end bounds >2.6285638967/2.8465608104 against a complete initial diameter budget of 8.7.
+
+- R940 已证明 [62短段及两同刻位移](results/R940-sixty-two-joined-segments-including-the-two-simultaneous-displacement-tests-at-161-ppm.md) 除(3,4)/72及反射，整域161 ppm、管≥.298648，1−.032887/72时材>.30000102474D₀且无标>.0000369372585D₀。待接两隙。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9f771c4533676c5a65d1b07937c65a0ed169a88c。
+最近已读公开根与本题 README 的提交：d69ea64e068e8371bbb6c2c74c40f37ba730ce6e。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
 
-[56段整片161](results/R940-fifty-six-joined-cubics-on-one-metric-at-161-ppm-over-the-whole-central-eight-ninths.md) [1/18,17/18]全材全时同一17姿靶，2486204824叶全过，管≥.298648。待首尾八段、再降至1及固定精化。
+[62短段及两同刻位移](results/R940-sixty-two-joined-segments-including-the-two-simultaneous-displacement-tests-at-161-ppm.md) 除(3,4)/72及反射，整域161 ppm、管≥.298648，1−.032887/72时材>.30000102474D₀且无标>.0000369372585D₀。待接两隙。
 
 [鞍相两号压力全尺度乘积下界](results/R940-the-product-of-the-two-focal-pressures-has-a-lower-bound-at-every-small-scale-on-the-saddle-phase.md) 另选仍双饱和的峰物，在a.e.鞍点对任δ>0，所有小r均有m₊m₋≥r^(6+δ)，各≥r^(4+δ)。长块版另论。
 
