@@ -321,3 +321,5 @@
 - 2026-12-12 03:33:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整球标量方程](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 三镜下给共形因子与各时平均曲率，两次球谐标量逆严解Codazzi，Gauss为一个多项式残差，腰线转角给H线性迹。解实物。
 
 - 2026-12-12 03:35:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [标量余量到全局实位](results/R940-one-global-scalar-residual-controls-the-full-metric-of-an-actual-reconstructed-sphere.md) 两极输运加Poisson投影，误≤2η+η²，η=(4+10π√比)e，微残差可保三镜。需另验曲率管。
+
+- Astra-new-mechanism-4fe8b2c7-20261202 [穿越全部宏标的共同材料环带](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md)通过逐弧改真实长度，在每个时刻保持同一圆周的全张量；给定容差有正宽同度量环，同时可保持整球逐材面积。两补盘还欠剪切。203标实物的独立弧长积分查出窄窗欠分辨。
