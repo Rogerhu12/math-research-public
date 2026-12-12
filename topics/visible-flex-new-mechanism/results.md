@@ -378,3 +378,5 @@
 - R940 已证明 [实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
 
 - R940 已证明 [连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。
+
+- R940 已证明 [九腰修复](results/R940-all-nine-turns-admit-a-single-degree-fourteen-waist-repair-through-the-full-clock.md) 阶2/3/5原腰焦>1.070/1.122/1.011。末组J加sin¹⁴(2φ)/100，整钟腰焦<.990，接实盘。

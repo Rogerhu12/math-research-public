@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e4c68b8f47e24e1923202522fb31872c49fb141d。
+最近已读公开根与本题 README 的提交：28b80fb254121184b2c3f2705cce23040a234e03。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -36,7 +36,7 @@
 
 [双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。 配额中断后按退避恢复。
 
-对角镜中盘.046内焦.99218。
+[九腰修复](results/R940-all-nine-turns-admit-a-single-degree-fourteen-waist-repair-through-the-full-clock.md) 阶2/3/5原腰焦>1.070/1.122/1.011。末组J加sin¹⁴(2φ)/100，整钟腰焦<.990，接实盘。
 
 [全十九控加权共同g](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-symmetric-comparison-moving-all-nineteen-physical-controls) 325时独谱.00181335、焦.98643，另64296点谱.00181366、同物单中盘.00203959。查整弦。
 
