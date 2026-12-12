@@ -389,3 +389,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.791.** [Joint differential algebraic independence of the actual local primitives and all transverse translates](results/R57-791.md). 在完整椭圆周期域上，R762 的十三个方向以至任意两两不共线的方向、两条原行及全部横向移位，其 W 和所有阶导数一起代数独立。原始 G 族也分别成立。
 
 - **R57.792.** [A common angular sum for every inert prime in a long interval, without any generator condition](results/R57-792.md). 对任一固定非扭旋转，选取 o(N) 个移位，系数对数 O(√N)，同时消去全部额外驯轨道的干扰。若 G1 失败，两行前 N 阶在这些素数的对数公分母合计 O(N)，原对照为 N log N/4，不需要原根条件。
+
+- **R57.793.** [One integer matrix of each order for all study primes, with every Smith factor recording the ordinary test](results/R57-793.md). 对每个 B 用前 2B 项构造一张整数矩阵。所有 hₚ p≤2B 的充分大素数同时适用，每个 Smith 因子的赋值截到 L+1 都等于两行原指数之小者截到相同深度，模 p 非零即满列秩。
