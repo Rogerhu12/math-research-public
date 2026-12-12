@@ -20,6 +20,12 @@
       0.00001,
       0.00005
     ],
-    "offset_search": 0.015
+    "offset_search": 0.015,
+    "parent": "original",
+    "quadrature": [
+      10,
+      128
+    ],
+    "old_radius": 0.29872495
   }
 }
