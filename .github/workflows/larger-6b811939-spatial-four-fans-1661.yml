@@ -1,4 +1,4 @@
-name: Test the common thirteen-pose affine span against the genuine signed material directions and the continuous moving waist
+name: Test smooth signed material weights on the two verified physical B poses at 697 and 703125
 on:
   push:
     branches: [larger-6b811939-spatial-four-fans-1661]
@@ -1044,128 +1044,117 @@ jobs:
           def gvec(A,B):
               m=A@np.swapaxes(B,-1,-2)
               return np.stack((m[...,0,0],(m[...,0,1]+m[...,1,0])/np.sqrt(2.),m[...,1,1]),axis=-1)
-          def root_basis(mark,mode):
-              N=len(mark);Q=null_space(np.stack((np.ones(N),mark-mark.mean())))
-              if mode==0:return np.repeat(Q.T[:,:,None],3,axis=-1)
-              Q0=null_space(np.ones((1,N))).T;blocks=[]
-              for h,q in enumerate([Q.T,Q0,Q0]):
-                  B=np.zeros((len(q),N,3));B[:,:,h]=q;blocks.append(B)
-              return np.concatenate(blocks)
-          def waist_target(mark0,mark1,mark2,u,h):
-              if u<=h:return mark0+(mark1-mark0)*u/h
-              return mark1+(mark2-mark1)*(u-h)/(1-h)
-          def initial_weights(mark,ia,ib,m):
-              s=(m-mark[ia])/(mark[ib]-mark[ia]);w=np.zeros((len(mark),3));w[ia]=1-s;w[ib]=s
-              return w
-          def buildpack(H,f,ts,Z,mid,zm):
-              I=f(0.);rref=H.O.residual(I);v=[];mark=[]
-              for t,z in zip(ts,Z):
-                  P=f(t)+H.real(z,True);v.append(whiten(H,P[:,:,1:3]).reshape(-1,2,3));mark.append(float(P[0,0,0,0]))
-              P=f(mid)+H.real(zm,True);mm=float(P[0,0,0,0])
-              return np.array(v),rref.reshape(-1,3),np.array(mark),mm
-          def ev0(A,w,D):
-              a,b,r=A
-              u=np.einsum('ih,inlh->nlh',w,b)
-              return a+u,r+2*gvec(a,u)+gvec(u,u)
-          def plan(V,ref,ia,basis,sel):
-              a=V[ia,sel];b=V[:,sel]-a
-              A=(a,b,gvec(a,a)-[1.,0.,1.]-ref[sel])
-              D=np.einsum('kih,inlh->knlh',basis,b,optimize=True)
-              return A,D
-          def l1(w):return np.max(np.sum(abs(w),axis=0))
-          def clamp(b,d,budget):
-              if l1(b+d)<=budget:return b+d
-              left,right=0.,1.
-              for j in range(45):
-                  m=(left+right)/2
-                  if l1(b+m*d)>budget:right=m
-                  else:left=m
-              return b+left*d
-          def lagrange(mark,m,N):
-              ids=np.argsort(abs(mark-m))[:N];p=np.zeros_like(mark)
-              for i in ids:p[i]=np.prod([(m-mark[k])/(mark[i]-mark[k]) for k in ids if i!=k])
-              return np.repeat(p[:,None],3,axis=1)
-          def cost(r,order):
-              v=pk(r);top=np.max(v)
-              return float(top)*1e9,float(top)*float(np.mean((v/max(top,1e-60))**order)**(1/order))*1e9
-          def onefit(A,D,B,w,cap,limit=17):
-              best=(cost(ev0(A,w,D)[1],8)[0],w.copy());hw=[]
-              for it,p in enumerate(([2]*7+[4]*3+[8]*3+[18]*2+[36]*3)[:limit]):
-                  T,r=ev0(A,w,D)
-                  J=2*gvec(T[None],D);sig=pk(r);wt=np.sqrt(.005+(sig/max(1e-60,sig.max()))**max(0,p-2))
-                  X=(J*wt[None,:,None]).reshape(len(D),-1).T;v=(r*wt[:,None]).ravel()
-                  U,s,W=np.linalg.svd(X,full_matrices=False);keep=s>max(s[0]*1.5e-14,1e-17)
-                  def solve(v):return -(W[keep].T/s[keep])@(U[:,keep].T@v)
-                  dw=solve(v)
-                  dd=np.einsum('k,kih->ih',dw,B);go=clamp(w,dd,cap)-w
-                  ratio=np.linalg.norm(go)/max(1e-60,np.linalg.norm(dd));dw*=min(ratio,1.,2.5/max(np.linalg.norm(dw),1e-60))
-                  step=np.tensordot(dw,D,axes=1);e=gvec(step,step)
-                  dc=solve((wt[:,None]*e).ravel())
-                  if np.linalg.norm(dc)>4*max(.02,np.linalg.norm(dw)):dc*=4*max(.02,np.linalg.norm(dw))/np.linalg.norm(dc)
-                  old=cost(r,p);choice=(old[1] if p<8 else old[0],w,old[0])
-                  for h in [1.,.75,.5,.25,.125,.0625,.02]:
-                      for a in [0.,1.]:
-                          cand=clamp(w,np.einsum('k,kih->ih',h*dw+a*h*h*dc,B),cap)
-                          top,sc=cost(ev0(A,cand,D)[1],p)
-                          key=sc if p<8 else top
-                          if key<choice[0]:choice=key,cand,top
-                  w=choice[1]
-                  if choice[2]<best[0]:best=(choice[2],w.copy())
-                  hw.append(float(choice[2]))
-              return best,hw
-          def optimize(A,D,B,mark,ia,ib,m,cap,prior=None,nstart=5):
-              w=initial_weights(mark,ia,ib,m)
-              starts=[w,*[clamp(w,lagrange(mark,m,i)-w,cap) for i in (3,5,8,11)]]
-              if prior is not None:
-                  init=prior.copy();delta=m-np.sum(init[:,0]*mark);init[ib,0]+=delta/(mark[ib]-mark[ia]);init[ia,0]-=delta/(mark[ib]-mark[ia])
-                  if np.all(B==B[:,:,:1]):init=np.repeat(init[:,:1],3,axis=1)
-                  starts.insert(0,clamp(w,init-w,cap))
-              out=[]
-              for start in starts[:nstart]:
-                  p,h=onefit(A,D,B,start,cap);out.append((p[0],p[1],h))
-              return min(out,key=lambda r:r[0])
-          def rays4(X):
-              return np.stack((X[...,0],X[...,2],.5*(X[...,0]+X[...,2])+X[...,1]/np.sqrt(2.),.5*(X[...,0]+X[...,2])-X[...,1]/np.sqrt(2.)),axis=-1)
-          def moment_pressure(A,D,B,w,cap):
-              # All signed rows are actual unit material directions. Numeric dual is reevaluated against its unsimplified columns.
-              T,r=ev0(A,w,D);n=len(D)
-              d=rays4(r).ravel();lin=rays4(2*gvec(T[None],D)).reshape(n,-1).T
-              pairs=[];qcols=[]
-              for i in range(n):
-                  for j in range(i,n):
-                      if not np.any(np.any(B[i]!=0,axis=0)&np.any(B[j]!=0,axis=0)):continue
-                      pairs.append((i,j));qcols.append(rays4(gvec(D[i],D[j])*(1. if i==j else 2.)).ravel())
-              qcols=np.array(qcols).T;K=np.c_[lin,qcols];sc=np.linalg.norm(K,axis=0);sc=np.maximum(sc,1e-50);U,s,_=np.linalg.svd(K/sc,full_matrices=False)
-              rad=np.sqrt(3.)*(cap+max(1.,l1(w)))
-              best=(-1.,None,None);dx=d.astype(np.longdouble);Lx=lin.astype(np.longdouble);Qx=qcols.astype(np.longdouble)
-              for tol in (1.e-6,1.e-8,1.e-10,1.e-12,3.e-14,1.e-15):
-                  modes=U[:,s>s[0]*tol];b=d-modes@(modes.T@d);norm=np.sum(abs(b))
-                  if not norm:continue
-                  b=b/norm;bx=b.astype(np.longdouble)
-                  nominal=float(abs(bx@dx));linerr=float(np.linalg.norm(np.asarray(bx@Lx,float)))*rad
-                  coeff=np.asarray(bx@Qx,float);matrix=np.zeros((n,n))
-                  for i,(k,l) in enumerate(pairs):
-                      matrix[k,l]=matrix[l,k]=coeff[i]*(1. if k==l else .5)
-                  qerr=float(np.max(abs(np.linalg.eigvalsh(matrix))))*rad**2
-                  v=(nominal-linerr-qerr)*1e9
-                  if v>best[0]:best=v,b,[tol,nominal*1e9,linerr*1e9,qerr*1e9]
-              if best[1] is None:return 0.,np.zeros(len(d)),[]
-              return max(0.,best[0]),best[1],best[2]
+          def scalar_product(s,t):
+              return prod(s,t[:,:,:,None])[:,:,:,0]
+          
+          def invariants(I):
+              return np.stack([scalar_product(I[:,:,:,h],I[:,:,:,h])/3. for h in range(3)],axis=-1)
+          
+          def pick_centers(Z,residual,n):
+              v=Z[:,:,0].reshape(-1,3)
+              w=pk(residual).reshape(-1);w=w/(np.max(w)+1.e-100)
+              ids=[int(np.argmax(w))];d=np.full(len(v),np.inf)
+              for j in range(n-1):
+                  d=np.minimum(d,np.sum((v-v[ids[-1]])**2,axis=1))
+                  ids.append(int(np.argmax(d*(.32+.68*w))))
+              return v[ids]
+          
+          def scalar_weights(Z,centers):
+              one=np.zeros(Z.shape[:-1]);one[:,:,0]=1.
+              yield one
+              for h in range(3):yield Z[:,:,:,h]
+              for c,width in centers:
+                  d=Z.copy();d[:,:,0]-=c
+                  q=sum(scalar_product(d[:,:,:,h],d[:,:,:,h]) for h in range(3))*(-.5/width**2)
+                  s=np.exp(q[:,:,0])
+                  B=s[:,:,None]*q
+                  B[:,:,0]=s
+                  for k,(a,b) in enumerate([(1,1),(1,2),(2,2)],3):B[:,:,k]+=s*q[:,:,a]*q[:,:,b]
+                  yield B
+          
+          def prepare(H,f,lower,poses,stamps,part):
+              I=f(0.)
+              def body(t):return lower(t) if part==0 else H.O.baseline(t)
+              def corr(t):return (f(t)-body(t))+H.real(poses[t],True)
+              D=[corr(t) for t in stamps];Da,Db=D[:2]
+              fields=[Da,Db-Da]
+              for t,C in zip(stamps[2:],D[2:]):
+                  v=(t-stamps[0])/(stamps[1]-stamps[0])
+                  fields.append(C-((1.-v)*Da+v*Db))
+              def base(u):
+                  if u==0:return f(stamps[0])+H.real(poses[stamps[0]],True)
+                  if u==1:return f(stamps[1])+H.real(poses[stamps[1]],True)
+                  return body(stamps[0]+u*(stamps[1]-stamps[0]))+(1.-u)*Da+u*Db
+              return I,invariants(I),fields,base
+          
+          def solve_weights(H,I,Y,D,coarse):
+              T=whiten(H,Y[:,:,1:3]).reshape(-1,2,3)
+              r0=(H.O.residual(Y)-H.O.residual(I)).reshape(-1,3)
+              nc=len(D);allc=np.zeros(nc);track=[];coarsefit=None
+              def val(r):
+                  v=pk(r)*1.e9
+                  return float(v.max()),float(np.sqrt(np.mean(v*v)))
+              for subset in (coarse,np.arange(nc)):
+                  A=D[subset];naa=len(A)
+                  c=allc[subset].copy()
+                  for order in (2.,3.,4.,6.,10.,16.,24.):
+                      d=np.einsum('i,inlh->nlh',c,A,optimize=True)
+                      U=T+d;r=r0+2*gvec(T,d)+gvec(d,d)
+                      J=np.stack([2*gvec(U,E) for E in A],axis=-1)*1.e9
+                      raw=pk(r)
+                      ww=(.12+.88*(raw/(raw.max()+1.e-100))**2)**min(5.,(order-2)/3.)
+                      # Preserve weak contacts during the weight exchange.
+                      J=J.reshape(-1,naa);weights=np.repeat(ww,3)
+                      n=np.maximum(np.sqrt(np.mean(J**2,axis=0)),1.e-21)
+                      J=J/n
+                      N=J.T@(weights[:,None]*J);g=J.T@(weights*r.ravel()*1.e9)
+                      try:z=np.linalg.solve(N+(1.e-10*np.trace(N)/naa+1.e-15)*np.eye(naa),-g)/n
+                      except np.linalg.LinAlgError:break
+                      V=np.einsum('i,inlh->nlh',z,A,optimize=True);line=2*gvec(U,V);quad=gvec(V,V)
+                      oldmax=float(np.max(raw))
+                      def score(h):
+                          q=pk(r+h*line+h*h*quad)/(oldmax+1.e-100)
+                          return float(np.mean(q**order)**(1./order))
+                      h=min([0.,.125,.25,.5,.75,1.],key=score);c+=h*z
+                  allc[subset]=c
+                  if coarsefit is None:coarsefit=allc.copy()
+                  d=np.einsum('i,inlh->nlh',c,A,optimize=True);track.append(val(r0+2*gvec(T,d)+gvec(d,d)))
+              return allc,coarsefit,[val(r0)]+track
+          
+          def reconstruct(base,Z,fields,centers,coef):
+              n=len(fields);nW=len(coef)//n
+              K=np.zeros((n,*Z.shape[:-1]))
+              C=np.reshape(coef,(nW,n))
+              for row,s in zip(C,scalar_weights(Z,centers)):K+=row[:,None,None,None]*s
+              return base+sum(prod(k,d) for k,d in zip(K,fields))
+          
+          def train(H,f,lower,poses,stamps,part,us):
+              I,Z,S,B=prepare(H,f,lower,poses,stamps,part)
+              R=H.O.residual(B(.5))-H.O.residual(I)
+              a=pick_centers(Z,R,12);b=pick_centers(Z,R,26)
+              centers=[(c,.24) for c in a]+[(c,.103) for c in b]
+              D=np.array([whiten(H,prod(s,d)[:,:,1:3]).reshape(-1,2,3) for s in scalar_weights(Z,centers) for d in S])
+              coef=[];constant=[];scores=[]
+              for j,u in enumerate(us):
+                  Y=B(u)
+                  if j in (0,len(us)-1):
+                      c=np.zeros(len(D));co=c.copy();v=float(pk(H.O.residual(Y)-H.O.residual(I)).max()*1.e9);hist=[[v,0.]]*3
+                  else:c,co,hist=solve_weights(H,I,Y,D,np.arange(len(S)))
+                  coef.append(c);constant.append(co);scores.append(hist)
+                  print('SIGNED_MATERIAL_CLOCK',part,float(u),hist,'coefficient_max',float(abs(c).max()),flush=True)
+              return np.array(coef),np.array(constant),centers,scores
           def run(part):
               global xnew,ynew,peak,pLevel
               pLevel=2
               initial=get_old(0);ox=olderx.copy();oy=oldery.copy()
               initial.update(get_old(1));initial.update(get_old(2))
               assert np.array_equal(ox,olderx) and np.array_equal(oy,oldery)
-              a=.622;b=.697;mid=31/48;ts=[a,b]
-              with restore_word([16609797856,'e3fe2d12bd290c81fc61d9c92484d47a5dc78bb37dba134fd54ae21fa1e8688a',4,'934078c3a89ce54bf2419055d0f4e16cf5f7b77df1c5d45c437ae68abbde3511']) as fi:
-                  assert np.array_equal(fi['xk'],olderx) and np.array_equal(fi['yk'],oldery)
-                  initial[mid]=fi['Z'][list(fi['ts']).index(mid)].copy()
+              a=.697;b=.703125
               setup=profile(cases[0]),profile(layers[1]),previous(1)
               xnew=allnative(xk,olderx);ynew=allnative(yk,oldery)
               L=92
               cfg=[len(xnew)-1,len(ynew)-1,L]
-              print('DENSE_CONFIG',part,cfg,[len(xk),len(yk)],ts,flush=True)
+              print('DENSE_CONFIG',part,cfg,[len(xk),len(yk)],[a,b],flush=True)
               aid,sha,count,inside=[16612365186,"52d12b70220055725d4b5a0c77f7907cc2d721a1a53842fe6447276d948640eb",12,"e0c1f7c98a5651a7549a7e2bef01c3467d6b4e592d4b841cc80f4ef9b0cad8ec"]
               raw=get_file(aid,sha).read('coupled-state.npz')
               assert hashlib.sha256(raw).hexdigest()==inside
@@ -1199,94 +1188,55 @@ jobs:
                       for t,z in zip(fi['ts'],fi['Z']):
                           assert t not in poses
                           poses[float(t)]=z.copy()
-              ts=sorted(poses);assert len(ts)==13;Z=[poses[t] for t in ts]
-              midinfo=[16614915379,'d0ba19d9342bc5489453e2bec891ffcb20d1cd8b4dee8e4243b641917356f955',1,'7cfa8af22df850660b5f2bf671aba1fb79d725b9be69ccfb5ba738580d4d8a05']
-              with restore_word(midinfo) as fi:
-                  assert np.array_equal(w,fi['w']) and list(fi['ts'])==[mid]
-                  zm=fi['Z'][0].copy()
+              assert len(poses)==13
+          
+              stamps=[a,b,.622,.735,.776,.51953125]
+              us=.5-.5*np.cos(np.pi*np.arange(9)/8);us[0]=0.;us[-1]=1.
               global new_grid
-              orig=new_grid;ia=ts.index(a);ib=ts.index(b);h=(mid-a)/(b-a);mode=part
-              pr=np.array([[1.7248049890379844,1.4762860533713194],[1.7161373750113158,1.4743944312695556],[1.3985983090018197,.8638004829764923],[1.5439396900517004,1.4993938423060793]])
-              pr[:,0]-=2.**-40
+              native=new_grid
               def get(grid):
                   global new_grid
                   new_grid=lambda *args:grid
                   try:return problem(4,.5)
-                  finally:new_grid=orig
-              grid=np.unique(np.r_[np.linspace(0.,X,12),pr[:,0],.25,1.354]),np.linspace(0.,1.,8),np.unique(np.r_[np.linspace(0,np.pi/2,17),pr[:,1]])
-              H,f,_=get(grid);V,ref,mark,mm=buildpack(H,f,ts,Z,mid,zm)
-              assert mark[ia]>mm>mark[ib];B=root_basis(mark,mode);old=H.O.residual(f(mid)+H.real(zm,True))-H.O.residual(f(0.))
-              src=np.array([int(np.argmin(abs(grid[0]-x))*len(grid[2])+np.argmin(abs(grid[2]-q))) for x,q in pr])
-              print('ACTUAL_THIRTEEN_WAIST',ts,mark.tolist(),mm,'previous_source_prices',pk(old.reshape(-1,3)[src])*1e9,flush=True)
-              del H,f
-              allids=np.arange(len(ref));rec=[];saves={};best=None
-              for limit in [2.,6.,12.]:
-                  w0=initial_weights(mark,ia,ib,mm)
-                  A,D=plan(V,ref,ia,B,src)
-                  score,weights,_=optimize(A,D,B,mark,ia,ib,mm,limit)
-                  Af,Df=plan(V,ref,ia,B,allids)
-                  pre=cost(ev0(Af,weights,Df)[1],12)[0];lb,pp,parts=moment_pressure(Af,Df,B,w0,limit)
-                  active=list(src);track=[]
-                  for j in range(6):
-                      R=ev0(Af,weights,Df)[1];t=pk(R);extra=np.argpartition(t,-8)[-8:]
-                      active=sorted(set(active)|set(extra));q0,d0=plan(V,ref,ia,B,np.array(active))
-                      _,cand,_=optimize(q0,d0,B,mark,ia,ib,mm,limit,weights,nstart=2)
-                      v=cost(ev0(Af,cand,Df)[1],12)[0]
-                      vals=[(cost(ev0(Af,(1-c)*weights+c*cand,Df)[1],12)[0],float(c)) for c in [0.,.125,.25,.5,.75,1.]]
-                      val,c=min(vals);weights=(1-c)*weights+c*cand;track.append([len(active),v,val])
-                  _,candidate,hist=optimize(Af,Df,B,mark,ia,ib,mm,limit,weights,nstart=3)
-                  ps=cost(ev0(Af,candidate,Df)[1],12)[0]
-                  if ps<track[-1][2]:weights=candidate
-                  post=cost(ev0(Af,weights,Df)[1],12)[0]
-                  row=dict(cap=limit,t=mid,probes_only=score,hold_after_four=pre,full_finite=post,dual_lower_float=lb,parts=parts,used_l1=l1(weights),mark_error=float(np.sum(weights[:,0]*mark)-mm),unity=np.sum(weights,axis=0).tolist(),steps=track)
-                  print('SNAPSHOT_HULL_FINITE',row,flush=True)
-                  rec.append(row);saves['coef_cap%d'%limit]=weights;saves['dual_cap%d'%limit]=pp
-                  if best is None or post<best[0]:best=(post,limit,weights.copy())
-              gated=best[0]<.045 and next(r['dual_lower_float'] for r in rec if r['cap']==best[1])<.01
-              us=gridtimes(6,h);cap=best[1];poses_time=[];train=[]
-              A,D=plan(V,ref,ia,B,allids if gated else src)
-              prior=None
-              for kk,u in enumerate(us):
-                  m=waist_target(mark[ia],mm,mark[ib],u,h);base=initial_weights(mark,ia,ib,m)
-                  if kk in (0,12):p=cost(ev0(A,base,D)[1],12)[0];coef=base
-                  else:
-                      warm=best[2] if kk==6 else prior
-                      p,coef,tr=optimize(A,D,B,mark,ia,ib,m,cap,warm,nstart=3)
-                  poses_time.append(coef);prior=coef;train.append(p)
-              poses_time=np.array(poses_time)
-              def timechk(sel,order):
-                  A,D=plan(V,ref,ia,B,sel);bounds=[]
-                  for side in range(2):
-                      frame=poses_time[side*6:side*6+7:6//order];samples=[];amp=0.
-                      for v in .5-.5*np.cos(np.pi*np.arange(65)/64):
-                          ww=np.tensordot(card(order,v),frame,axes=1)
-                          samples.append(cost(ev0(A,ww,D)[1],12)[0]);amp=max(amp,l1(ww))
-                      bounds.append([max(samples),max(samples)/np.cos(2*order*np.pi/128),amp,amp/np.cos(order*np.pi/128)])
-                  return bounds
-              checks={str(i):[timechk(src,i),timechk(allids,i)] for i in (2,3,6)}
-              np.savez_compressed('coupled-state.npz',**saves,ts=ts,mark=mark,midmark=mm,S=poses_time,us=us,gx=grid[0],gy=grid[1],gq=grid[2],source=src,part=part)
-              report=dict(mode=mode,reference='R2698 W[1]',material_clocks=ts,h=mid,tests=rec,time_training=train,whole_time_at_finite_material=checks,broad=gated)
+                  finally:new_grid=native
+              grid=(np.linspace(0.,X,85),np.linspace(0.,1.,59),np.linspace(0.,np.pi/2,49))
+              H,f,lower=get(grid)
+              C,constant,centers,trainlog=train(H,f,lower,poses,stamps,part,us)
+              np.savez_compressed('coupled-state.npz',coef=C,constant=constant,centers=np.array([list(c)+[h] for c,h in centers]),us=us,stamps=stamps,part=part)
+              del H,f,lower
+              report=dict(body=['three-layer','R2151'][part],times=stamps,train=trainlog,hold=[],metric='R2698 common initial W[1]')
               Path('coupled-report.json').write_text(json.dumps(report)+'\n')
-              print('CONTINUOUS_ACTUAL_MARKED_13POSE_PENCIL',checks,'BROAD_GATE',gated,flush=True)
-              if gated:
-                  held=[]
-                  for p,phase in [(4,.379),(7,.853)]:
-                      peak=-1.;xx,yy,q=orig(*cfg,p,phase);glob=np.zeros((3,2,3));middle=0.;curvature=np.zeros(13);peakj=np.zeros(13)
-                      for k,(sx,sy) in enumerate(zip(np.array_split(xx[1:],24),np.array_split(yy[1:],24))):
-                          grid=np.r_[0.,sx],np.r_[0.,sy],q;H,f,_=get(grid);I=f(0.);R0=H.O.residual(I)
-                          base=f(a)+H.real(Z[ia],True);P=np.array([f(t)+H.real(z,True)-base for t,z in zip(ts,Z)])
-                          movie=[base+np.einsum('ih,injdh->njdh',coef,P,optimize=True) for coef in poses_time]
-                          for j,Y in enumerate(movie):
-                              peakj[j]=max(peakj[j],float(pk(H.O.residual(Y)-R0).max())*1e9)
-                              curvature[j]=max(curvature[j],fullk(H,Y,None)[0])
-                          for jj,o in enumerate((2,3,6)):
-                              for side in range(2):
-                                  z=entire(H,movie[side*6:side*6+7:6//o],I,o)
-                                  if z[0]>glob[jj,side,0]:glob[jj,side]=z
-                          del H,f,P,movie,_
-                      held.append(dict(p=p,phase=phase,continuous=glob.tolist(),nodal_gram=peakj.tolist(),nodal_k=curvature.tolist()))
-                      report['whole_material_held']=held;Path('coupled-report.json').write_text(json.dumps(report)+'\n')
-              print('SAME_ACTUAL_SNAPSHOT_HULL_SHA',mode,hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
+              for p,phase in [(2,.377),(5,.831)]:
+                  peak=-1.;xx,yy,q=native(*cfg,p,phase)
+                  bounds=np.zeros((3,2,3));K=np.zeros(3);dev=np.zeros((3,6));maxloc=[]
+                  for h,(rx,ry) in enumerate(zip(np.array_split(xx[1:],32),np.array_split(yy[1:],32))):
+                      grid=np.r_[0.,rx],np.r_[0.,ry],q
+                      H,f,lower=get(grid)
+                      I,Z,fields,B=prepare(H,f,lower,poses,stamps,part)
+                      Y=[B(u) for u in us]
+                      for mode in range(3):
+                          if mode==0:snap=Y
+                          else:
+                              coef=C if mode==2 else constant
+                              snap=[reconstruct(y,Z,fields,centers,c) for y,c in zip(Y,coef)]
+                          for j,o in enumerate((4,8)):
+                              ro=entire(H,snap[::8//o],I,o)
+                              if ro[0]>bounds[mode,j,0]:
+                                  bounds[mode,j]=ro
+                          for j,s in enumerate(snap):
+                              K[mode]=max(K[mode],fullk(H,s,None)[0])
+                              dev[mode]=np.maximum(dev[mode],np.linalg.norm(s-Y[j],axis=-1).max(axis=(0,1)))
+                          if mode==2:
+                              Ymid=snap[4];i,j=np.unravel_index(pk(H.O.residual(Ymid)-H.O.residual(I)).argmax(),Ymid.shape[:2])
+                              maxloc.append([float(pk(H.O.residual(Ymid)-H.O.residual(I))[i,j]*1e9),int(i>=len(grid[0])),np.r_[grid[0],grid[1]][i],q[j]])
+                          del snap
+                      del H,f,lower,Y,fields,B
+                      if h%4==3:print('SIGNED_MATERIAL_HOLD',p,h,bounds.tolist(),K.tolist(),flush=True)
+                  entry=dict(p=p,phase=phase,degree4_8= bounds.tolist(),nodal_curvature=K.tolist(),nodal_change=dev.tolist(),middle_physical_worst=max(maxloc))
+                  report['hold'].append(entry)
+                  Path('coupled-report.json').write_text(json.dumps(report)+'\n')
+                  print('TRUE_SPACE_VARYING_SIGNED_INTERPOLATION',part,entry,flush=True)
+              print('SIGNED_SPATIAL_HASH',hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1307,7 +1257,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: actual-thirteen-snapshot-physical-hull-${{ matrix.part }}
+          name: actual-signed-material-waist-arc-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
