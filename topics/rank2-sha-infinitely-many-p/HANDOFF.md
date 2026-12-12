@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：121761aa54fd3b41833b89c0de845dacfff7bc73
+最近读过的提交：7a1e174335cf39fe225f62520c5bfa8edd7d43b7
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2505：Simultaneous harmonic interpolation on both study lattices and all depths of ramified Hilbert readings
-
-任意深 $m$，同一谐多项式在原格及其 $p$ 局部对偶格可独立指定非分歧与分歧真 CM 读数，保持格水平。以大角次数同余校正另一格，得整值 $p^{-L/2}U_p$ 同伴。两种完整 Hilbert 读数任一模 $p^m$ 非零即原通常主部有限，不要求单位。[完整证明](results/R2505-simultaneous-harmonic-interpolation-on-both-study-lattices-and-all-depths-of-ramified-hilbert-readings.md)。
-
 ### R2506：Saturated translates of complete ramified-subgroup norms of the two-prime Heegner derivative at every Witt depth
 
 两真惰性辅助的理想立方体读数在每个 Witt 深度可任给且有无穷极大域实现。取标记分歧理想的完整范数后，可取任意多个分裂理想平移使真实点 $p$ 饱和独立。任意深完整补迹若非零由符号互反律即原主部有限，无需奇偶性。[完整证明](results/R2506-saturated-translates-of-complete-ramified-subgroup-norms-of-the-two-prime-heegner-derivative-at-every-witt-depth.md)。
+
+### R2507：A fixed semiabelian point for the original ordinary mixed CM height and an effective uniform valuation bound
+
+固定四维半阿贝尔 $J/K$ 的固定全有限处紧点 $\Gamma$ 由 $L(\log_r\Gamma)$ 给真混合高度 $b_r$，共轭分量局部除尽深度为 $v_r(b_r)-1$。用 CM 和 Fuchs–Pham 得 $1\le v_r(b_r)\ll r^{12}(1+\log r)^7$ 有效界。[完整证明](results/R2507-a-fixed-semiabelian-point-for-the-original-ordinary-mixed-cm-height-and-an-effective-uniform-valuation-bound.md)。
