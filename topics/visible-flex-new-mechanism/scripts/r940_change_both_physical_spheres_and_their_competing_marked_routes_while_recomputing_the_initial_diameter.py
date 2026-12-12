@@ -278,6 +278,16 @@ def main():
     if lip>=1:raise ValueError('the simple global Lipschitz audit requires a sharper vector norm')
     rawreach=(1-lip)**2/((1+lip)/oldreach+second)
     print('EXACT GLOBAL SUFFICIENT RADIUS AFTER RAW GAUSSIAN POSITIONS',float(mass),float(lip),float(second),float(rawreach),str(rawreach),flush=True)
+    from itertools import product
+    cfrac=[[Fraction.from_float(float(v)) for v in row] for row in coeffdata]
+    def upper_frac_norm(v):
+        q=sum(x*x for x in v)*units**2
+        return Fraction(isqrt(q.numerator//q.denominator)+1,units)
+    centered=max(upper_frac_norm([sum(s*row[j] for s,row in zip(bits,cfrac)) for j in range(3)]) for bits in product([-1,1],repeat=len(cfrac)))/2
+    sc,qq=[Fraction.from_float(float(v)) for v in prior['audit'][:2]]
+    gap=sc*Fraction(21568750,100000000)-abs(sc-1)*Fraction(709976457,100000000)/2-sc*(centered+abs(qq))
+    bridge=min(1,sc)*(rawreach-abs(qq))
+    print('EXACT STORED-ENDPOINT LINEAR-PARALLEL BRIDGE',float(centered),float(sc),float(qq),float(gap),float(bridge),'exact gap and tube',str(gap),str(bridge),flush=True)
     cloud=np.load(next(root.rglob('exhaustive-newly-matched-physical-sphere-chords.npz')))
     third=list(root.rglob('actual-three-independent-physical-labels-after-the-rerouted-chord.npz'))
     fine=cloud['fine']
