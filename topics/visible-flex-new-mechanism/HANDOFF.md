@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b3bf0233b2af4d79cfb9f32a3cdbcfd1bea13043。
+最近已读公开根与本题 README 的提交：e02d862972d99f0705b53c3a8e23e8679ecf66a4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [整球标量方程](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 三镜下给共形因子与各时平均曲率，两次球谐标量逆严解Codazzi，Gauss为一个多项式残差，腰线转角给H线性迹。解实物。
 
-[中盘奇速度与偶加速度](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#coupling-even-acceleration-to-the-physical-odd-velocity-of-the-middle-disk) 归一一阶谱.011995，走.038875全步谱.00043666，末焦.99903、内点1.01777。加八分之三及.72两姿同解。
+[加速实支](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#the-actual-interior-focal-contacts-and-the-accelerated-motion) 步.043独查47姿，焦.98140、谱.00055338；远姿.00078149。以中盘为共同靶验十二弦。
 
 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。
 

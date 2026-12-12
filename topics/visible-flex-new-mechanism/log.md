@@ -337,3 +337,5 @@
 - 2026-12-12 03:49:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确实带与可动正帽](results/R940-two-moments-join-the-exact-moving-belt-to-moving-positive-pole-disks-with-codazzi-exact-everywhere.md) 整时两矩投影对任意过渡a严接两端，Codazzi全球成立，仅余过渡区标量Gauss式及实位管检。
 
 - 2026-12-12 03:50:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。
+
+- 2026-12-12 03:52:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[加速实支](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#the-actual-interior-focal-contacts-and-the-accelerated-motion) 步.043独查47姿，焦.98140、谱.00055338；远姿.00078149。以中盘为共同靶验十二弦。

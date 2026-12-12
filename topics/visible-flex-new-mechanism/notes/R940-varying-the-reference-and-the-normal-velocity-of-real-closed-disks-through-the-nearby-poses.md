@@ -246,3 +246,23 @@ The following are finite samples. Here a block is the work between two penalty c
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.00123605600, 0.0843110384, 0.420138889)$. The minimum divided vertical speed is 0.0540218159, the minimum divided area is 0.473079287 and the minimum sampled cylinder margin is 0.117689537. 
 The maximum over the local best relative directional differences is 6.76394e-8. The last finite free-comparison window is 0.00176490066 to 0.00176492066, with active pair sampled at 0.8680556 and 1.000000. 
 On the second grid of 96114 sites with time subdivision parameter 558 the degree-eighteen check found peak .001933861 and focal ratio 1.04120 at $(t,v,\phi)=(.58127414,.001356432,1.490970355)$. This is an actual interior first-span problem for the candidate. The two grids both expose it even though the optimizer saw a focal margin. Rescue requires the narrow angular and radial contact together.
+
+## The actual interior focal contacts and the accelerated motion
+
+**Numerical evidence.** Use the previous amplitude .038875 and its actual first and second variations, then vary them again in conjunction with the physical middle and the two remote positions. Include actual fields at fractions .375 and .72 in the equations, rebuilding the waist jets rather than interpolating their first derivatives. The focal maximum of the preceding object at .375 of the old step was above one. These are reoptimized objects.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/f68fee098aa11f08c7675a7ed6eee81517ca42a0/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f68fee098aa11f08c7675a7ed6eee81517ca42a0/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48924608076. Input annulus/accelerated-2.npz SHA-256 f646536b407735c055090e29eaaecda7467b1a562802d045bf8d83fb7cccc3f1 from archive 16594704561 SHA-256 f863ab3edfab0df0036c4b9e375372a236a29f17e199fe517ecbc0a9096d6c5f. Output archive 16596520430 SHA-256 517f54a40b92b63793b8052d5e5223855a209eefbce64bf132b828c3968bd987. accelerated-0.npz SHA-256 cc92b2bccc117ed2656260771d3eaf928dfcd4c55e62da1f9f9f0aa7538982d4, accelerated-1.npz SHA-256 d034b81b0b627541c08c1d15139870517d8e43eab5323d1098b95c0f9f0e972f. 
+
+The common tensor in each line is induced by the corresponding middle position. Use the checking offsets, 259 angular sites and radius 0.29869. The final two columns check the entire sampled excursion including its last point.
+
+|requested|achieved|checked steps|largest remote metric|largest focal on original three|normalized linear|metric over steps|focal over steps|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|0.038875000|0.038875000|46|0.00073944801|0.98437409|0.014405829|0.00054786797|0.98247828|
+|0.043000000|0.043000000|47|0.00078148511|0.98207891|0.013125431|0.00055337734|0.98139568|
+
+Individual reports.
+
+- audits-0.json SHA-256 0845ec6933dba3a6bf365f92c1791f7e099d1f302f8b471c364df421ad26ea7c, invalid checked amplitudes 0.
+- audits-1.json SHA-256 190f8eae6b03c0911716092b7ac9b9f68a5dfd07143224fef35d036a4ae69ef7, invalid checked amplitudes 0.
+
+Worst of the minimum relative directional discrepancies 1.2361151e-8. For the second output the largest sampled focal ratio along the new central motion occurs at $(v,\phi)=(.023334,1.53744415)$, and the largest metric discrepancy along it at $(.02980459,.63984625)$. The end disks give a marked half-chord difference .89778909 and initial radius sample 1.49311248. The original sampled interior focal excess is gone on the audit, with some increase in the relative metric error. The unmeasured portions of the time continuum include the large gaps between this central portion and the remote disks. Check an actual polygonal interpolation of the physical positions of the central portion separately, retaining the new tensor.
