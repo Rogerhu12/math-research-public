@@ -238,5 +238,6 @@
   "continue_both_actual_two_coordinate_fields_with_a_regular_cone": true,
   "join_true_initial_jets_through_a_positive_metric_and_shape_transition": true,
   "fit_physical_middle_scales_after_the_initial_germ_fields": true,
-  "release_terminal_vertical_scale_after_the_true_middle_scale": true
+  "release_terminal_vertical_scale_after_the_true_middle_scale": true,
+  "stable_near_material_secant_source": "59270acda4f4b7e74a9b12b0138d0b3853a4e1de"
 }
