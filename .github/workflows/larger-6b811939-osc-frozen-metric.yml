@@ -1,175 +1,214 @@
-name: Select one explicit physical deformation and its verified full-time descent step from signed high material boxes
+name: Resolve the potentially extreme signs on the real complete sphere using restricted native time and angle boxes
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
-    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
+    paths: [.github/workflows/larger-6b811939-osc-frozen-metric.yml]
 permissions:
   contents: read
   actions: read
 jobs:
-  polar:
-    runs-on: ubuntu-latest
-    timeout-minutes: 345
+  enclose:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
     env:
-      OPENBLAS_CORETYPE: 'Haswell'
-      OPENBLAS_NUM_THREADS: '2'
-      OMP_NUM_THREADS: '2'
+      SECTION: ${{ matrix.part }}
+      OPENBLAS_NUM_THREADS: '3'
+      OMP_NUM_THREADS: '1'
     steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-fit-input
-          run-id: 48899753979
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: global-peak-contact-*
-          run-id: 48965908886
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/high
-      - name: Freeze the compactly supported space-time scale field on the genuine physical sphere
+      - name: Restore the immutable reference geometry and read current rules
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > select_field.py <<'SELECT'
+          cd "$RUNNER_TEMP"
+          rev=58cb89055d4b3db6a0f0e52c40f9cc21cc1ee06c
+          root=topics/visible-flex-larger-amplitude
+          git clone -q --sparse --depth=1 --filter=blob:none --single-branch https://github.com/Rogerhu12/math-research-public.git source
+          until git -C source pull -q --rebase origin main; do sleep 10; done
+          git -C source fetch -q --depth=1 --filter=blob:none origin "$rev"
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git -C source fetch -q --depth=1 --filter=blob:none origin "$baseline"
+          git -C source diff "$baseline" origin/main -- README.md "$root/README.md" topics/visible-flexible-closed-surface/README.md
+          for p in r2150/enclose.py r2142/fit.py r2122/fixed.py; do
+            mkdir -p "scripts/$(dirname "$p")"
+            git -C source show "$rev:$root/scripts/$p" > "scripts/$p"
+          done
+          python3 scripts/r2150/enclose.py > frozen.py
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2259-native-whitened-${{ matrix.part }}
+          run-id: 48908561029
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/old
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-peak-contact-${{ matrix.part }}
+          run-id: 48965908886
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/cover
+      - name: Bound the whitened defect and initial metric on every native test block
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > repair_native.py <<'REPAIR'
           from pathlib import Path
-          from functools import lru_cache
-          import numpy as np,math,json,hashlib,os
-          from flint import arb,ctx
-          import fixed_local as S
-          ctx.prec=192;root=Path(os.environ['RUNNER_TEMP']);signs={}
-          def ex(x):
-              n,d=float(x).as_integer_ratio();return arb(n)/d
-          def lo(x):return float(np.nextafter(float(x.lower()),-np.inf))
-          def hi(x):return float(np.nextafter(float(x.upper()),np.inf))
-          def blossom(n,i,l,r):
-              # The i-th control of the restricted Bernstein word is its blossom at n-i copies of l and i copies of r.
-              row=[arb(1)]
-              for x in [l]*(n-i)+[r]*i:
-                  y=[arb(0)]*(len(row)+1)
-                  for j,v in enumerate(row):y[j]+=v*(1-x);y[j+1]+=v*x
-                  row=y
-              return row
-          @lru_cache(None)
-          def time(sl,k):
-              a=(1-(arb.pi()*k/1536).cos())/2;b=(1-(arb.pi()*(k+8)/1536).cos())/2;w=list(map(ex,S.wt[sl]));out=[]
-              for j in range(26):
-                  c=[v*h for v,h in zip(blossom(25,j,a,b),w)];m=sum(c);row=[]
-                  for v in c:
-                      z=v/m;f=float(z.mid());assert abs(z-ex(f))<arb('4e-16')
-                      row.append(f)
-                  out.append(row)
-              return np.array(out)
-          @lru_cache(None)
-          def radius(u,v):
-              a=arb(u)/v;b=arb(u+1)/v;out=[]
-              for j in range(6):
-                  z=blossom(5,j,a,b);row=[float(t.mid()) for t in z];assert all(abs(t-ex(f))<arb('4e-16') for t,f in zip(z,row));out.append(row)
-              return np.array(out)
-          @lru_cache(maxsize=60)
-          def original(sl,disk,j):
-              table=S.V0 if disk else S.U0;kn=S.yk if disk else S.xk
-              l=table[sl,:,j];r=table[sl,:,j+1].copy()
-              if not disk and j+1==len(kn)-1:
-                  r=S.V0[sl,:,-1].copy();s,ss=S.seam;r[:,2]=r[:,2]*s*s+r[:,1]*ss;r[:,1]*=s
-              h=kn[j+1]-kn[j];p,v,z=l[:,0],h*l[:,1],h*h*l[:,2];P,V,Z=r[:,0],h*r[:,1],h*h*r[:,2]
-              assert max(abs(y).max() for y in (p,v,z,P,V,Z))<50
-              return np.stack((p,p+v/5,p+2*v/5+z/20,P-2*V/5+Z/20,P-V/5,P),axis=1)
-          @lru_cache(None)
-          def angular(a):
-              out=[]
-              for ix in range(4):
-                  l=arb.pi()*(4*a+ix)/64;r=arb.pi()*(4*a+ix+1)/64;q=(r+l)/2+arb(0,(r-l)/2)
-                  tab=[[((m*q).sin() if h==1 else (m*q).cos()) for h in range(3)] for m in range(26)]
-                  out.append([np.array([[lo(x) for x in row] for row in tab]),np.array([[hi(x) for x in row] for row in tab])])
-              return out
-          @lru_cache(maxsize=80)
-          def radial_time(sl,disk,j,u,v,k):
-              z=original(sl,disk,j);t=time(sl,k);R=radius(u,v);y=(t@z.reshape(26,-1)).reshape(z.shape);return np.einsum('hk,tknc->thnc',R,y)
-          def box(sl,disk,j,u,v,k,a):
-              z=radial_time(sl,disk,j,u,v,k);sgn=z>0;low=np.full(3,np.inf);up=np.full(3,-np.inf)
-              for ql,qh in angular(a):
-                  l=(np.where(sgn,ql,qh)*z).sum(2).min((0,1));h=(np.where(sgn,qh,ql)*z).sum(2).max((0,1));low=np.minimum(low,l);up=np.maximum(up,h)
-              # R2151's uniform Euclidean distance to R2118 is .000670495. The remaining 5.05e-7 exceeds 26 angular, 26 temporal and six radial rounded sums of entries with absolute size below 50, and the dyadic seam chain.
-              low-=.000671;up+=.000671
-              assert np.isfinite(low).all() and np.isfinite(up).all()
-              return np.r_[np.maximum(0,np.maximum(low,-up)),np.maximum(abs(low),abs(up))]
-          def add_boxes(side,ranges):
-              if len(ranges)==0:return None
-              idx=np.floor(ranges[:,:3]/side).astype('i8')-2;jdx=np.ceil(ranges[:,3:]/side).astype('i8')+2;return np.concatenate((np.maximum(0,idx),jdx),axis=1)
-          def collide(p,n):
-              if p is None or n is None:return False
-              order=np.argsort(n[:,0]);n=n[order];low=n[:,0]
-              for x in p:
-                  y=n[:np.searchsorted(low,x[3],side='right')]
-                  if len(y) and np.any(np.all(y[:,3:]>=x[:3],axis=1)&np.all(y[:,:3]<=x[3:],axis=1)):return True
-              return False
-          def main():
-              paths=sorted((root/'high').rglob('global-peak-contact-*.json'));assert len(paths)==12
-              groups=[[set(),set()] for _ in range(577)];conf=[];tiles=[]
-              for p in paths:
-                  d=json.loads(p.read_text());part=d['part'];sl=part//4;disk=(part//2)%2;assert d['time']==1536 and d['tile']==8
-                  for j,u,v,k,arr in d['blocks']:
-                      both=set((a,si) for a,si,val in arr);key=(sl,disk,j,u,v,k)
-                      for a,si in both:
-                          cell=(*key,a);ii=192*sl+k//8
-                          for ti in (ii,ii+1):groups[ti][si].add(cell)
-                          if si==1 and (a,0) in both:conf.append(list(cell))
-              meta=dict(input_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},threshold_ppb=2.58,coincident=len(conf),examples=conf[:32])
-              # For coincident material cells the stored data cannot certify disjoint plateau supports. Preserve every interfering true material box for a tighter native recertification.
-              shared=[(i,len(a&b)) for i,(a,b) in enumerate(groups) if a&b];meta['material_conflicts']=shared
-              if not shared:
-                  cache={};r=[]
-                  for group in groups:
-                      m=[]
-                      for side in group:
-                          c=[]
-                          for key in sorted(side):
-                              if key not in cache:cache[key]=box(*key)
-                              c.append(cache[key])
-                          m.append(np.asarray(c).reshape(-1,6))
-                      r.append(m)
-                  meta['position_boxes']=len(cache)
-                  for h in [2.**-k for k in range(0,12)]:
-                      gp=[(add_boxes(h,v),add_boxes(h,w)) for v,w in r]
-                      failed=[i for i,(p,n) in enumerate(gp) if collide(p,n) or i==0 and (p is not None or n is not None)]
-                      if not failed:
-                          t=arb('2.58e-9');floor=arb('2.58646093e-9');D=arb('7.400849e-9');R=arb('1.805447')
-                          # A centered cardinal cubic partition has each first partial bounded by 2/h and each second partial by 4/h^2 for nodal values in {-1,0,1}.
-                          grad=arb(2)*arb(3).sqrt()/ex(h);hes=arb(12)/ex(h)**2
-                          for k in range(25,160):
-                              e=arb(1)/2**k;b=e*(1+R*grad);c=e*(2*grad+R*hes);gain=arb('1.99')*e
-                              if t+(1+D)*(2*b+b*b)<floor-gain and (1+b)*arb('3.0229')+c<arb('3.02424')*(1-b)**2 and e*R<arb('0.0000005') and e<arb('0.25e-9'):break
-                          else:raise RuntimeError('no finite dyadic step')
-                          meta.update(h=h,epsilon_exponent=k,strict_gain_ppb=lo(gain*10**9),max_derivative_change=hi(b),curvature_upper=hi(((1+b)*arb('3.0229')+c)/(1-b)**2))
-                          # Cubic splines live on the full reflected Cartesian lattice. At time nodes without a signed box all coefficients are zero. Time interpolation is linear in physical t.
-                          tiles=[[[x.tolist() if x is not None else [] for x in y] for y in gp]]
-                          break
-                      meta['last_conflicting_time_nodes']=failed
-              d=Path('explicit-closed-spatial-scale.json');d.write_text(json.dumps(dict(report=meta,tiles=tiles,interference=conf),separators=(',',':'))+'\n');print('PHYSICAL_FULL_TIME_SCALE_FIELD',json.dumps({k:v for k,v in meta.items() if k not in ('input_sha256','examples','material_conflicts','last_conflicting_time_nodes')}),hashlib.sha256(d.read_bytes()).hexdigest())
-          main()
-          SELECT
-          python -u select_field.py
+          s=Path('frozen.py').read_text()
+          repair="""def fixed_shoulder(L,D,K,m):
+              X0,R=exact(X),exact(geom.R);u,v=map(exact,seam)
+              def axis(l,s,h):
+                  if not h:return arb(s**l)
+                  if h==1:return 2*s**(l+1)*l*l/X0
+                  return 4*s**l*l*l*(l*l-1)/(3*X0*X0)
+              left=arb_mat([[axis(l,s,h) for l in range(6)] for s in (-1,1) for h in range(3)]).inv()
+              z=[(m+2*j*(j+m+1))/R for j in range(K)]
+              zz=[(m*(m-1)+(4*m+2)*j*(j+m+1)+2*j*(j-1)*(j+m+1)*(j+m+2))/(R*R) for j in range(K)]
+              mat=[]
+              for s in (-1,1):
+                  for h in range(3):
+                      use=s==1 or (m%2==0 and h in (0,2)) or (m%2==1 and h==1)
+                      tar=([arb(1)]*K,[u*b for b in z],[u*u*c+v*b for c,b in zip(zz,z)])[h] if s==1 else [arb(0)]*K
+                      mat.append([axis(l,s,h) if use else arb(0) for l in range(D+1)]+[-b for b in tar])
+              T=lin(L);sel=left*(arb_mat(mat)*T)
+              for i in range(6):
+                  for j in range(T.ncols()):T[i,j]-=sel[i,j]
+              return arb_mat([[T[i,j] for j in range(T.ncols())] for i in range(D+1)])
+          """
+          a="C=lin(block)*lin(L[D+1:] if disk else L[:D+1]).transpose()"
+          assert s.count(a)==1
+          s=s.replace('def corrections(disk):',repair+'\ndef corrections(disk):').replace(a,"C=lin(block)*(lin(L[D+1:]) if disk else fixed_shoulder(L,D,K,l)).transpose()")
+          Path('frozen.py').write_text(s)
+          REPAIR
+          python repair_native.py
+          cat > white.py <<'WHITE'
+          import ctypes
+          import json
+          import os
+          import subprocess
+          import time
+          from pathlib import Path
+          import numpy as np
+          from frozen import (angles, corrections, exact, physical_coeff, radial_tables, times, xk, yk)
+          
+          # A symmetric three-entry representation (11,12,22).
+          def spectral(a,b,c):
+              return .5*(np.abs(a+c)+np.hypot(a-c,2*b))
+          
+          def whiten(a,b,c,w):
+              u,v,z=w
+              return (a*u*u+2*b*u*v+c*v*v,
+                      a*u*v+b*(u*z+v*v)+c*v*z,
+                      a*v*v+2*b*v*z+c*z*z)
+          
+          kernel=r"""
+          #include <math.h>
+          void extrema(const double *E,const double *G,const double *W,const double *I,double *R,long Nt,long L,long Q){
+              long N=Nt*L;
+              for(long it=0;it<Nt;it++){
+                  double *res=R+8*it;for(int h=0;h<8;h++)res[h]=-1.;
+                  for(long g=0;g<L;g++){
+                      long j=it*L+g,k=g%Q;double a=0,b=0,c=0;
+                      for(int h=0;h<3;h++){double x=E[h*N+j],y=E[(3+h)*N+j];a+=x*x;b+=x*y;c+=y*y;}
+                      a-=G[g];b-=G[g+L];c-=G[g+2*L];
+                      double u=W[k],v=W[k+Q],z=W[k+2*Q],A=a*u*u+2*b*u*v+c*v*v,B=a*u*v+b*(u*z+v*v)+c*v*z,C=a*v*v+2*b*v*z+c*z*z;
+                      int sect=(k==Q-1)?3:4*k/(Q-1);int left=(k>0 && k<Q-1 && (4*k)%(Q-1)==0)?sect-1:sect;
+                      for(int si=0;si<2;si++){
+                          double s=2*si-1,h=2.58e-9;
+                          double p=s*A-h*(I[g]-1),q=s*B-h*I[g+L],r=s*C-h*(I[g+2*L]-1);
+                          double vv=.5*(p+r+hypot(p-r,2*q));if(!isfinite(vv))vv=INFINITY;
+                          res[2*sect+si]=fmax(res[2*sect+si],vv);res[2*left+si]=fmax(res[2*left+si],vv);
+                      }
+                  }
+              }
+          }
+          """
+          def machine():
+              Path('signedwhite.c').write_text(kernel)
+              subprocess.run(['cc','-O3','-std=c11','-fPIC','-shared','-ffp-contract=off','signedwhite.c','-lm','-o','signedwhite.so'],check=True)
+              f=ctypes.CDLL('./signedwhite.so').extrema;f.argtypes=[ctypes.c_void_p]*5+[ctypes.c_long]*3;f.restype=None;return f
+          CUT=2.58e-9;NT=6144;NR=256;NQ=1536;NF=256;BG=8;QSECT=32
+          def fit_frame(V,Q,Qf):
+              A=V[:,len(V[0])//2];g=np.einsum('haq,hbq->qab',A.reshape(2,3,-1).transpose(1,0,2),A.reshape(2,3,-1).transpose(1,0,2));v,U=np.linalg.eigh(g);R=(U/np.sqrt(v)[:,None,:])@U.swapaxes(-1,-2)
+              a=[];b=[];m=0
+              for i,j in ((0,0),(0,1),(1,1)):
+                  k=np.arange(0 if i==j else 2,17,2);c=int(i!=j);w=np.rint(np.linalg.lstsq(Q[c,k].T,R[:,i,j],rcond=None)[0]*2**34)/2**34
+                  a.append(w@Q[c,k]);b.append(w@Qf[c,k]);m+=(1 if i==j else 2)*float(abs(w).sum())**2
+              return np.ascontiguousarray(a),np.ascontiguousarray(b),float(np.sqrt(m))*(1+1e-12)+1e-14
+          def make(P,C,T,tab):
+              X0,X1,Y=tab;nr=len(Y);A=np.zeros((6,58,141,nr));A[:3,:26,:27]=P[:3]@X0.T;A[3:,:26,:27]=P[3:]@X1.T;A[:,:,27:]=(C@Y.T).reshape(6,58,114,nr)
+              # Eight-term dot-product segments bound the time contraction error without cancellation assumptions. T is evaluated by Arb, including each true endpoint.
+              B=np.ascontiguousarray(A.transpose(0,3,1,2)).reshape(-1,141);del A
+              out=np.empty((len(B),len(T)),dtype='f8')
+              for first in range(0,len(T),64):
+                  rows=T[first:first+64];part=np.zeros((len(B),len(rows)),np.longdouble)
+                  for i in range(0,141,8):part+=B[:,i:i+8]@rows[:,i:i+8].T
+                  out[:,first:first+len(rows)]=part
+              return out.reshape(6,nr,58,len(T))
+          def geom(V,W):
+              G=np.ascontiguousarray([(V[:3]**2).sum(0),(V[:3]*V[3:]).sum(0),(V[3:]**2).sum(0)])
+              return G,np.ascontiguousarray(whiten(*G,W))
+          def run(part):
+              import math,hashlib
+              from flint import arb
+              old=Path('old/white-%d.json'%part);f0=Path('cover/global-peak-contact-%d.json'%part);p=json.loads(f0.read_text())
+              assert p['part']==part and p['time']==1536 and p['tile']==8 and p['cut']==CUT and hashlib.sha256(old.read_bytes()).hexdigest()==p['old_sha256']
+              prior={tuple(v[:2]):v for v in json.loads(old.read_text())['cells']};want={}
+              for j,u,v,k,ss in p['blocks']:
+                  w=want.setdefault((j,u,v),{});w[k]=[(int(a),int(b)) for a,b,up in ss]
+              sl=part//4;disk=part//2%2;kn=yk if disk else xk;T0=times(sl,NT);Q=angles(NF);Qf=angles(NQ);C,cm=corrections(disk);assert cm<.022
+              assert np.finfo(np.longdouble).eps<=1.1e-19
+              f=machine();rows=[];n=0;stats=[0]*4;other=0;cur=-1
+              sf=float(1/(arb(52)*arb.pi()/(2*NR)).cos()/(arb(146)*arb.pi()/(4*NF)).cos())*(1+1e-12)
+              ergeom=float(((arb(52)*arb.pi()/NR)**2+(arb(146)*arb.pi()/(2*NQ))**2+(arb(322)*arb.pi()/NT)**2)/8)*(1+2e-12)
+              for (j,u,v),timeset in sorted(want.items()):
+                  left=exact(kn[j]);h=exact(kn[j+1])-left;ov=int(prior[j,0][2]);fac=v//ov;assert fac*ov==v
+                  money=prior[j,u//fac][-1]*(1+2e-12)+1e-15
+                  if cur!=j:P,pm=physical_coeff(sl,disk,j,h,left);assert pm<7.22;cur=j
+                  tix=sorted({k for a in timeset for k in range(4*a,4*a+33)});ix={t:i+1 for i,t in enumerate(tix)};T=T0[[0]+[t+1 for t in tix]]
+                  for du in (0,1):
+                      v2=2*v;u2=2*u+du;tab=radial_tables(disk,j,kn,h,left,u2,v2,NR);H=make(P,C,T,tab)
+                      Vf=H[:,:,:,0]@Qf;Vc=H[:,:,:,0]@Q;W,Wf,b=fit_frame(Vc,Q,Qf);assert b<32
+                      G,I=geom(Vf,Wf);_,Ic=geom(Vc,W);K=float(np.max(spectral(Ic[0]-1,Ic[1],Ic[2]-1)))
+                      # Componentwise signed-jet absolute error: time-weight rounding <4.5e-14, old degree-five radial sum and the three correction sums <2.5e-14, two table conversions and coefficient conversion <1e-14, time short blocks <1.6e-14, 58-mode angular dot <1.05e-13.
+                      e0=2.6e-13;et=2.46*e0*b+5e-14*(1+b);e=6.1*et+2e-13*(1+b*b)
+                      delta=float(1+h/(v2*left+h*u2))**2*(1+5e-13) if disk and j else 1.
+                      kg=delta*sf*(K+e)+4e-14;assert kg<.6
+                      VV=(1+kg)*money+kg*CUT;extra=1.0101*ergeom*(VV+4e-14)+5e-14
+                      for a in range(8):
+                          todo=[k for k,ls in timeset.items() if any(bb==a for bb,ss in ls)]
+                          if not todo:continue
+                          qi=np.arange(a*(NQ//8),(a+1)*(NQ//8)+1);ntq=len(qi)
+                          QQ=np.ascontiguousarray(Qf[:,:,qi]);gg=np.ascontiguousarray(G[:,:,qi]);ii=np.ascontiguousarray(I[:,:,qi]);ww=np.ascontiguousarray(Wf[:,qi])
+                          for begin in todo:
+                              raw=np.empty((33,4,2));sel=[ix[t] for t in range(4*begin,4*begin+33)]
+                              for it in range(0,33,8):
+                                  nsel=sel[it:it+8];hh=np.take(H,nsel,axis=3).transpose(0,3,1,2).reshape(6,-1,58);z=np.ascontiguousarray(hh@QQ)
+                                  dst=raw[it:it+len(nsel)];f(z.ctypes.data,gg.ctypes.data,ww.ctypes.data,ii.ctypes.data,dst.ctypes.data,len(nsel),(NR+1)*ntq,ntq)
+                              assert np.isfinite(raw).all() and np.max(abs(raw))<5e-7
+                              lim=(np.maximum(0.,raw+e*(1+CUT)+1e-15)*1.0101+extra)*delta/.9899
+                              ok={si for aa,si in timeset[begin] if aa==a}
+                              for off in range(0,32,BG):
+                                  val=lim[off:off+BG+1].max(0);ls=[[a*4+q,si,float(val[q,si]*1e9)] for q in range(4) for si in sorted(ok) if val[q,si]>=CUT]
+                                  if ls:rows.append([j,u2,v2,4*begin+off,ls])
+                                  for bb in range(4):
+                                      tag=sum((1<<s) for s in ok if val[bb,s]>=CUT);stats[tag]+=1
+                      del H,Vf,Vc
+                      n+=1
+                  if n%8==0:print('RESTRICTED_RATIONAL_CONTACT',part,n,len(want),stats,flush=True)
+              p1=Path('sharp-native-contact-%d.json'%part);p1.write_text(json.dumps(dict(part=part,cut=CUT,time=NT,tile=BG,quarters=QSECT,radial=NR,longitude=NQ,classified=stats,blocks=rows,input_sha256=hashlib.sha256(f0.read_bytes()).hexdigest()),separators=(',',':'))+'\n')
+              print('SHARP_PHYSICAL_HIGH_SIGNS',part,n,stats,hashlib.sha256(p1.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          WHITE
+          python -u white.py
       - uses: actions/upload-artifact@v4
         with:
-          name: explicit-full-time-material-step
-          path: |
-            ${{ runner.temp }}/data/explicit-closed-spatial-scale.json
-            ${{ runner.temp }}/data/select_field.py
+          name: sharper-possible-high-contact-${{ matrix.part }}
+          path: ${{ runner.temp }}/sharp-native-contact-*.json
