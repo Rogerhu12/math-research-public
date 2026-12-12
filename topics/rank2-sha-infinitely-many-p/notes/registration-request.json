@@ -2,88 +2,67 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2317,
-      "source": "notes/2026-12-12-the-integral-relative-zero-cycle-of-a-sha-torsor-its-norm-kernel-and-universal-incidence.md",
-      "result": "results/R2317-the-integral-relative-zero-cycle-of-a-sha-torsor-its-norm-kernel-and-universal-incidence.md",
-      "title": "The integral relative zero-cycle of a Sha torsor, its norm kernel and universal incidence",
-      "summary": "周期 $p^e$ 的通常类在对称幂 Abel 泛纤维上给相对零循环。对任意带点光滑射影曲线，首项归一的范数商嵌入描述实循环，至 Rost 杯的核被 $p^{e-1}$ 杀死。标记循环在挠子万有除子对应下整系数恒零，未假定高指数约化范数猜想。"
+      "number": 2329,
+      "source": "notes/2026-12-12-minimum-degree-hyperelliptic-splitting-of-a-usual-class-with-prescribed-fiber-and-visibility-in-the-jacobian.md",
+      "result": "results/R2329-minimum-degree-hyperelliptic-splitting-of-a-usual-class-with-prescribed-fiber-and-visibility-in-the-jacobian.md",
+      "title": "Minimum-degree hyperelliptic splitting of a usual class with prescribed fiber and visibility in the Jacobian",
+      "summary": "阶 $n=p^e$ 的通常类可在次数恰 $n$ 的几何连通超椭圆盖 $C\\to E$ 消去，属至多 $2n-2$。可指定任一非分支二次纤维有原剩余域的提升，或指定原点上有两个有理点。特征方程由扭秩 $n$ 丛的秩二极部给出。$E[p]$ 不可约时 $E$ 真嵌入 $J_C$，原类在该 Jacobian 中可见。"
     },
     {
-      "number": 2318,
-      "source": "notes/2026-12-12-low-translation-degrees-recover-the-residual-selmer-group-up-to-one-scalar-in-a-strict-marked-field.md",
-      "result": "results/R2318-low-translation-degrees-recover-the-residual-selmer-group-up-to-one-scalar-in-a-strict-marked-field.md",
-      "title": "Low translation degrees recover the residual Selmer group up to one scalar in a strict marked field",
-      "summary": "严格标记度 $p$ 域的一次平移分量为完整剩余 Selmer 对一个局部单位标量的核，维 $2+\\dim\\Sha[p]-\\operatorname{rk}\\lambda$，维至多二则整个通常主部为零。到 $B=\\sqrt p/(\\log p)^a$ 的中间次数无新分量，各次真单位商由范数亏损及主化核计数。"
+      "number": 2330,
+      "source": "notes/2026-12-12-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md",
+      "result": "results/R2330-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md",
+      "title": "An integral conductor bound for ray capitulation in high-order marked fields and descent to the pure root field",
+      "summary": "阶 $p^m$ 标记首权射线主化核前 $h$ 个 Smith 指数和至多 $\\sum_k\\min(h,b_{m,k})$。$h$ 条自由原类至少留 $\\sum_k(h-b_{m,k})_+$ 射线长度。除末端有界层外亏格整格已固定，主化等价于纯度标记域的一次根在指定野标量扩张射线主化。"
     },
     {
-      "number": 2319,
-      "source": "notes/2026-12-12-the-norm-one-torus-factorial-all-inert-reference-factors-and-the-exact-gaussian-types-in-every-weight-progression.md",
-      "result": "results/R2319-the-norm-one-torus-factorial-all-inert-reference-factors-and-the-exact-gaussian-types-in-every-weight-progression.md",
-      "title": "The norm-one torus factorial, all inert reference factors, and the exact Gaussian types in every weight progression",
-      "summary": "范数一环面阶乘结合惯性修正给出两个二阶整函数，权 $n$ 约分分母恰为 $\\prod_{e_p\\mid n}p^{(1+v_p n-t_p)_+}$。前缀公分母的幂增长指数等于通过的素数总数，算出各固定进度的精确型。"
+      "number": 2331,
+      "source": "notes/2026-12-12-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md",
+      "result": "results/R2331-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md",
+      "title": "Finite-order split-prime phases and logarithmic moment bounds for the original theta energy",
+      "summary": "原能量固定射线 Hecke 角色和全部有限处相位范数。每个固定主权及有限赋值进度，$0<s<1$ 分数矩上界 $(\\log X)^{-s(1-s)/2}$，有理 $q>1$ 矩下界 $(\\log X)^{q(q-1)/2}$。"
     },
     {
-      "number": 2320,
-      "source": "notes/2026-12-12-every-centered-rank-one-isogeny-test-on-the-fixed-elliptic-square-vanishes-by-a-semiabelian-norm-identity.md",
-      "result": "results/R2320-every-centered-rank-one-isogeny-test-on-the-fixed-elliptic-square-vanishes-by-a-semiabelian-norm-identity.md",
-      "title": "Every centered rank-one isogeny test on the fixed elliptic square vanishes by a semiabelian norm identity",
-      "summary": "K3 类在中心秩一同源下的拉回恰为 $\\pm\\beta(x)\\cup h$。借半阿贝尔扩张 $G_P$ 上的真上同调类，$(g,h)\\mapsto g+nh$ 与第一投影拉回相同。故所有中心斜率和全部精度的杯积皆零，素数层函数确为约化范数。"
+      "number": 2332,
+      "source": "notes/2026-12-12-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md",
+      "result": "results/R2332-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md",
+      "title": "One genus-one cover identifies independent usual classes with all everywhere locally zero Brauer constants",
+      "summary": "通常群中自由 $d$ 槽可用一条周期和指标均 $n$ 的属一 $n$-cover 忠实辨认成全部处处局部为零的常数 Brauer 类，恰有 $d+1$ 个移动处局部不解，达下界。要检测 $d$ 个独立模 $p$ 类必有至少 $d+1$ 个全周期处。"
     },
     {
-      "number": 2321,
-      "source": "notes/2026-12-12-determinants-of-evaluation-and-pairwise-descent-give-actual-reduced-norms-at-every-odd-depth.md",
-      "result": "results/R2321-determinants-of-evaluation-and-pairwise-descent-give-actual-reduced-norms-at-every-odd-depth.md",
-      "title": "Determinants of evaluation and pairwise descent give actual reduced norms at every odd depth",
-      "summary": "任意奇数 $n$ 的挠子除子给显式约化范数。限制截面的行列式在 $x+ny=R$ 恰一重，余项按除子上有序点对交换后作为分裂域的范数消去。故 R2317 标记循环本身整系数为零，R2320 全部中心斜率的首项归一函数在所有深度均为实际约化范数。"
+      "number": 2333,
+      "source": "notes/2026-12-12-a-birational-hyperelliptic-pencil-with-exact-visible-kernel-and-no-index-drop-for-any-higher-root.md",
+      "result": "results/R2333-a-birational-hyperelliptic-pencil-with-exact-visible-kernel-and-no-index-drop-for-any-higher-root.md",
+      "title": "A birational hyperelliptic pencil with exact visible kernel and no index drop for any higher root",
+      "summary": "秩一极部加一个固定数域给 $n-1$ 参数超椭圆族，总函数域正是 Abel 泛纤维的分裂函数域。常数 WC 的奇主核恰为指定循环子群。高一层根剩周期 $p$ 而指标仍为 $pn$。同时对通常群整层取积，每个新增槽均有这个精确周期指标差。"
     },
     {
-      "number": 2322,
-      "source": "notes/2026-12-12-a-square-root-range-of-independent-unit-logarithms-in-the-single-ramified-completion-of-a-strict-marked-field.md",
-      "result": "results/R2322-a-square-root-range-of-independent-unit-logarithms-in-the-single-ramified-completion-of-a-strict-marked-field.md",
-      "title": "A square-root range of independent unit logarithms in the single ramified completion of a strict marked field",
-      "summary": "度 $p$ 标记域任一 $h$ 个独立真单位在唯一分歧完备化的对数秩至少 $\\lceil nh/(n+h)\\rceil$，$n=p-1$，两侧至少 $\\lceil2nh/(2n+h)\\rceil$。$h(h-1)<p-1$ 时每组在单处完整独立。"
+      "number": 2334,
+      "source": "notes/2026-12-12-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md",
+      "result": "results/R2334-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md",
+      "title": "One of two specified genuine Selmer ray classes survives full-order marking at every split study prime",
+      "summary": "严格旧方向和固定点的两条反向射线在满阶标记塔由整除字符保留评价。两个 Bockstein 读出的单素分量之差处处非零，故每个研究素数有一型保留 $p^{m-O_p(1)}$ 阶的真实 Selmer 点射线，同型在无穷多处成立。"
     },
     {
-      "number": 2323,
-      "source": "notes/2026-12-12-square-root-discrepancy-for-the-original-theta-energy-at-moving-split-prime-cusps-and-in-fixed-angular-progressions.md",
-      "result": "results/R2323-square-root-discrepancy-for-the-original-theta-energy-at-moving-split-prime-cusps-and-in-fixed-angular-progressions.md",
-      "title": "Square-root discrepancy for the original theta energy at moving split-prime cusps and in fixed angular progressions",
-      "summary": "真 $C$ 的 $b_n=|u_n|^2/(n!a^n)$ 满足强裂射线 $N\\pi\\le cX$ 上 $\\sum_{n\\le X} b_n(\\pi/\\bar\\pi)^n=(\\lfloor X\\rfloor+1)\\mu/\\pi+O_C(\\sqrt X\\log^3 X)$，固定六倍进度的前缀误差为 $O_{M,\\varepsilon}(X^{1/2+\\varepsilon})$。"
+      "number": 2335,
+      "source": "notes/2026-12-12-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md",
+      "result": "results/R2335-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md",
+      "title": "The physical split-prime eigencharacters and two-sided growth of the original rational weight quotient on each fixed native row",
+      "summary": "实际 $C,V$ 的分裂本征值是 $1/\\phi_c((\\pi))$。真有理比每个固定六倍进度和有限赋值单元、每个大二进窗均有大于 $\\log^A X$ 和小于 $\\log^{-A}X$ 的绝对值，混合矩 $\\ll(\\log X)^{-s(1-s)}$。"
     },
     {
-      "number": 2324,
-      "source": "notes/2026-12-12-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md",
-      "result": "results/R2324-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md",
-      "title": "All linear isogeny pullbacks on the elliptic square have exactly the order of their visible residues",
-      "summary": "一切整非退化同源令 $\\ell_i=|\\det M|/\\gcd(\\mathrm{row}_i)$，则 $\\operatorname{ord}M^*z=p^{e-\\min(e,v_p\\ell_1,v_p\\ell_2)}$，恰为剩余所见阶，最小消类次数 $n^2$。双标记半阿贝尔群中通常类在 WC 群内任意深可除，固定有限支撑的相容根链恰检测通常可除部。"
+      "number": 2336,
+      "source": "notes/2026-12-12-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md",
+      "result": "results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md",
+      "title": "The same exceptional primes and local periods realize every detection thickness including zero",
+      "summary": "同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。"
     },
     {
-      "number": 2325,
-      "source": "notes/2026-12-12-the-full-reduced-norm-group-of-a-genus-one-brauer-class-and-the-exact-local-order-in-quadratic-fibers.md",
-      "result": "results/R2325-the-full-reduced-norm-group-of-a-genus-one-brauer-class-and-the-exact-local-order-in-quadratic-fibers.md",
-      "title": "The full reduced norm group of a genus-one Brauer class and the exact local order in quadratic fibers",
-      "summary": "扭 Fourier–Mukai 与局部化给出属一 Brauer 类的约化范数模常数恰由逐点指标整除刻画。数域上通常 Sha 等价于函数域全部元素都是约化范数。模常数的范数商指数恰为通常 Sha 外的阶，非平凡时一族互异二次纤维各给一个满阶独立直和因子。"
-    },
-    {
-      "number": 2326,
-      "source": "notes/2026-12-12-exact-ray-capitulation-of-the-reflected-selmer-classes-and-its-stabilization-through-the-wild-tower.md",
-      "result": "results/R2326-exact-ray-capitulation-of-the-reflected-selmer-classes-and-its-stabilization-through-the-wild-tower.md",
-      "title": "Exact ray capitulation of the reflected Selmer classes and its stabilization through the wild tower",
-      "summary": "射线主化核正是上域单侧调节子亏格模 $p$ 的 $C$ 不变量，一次局部虚单位能在同一 $J$ 全精度提升当且仅当射线类主化。野层主化核最终由固定旧层扩张且范数为零，原整 Selmer 的相容射线类无非零方向在无界层反复主化。"
-    },
-    {
-      "number": 2327,
-      "source": "notes/2026-12-12-the-exact-second-moment-of-the-original-theta-energy-and-separation-of-its-weighted-and-unweighted-distributions.md",
-      "result": "results/R2327-the-exact-second-moment-of-the-original-theta-energy-and-separation-of-its-weighted-and-unweighted-distributions.md",
-      "title": "The exact second moment of the original theta energy and separation of its weighted and unweighted distributions",
-      "summary": "原能量 $\\sum_{n\\le X} b_n^2\\sim (D_C/2)X\\log X$，显式尖点常数。无权分布与能量加权质量在对数幂精度相互分离。"
-    },
-    {
-      "number": 2328,
-      "source": "notes/2026-12-12-abelian-and-nonlinear-covers-of-the-four-boundary-curves-and-an-exact-two-prime-detection-of-every-residue.md",
-      "result": "results/R2328-abelian-and-nonlinear-covers-of-the-four-boundary-curves-and-an-exact-two-prime-detection-of-every-residue.md",
-      "title": "Abelian and nonlinear covers of the four boundary curves and an exact two-prime detection of every residue",
-      "summary": "四边界在开集上 étale 的几何阿贝尔覆盖中，一边惯性含 $n$ 即 $n^3$ 整除次数，四边同时取等且消整类。非阿贝尔有 $1296n$ 次例，次数 $n$ 不可能。每个原类可用仅在两个移动素数分歧的扭使单变量分量的 Brauer 剩余具 $\\pm1/n$ 两个不变量。"
+      "number": 2337,
+      "source": "notes/2026-12-12-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md",
+      "result": "results/R2337-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md",
+      "title": "An exact index formula on two locally soluble genus-one curves and counting the maximal defects",
+      "summary": "两条处处局部可解的属一曲线 $T_\\xi,T_\\eta$，令 $d=\\operatorname{ord}\\xi$，$m=\\operatorname{ord}(\\eta\\bmod\\xi)$，$m\\eta=a\\xi$。在 $k(T_\\xi)$ 上第二条的周期为 $m$，指标恰 $m\\gcd(m,d)/\\gcd(m,d,a)$。最大 $p$ 进缺口为原指数赋值的一半下整，分层计数精确恢复通常可除余秩。"
     }
   ],
   "read_results": []
