@@ -416,3 +416,5 @@
 - R940 已证明 [一个负曲率实螺面片](results/R940-a-thick-negative-curvature-helicoidal-patch-has-no-continuous-active-principal-line.md)在半径R满足全部有向法弦且R²K∈(−3/8,−1/8)，其唯一饱和的主方向在每个开子片都没有连续代表。固定正则负曲率度量下，两张C¹候选二型若在每个开集都以正测度出现，则与Codazzi矛盾。
 
 - R940 [十二个材料平移弦改变实际世界并定量缩小初径](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md#a-strictly-smaller-diameter-cap-for-a-physical-average-of-twelve-material-translations)。新435段闭环有414段承原物、21变段双足与焦全闭，双签>.30340035/.57204404D₀；同文给真谐坐标到试平标的显式线性位移界。
+
+- R940 已证明 [整时457](results/R940-a-closed-sphere-with-a-global-457-ppm-bound-on-108-cubic-time-spans.md) JT54全时空，D₀<2.98818、reach≥.298832，同刻两位移成立。原610靶，面积已排固定像达标，续改物理像。
