@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-complete-first-level-local-symbol-obstruction-on-rational-good-disks**](results/R2119-the-complete-first-level-local-symbol-obstruction-on-rational-good-disks.md) 已证明。好或二次扭好超奇异行的首层坐标差比之间，所有有序 Hilbert 符号同时消失等价于全部互补零数字行列式消失。它们仅依赖有理特殊纤维。增设本题 Actions 工作流 serre-hurwitz-pair-272e.yml 检验联合零集。
+
 - [**R2119-the-zero-digit-determinant-is-constant-on-every-rational-supersingular-disk**](results/R2119-the-zero-digit-determinant-is-constant-on-every-rational-supersingular-disk.md) 已证明。对每个互补偶权 a+b=p+1，G_bD_a−G_aD_b 模 p 只依赖原超奇异特殊纤维。在指定横切变形上，整个多项式严格等于常数加一个倍数的 t−t^p。单用形式导数会误判一阶提升的可见性。
 
 [此前记录及归档索引](results-archive-2026-12-12-before-the-zero-digit-determinant-is-constant-on-every-rational-sup.md)。

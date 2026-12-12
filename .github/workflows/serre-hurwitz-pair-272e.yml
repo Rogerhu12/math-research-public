@@ -1,0 +1,29 @@
+name: Serre complementary Hurwitz determinants 272e
+
+on:
+  push:
+    paths:
+      - '.github/workflows/serre-hurwitz-pair-272e.yml'
+      - 'topics/serre-uniformity/scripts/hurwitz_pair_272e.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+jobs:
+  residue-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/serre-uniformity/scripts/hurwitz_pair_272e.py
+          persist-credentials: false
+      - name: Compute residue tests and checksum
+        run: |
+          set -euo pipefail
+          python3 topics/serre-uniformity/scripts/hurwitz_pair_272e.py | tee "$RUNNER_TEMP/hurwitz-pairs.jsonl"
+          sha256sum "$RUNNER_TEMP/hurwitz-pairs.jsonl"
