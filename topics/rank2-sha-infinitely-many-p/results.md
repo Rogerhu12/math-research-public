@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2394（Squarefree relative discriminants for small symmetric fields splitting the actual isogeny class）**。固定处处良底域上，单同源 $d=n$ 或全 $[n]$ 取 $d=n^2$，每个通常升均有满 $S_d$ 点域实现 Kummer，点高与对数根判别式之和 $O(\log d)$，相对判别式无平方因子且与 $2n$ 互素。交错正规闭包在变动二次域上处处未分歧。[完整证明](results/R2394-squarefree-relative-discriminants-for-small-symmetric-fields-splitting-the-actual-isogeny-class.md)。
+
 - **R2393（A converse to the first obstruction test and simultaneous central nonvanishing at all liftable tame orders）**。对密度一研究素数，任意正则导子上可升至 $r^2$ 阶的方向，第一提升障碍可逆当且仅当真实周期赋值为 $s=\dim\operatorname{Sel}_r(E/\mathbf Q)$。此时其全部任意深度正则提升的各单值同时非零，所有周期赋值均为 $s$。每个给定深度有正密度单素导子同时通过，并可指定任意可逆交替矩阵至标量。[完整证明](results/R2393-a-converse-to-the-first-obstruction-test-and-simultaneous-central-nonvanishing-at-all-liftable-tame-orders.md)。
 
 - **R2392（Exact rational prime support and reduction-order cost for detecting every strict CM class）**。检测各深度单侧严格群的最少有理素数为 $\max\lceil d_p/2\rceil$，约化点数乘积各 $p$ 赋值同时最小为 $m_p d_p$，$d_p=1+s_p+h_p$。单侧线性域的 Minkowski 界内的全裂地方已足够。[完整证明](results/R2392-exact-rational-prime-support-and-reduction-order-cost-for-detecting-every-strict-cm-class.md)。
