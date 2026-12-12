@@ -1,0 +1,4 @@
+PARENT=48963691405
+ARCHIVE='2dec302dc40e18f433a9ddab0d52615c7dc088f4d69ff3dc6b7b343cc96a3775'
+PRICE='free_terminal_spatial_form_on_the_changed_and_certified_third_stress_half_step.json'
+MATRIX='free_terminal_positive_spatial_forms_and_frozen_two_actual_original_torus_sections.npz'
