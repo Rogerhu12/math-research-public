@@ -60,6 +60,7 @@ jobs:
         with:
           artifact-ids: 16571119148
           run-id: 48881650974
+          merge-multiple: true
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/witness
       - name: Bound both positive-time sections of the entire convex hull
