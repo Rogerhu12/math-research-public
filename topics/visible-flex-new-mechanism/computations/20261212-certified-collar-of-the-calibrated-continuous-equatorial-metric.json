@@ -11,38 +11,10 @@
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "directed_full_disk": {
-      "family": "T18"
-    },
-    "area_control_nodes": {
-      "disk": {
-        "gauss_order": 5,
-        "max_depth": [
-          12,
-          10
-        ],
-        "density_tolerance": "0.0000005"
-      },
-      "knot_indices": [
-        2,
-        4,
-        8,
-        10,
-        14,
-        16,
-        20,
-        22,
-        26,
-        28,
-        32,
-        34,
-        38,
-        40,
-        44,
-        46,
-        50,
-        52
-      ]
+    "higher_tube": {
+      "radius": "0.29902",
+      "outward_radius": "0.29902",
+      "time_count": 48
     }
   }
 }
