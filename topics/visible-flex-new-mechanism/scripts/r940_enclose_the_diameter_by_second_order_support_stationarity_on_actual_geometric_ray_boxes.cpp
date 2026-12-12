@@ -1,4 +1,5 @@
 // Both endpoint supports of any diameter have normal parallel to its chord.
+#define R940_CENTERED_SECOND_JET
 #define R940_RAY_NO_MAIN
 #include "r940_interval_geometric_rays_for_four_successive_spherical_deformations.cpp"
 double norm_upper(V<I> z){I a=sq(z[0])+sq(z[1])+sq(z[2]);return up(std::sqrt(a.h));}
