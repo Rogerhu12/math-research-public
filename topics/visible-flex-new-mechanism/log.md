@@ -319,3 +319,5 @@
 - 2026-12-12 13:53:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [T18全时610及六真网](results/R940-six-synchronized-meshes-and-two-simultaneous-witnesses-on-the-degree-eighteen-sphere-motion.md) 同原固定混合g，D₀<2.98824、管≥.298832；t=.99962092材>.3000075180D₀且去标>.00004500522D₀，中时去标>.01458523D₀。续同靶1 ppm和精化。 arclength-oval-direct-physical-positions.yml 也接八层严核及独立真时三次。
 
 - 2026-12-12 13:56:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意有限点整时精确共形控制](results/R940-uniform-simultaneous-prescription-of-finitely-many-conformal-factors-throughout-a-moving-sphere.md) 固定管和因子界，三镜轨道任意连续小改δ，环境C²价O(√δ)，零改时定住；不需时间模。待全域同靶下降与几何余。
+
+- 2026-12-12 13:59:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三镜球只余法管边界](results/R940-only-the-tube-can-stop-uniform-descent-on-a-three-mirror-sphere-at-one-fixed-initial-metric.md) T18光滑化后改用初面g，全时初面六标冻、同刻双宏统一；整面误趋0或最小管→.29883。不假设梯度模。待控管、实算和固定精化。
