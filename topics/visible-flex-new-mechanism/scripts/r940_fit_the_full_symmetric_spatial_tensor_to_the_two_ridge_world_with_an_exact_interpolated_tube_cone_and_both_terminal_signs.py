@@ -6,6 +6,7 @@ import numpy as np
 from flint import arb,ctx
 from scipy.optimize import linprog
 import actual_second_ridge as two
+import rigorous_terminal_ridge_jets as directed
 
 parent=two.parent
 UNIT=1<<24
@@ -186,6 +187,13 @@ def main():
             ev=np.linalg.eigvalsh((hc@S.H)@hc.T)
             hist.append([float(t),float(S.area),float(ev[0]),float(ev[1]),*S.H.ravel().tolist()])
         harm[j]=hist;summ[j]=[max(abs(np.log(z[1]/ref[0])) for z in hist),max(max(abs(np.log(v)) for v in z[2:4]) for z in hist)]
+    Z0=parent.physics(K,tk,den,c,cn,qf,0.);_,ZT=world(qf,1.)
+    strict={}
+    for j in sorted({0,*([win] if win is not None else [])}):
+        E=ZT@(laws[j,-1]/UNIT)
+        strict[j]=directed.certify(parent,two.prior,K,den,qf,Z0,E,A[-1],B,F1[-1],F2[-1],c,laws[j,-1],UNIT)
+        print('directed incompatibility of pure terminal scaling and fixed material conformal changes',j,strict[j],flush=True)
+    D['terminal_directional_certificates']=strict
     D.update(finished=True,selected=win,grid=[len(ts),len(qf)],lower=low.tolist(),upper=high.tolist(),
              best_global_scale_peaks=centered.tolist(),worst=loc.tolist(),harmonic_sections=harm,max_log_area_and_period_errors=summ);save()
     for j in sorted({0,1,*([win] if win is not None else [])}):
