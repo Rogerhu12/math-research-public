@@ -186,6 +186,10 @@ def local_program(info,trust,weight,conic):
 def run():
     ctx.prec=150;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     m=Movie(p);W=m.W;ts=W.M.ts
+    probe=np.zeros((2,9,9,9,3),dtype=np.int64)
+    probe[1,4,4,4,0]=1
+    if not bounds.enclose(m.d,m.bank,m.C,probe).get('valid'):
+        raise ArithmeticError('one-unit endpoint probe on the authentic signed landmark enclosure')
     nodes=np.unique(np.r_[np.linspace(0.,1.,23),ts[315],ts[[1,-2]]])
     sh=(25,29);ids=np.arange(len(W.q))[::3];r=float((arb(m.parent_witness['D'])/10).upper())
     P=m.base(m.state(0.),sh,2).reshape(*sh,6,3);goal=rows.PeriodicForms(P[...,1:3,:]).rows((1.,0.))[0][1:]
@@ -211,11 +215,11 @@ def run():
         for num in (16,8,4,2,1):
             c=np.rint(num*f/16).astype(np.int64)
             if not any(np.array_equal(c,z[2]) for z in trials):trials.append((j,num,c))
+    np.savez_compressed(o/PAR,controls=fields,knots=nodes,denominator=DEN,prior=m.C,source=ID,settings=settings,
+                        trial_keys=np.array([[-1 if j is None else j,v] for j,v,c in trials],int))
     tests=[bounds.enclose(m.d,m.bank,m.C,c) for j,a,c in trials]
     if not tests[0].get('valid'):raise ArithmeticError(('unproved original signed endpoints',tests[0]))
     good=[i for i,d in enumerate(tests) if d.get('valid')]
-    np.savez_compressed(o/PAR,controls=fields,knots=nodes,denominator=DEN,prior=m.C,source=ID,settings=settings,
-                        trial_keys=np.array([[-1 if j is None else j,v] for j,v,c in trials],int))
     S=dict(finished=False,source=ID,source_zip=ZIP,inherited_selection=m.index,inherited_criterion=m.reason,settings=settings,
            marks=tests,valid=good,gradient_audit=FD,selection=None,fields=metadata,keys=[(i,j) for i,j,c in trials])
     save=lambda:(o/OUT).write_text(json.dumps(S));save()
