@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2423（The entire reduced primary group on all rectangles of a deep optimal tame pencil）**。深双标记全最优塔中 $C_{r^j}\times C_{r^i}$、$j\le i$ 的反射域，旧长度增 $i+j$，各 $1\le a\le j$ 新增 $s(r-1)r^{a-1}$ 枚长度 $i+j-2a+1$ 的因子，$\mathrm{res}\,P_0=r^{i+j}P$，残余维数 $sr^j$。横向循环子群上残余群自由，原类是任意深全范数。[完整证明](results/R2423-the-entire-reduced-primary-group-on-all-rectangles-of-a-deep-optimal-tame-pencil.md)。
+
 - **R2422（The anomalous transverse Selmer group and the exact unit test for the integer moment at both types of study primes）**。任一型大 $r$，异常好分裂 $q$ 上 $r\nmid B_2(q)$ 当且仅当原通常 $r$ 主部为零且两有理点生成 $E(\mathbf F_q)/r$。任一本原角的顶范数核有 $2v_\pi\Theta=4+\ell\Sha(A/K)[r^\infty]$（值非零时），四来自两处 Tamagawa 数。改横截条件的残余 Selmer 群给 $v_\pi\Theta\ge s+2-d$，$d$ 是原残余局部秩。无需惰性 $\mu$ 消失输入。[完整证明](results/R2422-the-anomalous-transverse-selmer-group-and-the-exact-unit-test-for-the-integer-moment-at-both-types-of-study-primes.md)。
 
 - **R2421（An integral alternating presentation of the actual angular Selmer complex over every regular group ring）**。对任意正则有限反圆分环类 $r$ 群商，真实单 CM 槽通常 Selmer 复形在整个整群环上有 $s_r$ 阶交替极小方阵。由复共轭与 Poitou–Tate 对偶得转置链同构，再用一枚临时可逆一阶障碍保证交替化为单位行变换，最后投影删去该素数。真实标记行列式因此为单位乘 Pfaffian 平方，增广的非零块 Pfaffian 赋值为约化长度一半。[完整证明](results/R2421-an-integral-alternating-presentation-of-the-actual-angular-selmer-complex-over-every-regular-group-ring.md)。
