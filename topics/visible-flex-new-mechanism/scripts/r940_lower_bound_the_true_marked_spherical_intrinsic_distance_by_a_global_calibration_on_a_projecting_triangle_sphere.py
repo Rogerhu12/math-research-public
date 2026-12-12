@@ -104,7 +104,7 @@ def face_bound(x,n,ray,r):
     return co/(1+delta/r),g,delta,margin
 
 
-def best_potential(x,tri,bounds,cfg):
+def best_potential(x,tri,bounds,cfg,anchor=0,terminal=1):
     A=x[tri[:,1]]-x[tri[:,0]];B=x[tri[:,2]]-x[tri[:,0]]
     G=np.stack([np.sum(A*A,axis=1),np.sum(A*B,axis=1),np.sum(A*B,axis=1),np.sum(B*B,axis=1)],axis=-1).reshape(-1,2,2)
     w=np.linalg.inv(np.linalg.cholesky(G))
@@ -112,19 +112,20 @@ def best_potential(x,tri,bounds,cfg):
     vals=np.concatenate([-w.sum(axis=2)[:,:,None],w],axis=2)
     f=len(tri)
     ii=np.broadcast_to((3*np.arange(f)[:,None,None]+np.arange(1,3)[None,:,None]),vals.shape)
-    jj=np.broadcast_to(tri[:,None,:],vals.shape);keep=jj>0
-    mat=coo_matrix((-vals[keep],(ii[keep],jj[keep]-1)),shape=(3*f,len(x)-1)).tocsc()
-    q=np.zeros(len(x)-1);q[0]=-1
+    jj=np.broadcast_to(tri[:,None,:],vals.shape);keep=jj!=anchor
+    mat=coo_matrix((-vals[keep],(ii[keep],jj[keep]-(jj[keep]>anchor))),shape=(3*f,len(x)-1)).tocsc()
+    q=np.zeros(len(x)-1);q[terminal-int(terminal>anchor)]=-1
     cone=clarabel.SecondOrderConeT(3)
     rhs=np.zeros(3*f);rhs[::3]=bounds*.99998
     settings=clarabel.DefaultSettings();settings.verbose=False
     settings.max_iter=cfg['soc_iterations'];settings.tol_feas=2e-7;settings.tol_gap_rel=1e-7
     answer=clarabel.DefaultSolver(csc_matrix((len(q),len(q))),q,mat,rhs,[cone]*f,settings).solve()
     if answer.x is None:raise ArithmeticError('no finite potential')
-    return np.r_[0.,np.asarray(answer.x)],str(answer.status)
+    h=np.insert(np.asarray(answer.x),anchor,0.)
+    return h,str(answer.status)
 
 
-def potential_audit(h,tri,bounds,grams):
+def potential_audit(h,tri,bounds,grams,anchor=0,terminal=1):
     # Every potential value is fixed as an exact dyadic. A single final positive
     # scaling handles any numerical conic-solver defect, even early termination.
     U=1<<32;z=np.rint(h*U).astype(np.int64)
@@ -137,7 +138,7 @@ def potential_audit(h,tri,bounds,grams):
         ratio=(numerator/(a*e-c*c)).upper()/b**2
         max_ratio=max_ratio.union(ratio).upper()
     scale=1/max_ratio.sqrt()
-    return scale*(arb(int(z[1]-z[0]))/U),z,str(scale)
+    return scale*(arb(int(z[terminal]-z[anchor]))/U),z,str(scale)
 
 
 def main():
