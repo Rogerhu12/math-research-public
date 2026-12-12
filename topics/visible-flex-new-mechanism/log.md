@@ -357,3 +357,5 @@
 - 2026-12-12 04:15:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[逐模矩](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) [首个实算](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#the-exact-eight-frequency-trace-with-a-common-radial-coefficient) 腰迹4.5e−16内，67时Gauss峰.7721，焦.98139。已接非径向。重置后恢复。
 
 2026-12-12 B 三标两补盘有限七时全谱1.518757，真实内改后1.484220。三对初末有向内距全部交集空，保189/197配对共同度量误差须>.17375640，故放开六个端点，重新对两曲面全图配三角。[实际内距](../visible-flex-new-mechanism/results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#the-three-original-marked-distances-require-a-physical-or-endpoint-change)；[三锚整面积窗](results/R940-three-protected-spherical-marks-give-a-sharp-fourth-point-window-and-bounded-tests-of-the-whole-physical-area.md)。
+
+- 2026-12-12 04:41:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 将逐模矩之前的实腰计算移入独立记录，保留未覆盖区间和实位管检。
