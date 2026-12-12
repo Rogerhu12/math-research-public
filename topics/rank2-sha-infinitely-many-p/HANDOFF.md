@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2767：The whole marked Heisenberg tower survives the common new spectrum and recovers the tester's own diagonal
 
 同时消去全部正则新谱的一个绝对 Galois 元还可独立规定每个大素数的真 Heisenberg 中心。有限组可用同一枚测试素数，既投影原旧谱又按给定标量读测试素数自身对角。[完整证明](results/R2767-the-whole-marked-heisenberg-tower-survives-the-common-new-spectrum-and-recovers-the-testers-own-diagonal.md)。
+
+### R2768：Both inert transfers generate the exact fixed lattice of original and reference norm-kernel points
+
+两种惯素转移同时落入固定的原曲线与参考曲线范数核整点格，联合生成由原单惯素迹指数决定的确切子格。[完整证明](results/R2768-both-inert-transfers-generate-the-exact-fixed-lattice-of-original-and-reference-norm-kernel-points.md)。
