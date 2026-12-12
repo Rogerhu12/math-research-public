@@ -76,19 +76,22 @@ def power_rows(mat):
 
 def cutoff_jet(v,small,large,zone):
     if zone=='core':
-        return A(0),A(0),A(0)
+        return A(0),A(0),A(0),A(-1)
     span=(large/small).log()
     s=(v/small).log()/span
     # The remaining two quantities are v*l' and v^2*l''.
-    f=s**3*(10+s*(-15+6*s))
+    def smoothstep(t):return t**3*(10+t*(-15+6*t))
+    left=max(A(0),s.lower());right=min(A(1),s.upper())
+    f=smoothstep(left).union(smoothstep(right))
+    loss=(-smoothstep(1-left)).union(-smoothstep(1-right))
     first=30*s**2*(1-s)**2
     second=60*s*(1-s)*(1-2*s)
-    return f,first/span,second/(span**2)-first/span
+    return f,first/span,second/(span**2)-first/span,loss
 
 
 def radial_factors(v,span,small,large,zone):
     y=v/span
-    f,df,ddf=cutoff_jet(v,small,large,zone)
+    f,df,ddf,loss=cutoff_jet(v,small,large,zone)
     result=[]
     for k in range(6):
         plain=[y**k,k*y**(k-1)/span if k else A(0),
@@ -96,9 +99,11 @@ def radial_factors(v,span,small,large,zone):
         if k>=2:
             mod=[f*plain[0],(k*f+df)*y**(k-1)/span,
                  (k*(k-1)*f+2*k*df+ddf)*y**(k-2)/span**2]
+            delta=[loss*plain[0],(k*loss+df)*y**(k-1)/span,
+                   (k*(k-1)*loss+2*k*df+ddf)*y**(k-2)/span**2]
         else:
             mod=plain
-        delta=[m-q for m,q in zip(mod,plain)]
+            delta=[A(0)]*3
         result.append((plain,mod,delta))
     return result
 
