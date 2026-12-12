@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2371（Free primary Tate–Shafarevich modules and simultaneous corestriction of the original Selmer group in a selected ring class tower）**。以截断指数和齐次 $H^2$ 障碍选取真无限初等塔。范数核的整个主群及原曲线通常 $\operatorname{Sel}_r$ 分别为底层模张量正则群环，控制所有子域核限制和 $\pi$ 初等因子。反射域 $F^+$ 上两维数为 $\kappa[F^+:\mathbf Q]$ 和 $s_r[F^+:\mathbf Q]$。[完整证明](results/R2371-free-primary-tate-shafarevich-modules-and-simultaneous-corestriction-of-the-original-selmer-group-in-a-selected-ring-class-tower.md)。
+
 - **R2370（Small Weil fibers for every usual class and the minimum degree needed to put several of their points in a solvable extension）**。每个有限通常 Selmer 类有真实小高度 Weil 纤维，点域消去对侧分量。经单位根幂移动可在 $K^{ab}$ 上实现含独立 $\prod A_{n_i}$ 的分解域。使每纤维有点落入最大可解扩张的底域度至少 $\prod n_i$，在标量底上取等。[完整证明](results/R2370-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md)。
 
 - **R2369（One compatible unit disk solution of all two-type rotation equations and the exact cost at every prefix）**。选定每个分裂素的同一取向，单位方向要求一次整差分像，收缩方向要求二次，另一嵌入只要求整系数。对两型同时在单位圆盘有一组逐阶相容、紧子盘绝对收敛的旋转差分解，当且仅当所保留的通常主部全部无限。任一前缀最小倍数恰为惯性阶乘与普通二次逆公分母之积，闭单位盘额外复代价为 $\exp(o(N))$。[完整证明](results/R2369-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md)。
