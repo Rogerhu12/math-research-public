@@ -364,3 +364,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:20:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零K无开片](results/R940-zero-Gaussian-curvature-has-no-interior-and-nonnegative-open-sets-have-dense-round-pieces.md) 非负K开区每子盘曲率积分正，半径R球片稠密，余处K=0 a.e.；正K a.e.连通开区已是整球片。
 
 - 2026-12-12 17:21:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非负K满支撑的斜率纤维](results/R940-in-a-nonnegative-graph-with-full-curvature-support-each-slope-is-isolated-convex-or-continues-in-a-fiber.md) 非局部凸凹点同梯度同切面要有非平凡连通集，两非共线同梯度线段不能分叉。续球片边界。
+
+- 2026-12-12 17:23:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非负K开片必为球片](results/R940-every-nonnegative-curvature-open-patch-of-the-selected-peak-is-spherical-including-arbitrary-zero-sets.md) 斜率纤维在球片边界a.e.为直线，三角形恒等式排角，扫出平坦开带矛盾。故任非球开片负K占正面积。

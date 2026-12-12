@@ -401,3 +401,5 @@
 - R940 [435 段真环面的显式非恒椭球族](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#an-explicit-family-with-a-continuous-whole-surface-spectral-bound) 在同一静靶的全域误差均小于 .334842687，仍低于直接形父的下界。已证真管余使零面积峰下降定理可用于每个新物。
 
 - R940 已证明 [非负K满支撑的斜率纤维](results/R940-in-a-nonnegative-graph-with-full-curvature-support-each-slope-is-isolated-convex-or-continues-in-a-fiber.md) 非局部凸凹点同梯度同切面要有非平凡连通集，两非共线同梯度线段不能分叉。续球片边界。
+
+- R940 已证明 [非负K开片必为球片](results/R940-every-nonnegative-curvature-open-patch-of-the-selected-peak-is-spherical-including-arbitrary-zero-sets.md) 斜率纤维在球片边界a.e.为直线，三角形恒等式排角，扫出平坦开带矛盾。故任非球开片负K占正面积。
