@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2229（Density at the actual study primes and exact local double zeros in an order-one perturbation）**。R2226 的几何稠密性推广到真正普通 $p-1$、惯性 $p+1$。非零多项式测试在每个可行素数级数上以正下密度非零。另有整系数导数列在保留曲率、19 极限、有限中心数据和原二阶增长指标时，在其余每处零温和角正权恰由单位乘 $T^2$ 插值。它与原 $C$ 相差阶至多一的整函数。[完整证明](results/R2229-density-at-the-actual-study-primes-and-exact-local-double-zeros-in-an-order-one-perturbation.md)。
+
 - **R2228（The primitive base denominator reads the strict old-point height to double precision）**。严格实际点的无标记原始分母商 $d_m$ 满足 $\psi(d_m)\equiv1+p^m u^2 H_p\bmod p^{2m}$，高度消失等价于无界层序列上的双精度同余。高度非零时每层有阶至少 $p^{m-h}$ 的原始标记。首层大分裂处和固定素数无界层均有独立短代表对。[完整证明](results/R2228-the-primitive-base-denominator-reads-the-strict-old-point-height-to-double-precision.md)。
 
 - **R2227（Two restricted powers force four independent jets and a density bound for complete ordinary measures）**。同时有两型原曲率的非零六重整扰动 $D(0)=0$ 若阶小于二，则 $z,D,D',D'',D'''$ 代数独立。若对加权素数密度 $\eta$ 的普通处有完整整测度，必有 $\rho(D)(1-\eta)\ge 3/4$。故 R2229 的一阶扰动至多在半数普通处保留完整测度，全普通处时阶至少 $3/2$ 且临界最小型亦不可能。[完整证明](results/R2227-two-restricted-powers-force-four-independent-jets-and-a-density-bound-for-complete-ordinary-measures.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：674037114d887bee42c96c4f88dd57f6950fe32d
+最近读过的提交：e193657ea26bdca740fc3ffb68593fd7244d4617
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2225：A height bound for ordinary Artin coverage and a linear multiplier criterion
-
-纯原始理想所见 Artin 类在严格对偶商中的比例至多 $O_E((1+\widehat h(W))/(m\log p\cdot|\Sha[p^m]|))$。线性乘数的正比例覆盖即可迫使原残余群为零。给有限窗口的纯端全实现，利用 Streng 证明各深度互异原始支撑存在。[完整证明](results/R2225-a-height-bound-for-ordinary-artin-coverage-and-a-linear-multiplier-criterion.md)。
-
 ### R2226：The irreducible projective jet locus, its affine cone and algebraic independence at polynomial weights
 
 任意有限组同线 theta 截面的正六倍权射影闭包不可约，真实仿射轨道闭包为权直线乘射影锥。导数线性无关的多项式权抽样使原 $E_{225}$ 导数列代数独立。有限符号关系和射线迹使标准化 $5625$ 参考十六个系数全有理。[完整证明](results/R2226-the-irreducible-projective-jet-locus-its-affine-cone-and-algebraic-independence-at-polynomial-weights.md)。
@@ -45,3 +41,7 @@
 ### R2228：The primitive base denominator reads the strict old-point height to double precision
 
 严格实际点的无标记原始分母商 $d_m$ 满足 $\psi(d_m)\equiv1+p^m u^2 H_p\bmod p^{2m}$，高度消失等价于无界层序列上的双精度同余。高度非零时每层有阶至少 $p^{m-h}$ 的原始标记。首层大分裂处和固定素数无界层均有独立短代表对。[完整证明](results/R2228-the-primitive-base-denominator-reads-the-strict-old-point-height-to-double-precision.md)。
+
+### R2229：Density at the actual study primes and exact local double zeros in an order-one perturbation
+
+R2226 的几何稠密性推广到真正普通 $p-1$、惯性 $p+1$。非零多项式测试在每个可行素数级数上以正下密度非零。另有整系数导数列在保留曲率、19 极限、有限中心数据和原二阶增长指标时，在其余每处零温和角正权恰由单位乘 $T^2$ 插值。它与原 $C$ 相差阶至多一的整函数。[完整证明](results/R2229-density-at-the-actual-study-primes-and-exact-local-double-zeros-in-an-order-one-perturbation.md)。
