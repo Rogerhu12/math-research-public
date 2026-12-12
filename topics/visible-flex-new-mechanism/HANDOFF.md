@@ -42,7 +42,7 @@
 
 ## B global　完整闭球的材料与补面
 
-[原两步、四步厚球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)严过全管双宏，两步原两标内距迫误>.11772。[三标两层与三层实物](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层同标且达题管时误>.00249。再修焦的三层真D₀<7.195074、双签>2.166284、去标>.160158，整时桥严管>.0429077；所需七倍以上半径及全钟同g仍欠。
+[原两步、四步厚球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)严过全管双宏，两步原两标内距迫误>.11772。[三标两层与三层实物](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层同标且达题管时误>.00249。再修焦的三层真D₀<7.195074、双签>2.166284、去标>.160158，整时桥严管>.0429077；原三标1–3反向内距迫误>.251838，需换真实三标与世界形状。
 
 [闭球测度压力及两连接显式修正](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)给球面全钟线性对偶及简单退秩处的局部右逆。精确厚带的应力矩已可控，仍须闭帽响应、二次余与固定精化。[全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
