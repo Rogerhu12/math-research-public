@@ -25,3 +25,5 @@
 - [R2442](results/R2442-flat-metric-error-on-a-whole-parabolic-circle-without-resonance-exclusions.md) 简单相切的光滑抛物闭圈上，同时调秩一二型的大小和方向，二阶递推可逆，每阶都能先消除两个相容条件，再闭合六个周期。存在单个光滑实物扰动使整圈全部阶度量误差为零。未证正宽带精确。
 
 - [R2407](results/R2407-the-rational-fast-torus-of-the-physical-gram-and-curvature-at-finite-wave-contacts.md) 真实双波的 Gram 和未归一化二型可消分母成有限三角多项式。在七时刻的指定慢标签算全快角余价，窄带 .51953125 余项上读数 .016121 ppb，末时升到 .219068。
+
+- [R2446](results/R2446-a-two-sided-isometric-neighborhood-of-every-null-tangency-and-exponentially-small-regular-joins.md) 解析输入下从横弧精确解过全部切点，整圈闭合后仅在有限个非特征接点的楔内留误差。对每个固定正整数 q，可使楔宽 O(|n|)，全部阶误差受 exp(−c/|n|^q) 控制。
