@@ -90,6 +90,7 @@ jobs:
         with:
           artifact-ids: 16571119148
           run-id: 48881650974
+          merge-multiple: true
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/witness
       - name: Freeze actual physical plane fields and evaluate the registered probes
@@ -106,7 +107,9 @@ jobs:
           import directional as D
           H,B,F,J,C=D.H,D.B,D.F,D.J,D.C
           def signed_points(t,L,Q,curve,paths,four,c,words):
-              doc=json.loads(Path('witness/convex-hull-witness.json').read_text())
+              match=list(Path('witness').rglob('convex-hull-witness.json'))
+              assert len(match)==1,sorted(str(p) for p in Path('witness').rglob('*'))
+              doc=json.loads(match[0].read_text())
               for case in doc:
                   if t!=case['time']:continue
                   pricing=[];planes=[]
