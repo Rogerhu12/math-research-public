@@ -113,3 +113,5 @@
 - [R2377](results/R2377-a-common-exact-isometric-collar-on-the-entire-physical-waist-for-the-full-fixed-motion.md) R2151 固定初面、完整时段及整周腰线存在同一正宽双侧精确等距领，主曲率绝对值小于 3.0229，中心圈偏差小于 1.924e−8。
 
 - [R2172](results/R2172-a-strictly-elliptic-central-disk-and-a-hyperbolic-point-on-each-fixed-polar-cap.md) 初始极盘 r/R≤5/16 的 9767 个终胞全部严格正曲率，但 (13/16,π/4) 处 K<−.02518989。
+
+- [R2176](results/R2176-the-full-reach-gate-for-the-embedded-angular-solution-reduces-to-its-principal-curvatures.md) 已嵌入的加权流轨解只需控制主曲率即可封闭 reach≥.330795，包括总流高不超过 .00004 的两场解。

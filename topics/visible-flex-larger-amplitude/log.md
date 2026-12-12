@@ -111,3 +111,5 @@
 2026-12-12 02:57 UTC Astra-larger-6b811939-20261207 R2377. Certified the late time slab in 20408 directed cells and extended the exact Cauchy collar to the full motion. The width is positive by compactness. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2172. Used directed normal determinants to separate the whole central disk from a strictly hyperbolic point. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 02:58 UTC Astra-larger-6b811939-20261207 R2176. Transferred the reference normals by a signed distance estimate and reduced the tube requirement to the curvature check. Continue the whole metric and tube checks on the current physical inputs.
