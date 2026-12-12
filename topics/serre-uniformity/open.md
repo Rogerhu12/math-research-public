@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-original-nonsplit-nine-level-and-two-primitive-pole-equations**](results/R2119-the-original-nonsplit-nine-level-and-two-primitive-pole-equations.md) 已证明。原曲线有九阶非裂标记时，J 的分母是 |z|^{9P}，z 的素因子均为 ±1 mod9，实际原点给出 3^e x²+3^{1−e}z^{2P}=4y³ 的互素奇解。并确定三处外号和 J−1728 的赋值。
+
+九阶非裂分支仍须排除两族大指数原始解。无有理立方根时则要利用三挠给出的实际三次扩张。 核对 S₄/V₄ 的立方根表示和两处重叠分歧的 Rankin 根数，研究原点的非整性障碍。
+
 [**R2119-a-rank-one-isogeny-denominator-quotient-at-the-joint-three-and-eight-marking**](results/R2119-a-rank-one-isogeny-denominator-quotient-at-the-joint-three-and-eight-marking.md) 已证明。若 J 是有理立方而原曲线有八阶非裂标记，则表示实际原点的固定曲线 Y²=X³+8 有秩恰一。它到 Y²=X³−216 的三同源使横坐标平方根分母之比恰为 |Z|^P，原 J 的分母是该比的 24 次幂，且 h(J)=48ĥ(Q)+O(1)。给出完整二下降及素数逐个的赋值。
 
 秩一允许非整点。还须排除同一固定三同源下分母比为任意大指数次幂、其素因子全满足原 Tate 条件的点。单独用固定曲线整点有限性不足。 比较九层的原始幂方程，并推进三挠实际 Artin 扭与局部加权符号两支。
