@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2601：The exact index of the original inert trace and the whole primary of the real norm kernel
-
-任一惯性 $q$ 检测 $B$ 的固定 $Q$，令 $V$ 为实 $p$ 次反射域上 $E_{225}$ 的范数核。原单迹 $T_A$ 非挠当且仅当 $V$ 的通常主 Selmer 余秩为 $p-1$。此时点秩 $p-1$，整个通常 $\Sha(V/\mathbf Q)[p^\infty]$ 有限，长度精确为 $2\nu_A$，$\nu_A$ 是原迹在饱和格的旋转整除次数，不截断。若 $q$ 又检测正点，$\dim\Sha(E_{225}/\mathbf Q)[p]\le2\nu_A$。[完整证明](results/R2601-the-exact-index-of-the-original-inert-trace-and-the-whole-primary-of-the-real-norm-kernel.md)。
-
 ### R2602：The whole study-primary ideal class group vanishes in a growing quartic radical field for density-one primes
 
 密度一的 $p$，$\mathbf Q(i,p^{1/4},q^{1/4}:q\le c\log\log p)$ 及每个子域的整个 $p$ 类群全零。用非实四次反射域、相对类数公式及全导子零密度。分裂研究素数合并野分域塔后，四次标记块中 $15/16$ 的分量每层整零，其余全局非平凡分量至多两生成元。[完整证明](results/R2602-the-whole-study-primary-ideal-class-group-vanishes-in-a-growing-quartic-radical-field-for-density-one-primes.md)。
+
+### R2603：Minimal analytic rank for every primitive second wild layer at split and inert primes
+
+两型充分大 $p$，任意相容驯角及导子 $p^3$ 原始阶 $p^2$ 野角，真实自对偶 CM Hecke 函数在中心皆达符号最小阶零或一。带对数截断逆引入一枚标记素数，临界角格线筛掉除至多两枚外的小素因子，并逐素幂控制重数。[完整证明](results/R2603-minimal-analytic-rank-for-every-primitive-second-wild-layer-at-split-and-inert-primes.md)。
