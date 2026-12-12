@@ -6,7 +6,7 @@ const {certifyCurrentMetric,input}=require('./r940_change_the_initial_screw_pitc
 function phaseCells(b,cfg,hLower,hUpper,F=768,subdivision=96){
  if(!Number.isSafeInteger(F)||!Number.isSafeInteger(subdivision)||F<4||subdivision<2||subdivision%2)throw Error('even quadrature count and integral latitude count required');
  const {I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=b.g,{evaluate,profile,extrema}=b.analytic,
-  R=Q(87,100),lo=Math.max(0,hLower,-hUpper),hi=Math.max(Math.abs(hLower),Math.abs(hUpper)),
+  R=Q(cfg.radiusNumerator??87,cfg.radiusDenominator??100),lo=Math.max(0,hLower,-hUpper),hi=Math.max(Math.abs(hLower),Math.abs(hUpper)),
   p=extrema(I(lo)),q=extrema(I(hi)),peak=[q.peak[0],p.peak[1]],om=[p.omega[0],q.omega[1]],h=[hLower,hUpper],h2=sq(h);
  const union=(x,y)=>[Math.min(x[0],y[0]),Math.max(x[1],y[1])],N=F*subdivision,dt=div(scale(pi,4),I(N));let Z=zero,U=zero,zRange=zero,uRange=zero,cells=[],midpoints=[];
  function mer(j,w){const gap=sub(sq(j.j),h2),sg=trig(scale(sub(w,peak),.5),false),def=mul(j.K,sub(one,div(profile(j,h2),sq(om))));
@@ -31,7 +31,7 @@ function phaseCells(b,cfg,hLower,hUpper,F=768,subdivision=96){
       Tv=[div(k.rp,rootK),div(mul(k.gg,gp),rootK),div(add(k.zp,mul(h,gp)),rootK)],
       kg=neg(div(sub(z.jpp,div(mul(z.jp,z.Kp),scale(z.K,2))),mul(z.j,z.K))),
       qcur=neg(div(mul(mul(om,k.gg),k.nr),j2)),m=div(mul(om,h),j2),
-      upper=div(one,Q(92,100))[1],bvv=(qcur[0]*qcur[1]>0)?div(add(kg,sq(m)),qcur):[-upper,upper],
+      upper=div(one,Q(cfg.focalNumerator??92,cfg.focalDenominator??100))[1],bvv=(qcur[0]*qcur[1]>0)?div(add(kg,sq(m)),qcur):[-upper,upper],
       sn=trig(w2,false),cs=trig(w2,true),sh=trig(scale(w2,.5),false),ch=trig(scale(w2,.5),true),c2=trig(scale(w2,2),true),
       Lp=add(add(mul(Q(cfg.L1,2000),ch),mul(Q(7*cfg.L7,2000),mul(ch,mul(sq(sh),sq(sq(sh)))))),
          add(mul(Q(cfg.LC,1000),sub(mul(ch,cs),scale(mul(sh,sn),.5))),mul(Q(2*cfg.LS,1000),c2))),
@@ -46,7 +46,7 @@ function phaseCells(b,cfg,hLower,hUpper,F=768,subdivision=96){
 
 
 function checkStationaryPairs(b,cfg,table,sBins=8,keep=undefined){
- const {I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=b.g,{cells,midpoints,om,h,dt}=table,F=cells.length,w=Q(cfg.width,1000),R=Q(87,100),rStar=Q(92,100),absmax=x=>Math.max(-x[0],x[1]),Delta=scale(w,4/sBins);
+ const {I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=b.g,{cells,midpoints,om,h,dt}=table,F=cells.length,w=Q(cfg.width,1000),R=Q(cfg.radiusNumerator??87,cfg.radiusDenominator??100),rStar=Q(cfg.focalNumerator??92,cfg.focalDenominator??100),absmax=x=>Math.max(-x[0],x[1]),Delta=scale(w,4/sBins);
  const thresholds=[0,sq(R)[1],sq(scale(R,2))[1]],near=sq(rStar)[0],nearOrd=sq(mul(pi,rStar))[0],kinds=[[0,0,0],[0,1,1],[0,2,1],[1,0,1],[2,0,1],[1,2,2],[2,1,2]];
  const lowerAxis=(x,y)=>Math.max(0,x[0]-y[1],y[0]-x[1]),distance=(x,y)=>{const a=lowerAxis(x[0],y[0]),b=lowerAxis(x[1],y[1]),c=lowerAxis(x[2],y[2]);return (a*a+b*b+c*c)*(1-1e-12);};
  function transform(c,ds){const ph=add(c.phase,mul(om,ds)),co=trig(ph,true),si=trig(ph,false),z=mul(h,ds),
