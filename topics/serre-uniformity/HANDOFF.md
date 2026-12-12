@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：58cb89055d4b3db6a0f0e52c40f9cc21cc1ee06c。
+最近读过 README 的提交：8cb97d5c77b85abd2299b0a0663c3dd6cd77d208。
 
 ## 近期已证明
+
+- [**R2119-a-super-square-threshold-for-the-ramified-prime-selected-by-the-dyadic-unit-test**](results/R2119-a-super-square-threshold-for-the-ramified-prime-selected-by-the-dyadic-unit-test.md) 已证明。对 p≡3 mod 4 的实际退化实标记，若整点超过四次界、所有检出 2 的轨道都有非零半区变换及同一唯一分裂分歧素数 q，且每轨有一个非零原点乘积在二进模四为平方，则 q≥4p²/3−2p+1。包含 q≡3 mod 4，无需普通约化。用平方剩余迫使 μ_p 中任意不同两点的和同属一个平方类，再对稀疏多项式的相邻系数比插值。
 
 - [**R2119-exact-ramified-ideal-relations-and-a-dyadic-test-on-the-actual-oriented-twist**](results/R2119-exact-ramified-ideal-relations-and-a-dyadic-test-on-the-actual-oriented-twist.md) 已证明。对 p≡3 mod 4、实际 ψ(a₀)=1 且 H 超过四次界的整点，在对应 f 维单分量上，实际定向域 E 的所有单位到 F 的范数模平方为零。设 t 个判别式素因子满足 ψ(q)=1，分歧理想给出的二类群子空间恰有 (t−1)f 维，全部 f 维关系由实际原点产生。t=1、ψ 忠实且正反变换非零时给出二进初等条件与 q 处圆分单位平方剩余的等价，后者在 q≡1 mod p 中相对密度 2^{-f}。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-vanishing-on-a-cusp-orbit-and-a-height-bound-by-the-character-period**](results/R2119-simultaneous-vanishing-on-a-cusp-orbit-and-a-height-bound-by-the-character-period.md) 已证明。对任一可用非零分裂方向，令 d 为支撑特征阶的最小公倍数。若对应符号的质量偏差超过 δH，则 H≪δ^{−2}dp³。特别有分裂方向的整点统一有 H≪p⁴，有有界阶方向时 H≪p³。把消失条件分给 s/d 个同符号尖点，在固定半径控制所有系数并只清除二幂分母。
 
-- [**R2119-an-order-p-forced-zero-and-a-fourth-power-height-or-balance-alternative**](results/R2119-an-order-p-forced-zero-and-a-fourth-power-height-or-balance-alternative.md) 已证明。在全部已获分裂方向上，若某一非零线性标记的有符号质量绝对值超过 δH，则 H≪δ^{−2}p⁴ log p。特别整点有方向时 H≪p⁴ log p。使用 2pj(j−1728)d/dj 保持各处整性，除 H≪δ^{−2}p² log p 外强迫辅助函数在原点至少 p+1 重消失，由范数多项式的重数改进高度上界。
-
 ## 当前缺口和工作文件
 
-唯一相关分歧素数仍允许很大，二进条件的两个取值均需处理。多素数时类群可随 d 变大，尚无矛盾。
+还需处理二进检验非零和多个分歧素数。单个 q 的下界仍容许判别式随 p 增长。
 
-继续在同一实际域上比较分歧理想关系与二进局部化，研究其对所有分支的限制。
+继续消去对二进取值的依赖，或利用互反条件控制同一判别式上所有分歧素数。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端曾中断，其间远程稀疏检出逐条推送，现已恢复本地部分克隆。
