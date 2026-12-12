@@ -1,4 +1,4 @@
-name: Certify low local radial degrees for every native shoulder and cap cell of the 393-clock movie
+name: Compile a closed 393-clock physical movie with exact native initial metric and common two-jet seams
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,14 +8,9 @@ permissions:
   actions: read
 jobs:
   polar:
-    strategy:
-      fail-fast: false
-      matrix:
-        part: [0,1]
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env:
-      SECTION: '${{ matrix.part }}'
       OPENBLAS_CORETYPE: 'Haswell'
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -42,64 +37,280 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Bound exact affine Chebyshev restrictions on the native meridian cells
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > localdegrees.py <<'DEG'
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
           from pathlib import Path
-          import os,json,hashlib,math
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          cat > native393.py <<'CORE'
           import numpy as np
-          from flint import arb,arb_poly,ctx
-          import fixed_local as S
-          ctx.prec=384
-          def ex(x):
+          from pathlib import Path
+          from fixed_local import X,geom,U0,V0,seam,xk,yk
+          from flint import arb,arb_mat,ctx
+          from math import comb
+          import subprocess,ctypes
+          ctx.prec=320
+          def exact(x):
               a,b=float(x).as_integer_ratio()
               return arb(a)/b
-          def hashf(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-          def upper(v):
-              f=float(v.upper());p=math.nextafter(f,math.inf)
-              assert ex(p)>v or (v==0 and p>0)
-              return p
-          def bound(center,width,N):
-              a=arb_poly([center,width]);p=arb_poly([1]);q=a
-              # If |P|<.01 on [-1,1], each Chebyshev coefficient has size <=.02.
-              # In the affine local variable, truncate the Taylor polynomial separately for each T_n.
-              tail=[arb(0) for i in range(39)]
-              for n in range(2,N+1):
-                  p,q=q,2*a*q-p
-                  v=arb(0)
-                  for k in range(n,0,-1):
-                      v+=abs(q[k])
-                      if k-1<len(tail):tail[k-1]+=v
-              return [upper(a/50) for a in tail]
+          eps=arb(2)**-52
+          def rnd(y):
+              s=float(y)
+              assert abs(y-exact(s)) < eps*abs(y)+arb(2)**-142, str(y)
+              return s
+          def rndv(y):
+              s=float(y)
+              assert abs(y-exact(s)) < eps, str(y)
+              return s
+          def lin(a):
+              return arb_mat([[exact(v) for v in x] for x in a])
+          def cosrow(i,n):
+              return (arb.pi()*i/n).cos()
+          def card(t,x):
+              prod=[arb(1)]
+              for y in x:prod.append(prod[-1]*(t-y))
+              a=arb(1)
+              L=len(x)-1
+              for j in range(L,-1,-1):
+                  prod[j]=prod[j]*a*((-1)**j)/(2 if j==L or not j else 1)
+                  a*=t-x[j]
+              den=sum(prod[:-1])
+              out=[p/den for p in prod[:-1]]
+              assert sum(map(abs,out))<10
+              return out
+          def bern(ww,s):
+              return [w*comb(25,k)*s**k*(1-s)**(25-k) for k,w in enumerate(ww)]
+          def flatten(ww):
+              n=48
+              def inv(j):return 1/sum(bern(ww,(1+cosrow(j,n))/2))**2
+              data=[inv(j) for j in range(n+1)]
+              data[0]/=2;data[n]/=2
+              C=[2*sum(data[j]*cosrow(j*i,n) for j in range(n+1))/n for i in range(n+1)]
+              C[0]/=2;C[-1]/=2
+              worst=arb(0)
+              for i in range(241):
+                  x=cosrow(i,240)
+                  p=sum(c*cosrow(j*i,240) for j,c in enumerate(C))
+                  e=abs(p*sum(bern(ww,(1+x)/2))**2-1)
+                  assert e<arb(1)/200
+                  if e>worst:worst=e
+              print("FLAT",float(worst))
+          def angles(n):
+              out=np.empty((6,58,n+1))
+              for j in range(58):
+                  for k in range(n+1):
+                      a=arb.pi()*(j*k)/(2*n)
+                      c,s=map(rndv,[a.cos(),a.sin()])
+                      out[:,j,k]=[c,s,c,-s,c,-s]
+              return out
+          def convert(D,M,K,disk):
+              # columns of the T-coefficient maps for each radial/angular derivative
+              if not disk:
+                  a=[[int(i<l and (l-i)%2==1)*(1 if not i else 2)*l for l in range(D+1)] for i in range(D+1)]
+                  b=[[M*int(i==l) for l in range(D+1)] for i in range(D+1)]
+                  return arb_mat(a)*(2/exact(X)),arb_mat(b)
+              s=max(M+2*(K-1),1)
+              a=[[0]*K for i in range(s)]
+              b=[[0]*K for i in range(s)]
+              for j in range(K):
+                  # p(z)= sum_{u=0}^j binom(j,u) binom(j+m,j-u) (z-1)^(j-u) z^u
+                  for u in range(j+1):
+                      g=comb(j,u)*comb(j+M,j-u)
+                      for v in range(j-u+1):
+                          h=M+2*(u+v)
+                          if not h:continue
+                          A=g*comb(j-u,v)*(-1)**(j-u-v)
+                          L=h-1
+                          for w in range(L//2+1):
+                              l=L-2*w
+                              U=A*comb(L,w)*(1 if not l else 2)*(1<<(s-L))
+                              a[l][j]+=h*U;b[l][j]+=M*U
+              c=(arb(1)/(1<<s))/exact(geom.R)
+              return arb_mat(a)*c,arb_mat(b)*c
+          def physical_coeff(slab,disk,j,h,left):
+              # physical derivatives from the true endpoint data, including the exact seam
+              P=V0 if disk else U0
+              p=np.zeros((6,26,27,6))
+              A,B=map(exact,seam)
+              for ti in range(27):
+                  s,t=(slab,ti) if ti<26 else (0,0)
+                  for l in range(26):
+                      for a in ([0,1] if l%2 else [2]):
+                          y0,d0,f0=map(exact,P[s,t,j,:,l,a])
+                          if not disk and j+2==len(xk):
+                              y1,v,w=map(exact,V0[s,t,-1,:,l,a])
+                              d1=A*v;f1=A*A*w+B*v
+                          else:y1,d1,f1=map(exact,P[s,t,j+1,:,l,a])
+                          c=h*f0/2
+                          i=(y1-y0)/h-d0-c;k=d1-d0-2*c;v=h*f1/2-c
+                          coeff=[d0,c,10*i-4*k+v,-15*i+7*k-2*v,6*i-3*k+v]
+                          p[a,l,ti,:5]=[rnd((u+1)*z) for u,z in enumerate(coeff)]
+                          if not l:continue
+                          if disk:
+                              if not j:assert y0==0
+                              p[a+3,l,ti,0]=rnd(l*y0/left) if j else 0.
+                              p[a+3,l,ti,1:]=[rnd(l*z) for z in coeff]
+                          else:
+                              p[a+3,l,ti,0]=rnd(l*y0)
+                              p[a+3,l,ti,1:]=[rnd(l*h*z) for z in coeff]
+              mass=float(abs(p).sum(axis=(1,3)).max())
+              assert mass<120,(mass,disk,j)
+              return p,mass
+          def radial_tables(disk,j,knots,h,left,u,v,n):
+              Y=[];X0=[];X1=[]
+              for i in range(n+1):
+                  z=(u+(1-cosrow(i,n))/2)/v
+                  r=left+h*z
+                  t=r/exact(knots[-1])
+                  if not disk:t=2*t-1
+                  A=[arb(1),t]
+                  for l in range(2,120):A.append(2*t*A[-1]-A[-2])
+                  Y.append(list(map(rndv,A)))
+                  R=[z**l for l in range(6)]
+                  X0.append(list(map(rndv,R)))
+                  if not disk:V=R
+                  elif j:V=[left/r]+[h*w/r for w in R[1:]]
+                  else:V=[arb(0)]+R[:5]
+                  X1.append(list(map(rndv,V)))
+              return np.array(X0),np.array(X1),np.array(Y)
+          
+          
+          CORE
+          cat > compile393.py <<'CLOSED'
+          import hashlib,inspect,json,math
+          from pathlib import Path
+          from fractions import Fraction as F
+          from flint import arb,arb_mat,ctx
+          from scipy.optimize import brentq
+          import numpy as np
+          import fixed_local as S
+          import minimax as M
+          import timecurv
+          import native393 as H
+          ctx.prec=384
+          
+          def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          def ex(v):
+              a,b=float(v).as_integer_ratio()
+              return arb(a)/b
+          def decode_tables():
+              r=inspect.getsource(timecurv.repaired)
+              assert 'out=B.copy()' in r and 'out[j,k]=float(v.mid())' in r
+              r=r.replace('def repaired(','def exact_repaired(').replace('out=B.copy()','out=exactB').replace('out[j,k]=float(v.mid())','out[j,k]=v')
+              g=dict(vars(timecurv));exec(r,g)
+              return g['exact_repaired']
+          def coord_maps(n,k):
+              nodes=list(map(F.from_float,k));xx=F.from_float(float(S.X));jj=np.searchsorted(k,S.X,side='right')-1
+              live={int(jj):(F(1),F(0),F(0))}
+              for deg in range(1,4):
+                  nxt={}
+                  for i in range(jj-deg,jj+1):
+                      a,b,c=F(0),F(0),F(0)
+                      for j,l,r,sign in [(i,i,i+deg,1),(i+1,i+1,i+deg+1,-1)]:
+                          if j not in live or nodes[r]==nodes[l]:continue
+                          u=(xx-nodes[l] if sign==1 else nodes[r]-xx)/(nodes[r]-nodes[l]);du=F(sign)/(nodes[r]-nodes[l]);v,d,e=live[j]
+                          a+=u*v;b+=du*v+u*d;c+=2*du*d+u*e
+                      nxt[int(i)]=(a,b,c)
+                  live=nxt
+              rx,rxx=[F.from_float(float(v)) for v in S.seam]
+              return [[i,[[z.numerator,z.denominator] for z in (a,b/rx,(c-rxx*b/rx)/rx**2)]] for i,(a,b,c) in live.items()]
+          def compile_basis(ns):
+              R=float(S.geom.R)
+              extra=[M.meridian_radius(M.knots(n)[(M.knots(n)>S.X)&(M.knots(n)<M.END)])[0] for n in ns]
+              allr=np.concatenate(extra+[np.asarray(M.meridian_radius(np.array([M.END-.12,M.END-.35]))[0])])
+              knots=list(map(float,S.yk))
+              for r in sorted(allr):
+                  if 0<r<R and min(abs(r-v) for v in knots)>1.e-8*R:knots.append(float(r))
+              r=np.array(sorted(knots));s=np.array([brentq(lambda x:M.meridian_radius(x)[0]-v,S.X,M.END,xtol=4.e-15) for v in r[1:-1]])
+              rx,rxx=M.meridian_radius(s)[1:]
+              out=dict(cap_knots=r);rim=[]
+              for j,n in enumerate(ns):
+                  k=np.array(M.knots(n));out['sk%d'%j]=k
+                  P=np.zeros((len(r),3,n));P[1:-1]=np.stack(M.basis(s,n),axis=1)
+                  P[1:-1,1]/=rx[:,None];P[1:-1,2]=(P[1:-1,2]-rxx[:,None]*P[1:-1,1])/rx[:,None]**2
+                  out['cap%d'%j]=P;rim.append(coord_maps(n,k))
+              a,asx,ass=M.cutoff(M.END-s,.35);ar=-asx/rx
+              P=np.zeros((len(r),3));P[0,0]=1.;P[1:-1]=np.stack((a,ar,(ass-ar*rxx)/rx**2),axis=1)
+              out['affcap']=P
+              return out,rim
+          def sources():
+              previous=Path('spaces/geometry-spaces.npz');fine=Path('fine/coupled-state.npz')
+              assert sha(previous)=='244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668'
+              assert sha(fine)=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
+              B=np.load(previous);top=np.load(fine);repair=decode_tables()
+              out=np.zeros((2,6,58,114,120))
+              for group,(D,K,N,V,j0) in enumerate([(S.d,S.k,len(S.L0)-1,S.zinit.reshape(1,-1),0),(S.Do,S.Ko,len(S.Lo)-1,S.zold,1),(59,32,57,top['U'],17)]):
+                  basis=[B['g%d_m%d'%(group,m)] for m in range(N+1)]
+                  fixed=repair(basis,D,K);start=0
+                  for axis in range(3):
+                      for m in range(int(axis!=2),N+1,2):
+                          block=V[:,start:start+basis[m].shape[1]];start+=basis[m].shape[1]
+                          for side in range(2):
+                              br=fixed[m].tolist();Z=arb_mat(br[D+1:] if side else br[:D+1])
+                              Y=H.lin(block)*Z.transpose()
+                              for dr,P in enumerate(H.convert(D,m,K,side)):
+                                  c=Y*P.transpose();a=np.array([[H.rnd(v) for v in row] for row in c.tolist()]);out[side,3*dr+axis,m,j0:j0+len(V),:c.ncols()]=a
+                  assert start==V.shape[1],(start,V.shape)
+              for d in (0,1):
+                  assert abs(out[d]).sum((1,3)).max()<.0221
+              return out
+          def clocks(kn):
+              bounds=[0.,.25,.75,1.]
+              mac=np.array([float(((1-(arb.pi()*i/6).cos())/2).mid()) for i in range(7)]);mac[[0,-1]]=[0,1]
+              ts=np.array([[a if i==0 else b if i==6 else (1-v)*a+v*b for i,v in enumerate(mac)] for a,b in zip(kn,kn[1:])]);fine=np.load('fine/coupled-state.npz')['t']
+              t1=list(map(ex,S.told));t2=list(map(ex,fine));table=np.zeros((len(ts),7,141));parts=[]
+              for i,vv in enumerate(ts):
+                  slab=min(2,int(np.searchsorted(bounds,(vv[0]+vv[-1])/2,side='right')-1));a,b=map(ex,bounds[slab:slab+2]);assert vv[0]>=bounds[slab] and vv[-1]<=bounds[slab+1],vv;parts.append(slab)
+                  for j,tt in enumerate(vv):
+                      t=ex(tt);z=(t-a)/(b-a);rw=H.bern(list(map(ex,S.wt[slab])),z);rw=[s/sum(rw) for s in rw];v=rw+[arb(0)]+H.card(t,t1)+H.card(t,t2);assert sum(map(abs,v))<21
+                      table[i,j]=[H.rnd(x) for x in v]
+              return ts,table,np.array(parts)
           def main():
-              disk=int(os.environ['SECTION'])
-              raw=S.yk if disk else S.xk
-              N=119 if disk else 59
-              rows=[]
-              for j,(a,b) in enumerate(zip(raw,raw[1:])):
-                  L,R=ex(a),ex(b);h=R-L
-                  pieces=1
-                  if disk and j:
-                      while 8*h>L*pieces:pieces+=1
-                  for i in range(pieces):
-                      l=L+h*i/pieces;r=L+h*(i+1)/pieces
-                      if disk:c=(l+r)/(2*ex(raw[-1]));d=(r-l)/(2*ex(raw[-1]))
-                      else:c=(l+r)/ex(raw[-1])-1;d=(r-l)/ex(raw[-1])
-                      v=bound(c,d,N);th=[1e-12,1e-14,1e-16,1e-18]
-                      deg=[next((n for n in range(5,len(v)) if v[n]<a),None) for a in th]
-                      assert all(n is not None for n in deg),(j,i,deg,v[-1])
-                      rows.append(dict(j=j,part=i,pieces=pieces,degrees=deg,errors=v[5:],left=float(l.mid()),right=float(r.mid())))
-                  if not j%64:print('NATIVE_TANGENT_TAIL',disk,j,rows[-1]['degrees'],flush=True)
-              mx=[max(v['degrees'][i] for v in rows) for i in range(4)]
-              med=[float(np.median([v['degrees'][i] for v in rows])) for i in range(4)]
-              p=Path('native-low-degree-%d.json'%disk);p.write_text(json.dumps(dict(disk=disk,source_degree=N,thresholds=th,maximum=mx,median=med,rows=rows),separators=(',',':'))+'\n')
-              print('GLOBAL_NATIVE_LOW_RADIAL_TANGENT',disk,len(rows),mx,med,hashf(p))
+              p=Path('../upper/canonical-physical-393.npz');seed=Path('seed/secant-movie-3.npz');assert sha(p)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+              z=np.load(p);k=z['fine_knots'];old=z['old_knots'];assert np.array_equal(k[::2],old)
+              f=np.load(seed);ns=[int(f['n']),165,209];ms=[int(f['m']),40,47]
+              coeff=sources();np.savez_compressed('native393-spectra.npz',C=coeff);del coeff
+              bp,right=compile_basis(ns);ts,tab,slabs=clocks(k)
+              bp.update(time=k,stamps=ts,weights=tab,slab=slabs,n=ns,m=ms);np.savez_compressed('native393-basis.npz',**bp);del bp
+              L,cv,_,_=M.V.geometry();F0=M.FullSurface(L,cv,0.);af=[];words=[]
+              for j,t in enumerate(k):
+                  aff=M.affine(L,cv,float(t))-1;co=M.Anchored(F0,M.FullSurface(L,cv,float(t)),np.ones(3)).coeff[:129];ww=np.zeros((2,3,129))
+                  for m in range(129):
+                      for a in range(3):
+                          if m%2==int(a!=2):ww[int(a==2),a,m]=-co[m,int(a==2),a].imag if a==1 else co[m,int(a==2),a].real
+                  if not j:aff[:]=0;ww[:]=0
+                  af.append(aff);words.append(ww)
+                  if not j%64:print('COMPILED_NATIVE_393_BOUNDARY',j,t,flush=True)
+              np.savez_compressed('native393-anchor.npz',waist=words,aff=af)
+              assert np.asarray(af)[:,2].max()==np.asarray(af)[:,2].min()==0
+              src=['native393-spectra.npz','native393-basis.npz','native393-anchor.npz','native393.py','compile393.py']
+              data=dict(exact_cap_rim=right,sha={p:sha(p) for p in src},controls=sha(p),seed=sha(seed),clocks=len(k))
+              w=Path('native393-book.json');w.write_text(json.dumps(data,separators=(',',':'))+'\n');print('CLOSED_NATIVE_393_SOURCE',data['sha'],sha(w),flush=True)
           main()
-          DEG
-          python -u localdegrees.py &
+          CLOSED
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u compile393.py &
           child=$!
           while kill -0 "$child" 2>/dev/null; do
             for j in $(seq 1 250); do
@@ -118,7 +329,9 @@ jobs:
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: all-native-low-degrees-${{ matrix.part }}
+          name: native-393-closed-basis
           path: |
-            ${{ runner.temp }}/data/native-low-degree-*.json
-            ${{ runner.temp }}/data/localdegrees.py
+            ${{ runner.temp }}/data/native393-*.npz
+            ${{ runner.temp }}/data/native393-book.json
+            ${{ runner.temp }}/data/native393.py
+            ${{ runner.temp }}/data/compile393.py
