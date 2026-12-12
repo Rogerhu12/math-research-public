@@ -297,8 +297,21 @@ def sampled_integrals(options, root, out, cfg, raw):
     schedule=[(i,q) for i in range(54) for q in offsets]+[(53,1.)]
     clocks=np.array([knots[i]+q*(knots[i+1]-knots[i]) for i,q in schedule])
     four=np.arange(4)/3
-    radial=sorted(set(cfg['knots']+joint['radial_add']))
-    grid=dict(knots=radial,angular=joint['angular'])
+    correction_grid = dict(angular=joint['angular'], add=joint['radial_add'])
+    uses_correction = not any(key in spec for key in
+                              ('area_registered_triples', 'intrinsic_focal_mass', 'normal_square_support'))
+    if uses_correction:
+        # The saved 55 world controls use their own cubic basis on 53 spans.
+        # The T18 sampling cut alone does not specify that basis.
+        profile = json.loads((root/'joint-area-energy-controls.json').read_text())
+        expected = joint['correction']['sha']
+        if profile['sources'][1]['sha'] != expected or list(profile['knots']) != list(cfg['knots']):
+            raise ValueError('joint correction and published physical grid do not match')
+        if hashlib.sha256((root/'tangent-0.npz').read_bytes()).hexdigest() != expected:
+            raise ValueError('saved physical control checksum mismatch')
+        correction_grid = profile['spatial']
+    radial=sorted(set(cfg['knots']+correction_grid['add']))
+    grid=dict(knots=radial,angular=correction_grid['angular'])
     results={}
     B=np.full((4,4),4.);np.fill_diagonal(B,0.)
     B[0,:]=2*np.pi;B[:,0]=2*np.pi;B[0,0]=4*np.pi
