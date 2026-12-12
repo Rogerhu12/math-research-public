@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-products-of-three-cycle-primes-in-every-logarithmic-interval-above-the-cubic-threshold**](results/R2119-products-of-three-cycle-primes-in-every-logarithmic-interval-above-the-cubic-threshold.md) 已证明。任意非立方 j 的三循环素数平方自由乘积，在 T²≤H^u 的每个固定窗 (H^u,H^v) 都有固定正倒数质量，可删多项式支撑。用极限支撑最小元上的圆周加法。
+
+未控制这些乘积的所有商域符号。大导子频率可用 Burgess，小导子频率仍可能改变目标符号。
+
 [**R2119-one-weight-and-the-exact-supersingular-value-of-the-split-trace-form**](results/R2119-one-weight-and-the-exact-supersingular-value-of-the-split-trace-form.md) 已证明。全部普通迹只需权 p+1 的单个 Z_h^*。两种符号的半整权尖点形式在超奇异集上的限制各自单射，并求出普通迹形式的精确取值。
 
 要证明权 p+1 的 Hecke 迹对 Cauchy 矩阵检测充分，仍需排除非零共核。

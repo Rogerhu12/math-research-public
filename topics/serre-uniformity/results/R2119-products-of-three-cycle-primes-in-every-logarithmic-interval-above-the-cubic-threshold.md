@@ -1,0 +1,66 @@
+# Products of genuine ternary three-cycle primes in every logarithmic interval above the square of the cubic conductor
+
+Let $M=\mathbf Q(\sqrt{-3})$ and $\gamma$ be either character of a nontrivial cyclic cubic extension $M(\sqrt[3]J)/M$ with $J\in\mathbf Q^\times$. Put $T=\prod_{q\ge5,\,3\nmid v_qJ}q$. Call a rational prime admissible if it is prime to $6T$, splits in $M$ and has $\gamma(\mathfrak q)\ne1$ at either component.
+
+**Theorem (proved).** Fix $0<u<v$ and $A>0$. For all large real $H$ with $T^2\le H^u$ and any positive integer $R\le H^A$, the squarefree products $n$ of admissible primes, prime to $R$, in
+$$
+                           H^u<n<H^v                                  \tag{1}
+$$
+have reciprocal mass bounded below by a positive constant depending only on $u,v,A$. The lower bound still holds on requiring all prime factors to exceed $H^\epsilon$ for some fixed $\epsilon=\epsilon(u,v,A)>0$. There is no assertion of effectivity.
+
+This concerns products whose **individual** factors all detect the ternary character. It imposes no condition on the product of their values. It supplies a main-term lower bound for the genuine positive octahedral coefficients without requiring a subconvex estimate over the moving cubic field.
+
+## 1. A support inequality for the prime measure
+
+Suppose the conclusion fails and choose a counterexample sequence $H\to\infty$ with the lower cutoff exponent tending to zero and the claimed mass tending to zero. Set $L=\log H$ and pass to a subsequence with
+$$
+                   b=\lim\frac{\log T}{2L}\le u/4.
+$$
+On the open positive half-line take a vague subsequential limit
+$$
+          \lambda=\lim 3\sum_{q\ {\rm admissible}}\frac1q
+                                  \delta_{\log q/L}.
+$$
+By the prime number theorem in the fixed progression $1\bmod3$, we have $0\le\lambda\le(3/2)\,dt/t$. Deleting $R$ does not change this limit, since on each compact subinterval each of $O_A(L)$ prime divisors costs a negative power of $H$.
+
+Let $S$ be the support of $\lambda$ in $(0,\infty)$. We claim
+$$
+                    \lambda((0,b])\ge1
+                     \quad\text{if }S\text{ is bounded away from zero}.   \tag{2}
+$$
+This includes the exclusion of empty support.
+
+For clarity use the normalization of [the simultaneous prime theorem, §§2–3](R2119-a-strict-half-power-simultaneous-prime-for-a-cubic-character-and-a-quadratic-character-of-arbitrary-conductor.md) for just the two factors $Z=\zeta_M^*$ and $L_\gamma=L_M^*(s,\gamma)$ with Euler factors over $6T$ removed. At $\sigma=1+1/L$ the normalized Fourier transforms are $F(\sigma+ix/L)/F(\sigma)$. The argument there applies unchanged to any $T\le H^{u/2}$ with $u$ fixed. Equivalently one can first measure logarithms in units of $\log H'$ for $H'=H^{1+u}$ in the short sums and then rescale. In detail the deleted ideal sums for $\gamma$ save a power of $H$ above $T^{1/2}H^\alpha$ for every fixed $\alpha>0$ by [the separate-length proof, §2](R2119-a-fourth-power-bound-for-two-moving-supports-at-the-same-eisenstein-companion.md). The proof uses only the conductor bound and primitivity at both components, with disk completion when $T$ is small. Therefore the distribution for $L_\gamma$ has support in $[0,b]$, by partial summation on compact scaled intervals and the polylogarithmic bound on $1/L_\gamma(\sigma)$. The distribution for $Z$ is $e^{-t}dt$ on $[0,\infty)$.
+
+The log ratio $\log(Z/L_\gamma)$ has coefficient $3$ on exactly the admissible primes and zero at all other primes. The two conjugate nontrivial cubic values sum to $-1$. The higher powers contribute $o(1)$ to its scaled first moment. As in the cited normalization, the resulting log measure in the Fourier exponent is $d\Lambda=e^{-t}d\lambda$ with no drift at zero. Indeed in that exponent the integrand is $e^{-ixt}-1$, the first moment below $\alpha$ is $O(\alpha+1/L)$ and the tail above $V\ge1$ is $O(e^{-V})$. The transforms are polynomially bounded in $x$ uniformly by the same Euler argument, so these identities hold against smooth compactly supported test functions.
+
+If $S$ stays away from zero then $\Lambda$ is finite. Taking the inverse convolution exponential as in §5 of the simultaneous prime theorem, the distribution of $L_\gamma$ has density, for $t>0$,
+$$
+                 e^{\|\Lambda\|-t}
+                 \sum_{j\ge0}\frac{(-1)^j}{j!}
+                                \lambda^{*j}([0,t]).
+$$
+The zeroth power is the unit mass at zero. The sum is locally finite and continuous since $\lambda$ is atomless away from zero. If $\lambda((0,b])<1$, choose $t>b$ with $\lambda((0,t])<1$. The terms in absolute value decrease, since the next convolution integral is at most the preceding one times $\lambda((0,t])$. The density is strictly positive there by the first two terms, contradicting the support cutoff. This proves (2).
+
+## 2. Addition modulo the smallest support point
+
+We show that the additive semigroup generated by $S$ meets $(u,v)$. If $S$ approaches zero this follows by taking sufficiently many copies of one small point. Otherwise $a=\min S>0$ exists by (2), with $a<b$. Assume for contradiction that some $x\in(u,v)$ is not a sum of support points. Fix $a\le s\le b$ and put $k=\lfloor x/s\rfloor$. In the circle of length $a$ let $C$ be the projection of the compact set $S\cap[a,s]$. Then
+$$
+                             |C|\le a/k.                             \tag{3}
+$$
+Indeed if $|C|>a/k$, its $k$-fold sum is the entire circle. In particular $x$ is represented modulo $a$ by a sum of $k$ points of $S\cap[a,s]$. That sum is at most $ks\le x$, so adding copies of $a$ gives $x$ itself.
+
+Here is an elementary justification of the circle assertion. Scale the circle to length one and for each large prime $l$ mark the cells of the mesh $1/l$ that meet the compact set. More than $l/k$ cells are marked by a fixed proportional margin. By the prime cyclic sumset inequality their $k$-fold index sum contains every residue. For completeness, two subsets $A,B$ of $\mathbf F_l$ have sumset size at least $\min(l,|A|+|B|-1)$. The case $|A|+|B|>l$ follows by intersection. Otherwise, if the sumset lay in a set $U$ of size $|A|+|B|-2$, the polynomial $\prod_{u\in U}(X+Y-u)$ would vanish on $A\times B$ but have nonzero coefficient $\binom{|U|}{|A|-1}$ at $X^{|A|-1}Y^{|B|-1}$. This is impossible by Lagrange interpolation on the grid, since reducing by the two monic vanishing polynomials preserves that coefficient by total degree. Iterate the inequality. Every circle point is now within $(k+1)/l$ of the $k$-fold sum, so compactness proves the assertion.
+
+Each fibre of projection from $[a,s]$ has size at most $\lfloor s/a\rfloor$. Hence $F(s)=|S\cap(0,s]|$ satisfies $F(s)\le s/\lfloor x/s\rfloor$ through $s=b$, also below $a$. As $b\le x/4$, integration by parts gives
+$$
+  \int_{S\cap(0,b]}\frac{dt}{t}
+     =\frac{F(b)}b+\int_0^b\frac{F(s)}{s^2}\,ds
+     \le \frac14+\int_0^b\frac{ds}{x-s}
+     \le\frac14+\log(4/3)<\frac23.
+$$
+This contradicts (2) and the density upper bound. In fact every $x>4b$ is obtained when $a>0$.
+
+## 3. Back to products
+
+Choose a fixed finite sum of support points in $(u,v)$, and open intervals about the summands with closures bounded away from zero whose sum still lies in $(u,v)$. Each interval supplies a fixed positive reciprocal mass of admissible primes not dividing $R$, by vague convergence. Their sizes exceed the counterexample cutoff eventually. In the ordered product the repeated-prime contribution tends to zero, since all intervals have bounded reciprocal mass and the smallest prime tends to infinity. The multiplicity of any squarefree product is at most the factorial of the fixed number of summands. This contradicts the assumed failure and proves (1).
