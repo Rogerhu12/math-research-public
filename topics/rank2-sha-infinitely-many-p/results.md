@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2297（Changing the auxiliary pivot gives all quadratic modular-symbol moments one common point-regulator scalar）**。换单位枢轴后所有真矩由同一交替矩阵主 Pfaffian 平方给出。每个二槽 $M(ij)=c_{p,e}\gamma_i\gamma_j\det(U_{ij})^2$，不再限制两实际 Kummer 行的剩余秩，$v_e(c)$ 为原通常长度截到 $e$。任意四槽得整多项式，固定端点在补图唯一单位匹配或唯一最低权低于 $e$ 等情形由高阶强制二槽非零。[完整证明](results/R2297-changing-the-auxiliary-pivot-gives-all-quadratic-modular-symbol-moments-one-common-point-regulator-scalar.md)。
+
 - **R2296（All but one independent bracket of the ordinary square classes survive in an unramified extension）**。对任一 $d\ge3$ 严格子空间的真平方类 $W$，在 $Y$ 上同时给两步未分歧群，$\bigwedge^2 W$ 到四次中心至多损失一维。每个平方循环域 $N_\varphi/Y$ 产生至少 $w-2$ 条独立一次差分四次特征，普通类数比至少 $p^{w-3}$。[完整证明](results/R2296-all-but-one-independent-bracket-of-the-ordinary-square-classes-survive-in-an-unramified-extension.md)。
 
 - **R2295（The two reflection groups at every small-content prime-order trace and their entire upper layers）**。负十一的所有整除阶 $b<(p-1)/2$ 的次数 $p$ 真分裂迹上，负扭整个主部为初等群，维数 $r\le b+1$。正号约化部分 $P$ 的维数为 $r-\delta-2\epsilon$，$\epsilon$ 由负扭有理点范数或 $b$ 的奇偶给出。高层 $pP\simeq U^\perp/U$，$U$ 是原约化限制核。适用于无穷多大素因子的所有保留导子，不要求研究素数分裂或原始迹。[完整证明](results/R2295-the-two-reflection-groups-at-every-small-content-prime-order-trace-and-their-entire-upper-layers.md)。

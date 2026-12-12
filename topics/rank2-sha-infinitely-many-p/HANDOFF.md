@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：39aa8bd2ad60f77372035800d340c272ee6f9dec
+最近读过的提交：087e10058d87dcd26cf38e3525116fc65005edcb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2294：Short simultaneous directions for genuine adjacent denominators on an infinite depth tower
-
-每个非中心 Weierstrass 根全深度至多破坏一个单位剩余类。存在一条方向 $a\le P$ 或 $(1+\epsilon)\log_2 m+2$ 条至多 $m^2$ 的方向在全塔同时精确。取固定 $r+1$ 条短方向时全部未达 Gauss 最低的 $(p,j)$ 累计 $\log p$ 质量至多 $(2^{-r}+o(1))\theta(S)$，故 $T$ 层平均假阳性至多该量除以 $T$。[完整证明](results/R2294-short-simultaneous-directions-for-genuine-adjacent-denominators-on-an-infinite-depth-tower.md)。
-
 ### R2295：The two reflection groups at every small-content prime-order trace and their entire upper layers
 
 负十一的所有整除阶 $b<(p-1)/2$ 的次数 $p$ 真分裂迹上，负扭整个主部为初等群，维数 $r\le b+1$。正号约化部分 $P$ 的维数为 $r-\delta-2\epsilon$，$\epsilon$ 由负扭有理点范数或 $b$ 的奇偶给出。高层 $pP\simeq U^\perp/U$，$U$ 是原约化限制核。适用于无穷多大素因子的所有保留导子，不要求研究素数分裂或原始迹。[完整证明](results/R2295-the-two-reflection-groups-at-every-small-content-prime-order-trace-and-their-entire-upper-layers.md)。
@@ -41,3 +37,7 @@
 ### R2296：All but one independent bracket of the ordinary square classes survive in an unramified extension
 
 对任一 $d\ge3$ 严格子空间的真平方类 $W$，在 $Y$ 上同时给两步未分歧群，$\bigwedge^2 W$ 到四次中心至多损失一维。每个平方循环域 $N_\varphi/Y$ 产生至少 $w-2$ 条独立一次差分四次特征，普通类数比至少 $p^{w-3}$。[完整证明](results/R2296-all-but-one-independent-bracket-of-the-ordinary-square-classes-survive-in-an-unramified-extension.md)。
+
+### R2297：Changing the auxiliary pivot gives all quadratic modular-symbol moments one common point-regulator scalar
+
+换单位枢轴后所有真矩由同一交替矩阵主 Pfaffian 平方给出。每个二槽 $M(ij)=c_{p,e}\gamma_i\gamma_j\det(U_{ij})^2$，不再限制两实际 Kummer 行的剩余秩，$v_e(c)$ 为原通常长度截到 $e$。任意四槽得整多项式，固定端点在补图唯一单位匹配或唯一最低权低于 $e$ 等情形由高阶强制二槽非零。[完整证明](results/R2297-changing-the-auxiliary-pivot-gives-all-quadratic-modular-symbol-moments-one-common-point-regulator-scalar.md)。
