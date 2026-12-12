@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-exact-local-kummer-class-of-every-original-isogeny-path**](results/R2119-the-exact-local-kummer-class-of-every-original-isogeny-path.md) 已证明。原有理标记出发的任意不同度数、任意长素于 p 同源路径，目标的任一零次组合 Z 的局部 T₀ 恰为 p 的 −B∑nⱼlog Φ(Eⱼ)/Φ(E₀) 次幂。模 m 次幂给出原 Jacobian 有理尖点生成元的普通 Kummer 配对。每个 q≠p 的有理迹差都给 p^{36(q−1)log q}。
+
+在每个单迹自由轨道上可检测 Merel 深度，全部迹差之和还要确定有理扭点上的实际损失。 计算有理扭点指数与尖点生成元的自配对，判断超奇异函数在多个迹差上是否经自由商下降。
+
 [**R2119-one-supersingular-function-for-all-original-discriminant-ratios**](results/R2119-one-supersingular-function-for-all-original-discriminant-ratios.md) 已证明。在超奇异点用 Hasse 不变量导数除 Kodaira–Spencer 配对得到 D，令 Φ=Δ^{p+1}/D^{12}。每条 r 同源都有 u_A^{p+1}=r^{12}Φ(E/A)/Φ(E)。其对数与 Lecouturier 第一高阶 Eisenstein 元相差常数及因子，质量为 Merel 对数的 −8 倍。
 
 计算从原标记出发的每条同源路径上的 Kummer 类，比较超奇异函数的自由下降障碍。 去掉同源度数相同的限制，利用原有理标记使所有分圆共轭模单位在 p 处等赋值。
