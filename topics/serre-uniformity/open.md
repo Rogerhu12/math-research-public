@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching**](results/R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching.md) 已证明。实际二挠 S₃ 的二次域等于 Cartan 域且二处惰性时，精确给出三次相对方向在本位和二处的两个检验。每个相消方向均有 1≪(DZU_s)^ε h_K√D(p^{-n}+ZU_s/p^{2n+k})。两方向都相消、小判别式、所有极点双深时，D²U≥p^{(8n−2)(1−o(1))}，其中 U 是全部非立方正接触素数乘积。
+
+一处仅有一个方向时另一处可能不匹配。任大三次乘积、真极点和非主类大判别式仍需统一处理。 对跨类对偶理想改用整族关联并核对分歧处的 Gaussian 接触，寻找能给 D 上界的原曲线约束。
+
 [**R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product**](results/R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product.md) 已证明。任意同一实际非主 Cartan 域 K 的全部异常层，增强乘积 P≪_ε D^{9/20+ε}。特别整 j 或全部极点双深时原层乘积 P₀≪D^{9/40+ε}。取任意可变曲线和不同素数的不同深度，无相对同余假设。由跨类对偶理想配对突破平方根界。
 
 实际判别式仍可无界。需将 D 的新下界同原曲线的上界相接，或用更高阶理想关联排除任大 D。类数一和积分点仍未统一解决。 研究连接理想的全体短范数和原对偶理想的额外局部限制，接着处理二处 Steinberg 的相对角族。
