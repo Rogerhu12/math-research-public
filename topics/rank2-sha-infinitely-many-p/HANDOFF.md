@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2612：The exact old Eisenstein function and its Robert smoothing in a nonzero two-source center
-
-对 $E_{225}$ 可直接取旧 $648$ 次 $G=B(1/x^3)$ 或其原 $(11)$ 平滑，保留完整 $90$ 标记，给两源中心精确阶。用单侧差消旧极点并主化两组留数。若两源均改为固定挠点，所有大 $p$ 的真实辅助积行全消。[完整证明](results/R2612-the-exact-old-eisenstein-function-and-its-robert-smoothing-in-a-nonzero-two-source-center.md)。
-
 ### R2613：The entire real norm kernel at prime power depth and the index of one original inert orbit
 
 $p^m\mid q+1$，$q$ 检测固定伴点，原单源迹在各非平凡角色均非零时，实 $p^m$ 次域至有理域的整范数核 $V_m$ 点秩 $p^m-1$，整个通常主部有限。单 CM 槽上真迹轨道在饱和核的指数长度，恰等于所有次大 Pfaffian 的整商长度，均为 $\log_p|\Sha(V_m/\mathbf Q)[p^\infty]|$ 的一半，无分层归一误差。[完整证明](results/R2613-the-entire-real-norm-kernel-at-prime-power-depth-and-the-index-of-one-original-inert-orbit.md)。
+
+### R2614：A nonatomic Euler product forces strict half-length and density-one nonvanishing in moving cyclotomic packets
+
+固定阶 $d\ge3$ 与固定二次扭，奇广义 Bernoulli 轨道总 $p$ 长在同余集相对密度一处严格小于 $\varphi(d)/2$，坏素数至 $X$ 为 $O(X/(\log X)^{11/10-\epsilon})$。超过半数移动指标非零，$d=3,4,6$ 全非零，任意固定多二次域与这些圆分子域合成全 $p$ 类群为零。[完整证明](results/R2614-a-nonatomic-euler-product-forces-strict-half-length-and-density-one-nonvanishing-in-moving-cyclotomic-packets.md)。
