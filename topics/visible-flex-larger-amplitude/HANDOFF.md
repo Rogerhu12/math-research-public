@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 9afbbed9182e8c62e4a524caebdff7a277d256ca
+Latest README comparison: 962e2cb5731b414ba5838fafdbac0c33245c734c
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/82766989d057a51eed7ba7739e440af3a1db9584/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -38,3 +38,5 @@ Latest README comparison: 9afbbed9182e8c62e4a524caebdff7a277d256ca
 [R2774](results/R2774-an-embedded-full-time-extension-of-the-third-mesh-with-all-thirteen-fine-positions.md) 一条 B 整时嵌入路径保留 R2758 第三档高峰段及 R2634 十三张实物原位，初末态和 .972 的管径已证。中间曲率与整时精度仍须闭合。
 
 [R2778](results/R2778-a-continuous-time-curvature-test-on-the-actual-b-motion-with-two-closed-chart-slabs.md) 首段极盘和次段肩部的全材料全时曲率已证 <3.02378。给出三变量有号曲率检验，区分局部幂级数与全局 Chebyshev 两种严密计算。
+
+[R2782](results/R2782-strict-joint-decrease-on-each-of-the-two-fixed-regions-of-largest-error.md) 同一 B 初面由 26 钟至 38 钟同步加密，在两固定区域各自整球真峰都下降。第二档较早、较晚两区分别在 (37.9289,81)、(321.785,520) ppb。
