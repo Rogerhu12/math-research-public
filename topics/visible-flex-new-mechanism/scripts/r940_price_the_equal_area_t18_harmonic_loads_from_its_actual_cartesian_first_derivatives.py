@@ -1,0 +1,230 @@
+"""Evaluate normalized harmonic area loads with the Cartesian jets of the actual T18."""
+import ast
+import json
+from math import comb
+
+import numpy as np
+from scipy import sparse
+from scipy.interpolate import BSpline
+
+import r940_recover_the_canonical_round_directions_of_the_true_eighteenth_degree_spheres_by_two_harmonic_functions as circles
+import r940_change_nine_physical_fields_on_the_degree_eighteen_sphere_by_the_mixed_harmonic_area_moment_jacobian as adjoints
+
+
+def physical_jets(cfg, raw, root, nr, na, radial_offsets):
+    """Return (X,d_v X,d_phi X) on the upper quarter-sphere at real quadrature sites."""
+    names = {'spline', 'C0', 'waist', 'oval_points', 'waist_angles', 'drift',
+             'dot', 'cross', 'gram', 'pencil', 'Nodes', 'Image', 'Joint', 'interpolation'}
+    source = (root/'joint-time-position-source.py').read_text()
+    definitions = [q for q in ast.parse(source).body
+                   if isinstance(q, (ast.ClassDef, ast.FunctionDef)) and q.name in names]
+    if len(definitions) != len(names):
+        raise ValueError('physical jet evaluator changed')
+    env = dict(np=np, sp=sparse, BSpline=BSpline, comb=comb)
+    exec(compile(ast.Module(body=definitions, type_ignores=[]), '<pinned T18 jets>', 'exec'), env)
+    stage = dict(sites=np.linspace(0, 1, nr+1), off=radial_offsets, az=2*na, shift=.5)
+    rows = raw['rows'].copy()
+    rows[18] = rows[9]
+    joint = env['Joint'](cfg, stage, rows, float(raw['K']))
+    first = []
+    for model, packed in zip(joint.ims, joint.unpack(raw['x'])):
+        data = model.map(packed)[:3].transpose(0, 2, 3, 1).copy()
+        data[1] *= joint.N.L
+        data[2] *= (joint.N.C*(1-joint.N.v))[:, None, None]
+        first.append(data)
+    first = first[1:]+first[:1]
+    reflected = []
+    for data in first[-2::-1]:
+        other = data[:, :, ::-1, :][:, :, :, [1, 0, 2]].copy()
+        other[2] *= -1
+        reflected.append(other)
+    return np.stack(first+reflected), env['interpolation']
+
+
+def material_integration(nr, na, radial_nodes, radial_weights):
+    points, _, bd, bands = circles.round_reference(nr, na)
+    north = np.vstack((bands[:nr][::-1], np.zeros(na+1, dtype=int)))
+    south = np.vstack((bands[nr-1:], np.full(na+1, len(points)-1, dtype=int)))
+    def cells(ids):
+        return np.stack((ids[:-1, :-1], ids[:-1, 1:], ids[1:, :-1], ids[1:, 1:]), axis=-1)
+    indices = np.stack((cells(north), cells(south)))
+    area = np.pi/(2*nr*na)
+    angular_nodes = (0., .5, 1.)
+    angular_weights = (1/6, 2/3, 1/6)
+    weights, basis, deriv, jet_index = [], [], [], []
+    rv, av = np.meshgrid(np.arange(nr), np.arange(na), indexing='ij')
+    for j, (r, wr) in enumerate(zip(radial_nodes, radial_weights)):
+        for q, (a, wa) in enumerate(zip(angular_nodes, angular_weights)):
+            val = np.broadcast_to([(1-r)*(1-a), (1-r)*a, r*(1-a), r*a], (nr, na, 4)).copy()
+            gr = nr*np.array([-(1-a), -a, 1-a, a])
+            ga = (2*na/np.pi)*np.array([-(1-r), 1-r, -r, r])
+            grad = np.broadcast_to(np.column_stack((gr, ga)), (nr, na, 4, 2)).copy()
+            # Both last vertices at the pole are the same node. Merge before
+            # contraction so its tangential derivative is identically zero.
+            val[-1, :, 2] += val[-1, :, 3]; val[-1, :, 3] = 0
+            grad[-1, :, 2] += grad[-1, :, 3]; grad[-1, :, 3] = 0
+            weights.append(area*wr*wa)
+            basis.append(val); deriv.append(grad)
+            jet_index.append((rv*len(radial_nodes)+j, 2*av+q))
+    return dict(size=len(points), indices=indices, boundary=bd, basis=np.stack(basis),
+                grads=np.stack(deriv), weights=np.array(weights), jet_index=jet_index)
+
+
+def full_hemisphere_positions(jet, material):
+    samples = np.stack([jet[:, r, a, :] for r, a in material['jet_index']])
+    # Reflection in z is an exact isometry, including both first derivatives.
+    return np.stack((samples, samples*np.array([1., 1., -1.])), axis=1)
+
+
+def evaluate(jet, material, modes, coefficients, derivatives):
+    upper = full_hemisphere_positions(jet, material)
+    pos = upper[:, :, 0]
+    raw = upper[:, :, 1:].transpose(0, 1, 3, 4, 2, 5)
+    coeff = np.asarray(coefficients).reshape(3, 3)
+    k = np.arange(1, 4)
+    diag = 1 + np.sum(k*coeff*np.cos(pos[..., None]*k), axis=-1)
+    tang = raw*diag[..., None, :]
+    gram = tang@tang.swapaxes(-2, -1)
+    inverse = np.linalg.inv(gram)
+    measure = np.sqrt(np.linalg.det(gram))*material['weights'][:, None, None, None]
+    if not np.all(measure > 0):
+        raise ValueError('non-positive true Cartesian quadrature metric')
+    shape = material['basis'][:, None]
+    grad = material['grads'][:, None]
+    local = ((grad@inverse)@grad.swapaxes(-2, -1))*measure[..., None, None]
+    ids = material['indices']
+    rows = np.broadcast_to(ids[..., :, None], local.shape[1:])
+    cols = np.broadcast_to(ids[..., None, :], local.shape[1:])
+    size = material['size']
+    matrix = sparse.coo_matrix((local.sum(axis=0).ravel(), (rows.ravel(), cols.ravel())),
+                               shape=(size, size)).tocsc()
+    uv, solvers = adjoints.potentials(matrix, material['boundary'])
+    value = np.einsum('qhrac,hraci->qhrai', shape, uv[ids], optimize=True)
+    phi, dphi = adjoints.mode_values(value.reshape(-1, 2), modes)
+    area = float(4*measure.sum())
+    moments = 4*(measure.ravel()@phi)
+    capacities = (uv*(matrix@uv)).sum(axis=0)
+    if not derivatives:
+        return moments/area, area, capacities
+    m = len(modes)
+    rhs_local = 4*np.einsum('qhra,qhrac,qhraim->hracim', measure, shape,
+                            dphi.reshape(*measure.shape, 2, m), optimize=True)
+    rhs = np.zeros((size, 2, m))
+    np.add.at(rhs, ids.ravel(), rhs_local.reshape(-1, 2, m))
+    adj = np.zeros_like(rhs)
+    for i, (free, factor) in enumerate(solvers):
+        adj[free, i] = factor.solve(rhs[free, i])
+    gu = np.einsum('qhracb,hraci->qhrabi', grad, uv[ids], optimize=True)
+    gp = np.einsum('qhracb,hracim->qhrabim', grad, adj[ids], optimize=True)
+    dual_u = inverse@gu
+    dual_p = np.einsum('qhrabc,qhracim->qhrabim', inverse, gp, optimize=True)
+    contraction = np.einsum('qhrabi,qhrabim->qhram', dual_u, gp, optimize=True)
+    phi = phi.reshape(*measure.shape, m)
+    jac = []
+    for axis in range(3):
+        for freq in range(1, 4):
+            v = raw[..., axis]*(freq*np.cos(freq*pos[..., axis]))[..., None]
+            v0 = tang[..., axis]
+            gdot = v[..., None]*v0[..., None, :]+v0[..., None]*v[..., None, :]
+            trace = np.einsum('...ij,...ji->...', inverse, gdot)/2
+            second = np.einsum('qhrabi,qhrabc,qhracim->qhram', dual_u, gdot, dual_p, optimize=True)
+            deriv = np.einsum('qhra,qhram->m', measure,
+                              (4*phi-contraction)*trace[..., None]+second, optimize=True)
+            area_deriv = float(4*np.sum(measure*trace))
+            jac.append((deriv-moments*(area_deriv/area))/area)
+    # The trial energy excess has a nonnegative defect integrand. The local
+    # orientation in (v,phi) reverses on the reflected half.
+    orth = np.linalg.solve(np.linalg.cholesky(gram), gu)
+    orient = np.array([-1., 1.])[None, :, None, None]
+    sr = orth[..., 0, 1]+orient*orth[..., 1, 0]
+    si = orth[..., 1, 1]-orient*orth[..., 0, 0]
+    excess = float(np.sum(measure*(sr*sr+si*si)))
+    if abs(excess-(capacities.sum()-2))>2.e-8:
+        raise ValueError('square orientation, boundary integral, or assembly mismatch')
+    return moments/area, area, capacities, np.stack(jac, axis=1), excess
+
+
+def round_check():
+    nr, na, order = 6, 8, 4
+    off, w = np.polynomial.legendre.leggauss(order)
+    off, w = (off+1)/2, w/2
+    v = ((np.arange(nr)[:, None]+off)/nr).ravel()*np.pi/2
+    phi = np.linspace(0, np.pi/2, 2*na+1)
+    cv, sv = np.cos(v)[:, None], np.sin(v)[:, None]
+    cp, sp = np.cos(phi), np.sin(phi)
+    jet = np.zeros((3, len(v), len(phi), 3))
+    jet[0, ..., 0], jet[0, ..., 1], jet[0, ..., 2] = cv*cp, cv*sp, sv
+    jet[1, ..., 0], jet[1, ..., 1], jet[1, ..., 2] = -sv*cp, -sv*sp, cv
+    jet[1] *= np.pi/2
+    jet[2, ..., 0], jet[2, ..., 1] = -cv*sp, cv*cp
+    mat = material_integration(nr, na, off, w)
+    obs, area, cap, jac, defect = evaluate(jet, mat, [(0,0),(1,0),(1,1)], np.zeros(9), True)
+    if abs(area-4*np.pi)>2.e-10 or abs(obs[0]-1)>2.e-12 or np.max(abs(jac[0]))>1.e-12:
+        raise ValueError('unit round area or normalized constant derivative failed')
+    print('TRUE CARTESIAN ROUND AUDIT',area,cap.tolist(),defect,flush=True)
+
+
+def run(options, root, out, cfg, raw):
+    round_check()
+    s = options['joint_time_sections']['true_cartesian_area_loads']
+    modes = [(n, m) for n in range(s['degree']+1) for m in range(n+1)]
+    def negative_sobolev_weight(n, m):
+        if n==0 and m==0:
+            return 0.
+        multiplicity = 1 if n==m else 2
+        gamma = (2 if n else 1)*(2 if m else 1)
+        return np.sqrt(multiplicity*gamma)/(2*np.pi*np.hypot(n, m))
+    weights = np.array([negative_sobolev_weight(n, m) for n, m in modes])
+    if s['derivative_budget']>1.e-4 or s['clocks'][0]!=0 or s['clocks'][-1]!=36:
+        raise ValueError('endpoint or ambient budget not specified')
+    tables = []
+    coarse = None
+    for nr, na, order in s['meshes']:
+        off, w = np.polynomial.legendre.leggauss(order)
+        off, w = (off+1)/2, w/2
+        physical, interpolation = physical_jets(cfg, raw, root, nr, na, off)
+        mat = material_integration(nr, na, off, w)
+        records, coefficients = [], []
+        for index, clock in enumerate(s['clocks']):
+            time = (1-np.cos(np.pi*clock/36))/2
+            jet = np.einsum('j,jirak->irak', interpolation(19, time)[0], physical)
+            zero = np.zeros(9)
+            obs, area, energies, jac, excess = evaluate(jet, mat, modes, zero, True)
+            if index==0:
+                initial = obs.copy()
+            resid = obs-initial
+            before = float(np.linalg.norm(weights*resid))
+            chosen, changes, new_area, best = zero, obs, area, before
+            if clock not in (0,36):
+                step = np.linalg.lstsq(weights[:, None]*jac, -weights*resid, rcond=1.e-8)[0]
+                step *= min(1, s['derivative_budget']/max(1.e-100, adjoints.budget(step)))
+                for fraction in (1., .5, .25, .125):
+                    trial = fraction*step
+                    test, test_area, _ = evaluate(jet, mat, modes, trial, False)
+                    value = float(np.linalg.norm(weights*(test-initial)))
+                    if value < best:
+                        chosen, changes, new_area, best = trial, test, test_area, value
+            transport = None
+            if coarse is not None:
+                obs_c, _, _ = evaluate(jet, mat, modes, coarse[index], False)
+                transport = float(np.linalg.norm(weights*(obs_c-initial)))
+            audit = None
+            if clock==s['audit_clock']:
+                d = np.cos(np.arange(1., 10.))
+                step = 3.e-6
+                plus = evaluate(jet, mat, modes, step*d, False)[0]
+                minus = evaluate(jet, mat, modes, -step*d, False)[0]
+                audit = float(np.max(abs((plus-minus)/(2*step)-jac@d)))
+                if audit>5.e-6:
+                    raise AssertionError(f'normalized physical adjoint error {audit}')
+            coefficients.append(chosen)
+            records.append(dict(clock=clock, area=area, changed_area=new_area, capacity=energies.tolist(),
+                                before=before, after=best, transferred=transport, audit=audit, cauchy_riemann_quadrature=excess,
+                                controls=chosen.tolist(), moments=obs.tolist(), changed=changes.tolist()))
+        tables.append(dict(radial=nr, angular=na, radial_gauss=order, records=records))
+        (out/'true-cartesian-equal-area-harmonic-controls.json').write_text(
+            json.dumps(dict(modes=modes, levels=tables), indent=2)+'\n')
+        print('TRUE CARTESIAN EQUAL AREA T18 HARMONIC CONTROL',nr,na,order,
+              json.dumps([{k:row[k] for k in ('clock','area','before','after','transferred','audit')}
+                          for row in records]), flush=True)
+        coarse = coefficients
