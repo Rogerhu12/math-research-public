@@ -391,3 +391,5 @@
 - R940 [正面积接触、内蕴焦曲率及中央内球](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md)给闭球几乎处处法管饱和的必要条件。对径普通内足须 κmax≤1/(3r)，含半径r的中央内球且 r<H<5r 时必有正立体角的暴露焦足。实际度量的每个解析胞若有一个有向非零的二次、三次齐次结式，即可排此种饱和。
 
 - R940 已证明 [真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
+
+- R940 [JT54两真实完整面积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#two-complete-directed-areas-exclude-one-ppm-for-the-joint-cubic-under-every-registration)严证这件54半时三次实物任配准、任共同g的误差>9.09648606 ppm。47+1/6与39+4/6两个物理钟分别24,116与24,156个正叶。十八次原物另由28个定角节点控制整时正相似等面积校准。
