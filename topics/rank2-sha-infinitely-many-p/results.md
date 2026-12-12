@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2403（Every finite-height elliptic Selmer obstruction is the orthogonal of an actual finite tame difference image）**。$(\tau S_m[r^n])^\perp=S_m[r^m]\cap r^n S_m$，$n\ge m$ 时对应原群 $r^{n-m}$ 可提升部分。$B_m(\tau y,\mathrm{res}\,z)=\operatorname{CT}_E(\mathrm{cor}\, y,z)$，深度一用 $D_u$ 的逆读通常 Cassels 障碍矩阵的像。[完整证明](results/R2403-every-finite-height-elliptic-selmer-obstruction-is-the-orthogonal-of-an-actual-finite-tame-difference-image.md)。
+
 - **R2402（The optimal simultaneous unramified local degree of one small point representing classes at many study primes）**。同一实际小点表示混合 $n$ 全部通常 lift，所有研究处的正规闭包同时无分歧。对窄区间中 $t$ 个不同素数之积及 $d=n^j$，每个研究处的正规剩余次数同时达 $jt$，多地差异下界迫使此值最优，保留全对称群、高度及判别式界。[完整证明](results/R2402-the-optimal-simultaneous-unramified-local-degree-of-one-small-point-representing-classes-at-many-study-primes.md)。
 
 - **R2401（The genuine initial toric polynomial is the Selmer obstruction determinant on all deep split supports）**。密度一原素数，正则支撑中所有辅助满足 $r^2\mid t-1$ 时，实际归一环类元的 $s$ 次初形恰为通常 Selmer 一阶交替障碍矩阵的行列式乘同一非零常数，$s=\dim\operatorname{Sel}_r(E/\mathbf Q)$。任意正则支撑上均有一次 Pfaffian 因子。非零方向的精确比例和初形的全部平移不变量由此确定。[完整证明](results/R2401-the-genuine-initial-toric-polynomial-is-the-selmer-obstruction-determinant-on-all-deep-split-supports.md)。
