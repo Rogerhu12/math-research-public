@@ -152,13 +152,13 @@ $$
 
 下列是静态读码所得的准确接口范围；没有调用这些科学模块。
 
-| 已刊源 | 当前可复用对象 | 当前缺少的对象 |
+|已刊源|当前可复用对象|当前缺少的对象|
 |---|---|---|
-| `fullclosed_C0_difference_interval.py`，`f3b5acf1…` | 准确同节点两场 jet 差；派生 core-T 差先按实线性式重建；合并高度后的 Hermite/Bernstein 控制点；完整像 C0 界 | 无二阶协变差、无 Γ0 |
-| `fullclosed_C1_support_transfer.py`，`ec21d857…` | 完整 core/解析 lift 一阶差预算；基场完整 Laurent 与全部尾项 | 无 AA/VT/EE 差，也无归一 η |
-| `fullclosed_C1_support_transfer_angles.py`，`2df72750…` | 同角有符号 $V,T,dV,dT$ 盒和 R667 支撑传递，保未显式变换的全部高模 | 无第二 jet 差接口 |
-| `actions_closed_curvature.py`，`8ca81fee…` | `CurvatureReader.piece_definitions(..., include_position=True)` 和 `field_blocks` 给完整 $X,V,T,AA,VT,EE$；同角低模、全部有限高模和完整解析余项 | 无 pair 差核；输出逐胞 K 不是 Γ0 数据 |
-| `exact_reference_tail_interval.py`，`f1220a2e…` | `profile_controls`、`piece_definitions(mode='curvature')`、`_field_batch`、`blocks` 给非零 R671 完整五个导数向量及标量余项；`first` 给 X | 无 pair 直接 Δ-sixjet 入口；same model 不等于 same core |
+|`fullclosed_C0_difference_interval.py`，`f3b5acf1…`|准确同节点两场 jet 差；派生 core-T 差先按实线性式重建；合并高度后的 Hermite/Bernstein 控制点；完整像 C0 界|无二阶协变差、无 Γ0|
+|`fullclosed_C1_support_transfer.py`，`ec21d857…`|完整 core/解析 lift 一阶差预算；基场完整 Laurent 与全部尾项|无 AA/VT/EE 差，也无归一 η|
+|`fullclosed_C1_support_transfer_angles.py`，`2df72750…`|同角有符号 $V,T,dV,dT$ 盒和 R667 支撑传递，保未显式变换的全部高模|无第二 jet 差接口|
+|`actions_closed_curvature.py`，`8ca81fee…`|`CurvatureReader.piece_definitions(..., include_position=True)` 和 `field_blocks` 给完整 $X,V,T,AA,VT,EE$；同角低模、全部有限高模和完整解析余项|无 pair 差核；输出逐胞 K 不是 Γ0 数据|
+|`exact_reference_tail_interval.py`，`f1220a2e…`|`profile_controls`、`piece_definitions(mode='curvature')`、`_field_batch`、`blocks` 给非零 R671 完整五个导数向量及标量余项；`first` 给 X|无 pair 直接 Δ-sixjet 入口；same model 不等于 same core|
 
 R672/R674 的 $AA,VT,EE$ 已是正确 world 导数在同旋转架中的分量，消费 (6)—(11) 不再补一次架连接项。
 
@@ -296,15 +296,15 @@ $$
 
 R227 只给浸入与局部曲率预算，**不传递全局嵌入或 reach flag**。当前新场要消费 R650，仍由同一实际候选的以下对象组合：
 
-| 责任 | 可消费来源 |
+|责任|可消费来源|
 |---|---|
-| 完整闭球面、准确 C² 端口和盘图 | 当前 original/R671 的完整场定义 |
-| body 浸入 | 全部连续盒的 (1)—(2)，或已有同候选完整首 jet |
-| 同 A,c 的正支撑 | 当前 R667/直接首 jet，或逐盒 (18)，再合帽/marker |
-| 全闭实际 K 上界 | 逐盒 (5) 的全覆盖，合独立帽/marker |
-| 完整 D 上界、held 见证、grip | R662/已有同候选连续位置界及准确固定握持结构 |
-| 全相位 | R248 的准确族、R650 的活动旋转交换性及固定帽/marker 输入 |
-| $\delta_E>0$ | 当前候选的准确非平面与四 marker 责任，不能从 C² 接近直接继承 |
+|完整闭球面、准确 C² 端口和盘图|当前 original/R671 的完整场定义|
+|body 浸入|全部连续盒的 (1)—(2)，或已有同候选完整首 jet|
+|同 A,c 的正支撑|当前 R667/直接首 jet，或逐盒 (18)，再合帽/marker|
+|全闭实际 K 上界|逐盒 (5) 的全覆盖，合独立帽/marker|
+|完整 D 上界、held 见证、grip|R662/已有同候选连续位置界及准确固定握持结构|
+|全相位|R248 的准确族、R650 的活动旋转交换性及固定帽/marker 输入|
+|$\delta_E>0$|当前候选的准确非平面与四 marker 责任，不能从 C² 接近直接继承|
 
 对本次已刊 p4 marker 接口，在其原假设 $\beta=1/4,H_1>1,R>9/20$、marker 高 $h=1/1000$、profile/支撑区域确实不变时，可继续用既有准确常数
 
@@ -363,12 +363,12 @@ cell(cell)
 
 下列文件均在 `scripts/resume_20261120/`，仅检查源码和文件元数据，没有导入或执行科学模块。
 
-| 文件 | SHA256 |
+|文件|SHA256|
 |---|---|
-| [fullclosed_C0_difference_interval.py](../scripts/resume_20261120/fullclosed_C0_difference_interval.py) | `f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0` |
-| [fullclosed_C1_support_transfer.py](../scripts/resume_20261120/fullclosed_C1_support_transfer.py) | `ec21d8575ad2d121d04beaa2b7ebc1902c0b7604c0dfaf8777610ad27f616200` |
-| [fullclosed_C1_support_transfer_angles.py](../scripts/resume_20261120/fullclosed_C1_support_transfer_angles.py) | `2df727509871b604e8c359fb78484f88eb513372c8ca78eb7da8e9cd174b058b` |
-| [actions_closed_curvature.py](../scripts/resume_20261120/actions_closed_curvature.py) | `8ca81feefda43fd4423bee1877c8e9198c7774afae0cf8cc2227424765dac385` |
-| [exact_reference_tail_interval.py](../scripts/resume_20261120/exact_reference_tail_interval.py) | `f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225` |
+|[fullclosed_C0_difference_interval.py](../scripts/resume_20261120/fullclosed_C0_difference_interval.py)|`f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0`|
+|[fullclosed_C1_support_transfer.py](../scripts/resume_20261120/fullclosed_C1_support_transfer.py)|`ec21d8575ad2d121d04beaa2b7ebc1902c0b7604c0dfaf8777610ad27f616200`|
+|[fullclosed_C1_support_transfer_angles.py](../scripts/resume_20261120/fullclosed_C1_support_transfer_angles.py)|`2df727509871b604e8c359fb78484f88eb513372c8ca78eb7da8e9cd174b058b`|
+|[actions_closed_curvature.py](../scripts/resume_20261120/actions_closed_curvature.py)|`8ca81feefda43fd4423bee1877c8e9198c7774afae0cf8cc2227424765dac385`|
+|[exact_reference_tail_interval.py](../scripts/resume_20261120/exact_reference_tail_interval.py)|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`|
 
 执行身份与是否已运行以正文各项状态为准，未执行准备源不冒称已有数值结果。临时数组沿原输入链再生；纯位置替代输入保计算语义，不冒称原raw报告的路径或逐字SHA。

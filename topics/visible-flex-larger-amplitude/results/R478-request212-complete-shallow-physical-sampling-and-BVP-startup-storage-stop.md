@@ -12,16 +12,16 @@
 
 |原字段|本次实际值|
 |---|---:|
-| `completed` | true |
-| `native_geometry_ready` | true |
-| `complete_unique_sample_points` / `actual_point_count` | 13850 |
-| `complete_native_field_occurrences` | 16128 |
-| `actual_inverse_range_count` / sampling工作单元 | 65102 |
-| `actual_coarse_valid_point_leaves` | 15123 |
-| `complete_necessary_unpaid` | 空列表 |
-| `unpaid_inverse_leaves` | 空列表 |
-| `numerical_sample_work_resolution_complete` | false |
-| `error` | null |
+|`completed`|true|
+|`native_geometry_ready`|true|
+|`complete_unique_sample_points` / `actual_point_count`|13850|
+|`complete_native_field_occurrences`|16128|
+|`actual_inverse_range_count` / sampling工作单元|65102|
+|`actual_coarse_valid_point_leaves`|15123|
+|`complete_necessary_unpaid`|空列表|
+|`unpaid_inverse_leaves`|空列表|
+|`numerical_sample_work_resolution_complete`|false|
+|`error`|null|
 
 这支付了本次完整有限native几何输入的生成，且明确没有把工作目标未满足改写为数学失败。全部112有限far传播、全部候选单位Robin行、112个joint nominal代表行及四个原native数组也都完成。
 
@@ -46,8 +46,8 @@ candidate binding 随后真实形成当前native配置、完整十参BVP配方�
 
 |job|原日志字节|SHA256|物理行数，含末空行|
 |---|---:|---|---:|
-| compute133111042532 | 614288 | `94841c2226c8a654a71e1f33f01bb62fa5c79b067b2976b6dedf56b11b37fa63` | 2290 |
-| report133152030600 | 343336 | `bc30aafaeb4a1ec5eabd2b62082fcf86b726d22d8c378295b2b9ebbc85a5c91d` | 122 |
+|compute133111042532|614288|`94841c2226c8a654a71e1f33f01bb62fa5c79b067b2976b6dedf56b11b37fa63`|2290|
+|report133152030600|343336|`bc30aafaeb4a1ec5eabd2b62082fcf86b726d22d8c378295b2b9ebbc85a5c91d`|122|
 
 compute原日志从05:29:22.4143501Z开始，末系统警告时间07:24:02.1035423Z；report从07:24:07.3870492Z开始，最后清理消息07:24:07.9430118Z。compute中12个实际BEGIN/END JSON文档全部可解析；report重印五主摘要，其正文与compute对应正文逐字相同。脚本回显里的marker字面不算实际输出。
 
@@ -55,12 +55,12 @@ compute原日志从05:29:22.4143501Z开始，末系统警告时间07:24:02.10354
 
 |必要scope|实际字节口径|字节|SHA256|
 |---|---|---:|---|
-| C完整主摘要 | 无末LF | 37550 | `45b12518f49538ce5b7f3b3e0c53182677fb2b31b675deb548776b806de5a6b1` |
-| 原cut完整2jet | 含末LF | 5831 | `7c74328ef9568d04d420799caf1d2e23aca0332b4cc7d8c58e89a40e2b2e05c4` |
-| 原deep112必要 | 含末LF | 7327 | `d54fbe210a912adce8feeffebd83cb26454e9e3ddcbb01384af27334d074c67e` |
-| 新准确十参构造/绑定 | 含末LF | 53171 | `715aa3f054eca99f8d66cc593e0bf188e0dee6e73be683e1dd2096101c174d8f` |
-| sampler与双BVP必要 | 含末LF | 62064 | `b2f7da5f89ff2ead64b0d348b99a0032b2db85e978073de7de08ccf3d788ffa5` |
-| closed/held与其独立规则scope | 含末LF | 18870 | `170c879dbad51422bf0413904cc13424e327c4c44dca397f0be278c3bc02a8e2` |
+|C完整主摘要|无末LF|37550|`45b12518f49538ce5b7f3b3e0c53182677fb2b31b675deb548776b806de5a6b1`|
+|原cut完整2jet|含末LF|5831|`7c74328ef9568d04d420799caf1d2e23aca0332b4cc7d8c58e89a40e2b2e05c4`|
+|原deep112必要|含末LF|7327|`d54fbe210a912adce8feeffebd83cb26454e9e3ddcbb01384af27334d074c67e`|
+|新准确十参构造/绑定|含末LF|53171|`715aa3f054eca99f8d66cc593e0bf188e0dee6e73be683e1dd2096101c174d8f`|
+|sampler与双BVP必要|含末LF|62064|`b2f7da5f89ff2ead64b0d348b99a0032b2db85e978073de7de08ccf3d788ffa5`|
+|closed/held与其独立规则scope|含末LF|18870|`170c879dbad51422bf0413904cc13424e327c4c44dca397f0be278c3bc02a8e2`|
 
 未返回的两份责任：
 
@@ -95,8 +95,8 @@ report原 `request205_report_transport_scope.errors=[]`；它因compute/BVP的�
 
 |用途|文件|SHA256|
 |---|---|---|
-| 新完整point/stack基础reader | `root_20261116_current_C_sampling_scope_necessary_readout.py` | `47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2` |
-| actual202双phase外层reader | `root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py` | `6e40dc6365246113d8abc07110582a030b4930195070a71ba08e9872a11bb1e7` |
+|新完整point/stack基础reader|`root_20261116_current_C_sampling_scope_necessary_readout.py`|`47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2`|
+|actual202双phase外层reader|`root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py`|`6e40dc6365246113d8abc07110582a030b4930195070a71ba08e9872a11bb1e7`|
 
 实际BVP必要schema为 `actual202-complete-sampling-scope-ten-two-phase-necessary-readback-v1`，实际frame为 `BEGIN_ACTUAL202_COMPLETE_SAMPLING_SCOPE_TEN_TWO_PHASE_NECESSARY`。本次全部点完成，故未付列表实际为空；这不是把旧reader缺少的point/radius/stack字段自动填零，也没有从203/205/209未完采样填入本次值。
 
@@ -108,11 +108,11 @@ report原 `request205_report_transport_scope.errors=[]`；它因compute/BVP的�
 
 |原输入|字节|SHA256|
 |---|---:|---|
-| calibration ledger-ready | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| tail-config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
-| stored-ready | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
-| accepted.json.gz | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| complete-seed453.json.gz | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
+|calibration ledger-ready|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
+|tail-config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+|stored-ready|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
+|accepted.json.gz|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|complete-seed453.json.gz|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
 
 原完整seed确为699节点、453状态，原producer `9a1ae018d71e38ff901c4b9156b23502a4efde44f812c1ff4e03323878b659db`，原seed的 `success=false`。它只作为计划中的初猜；旧RHS、metric、tail、接受状态均未继承，本次也未实际进入重映射/RHS求解。
 
@@ -160,10 +160,10 @@ whole-query原停止文为 `Declared inverse-cover node resource budget reached`
 
 |原账|行数|字节|SHA256|
 |---|---:|---:|---|
-| six-primitive-panels | 108628 | 2079629833 | `30336b8ac29623428e33182f88745124d70b2e3d7f510b403ccedea4d17ce873` |
-| complete-source-radial-panels | 14644 | 25513827 | `da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59` |
-| query-closed-inverse-cover | 108625 | 197572200 | `98188fa682e374923673639b3a57a2d9bc436cc29b96537677313b7385cf443d` |
-| unpaid-complete-scope | 2609 | 5209016 | `9964a6e6c2c9d16badaac70709c5fd428bca21a5bae0466df5360f40fe2f6a3a` |
+|six-primitive-panels|108628|2079629833|`30336b8ac29623428e33182f88745124d70b2e3d7f510b403ccedea4d17ce873`|
+|complete-source-radial-panels|14644|25513827|`da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59`|
+|query-closed-inverse-cover|108625|197572200|`98188fa682e374923673639b3a57a2d9bc436cc29b96537677313b7385cf443d`|
+|unpaid-complete-scope|2609|5209016|`9964a6e6c2c9d16badaac70709c5fd428bca21a5bae0466df5360f40fe2f6a3a`|
 
 这里保已返回身份和范围，没有把这些大账正文下载或转成Git内容。
 
@@ -171,9 +171,9 @@ whole-query原停止文为 `Declared inverse-cover node resource budget reached`
 
 |量|lower|upper|exact full width|
 |---|---|---|---|
-| $E$ | $297036851754023534385\,2^{-68}$ | $297036860731551973169\,2^{-68}$ | $8977528438784\,2^{-68}$ |
-| $E_r$ | $-1377364570695686333\,2^{-62}$ | $-1377334639942752445\,2^{-62}$ | $29930752933888\,2^{-62}$ |
-| $E_{rr}$ | $-18506607869532518095\,2^{-57}$ | $3541147354781501745\,2^{-57}$ | $22047755224314019840\,2^{-57}$ |
+|$E$|$297036851754023534385\,2^{-68}$|$297036860731551973169\,2^{-68}$|$8977528438784\,2^{-68}$|
+|$E_r$|$-1377364570695686333\,2^{-62}$|$-1377334639942752445\,2^{-62}$|$29930752933888\,2^{-62}$|
+|$E_{rr}$|$-18506607869532518095\,2^{-57}$|$3541147354781501745\,2^{-57}$|$22047755224314019840\,2^{-57}$|
 
 原自然外半径display为 `[0.30000000000000715908123386 +/- 6.75e-27]`；减原binary cut的display为 `[7.1701834641e-15 +/- 1.01e-26]`。这些只是原包围的显示，完整准确端点在已返回cut摘要中。原完整cut readout为5685B / `f2f30bd5a1b21a970a0bbff4ed602e0edb6c06bbc28be9a811d2ad1e01d75083`。
 
@@ -187,16 +187,16 @@ whole-query原停止文为 `Declared inverse-cover node resource budget reached`
 
 |参数|当前准确dyadic|原binary64 LE字|
 |---|---|---|
-| p1 | 338454297525575/1125899906842624 | `70d4d382283dd33f` |
-| p2 | 8439592011787243/36028797018963968 | `eb6be9a3c3fbcd3f` |
-| p3 | 757556927375085/2251799813685248 | `68376dbcf387d53f` |
-| theta1 | -2769125553396035/36028797018963968 | `86b2e59102adb3bf` |
-| theta2 | -3637238244232963/288230376151711744 | `069e050b19d889bf` |
-| theta3 | 8385926008702661/9007199254740992 | `c586dc8cf4caed3f` |
-| eta1 | 4774893172091903/4503599627370496 | `ffeb5c73bdf6f03f` |
-| eta2 | 2175078337637993/4503599627370496 | `a4b9b18ee3e8de3f` |
-| eta3 | 8832431992147443/9007199254740992 | `f30d65d30c61ef3f` |
-| xi | 4670693574119973/4503599627370496 | `25125797f897f03f` |
+|p1|338454297525575/1125899906842624|`70d4d382283dd33f`|
+|p2|8439592011787243/36028797018963968|`eb6be9a3c3fbcd3f`|
+|p3|757556927375085/2251799813685248|`68376dbcf387d53f`|
+|theta1|-2769125553396035/36028797018963968|`86b2e59102adb3bf`|
+|theta2|-3637238244232963/288230376151711744|`069e050b19d889bf`|
+|theta3|8385926008702661/9007199254740992|`c586dc8cf4caed3f`|
+|eta1|4774893172091903/4503599627370496|`ffeb5c73bdf6f03f`|
+|eta2|2175078337637993/4503599627370496|`a4b9b18ee3e8de3f`|
+|eta3|8832431992147443/9007199254740992|`f30d65d30c61ef3f`|
+|xi|4670693574119973/4503599627370496|`25125797f897f03f`|
 
 原candidate保9个结构字段：core_end、cut_radius、kappa、collar_width、first_transition_width、last_transition_width、first_support、root_choice、collar_mode；其模型recipe为3211B / `b02790e6c81082e6c548d9a990a26fd9e88f2ce6d2f18d14e31f4c9251c922a2`。
 
@@ -277,10 +277,10 @@ R312深端源fe667不变，全部物理频率 $m=2,4,\ldots,224$ 的112行完成
 
 |数组|shape|字节|SHA256|
 |---|---|---:|---|
-| 完整general far矩阵 | [112,224] | 200704 | `4ee672099c3cbc80ecee6107bbc798daada012ead3b14bee40f4d41da6e8e958` |
-| full-stage field geometry | [576,28,5] | 645120 | `17954e62c456f8cb46185aabef4c9fa8694bfb15498a54cb2968eb55c9b1a43b` |
-| node mu | [577] | 4616 | `3a18a8ec7ce41ce9e008909b113a433874236b3626955cce0b1f150d0a942841` |
-| node radii | [577] | 4616 | `6e5b18eaa512e74cf68082bdda53d8220eb87ece003c39019947ce93d2fe032b` |
+|完整general far矩阵|[112,224]|200704|`4ee672099c3cbc80ecee6107bbc798daada012ead3b14bee40f4d41da6e8e958`|
+|full-stage field geometry|[576,28,5]|645120|`17954e62c456f8cb46185aabef4c9fa8694bfb15498a54cb2968eb55c9b1a43b`|
+|node mu|[577]|4616|`3a18a8ec7ce41ce9e008909b113a433874236b3626955cce0b1f150d0a942841`|
+|node radii|[577]|4616|`6e5b18eaa512e74cf68082bdda53d8220eb87ece003c39019947ce93d2fe032b`|
 
 sampler result44568B / `d09e7e9e92ba0efcd6e1fac22da66ac0b7162b0fa3712cde0daf6ae8633ac3cb`；geometry2022574B / `80fc845d9aebbb71577b4679d1b8f5741e79a6012ca00d59837ded8a1a4d51c3`。完整input binding canonical SHA为 `db29ee8c0cfc880b73ffbccfd84bccc92decefaf4cf97005cc387b76026ac769`。
 
@@ -292,16 +292,16 @@ sampler result44568B / `d09e7e9e92ba0efcd6e1fac22da66ac0b7162b0fa3712cde0daf6ae8
 
 |stream|行数|字节|SHA256|原读取范围|
 |---|---:|---:|---|---|
-| coefficient-boxes | 15459 | 30287462 | `8932f8ca1f5071a08879f237989fcafee7754168cab647714b7d199bf794118c` | byte/hash/count |
-| far-accepted-panels | 1604049 | 95028212980 | `aba486e649d354a61857e03de6927a300ed1373b34bc41676c36025354af177c` | byte/hash/count |
-| far-panel-commits | 1604049 | 798985781 | `930f254763d71b2420cefe91a96cf7ce1b86b9a83b9e9b50adaef59512f10853` | byte/hash/count |
-| far-all-mode-rows | 112 | 1705701 | `de7ff440fcd5ce81bb43667c7f466b1669b57a2bb0ac6ff9088db166514a73c0` | 全原行解析 |
-| far-complete-tubes | 112 | 2094674 | `b9239c436ca3862cfc08f72e742477d9d7e78640844b2c13568e42630086610c` | 全原行解析 |
-| far-inverse-leaf-coverage | 112 | 65691 | `a834078b1efb4580f81d7019901714b298dc34ee0fa4374f1c61f594d0e53eb3` | 全原行解析 |
-| numeric-far-row-selection | 112 | 1023798 | `c5936bc39b507f6a7f643b7497179da4870ebed5b6467b1683c609800abbfa88` | 全原行解析 |
-| numeric-point-values-and-errors | 16128 | 61483687 | `5dd90105d543cb8a2aadb8d092ec8043635dfa4bfb098ab2b71f69a794cc4348` | byte/hash/count |
-| sample-inverse-leaves | 16917 | 28931878 | `c1c3be4e4df32743a5ffbde64970e6cb54431df6265f56ec380af7530b1b8d09` | byte/hash/count |
-| complete-unpaid-scope | 0 | 0 | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` | 全原行解析，实际空 |
+|coefficient-boxes|15459|30287462|`8932f8ca1f5071a08879f237989fcafee7754168cab647714b7d199bf794118c`|byte/hash/count|
+|far-accepted-panels|1604049|95028212980|`aba486e649d354a61857e03de6927a300ed1373b34bc41676c36025354af177c`|byte/hash/count|
+|far-panel-commits|1604049|798985781|`930f254763d71b2420cefe91a96cf7ce1b86b9a83b9e9b50adaef59512f10853`|byte/hash/count|
+|far-all-mode-rows|112|1705701|`de7ff440fcd5ce81bb43667c7f466b1669b57a2bb0ac6ff9088db166514a73c0`|全原行解析|
+|far-complete-tubes|112|2094674|`b9239c436ca3862cfc08f72e742477d9d7e78640844b2c13568e42630086610c`|全原行解析|
+|far-inverse-leaf-coverage|112|65691|`a834078b1efb4580f81d7019901714b298dc34ee0fa4374f1c61f594d0e53eb3`|全原行解析|
+|numeric-far-row-selection|112|1023798|`c5936bc39b507f6a7f643b7497179da4870ebed5b6467b1683c609800abbfa88`|全原行解析|
+|numeric-point-values-and-errors|16128|61483687|`5dd90105d543cb8a2aadb8d092ec8043635dfa4bfb098ab2b71f69a794cc4348`|byte/hash/count|
+|sample-inverse-leaves|16917|28931878|`c1c3be4e4df32743a5ffbde64970e6cb54431df6265f56ec380af7530b1b8d09`|byte/hash/count|
+|complete-unpaid-scope|0|0|`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`|全原行解析，实际空|
 
 原general far完整区间及代表导出JSON另为1305711B / `f8d2fb152b756405e89e34b9d3a2ac559ffe8e47e683bb145ac096cf736e94df`，只保身份，不在本文复制正文。
 
@@ -313,12 +313,12 @@ candidate绑定此前确已成功：
 
 |真实对象|字节|SHA256|
 |---|---:|---|
-| 当前native client配置 | 5960 | `35cf554efe92e8df9a01eb7db1538c2f94dd88235b2c868b16ad9063c59cd1a3` |
-| 实际candidate binding | 22195 | `8253baf69e1cc2c07fdf83750c356ab3adb38ed89caf037d9b01f1202f59796f` |
-| 实际BVP输入result | 6756 | `d7311928861fe33fa6e790b09f1f3734de4082445f499b990db1398695d33a82` |
-| 当前十参453/450配方 | 20408 | `4d27707e790eec39126f141599f48972f72d29ee074d09723869c8db5402703d` |
-| 实际current-BVP deadline | 1328 | `8299b8bafc99011353ab9135eefc4b5da2f8d858fe7a0043aee8bd37d521090a` |
-| 原launcher停止result | 3380 | `c45bd65360cf2ca42f651d49735aa7019556d5f72f3607af5a1f15aee58901de` |
+|当前native client配置|5960|`35cf554efe92e8df9a01eb7db1538c2f94dd88235b2c868b16ad9063c59cd1a3`|
+|实际candidate binding|22195|`8253baf69e1cc2c07fdf83750c356ab3adb38ed89caf037d9b01f1202f59796f`|
+|实际BVP输入result|6756|`d7311928861fe33fa6e790b09f1f3734de4082445f499b990db1398695d33a82`|
+|当前十参453/450配方|20408|`4d27707e790eec39126f141599f48972f72d29ee074d09723869c8db5402703d`|
+|实际current-BVP deadline|1328|`8299b8bafc99011353ab9135eefc4b5da2f8d858fe7a0043aee8bd37d521090a`|
+|原launcher停止result|3380|`c45bd65360cf2ca42f651d49735aa7019556d5f72f3607af5a1f15aee58901de`|
 
 实际driver仍56cbf3b2、launcher仍227ef601；没有用旧cb057或把actual202候选改名为joint203父。原lambda=.001、17 inner trials、8 outer、native32×10与所有原容差保留，但没有真正执行这些迭代。
 

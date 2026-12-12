@@ -15,10 +15,10 @@
 
 |实际阶段|完整入口来源 SHA256|实际源码提交|返回|
 |---|---|---|---|
-| 8 第二integral launcher | `a94263f037dfa8535b11cf44fa93b6a4cd6df7dee1a6be35f2ea14f5abaa2690` | `abe329aa212255c0a3a104ce7aeb801b0d6320ac` | completed/0，1076.5428759919996 s |
-| 9 原完整606 pure reader | `6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb` | `41ab63d869f000db9562938830161a28a602b75a` | completed/0，5.785304030000589 s |
-| 10 全历史/初点指纹 | `e54cad5e7e78f3576412fef82701a3b276fb9af8795ca16d3e016cb9bc0382e7` | `0bdc6e95471047cd0e9f6f4782b5057529b6b331` | completed/0，10.782665079999788 s |
-| 11 动态全部trial家族reader | `625317b44fd3610903b395d6e8fd5374a4764d6930ef08fb92c33f45e15c7cd3` | `74951d16b2390aef45507bde5272bd26b5171a6f` | completed/0，5.793373509999583 s |
+|8 第二integral launcher|`a94263f037dfa8535b11cf44fa93b6a4cd6df7dee1a6be35f2ea14f5abaa2690`|`abe329aa212255c0a3a104ce7aeb801b0d6320ac`|completed/0，1076.5428759919996 s|
+|9 原完整606 pure reader|`6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb`|`41ab63d869f000db9562938830161a28a602b75a`|completed/0，5.785304030000589 s|
+|10 全历史/初点指纹|`e54cad5e7e78f3576412fef82701a3b276fb9af8795ca16d3e016cb9bc0382e7`|`0bdc6e95471047cd0e9f6f4782b5057529b6b331`|completed/0，10.782665079999788 s|
+|11 动态全部trial家族reader|`625317b44fd3610903b395d6e8fd5374a4764d6930ef08fb92c33f45e15c7cd3`|`74951d16b2390aef45507bde5272bd26b5171a6f`|completed/0，5.793373509999583 s|
 
 科学driver为完整
 `606e00485be3625378916cfa66f6da1803b82005ba14959610bb1a4be7cfb1f9`。
@@ -51,10 +51,10 @@ M160、J923、N2048、1333370原自由量、45324288完整正权观察行保留�
 |对象|实际身份|
 |---|---|
 |kind/schema|integral / complete-SO3-radial-H2-positive-whitening-v1|
-| norm identity | `c06a7abc532243cc3faee0b123a4d5c7f6c109527e426dc764b1205af528c8d9` |
-| band | `ba5017bbbf9e8b63a63541ca39ef6636e6f691064f5aff1b81d5e9519e00b10e` |
-| lower factor | `9c04393e73929625c76514bb3b78572e949b78dddcfcfa504163484e23e22d2a` |
-| diagonal equilibration | `044bdec037398e505ae5a4d9626ee24ee06b8f3c8141e44405548684ddb57be3` |
+|norm identity|`c06a7abc532243cc3faee0b123a4d5c7f6c109527e426dc764b1205af528c8d9`|
+|band|`ba5017bbbf9e8b63a63541ca39ef6636e6f691064f5aff1b81d5e9519e00b10e`|
+|lower factor|`9c04393e73929625c76514bb3b78572e949b78dddcfcfa504163484e23e22d2a`|
+|diagonal equilibration|`044bdec037398e505ae5a4d9626ee24ee06b8f3c8141e44405548684ddb57be3`|
 |正Gauss阶数 / bandwidth|6 / 5|
 
 声明radial norm length.05、angular transition24；同p4/epsilon.001/scale.05、legacy fraction.5。metric预算1×64，restoration4×64，15ray；metric/restoration初末μ均.01。原所有变量、正权、完整原selector和幅度筛不缩减。
@@ -123,11 +123,11 @@ M160、J923、N2048、1333370原自由量、45324288完整正权观察行保留�
 
 |α|cell|branch|u hex|phi hex|
 |---|---:|---:|---|---|
-| 0.5 | 295 | 0 | `0x1.a94504b2ae4afp-1` | `0x1.5fdbbe9bba775p-4` |
-| 0.25 | 291 | 0 | `0x1.eeb652740500ep-1` | `0x1.5fdbbe9bba775p-4` |
-| 0.125 | 252 | 1 | `0x1.85d3b4bf2628fp-2` | `0x1.a4f931c375f35p-3` |
-| 0.0625 | 237 | 1 | `0x1.0000000000000p-1` | `0x1.a4f931c375f35p-3` |
-| 0.03125 | 210 | 1 | `0x1.a94504b2ae4afp-1` | `0x0.0p+0` |
+|0.5|295|0|`0x1.a94504b2ae4afp-1`|`0x1.5fdbbe9bba775p-4`|
+|0.25|291|0|`0x1.eeb652740500ep-1`|`0x1.5fdbbe9bba775p-4`|
+|0.125|252|1|`0x1.85d3b4bf2628fp-2`|`0x1.a4f931c375f35p-3`|
+|0.0625|237|1|`0x1.0000000000000p-1`|`0x1.a4f931c375f35p-3`|
+|0.03125|210|1|`0x1.a94504b2ae4afp-1`|`0x0.0p+0`|
 
 特别是最近的较大拒绝ray α=1/16，在cell237、u=1/2、
 phi=`0x1.a4f931c375f35p-3`、branch1有真reach正违约。
@@ -155,10 +155,10 @@ reference locations，以及本run历史3、17、21、26、30对应的完整真�
 
 |完整through30指纹|实际SHA256|
 |---|---|
-| curvature | `cb5d24cd71cf0103d38a2367945820aca18745d3bd4e10f61dd5a64c3a6b1939` |
-| radius | `cb5d24cd71cf0103d38a2367945820aca18745d3bd4e10f61dd5a64c3a6b1939` |
-| protected | `afcf874a83df360834b6b339e00837ea2dd000b6ad3e2ef3377387e537116a5b` |
-| combined | `667b8189ca1489ae1126521b8f09cacebe1f0c77eddf2d0e4228c101ad4db630` |
+|curvature|`cb5d24cd71cf0103d38a2367945820aca18745d3bd4e10f61dd5a64c3a6b1939`|
+|radius|`cb5d24cd71cf0103d38a2367945820aca18745d3bd4e10f61dd5a64c3a6b1939`|
+|protected|`afcf874a83df360834b6b339e00837ea2dd000b6ad3e2ef3377387e537116a5b`|
+|combined|`667b8189ca1489ae1126521b8f09cacebe1f0c77eddf2d0e4228c101ad4db630`|
 
 前五输入和每个through26前缀的实际摘要仍与阶段7相同。
 第六输入是本次完整182574…报告；该输入自身的完整c/r/protected指纹也由纯入口逐项返回。

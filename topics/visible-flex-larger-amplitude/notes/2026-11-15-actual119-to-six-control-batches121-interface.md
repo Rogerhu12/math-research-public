@@ -9,22 +9,22 @@
 
 本组只新增以下路径，原119 wrapper、recipe、request、workflow均不改。
 
-| 文件 | 字节数 | SHA256 | 目标 |
+|文件|字节数|SHA256|目标|
 |---|---:|---|---|
-| `geometry_20261115_six_control_temporary_batches121.py` | 31414 | `8ac33f77b3438a4417cbd6b4840428ff25706911464d7ae0a530b82501c674bd` | topic `computations/` |
-| `actual119-batch008-explicit-six-control-parameter-recipe.json` | 1568 | `cb2e9c8338f8428e11d0aff49f89f8d5c0a36cae6dfa3a4eda2d131b39e5e904` | topic `computations/` |
-| `public-six-control-batch121-request.json` | 47253 | `ae4d1b170d490c2fcae5084b122fc0f633a4a5ebaf5e68587d160d2ba004c055` | topic `computations/` |
-| `visible-larger-public-six-control-batches121.yml` | 14809 | `8f5ea35da9d559ce930cc7635967466f757db2395698d16b5612c33a3197b240` | `.github/workflows/` |
+|`geometry_20261115_six_control_temporary_batches121.py`|31414|`8ac33f77b3438a4417cbd6b4840428ff25706911464d7ae0a530b82501c674bd`|topic `computations/`|
+|`actual119-batch008-explicit-six-control-parameter-recipe.json`|1568|`cb2e9c8338f8428e11d0aff49f89f8d5c0a36cae6dfa3a4eda2d131b39e5e904`|topic `computations/`|
+|`public-six-control-batch121-request.json`|47253|`ae4d1b170d490c2fcae5084b122fc0f633a4a5ebaf5e68587d160d2ba004c055`|topic `computations/`|
+|`visible-larger-public-six-control-batches121.yml`|14809|`8f5ea35da9d559ce930cc7635967466f757db2395698d16b5612c33a3197b240`|`.github/workflows/`|
 
 各文件完整差异在同名 `.diff`，基线是已执行119的四件。请求的新 schema 为 `public-six-control-from-actual119-temporary-batch-request-v1`；编排输出新 schema 为 `same-six-control-original-eight-direction-from-actual119-temporary-batches-v1`。
 
 以下三件保持原字节和实际身份：
 
-| 角色 | 原文件 | SHA256 |
+|角色|原文件|SHA256|
 |---|---|---|
-| 科学入口 | `geometry_20261115_small_core_six_control_curved_recipe.py` | `e154afe28c588ce0c2ae936d4304b67ec84e2b46c96b03e48ce4113e2401a761` |
-| 六控制族 | `geometry_20261115_small_core_six_control_family.py` | `79464f9c6af8863d3c65254701a858f067881b22ca80dba24bacf2bfea484acf` |
-| 原标量reader | `root_20261115_small_core_six_control_curved_scalar_readout.py` | `3e2c0515ee9759162e3736915674c86ca9a56441f2a7561df9dc09d37fea4d45` |
+|科学入口|`geometry_20261115_small_core_six_control_curved_recipe.py`|`e154afe28c588ce0c2ae936d4304b67ec84e2b46c96b03e48ce4113e2401a761`|
+|六控制族|`geometry_20261115_small_core_six_control_family.py`|`79464f9c6af8863d3c65254701a858f067881b22ca80dba24bacf2bfea484acf`|
+|原标量reader|`root_20261115_small_core_six_control_curved_scalar_readout.py`|`3e2c0515ee9759162e3736915674c86ca9a56441f2a7561df9dc09d37fea4d45`|
 
 原81个主source pins保持，只有独立wrapper替代119 wrapper，共82个；两个workflow支持source pins也保持。真正子科学producer的24项闭包与实际119第8批 `consumed_source_sha256` 完全相同。原rules runner仍为 `3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde`。
 
@@ -62,20 +62,20 @@ READER_SCHEMA = 'request117-original-six-control-full3-curved-trust-scalar-readb
 
 每批均是一个新的原科学进程，显式 `--initial-relative-radius 0.1`。实际父末radius `0.00078125` 只作来源说明，不携带进下一批。每批内部的原radius更新公式保持；此编排也不是把原单次方向预算改成64。
 
-| 项目 | 本次值/行为 |
+|项目|本次值/行为|
 |---|---|
-| 独立子批次上限 | 8 |
-| 每批原方向预算 | 8，原语义包括接受与拒绝方向 |
-| 每方向原outer回溯 | 20 |
-| 原normal corrector预算 | 12轮，每轮20回溯 |
-| 初始relative radius | 每批明确reset0.1 |
-| candidate resonance / normal target tolerance | 原 `1e-8` / `1e-8` |
-| 标量Arb配置 | 原160bits、depth14 |
-| 原mesh/M/T/角度配置 | 699 /112/112；physical2048、material与boundary4096 |
-| 原RHS worker / BLAS threads | 1 /1 |
-| 整链wallclock预算 | 3600秒，仅批间检查 |
-| science step / compute job | 75分钟 /90分钟 |
-| 原规则同步周期 | 2700秒，覆盖整个wrapper进程组 |
+|独立子批次上限|8|
+|每批原方向预算|8，原语义包括接受与拒绝方向|
+|每方向原outer回溯|20|
+|原normal corrector预算|12轮，每轮20回溯|
+|初始relative radius|每批明确reset0.1|
+|candidate resonance / normal target tolerance|原 `1e-8` / `1e-8`|
+|标量Arb配置|原160bits、depth14|
+|原mesh/M/T/角度配置|699 /112/112；physical2048、material与boundary4096|
+|原RHS worker / BLAS threads|1 /1|
+|整链wallclock预算|3600秒，仅批间检查|
+|science step / compute job|75分钟 /90分钟|
+|原规则同步周期|2700秒，覆盖整个wrapper进程组|
 
 原六控制入口自己fresh形成初始真实响应和完整3×6J，执行原全部行/列、域判定、曲线候选、full3 Armijo和normal校正；每批完整执行其原最终FD、scalar Arb、circle与全部原标志。编排器不比较不同批次的merit，不以rank、奇异值、下降幅度或额外容差选择下一点。
 

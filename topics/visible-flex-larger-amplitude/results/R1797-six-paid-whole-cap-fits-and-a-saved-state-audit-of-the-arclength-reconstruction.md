@@ -51,14 +51,14 @@ $$
 $$
 The column called algebraic is the maximum residual in the internal two-row system. The curvature column is a sampled estimate from the reconstructed positions. It is not an interval bound.
 
-| Phase | Level | Radial world row | Mixed world row | Angular world row | Algebraic maximum | Sampled maximum curvature |
+|Phase|Level|Radial world row|Mixed world row|Angular world row|Algebraic maximum|Sampled maximum curvature|
 |---|---|---|---|---|---|---|
-| $.5$ | $0$ | $15.8292654045$ | $2.7627649632$ | $.0024464631$ | $13.4357042822$ | $34.7835028500$ |
-| $.5$ | $1$ | $118.3596605043$ | $5.9581571518$ | $.0037087584$ | $81.5611221851$ | $37.9864691314$ |
-| $.5$ | $2$ | $53.8515545132$ | $3.6626364431$ | $.0016797290$ | $41.3526038767$ | $59.1792000328$ |
-| $1$ | $0$ | $32.4951597955$ | $5.1499923256$ | $.0331071954$ | $24.0455492421$ | $5825.9548488160$ |
-| $1$ | $1$ | $169.3896133350$ | $12.1200726960$ | $.0229382373$ | $19.9823242372$ | $167798.6773921197$ |
-| $1$ | $2$ | $78.2670625852$ | $8.1976794640$ | $.0244639186$ | $34.5400718247$ | $372636.7119784541$ |
+|$.5$|$0$|$15.8292654045$|$2.7627649632$|$.0024464631$|$13.4357042822$|$34.7835028500$|
+|$.5$|$1$|$118.3596605043$|$5.9581571518$|$.0037087584$|$81.5611221851$|$37.9864691314$|
+|$.5$|$2$|$53.8515545132$|$3.6626364431$|$.0016797290$|$41.3526038767$|$59.1792000328$|
+|$1$|$0$|$32.4951597955$|$5.1499923256$|$.0331071954$|$24.0455492421$|$5825.9548488160$|
+|$1$|$1$|$169.3896133350$|$12.1200726960$|$.0229382373$|$19.9823242372$|$167798.6773921197$|
+|$1$|$2$|$78.2670625852$|$8.1976794640$|$.0244639186$|$34.5400718247$|$372636.7119784541$|
 
 The local algebraic Jacobian probes are all at most $2.013\cdot10^{-8}$. This checks differentiation of those discrete row formulas. It does not check that their radial velocity is the derivative of the spatial reconstruction.
 
@@ -82,17 +82,17 @@ The normalized angular sizes are $96,192,384$, each with four times as many raw 
 
 Some representative radial shape discrepancies at the finest angular size are as follows. All values are absolute maxima of the norm of the difference between the two radial derivatives.
 
-| Phase | Radius | Original interpolation | Fourier/Newton interpolation |
+|Phase|Radius|Original interpolation|Fourier/Newton interpolation|
 |---|---|---|---|
-| $0$ | $1$ | $.0525488474637598$ | $.0126447469280247$ |
-| $0$ | $3$ | $.3114758615835014$ | $.1231005010084321$ |
-| $0$ | $5$ | $.0560863190859225$ | $.0137709257064956$ |
-| $.5$ | $1$ | $.0412715105849979$ | $.0182430445486305$ |
-| $.5$ | $3$ | $.1999771956249681$ | $.0511661071806213$ |
-| $.5$ | $5$ | $.0294040416674978$ | $.0069110393110626$ |
-| $1$ | $1$ | $.0288044888501887$ | $.0081131561543224$ |
-| $1$ | $3$ | $.0192408039861575$ | $.0475606020812245$ |
-| $1$ | $5$ | $.0065497295291088$ | $.0086283936043020$ |
+|$0$|$1$|$.0525488474637598$|$.0126447469280247$|
+|$0$|$3$|$.3114758615835014$|$.1231005010084321$|
+|$0$|$5$|$.0560863190859225$|$.0137709257064956$|
+|$.5$|$1$|$.0412715105849979$|$.0182430445486305$|
+|$.5$|$3$|$.1999771956249681$|$.0511661071806213$|
+|$.5$|$5$|$.0294040416674978$|$.0069110393110626$|
+|$1$|$1$|$.0288044888501887$|$.0081131561543224$|
+|$1$|$3$|$.0192408039861575$|$.0475606020812245$|
+|$1$|$5$|$.0065497295291088$|$.0086283936043020$|
 
 At $t=0,y=3$ the Fourier/Newton values at sizes $96,192,384$ are $.1119138087687774$, $.1200349495708854$, and $.1231005010084321$. These checks provide no observed convergence to the required physical derivative accuracy. In the same finest probe the center derivative error is $3.849838298997482\cdot10^{-5}$ and the mean-length derivative error is $3.549938121238938\cdot10^{-12}$. The shape reconstruction therefore needs its own consistency verification.
 
@@ -104,16 +104,16 @@ The audit changes evaluation of existing arrays. It does not replace the origina
 
 The original attempt used a runner Python version for which the pinned NumPy installation failed. No physical fit started in that attempt. The subsequent workflow pinned Python $3.11$ and completed the original six cases.
 
-| Item | Native identifier |
+|Item|Native identifier|
 |---|---|
-| Setup-only failed trigger | `48019004f90b4eb0ea598df22ce479faac4dbd88` |
-| Setup-only run and job | `48715867061`, `149750114815` |
-| Completed fit trigger | `1861d22ca116fa6bc44553fe0603abbf0189b5ae` |
-| Completed fit run and job | `48717076145`, `149754129350` |
-| Completed fit artifact | `16487239522`, `spatial-four-turn-whole-cap-95`, $2318392$ bytes |
-| Saved-state audit trigger | `4919a77d023b8d9a465e5358dc28b44c8da07e77` |
-| Saved-state audit run and job | `48719089491`, `149760787831` |
-| Saved-state audit artifact | `16489870687`, `spatial-four-turn-cap-audit-96`, $16852$ bytes |
+|Setup-only failed trigger|`48019004f90b4eb0ea598df22ce479faac4dbd88`|
+|Setup-only run and job|`48715867061`, `149750114815`|
+|Completed fit trigger|`1861d22ca116fa6bc44553fe0603abbf0189b5ae`|
+|Completed fit run and job|`48717076145`, `149754129350`|
+|Completed fit artifact|`16487239522`, `spatial-four-turn-whole-cap-95`, $2318392$ bytes|
+|Saved-state audit trigger|`4919a77d023b8d9a465e5358dc28b44c8da07e77`|
+|Saved-state audit run and job|`48719089491`, `149760787831`|
+|Saved-state audit artifact|`16489870687`, `spatial-four-turn-cap-audit-96`, $16852$ bytes|
 
 The fit ZIP SHA256 is
 `9fb38abd0d2be13fead1d46a2767178002bf3228105c632c119a08b57e607417`.

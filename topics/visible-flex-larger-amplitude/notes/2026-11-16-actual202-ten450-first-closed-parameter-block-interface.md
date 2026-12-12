@@ -58,21 +58,21 @@ python -u computations/geometry_20261116_actual202_ten450_closed_parameter_polic
 
 runner输入schema是本 runner schema 加 `-input-v1`。除新来源名字与原 policy类型兼容外，输入结构沿原 R437/R438。
 
-| 字段 | 实际来源和责任 |
+|字段|实际来源和责任|
 |---|---|
-| `namespace` | 当前205自有 RUNNER_TEMP 子树；由总入口创建并记录，不重新开始科学钟 |
-| `upstream_kind` | `actual202205` |
-| `upstream_launch_directory`、可选 `upstream_result_sha256` | 当前实际 BVP-launch 目录及其完整 result字节 |
-| `job_deadline`、`job_deadline_sha256` | 当前 launcher确实使用的 `actual_job_deadline`，不是猜测的同名文件 |
-| `geometry_directory` | 真450 checkpoint原 native binding所指的当前 geometry |
-| `continuous_e_directory`、`continuous_e_result_sha256` | 同一 geometry/checkpoint消费的原完整 f12f C结果 |
-| `computations`、`proof_directory`、`source_topic` | 原计算源、原证明与原Node来源目录；完整源针脚照保 |
-| `out` | 当前 namespace 的新自有 sibling输出；不能覆盖原 BVP或输入目录 |
-| `construction_policy` | 恰 `{file, sha256}`；原2198字节 policy复制到同 namespace后的真实身份 |
-| `construction_mode` | 首次为 `initial-construction`；此时禁止预填 freeze/transport |
-| `resources` | 原五 stage caps、两 parameter caps、shutdown/disk/heap显式资源 |
-| `witness_resolution` | `interval_bits`、`sqrt_bits` 原明确精度 |
-| `metric`、`c_queries`、`reach` | 原完整四Loewner/同C查询/完整块reach输入，不删字段 |
+|`namespace`|当前205自有 RUNNER_TEMP 子树；由总入口创建并记录，不重新开始科学钟|
+|`upstream_kind`|`actual202205`|
+|`upstream_launch_directory`、可选 `upstream_result_sha256`|当前实际 BVP-launch 目录及其完整 result字节|
+|`job_deadline`、`job_deadline_sha256`|当前 launcher确实使用的 `actual_job_deadline`，不是猜测的同名文件|
+|`geometry_directory`|真450 checkpoint原 native binding所指的当前 geometry|
+|`continuous_e_directory`、`continuous_e_result_sha256`|同一 geometry/checkpoint消费的原完整 f12f C结果|
+|`computations`、`proof_directory`、`source_topic`|原计算源、原证明与原Node来源目录；完整源针脚照保|
+|`out`|当前 namespace 的新自有 sibling输出；不能覆盖原 BVP或输入目录|
+|`construction_policy`|恰 `{file, sha256}`；原2198字节 policy复制到同 namespace后的真实身份|
+|`construction_mode`|首次为 `initial-construction`；此时禁止预填 freeze/transport|
+|`resources`|原五 stage caps、两 parameter caps、shutdown/disk/heap显式资源|
+|`witness_resolution`|`interval_bits`、`sqrt_bits` 原明确精度|
+|`metric`、`c_queries`、`reach`|原完整四Loewner/同C查询/完整块reach输入，不删字段|
 
 reuse分支另须 `first_construction_freeze` 与 `first_material_transport`，二者各恰 `{file, sha256}`，都是真实同 job 原件。任何分支均禁止外层输入先塞 `construction`；真实参数动作成功后才在新 Procedure 自有内存内填入原五CLI所需对象，原已hash输入文件保持不变。
 
@@ -170,19 +170,19 @@ held `run` 输入恰含 `schema`、`postsolve_directory`、`postsolve_procedure_
 
 frame与schema如下；BEGIN/END必须逐字匹配。
 
-| 对象 | Schema/协议 |
+|对象|Schema/协议|
 |---|---|
-| policy 结果 | `R452-actual202-ten450-explicit-closed-parameter-policy-v1` |
-| runner 结果 | `R452-actual202-accurate-ten450-first-parameter-block-postsolve-v1` |
-| reader 结果 | `R452-actual202-ten450-parameter-block-postsolve-one-necessary-conclusion-v1` |
-| held 结果 | `R452-actual202-ten450-parameter-block-same-job-held-after-shared-v1` |
-| runner 输入 | `R452-actual202-accurate-ten450-first-parameter-block-postsolve-v1-input-v1` |
-| policy 输入 | `R452-actual202-ten450-explicit-closed-parameter-policy-v1-input-v1` |
-| 首次 freeze | `R452-actual202-ten450-explicit-closed-parameter-policy-v1-first-construction-freeze-v1` |
-| 材料定义 | `R452-actual202-ten450-explicit-closed-parameter-policy-v1-complete112-material-angle-definition-v1` |
-| 材料 transport | `R452-actual202-ten450-explicit-closed-parameter-policy-v1-actual-material-transport-record-v1` |
-| held 输入 | `R452-actual202-ten450-parameter-block-same-job-held-after-shared-v1-input-v1` |
-| held 必要结果 | `R452-actual202-ten450-parameter-block-same-job-held-after-shared-v1-necessary-v1` |
+|policy 结果|`R452-actual202-ten450-explicit-closed-parameter-policy-v1`|
+|runner 结果|`R452-actual202-accurate-ten450-first-parameter-block-postsolve-v1`|
+|reader 结果|`R452-actual202-ten450-parameter-block-postsolve-one-necessary-conclusion-v1`|
+|held 结果|`R452-actual202-ten450-parameter-block-same-job-held-after-shared-v1`|
+|runner 输入|`R452-actual202-accurate-ten450-first-parameter-block-postsolve-v1-input-v1`|
+|policy 输入|`R452-actual202-ten450-explicit-closed-parameter-policy-v1-input-v1`|
+|首次 freeze|`R452-actual202-ten450-explicit-closed-parameter-policy-v1-first-construction-freeze-v1`|
+|材料定义|`R452-actual202-ten450-explicit-closed-parameter-policy-v1-complete112-material-angle-definition-v1`|
+|材料 transport|`R452-actual202-ten450-explicit-closed-parameter-policy-v1-actual-material-transport-record-v1`|
+|held 输入|`R452-actual202-ten450-parameter-block-same-job-held-after-shared-v1-input-v1`|
+|held 必要结果|`R452-actual202-ten450-parameter-block-same-job-held-after-shared-v1-necessary-v1`|
 
 - 参数动作 frame：`BEGIN_R452_CLOSED_PARAMETER_NECESSARY` / `END_R452_CLOSED_PARAMETER_NECESSARY`。
 - 五阶段加参数必要 frame：`BEGIN_R452_PARAMETER_BLOCK_POSTSOLVE_NECESSARY` / `END_R452_PARAMETER_BLOCK_POSTSOLVE_NECESSARY`。
@@ -194,19 +194,19 @@ frame与schema如下；BEGIN/END必须逐字匹配。
 
 四源的目标均位于topic `computations/`，本接口位于 `notes/`。表中byte/SHA按实际完整UTF-8原件；下面diff/manifest仅暂存，非新的科学输出。
 
-| 角色 | 文件 | bytes | SHA-256 |
+|角色|文件|bytes|SHA-256|
 |---|---|---:|---|
-| policy | [geometry_20261116_actual202_ten450_closed_parameter_policy.py](../computations/geometry_20261116_actual202_ten450_closed_parameter_policy.py) | 37958 | `b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8` |
-| runner | [geometry_20261116_actual202_ten450_parameter_block_postsolve.py](../computations/geometry_20261116_actual202_ten450_parameter_block_postsolve.py) | 26899 | `89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010` |
-| reader | [root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py](../computations/root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py) | 10412 | `e3a4a70277c3267ff412e1ac3f63590be135ed28f5cfc3c1e553e4e2e9cd7f3c` |
-| held | [geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py](../computations/geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py) | 5449 | `8d0927cc335faa6a0a639f0f0ecec063ee2d65bbc0ef11bd990eb118aa971ffb` |
+|policy|[geometry_20261116_actual202_ten450_closed_parameter_policy.py](../computations/geometry_20261116_actual202_ten450_closed_parameter_policy.py)|37958|`b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8`|
+|runner|[geometry_20261116_actual202_ten450_parameter_block_postsolve.py](../computations/geometry_20261116_actual202_ten450_parameter_block_postsolve.py)|26899|`89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010`|
+|reader|[root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py](../computations/root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py)|10412|`e3a4a70277c3267ff412e1ac3f63590be135ed28f5cfc3c1e553e4e2e9cd7f3c`|
+|held|[geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py](../computations/geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py)|5449|`8d0927cc335faa6a0a639f0f0ecec063ee2d65bbc0ef11bd990eb118aa971ffb`|
 
 ### 13.1 本次实际上游来源
 
-| 来源 | 文件 | bytes | SHA-256 |
+|来源|文件|bytes|SHA-256|
 |---|---|---:|---|
-| driver | [geometry_20261116_actual202_accurate_ten_full453_frozen450.py](../computations/geometry_20261116_actual202_accurate_ten_full453_frozen450.py) | 34835 | `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615` |
-| launcher | [geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py](../computations/geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py) | 20657 | `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7` |
+|driver|[geometry_20261116_actual202_accurate_ten_full453_frozen450.py](../computations/geometry_20261116_actual202_accurate_ten_full453_frozen450.py)|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|
+|launcher|[geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py](../computations/geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py)|20657|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|
 
 Driver schema：`R449-actual202-projected-accurate-ten-joint-full453-to-frozen450-physical-DN-v1`。Launcher schema：`R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1`。Deadline schema：`request205-owned-job-science-deadline-v1`。真实 namespace由205入口给出为 `visible-current-C-actual202-ten450-closed-geometry205`，本层仅核实际路径/receipt，不另造创建时刻。
 
@@ -214,30 +214,30 @@ Driver schema：`R449-actual202-projected-accurate-ten-joint-full453-to-frozen45
 
 ### 13.2 原 JSON 与生命周期
 
-| 原件 | bytes | SHA-256 |
+|原件|bytes|SHA-256|
 |---|---:|---|
-| [current-ten450-first-closed-parameter-policy.json](current-ten450-first-closed-parameter-policy.json) | 2198 | `fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41` |
-| [current-ten450-first-closed-work-choices.json](current-ten450-first-closed-work-choices.json) | 3356 | `8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08` |
+|[current-ten450-first-closed-parameter-policy.json](current-ten450-first-closed-parameter-policy.json)|2198|`fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41`|
+|[current-ten450-first-closed-work-choices.json](current-ten450-first-closed-work-choices.json)|3356|`8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08`|
 
-| 不改的原实际生命周期依赖 | SHA-256 |
+|不改的原实际生命周期依赖|SHA-256|
 |---|---|
-| [geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py](../computations/geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py) | `5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95` |
-| [root_20261116_current_C_ten450_original_or_refined_block_postsolve_necessary.py](../computations/root_20261116_current_C_ten450_original_or_refined_block_postsolve_necessary.py) | `57413c73db29cb9f65451f631771c07c642edf162dfbe6cdbaa292b5fb451fe5` |
-| [geometry_20261116_current_C_ten450_original_or_refined_block_postsolve_held.py](../computations/geometry_20261116_current_C_ten450_original_or_refined_block_postsolve_held.py) | `119ec38cc9351a2d040ce8c7101b933e1e572d19deabb7baf62c4c1cec62eada` |
+|[geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py](../computations/geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py)|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`|
+|[root_20261116_current_C_ten450_original_or_refined_block_postsolve_necessary.py](../computations/root_20261116_current_C_ten450_original_or_refined_block_postsolve_necessary.py)|`57413c73db29cb9f65451f631771c07c642edf162dfbe6cdbaa292b5fb451fe5`|
+|[geometry_20261116_current_C_ten450_original_or_refined_block_postsolve_held.py](../computations/geometry_20261116_current_C_ten450_original_or_refined_block_postsolve_held.py)|`119ec38cc9351a2d040ce8c7101b933e1e572d19deabb7baf62c4c1cec62eada`|
 
 ### 13.3 原科学角色的精确来源
 
-| 角色 | 文件 | SHA-256 |
+|角色|文件|SHA-256|
 |---|---|---|
-| 完整径向 | [geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs) | `5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568` |
-| 原cuff atlas | [geometry_20261115_current_C_original_cuff_target_atlas.py](../computations/geometry_20261115_current_C_original_cuff_target_atlas.py) | `02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2` |
-| shared field | [geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py) | `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3` |
-| 完整live metric | [geometry_20261115_current_C_ten_live_query_complete_metric.py](../computations/geometry_20261115_current_C_ten_live_query_complete_metric.py) | `77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892` |
-| 同C按需query | [geometry_20261115_same_job_C_live_query_provider.py](../computations/geometry_20261115_same_job_C_live_query_provider.py) | `07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9` |
-| 固定盒metric原依赖 | [geometry_20261115_current_C_ten_complete_relative_metric.py](../computations/geometry_20261115_current_C_ten_complete_relative_metric.py) | `28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590` |
-| 完整块reach | [geometry_20261116_current_C_ten_complete_block_reach_cover.py](../computations/geometry_20261116_current_C_ten_complete_block_reach_cover.py) | `e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad` |
-| 逐叶reach原依赖 | [geometry_20261115_current_C_ten_complete_reach_cover.py](../computations/geometry_20261115_current_C_ten_complete_reach_cover.py) | `3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834` |
-| 独立原held/δE | [geometry_20261115_current_C_ten_held_and_rigidity_inputs.py](../computations/geometry_20261115_current_C_ten_held_and_rigidity_inputs.py) | `c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2` |
+|完整径向|[geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs)|`5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568`|
+|原cuff atlas|[geometry_20261115_current_C_original_cuff_target_atlas.py](../computations/geometry_20261115_current_C_original_cuff_target_atlas.py)|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
+|shared field|[geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py)|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`|
+|完整live metric|[geometry_20261115_current_C_ten_live_query_complete_metric.py](../computations/geometry_20261115_current_C_ten_live_query_complete_metric.py)|`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`|
+|同C按需query|[geometry_20261115_same_job_C_live_query_provider.py](../computations/geometry_20261115_same_job_C_live_query_provider.py)|`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`|
+|固定盒metric原依赖|[geometry_20261115_current_C_ten_complete_relative_metric.py](../computations/geometry_20261115_current_C_ten_complete_relative_metric.py)|`28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590`|
+|完整块reach|[geometry_20261116_current_C_ten_complete_block_reach_cover.py](../computations/geometry_20261116_current_C_ten_complete_block_reach_cover.py)|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`|
+|逐叶reach原依赖|[geometry_20261115_current_C_ten_complete_reach_cover.py](../computations/geometry_20261115_current_C_ten_complete_reach_cover.py)|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`|
+|独立原held/δE|[geometry_20261115_current_C_ten_held_and_rigidity_inputs.py](../computations/geometry_20261115_current_C_ten_held_and_rigidity_inputs.py)|`c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`|
 
 ### 13.4 实际变更与可复核范围
 

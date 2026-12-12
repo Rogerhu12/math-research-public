@@ -8,23 +8,23 @@
 
 新Python、MJS和request在本题computations；workflow在仓库根.github/workflows。本文在notes。旧152的全部原文件、请求、run和科学结果保持其原身份。
 
-| 新文件 | 字节 | SHA-256 | Git blob |
+|新文件|字节|SHA-256|Git blob|
 |---|---:|---|---|
-| geometry_20261115_native_operator_qualified_v2_final128_same_job.py | 41364 | `024a3c67ada93c908d86c68c4ba0326270d81d314a9c154439f5fc42266b8d2d` | `3f76106aa1c7e16b00cb03376474371cce914d10` |
-| geometry_20261115_native_operator_qualified_v2_final128_bridge.mjs | 17228 | `f68e51d1d95aa0ccb0bd9b56e759fa5b20c36f03643f35292af6add633e0b9b5` | `17c86b3057d57a7e0d5ea554968142eb780c3b9c` |
-| public-native-operator-qualified-v2-final128-request.json | 37592 | `cfa6fe343d227a98a3a755263ea7302ad7f3437f71adc82effd5a639d88ee697` | `2f1405da4493093158892bc3344ec6ea5c1df246` |
-| visible-larger-public-native-operator-qualified-v2-final128.yml | 28811 | `f2af3e84ec060aa0117d21d12842b20cd88d20735e9560fb140a70cfe4446b7d` | `a37e1a7cd724142981ebb6e15091f99acfcda788` |
+|geometry_20261115_native_operator_qualified_v2_final128_same_job.py|41364|`024a3c67ada93c908d86c68c4ba0326270d81d314a9c154439f5fc42266b8d2d`|`3f76106aa1c7e16b00cb03376474371cce914d10`|
+|geometry_20261115_native_operator_qualified_v2_final128_bridge.mjs|17228|`f68e51d1d95aa0ccb0bd9b56e759fa5b20c36f03643f35292af6add633e0b9b5`|`17c86b3057d57a7e0d5ea554968142eb780c3b9c`|
+|public-native-operator-qualified-v2-final128-request.json|37592|`cfa6fe343d227a98a3a755263ea7302ad7f3437f71adc82effd5a639d88ee697`|`2f1405da4493093158892bc3344ec6ea5c1df246`|
+|visible-larger-public-native-operator-qualified-v2-final128.yml|28811|`f2af3e84ec060aa0117d21d12842b20cd88d20735e9560fb140a70cfe4446b7d`|`a37e1a7cd724142981ebb6e15091f99acfcda788`|
 
 共用geometry_20261115_native128_qualified_json_components_v2.py已随161提交ce2b12c0f391a008343866ed9fe649f44d91ed28发布：17484字节，SHA-256 `5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`，Git blob `1662a4021ee399881e7e05e01e1468ed69f65b07`。160独立消费它，不要求161先成功；其strict-field分支在160不执行。
 
 原四件逐字取自实际152触发提交0bee3ef1e3587c2a530d98f5657f12e16179b489：
 
-| 原文件 | 字节 | SHA-256 |
+|原文件|字节|SHA-256|
 |---|---:|---|
-| geometry_20261115_native_operator_qualified_final128_same_job.py | 41293 | `7c6b02680f4159e4666bf5111438b9fcaaf043b4994cd258bad43a2ab397c4f6` |
-| geometry_20261115_native_operator_qualified_final128_bridge.mjs | 17193 | `0ccbc8241740b830b3eed0ba2b0e257a21ce93922848c88ad5b500ac5e5e9258` |
-| public-native-operator-qualified-final128-request.json | 34173 | `9b69f49733d53c23395871a9311e4d0eedea58a221f30cb9fe10de58cac51cd8` |
-| visible-larger-public-native-operator-qualified-final128.yml | 28467 | `7cc94e0b66f432a54ae8626ae7a22da0282b39dfe6b33a551a5558ac8a36df7f` |
+|geometry_20261115_native_operator_qualified_final128_same_job.py|41293|`7c6b02680f4159e4666bf5111438b9fcaaf043b4994cd258bad43a2ab397c4f6`|
+|geometry_20261115_native_operator_qualified_final128_bridge.mjs|17193|`0ccbc8241740b830b3eed0ba2b0e257a21ce93922848c88ad5b500ac5e5e9258`|
+|public-native-operator-qualified-final128-request.json|34173|`9b69f49733d53c23395871a9311e4d0eedea58a221f30cb9fe10de58cac51cd8`|
+|visible-larger-public-native-operator-qualified-final128.yml|28467|`7cc94e0b66f432a54ae8626ae7a22da0282b39dfe6b33a551a5558ac8a36df7f`|
 
 原source_sha256的55个键和每一个原值全部保留；新增本次runtime、bridge及共用v2三项，总58。workflow的完整58名称集合与request一致。原52/47更早来源声明仍保留，独立新源相对原52的计数由3变6，不把旧shim/runtime当成新执行别名。原78-source公开历史恢复与实际79件slope-adapter消费范围依原152保持。
 
@@ -34,12 +34,12 @@
 
 v2从SHA固定的原始未资格化C++文本生成RUNNER_TEMP副本。每个quoted(替换成一个ASCII空格后接::quoted(；这个前导空格把条件冒号与作用域token分开。只在stage两个原使用点明确写operator_trace128::BatchStats。所有数值表达式、根分支、原F/独立C、Gram形成、因子/回代、统计类定义/基类和physical使用的shared统计类型不变。
 
-| 160实际可能编译的原件 | quoted次数 | v2副本字节 / 完整SHA-256 |
+|160实际可能编译的原件|quoted次数|v2副本字节 / 完整SHA-256|
 |---|---:|---|
-| geometry_20261115_native_operator_trace128.hpp | 12 | 24653 / `4610e1e851a1f3b51f829355f08ef4555d1dc212b61f193db2edce5bb2a13435` |
-| geometry_20261115_native_operator_stage128.cpp | 9 | 10747 / `2f45f84a462e0ee9f9613344994ca3117ffac0bab664c141b24e02b44ea753f8` |
-| geometry_20261115_native_boundary128.cpp | 4 | 12505 / `37f6aab4604d6c39069486527eacda8c599c69ab496dadbbc74e92175fcd17ff` |
-| geometry_20261115_native_physical_final128.cpp | 49 | 18202 / `ecf14bf4d5cfd7a9f7796d0fa513822a05ca6cdc5a3ecc291859cff58a91b265` |
+|geometry_20261115_native_operator_trace128.hpp|12|24653 / `4610e1e851a1f3b51f829355f08ef4555d1dc212b61f193db2edce5bb2a13435`|
+|geometry_20261115_native_operator_stage128.cpp|9|10747 / `2f45f84a462e0ee9f9613344994ca3117ffac0bab664c141b24e02b44ea753f8`|
+|geometry_20261115_native_boundary128.cpp|4|12505 / `37f6aab4604d6c39069486527eacda8c599c69ab496dadbbc74e92175fcd17ff`|
+|geometry_20261115_native_physical_final128.cpp|49|18202 / `ecf14bf4d5cfd7a9f7796d0fa513822a05ca6cdc5a3ecc291859cff58a91b265`|
 
 stage只改std::vector<BatchStats> stats(p.depth)和size_t done=0;BatchStats total的两个声明。v2另声明exporter四处统计资格化供161消费；160不因此请求strict exporter/证书。每件临时源保准确计数、全逆变换等于原字节和声明的完整新SHA；原g++ flags、-O3、OpenMP、舍入选项及-lquadmath不变。
 
@@ -70,18 +70,18 @@ stage科学schema仍native-persistent128-shared-angular-contracted-trace-stage-m
 
 ## 5. 真实预算、依赖和终止
 
-| 范围 | 原预算/预留 |
+|范围|原预算/预留|
 |---|---:|
-| 从fresh64源/J/R273之前起的science绝对deadline | 19200秒 |
-| 全局读回与cleanup预留 | 120秒 |
-| owner请求上限，含fresh replay | 6000秒 |
-| owner内fresh replay预留 | 1200秒 |
-| stages / boundary / endpoint / audit科学cap | 8000 / 600 / 600 / 1800秒 |
-| 对应组件overhead allocation | 345 / 720 / 345 / 345秒 |
-| 单次compile cap | 300秒 |
-| science step / compute job | 330 / 350分钟 |
-| report job | 5分钟 |
-| 原规则同步周期 | 2700秒 |
+|从fresh64源/J/R273之前起的science绝对deadline|19200秒|
+|全局读回与cleanup预留|120秒|
+|owner请求上限，含fresh replay|6000秒|
+|owner内fresh replay预留|1200秒|
+|stages / boundary / endpoint / audit科学cap|8000 / 600 / 600 / 1800秒|
+|对应组件overhead allocation|345 / 720 / 345 / 345秒|
+|单次compile cap|300秒|
+|science step / compute job|330 / 350分钟|
+|report job|5分钟|
+|原规则同步周期|2700秒|
 
 所有阶段用同一Python monotonic_ns绝对deadline的实际剩余时间；Node通过Python预算reader取值，不混用时钟起点。fresh64、J、R273、packet、binding、编译和读回都计入同一期限；编译开销allocation不保证科学全列完成。dependent组件不在缺输入时启动，audit预留和原cleanup grace保留。所有child留在原规则进程组，终止只匹配本请求PID/starttime后代。
 

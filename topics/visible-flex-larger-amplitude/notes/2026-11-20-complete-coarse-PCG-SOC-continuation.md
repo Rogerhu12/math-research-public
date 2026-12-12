@@ -10,21 +10,21 @@
 
 ## 1. 冻结依赖和两份新增源
 
-| 角色 | 文件 | SHA256 |
+|角色|文件|SHA256|
 |---|---|---|
-| 新完整复合 driver 派生及未来父绑定 | [derive_full_phi_coarse_pcg_soc.py](../scripts/resume_20261120/derive_full_phi_coarse_pcg_soc.py) | `40e8c42b8c66424d06ff08af8dff8d1505eff2b4f48ba905c9ae405000d2357e` |
-| 新实际父复合续算入口 | [launch_full_phi_coarse_pcg_soc.py](../scripts/resume_20261120/launch_full_phi_coarse_pcg_soc.py) | `3f1516c0997cc0bd2eeafbe1f9b9e1646380904ac2c055440c6e668129383e36` |
-| 原完整 driver | `fullclosed_gauss_inequality_qp.py` | `5ef7e26834b55d97d2c2dfc2d82f0113b2e072b2f46d3d54f04978177ce0629a` |
-| R671 完整 driver | `fullclosed_gauss_exact_tail_inequality_qp.py` | `b1b0725acffde7958d9a4ad245057ea243d4319bde15bd9a7778ade3b0f844e8` |
-| 精确 binary 位置派生 | `launch_fixed_g_refinement_qp.py` | `100e57c66e1f5b592fe22570c6c7894a6ab75e082b714edfff42514098d5c622` |
-| 已刊独立 SOC 派生 | `derive_full_phi_parent_row_soc.py` | `805823e49970246bf532b65a0caefd88244b414ee52f8f555ff28b745d2fd30a` |
-| 已刊 SOC 数值 helper | `full_phi_parent_row_soc.py` | `5bc50d6b18223685da8ea355d179191234ad83b5e92fd6313f4070b7e02127c7` |
-| 已刊独立 SOC 续算入口 | `launch_full_phi_parent_row_soc.py` | `9b7d50fd7d1a0332fc493f848688b792dff39fd2a1af4914349d048abe080d0a` |
-| 当前粗空间 PCG 源增强器 | `augment_full_phi_coarse_pcg.py` | `f96cb48933d1356b97b5a687d25cc05cd33188b08c14cd0b439f170b027fce18` |
-| 原增广坐标的粗空间 frame | `full_phi_coarse_frame.py` | `324513a115a61800e105f340bd070eb50931bbe16dd66d3a8643bfe11298f2da` |
-| 当前完整谱 Hessian 的粗矩 | `full_phi_coarse_moments.py` | `da083ae9b20674a29121c25d5b57ef867fba442559a50791b7fc0b43d4db5719` |
-| 固定 SPD 的活动集 PCG v4 | `fullspace_feasible_active_pcg_v4.py` | `dd59510599334843cf79159cafe5d2548818ab8b7fdf6813f164ee811247ad3b` |
-| 显式 None 的原 v3 后备 | `fullspace_feasible_active_cg_v3.py` | `fb4ec6b81bcabfd1760178f3cad5f5eea7f7b0708c4c5cf11147ca0d52cc4bb4` |
+|新完整复合 driver 派生及未来父绑定|[derive_full_phi_coarse_pcg_soc.py](../scripts/resume_20261120/derive_full_phi_coarse_pcg_soc.py)|`40e8c42b8c66424d06ff08af8dff8d1505eff2b4f48ba905c9ae405000d2357e`|
+|新实际父复合续算入口|[launch_full_phi_coarse_pcg_soc.py](../scripts/resume_20261120/launch_full_phi_coarse_pcg_soc.py)|`3f1516c0997cc0bd2eeafbe1f9b9e1646380904ac2c055440c6e668129383e36`|
+|原完整 driver|`fullclosed_gauss_inequality_qp.py`|`5ef7e26834b55d97d2c2dfc2d82f0113b2e072b2f46d3d54f04978177ce0629a`|
+|R671 完整 driver|`fullclosed_gauss_exact_tail_inequality_qp.py`|`b1b0725acffde7958d9a4ad245057ea243d4319bde15bd9a7778ade3b0f844e8`|
+|精确 binary 位置派生|`launch_fixed_g_refinement_qp.py`|`100e57c66e1f5b592fe22570c6c7894a6ab75e082b714edfff42514098d5c622`|
+|已刊独立 SOC 派生|`derive_full_phi_parent_row_soc.py`|`805823e49970246bf532b65a0caefd88244b414ee52f8f555ff28b745d2fd30a`|
+|已刊 SOC 数值 helper|`full_phi_parent_row_soc.py`|`5bc50d6b18223685da8ea355d179191234ad83b5e92fd6313f4070b7e02127c7`|
+|已刊独立 SOC 续算入口|`launch_full_phi_parent_row_soc.py`|`9b7d50fd7d1a0332fc493f848688b792dff39fd2a1af4914349d048abe080d0a`|
+|当前粗空间 PCG 源增强器|`augment_full_phi_coarse_pcg.py`|`f96cb48933d1356b97b5a687d25cc05cd33188b08c14cd0b439f170b027fce18`|
+|原增广坐标的粗空间 frame|`full_phi_coarse_frame.py`|`324513a115a61800e105f340bd070eb50931bbe16dd66d3a8643bfe11298f2da`|
+|当前完整谱 Hessian 的粗矩|`full_phi_coarse_moments.py`|`da083ae9b20674a29121c25d5b57ef867fba442559a50791b7fc0b43d4db5719`|
+|固定 SPD 的活动集 PCG v4|`fullspace_feasible_active_pcg_v4.py`|`dd59510599334843cf79159cafe5d2548818ab8b7fdf6813f164ee811247ad3b`|
+|显式 None 的原 v3 后备|`fullspace_feasible_active_cg_v3.py`|`fb4ec6b81bcabfd1760178f3cad5f5eea7f7b0708c4c5cf11147ca0d52cc4bb4`|
 
 以上文件的公开目录统一为 `scripts/resume_20261120/`。本次没有修改任何上述已刊冻结源。新增 deriver 为 11,710 bytes；新增 launcher 为 12,055 bytes；两者仅使用 Python 标准库进行源码准备、元数据读取和子进程组织。
 

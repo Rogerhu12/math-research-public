@@ -41,12 +41,12 @@ The input polar traces come from run 48711041092, job 149734123102, at $y=2$ for
 
 Each stage uses independent doubled angular and radial checks. The fit grids are $(27,48),(39,72),(53,96)$ with 12, 17, 19 iterations. The independent check integrates the angular and translational pose velocities, reconstructs positions at uniform material angles, differentiates in angle by FFT and uses a cubic meridional derivative of the positions. At the final grid the resulting whole-strip maxima are:
 
-| Input | $t$ | $yy$ | $yq$ | $qq$ | Smallest area ratio |
+|Input|$t$|$yy$|$yq$|$qq$|Smallest area ratio|
 |---|---:|---:|---:|---:|---:|
-| middle pose only | .5 | .111092 | .088613 | .000011248 | .94422 |
-| middle with shape | .5 | .178686 | .079253 | .000010912 | .90608 |
-| early with shape | .25 | .270574 | .147682 | .000001085 | .85456 |
-| late with shape | .75 | .273756 | .147940 | .000000991 | .85225 |
+|middle pose only|.5|.111092|.088613|.000011248|.94422|
+|middle with shape|.5|.178686|.079253|.000010912|.90608|
+|early with shape|.25|.270574|.147682|.000001085|.85456|
+|late with shape|.75|.273756|.147940|.000000991|.85225|
 
 For example the late word's independent angular-row maxima were $7.692\,10^{-6}$, $2.063\,10^{-6}$ and $9.909\,10^{-7}$. Its other rows exceed .14 even on the final grid. The analytic angular-speed identity applies to the continuously normalized construction; interpolation and Cartesian differentiation enter these sampled returns. At the final grids the local analytic Jacobian differed from a centered directional finite difference by less than $2\,10^{-9}$ in all four cases. The mixed-row reduction and finite direction variations are insufficient here for an accurate physical annulus in the same entire metric.
 
@@ -54,9 +54,9 @@ For example the late word's independent angular-row maxima were $7.692\,10^{-6}$
 
 Use [latitude_pose_arclength.py](../scripts/r1779/latitude_pose_arclength.py) with Python 3.12, NumPy 2.2.6, SciPy 1.15.3, single-thread BLAS and `ARC_POSE` as below. It imports the R1739, R1747, R1763 and R1775 producers. The `WORLD_CAP`, `JOIN_SEED` and `CAP_ARCHIVE` directories hold, respectively, the completed case 2 Cartesian disk, the R1775 linear-middle fit, and the original case 2 polar-height disk used exclusively to register the earlier middle pose. These original inputs are byte-checked by the producers. Each NPZ contains all three sets of fitted coefficients and reconstructed positions. Run 48712351901 completed all four words.
 
-| Word | Job | JSON bytes | JSON SHA-256 | NPZ bytes | NPZ SHA-256 |
+|Word|Job|JSON bytes|JSON SHA-256|NPZ bytes|NPZ SHA-256|
 |---|---:|---:|---|---:|---|
-| late_shape | 149738523186 | 5242 | `e2ede91bfcf6bcd1e5d671ae0a448e28d41e425fc04a0386e308bd8494e2bdc9` | 834676 | `f213521c55b9c85e66d3457c9bf2a40c35d9d2d6c14594edf3f96e3d8ff5fc4f` |
-| middle_shape | 149738523640 | 5292 | `bfc808969015f6c9299f0009064b1ce259deb446ecd8c1a116978b3b096c529b` | 820461 | `17b50128d5b58374d5a62a50fc3af3968b35ea87b8616416401b98d37a551b92` |
-| middle_pose | 149738523663 | 4974 | `afde7b2c9b3ebf2c3f66154fffd8a528c19d2e13c3b9cabbd6710d0de8977cd0` | 812769 | `92df85daf702431dd6256093e1abb7fdde1d86dd8b37b68b9f0408e5d9b5d9d4` |
-| early_shape | 149738523735 | 5249 | `bcf8fa493cb6c9b0311967c998d3711d0167ec3f1b1c699aa7cc3d165d073eb6` | 834037 | `894ad3b35236d74f13841c06a69948c7b03b3790d0f03b2610f2ff59cf303ae7` |
+|late_shape|149738523186|5242|`e2ede91bfcf6bcd1e5d671ae0a448e28d41e425fc04a0386e308bd8494e2bdc9`|834676|`f213521c55b9c85e66d3457c9bf2a40c35d9d2d6c14594edf3f96e3d8ff5fc4f`|
+|middle_shape|149738523640|5292|`bfc808969015f6c9299f0009064b1ce259deb446ecd8c1a116978b3b096c529b`|820461|`17b50128d5b58374d5a62a50fc3af3968b35ea87b8616416401b98d37a551b92`|
+|middle_pose|149738523663|4974|`afde7b2c9b3ebf2c3f66154fffd8a528c19d2e13c3b9cabbd6710d0de8977cd0`|812769|`92df85daf702431dd6256093e1abb7fdde1d86dd8b37b68b9f0408e5d9b5d9d4`|
+|early_shape|149738523735|5249|`bcf8fa493cb6c9b0311967c998d3711d0167ec3f1b1c699aa7cc3d165d073eb6`|834037|`894ad3b35236d74f13841c06a69948c7b03b3790d0f03b2610f2ff59cf303ae7`|

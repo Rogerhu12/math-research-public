@@ -10,10 +10,10 @@
 
 |文件|bytes|SHA-256|
 |---|---:|---|
-| `computations/geometry_20261115_stored_C_finite_head_riccati.py` | 84732 | `34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124` |
-| `computations/root_20261115_riccati_head_scalar_readout.py` | 28810 | `13cf5b44d3da7d8aa9fdf48a1bb735e450c30e6c6db4f7d038a183e1ba56e88f` |
-| `computations/public-stored-C-riccati-head-request.json` | 25668 | `1c77c60028ec7bfc3798ff8ceb301f013c10b575ee3c42d055b2c3f209c36b58` |
-| `.github/workflows/visible-larger-public-stored-C-riccati-head.yml` | 76744 | `ef3cd2593e219e8be42977fdc14ab50da9d6d2d1ccae9e9a71a53b5d0c332c4c` |
+|`computations/geometry_20261115_stored_C_finite_head_riccati.py`|84732|`34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124`|
+|`computations/root_20261115_riccati_head_scalar_readout.py`|28810|`13cf5b44d3da7d8aa9fdf48a1bb735e450c30e6c6db4f7d038a183e1ba56e88f`|
+|`computations/public-stored-C-riccati-head-request.json`|25668|`1c77c60028ec7bfc3798ff8ceb301f013c10b575ee3c42d055b2c3f209c36b58`|
+|`.github/workflows/visible-larger-public-stored-C-riccati-head.yml`|76744|`ef3cd2593e219e8be42977fdc14ab50da9d6d2d1ccae9e9a71a53b5d0c332c4c`|
 
 完整包含、闭时段存在、变图、幅度和 cut 责任见 [R375](../results/R375-continuous-C-two-chart-Riccati-comparison-and-cut-cover.md)，22,953 B / `c05a22becdc752bb87b7152761ae6b8ef02b30084bd09de62c7b305701609fec`，已发表 commit `58bbcda6c3af3a0e9afa7e8cbeedcd0873996f13`。原 R286、R297、R306、R312、R324、R347 均在当前 request 与 workflow 中逐 SHA 保留；并未把原科学源改写为新 schema。
 
@@ -27,23 +27,23 @@
 
 |源文件|SHA-256|
 |---|---|
-| `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| `geometry_20261115_stored_continuous_E_cover_v2.py` | `004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea` |
-| `geometry_20261115_stored_continuous_E_cover.py` | `9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed` |
-| `tail_frozen_geometry.mjs` | `db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3` |
-| `strong_frozen_calibration_factory.mjs` | `77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247` |
-| `closure_bounded_point_cache.mjs` | `35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043` |
-| `exact_20261114_closed_background.mjs` | `be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b` |
-| `exact_20261114_public_resume.py` | `11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5` |
-| `source-dependencies.json` | `7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941` |
-| `root_20261114_current576_rules_runner.py` | `3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde` |
-| `geometry_20261115_stored_C_v3_cut_twojet_readout.py` | `1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed` |
-| `geometry_20261115_stored_continuous_C_far_graph.py` | `fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a` |
-| `geometry_20261115_stored_C_finite_head_flux.py` | `4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d` |
-| `geometry_20261115_stored_C_finite_head_projective.py` | `5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216` |
-| `root_20261115_current_C_native_scalar_readout.py` | `2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff` |
-| `geometry_20261115_stored_C_finite_head_riccati.py` | `34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124` |
-| `root_20261115_riccati_head_scalar_readout.py` | `13cf5b44d3da7d8aa9fdf48a1bb735e450c30e6c6db4f7d038a183e1ba56e88f` |
+|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
+|`geometry_20261115_stored_continuous_E_cover_v2.py`|`004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea`|
+|`geometry_20261115_stored_continuous_E_cover.py`|`9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed`|
+|`tail_frozen_geometry.mjs`|`db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3`|
+|`strong_frozen_calibration_factory.mjs`|`77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247`|
+|`closure_bounded_point_cache.mjs`|`35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043`|
+|`exact_20261114_closed_background.mjs`|`be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b`|
+|`exact_20261114_public_resume.py`|`11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5`|
+|`source-dependencies.json`|`7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941`|
+|`root_20261114_current576_rules_runner.py`|`3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde`|
+|`geometry_20261115_stored_C_v3_cut_twojet_readout.py`|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`|
+|`geometry_20261115_stored_continuous_C_far_graph.py`|`fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a`|
+|`geometry_20261115_stored_C_finite_head_flux.py`|`4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d`|
+|`geometry_20261115_stored_C_finite_head_projective.py`|`5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216`|
+|`root_20261115_current_C_native_scalar_readout.py`|`2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff`|
+|`geometry_20261115_stored_C_finite_head_riccati.py`|`34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124`|
+|`root_20261115_riccati_head_scalar_readout.py`|`13cf5b44d3da7d8aa9fdf48a1bb735e450c30e6c6db4f7d038a183e1ba56e88f`|
 
 保留的 `root_20261115_current_C_native_scalar_readout.py` 只作为已冻结来源身份，本新 reader 不 import 它，也不调用旧 multipart 输出。完整新 reader 只使用 Python 标准库。
 
@@ -53,9 +53,9 @@
 
 |原件角色|runtime basename|bytes|SHA-256|
 |---|---|---:|---|
-| config | `tail-config.json` | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
-| calibration_ledger | `ledger-ready.json` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| stored_reference | `stored-ready.json` | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
+|config|`tail-config.json`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+|calibration_ledger|`ledger-ready.json`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
+|stored_reference|`stored-ready.json`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
 
 原查询文件 `original-stored-continuous-E144-queries.json` 为 1,303 B / `4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59`。第一个查询仍是 config 实际 binary64 `rCut` 对应的准确 dyadic 点；第二个仍为原 natural whole domain。没有用名义 radius 重归一 cut，也没有从区间中随意选一个 radius 替换真实输入。
 
@@ -188,13 +188,13 @@ full-cut 与168/169所需的指定物理 far 单位取向行是不同目标。�
 
 |原 ledger 名|数学/运行责任|新 reader 返回范围|
 |---|---|---|
-| `coefficient_boxes` | 原整闭面板几何与系数包围 | 完整流 SHA/bytes/行数，未逐值独核 |
-| `accepted_panels` | 准备的完整 panel/barrier/状态记录 | 完整流 SHA/bytes/行数；prepared 不自动是 paid |
-| `projective_panel_commits` | 原事务最终落定的 spans、state/factor chain | 完整流 SHA/bytes/行数及明确 commit 语义 |
-| `cut_tube_contributions` | 逐候选整管、商、行族和原 leaf index | Actions 逐行解析；必要整数范围/计数/身份，不搬全候选矩阵 |
-| `cut_leaf_coverage` | 全闭 cut 每叶的已覆盖区间与未付 | Actions 逐行解析；完整必要覆盖/未付范围 |
-| `complete112_mode_status_and_columns` | 全112实际 started/complete、末状态、DN/partial、error | 全112紧凑原字段，完整 DN dyadic endpoints |
-| `complete_unpaid_scope` | 当前 stack、未访 source suffix、未启动模态、失败事务 | 必要原 stack/suffix/未付原文范围完整 |
+|`coefficient_boxes`|原整闭面板几何与系数包围|完整流 SHA/bytes/行数，未逐值独核|
+|`accepted_panels`|准备的完整 panel/barrier/状态记录|完整流 SHA/bytes/行数；prepared 不自动是 paid|
+|`projective_panel_commits`|原事务最终落定的 spans、state/factor chain|完整流 SHA/bytes/行数及明确 commit 语义|
+|`cut_tube_contributions`|逐候选整管、商、行族和原 leaf index|Actions 逐行解析；必要整数范围/计数/身份，不搬全候选矩阵|
+|`cut_leaf_coverage`|全闭 cut 每叶的已覆盖区间与未付|Actions 逐行解析；完整必要覆盖/未付范围|
+|`complete112_mode_status_and_columns`|全112实际 started/complete、末状态、DN/partial、error|全112紧凑原字段，完整 DN dyadic endpoints|
+|`complete_unpaid_scope`|当前 stack、未访 source suffix、未启动模态、失败事务|必要原 stack/suffix/未付原文范围完整|
 
 原 writer 先 prepare coefficient/panel/cut 等记录，再提交 state 与 commit。只有 commit span 中的 prepared 行才是 paid prefix。若 I/O 或算术异常发生在 prepare 后，保原 transaction 未提交身份；新 reader 不把 prepared 行数当已接受 panel 数。
 

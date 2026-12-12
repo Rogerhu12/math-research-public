@@ -126,11 +126,11 @@ helper 从正常模型完成后的原斜率判别开始，整个20档实回溯�
 |项目|本次值/责任|
 |---|---|
 |科学 child|最多1个，每个原8方向|
-| 外回溯 | 每方向20档，原 $2^{-j}$ 顺序 |
+|外回溯|每方向20档，原 $2^{-j}$ 顺序|
 |normal|每外候选12次，每次20档|
-| normal 目标 | 原绝对 $10^{-8}$，不是外门 |
-| 原 full3 candidate 阈值 | $10^{-8}$，不替原 BVP 接受 |
-| 初半径 | 实际142末值 `1.9073486328125e-7` |
+|normal 目标|原绝对 $10^{-8}$，不是外门|
+|原 full3 candidate 阈值|$10^{-8}$，不替原 BVP 接受|
+|初半径|实际142末值 `1.9073486328125e-7`|
 |原外层新增complex上界|8×(9基底+1实际方向)=80|
 |本次normal新增complex上界|8×20×12×2=3840|
 |原fresh normal9J上界|1920次，原J自身complex调用不计入新增2P计数|
@@ -148,10 +148,10 @@ probe失败可能只完成第一列；实际调用数和未返回记录照实保
 
 |输入|bytes|SHA256|
 |---|---:|---|
-| accepted | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| prepared | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| tail_anchor | 6815 | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| tail_config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|tail_anchor|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|tail_config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 按原 workflow 从历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 精确取回到本请求 RUNNER_TEMP 并核原size/SHA，原78源恢复也保留。不向当前main、Release或新artifact保存这些可重算数据。
 
@@ -196,13 +196,13 @@ wrapper再调用新producer的原四输入、显式recipe及其SHA、实际半�
 
 |role|文件|bytes|SHA256|
 |---|---|---:|---|
-| helper | `geometry_20261115_nine_control_direct_normal_full_merit_candidate.py` | 24043 | `485e5fd8b71bce6365084cca518a2b42e2e58d302933bd868c38995b59ad6a55` |
-| producer | `geometry_20261115_small_core_nine_control_direct_normal_response_recipe.py` | 51746 | `c717bafb95854bef7b60048a8194b9949a30fbff29bc5e1eee8a0dbb25cf233b` |
-| reader | `root_20261115_small_core_nine_control_direct_normal_response_scalar_readout.py` | 33912 | `60b9fa8ba6b071f367ea89efb23add861a473957d26dce8476feda7841f9e95c` |
-| wrapper | `geometry_20261115_nine_control_direct_normal_response_temporary_batch.py` | 59280 | `0824c5830d310eaf11d68567c535fa5d9b0c5f093466e3dc79bfabc1b82464a0` |
-| recipe | `actual142-final-nine-control-direct-normal-response-recipe.json` | 2455 | `63e9ccc0e45c3b3e5a3c5f4a5cad1aa3ed6ddc682e3c98ca2155a80eb4665ebe` |
-| request | `public-nine-control-direct-normal-response-request.json` | 58056 | `80f2fa09dd1e4a853d652d86754fe74394c1f5344c57325a127d38ff0f2d3ae0` |
-| workflow | `visible-larger-public-nine-control-direct-normal-response.yml` | 23724 | `8e01c9d238d77df3b263be66d4e10ef2eb9ae326a5796acbbf1f6717d4736bb9` |
+|helper|`geometry_20261115_nine_control_direct_normal_full_merit_candidate.py`|24043|`485e5fd8b71bce6365084cca518a2b42e2e58d302933bd868c38995b59ad6a55`|
+|producer|`geometry_20261115_small_core_nine_control_direct_normal_response_recipe.py`|51746|`c717bafb95854bef7b60048a8194b9949a30fbff29bc5e1eee8a0dbb25cf233b`|
+|reader|`root_20261115_small_core_nine_control_direct_normal_response_scalar_readout.py`|33912|`60b9fa8ba6b071f367ea89efb23add861a473957d26dce8476feda7841f9e95c`|
+|wrapper|`geometry_20261115_nine_control_direct_normal_response_temporary_batch.py`|59280|`0824c5830d310eaf11d68567c535fa5d9b0c5f093466e3dc79bfabc1b82464a0`|
+|recipe|`actual142-final-nine-control-direct-normal-response-recipe.json`|2455|`63e9ccc0e45c3b3e5a3c5f4a5cad1aa3ed6ddc682e3c98ca2155a80eb4665ebe`|
+|request|`public-nine-control-direct-normal-response-request.json`|58056|`80f2fa09dd1e4a853d652d86754fe74394c1f5344c57325a127d38ff0f2d3ae0`|
+|workflow|`visible-larger-public-nine-control-direct-normal-response.yml`|23724|`8e01c9d238d77df3b263be66d4e10ef2eb9ae326a5796acbbf1f6717d4736bb9`|
 
 四源及三接线均只创建无ref的公开Git blob作文本保全，由主控统一发布；这里没有更新branch、commit、PR或触发Actions。旧来源无修改。
 
@@ -210,12 +210,12 @@ wrapper再调用新producer的原四输入、显式recipe及其SHA、实际半�
 
 |差异|bytes|SHA256|未引用Git blob|
 |---|---:|---|---|
-| helper | 9322 | `aa726b9093e73536e8dc795e3309b6003e0225a859a90ae46e88e8ec31e0fe39` | `f296d8f5f91b6b915a8498fc410548a54ab5ad9f` |
-| producer | 14850 | `85e2cf1d1df2d04ce82d4389d47e70f9b842f45ee57df54fff569e058d25d661` | `dc8dc85901895022a013baf0b739531331dd9365` |
-| reader | 9983 | `796b0a2e2712c1a8fa4ffb5e49547d603a2a6dfede202b042e08dfea98bb4765` | `dad57f9f62b49474cf95a126e97bf061cb4b9080` |
-| wrapper | 14212 | `a7e786401b07062eae6842ed7f57e3127469db146de4cfb28114d8bf5e830f4d` | `26f977d2ed1f1202e25bd65ee161d2c70ac0332f` |
-| recipe | 2421 | `c41dbfc51ea5e1997f219ce2689a38e07e750ef8015ecd668a18f3074dd5f056` | `b9970f2e17fda67eb58ef2c0dd745d55aa5a3bfe` |
-| request | 46528 | `863ba5fb88c7cfdec6b6dca4ecf64817e500004cce3ad0a985650eaa3164ddfb` | `3de900b5e24016c29c67e37db3e663f7223dc2f5` |
-| workflow | 26910 | `ce022f291a2b8af7ffb78cd0a2352ef64a17844508d0d9db5a4f0a54938ef203` | `ca875613024f601a066ccce290400b0fab897d6c` |
+|helper|9322|`aa726b9093e73536e8dc795e3309b6003e0225a859a90ae46e88e8ec31e0fe39`|`f296d8f5f91b6b915a8498fc410548a54ab5ad9f`|
+|producer|14850|`85e2cf1d1df2d04ce82d4389d47e70f9b842f45ee57df54fff569e058d25d661`|`dc8dc85901895022a013baf0b739531331dd9365`|
+|reader|9983|`796b0a2e2712c1a8fa4ffb5e49547d603a2a6dfede202b042e08dfea98bb4765`|`dad57f9f62b49474cf95a126e97bf061cb4b9080`|
+|wrapper|14212|`a7e786401b07062eae6842ed7f57e3127469db146de4cfb28114d8bf5e830f4d`|`26f977d2ed1f1202e25bd65ee161d2c70ac0332f`|
+|recipe|2421|`c41dbfc51ea5e1997f219ce2689a38e07e750ef8015ecd668a18f3074dd5f056`|`b9970f2e17fda67eb58ef2c0dd745d55aa5a3bfe`|
+|request|46528|`863ba5fb88c7cfdec6b6dca4ecf64817e500004cce3ad0a985650eaa3164ddfb`|`3de900b5e24016c29c67e37db3e663f7223dc2f5`|
+|workflow|26910|`ce022f291a2b8af7ffb78cd0a2352ef64a17844508d0d9db5a4f0a54938ef203`|`ca875613024f601a066ccce290400b0fab897d6c`|
 
 源码检查仅包含原文本读取、逐项替换的逆恢复、原数值块字节比较、完整差异、JSON字段及来源闭包/哈希。终端失联期间未声称本地Python AST、Bash或数值测试已运行；已保留原Actions setup对全部源的AST/compile步骤。没有生成科学fixture，也没有以独立审计作为新科学门。

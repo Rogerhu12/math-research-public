@@ -10,11 +10,11 @@
 
 本文逐文本阅读的三个新运行源如下。SHA256 是完整文件字节的身份，不是某次数值执行的结果身份。
 
-| 文件 | 字节数 | SHA256 |
+|文件|字节数|SHA256|
 |---|---:|---|
-| `geometry_20261116_request207_owned_roles.py` | 17026 | `304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f` |
-| `geometry_20261116_request207_joint_refinement.py` | 44927 | `76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8` |
-| `root_20261116_request207_refinement_necessary.py` | 33942 | `7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24` |
+|`geometry_20261116_request207_owned_roles.py`|17026|`304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f`|
+|`geometry_20261116_request207_joint_refinement.py`|44927|`76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8`|
+|`root_20261116_request207_refinement_necessary.py`|33942|`7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24`|
 
 具体参数来自 `current-C-actual202-joint-refinement207-request.json`，21956 字节，SHA256 `c798f376a63d552c12ff56b51fba8f11ed46bba4d858ec95df2838cfe3575015`。工作流为 `visible-current-C-actual202-joint-refinement207.yml`，98422 字节，SHA256 `37f426a26c97f637fae74cdcf185fb3ef5fc5025114a7b852613f9417673627e`。
 
@@ -30,11 +30,11 @@
 
 预定父链是：
 
-| 层 | 直接真实父 | 本层改变 | 保持或重新承担 |
+|层|直接真实父|本层改变|保持或重新承担|
 |---|---|---|---|
-| $P_0$ | 本作业原 205 子流程 | 首个真正 frozen450 | 原全部 453→450 门及首次闭面定义 |
-| $P_1$ | $P_0$ 的实际 accepted checkpoint | R456 的径向网格、field/native 角、native steps、material 角、physical 角五个 factor 均为 2 | 同准确 C、完整十词、原完整 450 数学及所有原门；真正重求新场 |
-| $P_2$ | $P_1$ 的实际 accepted checkpoint | R457 目标 $M=128$；四个角/步 factor 均为 1 | 继承 $P_1$ 实际分辨率，完整变维深端/far/native/BVP，原全维门 |
+|$P_0$|本作业原 205 子流程|首个真正 frozen450|原全部 453→450 门及首次闭面定义|
+|$P_1$|$P_0$ 的实际 accepted checkpoint|R456 的径向网格、field/native 角、native steps、material 角、physical 角五个 factor 均为 2|同准确 C、完整十词、原完整 450 数学及所有原门；真正重求新场|
+|$P_2$|$P_1$ 的实际 accepted checkpoint|R457 目标 $M=128$；四个角/步 factor 均为 1|继承 $P_1$ 实际分辨率，完整变维深端/far/native/BVP，原全维门|
 
 **父链命题。** 若 $P_1$ 被登记，其父是本作业 $P_0$；若 $P_2$ 被登记，其父是已登记的 $P_1$，不是另一条从 $P_0$ 平行出发的模数轨道。
 
@@ -113,13 +113,13 @@ $$
 
 对 measurement 角色使用 $A_{\mathrm{meas}}(s)=\max\{0,D-s-30\}$。实际可用时间是声明 cap 与对应剩余量的较小者。900 秒只是给后段保留的资源策略，不保证这 900 秒足够完成测量，也不延长 $D$。
 
-| 角色 | 预设秒数上限 |
+|角色|预设秒数上限|
 |---|---:|
-| R456 sampling/configure；完整 450 | 900；7200 |
-| M 深端；sampling；完整 M BVP | 300；12000；7200 |
-| 每级 radial / atlas / shared / metric / reach | 600 / 120 / 300 / 600 / 600 |
-| 每级 witness；held | 120；300 |
-| 每级 R459 measurement；最后 compare | 300；120 |
+|R456 sampling/configure；完整 450|900；7200|
+|M 深端；sampling；完整 M BVP|300；12000；7200|
+|每级 radial / atlas / shared / metric / reach|600 / 120 / 300 / 600 / 600|
+|每级 witness；held|120；300|
+|每级 R459 measurement；最后 compare|300；120|
 
 这些数不能相加成为新总预算。M sampling 的 linear/point 分配还按真实剩余时钟及 deep 预留裁剪，内层 owner 继续执行原裁剪。`max_nodes=2400`、内存/空间界、精度和单元数也是显式资源合同，不是允许截掉本应存在的网格点后冒完整解。measurement 使用原明确精度、cover 上限与时间查询上限；资源未付范围须留在结果中。
 

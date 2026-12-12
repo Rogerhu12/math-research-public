@@ -41,12 +41,12 @@ $$
 
 |本次完整文件|bytes|SHA256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261126/r764_corrugated_pre_roll_and_movable_complete_caps.py | 4270 | `17f6462df8b5760a187c0ba4fe9271ea11b19998701af5dc08f8e3891a3bcf9e` | `9e0082c53f021ad637ebdb1b71a636d750af5c82` |
-| scripts/resume_20261126/solve_r764_corrugated_whole_sphere.py | 18757 | `09cb262a9103d3350a9f51d65410238c63b05df5b6349c11028f8cb403d35a36` | `24a5484e5e06afa09f265730fa6017dfafbd35ba` |
-| scripts/resume_20261126/run_r764_all_corrugated_whole_fits.py | 11299 | `7ff236a988af5931a373fac555248f53dfff3fb692b4529acc4befde017c8ed4` | `4ee10e7f10a75b158fd0342a7c75d4b842a0e5b2` |
-| .github/workflows/visible-larger-r764-corrugated-whole-physical-fits.yml | 3644 | `d23e3e397a969854d457f22a9ddb3b6c4d5db94f0426d4f9b1743879d076a153` | `254d703f2bfe511b8650ad4e7655a8679545edc6` |
-| results/R764-corrugated-pre-rolls-and-free-boundary-whole-caps.md | 21509 | `8e544c3a2b3e1b9a00a40704bcd5c67c6ae83fc1860467cf5726ba17adb2bfc7` | `d61220e7b5535bbe4be6c9b8db0e0e46d1119a36` |
-| computations/r762-r764-complete-public-source-and-launch-inventory.json | 4586 | `84a08bbea52551164d5a571979397701fe55378cdfce6832e5c2e8e76ad2d05b` | `143618052102614ab6298bbb7627e421d235cd7a` |
+|scripts/resume_20261126/r764_corrugated_pre_roll_and_movable_complete_caps.py|4270|`17f6462df8b5760a187c0ba4fe9271ea11b19998701af5dc08f8e3891a3bcf9e`|`9e0082c53f021ad637ebdb1b71a636d750af5c82`|
+|scripts/resume_20261126/solve_r764_corrugated_whole_sphere.py|18757|`09cb262a9103d3350a9f51d65410238c63b05df5b6349c11028f8cb403d35a36`|`24a5484e5e06afa09f265730fa6017dfafbd35ba`|
+|scripts/resume_20261126/run_r764_all_corrugated_whole_fits.py|11299|`7ff236a988af5931a373fac555248f53dfff3fb692b4529acc4befde017c8ed4`|`4ee10e7f10a75b158fd0342a7c75d4b842a0e5b2`|
+|.github/workflows/visible-larger-r764-corrugated-whole-physical-fits.yml|3644|`d23e3e397a969854d457f22a9ddb3b6c4d5db94f0426d4f9b1743879d076a153`|`254d703f2bfe511b8650ad4e7655a8679545edc6`|
+|results/R764-corrugated-pre-rolls-and-free-boundary-whole-caps.md|21509|`8e544c3a2b3e1b9a00a40704bcd5c67c6ae83fc1860467cf5726ba17adb2bfc7`|`d61220e7b5535bbe4be6c9b8db0e0e46d1119a36`|
+|computations/r762-r764-complete-public-source-and-launch-inventory.json|4586|`84a08bbea52551164d5a571979397701fe55378cdfce6832e5c2e8e76ad2d05b`|`143618052102614ab6298bbb7627e421d235cd7a`|
 
 workflow `.github/workflows/visible-larger-r764-corrugated-whole-physical-fits.yml` 与全部完整源同次普通push触发。此条刊出时实际run/job/PID尚待真实入口，不以启动配置当数值返回。
 
@@ -114,18 +114,18 @@ rigid_caps两支确实把两整真帽保持为机器精度原metric（polar图�
 
 |完整原件|字节|SHA256|Git blob|
 |---|---:|---|---|
-| `r764-corrugated-whole-46162184631-1-index.json` | 7751 | `6528b17b6910c12756c93f8f86d0739e83422beebca3af1f0a189c5e010f474d` | `296bade288117665f8edcb3c8d3e6e4a599e6f7c` |
-| `r764-corrugated-whole-46162184631-1-fully_free-130-level-0.json` | 54202 | `371b67b05e6e5f6e34835f959357d79e97a18e7edc97e3d8bbac024eca7a2739` | `c4aad140425fcb8e22d1b00d184b6c583d2149a2` |
-| `r764-corrugated-whole-46162184631-1-fully_free-130-level-1.json` | 54345 | `42d49d41276eb4b18fb9f0d974fc0c20a4afc25c3595f21d0fad876c8859694e` | `e64a0b9c80866bafe4d1282c7e8b307e9c4cad11` |
-| `r764-corrugated-whole-46162184631-1-fully_free-130-level-2.json` | 54290 | `291639d4f34bd10fefa609bf80098dd8180821f1d65121ecb491e23bd4e59d47` | `515b3d0271fcabda3a721332188be2eb41d392a2` |
-| `r764-corrugated-whole-46162184631-1-fully_free-140-level-0.json` | 54313 | `89d6f2e208d7fcb326f28a1832067275d028a7a4d78eda0606dabd63642eeaad` | `e0c5a26b72995a91437c64e8e92a94f0735662b1` |
-| `r764-corrugated-whole-46162184631-1-fully_free-140-level-1.json` | 54358 | `a2bc0f0e61bb0e06c17b5fe55477ad79d8a0cef599f177c3887f2d0c77ac90dd` | `4514503524ebdb8142fb0374c4bc731be35e09ee` |
-| `r764-corrugated-whole-46162184631-1-fully_free-140-level-2.json` | 54298 | `19df6fde90724ecd9e0ec1ef31a8ea692e9b3f642976a9c8e5b5260b023e14d0` | `560c0fcfe2f786e40d96c67bd6f90a83a8375b35` |
-| `r764-corrugated-whole-46162184631-1-rigid_caps-130-level-0.json` | 54416 | `4567a40fe3d36bda7f07defe4e15e8e3bc725b94bd9d84c4033e202ac6157172` | `fee3763a2a2c969302a29ec62ec97b1fa70e7f81` |
-| `r764-corrugated-whole-46162184631-1-rigid_caps-130-level-1.json` | 54403 | `6b579e445207624b30e82c8ea97e43338a2338f8b5e685f2a7e5b7addc771353` | `f98031f0d08e7f8784dd09f1c38214c6544df53f` |
-| `r764-corrugated-whole-46162184631-1-rigid_caps-130-level-2.json` | 54644 | `ccbc4149c98dd1172466c94823c44ea98c83bbe305ce3c51a9b973f9cbed0646` | `48690cd677c48b098c9b642ac1fdf73a70b47bc3` |
-| `r764-corrugated-whole-46162184631-1-rigid_caps-140-level-0.json` | 54377 | `c7cf06427aae0ef2a7543df38ed92a26b48087a8828030959a5fb593a03450a3` | `4ff768d811094bd10b681b8745c083577df5d38e` |
-| `r764-corrugated-whole-46162184631-1-rigid_caps-140-level-1.json` | 54393 | `1487447e1a8c366d2918409b395f910d83c18fbe347ac01d30c1f2eb7668c3fa` | `84e202892ee5880ff575071bc8fe4f2ab91a1ab1` |
-| `r764-corrugated-whole-46162184631-1-rigid_caps-140-level-2.json` | 54599 | `613642e6dc73d08016bcb858c29571806b93496b045b276122f7b322d051e5c2` | `86968ac1592171d2bd9c84a2d19c9ca21bece1be` |
+|`r764-corrugated-whole-46162184631-1-index.json`|7751|`6528b17b6910c12756c93f8f86d0739e83422beebca3af1f0a189c5e010f474d`|`296bade288117665f8edcb3c8d3e6e4a599e6f7c`|
+|`r764-corrugated-whole-46162184631-1-fully_free-130-level-0.json`|54202|`371b67b05e6e5f6e34835f959357d79e97a18e7edc97e3d8bbac024eca7a2739`|`c4aad140425fcb8e22d1b00d184b6c583d2149a2`|
+|`r764-corrugated-whole-46162184631-1-fully_free-130-level-1.json`|54345|`42d49d41276eb4b18fb9f0d974fc0c20a4afc25c3595f21d0fad876c8859694e`|`e64a0b9c80866bafe4d1282c7e8b307e9c4cad11`|
+|`r764-corrugated-whole-46162184631-1-fully_free-130-level-2.json`|54290|`291639d4f34bd10fefa609bf80098dd8180821f1d65121ecb491e23bd4e59d47`|`515b3d0271fcabda3a721332188be2eb41d392a2`|
+|`r764-corrugated-whole-46162184631-1-fully_free-140-level-0.json`|54313|`89d6f2e208d7fcb326f28a1832067275d028a7a4d78eda0606dabd63642eeaad`|`e0c5a26b72995a91437c64e8e92a94f0735662b1`|
+|`r764-corrugated-whole-46162184631-1-fully_free-140-level-1.json`|54358|`a2bc0f0e61bb0e06c17b5fe55477ad79d8a0cef599f177c3887f2d0c77ac90dd`|`4514503524ebdb8142fb0374c4bc731be35e09ee`|
+|`r764-corrugated-whole-46162184631-1-fully_free-140-level-2.json`|54298|`19df6fde90724ecd9e0ec1ef31a8ea692e9b3f642976a9c8e5b5260b023e14d0`|`560c0fcfe2f786e40d96c67bd6f90a83a8375b35`|
+|`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-0.json`|54416|`4567a40fe3d36bda7f07defe4e15e8e3bc725b94bd9d84c4033e202ac6157172`|`fee3763a2a2c969302a29ec62ec97b1fa70e7f81`|
+|`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-1.json`|54403|`6b579e445207624b30e82c8ea97e43338a2338f8b5e685f2a7e5b7addc771353`|`f98031f0d08e7f8784dd09f1c38214c6544df53f`|
+|`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-2.json`|54644|`ccbc4149c98dd1172466c94823c44ea98c83bbe305ce3c51a9b973f9cbed0646`|`48690cd677c48b098c9b642ac1fdf73a70b47bc3`|
+|`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-0.json`|54377|`c7cf06427aae0ef2a7543df38ed92a26b48087a8828030959a5fb593a03450a3`|`4ff768d811094bd10b681b8745c083577df5d38e`|
+|`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-1.json`|54393|`1487447e1a8c366d2918409b395f910d83c18fbe347ac01d30c1f2eb7668c3fa`|`84e202892ee5880ff575071bc8fe4f2ab91a1ab1`|
+|`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-2.json`|54599|`613642e6dc73d08016bcb858c29571806b93496b045b276122f7b322d051e5c2`|`86968ac1592171d2bd9c84a2d19c9ca21bece1be`|
 
 **R764这次四支原全预算拟合已经完整返回，结果未达全g及全reach，关闭为明确失败的四个有限求解。** 这不证明同一初g的所有自由场都不可能。接续R766把旧正K–平中央C²边界障碍严格定域，真实保持共动右域/两整帽并直接求两整预带的周期三边条件与完整标准卷连接；同时保留新R767初g方向。课题完成标准仍全部照README支付。

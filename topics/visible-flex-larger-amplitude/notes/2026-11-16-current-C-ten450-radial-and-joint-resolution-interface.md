@@ -8,14 +8,14 @@
 
 数学责任见 [R448](../results/R448-fixed-target-radial-mesh-and-joint-resolution-refinement.md)。本文与六个独立运行文件提交；builder、diff、静态身份回执与本地 manifest 只供交接，不作为新科学输入或新的验证门。
 
-| 文件 | 字节 | SHA-256 |
+|文件|字节|SHA-256|
 |---|---:|---|
-| [geometry_20261116_continuous_ten_frozen450_radial_resolution_refinement.py](../computations/geometry_20261116_continuous_ten_frozen450_radial_resolution_refinement.py) | 49228 | `137d42cb27bb1aef227d42445adf07a6d11f7bba57315abdf151cc3b0086c7e8` |
-| [geometry_20261116_current_C_frozen450_radial_resolution_owned_launch.py](../computations/geometry_20261116_current_C_frozen450_radial_resolution_owned_launch.py) | 49098 | `f3a2abf626fbb7f636315e40608b55170748a779e7bdf1287ebc362e04b73cf2` |
-| [geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py](../computations/geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py) | 57405 | `64086e8dc283507442ab519f7fa139b748259948d2e9c5a419227363b33c67b8` |
-| [geometry_20261116_current_C_radial_resolution450_postsolve_held.py](../computations/geometry_20261116_current_C_radial_resolution450_postsolve_held.py) | 43989 | `8ffa2e6fe2f9e30f5c4aada0f9adcbb9af2e28152e0ce019291bda5bffffbbcb` |
-| [root_20261116_current_C_frozen450_radial_resolution_necessary_readout.py](../computations/root_20261116_current_C_frozen450_radial_resolution_necessary_readout.py) | 30056 | `965b07a1a996e9812cd91abf90254e3236323e9a2343e288ad699e675a2d75bb` |
-| [root_20261116_current_C_radial_resolution450_postsolve_necessary.py](../computations/root_20261116_current_C_radial_resolution450_postsolve_necessary.py) | 27246 | `a087f6b4fe1ace727c2867eab5d34a8915fec1a007996bb96ced8392d289c71f` |
+|[geometry_20261116_continuous_ten_frozen450_radial_resolution_refinement.py](../computations/geometry_20261116_continuous_ten_frozen450_radial_resolution_refinement.py)|49228|`137d42cb27bb1aef227d42445adf07a6d11f7bba57315abdf151cc3b0086c7e8`|
+|[geometry_20261116_current_C_frozen450_radial_resolution_owned_launch.py](../computations/geometry_20261116_current_C_frozen450_radial_resolution_owned_launch.py)|49098|`f3a2abf626fbb7f636315e40608b55170748a779e7bdf1287ebc362e04b73cf2`|
+|[geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py](../computations/geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py)|57405|`64086e8dc283507442ab519f7fa139b748259948d2e9c5a419227363b33c67b8`|
+|[geometry_20261116_current_C_radial_resolution450_postsolve_held.py](../computations/geometry_20261116_current_C_radial_resolution450_postsolve_held.py)|43989|`8ffa2e6fe2f9e30f5c4aada0f9adcbb9af2e28152e0ce019291bda5bffffbbcb`|
+|[root_20261116_current_C_frozen450_radial_resolution_necessary_readout.py](../computations/root_20261116_current_C_frozen450_radial_resolution_necessary_readout.py)|30056|`965b07a1a996e9812cd91abf90254e3236323e9a2343e288ad699e675a2d75bb`|
+|[root_20261116_current_C_radial_resolution450_postsolve_necessary.py](../computations/root_20261116_current_C_radial_resolution450_postsolve_necessary.py)|27246|`a087f6b4fe1ace727c2867eab5d34a8915fec1a007996bb96ced8392d289c71f`|
 
 每个运行文件旁有相对于已冻结 R441 对应真实源码的完整 `.diff`。本包没有复制原十八源：完整 checkpoint writer、phase metadata API 及其余 resolution 几何 / scalar 数学源按原字节复用，合计下表十二个文件。实际新 checkpoint 仍是该真实 writer 的格式，新 driver 的源码、全数组、父身份和所有原末门进入新记录。
 
@@ -25,10 +25,10 @@
 
 真正允许的 origin 是：
 
-| origin | 原 launcher | 原 driver | 原实际 deadline schema |
+|origin|原 launcher|原 driver|原实际 deadline schema|
 |---|---|---|---|
-| original193 | `geometry_20261115_continuous_ten_full453_frozen450_launch.py`，`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` | `geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`，`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` | `request193-owned-job-science-deadline-v1` |
-| joint203 | `geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py`，`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7` | `geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py`，`5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592` | `request203-owned-job-science-deadline-v1` |
+|original193|`geometry_20261115_continuous_ten_full453_frozen450_launch.py`，`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`，`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|`request193-owned-job-science-deadline-v1`|
+|joint203|`geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py`，`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py`，`5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592`|`request203-owned-job-science-deadline-v1`|
 
 输入的 `origin_launch_directory` 总指真实原始两阶段 launcher。`parent_launch_directory` 可以是同一目录，也可以是真实 R431、R441 或本 R448 的后继输出。R431 只接受它原本实现的 original193 来源；不会以 compatible schema 冒 joint203 实现。后继必须保同 origin result 字节、同 deadline 字节、同准确 target / finite compiler 身份、同十字值，并确实完成自己的原 450 门。
 
@@ -40,13 +40,13 @@ R431 来源严格为 `4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185
 
 `refinement_factors` 必须恰含五个正整数键：
 
-| 键 | 实际改变 |
+|键|实际改变|
 |---|---|
-| `radial_mesh` | 每个父闭区间的准确有理 $j/f$ 候选，然后单次 RN64 |
-| `field_and_native_angles` | 同时乘父 `field_angular_quadrature` 与 `native_quadrature` |
-| `native_steps` | 乘父 `native_steps_per_stage`，重新生产完整实际样本 schedule |
-| `material_angles` | 乘父完整 MaterialTrace 角数 |
-| `physical_angles` | 乘父完整物理 Galerkin 角数 |
+|`radial_mesh`|每个父闭区间的准确有理 $j/f$ 候选，然后单次 RN64|
+|`field_and_native_angles`|同时乘父 `field_angular_quadrature` 与 `native_quadrature`|
+|`native_steps`|乘父 `native_steps_per_stage`，重新生产完整实际样本 schedule|
+|`material_angles`|乘父完整 MaterialTrace 角数|
+|`physical_angles`|乘父完整物理 Galerkin 角数|
 
 五因子至少一项大于 1。纯径向允许后四项全部为 1；本包没有调用原 R441 的四因子拒绝条件。实际 mesh 仍须出现新机器点；若因舍入没有新增节点且后四项均不变，driver 以明确资源 partial 返回 75。若后四项实际增加，则相应联合运行可以继续，同时诚实记录径向未增加。
 
@@ -80,21 +80,21 @@ python -u "$COMPUTATIONS/geometry_20261116_current_C_frozen450_radial_resolution
 
 必需字段如下；源码可读入其他来源说明，但这些字段不能由标签或旧 SHA 补造。
 
-| 字段 | 实际来源 / 约束 |
+|字段|实际来源 / 约束|
 |---|---|
-| `namespace` | `RUNNER_TEMP` 下现有真实 namespace |
-| `origin_launch_directory` | 原始 193 或 joint203 的真实 launcher 目录 |
-| `parent_launch_directory` | 真正已接受 450 的明确来源目录 |
-| `job_deadline`, `job_deadline_sha256` | 原 origin launcher 实际消费的 deadline，逐 bytes/SHA 同一 |
-| `computations` | 包含实际已 pin 源码的目录 |
-| `accepted`, `accepted_sha256` | 原真实 96 构造 / source geometry 输入；保持原 same-target source |
-| `tail_config`, `tail_config_sha256` | origin 的 `actual_input_files.current_native_config` 原件，不是后继重新命名的 config |
-| `tail_source_root` | origin 实际命令唯一 `--tail-source-root` 路径 |
-| `out` | namespace 内全新 sibling；不得包含输入、旧父或源码 |
-| `max_nodes` | 正式声明的完整 seed / solver 容量，整数至少 2 |
-| `refinement_factors` | 第 3 节五个完整正整数，至少一个请求增加 |
-| `sampling` | 下述完整 fresh sampler 输入与资源 |
-| `resources` | 下述五项完整 owner 资源 |
+|`namespace`|`RUNNER_TEMP` 下现有真实 namespace|
+|`origin_launch_directory`|原始 193 或 joint203 的真实 launcher 目录|
+|`parent_launch_directory`|真正已接受 450 的明确来源目录|
+|`job_deadline`, `job_deadline_sha256`|原 origin launcher 实际消费的 deadline，逐 bytes/SHA 同一|
+|`computations`|包含实际已 pin 源码的目录|
+|`accepted`, `accepted_sha256`|原真实 96 构造 / source geometry 输入；保持原 same-target source|
+|`tail_config`, `tail_config_sha256`|origin 的 `actual_input_files.current_native_config` 原件，不是后继重新命名的 config|
+|`tail_source_root`|origin 实际命令唯一 `--tail-source-root` 路径|
+|`out`|namespace 内全新 sibling；不得包含输入、旧父或源码|
+|`max_nodes`|正式声明的完整 seed / solver 容量，整数至少 2|
+|`refinement_factors`|第 3 节五个完整正整数，至少一个请求增加|
+|`sampling`|下述完整 fresh sampler 输入与资源|
+|`resources`|下述五项完整 owner 资源|
 
 `resources` 必须恰含：
 
@@ -151,36 +151,36 @@ operation 是 `same-job-genuine-frozen450-radial-resolution-fresh-original-solve
 
 输出布局包括：
 
-| 位置 | 内容 |
+|位置|内容|
 |---|---|
-| `OWNER_OUT/result.json` | owner 原实际状态、子进程、绝对钟、来源、错误与 quiet |
-| `OWNER_OUT/native-sampling/` | 实际新完整 sampler 输出 |
-| `OWNER_OUT/actual-resolution-recipe.json` | 真实父词、五因子、实际 resolution 的小配方 |
-| `OWNER_OUT/actual-refined-native-config.json` | 仅允许的 geometry / N / steps / 来源更改 |
-| `OWNER_OUT/refined-BVP/adapter-status.json` | 真正 R448 科学阶段 / 原门 / 未访 / 错误 |
-| `OWNER_OUT/refined-BVP/refined450/initial-guess/radial-resolution-plan.json` | 完整候选计划、进度、未访地址与资源原因 |
-| 同目录 `radial-grid-candidates.jsonl` | 全部实际候选原 temporary 账本 |
-| 同目录 `complete-nested-seed-binding.json` | 完整 fresh RHS / preflight 真返回后才生成 |
-| `OWNER_OUT/refined-BVP/refined450/accepted-checkpoint/` | 只有实际原末门成功后才由原 writer 产生 |
+|`OWNER_OUT/result.json`|owner 原实际状态、子进程、绝对钟、来源、错误与 quiet|
+|`OWNER_OUT/native-sampling/`|实际新完整 sampler 输出|
+|`OWNER_OUT/actual-resolution-recipe.json`|真实父词、五因子、实际 resolution 的小配方|
+|`OWNER_OUT/actual-refined-native-config.json`|仅允许的 geometry / N / steps / 来源更改|
+|`OWNER_OUT/refined-BVP/adapter-status.json`|真正 R448 科学阶段 / 原门 / 未访 / 错误|
+|`OWNER_OUT/refined-BVP/refined450/initial-guess/radial-resolution-plan.json`|完整候选计划、进度、未访地址与资源原因|
+|同目录 `radial-grid-candidates.jsonl`|全部实际候选原 temporary 账本|
+|同目录 `complete-nested-seed-binding.json`|完整 fresh RHS / preflight 真返回后才生成|
+|`OWNER_OUT/refined-BVP/refined450/accepted-checkpoint/`|只有实际原末门成功后才由原 writer 产生|
 
 最后一个目录以实际 `actual_final_checkpoint_directory` 为准，不凭表格存在假设恢复。
 
 ## 6　复用 writer 与所有数学消费者
 
-| 文件 | 字节 | SHA-256 |
+|文件|字节|SHA-256|
 |---|---:|---|
-| [geometry_20261116_continuous_ten_resolution_checkpoint.py](../computations/geometry_20261116_continuous_ten_resolution_checkpoint.py) | 43561 | `bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad` |
-| [geometry_20261116_continuous_ten_resolution_saved_prefix.py](../computations/geometry_20261116_continuous_ten_resolution_saved_prefix.py) | 19180 | `fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb` |
-| [geometry_20261116_current_C_ten450_resolution_radial_readout.mjs](../computations/geometry_20261116_current_C_ten450_resolution_radial_readout.mjs) | 23527 | `3d711d395693cdf8ad222e0838bb29b99ffb5043defb8a66c992dc854df018f4` |
-| [geometry_20261116_current_C_ten450_resolution_shared_field.py](../computations/geometry_20261116_current_C_ten450_resolution_shared_field.py) | 49116 | `1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935` |
-| [geometry_20261116_current_C_resolution_original_cuff_atlas.py](../computations/geometry_20261116_current_C_resolution_original_cuff_atlas.py) | 29116 | `d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0` |
-| [geometry_20261116_current_C_resolution_accurate_cut_patch.py](../computations/geometry_20261116_current_C_resolution_accurate_cut_patch.py) | 26070 | `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52` |
-| [geometry_20261116_current_C_resolution_fixed_cap_balls.py](../computations/geometry_20261116_current_C_resolution_fixed_cap_balls.py) | 23665 | `ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364` |
-| [geometry_20261116_current_C_resolution_live_query_complete_metric.py](../computations/geometry_20261116_current_C_resolution_live_query_complete_metric.py) | 55053 | `fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b` |
-| [geometry_20261116_current_C_resolution_complete_reach_cover.py](../computations/geometry_20261116_current_C_resolution_complete_reach_cover.py) | 60452 | `745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05` |
-| [geometry_20261116_current_C_resolution_complete_block_reach_cover.py](../computations/geometry_20261116_current_C_resolution_complete_block_reach_cover.py) | 45582 | `f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957` |
-| [geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py](../computations/geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py) | 53737 | `144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1` |
-| [root_20261116_continuous_ten_resolution_phase_readout.py](../computations/root_20261116_continuous_ten_resolution_phase_readout.py) | 18700 | `448c35c390abd78d169db8bad0c292d89b18cb0109fe5216420b5133479132bf` |
+|[geometry_20261116_continuous_ten_resolution_checkpoint.py](../computations/geometry_20261116_continuous_ten_resolution_checkpoint.py)|43561|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`|
+|[geometry_20261116_continuous_ten_resolution_saved_prefix.py](../computations/geometry_20261116_continuous_ten_resolution_saved_prefix.py)|19180|`fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb`|
+|[geometry_20261116_current_C_ten450_resolution_radial_readout.mjs](../computations/geometry_20261116_current_C_ten450_resolution_radial_readout.mjs)|23527|`3d711d395693cdf8ad222e0838bb29b99ffb5043defb8a66c992dc854df018f4`|
+|[geometry_20261116_current_C_ten450_resolution_shared_field.py](../computations/geometry_20261116_current_C_ten450_resolution_shared_field.py)|49116|`1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`|
+|[geometry_20261116_current_C_resolution_original_cuff_atlas.py](../computations/geometry_20261116_current_C_resolution_original_cuff_atlas.py)|29116|`d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`|
+|[geometry_20261116_current_C_resolution_accurate_cut_patch.py](../computations/geometry_20261116_current_C_resolution_accurate_cut_patch.py)|26070|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`|
+|[geometry_20261116_current_C_resolution_fixed_cap_balls.py](../computations/geometry_20261116_current_C_resolution_fixed_cap_balls.py)|23665|`ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`|
+|[geometry_20261116_current_C_resolution_live_query_complete_metric.py](../computations/geometry_20261116_current_C_resolution_live_query_complete_metric.py)|55053|`fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`|
+|[geometry_20261116_current_C_resolution_complete_reach_cover.py](../computations/geometry_20261116_current_C_resolution_complete_reach_cover.py)|60452|`745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05`|
+|[geometry_20261116_current_C_resolution_complete_block_reach_cover.py](../computations/geometry_20261116_current_C_resolution_complete_block_reach_cover.py)|45582|`f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957`|
+|[geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py](../computations/geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py)|53737|`144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1`|
+|[root_20261116_continuous_ten_resolution_phase_readout.py](../computations/root_20261116_continuous_ten_resolution_phase_readout.py)|18700|`448c35c390abd78d169db8bad0c292d89b18cb0109fe5216420b5133479132bf`|
 
 这些数学源不会改成 R448 schema。bf7d writer 使用 `R441-current-continuous-ten-resolution450-physical-DN-checkpoint-v1`，并实际记录 R448 driver、完整 runtime source closure、新数组、新 native config、实际 parent、FD/final/audit。这个格式本来支持真实 driver 来源；保留它避免无必要复制 writer。
 

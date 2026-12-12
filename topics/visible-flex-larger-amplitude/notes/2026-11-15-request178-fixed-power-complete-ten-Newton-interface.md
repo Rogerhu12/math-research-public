@@ -92,11 +92,11 @@ $$
 
 重用的两冻结数值源：
 
-| 作用 | 源 | SHA256 |
+|作用|源|SHA256|
 |---|---|---|
-| 原九族+一支撑power的完整十族 | geometry_20261115_adjoint_selected_ten_control_family.py | `09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016` |
-| 独立十坐标Decimal50字面链 | geometry_20261115_adjoint_selected_ten_decimal_model.py | `8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7` |
-| 完整Householder QR arithmetic | geometry_20261115_nine_control_decimal_curved_search.py | `433d5ddd2587efa581fb28ea151ddf3cec5b6a63eb5017340375d1f19b6d98d0` |
+|原九族+一支撑power的完整十族|geometry_20261115_adjoint_selected_ten_control_family.py|`09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016`|
+|独立十坐标Decimal50字面链|geometry_20261115_adjoint_selected_ten_decimal_model.py|`8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7`|
+|完整Householder QR arithmetic|geometry_20261115_nine_control_decimal_curved_search.py|`433d5ddd2587efa581fb28ea151ddf3cec5b6a63eb5017340375d1f19b6d98d0`|
 
 433d的旧curved-search main不执行，只调用完整qr_factor。原41源祖先仍为setup/原方程/字面binding服务；旧157 Hessian与residual-quadratic优化器不执行，second-variation模块仅被原binding/schema来源链保留，没有额外Hessian调用。
 
@@ -125,15 +125,15 @@ workflow源表112个=原157的107个不变基线加family/model/search/producer/
 
 本次冻结文件：
 
-| 角色 | basename | bytes | SHA256 |
+|角色|basename|bytes|SHA256|
 |---|---|---:|---|
-| search | geometry_20261115_fixed_power_ten_scaled_newton.py | 15144 | `6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861` |
-| producer | geometry_20261115_fixed_power_ten_joint_newton_recipe.py | 30304 | `3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e` |
-| reader | root_20261115_fixed_power_ten_joint_newton_scalar_readout.py | 38363 | `0610bc3ff66494370018df8c8cd5cb04371fe33c1e48b7160033cbf4e951221a` |
-| wrapper | geometry_20261115_fixed_power_ten_joint_newton_temporary.py | 19273 | `9bb076c098115d701804cfbdf32cb4c1af0689c5e060e6e9dc55a0b2646ee224` |
-| recipe | fixed-power-ten-joint-newton-actual157-parameters.json | 8891 | `c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7` |
-| request | public-fixed-power-ten-joint-newton-request.json | 44351 | `f7b24f5754b4461b5d2fc0a93ccd044e1699932f0a4e7dd4e420b21ae3edb438` |
-| workflow | visible-larger-public-fixed-power-ten-joint-newton.yml | 22327 | `799e0b79be2d3c7f4de3e34c57cb7b6712bfdaa885bdcacf7f5bb873491141f3` |
+|search|geometry_20261115_fixed_power_ten_scaled_newton.py|15144|`6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861`|
+|producer|geometry_20261115_fixed_power_ten_joint_newton_recipe.py|30304|`3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e`|
+|reader|root_20261115_fixed_power_ten_joint_newton_scalar_readout.py|38363|`0610bc3ff66494370018df8c8cd5cb04371fe33c1e48b7160033cbf4e951221a`|
+|wrapper|geometry_20261115_fixed_power_ten_joint_newton_temporary.py|19273|`9bb076c098115d701804cfbdf32cb4c1af0689c5e060e6e9dc55a0b2646ee224`|
+|recipe|fixed-power-ten-joint-newton-actual157-parameters.json|8891|`c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7`|
+|request|public-fixed-power-ten-joint-newton-request.json|44351|`f7b24f5754b4461b5d2fc0a93ccd044e1699932f0a4e7dd4e420b21ae3edb438`|
+|workflow|visible-larger-public-fixed-power-ten-joint-newton.yml|22327|`799e0b79be2d3c7f4de3e34c57cb7b6712bfdaa885bdcacf7f5bb873491141f3`|
 
 其中workflow正式路径为 `.github/workflows/visible-larger-public-fixed-power-ten-joint-newton.yml`；其余运行件在 `topics/visible-flex-larger-amplitude/computations/`；本接口在notes。对应科学schema `R259-fixed-power-ten-scaled-minimum-norm-Newton-full3-v1`，status `fixed-power-ten-joint-newton-status.json`；wrapper schema `request178-one-fixed-power-ten-joint-Newton-temporary-experiment-v1`，reader schema `request178-fixed-power-complete-ten-Newton-compact-readback-v1`。
 

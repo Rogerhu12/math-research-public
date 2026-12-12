@@ -110,7 +110,7 @@ In the matrix test the numerical SDP selects multipliers only. They are rounded 
 
 Here are strict upper bounds on $M$ from the checked certificates at $s=1.030$, $\kappa=.54$, $t=.64$, in order $----,+---,++--,+-+-,+++-,++++$. A transverse test means the stated initial $T$ restriction. Each row uses a single length and angle for every pattern.
 
-| $a_*$ | transverse test | 0 | 1 | 2 | 3 | 4 | 5 |
+|$a_*$|transverse test|0|1|2|3|4|5|
 |---|---|---|---|---|---|---|---|
 |2.335|no|1.909|1.927|1.898|1.945|1.841|1.697|
 |2.375|no|1.954|1.975|1.948|1.993935|1.892|1.751|
@@ -135,19 +135,19 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 RAY_ANGLE=6 python -u scripts/r1673_fou
 
 Native run 48663582545, SHA-256 of the untracked `cert.json` per selector
 
-| selector | SHA-256 |
+|selector|SHA-256|
 |---|---|
-| 0 | `295a042286d0281752ec210a8da3bd21ac05b347743f0e6c0abc4f9e4b84a0a6` |
-| 1 | `05c74f067b5698626fb29ab7d4ae14f574f24256b5e6caa2b82add1ac5e3c246` |
-| 2 | `70cd83c8ae8361c7e7193cfa0bb8a84394a77642c519d9fec4ab55a25614a803` |
-| 3 | `a4a122966daf9420f695f8809c1a4a9daefdbd42b76ae82563c4f6a51d18a82f` |
-| 4 | `463b0a3bbd2e33a2637833acfe11670a53195488a29be909dcba033f296f3b2e` |
-| 5 | `f3d09dc9160f80b47a6ab4f1aa01290f6b701c50b785ae01356f848faae9d885` |
-| 6 | `bff2684198b474493c9265caf76684cca2f3b8a778c8f839fa3e76724e827370` |
-| 7 | `d307f9e8885905e33bb92ecf4b2ee955603dbbee71771bbb82683dbc5793368d` |
-| 8 | `061aaa3a7d100471cf9bca92b0c029564a145c068fd89a071353311c4aefecdc` |
-| 9 | `6b2de4bee83def4ef0438dae136a673bb7bb5817fed4344cba60413763afba8b` |
-| 10 | `898d981bef7f4336ae8a8b7a05ae3af533fd53260c3b207b3242e33b783d54e7` |
-| 11 | `847517e639d72228c8e9cd8e64c26e1c855325de3fa7d6c233a2264eda95ab68` |
-| 12 | `24417ce59775d879df827f641dda4555e6595a0203a1a78464b6f9227f0b0f0b` |
-| 13 | `f62f0e06b45b148671740c056bd6ce52290d694900d175b5471a72430670adac` |
+|0|`295a042286d0281752ec210a8da3bd21ac05b347743f0e6c0abc4f9e4b84a0a6`|
+|1|`05c74f067b5698626fb29ab7d4ae14f574f24256b5e6caa2b82add1ac5e3c246`|
+|2|`70cd83c8ae8361c7e7193cfa0bb8a84394a77642c519d9fec4ab55a25614a803`|
+|3|`a4a122966daf9420f695f8809c1a4a9daefdbd42b76ae82563c4f6a51d18a82f`|
+|4|`463b0a3bbd2e33a2637833acfe11670a53195488a29be909dcba033f296f3b2e`|
+|5|`f3d09dc9160f80b47a6ab4f1aa01290f6b701c50b785ae01356f848faae9d885`|
+|6|`bff2684198b474493c9265caf76684cca2f3b8a778c8f839fa3e76724e827370`|
+|7|`d307f9e8885905e33bb92ecf4b2ee955603dbbee71771bbb82683dbc5793368d`|
+|8|`061aaa3a7d100471cf9bca92b0c029564a145c068fd89a071353311c4aefecdc`|
+|9|`6b2de4bee83def4ef0438dae136a673bb7bb5817fed4344cba60413763afba8b`|
+|10|`898d981bef7f4336ae8a8b7a05ae3af533fd53260c3b207b3242e33b783d54e7`|
+|11|`847517e639d72228c8e9cd8e64c26e1c855325de3fa7d6c233a2264eda95ab68`|
+|12|`24417ce59775d879df827f641dda4555e6595a0203a1a78464b6f9227f0b0f0b`|
+|13|`f62f0e06b45b148671740c056bd6ce52290d694900d175b5471a72430670adac`|

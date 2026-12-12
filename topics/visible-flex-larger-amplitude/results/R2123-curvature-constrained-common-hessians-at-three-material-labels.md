@@ -12,13 +12,13 @@ $$
 $$
 The reference in the first inequality is the initial squared tangent length. The two matrix inequalities bound the principal curvatures at the given label.
 
-| Label | $q$ | $v$ in this basis | $\sigma$ | Accepted time leaves | Max depth |
+|Label|$q$|$v$ in this basis|$\sigma$|Accepted time leaves|Max depth|
 |---|---:|---:|---:|---:|---:|
-| Shoulder 187 | $9\pi/48$ | $(1,0)$ | $-1$ | 29 | 6 |
-| Shoulder 187 | $9\pi/48$ | $(1,0)$ | $+1$ | 56 | 7 |
-| Shoulder 115 | $15\pi/48$ | $(5,-2)$ | $+1$ | 72 | 8 |
-| Disk 181 | $12\pi/48$ | $(0,1)$ | $-1$ | 174 | 7 |
-| Disk 181 | $12\pi/48$ | $(0,1)$ | $+1$ | 139 | 7 |
+|Shoulder 187|$9\pi/48$|$(1,0)$|$-1$|29|6|
+|Shoulder 187|$9\pi/48$|$(1,0)$|$+1$|56|7|
+|Shoulder 115|$15\pi/48$|$(5,-2)$|$+1$|72|8|
+|Disk 181|$12\pi/48$|$(0,1)$|$-1$|174|7|
+|Disk 181|$12\pi/48$|$(0,1)$|$+1$|139|7|
 
 The opposite trial at shoulder 115 reached depth 15 with 342 accepted leaves and an unresolved cell. That return does not rule out its sign. The two successful signs at a label use different $Q$.
 
@@ -26,13 +26,13 @@ The opposite trial at shoulder 115 reached depth 15 with 342 accepted leaves and
 
 The rows below give the three Cartesian rows of $2^{22}Q$, in the order of the accepted rows of the table.
 
-| Label and sign | $2^{22}Q_{11}$ | $2^{22}Q_{12}$ | $2^{22}Q_{22}$ |
+|Label and sign|$2^{22}Q_{11}$|$2^{22}Q_{12}$|$2^{22}Q_{22}$|
 |---|---|---|---|
-| Shoulder 187, $-$ | $(119721,119721,-119721)$ | $(119721,119721,-119721)$ | $(119721,119721,-119721)$ |
-| Shoulder 187, $+$ | $(-87693,-87693,87693)$ | $(87693,87693,-87693)$ | $(87693,87693,-87693)$ |
-| Shoulder 115, $+$ | $(-158981,-158981,158981)$ | $(158981,158981,-158981)$ | $(-158981,-158981,158981)$ |
-| Disk 181, $-$ | $(103515,103515,103515)$ | $(103515,103515,103515)$ | $(-103515,-103515,-103515)$ |
-| Disk 181, $+$ | $(120243,120243,120243)$ | $(120243,120243,120243)$ | $(120243,120243,120243)$ |
+|Shoulder 187, $-$|$(119721,119721,-119721)$|$(119721,119721,-119721)$|$(119721,119721,-119721)$|
+|Shoulder 187, $+$|$(-87693,-87693,87693)$|$(87693,87693,-87693)$|$(87693,87693,-87693)$|
+|Shoulder 115, $+$|$(-158981,-158981,158981)$|$(158981,158981,-158981)$|$(-158981,-158981,158981)$|
+|Disk 181, $-$|$(103515,103515,103515)$|$(103515,103515,103515)$|$(-103515,-103515,-103515)$|
+|Disk 181, $+$|$(120243,120243,120243)$|$(120243,120243,120243)$|$(120243,120243,120243)$|
 
 The search uses 257 times and 96 tangent directions to select a dyadic candidate. Only the subsequent 160-bit Arb test certifies it. For each of three time slabs, homogeneous degree-25 Bernstein controls enclose the time weight and all five spatial derivative rows at the exact angle. Midpoint de Casteljau subdivision encloses their joint values on each leaf. A positive weight and nonvanishing cross product give an interval normal and metric. Positive diagonal entries and determinant of each of $3.0225G\pm S$ prove the strict curvature bounds, and the selected directional inequality is checked separately on that leaf. The accepted leaves cover every time for the five returned pairs.
 

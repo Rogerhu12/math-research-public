@@ -16,21 +16,21 @@
 
 本入口的唯一直接加载入口是原 193 driver：
 
-| 文件 | SHA-256 |
+|文件|SHA-256|
 |---|---|
-| `geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` |
+|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|
 
 其 `runtime()` 再按原七个固定源加载完整环境：
 
-| 原直接依赖 | SHA-256 |
+|原直接依赖|SHA-256|
 |---|---|
-| `geometry_20261115_current_C_pruefer_positive_full453_physical_dn.py` | `ff66783d6491d56fd3b5b64f7be00849f744f08441811bf764608ae79619e248` |
-| `geometry_20261115_continuous_ten_same_metric_profile.py` | `3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6` |
-| `geometry_20261115_continuous_ten_frozen450_checkpoint.py` | `43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae` |
-| `geometry_20261115_continuous_ten_full453_frozen450_live_hooks.py` | `bedb6ca2e926cb2dd689246bc3ca47f561c5a5055d2e8c24237daf98bda88812` |
-| `geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py` | `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682` |
-| `geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py` | `7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd` |
-| `geometry_20261115_continuous_ten_fixed_power_augmented_v3.py` | `a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f` |
+|`geometry_20261115_current_C_pruefer_positive_full453_physical_dn.py`|`ff66783d6491d56fd3b5b64f7be00849f744f08441811bf764608ae79619e248`|
+|`geometry_20261115_continuous_ten_same_metric_profile.py`|`3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6`|
+|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`|
+|`geometry_20261115_continuous_ten_full453_frozen450_live_hooks.py`|`bedb6ca2e926cb2dd689246bc3ca47f561c5a5055d2e8c24237daf98bda88812`|
+|`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`|
+|`geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py`|`7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd`|
+|`geometry_20261115_continuous_ten_fixed_power_augmented_v3.py`|`a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f`|
 
 “七个”只是原 193 的直接 `PINS`，不是完整闭包总数。原 legacy `runtime()` 继续逐项保留 `core.FROZEN_SOURCES`、原 family 的 `checked_sources()`、legacy `PINS`、native/runtime pins 以及当前 ten owner 的实际依赖。新源只将自身与原 193 driver 的真实 SHA 加入同一个 `d.closure`，不删除任何原项。`merge_owner_closure` 对冲突立即报真实来源错误；原 writer 再核完整实际 closure。
 
@@ -64,23 +64,23 @@
 
 本接口不提供可运行 recipe，更不预填未来 parent SHA。将来实际小 JSON 至少要保源码检查的以下字段。
 
-| 字段 | 准确要求 |
+|字段|准确要求|
 |---|---|
-| `schema` | `explicit-current-C-ten-frozen450-nested-mesh-refinement-v1` |
-| `operation` | `same-job-genuine-frozen450-nested-mesh-fresh-original-solve` |
-| `parameter_order` | `p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3,xi` 的完整有序数组 |
-| `all_ten_selected_from_actual_parent_without_changes` | JSON `true`；实际还由 parent/target/原 writer 核，不凭该标签通过 |
-| `parent_checkpoint_sha256` | 本次真实 parent manifest 全 SHA |
-| `accepted_source_sha256` | 原 accepted96 全 SHA，与原固定来源相同 |
-| `height_sign` | 原实际 parent 的 `-1` 或 `1`，不能改变 |
-| `max_nodes` | 实际明确正整数且至少2；完整新 seed 放不下即资源 partial |
-| `field_modes / field_angular_quadrature` | `112 / 2048` |
-| `physical_state_dimension / state_dimension / tail_modes` | `338 / 450 / 112` |
-| `active_parameter_count / fixed_core_targets` | `0 / 0` |
-| `material_angles / physical_angles` | `4096 / 4096` |
-| `outer_iterations / original_inner_trial_count` | `8 / 17` |
-| `collocation_tolerance / boundary_tolerance` | `1e-6 / 1e-11` |
-| `original_boundary_FD_threshold` | `5e-5` |
+|`schema`|`explicit-current-C-ten-frozen450-nested-mesh-refinement-v1`|
+|`operation`|`same-job-genuine-frozen450-nested-mesh-fresh-original-solve`|
+|`parameter_order`|`p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3,xi` 的完整有序数组|
+|`all_ten_selected_from_actual_parent_without_changes`|JSON `true`；实际还由 parent/target/原 writer 核，不凭该标签通过|
+|`parent_checkpoint_sha256`|本次真实 parent manifest 全 SHA|
+|`accepted_source_sha256`|原 accepted96 全 SHA，与原固定来源相同|
+|`height_sign`|原实际 parent 的 `-1` 或 `1`，不能改变|
+|`max_nodes`|实际明确正整数且至少2；完整新 seed 放不下即资源 partial|
+|`field_modes / field_angular_quadrature`|`112 / 2048`|
+|`physical_state_dimension / state_dimension / tail_modes`|`338 / 450 / 112`|
+|`active_parameter_count / fixed_core_targets`|`0 / 0`|
+|`material_angles / physical_angles`|`4096 / 4096`|
+|`outer_iterations / original_inner_trial_count`|`8 / 17`|
+|`collocation_tolerance / boundary_tolerance`|`1e-6 / 1e-11`|
+|`original_boundary_FD_threshold`|`5e-5`|
 
 新十词不由 recipe 指定，而从 parent 的 `complete_ten_float64le` 解出并按完整 target 身份复核。这里没有原 453 的三个 active scalar 行，也没有新增低三 core 目标或新的 `lambda_target`。全部 core112 仍在真实450未知量中。
 
@@ -140,24 +140,24 @@ python COMPUTATIONS/geometry_20261115_continuous_ten_frozen450_mesh_refinement.p
 
 输出根下只有一个 `refined450` phase。主要原件如下；未执行到的文件不应预造。
 
-| 路径（相对 out） | 实际内容 |
+|路径（相对 out）|实际内容|
 |---|---|
-| `adapter-status.json` | 绑定、phase、当前真实验收/异常、原调用与owner生命周期；可包含较大 metadata，不是已压缩必要摘要 |
-| `refined450/initial-guess/nested-mesh-plan.json` | 全并集、原词身份、literal knots、机器分辨率与声明容量 |
-| `refined450/initial-guess/complete-nested-seed-binding.json` | 只有原完整 preflight 返回后才有；fresh RHS、父 node/state words 和真实 target 保持 |
-| `refined450/initial-guess/current-native-full-BVP-config.json` | 原 current config 仅加 modes112/spacing2 的原兼容副本 |
-| `refined450/initial-guess/current-profile-native-port.json` | 当前 profile/native 真实 port 与原来源 |
-| `refined450/initial-guess/phase-binding.json` | 全450/十词/parent/source/target/原门及当前 geometry绑定 |
-| `refined450/initial-guess/prepared.json.gz` | 真完整450初猜、fresh RHS、实际specification和上述binding |
-| `refined450/actual-H-response/actual-first-height-input.json` | 原MaterialTrace算出的完整新H、原字和SHA |
-| `refined450/actual-H-response/initial-actual-H-tail.json.gz` | 真实当前响应与完整338×112J，非父替代 |
-| `refined450/actual-H-response/original-five-cut-comparisons.json` | 原五项数值word及isclose结果，未改profile target |
-| `refined450/actual-H-response/response-check.json` | 原完整FD/收缩/全部direction与阈值 |
-| `refined450/full-DN/driver-status.json` | 原 full-DN 真实phase与finite acceptance |
-| `refined450/full-DN/actual.json.gz` | 原main未改source/schema/profile字段的真实末结果，存在也仍须核原status |
-| `refined450/full-DN/actual-tail-final-audit.json.gz` | 真完整末J与fresh audit/两均值来源 |
-| `refined450/full-DN/physical-test-final-cut-audit.json` | 原完整物理cut及倍角责任 |
-| `refined450/accepted-checkpoint/checkpoint.json` 及其原members | 仅原main接受后由原43f217 writer真实生成，再由原reader require_frozen450 |
+|`adapter-status.json`|绑定、phase、当前真实验收/异常、原调用与owner生命周期；可包含较大 metadata，不是已压缩必要摘要|
+|`refined450/initial-guess/nested-mesh-plan.json`|全并集、原词身份、literal knots、机器分辨率与声明容量|
+|`refined450/initial-guess/complete-nested-seed-binding.json`|只有原完整 preflight 返回后才有；fresh RHS、父 node/state words 和真实 target 保持|
+|`refined450/initial-guess/current-native-full-BVP-config.json`|原 current config 仅加 modes112/spacing2 的原兼容副本|
+|`refined450/initial-guess/current-profile-native-port.json`|当前 profile/native 真实 port 与原来源|
+|`refined450/initial-guess/phase-binding.json`|全450/十词/parent/source/target/原门及当前 geometry绑定|
+|`refined450/initial-guess/prepared.json.gz`|真完整450初猜、fresh RHS、实际specification和上述binding|
+|`refined450/actual-H-response/actual-first-height-input.json`|原MaterialTrace算出的完整新H、原字和SHA|
+|`refined450/actual-H-response/initial-actual-H-tail.json.gz`|真实当前响应与完整338×112J，非父替代|
+|`refined450/actual-H-response/original-five-cut-comparisons.json`|原五项数值word及isclose结果，未改profile target|
+|`refined450/actual-H-response/response-check.json`|原完整FD/收缩/全部direction与阈值|
+|`refined450/full-DN/driver-status.json`|原 full-DN 真实phase与finite acceptance|
+|`refined450/full-DN/actual.json.gz`|原main未改source/schema/profile字段的真实末结果，存在也仍须核原status|
+|`refined450/full-DN/actual-tail-final-audit.json.gz`|真完整末J与fresh audit/两均值来源|
+|`refined450/full-DN/physical-test-final-cut-audit.json`|原完整物理cut及倍角责任|
+|`refined450/accepted-checkpoint/checkpoint.json` 及其原members|仅原main接受后由原43f217 writer真实生成，再由原reader require_frozen450|
 
 原 core 及 preparation 还会写其原诊断/原矩阵文件；本表不授权删掉它们或缩短科学输出。完整因素与原大数组只在调用方自有临时根中保留，root15禁止将它们当仓库/Release/大日志附件提交。
 

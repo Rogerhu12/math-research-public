@@ -14,10 +14,10 @@
 
 当前完整科学参数文件：
 
-| 文件 | 字节 | SHA-256 | Git blob |
+|文件|字节|SHA-256|Git blob|
 |---|---:|---|---|
-| science | 97019 | `89b437a4986b3172d281b4928353072d15a15f2cebbb7a1fd8d973880d5166ca` | `598b4cdf62021a66b54c22b71171722027f1c0b5` |
-| pure | 86221 | `f627447f7887bdc9d7f257b4d0772173556683501cd5fa9f1e39890ec7ac7f64` | `53655fce8344040770e02295898a1c4ae9a06ebf` |
+|science|97019|`89b437a4986b3172d281b4928353072d15a15f2cebbb7a1fd8d973880d5166ca`|`598b4cdf62021a66b54c22b71171722027f1c0b5`|
+|pure|86221|`f627447f7887bdc9d7f257b4d0772173556683501cd5fa9f1e39890ec7ac7f64`|`53655fce8344040770e02295898a1c4ae9a06ebf`|
 
 完整路径分别是 `topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-bhalf-mu001-science-complete-ready.json` 与 `topics/visible-flex-larger-amplitude/computations/fixed-fejer-meridian-bhalf-mu001-pure-complete-ready.json`。这两个完整文件保有157／7个 argv 词、科学458个正式选择器、原48个实时字段，以及完整137个当前科学来源角色和所有原120对来源身份。本包没有复制省略版科学命令来替代它们。
 
@@ -43,11 +43,11 @@ $[5S/32,11S/32]$ 与 $[21S/32,27S/32]$。
 其完整输入场为
 `{work}/fixed-fejer-meridian-batched-bhalf-mu001-first/report.json`。
 
-| 步骤 | argv 词 | 原 scalar 选择器 | 当前报告 |
+|步骤|argv 词|原 scalar 选择器|当前报告|
 |---|---:|---:|---|
-| normal | 38 | 36 | `{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json` |
-| geometry | 8 | 48 | `{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json` |
-| closed | 8 | 66 | `{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1/report.json` |
+|normal|38|36|`{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-normal-root-and-sixjet-fees-v1/report.json`|
+|geometry|8|48|`{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-continuous-gram-curvature-support-v1/report.json`|
+|closed|8|66|`{work}/fixed-fejer-meridian-batched-bhalf-mu001-first-R722-complete-closed-phase-grip-v1/report.json`|
 
 三个完整 ready 中保留每个 argv 词、全部 outputs，以及每一个 summary 标签与表达式。原 `parent_bundle=fixed-fejer-reference/reference.npz` 和三个 script 路径不变。summary 只改变当前报告对象的外层路径键，内部36／48／66个标签—表达式映射逐字保留，没有新建简略字段清单替代它们。
 
@@ -82,11 +82,11 @@ R716 外管副件路径仍为：
 `6167a8bd8fd01c984095e705874e7516ea3fcb6c`
 的完整 run19 参数。其确切身份如下：
 
-| 父 ready | 字节 | SHA-256 | Git blob |
+|父 ready|字节|SHA-256|Git blob|
 |---|---:|---|---|
-| normal | 49322 | `14e6ac6d8e95721a8fc1ddf983c7d3c67258f9daa41d01fefab955491d74d39a` | `bae2aeb057b0d1c58d6520038a3467bb4b2548b9` |
-| geometry | 48299 | `d43d408cb4612a8998256e4e0d85085bb4041f0abf7e47dc89e5dd6b3e0874cc` | `bab97b529ea6e68d19fbd92335bd7064ef283202` |
-| closed | 74772 | `6ea0e0482697134be32ef6ff080aea7007297116c2ad679a874087e61e3c972f` | `f5392f425a12a8b219f517f235c368e29e66f7ff` |
+|normal|49322|`14e6ac6d8e95721a8fc1ddf983c7d3c67258f9daa41d01fefab955491d74d39a`|`bae2aeb057b0d1c58d6520038a3467bb4b2548b9`|
+|geometry|48299|`d43d408cb4612a8998256e4e0d85085bb4041f0abf7e47dc89e5dd6b3e0874cc`|`bab97b529ea6e68d19fbd92335bd7064ef283202`|
+|closed|74772|`6ea0e0482697134be32ef6ff080aea7007297116c2ad679a874087e61e3c972f`|`f5392f425a12a8b219f517f235c368e29e66f7ff`|
 
 原文件的全部文字都作为可逆变换的父字节读取；原正文并非一律等于重新 pretty-print 的 JSON。因此构造器采用顶层 JSON token span 的精确文本替换，而非声称普通 stringify 能恢复父的特殊空白。
 
@@ -118,11 +118,11 @@ node topics/visible-flex-larger-amplitude/scripts/resume_20261126/reproduce_fixe
 
 三份最终 ready 的身份为：
 
-| ready | 字节 | SHA-256 | Git blob |
+|ready|字节|SHA-256|Git blob|
 |---|---:|---|---|
-| normal | 61812 | `e0b3728a65788157abb245058fccbc477714e181ec34da8e9d1459a555a28d3e` | `d2dfbda375f6dc896d994de865ccd40017066757` |
-| geometry | 59207 | `d971eeb39b6c3b40b1531f68b8f10a039161a441ff1f19255b754305a6ab461a` | `6f1da76a472d17f54512855e71ad946016b87061` |
-| closed | 92335 | `a6277fb071145363b2533e59e6aafd86f2ca4ba4b9a40579ed461846fb9964f6` | `e60b4bbcf83f7b9457b40ae4ba40d46ea6c3e34f` |
+|normal|61812|`e0b3728a65788157abb245058fccbc477714e181ec34da8e9d1459a555a28d3e`|`d2dfbda375f6dc896d994de865ccd40017066757`|
+|geometry|59207|`d971eeb39b6c3b40b1531f68b8f10a039161a441ff1f19255b754305a6ab461a`|`6f1da76a472d17f54512855e71ad946016b87061`|
+|closed|92335|`a6277fb071145363b2533e59e6aafd86f2ca4ba4b9a40579ed461846fb9964f6`|`e60b4bbcf83f7b9457b40ae4ba40d46ea6c3e34f`|
 
 三份 ready 共 213354 字节，每份均小于100000字节。
 仅将这三个完整 step 组成 `{"steps":[...]}` 的紧凑 JSON 文本含末尾换行时为 20867 字节；这只是明确对象的字节数，不冒充根实际控制器队列的最终大小。root 保留唯一发布、队列和执行调度职责，实际队列仍须完整保留其原格式与正在等待的步骤。

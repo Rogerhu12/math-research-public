@@ -12,12 +12,12 @@
 
 ## 2. 冻结来源
 
-| 角色 | 文件 | 字节 | SHA256 |
+|角色|文件|字节|SHA256|
 |---|---|---:|---|
-| 新 reader | `root_20261115_small_core_nine_control_curved_scalar_readout.py` | 30892 | `f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d` |
-| 原 reader，仅比较 | `root_20261115_small_core_six_control_curved_scalar_readout.py` | 以原文件为准 | `3e2c0515ee9759162e3736915674c86ca9a56441f2a7561df9dc09d37fea4d45` |
-| 九 family，原样读取来源 | `geometry_20261115_small_core_nine_control_family.py` | 44390 | `086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629` |
-| 九 search，原样读取来源 | `geometry_20261115_small_core_nine_control_curved_recipe.py` | 54884 | `824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf` |
+|新 reader|`root_20261115_small_core_nine_control_curved_scalar_readout.py`|30892|`f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d`|
+|原 reader，仅比较|`root_20261115_small_core_six_control_curved_scalar_readout.py`|以原文件为准|`3e2c0515ee9759162e3736915674c86ca9a56441f2a7561df9dc09d37fea4d45`|
+|九 family，原样读取来源|`geometry_20261115_small_core_nine_control_family.py`|44390|`086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`|
+|九 search，原样读取来源|`geometry_20261115_small_core_nine_control_curved_recipe.py`|54884|`824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf`|
 
 建议目标路径为题目 `computations/` 下同 basename。本地交付目录为 `/tmp/visible-small-core-nine-reader/`；完整旧到新差异为 reader basename 加 `.diff`。source-only 检查文件 `nine-control-segmented-reader-source-only-check.json` 为3543字节、SHA256 `d70b0d2dd712b1ea64d13a06998a40252a592e35b1a7b7aee9165b8fc959cfbe`。
 
@@ -95,14 +95,14 @@ END_VISIBLE_NINE_CONTROL_OUTER_000_PART_00000
 
 能放入一段的 JSON 值用 `value` 原样存储。否则按下表保持其完整结构：
 
-| operation | 声明或内容 | 重建责任 |
+|operation|声明或内容|重建责任|
 |---|---|---|
-| `value` | 某 path 的完整 value | 直接设置该值 |
-| `begin_object` | 原对象 entry_count | 创建对象，后续按所有原 key 填满 |
-| `begin_list` | 原列表 length | 创建该长度的列表，不省元素 |
-| `list_items` | start、stop、完整 items | 按原半开索引区间放回全部元素 |
-| `begin_string` | 原 codepoint_length、UTF-8 bytes/SHA | 创建原长度字符串序列 |
-| `string_slice` | start、stop、完整 text | 按 Unicode codepoint 索引原样拼回 |
+|`value`|某 path 的完整 value|直接设置该值|
+|`begin_object`|原对象 entry_count|创建对象，后续按所有原 key 填满|
+|`begin_list`|原列表 length|创建该长度的列表，不省元素|
+|`list_items`|start、stop、完整 items|按原半开索引区间放回全部元素|
+|`begin_string`|原 codepoint_length、UTF-8 bytes/SHA|创建原长度字符串序列|
+|`string_slice`|start、stop、完整 text|按 Unicode codepoint 索引原样拼回|
 
 对象按原 JSON key 的排序遍历；列表保原顺序。完整单个列表项若仍过大，递归拆该项的结构。长字符串仅分成连续、无遗漏的原字符片段，不使用 repr 或截断替换原字符串。数值不做量纲转换、舍入或再计算。极端单一不可框定 path/标量失败时明确报告传输失败，不假造完整读回。
 

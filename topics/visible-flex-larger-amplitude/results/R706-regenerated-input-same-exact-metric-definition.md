@@ -19,14 +19,14 @@ run05 warm 130.617365684 s。完整 warm bundle SHA256 为
 实际源提交 `be84fce832419adb10f0b714633a254943f88ade`。科学 report 为 29,795 bytes，SHA256
 `9a97bb6a615618c0be5e5e87f2cc059e292e548451ca23ccc4889a8b9cb3f846`。
 
-| 项目 | 原03b | Run05 实际 |
+|项目|原03b|Run05 实际|
 |---|---|---|
-| reference bundle | `0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1` | `59027f3a144f8f0feb59e378b058178c781856803e6e704db8a6ff689b45d90f` |
-| observation carrier | `b0257d9e03da36a422eab4e424942d38ccf817ac40ceb3b42be4378b1260966f` | `dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0` |
-| node report | `9066125cc62b2ad911704e739cf8646e502f44b26fd42df532ff608418d35b26` | `2ec37435284048be6fbcde71c03d462692bfc708103ef553a35c570d51b3ee3c` |
-| scalar 文件 | `d35379dc7a7f83f48acc601116f94049a00f66e4eb0a11b15fba00331e27f830` | `0ee422aef7efcf8f307a3bd4c58f7f1bffd9bb581d889b1ce509167253d7a535` |
-| reference model identity | `3f62a03da637495af340f8da6ac31f0d7993fa6e769f7bcab1ed45b8dc7f19b2` | `035b6f6d19f76b2e3c8f97c4d85922734e1f63b3ea9ab2a57c23630b3c697b7e` |
-| scalar profile identity | `6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb` | `e71b374557c5efa07ce2b5795c73f3e5b3a50d10d125b40c1f1682af37742350` |
+|reference bundle|`0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1`|`59027f3a144f8f0feb59e378b058178c781856803e6e704db8a6ff689b45d90f`|
+|observation carrier|`b0257d9e03da36a422eab4e424942d38ccf817ac40ceb3b42be4378b1260966f`|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|
+|node report|`9066125cc62b2ad911704e739cf8646e502f44b26fd42df532ff608418d35b26`|`2ec37435284048be6fbcde71c03d462692bfc708103ef553a35c570d51b3ee3c`|
+|scalar 文件|`d35379dc7a7f83f48acc601116f94049a00f66e4eb0a11b15fba00331e27f830`|`0ee422aef7efcf8f307a3bd4c58f7f1bffd9bb581d889b1ce509167253d7a535`|
+|reference model identity|`3f62a03da637495af340f8da6ac31f0d7993fa6e769f7bcab1ed45b8dc7f19b2`|`035b6f6d19f76b2e3c8f97c4d85922734e1f63b3ea9ab2a57c23630b3c697b7e`|
+|scalar profile identity|`6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb`|`e71b374557c5efa07ce2b5795c73f3e5b3a50d10d125b40c1f1682af37742350`|
 
 实际 M160/J923/N2048/P7377 同；new_height 的 binary64 数值同为 1.9470544370684175，warm_height 同为 1.9479520470229232，radius carrier hex 同为 `0x1.2124d67c6a7adp-1`。
 
@@ -62,17 +62,17 @@ $$
 
 初末已公开数值逐值对照：
 
-| 实际量 | 两个 run 的对应摘要值 |
+|实际量|两个 run 的对应摘要值|
 |---|---:|
-| 初 Phi | 213.89131075534186 |
-| 末 Phi | 212.14818770844644 |
-| 初 max relative Gram | .5170375580125983 |
-| 末 max relative Gram | .5154401838413587 |
-| 末有限 K product | .749220230610006 |
-| 末最大物理 g | −.024554299879619434 |
-| 末曲率 / 半径地址数 | 1283 / 262 |
-| 末 μ | .01 |
-| 实际 metric 接受 / restoration 方向 | 1 / 0 |
+|初 Phi|213.89131075534186|
+|末 Phi|212.14818770844644|
+|初 max relative Gram|.5170375580125983|
+|末 max relative Gram|.5154401838413587|
+|末有限 K product|.749220230610006|
+|末最大物理 g|−.024554299879619434|
+|末曲率 / 半径地址数|1283 / 262|
+|末 μ|.01|
+|实际 metric 接受 / restoration 方向|1 / 0|
 
 其余已公开的五类幅度值、root residual/rho、调用计数、全点/双支标志也逐值相同；有变化的是来源/父/模型/NPZ身份、setup/总时间与 RSS。这样的紧凑一致性仍不能替代完整向量或地址集合的实际 hash。
 

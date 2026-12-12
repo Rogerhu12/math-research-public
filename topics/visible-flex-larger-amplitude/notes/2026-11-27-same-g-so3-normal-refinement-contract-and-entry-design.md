@@ -55,17 +55,17 @@ $$
 
 以下是直接源码阅读所得，不是数值失败归因。
 
-| 完整源/方法 | 当前约束 | 新入口的处理 |
+|完整源/方法|当前约束|新入口的处理|
 |---|---|---|
-| `so3_axisymmetric_reference.py`，4e65577…，`AxisymmetricReferenceContext.from_files` | 原参考固定 $M_*=160,J_*=923$、7377 个观察；验证完整原文件身份 | 保留这个冻结参考验证器，不把 fine 节点或新维度伪装成旧原参考 |
-| 同源 `create_problem` | 明确只接受 $N=2048$ | 新观察上下文独立建立；原参考上下文保持不变 |
-| `so3_supported_smooth_triangle_meridian_operator.py`，6a80361…，构造器 | 当前 $M,J$ 直接取自原参考，`parent_core` 与 `freq` 共用 | 独立 `reference_context/reference_freq/reference_core` 与 `current_layout/current_freq` |
-| 同源 `_angular_nodes` | SO3 三个世界轴频率槽 | 用第4节准确排布，不用旧 R676 `pad_modes` |
-| a62c245… normal 的 `_chart` | 当前 `freq` 与冻结 `parent_core` 相乘 | 明确只用冻结参考频率；当前 `_core_and_cap` 的逆图用当前频率 |
-| 3e478bbe… calibration | baseline 是当前 base.initial 且与原 parent_core 全数组相等 | 新 source 明确验证原参考初点在新布局中的准确嵌入；保原 seed 与原 baseline 身份，另记新布局 point SHA |
-| 307ebae… literal-Q binder | definition 含实际 base 与 initial-full-point 身份 | 独立精化 binder 重绑来源/布局；十八字、准确支撑和数学 Q 保持，不能冒旧 definition SHA |
-| c79c7f7… material memory | 固定原 $J/P/N$、mesh 与原 context.core；没有固定当前自由 $M$ | **M-only 可直接继续用这套完整旧 E**，只要冻结 context 与全部原地址仍实际相同；radial/N 才需要独立完整迁移消费者 |
-| geometry/driver/reader/可选性能 helper | 完整 source/schema、模型、norm、实际布局守卫 | 为新模型生成完整独立源并逐角色绑定；不改已排旧源，不放宽旧消费者来偷收新场 |
+|`so3_axisymmetric_reference.py`，4e65577…，`AxisymmetricReferenceContext.from_files`|原参考固定 $M_*=160,J_*=923$、7377 个观察；验证完整原文件身份|保留这个冻结参考验证器，不把 fine 节点或新维度伪装成旧原参考|
+|同源 `create_problem`|明确只接受 $N=2048$|新观察上下文独立建立；原参考上下文保持不变|
+|`so3_supported_smooth_triangle_meridian_operator.py`，6a80361…，构造器|当前 $M,J$ 直接取自原参考，`parent_core` 与 `freq` 共用|独立 `reference_context/reference_freq/reference_core` 与 `current_layout/current_freq`|
+|同源 `_angular_nodes`|SO3 三个世界轴频率槽|用第4节准确排布，不用旧 R676 `pad_modes`|
+|a62c245… normal 的 `_chart`|当前 `freq` 与冻结 `parent_core` 相乘|明确只用冻结参考频率；当前 `_core_and_cap` 的逆图用当前频率|
+|3e478bbe… calibration|baseline 是当前 base.initial 且与原 parent_core 全数组相等|新 source 明确验证原参考初点在新布局中的准确嵌入；保原 seed 与原 baseline 身份，另记新布局 point SHA|
+|307ebae… literal-Q binder|definition 含实际 base 与 initial-full-point 身份|独立精化 binder 重绑来源/布局；十八字、准确支撑和数学 Q 保持，不能冒旧 definition SHA|
+|c79c7f7… material memory|固定原 $J/P/N$、mesh 与原 context.core；没有固定当前自由 $M$|**M-only 可直接继续用这套完整旧 E**，只要冻结 context 与全部原地址仍实际相同；radial/N 才需要独立完整迁移消费者|
+|geometry/driver/reader/可选性能 helper|完整 source/schema、模型、norm、实际布局守卫|为新模型生成完整独立源并逐角色绑定；不改已排旧源，不放宽旧消费者来偷收新场|
 
 当前标准 SO3 合成是直接 sin/cos 矩阵乘法，不是旧 q 的 FFT/DCT。因此 R678 的 $N>4M$ 不是此新算子的数学定义域条件。可明确选择 $160\to320$、保持 $N=2048$ 作为一个具体首实验，但不把该选择当作一般 SO3 别名已消或新前门。$\exp(\omega\times)$ 及隐式 core/normal 链本来就不具有旧有限角带宽。
 
@@ -223,15 +223,15 @@ N-only 不改变当前自由布局和数学母范数，但会请求新角的参�
 
 拟定接口如下，文件名是设计名，尚未生成：
 
-| 新完整源 | 真正职责 |
+|新完整源|真正职责|
 |---|---|
-| `so3_fixed_reference_refinement_layout.py` | 全 source/model/父报告绑定；current M/J 与 frozen M0/J0 分离；SO3 三频道注入；完整当前 point 与原 baseline 嵌入记录 |
-| `so3_refined_fixed_seed_meridian_operator.py` | 新 base 完整布局；旧数学旋转/全 free/core/H 保留；固定图与当前逆图各用其正确频率；完整 norm |
-| `so3_refined_reference_centred_normal_operator.py` | 全32段及角6m/9m/外 J/J*保留；准确同 seed/Q/gamma；新 calibration 与 baseline-layout 身份；六 jet raw-lift不删 |
-| `so3_refined_reference_binding.py` | 精确旧参考/Q/input→新布局来源重绑；不改变十八字或 seed definition；正常 restart 仅收同新完整模型 |
-| `so3_refined_geometry.py` | 新严格 source guard，全原 scan/192-prefix/幅度/typed/全E；原 matrix 不搬维度 |
-| 完整 driver/launcher/pure-reader | 用当前真实算法全体，保历史与 actual terminal μ；分别记录 transfer initial、native final/common-parent、失败实际状态 |
-| radial-only 后继 adapter/transfer/observer/envelope | 第7–9节全部准确节点/载体/历史责任；不通过改旧4e或c79标签实现 |
+|`so3_fixed_reference_refinement_layout.py`|全 source/model/父报告绑定；current M/J 与 frozen M0/J0 分离；SO3 三频道注入；完整当前 point 与原 baseline 嵌入记录|
+|`so3_refined_fixed_seed_meridian_operator.py`|新 base 完整布局；旧数学旋转/全 free/core/H 保留；固定图与当前逆图各用其正确频率；完整 norm|
+|`so3_refined_reference_centred_normal_operator.py`|全32段及角6m/9m/外 J/J*保留；准确同 seed/Q/gamma；新 calibration 与 baseline-layout 身份；六 jet raw-lift不删|
+|`so3_refined_reference_binding.py`|精确旧参考/Q/input→新布局来源重绑；不改变十八字或 seed definition；正常 restart 仅收同新完整模型|
+|`so3_refined_geometry.py`|新严格 source guard，全原 scan/192-prefix/幅度/typed/全E；原 matrix 不搬维度|
+|完整 driver/launcher/pure-reader|用当前真实算法全体，保历史与 actual terminal μ；分别记录 transfer initial、native final/common-parent、失败实际状态|
+|radial-only 后继 adapter/transfer/observer/envelope|第7–9节全部准确节点/载体/历史责任；不通过改旧4e或c79标签实现|
 
 对已有 C1、detached/adjacent 矩阵性能层：可在新 source 下严格重派生相同数学方法的 guards；如果尚无相应 helper，先使用完整原 AD 也是同一科学方法。不得为复用性能层省掉新变量或上游 frame 导数。是否更快只由真实 Actions 返回说明。
 

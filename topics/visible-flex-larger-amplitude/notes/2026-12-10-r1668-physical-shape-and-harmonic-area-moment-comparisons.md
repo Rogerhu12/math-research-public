@@ -8,9 +8,9 @@ Run [48655307575](https://github.com/Rogerhu12/math-research-public/actions/runs
 
 |Word|Job|Archive, bytes and SHA-256|Whole Gram operator|Final four-label ratio|Whole principal curvature|
 |---:|---:|---|---:|---:|---:|
-| 0 | 149541367678 | 16458854670, 1159839, `80e9cae82f1e292f00a6765a8c1352e352d874ad0de0b6b558bd1f261eba5c29` | 1.304534 | 0.067566 | 7.51498 |
-| 1 | 149541369470 | 16460401116, 1175178, `e62733f2b5de397f6734e2dbbf773c84bbf953b2607579db369f8cb8e1c539bd` | 1.003052 | 0.179380 | 23.35691 |
-| 2 | 149541368362 | 16459079575, 1175467, `5f5f4f009c6ac31db2f8793e79c05792d097db6439e94fd731969dcc64b0c13e` | 0.985328 | 0.197259 | 32.83219 |
+|0|149541367678|16458854670, 1159839, `80e9cae82f1e292f00a6765a8c1352e352d874ad0de0b6b558bd1f261eba5c29`|1.304534|0.067566|7.51498|
+|1|149541369470|16460401116, 1175178, `e62733f2b5de397f6734e2dbbf773c84bbf953b2607579db369f8cb8e1c539bd`|1.003052|0.179380|23.35691|
+|2|149541368362|16459079575, 1175467, `5f5f4f009c6ac31db2f8793e79c05792d097db6439e94fd731969dcc64b0c13e`|0.985328|0.197259|32.83219|
 
 ## Direct normal and tangent corrections in a harmonic chart
 
@@ -20,9 +20,9 @@ One original job (word 1, 149546774111) stopped before the physical fit. The bra
 
 |Word|Job|Archive, bytes and SHA-256|Final Gram operator|Final marked pair / initial diameter|Initial curvature|Final curvature|
 |---:|---:|---|---:|---:|---:|---:|
-| 0 | 149546774023 | 16460717949, 1157223, `fc8400dfde6d735c3f173ebc820f21c17ea34a999569de6c54599ed8f54bfb01` | 7.96673 | 0.462452 | 7.8706 | 27.2269 |
-| 1 | 149549587273 | 16462171337, 1212476, `13bb308992ca228cad842b5380a87e48e2b15955f664a3b2036a8edc42acb705` | 10.31583 | 0.493691 | 5.6478 | 9.5824 |
-| 2 | 149546773327 | 16461226551, 1202015, `76068d233d8e677f66f8f044f21ff4cd32938f358888cc8a26ca9a37f61b1c58` | 10.35930 | 0.511654 | 4.8503 | 6.4074 |
+|0|149546774023|16460717949, 1157223, `fc8400dfde6d735c3f173ebc820f21c17ea34a999569de6c54599ed8f54bfb01`|7.96673|0.462452|7.8706|27.2269|
+|1|149549587273|16462171337, 1212476, `13bb308992ca228cad842b5380a87e48e2b15955f664a3b2036a8edc42acb705`|10.31583|0.493691|5.6478|9.5824|
+|2|149546773327|16461226551, 1202015, `76068d233d8e677f66f8f044f21ff4cd32938f358888cc8a26ca9a37f61b1c58`|10.35930|0.511654|4.8503|6.4074|
 
 The interrupted pre-fit word also retains archive 16460725961, 160 bytes, SHA-256 `5b252667a04092b63e19ae5909556bbcd9bfe4ab7cae22783aec89c8dc2d448b`. All three completed physical mothers clear the sampled material target and exceed the required curvature ceiling on the initial surface. Their finite Gram errors also exceed the tolerance.
 
@@ -32,9 +32,9 @@ Run [48663649842](https://github.com/Rogerhu12/math-research-public/actions/runs
 
 |Word|Normal modes, harmonic and moment degrees|Job|Archive, bytes and SHA-256|Initial / final objective|Finite-difference Jacobian check|
 |---:|---|---:|---|---|---:|
-| 0 | 2, 1, 3, 4 | 149570910597 | 16463119033, 1153091, `7843cbbde220411a5e0e4a267572f8af0e8ec495900da005c463c02b61bf83e9` | 0.139954 / 0.0567186 | 2.074e-9 |
-| 1 | 2, 2, 4, 5 | 149570910035 | 16462842584, 1152317, `0c94c59849295e95418c783172f4834cba3817d7a7acfa1a3ec47928182fae3f` | 0.0502501 / 0.00298862 | 1.924e-9 |
-| 2 | 3, 2, 5, 6 | 149570910548 | 16463372292, 1152370, `83c45b356f15ab53d0375e764c842d5d41a06035669e2beeb0d9c94077013390` | 0.0508277 / 0.00274076 | 3.607e-9 |
+|0|2, 1, 3, 4|149570910597|16463119033, 1153091, `7843cbbde220411a5e0e4a267572f8af0e8ec495900da005c463c02b61bf83e9`|0.139954 / 0.0567186|2.074e-9|
+|1|2, 2, 4, 5|149570910035|16462842584, 1152317, `0c94c59849295e95418c783172f4834cba3817d7a7acfa1a3ec47928182fae3f`|0.0502501 / 0.00298862|1.924e-9|
+|2|3, 2, 5, 6|149570910548|16463372292, 1152370, `83c45b356f15ab53d0375e764c842d5d41a06035669e2beeb0d9c94077013390`|0.0508277 / 0.00274076|3.607e-9|
 
 |Word|New initial diameter, sample|Initial curvature|Terminal Gram operator|Whole-time Gram operator, sample|Terminal marked pair / diameter|Terminal normalized density range|Terminal normal radius / diameter, sample|
 |---:|---:|---:|---:|---:|---:|---|---:|

@@ -2,14 +2,14 @@
 
 **Numerical evidence.** For the two R2016 clocks the apparent residual near the final latitude falls sharply when evaluated in the smooth physical tensor increments before converting to the characteristic variables of R2120. At 1024 angular nodes the largest sampled characteristic residual is $2.98\cdot10^{-11}$ at clock 30 and $1.05\cdot10^{-11}$ at clock 32. This identifies a prospective trial for the R2120 a posteriori proof. The measurements use discrete derivatives and a linearized propagation estimate, so they give no directed bound for an exact solution.
 
-| Clock | Angular × radial nodes | Largest characteristic residual | Largest propagated characteristic error estimate at the final rim | Two-boundary load error estimate | Polar-zero load error estimate |
-| --- | --- | ---: | ---: | ---: | ---: |
-| 30 | 384 × 129 | $4.680\cdot10^{-8}$ | $2.100\cdot10^{-9}$ | $5.139\cdot10^{-8}$ | $6.747\cdot10^{-8}$ |
-| 30 | 768 × 257 | $9.217\cdot10^{-11}$ | $1.508\cdot10^{-11}$ | $1.400\cdot10^{-10}$ | $1.838\cdot10^{-10}$ |
-| 30 | 1024 × 513 | $2.980\cdot10^{-11}$ | $4.885\cdot10^{-12}$ | $4.295\cdot10^{-11}$ | $5.662\cdot10^{-11}$ |
-| 32 | 384 × 129 | $3.974\cdot10^{-8}$ | $1.758\cdot10^{-9}$ | $4.649\cdot10^{-8}$ | $5.985\cdot10^{-8}$ |
-| 32 | 768 × 257 | $3.141\cdot10^{-11}$ | $7.964\cdot10^{-12}$ | $1.373\cdot10^{-10}$ | $1.762\cdot10^{-10}$ |
-| 32 | 1024 × 513 | $1.046\cdot10^{-11}$ | $2.583\cdot10^{-12}$ | $4.393\cdot10^{-11}$ | $5.639\cdot10^{-11}$ |
+|Clock|Angular × radial nodes|Largest characteristic residual|Largest propagated characteristic error estimate at the final rim|Two-boundary load error estimate|Polar-zero load error estimate|
+|---|---|---:|---:|---:|---:|
+|30|384 × 129|$4.680\cdot10^{-8}$|$2.100\cdot10^{-9}$|$5.139\cdot10^{-8}$|$6.747\cdot10^{-8}$|
+|30|768 × 257|$9.217\cdot10^{-11}$|$1.508\cdot10^{-11}$|$1.400\cdot10^{-10}$|$1.838\cdot10^{-10}$|
+|30|1024 × 513|$2.980\cdot10^{-11}$|$4.885\cdot10^{-12}$|$4.295\cdot10^{-11}$|$5.662\cdot10^{-11}$|
+|32|384 × 129|$3.974\cdot10^{-8}$|$1.758\cdot10^{-9}$|$4.649\cdot10^{-8}$|$5.985\cdot10^{-8}$|
+|32|768 × 257|$3.141\cdot10^{-11}$|$7.964\cdot10^{-12}$|$1.373\cdot10^{-10}$|$1.762\cdot10^{-10}$|
+|32|1024 × 513|$1.046\cdot10^{-11}$|$2.583\cdot10^{-12}$|$4.393\cdot10^{-11}$|$5.639\cdot10^{-11}$|
 
 At each level, start at the actual framed waist, integrate the two R2000 conservative increments to $x=27/16$ and use a nine-point radial derivative and Fourier angular derivative on the stored stations. Subtract the affine endpoint Codazzi equations exactly at the formula level. Obtain the two physical residuals $R_n,R_m$, then form $(R_m-sR_n)/n$ and $(R_m-rR_n)/n$. This removes the differentiated square root from the residual near the first change of type. The real Gaussian determinant and its discrete derivatives are still used in the characteristic transport coefficients.
 

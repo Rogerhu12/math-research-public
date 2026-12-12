@@ -12,17 +12,17 @@
 
 ## 2. 真实父身份与输入点
 
-| 项 | 原已完成178r3 |
+|项|原已完成178r3|
 |---|---|
-| run | `43753070697` |
-| source commit | `195cd2d42fe7f73b112022c1f06d50c7e7d9c154` |
-| compute / report job | `132931097320` / `132931551767` |
-| producer schema | `R259-fixed-power-ten-scaled-minimum-norm-Newton-full3-v1` |
-| producer SHA256 | `3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e` |
-| 原 status | 970477 B / `d32b951ea9bdb1aaa1ade19f0844ca4eb96a89bb8fc0943c3cf453d6c22b4d8e` |
-| 单份必要 summary | 80163 B / `d816bef85711aea3dcdc6ef29ed4fcb4aa0ee5a24ca24e9b7ef4a87c2f38fbef` |
-| 参数来源路径 | `final.parameters` |
-| 原结论 | 8次接受、原八方向预算结束；不是非线性 native 或完整非零场 |
+|run|`43753070697`|
+|source commit|`195cd2d42fe7f73b112022c1f06d50c7e7d9c154`|
+|compute / report job|`132931097320` / `132931551767`|
+|producer schema|`R259-fixed-power-ten-scaled-minimum-norm-Newton-full3-v1`|
+|producer SHA256|`3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e`|
+|原 status|970477 B / `d32b951ea9bdb1aaa1ade19f0844ca4eb96a89bb8fc0943c3cf453d6c22b4d8e`|
+|单份必要 summary|80163 B / `d816bef85711aea3dcdc6ef29ed4fcb4aa0ee5a24ca24e9b7ef4a87c2f38fbef`|
+|参数来源路径|`final.parameters`|
+|原结论|8次接受、原八方向预算结束；不是非线性 native 或完整非零场|
 
 配方完整保留这十个真实50位数值输入词。特别是第十词为
 `0.00093743918442139073375164637457095209406810504324798`，不会清零或先投影为 binary64 再重新称为高精度输入。父末三方程原词与父末 merit 仅供新 primal 的逐词只读比较；不相等将记录，不成为新增接受门。原输入词是数值输入，不是准确根、区间证书或高精度真实解。
@@ -90,14 +90,14 @@ $S_j=0.01\max(1,|p^{157}_j|)$，$0\le j<9$，$S_9=0.01$。这里0.01为冻结搜
 
 ## 7. 全局资源、规则同步与清理
 
-| 层 | 固定责任 |
+|层|固定责任|
 |---|---|
-| producer | 原2400秒科学clock，只建立一次，不在16块重置；包含初始、实际搜索和可到达的final消费者 |
-| wrapper child | 原2400秒墙钟，含导入/setup；SIGTERM请求原partial checkpoint |
-| 退出宽限 | 原90秒，随后才能kill；必须wait/reap所有本wrapper启动的child |
-| 元数据reader | 300秒，30秒退出宽限 |
-| science step / job | 50分钟 / 65分钟 |
-| 原规则runner | 原3b8源，2700秒真实pull/rebase/read规则；只更新已核README baseline |
+|producer|原2400秒科学clock，只建立一次，不在16块重置；包含初始、实际搜索和可到达的final消费者|
+|wrapper child|原2400秒墙钟，含导入/setup；SIGTERM请求原partial checkpoint|
+|退出宽限|原90秒，随后才能kill；必须wait/reap所有本wrapper启动的child|
+|元数据reader|300秒，30秒退出宽限|
+|science step / job|50分钟 / 65分钟|
+|原规则runner|原3b8源，2700秒真实pull/rebase/read规则；只更新已核README baseline|
 
 外层child时钟比producer开始更早，可能先达到deadline；这种实际资源partial不把未执行的final重标为通过。初末FD或Arb较长时同样可能未付，不临时缩预算或降门。规则变更导致停止与数学全拒分开。
 
@@ -122,14 +122,14 @@ $S_j=0.01\max(1,|p^{157}_j|)$，$0\le j<9$，$S_9=0.01$。这里0.01为冻结搜
 
 ## 9. 冻结文件、实际入口和完整差异
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| `geometry_20261115_completed_ten_joint_newton_resume.py` | 41433 | `57569d4734ec10f64db71416ab2e61a37db2b724addad64413938c16d803f1d6` |
-| `root_20261115_completed_ten_joint_newton_resume_readout.py` | 23326 | `eed7c6a5de9c83bf7bd6ecffa034bb8e0e57f00dac0c26651d3b6429a404e91d` |
-| `geometry_20261115_completed_ten_joint_newton_resume_temporary.py` | 22267 | `8b9d994b749bdbfc1d2435aeb60f75fe2362aaa19ae4050e988b56abf1e2ca50` |
-| `completed-ten-joint-newton-actual178r3-parameters.json` | 11689 | `ea0aa4ea67fb5a1dbc883cd5b641bc230414516a8a1fa79bf55fd3d1e38cf2bb` |
-| `public-completed-ten-joint-newton-resume-request.json` | 49751 | `6a5ef150715a4ee2256a8bb23e5db8be69f158ca531f1440dada39fb787e8fd9` |
-| `visible-larger-public-completed-ten-joint-newton-resume.yml` | 27272 | `a14fc2eb08e97afed669d4aefac253dd281f95a48806e7ac2e87103d3ae7b721` |
+|`geometry_20261115_completed_ten_joint_newton_resume.py`|41433|`57569d4734ec10f64db71416ab2e61a37db2b724addad64413938c16d803f1d6`|
+|`root_20261115_completed_ten_joint_newton_resume_readout.py`|23326|`eed7c6a5de9c83bf7bd6ecffa034bb8e0e57f00dac0c26651d3b6429a404e91d`|
+|`geometry_20261115_completed_ten_joint_newton_resume_temporary.py`|22267|`8b9d994b749bdbfc1d2435aeb60f75fe2362aaa19ae4050e988b56abf1e2ca50`|
+|`completed-ten-joint-newton-actual178r3-parameters.json`|11689|`ea0aa4ea67fb5a1dbc883cd5b641bc230414516a8a1fa79bf55fd3d1e38cf2bb`|
+|`public-completed-ten-joint-newton-resume-request.json`|49751|`6a5ef150715a4ee2256a8bb23e5db8be69f158ca531f1440dada39fb787e8fd9`|
+|`visible-larger-public-completed-ten-joint-newton-resume.yml`|27272|`a14fc2eb08e97afed669d4aefac253dd281f95a48806e7ac2e87103d3ae7b721`|
 
 科学入口通过wrapper实际传入 `--directions 128 --backtracks 20 --decimal-digits 50 --interval-bits 160 --interval-depth 14 --wall-seconds 2400`，其余四原输入与参数配方由请求路径及真实SHA提供。wrapper一次启动一个科学child，不启动16个重新初始化的owner。
 

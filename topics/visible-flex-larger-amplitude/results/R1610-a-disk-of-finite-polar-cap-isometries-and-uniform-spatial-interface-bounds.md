@@ -23,11 +23,11 @@ The source takes the positive quadratic roots and widens outwards by $.0001$. Si
 
 For $U=D,S$ separately bound the absolute generalized eigenvalues of $(\nabla^2 U,\nabla^2 H)$ by $t_U$. These are the roots of the quadratic with trace $\operatorname{cof}(\nabla^2H):\nabla^2 U/\det(\nabla^2H)$ and determinant $\det(\nabla^2U)/\det(\nabla^2H)$. The directed tests give $k_d>E\sqrt{t_D^2+t_S^2}$ pointwise, hence both Hessians are positive definite on the full amplitude disk. In the boundary gradient and turning formulas put $u=a\cos(2q)+b_1\sin(2q)$, $v=-a\sin(2q)+b_1\cos(2q)$. Their pair ranges over the same disk. The gradients and $w_{ss}$ are affine in $(u,v)$, so gradient squared is convex and the turning margin $\kappa_g(1-w_s^2)-|w_{ss}|$ is concave. Its lower bound and the upper gradient bound therefore follow by checking the whole amplitude circle. The radial and full angular interval calculation uses R1604's finite Taylor and infinite-ray bounds.
 
-| $X$ | $E$ | Maximum squared gradient of both barriers | Minimum projected-turning margin | Ratio boxes |
+|$X$|$E$|Maximum squared gradient of both barriers|Minimum projected-turning margin|Ratio boxes|
 |---:|---:|---:|---:|---:|
-| 4 | .332 | .477697 | .634074 | 307334 |
-| 3.5 | .332 | .845625 | .336983 | 385610 |
-| 3.25 | .20 | .934759 | .253453 | 449146 |
+|4|.332|.477697|.634074|307334|
+|3.5|.332|.845625|.336983|385610|
+|3.25|.20|.934759|.253453|449146|
 
 The subsolution, supersolution, positive-radius graph and strictly positive projected-boundary turning established above are exactly the hypotheses in R1604's application of Guan's Riemannian Dirichlet theorem. Its comparison, finite-regularity approximation and normalization of the flat development apply throughout the compact amplitude disk. Along $a=e\cos\tau$, $b_1=e\sin\tau$, $0\le\tau\le\pi/2$, the solution on each of the two larger-amplitude disks starts at the actual $F_e$ cap and ends with the required diagonal material reflection $q\mapsto-q-\pi/2$ realized by a vertical mirror. Indeed the terminal height and metric are invariant under this reflection, so uniqueness gives the symmetry of the height and normalized development realizes it in space. At every phase the boundary's difference between highest and lowest points is $2e|b(R)|$, exceeding $.09412836$ at $X=4$ and $.13371634$ at $X=3.5$. These are boundary height ranges in the chosen common vertical frame.
 
@@ -59,15 +59,15 @@ $$
 $$
 and half-width $s\epsilon |n_H|$, with $(\partial_r,r^{-1}\partial_q)$ as the normalized polar frame.
 
-| Closed $\alpha$ interval | Certified whole-circle width | Certified boxes |
+|Closed $\alpha$ interval|Certified whole-circle width|Certified boxes|
 |---|---:|---:|
-| $[0,.08]$ | .002790 | 301232 |
-| $[.08,.16]$ | .002628 | 312499 |
-| $[.16,.24]$ | .002142 | 313194 |
-| $[.24,.28]$ | .001332 | 313571 |
-| $[.28,.32]$ | .000806 | 313910 |
-| $[.32,.331]$ | .000199 | 313999 |
-| $[.331,.332]$ | .00001680 | 314043 |
+|$[0,.08]$|.002790|301232|
+|$[.08,.16]$|.002628|312499|
+|$[.16,.24]$|.002142|313194|
+|$[.24,.28]$|.001332|313571|
+|$[.28,.32]$|.000806|313910|
+|$[.32,.331]$|.000199|313999|
+|$[.331,.332]$|.00001680|314043|
 
 ## A residual bound with a fixed physical constant
 

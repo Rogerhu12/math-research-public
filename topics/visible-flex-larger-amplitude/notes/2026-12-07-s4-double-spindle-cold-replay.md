@@ -14,14 +14,14 @@ The frozen diagnostic tensor is $g=16^{-1}\sum_{j=0}^{15}Y_{2\pi j/16}^{*}e$ on 
 
 The measurement uses 81 radial shoulder stations and 128 azimuths per phase. The diameter proxy is twice the maximum sampled distance from the waist-axis center over the caps and shoulders. Each phase uses the analytic full-cap curvature maximum and both principal curvatures computed from the six Cartesian shoulder jets. The curvature product uses the initial centered diameter proxy throughout. The following are finite-grid measurements.
 
-| Quantity | Measured value |
-| --- | ---: |
-| Initial centered diameter proxy | 2.727107406517696 |
-| Maximum full curvature times the initial proxy | 9.56532343065711 |
-| Minimum outward support over both complete charts | 0.4855437849388081 |
-| Initial quarter-shift four-label lower bound divided by the initial proxy | 0.22715450701656636 |
-| Maximum error against the single frozen reference tensor | 0.5147169968568196 |
-| Vertices and triangles per mesh | 12,194 and 24,384 |
+|Quantity|Measured value|
+|---|---:|
+|Initial centered diameter proxy|2.727107406517696|
+|Maximum full curvature times the initial proxy|9.56532343065711|
+|Minimum outward support over both complete charts|0.4855437849388081|
+|Initial quarter-shift four-label lower bound divided by the initial proxy|0.22715450701656636|
+|Maximum error against the single frozen reference tensor|0.5147169968568196|
+|Vertices and triangles per mesh|12,194 and 24,384|
 
 The four labels consist of two half-turn-related northern points and their two southern copies. For a comparison of two material angles on that latitude, their rigid-motion minimax is the distance between the pairs of cylindrical radii and absolute axial heights relative to the waist center. This gives a lower bound for the complete labeled surfaces. Three angular quadratures with 64, 128 and 256 nodes estimate oriented enclosed volumes of 5.379478910306827 at phase zero and 5.3819582245848085 at phase $\pi/4$ on the last grid. The corresponding surface areas are 16.63872785788565 and 16.640313654285464. The separate continuous certificate [R1375](../results/R1375-a-thick-macroscopic-s4-double-spindle-comparison.md) now proves all-time reach and positive unlabeled image displacement for this same fitted word. The all-domain common-metric bound and fixed-input convergence remain open.
 
@@ -38,18 +38,18 @@ python computations/spindle_s4_body.py work/axes.json --resume work/body1.json -
 python computations/s4_spindle_clock.py work/body2.json --out work/movie --q 128 --t 81 --phases 17
 ```
 
-| Source or generated replay artifact | SHA-256 |
-| --- | --- |
-| `spindle_s4_axes.py` | `c3860a71e6490604a867d8f5af0dcadee9790c27387cd68d8646b63a412bb65c` |
-| `spindle_s4_body.py` | `52b2d07193712a34e013d82f38c772aba5913bbbd6a4080e00cdd5a173b14b42` |
-| `s4_spindle_clock.py` | `b16e7bddbe3cac061336ce70edb9b76133bb431ef6a7d3fb97ebdec489b18a3f` |
-| `work/axes.json` | `d2d168669e5f557e79ca7512ffc97a1585e3d72b109c16459d85e2890b80ba6c` |
-| `work/body1.json` | `723e8cfd90ed96f5d11e3b78b37c17241a24aff4b7547a9c6a307bd90ad30246` |
-| `work/body2.json` | `ae08ac4402507d1074873df7ab83eedf2fd31e7be8d5e46ec91b5383a08342a1` |
-| `work/movie/phase0.obj` | `d56da3a858f27c4f9cb2712d819c2f149d0ede071cc2025c8c7da3f93160f964` |
-| `work/movie/phase1.obj` | `dfc8a27be7c0fe815ab27e808aad09e263355310b37e99ed68fcd06a9025cb65` |
-| `work/movie/phase2.obj` | `c2572d2766826634696e17897948ff810cef33d65b599893e869338444633038` |
-| `work/movie/receipt.json` | `f93399efa39e731242a3a33f62c42f413795bf0bd2eaef5d8c5d03dda8d3204a` |
+|Source or generated replay artifact|SHA-256|
+|---|---|
+|`spindle_s4_axes.py`|`c3860a71e6490604a867d8f5af0dcadee9790c27387cd68d8646b63a412bb65c`|
+|`spindle_s4_body.py`|`52b2d07193712a34e013d82f38c772aba5913bbbd6a4080e00cdd5a173b14b42`|
+|`s4_spindle_clock.py`|`b16e7bddbe3cac061336ce70edb9b76133bb431ef6a7d3fb97ebdec489b18a3f`|
+|`work/axes.json`|`d2d168669e5f557e79ca7512ffc97a1585e3d72b109c16459d85e2890b80ba6c`|
+|`work/body1.json`|`723e8cfd90ed96f5d11e3b78b37c17241a24aff4b7547a9c6a307bd90ad30246`|
+|`work/body2.json`|`ae08ac4402507d1074873df7ab83eedf2fd31e7be8d5e46ec91b5383a08342a1`|
+|`work/movie/phase0.obj`|`d56da3a858f27c4f9cb2712d819c2f149d0ede071cc2025c8c7da3f93160f964`|
+|`work/movie/phase1.obj`|`dfc8a27be7c0fe815ab27e808aad09e263355310b37e99ed68fcd06a9025cb65`|
+|`work/movie/phase2.obj`|`c2572d2766826634696e17897948ff810cef33d65b599893e869338444633038`|
+|`work/movie/receipt.json`|`f93399efa39e731242a3a33f62c42f413795bf0bd2eaef5d8c5d03dda8d3204a`|
 
 
 The complete source links are [spindle_s4_axes.py](../computations/spindle_s4_axes.py), [spindle_s4_body.py](../computations/spindle_s4_body.py), [s4_spindle_clock.py](../computations/s4_spindle_clock.py), [export_s4_surface.py](../computations/export_s4_surface.py), [cert_s4_global.cpp](../computations/cert_s4_global.cpp). Generated arrays and meshes are runtime artifacts, not committed inputs.

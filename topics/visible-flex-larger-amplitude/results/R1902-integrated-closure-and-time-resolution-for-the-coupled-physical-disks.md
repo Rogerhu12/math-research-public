@@ -11,10 +11,10 @@ Since the waist is integrated from its true angular derivative, this is exactly 
 
 Run 48758038327 used WORD=0, PART=waist, the R1894 dependencies and Python 3.12. These were two distinct enlargements of the same verified restart. The shape orders are the numbers of angular and radial controls in the two regions as in R1894, followed by the number of time coefficients.
 
-| SECTION | Orders | $\gamma$ | Fit grid $(x,q,\rho,t)$ | Steps accepted / requested | Independent field grid |
+|SECTION|Orders|$\gamma$|Fit grid $(x,q,\rho,t)$|Steps accepted / requested|Independent field grid|
 |---|---|---|---|---|---|
-| 0 | 16,15,14,7,5 | 1.75 | 30,43,19,9 | 20 / 20 | 51,79,23,15 |
-| 1 | 20,18,16,8,3 | .40 | 37,51,22,7 | 21 / 23 | 58,83,26,13 |
+|0|16,15,14,7,5|1.75|30,43,19,9|20 / 20|51,79,23,15|
+|1|20,18,16,8,3|.40|37,51,22,7|21 / 23|58,83,26,13|
 
 Both derivative contractions at perturbation $2\cdot10^{-7}$ agree within $9\cdot10^{-11}$ in the normalization of R1894. Section 0 reduces its squared objective from .000730770 to .000147973. Section 1 reduces its own objective from .000311982 to .000255671, exhausting all 18 damping trials at step 22. It retained the 21-step solution and computed all diagnostics. The final two steps remain unaccepted.
 
@@ -22,11 +22,11 @@ Both derivative contractions at perturbation $2\cdot10^{-7}$ agree within $9\cdo
 
 The physical grids were $97\times320$ and $113\times352$ at all $t=j/24$. The longitudinal error is at rounding level. Each row below is a spatial maximum at the indicated time in the original mixed and angular normalization.
 
-| Phase | Section 0 mixed | Section 0 angular | Section 1 mixed | Section 1 angular |
+|Phase|Section 0 mixed|Section 0 angular|Section 1 mixed|Section 1 angular|
 |---|---:|---:|---:|---:|
-| 1/24 | .004447 | .011012 | .007105 | .022216 |
-| 1/8 | .003171 | .005610 | .010748 | .026645 |
-| 1/2 | .002242 | .002431 | .003926 | .005456 |
+|1/24|.004447|.011012|.007105|.022216|
+|1/8|.003171|.005610|.010748|.026645|
+|1/2|.002242|.002431|.003926|.005456|
 
 The first independent field check still has a closure component above .01989, disk equation error above .01935, and a rim transverse mismatch above .000438. A lower integrated residual has not eliminated those local errors. Time degree, space degree and penalty weight changed together, so these two tests do not isolate the causal effect of any one change. For a separate test of the time restriction, one can extract individual phases of section 0, release the waist under exact inversion compatibility, and retain the same endpoints and cap metric.
 

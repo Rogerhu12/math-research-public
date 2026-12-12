@@ -10,20 +10,20 @@
 
 ## 2. 源码与真正的父场
 
-| 项目 | 实际身份 |
+|项目|实际身份|
 |---|---|
-| 完整 launcher | `launch_so3_cached_interior_separation_soc.py`；SHA256 `6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e` |
-| 完整科学 driver | SHA256 `892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8` |
-| 实际科学源码提交 | `cbe78160ad9a65743ff6bfa49cc4b8623c90ed46` |
-| 完整行 helper | `e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021` |
-| 全行投影源 | `a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e` |
-| 固定物理参考 bundle | `d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04` |
-| 真正自由变量 restart / 初始 bundle | `75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3` |
-| restart 报告 | `e62c283ee56a36e82e626762f002c484a5bd5209ad576813983784a64d6f3d84` |
-| restart 完整 driver | `0f542de9ab1f91f5ca27a0efe315b0ee96beddd3e3972ba12fbc5140221623a6` |
-| 本 run 模型 | `b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086` |
-| 固定标量目标身份 | `364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853` |
-| 完整坐标范数身份 | `c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa` |
+|完整 launcher|`launch_so3_cached_interior_separation_soc.py`；SHA256 `6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e`|
+|完整科学 driver|SHA256 `892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8`|
+|实际科学源码提交|`cbe78160ad9a65743ff6bfa49cc4b8623c90ed46`|
+|完整行 helper|`e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021`|
+|全行投影源|`a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e`|
+|固定物理参考 bundle|`d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04`|
+|真正自由变量 restart / 初始 bundle|`75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3`|
+|restart 报告|`e62c283ee56a36e82e626762f002c484a5bd5209ad576813983784a64d6f3d84`|
+|restart 完整 driver|`0f542de9ab1f91f5ca27a0efe315b0ee96beddd3e3972ba12fbc5140221623a6`|
+|本 run 模型|`b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086`|
+|固定标量目标身份|`364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853`|
+|完整坐标范数身份|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`|
 
 报告 schema 是 `complete-normalized-parent-cached-interior-separated-SOC-v1`。参考 bundle 与自由变量 restart 是两个不同职责，不能把固定参考的 `d466` 当作这一步实际起算的自由点。科学入口在本 run 实际第 40 步的完整 `75f0` 自由点上继续；其初始新文件 SHA 与该 bundle 全字相同。
 
@@ -33,23 +33,23 @@
 
 本项原 argv 完整见上述固定 Git blob。本条归纳其全部数值选项，保留来源和父报告职责：
 
-| 选项 | 实际值 |
+|选项|实际值|
 |---|---|
-| eta 起始节点；全角数 | `885`；`2048` |
-| 径向块；角块；径向积分阶 | `64`；`8`；`8` |
-| 坐标范数；径向长度；角向过渡 | `jet-sum`；`.05`；`24` |
-| CPU torch 线程数 | `4` |
-| metric 阻尼；方向预算；内层预算 | `.01`；`1`；`64` |
-| restoration 阻尼；方向预算；内层预算 | `.01`；`4`；`64` |
-| ray 预算；原几何行数 | `15`；`192` |
-| QP atol；rtol | `0`；`1e-6` |
-| reach 比例；真实筛安全阈值；活动带 | `.03`；`.992`；`.025` |
-| marked 直径；见证下界；H floor | `4.2`；`.9`；`1.01` |
-| 谱目标 p；epsilon；scale | `4`；`.001`；`.05` |
-| legacy 正测度比例；目标误差参数 | `.5`；`1e-9` |
-| 标量准入秒数；积分容差；尾切点 | `300`；`1e-18`；`1/8` |
-| restoration 内缩余量 | `1e-8` |
-| SOC 轮预算；tau；内缩比例；投影容差 | `8`；`0`；`.125`；`2e-11` |
+|eta 起始节点；全角数|`885`；`2048`|
+|径向块；角块；径向积分阶|`64`；`8`；`8`|
+|坐标范数；径向长度；角向过渡|`jet-sum`；`.05`；`24`|
+|CPU torch 线程数|`4`|
+|metric 阻尼；方向预算；内层预算|`.01`；`1`；`64`|
+|restoration 阻尼；方向预算；内层预算|`.01`；`4`；`64`|
+|ray 预算；原几何行数|`15`；`192`|
+|QP atol；rtol|`0`；`1e-6`|
+|reach 比例；真实筛安全阈值；活动带|`.03`；`.992`；`.025`|
+|marked 直径；见证下界；H floor|`4.2`；`.9`；`1.01`|
+|谱目标 p；epsilon；scale|`4`；`.001`；`.05`|
+|legacy 正测度比例；目标误差参数|`.5`；`1e-9`|
+|标量准入秒数；积分容差；尾切点|`300`；`1e-18`；`1/8`|
+|restoration 内缩余量|`1e-8`|
+|SOC 轮预算；tau；内缩比例；投影容差|`8`；`0`；`.125`；`2e-11`|
 
 实际完整变量数仍是 `1333370`，逻辑全角残差行数 `45324288`。本条不把后者当作 quarter bridge 的实际存储行数。
 
@@ -57,11 +57,11 @@
 
 ## 4. 同一次真实重读中的下降和有限几何
 
-| 原报告字段 | 本步实际初始 | 本步实际末态 |
+|原报告字段|本步实际初始|本步实际末态|
 |---|---:|---:|
-| 有限观测最大 metric/Gram 残差 | `0.036852426460348` | `0.03657742603151771` |
-| 原 Phi | `0.006837042552562241` | `0.006661487025358274` |
-| 完整当前有限筛的最大 g | `-5.35015665104055e-09` | `-2.8896830484015368e-09` |
+|有限观测最大 metric/Gram 残差|`0.036852426460348`|`0.03657742603151771`|
+|原 Phi|`0.006837042552562241`|`0.006661487025358274`|
+|完整当前有限筛的最大 g|`-5.35015665104055e-09`|`-2.8896830484015368e-09`|
 
 末态 `final_geometry_feasible=true`、`all_permanent=true`。最终永久曲率地点计数为 `2871`，永久半径地点计数为 `2821`；这些只是实际计数，不能代替地址集合、保护角色或各 typed 行的完整身份。本步 raw 报告会作为新 PCG 分支的必读完整 manifest，从而消费本步真实新增地点。
 
@@ -71,16 +71,16 @@
 
 ## 5. 缓存与成本的真实记录
 
-| 字段 | 实际返回 |
+|字段|实际返回|
 |---|---:|
-| adopted cache entries | `2213` |
-| missing entries | `15` |
-| fresh entries | `5` |
-| cache prepare 秒数 | `9.882097796999005` |
-| 完整 setup 秒数 | `399.65287753099983` |
-| driver 总秒数 | `2575.5652588209996` |
-| 控制器子进程秒数 | `2584.1379223000004` |
-| peak RSS 原字段 | `3454320` |
+|adopted cache entries|`2213`|
+|missing entries|`15`|
+|fresh entries|`5`|
+|cache prepare 秒数|`9.882097796999005`|
+|完整 setup 秒数|`399.65287753099983`|
+|driver 总秒数|`2575.5652588209996`|
+|控制器子进程秒数|`2584.1379223000004`|
+|peak RSS 原字段|`3454320`|
 
 缓存 manifest 为 `5a7b60b17f64e7a45793160ea4a2529d7dc93ac72fe3965ea0ad5d04ed2249a6`，`cache_completed=true`。三个 cache 数量保原字段语义，不能仅凭这些数值推断缺失条目与新计算条目的集合关系。
 
@@ -88,12 +88,12 @@
 
 ## 6. 本步输出与仍未读取的方向细节
 
-| 输出，相对于本 run research 目录 | 字节数 | SHA256 |
+|输出，相对于本 run research 目录|字节数|SHA256|
 |---|---:|---|
-| `so3-closed-actual-profile-cached-backtracked-SOC-v2-first/report.json` | 30797988 | `8a8b0fcb42a240f6e5d200c884d856415d4a01a27af9dd4174bb13502200b180` |
-| 同目录 `initial-new-field.npz` | 10720258 | `75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3` |
-| 同目录 `final.npz` | 10720258 | `4b2bfc8002c2c7dc34f5fae6d135aa7063435685e0f940a6a19e68ca9c61d79e` |
-| `so3-closed-actual-profile-cached-backtracked-SOC-v2-first-command.json` | 15215 | `d479f0bce6b56f97f07c8e8d1ee3a3b95bb359d7298367efedf272e8bbf3628a` |
+|`so3-closed-actual-profile-cached-backtracked-SOC-v2-first/report.json`|30797988|`8a8b0fcb42a240f6e5d200c884d856415d4a01a27af9dd4174bb13502200b180`|
+|同目录 `initial-new-field.npz`|10720258|`75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3`|
+|同目录 `final.npz`|10720258|`4b2bfc8002c2c7dc34f5fae6d135aa7063435685e0f940a6a19e68ca9c61d79e`|
+|`so3-closed-actual-profile-cached-backtracked-SOC-v2-first-command.json`|15215|`d479f0bce6b56f97f07c8e8d1ee3a3b95bb359d7298367efedf272e8bbf3628a`|
 
 本公开摘要**没有**给出实际 alpha、末 projected-gradient/tolerance、内层收敛状态、末活动面、各 SOC 轮、修正与 fallback 的真实排序或接受种类，也没有给 J/J* 成本。它们不是零，不由 64 预算或 `complete=true` 推为收敛。原纯报告入口的后继是否实际返回须单独读公共记录；本条不重跑科学方向来填空。
 

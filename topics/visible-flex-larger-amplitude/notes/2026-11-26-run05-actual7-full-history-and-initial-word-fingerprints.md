@@ -27,17 +27,17 @@ Git blob `ef8c8f3cfcdf1b0a27a6e1c068c3c2f6ed3b7883`，
 `complete-existing-SO3-history-and-initial-point-fingerprints-v2`，
 complete=true。
 
-| 实际绑定对象 | 身份 |
+|实际绑定对象|身份|
 |---|---|
-| reference bundle | `59027f3a144f8f0feb59e378b058178c781856803e6e704db8a6ff689b45d90f` |
-| observation carrier | `dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0` |
-| reference model | `035b6f6d19f76b2e3c8f97c4d85922734e1f63b3ea9ab2a57c23630b3c697b7e` |
-| 固定 scalar profile | `e71b374557c5efa07ce2b5795c73f3e5b3a50d10d125b40c1f1682af37742350` |
-| 固定 chart/core 数组 | `90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e` |
-| mesh 数组 | `eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262` |
-| reference history 文件 | `15cf439ca4ce5edbde22c5216c0ce0c3bf1ca2a0a800b28c19bd5d4026ce2143` |
-| 原准确 scalar 参数 | `e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa` |
-| warm bundle | `3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c` |
+|reference bundle|`59027f3a144f8f0feb59e378b058178c781856803e6e704db8a6ff689b45d90f`|
+|observation carrier|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|
+|reference model|`035b6f6d19f76b2e3c8f97c4d85922734e1f63b3ea9ab2a57c23630b3c697b7e`|
+|固定 scalar profile|`e71b374557c5efa07ce2b5795c73f3e5b3a50d10d125b40c1f1682af37742350`|
+|固定 chart/core 数组|`90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e`|
+|mesh 数组|`eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262`|
+|reference history 文件|`15cf439ca4ce5edbde22c5216c0ce0c3bf1ca2a0a800b28c19bd5d4026ce2143`|
+|原准确 scalar 参数|`e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa`|
+|warm bundle|`3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c`|
 
 实际 M160、J923、N2048、P7377。整个入口在这些真实绑定下消费已声明五个完整输入；pending grid地址数0。future_reports_included=false，没有将尚未返回的后继当作已读。
 
@@ -53,22 +53,22 @@ checkout提交
 
 e54c调用已刊完整4d9地点语义，先收完整JSON来源，再在本carrier/N解析grid地址。字面cell/u/phi身份与原walker的tuple语义保持；canonical指纹使用源码声明的准确binary64 hex编码，不做十进制取整。完整集合还包括合法的原selected/trial/SOC等地址，不能用某份报告的final memory计数替代。
 
-| 输入次序 | 完整来源 | 本输入curvature | 本输入radius | 本输入protected | 累计并集curvature/radius |
+|输入次序|完整来源|本输入curvature|本输入radius|本输入protected|累计并集curvature/radius|
 |---|---|---:|---:|---:|---:|
-| 0 | `axisymmetric-R690-reference-v2-first/locations.json` | 1250 | 208 | 18 | 1250/208 |
-| 1 | `axisymmetric-so3-complete-v2-first/report.json` | 1544 | 1544 | 28 | 1544/1544 |
-| 2 | `axisymmetric-so3-prior-separation-SOC-first/report.json` | 1632 | 1632 | 32 | 1632/1632 |
-| 3 | `angular-unit-complete-first/report.json` | 1621 | 1621 | 29 | 1709/1709 |
-| 4 | `axisymmetric-so3-integral-norm-first/report.json` | 1763 | 1763 | 36 | 1763/1763 |
+|0|`axisymmetric-R690-reference-v2-first/locations.json`|1250|208|18|1250/208|
+|1|`axisymmetric-so3-complete-v2-first/report.json`|1544|1544|28|1544/1544|
+|2|`axisymmetric-so3-prior-separation-SOC-first/report.json`|1632|1632|32|1632/1632|
+|3|`angular-unit-complete-first/report.json`|1621|1621|29|1709/1709|
+|4|`axisymmetric-so3-integral-norm-first/report.json`|1763|1763|36|1763/1763|
 
 表中的protected列属于各独立输入，不是尚未返回的累计protected读数。实际最终并集为curvature1763、radius1763、protected36。
 
-| 最终完整并集指纹 | SHA256 |
+|最终完整并集指纹|SHA256|
 |---|---|
-| curvature | `80b0ee8910148da0dafbf7fbb5bfe0ea168885d061ab70ea8fe8c5ac92acd5db` |
-| radius | `80b0ee8910148da0dafbf7fbb5bfe0ea168885d061ab70ea8fe8c5ac92acd5db` |
-| protected | `b7496115713280dca342cdaea59d4e456e356d26f366f6990c24c4cea6a3e488` |
-| combined | `bd169e75ba4d8abdf666f7f37bd95b48b72350bf3f5a818dbdc39e2daac5c22e` |
+|curvature|`80b0ee8910148da0dafbf7fbb5bfe0ea168885d061ab70ea8fe8c5ac92acd5db`|
+|radius|`80b0ee8910148da0dafbf7fbb5bfe0ea168885d061ab70ea8fe8c5ac92acd5db`|
+|protected|`b7496115713280dca342cdaea59d4e456e356d26f366f6990c24c4cea6a3e488`|
+|combined|`bd169e75ba4d8abdf666f7f37bd95b48b72350bf3f5a818dbdc39e2daac5c22e`|
 
 curvature与radius在本次canonical输出的摘要相同，是实际纯读取的返回；不将此事实推广到其它输入、其它运行或任意表示。这里只保存可恢复的紧凑指纹，raw_locations=false，没有把完整地址raw重新包装发布。
 
@@ -134,19 +134,19 @@ model
 
 实际结果：
 
-| 初始点对象 | 实际结果 |
+|初始点对象|实际结果|
 |---|---|
-| 完整自由量个数 | 1333370 |
-| 完整初始free-array SHA256 | `cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3` |
-| core数组 SHA256 | `90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e` |
-| 完整omega数组 SHA256 | `e59a83cf7ef59b2f1b20436f065c4453248795a5e30782ff25be0dbe24406bdb` |
-| H字 | `0x1.f27228dabd944p+0` |
-| 实际完整初始NPZ已读取 | true |
-| 实际完整reference已读取 | true |
-| core与reference同字 | true |
-| omega全部正零字 | true |
-| H与reference同字 | true |
-| initial_recomputed | false |
+|完整自由量个数|1333370|
+|完整初始free-array SHA256|`cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3`|
+|core数组 SHA256|`90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e`|
+|完整omega数组 SHA256|`e59a83cf7ef59b2f1b20436f065c4453248795a5e30782ff25be0dbe24406bdb`|
+|H字|`0x1.f27228dabd944p+0`|
+|实际完整初始NPZ已读取|true|
+|实际完整reference已读取|true|
+|core与reference同字|true|
+|omega全部正零字|true|
+|H与reference同字|true|
+|initial_recomputed|false|
 
 这里的 `cd530c…` 现在是**本次实际NPZ读取**所得摘要。它与已刊旧18字参数文件
 `computations/frozen-zero-moment-Q-actual16-parameters.json`

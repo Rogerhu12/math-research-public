@@ -12,12 +12,12 @@
 
 ## 2. 本包文件与冻结身份
 
-| 发布路径（题目录下） | bytes | SHA-256 |
+|发布路径（题目录下）|bytes|SHA-256|
 |---|---:|---|
-| `computations/geometry_20261116_current_C_incremental_M_far_union.py` | 52848 | `5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46` |
-| `computations/geometry_20261116_current_C_incremental_M_native_worker.mjs` | 18663 | `b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08` |
-| `computations/geometry_20261116_current_C_incremental_M_tail_client.py` | 23746 | `d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710` |
-| `results/R462-same-C-old-mode-far-families-and-new-mode-propagation.md` | 19065 | `6d6e0875600c14440aaac1c081704d30e6fa39d4e92d285ed788bff43dd94079` |
+|`computations/geometry_20261116_current_C_incremental_M_far_union.py`|52848|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`|
+|`computations/geometry_20261116_current_C_incremental_M_native_worker.mjs`|18663|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`|
+|`computations/geometry_20261116_current_C_incremental_M_tail_client.py`|23746|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`|
+|`results/R462-same-C-old-mode-far-families-and-new-mode-propagation.md`|19065|`6d6e0875600c14440aaac1c081704d30e6fa39d4e92d285ed788bff43dd94079`|
 
 本接口自身身份在交付 manifest 中。`publication-files.json` 和两个来源薄层的完整 `.diff` 是暂存交付文件，不加入题目录重复保存无改动依赖。联合 sampler 是新独立文件；worker/client 的差异仅来源名、schema、说明，不改原完整 M native、响应、QR、两 mean 或原接受算法。
 
@@ -27,20 +27,20 @@
 
 ### 3.1 两个主要复用入口
 
-| 文件 | SHA-256 | 使用范围 |
+|文件|SHA-256|使用范围|
 |---|---|---|
-| `geometry_20261116_current_C_same_far_registered_resampling.py` | `5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5` | R456 的旧112来源、完整字节流、old binding、原绝对钟、临时路径与元数据函数 |
-| `geometry_20261116_current_C_M_pruefer_joint_radial_sampling.py` | `9a85d7d17796ea567cdcfdac567ee531fcf5c225bfe9f57699bbb403aead41c1` | 原完整 M runtime、单模式 `point_column`、`finite_point_required`、`InverseSampler`、真实 `radial_grid`、raw arrays |
-| `geometry_20261116_stored_C_finite_M_head_pruefer_positive.py` | `82a3f3e28e506320f474c64fd50d9ceadf3b39e9de9dc07f70c3df3c5c66bde6` | 由原 M sampler 实际加载；完整全 M／C／cut／deep binding、准确比较推进 |
-| `geometry_20261116_stored_continuous_C_M_far_graph.py` | `5f16872e6e2e71914a73345b2f9b9142dbb0a7438e68805033a3277d3eb3d528` | 新全 M deep 结果的真实 producer；不由 union sampler 重新实现 |
-| `geometry_20261115_pruefer_joint_row_representative.py` | `24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97` | 仅为真实新频率调用原 `form`；不重选旧行 |
+|`geometry_20261116_current_C_same_far_registered_resampling.py`|`5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5`|R456 的旧112来源、完整字节流、old binding、原绝对钟、临时路径与元数据函数|
+|`geometry_20261116_current_C_M_pruefer_joint_radial_sampling.py`|`9a85d7d17796ea567cdcfdac567ee531fcf5c225bfe9f57699bbb403aead41c1`|原完整 M runtime、单模式 `point_column`、`finite_point_required`、`InverseSampler`、真实 `radial_grid`、raw arrays|
+|`geometry_20261116_stored_C_finite_M_head_pruefer_positive.py`|`82a3f3e28e506320f474c64fd50d9ceadf3b39e9de9dc07f70c3df3c5c66bde6`|由原 M sampler 实际加载；完整全 M／C／cut／deep binding、准确比较推进|
+|`geometry_20261116_stored_continuous_C_M_far_graph.py`|`5f16872e6e2e71914a73345b2f9b9142dbb0a7438e68805033a3277d3eb3d528`|新全 M deep 结果的真实 producer；不由 union sampler 重新实现|
+|`geometry_20261115_pruefer_joint_row_representative.py`|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`|仅为真实新频率调用原 `form`；不重选旧行|
 
 原112只接两种真实来源，必须由 `--original-family` 明确选择：
 
-| family | 原 sampler | SHA-256 |
+|family|原 sampler|SHA-256|
 |---|---|---|
-| `positive` | `geometry_20261115_current_C_pruefer_positive_radial_sampling.py` | `965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390` |
-| `joint` | `geometry_20261115_current_C_pruefer_joint_radial_sampling.py` | `32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4` |
+|`positive`|`geometry_20261115_current_C_pruefer_positive_radial_sampling.py`|`965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390`|
+|`joint`|`geometry_20261115_current_C_pruefer_joint_radial_sampling.py`|`32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`|
 
 两者的原112传播核为 `geometry_20261115_stored_C_finite_head_pruefer_positive.py`／`c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8`，原112 deep 为 `geometry_20261115_stored_continuous_C_far_graph.py`／`fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a`。`bind_old` 按其真实旧 data 调原 R456 `bind_original_far`；不能拿新 M binding 替入原等式。
 
@@ -48,16 +48,16 @@
 
 原 loaders 逐一核下列完整文件；本包不绕开它们：
 
-| 文件 | SHA-256 |
+|文件|SHA-256|
 |---|---|
-| `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| `geometry_20261115_stored_continuous_E_cover_v2.py` | `004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea` |
-| `geometry_20261115_stored_continuous_E_cover.py` | `9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed` |
-| `geometry_20261115_stored_C_finite_head_flux.py` | `4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d` |
-| `geometry_20261115_stored_C_finite_head_projective.py` | `5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216` |
-| `geometry_20261115_stored_C_finite_head_riccati.py` | `34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124` |
-| `geometry_20261115_stored_C_finite_head_pruefer.py` | `250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122` |
-| `geometry_20261115_pruefer_positive_endpoints.py` | `91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff` |
+|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
+|`geometry_20261115_stored_continuous_E_cover_v2.py`|`004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea`|
+|`geometry_20261115_stored_continuous_E_cover.py`|`9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed`|
+|`geometry_20261115_stored_C_finite_head_flux.py`|`4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d`|
+|`geometry_20261115_stored_C_finite_head_projective.py`|`5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216`|
+|`geometry_20261115_stored_C_finite_head_riccati.py`|`34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124`|
+|`geometry_20261115_stored_C_finite_head_pruefer.py`|`250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122`|
+|`geometry_20261115_pruefer_positive_endpoints.py`|`91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff`|
 
 三个实际 CLI proof 文件的内容 pin 分别为：
 
@@ -71,12 +71,12 @@
 
 新 worker/client 的原数值数学本体完全保留。新配置逐字核以下完整源码：
 
-| 文件 | SHA-256 |
+|文件|SHA-256|
 |---|---|
-| `geometry_20261116_current_C_M_general_robin_native.mjs` | `fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c` |
-| `geometry_20261116_current_C_M_synchronous_linear_bridge.mjs` | `8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de` |
-| `exact_20261116_current_C_M_general_robin_chain.py` | `d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737` |
-| `exact_20261114_tail_capacity_loader.mjs` | `07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395` |
+|`geometry_20261116_current_C_M_general_robin_native.mjs`|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`|
+|`geometry_20261116_current_C_M_synchronous_linear_bridge.mjs`|`8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de`|
+|`exact_20261116_current_C_M_general_robin_chain.py`|`d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737`|
+|`exact_20261114_tail_capacity_loader.mjs`|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`|
 
 此外，原 `original-config.source_sha256` 中每个实际源码完整核读，原 `original_runtime_sha256` 全映射原样保留并由原 native runtime 实际核；不把一份摘要当旧完整运行源闭包。Node/Python/flint 的实际运行版本由原 runtime receipt 记录，本包没有本地 import 验证它们。
 
@@ -134,11 +134,11 @@ python geometry_20261116_current_C_incremental_M_far_union.py sample
 
 原 R456 `bind_clock` 的三真实来源全部保留：
 
-| origin | launcher SHA-256 | deadline schema |
+|origin|launcher SHA-256|deadline schema|
 |---|---|---|
-| 原193 | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` | `request193-owned-job-science-deadline-v1` |
-| joint203 | `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7` | `request203-owned-job-science-deadline-v1` |
-| actual202205 | `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7` | `request205-owned-job-science-deadline-v1` |
+|原193|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`request193-owned-job-science-deadline-v1`|
+|joint203|`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`request203-owned-job-science-deadline-v1`|
+|actual202205|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`request205-owned-job-science-deadline-v1`|
 
 必须核实际 launcher 的 `actual_job_deadline` bytes/SHA、相同 recipe SHA、原18900 science 秒／2700 readback reserve及原 namespace 起点。whole-call elapsed 从本次入口前段开始，包含来源加载与绑定实际耗时；原重型 binder 内部不是每次字节都检查，下一边界仍会观察过期。新增传播 phase、numeric＋grid phase 分别有明确 allowance，同时受 whole allowance 和原绝对 deadline 约束，不能按 phase 重新给 namespace。
 
@@ -201,14 +201,14 @@ python geometry_20261116_current_C_incremental_M_far_union.py configure
 
 schema如下：
 
-| 对象 | schema |
+|对象|schema|
 |---|---|
-| union result | `R462-current-C-old112-and-new-M-far-union-fresh-sampling-v1` |
-| geometry | `R462-current-C-incremental-M-native-radial-geometry-bundle-v1` |
-| config | `R462-current-C-incremental-M-client-config-v1` |
-| client | `R462-current-C-incremental-M-live-tail-client-v1` |
-| worker | `R462-current-C-incremental-M-live-native-worker-v1` |
-| 原 native runtime spec | `current-C-complete-M-native-runtime-spec-v1`（原样） |
+|union result|`R462-current-C-old112-and-new-M-far-union-fresh-sampling-v1`|
+|geometry|`R462-current-C-incremental-M-native-radial-geometry-bundle-v1`|
+|config|`R462-current-C-incremental-M-client-config-v1`|
+|client|`R462-current-C-incremental-M-live-tail-client-v1`|
+|worker|`R462-current-C-incremental-M-live-native-worker-v1`|
+|原 native runtime spec|`current-C-complete-M-native-runtime-spec-v1`（原样）|
 
 `TailClient(config,sources,prefix,node_heap=6144)` 保原四参数API、loadGeometry全维/原clock外层要求、每次完整M请求、完整η0敏感度与原raw word边界。worker对新result/geometry只接受真实独立source与同run/source；native/bridge/QR/原source_topic数学没有复制或缩减。
 

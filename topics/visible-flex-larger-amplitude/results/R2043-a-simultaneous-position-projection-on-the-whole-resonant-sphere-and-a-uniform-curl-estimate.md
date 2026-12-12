@@ -14,10 +14,10 @@ Then $A_*A_*^T=G$. Moreover $A_*$ minimizes $|B-A|_F$ among all $BB^T=G$. Indeed
 
 Project $A_*-A$ in the complete sampled space-time Dirichlet norm onto differentials of Cartesian corrections. Every temporal coefficient is a natural cubic spline with zero initial value. Each spatial mode is a cubic spline in $\cos^2\theta$ times $\sin^p\theta$ times the azimuthal sine or cosine of frequency $m$. Use odd cosines for $x$, odd sines for $y$, and even cosines with an additional factor $\cos\theta$ for $z$. Set $p=\min(m,3)$ for odd modes and $p=\min(m,4)$ for even modes. The exceptional large modes have at least third-order vanishing on the pole, enough for spatial $C^2$. Reflection across the waist extends all components with the required parity. Across the cap join use the one R2035 material coordinate. The azimuthal Fourier transform diagonalizes the angular integrations and leaves one small radial Gram system per mode. A single rank-one constraint fixes the $x$ coordinate at the marked waist angle for every time coefficient. The temporal normal equation is joint across all the fitted times. Search along a projected conjugate direction, accepting a decrease in the true nearest-frame energy. Each accepted state is already an actual position on the entire material sphere.
 
-| Knots / maximum angular mode / updates | Fitted times | Independent times, first / second | Maximum actual spectral error, ppm | Corresponding seed, ppm |
-| --- | ---: | --- | --- | --- |
-| $9/19/20$ | 19 | 19 / 37 | 42.9395 / 45.2126 | 44.2680 / 45.1933 |
-| $17/31/30$ | 35 | 35 / 69 | 22.3253 / 27.4383 | 40.1505 / 45.7740 |
+|Knots / maximum angular mode / updates|Fitted times|Independent times, first / second|Maximum actual spectral error, ppm|Corresponding seed, ppm|
+|---|---:|---|---|---|
+|$9/19/20$|19|19 / 37|42.9395 / 45.2126|44.2680 / 45.1933|
+|$17/31/30$|35|35 / 69|22.3253 / 27.4383|40.1505 / 45.7740|
 
 Both first projection orthogonality discrepancies divided by projected energy were below $2.75\cdot10^{-16}$; the largest initial mark-equation residual was $1.33\cdot10^{-22}$. In the two fits the sampled nearest-frame energies went from $7.11559\cdot10^{-12}$ to $5.77405\cdot10^{-12}$ and from $7.43824\cdot10^{-12}$ to $2.66780\cdot10^{-12}$. The finer spatial test used 70 cap nodes, 111 shoulder nodes, the near-pole test and 220 angles. In the second fit the 69-time peak occurs at $15/68$. At times $1/4,1/2,3/4,1$ the respective measured maxima are $4.0718,2.6550,1.9414,6.5569$ ppm. On this grid the largest absolute principal curvature is $3.01190$ and the least weighted inward support at radius $.33055$ is $.13120$. Whole-domain geometry and the spatial and temporal metric refinements required by the problem remain outstanding.
 
@@ -51,7 +51,7 @@ For the three physical mirror symmetries the Hodge recovery commutes with the jo
 
 Run 48814019358, jobs 150084723439 and 150084724103. Extract `projection.py` through `PROJECTION_SOURCE` in the [frozen workflow](https://github.com/Rogerhu12/math-research-public/blob/51135c932afa19cc6d1c1db0d915f1b9d91ab4a6/.github/workflows/larger-6b811939-common-gram-rotation-projection-in-space-and-time.yml). Removing the ten YAML block-indent spaces gives 10054 bytes, SHA-256 `e0a0a4d10d897367a7166c729fbb65fff3e609f274dc296563fb13d952247273`. Restore the R2035 source bundle 16535445664 and the R2039 seventeen-knot archive 16536486918 as in the workflow. Use `SECTION=0 WORD=0 PART=waist LEVEL=0` or `LEVEL=1` with the stated interpreter and dependency pins. Both original budgets completed.
 
-| Level | Artifact, ZIP bytes and SHA-256 | State, bytes and SHA-256 | Report, bytes and SHA-256 |
-| ---: | --- | --- | --- |
-| 0 | 16538105363, 41700, `83c41ec5e6559dc7b4eba47f7dfd9056e04ccdf5c2b2d501b2bc8ae347d761ed` | 32268, `bbf3cb1e74277e95e0a14965b94354eabfa087d9c39881403b0331e60010de99` | 27534, `2ddd39f71dfba09fca8833fcce2ad03796bdaa54785ea02b0ad1f931ed116e5b` |
-| 1 | 16538790671, 161957, `440607cabbf943fea664b65a3e48757c902a386f6b15e02a9f2e2ddd59984afb` | 148472, `951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a` | 49347, `55acf25833de5c47fd30d9d7d27cfa38c7a9b00cc51847370d6215e178cd44cf` |
+|Level|Artifact, ZIP bytes and SHA-256|State, bytes and SHA-256|Report, bytes and SHA-256|
+|---:|---|---|---|
+|0|16538105363, 41700, `83c41ec5e6559dc7b4eba47f7dfd9056e04ccdf5c2b2d501b2bc8ae347d761ed`|32268, `bbf3cb1e74277e95e0a14965b94354eabfa087d9c39881403b0331e60010de99`|27534, `2ddd39f71dfba09fca8833fcce2ad03796bdaa54785ea02b0ad1f931ed116e5b`|
+|1|16538790671, 161957, `440607cabbf943fea664b65a3e48757c902a386f6b15e02a9f2e2ddd59984afb`|148472, `951a7c0d1a62ae20c393c8832292d0f347dab0a4c0a8b8fa8642ee4bae41c26a`|49347, `55acf25833de5c47fd30d9d7d27cfa38c7a9b00cc51847370d6215e178cd44cf`|

@@ -13,9 +13,9 @@ request212沿完整已发布205链，唯一科学控制差异是：
 
 |字段|完整原205值|本次212值|性质|
 |---|---:|---:|---|
-| `native_sampling.parameters.sample_inverse_depth` | 24 | 2 | 每个原候选闭panel的逆像工作深度 |
-| `sample_value_bits` | 32 | 32 | 原相对全宽工作目标，不是接受条件 |
-| `sample_max_nodes` | 1000000 | 1000000 | 原全局点逆像工作上限 |
+|`native_sampling.parameters.sample_inverse_depth`|24|2|每个原候选闭panel的逆像工作深度|
+|`sample_value_bits`|32|32|原相对全宽工作目标，不是接受条件|
+|`sample_max_nodes`|1000000|1000000|原全局点逆像工作上限|
 
 实际采样器仍为 `geometry_20261115_current_C_pruefer_joint_radial_sampling.py`，69,702字节 / `32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`。不派生或猴补其科学函数。原205、207、209已冻结入口不变；它们的首个205子合同仍实际传入24、32、1000000，后继R456/M阶段不会替尚未完成的首采样补点。每次实际结果仍分别读取，不能把203的停止代填到在跑的其他run。
 
@@ -66,8 +66,8 @@ $$
 
 |原件|bytes|SHA256|
 |---|---:|---|
-| `notes/current-C-actual202-accurate-ten-closed-geometry205-request.json` | 97406 | `06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4` |
-| `.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml` | 95760 | `726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36` |
+|`notes/current-C-actual202-accurate-ten-closed-geometry205-request.json`|97406|`06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`|
+|`.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml`|95760|`726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36`|
 
 前一项相对topic，后一项相对repo。小outer schema为 `public-actual202-shallow-inverse-complete-closed212-request-v1`、`request_number=212`。它保原件完整身份、真实动机、唯一科学改动、新metadata三源和完整资源/保留边界。
 
@@ -166,12 +166,12 @@ python root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py
 
 |文件|bytes|SHA256|
 |---|---:|---|
-| `computations/root_20261116_request212_sampling_work_composition.py` | 14847 | `d98e01cab681471a532194e6a02622bc3cdd3ee655bcbec22caa8df77b790d67` |
-| `computations/root_20261116_current_C_sampling_scope_necessary_readout.py` | 55606 | `47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2` |
-| `computations/root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py` | 30114 | `6e40dc6365246113d8abc07110582a030b4930195070a71ba08e9872a11bb1e7` |
-| `notes/current-C-actual202-shallow-inverse-closed212-request.json` | 9965 | `8803750dbb21bcc24e0809e7bdc4389c567de9b8a10532d52b42b2f7a7ee30bf` |
-| `.github/workflows/visible-current-C-actual202-shallow-inverse-closed212.yml` | 99644 | `d1022e74a6217d582f08692b2458bb4d20a3a5dec61ba4dc88907a27e13c3cc0` |
-| `notes/2026-11-16-complete-physical-point-sampling-scope-readback-interface.md` | 10057 | `6ddabf6b8fd988274153e443375fc4a04f49b2d63df6c633d851c3d2dcde5b0e` |
+|`computations/root_20261116_request212_sampling_work_composition.py`|14847|`d98e01cab681471a532194e6a02622bc3cdd3ee655bcbec22caa8df77b790d67`|
+|`computations/root_20261116_current_C_sampling_scope_necessary_readout.py`|55606|`47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2`|
+|`computations/root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py`|30114|`6e40dc6365246113d8abc07110582a030b4930195070a71ba08e9872a11bb1e7`|
+|`notes/current-C-actual202-shallow-inverse-closed212-request.json`|9965|`8803750dbb21bcc24e0809e7bdc4389c567de9b8a10532d52b42b2f7a7ee30bf`|
+|`.github/workflows/visible-current-C-actual202-shallow-inverse-closed212.yml`|99644|`d1022e74a6217d582f08692b2458bb4d20a3a5dec61ba4dc88907a27e13c3cc0`|
+|`notes/2026-11-16-complete-physical-point-sampling-scope-readback-interface.md`|10057|`6ddabf6b8fd988274153e443375fc4a04f49b2d63df6c633d851c3d2dcde5b0e`|
 
 除workflow外表内路径相对topic。本件R476的最终字节身份在临时publication manifest列出。manifest、完整diff、原件副本仅为临时交付/审读依据，不刊为科学数据。
 

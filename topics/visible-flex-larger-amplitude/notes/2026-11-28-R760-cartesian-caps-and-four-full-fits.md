@@ -31,25 +31,25 @@
 
 新完整件及全文证明：
 
-| 文件 | 字节 | SHA256 | Git blob |
+|文件|字节|SHA256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261126/r760_cartesian_curved_crown_and_lower_rate_walls.py | 10422 | `a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919` | `ec2e06753824f38d3c8ace40a8cf4deec0e51f23` |
-| scripts/resume_20261126/solve_r760_curved_crown_middle_annuli.py | 20834 | `0e1e4d9f76221c43938b3c839c95f8ad51e487df1edf52b952d6f913cba2ed72` | `1bb5c19e45cc7e6e6b306309f5cae91a9875e346` |
-| scripts/resume_20261126/run_r760_all_curved_crown_fits.py | 10818 | `f36a3fe3dd438ecfd9ea761171fce9a642bc6f379a9a5dca36787c7634791c65` | `6555d340f9054617aa7836716fc5ec095f1145bf` |
-| .github/workflows/visible-larger-r760-curved-crown-physical-fits.yml | 3488 | `9d11c5b5e9c5b890e752f8050145828fc6c37263de91256f181f15b4be893279` | `387a2bfbda573887cafccb2a38c02ba31bc7ee8c` |
-| results/R760-cartesian-cap-join-initial-global-reach-and-exact-active-ends.md | 13736 | `fb99639bd1f217165d98bce6007b18a9ab627210a832adca866f290ae64ce5e7` | `14fadd02ee0f46206a19dacb5d9eceb74835028c` |
+|scripts/resume_20261126/r760_cartesian_curved_crown_and_lower_rate_walls.py|10422|`a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919`|`ec2e06753824f38d3c8ace40a8cf4deec0e51f23`|
+|scripts/resume_20261126/solve_r760_curved_crown_middle_annuli.py|20834|`0e1e4d9f76221c43938b3c839c95f8ad51e487df1edf52b952d6f913cba2ed72`|`1bb5c19e45cc7e6e6b306309f5cae91a9875e346`|
+|scripts/resume_20261126/run_r760_all_curved_crown_fits.py|10818|`f36a3fe3dd438ecfd9ea761171fce9a642bc6f379a9a5dca36787c7634791c65`|`6555d340f9054617aa7836716fc5ec095f1145bf`|
+|.github/workflows/visible-larger-r760-curved-crown-physical-fits.yml|3488|`9d11c5b5e9c5b890e752f8050145828fc6c37263de91256f181f15b4be893279`|`387a2bfbda573887cafccb2a38c02ba31bc7ee8c`|
+|results/R760-cartesian-cap-join-initial-global-reach-and-exact-active-ends.md|13736|`fb99639bd1f217165d98bce6007b18a9ab627210a832adca866f290ae64ce5e7`|`14fadd02ee0f46206a19dacb5d9eceb74835028c`|
 
 所有七个既有原父：
 
-| 文件 | 字节 | SHA256 | Git blob |
+|文件|字节|SHA256|Git blob|
 |---|---:|---|---|
-| r740_rolled_disk_seed.py | 10834 | `b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f` | `72ef28649a33d115ef9a646a581f61dc3f3ddece` |
-| r742_tilted_disk_two_jets.py | 9706 | `5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd` | `eacaa69d88eae15963aee90d948391abfb9c745a` |
-| r744_extruded_closed_two_jets.py | 10327 | `35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24` | `729efd888029dbaf9953617edfde81c0c7394fdd` |
-| r754_coherent_mirror_bowed_walls_two_jets.py | 9754 | `aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96` | `0f20d4a812f5f3c32526277548fc641b75864ddd` |
-| r756_return_elbows_preloaded_exact_rolls.py | 8933 | `39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38` | `3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d` |
-| publish_r734_exact_conclusion.py | 10589 | `a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc` | `c07d8a51f944dbacddabd127522d673174498839` |
-| r758_curved_outer_collars_and_fixed_elliptical_crowns.py | 6352 | `54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf` | `c88481deaffb78453316a31bd6e607ca774226ab` |
+|r740_rolled_disk_seed.py|10834|`b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f`|`72ef28649a33d115ef9a646a581f61dc3f3ddece`|
+|r742_tilted_disk_two_jets.py|9706|`5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd`|`eacaa69d88eae15963aee90d948391abfb9c745a`|
+|r744_extruded_closed_two_jets.py|10327|`35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24`|`729efd888029dbaf9953617edfde81c0c7394fdd`|
+|r754_coherent_mirror_bowed_walls_two_jets.py|9754|`aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96`|`0f20d4a812f5f3c32526277548fc641b75864ddd`|
+|r756_return_elbows_preloaded_exact_rolls.py|8933|`39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38`|`3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d`|
+|publish_r734_exact_conclusion.py|10589|`a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc`|`c07d8a51f944dbacddabd127522d673174498839`|
+|r758_curved_outer_collars_and_fixed_elliptical_crowns.py|6352|`54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf`|`c88481deaffb78453316a31bd6e607ca774226ab`|
 
 公开workflow由本次普通main推送触发。controller将上述七父加三份新Python共十源从trigger SHA冻结在独立科学目录；规则/发布main另作真pull，禁止把后来规则HEAD偷换成科学源。固定Python3.12、NumPy2.2.6、SciPy1.15.3，避免已登记旧Python3.14/NumPy2.2.6别名破坏；原平台355分钟和全部拟合预算保留，没有新子进程截止。
 
@@ -63,24 +63,24 @@
 
 完整返回固定于[14396c116cc448c08b8e70575e57e2f9f2dc1386](https://github.com/Rogerhu12/math-research-public/tree/14396c116cc448c08b8e70575e57e2f9f2dc1386/topics/visible-flex-larger-amplitude/notes)。原四分支每份三层×七拟合相位21行、三层×六中间相位18行，合84拟合及72独立中间检查全部保留。各非零拟合真实status0，分别达到原12/20/30函数求值预算；没有把达到预算写成收敛。原24²全部帽注册、每相位真实SE(3)、所有独立五图和完整16条路径价格仍在以下原返回中。
 
-| 完整返回文件 | bytes | SHA256 | Git blob |
-| --- | ---: | --- | --- |
-| r760-curved-crown-46158942274-1-index.json | 3651 | `b842dcfc27af7dc582194ae16db03b14126f7a2080acb3c9ee73e794b314e3a3` | `4ba20dd242d7c9df56f90cc215d1de8026284ea9` |
-| r760-curved-crown-46158942274-1-free_end-minus.json | 54672 | `797bbdd2fcd3fd9bb65beec4f014b9e5d71b7b78a6b5469f591205a7760ae14e` | `5e1b208786ac2550df93eb458192af71460b8635` |
-| r760-curved-crown-46158942274-1-free_end-plus.json | 54628 | `2cbf04b809dbb77f5157290c74be12883489969aa7353a272f07ca5711e39505` | `84f90e624067854b942f15af49a3e50886b7eace` |
-| r760-curved-crown-46158942274-1-outer_locked-minus.json | 54778 | `10767df794d0baa062fe1b8f955eea5556f0a4a16a07689e7c9c0155df84f206` | `0ffae429e13c8889830c638fb6a158e00292556f` |
-| r760-curved-crown-46158942274-1-outer_locked-plus.json | 54783 | `4ff16853de7831753cd31e49dd5836aae4c098df575d3bedf6a848a700f312dc` | `787b21fd9a081ec16311e09d7c57f3003b793bcb` |
+|完整返回文件|bytes|SHA256|Git blob|
+|---|---:|---|---|
+|r760-curved-crown-46158942274-1-index.json|3651|`b842dcfc27af7dc582194ae16db03b14126f7a2080acb3c9ee73e794b314e3a3`|`4ba20dd242d7c9df56f90cc215d1de8026284ea9`|
+|r760-curved-crown-46158942274-1-free_end-minus.json|54672|`797bbdd2fcd3fd9bb65beec4f014b9e5d71b7b78a6b5469f591205a7760ae14e`|`5e1b208786ac2550df93eb458192af71460b8635`|
+|r760-curved-crown-46158942274-1-free_end-plus.json|54628|`2cbf04b809dbb77f5157290c74be12883489969aa7353a272f07ca5711e39505`|`84f90e624067854b942f15af49a3e50886b7eace`|
+|r760-curved-crown-46158942274-1-outer_locked-minus.json|54778|`10767df794d0baa062fe1b8f955eea5556f0a4a16a07689e7c9c0155df84f206`|`0ffae429e13c8889830c638fb6a158e00292556f`|
+|r760-curved-crown-46158942274-1-outer_locked-plus.json|54783|`4ff16853de7831753cd31e49dd5836aae4c098df575d3bedf6a848a700f312dc`|`787b21fd9a081ec16311e09d7c57f3003b793bcb`|
 
 ### 同一最细层、最后0.90相的真实几何
 
 下表是四份原报告的最后 `level=2, phase=.90`、独立网格真实帽图数据；它不是把所有相位最大值偷换成末相数值。全相全层的原值由上述完整文件保留。每个系数向量2856B属于自己的mode/sign，不能以相同长度冒充同一点。
 
-| 分支 | 帽谱metric误差 | 帽最大主曲率绝对值 | 帽最小support | 最后完整系数bytes / SHA256 |
-| --- | ---: | ---: | ---: | --- |
-| free_end-minus | 124845.22597804535 | 9296735.871140037 | -1.3997156112615048 | 2856 / `82154d8a0c0ed6ce346764bfc04b5d7c7207d553e6dea50131c6727848d39787` |
-| free_end-plus | 124933.68307023842 | 484154487.60008085 | -1.4255341909715056 | 2856 / `870b286fe945af6a19dd4280dc302274031a1037c14e2534d65c2f7da65f4984` |
-| outer_locked-minus | 107711.26697316894 | 4336894.693203524 | -1.1592383843466063 | 2856 / `44741f702e5d571355b1282bbee0d59cef5d03fe388f081092b117577c4a3bd6` |
-| outer_locked-plus | 107170.68203252778 | 2024699.9064710888 | -1.2752473487300804 | 2856 / `59b8bb643f6a8c2314d89377da9be3a9e3dd4a8a09c1b022f131191b5095793b` |
+|分支|帽谱metric误差|帽最大主曲率绝对值|帽最小support|最后完整系数bytes / SHA256|
+|---|---:|---:|---:|---|
+|free_end-minus|124845.22597804535|9296735.871140037|-1.3997156112615048|2856 / `82154d8a0c0ed6ce346764bfc04b5d7c7207d553e6dea50131c6727848d39787`|
+|free_end-plus|124933.68307023842|484154487.60008085|-1.4255341909715056|2856 / `870b286fe945af6a19dd4280dc302274031a1037c14e2534d65c2f7da65f4984`|
+|outer_locked-minus|107711.26697316894|4336894.693203524|-1.1592383843466063|2856 / `44741f702e5d571355b1282bbee0d59cef5d03fe388f081092b117577c4a3bd6`|
+|outer_locked-plus|107170.68203252778|2024699.9064710888|-1.2752473487300804|2856 / `59b8bb643f6a8c2314d89377da9be3a9e3dd4a8a09c1b022f131191b5095793b`|
 
 同期四份独立cap-normal误差依次为181.11814782940158、177.7124903795992、190.74883144201095、188.109818593031；真实end误差为65.81320462190882、64.5774994510881、69.23956353981384、68.15750121002483。free_end两中央误差.26678548343236286/.23228647546834325，outer_locked中央约6.66e−16；四份规则Cartesian芯约8.88e−16。故保持刚性碗芯并不足以约束整个帽及卷。所有这些原独立网格的near-singular计数为0也不消除巨大的谱误差与曲率。
 

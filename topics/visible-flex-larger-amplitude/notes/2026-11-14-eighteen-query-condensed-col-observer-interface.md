@@ -16,25 +16,25 @@ This changes the finite inequality model used to choose a warm direction. It doe
 
 The files belong under `computations/`. Frozen seventeen-query sources are unchanged.
 
-| New source | Bytes | SHA256 |
+|New source|Bytes|SHA256|
 |---|---:|---|
-| `geometry_20261114_eighteen_query_domain_operator.py` | 29265 | `ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051` |
-| `geometry_20261114_eighteen_query_condensed_warm.py` | 39705 | `b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335` |
-| `geometry_20261114_eighteen_query_condensed_response.py` | 2613 | `5885daeced8a8961f7f12d259ed5479683e7fd8dc2cccb8a2873ac9424918c9e` |
-| `geometry_20261114_eighteen_query_collocation_observer_warm.py` | 16720 | `6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca` |
+|`geometry_20261114_eighteen_query_domain_operator.py`|29265|`ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051`|
+|`geometry_20261114_eighteen_query_condensed_warm.py`|39705|`b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335`|
+|`geometry_20261114_eighteen_query_condensed_response.py`|2613|`5885daeced8a8961f7f12d259ed5479683e7fd8dc2cccb8a2873ac9424918c9e`|
+|`geometry_20261114_eighteen_query_collocation_observer_warm.py`|16720|`6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca`|
 
 The operator is an independent copy of the frozen seventeen-query implementation, with the declared left interval tuple, its identity/labels, the new parent origin and no other mathematical code changes. It pins the original captured full-angle operator `af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7` and the complete original seventeen-query operator `5bb4f214d4d2505185448a9162c0d995bdb6c37168e6d9542dfe6202e8f21a41`. The warm source includes the full old producer source chain and pins its immediate frozen parent warm source `f8131287af5d10653692f6e5b7c3cf8ee1d4f17757c3017007b20061598f317b`.
 
 The complete numerical backends are unchanged:
 
-| Role | Frozen source / SHA256 |
+|Role|Frozen source / SHA256|
 |---|---|
-| Original complete chain QR | `exact_20261114_regularized_block_qr.py`, `596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722` |
-| R270 complete affine condensation | `root_20261114_complete_local_qp_condensation.py`, `84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b` |
-| Local complete-H inequalities | `geometry_20261114_condensed_local_inequality_qp.py`, `ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173` |
-| Original full projection/trial engine | `geometry_20261114_full_angle_projection_warm.py`, `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152` |
-| Fixed-support C baseline | `geometry_20261114_fixed_support_halfspaces.py`, `0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68` |
-| Original complete new-warm FD consumer | `geometry_20261114_constrained_trust_response.py`, `7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78` |
+|Original complete chain QR|`exact_20261114_regularized_block_qr.py`, `596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`|
+|R270 complete affine condensation|`root_20261114_complete_local_qp_condensation.py`, `84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`|
+|Local complete-H inequalities|`geometry_20261114_condensed_local_inequality_qp.py`, `ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`|
+|Original full projection/trial engine|`geometry_20261114_full_angle_projection_warm.py`, `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152`|
+|Fixed-support C baseline|`geometry_20261114_fixed_support_halfspaces.py`, `0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68`|
+|Original complete new-warm FD consumer|`geometry_20261114_constrained_trust_response.py`, `7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78`|
 
 There is no local import or numerical fixture execution in preparing this change. All four files pass AST parsing; old source hashes and the complete source diffs were checked. Actual numerical checks and any warm advancement must run in this public repository's Actions.
 
@@ -42,10 +42,10 @@ There is no local import or numerical fixture execution in preparing this change
 
 The first parent is the completed actual60 pair from [run 43640358327](https://github.com/Rogerhu12/math-research-public/actions/runs/43640358327), source `da346d172715761d7da23da84c92d97a92b438de`, not its earlier input and not a prepared baseline.
 
-| Parent artifact member | Original bytes | SHA256 |
+|Parent artifact member|Original bytes|SHA256|
 |---|---:|---|
-| `seventeen-condensed-warm/warm-001.json.gz` | 4783279 | `bc7cadbc17f17832785ace32b011136fd43c04147d450d557730de0f05d40a23` |
-| `seventeen-condensed-warm/driver-status.json` | 1577692 | `5b419af7340777328184d7699cf1a4de539cd608c889f6e4f81fe549b253a922` |
+|`seventeen-condensed-warm/warm-001.json.gz`|4783279|`bc7cadbc17f17832785ace32b011136fd43c04147d450d557730de0f05d40a23`|
+|`seventeen-condensed-warm/driver-status.json`|1577692|`5b419af7340777328184d7699cf1a4de539cd608c889f6e4f81fe549b253a922`|
 
 The public bounded archive is `notes/public-actions-43640358327-1-condensedqp/seventeen-condensed-warm/`. Its status can be stored as `driver-status.json.gz`; gzip must restore the exact original JSON bytes and original uncompressed hash above. The consumer binds the warm basename, paired status identity and entire original producer. It does not accept a parsed/reserialized replacement under the old status hash.
 

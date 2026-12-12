@@ -25,7 +25,7 @@ R427/R431 是固定 N/steps 的径向 mesh 重求；本项从其真实求解与 
 |3|resolution SavedPrefix|从 1c7 派生，读取新检查点的实际 N，保所有 six jets、mean、DDY、材料角和原 R237 密度条件|
 |4|resolution radial readout|从 5cc 派生，Node 真实重放新 config/geometry/schedule 的完整径向数据|
 |5|resolution shared field|从 6a5 派生，完整实际 N 的 Fourier/DC/Nyquist/mean、R249、Hermite/shared B 和新七元组|
-| 6 | resolution original cuff atlas | 从 02bb 的 R413 派生，原真实 `rCuff` 与 target/gluing 条件，独立新 plan/schema |
+|6|resolution original cuff atlas|从 02bb 的 R413 派生，原真实 `rCuff` 与 target/gluing 条件，独立新 plan/schema|
 |7|resolution accurate cut patch|从已刊 R416 派生，同一真实 C/DAG 的实系数补片，原准确二阶/atlas责任不变|
 |8|resolution fixed cap balls|从最终 0ff1 的 R417 派生，保实际模块 class owner、两帽全部 marker、Cartesian six jets|
 |9|resolution live-query metric|从 R426 的实际完整 consumer 派生，继续使用未改的 07fc 同 C 查询器、四 Loewner、闭 DFS|
@@ -49,8 +49,8 @@ R427/R431 是固定 N/steps 的径向 mesh 重求；本项从其真实求解与 
 
 |origin|driver SHA|launcher SHA|deadline schema|
 |---|---|---|---|
-| 原193 | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` | `request193-owned-job-science-deadline-v1` |
-| joint203 / R444 | `5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592` | `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7` | `request203-owned-job-science-deadline-v1` |
+|原193|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`request193-owned-job-science-deadline-v1`|
+|joint203 / R444|`5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592`|`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`request203-owned-job-science-deadline-v1`|
 
 原193保持 positive sampler/client；joint203保持 joint-nominal sampler/client。入口按父实际 `original_native_binding.actual_client_source` 选其真实全 source family，不按用户自由字符串换算法。原 sampler 与底层 native 数学源不派生。
 
@@ -71,19 +71,19 @@ python -u "$COMP/geometry_20261116_current_C_frozen450_resolution_owned_launch.p
 
 |字段|真实含义|
 |---|---|
-| `namespace` | 原193或203已经创建的临时 namespace，必须是 `RUNNER_TEMP` 真子目录 |
-| `origin_launch_directory` | 原真实两阶段 launcher 输出目录 |
-| `parent_launch_directory` | 本次实际直接父 owner 输出；允许的三类见上节 |
-| `job_deadline`, `job_deadline_sha256` | origin 实际消费的原 deadline 文件；bytes/SHA还须等于原 `actual_job_deadline` |
-| `computations` | 本次完整冻结源码目录 |
-| `accepted`, `accepted_sha256` | 原 origin 的真实完整输入文件；仍只是原完整构造输入，不能改称新接受场 |
-| `tail_config`, `tail_config_sha256` | 原 origin 真正使用的 source config 字节；实际新 config另从直接父 checkpoint 的完整 native config复制 |
-| `tail_source_root` | 原 origin command 的实际 `--tail-source-root`，不可把不同目录冒同来源 |
-| `max_nodes` | 新全seed/solver的明确容量；不足不删节点 |
-| `refinement_factors` | 下面四个准确整数因子 |
-| `sampling` | 原 sampler 全输入及全部显式工作参数 |
-| `resources` | 下面五个原时钟内资源控制 |
-| `out` | 新自有 sibling目录，不存在，不能包含或覆写任一实际父/输入 |
+|`namespace`|原193或203已经创建的临时 namespace，必须是 `RUNNER_TEMP` 真子目录|
+|`origin_launch_directory`|原真实两阶段 launcher 输出目录|
+|`parent_launch_directory`|本次实际直接父 owner 输出；允许的三类见上节|
+|`job_deadline`, `job_deadline_sha256`|origin 实际消费的原 deadline 文件；bytes/SHA还须等于原 `actual_job_deadline`|
+|`computations`|本次完整冻结源码目录|
+|`accepted`, `accepted_sha256`|原 origin 的真实完整输入文件；仍只是原完整构造输入，不能改称新接受场|
+|`tail_config`, `tail_config_sha256`|原 origin 真正使用的 source config 字节；实际新 config另从直接父 checkpoint 的完整 native config复制|
+|`tail_source_root`|原 origin command 的实际 `--tail-source-root`，不可把不同目录冒同来源|
+|`max_nodes`|新全seed/solver的明确容量；不足不删节点|
+|`refinement_factors`|下面四个准确整数因子|
+|`sampling`|原 sampler 全输入及全部显式工作参数|
+|`resources`|下面五个原时钟内资源控制|
+|`out`|新自有 sibling目录，不存在，不能包含或覆写任一实际父/输入|
 
 `refinement_factors` 的键恰为：
 
@@ -297,21 +297,21 @@ reader与owner均**不删除raw**。失败、未回收、未必要读回或70时
 
 |新运行文件|bytes|SHA256|原来源 SHA256|
 |---|---:|---|---|
-| `geometry_20261116_continuous_ten_resolution_checkpoint.py` | 43561 | `bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad` | `43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae` |
-| `geometry_20261116_continuous_ten_frozen450_angular_step_refinement.py` | 43518 | `bf1f8d2dda15584791147f97dc6f313435c16d080acaa49ef418c2df06d503b3` | `70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928` |
-| `geometry_20261116_continuous_ten_resolution_saved_prefix.py` | 19180 | `fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb` | `1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520` |
-| `geometry_20261116_current_C_ten450_resolution_radial_readout.mjs` | 23527 | `3d711d395693cdf8ad222e0838bb29b99ffb5043defb8a66c992dc854df018f4` | `5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568` |
-| `geometry_20261116_current_C_ten450_resolution_shared_field.py` | 49116 | `1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935` | `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3` |
-| `geometry_20261116_current_C_resolution_original_cuff_atlas.py` | 29116 | `d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0` | `02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2` |
-| `geometry_20261116_current_C_resolution_accurate_cut_patch.py` | 26070 | `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52` | `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` |
-| `geometry_20261116_current_C_resolution_fixed_cap_balls.py` | 23665 | `ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364` | `0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae` |
-| `geometry_20261116_current_C_resolution_live_query_complete_metric.py` | 55053 | `fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b` | `77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892` |
-| `geometry_20261116_current_C_resolution_complete_reach_cover.py` | 60452 | `745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05` | `3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834` |
-| `geometry_20261116_current_C_resolution_complete_block_reach_cover.py` | 45582 | `f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957` | `e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad` |
-| `geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py` | 53737 | `144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1` | `c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2` |
-| `geometry_20261116_current_C_frozen450_resolution_owned_launch.py` | 47863 | `2247aa97c4ed63c9065d1e326fb78b84500ee7b834f0970905e977773bcea8df` | `4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868` |
-| `geometry_20261116_current_C_resolution450_postsolve_geometry.py` | 57572 | `ae9970eafa70f7138f9fcc31677f0910f092b4076fb1719c8097e3b9d76c0120` | `5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95` |
-| `geometry_20261116_current_C_resolution450_postsolve_held.py` | 44141 | `207bf087b1c4dbc852a79ce7b005df805c9b0051af342cd26c47cdf72f4b61fe` | `119ec38cc9351a2d040ce8c7101b933e1e572d19deabb7baf62c4c1cec62eada` |
-| `root_20261116_continuous_ten_resolution_phase_readout.py` | 18700 | `448c35c390abd78d169db8bad0c292d89b18cb0109fe5216420b5133479132bf` | `622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72` |
-| `root_20261116_current_C_frozen450_resolution_necessary_readout.py` | 28492 | `dcc2900b203a33dcfd2e87e9a99ee74782edbec2bef9eb02fe28f9d1da08322f` | `3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c` |
-| `root_20261116_current_C_resolution450_postsolve_necessary.py` | 27225 | `cfb46af0e0c489b604f2956f484cfe789fb2dfe432ac18a9dfaf6d19fae4e63a` | `57413c73db29cb9f65451f631771c07c642edf162dfbe6cdbaa292b5fb451fe5` |
+|`geometry_20261116_continuous_ten_resolution_checkpoint.py`|43561|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`|
+|`geometry_20261116_continuous_ten_frozen450_angular_step_refinement.py`|43518|`bf1f8d2dda15584791147f97dc6f313435c16d080acaa49ef418c2df06d503b3`|`70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928`|
+|`geometry_20261116_continuous_ten_resolution_saved_prefix.py`|19180|`fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb`|`1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520`|
+|`geometry_20261116_current_C_ten450_resolution_radial_readout.mjs`|23527|`3d711d395693cdf8ad222e0838bb29b99ffb5043defb8a66c992dc854df018f4`|`5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568`|
+|`geometry_20261116_current_C_ten450_resolution_shared_field.py`|49116|`1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`|
+|`geometry_20261116_current_C_resolution_original_cuff_atlas.py`|29116|`d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
+|`geometry_20261116_current_C_resolution_accurate_cut_patch.py`|26070|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
+|`geometry_20261116_current_C_resolution_fixed_cap_balls.py`|23665|`ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
+|`geometry_20261116_current_C_resolution_live_query_complete_metric.py`|55053|`fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`|`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`|
+|`geometry_20261116_current_C_resolution_complete_reach_cover.py`|60452|`745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05`|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`|
+|`geometry_20261116_current_C_resolution_complete_block_reach_cover.py`|45582|`f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957`|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`|
+|`geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py`|53737|`144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1`|`c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`|
+|`geometry_20261116_current_C_frozen450_resolution_owned_launch.py`|47863|`2247aa97c4ed63c9065d1e326fb78b84500ee7b834f0970905e977773bcea8df`|`4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868`|
+|`geometry_20261116_current_C_resolution450_postsolve_geometry.py`|57572|`ae9970eafa70f7138f9fcc31677f0910f092b4076fb1719c8097e3b9d76c0120`|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`|
+|`geometry_20261116_current_C_resolution450_postsolve_held.py`|44141|`207bf087b1c4dbc852a79ce7b005df805c9b0051af342cd26c47cdf72f4b61fe`|`119ec38cc9351a2d040ce8c7101b933e1e572d19deabb7baf62c4c1cec62eada`|
+|`root_20261116_continuous_ten_resolution_phase_readout.py`|18700|`448c35c390abd78d169db8bad0c292d89b18cb0109fe5216420b5133479132bf`|`622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72`|
+|`root_20261116_current_C_frozen450_resolution_necessary_readout.py`|28492|`dcc2900b203a33dcfd2e87e9a99ee74782edbec2bef9eb02fe28f9d1da08322f`|`3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c`|
+|`root_20261116_current_C_resolution450_postsolve_necessary.py`|27225|`cfb46af0e0c489b604f2956f484cfe789fb2dfe432ac18a9dfaf6d19fae4e63a`|`57413c73db29cb9f65451f631771c07c642edf162dfbe6cdbaa292b5fb451fe5`|

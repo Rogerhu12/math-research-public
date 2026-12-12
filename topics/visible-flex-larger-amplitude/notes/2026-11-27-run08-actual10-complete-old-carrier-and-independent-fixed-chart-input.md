@@ -8,19 +8,19 @@
 
 本条没有下载 716379-byte 原科学报告、406354-byte 输入绑定或原 NPZ 来转存。下面的真实身份、状态和耗时来自这一完整小卷，不从缺失文件或旧索引推测。
 
-| 项目 | 实际值 |
+|项目|实际值|
 |---|---|
-| 完整步骤 ID | `freeze-independent-actual-run08-chart7c-and-restore-full-run05-carrier-20261127` |
-| 实际源码提交 | `2edbc6d2b471e74fa60960fc9b2c780d30392c0f` |
-| 实际生产器 | `scripts/resume_20261126/freeze_run08_fixed_chart_and_restore_run05_carrier.py` |
-| 完整生产器 SHA256 | `105289ba7c454f671c8eae086b31a4ea01b06978101503cd0ef283320fc85361` |
-| 入口父 reference NPZ SHA256 | `eeb55084744c60a5ed2e2bbb4343b01c73028a6ab61b1216142e4b3bf57dd6b4` |
-| 运行时队列路径提交 | `72c29bbf0173a00e235c0e32476101bdf357c368` |
-| 运行时完整队列 SHA256 | `d882f5e76e311054362254d008a9f121f4bf7ac1f886e3ec8851a97820d15f80` |
-| 完整报告 schema | `independent-run08-fixed-current-chart-and-complete-run05-carrier-input-v1` |
-| 报告 complete | `true` |
-| 缺失已声明输出 | 空列表 |
-| 科学场 / Jacobian / root 调用 | `0 / 0 / 0` |
+|完整步骤 ID|`freeze-independent-actual-run08-chart7c-and-restore-full-run05-carrier-20261127`|
+|实际源码提交|`2edbc6d2b471e74fa60960fc9b2c780d30392c0f`|
+|实际生产器|`scripts/resume_20261126/freeze_run08_fixed_chart_and_restore_run05_carrier.py`|
+|完整生产器 SHA256|`105289ba7c454f671c8eae086b31a4ea01b06978101503cd0ef283320fc85361`|
+|入口父 reference NPZ SHA256|`eeb55084744c60a5ed2e2bbb4343b01c73028a6ab61b1216142e4b3bf57dd6b4`|
+|运行时队列路径提交|`72c29bbf0173a00e235c0e32476101bdf357c368`|
+|运行时完整队列 SHA256|`d882f5e76e311054362254d008a9f121f4bf7ac1f886e3ec8851a97820d15f80`|
+|完整报告 schema|`independent-run08-fixed-current-chart-and-complete-run05-carrier-input-v1`|
+|报告 complete|`true`|
+|缺失已声明输出|空列表|
+|科学场 / Jacobian / root 调用|`0 / 0 / 0`|
 
 生产器的完整已刊源与独立推导保留了旧完整2397叶积分表再生、原节点/标量参数投影与 whole-file 门槛。当前完整输入被独立冻结；旧固定图身份没有被改名充作当前目标。
 
@@ -36,19 +36,19 @@
 
 ## 3. 当前完整实际输入与独立固定目标
 
-| 当前输入或定义 | 完整 SHA256 / 身份 |
+|当前输入或定义|完整 SHA256 / 身份|
 |---|---|
-| warm NPZ | `4c34e0889a40e67a3a0a38abce030bb0358f74333fc1d8c95f669d5beefd9a0f` |
-| 节点报告 | `d7cac2c479defda89980c916f967353f5d1ac27f1c85cb93b37268972a4876d3` |
-| 标量输入 | `87bd2a4668638dbd49ec4523b33941c554b06471d1cf0ba522d3ea2a9a36ddb5` |
-| reference NPZ | `eeb55084744c60a5ed2e2bbb4343b01c73028a6ab61b1216142e4b3bf57dd6b4` |
-| 完整 reference model | `492456a67601cac752dc8e5cb79c14eaccc7339b2d3206f0d570bb60b02c5c5e` |
-| 当前 observation carrier | `56b143f1ac7031b5cbeb12d02240fca28a67a57eba9938d5f134e4a1e7094d44` |
-| 当前工作 mesh | `eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262` |
-| 完整准确节点定义 | `ba5a3188e048f69b6602b4b784640c70932fbc1f53cfbf13b0857ba25e6b4b02` |
-| 完整标量参数定义 | `e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa` |
-| 当前完整160字固定图 | `7c4c9b736c0c8081e9f00a131db5fb63af224aa64fb476c07c78c09b5288bb48` |
-| 旧历史固定图 | `90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e` |
+|warm NPZ|`4c34e0889a40e67a3a0a38abce030bb0358f74333fc1d8c95f669d5beefd9a0f`|
+|节点报告|`d7cac2c479defda89980c916f967353f5d1ac27f1c85cb93b37268972a4876d3`|
+|标量输入|`87bd2a4668638dbd49ec4523b33941c554b06471d1cf0ba522d3ea2a9a36ddb5`|
+|reference NPZ|`eeb55084744c60a5ed2e2bbb4343b01c73028a6ab61b1216142e4b3bf57dd6b4`|
+|完整 reference model|`492456a67601cac752dc8e5cb79c14eaccc7339b2d3206f0d570bb60b02c5c5e`|
+|当前 observation carrier|`56b143f1ac7031b5cbeb12d02240fca28a67a57eba9938d5f134e4a1e7094d44`|
+|当前工作 mesh|`eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262`|
+|完整准确节点定义|`ba5a3188e048f69b6602b4b784640c70932fbc1f53cfbf13b0857ba25e6b4b02`|
+|完整标量参数定义|`e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa`|
+|当前完整160字固定图|`7c4c9b736c0c8081e9f00a131db5fb63af224aa64fb476c07c78c09b5288bb48`|
+|旧历史固定图|`90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e`|
 
 旧图 `90e6…` 与当前图 `7c4c…` 是不同实际输入。标量参数相同并不能推出整个固定度量相同，因为固定材料角图也是目标定义的一部分。当前独立定义的真实身份为
 
@@ -71,12 +71,12 @@
 
 ## 4. 全部实际输出记录
 
-| 原 runner 输出 | bytes | SHA256 |
+|原 runner 输出|bytes|SHA256|
 |---|---:|---|
-| `run08-independent-chart7c-run05-carrier/report.json` | 716379 | `2a785c173e3104d8670c52d8ee22346465f0a580129db10f6dbb0457b92c11fc` |
-| `run08-independent-chart7c-run05-carrier/run05-observations-restored.npz` | 227202 | `dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0` |
-| `run08-independent-chart7c-run05-carrier/independent-fixed-target-definition.json` | 90432 | `485aa2726bb403c7e6829bd8f9204b75e181af6ea2a84b4261e2c20c078f9940` |
-| `run08-independent-chart7c-run05-carrier/material-envelope-carrier-binding.json` | 406354 | `d25db222d015ce24932828297c1156156b596913757ba28a43f467cad74a49c9` |
+|`run08-independent-chart7c-run05-carrier/report.json`|716379|`2a785c173e3104d8670c52d8ee22346465f0a580129db10f6dbb0457b92c11fc`|
+|`run08-independent-chart7c-run05-carrier/run05-observations-restored.npz`|227202|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|
+|`run08-independent-chart7c-run05-carrier/independent-fixed-target-definition.json`|90432|`485aa2726bb403c7e6829bd8f9204b75e181af6ea2a84b4261e2c20c078f9940`|
+|`run08-independent-chart7c-run05-carrier/material-envelope-carrier-binding.json`|406354|`d25db222d015ce24932828297c1156156b596913757ba28a43f467cad74a49c9`|
 
 完整文件仍只在原 runner。这里保留实际路径与身份，未把任何大 raw 重包成参数或公开复制。完整原源码、请求、输入恢复链及下面全部 argv 保持公开。
 

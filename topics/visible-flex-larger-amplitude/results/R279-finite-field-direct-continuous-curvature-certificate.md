@@ -10,13 +10,13 @@
 
 已有结果各自支付了不同的一环：
 
-| 结果 | 已付范围 | 与本文的区别 |
+|结果|已付范围|与本文的区别|
 |---|---|---|
-| [R31](R31-complete-height-curvature-transfer.md) | 精确等距高度的完整 $g$-Hessian、法向竖直分量及曲率转移 | 不能把仅近似等距的有限 Cartesian 场直接代入精确等距公式 |
-| [R235](R235-actual-curvature-control-and-fixed-metric-rounding.md) | 实际有限 Frenet 场逐角的 $II(a'')$ 仿射控制与 Schur 区间 | 控制某个设计参数，实际程序仍在角网格实施；没有单个完整有限场的全径向、全角证书 |
-| [R227](R227-hermite-seam-general-reference-hessian.md)、[R249](R249-shared-node-inlet-parity-normal-form.md) | 同一目标度量下的修补费用，包括必须保留的旧 Hessian/曲率输入 | 不产生所需旧场全域 $K$；本文也不替代它们的修补差定理 |
-| [R230](R230-actual-A-finite-Hermite-cardinal-sameg-bridge.md) | 明确共享节点场及两级同坐标场的连续 jet 差 | 不给一个独立有限场的直接主曲率判据 |
-| [R251](R251-direct-relative-operator-metric-certificate.md) | 完整 Gram 相对原 $g$ 的四正性证书 | 控制度量和浸入性，不控制二阶导数及主曲率 |
+|[R31](R31-complete-height-curvature-transfer.md)|精确等距高度的完整 $g$-Hessian、法向竖直分量及曲率转移|不能把仅近似等距的有限 Cartesian 场直接代入精确等距公式|
+|[R235](R235-actual-curvature-control-and-fixed-metric-rounding.md)|实际有限 Frenet 场逐角的 $II(a'')$ 仿射控制与 Schur 区间|控制某个设计参数，实际程序仍在角网格实施；没有单个完整有限场的全径向、全角证书|
+|[R227](R227-hermite-seam-general-reference-hessian.md)、[R249](R249-shared-node-inlet-parity-normal-form.md)|同一目标度量下的修补费用，包括必须保留的旧 Hessian/曲率输入|不产生所需旧场全域 $K$；本文也不替代它们的修补差定理|
+|[R230](R230-actual-A-finite-Hermite-cardinal-sameg-bridge.md)|明确共享节点场及两级同坐标场的连续 jet 差|不给一个独立有限场的直接主曲率判据|
+|[R251](R251-direct-relative-operator-metric-certificate.md)|完整 Gram 相对原 $g$ 的四正性证书|控制度量和浸入性，不控制二阶导数及主曲率|
 
 本文直接从**同一个有限位置映射的一阶和二阶导数**构造两个标量函数。它们的正性与主曲率界等价；对于共享 Hermite/Fourier 场，再把正性转为有限的全域包络。这里不假定场满足原 ODE、精确等距，或已有一个可借用的旧场曲率上界。实际应用仍须提供这一个完整场的真实数据和所计算的包络。
 
@@ -221,15 +221,15 @@ $$
 
 其充分次数和带宽账为
 
-| 函数 | 径向次数上界 | 整数角带宽上界 |
+|函数|径向次数上界|整数角带宽上界|
 |---|---:|---:|
-| $E,B,C$ | $2p-2,\ 2p-1,\ 2p$ | $4M$ |
-| $\Delta$ | $4p-2$ | $8M$ |
-| $H_{11},H_{12},H_{22}$ | $3p-3,\ 3p-2,\ 3p-1$ | $6M$ |
-| $T$ | $5p-3$ | $10M$ |
-| $D$ | $6p-4$ | $12M$ |
-| $A_K$ | $12p-6$ | $24M$ |
-| $B_K$ | $16p-8$ | $32M$ |
+|$E,B,C$|$2p-2,\ 2p-1,\ 2p$|$4M$|
+|$\Delta$|$4p-2$|$8M$|
+|$H_{11},H_{12},H_{22}$|$3p-3,\ 3p-2,\ 3p-1$|$6M$|
+|$T$|$5p-3$|$10M$|
+|$D$|$6p-4$|$12M$|
+|$A_K$|$12p-6$|$24M$|
+|$B_K$|$16p-8$|$32M$|
 
 **证明。** 径向一次导降低次数一，二次导降低次数二；角微分以及 $(279.14)$ 的标架项不增加 $R,V,Z$ 的角带宽。$N$ 由一径向、一角向的一阶导数叉乘，所以径向次数至多 $2p-1$、带宽至多 $4M$。再与三种二阶导数点乘，得到 $H$ 的三项次数。$Q$、$\Delta$、$T$、$D$ 由相应乘积相加取得表中上界。最后在 $(279.4)$ 中逐项取最大：例如 $A_K$ 的三项径向次数至多 $12p-6,10p-6,10p-6$，$B_K$ 的四项至多 $16p-8,14p-8,14p-8,12p-8$。角带宽按同一加法计算。证毕。
 

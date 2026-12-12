@@ -21,17 +21,17 @@
 
 全部新源位于课题 `computations/`，workflow位于根 `.github/workflows/`。旧32、旧31及其工作流不修改。
 
-| 新文件 | 字节数 | SHA-256 |
+|新文件|字节数|SHA-256|
 |---|---:|---|
-| `geometry_20261115_thirty_three_query_domain_operator.py` | 34843 | `3c06f9c59b91d39b6a7db86e7017ca50dcf5549764f3aed143102c9913fb93d5` |
-| `geometry_20261115_thirty_three_query_condensed_warm.py` | 48548 | `18827b3f4bcc67d96875a25f86c71ded459e4a9b505d071b2d0dfda208ce31e7` |
-| `geometry_20261115_thirty_three_query_condensed_response.py` | 2625 | `cbb533db27892d6918de7d81c9053db5750a7954c3ef74a07235c5511b911289` |
-| `geometry_20261115_thirty_three_query_collocation_observer_warm.py` | 16736 | `c2bfbddc3e680c00627c0a33d16efd1cccf1ee7fd9971a12012ef6322b45d244` |
-| `root_20261115_thirty_three_temporary_readout.py` | 16743 | `9415e05990f64b02287bcf37bf1a870c756f4864ac72a867fa269c453bd8b743` |
-| `geometry_20261115_thirty_three_temporary_batches.py` | 26878 | `63dc6829f4ea022af369129f0d5f67e334c02c0edbd65f1b78ad50c03a7703f9` |
-| `public-thirty-three-model-recipe.json` | 23213 | `6fc6cac93c4d205a3bf829014c76621f4123f257f62aec0a8e7de21a35c1ae68` |
-| `public-thirty-three-batch-request.json` | 5878 | `53d4e417947997bdb7506202a2d3e450305ee566e3e7f621ec455c65551df82d` |
-| `visible-larger-public-thirty-three-batches.yml` | 7985 | `25d81c4d02240dd0d5543fd1a0432ada72e95da500acd4a42d324cdc9d423050` |
+|`geometry_20261115_thirty_three_query_domain_operator.py`|34843|`3c06f9c59b91d39b6a7db86e7017ca50dcf5549764f3aed143102c9913fb93d5`|
+|`geometry_20261115_thirty_three_query_condensed_warm.py`|48548|`18827b3f4bcc67d96875a25f86c71ded459e4a9b505d071b2d0dfda208ce31e7`|
+|`geometry_20261115_thirty_three_query_condensed_response.py`|2625|`cbb533db27892d6918de7d81c9053db5750a7954c3ef74a07235c5511b911289`|
+|`geometry_20261115_thirty_three_query_collocation_observer_warm.py`|16736|`c2bfbddc3e680c00627c0a33d16efd1cccf1ee7fd9971a12012ef6322b45d244`|
+|`root_20261115_thirty_three_temporary_readout.py`|16743|`9415e05990f64b02287bcf37bf1a870c756f4864ac72a867fa269c453bd8b743`|
+|`geometry_20261115_thirty_three_temporary_batches.py`|26878|`63dc6829f4ea022af369129f0d5f67e334c02c0edbd65f1b78ad50c03a7703f9`|
+|`public-thirty-three-model-recipe.json`|23213|`6fc6cac93c4d205a3bf829014c76621f4123f257f62aec0a8e7de21a35c1ae68`|
+|`public-thirty-three-batch-request.json`|5878|`53d4e417947997bdb7506202a2d3e450305ee566e3e7f621ec455c65551df82d`|
+|`visible-larger-public-thirty-three-batches.yml`|7985|`25d81c4d02240dd0d5543fd1a0432ada72e95da500acd4a42d324cdc9d423050`|
 
 数学四源分别薄改自原32四源：domain `a55edba9bf4dde9c909ceb6aa47aee5957ed4d26fa13dd40f8bf38d9ce74df0f`、warm `3f4162b9594acb5c7607f3329e757dad3e18311a1544ea20a081f5c4689cafb8`、FD `47f420ad7dcddee0192ac6eb02aec4caedbfb66e3100d5fe879261cc33251e73`、observer `845af95d9481ef2c30bf76d8169f91c5a3640980400b0b69828cf6c7cadb3f5d`。原helper `a05af3878e1f93c66a8f0b253be0936ddc4342438f4dbd13d4ed178ed6f4955d` 和worker `336fc52205446977ed936035e06818abc2aebb732d1b41c8d8f2fb49eb2266b0` 的输入恢复、真实pair生命周期及原读回算法也保留。
 
@@ -107,13 +107,13 @@ warm仍导入原31 producer作为父schema／来源验证基线，**没有改成
 
 原父tuple完整保留：
 
-| 项目 | 实际值 |
+|项目|实际值|
 |---|---|
-| run／source | `43677587785`／`918fdb11dbb7a424b6149b405e2c7fab3cc0c737` |
-| artifact ID／name | `14147700690`／`visible-followup-condensedqp-43677587785-1` |
-| 原ZIP bytes／SHA | `809042943`／`9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a` |
-| 原warm bytes／SHA | `4927052`／`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
-| 原status bytes／SHA | `3379453`／`b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff` |
+|run／source|`43677587785`／`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`|
+|artifact ID／name|`14147700690`／`visible-followup-condensedqp-43677587785-1`|
+|原ZIP bytes／SHA|`809042943`／`9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`|
+|原warm bytes／SHA|`4927052`／`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`|
+|原status bytes／SHA|`3379453`／`b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`|
 
 原transport `exact_20261114_fetch_pinned_public_artifact.py` SHA `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859` 仍负责official metadata、完整ZIP size/SHA。原98selector `root_20261115_read_existing98_scalar_summary.py` SHA `e2e8ec32c30bbc9ff0e77709524ff09f100f0ff5f4decd23c43b6445562b7484` 提供原PIN绑定和安全ZIP目录读取。
 

@@ -12,19 +12,19 @@
 
 本次保留原 `892f` 完整科学源与原 `009e` 完整纯读取，没有换成正在准备的八列 PCG；后者的源码准备不属于本次结果。
 
-| 对象 | 实际 SHA256 / 身份 |
+|对象|实际 SHA256 / 身份|
 |---|---|
-| launcher | `6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e` |
-| 完整 driver | `892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8` |
-| 原同父全行 SOC helper | `e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021` |
-| 原全部半空间投影 | `a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e` |
-| 完整纯 reader | `009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6` |
-| 固定 normalized parent bundle | `fcce34129466c5e19df169308c38b76795feff7f7b2384bbcdb10189461d6375` |
-| 完整物理 model | `ac2cfc0d46a75a2070dfd9b208e3802c895a7bd35a9df5ab60d1016c81aebf19` |
-| 固定 scalar target | `2612418a7f6dd3718ec340a37e7793bbedee0a3423f90a4a15c028cdb80492df` |
-| 完整坐标范数 | `c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa` |
-| 真正 restart checkpoint | `0c9afcc4971d66b3021bdc11360c6f303c0218d7cf6e14297d85128f3a20bade` |
-| 真正 restart report | `606e10f8622ab830c122f38c5530e292bf932e2daf2831fb18c12c832b6445a3` |
+|launcher|`6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e`|
+|完整 driver|`892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8`|
+|原同父全行 SOC helper|`e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021`|
+|原全部半空间投影|`a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e`|
+|完整纯 reader|`009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6`|
+|固定 normalized parent bundle|`fcce34129466c5e19df169308c38b76795feff7f7b2384bbcdb10189461d6375`|
+|完整物理 model|`ac2cfc0d46a75a2070dfd9b208e3802c895a7bd35a9df5ab60d1016c81aebf19`|
+|固定 scalar target|`2612418a7f6dd3718ec340a37e7793bbedee0a3423f90a4a15c028cdb80492df`|
+|完整坐标范数|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`|
+|真正 restart checkpoint|`0c9afcc4971d66b3021bdc11360c6f303c0218d7cf6e14297d85128f3a20bade`|
+|真正 restart report|`606e10f8622ab830c122f38c5530e292bf932e2daf2831fb18c12c832b6445a3`|
 
 第49纯读取实际确认 `whole_body_match=true`，并校验完整 final bundle 和缓存文件。新初始 bundle 的完整 SHA 与 restart 的 `0c9a` **相同**，不是只比较标量。全空间仍为 `1,333,370` 个变量；完整全角逻辑 observation rows 为 `45,324,288`。本次原范数为 `jet-sum`，未改 `radial-norm-length=.05`、`angular-transition=24` 或原范数权。
 
@@ -32,11 +32,11 @@
 
 ## 3. 实际同一 Phi 与最大缺陷变化
 
-| 本次实际读取 | 初点 | 末点 |
+|本次实际读取|初点|末点|
 |---|---:|---:|
-| centered 同一谱目标 Phi | `0.005135593635366869` | `0.005037813931167355` |
-| 工作网格最大 relative Gram defect | `0.034109509524516045` | `0.03390456510876344` |
-| 最大真实有限 physical g | `-3.72901331765485e-05` | `-2.3377415068748242e-05` |
+|centered 同一谱目标 Phi|`0.005135593635366869`|`0.005037813931167355`|
+|工作网格最大 relative Gram defect|`0.034109509524516045`|`0.03390456510876344`|
+|最大真实有限 physical g|`-3.72901331765485e-05`|`-2.3377415068748242e-05`|
 
 初点的这些数值与实际46末场、实际47归因相接。末场 `final_geometry_feasible=true`，`all_permanent=true`。这表示本次完整 finite grid、全部永久地址和幅度筛按原代码真实通过。它没有提供连续曲率、reach 或全域 metric 的证书；最大工作缺陷也仍远高于本题的 `1e-6` 完成阈值。
 
@@ -55,22 +55,22 @@
 
 第49实际归因给出：
 
-| 字段 | 实际值 |
+|字段|实际值|
 |---|---|
-| metric / restoration 返回方向数 | `1 / 0` |
-| 接受原 ray / 接受 SOC | `0 / 1` |
-| SOC 真候选数 / 半空间投影数 | `2 / 2` |
-| 最后候选在最新永久点的完整重读数 | `1` |
-| 最近符合资格的被拒原 ray 锚 | `0.03125 = 1/32` |
-| 已经完整通过的原 ray fallback | `0.015625 = 1/64` |
-| 最终 step kind | `complete_separation_SOC` |
-| 最终 accepted alpha | `null`，因为完整修正向量不是原 ray 上一个 alpha |
-| QP 状态 | `iteration_limit` |
-| 实际 advances | `64` |
-| 最后面 projected-gradient norm | `1.9739983679000024` |
-| 本次 gradient tolerance | `3.923431443941044e-06` |
-| QP 实际秒数 | `1189.021793762` |
-| 完整方向实际秒数 | `1669.6590694119986` |
+|metric / restoration 返回方向数|`1 / 0`|
+|接受原 ray / 接受 SOC|`0 / 1`|
+|SOC 真候选数 / 半空间投影数|`2 / 2`|
+|最后候选在最新永久点的完整重读数|`1`|
+|最近符合资格的被拒原 ray 锚|`0.03125 = 1/32`|
+|已经完整通过的原 ray fallback|`0.015625 = 1/64`|
+|最终 step kind|`complete_separation_SOC`|
+|最终 accepted alpha|`null`，因为完整修正向量不是原 ray 上一个 alpha|
+|QP 状态|`iteration_limit`|
+|实际 advances|`64`|
+|最后面 projected-gradient norm|`1.9739983679000024`|
+|本次 gradient tolerance|`3.923431443941044e-06`|
+|QP 实际秒数|`1189.021793762`|
+|完整方向实际秒数|`1669.6590694119986`|
 
 本次实际 parent、A、原 QP direction 和选定锚在各 SOC 轮中保持原源码的同父语义；全原 C prefix、增加的分离行、独立修正 A*z 和真实同 Phi/全几何门没有删减。最终仅接受同一个候选。这里引用的正确性来自此次完整源码绑定和既有完整实现，而不是从数值 `g<0` 倒推某个漏读检查必然执行。
 

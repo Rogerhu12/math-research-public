@@ -147,17 +147,17 @@ driver/recipe/readback schema皆有positive-endpoint身份。Node操作协议仍
 
 所有资源沿184；数值未调大。
 
-| 阶段 | 实际声明 |
+|阶段|实际声明|
 |---|---|
-| job | 360分钟；namespace startup plan18900秒；必要读回预留2700秒 |
-| selection | step25分钟；180 report180秒；165恢复600秒/parent660；selected恢复300秒/parent330 |
-| C | 科学3600秒，step75分钟；200000panels/200000query nodes；256bits |
-| cut | step10分钟 |
-| factory | 两个原300秒域pass；parent900秒；adapter120秒；step20分钟 |
-| deep112 | step5分钟，port159，256bits |
-| far linear/point | 名义14400/1800秒；启动按实际剩余扣BVP7200后同比clip；25Mpanels/depth32/Taylor24/norm1/4/cache65536 |
-| full native/BVP | 原7200秒与namespace真实剩余取小；step135分钟；QR child1800秒 |
-| storage | startup34GiB，live2GiB resource reserve；不保证完整multi-call容量 |
+|job|360分钟；namespace startup plan18900秒；必要读回预留2700秒|
+|selection|step25分钟；180 report180秒；165恢复600秒/parent660；selected恢复300秒/parent330|
+|C|科学3600秒，step75分钟；200000panels/200000query nodes；256bits|
+|cut|step10分钟|
+|factory|两个原300秒域pass；parent900秒；adapter120秒；step20分钟|
+|deep112|step5分钟，port159，256bits|
+|far linear/point|名义14400/1800秒；启动按实际剩余扣BVP7200后同比clip；25Mpanels/depth32/Taylor24/norm1/4/cache65536|
+|full native/BVP|原7200秒与namespace真实剩余取小；step135分钟；QR child1800秒|
+|storage|startup34GiB，live2GiB resource reserve；不保证完整multi-call容量|
 
 namespace计划在恢复/C前真实开始；前序组件没有一个普适强制绝对kill钟，BVP launcher启动后执行实际namespace deadline。不能说这些机制保证全部112或native完成。新增正端点receipt也消耗同一临时预算，不因数学正下界已知就删未付后缀。
 
@@ -177,20 +177,20 @@ compute明确 `contents:write` 和 `actions:read`；前者仅原规则同步，�
 
 除workflow外，下表运行文件放 `topics/visible-flex-larger-amplitude/computations/`；本接口放notes。blob为完整小文本对象，不是ref更新或原科学数据。
 
-| 文件 | 字节 | SHA256 | blob |
+|文件|字节|SHA256|blob|
 |---|---:|---|---|
-| `geometry_20261115_pruefer_positive_endpoints.py` | 6165 | `91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff` | `b9170e092d7e65ad69cb09babd3459eb1d2983f2` |
-| `geometry_20261115_stored_C_finite_head_pruefer_positive.py` | 95773 | `c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8` | `61a429016073b6ee31fdbf613b9bb9f24248dd05` |
-| `geometry_20261115_current_C_pruefer_positive_radial_sampling.py` | 64168 | `965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390` | `649020a12565ad368806f662797eb2f49d2923fa` |
-| `geometry_20261115_current_C_pruefer_positive_native_worker.mjs` | 18318 | `a33f681ea235812752a16651bed4a7ebb6725229b12713052d064867ea30a7e1` | `6ea2cf4bb9dbe54ab5ad1ddac742f8dbdb58329a` |
-| `geometry_20261115_current_C_pruefer_positive_tail_client.py` | 23118 | `acb8b67b8e44dbfae9b0d166bfc75910f2c48a6aca238571db44d20520a0a1f9` | `944bae8a73f0053ac84056e63b237f5d3e12d55f` |
-| `geometry_20261115_current_C_pruefer_positive_full453_physical_dn.py` | 63965 | `ff66783d6491d56fd3b5b64f7be00849f744f08441811bf764608ae79619e248` | `df0327cb5596143e6db6d4b46d035c9179c224ca` |
-| `geometry_20261115_current_C_pruefer_positive_full453_launch.py` | 19281 | `847bd309b5fac867e8ab20adf4d307c199eece10eccdcdca431d419e9c9527f5` | `d305217d8c52e353a8fe72f5dbc5c902c25b2fcc` |
-| `root_20261115_current_C_pruefer_positive_full453_necessary_readout.py` | 51108 | `34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9` | `488747c9e9db2862b7bba39a97b6391cf72684dc` |
-| `geometry_20261115_selected_coast_positive_owned_process.py` | 14004 | `ff9ef5d0a5512a1ce6d6bb78a087f6a2a97c6c23defddcba3c901eca747c6be8` | `47f19cd72b1dd5a298a137c1287999af7e067b6c` |
-| `geometry_20261115_selected_coast_positive_current_C_pipeline.py` | 41592 | `1738fbb7fe1ca5211fb09442d14e740b2363c7d6c5d5daa14dd26c5f60a60d9b` | `1ea2271360da67dcf16c01605297857442b862d7` |
-| `public-selected-coast-current-C-pruefer-positive-full453-request.json` | 66816 | `075a0327b2f5c0ac7c684bf888276d65fbbbcaa9f66c5c3b5628934f10a85465` | `90ccb513a1e8472449cfa70b772db759ff2e9884` |
-| `.github/workflows/visible-larger-public-selected-coast-positive-current-C-full453.yml` | 80728 | `589f0c50044d60c6b9b806bb3b751027be1e53708e38a7f3a2c2f36c88f5bccb` | `67533677acd1b8bcae6c01be4ac33c56f979c13e` |
+|`geometry_20261115_pruefer_positive_endpoints.py`|6165|`91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff`|`b9170e092d7e65ad69cb09babd3459eb1d2983f2`|
+|`geometry_20261115_stored_C_finite_head_pruefer_positive.py`|95773|`c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8`|`61a429016073b6ee31fdbf613b9bb9f24248dd05`|
+|`geometry_20261115_current_C_pruefer_positive_radial_sampling.py`|64168|`965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390`|`649020a12565ad368806f662797eb2f49d2923fa`|
+|`geometry_20261115_current_C_pruefer_positive_native_worker.mjs`|18318|`a33f681ea235812752a16651bed4a7ebb6725229b12713052d064867ea30a7e1`|`6ea2cf4bb9dbe54ab5ad1ddac742f8dbdb58329a`|
+|`geometry_20261115_current_C_pruefer_positive_tail_client.py`|23118|`acb8b67b8e44dbfae9b0d166bfc75910f2c48a6aca238571db44d20520a0a1f9`|`944bae8a73f0053ac84056e63b237f5d3e12d55f`|
+|`geometry_20261115_current_C_pruefer_positive_full453_physical_dn.py`|63965|`ff66783d6491d56fd3b5b64f7be00849f744f08441811bf764608ae79619e248`|`df0327cb5596143e6db6d4b46d035c9179c224ca`|
+|`geometry_20261115_current_C_pruefer_positive_full453_launch.py`|19281|`847bd309b5fac867e8ab20adf4d307c199eece10eccdcdca431d419e9c9527f5`|`d305217d8c52e353a8fe72f5dbc5c902c25b2fcc`|
+|`root_20261115_current_C_pruefer_positive_full453_necessary_readout.py`|51108|`34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9`|`488747c9e9db2862b7bba39a97b6391cf72684dc`|
+|`geometry_20261115_selected_coast_positive_owned_process.py`|14004|`ff9ef5d0a5512a1ce6d6bb78a087f6a2a97c6c23defddcba3c901eca747c6be8`|`47f19cd72b1dd5a298a137c1287999af7e067b6c`|
+|`geometry_20261115_selected_coast_positive_current_C_pipeline.py`|41592|`1738fbb7fe1ca5211fb09442d14e740b2363c7d6c5d5daa14dd26c5f60a60d9b`|`1ea2271360da67dcf16c01605297857442b862d7`|
+|`public-selected-coast-current-C-pruefer-positive-full453-request.json`|66816|`075a0327b2f5c0ac7c684bf888276d65fbbbcaa9f66c5c3b5628934f10a85465`|`90ccb513a1e8472449cfa70b772db759ff2e9884`|
+|`.github/workflows/visible-larger-public-selected-coast-positive-current-C-full453.yml`|80728|`589f0c50044d60c6b9b806bb3b751027be1e53708e38a7f3a2c2f36c88f5bccb`|`67533677acd1b8bcae6c01be4ac33c56f979c13e`|
 
 实际基线为184 commit `cd4598157eaeae933a3c04cbef986c146c902908` 及181原 `250474d7...`。不在运行时隐式改旧科学源。
 

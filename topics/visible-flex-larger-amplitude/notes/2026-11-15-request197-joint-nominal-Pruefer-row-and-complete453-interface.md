@@ -18,17 +18,17 @@ ArithmeticError: Both explicit unit-row representatives rounded to zero; no nume
 
 九个新增源均在 `topics/visible-flex-larger-amplitude/computations/`。下列是完整文件身份；blob 只存源码，不是科学结果。
 
-| 文件 | bytes | SHA256 | Git blob |
+|文件|bytes|SHA256|Git blob|
 |---|---:|---|---|
-| geometry_20261115_pruefer_joint_row_representative.py | 9205 | `24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97` | `257be53e43a1c933712ee84211c8a2feae76bf89` |
-| geometry_20261115_current_C_pruefer_joint_radial_sampling.py | 69702 | `32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4` | `decad25aac951886e0544e35de66f42f0e49ffa9` |
-| geometry_20261115_current_C_pruefer_joint_native_worker.mjs | 18377 | `d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a` | `4fa34b7e6afd271d7cdaf624403bd7575f476a07` |
-| geometry_20261115_current_C_pruefer_joint_tail_client.py | 23164 | `02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1` | `c013eee5dbaf12460fa57778bdd1144bbbeafab2` |
-| geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py | 64245 | `c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d` | `466d751bf3ad3ab73f80a434e46f41b132126a74` |
-| geometry_20261115_current_C_pruefer_joint_full453_launch.py | 19263 | `d655e62d6a746cdd5c98338959537b3d65c93b105818dd5a39c46343a70771ec` | `b169389dd234af975c05ead090ba040b445f4c0f` |
-| geometry_20261115_selected_coast_joint_owned_process.py | 14001 | `440987bb74d2f3a17e36a6e893a076693db0486d9471e1e4a9d6704f45ec6e9b` | `97805a38157d8f1454b4821513636f73cb05dc9b` |
-| root_20261115_current_C_pruefer_joint_full453_necessary_readout.py | 55181 | `19878e48ed25dec8bdcbd36c3d7ea7168796a08fb60675ad7455dbb296a0918c` | `fbb96d8f034b9eb0758a193bc05dea605cfd7100` |
-| geometry_20261115_selected_coast_joint_current_C_pipeline.py | 42631 | `7628a0be12c235e6e30088668755d20ebbdd14bc7f060fe43f15f42f721ded0d` | `ea041b61f167d74ed4f6631f561be504024334af` |
+|geometry_20261115_pruefer_joint_row_representative.py|9205|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`|`257be53e43a1c933712ee84211c8a2feae76bf89`|
+|geometry_20261115_current_C_pruefer_joint_radial_sampling.py|69702|`32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`|`decad25aac951886e0544e35de66f42f0e49ffa9`|
+|geometry_20261115_current_C_pruefer_joint_native_worker.mjs|18377|`d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a`|`4fa34b7e6afd271d7cdaf624403bd7575f476a07`|
+|geometry_20261115_current_C_pruefer_joint_tail_client.py|23164|`02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`|`c013eee5dbaf12460fa57778bdd1144bbbeafab2`|
+|geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py|64245|`c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d`|`466d751bf3ad3ab73f80a434e46f41b132126a74`|
+|geometry_20261115_current_C_pruefer_joint_full453_launch.py|19263|`d655e62d6a746cdd5c98338959537b3d65c93b105818dd5a39c46343a70771ec`|`b169389dd234af975c05ead090ba040b445f4c0f`|
+|geometry_20261115_selected_coast_joint_owned_process.py|14001|`440987bb74d2f3a17e36a6e893a076693db0486d9471e1e4a9d6704f45ec6e9b`|`97805a38157d8f1454b4821513636f73cb05dc9b`|
+|root_20261115_current_C_pruefer_joint_full453_necessary_readout.py|55181|`19878e48ed25dec8bdcbd36c3d7ea7168796a08fb60675ad7455dbb296a0918c`|`fbb96d8f034b9eb0758a193bc05dea605cfd7100`|
+|geometry_20261115_selected_coast_joint_current_C_pipeline.py|42631|`7628a0be12c235e6e30088668755d20ebbdd14bc7f060fe43f15f42f721ded0d`|`ea041b61f167d74ed4f6631f561be504024334af`|
 
 新 sampler schema 为：
 

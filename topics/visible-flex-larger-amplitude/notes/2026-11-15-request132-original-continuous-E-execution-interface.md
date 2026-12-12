@@ -8,11 +8,11 @@
 
 ## 1. 运行件和实际身份
 
-| 文件 | 字节数 | SHA256 |
+|文件|字节数|SHA256|
 |---|---:|---|
-| `.github/workflows/visible-larger-public-stored-continuous-E.yml` | 19145 | 35b4292b6bd78ca9e395d3a37f920d0109bf73c7c96075f6061fc5a3fe20da93 |
-| `computations/public-original-stored-continuous-E-request.json` | 6306 | 1b3d3348217c011d419d2e70fa0decc77479ba8b1b3a41e0b4abdb58ad335a88 |
-| `computations/original-stored-continuous-E132-queries.json` | 782 | 4fa2baa15518ee5045d4a21305ff3f727ef594f966e8a95f9bc6f89eaac3b979 |
+|`.github/workflows/visible-larger-public-stored-continuous-E.yml`|19145|35b4292b6bd78ca9e395d3a37f920d0109bf73c7c96075f6061fc5a3fe20da93|
+|`computations/public-original-stored-continuous-E-request.json`|6306|1b3d3348217c011d419d2e70fa0decc77479ba8b1b3a41e0b4abdb58ad335a88|
+|`computations/original-stored-continuous-E132-queries.json`|782|4fa2baa15518ee5045d4a21305ff3f727ef594f966e8a95f9bc6f89eaac3b979|
 
 唯一push触发路径为上表request在本topic的完整路径。独立concurrency组为`visible-larger-public-stored-continuous-E`，不取消已有计算。没有另一dispatch入口，也没有publisher或artifact上传。
 
@@ -26,11 +26,11 @@
 
 全部数据从公开仓库历史commit `8bd267107cc8710d371f3b62c02986655ac965b0`按原字节临时恢复。下表路径相对本topic；数据已不要求常驻main。恢复核实际blob（给出时）、原size和SHA，原JSON不重序列化，不改当前checkout。
 
-| 角色 | 原路径 | 字节数 | SHA256 |
+|角色|原路径|字节数|SHA256|
 |---|---|---:|---|
-| 原完整配置 | `notes/public-actions-43588155190-1-prepare112/T112-config.json` | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| 原160行校准ready | `notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json` | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| 原stored ready | `notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json` | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+|原完整配置|`notes/public-actions-43588155190-1-prepare112/T112-config.json`|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|原160行校准ready|`notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|原stored ready|`notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
 
 两ready的原Git blob分别为`4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`及`b6c44fe237750f13c8b10366f15525b481a74e09`。配置的blob从该真实历史路径读取，再由已知完整SHA/size绑定；不编造一个未亲读的OID。
 
@@ -65,18 +65,18 @@ request精确列8个当前源码/清单pin：
 
 无限深部为所有$n\ge160$，准确原深校准根的允许区间为$[1/2,2]$。存在性使用R286已证明的原参数条件，具体选根保持false；当前统一包络同时涵盖所有满足条件的原准确根序列。不以`unresolved==0`代替根存在，也不把一条选择规则的名称冒已经执行的无限选根。
 
-| 参数 | 本次值 |
+|参数|本次值|
 |---|---:|
-| precision-bits | 256 |
-| integral-absolute-bits | 96 |
-| integral-relative-bits | 80 |
-| integral-evaluation-limit | 100000 |
-| value-width-bits | 24 |
-| max-depth | 48 |
-| query-depth | 12 |
-| max-panels | 200000 |
-| max-query-nodes | 200000 |
-| budget-seconds | 1800 |
+|precision-bits|256|
+|integral-absolute-bits|96|
+|integral-relative-bits|80|
+|integral-evaluation-limit|100000|
+|value-width-bits|24|
+|max-depth|48|
+|query-depth|12|
+|max-panels|200000|
+|max-query-nodes|200000|
+|budget-seconds|1800|
 
 完整有限头为160×9=1440片，顺序n159→0、每层j0→8，六primitive为$(A,B,\sqrt E A,\sqrt E B,wA,wB)$。全部cap/flat/weight/cut覆盖和端点责任沿冻结源码。`max-depth48`只是该实区间积分细分的资源限制，和原finite-selector的48次分支算法无关。
 

@@ -18,18 +18,18 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 |basename|bytes|SHA256|
 |---|---:|---|
-| `geometry_20261115_native_operator_trace128.hpp` | 24617 | `950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0` |
-| `geometry_20261115_native_operator_stage128.cpp` | 10682 | `86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926` |
-| `geometry_20261115_native_operator_final128.py` | 21548 | `a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef` |
+|`geometry_20261115_native_operator_trace128.hpp`|24617|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`|
+|`geometry_20261115_native_operator_stage128.cpp`|10682|`86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926`|
+|`geometry_20261115_native_operator_final128.py`|21548|`a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`|
 
 本次新接线五件，分别发表到 computations、`.github/workflows` 与 notes 的同名路径：
 
 |文件|bytes|SHA256|
 |---|---:|---|
-| `geometry_20261115_native_operator_final128_same_job.py` | 30043 | `f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141` |
-| `geometry_20261115_native_operator_final128_bridge.mjs` | 16367 | `00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1` |
-| `public-native-operator-final128-request.json` | 28483 | `1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40` |
-| `visible-larger-public-native-operator-final128.yml` | 24807 | `bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8` |
+|`geometry_20261115_native_operator_final128_same_job.py`|30043|`f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141`|
+|`geometry_20261115_native_operator_final128_bridge.mjs`|16367|`00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1`|
+|`public-native-operator-final128-request.json`|28483|`1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40`|
+|`visible-larger-public-native-operator-final128.yml`|24807|`bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8`|
 |本接口|另列冻结表|不自嵌自身 SHA|
 
 完整相对137 diff 随交接暂存，可从两份完整源重得；不要求永久保存重复 diff／static receipt。全部新源码和参数单件小于100KB，没有 raw 分块或数据重上传。
@@ -42,14 +42,14 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 |项|固定值|
 |---|---|
-| run | `43672150224` |
-| source | `b78f0dd1471a118d2ed21467602509d188c2ab67` |
-| artifact ID | `14145200674` |
-| artifact name | `visible-mainline-modelresponse-43672150224-1` |
-| ZIP bytes / SHA | `10267458` / `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6` |
-| original result SHA | `0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04` |
-| original binding SHA | `0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a` |
-| 原失败初猜 state SHA | `f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6` |
+|run|`43672150224`|
+|source|`b78f0dd1471a118d2ed21467602509d188c2ab67`|
+|artifact ID|`14145200674`|
+|artifact name|`visible-mainline-modelresponse-43672150224-1`|
+|ZIP bytes / SHA|`10267458` / `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6`|
+|original result SHA|`0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04`|
+|original binding SHA|`0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a`|
+|原失败初猜 state SHA|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|
 
 重新执行原 source factory、完整 J 和 R273；不读取旧113／122／133／137 packet 或旧 delta 作本次科学输入。原91的 H／target／sigma／far 与原 context 全部保留。所谓“失败父态”只表示明确初猜，不能冒接受锚或 native cache。
 
@@ -59,8 +59,8 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 |环境槽|bytes|SHA256|
 |---|---:|---|
-| `VISIBLE_FLEX_FROZEN_LEDGER_READY` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| `VISIBLE_FLEX_FROZEN_STORED_READY` | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
+|`VISIBLE_FLEX_FROZEN_LEDGER_READY`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
+|`VISIBLE_FLEX_FROZEN_STORED_READY`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
 
 对应 Git blobs 为 `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`、`b6c44fe237750f13c8b10366f15525b481a74e09`；完整 paths 在 request 中，恢复不改变 science checkout。它们是几何输入，不是当前 native 解。没有混入 small-core 四输入或其他未消费的历史材料。
 
@@ -149,12 +149,12 @@ owner开始前也按真实剩余时间截6000及其replay预留，先保独立au
 
 |对象|schema|
 |---|---|
-| request | `public-native-persistent128-contracted-trace-final-components-request-v1` |
-| fresh procedure | `native-persistent128-contracted-trace-same-job-final-components-procedure-v1` |
-| live precleanup record | `native-persistent128-contracted-trace-precleanup-components-v1` |
-| bridge return | `native-persistent128-contracted-trace-precleanup-owner-return-v1` |
-| component launcher | `native-persistent128-contracted-trace-final-components-launch-v1` |
-| budget metadata | `native-operator-final128-current-global-resource-plan-v1` |
+|request|`public-native-persistent128-contracted-trace-final-components-request-v1`|
+|fresh procedure|`native-persistent128-contracted-trace-same-job-final-components-procedure-v1`|
+|live precleanup record|`native-persistent128-contracted-trace-precleanup-components-v1`|
+|bridge return|`native-persistent128-contracted-trace-precleanup-owner-return-v1`|
+|component launcher|`native-persistent128-contracted-trace-final-components-launch-v1`|
+|budget metadata|`native-operator-final128-current-global-resource-plan-v1`|
 
 完整组件summary和raw只暂存同job供依赖者读取；父报告拷贝原科学聚合与未完成stage／step／column／query后缀。完整逐stage／逐列详情若不进入有界聚合，另保其count与canonical bytes／SHA，不能声称被删除的全部详情已永久保存。
 

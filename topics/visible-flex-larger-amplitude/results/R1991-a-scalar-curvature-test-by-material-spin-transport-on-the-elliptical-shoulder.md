@@ -43,18 +43,18 @@ To use a single marked receiver, place four tiny features distinguished by their
 
 Both words restored the actual R1983 geometry and R1987 coefficients with matching hashes. On starting multipliers $0,.3,1$ the independent peak strain norms were $40.4669,44.4137,56.5684$ for mirror, and $40.4669,42.7297,47.6409$ for free. The original run 48788215874, free job 149994025365 and mirror job 149994025866, finished its first optimization call in each word. The Gram readback overflowed in the variational Jacobian. JSON rejected the resulting nonfinite value before the coefficient checkpoint. The coefficients of that first stage were lost. The recovery retained its original return and did not repeat this optimization. It applied the previously unexecuted 70-step budget from the selected archived starting shape, saved the result before reporting, and renormalized the numerical Jacobian with an explicit accumulated logarithm. This changes the start of the second stage. Both words reached the optimizer's recorded convergence condition within budget.
 
-| Word | Iterations | Refined strain norm | Peak absolute $V(K)$ | Absolute curvature | Last-rim axial speed error | Range of last-rim angular speed |
+|Word|Iterations|Refined strain norm|Peak absolute $V(K)$|Absolute curvature|Last-rim axial speed error|Range of last-rim angular speed|
 |---|---:|---:|---:|---:|---:|---|
-| mirror | 33 | 37.6797 | 16.2452 | 1.62135 | 1.73386 | $[-16.0296,6.2178]$ |
-| free | 10 | 40.4167 | 4.75898 | 1.60308 | 1.71994 | $[-17.1547,6.2342]$ |
+|mirror|33|37.6797|16.2452|1.62135|1.73386|$[-16.0296,6.2178]$|
+|free|10|40.4167|4.75898|1.60308|1.71994|$[-17.1547,6.2342]$|
 
 The phase readback interpolated the transported field and cut it to the actual unit clock on the last flat collar. The natural logarithms of its three largest component errors at the end were $(958.24,897.33,858.81)$ and $(957.01,894.79,856.28)$. These extremely stiff numerical readbacks are diagnostics, without validated integration errors. The uncut rim speed and refined static strain checks already fail by large margins.
 
 Run 48789682156 completed mirror job 149999118841 and free job 149999118425. The original and recovered run revisions both contain their entire producers and environment under `.github/workflows/larger-6b811939-killing-transport-elliptical-shoulders.yml`. Each workflow restores the exact two earlier returned input artifacts. The recovery outputs are as follows.
 
-| Word | Output | Bytes | SHA-256 |
+|Word|Output|Bytes|SHA-256|
 |---|---|---:|---|
-| mirror | transport-ellipse.json | 3663 | 21a9299dd41115dd06abe7ef0cbd863c53aaa21c46a6b1b5eab0156f042e6418 |
-| mirror | transport-ellipse.npz | 1384 | 0c337c28df0df33d890177fbf4408f1e67ee78d8caa1c43196ac8116478f792d |
-| free | transport-ellipse.json | 3649 | ece0900fcf8d687a54793038328d07af20d202690bc2fa3697f42d0c3d4fd147 |
-| free | transport-ellipse.npz | 2629 | 306ea832ee063b3d6e96aedbe8b8c2bb000beb08cd929b4732b6cc5689076456 |
+|mirror|transport-ellipse.json|3663|21a9299dd41115dd06abe7ef0cbd863c53aaa21c46a6b1b5eab0156f042e6418|
+|mirror|transport-ellipse.npz|1384|0c337c28df0df33d890177fbf4408f1e67ee78d8caa1c43196ac8116478f792d|
+|free|transport-ellipse.json|3649|ece0900fcf8d687a54793038328d07af20d202690bc2fa3697f42d0c3d4fd147|
+|free|transport-ellipse.npz|2629|306ea832ee063b3d6e96aedbe8b8c2bb000beb08cd929b4732b6cc5689076456|

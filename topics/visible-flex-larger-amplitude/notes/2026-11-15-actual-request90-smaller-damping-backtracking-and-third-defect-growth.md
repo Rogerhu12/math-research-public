@@ -16,12 +16,12 @@
 
 |项目|实际身份|
 |---|---|
-| run | `43670368504` |
-| source | `4424f9c45f8866f54872e876430b8a3dd56aec1b` |
-| job | `132678845557` |
-| artifact | `14143584095`，`visible-mainline-smallcoreresonance-43670368504-1` |
-| ZIP | 269478 B；`23c18e81de8e4f5d1492e818abf034437961d801bff54dcc0d59b493b179e7e1` |
-| 最终status | 60951 B；`5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a` |
+|run|`43670368504`|
+|source|`4424f9c45f8866f54872e876430b8a3dd56aec1b`|
+|job|`132678845557`|
+|artifact|`14143584095`，`visible-mainline-smallcoreresonance-43670368504-1`|
+|ZIP|269478 B；`23c18e81de8e4f5d1492e818abf034437961d801bff54dcc0d59b493b179e7e1`|
+|最终status|60951 B；`5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a`|
 
 主控已核官方artifact元数据、完整ZIP SHA/CRC/路径并唯一下载。本次读回再核下载标记和全部11个原成员共463099 B。科学step8、原readback9、artifact10及publisher11均success；此步骤结论来自主控已取得的官方metadata，本次没有另作joblog审计。过程成功不等于原status里的科学候选成功。
 
@@ -69,10 +69,10 @@
 
 |原保存量|初始|最终|
 |---|---|---|
-| 单位方程d1 | `228.5006013402948` | `229.78524027424547` |
-| 单位方程d2 | `-150264.2154200839` | `-149015.7614289278` |
-| 单位方程d3 | `474.3331904136449` | `14843.921358477846` |
-| 低三单位轨迹最大值 | `[10.983808399124847,3511.3343880422008,8.91934961510355]` | `[11.045488913386865,3482.160845702764,279.1248035445189]` |
+|单位方程d1|`228.5006013402948`|`229.78524027424547`|
+|单位方程d2|`-150264.2154200839`|`-149015.7614289278`|
+|单位方程d3|`474.3331904136449`|`14843.921358477846`|
+|低三单位轨迹最大值|`[10.983808399124847,3511.3343880422008,8.91934961510355]`|`[11.045488913386865,3482.160845702764,279.1248035445189]`|
 
 原完整112右残差的前三个是`[106.13949126986391,8895.423227596319,233.49572349658644]`；其余109为原保存`-0.0`，完整带符号字段保存在literal中。原完整112首阶height前三个为`[-5.10199250698002,-207.86589399715476,-4.390648965022086]`，其余为原0。这些是圆附近低三首阶模型的记录，不是真实非零H的native nonlinear响应，不能拿它们作完成的非零尾锚。
 
@@ -121,17 +121,17 @@
 
 |原成员|字节|SHA256|
 |---|---:|---|
-| `exact-diagnostic-command.json` | 3003 | `97c62b1a55848aac23dc85c30abc209265354fe0e5c65f33efca5a7580bb7646` |
-| `prior-candidate/actual87-damped-resume-status.json` | 54279 | `e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80` |
-| `public-source-preparation.json` | 20424 | `b06044d221a2eea868dc044df644dd70eba9476688350ea269a33b518ee34f28` |
-| `public-source-restore.log` | 0 | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
-| `request90-input-and-source-identity.json` | 35574 | `69770434d1e792a8397be9073c02583f8e72eeccb850448f243d5f7420b2d2e0` |
-| `small-core-damped-resume/circle-reference.json.gz` | 139721 | `fb6addea691fa9f77ddc23c4baa9bd6ac38b6c9af0751daf582ec0ef5e3f9719` |
-| `small-core-damped-resume/complete-scalar-domain.json.gz` | 74994 | `066406b425233474471b8ba4b6f0526a3b893bb35ecc6a821e52e8b9cc3378d6` |
-| `small-core-damped-resume/damped-resume-status.json` | 60951 | `5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a` |
-| `small-core-damped-resume/parent-damped-status.json` | 54279 | `e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80` |
-| `small-core-resonance-readback.json` | 19874 | `7ad9914572fc4803042c090baec1b52260b8bdddb1ed9904c8a35118c6dfbffe` |
-| `small-core-resonance.log` | 0 | `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` |
+|`exact-diagnostic-command.json`|3003|`97c62b1a55848aac23dc85c30abc209265354fe0e5c65f33efca5a7580bb7646`|
+|`prior-candidate/actual87-damped-resume-status.json`|54279|`e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80`|
+|`public-source-preparation.json`|20424|`b06044d221a2eea868dc044df644dd70eba9476688350ea269a33b518ee34f28`|
+|`public-source-restore.log`|0|`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`|
+|`request90-input-and-source-identity.json`|35574|`69770434d1e792a8397be9073c02583f8e72eeccb850448f243d5f7420b2d2e0`|
+|`small-core-damped-resume/circle-reference.json.gz`|139721|`fb6addea691fa9f77ddc23c4baa9bd6ac38b6c9af0751daf582ec0ef5e3f9719`|
+|`small-core-damped-resume/complete-scalar-domain.json.gz`|74994|`066406b425233474471b8ba4b6f0526a3b893bb35ecc6a821e52e8b9cc3378d6`|
+|`small-core-damped-resume/damped-resume-status.json`|60951|`5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a`|
+|`small-core-damped-resume/parent-damped-status.json`|54279|`e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80`|
+|`small-core-resonance-readback.json`|19874|`7ad9914572fc4803042c090baec1b52260b8bdddb1ed9904c8a35118c6dfbffe`|
+|`small-core-resonance.log`|0|`e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`|
 
 两个gzip除压缩文件SHA外，还记录完整decoded字节数/SHA；原status指向circle的SHA与真实gzip一致，scalar摘要与完整scalar原JSON逐值对应，readback所复制字段与status逐值一致。
 

@@ -24,14 +24,14 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 |项目|实际值|
 |---|---|
-| 仓库 | `Rogerhu12/math-research-public` |
-| 正式入口 / 实际 head | `9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a` |
-| run | `43867442383` |
-| workflow | `420103708`，`visible-current-C-actual-source-bound-refinement230.yml` |
-| event / branch / attempt | `workflow_dispatch` / `main` / `1` |
-| 创建时间 | `2026-11-16T12:32:08Z` |
-| compute job | `133299541234`，completed / failure |
-| report job | `133300630069`，completed / failure |
+|仓库|`Rogerhu12/math-research-public`|
+|正式入口 / 实际 head|`9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a`|
+|run|`43867442383`|
+|workflow|`420103708`，`visible-current-C-actual-source-bound-refinement230.yml`|
+|event / branch / attempt|`workflow_dispatch` / `main` / `1`|
+|创建时间|`2026-11-16T12:32:08Z`|
+|compute job|`133299541234`，completed / failure|
+|report job|`133300630069`，completed / failure|
 
 官方链接：[run43867442383](https://github.com/Rogerhu12/math-research-public/actions/runs/43867442383)、[compute133299541234](https://github.com/Rogerhu12/math-research-public/actions/runs/43867442383/job/133299541234)、[report133300630069](https://github.com/Rogerhu12/math-research-public/actions/runs/43867442383/job/133300630069)。正式入口合同见 [R545](R545-request230-complete-current-source-and-same-C-chain.md) 及其 [完整接口](../notes/2026-11-16-request230-current-source-complete-chain-interface.md)。本篇不改该次已运行源码。
 
@@ -39,8 +39,8 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 |原日志|bytes|SHA256|
 |---|---:|---|
-| compute | 169564 | `62d1c91c8255320e538e44ae88ac5cef17ca8d2968dbb372df3e234bf25fa88b` |
-| report | 20478 | `3175b5a1cc432feacda19ebbbb0b61a3ef5ba5280c4ce3afc396b096762d45e8` |
+|compute|169564|`62d1c91c8255320e538e44ae88ac5cef17ca8d2968dbb372df3e234bf25fa88b`|
+|report|20478|`3175b5a1cc432feacda19ebbbb0b61a3ef5ba5280c4ce3afc396b096762d45e8`|
 
 日志中的 ANSI 命令回显与实际无 ANSI 输出分开读取；不能将脚本里预写的成功字面量当执行事件。科学 payload 没有本地重算、导入、编译、AST 检查或 fixture。本篇使用的源码控制流来自正式冻结正文，而非根据 job 红色标签猜测。
 
@@ -48,11 +48,11 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 |正式文件|bytes|SHA256|
 |---|---:|---|
-| `root_20261116_request230_sampling_refinement_composition.py` | 60360 | `8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19` |
-| `root_20261116_request230_actual_source_entry.py` | 32822 | `12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4` |
-| `request230-complete-binding-metadata-source-plan.json` | 85503 | `b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b` |
-| `topics/visible-flex-larger-amplitude/notes/current-C-actual-source-bound-complete-refinement230-request.json` | 35731 | `f96cff4dce95c5b7fb744ab6b3d4049fc0b432c2edef14c53c29b6ef5fc3793e` |
-| `.github/workflows/visible-current-C-actual-source-bound-refinement230.yml` | 86918 | `3cae42ef9f7137b9b555068ed9ddd8cf705850dafe5faeb8185bf70d0c915b12` |
+|`root_20261116_request230_sampling_refinement_composition.py`|60360|`8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19`|
+|`root_20261116_request230_actual_source_entry.py`|32822|`12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4`|
+|`request230-complete-binding-metadata-source-plan.json`|85503|`b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b`|
+|`topics/visible-flex-larger-amplitude/notes/current-C-actual-source-bound-complete-refinement230-request.json`|35731|`f96cff4dce95c5b7fb744ab6b3d4049fc0b432c2edef14c53c29b6ef5fc3793e`|
+|`.github/workflows/visible-current-C-actual-source-bound-refinement230.yml`|86918|`3cae42ef9f7137b9b555068ed9ddd8cf705850dafe5faeb8185bf70d0c915b12`|
 
 上述 request 与 workflow 是 actual230 的入口；内部 205 namespace、220 filename 和祖先 schema 只表示明示的来源合同，不表示复用旧 run 的科学结果。
 
@@ -64,14 +64,14 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 |实际原件|bytes|SHA256|
 |---|---:|---|
-| source-binding230/result.json | 7176 | `db0e4435d2005b9c3fa28c6f624d76a3187bcb2502b8e4008ba02e8a8ac211e9` |
-| namespace-start.json | 702 | `9ac2cad45e1086ec32357d522dfcf8efc873b84bb88dd5f4eaa93c1e183a56e2` |
-| 实际 current inner request | 100869 | `0561c387d959033ff484d2ef4e5e1b3040cd6a914a5ff6186a25f8374899706d` |
-| request220-derived205-dispatch.json | 147145 | `5be572306b416628c66a136127566b952c59797ecfde4cb7b2d6a1863ccb40c0` |
-| request220-composition.json | 110653 | `62604504ddb58a8682e2219959b4f72f9cc10af63eebad224b3db0ec20b1d62f` |
-| job-science-deadline.json | 777 | `31a14acb9f055bed6f2c921864dc45c9d347532fda07b1608baa5c067ed90f8d` |
-| request230-runtime-env.sh | 793 | `e61bb726d7a04a12a8bd91481843ac2466ac111cbcfcbc4bfa510129cc847fb6` |
-| copied-source-index.jsonl | 553736 | `02d3fc3d9cbc3d9468766470899269ad6ddc3ab73304b65787085c38de266d84` |
+|source-binding230/result.json|7176|`db0e4435d2005b9c3fa28c6f624d76a3187bcb2502b8e4008ba02e8a8ac211e9`|
+|namespace-start.json|702|`9ac2cad45e1086ec32357d522dfcf8efc873b84bb88dd5f4eaa93c1e183a56e2`|
+|实际 current inner request|100869|`0561c387d959033ff484d2ef4e5e1b3040cd6a914a5ff6186a25f8374899706d`|
+|request220-derived205-dispatch.json|147145|`5be572306b416628c66a136127566b952c59797ecfde4cb7b2d6a1863ccb40c0`|
+|request220-composition.json|110653|`62604504ddb58a8682e2219959b4f72f9cc10af63eebad224b3db0ec20b1d62f`|
+|job-science-deadline.json|777|`31a14acb9f055bed6f2c921864dc45c9d347532fda07b1608baa5c067ed90f8d`|
+|request230-runtime-env.sh|793|`e61bb726d7a04a12a8bd91481843ac2466ac111cbcfcbc4bfa510129cc847fb6`|
+|copied-source-index.jsonl|553736|`02d3fc3d9cbc3d9468766470899269ad6ddc3ab73304b65787085c38de266d84`|
 
 实际 inner schema 为 `public-current-C-bound230-coast-base-source-closure-request-v1`、request_number 为 230；其路径保留原 220 文件名。实际 derived205 仍是原科学内部合同，`job-science-deadline.json.request_sha256` 精确绑定本次 derived205 的 `5be572306b416628c66a136127566b952c59797ecfde4cb7b2d6a1863ccb40c0`。与其分开的 repaired222 原祖先为 99330 B / `2d1c3a7d56093f0009367bce0e201af14692b51541b759aa3d60b7737dfdaad2`；原未改 checkout 中 220 祖先为 99218 B / `f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba`。这些不同实际身份不能互换。
 
@@ -134,10 +134,10 @@ FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp
 
 |实际 consumer|compute 原行|实际行为|
 |---|---:|---|
-| `root_20261116_request230_refinement_necessary.py` | 1462 | Python 无法打开文件，exit 2 |
-| `root_20261116_request230_same_C_composition.py` | 1527 | 同 C composition readback 无法装载，exit 2 |
-| `root_20261116_request230_same_C_necessary.py` | 1556 | 同 C necessary 无法装载，exit 2 |
-| 同一 `same_C_composition.py` 清理调用 | 1596 | 清理入口仍无法装载，exit 2 |
+|`root_20261116_request230_refinement_necessary.py`|1462|Python 无法打开文件，exit 2|
+|`root_20261116_request230_same_C_composition.py`|1527|同 C composition readback 无法装载，exit 2|
+|`root_20261116_request230_same_C_necessary.py`|1556|同 C necessary 无法装载，exit 2|
+|同一 `same_C_composition.py` 清理调用|1596|清理入口仍无法装载，exit 2|
 
 这些新 reader/cleanup 本身位于最后尚未生成的 metadata 层。只保留原入口 source 身份并不足以使它们在早期失败时可调用；本次该问题是真实发生的来源/失败读回边界。
 
@@ -169,9 +169,9 @@ compute 中实际无 ANSI 的必要帧为：
 
 |BEGIN 帧名|body bytes|SHA256|
 |---|---:|---|
-| BEGIN_REQUEST205_ACTUAL_CONTINUOUS_E_SCALAR_SUMMARY | 485 | `4b367745038508df79bba50d6fc2e31dc5c03d4f17996bca37fb97c9d5b178c0` |
-| BEGIN_REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY | 4478 | `7ec4b30ccebad6bea823aca40474733d8ffadfc6732cb22eac22d4ae6bf2e54c` |
-| BEGIN_REQUEST230_ACTUAL_SOURCE_BINDING_NECESSARY | 8665 | `d2c9c08f7b9edfda3d5fc509f66fb949de16de0f624ca3633a9140e26d7771a1` |
+|BEGIN_REQUEST205_ACTUAL_CONTINUOUS_E_SCALAR_SUMMARY|485|`4b367745038508df79bba50d6fc2e31dc5c03d4f17996bca37fb97c9d5b178c0`|
+|BEGIN_REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY|4478|`7ec4b30ccebad6bea823aca40474733d8ffadfc6732cb22eac22d4ae6bf2e54c`|
+|BEGIN_REQUEST230_ACTUAL_SOURCE_BINDING_NECESSARY|8665|`d2c9c08f7b9edfda3d5fc509f66fb949de16de0f624ca3633a9140e26d7771a1`|
 
 表中 body 身份都**不含帧与正文之间的分隔 LF**。特别是规则生产者另报告包括其最终 LF 的身份：4479 B / `86c8770f602762cac50c96854385f0dd104add96fb60a0115362c9b131487fac`。该值与表中 4478 B 是不同明确字节范围，不可混称同一 SHA。
 

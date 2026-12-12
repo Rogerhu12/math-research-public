@@ -10,18 +10,18 @@
 
 原113两源、原native循环、118及119均不修改。本交付没有workflow、request编号或派发。主控可以在已有真实当前点可供给时，独立安排一次公开Actions诊断；它不作为现有任务的等待条件或新接受门。
 
-| 新文件 | 字节 | SHA256 |
+|新文件|字节|SHA256|
 |---|---:|---|
-| `geometry_20261115_native_trace_variation128.cpp` | 34622 | `8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d` |
-| `geometry_20261115_native_trace_variation128.py` | 21410 | `8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76` |
-| `geometry_20261115_native_trace_variation128_bridge.mjs` | 15077 | `61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7` |
+|`geometry_20261115_native_trace_variation128.cpp`|34622|`8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d`|
+|`geometry_20261115_native_trace_variation128.py`|21410|`8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76`|
+|`geometry_20261115_native_trace_variation128_bridge.mjs`|15077|`61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7`|
 
 实验组件本身的五源闭包为上述三源加以下两份原文件；实际调用它的native worker还有自己的原完整来源闭包，不能把五源说成构造物理场所需的全部来源。
 
-| 原文件，保持逐字不变 | SHA256 |
+|原文件，保持逐字不变|SHA256|
 |---|---|
-| `geometry_20261115_native_primal128.cpp` | `1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d` |
-| `geometry_20261115_native_primal128_bridge.mjs` | `3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8` |
+|`geometry_20261115_native_primal128.cpp`|`1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d`|
+|`geometry_20261115_native_primal128_bridge.mjs`|`3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8`|
 
 理论依据为 [R283](../results/R283-finite-root-trace-differentiation-with-literal-tables.md)，并保留两份既有范围说明：[有限root轨迹设计](2026-11-15-native113-finite-root-trace-variation-design.md)、[128状态与最终审计缺口](2026-11-15-native128-state-variational-and-final-audit-gaps.md)。
 
@@ -128,15 +128,15 @@ writeNativeTraceVariationPacket(
 
 必须具备的`identity`键沿已有113调用现场：
 
-| 键 | 必须来自实际调用 |
+|键|必须来自实际调用|
 |---|---|
-| `source_sha256`, `hook_sha256` | 调用者完整来源 |
-| `native_call` | 正整数 |
-| `nonlinear_iteration` | 与`args.it`相同的非负整数 |
-| `original_cuspAwareFlow` | 原现场确认true |
-| `fresh_snapshot_result_sha256` | 本次已实际形成的快照SHA |
-| `complete_current_array_sha256` | 完整当前快照的原bytes身份 |
-| `complete_current_delta_sha256` | 实际全部577方向行SHA |
+|`source_sha256`, `hook_sha256`|调用者完整来源|
+|`native_call`|正整数|
+|`nonlinear_iteration`|与`args.it`相同的非负整数|
+|`original_cuspAwareFlow`|原现场确认true|
+|`fresh_snapshot_result_sha256`|本次已实际形成的快照SHA|
+|`complete_current_array_sha256`|完整当前快照的原bytes身份|
+|`complete_current_delta_sha256`|实际全部577方向行SHA|
 
 四个直接交叉键是`base-states`、`cut-target`、`original-scales`、`original-far-graph`；方向另核完整delta。调用前后重新hash同一原数组，确认独立实验没有改写它们。其他原snapshot身份仍完整保留在`actual_call_identity`。
 
@@ -200,14 +200,14 @@ runNativeTraceVariation128(
 
 C++完整或部分报告schema为`native-finite-root-trace-direction-binary128-v1`；launcher摘要为`native-finite-root-trace-direction-launch-summary-v1`。主要原子输出：
 
-| 原临时文件 | 完整形状 | 解释 |
+|原临时文件|完整形状|解释|
 |---|---|---|
-| `current-states.f128` |577×224| 本次实际形成的128当前点 |
-| `input-direction.f128` |577×224| 原完整delta的逐词提升 |
-| `primal-residual.f128` |129248×1| 原行序的新128primal残差 |
-| `directional-residual.f128` |129248×1| 所有cut/stage/far方向 |
-| `stage-full-output.f128` |576×226| port前完整段输出，含两均值 |
-| `stage-full-direction.f128` |576×226| 对应完整方向，含两均值 |
+|`current-states.f128`|577×224|本次实际形成的128当前点|
+|`input-direction.f128`|577×224|原完整delta的逐词提升|
+|`primal-residual.f128`|129248×1|原行序的新128primal残差|
+|`directional-residual.f128`|129248×1|所有cut/stage/far方向|
+|`stage-full-output.f128`|576×226|port前完整段输出，含两均值|
+|`stage-full-direction.f128`|576×226|对应完整方向，含两均值|
 
 每个实际启动的stage另有`root-trace-stage-n.jsonl`。每条root记录含stage/RK步/field地址、每个实际迭代残差与scale、所有实际回溯的返回或域拒绝、被选alpha索引、正常/fallback/失败、接受更新数、原primal是否已选择返回以及方向是否完整返回。没有预定实际迭代数、没有裁掉大于某序号的root或高模。
 

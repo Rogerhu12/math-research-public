@@ -6,25 +6,25 @@
 
 ## 1. 发布对象与源码身份
 
-| 文件 | bytes | 完整 SHA256 |
-| --- | --- | --- |
-| `geometry_20261116_same_C_refined_metric_family_bridge.py` | 12303 | `06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74` |
-| `root_20261116_same_C_refined_metric_source_views.py` | 9410 | `39b2b45545872f55ca9332a7912f20de65ffc8d4fe0a7d7f426e965fa6c77397` |
-| `r495-same-C-refined-metric-source-plan.json` | 55758 | `1875db994d40adc55972d3e36d78dea3d8602b63a3d51287feb20510d325597d` |
+|文件|bytes|完整 SHA256|
+|---|---|---|
+|`geometry_20261116_same_C_refined_metric_family_bridge.py`|12303|`06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74`|
+|`root_20261116_same_C_refined_metric_source_views.py`|9410|`39b2b45545872f55ca9332a7912f20de65ffc8d4fe0a7d7f426e965fa6c77397`|
+|`r495-same-C-refined-metric-source-plan.json`|55758|`1875db994d40adc55972d3e36d78dea3d8602b63a3d51287feb20510d325597d`|
 
 
 相对仓库路径为：两个 Python 文件在 `computations/`；source plan 在 `notes/`；本文在 `notes/`；R495 条件证明在 `results/`。`publication-files.json`、`source-build-identities.json`、`diffs/`、`generated-review-only/` 和本地文字构建脚本仅是暂存交付元数据/审读材料，不刊为科学 raw，也不替代运行中的真实绑定。
 
 ## 2. 六个实际生成消费者
 
-| role / basename | bytes / SHA256 | schema / frame |
-| --- | --- | --- |
-| `fixed_original112`；`geometry_20261116_refined_C_original112_fixed_metric.py` | 52120；`c8729d2e07cb398c80c02d7aab6f5f7efb78d9607542fd17979720671552e110` | `R495-same-C-refined-original112-fixed-query-complete-metric-v1`；`R495_FIXED_ORIGINAL112_REFINED_C_METRIC` |
-| `live_original112`；`geometry_20261116_refined_C_original112_live_metric.py` | 57022；`927ed104fa2d94a45531d42f5b5ab1927760e1ea832c4a038980968083c3c8ed` | `R495-same-C-refined-original112-live-query-complete-metric-v1`；`R495_LIVE_ORIGINAL112_REFINED_C_METRIC` |
-| `live_resolution112`；`geometry_20261116_refined_C_resolution112_live_metric.py` | 57053；`596bbacba0002351684960c21c0e2351e2c2e506482b9204cb9633fa29beaad1` | `R495-same-C-refined-resolution112-live-query-complete-metric-v1`；`R495_LIVE_RESOLUTION112_REFINED_C_METRIC` |
-| `live_completeM`；`geometry_20261116_refined_C_complete_M_live_metric.py` | 57000；`b434a1032466ed2c40fc34cda7c8144008a068f654a5136989b102980681118f` | `R495-same-C-refined-complete-M-live-query-complete-metric-v1`；`R495_LIVE_COMPLETEM_REFINED_C_METRIC` |
-| `live_incrementalM`；`geometry_20261116_refined_C_incremental_M_live_metric.py` | 57066；`9933f4c76c33a8459ae3af11505682bcc0063a6ae2e6bd96b8296da6b0baf260` | `R495-same-C-refined-incremental-M-live-query-complete-metric-v1`；`R495_LIVE_INCREMENTALM_REFINED_C_METRIC` |
-| `evidence`；`geometry_20261116_refined_C_fixed_target_metric_evidence.py` | 64481；`ec52160b75526cf645fbca71858169c35d249941757d5483440020ac3ba8278d` | `R495-same-accurate-closed-target-refined-C-metric-evidence-v1`；`R495_REFINED_C_FIXED_TARGET_EVIDENCE` |
+|role / basename|bytes / SHA256|schema / frame|
+|---|---|---|
+|`fixed_original112`；`geometry_20261116_refined_C_original112_fixed_metric.py`|52120；`c8729d2e07cb398c80c02d7aab6f5f7efb78d9607542fd17979720671552e110`|`R495-same-C-refined-original112-fixed-query-complete-metric-v1`；`R495_FIXED_ORIGINAL112_REFINED_C_METRIC`|
+|`live_original112`；`geometry_20261116_refined_C_original112_live_metric.py`|57022；`927ed104fa2d94a45531d42f5b5ab1927760e1ea832c4a038980968083c3c8ed`|`R495-same-C-refined-original112-live-query-complete-metric-v1`；`R495_LIVE_ORIGINAL112_REFINED_C_METRIC`|
+|`live_resolution112`；`geometry_20261116_refined_C_resolution112_live_metric.py`|57053；`596bbacba0002351684960c21c0e2351e2c2e506482b9204cb9633fa29beaad1`|`R495-same-C-refined-resolution112-live-query-complete-metric-v1`；`R495_LIVE_RESOLUTION112_REFINED_C_METRIC`|
+|`live_completeM`；`geometry_20261116_refined_C_complete_M_live_metric.py`|57000；`b434a1032466ed2c40fc34cda7c8144008a068f654a5136989b102980681118f`|`R495-same-C-refined-complete-M-live-query-complete-metric-v1`；`R495_LIVE_COMPLETEM_REFINED_C_METRIC`|
+|`live_incrementalM`；`geometry_20261116_refined_C_incremental_M_live_metric.py`|57066；`9933f4c76c33a8459ae3af11505682bcc0063a6ae2e6bd96b8296da6b0baf260`|`R495-same-C-refined-incremental-M-live-query-complete-metric-v1`；`R495_LIVE_INCREMENTALM_REFINED_C_METRIC`|
+|`evidence`；`geometry_20261116_refined_C_fixed_target_metric_evidence.py`|64481；`ec52160b75526cf645fbca71858169c35d249941757d5483440020ac3ba8278d`|`R495-same-accurate-closed-target-refined-C-metric-evidence-v1`；`R495_REFINED_C_FIXED_TARGET_EVIDENCE`|
 
 
 frame 列的值分别加 `BEGIN_` 与 `END_` 才是 stdout 中的完整 marker。五个 metric 的必要 schema 是表内 schema 加 `-necessary-summary`；evidence 必要对象保自身 measure result schema 或 `-actual-series-v1`，不另冒原 R459/R464 schema。
@@ -35,14 +35,14 @@ frame 列的值分别加 `BEGIN_` 与 `END_` 才是 stdout 中的完整 marker�
 
 ## 3. 完整来源与生成顺序
 
-| role | 原 baseline 文件 | bytes / 完整 SHA256 |
-| --- | --- | --- |
-| `fixed_original112` | `geometry_20261115_current_C_ten_complete_relative_metric.py` | 49975 / `28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590` |
-| `live_original112` | `geometry_20261115_current_C_ten_live_query_complete_metric.py` | 55040 / `77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892` |
-| `live_resolution112` | `geometry_20261116_current_C_resolution_live_query_complete_metric.py` | 55053 / `fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b` |
-| `live_completeM` | `geometry_20261116_current_C_M_live_query_complete_metric.py` | 55048 / `fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47` |
-| `live_incrementalM` | `geometry_20261116_current_C_incremental_M_live_query_complete_metric.py` | 55099 / `2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8` |
-| `evidence` | `geometry_20261116_incremental_M_fixed_target_metric_evidence.py` | 62333 / `0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b` |
+|role|原 baseline 文件|bytes / 完整 SHA256|
+|---|---|---|
+|`fixed_original112`|`geometry_20261115_current_C_ten_complete_relative_metric.py`|49975 / `28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590`|
+|`live_original112`|`geometry_20261115_current_C_ten_live_query_complete_metric.py`|55040 / `77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`|
+|`live_resolution112`|`geometry_20261116_current_C_resolution_live_query_complete_metric.py`|55053 / `fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`|
+|`live_completeM`|`geometry_20261116_current_C_M_live_query_complete_metric.py`|55048 / `fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47`|
+|`live_incrementalM`|`geometry_20261116_current_C_incremental_M_live_query_complete_metric.py`|55099 / `2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8`|
+|`evidence`|`geometry_20261116_incremental_M_fixed_target_metric_evidence.py`|62333 / `0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b`|
 
 
 桥的另外两项原依赖是：
@@ -95,16 +95,16 @@ bind_loaded(current, *, family, args, budget_check=None)
 
 实际检查使用类对象自己的 `type(...).__module__`、文件名/完整 SHA 与类身份，不复用第一个同路径模块。原准确 target、Factory72c、Active675 真来源保留。桥对同原定义重新建立独立求值状态，核完整 appended DAG/roots/cut/数值长度及 field 的全部 pieces/节点/core/density/registration/M 不变。
 
-| 成员/方法 | 当前真实作用 |
+|成员/方法|当前真实作用|
 |---|---|
-| `.provider` | R492 真读取的同job R489 provider；保完整原/新来源、实际原 deadline 与三叶准确交 |
-| `.target` | 同一原 definition/十词/tree/pieces/supports 的新叶求值状态，不覆写 definition |
-| `.model` | 同一原家族准确 cut 模型，其七个系数实际由新叶计算 |
-| `.field`, `.evaluate(...)` | 同一准确场的区间求值；受影响 cut 六 jet 真读取新系数，其余全 nodal/B/material 原件保持 |
-| `.source_bundle` | 原完整七元组，不把数值 renderer 当新准确接受场 |
-| `.binding` | 原完整 CP 来源键原样保留，另加 R495 schema/source、R489/新叶、同函数 signature 与 evaluation 身份 |
-| `original_material_current(view)` | 返回已真实绑定的原对象供既有材料 API；不是把新对象冒旧 schema |
-| `compact(view)` | 当前实际叶/长度/七系数与原/新身份，以及明确未替换尾 query、t 点宽界的 scope |
+|`.provider`|R492 真读取的同job R489 provider；保完整原/新来源、实际原 deadline 与三叶准确交|
+|`.target`|同一原 definition/十词/tree/pieces/supports 的新叶求值状态，不覆写 definition|
+|`.model`|同一原家族准确 cut 模型，其七个系数实际由新叶计算|
+|`.field`, `.evaluate(...)`|同一准确场的区间求值；受影响 cut 六 jet 真读取新系数，其余全 nodal/B/material 原件保持|
+|`.source_bundle`|原完整七元组，不把数值 renderer 当新准确接受场|
+|`.binding`|原完整 CP 来源键原样保留，另加 R495 schema/source、R489/新叶、同函数 signature 与 evaluation 身份|
+|`original_material_current(view)`|返回已真实绑定的原对象供既有材料 API；不是把新对象冒旧 schema|
+|`compact(view)`|当前实际叶/长度/七系数与原/新身份，以及明确未替换尾 query、t 点宽界的 scope|
 
 `compact` 的路径 scope 布尔值描述已绑定的求值路径，不是已遍历单元或全域成功。真实完成数、coverage、error/partial 由各原消费者结果负责。
 
@@ -173,14 +173,14 @@ measure input schema 为 `R495-same-accurate-closed-target-refined-C-metric-evid
 
 `field` 现在恰有八个键：
 
-| key | 原件含义 |
+|key|原件含义|
 |---|---|
-| `family` | 四个明确真实场家族之一 |
-| `directory`, `result_sha256` | 当前实际 shared 场目录/result身份 |
-| `checkpoint_directory` | 同场真实 frozen checkpoint，不是近似初猜 |
-| `cuff_atlas` | 实际 atlas 的 `{file,bytes,sha256}` |
-| `continuous_e_result` | 原 bound C result 的 `{file,bytes,sha256}` |
-| `refinement_directory`, `refinement_result_sha256` | 同job实际 R489 result 目录与SHA |
+|`family`|四个明确真实场家族之一|
+|`directory`, `result_sha256`|当前实际 shared 场目录/result身份|
+|`checkpoint_directory`|同场真实 frozen checkpoint，不是近似初猜|
+|`cuff_atlas`|实际 atlas 的 `{file,bytes,sha256}`|
+|`continuous_e_result`|原 bound C result 的 `{file,bytes,sha256}`|
+|`refinement_directory`, `refinement_result_sha256`|同job实际 R489 result 目录与SHA|
 
 first B、first plan、first assembly 与 job deadline 保原完整 `{file,bytes,sha256}`，通过原材料 API 的真实 A/B/CP/同十词/全 construction/原 cuff来源检查。measurement 额外要求 R489 provider 的实际 deadline receipt 与这个 first-material deadline 一致；不是新造一个同值时间文件。
 

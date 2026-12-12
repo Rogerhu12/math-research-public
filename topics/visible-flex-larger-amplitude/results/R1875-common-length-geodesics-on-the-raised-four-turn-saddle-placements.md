@@ -13,16 +13,16 @@ This gives physical speed $L$ and signed curvature $\theta_s/L$. On the initial 
 
 The optimizer varied one bounded global $L$ and a nine-by-nine tangent field for each axis and word. Each of the two geometric resolutions included two L-BFGS-B passes with frozen nearest active ball centers, followed by an independent audit including all sampled candidate hard centers and the physical poles. The support target asked only for positive radial support. The radius ceiling was imposed at the initial time. Both signs of the actual hard normals at radius $.997$ contributed to the clearance diagnostic. A sampled clearance is an upper bound on the minimum over the inspected arclength and hard points at that resolution.
 
-| Word | Axis | $L$ | Worst endpoint return | Largest curvature | Minimum support | Nearest hard center | Initial maximum radius |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| raise45 | $0$ | 5.430 | .01390 | 1.574 | -.1080 | .9201 | 4.756 |
-| raise45 | $\pi/2$ | 7.935 | .12303 | 3.165 | -.5730 | .6758 | 5.443 |
-| raise77 | $0$ | 5.531 | .00829 | 1.310 | -.0545 | .9783 | 4.824 |
-| raise77 | $\pi/2$ | 8.209 | .14318 | 3.288 | -.6219 | .7078 | 5.437 |
-| wide45 | $0$ | 5.316 | .02934 | 1.934 | -.1477 | .7441 | 4.683 |
-| wide45 | $\pi/2$ | 7.864 | .06377 | 2.400 | -.3073 | .5321 | 5.505 |
-| wide77 | $0$ | 5.341 | .02831 | 1.768 | -.1165 | .7898 | 4.702 |
-| wide77 | $\pi/2$ | 8.092 | .07081 | 2.639 | -.3364 | .4611 | 5.513 |
+|Word|Axis|$L$|Worst endpoint return|Largest curvature|Minimum support|Nearest hard center|Initial maximum radius|
+|---|---|---:|---:|---:|---:|---:|---:|
+|raise45|$0$|5.430|.01390|1.574|-.1080|.9201|4.756|
+|raise45|$\pi/2$|7.935|.12303|3.165|-.5730|.6758|5.443|
+|raise77|$0$|5.531|.00829|1.310|-.0545|.9783|4.824|
+|raise77|$\pi/2$|8.209|.14318|3.288|-.6219|.7078|5.437|
+|wide45|$0$|5.316|.02934|1.934|-.1477|.7441|4.683|
+|wide45|$\pi/2$|7.864|.06377|2.400|-.3073|.5321|5.505|
+|wide77|$0$|5.341|.02831|1.768|-.1165|.7898|4.702|
+|wide77|$\pi/2$|8.092|.07081|2.639|-.3364|.4611|5.513|
 
 Each line uses 33 times and 289 arclength points. Every final return was nonzero and every final maximum curvature exceeded $1/.997$. On the second axis all four initial traces also exceeded the sufficient radius ceiling $4.981$. These finite failures leave the existence of other curves on either of the two schedules open. They leave the two-dimensional free sectors and their global tube unverified.
 

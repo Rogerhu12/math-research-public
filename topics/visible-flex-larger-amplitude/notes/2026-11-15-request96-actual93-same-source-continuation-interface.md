@@ -8,16 +8,16 @@
 
 已亲读 root 唯一取回的 actual93 原件：
 
-| 字段 | 实际值 |
+|字段|实际值|
 |---|---|
-| run | `43674264245` |
-| source commit | `8adc3251a8fe2ee7bcbc5d6d8381631b1558141e` |
-| job | `132690828561` |
-| artifact | `14145249554` |
-| ZIP bytes | `620340` |
-| ZIP SHA256 | `16bb4f5542472de72a5d03ef72fc5da113c925de844ff4fbd8a7856f17662d37` |
-| 原 status bytes | `372627` |
-| 原 status SHA256 | `0913ea5d90ddb23bd408b33175887b5b24665fe0db8324d873bbe0b08c12a647` |
+|run|`43674264245`|
+|source commit|`8adc3251a8fe2ee7bcbc5d6d8381631b1558141e`|
+|job|`132690828561`|
+|artifact|`14145249554`|
+|ZIP bytes|`620340`|
+|ZIP SHA256|`16bb4f5542472de72a5d03ef72fc5da113c925de844ff4fbd8a7856f17662d37`|
+|原 status bytes|`372627`|
+|原 status SHA256|`0913ea5d90ddb23bd408b33175887b5b24665fe0db8324d873bbe0b08c12a647`|
 
 原 status 为 `small-core-inexact-p3-restoration/inexact-p3-restoration-status.json`；原 schema 为 `R278-original-three-equation-inexact-p3-restoration-LM-v1`，producer 是 `ce93a364…`。
 
@@ -53,10 +53,10 @@ ce93a364f8423c89e9e696e1e2c96662b61c6daaf225bd51c44fcd572e05654e
 
 基线是 `/tmp/visible-larger-request93/` 已冻结的：
 
-| 基线文件 | bytes | SHA256 |
+|基线文件|bytes|SHA256|
 |---|---:|---|
-| `visible-larger-public-small-core-resonance.yml` | 20,198 | `6872ff02d77a40478057989f72549ce7fff4ec4ae14ed9f4fc3f9a3309a350f4` |
-| `public-small-core-resonance-request.json` | 19,846 | `9a5f4f3fb275bc4ce9440a0d48fd962e75a275ed3e3508c5805d97b64e57b6d4` |
+|`visible-larger-public-small-core-resonance.yml`|20,198|`6872ff02d77a40478057989f72549ce7fff4ec4ae14ed9f4fc3f9a3309a350f4`|
+|`public-small-core-resonance-request.json`|19,846|`9a5f4f3fb275bc4ce9440a0d48fd962e75a275ed3e3508c5805d97b64e57b6d4`|
 
 新草稿仍覆盖同一 workflow 和同一个 computations request 文件，由 root 唯一发布。push trigger 保持：
 
@@ -127,10 +127,10 @@ publisher 保持 `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9
 
 新冻结件均在 `/tmp/visible-larger-request96/`：
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| `visible-larger-public-small-core-resonance.yml` | 20,497 | `18aa067d86b3dce55e6964bff1aefef94d02a36330ab508c446846792c79e968` |
-| `public-small-core-resonance-request.json` | 20,124 | `aceca0a8613ae04ad400024c73fa1a4910da66c5f495818ec73f1fc0881fd795` |
-| `request96-static-check.json` | 31,670 | `1ab3c1e6db2e8780587e4a7babf0136de63649c30a4b199f03ab085c482b2661` |
+|`visible-larger-public-small-core-resonance.yml`|20,497|`18aa067d86b3dce55e6964bff1aefef94d02a36330ab508c446846792c79e968`|
+|`public-small-core-resonance-request.json`|20,124|`aceca0a8613ae04ad400024c73fa1a4910da66c5f495818ec73f1fc0881fd795`|
+|`request96-static-check.json`|31,670|`1ab3c1e6db2e8780587e4a7babf0136de63649c30a4b199f03ab085c482b2661`|
 
 `workflow-from-actual93.diff`、`request-from-actual93.diff`、源生成回执、静态 checker 与 `frozen-files.json` 同目录。除独立 `/tmp` 草稿外，没有仓库/Git修改、下载、科学执行或派发；本次工作没有引入任何新的科学接受标准。

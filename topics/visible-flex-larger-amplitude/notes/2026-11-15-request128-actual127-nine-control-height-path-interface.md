@@ -27,9 +27,9 @@
 
 |原对象|字节数|SHA-256|
 |---|---:|---|
-| 第8批原 `nine-control-curved-status.json` | 1812905 | `1c4e24d005620ec08e87bf4450cd69e8d5d2f1203922a73cf122b1c9c859ab74` |
-| 第8批compact primary | 62531 | `bc100938dfdc657560e84d52b49f5432cfb94c7b4e2d251bd1147ced09033bd5` |
-| 第8批完整scalar view的canonical JSON | 117124 | `14c627634a1196c3ae144e17c6d2751caf3714cc7fcad1fcaae4e3751e1bca3b` |
+|第8批原 `nine-control-curved-status.json`|1812905|`1c4e24d005620ec08e87bf4450cd69e8d5d2f1203922a73cf122b1c9c859ab74`|
+|第8批compact primary|62531|`bc100938dfdc657560e84d52b49f5432cfb94c7b4e2d251bd1147ced09033bd5`|
+|第8批完整scalar view的canonical JSON|117124|`14c627634a1196c3ae144e17c6d2751caf3714cc7fcad1fcaae4e3751e1bca3b`|
 
 原producer为 `geometry_20261115_small_core_nine_control_curved_recipe.py`，SHA `824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf`；原九族为 `geometry_20261115_small_core_nine_control_family.py`，SHA `086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`；原批次外壳SHA为 `b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb`。这三者的身份保留，不在Request128重新执行原小核心候选搜索。
 
@@ -43,10 +43,10 @@ recipe以 `initial_parameter_origin` 保存以上来源，供冻结reader直接�
 
 |发布位置|字节数|SHA-256|
 |---|---:|---|
-| `computations/actual127-batch8-nine-height-path128-lambda0p001-recipe.json` | 4868 | `739a2a00be77cdcc0c4596393da55335c16a07a361cf0a635b5b2f9228fdcff8` |
-| `computations/public-nine-control-height-path-request.json` | 24859 | `2ef24cc239f609131dc1692557bd20be02a1236bb765a4df0e3c8c480537c0e5` |
-| 根 `.github/workflows/visible-larger-public-nine-control-height-path.yml` | 17040 | `dcdcfe05b3efea538314884738c9f2b8c74412b6c8ea6cc4282f280c80700ff4` |
-| `notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md` | 本文 | 不自引用自身SHA；交付清单记录 |
+|`computations/actual127-batch8-nine-height-path128-lambda0p001-recipe.json`|4868|`739a2a00be77cdcc0c4596393da55335c16a07a361cf0a635b5b2f9228fdcff8`|
+|`computations/public-nine-control-height-path-request.json`|24859|`2ef24cc239f609131dc1692557bd20be02a1236bb765a4df0e3c8c480537c0e5`|
+|根 `.github/workflows/visible-larger-public-nine-control-height-path.yml`|17040|`dcdcfe05b3efea538314884738c9f2b8c74412b6c8ea6cc4282f280c80700ff4`|
+|`notes/2026-11-15-request128-actual127-nine-control-height-path-interface.md`|本文|不自引用自身SHA；交付清单记录|
 
 前三者组成唯一新请求。workflow只在main上该课题 `computations/public-nine-control-height-path-request.json` 的push触发；独立concurrency group不取消已运行任务，没有另加第二个手动触发入口。旧124的workflow、request和科学源都不改。
 
@@ -58,11 +58,11 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 |角色|文件|SHA-256|
 |---|---|---|
-| 完整九控制设计场及H(s)入口 | `geometry_20261115_nine_control_height_continuation_full112.py` | `0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924` |
-| 总预算／进程组外壳 | `root_20261115_nine_control_height_path_run.py` | `d075af46b0dc57aafa4b484eee292e309fcd83adcd95e7c0a30a2a534e770d5e` |
-| 原字段读回 | `root_20261115_nine_control_height_path_scalar_readout.py` | `c756ede79cba7a4490f97801e8afe31e51e373a5e0946df89c7ab0f489ec2427` |
-| 原完整112高度路径helper | `geometry_20261115_original_tail_height_path.py` | `e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48` |
-| 原真实尾client | `exact_20261114_true_tail_client.py` | `1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09` |
+|完整九控制设计场及H(s)入口|`geometry_20261115_nine_control_height_continuation_full112.py`|`0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924`|
+|总预算／进程组外壳|`root_20261115_nine_control_height_path_run.py`|`d075af46b0dc57aafa4b484eee292e309fcd83adcd95e7c0a30a2a534e770d5e`|
+|原字段读回|`root_20261115_nine_control_height_path_scalar_readout.py`|`c756ede79cba7a4490f97801e8afe31e51e373a5e0946df89c7ab0f489ec2427`|
+|原完整112高度路径helper|`geometry_20261115_original_tail_height_path.py`|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`|
+|原真实尾client|`exact_20261114_true_tail_client.py`|`1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`|
 
 原数学和生命周期合同见[九H适配器接口](2026-11-15-nine-control-same-worker-height-path-full112-interface.md)及[九H外壳／reader接口](2026-11-15-nine-control-height-path-runner-and-readout-interface.md)。本请求不重复实现solver、改变root、RHS、native Newton、完整FD或fullDN。
 
@@ -82,10 +82,10 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 |原输入角色|字节数|SHA-256|
 |---|---:|---|
-| accepted，原free3 `stage-00/actual.json.gz` | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| 原M112 prepared | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| 原零高度尾锚 | 6815 | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| 原T112-config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted，原free3 `stage-00/actual.json.gz`|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|原M112 prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|原零高度尾锚|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|原T112-config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 “accepted”是原输入的固定角色名，不表示它已经是当前九族／lambda的完整场。原零H锚只服务线性初猜；当前H响应必须新求。原config不含 `initialCheckpoint`，workflow在恢复原字节后记录这一事实；保原112／spacing2／N2048、solveTolerance `2e-9`、maxIterations32，不删字段、重写config或隐式采用另一个DEFAULT_CONFIG。
 
@@ -93,8 +93,8 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 |环境槽|Git blob|字节数|SHA-256|
 |---|---|---:|---|
-| `VISIBLE_FLEX_FROZEN_LEDGER_READY` | `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| `VISIBLE_FLEX_FROZEN_STORED_READY` | `b6c44fe237750f13c8b10366f15525b481a74e09` | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
+|`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
+|`VISIBLE_FLEX_FROZEN_STORED_READY`|`b6c44fe237750f13c8b10366f15525b481a74e09`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
 
 这是原几何来源，不是一个accepted尾缓存。原完整source恢复和ready槽共同供原worker使用；没有载入失败91／95／103checkpoint，也没有为了启动省略或替换原输入身份。
 
@@ -104,15 +104,15 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 
 |项目|本请求显式值|
 |---|---|
-| schema | `explicit-original-complete112-height-path-policy-v1` |
-| 首个正增量 | `0.015625`，即1/64 |
+|schema|`explicit-original-complete112-height-path-policy-v1`|
+|首个正增量|`0.015625`，即1/64|
 |接受后增量倍数／最大增量|2／0.25|
-| 明确原数学拒绝后的倍数／最小增量 | 0.5／`9.5367431640625e-7` |
+|明确原数学拒绝后的倍数／最小增量|0.5／`9.5367431640625e-7`|
 |bootstrap请求总上限|64，包含零H和最终J请求|
 |零H／中间出口J|false／false|
 |端点出口完整J|true|
 |bootstrap audit|false；最终原audit仍须真实完成|
-| 端点全H词 | 直接使用原 `H_star` 全部浮点词 |
+|端点全H词|直接使用原 `H_star` 全部浮点词|
 |整体科学预算|18000秒|
 |资源限制的解释|partial，不宣称数学不存在|
 
@@ -129,10 +129,10 @@ request schema为 `public-nine-control-height-path-request-v1`，request number�
 |完整设计场外迭代|8|
 |每轮原内回溯|17|
 |每次原native Newton／line-search|32／10|
-| 原collocation及冻结RMS容差 | `1e-6` |
-| 原BC容差 | `1e-11` |
-| 原native容差 | `2e-9` |
-| 原完整边界FD阈值 | `5e-5` |
+|原collocation及冻结RMS容差|`1e-6`|
+|原BC容差|`1e-11`|
+|原native容差|`2e-9`|
+|原完整边界FD阈值|`5e-5`|
 |jac workers／max nodes|2／1200|
 |material／physical angles|4096／4096|
 |node heap|1536|

@@ -11,15 +11,15 @@
 |身份|原值|
 |---|---|
 |公开运行|[43664236768](https://github.com/Rogerhu12/math-research-public/actions/runs/43664236768)|
-| source commit | `f19737ecf545a351551e8a73b6e5435e66bfd1c0` |
-| job | `132659970694`，实际 success |
-| 原 artifact | `14141865813`，`visible-mainline-high109-43664236768-1` |
-| ZIP | 36,922,801 B；`c39178b549e88d8353026d286539280171909bb1781050ddba1b41954c7669a0` |
+|source commit|`f19737ecf545a351551e8a73b6e5435e66bfd1c0`|
+|job|`132659970694`，实际 success|
+|原 artifact|`14141865813`，`visible-mainline-high109-43664236768-1`|
+|ZIP|36,922,801 B；`c39178b549e88d8353026d286539280171909bb1781050ddba1b41954c7669a0`|
 |完整解包|476 个原文件；37,001,002 B|
-| 科学源码 | `exact_20261115_r259_high_core_two_end.py`，49,546 B；`f60db29ef0c235cc4d5d2fa2ffecd480dccc4d54b46aafe655a60ba88af7013f` |
-| 终态 phase | `bounded-diagnostic-completed-with-unresolved-high-intervals` |
-| `diagnostic_completed` | `true` |
-| `success` / `new_coupled_finite_acceptance` | `false` / `false` |
+|科学源码|`exact_20261115_r259_high_core_two_end.py`，49,546 B；`f60db29ef0c235cc4d5d2fa2ffecd480dccc4d54b46aafe655a60ba88af7013f`|
+|终态 phase|`bounded-diagnostic-completed-with-unresolved-high-intervals`|
+|`diagnostic_completed`|`true`|
+|`success` / `new_coupled_finite_acceptance`|`false` / `false`|
 |原保存用时|29.672122171000005 s|
 
 root 已唯一下载完整 ZIP，核 size/SHA、全部 ZIP CRC、路径安全和完成 marker。本次审计从该已解包原目录读出，未再次下载 ZIP。原报告中的 `success=false` 是没有宣称原非线性 BVP 成功；它与这次诊断已完整执行、工作流 success 不冲突。原 `exception`、`unsupported_scope`、`budget_exhaustion` 均为 null。
@@ -32,10 +32,10 @@ root 已唯一下载完整 ZIP，核 size/SHA、全部 ZIP CRC、路径安全和
 
 |父件|字节数|SHA256|
 |---|---:|---|
-| `request78-input-and-source-identity.json` | 28,516 | `57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58` |
-| `resonance-status.json` | 50,438 | `09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40` |
-| `circle-reference.json.gz` | 139,996 | `6c56f190c6e07538582bc6271caa6abe9d8eb5c59362579b8f87ee6d13f8afb1` |
-| `complete-scalar-domain.json.gz` | 79,207 | `8efa0be35549651bf8f8369cf7587c0b7cda240cebad67569686a9be9242be71` |
+|`request78-input-and-source-identity.json`|28,516|`57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58`|
+|`resonance-status.json`|50,438|`09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40`|
+|`circle-reference.json.gz`|139,996|`6c56f190c6e07538582bc6271caa6abe9d8eb5c59362579b8f87ee6d13f8afb1`|
+|`complete-scalar-domain.json.gz`|79,207|`8efa0be35549651bf8f8369cf7587c0b7cda240cebad67569686a9be9242be71`|
 
 原保存参数为：
 
@@ -85,8 +85,8 @@ $$v_0=e_1,\qquad v_{i+1}=-\operatorname{adj}(R_i)L_iv_i,\qquad \det\mathcal A_j=
 |已完成自由高模式|109 / 109，模式 4–112|
 |高模完整两端矩阵非奇异|全部 true|
 |高模单位入口映射存在|全部 true|
-| 高模 singularity 列表 | `[]` |
-| 高模 IVP elimination failure 列表 | `[]` |
+|高模 singularity 列表|`[]`|
+|高模 IVP elimination failure 列表|`[]`|
 |109×109 core Schur 非奇异（保存 cell 模型）|true|
 |全部模式保存的单步右块行列式记录|78,176 条，原 singular-right-cell 列表均空|
 |浮点传播逆 / 浮点秩阈值|均未用于此判定|
@@ -111,11 +111,11 @@ $$v_0=e_1,\qquad v_{i+1}=-\operatorname{adj}(R_i)L_iv_i,\qquad \det\mathcal A_j=
 
 |模式 / 最新精度|原完整两端行列式包络字符串|本模排零|
 |---|---|---|
-| 4 / 320 | `[60015635.62818170207585660712137458159697 +/- 2.56e-33]` | true |
-| 9 / 640 | `[1.3834753e+20 +/- 5.05e+12]` | true |
-| 10 / 640 | `[+/- 1.72e+45]` | false |
-| 50 / 640 | `[+/- 4.65e+1077]` | false |
-| 112 / 640 | `[+/- 9.29e+1962]` | false |
+|4 / 320|`[60015635.62818170207585660712137458159697 +/- 2.56e-33]`|true|
+|9 / 640|`[1.3834753e+20 +/- 5.05e+12]`|true|
+|10 / 640|`[+/- 1.72e+45]`|false|
+|50 / 640|`[+/- 4.65e+1077]`|false|
+|112 / 640|`[+/- 9.29e+1962]`|false|
 
 这些字符串逐字来自原报告。它们不是本文新求得的数，也不能按打印近似值判断精确符号。原高块 summary 为：
 
@@ -152,7 +152,7 @@ mode 3: [316223.4753016554 +/- 2.85e-11]
 |全部 large payload|461 件，receipt 指向集合与目录实际集合完全一致，无遗漏或新增未绑定模式文件|
 |当前 source ledger|69 个源码文件全部本地长度/SHA 对上本次原 identity；其中 11 个直接消费科学源独立对应|
 |父来源|68 项父 ledger 逐项保留核对；publisher 的历史/当前范围按原 binding 保留|
-| 父 circle 原数组 | 只将原 mesh、半径、均值高度逐值打包为 `<f8` 字节，三个 raw SHA 与保存 defining 数组一致 |
+|父 circle 原数组|只将原 mesh、半径、均值高度逐值打包为 `<f8` 字节，三个 raw SHA 与保存 defining 数组一致|
 |模型身份|17 个原数组 descriptor 与 finite-model 全对应；按原 canonical JSON 元数据规则核回 model SHA|
 
 这里的字节核查没有重新证明 integer/Arb 运算本身。保存的精确 witness 与其 source/输入一起形成可复查证据；本文没有独立执行另一套 determinant 或区间实现。
@@ -173,14 +173,14 @@ mode 3: [316223.4753016554 +/- 2.85e-11]
 
 |文件|字节数|SHA256|
 |---|---:|---|
-| 原 `high109-diagnostic/summary.json` | 5,319 | `86793b12206f247adb4328ec52ce5e040d5f234f0a4787d1716efaec1f1f0345` |
-| 原 `result.json.gz` | 163,089 | `bd7305b520f02ba963f66934ec016c5e606f07b67a9674d8cda4b78583720647` |
-| 原 `input-binding.json` | 31,173 | `b96f23f3949023fcd9ed14a197f2eed27565fc66a7c599ba6dab48edf947fade` |
-| 原 `finite-model.json` | 6,174 | `1a1904159094262c1132e9c0a1adf79d0aa1833f1e2c55b933990bcbba57aecd` |
-| 原 `array-manifest.json` | 8,005 | `81d8db71d03337fdf20ade763daa2f6a2914660ce6ac77db5ba5c7a5c38a0e8f` |
-| 原 `large-arrays/finite-full-mode-schur.json.gz` | 3,508,217 | `925a716805929d5089a4bfbd3509474ff392820f14965b5ade5f78331670d55b` |
-| 本文 literal readout | 77,219 | `1a7326bcfcb7c58f239ccc699926056b233d8d05c1427944cf0fddca946297ba` |
-| 本文完整 byte audit | 436,571 | `2b597c82ef8d5d02ffb745cc06661d6c56f616fb26fff7671ce44e114e8e26ea` |
-| 本文紧凑 byte audit summary | 19,474 | `2ebfd6997b84ae1d0589b0f57e0b900757d1ac3398a80dab15903dafef99ec97` |
+|原 `high109-diagnostic/summary.json`|5,319|`86793b12206f247adb4328ec52ce5e040d5f234f0a4787d1716efaec1f1f0345`|
+|原 `result.json.gz`|163,089|`bd7305b520f02ba963f66934ec016c5e606f07b67a9674d8cda4b78583720647`|
+|原 `input-binding.json`|31,173|`b96f23f3949023fcd9ed14a197f2eed27565fc66a7c599ba6dab48edf947fade`|
+|原 `finite-model.json`|6,174|`1a1904159094262c1132e9c0a1adf79d0aa1833f1e2c55b933990bcbba57aecd`|
+|原 `array-manifest.json`|8,005|`81d8db71d03337fdf20ade763daa2f6a2914660ce6ac77db5ba5c7a5c38a0e8f`|
+|原 `large-arrays/finite-full-mode-schur.json.gz`|3,508,217|`925a716805929d5089a4bfbd3509474ff392820f14965b5ade5f78331670d55b`|
+|本文 literal readout|77,219|`1a7326bcfcb7c58f239ccc699926056b233d8d05c1427944cf0fddca946297ba`|
+|本文完整 byte audit|436,571|`2b597c82ef8d5d02ffb745cc06661d6c56f616fb26fff7671ce44e114e8e26ea`|
+|本文紧凑 byte audit summary|19,474|`2ebfd6997b84ae1d0589b0f57e0b900757d1ac3398a80dab15903dafef99ec97`|
 
 源码和解释依据为 [原消费者](../computations/exact_20261115_r259_high_core_two_end.py)、[冻结接口](2026-11-15-R259-complete-high109-two-end-diagnostic-interface.md) 与已证明 [R277](../results/R277-complete-two-end-chain-determinant-and-high-core-elimination.md)。本次没有改动它们，也没有将审计结果作为新的科学门。

@@ -16,16 +16,16 @@ R361 已记录 actual171 最后六个38阶段的最近拒绝均指向未选 RIGH
 
 |文件|bytes|SHA256|
 |---|---:|---|
-| `geometry_20261115_thirty_nine_query_domain_operator.py` | 38705 | `0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d` |
-| `geometry_20261115_thirty_nine_query_condensed_warm.py` | 50914 | `568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9` |
-| `geometry_20261115_thirty_nine_query_condensed_response.py` | 2622 | `fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c` |
-| `geometry_20261115_thirty_nine_query_collocation_observer_warm.py` | 16732 | `59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea` |
-| `root_20261115_noncontiguous_local_qp_condensation.py` | 13361 | `b7a5f7e6d699a2ed9c9d4068c3f831d633b76a1df457630ca536fd5207186ce4` |
-| `root_20261115_thirty_nine_temporary_readout.py` | 52090 | `f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1` |
-| `geometry_20261115_thirty_nine_temporary_batches.py` | 28049 | `9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b` |
-| `public-thirty-nine-model-recipe.json` | 29930 | `bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e` |
-| `public-thirty-nine-batch-request.json` | 11027 | `941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11` |
-| `visible-larger-public-thirty-nine-batches.yml` | 13045 | `90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e` |
+|`geometry_20261115_thirty_nine_query_domain_operator.py`|38705|`0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d`|
+|`geometry_20261115_thirty_nine_query_condensed_warm.py`|50914|`568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9`|
+|`geometry_20261115_thirty_nine_query_condensed_response.py`|2622|`fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c`|
+|`geometry_20261115_thirty_nine_query_collocation_observer_warm.py`|16732|`59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea`|
+|`root_20261115_noncontiguous_local_qp_condensation.py`|13361|`b7a5f7e6d699a2ed9c9d4068c3f831d633b76a1df457630ca536fd5207186ce4`|
+|`root_20261115_thirty_nine_temporary_readout.py`|52090|`f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1`|
+|`geometry_20261115_thirty_nine_temporary_batches.py`|28049|`9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b`|
+|`public-thirty-nine-model-recipe.json`|29930|`bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e`|
+|`public-thirty-nine-batch-request.json`|11027|`941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11`|
+|`visible-larger-public-thirty-nine-batches.yml`|13045|`90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e`|
 
 R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本请求逐原字节引用，没有复制成旧8479同名文件，也不改其科学正文。
 
@@ -48,10 +48,10 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 |---|---|
 |run / artifact|43677587785 / 14147700690|
 |artifact name|visible-followup-condensedqp-43677587785-1|
-| source | `918fdb11dbb7a424b6149b405e2c7fab3cc0c737` |
-| 完整ZIP | 809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a` |
-| 原 warm-001.json.gz | 4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
-| 原 driver-status.json | 3379453 B / `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff` |
+|source|`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`|
+|完整ZIP|809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`|
+|原 warm-001.json.gz|4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`|
+|原 driver-status.json|3379453 B / `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`|
 
 原transport是 `exact_20261114_fetch_pinned_public_artifact.py`，SHA `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859`。同一次完整ZIP size/SHA验证后，只提原 warm/status 两成员并核CRC、size/SHA。完整中心目录检查与原路径安全规则保留；未解压成员没有冒称逐CRC/科学审计。ZIP随后删除，不上传raw。
 
@@ -59,10 +59,10 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 
 |文件|SHA256|
 |---|---|
-| accepted.json.gz | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| prepared.json.gz | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| tail-anchor.json.gz | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| tail-config.json | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted.json.gz|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|prepared.json.gz|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|tail-anchor.json.gz|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|tail-config.json|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 完整历史相对路径逐字在reader.INPUTS。原 actual98 schema 为 `exact-constraint-thirty-one-query-condensed-complete-H-warm-v1`。它必须真实返回一个进展warm，`optimization_progress=true, accepted_warm_steps=1`，同时 `success=false,new_coupled_finite_acceptance=false`。该进展pair从来不是完整native或fullDN接受锚。
 

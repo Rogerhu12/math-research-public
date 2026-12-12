@@ -19,17 +19,17 @@
 
 本入口不调用其 `main`、`combine_observations`、`prepare_scalar` 或 `restrict_jets`。它仅复用已刊的通道补零函数、旧 canonical 模型验证函数和冻结依赖路径。传给新完整 driver 的 `--observations` 就是输入的原 NPZ 路径，SHA-256 也相同。因此以下全部载体逐字保留：
 
-| 对象 | 本入口的操作 |
+|对象|本入口的操作|
 |---|---|
-| `mesh` 及每个准确 $\alpha S+\beta$ 定义 | 不插点，不改端点，不改符号 |
-| `ObservationPlan` 的 cells/u/times/三 jet 权 | 复用原文件全部数组 |
-| 原 node/mid、Gauss 及此前 retained rows | 全部保留，次序不变 |
-| Gauss 与 legacy 两组径向权 | 全部保留，不重新混合 |
-| `a_stages`、`a_observations` 及原误差数组 | 原载体值全部保留 |
-| full $N$、quarter 角值、orbit multiplicity | 保持实际父报告的 $N$ |
-| 已知几何位置 | 同 cell、binary $u$、binary $\phi$；完整历史并集 |
-| $M$、$R/T/Z$ 载体槽、自由变量数量 | 显式扩大，新增模补零 |
-| R671 profile 的模型身份 | 新 $M$/node-report SHA 必须重新绑定 |
+|`mesh` 及每个准确 $\alpha S+\beta$ 定义|不插点，不改端点，不改符号|
+|`ObservationPlan` 的 cells/u/times/三 jet 权|复用原文件全部数组|
+|原 node/mid、Gauss 及此前 retained rows|全部保留，次序不变|
+|Gauss 与 legacy 两组径向权|全部保留，不重新混合|
+|`a_stages`、`a_observations` 及原误差数组|原载体值全部保留|
+|full $N$、quarter 角值、orbit multiplicity|保持实际父报告的 $N$|
+|已知几何位置|同 cell、binary $u$、binary $\phi$；完整历史并集|
+|$M$、$R/T/Z$ 载体槽、自由变量数量|显式扩大，新增模补零|
+|R671 profile 的模型身份|新 $M$/node-report SHA 必须重新绑定|
 
 接口要求原 $N>4M'$ 且 $4\mid N$。默认 $160\to320$ 在实际 $N=2048$ 时满足这个条件。若再倍增不满足，入口明确拒绝把角网格扩大偷偷塞进这次单因素试验；可选较小的显式 `--modes`，或另准备有共同原角网格比较的角精化。原 carrier 的 `observation_default_full_angles` 只是默认建议，若真实已完成 driver 曾显式覆盖它，本入口以**实际报告的 $N$**为准，并分别记录两者。
 
@@ -289,15 +289,15 @@ $$
 
 自然返回后，源核实际 driver SHA、QP SHA、input seed SHA、final bundle SHA、$J,M',N$、全部行数和新变量数；再从已返回报告直接列出：
 
-| 读出 | 准确含义 |
+|读出|准确含义|
 |---|---|
-| parent Phi / maxGram | 真实自然父报告终态的同 grid 值 |
-| zero-padded initial Phi / maxGram | 新 M 完整 driver 对准确补零场的实际 binary 重读 |
-| after solve Phi / maxGram | 新 M 空间中实际回溯接受后的终态 |
-| initial − parent Phi | 同场、同有限函数的浮点评价路径差；不算物理改善 |
-| final − initial Phi | 真正新 M 求解对同有限函数的变化 |
-| final − parent Phi | 同有限观察函数的父到终态比较；仍是普通数值 |
-| 新观察行数量 | 本接口恒为 0；新增的是自由频率模 |
+|parent Phi / maxGram|真实自然父报告终态的同 grid 值|
+|zero-padded initial Phi / maxGram|新 M 完整 driver 对准确补零场的实际 binary 重读|
+|after solve Phi / maxGram|新 M 空间中实际回溯接受后的终态|
+|initial − parent Phi|同场、同有限函数的浮点评价路径差；不算物理改善|
+|final − initial Phi|真正新 M 求解对同有限函数的变化|
+|final − parent Phi|同有限观察函数的父到终态比较；仍是普通数值|
+|新观察行数量|本接口恒为 0；新增的是自由频率模|
 
 这些普通数值不是向外区间证书。一次真实下降最多是一个频率层的进展；所有 `frequency_convergence_demonstrated`、连续 metric/geometry 和课题完成 flag 仍为 false。本入口不把 seed 的零 padding 写成误差下降，也不把自然完成一批、一次径向细分或一次频率增加写成 README 要求的持续精化收敛。
 

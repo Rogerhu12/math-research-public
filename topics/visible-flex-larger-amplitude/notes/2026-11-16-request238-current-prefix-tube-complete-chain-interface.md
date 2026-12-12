@@ -17,35 +17,35 @@
 
 以下路径除 workflow 外均相对于 `topics/visible-flex-larger-amplitude/`。所有正文都是完整独立文件；生成展开稿只作临时源码交接，不进入 Git。
 
-| 角色 | 路径 | bytes | SHA256 |
+|角色|路径|bytes|SHA256|
 |---|---|---:|---|
-| 当前 composer | `computations/root_20261116_request238_sampling_refinement_composition.py` | 75663 | `1a2d8b259853756abbbf574841b2fcf9eaa17b81d43903be8d53ef3c33f31190` |
-| 当前 entry | `computations/root_20261116_request238_actual_source_entry.py` | 38211 | `6f482798f41fb7616c1ad1a0c7ff1069dbe35e5df0606003ad357238acb9a073` |
-| 完整 literal plan | `notes/r567-current-prefix-tube-source-plan.json` | 27356 | `36fc6e09fef6e0b80c491fbb60464211417434082464a876851f1ddce2c7f537` |
-| 独立 outer request | `notes/current-C-prefix-tube-complete-refinement238-request.json` | 47456 | `cd71c4dff1629eeab92961994034b4a18b62b9665554653163dbf6ada444ee6e` |
-| 实际 workflow | `.github/workflows/visible-current-C-generation-complete-refinement238.yml` | 91505 | `006fd8292ac2d177423837484a08c4c2ba8c35c9c72f06064ece6623466559a4` |
-| 条件证明 | `results/R567-current-source-prefix-tubes-and-original-complete-field-chain.md` | 15072 | `10c949dfbdbcc494f43251c8ac2af32f0e1f0bbd8e1fe4e71d91f252480837ce` |
+|当前 composer|`computations/root_20261116_request238_sampling_refinement_composition.py`|75663|`1a2d8b259853756abbbf574841b2fcf9eaa17b81d43903be8d53ef3c33f31190`|
+|当前 entry|`computations/root_20261116_request238_actual_source_entry.py`|38211|`6f482798f41fb7616c1ad1a0c7ff1069dbe35e5df0606003ad357238acb9a073`|
+|完整 literal plan|`notes/r567-current-prefix-tube-source-plan.json`|27356|`36fc6e09fef6e0b80c491fbb60464211417434082464a876851f1ddce2c7f537`|
+|独立 outer request|`notes/current-C-prefix-tube-complete-refinement238-request.json`|47456|`cd71c4dff1629eeab92961994034b4a18b62b9665554653163dbf6ada444ee6e`|
+|实际 workflow|`.github/workflows/visible-current-C-generation-complete-refinement238.yml`|91505|`006fd8292ac2d177423837484a08c4c2ba8c35c9c72f06064ece6623466559a4`|
+|条件证明|`results/R567-current-source-prefix-tubes-and-original-complete-field-chain.md`|15072|`10c949dfbdbcc494f43251c8ac2af32f0e1f0bbd8e1fe4e71d91f252480837ce`|
 
 本接口自己的身份在最终 publication manifest 中另列，避免自指哈希。临时 manifest 与完整逐文件 diff 是交接材料；正式发布件是本表六件加本接口，共七件。
 
 两份实际数学 helper 原字复用：
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| `geometry_20261116_actual_prefix_coefficient_tube_majorants.py` | 24412 | `81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b` |
-| `geometry_20261116_finite_frenet_tube_residual_majorants.py` | 18782 | `4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad` |
+|`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`|
+|`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`|
 
 ## 3. 七个实际生成源
 
-| 角色 | 实际 basename | bytes | SHA256 |
+|角色|实际 basename|bytes|SHA256|
 |---|---|---:|---|
-| evidence | `geometry_20261116_request238_same_C_tube_metric_evidence.py` | 68192 | `f0f045a83f162177490b22bd335268ad10987976129efeff9cc77da765c928c2` |
-| owner | `geometry_20261116_request238_owned_roles.py` | 25721 | `e5f0dc1c77d857033834444ae1d5420952eb3cdd8dcc2dcc3718a799aed557ed` |
-| runner | `geometry_20261116_request238_joint_refinement.py` | 48824 | `83e77f6cb42123678ec8ac805c25c4d48bb55875cbb57db1876b78634d817775` |
-| reader | `root_20261116_request238_refinement_necessary.py` | 44534 | `034213c933ed6a3c93c62bc276553d8ee26281a2589679fe807d652fc54a7974` |
-| same_composer | `root_20261116_request238_same_C_composition.py` | 31467 | `282ce7d053897de2df385ee84b0948cc70ec3dae775cccea4690292a3e41593c` |
-| same_runner | `geometry_20261116_request238_same_C_refinement.py` | 45658 | `76adae1dbc76dc086662df135313483c3df23fba637804121164aab852afe15b` |
-| same_reader | `root_20261116_request238_same_C_necessary.py` | 35746 | `82ad8b004b92ba44c9771cdfdcbfc529f5d553f348566896a7415488674e8e49` |
+|evidence|`geometry_20261116_request238_same_C_tube_metric_evidence.py`|68192|`f0f045a83f162177490b22bd335268ad10987976129efeff9cc77da765c928c2`|
+|owner|`geometry_20261116_request238_owned_roles.py`|25721|`e5f0dc1c77d857033834444ae1d5420952eb3cdd8dcc2dcc3718a799aed557ed`|
+|runner|`geometry_20261116_request238_joint_refinement.py`|48824|`83e77f6cb42123678ec8ac805c25c4d48bb55875cbb57db1876b78634d817775`|
+|reader|`root_20261116_request238_refinement_necessary.py`|44534|`034213c933ed6a3c93c62bc276553d8ee26281a2589679fe807d652fc54a7974`|
+|same_composer|`root_20261116_request238_same_C_composition.py`|31467|`282ce7d053897de2df385ee84b0948cc70ec3dae775cccea4690292a3e41593c`|
+|same_runner|`geometry_20261116_request238_same_C_refinement.py`|45658|`76adae1dbc76dc086662df135313483c3df23fba637804121164aab852afe15b`|
+|same_reader|`root_20261116_request238_same_C_necessary.py`|35746|`82ad8b004b92ba44c9771cdfdcbfc529f5d553f348566896a7415488674e8e49`|
 
 所有输出都在真实 `GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations` 中，以新的 basename 独占写入。它们不是预先已存在的 Git 源。原 235 六 metadata 源与原 current230 evidence 全部保留。
 
@@ -66,18 +66,18 @@
 
 原九层按原顺序实际创建，之后追加第十层：
 
-| index | 输出数 | 实际 receipt 目录 |
+|index|输出数|实际 receipt 目录|
 |---:|---:|---|
-| 0 | 15 | `source-views` |
-| 1 | 5 | `source-views-coast483` |
-| 2 | 13 | `source-views-coast216` |
-| 3 | 49 | `source-views-native496` |
-| 4 | 51 | `source-views-gzip218` |
-| 5 | 46 | `source-views-coast-base220` |
-| 6 | 57 | `source-views-binding235` |
-| 7 | 6 | `source-views-metadata230` |
-| 8 | 6 | `source-views-metadata235` |
-| 9 | 7 | `source-views-prefix-tube238` |
+|0|15|`source-views`|
+|1|5|`source-views-coast483`|
+|2|13|`source-views-coast216`|
+|3|49|`source-views-native496`|
+|4|51|`source-views-gzip218`|
+|5|46|`source-views-coast-base220`|
+|6|57|`source-views-binding235`|
+|7|6|`source-views-metadata230`|
+|8|6|`source-views-metadata235`|
+|9|7|`source-views-prefix-tube238`|
 
 第 6 层继续使用 R559 实际 engine-file 修复，57 输出仍是历史八件加当前 49 件。第 9 层的完整输出 schema 保原 R496 generation schema；其独立计划 logical schema 为：
 
@@ -245,15 +245,15 @@ python -u "$COMP/geometry_20261116_request238_same_C_tube_metric_evidence.py" re
 
 ## 10. 真实 frames、marker 与清理
 
-| 语义 scope | BEGIN/END 中间名称 |
+|语义 scope|BEGIN/END 中间名称|
 |---|---|
-| 当前 source entry | `REQUEST238_ACTUAL_SOURCE_BINDING_NECESSARY` |
-| 全十层生成 | `REQUEST238_COMPLETE_SOURCE_GENERATION_NECESSARY` |
-| 完整 inner composition | `REQUEST238_SOURCE_COMPOSITION_NECESSARY` |
-| 原三级 refinement | `REQUEST238_REFINEMENT_NECESSARY` |
-| same-C 来源关系 | `REQUEST238_SAME_C_SOURCE_COMPOSITION_NECESSARY` |
-| same-C combined | `REQUEST238_SAME_C_COMPLETE_NECESSARY` |
-| 每层新测量/series | `REQUEST238_PREFIX_TUBE_COMPLETE_METRIC_EVIDENCE` |
+|当前 source entry|`REQUEST238_ACTUAL_SOURCE_BINDING_NECESSARY`|
+|全十层生成|`REQUEST238_COMPLETE_SOURCE_GENERATION_NECESSARY`|
+|完整 inner composition|`REQUEST238_SOURCE_COMPOSITION_NECESSARY`|
+|原三级 refinement|`REQUEST238_REFINEMENT_NECESSARY`|
+|same-C 来源关系|`REQUEST238_SAME_C_SOURCE_COMPOSITION_NECESSARY`|
+|same-C combined|`REQUEST238_SAME_C_COMPLETE_NECESSARY`|
+|每层新测量/series|`REQUEST238_PREFIX_TUBE_COMPLETE_METRIC_EVIDENCE`|
 
 七个保持原样的 head/metric 科学角色继续其真实 REQUEST230 frames。新 reader 真实调用新 evidence，核其 summary 的 result 指针/source/schema 后原样 emit，不使用旧 whitelist 丢弃新字段。
 

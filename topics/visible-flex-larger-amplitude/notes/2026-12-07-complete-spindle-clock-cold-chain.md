@@ -20,15 +20,15 @@ Set $c=\cos(4\tau)$. The three even corrections have coefficients $c(c+1)/2,1-c^
 
 The audit used 60 shoulder intervals, 80 angles and 17 equally spaced phases including both ends of the clock step. At the given grid size it formed one common material reference from eight phase Grams, then symmetrized its quarter shift. The Gram error is the largest absolute generalized eigenvalue of $G_\tau-g$ relative to this reference. The cap contribution has its exact round metric. The program evaluates radial basis derivatives analytically. For the reported shoulder metric and curvature it differentiates the sampled angular fields by FFT with the even-grid Nyquist multiplier set to zero. The nonpolynomial cap-trace terms have an angular Fourier tail. A uniform continuous derivative enclosure, all-phase extrema, and convergence against one frozen reference still need to be established. Changing the grid or the eight-phase averaging rule currently constructs a fresh reference array.
 
-| Measured quantity | Corrected audit |
+|Measured quantity|Corrected audit|
 |---|---:|
-| Largest sampled relative Gram error | 0.11110297662595031 |
-| Initial centered diameter proxy $D_0$ | 3.2636862883152142 |
-| Largest phasewise centered diameter proxy | 3.2733540369146596 |
-| Largest sampled $C_\tau D_0$, including cap curvature | 11.423288043344247 |
-| Largest sampled $C_\tau D_\tau$, including cap curvature | 11.45699985907061 |
-| Minimum sampled shoulder support relative to its mirror center | 0.3896902108552789 |
-| Initial-to-quarter material witness on the sampled orbit | 0.7163507787403528 |
+|Largest sampled relative Gram error|0.11110297662595031|
+|Initial centered diameter proxy $D_0$|3.2636862883152142|
+|Largest phasewise centered diameter proxy|3.2733540369146596|
+|Largest sampled $C_\tau D_0$, including cap curvature|11.423288043344247|
+|Largest sampled $C_\tau D_\tau$, including cap curvature|11.45699985907061|
+|Minimum sampled shoulder support relative to its mirror center|0.3896902108552789|
+|Initial-to-quarter material witness on the sampled orbit|0.7163507787403528|
 
 The largest sampled Gram error occurred at $7/8$ of the step. Both curvature products peaked at $13/16$. Each diameter proxy is twice the largest sampled distance to the mirror center, including the cap samples. The underlying centrally symmetric surface has diameter twice the continuous supremum of this distance. The support measurement alone does not establish global embedding or exclude competing normal contacts. The material readout compares the two mirrored half-turn orbits after quarter transport and is invariant under translations, rotations, and reflections. Its ratio above uses the sampled $D_0$.
 
@@ -58,15 +58,15 @@ The corrected audit of the original cold rows produced receipt SHA-256 `db78d59d
 
 The final public cold axis data had $W=1.3937957192020487$, $x_c=-.9231212812963215$, sampled axis diameter $3.1990884016128223$ and axis curvature $2.8669999999919344$. The three complete angular stages had Gram diagnostics $.1442528341,.1124096520,.1259606260$. The Cartesian phase fits used 111, 215 and 169 coefficients. These are actual returned diagnostics, not assumed input values.
 
-| Public assessment | 60×80×17 | 80×120×33 |
+|Public assessment|60×80×17|80×120×33|
 |---|---:|---:|
-| Complete sampled relative Gram | .11110296658353357 | .11259825625573247 |
-| Initial diameter proxy $D_0$ | 3.2636862883996054 | 3.263672804756381 |
-| Largest phase diameter proxy | 3.2733540689045557 | 3.2732514522155425 |
-| Largest curvature times initial $D_0$ | 11.423120397888178 | 11.499599493515849 |
-| Largest phase-normalized curvature product | 11.456832410495574 | 11.529219238993225 |
-| Support diagnostic | .38968943704740705 | .38968943704740705 |
-| Material marker diagnostic | .7163507786614983 | .7165285569337241 |
-| Mesh vertices / faces | 10162 / 20320 | 19082 / 38160 |
+|Complete sampled relative Gram|.11110296658353357|.11259825625573247|
+|Initial diameter proxy $D_0$|3.2636862883996054|3.263672804756381|
+|Largest phase diameter proxy|3.2733540689045557|3.2732514522155425|
+|Largest curvature times initial $D_0$|11.423120397888178|11.499599493515849|
+|Largest phase-normalized curvature product|11.456832410495574|11.529219238993225|
+|Support diagnostic|.38968943704740705|.38968943704740705|
+|Material marker diagnostic|.7163507786614983|.7165285569337241|
+|Mesh vertices / faces|10162 / 20320|19082 / 38160|
 
 The finer diagnostic reconstructs its reference metric, so this pair is not refinement against a frozen whole metric. Both the true physical metric and the curvature-thickness budget still fail. Artifact `16022998779` contains 613112 bytes; ZIP SHA-256 is `818a48fcf9b38a356e35e147db179272828dfdf3bdc49a9fce149d8f69284aa4`. The public rerun has its own actual fitted word; the earlier native row identity and its audit remain separately recorded above.

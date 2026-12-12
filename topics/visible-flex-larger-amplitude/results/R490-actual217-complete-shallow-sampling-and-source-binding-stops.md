@@ -70,16 +70,16 @@ R503 将旧202投影点中的 `p3,theta3,eta3` 明确改成正零，其余七个
 
 |参数|本次准确有理数|binary64 LE字|
 |---|---|---|
-| p1 | 338454297525575/1125899906842624 | `70d4d382283dd33f` |
-| p2 | 8439592011787243/36028797018963968 | `eb6be9a3c3fbcd3f` |
-| p3 | 0 | `0000000000000000` |
-| theta1 | -2769125553396035/36028797018963968 | `86b2e59102adb3bf` |
-| theta2 | -3637238244232963/288230376151711744 | `069e050b19d889bf` |
-| theta3 | 0 | `0000000000000000` |
-| eta1 | 4774893172091903/4503599627370496 | `ffeb5c73bdf6f03f` |
-| eta2 | 2175078337637993/4503599627370496 | `a4b9b18ee3e8de3f` |
-| eta3 | 0 | `0000000000000000` |
-| xi | 4670693574119973/4503599627370496 | `25125797f897f03f` |
+|p1|338454297525575/1125899906842624|`70d4d382283dd33f`|
+|p2|8439592011787243/36028797018963968|`eb6be9a3c3fbcd3f`|
+|p3|0|`0000000000000000`|
+|theta1|-2769125553396035/36028797018963968|`86b2e59102adb3bf`|
+|theta2|-3637238244232963/288230376151711744|`069e050b19d889bf`|
+|theta3|0|`0000000000000000`|
+|eta1|4774893172091903/4503599627370496|`ffeb5c73bdf6f03f`|
+|eta2|2175078337637993/4503599627370496|`a4b9b18ee3e8de3f`|
+|eta3|0|`0000000000000000`|
+|xi|4670693574119973/4503599627370496|`25125797f897f03f`|
 
 原72c factory真调用结果15,362 B / `1b7de497e2b8233f5b09d753e4a5199c8048ea6048ef91fc6ccc15e8678289af`；准确definition379,121 B / `b666da051112ba59a0b35d11e923e4b2bd0bec453fcc033517ae27d133413fd0`，recipe3,165 B / `e31845dbdd7184524210995e57aec29aa2d2e7f082f7491d37a8ecfd210a5f46`。`full_current_ten_domain_certificate_complete=true`、nonempty-family条件true、error=null。
 
@@ -119,10 +119,10 @@ grid仍原576 stage、577 nodes、每stage field_count28、原steps配置12及�
 
 |完整数值输入数组|形状|bytes|SHA-256|
 |---|---|---:|---|
-| far_matrix | [112,224] | 200704 | `4ee672099c3cbc80ecee6107bbc798daada012ead3b14bee40f4d41da6e8e958` |
-| field_geometry | [576,28,5] | 645120 | `17954e62c456f8cb46185aabef4c9fa8694bfb15498a54cb2968eb55c9b1a43b` |
-| node_mu | [577] | 4616 | `3a18a8ec7ce41ce9e008909b113a433874236b3626955cce0b1f150d0a942841` |
-| node_radii | [577] | 4616 | `6e5b18eaa512e74cf68082bdda53d8220eb87ece003c39019947ce93d2fe032b` |
+|far_matrix|[112,224]|200704|`4ee672099c3cbc80ecee6107bbc798daada012ead3b14bee40f4d41da6e8e958`|
+|field_geometry|[576,28,5]|645120|`17954e62c456f8cb46185aabef4c9fa8694bfb15498a54cb2968eb55c9b1a43b`|
+|node_mu|[577]|4616|`3a18a8ec7ce41ce9e008909b113a433874236b3626955cce0b1f150d0a942841`|
+|node_radii|[577]|4616|`6e5b18eaa512e74cf68082bdda53d8220eb87ece003c39019947ce93d2fe032b`|
 
 原总elapsed=`4396.375918`秒。linear phase实际elapsed=`4273.114829148`、work2,044,754 /25,000,000，实际declared_seconds=`11760.322612762451`，stop=null；sampling elapsed=`120.89565248500003`、work65,102 /1,000,000、实际declared_seconds=`1470.0403265953064`，stop=null。相位clock排除source binding/runtime setup，故不可用总时长差反造新的stage消耗。末sampling实际free=86,813,122,560 B，required live reserve=2,147,483,648 B。这是末sampling观测，不冒之后BVP启动点的未返disk测量。
 
@@ -132,8 +132,8 @@ grid仍原576 stage、577 nodes、每stage field_count28、原steps配置12及�
 
 |身份层|bytes|rows/member count|SHA-256|
 |---|---:|---:|---|
-| 完整stored `.jsonl.gz` | 20359322057 | 1604049 | `623e90653b1270505579c774f4b2d86fd28ca5ff6d933ce1b3ea917cb01ba27a` |
-| 完整decoded原canonical JSONL | 95028212980 | 1604049 | `aba486e649d354a61857e03de6927a300ed1373b34bc41676c36025354af177c` |
+|完整stored `.jsonl.gz`|20359322057|1604049|`623e90653b1270505579c774f4b2d86fd28ca5ff6d933ce1b3ea917cb01ba27a`|
+|完整decoded原canonical JSONL|95028212980|1604049|`aba486e649d354a61857e03de6927a300ed1373b34bc41676c36025354af177c`|
 
 读回实际核 `complete_original_decoded_identity_verified=true`，stored/decoded两层各自绑定；没有用20.36GB存储identity冒95.03GB解码identity。此大accepted-panel流的本次scope是完整字节/行数，不是逐行科学重算。原同far与union后继consumer源码保持完整decoded责任，但本次它们尚未启动。
 
@@ -240,17 +240,17 @@ step37原文事件 `request220_cleanup_skipped` 列九scope的实际outcomes：C
 
 |正文角色|原bytes|SHA-256|口径|
 |---|---:|---|---|
-| C标量（唯一不含分隔LF） | 37546 | `f37787af16e1cbd0f5b528dd43ea6ebb7797d6fc3518882e5e031b3b85425088` | compute与report同字 |
-| cut twojet | 5831 | `084ce88ed239b7bc1b5789af58dec5875e129d32130fbd2dbf926f600c547d8e` | compute与report同字 |
-| deep far | 7327 | `fc0cc61965b20bd7e6af962956b779dc3cec5926be19d37bc78638500b8c7aaf` | compute与report同字 |
-| construction | 63186 | `75c3cdf0b519d072e1436c3acd84abc166452fda81450c28b84a8cf1cb4372b5` | compute与report同字 |
-| sampler + 两phase | 76785 | `ac68c1ed110b3e5219d9aadf55b1105bf35ab5c18124c45f44ae940eaf7db903` | 完整必要；BVP科学失败 |
-| closed fallback | 2278 | `7ce8842cdccdc7440c4a3b89680479eb9cdc5cfa9fc4419670ff47ebfde68f65` | 必要不完整，含真实来源错误 |
-| 原rules | 85398 | `f03ad63d83b1b0581166182d0831cfb10507d77ff26c59887516fa15b6b2e567` | 完整必要 |
-| 220 refinement | 71079 | `f0f20e1413946ff92a8f4d9f092ff17cb25c2d3d6be28c32e03a273b8fab537e` | body完整返回；依赖marker缺失 |
-| 222 repair | 7394 | `754acab833fcd1cfe60cb6365e569c6905c9f0761b4801ed562dbf7dd12e1391` | 完整来源metadata |
-| 217 composition | 7290 | `036a769b55313ebd0c174db91e568655025f87254b7e8ba63bbe0d29bd4749b0` | 完整来源metadata |
-| 217 same-C | 55742 | `d24120977389ec784ad4442b666857421c38801931a198f8bb434c5c2d1b3b67` | 八个已知未启scope完整 |
+|C标量（唯一不含分隔LF）|37546|`f37787af16e1cbd0f5b528dd43ea6ebb7797d6fc3518882e5e031b3b85425088`|compute与report同字|
+|cut twojet|5831|`084ce88ed239b7bc1b5789af58dec5875e129d32130fbd2dbf926f600c547d8e`|compute与report同字|
+|deep far|7327|`fc0cc61965b20bd7e6af962956b779dc3cec5926be19d37bc78638500b8c7aaf`|compute与report同字|
+|construction|63186|`75c3cdf0b519d072e1436c3acd84abc166452fda81450c28b84a8cf1cb4372b5`|compute与report同字|
+|sampler + 两phase|76785|`ac68c1ed110b3e5219d9aadf55b1105bf35ab5c18124c45f44ae940eaf7db903`|完整必要；BVP科学失败|
+|closed fallback|2278|`7ce8842cdccdc7440c4a3b89680479eb9cdc5cfa9fc4419670ff47ebfde68f65`|必要不完整，含真实来源错误|
+|原rules|85398|`f03ad63d83b1b0581166182d0831cfb10507d77ff26c59887516fa15b6b2e567`|完整必要|
+|220 refinement|71079|`f0f20e1413946ff92a8f4d9f092ff17cb25c2d3d6be28c32e03a273b8fab537e`|body完整返回；依赖marker缺失|
+|222 repair|7394|`754acab833fcd1cfe60cb6365e569c6905c9f0761b4801ed562dbf7dd12e1391`|完整来源metadata|
+|217 composition|7290|`036a769b55313ebd0c174db91e568655025f87254b7e8ba63bbe0d29bd4749b0`|完整来源metadata|
+|217 same-C|55742|`d24120977389ec784ad4442b666857421c38801931a198f8bb434c5c2d1b3b67`|八个已知未启scope完整|
 
 除C标量外表中均含原final LF。完整正文各自≤90,000；failed220 composition没有出其必要正文，不在表中虚填。report五原主要frame与compute逐字相同、hash核回；report明示compute/BVP失败后exit2，不是正文传输缺失。report重复refinement同字但完整标志false，因此也exit2。report对新217只输出identity与实际outcomes；新8角色正文在compute，已据其原件读取，未凭report摘要补造科学内容。
 

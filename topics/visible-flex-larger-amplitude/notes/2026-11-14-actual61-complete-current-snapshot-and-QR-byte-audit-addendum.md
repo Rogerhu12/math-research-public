@@ -20,21 +20,21 @@ The reader artifact is only 2,087,233 bytes: `14137397000`, `visible-completed-r
 
 Each of the four iterations has its own original state, full with-J snapshot, matrix identity and output direction. The actual per-iteration reader reports all of the following counts; these are copied counts, not a new numerical calculation:
 
-| Per-iteration object | Actual completed scope |
+|Per-iteration object|Actual completed scope|
 |---|---:|
-| Current snapshot arrays | 10 |
-| Complete original stage Jacobian blocks | 576 |
-| Snapshot raw chunks | 583 |
-| Snapshot raw bytes | 234,318,472 |
-| QR output arrays | 1,168 |
-| Float64 QR output arrays | 1,167 |
-| Complete factor nodes, including each node penalty | 577 |
-| Factor and pure-constant payload bytes | 464,891,392 |
-| Preserved pure-constant rows | 129,248 |
-| Literal lower-triangular R zero words checked | 14,411,152 |
-| Saved recovery underflow count | 0 |
-| Full original cut/stage/far exact-ledger rows | 129,248 |
-| Ledger blocks, including cut and far | 578 |
+|Current snapshot arrays|10|
+|Complete original stage Jacobian blocks|576|
+|Snapshot raw chunks|583|
+|Snapshot raw bytes|234,318,472|
+|QR output arrays|1,168|
+|Float64 QR output arrays|1,167|
+|Complete factor nodes, including each node penalty|577|
+|Factor and pure-constant payload bytes|464,891,392|
+|Preserved pure-constant rows|129,248|
+|Literal lower-triangular R zero words checked|14,411,152|
+|Saved recovery underflow count|0|
+|Full original cut/stage/far exact-ledger rows|129,248|
+|Ledger blocks, including cut and far|578|
 
 The snapshots include actual state, stage outputs, stage residuals, cut residual, far residual, cut target, physical H, original scales, far graph and complete stage J. The reader checks their array, chunk, source and context identities. It does not reform cut/far residuals or a nonlinear state update. Iteration 0's state is byte-bound to the actual59 selected state; later states are bound to their own current snapshots. No actual28 or 1372-stage cache is relabeled as a current model.
 
@@ -46,12 +46,12 @@ The unpublished intermediate formed V/rho values are not regenerated. Their orig
 
 All original integer row records are read in their complete cut/stage/far order. Each ledger's original J, direction and sigma identities agree with its current snapshot. Per-block maxima agree verbatim with the producer's saved full detail, and the reported global worst record is found verbatim. The reader does not recompute a dyadic value, maximum, product, sum or division.
 
-| Iteration | Uncompressed exact-ledger bytes | Uncompressed ledger SHA256 |
+|Iteration|Uncompressed exact-ledger bytes|Uncompressed ledger SHA256|
 |---|---:|---|
-| 0 | 12,233,978 | `4cfd4701da3274da6728c513860996ca0c51d5b0227651efc9d63d3f4ac9ab82` |
-| 1 | 12,000,045 | `06d43c825137edaece9aa5231c494a63f38765a25f7ee2ecc9ea90a9525bc852` |
-| 2 | 11,817,236 | `250b5154e5c04d8e23c760ef04d865e169e193dd2f4ff24ba1c9c1d1b0f26f9b` |
-| 3 | 11,867,087 | `4e25d07140fe4d91fbd32cd5def790c1363432dd7576bf85ae2159c72ee3a9b2` |
+|0|12,233,978|`4cfd4701da3274da6728c513860996ca0c51d5b0227651efc9d63d3f4ac9ab82`|
+|1|12,000,045|`06d43c825137edaece9aa5231c494a63f38765a25f7ee2ecc9ea90a9525bc852`|
+|2|11,817,236|`250b5154e5c04d8e23c760ef04d865e169e193dd2f4ff24ba1c9c1d1b0f26f9b`|
+|3|11,867,087|`4e25d07140fe4d91fbd32cd5def790c1363432dd7576bf85ae2159c72ee3a9b2`|
 
 The four worst-witness checks each report that all saved operand words agree with the original payload. Their J operands come from the declared `large-arrays/stage-jacobians-0002.f64le` chunk, offset 401,408, length 401,408 bytes. The saved four worst rows remain stage 9, Q1, global equation row 2128; their exact rational results are those already published in the numerical note. Locating and comparing the stored witness bytes does not repeat their arithmetic.
 

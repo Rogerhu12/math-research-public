@@ -20,13 +20,13 @@ R599 在原准确 factory/definition/C/recipe 已绑定后，把 factory 报告�
 
 |角色|文件|bytes|SHA256|
 |---|---|---:|---|
-| composer | `computations/root_20261116_request249_sampling_refinement_composition.py` | 81200 | `62fb5eeab21230b2091db61c23b1abd7c52b3436abacab87245dd8b7a22417cb` |
-| entry | `computations/root_20261116_request249_actual_source_entry.py` | 38242 | `a3068a4102c70321d1c24b6800c11dc8ba63445634efe376b0e039df2917f3f9` |
-| core_plan | `notes/request249-accurate-input-current-field-source-plan.json` | 66948 | `76ad03b100d193d4ca3955ba38bac3a9252c30de4c98483f2b40f6f29964a76f` |
-| consumer_plan | `notes/request249-saved-RHS-complete-consumer-source-plan.json` | 37876 | `ce860964d893262d70a5dfb1ab95c18ef2d4b3fca2b99f0a8e8b686ff342ebfe` |
-| request | `notes/current-C-saved-RHS-accurate-input-refinement249-request.json` | 84809 | `2617b281a828ea7e0217eb62ad770c7518115ef125be195bba39c88275a2073d` |
-| workflow | `.github/workflows/visible-current-C-saved-RHS-accurate-input-refinement249.yml` | 92887 | `e260d5c4d9f23226b5d852d27a5737cdaaae61a779c10dff8c6dbdd94601be97` |
-| proof | `results/R597-current-saved-RHS-and-accurate-input-complete-caller.md` | 25759 | `87a4fbbe8408bcb03fcf90ae552c985773359787ac9dcf8f885a2d7131e77b16` |
+|composer|`computations/root_20261116_request249_sampling_refinement_composition.py`|81200|`62fb5eeab21230b2091db61c23b1abd7c52b3436abacab87245dd8b7a22417cb`|
+|entry|`computations/root_20261116_request249_actual_source_entry.py`|38242|`a3068a4102c70321d1c24b6800c11dc8ba63445634efe376b0e039df2917f3f9`|
+|core_plan|`notes/request249-accurate-input-current-field-source-plan.json`|66948|`76ad03b100d193d4ca3955ba38bac3a9252c30de4c98483f2b40f6f29964a76f`|
+|consumer_plan|`notes/request249-saved-RHS-complete-consumer-source-plan.json`|37876|`ce860964d893262d70a5dfb1ab95c18ef2d4b3fca2b99f0a8e8b686ff342ebfe`|
+|request|`notes/current-C-saved-RHS-accurate-input-refinement249-request.json`|84809|`2617b281a828ea7e0217eb62ad770c7518115ef125be195bba39c88275a2073d`|
+|workflow|`.github/workflows/visible-current-C-saved-RHS-accurate-input-refinement249.yml`|92887|`e260d5c4d9f23226b5d852d27a5737cdaaae61a779c10dff8c6dbdd94601be97`|
+|proof|`results/R597-current-saved-RHS-and-accurate-input-complete-caller.md`|25759|`87a4fbbe8408bcb03fcf90ae552c985773359787ac9dcf8f885a2d7131e77b16`|
 
 实际基线为 main 7af9e725e58983a740d3cb53c66b73166914e247 的 request241：
 
@@ -145,11 +145,11 @@ python -u "$COMP/root_20261116_request249_same_C_composition.py" prepare \
 
 |角色|真实生成 basename|bytes|SHA256|
 |---|---|---:|---|
-| owned roles | `geometry_20261116_request249_owned_roles.py` | 25764 | `521af3737adfcbaebaa97fe86bbb7a70d5f02448f2e4be868d1d1bd259dd1431` |
-| joint refinement | `geometry_20261116_request249_joint_refinement.py` | 48824 | `7559b639faa356e416d78a13c95de9d986f4aa8e63f37e11522ba1cc8713ade5` |
-| necessary reader | `root_20261116_request249_refinement_necessary.py` | 44584 | `01e3c64694f9a774c15ead4d61d03d6f55917cd6c1c55487c91188b861cfd590` |
-| first full453/frozen450 driver | `geometry_20261116_request249_same_call_cubic_full453_frozen450.py` | 35578 | `9ae37ef938cbf035c6ae24a587cd59a434afdb78bc496f0524c8f369321c0742` |
-| first owned launcher | `geometry_20261116_request249_same_call_cubic_full453_frozen450_launch.py` | 20615 | `0b3b1790a6488c8f55f10ac30c6c8518614b9964e0437a7d19de8b174cbd8546` |
+|owned roles|`geometry_20261116_request249_owned_roles.py`|25764|`521af3737adfcbaebaa97fe86bbb7a70d5f02448f2e4be868d1d1bd259dd1431`|
+|joint refinement|`geometry_20261116_request249_joint_refinement.py`|48824|`7559b639faa356e416d78a13c95de9d986f4aa8e63f37e11522ba1cc8713ade5`|
+|necessary reader|`root_20261116_request249_refinement_necessary.py`|44584|`01e3c64694f9a774c15ead4d61d03d6f55917cd6c1c55487c91188b861cfd590`|
+|first full453/frozen450 driver|`geometry_20261116_request249_same_call_cubic_full453_frozen450.py`|35578|`9ae37ef938cbf035c6ae24a587cd59a434afdb78bc496f0524c8f369321c0742`|
+|first owned launcher|`geometry_20261116_request249_same_call_cubic_full453_frozen450_launch.py`|20615|`0b3b1790a6488c8f55f10ac30c6c8518614b9964e0437a7d19de8b174cbd8546`|
 
 实际首来源 kind 保持其已声明历史合同名 actual202220，同时 driver/launcher 全身份都是本次新源；它不指向原 220 run。原 driver/recipe schema 保持已证明的 R503 数学接口，不靠改标签继承一个未运行的接受结果。
 
@@ -199,17 +199,17 @@ python -u "$COMP/geometry_20261116_request249_same_C_refinement.py" rules --phas
 
 |role|真实 basename|bytes|SHA256|
 |---|---|---:|---|
-| runner | `geometry_20261116_request249_same_C_refinement.py` | 45658 | `30395f4617190443dd0538cb2d9e89251f5143fce80169f6b8bcd6bed67662fb` |
-| reader | `root_20261116_request249_same_C_necessary.py` | 35746 | `a45154609b59b825089920536146d7048dd3ee217cdf0d6366a272fd6ee6b06e` |
-| composer | `root_20261116_request249_same_C_composition.py` | 38506 | `6b58a266bbbfe0282dd17c4fb99b471fd5a244840ee4fe1bd9f70ef13f708f97` |
-| head | `geometry_20261116_request249_same_C_full_head.py` | 42275 | `3a0af874abab49e4fc42bc866a310027db48fe0bf51f44b8647debc51f231445` |
-| leaf | `geometry_20261116_request249_same_C_leaf_target_cut.py` | 35531 | `27277635e2e0dc0de845b19522b7ed1a263d53fe747ad5abb4b5a241be65fb42` |
-| bridge | `geometry_20261116_request249_same_C_metric_family.py` | 12382 | `42bebcdbcf7bcb9ca9af0057599ea29f4373dc4201c566c47895d59d6ad44b74` |
-| tail | `geometry_20261116_request249_same_C_tail_queries.py` | 29686 | `261398efa1c1145979f2fbd8f331d891f4a96fc876e2873b2c0ea9226b2ae878` |
-| metric0 | `geometry_20261116_request249_same_C_original112_metric.py` | 57273 | `0c6a21516900ba4278a9ecdbe214f6e9bbc3ce60fdf3587f886946b27c1b2321` |
-| metric1 | `geometry_20261116_request249_same_C_resolution112_metric.py` | 57300 | `0807ea0f7ede364e0a92da37fb51c9effb8f6b382e9e5ca3e510cef7752b36a4` |
-| metric2 | `geometry_20261116_request249_same_C_incremental_M_metric.py` | 57477 | `b1be7eee603f0a0b183b5db2a9ede97bdde2fa0f8870f058531c652fc30708b0` |
-| evidence | `geometry_20261116_request249_same_C_saved_RHS_metric_evidence.py` | 84394 | `c4aaa9e8e97967cef5b540ab9b9c62f7dc8d5887538d9dd41bbd03a37da479bf` |
+|runner|`geometry_20261116_request249_same_C_refinement.py`|45658|`30395f4617190443dd0538cb2d9e89251f5143fce80169f6b8bcd6bed67662fb`|
+|reader|`root_20261116_request249_same_C_necessary.py`|35746|`a45154609b59b825089920536146d7048dd3ee217cdf0d6366a272fd6ee6b06e`|
+|composer|`root_20261116_request249_same_C_composition.py`|38506|`6b58a266bbbfe0282dd17c4fb99b471fd5a244840ee4fe1bd9f70ef13f708f97`|
+|head|`geometry_20261116_request249_same_C_full_head.py`|42275|`3a0af874abab49e4fc42bc866a310027db48fe0bf51f44b8647debc51f231445`|
+|leaf|`geometry_20261116_request249_same_C_leaf_target_cut.py`|35531|`27277635e2e0dc0de845b19522b7ed1a263d53fe747ad5abb4b5a241be65fb42`|
+|bridge|`geometry_20261116_request249_same_C_metric_family.py`|12382|`42bebcdbcf7bcb9ca9af0057599ea29f4373dc4201c566c47895d59d6ad44b74`|
+|tail|`geometry_20261116_request249_same_C_tail_queries.py`|29686|`261398efa1c1145979f2fbd8f331d891f4a96fc876e2873b2c0ea9226b2ae878`|
+|metric0|`geometry_20261116_request249_same_C_original112_metric.py`|57273|`0c6a21516900ba4278a9ecdbe214f6e9bbc3ce60fdf3587f886946b27c1b2321`|
+|metric1|`geometry_20261116_request249_same_C_resolution112_metric.py`|57300|`0807ea0f7ede364e0a92da37fb51c9effb8f6b382e9e5ca3e510cef7752b36a4`|
+|metric2|`geometry_20261116_request249_same_C_incremental_M_metric.py`|57477|`b1be7eee603f0a0b183b5db2a9ede97bdde2fa0f8870f058531c652fc30708b0`|
+|evidence|`geometry_20261116_request249_same_C_saved_RHS_metric_evidence.py`|84394|`c4aaa9e8e97967cef5b540ab9b9c62f7dc8d5887538d9dd41bbd03a37da479bf`|
 
 其中 head/leaf/tail/bridge 和三个 standalone metric 的 schema 保留 request230 原数学接口；完整新文件名/SHA 和 creator receipt 把它们明确绑定为当前 249 来源。不能只看旧 schema 前缀而把当前源当成旧文件。
 
@@ -239,13 +239,13 @@ measure 的原完整输入对象保留 namespace、computations、proof_director
 
 |helper|bytes|SHA256|
 |---|---:|---|
-| `geometry_20261116_actual_saved_RHS_reference_defect.py` | 56627 | `8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f` |
-| `geometry_20261116_accurate_ten_source_boundaries.py` | 8620 | `236c24d0f8e101240c9469f29180c05e71838734cc76b4d35f383c27073a59b7` |
-| `geometry_20261116_same_evaluation_full_angle_projection_defect.py` | 24673 | `d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7` |
-| `geometry_20261116_actual_prefix_coefficient_tube_majorants.py` | 24412 | `81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b` |
-| `geometry_20261116_finite_frenet_tube_residual_majorants.py` | 18782 | `4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad` |
-| `geometry_20261116_same_call_cubic_quintic_defect.py` | 39272 | `6d27df22093e339fe8940bf24c57cff880d247a5f7f4fd478135adf2e4032f66` |
-| `geometry_20261116_current_C_same_call_cubic_bridge.py` | 24718 | `861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb` |
+|`geometry_20261116_actual_saved_RHS_reference_defect.py`|56627|`8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f`|
+|`geometry_20261116_accurate_ten_source_boundaries.py`|8620|`236c24d0f8e101240c9469f29180c05e71838734cc76b4d35f383c27073a59b7`|
+|`geometry_20261116_same_evaluation_full_angle_projection_defect.py`|24673|`d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7`|
+|`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`|
+|`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`|
+|`geometry_20261116_same_call_cubic_quintic_defect.py`|39272|`6d27df22093e339fe8940bf24c57cff880d247a5f7f4fd478135adf2e4032f66`|
+|`geometry_20261116_current_C_same_call_cubic_bridge.py`|24718|`861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb`|
 
 当前 evidence 在已经建立的 R553 prefix-tube 对象上形成原 R575 实例，然后调用：
 

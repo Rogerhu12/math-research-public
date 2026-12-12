@@ -8,21 +8,21 @@
 
 |项目|本次实际身份|
 |---|---|
-| 完整 driver | `7e9095b3a765f064baae9a36e9593667d5c469686232b6095065e0c3cf22c55b` |
-| launcher | `b5342ef4558d1e4da58618e308e5382eee50f9e4fab2a9dd95dc1acea8c8d826` |
-| 科学源码 checkout | `1156103ea1dc9db4cd186a6ef54093fc6c2bbf42` |
-| 本次队列路径来源 | `f71e5cc32fb4d2dbfcd4f176c7ebd54e56831111` |
-| 本次队列完整 SHA256 | `bd9f89b6fb6476cc0c373ca6313f28df5cd3696486dccbf39c1cecd701d1b3c4` |
-| 本次队列检查 checkout | `436fabfd264165e875e305d6fec5efd53b5fc97b` |
-| 原实际父 checkpoint | `d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04` |
-| 新表示初场 NPZ | `8c57683ba8eef0d6b92c09464321d022bd43cf5916a2a71e2544b1b0dac346c1` |
-| 实际末 checkpoint | `df9252b2a2ab9902041dce47fb50be7176e3b67993b37ea16c17ca725f441a01` |
-| 完整当前模型 | `b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086` |
-| 固定 scalar profile | `364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853` |
-| 原完整坐标范数 | `c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa` |
-| 完整实际目标绑定 | `395d67865b3bd15bc5732eb1696f28f5637ae90722dafba57ee4e73a8892b62a` |
-| context 完整来源 | `9ca39afd9f840ba89fbb75d7365220c2d85d26ddb26b2d66b6c55e611313fd55` |
-| context 模型 | `4209b966f3b9a8dca99fa96fe313cf713b5a1b3c6d34ac4254e65e1f9d7ddcc0` |
+|完整 driver|`7e9095b3a765f064baae9a36e9593667d5c469686232b6095065e0c3cf22c55b`|
+|launcher|`b5342ef4558d1e4da58618e308e5382eee50f9e4fab2a9dd95dc1acea8c8d826`|
+|科学源码 checkout|`1156103ea1dc9db4cd186a6ef54093fc6c2bbf42`|
+|本次队列路径来源|`f71e5cc32fb4d2dbfcd4f176c7ebd54e56831111`|
+|本次队列完整 SHA256|`bd9f89b6fb6476cc0c373ca6313f28df5cd3696486dccbf39c1cecd701d1b3c4`|
+|本次队列检查 checkout|`436fabfd264165e875e305d6fec5efd53b5fc97b`|
+|原实际父 checkpoint|`d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04`|
+|新表示初场 NPZ|`8c57683ba8eef0d6b92c09464321d022bd43cf5916a2a71e2544b1b0dac346c1`|
+|实际末 checkpoint|`df9252b2a2ab9902041dce47fb50be7176e3b67993b37ea16c17ca725f441a01`|
+|完整当前模型|`b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086`|
+|固定 scalar profile|`364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853`|
+|原完整坐标范数|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`|
+|完整实际目标绑定|`395d67865b3bd15bc5732eb1696f28f5637ae90722dafba57ee4e73a8892b62a`|
+|context 完整来源|`9ca39afd9f840ba89fbb75d7365220c2d85d26ddb26b2d66b6c55e611313fd55`|
+|context 模型|`4209b966f3b9a8dca99fa96fe313cf713b5a1b3c6d34ac4254e65e1f9d7ddcc0`|
 
 实际报告 schema 为 `complete-actual-fixed-deep-parent-closed-so3-meridian-QP-v1`。完整 context 记录 `context_all_four_inputs_equal=true`，对应本 run 的实际父、carrier、node 与 scalar 来源；没有借旧 run 的目标或 checkpoint 摘要冒当前输入。
 
@@ -79,10 +79,10 @@
 
 |runner 输出|字节|SHA256|
 |---|---:|---|
-| so3-closed-actual-profile-first/report.json | 38760255 | `8c1003524b5c0922ab69160a086d2a4e9305aaf24f275388433e0aaafaa78b4d` |
-| so3-closed-actual-profile-first/initial-new-field.npz | 10720258 | `8c57683ba8eef0d6b92c09464321d022bd43cf5916a2a71e2544b1b0dac346c1` |
-| so3-closed-actual-profile-first/final.npz | 10720258 | `df9252b2a2ab9902041dce47fb50be7176e3b67993b37ea16c17ca725f441a01` |
-| so3-closed-actual-profile-first-command.json | 10875 | `9c6b10476a61bb2d5e75c54a0a229dad2cb62a104428cb29ba44873acca7ee76` |
+|so3-closed-actual-profile-first/report.json|38760255|`8c1003524b5c0922ab69160a086d2a4e9305aaf24f275388433e0aaafaa78b4d`|
+|so3-closed-actual-profile-first/initial-new-field.npz|10720258|`8c57683ba8eef0d6b92c09464321d022bd43cf5916a2a71e2544b1b0dac346c1`|
+|so3-closed-actual-profile-first/final.npz|10720258|`df9252b2a2ab9902041dce47fb50be7176e3b67993b37ea16c17ca725f441a01`|
+|so3-closed-actual-profile-first-command.json|10875|`9c6b10476a61bb2d5e75c54a0a229dad2cb62a104428cb29ba44873acca7ee76`|
 
 报告与两个10,720,258B科学NPZ仅留 runner。`summary_errors=[]`、`missing_outputs=[]`，本条无待补的错误字段冒通过。cleanup仅清除4项明确新生可再算行缓存，显式字节共8,405,564,480，完整cleanup元数据摘要 `6388aff791029c3fa38bb0a20f9ff94cdfd91921111c447ed483b2d7779f001f`；原输入/父/科学输出均在保留范围，原明细留状态与journal。
 

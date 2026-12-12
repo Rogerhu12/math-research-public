@@ -16,11 +16,11 @@
 
 两源放在本题 `computations/` 下并列；当前交付原件位于 `/tmp/current576-noj69/`。
 
-| 文件 | 字节数 | SHA-256 |
-| --- | ---: | --- |
-| `geometry_20261114_current576_same_state_noj_probe.py` | 21,595 | `fc2c61d35e6eb3b1e8d836f46b75c7dc5ec2f2f69bcd483410a289434637099b` |
-| `geometry_20261114_current576_same_state_noj_probe_hook.mjs` | 25,386 | `dd361d6fa63286bd4b27983a19783b1fcabc665cef9a79f1834b709b128f8478` |
-| `pure-source-check.json` | 753 | `2f984acda99ab593d9077e67847351885629a5b5c57d606a07c2fb57cb52558e` |
+|文件|字节数|SHA-256|
+|---|---:|---|
+|`geometry_20261114_current576_same_state_noj_probe.py`|21,595|`fc2c61d35e6eb3b1e8d836f46b75c7dc5ec2f2f69bcd483410a289434637099b`|
+|`geometry_20261114_current576_same_state_noj_probe_hook.mjs`|25,386|`dd361d6fa63286bd4b27983a19783b1fcabc665cef9a79f1834b709b128f8478`|
+|`pure-source-check.json`|753|`2f984acda99ab593d9077e67847351885629a5b5c57d606a07c2fb57cb52558e`|
 
 纯源码检查包括 Python `ast.parse`、`node --check`、冻结 worker 唯一 import 插入点、原请求循环起止锚唯一、替换后撤销能够逐字还原。没有导入或执行原构造器、RHS、J、ODE、QR 或本轮任何数学函数。运行时 hook 还会记录实际编译后的 worker 原文/插入后原文/原循环/新循环 SHA 及再次精确还原结果。
 
@@ -70,17 +70,17 @@ flow-return-metadata.json.gz
 
 再从 `array-manifest.json` 的 `arrays` 中选择以下 **九个**数组的全部 chunks。以原 `file` 相对路径提取，不将 gzip 重新命名，不截断 chunk，不通过 JSON 浮点转写 raw payload。
 
-| 原数组名 | 完整 shape | 用途 |
-| --- | --- | --- |
-| `base-states` | `[577,224]` | 本次完整输入，含全部负零 |
-| `stage-residuals` | `[576,224]` | 已保存的原 with-J r |
-| `stage-out` | `[576,224]` | 已保存的原 with-J 流出值 |
-| `original-scales` | `[1,577]` | 原始各节点 sigma |
-| `cut-residual` | `[1,112]` | 原入口实际缺陷，允许非零 |
-| `end-residual` | `[1,112]` | 原远端实际缺陷 |
-| `original-far-graph` | `[1,112]` | 原远端 Robin 图 |
-| `physical-height` | `[1,112]` | 原完整非零物理 H |
-| `cut-target` | `[1,112]` | 原 H 转换后的 target |
+|原数组名|完整 shape|用途|
+|---|---|---|
+|`base-states`|`[577,224]`|本次完整输入，含全部负零|
+|`stage-residuals`|`[576,224]`|已保存的原 with-J r|
+|`stage-out`|`[576,224]`|已保存的原 with-J 流出值|
+|`original-scales`|`[1,577]`|原始各节点 sigma|
+|`cut-residual`|`[1,112]`|原入口实际缺陷，允许非零|
+|`end-residual`|`[1,112]`|原远端实际缺陷|
+|`original-far-graph`|`[1,112]`|原远端 Robin 图|
+|`physical-height`|`[1,112]`|原完整非零物理 H|
+|`cut-target`|`[1,112]`|原 H 转换后的 target|
 
 每个数组按 `<f8`、C 顺序、实际 shape、chunk 索引/行覆盖、逐 chunk 长度/存储 SHA/raw SHA、完整 raw 流 SHA 检查。输入已保存求解数组须有限；正 sigma 保原原件规则。`stage-jacobians` 的 `[576,224,224]` 描述器及 raw SHA 仍在原完整 manifest/context 内绑定，**不用提取其 payload**。无须 QR 因子、方向、exact ledger、旧 28/41 大数组或 59 selected 原件。原 `rawNode` 保物理块索引 `[0,72,144,216,288,360,432,504,576]`，并非改成 577 个节点索引。
 

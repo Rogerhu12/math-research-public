@@ -46,16 +46,16 @@ The V8 diagnostic object for the complete independent audit serializes to 14594 
 
 All files are in `computations/reverse_6b811939/`. Each cold command uses the upstream six-stage preparation and its own selected `$W`; no V8 numerical array is a Git input. The compatible distance reader replaces its earlier4052-byte version and preserves the old interface. All other dependencies are already retained. No native execution of these new cold commands is claimed.
 
-| Source | Bytes | Git blob |
-| --- | ---: | --- |
-| c3_signed_area_calibration.js | 2512 | `6054373098cd18be05a58188915b087d3831f5ae` |
-| c3_area_modulus_response.js | 3906 | `2a0208656ec844095181f3e41de247185917e379` |
-| c3_modulus_physical_modes.js | 4239 | `53597f9e10834eebcd8e148fd56af3a748d0744f` |
-| c3_free_annulus_clocks.js | 2452 | `3690b1a08d1b5aee0a08dc71cff2b86ddce72ae0` |
-| c3_whole_calibration_case.js | 2669 | `3aab8e69d8aa47395a17d8933bc6e8f816e73d0c` |
-| c3_true_material_distances.js | 5608 | `57492e1288c7a1bb0f2a94bedee3a42bb3e3951d` |
-| c3_whole_calibrated_movie.js | 3435 | `db4dadc09a2ac1c18dbd8e443d4e2bf74ed10076` |
-| c3_physical_marked_moments.js | 5405 | `d3d1dc4ebe5cb52ed326a03ef790735d695cd8a9` |
-| c3_marked_material_shape.js | 2454 | `db22c6b775de74b3639497bdfc9b541dc031572d` |
-| c3_marked_material_guards.js | 1475 | `837b7a83b7bf4bdce7fd132fcb861bb28c9b7aa7` |
-| c3_physical_marked_case.js | 3397 | `9e7a89eac138fc9c251f59de717dea592c4ba843` |
+|Source|Bytes|Git blob|
+|---|---:|---|
+|c3_signed_area_calibration.js|2512|`6054373098cd18be05a58188915b087d3831f5ae`|
+|c3_area_modulus_response.js|3906|`2a0208656ec844095181f3e41de247185917e379`|
+|c3_modulus_physical_modes.js|4239|`53597f9e10834eebcd8e148fd56af3a748d0744f`|
+|c3_free_annulus_clocks.js|2452|`3690b1a08d1b5aee0a08dc71cff2b86ddce72ae0`|
+|c3_whole_calibration_case.js|2669|`3aab8e69d8aa47395a17d8933bc6e8f816e73d0c`|
+|c3_true_material_distances.js|5608|`57492e1288c7a1bb0f2a94bedee3a42bb3e3951d`|
+|c3_whole_calibrated_movie.js|3435|`db4dadc09a2ac1c18dbd8e443d4e2bf74ed10076`|
+|c3_physical_marked_moments.js|5405|`d3d1dc4ebe5cb52ed326a03ef790735d695cd8a9`|
+|c3_marked_material_shape.js|2454|`db22c6b775de74b3639497bdfc9b541dc031572d`|
+|c3_marked_material_guards.js|1475|`837b7a83b7bf4bdce7fd132fcb861bb28c9b7aa7`|
+|c3_physical_marked_case.js|3397|`9e7a89eac138fc9c251f59de717dea592c4ba843`|

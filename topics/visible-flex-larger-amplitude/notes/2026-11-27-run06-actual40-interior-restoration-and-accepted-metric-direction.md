@@ -10,24 +10,24 @@
 
 ## 2. 原源码、目标、真实父与输出
 
-| 项目 | 实际身份 |
+|项目|实际身份|
 |---|---|
-| launcher | `launch_so3_actual_profile_interior_restore_actions.py`；`95e90ac02f05df24b2fca7e2cdd6f3dcc051edc6ffd9973e26073a21314057b2` |
-| driver | `0f542de9ab1f91f5ca27a0efe315b0ee96beddd3e3972ba12fbc5140221623a6` |
-| 实际科学源码提交 | `21c995bc395edb1dfa79c1ad51e346fb5568e749` |
-| 原完整固定物理父bundle | `d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04` |
-| 本次实际restart / initial-new-field | `df9252b2a2ab9902041dce47fb50be7176e3b67993b37ea16c17ca725f441a01`；`10720258` 字节 |
-| restart完整report | `8c1003524b5c0922ab69160a086d2a4e9305aaf24f275388433e0aaafaa78b4d` |
-| restart完整driver | `7e9095b3a765f064baae9a36e9593667d5c469686232b6095065e0c3cf22c55b` |
-| 新final bundle | `75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3`；`10720258` 字节 |
-| 新完整report | `e62c283ee56a36e82e626762f002c484a5bd5209ad576813983784a64d6f3d84`；`30878431` 字节，仅runner |
-| 原命令记录 | `f239111654609063811088b0dc17c0a71b4e1d89469e956633fce7ec042b4024`；`11873` 字节 |
-| 完整模型 | `b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086` |
-| 固定标量profile | `364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853` |
-| 原jet-sum范数 | `c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa` |
-| 本次实际target binding | `8b5145dd5f528555e382074f4f8caeae737481573b4c44724b521a36a1ac7a94` |
-| 完整context来源 | `9ca39afd9f840ba89fbb75d7365220c2d85d26ddb26b2d66b6c55e611313fd55` |
-| context模型 | `4209b966f3b9a8dca99fa96fe313cf713b5a1b3c6d34ac4254e65e1f9d7ddcc0` |
+|launcher|`launch_so3_actual_profile_interior_restore_actions.py`；`95e90ac02f05df24b2fca7e2cdd6f3dcc051edc6ffd9973e26073a21314057b2`|
+|driver|`0f542de9ab1f91f5ca27a0efe315b0ee96beddd3e3972ba12fbc5140221623a6`|
+|实际科学源码提交|`21c995bc395edb1dfa79c1ad51e346fb5568e749`|
+|原完整固定物理父bundle|`d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04`|
+|本次实际restart / initial-new-field|`df9252b2a2ab9902041dce47fb50be7176e3b67993b37ea16c17ca725f441a01`；`10720258` 字节|
+|restart完整report|`8c1003524b5c0922ab69160a086d2a4e9305aaf24f275388433e0aaafaa78b4d`|
+|restart完整driver|`7e9095b3a765f064baae9a36e9593667d5c469686232b6095065e0c3cf22c55b`|
+|新final bundle|`75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3`；`10720258` 字节|
+|新完整report|`e62c283ee56a36e82e626762f002c484a5bd5209ad576813983784a64d6f3d84`；`30878431` 字节，仅runner|
+|原命令记录|`f239111654609063811088b0dc17c0a71b4e1d89469e956633fce7ec042b4024`；`11873` 字节|
+|完整模型|`b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086`|
+|固定标量profile|`364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853`|
+|原jet-sum范数|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`|
+|本次实际target binding|`8b5145dd5f528555e382074f4f8caeae737481573b4c44724b521a36a1ac7a94`|
+|完整context来源|`9ca39afd9f840ba89fbb75d7365220c2d85d26ddb26b2d66b6c55e611313fd55`|
+|context模型|`4209b966f3b9a8dca99fa96fe313cf713b5a1b3c6d34ac4254e65e1f9d7ddcc0`|
 
 报告原 `parent` 字段仍表示固定物理参考父 d466；本次优化起点是明确由 `--restart-checkpoint/--restart-report` 绑定的 df925，不能混称两个父。本次 `initial-new-field.npz` 与实际39末bundle的整文件SHA相同，完整目标模型、标量profile及范数身份也保持相同，`context_all_four_inputs_equal=true`。
 
@@ -137,11 +137,11 @@
 
 ## 4. 实际结果
 
-| 实际读数 | 本次初点 | 本次末点 |
+|实际读数|本次初点|本次末点|
 |---|---:|---:|
-| 原有限观测最大metric/Gram残差 | `0.03692738370102092` | `0.03685242646034892` |
-| 同一Phi | `0.006860332542218681` | `0.00683704255256235` |
-| 真几何最大g | `2.43246311981693e-10` | `-5.350157428196667e-9` |
+|原有限观测最大metric/Gram残差|`0.03692738370102092`|`0.03685242646034892`|
+|同一Phi|`0.006860332542218681`|`0.00683704255256235`|
+|真几何最大g|`2.43246311981693e-10`|`-5.350157428196667e-9`|
 
 此处 max 保持原有限观测读数；没有将它解释为整面相对度量算子范数的连续上界。
 
@@ -157,16 +157,16 @@
 
 初始准备 `1789.273334591` 秒，内部总计 `2794.747690366001` 秒；完整子进程 `2800.119502665999` 秒；峰值RSS `2949296`（原实现KiB）。实际计数如下。
 
-| 完整计数 | 数值 |
+|完整计数|数值|
 |---|---:|
-| residual calls | 10 |
-| J calls | 18 |
-| Jtranspose calls | 19 |
-| complete point covectors | 392 |
-| frozen parent jet evaluations | 24004 |
-| frozen parent jet points | 22969038 |
-| evaluated field points | 208163844 |
-| inverse chart solves | 50004 |
+|residual calls|10|
+|J calls|18|
+|Jtranspose calls|19|
+|complete point covectors|392|
+|frozen parent jet evaluations|24004|
+|frozen parent jet points|22969038|
+|evaluated field points|208163844|
+|inverse chart solves|50004|
 
 上述成本是当前run真实重建/优化所得，不借旧04时间。公开紧凑字段 **没有本方向alpha、各次line trial真实拒因、QP末Pg/tol/末面/advance或status**；因此不得从进程exit0或已接受方向推断QP已驻点，也不能把16次预算当收敛。需要这些归因时须在本runner现存原report上跑完整纯reader；本条未执行额外F/J/科学计算。
 

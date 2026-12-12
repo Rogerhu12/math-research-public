@@ -50,12 +50,12 @@ $$
 
 |新源|准确文本基线|基线 SHA256|基线 Git blob|
 |---|---|---|---|
-| `exact_20261115_original_r273_current576_system.py` | `exact_20261114_live_current576_damped_system.py` | `9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a` | `1758fe3199fc0430884a51e7af037d39370f9dfb` |
-| `exact_20261115_original_r273_current576_chain_qr.py` | `exact_20261114_live_current576_damped_chain_qr.py` | `ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f` | `975c04053ef4e6dfc3208315bc98a6dca5841405` |
-| `geometry_20261115_original_r273_tail_client_hook.mjs` | `geometry_20261114_current576_live_tail_client_hook.mjs` | `7e83b398fe0f8a8801700d50c640b1e97bc185ec07627468f94fc54de61a58f5` | `6d65ee892bfd211056635c16ae105a53da8ea52b` |
-| `geometry_20261115_original_r273_tail_client.py` | `geometry_20261114_current576_live_tail_client.py` | `c9f3377748480d4905a32f7f858e2b9a5bcb8a697b7b7806ffc409e635ed1189` | `12b2c13d24fd0391eb62fb5fdf20969f6a564e3e` |
-| `geometry_20261115_original_r273_height_path.py` | `geometry_20261115_original_tail_height_path.py` | `e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48` | `2af3d9c7bc801a1c2d0371e082005bc4504d16bf` |
-| `geometry_20261115_six_control_r273_height_full112.py` | `geometry_20261115_six_control_height_continuation_full112.py` | `557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21` | `63daafb270571dae55e1020cd7d06cc87675f71c` |
+|`exact_20261115_original_r273_current576_system.py`|`exact_20261114_live_current576_damped_system.py`|`9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a`|`1758fe3199fc0430884a51e7af037d39370f9dfb`|
+|`exact_20261115_original_r273_current576_chain_qr.py`|`exact_20261114_live_current576_damped_chain_qr.py`|`ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f`|`975c04053ef4e6dfc3208315bc98a6dca5841405`|
+|`geometry_20261115_original_r273_tail_client_hook.mjs`|`geometry_20261114_current576_live_tail_client_hook.mjs`|`7e83b398fe0f8a8801700d50c640b1e97bc185ec07627468f94fc54de61a58f5`|`6d65ee892bfd211056635c16ae105a53da8ea52b`|
+|`geometry_20261115_original_r273_tail_client.py`|`geometry_20261114_current576_live_tail_client.py`|`c9f3377748480d4905a32f7f858e2b9a5bcb8a697b7b7806ffc409e635ed1189`|`12b2c13d24fd0391eb62fb5fdf20969f6a564e3e`|
+|`geometry_20261115_original_r273_height_path.py`|`geometry_20261115_original_tail_height_path.py`|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`|`2af3d9c7bc801a1c2d0371e082005bc4504d16bf`|
+|`geometry_20261115_six_control_r273_height_full112.py`|`geometry_20261115_six_control_height_continuation_full112.py`|`557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21`|`63daafb270571dae55e1020cd7d06cc87675f71c`|
 
 后两基线位于实际124提交 b1df8ec306e596256a317df925464af6acaa31c6。前四基线这次从公开原文件读取后，与既有保存的全文逐字相同；表列 Git blob 给出内容身份。全部文件位于 topics/visible-flex-larger-amplitude/computations/。
 
@@ -232,17 +232,17 @@ reader还按实际iteration目录补充被外层信号中断、尚未写journal�
 
 |文件|字节数|SHA256|Git blob|
 |---|---:|---|---|
-| `exact_20261115_original_r273_current576_system.py` | 28284 | `3557608524becae2bbf1c2100af12c865082329efccbd5078008cb2c8591c101` | `201df7ef56490681985ea825172ffaeb2e7ac15d` |
-| `exact_20261115_original_r273_current576_chain_qr.py` | 21836 | `d5d9874242499df7a79fe4411a420de0cfe8464c64c80dd9c18ec501d226a296` | `3c83010c02930241539f3a225bd5af8f9732dc3b` |
-| `geometry_20261115_original_r273_tail_client_hook.mjs` | 46729 | `f13b0a0d3f7e6d3487f0eda92dc9e76117137ee106c9f33471e762e35c9106e0` | `bc95be5fd5edb50ff5b49d57ce24838f06e9a7ae` |
-| `geometry_20261115_original_r273_tail_client.py` | 18253 | `2fe2c25233061de0fd89b7af72cba5ddd2e2d144889492ec42156f781c4828a9` | `53559673565da980e55a58bcfd9927f44644520a` |
-| `geometry_20261115_original_r273_height_path.py` | 23355 | `73c62d94a60eb1ee2fd50d68c14d6af29c590729fcdb764c5c4036ca963305ed` | `59e0b294ecde023f1525fefb72fc2fd020eda692` |
-| `geometry_20261115_six_control_r273_height_full112.py` | 46439 | `d1f21025a91234252c856cb15bf26ce48e2628e8fa92352a9d98ffd53b14a69d` | `e70e762a79f6ccb021e5a35f188552f1f9949e36` |
-| `root_20261115_six_control_r273_height_run.py` | 9959 | `f5f86bbac39011ea18396aecd62db2af86a2f2ed787199523e0ac8cb3a89f754` | `533d2d4639e232b6c3c9155d6b48e67aaad0df27` |
-| `root_20261115_six_control_r273_height_scalar_readout.py` | 37864 | `be629d07ce38ad67ea436f8ce1cf55b3484c06e5db7fff575ad755d4bac9d84d` | `4a1bea3d6b8a0d5abc7f93cd7fba9b706896e3f1` |
-| `actual119-batch3-r273145-lambda0p001-recipe.json` | 5807 | `e9f724327bbe0303d1de4e832e2f56cd704cd71c6d396d5cfbc4eb00fb78ef33` | `a9f25e7b378a85798423e24cca608dd32ad317e9` |
-| `public-six-control-r273-height-request.json` | 27494 | `8800b003bb21dc36d7d4a9739d9f0e8e9f16109754d2d4a9c8f628012a24c99c` | `ba40915842a86adc911aa2b8ad5e8b1f5edac991` |
-| `visible-larger-public-six-control-r273-height.yml` | 17831 | `ee8c23ff2d31828416a2d21fd6b5ddc2fe1db0df0efe8cff84e8f12c9a494904` | `e6240358da0aa6714a1ce902aa1cae32b481914e` |
+|`exact_20261115_original_r273_current576_system.py`|28284|`3557608524becae2bbf1c2100af12c865082329efccbd5078008cb2c8591c101`|`201df7ef56490681985ea825172ffaeb2e7ac15d`|
+|`exact_20261115_original_r273_current576_chain_qr.py`|21836|`d5d9874242499df7a79fe4411a420de0cfe8464c64c80dd9c18ec501d226a296`|`3c83010c02930241539f3a225bd5af8f9732dc3b`|
+|`geometry_20261115_original_r273_tail_client_hook.mjs`|46729|`f13b0a0d3f7e6d3487f0eda92dc9e76117137ee106c9f33471e762e35c9106e0`|`bc95be5fd5edb50ff5b49d57ce24838f06e9a7ae`|
+|`geometry_20261115_original_r273_tail_client.py`|18253|`2fe2c25233061de0fd89b7af72cba5ddd2e2d144889492ec42156f781c4828a9`|`53559673565da980e55a58bcfd9927f44644520a`|
+|`geometry_20261115_original_r273_height_path.py`|23355|`73c62d94a60eb1ee2fd50d68c14d6af29c590729fcdb764c5c4036ca963305ed`|`59e0b294ecde023f1525fefb72fc2fd020eda692`|
+|`geometry_20261115_six_control_r273_height_full112.py`|46439|`d1f21025a91234252c856cb15bf26ce48e2628e8fa92352a9d98ffd53b14a69d`|`e70e762a79f6ccb021e5a35f188552f1f9949e36`|
+|`root_20261115_six_control_r273_height_run.py`|9959|`f5f86bbac39011ea18396aecd62db2af86a2f2ed787199523e0ac8cb3a89f754`|`533d2d4639e232b6c3c9155d6b48e67aaad0df27`|
+|`root_20261115_six_control_r273_height_scalar_readout.py`|37864|`be629d07ce38ad67ea436f8ce1cf55b3484c06e5db7fff575ad755d4bac9d84d`|`4a1bea3d6b8a0d5abc7f93cd7fba9b706896e3f1`|
+|`actual119-batch3-r273145-lambda0p001-recipe.json`|5807|`e9f724327bbe0303d1de4e832e2f56cd704cd71c6d396d5cfbc4eb00fb78ef33`|`a9f25e7b378a85798423e24cca608dd32ad317e9`|
+|`public-six-control-r273-height-request.json`|27494|`8800b003bb21dc36d7d4a9739d9f0e8e9f16109754d2d4a9c8f628012a24c99c`|`ba40915842a86adc911aa2b8ad5e8b1f5edac991`|
+|`visible-larger-public-six-control-r273-height.yml`|17831|`ee8c23ff2d31828416a2d21fd6b5ddc2fe1db0df0efe8cff84e8f12c9a494904`|`e6240358da0aa6714a1ce902aa1cae32b481914e`|
 
 完整相对diff的基线为第3节所列原件及实际124 wrapper/reader/recipe/request/workflow。diff和静态检查可从源重新取得，不是不可替代的科学数据，也不是第145轮接受的附加门。
 

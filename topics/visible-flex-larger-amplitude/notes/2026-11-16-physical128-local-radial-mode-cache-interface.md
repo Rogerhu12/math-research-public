@@ -8,13 +8,13 @@
 
 以下五件是拟登记的完整交付。manifest 只是临时交接清单，不计为题内产物。展开的组件源码及CPP仅供本次文本核对和未来Actions实际生成，不另存Git。
 
-| 文件（topic相对） | 字节 | SHA-256 |
+|文件（topic相对）|字节|SHA-256|
 |---|---:|---|
-| computations/geometry_20261116_native_physical_radial_mode_cache128.hpp | 5253 | 959d43bffc27665f30dffe4e98bb00fc007ee10fc3f3e519589c0c3d854fcd51 |
-| computations/geometry_20261116_native128_physical_radial_cache_source.py | 13235 | 22e64c73005918527815269930f94ad4413bbc129120cb9dd5686a78a58873c6 |
-| notes/r515-physical128-radial-mode-cache-source-plan.json | 8662 | 5950052fac0d9c23e96f29421c03df79f4748828b2d7a6e9a4ed7f40bd090666 |
-| results/R515-physical128-local-radial-mode-word-sharing.md | 16739 | 93d225ae7423a21f2ccc7c51e52ee1531ca0db12df3c7b8891ce10562ccd649f |
-| 本接口 | 以登记的完整字节/SHA为准 | 不把自身hash写入自身正文 |
+|computations/geometry_20261116_native_physical_radial_mode_cache128.hpp|5253|959d43bffc27665f30dffe4e98bb00fc007ee10fc3f3e519589c0c3d854fcd51|
+|computations/geometry_20261116_native128_physical_radial_cache_source.py|13235|22e64c73005918527815269930f94ad4413bbc129120cb9dd5686a78a58873c6|
+|notes/r515-physical128-radial-mode-cache-source-plan.json|8662|5950052fac0d9c23e96f29421c03df79f4748828b2d7a6e9a4ed7f40bd090666|
+|results/R515-physical128-local-radial-mode-word-sharing.md|16739|93d225ae7423a21f2ccc7c51e52ee1531ca0db12df3c7b8891ce10562ccd649f|
+|本接口|以登记的完整字节/SHA为准|不把自身hash写入自身正文|
 
 完整数学范围、原词表达式、负零/次正规及非有限边界见[R515正文](../results/R515-physical128-local-radial-mode-word-sharing.md)。这不是对old physical程序增加一个新数值检查。
 
@@ -57,12 +57,12 @@ static CutReadout cut_readout_radial_mode_cache(
 
 ### 4.1 保持的API
 
-| API | 行为 |
+|API|行为|
 |---|---|
-| `copy_named_source(name, directory)` | 委托完整原R493 adapter，供原stage fallback来源使用 |
-| `forward_lines(path, label)` | 委托原完整错误/日志行选择和原尺寸规则 |
-| `prepare_compile(command)` | 对真实原physical编译命令生成R515实际新源；其他调用委托原adapter |
-| `wrapped_base_process(original)` | 将实际新命令交同一个原进程/期限管理器一次；不捕获资源异常重试 |
+|`copy_named_source(name, directory)`|委托完整原R493 adapter，供原stage fallback来源使用|
+|`forward_lines(path, label)`|委托原完整错误/日志行选择和原尺寸规则|
+|`prepare_compile(command)`|对真实原physical编译命令生成R515实际新源；其他调用委托原adapter|
+|`wrapped_base_process(original)`|将实际新命令交同一个原进程/期限管理器一次；不捕获资源异常重试|
 
 原adapter是[geometry_20261116_native128_live_scalar_source.py](../computations/geometry_20261116_native128_live_scalar_source.py)，15897 B / `06a257765276863a487c1b2db6a13990c0dd6ec7dca4bc5422eda4af63d3bb2b`。它的module缓存按真实 `__file__` 和原schema核对；每次使用前仍核原源完整SHA，不以模块名代替来源。
 
@@ -136,23 +136,23 @@ R515-live128-cached-radial-final-components-launch-v1
 
 新组件view接受原全部参数，名称与数学含义不变：
 
-| 参数 | 原合同 |
+|参数|原合同|
 |---|---|
-| `--component` | stages / boundary / endpoint / audit |
-| `--packet`、`--packet-binding`、`--owner-summary`、`--owner-source`、`--state` | 每件都要真实路径及各自 `--expected-…-sha256` |
-| `--physical-packet`、`--physical-binding` | 对应物理角色的真实同状态包及各自expected SHA |
-| `--original-source-root` | 原实际恢复完整源目录 |
-| `--stage-output`、`--expected-stage-summary-sha256` | boundary的真实完整stage前件 |
-| `--boundary-output`、`--expected-boundary-summary-sha256` | endpoint的真实完整boundary前件 |
-| `--seconds` | 原本组件含绑定/编译的墙钟上限 |
-| `--scientific-seconds-cap` | 原可选主C++上限，不改变总钟 |
-| `--absolute-deadline-monotonic` | 原父同host绝对deadline，按原min裁剪 |
-| `--threads` | 原1–4范围；未来完整入口仍须使用其原确定值 |
-| `--first-stage 0 --stages 576` | 完整实际stage范围 |
-| `--first-column 0 --columns 224` | 完整实际state列范围 |
-| `--reference-columns` | 原明确可选诊断，默认none，不新增门 |
-| `--retain-temporary-for-same-job` | 原同job真实消费者保留责任 |
-| `--out` | 原fresh owned RUNNER_TEMP目录 |
+|`--component`|stages / boundary / endpoint / audit|
+|`--packet`、`--packet-binding`、`--owner-summary`、`--owner-source`、`--state`|每件都要真实路径及各自 `--expected-…-sha256`|
+|`--physical-packet`、`--physical-binding`|对应物理角色的真实同状态包及各自expected SHA|
+|`--original-source-root`|原实际恢复完整源目录|
+|`--stage-output`、`--expected-stage-summary-sha256`|boundary的真实完整stage前件|
+|`--boundary-output`、`--expected-boundary-summary-sha256`|endpoint的真实完整boundary前件|
+|`--seconds`|原本组件含绑定/编译的墙钟上限|
+|`--scientific-seconds-cap`|原可选主C++上限，不改变总钟|
+|`--absolute-deadline-monotonic`|原父同host绝对deadline，按原min裁剪|
+|`--threads`|原1–4范围；未来完整入口仍须使用其原确定值|
+|`--first-stage 0 --stages 576`|完整实际stage范围|
+|`--first-column 0 --columns 224`|完整实际state列范围|
+|`--reference-columns`|原明确可选诊断，默认none，不新增门|
+|`--retain-temporary-for-same-job`|原同job真实消费者保留责任|
+|`--out`|原fresh owned RUNNER_TEMP目录|
 
 可接受原 `--operator-components` 前缀。不给未存在的packet、state、秒数或run预填值。本文未触发这些命令。
 

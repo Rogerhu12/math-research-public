@@ -10,11 +10,11 @@
 
 实际祖先是 request217 的 head `4a08bebb63482c34c3bb7460582772a966e25c51`：
 
-| 原件 | bytes | SHA-256 |
-| --- | ---: | --- |
-| `notes/current-C-same-semantic-head-refinement217-request.json` | 26106 | `dbb6c4c6b4e8fecb955c40fa90c271733dccddef70c3bda9104829bd86a6a75c` |
-| `.github/workflows/visible-current-C-same-semantic-head-refinement217.yml` | 86586 | `e361dfc2b7b932a6ec9ddbf923612c95af329ad23c2181252a9f3f8fdaf6c2a7` |
-| `notes/request217-complete-same-C-source-plan.json` | 80964 | `68c284041ccb330e4d61f66161a0799643b9fd83c90016ddcdde3d9649a4b4de` |
+|原件|bytes|SHA-256|
+|---|---:|---|
+|`notes/current-C-same-semantic-head-refinement217-request.json`|26106|`dbb6c4c6b4e8fecb955c40fa90c271733dccddef70c3bda9104829bd86a6a75c`|
+|`.github/workflows/visible-current-C-same-semantic-head-refinement217.yml`|86586|`e361dfc2b7b932a6ec9ddbf923612c95af329ad23c2181252a9f3f8fdaf6c2a7`|
+|`notes/request217-complete-same-C-source-plan.json`|80964|`68c284041ccb330e4d61f66161a0799643b9fd83c90016ddcdde3d9649a4b4de`|
 
 前两条 notes 路径在本 topic 内，workflow 在仓库根。原217完整结论见 [R490](../results/R490-actual217-complete-shallow-sampling-and-source-binding-stops.md)。原222的首 client 与闭面来源错误另由实际 R511 记录；本次不重复取它的日志。
 
@@ -22,11 +22,11 @@
 
 ## 2. 本次发表文件和准确身份
 
-| topic内路径 | bytes | SHA-256 |
-| --- | ---: | --- |
-| `computations/root_20261116_complete_source_composition_relations.py` | 8567 | `7bc351fe46ce6c8bf94ba067b106a0a21bd89950277910fe46006c502815b163` |
-| `computations/root_20261116_current_C_bound_source_views.py` | 16140 | `78ac0c9624beaa1ea2dd660f761b8c49ef56c49794d3928233625d86faff5104` |
-| `notes/r544-current-C-actual-binding-source-plan.json` | 76039 | `10002d1bacbf88792750884537ae16b0c1993049be8bb2306502339032a98a2b` |
+|topic内路径|bytes|SHA-256|
+|---|---:|---|
+|`computations/root_20261116_complete_source_composition_relations.py`|8567|`7bc351fe46ce6c8bf94ba067b106a0a21bd89950277910fe46006c502815b163`|
+|`computations/root_20261116_current_C_bound_source_views.py`|16140|`78ac0c9624beaa1ea2dd660f761b8c49ef56c49794d3928233625d86faff5104`|
+|`notes/r544-current-C-actual-binding-source-plan.json`|76039|`10002d1bacbf88792750884537ae16b0c1993049be8bb2306502339032a98a2b`|
 
 另发表 R544 正文和本接口；两者完整身份在交付 manifest。计划中每一个 baseline/output 都有完整 bytes/SHA，95项字面定义和每个实际出现次数。没有把49个展开源或完整diff加入Git。
 
@@ -66,20 +66,20 @@ python "$VISIBLE_COMPUTATIONS/root_20261116_current_C_bound_source_views.py" \
 
 实际wrapper输出 `--out/result.json`，schema为 `R544-complete-current-C-binding-source-generation-v1`。其中：
 
-| 字段 | 实际含义 |
-| --- | --- |
-| `source / plan / historical_source_plan` | 新wrapper、完整当前计划、冻结217计划的真实文件身份 |
-| `actual_computations` | 真实当前源码目录 |
-| `actual_original_clock` | 原job-science-deadline文件的完整身份 |
-| `historical_stages` | 每个历史角色的真实baseline和全部中间stage/output |
-| `outputs` | 已确认实际文件；成功时历史8加当前49，共57项 |
-| `historical_unwritten_roles` | 尚未真正写出的历史角色 |
-| `unconfirmed_current_roles` | 尚未核成实际输出的当前角色 |
-| `current_view` | 正在处理或失败的真实来源地址 |
-| `current_engine_exit / current_engine_result` | 被调用原引擎的真实退出及完整结果身份 |
-| `current_engine_stdout / current_engine_stderr` | 原输出文件的完整bytes/SHA |
-| `error` | 真实异常类型、文字、traceback |
-| `completed` | 仅完整来源准备完成；不是科学完成 |
+|字段|实际含义|
+|---|---|
+|`source / plan / historical_source_plan`|新wrapper、完整当前计划、冻结217计划的真实文件身份|
+|`actual_computations`|真实当前源码目录|
+|`actual_original_clock`|原job-science-deadline文件的完整身份|
+|`historical_stages`|每个历史角色的真实baseline和全部中间stage/output|
+|`outputs`|已确认实际文件；成功时历史8加当前49，共57项|
+|`historical_unwritten_roles`|尚未真正写出的历史角色|
+|`unconfirmed_current_roles`|尚未核成实际输出的当前角色|
+|`current_view`|正在处理或失败的真实来源地址|
+|`current_engine_exit / current_engine_result`|被调用原引擎的真实退出及完整结果身份|
+|`current_engine_stdout / current_engine_stderr`|原输出文件的完整bytes/SHA|
+|`error`|真实异常类型、文字、traceback|
+|`completed`|仅完整来源准备完成；不是科学完成|
 
 捕获到的中断或来源错误保留实际已写集合和未确认集合。不能由计划预期数量补造输出。最初Actions/路径/计划/clock绑定若未通过，可能尚无 `result.json`；外层必须保真实exit/stderr及“source receipt未形成”，不编造完整回执。
 
@@ -89,13 +89,13 @@ wrapper不删除任何raw，不创建新namespace钟，不启动科学求值。�
 
 完整角色/output映射在计划的 `views`；以下分组说明其作用，不替代该全身份表。
 
-| 组 | 数量 | role |
-| --- | ---: | --- |
-| 首轮及首闭面 | 7 | `first_launcher, first_reader, first_policy, first_post, first_postreader, first_held, first_post_entry` |
-| 同far精化 | 9 | `same_worker, same_client, same_sampler, same_driver, same_owner, same_reader, same_post, same_postreader, same_held` |
-| union-M求解与记录 | 8 | `union_worker, union_client, union_sampler, union_checkpoint, union_driver, union_owner, union_phase_reader, union_reader` |
-| union-M完整几何/证据/显示 | 17 | `union_saved, union_radial, union_prefix, union_shared, union_cut, union_atlas, union_caps, union_material, union_reach, union_held_consumer, union_metric, union_block, evidence, display, union_post, union_postreader, union_held` |
-| 同C重新包围消费者 | 8 | `217_head, 217_leaf, 217_bridge, 217_tail, 217_metric0, 217_metric1, 217_metric2, 217_evidence` |
+|组|数量|role|
+|---|---:|---|
+|首轮及首闭面|7|`first_launcher, first_reader, first_policy, first_post, first_postreader, first_held, first_post_entry`|
+|同far精化|9|`same_worker, same_client, same_sampler, same_driver, same_owner, same_reader, same_post, same_postreader, same_held`|
+|union-M求解与记录|8|`union_worker, union_client, union_sampler, union_checkpoint, union_driver, union_owner, union_phase_reader, union_reader`|
+|union-M完整几何/证据/显示|17|`union_saved, union_radial, union_prefix, union_shared, union_cut, union_atlas, union_caps, union_material, union_reach, union_held_consumer, union_metric, union_block, evidence, display, union_post, union_postreader, union_held`|
+|同C重新包围消费者|8|`217_head, 217_leaf, 217_bridge, 217_tail, 217_metric0, 217_metric1, 217_metric2, 217_evidence`|
 
 最后一组role保留217祖先标签以便一一追溯，输出文件实际采用 request230。它们的独立schema/frame也明确230，不把旧217源码标签冒实际caller。
 

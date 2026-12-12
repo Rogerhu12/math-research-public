@@ -13,26 +13,26 @@
 
 ## 2. 独立文件和不可变基线
 
-| 角色 | 文件 | 字节数 | SHA256 |
+|角色|文件|字节数|SHA256|
 |---|---|---:|---|
-| v2完整标量与父绑定 | `geometry_20261115_nine_control_same_metric_profile_v2.py` | 26005 | `5e95afdb82f83a276003e6a4846e20893b7eb7f2b44b309d56950f11dbfaa0d3` |
-| v2完整450入口 | `geometry_20261115_nine_control_same_metric_full112_v2.py` | 42405 | `92cfb0701824df770dfcd009a623e84695e72fe9c489d70537d8983415adc7e8` |
-| 原profile基线，不改 | `geometry_20261115_nine_control_same_metric_profile.py` | 22140 | `070b9b35c3d31c5073cd7da5b7afbdaa1150a38a94861c70eea60a39f0c85647` |
-| 原450基线，不改 | `geometry_20261115_nine_control_same_metric_full112.py` | 40951 | `1610d6fb4b8bbc953585b91d86e235a524ec25551de0df3c633552312cdab00d` |
-| 新九H设计父定义 | `geometry_20261115_nine_control_height_continuation_full112.py` | 46089 | `0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924` |
-| 原完整H路径helper | `geometry_20261115_original_tail_height_path.py` | 23078 | `e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48` |
+|v2完整标量与父绑定|`geometry_20261115_nine_control_same_metric_profile_v2.py`|26005|`5e95afdb82f83a276003e6a4846e20893b7eb7f2b44b309d56950f11dbfaa0d3`|
+|v2完整450入口|`geometry_20261115_nine_control_same_metric_full112_v2.py`|42405|`92cfb0701824df770dfcd009a623e84695e72fe9c489d70537d8983415adc7e8`|
+|原profile基线，不改|`geometry_20261115_nine_control_same_metric_profile.py`|22140|`070b9b35c3d31c5073cd7da5b7afbdaa1150a38a94861c70eea60a39f0c85647`|
+|原450基线，不改|`geometry_20261115_nine_control_same_metric_full112.py`|40951|`1610d6fb4b8bbc953585b91d86e235a524ec25551de0df3c633552312cdab00d`|
+|新九H设计父定义|`geometry_20261115_nine_control_height_continuation_full112.py`|46089|`0433e1014a4d55ca52554ec5b17e9afa1d01a3b8e376d2afda890b26c35aa924`|
+|原完整H路径helper|`geometry_20261115_original_tail_height_path.py`|23078|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`|
 
 原两个450基线见公开commit `0a7a0c88e20b3f7b69bf4dedf6cf347e4c6cdf81`。原九设计00e4为 `00e4d2c3413cfa6c1df915b9d85050bf375ab88c04e8756149d4ea0533ef3bd8`；九family为 `086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`。0433的实际冻结源码、完整PINS及原e830政策均按原文本绑定，不引用未来数值。
 
 ## 3. schema与协议
 
-| 对象 | 明确schema |
+|对象|明确schema|
 |---|---|
-| 原00e4设计父 | `nine-control-three-active-nonzero112-complete-physical-DN-v1` |
-| 新0433 H(s)设计父 | `nine-control-height-path-three-active-nonzero112-complete-physical-DN-v1` |
-| 新冻结标量 | `frozen-nine-control-complete-same-metric-scalar-v2` |
-| 新450场 | `nine-control-all-frozen-same-metric450-complete-physical-DN-v2` |
-| 新450请求recipe | `explicit-nine-control-frozen-same-metric450-recipe-v2` |
+|原00e4设计父|`nine-control-three-active-nonzero112-complete-physical-DN-v1`|
+|新0433 H(s)设计父|`nine-control-height-path-three-active-nonzero112-complete-physical-DN-v1`|
+|新冻结标量|`frozen-nine-control-complete-same-metric-scalar-v2`|
+|新450场|`nine-control-all-frozen-same-metric450-complete-physical-DN-v2`|
+|新450请求recipe|`explicit-nine-control-frozen-same-metric450-recipe-v2`|
 
 `DESIGN_NAMES` 是上述两个设计schema到各真实basename的显式映射。源SHA按实际basename绑定，不用宽泛schema前缀、旧v3/v4回退或producer重命名。
 

@@ -18,12 +18,12 @@
 
 <!-- FINAL_IDENTITIES -->
 
-| 发布文件 | bytes | SHA-256 |
+|发布文件|bytes|SHA-256|
 |---|---:|---|
-| `geometry_20261116_current_C_same_far_resampling.py` | 50142 | `0cb327b6fdd5f1dbf550719fef5f1f865781a983302d3b69ae97ffa85e7ce06e` |
-| `geometry_20261116_current_C_same_far_native_worker.mjs` | 18758 | `bbbca0cb031ff5f2ca33f675d2c0d3e8135866a33962649e2d551e1d683b7c03` |
-| `geometry_20261116_current_C_same_far_tail_client.py` | 23228 | `4328caeb0c2dde4e0d7df70058e793a042ee8202dd47eca376d441071d6d81de` |
-| `R450-same-family-finite-far-reuse-and-fresh-native-sampling.md` | 15989 | `974a5dccd2adc063e22da5d8cb997c279984200c9c1b06edf95a5ab7040a62d6` |
+|`geometry_20261116_current_C_same_far_resampling.py`|50142|`0cb327b6fdd5f1dbf550719fef5f1f865781a983302d3b69ae97ffa85e7ce06e`|
+|`geometry_20261116_current_C_same_far_native_worker.mjs`|18758|`bbbca0cb031ff5f2ca33f675d2c0d3e8135866a33962649e2d551e1d683b7c03`|
+|`geometry_20261116_current_C_same_far_tail_client.py`|23228|`4328caeb0c2dde4e0d7df70058e793a042ee8202dd47eca376d441071d6d81de`|
+|`R450-same-family-finite-far-reuse-and-fresh-native-sampling.md`|15989|`974a5dccd2adc063e22da5d8cb997c279984200c9c1b06edf95a5ab7040a62d6`|
 
 
 <!-- END_FINAL_IDENTITIES -->
@@ -32,11 +32,11 @@
 
 源职责如下：
 
-| 文件 | 职责 |
+|文件|职责|
 |---|---|
-| `geometry_20261116_current_C_same_far_resampling.py` | 同 job 原件绑定；原 far 家族及字保留；fresh grid；独立 config；单份必要读回 |
-| `geometry_20261116_current_C_same_far_native_worker.mjs` | 真正新 worker 来源和 ready schema；原完整 native 全字段/数组/请求协议 |
-| `geometry_20261116_current_C_same_far_tail_client.py` | 原四参数 TailClient API；新 worker/sampler来源；新 owner 内的原全部响应/全J/audit |
+|`geometry_20261116_current_C_same_far_resampling.py`|同 job 原件绑定；原 far 家族及字保留；fresh grid；独立 config；单份必要读回|
+|`geometry_20261116_current_C_same_far_native_worker.mjs`|真正新 worker 来源和 ready schema；原完整 native 全字段/数组/请求协议|
+|`geometry_20261116_current_C_same_far_tail_client.py`|原四参数 TailClient API；新 worker/sampler来源；新 owner 内的原全部响应/全J/audit|
 
 worker/client 完整差异分别见同名 `.diff`。sampler 是新文件，其完整 `/dev/null` unified diff 见 `new-sampler-complete.diff`。没有把一个几万行旧 proof kernel 的源作新标签复制；数学 helpers 在 Actions 中从各自冻结原模块加载。
 
@@ -71,25 +71,25 @@ worker/client 完整差异分别见同名 `.diff`。sampler 是新文件，其�
 
 `sample` 的实际输入必须都是本 job 可读原文件：
 
-| CLI | 实际内容 |
+|CLI|实际内容|
 |---|---|
-| `--cover-directory`、`--cover-result-sha256` | 原 f12f C result和全部1440头/六primitive/查询等原依赖 |
-| `--far-directory`、`--far-result-sha256` | 原 fe667 全112深端 result及完整原行流 |
-| `--original-sampling-directory`、`--original-sampling-result-sha256` | 原965c或32b完整 sampler 输出；原source/run保持真实 |
-| `--original-family` | 恰为 `positive` 或 `joint`，必须与实际原result相符 |
-| `--code-directory` | 全部真实冻结 computations；原 helpers 按完整SHA读取 |
-| `--proof` | 原 R380 proof SHA `8a51036fd130c80365284c2e4678c3aa765d177471b4d16df0f4c85add016fa9` |
-| `--unit-row-proof` | R357 proof SHA `286f17eeab74b44716985fd199d5085cde667fb2626a9eb508ef72d35bc29140` |
-| `--origin-launch-directory`、`--origin-launch-result-sha256` | 实际原193或joint203的 BVP-launch result，用于绑定实际原钟；不由新模板补写 |
-| `--job-deadline`、`--job-deadline-sha256` | 上述原launcher实际消费的原deadline文件 |
-| `--out` | RUNNER_TEMP下独占fresh目录，不覆盖或包含任一输入 |
+|`--cover-directory`、`--cover-result-sha256`|原 f12f C result和全部1440头/六primitive/查询等原依赖|
+|`--far-directory`、`--far-result-sha256`|原 fe667 全112深端 result及完整原行流|
+|`--original-sampling-directory`、`--original-sampling-result-sha256`|原965c或32b完整 sampler 输出；原source/run保持真实|
+|`--original-family`|恰为 `positive` 或 `joint`，必须与实际原result相符|
+|`--code-directory`|全部真实冻结 computations；原 helpers 按完整SHA读取|
+|`--proof`|原 R380 proof SHA `8a51036fd130c80365284c2e4678c3aa765d177471b4d16df0f4c85add016fa9`|
+|`--unit-row-proof`|R357 proof SHA `286f17eeab74b44716985fd199d5085cde667fb2626a9eb508ef72d35bc29140`|
+|`--origin-launch-directory`、`--origin-launch-result-sha256`|实际原193或joint203的 BVP-launch result，用于绑定实际原钟；不由新模板补写|
+|`--job-deadline`、`--job-deadline-sha256`|上述原launcher实际消费的原deadline文件|
+|`--out`|RUNNER_TEMP下独占fresh目录，不覆盖或包含任一输入|
 
 两个已注册原钟来源：
 
-| 来源 | launcher schema | launcher SHA | deadline schema |
+|来源|launcher schema|launcher SHA|deadline schema|
 |---|---|---|---|
-| 原193 | `current-C-continuous-ten-full453-frozen450-owned-process-launch-v1` | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` | `request193-owned-job-science-deadline-v1` |
-| joint203 | `current-C-continuous-ten-joint-full453-frozen450-owned-process-launch-v1` | `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7` | `request203-owned-job-science-deadline-v1` |
+|原193|`current-C-continuous-ten-full453-frozen450-owned-process-launch-v1`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`request193-owned-job-science-deadline-v1`|
+|joint203|`current-C-continuous-ten-joint-full453-frozen450-owned-process-launch-v1`|`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`request203-owned-job-science-deadline-v1`|
 
 原deadline的实际 bytes/SHA 必须等于原launcher `actual_job_deadline`；recipe SHA、repository/run/source也逐值相同。科学截止仍原 `namespace_created_unix_seconds + 18900`，读回预留2700。不会产生新的起始时刻或补造原launcher接受。
 
@@ -257,25 +257,25 @@ END_R450_SAME_FAR_FRESH_GRID_NECESSARY
 
 采样实际加载原positive或joint模块之一，且旧数学模块原名字/字节不变。主依赖：
 
-| 原文件 | 完整SHA |
+|原文件|完整SHA|
 |---|---|
-| `geometry_20261115_current_C_pruefer_positive_radial_sampling.py` | `965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390` |
-| `geometry_20261115_current_C_pruefer_joint_radial_sampling.py` | `32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4` |
-| `geometry_20261115_stored_C_finite_head_pruefer_positive.py` | `c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8` |
-| `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| `geometry_20261115_stored_continuous_E_cover_v2.py` | `004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea` |
-| `geometry_20261115_stored_continuous_E_cover.py` | `9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed` |
-| `geometry_20261115_stored_continuous_C_far_graph.py` | `fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a` |
-| `geometry_20261115_stored_C_finite_head_flux.py` | `4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d` |
-| `geometry_20261115_stored_C_finite_head_projective.py` | `5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216` |
-| `geometry_20261115_stored_C_finite_head_riccati.py` | `34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124` |
-| `geometry_20261115_stored_C_finite_head_pruefer.py` | `250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122` |
-| `geometry_20261115_pruefer_positive_endpoints.py` | `91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff` |
-| `geometry_20261115_pruefer_joint_row_representative.py` | `24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97` |
-| `geometry_20261115_current_C_general_robin_native.mjs` | `fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349` |
-| `geometry_20261115_current_C_synchronous_linear_bridge.mjs` | `67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286` |
-| `exact_20261115_current_C_general_robin_chain.py` | `946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5` |
-| `exact_20261114_tail_capacity_loader.mjs` | `07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395` |
+|`geometry_20261115_current_C_pruefer_positive_radial_sampling.py`|`965c277c5aad5a3b5c8c817600d4c435186d9ce1b267b0b59f6e7a8fa69de390`|
+|`geometry_20261115_current_C_pruefer_joint_radial_sampling.py`|`32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`|
+|`geometry_20261115_stored_C_finite_head_pruefer_positive.py`|`c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8`|
+|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
+|`geometry_20261115_stored_continuous_E_cover_v2.py`|`004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea`|
+|`geometry_20261115_stored_continuous_E_cover.py`|`9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed`|
+|`geometry_20261115_stored_continuous_C_far_graph.py`|`fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a`|
+|`geometry_20261115_stored_C_finite_head_flux.py`|`4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d`|
+|`geometry_20261115_stored_C_finite_head_projective.py`|`5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216`|
+|`geometry_20261115_stored_C_finite_head_riccati.py`|`34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124`|
+|`geometry_20261115_stored_C_finite_head_pruefer.py`|`250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122`|
+|`geometry_20261115_pruefer_positive_endpoints.py`|`91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff`|
+|`geometry_20261115_pruefer_joint_row_representative.py`|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`|
+|`geometry_20261115_current_C_general_robin_native.mjs`|`fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349`|
+|`geometry_20261115_current_C_synchronous_linear_bridge.mjs`|`67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286`|
+|`exact_20261115_current_C_general_robin_chain.py`|`946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5`|
+|`exact_20261114_tail_capacity_loader.mjs`|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`|
 
 native原root/product/cusp/physicalJet/metric/noJ仍来自实际原config的`original_runtime_sha256`和同一restored source_topic。newclient核原声明source文件；原owner的`loadOriginalRuntime`继续核实际runtime。后继完整450 driver还须保原全source closure与其固定原runtime pins；此三源不放宽原驱动的该项合同。
 

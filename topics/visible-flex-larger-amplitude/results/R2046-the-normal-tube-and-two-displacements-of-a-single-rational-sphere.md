@@ -42,12 +42,12 @@ Use [R2034](R2034-a-convex-full-jet-test-for-the-moving-normal-tube.md) with $\r
 
 Run 48788532311 at 2cb6e2a6cb04029c33c795fe0a19c4bdef4ce020, SECTION 0 through 3. Each takes the radial indices in one residue class modulo four separately on each chart, with every angular interval and all times. The minimum columns are downward summaries of the passed lower tests. The second determinant refers to the multiplied Schur matrix.
 
-| Section | Starting blocks | Leaves | Max depth | Min $\det L$ | Min second determinant | Min support slack | Unresolved |
+|Section|Starting blocks|Leaves|Max depth|Min $\det L$|Min second determinant|Min support slack|Unresolved|
 |---|---|---|---|---|---|---|---|
-| 0 | 672 | 1175 | 9 | .04015 | .0000074 | .0214 | 0 |
-| 1 | 672 | 1121 | 10 | .04015 | .0000069 | .0290 | 0 |
-| 2 | 672 | 1113 | 7 | .04004 | .000000046 | .0348 | 0 |
-| 3 | 672 | 1181 | 8 | .03999 | .0000019 | .0419 | 0 |
+|0|672|1175|9|.04015|.0000074|.0214|0|
+|1|672|1121|10|.04015|.0000069|.0290|0|
+|2|672|1113|7|.04004|.000000046|.0348|0|
+|3|672|1181|8|.03999|.0000019|.0419|0|
 
 No time extension of sampled curvatures is used. All initial-face tests passed. The squared tilt bounds are below .248. Thus R2034 gives the full signed tube, including at the seam and polar limits. In particular $\rho k<1$ and the diameter bound gives $.1D_0<.3314$.
 

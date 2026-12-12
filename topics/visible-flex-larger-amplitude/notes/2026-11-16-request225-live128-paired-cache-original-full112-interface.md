@@ -26,18 +26,18 @@ R522正式component是33416 B/`93ecdd83…`，不是旧33207 B draft。原R518�
 
 |对象|当前准确值|
 |---|---|
-| 请求schema | `public-live128-paired-cache-original-full112-FD-fullDN-request-v1` |
+|请求schema|`public-live128-paired-cache-original-full112-FD-fullDN-request-v1`|
 |request_number|225|
-| 科学namespace | `RUNNER_TEMP/visible-live128-paired-cache225` |
-| 源准备metadata目录 | `RUNNER_TEMP/request225-source-preparation` |
-| 源准备schema | `R527-live128-paired-cache-source-view-preparation-v1` |
-| 来源计划schema | `R527-live128-paired-cache-complete-source-plan-v1` |
-| client policy | `R527-current-H-live128-paired-cache-client-policy-v1` |
-| owned runtime | `R527-live128-paired-cache-original-full112-owned-procedure-v1` |
-| 科学necessary schema | `R527-live128-paired-cache-original-full112-necessary-v1` |
-| 原唯一deadline schema | `R493-original-full112-live128-job-deadline-v1`，由当前真实225源写 |
-| 科学necessary文件 | `RUNNER_TEMP/visible-live128-paired-cache225-necessary.json` |
-| 源necessary文件 | `RUNNER_TEMP/request225-source-necessary.json` |
+|科学namespace|`RUNNER_TEMP/visible-live128-paired-cache225`|
+|源准备metadata目录|`RUNNER_TEMP/request225-source-preparation`|
+|源准备schema|`R527-live128-paired-cache-source-view-preparation-v1`|
+|来源计划schema|`R527-live128-paired-cache-complete-source-plan-v1`|
+|client policy|`R527-current-H-live128-paired-cache-client-policy-v1`|
+|owned runtime|`R527-live128-paired-cache-original-full112-owned-procedure-v1`|
+|科学necessary schema|`R527-live128-paired-cache-original-full112-necessary-v1`|
+|原唯一deadline schema|`R493-original-full112-live128-job-deadline-v1`，由当前真实225源写|
+|科学necessary文件|`RUNNER_TEMP/visible-live128-paired-cache225-necessary.json`|
+|源necessary文件|`RUNNER_TEMP/request225-source-necessary.json`|
 
 原336public项逐值保留；6新增public形成342；实际3个R522与11个R527输出形成14；最终source map356。`generated_source_sha256` 仅列14个实际输出。原request内旧source_contract作为 `inherited_frozen221_source_contract` 完整保留，历史336/219/221说明不是当前文件计数。
 
@@ -81,20 +81,20 @@ source准备失败不产生科学成功receipt；当前phase、原错误及已�
 
 |role / basename|B|SHA256|
 |---|---:|---|
-| operator / `geometry_20261116_native_paired_digit_operator_trace128.hpp` | 29617 | 082d5a1fdd900071fb1cc008304c5a4c97bce92b173851bda1514ec1682eb7be |
-| stage / `geometry_20261116_native_paired_digit_stage128.cpp` | 12880 | 49a7e226eadc7748d5d2b3f94119c2e4dd7024348e6878c673e73b1a33db3b55 |
-| components / `geometry_20261116_live128_paired_digit_final_components.py` | 33416 | 93ecdd833922f833bdb50a8f264bc5db1913f5ce16dbb0cb4f7fbc7d285070f1 |
-| owner / `geometry_20261116_live128_paired_cache225_same_call_owner.py` | 18905 | a587dd6833532c60296ed40ce105d9c190717071e8d6fb3e137f79a27d9209be |
-| assembly / `geometry_20261116_live128_paired_cache225_response_assembly.py` | 28613 | 5fa469847019a8fdaf040245a93ff6a447da13ecda468fc6285f90e2c096504c |
-| system / `exact_20261116_live128_paired_cache225_current576_system.py` | 29007 | 6158c460dc9abd7ea153a0b2708decdf1378f8b0a79e46bbe947d4d8b59074f6 |
-| qr / `exact_20261116_live128_paired_cache225_current576_chain_qr.py` | 21846 | 9e393cd970554e48203f80f86d6734a74ba67ff7bfa51964cbd5ff9d4450b48c |
-| pipeline / `geometry_20261116_live128_paired_cache225_call_pipeline.py` | 19356 | c01aae5614d00c746c671eb98abcdc6ab90aa39366e8c0a7d3b5da3ed83fd515 |
-| call / `geometry_20261116_live128_paired_cache225_current_call.mjs` | 34385 | c9f83fd2f1db33c66dae653291bf48db7e2cfe3a8f5f87b4ba01b92d6626eb50 |
-| worker / `geometry_20261116_live128_paired_cache225_worker.mjs` | 8183 | 0be16b9bbfd1635c5bc0155f45b222534486c5491e1e6c14b32ad8e605ffb2bf |
-| client / `geometry_20261116_live128_paired_cache225_tail_client.py` | 32147 | cfcc205cf0c291dc6a4dfd280a4c60f67f1d84062761e68c62117714867cb328 |
-| fulldn / `geometry_20261116_live128_paired_cache225_original_full_dn.py` | 37222 | 4c5c0c0dab7fe1b96dc4065acc4c027ea872fedbf6b4f750f462cb0af6ee3aca |
-| runner / `geometry_20261116_live128_paired_cache225_owned_run.py` | 38997 | 9e3d7508cfd771e34003e6056020b316cd227f92154280a449226d415f86f400 |
-| reader / `root_20261116_live128_paired_cache225_necessary.py` | 41304 | 85631e35dc9f8f3e2ce5b19a05e8b540ee802b2e8c9e6b3cb01cb3c730cbe8e3 |
+|operator / `geometry_20261116_native_paired_digit_operator_trace128.hpp`|29617|082d5a1fdd900071fb1cc008304c5a4c97bce92b173851bda1514ec1682eb7be|
+|stage / `geometry_20261116_native_paired_digit_stage128.cpp`|12880|49a7e226eadc7748d5d2b3f94119c2e4dd7024348e6878c673e73b1a33db3b55|
+|components / `geometry_20261116_live128_paired_digit_final_components.py`|33416|93ecdd833922f833bdb50a8f264bc5db1913f5ce16dbb0cb4f7fbc7d285070f1|
+|owner / `geometry_20261116_live128_paired_cache225_same_call_owner.py`|18905|a587dd6833532c60296ed40ce105d9c190717071e8d6fb3e137f79a27d9209be|
+|assembly / `geometry_20261116_live128_paired_cache225_response_assembly.py`|28613|5fa469847019a8fdaf040245a93ff6a447da13ecda468fc6285f90e2c096504c|
+|system / `exact_20261116_live128_paired_cache225_current576_system.py`|29007|6158c460dc9abd7ea153a0b2708decdf1378f8b0a79e46bbe947d4d8b59074f6|
+|qr / `exact_20261116_live128_paired_cache225_current576_chain_qr.py`|21846|9e393cd970554e48203f80f86d6734a74ba67ff7bfa51964cbd5ff9d4450b48c|
+|pipeline / `geometry_20261116_live128_paired_cache225_call_pipeline.py`|19356|c01aae5614d00c746c671eb98abcdc6ab90aa39366e8c0a7d3b5da3ed83fd515|
+|call / `geometry_20261116_live128_paired_cache225_current_call.mjs`|34385|c9f83fd2f1db33c66dae653291bf48db7e2cfe3a8f5f87b4ba01b92d6626eb50|
+|worker / `geometry_20261116_live128_paired_cache225_worker.mjs`|8183|0be16b9bbfd1635c5bc0155f45b222534486c5491e1e6c14b32ad8e605ffb2bf|
+|client / `geometry_20261116_live128_paired_cache225_tail_client.py`|32147|cfcc205cf0c291dc6a4dfd280a4c60f67f1d84062761e68c62117714867cb328|
+|fulldn / `geometry_20261116_live128_paired_cache225_original_full_dn.py`|37222|4c5c0c0dab7fe1b96dc4065acc4c027ea872fedbf6b4f750f462cb0af6ee3aca|
+|runner / `geometry_20261116_live128_paired_cache225_owned_run.py`|38997|9e3d7508cfd771e34003e6056020b316cd227f92154280a449226d415f86f400|
+|reader / `root_20261116_live128_paired_cache225_necessary.py`|41304|85631e35dc9f8f3e2ce5b19a05e8b540ee802b2e8c9e6b3cb01cb3c730cbe8e3|
 
 source map中的全部原336、6newpublic、14actual没有重名。新client下层31项包括原18项、8新lower views、R515两公开源及R522operator/stage/kernel3项。新fullDN保所有原祖先literal keys，同时将真实client、worker、pipeline、owner、assembly/system/QR/component指向本表当前源。
 

@@ -39,20 +39,20 @@ $\int_0^{\Phi}a_\theta=\int_0^zG$ 给一一正向的C²微分同胚。角/径两
 
 |文件|bytes|全文SHA256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261126/r740_rolled_disk_seed.py | 10834 | `b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f` | `72ef28649a33d115ef9a646a581f61dc3f3ddece` |
-| scripts/resume_20261126/r742_tilted_disk_two_jets.py | 9706 | `5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd` | `eacaa69d88eae15963aee90d948391abfb9c745a` |
-| scripts/resume_20261126/r744_extruded_closed_two_jets.py | 10327 | `35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24` | `729efd888029dbaf9953617edfde81c0c7394fdd` |
-| scripts/resume_20261126/r754_coherent_mirror_bowed_walls_two_jets.py | 9754 | `aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96` | `0f20d4a812f5f3c32526277548fc641b75864ddd` |
-| scripts/resume_20261126/r756_return_elbows_preloaded_exact_rolls.py | 8933 | `39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38` | `3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d` |
-| scripts/resume_20261126/publish_r734_exact_conclusion.py | 10589 | `a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc` | `c07d8a51f944dbacddabd127522d673174498839` |
-| scripts/resume_20261126/r758_curved_outer_collars_and_fixed_elliptical_crowns.py | 6352 | `54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf` | `c88481deaffb78453316a31bd6e607ca774226ab` |
-| scripts/resume_20261126/r760_cartesian_curved_crown_and_lower_rate_walls.py | 10422 | `a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919` | `ec2e06753824f38d3c8ace40a8cf4deec0e51f23` |
-| scripts/resume_20261126/solve_r760_curved_crown_middle_annuli.py | 20834 | `0e1e4d9f76221c43938b3c839c95f8ad51e487df1edf52b952d6f913cba2ed72` | `1bb5c19e45cc7e6e6b306309f5cae91a9875e346` |
-| scripts/resume_20261126/r762_positive_meridian_arclength_and_full_jets.py | 6926 | `070aac69ce2f04c6916f730fb6a16b38a524c19ec739c5cc79ab4d39c4d5db3b` | `b19cbad376603353b8cf70bd4343466a71efd46c` |
-| scripts/resume_20261126/solve_r762_gauged_crown_tensor_annuli.py | 23531 | `168547cd6db101ef575db2aaf6dcf48217577a2558c170049aa6129766afe147` | `d7f7e8878c594b02923f44c28490ff7604e4d2fe` |
-| scripts/resume_20261126/run_r762_all_gauged_crown_fits.py | 11578 | `3f37d3f6a0de82a398a0a6efbd80e9cfc89361bad553767c00912b94e0fe45e2` | `6cc8acdfe90f4d4ef731263a55cf70fca5adf842` |
-| .github/workflows/visible-larger-r762-gauged-crown-physical-fits.yml | 3744 | `de7d23d3fd688a09a8ecfe69acbe4e3a389c9ada7e67e47ec078697a9259611d` | `a3cafcd862bdcc5a276b311e36902a77ff9108b4` |
-| results/R762-positive-meridian-arclength-and-two-coordinate-crown-fields.md | 13598 | `7c6efdceeee213993fed8bac7fb886e1fcada77e3eecbd183c9db836127070f8` | `a3ebdee5ee23dbb0903a9405a153d8903ebd4f91` |
+|scripts/resume_20261126/r740_rolled_disk_seed.py|10834|`b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f`|`72ef28649a33d115ef9a646a581f61dc3f3ddece`|
+|scripts/resume_20261126/r742_tilted_disk_two_jets.py|9706|`5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd`|`eacaa69d88eae15963aee90d948391abfb9c745a`|
+|scripts/resume_20261126/r744_extruded_closed_two_jets.py|10327|`35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24`|`729efd888029dbaf9953617edfde81c0c7394fdd`|
+|scripts/resume_20261126/r754_coherent_mirror_bowed_walls_two_jets.py|9754|`aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96`|`0f20d4a812f5f3c32526277548fc641b75864ddd`|
+|scripts/resume_20261126/r756_return_elbows_preloaded_exact_rolls.py|8933|`39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38`|`3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d`|
+|scripts/resume_20261126/publish_r734_exact_conclusion.py|10589|`a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc`|`c07d8a51f944dbacddabd127522d673174498839`|
+|scripts/resume_20261126/r758_curved_outer_collars_and_fixed_elliptical_crowns.py|6352|`54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf`|`c88481deaffb78453316a31bd6e607ca774226ab`|
+|scripts/resume_20261126/r760_cartesian_curved_crown_and_lower_rate_walls.py|10422|`a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919`|`ec2e06753824f38d3c8ace40a8cf4deec0e51f23`|
+|scripts/resume_20261126/solve_r760_curved_crown_middle_annuli.py|20834|`0e1e4d9f76221c43938b3c839c95f8ad51e487df1edf52b952d6f913cba2ed72`|`1bb5c19e45cc7e6e6b306309f5cae91a9875e346`|
+|scripts/resume_20261126/r762_positive_meridian_arclength_and_full_jets.py|6926|`070aac69ce2f04c6916f730fb6a16b38a524c19ec739c5cc79ab4d39c4d5db3b`|`b19cbad376603353b8cf70bd4343466a71efd46c`|
+|scripts/resume_20261126/solve_r762_gauged_crown_tensor_annuli.py|23531|`168547cd6db101ef575db2aaf6dcf48217577a2558c170049aa6129766afe147`|`d7f7e8878c594b02923f44c28490ff7604e4d2fe`|
+|scripts/resume_20261126/run_r762_all_gauged_crown_fits.py|11578|`3f37d3f6a0de82a398a0a6efbd80e9cfc89361bad553767c00912b94e0fe45e2`|`6cc8acdfe90f4d4ef731263a55cf70fca5adf842`|
+|.github/workflows/visible-larger-r762-gauged-crown-physical-fits.yml|3744|`de7d23d3fd688a09a8ecfe69acbe4e3a389c9ada7e67e47ec078697a9259611d`|`a3cafcd862bdcc5a276b311e36902a77ff9108b4`|
+|results/R762-positive-meridian-arclength-and-two-coordinate-crown-fields.md|13598|`7c6efdceeee213993fed8bac7fb886e1fcada77e3eecbd183c9db836127070f8`|`a3ebdee5ee23dbb0903a9405a153d8903ebd4f91`|
 
 workflow为 `.github/workflows/visible-larger-r762-gauged-crown-physical-fits.yml`，main上完整solver及workflow普通推送触发。此处发布时实际run/job/PID尚待原入口返回；未把提交或配置写成执行成功。
 
@@ -97,12 +97,12 @@ minus侧 order32、phase .90 的 material vv relative 最大值从 `52938.092196
 
 |原件（notes下，固定提交同上）|字节|SHA256|Git blob|
 |---|---:|---|---|
-| `r762-gauged-crown-46161216634-1-index.json` | 4253 | `45dfc85f985136cba10e73d57a353831f335a4170029564936334c6f43e2a2ac` | `635037250c9dddf07cd0c880bf8c5198b8e32d63` |
-| `r762-gauged-crown-46161216634-1-free_end-minus.json` | 79834 | `fc0c27880b84a071c1766a8d64089cc2c459977c5a22be118c402d704a6c5100` | `946f9ad5f96e76af05f2f4be0d2f7af50a1f435c` |
-| `r762-gauged-crown-46161216634-1-free_end-plus.json` | 79972 | `fd75b46ff5a2461df26dcb2b96b91443fc18ba0dcb2388c8176b3904651f5e60` | `854e3d2cb34634dce2be1ec25daebf345c3d2b75` |
-| `r762-gauged-crown-46161216634-1-outer_locked-minus.json` | 77261 | `c6ca5c418cc692a91be92684d8ad9ab75435d8626d01707f3494578187df0f1b` | `021edda3ee7ce742240eaeebd3c03698f8c0cc9e` |
-| `r762-gauged-crown-46161216634-1-outer_locked-plus.json` | 78215 | `ba096e50a4acd1c579dd0b5ababad235d023c77eee358aa075bc8194ac048e4e` | `54d247122de98b5eadc22869cdf56175468d8ddc` |
-| `r762-gauged-crown-46161216634-1-gauge--1.json` | 11617 | `1de6e04431449f0fcf9cb9eb4152b146fb87a9cc5bd2e03ebe5869e9851619ea` | `dee95c90a61cb440c929b1abd189abab1866ad70` |
-| `r762-gauged-crown-46161216634-1-gauge-1.json` | 11610 | `2f23c17a586ea0ad9ea1a8f9f3d7a86503548ad83518c3cffba18136670e20ac` | `fa25b9011ecebf70e60f2808c5f192cc54240529` |
+|`r762-gauged-crown-46161216634-1-index.json`|4253|`45dfc85f985136cba10e73d57a353831f335a4170029564936334c6f43e2a2ac`|`635037250c9dddf07cd0c880bf8c5198b8e32d63`|
+|`r762-gauged-crown-46161216634-1-free_end-minus.json`|79834|`fc0c27880b84a071c1766a8d64089cc2c459977c5a22be118c402d704a6c5100`|`946f9ad5f96e76af05f2f4be0d2f7af50a1f435c`|
+|`r762-gauged-crown-46161216634-1-free_end-plus.json`|79972|`fd75b46ff5a2461df26dcb2b96b91443fc18ba0dcb2388c8176b3904651f5e60`|`854e3d2cb34634dce2be1ec25daebf345c3d2b75`|
+|`r762-gauged-crown-46161216634-1-outer_locked-minus.json`|77261|`c6ca5c418cc692a91be92684d8ad9ab75435d8626d01707f3494578187df0f1b`|`021edda3ee7ce742240eaeebd3c03698f8c0cc9e`|
+|`r762-gauged-crown-46161216634-1-outer_locked-plus.json`|78215|`ba096e50a4acd1c579dd0b5ababad235d023c77eee358aa075bc8194ac048e4e`|`54d247122de98b5eadc22869cdf56175468d8ddc`|
+|`r762-gauged-crown-46161216634-1-gauge--1.json`|11617|`1de6e04431449f0fcf9cb9eb4152b146fb87a9cc5bd2e03ebe5869e9851619ea`|`dee95c90a61cb440c929b1abd189abab1866ad70`|
+|`r762-gauged-crown-46161216634-1-gauge-1.json`|11610|`2f23c17a586ea0ad9ea1a8f9f3d7a86503548ad83518c3cffba18136670e20ac`|`fa25b9011ecebf70e60f2808c5f192cc54240529`|
 
 **本次原四路/两gauge计算已完整返回并失败于全度量与厚度要求；该方向关闭为已知失败。** 未得到README要求的全连续时间同g、嵌入、全reach或精化收敛。原始系数、逐点日志只留runner，完整十二源与全部参数可再生。本课题继续由R764实际非平预带的全域自由场及R766真实共动边界处理下一子问题，不能把这一失败当作课题完成。

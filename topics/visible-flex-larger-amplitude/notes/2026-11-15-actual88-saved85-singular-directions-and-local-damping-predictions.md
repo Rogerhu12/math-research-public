@@ -16,13 +16,13 @@ Actual88 对 actual85 保存的八个 3×3 列尺度模型完成了直接 SVD、
 
 |项目|原件身份|
 |---|---|
-| 实际运行 | [43671452656](https://github.com/Rogerhu12/math-research-public/actions/runs/43671452656)，job `132682194531`，全部 success |
-| 触发源码 | `facffded7fdc069cbd91473d845c2e8377a7bd8f` |
-| Artifact | `14144800598`，`visible-mainline-modelresponse-43671452656-1`，70747 B |
-| 完整 ZIP SHA256 | `c62887dc85bb2f551a283fb35f7c98dce048ae32a5c5b95b3b4f806990587a63` |
-| 消费者 | `geometry_20261115_saved85_direction_spectrum.py`，21290 B，`20fcaa266aa1716be9ab910d2ab988d2259dc56e013b13d3cedccd69be9a9d20` |
-| 完整数值报告 | `saved85-direction-spectrum/large-arrays/saved-direction-analysis.json`，174419 B，`0098d7c09244e6a8deae9508883399227bb59d5a9de0b97e11e4811acb7f3798` |
-| 原数值摘要 | `saved85-direction-spectrum/saved-direction-summary.json`，60931 B，`eb2ad618b74eed227aec2d224ae7553ad08774ad45ff1e910f17998e4dd38fcc` |
+|实际运行|[43671452656](https://github.com/Rogerhu12/math-research-public/actions/runs/43671452656)，job `132682194531`，全部 success|
+|触发源码|`facffded7fdc069cbd91473d845c2e8377a7bd8f`|
+|Artifact|`14144800598`，`visible-mainline-modelresponse-43671452656-1`，70747 B|
+|完整 ZIP SHA256|`c62887dc85bb2f551a283fb35f7c98dce048ae32a5c5b95b3b4f806990587a63`|
+|消费者|`geometry_20261115_saved85_direction_spectrum.py`，21290 B，`20fcaa266aa1716be9ab910d2ab988d2259dc56e013b13d3cedccd69be9a9d20`|
+|完整数值报告|`saved85-direction-spectrum/large-arrays/saved-direction-analysis.json`，174419 B，`0098d7c09244e6a8deae9508883399227bb59d5a9de0b97e11e4811acb7f3798`|
+|原数值摘要|`saved85-direction-spectrum/saved-direction-summary.json`，60931 B，`eb2ad618b74eed227aec2d224ae7553ad08774ad45ff1e910f17998e4dd38fcc`|
 |实际运行环境|Python 3.12.14；NumPy 2.3.5；OPENBLAS_NUM_THREADS=1|
 
 实际命令显式给出 `--comparison-damping 0.01 0.001`，仅一次消费者调用，returncode=0。完整原件没有 `saved-direction-error.txt`。根代理已经独立完成 ZIP 元数据、大小、SHA 和 CRC 检查；本附记的审计不重新下载 ZIP，不冒充第二次运输核验。
@@ -33,10 +33,10 @@ Actual88 对 actual85 保存的八个 3×3 列尺度模型完成了直接 SVD、
 
 |输入|保存的 SHA256|
 |---|---|
-| accepted | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| prepared | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| tail_anchor | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| tail_config | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|prepared|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|tail_anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|tail_config|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 11 个原 status-consumed 数学源均按原 SHA 读取但不 import；加本消费者与当次 publisher 共 13 个 source pin。独立审计从实际触发 commit 读取这 13 个 Git blob，以免当前工作树中后继 publisher 被冒作当次源。完整名单及每个 bytes/SHA 在[字节审计](2026-11-15-actual88-byte-audit.json.gz)中。原数学仍是 [R259](../results/R259-small-core-homotopy-and-resonance-conditions.md) 的三参数候选问题；没有把待做的项目化归一化混入本计算。
 
@@ -136,9 +136,9 @@ $$z_\eta=-V\,\operatorname{diag}\!\left(\frac{\sigma_j}{\sigma_j^2+\eta^2}\right
 
 |η|同保存模型的参数方向 v|同保存模型的 r+Jv|
 |---|---|---|
-| 0.1 | `[-0.0009334134004777036, 0.002547865646478309, 0.0002632937302269537]` | `[227.30067402363986, -151512.99102545535, 258.87095395235735]` |
-| 0.01 | `[-0.07998857372743039, 0.22073298195366878, 0.02247749565023687]` | `[246.80425697957577, -130719.3608366276, 221.58594666652562]` |
-| 0.001 | `[-0.543214578358058, 1.4991971826439077, 0.1526426642381222]` | `[361.08622443105685, -8878.286774197011, 15.048750561401107]` |
+|0.1|`[-0.0009334134004777036, 0.002547865646478309, 0.0002632937302269537]`|`[227.30067402363986, -151512.99102545535, 258.87095395235735]`|
+|0.01|`[-0.07998857372743039, 0.22073298195366878, 0.02247749565023687]`|`[246.80425697957577, -130719.3608366276, 221.58594666652562]`|
+|0.001|`[-0.543214578358058, 1.4991971826439077, 0.1526426642381222]`|`[361.08622443105685, -8878.286774197011, 15.048750561401107]`|
 
 η=0.001 的预测虽明显减少了该局部模型中的第二方程，却使第一方程从 `227.07174230992` 变为 `361.08622443105685`；其第二参数方向为 `1.4991971826439077`，没有相应的实际域、非线性 merit 或回溯结果。这是一个明确的大参数试探预测，不能把表中向量当成已经接受的更新。η=0.01 的首方程预测也没有改善。
 
@@ -237,11 +237,11 @@ i=7 的完整读数最清楚地显示两类事实同时存在：
 
 |本附记文件|实际 bytes|SHA256|
 |---|---|---|
-| 2026-11-15-actual88-original-full-analysis.json.gz | 29816 | `f82b8db30e901757c1ea9a45c1648a27772bfe37af32d331d40a11dbf3289641` |
-| 2026-11-15-actual88-original-status85.json.gz | 10179 | `6f443e9e56f4e603a303c6df9dcc7973c5080744fed73cadf1c5bf92e22910f8` |
-| 2026-11-15-actual88-literal-readout.json.gz | 30212 | `b0eb97c101e4ab7a199dcae30a2a3e873e3da34ff65f18440156781f1ef9a73b` |
-| 2026-11-15-actual88-byte-audit.json.gz | 23486 | `107130bcdd00f2cf42dd4420349c4390e7cdf3df11f9391d1f390ca90d5ed664` |
-| audit_actual88_saved_reports_bytes.py | 22882 | `e69eda793ffa01985fda23040e0b214cb7c26e4f6f907585caa54a38ea30efe9` |
+|2026-11-15-actual88-original-full-analysis.json.gz|29816|`f82b8db30e901757c1ea9a45c1648a27772bfe37af32d331d40a11dbf3289641`|
+|2026-11-15-actual88-original-status85.json.gz|10179|`6f443e9e56f4e603a303c6df9dcc7973c5080744fed73cadf1c5bf92e22910f8`|
+|2026-11-15-actual88-literal-readout.json.gz|30212|`b0eb97c101e4ab7a199dcae30a2a3e873e3da34ff65f18440156781f1ef9a73b`|
+|2026-11-15-actual88-byte-audit.json.gz|23486|`107130bcdd00f2cf42dd4420349c4390e7cdf3df11f9391d1f390ca90d5ed664`|
+|audit_actual88_saved_reports_bytes.py|22882|`e69eda793ffa01985fda23040e0b214cb7c26e4f6f907585caa54a38ea30efe9`|
 
 [审计小摘要](2026-11-15-actual88-byte-audit-summary.json)为 3606 B，SHA256 `06d852634bd424d85bf2d07f8c86b80a5c83d3e171d5e7167d3468ed25c11dac`。其 complete-byte-audit 解压 SHA 为 `cc9f38f4527b843f2762280d3d7109aab312996cc1bcc18559e7b4a96673447e`。本审计没有新科学运算，也没有改变任何原接受判据。
 

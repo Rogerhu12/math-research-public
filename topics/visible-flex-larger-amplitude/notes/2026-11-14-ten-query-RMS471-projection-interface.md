@@ -12,11 +12,11 @@ tail or BVP acceptance.
 
 ## 1. Independent frozen sources
 
-| New source | Bytes | SHA256 |
-| --- | --- | --- |
-| `computations/geometry_20261114_ten_query_domain_operator.py` | 27,338 | `5c9b145862a4f12cbbc5334e1b96e540458a58908c4889b966979995700d5dbd` |
-| `computations/geometry_20261114_ten_query_projection_warm.py` | 13,061 | `90e22ebbd0089970a77986f1be9352a1ec1581346a2fe2ef25478720136f6941` |
-| `computations/geometry_20261114_ten_query_projection_response.py` | 2,964 | `15cf929502d30658ddeb31efac3633f27ca17879746dd3d0879e7759d23757bc` |
+|New source|Bytes|SHA256|
+|---|---|---|
+|`computations/geometry_20261114_ten_query_domain_operator.py`|27,338|`5c9b145862a4f12cbbc5334e1b96e540458a58908c4889b966979995700d5dbd`|
+|`computations/geometry_20261114_ten_query_projection_warm.py`|13,061|`90e22ebbd0089970a77986f1be9352a1ec1581346a2fe2ef25478720136f6941`|
+|`computations/geometry_20261114_ten_query_projection_response.py`|2,964|`15cf929502d30658ddeb31efac3633f27ca17879746dd3d0879e7759d23757bc`|
 
 The original nine-query sources and every earlier numerical producer
 remain unchanged. The new operator is an explicit independent version
@@ -42,10 +42,10 @@ The operator schema is
 `captured-ten-query-original-RMS-and-collocation-midpoint-domain-v1`.
 Its declared order is:
 
-| Groups | Kind | Intervals | Fraction |
-| --- | --- | --- | --- |
-| `0..7` | `left-RMS` | `471,472,473,475,477,479,480,481` | `0.17267316464601146` |
-| `8..9` | `collocation-midpoint` | `473,477` | `0.5` |
+|Groups|Kind|Intervals|Fraction|
+|---|---|---|---|
+|`0..7`|`left-RMS`|`471,472,473,475,477,479,480,481`|`0.17267316464601146`|
+|`8..9`|`collocation-midpoint`|`473,477`|`0.5`|
 
 All 2048 original physical angles are retained in every group. The
 combined B has 20,480 rows and the original 236,036 scaled-coordinate
@@ -89,10 +89,10 @@ new source identity, actual Gamma/Pi and compiled row identities.
 
 The first parent pair is fixed to the original actual request32 bytes:
 
-| Parent item | SHA256 |
-| --- | --- |
-| `mixed-query-warm/warm-001.json.gz` | `7f5e8d5f888b79c4ce0c0db91c9bc4e27bb9ef0c7554c0f578431ddbbecb578e` |
-| `mixed-query-warm/driver-status.json` | `a6224f936f261168ef05a3b51fa3b1318b6d25eacf6653c412d2c33a8731d56e` |
+|Parent item|SHA256|
+|---|---|
+|`mixed-query-warm/warm-001.json.gz`|`7f5e8d5f888b79c4ce0c0db91c9bc4e27bb9ef0c7554c0f578431ddbbecb578e`|
+|`mixed-query-warm/driver-status.json`|`a6224f936f261168ef05a3b51fa3b1318b6d25eacf6653c412d2c33a8731d56e`|
 
 Both expected hashes must be supplied on the CLI and match the real
 files. The parent status must identify the same completed one-step

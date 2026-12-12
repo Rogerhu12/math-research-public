@@ -8,9 +8,9 @@
 
 当前为**源码与条件证明交付**。没有实际 accepted450、R489 子运行、单元结果、精度改善或全闭域成功；没有本地导入、AST、编译、fixture、测试或科学执行。没有 request/workflow，217仍未派发，不修改209/212/214。
 
-| 文件 | 字节 | SHA256 |
+|文件|字节|SHA256|
 |---|---:|---|
-| `computations/geometry_20261116_same_C_refined_leaf_target_and_cut.py` | 35549 | `a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7` |
+|`computations/geometry_20261116_same_C_refined_leaf_target_and_cut.py`|35549|`a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7`|
 
 完整命题见 [R492](../results/R492-same-C-leaf-refinement-for-the-fixed-target-and-accurate-cut-field.md)。本接口与证明的最终字节身份在发布清单中单列，避免文档自哈希循环。清单和完整新增 diff 是暂存交付材料，正式文件只有源码、证明和本接口。
 
@@ -20,22 +20,22 @@
 
 源码 `PINS` 的五个直接文件为：
 
-| 实际文件 | 完整 SHA256 | 用途 |
+|实际文件|完整 SHA256|用途|
 |---|---|---|
-| `geometry_20261116_same_C_full_head_refinement.py` | `0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8` | R489 真实 input/result/member 读取、同语义比较、准确交集 |
-| `geometry_20261115_current_C_accurate_cut_patch.py` | `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` | 原 R416 真场加载、追加 cut DAG、原六 jet 方法 |
-| `geometry_20261115_continuous_ten_frozen450_prefix_metric.py` | `011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84` | 原完整 target cell 公式 |
-| `geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py` | `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682` | 原同 C 三叶 DAG、Box 与所有准确分片/控制 |
-| `geometry_20261115_shared_active_interval_balls.py` | `675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b` | 原完整 Hermite/native/B/角度六 jet 引擎 |
+|`geometry_20261116_same_C_full_head_refinement.py`|`0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8`|R489 真实 input/result/member 读取、同语义比较、准确交集|
+|`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|原 R416 真场加载、追加 cut DAG、原六 jet 方法|
+|`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`|原完整 target cell 公式|
+|`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`|原同 C 三叶 DAG、Box 与所有准确分片/控制|
+|`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|原完整 Hermite/native/B/角度六 jet 引擎|
 
 这五件不替代原 loader 的传递闭包。`load_refined_accurate_cut_field` 真正调用原 R416 `load_accurate_cut_field`，原 source pins、R416 proof、R409 shared、R400 saved/checkpoint/profile、原 native/FD/final 来源及全部原数据仍按原加载。执行环境仍须安装原 numpy/python-flint 等真实依赖，不在此另选运行版本。
 
 R489 的实际结果仍必须来自原 f12f 与1c39：
 
-| 原 producer / reader | SHA256 |
+|原 producer / reader|SHA256|
 |---|---|
-| `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| `geometry_20261115_stored_C_v3_cut_twojet_readout.py` | `1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed` |
+|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
+|`geometry_20261115_stored_C_v3_cut_twojet_readout.py`|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`|
 
 本源只读这两者已经实际返回的结果与 binding，没有再次调用它们的科学程序。R489 完整1440/six重算的事实必须由其真实结果提供，不能由本源文件存在而推断。
 
@@ -47,12 +47,12 @@ R441 resolution、R451 complete-M、R464 incremental-M、R483 coast 生成视图
 
 R489 当前原 clock 来源是实际 `actual202205`：
 
-| 项 | 准确合同 |
+|项|准确合同|
 |---|---|
-| launcher | `geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`，SHA `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7` |
-| driver | `geometry_20261116_actual202_accurate_ten_full453_frozen450.py`，SHA `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615` |
-| deadline schema | `request205-owned-job-science-deadline-v1` |
-| 原钟 | `namespace_created_unix_seconds + 18900` 科学；原2700读回 reserve 不重开 |
+|launcher|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`，SHA `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|
+|driver|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py`，SHA `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|
+|deadline schema|`request205-owned-job-science-deadline-v1`|
+|原钟|`namespace_created_unix_seconds + 18900` 科学；原2700读回 reserve 不重开|
 
 R492 重新读取实际 launch/deadline，并与 R489 report 中登记的完整 receipt 相等核对。所有对象的 repository/run/source 使用真实 Actions 环境。它不把外层当前 request 编号猜成旧205实际 run，也不虚构历史193/203的泛化分支。
 
@@ -101,16 +101,16 @@ R492-same-C-refined-leaf-target-and-accurate-cut-evaluation-v1-bundle
 
 公开成员/方法：
 
-| 接口 | 实际内容 |
+|接口|实际内容|
 |---|---|
-| `.source_bundle` | 原同一个 R409 七元组，仅原数据/来源，不把其数值 renderer 当新准确计算 |
-| `.target.closed_range(left, right)` | 原完整 R400 cell 公式，当前新三叶、新 values/length 和独立 cache；返回 `(jets, radial_metric, report)` |
-| `.model` | 原 R416 同一追加 DAG，在新三叶下的七系数包围和公共 chart window |
-| `.field` | 原 R416/675 引擎新对象，cut multipliers 真来自新包围，其余原数据保持 |
-| `.pieces` | 完整原 active piece 列表，未删 prefix/native/collar/patch |
-| `.evaluate(piece, radial, angular, lower=False)` | 原完整 active 六 jet；闭区间与明确下反射 side，完整物理角坐标 |
-| `.expression_identity()` | 原准确表达式与当前求值表达式分别记录的独立 envelope，不能只取内部旧 callee schema 代替 R492 来源 |
-| `.describe()` | 实际 provider/原定义与CP来源、旧新长度/七系数/window、调用计数及 paid/unpaid scope |
+|`.source_bundle`|原同一个 R409 七元组，仅原数据/来源，不把其数值 renderer 当新准确计算|
+|`.target.closed_range(left, right)`|原完整 R400 cell 公式，当前新三叶、新 values/length 和独立 cache；返回 `(jets, radial_metric, report)`|
+|`.model`|原 R416 同一追加 DAG，在新三叶下的七系数包围和公共 chart window|
+|`.field`|原 R416/675 引擎新对象，cut multipliers 真来自新包围，其余原数据保持|
+|`.pieces`|完整原 active piece 列表，未删 prefix/native/collar/patch|
+|`.evaluate(piece, radial, angular, lower=False)`|原完整 active 六 jet；闭区间与明确下反射 side，完整物理角坐标|
+|`.expression_identity()`|原准确表达式与当前求值表达式分别记录的独立 envelope，不能只取内部旧 callee schema 代替 R492 来源|
+|`.describe()`|实际 provider/原定义与CP来源、旧新长度/七系数/window、调用计数及 paid/unpaid scope|
 
 `target` 的 `.definition` 仍为原定义；`.leaves` 与 `.values` 是新求值状态。`.binding` 分开登记原 definition/CP身份和当前 evaluation provider。未把新叶写入原 `actual_enclosure_leaves`。
 
@@ -154,10 +154,10 @@ python -u "$COMP/geometry_20261116_same_C_refined_leaf_target_and_cut.py" \
 
 plan 的 schema 为 `R492-same-C-refined-leaf-target-and-accurate-cut-evaluation-v1-closed-cell-plan`，唯一工作列表是 `cells`。各原行允许两种形状：
 
-| `kind` | 完整原键 | 坐标含义 |
+|`kind`|完整原键|坐标含义|
 |---|---|---|
-| `target` | `kind, radial` | 两个准确有理端点，位于原 numerical prefix 的 $[0,L_{num}]$ |
-| `field` | `kind, piece_index, radial, angular, lower` | 原 active 列表的真实索引、闭径向区间、完整物理 $q\in[0,1]$ 闭角区间、bool 反射 side |
+|`target`|`kind, radial`|两个准确有理端点，位于原 numerical prefix 的 $[0,L_{num}]$|
+|`field`|`kind, piece_index, radial, angular, lower`|原 active 列表的真实索引、闭径向区间、完整物理 $q\in[0,1]$ 闭角区间、bool 反射 side|
 
 原 shape/key/闭域检查不改；plan 不是全域 cover 证明，不由几个端点或三维点盒替全域。程序既不自行选择单元，也不宣称这些有限地址是必要科学接受门。
 
@@ -200,12 +200,12 @@ CLI 的信号处理只登记外部中断，工作边界抛 `ResourceStop`。本�
 
 输出目录只有新元数据文件；原 raw 不删。
 
-| 文件/输出 | 实际内容 |
+|文件/输出|实际内容|
 |---|---|
-| `result.json` | 完整本次绑定说明、旧新叶/系数包围、全部实际已返声明单元、当前/未访地址、错误与实际时长 |
-| `necessary-summary.json` | 不超90000字节时与完整 result 同正文；超限时为诚实 transport-partial 身份记录 |
-| `BEGIN_R492_SAME_C_LEAF_CONSUMER_NECESSARY` / `END_R492_SAME_C_LEAF_CONSUMER_NECESSARY` | 唯一必要 JSON 正文 frame |
-| `R492_necessary_identity` | 原 result/必要文件 bytes+SHA 与实际完整必要读回标志；不代替正文 |
+|`result.json`|完整本次绑定说明、旧新叶/系数包围、全部实际已返声明单元、当前/未访地址、错误与实际时长|
+|`necessary-summary.json`|不超90000字节时与完整 result 同正文；超限时为诚实 transport-partial 身份记录|
+|`BEGIN_R492_SAME_C_LEAF_CONSUMER_NECESSARY` / `END_R492_SAME_C_LEAF_CONSUMER_NECESSARY`|唯一必要 JSON 正文 frame|
+|`R492_necessary_identity`|原 result/必要文件 bytes+SHA 与实际完整必要读回标志；不代替正文|
 
 正常源码/声明单元完成返回0；不完整返回2；完整必要 JSON 超90000字节返回70并保持原件、未读范围及原退出码。没有分块、编码大 raw、提高上限或无条件删除。极端 plan/错误正文仍可能超限，不宣称本源必能装入90KB。
 

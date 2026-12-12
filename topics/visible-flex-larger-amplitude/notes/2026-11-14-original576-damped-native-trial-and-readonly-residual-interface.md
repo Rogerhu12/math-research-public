@@ -18,13 +18,13 @@
 
 ## 2. 冻结来源
 
-| 文件 | 字节数 | SHA256 |
+|文件|字节数|SHA256|
 |---|---:|---|
-| `geometry_20261114_native_original576_damped_trial_replay.py` | 28,401 | `c337d880c29aaa865b6516fd679ffffe9410d30c893ff2f8e0cc4092f6adbec7` |
-| `geometry_20261114_native_original576_damped_trial_replay_hook.mjs` | 68,273 | `c104ff11b356cb3993ffd5ae97988259b2f27c91e492c7736d7a96a9ad450e36` |
-| `exact_20261114_original576_damped_system.py` | 10,616 | `c78dfc6a5ef64a9de8bbbc857a927c6cd1078bbfb2281be62be4eb942014b207` |
-| `exact_20261114_original576_damped_chain_qr.py` | 27,828 | `e1a35bd82433cfe6525047cb3ceb3d0c434c1ebaa62680cb0f1fdab0e76cfaec` |
-| 借用的 `exact_20261114_native_damped_chain_qr.py` | 42,340 | `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33` |
+|`geometry_20261114_native_original576_damped_trial_replay.py`|28,401|`c337d880c29aaa865b6516fd679ffffe9410d30c893ff2f8e0cc4092f6adbec7`|
+|`geometry_20261114_native_original576_damped_trial_replay_hook.mjs`|68,273|`c104ff11b356cb3993ffd5ae97988259b2f27c91e492c7736d7a96a9ad450e36`|
+|`exact_20261114_original576_damped_system.py`|10,616|`c78dfc6a5ef64a9de8bbbc857a927c6cd1078bbfb2281be62be4eb942014b207`|
+|`exact_20261114_original576_damped_chain_qr.py`|27,828|`e1a35bd82433cfe6525047cb3ceb3d0c434c1ebaa62680cb0f1fdab0e76cfaec`|
+|借用的 `exact_20261114_native_damped_chain_qr.py`|42,340|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`|
 
 新 producer 顶层、原生方向 checkpoint 的 source 是 `e1a35…`；其 `factor_engine_source_sha256` 保留真实借用的 `9b951…`。两种身份不能混淆。
 
@@ -74,12 +74,12 @@ eta 由上游明确选取；本次工作流选择 `--eta 1`。trial CLI 不重�
 
 若原求值器完整返回，保存：
 
-| 数组 | shape | 来源 |
+|数组|shape|来源|
 |---|---:|---|
-| 实际 trial input | `[577,224]` | 原函数实际传入的数组 |
-| 全 stage residuals | `[576,224]` | 原返回的 `residuals`，直接复制原字节 |
-| far residual | `[1,112]` | 原返回的 `end`，直接复制原字节 |
-| cut residual | `[1,112]` | 原函数未保留 cut 数组；返回后只读重写同一 `states[0][j]-target[j]` 减法，明确标记此范围 |
+|实际 trial input|`[577,224]`|原函数实际传入的数组|
+|全 stage residuals|`[576,224]`|原返回的 `residuals`，直接复制原字节|
+|far residual|`[1,112]`|原返回的 `end`，直接复制原字节|
+|cut residual|`[1,112]`|原函数未保留 cut 数组；返回后只读重写同一 `states[0][j]-target[j]` 减法，明确标记此范围|
 
 完整 `norm/minA/minD` 按原返回值及 f64 bits 保留。no-J 路径的 `minA/minD` 原为 Infinity 占位符，不能称其为实测 guard 裕量。
 
@@ -113,11 +113,11 @@ core-instrumentation.json
 
 已完成的纯文本验证将原 frozen engine 两处既有 source replacement 应用在原 core 文本上；重建 runtime core SHA 为 `f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f`，与 actual57 保存的原 runtime core 相同。再对新插入做精确往返：
 
-| 范围 | SHA256 |
+|范围|SHA256|
 |---|---|
-| 原十 trial 正文（新入口逐字保持） | `603924d1d9c038596d41850b28bb80a9e70d69ccc882af518bfba4bb83444f99` |
-| 去观察后的原 evaluate | `9725a6c9af466913eb2ef25d7ba094b9d04937d7921295a7cc79b99ba51ad0e9` |
-| 实际待编译的 observed evaluate | `cff3bf72887e95ead5623a60c4d04875ed7787cb5ec200dad6cf542fe5371606` |
+|原十 trial 正文（新入口逐字保持）|`603924d1d9c038596d41850b28bb80a9e70d69ccc882af518bfba4bb83444f99`|
+|去观察后的原 evaluate|`9725a6c9af466913eb2ef25d7ba094b9d04937d7921295a7cc79b99ba51ad0e9`|
+|实际待编译的 observed evaluate|`cff3bf72887e95ead5623a60c4d04875ed7787cb5ec200dad6cf542fe5371606`|
 
 这些检查只操作源字符串和语法。没有导入原数学模块、运行 constructor/native/RHS/J/ODE/solver、读新方向数据计算范数或生成候选。
 

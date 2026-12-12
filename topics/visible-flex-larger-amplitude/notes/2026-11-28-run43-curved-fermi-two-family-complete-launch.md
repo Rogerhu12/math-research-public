@@ -27,17 +27,17 @@ $g_{ss}(L)=(1-d_b\kappa_\varphi(s))^2$，目标为$(1-d_b\kappa_0(s))^2$。钳�
 
 21个科学输入、19个既有科学/控制父件的精确路径和全SHA见[完整请求](../computations/run43-curved-fermi-phase-request.json)与[完整交付](../computations/run43-complete-curved-fermi-source-and-launch-delivery.json)。全部新件如下；最后两个元数据互相不递归嵌入自己的哈希。
 
-| 文件 | 字节 | SHA256 | Git blob |
+|文件|字节|SHA256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261128/bent_curved_fermi_phase.py | 16130 | `2635ab9b36002b353e1f0aaf5c5936452aed5bcfa75a150fc06a495c41d2dfc1` | `bb8c676562bb3afca63d61fc9a16875228d2c7d3` |
-| scripts/resume_20261128/bent_curved_hard_end_fields.py | 15892 | `28493b189b67a12393a8aa0c1cd1fa67a1c6f6e8a298a531766395a74766f94b` | `ae676490bc188e5b7f9307ef2d8efcb5b508c525` |
-| scripts/resume_20261128/bent_curved_fermi_shoot.py | 20349 | `a7c83d0e426ebb9e74f02afc110790bdd59bad68ab2ffb9bbc4d23f44a12870a` | `18f9fc8529caa96acbacb90214fd1f7aae88a6ee` |
-| scripts/resume_20261128/bent_curved_fermi_reconstruct.py | 5369 | `7b02529d61b0dade2eae09704384d15fb115de293290700cf52ee813d30e07a9` | `da5b63356e49eefe5ed2510b39f3751efe9a5eb7` |
-| computations/bent-curved-fermi-phase-design-v1.json | 8065 | `ab92d14cc2a0c7991092b139053a13c728496e9a4501b1506b380b45966611dd` | `e237691ee9ee9dfb9ee67bae0c38456a61820a44` |
-| scripts/resume_20261128/observe_bent_curved_fermi_search.py | 17205 | `72838930500b11881e35748120073152e7109972a2643afe2f3459944166263c` | `277b9f77d4c7661eb7e7cd0a6421289fd65f821f` |
-| .github/workflows/visible-larger-run43-curved-fermi-phase.yml | 4663 | `a74e8d037bdf76b236acd62ff21bac4341b5aaab76013dbf19f2829736c3b962` | `0dd187843b753b5b51c697e57af0e32d1f3402f6` |
-| computations/run43-curved-fermi-phase-request.json | 26058 | `24fcf4fc813c095918bb4f08b92b1a8948ee6be549b04758f3e45ab5d0693c07` | `88afb87793b72259893257c46c1e6fc68375bcbc` |
-| computations/run43-complete-curved-fermi-source-and-launch-delivery.json | 25990 | `69711ee1b2f53d682b39b10de1b9ca1a01694d48a3fb3ab6808946d2bfbe9e89` | `76d8b8ec677a67a220edab700c0fcd59a49bccd4` |
+|scripts/resume_20261128/bent_curved_fermi_phase.py|16130|`2635ab9b36002b353e1f0aaf5c5936452aed5bcfa75a150fc06a495c41d2dfc1`|`bb8c676562bb3afca63d61fc9a16875228d2c7d3`|
+|scripts/resume_20261128/bent_curved_hard_end_fields.py|15892|`28493b189b67a12393a8aa0c1cd1fa67a1c6f6e8a298a531766395a74766f94b`|`ae676490bc188e5b7f9307ef2d8efcb5b508c525`|
+|scripts/resume_20261128/bent_curved_fermi_shoot.py|20349|`a7c83d0e426ebb9e74f02afc110790bdd59bad68ab2ffb9bbc4d23f44a12870a`|`18f9fc8529caa96acbacb90214fd1f7aae88a6ee`|
+|scripts/resume_20261128/bent_curved_fermi_reconstruct.py|5369|`7b02529d61b0dade2eae09704384d15fb115de293290700cf52ee813d30e07a9`|`da5b63356e49eefe5ed2510b39f3751efe9a5eb7`|
+|computations/bent-curved-fermi-phase-design-v1.json|8065|`ab92d14cc2a0c7991092b139053a13c728496e9a4501b1506b380b45966611dd`|`e237691ee9ee9dfb9ee67bae0c38456a61820a44`|
+|scripts/resume_20261128/observe_bent_curved_fermi_search.py|17205|`72838930500b11881e35748120073152e7109972a2643afe2f3459944166263c`|`277b9f77d4c7661eb7e7cd0a6421289fd65f821f`|
+|.github/workflows/visible-larger-run43-curved-fermi-phase.yml|4663|`a74e8d037bdf76b236acd62ff21bac4341b5aaab76013dbf19f2829736c3b962`|`0dd187843b753b5b51c697e57af0e32d1f3402f6`|
+|computations/run43-curved-fermi-phase-request.json|26058|`24fcf4fc813c095918bb4f08b92b1a8948ee6be549b04758f3e45ab5d0693c07`|`88afb87793b72259893257c46c1e6fc68375bcbc`|
+|computations/run43-complete-curved-fermi-source-and-launch-delivery.json|25990|`69711ee1b2f53d682b39b10de1b9ca1a01694d48a3fb3ab6808946d2bfbe9e89`|`76d8b8ec677a67a220edab700c0fcd59a49bccd4`|
 
 公开Actions固定Python3.12.14、NumPy2.3.5、SciPy1.17.0、JAX/JAXlib0.7.1、CPU float64、每数值库单线程；原360分钟平台job预算，不加入额外截止。trigger SHA上的科学输入保持不可变，发布分支另做普通pull/rebase；2700秒真实pull后检查根与本题README，仅读差异并立刻执行。NFF立即拉取整合再推，禁止force。每个真实阶段与两个终端索引均原文小件发布；可重算完整raw按根§15只留runner并给全身份。未运行的actual字段明确为null。
 

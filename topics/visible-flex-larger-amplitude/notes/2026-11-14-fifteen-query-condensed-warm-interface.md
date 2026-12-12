@@ -8,11 +8,11 @@ The three new files add exactly that query's full2048-angle block. This is a new
 
 ## Frozen files
 
-| Independent file | Bytes | SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_fifteen_query_domain_operator.py` | `28770` | `c6581f0b8fdef4c3bc48d364c6845cff9a4244b043a4d14c772ef6fd3b2503e8` |
-| `geometry_20261114_fifteen_query_condensed_warm.py` | `39048` | `f1310edc94fb3a9c9f95b5dad98e7073c1879997b9a9bdf06c5028e91f83351e` |
-| `geometry_20261114_fifteen_query_condensed_response.py` | `2610` | `3328eb649daab9b7e2da831e0fd6fa864f10f4dd6c98c51adff0ddfbe0424487` |
+|Independent file|Bytes|SHA256|
+|---|---:|---|
+|`geometry_20261114_fifteen_query_domain_operator.py`|`28770`|`c6581f0b8fdef4c3bc48d364c6845cff9a4244b043a4d14c772ef6fd3b2503e8`|
+|`geometry_20261114_fifteen_query_condensed_warm.py`|`39048`|`f1310edc94fb3a9c9f95b5dad98e7073c1879997b9a9bdf06c5028e91f83351e`|
+|`geometry_20261114_fifteen_query_condensed_response.py`|`2610`|`3328eb649daab9b7e2da831e0fd6fa864f10f4dd6c98c51adff0ddfbe0424487`|
 
 The original fourteen-query files remain frozen. The new domain locks its immediate implementation origin to the actual14 domain SHA `049ab10d130c94d5b1849a2af3b0e3f4848819bb9b7af68230488c25ba778464`. The new warm imports the actual14 producer, SHA `331b59edadfa1fb7d5f8c64e6f0119c63a62f5e2a3df999549ef7effd932aac8`, and preserves its entire frozen dependency ledger and parent subtree.
 
@@ -26,10 +26,10 @@ The new schema is:
 
 Its first parent must have the actual14 schema and the following exact pair:
 
-| Original parent49 item | SHA256 |
-| --- | --- |
-| `fourteen-condensed-warm/warm-001.json.gz` | `c0d9c6d59e16ef1482f8ee60f9681d8db089b21d68e249adf1830df03be6612b` |
-| Original `fourteen-condensed-warm/driver-status.json` | `e22fd03b8c24adbd0eeeaf0b084d18944d17e4cd1f4115075cb63d9e9a41aad7` |
+|Original parent49 item|SHA256|
+|---|---|
+|`fourteen-condensed-warm/warm-001.json.gz`|`c0d9c6d59e16ef1482f8ee60f9681d8db089b21d68e249adf1830df03be6612b`|
+|Original `fourteen-condensed-warm/driver-status.json`|`e22fd03b8c24adbd0eeeaf0b084d18944d17e4cd1f4115075cb63d9e9a41aad7`|
 
 The public parent directory is `notes/public-actions-43631235905-1-condensedqp/fourteen-condensed-warm/`. A transport may provide the status as plain JSON or gzip; restore the original status bytes and verify the original SHA above. Do not parse and reserialize the status to manufacture a different identity. The compressed warm is verified as the original gzip file.
 
@@ -51,17 +51,17 @@ The midpoint fraction is `0.5`, with the base values directly from `state.middle
 
 The resulting layout is:
 
-| Quantity | New declared layout |
-| --- | --- |
-| Typed queries | 11 left-RMS + 4 original midpoints = 15 |
-| Angular points per query | all2048 original physical-phi points |
-| Complete inequality rows | 30720 |
-| Unique endpoint-capture cells | 11 |
-| Required physical endpoint nodes | 469 through483, 15 nodes |
-| Complete B support | 15 physical blocks of338 + all3 global controls = 5073 |
-| Full unknown coordinates | unchanged236036 |
-| C correction support | unchanged nodes471 through482 + all3 controls = 4059 |
-| Complete B nodes outside C support | 469,470,483 |
+|Quantity|New declared layout|
+|---|---|
+|Typed queries|11 left-RMS + 4 original midpoints = 15|
+|Angular points per query|all2048 original physical-phi points|
+|Complete inequality rows|30720|
+|Unique endpoint-capture cells|11|
+|Required physical endpoint nodes|469 through483, 15 nodes|
+|Complete B support|15 physical blocks of338 + all3 global controls = 5073|
+|Full unknown coordinates|unchanged236036|
+|C correction support|unchanged nodes471 through482 + all3 controls = 4059|
+|Complete B nodes outside C support|469,470,483|
 
 Endpoint factors are captured from the same unique original complete A construction. The generic captured operator compiles eleven left-RMS blocks, and the existing direct midpoint chain adds the four original midpoint blocks. Query metadata, source hashes, `query_index`, row slices, factor identities, export manifests, and actual-trial readouts all use the new typed order. The implementation does not globally mutate a parent operator's query constants.
 

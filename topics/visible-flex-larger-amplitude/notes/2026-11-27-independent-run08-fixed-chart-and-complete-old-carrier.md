@@ -12,17 +12,17 @@
 
 本段列示第一卷身份时应以完整实际卷核对；producer 不使用手写说明替代完整真实返回。它在运行时按真实 GITHUB_RUN_ID/ATTEMPT 定位本卷、核整文件和唯一实际 preparation/warm 记录。以下表中所有文件身份均由已经返回的实际记录得到。
 
-| 输入 | 当前完整 SHA256 |
+|输入|当前完整 SHA256|
 |---|---|
-| warm bundle | `4c34e0889a40e67a3a0a38abce030bb0358f74333fc1d8c95f669d5beefd9a0f` |
-| symbolic node report | `d7cac2c479defda89980c916f967353f5d1ac27f1c85cb93b37268972a4876d3` |
-| scalar gzip | `87bd2a4668638dbd49ec4523b33941c554b06471d1cf0ba522d3ea2a9a36ddb5` |
-| preparation report | `4a3357f5daf16a08c267353d6c9064994c4de36b7d65e742ffde24f7ac8c8e10` |
-| reference bundle | `eeb55084744c60a5ed2e2bbb4343b01c73028a6ab61b1216142e4b3bf57dd6b4` |
-| current observation carrier | `56b143f1ac7031b5cbeb12d02240fca28a67a57eba9938d5f134e4a1e7094d44` |
-| current full reference model | `492456a67601cac752dc8e5cb79c14eaccc7339b2d3206f0d570bb60b02c5c5e` |
-| current full mesh array | `eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262` |
-| current full chart array | `7c4c9b736c0c8081e9f00a131db5fb63af224aa64fb476c07c78c09b5288bb48` |
+|warm bundle|`4c34e0889a40e67a3a0a38abce030bb0358f74333fc1d8c95f669d5beefd9a0f`|
+|symbolic node report|`d7cac2c479defda89980c916f967353f5d1ac27f1c85cb93b37268972a4876d3`|
+|scalar gzip|`87bd2a4668638dbd49ec4523b33941c554b06471d1cf0ba522d3ea2a9a36ddb5`|
+|preparation report|`4a3357f5daf16a08c267353d6c9064994c4de36b7d65e742ffde24f7ac8c8e10`|
+|reference bundle|`eeb55084744c60a5ed2e2bbb4343b01c73028a6ab61b1216142e4b3bf57dd6b4`|
+|current observation carrier|`56b143f1ac7031b5cbeb12d02240fca28a67a57eba9938d5f134e4a1e7094d44`|
+|current full reference model|`492456a67601cac752dc8e5cb79c14eaccc7339b2d3206f0d570bb60b02c5c5e`|
+|current full mesh array|`eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262`|
+|current full chart array|`7c4c9b736c0c8081e9f00a131db5fb63af224aa64fb476c07c78c09b5288bb48`|
 
 旧完整 chart 为
 `90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e`。
@@ -153,12 +153,12 @@ $$
 
 成功输出恰包括以下完整文件；失败也先保存真实 report：
 
-| 文件 | 用途 |
+|文件|用途|
 |---|---|
-| `report.json` | 全来源、全部当前 warm 成员、实际历史重建与新目标声明 |
-| `run05-observations-restored.npz` | 经 whole dc5/227202 核定的全部旧 carrier |
-| `independent-fixed-target-definition.json` | 完整 160 词、全部参数/923节点/model/reference 定义 |
-| `material-envelope-carrier-binding.json` | 独立新目标与旧、新载体、真实当前六文件的完整绑定 |
+|`report.json`|全来源、全部当前 warm 成员、实际历史重建与新目标声明|
+|`run05-observations-restored.npz`|经 whole dc5/227202 核定的全部旧 carrier|
+|`independent-fixed-target-definition.json`|完整 160 词、全部参数/923节点/model/reference 定义|
+|`material-envelope-carrier-binding.json`|独立新目标与旧、新载体、真实当前六文件的完整绑定|
 
 binding schema 为
 `material-envelope-independent-fixed-chart-binding-v1`。
@@ -283,12 +283,12 @@ source 的科学入口强制 public Actions。纯 validator 不 import NumPy/Tor
 
 它核完整父 6cc source，应用全部精确行段，核完整新 SHA/bytes 与原数学片段；可用 `--verify-existing` 核已存在完整 source。再生器包含 AST/compile 检查，但本次环境不可用，没有运行 Python，也没有本地 scientific import 或 fixture。已经实际完成的是 functions JS 中完整文本重组/全 SHA 及下表逐字检查。
 
-| 原体 | 字节 | SHA256 |
+|原体|字节|SHA256|
 |---|---:|---|
-| `exact_node_definitions` | 1220 | `f07d88dad55057c01e6bde1db4552299c3ec9f23e6a6ff8ac4417947b404c004` |
-| 完整 `counted_tail_class` | 3159 | `9d160a25523b17f46fea1a4096ca43572eca5dfa0c1b396c93f4979b8a502dae` |
-| member comparison/array records | 367 | `5a1ef1b963e3d8f46369d35ba2787bb28c03edfb0cf94a8ca2a3b2df89cf862d` |
-| 原 deep/2397/radius/plan/7377/save/whole-SHA/array comparison | 5563 | `59474b1661e43b596090af8eec1a3a7d17c1490cf3f54ad9fc0249e70bd72e04` |
+|`exact_node_definitions`|1220|`f07d88dad55057c01e6bde1db4552299c3ec9f23e6a6ff8ac4417947b404c004`|
+|完整 `counted_tail_class`|3159|`9d160a25523b17f46fea1a4096ca43572eca5dfa0c1b396c93f4979b8a502dae`|
+|member comparison/array records|367|`5a1ef1b963e3d8f46369d35ba2787bb28c03edfb0cf94a8ca2a3b2df89cf862d`|
+|原 deep/2397/radius/plan/7377/save/whole-SHA/array comparison|5563|`59474b1661e43b596090af8eec1a3a7d17c1490cf3f54ad9fc0249e70bd72e04`|
 
 这些完整片段与 6cc 逐字相同；geometry 又独立比较原 execute 对应完整区段，并核新的输入 guard/target 范围。solver 独立核全部 160 词和 target/validator 的实际字段闭包。各自指定范围未见阻断；这些文字审查没有被写成 AST、科学执行、完整重建成功或连续数学证书。
 

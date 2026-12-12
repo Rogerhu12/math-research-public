@@ -12,19 +12,19 @@ closed-surface acceptance.
 
 ## 1. Actual run, parent and complete saved field
 
-| Identity | Actual value |
-| --- | --- |
-| Public run | `43612331803` |
-| Job | `132499878558`, `Mainline observedseven` |
-| Source commit | `f4896bba5fe43c784d2af965b36336b8f9256d87` |
-| Artifact | `14120947020`, `visible-mainline-observedseven-43612331803-1` |
-| Downloaded ZIP | 143,428,136 bytes |
-| ZIP SHA256 | `8c3af8d48968ce71b78c9e10b888e0d6b8541efec85e7c3143dd00e9750f9040` |
-| Actual parent warm SHA256 | `f73dfc81b6247363e449be16f142e552f857ec38846f8bff0954f0ca76b55422` |
-| New warm | `observed-seven-warm/warm-001.json.gz`, 4,720,565 bytes |
-| New warm SHA256 | `f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9` |
-| Warm elapsed time | `300.155727277` seconds |
-| New response elapsed time | `21.317609444000027` seconds |
+|Identity|Actual value|
+|---|---|
+|Public run|`43612331803`|
+|Job|`132499878558`, `Mainline observedseven`|
+|Source commit|`f4896bba5fe43c784d2af965b36336b8f9256d87`|
+|Artifact|`14120947020`, `visible-mainline-observedseven-43612331803-1`|
+|Downloaded ZIP|143,428,136 bytes|
+|ZIP SHA256|`8c3af8d48968ce71b78c9e10b888e0d6b8541efec85e7c3143dd00e9750f9040`|
+|Actual parent warm SHA256|`f73dfc81b6247363e449be16f142e552f857ec38846f8bff0954f0ca76b55422`|
+|New warm|`observed-seven-warm/warm-001.json.gz`, 4,720,565 bytes|
+|New warm SHA256|`f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9`|
+|Warm elapsed time|`300.155727277` seconds|
+|New response elapsed time|`21.317609444000027` seconds|
 
 The original699-node M112/N2048 field, complete scalar formula, full
 constant core and three global controls remain present. The initial
@@ -84,17 +84,17 @@ The same-model feasible-segment minimization selected parameter1, the
 repaired projected endpoint, with no further radial reduction. Its
 complete actual diagnostics are:
 
-| Quantity | Saved value |
-| --- | ---: |
-| Actual residual-merit directional derivative | `-0.7367477675476218` |
-| Squared weighted Jacobian action | `0.24298801278689602` |
-| Damping penalty | `0.3085849384076668` |
-| Scaled-direction norm | `0.002057423036936556` |
-| Complete damped-model decrease | `0.4609612919503404` |
-| Complete unpreconditioned model-gradient norm | `275926.2754364636` |
-| Zero-dual one-point posterior E | `522190.05127736065` |
-| Feasible original-ray backup factor | `5.289810377353646e-5` |
-| Backup damped-model decrease | `5.700468967419643e-5` |
+|Quantity|Saved value|
+|---|---:|
+|Actual residual-merit directional derivative|`-0.7367477675476218`|
+|Squared weighted Jacobian action|`0.24298801278689602`|
+|Damping penalty|`0.3085849384076668`|
+|Scaled-direction norm|`0.002057423036936556`|
+|Complete damped-model decrease|`0.4609612919503404`|
+|Complete unpreconditioned model-gradient norm|`275926.2754364636`|
+|Zero-dual one-point posterior E|`522190.05127736065`|
+|Feasible original-ray backup factor|`5.289810377353646e-5`|
+|Backup damped-model decrease|`5.700468967419643e-5`|
 
 The final direction is a measured descent direction with all selected
 linear inequalities checked. It is not claimed to minimize the complete
@@ -108,15 +108,15 @@ All seven tested trial steps kept the original699 nodal RHS evaluations
 finite and the original4096-angle material-density guard positive. The
 observed original midpoint failures were:
 
-| Alpha | Bad original midpoint indices | Selected left RMS angle grids |
-| --- | --- | --- |
-| `1` | `471,472,473,474,478,482` | Several have negative angles |
-| `1/2` | `472,473,475,477` | Query475 has negative angles |
-| `1/4` | `473,477` | All seven complete grids positive |
-| `1/8` | `473,477` | All seven complete grids positive |
-| `1/16` | `473` | All seven complete grids positive |
-| `1/32` | `473` | All seven complete grids positive |
-| `1/64` | None; accepted | All seven complete grids positive |
+|Alpha|Bad original midpoint indices|Selected left RMS angle grids|
+|---|---|---|
+|`1`|`471,472,473,474,478,482`|Several have negative angles|
+|`1/2`|`472,473,475,477`|Query475 has negative angles|
+|`1/4`|`473,477`|All seven complete grids positive|
+|`1/8`|`473,477`|All seven complete grids positive|
+|`1/16`|`473`|All seven complete grids positive|
+|`1/32`|`473`|All seven complete grids positive|
+|`1/64`|None; accepted|All seven complete grids positive|
 
 The original full RMS-query checks were not evaluated on the invalid
 midpoint trials. Their absence there is not a pass. At the accepted
@@ -151,12 +151,12 @@ finite.
 The midpoint473 angular minima also moved substantially across the
 actually tried larger steps:
 
-| Alpha | Midpoint473 minimum beta squared | Worst angular index | Negative angles |
-| --- | ---: | ---: | ---: |
-| `1/4` | `-0.10123362312108797` | 119 | 4 |
-| `1/8` | `-0.05004932141437579` | 87 | 4 |
-| `1/16` | `-0.12365501473231966` | 959 | 12 |
-| `1/32` | `-0.16152881678990738` | 22 | 10 |
+|Alpha|Midpoint473 minimum beta squared|Worst angular index|Negative angles|
+|---|---:|---:|---:|
+|`1/4`|`-0.10123362312108797`|119|4|
+|`1/8`|`-0.05004932141437579`|87|4|
+|`1/16`|`-0.12365501473231966`|959|12|
+|`1/32`|`-0.16152881678990738`|22|10|
 
 These are original nonlinear trial readouts, not derivatives or a
 monotonicity assertion. A single worst angle cannot stand for the whole
@@ -201,16 +201,16 @@ than replaced by JSON nulls.
 
 Within this model's fixed weights, the actual accepted trial gave:
 
-| Quantity | Saved value |
-| --- | ---: |
-| Accepted alpha | `0.015625` |
-| Merit before | `44.382936021255084` |
-| Merit after | `44.37120458393527` |
-| Actual reduction | `0.011731437319816962` |
-| Predicted unregularized merit reduction | `0.01148202224527694` |
-| Actual/predicted ratio | `1.0217222253373195` |
-| Complete physical collocation maximum | `0.007110441077777405` |
-| Complete affine boundary maximum | `8.857150198345718e-8` |
+|Quantity|Saved value|
+|---|---:|
+|Accepted alpha|`0.015625`|
+|Merit before|`44.382936021255084`|
+|Merit after|`44.37120458393527`|
+|Actual reduction|`0.011731437319816962`|
+|Predicted unregularized merit reduction|`0.01148202224527694`|
+|Actual/predicted ratio|`1.0217222253373195`|
+|Complete physical collocation maximum|`0.007110441077777405`|
+|Complete affine boundary maximum|`8.857150198345718e-8`|
 
 The three independently evaluated real directional slopes were
 `-0.736748020742084`, `-0.7367476761999114` and
@@ -260,14 +260,14 @@ same accepted warm; neither possibility changes what request29 proved.
 
 All paths below are inside the downloaded/publication artifact root.
 
-| File | SHA256 |
-| --- | --- |
-| `observed-seven-warm/model-000.json` | `ab89602db6a1d3447a83e21c323043f036c7fe3d78843391860e324cafe99615` |
-| `observed-seven-warm/driver-status.json` | `a24ebbe3d39d64d7676754c67fc56589652bf6fcd31c93c7eca97e1641bebde4` |
-| `observed-seven-warm/optimization-intent.json` | `58eb3f8c8b3f5e2ccc628e7a87ea9472fb920907d88b2bb04dff1d2126c91319` |
-| `observed-seven-warm/direction-00.json.gz` | `3913e67e55d5f36801014b05a8e785cb5789a85720422bab7ee2128ff0d7810f` |
-| `observed-seven-warm/domain-operator/manifest.json` | `00c1439c9b6e176a3cb26c56a53dbb0c65edc4ac40e651d3f07b3377a0732668` |
-| `physical-response/response-check.json` | `ef469778d11d21bb5b4babe2aacb07ebfd11d0f72697ba5780c98c054239197e` |
+|File|SHA256|
+|---|---|
+|`observed-seven-warm/model-000.json`|`ab89602db6a1d3447a83e21c323043f036c7fe3d78843391860e324cafe99615`|
+|`observed-seven-warm/driver-status.json`|`a24ebbe3d39d64d7676754c67fc56589652bf6fcd31c93c7eca97e1641bebde4`|
+|`observed-seven-warm/optimization-intent.json`|`58eb3f8c8b3f5e2ccc628e7a87ea9472fb920907d88b2bb04dff1d2126c91319`|
+|`observed-seven-warm/direction-00.json.gz`|`3913e67e55d5f36801014b05a8e785cb5789a85720422bab7ee2128ff0d7810f`|
+|`observed-seven-warm/domain-operator/manifest.json`|`00c1439c9b6e176a3cb26c56a53dbb0c65edc4ac40e651d3f07b3377a0732668`|
+|`physical-response/response-check.json`|`ef469778d11d21bb5b4babe2aacb07ebfd11d0f72697ba5780c98c054239197e`|
 
 The complete output, original failures and accepted optimization warm
 are all retained. No failed trial is converted into a success record,

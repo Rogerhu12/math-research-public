@@ -25,16 +25,16 @@ The three entries in $(S,\Theta)$ are $a^2+m^2$, $rm$, $r^2$. Thus the two quant
 
 [The tracked executable](../../../.github/workflows/larger-6b811939-folded-disk-double-retiming.yml) restores the complete physical geometry and its predecessor's 9603-byte transverse-clock source. Its new 7680-byte program reads the two different 949-byte and 1359-byte predecessor coefficient archives from run 48775442193, verifying their SHA-256 checksums. Run 48777071463 changed the physical shape, a scalar common arrival coordinate and 28 radial/angular redistribution controls. The positive radial speed is linearly interpolated per cell and its cumulative trapezoid is inverted quadratically. Longitude integration is repeated on the retimed latitude. The independent evaluation inverts both coordinates, evaluates the underlying original physical formula at the returned arguments, then differentiates those positions. Finite-grid errors in that calculation appear in all three rows.
 
-| Word and job | Actual iterations at the two weights | Final two formal fine defects | Final Cartesian fine three-row defects | Final sampled curvature; ordered ratio at $.985$ |
-| --- | --- | --- | --- | --- |
-| balanced, 149955581174 | 33 and 45 | $.61254,\ .59477$ | $.64191,\ .56841,\ .56974$ | $12.851,\ 12.946$ |
-| curvature, 149955581734 | 55 and 30 | $.90848,\ .80447$ | $1.35620,\ 3.23113,\ 6.50560$ | $13.571,\ 9.782$ |
+|Word and job|Actual iterations at the two weights|Final two formal fine defects|Final Cartesian fine three-row defects|Final sampled curvature; ordered ratio at $.985$|
+|---|---|---|---|---|
+|balanced, 149955581174|33 and 45|$.61254,\ .59477$|$.64191,\ .56841,\ .56974$|$12.851,\ 12.946$|
+|curvature, 149955581734|55 and 30|$.90848,\ .80447$|$1.35620,\ 3.23113,\ 6.50560$|$13.571,\ 9.782$|
 
 Relative objective convergence stopped the first balanced and second curvature stages; their companion stages reached their respective budgets. The first-stage maximum Cartesian defects were $.89747$ and $4.63255$. Final arrival-coordinate variations were below $1.78\cdot10^{-15}$ on the audit grids. Final coordinate extents were $4.71291$ and $4.26291$, with multipliers in $[.80246,1.29923]$ and $[.71736,1.72366]$. These genuine coordinate changes reduce the first word's earlier meridional error, while its final sampled curvature and ordered ratio are both far beyond the geometric target. Neither word supplies a closed solution.
 
-| Job | Output | Bytes | SHA-256 |
-| --- | --- | ---: | --- |
-| 149955581174 | retimed.json | 2685 | 8465e8c9993ca99c4a4088561cb7e5cd26bae57e70e591d9c3acabf6bbf232d3 |
-| 149955581174 | retimed.npz | 1175 | fa796e33259fd7c58b63dfa86080bb35a56aaeeca52191cf5acf4d0f3511a529 |
-| 149955581734 | retimed.json | 2689 | 1443903193c0f23154226705062830b129d1f1406a180df2c193a1c148e7912a |
-| 149955581734 | retimed.npz | 1572 | d2aef9c808066340d49029fe9b87254ff81f4a7882b97ccda883d38b4eb8bc5d |
+|Job|Output|Bytes|SHA-256|
+|---|---|---:|---|
+|149955581174|retimed.json|2685|8465e8c9993ca99c4a4088561cb7e5cd26bae57e70e591d9c3acabf6bbf232d3|
+|149955581174|retimed.npz|1175|fa796e33259fd7c58b63dfa86080bb35a56aaeeca52191cf5acf4d0f3511a529|
+|149955581734|retimed.json|2689|1443903193c0f23154226705062830b129d1f1406a180df2c193a1c148e7912a|
+|149955581734|retimed.npz|1572|d2aef9c808066340d49029fe9b87254ff81f4a7882b97ccda883d38b4eb8bc5d|

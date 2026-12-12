@@ -6,9 +6,9 @@
 
 |新文件|bytes|SHA-256|
 |---|---:|---|
-| `computations/geometry_20261116_current_C_frozen450_mesh_owned_launch.py` | 33598 | `4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868` |
-| `computations/root_20261116_current_C_frozen450_mesh_necessary_readout.py` | 25196 | `3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c` |
-| `results/R431-same-clock-frozen450-mesh-owned-execution-and-necessary-readback.md` | 12813 | `61f6a1a499c248e317c316e81988faf5d543f18197adaa7cd53113d9bf36149a` |
+|`computations/geometry_20261116_current_C_frozen450_mesh_owned_launch.py`|33598|`4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868`|
+|`computations/root_20261116_current_C_frozen450_mesh_necessary_readout.py`|25196|`3949b61a4d7c5d96b5751f33ca1fd20288a176b73a9df97dd087ae828e65428c`|
+|`results/R431-same-clock-frozen450-mesh-owned-execution-and-necessary-readback.md`|12813|`61f6a1a499c248e317c316e81988faf5d543f18197adaa7cd53113d9bf36149a`|
 
 本接口自身的完整 bytes／SHA／Git blob 在交付 manifest；不把含自身身份的表递归写入本文。
 
@@ -22,14 +22,14 @@
 
 |旧源 basename|真实作用|固定 SHA-256|
 |---|---|---|
-| `geometry_20261115_continuous_ten_frozen450_mesh_refinement.py` | 原科学 child／原 adapter schema | `70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928` |
-| `geometry_20261115_continuous_ten_full453_frozen450_launch.py` | 原同 job 起点及 deadline／输入 receipts | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` |
-| `geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` | 原两阶段实际 producer，R427 runtime 的来源 | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` |
-| `geometry_20261115_continuous_ten_frozen450_checkpoint.py` | 原 R400 manifest／真实接受身份 | `43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae` |
-| `geometry_20261115_current_C_ten450_postsolve_geometry.py` | 仅标准库生命周期、receipt、进程观察函数 | `84d0450f2f362138045c222f5a47162e030fd0be8b6c7a99c5d66c0e41da425a` |
-| `geometry_20261115_current_C_pruefer_positive_tail_client.py` | 原 R427 实际 native client argv | `acb8b67b8e44dbfae9b0d166bfc75910f2c48a6aca238571db44d20520a0a1f9` |
-| `root_20261115_continuous_ten_two_phase_necessary_readout.py` | 原纯字段 phase／FD／checkpoint／native 选择函数 | `622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72` |
-| `root_20261115_current_C_pruefer_positive_full453_necessary_readout.py` | 原 metadata document／stream／log／identity 函数 | `34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9` |
+|`geometry_20261115_continuous_ten_frozen450_mesh_refinement.py`|原科学 child／原 adapter schema|`70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928`|
+|`geometry_20261115_continuous_ten_full453_frozen450_launch.py`|原同 job 起点及 deadline／输入 receipts|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|
+|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|原两阶段实际 producer，R427 runtime 的来源|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|
+|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|原 R400 manifest／真实接受身份|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`|
+|`geometry_20261115_current_C_ten450_postsolve_geometry.py`|仅标准库生命周期、receipt、进程观察函数|`84d0450f2f362138045c222f5a47162e030fd0be8b6c7a99c5d66c0e41da425a`|
+|`geometry_20261115_current_C_pruefer_positive_tail_client.py`|原 R427 实际 native client argv|`acb8b67b8e44dbfae9b0d166bfc75910f2c48a6aca238571db44d20520a0a1f9`|
+|`root_20261115_continuous_ten_two_phase_necessary_readout.py`|原纯字段 phase／FD／checkpoint／native 选择函数|`622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72`|
+|`root_20261115_current_C_pruefer_positive_full453_necessary_readout.py`|原 metadata document／stream／log／identity 函数|`34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9`|
 
 launcher 直接 `PINS` 为前六件；reader 直接 `PINS` 为新 launcher、70a570、84d045、622f4f、34b49f。两件新源的直接并集是八旧加二新，不能称此十件已经替代原 193 全部源码。原 R427 继续调用实际 193 `runtime()` 并加入原 driver 和自身 source，再合并实际 current-target owner closure；所有旧 scientific pin 逐值保留。未来运行入口必须保原完整 computations、恢复 source-topic、原 accepted96 与 current native config 等真实输入。本文没有为未选请求捏造总 pin 数。
 
@@ -48,21 +48,21 @@ python -u "$COMPUTATIONS/geometry_20261116_current_C_frozen450_mesh_owned_launch
 
 |字段|类型和来源|
 |---|---|
-| `schema` | `current-C-continuous-ten-frozen450-mesh-owned-launch-v1-input-v1` |
-| `namespace` | 本次真实 `RUNNER_TEMP` 内的原 request-owned 目录 |
-| `origin_launch_directory` | 原 193 launcher 的真实输出目录，内含其 `result.json` |
-| `parent_launch_directory` | 首次等于 origin；后续可以是本同一冻结 launcher 实际接受返回的目录 |
-| `job_deadline`、`job_deadline_sha256` | 原 193 launcher 已消费的那一份实际 deadline 文件及完整 SHA |
-| `computations` | 当前固定 checkout 的完整 computations |
-| `accepted`、`accepted_sha256` | 原 193 实际 consumed accepted96 输入，不是新 field 的接受凭证 |
-| `tail_config`、`tail_config_sha256` | 原 193 实际 current-native config 原件 |
-| `tail_source_root` | 原 193 argv 中真实 `--tail-source-root` 恢复目录 |
-| `out` | namespace 内独占 fresh 目录；不得包含输入，须与 origin／parent solve 输出互不包含 |
-| `max_nodes` | 显式整数且至少 2；实际完整 nested seed 超容量时仍按原 R427 资源返回，不删节点 |
-| `resources.mesh_process_budget_seconds` | 本次显式正有限 process cap，不重置总钟 |
-| `resources.child_shutdown_reserve_seconds` | 显式正有限 TERM／KILL／wait 共用关闭窗口 |
-| `resources.minimum_free_bytes_at_start` | 显式正整数 startup 可用空间要求 |
-| `resources.free_bytes_resource_stop` | 显式正整数，严格小于 startup 要求 |
+|`schema`|`current-C-continuous-ten-frozen450-mesh-owned-launch-v1-input-v1`|
+|`namespace`|本次真实 `RUNNER_TEMP` 内的原 request-owned 目录|
+|`origin_launch_directory`|原 193 launcher 的真实输出目录，内含其 `result.json`|
+|`parent_launch_directory`|首次等于 origin；后续可以是本同一冻结 launcher 实际接受返回的目录|
+|`job_deadline`、`job_deadline_sha256`|原 193 launcher 已消费的那一份实际 deadline 文件及完整 SHA|
+|`computations`|当前固定 checkout 的完整 computations|
+|`accepted`、`accepted_sha256`|原 193 实际 consumed accepted96 输入，不是新 field 的接受凭证|
+|`tail_config`、`tail_config_sha256`|原 193 实际 current-native config 原件|
+|`tail_source_root`|原 193 argv 中真实 `--tail-source-root` 恢复目录|
+|`out`|namespace 内独占 fresh 目录；不得包含输入，须与 origin／parent solve 输出互不包含|
+|`max_nodes`|显式整数且至少 2；实际完整 nested seed 超容量时仍按原 R427 资源返回，不删节点|
+|`resources.mesh_process_budget_seconds`|本次显式正有限 process cap，不重置总钟|
+|`resources.child_shutdown_reserve_seconds`|显式正有限 TERM／KILL／wait 共用关闭窗口|
+|`resources.minimum_free_bytes_at_start`|显式正整数 startup 可用空间要求|
+|`resources.free_bytes_resource_stop`|显式正整数，严格小于 startup 要求|
 
 参数词、H、J、residual、当前 merit、旧 field 数组或旧 FD 不在该调用者输入中。源码拒绝靠 caller 新填的十词替换实际 checkpoint；真正要取的词从真实 manifest 读取。
 
@@ -122,15 +122,15 @@ R427 用 shellFalse、新 session 启动；child 环境移除 token 项。stdout
 
 |本次 owned 路径|来源与含义|
 |---|---|
-| `result.json` | 新 launcher 独立 schema；原 source／run／deadline／parent／child／quiet／resource receipts |
-| `actual-mesh-recipe.json` | 本次实际父生成的小 recipe，非预填参数 |
-| `mesh.stdout.log`、`mesh.stderr.log` | 原 child 完整临时文本，必要 reader 只选明确错误范围 |
-| `refined-BVP/adapter-status.json` | 原70a570 status，不改 schema／source 标签 |
-| `refined-BVP/refined450/initial-guess/` | 原 nested seed、mesh plan、preflight 等 |
-| `refined-BVP/refined450/actual-H-response/` | 本次真实 current-H／FD／cut 比较 |
-| `refined-BVP/refined450/full-DN/` | 原450 full-DN；其 `true-tail` 是本次新 native owner 的真实 ledger |
-| `refined-BVP/refined450/accepted-checkpoint/` | 仅原新接受后由原 R400 writer 实际写出 |
-| `banded-work/` | 原线性／数值临时工作目录 |
+|`result.json`|新 launcher 独立 schema；原 source／run／deadline／parent／child／quiet／resource receipts|
+|`actual-mesh-recipe.json`|本次实际父生成的小 recipe，非预填参数|
+|`mesh.stdout.log`、`mesh.stderr.log`|原 child 完整临时文本，必要 reader 只选明确错误范围|
+|`refined-BVP/adapter-status.json`|原70a570 status，不改 schema／source 标签|
+|`refined-BVP/refined450/initial-guess/`|原 nested seed、mesh plan、preflight 等|
+|`refined-BVP/refined450/actual-H-response/`|本次真实 current-H／FD／cut 比较|
+|`refined-BVP/refined450/full-DN/`|原450 full-DN；其 `true-tail` 是本次新 native owner 的真实 ledger|
+|`refined-BVP/refined450/accepted-checkpoint/`|仅原新接受后由原 R400 writer 实际写出|
+|`banded-work/`|原线性／数值临时工作目录|
 
 `actual_adapter_scope` 保存实际科学状态；`current_refined450_accepted` 只有实际原接受、child clean return、静止且无 resource／external stop 才给真。可消费后继还检查 launcher已返回、source、parent、deadline及原writer，不能仅取一个 bool。`completed_driver_return` 不替代原科学 accepted；`complete_necessary_summary_produced` 在 launcher 固定为 false，只有独立 reader 才能完成必要记录。
 
@@ -154,7 +154,7 @@ reader完整读取存在的原 JSON／gzip／native trace／trial／linear child
 |---|---|---|
 |来源／钟／owner|实际source/run、deadline、input/parent/newcheckpoint receipts、quiet、resource、未起阶段|大source closure按完整identity，不重传每项|
 |mesh／seed|原节点计数、容量、原words保留flag、fresh RHS／preflight状态|literal knots和collapsed midpoint全集身份；后者只另返首末记录|
-| FD | 原 `fd_view` 显式逐方向／逐层误差、flags、原key-set含义 | 大扰动原数组按原reader身份范围 |
+|FD|原 `fd_view` 显式逐方向／逐层误差、flags、原key-set含义|大扰动原数组按原reader身份范围|
 |原门|full-DN／RMS／BC／final-J／audit／cut／checkpoint原值若实际存在|未发生阶段不补数据，不由缺字段推出通过|
 |native|每call原norm／converged／audit／history与trial count／error等15列；最后实际call detail；所有失败／未完成call scopes|早期trial细节、大states/J、成功factor全RHS及完整stream正文只身份|
 |错误日志|实际匹配错误行数、首2和末1行的选段与原line identity|整日志不返回；没有匹配错误不代表科学成功|

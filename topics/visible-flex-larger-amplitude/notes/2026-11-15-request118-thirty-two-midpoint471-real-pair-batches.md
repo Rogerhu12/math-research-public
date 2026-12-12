@@ -14,19 +14,19 @@ Actual110 的最终 warm/status 已按规则删除。它们的 SHA 不能恢复�
 
 ## 2. 唯一真实初始父件
 
-| 项目 | 固定实际值 |
+|项目|固定实际值|
 |---|---|
-| 原 run | `43677587785` |
-| 原 source commit | `918fdb11dbb7a424b6149b405e2c7fab3cc0c737` |
-| 原 artifact ID | `14147700690` |
-| artifact 名称 | `visible-followup-condensedqp-43677587785-1` |
-| 完整 ZIP 字节数 | `809042943` |
-| 完整 ZIP SHA256 | `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a` |
-| 原 warm | `thirty-one-condensed-warm/warm-001.json.gz`；`4927052` 字节 |
-| warm SHA256 | `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
-| 原 status | `thirty-one-condensed-warm/driver-status.json`；`3379453` 字节 |
-| status SHA256 | `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff` |
-| 首父 schema | `exact-constraint-thirty-one-query-condensed-complete-H-warm-v1` |
+|原 run|`43677587785`|
+|原 source commit|`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`|
+|原 artifact ID|`14147700690`|
+|artifact 名称|`visible-followup-condensedqp-43677587785-1`|
+|完整 ZIP 字节数|`809042943`|
+|完整 ZIP SHA256|`9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`|
+|原 warm|`thirty-one-condensed-warm/warm-001.json.gz`；`4927052` 字节|
+|warm SHA256|`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`|
+|原 status|`thirty-one-condensed-warm/driver-status.json`；`3379453` 字节|
+|status SHA256|`b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`|
+|首父 schema|`exact-constraint-thirty-one-query-condensed-complete-H-warm-v1`|
 
 沿用原 `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859` 运输核及实际98原只读 helper 的运输接口：核官方 metadata/source、完整 ZIP 大小与 SHA，再安全索引 ZIP，仅提取这两个完整成员并核其大小、SHA和完整选中成员 CRC。拒绝绝对路径、父目录穿越、symlink、重名和文件/目录前缀冲突。完整 ZIP核验与选中成员CRC不冒充未解压成员的独立CRC审计。
 
@@ -34,12 +34,12 @@ Actual110 的最终 warm/status 已按规则删除。它们的 SHA 不能恢复�
 
 四个原数学输入也逐原件从上表实际98 source commit 的公开 Git对象恢复：
 
-| 临时输入名 | 原 topic 内路径 | SHA256 |
+|临时输入名|原 topic 内路径|SHA256|
 |---|---|---|
-| `accepted.json.gz` | `notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz` | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| `prepared.json.gz` | `notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz` | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| `tail-anchor.json.gz` | `notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz` | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| `tail-config.json` | `notes/public-actions-43588155190-1-prepare112/T112-config.json` | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|`accepted.json.gz`|`notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz`|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|`prepared.json.gz`|`notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz`|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|`tail-anchor.json.gz`|`notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz`|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|`tail-config.json`|`notes/public-actions-43588155190-1-prepare112/T112-config.json`|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 工作流显式 fetch 该历史 commit，不切换科学 checkout，也不假定已经清理的旧 notes 仍在 main。原 `prepare_public_source` 恢复78个公开来源，保原 source-origin 及 SHA，设置 `VISIBLE_SOURCE_TOPIC`。原 `source-dependencies.json` 的 SHA 是 `7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941`。
 
@@ -135,17 +135,17 @@ new32新metadata `query_changes_since_this_model_input` 明确区分首个31父�
 
 `public-thirty-two-model-recipe.json` 列明全部75个源码SHA和1个原参数manifest：保原107的全部70pins，再加独立32四源与新support/readout。旧107单模型helper只保来源，不调用其main；旧31入口也不会被改成32执行。新batch worker为第76个显式源码pin，放在独立 trigger request中，避免自哈希循环。
 
-| 文件 | 字节数 | SHA256 |
+|文件|字节数|SHA256|
 |---|---:|---|
-| `geometry_20261115_thirty_two_query_domain_operator.py` | 34371 | `a55edba9bf4dde9c909ceb6aa47aee5957ed4d26fa13dd40f8bf38d9ce74df0f` |
-| `geometry_20261115_thirty_two_query_condensed_warm.py` | 47422 | `3f4162b9594acb5c7607f3329e757dad3e18311a1544ea20a081f5c4689cafb8` |
-| `geometry_20261115_thirty_two_query_condensed_response.py` | 2619 | `47f420ad7dcddee0192ac6eb02aec4caedbfb66e3100d5fe879261cc33251e73` |
-| `geometry_20261115_thirty_two_query_collocation_observer_warm.py` | 16728 | `845af95d9481ef2c30bf76d8169f91c5a3640980400b0b69828cf6c7cadb3f5d` |
-| `root_20261115_thirty_two_temporary_readout.py` | 16470 | `a05af3878e1f93c66a8f0b253be0936ddc4342438f4dbd13d4ed178ed6f4955d` |
-| `geometry_20261115_thirty_two_temporary_batches.py` | 26571 | `336fc52205446977ed936035e06818abc2aebb732d1b41c8d8f2fb49eb2266b0` |
-| `public-thirty-two-model-recipe.json` | 25194 | `f5c0e2e67fa7855ce074a144f8b8223aedd028cd27e77f053c38f335f9342e26` |
-| `public-thirty-two-batch-request.json` | 4071 | `1a446102f3a8b6018efa5c9e4ce3a2e4c70979bf05fd2545ad8f67e9dc9056b3` |
-| `visible-larger-public-thirty-two-batches.yml` | 7828 | `96eeef3bf91a4ec26fc773e3c8a5cc2e020f7b029b3543140042962f79b64028` |
+|`geometry_20261115_thirty_two_query_domain_operator.py`|34371|`a55edba9bf4dde9c909ceb6aa47aee5957ed4d26fa13dd40f8bf38d9ce74df0f`|
+|`geometry_20261115_thirty_two_query_condensed_warm.py`|47422|`3f4162b9594acb5c7607f3329e757dad3e18311a1544ea20a081f5c4689cafb8`|
+|`geometry_20261115_thirty_two_query_condensed_response.py`|2619|`47f420ad7dcddee0192ac6eb02aec4caedbfb66e3100d5fe879261cc33251e73`|
+|`geometry_20261115_thirty_two_query_collocation_observer_warm.py`|16728|`845af95d9481ef2c30bf76d8169f91c5a3640980400b0b69828cf6c7cadb3f5d`|
+|`root_20261115_thirty_two_temporary_readout.py`|16470|`a05af3878e1f93c66a8f0b253be0936ddc4342438f4dbd13d4ed178ed6f4955d`|
+|`geometry_20261115_thirty_two_temporary_batches.py`|26571|`336fc52205446977ed936035e06818abc2aebb732d1b41c8d8f2fb49eb2266b0`|
+|`public-thirty-two-model-recipe.json`|25194|`f5c0e2e67fa7855ce074a144f8b8223aedd028cd27e77f053c38f335f9342e26`|
+|`public-thirty-two-batch-request.json`|4071|`1a446102f3a8b6018efa5c9e4ce3a2e4c70979bf05fd2545ad8f67e9dc9056b3`|
+|`visible-larger-public-thirty-two-batches.yml`|7828|`96eeef3bf91a4ec26fc773e3c8a5cc2e020f7b029b3543140042962f79b64028`|
 
 唯一新工作流是 `.github/workflows/visible-larger-public-thirty-two-batches.yml`，仅push main且新 `computations/public-thirty-two-batch-request.json` 改动触发，独立concurrency `visible-larger-thirty-two-real-pair-batches`，不取消进行中任务。
 

@@ -16,16 +16,16 @@ actual68 与 actual70 确实使用同一 actual66 父 warm/status、同一冻结
 
 ## 2. 原输入与读回身份
 
-| 项目 | actual68 | actual70 |
+|项目|actual68|actual70|
 |---|---|---|
-| 科学 run | `43653811809` | `43656059206` |
-| 原 artifact | `14137921466` | `14139045881` |
-| 原 ZIP 字节 | 590574983 | 606816318 |
-| 原 ZIP SHA256 | `0fe545ea42c48bb2d5551afddb86190af3c7ff1a14509b9f1ed5a6e5d0e53784` | `e45f32846bf48cb474c738c58675b30dada435229846ed3b27e319d8dcb63bd9` |
-| 完整字节读回 run | `43655562831` | `43657876708` |
-| 完整 audit JSON 字节 | 723383 | 784652 |
-| 完整 audit JSON SHA256 | `2e5b678efa113789649c15b893e07d93fdd94fef4ab44086e308a1d11e0e8abb` | `e1f8d6ba9778f822ef67b78e16a172d1a7867050b26fb4918c58756dc93978a1` |
-| 原 λ | 270 | 27 |
+|科学 run|`43653811809`|`43656059206`|
+|原 artifact|`14137921466`|`14139045881`|
+|原 ZIP 字节|590574983|606816318|
+|原 ZIP SHA256|`0fe545ea42c48bb2d5551afddb86190af3c7ff1a14509b9f1ed5a6e5d0e53784`|`e45f32846bf48cb474c738c58675b30dada435229846ed3b27e319d8dcb63bd9`|
+|完整字节读回 run|`43655562831`|`43657876708`|
+|完整 audit JSON 字节|723383|784652|
+|完整 audit JSON SHA256|`2e5b678efa113789649c15b893e07d93fdd94fef4ab44086e308a1d11e0e8abb`|`e1f8d6ba9778f822ef67b78e16a172d1a7867050b26fb4918c58756dc93978a1`|
+|原 λ|270|27|
 
 共用父 warm SHA 为 `80b4590f476cf782d63cbc1680a4c205713bf6a533e544472219b6fef85a3cf6`，原父 status SHA 为 `04ace7953961b3905d2b72639976025dc9c4efd0bef7b932585cf21f8249bcd4`。完整父 producer 子树和真实新 warm 的身份均由各自原读者绑定。
 
@@ -39,14 +39,14 @@ actual68 与 actual70 确实使用同一 actual66 父 warm/status、同一冻结
 
 每轮均有 190 个 domain NPZ 文件和 1226 个内部数组身份。本次比较覆盖两轮的完整文件集合，没有只检查最近失效点。
 
-| 对象 | 实际字节对照 |
+|对象|实际字节对照|
 |---|---|
-| `base-and-local-layout.npz` | 整压缩文件相同：3810064 B，SHA `f92a70aa5756135a281f8dfdb88772e0e8525c57646cfd5ece405e6143cc718d`；所有内部数组相同 |
-| 全 43008 个 typed-query 基线 β | 完整数组相同 |
-| 21 个 query 的全部 `Pi` | 每处完整数组相同 |
-| 21 个 query 的全部 `Gamma` | 每处完整数组 SHA 不同 |
-| 21 个 query 的全部 `rows` | 每处完整数组 SHA 不同 |
-| 各 query 的列/行索引、其余几何基点与导出成员 | 读者列出的其余数组身份相同 |
+|`base-and-local-layout.npz`|整压缩文件相同：3810064 B，SHA `f92a70aa5756135a281f8dfdb88772e0e8525c57646cfd5ece405e6143cc718d`；所有内部数组相同|
+|全 43008 个 typed-query 基线 β|完整数组相同|
+|21 个 query 的全部 `Pi`|每处完整数组相同|
+|21 个 query 的全部 `Gamma`|每处完整数组 SHA 不同|
+|21 个 query 的全部 `rows`|每处完整数组 SHA 不同|
+|各 query 的列/行索引、其余几何基点与导出成员|读者列出的其余数组身份相同|
 
 不同的内部数组恰为 168 个 `Gamma` chunk 和 168 个 `rows` chunk，即每处完整 2048 角按原八块保存的两类数组，共 336 个。其余 890 个数组相同。168 个 NPZ 文件含上述差异；其余 22 个文件的内部数组均相同。
 
@@ -58,18 +58,18 @@ actual68 与 actual70 确实使用同一 actual66 父 warm/status、同一冻结
 
 这里 `original_c` 是约束 `Bz+c>=0` 中的完整 43008 维余量，**不是** C 投影的列预条件对角。
 
-| 完整保存数组 | actual68 raw SHA256 | actual70 raw SHA256 | 比较 |
+|完整保存数组|actual68 raw SHA256|actual70 raw SHA256|比较|
 |---|---|---|---|
-| `original_b`，236036 项 | `f5a4482bc87b9cdab4792bcc7ad8b1df3c28cd4e928b1dce454a63151d41b360` | `87c74c1546708fd71b881811f076a7f99da2dd2ccff6fb3541ce71bc62198018` | 不同 |
-| `original_g`，236036 项 | `fd8b185b8497cd8b2503eec258bd747a9c7fef15ea5418182030ec3c4c537da3` | `091e1b9a48c935fce210e498c89c4a3e2f1e63fd655d2d88fa7df63fbcba8ea2` | 不同 |
-| `original_c`，43008 项 | `7a6f3da063cd225464b8a6c2eb6f0f8e71b32061795c17fab03bb9d42c2973c5` | 同左 | 相同 |
+|`original_b`，236036 项|`f5a4482bc87b9cdab4792bcc7ad8b1df3c28cd4e928b1dce454a63151d41b360`|`87c74c1546708fd71b881811f076a7f99da2dd2ccff6fb3541ce71bc62198018`|不同|
+|`original_g`，236036 项|`fd8b185b8497cd8b2503eec258bd747a9c7fef15ea5418182030ec3c4c537da3`|`091e1b9a48c935fce210e498c89c4a3e2f1e63fd655d2d88fa7df63fbcba8ea2`|不同|
+|`original_c`，43008 项|`7a6f3da063cd225464b8a6c2eb6f0f8e71b32061795c17fab03bb9d42c2973c5`|同左|相同|
 
 对完整 A 链输入，原库在每轮形成与恢复时记录了九项形状、字节数和 raw SHA，且同一轮两处记录相同。这九项原大 payload 没有完整导出，因此以下是 **原 Actions 报告的输入哈希对照**，不能冒充本地独立重新读取全 A：
 
-| 输入 | 两轮原 raw SHA 记录 |
+|输入|两轮原 raw SHA 记录|
 |---|---|
-| `L`、`R`、`P`、`BY`、`BC` | 不同 |
-| `BP`、`inlet`、`S`、`Wr` | 相同 |
+|`L`、`R`、`P`、`BY`、`BC`|不同|
+|`BP`、`inlet`、`S`、`Wr`|相同|
 
 具体完整 SHA、形状、dtype、order 和字节数均存于小 JSON 的 `reported_full_A_inputs`。local condensation 的14份导出 raw 中，`local-indices` 相同；其余13份 raw 不同，包括原 `g`、affine、local root/gradient/center、实际 full recovery 和其残差。λ改变本就需要重建阻尼因子及局部 root；本次另有实际 A/b/g/B 差异，所以不能把所有 root 差异单独归因于 λ。
 
@@ -79,12 +79,12 @@ actual68 与 actual70 确实使用同一 actual66 父 warm/status、同一冻结
 
 下面只复制两个原 `model-000.json` 的存值，不重新计算差值、比率或范数：
 
-| 原字段 | actual68 | actual70 |
+|原字段|actual68|actual70|
 |---|---:|---:|
-| `fixed_weight_merit_before` | 43.75526502490638 | 43.755265024906336 |
-| `actual_coefficient_direction_max` | 0.00014514922579697757 | 0.006661320259912167 |
-| `selected_angle_row_count` | 43008 | 43008 |
-| `accepted` | true | true |
+|`fixed_weight_merit_before`|43.75526502490638|43.755265024906336|
+|`actual_coefficient_direction_max`|0.00014514922579697757|0.006661320259912167|
+|`selected_angle_row_count`|43008|43008|
+|`accepted`|true|true|
 
 不同 λ 下实际有限预算 QP、恢复和真实回溯的结果仍是有效的各自运行事实。它们不能升级成固定同一有限 A/B/b/g 的严格单参数因果结论，也不能把更大方向、较小接受 α 或不同 domain 失败只归因于 λ。完整非线性接受仍由各轮原门决定；本次字节差异既不撤销这些原接受，也不新增一个等待比对通过的条件。
 

@@ -31,12 +31,12 @@ $\beta^2$最小值`-0.00928897249979821`，物理角
 
 ## 2. 四份独立源码及冻结身份
 
-| 新独立文件 | 字节数 | SHA256 |
+|新独立文件|字节数|SHA256|
 |---|---:|---|
-| `geometry_20261114_twenty_four_query_domain_operator.py` | 32451 | `06933e9341664d63b5a9eaeb00998daa1be7b1c1d143a60f1ae2ef05efa9db36` |
-| `geometry_20261114_twenty_four_query_condensed_warm.py` | 42798 | `b453b53d4ae759e0bc50d5d789beb04e53c18903adaf427c2a28c0382827d452` |
-| `geometry_20261114_twenty_four_query_condensed_response.py` | 2622 | `87261854684d5844c97d59b328db2aa070b015b565baf46dfb7e811808b3bb87` |
-| `geometry_20261114_twenty_four_query_collocation_observer_warm.py` | 16732 | `f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35` |
+|`geometry_20261114_twenty_four_query_domain_operator.py`|32451|`06933e9341664d63b5a9eaeb00998daa1be7b1c1d143a60f1ae2ef05efa9db36`|
+|`geometry_20261114_twenty_four_query_condensed_warm.py`|42798|`b453b53d4ae759e0bc50d5d789beb04e53c18903adaf427c2a28c0382827d452`|
+|`geometry_20261114_twenty_four_query_condensed_response.py`|2622|`87261854684d5844c97d59b328db2aa070b015b565baf46dfb7e811808b3bb87`|
+|`geometry_20261114_twenty_four_query_collocation_observer_warm.py`|16732|`f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35`|
 
 四源位于`/tmp/visible-larger-twenty-four-source/`。旁置各`.py.diff`
 保留相对冻结23源的完整差异，旧23四源不改。
@@ -79,16 +79,16 @@ left分数保持`0.17267316464601146`；mid分数保持0.5。
 行47104至49151。不得按旧23索引解释当前mid行段。历史父23的typed
 身份完整原样保存，当前`row_order`明确16LEFT/8MID。
 
-| 对象 | 新24-query身份 |
+|对象|新24-query身份|
 |---|---|
-| 完整未知量 | 原236036个缩放坐标 |
-| 完整B行数 | `24×2048 = 49152` |
-| 唯一捕获cell | 16个，与23相同 |
-| 实际查询端点 | nodes466至486，共21节点，与23相同 |
-| 实际B列并集 | 21个338维物理节点及3个control，共7101列 |
-| R270声明连续局部布局 | 同nodes466至486及3个control，共7101列 |
-| 当前零布局列 | 无；显式空int64数组 |
-| 原C可修正支持 | nodes471至482及3个control，共4059列 |
+|完整未知量|原236036个缩放坐标|
+|完整B行数|`24×2048 = 49152`|
+|唯一捕获cell|16个，与23相同|
+|实际查询端点|nodes466至486，共21节点，与23相同|
+|实际B列并集|21个338维物理节点及3个control，共7101列|
+|R270声明连续局部布局|同nodes466至486及3个control，共7101列|
+|当前零布局列|无；显式空int64数组|
+|原C可修正支持|nodes471至482及3个control，共4059列|
 
 cell485及端点485、486已经由原midpoint485捕获。新增left485仅复用
 同一次原A/J里的端点J/P，没有新的捕获cell/node，也没有另一次完整
@@ -175,13 +175,13 @@ R270路径使用全部7101局部未知量并保持原$g=A^Tb$、pure-global/core
 
 首次输入严格为实际74的新warm/status：
 
-| 字段 | 原身份 |
+|字段|原身份|
 |---|---|
-| science run/source | `43659610548` / `145d7a53ec05a64d39d0a36ac3e441e3475cb9bf` |
-| parent schema | `exact-constraint-twenty-three-query-condensed-complete-H-warm-v1` |
-| 原压缩warm | 4849039B，`204b208393218923f8abf9a36b6f03d29306409155447f561b2c2f4c373001a3` |
-| 原JSON status | 2532904B，`09d944723fb6be152e90ba283fc44d33d455f1a52bc73787a329fcdc7d97ea73` |
-| 公开status gzip | 291640B，`b481c6154bb0359cb4e5e92144728f95acef4e82f0212045965e636d380dc608` |
+|science run/source|`43659610548` / `145d7a53ec05a64d39d0a36ac3e441e3475cb9bf`|
+|parent schema|`exact-constraint-twenty-three-query-condensed-complete-H-warm-v1`|
+|原压缩warm|4849039B，`204b208393218923f8abf9a36b6f03d29306409155447f561b2c2f4c373001a3`|
+|原JSON status|2532904B，`09d944723fb6be152e90ba283fc44d33d455f1a52bc73787a329fcdc7d97ea73`|
+|公开status gzip|291640B，`b481c6154bb0359cb4e5e92144728f95acef4e82f0212045965e636d380dc608`|
 
 公开目录是
 `notes/public-actions-43659610548-1-condensedqp/twenty-three-condensed-warm/`。
@@ -260,11 +260,11 @@ geometry独占`/tmp/visible-larger-request76/`中的唯一workflow/request
 `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`。
 已交付的唯一草稿及原字节身份为：
 
-| geometry草稿 | 字节数 | SHA256 |
+|geometry草稿|字节数|SHA256|
 |---|---:|---|
-| `visible-larger-public-condensed-qp.yml` | 24481 | `96660ef6f2d7c193341857d268824c87e4389f788ddf53bc31807530e1c2ecbc` |
-| `public-condensed-qp-request.json` | 14151 | `ea45ed8054693e21694d07720ee5c519d28863a721f492ab638b7e2f2f8e94ee` |
-| `static-check.json` | 13919 | `162801918d7f881f9a5163d800e162d049f09027d9811a73f26500f77b8eafec` |
+|`visible-larger-public-condensed-qp.yml`|24481|`96660ef6f2d7c193341857d268824c87e4389f788ddf53bc31807530e1c2ecbc`|
+|`public-condensed-qp-request.json`|14151|`ea45ed8054693e21694d07720ee5c519d28863a721f492ab638b7e2f2f8e94ee`|
+|`static-check.json`|13919|`162801918d7f881f9a5163d800e162d049f09027d9811a73f26500f77b8eafec`|
 
 旁置workflow/request完整diff；该静态回执核51个源pin、11段bash
 语法及6段内联Python AST。这里的SHA由实际文件字节核对，未运行科学。

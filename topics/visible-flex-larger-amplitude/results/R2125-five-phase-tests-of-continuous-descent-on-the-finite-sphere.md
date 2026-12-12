@@ -12,13 +12,13 @@ These identities follow by differentiating a quadratic form on unit radial direc
 
 Values below are peak relative spectral errors in ppm on the five-subcell test grids. The final column is the sampled greatest absolute principal curvature on the finest space.
 
-| $t$ | 34,21,16 | 54,35,23 | 76,49,32 | Original on finest test | Curvature |
+|$t$|34,21,16|54,35,23|76,49,32|Original on finest test|Curvature|
 |---:|---:|---:|---:|---:|---:|
-| .25 | .35421 | .20961 | .19243 | .63603 | 2.92307 |
-| .40625 | .42864 | .23746 | .22276 | .72108 | 2.86891 |
-| .5 | .43754 | .17590 | .14770 | .71349 | 2.86210 |
-| .75 | .28310 | .15794 | .06600 | .67110 | 2.91591 |
-| 1 | .51309 | .40759 | .17378 | .77703 | 3.00303 |
+|.25|.35421|.20961|.19243|.63603|2.92307|
+|.40625|.42864|.23746|.22276|.72108|2.86891|
+|.5|.43754|.17590|.14770|.71349|2.86210|
+|.75|.28310|.15794|.06600|.67110|2.91591|
+|1|.51309|.40759|.17378|.77703|3.00303|
 
 All 60 steps completed. The peak decreases on these three grids for each tested phase. On the four-subcell grid of the final space the five sampled changes of position are below .00002070, and all first derivative changes in the initial metric are below .000545 in Frobenius norm. The intermediate phases still show slow peak decay. These three levels give neither a limiting error nor a continuous certificate for the sampled step limits.
 

@@ -14,16 +14,16 @@
 
 源码和请求均落在题目 computations；工作流落在仓库 .github/workflows；本文落在题目 notes。完整字节身份如下。
 
-| 角色 | 文件 | bytes | SHA256 |
+|角色|文件|bytes|SHA256|
 |---|---|---:|---|
-| hooks | `geometry_20261115_continuous_ten_full453_frozen450_live_hooks.py` | 10762 | `bedb6ca2e926cb2dd689246bc3ca47f561c5a5055d2e8c24237daf98bda88812` |
-| driver | `geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` | 33794 | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` |
-| pipeline | `geometry_20261115_selected_coast_continuous_ten_pipeline.py` | 28580 | `be5b2bbf2b8f032c7e690753ce9df4ae737d2ecec37d8c3a1e1129a6a7dc42f3` |
-| launcher | `geometry_20261115_continuous_ten_full453_frozen450_launch.py` | 19366 | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` |
-| owner | `geometry_20261115_continuous_ten_two_phase_owned_process.py` | 14019 | `138ea16a6a8d3ff1b39bbb934e2837810bff218a6aecba19ed08a46fb4af278c` |
-| reader | `root_20261115_continuous_ten_two_phase_necessary_readout.py` | 25701 | `622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72` |
-| request | `public-continuous-ten-current-C-full453-frozen450-request.json` | 79920 | `052c4fb1ad153e93578826d3e8270e8e2c3a06b486f62409def0386518184780` |
-| workflow | `visible-larger-public-continuous-ten-full453-frozen450.yml` | 83716 | `e4bab919f784a3933e4ac76f2bd32d7c6cc148cf38f2fc663ff0886319c311c0` |
+|hooks|`geometry_20261115_continuous_ten_full453_frozen450_live_hooks.py`|10762|`bedb6ca2e926cb2dd689246bc3ca47f561c5a5055d2e8c24237daf98bda88812`|
+|driver|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|33794|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|
+|pipeline|`geometry_20261115_selected_coast_continuous_ten_pipeline.py`|28580|`be5b2bbf2b8f032c7e690753ce9df4ae737d2ecec37d8c3a1e1129a6a7dc42f3`|
+|launcher|`geometry_20261115_continuous_ten_full453_frozen450_launch.py`|19366|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|
+|owner|`geometry_20261115_continuous_ten_two_phase_owned_process.py`|14019|`138ea16a6a8d3ff1b39bbb934e2837810bff218a6aecba19ed08a46fb4af278c`|
+|reader|`root_20261115_continuous_ten_two_phase_necessary_readout.py`|25701|`622f4f3c8255a4980e931457f912cca1ee00d25af965da18f39aecc6860c8d72`|
+|request|`public-continuous-ten-current-C-full453-frozen450-request.json`|79920|`052c4fb1ad153e93578826d3e8270e8e2c3a06b486f62409def0386518184780`|
+|workflow|`visible-larger-public-continuous-ten-full453-frozen450.yml`|83716|`e4bab919f784a3933e4ac76f2bd32d7c6cc148cf38f2fc663ff0886319c311c0`|
 
 本文自身身份由同目录 publication-files.json 列出，避免自引用 hash。该清单和完整差异供源文本审阅，不是新增科学验收件，不要求提交其本地回执。所有新正式文件均小于100KB，没有把可重算数据编码或拆分入库。
 
@@ -55,11 +55,11 @@ $$
 
 独立十族三件不在本次改写：
 
-| 源 | bytes | SHA256 |
+|源|bytes|SHA256|
 |---|---:|---|
-| geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py | 46691 | 72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682 |
-| geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py | 24933 | 7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd |
-| geometry_20261115_continuous_ten_fixed_power_augmented_v3.py | 6474 | a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f |
+|geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py|46691|72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682|
+|geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py|24933|7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd|
+|geometry_20261115_continuous_ten_fixed_power_augmented_v3.py|6474|a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f|
 
 ## 4. 真实恢复与准确定义的限制关系
 
@@ -81,14 +81,14 @@ factory仍付原两次区间域尝试（每次300秒、65536 cells、depth32、s
 
 不能把原84前置表称为完整runtime闭包。精确区分如下：
 
-| 集合 | 本次作用 |
+|集合|本次作用|
 |---|---|
-| 原187的84命名前置pins | 全部原字节保留；作为完整旧接线基线。 |
-| 原187实际导出的61 entries | 原driver的55直接 PINS，加实际core.FROZEN_SOURCES/family.SOURCE_PINS的并集及原driver自身。 |
-| 新driver实际导出的69 entries | 在该61责任上加入本次hook/driver、R400 profile/checkpoint、连续十3件与实际物理依赖；writer记录其真实并集。 |
-| 当前native29 | 保187实际positive-endpoint/完整112far及原所有worker配置，不减源，不换旧graph。 |
-| 本次前置98命名pins | 原84 + 六新运行/读回源 + 五已发表连续十/R400源 + 三个原来已被实际源码引用但未进84表的旧源。 |
-| 原恢复78源 | 原历史manifest恢复集合，与上述集合有交叠但有独立路径/作用，仍沿原公开恢复机制。 |
+|原187的84命名前置pins|全部原字节保留；作为完整旧接线基线。|
+|原187实际导出的61 entries|原driver的55直接 PINS，加实际core.FROZEN_SOURCES/family.SOURCE_PINS的并集及原driver自身。|
+|新driver实际导出的69 entries|在该61责任上加入本次hook/driver、R400 profile/checkpoint、连续十3件与实际物理依赖；writer记录其真实并集。|
+|当前native29|保187实际positive-endpoint/完整112far及原所有worker配置，不减源，不换旧graph。|
+|本次前置98命名pins|原84 + 六新运行/读回源 + 五已发表连续十/R400源 + 三个原来已被实际源码引用但未进84表的旧源。|
+|原恢复78源|原历史manifest恢复集合，与上述集合有交叠但有独立路径/作用，仍沿原公开恢复机制。|
 
 三个追加旧源不是新数学：
 

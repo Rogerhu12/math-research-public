@@ -18,15 +18,15 @@
 
 所有 computations 文件位于 `topics/visible-flex-larger-amplitude/computations/`；workflow 位于 `.github/workflows/`；本文位于本课题 `notes/`。本次包含七个新发布文件，另显式引用已发表的 R445 stage。完整 94 项来源字典逐项在 request 内，不以本表替代。
 
-| 角色 / basename | UTF-8 bytes | SHA256 |
+|角色 / basename|UTF-8 bytes|SHA256|
 |---|---:|---|
-| 已发表 stage：`geometry_20261116_native_simd_stats_qualified_stage128.cpp` | 12691 | `eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e` |
-| component launcher：`geometry_20261116_native_simd_stats_qualified_final128.py` | 31930 | `e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f` |
-| bridge：`geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs` | 15829 | `718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471` |
-| same-job helper：`geometry_20261116_native_simd_stats_qualified_final128_same_job.py` | 38408 | `8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c` |
-| necessary reader：`root_20261116_native_simd_stats_qualified128_necessary.py` | 37574 | `93335c21f6129b1f7ae5c62b2ae7db5e90039fcb30ccfdef1a3951985cb24ee7` |
-| request：`public-native-simd-stats-qualified-final128-request.json` | 76649 | `7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871` |
-| workflow：`visible-larger-public-native-simd-stats-qualified-final128.yml` | 31909 | `b5854ae59730074bd2f634c011fec64d39e5c77498e0b9f537534dd117d07ce0` |
+|已发表 stage：`geometry_20261116_native_simd_stats_qualified_stage128.cpp`|12691|`eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e`|
+|component launcher：`geometry_20261116_native_simd_stats_qualified_final128.py`|31930|`e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f`|
+|bridge：`geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs`|15829|`718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471`|
+|same-job helper：`geometry_20261116_native_simd_stats_qualified_final128_same_job.py`|38408|`8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c`|
+|necessary reader：`root_20261116_native_simd_stats_qualified128_necessary.py`|37574|`93335c21f6129b1f7ae5c62b2ae7db5e90039fcb30ccfdef1a3951985cb24ee7`|
+|request：`public-native-simd-stats-qualified-final128-request.json`|76649|`7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871`|
+|workflow：`visible-larger-public-native-simd-stats-qualified-final128.yml`|31909|`b5854ae59730074bd2f634c011fec64d39e5c77498e0b9f537534dd117d07ce0`|
 
 原 request199 为 67933 B / `7901f228bef74811d70e93fefe3eb8bc8e70675bfc4ffcc2d841112d889125d5`，其 `source_sha256` 实际含 89 个不同 basename。本次保留这 89 个键和值，追加上表 stage 和四个新运行/读回源，得到 94 项；workflow 的原 89 个 `required` 名称也完整保留，再追加这五个名称。没有通过全局换名删除旧 pin。
 
@@ -54,14 +54,14 @@ R445 stage 的公开 commit 为 `00dd915451868adb3557f24c67b4579033139ed5`，Git
 
 ## 4. 当前 schema、编号及来源依赖
 
-| 实际对象 | 当前 schema |
+|实际对象|当前 schema|
 |---|---|
-| request | `public-native-persistent128-simd-stats-qualified-final-components-request-v1` |
-| same-job procedure | `native-persistent128-simd-digit-stats-qualified-same-job-final-components-procedure-v1` |
-| component launcher summary | `native-persistent128-simd-digit-stats-qualified-final-components-launch-v1` |
-| stage scientific report | `native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1` |
-| necessary readback | `native-simd-digit128-stats-qualified-complete-chain-necessary-readback-v1` |
-| compiler input binding | `native128-simd-stats-qualified-operator-compiler-input-v1` |
+|request|`public-native-persistent128-simd-stats-qualified-final-components-request-v1`|
+|same-job procedure|`native-persistent128-simd-digit-stats-qualified-same-job-final-components-procedure-v1`|
+|component launcher summary|`native-persistent128-simd-digit-stats-qualified-final-components-launch-v1`|
+|stage scientific report|`native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1`|
+|necessary readback|`native-simd-digit128-stats-qualified-complete-chain-necessary-readback-v1`|
+|compiler input binding|`native128-simd-stats-qualified-operator-compiler-input-v1`|
 
 stage report schema 沿原 R414 实际 stage 输出，类型限定并未创造新的数学 report；不能为了换请求号把真实 stage schema 改标签。component/helper/reader 有独立当前 schema 和源 SHA。bridge 通过环境传入本次 helper 的实际源 SHA，helper 固定新 bridge 与新 component launcher 的 SHA；这样保留原无自引用 hash 环的接线。
 
@@ -89,20 +89,20 @@ actual91 artifact 固定 run `43672150224` / artifact `14145200674`，名称 `vi
 
 原 rules runner `root_20261114_current576_rules_runner.py` 保原源码和 2700 s 周期、真实 pull/rebase、H 唯一规则同步行、发现新规则时停止原 science 进程组。只依当前已明确读过的 README 原文更新其内存 BASELINES：根 blob `21bd547f56590b7f2dd279d0297efb289a9b2783`，课题 blob `bff8aea253a9e6a7a4fac28d810ac454c5499fec`。science 保 triggering checkout。setup 沿原 `merge.stat=false`；不因历史 raw 删除让 diffstat 读取大量旧 blob。
 
-| 资源项目 | 原显式值 / 实际责任 |
+|资源项目|原显式值 / 实际责任|
 |---|---|
-| 整体 science monotonic cap | 19200 s，fresh64 factory/J/R273/exports/编译均计入 |
-| readback / cleanup reserve | 120 s；原末 60 s、child grace 与 quiet 规则保留 |
-| owner 总 cap | 6000 s，含 owner 内 fresh replay |
-| fresh replay reserve | 1200 s，实际余钟不足时保原明确资源分配记录 |
-| stage scientific cap / overhead | 8000 s / 345 s |
-| boundary scientific cap / overhead | 600 s / 720 s |
-| endpoint scientific cap / overhead | 600 s / 345 s |
-| independent audit scientific cap / overhead | 1800 s / 345 s |
-| threads | 4 |
-| science step / compute job | 330 / 350 min |
-| 原 native iterations / trials / tol | 32 / 10 / `2e-9` |
-| 原 R273 eta / workers / factor bytes | `1` / 2 / 2147483648 |
+|整体 science monotonic cap|19200 s，fresh64 factory/J/R273/exports/编译均计入|
+|readback / cleanup reserve|120 s；原末 60 s、child grace 与 quiet 规则保留|
+|owner 总 cap|6000 s，含 owner 内 fresh replay|
+|fresh replay reserve|1200 s，实际余钟不足时保原明确资源分配记录|
+|stage scientific cap / overhead|8000 s / 345 s|
+|boundary scientific cap / overhead|600 s / 720 s|
+|endpoint scientific cap / overhead|600 s / 345 s|
+|independent audit scientific cap / overhead|1800 s / 345 s|
+|threads|4|
+|science step / compute job|330 / 350 min|
+|原 native iterations / trials / tol|32 / 10 / `2e-9`|
+|原 R273 eta / workers / factor bytes|`1` / 2 / 2147483648|
 
 各 cap 是上界，不保证全部 576×224 在余钟内完成。component 的编译、binding 与内部读回消耗同一 allowance；原 30 s component cleanup reserve、15 s child grace 及 audit reserve 都保留。bridge 询问同一 Python monotonic deadline，不混用 Node 时钟、不在 component 启动时重启总钟。源中的原 `19900` 参数上界没有因请求编号替换而变成 `20400`。
 

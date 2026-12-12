@@ -20,14 +20,14 @@
 
 其中 warm 为 completed/0，185.562061473 秒；完整4e reference 为 completed/0，313.366331495 秒，实际源提交 `db0249db862102b92705227688a035ffde46b41a`。这些是紧凑公开原记录的值，未在本机重算。
 
-| 角色 | 完整字节数 | 实际 SHA256 |
+|角色|完整字节数|实际 SHA256|
 |---|---:|---|
-| `current_warm_bundle` | 8767118 | `3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c` |
-| `current_node_report` | 554141 | `918ccdf1a132ca4ba50e0fa97cbb53f7aeabac8f63dc24e7eada64a18fb80269` |
-| `current_scalar_input` | 14227850 | `83e65252955298326934ee371ace2391ea9161b69a9289ce4a3c5bd74c67c986` |
-| `current_carrier` | 227205 | `792a132357861684ae01b15b2276c0259583ef27c44387288f424e08d6b488bb` |
-| `current_preparation_report` | 29802 | `4cc93d406cc1882771d2ebabb34856e7ed195fb6cdb6b361e1b213e504193ad2` |
-| `current_reference_bundle` | 866176 | `2ab8593585286a6c4eab78d107f83a02d8332e7ae1747253534264506b3da7f2` |
+|`current_warm_bundle`|8767118|`3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c`|
+|`current_node_report`|554141|`918ccdf1a132ca4ba50e0fa97cbb53f7aeabac8f63dc24e7eada64a18fb80269`|
+|`current_scalar_input`|14227850|`83e65252955298326934ee371ace2391ea9161b69a9289ce4a3c5bd74c67c986`|
+|`current_carrier`|227205|`792a132357861684ae01b15b2276c0259583ef27c44387288f424e08d6b488bb`|
+|`current_preparation_report`|29802|`4cc93d406cc1882771d2ebabb34856e7ed195fb6cdb6b361e1b213e504193ad2`|
+|`current_reference_bundle`|866176|`2ab8593585286a6c4eab78d107f83a02d8332e7ae1747253534264506b3da7f2`|
 
 实际 reference model 是 `d4494b14955535635b8b72b1ed3278fa8f60186d4ef7df5687ca3de5566c2f75`；实际 scalar profile 身份是 `5de7dcbb0fd1daacad7c20b276120dfc52b9d1f2eb67890300c9afc56242b3ed`。准确 scalar 参数投影仍为完整 `e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa`。
 
@@ -162,14 +162,14 @@ root 在真实 pull 后逐项完整读取 [实际第1卷（阶段1–3）](2026-
 
 实际固定目标canonical身份为 `7c766fb2d5008761c35d1ee848c76ef66f75510bee860efa037e70ed4f0f1f5a`；input binding canonical身份为 `21a44bdb4ab28c00b57256094075499e2434c30af6db4b788ff94a6f691cfa53`，canonical与whole-file SHA分列，不混用。实际输入证据canonical身份为 `3a0c2d8e7a99a5c2cfeb61e24ae4c5e249ceb4badb88dfa4034f3188a9414794`。完整实际输出如下，路径均在09 runner的 `research/run09-actual-public-reference-run05-carrier/`，raw不进入Git或artifact。
 
-| 输出 | bytes | whole SHA256 |
+|输出|bytes|whole SHA256|
 |---|---:|---|
-| `report.json` | 769358 | `f857e675af324fd9e0b540f4d2746e293879bbdb5ab3fe57e41688efa0fd5a2e` |
-| `run05-observations-restored.npz` | 227202 | `dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0` |
-| `independent-fixed-target-definition.json` | 97334 | `68d76e31e685995a3245a824d3fedf7a44cf862002ae60be4d541b6c64fbef99` |
-| `material-envelope-carrier-binding.json` | 430906 | `2f8de167fb0b66a9328bb7e45c2a31b0fe985678a0af7143fc1c9e965d18ec3d` |
-| `actual-public-warm-immutable.md` | 22456 | `5e3732096b95ccc65f7fc70cc2b4e5ba4ffc67023c444ce4f93762c7d765a1be` |
-| `actual-public-reference-immutable.md` | 22456 | `5e3732096b95ccc65f7fc70cc2b4e5ba4ffc67023c444ce4f93762c7d765a1be` |
+|`report.json`|769358|`f857e675af324fd9e0b540f4d2746e293879bbdb5ab3fe57e41688efa0fd5a2e`|
+|`run05-observations-restored.npz`|227202|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|
+|`independent-fixed-target-definition.json`|97334|`68d76e31e685995a3245a824d3fedf7a44cf862002ae60be4d541b6c64fbef99`|
+|`material-envelope-carrier-binding.json`|430906|`2f8de167fb0b66a9328bb7e45c2a31b0fe985678a0af7143fc1c9e965d18ec3d`|
+|`actual-public-warm-immutable.md`|22456|`5e3732096b95ccc65f7fc70cc2b4e5ba4ffc67023c444ce4f93762c7d765a1be`|
+|`actual-public-reference-immutable.md`|22456|`5e3732096b95ccc65f7fc70cc2b4e5ba4ffc67023c444ce4f93762c7d765a1be`|
 
 当前六文件whole身份、d449模型、e640标量参数、eff967网格、90e6完整chart及ba5a准确节点都由真实文件核入；不是源常量或文件名充当读回。`same_mathematical_g_claimed=false` 表示未主张新旧数学目标相同，且报告明确 different metadata SHA is not mathematical target inequality；这也不是声称二者数学不等。旧Phi/场值未继承，exact_chart_conjugacy未主张，旧分支未完成，未读历史未冒已读。
 

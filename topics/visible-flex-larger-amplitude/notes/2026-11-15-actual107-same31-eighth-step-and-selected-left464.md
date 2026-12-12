@@ -10,12 +10,12 @@
 
 ## 完整四档实际试探
 
-| α | 原固定权重目标 | 节点/中点域 | 原RMS | 实际结论 |
+|α|原固定权重目标|节点/中点域|原RMS|实际结论|
 |---:|---:|---|---|---|
-| 1 | 未形成有限merit | 节点0坏，中点3坏（471/483/487） | 未执行 | 拒绝 |
-| 1/2 | 43.35121770838128 | 全合法 | LEFT464/472/483坏，RIGHT0坏 | 拒绝 |
-| 1/4 | 43.33703438037944 | 全合法 | 仅LEFT464坏，RIGHT0坏 | 最近被拒档 |
-| 1/8 | 43.33594286031892 | 全合法 | LEFT/RIGHT各698点均0坏 | 接受 |
+|1|未形成有限merit|节点0坏，中点3坏（471/483/487）|未执行|拒绝|
+|1/2|43.35121770838128|全合法|LEFT464/472/483坏，RIGHT0坏|拒绝|
+|1/4|43.33703438037944|全合法|仅LEFT464坏，RIGHT0坏|最近被拒档|
+|1/8|43.33594286031892|全合法|LEFT/RIGHT各698点均0坏|接受|
 
 最近1/4的原merit实降 `0.025969348718831498`、比值 `0.4901184851120571`；其唯一RMS坏点已是31点中的query0。位置 `s=1.1553475805065636`，最小 beta² `-0.2683514415128212`，角索引54、φ `0.16566992509164924`，2048角中4个负值、0非有限。它不是缺少一个新query，也不是merit没下降。
 
@@ -35,13 +35,13 @@
 
 原summary35131B（含末LF）SHA `42dd12dfab65e25c8e8c7153fb514852bd5832be14f66c5e6fa8ac393f24c491`；原job log72899B SHA `91df357ede0d30f18e3a27e38019e1636938f464c2bce969800665f916d3d663`。
 
-| 原临时输出 | bytes | SHA-256 |
+|原临时输出|bytes|SHA-256|
 |---|---:|---|
-| thirty-one-condensed-warm/model-000.json | 771487 | `ee0298f8dd1806181e535c52c601883fd28618347ec5287ba098729f2268ee51` |
-| thirty-one-condensed-warm/driver-status.json | 3591869 | `714347e07a160f56575fc76855fc890b53715923c2920a63a0d268f143a8850b` |
-| thirty-one-condensed-warm/condensed-QP-summary.json | 121665 | `7b1e5507369020066b6cecdfbbfaa0e3eabbbf76c285e098b5e1d7183025a252` |
-| physical-response/response-check.json | 2825059 | `78dc6fe7cad8cc94877a6c686672a5b9451e27ffa3695b3e89aea946ba090b3d` |
-| thirty-one-condensed-warm/warm-001.json.gz | 4938114 | `6d2e5b1c936f874a678a94cdfe44dfc25c45ad18c8b4c01274fbc76e7cf801c1` |
+|thirty-one-condensed-warm/model-000.json|771487|`ee0298f8dd1806181e535c52c601883fd28618347ec5287ba098729f2268ee51`|
+|thirty-one-condensed-warm/driver-status.json|3591869|`714347e07a160f56575fc76855fc890b53715923c2920a63a0d268f143a8850b`|
+|thirty-one-condensed-warm/condensed-QP-summary.json|121665|`7b1e5507369020066b6cecdfbbfaa0e3eabbbf76c285e098b5e1d7183025a252`|
+|physical-response/response-check.json|2825059|`78dc6fe7cad8cc94877a6c686672a5b9451e27ffa3695b3e89aea946ba090b3d`|
+|thirty-one-condensed-warm/warm-001.json.gz|4938114|`6d2e5b1c936f874a678a94cdfe44dfc25c45ad18c8b4c01274fbc76e7cf801c1`|
 
 源wrapper `2b4e9f2132263d166d7d4ee298725f55e547427cb1c25c335edf366b4aa784ba`，request `f508c1e5e5396b5f9a9a927703557e89cd24542d16ddd4a74774aa780121c545`。父98原artifact14147700690，809042943B/SHA `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`，只解压真正warm/status两件；原四输入由918fdb11历史按身份临时恢复。科学步骤前实际pull/read6df3e818并推规则记录d5719655，双README未变。
 

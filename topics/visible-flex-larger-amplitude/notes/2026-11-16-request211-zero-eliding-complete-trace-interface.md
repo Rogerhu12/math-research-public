@@ -18,11 +18,11 @@
 
 |文件|bytes|SHA256|
 |---|---:|---|
-| `root_20261116_zero_eliding_contracted_source_views.py` | 19034 | `846a5d0cad1b17edb43333e6e7e77076ccf2024c6a1168ab828c82889344ef40` |
-| `request211-zero-eliding-contracted-source-plan.json` | 81398 | `4d19708494cf1f33b8fcbe47053769b9fe7653d6cc33624a7e3126db77787fda` |
-| `actual119-batch3-zero-eliding-contracted-trace211-lambda0p001-recipe.json` | 18761 | `1a949e873bfb4ef8e4cc87a132911c023e5ba8318c8979a45ef2f3218d9e29a7` |
-| `public-six-control-zero-eliding-contracted-trace-r273-request.json` | 80994 | `5985662c19540f55c9bf1d2137ebc568db9d70bd026ffddd4bc89f0d0112a4ed` |
-| `visible-larger-public-six-control-zero-eliding-contracted-trace-r273.yml` | 40779 | `f41620174215096ab1c1ecb1ee2dd801fafa6eee3040147bc3848b5396fcf7f0` |
+|`root_20261116_zero_eliding_contracted_source_views.py`|19034|`846a5d0cad1b17edb43333e6e7e77076ccf2024c6a1168ab828c82889344ef40`|
+|`request211-zero-eliding-contracted-source-plan.json`|81398|`4d19708494cf1f33b8fcbe47053769b9fe7653d6cc33624a7e3126db77787fda`|
+|`actual119-batch3-zero-eliding-contracted-trace211-lambda0p001-recipe.json`|18761|`1a949e873bfb4ef8e4cc87a132911c023e5ba8318c8979a45ef2f3218d9e29a7`|
+|`public-six-control-zero-eliding-contracted-trace-r273-request.json`|80994|`5985662c19540f55c9bf1d2137ebc568db9d70bd026ffddd4bc89f0d0112a4ed`|
+|`visible-larger-public-six-control-zero-eliding-contracted-trace-r273.yml`|40779|`f41620174215096ab1c1ecb1ee2dd801fafa6eee3040147bc3848b5396fcf7f0`|
 
 固定原210五运行件：generator15871/d07ec010、plan35215/bc167385、recipe13544/67d7db28、request67622/5b6e8787、workflow37506/818a97f7。完整旧字节保在本次独立交付的 `baselines/`；差异始终对这些固定字节，不以R472之后只改叙述的210接口替换旧科学基线。原210发表时接口25628/577f8fec仅作历史；其后 root 将“声明集合不自动等于递归导入闭包”的文字更正，不改变本次固定差异基线。
 
@@ -57,11 +57,11 @@ R471 variation `d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0
 
 |原依赖|原SHA256|
 |---|---|
-| `geometry_20261114_lifted_modes_prepare.py` | `9a1ae018d71e38ff901c4b9156b23502a4efde44f812c1ff4e03323878b659db` |
-| `geometry_20261114_lifted_modes_profile.py` | `13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5` |
-| `geometry_20261114_full_dn_augmented.py` | `f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e` |
-| `geometry_20261114_r225_free_core_bvp.py` | `a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08` |
-| `geometry_20261114_full_dn_response.py` | `38d21971b3b0d462f8cf1b8f0a1cd174a28db3dcba450e89d0d0baecc5e26e74` |
+|`geometry_20261114_lifted_modes_prepare.py`|`9a1ae018d71e38ff901c4b9156b23502a4efde44f812c1ff4e03323878b659db`|
+|`geometry_20261114_lifted_modes_profile.py`|`13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5`|
+|`geometry_20261114_full_dn_augmented.py`|`f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e`|
+|`geometry_20261114_r225_free_core_bvp.py`|`a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08`|
+|`geometry_20261114_full_dn_response.py`|`38d21971b3b0d462f8cf1b8f0a1cd174a28db3dcba450e89d0d0baecc5e26e74`|
 
 更下层实际加载也保真实同目录关系：
 
@@ -101,16 +101,16 @@ python "$VISIBLE_PUBLIC_COMPUTATIONS/root_20261116_zero_eliding_contracted_sourc
 
 |当前输出文件|bytes|全文SHA256|
 |---|---:|---|
-| `geometry_20261116_original64_zero_eliding_contracted_finite_trace_loader.mjs` | 11829 | `9ca91d9f3efac6d944d81545b6ad89f1b33eb07a942598e35065319782243d13` |
-| `exact_20261116_original64_zero_eliding_contracted_finite_trace_tail_base.py` | 20305 | `b5595fde2d1dd61b996aa9a39ae40451e85db27f7effcb3981f016ff5123de24` |
-| `geometry_20261116_zero_eliding_contracted_trace_r273_tail_client_hook.mjs` | 55084 | `251774b5ee729622cd47f69844697f0059e75022653ce7cbd50f1ef042ccc010` |
-| `exact_20261116_zero_eliding_contracted_trace_r273_current576_system.py` | 29341 | `eeb889b4db25d6eab3f431177098a2ddc236718c2cdfe277ea47eb4a92e82482` |
-| `exact_20261116_zero_eliding_contracted_trace_r273_current576_chain_qr.py` | 22086 | `6602f2713ffc871467259476de8f0ef48f9c0cd4ad2ae43415ec8708f3bc7f40` |
-| `geometry_20261116_zero_eliding_contracted_trace_r273_tail_client.py` | 20973 | `871451052bf60d7471f64aec53314c11bc262aad597763885130ab578a7ab1d5` |
-| `geometry_20261116_zero_eliding_contracted_trace_r273_height_path.py` | 23984 | `3abb453d31306ea3a2d128a8f2cd03255cab51f40c501db218d971fe66b0c315` |
-| `geometry_20261116_six_control_zero_eliding_contracted_trace_r273_full112.py` | 50842 | `ef7c20b204df3acf42c326fea4012900c47eca76034b8d090dedf618629a3a91` |
-| `root_20261116_six_control_zero_eliding_contracted_trace_r273_run.py` | 14992 | `d9bde91cf8b369ce377a837038ab8ee9ae3d8fc201397479433e5ab8cb3e82c7` |
-| `root_20261116_six_control_zero_eliding_contracted_trace_r273_scalar_readout.py` | 48927 | `6131ffcb23042cc8be445ccdc46c983fed74205c560f2a18b18a193a8a07fe76` |
+|`geometry_20261116_original64_zero_eliding_contracted_finite_trace_loader.mjs`|11829|`9ca91d9f3efac6d944d81545b6ad89f1b33eb07a942598e35065319782243d13`|
+|`exact_20261116_original64_zero_eliding_contracted_finite_trace_tail_base.py`|20305|`b5595fde2d1dd61b996aa9a39ae40451e85db27f7effcb3981f016ff5123de24`|
+|`geometry_20261116_zero_eliding_contracted_trace_r273_tail_client_hook.mjs`|55084|`251774b5ee729622cd47f69844697f0059e75022653ce7cbd50f1ef042ccc010`|
+|`exact_20261116_zero_eliding_contracted_trace_r273_current576_system.py`|29341|`eeb889b4db25d6eab3f431177098a2ddc236718c2cdfe277ea47eb4a92e82482`|
+|`exact_20261116_zero_eliding_contracted_trace_r273_current576_chain_qr.py`|22086|`6602f2713ffc871467259476de8f0ef48f9c0cd4ad2ae43415ec8708f3bc7f40`|
+|`geometry_20261116_zero_eliding_contracted_trace_r273_tail_client.py`|20973|`871451052bf60d7471f64aec53314c11bc262aad597763885130ab578a7ab1d5`|
+|`geometry_20261116_zero_eliding_contracted_trace_r273_height_path.py`|23984|`3abb453d31306ea3a2d128a8f2cd03255cab51f40c501db218d971fe66b0c315`|
+|`geometry_20261116_six_control_zero_eliding_contracted_trace_r273_full112.py`|50842|`ef7c20b204df3acf42c326fea4012900c47eca76034b8d090dedf618629a3a91`|
+|`root_20261116_six_control_zero_eliding_contracted_trace_r273_run.py`|14992|`d9bde91cf8b369ce377a837038ab8ee9ae3d8fc201397479433e5ab8cb3e82c7`|
+|`root_20261116_six_control_zero_eliding_contracted_trace_r273_scalar_readout.py`|48927|`6131ffcb23042cc8be445ccdc46c983fed74205c560f2a18b18a193a8a07fe76`|
 
 ### 4.2 原210十一份历史临时视图
 
@@ -118,17 +118,17 @@ python "$VISIBLE_PUBLIC_COMPUTATIONS/root_20261116_zero_eliding_contracted_sourc
 
 |历史输出文件|bytes|原全文SHA256|
 |---|---:|---|
-| `geometry_20261116_original64_zero_flux_contracted_finite_trace_flow.mjs` | 9463 | `800a1a5f3bed422ecb343284416cc143b8932c498d4e6f5dae788f65087fa1c2` |
-| `geometry_20261116_original64_zero_flux_contracted_finite_trace_loader.mjs` | 11289 | `fccf2c7c528a377300bba85dad976ae407ed4f0ec141ce1066ce52541ab92f61` |
-| `exact_20261116_original64_zero_flux_contracted_finite_trace_tail_base.py` | 20250 | `b58896d529b979910d5bcb8955bd2ff8629c0bf3c387476e7b1df314e8311530` |
-| `geometry_20261116_zero_flux_contracted_trace_r273_tail_client_hook.mjs` | 54780 | `d02da6b8d7bbb4a6ce1a30d3ed55559401e75a312d811258ed671b339de19971` |
-| `exact_20261116_zero_flux_contracted_trace_r273_current576_system.py` | 29325 | `4197aa0ac5f29a947f753380489797efe2ef8c9c1d5375ca39e80deb1cd90180` |
-| `exact_20261116_zero_flux_contracted_trace_r273_current576_chain_qr.py` | 22065 | `099a0d2919cb3d3569d827e6d8fa90461d7b67c9fa31a7ead189d9b0476f7dcd` |
-| `geometry_20261116_zero_flux_contracted_trace_r273_tail_client.py` | 20837 | `2936e1bb32043c9cd7a5487ff4767c5d25cf6ab0d96f3054a0f8bd5911329104` |
-| `geometry_20261116_zero_flux_contracted_trace_r273_height_path.py` | 23989 | `6f2a0d42921a92689d62b58766152175d91b8fed8850959942d4255b07c6e4ea` |
-| `geometry_20261116_six_control_zero_flux_contracted_trace_r273_full112.py` | 50182 | `79d174b34c8bd3574db189c727c0fba633f82bca85d09c1b000ee8d56c870dcf` |
-| `root_20261116_six_control_zero_flux_contracted_trace_r273_run.py` | 14904 | `6cbb2404a314061916d9e6e68ebee77a2bdb1379b86a869b161998bdb13e14dd` |
-| `root_20261116_six_control_zero_flux_contracted_trace_r273_scalar_readout.py` | 45743 | `a13fe1105958d7439c609b4d8cf229c0c5c29ac79224c206235a3ebab1e801a6` |
+|`geometry_20261116_original64_zero_flux_contracted_finite_trace_flow.mjs`|9463|`800a1a5f3bed422ecb343284416cc143b8932c498d4e6f5dae788f65087fa1c2`|
+|`geometry_20261116_original64_zero_flux_contracted_finite_trace_loader.mjs`|11289|`fccf2c7c528a377300bba85dad976ae407ed4f0ec141ce1066ce52541ab92f61`|
+|`exact_20261116_original64_zero_flux_contracted_finite_trace_tail_base.py`|20250|`b58896d529b979910d5bcb8955bd2ff8629c0bf3c387476e7b1df314e8311530`|
+|`geometry_20261116_zero_flux_contracted_trace_r273_tail_client_hook.mjs`|54780|`d02da6b8d7bbb4a6ce1a30d3ed55559401e75a312d811258ed671b339de19971`|
+|`exact_20261116_zero_flux_contracted_trace_r273_current576_system.py`|29325|`4197aa0ac5f29a947f753380489797efe2ef8c9c1d5375ca39e80deb1cd90180`|
+|`exact_20261116_zero_flux_contracted_trace_r273_current576_chain_qr.py`|22065|`099a0d2919cb3d3569d827e6d8fa90461d7b67c9fa31a7ead189d9b0476f7dcd`|
+|`geometry_20261116_zero_flux_contracted_trace_r273_tail_client.py`|20837|`2936e1bb32043c9cd7a5487ff4767c5d25cf6ab0d96f3054a0f8bd5911329104`|
+|`geometry_20261116_zero_flux_contracted_trace_r273_height_path.py`|23989|`6f2a0d42921a92689d62b58766152175d91b8fed8850959942d4255b07c6e4ea`|
+|`geometry_20261116_six_control_zero_flux_contracted_trace_r273_full112.py`|50182|`79d174b34c8bd3574db189c727c0fba633f82bca85d09c1b000ee8d56c870dcf`|
+|`root_20261116_six_control_zero_flux_contracted_trace_r273_run.py`|14904|`6cbb2404a314061916d9e6e68ebee77a2bdb1379b86a869b161998bdb13e14dd`|
+|`root_20261116_six_control_zero_flux_contracted_trace_r273_scalar_readout.py`|45743|`a13fe1105958d7439c609b4d8cf229c0c5c29ac79224c206235a3ebab1e801a6`|
 
 ## 5. 实际科学入口和变更范围
 
@@ -162,7 +162,7 @@ R466仍是实际记录系数的名义变分收缩，不把原Gram等于名义因
 |max_nodes / jac_workers|1200 / 2|
 |material/physical angles|4096 / 4096|
 |Node heap|6144 MiB输入|
-| R273 | eta字面`1`，2 exact workers，最大factor bytes2147483648 |
+|R273|eta字面`1`，2 exact workers，最大factor bytes2147483648|
 |原R273行/节点块|129248行，577节点penalty块，全部224形状维|
 |科学总钟|18000秒；原剩余钟裁剪，不因fallback/新批重新开始|
 |science step / job|330 / 350分钟|

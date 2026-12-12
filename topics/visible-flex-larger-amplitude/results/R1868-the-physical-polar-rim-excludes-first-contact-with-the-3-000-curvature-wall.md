@@ -57,15 +57,15 @@ Explicitly, put $s_b=\sqrt{1+b^2}$, $c=\sqrt{1+b^2+d^2}$, $\eta=\sqrt{1-.24t(1-t
 
 Reflection covers the second material half-circle. The directed calculation covers the first half in 8,192 angle boxes and all time in 576 closed Chebyshev-angle boxes. Heights, metric tensors, their required derivatives, and both signs are interval quantities within each box. Columns in the table are lower bounds for $D\lambda/(Dx)$ at a putative tangential maximum, rounded down.
 
-| Boundary level $\Lambda$ | $m>0$ | $m<0$ | Lower bound for $m^2$ |
-| ---: | ---: | ---: | ---: |
-| 2.850 | .41767 | .53322 | .17884 |
-| 2.900 | .70298 | .80659 | .20434 |
-| 2.914 | .77714 | .87801 | .21152 |
-| 2.950 | .95797 | 1.05251 | .23005 |
-| 2.980 | 1.09872 | 1.18878 | .24558 |
-| 3.000 | 1.18820 | 1.27199 | .25598 |
-| 3.014 | 1.24902 | 1.32054 | .26327 |
+|Boundary level $\Lambda$|$m>0$|$m<0$|Lower bound for $m^2$|
+|---:|---:|---:|---:|
+|2.850|.41767|.53322|.17884|
+|2.900|.70298|.80659|.20434|
+|2.914|.77714|.87801|.21152|
+|2.950|.95797|1.05251|.23005|
+|2.980|1.09872|1.18878|.24558|
+|3.000|1.18820|1.27199|.25598|
+|3.014|1.24902|1.32054|.26327|
 
 The signs are those on the tested half-circle; reflection exchanges them on the other half. Consequently the global guarantee without a sign restriction is the smaller of the two entries. At level $2.914$ some boxes with $m^2>0$ also give upper bounds $2.22812$ and $2.28002$ for the two algebraic rates, respectively. The original slope four did not pass the contact test.
 

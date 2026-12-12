@@ -8,10 +8,10 @@
 
 ## 1. 独立文件与触发范围
 
-| 建议仓库路径 | 字节 | SHA256 |
+|建议仓库路径|字节|SHA256|
 |---|---:|---|
-| `.github/workflows/visible-larger-public-native-four-row-attribution.yml` | 13264 | `a43bfa7353749caeb1b11e2fcd0ae6247238d096afe785a278f6fc3f35c6b410` |
-| `topics/visible-flex-larger-amplitude/computations/public-native-four-row-attribution-request.json` | 4701 | `96aa71a7e56588ff28885236bf036b3465fddf5e62c7802414887b78a5078a23` |
+|`.github/workflows/visible-larger-public-native-four-row-attribution.yml`|13264|`a43bfa7353749caeb1b11e2fcd0ae6247238d096afe785a278f6fc3f35c6b410`|
+|`topics/visible-flex-larger-amplitude/computations/public-native-four-row-attribution-request.json`|4701|`96aa71a7e56588ff28885236bf036b3465fddf5e62c7802414887b78a5078a23`|
 
 这两个文件目前只在 `/tmp/request91-workflow-draft/`。root 负责把它们与两份已冻结新源一起正常提交；本交付不修改旧83 workflow/request 或任何分支。
 
@@ -21,12 +21,12 @@
 
 ## 2. 完整运行源闭包
 
-| 文件 | 字节 | SHA256 | 本次用途 |
+|文件|字节|SHA256|本次用途|
 |---|---:|---|---|
-| `exact_20261115_actual83_four_row_state_formation.py` | 41270 | `17659d25b5f24d21843c188f845247ce3a132a7462e28d7b4fbcdf59db17bc8c` | 独立新的四行精确贡献与相邻词算术 |
-| `exact_20261115_fetch_actual83_four_row_inputs.py` | 10726 | `e3dae97ae649dadd46cf77508e84b8573daaff30a77c14cc6f7c0a77a3bc6c92` | 固定83全包或73一块的纯字节取入 |
-| `exact_20261114_fetch_pinned_public_artifact.py` | 28006 | `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859` | 不变的公开 HTTPS／完整 ZIP／安全提取内核 |
-| `root_20261114_publish_actions.py` | 14455 | `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca` | 原既有 bounded publisher、普通 pull/rebase/push |
+|`exact_20261115_actual83_four_row_state_formation.py`|41270|`17659d25b5f24d21843c188f845247ce3a132a7462e28d7b4fbcdf59db17bc8c`|独立新的四行精确贡献与相邻词算术|
+|`exact_20261115_fetch_actual83_four_row_inputs.py`|10726|`e3dae97ae649dadd46cf77508e84b8573daaff30a77c14cc6f7c0a77a3bc6c92`|固定83全包或73一块的纯字节取入|
+|`exact_20261114_fetch_pinned_public_artifact.py`|28006|`51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859`|不变的公开 HTTPS／完整 ZIP／安全提取内核|
+|`root_20261114_publish_actions.py`|14455|`22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`|原既有 bounded publisher、普通 pull/rebase/push|
 
 Python 为固定 `3.12.14`。科学与运输都是标准库；不安装 numpy/scipy，不启动 Node，不恢复78源，不 import 原 native、RHS、J、QR或求解模块。checkout 仍是固定 `actions/checkout@11d5960a326750d5838078e36cf38b85af677262`，setup-python 仍是 `a26af69be951a213d495a4c3e4e4022e16d87065`，upload-artifact 仍是 `ea165f8d65b6e75b540449e92b4886f43607fa02`。
 
@@ -34,10 +34,10 @@ Python 为固定 `3.12.14`。科学与运输都是标准库；不安装 numpy/sc
 
 ## 3. 两个实际 artifact 与必要单块
 
-| 输入 | 完整固定 tuple |
+|输入|完整固定 tuple|
 |---|---|
-| 实际83 | run `43668743706`，source `8d199eda5c1f1df162ded244e8dfd012e0c8d127`；artifact `14143009723`，name `visible-mainline-modelresponse-43668743706-1`；ZIP 48375172 B，SHA `9eadec9633a1260597268a760b5870bf59bd18ef808e8c5eb6ac5e006df5634c` |
-| 原73 | run `43657001633`，source `9515d5aaf7c68f8efd366438d6bd81ce73c3486f`；artifact `14141540502`，name `visible-mainline-nojprimalnative-43657001633-1`；完整 ZIP 1752742419 B，SHA `3430597bc72c02c387b62fd908b229c87c7caa01d4d14e2599c66f834480eef9` |
+|实际83|run `43668743706`，source `8d199eda5c1f1df162ded244e8dfd012e0c8d127`；artifact `14143009723`，name `visible-mainline-modelresponse-43668743706-1`；ZIP 48375172 B，SHA `9eadec9633a1260597268a760b5870bf59bd18ef808e8c5eb6ac5e006df5634c`|
+|原73|run `43657001633`，source `9515d5aaf7c68f8efd366438d6bd81ce73c3486f`；artifact `14141540502`，name `visible-mainline-nojprimalnative-43657001633-1`；完整 ZIP 1752742419 B，SHA `3430597bc72c02c387b62fd908b229c87c7caa01d4d14e2599c66f834480eef9`|
 
 83完整提取。原73下载、完整流式大小／SHA验证后，只提取：
 
@@ -101,12 +101,12 @@ python -u "$VISIBLE_COMPUTATIONS/exact_20261115_actual83_four_row_state_formatio
 
 这是**新的科学算术**，不是byte-only读者。step名称明确写`Compute new exact contributions...`，没有凭据环境。它只对以下原行计算全部224入列和出端直接负项，按原83八向量行账核总和；相邻词／精确比例／最近偶数舍入同样只在此Actions step运行。
 
-| global row | stage／local row | 入端节点 | 出端节点 |
+|global row|stage／local row|入端节点|出端节点|
 |---:|---|---:|---:|
-| 2539 | 10／187，Pi76 | 11 | 10 |
-| 2536 | 10／184，Pi73 | 11 | 10 |
-| 2762 | 11／186，Pi75 | 12 | 11 |
-| 2128 | 9／0，Q1 | 10 | 9 |
+|2539|10／187，Pi76|11|10|
+|2536|10／184，Pi73|11|10|
+|2762|11／186，Pi75|12|11|
+|2128|9／0，Q1|10|9|
 
 完整896个相关状态坐标、全部列、原sigma、实际flow输出／目标词与已经归一的norm标量分开保全。它不再把norm除一次sigma。原alpha仍1/512；没有新RHS/J/ODE、QR、solve或trial，没有改变eta、容差、原方向或接受规则。
 
@@ -134,12 +134,12 @@ visible-mainline-modelresponse-${run_id}-${run_attempt}
 
 比较基准固定为实际83源提交`8d199eda5c1f1df162ded244e8dfd012e0c8d127`：
 
-| 比较文件 | 字节 | SHA256 |
+|比较文件|字节|SHA256|
 |---|---:|---|
-| 原83 workflow | 14152 | `54e24e4527e58a5b4c2f67f32be89f3ff9de5c5af0adb1d8a8aa22f2e6936bf4` |
-| 原83 request | 5120 | `90da387ca0e9fa57b22e89bce34a8692f1e4e1ffa993542d5b38be9f175c68b8` |
-| `request91-workflow-versus-published83.diff` | 24711 | `e0ca709ba7ec5486769a144ab24cc517ee94503f41d5889f4c37aed1668987e3` |
-| `request91-request-versus-published83.diff` | 9817 | `6342837b17c1577620a5cc718b4aea45f0686aba2d965dcc00ee1292297d306f` |
+|原83 workflow|14152|`54e24e4527e58a5b4c2f67f32be89f3ff9de5c5af0adb1d8a8aa22f2e6936bf4`|
+|原83 request|5120|`90da387ca0e9fa57b22e89bce34a8692f1e4e1ffa993542d5b38be9f175c68b8`|
+|`request91-workflow-versus-published83.diff`|24711|`e0ca709ba7ec5486769a144ab24cc517ee94503f41d5889f4c37aed1668987e3`|
+|`request91-request-versus-published83.diff`|9817|`6342837b17c1577620a5cc718b4aea45f0686aba2d965dcc00ee1292297d306f`|
 
 保留原checkout/setup/upload版本、公共repository、普通publisher、lane和partial evidence规则。新trigger、concurrency、输出根和请求独立；原一次noJ+全系统exact步被两个原件取入与四行诊断替换。原20源闭包收为真正调用的3源加publisher；Node、numpy/scipy、原78恢复以及83的R276小参考输入都不再是运行依赖。原R276/83科学事实通过83实际固定result和input-binding读取，不再复算。
 

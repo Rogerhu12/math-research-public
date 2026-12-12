@@ -12,13 +12,13 @@
 
 使用以下原来源及其原条件，不重写它们的数学论证。
 
-| 来源 | 本结论实际使用的接口 | 仍由原来源负责的内容 |
+|来源|本结论实际使用的接口|仍由原来源负责的内容|
 |---|---|---|
-| [R400](R400-current-continuous-ten-frozen450-and-complete-prefix-metric-binding.md) | `AccurateTenTarget` 的完整 tree、pieces、supports、十系数及 `closed_range` | 真450/完整338+112/两mean/FD/final 来源，准确与数值长度分列，所有分片和控制支撑 |
-| [R416](R416-current-C-cut-atlas-compatibility-and-accurate-geometric-patch.md) | `AccurateCutModel`、`new_exact_field`、`AccurateCutBundle.evaluate` | 原准确 cut DAG、三阶公共图、原675完整六 jet 和两反射片 |
-| [R489](R489-same-C-complete-head-recomputation-and-cut-enclosure-intersection.md) | 实际同 job 原 f12f 重算与原1c39完整 cut；`semantic_bindings`、`intersect` | 全1440/six、所有原根族、同一原 cut、完整原输入相等、原绝对钟、原进程所有权与 partial |
-| 原72c factory | `Tree.evaluate`、`Box`、`piece_range` | 对同一原表达式的向外区间运算，未分离或选取原 C 关系 |
-| 原675 active engine | `ExactFiniteField` 与完整 active 六 jet | 原 Hermite/FFT/B/注册/材料表达式、全部节点及所有角模态 |
+|[R400](R400-current-continuous-ten-frozen450-and-complete-prefix-metric-binding.md)|`AccurateTenTarget` 的完整 tree、pieces、supports、十系数及 `closed_range`|真450/完整338+112/两mean/FD/final 来源，准确与数值长度分列，所有分片和控制支撑|
+|[R416](R416-current-C-cut-atlas-compatibility-and-accurate-geometric-patch.md)|`AccurateCutModel`、`new_exact_field`、`AccurateCutBundle.evaluate`|原准确 cut DAG、三阶公共图、原675完整六 jet 和两反射片|
+|[R489](R489-same-C-complete-head-recomputation-and-cut-enclosure-intersection.md)|实际同 job 原 f12f 重算与原1c39完整 cut；`semantic_bindings`、`intersect`|全1440/six、所有原根族、同一原 cut、完整原输入相等、原绝对钟、原进程所有权与 partial|
+|原72c factory|`Tree.evaluate`、`Box`、`piece_range`|对同一原表达式的向外区间运算，未分离或选取原 C 关系|
+|原675 active engine|`ExactFiniteField` 与完整 active 六 jet|原 Hermite/FFT/B/注册/材料表达式、全部节点及所有角模态|
 
 新入口先让原 R416 loader 真正返回其完整绑定的 `AccurateCutBundle`。该原加载若未完成，新组件保未付；它不借新叶盒补造一个 accepted 场或越过原来源责任。加载后为 target 和六 jet 视图分别建立自己的 cache，不替换旧模块全局或定义字节。
 
@@ -138,16 +138,16 @@ $$
 
 ## 492.7 必须保留的消费边界
 
-| 量或责任 | 本组件是否真正读取新三叶 | 完成范围 |
+|量或责任|本组件是否真正读取新三叶|完成范围|
 |---|---:|---|
-| 原完整 accurate target DAG、$L^*$、每个 prefix 候选三 jet | 是 | 新 view 与原完整 `closed_range` 正文 |
-| cut 的 $k,v_c,b_c,c_c,m_1,m_2,m_3$ | 是 | 同一追加 DAG；系数不取中点 |
-| active cut patch 的完整六 jet | 是 | 原675/416公式实际调用新乘子 |
-| 原 prefix/native/B 的定义字词、材料映射和十参数 | 不变 | 不重求、不覆写、不产生新接受 |
-| 任意 tail 半径上的 $E_C(r)$ whole/live query | 否 | 没有安装新 R426 provider，没有自动继承 R489 新 query 结果 |
-| 原 R418/R459 全闭域误差与 R422/R435 reach、R425 held | 否 | 没有执行或登记这些外层来源 |
-| R441/R451/R464 的生成来源族 | 否 | 本次仅原 R400/R416；后继须真实登记其完整来源 |
-| 原求解残差到全域 relative-metric floor | 否 | 仍无传递界；不把 solver 容差换单位解释 |
+|原完整 accurate target DAG、$L^*$、每个 prefix 候选三 jet|是|新 view 与原完整 `closed_range` 正文|
+|cut 的 $k,v_c,b_c,c_c,m_1,m_2,m_3$|是|同一追加 DAG；系数不取中点|
+|active cut patch 的完整六 jet|是|原675/416公式实际调用新乘子|
+|原 prefix/native/B 的定义字词、材料映射和十参数|不变|不重求、不覆写、不产生新接受|
+|任意 tail 半径上的 $E_C(r)$ whole/live query|否|没有安装新 R426 provider，没有自动继承 R489 新 query 结果|
+|原 R418/R459 全闭域误差与 R422/R435 reach、R425 held|否|没有执行或登记这些外层来源|
+|R441/R451/R464 的生成来源族|否|本次仅原 R400/R416；后继须真实登记其完整来源|
+|原求解残差到全域 relative-metric floor|否|仍无传递界；不把 solver 容差换单位解释|
 
 特别地，target 与 cut patch 变紧不能被写成“整条 metric 链已变紧”。原 tail 的 $E_C(r)$ 包围若仍固定，其误差范围依旧保留。反之，本组件也不要求一个未来全域误差成功才允许原 BVP 继续。
 

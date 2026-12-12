@@ -44,17 +44,17 @@ python computations/geometry_20261115_six_control_full112.py \
 
 Recipe 的必需字段如下；λ没有默认值：
 
-| 字段 | 明确合同 |
+|字段|明确合同|
 |---|---|
-| `schema` | `explicit-six-control-three-active-nonzero112-recipe-v1` |
-| `parameter_order` | `[p1,p2,p3,theta1,theta2,theta3]` 字符串列表 |
-| `active_parameter_indices` / `frozen_parameter_indices` | `[0,1,2]` / `[3,4,5]` |
-| `initial_six_parameters` | 六个实际有限数，作为新求解的初猜 |
-| `lambda_target` | 显式数值，当前直线目标路径范围 `0 < λ <= 1` |
-| `field_modes` / `field_angular_quadrature` | `112` / `2048`；与边界4096角区分 |
-| `initial_guess_kind` | `fresh-circle-low-three-linear` 或 `same-family-complete-field` |
-| `source_input_sha256` | 下列原四件实际输入SHA映射 |
-| `continuation_sha256` | 仅后一种初猜必需，绑定 `--continuation` 的实际原字节 |
+|`schema`|`explicit-six-control-three-active-nonzero112-recipe-v1`|
+|`parameter_order`|`[p1,p2,p3,theta1,theta2,theta3]` 字符串列表|
+|`active_parameter_indices` / `frozen_parameter_indices`|`[0,1,2]` / `[3,4,5]`|
+|`initial_six_parameters`|六个实际有限数，作为新求解的初猜|
+|`lambda_target`|显式数值，当前直线目标路径范围 `0 < λ <= 1`|
+|`field_modes` / `field_angular_quadrature`|`112` / `2048`；与边界4096角区分|
+|`initial_guess_kind`|`fresh-circle-low-three-linear` 或 `same-family-complete-field`|
+|`source_input_sha256`|下列原四件实际输入SHA映射|
+|`continuation_sha256`|仅后一种初猜必需，绑定 `--continuation` 的实际原字节|
 
 四数学原件按原 `constrained_trust_warm.EXPECTED` 保留：
 
@@ -88,16 +88,16 @@ FD通过后，同一 live owner 交给原full-DN。原outer当前H调用、每�
 
 核心直接pin如下，完整20项在新源 `PINS`；原core `FROZEN_SOURCES` 与family原检查仍执行：
 
-| 直接核心源码 | SHA-256 |
+|直接核心源码|SHA-256|
 |---|---|
-| `geometry_20261115_small_core_six_control_family.py` | `79464f9c6af8863d3c65254701a858f067881b22ca80dba24bacf2bfea484acf` |
-| `geometry_20261114_full_dn_solve.py` | `c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162` |
-| `geometry_20261114_lifted_modes_banded_full_dn.py` | `390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4` |
-| `geometry_20261114_projected_core_bvp.py` | `2326720f124d2edc40e63089f8e07d6671e053ff108281efb59091d919f15c5b` |
-| `geometry_20261114_full_dn_augmented.py` | `f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e` |
-| `geometry_20261114_physical_test_boundary.py` | `3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681` |
-| `geometry_20261114_physical_test_response.py` | `83ce387778fb90209e841fc841a81ed3d99e15181d6e86210ec1244fde017e79` |
-| `geometry_20261114_full_dn_response.py` | `38d21971b3b0d462f8cf1b8f0a1cd174a28db3dcba450e89d0d0baecc5e26e74` |
+|`geometry_20261115_small_core_six_control_family.py`|`79464f9c6af8863d3c65254701a858f067881b22ca80dba24bacf2bfea484acf`|
+|`geometry_20261114_full_dn_solve.py`|`c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162`|
+|`geometry_20261114_lifted_modes_banded_full_dn.py`|`390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4`|
+|`geometry_20261114_projected_core_bvp.py`|`2326720f124d2edc40e63089f8e07d6671e053ff108281efb59091d919f15c5b`|
+|`geometry_20261114_full_dn_augmented.py`|`f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e`|
+|`geometry_20261114_physical_test_boundary.py`|`3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681`|
+|`geometry_20261114_physical_test_response.py`|`83ce387778fb90209e841fc841a81ed3d99e15181d6e86210ec1244fde017e79`|
+|`geometry_20261114_full_dn_response.py`|`38d21971b3b0d462f8cf1b8f0a1cd174a28db3dcba450e89d0d0baecc5e26e74`|
 
 保留完整338物理方程、112常数core、三active常数方程；原完整band LU、原17次Newton回溯、固定1e−6 collocation/frozen-physical RMS、1e−11 BC、原外轮、新H真实BC重算与最终fresh native J/audit均不改。原rho/material逆图域guard仍在原core；全部112 native右行与core/active导数完整保留。
 
@@ -120,10 +120,10 @@ FD通过后，同一 live owner 交给原full-DN。原outer当前H调用、每�
 
 当前公开HEAD已删除可重算ready数据，必须沿已实际支付的113恢复方法，从历史提交 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复两份原字节到 `RUNNER_TEMP`，再使用客户端已经存在的环境槽：
 
-| 环境槽 | 原 notes 文件 | 字节数 | SHA-256 |
+|环境槽|原 notes 文件|字节数|SHA-256|
 |---|---|---:|---|
-| `VISIBLE_FLEX_FROZEN_LEDGER_READY` | `2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| `VISIBLE_FLEX_FROZEN_STORED_READY` | `2026-11-13-strong-m28-recovered-full-audit-r1-ready.json` | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
+|`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
+|`VISIBLE_FLEX_FROZEN_STORED_READY`|`2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
 
 另外必须通过原 `exact_20261114_public_resume.prepare_public_source` 恢复完整78份公开原source及其原manifest。两ready仅供原冻结几何/参数工厂使用，不是本次非零112 native接受锚。没有从actual91、95或103的失败checkpoint导入一个accepted标志，也没有借用它们的J或残差。
 

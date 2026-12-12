@@ -24,14 +24,14 @@ full original three-equation merit = 8016828215.536017
 
 |项目|原件身份|
 |---|---|
-| 运行 | [43672921972](https://github.com/Rogerhu12/math-research-public/actions/runs/43672921972)，job `132686715503`，全部 success |
-| 触发源码 | `1755a4f414a77d41d85eae9a0e1625f55a74be90` |
-| Artifact | `14144239294`，`visible-mainline-smallcoreresonance-43672921972-1`，676336 B |
-| 原 ZIP SHA256 | `f10832bad2ebf3b48a4da501bc0a50b7556e7a839eb86ddd532cab497338d74a` |
-| 新入口 | `geometry_20261115_small_core_p3_inner_root_search.py`，43598 B，`3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9` |
-| 原完整 status | `small-core-p3-inner-root/p3-inner-root-status.json`，498765 B，`e822be884ac07e2b2c46ac7aba7f589ba5233e86cdbb33ad9c95108cc8dca01e` |
-| 原事件账 | `large-arrays/original-model-evaluations.jsonl`，2039245 B，`e1b087a4c9581c46226292a9bede43af1e93466457e6477a19222516f94bd0f1` |
-| 原运行时间 | `16.914463108000007` s |
+|运行|[43672921972](https://github.com/Rogerhu12/math-research-public/actions/runs/43672921972)，job `132686715503`，全部 success|
+|触发源码|`1755a4f414a77d41d85eae9a0e1625f55a74be90`|
+|Artifact|`14144239294`，`visible-mainline-smallcoreresonance-43672921972-1`，676336 B|
+|原 ZIP SHA256|`f10832bad2ebf3b48a4da501bc0a50b7556e7a839eb86ddd532cab497338d74a`|
+|新入口|`geometry_20261115_small_core_p3_inner_root_search.py`，43598 B，`3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9`|
+|原完整 status|`small-core-p3-inner-root/p3-inner-root-status.json`，498765 B，`e822be884ac07e2b2c46ac7aba7f589ba5233e86cdbb33ad9c95108cc8dca01e`|
+|原事件账|`large-arrays/original-model-evaluations.jsonl`，2039245 B，`e1b087a4c9581c46226292a9bede43af1e93466457e6477a19222516f94bd0f1`|
+|原运行时间|`16.914463108000007` s|
 |环境|Python 3.12.14；NumPy 2.3.5；SciPy 1.17.0；python-flint 0.9.0；BLAS 单线程|
 
 根代理已完成原 ZIP 的官方元数据、大小、SHA、CRC 和完整下载核验。本审计不再次下载，不把解包文件哈希冒作另一遍完整 ZIP 核验。
@@ -48,27 +48,27 @@ full original three-equation merit = 8016828215.536017
 
 |输入|原 SHA256|
 |---|---|
-| accepted | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| prepared | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| true T112 zero anchor | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| tail config | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|prepared|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|true T112 zero anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|tail config|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 本轮 71 个 request source pin 的完整源文件逐 SHA 核对。实际生产者登记的 12 源全部属于这 71 件，名单如下；完整 SHA 列表在字节审计和 literal 中保留：
 
 |完整源文件名|SHA256|
 |---|---|
-| `geometry_20261114_constrained_collocation.py` | `70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8` |
-| `geometry_20261114_constrained_trust_warm.py` | `5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2` |
-| `geometry_20261114_direct_operator_cell.py` | `1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce` |
-| `geometry_20261114_full_dn_augmented.py` | `f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e` |
-| `geometry_20261114_full_dn_boundary.py` | `4517274cc4e79a7264d5980e79bbd209d73761f86ae7b015a2fa5671cca35ca2` |
-| `geometry_20261114_full_prefix_operator.py` | `a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703` |
-| `geometry_20261114_lifted_modes_profile.py` | `13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5` |
-| `geometry_20261114_physical_test_boundary.py` | `3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681` |
-| `geometry_20261114_small_core_resonance.py` | `3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5` |
-| `geometry_20261115_small_core_damped_resume.py` | `ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a` |
-| `geometry_20261115_small_core_damped_search.py` | `1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728` |
-| `geometry_20261115_small_core_p3_inner_root_search.py` | `3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9` |
+|`geometry_20261114_constrained_collocation.py`|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`|
+|`geometry_20261114_constrained_trust_warm.py`|`5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2`|
+|`geometry_20261114_direct_operator_cell.py`|`1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce`|
+|`geometry_20261114_full_dn_augmented.py`|`f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e`|
+|`geometry_20261114_full_dn_boundary.py`|`4517274cc4e79a7264d5980e79bbd209d73761f86ae7b015a2fa5671cca35ca2`|
+|`geometry_20261114_full_prefix_operator.py`|`a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703`|
+|`geometry_20261114_lifted_modes_profile.py`|`13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5`|
+|`geometry_20261114_physical_test_boundary.py`|`3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681`|
+|`geometry_20261114_small_core_resonance.py`|`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`|
+|`geometry_20261115_small_core_damped_resume.py`|`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`|
+|`geometry_20261115_small_core_damped_search.py`|`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`|
+|`geometry_20261115_small_core_p3_inner_root_search.py`|`3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9`|
 
 其中 `small_core_damped_resume.py` 和 `small_core_damped_search.py` 是父件的不可变来源身份，本次没有执行它们的方向搜索。真正执行的是原 `3b9c45ab…` 的方程、参数 Jacobian、description/FD、Arb 和圆形参考函数，加新 `3b48efd7…` 的内层/外层流程。恢复原 78 个公开数值源的完整运行收据，与冻结 `source-dependencies.json` 的 78 项逐项一致；这 78 件没有在本审计中重新恢复 payload，不能把它们混同于已另核完整源字节的 71 件。
 
@@ -113,7 +113,7 @@ v_{1:2}=D^{-1}z,\quad v_3=t\,v_{1:2}.$$
 
 ## 5. 三个外层完整模型与真实接受
 
-| 外层 | 保存的起点 merit | 原完整 $r^TJv$ | 实际外层 trial 数 | 接受 α | 接受后 merit |
+|外层|保存的起点 merit|原完整 $r^TJv$|实际外层 trial 数|接受 α|接受后 merit|
 |---|---|---|---|---|---|
 |0|11103779210.306698|-22096861360.409607|12|0.00048828125|11097889913.755127|
 |1|11097889913.755127|-22085295041.22349|6|0.03125|8016828215.536017|
@@ -151,45 +151,45 @@ outer2: [-0.09361803547736551, -0.4794508453238373, 0.03459895985808484]
 
 |inner call|原上下文|usable|原最后 d3|原最后完整 merit|原停止类别|
 |---|---|---|---|---|---|
-| 1 | `initial-p3-projection` | true | 7.66934330559616e-09 | 11103779210.306698 | 达到阈值及有限非零 J33 |
-| 2 | `outer-0/trial-0` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 3 | `outer-0/trial-1` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 4 | `outer-0/trial-2` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 5 | `outer-0/trial-3` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 6 | `outer-0/trial-4` | false | 2.4911659375695394e-06 | 1267728367593.8555 | 12 次更新预算用尽 |
-| 7 | `outer-0/trial-5` | false | -3.387120706323937e-07 | 1827926942.3487906 | 20 档内层回溯未严格减小 |
-| 8 | `outer-0/trial-6` | false | -6.152512115466073e-08 | 9893251365.454515 | 20 档内层回溯未严格减小 |
-| 9 | `outer-0/trial-7` | true | 7.282183562217458e-09 | 12729624067.192156 | 达到阈值及有限非零 J33 |
-| 10 | `outer-0/trial-8` | true | 2.4118168646714054e-09 | 11354831568.56619 | 达到阈值及有限非零 J33 |
-| 11 | `outer-0/trial-9` | false | -1.2526601617061516e-08 | 11139454010.57229 | 20 档内层回溯未严格减小 |
-| 12 | `outer-0/trial-10` | true | 7.056618096633197e-09 | 11101759888.159971 | 达到阈值及有限非零 J33 |
-| 13 | `outer-0/trial-11` | true | -3.3766514158871906e-10 | 11097889913.755127 | 达到阈值及有限非零 J33 |
-| 14 | `outer-1/trial-0` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 15 | `outer-1/trial-1` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 16 | `outer-1/trial-2` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 17 | `outer-1/trial-3` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 18 | `outer-1/trial-4` | false | 无末点 | 无末点 | 原 seed scalar 域失败 |
-| 19 | `outer-1/trial-5` | true | -7.863297485366516e-09 | 8016828215.536017 | 达到阈值及有限非零 J33 |
-| 20 | `outer-2/trial-0` | false | 6.186601208667958e-08 | 3483426293.632159 | 20 档内层回溯未严格减小 |
-| 21 | `outer-2/trial-1` | false | -1.4999553547574013e-08 | 3363859873.8268824 | 20 档内层回溯未严格减小 |
-| 22 | `outer-2/trial-2` | false | -1.124915613211902e-07 | 4920474824.949216 | 20 档内层回溯未严格减小 |
-| 23 | `outer-2/trial-3` | false | -1.3014961171634032e-07 | 6252478201.688606 | 20 档内层回溯未严格减小 |
-| 24 | `outer-2/trial-4` | false | 2.228434184637848e-07 | 7077898908.677434 | 20 档内层回溯未严格减小 |
-| 25 | `outer-2/trial-5` | false | 1.4647801434633512e-07 | 7532894238.799508 | 20 档内层回溯未严格减小 |
-| 26 | `outer-2/trial-6` | false | 2.5019127420592563e-07 | 7771213905.447669 | 20 档内层回溯未严格减小 |
-| 27 | `outer-2/trial-7` | false | 2.4002876394813022e-08 | 7893105848.53024 | 20 档内层回溯未严格减小 |
-| 28 | `outer-2/trial-8` | false | 2.2667065392289326e-07 | 7954737830.845463 | 20 档内层回溯未严格减小 |
-| 29 | `outer-2/trial-9` | false | -7.336020784853153e-08 | 7985725674.707881 | 20 档内层回溯未严格减小 |
-| 30 | `outer-2/trial-10` | false | -5.109569565977384e-08 | 8001262602.084073 | 20 档内层回溯未严格减小 |
-| 31 | `outer-2/trial-11` | false | -1.800587807066628e-08 | 8009041822.322072 | 20 档内层回溯未严格减小 |
-| 32 | `outer-2/trial-12` | false | -1.3096087690851743e-08 | 8012934122.193339 | 20 档内层回溯未严格减小 |
-| 33 | `outer-2/trial-13` | false | 1.1702114451235535e-07 | 8014880944.680111 | 20 档内层回溯未严格减小 |
-| 34 | `outer-2/trial-14` | false | -5.723657916026359e-08 | 8015854524.067162 | 20 档内层回溯未严格减小 |
-| 35 | `outer-2/trial-15` | false | 1.961018517042043e-07 | 8016341355.782302 | 20 档内层回溯未严格减小 |
-| 36 | `outer-2/trial-16` | false | -2.876202839542652e-07 | 8016584782.156981 | 20 档内层回溯未严格减小 |
-| 37 | `outer-2/trial-17` | false | -6.747179638957879e-08 | 8016706497.975718 | 20 档内层回溯未严格减小 |
-| 38 | `outer-2/trial-18` | false | 1.9698801306290703e-08 | 8016767356.535457 | 20 档内层回溯未严格减小 |
-| 39 | `outer-2/trial-19` | false | -3.3492956272133945e-08 | 8016797785.963466 | 20 档内层回溯未严格减小 |
+|1|`initial-p3-projection`|true|7.66934330559616e-09|11103779210.306698|达到阈值及有限非零 J33|
+|2|`outer-0/trial-0`|false|无末点|无末点|原 seed scalar 域失败|
+|3|`outer-0/trial-1`|false|无末点|无末点|原 seed scalar 域失败|
+|4|`outer-0/trial-2`|false|无末点|无末点|原 seed scalar 域失败|
+|5|`outer-0/trial-3`|false|无末点|无末点|原 seed scalar 域失败|
+|6|`outer-0/trial-4`|false|2.4911659375695394e-06|1267728367593.8555|12 次更新预算用尽|
+|7|`outer-0/trial-5`|false|-3.387120706323937e-07|1827926942.3487906|20 档内层回溯未严格减小|
+|8|`outer-0/trial-6`|false|-6.152512115466073e-08|9893251365.454515|20 档内层回溯未严格减小|
+|9|`outer-0/trial-7`|true|7.282183562217458e-09|12729624067.192156|达到阈值及有限非零 J33|
+|10|`outer-0/trial-8`|true|2.4118168646714054e-09|11354831568.56619|达到阈值及有限非零 J33|
+|11|`outer-0/trial-9`|false|-1.2526601617061516e-08|11139454010.57229|20 档内层回溯未严格减小|
+|12|`outer-0/trial-10`|true|7.056618096633197e-09|11101759888.159971|达到阈值及有限非零 J33|
+|13|`outer-0/trial-11`|true|-3.3766514158871906e-10|11097889913.755127|达到阈值及有限非零 J33|
+|14|`outer-1/trial-0`|false|无末点|无末点|原 seed scalar 域失败|
+|15|`outer-1/trial-1`|false|无末点|无末点|原 seed scalar 域失败|
+|16|`outer-1/trial-2`|false|无末点|无末点|原 seed scalar 域失败|
+|17|`outer-1/trial-3`|false|无末点|无末点|原 seed scalar 域失败|
+|18|`outer-1/trial-4`|false|无末点|无末点|原 seed scalar 域失败|
+|19|`outer-1/trial-5`|true|-7.863297485366516e-09|8016828215.536017|达到阈值及有限非零 J33|
+|20|`outer-2/trial-0`|false|6.186601208667958e-08|3483426293.632159|20 档内层回溯未严格减小|
+|21|`outer-2/trial-1`|false|-1.4999553547574013e-08|3363859873.8268824|20 档内层回溯未严格减小|
+|22|`outer-2/trial-2`|false|-1.124915613211902e-07|4920474824.949216|20 档内层回溯未严格减小|
+|23|`outer-2/trial-3`|false|-1.3014961171634032e-07|6252478201.688606|20 档内层回溯未严格减小|
+|24|`outer-2/trial-4`|false|2.228434184637848e-07|7077898908.677434|20 档内层回溯未严格减小|
+|25|`outer-2/trial-5`|false|1.4647801434633512e-07|7532894238.799508|20 档内层回溯未严格减小|
+|26|`outer-2/trial-6`|false|2.5019127420592563e-07|7771213905.447669|20 档内层回溯未严格减小|
+|27|`outer-2/trial-7`|false|2.4002876394813022e-08|7893105848.53024|20 档内层回溯未严格减小|
+|28|`outer-2/trial-8`|false|2.2667065392289326e-07|7954737830.845463|20 档内层回溯未严格减小|
+|29|`outer-2/trial-9`|false|-7.336020784853153e-08|7985725674.707881|20 档内层回溯未严格减小|
+|30|`outer-2/trial-10`|false|-5.109569565977384e-08|8001262602.084073|20 档内层回溯未严格减小|
+|31|`outer-2/trial-11`|false|-1.800587807066628e-08|8009041822.322072|20 档内层回溯未严格减小|
+|32|`outer-2/trial-12`|false|-1.3096087690851743e-08|8012934122.193339|20 档内层回溯未严格减小|
+|33|`outer-2/trial-13`|false|1.1702114451235535e-07|8014880944.680111|20 档内层回溯未严格减小|
+|34|`outer-2/trial-14`|false|-5.723657916026359e-08|8015854524.067162|20 档内层回溯未严格减小|
+|35|`outer-2/trial-15`|false|1.961018517042043e-07|8016341355.782302|20 档内层回溯未严格减小|
+|36|`outer-2/trial-16`|false|-2.876202839542652e-07|8016584782.156981|20 档内层回溯未严格减小|
+|37|`outer-2/trial-17`|false|-6.747179638957879e-08|8016706497.975718|20 档内层回溯未严格减小|
+|38|`outer-2/trial-18`|false|1.9698801306290703e-08|8016767356.535457|20 档内层回溯未严格减小|
+|39|`outer-2/trial-19`|false|-3.3492956272133945e-08|8016797785.963466|20 档内层回溯未严格减小|
 
 全 39 份原报告包含 161 个内层完整 J 记录、698 条内层 trial 和 132 个采用的内层更新。额外的 fresh initial 与 final description 各提供一次完整 J，因此原事件总计 163 次 J 返回；没有 J 例外。原 evaluate 共 1262 次：773 次实参数、489 次复数步探针，1213 次返回、49 次原 scalar domain 例外。49 个例外均有原类型、参数与上下文，不被抹去或改成外层接受。
 
@@ -241,12 +241,12 @@ final description 在最终接受参数处重新调用了原 J，完整值是：
 
 |本附记文件|字节数|SHA256|
 |---|---|---|
-| [2026-11-15-actual92-byte-audit.json.gz](2026-11-15-actual92-byte-audit.json.gz) | 65135 | `dca47829ec3202809cb96e615d0909796d0fa4bbc4471cdd944bdf2a79f31409` |
-| [2026-11-15-actual92-literal-readout.json.gz](2026-11-15-actual92-literal-readout.json.gz) | 147957 | `1682edcc631e7dde0728852807d194d2f2307ac9d9f97fe5112a53b241253a4c` |
-| [2026-11-15-actual92-original-complete-status.json.gz](2026-11-15-actual92-original-complete-status.json.gz) | 33660 | `a2a8d60da59d332dcc833f696f7b7c16169142ca56a88c4fa4e093bce365a90f` |
-| [2026-11-15-actual92-original-evaluation-ledger.jsonl.gz](2026-11-15-actual92-original-evaluation-ledger.jsonl.gz) | 106191 | `e9013c86fc64c51fa7efce3abdfe07edf52fa67f0b4fc2012d6e928b0bc374e5` |
-| [2026-11-15-actual92-original-inner-reports.json.gz](2026-11-15-actual92-original-inner-reports.json.gz) | 129472 | `4885698c1582054dc0082ba813b2df95b729ae2a3783f0e10e253bb18fec7f5d` |
-| [2026-11-15-actual92-byte-audit-summary.json](2026-11-15-actual92-byte-audit-summary.json) | 4249 | `8a33bd80100236bcfeb3f6a9bd2fa71928dda482715ed40b400a861da4b456a7` |
+|[2026-11-15-actual92-byte-audit.json.gz](2026-11-15-actual92-byte-audit.json.gz)|65135|`dca47829ec3202809cb96e615d0909796d0fa4bbc4471cdd944bdf2a79f31409`|
+|[2026-11-15-actual92-literal-readout.json.gz](2026-11-15-actual92-literal-readout.json.gz)|147957|`1682edcc631e7dde0728852807d194d2f2307ac9d9f97fe5112a53b241253a4c`|
+|[2026-11-15-actual92-original-complete-status.json.gz](2026-11-15-actual92-original-complete-status.json.gz)|33660|`a2a8d60da59d332dcc833f696f7b7c16169142ca56a88c4fa4e093bce365a90f`|
+|[2026-11-15-actual92-original-evaluation-ledger.jsonl.gz](2026-11-15-actual92-original-evaluation-ledger.jsonl.gz)|106191|`e9013c86fc64c51fa7efce3abdfe07edf52fa67f0b4fc2012d6e928b0bc374e5`|
+|[2026-11-15-actual92-original-inner-reports.json.gz](2026-11-15-actual92-original-inner-reports.json.gz)|129472|`4885698c1582054dc0082ba813b2df95b729ae2a3783f0e10e253bb18fec7f5d`|
+|[2026-11-15-actual92-byte-audit-summary.json](2026-11-15-actual92-byte-audit-summary.json)|4249|`8a33bd80100236bcfeb3f6a9bd2fa71928dda482715ed40b400a861da4b456a7`|
 
 Actual92 支持一个具体后继算法选择：把最后实际有限内层点和该点 fresh 完整 J 作为可检验候选，并把非零实际 d3 保留在完整线性模型中，而不因未达到近似内根阈值就完全放弃外层原 merit 判断。这不是宣布这些点已经接受，也不改变最终原 unit/full112 阈值。若下一方法采用含 normal restoration 的完整线性消去，必须将实际 d3 的 normal offset 写进原模型，并继续由原 full3 merit、真实 gdot、域和原回溯裁定。
 

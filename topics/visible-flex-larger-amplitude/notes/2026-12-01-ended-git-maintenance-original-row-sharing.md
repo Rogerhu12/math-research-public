@@ -6,11 +6,11 @@ These three files record completed workspace Git maintenance and completed delet
 
 All three original files are fixed at public commit `5ca331c4626d87177ceff4778ad427887ad4bd9f`, at the same full topic paths recorded in their bindings. Each complete body was read and its full bytes, Git identity and SHA-256 checked, after metadata confirmed a size below 100000 bytes.
 
-| Original filename | Whole bytes | Git blob | SHA-256 |
-| --- | ---: | --- | --- |
-| `2026-11-13-root-git_midx_maintenance_20261113T1334-before.json` | 99434 | `f69b12c08cdbfe061fc5e85a2f689ba91d4b0b1f` | `143af792dd608016ba6b23438658cd78d125b03d067c0888afa70738dbc5cf99` |
-| `2026-11-13-root-git_midx_maintenance_20261113T1347-final.json` | 24209 | `8f30268a7315f6cc3b75c2a398e3900a038389f1` | `993d0a2f2fa3cd3974d84634a0f23f4662a331a0305116d13dcefec79f8f9ecc` |
-| `2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json` | 43964 | `5051faaf4d8ff65616d2b02a3fedd76dc46ecd23` | `464345fed33732094f8a84f23c0d96949f042cb411e4145a3f900c29d04b0278` |
+|Original filename|Whole bytes|Git blob|SHA-256|
+|---|---:|---|---|
+|`2026-11-13-root-git_midx_maintenance_20261113T1334-before.json`|99434|`f69b12c08cdbfe061fc5e85a2f689ba91d4b0b1f`|`143af792dd608016ba6b23438658cd78d125b03d067c0888afa70738dbc5cf99`|
+|`2026-11-13-root-git_midx_maintenance_20261113T1347-final.json`|24209|`8f30268a7315f6cc3b75c2a398e3900a038389f1`|`993d0a2f2fa3cd3974d84634a0f23f4662a331a0305116d13dcefec79f8f9ecc`|
+|`2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json`|43964|`5051faaf4d8ff65616d2b02a3fedd76dc46ecd23`|`464345fed33732094f8a84f23c0d96949f042cb411e4145a3f900c29d04b0278`|
 
 The currently stored administrative tables contain 384 registered-pack rows, 31 index rows and 110 retired-backup rows. All 525 are exactly the existing original fields in table form. Every nonselected current field, including successful completion, timestamps, reference-preservation statements, OID identities, commands, original failures and disk counts, remains literal and unchanged. No new historical assertion is introduced.
 
@@ -27,11 +27,11 @@ node topics/visible-flex-larger-amplitude/scripts/restore_archived_git_pack_reco
 
 Each stage checks the entire reconstructed bytes/SHA-256/Git identity. Both stages were independently reproduced and every full output matched for all three files. The 99434-byte before record was read whole; nothing was sampled, split or recoded to bypass the body limit.
 
-| Current file | Old bytes | New bytes | Additional saved bytes |
-| --- | ---: | ---: | ---: |
-| `2026-11-13-root-git_midx_maintenance_20261113T1334-before.json` | 50611 | 4847 | 45764 |
-| `2026-11-13-root-git_midx_maintenance_20261113T1347-final.json` | 6670 | 3528 | 3142 |
-| `2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json` | 19616 | 2243 | 17373 |
+|Current file|Old bytes|New bytes|Additional saved bytes|
+|---|---:|---:|---:|
+|`2026-11-13-root-git_midx_maintenance_20261113T1334-before.json`|50611|4847|45764|
+|`2026-11-13-root-git_midx_maintenance_20261113T1347-final.json`|6670|3528|3142|
+|`2026-11-13-root-lowfree-completed-inactive-midx-backups-cleanup-20261113T1720.json`|19616|2243|17373|
 
 The three current files save 66279 bytes. The reader grows by 1085 bytes; previous table-formatting savings are excluded. The specification subtracts this note to give the final exact net before the root publisher's receipt and navigation changes.
 

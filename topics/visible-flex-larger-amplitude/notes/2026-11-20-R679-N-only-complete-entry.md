@@ -20,15 +20,15 @@
 
 主要复用项：
 
-| 角色 | 已有完整源及 SHA256 |
+|角色|已有完整源及 SHA256|
 |---|---|
-| M-only 中已有的 stdlib 目标/路径及实际 affine 检查函数 | `launch_frequency_only_fullclosed.py` — `eea174b983d20543a154df6fdb308bb5742c7f3bde04936c960fd572de267677` |
-| 自然父、末阻尼、全部真实位置 | `launch_refinement_from_full_report.py` — `4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60` |
-| exact-location 完整 AST 变换 | `launch_fixed_g_refinement_qp.py` — `100e57c66e1f5b592fe22570c6c7894a6ab75e082b714edfff42514098d5c622` |
-| 同场 canonical 模型核对 | `refine_fixed_g_fullclosed.py` — `2e8ae99813c105982b10b896606538c1c42baf0abf089457412b32e265d4411a` |
-| 纯 SOC 完整父绑定 | `derive_full_phi_parent_row_soc.py` — `805823e49970246bf532b65a0caefd88244b414ee52f8f555ff28b745d2fd30a` |
-| SOC 的真实末阻尼/已接受修正记录检查 | `launch_full_phi_parent_row_soc.py` — `9b7d50fd7d1a0332fc493f848688b792dff39fd2a1af4914349d048abe080d0a` |
-| PCG+SOC 完整父绑定 | `derive_full_phi_coarse_pcg_soc.py` — `40e8c42b8c66424d06ff08af8dff8d1505eff2b4f48ba905c9ae405000d2357e` |
+|M-only 中已有的 stdlib 目标/路径及实际 affine 检查函数|`launch_frequency_only_fullclosed.py` — `eea174b983d20543a154df6fdb308bb5742c7f3bde04936c960fd572de267677`|
+|自然父、末阻尼、全部真实位置|`launch_refinement_from_full_report.py` — `4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`|
+|exact-location 完整 AST 变换|`launch_fixed_g_refinement_qp.py` — `100e57c66e1f5b592fe22570c6c7894a6ab75e082b714edfff42514098d5c622`|
+|同场 canonical 模型核对|`refine_fixed_g_fullclosed.py` — `2e8ae99813c105982b10b896606538c1c42baf0abf089457412b32e265d4411a`|
+|纯 SOC 完整父绑定|`derive_full_phi_parent_row_soc.py` — `805823e49970246bf532b65a0caefd88244b414ee52f8f555ff28b745d2fd30a`|
+|SOC 的真实末阻尼/已接受修正记录检查|`launch_full_phi_parent_row_soc.py` — `9b7d50fd7d1a0332fc493f848688b792dff39fd2a1af4914349d048abe080d0a`|
+|PCG+SOC 完整父绑定|`derive_full_phi_coarse_pcg_soc.py` — `40e8c42b8c66424d06ff08af8dff8d1505eff2b4f48ba905c9ae405000d2357e`|
 
 这不是调用 M-only 执行路线：新源没有调用它的 `prepare` 或 `materialize`，只复用已经存在的小函数。原完整 original/R671 launcher 的 `--print-command` 用于取得冻结依赖路径和完整参数骨架；此路径只做 stdlib 源准备，不加载候选数组。
 
@@ -100,11 +100,11 @@ final 仍须来自本 exact parent bundle，N 为两倍、原模型/全部依赖
 
 小 reader 使用一个实际 $2N$ observed operator，随后依次 pack parent 和 final。每个 stage block 只取一次完整原 first jets，使用其 raw Gram 同时计算：
 
-| 分区 | 新 quarter 列 | orbit 总和 | 自己的归一分母 |
+|分区|新 quarter 列|orbit 总和|自己的归一分母|
 |---|---|---:|---:|
-| `even` | `0,2,...,2L` | $N$ | $WN$ |
-| `odd` | `1,3,...,2L-1` | $N$ | $WN$ |
-| `all` | 全部列 | $2N$ | $2WN$ |
+|`even`|`0,2,...,2L`|$N$|$WN$|
+|`odd`|`1,3,...,2L-1`|$N$|$WN$|
+|`all`|全部列|$2N$|$2WN$|
 
 这里 $N=4L$、$W=\sum_s w_s$。两端各 2、中间各 4 的原 quarter multiplicity 只用一次。每组有独立的 mean Phi、Frobenius SSE/mean、最大 Gram、最坏 stage/cell/u、new index、适用时 old index、literal `phi`/hex、理想 `phi/pi` 分数、minimum E/determinant 和实际最小归一权。
 
@@ -128,13 +128,13 @@ final 仍须来自本 exact parent bundle，N 为两倍、原模型/全部依赖
 
 主要输出均留 runner：
 
-| 文件 | 内容 |
+|文件|内容|
 |---|---|
-| `angle-plan.json` | 完整实际来源/参数/argv、父 binding、末阻尼、位置来源各自 N、执行阶段和返回状态 |
-| `complete-permanent-locations.json` | 准确解码后的完整旧位置输入 |
-| `solve/report.json`、`solve/final.npz` | 原完整 driver 在新 N 的真实返回；只读模式不存在 |
-| `complete-permanent-locations-final.json` | 自然 final 的新 N 位置和全部旧 literal 位置并集 |
-| `common-even-odd-readout.json` | parent/final 在同一新 operator 上的三份有限角统计及同函数差 |
+|`angle-plan.json`|完整实际来源/参数/argv、父 binding、末阻尼、位置来源各自 N、执行阶段和返回状态|
+|`complete-permanent-locations.json`|准确解码后的完整旧位置输入|
+|`solve/report.json`、`solve/final.npz`|原完整 driver 在新 N 的真实返回；只读模式不存在|
+|`complete-permanent-locations-final.json`|自然 final 的新 N 位置和全部旧 literal 位置并集|
+|`common-even-odd-readout.json`|parent/final 在同一新 operator 上的三份有限角统计及同函数差|
 
 适合公开紧凑摘要的 dot-path 包括：
 

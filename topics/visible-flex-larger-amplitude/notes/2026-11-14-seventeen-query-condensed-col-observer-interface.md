@@ -16,26 +16,26 @@ The original sixteen-query files remain unchanged. New files carry their own sch
 
 All paths below are relative to `computations/`.
 
-| File | Bytes | SHA256 |
+|File|Bytes|SHA256|
 |---|---:|---|
-| `geometry_20261114_seventeen_query_domain_operator.py` | 29119 | `5bb4f214d4d2505185448a9162c0d995bdb6c37168e6d9542dfe6202e8f21a41` |
-| `geometry_20261114_seventeen_query_condensed_warm.py` | 39496 | `f8131287af5d10653692f6e5b7c3cf8ee1d4f17757c3017007b20061598f317b` |
-| `geometry_20261114_seventeen_query_condensed_response.py` | 2616 | `f85fefd928e5ff7945e10082419e197b1b8c5cf3c4d00c1cdcd270380470bbbb` |
-| `geometry_20261114_seventeen_query_collocation_observer_warm.py` | 16724 | `4205f7322d67cac1c3e851fb5759612ea31288433a21b90fa55b8b8406916121` |
+|`geometry_20261114_seventeen_query_domain_operator.py`|29119|`5bb4f214d4d2505185448a9162c0d995bdb6c37168e6d9542dfe6202e8f21a41`|
+|`geometry_20261114_seventeen_query_condensed_warm.py`|39496|`f8131287af5d10653692f6e5b7c3cf8ee1d4f17757c3017007b20061598f317b`|
+|`geometry_20261114_seventeen_query_condensed_response.py`|2616|`f85fefd928e5ff7945e10082419e197b1b8c5cf3c4d00c1cdcd270380470bbbb`|
+|`geometry_20261114_seventeen_query_collocation_observer_warm.py`|16724|`4205f7322d67cac1c3e851fb5759612ea31288433a21b90fa55b8b8406916121`|
 
 The frozen sixteen-query mathematical parent has warm-source SHA `b5bfc20259b2d182ac881cf9dab7062912578fb489ef17940c259082bf184815` and operator SHA `a92efa1735832d144cb65d617beb2d9018d7822f5cc7d3846d00757abfb2db2a`. Its complete inherited dependency ledger is retained. The new observer pins the new mathematical entry directly; its read-only class body is the same as the actually executed request56 observer.
 
 The unchanged complete-H components are:
 
-| Component | SHA256 |
+|Component|SHA256|
 |---|---|
-| `exact_20261114_regularized_block_qr.py` | `596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722` |
-| `root_20261114_complete_local_qp_condensation.py` | `84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b` |
-| `geometry_20261114_condensed_local_inequality_qp.py` | `ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173` |
-| `geometry_20261114_constrained_collocation.py` | `70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8` |
-| `geometry_20261114_full_angle_projection_warm.py` | `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152` |
-| `geometry_20261114_full_angle_domain_operator.py` | `af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7` |
-| `geometry_20261114_constrained_trust_response.py` | `7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78` |
+|`exact_20261114_regularized_block_qr.py`|`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`|
+|`root_20261114_complete_local_qp_condensation.py`|`84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`|
+|`geometry_20261114_condensed_local_inequality_qp.py`|`ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`|
+|`geometry_20261114_constrained_collocation.py`|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`|
+|`geometry_20261114_full_angle_projection_warm.py`|`7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152`|
+|`geometry_20261114_full_angle_domain_operator.py`|`af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7`|
+|`geometry_20261114_constrained_trust_response.py`|`7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78`|
 
 ## 3. Exact typed rows and complete support
 
@@ -68,10 +68,10 @@ R270 uses the complete support468–483, not the fixed C support. It retains the
 
 The initial mathematical parent must be request56's actual pair:
 
-| Parent file | Original bytes | Original SHA256 |
+|Parent file|Original bytes|Original SHA256|
 |---|---:|---|
-| `warm-001.json.gz` | 4766901 | `5a5b9620cec8c48e6ca60d71b2a9db28d00b7112f04bde1fa7d6d4c7245cc5ae` |
-| `driver-status.json` | 1350695 | `e644ee2adf52f8b7684c2f4360672e627f2a19135aa889cb6df4afb898b1247b` |
+|`warm-001.json.gz`|4766901|`5a5b9620cec8c48e6ca60d71b2a9db28d00b7112f04bde1fa7d6d4c7245cc5ae`|
+|`driver-status.json`|1350695|`e644ee2adf52f8b7684c2f4360672e627f2a19135aa889cb6df4afb898b1247b`|
 
 The public directory is `notes/public-actions-43636630003-1-condensedqp/sixteen-condensed-warm/`. Its status is published as `driver-status.json.gz` (169659 bytes). Restore by transparent gzip decompression and validate the resulting original JSON bytes against the original status SHA. Do not serialize a parsed dictionary or compare the compressed SHA as though it identified the original status.
 

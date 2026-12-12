@@ -27,34 +27,34 @@
 
 参考为 dense 报告 f09148 及其原 304,031,712B 数组 4da176。下表的相对值均用完整 l2 范数，不是只抽样少数行。
 
-| 新 FFT 与已存 dense | 绝对最大差 | 相对 l2 差 |
+|新 FFT 与已存 dense|绝对最大差|相对 l2 差|
 |---|---:|---:|
-| 全部角值残差 | `2.8393287720973603e−11` | `6.613242718994191e−14` |
-| 同一完整方向 Jv | `1.9199433154426515e−9` | `8.380907938709269e−14` |
-| 同一完整权向量 Jᵀw | `5.974434316158295e−7` | `9.221622602948514e−14` |
+|全部角值残差|`2.8393287720973603e−11`|`6.613242718994191e−14`|
+|同一完整方向 Jv|`1.9199433154426515e−9`|`8.380907938709269e−14`|
+|同一完整权向量 Jᵀw|`5.974434316158295e−7`|`9.221622602948514e−14`|
 
 最后一项的完整伴随范数约 `1.801413715e7`，所以同时列绝对与相对差，不把绝对差写成零。FFT 自身的完整伴随内积差为
 `1.0160761121369433e−12`、相对 `2.7314500518220614e−14`。同一 complex-step 方向与 FFT Jv 的绝对最大差为 `5.4569682106375694e−12`、相对 `3.256132142088684e−16`；与已存 dense Jv 的相对差为 `8.380801124413678e−14`。
 
-| 操作 | 原 dense 秒 | 本次 FFT／缓存秒 |
+|操作|原 dense 秒|本次 FFT／缓存秒|
 |---|---:|---:|
-| 残差 | 2.0271 | .2450 |
-| Jv | 4.4168 | 1.1410 |
-| Jᵀw | 3.3726 | 1.0555 |
-| complex 输入路径 | 8.8351 | 1.3798 |
+|残差|2.0271|.2450|
+|Jv|4.4168|1.1410|
+|Jᵀw|3.3726|1.0555|
+|complex 输入路径|8.8351|1.3798|
 
 另付一次缓存构建 `.4784` 秒；本次含原数组读取／比较约 `6.2882` 秒。计时只描述当前机器／同一输入，不构成普遍加速保证，也不估算尚未执行的大预算非线性收敛。原初猜的 Gram≈147.4 失败状态不因实现等价而改善。
 
 ## 冻结身份与入口
 
-| 对象 | SHA256 |
+|对象|SHA256|
 |---|---|
-| dense 父算子 `parallel-geometry-fullclosed-gram-operator.py` | `e7aa70c3458f2b1bf823d19870da4e050d50125c31d161d94e2cc8c3cb384b6d` |
-| `parallel-geometry-fullclosed-gram-fft-v2.py` | `7ab7391f3d351a5c2314d3c136fe5aa708612bb53e45221d2c09efc0fb622211` |
-| `parallel-geometry-fullclosed-gram-actual-fft-compare-v2.py` | `9c0dcfae334333270e33cc6bcd47fe5a5eda4b5fb61cc548327944d5753afe20` |
-| 完整实际报告 `parallel-geometry-fullclosed-gram-actual-fft-compare.json` | `882e0c0fa8a1798e0c9cf70b6d4a2b8e1d3b9a8464f7d072159d284f9db5e408` |
-| 原 dense 报告 | `f09148db310f0229170207538ecc4d41c723d74130da6897c10bc06fd68e15c4` |
-| 原 dense 数组 | `4da17687a6856901d09d92f02ad0c7bd0cdf012475403fbf2f8488579cc0a05e` |
+|dense 父算子 `parallel-geometry-fullclosed-gram-operator.py`|`e7aa70c3458f2b1bf823d19870da4e050d50125c31d161d94e2cc8c3cb384b6d`|
+|`parallel-geometry-fullclosed-gram-fft-v2.py`|`7ab7391f3d351a5c2314d3c136fe5aa708612bb53e45221d2c09efc0fb622211`|
+|`parallel-geometry-fullclosed-gram-actual-fft-compare-v2.py`|`9c0dcfae334333270e33cc6bcd47fe5a5eda4b5fb61cc548327944d5753afe20`|
+|完整实际报告 `parallel-geometry-fullclosed-gram-actual-fft-compare.json`|`882e0c0fa8a1798e0c9cf70b6d4a2b8e1d3b9a8464f7d072159d284f9db5e408`|
+|原 dense 报告|`f09148db310f0229170207538ecc4d41c723d74130da6897c10bc06fd68e15c4`|
+|原 dense 数组|`4da17687a6856901d09d92f02ad0c7bd0cdf012475403fbf2f8488579cc0a05e`|
 
 用已校验原 bundle／数组，在新输出位置运行：
 

@@ -17,17 +17,17 @@ new nonzero height was not evaluated.
 
 |Identity|Actual value|
 |---|---|
-| Public run | `43614990381` |
-| Job | `132508019098`, `Mainline mixedquery` |
-| Source commit | `4dce418073cf3152a0c33337e103bb746f485c76` |
-| Artifact | `14122645137`, `visible-mainline-mixedquery-43614990381-1` |
+|Public run|`43614990381`|
+|Job|`132508019098`, `Mainline mixedquery`|
+|Source commit|`4dce418073cf3152a0c33337e103bb746f485c76`|
+|Artifact|`14122645137`, `visible-mainline-mixedquery-43614990381-1`|
 |ZIP|175,987,792 bytes|
-| ZIP SHA256 | `bfd165666b043107bda597d5e31f4cf6122716a16ac3d8a2a20cc3fe3a80c0e1` |
-| Actual request29 parent warm SHA256 | `f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9` |
-| New warm | `mixed-query-warm/warm-001.json.gz`, 4,723,774 bytes |
-| New warm SHA256 | `7f5e8d5f888b79c4ce0c0db91c9bc4e27bb9ef0c7554c0f578431ddbbecb578e` |
-| Warm elapsed time | `314.95115921499996` seconds |
-| Fresh FD elapsed time | `21.27543712199997` seconds |
+|ZIP SHA256|`bfd165666b043107bda597d5e31f4cf6122716a16ac3d8a2a20cc3fe3a80c0e1`|
+|Actual request29 parent warm SHA256|`f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9`|
+|New warm|`mixed-query-warm/warm-001.json.gz`, 4,723,774 bytes|
+|New warm SHA256|`7f5e8d5f888b79c4ce0c0db91c9bc4e27bb9ef0c7554c0f578431ddbbecb578e`|
+|Warm elapsed time|`314.95115921499996` seconds|
+|Fresh FD elapsed time|`21.27543712199997` seconds|
 
 This branch and
 [request30](2026-11-14-actual-request30-complete-H-comparison-and-warm.md)
@@ -70,8 +70,8 @@ The original midpoint stations and base beta-squared minima are
 
 |Interval|Actual midpoint station|Base minimum beta-squared|
 |---|---|---|
-| `473` | `1.2018391887397941` | `0.3950944947261622` |
-| `477` | `1.212238432246558` | `0.8971438792786968` |
+|`473`|`1.2018391887397941`|`0.3950944947261622`|
+|`477`|`1.212238432246558`|`0.8971438792786968`|
 
 The differentiated midpoint formula is
 
@@ -122,14 +122,14 @@ are:
 
 |Quantity on the common initial model|Request30 seven-query C|Request32 nine-query C|
 |---|---|---|
-| Actual model derivative | `-0.7397834189900147` | `-0.6739924145916285` |
-| Damped model decrease | `0.4673643909042686` | `0.4211797011629792` |
-| Squared weighted A-action | `0.2573680916004568` | `0.2261859872894287` |
-| Actual damping penalty | `0.2874699645710353` | `0.27943943956786993` |
-| Selected scaled-direction norm | `0.0019857861326840888` | `0.001957853026005411` |
-| Original full gradient norm | `298457.19124813564` | `298457.692084326` |
-| Actual accepted alpha | `0.00390625` | `0.00390625` |
-| Actual fixed-weight decrease | `0.002933782783976824` | `0.002631130390312819` |
+|Actual model derivative|`-0.7397834189900147`|`-0.6739924145916285`|
+|Damped model decrease|`0.4673643909042686`|`0.4211797011629792`|
+|Squared weighted A-action|`0.2573680916004568`|`0.2261859872894287`|
+|Actual damping penalty|`0.2874699645710353`|`0.27943943956786993`|
+|Selected scaled-direction norm|`0.0019857861326840888`|`0.001957853026005411`|
+|Original full gradient norm|`298457.19124813564`|`298457.692084326`|
+|Actual accepted alpha|`0.00390625`|`0.00390625`|
+|Actual fixed-weight decrease|`0.002933782783976824`|`0.002631130390312819`|
 
 The nine-query direction sacrifices some model descent and protects the
 two additional midpoint grids. It did not increase the accepted alpha
@@ -144,15 +144,15 @@ original midpoint and complete RMS outcomes were:
 
 |Alpha|Original bad midpoint RHS indices|Later original check|
 |---|---|---|
-| `1` | `475,476,477` | Rejected |
-| `1/2` | `471,472,475,477` | Rejected |
-| `1/4` | `472,473` | Rejected |
-| `1/8` | `475` | All nine selected grids positive, but the unselected original midpoint475 rejects |
-| `1/16` | None | All nine grids positive; complete left RMS471 rejects |
-| `1/32` | None | All nine grids positive; complete left RMS471 rejects |
-| `1/64` | None | All nine grids positive; complete left RMS471 rejects |
-| `1/128` | None | All nine grids positive; complete left RMS471 rejects |
-| `1/256` | None | All original nodes, midpoints, both RMS grids and rho checks pass |
+|`1`|`475,476,477`|Rejected|
+|`1/2`|`471,472,475,477`|Rejected|
+|`1/4`|`472,473`|Rejected|
+|`1/8`|`475`|All nine selected grids positive, but the unselected original midpoint475 rejects|
+|`1/16`|None|All nine grids positive; complete left RMS471 rejects|
+|`1/32`|None|All nine grids positive; complete left RMS471 rejects|
+|`1/64`|None|All nine grids positive; complete left RMS471 rejects|
+|`1/128`|None|All nine grids positive; complete left RMS471 rejects|
+|`1/256`|None|All original nodes, midpoints, both RMS grids and rho checks pass|
 
 There is a direct same-parent comparison at alpha `1/64`: request30's
 selected C direction had midpoint473 beta-squared minimum
@@ -175,10 +175,10 @@ query at interval471:
 
 |Alpha|Actual merit decrease|Actual-to-predicted ratio|RMS471 minimum beta-squared|Reported phi|
 |---|---|---|---|---|
-| `1/16` | `0.041747337491436554` | `1.0015493477747992` | `-0.20291673070373073` | `3.074097498922825` |
-| `1/32` | `0.02096084071710891` | `1.0004305180875575` | `-0.199633162385783` | `0` |
-| `1/64` | `0.01050512132824366` | `1.0001523721825` | `-0.09908776024422572` | `0` |
-| `1/128` | `0.005258990407391195` | `1.0000622433737154` | `-0.020315754519159013` | `0` |
+|`1/16`|`0.041747337491436554`|`1.0015493477747992`|`-0.20291673070373073`|`3.074097498922825`|
+|`1/32`|`0.02096084071710891`|`1.0004305180875575`|`-0.199633162385783`|`0`|
+|`1/64`|`0.01050512132824366`|`1.0001523721825`|`-0.09908776024422572`|`0`|
+|`1/128`|`0.005258990407391195`|`1.0000622433737154`|`-0.020315754519159013`|`0`|
 
 RMS471 is fraction `0.17267316464601146`, station
 `1.1902387410048825`, between nodes `1.1893780599903945` and
@@ -298,14 +298,14 @@ Under the artifact root, key actual files are:
 
 |Relative path|SHA256|
 |---|---|
-| `mixed-query-warm/driver-status.json` | `a6224f936f261168ef05a3b51fa3b1318b6d25eacf6653c412d2c33a8731d56e` |
-| `mixed-query-warm/optimization-intent.json` | `53ea9a59bf2a5206d540281654164e63dbcdb850c0a8e0077d80ffcb68ef5621` |
-| `mixed-query-warm/model-000.json` | `96f1ba51b894724d4f82c7b0815a56b0fbfd8cba4866b2e5596323de9d3ff7a6` |
-| `mixed-query-warm/direction-00.json.gz` | `dcd2bed9e40cf5eced3959acfa41dfc4e0a5539fe825f8eedcb46145559f019b` |
-| `mixed-query-warm/full-angle-operator-check.json` | `82371baf173813207971ef0e779f8a6abc27e048a3e324540031aa272493440a` |
-| `mixed-query-warm/domain-operator/manifest.json` | `e3eae53de48e197f4bd4169c30d6b6da85210fd12147e2c54aceeb2c40df2300` |
-| `mixed-query-warm/domain-operator/original-collocation-midpoint-inputs.npz` | `e5555e569a1c9bdf774960754aca1eaeba4a611aaaa4d50346c5ef0dc7e63614` |
-| `physical-response/response-check.json` | `2a297e00b5d74523f19fcf61f9822d676cbea6d17d9301677b5e29b28a142563` |
+|`mixed-query-warm/driver-status.json`|`a6224f936f261168ef05a3b51fa3b1318b6d25eacf6653c412d2c33a8731d56e`|
+|`mixed-query-warm/optimization-intent.json`|`53ea9a59bf2a5206d540281654164e63dbcdb850c0a8e0077d80ffcb68ef5621`|
+|`mixed-query-warm/model-000.json`|`96f1ba51b894724d4f82c7b0815a56b0fbfd8cba4866b2e5596323de9d3ff7a6`|
+|`mixed-query-warm/direction-00.json.gz`|`dcd2bed9e40cf5eced3959acfa41dfc4e0a5539fe825f8eedcb46145559f019b`|
+|`mixed-query-warm/full-angle-operator-check.json`|`82371baf173813207971ef0e779f8a6abc27e048a3e324540031aa272493440a`|
+|`mixed-query-warm/domain-operator/manifest.json`|`e3eae53de48e197f4bd4169c30d6b6da85210fd12147e2c54aceeb2c40df2300`|
+|`mixed-query-warm/domain-operator/original-collocation-midpoint-inputs.npz`|`e5555e569a1c9bdf774960754aca1eaeba4a611aaaa4d50346c5ef0dc7e63614`|
+|`physical-response/response-check.json`|`2a297e00b5d74523f19fcf61f9822d676cbea6d17d9301677b5e29b28a142563`|
 
 ## 8. Concrete continuation consequence
 

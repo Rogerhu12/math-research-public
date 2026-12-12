@@ -27,26 +27,26 @@ $$
 |项目|实际值|
 |---|---|
 |Run|[43662193286](https://github.com/Rogerhu12/math-research-public/actions/runs/43662193286)|
-| Source commit | `11b5d25c436d84d734a73d4609092bde749daea5` |
-| Job | `132653733174` |
+|Source commit|`11b5d25c436d84d734a73d4609092bde749daea5`|
+|Job|`132653733174`|
 |Job 时间|2026-11-15 01:15:10–01:15:50 UTC|
 |原科学 step|01:15:37–01:15:42 UTC，exit success|
-| 诊断源内部 seconds | `3.297941905000002` |
-| Artifact | `14140956036`；`248708` B |
-| ZIP SHA256 | `7e1f38cff494224463fb784ce3af3ac10912aae4e23f3f2f5e4d86e59502f014` |
-| 科学源 | `geometry_20261114_small_core_resonance.py`，25799 B |
-| 科学源 SHA256 | `3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5` |
-| 实际网格 | 699 站点；field/tail $M=T=112$；物理角 2048；材料/边界角 4096 |
-| 原运行预算 | `newton_steps=8`，`backtracks=20`，candidate tolerance $10^{-8}$，Arb 160 bit / depth 14 |
+|诊断源内部 seconds|`3.297941905000002`|
+|Artifact|`14140956036`；`248708` B|
+|ZIP SHA256|`7e1f38cff494224463fb784ce3af3ac10912aae4e23f3f2f5e4d86e59502f014`|
+|科学源|`geometry_20261114_small_core_resonance.py`，25799 B|
+|科学源 SHA256|`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`|
+|实际网格|699 站点；field/tail $M=T=112$；物理角 2048；材料/边界角 4096|
+|原运行预算|`newton_steps=8`，`backtracks=20`，candidate tolerance $10^{-8}$，Arb 160 bit / depth 14|
 
 根代理唯一下载了该原包并核 ZIP/CRC；本次读回使用已完成标记的原目录，没有再次下载。完整命令见[exact-diagnostic-command.json](public-actions-43662193286-1-smallcoreresonance/exact-diagnostic-command.json)，原来源清单见[request78-input-and-source-identity.json](public-actions-43662193286-1-smallcoreresonance/request78-input-and-source-identity.json)。
 
 |四个既有数学输入|原 SHA256|
 |---|---|
-| accepted96 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| prepared112 / 699 站点 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| 真实 T112 零尾完整响应/J | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| 原 tail config | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted96|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|prepared112 / 699 站点|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|真实 T112 零尾完整响应/J|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|原 tail config|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 父 actual77 为 run `43661078498`、job `132650310904`、source `1200c13713b0a4ce4d125a0534610583223ed4ef`。其完整 status 为 23659 B，SHA `e003cc07e52789fa075289794f4bee76993b88cbdf1dc7b639a46872019fcc14`，已作为本包 `prior-candidate/actual77-resonance-status.json` 保存并重新核字节。
 
@@ -70,7 +70,7 @@ $$
 
 因此全部记录计数为：144 次试探，32 次标量 node/mid 域拒，104 次有限 merit 拒，8 次真实接受。不是 160 次，也不是二十次全拒。完整每个 alpha/merit/异常/接受旗和每轮参数、残差、Jacobian 已保存在原 status 与[完整原读数 companion](2026-11-15-actual78-complete-original-readout.json)，本地没有重算它们。
 
-| 原迭代 | 原 `merit_before` | 最近拒绝 $2^{-16}$ 的原 merit | 接受 $2^{-17}$ 的原 merit |
+|原迭代|原 `merit_before`|最近拒绝 $2^{-16}$ 的原 merit|接受 $2^{-17}$ 的原 merit|
 |---|---:|---:|---:|
 |0|65080884368.110664|65080932356.225334|65080399929.64479|
 |1|65080399929.64479|65080447578.24023|65079915410.014175|
@@ -112,9 +112,9 @@ $$
 
 |实参数中心差分步长|initial 原最大相对误差|final 原最大相对误差|两端 valid|
 |---|---:|---:|---|
-| $2\cdot10^{-5}$ | 5.703773048305697e-09 | 5.838617692506499e-09 | true |
-| $10^{-5}$ | 1.421710145901838e-09 | 1.4413267916294802e-09 | true |
-| $5\cdot10^{-6}$ | 7.647593101659591e-10 | 4.754446417280586e-10 | true |
+|$2\cdot10^{-5}$|5.703773048305697e-09|5.838617692506499e-09|true|
+|$10^{-5}$|1.421710145901838e-09|1.4413267916294802e-09|true|
+|$5\cdot10^{-6}$|7.647593101659591e-10|4.754446417280586e-10|true|
 
 此处 FD 核的是这个三参数低模诊断的 `model.jacobian`；不能拿它替代后续 fullDN 当前非零 H 的真实 tail/J、完整边界 FD 或原验收。
 

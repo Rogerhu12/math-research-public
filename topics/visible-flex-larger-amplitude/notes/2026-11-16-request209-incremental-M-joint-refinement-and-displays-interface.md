@@ -22,13 +22,13 @@
 
 关键新增组件已独立发表：R462 `b885a23c53246f59e066197b33bbfce79f6813d8`；R463 `fe22861dc97e556bfa1849b7b3e925ff390c4d57`；R464 `48ff34fb11881ffb9353a0fda21c571207217cab`。所有来源值见本请求的完整 `additional_source_sha256`、`roles`、`additional_exact_source_contracts` 和 `source_view_generation`；它们分别承担原数学源、调用角色和现场生成视图，不能互相代替。
 
-| 文件 | 字节 | 完整 SHA256 |
+|文件|字节|完整 SHA256|
 |---|---:|---|
-| `geometry_20261116_request209_owned_roles.py` | 24996 | `0dc290a21ae8a4e12b4d7e828145ef4405127fd7eb0a8109561ba77ac2e82042` |
-| `geometry_20261116_request209_joint_refinement.py` | 48374 | `96b969e5e77fe0778146d16605d9a1e4d4ef0dd40bf3660e909449e6ee467d45` |
-| `root_20261116_request209_refinement_necessary.py` | 39850 | `acdea641446ff8bbcb7177b59ff6c83365eafd7f0e17fd6512149262eef9cc00` |
-| `current-C-actual202-incremental-M-refinement209-request.json` | 36220 | `aaf74021bbd952b24a3ba3d45b0cbbd1df070bf9866c79f6925808c836a74009` |
-| `visible-current-C-actual202-incremental-M-refinement209.yml` | 96476 | `1c53b3c27ab531b99308150a7213e15d17717c57cff846b1dbffe0ffc9e5d65a` |
+|`geometry_20261116_request209_owned_roles.py`|24996|`0dc290a21ae8a4e12b4d7e828145ef4405127fd7eb0a8109561ba77ac2e82042`|
+|`geometry_20261116_request209_joint_refinement.py`|48374|`96b969e5e77fe0778146d16605d9a1e4d4ef0dd40bf3660e909449e6ee467d45`|
+|`root_20261116_request209_refinement_necessary.py`|39850|`acdea641446ff8bbcb7177b59ff6c83365eafd7f0e17fd6512149262eef9cc00`|
+|`current-C-actual202-incremental-M-refinement209-request.json`|36220|`aaf74021bbd952b24a3ba3d45b0cbbd1df070bf9866c79f6925808c836a74009`|
+|`visible-current-C-actual202-incremental-M-refinement209.yml`|96476|`1c53b3c27ab531b99308150a7213e15d17717c57cff846b1dbffe0ffc9e5d65a`|
 
 这五件才是本次新增运行文件；证明与本文另行发表。完整统一差异、文本构建脚本、`source-build-identities.json` 和 `publication-files.json` 只是暂存交付材料，不是新增科学输入或需要执行的前门。没有复制未改动的数值内核到新文件。
 
@@ -47,23 +47,23 @@
 
 若生成器只写了部分文件，保完整已生成/当前目标/未确认后缀，原 always 读取仍执行，新增科学不开始。所有已生成文件只在本 job 临时 computations；没有把展开的原全文写入 Git。该工程来源失败不是关于 C、BVP 或几何的反证。
 
-| 实际生成文件 | 字节 | 完整 SHA256 |
+|实际生成文件|字节|完整 SHA256|
 |---|---:|---|
-| `geometry_20261116_continuous_ten_incremental_M_saved_prefix.py` | 19270 | `959b1a2b54fd0da8be14c2228d91ca1d1ef312966d6f4ba40be4bbeff4247ce9` |
-| `geometry_20261116_current_C_incremental_M_radial_readout.mjs` | 24141 | `513494eb4569905d45e02326e388fec65e2e42b211ce8e30de31522618295bb9` |
-| `geometry_20261116_current_C_incremental_M_shared_field.py` | 49511 | `55a1fb95b574651bac6458034b5f85c46180172189d7a8010758e786087a4c04` |
-| `geometry_20261116_continuous_ten_incremental_M_prefix_metric.py` | 32810 | `fd74b6ad9dc1b6069b016dd7fce14e0c35215bc76b045682172e3e10522a7402` |
-| `geometry_20261116_current_C_incremental_M_original_cuff_atlas.py` | 29440 | `14f79dcc67488e9bda3c654ca308a59c3d8142eaaf6d350cc3c9277f8bc7b2e5` |
-| `geometry_20261116_current_C_incremental_M_accurate_cut_patch.py` | 26131 | `8105c8148d221b5ba10bc332631c88764d620dc59d30936bbe1067b6a54228e2` |
-| `geometry_20261116_current_C_incremental_M_fixed_cap_balls.py` | 23668 | `3f43b4bf5e3d4e3134904a772abbf36483e1470174a1df9a3657edf03fbfe811` |
-| `geometry_20261116_current_C_incremental_M_live_query_complete_metric.py` | 55099 | `2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8` |
-| `geometry_20261116_current_C_incremental_M_complete_reach_cover.py` | 60498 | `710719dca6ff474c3c73f378b9bba04fad3c5621c86487147d4fe715a47f6f61` |
-| `geometry_20261116_current_C_incremental_M_complete_block_reach_cover.py` | 45633 | `afa18a5d303806e1a644186ce326644110f0e6a262b878d988b07b5712606ebe` |
-| `geometry_20261116_current_C_incremental_M_held_and_rigidity_inputs.py` | 53822 | `6d3e56b2f8ab636d03d829c7d9bd244cfd7bbf1db0e4cdda6c9329b064440cba` |
-| `root_20261116_current_C_incremental_M_native_necessary_api.py` | 52328 | `4f1c2861a63ba50b6cc6bf3eed4ab2cc1b5fc0a3b7c7de6197b00fd0a810fdf4` |
-| `root_20261116_continuous_ten_incremental_M_phase_readout.py` | 19706 | `dfda82d609716948994fae95089e8915027a1b0bb1ea59eb1290c213ec9480e6` |
-| `geometry_20261116_incremental_M_fixed_target_metric_evidence.py` | 62333 | `0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b` |
-| `geometry_20261116_current_C_incremental_M_multitime_display.py` | 41727 | `e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf` |
+|`geometry_20261116_continuous_ten_incremental_M_saved_prefix.py`|19270|`959b1a2b54fd0da8be14c2228d91ca1d1ef312966d6f4ba40be4bbeff4247ce9`|
+|`geometry_20261116_current_C_incremental_M_radial_readout.mjs`|24141|`513494eb4569905d45e02326e388fec65e2e42b211ce8e30de31522618295bb9`|
+|`geometry_20261116_current_C_incremental_M_shared_field.py`|49511|`55a1fb95b574651bac6458034b5f85c46180172189d7a8010758e786087a4c04`|
+|`geometry_20261116_continuous_ten_incremental_M_prefix_metric.py`|32810|`fd74b6ad9dc1b6069b016dd7fce14e0c35215bc76b045682172e3e10522a7402`|
+|`geometry_20261116_current_C_incremental_M_original_cuff_atlas.py`|29440|`14f79dcc67488e9bda3c654ca308a59c3d8142eaaf6d350cc3c9277f8bc7b2e5`|
+|`geometry_20261116_current_C_incremental_M_accurate_cut_patch.py`|26131|`8105c8148d221b5ba10bc332631c88764d620dc59d30936bbe1067b6a54228e2`|
+|`geometry_20261116_current_C_incremental_M_fixed_cap_balls.py`|23668|`3f43b4bf5e3d4e3134904a772abbf36483e1470174a1df9a3657edf03fbfe811`|
+|`geometry_20261116_current_C_incremental_M_live_query_complete_metric.py`|55099|`2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8`|
+|`geometry_20261116_current_C_incremental_M_complete_reach_cover.py`|60498|`710719dca6ff474c3c73f378b9bba04fad3c5621c86487147d4fe715a47f6f61`|
+|`geometry_20261116_current_C_incremental_M_complete_block_reach_cover.py`|45633|`afa18a5d303806e1a644186ce326644110f0e6a262b878d988b07b5712606ebe`|
+|`geometry_20261116_current_C_incremental_M_held_and_rigidity_inputs.py`|53822|`6d3e56b2f8ab636d03d829c7d9bd244cfd7bbf1db0e4cdda6c9329b064440cba`|
+|`root_20261116_current_C_incremental_M_native_necessary_api.py`|52328|`4f1c2861a63ba50b6cc6bf3eed4ab2cc1b5fc0a3b7c7de6197b00fd0a810fdf4`|
+|`root_20261116_continuous_ten_incremental_M_phase_readout.py`|19706|`dfda82d609716948994fae95089e8915027a1b0bb1ea59eb1290c213ec9480e6`|
+|`geometry_20261116_incremental_M_fixed_target_metric_evidence.py`|62333|`0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b`|
+|`geometry_20261116_current_C_incremental_M_multitime_display.py`|41727|`e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf`|
 
 上表就是完整15件，不存在隐含的第16件生成核。旧 `completeM` 的视图可以保留在来源闭包，但实际 level2 使用的是 `incrementalM` 和其独立 source/schema。
 
@@ -147,11 +147,11 @@ level2使用 R464 post 的 kind `R464-incremental-M` 与 schema `R464-current-C-
 
 三级measure和compare全部使用新 evidence view `0eb5d817…`，避免同一序列混合旧R459和新schema。实际family对应：
 
-| level | 求解来源 | evidence family | display family |
+|level|求解来源|evidence family|display family|
 |---|---|---|---|
-| 0 | 本job原205真实接受450 | `original112` | `current112` |
-| 1 | 本jobR456真实接受五因子450 | `resolution112` | `resolution112` |
-| 2 | 本jobR464/R463真实接受M128 | `incrementalM` | `incrementalM` |
+|0|本job原205真实接受450|`original112`|`current112`|
+|1|本jobR456真实接受五因子450|`resolution112`|`resolution112`|
+|2|本jobR464/R463真实接受M128|`incrementalM`|`incrementalM`|
 
 误差量是全闭域广义谱opnorm，保上下界、全域责任与固定目标签名。所有闭piece、真实C查询、准确目标正定、两反射和帽均保；不是把某个eta布尔值当真实误差数字。全t上界沿已证共同材料相位共轭以及全角圈覆盖；共同q图方向是当前Theta的逆接首Theta，不能倒置，也不能凭固定g自身旋转对称代替同时拉回。
 
@@ -175,18 +175,18 @@ compare保实际结果：`U_new<L_old`可证明严格下降；只有上界减小
 
 本次新增角色每次调用都用真实剩余裁剪显式cap。只有measurement与compare以`measurement=True`使用终测余额；display仍调用默认`remaining(measurement=False)`，和求解/几何/held一样保末900秒measurement与关闭预留。每子进程关闭预留30秒。新增source生成、input绑定、原阶段setup已耗时间全部计入原namespace，不在任何level重开时钟。
 
-| 角色或资源 | 明示上限／策略 |
+|角色或资源|明示上限／策略|
 |---|---|
-| 原205science/读取 | 原18900/2700，原sampling reserve3600和BVP max7200不变 |
-| R456 sampling / BVP | 900 / 7200秒，另受真实剩余限制 |
-| R464 full-M deep / union sampling / BVP | 300 / 12000 / 7200秒，内部实际余额再裁剪 |
-| 每级 radial / atlas / shared / metric / reach | 600 / 120 / 300 / 600 / 600秒 |
-| 每级 witness / held / measure / display | 120 / 300 / 300 / 120秒 |
-| compare | 120秒 |
-| max_nodes | 2400，完整seed不够容量即partial，不丢点 |
-| 开始free-space / 运行stop reserve | 8GiB / 2GiB |
-| 原规则同步 | 原2700秒真实pull语义 |
-| 新readback step | 最多40分钟，仍剪到原读取终点 |
+|原205science/读取|原18900/2700，原sampling reserve3600和BVP max7200不变|
+|R456 sampling / BVP|900 / 7200秒，另受真实剩余限制|
+|R464 full-M deep / union sampling / BVP|300 / 12000 / 7200秒，内部实际余额再裁剪|
+|每级 radial / atlas / shared / metric / reach|600 / 120 / 300 / 600 / 600秒|
+|每级 witness / held / measure / display|120 / 300 / 300 / 120秒|
+|compare|120秒|
+|max_nodes|2400，完整seed不够容量即partial，不丢点|
+|开始free-space / 运行stop reserve|8GiB / 2GiB|
+|原规则同步|原2700秒真实pull语义|
+|新readback step|最多40分钟，仍剪到原读取终点|
 
 以上cap相加可以超过剩余时间，因此它们不是整链完工保证。M采样内部原14400/1800等子预算按外层实际可用秒数裁剪并写入回执，不把裁剪隐藏为原参数完全未变。终止、未开始、未返与科学拒绝分开记录。
 

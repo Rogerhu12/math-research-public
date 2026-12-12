@@ -17,9 +17,9 @@
 
 |角色|原路径|bytes|SHA-256|
 |---|---|---:|---|
-| 完整请求 | `computations/public-live128-root-cached-projected-model-original-full112-FD-fullDN-request.json` | 95286 | `f70f24d223f018c0c551a4437455d9491f491334a260d5bce30d93822d6a5b66` |
-| 工作流 | `.github/workflows/visible-larger-public-live128-root-cached-projected-model-original-fullDN.yml` | 23014 | `f1d3070182f5ea83c670edf8e1f4aaf3126de2e1f671dbbeaa07e3479025a57f` |
-| 原完整接口 | `results/R548-request231-cached-owner-and-same-DN-model-complete-entry.md` | 26027 | `fd1b49f6e3a096a5a171213b664c72b2eb9c0b1228182a00c43920071aa0cad8` |
+|完整请求|`computations/public-live128-root-cached-projected-model-original-full112-FD-fullDN-request.json`|95286|`f70f24d223f018c0c551a4437455d9491f491334a260d5bce30d93822d6a5b66`|
+|工作流|`.github/workflows/visible-larger-public-live128-root-cached-projected-model-original-fullDN.yml`|23014|`f1d3070182f5ea83c670edf8e1f4aaf3126de2e1f671dbbeaa07e3479025a57f`|
+|原完整接口|`results/R548-request231-cached-owner-and-same-DN-model-complete-entry.md`|26027|`fd1b49f6e3a096a5a171213b664c72b2eb9c0b1228182a00c43920071aa0cad8`|
 
 原 R547 generator 是 `root_20261116_live128_cached_projected_source_views.py`，23546 bytes / `57a28670e2fe167c816f470052923ce130197eb4e182dbf3e959547e07846de3`；原完整 source plan 是 `notes/r547-live128-root-cached-projected-model-complete-source-plan.json`，54357 bytes / `d16616edbadfa2d5bf0c3d4f55b2f3a9b6724dc7a1ae09251898fb945ead1aab`。两者的正文与所有原 387 source words 保留。
 
@@ -29,9 +29,9 @@
 
 |角色|原真实 basename / metadata path|bytes|SHA-256|
 |---|---|---:|---|
-| 完整 RootEval 复用 header | `root_20261116_accepted_root_evaluation_reuse.hpp` | 7311 | `8610fdd602ca3cea28a0d28af254e1929e954d7762161cc4887af5a097190f26` |
-| 原 compiler 接点 adapter | `root_20261116_accepted_root_evaluation_reuse.py` | 16634 | `66c2ff0d0b29c41cef00cc6a77764e4e168d2885c52b3f56c2abd961fad8f97c` |
-| 完整 literal source plan | `notes/R550-accepted-root-evaluation-complete-source-plan.json` | 12303 | `14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457` |
+|完整 RootEval 复用 header|`root_20261116_accepted_root_evaluation_reuse.hpp`|7311|`8610fdd602ca3cea28a0d28af254e1929e954d7762161cc4887af5a097190f26`|
+|原 compiler 接点 adapter|`root_20261116_accepted_root_evaluation_reuse.py`|16634|`66c2ff0d0b29c41cef00cc6a77764e4e168d2885c52b3f56c2abd961fad8f97c`|
+|完整 literal source plan|`notes/R550-accepted-root-evaluation-complete-source-plan.json`|12303|`14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457`|
 
 局部复用论证参见 [R550](R550-same-root-accepted-complete-evaluation-reuse.md)，26142 bytes / `ca1e24f7ef265fa196b0b93f36b37a1c7e8befdb09313e6e99de6125fe37bf30`。本文不重复更换该 header/adapter 的数学正文，而是给出其到真实 owner、全部后续消费者与必要返回的实际接点。R550 四件随后已正式发表于 main `bb4a03981babcf956e408930538941d54b2c547a`；该发布身份与实际科学运行编号仍分开。当前入口依赖这里列出的完整文件身份，不预填 request232 的未来运行。
 
@@ -43,9 +43,9 @@ R550 继续绑定 R535：原 header 7102 bytes / `6706eae670bf5746eb42d194bd456d
 
 |角色|basename|bytes|SHA-256|
 |---|---|---:|---|
-| boundary | `geometry_20261116_live128_projected_model_boundary128.cpp` | 12844 | `0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9` |
-| components | `geometry_20261116_live128_projected_model_final_components.py` | 38561 | `c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e` |
-| assembly | `geometry_20261116_live128_projected_model_response_assembly.py` | 33269 | `863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a` |
+|boundary|`geometry_20261116_live128_projected_model_boundary128.cpp`|12844|`0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9`|
+|components|`geometry_20261116_live128_projected_model_final_components.py`|38561|`c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e`|
+|assembly|`geometry_20261116_live128_projected_model_response_assembly.py`|33269|`863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a`|
 
 完整当前阶段仍由真实加载的同一 DN engine、真实当前状态与原 RK/port/cusp 路径产生；本文不把旧 paired-digit stage 或历史已经完成的响应接作当前 stage。历史相关源继续在完整 ancestry map 中，不等于本入口会调用其所有旧 main。
 
@@ -97,8 +97,8 @@ R547 child 在当前准备记录中保真实 `actual_source_receipt`、command/e
 
 |角色|真实输出 basename|bytes|SHA-256|
 |---|---|---:|---|
-| primal | `root_20261116_accepted_root_evaluation_reuse_primal128.cpp` | 25794 | `40e89e28adc36848cf0d28b466e219065e10bdf8b37145d5e18326a6cd5eb6e1` |
-| trace | `root_20261116_accepted_root_evaluation_reuse_trace128.cpp` | 35565 | `822488bd3ca682478939baa7df047aa614218b6724e448f01705e10c9225eb71` |
+|primal|`root_20261116_accepted_root_evaluation_reuse_primal128.cpp`|25794|`40e89e28adc36848cf0d28b466e219065e10bdf8b37145d5e18326a6cd5eb6e1`|
+|trace|`root_20261116_accepted_root_evaluation_reuse_trace128.cpp`|35565|`822488bd3ca682478939baa7df047aa614218b6724e448f01705e10c9225eb71`|
 
 两旧 R535 include 仍在 source map 中。R550 binding 的 `actual_R535_source_binding`、`actual_headers`、`actual_original_sources`、`actual_generated_sources` 分别保留原 adapter/header/owner/CPP、旧 include 与真实新 include；不让其中一个短 provenance 标签代替实际文件。
 
@@ -108,16 +108,16 @@ R547 child 在当前准备记录中保真实 `actual_source_receipt`、command/e
 
 |角色|新 basename|bytes|SHA-256|
 |---|---|---:|---|
-| owner | `geometry_20261116_live128_reused_projected_same_call_owner.py` | 25821 | `ea354ba982e6904fc43e552f1d75e2171130e0d4c04e4a1a2c2aaf67d392923c` |
-| system | `exact_20261116_live128_reused_projected_current576_system.py` | 29055 | `8cc721f1f8b555176c9b815c266e695c8d59de8b36e136e094ae0b29d223262d` |
-| qr | `exact_20261116_live128_reused_projected_current576_chain_qr.py` | 21847 | `ca4673949b9e30ff44761271f67dc927c2b8e916b8e73f6f2ff556aa780832f3` |
-| pipeline | `geometry_20261116_live128_reused_projected_call_pipeline.py` | 43209 | `9bcfa99f38399a2fe7c21f5d15bfe728a6ebbf6c03c51c70d8d25f4415928313` |
-| call | `geometry_20261116_live128_reused_projected_current_call.mjs` | 45399 | `995334613f7916d5988984fb691275c067280d1b98be1e7ac8f106b34a7d35a8` |
-| worker | `geometry_20261116_live128_reused_projected_worker.mjs` | 8305 | `57079b19350f4e17e1f694242f6b37cb0a60362699f6616788af99a733ef1f1c` |
-| client | `geometry_20261116_live128_reused_projected_tail_client.py` | 36243 | `4f4865a5f99a7342965b669e8aea82de252caa05bf47d75c8722ad8f1628fc8c` |
-| fulldn | `geometry_20261116_live128_reused_projected_original_full_dn.py` | 41830 | `b95937dded2084453509c4b5ecaaca36767ae8314076b42cf49f77ea6d92db2a` |
-| runner | `geometry_20261116_live128_reused_projected_owned_run.py` | 39356 | `39712ee8fde3f75299dfced1a699e65a8ae790a472f406761fc03fd68e619079` |
-| reader | `root_20261116_live128_reused_projected_necessary.py` | 60620 | `25c2f0937b430ec71c9734296ff79c051e8cc705c1040a31f6211acac16b0318` |
+|owner|`geometry_20261116_live128_reused_projected_same_call_owner.py`|25821|`ea354ba982e6904fc43e552f1d75e2171130e0d4c04e4a1a2c2aaf67d392923c`|
+|system|`exact_20261116_live128_reused_projected_current576_system.py`|29055|`8cc721f1f8b555176c9b815c266e695c8d59de8b36e136e094ae0b29d223262d`|
+|qr|`exact_20261116_live128_reused_projected_current576_chain_qr.py`|21847|`ca4673949b9e30ff44761271f67dc927c2b8e916b8e73f6f2ff556aa780832f3`|
+|pipeline|`geometry_20261116_live128_reused_projected_call_pipeline.py`|43209|`9bcfa99f38399a2fe7c21f5d15bfe728a6ebbf6c03c51c70d8d25f4415928313`|
+|call|`geometry_20261116_live128_reused_projected_current_call.mjs`|45399|`995334613f7916d5988984fb691275c067280d1b98be1e7ac8f106b34a7d35a8`|
+|worker|`geometry_20261116_live128_reused_projected_worker.mjs`|8305|`57079b19350f4e17e1f694242f6b37cb0a60362699f6616788af99a733ef1f1c`|
+|client|`geometry_20261116_live128_reused_projected_tail_client.py`|36243|`4f4865a5f99a7342965b669e8aea82de252caa05bf47d75c8722ad8f1628fc8c`|
+|fulldn|`geometry_20261116_live128_reused_projected_original_full_dn.py`|41830|`b95937dded2084453509c4b5ecaaca36767ae8314076b42cf49f77ea6d92db2a`|
+|runner|`geometry_20261116_live128_reused_projected_owned_run.py`|39356|`39712ee8fde3f75299dfced1a699e65a8ae790a472f406761fc03fd68e619079`|
+|reader|`root_20261116_live128_reused_projected_necessary.py`|60620|`25c2f0937b430ec71c9734296ff79c051e8cc705c1040a31f6211acac16b0318`|
 
 完整 source plan 保存每件旧 basename/bytes/SHA、新完整输出身份和每条 literal 替换的实际次数。所有原科学函数正文除已明确 R550 compiler 接点外，只发生当前来源名、SHA、schema、request/namespace 的必要级联。新 reader 添加实际 R550 统计声明与原完整 RootStats 消费，不新增任何数值阈值。
 
@@ -398,10 +398,10 @@ END_REQUEST232_REUSED_PROJECTED_MODEL_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY
 
 |路径|bytes|SHA-256|
 |---|---:|---|
-| `computations/root_20261116_live128_reused_projected_source_views.py` | 37196 | `c501c85b7ec9fe44b7d5642c49025dea57862b9bb482e656425a282c8eb86f10` |
-| `notes/r551-live128-root-reused-projected-model-complete-source-plan.json` | 77676 | `06acd58ff29dd4dee359341711174ae10897843984347833511be8faac82d124` |
-| `computations/public-live128-root-reused-projected-model-original-full112-FD-fullDN-request.json` | 91119 | `1e1b37ac0184eea4111989cb080214fa734cabd7f8f16b1cf859bd9cec494fd5` |
-| `.github/workflows/visible-larger-public-live128-root-reused-projected-model-original-fullDN.yml` | 23242 | `1ab7875944747f7d8a25415c102c65e715b22c19c9838a2ef0fa1d464c71c7c2` |
+|`computations/root_20261116_live128_reused_projected_source_views.py`|37196|`c501c85b7ec9fe44b7d5642c49025dea57862b9bb482e656425a282c8eb86f10`|
+|`notes/r551-live128-root-reused-projected-model-complete-source-plan.json`|77676|`06acd58ff29dd4dee359341711174ae10897843984347833511be8faac82d124`|
+|`computations/public-live128-root-reused-projected-model-original-full112-FD-fullDN-request.json`|91119|`1e1b37ac0184eea4111989cb080214fa734cabd7f8f16b1cf859bd9cec494fd5`|
+|`.github/workflows/visible-larger-public-live128-root-reused-projected-model-original-fullDN.yml`|23242|`1ab7875944747f7d8a25415c102c65e715b22c19c9838a2ef0fa1d464c71c7c2`|
 
 十展开caller、两R550 includes及完整diff均是可由已绑定literal源重建的文本，不额外入Git。交接manifest只用于publisher准确路径→blob→bytes/SHA，不是科学输入，不另刊一份庞大展开目录。
 

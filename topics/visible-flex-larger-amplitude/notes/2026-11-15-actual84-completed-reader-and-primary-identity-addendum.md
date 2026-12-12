@@ -14,17 +14,17 @@ The local work for this addendum used the root-downloaded small reader artifact,
 
 ## Two actual runs and their identities
 
-| Object | Actual identity |
+|Object|Actual identity|
 |---|---|
-| Original scientific run | [43666177645](https://github.com/Rogerhu12/math-research-public/actions/runs/43666177645), job `132665958586` |
-| Original source | `39799fc1a52b91629b3deed3b4fb45e29ae7b6e7` |
-| Original artifact | `14142830941`, `visible-followup-condensedqp-43666177645-1` |
-| Original ZIP | `670263923` bytes; SHA-256 `fb8d56c1ec3df6f9c0b622e97c861113117a43e99679b6b569edd4146fe526b4` |
-| Completed-reader run | [43668049680](https://github.com/Rogerhu12/math-research-public/actions/runs/43668049680), job `132671745212`, success |
-| Reader source and workflow | `7181b75a7fdee17989c7f619d480770eae503560`; `.github/workflows/visible-larger-public-completed-readback.yml` |
-| Reader creation / final update | `2026-11-15T02:29:47Z` / `2026-11-15T02:30:32Z` |
-| Small reader artifact | `14142986676`, `visible-completed-readback-43668049680-1` |
-| Small reader ZIP | `940868` bytes; SHA-256 `65aa627fac25672f94dc97486fffda31e0b364ac1762350c5cbd4050ff83075b` |
+|Original scientific run|[43666177645](https://github.com/Rogerhu12/math-research-public/actions/runs/43666177645), job `132665958586`|
+|Original source|`39799fc1a52b91629b3deed3b4fb45e29ae7b6e7`|
+|Original artifact|`14142830941`, `visible-followup-condensedqp-43666177645-1`|
+|Original ZIP|`670263923` bytes; SHA-256 `fb8d56c1ec3df6f9c0b622e97c861113117a43e99679b6b569edd4146fe526b4`|
+|Completed-reader run|[43668049680](https://github.com/Rogerhu12/math-research-public/actions/runs/43668049680), job `132671745212`, success|
+|Reader source and workflow|`7181b75a7fdee17989c7f619d480770eae503560`; `.github/workflows/visible-larger-public-completed-readback.yml`|
+|Reader creation / final update|`2026-11-15T02:29:47Z` / `2026-11-15T02:30:32Z`|
+|Small reader artifact|`14142986676`, `visible-completed-readback-43668049680-1`|
+|Small reader ZIP|`940868` bytes; SHA-256 `65aa627fac25672f94dc97486fffda31e0b364ac1762350c5cbd4050ff83075b`|
 
 The original transport receipt reports **398 extracted files and 1,021,335,590 extracted bytes**, with every original member's size, CRC and SHA verified. It records the original complete ZIP digest, the actual scientific source, and read-only publication of the extracted files. The reader's input tuple agrees across its request, summary, complete transport receipt, complete byte audit and the original primary identity receipt. The local crosswalk also matches every domain NPZ, condensed NPZ, root raw, collocation JSON and midpoint NPZ descriptor in the completed audit to this original transport inventory.
 
@@ -34,15 +34,15 @@ The generic workflow contains a step titled “Run independent R276 exact affine
 
 ## Exported array coverage
 
-| Evidence family | Completed Actions byte scope | Identity or boundary |
+|Evidence family|Completed Actions byte scope|Identity or boundary|
 |---|---|---|
-| Domain operator | 224 NPZ files; 1,454 NPY arrays | Complete finite B model `6ac00e85c7b163823d38186d0fbb4bc4e6cb28c4e757c97de294de78b4c8a77c` |
-| Typed query streams | 76 complete-stream checks | For each of 25 queries, full `rows`, `Gamma`, `Pi`; one complete 51,200-row beta stream |
-| Condensed exports | 108 NPZ files; 38 distinct full arrays; 42 references | Every referenced part remains bound to the original manifest; no basis truncation |
-| Root and recovery exports | 14 raw files; 454,456,080 bytes | Includes the complete `7439 × 7439` local root and complete 236,036-coordinate recovery outputs |
-| Collocation observer | 11 original returned-result JSON records | Original residual/collocation bytes and finite flags recorded unchanged; no observer errors |
-| Midpoint observer | All eight original NPZ witnesses | Every existing file has an original descriptor; middle state, midpoint RHS and beta arrays are retained |
-| Complete chain QR factors | No raw factor files exported | File-byte audit explicitly remains false |
+|Domain operator|224 NPZ files; 1,454 NPY arrays|Complete finite B model `6ac00e85c7b163823d38186d0fbb4bc4e6cb28c4e757c97de294de78b4c8a77c`|
+|Typed query streams|76 complete-stream checks|For each of 25 queries, full `rows`, `Gamma`, `Pi`; one complete 51,200-row beta stream|
+|Condensed exports|108 NPZ files; 38 distinct full arrays; 42 references|Every referenced part remains bound to the original manifest; no basis truncation|
+|Root and recovery exports|14 raw files; 454,456,080 bytes|Includes the complete `7439 × 7439` local root and complete 236,036-coordinate recovery outputs|
+|Collocation observer|11 original returned-result JSON records|Original residual/collocation bytes and finite flags recorded unchanged; no observer errors|
+|Midpoint observer|All eight original NPZ witnesses|Every existing file has an original descriptor; middle state, midpoint RHS and beta arrays are retained|
+|Complete chain QR factors|No raw factor files exported|File-byte audit explicitly remains false|
 
 For the domain operator, the reader verifies the declared full shape `51200 × 236036`, local shape `51200 × 7439`, original angular grid `2048`, and all twenty-five typed query records in their original order. The seventeen left-RMS intervals are `465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485`; the eight collocation-midpoint intervals are `473,475,477,480,481,482,484,485`.
 
@@ -60,12 +60,12 @@ The [primary identity receipt](2026-11-15-actual84-primary-identity-readback.jso
 
 Four original JSON files copied out by the completed reader are byte-for-byte identical to the already preserved primary originals:
 
-| Shared original JSON | Bytes | SHA-256 |
+|Shared original JSON|Bytes|SHA-256|
 |---|---:|---|
-| `driver-status.json` | `2620898` | `8ad4ae64ccf4a84106a22db9f60c3abedfe4efae67d467b59aa6c06480b9bbde` |
-| `model-000.json` | `613814` | `53b62f1ec963c917f4587ba655fab170568360a8eb719eb06e2303d36b298ae6` |
-| `response-check.json` | `2020594` | `b147015d29b347185d77172b443f9b738aa089b9d7abbc6db5a8a0788c3cb7e5` |
-| `condensed-QP-summary.json` | `108904` | `3e7a211063f97f5f89db77324eef86b53174e19dd79f0f5e14e475cc3fe474f2` |
+|`driver-status.json`|`2620898`|`8ad4ae64ccf4a84106a22db9f60c3abedfe4efae67d467b59aa6c06480b9bbde`|
+|`model-000.json`|`613814`|`53b62f1ec963c917f4587ba655fab170568360a8eb719eb06e2303d36b298ae6`|
+|`response-check.json`|`2020594`|`b147015d29b347185d77172b443f9b738aa089b9d7abbc6db5a8a0788c3cb7e5`|
+|`condensed-QP-summary.json`|`108904`|`3e7a211063f97f5f89db77324eef86b53174e19dd79f0f5e14e475cc3fe474f2`|
 
 The reader additionally preserves the original `condensed-versus-C-comparison.json`, **27,303 bytes**, SHA-256 `29b66fe0ef8433d338fd237ed5a95bdac83de25063c5e835e8d8b4c87eecdef4`. All five copies retain the original bytes rather than a reserialized report. The published gzip status and FD transparently decode to the exact shared JSON bytes above.
 
@@ -77,31 +77,31 @@ The reader separately checks the parent status-to-warm binding, the complete par
 
 There are **no missing or conflicting members of the original 64-source set**. The completed reader traverses the full status/FD source records, including nested observer-source records, and adds the following ten wrappers:
 
-| Wrapper query count | Verified SHA-256 |
+|Wrapper query count|Verified SHA-256|
 |---:|---|
-| 16 | `3f9df52b6d7dc2b721c91f7c97e28421283043b35f833d1151ef408e2ce9d05e` |
-| 17 | `4205f7322d67cac1c3e851fb5759612ea31288433a21b90fa55b8b8406916121` |
-| 18 | `6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca` |
-| 19 | `7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282` |
-| 20 | `4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05` |
-| 21 | `b99c6e4d40abaf426c189b241b718b8847562e92a7cdb90b6fdb31d6505587de` |
-| 22 | `240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa` |
-| 23 | `06ed3a98c48cbb2feffbc319f08c6509012f5ab9f7a460a5af3d6f74e73fc697` |
-| 24 | `f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35` |
-| 25 | `be6815071387c34fb25b4f064508af2ab65691bba4ff512d1fa999236a1f4d55` |
+|16|`3f9df52b6d7dc2b721c91f7c97e28421283043b35f833d1151ef408e2ce9d05e`|
+|17|`4205f7322d67cac1c3e851fb5759612ea31288433a21b90fa55b8b8406916121`|
+|18|`6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca`|
+|19|`7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282`|
+|20|`4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05`|
+|21|`b99c6e4d40abaf426c189b241b718b8847562e92a7cdb90b6fdb31d6505587de`|
+|22|`240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa`|
+|23|`06ed3a98c48cbb2feffbc319f08c6509012f5ab9f7a460a5af3d6f74e73fc697`|
+|24|`f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35`|
+|25|`be6815071387c34fb25b4f064508af2ab65691bba4ff512d1fa999236a1f4d55`|
 
 Their complete basenames and all 64 shared source pairs appear in the local crosswalk. All 74 recorded source digests were also matched to available frozen source bytes or the original reader-checkout Git blob. The expanded count is an expanded provenance traversal, not a change to the mathematical producer or to the accepted trial.
 
 ## Receipt identities and scope that remains unchanged
 
-| Reader object | Bytes | SHA-256 |
+|Reader object|Bytes|SHA-256|
 |---|---:|---|
-| `completed-prefix-readback.json` | `62325` | `fff6aef20d4118d0dbf1292df49af0bc2f3d4c25c6226727436c680ef3a48b18` |
-| Complete original-byte audit | `823278` | `6049b311a350cdf520566d8267d7d812d023fe95c3fe373ab81e3ef1d20e4206` |
-| Complete transport receipt | `129546` | `b6da2a06df6fb08ce82fcd4632a3611fb85fcc68221a8aa1c8586e0a8565f874` |
-| Original-report copy manifest | `1896` | `7b3d4f5b2e9f10c854620b7f9faaf01e35c7e7a3b4b6a94af0800943276721e7` |
-| Local 123-check crosswalk | `50124` | `e354c6699a4c450f75121ca5a0a8c9e78eb6736e0686c865bd7d40b29d7ee240` |
-| Literal original-value readout | `81293` | `644f34a764b54e31dfc59e0ac6f13374411baa4672d2e91182a2522263df6d04` |
+|`completed-prefix-readback.json`|`62325`|`fff6aef20d4118d0dbf1292df49af0bc2f3d4c25c6226727436c680ef3a48b18`|
+|Complete original-byte audit|`823278`|`6049b311a350cdf520566d8267d7d812d023fe95c3fe373ab81e3ef1d20e4206`|
+|Complete transport receipt|`129546`|`b6da2a06df6fb08ce82fcd4632a3611fb85fcc68221a8aa1c8586e0a8565f874`|
+|Original-report copy manifest|`1896`|`7b3d4f5b2e9f10c854620b7f9faaf01e35c7e7a3b4b6a94af0800943276721e7`|
+|Local 123-check crosswalk|`50124`|`e354c6699a4c450f75121ca5a0a8c9e78eb6736e0686c865bd7d40b29d7ee240`|
+|Literal original-value readout|`81293`|`644f34a764b54e31dfc59e0ac6f13374411baa4672d2e91182a2522263df6d04`|
 
 The artifact retains an early `completed-prefix-status-provisional.json` written before validation. Its original `producer_and_array_validation_not_yet_completed=true` describes that early stage. The final complete report and `large-arrays/complete-readback-status.json` are identical bytes and report the completed audit. The provisional file is preserved as evidence and is not the final status.
 

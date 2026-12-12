@@ -28,16 +28,16 @@ $$
 
 |项目|原实际记录|
 |---|---|
-| repository | `Rogerhu12/math-research-public` |
+|repository|`Rogerhu12/math-research-public`|
 |run|[43664043053](https://github.com/Rogerhu12/math-research-public/actions/runs/43664043053)|
-| triggering source | `5a17ad802c28a0a00f2776201cea4cef27f68da7` |
-| job | `132659392179` |
-| job 时段 | `2026-11-15T01:38:39Z` 至 `01:39:27Z` |
-| 科学 step | `01:39:13Z` 至 `01:39:18Z` |
-| producer 保存的 `seconds` | `3.4193658109999987` |
-| artifact | `14141985111`，`visible-mainline-smallcoreresonance-43664043053-1` |
-| ZIP | `265623 B` |
-| ZIP SHA256 | `1bc8586e5369b182d61214e064db42ac06cdf9ae8a0d26b2c231390e8f2f5ade` |
+|triggering source|`5a17ad802c28a0a00f2776201cea4cef27f68da7`|
+|job|`132659392179`|
+|job 时段|`2026-11-15T01:38:39Z` 至 `01:39:27Z`|
+|科学 step|`01:39:13Z` 至 `01:39:18Z`|
+|producer 保存的 `seconds`|`3.4193658109999987`|
+|artifact|`14141985111`，`visible-mainline-smallcoreresonance-43664043053-1`|
+|ZIP|`265623 B`|
+|ZIP SHA256|`1bc8586e5369b182d61214e064db42ac06cdf9ae8a0d26b2c231390e8f2f5ade`|
 
 工作流科学 step、原状态复制、完整 artifact 和普通 publisher 全部完成。工作流的 success 与状态里的候选 `success=false` 是不同层次的事实。根唯一下载并验证 ZIP；本次读者只消费其完成标记和已提取原件。
 
@@ -49,9 +49,9 @@ $$
 
 |文件|字节|SHA256|
 |---|---:|---|
-| [完整状态](public-actions-43664043053-1-smallcoreresonance/small-core-damped-search/damped-search-status.json) | 52985 | `ebe5b50c6af5ec9cfbe201e4d19a1b24dc9357e28ac8fe89354d5c04fd13ee2a` |
-| [完整 scalar 区间原件](public-actions-43664043053-1-smallcoreresonance/small-core-damped-search/complete-scalar-domain.json.gz) | 79214 | `64c093bdf8fe676eda6dbdc28685a658d0ed08db1da4cc83733fe0a53a3ef8b5` |
-| [完整圆参考原件](public-actions-43664043053-1-smallcoreresonance/small-core-damped-search/circle-reference.json.gz) | 139948 | `99f3f0cb0a18b54d6d3063ed766d6bdfd8048daecaf8056c5619ed161b40b167` |
+|[完整状态](public-actions-43664043053-1-smallcoreresonance/small-core-damped-search/damped-search-status.json)|52985|`ebe5b50c6af5ec9cfbe201e4d19a1b24dc9357e28ac8fe89354d5c04fd13ee2a`|
+|[完整 scalar 区间原件](public-actions-43664043053-1-smallcoreresonance/small-core-damped-search/complete-scalar-domain.json.gz)|79214|`64c093bdf8fe676eda6dbdc28685a658d0ed08db1da4cc83733fe0a53a3ef8b5`|
+|[完整圆参考原件](public-actions-43664043053-1-smallcoreresonance/small-core-damped-search/circle-reference.json.gz)|139948|`99f3f0cb0a18b54d6d3063ed766d6bdfd8048daecaf8056c5619ed161b40b167`|
 
 Arb 原 JSON 解压后428098 B，SHA256 `e2afdbabde48d71477dbcbd82f2770b76385075849da81c9de0c0de78ca577d0`；圆参考原 JSON 解压后3569295 B，SHA256 `639f9c237e4fb5225bdac188196e1aa21da019b5b8d1c98dca4ea5d1469b8aba`。
 
@@ -71,10 +71,10 @@ Arb 原 JSON 解压后428098 B，SHA256 `e2afdbabde48d71477dbcbd82f2770b76385075
 
 |输入|原 SHA256|
 |---|---|
-| accepted96 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| prepared112 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| 真实完整 T112 零响应 | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| 原 T112 配置 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+|accepted96|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
+|prepared112|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
+|真实完整 T112 零响应|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
+|原 T112 配置|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
 
 新方向使用原三方程 $r$ 和原参数 Jacobian $J$，按实际列二范数构造 $D$，再解完整增广6×3最小二乘：
 
@@ -92,7 +92,7 @@ $$
 
 每一行只有一个原 trial，`alpha=1` 且 `accepted=true`。以下全部 merit 和 gdot 为原 producer 保存值，没有本地重新做平方和或 Armijo 算术。
 
-| iteration | 原 `merit_before` | 原 `actual_merit` | 原 `true_model_merit_slope` |
+|iteration|原 `merit_before`|原 `actual_merit`|原 `true_model_merit_slope`|
 |---:|---:|---:|---:|
 |0|65077006698.67736|18929336763.490906|-74194982299.63829|
 |1|18929336763.490906|15826652575.188774|-4958333530.398621|
@@ -131,10 +131,10 @@ $$
 
 |原字段|本轮初始|本轮最终|
 |---|---|---|
-| unit defects | `[207.5687844070032,-173656.799408131,316223.4753016901]` | `[206.4299715953469,-176013.15201356995,1950.1545213062855]` |
-| 一阶高度前三项 | `[-4.609249908451861,-242.23830837131047,-93.53500679572052]` | `[-4.583991689469192,-245.52524489416493,-0.5768316319249398]` |
-| 完整一阶右残差前三项 | `[95.87754702682122,10366.357976313015,4974.213172451392]` | `[95.35152101950872,10507.019296282351,30.676041046423595]` |
-| 原数值参数条件数 | `2984504.4280113387` | `2903112.919201124` |
+|unit defects|`[207.5687844070032,-173656.799408131,316223.4753016901]`|`[206.4299715953469,-176013.15201356995,1950.1545213062855]`|
+|一阶高度前三项|`[-4.609249908451861,-242.23830837131047,-93.53500679572052]`|`[-4.583991689469192,-245.52524489416493,-0.5768316319249398]`|
+|完整一阶右残差前三项|`[95.87754702682122,10366.357976313015,4974.213172451392]`|`[95.35152101950872,10507.019296282351,30.676041046423595]`|
+|原数值参数条件数|`2984504.4280113387`|`2903112.919201124`|
 
 完整112维右残差的后109项仍为原负零，原 `high_right_leak_max=0`。这不代表已经计算高自由核心 Schur 消元或证明高模非共振；两个对应标志仍为 false。本次与另行安排的高109检查是不同任务。
 

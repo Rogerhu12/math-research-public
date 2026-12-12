@@ -17,14 +17,14 @@
 
 |对象|形状|原 condition estimate|行列均衡后|相对最大奇异值 1e−12 下的数值秩|
 |---|---:|---:|---:|---:|
-| `material_height_nonmean_P` | 112×112 | 1.14478174897532e+17 | 1.5037973137659984e+17 | 71 |
-| `material_s_derivative_physical_J` | 112×338 | 4.854352017122041e+16 | 1.7462865423983546e+16 | 71 |
-| `native_radial_derivative_physical_J` | 112×338 | 4.390550739558661e+16 | 1.6900228375855642e+16 | 71 |
-| `material_s_derivative_explicit_core_J` | 112×112 | 2.446639949925509e+18 | 6.408148807032299e+16 | 69 |
-| `right_BC_complete_augmented_J` | 112×453 | 827045542847224.1 | 165451678202484.22 | 91 |
-| `original_QR_reduced` | 112×112 | 1.605793951849647e+17 | 1.2026168955398234e+16 | 79 |
-| `material_height_on_original_QR_endspace` | 112×112 | 5.845462604314671e+16 | 6.715392025954506e+16 | 71 |
-| `material_s_derivative_on_original_QR_endspace` | 112×112 | 7.28981434309427e+17 | 1.1643475193443509e+17 | 70 |
+|`material_height_nonmean_P`|112×112|1.14478174897532e+17|1.5037973137659984e+17|71|
+|`material_s_derivative_physical_J`|112×338|4.854352017122041e+16|1.7462865423983546e+16|71|
+|`native_radial_derivative_physical_J`|112×338|4.390550739558661e+16|1.6900228375855642e+16|71|
+|`material_s_derivative_explicit_core_J`|112×112|2.446639949925509e+18|6.408148807032299e+16|69|
+|`right_BC_complete_augmented_J`|112×453|827045542847224.1|165451678202484.22|91|
+|`original_QR_reduced`|112×112|1.605793951849647e+17|1.2026168955398234e+16|79|
+|`material_height_on_original_QR_endspace`|112×112|5.845462604314671e+16|6.715392025954506e+16|71|
+|`material_s_derivative_on_original_QR_endspace`|112×112|7.28981434309427e+17|1.1643475193443509e+17|70|
 
 完整右边界乘保存 Uend 与原 reduced 方块的最大差为精确浮点 `0.0`。显式 cut scalar 导数块实际为零，但参数沿 ODE 的响应没有被删。`P` 是完整112×112非均值材料高度投影；`Qs` 是完整原RHS高度 Jacobian 左乘 P，而非“材料图的 s 导数”。
 
@@ -72,11 +72,11 @@ R250 已证明精确投影可逆；这里的实际 SVD 仍可在浮点噪声附�
 
 |文件|字节|SHA256|
 |---|---:|---|
-| `actual-cut-conditioning.json` | 458651 | `4de876a9c61d2618e3103ca6dc7c13e68b76e552b9c71feffa9b0d1973f82652` |
-| `actual-cut-operators.json.gz` | 1775759 | `2924d24fba0922eb67734ebedf5684fb9c4c5720635d5f86560dab354f3e4ebf` |
-| `actual-direction-identity.json` | 80933 | `9f5dc645688d08f6e3db3d994bb0f6fe7e5cc99d6ecf3314ef16bb29c3d345ac` |
-| `actual-direction-levels.jsonl` | 136629 | `3ebab89cb8f8833c220cac98022f6b09d856a52c3b753d6594a42c7ee9263f3e` |
-| `actual-directional-product.json.gz` | 2769109 | `3353e4bc68e834c15556142951c6ac54b899da18cbc9f75227aa8d288c3d9ad1` |
-| `summary.json` | 640659 | `1384ba468d3d8ceb74c7d138a8fc75ab7ed919ffd8fff15a279a647115292731` |
+|`actual-cut-conditioning.json`|458651|`4de876a9c61d2618e3103ca6dc7c13e68b76e552b9c71feffa9b0d1973f82652`|
+|`actual-cut-operators.json.gz`|1775759|`2924d24fba0922eb67734ebedf5684fb9c4c5720635d5f86560dab354f3e4ebf`|
+|`actual-direction-identity.json`|80933|`9f5dc645688d08f6e3db3d994bb0f6fe7e5cc99d6ecf3314ef16bb29c3d345ac`|
+|`actual-direction-levels.jsonl`|136629|`3ebab89cb8f8833c220cac98022f6b09d856a52c3b753d6594a42c7ee9263f3e`|
+|`actual-directional-product.json.gz`|2769109|`3353e4bc68e834c15556142951c6ac54b899da18cbc9f75227aa8d288c3d9ad1`|
+|`summary.json`|640659|`1384ba468d3d8ceb74c7d138a8fc75ab7ed919ffd8fff15a279a647115292731`|
 
 全部输出见 [归档目录](public-actions-43593855655-1-banddirection/)。原始矩阵/方向 gzip均低于5MB，未裁掉状态行或边界模。

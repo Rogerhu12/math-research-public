@@ -10,16 +10,16 @@ In run 48777692113 the two original reparametrization directions each completed 
 
 Run 48778878533 uses ten compact Legendre controls in the physical potential on $.05<x<3.15$, with an exponential flat cutoff. Two-sided differentiation at $8\,10^{-5}$ and $4\,10^{-5}$ and extrapolation on all ten directions gave normalized five-row singular values $2.137862,.633339,.165175,.033598,.003971$. The curvature-integral row restricted to the four-exit kernel had norm $4.51129\,10^{-7}$, with finite-difference discrepancy $3.424\,10^{-12}$. Every amplitude was advanced through three continuation values. The last diagnostics use 14 Gauss points per original radial panel and 151 angles, and finer physical ODE integration. The actual supremum diagnostic of $|\delta P|$ differs from the continuation coordinate because transverse components were included.
 
-| Direction | Amplitude | Sampled $\max\lvert\delta P\rvert$ | Largest sampled endpoint $\lvert S\rvert$ | Change in the integrated difference |
+|Direction|Amplitude|Sampled $\max\lvert\delta P\rvert$|Largest sampled endpoint $\lvert S\rvert$|Change in the integrated difference|
 |---:|---:|---:|---:|---:|
-| 0 | .001 | .00100105 | 2.67914 | $-1.51\,10^{-12}$ |
-| 0 | .004 | .00401792 | 2.78122 | $-6.04\,10^{-12}$ |
-| 0 | .009 | .00910082 | 3.05552 | $-1.36\,10^{-11}$ |
-| 0 | .016 | .01636635 | 3.50112 | $-2.43\,10^{-11}$ |
-| 1 | .0015 | .00150182 | 2.67233 | $-9.72\,10^{-13}$ |
-| 1 | .005 | .00502063 | 2.77858 | $-3.23\,10^{-12}$ |
-| 1 | .012 | .01212470 | 3.03695 | $-7.72\,10^{-12}$ |
-| 1 | .021 | .02140652 | 3.38623 | $-1.34\,10^{-11}$ |
+|0|.001|.00100105|2.67914|$-1.51\,10^{-12}$|
+|0|.004|.00401792|2.78122|$-6.04\,10^{-12}$|
+|0|.009|.00910082|3.05552|$-1.36\,10^{-11}$|
+|0|.016|.01636635|3.50112|$-2.43\,10^{-11}$|
+|1|.0015|.00150182|2.67233|$-9.72\,10^{-13}$|
+|1|.005|.00502063|2.77858|$-3.23\,10^{-12}$|
+|1|.012|.01212470|3.03695|$-7.72\,10^{-12}$|
+|1|.021|.02140652|3.38623|$-1.34\,10^{-11}$|
 
 At $.004$ and $.005$ the independent exit maxima were $6.94\,10^{-13}$ and $2.99\,10^{-13}$, with sampled endpoint relative Gram disagreement below $3.55\,10^{-15}$ in both cases. The local finite curvature diagnostics still allow a thick completion for these two perturbations. Larger listed amplitudes cross the $3.014$ design value.
 
@@ -27,10 +27,10 @@ At $.004$ and $.005$ the independent exit maxima were $6.94\,10^{-13}$ and $2.99
 
 Run 48779971781 started from those two changes and the positive original R1880 spherical shoulder. At each of its 12 and 18 continuation steps it coupled actual changes of the meridian to the Cartan transport of the entire annulus. It projected the measured five moment rows out of the meridian update, solved them again after each trial, and required positive projection on an additional set of angles and times. 6 and 2 steps were accepted, respectively. The final independent evaluations used 93 or 101 radial intervals, 109 or 113 angles, and 21 times. They gave
 
-| Direction | Relative $E$ | Relative $f$ | Relative $G$ | Cap-rim position mismatch | Minimum radial projection gap |
+|Direction|Relative $E$|Relative $f$|Relative $G$|Cap-rim position mismatch|Minimum radial projection gap|
 |---:|---:|---:|---:|---:|---:|
-| 0 | $6.22\,10^{-15}$ | .011348 | .093717 | .012762 | .040276 |
-| 1 | $6.11\,10^{-15}$ | .011569 | .091965 | .012487 | .043936 |
+|0|$6.22\,10^{-15}$|.011348|.093717|.012762|.040276|
+|1|$6.11\,10^{-15}$|.011569|.091965|.012487|.043936|
 
 The five condition discrepancies at the final physical inputs were respectively $(2.42,-3.52,0,-1.84,-1.39)10^{-10}$ and $(1.79,-3.13,0,-2.08,-.634)10^{-9}$ to the displayed precision. The exact radial development pays the $E$ equation. Both original budgets retained positive projection but fell short on each of the other two metric components.
 

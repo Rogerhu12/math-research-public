@@ -19,14 +19,14 @@ surface.
 
 |Item|Actual value|
 |---|---|
-| Public run | `43620111146` |
-| Twelve-query job | `132523707261` |
-| Source commit | `56e8912844b6d7fafa268a9da8f184d6d055756f` |
-| Artifact | `14123527874`, `visible-mainline-twelvequery-43620111146-1` |
+|Public run|`43620111146`|
+|Twelve-query job|`132523707261`|
+|Source commit|`56e8912844b6d7fafa268a9da8f184d6d055756f`|
+|Artifact|`14123527874`, `visible-mainline-twelvequery-43620111146-1`|
 |Complete ZIP size|226302799 bytes|
-| Complete ZIP SHA256 | `214021572e32bdfef98293e25039b1ecd9af23c6a078ea98fc1906d6e1b312ed` |
-| Warm elapsed time | `247.74261838` seconds |
-| Fresh FD elapsed time | `20.685872421` seconds |
+|Complete ZIP SHA256|`214021572e32bdfef98293e25039b1ecd9af23c6a078ea98fc1906d6e1b312ed`|
+|Warm elapsed time|`247.74261838` seconds|
+|Fresh FD elapsed time|`20.685872421` seconds|
 
 The actual warm, FD, artifact preservation and ordinary publisher
 steps all completed successfully. The other native lane in the same
@@ -38,8 +38,8 @@ warm, together with its actual paired status:
 
 |Parent file|SHA256|
 |---|---|
-| `eleven-query-warm/warm-001.json.gz` | `dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8` |
-| `eleven-query-warm/driver-status.json` | `37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0` |
+|`eleven-query-warm/warm-001.json.gz`|`dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8`|
+|`eleven-query-warm/driver-status.json`|`37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0`|
 
 The complete parent producer subtree is preserved. The699-node mesh,
 all453 augmented state rows per node, saved RHS values, original
@@ -91,11 +91,11 @@ The actual B implementation checks report:
 
 |Check|Original Actions value|
 |---|---:|
-| Maximum normwise adjoint error | `5.338229723239566e-18` |
-| Maximum local/full action discrepancy | `0.0` |
-| Actual complete raw-LSMR direction versus original complex chain, relative | `1.0737010004479039e-12` |
-| Seeded local direction versus original complex chain, relative | `9.311810238217192e-13` |
-| Original constrained collocation complex-direction relative error | `8.673617379884035e-19` |
+|Maximum normwise adjoint error|`5.338229723239566e-18`|
+|Maximum local/full action discrepancy|`0.0`|
+|Actual complete raw-LSMR direction versus original complex chain, relative|`1.0737010004479039e-12`|
+|Seeded local direction versus original complex chain, relative|`9.311810238217192e-13`|
+|Original constrained collocation complex-direction relative error|`8.673617379884035e-19`|
 
 The last row has its precise original scope: free inlet core and
 global controls vary, while interior physical coordinates of that
@@ -120,13 +120,13 @@ regularized operator were retained. The actual readouts were:
 
 |Raw LSMR quantity|Value|
 |---|---:|
-| LSMR `normr` | `9.354656637941503` |
-| LSMR `normar` | `2.7173987141625236e-5` |
-| Independently read preconditioned normal norm | `2.717398714179766e-5` |
-| Original unpreconditioned regularized gradient norm | `313.12159761275774` |
-| Actual raw merit derivative | `-1.0752384321814896` |
-| Actual raw damped-model decrease | `0.5376192440943904` |
-| LSMR elapsed time | `8.743305399999997` seconds |
+|LSMR `normr`|`9.354656637941503`|
+|LSMR `normar`|`2.7173987141625236e-5`|
+|Independently read preconditioned normal norm|`2.717398714179766e-5`|
+|Original unpreconditioned regularized gradient norm|`313.12159761275774`|
+|Actual raw merit derivative|`-1.0752384321814896`|
+|Actual raw damped-model decrease|`0.5376192440943904`|
+|LSMR elapsed time|`8.743305399999997` seconds|
 
 The preconditioned stopping statistic and original gradient are
 different norms. This run did not stop at the iteration cap. These
@@ -146,13 +146,13 @@ fallback. The final recorded values were:
 
 |Restricted projection quantity|Value|
 |---|---:|
-| Normalized primal violation | `0.0674319533199593` |
-| Largest final dual coordinate update | `0.048493511480076634` |
-| C-projection objective | `0.10577423019885471` |
-| Projection stationarity norm in x coordinates | `7.0161199501003385e-15` |
-| Signed complementarity sum | `-1.304489781900462` |
-| Maximum absolute complementary product | `0.46521517133777845` |
-| Original full slack minimum before repair | `-22.56837039044266` |
+|Normalized primal violation|`0.0674319533199593`|
+|Largest final dual coordinate update|`0.048493511480076634`|
+|C-projection objective|`0.10577423019885471`|
+|Projection stationarity norm in x coordinates|`7.0161199501003385e-15`|
+|Signed complementarity sum|`-1.304489781900462`|
+|Maximum absolute complementary product|`0.46521517133777845`|
+|Original full slack minimum before repair|`-22.56837039044266`|
 |Negative original full slacks before repair|272|
 |Computed zero local rows|0|
 
@@ -177,8 +177,8 @@ the corrected local candidate. Their complete repairs were:
 
 |Candidate|Before-repair full slack minimum|Negative rows|Actual global radial factor|
 |---|---:|---:|---:|
-| Original raw-ray backup | `-86.17165488972205` | 1988 | `0.00010571139027051392` |
-| Fixed-support local projection candidate | `-22.56837039044266` | 272 | `0.002645002409295411` |
+|Original raw-ray backup|`-86.17165488972205`|1988|`0.00010571139027051392`|
+|Fixed-support local projection candidate|`-22.56837039044266`|272|`0.002645002409295411`|
 
 The raw-ray model-minimizing prefactor was1. Both candidates then
 passed every complete linear halfspace after their own radial
@@ -194,8 +194,8 @@ vector. The reported model decreases were:
 
 |Actual feasible direction|Damped-model decrease|
 |---|---:|
-| Original-ray backup | `0.00011365894169858557` |
-| Final selected direction | `0.0022250095859531705` |
+|Original-ray backup|`0.00011365894169858557`|
+|Final selected direction|`0.0022250095859531705`|
 
 Thus this was the repaired projection endpoint of the segment, not
 the original raw-ray branch. The implementation still forms the
@@ -211,15 +211,15 @@ The final original full-model quantities were:
 
 |Quantity|Value|
 |---|---:|
-| Actual merit derivative | `-0.002228217210437996` |
-| Squared weighted-J action | `2.655116310605183e-6` |
-| Damping penalty | `3.760132659045008e-6` |
-| Scaled direction norm | `7.181874627793336e-6` |
-| Maximum coefficient-direction component | `4.7256058504475404e-7` |
-| Original complete damped-model gradient norm | `1007609.8218067184` |
-| Final full linear slack minimum | `8.604228440844963e-16` |
+|Actual merit derivative|`-0.002228217210437996`|
+|Squared weighted-J action|`2.655116310605183e-6`|
+|Damping penalty|`3.760132659045008e-6`|
+|Scaled direction norm|`7.181874627793336e-6`|
+|Maximum coefficient-direction component|`4.7256058504475404e-7`|
+|Original complete damped-model gradient norm|`1007609.8218067184`|
+|Final full linear slack minimum|`8.604228440844963e-16`|
 |Final negative or zero linear slack count|0|
-| Stored zero-dual posterior E | `6963494.876552584` |
+|Stored zero-dual posterior E|`6963494.876552584`|
 
 The large zero-dual posterior value is a loose fixed-model diagnostic,
 not a model-optimality certificate. There is no claim that the
@@ -236,17 +236,17 @@ original domain checks:
 
 |Actual trial quantity|Value|
 |---|---:|
-| Alpha | `1.0` |
-| Fixed-weight merit before | `44.292419650985686` |
-| Fixed-weight merit after | `44.29019103902422` |
-| Actual merit reduction | `0.0022286119614634003` |
-| Predicted unregularized merit reduction | `0.0022268896522826933` |
-| Actual/predicted ratio | `1.0007734146947702` |
-| Physical collocation maximum before | `0.007110320785400957` |
-| Physical collocation maximum after | `0.007110317266439588` |
-| Complete affine boundary maximum before | `8.074771843017406e-8` |
-| Complete affine boundary maximum after | `8.053357926995966e-8` |
-| Original4096-angle rho minimum | `0.16604058243274977` |
+|Alpha|`1.0`|
+|Fixed-weight merit before|`44.292419650985686`|
+|Fixed-weight merit after|`44.29019103902422`|
+|Actual merit reduction|`0.0022286119614634003`|
+|Predicted unregularized merit reduction|`0.0022268896522826933`|
+|Actual/predicted ratio|`1.0007734146947702`|
+|Physical collocation maximum before|`0.007110320785400957`|
+|Physical collocation maximum after|`0.007110317266439588`|
+|Complete affine boundary maximum before|`8.074771843017406e-8`|
+|Complete affine boundary maximum after|`8.053357926995966e-8`|
+|Original4096-angle rho minimum|`0.16604058243274977`|
 
 All699 nodes and all698 original collocation midpoints were finite.
 Both original RMS tests, at fractions
@@ -260,18 +260,18 @@ The complete actual query minima at that same accepted trial were:
 
 |Kind|Interval|Base beta squared minimum|Trial beta squared minimum|Trial minimum angle index|
 |---|---:|---:|---:|---:|
-| left RMS | 470 | `0.11970340390491518` | `0.05951122083952942` | 0 |
-| left RMS | 471 | `0.021770130579212732` | `0.13522336911564592` | 0 |
-| left RMS | 472 | `0.19983054908853914` | `0.22047727919075333` | 0 |
-| left RMS | 473 | `0.6465538855873549` | `0.64553780327205` | 948 |
-| left RMS | 475 | `0.5479303480082631` | `0.5472047841442659` | 0 |
-| left RMS | 477 | `0.48326299488698077` | `0.48262359058745063` | 0 |
-| left RMS | 479 | `0.5126277647018241` | `0.5119494754801938` | 0 |
-| left RMS | 480 | `0.005420214419654346` | `0.005412760152846308` | 0 |
-| left RMS | 481 | `0.08875107286486683` | `0.08863365460168782` | 0 |
-| original midpoint | 473 | `0.3785689893800356` | `0.631786155613238` | 11 |
-| original midpoint | 475 | `0.758522334525311` | `0.7575165049898797` | 0 |
-| original midpoint | 477 | `0.8518954503614481` | `0.8507628406352064` | 0 |
+|left RMS|470|`0.11970340390491518`|`0.05951122083952942`|0|
+|left RMS|471|`0.021770130579212732`|`0.13522336911564592`|0|
+|left RMS|472|`0.19983054908853914`|`0.22047727919075333`|0|
+|left RMS|473|`0.6465538855873549`|`0.64553780327205`|948|
+|left RMS|475|`0.5479303480082631`|`0.5472047841442659`|0|
+|left RMS|477|`0.48326299488698077`|`0.48262359058745063`|0|
+|left RMS|479|`0.5126277647018241`|`0.5119494754801938`|0|
+|left RMS|480|`0.005420214419654346`|`0.005412760152846308`|0|
+|left RMS|481|`0.08875107286486683`|`0.08863365460168782`|0|
+|original midpoint|473|`0.3785689893800356`|`0.631786155613238`|11|
+|original midpoint|475|`0.758522334525311`|`0.7575165049898797`|0|
+|original midpoint|477|`0.8518954503614481`|`0.8507628406352064`|0|
 
 Every value in the table was read from the original Actions reports.
 No new local evaluation of the field or its extrema was performed.
@@ -394,18 +394,18 @@ The following files are original request39 records under
 
 |File below that prefix|SHA256|
 |---|---|
-| `twelve-query-warm/model-000.json` | `cad2a68334d026226975b1aac262811183895657bd2806ee2f765542afebaa74` |
-| `twelve-query-warm/optimization-intent.json` | `b4f83a44925cea8e4141eedf56048c2124b4a144e3b0a2abc9f4ed623f0855c2` |
-| `twelve-query-warm/domain-operator/manifest.json` | `c2eff3284fed6d294434d4b8be82fcaf8e25394e33caa21d32854ea139b16094` |
-| `twelve-query-warm/full-angle-operator-check.json` | `64cc0c04d8aa68578d8d0a2619b3bc1d2b30461bb4f7bf36c960b8ed09f40cf6` |
-| `twelve-query-warm/model-000-operator-check.json` | `008e8020dfb97ffe0f3955ff1a9ddb9382251212a6c741643aba7ab49880ab25` |
-| `twelve-query-warm/local-projection-arrays.json.gz` | `fe40627babc4b2019a84a653c256152edceb3a1e5bbf492f2f04389dd8c40d86` |
-| `twelve-query-warm/all-angle-selection-candidates.json.gz` | `33547760e584a6db8593758bd4b498e262fe3d23056cb24c187cc53bc72789b3` |
-| `twelve-query-warm/all-angle-linear-margins.json.gz` | `59a6379a91e82abbfd3bf8070c7dcce240d8e144e7c89f67d97f0de46294e59f` |
-| `twelve-query-warm/direction-00.json.gz` | `7afb0118794d01ba9a75c87c00ca10f2ca0f3ade48b304666eeb1431978ae368` |
-| `twelve-query-warm/lsmr-direction-00.json.gz` | `573a459ded1c438049ead6bc0c1214ce70b5985a8aca121000ef07471595f698` |
-| `twelve-query-warm/trial-00-all-selected-angles.json.gz` | `82a20c9d87cb3968f53d4e8ec771598127770a376a470a7517ea58238fd8c118` |
-| `physical-response/response-check.json` | `23967f376990257da060d203f20609d9dab23948065974058b3312cecbc9da12` |
+|`twelve-query-warm/model-000.json`|`cad2a68334d026226975b1aac262811183895657bd2806ee2f765542afebaa74`|
+|`twelve-query-warm/optimization-intent.json`|`b4f83a44925cea8e4141eedf56048c2124b4a144e3b0a2abc9f4ed623f0855c2`|
+|`twelve-query-warm/domain-operator/manifest.json`|`c2eff3284fed6d294434d4b8be82fcaf8e25394e33caa21d32854ea139b16094`|
+|`twelve-query-warm/full-angle-operator-check.json`|`64cc0c04d8aa68578d8d0a2619b3bc1d2b30461bb4f7bf36c960b8ed09f40cf6`|
+|`twelve-query-warm/model-000-operator-check.json`|`008e8020dfb97ffe0f3955ff1a9ddb9382251212a6c741643aba7ab49880ab25`|
+|`twelve-query-warm/local-projection-arrays.json.gz`|`fe40627babc4b2019a84a653c256152edceb3a1e5bbf492f2f04389dd8c40d86`|
+|`twelve-query-warm/all-angle-selection-candidates.json.gz`|`33547760e584a6db8593758bd4b498e262fe3d23056cb24c187cc53bc72789b3`|
+|`twelve-query-warm/all-angle-linear-margins.json.gz`|`59a6379a91e82abbfd3bf8070c7dcce240d8e144e7c89f67d97f0de46294e59f`|
+|`twelve-query-warm/direction-00.json.gz`|`7afb0118794d01ba9a75c87c00ca10f2ca0f3ade48b304666eeb1431978ae368`|
+|`twelve-query-warm/lsmr-direction-00.json.gz`|`573a459ded1c438049ead6bc0c1214ce70b5985a8aca121000ef07471595f698`|
+|`twelve-query-warm/trial-00-all-selected-angles.json.gz`|`82a20c9d87cb3968f53d4e8ec771598127770a376a470a7517ea58238fd8c118`|
+|`physical-response/response-check.json`|`23967f376990257da060d203f20609d9dab23948065974058b3312cecbc9da12`|
 
 The full NPZ/J/P and typed-gradient bytes remain in the complete
 artifact identified in section1; the published bounded records retain

@@ -6,10 +6,10 @@
 
 本接口对应 [R425 完整证明](../results/R425-current-C-whole-image-held-and-reflection-rigidity-inputs.md) 与独立运行源：
 
-| 文件 | 字节数 | SHA-256 |
+|文件|字节数|SHA-256|
 |---|---:|---|
-| [geometry_20261115_current_C_ten_held_and_rigidity_inputs.py](../computations/geometry_20261115_current_C_ten_held_and_rigidity_inputs.py) | 53711 | `c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2` |
-| [R425-current-C-whole-image-held-and-reflection-rigidity-inputs.md](../results/R425-current-C-whole-image-held-and-reflection-rigidity-inputs.md) | 22444 | `26adc968486cc29ca752da3fd2257ff4dbd4320cf0f6cc9f73f611ab3d981a1b` |
+|[geometry_20261115_current_C_ten_held_and_rigidity_inputs.py](../computations/geometry_20261115_current_C_ten_held_and_rigidity_inputs.py)|53711|`c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`|
+|[R425-current-C-whole-image-held-and-reflection-rigidity-inputs.md](../results/R425-current-C-whole-image-held-and-reflection-rigidity-inputs.md)|22444|`26adc968486cc29ca752da3fd2257ff4dbd4320cf0f6cc9f73f611ab3d981a1b`|
 
 拟发表位置分别为本 topic 的 `computations/`、`results/` 及本 `notes/`。完整差异和静态文本身份回执只留临时工作目录，不作为数据提交。没有改动 R409/R413/R416/R417/R418/R422 或正在运行的科学入口。
 
@@ -21,27 +21,27 @@ R425 完成的是消费者来源桥。它既不生成新的 accepted 450，也�
 
 源码先按原文件全部字节核对以下七个直接源。它们的依赖闭包仍由各原入口按其原合同读取，不把“七项直接源”误称为全部 runtime 只有七个文件。
 
-| 准确 basename | SHA-256 |
+|准确 basename|SHA-256|
 |---|---|
-| `geometry_20261115_current_C_accurate_cut_patch.py` | `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` |
-| `geometry_20261115_current_C_original_cuff_target_atlas.py` | `02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2` |
-| `geometry_20261115_current_C_ten450_fixed_cap_balls.py` | `0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae` |
-| `geometry_20261115_shared_active_interval_balls.py` | `675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b` |
-| `geometry_20261114_prefix_exact_nonplanarity.py` | `a40dc7a50d90694006342ec964f18fac90bb2743ad622e1b715d920d376c1aa6` |
-| `root_mixed_phase_normal_balls.py` | `ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6` |
-| `geometry_20261115_shared_curvature_diameter_budget.py` | `b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0` |
+|`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
+|`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
+|`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
+|`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|
+|`geometry_20261114_prefix_exact_nonplanarity.py`|`a40dc7a50d90694006342ec964f18fac90bb2743ad622e1b715d920d376c1aa6`|
+|`root_mixed_phase_normal_balls.py`|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`|
+|`geometry_20261115_shared_curvature_diameter_budget.py`|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`|
 
 实际调用点如下。
 
-| 原文件/函数 | 新入口使用的确切范围 |
+|原文件/函数|新入口使用的确切范围|
 |---|---|
-| R416 `load_accurate_cut_field(args)` | 完整当前场、十族准确 target、C/DAG、原七元组来源和准确 patch；保原 450/checkpoint/proof/source 身份 |
-| R413 `bound_json`、`bind_loaded_shared_bundle` | 原 cuff atlas 文件全部字节及实际字段；不改 cuff，不用自然 outer 充 flat cuff |
-| R417 `bind_loaded_shared_bundle`、`CurrentTenFixedCaps.cell` | 全 marker、两侧图、闭圆盘、Cartesian 位置和原临时六 jet 记录 |
-| 实际 `current.Active.vector_ball` | R416 当前值区间的球包含；核真实模块路径和 675 源 SHA，不调用旧初始化器 |
-| R254 `NodeAngles.at`、`hermite_position`、`AffineWitness` | 完整当前共享节点上的准确有理前缀证明；不调用旧 `certify_prefix` 文件入口 |
-| 原 kernel `sqrt_upper` | 准确有理平方根上界；新 `sqrt_lower` 用 $x/U$ 导出下界 |
-| `ImageBounds` | 仅完整当前位置球/盒的 $D$ 汇总；不调用旧 curvature binder、旧 marker layout 或旧 reach 状态 |
+|R416 `load_accurate_cut_field(args)`|完整当前场、十族准确 target、C/DAG、原七元组来源和准确 patch；保原 450/checkpoint/proof/source 身份|
+|R413 `bound_json`、`bind_loaded_shared_bundle`|原 cuff atlas 文件全部字节及实际字段；不改 cuff，不用自然 outer 充 flat cuff|
+|R417 `bind_loaded_shared_bundle`、`CurrentTenFixedCaps.cell`|全 marker、两侧图、闭圆盘、Cartesian 位置和原临时六 jet 记录|
+|实际 `current.Active.vector_ball`|R416 当前值区间的球包含；核真实模块路径和 675 源 SHA，不调用旧初始化器|
+|R254 `NodeAngles.at`、`hermite_position`、`AffineWitness`|完整当前共享节点上的准确有理前缀证明；不调用旧 `certify_prefix` 文件入口|
+|原 kernel `sqrt_upper`|准确有理平方根上界；新 `sqrt_lower` 用 $x/U$ 导出下界|
+|`ImageBounds`|仅完整当前位置球/盒的 $D$ 汇总；不调用旧 curvature binder、旧 marker layout 或旧 reach 状态|
 
 R417 使用的是实际对象 `type(A).__module__` 的原 owner 检查，沿最终 `0ff1fa60…` 修订；不是 `sys.modules` 中第一个同路径类。R425 不重新引入旧的类身份歧义。
 
@@ -137,23 +137,23 @@ SIGTERM/SIGINT 只登记信号，由下个安全边界形成 `Stop`，以保当�
 
 所有文件 exclusive create；JSON 为准确有理字符串的规范单行 JSON 加 LF。原数据文件或 proof/source 文件不被重写。流账为 gzip JSONL，每行有完整 ordinal，并记录 decoded bytes/SHA 和压缩文件 bytes/SHA。
 
-| 相对输出 | 实际内容与范围 |
+|相对输出|实际内容与范围|
 |---|---|
-| `input-binding.json` | 当前 R416 完整 binding、原 R409 result、R413 atlas/attachment、R417 原全帽、实际 target 身份、七直接源和所有资源 |
-| `actual-complete-marker-conditions.json` | 全 marker 的实际有理参数、支撑圆心、同帽分离、完整四点 determinant 和原 R238 条件 |
-| `actual-accurate-quarter-turn-points.json` | 计划中每个真实点的原参数、位置盒/球和准确旋转球 |
-| `large-arrays/complete-current-piece-universe.json` | 完整原 piece 表、两反射/两帽声明及当前 witness 身份 |
-| `large-arrays/complete-current-position-cover.jsonl.gz` | 每次完整闭 split、严格盘外排除、终端值包围和每个实际 witness 的距离下界 |
-| `whole-image-position-result.json` | 覆盖/工作状态、所有 witness 子集最小值、全覆盖后实际 held/D/H 比例和未访全集 |
-| `large-arrays/complete-current-prefix-nonplanarity.jsonl.gz` | 每个已完成原前缀单元、完整准确四点/basis、实际参数和分类 |
-| `large-arrays/complete-prefix-proof-result.json` | 完整网、全部已完成单元和当前 basis/candidate/单元后缀 |
-| `large-arrays/complete-current-tail-nonplanarity.jsonl.gz` | 每个原实际 radial 尝试及完整差矩阵、严格区间或准确有理值、完成组记录 |
-| `large-arrays/complete-tail-proof-result.json` | 全组/所有原 piece 映射、所有尝试及当前/未访组责任 |
-| `large-arrays/actual-current-C-cut-differences.json` | 只有实际 patched 尝试需要并产生时才存在；全 nodal cut 差、实际 SE2、当前 C 乘子及完整 0、1、2 阶差盒 |
-| `large-arrays/actual-used-complete-field-identity.json` | 实际用到的当前准确场表达与来源；无额外求解 |
-| `result.json` | 完整原本项结果与原文件身份；可大于回传限，仅临时 |
-| `necessary-summary.json` | 单份必要摘要，正常时不超过 90000 B |
-| `necessary-readback-over-budget.json` | 只在必要摘要超限时记录原 attempted bytes/SHA、完整结果身份及读回未完成 |
+|`input-binding.json`|当前 R416 完整 binding、原 R409 result、R413 atlas/attachment、R417 原全帽、实际 target 身份、七直接源和所有资源|
+|`actual-complete-marker-conditions.json`|全 marker 的实际有理参数、支撑圆心、同帽分离、完整四点 determinant 和原 R238 条件|
+|`actual-accurate-quarter-turn-points.json`|计划中每个真实点的原参数、位置盒/球和准确旋转球|
+|`large-arrays/complete-current-piece-universe.json`|完整原 piece 表、两反射/两帽声明及当前 witness 身份|
+|`large-arrays/complete-current-position-cover.jsonl.gz`|每次完整闭 split、严格盘外排除、终端值包围和每个实际 witness 的距离下界|
+|`whole-image-position-result.json`|覆盖/工作状态、所有 witness 子集最小值、全覆盖后实际 held/D/H 比例和未访全集|
+|`large-arrays/complete-current-prefix-nonplanarity.jsonl.gz`|每个已完成原前缀单元、完整准确四点/basis、实际参数和分类|
+|`large-arrays/complete-prefix-proof-result.json`|完整网、全部已完成单元和当前 basis/candidate/单元后缀|
+|`large-arrays/complete-current-tail-nonplanarity.jsonl.gz`|每个原实际 radial 尝试及完整差矩阵、严格区间或准确有理值、完成组记录|
+|`large-arrays/complete-tail-proof-result.json`|全组/所有原 piece 映射、所有尝试及当前/未访组责任|
+|`large-arrays/actual-current-C-cut-differences.json`|只有实际 patched 尝试需要并产生时才存在；全 nodal cut 差、实际 SE2、当前 C 乘子及完整 0、1、2 阶差盒|
+|`large-arrays/actual-used-complete-field-identity.json`|实际用到的当前准确场表达与来源；无额外求解|
+|`result.json`|完整原本项结果与原文件身份；可大于回传限，仅临时|
+|`necessary-summary.json`|单份必要摘要，正常时不超过 90000 B|
+|`necessary-readback-over-budget.json`|只在必要摘要超限时记录原 attempted bytes/SHA、完整结果身份及读回未完成|
 
 错误发生在输入绑定阶段时，尚未实际形成的文件不会伪造。所有原 SHA 只是已读来源或输出身份，不代表工具已经逐值复核临时大矩阵。R425 不实现这些大文件的上传、分片回传、Git/Release 保存或无条件删除。
 

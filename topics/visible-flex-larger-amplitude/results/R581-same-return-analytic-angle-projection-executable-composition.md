@@ -28,22 +28,22 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 |来源|文件|bytes|SHA-256|
 |---|---|---:|---|
-| R580 | `geometry_20261116_same_evaluation_analytic_angle_projection.py` | 35149 | `0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f` |
-| R575 | `geometry_20261116_same_evaluation_full_angle_projection_defect.py` | 24673 | `d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7` |
-| R553 | `geometry_20261116_actual_prefix_coefficient_tube_majorants.py` | 24412 | `81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b` |
-| R521 | `geometry_20261116_finite_frenet_tube_residual_majorants.py` | 18782 | `4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad` |
-| R586 完整来源表示 | `root_20261116_complete_generation_source_relations.py` | 13605 | `0ed83517eb6dd726e4e82f6b2b5f6dc391432994f7fcff93ef3b0e0692717484` |
-| 实际 source-view engine | `root_20261116_current_C_zero_linear_source_views.py` | 11895 | `4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4` |
+|R580|`geometry_20261116_same_evaluation_analytic_angle_projection.py`|35149|`0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f`|
+|R575|`geometry_20261116_same_evaluation_full_angle_projection_defect.py`|24673|`d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7`|
+|R553|`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`|
+|R521|`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`|
+|R586 完整来源表示|`root_20261116_complete_generation_source_relations.py`|13605|`0ed83517eb6dd726e4e82f6b2b5f6dc391432994f7fcff93ef3b0e0692717484`|
+|实际 source-view engine|`root_20261116_current_C_zero_linear_source_views.py`|11895|`4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4`|
 
 新的公开执行／入口五件：
 
 |角色|仓库路径或 basename|bytes|SHA-256|
 |---|---|---:|---|
-| 题 computations 内公开 composer | `root_20261116_request243_sampling_refinement_composition.py` | 80370 | `63df678f3866da6ab72b22a24312d0e632451905121766a736297f43be49d547` |
-| 题 computations 内公开 entry | `root_20261116_request243_actual_source_entry.py` | 38245 | `a551b0db301a3d3503833a9bcc068da79087a0f3cae3373d34c373961ea71a5b` |
-| 题 notes 内 literal plan | `r581-same-return-analytic-angle-projection-source-plan.json` | 44750 | `2557ec25fd33d4c5b940bdbc7bb8b89e80ef1431ff98dfe2cedd633c8ad5fca7` |
-| 完整请求 | `topics/visible-flex-larger-amplitude/notes/current-C-analytic-angle-projection-refinement243-request.json` | 80877 | `e5d33f5d7b62e31cf81d2de44ba9863b35babd699ade2c1be06bbea30037abf1` |
-| 工作流 | `.github/workflows/visible-current-C-analytic-angle-projection-refinement243.yml` | 92823 | `58555a52abd20a08ecf9dcdfc8fc967a300341411bd6d9092d3a459a2566873b` |
+|题 computations 内公开 composer|`root_20261116_request243_sampling_refinement_composition.py`|80370|`63df678f3866da6ab72b22a24312d0e632451905121766a736297f43be49d547`|
+|题 computations 内公开 entry|`root_20261116_request243_actual_source_entry.py`|38245|`a551b0db301a3d3503833a9bcc068da79087a0f3cae3373d34c373961ea71a5b`|
+|题 notes 内 literal plan|`r581-same-return-analytic-angle-projection-source-plan.json`|44750|`2557ec25fd33d4c5b940bdbc7bb8b89e80ef1431ff98dfe2cedd633c8ad5fca7`|
+|完整请求|`topics/visible-flex-larger-amplitude/notes/current-C-analytic-angle-projection-refinement243-request.json`|80877|`e5d33f5d7b62e31cf81d2de44ba9863b35babd699ade2c1be06bbea30037abf1`|
+|工作流|`.github/workflows/visible-current-C-analytic-angle-projection-refinement243.yml`|92823|`58555a52abd20a08ecf9dcdfc8fc967a300341411bd6d9092d3a459a2566873b`|
 
 本文件同时是条件证明和完整调用接口。以上两 Python 源、literal plan、request 与本文件进入题目录；workflow 进入仓库 .github。七个展开 Python 输出只在真实 Actions 工作区生成；本次不把展开文件、实际 field 或任何 raw 结果复制进 Git 主树。
 
@@ -53,13 +53,13 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 |角色|实际 Actions 生成文件|bytes|SHA-256|
 |---|---|---:|---|
-| same-C evidence | `geometry_20261116_request243_same_C_analytic_projection_metric_evidence.py` | 89475 | `fbf1746c5b5f66d9c49a6b6ed512cc9f2cae4ac5fb9870ec1f3d5249a161d057` |
-| 联合 owned roles | `geometry_20261116_request243_owned_roles.py` | 25776 | `b60c072ddce6eff41fa9df503d3a06bb79190e7ab79238a538a4d1f0e1ad39a9` |
-| 联合 refinement runner | `geometry_20261116_request243_joint_refinement.py` | 48824 | `03585e54c46d5182a11b9b50b4977b9431525345fd5935962c43375329be24f9` |
-| 联合 necessary reader | `root_20261116_request243_refinement_necessary.py` | 44584 | `bd898ec5d5b97081b7540404e1c5a19e9501026965916a65bab903ab7a39d0c3` |
-| same-C composer | `root_20261116_request243_same_C_composition.py` | 37829 | `3581c694c4dd1996bce5faf0baaef29f29e0e9f76e825b9de046d7cedee0fb6c` |
-| same-C runner | `geometry_20261116_request243_same_C_refinement.py` | 45760 | `69d0c663b4c16646fc3054b8787e6ad608eb278bb9ae40b6e634be6700814a0d` |
-| same-C necessary reader | `root_20261116_request243_same_C_necessary.py` | 35746 | `ed4c0c15d7f23438a26a8046c7cd733b31c5d28420d0def8723c4a84241d718c` |
+|same-C evidence|`geometry_20261116_request243_same_C_analytic_projection_metric_evidence.py`|89475|`fbf1746c5b5f66d9c49a6b6ed512cc9f2cae4ac5fb9870ec1f3d5249a161d057`|
+|联合 owned roles|`geometry_20261116_request243_owned_roles.py`|25776|`b60c072ddce6eff41fa9df503d3a06bb79190e7ab79238a538a4d1f0e1ad39a9`|
+|联合 refinement runner|`geometry_20261116_request243_joint_refinement.py`|48824|`03585e54c46d5182a11b9b50b4977b9431525345fd5935962c43375329be24f9`|
+|联合 necessary reader|`root_20261116_request243_refinement_necessary.py`|44584|`bd898ec5d5b97081b7540404e1c5a19e9501026965916a65bab903ab7a39d0c3`|
+|same-C composer|`root_20261116_request243_same_C_composition.py`|37829|`3581c694c4dd1996bce5faf0baaef29f29e0e9f76e825b9de046d7cedee0fb6c`|
+|same-C runner|`geometry_20261116_request243_same_C_refinement.py`|45760|`69d0c663b4c16646fc3054b8787e6ad608eb278bb9ae40b6e634be6700814a0d`|
+|same-C necessary reader|`root_20261116_request243_same_C_necessary.py`|35746|`ed4c0c15d7f23438a26a8046c7cd733b31c5d28420d0def8723c4a84241d718c`|
 
 新 evidence 的 schema 是 `request243-same-evaluation-analytic-angle-and-complete-metric-evidence-v1`，frame 是 `REQUEST243_ANALYTIC_ANGLE_PROJECTION_COMPLETE_METRIC_EVIDENCE`。其 INPUT_SCHEMA、SERIES_INPUT 与 SERIES_SCHEMA 由该真实 schema 派生，不拿原 request241 schema 代称新文件。其他六个 caller 的当前 schema 同样独立使用 request243；原祖先 schema、原 source pins、旧 source-view 输出以及仍在使用的科学角色不全局改名。
 

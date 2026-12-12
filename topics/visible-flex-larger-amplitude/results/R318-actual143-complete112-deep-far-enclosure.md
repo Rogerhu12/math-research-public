@@ -31,13 +31,13 @@ $$
 |---|---|
 |仓库|Rogerhu12/math-research-public|
 |Run|[43714438444](https://github.com/Rogerhu12/math-research-public/actions/runs/43714438444)|
-| 实际 source commit | `a809a7ebb9883f6c5cdbc49f401b2ea0c2fc7a77` |
-| Compute job | `132812800337`，success |
-| Report job | `132812935598`，success |
-| 请求文件 SHA-256 | `c5e9931aaefe1b8d4cd8c45a77009b3e7975ed43c77dd319f13304f7855bb3b5` |
-| 原 producer result schema | `R312-original-C-root-family-complete112-deep-far-enclosure-v1` |
-| 目标模型 schema | `R286-original-stored-continuous-model-convention-C-v1` |
-| 原小摘要 schema | `request143-original-C-complete112-deep-far-actual-scalar-summary-v1` |
+|实际 source commit|`a809a7ebb9883f6c5cdbc49f401b2ea0c2fc7a77`|
+|Compute job|`132812800337`，success|
+|Report job|`132812935598`，success|
+|请求文件 SHA-256|`c5e9931aaefe1b8d4cd8c45a77009b3e7975ed43c77dd319f13304f7855bb3b5`|
+|原 producer result schema|`R312-original-C-root-family-complete112-deep-far-enclosure-v1`|
+|目标模型 schema|`R286-original-stored-continuous-model-convention-C-v1`|
+|原小摘要 schema|`request143-original-C-complete112-deep-far-actual-scalar-summary-v1`|
 
 Compute 与 report 两份原日志中的 compact JSON 摘要正文完全同字节：7988 B，SHA-256
 `aebde69bba9fb80a5e11beafc9f915beaf01a1f62db871e7559cd526bde7b8fd`。
@@ -47,8 +47,8 @@ Compute 与 report 两份原日志中的 compact JSON 摘要正文完全同字�
 
 |日志|UTF-8 字节|SHA-256|
 |---|---:|---|
-| Compute | 73923 | `8457abee7003233bb088fb956855ab35e807bf8a1abc2b23e418c69fb8191a92` |
-| Report | 20553 | `c0e0d8dad3fca91e228fc840d21a4d4efe9ec5f7f147f7831a39ccc7f1786fe6` |
+|Compute|73923|`8457abee7003233bb088fb956855ab35e807bf8a1abc2b23e418c69fb8191a92`|
+|Report|20553|`c0e0d8dad3fca91e228fc840d21a4d4efe9ec5f7f147f7831a39ccc7f1786fe6`|
 
 本条回读仅解析这些原文本、逐字比较两个摘要及核对原记录的身份。没有在本地执行 producer、导入 Flint、重算半线图或重新求根。
 
@@ -60,9 +60,9 @@ Actions 从该历史对象恢复 config 与两件 ready，逐原 bytes/SHA 核�
 
 |输入|原字节|SHA-256|原 Git blob|
 |---|---:|---|---|
-| config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` | `543d8364593985305438dda6a0c89b4b1a9c7ec5` |
-| calibration_ledger | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` | `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3` |
-| stored_reference | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` | `b6c44fe237750f13c8b10366f15525b481a74e09` |
+|config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|`543d8364593985305438dda6a0c89b4b1a9c7ec5`|
+|calibration_ledger|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|`4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`|
+|stored_reference|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|`b6c44fe237750f13c8b10366f15525b481a74e09`|
 
 三条原路径依次是：
 
@@ -80,17 +80,17 @@ Actions 从该历史对象恢复 config 与两件 ready，逐原 bytes/SHA 核�
 
 |当前绑定文件|字节|SHA-256|
 |---|---:|---|
-| geometry_20261115_stored_continuous_C_far_graph.py | 16333 | `fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a` |
-| geometry_20261115_stored_continuous_E_cover_v3.py | 89307 | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| geometry_20261115_stored_continuous_E_cover_v2.py | 77697 | `004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea` |
-| geometry_20261115_stored_continuous_E_cover.py | 66415 | `9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed` |
-| tail_frozen_geometry.mjs | 3198 | `db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3` |
-| strong_frozen_calibration_factory.mjs | 14557 | `77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247` |
-| closure_bounded_point_cache.mjs | 1367 | `35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043` |
-| exact_20261114_closed_background.mjs | 5972 | `be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b` |
-| exact_20261114_public_resume.py | 13907 | `11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5` |
-| source-dependencies.json | 24057 | `7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941` |
-| root_20261114_current576_rules_runner.py | 32654 | `3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde` |
+|geometry_20261115_stored_continuous_C_far_graph.py|16333|`fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a`|
+|geometry_20261115_stored_continuous_E_cover_v3.py|89307|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
+|geometry_20261115_stored_continuous_E_cover_v2.py|77697|`004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea`|
+|geometry_20261115_stored_continuous_E_cover.py|66415|`9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed`|
+|tail_frozen_geometry.mjs|3198|`db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3`|
+|strong_frozen_calibration_factory.mjs|14557|`77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247`|
+|closure_bounded_point_cache.mjs|1367|`35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043`|
+|exact_20261114_closed_background.mjs|5972|`be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b`|
+|exact_20261114_public_resume.py|13907|`11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5`|
+|source-dependencies.json|24057|`7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941`|
+|root_20261114_current576_rules_runner.py|32654|`3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde`|
 
 本次真正执行的深端 producer 是第一行。v3/v2/v1 E producer 保持其原身份，其中 v3 仅用于原输入与来源绑定及通用记录工具；本请求没有调用其有限头六 primitive 积分或径向 query 覆盖。
 
@@ -109,13 +109,13 @@ Producer 原 `elapsed_seconds = 0.009745848000001445`。按已绑定源码，计
 
 下面逐字列出 producer 已生成的区间显示；没有在本地从中再求值或将十进制文本当作精确端点。完整精确界以原摘要中的 `lower/upper` 整数乘二幂记录为准。
 
-| 原字段 | 原 `display` |
+|原字段|原 `display`|
 |---|---|
-| delta | `[8.210733189403225195863947450765729786238645667797938376116456981075754018149e-51 +/- 4.96e-127]` |
-| log_length | `[2.463219956820967558759184392824156209349084151679323533030580887213389724300e-50 +/- 1.96e-126]` |
-| mu | `[2.3807773268722240680500676435776351117913475656327019615330117147800201365e-143 +/- 3.90e-217]` |
-| radius | `[0.04999999999999998889776975374843459576368331909179723053517628596091414439645 +/- 4.30e-78]` |
-| w | `[3.0473949783964515437073847837270257436048653896030524932297212250815626014e-134 +/- 4.68e-208]` |
+|delta|`[8.210733189403225195863947450765729786238645667797938376116456981075754018149e-51 +/- 4.96e-127]`|
+|log_length|`[2.463219956820967558759184392824156209349084151679323533030580887213389724300e-50 +/- 1.96e-126]`|
+|mu|`[2.3807773268722240680500676435776351117913475656327019615330117147800201365e-143 +/- 3.90e-217]`|
+|radius|`[0.04999999999999998889776975374843459576368331909179723053517628596091414439645 +/- 4.30e-78]`|
+|w|`[3.0473949783964515437073847837270257436048653896030524932297212250815626014e-134 +/- 4.68e-208]`|
 
 `delta` 的两端原精确记录都为 mantissa `3458764513820541`、binary exponent `-218`。其他参数保持原区间两端，不能只取显示中点充当精确数据。
 
@@ -129,9 +129,9 @@ Producer 原 `elapsed_seconds = 0.009745848000001445`。按已绑定源码，计
 
 |原 job 内原件|字节/行数|SHA-256|
 |---|---|---|
-| `continuous-C-deep-far/result.json` | 5857 B | `cad937a1ae6a688324650eea2c352f43eb7f9dc0f01236fe4250702b63086c1a` |
-| `continuous-C-deep-far/input-binding.json` | 27039 B | `b02fcdbad6a14bb2ad23161451ca2046f0b3ae0bea0e7ae93b915519b2cf3f5b` |
-| `continuous-C-deep-far/large-arrays/complete112-deep-far-rows.jsonl` | 494612 B；112 行 | `d68c5547b0323dd2a2bff3fa4087ed5aad831646cabff7c7804519025aa528b9` |
+|`continuous-C-deep-far/result.json`|5857 B|`cad937a1ae6a688324650eea2c352f43eb7f9dc0f01236fe4250702b63086c1a`|
+|`continuous-C-deep-far/input-binding.json`|27039 B|`b02fcdbad6a14bb2ad23161451ca2046f0b3ae0bea0e7ae93b915519b2cf3f5b`|
+|`continuous-C-deep-far/large-arrays/complete112-deep-far-rows.jsonl`|494612 B；112 行|`d68c5547b0323dd2a2bff3fa4087ed5aad831646cabff7c7804519025aa528b9`|
 
 独立 Actions 标量读回逐行读取最后一件原 JSONL，核原行 schema、实际 source、端口及责任范围，并将模式次序与 producer 的完成列表比较；同时核完整文件 bytes/SHA 和所有 result 描述器。原摘要明确记录：
 
@@ -153,10 +153,10 @@ Producer 原 `elapsed_seconds = 0.009745848000001445`。按已绑定源码，计
 |声明 C，原固定参数及原 exact mode-2 根族|明确绑定|
 |无限来源 cell 160 起的深端族|所有原允许根选择统一包含|
 |完整 112 个深端二坐标 Robin 行|全部已包围|
-| 选定某一条可计算的深根序列 | 未执行；`root_choice_resolved = false` |
+|选定某一条可计算的深根序列|未执行；`root_choice_resolved = false`|
 |原保护端有限头 two-jet 接口|本 producer 未验证|
-| 同 C 的有限头 $R_*,w$ 系数与 112 条传播 | 未执行 |
-| natural $R_{\rm out}$ 及 cut 所在域 | 本 producer 未计算/验证 |
+|同 C 的有限头 $R_*,w$ 系数与 112 条传播|未执行|
+|natural $R_{\rm out}$ 及 cut 所在域|本 producer 未计算/验证|
 |所有 cut 高度分母非零|未验证|
 |cut DN 矩阵|null|
 |非零非线性尾存在性/可微性|未证明|

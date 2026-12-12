@@ -8,10 +8,10 @@
 
 本次读取的具体元数据来自公开 run `43588155190`、artifact `14111735884`，出处见 [M112 preflight note](2026-11-14-M112-complete-preflight-and-BC-response.md)：
 
-| 文件 | SHA256 |
+|文件|SHA256|
 |---|---|
-| `preparation112/driver-status.json` | `6ddba15ee29868bf8ed26bde840aec7eb9ab210869163092b7733d5257d072c6` |
-| `preparation112/prepared.json.gz` | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
+|`preparation112/driver-status.json`|`6ddba15ee29868bf8ed26bde840aec7eb9ab210869163092b7733d5257d072c6`|
+|`preparation112/prepared.json.gz`|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
 
 其 source prefix 为实际接受的 M96、端点 \(S=0.99\)，输入 SHA 为 `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`。prepared 内 \(p=(0,0,0)\) 只描述准备场，**不能预先代替未来实际 full-DN 接受的 \(p_*\)**。以下分片结构对全部三个冻结参数成立；实际证书必须绑定真实接受输出中的完整 spec/canonical scalar SHA。
 
@@ -261,19 +261,19 @@ C_b=(r_{\rm coast}-a_b)/\sin p_p. \tag{13}
 
 有一个当前原件的数值定位表，以下均为**只读既有公开结果**，不是在本地重新求出的数据：
 
-| 量 | prepare112 已记录值 |
+|量|prepare112 已记录值|
 |---|---:|
-| prefix end \(S\) | `0.99` |
-| incoming \(a_0\) | `1.1666064106120295` |
-| incoming \(v_0\) | `0.3579486389103069` |
-| incoming \(q_0\) | `-2.0101206107275877` |
-| incoming \(\kappa_0\) | `2.15275972133223` |
-| AngleConnector length \(L\) | `0.7390454578568767` |
-| turn end \(S+L\) | `1.7290454578568766` |
-| outside coast length \(C\) | `0.49174749564739106` |
-| bridge start \(B\) | `2.220792953504268` |
-| whole bridge length | `0.05021108193401754` |
-| complete physical end | `2.271004035438285` |
+|prefix end \(S\)|`0.99`|
+|incoming \(a_0\)|`1.1666064106120295`|
+|incoming \(v_0\)|`0.3579486389103069`|
+|incoming \(q_0\)|`-2.0101206107275877`|
+|incoming \(\kappa_0\)|`2.15275972133223`|
+|AngleConnector length \(L\)|`0.7390454578568767`|
+|turn end \(S+L\)|`1.7290454578568766`|
+|outside coast length \(C\)|`0.49174749564739106`|
+|bridge start \(B\)|`2.220792953504268`|
+|whole bridge length|`0.05021108193401754`|
+|complete physical end|`2.271004035438285`|
 
 同一 spec 的最后一个保存 prefix 节点写的是 `ap=0.357948638910307`，而 `FixedProfile` 的实际 rounded 系数求值生成的 incoming 是表中的 `0.3579486389103069`。这是一项可见的 1 ulp 求值差，不能把节点原数与后继构造的 incoming 常量不加说明地互换。它不影响“同一原表达式可严格包络”的办法，但说明证书必须声明自己的精确对象和求值误差，不能把打印的接口残差直接当成有理恒等零。
 
@@ -411,16 +411,16 @@ R251 在 \((s,\phi)\) 坐标中使用 \(g=\operatorname{diag}(1,a^2\rho^2)\)。�
 
 ## 10. 本次核对的原源
 
-| 源文件 | SHA256 |
+|源文件|SHA256|
 |---|---|
-| [FixedProfile](../computations/geometry_20261114_r225_fixed_profile.py) | `478d0bf603ea05a9f20228ff2fd591e2f767e6ab0686a6129b1114aa831b0c6c` |
-| [完整 scalar](../computations/geometry_20261114_full_scalar_profile.py) | `8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b` |
-| [三个 prefix 控制](../computations/geometry_20261114_prefix_controls_profile.py) | `f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24` |
-| [v3 独立维数 scalar](../computations/geometry_20261114_lifted_modes_profile.py) | `13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5` |
-| [v4 同一 scalar 冻结](../computations/geometry_20261114_same_metric_profile.py) | `651fd91fcf8d34be6cf2054f79728b417149ae4a07e0830915821f32ccf9cd89` |
-| [AngleConnector](../computations/strong_20261114_scaled_core_tail_connector.py) | `661d5d84dc0dd3da46f4936c2c3ad28f80df3475f421c56d770a2afa6402ac08` |
-| [NeckTerminalBridge](../computations/alternative-neck-provider.py) | `84ed048425c8b0f4deeec8af37828e318150cde5d59995da77f64d923591b9c2` |
-| [flatturn phase/求积](../computations/alternative-neck-flatturn.py) | `c0578ed401a2433c72ec99702c9c32a8412c66264a7fb81a8b8c74ba054fbbdd` |
-| [原 64 点规则/brake phase](../computations/alternative-neck-excursion.py) | `f70571b8356e33cb89eabae2dba4e173e6612dac4d65d5df74f5ec14c34ad53c` |
+|[FixedProfile](../computations/geometry_20261114_r225_fixed_profile.py)|`478d0bf603ea05a9f20228ff2fd591e2f767e6ab0686a6129b1114aa831b0c6c`|
+|[完整 scalar](../computations/geometry_20261114_full_scalar_profile.py)|`8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b`|
+|[三个 prefix 控制](../computations/geometry_20261114_prefix_controls_profile.py)|`f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24`|
+|[v3 独立维数 scalar](../computations/geometry_20261114_lifted_modes_profile.py)|`13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5`|
+|[v4 同一 scalar 冻结](../computations/geometry_20261114_same_metric_profile.py)|`651fd91fcf8d34be6cf2054f79728b417149ae4a07e0830915821f32ccf9cd89`|
+|[AngleConnector](../computations/strong_20261114_scaled_core_tail_connector.py)|`661d5d84dc0dd3da46f4936c2c3ad28f80df3475f421c56d770a2afa6402ac08`|
+|[NeckTerminalBridge](../computations/alternative-neck-provider.py)|`84ed048425c8b0f4deeec8af37828e318150cde5d59995da77f64d923591b9c2`|
+|[flatturn phase/求积](../computations/alternative-neck-flatturn.py)|`c0578ed401a2433c72ec99702c9c32a8412c66264a7fb81a8b8c74ba054fbbdd`|
+|[原 64 点规则/brake phase](../computations/alternative-neck-excursion.py)|`f70571b8356e33cb89eabae2dba4e173e6612dac4d65d5df74f5ec14c34ad53c`|
 
 可选 `strong_angle_boost.py` 的核对 SHA 为 `ce2117cffe2e55d310eb0be219e7d22e750d97cd22704e75c3dd74a085c020be`；它未改变上述 terminal bridge 三段。

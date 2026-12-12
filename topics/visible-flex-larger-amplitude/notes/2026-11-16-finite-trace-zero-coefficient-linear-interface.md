@@ -6,20 +6,20 @@
 
 ## 1. 两新执行源与不变依赖
 
-| 发布路径 | bytes | SHA-256 |
+|发布路径|bytes|SHA-256|
 |---|---:|---|
-| `computations/geometry_20261116_finite_trace_zero_coefficient_linear.mjs` | 4832 | `eb487b2dff111d0af543a722c0882d28f7408eeb61e4e25559cef147d2e16e02` |
-| `computations/geometry_20261116_original64_zero_eliding_finite_trace_flow.mjs` | 9510 | `1a5ce3f7b2af7016b2752af1654be68d1d708c3b4cc6660fbec33bb468f09ae1` |
+|`computations/geometry_20261116_finite_trace_zero_coefficient_linear.mjs`|4832|`eb487b2dff111d0af543a722c0882d28f7408eeb61e4e25559cef147d2e16e02`|
+|`computations/geometry_20261116_original64_zero_eliding_finite_trace_flow.mjs`|9510|`1a5ce3f7b2af7016b2752af1654be68d1d708c3b4cc6660fbec33bb468f09ae1`|
 
 flow 的文字基线是 `geometry_20261116_original64_contracted_finite_trace_flow.mjs`，9412 B / `c29b01200953870356e155491c815cf3a6a629e3c11f60e6e42be08193f75ec7`。完整 `flow.complete.diff` 为4458 B / `eb26b497777944bb96cb98410db9884ad0042ce857ed114d1bcedffe9d520af0`；新 helper 全新增 diff 为5034 B / `2f66cfa40b42d95046a187318a6ba9a03bed6b7775f8563dcf68c522750a31be`。baseline、两完整 diff 与源文字保持收据在临时交付目录，未执行项目模块。
 
 新 flow 的同目录直接 import 是本 helper 与已刊 R471 variation：
 
-| 不变模块 | bytes | SHA-256 |
+|不变模块|bytes|SHA-256|
 |---|---:|---|
-| `geometry_20261116_original64_zero_flux_contracted_finite_trace_variation.mjs` | 12597 | `d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0` |
-| 上项递归 import：`geometry_20261116_zero_nonlinear_split_flux.mjs` | 7111 | `e6ce93089c0ee03324fbaeb86ced15b1852b3ad498b322c4adfd959d7c869fde` |
-| 上项递归 import：`geometry_20261116_recorded_factor_contracted_solve.mjs` | 11427 | `2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59` |
+|`geometry_20261116_original64_zero_flux_contracted_finite_trace_variation.mjs`|12597|`d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0`|
+|上项递归 import：`geometry_20261116_zero_nonlinear_split_flux.mjs`|7111|`e6ce93089c0ee03324fbaeb86ced15b1852b3ad498b322c4adfd959d7c869fde`|
+|上项递归 import：`geometry_20261116_recorded_factor_contracted_solve.mjs`|11427|`2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59`|
 
 原 `node:path`、`node:url` 与 `VISIBLE_FLEX_SOURCE_ROOT` 中原 `topics/large-amplitude-twist-flex/scripts/f6tail_cusp_grid.mjs` 的动态 import 不变。原 no-J/root 与完整 source closure 仍由真实 loader/base 提供；不能只给上述小模块就声称原整链已绑定。
 
@@ -35,14 +35,14 @@ options/base 的要求沿原 c29b：实际 M/N/size 与 options相容，base.roo
 
 返回对象沿原结构展开 base，并保 `rhsWithJacobian`、`flowStateWithJacobian`、`finiteTraceStatistics`、原 RK reference 和原 provenance 布尔。
 
-| 实际字段 | 新字面值或含义 |
+|实际字段|新字面值或含义|
 |---|---|
-| flow result `implementation` | `original64-noJ-primal-zero-flux-zero-eliding-finite-root-variation-v1` |
-| engine `variationalEvaluation` | 同上实际 implementation 字面 |
-| engine `finiteTraceVariationScope` | `R466 nominal contraction/R471 zero nonlinear flux; R474 finite-input linear zero elision, nonfinite classification only, no whole-run/IEEE derivative claim` |
-| `rhsWithJacobian(...).scope` | `complete selected finite-root trace; R466 contraction or explicit fallback and R471 conditional identical zero nonlinear flux` |
-| `finiteTraceStatistics.schema` | 仍由 R471 newFiniteTraceStatistics 创建，是其真实 variation schema，不改标为 linear helper |
-| `finiteTraceStatistics.linear_zero_elision.schema` | 新 `original64-finite-input-zero-coefficient-linear-v1` |
+|flow result `implementation`|`original64-noJ-primal-zero-flux-zero-eliding-finite-root-variation-v1`|
+|engine `variationalEvaluation`|同上实际 implementation 字面|
+|engine `finiteTraceVariationScope`|`R466 nominal contraction/R471 zero nonlinear flux; R474 finite-input linear zero elision, nonfinite classification only, no whole-run/IEEE derivative claim`|
+|`rhsWithJacobian(...).scope`|`complete selected finite-root trace; R466 contraction or explicit fallback and R471 conditional identical zero nonlinear flux`|
+|`finiteTraceStatistics.schema`|仍由 R471 newFiniteTraceStatistics 创建，是其真实 variation schema，不改标为 linear helper|
+|`finiteTraceStatistics.linear_zero_elision.schema`|新 `original64-finite-input-zero-coefficient-linear-v1`|
 
 `rhsWithJacobian` 只形成本次局部方向，不执行 flow 的 linear。因此这种调用中 linear_zero_elision 计数为零是合法真实范围，不能误报统计缺失或凭来源名填成已执行。
 
@@ -88,17 +88,17 @@ return completeZeroElidingLinear(A,T,size,Kdim,statistics.linear_zero_elision);
 
 新对象路径为 `finiteTraceStatistics.linear_zero_elision`。原 R471 zero_nonlinear_flux、原 R466 factor_contraction和其它原统计全部保留，三者不能互代。
 
-| 键 | 更新范围 |
+|键|更新范围|
 |---|---|
-| `calls_started` | 已分配原输出并进入 helper的调用 |
-| `calls_completed` | helper正常 return，可能输出非有限；不等于数学成功 |
-| `finite_input_calls` | 实际 A与被用 T全部有限、进入零选择分支 |
-| `original_complete_loop_calls` | 有真实非有限输入、进入原完整fallback；不保证其后正常返回 |
-| `actual_A_entries_checked` | 已真正检查的 A前缀项数，含不合格那项 |
-| `actual_used_T_entries_checked` | 已真正检查的被用 T前缀项数，含不合格那项 |
-| `zero_j_terms_skipped` | 合格分支实际遇到的 z===0 的 (i,j)项数 |
-| `scalar_products_skipped` | 上述每个已省略 j 对应的实际 Kdim个乘积数，不是时间 |
-| `retained_j_terms_completed` | 合格分支非零 j 的完整 k循环已返回次数，不包含fallback内部未逐项统计的项 |
+|`calls_started`|已分配原输出并进入 helper的调用|
+|`calls_completed`|helper正常 return，可能输出非有限；不等于数学成功|
+|`finite_input_calls`|实际 A与被用 T全部有限、进入零选择分支|
+|`original_complete_loop_calls`|有真实非有限输入、进入原完整fallback；不保证其后正常返回|
+|`actual_A_entries_checked`|已真正检查的 A前缀项数，含不合格那项|
+|`actual_used_T_entries_checked`|已真正检查的被用 T前缀项数，含不合格那项|
+|`zero_j_terms_skipped`|合格分支实际遇到的 z===0 的 (i,j)项数|
+|`scalar_products_skipped`|上述每个已省略 j 对应的实际 Kdim个乘积数，不是时间|
+|`retained_j_terms_completed`|合格分支非零 j 的完整 k循环已返回次数，不包含fallback内部未逐项统计的项|
 
 `fallback_reason_counts` 只有源码实际两种键：`actual-A-entry-nonfinite`、`actual-used-T-entry-nonfinite`。没有“输出不够好”或新阈值原因；不能把资格 false当作原科学拒绝。
 

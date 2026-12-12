@@ -14,47 +14,47 @@
 
 ## 2. 发布文件与直接来源
 
-| 文件 | 字节数 | SHA-256 |
+|文件|字节数|SHA-256|
 |---|---:|---|
-| `geometry_20261116_fixed_target_complete_metric_evidence.py` | 62091 | `494fea70b97404af2be8ef0f3d685fadc2f59c6a30ea3af771de98a56b868b05` |
-| `R459-fixed-closed-target-relative-error-and-refinement-evidence.md` | 17097 | `b4c31fa4130a472ca8c6f8c05e0b4b438cdda60056d2504ec68699befad5dba3` |
+|`geometry_20261116_fixed_target_complete_metric_evidence.py`|62091|`494fea70b97404af2be8ef0f3d685fadc2f59c6a30ea3af771de98a56b868b05`|
+|`R459-fixed-closed-target-relative-error-and-refinement-evidence.md`|17097|`b4c31fa4130a472ca8c6f8c05e0b4b438cdda60056d2504ec68699befad5dba3`|
 
 本接口自己的最终身份及上述两件写入临时 publication manifest；manifest 与工作差异只是交接文件，不要求入库。源码所有运行依赖都来自实际 `computations` 目录，不从包名或当前默认 main 猜来源。
 
 三个顶层 loader 分支：
 
-| `field.family` | 原完整 metric loader | SHA-256 |
+|`field.family`|原完整 metric loader|SHA-256|
 |---|---|---|
-| `original112` | `geometry_20261115_current_C_ten_live_query_complete_metric.py` | `77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892` |
-| `resolution112` | `geometry_20261116_current_C_resolution_live_query_complete_metric.py` | `fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b` |
-| `completeM` | `geometry_20261116_current_C_M_live_query_complete_metric.py` | `fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47` |
+|`original112`|`geometry_20261115_current_C_ten_live_query_complete_metric.py`|`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`|
+|`resolution112`|`geometry_20261116_current_C_resolution_live_query_complete_metric.py`|`fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`|
+|`completeM`|`geometry_20261116_current_C_M_live_query_complete_metric.py`|`fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47`|
 
 共同材料源是 `geometry_20261116_current_C_actual202_M_common_material_phase.py`，38151 B，SHA-256 `059d0df3ab5957b8ba5adf69e305ee4663ba06378242fe4c5f2116bab437af41`；schema 为 `R457-current-C-actual202-capable-complete-M-common-material-phase-v1`。它明确识别首 R437 与首 R452 的真实 A/B，并继续核当前 R416/R441/R451 对象，而不是修改已加载模块的全局来源表。
 
 每个 loader 通过自身原 `load()` 再读七个实际依赖槽 `CUT_NAME/PREFIX_NAME/KERNEL_NAME/C_NAME/CUFF_NAME/CAP_NAME/LIVE_NAME`。三个分支共享：
 
-| 槽 | basename | SHA-256 |
+|槽|basename|SHA-256|
 |---|---|---|
-| `KERNEL_NAME` | `geometry_20261115_shared_field_relative_metric.py` | `a601e5b5dca3c7d87ea7b78a4eb0cebf0b7884d9d4663570f262d6cda578ed17` |
-| `C_NAME` | `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| `LIVE_NAME` | `geometry_20261115_same_job_C_live_query_provider.py` | `07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9` |
+|`KERNEL_NAME`|`geometry_20261115_shared_field_relative_metric.py`|`a601e5b5dca3c7d87ea7b78a4eb0cebf0b7884d9d4663570f262d6cda578ed17`|
+|`C_NAME`|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
+|`LIVE_NAME`|`geometry_20261115_same_job_C_live_query_provider.py`|`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`|
 
 其余真实分支为：
 
-| 来源 | 槽及 basename | SHA-256 |
+|来源|槽及 basename|SHA-256|
 |---|---|---|
-| original112 | `CUT_NAME`: `geometry_20261115_current_C_accurate_cut_patch.py` | `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` |
-| original112 | `PREFIX_NAME`: `geometry_20261115_continuous_ten_frozen450_prefix_metric.py` | `011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84` |
-| original112 | `CUFF_NAME`: `geometry_20261115_current_C_original_cuff_target_atlas.py` | `02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2` |
-| original112 | `CAP_NAME`: `geometry_20261115_current_C_ten450_fixed_cap_balls.py` | `0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae` |
-| resolution112 | `CUT_NAME`: `geometry_20261116_current_C_resolution_accurate_cut_patch.py` | `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52` |
-| resolution112 | `PREFIX_NAME`: `geometry_20261115_continuous_ten_frozen450_prefix_metric.py` | `011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84` |
-| resolution112 | `CUFF_NAME`: `geometry_20261116_current_C_resolution_original_cuff_atlas.py` | `d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0` |
-| resolution112 | `CAP_NAME`: `geometry_20261116_current_C_resolution_fixed_cap_balls.py` | `ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364` |
-| completeM | `CUT_NAME`: `geometry_20261116_current_C_M_accurate_cut_patch.py` | `747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492` |
-| completeM | `PREFIX_NAME`: `geometry_20261116_continuous_ten_M_prefix_metric.py` | `56a3a9fed5b52130199e0fd6d6d6d72d6d12a82fbbf9c248e77608e8bfd056be` |
-| completeM | `CUFF_NAME`: `geometry_20261116_current_C_M_original_cuff_atlas.py` | `97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621` |
-| completeM | `CAP_NAME`: `geometry_20261116_current_C_M_fixed_cap_balls.py` | `21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a` |
+|original112|`CUT_NAME`: `geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
+|original112|`PREFIX_NAME`: `geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`|
+|original112|`CUFF_NAME`: `geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
+|original112|`CAP_NAME`: `geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
+|resolution112|`CUT_NAME`: `geometry_20261116_current_C_resolution_accurate_cut_patch.py`|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`|
+|resolution112|`PREFIX_NAME`: `geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`|
+|resolution112|`CUFF_NAME`: `geometry_20261116_current_C_resolution_original_cuff_atlas.py`|`d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`|
+|resolution112|`CAP_NAME`: `geometry_20261116_current_C_resolution_fixed_cap_balls.py`|`ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`|
+|completeM|`CUT_NAME`: `geometry_20261116_current_C_M_accurate_cut_patch.py`|`747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492`|
+|completeM|`PREFIX_NAME`: `geometry_20261116_continuous_ten_M_prefix_metric.py`|`56a3a9fed5b52130199e0fd6d6d6d72d6d12a82fbbf9c248e77608e8bfd056be`|
+|completeM|`CUFF_NAME`: `geometry_20261116_current_C_M_original_cuff_atlas.py`|`97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621`|
+|completeM|`CAP_NAME`: `geometry_20261116_current_C_M_fixed_cap_balls.py`|`21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a`|
 
 这些被调源继续递归核其 SavedPrefix、准确 factory/target、当前 shared、完整 checkpoint writer、Active 六 jet、原 C/runtime/proof 等既有闭包；R459 不复制或削弱它们。R426 live provider 原基线 metric 身份 `28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590` 保持原绑定。运行时 `input-binding.json.direct_sources` 记录本次真正加载的来源，原各层 receipt 保留其余闭包。
 
@@ -125,19 +125,19 @@ cuff_atlas, continuous_e_result
 
 所有 11 个字段都必须显式给出，不使用隐藏“合理默认值”：
 
-| 字段 | 类型/源码范围 | 用途 |
+|字段|类型/源码范围|用途|
 |---|---|---|
-| `budget_seconds` | 有限正 int/float | 本 role 合作式 allowance，含本源绑定开始以来的时间 |
-| `free_bytes_reserve` | 正整数 | 实际 namespace 所在盘的剩余空间保留 |
-| `interval_bits` | 整数 64…8192 | 原准确 jet/材料逆的基础工作精度 |
-| `sqrt_bits` | 整数 32…8192 | 新准确有理端点平方根位数 |
-| `initial_angular_depth` | 整数 0…20 | 原完整根格角划分 |
-| `max_depth` | 整数 0…30 | 原闭格 DFS 细分工作上限 |
-| `max_cells` | 正整数 | 实际访问闭格数上限 |
-| `measurement_width_goal` | 非负准确有理字符串/整数 | 误差包围宽度的细分工作目标 |
-| `metric_reference_eta` | 严格在 0 与 1 之间的准确有理数 | 只供报告当前上界是否已小于所声明参考 |
-| `max_inverse_steps` | 整数 0…4096 | 原准确材料逆包围的工作次数 |
-| `max_phase_query_cells` | 正整数 | 真正 t/point/piece 查询工作上限 |
+|`budget_seconds`|有限正 int/float|本 role 合作式 allowance，含本源绑定开始以来的时间|
+|`free_bytes_reserve`|正整数|实际 namespace 所在盘的剩余空间保留|
+|`interval_bits`|整数 64…8192|原准确 jet/材料逆的基础工作精度|
+|`sqrt_bits`|整数 32…8192|新准确有理端点平方根位数|
+|`initial_angular_depth`|整数 0…20|原完整根格角划分|
+|`max_depth`|整数 0…30|原闭格 DFS 细分工作上限|
+|`max_cells`|正整数|实际访问闭格数上限|
+|`measurement_width_goal`|非负准确有理字符串/整数|误差包围宽度的细分工作目标|
+|`metric_reference_eta`|严格在 0 与 1 之间的准确有理数|只供报告当前上界是否已小于所声明参考|
+|`max_inverse_steps`|整数 0…4096|原准确材料逆包围的工作次数|
+|`max_phase_query_cells`|正整数|真正 t/point/piece 查询工作上限|
 
 实际 Active 精度用 `interval_bits+max_depth`，全部原函数仍按自己的来源合同计算。工作宽度/次数不是新的科学接受阈值；到限保存真实 pending，不说目标不存在或解失败。`metric_reference_eta` 不决定 BVP、接受或是否继续精化，也不以它多次通过充当误差下降。
 

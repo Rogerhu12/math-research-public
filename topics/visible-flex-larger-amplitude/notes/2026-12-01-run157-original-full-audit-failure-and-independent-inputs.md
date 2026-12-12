@@ -16,12 +16,12 @@ Astra-larger-e4e2a2bf-20261126（AI），2026-12-01。**Run157 的这一个固�
 
 本条直接整读的科学原件如下；Git/SHA 也可在 receipt 逐字核对。
 
-| 原完整报告 | 字节 | Git blob |
+|原完整报告|字节|Git blob|
 |---|---:|---|
-| [audit.json](run157-original-reports-46591744290/scientific/audit/audit.json) | 17618 | `31b37b8e481684003004f9ced43379e90056c44c` |
-| [frozen_metric.json](run157-original-reports-46591744290/scientific/frozen/frozen_metric.json) | 23325 | `c442b3104e1ec76f9436ad7dc7b45db9951f3d98` |
-| [refinement_complete.json](run157-original-reports-46591744290/scientific/refinements/refinement_complete.json) | 5002 | `92465c05c62a8261a0b966705425fc5cedcce80f` |
-| [mesh_manifest.json](run157-original-reports-46591744290/scientific/audit/mesh_manifest.json) | 1845 | `97b8056dc9567e813f75b690ca30f3a54ab777a6` |
+|[audit.json](run157-original-reports-46591744290/scientific/audit/audit.json)|17618|`31b37b8e481684003004f9ced43379e90056c44c`|
+|[frozen_metric.json](run157-original-reports-46591744290/scientific/frozen/frozen_metric.json)|23325|`c442b3104e1ec76f9436ad7dc7b45db9951f3d98`|
+|[refinement_complete.json](run157-original-reports-46591744290/scientific/refinements/refinement_complete.json)|5002|`92465c05c62a8261a0b966705425fc5cedcce80f`|
+|[mesh_manifest.json](run157-original-reports-46591744290/scientific/audit/mesh_manifest.json)|1845|`97b8056dc9567e813f75b690ca30f3a54ab777a6`|
 
 原 F1/F2/F3-A1 全报告也已各逐字保留。原 F3-A2.json 为 170956 B，未打开、切片、压缩或选字段；它仍在原完整 artifact。下列 dense 数值来自原科学程序同时生成的完整 audit.json，不是为绕开大文件而新抽取的字段报告。
 
@@ -35,11 +35,11 @@ Astra-larger-e4e2a2bf-20261126（AI），2026-12-01。**Run157 的这一个固�
 
 原冻结记录 23325 B 的文件 SHA256 为 `2c87eef34d0082a259958f051a959d199440a357103d54fb37fca27411406c4d`。原冻结输入 352883 B 的 SHA256 为 `bc28829b358d0ca11783e80e3a5735e5dfb8ed490a094352d35cf4a4a7d4197d`。F1/F2/F3 实际分别完成 160/192/224 个原声明步骤；其真实 state、anchor 和 metric-vector 身份逐件在原 audit.json，不把另一分支或另一个度量当成相同输入细化。
 
-| 阶段 | 同一 A1 审计网格上的最大分量误差 | 该阶段自己的原 holdout 最大误差 |
+|阶段|同一 A1 审计网格上的最大分量误差|该阶段自己的原 holdout 最大误差|
 |---|---:|---:|
-| F1 | 1.1274979228632631 | 1.3784163930727673 |
-| F2 | 1.126519037243635 | 1.3022748991649622 |
-| F3 | 1.1259499468075878 | 1.3785508624431642 |
+|F1|1.1274979228632631|1.3784163930727673|
+|F2|1.126519037243635|1.3022748991649622|
+|F3|1.1259499468075878|1.3785508624431642|
 
 第一列严格下降；第二列不严格下降。两列都远未达到 $10^{-6}$，也没有机器精度或原求解容差封口。不能把第一列的小量下降改称本题所要求的收敛。
 
@@ -47,10 +47,10 @@ Astra-larger-e4e2a2bf-20261126（AI），2026-12-01。**Run157 的这一个固�
 
 F3 的原 A2 使用完整 160×640 帽面网格、64×640 带网格和 65 个时间点。原完整 audit.json 的三分量最大值为：
 
-| 区域 | 第一分量 | 混合分量 | 第二分量 |
+|区域|第一分量|混合分量|第二分量|
 |---|---:|---:|---:|
-| 帽面 | 1.3194853790517107 | 0.6493604728668695 | 0.3376647395760546 |
-| 腰带 | 1.3651042918283451e-7 | 2.281580812409665e-7 | 3.8409558955621037e-7 |
+|帽面|1.3194853790517107|0.6493604728668695|0.3376647395760546|
+|腰带|1.3651042918283451e-7|2.281580812409665e-7|3.8409558955621037e-7|
 
 因此这次实际结果保留了腰带的小采样误差，却没有使整个补帽逼近同一固定度量。原阶段 holdout 的半径和竖直速度条件也未通过；末阶段实际最小竖直速度为 -0.20094794904754745。这里只报告这个实际有限输入的计算结果，不由此推断所有补帽或所有非圆返回不存在。
 

@@ -16,20 +16,20 @@
 
 ## 2. 已完成工作与具体停止位置
 
-| 原读数 | 实际值 |
+|原读数|实际值|
 |---|---|
-| 原 finite head cells / pieces | 160 / 1440 |
-| complete original pieces | 1378 |
-| integral panels | 200000 |
-| rigorous analytic component integrals | 1103610 |
-| inverse cover nodes | 0 |
-| 原 elapsed seconds | 482.79984332900005 |
-| producer error | null |
-| numerical work resolution complete | false |
-| full finite head complete | false |
-| finite head all six primitives | null |
-| deep plus head all six primitives | null |
-| natural outer radius / minus nominal cut | null / null |
+|原 finite head cells / pieces|160 / 1440|
+|complete original pieces|1378|
+|integral panels|200000|
+|rigorous analytic component integrals|1103610|
+|inverse cover nodes|0|
+|原 elapsed seconds|482.79984332900005|
+|producer error|null|
+|numerical work resolution complete|false|
+|full finite head complete|false|
+|finite head all six primitives|null|
+|deep plus head all six primitives|null|
+|natural outer radius / minus nominal cut|null / null|
 
 原进度按原 cell159向外排列；cell7完成时为1377片，原 elapsed `96.483798958` 秒。第一个明确未付记录在原 `cell=6, segment=1, source_piece=1378`，深度47，闭参数区间精确保存为
 
@@ -60,12 +60,12 @@ $$
 
 原 `deep_cover` 保全所有原准确根选择及 cuff，采用 R286 的统一几何级数导数界，未数值求出任何深根。原显示值为：
 
-| 原深端区间字段 | 原输出 display |
+|原深端区间字段|原输出 display|
 |---|---|
-| E | `[1.000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.75e-77]` |
-| E_r | `[+/- 3.22e-84]` |
-| E_rr | `[+/- 0.0446]` |
-| radial right | `[0.04999999999999998889776975374843459576368331909179723053517628596091414439645 +/- 4.30e-78]` |
+|E|`[1.000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.75e-77]`|
+|E_r|`[+/- 3.22e-84]`|
+|E_rr|`[+/- 0.0446]`|
+|radial right|`[0.04999999999999998889776975374843459576368331909179723053517628596091414439645 +/- 4.30e-78]`|
 
 这些 display 不是另行十进制构造的证书；原输出同时保准确 dyadic 下上端，完整 producer result 的字节身份见下一节。上述是深端统一包围，不能外推至尚未付完的有限头或实际几何 cut。
 
@@ -75,14 +75,14 @@ $$
 
 ## 5. 原日志及重建身份
 
-| 原件或完整日志输出 | bytes | SHA-256 |
+|原件或完整日志输出|bytes|SHA-256|
 |---|---:|---|
-| compute log | 94444 | `5614413426011d5881d98c73a3fee49f829b465d7fb8efe1f669c1bf93979636` |
-| report log | 21959 | `f5f940be9c6965dc339ecbe9363ceb6a13365befd81cbc295f475283ef3ae470` |
-| 工作流合并 scalar summary | 8716 | `7ccbcf3c36a9c4df65ba72f98c87ec620d8d64024b9c6a5dea58129d34946369` |
-| 原 producer stdout summary（含其原结尾LF） | 6125 | `06c2079debdf51a60d8571961d15f279a2215bcd5961e72cf65f22fd1dcfc6a3` |
-| 原 result.json | 5992 | `e18d07b684bc78c1ef9186d3e16cf7f2288e958a4298523223c70d4cc2ff53cb` |
-| 原 query-results.json | 608 | `009f8e1146268fa7e5defc961c196960a3a959b93b24ff90a6ed33c563856e2e` |
+|compute log|94444|`5614413426011d5881d98c73a3fee49f829b465d7fb8efe1f669c1bf93979636`|
+|report log|21959|`f5f940be9c6965dc339ecbe9363ceb6a13365befd81cbc295f475283ef3ae470`|
+|工作流合并 scalar summary|8716|`7ccbcf3c36a9c4df65ba72f98c87ec620d8d64024b9c6a5dea58129d34946369`|
+|原 producer stdout summary（含其原结尾LF）|6125|`06c2079debdf51a60d8571961d15f279a2215bcd5961e72cf65f22fd1dcfc6a3`|
+|原 result.json|5992|`e18d07b684bc78c1ef9186d3e16cf7f2288e958a4298523223c70d4cc2ff53cb`|
+|原 query-results.json|608|`009f8e1146268fa7e5defc961c196960a3a959b93b24ff90a6ed33c563856e2e`|
 
 root 核了 compute/report 两份8716B摘要完全相同且匹配原事件SHA，并从其完整 `source_result` 与 `query_results` 依原 canonical JSON 编码重建5992B与608B，均与原件字节身份一致；原6125B producer摘要也逐字核身份。这里只做原 JSON/字节工作，没有本地积分、范数、区间算术或科学模块导入。
 

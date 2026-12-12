@@ -14,10 +14,10 @@ Compare the complete nonlinear relative spectral defect at the union of the time
 
 All entries are ppm. The first column of errors measures the incoming motion before the additional correction. The five scheme columns use the same independent space-time samples within each row.
 
-| Spline panels; time knots | Incoming | Linear first | Cubic first | Quintic first | Cubic with quadratic Gram term | Quintic with quadratic Gram term | Separate time envelope for selected scheme |
+|Spline panels; time knots|Incoming|Linear first|Cubic first|Quintic first|Cubic with quadratic Gram term|Quintic with quadratic Gram term|Separate time envelope for selected scheme|
 |---|---:|---:|---:|---:|---:|---:|---:|
-| $48,31,23$; 21 | .744236 | 1.643500 | 8.156172 | 6.080906 | 8.153865 | 6.066546 | 1.640390 |
-| $88,57,41$; 41 | .750319 | 2.197659 | 2.863828 | .394609 | 2.860503 | .388458 | .382002 |
+|$48,31,23$; 21|.744236|1.643500|8.156172|6.080906|8.153865|6.066546|1.640390|
+|$88,57,41$; 41|.750319|2.197659|2.863828|.394609|2.860503|.388458|.382002|
 
 On the coarse level every additional path worsened the incoming sampled peak. On the fine level both quintic paths improved it. The selected fine path had a separate time-envelope maximum of $.38200248$ ppm in the last time cell $[31/32,1]$, at a sampled shoulder label near $x=.01040345,q=1.30780288$. The underlying cosine grid there reached $.38198138$ ppm. On the coarse level the separate time-envelope maximum was $1.64039030$ ppm, also in the last time cell. The two space grids and the selected schemes differ across levels, so these rows do not establish a contraction on the continuous spatial domain.
 
@@ -27,7 +27,7 @@ The fine-level result supplies one complete time interpolation on the changed in
 
 Use fixed.py and its two restored helpers in the [workflow at the generating commit](https://github.com/Rogerhu12/math-research-public/blob/8751acfa9f4edca03268b803ac384232fe5e0f2d/.github/workflows/larger-6b811939-analytic-time-refinement-on-one-refitted-initial-sphere.yml). The workflow selects the original R2118 state from run 48822680241 and the coarse frozen-common input from run 48844799263. It verifies each array against its supplied report. NumPy 2.2.6 and SciPy 1.15.3, levels 0 and 1. [Run 48857554520](https://github.com/Rogerhu12/math-research-public/actions/runs/48857554520).
 
-| Level | Job | Artifact | ZIP SHA-256 | fixed-refinement.npz SHA-256 | fixed.json SHA-256 |
+|Level|Job|Artifact|ZIP SHA-256|fixed-refinement.npz SHA-256|fixed.json SHA-256|
 |---:|---:|---:|---|---|---|
-| 0 | 150239318600 | 16560942372 | 10195b94a7277ba94847d1a2833d4cefb56954352da4f583ce3cf08a48a4bd3a | 46174f58ab65a4b3d61c0a471339f505e00f47df391718d7b8881daf487a5215 | d420e7ca31d6de4e9d03d0b12cf9e2e1881c2c2a1730a0e50a55bcae1eae2823 |
-| 1 | 150239319145 | 16561467785 | ab01111d41ad2e5f44ddca288b2f9240aaafcf7def36f1508ee901fe5d7d60ac | 4bdb63e52c1aee3a4621251c99724586041bb66ae4c1f87c805fc15b798f670c | 5fd31d38844c413f418a24ef6f68d2edfb8d4dbabcfc2f0e7758aaf8b3d91f9b |
+|0|150239318600|16560942372|10195b94a7277ba94847d1a2833d4cefb56954352da4f583ce3cf08a48a4bd3a|46174f58ab65a4b3d61c0a471339f505e00f47df391718d7b8881daf487a5215|d420e7ca31d6de4e9d03d0b12cf9e2e1881c2c2a1730a0e50a55bcae1eae2823|
+|1|150239319145|16561467785|ab01111d41ad2e5f44ddca288b2f9240aaafcf7def36f1508ee901fe5d7d60ac|4bdb63e52c1aee3a4621251c99724586041bb66ae4c1f87c805fc15b798f670c|5fd31d38844c413f418a24ef6f68d2edfb8d4dbabcfc2f0e7758aaf8b3d91f9b|

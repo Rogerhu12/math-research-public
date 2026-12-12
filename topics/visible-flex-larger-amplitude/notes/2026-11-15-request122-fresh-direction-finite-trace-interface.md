@@ -19,17 +19,17 @@
 
 ### 2.1 actual91 完整输入包
 
-| 项 | 固定值 |
+|项|固定值|
 |---|---|
-| run | `43672150224` |
-| source | `b78f0dd1471a118d2ed21467602509d188c2ab67` |
-| artifact | `14145200674` |
-| name | `visible-mainline-modelresponse-43672150224-1` |
-| ZIP bytes | `10267458` |
-| ZIP SHA256 | `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6` |
-| actual91 result SHA256 | `0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04` |
-| binding SHA256 | `0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a` |
-| selected BASE raw SHA256 | `f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6` |
+|run|`43672150224`|
+|source|`b78f0dd1471a118d2ed21467602509d188c2ab67`|
+|artifact|`14145200674`|
+|name|`visible-mainline-modelresponse-43672150224-1`|
+|ZIP bytes|`10267458`|
+|ZIP SHA256|`78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6`|
+|actual91 result SHA256|`0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04`|
+|binding SHA256|`0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a`|
+|selected BASE raw SHA256|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|
 
 该 state 来自 actual73 的 call1/iteration2/sequence2：run `43657001633`，source `9515d5aaf7c68f8efd366438d6bd81ce73c3486f`，`native_accepted=false`。它不是 actual83 的 trial state，也不是可复用成功 cache。原 `root_20261115_fetch_native_word_parent91.py` 和512247运输内核验证整个已有包；原 parent binder验证实际原字段和 raw words。
 
@@ -37,10 +37,10 @@
 
 仅恢复 immutable commit `8bd267107cc8710d371f3b62c02986655ac965b0` 中两份原件至 runner，并设置原有 env slot：
 
-| env | 原 notes 文件 | bytes | SHA256 |
+|env|原 notes 文件|bytes|SHA256|
 |---|---|---:|---|
-| `VISIBLE_FLEX_FROZEN_LEDGER_READY` | `2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json` | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| `VISIBLE_FLEX_FROZEN_STORED_READY` | `2026-11-13-strong-m28-recovered-full-audit-r1-ready.json` | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
+|`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
+|`VISIBLE_FLEX_FROZEN_STORED_READY`|`2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
 
 两个 Git blob分别为 `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`、`b6c44fe237750f13c8b10366f15525b481a74e09`。恢复时同时核 commit/path/blob/size/SHA。它们只付构造器的冻结几何输入，不是新的成功 native 锚。
 
@@ -57,14 +57,14 @@
 
 冻结实际 JVP依赖：
 
-| 源 | SHA256 |
+|源|SHA256|
 |---|---|
-| `geometry_20261115_native_trace_variation128.cpp` | `8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d` |
-| `geometry_20261115_native_trace_variation128.py` | `8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76` |
-| `geometry_20261115_native_trace_variation128_bridge.mjs` | `61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7` |
-| 被 include 的原113 CPP | `1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d` |
-| 原113 packet writer baseline | `3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8` |
-| 原113 source factory | `ba3564ca6ef5329326861a66a948292280e2ab9e311eb8912c11d4e24d7d8409` |
+|`geometry_20261115_native_trace_variation128.cpp`|`8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d`|
+|`geometry_20261115_native_trace_variation128.py`|`8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76`|
+|`geometry_20261115_native_trace_variation128_bridge.mjs`|`61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7`|
+|被 include 的原113 CPP|`1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d`|
+|原113 packet writer baseline|`3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8`|
+|原113 source factory|`ba3564ca6ef5329326861a66a948292280e2ab9e311eb8912c11d4e24d7d8409`|
 
 request列33个完整 source SHA，含原113的28个身份闭包与5个新/已冻 trace文件。78个 restored source继续由原 public resume实际恢复核验；不能把33误称含全部78内容的数组清单。
 

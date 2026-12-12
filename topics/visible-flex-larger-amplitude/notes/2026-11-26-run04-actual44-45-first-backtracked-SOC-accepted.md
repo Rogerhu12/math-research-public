@@ -8,22 +8,22 @@
 
 实际44从同一固定模型、目标和范数的实际40末父继续，真实接受的是SOC修正候选。实际45完整source-body归因明确给出accepted_SOC=1、accepted_original_ray=0；不是把“有一个方向”当作“接受了一个方向”。
 
-| 项 | 实际值 |
+|项|实际值|
 |---|---|
-| restart checkpoint | `51c8b09be1b1d5baef8c0f5b18f294130727429aeb01485e1b78a72d442d509a` |
-| restart report | `78fa207b9032f3455ab3037189f0896f2533e4534c8e573d67a326444f442b22` |
-| 完整原物理父bundle | `fcce34129466c5e19df169308c38b76795feff7f7b2384bbcdb10189461d6375` |
-| 当前完整模型 | `ac2cfc0d46a75a2070dfd9b208e3802c895a7bd35a9df5ab60d1016c81aebf19` |
-| 固定scalar目标身份 | `2612418a7f6dd3718ec340a37e7793bbedee0a3423f90a4a15c028cdb80492df` |
-| 当前完整坐标范数身份 | `c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa` |
-| 新final checkpoint | `9c9f4726d6f6edd23bb874e84aa0f7de91347729de408a11eb5073c3f808a011` |
-| 同Phi initial→final | 0.005735011506412643 → 0.005665053856316854 |
-| max relative Gram initial→final | 0.03526432751600142 → 0.03513609110016425 |
-| 真有限约束最大g initial→final | −2.3109635316487243e−9 → −3.6401591740897743e−7 |
-| 完整metric/restoration方向 | 1 / 0 |
-| metric/restoration末阻尼 | 0.01 / 0.01 |
-| 全永久地点末计数 | curvature2063 / radius2012 |
-| 最终全部永久地点真读 | true |
+|restart checkpoint|`51c8b09be1b1d5baef8c0f5b18f294130727429aeb01485e1b78a72d442d509a`|
+|restart report|`78fa207b9032f3455ab3037189f0896f2533e4534c8e573d67a326444f442b22`|
+|完整原物理父bundle|`fcce34129466c5e19df169308c38b76795feff7f7b2384bbcdb10189461d6375`|
+|当前完整模型|`ac2cfc0d46a75a2070dfd9b208e3802c895a7bd35a9df5ab60d1016c81aebf19`|
+|固定scalar目标身份|`2612418a7f6dd3718ec340a37e7793bbedee0a3423f90a4a15c028cdb80492df`|
+|当前完整坐标范数身份|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`|
+|新final checkpoint|`9c9f4726d6f6edd23bb874e84aa0f7de91347729de408a11eb5073c3f808a011`|
+|同Phi initial→final|0.005735011506412643 → 0.005665053856316854|
+|max relative Gram initial→final|0.03526432751600142 → 0.03513609110016425|
+|真有限约束最大g initial→final|−2.3109635316487243e−9 → −3.6401591740897743e−7|
+|完整metric/restoration方向|1 / 0|
+|metric/restoration末阻尼|0.01 / 0.01|
+|全永久地点末计数|curvature2063 / radius2012|
+|最终全部永久地点真读|true|
 
 这里的Phi字段明确来自`centered_phi_normalized`。新入口对实际40点的初次浮点读数为上述initial；与40报告的微小末位差异不能当作一步优化收益。唯一同版本比较是44自身initial→final。该范数是本normalized-parent分支的jet-sum范数，不能与direct-axisymmetric integral的Phi/Pg做跨目标或跨坐标相减。
 
@@ -43,15 +43,15 @@
 
 ## 3. 来源和完整输出
 
-| 项 | 实际SHA256 / 身份 |
+|项|实际SHA256 / 身份|
 |---|---|
-| 实际44 source commit | `d55c2d28d22240f9f172fb9e43582c9ed7d96c5a` |
-| 完整launcher | `6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e` |
-| 完整driver | `892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8` |
-| 全行helper | `e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021` |
-| 原projection | `a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e` |
-| 实际45 source commit | `d7c321d2b6ab3c447855d874163f6bad9909c39c` |
-| 完整pure reader | `009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6` |
+|实际44 source commit|`d55c2d28d22240f9f172fb9e43582c9ed7d96c5a`|
+|完整launcher|`6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e`|
+|完整driver|`892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8`|
+|全行helper|`e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021`|
+|原projection|`a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e`|
+|实际45 source commit|`d7c321d2b6ab3c447855d874163f6bad9909c39c`|
+|完整pure reader|`009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6`|
 
 科学输出目录为`so3-closed-actual-profile-cached-backtracked-SOC-v2-first`：
 

@@ -16,22 +16,22 @@
 
 新文件：
 
-| 文件 | UTF-8 bytes | SHA-256 |
+|文件|UTF-8 bytes|SHA-256|
 |---|---:|---|
-| `computations/geometry_20261115_continuous_C_full112_binding.py` | 42658 | `c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952` |
+|`computations/geometry_20261115_continuous_C_full112_binding.py`|42658|`c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952`|
 
 它不修改下列已发表源：
 
-| 原入口 | SHA-256 | 复用范围 |
+|原入口|SHA-256|复用范围|
 |---|---|---|
-| `geometry_20261115_continuous_nine_scalar_factory_v3.py` | `0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e` | 准确 R300 expression、原 C 三盒 |
-| `geometry_20261115_continuous_nine_scalar_numeric_v3.py` | `7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60` | 原 point/batch/raw jets 与公开有限编译 |
-| `geometry_20261115_continuous_nine_augmented_v3.py` | `d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b` | 只替当前 scalar_jets，继承物理与 J |
-| `geometry_20261114_full_dn_augmented.py` | `f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e` | 全 338+112+k 行、完整增广与分离边界 |
-| `geometry_20261114_r225_free_core_bvp.py` | `a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08` | 原完整 FFT Frenet RHS |
-| `geometry_20261114_full_dn_boundary.py` | `4517274cc4e79a7264d5980e79bbd209d73761f86ae7b015a2fa5671cca35ca2` | MaterialTrace、公共材料角、原 cut 检查 |
-| `geometry_20261114_physical_test_boundary.py` | `3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681` | 原 R252 finite physical-angle 全边界与 J |
-| `geometry_20261115_stored_C_finite_head_flux.py` | `4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d` | 可选：实际同 C 全112 cut 列/商 |
+|`geometry_20261115_continuous_nine_scalar_factory_v3.py`|`0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e`|准确 R300 expression、原 C 三盒|
+|`geometry_20261115_continuous_nine_scalar_numeric_v3.py`|`7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60`|原 point/batch/raw jets 与公开有限编译|
+|`geometry_20261115_continuous_nine_augmented_v3.py`|`d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b`|只替当前 scalar_jets，继承物理与 J|
+|`geometry_20261114_full_dn_augmented.py`|`f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e`|全 338+112+k 行、完整增广与分离边界|
+|`geometry_20261114_r225_free_core_bvp.py`|`a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08`|原完整 FFT Frenet RHS|
+|`geometry_20261114_full_dn_boundary.py`|`4517274cc4e79a7264d5980e79bbd209d73761f86ae7b015a2fa5671cca35ca2`|MaterialTrace、公共材料角、原 cut 检查|
+|`geometry_20261114_physical_test_boundary.py`|`3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681`|原 R252 finite physical-angle 全边界与 J|
+|`geometry_20261115_stored_C_finite_head_flux.py`|`4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d`|可选：实际同 C 全112 cut 列/商|
 
 准确 factory 的尾来源保持：
 
@@ -44,13 +44,13 @@ CLI 只实例化 factory 产物、numerical profile 与 flow 模块，按选择�
 
 ## 3. 已有 BVP 主体无需重造
 
-| 既有入口 | 已实现部分 | 新 C 必须真实提供的部分 |
+|既有入口|已实现部分|新 C 必须真实提供的部分|
 |---|---|---|
-| `geometry_20261114_full_dn_solve.py`，`c6a1f4d8…` | 真实 H 外层、actual tail J、affine inner map、原 preflight/fresh audit | 当前 profile、完整初猜、真正新 C live owner |
-| `geometry_20261114_physical_test_full_dn.py`，`abbf1a53…` | 原 R252 FD/fullmain/最终物理验收入口 | 当前真实 H/J response 与来源 |
-| `geometry_20261114_physical_test_response.py`，`83ce3877…` | 原完整有限边界方向 FD | 新 C actual anchor，不能改旧 zero-anchor 标签 |
-| `geometry_20261114_lifted_modes_banded_full_dn.py`，`390387db…` | 完整带状行布局、原求解实现 | 真当前 flow/boundary/完整初猜 |
-| `geometry_20261115_nine_control_full112.py`，`00e4d2c3…` | 三 active/六 frozen 的 453 编排切点 | 其旧 scalar/zero-J/input 硬绑定不适用；只复用组织方式 |
+|`geometry_20261114_full_dn_solve.py`，`c6a1f4d8…`|真实 H 外层、actual tail J、affine inner map、原 preflight/fresh audit|当前 profile、完整初猜、真正新 C live owner|
+|`geometry_20261114_physical_test_full_dn.py`，`abbf1a53…`|原 R252 FD/fullmain/最终物理验收入口|当前真实 H/J response 与来源|
+|`geometry_20261114_physical_test_response.py`，`83ce3877…`|原完整有限边界方向 FD|新 C actual anchor，不能改旧 zero-anchor 标签|
+|`geometry_20261114_lifted_modes_banded_full_dn.py`，`390387db…`|完整带状行布局、原求解实现|真当前 flow/boundary/完整初猜|
+|`geometry_20261115_nine_control_full112.py`，`00e4d2c3…`|三 active/六 frozen 的 453 编排切点|其旧 scalar/zero-J/input 硬绑定不适用；只复用组织方式|
 
 准确切点是 `make_profile / constructor / boundary / initial_guess / load_client / scalar_spec`，不是改写 Newton 主循环。旧九 wrapper 的 `SharedNativeClient` 保一位 live owner、当次 H 与真实返回/关闭语义；新 owner 必须由新 C producer 真正建立。
 
@@ -93,11 +93,11 @@ recipe 的 JSON 数字与 definition 的有理字符串按原 factory 的 `Fract
 
 ## 6. 三种完整 view 与方阵责任
 
-| view | active 参数 | 固定参数 | augmented 维数 |
+|view|active 参数|固定参数|augmented 维数|
 |---|---:|---|---:|
-| `three-active` | $p_1,p_2,p_3$ | 实际六个 $\theta_i,\eta_i$ | $338+112+3=453$ |
-| `all-nine-frozen` | 0 | 实际全部九 p | $338+112=450$ |
-| `all-nine-active` | 9 | 无删减 | $338+112+9=459$ |
+|`three-active`|$p_1,p_2,p_3$|实际六个 $\theta_i,\eta_i$|$338+112+3=453$|
+|`all-nine-frozen`|0|实际全部九 p|$338+112=450$|
+|`all-nine-active`|9|无删减|$338+112+9=459$|
 
 原 $T=M=112$ 方阵关系为 fixed inlet core 数 $K=$ active 数 $k$。不能把 459 称作 453，也不能把三 active 搜索称作同 g 全冻结精化。
 
@@ -222,12 +222,12 @@ python computations/geometry_20261115_continuous_C_full112_binding.py \
 
 顶层 schema 为 `R300-new-C-complete112-profile-and-linear-binding-v1`。
 
-| 暂存文件 | 完整范围 |
+|暂存文件|完整范围|
 |---|---|
-| `result.json` | 来源、scope、runtime、真实末端诊断、样本/线性身份 |
-| `large-arrays/complete-requested-numeric-profile-samples.jsonl` | 每个原 query 的 jet/control/u-jet、原词、域与异常 |
-| `large-arrays/current-complete-profile-specification.json` | 原完整 export、全部九参数与数值编译 |
-| `large-arrays/complete112-disclosed-linear-model.json` | 仅实际全 graph 存在时写：112 原区间与数值取值 |
+|`result.json`|来源、scope、runtime、真实末端诊断、样本/线性身份|
+|`large-arrays/complete-requested-numeric-profile-samples.jsonl`|每个原 query 的 jet/control/u-jet、原词、域与异常|
+|`large-arrays/current-complete-profile-specification.json`|原完整 export、全部九参数与数值编译|
+|`large-arrays/complete112-disclosed-linear-model.json`|仅实际全 graph 存在时写：112 原区间与数值取值|
 
 非有限展示值为 null，但保完整原 float 词；每个原 query 都记，异常 query 和 scalar 域失败分开。样本返回不是连续域证。未付 linear、主流程异常、未实现 nonlinear 分开报告。
 

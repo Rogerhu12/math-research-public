@@ -22,11 +22,11 @@ SHA256：
 
 它只调用以下已刊源的 `make_reader(...)` 与 `reader.certify(cell)`：
 
-| 层 | 源 | SHA256 |
+|层|源|SHA256|
 |---|---|---|
-| 完整单胞 tight Gram | `exact_reference_tail_relative_gram_interval.py` | `fd4cd58045e16a969c8c1be48468ab4c1a7be929ef9b95e2a9a24ca546176b2d` |
-| 新 reference-tail 连续 profile | `exact_reference_tail_interval.py` | `f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225` |
-| 原 R657 分子与完整角覆盖 | `fullclosed_relative_gram_interval.py` | `5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13` |
+|完整单胞 tight Gram|`exact_reference_tail_relative_gram_interval.py`|`fd4cd58045e16a969c8c1be48468ab4c1a7be929ef9b95e2a9a24ca546176b2d`|
+|新 reference-tail 连续 profile|`exact_reference_tail_interval.py`|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`|
+|原 R657 分子与完整角覆盖|`fullclosed_relative_gram_interval.py`|`5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13`|
 
 没有新的标量缓存、没有替换 f122 first 源、没有删去 Fourier 高模、没有改变 q/core/H 或目标 g，也没有导入旧候选的数值证书。
 每层都按原 factory 构造相应 reader；初始化成本实际记载，不能称零成本。
@@ -100,13 +100,13 @@ $$U_{\rm all}=\max_{0\le i<J-1}U_i.$$
 已经通过显式 `--seed-report` 提供且身份完全匹配的已付整胞不重复计算。
 之后逐胞分为：
 
-| 状态 | 准确条件 | 调度行为 |
+|状态|准确条件|调度行为|
 |---|---|---|
-| `requested_bound_paid` | $U_i\le\varepsilon$ | 本目标无需再算该胞 |
-| `current_candidate_proved_above_target` | $L_i>\varepsilon$ | 保留实际瓶颈，不浪费证书精化预算 |
-| `enclosure_unresolved` | $L_i\le\varepsilon<U_i$ | 进入下一声明层 |
-| `unpaid_no_return` | 无有效完整返回 | 保留缺口；后续配置可再尝试 |
-| `inconsistent_returned_bounds` | 已返回界冲突 | 保留问题，不给证明标签 |
+|`requested_bound_paid`|$U_i\le\varepsilon$|本目标无需再算该胞|
+|`current_candidate_proved_above_target`|$L_i>\varepsilon$|保留实际瓶颈，不浪费证书精化预算|
+|`enclosure_unresolved`|$L_i\le\varepsilon<U_i$|进入下一声明层|
+|`unpaid_no_return`|无有效完整返回|保留缺口；后续配置可再尝试|
+|`inconsistent_returned_bounds`|已返回界冲突|保留问题，不给证明标签|
 
 外层不自动重复同一胞、同一 Q/r/n/panels 配置的 failed/unreturned 调用。
 下次显式请求可以提供新的配置；更粗且参数逐项不高于某次已付配置的调用也跳过。这只是调度选择，不是声称其上界一定更差。
@@ -114,13 +114,13 @@ $$U_{\rm all}=\max_{0\le i<J-1}U_i.$$
 
 默认 `--levels auto` 取最小满足 $Q_0\ge2048$ 且 $Q_0\ge9M$ 的二次幂，然后执行
 
-| 层 | Q | 每 joint piece 径向份数 | 标量 degree |
+|层|Q|每 joint piece 径向份数|标量 degree|
 |---|---:|---:|---:|
-| 0 | $Q_0$ | 1 | 5 |
-| 1 | $2Q_0$ | 2 | 5 |
-| 2 | $4Q_0$ | 4 | 6 |
-| 3 | $8Q_0$ | 8 | 7 |
-| 4 | $16Q_0$ | 16 | 8 |
+|0|$Q_0$|1|5|
+|1|$2Q_0$|2|5|
+|2|$4Q_0$|4|6|
+|3|$8Q_0$|8|7|
+|4|$16Q_0$|16|8|
 
 每层 panels 默认128。以 M=160 为例，Q 从2048开始；表内只是 **尚未执行的默认计划**，不预言这些层能达标或能在某个时长内结束。
 每个实例仍由 frozen 核检查实际有限带宽折扣为正。自动 Q 规则与该折扣相容：$m=4M$，其理论折扣 $1-m^2\pi^2/(2Q^2)$ 在 $Q\ge9M$ 时为正。
