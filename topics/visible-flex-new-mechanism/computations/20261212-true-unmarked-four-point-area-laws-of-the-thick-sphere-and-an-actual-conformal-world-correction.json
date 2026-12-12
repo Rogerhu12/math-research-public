@@ -1,0 +1,17 @@
+{
+  "order": 64,
+  "measure_order": 32,
+  "work_seed": 19137,
+  "work_power": 14,
+  "work_level": 3,
+  "audit_seeds": [
+    4307,
+    7111,
+    8817
+  ],
+  "audit_power": 15,
+  "audit_levels": [
+    3,
+    4
+  ]
+}
