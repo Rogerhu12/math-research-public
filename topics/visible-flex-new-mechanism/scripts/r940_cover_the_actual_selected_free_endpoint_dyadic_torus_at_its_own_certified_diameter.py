@@ -23,6 +23,7 @@ def main():
         if int(z['source'])!=PARENT or int(z['choice'])!=selection or str(z['ref'])!=data['reference']:raise ValueError('different saved physical array')
         K=z['controls'].astype(np.int64);tk=z['times'].copy();den=int(z['denominator'])
     if den<=0 or den&(den-1):raise ValueError('coefficients are not dyadic')
+    print('own initial diameter, signed witnesses and unmarked chord',entry['endpoint'],flush=True)
     check.DEN=den;check.OUT=out
     check.RESULT='continuous_focal_and_double_normal_check_on_the_selected_endpoint_released_world.json'
     check.verify(K,tk,entry['endpoint'],ID,ZIP,[key,selection])

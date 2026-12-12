@@ -50,6 +50,6 @@
 
 [三轴1/16](results/R940-three-monotone-spatial-profiles-lower-two-fixed-tensor-errors-on-the-genuinely-changed-quarter-torus.md)已证332段全管与双宏，同伦误差>.04590682。行134的真实Cholesky(P)物任配准>.01128783、同伦>.05161976814；等面积36向父任配准>.01157721、同伦>.05091470。[该父再改完整三次世界场](<results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md>)的19号同一固定靶两侧.31763578/.31719072，端亲和差.01391255；D₀<2.59444791335，双签>.300306324665/.565959523143D₀、去标>.14645486002。新物全管待证。
 
-[第二环382结点双五次实物](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)两端系数原样保留。新内区世界修复后的1055时12577点焦/双足.99835750/.99185249/.99650425；旧与初形靶峰.34472338/.87195351，双签>.30688817/.57578661D₀、去标>.18947875。旧体真焦反例不迁，新体需全管。
+[第二环382结点双五次实物](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md>)内区修复后381段全嵌入，reach≥.258846757≥.1D₀，两签>.30688817/.57578661D₀、去标>.18947875。旧与初形靶峰.34472338/.87195351。另件改首末2号的自身初靶峰.86138851，独立整管待证。
 
 [三层横剪](results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md)两侧.31552376/.31588796。[75段两层世界三次场](<results/R940-a-trivariate-world-spline-lowers-the-held-full-tensor-peaks-of-the-registered-quartic-torus.md>)383时两靶峰1.906472/1.884075，双签>.31834173/.38844297D₀、去标>.02586587，已证管>.13642154。两内剪与第三空间场无受理。[各实物和严格边界](open.md)。
