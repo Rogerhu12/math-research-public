@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d2176527639b14889f7034bbff994d083a28e25f
+最近读过的提交：e9225ffa4a412c73ed559d66effca27564117312
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2457：A power-saving energy bound and a large entry of the same integral one-sided self-correlation
-
-单侧秩二真标记的整自相关 $S$，在 $q\asymp X$、$r=P^+(q-1)>X^\beta$、$2/3<\beta<0.6759$ 上除幂次节省的例外，两处分裂位置同时有 $\max|S_i|\gg\sqrt q$ 及 $\sum|S_i|^2\ll_\epsilon q^{1+\epsilon}(q/r)^{1/3}$。证明在全部单侧导子用八次矩大筛，再在原素阶子群内与二次矩插值。[完整证明](results/R2457-a-power-saving-energy-bound-and-a-large-entry-of-the-same-integral-one-sided-self-correlation.md)。
-
 ### R2458：A positive proportion of the residual orbit of the actual shifted-prime Heegner trace
 
 原 $\ell+1=pg$、$p>X^{.67}$ 非挠 Heegner 部分迹在 $E(D)/p$ 中循环维数至少 $(1/134-o(1))(p-1)$。同一 $p$ 多导子联合维数至少 $\sum(k_\ell-1)$。取迹前每个大 $p$ 都有真实邻点轨道维数至少 $(1/2-o(1))(p-1)$。[完整证明](results/R2458-a-positive-proportion-of-the-residual-orbit-of-the-actual-shifted-prime-heegner-trace.md)。
+
+### R2459：Simultaneous integral Kummer control of the exact angular rows with one-digit separation from the old points
+
+强分裂射线真实忠实行除尽后，两定向全部 $\varphi(r-1)$ 行在 $G_{F^{\rm ab}}$ 上的联合 Kummer 像满整 Tate 乘积。可在任一阿贝尔分裂条件内让两原点双向读数为零至任意精度，仅留真正 $\omega$ 行的 $r$ 倍指定单位。仅两个镜面型可能损一位。[完整证明](results/R2459-simultaneous-integral-kummer-control-of-the-exact-angular-rows-with-one-digit-separation-from-the-old-points.md)。
