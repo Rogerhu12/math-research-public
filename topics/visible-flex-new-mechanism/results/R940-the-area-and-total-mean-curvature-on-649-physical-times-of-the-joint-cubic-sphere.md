@@ -342,3 +342,26 @@ For the fixed-width, exactly equal-area movie of the preceding section use its s
        >(.2990148)^2(23.51+.000808997480),
 \]
 **the complete equal-area movie has reach greater than \(.2990148\)** and initial diameter below \(2.988243\). Its same terminal marked and unmarked witnesses and its registered static metric bound are preserved. This improves the certified excess of the radius over one tenth of the initial diameter to more than \(0.0001905\) in world length units.
+
+## The 108-span sphere after a fixed insertion and exact area normalization
+
+Use the [108 physical cubic spans with their own 457 ppm certificate](R940-a-closed-sphere-with-a-global-457-ppm-bound-on-108-cubic-time-spans.md). For this sphere \(D_0<2.98818\) and \(R=.298832\). Its [separate initial 53-span section calculation](R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md) gives \(B_y-B_x>2.2549336822091\) and the two horizontal intercepts \(1.35870360325031705\) and \(.46159106293042471\), each within \(10^{-16}\). The two physical spheres at the ends exchange the vertical mirrors.
+
+Prepare the reflected cylindrical collars with arbitrarily small uniform position, first-derivative, area and perimeter changes as in the fixed-strip construction. Insert just one physical half-width \(w=10^{-6}\) at the \(y\) mirror for the entire film. The resulting closed family admits one smooth comparison tensor with relative error below .000457001. Its initial diameter is below 2.988183 and its reach exceeds .29883199 at every time. These inequalities have strict room for the preparation and smoothing. The insertion alone changes raw volume between the two ends by more than \(4.50\,10^{-6}\).
+
+Now write \(A'_t\) for the true surface area after this fixed insertion, and multiply the positions at time \(t\) by \(d_t=\sqrt{A'_0/A'_t}\). This is a specified entire family of exactly equal-area embedded spheres. Both large marked changes and the unmarked discrepancy occur at its terminal time. To check this *after* normalization, use \(P_i\) for the two raw perimeters of the vertical mirror at the ends. Its planar tube and the endpoint spectral bound give
+\[
+ P_i<16.898,\qquad |P_1-P_0|<.007725,\qquad
+ j=2w|P_1-P_0|/A_0<6.57\,10^{-10}.
+\]
+Here \(A_0>23.5488\) is directed on the actual initial JT54. Outward divergence gives \(3\mathcal V_0/(2A_0)<.747045\), and both section areas are below 7.014. The mean-value bound on the volume correction divided by \(2w\) is at most
+\[
+ \sqrt{1+j}\left(.747045+3w(7.014)/23.5488\right)\, .007725 <.00578 .
+\]
+Thus preparation can be chosen so that the two exact-area volumes differ by more than \(4.49\,10^{-6}\). For Hausdorff discrepancy below \(10^{-4}\), the one-sided parallel-volume bound at either endpoint gives a volume difference below \(24\delta\): the common area is below 23.55 and the absolute mean curvature integral is bounded by the area divided by .29. Consequently \(\delta_E>1.86\,10^{-7}\). The original half-chord gain exceeds .89711254. Fixed insertion costs at most \(w\), and endpoint area normalization costs less than \(2.98818j\) before an arbitrarily small preparation allowance. The smaller of the final marked lower bounds exceeds \(.3002197D_0^\mathrm{new}\).
+
+With \(e'=.000457001\), the integral of the pre-normalization metric window and symmetric recentering give a smooth static whole-film comparison error below \(2e'/(1+e'^2)<.000914002\). At this stage the unconditional lower bound on the normalized tube is \(.29883199\sqrt{(1-e')/(1+e')}>.29869545\). For the required tenth of the actual new initial diameter there is a stronger, explicit sufficient condition on the **original** JT54 areas,
+\[
+                    \sup_t(A_t-A_0)<.00215 .
+\]
+Indeed the mirror perimeter increase contributes less than \(2w(.007725)\) to the pre-normalization area difference, and the preparation can be taken to contribute less than \(10^{-8}\) uniformly. Using \(A'_0>23.5488\), the upper budget allowed by \(.29883199\,d_t>2.988183/10\) exceeds .0021577 before those two deductions. The 457 ppm and the exact-area 914.002 ppm statements above apply respectively before and after the indicated physical scaling. The stronger all-time radius at the tenth-diameter threshold still requires the scalar area-growth estimate or a stronger original tube for this particular JT54.
