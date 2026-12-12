@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2767：The whole marked Heisenberg tower survives the common new spectrum and recovers the tester's own diagonal
-
-同时消去全部正则新谱的一个绝对 Galois 元还可独立规定每个大素数的真 Heisenberg 中心。有限组可用同一枚测试素数，既投影原旧谱又按给定标量读测试素数自身对角。[完整证明](results/R2767-the-whole-marked-heisenberg-tower-survives-the-common-new-spectrum-and-recovers-the-testers-own-diagonal.md)。
-
 ### R2768：Both inert transfers generate the exact fixed lattice of original and reference norm-kernel points
 
 两种惯素转移同时落入固定的原曲线与参考曲线范数核整点格，联合生成由原单惯素迹指数决定的确切子格。[完整证明](results/R2768-both-inert-transfers-generate-the-exact-fixed-lattice-of-original-and-reference-norm-kernel-points.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2769：A norm equation and a divisor on an open Kummer cover compute the actual tame Kato point
 
 在正密度的共同读数素数上，真 Kato 首导点由每个开分支上的 $Nw=v$、$\operatorname{div}w=(\sigma-1)B$ 和 $\rho_*B$ 加权旧投影求得。范数方程恒可解，分裂向量丛的行列式保留全部阶，允许非连通 Kummer 盖与合数模。[完整证明](results/R2769-a-norm-equation-and-a-divisor-on-an-open-kummer-cover-compute-the-actual-tame-kato-point.md)。
+
+### R2770：Sharp degrees above one fixed elliptic point through every level of a rational CM Selmer covering
+
+精确周期 $n=p^m$ 的原覆盖在每个 $t=p^a$ 低层都有目标点高至多 $(t/4)\log t+O(t)$，度恰 $t$。其上每个高层提升恰度 $n^2/t$。兼容塔可固定该点，所有次数达到源像次数下界，另有每个 $d=kn<n^2$ 的低高度构造。[完整证明](results/R2770-sharp-degrees-above-one-fixed-elliptic-point-through-every-level-of-a-rational-cm-selmer-covering.md)。
