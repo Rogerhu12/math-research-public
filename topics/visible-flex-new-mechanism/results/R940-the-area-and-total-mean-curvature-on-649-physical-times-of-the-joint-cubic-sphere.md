@@ -365,3 +365,37 @@ With \(e'=.000457001\), the integral of the pre-normalization metric window and 
                     \sup_t(A_t-A_0)<.00215 .
 \]
 Indeed the mirror perimeter increase contributes less than \(2w(.007725)\) to the pre-normalization area difference, and the preparation can be taken to contribute less than \(10^{-8}\) uniformly. Using \(A'_0>23.5488\), the upper budget allowed by \(.29883199\,d_t>2.988183/10\) exceeds .0021577 before those two deductions. The 457 ppm and the exact-area 914.002 ppm statements above apply respectively before and after the indicated physical scaling. The stronger all-time radius at the tenth-diameter threshold still requires the scalar area-growth estimate or a stronger original tube for this particular JT54.
+
+
+## The waist and the total area as a joint test and a positive correction
+
+Two of the directed area nodes above are also original cardinal knots of the T18 movie. At \(\theta=12\pi/108\) the actual area is at most \(23.548591122\); at \(30\pi/108\) it is at least \(23.549245806\). At these two knots the true complete horizontal waist has the same length \(P_0=2\pi(1.0477)\exp(x_0)<6.30\). The target \(W\) has that same line element on the waist, since all nineteen knot metrics agree on its tangent there.
+
+Let \(Q=(1+\varepsilon)/(1-\varepsilon)\). On any two sphere positions within a common relative metric window their areas have ratio at most \(Q\). If their registrations preserve the waist as a material curve then their squared waist lengths also have ratio at most \(Q\). The range ratio of \(P_z^2/A\) is consequently at most \(Q^2\). Positive spatial homotheties at arbitrary times leave this ratio unchanged. The two actual knots just given therefore require
+\[
+ \varepsilon\ \ge\
+ \frac{\sqrt{23.549245806}-\sqrt{23.548591122}}
+      {\sqrt{23.549245806}+\sqrt{23.548591122}}
+ >6.95025549\ {\rm ppm}.
+\]
+For the movie obtained by making area exactly constant through homotheties, the squared perimeters alone require \(\varepsilon>13.90051099\) ppm under every waist-preserving registration. These are bounds on the original T18 scalar-normalization route. The earlier raw area obstruction allows also registrations that move the waist.
+
+Here is an exact physical correction directed at this particular failure. Give the parent the small cylindrical mirror neighborhoods and flat crossing neighborhoods used above, keeping its raw quarter exchange. Insert fixed half-width \(b=10^{-6}\) on both the \(y\) and \(z\) mirrors. In all formulas below \(A,P_z,P_y\) mean the quantities on this **already prepared and inserted** base. Define
+\[
+ p=P_z/P_z(0),\quad a=A/A_0,\quad \eta=P_yP_z(0)/(2A_0).
+\]
+When \(a\le p^2\), insert an additional half-width \(A_0(p^2-a)/(2P_z)\) on the \(z\) mirror and take \(q=p\). When \(a>p^2\), take the only root \(q>p\) of
+\[
+ q^2=a+\eta(q-p)
+\]
+and insert \(P_z(0)(q-p)/4\) on the \(y\) mirror. Finally scale all positions by \(1/q\). On the first branch \(P_z\) is unchanged by insertion and area becomes \(A_0p^2\). On the second branch the new waist is \(P_z(0)q\) and the new area is \(A_0q^2\). Both corrected quantities are therefore exactly their initial values for every physical time. The two branches join continuously at \(a=p^2\) if \(2p>\eta\). The initial scaling is one. Both actual strip widths remain positive, including through a branch switch. The cylindrical collars supply a fixed material sphere and a continuous spatial \(C^2\) registration through every time.
+
+For transfer to the whole closed movie an explicit sufficient extra input is \(P_y^{\rm raw}(0)<9.60\). The two-grid value is about 9.167. The static \(610\) ppm comparison would then give \(P_y^{\rm raw}(t)<9.606\). The bound on \(W\) at the actual waist gives \(\sqrt{1-.000610}\le P_z^{\rm raw}(t)/P_0\le\sqrt{1+.000610}\). Insertion adds \(4b\) to each of these two mirror perimeters and \(2b(P_y^{\rm raw}+P_z^{\rm raw})+8b^2\) to area. Using the previously certified initial area and the all-time upper area difference \(0.000634128\) from the [28 directed nodes and one-sided interpolation](./R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#a-complete-exactly-equal-area-sphere-with-a-second-exact-moment-on-55-certified-time-neighborhoods), the following bounds include arbitrarily small mirror preparation errors with slack:
+\[
+ .9996948<p<1.0003052,\qquad a<1.0000271,\qquad \eta<1.286 .
+\]
+At \(q_*=1.00060\) the quantity \(q_*^2-a-\eta(q_*-p)\) is strictly positive throughout this box. The original two-sided radius .29902 gives the prepared and inserted radius .2990199 with room to spare. The final scaled radius would consequently exceed .29884059, while the new initial diameter is below 2.98825. This numerical transfer uses the indicated upper bound on the true vertical perimeter.
+
+The \(y\)-insertion breaks the endpoint quarter symmetry of volume. The paired raw \(y\)-section areas differ by more than \(2.2569\); the two raw \(z\)-sections have equal areas. By the two-plane insertion formula the initial-to-terminal volume difference in the fixed-width base thus has magnitude greater than \(4.513\cdot10^{-6}\), allowing \(4b^2\) times an axial-section difference bounded by 3 and arbitrarily small preparation error. At the endpoints \(p=1\) exactly, and the base area difference is at most \(2.064\cdot10^{-8}\). On the second branch \(q-1=(a-1)/(q+1-\eta)<1.24\cdot10^{-9}\), giving extra half-width below \(2\cdot10^{-9}\). On the first branch the extra half-width is below \(1.65\cdot10^{-9}\). The section areas are below 7.02 and volumes below 14.1 at these endpoints. The extra insertion and uniform scale therefore change the terminal volume by less than \(10^{-7}\). The final terminal gap exceeds \(4.4\cdot10^{-6}\), proving positive unmarked displacement. For the two pairs of axial marks use their central representatives at the inserted crossings. Along the \(x\) axis both insertions leave the \(x\) coordinate unchanged before scaling. The last scale differs from one by less than \(1.24\cdot10^{-9}\), so the original marked gap \(>.897115241073\) still exceeds three tenths of the new initial diameter for both alignment signs at that same terminal time. A full small-strain estimate for these moving strip registrations remains a separate requirement.
+
+A separate physical computation priced the five-support correction of the preceding sections, on T18 and independently on JT54. On 325 clocks the finer quadrature and independent price grid gave maximum absolute discrepancies \(1.02\cdot10^{-8}\) and \(2.00\cdot10^{-8}\) across area, total mean curvature and the three perimeters. All sampled discriminants remained positive. The respective full registered upper eigenvalues reached 1.23481 and 1.39910, and the inner focal radii fell to .28255 and .26234. These are sampled results for two changed bodies. The much smaller registered errors and stronger tubes of their two parent bodies apply to those parents. The archive also reports the original two-grid Willmore energies (half-trace convention), about 31.83–40.79. A sphere with both absolute curvatures equal to \(1/R\) almost everywhere would instead have \(\int H^2 dA=A/(2R^2)+2\pi\) by Gauss–Bonnet. Run 49005460271, job 150731869846, artifact 16635238610, SHA-256 6c4ae72fe95ad4a96e7c3457e24f2f930a62d6fa618dc74d7c640328b76c3311.
