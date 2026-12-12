@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：67c94e97c0d0e6b7c2c74119e0b2a64bc356401f
+最近读过的提交：c900b20e264162718444e6818264502c6c797c0c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2542：The full native ring-class orbit lattice and every primitive study-power character from a complete unit Heegner derivative
-
-完整单位读数使含全部 Hilbert $p$ 部分的双惯性范数商饱和嵌入实际 Heegner 点群，两惯性均非平凡的每个 $p$ 幂角色皆有非零点与非零 $L'$。读数赋值 $v<m$ 时，两惯性全部消失的阶数层数之和至多 $v$，共同角色核阶至多 $p^v$；可先取任意与惯性乘积交平凡的子群范数。[完整证明](results/R2542-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md)。
-
 ### R2543：The full ordinary series on one two-generated Galois group and all angular windows over the same minimal residue field
 
 整个普通 Iwasawa 系数在 R2539 的固定二生成群上消去变量扭曲，$H^1$ 自由秩一，真 $z_C$ 在 $z_V$ 基下的坐标是完整原物理比值。模 $(r^N,X^k)$ 只需环类深度 $N+\lfloor\log_r(k-1)\rfloor+1$，剩余域次数仍为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2543-the-full-ordinary-series-on-one-two-generated-galois-group-and-all-angular-windows-over-the-same-minimal-residue-field.md)。
+
+### R2544：Genuine two-place genus-one splitting at the sharp period and the exact price of the index
+
+每个大 $p$ 每一深度 $e$ 都有正比例仅 $\{p,\ell\}$ 两处无点，Jac 为原曲线、period=index=$p^{e+a}$ 达最佳，常数 Brauer 核为阶 $p^e$ 显式循环代数。给任意指数及最佳指数的精确候选占比，深度之比最终 $p^{-\delta}$。[完整证明](results/R2544-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md)。
