@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2432（Separating original Selmer reductions from entire point groups up to the projective CM degree）**。有限多研究 $p$ 的整层上，将各 $K$-次数小于射影 CM 阶、正规包阶互素、有界判别式的全部域的实际点一起标零，仍能以条件密度 $\prod(1-p^{-2})$ 同时读原类通常阶。次数等于门槛时只须排查真实射影域。[完整证明](results/R2432-separating-original-selmer-reductions-from-entire-point-groups-up-to-the-projective-cm-degree.md)。
+
 - **R2431（The ordinary wild discriminant exactly cancels the Gauss factor in the genuine toric order）**。普通 wild 或混合原始环类周期 $\Theta$ 非零时 $\ell\Sha(A/K)[r^\infty]=2v_\pi\Theta$。恒有 $v_\pi\Theta\ge s$ 且取等恰当原方向障碍可逆。纯本征普通射影的约化 $\bar\lambda\ge s$，取等恰当本征首次障碍可逆。[完整证明](results/R2431-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md)。
 
 - **R2430（The same integral scalar at every ordinary conductor including the anomalous ones）**。大分裂 $r$，任一好分裂 $q$，$a=v_r(q-1)>0$。同一单槽标量 $\gamma_r^\circ$ 在所有异常处仍给 $B_2(q)=\gamma_r^\circ\alpha^{-1}((1-\alpha)D_{\rm mix}/r^e)^2\bmod r^a$。用更深正则辅助先比较两个 Pfaffian 再降精度，不除非单位。全挠深度足够时右侧即两有理点约化行列式的平方乘同一常数。[完整证明](results/R2430-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md)。
