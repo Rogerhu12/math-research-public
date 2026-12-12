@@ -29,3 +29,5 @@
 - [R2838](results/R2838-both-joint-refinements-lower-the-true-maximum-on-both-entire-peak-regions-and-their-union.md) 两处高峰区及其并集，都已证同一初面上径向、角向和时间两次联合加密各自严格降低真实最大值，并集终值小于 9.86 ppb。
 
 - [R2842](results/R2842-twelve-clocks-force-a-change-of-response-in-the-sixty-two-clock-model.md) 62 钟有限模型中，已验证仅 12 个时刻就迫使改动响应或增添初面方向。限制只适用于所存二次型。
+
+- [R2846](results/R2846-all-thirteen-complete-moving-spheres-pass-the-fixed-common-metric-test.md) R2798 同一嵌入运动的 .735 和 .951 两张整球均已证通过，十三个指定正时刻全部低于 10⁻¹¹。时刻之间仍未全达标。
