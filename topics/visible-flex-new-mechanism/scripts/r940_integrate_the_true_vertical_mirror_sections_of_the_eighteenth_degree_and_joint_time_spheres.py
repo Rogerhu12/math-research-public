@@ -410,6 +410,24 @@ def sampled_integrals(options, root, out, cfg, raw):
             record.extend(vertical_change((F,U,V),N,(a,b,c),(l,m,n),K,tr,
                           8*area*area_weight,target,A0,M0))
         return record
+    def bending_energy(field, area_weight, radius):
+        _, du, dv, d11, d12, d22 = field
+        dot = env['dot']
+        a, b, c = dot(du, du), dot(du, dv), dot(dv, dv)
+        cross = env['cross'](dv, du)
+        jac = np.sqrt(dot(cross, cross))
+        normal = cross / jac
+        l, m, n = [-dot(normal, second) for second in (d11, d12, d22)]
+        mean = (c * l - 2 * b * m + a * n) / (2 * jac**2)
+        gaussian = (l * n - m**2) / jac**2
+        measure = 8 * area_weight * jac
+        area = np.sum(measure)
+        energy = np.sum(measure * mean**2)
+        saturated_lower = (area + 4 * np.pi * radius**2)**2 / (4 * radius**2 * area)
+        saturated_exact = (area / radius**2 + 8 * np.pi
+                           + radius**2 * np.sum(measure * gaussian**2)) / 4
+        return [area, energy, saturated_lower, saturated_exact,
+                np.sum(measure * np.maximum(-mean, 0)), np.min(mean), np.max(mean)]
     def geometry_threshold(Y,mesh,t):
         F,U,V,P,Q,D=Y
         dot=env['dot']
@@ -537,6 +555,9 @@ def sampled_integrals(options, root, out, cfg, raw):
             # The corrected physical motion is the four-value cubic of the complete T18
             # position on each physical-time interval, plus its saved not-a-knot cubic.
             for name,field in enumerate((Y,cubic+env['one_apply'](fit.maps[1],correction(t),fit.geometry))):
+                if spec.get('bending_energy'):
+                    rows[name].append(bending_energy(field, area_weight, float(spec['gauge_radius'])))
+                    continue
                 if spec.get('geometry_prices'):
                     rows[name].append(geometry_threshold(field,N,t))
                     continue
@@ -565,6 +586,23 @@ def sampled_integrals(options, root, out, cfg, raw):
             print('T18 WAIST-PRESERVING NORMAL SUPPORT AT TWO FIXED MOMENTS',
                   order,az,json.dumps(result),flush=True)
             del fit,N
+            gc.collect()
+            continue
+        if spec.get('bending_energy'):
+            labels = ['area', 'willmore', 'saturated_lower', 'saturated_exact',
+                      'negative_mean_mass', 'minimum_mean', 'maximum_mean']
+            for name, table in zip(('T18', 'JT54'), rows):
+                data = np.asarray(table)
+                report = {key: [float(data[:, j].min()), float(data[:, j].max())]
+                          for j, key in enumerate(labels)}
+                report['minimum_pointwise_energy_gap'] = float(np.min(data[:, 2] - data[:, 1]))
+                report['physical_clocks'] = 2 * len(table) - 1
+                report['spatial'] = [order, az]
+                report['sampled'] = True
+                print('PHYSICAL WILLMORE AND SATURATED LOWER BUDGET', name, json.dumps(report), flush=True)
+                np.savez_compressed(out / f'{name}-physical-bending-energy-{level}.npz',
+                                    half_time=clocks, values=data, columns=labels)
+            del fit, N
             gc.collect()
             continue
         if spec.get('geometry_prices'):
