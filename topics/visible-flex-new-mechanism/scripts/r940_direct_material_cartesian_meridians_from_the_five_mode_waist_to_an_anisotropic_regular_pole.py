@@ -161,8 +161,8 @@ class Nodes:
             return d
         t=self.threshold;spec=self.spec
         r=[e-1.,f,g-1.,spec*pos(hi-1.-t,.038*t),spec*pos(1.-lo-t,.038*t)] if not center else []
-        r.extend([self.guard_w*pos(kh-self.guard),self.guard_w*pos(-kl-self.guard),.7*pos(.057-vert)])
-        if initial:r.append(9.*pos(rad-self.cfg["outer"],.00006))
+        r.extend([self.guard_w*pos(kh-self.guard),self.guard_w*pos(-kl-self.guard),.7*pos(.042-vert)])
+        if initial:r.append(9.*pos(rad-self.cfg["outer"],.000036))
         return np.stack(r)
     def deriv(self,A,Y,initial,center=False):
         r=self.residual(A,Y,initial,center)
@@ -187,7 +187,7 @@ class Image:
         M=N.M
         self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
         self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
-        if self.id==9:self.h=self.h[self.h!=N.ns]
+        if not self.center and not self.end:self.h=self.h[self.h!=N.ns]
         self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
         self.waves=np.zeros((6,3,self.nm,len(N.phi)))
         for k,(_,j) in enumerate(N.pairs):
@@ -229,8 +229,8 @@ class Image:
         if abs(z[-1])>4. or abs(z[N.ns-1])>3.:raise ValueError("pole")
         w=z[N.ns:N.ns+N.nw]
         turn=1.+w@N.turn
-        if turn.min()<.033 or turn.max()>4.:raise ValueError("waist")
-        if abs(z[0])>.27:raise ValueError('scale')
+        if turn.min()<.022 or turn.max()>4.:raise ValueError("waist")
+        if abs(z[0])>.38:raise ValueError('scale')
         scale=self.scale=np.exp(z[0])
         J,T,gap=N.seamjet(z)
         gap*=scale
@@ -255,20 +255,12 @@ class Image:
                 b[...,0]=a
                 Z.append(scale*b)
         self.aux=dict(scale=float(scale),gap=float(gap),waist=float(gap),mark=[0.,0.],turn=[float(turn.min()),float(turn.max())],w=w.tolist())
-        ruler=.981*N.C*scale/N.cfg['R']
-        lo=turn<.064;hi=turn>ruler
-        r=np.r_[turn[lo]-.064,turn[hi]-ruler]
+        ruler=.986*N.C*scale/N.cfg['R']
+        lo=turn<.047;hi=turn>ruler
+        r=np.r_[turn[lo]-.047,turn[hi]-ruler]
         G=np.zeros((len(r),N.nh))
         G[:,N.ns:N.ns+N.nw]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
         G[np.count_nonzero(lo):,0]=-ruler
-        if self.id in (4,14):
-            target=N.st["targets"][int(self.id==4)]
-            U=np.zeros((1,N.nh))
-            weight=N.st.get("load",3.)
-            U[0,N.ns]=weight
-            G=np.vstack([G,U])
-            r=np.r_[r,(w[0]-target)*weight]
-            self.aux["wanted"]=target
         G=G[:,self.h]
         self.dg=G;self.extra=None
         if self.end:
@@ -564,25 +556,12 @@ def main():
     K=float(prev["K"]);rows=prev["rows"]
     assert len(rows)==37
     x=np.r_[0.,prev["x"]] if cfg.get("introduce",False) else prev["x"].copy()
-    # Both new slots are exact copies of the inner disk, with
-    # the first harmonic included as a new degree of freedom.
-    if cfg["split"]:
-        prior=Joint(dict(cfg,ids=[18,0,9]),cfg["check"],rows,K)
-        a=list(prior.unpack(x))
-        first=rows[9,0]
-        assert abs(first-.89914487686)<.00001
-        w=np.r_[first,a[-1][prior.N.ns:]]
-        x=np.r_[x,w,w]
     test=Joint(cfg,cfg["check"],rows,K)
-    assert x.shape==test.x.shape
     log("PIVOT_START",n=len(x),positions=test.audit(x),shared=x[:test.N.ns].tolist())
     start=time.monotonic()
     for j,st in enumerate(cfg["fit"]):
-        log("EXPAND",step=j,targets=st["targets"])
-        cfg["check"]["targets"]=st["targets"]
         control=Joint(cfg,st,rows,K)
         x=control.solve(x,st)
-        del control.saved,control.chol
         file=out/f"pivot-{j}.npz"
         np.savez_compressed(file,x=x,rows=rows,K=K)
         log("PIVOT_END",stage=j,work=control.audit(x),check=test.audit(x),shared=x[:test.N.ns].tolist(),
