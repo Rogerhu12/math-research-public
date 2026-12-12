@@ -73,3 +73,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.888.** [The complementary derivative orbit and the transfer from the first angular length to a fixed disk](results/R57-888.md). 角位置 j、p+2−j 的通常剩余维数相差一，逆角位置维数一且定位非零。第一角位置长度 e₁≥4 强制固定圆盘 p+2 项消失，≥6 再强制 2p+3 次同余。
 
 - **R57.889.** [All odd cyclic layers of the full Gaussian tower and recovery of the usual residual Selmer dimensions](results/R57-889.md). 所有奇层的本原扭曲都有恰好 s_p 个非单位因子。一条极限直线恢复全部奇层的通常局部条件。若 R886 的 t<p，至少 p+1−t 个方向的所有提升从奇数第三层起，本原长度恒为 t，整层剩余维数等于显式短块长度加 t。
+
+- **R57.890.** [A linear-degree extraction for the mixed wild moments and a congruence at the moving Hecke index $p^2+p-2$](results/R57-890.md). 把 K/(−p) 的读数化成 2H/p² 加一个有限域中的 p 次幂。混合二、三次项只需 4p+O(1) 阶展开和极部总次数至多 p+O(1) 的插值，未知的换参数常数完全消去。
