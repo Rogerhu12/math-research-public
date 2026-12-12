@@ -56,6 +56,9 @@ def support_prices(field, reference, area_weight, mesh, options, previous):
                 1/Kmax,-1/Kmin,float(dot(Y,N).min()),
                 float((Yu[2]/(1-mesh.v[:,None])).min()),float(np.abs(mixed1-mixed2).max()),volume]
 
+    if options.get('mirror_goals'):
+        from r940_fit_three_mirror_lengths_area_and_integrated_mean_curvature_on_each_physical_sphere import price
+        return price(X,Xu,Xv,N,Nu,Nv,A,M,H,weight,measure,options,previous)
     if options.get('free_axis_modes'):
         return axis_modes(X,Xu,Xv,N,Nu,Nv,nz,e,A,M,H,weight,measure,options,previous)
     results = []
