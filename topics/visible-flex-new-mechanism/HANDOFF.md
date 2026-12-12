@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3313daf9fbef51dfdd26afda0b731560b236b814。
+最近已读公开根与本题 README 的提交：3e6537d5f37d00e7ebda224decd11df0e06c3cbb。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [同一十三阶腰带](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#radial-extension-through-twenty-nine-clocks-of-the-scaled-physical-family) 29钟同一带靶，宽3/16五阶7.47→十三阶.278 ppm、焦.98143。要接外帽。
 
-[整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
+[一矩自由正帽](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) 选h反积，解一个矩得闭腰；径向a可逐模定真腰。极二喷自动，Gauss只余多项式Xl−ah²+a″。运行时重置后恢复续算。
 
 [增十五结保两端基](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#adding-fifteen-knots-without-changing-either-boundary-basis) 独谱.00193263，首段v=.001236焦1.04323。
 

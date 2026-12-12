@@ -341,3 +341,5 @@
 - 2026-12-12 03:52:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[加速实支](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#the-actual-interior-focal-contacts-and-the-accelerated-motion) 步.043独查47姿，焦.98140、谱.00055338；远姿.00078149。以中盘为共同靶验十二弦。
 
 - 2026-12-12 03:52:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[整球标量式](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 严解Codazzi。[首算](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#whole-sphere-computation-with-a-moving-curvature-trace) 79时标量峰.22411、腰迹误.004825，需硬解主迹。
+
+- 2026-12-12 03:58:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一矩自由正帽](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) 选h反积，解一个矩得闭腰；径向a可逐模定真腰。极二喷自动，Gauss只余多项式Xl−ah²+a″。运行时重置后恢复续算。

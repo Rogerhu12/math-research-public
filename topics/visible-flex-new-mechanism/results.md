@@ -358,3 +358,5 @@
 - R940 已证明 [精确实带与可动正帽](results/R940-two-moments-join-the-exact-moving-belt-to-moving-positive-pole-disks-with-codazzi-exact-everywhere.md) 整时两矩投影对任意过渡a严接两端，Codazzi全球成立，仅余过渡区标量Gauss式及实位管检。
 
 - R940 已证明 [双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。
+
+- R940 已证明 [一矩自由正帽](results/R940-one-polynomial-moment-gives-a-closed-waist-and-an-automatic-polar-jet-without-a-fixed-cap.md) 选h反积，解一个矩得闭腰；径向a可逐模定真腰。极二喷自动，Gauss只余多项式Xl−ah²+a″。运行时重置后恢复续算。
