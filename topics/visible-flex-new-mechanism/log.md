@@ -391,3 +391,5 @@
 - 2026-12-12 00:07:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同腰曲率与极点行列式联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-free-common-curvature-function-and-five-physical-positions) 五姿独谱.002722→.001437，焦1.00429。续光滑罚和肩点。 更新实盘计算入口的父系和参数，续肩点和全时插值。
 
 - 2026-12-12 00:09:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意重数的流动极点刚性](results/R940-arbitrary-orders-of-separated-moving-rotation-poles-and-a-relative-frame-along-the-tangent-axis.md) 只升重数不行，须碰撞、掉阶、消失或跳出有理转场。继续直接物理插值。 任意固定时极点允许掉阶。直接物理盘继续独立加密。
+
+- 2026-12-12 00:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 证明与数值。[八步相对中心球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#the-full-tube-on-the-eight-step-relative-center-sphere)在自身D₀/10的60个最后时间窗全部通过，保双签与去标；六步后继自身全管≥.099D₀。[正负双片](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)沿同一Gauss盘局部变化，两号抵消面积二次项与全部总均曲率差，只需一个线性矩精确保面积与原凸包。另一物八步后97钟独谱.868463、几何仍待逐域证。
