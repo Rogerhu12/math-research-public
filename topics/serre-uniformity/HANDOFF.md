@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：850917406e1f2677d336b9f7aea7f78c9f7b2853。
+最近读过 README 的提交：d17e7b7e0e136a1ea3fb5292564765186c5874f4。
 
 ## 近期已证明
+
+- [**R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product**](results/R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product.md) 已证明。任意同一实际非主 Cartan 域 K 的全部异常层，增强乘积 P≪_ε D^{9/20+ε}。特别整 j 或全部极点双深时原层乘积 P₀≪D^{9/40+ε}。取任意可变曲线和不同素数的不同深度，无相对同余假设。由跨类对偶理想配对突破平方根界。
 
 - [**R2119-many-small-dual-ideals-sharing-one-enhanced-artin-value**](results/R2119-many-small-dual-ideals-sharing-one-enhanced-artin-value.md) 已证明。若同一变化实际域的增强乘积 P≥D^{2/5}，则至少 D^{1/2−o(1)} 个不同普通理想类各有范数 ≤D^{1+o(1)} 的整理想，其增强 Artin 读数与范数同余由同一小整数确定。保留分母，不要求其与 P 互素。用 Burgess 把实际分裂迹样本压到 D^{0.79} 以内。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system**](results/R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system.md) 已证明。若有真极点，匹配角特征平方阶大于二时，所有水平 p^{4n} 及符号型 4p^{4n} 的匹配新形式在实际角特征处的 Rankin 中心值同时为零。允许 p 处完全抵消和二处共同分歧。另证二处 Steinberg 的联合零秩判据。
 
-- [**R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient**](results/R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient.md) 已证明。在任意实际 Cartan 深度 n，原点一旦有真极点，每个 p 处匹配的野超尖点新形式在指定联合嵌入的实际角特征中都有非零 Mordell–Weil 分量。适用 p^{4n} 及 4p^{4n} 二挠符号型，不限判别式、极点素数和分母深度。靠有限型互异、最优商饱和与分点域无挠处理 q=2p^n+1 的边界。
-
 ## 当前缺口和工作文件
 
-要把同一读数的全体小理想按类差配对，控制生成元剩余数并代入连接理想二次曲线。
+实际判别式仍可无界。需将 D 的新下界同原曲线的上界相接，或用更高阶理想关联排除任大 D。类数一和积分点仍未统一解决。
 
-利用本原非平方范数差类和理想分解，突破原增强乘积的平方根判别式上界。
+研究连接理想的全体短范数和原对偶理想的额外局部限制，接着处理二处 Steinberg 的相对角族。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
