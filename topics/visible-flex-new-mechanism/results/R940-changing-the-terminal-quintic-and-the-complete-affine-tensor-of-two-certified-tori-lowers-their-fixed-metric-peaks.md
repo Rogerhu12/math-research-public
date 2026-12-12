@@ -112,7 +112,7 @@ The two intrinsic tests did not improve upon changing these initial cap coeffici
 
 ## Independently adjusting the two marked periods away from the largest metric error
 
-Let $F$ be a $C^2$ closed immersed torus, $g_F$ its induced metric, $g_*$ the fixed positive comparison tensor, and $H$ the Dirichlet matrix of two marked cohomology classes. Write $\alpha_i$ for their harmonic representatives. At a normal velocity $fN$, with $dN=-S\,dF$ and $b^\circ=b-\tfrac12(\operatorname{tr}_{g_F}b)g_F$, one has
+Let $F$ be a $C^2$ closed immersed torus, $g_F$ its induced metric, $g_*$ the fixed positive comparison tensor, and $H$ the Dirichlet matrix of a marked integral cohomology basis of intersection number one. Write $\alpha_i$ for their harmonic representatives. At a normal velocity $fN$, with $dN=-S\,dF$ and $b^\circ=b-\tfrac12(\operatorname{tr}_{g_F}b)g_F$, one has
 $$
  \dot H_{ij}=2\int f\,b^\circ(\alpha_i^\sharp,\alpha_j^\sharp)\,dA .
 $$
