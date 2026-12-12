@@ -1,9 +1,9 @@
 'use strict';
 const {certifyCurrentMetric,input}=require('./r940_change_the_initial_screw_pitch_and_the_physical_meridian_after_the_four_ball_failure.js');
 
-function verifyCurvaturePolynomial(base,cfg,loBand=0,hiBand=64,maxDepth=18){
+function verifyCurvaturePolynomial(base,cfg,loBand=0,hiBand=64,maxDepth=18,radiusNumerator=87,radiusDenominator=100){
  const {I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=base.g,{extrema,evaluate}=base.analytic,raw=k=>Q(cfg[k],1000);
- const rr=Q(87,100),maximum=Q(Math.max(Math.abs(cfg.h0),Math.abs(cfg.h1)),1000),T=sq(maximum);
+ const rr=Q(radiusNumerator,radiusDenominator),maximum=Q(Math.max(Math.abs(cfg.h0),Math.abs(cfg.h1)),1000),T=sq(maximum);
  const bin=[[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]];
  const prod=(a,b)=>a.map((_,i)=>Array.from({length:i+1},(_,j)=>scale(mul(a[j],b[i-j]),bin[i][j])).reduce(add,zero)),
     plus=(a,b)=>a.map((z,i)=>add(z,b[i])),minus=(a,b)=>a.map((z,i)=>sub(z,b[i])),factor=(a,t)=>a.map(z=>mul(z,t)),
