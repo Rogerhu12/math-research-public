@@ -89,7 +89,7 @@ const huGroove = (() => {
     const W=T.map((tv,i)=>add(neg(mul(mul(J,Jp),tv)),scale(mul(mul(mul(J,section.ratio),oldNx),N[i]),elbow)));
     const A=div(add(mul(W[0],W[0]),mul(W[1],W[1])),mul(J,J));
     const Y=[[section.x,section.c,-section.s*section.curvature[0]],[section.z,section.s,section.c*section.curvature[0]]];
-    return {J:J[0],at(s){
+    return {J:J[0],Jjet:J,W,Y,T,N,curvature:section.curvature[0],at(s){
       const z=scale(A,s*s),si=coefficients(z,1),co=coefficients(z,0),cc=coefficients(z,2);
       const pos=[scale(mul(J,si),s),...Y.map((v,i)=>add(v,scale(mul(cc,W[i]),s*s)))];
       const ds=[mul(J,co),...W.map(v=>scale(mul(si,v),s))];
@@ -124,7 +124,7 @@ const huGroove = (() => {
     }
     return {widths:widths.map((s,i)=>[s,...out[i]]),clock,ringError};
   }
-  return {makeArc,geometry,price,scan,period,bend,straight,elbow};
+  return {makeArc,geometry,price,scan,period,bend,straight,elbow,jet:{val,add,sub,mul,div,scale,coefficients}};
 })();
 function certifyHuGrooveCentralRates(){
   // Both beta distribution functions have exact denominator 1024^15.
@@ -143,6 +143,7 @@ function certifyHuGrooveCentralRates(){
   if(100n*lower<=48n*common*N)throw Error('the lower integral is at most .48');
   return {jointBendIntegralLower:.48,oldToTerminalCurvatureRatioUpper:1.115};
 }
+if (typeof module!=="undefined") module.exports=huGroove;
 if (typeof module!=="undefined"&&require.main===module) {
   const times=Array.from({length:21},(_,i)=>i/20);
   console.log(certifyHuGrooveCentralRates());
