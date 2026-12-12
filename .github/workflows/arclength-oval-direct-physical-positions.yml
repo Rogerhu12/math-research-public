@@ -37,13 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16597358741/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
           done
-          echo '4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50  parent.zip' | sha256sum -c -
+          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
-          echo '4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4  annulus/arrow-1.npz' | sha256sum -c -
-      - name: Solve the whole physical movie with one invariant central metric and nested spatial and temporal corrections
+          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
+          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
+      - name: Fit the doubled spatial field with the exact odd correction at every waist
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
