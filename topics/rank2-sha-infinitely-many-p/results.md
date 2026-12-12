@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2653（The exact usual primary growth from the second wild layer and elementary primitive norm kernels）**。充分大 $p\equiv1\bmod360$，自第二野层起实相邻范数核的整个通常主部总为 $(\mathbf Z/p)^{2\lambda_p}$，单槽对偶的旋转块恰为原剩余 Smith 全谱。上层通常群去可除后各长度补零至 $2\lambda_p-c$ 项再逐层加一，$c$ 是稳定 Selmer 余秩。第一原轨消失恰当最大块长至少 $p-1$，不消则增长从第一步起精确。[完整证明](results/R2653-the-exact-usual-primary-growth-from-the-second-wild-layer-and-elementary-primitive-norm-kernels.md)。
+
 - **R2652（Algebraic linear independence of all four one-sided CM height entries at the original point）**。两份正规化 Ribet 对数代数化 $2h_jz_i$。一个固定半阿贝尔点上的全体环面特征给每个大普通 $p$ 原单侧 CM 高度四项模代数常数、普通阿贝尔及乘法对数的代数线性独立。代数方向 $(x:y)$ 及非零代数向量 $v,w$ 的 $v^t(xC+yA)w$ 仅在 $x=0$ 且向量成比例时落入平凡空间。[完整证明](results/R2652-algebraic-linear-independence-of-all-four-one-sided-cm-height-entries-at-the-original-point.md)。
 
 - **R2651（Strictly positive rational spectral sums recover the valuation of the actual unshifted ordinary derivative at every precision）**。所有大普通 $p$，实际 Robert 中心比除以正谱差后逐层取和 $L_i\in\mathbf Z_{(p)}$，$v_p(L_i)\ge i-1$，$i\ge2$ 严格正。以最小正整数替换 R2669 的三次根权，得严格递增正有理 $P_{p,n}\equiv-H(0)\bmod p^n$，$v_pH(0)=2v_p U'_p(0)$。参考范数积一次幂可清分母，无权三次矩另给六倍赋值。[完整证明](results/R2651-strictly-positive-rational-spectral-sums-recover-the-valuation-of-the-actual-unshifted-ordinary-derivative-at-every-precision.md)。
