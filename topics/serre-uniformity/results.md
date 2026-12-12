@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths**](results/R2119-two-short-linear-forms-on-the-full-connecting-ideal-and-seven-sixteenths.md) 已证明。同时处理连接理想的两个坐标。借助两条短线性形式和三维不定二次型，证明同一非主实际域全部增强层乘积 P≪_ε D^{7/16+ε}，整 j 时 P₀≪_ε D^{7/32+ε}。仅排除少量能用小平方范数代表的差类，保留任意复合模数和公因子。
+
 - [**R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching**](results/R2119-the-two-relative-cubic-conductors-at-doubled-depth-including-bad-coefficient-matching.md) 已证明。实际二挠 S₃ 的二次域等于 Cartan 域且二处惰性时，精确给出三次相对方向在本位和二处的两个检验。每个相消方向均有 1≪(DZU_s)^ε h_K√D(p^{-n}+ZU_s/p^{2n+k})。两方向都相消、小判别式、所有极点双深时，D²U≥p^{(8n−2)(1−o(1))}，其中 U 是全部非立方正接触素数乘积。
 
 - [**R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product**](results/R2119-below-the-square-root-discriminant-for-the-entire-enhanced-product.md) 已证明。任意同一实际非主 Cartan 域 K 的全部异常层，增强乘积 P≪_ε D^{9/20+ε}。特别整 j 或全部极点双深时原层乘积 P₀≪D^{9/40+ε}。取任意可变曲线和不同素数的不同深度，无相对同余假设。由跨类对偶理想配对突破平方根界。
