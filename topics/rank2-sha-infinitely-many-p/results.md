@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2400（Minimum-discriminant CM fields attain the sharp universal splitting distance and the usual corank is its Hausdorff dimension doubled）**。最小判别式域共祖 $b$、深 $m$ 的分解型差异密度 $2p^{1-2b}(1-p^{-3(m-b)})/(p^3-1)$。同父值 $2/p^{2m}$ 达到同次数域的严格普适最小值。永久路径的分解差异超距空间的 Hausdorff 维数恰为原通常余秩的一半。[完整证明](results/R2400-minimum-discriminant-cm-fields-attain-the-sharp-universal-splitting-distance-and-the-usual-corank-is-its-hausdorff-dimension-doubled.md)。
+
 - **R2399（What the cyclic subfields see inside the composite of independent optimal tame extensions）**。全部非零线均最优的 $b$ 维合成域，原曲线离散 Selmer 相对长度恰为 $s(r^b-1)/(r-1)-bc$，循环子域像为 $\operatorname{span}(\ell\otimes U^{\perp D_\ell})$。$k=s/2$ 维有限域迹铅笔可达可见维数 $ks-c$（$s>c$）或零（$s=c$）。[完整证明](results/R2399-what-the-cyclic-subfields-see-inside-the-composite-of-independent-optimal-tame-extensions.md)。
 
 - **R2398（Sharp cubic inertia at five for small point fields on the actual Selmer coverings）**。覆盖点度 $d$ 的三类小点域均须 $v_5\mathrm{Disc}\ge2d/3-O(\sqrt{d\log d})$。在原底强制 $(1)(3)^{(d-1)/3}$ 并保持小高度、满 $S_d$，可达 $2(d-1)/3$，联合线性无交列表的惯性仍恰三阶。[完整证明](results/R2398-sharp-cubic-inertia-at-five-for-small-point-fields-on-the-actual-selmer-coverings.md)。
