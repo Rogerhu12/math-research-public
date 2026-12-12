@@ -359,3 +359,24 @@ The first numerical application of the single-root formula uses the physically c
 The sampled initial diameter is \(2.985791435718\), with marked margin \(0.0013108982141\) over \(0.3D_0\). The inherited two-sided radius test requires an original radius of \(0.300229357279\), above the established \(0.298721\). The smallest conservative transferred radius is \(0.297072746088\). This test leaves the new shape's normalized reach open. Guards \(10^{-5}\) and \(5\,10^{-5}\) also give positive widths and require slightly larger original radii. These figures use floating-point quadrature and the actual physical clock paths. They supply finite design parameters for the exact identity. Uniform enclosures of the input quantities and an independent radius test are still needed for the new path.
 
 The accepted source and configuration are tied to native run 48975658040, job 150636399640, artifact 16617208221, SHA-256 `3d41b3506f1d37e4a45b070b5003c64befb1c3b1ed7da9d0fcadb6c5827c9df7`.
+
+
+### How small a true two-moment residual suffices for the five-quantity correction
+
+On a three-mirror physical family whose actual periods are already fixed, write \(m=M_t-M_0\), \(\eta=A_t-A_0\), \(e=(1,0,0,0)\), \(v=B^{-1}a_0\) and \(b=B^{-1}e\). The exact scalar remaining after the four linear equations satisfies
+\[
+ J_t-J_0=\eta-2v_0m-b_0m^2,\qquad
+ u_t-u_0=(1-d_t)v-d_t m b,\qquad d_t=\sqrt{J_0/J_t}.
+\]
+These formulas require only continuous true integral values. For example, assume \(J_0>.31\),
+\[
+ |v|\le(.56,.37,.37,1.06),\quad |b|\le(.45,.36,.36,.36),\quad
+ |\eta|\le5\,10^{-7},\quad |m|\le10^{-5}
+\]
+componentwise and uniformly over the complete physical movie. Then \(|J_t-J_0|\le.000011700045\). Applying both signs to the positive square root gives \(|d_t-1|<.000018872\), and substitution in the displayed formula bounds the four absolute changes by
+\[
+ (.000015069,\ .000010584,\ .000010584,\ .000023605).
+\]
+Choose \(z_0=0\) and initial half widths \((.000011,.000011,.000025)\). The three widths stay strictly positive throughout. If the actual input has two-sided reach at least .298721, the new two-sided radius from parallel displacement, scale and positive insertions is strictly greater than .29870029. An independent initial expanded diameter at most 2.987 suffices for the new normalized reach requirement. If the initial and terminal placements exchange horizontal axes and have the same five inputs at the endpoints, the terminal signed horizontal chord gap is retained since the two initial horizontal widths agree. A further arbitrarily small constant insertion can, under strict physical margins, give a simultaneous unmarked witness as above while retaining all five common values.
+
+The 54-field constrained physical motion has small sampled area and integrated-curvature residuals. A complete application requires its own all-time reach, the stated integral bounds on the true surface, and any necessary preparatory cylindrical neighborhoods while preserving their strict slack. Those obligations do not transfer from its unchanged starting pose. The all-directions metric on the faces and the material registration across time-dependent widths are also separate from this five-quantity result.
