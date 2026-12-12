@@ -1,9 +1,10 @@
 {
+  "H": 2.24,
+  "K": 1.1,
   "C": 1.0477,
   "R": 0.29869,
-  "edge_count": 137,
   "frames": 7,
-  "audit": 13,
+  "audit": 11,
   "waist_data": {
     "A": [
       1.269946286792688,
@@ -46,97 +47,106 @@
   },
   "stages": [
     {
-      "degrees": [
-        24,
-        32
+      "size": [
+        13,
+        19,
+        15
       ],
+      "angular": 3,
       "split": 2,
       "loss": [
         [
-          641,
+          820,
           [
-            3100,
-            5,
-            61,
-            2,
-            4e-10,
-            0.012,
-            0.00004,
-            34
+            39,
+            0.28,
+            0.61,
+            4e-14,
+            2
           ]
         ],
         [
-          908,
+          1083,
           [
-            4200,
-            9,
-            73,
-            6,
-            1.5e-10,
-            0.05,
-            0.00011,
-            31
-          ]
-        ],
-        [
-          1366,
-          [
-            4400,
-            13,
-            89,
-            13,
-            1e-10,
-            0.14,
-            0.00031,
-            30
+            70,
+            1.41,
+            0.65,
+            1e-14,
+            5
           ]
         ]
       ]
     },
     {
-      "degrees": [
-        28,
-        36
+      "size": [
+        16,
+        24,
+        18
       ],
+      "angular": 6,
       "split": 3,
       "loss": [
         [
-          1405,
+          936,
           [
-            3500,
-            10,
-            93,
-            8,
-            1.5e-10,
-            0.25,
-            0.0005,
-            29.5
+            54,
+            0.8,
+            0.57,
+            1e-14,
+            3
           ]
         ],
         [
-          1995,
+          1459,
           [
-            4000,
-            16,
-            97,
-            21,
-            4e-11,
-            0.87,
-            0.0007,
-            29.5
+            86,
+            5.6,
+            0.64,
+            8e-15,
+            8
+          ]
+        ]
+      ]
+    },
+    {
+      "size": [
+        20,
+        28,
+        21
+      ],
+      "angular": 8,
+      "split": 3,
+      "loss": [
+        [
+          1234,
+          [
+            71,
+            0.85,
+            0.5,
+            4e-15,
+            5
+          ]
+        ],
+        [
+          1708,
+          [
+            93,
+            7.6,
+            0.6,
+            1e-15,
+            9
           ]
         ]
       ]
     }
   ],
-  "purpose": "Use both moving meridians as actual plane curves in the hard equatorial inversion. Include simultaneous pole, rolling ball, height and cylinder tests and steer to a smaller area.",
+  "purpose": "Allow longitude dependence of the metric, solve the turn moments through the mixed-entry cutoff including the period, then compute the higher residual in the actual waist and actual marked chord.",
   "sources": [
     {
-      "id": 16597115478,
-      "input": "annulus/scalar-2.npz",
-      "sha": "793f9303fdd3a5a2083aac1920f114e16a2630fd3be4ac0104403a3f55d0b749",
-      "zip": "e8c57b1adf582037241981b9de5366385310af6c6bf79d83d39959d6cd2c8af1"
+      "id": 16596879967,
+      "input": "annulus/moment-2.npz",
+      "sha": "fc5aa8bd742f4378590c92588946a02967b40dfe060b66808174d2c614f473fb",
+      "zip": "c3dd3ebb58755a62cbc29fc95878b2aa29ae23ca4dbf7a11604941e2f80b8ece"
     }
-  ],
-  "initial": 1.4926
+  ]
 }
