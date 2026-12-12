@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f5ef92ebffa1ddee7ebf37eb039e896d09b53530
+Latest README comparison: 0361f8554cd1f5fb6b77b7e01a0548b261f6b296
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -35,3 +35,5 @@ Latest README comparison: f5ef92ebffa1ddee7ebf37eb039e896d09b53530
 [R2811](results/R2811-finite-distance-constraints-for-thick-fixed-metric-refinement.md) 给出固定度量下达到任意小误差的全局连通分量判据。R2151 整条路径统一满足所有内距至少 $.00375$ 的弦约束。
 
 [R2870](results/R2870-sparse-chord-constraints.md) R2811 全对判据可化为每层 $O(N)$ 个二次不等式，短弦只检验一个收缩尺度。原整球运动对 $3\le k\le265$ 所有这样的系统同时过关。
+
+[R2629](results/R2629-waist-spacing-required-to-interpolate-the-thirteen-verified-spheres.md) R2698 的 14 张已验实物任意刚移后做凸插值，完整运动必超 100 ppm。到 $10^{-11}$ 至少要三万余张，继续改运动基底上的位置增量。
