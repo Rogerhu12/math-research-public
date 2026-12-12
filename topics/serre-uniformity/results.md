@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-first-cartan-exit-and-the-two-divided-classes-of-the-actual-pole-ideal**](results/R2119-first-cartan-exit-and-the-two-divided-classes-of-the-actual-pole-ideal.md) 已证明。横坐标差比值在 t²、t^{2p} 两权上模 p 非零当且仅当实际正规化子深度恰一，含任意极点、全部 p 处局部类型。深度至少二时，同一极点理想的重数还能同时除以 p 后在两权消失。整点情形相应最高阶指数至少被 p² 整除。
+
 - [**R2119-one-ideal-in-the-whole-torsion-coordinate-field-and-three-integral-annihilators**](results/R2119-one-ideal-in-the-whole-torsion-coordinate-field-and-three-integral-annihilators.md) 已证明。在整个横坐标域内，以 Tate 线性泛函定向全部真极点。用实际重数形成的同一个理想在 t²、t^{p+1}、t^{2p} 三个整 p 进类群分量同时为零。每个子域上的共轭理想比生成群阶又有只依赖 p、次数的统一整除式。
 
 - [**R2119-all-exact-order-class-numbers-on-the-actual-torsion-coordinate-field**](results/R2119-all-exact-order-class-numbers-on-the-actual-torsion-coordinate-field.md) 已证明。整点在整个 p 挠横坐标域上，所有非平凡旋转角的实对数同时具有 pH 量级，各精确阶都有整指数公式。h_K>1 且 H≤p^{2+o(1)} 时，每个在 p 分歧的精确阶类数因子几何均值至少 p^{2/3+δ}，相对类数至少 p^{(2/3+δ/2)(p²−1)/2}。

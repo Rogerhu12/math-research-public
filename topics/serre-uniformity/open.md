@@ -1,68 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-one-ideal-in-the-whole-torsion-coordinate-field-and-three-integral-annihilators**](results/R2119-one-ideal-in-the-whole-torsion-coordinate-field-and-three-integral-annihilators.md) 已证明。在整个横坐标域内，以 Tate 线性泛函定向全部真极点。用实际重数形成的同一个理想在 t²、t^{p+1}、t^{2p} 三个整 p 进类群分量同时为零。每个子域上的共轭理想比生成群阶又有只依赖 p、次数的统一整除式。
+[**R2119-first-cartan-exit-and-the-two-divided-classes-of-the-actual-pole-ideal**](results/R2119-first-cartan-exit-and-the-two-divided-classes-of-the-actual-pole-ideal.md) 已证明。横坐标差比值在 t²、t^{2p} 两权上模 p 非零当且仅当实际正规化子深度恰一，含任意极点、全部 p 处局部类型。深度至少二时，同一极点理想的重数还能同时除以 p 后在两权消失。整点情形相应最高阶指数至少被 p² 整除。
 
-真实乘法标记必须在三个方向同时主化，尚需确定相应主元的局部 Kummer 值以及非极点处限制。 把三个权的整消去子与实际 Miller 退出类相配，分析单位根式在 p 处和极点处的相容性。
-
-[**R2119-all-exact-order-class-numbers-on-the-actual-torsion-coordinate-field**](results/R2119-all-exact-order-class-numbers-on-the-actual-torsion-coordinate-field.md) 已证明。整点在整个 p 挠横坐标域上，所有非平凡旋转角的实对数同时具有 pH 量级，各精确阶都有整指数公式。h_K>1 且 H≤p^{2+o(1)} 时，每个在 p 分歧的精确阶类数因子几何均值至少 p^{2/3+δ}，相对类数至少 p^{(2/3+δ/2)(p²−1)/2}。
-
-这个增长与一般类数上界仍相容。尤其判别式增长远快于高度时，只能得类数的对数接近判别式对数的一半。需加强原单位指数或约束相应类群。 把全旋转角的格指数与 p 局部饱和条件、非整点极点的对应除子比较，寻找同一标记的额外整性。
-
-[**R2119-a-common-tate-normalization-and-simultaneous-ray-orders-on-the-odd-side**](results/R2119-a-common-tate-normalization-and-simultaneous-ray-orders-on-the-odd-side.md) 已证明。在实际 K(μ_p) 最大实子域的奇角各层，统一配对根和 Tate 根可精确消掉坐标差的首单位。所有余下共轭方向的射线类群直积中，极点理想比共同生成群的阶仍整除同一个 Δ_m，不按模数数目重复支付。
-
-这仍是必要条件。要从有限同余推进到排除，需把主元的实大小与全部极点的高精度及同一标记联立。 用 Fourier 逆算子孤立单个方向的主除子，比较恢复的单位与阿基米德误差及各地 Tate 项。
-
-[**R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders**](results/R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders.md) 已证明。非整点在 K(μ_p) 的最大实子域内，可对每个极点统一选一处上方素理想。保留实际重数 −v_q(j)/p 后，其乘积在 ω ε_K 整 p 进类群分量严格为零。所有奇角子域上相反理想的共轭生成群阶同时整除只由 p 与子域次数决定的显式整数。
-
-这把非整点的真实重数接入全局类群，仍允许一切投影均主化。需要保留这些主元在本身素点的完整同余与实对数。 把奇角除子算子与同一点的实对数矩阵联立，研究不依赖极点位置的精确射线条件。
-
-[**R2119-all-odd-angular-regulators-and-their-exact-order-class-number-factors**](results/R2119-all-odd-angular-regulators-and-their-exact-order-class-number-factors.md) 已证明。整点实际坐标差构成的单位格在每个奇旋转角都满秩，首野权上 p 饱和。所有精确阶角的相对类数因子几何均值同时 ≫ε (pD)^{1/2−ε}/(pH)。类数大于一且 H≤p^{2+o(1)} 时每项均 ≥p^{1/6+δ}，全域相对类数至少 p^{(1/12+δ/3)p}。
-
-这是对实际整点的统一必要条件。相对类数理论上可以很大，仍需证明椭圆单位格不能同时有这些指数，或导出更小的高度上界。 比较实际角单位格与圆单位格的共同指数、同余和不可见方向，处理高度未达近二次的剩余类以及非整点。
-
-[**R2119-the-exact-count-over-fixed-inertias-and-the-affine-correction-at-depth-one**](results/R2119-the-exact-count-over-fixed-inertias-and-the-affine-correction-at-depth-one.md) 已证明。任意层固定可行极点惯性后，允许首位为零的精确歧义数为指定类群核的阶乘 1 或 p。首层另给出含全部不可见首位的精确公式，区分普通虚单位能否单独校正 p 处规范。
-
-求出了底层普通单位局部为零时须由极点提供的仿射条件。没有统一排除所有满足这些条件的原曲线。 分析真实整点的范数轨坐标差及各奇角的调节子，比较其格指数与实际判别式增长。
-
-[**R2119-the-ramified-module-and-the-odd-row-in-its-reflection-presentation**](results/R2119-the-ramified-module-and-the-odd-row-in-its-reflection-presentation.md) 已证明。温和 ω 分量的 p 分歧阿贝尔群，其 p^j 挠元与扣除 p 素点的类群商精确对偶。关系阵只需在原方阵上增加一行反射奇系数。反圆分阶大于圆分阶时，第 k 个行列式理想的赋值至少 2k−1。
-
-特化后的挠元不必来自原挠元；还需使同一实际曲线产生的单位格与这些特殊化条件发生冲突。 完成首层带极点条件的计数，检验实际 Miller 单位的相对调节子与类数大小。
-
-[**R2119-a-closed-count-for-all-final-wild-layers-over-any-intermediate-field**](results/R2119-a-closed-count-for-all-final-wild-layers-over-any-intermediate-field.md) 已证明。仅固定前 h−1 层、h≥2 时，无需普通单位基点或类群假设。满支撑关系可先消掉整个圆分加权和，再取类群商。通过全部首项检验的域数等于三个显式指数因子乘一个有限域仿射空间比例，含理想类在中间域主化的情形。
-
-这给出最后 h 层的必要条件数目。首层的本地原始性可能全靠极点，须单独计算；全局问题还缺少对曲线自身单位的控制。 研究 p 分歧阿贝尔群中的反射挠元与原单位的调节子，固定实际而非抽象标记。
-
-[**R2119-one-actual-tate-period-realizes-all-the-interpolated-local-characters**](results/R2119-one-actual-tate-period-realizes-all-the-interpolated-local-characters.md) 已证明。用同一个有理 J=1728−d(A/q^P)² 的真正 Tate 参数，在唯一极点同时实现所有指定 p 的局部匹配，含模 p² 对角的非分歧值及二挠符号域。仍可用另一处良约化让全部大于 37 的剩余像满射。
-
-首位根式和真正 Tate 参数在极点处的同时匹配也不足以保证全局表示。还未迫使实际的全局 Miller 值与这些拟议根式一致。 结合类群的强首项关系和全局单位评价，寻找只有同一实际曲线才能产生的约束。
-
-[**R2119-reflection-parity-and-even-elementary-divisors-in-the-mixed-class-module**](results/R2119-reflection-parity-and-even-elementary-divisors-in-the-mixed-class-module.md) 已证明。混合类群的最小关系阵可取反射不变系数。纯反圆分特化的每一个初等因子赋值皆偶；混合时直到显式阈值前亦然。相应类数下界从 r(1+(p+1)(p^{h−1}−1)/(p−1)) 加强到 r(1+(p+2)(p^{h−1}−1)/(p−1))。
-
-反射类群非零时有更强的增长和奇偶限制。零分量时必须通过实际椭圆曲线标记、单位或极点的本地方程施加限制。 检验单浅极点插值能否同时符合本身的完整 Tate 参数和模 p² 斜对角投影。
-
-[**R2119-one-shallow-prime-interpolates-all-projected-divisors-and-finite-local-data**](results/R2119-one-shallow-prime-interpolates-all-projected-divisors-and-finite-local-data.md) 已证明。任意有限组同一 K 的惰性 p，给定所有有限处相容单位及本地规范，可由同一个浅极点同时实现全部首层根式、指定射线余数及投影除子。分裂、惰性任选，还能在各有限分点层及阿贝尔域指定恒等或复共轭。无类数假设。
-
-对预先选定的有限素数做 Frobenius 插值，仍能让一个新的分母素数通过。要排除原点，需控制真正极点自身或把检验素数与原曲线联动。 把注意力移到真极点在本身的根式单位与 Tate 比值，另分析强制类群增长的反射奇偶。
-
-[**R2119-one-ordinary-character-and-the-exact-pole-directions-with-hidden-inertia-kernel**](results/R2119-one-ordinary-character-and-the-exact-pole-directions-with-hidden-inertia-kernel.md) 已证明。h≥2 且满足两个加权主化条件时，所有实际源（允许浅极点）共用一个无极点的规范化角色。完整角色恰由逐极点方向修正；固定惯性后，余下的歧义由圆分层指定理想类的关系核精确给出。
-
-h=1 扣除极点方向后可能失去本位原始性，仍需独立处理。已知完整方向不保证所有的良约化迹和极点单位同时实现。 研究首层拆分的精确失效条件，并在不可拆分的情形比较实际极点根式的局部限制。
-
-[**R2119-all-leading-divisor-tests-when-the-actual-class-number-is-prime-to-p**](results/R2119-all-leading-divisor-tests-when-the-actual-class-number-is-prime-to-p.md) 已证明。若 p 不除 h_K 且极点满足必要分裂，给定深度下通过全部首项赋值检验的域数恰为 ∏φ(p^{max(0,2h−s_q)})。每个相应惯性选择都能通过；整点情形整个两生成元单位呈示也在抽象域上自动成立。
-
-这明确了类群条件单独的边界。还需用实际 Miller 值、Frobenius 整迹、同一 Tate 单位或非 Cartan 方向排除抽象候选。 把每个候选的 Frobenius 写成独立于原点的线性检验，核对同一组局部极点系数能否实现所有良约化迹。
-
-[**R2119-the-final-wild-layers-with-arbitrary-poles-and-an-exact-finite-count**](results/R2119-the-final-wild-layers-with-arbitrary-poles-and-an-exact-finite-count.md) 已证明。真极点在中间反圆分域全分裂。全深度 Miller 赋值给出模 p^h 的全支撑类群关系。固定前 h 层后，最后 h−1 层通过全部赋值条件的域数由射线类群和普通类群的有限线性问题精确给出，包含导子看不见的极点，且不重复计数。
-
-此处计算的是满足必要条件的域。即使类群关系自动成立，仍须令原曲线在同一个域上实现这些 Tate 系数、良约化素数的迹及整数单位值。 在 p 不除 h_K 时求出所有通过条件的精确数，比较指定 Frobenius 与原曲线的附加关系。
-
-[**R2119-integral-reflection-and-two-specializations-of-the-same-minus-class-module**](results/R2119-integral-reflection-and-two-specializations-of-the-same-minus-class-module.md) 已证明。纯圆分子塔上，反射类群与负类群有任意 j≤h 的模 p^j 完美配对。对同一个负类群令 γ=1 和 γ=1+p，分别恢复底层实际类群与反射类群的相应截断。混合塔上的偏差全落在反圆分增广理想内。
-
-两种特化的 p 秩相同，但更高阶可分开。混合塔上须扣除唯一 p 素点；不能直接假定其在所有层都是主理想。 检查 p 不整除 h_K 时整个单位与类群条件能否自动实现，确定还需哪些真正依赖原曲线的输入。
-
-[**R2119-the-global-to-local-unit-quotient-is-free-on-the-entire-mixed-tower**](results/R2119-the-global-to-local-unit-quotient-is-free-on-the-entire-mixed-tower.md) 已证明。在圆分与反圆分合成的整个中间塔，普通单位的温和 ω 分量向唯一 p 位局部单位分裂单射，商是秩一自由群环，反射只反转反圆分方向。故全部中间域上都没有该分量的非零本地平凡单位根式。
-
-全局单位不能地产生本地平凡的 ω 类，但真极点单位和扭转的非平凡旋转权仍可能产生。需要确定普通类群在此余商的像。 由局部余商及圆分负类群求整反射配对，同时比较原退出类与各权局部化。
+深度一时两权必须都本原，却不迫使它们在 p 处非零。还需限制这些本地平凡的单位或虚单位方向。 用超奇异形式群求其余各权的精确本地读数，结合首退出与类群的反射条件。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -193,3 +133,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-simultaneous-inert-kummer-detection-beyond-the-full-lower-to-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-global-to-local-unit-quotient-is-free-on-the-entire-mixe-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-first-cartan-exit-and-the-two-divided-classes-of-the-actual--20261212.md)。
