@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2234（The sharp factorial scale of a full Amice set by the addition kernel）**。由 $D(z+w)$ 的双向整坐标变换和惯性曲率，任何非零扰动的导数大小必在无穷多阶达到所保留普通素数的阶乘部分乘固定指数。绝对密度 $\Delta$ 给锐阶 $1/(1-\Delta)$，加权遗漏和有限时排除二阶最小型。放宽惯性至原曲率时，上界与下界仅差指数因子且可保留全部普通处原迹及二重零。[完整证明](results/R2234-the-sharp-factorial-scale-of-a-full-amice-set-by-the-addition-kernel.md)。
+
 - **R2233（One actual tame Heegner orbit for all original marks, and conductor-independent complete trace operators）**。在判别式 $-71,-239$ 的辅助域，一条实际完整 Heegner 迹的整共轭轨道模 $p^b$ 已表示全部原标记。可使删除每个整驯坐标的迹算子恰为 $-2$。野迹给乘子谱代价下界，主化两条独立原类所需驯次数指数至少 $b-e_p$。[完整证明](results/R2233-one-actual-tame-heegner-orbit-for-all-original-marks-and-conductor-independent-complete-trace-operators.md)。
 
 - **R2232（One fixed point removes the old line from the ordinary class-group quotient at every split study prime）**。固定 $P=(-6,3)$，于每个大分裂处构造范数相容的真理想，其在 $X/ZX$ 中的像与选择无关。各层商 $Q_m=B_m/\langle w_m(P)\rangle$ 的阶介于 $|\Sha[p^m]|$ 与其 $p^{s_p+h_p}$ 倍，旧点指标及非零反圆分高度均为单位时对偶自然同构。[完整证明](results/R2232-one-fixed-point-removes-the-old-line-from-the-ordinary-class-group-quotient-at-every-split-study-prime.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：669aa56727e0bdfde61550b554ebabffa19d3c4a
+最近读过的提交：06e1d8a748a4674fba01771af51a5f2b1558f63c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2230：A height bound for marked Kummer subgroups and the cost of generation by abelian CM points
-
-在 $K^{\rm ab}$ 的任意秩 $k$ 点格 $L$，Kummer 标记子群满足 $|A|\le(\gamma_k/c_p)^{k/2}\sqrt{\det L}$，与厚度无关。独立混合阶原类给去迹 regulator 下界。用 Pazuki 同源高度界限制低成本 CM 点可生成的原标记数。[完整证明](results/R2230-a-height-bound-for-marked-kummer-subgroups-and-the-cost-of-generation-by-abelian-cm-points.md)。
-
 ### R2231：Full ordinary measures with the original Euler trace at the critical split density
 
 构造非 theta 的整数射流，在相对密度一的普通处由完整有界整加性测度给出，满足原 $C$ 的精确连通迹，各六整除温和分支 $\mu=0$，平凡分支恰二重零。保留 19 的实际单位测度、两型曲率及全体射线指标。扰动满足 $\log M_G(R)=o(R^2)$。[完整证明](results/R2231-full-ordinary-measures-with-the-original-euler-trace-at-the-critical-split-density.md)。
@@ -45,3 +41,7 @@
 ### R2233：One actual tame Heegner orbit for all original marks, and conductor-independent complete trace operators
 
 在判别式 $-71,-239$ 的辅助域，一条实际完整 Heegner 迹的整共轭轨道模 $p^b$ 已表示全部原标记。可使删除每个整驯坐标的迹算子恰为 $-2$。野迹给乘子谱代价下界，主化两条独立原类所需驯次数指数至少 $b-e_p$。[完整证明](results/R2233-one-actual-tame-heegner-orbit-for-all-original-marks-and-conductor-independent-complete-trace-operators.md)。
+
+### R2234：The sharp factorial scale of a full Amice set by the addition kernel
+
+由 $D(z+w)$ 的双向整坐标变换和惯性曲率，任何非零扰动的导数大小必在无穷多阶达到所保留普通素数的阶乘部分乘固定指数。绝对密度 $\Delta$ 给锐阶 $1/(1-\Delta)$，加权遗漏和有限时排除二阶最小型。放宽惯性至原曲率时，上界与下界仅差指数因子且可保留全部普通处原迹及二重零。[完整证明](results/R2234-the-sharp-factorial-scale-of-a-full-amice-set-by-the-addition-kernel.md)。
