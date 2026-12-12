@@ -19,3 +19,5 @@
 - [R2826](results/R2826-the-full-curvature-of-the-first-rational-peak-and-its-polynomial-homotopy.md) 第 8 段 [1/3,5/12] 的十六次与有理运动之间整条同伦已证全时 reach 大于 .3307，含两极。
 
 - [R2830](results/R2830-transfer-of-the-actual-tube-through-a-change-of-initial-position.md) R2698 新初面已通过整球曲率。与 R2818 的接合经二喷控制后，首段 [0,7/512] 全程同时达到厚度和 .184 ppm。
+
+- [R2625](results/R2625-a-three-axis-change-of-the-b-position-lowers-the-measured-shoulder-peak-at-31-over-48.md) 原 B 在 31/48 的三个坐标轴分别缩放后，两套整面持出网的峰值都降至 .252 ppb 以下，但均方根上升。
