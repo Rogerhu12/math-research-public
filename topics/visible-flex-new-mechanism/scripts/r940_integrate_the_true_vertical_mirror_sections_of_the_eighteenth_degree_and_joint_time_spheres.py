@@ -95,6 +95,9 @@ def run(options, root, out):
         if failures:
             raise RuntimeError(f'sphere diagnostics requiring recovery: {failures}')
         return
+    if joint.get('joint_area_energy'):
+        import r940_integrate_all_time_gram_energies_on_the_108_joint_cubic_sphere_spans as energy
+        return energy.run(options,root,out)
     if joint.get('area_control_nodes'):
         import copy
         schedule=joint['area_control_nodes']
