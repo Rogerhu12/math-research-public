@@ -66,13 +66,13 @@ acceptance thresholds.
 For each query, the first positive zero of the linearized margin is
 `min(-beta_squared / Bz)` over angles with `Bz < 0`:
 
-|Interval|Original angle index|Base beta squared at that angle|Bz|First linear exit alpha|
-|---|---:|---:|---:|---:|
-|473|22|0.15118983360267868|-17.313245852102384|0.008732610562699274|
-|475|0|0.6586720634968625|-28.372586396131837|0.02321508706681257|
-|477|0|0.6006901992479723|-34.32953602387089|0.017497766320823126|
-|479|0|0.6124343859212082|-25.588414278565807|0.023934049967067137|
-|480|2037|0.029958340828950325|-12.617821258570533|0.002374287938862774|
+Interval|Original angle index|Base beta squared at that angle|Bz|First linear exit alpha
+-|-:|-:|-:|-:
+473|22|0.15118983360267868|-17.313245852102384|0.008732610562699274
+475|0|0.6586720634968625|-28.372586396131837|0.02321508706681257
+477|0|0.6006901992479723|-34.32953602387089|0.017497766320823126
+479|0|0.6124343859212082|-25.588414278565807|0.023934049967067137
+480|2037|0.029958340828950325|-12.617821258570533|0.002374287938862774
 
 The interval-480 first exit lies strictly between the original accepted
 `2^-9 = 0.001953125` and rejected `2^-8 = 0.00390625`.
@@ -102,11 +102,11 @@ At alpha `2^-6`, intervals 475, 477 and 479 are linearly positive at **all**
 The following values compare the linear and actual expressions at the
 same actual minimizing angle, not two separately chosen minima:
 
-|Interval|Actual minimum index|Linear beta squared there|Actual beta squared|Nonlinear remainder|
-|---|---:|---:|---:|---:|
-|475|0|0.21535040105730252|-0.10761484701916246|-0.322965248076465|
-|477|1013|0.10916480069428447|-0.10410061929359093|-0.2132654199878754|
-|479|0|0.2126154128186175|-0.022616961872942376|-0.2352323746915599|
+Interval|Actual minimum index|Linear beta squared there|Actual beta squared|Nonlinear remainder
+-|-:|-:|-:|-:
+475|0|0.21535040105730252|-0.10761484701916246|-0.322965248076465
+477|1013|0.10916480069428447|-0.10410061929359093|-0.2132654199878754
+479|0|0.2126154128186175|-0.022616961872942376|-0.2352323746915599
 
 Interval 480 at this step has 28 actually negative angles, including four
 that remain linearly nonnegative. Consequently, a full-angle linear
@@ -140,15 +140,15 @@ All angles, all ten original trial margins, all first-order derivatives
 and all pointwise nonlinear remainders are in the five compressed query
 files. The principal file identities are:
 
-| File under `full-angle-domain-direction/` | SHA256 |
-|---|---|
-| `summary.json` | `5abd72edf5131fc15664bb8f7a94f9c07b8a6859f2cffdd9c37cae06ff413f7d` |
-| `intent.json` | `780bd0788558312c97640b06f824ea3b52248749f5554b40ec2bbe5d68b82f61` |
-| `interval-473-all-original-angles.json.gz` | `4b59f665c153418b880e27f6f3de8df7704876e835cbde17f1721bbb7e06f9f3` |
-| `interval-475-all-original-angles.json.gz` | `dbce0ae8b5ccfd77182e57da826e61b19e1fdbbd82c816a771020c572812b81e` |
-| `interval-477-all-original-angles.json.gz` | `63c532404ce1dd056b550791696375ea5411db3090405ad18372e5e3e4ad5c70` |
-| `interval-479-all-original-angles.json.gz` | `c27de4a6ce5ea8f4e02a05e62dd924ef5d9e85b6ec8b4b60f366f67175be0567` |
-| `interval-480-all-original-angles.json.gz` | `0405a358d7f13ce98d684cdec48cab3d0096b352f6bcd5485fecd18dced21662` |
+File under `full-angle-domain-direction/`|SHA256
+-|-
+`summary.json`|`5abd72edf5131fc15664bb8f7a94f9c07b8a6859f2cffdd9c37cae06ff413f7d`
+`intent.json`|`780bd0788558312c97640b06f824ea3b52248749f5554b40ec2bbe5d68b82f61`
+`interval-473-all-original-angles.json.gz`|`4b59f665c153418b880e27f6f3de8df7704876e835cbde17f1721bbb7e06f9f3`
+`interval-475-all-original-angles.json.gz`|`dbce0ae8b5ccfd77182e57da826e61b19e1fdbbd82c816a771020c572812b81e`
+`interval-477-all-original-angles.json.gz`|`63c532404ce1dd056b550791696375ea5411db3090405ad18372e5e3e4ad5c70`
+`interval-479-all-original-angles.json.gz`|`c27de4a6ce5ea8f4e02a05e62dd924ef5d9e85b6ec8b4b60f366f67175be0567`
+`interval-480-all-original-angles.json.gz`|`0405a358d7f13ce98d684cdec48cab3d0096b352f6bcd5485fecd18dced21662`
 
 The evidence supports using all `5 * 2048` selected angular inequalities
 for the next direction rather than protecting another single angle.

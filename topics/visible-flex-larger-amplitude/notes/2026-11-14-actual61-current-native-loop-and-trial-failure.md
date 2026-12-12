@@ -22,12 +22,12 @@
 
 下表全部数值来自原 `native_trace.jsonl`、`native_trials.jsonl` 及桥的原摘要，不是本地重新算范数。迭代编号从 0 起。
 
-|原 iteration|当前 fresh with-J 的原范数|原 no-J 试步结局|接受步长|接受时原 no-J 范数|
-|---|---:|---|---:|---:|
-|0|0.00018359565445185818|第 0 个试步接受|1|0.00016781299431962708|
-|1|0.00016781299431962708|第 0 个试步接受|1|0.00008541616009257574|
-|2|0.00010439752900203701|前 4 个拒绝，第 4 个接受|0.0625|0.000103579366549043|
-|3|0.00007952539043101878|原十个全部拒绝|无|无|
+原 iteration|当前 fresh with-J 的原范数|原 no-J 试步结局|接受步长|接受时原 no-J 范数
+-|-:|-|-:|-:
+0|0.00018359565445185818|第 0 个试步接受|1|0.00016781299431962708
+1|0.00016781299431962708|第 0 个试步接受|1|0.00008541616009257574
+2|0.00010439752900203701|前 4 个拒绝，第 4 个接受|0.0625|0.000103579366549043
+3|0.00007952539043101878|原十个全部拒绝|无|无
 
 特别是 actual59 的原 no-J 接受范数 `0.0001289424025918576`，与本次对同一 raw 状态第一次 fresh with-J 返回的 `0.00018359565445185818` 不相同。本轮也出现同样现象：iteration 1 接受的 no-J 范数，与下一轮 fresh with-J 范数不同；iteration 2 接受的 no-J 范数，与最后一轮 fresh with-J 范数也不同。
 
@@ -37,29 +37,29 @@
 
 原 iteration 3 的 baseNorm 恒为 `0.00007952539043101878`。以下十行均实际调用原 no-J evaluate 并返回完整 trialNorm，然后由原严格下降条件拒绝。
 
-|trial|原步长|实际 trialNorm|原分类|
-|---|---:|---:|---|
-|0|1|0.00014334206176455237|residual-not-decreasing|
-|1|0.5|0.00024610326586060134|residual-not-decreasing|
-|2|0.25|0.00015302135233630825|residual-not-decreasing|
-|3|0.125|0.00014538746789703744|residual-not-decreasing|
-|4|0.0625|0.0000959704557361986|residual-not-decreasing|
-|5|0.03125|0.0001043157127567376|residual-not-decreasing|
-|6|0.015625|0.0001043157127567376|residual-not-decreasing|
-|7|0.0078125|0.000103579366549043|residual-not-decreasing|
-|8|0.00390625|0.000103579366549043|residual-not-decreasing|
-|9|0.001953125|0.000103579366549043|residual-not-decreasing|
+trial|原步长|实际 trialNorm|原分类
+-|-:|-:|-
+0|1|0.00014334206176455237|residual-not-decreasing
+1|0.5|0.00024610326586060134|residual-not-decreasing
+2|0.25|0.00015302135233630825|residual-not-decreasing
+3|0.125|0.00014538746789703744|residual-not-decreasing
+4|0.0625|0.0000959704557361986|residual-not-decreasing
+5|0.03125|0.0001043157127567376|residual-not-decreasing
+6|0.015625|0.0001043157127567376|residual-not-decreasing
+7|0.0078125|0.000103579366549043|residual-not-decreasing
+8|0.00390625|0.000103579366549043|residual-not-decreasing
+9|0.001953125|0.000103579366549043|residual-not-decreasing
 
 最后三个 no-J trialNorm 与上轮已接受 no-J 范数相同，是实际浮点读数事实；不能仅凭标量相等断言三个完整试步状态相同、方向为零，或定位发生了哪一项舍入。最后当前 with-J 返回 `minA=0.9999999999759498,minD=0.9999999999999858`；这些是守卫读数，不是求解器条件数或残差精度界。
 
 ## 4. 四个真正当前状态的身份
 
-|iteration|当前状态 raw SHA256|snapshot result SHA256|
-|---|---|---|
-| 0 | `384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03` | `8414a098f9bbd87b373b50e9579c04d9c1af11f9c31a5c613c7db29452ed86d2` |
-| 1 | `78bd3880951910c473fa42b03bd87165b123e0339d4ced343f11e3ffb153caee` | `b49f483cf0e392850b220a93f843240ff5a7ace2a7b55910f2d7bea70bc350db` |
-| 2 | `ad7963646d2d3351690b9c9945ef26caf0baf4cf12c92ac12c8bd716dc9a6fec` | `bd6834d59183ede5ed4d9bfede15e8d90b4e04251c491ac1642f6c452bed875c` |
-| 3 | `b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013` | `5e801fe00f206b4dec50c64ac0fcfb8e1fe9225a7d37280e4da9bd4875709286` |
+iteration|当前状态 raw SHA256|snapshot result SHA256
+-|-|-
+0|`384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03`|`8414a098f9bbd87b373b50e9579c04d9c1af11f9c31a5c613c7db29452ed86d2`
+1|`78bd3880951910c473fa42b03bd87165b123e0339d4ced343f11e3ffb153caee`|`b49f483cf0e392850b220a93f843240ff5a7ace2a7b55910f2d7bea70bc350db`
+2|`ad7963646d2d3351690b9c9945ef26caf0baf4cf12c92ac12c8bd716dc9a6fec`|`bd6834d59183ede5ed4d9bfede15e8d90b4e04251c491ac1642f6c452bed875c`
+3|`b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013`|`5e801fe00f206b4dec50c64ac0fcfb8e1fe9225a7d37280e4da9bd4875709286`
 
 本表是生产者已经写出的身份；本文件没有本地恢复方向、计算 base+alpha*delta 或重新执行完整 RHS。每轮保存的当前状态、原 J/r/cut/far/target/sigma 和实际方向仍是下一步可直接消费的独立原件。
 
@@ -67,13 +67,13 @@
 
 以下原件来自已公开目录 [public-actions-43645948199-1-current576native](public-actions-43645948199-1-current576native/)。本地只将公开 UTF-8 原文逐字保存、核字节数及 SHA；没有通过连接器传二进制。
 
-|相对文件|字节数|SHA256|
-|---|---:|---|
-| `native-current576-damped/result.json` | 6891 | `b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef` |
-| `native-current576-damped/current-correction-summary.json` | 12691 | `f75e96707b7af6f191777145108c646c9aa863082b882dbdfc5b15e316bceeed` |
-| `native-current576-damped/native_trace.jsonl` | 6292 | `864da1a02ced69724b4363fa40b04f7e6aa5d40539236733583d8a0a77259b41` |
-| `native-current576-damped/native_trials.jsonl` | 3072 | `f0dfe82db212c9645c69b424995bb309aba6ee09c1b34db9a354ca604220aec6` |
-| `native-current576-damped.log` | 837 | `c8820262f1c103656fb76a5e9993dd210ca6429a094b42a9d348311976db0490` |
+相对文件|字节数|SHA256
+-|-:|-
+`native-current576-damped/result.json`|6891|`b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef`
+`native-current576-damped/current-correction-summary.json`|12691|`f75e96707b7af6f191777145108c646c9aa863082b882dbdfc5b15e316bceeed`
+`native-current576-damped/native_trace.jsonl`|6292|`864da1a02ced69724b4363fa40b04f7e6aa5d40539236733583d8a0a77259b41`
+`native-current576-damped/native_trials.jsonl`|3072|`f0dfe82db212c9645c69b424995bb309aba6ee09c1b34db9a354ca604220aec6`
+`native-current576-damped.log`|837|`c8820262f1c103656fb76a5e9993dd210ca6429a094b42a9d348311976db0490`
 
 summary、trace、trials 的 SHA 与 producer result 中对应收据逐字一致。[小文本字节与记录审计](2026-11-14-actual61-native-small-text-byte-audit.json) 保存了这些身份、全部 17 个原试步记录及四个 snapshot 收据，不冒全数组审计。原 launcher 是 `06b8c44c115fcf754e963aeeb3adc04a26500cade3817018bae50e2e50aebc3b`，hook 是 `0933ee819ce56be648f17e2e876372e943059f19c79fed701bda60ec11cf66dc`。当前系统 adapter 是 `695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90`，当前 QR entry 是 `ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f`，借用原完整 R273 engine 是 `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`。
 

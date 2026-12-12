@@ -2,11 +2,11 @@
 
 At both poles and all four equatorial axis marks of the pinned R2142 physical motion, both absolute principal curvatures are strictly below 3 on the entire time interval. The upper bounds for the six distinct directions, including their reflected copies, follow. Each number was rounded upward to seven decimal places.
 
-| Time slab | Pole, first direction | Pole, second direction | Positive $x$ waist, meridian | Positive $x$ waist, waist | Positive $y$ waist, meridian | Positive $y$ waist, waist |
-|---|---:|---:|---:|---:|---:|---:|
-| $[0,1/4]$ | .3441379 | .5501891 | 1.0189503 | 2.5228776 | .6829384 | .5885733 |
-| $[1/4,3/4]$ | .5236522 | .4477636 | 2.3009388 | .9401245 | .5862364 | 1.1796436 |
-| $[3/4,1]$ | .6376543 | .2942651 | 2.9953391 | .4163455 | .2924821 | 2.9171135 |
+Time slab|Pole, first direction|Pole, second direction|Positive $x$ waist, meridian|Positive $x$ waist, waist|Positive $y$ waist, meridian|Positive $y$ waist, waist
+-|-:|-:|-:|-:|-:|-:
+$[0,1/4]$|.3441379|.5501891|1.0189503|2.5228776|.6829384|.5885733
+$[1/4,3/4]$|.5236522|.4477636|2.3009388|.9401245|.5862364|1.1796436
+$[3/4,1]$|.6376543|.2942651|2.9953391|.4163455|.2924821|2.9171135
 
 The two vertical mirrors and the waist reflection identify the remaining three physical labels. At each named label the two tangent vectors are parallel to distinct coordinate axes, and the normal is the remaining coordinate direction. Reflections force the mixed first and second fundamental coefficients to vanish. Thus for either coordinate direction, with signed tangent component $a$ and normal-coordinate second derivative $c$, the absolute principal curvature equals $|c|/a^2$.
 

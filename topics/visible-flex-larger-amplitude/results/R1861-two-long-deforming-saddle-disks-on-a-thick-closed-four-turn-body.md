@@ -190,12 +190,12 @@ Here \(\mathcal M\) integrates the half sum of principal curvatures with positiv
 
 The proof of (1) and the two body formulas use distinct thickness allowances. The radial support controls the entire actual normal tube. The inclusions alone allow the following integral bounds once that tube is known.
 
-| phase | diameter | area | volume | integrated mean curvature |
-|---|---|---|---|---|
-| initial | [9.900504,9.902505] | [203.750049,203.987881] | [210.489094,210.692964] | [53.870735,54.386682] |
-| \(k=0\) | [9.682511,9.684512] | [189.587418,189.809505] | [198.854292,199.043992] | [51.734053,52.215011] |
-| final | [10.889126,10.891127] | [176.119477,176.326591] | [127.779477,127.955701] | [52.320402,52.768088] |
-| all times | [9.669171,10.992118] | [165.220389,206.127252] | [123.204589,221.156649] | [26.586558,78.875820] |
+phase|diameter|area|volume|integrated mean curvature
+-|-|-|-|-
+initial|[9.900504,9.902505]|[203.750049,203.987881]|[210.489094,210.692964]|[53.870735,54.386682]
+\(k=0\)|[9.682511,9.684512]|[189.587418,189.809505]|[198.854292,199.043992]|[51.734053,52.215011]
+final|[10.889126,10.891127]|[176.119477,176.326591]|[127.779477,127.955701]|[52.320402,52.768088]
+all times|[9.669171,10.992118]|[165.220389,206.127252]|[123.204589,221.156649]|[26.586558,78.875820]
 
 In particular the initial area test \(428\pi(D_0/10)^2/3\) has threshold at least 439.326096. The two actual initial and terminal diameters differ by more than .9866, proving the stated image discrepancy under every Euclidean registration. The R1777 material witness still gives a displacement greater than \( .277+1.7w>2.04\), since d cancels from the two radii difference.
 

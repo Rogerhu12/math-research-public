@@ -47,13 +47,13 @@ self.reference_projection = Projection.bind_loaded_projection_defect(
 
 R575 还逐字绑定五个原 DFT/reference 源。原 public 闭包中已含 free_core_bvp 和 fft_frenet；另外三个旧 reference 源在本次显式加入 public pin：
 
-|真实 basename|字节|SHA256|
-|---|---:|---|
-|alternative-outward-probe.py|7708|cf163a5c42cff95137a78eefda058b6a18f5f226b4261b686a42e645f4002fcb|
-|geometry_20261114_r225_outward_probe.py|7542|64a3fd482f6ee01f4d149971dff1212b2c2ca3bdb00f1b733c7b119b458bab5f|
-|geometry_20261114_r225_high_core_bvp.py|18350|e12916dcf30dd2088ad59d2059647c8a03bed446aeee693b88f423730fa5a530|
-|geometry_20261114_r225_free_core_bvp.py|23914|a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|
-|geometry_20261114_fft_frenet.py|2143|973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401|
+真实 basename|字节|SHA256
+-|-:|-
+alternative-outward-probe.py|7708|cf163a5c42cff95137a78eefda058b6a18f5f226b4261b686a42e645f4002fcb
+geometry_20261114_r225_outward_probe.py|7542|64a3fd482f6ee01f4d149971dff1212b2c2ca3bdb00f1b733c7b119b458bab5f
+geometry_20261114_r225_high_core_bvp.py|18350|e12916dcf30dd2088ad59d2059647c8a03bed446aeee693b88f423730fa5a530
+geometry_20261114_r225_free_core_bvp.py|23914|a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08
+geometry_20261114_fft_frenet.py|2143|973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401
 
 这五个文件在此接点只作为原公式实现的完整源码字节读取。来源准备和 R575 binder 不导入、运行那些旧 probe，不启动旧实验，也不把旧 probe 的场或旧输出作为当前输入。实际场仍是当前 checkpoint 经既有完整加载链定义的准确场。
 
@@ -209,16 +209,16 @@ same-C原分配逐值保留：head1800=1650+120+30；单metric240；单measureme
 
 same-C 原八阶段保持：
 
-|顺序|阶段|真实输入/结果|
-|---:|---|---|
-|1|head_recompute|同准确 C/root 的完整1440头/six-primitives与原查询重算|
-|2|level0_metric|真实首场、完整新同语义包围及原全metric|
-|3|level0_measure|真实首场；新增同次 R575 诊断|
-|4|level1_metric|真实 mesh/five-factor accepted 场及原metric|
-|5|level1_measure|真实level1；新增同次诊断|
-|6|level2_metric|真实增M union accepted 场及原metric|
-|7|level2_measure|真实level2；新增同次诊断|
-|8|compare|读取同一新evidence schema的实际完整 measurement|
+顺序|阶段|真实输入/结果
+-:|-|-
+1|head_recompute|同准确 C/root 的完整1440头/six-primitives与原查询重算
+2|level0_metric|真实首场、完整新同语义包围及原全metric
+3|level0_measure|真实首场；新增同次 R575 诊断
+4|level1_metric|真实 mesh/five-factor accepted 场及原metric
+5|level1_measure|真实level1；新增同次诊断
+6|level2_metric|真实增M union accepted 场及原metric
+7|level2_measure|真实level2；新增同次诊断
+8|compare|读取同一新evidence schema的实际完整 measurement
 
 first 槽在真实第一 shared/原必要读回之后、实际联合精化之前执行。successors 槽在原 mesh/M/几何/evidence/display 后执行；已启动的原stage不会重复。缺某个真场时，该级写 `genuine-actual-level-field-not-returned` 和完整未启动责任，不从上一场改标签补齐。head未返合法新包围时保原准确场/原粗界责任，不伪造新 C。metric失败不阻同级measure的独立尝试，普通diag未付也不阻原精化；共同材料B缺失只留下相应measurement未付。compare不会把上界改善当真实sup严格下降，也不把固定eta重复pass当完成README的误差下降要求。
 
@@ -291,25 +291,25 @@ body = relation.canonical(selected)
 
 正式发表的是下表五个运行/入口文件及本完整证明接口。生成的7件源码只由plan实际形成；展开全文可供作者交接，不另复制到main。各列SHA是文件完整UTF-8字节，不是缩短标签。
 
-|正式相对路径|字节|SHA256|
-|---|---:|---|
-|computations/root_20261116_request241_sampling_refinement_composition.py|79517|7c3e82e97b2fdc1b726a619bb66b98df15be6f7d09521ed44f789091a3c1815b|
-|computations/root_20261116_request241_actual_source_entry.py|38221|2619250a64f54abae0c7023b64c5e10133b1ac326ee1911396e34bb7296eba4a|
-|notes/r576-same-return-full-angle-projection-source-plan.json|33755|8ed263d3aaed5ceb8ae79e4783cb7d4d5d87170ee2ee453e8eb88339a8a8a560|
-|notes/current-C-full-angle-projection-refinement241-request.json|72451|35e32dafedbc04bf85c562dbec6a03b85ad81334a6fe219cbfadc5481538b5e6|
-|仓库 .github/workflows/visible-current-C-full-angle-projection-refinement241.yml|92426|b66c1ce2441a2f285d3a9a64922b1bdaa3451382eaaa5ad8907888d0d3ce4d8c|
+正式相对路径|字节|SHA256
+-|-:|-
+computations/root_20261116_request241_sampling_refinement_composition.py|79517|7c3e82e97b2fdc1b726a619bb66b98df15be6f7d09521ed44f789091a3c1815b
+computations/root_20261116_request241_actual_source_entry.py|38221|2619250a64f54abae0c7023b64c5e10133b1ac326ee1911396e34bb7296eba4a
+notes/r576-same-return-full-angle-projection-source-plan.json|33755|8ed263d3aaed5ceb8ae79e4783cb7d4d5d87170ee2ee453e8eb88339a8a8a560
+notes/current-C-full-angle-projection-refinement241-request.json|72451|35e32dafedbc04bf85c562dbec6a03b85ad81334a6fe219cbfadc5481538b5e6
+仓库 .github/workflows/visible-current-C-full-angle-projection-refinement241.yml|92426|b66c1ce2441a2f285d3a9a64922b1bdaa3451382eaaa5ad8907888d0d3ce4d8c
 
 前四路径属于 `topics/visible-flex-larger-amplitude/`；workflow属于仓库根。实际7个输出如下。
 
-|角色|实际basename|字节|SHA256|
-|---|---|---:|---|
-|same_evidence|geometry_20261116_request241_same_C_projection_metric_evidence.py|76200|d0c91d08fa46d5bafaf69faa472780a492c3b84a7ba8adc7d9b2d10b2b72182f|
-|meta_owner|geometry_20261116_request241_owned_roles.py|25764|9825965595717288262c339c8b94d95923e520739afc330b4f93847483f543e0|
-|meta_runner|geometry_20261116_request241_joint_refinement.py|48824|777052e20d6bbe1747a32cdbe02b3c66133e87fe5072f4541ba9155ee621ab1d|
-|meta_reader|root_20261116_request241_refinement_necessary.py|44584|2b150e95126dae417338d8343a0882d09e6afecb0c20cdfa2f24e5e7736a00c0|
-|meta_same_composer|root_20261116_request241_same_C_composition.py|35587|f7c71176aaaf0a580c108b9f17a6e65ca46728b3d8835028b239145cd69bec19|
-|meta_same_runner|geometry_20261116_request241_same_C_refinement.py|45658|8cf58c531984c9829d01594fd88d973d1ce51623e8048aa472b2487cd74bef31|
-|meta_same_reader|root_20261116_request241_same_C_necessary.py|35746|f11912f9babb97d119fd41f7f9e1de2154d8107a1ed27adaaf00425478501236|
+角色|实际basename|字节|SHA256
+-|-|-:|-
+same_evidence|geometry_20261116_request241_same_C_projection_metric_evidence.py|76200|d0c91d08fa46d5bafaf69faa472780a492c3b84a7ba8adc7d9b2d10b2b72182f
+meta_owner|geometry_20261116_request241_owned_roles.py|25764|9825965595717288262c339c8b94d95923e520739afc330b4f93847483f543e0
+meta_runner|geometry_20261116_request241_joint_refinement.py|48824|777052e20d6bbe1747a32cdbe02b3c66133e87fe5072f4541ba9155ee621ab1d
+meta_reader|root_20261116_request241_refinement_necessary.py|44584|2b150e95126dae417338d8343a0882d09e6afecb0c20cdfa2f24e5e7736a00c0
+meta_same_composer|root_20261116_request241_same_C_composition.py|35587|f7c71176aaaf0a580c108b9f17a6e65ca46728b3d8835028b239145cd69bec19
+meta_same_runner|geometry_20261116_request241_same_C_refinement.py|45658|8cf58c531984c9829d01594fd88d973d1ce51623e8048aa472b2487cd74bef31
+meta_same_reader|root_20261116_request241_same_C_necessary.py|35746|f11912f9babb97d119fd41f7f9e1de2154d8107a1ed27adaaf00425478501236
 
 生成器仍是 `root_20261116_current_C_zero_linear_source_views.py`，11895字节，SHA256 `4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4`。所有其他祖先的完整file/bytes/SHA及recipe/rules/工参来自冻结request和原plan；本文件不把642项全部再抄一遍形成另一份可能漂移的表。完整来源集由原205 `source_sha256`、repaired222 `additional_source_sha256`、本次 `source_binding.additional_public_sources`、13层全部view输出作按basename一致并集；重复名须同一完整SHA。
 
@@ -418,14 +418,14 @@ python -u "$COMP/root_20261116_request241_same_C_necessary.py" \
 
 source与same-C必要frame分别是：
 
-|scope|BEGIN/END中的完整frame名|
-|---|---|
-|来源生成完整单body|REQUEST241_COMPLETE_SOURCE_GENERATION_NECESSARY|
-|原完整source composition关系|REQUEST241_SOURCE_COMPOSITION_NECESSARY|
-|当前public source entry必要|REQUEST241_ACTUAL_SOURCE_BINDING_NECESSARY|
-|same-C source composition|REQUEST241_SAME_C_SOURCE_COMPOSITION_NECESSARY|
-|same-C完整必要合并metadata|REQUEST241_SAME_C_COMPLETE_NECESSARY|
-|新evidence每完整必要正文|REQUEST241_FULL_ANGLE_PROJECTION_COMPLETE_METRIC_EVIDENCE|
+scope|BEGIN/END中的完整frame名
+-|-
+来源生成完整单body|REQUEST241_COMPLETE_SOURCE_GENERATION_NECESSARY
+原完整source composition关系|REQUEST241_SOURCE_COMPOSITION_NECESSARY
+当前public source entry必要|REQUEST241_ACTUAL_SOURCE_BINDING_NECESSARY
+same-C source composition|REQUEST241_SAME_C_SOURCE_COMPOSITION_NECESSARY
+same-C完整必要合并metadata|REQUEST241_SAME_C_COMPLETE_NECESSARY
+新evidence每完整必要正文|REQUEST241_FULL_ANGLE_PROJECTION_COMPLETE_METRIC_EVIDENCE
 
 原refinement及全部原sampler/FD/closed/held/rules必要frame仍由其真实原源保留。marker不是frame：same-C实际marker为 `same-C241-readback/readback-complete.json`，schema `request241-complete-same-C-consumer-readback-marker-v1`；来源生成marker见§576.11；source entry marker为 `request241-source-binding-readback-complete.json`。缺任何真实必要前置，原cleanup不会因新增metadatascope自动获得许可。
 

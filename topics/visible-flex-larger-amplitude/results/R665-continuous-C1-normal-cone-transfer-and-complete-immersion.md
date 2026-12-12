@@ -14,10 +14,10 @@ $$|F_\phi\times F_s|\ge0.02225172>0,\qquad
 
 基场为 R663 已付完整第一jet的0241场，新场为正谱残差Hessian首四步的077087场：
 
-|角色|完整 bundle|SHA256|
-|---|---|---|
-|基场|curvature-qp-physical-h2-next-six.npz|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023|
-|新场|curvature-qp-spectral-hessian-four-step.npz|077087b778921efd85e1b6bbe3b8389bd60f385e2de0e5a767b8f705bc847dc3|
+角色|完整 bundle|SHA256
+-|-|-
+基场|curvature-qp-physical-h2-next-six.npz|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023
+新场|curvature-qp-spectral-hessian-four-step.npz|077087b778921efd85e1b6bbe3b8389bd60f385e2de0e5a767b8f705bc847dc3
 
 S/R的准确有理盒、原 $s_i=\alpha_iS+\beta_i$ 节点、宽度、全部binary自由两jet及准确派生端口的定义沿 [R662](R662-complete-closed-C0-difference-and-inherited-size-amplitude.md) 和 [R656](R656-fullclosed-continuous-geometry-with-complete-analytic-lift.md)。J=923、M=160；没有改变节点或参考标量。派生 $T_j(0)=-2j c_j$ 仍按准确实线性式重建。
 
@@ -176,13 +176,13 @@ $$A_\beta X_1\cdot n_1
 
 所有基本运算采用R656/f512的逐步向外模型。准确同核心检查给 $d_\delta=d_\rho=0$。一次固定8阶 Laurent 预计算返回
 
-|量|向外上界|
-|---|---:|
-|基场phase全角l1|1.087463026103627|
-|基场rho绝对值|4.614884783089363|
-|完整circle Taylor余项|0.0000058609425633400215|
-|circle的第160模以外有限Fourier尾范数|0.0000000027580795179804637|
-|rho乘circle的相应有限尾范数|0.0000008956387569427686|
+量|向外上界
+-|-:
+基场phase全角l1|1.087463026103627
+基场rho绝对值|4.614884783089363
+完整circle Taylor余项|0.0000058609425633400215
+circle的第160模以外有限Fourier尾范数|0.0000000027580795179804637
+rho乘circle的相应有限尾范数|0.0000008956387569427686
 
 先在旧支撑最弱的胞905进行一次必要试读，耗时0.366271821秒，得到
 
@@ -204,15 +204,15 @@ Fraction比较给出(1)中的短有理下界。最大位置差为0.0060854566096
 
 全体正支撑传递没有通过。已正的原胞数123；未付799胞，区间为60–842及878–893。最坏是胞833：
 
-|胞833的项|返回|
-|---|---:|
-| $T_*$ | 5.941479420715221 |
-| $V_*$ | 1.5771291179951998 |
-| $w_0$ | 0.19956576924992472 |
-| $\eta_N$ | 0.17731404832911335 |
-| $t$ | 0.8884993102552344 |
-|新法线长度下界|0.02225172092081137|
-|式(13)下界|−1.2730181798159173|
+胞833的项|返回
+-|-:
+$T_*$|5.941479420715221
+$V_*$|1.5771291179951998
+$w_0$|0.19956576924992472
+$\eta_N$|0.17731404832911335
+$t$|0.8884993102552344
+新法线长度下界|0.02225172092081137
+式(13)下界|−1.2730181798159173
 
 它是无lift胞，所以提高Taylor阶不能修复此处的松界。实际差场仅改变0–12角模，基场的全角 $T_*$ 与最小法线长度却在不同角区取得；在(11)中分别取全角极值丢失了同一phi的rho相关性。这说明下一收紧应保留局部角相关性，而不是把本次已失败的全支撑结论写成成功。
 
@@ -223,14 +223,14 @@ Fraction比较给出(1)中的短有理下界。最大位置差为0.0060854566096
 新完整小源 scripts/resume_20261120/fullclosed_C1_support_transfer.py，共14817字节，SHA256
 ec21d8575ad2d121d04beaa2b7ebc1902c0b7604c0dfaf8777610ad27f616200。
 
-|依赖/输出|SHA256|
-|---|---|
-|R662完整C0/准确场reader|f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0|
-|R656完整几何源|2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377|
-|原严格区间核|f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d|
-|准确同Hold节点报告|fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692|
-|新胞905报告|1800e42fa6ce7fc9d9471cda9bef33662c00fd6b17724375bd79cc2a10d5c13b|
-|新全922胞报告|48a5b6de8e13a0fc032863f2acdd1a77b82e7e90f8090bb7d30c5a0655bcf568|
+依赖/输出|SHA256
+-|-
+R662完整C0/准确场reader|f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0
+R656完整几何源|2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377
+原严格区间核|f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d
+准确同Hold节点报告|fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692
+新胞905报告|1800e42fa6ce7fc9d9471cda9bef33662c00fd6b17724375bd79cc2a10d5c13b
+新全922胞报告|48a5b6de8e13a0fc032863f2acdd1a77b82e7e90f8090bb7d30c5a0655bcf568
 
 准确S/R有理盒及字段解释沿R662；新报告绑定同一个节点报告SHA及基场完整证书SHA。所有卷积、系数和、sqrt、法线锥公式均使用逐步向外基本算术，不依赖普通FFT误差猜测。Taylor和所有有限Fourier尾已显式支付，未在数值上省略。逐胞大raw只保存在scratch，完整小源、参数和准确输入身份公开。
 

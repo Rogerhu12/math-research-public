@@ -18,40 +18,40 @@
 
 以下均为作者源码/方案或由明确字面变换定义的完整源码视图，不是科学输出。字节数按完整 UTF-8 文件，SHA 为 SHA256。方案保存全部 old/new 文本及唯一逆变换。
 
-|文件|字节|SHA256|保存职责|
-|---|---:|---|---|
-|computations/root_20261116_loop_rounding_observation.hpp|4657|0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c|本次作者文件|
-|computations/root_20261116_loop_rounding_observation.py|22648|0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e|本次作者文件|
-|notes/R583-loop-rounding-observation-complete-source-plan.json|24218|9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1|本次作者文件|
-|root_20261116_loop_rounding_observation_primal128.cpp|28149|dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76|Actions内生成/安装的完整源视图；展开文件不进main|
-|root_20261116_loop_rounding_observation_trace128.cpp|36388|37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0|Actions内生成/安装的完整源视图；展开文件不进main|
-|original-compile-owner-R583-function.txt|8626|5783fbb213a5a7faf7bf33d606979b16ac9755aef19005aa3b36f79de52585ef|Actions内生成/安装的完整源视图；展开文件不进main|
+文件|字节|SHA256|保存职责
+-|-:|-|-
+computations/root_20261116_loop_rounding_observation.hpp|4657|0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c|本次作者文件
+computations/root_20261116_loop_rounding_observation.py|22648|0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e|本次作者文件
+notes/R583-loop-rounding-observation-complete-source-plan.json|24218|9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1|本次作者文件
+root_20261116_loop_rounding_observation_primal128.cpp|28149|dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76|Actions内生成/安装的完整源视图；展开文件不进main
+root_20261116_loop_rounding_observation_trace128.cpp|36388|37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0|Actions内生成/安装的完整源视图；展开文件不进main
+original-compile-owner-R583-function.txt|8626|5783fbb213a5a7faf7bf33d606979b16ac9755aef19005aa3b36f79de52585ef|Actions内生成/安装的完整源视图；展开文件不进main
 
 本次 main 保存三个作者文件和本文。两个 C++ 展开视图及完整 compile_owner 视图仅由方案在公开 Actions 实际 computations 目录形成；预先声明的身份不代替实际形成、编译、执行回执。detached 小作者源对象供并行作者完整交接，不作为科学父、运行结果或已在 main 发表的证明。
 
 完整方案：[R583-loop-rounding-observation-complete-source-plan.json](../notes/R583-loop-rounding-observation-complete-source-plan.json)。适配器：[root_20261116_loop_rounding_observation.py](../computations/root_20261116_loop_rounding_observation.py)。实际核：[root_20261116_loop_rounding_observation.hpp](../computations/root_20261116_loop_rounding_observation.hpp)。
 
-|实际父对象|字节|SHA256|
-|---|---:|---|
-|R572 adapter|20999|cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf|
-|R572 plan|14796|25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64|
-|R572 header|2380|a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a|
-|R572 primal|27592|8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a|
-|R572 trace|36252|138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb|
-|原 R564 header|10146|bb4dfb08db7c4593afd93addb804a20876e0bb1facb1bc7e8a7e3f9aaeb40cc1|
-|原 persistent owner Python|43371|767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322|
-|原 persistent CPP|22364|7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd|
-|原 owner 内完整 compile_owner|3860|be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d|
+实际父对象|字节|SHA256
+-|-:|-
+R572 adapter|20999|cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf
+R572 plan|14796|25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64
+R572 header|2380|a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a
+R572 primal|27592|8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a
+R572 trace|36252|138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb
+原 R564 header|10146|bb4dfb08db7c4593afd93addb804a20876e0bb1facb1bc7e8a7e3f9aaeb40cc1
+原 persistent owner Python|43371|767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322
+原 persistent CPP|22364|7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd
+原 owner 内完整 compile_owner|3860|be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d
 
 五个祖先 plan 在当前方案逐个固定，不能仅核最外层父计划：
 
-|plan|字节|SHA256|
-|---|---:|---|
-|R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b|
-|R550-accepted-root-evaluation-complete-source-plan.json|12303|14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457|
-|R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7|
-|R564-exact-lifted-factor-product-complete-source-plan.json|13514|cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a|
-|R572-exact-root-synthesis-products-complete-source-plan.json|14796|25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64|
+plan|字节|SHA256
+-|-:|-
+R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b
+R550-accepted-root-evaluation-complete-source-plan.json|12303|14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457
+R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7
+R564-exact-lifted-factor-product-complete-source-plan.json|13514|cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a
+R572-exact-root-synthesis-products-complete-source-plan.json|14796|25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64
 
 ## 3. 完整核的两个唯一变换
 
@@ -115,12 +115,12 @@ R564 完整证明继续适用。这里明确“模式观察复用”没有变成
 
 primal 在完整 R572 源上仅五项唯一变换：新增 header include，以及下列四个完整原循环片段。全部 old/new 文本包括原紧邻上下文，均保在 plan；全28149B生成后逐项逆回完整27592B父源。
 
-|实际函数及完整索引范围|新模式变量|原实际统计路径|
-|---|---|---|
-|root_evaluate，j=0,…,M−1|r583_synthesis_rounding|fixed_fallback_P、fixed_fallback_Pt、L、evaluation_u_words、evaluation_u_fallback|
-|root_evaluate，i=0,…,J−1|r583_residual_rounding|root_residual|
-|root_matrix，k=0,…,2M|r583_gram_rounding|root_gram|
-|rhs，j=0,…,M−1|r583_flux_rounding|primal_flux|
+实际函数及完整索引范围|新模式变量|原实际统计路径
+-|-|-
+root_evaluate，j=0,…,M−1|r583_synthesis_rounding|fixed_fallback_P、fixed_fallback_Pt、L、evaluation_u_words、evaluation_u_fallback
+root_evaluate，i=0,…,J−1|r583_residual_rounding|root_residual
+root_matrix，k=0,…,2M|r583_gram_rounding|root_gram
+rhs，j=0,…,M−1|r583_flux_rounding|primal_flux
 
 第一循环只有 fixed_used 为假才执行 P/Pt 两原乘积；L 总在；U 的 words/fallback 互斥。“八类路径”是五个 synthesis 统计对象加三个原平均统计对象，不是每个 j 同时执行五个乘法。
 

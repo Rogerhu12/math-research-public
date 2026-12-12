@@ -10,12 +10,12 @@ A compactly supported cubic radial B-spline multiplies each horizontal mode exp(
 
 For Cartesian F in its input angular parameter q, let v=|F_q|, R=mean(v), p=R⁻¹∫₀^q v dq. In coordinates (s,p) the exact azimuthal coefficient is R². Write c=F_s·F_q/v and A=mean[(|F_s|²−c²)v]/R. The reference is A ds²+R² dp². The normalized mixed component equals B=(c−Rp_s)/√A. The radial difference is u=(|F_s|²−c²)/A−1+B². The displayed strain is the maximum of |u|/2+√(u²/4+B²). The derivative p_s includes both radial derivatives of v and R. The circumferential change preserves the mirror angles p=0,π/3 at each s.
 
-| Stage | Peak strain | Max absolute principal curvature C | Sampled diameter D | Protected-ring displacement | C D |
-|---|---:|---:|---:|---:|---:|
-| 1 | .27011141 | 2.98917888 | 3.59952410 | .77985071 | 10.7596 |
-| 2 | .07215545 | 2.95314555 | 3.72036766 | .78000846 | 10.9868 |
-| 3 | .06344631 | 2.86666767 | 3.71805930 | .76996632 | 10.6584 |
-| 4 | .07209360 | 2.69931481 | 3.58729504 | .74496517 | 9.68324 |
+Stage|Peak strain|Max absolute principal curvature C|Sampled diameter D|Protected-ring displacement|C D
+-|-:|-:|-:|-:|-:
+1|.27011141|2.98917888|3.59952410|.77985071|10.7596
+2|.07215545|2.95314555|3.72036766|.78000846|10.9868
+3|.06344631|2.86666767|3.71805930|.76996632|10.6584
+4|.07209360|2.69931481|3.58729504|.74496517|9.68324
 
 The final graft uses the finite northern b=.15 and southern b=.15μ polar solutions. At distance at most .12 from the north pole and .065 from the south pole the actual first forms are rotational. On [.12,.27] and [.065,.145] the ninth-degree switch with derivative 630t⁴(1−t)⁴ blends the physical positions. Product differentiation through second order gives both joins. The design elsewhere keeps the second-order Cartesian body and its local controls. Principal curvatures use the actual cross-product normal and generalized eigenvalues of the two Cartesian forms. The finite point-cloud diameter uses an exhaustive bounding-box pair search, including the three rotated copies and both poles.
 

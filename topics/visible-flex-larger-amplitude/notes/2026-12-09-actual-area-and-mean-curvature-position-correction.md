@@ -66,21 +66,21 @@ Complete proof, pure kernels, exact original configurations and every terminal s
 
 The first exploratory64x96x17 scalar calculation completed. Then all three original whole-position resolutions completed naturally:
 
-| Space grid; time samples | min W | max absolute d | min s | new C | C times initial2R | full Gram sample |
-|---|---:|---:|---:|---:|---:|---:|
-|32x64;33|7.6418911|.06529383|.92219774|6.7779697|10.287162|.53826098|
-|64x96;65|7.6416343|.06529593|.92219507|7.1983136|10.926649|.56023149|
-|96x144;97|7.6416343|.06529593|.92219507|7.2074907|10.941942|.56525539|
+Space grid; time samples|min W|max absolute d|min s|new C|C times initial2R|full Gram sample
+-|-:|-:|-:|-:|-:|-:
+32x64;33|7.6418911|.06529383|.92219774|6.7779697|10.287162|.53826098
+64x96;65|7.6416343|.06529593|.92219507|7.1983136|10.926649|.56023149
+96x144;97|7.6416343|.06529593|.92219507|7.2074907|10.941942|.56525539
 
 The largest algebraic area/mean normalization residual is2.67e-15/0 in binary64. This tests the scalar formulas; it does not establish exact numerical integration, and it does not repair the failed geometric/metric columns.
 
 Two separate anisotropic searches also completed their ENTIRE original21 and18 choices. Three further complete independent physical audits used a true diagonal deformation before applying the same parallel-and-scale operation:
 
-| Grid;times | declared tune | new C | C times initial2R | full Gram sample |
-|---|---|---:|---:|---:|
-|80x120;65|(0,.15,-.06,0)|6.4188957|9.7447568|.56191812|
-|100x128;81|(0,.15,0,0)|6.4266980|9.7563259|.55496601|
-|100x128;81|(0,.21,0,0)|6.4266980|9.7563259|.55437863|
+Grid;times|declared tune|new C|C times initial2R|full Gram sample
+-|-|-:|-:|-:
+80x120;65|(0,.15,-.06,0)|6.4188957|9.7447568|.56191812
+100x128;81|(0,.15,0,0)|6.4266980|9.7563259|.55496601
+100x128;81|(0,.21,0,0)|6.4266980|9.7563259|.55437863
 
 Here c=1-2t, and the actual diagonal factors are exp[(1-c^2)(tune0+tune1*c)], its reciprocal, and exp[(1-c^2)(tune2+tune3*c)]. The matrix is the identity at both endpoints. The improved curvature samples belong to these new bodies; they are not a certificate for the unchanged affine movie. All three still fail the metric goal. The source retains all failure margins and exact finite settings.
 
@@ -88,10 +88,10 @@ Here c=1-2t, and the actual diagonal factors are exp[(1-c^2)(tune0+tune1*c)], it
 
 The distinct near-isometric physical fits in source4756cb9a33c87ff6c5f172587f65a7485bfb953a, with its complete immutable parent chain, both returned in native48256559095:
 
-| Original job | actual time intervals;position columns | independent full Gram | all-time bound on the spatial audit grid | sampled C*initial2R |
-|---|---|---:|---:|---:|
-|148139650585|32;417|.01108292321022131|.011136535242890551|9.753985238901492|
-|148139650241|36;600|.010860848476809171|.011014202472055302|9.744540111953953|
+Original job|actual time intervals;position columns|independent full Gram|all-time bound on the spatial audit grid|sampled C*initial2R
+-|-|-:|-:|-:
+148139650585|32;417|.01108292321022131|.011136535242890551|9.753985238901492
+148139650241|36;600|.010860848476809171|.011014202472055302|9.744540111953953
 
 The all-time estimates use the declared Bernstein time cover at fixed spatial audit points; they are not full-space interval certificates. Maximum actual total-mean-curvature variation was.003985084595857558/.0030527649878955287. Endpoint Gram defects were3.60e-12/3.29e-12 for the finite numerical endpoint words. Neither original reached ppm. Their natural returns do not replace the separately lost earlier V8 tails.
 

@@ -34,13 +34,13 @@ stored.storedMetricAdapter.physicalParameters
 
 在 [R400](R400-current-continuous-ten-frozen450-and-complete-prefix-metric-binding.md) 的连续十族链中，原对象继续沿下表进入真450：
 
-| 层 | 准确字段／约束 |
-|---|---|
-| 连续十族准确 definition | `continuous_tail.actual_input_binding.physical_parameters.rCuff` |
-| 同一 current target identity | `original_complete_C_input_binding.physical_parameters.rCuff` |
-| 真450 checkpoint | `current_target_identity.original_complete_C_input_binding.physical_parameters.rCuff` |
-| R413 输出计划 | `cuff` 为上项原数值的逐字复制；另外记录原 little-endian binary64 word 和准确有理值 |
-| 冻结 R409 原入口 | `checked_plan` 继续读取这个计划，并独立保其原 `cuff < rFar < cut-W < cut` 全布局检查 |
+层|准确字段／约束
+-|-
+连续十族准确 definition|`continuous_tail.actual_input_binding.physical_parameters.rCuff`
+同一 current target identity|`original_complete_C_input_binding.physical_parameters.rCuff`
+真450 checkpoint|`current_target_identity.original_complete_C_input_binding.physical_parameters.rCuff`
+R413 输出计划|`cuff` 为上项原数值的逐字复制；另外记录原 little-endian binary64 word 和准确有理值
+冻结 R409 原入口|`checked_plan` 继续读取这个计划，并独立保其原 `cuff < rFar < cut-W < cut` 全布局检查
 
 R413 读取 checkpoint 的原 manifest、原 factory result、原准确 definition，并核它们的完整文件 SHA 和相互 descriptor。当前十个原 word、准确 dyadic 表、目标身份、原 C binding、原 factory source 及原 cut 均必须对应。**不**把 factory 初始参数强行等同当前 BVP 的末参数；当前点仍由 R400 的完整十词身份给出，factory 定义保同一个准确参数族。
 
@@ -214,12 +214,12 @@ $$
 
 ## 413.9 与既有工作的区别
 
-| 既有结果 | 已付内容 | R413新增的最小责任 |
-|---|---|---|
-| R286 | 原约定 C 的完整定义、六 primitive、深根族与 cuff 极限 | 不重复；逐实际字段绑定其原 cuff |
-| R294 | 几何／目标两jet的条件、内 cuff 可平接、外端不可平接 | 不重复；把正确原端点接到实际当前 closing plan |
-| R298 | 旧有限 Gauss／clip 实表达与连续目标的区别 | 不解除该旧对象问题，不将旧finite父重标current-C |
-| R400 | 独立连续十族、真正453／450来源及完整prefix metric合同 | 保当前十词、准确DAG与原C来源，不重新求解或删除三行 |
-| R409 | 完整新径向 Hermite/shared-B、几何两jet与七元组 | 不改两个冻结源；给原目标的 cuff 子责任与生成计划 |
+既有结果|已付内容|R413新增的最小责任
+-|-|-
+R286|原约定 C 的完整定义、六 primitive、深根族与 cuff 极限|不重复；逐实际字段绑定其原 cuff
+R294|几何／目标两jet的条件、内 cuff 可平接、外端不可平接|不重复；把正确原端点接到实际当前 closing plan
+R298|旧有限 Gauss／clip 实表达与连续目标的区别|不解除该旧对象问题，不将旧finite父重标current-C
+R400|独立连续十族、真正453／450来源及完整prefix metric合同|保当前十词、准确DAG与原C来源，不重新求解或删除三行
+R409|完整新径向 Hermite/shared-B、几何两jet与七元组|不改两个冻结源；给原目标的 cuff 子责任与生成计划
 
 本项可以作为源码／结构结论独立登记。它不等待未来 accepted 场才成立，也不能冒充未来场、完整相对 metric 或题目最终完成。

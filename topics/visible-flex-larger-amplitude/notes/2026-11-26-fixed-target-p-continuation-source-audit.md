@@ -10,18 +10,18 @@
 
 ## 完整来源
 
-| 角色 | 完整 SHA256 |
-|---|---|
-| deep 全体 driver | `329ebd1828e12d18fcf89137ee0370b7ebafbb61644bbf7bc97cb0b26b284f90` |
-| deep launcher | `ca4048343c7ddccfd1662e7c3099d699a4715fe5c101c9cde3be024d0a76c7cc` |
-| deep 完整体 deriver | `d80f9af278b89796d64cebf708080499cd44e3a8cde089be1009b7c26e2105ec` |
-| deep 当前 coarse moments | `dcfa30b688104b27efeddfbe6921af25ba33ba6202be43f815d5b8d8bfc69395` |
-| Haar 全体 driver | `b70bdcd7c9b0e0a8cf101d9a59b229d048359318f8b5289e3513fc96ce79d61f` |
-| Haar launcher | `991e7d4a4c0f8141f34844e07d2a76b26496ba1d5a74867f25042c5fb47d8cf1` |
-| Haar 当前 coarse moments | `ee172fd58ec6ad589bb9cc8f7e9980eded83cc9d051bec7329d07bf474bbc80f` |
-| R664 原谱残差 Hessian | `29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4` |
-| 原谱统计 | `e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91` |
-| R687 centered 统计 | `5e5798e3fd46535ef91db5171c885701caf23f3a17a47f28d4dad9e557ce2a01` |
+角色|完整 SHA256
+-|-
+deep 全体 driver|`329ebd1828e12d18fcf89137ee0370b7ebafbb61644bbf7bc97cb0b26b284f90`
+deep launcher|`ca4048343c7ddccfd1662e7c3099d699a4715fe5c101c9cde3be024d0a76c7cc`
+deep 完整体 deriver|`d80f9af278b89796d64cebf708080499cd44e3a8cde089be1009b7c26e2105ec`
+deep 当前 coarse moments|`dcfa30b688104b27efeddfbe6921af25ba33ba6202be43f815d5b8d8bfc69395`
+Haar 全体 driver|`b70bdcd7c9b0e0a8cf101d9a59b229d048359318f8b5289e3513fc96ce79d61f`
+Haar launcher|`991e7d4a4c0f8141f34844e07d2a76b26496ba1d5a74867f25042c5fb47d8cf1`
+Haar 当前 coarse moments|`ee172fd58ec6ad589bb9cc8f7e9980eded83cc9d051bec7329d07bf474bbc80f`
+R664 原谱残差 Hessian|`29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4`
+原谱统计|`e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91`
+R687 centered 统计|`5e5798e3fd46535ef91db5171c885701caf23f3a17a47f28d4dad9e557ce2a01`
 
 上述六个 driver/launcher/coarse 文件的本地纯字节 SHA 已复核，未改任何锁源。
 

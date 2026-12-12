@@ -50,12 +50,12 @@ The two directed words both give $k_x=-4.08751748\ \pm 4.33\,10^{-9}$ and $k_q=.
 
 The archived five-word native experiment used trigger `409074c30a6a0c397eec6970d628d0ceb438ab65`, run 48695154493, and workflow `f3250ff0439c9dfe81d798b4764cb113d66274c6`. The complete source has two scripts and reuses the archived analytic geometry of R1720 and the R1680 meridian producer. The four physical words use the unperturbed R1600 metric, the order-two exact finite bending pair, two angular and radial levels, and either prescribed or free higher waist harmonics. They solve the global linear trace response before fitting the scalar nonlinear Gauss equation at six material times. In the coordinate solver $l,m,n$ are second-form entries divided by $r^2$, and $e,f,g$ are metric entries divided by $r^2$. The trace law gives $l=(2H(eg-f^2)+2fm-en)/g$, without division by any second form. The resulting linear Codazzi equations are coupled by a fourth-order radial Hermite--Simpson solve between the waist and the regular polar end; the two physical developments meet independently at $x=1.6$. The finite polar cut is $x=18$. The stored source contains the full boundary and quadrature conditions.
 
-| Word | Native job | Artifact and original ZIP SHA256 | Half-time Gauss peak | Maximum actual waist-side Gram | Maximum actual pole-side Gram |
-|---|---:|---|---:|---:|---:|
-| 0 | 149680284699 | 16478431813, `35f1f6ede0c533d3c32104e95a33f2236e16e4881fd921407ceb162c369152b7` | 0.7144611 | 0.05851719 | 0.2022759 |
-| 1 | 149680284969 | 16478850555, `6d7ec03c1e8db4d4b723eb2f9111f7869d25ea25f5a0988d8e697313ccc162ea` | 0.8179397 | 0.05601132 | 0.2050033 |
-| 2 | 149680284675 | 16478581483, `802a2f341c28a622152a80e6809f10bfa5fb28e8b95956d684109981454c8e8d` | 0.1511051 | 0.008125974 | 0.02098132 |
-| 3 | 149680284259 | 16478319639, `e51d9bfb938a9fc4222f09949356b36f64a9f5d1706d312da1d09682615352f2` | 0.1114892 | 0.004483451 | 0.01380696 |
-| 4 | 149680284702 | 16477364796, `bb9bae6d88b90d120f5175acbc7792ca9b281cc490ca52a92347897f4e5177c9` | directed point | directed point | directed point |
+Word|Native job|Artifact and original ZIP SHA256|Half-time Gauss peak|Maximum actual waist-side Gram|Maximum actual pole-side Gram
+-|-:|-|-:|-:|-:
+0|149680284699|16478431813, `35f1f6ede0c533d3c32104e95a33f2236e16e4881fd921407ceb162c369152b7`|0.7144611|0.05851719|0.2022759
+1|149680284969|16478850555, `6d7ec03c1e8db4d4b723eb2f9111f7869d25ea25f5a0988d8e697313ccc162ea`|0.8179397|0.05601132|0.2050033
+2|149680284675|16478581483, `802a2f341c28a622152a80e6809f10bfa5fb28e8b95956d684109981454c8e8d`|0.1511051|0.008125974|0.02098132
+3|149680284259|16478319639, `e51d9bfb938a9fc4222f09949356b36f64a9f5d1706d312da1d09682615352f2`|0.1114892|0.004483451|0.01380696
+4|149680284702|16477364796, `bb9bae6d88b90d120f5175acbc7792ca9b281cc490ca52a92347897f4e5177c9`|directed point|directed point|directed point
 
 The independent nonrigid check supplies $H_--H_+$ from the exact opposite physical endpoint, solves its trace system and compares the resulting full tensor and world frames. The finer response recovered the normalized second form within $3.34\,10^{-8}$, with interface position/normal mismatch below $1.79\,10^{-8}$/$9.62\,10^{-9}$, and all direct Gram rows below $1.45\,10^{-8}$. The independently differenced Codazzi rows have errors up to $2.30\,10^{-6}$, recorded separately from the linear-system residual below $10^{-15}$. For the free, finer half-time word the developed interface position/normal gaps were $.001494$ and $.005201$. Its Gauss residual and both actual Gram rows above tolerance leave the full movie open. The numerical implementation alone does not certify the continuous trace response or any stated local reach for a fitted middle frame.

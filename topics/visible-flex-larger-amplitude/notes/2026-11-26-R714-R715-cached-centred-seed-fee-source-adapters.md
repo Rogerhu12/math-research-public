@@ -10,25 +10,25 @@
 
 ## 2. 精确完整来源合同
 
-| 角色 | 完整 SHA256 |
-|---|---|
-| cached driver | `f075257aaea0930f60d905c9b02ac5cfcff61bc42d7daf337912c8a287d0f347` |
-| cached pure reader | `3803a72570aed98eb797f03aca6696055b299ad43e1b06673c482c1a6b25a907` |
-| cached normal field | `a62c24570eef2ef253c0960c387bac8d68452ef4a277e41ae77ec8adc6faebfd` |
-| cached calibration helper | `3e478bbeacbe236947070f9422ab6c75852f460f41536c68ebb3995ff0a2a991` |
-| `frame_C1` helper | `ba3d68f8560b99020f1596c4384e9fefc0115afeb987cae37627d24eba308dc9` |
-| 原完整 R711 provider | `0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b` |
-| 原完整 R711 mean kernel | `f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917` |
-| 原完整 R711 base | `6a80361a7f2fe376682fd63d39215630f5b31d4bc26493552b458691404db865` |
+角色|完整 SHA256
+-|-
+cached driver|`f075257aaea0930f60d905c9b02ac5cfcff61bc42d7daf337912c8a287d0f347`
+cached pure reader|`3803a72570aed98eb797f03aca6696055b299ad43e1b06673c482c1a6b25a907`
+cached normal field|`a62c24570eef2ef253c0960c387bac8d68452ef4a277e41ae77ec8adc6faebfd`
+cached calibration helper|`3e478bbeacbe236947070f9422ab6c75852f460f41536c68ebb3995ff0a2a991`
+`frame_C1` helper|`ba3d68f8560b99020f1596c4384e9fefc0115afeb987cae37627d24eba308dc9`
+原完整 R711 provider|`0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b`
+原完整 R711 mean kernel|`f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917`
+原完整 R711 base|`6a80361a7f2fe376682fd63d39215630f5b31d4bc26493552b458691404db865`
 
 报告 schema 固定为 `complete-R711-reference-centred-C1-reuse-fixed-normal-plane-SO3-QP-v1`，场模型 schema 固定为 `complete-R711-reference-centred-C1-reuse-SO3-fixed-normal-plane-six-control-layer-v1`。大小写准确的 source role 是 `frame_C1`，模型键是 `normal_frame_C1_reuse`。
 
 新完整执行体如下，每份均小于 100000 字节：
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| `reference_centred_c1_smooth_triangle_seed_angular_jet_error_bounds.py` | 49032 | `a7f1862362d729f29fba2b41ad040a5961b8cedb5eb729d8d6bbdc5bc36120c9` |
-| `reference_centred_c1_smooth_triangle_accurate_mean_residuals.py` | 40325 | `62cb9d143d820b71c2863752b6e29349e996cdcf571bc88b2600f789a43d5702` |
+文件|字节|SHA256
+-|-:|-
+`reference_centred_c1_smooth_triangle_seed_angular_jet_error_bounds.py`|49032|`a7f1862362d729f29fba2b41ad040a5961b8cedb5eb729d8d6bbdc5bc36120c9`
+`reference_centred_c1_smooth_triangle_accurate_mean_residuals.py`|40325|`62cb9d143d820b71c2863752b6e29349e996cdcf571bc88b2600f789a43d5702`
 
 完整再生器 `derive_reference_centred_seed_fee_adapters.py` 的本次版本为 `05c5d3ee6cd2b4238ebe9cca15a7a0b70a725bb9b8815d11f7dc25fb711f7185`。它先核原两份完整数学源，逐份核新 driver / reader / field / calibration 完整字节，再核 driver registry、三层 schema 和 field 的 C1 helper pin，并读取核对同一 C1 helper 全文摘要。它不会 import 任一科学模块。
 

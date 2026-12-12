@@ -8,10 +8,10 @@ $$
 $$
 The left integral uses the exact affine endpoint tensors and the full real trigonometric interpolant of the R2016 increment, including the Nyquist mode. The right bound uses the same continuous signed support verification as R2112, evaluated for these new fields.
 
-| Clock | Incoming load lower | First range upper | Second range upper | Third range upper | Fourth range upper | Total support upper | Strict gap lower |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 30 | .58640 | .917125 | .183334 | −.192489 | −.379924 | .52805 | .05835 |
-| 32 | .65080 | .976945 | .197071 | −.201112 | −.397293 | .57562 | .07518 |
+Clock|Incoming load lower|First range upper|Second range upper|Third range upper|Fourth range upper|Total support upper|Strict gap lower
+-|-:|-:|-:|-:|-:|-:|-:
+30|.58640|.917125|.183334|−.192489|−.379924|.52805|.05835
+32|.65080|.976945|.197071|−.201112|−.397293|.57562|.07518
 
 The four radial ranges have boundaries $1080,1322,1564,1806,2048$ in units of $1/640$. Each directed integral uses 4096 closed angular intervals and radial width $1/5120$. The two incoming enclosures use 65,536 angular intervals, with modes through 96 evaluated and the higher coefficient sum bounded as in R2112. The R2108 weight bounds give $.017(3.315067)<.05835$ and $.021(3.552747)<.07518$. Thus even the displayed nonzero perturbations of the unit traction leave a strict contradiction. This proof uses no polar solution, no conormal approximation and no assumption that the incoming trace equals an exact Cauchy evolution from $x=0$.
 

@@ -24,11 +24,11 @@ For the protected design, choose the sampled latitude nearest $s=1.092$ in the 7
 
 The following independent world checks use 256 angles, 110 nominal radial cells with seam refinement, 230 cap steps, and 49 full geodesics with 280 steps. These are sampled geometric diagnostics; no continuous tube or fixed-metric limiting sequence follows.
 
-| Physical update | Accepted steps | Angular-gauge $G$ | $C$ | sampled $D$ | $CD$ | $\delta/D$ |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Curvature excess alone | 9 | .09549496 | 1.99190256 | 4.93314680 | 9.82634773 | .20014365 |
-| Curvature and mean-square Gram objective | 6 | .09821426 | 2.01669884 | 4.93314680 | 9.94867142 | .19797208 |
-| Mark constraint and pointwise Gram excess | 11 | .07142888 | 2.00844657 | 4.93314680 | 9.90796178 | .20276048 |
+Physical update|Accepted steps|Angular-gauge $G$|$C$|sampled $D$|$CD$|$\delta/D$
+-|-:|-:|-:|-:|-:|-:
+Curvature excess alone|9|.09549496|1.99190256|4.93314680|9.82634773|.20014365
+Curvature and mean-square Gram objective|6|.09821426|2.01669884|4.93314680|9.94867142|.19797208
+Mark constraint and pointwise Gram excess|11|.07142888|2.00844657|4.93314680|9.90796178|.20276048
 
 For the last state the sampled seven-mark bound is 1.00024720, cap Gram excess $8.90\,10^{-10}$, minimum optimized-center support .97879472, and the forward Jacobi minimum .448990. The lengths still span 1.847318 through 1.935301. The cap/world/phase properties needed by the question require a shared metric and a realized image-changing operation on the same body.
 

@@ -34,17 +34,17 @@
 
 每条查询保持原2048点物理 phi 网格。总行顺序为21个 LEFT 块后16个 MID 块，各块完整保留角索引0..2047；总75776行。LEFT fraction 仍0.17267316464601146；MID fraction 仍0.5，不能共用一条伪 fraction 身份。
 
-|范围|原35|当前37|
-|---|---|---|
-|LEFT/MID查询数|21/14|21/16|
-|完整角行|71680|75776|
-|去重实际 capture cell 数|22|24|
-|新实际 capture|—|489、490|
-|实际端点|463..488，共26|463..491，共29|
-|新端点|—|489、490、491|
-|完整 B 局部坐标|8791|9805|
-|原 baseline C 坐标|4059|4059|
-|原完整全局坐标|236036|236036|
+范围|原35|当前37
+-|-|-
+LEFT/MID查询数|21/14|21/16
+完整角行|71680|75776
+去重实际 capture cell 数|22|24
+新实际 capture|—|489、490
+实际端点|463..488，共26|463..491，共29
+新端点|—|489、490、491
+完整 B 局部坐标|8791|9805
+原 baseline C 坐标|4059|4059
+原完整全局坐标|236036|236036
 
 当前 capture cell 是以下24项，而不是所有463..490 cell均新增求导：
 
@@ -99,13 +99,13 @@ $$
 
 首次输入固定如下：
 
-|身份|原值|
-|---|---|
-|run/source|43677587785 / 918fdb11dbb7a424b6149b405e2c7fab3cc0c737|
-|artifact|14147700690 / visible-followup-condensedqp-43677587785-1|
-|完整ZIP字节/SHA256|809042943 / 9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a|
-|warm-001.json.gz|4927052 / b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67|
-|driver-status.json|3379453 / b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff|
+身份|原值
+-|-
+run/source|43677587785 / 918fdb11dbb7a424b6149b405e2c7fab3cc0c737
+artifact|14147700690 / visible-followup-condensedqp-43677587785-1
+完整ZIP字节/SHA256|809042943 / 9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a
+warm-001.json.gz|4927052 / b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67
+driver-status.json|3379453 / b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff
 
 原512247运输检查官方 artifact/source、全ZIP size/SHA、安全目录与选定两个原件的 size/SHA/CRC；不宣称解压或审计其它成员。真实原 status 是 original31 schema，accepted_warm_steps=1、optimization_progress=true，但 success=false、new_coupled_finite_acceptance=false。
 
@@ -177,17 +177,17 @@ Runner环境 ubuntu-24.04、Python3.12.14、numpy2.3.5/scipy1.17.0、BLAS线程1
 
 以下为九个运行文件。除workflow目标在.github/workflows，其他目标均在本课题computations。旧文件均不修改，所有来源的明确baseline commit是a7ce55798404fec8fb3638c0fbf083250c5363b2。
 
-|文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|geometry_20261115_thirty_seven_query_domain_operator.py|35648|2e189fbf48ddeb5bb2ffba60047ee544bc39b22c6fe5073a91dad6bb2a1074e3|82033da4ed72668fcbed3b03b2302093131d3904|
-|geometry_20261115_thirty_seven_query_condensed_warm.py|50236|293045c6e52ef7760f3e3f275aa6d7ec63f9d38ef070178932dcb9022e717ef4|8ccb5e727a742a1e0529fa5c34f64d6b947b3318|
-|geometry_20261115_thirty_seven_query_condensed_response.py|2625|b87385e38108cbb405bcdec00fb1bc55fd241428f5ca42464679aef18f6210da|d5d5c562860c1cb1529c432eb3554d3b84e3b925|
-|geometry_20261115_thirty_seven_query_collocation_observer_warm.py|16736|2f70133e81f235af4439a1d2b173be835532ae5e8521e3be5216ed2750bd8778|801cecbd63fe9ccd4782a1291237abc99ebdaad5|
-|root_20261115_thirty_seven_temporary_readout.py|26989|f5d598cdde4c46d2904eea2ef0d20b6009e8eb284ee9a2f6f18d20cbdfc582b7|411d351eae14e52d17acc486f82d6cc63a95efa1|
-|geometry_20261115_thirty_seven_temporary_batches.py|27012|0e5ded8435cd31b7dbedb31dc15a36239ca946f80a346c0c5104cb703f86a89d|cf10373b6b933cb026d159470dc09072ab9f1242|
-|public-thirty-seven-model-recipe.json|27755|f8a382475b48cd322b4f44c6a34047fe0552b14ee38832c99924edd08c5156ea|110f2cb1e6891efe19ddc2adeca3a0d52fdf7caa|
-|public-thirty-seven-batch-request.json|7901|4349e1b343bb655b18a233cb68a0f2a8a59bcfd929b06b3ac49e073ccaa2e295|675c2a88cbdbf3c40cfc8fe9da17c3757112bd93|
-|visible-larger-public-thirty-seven-batches.yml|9038|b0393ce72cc8b7d4204ec114bf4c053f802d7180d5971827ce8b2af8cea3b245|ba6a139fccdea9588c6988dbd26d5feea610121e|
+文件|bytes|SHA256|Git blob
+-|-:|-|-
+geometry_20261115_thirty_seven_query_domain_operator.py|35648|2e189fbf48ddeb5bb2ffba60047ee544bc39b22c6fe5073a91dad6bb2a1074e3|82033da4ed72668fcbed3b03b2302093131d3904
+geometry_20261115_thirty_seven_query_condensed_warm.py|50236|293045c6e52ef7760f3e3f275aa6d7ec63f9d38ef070178932dcb9022e717ef4|8ccb5e727a742a1e0529fa5c34f64d6b947b3318
+geometry_20261115_thirty_seven_query_condensed_response.py|2625|b87385e38108cbb405bcdec00fb1bc55fd241428f5ca42464679aef18f6210da|d5d5c562860c1cb1529c432eb3554d3b84e3b925
+geometry_20261115_thirty_seven_query_collocation_observer_warm.py|16736|2f70133e81f235af4439a1d2b173be835532ae5e8521e3be5216ed2750bd8778|801cecbd63fe9ccd4782a1291237abc99ebdaad5
+root_20261115_thirty_seven_temporary_readout.py|26989|f5d598cdde4c46d2904eea2ef0d20b6009e8eb284ee9a2f6f18d20cbdfc582b7|411d351eae14e52d17acc486f82d6cc63a95efa1
+geometry_20261115_thirty_seven_temporary_batches.py|27012|0e5ded8435cd31b7dbedb31dc15a36239ca946f80a346c0c5104cb703f86a89d|cf10373b6b933cb026d159470dc09072ab9f1242
+public-thirty-seven-model-recipe.json|27755|f8a382475b48cd322b4f44c6a34047fe0552b14ee38832c99924edd08c5156ea|110f2cb1e6891efe19ddc2adeca3a0d52fdf7caa
+public-thirty-seven-batch-request.json|7901|4349e1b343bb655b18a233cb68a0f2a8a59bcfd929b06b3ac49e073ccaa2e295|675c2a88cbdbf3c40cfc8fe9da17c3757112bd93
+visible-larger-public-thirty-seven-batches.yml|9038|b0393ce72cc8b7d4204ec114bf4c053f802d7180d5971827ce8b2af8cea3b245|ba6a139fccdea9588c6988dbd26d5feea610121e
 
 四科学源分别对该commit的同名thirty_five版本；helper/worker亦对应旧thirty_five basename。完整精确字符串替换清单及各文件unified diff可重建，六源码已逆变换逐字恢复公开baseline SHA。原85pin集合与原数学flags/parent tuple逐字段等同；最终workflow原shell/inline接线只加独立名字、当前pins和完整always-readback。
 

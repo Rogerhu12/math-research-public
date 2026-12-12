@@ -8,16 +8,16 @@ This note distinguishes three different disks: the old degree-18 density normal-
 
 The following eight UTF-8 sources are in `computations/south_6b811939/` at fixed commit `9d6392bec87735237c8c72f2d1642ba21c6639ed`.
 
-|File|Bytes|SHA-256|
-|---|---:|---|
-| `south_two_peak.js` | 5387 | `572e7d6646dc94a58b7ada071bfffe76138aef7634c7aa46c3616894951f7573` |
-| `north_word_for_south.js` | 1595 | `0c593126e5926c58f4f0f02c3cdef2e265780734bb2e0cf5488c748a3750091a` |
-| `south_cap_probe.js` | 5587 | `bbb047424d6ae65400402addfc06bce5d93fcbbc3aeeb672a27d8e814efa68e2` |
-| `south_cap_dense.js` | 3307 | `de1fc077d5220f9dabd0f755eb9a08563db63a0cf031f4afb17bb0976a5b230a` |
-| `south_three_centers.js` | 2093 | `1925b9e8fe10a706040cf155eb90cb57593317c439427efb4ce08c13a0ba1d3e` |
-| `south_pole_port.js` | 1040 | `a1a5426ef5ef5ab18d47b743faeaf1a6cf8080a7f54a464313aa0c22be90b6ad` |
-| `south_pole_audit.js` | 2258 | `299af65e36885d96673b8e371b792f0b59a6a9e5a88c0e1eacaa4557716540e1` |
-| `south_pole_cases.js` | 902 | `1c547b94b6a0e562b513c8219531d8758f7f2e4a79d7987090d676f583509cfa` |
+File|Bytes|SHA-256
+-|-:|-
+`south_two_peak.js`|5387|`572e7d6646dc94a58b7ada071bfffe76138aef7634c7aa46c3616894951f7573`
+`north_word_for_south.js`|1595|`0c593126e5926c58f4f0f02c3cdef2e265780734bb2e0cf5488c748a3750091a`
+`south_cap_probe.js`|5587|`bbb047424d6ae65400402addfc06bce5d93fcbbc3aeeb672a27d8e814efa68e2`
+`south_cap_dense.js`|3307|`de1fc077d5220f9dabd0f755eb9a08563db63a0cf031f4afb17bb0976a5b230a`
+`south_three_centers.js`|2093|`1925b9e8fe10a706040cf155eb90cb57593317c439427efb4ce08c13a0ba1d3e`
+`south_pole_port.js`|1040|`a1a5426ef5ef5ab18d47b743faeaf1a6cf8080a7f54a464313aa0c22be90b6ad`
+`south_pole_audit.js`|2258|`299af65e36885d96673b8e371b792f0b59a6a9e5a88c0e1eacaa4557716540e1`
+`south_pole_cases.js`|902|`1c547b94b6a0e562b513c8219531d8758f7f2e4a79d7987090d676f583509cfa`
 
 The full original sibling `reverse_6b811939/r389_inner_m_disk.js` has 7613 bytes, Git blob `cdd5f724fcc4c70c582a230671eb93135f4df83e`, SHA-256 `106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842`. The north producer imports the complete twelve-source module `reverse_6b811939/r389_two_cap_tail_cold.js`, whose independent seed and recursively imported sources are pinned at `828add2004e9f609ac119ee948ee6a9c6eae304b` and fully identified in the [two-cap source manifest](2026-12-07-two-cap-full-angular-tail-and-cartesian-audit.md). Those sources are also present at the newer pin. No generated observations or Newton states are needed for any command below. Node.js alone suffices.
 
@@ -60,13 +60,13 @@ The complete nine independent density parameters are
 
 The literal formula in `south_two_peak.js` constructs positive weights from these parameters, normalizes the endpoint integral, and returns the entire polar conformal factor and curvature. This full metric is unchanged in all five levels. The boundary problem prescribes precisely the seven coefficients displayed above, with every additional nonmean normal coefficient equal to zero. The mean normal curvature is an output. The complete $J=19$ north trace contains other modes and is not the same boundary condition.
 
-| $J$ | Radial order | Physical angles / radial steps | Actual Gram | Actual $C$ | Field Gauss residual |
-|---:|---:|---:|---:|---:|---:|
-|7|19|128 / 150|0.00000951752355144|2.36171340602|0.00760147614770|
-|9|21|256 / 220|0.00000195479651110|2.36417830895|0.00223360656618|
-|11|23|256 / 260|3.60455681303e-7|2.36567857284|0.000249459253547|
-|13|25|256 / 280|1.02927739609e-7|2.36582782414|0.0000689289186857|
-|15|27|512 / 330|1.88283867386e-8|2.36612144295|0.0000308933390236|
+$J$|Radial order|Physical angles / radial steps|Actual Gram|Actual $C$|Field Gauss residual
+-:|-:|-:|-:|-:|-:
+7|19|128 / 150|0.00000951752355144|2.36171340602|0.00760147614770
+9|21|256 / 220|0.00000195479651110|2.36417830895|0.00223360656618
+11|23|256 / 260|3.60455681303e-7|2.36567857284|0.000249459253547
+13|25|256 / 280|1.02927739609e-7|2.36582782414|0.0000689289186857
+15|27|512 / 330|1.88283867386e-8|2.36612144295|0.0000308933390236
 
 All five levels actually returned. At the last level the independently integrated mean is $.7285266682434823$, while $m_2=-.6393282212413643$ and $m_4=.45933364249337694$. One common north/south registration gives the full-circle maximum discrepancies
 $$
@@ -108,16 +108,16 @@ node computations/south_6b811939/south_pole_cases.js n
 
 The four levels use $(J,N,Q,\mathrm{steps})=(7,17,128,160)$, $(9,20,256,210)$, $(11,23,256,240)$, $(13,26,256,280)$. Each fit requires the final polar isotropy residual below $5\cdot10^{-13}$.
 
-| Chart | $J$ | Solved first coefficient | Actual Gram | Actual $C$ | Field Gauss residual |
-|---|---:|---:|---:|---:|---:|
-|m|7|0.000446420952195|0.00000699969147799|1.43074021446|0.00145509196888|
-|m|9|0.000446447890166|0.00000114379196065|1.43067096126|0.000218816345585|
-|m|11|0.000446444708727|2.50764437271e-7|1.43073826345|0.0000811517843865|
-|m|13|0.000446443533215|1.13046660866e-7|1.43072051128|0.0000426465902648|
-|n|7|0.0134091247919|0.0000117491551970|1.49534757784|0.00469793196705|
-|n|9|0.0134086986960|0.00000431935228828|1.49544770745|0.00118455351734|
-|n|11|0.0134086313297|2.20738624490e-7|1.49544773059|0.000245414854639|
-|n|13|0.0134086325257|7.27233355757e-8|1.49542428826|0.0000215980346089|
+Chart|$J$|Solved first coefficient|Actual Gram|Actual $C$|Field Gauss residual
+-|-:|-:|-:|-:|-:
+m|7|0.000446420952195|0.00000699969147799|1.43074021446|0.00145509196888
+m|9|0.000446447890166|0.00000114379196065|1.43067096126|0.000218816345585
+m|11|0.000446444708727|2.50764437271e-7|1.43073826345|0.0000811517843865
+m|13|0.000446443533215|1.13046660866e-7|1.43072051128|0.0000426465902648
+n|7|0.0134091247919|0.0000117491551970|1.49534757784|0.00469793196705
+n|9|0.0134086986960|0.00000431935228828|1.49544770745|0.00118455351734
+n|11|0.0134086313297|2.20738624490e-7|1.49544773059|0.000245414854639
+n|13|0.0134086325257|7.27233355757e-8|1.49542428826|0.0000215980346089
 
 Both four-level calculations actually returned. The metric has $\lambda(0)=3.2548378204993655$ and $K(0)=.3692048979927261$. The final means are $.730168420230153$ in the mixed chart and $.7202777137864632$ in the normal chart. These caps are different objects; neither complete boundary is the strong north trace.
 

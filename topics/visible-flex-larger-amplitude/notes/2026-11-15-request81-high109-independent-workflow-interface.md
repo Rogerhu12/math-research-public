@@ -12,10 +12,10 @@
 
 触发器仅监听后一请求文件；独立 `high109` job、独立 concurrency group 不改第 80 轮的 small-core 工作流。请求固定第 81 轮，`lanes=["high109"]`。发布复用已存在的 `smallcoreresonance` lane，只是沿用原件发布目录，不把高模结果冒作低三参数求根结果。
 
-| 文件 | 字节数 | SHA-256 |
-| --- | ---: | --- |
-| `visible-larger-public-high-core-two-end.yml` | 14124 | `fa8b7fe51f3f4a12a0dd826874310bcb943bdac8c45fa2dab58e9124a81be641` |
-| `public-high-core-two-end-request.json` | 13808 | `4fdfe80c8140707d627ab22ba33971ea593c81060478e32d7ea1c37ad88f479e` |
+文件|字节数|SHA-256
+-|-:|-
+`visible-larger-public-high-core-two-end.yml`|14124|`fa8b7fe51f3f4a12a0dd826874310bcb943bdac8c45fa2dab58e9124a81be641`
+`public-high-core-two-end-request.json`|13808|`4fdfe80c8140707d627ab22ba33971ea593c81060478e32d7ea1c37ad88f479e`
 
 上表与随稿静态收据逐字对应。
 
@@ -23,12 +23,12 @@
 
 父计算固定实际第 78 轮 run `43662193286`、source `11b5d25c436d84d734a73d4609092bde749daea5`。工作流读取实际四件：
 
-| 相对父目录文件 | 字节数 | SHA-256 |
-| --- | ---: | --- |
-| `request78-input-and-source-identity.json` | 28516 | `57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58` |
-| `resonance/resonance-status.json` | 50438 | `09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40` |
-| `resonance/circle-reference.json.gz` | 139996 | `6c56f190c6e07538582bc6271caa6abe9d8eb5c59362579b8f87ee6d13f8afb1` |
-| `resonance/complete-scalar-domain.json.gz` | 79207 | `8efa0be35549651bf8f8369cf7587c0b7cda240cebad67569686a9be9242be71` |
+相对父目录文件|字节数|SHA-256
+-|-:|-
+`request78-input-and-source-identity.json`|28516|`57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58`
+`resonance/resonance-status.json`|50438|`09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40`
+`resonance/circle-reference.json.gz`|139996|`6c56f190c6e07538582bc6271caa6abe9d8eb5c59362579b8f87ee6d13f8afb1`
+`resonance/complete-scalar-domain.json.gz`|79207|`8efa0be35549651bf8f8369cf7587c0b7cda240cebad67569686a9be9242be71`
 
 父目录是公开仓库 `notes/public-actions-43662193286-1-smallcoreresonance/`。四件在新科学启动前逐字复制到新 artifact 的 `parent78-original/`，保持压缩文件原字节。固定参数仅从实际保存状态读取并交叉核对，不再优化：
 

@@ -16,25 +16,25 @@ The unchanged transport kernel is `exact_20261114_fetch_pinned_public_artifact.p
 
 The complete public archive tuple is:
 
-| Field | Exact value |
-|---|---|
-| Repository | `Rogerhu12/math-research-public` |
-| Original run | `43637356027` |
-| Original source commit | `adbdf144b14ae7adc71df09948a5c05f8a30e8b8` |
-| Artifact ID | `14130547938` |
-| Artifact name | `visible-mainline-dampedchain-43637356027-1` |
-| Complete ZIP bytes | `845612536` |
-| Complete ZIP SHA256 | `226227489fb0e4111061ac03c8bfe204a8a53cda16e6bb731d2656569288aec8` |
+Field|Exact value
+-|-
+Repository|`Rogerhu12/math-research-public`
+Original run|`43637356027`
+Original source commit|`adbdf144b14ae7adc71df09948a5c05f8a30e8b8`
+Artifact ID|`14130547938`
+Artifact name|`visible-mainline-dampedchain-43637356027-1`
+Complete ZIP bytes|`845612536`
+Complete ZIP SHA256|`226227489fb0e4111061ac03c8bfe204a8a53cda16e6bb731d2656569288aec8`
 
 Every selected archive path begins with `native-damped-chain-qr/`. The five original files are:
 
-| Relative file under that prefix | Original bytes | Original SHA256 |
-|---|---:|---|
-| `result.json.gz` | 4712 | `c6feb54847e96778b076076ba17b4ccd666c2548c72f8c36414b2897d176cdc1` |
-| `input-binding.json.gz` | 335715 | `32cb5a0b92ab4ce642b65c0b75ba010ff26dcab5cbf77b1b847b5b469ea5279f` |
-| `output-array-manifest.json.gz` | 133187 | `8a77b6b6365562ae3d41b3ff4832576f0bd880f41f2b5ed0a8fdefa86a650401` |
-| `large-arrays/complete-old-node-restricted-delta.f64le` | 1033984 | `5b6e7bb4205ce79c6d0f20b63e491def9747e95a3272e8add1712595ea1c4a85` |
-| `restricted-original-node-direction.json.gz` | 1590751 | `691d2b98bbd767c7c524bc9e7d6dd287067a0e9283939401d8b80bf028d72d84` |
+Relative file under that prefix|Original bytes|Original SHA256
+-|-:|-
+`result.json.gz`|4712|`c6feb54847e96778b076076ba17b4ccd666c2548c72f8c36414b2897d176cdc1`
+`input-binding.json.gz`|335715|`32cb5a0b92ab4ce642b65c0b75ba010ff26dcab5cbf77b1b847b5b469ea5279f`
+`output-array-manifest.json.gz`|133187|`8a77b6b6365562ae3d41b3ff4832576f0bd880f41f2b5ed0a8fdefa86a650401`
+`large-arrays/complete-old-node-restricted-delta.f64le`|1033984|`5b6e7bb4205ce79c6d0f20b63e491def9747e95a3272e8add1712595ea1c4a85`
+`restricted-original-node-direction.json.gz`|1590751|`691d2b98bbd767c7c524bc9e7d6dd287067a0e9283939401d8b80bf028d72d84`
 
 These total 3098349 extracted original bytes, excluding the new transport receipt. The four last files are the exact `input_binding`, `array_manifest`, `restricted_old_node_delta` and `restricted_direction_checkpoint` descriptors in the original result. After their complete byte checks, the adapter reads the small original result and verifies those four descriptor path/size/SHA triples. The restricted array descriptor must retain its recorded `<f8`, C order and `[577,224]` shape. This checks the descriptor; it does not recompute the array's numerical meaning.
 

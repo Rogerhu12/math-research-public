@@ -6,9 +6,9 @@
 
 ## 1. 冻结件与实际 API
 
-|文件|字节|SHA256|
-|---|---:|---|
-|`computations/geometry_20261116_current_C_complete_multitime_display.py`|41,002|`f3211ba9d74cf2be99d47fe56fcbd5526e8143f8a114364ffdc725382c286bf3`|
+文件|字节|SHA256
+-|-:|-
+`computations/geometry_20261116_current_C_complete_multitime_display.py`|41,002|`f3211ba9d74cf2be99d47fe56fcbd5526e8143f8a114364ffdc725382c286bf3`
 
 source schema：`R461-current-accurate-closed-multitime-display-v1`。
 
@@ -34,30 +34,30 @@ python "$COMPUTATIONS/geometry_20261116_current_C_complete_multitime_display.py"
 
 以下键不允许用一个删除后旧摘要替代其实际文件。
 
-|键|合同|
-|---|---|
-|`schema`|上述 input schema|
-|`repository`|`Rogerhu12/math-research-public`|
-|`run_id`, `source_commit`|本次实际 `GITHUB_RUN_ID`/`GITHUB_SHA`|
-|`namespace`|已存在的真实 `RUNNER_TEMP` 子目录|
-|`out`|namespace 内尚不存在的新目录，不覆盖 shared 输入树|
-|`computations`|实际本 checkout 的公开源目录|
-|`proof_directory`|实际 `results` 目录，供准确 cut loader 核 R416 原证明|
-|`origin_launch_directory`|原193、joint203 或 actual202205 本 job launcher 目录|
-|`origin_launch_result_sha256`|上一行真实 `result.json` 的 SHA256|
-|`job_deadline`, `job_deadline_sha256`|原 launcher 实际消费的同一 clock 文件及 SHA|
-|`field_family`|`current112`、`resolution112` 或 `completeM`，显式选择|
-|`shared_directory`, `shared_result_sha256`|真实当前 shared producer 目录和其 `result.json` SHA|
-|`atlas`, `atlas_sha256`|同源真实 `original-cuff-target-atlas.json` 及 SHA|
-|`checkpoint_directory`|可选；若提供必须是 namespace 内真实当前 checkpoint；未提供沿 actual shared result 的目录|
+键|合同
+-|-
+`schema`|上述 input schema
+`repository`|`Rogerhu12/math-research-public`
+`run_id`, `source_commit`|本次实际 `GITHUB_RUN_ID`/`GITHUB_SHA`
+`namespace`|已存在的真实 `RUNNER_TEMP` 子目录
+`out`|namespace 内尚不存在的新目录，不覆盖 shared 输入树
+`computations`|实际本 checkout 的公开源目录
+`proof_directory`|实际 `results` 目录，供准确 cut loader 核 R416 原证明
+`origin_launch_directory`|原193、joint203 或 actual202205 本 job launcher 目录
+`origin_launch_result_sha256`|上一行真实 `result.json` 的 SHA256
+`job_deadline`, `job_deadline_sha256`|原 launcher 实际消费的同一 clock 文件及 SHA
+`field_family`|`current112`、`resolution112` 或 `completeM`，显式选择
+`shared_directory`, `shared_result_sha256`|真实当前 shared producer 目录和其 `result.json` SHA
+`atlas`, `atlas_sha256`|同源真实 `original-cuff-target-atlas.json` 及 SHA
+`checkpoint_directory`|可选；若提供必须是 namespace 内真实当前 checkpoint；未提供沿 actual shared result 的目录
 
 原 origin tuple 不靠 namespace 名称猜测：
 
-|launcher schema|launcher SHA256|原 clock schema|
-|---|---|---|
-|`current-C-continuous-ten-full453-frozen450-owned-process-launch-v1`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`request193-owned-job-science-deadline-v1`|
-|`current-C-continuous-ten-joint-full453-frozen450-owned-process-launch-v1`|`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`request203-owned-job-science-deadline-v1`|
-|`R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1`|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`request205-owned-job-science-deadline-v1`|
+launcher schema|launcher SHA256|原 clock schema
+-|-|-
+`current-C-continuous-ten-full453-frozen450-owned-process-launch-v1`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`request193-owned-job-science-deadline-v1`
+`current-C-continuous-ten-joint-full453-frozen450-owned-process-launch-v1`|`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`request203-owned-job-science-deadline-v1`
+`R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1`|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`request205-owned-job-science-deadline-v1`
 
 input clock receipt 逐 bytes/SHA 对照 `origin.actual_job_deadline`；再核该 clock 的 run/SHA、recipe SHA、18,900 s 原 science 和 2,700 s 原 readback reserve。没有一个新的 display start 能延长原绝对截止。
 
@@ -65,20 +65,20 @@ input clock receipt 逐 bytes/SHA 对照 `origin.actual_job_deadline`；再核�
 
 ## 3. 精度、工作量与预算字段
 
-|键|默认或要求|真实含义|
-|---|---|---|
-|`times`|缺省 `["0","1/2","1"]`|1–16 个互异准确有理时间词，位于 `[0,1]`；仅显示抽样|
-|`angular_frame`|缺省 `physical-angle-image`|可选另一个值 `first-material`|
-|`grid.prefix_intervals`|缺省 8|prefix 显示径向区间数|
-|`grid.tail_intervals`|缺省 8|tail 均匀显示径向区间数，另纳真实 inner/cut-start/cut/cuff|
-|`grid.cap_intervals`|缺省 4|帽径向显示区间数，外圈与极点明确|
-|`grid.angular_intervals`|缺省 32|完整参数圆上的显示角点数，至少 3|
-|`precision.interval_bits`|必填，16–4096 整数|当前原 interval interpreter 的精度|
-|`precision.sqrt_bits`|必填，1–4096 整数|原 accurate cut rational sqrt 精度|
-|`precision.max_inverse_steps`|必填，0–4096 整数|R457 inverse inclusion 的有限可选收缩次数；不要求指定宽度|
-|`budget.seconds`|必填正数|本显示的工作秒数，仍受原 science 剩余钟限制|
-|`budget.shutdown_seconds`|必填正数|原 science 结束前留给本 consumer 返回的 reserve|
-|`budget.min_free_bytes`|必填非负整数|当前输出卷的实际可用空间预留|
+键|默认或要求|真实含义
+-|-|-
+`times`|缺省 `["0","1/2","1"]`|1–16 个互异准确有理时间词，位于 `[0,1]`；仅显示抽样
+`angular_frame`|缺省 `physical-angle-image`|可选另一个值 `first-material`
+`grid.prefix_intervals`|缺省 8|prefix 显示径向区间数
+`grid.tail_intervals`|缺省 8|tail 均匀显示径向区间数，另纳真实 inner/cut-start/cut/cuff
+`grid.cap_intervals`|缺省 4|帽径向显示区间数，外圈与极点明确
+`grid.angular_intervals`|缺省 32|完整参数圆上的显示角点数，至少 3
+`precision.interval_bits`|必填，16–4096 整数|当前原 interval interpreter 的精度
+`precision.sqrt_bits`|必填，1–4096 整数|原 accurate cut rational sqrt 精度
+`precision.max_inverse_steps`|必填，0–4096 整数|R457 inverse inclusion 的有限可选收缩次数；不要求指定宽度
+`budget.seconds`|必填正数|本显示的工作秒数，仍受原 science 剩余钟限制
+`budget.shutdown_seconds`|必填正数|原 science 结束前留给本 consumer 返回的 reserve
+`budget.min_free_bytes`|必填非负整数|当前输出卷的实际可用空间预留
 
 默认的小网格不承诺画面足够美观、误差足够小或可完成的运行时。未来 host 应选择轻量显示预算，不能为显示把原 scientific/cleanup/readback 时间挪用。没有预选 actual parent、$τ$、K、held witness 或 refinement 倍数。
 
@@ -120,26 +120,26 @@ B 不存在时不伪造第一材料，且不因此否决现有 metric/reach/held
 
 每族仅加载自己明确选出的 accurate cut/atlas/caps，不能把同路径第一次导入的另一个 `Shared` class 冒当前 owner。R417/变体已按真实 `type(A).__module__` 绑定，原 class 所有权修复保留。
 
-|角色|`current112`|
-|---|---|
-|accurate cut|`geometry_20261115_current_C_accurate_cut_patch.py` / `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
-|shared|`geometry_20261115_current_C_ten450_shared_field.py` / `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`|
-|atlas|`geometry_20261115_current_C_original_cuff_target_atlas.py` / `02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
-|caps|`geometry_20261115_current_C_ten450_fixed_cap_balls.py` / `0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
+角色|`current112`
+-|-
+accurate cut|`geometry_20261115_current_C_accurate_cut_patch.py` / `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`
+shared|`geometry_20261115_current_C_ten450_shared_field.py` / `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`
+atlas|`geometry_20261115_current_C_original_cuff_target_atlas.py` / `02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`
+caps|`geometry_20261115_current_C_ten450_fixed_cap_balls.py` / `0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`
 
-|角色|`resolution112`|
-|---|---|
-|accurate cut|`geometry_20261116_current_C_resolution_accurate_cut_patch.py` / `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`|
-|shared|`geometry_20261116_current_C_ten450_resolution_shared_field.py` / `1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`|
-|atlas|`geometry_20261116_current_C_resolution_original_cuff_atlas.py` / `d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`|
-|caps|`geometry_20261116_current_C_resolution_fixed_cap_balls.py` / `ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`|
+角色|`resolution112`
+-|-
+accurate cut|`geometry_20261116_current_C_resolution_accurate_cut_patch.py` / `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`
+shared|`geometry_20261116_current_C_ten450_resolution_shared_field.py` / `1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`
+atlas|`geometry_20261116_current_C_resolution_original_cuff_atlas.py` / `d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`
+caps|`geometry_20261116_current_C_resolution_fixed_cap_balls.py` / `ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`
 
-|角色|`completeM`|
-|---|---|
-|accurate cut|`geometry_20261116_current_C_M_accurate_cut_patch.py` / `747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492`|
-|shared|`geometry_20261116_current_C_ten_M_shared_field.py` / `db1f6fd39bef3d9ce2543276771cbcea1c2432a7221b8f295ed5b553b2171f87`|
-|atlas|`geometry_20261116_current_C_M_original_cuff_atlas.py` / `97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621`|
-|caps|`geometry_20261116_current_C_M_fixed_cap_balls.py` / `21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a`|
+角色|`completeM`
+-|-
+accurate cut|`geometry_20261116_current_C_M_accurate_cut_patch.py` / `747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492`
+shared|`geometry_20261116_current_C_ten_M_shared_field.py` / `db1f6fd39bef3d9ce2543276771cbcea1c2432a7221b8f295ed5b553b2171f87`
+atlas|`geometry_20261116_current_C_M_original_cuff_atlas.py` / `97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621`
+caps|`geometry_20261116_current_C_M_fixed_cap_balls.py` / `21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a`
 
 共同材料 helper：`geometry_20261116_current_C_actual202_M_common_material_phase.py` / `059d0df3ab5957b8ba5adf69e305ee4663ba06378242fe4c5f2116bab437af41`，已发布 R457。
 
@@ -202,18 +202,18 @@ piece 编码：0=prefix，1=native/collar，2=upper cap（含上 cuff），3=low
 
 具体原字段：
 
-|字段|范围|
-|---|---|
-|`angle_inclusions_completed` / `planned_angle_inclusions`|完成的材料 inverse 包含地址前缀|
-|`ring_pairs_completed` / `planned_ring_pairs`|以 upper-ring-major 顺序的上下点对；首 equator 共用一个顶点|
-|`poles_completed`|下/上极点完整前缀|
-|`active_interpreter_calls`, `cap_graph_calls`|实际 source 调用数量|
-|`inverse_maximum_iterations`, `inverse_stop_counts`|实际可选包含收缩终态，不是接受门|
-|`inverse_enclosure_width_upper`|已形成 inverse 区间宽度的实际向上最大值|
-|`pending`|当前剩余角/点对/pole 地址范围及全部未起时间后缀|
-|`resource_partial`, `external_interruption`, `error`|真实资源、信号、类型/message/traceback 分开|
-|`vertex_error_statistics_initialized`|当前 partial frame 若在统计对象建立前中断，明确 false 且 vertex_errors 为 null；不伪造统计|
-|`owned_files`|返回时实际存在的 owned 文件 size/SHA，含 partial 文件|
+字段|范围
+-|-
+`angle_inclusions_completed` / `planned_angle_inclusions`|完成的材料 inverse 包含地址前缀
+`ring_pairs_completed` / `planned_ring_pairs`|以 upper-ring-major 顺序的上下点对；首 equator 共用一个顶点
+`poles_completed`|下/上极点完整前缀
+`active_interpreter_calls`, `cap_graph_calls`|实际 source 调用数量
+`inverse_maximum_iterations`, `inverse_stop_counts`|实际可选包含收缩终态，不是接受门
+`inverse_enclosure_width_upper`|已形成 inverse 区间宽度的实际向上最大值
+`pending`|当前剩余角/点对/pole 地址范围及全部未起时间后缀
+`resource_partial`, `external_interruption`, `error`|真实资源、信号、类型/message/traceback 分开
+`vertex_error_statistics_initialized`|当前 partial frame 若在统计对象建立前中断，明确 false 且 vertex_errors 为 null；不伪造统计
+`owned_files`|返回时实际存在的 owned 文件 size/SHA，含 partial 文件
 
 网格地址由实际 `display-plan.json` 唯一定义，未访范围不靠猜测一个未来成功 parent。连续空间/时间不属于离散 display 计划，始终明标未证；它不是一个被遗漏后伪称已访的表。
 

@@ -19,11 +19,11 @@
 
 原十五入口、原 residual、原优化引擎文件分别保持：
 
-| 原文件 | SHA256 |
-|---|---|
-| `geometry_20261114_fifteen_query_condensed_warm.py` | `f1310edc94fb3a9c9f95b5dad98e7073c1879997b9a9bdf06c5028e91f83351e` |
-| `geometry_20261114_constrained_collocation.py` | `70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8` |
-| `geometry_20261114_full_angle_projection_warm.py` | `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152` |
+原文件|SHA256
+-|-
+`geometry_20261114_fifteen_query_condensed_warm.py`|`f1310edc94fb3a9c9f95b5dad98e7073c1879997b9a9bdf06c5028e91f83351e`
+`geometry_20261114_constrained_collocation.py`|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`
+`geometry_20261114_full_angle_projection_warm.py`|`7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152`
 
 ## 2. 原数组、行序和分量
 
@@ -44,13 +44,13 @@ $$
 
 当 $M=112$、$n=338$ 时，原物理状态索引为：
 
-| 索引 $k$ | 分量 | 基函数 / 角频率 |
-|---|---|---|
-| 0 | $r_0$ | 常数 |
-| $1\ldots112$ | $r_k$ | $\cos(2k\phi)$ |
-| $113\ldots224$ | $t_{k-112}$ | $\sin(2(k-112)\phi)$ |
-| 225 | $z_0$ | 常数 |
-| $226\ldots337$ | $z_{k-225}$ | $\cos(2(k-225)\phi)$ |
+索引 $k$|分量|基函数 / 角频率
+-|-|-
+0|$r_0$|常数
+$1\ldots112$|$r_k$|$\cos(2k\phi)$
+$113\ldots224$|$t_{k-112}$|$\sin(2(k-112)\phi)$
+225|$z_0$|常数
+$226\ldots337$|$z_{k-225}$|$\cos(2(k-225)\phi)$
 
 每个完整物理 argmax 保存 `interval`、两节点号、原 `x[j]` / `x[j+1]` / `h[j]` / `mid[j]`、分量族与模号、完整 residual 行号、原 signed/absolute value、以及原同分量 `yL/yR/fL/fR/fm/middle`。这些全是读取现成数组，不调用 scalar profile 或几何求值。
 

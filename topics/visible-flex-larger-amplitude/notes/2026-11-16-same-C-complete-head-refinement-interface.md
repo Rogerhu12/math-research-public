@@ -22,13 +22,13 @@ source schema：`R489-same-job-same-C-complete-head-and-cut-refinement-v1`；输
 
 ## 2. 直接与递归依赖
 
-|角色|文件|固定 SHA256|
-|---|---|---|
-|原完整 C|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
-|原完整 cut 读取|`geometry_20261115_stored_C_v3_cut_twojet_readout.py`|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`|
-|原 OwnedChild|`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py`|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`|
-|实际已注册时钟 owner|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|
-|该真实来源的 driver|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|
+角色|文件|固定 SHA256
+-|-|-
+原完整 C|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+原完整 cut 读取|`geometry_20261115_stored_C_v3_cut_twojet_readout.py`|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`
+原 OwnedChild|`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py`|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`
+实际已注册时钟 owner|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`
+该真实来源的 driver|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`
 
 `computations` 必须为新源的真实 `HERE`，这些文件均须实际存在并核SHA。没有运行时下载源码、覆写旧文件或把新视图贴旧source标签。
 
@@ -40,31 +40,31 @@ source schema：`R489-same-job-same-C-complete-head-and-cut-refinement-v1`；输
 
 `run` 读取一份完整JSON及其实际SHA。顶层至少包含以下字段；不提供未来数据占位JSON。
 
-|字段|必需实际值|
-|---|---|
-|`schema`|`R489-same-job-same-C-complete-head-and-cut-refinement-v1-input-v1`|
-|`repository`, `run_id`, `source_commit`|当前公开Actions实际身份；原对象的run/source也逐个一致|
-|`computations`|新source真实所在目录，与原完整科学闭包同目录|
-|`namespace`|原同job、位于RUNNER_TEMP内的真实namespace|
-|`out`|namespace内尚不存在的R489输出目录，不能包含原C、输入或源码|
-|`source_topic`|原同namespace已恢复的source-topic，原source-origin SHA须同baseline|
-|`clock.launch_result`|真实原launch `result.json` 的 `{file,bytes,sha256}`|
-|`clock.actual_job_deadline`|该launch实际记录的deadline文件 `{file,bytes,sha256}`|
-|`baseline_C`|`{directory,result_sha256}`，真实原f12f result和完整input-binding|
-|`baseline_cut`|原1c39实际 `cut-twojet-readout.json` 的 `{file,bytes,sha256}`|
-|`original_inputs`|下列五角色的完整 `{file,bytes,sha256}`|
-|`head_work`|原十一工作字段全部显式给出|
-|`resources`|整阶段、cut读取、shutdown和临时磁盘的四资源字段|
+字段|必需实际值
+-|-
+`schema`|`R489-same-job-same-C-complete-head-and-cut-refinement-v1-input-v1`
+`repository`, `run_id`, `source_commit`|当前公开Actions实际身份；原对象的run/source也逐个一致
+`computations`|新source真实所在目录，与原完整科学闭包同目录
+`namespace`|原同job、位于RUNNER_TEMP内的真实namespace
+`out`|namespace内尚不存在的R489输出目录，不能包含原C、输入或源码
+`source_topic`|原同namespace已恢复的source-topic，原source-origin SHA须同baseline
+`clock.launch_result`|真实原launch `result.json` 的 `{file,bytes,sha256}`
+`clock.actual_job_deadline`|该launch实际记录的deadline文件 `{file,bytes,sha256}`
+`baseline_C`|`{directory,result_sha256}`，真实原f12f result和完整input-binding
+`baseline_cut`|原1c39实际 `cut-twojet-readout.json` 的 `{file,bytes,sha256}`
+`original_inputs`|下列五角色的完整 `{file,bytes,sha256}`
+`head_work`|原十一工作字段全部显式给出
+`resources`|整阶段、cut读取、shutdown和临时磁盘的四资源字段
 
 `original_inputs` 的准确key为：
 
-|输入key|对应原input-binding|原CLI|
-|---|---|---|
-|`config`|`config`|`--config/--config-sha256`|
-|`ledger_ready`|`calibration_ledger`|`--ledger-ready/--ledger-ready-sha256`|
-|`stored_ready`|`stored_reference`|`--stored-ready/--stored-ready-sha256`|
-|`queries`|`query_input`|`--queries/--queries-sha256`|
-|`proof`|`proof`|`--proof`；其真实receipt仍逐字节核对|
+输入key|对应原input-binding|原CLI
+-|-|-
+`config`|`config`|`--config/--config-sha256`
+`ledger_ready`|`calibration_ledger`|`--ledger-ready/--ledger-ready-sha256`
+`stored_ready`|`stored_reference`|`--stored-ready/--stored-ready-sha256`
+`queries`|`query_input`|`--queries/--queries-sha256`
+`proof`|`proof`|`--proof`；其真实receipt仍逐字节核对
 
 五角色的实际字节/SHA均须与baseline input-binding一致，不只是文件名或历史fingerprint。原query recipe的point/whole集合、顺序、闭端点和原binary cut原样保留；完整recipe亦保存到新结果。
 
@@ -74,19 +74,19 @@ baseline可以是原生产器诚实返回的partial，但部分对象不被当�
 
 `head_work` 必须恰有以下十一key；它们原样转为同名连字符CLI。整数/位数合法范围继续由原f12f参数检查负责，不设额外科学宽度门。
 
-|key|原意义|
-|---|---|
-|`precision_bits`|区间求值工作精度|
-|`integral_absolute_bits`|六primitive绝对full-width工作目标|
-|`integral_relative_bits`|六primitive相对full-width工作目标|
-|`analytic_guard_bits`|原analytic guard|
-|`integral_evaluation_limit`|原Acb evaluation资源|
-|`value_width_bits`|原query E值工作目标；不是E_r/E_rr目标|
-|`max_depth`|原积分细分深度|
-|`query_depth`|原闭逆像细分深度|
-|`max_panels`|原primitive panels资源|
-|`max_query_nodes`|原query nodes资源|
-|`budget_seconds`|原f12f内部工作预算请求值|
+key|原意义
+-|-
+`precision_bits`|区间求值工作精度
+`integral_absolute_bits`|六primitive绝对full-width工作目标
+`integral_relative_bits`|六primitive相对full-width工作目标
+`analytic_guard_bits`|原analytic guard
+`integral_evaluation_limit`|原Acb evaluation资源
+`value_width_bits`|原query E值工作目标；不是E_r/E_rr目标
+`max_depth`|原积分细分深度
+`query_depth`|原闭逆像细分深度
+`max_panels`|原primitive panels资源
+`max_query_nodes`|原query nodes资源
+`budget_seconds`|原f12f内部工作预算请求值
 
 深定义不由输入选择，始终传 `--deep-definition original-exact-root-family`。原1440/six与全部查询不因新预算变动而减少。
 

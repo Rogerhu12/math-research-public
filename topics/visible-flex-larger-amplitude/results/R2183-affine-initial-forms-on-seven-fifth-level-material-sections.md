@@ -6,15 +6,15 @@
 
 Reuse the twelve positive-time physical position fields and the last saved R2265 weights at the chosen times. The training grid has 143 shoulder radii, 97 disk radii and 107 quadrant angles, with interior offset .313. The independent grid has 251 shoulder radii, 171 disk radii and 181 angles, offset .697. Both include the boundaries. The reported physical metric is the induced Gram matrix at the actual initial position, including the fitted initial affine change in the last column. The figures are the larger absolute generalized eigenvalue, in ppb. The two fitted columns are joint seven-time minimax fits, so a section that was originally far below the overall peak can become worse.
 
-| Physical time | Original | Fix initial surface | Change one common initial surface |
-|---:|---:|---:|---:|
-| $5/256$ | 1.570326 | 1.573015 | 1.568879 |
-| .015225383132953851 | 1.074521 | 1.540071 | 1.548166 |
-| .2730435313490123 | .687704 | 1.543188 | 1.560989 |
-| .5 | .427866 | 1.520933 | 1.539460 |
-| .51953125 | .894057 | 1.543718 | 1.548502 |
-| .7566990905482439 | .568298 | 1.564123 | 1.550642 |
-| 1 | .545307 | 1.534997 | 1.553160 |
+Physical time|Original|Fix initial surface|Change one common initial surface
+-:|-:|-:|-:
+$5/256$|1.570326|1.573015|1.568879
+.015225383132953851|1.074521|1.540071|1.548166
+.2730435313490123|.687704|1.543188|1.560989
+.5|.427866|1.520933|1.539460
+.51953125|.894057|1.543718|1.548502
+.7566990905482439|.568298|1.564123|1.550642
+1|.545307|1.534997|1.553160
 
 The measured reduction with the shared new initial surface is less than $.00145$ ppb. These seven times use a different spatial grid from the 519-time R2265 audit. The fitted states are seven slices. They do not define a new continuous movie between those slices.
 

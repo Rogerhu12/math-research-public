@@ -14,12 +14,12 @@ $$
 $$
 The displayed bows are the exact binary coefficients of the original finite path specification. Their interval integration encloses the corresponding literal binary reals. The table gives true continuous length upper bounds.
 
-| Saddle $i$ | Hard $j$ | $b$ | Integer weight | Initial path length |
-|---:|---:|---:|---:|---:|
-| 14 | 29 | $.2$ | 17450479 | $<.817388$ |
-| 54 | 69 | $.2$ | 17450455 | $<.891472$ |
-| 5 | 73 | $-.2$ | 32549539 | $<.650728$ |
-| 45 | 33 | $-.2$ | 32549526 | $<.620090$ |
+Saddle $i$|Hard $j$|$b$|Integer weight|Initial path length
+-:|-:|-:|-:|-:
+14|29|$.2$|17450479|$<.817388$
+54|69|$.2$|17450455|$<.891472$
+5|73|$-.2$|32549539|$<.650728$
+45|33|$-.2$|32549526|$<.620090$
 
 Normalize the four integer weights by their sum. Let $X_i$ denote the actual terminal saddle position of the first label in each row in the nominal aligned frame, and $Y_i$ the terminal hard position of the second label. For any $T\in O(3)$ and $a\in\mathbb R^3$, a common metric implies
 $$

@@ -161,15 +161,15 @@ SOC 真接受后，记录的 `direction_sha256`、坐标范数、endpoint 误差
 
 入口字段为：
 
-| 字段 | 责任 |
-|---|---|
-| `--model original` 或 `--model R671` | 选择真实完整父的物理模型 |
-| `--parent-report`、`--bundle`、`--carrier` | 真实自然完成终态、实际 final SHA、原观察载体 |
-| 重复 `--manifest` | 调用者全部旧永久位置；与父 report 全历史精确并集 |
-| R671 的 `--node-report`、`--scalar-input` | 425f 入口的同非零 canonical lambda/eta/scalar，keep-q |
-| `--parent-source` | 需要时提供实际派生父源码；未来 SOC 父必需 |
-| `--soc-tau` | 显式算法参数，不是已付定理常数 |
-| `--print-command` | 只做标准库来源/参数准备，不读取科学数组或执行科学 |
+字段|责任
+-|-
+`--model original` 或 `--model R671`|选择真实完整父的物理模型
+`--parent-report`、`--bundle`、`--carrier`|真实自然完成终态、实际 final SHA、原观察载体
+重复 `--manifest`|调用者全部旧永久位置；与父 report 全历史精确并集
+R671 的 `--node-report`、`--scalar-input`|425f 入口的同非零 canonical lambda/eta/scalar，keep-q
+`--parent-source`|需要时提供实际派生父源码；未来 SOC 父必需
+`--soc-tau`|显式算法参数，不是已付定理常数
+`--print-command`|只做标准库来源/参数准备，不读取科学数组或执行科学
 
 首个旧父通过完全未改的 original `18ba10e5…` 或 R671 `425fd1d1…` completed-report 入口，以其 `--print-command` 验证源、终态 bundle、真实末 mu、完整位置、固定 scalar、目标和范数。然后只把其已记录 scientific argv 的 driver 换成新确证 SOC 派生源并加两个 SOC 参数。
 
@@ -187,10 +187,10 @@ SOC 真接受后，记录的 `direction_sha256`、坐标范数、endpoint 误差
 
 本地生成的两个完整派生 driver 仅供源码核对，实际 runner 会按其真实路径再生并记录真实 SHA：
 
-| 静态派生文件 | 大小 | 本次完整字节 SHA256 |
-|---|---:|---|
-| `soc-derived-static-02/original-soc.py` | 52,635 B | `deac5b0680a845c1066d4c3e6f9a46c34aca76b90efa02d12669409d1ef3c76a` |
-| `soc-derived-static-02/R671-soc.py` | 58,350 B | `9c992ee674ebe6fea428bdc941722ed72ac2f6c9aac7aaa7e3ba27f46b637f96` |
+静态派生文件|大小|本次完整字节 SHA256
+-|-:|-
+`soc-derived-static-02/original-soc.py`|52,635 B|`deac5b0680a845c1066d4c3e6f9a46c34aca76b90efa02d12669409d1ef3c76a`
+`soc-derived-static-02/R671-soc.py`|58,350 B|`9c992ee674ebe6fea428bdc941722ed72ac2f6c9aac7aaa7e3ba27f46b637f96`
 
 它们的头包含实际本地输入路径，因此上述文件 SHA 不冒称未来 runner 字节 SHA。数学/执行 body 的确证采用完整 AST 重建，报告仍绑定运行时真实完整文件 SHA。
 

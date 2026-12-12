@@ -2,19 +2,19 @@
 
 Use the full archived state `2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f` (run47467668839, job145508392626, artifact15910807668, ZIP1224aebc7c500bf89ccc515ab16fbf524764901399ade03a40b4820f44b0fa35, source ab2a38c65f30418cacf0005dc19d44710857fbaf). The otherwise unchanged target is `58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686`.
 
-| Local filename | Bytes | SHA-256 |
-|---|---:|---|
-| `cartesian_capacity.py` | 4632 | `1e044175106928998a2481dca417d18b2b5c9f7fc2b855fca1bdc84ebc62bd9f` |
-| `native_moments.py` | 2008 | `16bb94c3c6200d58a5145d7628b74859f3c2b5b080d227ccea2eb9b9dc294a0b` |
-| `native_adjoint.py` | 6636 | `8406f17673d38c7900233adb1d052d13f1dd83f55606a8ed7c19ccf2a1a18feb` |
-| `target_span.py` | 3335 | `153d8288bb8b1f9206fd1db44bb7c6c1301e69bc4cfaf5cd4b69a5a09ae4b2ed` |
-| `cstar_replay.py` | 823 | `5a237fa6c0a56ee2adb5b88296c4bb59cfe58e9a622d49f3d8ba2487a8d7392d` |
-| `native2396.log` | 3709 | `ae8a93d3807a20f3b3b036fb8bb2709b9caae5f9bc14610c3ddc038189e79eb0` |
-| `native2396-high.log` | 1419 | `b16f12a14b01cda6d39eac86187d52082ee7fb0b48298844693b1ffc49a08a0c` |
-| `target-2396.log` | 677 | `5f728ce905d6be990d44ff27fe974f3c6dbb9a76923e33a9b3c48e35d56a8dbc` |
-| `native-adjoint2.log` | 3532 | `49ffb708c3ff54fa87299b91507d159098ab183e76d91a242385bb0f5623b0cc` |
-| `native-adjoint4.log` | 2746 | `8b40e7ba14f7f3282d31c9353a4685544260464d474138fd00671501e1cfc33d` |
-| `cstar-actual.log` | 880 | `324129804c0b5d2a94810a8b26ab3424425e1806f5de09ebbaa056e37994117a` |
+Local filename|Bytes|SHA-256
+-|-:|-
+`cartesian_capacity.py`|4632|`1e044175106928998a2481dca417d18b2b5c9f7fc2b855fca1bdc84ebc62bd9f`
+`native_moments.py`|2008|`16bb94c3c6200d58a5145d7628b74859f3c2b5b080d227ccea2eb9b9dc294a0b`
+`native_adjoint.py`|6636|`8406f17673d38c7900233adb1d052d13f1dd83f55606a8ed7c19ccf2a1a18feb`
+`target_span.py`|3335|`153d8288bb8b1f9206fd1db44bb7c6c1301e69bc4cfaf5cd4b69a5a09ae4b2ed`
+`cstar_replay.py`|823|`5a237fa6c0a56ee2adb5b88296c4bb59cfe58e9a622d49f3d8ba2487a8d7392d`
+`native2396.log`|3709|`ae8a93d3807a20f3b3b036fb8bb2709b9caae5f9bc14610c3ddc038189e79eb0`
+`native2396-high.log`|1419|`b16f12a14b01cda6d39eac86187d52082ee7fb0b48298844693b1ffc49a08a0c`
+`target-2396.log`|677|`5f728ce905d6be990d44ff27fe974f3c6dbb9a76923e33a9b3c48e35d56a8dbc`
+`native-adjoint2.log`|3532|`49ffb708c3ff54fa87299b91507d159098ab183e76d91a242385bb0f5623b0cc`
+`native-adjoint4.log`|2746|`8b40e7ba14f7f3282d31c9353a4685544260464d474138fd00671501e1cfc33d`
+`cstar-actual.log`|880|`324129804c0b5d2a94810a8b26ab3424425e1806f5de09ebbaa056e37994117a`
 
 Each call below uses the same ordered seven arguments, denoted `"${objects[@]}"` for a bash array. These are the true original source `step3.json` SHA256 2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d, original graph `shape4.json` SHA256 2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b, native polynomial `collar.json` SHA256 10f7c47a9aa767fee2e32ff3d6d15bbb9ca6daa513f2af03a38dff38cdfc136f, `wide-final.json` SHA256 2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f, that last SHA string, material-coordinate `mixed-guide.json` SHA256 79edbbb4a39de7a1e30e97d2848c128320d2c204fd62a207ee672eefd12bb532, harmonic `guide.json` SHA256 72206cc453efa3319af6d50e36f9c0928f3ea53037768d6f85e72cf5ac680d3d. The five complete sources are published in `computations/c9e73f4a_global/`. Add that directory and the parent `computations/` directory to PYTHONPATH. The source filenames in the table are the actual import names. The full harmonic forms live on the true closed circumference of the annulus. The three marker disks are outside this annulus.
 

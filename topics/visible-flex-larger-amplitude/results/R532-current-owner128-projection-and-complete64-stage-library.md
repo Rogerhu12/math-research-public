@@ -23,10 +23,10 @@ R532 只实现其中两个确定的前置操作：
 
 两文件均在 topics/visible-flex-larger-amplitude/computations/，互不覆盖已有 basename。
 
-|文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|geometry_20261116_live128_projected_stage_binding.py|25000|fab3790936e6516bd39f445a2fc8384196cb1479405a10588f9007d821751cbf|fcbdba8ae1161e3ee7f9484ff73861f55d8ccdcd|
-|geometry_20261116_live128_same_dn_projected_stages.mjs|32316|2279a605df5ee41c5400c658018722fd52e6add40ee35ff38dbca1a31b2bb76a|83bbfab47d7a961e3fc5610c0ff0b8df4f3a6c67|
+文件|bytes|SHA256|Git blob
+-|-:|-|-
+geometry_20261116_live128_projected_stage_binding.py|25000|fab3790936e6516bd39f445a2fc8384196cb1479405a10588f9007d821751cbf|fcbdba8ae1161e3ee7f9484ff73861f55d8ccdcd
+geometry_20261116_live128_same_dn_projected_stages.mjs|32316|2279a605df5ee41c5400c658018722fd52e6add40ee35ff38dbca1a31b2bb76a|83bbfab47d7a961e3fc5610c0ff0b8df4f3a6c67
 
 Python 结果 schema：
 
@@ -44,14 +44,14 @@ JS delivery 为该字面加 `-delivery-v1`，库描述为加 `-library-v1`。这
 
 没有复制下面各数学函数。源码直接保存其真实身份，再使用已由原 worker 安装在 dn 上的函数。
 
-|原文件与作用|bytes|SHA256|
-|---|---:|---|
-|computations/exact_20261116_binary128_live_response_projection.py：完整整数 RN128→RN64|19902|b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e|
-|computations/tail_resumable_engine.mjs：原 stored/shared DN 来源|4193|1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8|
-|原 visible-flexible-closed-surface/scripts/78718-tail-tangent-core.mjs：cellFlow/evaluate 的节点、端口、mean 与残差次序|17250|ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|
-|同 scripts/78718-tail-fourier-product-flow.mjs：原完整状态 RK 与全列变分|2400|717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f|
-|同 scripts/78718-tail-fourier-root-split-engine.mjs：原 root/split/product 与 cusp 安装|2045|a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372|
-|同 scripts/78718-prefix-tail-tangent-fourier-worker.mjs：原 DN、引擎与 profile 的实际安装|12294|36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a|
+原文件与作用|bytes|SHA256
+-|-:|-
+computations/exact_20261116_binary128_live_response_projection.py：完整整数 RN128→RN64|19902|b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e
+computations/tail_resumable_engine.mjs：原 stored/shared DN 来源|4193|1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8
+原 visible-flexible-closed-surface/scripts/78718-tail-tangent-core.mjs：cellFlow/evaluate 的节点、端口、mean 与残差次序|17250|ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3
+同 scripts/78718-tail-fourier-product-flow.mjs：原完整状态 RK 与全列变分|2400|717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f
+同 scripts/78718-tail-fourier-root-split-engine.mjs：原 root/split/product 与 cusp 安装|2045|a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372
+同 scripts/78718-prefix-tail-tangent-fourier-worker.mjs：原 DN、引擎与 profile 的实际安装|12294|36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a
 
 其中 b233 投影库本身的原说明针对旧 optional predictor；R532 使用它已有的完整数组投影 API，明确写入新的调用者、用途、数组形状和结果 schema，没有改动该库或声称这是旧 predictor 的实际输出。
 
@@ -92,12 +92,12 @@ owner C++ 实现身份仍固定为：
 
 现有 R493 的准确四来源示例为：
 
-|role|既有 basename|bytes|SHA256|
-|---|---|---:|---|
-|owner|geometry_20261116_live128_same_call_owner.py|18850|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|
-|client|geometry_20261116_live128_tail_client.py|30316|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|
-|current_call|geometry_20261116_live128_current_call.mjs|34356|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|
-|worker|geometry_20261116_live128_worker.mjs|8167|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|
+role|既有 basename|bytes|SHA256
+-|-|-:|-
+owner|geometry_20261116_live128_same_call_owner.py|18850|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5
+client|geometry_20261116_live128_tail_client.py|30316|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894
+current_call|geometry_20261116_live128_current_call.mjs|34356|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21
+worker|geometry_20261116_live128_worker.mjs|8167|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72
 
 其七个真实 schema 按上述字段顺序分别为：
 
@@ -123,14 +123,14 @@ result, result_receipt = bind_and_project(spec, input_receipt=actual_input_recei
 
 spec 必需字段：
 
-|字段|真实内容|
-|---|---|
-|schema|R532 固定输入 schema|
-|current_source_tuple|上节完整当前来源注册|
-|owner_input|当前 call 内实际 owner 输入文件的绝对 file/bytes/SHA|
-|owner_summary|该 owner 输出目录中的真实完整 summary 文件|
-|session_spec|当前仍存活原 worker 的真实 session specification 文件|
-|out|当前 call 目录内、尚不存在的 R532 输出目录|
+字段|真实内容
+-|-
+schema|R532 固定输入 schema
+current_source_tuple|上节完整当前来源注册
+owner_input|当前 call 内实际 owner 输入文件的绝对 file/bytes/SHA
+owner_summary|该 owner 输出目录中的真实完整 summary 文件
+session_spec|当前仍存活原 worker 的真实 session specification 文件
+out|当前 call 目录内、尚不存在的 R532 输出目录
 
 `input_receipt` 也必须指向实际 RUNNER_TEMP 下文件；读出的完整 JSON 必须等于 spec。不存在、改变或跨 owner 的文件不会被当作可用输入。所有三类原输入都采用实际 bytes/SHA；gzip JSON 记录如果给出了 decoded bytes/SHA，也逐一核回。
 
@@ -161,13 +161,13 @@ spec 必需字段：
 
 fresh replay 的真实 argv 必须指向同一 packet 和该 final-state.f128；原 replay 记录中 evaluation.complete 必须实际为 true。原 owner/replay 完整 residual 和 full226 stage-output raw 均须仍在同一 owner 临时目录，形状和 bytes/SHA 逐项匹配。
 
-|原 raw|完整形状|
-|---|---|
-|solve/final-state.f128|577×224|
-|solve/final-residual.f128|577×224|
-|solve/final-stage-full-output.f128|576×226|
-|fresh-replay/independent-residual.f128|577×224|
-|fresh-replay/independent-stage-full-output.f128|576×226|
+原 raw|完整形状
+-|-
+solve/final-state.f128|577×224
+solve/final-residual.f128|577×224
+solve/final-stage-full-output.f128|576×226
+fresh-replay/independent-residual.f128|577×224
+fresh-replay/independent-stage-full-output.f128|576×226
 
 原 replay 的逐词相等布尔如实际存在，按原值保留；**它们没有在此新增为拒收门**。原 process returncode、wall_timeout 和 protocol_stdout_fully_decoded 也保原值，不用 transport70 反推原 scientific completion。
 
@@ -280,14 +280,14 @@ $$
 
 JS fresh out 内六个连续原始文件按 stage 顺序排列：
 
-|文件|请求完整形状|含义|
-|---|---|---|
-|before-port-jacobians.f64le|576×226×224|原引擎完整 tangent|
-|after-port-jacobians.f64le|576×224×224|原端口规则后的全 shape J|
-|mean-jacobians.f64le|576×2×224|两条原 mean 行，各224列|
-|before-port-primal.f64le|576×226|投影点原完整返回状态|
-|after-port-primal.f64le|576×224|原端口 shape 输出|
-|shooting-residuals.f64le|576×224|原顺序的投影点 stage residual|
+文件|请求完整形状|含义
+-|-|-
+before-port-jacobians.f64le|576×226×224|原引擎完整 tangent
+after-port-jacobians.f64le|576×224×224|原端口规则后的全 shape J
+mean-jacobians.f64le|576×2×224|两条原 mean 行，各224列
+before-port-primal.f64le|576×226|投影点原完整返回状态
+after-port-primal.f64le|576×224|原端口 shape 输出
+shooting-residuals.f64le|576×224|原顺序的投影点 stage residual
 
 另有 projected-point-end-residual.f64le、projected-point-cut-residual.f64le，以及 all-stage-return-records.jsonl。每条 stage ledger 记录真实 stage/rawCell/rawSegment、原 profile/flow 文本身份、实际投影输入节点与该行 words SHA、端口字词、原 steps、每条完整输出行的 bytes/SHA 及原诊断值。
 

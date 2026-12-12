@@ -6,29 +6,29 @@
 
 全部实际命令、输入、队列、输出、清理元数据和紧凑数值保存在[第5卷完整公开记录](2026-11-26-public-actions-45857104277-1-part-005.md)，其实际 Git blob 为 `b517cfd2eeaea926bd281ea73d0f72fea533cd64`。本条没有经连接器读取大科学报告、NPZ 或逐点数组。
 
-|项目|实际身份|
-|---|---|
-|科学阶段46源码提交|`829a597e67e9e21c4e63f71b17329aac8d5a5a99`|
-|完整科学驱动 SHA256|`892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8`|
-|完整 launcher SHA256|`6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e`|
-|纯归因阶段47源码提交|`7e8375e7a19529600de7f6561b526ce02b99d618`|
-|完整纯 reader SHA256|`009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6`|
-|原全行 helper SHA256|`e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021`|
-|原投影源 SHA256|`a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e`|
-|真实执行队列 SHA256|`afdfa2ad0bfdc9735323b98e51be9970d7fab18b53d1e8665b243ab7b14e8783`|
+项目|实际身份
+-|-
+科学阶段46源码提交|`829a597e67e9e21c4e63f71b17329aac8d5a5a99`
+完整科学驱动 SHA256|`892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8`
+完整 launcher SHA256|`6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e`
+纯归因阶段47源码提交|`7e8375e7a19529600de7f6561b526ce02b99d618`
+完整纯 reader SHA256|`009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6`
+原全行 helper SHA256|`e716afd05b162baecbdddf29ec119974213745bd5235fc1a23f36b4792ecb021`
+原投影源 SHA256|`a2c6d334d40be88ac7edb2dd2e525da5583d9f723e33d5bae9d910c0adfe745e`
+真实执行队列 SHA256|`afdfa2ad0bfdc9735323b98e51be9970d7fab18b53d1e8665b243ab7b14e8783`
 
 阶段46报告 schema 是 `complete-normalized-parent-cached-interior-separated-SOC-v1`。阶段47 schema 是 `actual-complete-normalized-parent-cached-interior-backtracked-SOC-readout-v1`，其 `whole_body_match=true`。这仍是原 normalized-parent、jet-sum 范数的892f分支；不能把结果重标成 direct 7f/integral 分支。
 
 ## 2. 同一固定目标、范数和真实起点
 
-|项目|实际身份|
-|---|---|
-|冻结基础父 bundle|`fcce34129466c5e19df169308c38b76795feff7f7b2384bbcdb10189461d6375`|
-|实际 restart / 新初点 bundle|`9c9f4726d6f6edd23bb874e84aa0f7de91347729de408a11eb5073c3f808a011`|
-|restart 的阶段44报告|`08e30bd4176b73697a9008904bf23d5fecb0a46bcc493f06463299c877679fa5`|
-|完整模型 identity|`ac2cfc0d46a75a2070dfd9b208e3802c895a7bd35a9df5ab60d1016c81aebf19`|
-|固定 scalar metric identity|`2612418a7f6dd3718ec340a37e7793bbedee0a3423f90a4a15c028cdb80492df`|
-|原完整坐标范数 identity|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`|
+项目|实际身份
+-|-
+冻结基础父 bundle|`fcce34129466c5e19df169308c38b76795feff7f7b2384bbcdb10189461d6375`
+实际 restart / 新初点 bundle|`9c9f4726d6f6edd23bb874e84aa0f7de91347729de408a11eb5073c3f808a011`
+restart 的阶段44报告|`08e30bd4176b73697a9008904bf23d5fecb0a46bcc493f06463299c877679fa5`
+完整模型 identity|`ac2cfc0d46a75a2070dfd9b208e3802c895a7bd35a9df5ab60d1016c81aebf19`
+固定 scalar metric identity|`2612418a7f6dd3718ec340a37e7793bbedee0a3423f90a4a15c028cdb80492df`
+原完整坐标范数 identity|`c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa`
 
 新 `initial-new-field.npz` 的实际 SHA 就是上述9c9f，故没有在本次继续中替换起点。完整自由变量数仍为 **1,333,370**，原全度量观测行仍为 **45,324,288**。实际参数保留 N=2048、angle block=8、radial integration order=8、jet-sum、radial norm length=.05、angular transition=24、4个Torch线程、全部原192几何行选择责任及完整幅度行和真筛。
 
@@ -38,11 +38,11 @@
 
 ## 3. 实际下降与真接受
 
-|读数|实际初点|实际末点|
-|---|---:|---:|
-|同一 Phi|0.005665053856316854|0.005135593635366869|
-|最大相对 Gram 缺陷|0.03513609110016425|0.034109509524516045|
-|最大真实约束 g|-3.6401591740897743e-7|-3.72901331765485e-5|
+读数|实际初点|实际末点
+-|-:|-:
+同一 Phi|0.005665053856316854|0.005135593635366869
+最大相对 Gram 缺陷|0.03513609110016425|0.034109509524516045
+最大真实约束 g|-3.6401591740897743e-7|-3.72901331765485e-5
 
 实际完整有限几何筛返回 true；末场 `all_permanent=true`，曲率永久位置 **2155**、半径永久位置 **2070**。本次 **1个metric方向、0个restoration方向**；阶段47明确统计 **accepted_SOC=1、accepted_ray=0**。因此本次接受由真实纯报告明确给出，而非仅依据方向列表长度推断。
 
@@ -66,15 +66,15 @@
 
 这些计数不单独解释前两次修正的具体拒因。第5卷未公开每一轮的全部地址或物理家族，不能从次数推断“都只是同一曲率地址”或把锚值套到修正后的真实Phi。完整892f控制流和纯全body核保留：固定父x、固定锚d、原C前缀和所有追加行、每个候选独立Az/模型/Phi、拒绝后新增永久位置，以及最终候选对最新完整永久集合重新真筛。
 
-|内层读数|实际值|
-|---|---:|
-|QP状态|iteration_limit|
-|advances|64|
-|投影梯度范数 Pg|1.4153405937721322|
-|实际停止容差|4.422998593569917e-6|
-|QP实际秒数|1170.8562992379993|
-|整个方向实际秒数|1631.1895117169988|
-|最终metric阻尼|0.01|
+内层读数|实际值
+-|-:
+QP状态|iteration_limit
+advances|64
+投影梯度范数 Pg|1.4153405937721322
+实际停止容差|4.422998593569917e-6
+QP实际秒数|1170.8562992379993
+整个方向实际秒数|1631.1895117169988
+最终metric阻尼|0.01
 
 Pg仍远大于容差；这次完整真下降没有解决内层驻点责任。亦未将一次全已知点可行提升成连续全域几何证书。连续认证与题目完成字段均明确 false。
 

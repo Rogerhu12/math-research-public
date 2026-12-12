@@ -14,9 +14,9 @@ R435-current-C-ten450-complete-hierarchical-root-pair-reach-v1
 
 本次源身份：
 
-|文件|bytes|SHA-256|
-|---|---:|---|
-|`geometry_20261116_current_C_ten_complete_block_reach_cover.py`|45568|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`|
+文件|bytes|SHA-256
+-|-:|-
+`geometry_20261116_current_C_ten_complete_block_reach_cover.py`|45568|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`
 
 它解决原 R422 按每个根 rank 单独遍历的问题。新增多单元包围只能以**原距离至少 $2\tau$**支付整矩形块；不获证就完整分裂。三角块的全部对角保留并最终交原单 rank 方法。它不从块数减少推出覆盖完成，不从位置球推出 reach，不以 metric 成功作为运行前门。
 
@@ -26,18 +26,18 @@ R435-current-C-ten450-complete-hierarchical-root-pair-reach-v1
 
 新源首先逐字核冻结 R422，再通过该模块的原 `SOURCE_PINS`、`load` 和原入口加载全部直接几何依赖。表中十件是新层的完整直接边界；其下的实际 accepted450、R409/target/checkpoint、C、factory、scalar、proof 和 native 输入闭包仍由原 loader 按真实 source/result 逐项核，不替换成新标签。
 
-|原直接源|SHA-256|实际用途|
-|---|---|---|
-|`geometry_20261115_current_C_ten_complete_reach_cover.py`|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`|原 `Roots`、`CurrentGeometry`、`CurvatureCover`、`PairCover`、距离函数、ledger/budget|
-|`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|`load_accurate_cut_field`，当前准确场与目标|
-|`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|原 atlas bytes/SHA 与同一七元组 attachment|
-|`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|实际类 owner、两帽完整 marker、闭 disk/六 jet|
-|`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|当前 R416 实际持有的完整活动六 jet 模块|
-|`geometry_20261115_local_cuff_cross_gram_owner.py`|`0b52a408e08a12c1a16594658510b589ce20d9b2a75430ed5676869e12290456`|原逐叶 `CuffOwner.test`、完整系数/常数|
-|`geometry_20261115_rational_phase_cover.py`|`f6214d1dc66f9890e99f5d9bbbc93fa0e6524acd6ac879f0058ea023ebc17537`|原两闭 RP1、四门顺序、Sturm 严格区间|
-|`geometry_20261115_joint_phase_normal_balls.py`|`c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466`|原双单端/joint OR|
-|`root_mixed_phase_normal_balls.py`|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`|原有理核、向上平方根|
-|`geometry_20261115_shared_curvature_diameter_budget.py`|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`|原纯 `ImageBounds`，全标记 $F_0$ 的 $D$|
+原直接源|SHA-256|实际用途
+-|-|-
+`geometry_20261115_current_C_ten_complete_reach_cover.py`|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`|原 `Roots`、`CurrentGeometry`、`CurvatureCover`、`PairCover`、距离函数、ledger/budget
+`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|`load_accurate_cut_field`，当前准确场与目标
+`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|原 atlas bytes/SHA 与同一七元组 attachment
+`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|实际类 owner、两帽完整 marker、闭 disk/六 jet
+`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|当前 R416 实际持有的完整活动六 jet 模块
+`geometry_20261115_local_cuff_cross_gram_owner.py`|`0b52a408e08a12c1a16594658510b589ce20d9b2a75430ed5676869e12290456`|原逐叶 `CuffOwner.test`、完整系数/常数
+`geometry_20261115_rational_phase_cover.py`|`f6214d1dc66f9890e99f5d9bbbc93fa0e6524acd6ac879f0058ea023ebc17537`|原两闭 RP1、四门顺序、Sturm 严格区间
+`geometry_20261115_joint_phase_normal_balls.py`|`c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466`|原双单端/joint OR
+`root_mixed_phase_normal_balls.py`|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`|原有理核、向上平方根
+`geometry_20261115_shared_curvature_diameter_budget.py`|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`|原纯 `ImageBounds`，全标记 $F_0$ 的 $D$
 
 R416 内部继续明确固定 `6a5f949a` shared、`011ca7db` 当前十族 prefix target、`72c4635e` 准确十族 factory、`675ab8df` 六 jet，以及原 R416 proof `3aac8f52...`。完整转递来源见 [R416 接口](2026-11-15-current-C-accurate-cut-atlas-field-interface.md) 和 [R422 接口](2026-11-15-current-C-complete-reach-cover-interface.md)。没有调用旧 ac635/e70d loader 或 675 的历史 `initialise_runtime`，没有把旧 finite/nine 求值器重标为本对象。
 
@@ -86,18 +86,18 @@ python geometry_20261116_current_C_ten_complete_block_reach_cover.py
 
 ## 4. 具体函数和原接口的差异
 
-|新函数／对象|所做工作|原数学是否变化|
-|---|---|---|
-|`rank_of`|原 AA/CC/AC rank 的闭式地址|不变；与原平铺枚举同一编号|
-|`initial_blocks`|三个完整初始块|不缩减 universe|
-|`block_scope`|family、半开索引范围、原 rank 极值与公式|极值不冒连续 rank 段|
-|`split_block`|三角三分／矩形二分，保所有子集|只改变组织|
-|`UnionBounds.range`|每个原根的真实位置包围及完整坐标 hull|原求值器不改；没有新法向|
-|`BlockPairCover.attempt_distance`|整块原静态或整圆距离式|仅原 distance 分支|
-|`OnePairRoots`|单个真实四元组迭代器，其他属性仍原 Roots|原根与原 rank 不改|
-|`single_pair_type`|原 PairCover 子类，只覆单 rank 报告|`run/evaluate/phase_test` 真继承，字节不复制／修改|
-|`BlockPairCover.pending/report`|全部未退休块及原当前叶栈|不伪造平铺 rank 后缀|
-|`produce`|同原绑定、曲率、全 $D$ 与新块执行接线|原 reach 合取条件不改|
+新函数／对象|所做工作|原数学是否变化
+-|-|-
+`rank_of`|原 AA/CC/AC rank 的闭式地址|不变；与原平铺枚举同一编号
+`initial_blocks`|三个完整初始块|不缩减 universe
+`block_scope`|family、半开索引范围、原 rank 极值与公式|极值不冒连续 rank 段
+`split_block`|三角三分／矩形二分，保所有子集|只改变组织
+`UnionBounds.range`|每个原根的真实位置包围及完整坐标 hull|原求值器不改；没有新法向
+`BlockPairCover.attempt_distance`|整块原静态或整圆距离式|仅原 distance 分支
+`OnePairRoots`|单个真实四元组迭代器，其他属性仍原 Roots|原根与原 rank 不改
+`single_pair_type`|原 PairCover 子类，只覆单 rank 报告|`run/evaluate/phase_test` 真继承，字节不复制／修改
+`BlockPairCover.pending/report`|全部未退休块及原当前叶栈|不伪造平铺 rank 后缀
+`produce`|同原绑定、曲率、全 $D$ 与新块执行接线|原 reach 合取条件不改
 
 完整原数学 callee 保持可逐一定位：`B.CurvatureCover.run/report`；`B.CurrentGeometry.data/short_path/same_cap_graph`；`B.PairCover.run/evaluate/phase_test`；`B.static_gates`；`B.phase_distance`；`B.split_pair`。新源码不覆写冻结模块的任何全局类或函数，也不 monkeypatch 旧 producer。
 
@@ -115,16 +115,16 @@ python geometry_20261116_current_C_ten_complete_block_reach_cover.py
 
 ## 6. 实际资源语义及完整 partial
 
-|参数／计数|准确范围|
-|---|---|
-|`max_cells`|原 CurvatureCover cell attempts，保持原意义|
-|`max_pair_nodes`|所有被委托 singleton 的原空间／相位 attempts 共用原 Budget|
-|`max_pairs`|原 rank 必须小于此值；不允许一个块夹带越界 rank|
-|`max_block_nodes`|每次 frontier 顶块处理计一次，包括 split 和 singleton delegation|
-|`max_union_cells`|原根位置包围请求次数；可能命中原空间 cache，计数不冒 fresh 六 jet 调用数|
-|`block_cache_entries`|完整区间联合记录的 LRU 条数，失败包围也可缓存但不支付几何|
-|`budget_seconds`|原 Budget 的 cooperative wall，含实际几何加载／绑定、曲率、联合、全部块／叶尝试|
-|`free_bytes_reserve`|原实际 out 所在盘的剩余空间检查|
+参数／计数|准确范围
+-|-
+`max_cells`|原 CurvatureCover cell attempts，保持原意义
+`max_pair_nodes`|所有被委托 singleton 的原空间／相位 attempts 共用原 Budget
+`max_pairs`|原 rank 必须小于此值；不允许一个块夹带越界 rank
+`max_block_nodes`|每次 frontier 顶块处理计一次，包括 split 和 singleton delegation
+`max_union_cells`|原根位置包围请求次数；可能命中原空间 cache，计数不冒 fresh 六 jet 调用数
+`block_cache_entries`|完整区间联合记录的 LRU 条数，失败包围也可缓存但不支付几何
+`budget_seconds`|原 Budget 的 cooperative wall，含实际几何加载／绑定、曲率、联合、全部块／叶尝试
+`free_bytes_reserve`|原实际 out 所在盘的剩余空间检查
 
 wall 起点在冻结 R422 源的 checksum/标准库模块加载、参数验证及新输出目录建立之后；这些前置工作和最终完整报告/读回写入不受内部 deadline 的硬中断保证。内部只在原预算检查点停止，SIGTERM/SIGINT 处理也先登记信号、在下一检查点保事务退出。**本源没有独立绝对 kill clock。** 后继 caller 必须提供真实外层截止时间、结束读回的余量和已停止进程的清理条件；本次没有这些运行接线，不宣称已完成。
 
@@ -140,19 +140,19 @@ wall 起点在冻结 R422 源的 checksum/标准库模块加载、参数验证�
 
 输出在调用者实际 `RUNNER_TEMP` 下新建自有目录。若 out 等于 temp 根、不是 temp 的子目录、已经存在或包含任何原输入，先报工程错误。此所有权检查不涉及几何门；本源不删除任何输入或输出。
 
-|临时文件|完整内容|
-|---|---|
-|`input-binding.json`|同场／来源／原常数、直接闭包、原数据身份|
-|`result.json`|当前阶段、全部结果 flags、资源／错误、完整 pending、全部文件身份|
-|`large-arrays/complete-original-root-universe.json`|原所有 pieces、两 sheet、两帽、完整 rank 定义|
-|`large-arrays/complete-initial-pair-blocks.json`|三个完整初始块和准确原 rank 公式|
-|`large-arrays/complete-spatial-enclosures.jsonl.gz`|原实际六 jet／帽空间记录|
-|`large-arrays/complete-curvature-cover.jsonl.gz`|原完整曲率 closed DFS|
-|`large-arrays/complete-original-singleton-space-phase-cover.jsonl.gz`|原 singleton 全部 gate、split、terminal、异常与 rank|
-|`large-arrays/complete-original-rank-block-cover.jsonl.gz`|全部块距离尝试、完整子块、实际退休或 singleton 委托|
-|`large-arrays/complete-root-interval-position-unions.jsonl.gz`|全联合闭盒／球、原 spatial ID、两子 ordinal、失败上下文|
-|其余原 `actual-*.json`、DAG/target/cap binding|与原 R422 同一完整来源保存|
-|`necessary-summary.json`|唯一 ≤90000B 的必要原值／范围摘要|
+临时文件|完整内容
+-|-
+`input-binding.json`|同场／来源／原常数、直接闭包、原数据身份
+`result.json`|当前阶段、全部结果 flags、资源／错误、完整 pending、全部文件身份
+`large-arrays/complete-original-root-universe.json`|原所有 pieces、两 sheet、两帽、完整 rank 定义
+`large-arrays/complete-initial-pair-blocks.json`|三个完整初始块和准确原 rank 公式
+`large-arrays/complete-spatial-enclosures.jsonl.gz`|原实际六 jet／帽空间记录
+`large-arrays/complete-curvature-cover.jsonl.gz`|原完整曲率 closed DFS
+`large-arrays/complete-original-singleton-space-phase-cover.jsonl.gz`|原 singleton 全部 gate、split、terminal、异常与 rank
+`large-arrays/complete-original-rank-block-cover.jsonl.gz`|全部块距离尝试、完整子块、实际退休或 singleton 委托
+`large-arrays/complete-root-interval-position-unions.jsonl.gz`|全联合闭盒／球、原 spatial ID、两子 ordinal、失败上下文
+其余原 `actual-*.json`、DAG/target/cap binding|与原 R422 同一完整来源保存
+`necessary-summary.json`|唯一 ≤90000B 的必要原值／范围摘要
 
 每条 ledger 带原 ordinal，gzip 成员保压缩与 decoded bytes/SHA、行数。块的新顺序可能让 singleton 原 rank 非单调；必须用 R435 自己的 schema/地址合同消费，不可把本 ledger 当成已经平铺访问的原 R422 全 rank 前缀。
 

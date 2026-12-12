@@ -45,15 +45,15 @@ import manifest 保留 89 项数学源码身份比较；input/runtime config 两
 
 ## 实际文件的 SHA256
 
-| 文件 | bytes | SHA256 |
-|---|---:|---|
-| `full-DN112/outer-00-anchor-tail.json.gz` | 6815 | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| `full-DN112/true-tail_imported-zero-uses.jsonl` | 1092 | `e3b877eff764e32d38a2a23d020aa6a2c49d15615c7f61b71e74fa5ecaaec58f` |
-| `full-DN112/true-tail_imported-zero.json` | 23371 | `64567c40ffa38a73c7ea45da94b0a1fd9fc300f00d3308beb298ef6ad137adcb` |
-| `full-DN112/true-tail_ready.json.gz` | 6843 | `6fcb2537cba10b51f5fbea8a322456c15f4dc25b2bcdf225c237a131dacf6894` |
-| `full-DN112/true-tail_trace.jsonl` | 158 | `b615b1cc10b9bd2f96d9e64cbdff78b7a4d0cb8581e8e711d3ce18f03a10aaa0` |
-| `full-DN112-tail-diagnostics.json.gz` | 2809 | `3a5b9915de2142e9591ca15e7d9753de379638ad5902f1de4e22f34c27ed6b5e` |
-| `full-DN112/driver-status.json` | 80656 | `7e9ad939221a79e02cd52500319a788c3a2df1065d1168dac11c6cf6d8e6fca9` |
+文件|bytes|SHA256
+-|-:|-
+`full-DN112/outer-00-anchor-tail.json.gz`|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+`full-DN112/true-tail_imported-zero-uses.jsonl`|1092|`e3b877eff764e32d38a2a23d020aa6a2c49d15615c7f61b71e74fa5ecaaec58f`
+`full-DN112/true-tail_imported-zero.json`|23371|`64567c40ffa38a73c7ea45da94b0a1fd9fc300f00d3308beb298ef6ad137adcb`
+`full-DN112/true-tail_ready.json.gz`|6843|`6fcb2537cba10b51f5fbea8a322456c15f4dc25b2bcdf225c237a131dacf6894`
+`full-DN112/true-tail_trace.jsonl`|158|`b615b1cc10b9bd2f96d9e64cbdff78b7a4d0cb8581e8e711d3ce18f03a10aaa0`
+`full-DN112-tail-diagnostics.json.gz`|2809|`3a5b9915de2142e9591ca15e7d9753de379638ad5902f1de4e22f34c27ed6b5e`
+`full-DN112/driver-status.json`|80656|`7e9ad939221a79e02cd52500319a788c3a2df1065d1168dac11c6cf6d8e6fca9`
 
 因此，若下一次仍用完全相同的 T112/N2048 数值配置和源码，并从精确 H=0 初始态开始，
 可以继续按现有严格缓存规则复用已完成零锚，无须重复其 1351.74 s 求解。

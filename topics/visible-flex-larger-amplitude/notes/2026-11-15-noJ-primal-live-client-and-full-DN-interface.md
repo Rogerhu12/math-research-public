@@ -12,25 +12,25 @@
 
 独立新文件如下。
 
-| 新源 | 责任 |
-| --- | --- |
-| `geometry_20261114_noj_primal_live_tail_client.py` | 验证真正成功的第 73 轮父结果；只把原 JSON 解码状态用作初猜；真实 bootstrap；维持同一客户端及原 cache；保存外部请求与实际响应关联。 |
-| `geometry_20261114_noj_primal_live_tail_client_hook.mjs` | 第一次请求安装新 flow；每次真正协议请求建立独立上下文；每次当前 correction 保存原数组并同步调用新 QR CLI；原 trial/最终方法保留。 |
-| `exact_20261114_noj_primal_live_current576_damped_system.py` | 只读并验证本请求、本轮快照及新 flow 身份；不重算 RHS/J/ODE。 |
-| `exact_20261114_noj_primal_live_current576_damped_chain_qr.py` | 复用冻结 R273 完整模型和 exact 行核，输出本轮完整 577 节点原坐标方向。 |
-| `geometry_20261114_noj_primal_live_full_dn.py` | 复用原实际 H、FD、fullDN driver，只换新客户端、来源和 schema。 |
+新源|责任
+-|-
+`geometry_20261114_noj_primal_live_tail_client.py`|验证真正成功的第 73 轮父结果；只把原 JSON 解码状态用作初猜；真实 bootstrap；维持同一客户端及原 cache；保存外部请求与实际响应关联。
+`geometry_20261114_noj_primal_live_tail_client_hook.mjs`|第一次请求安装新 flow；每次真正协议请求建立独立上下文；每次当前 correction 保存原数组并同步调用新 QR CLI；原 trial/最终方法保留。
+`exact_20261114_noj_primal_live_current576_damped_system.py`|只读并验证本请求、本轮快照及新 flow 身份；不重算 RHS/J/ODE。
+`exact_20261114_noj_primal_live_current576_damped_chain_qr.py`|复用冻结 R273 完整模型和 exact 行核，输出本轮完整 577 节点原坐标方向。
+`geometry_20261114_noj_primal_live_full_dn.py`|复用原实际 H、FD、fullDN driver，只换新客户端、来源和 schema。
 
 新 flow 仍是已冻结的 `geometry_20261114_noj_matched_variational_engine.mjs`，SHA256 `f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`。本适配不复制或改写该算法。R273 因子源仍为 `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`；原完整 exact 行核仍为 `0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`。
 
 本次最终冻结身份如下；result/response 的实际 SHA 仍由运行时提供。
 
-| 源角色 | bytes | SHA256 |
-| --- | ---: | --- |
-| 新 live client | 29,877 | `7aa2aba10e44f0a0fd0e6eee47e9239a2f2244bb9663b8ec5ede294edc71bb64` |
-| 新 live hook | 51,076 | `0e802785329c73d5a951ca69942414ca5dcc40a9284dae9d31c4ca6cb819daa1` |
-| 新 live snapshot adapter | 33,197 | `e30e53e635f84ae4762ef045e6510c20d63524efd604ba617cec3a849bdfb3d3` |
-| 新 live QR CLI | 22,328 | `c3284d556e76f389d084bc612579c485697f15aeb4c5b7a5caa49567a9920909` |
-| 新 actualH/FD/fullDN driver | 32,522 | `bb8ad207c5b85fb10e0a5ee83b36eed4317c757646055eaec58b2bc3c8945c14` |
+源角色|bytes|SHA256
+-|-:|-
+新 live client|29,877|`7aa2aba10e44f0a0fd0e6eee47e9239a2f2244bb9663b8ec5ede294edc71bb64`
+新 live hook|51,076|`0e802785329c73d5a951ca69942414ca5dcc40a9284dae9d31c4ca6cb819daa1`
+新 live snapshot adapter|33,197|`e30e53e635f84ae4762ef045e6510c20d63524efd604ba617cec3a849bdfb3d3`
+新 live QR CLI|22,328|`c3284d556e76f389d084bc612579c485697f15aeb4c5b7a5caa49567a9920909`
+新 actualH/FD/fullDN driver|32,522|`bb8ad207c5b85fb10e0a5ee83b36eed4317c757646055eaec58b2bc3c8945c14`
 
 最小数值变化相对于旧 live 链，是给每个唯一 `cell.engine` 安装该独立 `flowStateWithJacobian`。相对于第 73 轮，新变化是实际多请求调度、成功父来源以及请求级记录；每步 primal/tangent 算术不再改动。旧 ready 的 backend 标签只描述原 constructor；新的 flow 来源、安装记录和每个 snapshot 另行明确保存。
 

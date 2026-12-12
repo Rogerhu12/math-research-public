@@ -59,13 +59,13 @@ The low-lift eigenvector of this design cannot supply the missing macroscopic mo
 
 Commit fef67484deafbb05e21101e2b450b4a90e9f05be triggered run **47711677283**. All five full job logs were read, including actual ZIP and input-NPZ authentication in the proper-return job. Every program completed successfully; the stated mathematical failures remain failures.
 
-| Branch | Job | Artifact | ZIP bytes | ZIP SHA256 |
-|---|---:|---:|---:|---|
-| strong-noncmc-disk | 146278572570 | 16013448019 | 763 | d14f57e0211c9da4b892306abb47978357c3afaf951b2d03757e972bed08be81 |
-| noncmc-two-mode-exit | 146278572690 | 16013632398 | 1246 | 4555b8ea4da5802efbd556497de8f613dddec62d5543906b453c4907499b4e9f |
-| cmc-two-mode-exit | 146278572487 | 16013656586 | 1231 | 22db8da1e7dc418327cffa7ef310f98164f96aae6ef4312155dc460d393554c6 |
-| noncmc-three-mode-exit | 146278572448 | 16014050361 | 1229 | 2597013735bfcb957cfa43850108e016eb2225dfc9f4b30f306e1c0d80b5542d |
-| proper-reversible-return | 146278572114 | 16013996012 | 7398928 | 1187f18d8db422ab9be25f7fab3c2b135575878deafb55b9844f43fb402457b3 |
+Branch|Job|Artifact|ZIP bytes|ZIP SHA256
+-|-:|-:|-:|-
+strong-noncmc-disk|146278572570|16013448019|763|d14f57e0211c9da4b892306abb47978357c3afaf951b2d03757e972bed08be81
+noncmc-two-mode-exit|146278572690|16013632398|1246|4555b8ea4da5802efbd556497de8f613dddec62d5543906b453c4907499b4e9f
+cmc-two-mode-exit|146278572487|16013656586|1231|22db8da1e7dc418327cffa7ef310f98164f96aae6ef4312155dc460d393554c6
+noncmc-three-mode-exit|146278572448|16014050361|1229|2597013735bfcb957cfa43850108e016eb2225dfc9f4b30f306e1c0d80b5542d
+proper-reversible-return|146278572114|16013996012|7398928|1187f18d8db422ab9be25f7fab3c2b135575878deafb55b9844f43fb402457b3
 
 The exact strong donor reproduces sampled Gram1.917835911410559e−11, curvature2.8112626431297887 and opposite-chord half-difference.6211487779868171. The actual two-mode non-CMC and CMC seams are .19955273807148075 and .22972126809647408; their shoulder Gram errors are .7625436457168032 and .6663984751107979. The three-mode trial gives seam .007888538114837685 and shoulder Gram .012899142571616281. Small retained boundary rows do not repair these physical failures.
 

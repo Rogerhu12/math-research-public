@@ -8,10 +8,10 @@
 
 本次新建两个独立文件，将已冻结的多请求 current576 适配器与 R273 子求解，接到新的 noJ-primal live client。旧 live 四源、第 61 轮、第 73 轮单请求源码以及 R273 因子和整数核均不改。
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`exact_20261114_noj_primal_live_current576_damped_system.py`|33,197|`e30e53e635f84ae4762ef045e6510c20d63524efd604ba617cec3a849bdfb3d3`|
-|`exact_20261114_noj_primal_live_current576_damped_chain_qr.py`|22,328|`c3284d556e76f389d084bc612579c485697f15aeb4c5b7a5caa49567a9920909`|
+文件|字节数|SHA256
+-|-:|-
+`exact_20261114_noj_primal_live_current576_damped_system.py`|33,197|`e30e53e635f84ae4762ef045e6510c20d63524efd604ba617cec3a849bdfb3d3`
+`exact_20261114_noj_primal_live_current576_damped_chain_qr.py`|22,328|`c3284d556e76f389d084bc612579c485697f15aeb4c5b7a5caa49567a9920909`
 
 直接源基线分别为：
 
@@ -47,21 +47,21 @@
 
 以下三种 snapshot schema 均为新身份：
 
-|文件|schema|
-|---|---|
-|`result.json`|`noj-primal-live-current-native576-withJ-snapshot-result-v1`|
-|`context.json.gz`|`noj-primal-live-current-native576-withJ-snapshot-context-v1`|
-|`array-manifest.json`|`noj-primal-live-current-native576-withJ-snapshot-arrays-v1`|
+文件|schema
+-|-
+`result.json`|`noj-primal-live-current-native576-withJ-snapshot-result-v1`
+`context.json.gz`|`noj-primal-live-current-native576-withJ-snapshot-context-v1`
+`array-manifest.json`|`noj-primal-live-current-native576-withJ-snapshot-arrays-v1`
 
 完整当前数组合同保持：
 
-|数组|形状|
-|---|---|
-|`base-states`|577×224|
-|`stage-jacobians`|576×224×224|
-|`stage-out`、`stage-residuals`|各 576×224|
-|`original-scales`|1×577|
-|`cut-residual`、`end-residual`、`original-far-graph`、`physical-height`、`cut-target`|各 1×112|
+数组|形状
+-|-
+`base-states`|577×224
+`stage-jacobians`|576×224×224
+`stage-out`、`stage-residuals`|各 576×224
+`original-scales`|1×577
+`cut-residual`、`end-residual`、`original-far-graph`、`physical-height`、`cut-target`|各 1×112
 
 全部数学数组仍按有限 binary64 原词、完整形状、逐 chunk 与整体 SHA 核；σ 必须正。minA/minD 仅为原 numberRecord 元数据，允许按实际 IEEE 字和分类保存无穷/NaN，不另加有限门。原 norm 的既有有限合同保持。原 `rawNode=[0,72,144,216,288,360,432,504,576]` 为九个物理边界映射，不误认为 577 项。
 
@@ -94,11 +94,11 @@ exact_DF_of_IEEE_map_not_claimed = true
 
 仍使用 [R273](../results/R273-complete-native-damped-square-root-chain.md) 的完整阻尼平方根块链，且实际导入的因子源与整数核不变：
 
-|源|SHA256|
-|---|---|
-|`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`|
-|`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`|
-|`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`|
+源|SHA256
+-|-
+`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`
+`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`
+`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`
 
 每个 577 节点的 η 惩罚恰一次，完整 cut/576 stage/far 行、Householder 两次局部 QR、全部纯常数余量和全方向回代保持。`MODEL_SCOPE` 仍为 `R273-original-sigma-complete-chain-with-explicit-eta-and-sigma-column-coordinates`。η 是显式算法参数，不改变原方程或最终容差。
 
@@ -124,16 +124,16 @@ python computations/exact_20261114_noj_primal_live_current576_damped_chain_qr.py
 
 如显式传 `--factor-budget-seconds`，仍按冻结因子源的真实预算语义运行；此处不凭空加入数值停止阈值。CLI 必须使用不存在且不覆盖 snapshot 的独立目录。
 
-|输出|schema 或内容|
-|---|---|
-|`result.json.gz`|`complete-native-noj-primal-live-current576-damped-square-root-direction-v1`|
-|`input-binding.json.gz`|`noj-primal-live-current-native576-complete-linear-system-binding-v1`|
-|`native-direction-checkpoint.json.gz`|`complete-native-noj-primal-live-current576-damped-direction-v1`|
-|`output-array-manifest.json.gz`|`complete-native-noj-primal-live-current576-damped-direction-arrays-v1`|
-|`current576-exact-readback.json.gz`|`noj-primal-live-current-native576-complete-exact-direction-readback-v1`|
-|`summary.json`|`native-noj-primal-live-current576-damped-chain-small-summary-v1`，保原小文件降级范围|
-|`factor-report.json.gz`、`factor-index.json.gz`、`formed-stage-inventory.json.gz`|当前完整因子、形成模型身份及诊断|
-|`large-arrays/`|全部因子、纯常数、当前输入副本、完整 δ/z 与全部 exact 行账|
+输出|schema 或内容
+-|-
+`result.json.gz`|`complete-native-noj-primal-live-current576-damped-square-root-direction-v1`
+`input-binding.json.gz`|`noj-primal-live-current-native576-complete-linear-system-binding-v1`
+`native-direction-checkpoint.json.gz`|`complete-native-noj-primal-live-current576-damped-direction-v1`
+`output-array-manifest.json.gz`|`complete-native-noj-primal-live-current576-damped-direction-arrays-v1`
+`current576-exact-readback.json.gz`|`noj-primal-live-current-native576-complete-exact-direction-readback-v1`
+`summary.json`|`native-noj-primal-live-current576-damped-chain-small-summary-v1`，保原小文件降级范围
+`factor-report.json.gz`、`factor-index.json.gz`、`formed-stage-inventory.json.gz`|当前完整因子、形成模型身份及诊断
+`large-arrays/`|全部因子、纯常数、当前输入副本、完整 δ/z 与全部 exact 行账
 
 `native_delta` 与 `native_direction_checkpoint` 顶层字段保持。每个完整结果、checkpoint、manifest、factor index、精确行块和见证都继承实际 `snapshot_result/native_call/nonlinear_iteration/snapshot_sequence/current_state_sha256/request_height_float64le_sha256`。新增 flow 直接字段为 `primal_flow_source_sha256`；system binding 中相应字段名是 `new_variational_implementation_source_sha256`，并保完整 implementation 字典。
 

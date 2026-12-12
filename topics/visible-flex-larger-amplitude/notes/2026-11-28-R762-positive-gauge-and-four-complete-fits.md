@@ -23,11 +23,11 @@ $\int_0^{\Phi}a_\theta=\int_0^zG$ 给一一正向的C²微分同胚。角/径两
 
 四条独立路径为 outer_locked/free_end 各配 side $-1,+1$；每条均运行三层和七原相位 $0,.15,.30,.45,.60,.75,.90$，并对相同实际系数作六中间相位检查。每侧覆盖中央半面、end、cap、cap-normal与真实Cartesian碗芯五图，合计两侧构成九张物理图；不拿两侧不同拟合当已共同满足一个完整闭面结论。
 
-|层|角基础节点|横向区间|积分阶|Fourier/径向阶|nonlinear/inner预算|独立角/径网格|
-|---|---:|---:|---:|---|---|---|
-|0|24|6|16|2/2|12/12|64/12|
-|1|40|9|24|3/3|20/16|96/18|
-|2|64|12|32|5/4|30/20|144/26|
+层|角基础节点|横向区间|积分阶|Fourier/径向阶|nonlinear/inner预算|独立角/径网格
+-|-:|-:|-:|-|-|-
+0|24|6|16|2/2|12/12|64/12
+1|40|9|24|3/3|20/16|96/18
+2|64|12|32|5/4|30/20|144/26
 
 所有原特征点与其真实材料位置仍加到网格；五图全部三项相对Gram误差、谱误差、相对面积、最大主曲率绝对值和最小support各自返回。原真实24²帽刚体注册、16条完整帽径向路径价格及旧/新Cartesian尖点Hessian比较继续。稀疏矩阵按每批160物理点建立全六jet，前向与真转置作用于全部三向变量；稀疏保存不削减物理点或列数。
 
@@ -37,22 +37,22 @@ $\int_0^{\Phi}a_\theta=\int_0^zG$ 给一一正向的C²微分同胚。角/径两
 
 全部12件Python输入由公开Actions的实际trigger提交冻结至runner独立目录。README读取提交与科学源提交分列；两次bootstrap sync及每2700秒实际 git pull --rebase 后仅读双README差异并检查最新规则。原source不随观察pull变化。Python3.12、NumPy2.2.6、SciPy1.15.3，各进程BLAS线程1；四条完整拟合并行运行，原355分钟作业上限不当成功条件，不因阶段失败削预算。
 
-|文件|bytes|全文SHA256|Git blob|
-|---|---:|---|---|
-|scripts/resume_20261126/r740_rolled_disk_seed.py|10834|`b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f`|`72ef28649a33d115ef9a646a581f61dc3f3ddece`|
-|scripts/resume_20261126/r742_tilted_disk_two_jets.py|9706|`5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd`|`eacaa69d88eae15963aee90d948391abfb9c745a`|
-|scripts/resume_20261126/r744_extruded_closed_two_jets.py|10327|`35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24`|`729efd888029dbaf9953617edfde81c0c7394fdd`|
-|scripts/resume_20261126/r754_coherent_mirror_bowed_walls_two_jets.py|9754|`aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96`|`0f20d4a812f5f3c32526277548fc641b75864ddd`|
-|scripts/resume_20261126/r756_return_elbows_preloaded_exact_rolls.py|8933|`39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38`|`3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d`|
-|scripts/resume_20261126/publish_r734_exact_conclusion.py|10589|`a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc`|`c07d8a51f944dbacddabd127522d673174498839`|
-|scripts/resume_20261126/r758_curved_outer_collars_and_fixed_elliptical_crowns.py|6352|`54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf`|`c88481deaffb78453316a31bd6e607ca774226ab`|
-|scripts/resume_20261126/r760_cartesian_curved_crown_and_lower_rate_walls.py|10422|`a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919`|`ec2e06753824f38d3c8ace40a8cf4deec0e51f23`|
-|scripts/resume_20261126/solve_r760_curved_crown_middle_annuli.py|20834|`0e1e4d9f76221c43938b3c839c95f8ad51e487df1edf52b952d6f913cba2ed72`|`1bb5c19e45cc7e6e6b306309f5cae91a9875e346`|
-|scripts/resume_20261126/r762_positive_meridian_arclength_and_full_jets.py|6926|`070aac69ce2f04c6916f730fb6a16b38a524c19ec739c5cc79ab4d39c4d5db3b`|`b19cbad376603353b8cf70bd4343466a71efd46c`|
-|scripts/resume_20261126/solve_r762_gauged_crown_tensor_annuli.py|23531|`168547cd6db101ef575db2aaf6dcf48217577a2558c170049aa6129766afe147`|`d7f7e8878c594b02923f44c28490ff7604e4d2fe`|
-|scripts/resume_20261126/run_r762_all_gauged_crown_fits.py|11578|`3f37d3f6a0de82a398a0a6efbd80e9cfc89361bad553767c00912b94e0fe45e2`|`6cc8acdfe90f4d4ef731263a55cf70fca5adf842`|
-|.github/workflows/visible-larger-r762-gauged-crown-physical-fits.yml|3744|`de7d23d3fd688a09a8ecfe69acbe4e3a389c9ada7e67e47ec078697a9259611d`|`a3cafcd862bdcc5a276b311e36902a77ff9108b4`|
-|results/R762-positive-meridian-arclength-and-two-coordinate-crown-fields.md|13598|`7c6efdceeee213993fed8bac7fb886e1fcada77e3eecbd183c9db836127070f8`|`a3ebdee5ee23dbb0903a9405a153d8903ebd4f91`|
+文件|bytes|全文SHA256|Git blob
+-|-:|-|-
+scripts/resume_20261126/r740_rolled_disk_seed.py|10834|`b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f`|`72ef28649a33d115ef9a646a581f61dc3f3ddece`
+scripts/resume_20261126/r742_tilted_disk_two_jets.py|9706|`5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd`|`eacaa69d88eae15963aee90d948391abfb9c745a`
+scripts/resume_20261126/r744_extruded_closed_two_jets.py|10327|`35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24`|`729efd888029dbaf9953617edfde81c0c7394fdd`
+scripts/resume_20261126/r754_coherent_mirror_bowed_walls_two_jets.py|9754|`aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96`|`0f20d4a812f5f3c32526277548fc641b75864ddd`
+scripts/resume_20261126/r756_return_elbows_preloaded_exact_rolls.py|8933|`39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38`|`3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d`
+scripts/resume_20261126/publish_r734_exact_conclusion.py|10589|`a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc`|`c07d8a51f944dbacddabd127522d673174498839`
+scripts/resume_20261126/r758_curved_outer_collars_and_fixed_elliptical_crowns.py|6352|`54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf`|`c88481deaffb78453316a31bd6e607ca774226ab`
+scripts/resume_20261126/r760_cartesian_curved_crown_and_lower_rate_walls.py|10422|`a20f2ee98d901cadb6290edbbb8ad1f8a52d5b6035e6507c171ddea93febf919`|`ec2e06753824f38d3c8ace40a8cf4deec0e51f23`
+scripts/resume_20261126/solve_r760_curved_crown_middle_annuli.py|20834|`0e1e4d9f76221c43938b3c839c95f8ad51e487df1edf52b952d6f913cba2ed72`|`1bb5c19e45cc7e6e6b306309f5cae91a9875e346`
+scripts/resume_20261126/r762_positive_meridian_arclength_and_full_jets.py|6926|`070aac69ce2f04c6916f730fb6a16b38a524c19ec739c5cc79ab4d39c4d5db3b`|`b19cbad376603353b8cf70bd4343466a71efd46c`
+scripts/resume_20261126/solve_r762_gauged_crown_tensor_annuli.py|23531|`168547cd6db101ef575db2aaf6dcf48217577a2558c170049aa6129766afe147`|`d7f7e8878c594b02923f44c28490ff7604e4d2fe`
+scripts/resume_20261126/run_r762_all_gauged_crown_fits.py|11578|`3f37d3f6a0de82a398a0a6efbd80e9cfc89361bad553767c00912b94e0fe45e2`|`6cc8acdfe90f4d4ef731263a55cf70fca5adf842`
+.github/workflows/visible-larger-r762-gauged-crown-physical-fits.yml|3744|`de7d23d3fd688a09a8ecfe69acbe4e3a389c9ada7e67e47ec078697a9259611d`|`a3cafcd862bdcc5a276b311e36902a77ff9108b4`
+results/R762-positive-meridian-arclength-and-two-coordinate-crown-fields.md|13598|`7c6efdceeee213993fed8bac7fb886e1fcada77e3eecbd183c9db836127070f8`|`a3ebdee5ee23dbb0903a9405a153d8903ebd4f91`
 
 workflow为 `.github/workflows/visible-larger-r762-gauged-crown-physical-fits.yml`，main上完整solver及workflow普通推送触发。此处发布时实际run/job/PID尚待原入口返回；未把提交或配置写成执行成功。
 
@@ -72,12 +72,12 @@ ROOT逐件从固定提交 `1bfa1b4d6126ca5f5884005d0b86ae00abcd631e` 读取下�
 
 下表取各支最后一级、相位 .90 的原独立网格极值；不是全连续面上界：
 
-|支路|relative metric max|max absolute principal curvature|minimum support|帽弦长减原路径|
-|---|---:|---:|---:|---:|
-|free_end-minus|110361.70031924936|4263990.310646348|-1.165401592348305|.21955554457815296|
-|free_end-plus|109061.20373961612|32099819.21435976|-1.4558337888954123|.2195555448421962|
-|outer_locked-minus|106287.54716647445|10076228.202128999|-1.1658534182365752|.21955554457756332|
-|outer_locked-plus|110045.55706264207|19857334.315901596|-1.1638571024618198|.21955554484182815|
+支路|relative metric max|max absolute principal curvature|minimum support|帽弦长减原路径
+-|-:|-:|-:|-:
+free_end-minus|110361.70031924936|4263990.310646348|-1.165401592348305|.21955554457815296
+free_end-plus|109061.20373961612|32099819.21435976|-1.4558337888954123|.2195555448421962
+outer_locked-minus|106287.54716647445|10076228.202128999|-1.1658534182365752|.21955554457756332
+outer_locked-plus|110045.55706264207|19857334.315901596|-1.1638571024618198|.21955554484182815
 
 四支独立 `cap-normal` 图的角向 relative 11 最大值均为 **193.70106252237665**，卷图的对应残差约70.414674；正弧长映射在原两护领恒等，实际物理形状在这些固定区域没有获得自由。R764已证明这一旧固定护领设置有严格大于160的角向误差下界，故该护领类不会通过加大这批自由系数而达到全g；这是已经登记的障碍在实际结果中的对应，不重新申领一条新定理。全部独立帽图的 support 最小值为负也不提供正法管证书。初相的中央、卷、法向帽及真Cartesian帽图仍保持原机器精度同g，不能把这一初相校准借给后续相位。
 
@@ -95,14 +95,14 @@ minus侧 order32、phase .90 的 material vv relative 最大值从 `52938.092196
 
 每份文件的固定链接都由共同提交及下表路径唯一给出；全部原参数、每一行相位、5张图9列值、系数whole-file身份、SE(3)结点、失败与未知均保留原件，不在此重复科学raw。
 
-|原件（notes下，固定提交同上）|字节|SHA256|Git blob|
-|---|---:|---|---|
-|`r762-gauged-crown-46161216634-1-index.json`|4253|`45dfc85f985136cba10e73d57a353831f335a4170029564936334c6f43e2a2ac`|`635037250c9dddf07cd0c880bf8c5198b8e32d63`|
-|`r762-gauged-crown-46161216634-1-free_end-minus.json`|79834|`fc0c27880b84a071c1766a8d64089cc2c459977c5a22be118c402d704a6c5100`|`946f9ad5f96e76af05f2f4be0d2f7af50a1f435c`|
-|`r762-gauged-crown-46161216634-1-free_end-plus.json`|79972|`fd75b46ff5a2461df26dcb2b96b91443fc18ba0dcb2388c8176b3904651f5e60`|`854e3d2cb34634dce2be1ec25daebf345c3d2b75`|
-|`r762-gauged-crown-46161216634-1-outer_locked-minus.json`|77261|`c6ca5c418cc692a91be92684d8ad9ab75435d8626d01707f3494578187df0f1b`|`021edda3ee7ce742240eaeebd3c03698f8c0cc9e`|
-|`r762-gauged-crown-46161216634-1-outer_locked-plus.json`|78215|`ba096e50a4acd1c579dd0b5ababad235d023c77eee358aa075bc8194ac048e4e`|`54d247122de98b5eadc22869cdf56175468d8ddc`|
-|`r762-gauged-crown-46161216634-1-gauge--1.json`|11617|`1de6e04431449f0fcf9cb9eb4152b146fb87a9cc5bd2e03ebe5869e9851619ea`|`dee95c90a61cb440c929b1abd189abab1866ad70`|
-|`r762-gauged-crown-46161216634-1-gauge-1.json`|11610|`2f23c17a586ea0ad9ea1a8f9f3d7a86503548ad83518c3cffba18136670e20ac`|`fa25b9011ecebf70e60f2808c5f192cc54240529`|
+原件（notes下，固定提交同上）|字节|SHA256|Git blob
+-|-:|-|-
+`r762-gauged-crown-46161216634-1-index.json`|4253|`45dfc85f985136cba10e73d57a353831f335a4170029564936334c6f43e2a2ac`|`635037250c9dddf07cd0c880bf8c5198b8e32d63`
+`r762-gauged-crown-46161216634-1-free_end-minus.json`|79834|`fc0c27880b84a071c1766a8d64089cc2c459977c5a22be118c402d704a6c5100`|`946f9ad5f96e76af05f2f4be0d2f7af50a1f435c`
+`r762-gauged-crown-46161216634-1-free_end-plus.json`|79972|`fd75b46ff5a2461df26dcb2b96b91443fc18ba0dcb2388c8176b3904651f5e60`|`854e3d2cb34634dce2be1ec25daebf345c3d2b75`
+`r762-gauged-crown-46161216634-1-outer_locked-minus.json`|77261|`c6ca5c418cc692a91be92684d8ad9ab75435d8626d01707f3494578187df0f1b`|`021edda3ee7ce742240eaeebd3c03698f8c0cc9e`
+`r762-gauged-crown-46161216634-1-outer_locked-plus.json`|78215|`ba096e50a4acd1c579dd0b5ababad235d023c77eee358aa075bc8194ac048e4e`|`54d247122de98b5eadc22869cdf56175468d8ddc`
+`r762-gauged-crown-46161216634-1-gauge--1.json`|11617|`1de6e04431449f0fcf9cb9eb4152b146fb87a9cc5bd2e03ebe5869e9851619ea`|`dee95c90a61cb440c929b1abd189abab1866ad70`
+`r762-gauged-crown-46161216634-1-gauge-1.json`|11610|`2f23c17a586ea0ad9ea1a8f9f3d7a86503548ad83518c3cffba18136670e20ac`|`fa25b9011ecebf70e60f2808c5f192cc54240529`
 
 **本次原四路/两gauge计算已完整返回并失败于全度量与厚度要求；该方向关闭为已知失败。** 未得到README要求的全连续时间同g、嵌入、全reach或精化收敛。原始系数、逐点日志只留runner，完整十二源与全部参数可再生。本课题继续由R764实际非平预带的全域自由场及R766真实共动边界处理下一子问题，不能把这一失败当作课题完成。

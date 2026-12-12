@@ -4,15 +4,15 @@
 
 ## 1. 本记录精确绑定的完整源码
 
-| 角色 | 完整文件 | 字节数 | SHA256 |
-|---|---|---:|---|
-| 固定直接参考 | `scripts/resume_20261126/so3_axisymmetric_reference.py` | 46198 | `4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3` |
-| 直接完整基底算子 | `scripts/resume_20261126/so3_axisymmetric_meridian_operator.py` | 38974 | `7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf` |
-| 新完整隐式闭合算子 | `scripts/resume_20261126/so3_zero_closure_endpoint_operator.py` | 49540 | `5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46` |
-| 新完整几何接口 | `scripts/resume_20261126/so3_zero_closure_geometry.py` | 45504 | `7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385` |
-| 新完整求解器 | `scripts/resume_20261126/fullclosed_zero_closure_so3_qp.py` | 53929 | `b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b` |
-| 新启动器 | `scripts/resume_20261126/launch_zero_closure_so3_actions.py` | 11595 | `27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166` |
-| 本记录的新完整纯读取器 | `scripts/resume_20261126/read_zero_closure_so3_report.py` | 26123 | `b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857` |
+角色|完整文件|字节数|SHA256
+-|-|-:|-
+固定直接参考|`scripts/resume_20261126/so3_axisymmetric_reference.py`|46198|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
+直接完整基底算子|`scripts/resume_20261126/so3_axisymmetric_meridian_operator.py`|38974|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`
+新完整隐式闭合算子|`scripts/resume_20261126/so3_zero_closure_endpoint_operator.py`|49540|`5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46`
+新完整几何接口|`scripts/resume_20261126/so3_zero_closure_geometry.py`|45504|`7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385`
+新完整求解器|`scripts/resume_20261126/fullclosed_zero_closure_so3_qp.py`|53929|`b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b`
+新启动器|`scripts/resume_20261126/launch_zero_closure_so3_actions.py`|11595|`27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166`
+本记录的新完整纯读取器|`scripts/resume_20261126/read_zero_closure_so3_report.py`|26123|`b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857`
 
 直接基底的科学定义仍是它自己的 `hΔ` 完整定义；零闭合算子通过明确的 `base_complete_model` 保存该真实来源，另立自己的新场与完整源身份。没有把旧算子的 source 标签贴在新函数上。读取器由完整 `read_axisymmetric_so3_report.py`（16133 字节，`0c44ed4962fa6812f91c888d869d50ab089a70438fc933d0fc5589a53a23700c`）作纯源码派生；旧文件未改。
 

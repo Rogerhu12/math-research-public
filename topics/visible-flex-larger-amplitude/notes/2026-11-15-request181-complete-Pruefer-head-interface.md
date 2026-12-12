@@ -14,12 +14,12 @@
 
 所有文件为小文本，完整正文保存在公开 Git blob；没有更新分支或派发 Actions。
 
-| 文件 | 字节数 | SHA256 | Git blob |
-|---|---:|---|---|
-| computations/geometry_20261115_stored_C_finite_head_pruefer.py | 93880 | 250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122 | e834b59333a34badf9b981ec1eb65cc20432b7bc |
-| computations/root_20261115_pruefer_head_scalar_readout.py | 30300 | e020b7e98b190fd8fa62f0fe13dd14980117f8efe2fffbdf23d33bd479e9e257 | 46a0c3942782a4004bec0e201114960818b10e11 |
-| computations/public-stored-C-pruefer-head-request.json | 28877 | dc8647bb25a7c12b6c70fa63a65b884044ffcc5dd960d9fdb0642b450555477e | e0702016f7300cdc9d7aaa9525ba1aeba4f9478a |
-| .github/workflows/visible-larger-public-stored-C-pruefer-head.yml | 77785 | 9d2c9af83e83af835ec8d26a18b7a691cb0c7d1192b9344d4a3990948e1e9db7 | 59cfb03bd6a199405ee0007bb580178c36efa8a6 |
+文件|字节数|SHA256|Git blob
+-|-:|-|-
+computations/geometry_20261115_stored_C_finite_head_pruefer.py|93880|250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122|e834b59333a34badf9b981ec1eb65cc20432b7bc
+computations/root_20261115_pruefer_head_scalar_readout.py|30300|e020b7e98b190fd8fa62f0fe13dd14980117f8efe2fffbdf23d33bd479e9e257|46a0c3942782a4004bec0e201114960818b10e11
+computations/public-stored-C-pruefer-head-request.json|28877|dc8647bb25a7c12b6c70fa63a65b884044ffcc5dd960d9fdb0642b450555477e|e0702016f7300cdc9d7aaa9525ba1aeba4f9478a
+.github/workflows/visible-larger-public-stored-C-pruefer-head.yml|77785|9d2c9af83e83af835ec8d26a18b7a691cb0c7d1192b9344d4a3990948e1e9db7|59cfb03bd6a199405ee0007bb580178c36efa8a6
 
 科学源的准确基线为原 177 的 geometry_20261115_stored_C_finite_head_riccati.py，84732 B，SHA256 34606e3fea2093f78cc3cb88fa6e5f7bcc32112c8f9053484628ad1a16e11124，blob 78d9a16784a9df5a23bedb73b0eea6850085f3f1。原源码不变，仍在新闭包中作为实际来源字节绑定；没有执行原 177 的比值传播。
 
@@ -31,11 +31,11 @@
 
 公开 Actions 按原 8bd267107cc8710d371f3b62c02986655ac965b0 历史 commit 恢复且核对完整原字节：
 
-| 输入 | bytes | SHA256 |
-|---|---:|---|
-| 原 T112-config.json | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| 原 closure ready | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| 原 strong ready | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+输入|bytes|SHA256
+-|-:|-
+原 T112-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
+原 closure ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+原 strong ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 同 job 重算原 f12f7470… v3 六积分，原 query 1303 B / 4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59 保持“准确 binary64 配置 cut 的点 query在前、原整个自然域 query在后”。没有读取任何已删 raw 的 hash 来恢复数值，也没有复用 177 的传播盒。
 

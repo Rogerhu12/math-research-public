@@ -30,12 +30,12 @@ The subtraction forces this correction to vanish at the input phases. In exact a
 
 Test on four subdivisions per cell at offset .347 with chart boundaries and on all times $j/64$, the midpoints between successive input phases, .07736 and .833. The largest fitted coefficient discrepancy at the old knots is below $5.5\cdot10^{-16}$ before copying them exactly for evaluation. Peak and RMS are in ppm at the time of each peak. Curvature means the maximum absolute principal curvature at that time.
 
-| Interpolation | Time | Peak | RMS | Curvature |
-|---|---:|---:|---:|---:|
-| Original world coefficients | .07736 | 18.54778 | 2.16575 | 2.98668 |
-| Project $d$ | .07736 | 4.02758 | .45336 | 2.98668 |
-| Project $e$ | .07736 | 1.78959 | .28721 | 2.98668 |
-| Project $d$ and add the normal correction | .078125 | 2.39838 | .32319 | 2.98640 |
+Interpolation|Time|Peak|RMS|Curvature
+-|-:|-:|-:|-:
+Original world coefficients|.07736|18.54778|2.16575|2.98668
+Project $d$|.07736|4.02758|.45336|2.98668
+Project $e$|.07736|1.78959|.28721|2.98668
+Project $d$ and add the normal correction|.078125|2.39838|.32319|2.98640
 
 The raw peak occurs at the waist. The best peak moves into the band at $x=.49497,q=.13104$. Transport reduces the interpolation error but every construction still misses the one ppm target on this test.
 

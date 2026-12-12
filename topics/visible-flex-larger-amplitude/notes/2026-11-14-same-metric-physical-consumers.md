@@ -21,12 +21,12 @@ $3M+2$ 行，另有 $M$ 个常值核心状态，尾维数为 $T=M$。
 
 ## 四个独立消费者
 
-| 入口 | 实际复用的算法 | v4 适配 |
-| --- | --- | --- |
-| geometry_20261114_same_metric_readout.py | 原完整物理五次场的材料角读出、相对 operator 与分量 metric、主曲率采样 | 改用 SameMetricSavedPrefix；显式写入同度量身份、空活动参数与原三个冻结参数 |
-| geometry_20261114_same_metric_material_tail_packet.py | 原材料逆角、六 jet 频谱、完整核心换角导数、网格及模数截断诊断 | 原 scalar 构造改用 v4 重构；原数值循环不变；诊断对象增加 v4 身份，裸 native 请求格式不变 |
-| geometry_20261114_same_metric_closed_assembly.py | 原实际尾绑定、全 H/J、单一 SE(2)、完整材料均值、全角九 jet 外接缝修正、有限内 collar 与帽 | 改用 v4 SavedPrefix；读者源账与 full-material-readout 入口准确指向 v4 |
-| geometry_20261114_same_metric_after_accept.py | 原接受后物理读出、切口频谱、实际尾径向读出及闭图像流水线 | 三个子进程入口分别映射到上面三个 v4 文件；实际调用命令另记在每个 execution 记录中 |
+入口|实际复用的算法|v4 适配
+-|-|-
+geometry_20261114_same_metric_readout.py|原完整物理五次场的材料角读出、相对 operator 与分量 metric、主曲率采样|改用 SameMetricSavedPrefix；显式写入同度量身份、空活动参数与原三个冻结参数
+geometry_20261114_same_metric_material_tail_packet.py|原材料逆角、六 jet 频谱、完整核心换角导数、网格及模数截断诊断|原 scalar 构造改用 v4 重构；原数值循环不变；诊断对象增加 v4 身份，裸 native 请求格式不变
+geometry_20261114_same_metric_closed_assembly.py|原实际尾绑定、全 H/J、单一 SE(2)、完整材料均值、全角九 jet 外接缝修正、有限内 collar 与帽|改用 v4 SavedPrefix；读者源账与 full-material-readout 入口准确指向 v4
+geometry_20261114_same_metric_after_accept.py|原接受后物理读出、切口频谱、实际尾径向读出及闭图像流水线|三个子进程入口分别映射到上面三个 v4 文件；实际调用命令另记在每个 execution 记录中
 
 原 v3 五个入口及其数值源未被修改。新包装明确保留被复用入口的源哈希和实际
 v4 读者的源哈希，不把旧文件名当成实际读者。所有操作仍限定在公开仓库自己的
@@ -81,13 +81,13 @@ geometry_20261114_inlet_parity_normal_form.py 的 read_saved / normalize_inlet
 
 仅进行了 Python AST 检查和源级接口核对，没有执行拟造的接受场：
 
-| 文件 | SHA256 |
-| --- | --- |
-| geometry_20261114_same_metric_saved_prefix.py | 9442814a913c4932b1955d9d91c0e1f27f212cc175f50c10b5dc33f7ac70f2be |
-| geometry_20261114_same_metric_readout.py | 99a6869d2adb70ee5eb5e94d754c9b3f6f92d320ac3bae5d1ade6cfb0355c6c8 |
-| geometry_20261114_same_metric_material_tail_packet.py | c562d825607331775404f12267a1acb767531ff53b2215665e2b65f450249b3a |
-| geometry_20261114_same_metric_closed_assembly.py | 13cebadcaff169c66d0b63420e0c71966fd0d20538ee225bf854c55d99086bc4 |
-| geometry_20261114_same_metric_after_accept.py | 5434ac0619e8f848581f9e45e4d27395466496fd70fc28ee543a7bae82bdffb1 |
+文件|SHA256
+-|-
+geometry_20261114_same_metric_saved_prefix.py|9442814a913c4932b1955d9d91c0e1f27f212cc175f50c10b5dc33f7ac70f2be
+geometry_20261114_same_metric_readout.py|99a6869d2adb70ee5eb5e94d754c9b3f6f92d320ac3bae5d1ade6cfb0355c6c8
+geometry_20261114_same_metric_material_tail_packet.py|c562d825607331775404f12267a1acb767531ff53b2215665e2b65f450249b3a
+geometry_20261114_same_metric_closed_assembly.py|13cebadcaff169c66d0b63420e0c71966fd0d20538ee225bf854c55d99086bc4
+geometry_20261114_same_metric_after_accept.py|5434ac0619e8f848581f9e45e4d27395466496fd70fc28ee543a7bae82bdffb1
 
 实际 v4 场出现后，调用以上原参数链即可取得其真实读出；本说明没有宣称这样的
 场已经求出，也没有把当前 M112 设计联解与后来冻结设计后的同度量精化混在一起。

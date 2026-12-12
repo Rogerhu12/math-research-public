@@ -319,14 +319,14 @@ R248的材料作用对旋转对称活动度量是等距作用；因此完整准�
 
 以下是本次核对的真实物理/筛查来源，不是未来未知候选的预填身份。路径均在 `scripts/resume_20261126/`。
 
-| 完整文件 | 字节 | SHA256 |
-|---|---:|---|
-| `so3_reference_centred_c1_smooth_triangle_normal_lift_operator.py` | 95491 | `a62c24570eef2ef253c0960c387bac8d68452ef4a277e41ae77ec8adc6faebfd` |
-| `reference_centred_c1_smooth_triangle_calibration.py` | 11893 | `3e478bbeacbe236947070f9422ab6c75852f460f41536c68ebb3995ff0a2a991` |
-| `so3_supported_smooth_triangle_meridian_operator.py` | 40771 | `6a80361a7f2fe376682fd63d39215630f5b31d4bc26493552b458691404db865` |
-| `supported_smooth_triangle_meridian_reference.py` | 39728 | `0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b` |
-| `so3_reference_centred_c1_material_envelope_geometry.py` | 65678 | `bd1a2d439e2d83326dc59aa8dd9cdb28dccdbc453ab6f980f281475d44e0471f` |
-| `complete_material_envelope_memory.py` | 40091 | `c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152` |
-| `complete_material_envelope_rows.py` | 13744 | `729910dc27b0dc4fb5b1b019635f8dc606dcb2965fcbd3c47dc380b7a028c8d7` |
+完整文件|字节|SHA256
+-|-:|-
+`so3_reference_centred_c1_smooth_triangle_normal_lift_operator.py`|95491|`a62c24570eef2ef253c0960c387bac8d68452ef4a277e41ae77ec8adc6faebfd`
+`reference_centred_c1_smooth_triangle_calibration.py`|11893|`3e478bbeacbe236947070f9422ab6c75852f460f41536c68ebb3995ff0a2a991`
+`so3_supported_smooth_triangle_meridian_operator.py`|40771|`6a80361a7f2fe376682fd63d39215630f5b31d4bc26493552b458691404db865`
+`supported_smooth_triangle_meridian_reference.py`|39728|`0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b`
+`so3_reference_centred_c1_material_envelope_geometry.py`|65678|`bd1a2d439e2d83326dc59aa8dd9cdb28dccdbc453ab6f980f281475d44e0471f`
+`complete_material_envelope_memory.py`|40091|`c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152`
+`complete_material_envelope_rows.py`|13744|`729910dc27b0dc4fb5b1b019635f8dc606dcb2965fcbd3c47dc380b7a028c8d7`
 
 本次只做文字、来源和公式接口核查；没有本地 scientific import、F/J/根/区间运行，没有修改现行科学入口或分支引用，没有给尚未返回的新场授予任何连续证书。

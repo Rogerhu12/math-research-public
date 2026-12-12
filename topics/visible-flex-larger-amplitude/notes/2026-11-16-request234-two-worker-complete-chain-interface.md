@@ -18,15 +18,15 @@
 
 以下路径除workflow外均相对topics/visible-flex-larger-amplitude。生成view不作为Git独立文件保存；计划中的完整baseline/output才是其来源。
 
-|角色|实际公开路径|bytes|SHA-256|
-|---|---|---:|---|
-|readoutHelper|computations/root_20261116_current_C_two_worker_necessary_scope.py|14198|0130048a2914a81a5c4d2ec745c86f264f0ce58c3c3ec21c4e62c500872a331c|
-|composer|computations/root_20261116_request234_sampling_refinement_composition.py|72408|5e479b163fdcea7c7af1b70c69541af4bac48223dde05201342930c20eab77b2|
-|entry|computations/root_20261116_request234_actual_source_entry.py|35666|2adeaa1bb3a0467505a411e9110924aac85d10cf68be3c4f54090716abe2f7a3|
-|consumerPlan|notes/r557-current-C-two-worker-complete-consumer-source-plan.json|81824|1c0bf991e80212dd902dc68e83bfe73be460c36e029f6e66fad22d76bae83a77|
-|metadataPlan|notes/request234-complete-two-worker-metadata-source-plan.json|12594|c946d8308732e35458bd49c91c83af64aef16c8e53bf2a2bb503b5749646ba14|
-|outer|notes/current-C-two-worker-complete-refinement234-request.json|50294|9f98873fccd2557e282266998c0d9aa5d390f0a8124439e43560ac928c54bd15|
-|workflow|.github/workflows/visible-current-C-two-worker-complete-refinement234.yml|91702|b564699b028e280f6f27154b61b4e34b97a18fed5f86a906f6fdd81ef4183e47|
+角色|实际公开路径|bytes|SHA-256
+-|-|-:|-
+readoutHelper|computations/root_20261116_current_C_two_worker_necessary_scope.py|14198|0130048a2914a81a5c4d2ec745c86f264f0ce58c3c3ec21c4e62c500872a331c
+composer|computations/root_20261116_request234_sampling_refinement_composition.py|72408|5e479b163fdcea7c7af1b70c69541af4bac48223dde05201342930c20eab77b2
+entry|computations/root_20261116_request234_actual_source_entry.py|35666|2adeaa1bb3a0467505a411e9110924aac85d10cf68be3c4f54090716abe2f7a3
+consumerPlan|notes/r557-current-C-two-worker-complete-consumer-source-plan.json|81824|1c0bf991e80212dd902dc68e83bfe73be460c36e029f6e66fad22d76bae83a77
+metadataPlan|notes/request234-complete-two-worker-metadata-source-plan.json|12594|c946d8308732e35458bd49c91c83af64aef16c8e53bf2a2bb503b5749646ba14
+outer|notes/current-C-two-worker-complete-refinement234-request.json|50294|9f98873fccd2557e282266998c0d9aa5d390f0a8124439e43560ac928c54bd15
+workflow|.github/workflows/visible-current-C-two-worker-complete-refinement234.yml|91702|b564699b028e280f6f27154b61b4e34b97a18fed5f86a906f6fdd81ef4183e47
 
 另依赖已经公开的R556 helper50793/563022ef9b22ef547ebb800d0689ef4530345f5a728216f47b2239cb1c3eb5c8、plan9553/2373f6d3e574f8730a751b84cba2c83c73ff98b8100e0c114414c1adc8e7b9a8及原R496 generator11895/4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4。全部源单件小于100000B，workflow全文91702B；原Actions语法步骤在新job执行，本文没有执行AST/import/compile或科学fixture。
 
@@ -38,11 +38,11 @@
 
 十二层顺序和输出数依次为15、5、13、49、51、46、57、6、6、1、57、6。前九层全保旧235；后三层使用原R496 literal engine及以下实际receipt目录：
 
-|层|plan|本job结果目录|输出数|
-|---|---|---|---:|
-|R556 sampler|r556-current-C-two-worker-complete112-source-plan.json|source-views-parallel234-sampler|1|
-|R557消费者|r557-current-C-two-worker-complete-consumer-source-plan.json|source-views-parallel234-consumers|57|
-|当前metadata|request234-complete-two-worker-metadata-source-plan.json|source-views-metadata234|6|
+层|plan|本job结果目录|输出数
+-|-|-|-:
+R556 sampler|r556-current-C-two-worker-complete112-source-plan.json|source-views-parallel234-sampler|1
+R557消费者|r557-current-C-two-worker-complete-consumer-source-plan.json|source-views-parallel234-consumers|57
+当前metadata|request234-complete-two-worker-metadata-source-plan.json|source-views-metadata234|6
 
 这些目录都在唯一原namespace内，不能从旧run复制。generator执行完整baseline/文字次数/output SHA绑定；每层的真实错误和未生成地址由统一generation-readback保留。原七份public_source_plan_copies加三份成为十份，与实际copier和guard一致。
 
@@ -122,23 +122,23 @@ same-C runner参数仍是rules --phase first或rules --phase successors，加--r
 
 新sampler CLI原样保留。实际argv由现场dispatch的完整native_sampling.parameters形成，原depth24只按已经公开的浅采样策略变成2；本234不再改它。
 
-|参数|当前明确值或来源|
-|---|---|
-|--precision-bits|256|
-|--representative-max-precision-bits|4096|
-|--linear-budget-seconds|原14400，按原startup剩余量现场clip|
-|--sampling-budget-seconds|原1800，按同一原clip比例|
-|--max-panels|25000000，两worker共享一份|
-|--free-bytes-reserve|2147483648|
-|--max-depth|32|
-|--local-defect-bits|12|
-|--panel-norm-limit|准确1/4|
-|--taylor-terms|24|
-|--max-geometry-cache-records|65536，两个worker的ceil/floor半额合计不增|
-|--sample-max-nodes|1000000|
-|--sample-inverse-depth|2，原已发表工作策略|
-|--sample-value-bits|32|
-|--steps|12，后继自身实际加密另按原合同|
+参数|当前明确值或来源
+-|-
+--precision-bits|256
+--representative-max-precision-bits|4096
+--linear-budget-seconds|原14400，按原startup剩余量现场clip
+--sampling-budget-seconds|原1800，按同一原clip比例
+--max-panels|25000000，两worker共享一份
+--free-bytes-reserve|2147483648
+--max-depth|32
+--local-defect-bits|12
+--panel-norm-limit|准确1/4
+--taylor-terms|24
+--max-geometry-cache-records|65536，两个worker的ceil/floor半额合计不增
+--sample-max-nodes|1000000
+--sample-inverse-depth|2，原已发表工作策略
+--sample-value-bits|32
+--steps|12，后继自身实际加密另按原合同
 
 cover-directory/result SHA、far-directory/result SHA、code-directory、proof、unit-row-proof和out均是本job实际文件。首far的$\mu$由原真实sample形成，不从静态配置或另一个worker自行选择。
 
@@ -150,18 +150,18 @@ cover-directory/result SHA、far-directory/result SHA、code-directory、proof�
 
 实际workflow顺序保留：
 
-|阶段|实际工作与依赖|
-|---|---|
-|source/input|唯一clock、12层完整来源、全部616绑定、原输入/source/选择来源恢复|
-|C/cut/factory/deep|完整1440/six及原query、完整cut两jet、原R503当前准确十族、同C deep112|
-|首sampler|R556两worker全112→原完整momentum代表→全部真实节点/field occurrences|
-|当前config|原pipeline形成真实native configuration与最终recipe identity|
-|原BVP|完整453，真实接受后独立同点450；同owner、全J/FD/末门|
-|首完整闭面|原first参数策略、radial/atlas/shared/metric/reach、独立held|
-|same-C first slot|新完整head/cut及首场metric/measurement，原first shared/readback之后|
-|mesh/M主链|R456真五factor全2；真实M128四factor1保留该新grid；原全部各场消费者|
-|same-C successors|实际第二/第三场用同新head精化查询、测量及compare|
-|必要与结束|各原scope、所有实际generation/error、quiet和marker齐后原cleanup|
+阶段|实际工作与依赖
+-|-
+source/input|唯一clock、12层完整来源、全部616绑定、原输入/source/选择来源恢复
+C/cut/factory/deep|完整1440/six及原query、完整cut两jet、原R503当前准确十族、同C deep112
+首sampler|R556两worker全112→原完整momentum代表→全部真实节点/field occurrences
+当前config|原pipeline形成真实native configuration与最终recipe identity
+原BVP|完整453，真实接受后独立同点450；同owner、全J/FD/末门
+首完整闭面|原first参数策略、radial/atlas/shared/metric/reach、独立held
+same-C first slot|新完整head/cut及首场metric/measurement，原first shared/readback之后
+mesh/M主链|R456真五factor全2；真实M128四factor1保留该新grid；原全部各场消费者
+same-C successors|实际第二/第三场用同新head精化查询、测量及compare
+必要与结束|各原scope、所有实际generation/error、quiet和marker齐后原cleanup
 
 R456的radial_mesh/field_and_native_angles/native_steps/material_angles/physical_angles均为2。M128后的四个factor均为1，意思是保留真正已加密父计数，绝不是回退旧112场网格。max_nodes2400只是原资源容量，不能丢原seed或knots以适配。原两条真实solver父链必须按实际accepted checkpoint；失败的mesh不能被跳过后冒成同一联合序列。
 
@@ -221,14 +221,14 @@ outer sampler result缺失时，recover只读真实helper result。如果该完�
 
 其他新增metadata正常和恢复读回：
 
-|scope|实际入口|当前frame或marker|
-|---|---|---|
-|完整12层source generation|公开composer generation-readback|BEGIN/END_REQUEST234_COMPLETE_SOURCE_GENERATION_NECESSARY|
-|完整source composition关系|公开composer readback|BEGIN/END_REQUEST234_SOURCE_COMPOSITION_NECESSARY|
-|原精化链必要|当前root_…request234_refinement_necessary.py readback|BEGIN/END_REQUEST234_REFINEMENT_NECESSARY|
-|唯一起点/source副本|公开entry readback|BEGIN/END_REQUEST234_ACTUAL_SOURCE_BINDING_NECESSARY|
-|same-C来源组合|当前same_C_composer readback|BEGIN/END_REQUEST234_SAME_C_SOURCE_COMPOSITION_NECESSARY|
-|same-C完整8role|当前same_C_reader|BEGIN/END_REQUEST234_SAME_C_COMPLETE_NECESSARY|
+scope|实际入口|当前frame或marker
+-|-|-
+完整12层source generation|公开composer generation-readback|BEGIN/END_REQUEST234_COMPLETE_SOURCE_GENERATION_NECESSARY
+完整source composition关系|公开composer readback|BEGIN/END_REQUEST234_SOURCE_COMPOSITION_NECESSARY
+原精化链必要|当前root_…request234_refinement_necessary.py readback|BEGIN/END_REQUEST234_REFINEMENT_NECESSARY
+唯一起点/source副本|公开entry readback|BEGIN/END_REQUEST234_ACTUAL_SOURCE_BINDING_NECESSARY
+same-C来源组合|当前same_C_composer readback|BEGIN/END_REQUEST234_SAME_C_SOURCE_COMPOSITION_NECESSARY
+same-C完整8role|当前same_C_reader|BEGIN/END_REQUEST234_SAME_C_COMPLETE_NECESSARY
 
 source generation summary位于source-generation234-readback/summary.json；marker为同目录readback-complete.json，schema request234-current-C-actual-source-composition-v1-generation-readback-complete-v1。source preparation marker为request234-source-binding-readback-complete.json。same-C marker为same-C234-readback/readback-complete.json，schema request234-complete-same-C-consumer-readback-marker-v1。
 

@@ -23,22 +23,22 @@
 
 所有文件位于同一个 computations 目录；旧 73 源保持原字节。当前交付草稿位于 `/tmp/native-realized-trial83-source/`。
 
-|源码|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261115_native_realized_trial_probe.py`|30,617|`305f5db2c6bc0fef85bd3115045531b1b366334b33300852634692a537f7d9cb`|
-|`geometry_20261115_native_realized_trial_probe_hook.mjs`|37,135|`c03f59e4c3b6555a7a47187f1905a70f1e5a92dafacc222c327f4913c3ccdce0`|
-|`geometry_20261115_fetch_actual73_realized_selected.py`|17,288|`51f865285ab348792842a3d1419135fd1c9ae8ece5c853d13776f252e43d4056`|
+源码|字节数|SHA256
+-|-:|-
+`geometry_20261115_native_realized_trial_probe.py`|30,617|`305f5db2c6bc0fef85bd3115045531b1b366334b33300852634692a537f7d9cb`
+`geometry_20261115_native_realized_trial_probe_hook.mjs`|37,135|`c03f59e4c3b6555a7a47187f1905a70f1e5a92dafacc222c327f4913c3ccdce0`
+`geometry_20261115_fetch_actual73_realized_selected.py`|17,288|`51f865285ab348792842a3d1419135fd1c9ae8ece5c853d13776f252e43d4056`
 
 取件器沿用原完整 ZIP 验证和发布内核 `exact_20261114_fetch_pinned_public_artifact.py`，SHA256 `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859`。只替换固定 tuple、公开身份注记及选择性提取函数。它不读取凭证，不打印签名 URL，不启动原科学模块。
 
 原四个本地运行依赖继续硬锁：
 
-|原依赖|SHA256|
-|---|---|
-|`exact_20261114_true_tail_client.py`|`1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`|
-|`exact_20261114_seeded_zero_tail_client.py`|`a8de071c0667b342dfc7a2731c9a47ce3d071e03496875637f80424864114776`|
-|`tail_frozen_worker.mjs`|`3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054`|
-|`tail_resumable_engine.mjs`|`1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8`|
+原依赖|SHA256
+-|-
+`exact_20261114_true_tail_client.py`|`1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`
+`exact_20261114_seeded_zero_tail_client.py`|`a8de071c0667b342dfc7a2731c9a47ce3d071e03496875637f80424864114776`
+`tail_frozen_worker.mjs`|`3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054`
+`tail_resumable_engine.mjs`|`1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8`
 
 原公开 78 source 恢复、原 Node 24.22.1 / 6 GiB heap、原 TailClient 构造/ready/capacity 身份沿已执行的 69/73 路径。新的原 no-J 科学步骤不带 GitHub token；只取件与原 publisher 步骤使用各自授权环境。
 
@@ -50,14 +50,14 @@
 - ZIP 1,752,742,419 B。
 - ZIP SHA256 `3430597bc72c02c387b62fd908b229c87c7caa01d4d14e2599c66f834480eef9`。
 
-|父件|实际 SHA256|
-|---|---|
-|原 native `result.json`|`ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`|
-|`iteration-002/snapshot/result.json`|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`|
-|末轮完整 577×224 base raw|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|
-|`iteration-002/qr/result.json.gz`|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`|
-|末轮完整 577×224 delta raw|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`|
-|完整 576×224×224 保存 J raw stream|`1f5e3cfd7d7fec8c127841c3c859b43ed4264e55c7bf7805e84f4dae73b453d4`|
+父件|实际 SHA256
+-|-
+原 native `result.json`|`ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`
+`iteration-002/snapshot/result.json`|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`
+末轮完整 577×224 base raw|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`
+`iteration-002/qr/result.json.gz`|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`
+末轮完整 577×224 delta raw|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`
+完整 576×224×224 保存 J raw stream|`1f5e3cfd7d7fec8c127841c3c859b43ed4264e55c7bf7805e84f4dae73b453d4`
 
 末轮失败 checkpoint 的 JSON 字面完整状态重新打包后必须与 base raw 完全相同；本实际状态没有负零，不能把这个已核事实推广到其它状态。完整 delta 的负零通过 raw bytes 与原 checkpoint 的 `negative_zero_columns` 双重还原，包含原来的 25 个负零词。`rawNode` 是原九个物理边界 `[0,72,144,216,288,360,432,504,576]`，不是 577 项假想索引。
 
@@ -114,23 +114,23 @@ root 观察不再次调用 root/RHS/geometry/profile，也不改任何返回数�
 
 `array-manifest.json` schema 为 `actual73-iteration2-realized-noJ-trial-output-arrays-v1`。`arrays` 是 descriptor 列表；每项 `{name,file,bytes,sha256,dtype:'<f8',order:'C',shape}`。全部 raw 位于 `large-arrays/`，作为完整 artifact 原件，不要求进 Git。
 
-|name|shape|来源|
-|---|---|---|
-|`base-states`|`[577,224]`|原末轮 raw 状态|
-|`native-delta`|`[577,224]`|原末轮 raw 方向，含负零|
-|`trial-states`|`[577,224]`|本次原 JS 表达式实际生成、调用前保全|
-|`original-scales`|`[1,577]`|原尺度|
-|`cut-target`|`[1,112]`|原 target|
-|`physical-height`|`[1,112]`|原完整 H|
-|`original-far-graph`|`[1,112]`|原 far Robin graph|
-|`saved-stage-residuals`|`[576,224]`|原末轮保存 r|
-|`saved-cut-residual`|`[1,112]`|原末轮保存 cut|
-|`saved-end-residual`|`[1,112]`|原末轮保存 far|
-|`trial-stage-out`|`[576,224]`|本次原 ev.flows 的完整 out|
-|`trial-stage-residuals`|`[576,224]`|本次原 ev.residuals|
-|`trial-cut-residual`|`[1,112]`|原求值不返回 cut 阵；对未变输入按原 `trial[0][j]-target[j]` 逐项保存|
-|`trial-end-residual`|`[1,112]`|本次原 ev.end|
-|`trial-mean-height-increments`|`[1,576]`|本次各原 flow.meanHeight|
+name|shape|来源
+-|-|-
+`base-states`|`[577,224]`|原末轮 raw 状态
+`native-delta`|`[577,224]`|原末轮 raw 方向，含负零
+`trial-states`|`[577,224]`|本次原 JS 表达式实际生成、调用前保全
+`original-scales`|`[1,577]`|原尺度
+`cut-target`|`[1,112]`|原 target
+`physical-height`|`[1,112]`|原完整 H
+`original-far-graph`|`[1,112]`|原 far Robin graph
+`saved-stage-residuals`|`[576,224]`|原末轮保存 r
+`saved-cut-residual`|`[1,112]`|原末轮保存 cut
+`saved-end-residual`|`[1,112]`|原末轮保存 far
+`trial-stage-out`|`[576,224]`|本次原 ev.flows 的完整 out
+`trial-stage-residuals`|`[576,224]`|本次原 ev.residuals
+`trial-cut-residual`|`[1,112]`|原求值不返回 cut 阵；对未变输入按原 `trial[0][j]-target[j]` 逐项保存
+`trial-end-residual`|`[1,112]`|本次原 ev.end
+`trial-mean-height-increments`|`[1,576]`|本次各原 flow.meanHeight
 
 前十阵在原调用前写出；后五阵仅在该调用完整返回后存在。原 no-J 的 minA/minD 聚合量可能为 $+\infty$ 占位，按原 bits 保存，不增加 finite 门。原真实 `ev.norm` 单独保存；事后扫描原 r/cut/far 与原 scales 只给诊断 argmax 和 reconstructed norm，不回写原 norm，也不改变原验收。
 

@@ -34,15 +34,15 @@ $$
 $$
 The signs of the curvature polynomial enclose the zero. The positive slope numerator in that enclosure, divided by $1+at$, then encloses the mass. Here the displayed decimals in the last two columns give strict rational bounds.
 
-| $m$ | $b$ | Interval for $t_*$ | Interval for $M_-/(2\pi)$ |
-|---|---|---|---|
-| 0 | .102 | (.875106732, .875106734) | (.00625018, .00625020) |
-| 0 | .11 | (.8502977378, .8502977385) | (.01004744, .01004746) |
-| 3 | .102 | (.976512011, .976512013) | (.00108281, .00108283) |
-| 3 | .11 | (.970433557, .970433559) | (.00181494, .00181497) |
-| 3 | .15 | (.948243120, .948243123) | (.00703612, .00703615) |
-| 3 | .30 | (.912081439, .912081442) | (.03539968, .03539971) |
-| 3 | .50 | (.894651792, .894651795) | (.07876909, .07876913) |
+$m$|$b$|Interval for $t_*$|Interval for $M_-/(2\pi)$
+-|-|-|-
+0|.102|(.875106732, .875106734)|(.00625018, .00625020)
+0|.11|(.8502977378, .8502977385)|(.01004744, .01004746)
+3|.102|(.976512011, .976512013)|(.00108281, .00108283)
+3|.11|(.970433557, .970433559)|(.00181494, .00181497)
+3|.15|(.948243120, .948243123)|(.00703612, .00703615)
+3|.30|(.912081439, .912081442)|(.03539968, .03539971)
+3|.50|(.894651792, .894651795)|(.07876909, .07876913)
 
 For both $m$ the minimum slope on the negative interval is nonincreasing in $b$. For $m=0$ the partial derivative $\partial_b p_b=-4t(1-t)$ is nonpositive. In the $m=3$ case every such minimum lies in $t>.87$, where $\partial_b p_b=2t^3(1-t)(3-5t)<0$. Evaluating the larger parameter at the previous minimizer proves the assertion.
 

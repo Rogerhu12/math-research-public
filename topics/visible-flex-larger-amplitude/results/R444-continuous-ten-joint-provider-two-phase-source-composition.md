@@ -16,14 +16,14 @@ R396 的实际187记录已区分两层：全部112模式的 far 传播与单位�
 
 六件均发布到 topics/visible-flex-larger-amplitude/computations。完整差异相对于实际193的已发表原字节；不是早期预览或负符号旧稿。
 
-|角色|文件|bytes|SHA256|Git blob|
-|---|---|---:|---|---|
-|hooks|geometry_20261116_continuous_ten_joint_full453_frozen450_live_hooks.py|10766|62010f358410bb55874cdb5831b3c77120a54c704b121e1ca9b2a4958dbc4a33|e1eb8a4a833497321375fbef0f735d0d7ed12f88|
-|driver|geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py|33857|5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592|d02fb03f223ce88e669578995cba987dfd3537c1|
-|pipeline|geometry_20261116_selected_coast_continuous_ten_joint_pipeline.py|29089|c825f632fa9ab030ef47128f884e548c6fc629395e28e0009df1d22d19deb15f|966efa6d7241dbbb2db5305102109e9047637778|
-|launcher|geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py|19376|cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7|f12b8b4d8ed59f6724d435d7fbfb661dd34f655a|
-|owner|geometry_20261116_continuous_ten_joint_two_phase_owned_process.py|14021|cc9e1fa3c46331397fea8a00c7e531af6ed8628375d560277fc5f70345e4429d|5477bac7705aa5d9bdb4934ec8891536059311e0|
-|reader|root_20261116_continuous_ten_joint_two_phase_necessary_readout.py|25768|4e9a46fbdd12d94dfe723b1163b5d04fe0dfc6c3bfc8d6f9dacabd11dbab5106|926edc3a2e2db326af969031567660cd9daa0af5|
+角色|文件|bytes|SHA256|Git blob
+-|-|-:|-|-
+hooks|geometry_20261116_continuous_ten_joint_full453_frozen450_live_hooks.py|10766|62010f358410bb55874cdb5831b3c77120a54c704b121e1ca9b2a4958dbc4a33|e1eb8a4a833497321375fbef0f735d0d7ed12f88
+driver|geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py|33857|5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592|d02fb03f223ce88e669578995cba987dfd3537c1
+pipeline|geometry_20261116_selected_coast_continuous_ten_joint_pipeline.py|29089|c825f632fa9ab030ef47128f884e548c6fc629395e28e0009df1d22d19deb15f|966efa6d7241dbbb2db5305102109e9047637778
+launcher|geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py|19376|cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7|f12b8b4d8ed59f6724d435d7fbfb661dd34f655a
+owner|geometry_20261116_continuous_ten_joint_two_phase_owned_process.py|14021|cc9e1fa3c46331397fea8a00c7e531af6ed8628375d560277fc5f70345e4429d|5477bac7705aa5d9bdb4934ec8891536059311e0
+reader|root_20261116_continuous_ten_joint_two_phase_necessary_readout.py|25768|4e9a46fbdd12d94dfe723b1163b5d04fe0dfc6c3bfc8d6f9dacabd11dbab5106|926edc3a2e2db326af969031567660cd9daa0af5
 
 原193发布提交为 51fb1430e588a622fa233b9534b73b7f17d98f20。六个原 SHA 依次为：
 
@@ -42,15 +42,15 @@ R396 的实际187记录已区分两层：全部112模式的 far 传播与单位�
 
 以下已发表组件保持原字节，不复制为新数学版本：
 
-|责任|原组件|SHA256|
-|---|---|---|
-|同候选联合名义行|geometry_20261115_pruefer_joint_row_representative.py|24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97|
-|完整112实角/far/字段采样|geometry_20261115_current_C_pruefer_joint_radial_sampling.py|32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4|
-|实际持久worker|geometry_20261115_current_C_pruefer_joint_native_worker.mjs|d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a|
-|原四参数client接口|geometry_20261115_current_C_pruefer_joint_tail_client.py|02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1|
-|joint原完整453基底函数|geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py|c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d|
-|joint必要读回函数|root_20261115_current_C_pruefer_joint_full453_necessary_readout.py|19878e48ed25dec8bdcbd36c3d7ea7168796a08fb60675ad7455dbb296a0918c|
-|原general-Robin完整native数学|geometry_20261115_current_C_general_robin_native.mjs|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|
+责任|原组件|SHA256
+-|-|-
+同候选联合名义行|geometry_20261115_pruefer_joint_row_representative.py|24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97
+完整112实角/far/字段采样|geometry_20261115_current_C_pruefer_joint_radial_sampling.py|32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4
+实际持久worker|geometry_20261115_current_C_pruefer_joint_native_worker.mjs|d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a
+原四参数client接口|geometry_20261115_current_C_pruefer_joint_tail_client.py|02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1
+joint原完整453基底函数|geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py|c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d
+joint必要读回函数|root_20261115_current_C_pruefer_joint_full453_necessary_readout.py|19878e48ed25dec8bdcbd36c3d7ea7168796a08fb60675ad7455dbb296a0918c
+原general-Robin完整native数学|geometry_20261115_current_C_general_robin_native.mjs|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349
 
 原正端点传播kernel c2f515aa276890da63871fe0e9e1440775950d4985465457e9d6025976d914c8 与正端点helper 91dd207bc20a87a36e2d4bc13e1b88a14333b67cf47ec048f85e8d46500822ff仍由joint采样真实消费。原全C、全部深根族、全部候选、幅度符号、实角lift、实际far坐标与同job实际 $\mu$ 字词保留；没有从旧场、旧 SHA 或旧行的哈希恢复数值。
 
@@ -62,18 +62,18 @@ R396 的实际187记录已区分两层：全部112模式的 far 传播与单位�
 
 请求总schema由root统一为 public-current-C-ten450-joint-closed-geometry-request-v1，request_number为203。六件使用的namespace为 visible-current-C-ten450-joint-closed-geometry203，deadline schema为 request203-owned-job-science-deadline-v1。
 
-|协议|完整字面|
-|---|---|
-|driver|current-C-continuous-ten-joint-live-full453-to-frozen450-physical-DN-v1|
-|recipe|explicit-current-C-continuous-ten-joint-live-full453-to-frozen450-recipe-v1|
-|launcher|current-C-continuous-ten-joint-full453-frozen450-owned-process-launch-v1|
-|construction|request203-selected-coast-continuous-ten-joint-construction-v1|
-|necessary reader|continuous-ten-joint-current-C-live-full453-and-frozen450-necessary-readback-v1|
-|joint sampler，原197不改|current-C-pruefer-joint-nominal-row-physical-radial-samples-and-general-far-v1|
-|native config，原协议不改|current-C-complete112-client-config-v1|
-|native geometry，原协议不改|current-C-native-radial-geometry-bundle-v1|
-|native response，原协议不改|current-C-full112-general-Robin-native-owner-v1|
-|checkpoint，原R400不改|R400-current-continuous-ten-complete-physical-DN-checkpoint-v1|
+协议|完整字面
+-|-
+driver|current-C-continuous-ten-joint-live-full453-to-frozen450-physical-DN-v1
+recipe|explicit-current-C-continuous-ten-joint-live-full453-to-frozen450-recipe-v1
+launcher|current-C-continuous-ten-joint-full453-frozen450-owned-process-launch-v1
+construction|request203-selected-coast-continuous-ten-joint-construction-v1
+necessary reader|continuous-ten-joint-current-C-live-full453-and-frozen450-necessary-readback-v1
+joint sampler，原197不改|current-C-pruefer-joint-nominal-row-physical-radial-samples-and-general-far-v1
+native config，原协议不改|current-C-complete112-client-config-v1
+native geometry，原协议不改|current-C-native-radial-geometry-bundle-v1
+native response，原协议不改|current-C-full112-general-Robin-native-owner-v1
+checkpoint，原R400不改|R400-current-continuous-ten-complete-physical-DN-checkpoint-v1
 
 源203 pipeline只调用原187 pipeline1738fbb7fe1ca5211fb09442d14e740b2363c7d6c5d5daa14dd26c5f60a60d9b 的原恢复、受控child传输和必要元数据函数。文件名含positive不代表它生成本轮native几何：这里不调用该旧pipeline的九参数native生成主入口，不执行旧187 sampler，不复用旧187响应。其实际原恢复事件若仍带187标签，属于明确原工具的记录，不能改成虚假的203原输出。
 

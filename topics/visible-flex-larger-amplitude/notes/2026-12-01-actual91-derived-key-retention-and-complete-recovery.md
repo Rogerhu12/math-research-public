@@ -12,12 +12,12 @@ Actual91 run `43672150224`, job `132684339596`, source `b78f0dd1471a118d2ed21467
 
 The original commit is `87c7fa745c6572a81ddcc61468006ba0b76bc061`. It already contained both the complete literal and the key projection on 2026-11-15, before this retention work. The complete literal was removed from the current tree by the earlier ordinary rule-15 commit `2be1ad966256bc04307f67d86ebabcc21e27d686`; its unchanged full Git object is also confirmed at that commit's parent `2cf540ca1c273724596288484394bb9ca49042d1`.
 
-| Object | Complete repository path | Bytes | Git blob | SHA256 |
-|---|---|---:|---|---|
-| Independent full literal | `topics/visible-flex-larger-amplitude/notes/2026-11-15-actual91-complete-literal-readout.json.gz` | 793461 | `2014bdb6841bbdfdd91eab9e00dd8ce10cc532aa` | `e1ea3fec9f820c9b9f51d33ac351e81b8fec77f3c1ded042c0f90637f26ce580` |
-| Original key projection | `topics/visible-flex-larger-amplitude/notes/2026-11-15-actual91-literal-key-results.json` | 145903 | `9c8e67b3a1cda143b1eedf688a91a93c401cf72c` | `9b044e41fa002ae8d6d2e1802bdd8d175ed6cd4aeed4c49c06bd6c28643003c4` |
-| Original complete writer | `topics/visible-flex-larger-amplitude/notes/audit_actual91_bytes.py` | 20771 | `43b21fa911109a1e9aadc27eb486095619dcbb14` | `9f9a12c70d8482d30abc695bb1a9abe79f01cc9c9c717d4685d908a55c233667` |
-| Original audit summary | `topics/visible-flex-larger-amplitude/notes/2026-11-15-actual91-byte-audit-summary.json` | 2043 | `21cd15cd22b08282eb1dc680d99def0f803520b0` | `ff32b0b4db1b2a1371e60e4dccbb6dc837b9eb239b16d1e598f1ae0490a055cd` |
+Object|Complete repository path|Bytes|Git blob|SHA256
+-|-|-:|-|-
+Independent full literal|`topics/visible-flex-larger-amplitude/notes/2026-11-15-actual91-complete-literal-readout.json.gz`|793461|`2014bdb6841bbdfdd91eab9e00dd8ce10cc532aa`|`e1ea3fec9f820c9b9f51d33ac351e81b8fec77f3c1ded042c0f90637f26ce580`
+Original key projection|`topics/visible-flex-larger-amplitude/notes/2026-11-15-actual91-literal-key-results.json`|145903|`9c8e67b3a1cda143b1eedf688a91a93c401cf72c`|`9b044e41fa002ae8d6d2e1802bdd8d175ed6cd4aeed4c49c06bd6c28643003c4`
+Original complete writer|`topics/visible-flex-larger-amplitude/notes/audit_actual91_bytes.py`|20771|`43b21fa911109a1e9aadc27eb486095619dcbb14`|`9f9a12c70d8482d30abc695bb1a9abe79f01cc9c9c717d4685d908a55c233667`
+Original audit summary|`topics/visible-flex-larger-amplitude/notes/2026-11-15-actual91-byte-audit-summary.json`|2043|`21cd15cd22b08282eb1dc680d99def0f803520b0`|`ff32b0b4db1b2a1371e60e4dccbb6dc837b9eb239b16d1e598f1ae0490a055cd`
 
 All four identities refer to full original objects at the fixed commit, not snippets or hash-only substitutes. The gzip identity is independently recorded in the unchanged 17078-byte scientific note and the complete 2043-byte original audit summary. The complete original writer remains at its current topic path. Large and binary bodies were not brought into the conversation.
 

@@ -6,15 +6,15 @@
 
 ## 1. 发布件与实际角色
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|`geometry_20261116_current_C_ten450_closed_parameter_policy.py`|37392|`d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871`|
-|`geometry_20261116_current_C_ten450_parameter_block_postsolve.py`|26427|`0f03ad496c8df7f148cf1fe532785a9a90d4b1e4827115f639223762e03d743f`|
-|`root_20261116_current_C_ten450_parameter_block_postsolve_necessary.py`|10414|`f6176dbad15934153cd69c0b5c98a943aa76e423e4ce5627714eb1480c9acf65`|
-|`geometry_20261116_current_C_ten450_parameter_block_postsolve_held.py`|5450|`28b48f0cc5c281353db3812c4950e4f0b4516c2bae81342108658ae6f49b7ff4`|
-|`current-ten450-first-closed-parameter-policy.json`|2198|`fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41`|
-|`current-ten450-first-closed-work-choices.json`|3356|`8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08`|
-|`R437-first-current-closed-construction-and-material-definition-freeze.md`|14508|`11b99358b63eccb0bc96e4c159eff9f5b6fcc450d2ed7dd2ee3e36cc07308e46`|
+文件|bytes|SHA256
+-|-:|-
+`geometry_20261116_current_C_ten450_closed_parameter_policy.py`|37392|`d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871`
+`geometry_20261116_current_C_ten450_parameter_block_postsolve.py`|26427|`0f03ad496c8df7f148cf1fe532785a9a90d4b1e4827115f639223762e03d743f`
+`root_20261116_current_C_ten450_parameter_block_postsolve_necessary.py`|10414|`f6176dbad15934153cd69c0b5c98a943aa76e423e4ce5627714eb1480c9acf65`
+`geometry_20261116_current_C_ten450_parameter_block_postsolve_held.py`|5450|`28b48f0cc5c281353db3812c4950e4f0b4516c2bae81342108658ae6f49b7ff4`
+`current-ten450-first-closed-parameter-policy.json`|2198|`fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41`
+`current-ten450-first-closed-work-choices.json`|3356|`8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08`
+`R437-first-current-closed-construction-and-material-definition-freeze.md`|14508|`11b99358b63eccb0bc96e4c159eff9f5b6fcc450d2ed7dd2ee3e36cc07308e46`
 
 四运行件均小于100KB。`parameter-policy` 是实际被 helper 校核的几何定义选择；`work-choices` 是总体入口复制到各实际runtime spec的明确资源/常数，不包含虚构路径、accepted checkpoint或未来SHA。完整diff及publication manifest是交付审读材料，不作为科学门，不需入Git。
 
@@ -26,11 +26,11 @@
 
 `upstream_kind` 恰可选：
 
-|值|实际来源/截止钟|
-|---|---|
-|`original193-frozen450`|原193 driver11dd/launcher6ff，原 `request193-owned-job-science-deadline-v1`|
-|`R431-refined450`|已发表R431 launcher4375375b、R427 driver70a5709d，原193 origin及其同一截止钟|
-|`joint203-frozen450`|R444新5400 driver/cb057 launcher，`request203-owned-job-science-deadline-v1`|
+值|实际来源/截止钟
+-|-
+`original193-frozen450`|原193 driver11dd/launcher6ff，原 `request193-owned-job-science-deadline-v1`
+`R431-refined450`|已发表R431 launcher4375375b、R427 driver70a5709d，原193 origin及其同一截止钟
+`joint203-frozen450`|R444新5400 driver/cb057 launcher，`request203-owned-job-science-deadline-v1`
 
 joint203的完整角色：
 
@@ -65,22 +65,22 @@ python -u computations/geometry_20261116_current_C_ten450_parameter_block_postso
 
 实际JSON必须由本job在真实上游产物存在后构造。下面列字段是接线模板，不是已经存在的路径/成功实例：
 
-|字段|必须填入的实际内容|
-|---|---|
-|`schema`|上述新输入schema|
-|`upstream_kind`|例如首次joint203时精确为`joint203-frozen450`|
-|`namespace`|原job建立的唯一RUNNER_TEMP自有目录|
-|`upstream_launch_directory`|真正新joint两阶段launcher输出目录，不是旧run摘要|
-|`upstream_result_sha256`|实际`result.json`SHA；原body允许此明确绑定|
-|`job_deadline`, `job_deadline_sha256`|原launcher真实消费的deadline文件及SHA，且bytes/SHA与其`actual_job_deadline`一致|
-|`geometry_directory`|同job完整新provider原native geometry目录|
-|`continuous_e_directory`, `continuous_e_result_sha256`|同job真实C目录及resultSHA|
-|`computations`, `proof_directory`, `source_topic`|实际固定checkout/source路径|
-|`out`|namespace内新的 sibling 后处理目录，不覆盖上游|
-|`construction_policy`|`{"file":实际复制的小policy文件,"sha256":真实policySHA}`|
-|`construction_mode`|首次`initial-construction`；已有A/B的明确后继才`reuse-construction`|
-|`resources`|work-choices中的原五stage caps、两参数caps、heap/free/shutdown|
-|`metric`, `c_queries`, `reach`, `witness_resolution`|小work-choices对应完整对象原样|
+字段|必须填入的实际内容
+-|-
+`schema`|上述新输入schema
+`upstream_kind`|例如首次joint203时精确为`joint203-frozen450`
+`namespace`|原job建立的唯一RUNNER_TEMP自有目录
+`upstream_launch_directory`|真正新joint两阶段launcher输出目录，不是旧run摘要
+`upstream_result_sha256`|实际`result.json`SHA；原body允许此明确绑定
+`job_deadline`, `job_deadline_sha256`|原launcher真实消费的deadline文件及SHA，且bytes/SHA与其`actual_job_deadline`一致
+`geometry_directory`|同job完整新provider原native geometry目录
+`continuous_e_directory`, `continuous_e_result_sha256`|同job真实C目录及resultSHA
+`computations`, `proof_directory`, `source_topic`|实际固定checkout/source路径
+`out`|namespace内新的 sibling 后处理目录，不覆盖上游
+`construction_policy`|`{"file":实际复制的小policy文件,"sha256":真实policySHA}`
+`construction_mode`|首次`initial-construction`；已有A/B的明确后继才`reuse-construction`
+`resources`|work-choices中的原五stage caps、两参数caps、heap/free/shutdown
+`metric`, `c_queries`, `reach`, `witness_resolution`|小work-choices对应完整对象原样
 
 首次输入不能有`construction`、`first_construction_freeze`或`first_material_transport`；尤其不允许用一个假H让旧验证先通过。reuse输入则必须额外提供真实A、B各自的`{file,sha256}`。R431分支还需其原`origin_launch_directory`；该来源合同沿原源。
 
@@ -150,18 +150,18 @@ H_*是当前末mean、当前FFT DC、当前RK background差的有限准确组合
 
 小work-choices已经逐项列原consumer全部CLI键，调用者应复制对象，不删字段或自行补默认值：
 
-|范围|本次明确选择|
-|---|---|
-|原总钟|沿原deadline18900science+2700readback，不重启|
-|五stage局部cap（秒）|radial1800；atlas120；shared600；metric1800；reach1800|
-|两参数局部cap（秒）|construction120；witness/material120|
-|独立held cap（秒）|1800|
-|owned shutdown/free/Node heap|30秒；2147483648B；12288MiB|
-|metric|eta=`1/1000000`，interval256，sqrt128，angular depth2，maxdepth20，100000cells|
-|R426按需C|precision256；absolute/relative128；guard8；eval200000；width80；depth40/40；panels100000；nodes200000；累计active900秒|
-|reach常数|K=`1250/149`；tau=`1183/10000`|
-|reach原12＋新3工作键|active2；curvature/pairdepth20；interval256/sqrt128；cells200000；pairnodes1000000；pairs1000000；cache4096；constantlevels8；blocknodes1000000；unioncells4096；blockcache4096|
-|held全部8键|active2；positiondepth20；radiusgoal=`1/1000000`；interval256/sqrt128；positioncells200000；prefixpoints4096；tailwitnesses4096|
+范围|本次明确选择
+-|-
+原总钟|沿原deadline18900science+2700readback，不重启
+五stage局部cap（秒）|radial1800；atlas120；shared600；metric1800；reach1800
+两参数局部cap（秒）|construction120；witness/material120
+独立held cap（秒）|1800
+owned shutdown/free/Node heap|30秒；2147483648B；12288MiB
+metric|eta=`1/1000000`，interval256，sqrt128，angular depth2，maxdepth20，100000cells
+R426按需C|precision256；absolute/relative128；guard8；eval200000；width80；depth40/40；panels100000；nodes200000；累计active900秒
+reach常数|K=`1250/149`；tau=`1183/10000`
+reach原12＋新3工作键|active2；curvature/pairdepth20；interval256/sqrt128；cells200000；pairnodes1000000；pairs1000000；cache4096；constantlevels8；blocknodes1000000；unioncells4096；blockcache4096
+held全部8键|active2；positiondepth20；radiusgoal=`1/1000000`；interval256/sqrt128；positioncells200000；prefixpoints4096；tailwitnesses4096
 
 这些是有限资源/实验策略，不能声称原剩余时间足够、原未标记reach已有、tau/D或delta_E比例已付。每个stage cap继续被原绝对remaining clock裁剪；到时保真正pending/未访。R426仅在原metric cell尚未证时按实际同C query精化，完整粗界不因精化资源未达而被抹掉。
 

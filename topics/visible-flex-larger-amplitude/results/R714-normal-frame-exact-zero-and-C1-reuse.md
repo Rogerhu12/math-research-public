@@ -4,13 +4,13 @@
 
 ## 1. 此次核读的实际完整来源
 
-| 文件 | SHA256 |
-|---|---|
-| so3_supported_unit_normal_lift_operator.py | 5297192216356970140585eb9e56c521d9f35453211fb5a76086b713350eaa67 |
-| supported_unit_meridian_reference.py | 30ea80ec0673f3bdff3e59b97dfb5f7166a296aeb4b989fbca18b2feb5e9544c |
-| so3_supported_smooth_triangle_normal_lift_operator.py | 66e81e439a2545134549b4527e68a2480a9d8010679dcf9cfa23ca5e48c15d68 |
-| supported_smooth_triangle_meridian_reference.py | 0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b |
-| fullclosed_supported_smooth_triangle_normal_lift_so3_qp.py | fd95d91abe9525cbfa34d55bd576be7dfba1fe25fcafb73bdaaea40e003ad65f |
+文件|SHA256
+-|-
+so3_supported_unit_normal_lift_operator.py|5297192216356970140585eb9e56c521d9f35453211fb5a76086b713350eaa67
+supported_unit_meridian_reference.py|30ea80ec0673f3bdff3e59b97dfb5f7166a296aeb4b989fbca18b2feb5e9544c
+so3_supported_smooth_triangle_normal_lift_operator.py|66e81e439a2545134549b4527e68a2480a9d8010679dcf9cfa23ca5e48c15d68
+supported_smooth_triangle_meridian_reference.py|0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b
+fullclosed_supported_smooth_triangle_normal_lift_so3_qp.py|fd95d91abe9525cbfa34d55bd576be7dfba1fe25fcafb73bdaaea40e003ad65f
 
 前两个 seed 表示与 R711 三角型表示的准确端点均值、冻结 core/H、全部外层 omega、共同 normal 分段相同；中央标量相位的实际定义不同，源与 model 均须分别绑定。本文的缓存依据是实际同一完整 source/model 和当前计算图，不是把这两种表示混成一个来源。
 
@@ -157,11 +157,11 @@ $$
 
 这是 total-derivative 算子的 Leibniz 公式。H2 包含 f 的混合四阶，不能宣称成本自动降到二阶。最窄实现可以直接对实际全部 frame 元素求其对完整三 jet、18 个局部控制字的 Jacobian，不必在浮点实现中强行使用 (9) 的对称或重复块。此时每角缓存形状为：
 
-| 项 | 第一角阶 | 第二角阶 |
-|---|---|---|
-| U_star | (3,6) | (3,6) |
-| F_star | (2,3,6) | (3,3,6) |
-| K_star | (2,3,6,3,6) | (3,3,6,3,6) |
+项|第一角阶|第二角阶
+-|-|-
+U_star|(3,6)|(3,6)
+F_star|(2,3,6)|(3,3,6)
+K_star|(2,3,6,3,6)|(3,3,6,3,6)
 
 第一角阶的 u2 偏导数学上为零；首实现仍将三 jet 全部作为 literal key，宁可少命中，不用旧第二 jet 的不同载体伪作相同完整状态。
 

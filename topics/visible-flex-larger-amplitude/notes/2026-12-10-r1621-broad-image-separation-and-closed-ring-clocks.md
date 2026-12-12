@@ -30,11 +30,11 @@ The following inputs retain both accepted and outstanding cells. Restore the lit
 
 [`quarter_screw_material_ring_length_and_mean_shear.py`](../scripts/r1621/physical-ring-length-and-mean-shear.json), native 48605909718, used all three original closed Fermi ring families of the R1617 note. A common length scale on each ring and a zero-mean arclength clock prescribe the angular entry in the continuous construction. A further integrated material phase matches the angular mean of the mixed entry. A physical section can still have nonzero pointwise shear and incorrect transverse stretching.
 
-| Word | Largest sampled relative Gram operator at the terminal state | Angular entry error | Mean shear error | Sampled maximum curvature | Sampled ordered normal radius |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 0 | .773432 | .0002720 | $1.09\times10^{-8}$ | 8.835 | .11928 |
-| 1 | .693674 | .00000683 | $4.12\times10^{-9}$ | 10.128 | .10205 |
-| 2 | .832858 | .0008877 | $1.30\times10^{-8}$ | 10.829 | .10108 |
+Word|Largest sampled relative Gram operator at the terminal state|Angular entry error|Mean shear error|Sampled maximum curvature|Sampled ordered normal radius
+-|-:|-:|-:|-:|-:
+0|.773432|.0002720|$1.09\times10^{-8}$|8.835|.11928
+1|.693674|.00000683|$4.12\times10^{-9}$|10.128|.10205
+2|.832858|.0008877|$1.30\times10^{-8}$|10.829|.10108
 
 All three finite material developments retain a sampled full-orbit discrepancy above $.218D_0$. The pointwise three-component check fails in all three. The angular and mean-shear identities concern their continuous coordinates. The displayed finite evaluation includes angular interpolation error and supplies no ppm certificate.
 

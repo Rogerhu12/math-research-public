@@ -63,13 +63,13 @@ nonlinear tail.
 Let k_j=2j. The positive diagonal `chart.scale`, denoted S, assigns
 the following physical-coordinate weights at each noninitial node:
 
-| Coordinate | S entry |
-|---|---|
-| Radial mean r0 | 1 |
-| Radial mode $r_j$ | $(1+k_j)^2$ |
-| Tangential mode $t_j$ | $(1+k_j)^2$ |
-| Full height mean z0 | 1 |
-| Height mode $z_j$ | $1+k_j^2$ |
+Coordinate|S entry
+-|-
+Radial mean r0|1
+Radial mode $r_j$|$(1+k_j)^2$
+Tangential mode $t_j$|$(1+k_j)^2$
+Full height mean z0|1
+Height mode $z_j$|$1+k_j^2$
 
 The free inlet core coordinate has the pullback weight
 
@@ -215,14 +215,14 @@ components changed in the actual run.
 
 The controlled same-parent request39/40 readouts are:
 
-| Saved quantity | Request39 C step | Request40 selected H step |
-|---|---:|---:|
-| Current-model merit before | `44.292419650985686` | `44.292419650985686` |
-| Actual merit after | `44.29019103902422` | `44.28040624161529` |
-| Recorded actual merit decrease | `0.0022286119614634003` | `0.012013409370396744` |
-| Physical collocation maximum before | `0.007110320785400957` | `0.007110320785400957` |
-| Physical collocation maximum after | `0.007110317266439588` | `0.0071103080271700675` |
-| Complete boundary maximum after | `8.053357926995966e-8` | `7.997334910447051e-8` |
+Saved quantity|Request39 C step|Request40 selected H step
+-|-:|-:
+Current-model merit before|`44.292419650985686`|`44.292419650985686`
+Actual merit after|`44.29019103902422`|`44.28040624161529`
+Recorded actual merit decrease|`0.0022286119614634003`|`0.012013409370396744`
+Physical collocation maximum before|`0.007110320785400957`|`0.007110320785400957`
+Physical collocation maximum after|`0.007110317266439588`|`0.0071103080271700675`
+Complete boundary maximum after|`8.053357926995966e-8`|`7.997334910447051e-8`
 
 The request40 direction first passed through the full-vector radial
 factor `0.00959007921159372`. The saved final scaled direction norm

@@ -16,13 +16,13 @@
 
 本件源码为 43538 B，完整 SHA-256 是 `dfd9eedd587f5c464142fa2b199137706483385242af17930ae7625dcc3a01df`。两条受理分支均使用已实际冻结的小源码；不存在待填 SHA、仅匹配标签或任意来源回退分支。
 
-|角色|文件|完整 SHA-256|
-|---|---|---|
-|R433 编排及读回|`geometry_20261116_current_C_ten450_postsolve_held.py`|`dfd9eedd587f5c464142fa2b199137706483385242af17930ae7625dcc3a01df`|
-|R425 原科学|`geometry_20261115_current_C_ten_held_and_rigidity_inputs.py`|`c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`|
-|R429 原编排/绑定/进程工具|`geometry_20261115_current_C_ten450_postsolve_geometry.py`|`84d0450f2f362138045c222f5a47162e030fd0be8b6c7a99c5d66c0e41da425a`|
-|R429 原静止读者工具|`root_20261115_current_C_ten450_postsolve_necessary.py`|`79296f4ff205542cf99091ada7fd9a7055e68ffb04173bd242592769c8d4ca2f`|
-|R434 独立 live-query 编排|`geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py`|`88996287da8df21b997cd55835dbf40315766bfb4533e949e7091d7f642c32f8`|
+角色|文件|完整 SHA-256
+-|-|-
+R433 编排及读回|`geometry_20261116_current_C_ten450_postsolve_held.py`|`dfd9eedd587f5c464142fa2b199137706483385242af17930ae7625dcc3a01df`
+R425 原科学|`geometry_20261115_current_C_ten_held_and_rigidity_inputs.py`|`c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`
+R429 原编排/绑定/进程工具|`geometry_20261115_current_C_ten450_postsolve_geometry.py`|`84d0450f2f362138045c222f5a47162e030fd0be8b6c7a99c5d66c0e41da425a`
+R429 原静止读者工具|`root_20261115_current_C_ten450_postsolve_necessary.py`|`79296f4ff205542cf99091ada7fd9a7055e68ffb04173bd242592769c8d4ca2f`
+R434 独立 live-query 编排|`geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py`|`88996287da8df21b997cd55835dbf40315766bfb4533e949e7091d7f642c32f8`
 
 R429 的原 procedure schema 是 `current-C-ten450-same-job-postsolve-complete-geometry-v1`，其 input schema 是该字符串后接 `-input-v1`。R434 的对应两串是 `current-C-ten450-same-job-postsolve-live-query-complete-geometry-v1` 及其 `-input-v1`。
 
@@ -30,15 +30,15 @@ R429 的原 procedure schema 是 `current-C-ten450-same-job-postsolve-complete-g
 
 原 R425 还会按自身冻结表核下列七源；R433 不重写该表：
 
-|原责任|完整 SHA-256|
-|---|---|
-|R416 accurate cut field|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
-|R413 original cuff atlas|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
-|R417 current caps|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
-|原完整活动片六 jet|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|
-|R254 prefix 非平面内核|`a40dc7a50d90694006342ec964f18fac90bb2743ad622e1b715d920d376c1aa6`|
-|原有理球/根界纯内核|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`|
-|完整闭像直径工具|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`|
+原责任|完整 SHA-256
+-|-
+R416 accurate cut field|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`
+R413 original cuff atlas|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`
+R417 current caps|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`
+原完整活动片六 jet|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`
+R254 prefix 非平面内核|`a40dc7a50d90694006342ec964f18fac90bb2743ad622e1b715d920d376c1aa6`
+原有理球/根界纯内核|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`
+完整闭像直径工具|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`
 
 这些是来源闭包的一部分，不是新的计算验收门。真实 scientific 入口仍是原 c87b R425，而它再沿 R416、R413、R417 的真实 loader 取得同一个场。
 
@@ -63,11 +63,11 @@ R433 再把重新读出的 launch、adapter、checkpoint、geometry、四件 C �
 
 前三个 prerequisite 的结果取自下列真实位置：
 
-|地址|文件|原责任|
-|---|---|---|
-|`radial_replay`|`radial_replay/result.json`|原 R409 完整现场径向重放|
-|`original_cuff_atlas`|`original_cuff_atlas/result.json`|原 R413 真实 cuff/target 绑定|
-|`shared_field`|`shared_field/result.json`|原 R409 同节点 shared-B 场定义|
+地址|文件|原责任
+-|-|-
+`radial_replay`|`radial_replay/result.json`|原 R409 完整现场径向重放
+`original_cuff_atlas`|`original_cuff_atlas/result.json`|原 R413 真实 cuff/target 绑定
+`shared_field`|`shared_field/result.json`|原 R409 同节点 shared-B 场定义
 
 每件必须与其原 stage 的 `original_result` bytes/SHA、原 schema、producer SHA 和同 job 来源对应。原 `producer_completed` 的判定被原样复用；因此原 R413 已完整写出 plan 而 stdout 摘要超限的明确 exit70 分支仍按原合同处理。该例外只适用于原 plan 已完成的原生产器，不扩为任何几何成功。
 
@@ -77,31 +77,31 @@ R433 同时核 `r409-original-cuff-plan.json` 对应 R413 `generated_plan`、`or
 
 R433 runtime input 的 schema 为 `R433-current-C-ten450-same-job-held-after-shared-v1-input-v1`。它只允许下列顶层键，不包含 request number、未来 run、未来 accepted 字段或重启时钟的参数。
 
-|键|类型与含义|
-|---|---|
-|`schema`|本节固定字符串|
-|`postsolve_directory`|原 R429 或 R434 实际输出目录|
-|`postsolve_procedure_sha256`|该目录 `procedure.json` 原 bytes 的 SHA|
-|`postsolve_input`|原 postsolve runtime input 文件|
-|`postsolve_input_sha256`|原 input 的实际 SHA，必须对应 procedure 的原 receipt|
-|`witness_plan`|显式小 witness 参数文件|
-|`witness_plan_sha256`|该文件原 bytes 的 SHA|
-|`held`|下一表的八个原 R425 参数|
-|`resources`|再下一表的三项显式资源|
-|`out`|新独占 temporary sibling 输出目录|
+键|类型与含义
+-|-
+`schema`|本节固定字符串
+`postsolve_directory`|原 R429 或 R434 实际输出目录
+`postsolve_procedure_sha256`|该目录 `procedure.json` 原 bytes 的 SHA
+`postsolve_input`|原 postsolve runtime input 文件
+`postsolve_input_sha256`|原 input 的实际 SHA，必须对应 procedure 的原 receipt
+`witness_plan`|显式小 witness 参数文件
+`witness_plan_sha256`|该文件原 bytes 的 SHA
+`held`|下一表的八个原 R425 参数
+`resources`|再下一表的三项显式资源
+`out`|新独占 temporary sibling 输出目录
 
 `held` 必须完整列出：
 
-|原字段|原 CLI|原合同|
-|---|---|---|
-|`active_depth`|`--active-depth`|整数；原 R425 要求 0 到 30|
-|`position_max_depth`|`--position-max-depth`|非负整数|
-|`position_radius_goal`|`--position-radius-goal`|明确正有理数字符串，由原 R425 解释|
-|`interval_bits`|`--interval-bits`|原 64 到 8192 整数范围|
-|`sqrt_bits`|`--sqrt-bits`|原 16 到 4096 整数范围|
-|`max_position_cells`|`--max-position-cells`|原正整数工作预算|
-|`max_prefix_points`|`--max-prefix-points`|原正整数工作预算|
-|`max_tail_witnesses`|`--max-tail-witnesses`|原正整数工作预算|
+原字段|原 CLI|原合同
+-|-|-
+`active_depth`|`--active-depth`|整数；原 R425 要求 0 到 30
+`position_max_depth`|`--position-max-depth`|非负整数
+`position_radius_goal`|`--position-radius-goal`|明确正有理数字符串，由原 R425 解释
+`interval_bits`|`--interval-bits`|原 64 到 8192 整数范围
+`sqrt_bits`|`--sqrt-bits`|原 16 到 4096 整数范围
+`max_position_cells`|`--max-position-cells`|原正整数工作预算
+`max_prefix_points`|`--max-prefix-points`|原正整数工作预算
+`max_tail_witnesses`|`--max-tail-witnesses`|原正整数工作预算
 
 源级输入检查不重新实现 R425 的数学验证。具体区间、工作资源和有理数有效性仍由原入口处理；若原入口拒绝输入，读回保该实际错误。
 

@@ -18,24 +18,24 @@
 
 以下原文件是来源输入，各自仍保完整 bytes/SHA；新派生 dispatch 的身份另记，不能声称等于这些祖先。
 
-|角色|公开相对路径|bytes|SHA256|
-|---|---|---:|---|
-|original205_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-accurate-ten-closed-geometry205-request.json|97406|06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4|
-|original205_workflow|.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml|95760|726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36|
-|original209_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-incremental-M-refinement209-request.json|36220|aaf74021bbd952b24a3ba3d45b0cbbd1df070bf9866c79f6925808c836a74009|
-|original209_workflow|.github/workflows/visible-current-C-actual202-incremental-M-refinement209.yml|96476|1c53b3c27ab531b99308150a7213e15d17717c57cff846b1dbffe0ffc9e5d65a|
-|original212_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-shallow-inverse-closed212-request.json|9965|8803750dbb21bcc24e0809e7bdc4389c567de9b8a10532d52b42b2f7a7ee30bf|
-|original212_workflow|.github/workflows/visible-current-C-actual202-shallow-inverse-closed212.yml|99644|d1022e74a6217d582f08692b2458bb4d20a3a5dec61ba4dc88907a27e13c3cc0|
-|original214_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-shallow-inverse-incremental-M-refinement214-request.json|42062|c81530feca5c61e9a901937abf2e5c2704562f6eeaff0cbb70b817ec48519fe1|
-|original214_workflow|.github/workflows/visible-current-C-actual202-shallow-inverse-incremental-M-refinement214.yml|97252|9ce8515103cae3388330bcabad08164a52a7d22d5e34ead248db5f26bba8565e|
+角色|公开相对路径|bytes|SHA256
+-|-|-:|-
+original205_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-accurate-ten-closed-geometry205-request.json|97406|06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4
+original205_workflow|.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml|95760|726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36
+original209_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-incremental-M-refinement209-request.json|36220|aaf74021bbd952b24a3ba3d45b0cbbd1df070bf9866c79f6925808c836a74009
+original209_workflow|.github/workflows/visible-current-C-actual202-incremental-M-refinement209.yml|96476|1c53b3c27ab531b99308150a7213e15d17717c57cff846b1dbffe0ffc9e5d65a
+original212_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-shallow-inverse-closed212-request.json|9965|8803750dbb21bcc24e0809e7bdc4389c567de9b8a10532d52b42b2f7a7ee30bf
+original212_workflow|.github/workflows/visible-current-C-actual202-shallow-inverse-closed212.yml|99644|d1022e74a6217d582f08692b2458bb4d20a3a5dec61ba4dc88907a27e13c3cc0
+original214_subcontract|topics/visible-flex-larger-amplitude/notes/current-C-actual202-shallow-inverse-incremental-M-refinement214-request.json|42062|c81530feca5c61e9a901937abf2e5c2704562f6eeaff0cbb70b817ec48519fe1
+original214_workflow|.github/workflows/visible-current-C-actual202-shallow-inverse-incremental-M-refinement214.yml|97252|9ce8515103cae3388330bcabad08164a52a7d22d5e34ead248db5f26bba8565e
 
 已刊 R483 source commit 为 `3559e04efd5587989da5074b04cd825fe9694a89`，本次直接绑定以下三件。其公式与实际源均不改。
 
-|角色|文件|bytes|SHA256|
-|---|---|---:|---|
-|helper|geometry_20261116_complete_coast_bernstein_enclosures.py|18291|3730c62b5c1a40fb594c9a2d9ed95a523a9134f12eb0b8def59c764d79e3edae|
-|generator|root_20261116_complete_coast_metric_source_views.py|8742|d149d85103fd555908239f71f963b575a8197a210584d0b043b5d9415c106ae1|
-|plan|r483-complete-coast-metric-source-plan.json|31012|7e71fe0cbff882060bb64b576f3b9e5f56fc6b548f97d1786587ad1bceef00d1|
+角色|文件|bytes|SHA256
+-|-|-:|-
+helper|geometry_20261116_complete_coast_bernstein_enclosures.py|18291|3730c62b5c1a40fb594c9a2d9ed95a523a9134f12eb0b8def59c764d79e3edae
+generator|root_20261116_complete_coast_metric_source_views.py|8742|d149d85103fd555908239f71f963b575a8197a210584d0b043b5d9415c106ae1
+plan|r483-complete-coast-metric-source-plan.json|31012|7e71fe0cbff882060bb64b576f3b9e5f56fc6b548f97d1786587ad1bceef00d1
 
 R483 的说明与证明分别是 21663 B / 71e688828cad6937579d72584ba7e2e6213a05bcb59c8a555908249fc9c212c5 和 15453 B / d16119fda315a8aac2254375c83fbd548c5d4d414f08f33806b58df856ed03fa。本接口不把 R483 五个基础视图已经覆盖 union 作为前提；下文另有真实 union 视图及 caller 来源。
 
@@ -43,16 +43,16 @@ R483 的说明与证明分别是 21663 B / 71e688828cad6937579d72584ba7e2e6213a0
 
 每个公开文件都小于 100000 B。实际文件正文以如下最终字节为准，不以中间草稿或缺少末 LF 的缓存为准。
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-|composer|root_20261116_request216_sampling_refinement_composition.py|35127|27974e73409589713f23f8e662a6ab5dbe335dd7e5286de293e93ade6f11bdf1|
-|owner|geometry_20261116_request216_owned_roles.py|24276|16addc700e384c32d7eac3be0510f3af895722a26e177bf382720fe390af9fff|
-|runner|geometry_20261116_request216_joint_refinement.py|49126|f6aaabac28084920c43ce2a1d726ca8414e172eaceb7099b9ac3c19ed6b34999|
-|reader|root_20261116_request216_refinement_necessary.py|42414|0e90c355420fa2eb422fa80c93c03d1f7aa3ed3c0a86adaf1cc7207769eb9c11|
-|generator|root_20261116_request216_coast_source_views.py|8787|560638a565b9cdccfff5d04a3412921c845b913da55d8ad38e905e33997d49c2|
-|plan|request216-complete-coast-union-source-plan.json|43828|2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676|
-|request|current-C-actual202-coast-incremental-M-refinement216-request.json|57819|994c1f2ef39e27e793b977f913f84bee4f4c4406431e23da5dc7dcf716cbdd55|
-|workflow|visible-current-C-actual202-coast-incremental-M-refinement216.yml|97966|bcb85d7399009698fac7cbbc34424ea28c73edc1927730302c3460dbc372baf8|
+角色|basename|bytes|SHA256
+-|-|-:|-
+composer|root_20261116_request216_sampling_refinement_composition.py|35127|27974e73409589713f23f8e662a6ab5dbe335dd7e5286de293e93ade6f11bdf1
+owner|geometry_20261116_request216_owned_roles.py|24276|16addc700e384c32d7eac3be0510f3af895722a26e177bf382720fe390af9fff
+runner|geometry_20261116_request216_joint_refinement.py|49126|f6aaabac28084920c43ce2a1d726ca8414e172eaceb7099b9ac3c19ed6b34999
+reader|root_20261116_request216_refinement_necessary.py|42414|0e90c355420fa2eb422fa80c93c03d1f7aa3ed3c0a86adaf1cc7207769eb9c11
+generator|root_20261116_request216_coast_source_views.py|8787|560638a565b9cdccfff5d04a3412921c845b913da55d8ad38e905e33997d49c2
+plan|request216-complete-coast-union-source-plan.json|43828|2f6e33df0ffd858f925cff2b2484ec00f06c2da7e456fef14f55dc432a06f676
+request|current-C-actual202-coast-incremental-M-refinement216-request.json|57819|994c1f2ef39e27e793b977f913f84bee4f4c4406431e23da5dc7dcf716cbdd55
+workflow|visible-current-C-actual202-coast-incremental-M-refinement216.yml|97966|bcb85d7399009698fac7cbbc34424ea28c73edc1927730302c3460dbc372baf8
 
 前六件发表到 `topics/visible-flex-larger-amplitude/computations/`。request 发表到 `topics/visible-flex-larger-amplitude/notes/`。workflow 发表到 `.github/workflows/`。R487 proof 到 topic 的 results，本接口到 notes。
 
@@ -89,13 +89,13 @@ necessary reader schema：
 
 R483 plan/generator保持原样。其真实输出为：
 
-|角色|生成文件|bytes|SHA256|
-|---|---|---:|---|
-|fixed|geometry_20261116_current_C_coast_fixed_query_complete_metric.py|51403|53a1e04bd1c28fc9e0430fbc2ced9d7e91870b2b610af9b29d8fd4a590aebd90|
-|original|geometry_20261116_current_C_coast_live_query_complete_metric.py|56226|fb6f05cc505727401e165d2a65f6c5071b3b253f281f6ee84ef4b52b60aab535|
-|resolution|geometry_20261116_current_C_resolution_coast_live_query_complete_metric.py|56258|37db784cada1a426eaf0aa59f04d10c1da0c3bdad4e1102c5e9712b1d1dfa61b|
-|modes|geometry_20261116_current_C_M_coast_live_query_complete_metric.py|56210|44f5b66d59b35d35ff5e59da1496820fc23afb7b5c0430f2d4b2d6a31d54b25b|
-|evidence|geometry_20261116_coast_fixed_target_complete_metric_evidence.py|62889|1d11359f03cd88b028c22201cef68a401fd9589a59718e813ac3cdc4c63461ab|
+角色|生成文件|bytes|SHA256
+-|-|-:|-
+fixed|geometry_20261116_current_C_coast_fixed_query_complete_metric.py|51403|53a1e04bd1c28fc9e0430fbc2ced9d7e91870b2b610af9b29d8fd4a590aebd90
+original|geometry_20261116_current_C_coast_live_query_complete_metric.py|56226|fb6f05cc505727401e165d2a65f6c5071b3b253f281f6ee84ef4b52b60aab535
+resolution|geometry_20261116_current_C_resolution_coast_live_query_complete_metric.py|56258|37db784cada1a426eaf0aa59f04d10c1da0c3bdad4e1102c5e9712b1d1dfa61b
+modes|geometry_20261116_current_C_M_coast_live_query_complete_metric.py|56210|44f5b66d59b35d35ff5e59da1496820fc23afb7b5c0430f2d4b2d6a31d54b25b
+evidence|geometry_20261116_coast_fixed_target_complete_metric_evidence.py|62889|1d11359f03cd88b028c22201cef68a401fd9589a59718e813ac3cdc4c63461ab
 
 receipt目录为 `source-views-coast483`。其中 original、resolution、modes 三个 metric view 分别保持原真实 loader 族；fixed view 是原固定查询consumer的独立范围来源，本入口的实际三个post角色使用后文明确列出的 live-query角色，不能只因生成存在就声称它被科学调用。统一evidence的R483基础视图保其真实来源，union evidence另行派生。
 
@@ -173,14 +173,14 @@ composer还绑定原214的execution、refinement_work、source_view_generation�
 
 下列真正求解/owner/材料/显示源均保持原冻结字节；它们不是新R487算法。
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-|same_far_owner|geometry_20261116_current_C_frozen450_same_far_owned_launch.py|58629|1a1df5136492abe5066a91139bd22554f8e83db21d13c981439532911f4b3c8d|
-|same_far_reader|root_20261116_current_C_frozen450_same_far_necessary_readout.py|36696|59ed4273ca45c93931c6e6786adc87b4bd4fabf94f036e97e230a73687f7b596|
-|modes_owner|geometry_20261116_current_C_incremental_M_owned_launch.py|77960|f372081797276ed3bc6c061f91febd97dfad70b742c34d10a9df5ae642a04078|
-|modes_reader|root_20261116_current_C_incremental_M_necessary_readout.py|33447|602c9abd38a3fa7a7fc590a964139a4f4bf8186403da208583e4472d712bae8e|
-|common_material|geometry_20261116_current_C_incremental_M_common_material_phase.py|38717|50bf2d04e5e4e505fad6f0ece5a896364bb94c25c9530d6a1e7c2ceef3aec923|
-|display|geometry_20261116_current_C_incremental_M_multitime_display.py|41727|e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf|
+角色|basename|bytes|SHA256
+-|-|-:|-
+same_far_owner|geometry_20261116_current_C_frozen450_same_far_owned_launch.py|58629|1a1df5136492abe5066a91139bd22554f8e83db21d13c981439532911f4b3c8d
+same_far_reader|root_20261116_current_C_frozen450_same_far_necessary_readout.py|36696|59ed4273ca45c93931c6e6786adc87b4bd4fabf94f036e97e230a73687f7b596
+modes_owner|geometry_20261116_current_C_incremental_M_owned_launch.py|77960|f372081797276ed3bc6c061f91febd97dfad70b742c34d10a9df5ae642a04078
+modes_reader|root_20261116_current_C_incremental_M_necessary_readout.py|33447|602c9abd38a3fa7a7fc590a964139a4f4bf8186403da208583e4472d712bae8e
+common_material|geometry_20261116_current_C_incremental_M_common_material_phase.py|38717|50bf2d04e5e4e505fad6f0ece5a896364bb94c25c9530d6a1e7c2ceef3aec923
+display|geometry_20261116_current_C_incremental_M_multitime_display.py|41727|e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf
 
 R456保同实际C、root族、far、mu字和全112族，只对新的物理网格作实际采样与完整450求解。第二层五factor2的真实父只能是本次首层返回；未返回时保相应suffix。
 
@@ -227,22 +227,22 @@ t subdivisions分别4/8/16；四共同witness为prefix u=1/2，q=0与1/4，各�
 
 所有工作共享本次原205唯一namespace开始时间和原deadline。science18900秒、readback/关闭2700秒、总job360分钟，terminal measurement/close reserve900秒。三个generator与其source binding也计原elapsed，不新开钟。
 
-|阶段|固定上限或参数|
-|---|---|
-|R456 sampling/full450|900 / 7200 秒|
-|M128 deep/sampling/fullM|300 / 12000 / 7200 秒|
-|每层radial/atlas/shared|600 / 120 / 300 秒|
-|每层metric/reach|600 / 600 秒|
-|witness/held/measure/display|120 / 300 / 300 / 120 秒|
-|comparison|120 秒|
-|child shutdown reserve|30 秒|
-|start free / stop free|8 GiB / 2 GiB|
-|max_nodes|2400，保全部必需并集，资源容量不是新门|
-|measurement bits/sqrt bits|256 / 128|
-|angular depth / max depth|2 / 20|
-|max cells / phase cells|100000 / 100000|
-|max inverse steps|80|
-|measurement width/reference eta|1/100000000 / 1/1000000|
+阶段|固定上限或参数
+-|-
+R456 sampling/full450|900 / 7200 秒
+M128 deep/sampling/fullM|300 / 12000 / 7200 秒
+每层radial/atlas/shared|600 / 120 / 300 秒
+每层metric/reach|600 / 600 秒
+witness/held/measure/display|120 / 300 / 300 / 120 秒
+comparison|120 秒
+child shutdown reserve|30 秒
+start free / stop free|8 GiB / 2 GiB
+max_nodes|2400，保全部必需并集，资源容量不是新门
+measurement bits/sqrt bits|256 / 128
+angular depth / max depth|2 / 20
+max cells / phase cells|100000 / 100000
+max inverse steps|80
+measurement width/reference eta|1/100000000 / 1/1000000
 
 各阶段上限真实裁剩余，不是逐项相加的承诺，不把原总钟扩大。原C查询11参数、首closed work和精度沿214→205，request.refinement_work原字典保持。旧节点和所有knot必须全保，不能为2400“容量”任意丢点。若真实parent/输出不齐，独立role按原依赖记未起，后继不恢复已删旧SHA数组。
 

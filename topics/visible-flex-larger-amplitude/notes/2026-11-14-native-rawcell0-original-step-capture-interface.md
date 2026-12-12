@@ -6,11 +6,11 @@
 
 ## 1. 冻结源与同一原输入
 
-| 独立源 | 字节 | SHA256 |
-|---|---:|---|
-| `geometry_20261114_native_rawcell0_step_capture.py` | 13149 | `c2341018c6293e15ee8e5ba9109b331b29bee2e3e944514e1a0308afe8e6ffd5` |
-| `geometry_20261114_native_rawcell0_step_capture_hook.mjs` | 43277 | `2695cd2dc0abc66fe3f8ae8987b6ae3b50b884f692a418198347a61dddf24435` |
-| `geometry_20261114_native_rawcell0_step_windows.mjs` | 11654 | `07dd6101569097a9524c35457c1467002a250911dd049bcb720b3b8c700efd2b` |
+独立源|字节|SHA256
+-|-:|-
+`geometry_20261114_native_rawcell0_step_capture.py`|13149|`c2341018c6293e15ee8e5ba9109b331b29bee2e3e944514e1a0308afe8e6ffd5`
+`geometry_20261114_native_rawcell0_step_capture_hook.mjs`|43277|`2695cd2dc0abc66fe3f8ae8987b6ae3b50b884f692a418198347a61dddf24435`
+`geometry_20261114_native_rawcell0_step_windows.mjs`|11654|`07dd6101569097a9524c35457c1467002a250911dd049bcb720b3b8c700efd2b`
 
 原 finite尾的源、参数和验收方法不改。launcher复用冻结25历史绑定与28数组绑定，锁定 actual17/19/21/22/23、同一112项非零 H、完整577×224 seed及其9546个负零、原 config/source/ready/capacity、graphs/gains/far、全原σ和live stage layout。原 actual28 result 固定：
 
@@ -55,12 +55,12 @@
 
 每个原stage的四个数组均采用 `<f8`、C order，按照真实 **inner→outer flow顺序** 逐步写入 `large-arrays/`：
 
-| report中的array key | 完整shape | 内容 |
-|---|---|---|
-| `full_states` | `[L+1,226]` | 初值及每原步完成后的完整state；不施加出口port |
-| `shape_outputs` | `[L,224]` | 各步实际shape输出；仅最后一行按原port转换 |
-| `shape_jacobians` | `[L,224,224]` | 每原步从单位切向出发的局部J；仅最后一步按原port转换 |
-| `mean_tangent_rows` | `[L,2,224]` | 同次实际局部变分的两条mean行，未施加port |
+report中的array key|完整shape|内容
+-|-|-
+`full_states`|`[L+1,226]`|初值及每原步完成后的完整state；不施加出口port
+`shape_outputs`|`[L,224]`|各步实际shape输出；仅最后一行按原port转换
+`shape_jacobians`|`[L,224,224]`|每原步从单位切向出发的局部J；仅最后一步按原port转换
+`mean_tangent_rows`|`[L,2,224]`|同次实际局部变分的两条mean行，未施加port
 
 每步完成后即时同步写文件并hash，之后才进入下一步的tangent重置。内存不保存整个rawCell0的新J，也不等待72段全完才落盘。
 

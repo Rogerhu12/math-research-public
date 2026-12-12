@@ -32,10 +32,10 @@ at scale \(2^{240}\). The two independently enclosed endpoint turn defects are r
 
 The Cartesian readback uses 512 angles and two RK4 radial substeps per cell. Each entry is a sampled maximum Euclidean mismatch. The polar comparison uses the translated true polar data. The outer comparison uses the same canonical cone as the shoulder.
 
-| Side | \(X\) | \(X_r\) | \(X_\theta\) | \(X_{rr}\) | \(X_{r\theta}\) | \(X_{\theta\theta}\) |
-|---|---:|---:|---:|---:|---:|---:|
-| Polar cut | 1.660e-8 | 5.141e-4 | 2.476e-8 | .057658 | 8.475e-4 | 5.115e-8 |
-| Cone circle | 4.680e-5 | .007409 | 6.743e-5 | .012276 | .015374 | 2.080e-4 |
+Side|\(X\)|\(X_r\)|\(X_\theta\)|\(X_{rr}\)|\(X_{r\theta}\)|\(X_{\theta\theta}\)
+-|-:|-:|-:|-:|-:|-:
+Polar cut|1.660e-8|5.141e-4|2.476e-8|.057658|8.475e-4|5.115e-8
+Cone circle|4.680e-5|.007409|6.743e-5|.012276|.015374|2.080e-4
 
 The result supplies the full annular piece of the R1338 shoulder design. A common physical two-jet across both endpoints, a closed embedding, the global reach bound, and the required motion remain open on this branch.
 
@@ -43,13 +43,13 @@ The result supplies the full annular piece of the R1338 shoulder design. A commo
 
 Run [47575409845](https://github.com/Rogerhu12/math-research-public/actions/runs/47575409845), job 145847474330, used commit `98065352762fe1ff346a3a085df065f437a86285`. Its workflow `larger-199e704e-full-rim-mother.yml` executes `199e704e_full_rim_seed.cjs`, `199e704e_full_rim_newton.py`, `199e704e_full_rim_six.cjs`, and `199e704e_full_rim_guard.cjs` in that order. Artifact **15956281584** contains all inputs produced by the seed, the accepted continuation path, the field, both endpoint comparisons, and every continuous row. Its ZIP is 1,476,420 bytes with SHA256 `423312c4c9e88043576cad82a7aa2b264eea7e3700fe1a47a71dbdf27f8500ed`.
 
-| Artifact member | SHA256 |
-|---|---|
-| `turn/field.json` | `96c6468c490334d98d943d89860c7dbe0cdff5036e97b91dee213ec982c1685e` |
-| `turn/path.json` | `e3e5fcd014c607f94b54a4bc5188bb65f108b3f04a07a2a5abea28f0a0fe9e88` |
-| `continuous/continuous-rows.json` | `4abc554b66516c3246876a9d5769213c957774285f913efa7822d98c548be357` |
-| `continuous/continuous-spins.json` | `19a38b342ed987a55f78af713315f62355b85ed3491e83ea72cdf347c0c76e2b` |
-| `continuous/direct-gram.json` | `d22be58abc359092945a805f01f3f8b9bc646be706b7074d2d375d1caa67dc66` |
-| `turn/six.json` | `7166f2b4048e1b722fb67279a87f7ec9feb43a79384133040266790ae844885d` |
+Artifact member|SHA256
+-|-
+`turn/field.json`|`96c6468c490334d98d943d89860c7dbe0cdff5036e97b91dee213ec982c1685e`
+`turn/path.json`|`e3e5fcd014c607f94b54a4bc5188bb65f108b3f04a07a2a5abea28f0a0fe9e88`
+`continuous/continuous-rows.json`|`4abc554b66516c3246876a9d5769213c957774285f913efa7822d98c548be357`
+`continuous/continuous-spins.json`|`19a38b342ed987a55f78af713315f62355b85ed3491e83ea72cdf347c0c76e2b`
+`continuous/direct-gram.json`|`d22be58abc359092945a805f01f3f8b9bc646be706b7074d2d375d1caa67dc66`
+`turn/six.json`|`7166f2b4048e1b722fb67279a87f7ec9feb43a79384133040266790ae844885d`
 
 The separate local field `a380734b994e3077d80757811b1eb6e15e8b61e5f01451f2b832acd8a43061ee` has identical numerical jet words, identical rational cuts after reduction, and byte-identical continuous rows and spin reports. Its field encoding and metadata give it a different file identity.

@@ -14,13 +14,13 @@ makes the resulting integrated mean curvature $M_0$ and discriminant $\Delta_0$ 
 
 The run integrated both charts on every original radial cell and 12 angle panels in a quadrant. The chart signs for outward orientation were $-1,+1$. Product Gauss orders 3, 5 and 7 were evaluated separately at $t=j/32$. Sample results from order 7 follow.
 
-| $t$ | $A_t$ | $M_t$ | $\lambda_t$ | $s_t$ |
-|---:|---:|---:|---:|---:|
-| 0 | 29.693583368911547 | 20.540394469872304 | 1 | 0 |
-| 1/4 | 29.69358332595519 | 20.54039435313446 | 1.0000000436346024 | $-6.2033349653\cdot10^{-8}$ |
-| 1/2 | 29.69358331237933 | 20.540394428226847 | 1.0000000102571276 | $-1.3451774924\cdot10^{-8}$ |
-| 3/4 | 29.69358334868775 | 20.54039442747242 | 1.000000015252875 | $-2.1557551406\cdot10^{-8}$ |
-| 1 | 29.6935834349241 | 20.540394484105576 | 1.0000000025101303 | $-5.2355879599\cdot10^{-9}$ |
+$t$|$A_t$|$M_t$|$\lambda_t$|$s_t$
+-:|-:|-:|-:|-:
+0|29.693583368911547|20.540394469872304|1|0
+1/4|29.69358332595519|20.54039435313446|1.0000000436346024|$-6.2033349653\cdot10^{-8}$
+1/2|29.69358331237933|20.540394428226847|1.0000000102571276|$-1.3451774924\cdot10^{-8}$
+3/4|29.69358334868775|20.54039442747242|1.000000015252875|$-2.1557551406\cdot10^{-8}$
+1|29.6935834349241|20.540394484105576|1.0000000025101303|$-5.2355879599\cdot10^{-9}$
 
 The smallest sampled absolute discriminant was 48.76722599 at order 7. The maximum sampled discrepancy of $\int K\,dA$ from $4\pi$ was $1.595\cdot10^{-6}$, $2.187\cdot10^{-9}$ and $5.969\cdot10^{-13}$ at the three orders. These are quadrature checks. The apparent drift of $A_t$ between the endpoints could become a registration-independent obstruction to $10^{-11}$ on the original unscaled images: every registration with spectral error at most $\varepsilon$ relative to $g_0$ requires $|A_t/A_0-1|\le\varepsilon$ by the two-dimensional area element. A directed enclosure of the two areas would be needed to infer that obstruction.
 

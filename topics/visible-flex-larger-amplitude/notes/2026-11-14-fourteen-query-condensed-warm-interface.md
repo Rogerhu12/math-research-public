@@ -21,11 +21,11 @@ The new schema is `exact-constraint-fourteen-query-condensed-complete-H-warm-v1`
 
 ## 2. Frozen new files
 
-| File | Bytes | SHA256 |
-|---|---:|---|
-| `geometry_20261114_fourteen_query_domain_operator.py` | 28612 | `049ab10d130c94d5b1849a2af3b0e3f4848819bb9b7af68230488c25ba778464` |
-| `geometry_20261114_fourteen_query_condensed_warm.py` | 38790 | `331b59edadfa1fb7d5f8c64e6f0119c63a62f5e2a3df999549ef7effd932aac8` |
-| `geometry_20261114_fourteen_query_condensed_response.py` | 2613 | `a84a693172af678146eb36cd43b965b8206bf3d048dac32047fb7acc4c7e82a1` |
+File|Bytes|SHA256
+-|-:|-
+`geometry_20261114_fourteen_query_domain_operator.py`|28612|`049ab10d130c94d5b1849a2af3b0e3f4848819bb9b7af68230488c25ba778464`
+`geometry_20261114_fourteen_query_condensed_warm.py`|38790|`331b59edadfa1fb7d5f8c64e6f0119c63a62f5e2a3df999549ef7effd932aac8`
+`geometry_20261114_fourteen_query_condensed_response.py`|2613|`a84a693172af678146eb36cd43b965b8206bf3d048dac32047fb7acc4c7e82a1`
 
 All files are in `computations/`. The complete prior13 producer, prior12 sources, original complete QR, condensation library, local QP, fixed C helper, actual residual/observer and boundary response sources retain their original byte identities. The new request pins the four original45 sources, three unchanged13 sources and these three14 sources.
 
@@ -35,10 +35,10 @@ All files are in `computations/`. The complete prior13 producer, prior12 sources
 
 The precise new ordering is:
 
-| Query indices | Kind | Intervals | Fraction |
-|---|---|---|---|
-| 0 through9 | Original left RMS | 470,471,472,473,475,477,479,480,481,482 | `0.17267316464601146` |
-| 10 through13 | Original collocation midpoint | 473,475,477,482 | `0.5` |
+Query indices|Kind|Intervals|Fraction
+-|-|-|-
+0 through9|Original left RMS|470,471,472,473,475,477,479,480,481,482|`0.17267316464601146`
+10 through13|Original collocation midpoint|473,475,477,482|`0.5`
 
 There are28672 rows. The unique capture intervals remain `(470,471,472,473,475,477,479,480,481,482)`. They still use14 physical nodes470 through483 from the same original complete A build. Neither the physical mesh nor the set of captured endpoints expands. Full unknown count236036 and complete B local dimension4735 remain unchanged.
 

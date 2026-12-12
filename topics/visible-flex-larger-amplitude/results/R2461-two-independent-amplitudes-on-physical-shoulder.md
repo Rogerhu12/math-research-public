@@ -2,13 +2,13 @@
 
 On the R2151 surface at $t=17/1024$, take the second nonzero physical saddle patch, centered at material $(x,q)=(1.3178876998169553,0.05054588343045474)$, and $h=0.00011625$. Rebuild the surface normal height from both amplitudes for each candidate and evaluate the resulting Cartesian two-wave position. The directly computed sampled maximum of $\|g_0^{-1/2}(g_Y-g_0)g_0^{-1/2}\|_{\rm op}$, in ppb, is as follows. 'Core' restricts the same test to normalized elliptical radius below .29. The two transport columns separately maximize the two leading stress tests $4\sqrt2\,h^2|\partial_j(br_i)-\Gamma^j_{jj}br_i|/(g_0)_{jj}$.
 
-| Transition | Whole, lower resolution | Whole, higher resolution | Core, higher resolution | First transport | Second transport |
-|---|---:|---:|---:|---:|---:|
-| Original | 12.028069 | 12.028138 | .431772 | 9.35435 | 9.62238 |
-| Tensor-product cutoff | 12.159204 | 12.167045 | .109855 | 9.59738 | 9.91567 |
-| Smooth elliptical cutoff | 5.769045 | 5.768426 | .120636 | 4.17397 | 4.30018 |
-| Independent constant-price profiles | 7.939749 | 7.740607 | .108116 | 6.66193 | 6.88717 |
-| Independent weighted profiles | 7.951455 | 7.742654 | .108403 | 6.65361 | 6.89582 |
+Transition|Whole, lower resolution|Whole, higher resolution|Core, higher resolution|First transport|Second transport
+-|-:|-:|-:|-:|-:
+Original|12.028069|12.028138|.431772|9.35435|9.62238
+Tensor-product cutoff|12.159204|12.167045|.109855|9.59738|9.91567
+Smooth elliptical cutoff|5.769045|5.768426|.120636|4.17397|4.30018
+Independent constant-price profiles|7.939749|7.740607|.108116|6.66193|6.88717
+Independent weighted profiles|7.951455|7.742654|.108403|6.65361|6.89582
 
 The slow-field interpolation used 43 and 71 points per direction. Each physical Gram test used four pairs of angular offsets and an independently offset 23-by-23 array of material points. For the elliptical candidate the high-resolution discrepancy between the two spatial differentiation stencils was .00778 ppb, versus .06164 for the independently weighted candidate. Its high-resolution sampled absolute principal curvature was 2.27811. On these points the two independent profiles reduce the core residual, but the smooth elliptical transition achieves the smaller whole-patch defect. The largest measured residuals for all five candidates lie outside the .29 core. These are numerical sample maxima on one physical section.
 

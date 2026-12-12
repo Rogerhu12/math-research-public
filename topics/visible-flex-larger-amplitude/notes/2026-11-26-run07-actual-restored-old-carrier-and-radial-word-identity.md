@@ -8,11 +8,11 @@
 
 当次完整紧凑卷 `2026-11-26-public-actions-45909290354-1-part-001.md` 为31775B，SHA256 `8630c9e440a6eaf648e3fcec35eb86e67b03a7d4ddab4db07ca2ba1ef2888749`。卷以后可追加实际返回，本文身份指本次实际读到的版本。源码执行时绑定的此前22619B/94ba版本仍在实际source commit中；旧05小卷53029B/6eca版本也仍按原SHA读取。不能用后来追加后的卷冒充原先字节。
 
-| runner实际输出 | 字节 | 完整SHA256 |
-|---|---:|---|
-| `run05-actual-observation-carrier-restored/report.json` | 19691 | `926db461a4efce0fa40ab539b9df28143f8664cca25ec96e95ebe1d7aa83dcdf` |
-| `run05-actual-observation-carrier-restored/run05-observations-restored.npz` | 227202 | `dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0` |
-| `run05-actual-observation-carrier-restored/material-envelope-carrier-binding.json` | 1537 | `aaa65a5ecac807e97cf771a08dd57d2ac26b48adf6acc9592025c0c706581c8e` |
+runner实际输出|字节|完整SHA256
+-|-:|-
+`run05-actual-observation-carrier-restored/report.json`|19691|`926db461a4efce0fa40ab539b9df28143f8664cca25ec96e95ebe1d7aa83dcdf`
+`run05-actual-observation-carrier-restored/run05-observations-restored.npz`|227202|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`
+`run05-actual-observation-carrier-restored/material-envelope-carrier-binding.json`|1537|`aaa65a5ecac807e97cf771a08dd57d2ac26b48adf6acc9592025c0c706581c8e`
 
 三个对象完整保留在本run runner临时目录，未复制raw到Git/Release/artifact。必要原始文件、完整数学参数与再生方法保[完整输入重建说明](2026-11-26-actual-run05-carrier-deterministic-input-reconstruction.md)，不依赖一个旧SHA猜造数据。
 
@@ -30,11 +30,11 @@
 
 在完整旧dc5文件身份通过后，程序实际重新打开旧候选NPZ和当前7c8 NPZ，比较完整plan成员的dtype、shape与字节；不是由两份摘要形似推断数组相等。
 
-| 数组 | 原05恢复文件与当前07共同完整数组SHA256 | 实际逐字相同 |
-|---|---|---|
-| `observation_cells` | `3ecef008e7512aa30ef85790e6a0e9bf0414adfed8698249be4fd5df7b19f31b` | true |
-| `observation_u` | `ab35773d7256855fcca1355c933ebb2affd8f2e6a1544ea3c6cabf5950152c69` | true |
-| `observation_gauss_unit_nodes` | `0d6887a8bbd6ba21f90a86b350730858552df0d2ff00d087a40de05f705e95e6` | true |
+数组|原05恢复文件与当前07共同完整数组SHA256|实际逐字相同
+-|-|-
+`observation_cells`|`3ecef008e7512aa30ef85790e6a0e9bf0414adfed8698249be4fd5df7b19f31b`|true
+`observation_u`|`ab35773d7256855fcca1355c933ebb2affd8f2e6a1544ea3c6cabf5950152c69`|true
+`observation_gauss_unit_nodes`|`0d6887a8bbd6ba21f90a86b350730858552df0d2ff00d087a40de05f705e95e6`|true
 
 实际六个Gauss unit字如下。这六项是后继完整材料地址定义所需的真实有限输入，不是派生误差证书或逐点raw数组：
 

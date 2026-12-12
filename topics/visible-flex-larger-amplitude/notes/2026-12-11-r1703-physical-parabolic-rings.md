@@ -20,23 +20,23 @@ where $H$ is the computed rise and $Z$ is $H/2$ plus the last control. The four-
 
 The first search rewards large marks and small peak curvature while fitting the projected ribbon test. The second includes a strong penalty for incompatibility with a planar start. The third relaxes the latter penalty and emphasizes height. Each uses differential evolution with 76 individuals, 1000 generations and 48 angular steps per quadrant, followed by coordinate polishing at 160 steps. The final selected rows are evaluated again at three refinements.
 
-| trial | steps | $p$ | max $(Q+L)/R$ | $W$ | $H$ |
-|---|---|---|---|---|---|
-|0|256|1.022896|.413538|2.059673|1.983269|
-|0|1024|1.022894|.413539|2.059696|1.983291|
-|0|4096|1.022894|.413539|2.059697|1.983292|
-|1|256|1.089695|1.169116|1.114398|1.075924|
-|1|1024|1.089691|1.169102|1.114412|1.075936|
-|1|4096|1.089691|1.169101|1.114413|1.075937|
-|2|256|1.060164|.987772|2.846788|2.811349|
-|2|1024|1.060158|.987753|2.846815|2.811375|
-|2|4096|1.060158|.987752|2.846816|2.811376|
+trial|steps|$p$|max $(Q+L)/R$|$W$|$H$
+-|-|-|-|-|-
+0|256|1.022896|.413538|2.059673|1.983269
+0|1024|1.022894|.413539|2.059696|1.983291
+0|4096|1.022894|.413539|2.059697|1.983292
+1|256|1.089695|1.169116|1.114398|1.075924
+1|1024|1.089691|1.169102|1.114412|1.075936
+1|4096|1.089691|1.169101|1.114413|1.075937
+2|256|1.060164|.987772|2.846788|2.811349
+2|1024|1.060158|.987753|2.846815|2.811375
+2|4096|1.060158|.987752|2.846816|2.811376
 
-| trial | $R$ | $A$ | $B$ | $Z$ | $m_0$ | $P_x$ | ribbon 1 | ribbon 2 |
-|---|---|---|---|---|---|---|---|---|
-|0|4.576475|4.484963|3.929169|.325180|1.440625|−.223645|.665837|.300008|
-|1|2.013619|1.911558|1.621256|.457857|5.136760|−12.745953|.203861|.098634|
-|2|4.615086|4.062035|3.614234|2.203894|8.561956|−59.952359|.597835|.056658|
+trial|$R$|$A$|$B$|$Z$|$m_0$|$P_x$|ribbon 1|ribbon 2
+-|-|-|-|-|-|-|-|-
+0|4.576475|4.484963|3.929169|.325180|1.440625|−.223645|.665837|.300008
+1|2.013619|1.911558|1.621256|.457857|5.136760|−12.745953|.203861|.098634
+2|4.615086|4.062035|3.614234|2.203894|8.561956|−59.952359|.597835|.056658
 
 The last two columns are the sampled minima in (5) of R1703 divided by $R|Y_h|$, using offsets $-1,0,1$. The table uses 4096 angular steps and rounds to six decimals. These samples do not prove positivity at other offsets or between samples. Trial 1 misses both the curvature and the material test even at the sampled level. Trial 2 has little curvature reserve and a large derivative of the curvature scale.
 

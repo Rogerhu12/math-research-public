@@ -19,24 +19,24 @@ $|\partial_s(RF_{0,v})-\partial_v(RF_{0,s})|/\sqrt{\det g_0}$。秩低于1e−12
 
 R765常比2+2轨在中央K>17.2，已严格排除课题厚度；它仍作为原第四个全域对照执行一次，**不进入两组精化赢家**。已证明低峰强位移的是bounded2+3/.78支：中央K<8.84、held>.705；全卷过渡/帽领/全法管仍未付。其他参数的表现由各自真实结果判断。R761 tube初猜的完整厚度证明只适用于未修正的R761场。
 
-|七个原设计|组|帽机制|转角幅|rise/fall|内缩|
-|---|---|---|---:|---|---|
-|ratio-bounded-78-cut23|ratio|ratio|0.78|2 / 3|0.23|
-|ratio-bounded-79-cut30|ratio|ratio|0.79|2 / 3|0.3|
-|ratio-bounded-84-fall4|ratio|ratio|0.84|2 / 4|0.24|
-|ratio-constant-2-2-curvature-control|curvature-control|ratio|0.78|2 / 2|0.23|
-|translated-rim-23|reference|translated|0.78|2 / 2|0.23|
-|developed-rim-22|reference|developed|0.78|2 / 2|0.32|
-|tube-safe-78|reference|tube|0.78|2 / 2|原tube|
+七个原设计|组|帽机制|转角幅|rise/fall|内缩
+-|-|-|-:|-|-
+ratio-bounded-78-cut23|ratio|ratio|0.78|2 / 3|0.23
+ratio-bounded-79-cut30|ratio|ratio|0.79|2 / 3|0.3
+ratio-bounded-84-fall4|ratio|ratio|0.84|2 / 4|0.24
+ratio-constant-2-2-curvature-control|curvature-control|ratio|0.78|2 / 2|0.23
+translated-rim-23|reference|translated|0.78|2 / 2|0.23
+developed-rim-22|reference|developed|0.78|2 / 2|0.32
+tube-safe-78|reference|tube|0.78|2 / 2|原tube
 
 ratio三粗与reference三粗各按真实原score独立选一个，分别完整4/8/16精化；总13阶段。中间失败不取消剩余原计划，两个末点分别作相同g的完整独立导出。
 
-|层|时间区间|训练四维网格|独立四维网格|两完整block×polar步数|原弦对数|roll/rim/cell阶|
-|---|---:|---|---|---|---:|---|
-|coarse-whole|2|25/9/8/7|51/15/12/12|2×4|1536|3/4/1|
-|same-g-1|4|35/13/10/10|67/21/16/15|2×5|2048|5/6/1|
-|same-g-2|8|49/17/13/12|91/29/20/18|2×6|3072|7/8/2|
-|same-g-3|16|65/21/16/15|121/39/26/22|2×7|4096|9/11/3|
+层|时间区间|训练四维网格|独立四维网格|两完整block×polar步数|原弦对数|roll/rim/cell阶
+-|-:|-|-|-|-:|-
+coarse-whole|2|25/9/8/7|51/15/12/12|2×4|1536|3/4/1
+same-g-1|4|35/13/10/10|67/21/16/15|2×5|2048|5/6/1
+same-g-2|8|49/17/13/12|91/29/20/18|2×6|3072|7/8/2
+same-g-3|16|65/21/16/15|121/39/26/22|2×7|4096|9/11/3
 
 四维网格顺序为profile/cylinder/end/cap。全部真剖面胞边、窄/宽过渡点、原延迟卷的小物理转弯边、两帽真实非平凸起及极图标签均额外加入；原名义数不是只取几个示范点。每层所有正结点及时间中点参与联合求解。独立验证末层是原65相；终导出与七要求时刻取并集，以实际返回数为准。
 
@@ -46,16 +46,16 @@ ratio三粗与reference三粗各按真实原score独立选一个，分别完整4
 
 科学输入共26：22个实import+main/params+两export。实际R765最终源10078B/SHA256 `830196cc391625c15ec6ad0b70b0e3daca5d43020fdd4e51e79d149583812fb5`，包括它的真实 `bent_shared_rim_fields` 材料逆依赖。全部22父科学源、4控制父与这次8新件的完整paths/bytes/SHA256/Git在 [完整request](../computations/run45-coframe-phase-request.json) 和 [完整manifest](../computations/run45-complete-coframe-source-and-launch-delivery.json) 对齐；ROOT逐项比对26科学输入、22实际import字典与argv一致。
 
-|本次完整文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|scripts/resume_20261128/bent_coframe_phase.py|15218|`5dc4268d1164fa7d0467ce0ae607f2e044dc0f82287cd955bd5ca50f83eb1821`|`8cdc16dfe24e43f23721d32a0d60810dfe1e412e`|
-|scripts/resume_20261128/bent_coframe_fields.py|8362|`7e94f3c1c6f9e1fecec09fe04db53d8da732532b0886b6d90b0294403310b4a8`|`de032849b6faf9e68a4c4d0e04361f3ca459c24e`|
-|scripts/resume_20261128/bent_coframe_system.py|7526|`150de2c0f65668609813df43193ea09d44543919996e095507d85c9f544316bc`|`2c31e97d3988302f79170cf3c321ee1c66d7def2`|
-|computations/bent-coframe-phase-design-v1.json|7170|`635155839f858d1a2209c08c12c6f8a0b47e58ec5141484fff25790ecb0cb49e`|`07cbf1a0373885080f5cc19c5596b231801a9ccd`|
-|scripts/resume_20261128/observe_bent_coframe_search.py|1558|`36ee5d6a5228a67f8dc2d0c142f8f509df0a3b2eadda100cc944379085c8d313`|`fcda6545e9707f323eb978ef694e22302fd35b53`|
-|.github/workflows/visible-larger-run45-coframe-phase.yml|5250|`08820722f0690e4c4e33c11d588772d749715c95d78afcc7a6a375059b0851d2`|`03f18de37c7c61167566e8f66aa0029fc68af79f`|
-|computations/run45-coframe-phase-request.json|26772|`62ab55a0c0c88eb8c952423b2e1c77385c413beab838c999a06db4126f02250d`|`3799b7609a2b28adb2345af43d8702f8a2989ad5`|
-|computations/run45-complete-coframe-source-and-launch-delivery.json|26533|`39b7b9638c910d30908dc108d4acf5babb534ccd94f4563e324a281429155ef6`|`a7d5c14704fecd37c3f43ce13d7019df4ac0a4f5`|
+本次完整文件|bytes|SHA256|Git blob
+-|-:|-|-
+scripts/resume_20261128/bent_coframe_phase.py|15218|`5dc4268d1164fa7d0467ce0ae607f2e044dc0f82287cd955bd5ca50f83eb1821`|`8cdc16dfe24e43f23721d32a0d60810dfe1e412e`
+scripts/resume_20261128/bent_coframe_fields.py|8362|`7e94f3c1c6f9e1fecec09fe04db53d8da732532b0886b6d90b0294403310b4a8`|`de032849b6faf9e68a4c4d0e04361f3ca459c24e`
+scripts/resume_20261128/bent_coframe_system.py|7526|`150de2c0f65668609813df43193ea09d44543919996e095507d85c9f544316bc`|`2c31e97d3988302f79170cf3c321ee1c66d7def2`
+computations/bent-coframe-phase-design-v1.json|7170|`635155839f858d1a2209c08c12c6f8a0b47e58ec5141484fff25790ecb0cb49e`|`07cbf1a0373885080f5cc19c5596b231801a9ccd`
+scripts/resume_20261128/observe_bent_coframe_search.py|1558|`36ee5d6a5228a67f8dc2d0c142f8f509df0a3b2eadda100cc944379085c8d313`|`fcda6545e9707f323eb978ef694e22302fd35b53`
+.github/workflows/visible-larger-run45-coframe-phase.yml|5250|`08820722f0690e4c4e33c11d588772d749715c95d78afcc7a6a375059b0851d2`|`03f18de37c7c61167566e8f66aa0029fc68af79f`
+computations/run45-coframe-phase-request.json|26772|`62ab55a0c0c88eb8c952423b2e1c77385c413beab838c999a06db4126f02250d`|`3799b7609a2b28adb2345af43d8702f8a2989ad5`
+computations/run45-complete-coframe-source-and-launch-delivery.json|26533|`39b7b9638c910d30908dc108d4acf5babb534ccd94f4563e324a281429155ef6`|`a7d5c14704fecd37c3f43ce13d7019df4ac0a4f5`
 
 实际原命令在trigger不可变工作树执行：
 
@@ -77,12 +77,12 @@ python -u scripts/resume_20261128/bent_coframe_phase.py
 
 以下固定于 `1bfa1b4d6126ca5f5884005d0b86ae00abcd631e` 的前四个自然返回粗阶段，均完成原两个block×四次物理极分解步；每次真实线搜索记录及物理/旋转/重叠检查留原件。三低峰支及已经数学排厚的常比例对照不能混为同族胜出者。
 
-|设计|真闭物理点|独立relative Gram最大值|最大绝对主曲率|有序逆法弦|
-|---|---|---:|---:|---:|
-|ratio-bounded-78-cut23|`64f480fad00ec6d1d91b9af682bb71e47b23778e630334fd8618e96e06328541`|357643687044138000|5882593.262852671|13632.010191324724|
-|ratio-bounded-79-cut30|`07f10119f1902ca8f23f52fbe9bd41dfbe603feb8703c51f554c5ccd8ce0a59b`|359304039626596740|204738.91903404417|13787.509830562174|
-|ratio-bounded-84-fall4|`a18f6b1d1a018462c361c8746b5b6de8bb967866b3c0ce7f9bb0ca9a7d57276a`|314127742063113860|169927.15900278988|12534.387555362973|
-|ratio-constant-2-2-curvature-control|`9a26c9d1d4670f4994308e8c2491040d096275d0f63d4e9a0bdf027dcd48ac5c`|160373326091676.75|4462145.881245473|2774.184214948013|
+设计|真闭物理点|独立relative Gram最大值|最大绝对主曲率|有序逆法弦
+-|-|-:|-:|-:
+ratio-bounded-78-cut23|`64f480fad00ec6d1d91b9af682bb71e47b23778e630334fd8618e96e06328541`|357643687044138000|5882593.262852671|13632.010191324724
+ratio-bounded-79-cut30|`07f10119f1902ca8f23f52fbe9bd41dfbe603feb8703c51f554c5ccd8ce0a59b`|359304039626596740|204738.91903404417|13787.509830562174
+ratio-bounded-84-fall4|`a18f6b1d1a018462c361c8746b5b6de8bb967866b3c0ce7f9bb0ca9a7d57276a`|314127742063113860|169927.15900278988|12534.387555362973
+ratio-constant-2-2-curvature-control|`9a26c9d1d4670f4994308e8c2491040d096275d0f63d4e9a0bdf027dcd48ac5c`|160373326091676.75|4462145.881245473|2774.184214948013
 
 三个低峰支的整帽误差约 `3.1–3.6e17`；常比例对照约 `1.6037332609167675e14`。第零支最坏Gram在相位 `1.1780972450961724`、`cap-`、材料 `(.33491333933576684,.9427272727272727)`。这些都是完整独立检查的明确失败，不能用中央 `4.44e−16` 的准确或握持旋转 `4.440892098500626e−16` 掩盖。首支极分解距离 `598033246.587971`、regular projected curl `2514869.9047882273`；其他支的完整数值也保原件。各四缝物理二jet近数值舍入，但首支外缝最大 `1.1175870895385742e−8`，旋转缝约 `6.15e−14`；这些局部接缝测量不支付全g与法管。
 
@@ -94,12 +94,12 @@ python -u scripts/resume_20261128/bent_coframe_phase.py
 
 全部完整命令、26个实际输入、物理场/NPZ/系数点身份、八步真实merit、全独查值/缺项可由以下固定原件恢复；raw只留runner，不重复入Git。
 
-|notes下原件（固定提交同上）|字节|SHA256|Git blob|
-|---|---:|---|---|
-|`run45-coframe-phase-46163490136-1.json`|26321|`29371b20e860f34dc53d0f6dfb11f3a73b2edeba8d326930d8fed34965923f20`|`9532c945862ef11b38b39f3856a310a1568b5519`|
-|`run45-coframe-phase-46163490136-1-stage-00-return.json`|14069|`e090d5fbadb45cacccc4df0b3e98728a264fed01cedeb4fb98b828fed1e1b1d0`|`22f971565eafaca47184ea1c48c9fcca31b7f16d`|
-|`run45-coframe-phase-46163490136-1-stage-01-return.json`|14080|`451a56bd6577abed38040f1ac23fd326f3ede8927a3812e7aa4c5976ccb9bad5`|`94e304b25a2ee5b359278e396e91c58bf21afbef`|
-|`run45-coframe-phase-46163490136-1-stage-02-return.json`|14096|`6eb3a10a44ada4fda3869a844aa94563b0baf912f16013d6f2122be89a8f1a37`|`f418c9afe9583b6929c226a29357c548b4cefa4c`|
-|`run45-coframe-phase-46163490136-1-stage-03-return.json`|13947|`8259f28de6c447e84fb77e942a6a7690d30b7c92e87870018d4a8b5b7f23ad8f`|`bb8dd1547d1a1f15d0f28b2f681525ecf9dfe874`|
+notes下原件（固定提交同上）|字节|SHA256|Git blob
+-|-:|-|-
+`run45-coframe-phase-46163490136-1.json`|26321|`29371b20e860f34dc53d0f6dfb11f3a73b2edeba8d326930d8fed34965923f20`|`9532c945862ef11b38b39f3856a310a1568b5519`
+`run45-coframe-phase-46163490136-1-stage-00-return.json`|14069|`e090d5fbadb45cacccc4df0b3e98728a264fed01cedeb4fb98b828fed1e1b1d0`|`22f971565eafaca47184ea1c48c9fcca31b7f16d`
+`run45-coframe-phase-46163490136-1-stage-01-return.json`|14080|`451a56bd6577abed38040f1ac23fd326f3ede8927a3812e7aa4c5976ccb9bad5`|`94e304b25a2ee5b359278e396e91c58bf21afbef`
+`run45-coframe-phase-46163490136-1-stage-02-return.json`|14096|`6eb3a10a44ada4fda3869a844aa94563b0baf912f16013d6f2122be89a8f1a37`|`f418c9afe9583b6929c226a29357c548b4cefa4c`
+`run45-coframe-phase-46163490136-1-stage-03-return.json`|13947|`8259f28de6c447e84fb77e942a6a7690d30b7c92e87870018d4a8b5b7f23ad8f`|`bb8dd1547d1a1f15d0f28b2f681525ecf9dfe874`
 
 本次同时把HANDOFF与open§7的已闭导航移到固定 `3882b582ef0228b32da53489b2db1838c234824e` 的完整版本；全部旧科学说明、原件与最后真pull记录保留，活34/35及40/41/43/44/45/R764状态块继续随实际发布更新。课题仍未达到README。

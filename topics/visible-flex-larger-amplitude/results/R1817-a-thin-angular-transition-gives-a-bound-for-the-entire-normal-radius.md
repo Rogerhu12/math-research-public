@@ -117,17 +117,17 @@ Indeed the transition angle lies between pi/2-epsilon/2 and pi/2. Consequently c
 
 The following decimal intervals are rounded outward from the returned exact dyadic intervals.
 
-| Component | Lower endpoint | Upper endpoint |
-|---|---:|---:|
-| P_x | 2.0216828969 | 2.0216829243 |
-| P_y | -2.1588878071 | -2.1588877779 |
-| P_z | 1.0000277669 | 1.0000278213 |
-| Q_x | 2.0120705889 | 2.0120705938 |
-| Q_y | -2.1480412447 | -2.1480412395 |
-| Q_z | .9950106527 | .9950106566 |
-| N_x(P) | -.00000498940 | -.00000495227 |
-| N_y(P) | -.00120838821 | -.00120821794 |
-| N_z(P) | .99999901856 | .99999952142 |
+Component|Lower endpoint|Upper endpoint
+-|-:|-:
+P_x|2.0216828969|2.0216829243
+P_y|-2.1588878071|-2.1588877779
+P_z|1.0000277669|1.0000278213
+Q_x|2.0120705889|2.0120705938
+Q_y|-2.1480412447|-2.1480412395
+Q_z|.9950106527|.9950106566
+N_x(P)|-.00000498940|-.00000495227
+N_y(P)|-.00120838821|-.00120821794
+N_z(P)|.99999901856|.99999952142
 
 For d=Q-P, the exact computation encloses the ordered normal-chord quotient by
 

@@ -29,19 +29,19 @@ there is no asserted nonlinear native solution at the new height.
 
 All paths in this table are under `computations/`.
 
-| Source | Bytes | SHA256 |
-|---|---:|---|
-| `geometry_20261114_twelve_query_domain_operator.py` | 27284 | `6a428d2f8412659cbd318321aa992c3b4565ff41177131a9cc9d268c6fbb7b1f` |
-| `geometry_20261114_fixed_support_halfspaces.py` | 16950 | `0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68` |
-| `geometry_20261114_twelve_query_projection_warm.py` | 15035 | `10ed25405930f3775d8fb88f007aa50be4a53f4b3421904be959f1890ed67477` |
-| `geometry_20261114_twelve_query_projection_response.py` | 3367 | `1989a8a9925c6e606d39451b1625b49de7b33d048061e69668162895642d4783` |
+Source|Bytes|SHA256
+-|-:|-
+`geometry_20261114_twelve_query_domain_operator.py`|27284|`6a428d2f8412659cbd318321aa992c3b4565ff41177131a9cc9d268c6fbb7b1f`
+`geometry_20261114_fixed_support_halfspaces.py`|16950|`0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68`
+`geometry_20261114_twelve_query_projection_warm.py`|15035|`10ed25405930f3775d8fb88f007aa50be4a53f4b3421904be959f1890ed67477`
+`geometry_20261114_twelve_query_projection_response.py`|3367|`1989a8a9925c6e606d39451b1625b49de7b33d048061e69668162895642d4783`
 
 The first call consumes these two original request37 files together:
 
-| Original request37 file | SHA256 |
-|---|---|
-| `eleven-query-warm/warm-001.json.gz` | `dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8` |
-| `eleven-query-warm/driver-status.json` | `37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0` |
+Original request37 file|SHA256
+-|-
+`eleven-query-warm/warm-001.json.gz`|`dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8`
+`eleven-query-warm/driver-status.json`|`37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0`
 
 The parent status must identify that same completed progressed warm,
 and its complete identity must agree with the warm producer. The
@@ -61,10 +61,10 @@ No prepared field is relabeled as an accepted parent.
 
 The typed query order is:
 
-| Kind | Original interval indices | Original query rule |
-|---|---|---|
-| left RMS | 470, 471, 472, 473, 475, 477, 479, 480, 481 | fraction `0.17267316464601146` in that actual interval |
-| collocation midpoint | 473, 475, 477 | original returned `state.middle` and `problem.mid` |
+Kind|Original interval indices|Original query rule
+-|-|-
+left RMS|470, 471, 472, 473, 475, 477, 479, 480, 481|fraction `0.17267316464601146` in that actual interval
+collocation midpoint|473, 475, 477|original returned `state.middle` and `problem.mid`
 
 Every query retains all 2048 original physical-phi angles. There are
 24576 rows in the complete operator and 236036 columns in the original

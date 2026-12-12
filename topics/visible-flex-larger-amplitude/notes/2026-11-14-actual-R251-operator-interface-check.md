@@ -15,11 +15,11 @@
 
 报告中的三个源码 SHA 与此前交付完全一致：
 
-| 源 | SHA256 |
-|---|---|
-| 单 cell 原语 | `1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce` |
-| full-prefix / scalar exporter | `a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703` |
-| 三解析场接口 | `ae58f455992523327991a784bb935012121be3850bc0da33bb40f46c197f389f` |
+源|SHA256
+-|-
+单 cell 原语|`1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce`
+full-prefix / scalar exporter|`a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703`
+三解析场接口|`ae58f455992523327991a784bb935012121be3850bc0da33bb40f46c197f389f`
 
 源与接口定义见 [可执行消费者说明](2026-11-14-R251-full-prefix-operator-consumer.md)；四正性定理为 [R251](../results/R251-direct-relative-operator-metric-certificate.md)。
 
@@ -60,12 +60,12 @@ $$
 
 实际严格球同时包含以下有理预期，并核出相应符号：
 
-| 函数 | 实际报告所包含的值 | 符号 |
-|---|---:|---|
-| Uplus | `9.9e-7` | 严格正 |
-| Uminus | `1.01e-6` | 严格正 |
-| Dplus | `-3.9996042475e-8` | 严格负 |
-| Dminus | `-3.9995957475e-8` | 严格负 |
+函数|实际报告所包含的值|符号
+-|-:|-
+Uplus|`9.9e-7`|严格正
+Uminus|`1.01e-6`|严格正
+Dplus|`-3.9996042475e-8`|严格负
+Dminus|`-3.9995957475e-8`|严格负
 
 两个第一主元还通过了整个 cell 的全角正性检查，最坏下界分别约 `9.8997590428613e-7`、`9.9997590428613e-7`。因此本例实际检验了“只看两个对角项会漏掉 mixed term”的接口风险。
 

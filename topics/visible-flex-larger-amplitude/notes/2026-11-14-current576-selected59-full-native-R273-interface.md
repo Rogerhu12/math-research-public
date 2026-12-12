@@ -31,13 +31,13 @@ const cor=correction(ev,states,target);
 
 ## 2. 冻结源及原算法身份
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_native_current576_damped_solve.py`|25,983|`06b8c44c115fcf754e963aeeb3adc04a26500cade3817018bae50e2e50aebc3b`|
-|`geometry_20261114_native_current576_damped_solve_hook.mjs`|44,103|`0933ee819ce56be648f17e2e876372e943059f19c79fed701bda60ec11cf66dc`|
-|`exact_20261114_current576_damped_system.py`|22,749|`695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90`|
-|`exact_20261114_current576_damped_chain_qr.py`|21,013|`ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f`|
-|借用的 `exact_20261114_native_damped_chain_qr.py`|42,340|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`|
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_native_current576_damped_solve.py`|25,983|`06b8c44c115fcf754e963aeeb3adc04a26500cade3817018bae50e2e50aebc3b`
+`geometry_20261114_native_current576_damped_solve_hook.mjs`|44,103|`0933ee819ce56be648f17e2e876372e943059f19c79fed701bda60ec11cf66dc`
+`exact_20261114_current576_damped_system.py`|22,749|`695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90`
+`exact_20261114_current576_damped_chain_qr.py`|21,013|`ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f`
+借用的 `exact_20261114_native_damped_chain_qr.py`|42,340|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`
 
 完整原 finite array 整数核仍为 `exact_20261114_native_allrows_dyadic_residual.py`，SHA `0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`。该核的实际 exact 行账属于已保存有限数组；不自动升级为精确连续导数或真实非线性下降的证明。
 
@@ -45,15 +45,15 @@ launcher 硬钉 current adapter/QR 的实际 SHA；adapter 反向核定固定 ba
 
 关键原身份：
 
-|对象|SHA256|
-|---|---|
-|原 core 文件|`ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3`|
-|原 frozen engine 两项既有改写后的 runtime core|`f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f`|
-|原实际 `evaluate`|`9725a6c9af466913eb2ef25d7ba094b9d04937d7921295a7cc79b99ba51ad0e9`|
-|原 internal `solve`|`d7d063fe2fca25c1742c68ec8056902a583952b61cdda98e1d9eaab7c09f3615`|
-|原十试探正文|`603924d1d9c038596d41850b28bb80a9e70d69ccc882af518bfba4bb83444f99`|
-|原公开 split `tail.solve` 包装|`283de19115a958e0268f6a719e17c53aa9c0a5473692d8a22aa09bf28b81378a`|
-|原完整 `dn.solve` 包装|`f80eaeff1cd31347ddfa9132fa42ff7b330297dc9fd37383b8727fb48ea46b8e`|
+对象|SHA256
+-|-
+原 core 文件|`ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3`
+原 frozen engine 两项既有改写后的 runtime core|`f29dc9c7f992fd773f96ca57ec1822f3e28365f653473ee424743801f1e6a96f`
+原实际 `evaluate`|`9725a6c9af466913eb2ef25d7ba094b9d04937d7921295a7cc79b99ba51ad0e9`
+原 internal `solve`|`d7d063fe2fca25c1742c68ec8056902a583952b61cdda98e1d9eaab7c09f3615`
+原十试探正文|`603924d1d9c038596d41850b28bb80a9e70d69ccc882af518bfba4bb83444f99`
+原公开 split `tail.solve` 包装|`283de19115a958e0268f6a719e17c53aa9c0a5473692d8a22aa09bf28b81378a`
+原完整 `dn.solve` 包装|`f80eaeff1cd31347ddfa9132fa42ff7b330297dc9fd37383b8727fb48ea46b8e`
 
 hook 记录真正插入后的 internal solve 原文与 SHA，并保留可逆还原的原比较文本。它不覆盖 `Function.toString`。公开 `tail.solve` 是 split 包装，不冒称其 `toString()` 就是内部已插入的 solve。
 
@@ -79,12 +79,12 @@ native_trials.jsonl
 
 主要原件：
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`result.json`|10,047|`c0a9b191e843e9036e84707ffa1855d5881dce13e4b71bf94812e9526b59d00e`|
-|`trial-replay-summary.json`|5,762|`770b97e62eda7cbcc10b045c42298b95ef2c55a0f2dd5ac1930690175a156709`|
-|`selected-state-checkpoint.json.gz`|1,255,992|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`|
-|`selected-state.f64le.gz`|954,571|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`|
+文件|字节数|SHA256
+-|-:|-
+`result.json`|10,047|`c0a9b191e843e9036e84707ffa1855d5881dce13e4b71bf94812e9526b59d00e`
+`trial-replay-summary.json`|5,762|`770b97e62eda7cbcc10b045c42298b95ef2c55a0f2dd5ac1930690175a156709`
+`selected-state-checkpoint.json.gz`|1,255,992|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`
+`selected-state.f64le.gz`|954,571|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`
 
 完整 raw 是 1,033,984 bytes。Python 与 Node 各自恢复全部 checkpoint 行和 `negative_zero_columns`，与 raw 全字节核对，保实际 8 个负零。Node 原 worker 第一次声明 `let initial,predicted=false` 后，仅注入这个完整状态并置 `predicted=true`。原 worker 的 `last`、`tangentPredictor` 仍为 null；不把未完成响应装入缓存。
 
@@ -123,18 +123,18 @@ iteration-000/
 
 `result.json` 最后写入，只在整份 snapshot 完成后出现。失败不补造缺失数组。所有原数组直接复制实际 Float64Array 底层 little-endian binary64 words；负零与实际非有限 payload 不先经 JSON 改写。
 
-|数组|shape|来源|
-|---|---:|---|
-|`base-states`|`[577,224]`|当前原 solve 的 states|
-|`stage-residuals`|`[576,224]`|当前原 `ev.residuals`|
-|`stage-out`|`[576,224]`|当前原 `ev.flows[n].out`|
-|`original-scales`|`[1,577]`|本次原 `scaleFor(target)` 的实际 scales|
-|`cut-residual`|`[1,112]`|原 evaluate 未存数组；只读用同式 `states[0][j]-target[j]` 留副本|
-|`end-residual`|`[1,112]`|当前原 `ev.end`|
-|`original-far-graph`|`[1,112]`|原 `graphs[576]`|
-|`physical-height`|`[1,112]`|同一完整请求 H|
-|`cut-target`|`[1,112]`|当前原 target|
-|`stage-jacobians`|`[576,224,224]`|当前原 `ev.flows[n].J`|
+数组|shape|来源
+-|-:|-
+`base-states`|`[577,224]`|当前原 solve 的 states
+`stage-residuals`|`[576,224]`|当前原 `ev.residuals`
+`stage-out`|`[576,224]`|当前原 `ev.flows[n].out`
+`original-scales`|`[1,577]`|本次原 `scaleFor(target)` 的实际 scales
+`cut-residual`|`[1,112]`|原 evaluate 未存数组；只读用同式 `states[0][j]-target[j]` 留副本
+`end-residual`|`[1,112]`|当前原 `ev.end`
+`original-far-graph`|`[1,112]`|原 `graphs[576]`
+`physical-height`|`[1,112]`|同一完整请求 H
+`cut-target`|`[1,112]`|当前原 target
+`stage-jacobians`|`[576,224,224]`|当前原 `ev.flows[n].J`
 
 J 每四段流写一个原 raw chunk；其它数组也按原行顺序分块。manifest entry 保 name、dtype/order、完整 shape、total bytes/raw SHA、completed 和每个 chunk 的 array/index/row range/file/bytes/SHA。所有 raw 都在 `large-arrays/`，只进 Actions artifact，不逐轮送进 Git。
 

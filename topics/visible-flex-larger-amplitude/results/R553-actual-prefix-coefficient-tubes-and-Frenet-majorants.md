@@ -10,15 +10,15 @@
 
 ## 553.1 既有对象与本次新增责任
 
-| 对象 | 真实已有来源 | 本次操作 |
-|---|---|---|
-| 原接受父、完整节点/状态/RHS、native/FD/final 来源 | R400/R441/R451/R463 对应实际 checkpoint loader | 沿 R504 原加载器完整绑定，不造父 |
-| 准确前缀定义 | 原675 的 ExactFiniteField.prefix_coefficients / prefix / registered_world | 读取同一对象的全部有理六个幂系数 |
-| 完整准确 target、同 C 根族与 leaf/query 细化 | R492/R483/R500/R504 | 复用本次已返回的 radius、准确弧长导数与径向 metric |
-| 全域 relative-operator-error 与闭 DFS | R459/R504 | 数学谓词、细分判断与原覆盖账保持 |
-| 共同材料全 $t$ 转移 | R443/R457/R464 及原 R504 消费者 | 沿原合同，不以有限 $t$ 网格或本诊断替代 |
-| 有限 Frenet 四块一阶/二阶 majorant | R521 原 helper 4217bf9a | 现在用实际形成的完整 tube 输入调用 |
-| 原 cubic 到当前准确 quintic、FFT/RHS 形成差额 | R514/R521 尚待实际数据 | 本次不支付、不填零 |
+对象|真实已有来源|本次操作
+-|-|-
+原接受父、完整节点/状态/RHS、native/FD/final 来源|R400/R441/R451/R463 对应实际 checkpoint loader|沿 R504 原加载器完整绑定，不造父
+准确前缀定义|原675 的 ExactFiniteField.prefix_coefficients / prefix / registered_world|读取同一对象的全部有理六个幂系数
+完整准确 target、同 C 根族与 leaf/query 细化|R492/R483/R500/R504|复用本次已返回的 radius、准确弧长导数与径向 metric
+全域 relative-operator-error 与闭 DFS|R459/R504|数学谓词、细分判断与原覆盖账保持
+共同材料全 $t$ 转移|R443/R457/R464 及原 R504 消费者|沿原合同，不以有限 $t$ 网格或本诊断替代
+有限 Frenet 四块一阶/二阶 majorant|R521 原 helper 4217bf9a|现在用实际形成的完整 tube 输入调用
+原 cubic 到当前准确 quintic、FFT/RHS 形成差额|R514/R521 尚待实际数据|本次不支付、不填零
 
 正式 helper 是 [geometry_20261116_actual_prefix_coefficient_tube_majorants.py](../computations/geometry_20261116_actual_prefix_coefficient_tube_majorants.py)。独立 consumer 从 R504 的实际完整 evidence 程序按全部15条 literal 替换形成，原文件不覆盖；完整计划与调用接口见 [接口](../notes/2026-11-16-actual-prefix-tube-and-complete-metric-interface.md)。
 

@@ -8,19 +8,19 @@
 
 schema为 `public-actual202-accurate-ten450-closed-geometry-request-v1`，request_number205，lane `actual202accuratetenclosedgeometry`。独占RUNNER_TEMP直接子目录为 `visible-current-C-actual202-ten450-closed-geometry205`；当前deadline schema `request205-owned-job-science-deadline-v1`。最终run/source在真实推送后由官方元数据另记HANDOFF，不从未来值推算。
 
-|新增源码|字节|SHA256|
-|---|---:|---|
-|geometry_20261116_actual202_accurate_ten_candidate.py|31509|ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38|
-|geometry_20261116_actual202_accurate_ten_full453_frozen450.py|34835|56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615|
-|geometry_20261116_actual202_accurate_ten_pipeline.py|32025|baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba|
-|geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py|20657|227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7|
-|root_20261116_actual202_accurate_ten_two_phase_necessary_readout.py|29882|80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f|
-|geometry_20261116_actual202_ten450_closed_parameter_policy.py|37958|b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8|
-|geometry_20261116_actual202_ten450_parameter_block_postsolve.py|26899|89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010|
-|root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py|10412|e3a4a70277c3267ff412e1ac3f63590be135ed28f5cfc3c1e553e4e2e9cd7f3c|
-|geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py|5449|8d0927cc335faa6a0a639f0f0ecec063ee2d65bbc0ef11bd990eb118aa971ffb|
-|geometry_20261116_actual202_closed_owned_process.py|14815|f779c6a296b8579469dffb27c46642d5d5aaffc08d53a027537d2ddb23ee9357|
-|geometry_20261116_request205_actual202_closed_postsolve.py|47078|b60c85eb2c1c9659ab51d5a206207d0a6469bc08dc7d203551d44212963fbbd4|
+新增源码|字节|SHA256
+-|-:|-
+geometry_20261116_actual202_accurate_ten_candidate.py|31509|ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38
+geometry_20261116_actual202_accurate_ten_full453_frozen450.py|34835|56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615
+geometry_20261116_actual202_accurate_ten_pipeline.py|32025|baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba
+geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py|20657|227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7
+root_20261116_actual202_accurate_ten_two_phase_necessary_readout.py|29882|80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f
+geometry_20261116_actual202_ten450_closed_parameter_policy.py|37958|b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8
+geometry_20261116_actual202_ten450_parameter_block_postsolve.py|26899|89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010
+root_20261116_actual202_ten450_parameter_block_postsolve_necessary.py|10412|e3a4a70277c3267ff412e1ac3f63590be135ed28f5cfc3c1e553e4e2e9cd7f3c
+geometry_20261116_actual202_ten450_parameter_block_postsolve_held.py|5449|8d0927cc335faa6a0a639f0f0ecec063ee2d65bbc0ef11bd990eb118aa971ffb
+geometry_20261116_actual202_closed_owned_process.py|14815|f779c6a296b8579469dffb27c46642d5d5aaffc08d53a027537d2ddb23ee9357
+geometry_20261116_request205_actual202_closed_postsolve.py|47078|b60c85eb2c1c9659ab51d5a206207d0a6469bc08dc7d203551d44212963fbbd4
 
 以上文件均在 `computations/`。原203/source557b1d47cd637d268cf292c86f77218ccc3b5458请求88624字节/84af713a600d514c0ce1a83965a5ef8155783cea0ecddae86980bf6d2e19dee1的全部143 source pins逐项逐值保留，再加11件为154。原193/187/197依赖和旧源码不改；不能以新增11件冒完整runtime闭包。当前driver导出来源并集72、native30、公开历史恢复78各自保其实际合同，Actions沿原source preflight逐项核对。
 
@@ -36,19 +36,19 @@ root派生owner只扩当前schema/namespace、实际候选BVP路径、binding独
 
 ## 3. 实际执行顺序与读回边界
 
-|步骤|真实工作与来源|
-|---|---|
-|建立namespace|一次记录原创建时间、真实request SHA/run/source及原18900+2700计划；核固定owner|
-|原来源与小输入|保原完整source preflight、原五输入字节和699乘453 seed；seed只为初猜|
-|selection|原1738恢复actual165/180小来源；只用准确180结构模板，不转移其接受域|
-|原C和cut|原f12f完整C查询与六primitive、原cut E/Er/Err闭包；只消费本job|
-|construction|R449真实prepare，然后原72c准确十族factory；两个完整域沿原producer，无新增数学前门|
-|deep far/sampling|原完整112 far、所有joint unit族/名义代表与当前几何，失败/未返/未访按原记录|
-|binding|同原rules owner内，先生成真实native config，再R449 bind形成最终recipe和当前deadline身份|
-|construction readback|binding尝试以后、BVP以前，仅一次；保恢复/prepare/factory/bind实际参数、错误及未起|
-|BVP|当前candidate receipt必传launcher；完整453原接受只给同十词fresh450种子，两个phase原终门各自支付|
-|首次闭面|R452显式actual202205来源；真450接受以后才形成实际construction，依序radial/atlas/shared/metric/reach与独立held|
-|最终必要与清理|所有七scope必要成功、实际owner静止和同run/source marker完整后才清当前独占raw|
+步骤|真实工作与来源
+-|-
+建立namespace|一次记录原创建时间、真实request SHA/run/source及原18900+2700计划；核固定owner
+原来源与小输入|保原完整source preflight、原五输入字节和699乘453 seed；seed只为初猜
+selection|原1738恢复actual165/180小来源；只用准确180结构模板，不转移其接受域
+原C和cut|原f12f完整C查询与六primitive、原cut E/Er/Err闭包；只消费本job
+construction|R449真实prepare，然后原72c准确十族factory；两个完整域沿原producer，无新增数学前门
+deep far/sampling|原完整112 far、所有joint unit族/名义代表与当前几何，失败/未返/未访按原记录
+binding|同原rules owner内，先生成真实native config，再R449 bind形成最终recipe和当前deadline身份
+construction readback|binding尝试以后、BVP以前，仅一次；保恢复/prepare/factory/bind实际参数、错误及未起
+BVP|当前candidate receipt必传launcher；完整453原接受只给同十词fresh450种子，两个phase原终门各自支付
+首次闭面|R452显式actual202205来源；真450接受以后才形成实际construction，依序radial/atlas/shared/metric/reach与独立held
+最终必要与清理|所有七scope必要成功、实际owner静止和同run/source marker完整后才清当前独占raw
 
 binding输出 `current-C-BVP-client-config.json`、`actual202-ten-BVP-input/adapter-result.json`、`actual202-ten-BVP-input/result.json` 和 `actual202-ten-BVP-input/actual202-accurate-ten-full453-frozen450-recipe.json`。config记录实际 `actual_policy_template` / candidate preparation/model / geometry来源；它不虚构尚未生成的最终recipe receipt。最终recipe随后绑定config SHA，因此没有循环依赖。
 
@@ -58,19 +58,19 @@ construction读回并非BVP读回，前者不预读尚未执行的453/450。BVP�
 
 ## 4. 资源、原数学范围和所有未付情况
 
-|资源或原范围|保持值/含义|
-|---|---|
-|job / namespace科学 / 读回清理|360分钟 /18900秒 /2700秒|
-|规则真实pull间隔|原2700秒；变化读diff并按原规则停止科学处理|
-|原C|3600秒；原六primitive与积分参数全部保持|
-|72c factory|两个原domain预算各300秒，factory900秒；sqrt256、65536 cells、depth32|
-|候选adapter|最多120秒，同原总钟内；binding步骤5分钟|
-|原sampler启动预留|3600秒；按真实剩余钟裁原sampling/linear预算|
-|完整BVP process最大|7200秒；两phase共享且受同原namespace截止裁剪，不重开钟|
-|离散维数|M112/N2048，338物理态、112尾模，699乘453原seed，后继完整450|
-|全部原终门|8外迭代/17内试、RMS1e−6、BC1e−11、FD5e−5、native32乘10/tol2e−9、fresh全J/fullDN/final/audit|
-|首次闭参数政策|原2198B/fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41|
-|首次闭工作选择|原3356B/8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08|
+资源或原范围|保持值/含义
+-|-
+job / namespace科学 / 读回清理|360分钟 /18900秒 /2700秒
+规则真实pull间隔|原2700秒；变化读diff并按原规则停止科学处理
+原C|3600秒；原六primitive与积分参数全部保持
+72c factory|两个原domain预算各300秒，factory900秒；sqrt256、65536 cells、depth32
+候选adapter|最多120秒，同原总钟内；binding步骤5分钟
+原sampler启动预留|3600秒；按真实剩余钟裁原sampling/linear预算
+完整BVP process最大|7200秒；两phase共享且受同原namespace截止裁剪，不重开钟
+离散维数|M112/N2048，338物理态、112尾模，699乘453原seed，后继完整450
+全部原终门|8外迭代/17内试、RMS1e−6、BC1e−11、FD5e−5、native32乘10/tol2e−9、fresh全J/fullDN/final/audit
+首次闭参数政策|原2198B/fe932b50f25bd8d77709be1efd26da8c24a7d87f9ad1423bd6a9ebc34c1d0a41
+首次闭工作选择|原3356B/8a03c854c93194f6bb3f2f75f06c20bf8397e5b85451ce6a1e7247f0a95c7d08
 
 完整第一次453仅三active p、七shape冻结；第二450冻结同十词，K0/k0，完整状态及两mean不降。实际每模型fresh W/J，不跨模型比较merit。新candidate初点的域不自动覆盖未来活动p；original域/FD/当前H/native/fullDN及全原接受职责保持，参数推进以真实结果为准。
 

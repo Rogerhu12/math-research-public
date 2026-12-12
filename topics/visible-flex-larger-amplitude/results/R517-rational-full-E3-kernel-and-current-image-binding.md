@@ -14,11 +14,11 @@ Git blob 9a0f1a94cf0d40ec3d31f2708c04c15332ccf3af。
 
 本次只登记下列真实字节组合：
 
-|角色|原文件|字节数|SHA-256|
-|---|---|---:|---|
-|整个当前闭面的位置覆盖、原活动见证与完整来源|geometry_20261115_current_C_ten_held_and_rigidity_inputs.py|53711|c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2|
-|同场固定两帽、准确有理图及完整标记列表|geometry_20261115_current_C_ten450_fixed_cap_balls.py|23622|0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae|
-|数学定理|R516-finite-full-E3-cover-and-quantitative-quotient-distance.md|16623|3f6b5ea376a83c251ec738e545a1b75f59b5d414ff6b5494b1c999951f028e85|
+角色|原文件|字节数|SHA-256
+-|-|-:|-
+整个当前闭面的位置覆盖、原活动见证与完整来源|geometry_20261115_current_C_ten_held_and_rigidity_inputs.py|53711|c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2
+同场固定两帽、准确有理图及完整标记列表|geometry_20261115_current_C_ten450_fixed_cap_balls.py|23622|0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae
+数学定理|R516-finite-full-E3-cover-and-quantitative-quotient-distance.md|16623|3f6b5ea376a83c251ec738e545a1b75f59b5d414ff6b5494b1c999951f028e85
 
 R516 已正式刊于 72fb94da7843b48b01509a3359864e27f43f8cbf。R425 和 R417 的原源保持不变。新模块实际检查两个原源码文件的完整字节哈希，并要求调用时 computations 就是新模块的真实 HERE。它不以文件名、相同 schema 或继承类名称把以后生成的原生 M/新材料/新来源视图冒成上述 c87b/0ff1。
 
@@ -93,11 +93,11 @@ large-arrays/complete-current-position-cover.jsonl.gz
 
 源码接受原三种记录，并保其原 ordinal：
 
-|原 kind|本消费者处理|
-|---|---|
-|complete_closed_position_terminal|按原 cell.kind 与 enclosure.center/radius 收入完整球表|
-|complete_closed_split|读取并计数，保整账身份；它不是额外终端球|
-|empty_closed_disk_intersection|仅接受 cap 且原 strict_outside_test=true 的严格盘外情形|
+原 kind|本消费者处理
+-|-
+complete_closed_position_terminal|按原 cell.kind 与 enclosure.center/radius 收入完整球表
+complete_closed_split|读取并计数，保整账身份；它不是额外终端球
+empty_closed_disk_intersection|仅接受 cap 且原 strict_outside_test=true 的严格盘外情形
 
 其他 kind、未知 cell.kind、原计数不合或不完整 decoded 账均保具体错误；不猜成功、补零或省去未识别记录。
 
@@ -198,16 +198,16 @@ delta_E_lower = gamma
 
 全部资源由调用者显式提供，没有隐藏科学阈值：
 
-|参数|准确含义|
-|---|---|
-|desired_gamma|本次请求认证的正有理下界；未替代 solver tolerance|
-|sqrt_bits|0..8192 的整数工作精度，用于有理根界|
-|max_boxes|正整数，真实开始处理的变换盒数上限|
-|max_distance_evaluations|正整数，两向原见证与目标球距离计算的工作上限|
-|max_cover_balls|正整数，完整位置账终端球读取的资源上限|
-|max_depth|非负整数，六维闭二分深度工作上限|
-|check_budget|原同现场绝对钟、reserve、signal/resource 策略的实际 callback|
-|caller_clock_identity|调用者实际 clock 来源记录；由调用者绑定，不在本 API 自证|
+参数|准确含义
+-|-
+desired_gamma|本次请求认证的正有理下界；未替代 solver tolerance
+sqrt_bits|0..8192 的整数工作精度，用于有理根界
+max_boxes|正整数，真实开始处理的变换盒数上限
+max_distance_evaluations|正整数，两向原见证与目标球距离计算的工作上限
+max_cover_balls|正整数，完整位置账终端球读取的资源上限
+max_depth|非负整数，六维闭二分深度工作上限
+check_budget|原同现场绝对钟、reserve、signal/resource 策略的实际 callback
+caller_clock_identity|调用者实际 clock 来源记录；由调用者绑定，不在本 API 自证
 
 check_budget 在读取大成员的分块边界、每位置行、每原点/帽点、每整像范数点、每变换盒与每距离项之前执行。Work.begin 先检查时钟和资源，再增加相应实际计数。原 callback 可以直接抛 Stop；也可将原资源异常以 cause 保留而重抛 Stop。其他异常按原类型、消息、完整 traceback 记录，不能吞成数学成功或自动改 tolerance。
 
@@ -229,15 +229,15 @@ out 必须是实际 RUNNER_TEMP 内新的专属目录，且不能包住原输入
 
 实际新输出：
 
-|文件|范围|
-|---|---|
-|actual-input-scope.json|实际原目录/result SHA、完整明确帽参数计划、工作参数与 clock 记录|
-|complete-image-binding.json|只有真正完成输入绑定后生成；完整来源、原对象身份、全账 stored/decoded 身份和全球数量|
-|large-arrays/all-actual-member-balls.json|两向全部实际成员球及来源，仅同 job 临时|
-|large-arrays/complete-transform-decisions.jsonl.gz|所有实际 paid/split/depth-stop 记录；闭 children/原 bound 全保，stored 与 decoded 分别绑定|
-|result.json|完整原状态、错误、资源、实际字段/群前沿/未访范围及所有成员身份|
-|necessary-summary.json|仅在整份必要正文不超过 90000 B 时形成|
-|necessary-over-budget.json|必要正文超限时的单份诚实 fallback|
+文件|范围
+-|-
+actual-input-scope.json|实际原目录/result SHA、完整明确帽参数计划、工作参数与 clock 记录
+complete-image-binding.json|只有真正完成输入绑定后生成；完整来源、原对象身份、全账 stored/decoded 身份和全球数量
+large-arrays/all-actual-member-balls.json|两向全部实际成员球及来源，仅同 job 临时
+large-arrays/complete-transform-decisions.jsonl.gz|所有实际 paid/split/depth-stop 记录；闭 children/原 bound 全保，stored 与 decoded 分别绑定
+result.json|完整原状态、错误、资源、实际字段/群前沿/未访范围及所有成员身份
+necessary-summary.json|仅在整份必要正文不超过 90000 B 时形成
+necessary-over-budget.json|必要正文超限时的单份诚实 fallback
 
 必要 frame 为：
 
@@ -251,12 +251,12 @@ END_R517_FULL_E3_NECESSARY
 
 函数返回：
 
-|exit_code|语义|
-|---:|---|
-|0|原完整输入与实际请求的八根变换覆盖全部返回，必要正文完整|
-|1|输入或执行异常，必要正文仍在范围内完整返回|
-|2|原资源/深度/工作停止，完整未付范围返回|
-|70|必要正文超 90000 B；仅回 fallback，complete_necessary_readback=false，完整原 result/raw 留存|
+exit_code|语义
+-:|-
+0|原完整输入与实际请求的八根变换覆盖全部返回，必要正文完整
+1|输入或执行异常，必要正文仍在范围内完整返回
+2|原资源/深度/工作停止，完整未付范围返回
+70|必要正文超 90000 B；仅回 fallback，complete_necessary_readback=false，完整原 result/raw 留存
 
 每个返回带 actual original_result、necessary 的字节身份以及 complete_necessary_readback。70 的 attempted_bytes/SHA 指该次完整必要内容，不能用 fallback 当它的科学结论。原 scientific result 不被覆盖或换成 fallback。
 

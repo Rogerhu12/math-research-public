@@ -40,12 +40,12 @@ Error: multiple-shooting line search failed at 0.000060618737006888706
 
 原stop配置使用原binary64常量提升后的 `8e-14`／fallback `5e-12`；refined配置明确改为binary128十进制 `1e-28`／fallback `5e-27`。两者是两个显式有限算法配置，后者不是前者同一原件的重命名。两份base先完成，再交错试同一alpha。
 
-|配置|alpha|原完整缩放范数（十进制字符串）|同配置基点严格下降|达原2e-9|最坏原行|评价秒数|
-|---|---:|---|---|---|---:|---:|
-|原stop128|0|0.000122096054597410989492629881621789239|不适用|false|2791|873.703969032|
-|refined128|0|0.0278314932684405436812367265128199486|不适用|false|2782|2527.929873912|
-|原stop128|1|0.000117187079879422633820220437067618538|true|false|2791|871.155691707|
-|refined128|1|0.027833507993481042641289769785034577|false|false|2782|2590.889588236|
+配置|alpha|原完整缩放范数（十进制字符串）|同配置基点严格下降|达原2e-9|最坏原行|评价秒数
+-|-:|-|-|-|-:|-:
+原stop128|0|0.000122096054597410989492629881621789239|不适用|false|2791|873.703969032
+refined128|0|0.0278314932684405436812367265128199486|不适用|false|2782|2527.929873912
+原stop128|1|0.000117187079879422633820220437067618538|true|false|2791|871.155691707
+refined128|1|0.027833507993481042641289769785034577|false|false|2782|2590.889588236
 
 这些是原执行打印值，没有本地重做范数或相减。精确保存的128范数hex依次为：
 
@@ -60,12 +60,12 @@ Error: multiple-shooting line search failed at 0.000060618737006888706
 
 每个完整评价均实际调用root27772次，最大成功Newton更新数为1，fallback返回数0；全部返回root通过所用策略的停止条件。两份原stop评价各904次Newton／回溯更新、29580次角评价；两份refined评价各27760次Newton／回溯更新、83292次角评价。
 
-|配置及评价|原保存的最大返回相对root残差|
-|---|---|
-|原stop基点|7.97942273584970872285222203689169507e-14|
-|原stop全步|7.97942273584970749750995158741279345e-14|
-|refined基点|9.83114919311045868101932595752943758e-29|
-|refined全步|9.8311491931104540123382787819312751e-29|
+配置及评价|原保存的最大返回相对root残差
+-|-
+原stop基点|7.97942273584970872285222203689169507e-14
+原stop全步|7.97942273584970749750995158741279345e-14
+refined基点|9.83114919311045868101932595752943758e-29
+refined全步|9.8311491931104540123382787819312751e-29
 
 四次完整评价的 `failed_stage_count=0`。例如refined基点在全部合法root评价中记录的最小D、S、A分别为 `0.9999999999999857826630627151396472`、`0.999999999999999999999999999688946329`、`0.999999999975949816097646413730855503`。因此当前这四项差异不是由未记录的D/S/A拒绝造成。
 
@@ -89,18 +89,18 @@ Error: multiple-shooting line search failed at 0.000060618737006888706
 
 原基点范数固定为 `6.0618737006888706e-5`。原十档完整noJ读数为：
 
-|alpha|原trialNorm|原决定|
-|---:|---:|---|
-|1|0.00019266928302730032|residual-not-decreasing|
-|1/2|0.00013090599247904327|residual-not-decreasing|
-|1/4|0.00012144901300393549|residual-not-decreasing|
-|1/8|0.00011814265821233656|residual-not-decreasing|
-|1/16|0.00006569760416151993|residual-not-decreasing|
-|1/32|0.00010632854139856965|residual-not-decreasing|
-|1/64|0.00006848278937534994|residual-not-decreasing|
-|1/128|0.000060618737006888706|residual-not-decreasing|
-|1/256|0.000060618737006888706|residual-not-decreasing|
-|1/512|0.000060618737006888706|residual-not-decreasing|
+alpha|原trialNorm|原决定
+-:|-:|-
+1|0.00019266928302730032|residual-not-decreasing
+1/2|0.00013090599247904327|residual-not-decreasing
+1/4|0.00012144901300393549|residual-not-decreasing
+1/8|0.00011814265821233656|residual-not-decreasing
+1/16|0.00006569760416151993|residual-not-decreasing
+1/32|0.00010632854139856965|residual-not-decreasing
+1/64|0.00006848278937534994|residual-not-decreasing
+1/128|0.000060618737006888706|residual-not-decreasing
+1/256|0.000060618737006888706|residual-not-decreasing
+1/512|0.000060618737006888706|residual-not-decreasing
 
 最后三档保存范数与基点相同，未按相同范数放宽接受。原调用仍只返回失败：`native_accepted=false,success=false,accepted_prefix=false,task_completed=false`，`fresh_withJ_snapshots=1,current_R273_directions_returned=1,word_directions_returned=0`，`requested_complete_J_returned=false`。lastIteration仍为0，原minA=`0.9999999999759498`、minD=`0.9999999999999858`，residual和chartCondition未提供成功值。原调用耗时 `8431.179564694` 秒，外层总耗时 `8434.380945676` 秒；这些是实际报告，未以最初32步上限冒成执行32步。
 
@@ -121,40 +121,40 @@ Error: multiple-shooting line search failed at 0.000060618737006888706
 
 本轮请求SHA为 `ce294b5eb4136dd083cf0ad17912fda85d23630192fcc223c8bf37dbc8456136`。28个源的实际字节pin均由Actions在科学前验证。关键源是：
 
-|源／执行对象|字节数或范围|SHA-256|
-|---|---|---|
-|geometry_20261115_native_primal128.cpp|23890B|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d|
-|geometry_20261115_native_primal128_bridge.mjs|12045B|3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8|
-|geometry_20261115_native_primal128_probe.py|10291B|ba3564ca6ef5329326861a66a948292280e2ab9e311eb8912c11d4e24d7d8409|
-|本次编译evaluator|真实可执行字节|91efd6f2984be486609928cc1c0112bbe5fa268ae8e7ebe3f37dc57c040b0196|
-|实际生成probe hook|原十档控制保留|96421af9f622a375f6e887de101b0261a193449b9c69bb05884a1427285a3a37|
-|实际生成driver|原native外壳|7c2d8cc80010dc259cda9b545f3e2f1c4c4c579105a0de194a00a92c338661a8|
-|原R273因子源|42340B|9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33|
+源／执行对象|字节数或范围|SHA-256
+-|-|-
+geometry_20261115_native_primal128.cpp|23890B|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d
+geometry_20261115_native_primal128_bridge.mjs|12045B|3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8
+geometry_20261115_native_primal128_probe.py|10291B|ba3564ca6ef5329326861a66a948292280e2ab9e311eb8912c11d4e24d7d8409
+本次编译evaluator|真实可执行字节|91efd6f2984be486609928cc1c0112bbe5fa268ae8e7ebe3f37dc57c040b0196
+实际生成probe hook|原十档控制保留|96421af9f622a375f6e887de101b0261a193449b9c69bb05884a1427285a3a37
+实际生成driver|原native外壳|7c2d8cc80010dc259cda9b545f3e2f1c4c4c579105a0de194a00a92c338661a8
+原R273因子源|42340B|9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33
 
 首轮113在历史ready路径缺失处失败后，本轮只修输入恢复及请求自有清理，三份科学源未变。两个原ready从历史commit `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复至原client支持的环境槽：109004B／`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`，29774B／`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`。原校准／几何检查保留，未把恢复输入写回main或Release。
 
 实际原始输入和新中间对象：
 
-|对象|字节数或范围|SHA-256|
-|---|---|---|
-|fresh snapshot结果|本次current576|0d37c866014aac5a6357d6a741ab27917c9b4269e93f1d87fbbd05b6b47a9b97|
-|完整base states|577×224原64词|f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6|
-|完整delta|129248原64词|4bb396b069f5c32a3d77a08531ad2cdefbd3ece7fd8f63c56baed84f13976ce6|
-|原scale|全部原节点|ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc|
-|原physical H|完整112分量|c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f|
-|complete-input.bin|10348368B|1c9df6b2aa203d526eee11fe443ebcb474584c677b76ed3901b6a0f6c1f37aa8|
-|真实子步schedule JSON|576cell／6943子步|3594f1f5da9327c4396350aea82a9086e18d27be96e3db3096c4f6bb00128c1c|
-|128评价原报告|11759B|925bfe91a339820a2464c5ff9c05f7a3fd8031b69e1634eb6777676f8d8f85b5|
+对象|字节数或范围|SHA-256
+-|-|-
+fresh snapshot结果|本次current576|0d37c866014aac5a6357d6a741ab27917c9b4269e93f1d87fbbd05b6b47a9b97
+完整base states|577×224原64词|f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6
+完整delta|129248原64词|4bb396b069f5c32a3d77a08531ad2cdefbd3ece7fd8f63c56baed84f13976ce6
+原scale|全部原节点|ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc
+原physical H|完整112分量|c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f
+complete-input.bin|10348368B|1c9df6b2aa203d526eee11fe443ebcb474584c677b76ed3901b6a0f6c1f37aa8
+真实子步schedule JSON|576cell／6943子步|3594f1f5da9327c4396350aea82a9086e18d27be96e3db3096c4f6bb00128c1c
+128评价原报告|11759B|925bfe91a339820a2464c5ff9c05f7a3fd8031b69e1634eb6777676f8d8f85b5
 
 每份128临时残差数组为2067968B；四个完整对象及一个部分对象的原SHA为：
 
-|配置／alpha|完整性|SHA-256|
-|---|---|---|
-|原stop／0|complete|7a2f785786ee1e60b63270925c9b1f6a9425ca5755cf50c64732f8aded520cf1|
-|refined／0|complete|f50e435564138b3860cba2668925a3d2ba83d48bc933d92af6a289bf7c406865|
-|原stop／1|complete|f8aaf3244e9317d3ea3bf3fe5be176f99c232399f71824a2af65759ace01a542|
-|refined／1|complete|2ba56a423fe793fe5b2975f70a52b10273e50bca6762a95b0992b4d7226552c0|
-|原stop／1/2|partial，42560行完成|9ace4c5c1dea36b89a8ddff3a311ac05ebd02ff6e448e8b90c63e3c633be62de|
+配置／alpha|完整性|SHA-256
+-|-|-
+原stop／0|complete|7a2f785786ee1e60b63270925c9b1f6a9425ca5755cf50c64732f8aded520cf1
+refined／0|complete|f50e435564138b3860cba2668925a3d2ba83d48bc933d92af6a289bf7c406865
+原stop／1|complete|f8aaf3244e9317d3ea3bf3fe5be176f99c232399f71824a2af65759ace01a542
+refined／1|complete|2ba56a423fe793fe5b2975f70a52b10273e50bca6762a95b0992b4d7226552c0
+原stop／1/2|partial，42560行完成|9ace4c5c1dea36b89a8ddff3a311ac05ebd02ff6e448e8b90c63e3c633be62de
 
 原native结果SHA `dfdc5c16f003d87bb7e6fff78bf0d8610b33455b0eee7b1062f1956040410273`；原response 1332003B／`5f27d0b89e0a0a71b8dd0d1436dcaba17fdea8c1da549fee9234dcfe17905ae3`；最终摘要SHA `f1c7bf72d94260191dbbbed8f13f9299b2dac17ee83d97093c9d9eab9f517623`。本次完整job日志113563B，SHA `255c07242b1fd609aca0b5dd1034c3754e801e15f2b311f5df1257615ebcc970`。
 

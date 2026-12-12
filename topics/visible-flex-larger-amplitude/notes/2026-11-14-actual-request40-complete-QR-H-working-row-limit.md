@@ -21,26 +21,26 @@ full BVP, or a new nonlinear native tail.
 
 ## 1. Actual run, package, and exact parent
 
-|Item|Actual value|
-|---|---|
-|Public run|[43621054216](https://github.com/Rogerhu12/math-research-public/actions/runs/43621054216)|
-|Warm lane and job|`twelvequeryqr`, `132526640205`|
-|Source commit|`8a59ebd9d241bf424e9ba1c272e22b76264a034c`|
-|Artifact|`14123843853`, `visible-mainline-twelvequeryqr-43621054216-1`|
-|Complete ZIP size|389895464 bytes|
-|Complete ZIP SHA256|`8f83ed58585685a7833b55c59bd407076ee012d29dc732a5d08a0d4e5ac3a3f6`|
-|Warm elapsed time|`322.436215515` seconds|
-|Fresh FD elapsed time|`16.64749135200003` seconds|
+Item|Actual value
+-|-
+Public run|[43621054216](https://github.com/Rogerhu12/math-research-public/actions/runs/43621054216)
+Warm lane and job|`twelvequeryqr`, `132526640205`
+Source commit|`8a59ebd9d241bf424e9ba1c272e22b76264a034c`
+Artifact|`14123843853`, `visible-mainline-twelvequeryqr-43621054216-1`
+Complete ZIP size|389895464 bytes
+Complete ZIP SHA256|`8f83ed58585685a7833b55c59bd407076ee012d29dc732a5d08a0d4e5ac3a3f6`
+Warm elapsed time|`322.436215515` seconds
+Fresh FD elapsed time|`16.64749135200003` seconds
 
 The actual warm, FD, artifact and publisher steps completed
 successfully. The result remains an unaccepted optimization warm.
 The exact incoming field is the same actual request37 parent used
 by request39, not request39's newly saved output:
 
-|Parent file|SHA256|
-|---|---|
-|`eleven-query-warm/warm-001.json.gz`|`dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8`|
-|`eleven-query-warm/driver-status.json`|`37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0`|
+Parent file|SHA256
+-|-
+`eleven-query-warm/warm-001.json.gz`|`dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8`
+`eleven-query-warm/driver-status.json`|`37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0`
 
 All699 mesh nodes, the453 augmented state entries per node, original
 saved RHS values, complete scalar formula, accepted96/prepared699
@@ -85,13 +85,13 @@ the original calls59 and61, retaining13 endpoint variants. Shared
 node480 has matching J/P bytes across those original chunks. The
 actual original B checks remained:
 
-|Check|Original Actions value|
-|---|---:|
-|Maximum normwise adjoint error|`5.338229723239566e-18`|
-|Maximum local/full action discrepancy|`0.0`|
-|Actual raw LSMR direction versus original complete complex query chain, relative|`1.0737010004479039e-12`|
-|Seeded local direction versus original complete complex query chain, relative|`9.311810238217192e-13`|
-|Original constrained collocation complex-direction relative error|`8.673617379884035e-19`|
+Check|Original Actions value
+-|-:
+Maximum normwise adjoint error|`5.338229723239566e-18`
+Maximum local/full action discrepancy|`0.0`
+Actual raw LSMR direction versus original complete complex query chain, relative|`1.0737010004479039e-12`
+Seeded local direction versus original complete complex query chain, relative|`9.311810238217192e-13`
+Original constrained collocation complex-direction relative error|`8.673617379884035e-19`
 
 The last check varies free inlet core and global controls with
 interior physical test coordinates zero; it is not a claim to have
@@ -172,12 +172,12 @@ cap. Its original complete gradient norm was
 about `2.71739871418e-5`. The QR-refined unconstrained center had the
 following separately saved full-model values:
 
-|Quantity|Actual value|
-|---|---:|
-|Objective|`43.75480038530318`|
-|Original full gradient/stationarity norm|`7.102228516064968e-10`|
-|Minimum complete inequality slack|`-86.17193131547586`|
-|Maximum relative primal violation|`9458.644526336902`|
+Quantity|Actual value
+-|-:
+Objective|`43.75480038530318`
+Original full gradient/stationarity norm|`7.102228516064968e-10`
+Minimum complete inequality slack|`-86.17193131547586`
+Maximum relative primal violation|`9458.644526336902`
 
 Thus the accurate unconstrained center remained substantially
 infeasible. An accurate inverse alone cannot supply the required
@@ -199,18 +199,18 @@ infer convergence merely from completing its sweep budget.
 
 The final unrepaired working-subspace candidate had:
 
-|Unrepaired quantity|Actual value|
-|---|---:|
-|Objective|`43.77648797207321`|
-|Original merit derivative|`-1.0316450141188611`|
-|Original damped-model decrease|`0.5159316789125015`|
-|Original full gradient norm|`77.55960090773111`|
-|Full stationarity norm with the actual nonnegative row multipliers|`4.930496854039628e-9`|
-|Original complementarity sum|`7.629524153689826e-18`|
-|Maximum absolute complementary product|`5.471441068190956e-18`|
-|Complete24576-row slack minimum|`-33.72526277344046`|
-|Negative complete slacks|1804|
-|Maximum relative primal violation|`103.27442546992282`|
+Unrepaired quantity|Actual value
+-|-:
+Objective|`43.77648797207321`
+Original merit derivative|`-1.0316450141188611`
+Original damped-model decrease|`0.5159316789125015`
+Original full gradient norm|`77.55960090773111`
+Full stationarity norm with the actual nonnegative row multipliers|`4.930496854039628e-9`
+Original complementarity sum|`7.629524153689826e-18`
+Maximum absolute complementary product|`5.471441068190956e-18`
+Complete24576-row slack minimum|`-33.72526277344046`
+Negative complete slacks|1804
+Maximum relative primal violation|`103.27442546992282`
 
 The stored minimum slack occurs at rows19413 and20437: query9,
 original collocation midpoint473, physical angle indices981 and2005.
@@ -251,10 +251,10 @@ composition was checked again and needed no further repair.
 
 The same-model C/H comparison reported:
 
-|Actual feasible candidate|Complete damped objective|
-|---|---:|
-|Retained original C candidate|`44.29019464139972`|
-|Complete-H alternative|`44.28257352354115`|
+Actual feasible candidate|Complete damped objective
+-|-:
+Retained original C candidate|`44.29019464139972`
+Complete-H alternative|`44.28257352354115`
 
 The selected label was
 `bounded-complete-H-alternative-with-smaller-actual-model`. The
@@ -262,16 +262,16 @@ final direction bytes agree with the saved actual trial direction;
 the C candidate was preserved rather than overwritten. The complete
 H candidate's selected full-model readouts were:
 
-|Selected quantity|Actual value|
-|---|---:|
-|Merit derivative|`-0.009893557403645597`|
-|Squared weighted-J action|`3.996265646297161e-5`|
-|Damping penalty|`5.489726173491213e-5`|
-|Damped-model decrease|`0.009846127444546654`|
-|Scaled direction norm|`2.744173569251269e-5`|
-|Complete repaired slack minimum|`4.6629367034256575e-15`|
-|Complete gradient norm|`1000593.511818494`|
-|Complete stationarity norm with the saved repaired multipliers|`1000593.5117430527`|
+Selected quantity|Actual value
+-|-:
+Merit derivative|`-0.009893557403645597`
+Squared weighted-J action|`3.996265646297161e-5`
+Damping penalty|`5.489726173491213e-5`
+Damped-model decrease|`0.009846127444546654`
+Scaled direction norm|`2.744173569251269e-5`
+Complete repaired slack minimum|`4.6629367034256575e-15`
+Complete gradient norm|`1000593.511818494`
+Complete stationarity norm with the saved repaired multipliers|`1000593.5117430527`
 
 The repaired multipliers are the same positive radial factor times
 the nonnegative working-row multipliers. They are valid nonnegative
@@ -297,17 +297,17 @@ The first original alpha1 trial was accepted as an optimization
 warm. The original17-trial limit and actual domain checks were
 unchanged; the remaining sixteen trials were unnecessary:
 
-|Actual trial quantity|Value|
-|---|---:|
-|Fixed-weight merit before|`44.292419650985686`|
-|Fixed-weight merit after|`44.28040624161529`|
-|Actual merit decrease|`0.012013409370396744`|
-|Predicted unregularized merit decrease|`0.009873576075414111`|
-|Actual/predicted ratio|`1.216723229622038`|
-|Original physical collocation maximum|`0.0071103080271700675`|
-|Complete physical Rphi boundary maximum|`7.997334910447051e-8`|
-|Original4096-point rho minimum|`0.16604058243274977`|
-|Left/constant-row residual maxima|`0.0`, `0.0`|
+Actual trial quantity|Value
+-|-:
+Fixed-weight merit before|`44.292419650985686`
+Fixed-weight merit after|`44.28040624161529`
+Actual merit decrease|`0.012013409370396744`
+Predicted unregularized merit decrease|`0.009873576075414111`
+Actual/predicted ratio|`1.216723229622038`
+Original physical collocation maximum|`0.0071103080271700675`
+Complete physical Rphi boundary maximum|`7.997334910447051e-8`
+Original4096-point rho minimum|`0.16604058243274977`
+Left/constant-row residual maxima|`0.0`, `0.0`
 
 All699 original nodes and698 original collocation midpoints were
 finite. Both original698-point RMS grids, at fractions
@@ -321,20 +321,20 @@ observer gate was introduced.
 
 The actual twelve full-angle minima after the accepted trial were:
 
-|Query|Minimum original beta-squared|Angle index|
-|---|---:|---:|
-|Left-RMS470|`0.11912933087532296`|0|
-|Left-RMS471|`0.021665384644629637`|0|
-|Left-RMS472|`0.14968931510937922`|11|
-|Left-RMS473|`0.28567213431874094`|76|
-|Left-RMS475|`0.14413367361447615`|991|
-|Left-RMS477|`0.177432589911644`|54|
-|Left-RMS479|`0.2555160925160963`|1002|
-|Left-RMS480|`0.005393898682581888`|0|
-|Left-RMS481|`0.08309555912750233`|1013|
-|Original midpoint473|`0.020554447707311296`|54|
-|Original midpoint475|`0.21574031299616914`|22|
-|Original midpoint477|`0.6563670928562213`|54|
+Query|Minimum original beta-squared|Angle index
+-|-:|-:
+Left-RMS470|`0.11912933087532296`|0
+Left-RMS471|`0.021665384644629637`|0
+Left-RMS472|`0.14968931510937922`|11
+Left-RMS473|`0.28567213431874094`|76
+Left-RMS475|`0.14413367361447615`|991
+Left-RMS477|`0.177432589911644`|54
+Left-RMS479|`0.2555160925160963`|1002
+Left-RMS480|`0.005393898682581888`|0
+Left-RMS481|`0.08309555912750233`|1013
+Original midpoint473|`0.020554447707311296`|54
+Original midpoint475|`0.21574031299616914`|22
+Original midpoint477|`0.6563670928562213`|54
 
 Every row in each of these twelve actual2048-angle grids was
 finite and positive. These saved-grid facts do not establish a
@@ -434,19 +434,19 @@ a solve or repeat a numerical experiment.
 
 The principal preserved files, relative to the artifact root, are:
 
-|File|Bytes|SHA256|
-|---|---:|---|
-|`twelve-query-qr-warm/warm-001.json.gz`|4738146|`c62a7f12db331993698ed7e5d9086193d8e43d399dbd98adb2b869430e19aeda`|
-|`twelve-query-qr-warm/driver-status.json`|478290|`30f19320351f37344c5e75c6dd8614707f26692c7888c2d0eafcdb532f24d359`|
-|`twelve-query-qr-warm/optimization-intent.json`|195828|`8e18644f9746b33a7ea154349f23509f106d6f3e345a80ac8b831d15e1e58800`|
-|`twelve-query-qr-warm/model-000.json`|247118|`1e4495c48e0d685e79cd1f906ad0ab06bddf72a392d13e54b10a5d5beb5a9c1d`|
-|`twelve-query-qr-warm/domain-operator/manifest.json`|337146|`bf275ecdaf1288ff8b961264afd09f70dd121e8f457c29628c26ed29aba4bcb5`|
-|`twelve-query-qr-warm/block-qr-live-model-binding.json`|6906|`90de5e4d8e369b436bb653ab7f72e0d41b4b0601f1507859212c6f00b9bbf6a6`|
-|`twelve-query-qr-warm/block-qr-inverse-accounting.json`|662851|`a079d996b7d3c8ed19e712d7c21ee1798e3280941834f1549ce01b13be263b45`|
-|`twelve-query-qr-warm/full-H-result.json.gz`|870321|`2526e12b80a25e5401652e1e30921991a3571a15dce940fe15dd45c03feb7b8d`|
-|`twelve-query-qr-warm/full-H-versus-C-comparison.json`|13427|`ff0dca234e214e5b59f72c330992e0751eeb8c12eb96af2f3e8b6be744324b70`|
-|`twelve-query-qr-warm/full-H-final-selected-evidence.json`|13014|`7e3ced330b4f89ab3208ab395c0ed407598e018ac457430853c21c2311e082f3`|
-|`physical-response/response-check.json`|271032|`bbeba530a62cb4f4f226e130146be903524afa6b2caacb99e44e3ac5a925b3f9`|
+File|Bytes|SHA256
+-|-:|-
+`twelve-query-qr-warm/warm-001.json.gz`|4738146|`c62a7f12db331993698ed7e5d9086193d8e43d399dbd98adb2b869430e19aeda`
+`twelve-query-qr-warm/driver-status.json`|478290|`30f19320351f37344c5e75c6dd8614707f26692c7888c2d0eafcdb532f24d359`
+`twelve-query-qr-warm/optimization-intent.json`|195828|`8e18644f9746b33a7ea154349f23509f106d6f3e345a80ac8b831d15e1e58800`
+`twelve-query-qr-warm/model-000.json`|247118|`1e4495c48e0d685e79cd1f906ad0ab06bddf72a392d13e54b10a5d5beb5a9c1d`
+`twelve-query-qr-warm/domain-operator/manifest.json`|337146|`bf275ecdaf1288ff8b961264afd09f70dd121e8f457c29628c26ed29aba4bcb5`
+`twelve-query-qr-warm/block-qr-live-model-binding.json`|6906|`90de5e4d8e369b436bb653ab7f72e0d41b4b0601f1507859212c6f00b9bbf6a6`
+`twelve-query-qr-warm/block-qr-inverse-accounting.json`|662851|`a079d996b7d3c8ed19e712d7c21ee1798e3280941834f1549ce01b13be263b45`
+`twelve-query-qr-warm/full-H-result.json.gz`|870321|`2526e12b80a25e5401652e1e30921991a3571a15dce940fe15dd45c03feb7b8d`
+`twelve-query-qr-warm/full-H-versus-C-comparison.json`|13427|`ff0dca234e214e5b59f72c330992e0751eeb8c12eb96af2f3e8b6be744324b70`
+`twelve-query-qr-warm/full-H-final-selected-evidence.json`|13014|`7e3ced330b4f89ab3208ab395c0ed407598e018ac457430853c21c2311e082f3`
+`physical-response/response-check.json`|271032|`bbeba530a62cb4f4f226e130146be903524afa6b2caacb99e44e3ac5a925b3f9`
 
 The full-H array manifest SHA is
 `b6c1906374304f391a8c762df7f499888616a53ed692abb26eb0c43069bf2d3d`.

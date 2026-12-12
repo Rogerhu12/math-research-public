@@ -11,10 +11,10 @@ Actual6、7 已真正返回0。它们仅读取 actual4、5 的原 status 与日�
 - 28209 bytes，SHA256 `a9c858d0cce4e376ba429a8dbd7a930a302164b6dabdbf082063a778c92f93f4`。
 - 该卷完整包含 actual6、7 的原返回对象、输出身份、两种 traceback、完整诊断 argv 和来源。不是科学大 raw。
 
-| 实际阶段 | source commit | 诊断 source SHA256 | 实际 seconds | exit | 实际输出 bytes | 实际输出 SHA256 |
-|---|---|---|---:|---:|---:|---|
-|6|de2503f5935353aa499314cfb7aa9a04fe08cd70|5d25f3936fee3ae40966718ec39af16ff19ae4513fe36758af907f21baf78360|5.753388651999558|0|10917|6ea4aa5ea8bdfc3c01f21f44898a0de65da8822c7bddde80d2c74c73e505011b|
-|7|79aa4023deed17c74d2247a0e406aa7098c8f03a|5d25f3936fee3ae40966718ec39af16ff19ae4513fe36758af907f21baf78360|5.755188058000385|0|6290|dd3027fbfe5d0aec9d10943d7c1719bb7ef61f12ca0aa381d6f980d92c205b77|
+实际阶段|source commit|诊断 source SHA256|实际 seconds|exit|实际输出 bytes|实际输出 SHA256
+-|-|-|-:|-:|-:|-
+6|de2503f5935353aa499314cfb7aa9a04fe08cd70|5d25f3936fee3ae40966718ec39af16ff19ae4513fe36758af907f21baf78360|5.753388651999558|0|10917|6ea4aa5ea8bdfc3c01f21f44898a0de65da8822c7bddde80d2c74c73e505011b
+7|79aa4023deed17c74d2247a0e406aa7098c8f03a|5d25f3936fee3ae40966718ec39af16ff19ae4513fe36758af907f21baf78360|5.755188058000385|0|6290|dd3027fbfe5d0aec9d10943d7c1719bb7ef61f12ca0aa381d6f980d92c205b77
 
 Actual6 输出 `postprocess/actual09-science-first-and-last-original-tracebacks.json`；actual7 输出 `postprocess/actual09-pure-first-and-last-original-tracebacks.json`。两步没有 summary_errors，父均为同一个实际存在的 reference 整文件 `2ab8593585286a6c4eab78d107f83a02d8332e7ae1747253534264506b3da7f2`。
 
@@ -45,11 +45,11 @@ ValueError: The adjacent-frame producer cannot replace roots, stages or the acti
 
 独立逐源检查 actual09 的 `so3_run09_public_reference_analytic_frame_geometry.py` 与实际相邻帧 producer `analytic_frame_adjacent_normal_matrices.py`：
 
-| 位置 | 实际完整源中的内容 |
-|---|---|
-| geometry 构造器 | `adjacent.definition.get('all_original_stage_equations_roots_Newton_J3_and_angular_solves_retained') is not True` |
-| 实际 producer `definition()` | `all_selected_stage_equations_roots_Newton_J3_and_angular_solves_retained=True` |
-| 实际 producer whole SHA256 | `3788b809c986668042e1c02f927afb85bf45434c4ff69607f9aaa2e2bf142695` |
+位置|实际完整源中的内容
+-|-
+geometry 构造器|`adjacent.definition.get('all_original_stage_equations_roots_Newton_J3_and_angular_solves_retained') is not True`
+实际 producer `definition()`|`all_selected_stage_equations_roots_Newton_J3_and_angular_solves_retained=True`
+实际 producer whole SHA256|`3788b809c986668042e1c02f927afb85bf45434c4ff69607f9aaa2e2bf142695`
 
 producer 中旧 `all_original_...` 键不存在。几何守卫仍取旧键，故 Python 的 `dict.get` 返回 None，触发原 traceback 所在条件。此次用纯 AST 读取 producer 的完整 `definition`：新键存在且是 literal True，旧键不存在；几何源码中对应旧取值恰一处。没有 import producer，没有运行数字或另造 fixture。
 
@@ -149,13 +149,13 @@ Actual7：
 
 实际缺口涉及的完整已刊 source 身份进一步明列如下，避免以短前缀代替全文件：
 
-| source | bytes | SHA256 |
-|---|---:|---|
-|fullclosed_run09_public_reference_analytic_frame_so3_qp.py|80723|e3cb0f5a0d4b6e0c4771514470a4729a7042505691e5bba02a79fba789a2e141|
-|so3_run09_public_reference_analytic_frame_geometry.py|68903|ef121193668791c9c7bc10e8e72314c74ab3c32eff530a4a39dc2ec61d17d409|
-|analytic_frame_adjacent_normal_matrices.py|36761|3788b809c986668042e1c02f927afb85bf45434c4ff69607f9aaa2e2bf142695|
-|launch_run09_public_reference_analytic_frame_actions.py|21356|84d453f5dbade82fd10fcbf390d49eb190c063c89cd174dc599c6004f9b46ccd|
-|read_run09_public_reference_analytic_frame_so3_report.py|97348|47409b634fe48ffd79738d2456494fdf97db50b1ce00b3553b72f164f263b5aa|
+source|bytes|SHA256
+-|-:|-
+fullclosed_run09_public_reference_analytic_frame_so3_qp.py|80723|e3cb0f5a0d4b6e0c4771514470a4729a7042505691e5bba02a79fba789a2e141
+so3_run09_public_reference_analytic_frame_geometry.py|68903|ef121193668791c9c7bc10e8e72314c74ab3c32eff530a4a39dc2ec61d17d409
+analytic_frame_adjacent_normal_matrices.py|36761|3788b809c986668042e1c02f927afb85bf45434c4ff69607f9aaa2e2bf142695
+launch_run09_public_reference_analytic_frame_actions.py|21356|84d453f5dbade82fd10fcbf390d49eb190c063c89cd174dc599c6004f9b46ccd
+read_run09_public_reference_analytic_frame_so3_report.py|97348|47409b634fe48ffd79738d2456494fdf97db50b1ce00b3553b72f164f263b5aa
 
 原完整58-role source 依赖仍由该 driver 和原准入参数逐文件绑定；这张归因表不构成删除其余依赖或改变身份的替代清单。
 

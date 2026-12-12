@@ -26,16 +26,16 @@
 
 ## 2. 官方身份和完整原包
 
-|项目|实际身份|
-|---|---|
-|run|[43669359806](https://github.com/Rogerhu12/math-research-public/actions/runs/43669359806)|
-|source|`3c7c5eeffb4e234b92d15656378685ea434d91b8`|
-|job|`132675725853`|
-|artifact|`14142618899`，`visible-mainline-smallcoreresonance-43669359806-1`|
-|ZIP|`268956` B / `252a1f9c535001d755cd7572bfdbb8708043a179664909bb3b2c5480d453eff4`|
-|原成员|11件，共 `457019` B，含两个空日志|
-|原诊断用时|`3.708353659000011` s|
-|原schema|`R259-original-three-equation-column-scaled-LM-resume-v1`|
+项目|实际身份
+-|-
+run|[43669359806](https://github.com/Rogerhu12/math-research-public/actions/runs/43669359806)
+source|`3c7c5eeffb4e234b92d15656378685ea434d91b8`
+job|`132675725853`
+artifact|`14142618899`，`visible-mainline-smallcoreresonance-43669359806-1`
+ZIP|`268956` B / `252a1f9c535001d755cd7572bfdbb8708043a179664909bb3b2c5480d453eff4`
+原成员|11件，共 `457019` B，含两个空日志
+原诊断用时|`3.708353659000011` s
+原schema|`R259-original-three-equation-column-scaled-LM-resume-v1`
 
 主控唯一下载完整ZIP并核size、SHA、CRC、安全解包路径和完成marker。本文消费该原目录，没有另取包或重跑科学。官方step/publisher结论由主控给出，本次没有声称额外取得或重审完整官方joblog。
 
@@ -61,11 +61,11 @@
 
 不能因此把父末读数与新初读数宣称为逐位相同：
 
-|原字段|85末次原记录|87 fresh初次原记录|
-|---|---|---|
-|merit|`11479182858.417969`|`11479182858.417963`|
-|第二单位缺陷|`-151517.87117025955`|`-151517.8711702595`|
-|第三单位缺陷|`805.4623398988991`|`805.4623399020538`|
+原字段|85末次原记录|87 fresh初次原记录
+-|-|-
+merit|`11479182858.417969`|`11479182858.417963`
+第二单位缺陷|`-151517.87117025955`|`-151517.8711702595`
+第三单位缺陷|`805.4623398988991`|`805.4623399020538`
 
 这些数值分别原样保存；本地没有重算差值、归因舍入机制或将两次有限模型强制视作字节同一。后续merit表全部使用87本轮原记录。
 
@@ -90,16 +90,16 @@ $$\min_z\frac12\|JD^{-1}z+r\|_2^2+\frac12\eta^2\|z\|_2^2,\qquad d=D^{-1}z,\qquad
 
 真实试步仍在原域下检查原未加权merit及原0.2 Armijo条件。20档预算是 `1…2^-19`；本次只用了每个方向的首档。
 
-|迭代|原merit_before|原actual_merit|原真实斜率|实际α / 档数|
-|---:|---:|---:|---:|---:|
-|0|`11479182858.417963`|`11446729738.783155`|`-33524828.88995002`|`1 / 1`|
-|1|`11446729738.783155`|`11417462176.072823`|`-30193624.4781083`|`1 / 1`|
-|2|`11417462176.072823`|`11390968730.872835`|`-27299876.660217766`|`1 / 1`|
-|3|`11390968730.872835`|`11366906268.36803`|`-24769569.819712356`|`1 / 1`|
-|4|`11366906268.36803`|`11344986155.051592`|`-22543957.99747267`|`1 / 1`|
-|5|`11344986155.051592`|`11324963717.690739`|`-20575876.133056104`|`1 / 1`|
-|6|`11324963717.690739`|`11306630088.190746`|`-18827064.733052984`|`1 / 1`|
-|7|`11306630088.190746`|`11289805820.156862`|`-17266198.25080994`|`1 / 1`|
+迭代|原merit_before|原actual_merit|原真实斜率|实际α / 档数
+-:|-:|-:|-:|-:
+0|`11479182858.417963`|`11446729738.783155`|`-33524828.88995002`|`1 / 1`
+1|`11446729738.783155`|`11417462176.072823`|`-30193624.4781083`|`1 / 1`
+2|`11417462176.072823`|`11390968730.872835`|`-27299876.660217766`|`1 / 1`
+3|`11390968730.872835`|`11366906268.36803`|`-24769569.819712356`|`1 / 1`
+4|`11366906268.36803`|`11344986155.051592`|`-22543957.99747267`|`1 / 1`
+5|`11344986155.051592`|`11324963717.690739`|`-20575876.133056104`|`1 / 1`
+6|`11324963717.690739`|`11306630088.190746`|`-18827064.733052984`|`1 / 1`
+7|`11306630088.190746`|`11289805820.156862`|`-17266198.25080994`|`1 / 1`
 
 没有最近拒绝档、没有20档截断，也没有本轮科学例外。阶段完成是用完所给八步预算后执行原最终检查，不能因8个全步而称已收敛。
 
@@ -135,11 +135,11 @@ $$\min_z\frac12\|JD^{-1}z+r\|_2^2+\frac12\eta^2\|z\|_2^2,\qquad d=D^{-1}z,\qquad
 
 其原保存奇异值为 `[80831013.21276167,62249.60462003157,2.2055322265372443]`，数值条件数 `36649209.76451518`。原三个FD步长均valid，最大相对误差：
 
-|原步长|原maximum_relative_error|
-|---:|---:|
-|`2e-5`|`1.0077563448607579e-8`|
-|`1e-5`|`2.539332911758288e-9`|
-|`5e-6`|`7.422295551997082e-10`|
+原步长|原maximum_relative_error
+-:|-:
+`2e-5`|`1.0077563448607579e-8`
+`1e-5`|`2.539332911758288e-9`
+`5e-6`|`7.422295551997082e-10`
 
 这些是原浮点导数/坐标差分诊断；它们不是精确参数横截证明，也不单独认证弱奇异组合方向的导数误差。没有在本地重新做SVD或FD。
 
@@ -151,16 +151,16 @@ $$\min_z\frac12\|JD^{-1}z+r\|_2^2+\frac12\eta^2\|z\|_2^2,\qquad d=D^{-1}z,\qquad
 
 原circle保存699个节点的453项增广状态及RHS、完整均值和场布局，另附完整低三单位UH及其RHS轨迹。不得把这些附加低三轨迹说成112个单位模态都独立导出。
 
-|原circle读数|实际值|
-|---|---|
-|full reference / boundary finite|true / true|
-|node / midpoint失败|`0 / 0`|
-|原4096角rho guard|valid，minimum `1.0`|
-|physical collocation max|`4.434793461280395e-16`|
-|left / complete BC max|`0.0 / 0.0`|
-|constant collocation max|`0.0`|
-|左/右RMS查询族|`.17267316464601146` / `.8273268353539885`，各698点，均0 invalid|
-|core及controls跨节点常值|true / true|
+原circle读数|实际值
+-|-
+full reference / boundary finite|true / true
+node / midpoint失败|`0 / 0`
+原4096角rho guard|valid，minimum `1.0`
+physical collocation max|`4.434793461280395e-16`
+left / complete BC max|`0.0 / 0.0`
+constant collocation max|`0.0`
+左/右RMS查询族|`.17267316464601146` / `.8273268353539885`，各698点，均0 invalid
+core及controls跨节点常值|true / true
 
 final原采样a minimum为 `0.30000000000000027`，source-circle R minimum为 `0.29999999841510355`，最小beta平方为 `0.005153125404548042`，节点R与给定a最大差 `1.9853435007100018e-9`。两个有限对象没有被声明逐位相等。
 
@@ -170,15 +170,15 @@ circle明确 `fixed_core_targets=[0,0,0]`、`original_large_core_targets_retaine
 
 ## 7. 原件与已付字节范围
 
-|原文件|字节|SHA256|
-|---|---:|---|
-|`small-core-damped-resume/damped-resume-status.json`|54279|`e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80`|
-|父85状态副本，两件各|54251|`72397df159924d54bfcf7892b0f22d0a6b9e796238b5d29f8802e22120fb1a0a`|
-|`small-core-damped-resume/circle-reference.json.gz`|139692|`e6d299a45ab6c52569d336e718ba55e1f9aa3fb916afd4ffb11f9efaec9d7fae`|
-|`small-core-damped-resume/complete-scalar-domain.json.gz`|75333|`96bcad5faebef09c4dce2c3a12858d09f67cb5baf9d30431a7ef7f759b9d5a03`|
-|`small-core-resonance-readback.json`|19878|`9ec1a9682c7b9bc04789f6c2fe318920e070c4aa696093127a114d9752f9dcc3`|
-|`request87-input-and-source-identity.json`|35910|`10ee16d9453c8c5ece35990f06a880f1703ee18a0016e208190b08bad3f97dff`|
-|`exact-diagnostic-command.json`|3001|`935a090ce6f2fc80ea4a1e3fd887db57b39c4b9965120b21a9ef1bddf8eab2a4`|
+原文件|字节|SHA256
+-|-:|-
+`small-core-damped-resume/damped-resume-status.json`|54279|`e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80`
+父85状态副本，两件各|54251|`72397df159924d54bfcf7892b0f22d0a6b9e796238b5d29f8802e22120fb1a0a`
+`small-core-damped-resume/circle-reference.json.gz`|139692|`e6d299a45ab6c52569d336e718ba55e1f9aa3fb916afd4ffb11f9efaec9d7fae`
+`small-core-damped-resume/complete-scalar-domain.json.gz`|75333|`96bcad5faebef09c4dce2c3a12858d09f67cb5baf9d30431a7ef7f759b9d5a03`
+`small-core-resonance-readback.json`|19878|`9ec1a9682c7b9bc04789f6c2fe318920e070c4aa696093127a114d9752f9dcc3`
+`request87-input-and-source-identity.json`|35910|`10ee16d9453c8c5ece35990f06a880f1703ee18a0016e208190b08bad3f97dff`
+`exact-diagnostic-command.json`|3001|`935a090ce6f2fc80ea4a1e3fd887db57b39c4b9965120b21a9ef1bddf8eab2a4`
 
 其余原public-source报告和两个空日志均在完整inventory。216项原字节/字段/结构检查通过：
 

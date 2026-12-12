@@ -8,18 +8,18 @@
 
 另一个输入必须是**实际完成**的 rawCell0 原 RK 逐步捕获。调用者明确传入它的目录和实际 `result.json` SHA；源码不预填任何尚不存在的结果 SHA，不消费不完整捕获。新对象直接替换 actual28 的原 stages 0–71，保留原 stages 72–575 的 **504 个 J、输出及残差原字节**。它不在先前 578 段对象上继续叠加映射，也不把那个对象冒称原父矩阵。
 
-| 新消费者 | SHA-256 |
-|---|---|
-| `computations/exact_20261114_rawcell0_step_system.py`（38989 字节） | `fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81` |
-| `computations/exact_20261114_rawcell0_step_equilibrated_correction.py`（19017 字节） | `30a467e8f08d73fcdcd8a69b2d911e0d9f57489c3397c21c775ed1ec4f6cabe6` |
+新消费者|SHA-256
+-|-
+`computations/exact_20261114_rawcell0_step_system.py`（38989 字节）|`fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81`
+`computations/exact_20261114_rawcell0_step_equilibrated_correction.py`（19017 字节）|`30a467e8f08d73fcdcd8a69b2d911e0d9f57489c3397c21c775ed1ec4f6cabe6`
 
 逐步捕获生产者锁定为：
 
-| 生产者 | SHA-256 |
-|---|---|
-| `geometry_20261114_native_rawcell0_step_capture.py` | `c2341018c6293e15ee8e5ba9109b331b29bee2e3e944514e1a0308afe8e6ffd5` |
-| `geometry_20261114_native_rawcell0_step_capture_hook.mjs` | `2695cd2dc0abc66fe3f8ae8987b6ae3b50b884f692a418198347a61dddf24435` |
-| `geometry_20261114_native_rawcell0_step_windows.mjs` | `07dd6101569097a9524c35457c1467002a250911dd049bcb720b3b8c700efd2b` |
+生产者|SHA-256
+-|-
+`geometry_20261114_native_rawcell0_step_capture.py`|`c2341018c6293e15ee8e5ba9109b331b29bee2e3e944514e1a0308afe8e6ffd5`
+`geometry_20261114_native_rawcell0_step_capture_hook.mjs`|`2695cd2dc0abc66fe3f8ae8987b6ae3b50b884f692a418198347a61dddf24435`
+`geometry_20261114_native_rawcell0_step_windows.mjs`|`07dd6101569097a9524c35457c1467002a250911dd049bcb720b3b8c700efd2b`
 
 冻结的实际 withJac flow 模块为 `717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f`；原 `integrationGrid` 模块为 `b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`。新窗口只在每个原步之前重新置 tangent 为单位矩阵，状态的完整 226 维、原 RHS、原 RK 更新表达式、原 profile 和 x/h 都由生产者保留。原出口 port 只施于该原段最后一个步的 Pi 输出及 J 的 Pi 行。
 
@@ -37,12 +37,12 @@
 
 每个原 stage $n$ 的实际步数记为 $L_n$。其四个独立完整数组为：
 
-| 数组角色 | 形状与约定 |
-|---|---|
-| `full_states` | $(L_n+1)\times226$；第 0 行是原输入 224 维加两个正零均值状态，其后每个原步完整状态连续保存，均未施出口 port |
-| `shape_outputs` | $L_n\times224$；除该段最后一步之外逐字等于相应 `full_states` 的前 224 项，最后一步只作原 Pi port 转换 |
-| `shape_jacobians` | $L_n\times224\times224$；每步独立 tangent 起点，只有该段最后一步应用原出口 port |
-| `mean_tangent_rows` | $L_n\times2\times224$；原两行均值变分保留在输入 artifact 中，不静默丢失证据 |
+数组角色|形状与约定
+-|-
+`full_states`|$(L_n+1)\times226$；第 0 行是原输入 224 维加两个正零均值状态，其后每个原步完整状态连续保存，均未施出口 port
+`shape_outputs`|$L_n\times224$；除该段最后一步之外逐字等于相应 `full_states` 的前 224 项，最后一步只作原 Pi port 转换
+`shape_jacobians`|$L_n\times224\times224$；每步独立 tangent 起点，只有该段最后一步应用原出口 port
+`mean_tangent_rows`|$L_n\times2\times224$；原两行均值变分保留在输入 artifact 中，不静默丢失证据
 
 每个数组都保留 `<f8`、C-order、完整 shape、`total_bytes`、拼接 `raw_sha256` 和逐 chunk 描述符。使用原冻结 binder 的纯字节验证方法读取这个**新目录的新数组清单**，不调用旧捕获构造函数去冒认其数据。每块长度、文件 SHA、数组连续行范围、完整拼接 SHA 和跨数组文件唯一性均核验。
 

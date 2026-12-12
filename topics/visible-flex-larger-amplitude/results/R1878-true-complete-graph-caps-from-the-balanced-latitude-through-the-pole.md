@@ -80,12 +80,12 @@ Reflection $q\mapsto-q$ leaves both the metric and the Dirichlet values invarian
 
 Use the same rotating frame, inversion bracket, pole enclosure and true aligned jets as [R1870](R1870-a-nonlinear-height-barrier-forces-the-pole-to-move-at-half-time.md). For each endpoint the test checks its squared vertical normal and the radial entry of the downward Hessian. The determinant is $K$ times that squared normal in orthonormal coordinates. The midpoint calculation uses $-\det_g\nabla^2((h_0-h_1)/2)-K|d((h_0-h_1)/2)|_g^2$ to avoid cancellation. The four original jobs gave the following strict lower bounds for the combined continuum. Indices are in units of $1/640$.
 
-| Meridian indices | Checks | $K$ | $.06+\mathcal D(u)/K$ | Both squared vertical normals | Both radial entries |
-|---|---:|---:|---:|---:|---:|
-| 2048 to 2272 | 5409 | .786 | .0000193 | .0600015 | 2.025 |
-| 2272 to 2592 | 4066 | .503 | .0000163 | .266 | 1.064 |
-| 2592 to 3456 | 6685 | .188 | .0000221 | .552 | .448 |
-| 3456 to infinity | 19327 | .111 | $8\cdot10^{-9}$ | .889 | .362 |
+Meridian indices|Checks|$K$|$.06+\mathcal D(u)/K$|Both squared vertical normals|Both radial entries
+-|-:|-:|-:|-:|-:
+2048 to 2272|5409|.786|.0000193|.0600015|2.025
+2272 to 2592|4066|.503|.0000163|.266|1.064
+2592 to 3456|6685|.188|.0000221|.552|.448
+3456 to infinity|19327|.111|$8\cdot10^{-9}$|.889|.362
 
 For the boundary bound let $v=|(P_0)_q|$. Each endpoint height gives first and second derivatives $h_q/v$ and $(h_{qq}-v_qh_q/v)/v^2$. Use their maximum absolute values over the two ends divided by $\sqrt{.94}$ to majorize the full interpolating traces. The geodesic curvature is the true inward component of $(P_0)_{qq}/v^2$. The 8192 closed half-circle boxes give $k_g>.33959$, $1-Z_s^2>.98300$ and the stated determinant numerator bound. Reflection covers the remaining half.
 

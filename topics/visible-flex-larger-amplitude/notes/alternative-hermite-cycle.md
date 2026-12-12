@@ -95,11 +95,11 @@ length with the existing bridge `1.9215044709066094`. Sampled background
 prefix height is `1.2109999451` and maximum background principal curvature
 is `4.8007959853`. The measured interface jets were
 
-| Location | a | a′ | a″ |
-|---|---:|---:|---:|
-| Initial core | 1 | 0 | .45 |
-| Prefix/bridge seam | 1 | 0 | 0 to floating precision |
-| Original physical tail cut | .6 | −.8944271910 | 1.8666666667 |
+Location|a|a′|a″
+-|-:|-:|-:
+Initial core|1|0|.45
+Prefix/bridge seam|1|0|0 to floating precision
+Original physical tail cut|.6|−.8944271910|1.8666666667
 
 The source's two backward linear directions at the core are approximately
 `(.998742464,.050134729)` for mode two and
@@ -112,10 +112,10 @@ For the exact intended support coefficients
 `h=1+.38 cos(2φ)−.38/(10√2) cos(4φ)`, the outward Hermite leg with
 `k0=.45,V=.35,S=.65` was integrated with fixed physical parameters:
 
-| Fourier modes M | angular points | maximum sampled metric error |
-|---:|---:|---:|
-| 64 | 1024 | 2.3093e−9 |
-| 96 | 1536 | 1.7126e−11 |
+Fourier modes M|angular points|maximum sampled metric error
+-:|-:|-:
+64|1024|2.3093e−9
+96|1536|1.7126e−11
 
 The maximum sampled principal curvature remains `5.15734361`. The
 geometric agent's continuous local nearest-point check found the rotated

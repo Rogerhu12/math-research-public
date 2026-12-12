@@ -20,12 +20,12 @@ For the actual finite family just defined, let g be its initial metric and write
 sqrt(1+t)-1=t/(1+sqrt(1+t))>=t/(1+sqrt(1+U)).
 The complete radial interval integrations below bound its angular average with the true inverse-angle Jacobian. They retain the lower bound on that Jacobian rather than replacing material angle by physical angle without its density. The separate angular Gram lower bound uses the exact mean square of the distinct sine harmonics. All four original integration budgets returned.
 
-| finite e | radial subdivisions | whole operator upper | registered angular lower | relative area increase lower | any common reference operator error lower |
-|---|---:|---:|---:|---:|---:|
-| 1/100 | 8 | .000018537301407603664 | .00000386493029390185 | .0000009241082632764112 | .00000046205391131300026 |
-| 1/200 | 8 | .000004573927508050379 | .0000009662325734754625 | .0000002357199851511361 | .00000011785997823619058 |
-| 1/100 | 16 | .00001836884452256985 | .00000387647181316054 | .000000930841922600465 | .0000004654207409539437 |
-| 1/200 | 16 | .000004532139180718424 | .000000969117953290135 | .00000023744704625506126 | .00000011872350878759265 |
+finite e|radial subdivisions|whole operator upper|registered angular lower|relative area increase lower|any common reference operator error lower
+-|-:|-:|-:|-:|-:
+1/100|8|.000018537301407603664|.00000386493029390185|.0000009241082632764112|.00000046205391131300026
+1/200|8|.000004573927508050379|.0000009662325734754625|.0000002357199851511361|.00000011785997823619058
+1/100|16|.00001836884452256985|.00000387647181316054|.000000930841922600465|.0000004654207409539437
+1/200|16|.000004532139180718424|.000000969117953290135|.00000023744704625506126|.00000011872350878759265
 
 The last column permits arbitrary separate material diffeomorphisms of the endpoint surfaces and any proposed common reference metric. Indeed if both pulled-back metrics have relative operator error at most epsilon<1 from that reference in two dimensions, their areas each lie between(1-epsilon) and(1+epsilon) times its area. If A_e/A_0>=1+delta, then
 (1+epsilon)/(1-epsilon)>=1+delta,

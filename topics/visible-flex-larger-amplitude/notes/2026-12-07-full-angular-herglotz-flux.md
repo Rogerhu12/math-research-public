@@ -14,10 +14,10 @@ With zero angular perturbation the 1536-angle, 2400-step-scale shoulder calculat
 
 The polar disk was solved by its actual inner mixed-curvature inverse, with a single pose for both circles. At 1024 angles, shoulder step scale 1550, polar angular order 11, polar radial order 14 and 110 development steps per unit local radius, the following values were obtained. The finite spectral norm is unweighted in $j$ and stacked over the two cuts.
 
-| Waist | Pose from outer positions | Flux least-squares pose | Residual at position pose | Residual at flux pose | Outer $z$ from $j=1$ / $j=2$ | Inner $z$ from $j=1$ / $j=2$ |
-|---|---:|---:|---:|---:|---:|---:|
-| Original | 1.05068 | 10.75456 | 2.84508 | 1.14902 | 14.64114 / 5.90538 | 14.31115 / 5.97456 |
-| Twelve angular coefficients | 1.05176 | 6.83259 | 2.22422 | 1.44380 | 19.91233 / 5.11993 | 19.13086 / 5.16725 |
+Waist|Pose from outer positions|Flux least-squares pose|Residual at position pose|Residual at flux pose|Outer $z$ from $j=1$ / $j=2$|Inner $z$ from $j=1$ / $j=2$
+-|-:|-:|-:|-:|-:|-:
+Original|1.05068|10.75456|2.84508|1.14902|14.64114 / 5.90538|14.31115 / 5.97456
+Twelve angular coefficients|1.05176|6.83259|2.22422|1.44380|19.91233 / 5.11993|19.13086 / 5.16725
 
 For the twelve-coefficient input the signed $j=1,2$ residuals after this unconstrained translation fit are $(.94975,.32432)$ and $(.92895,.31185)$. At the position pose the same pairs are $(1.36952,-.77038)$ and $(1.36560,-.77067)$. The axial origin-slope differences are $(-.66658,.28471)$ and $(-.66435,.28444)$, so an additional change of registration cannot remove the frame and curvature discrepancy. The 512-angle, order-seven check yielded $z_*=6.84088$ and residual $1.44764$. The remaining discrepancy already involves the first two angular orders. Its size on these two numerical states gives no lower bound for another full shoulder design or another exact positive-disk solution.
 
@@ -29,7 +29,7 @@ The two original UTF-8 sources are retained in computations/check_herglotz_waist
 
 The reader imports larger_fixed_metric_waist, which installs its fixed-metric Front in the parent module. Run each reader as the separate command above. A design optimizer that needs the original variable-metric Front must use the pure Fourier coefficient function without importing that global patch.
 
-| Complete source | Bytes | SHA-256 |
-|---|---:|---|
-| check_herglotz_waist.py | 2802 | 3cd949b3a1cb11813e46f81d1b508626a25baaf76d8fee290d0d4d28cca2f821 |
-| check_herglotz_paired.py | 3124 | e3bb9157c7cfe929c033481981b45cb30d081e9d5721a4261a06800da9658a91 |
+Complete source|Bytes|SHA-256
+-|-:|-
+check_herglotz_waist.py|2802|3cd949b3a1cb11813e46f81d1b508626a25baaf76d8fee290d0d4d28cca2f821
+check_herglotz_paired.py|3124|e3bb9157c7cfe929c033481981b45cb30d081e9d5721a4261a06800da9658a91

@@ -54,11 +54,11 @@ The repaired interpolation replaces the linear and quadratic edge terms by $h(y)
 
 All four repaired jobs completed in run 48747451671. Each made two fits at each of two levels using the original belt and disk data, with $5\times24\times25$ then $7\times32\times33$ time-angle-longitudinal nodes. The final independent audit used $13\times64\times65$. The exact hard port position differences returned zero. At the final controls all six edge-jet checks had absolute error below $6\cdot10^{-14}$. The two integrations disagreed in both pose and frame over their overlap.
 
-| Word | Initial three maximum row errors, $ss,sq,qq$ | Initial radius | Initial maximum sampled curvature | Initial ordered tube ratio | Whole-time maximum row error | Width-only peak $\lvert K\rvert$ |
-|---|---|---:|---:|---:|---:|---:|
-| arc | 24.38, 14.68, 244.59 | 6.462 | 4795 | 270.4 | 595.4 | 402.9 |
-| fair | 33.70, 12.18, 95.75 | 6.355 | 57389 | 484.3 | 389.4 | 659.1 |
-| dense | 19.48, 28.79, 231.30 | 5.187 | 18752 | 384.2 | 720.7 | 385.4 |
-| long | 33.73, 31.82, 238.94 | 6.396 | 79498 | 280.6 | 309.2 | 531.0 |
+Word|Initial three maximum row errors, $ss,sq,qq$|Initial radius|Initial maximum sampled curvature|Initial ordered tube ratio|Whole-time maximum row error|Width-only peak $\lvert K\rvert$
+-|-|-:|-:|-:|-:|-:
+arc|24.38, 14.68, 244.59|6.462|4795|270.4|595.4|402.9
+fair|33.70, 12.18, 95.75|6.355|57389|484.3|389.4|659.1
+dense|19.48, 28.79, 231.30|5.187|18752|384.2|720.7|385.4
+long|33.73, 31.82, 238.94|6.396|79498|280.6|309.2|531.0
 
 The initial quantities refer to the developed and blended free geometry in the same closed cloud as both hard disks and the belt. Every initial shape exceeded the radius target and had large angular Gram error and sampled tube violations. The last column is the Gaussian curvature of the proposed common metric and uses the separate edge refinement. The four whole-time ordered tube ratios ranged from $1689$ to $4576$. The ledger links the restoration of the exact original and repaired source, every input and artifact.

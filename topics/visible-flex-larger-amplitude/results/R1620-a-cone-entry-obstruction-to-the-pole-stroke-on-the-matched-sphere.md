@@ -62,13 +62,13 @@ $$
 $$
 The periodic trapezoidal bound for $X$ and the mean distance to the nearest node for $U$ give a total error at most $\sqrt{p^2+(aC)^2}\,[a\pi^2/(3Q^2)+L|\beta|\pi/(2Q)]$ in the combined vector from $Q$ uniform points. All saved binary64 components were converted to exact dyadic rationals before averaging. Independent rotations and reflections of the two registrations preserve the norms; translations disappear on subtracting each pole.
 
-| R1616 terminal word | Points per entrance circle | Upper bound from the saved samples, including the whole continuous quadrature error | Strict gap in (1) |
-|---|---:|---:|---:|
-| Strong | 56 | .952553 | >.07322 |
-| Strong | 88 | .924954 | >.10082 |
-| Intermediate | 56 | .958366 | >.06741 |
-| Intermediate | 88 | .930767 | >.09501 |
-| Mild | 56 | .958814 | >.06696 |
-| Mild | 88 | .931215 | >.09456 |
+R1616 terminal word|Points per entrance circle|Upper bound from the saved samples, including the whole continuous quadrature error|Strict gap in (1)
+-|-:|-:|-:
+Strong|56|.952553|>.07322
+Strong|88|.924954|>.10082
+Intermediate|56|.958366|>.06741
+Intermediate|88|.930767|>.09501
+Mild|56|.958814|>.06696
+Mild|88|.931215|>.09456
 
 In particular, if the maximum pole-relative position and tangent errors on side $j$ are $e_j,f_j$ after its rigid registration, any admissible exact extension must pay $\frac12\sum_j(e_j+L f_j)$ at least the corresponding strict gap, unless it has an angular normal curvature zero on an inner circle. The original numerical fields need no claim of exact isometry or certified continuation for this neighborhood conclusion. The rotational reference has the exact combined norm $z_0(a)+L\nu(a)<.885090$ and the interval computation gives its stated strict gap. A closed motion with a different material witness, or with a truly different cone entrance, remains open.

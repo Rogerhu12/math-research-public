@@ -10,11 +10,11 @@
 
 对应实际记录来自三份完整公开有限小卷：
 
-| 卷 | Git blob | bytes |
-|---|---|---:|
-| `2026-11-26-public-actions-45904402595-1-part-001.md` | `dc3127378217208c3f97c7b41b5ee32f8b01f938` | 57842 |
-| `2026-11-26-public-actions-45904402595-1-part-002.md` | `2edd57cbf0cd7baf1afe14a70b669abe5b758a39` | 40593 |
-| `2026-11-26-public-actions-45904402595-1-part-003.md` | `2e9e007da047b3c8448887559f142529b090d4a5` | 37543 |
+卷|Git blob|bytes
+-|-|-:
+`2026-11-26-public-actions-45904402595-1-part-001.md`|`dc3127378217208c3f97c7b41b5ee32f8b01f938`|57842
+`2026-11-26-public-actions-45904402595-1-part-002.md`|`2edd57cbf0cd7baf1afe14a70b669abe5b758a39`|40593
+`2026-11-26-public-actions-45904402595-1-part-003.md`|`2e9e007da047b3c8448887559f142529b090d4a5`|37543
 
 实际36在最新第3卷也已完成返回，但本轮选择范围固定为29–35；36–40的原五个完整对象全部保留在活动队列中。不能因暂未见新的索引快照就断言未启动，也不能从归档行为推断下一方向已准入。
 
@@ -22,10 +22,10 @@
 
 七份完整原 step 对象加七份完整实际 record 超过100KB，所以分成两份独立合法小文件。各文件都有原完整 queue header、原 queue 身份、实际run/attempt、原小卷的完整bytes/SHA/blob指针、完整返回 record 和完整 step 对象；不靠删字段压缩科学责任。
 
-| 文件 | 范围 | bytes | SHA256 |
-|---|---|---:|---|
-| `resume-20261126-run06-returned-steps-archive-001.json` | 29–32 | 65112 | `fa2190781ad9f8fe4461237f65949c26528ff85be40671701d8ae9f8fc403047` |
-| `resume-20261126-run06-returned-steps-archive-002.json` | 33–35 | 76659 | `89a986d83fa4dafb1bd3f96bc969406e6d889cd982588890e7d77edf517d8153` |
+文件|范围|bytes|SHA256
+-|-|-:|-
+`resume-20261126-run06-returned-steps-archive-001.json`|29–32|65112|`fa2190781ad9f8fe4461237f65949c26528ff85be40671701d8ae9f8fc403047`
+`resume-20261126-run06-returned-steps-archive-002.json`|33–35|76659|`89a986d83fa4dafb1bd3f96bc969406e6d889cd982588890e7d77edf517d8153`
 
 每个 record 的原实际 source_commit、source_sha256、input_files、parent_sha256、outputs、state/returncode、command、metrics、summary_errors、missing_outputs 和 cleanup 元数据都保持完整。原大 raw、逐点科学报告、矩阵或日志没有下载、转存到参数档案或重包成“输入”。
 

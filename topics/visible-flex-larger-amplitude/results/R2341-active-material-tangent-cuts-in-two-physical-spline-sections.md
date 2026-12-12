@@ -2,12 +2,12 @@
 
 **Numerical evidence.** At two early R2333 sections, exchange 120 signed material tangent constraints over ten rounds on both the incoming position space and a larger residual-adapted one. All four position updates lower the relative Gram peak on the same unused spatial grid. At $t=.0199404296875$ the enriched space reaches $.992463$ ppb; at $t=.0234375$ it reaches $.929449$ ppb. These are two time slices of the unchanged R2151 initial-metric problem.
 
-| Time | Position intervals (shoulder, disk, angle) | Unknowns | Incoming held ppb | Updated held ppb |
-|---|---|---:|---:|---:|
-| .0199404296875 | $(68,46,33)$ | 11,671 | 1.146289 | 1.085869 |
-| .0199404296875 | $(102,69,49)$ | 25,707 | 1.146251 | .992462 |
-| .0234375 | $(92,62,45)$ | 21,311 | 1.006689 | .981708 |
-| .0234375 | $(138,93,67)$ | 47,205 | 1.006689 | .929449 |
+Time|Position intervals (shoulder, disk, angle)|Unknowns|Incoming held ppb|Updated held ppb
+-|-|-:|-:|-:
+.0199404296875|$(68,46,33)$|11,671|1.146289|1.085869
+.0199404296875|$(102,69,49)$|25,707|1.146251|.992462
+.0234375|$(92,62,45)$|21,311|1.006689|.981708
+.0234375|$(138,93,67)$|47,205|1.006689|.929449
 
 The first section uses R2333's coarse fitted coefficients, the second its middle set. Re-evaluate their real physical positions before fitting. To enlarge the space, start from the stored knots, take marginal maxima of the actual spectral defect on $(237,159,173,.437)$, and repeatedly bisect the interval with largest width times the fourth-power residual density including its $.02$ floor. The fitting and held grids use respectively three shifted samples per resulting interval (offset $.219$) and $(319,213,233,.937)$.
 

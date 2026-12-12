@@ -518,20 +518,20 @@ nonlinear step acceptance follows from finite triangular output alone.
 
 The named source implements these identities as follows:
 
-| Mathematical object or operation | Source object or method |
-|---|---|
-| complete original finite blocks | `linear.L`, `linear.R`, `linear.P`, `BY`, `BC`, `BP`, original `chart.inlet` |
-| fixed A and scales | original pinned `CompleteLinearization.operator`, `weights`, `S`, optional `C` |
-| scale each complete column | `_scaled`: divide by S, multiply by the fixed row weights, divide by C |
-| once-only regularization | `_penalty`: the actual diagonal `lambda/C` |
-| first physical QR | `front` and `_qr_prefix(front,n)` in `factorize` |
-| second physical QR and pure-global term | `remainder`, `carry`, `carry_global`, `pure_global` |
-| complete pure-global accumulation | QR of `vstack((global_root,pure_global))` |
-| final complete boundary | `last`, including `BY`, `column_stack((BC,BP))` and the global root |
-| retained R blocks | `diagonal`, `next-physical`, `global-border`, `global-diagonal` |
-| transpose and reverse solves | `_solve_H`, with the complete border updates |
-| original-coordinate factor action | `_factor_normal_action`, applying C on both sides of the stored R-transpose R |
-| actual original residual | original complete A and AT actions in `_solve_H` |
+Mathematical object or operation|Source object or method
+-|-
+complete original finite blocks|`linear.L`, `linear.R`, `linear.P`, `BY`, `BC`, `BP`, original `chart.inlet`
+fixed A and scales|original pinned `CompleteLinearization.operator`, `weights`, `S`, optional `C`
+scale each complete column|`_scaled`: divide by S, multiply by the fixed row weights, divide by C
+once-only regularization|`_penalty`: the actual diagonal `lambda/C`
+first physical QR|`front` and `_qr_prefix(front,n)` in `factorize`
+second physical QR and pure-global term|`remainder`, `carry`, `carry_global`, `pure_global`
+complete pure-global accumulation|QR of `vstack((global_root,pure_global))`
+final complete boundary|`last`, including `BY`, `column_stack((BC,BP))` and the global root
+retained R blocks|`diagonal`, `next-physical`, `global-border`, `global-diagonal`
+transpose and reverse solves|`_solve_H`, with the complete border updates
+original-coordinate factor action|`_factor_normal_action`, applying C on both sides of the stored R-transpose R
+actual original residual|original complete A and AT actions in `_solve_H`
 
 The module retains original input identities and records both the
 factor-based residual and the independent original A/AT residual. It

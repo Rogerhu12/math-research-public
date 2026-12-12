@@ -17,10 +17,10 @@ The tangent matrices are positive rational Bézier averages of the control matri
 
 Write \(L_C=\left(\begin{smallmatrix}l&a\\a&z\end{smallmatrix}\right)\). Subtract the directed upper bound for \(\sqrt{(l-z)^2+4a^2}\) from the lower bound for \(l+z\), then divide by two. The inherited tangent enclosure allows \(5\cdot10^{-8}\) in each Cartesian component. The calculation enlarges each off-diagonal or diagonal-difference absolute bound by \(10^{-12}\), subtracts \(10^{-9}\) from the final lower eigenvalue, and adds \(10^{-10}\) to the trace upper bound. It requires all enclosed centers entering this square-root estimate below 100 in absolute value. All four runs finished with zero uncovered cells.
 
-| Old initial material chart | Lower bound \(L\) for \(\lambda_{\min}(g_0)\) | Upper bound \(T\) for \(\operatorname{tr}g_0\) |
-|---|---:|---:|
-| Shoulder | .05296996746 | 2.406249185 |
-| Disk | .75868165510 | 9.456117557 |
+Old initial material chart|Lower bound \(L\) for \(\lambda_{\min}(g_0)\)|Upper bound \(T\) for \(\operatorname{tr}g_0\)
+-|-:|-:
+Shoulder|.05296996746|2.406249185
+Disk|.75868165510|9.456117557
 
 With \(\eta=.99999\cdot10^{-6}\), the original R2118 full-domain relative spectral bound gives \((1-\eta)g_0\preceq (DP_t)^TDP_t\preceq(1+\eta)g_0\). Taking the chartwise square roots, then applying the R2155 tangent perturbation bound \(E=.002372073\) or \(.008519443\), yields
 \[
@@ -43,9 +43,9 @@ The weighted-flow proof in R2155 now gives embeddedness of all slices and
 
 [Complete workflow, commit 7c36ad69](https://github.com/Rogerhu12/math-research-public/blob/7c36ad69368e77c1db15e8f012b525d28746766f/.github/workflows/larger-6b811939-fine-sphere-singular-value.yml) · [public run 48873000540](https://github.com/Rogerhu12/math-research-public/actions/runs/48873000540)
 
-| Section | Job | Artifact | SHA-256 of JSON report |
-|---|---:|---:|---|
-| 0 | 150294197725 | 16567243806 | b8c208b30f7145260f22dd6a878596734d9bb19e2545242fbfd50faeefa5ab51 |
-| 1 | 150294198003 | 16568700738 | e900876e775f991d4015e6fa481d4cfa7a5332dee9ab1f0ac14d2a36a80253b7 |
-| 2 | 150294197601 | 16568830662 | 75ad88d4b29f6d5f46c4845d82c656737bf86cfc5f02c3ba33d765aabbd24d8f |
-| 3 | 150294197964 | 16568606026 | 6546f27df8d6aefa62ff9c4497ec65fe5244637d6811ec97b9fa0a5739a7a5bb |
+Section|Job|Artifact|SHA-256 of JSON report
+-|-:|-:|-
+0|150294197725|16567243806|b8c208b30f7145260f22dd6a878596734d9bb19e2545242fbfd50faeefa5ab51
+1|150294198003|16568700738|e900876e775f991d4015e6fa481d4cfa7a5332dee9ab1f0ac14d2a36a80253b7
+2|150294197601|16568830662|75ad88d4b29f6d5f46c4845d82c656737bf86cfc5f02c3ba33d765aabbd24d8f
+3|150294197964|16568606026|6546f27df8d6aefa62ff9c4497ec65fe5244637d6811ec97b9fa0a5739a7a5bb

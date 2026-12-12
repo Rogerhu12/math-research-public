@@ -55,12 +55,12 @@ $$
 
 线性 range 外余量无穷范数 `1.6591344545323468e-8`，其 $L^2$ 占比 `.16143572839356013`。直接评价有限端点 $y-\alpha\delta y$ 得：
 
-| α | 实际规范化 Gram | $\min H/W$ | 该端点 $(e,f)$ 系数 $L^2$ |
-|---:|---:|---:|---:|
-| 1 | `.0729967257347` | `.1678019972` | `.01003508752` |
-| 1/4 | `6.3035517992e-5` | `.5061334042` | `1.566034183e-5` |
-| 1/16 | `3.9144804542e-6` | `.6017904210` | `1.021958840e-6` |
-| 1/64 | `6.1687968403e-7` | `.6146815067` | `2.568949117e-7` |
+α|实际规范化 Gram|$\min H/W$|该端点 $(e,f)$ 系数 $L^2$
+-:|-:|-:|-:
+1|`.0729967257347`|`.1678019972`|`.01003508752`
+1/4|`6.3035517992e-5`|`.5061334042`|`1.566034183e-5`
+1/16|`3.9144804542e-6`|`.6017904210`|`1.021958840e-6`
+1/64|`6.1687968403e-7`|`.6146815067`|`2.568949117e-7`
 
 最小试步的无穷 Gram 略降，但 $L^2$ 已比原 `2.525044308e-7` 略升；其余所测步长明显变坏。上述点均未重新求解内部ODE/浅端条件，不能称为新接受场。按本次预先限定的诊断范围，不扩大步长扫描、不据此建立新的零目标 BVP。
 
@@ -96,13 +96,13 @@ PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 python \
 
 输出仅在仓库外保存：
 
-| 文件 | SHA256 |
-|---|---|
-| `parallel-model-b075-retracted-gram-oldZ-probe.json` | `8b05f8b49eac291af3835e25ed31da18884f91991f3341e430fdefa8e1108f1c` |
-| 同名前缀 `.arrays.npz` | `e2e45b45757ccf4fdf375c5f0856f302837c0e28c29b6e4728d97f06ecd675f1` |
-| `parallel-model-inward-b075-reachable-rows.json` | `b06454448e0d08469f69790695ac7f905071f8177625a3576136cdac6e5bff54` |
-| 同名前缀 `.arrays.npz` | `7d53abbc3fe302a0beb957cc68974761840cbafdbbf4fba4c5a6d9c113ff2691` |
-| `parallel-model-b075-retracted-gram-currentZ-probe.json` | `3362c194209e909d482658bfe491e2da956169e7aa7c52ef191bdb7273e9a47d` |
-| 同名前缀 `.arrays.npz` | `ce7c5e8a02641f925a613ee861ff47b05b3148286c0c72a4f7edff2119c32fd9` |
+文件|SHA256
+-|-
+`parallel-model-b075-retracted-gram-oldZ-probe.json`|`8b05f8b49eac291af3835e25ed31da18884f91991f3341e430fdefa8e1108f1c`
+同名前缀 `.arrays.npz`|`e2e45b45757ccf4fdf375c5f0856f302837c0e28c29b6e4728d97f06ecd675f1`
+`parallel-model-inward-b075-reachable-rows.json`|`b06454448e0d08469f69790695ac7f905071f8177625a3576136cdac6e5bff54`
+同名前缀 `.arrays.npz`|`7d53abbc3fe302a0beb957cc68974761840cbafdbbf4fba4c5a6d9c113ff2691`
+`parallel-model-b075-retracted-gram-currentZ-probe.json`|`3362c194209e909d482658bfe491e2da956169e7aa7c52ef191bdb7273e9a47d`
+同名前缀 `.arrays.npz`|`ce7c5e8a02641f925a613ee861ff47b05b3148286c0c72a4f7edff2119c32fd9`
 
 全部限制：这是一个真父上的有限 Jacobian/可达方向诊断，没有新的BVP接受、全段修改、闭面、reach或完成标准结论。

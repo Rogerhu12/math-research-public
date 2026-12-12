@@ -13,12 +13,12 @@
 
 ## 冻结运行件
 
-| 仓库路径 | bytes | SHA-256 |
-|---|---:|---|
-| computations/geometry_20261115_stored_continuous_E_cover_v2.py | 77697 | 004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea |
-| computations/public-original-stored-continuous-E-request.json | 8088 | 2b9945acbc3a113e8654d225140a68a087a9c7073cec129963f2cc01ffc15a6c |
-| .github/workflows/visible-larger-public-stored-continuous-E.yml（仓库根） | 20304 | 992f41e95b20d3f236424479808f6ea2f73f92daeb8f214ef0b9ded86db30c3f |
-| results/R297-continuous-E-unit-panel-and-piecewise-enclosure.md | 15793 | 3505389d22bc63f6d7b5c7cde62e36e856d94993841fc7eb3cdd034ff92a10e0 |
+仓库路径|bytes|SHA-256
+-|-:|-
+computations/geometry_20261115_stored_continuous_E_cover_v2.py|77697|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea
+computations/public-original-stored-continuous-E-request.json|8088|2b9945acbc3a113e8654d225140a68a087a9c7073cec129963f2cc01ffc15a6c
+.github/workflows/visible-larger-public-stored-continuous-E.yml（仓库根）|20304|992f41e95b20d3f236424479808f6ea2f73f92daeb8f214ef0b9ded86db30c3f
+results/R297-continuous-E-unit-panel-and-piecewise-enclosure.md|15793|3505389d22bc63f6d7b5c7cde62e36e856d94993841fc7eb3cdd034ff92a10e0
 
 保留原9aa0生产器66415B并核完整SHA9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed；其公式、真实输入及原model C合同由新源显式绑定。请求仍沿已有唯一shared request触发与concurrency，不另开并发科学支线。
 
@@ -28,11 +28,11 @@
 
 从已付历史提交8bd267107cc8710d371f3b62c02986655ac965b0恢复三个原件，不重新序列化：
 
-| 原件 | bytes | SHA-256 |
-|---|---:|---|
-| T112-config.json | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| closure ledger-ready | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| stored-reference ready | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+原件|bytes|SHA-256
+-|-:|-
+T112-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
+closure ledger-ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+stored-reference ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 实际完整路径、历史Git blob和runtime basename在request.inputs原样保留。只恢复这些原件和原public78 source一次；不取新的实际field，不消费父J/状态/数值证书。
 

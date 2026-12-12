@@ -69,15 +69,15 @@ $$
 
 同一次未来 Actions run 已会保存下列信息，无需先发诊断 job 或设额外准入步骤：
 
-| 记录 | 具体作用与范围 |
-|---|---|
-| `factor-report.json.gz` | 显式 eta numberRecord、原尺度哈希、longdouble 工作精度、完整节点罚项数、形成下溢计数、全部因子／常数项维度及身份 |
-| `formed-stage-inventory.json.gz` | 每个原 $J$、形成 $V$ 与 $\rho$ 的 SHA；读回时逐段再核同一形成字节，没有再求 $J$ |
-| `factor-index.json.gz` | 所有 $R_n,S_n,a_n$ 与纯常数向量的 raw descriptor；没有丢掉纯常数能量 |
-| `factor-report.solve` | 完整 scaled $z$ 与完整恢复 $\delta$ 原件、1373 次三角回代、恢复下溢／负零记录 |
-| `formed_model_diagnostic` | `base_objective`、`objective`、`model_drop`、形成残差二范数与无穷范数、完整未预条件梯度二范数、形成能量与因子能量之差 |
-| `original_exact_readback` | 全307552个未缩放原行先精确形成，再除原 $\sigma$；不包含 eta 罚项，也不把此值当作新非线性门 |
-| 原 trial 报告 | 对完整577节点限制方向，实际执行原十档步长、原 guards 和原无穷范数判定 |
+记录|具体作用与范围
+-|-
+`factor-report.json.gz`|显式 eta numberRecord、原尺度哈希、longdouble 工作精度、完整节点罚项数、形成下溢计数、全部因子／常数项维度及身份
+`formed-stage-inventory.json.gz`|每个原 $J$、形成 $V$ 与 $\rho$ 的 SHA；读回时逐段再核同一形成字节，没有再求 $J$
+`factor-index.json.gz`|所有 $R_n,S_n,a_n$ 与纯常数向量的 raw descriptor；没有丢掉纯常数能量
+`factor-report.solve`|完整 scaled $z$ 与完整恢复 $\delta$ 原件、1373 次三角回代、恢复下溢／负零记录
+`formed_model_diagnostic`|`base_objective`、`objective`、`model_drop`、形成残差二范数与无穷范数、完整未预条件梯度二范数、形成能量与因子能量之差
+`original_exact_readback`|全307552个未缩放原行先精确形成，再除原 $\sigma$；不包含 eta 罚项，也不把此值当作新非线性门
+原 trial 报告|对完整577节点限制方向，实际执行原十档步长、原 guards 和原无穷范数判定
 
 这里不需要新增一个针对 $\eta=1$ 的局部 toy、谱估计、norm 预筛或调参 gate。若之后确需改变 eta，应以本次上述实际记录与原试步事实为依据，另存明确新参数身份；不要在同一记录中静默换 eta。
 
@@ -85,17 +85,17 @@ $$
 
 新的 trial 入口只验证和消费完成方向，不导入 QR 类来重新因子化，不重新形成 $J$，也不重新估计残差模型。它可以复用同一 `RawCell0DirectLDSystem` 的来源／原数组验证，并逐 SHA 绑定结果和输入。该 reader 只重建保存对象及其既定绑定，不调用 RHS／ODE／$J$。
 
-| 对象 | 冻结输出合同 |
-|---|---|
-| 完整结果 | `result.json.gz`，schema `complete-native-direct-LD-J1372-damped-square-root-direction-v1` |
-| 小摘要 | `summary.json`，schema `native-damped-chain-direction-small-summary-v1` |
-| 输入绑定 | `input_binding` descriptor 指向 `input-binding.json.gz`，内容等于唯一完整1372系统的 `binding` |
-| 原非 $J$ 件 | 顶层 `original_arrays`，保留 base／r／output／sigma／cut／far／H／target 的完整 descriptor |
-| 全方向 | `step_delta`，raw 路径 `large-arrays/complete-original-coordinate-delta.f64le`，shape `[1373,224]` |
-| 全 checkpoint | `step_direction_checkpoint` 指向 `step-direction-checkpoint.json.gz`；schema `complete-native-damped-chain-direction-v1` |
-| 旧节点限制 | `restricted_old_node_delta`，raw 路径 `large-arrays/complete-old-node-restricted-delta.f64le`，shape `[577,224]` |
-| 限制 checkpoint | `restricted_direction_checkpoint` 指向 `restricted-original-node-direction.json.gz`；schema `complete-original-node-restriction-of-damped-chain-direction-v1` |
-| 全数组清单 | `array_manifest` 指向 **gzip** `output-array-manifest.json.gz`；schema `complete-native-damped-chain-direction-arrays-v1` |
+对象|冻结输出合同
+-|-
+完整结果|`result.json.gz`，schema `complete-native-direct-LD-J1372-damped-square-root-direction-v1`
+小摘要|`summary.json`，schema `native-damped-chain-direction-small-summary-v1`
+输入绑定|`input_binding` descriptor 指向 `input-binding.json.gz`，内容等于唯一完整1372系统的 `binding`
+原非 $J$ 件|顶层 `original_arrays`，保留 base／r／output／sigma／cut／far／H／target 的完整 descriptor
+全方向|`step_delta`，raw 路径 `large-arrays/complete-original-coordinate-delta.f64le`，shape `[1373,224]`
+全 checkpoint|`step_direction_checkpoint` 指向 `step-direction-checkpoint.json.gz`；schema `complete-native-damped-chain-direction-v1`
+旧节点限制|`restricted_old_node_delta`，raw 路径 `large-arrays/complete-old-node-restricted-delta.f64le`，shape `[577,224]`
+限制 checkpoint|`restricted_direction_checkpoint` 指向 `restricted-original-node-direction.json.gz`；schema `complete-original-node-restriction-of-damped-chain-direction-v1`
+全数组清单|`array_manifest` 指向 **gzip** `output-array-manifest.json.gz`；schema `complete-native-damped-chain-direction-arrays-v1`
 
 两份 checkpoint 都含 `source_sha256`、完整 `input_binding`、`M/K/depth/original_depth/step_depth`、完整 `old_to_new`、`delta_float64le_sha256`、所有 `rows` 及各行 `negative_zero_columns`。负零必须按声明恢复，577 节点限制必须逐词等于完整1373节点方向的映射取件。
 

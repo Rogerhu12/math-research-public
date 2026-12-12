@@ -16,33 +16,33 @@
 
 原父件是实际 61 的最后一次 fresh with-J snapshot：
 
-|对象|SHA256|
-|---|---|
-| 原失败 native result | `b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef` |
-| iteration003 snapshot result | `5e801fe00f206b4dec50c64ac0fcfb8e1fe9225a7d37280e4da9bd4875709286` |
-| 完整577×224原始状态 | `b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013` |
+对象|SHA256
+-|-
+原失败 native result|`b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef`
+iteration003 snapshot result|`5e801fe00f206b4dec50c64ac0fcfb8e1fe9225a7d37280e4da9bd4875709286`
+完整577×224原始状态|`b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013`
 
 两 stage 的完整初值都取原 node `stage+1` 的 224 个字，并保留原 core 新建的两个 `+0` 均值积分状态。原完整 H、target、σ、profile、port 和原12步参数未更改。实际 source 为：launcher `51e4ae727e05e5cfaeb7a104617eef94dee2a4d1a9671bd2897f77e0dc4b62d1`，hook `f80b2a1ba38f546144d9ec21f344bc1483fd259dcbef35b8d12f2ab66b9b11fb`，新 flow `f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`。[launcher 原报告](public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/launcher-result.json)。
 
 ## 3. 两个真实案例
 
-|真实记录|stage11|stage12|
-|---|---:|---:|
-|rawCell / rawSegment|0 / 7|0 / 7|
-|原 profile cusp|0.9577179846526143|无|
-|实际内部步数|13|12|
-|原 no-J RHS counter 增量|52|48|
-|新流原 root / RHS 次数|52 / 52|48 / 48|
-|新 captured local-J 次数|52|48|
-|tangent 阶段额外原 root/RHS 重算|false|false|
-|全226 state逐位相同|true|true|
-|两个独立均值状态分别逐位相同|true|true|
-|post-port224输出逐位相同|true|true|
-|原 meanHeight 返回和逐位相同|true|true|
-|原 portRatio|1|1|
-|producer minA|0.9999999999869661|0.9999999999994033|
-|producer minD|0.9999999999999885|0.9999999999999988|
-|producer maxRootRelative|7.899111427052261e-14|5.2399674131638593e-14|
+真实记录|stage11|stage12
+-|-:|-:
+rawCell / rawSegment|0 / 7|0 / 7
+原 profile cusp|0.9577179846526143|无
+实际内部步数|13|12
+原 no-J RHS counter 增量|52|48
+新流原 root / RHS 次数|52 / 52|48 / 48
+新 captured local-J 次数|52|48
+tangent 阶段额外原 root/RHS 重算|false|false
+全226 state逐位相同|true|true
+两个独立均值状态分别逐位相同|true|true
+post-port224输出逐位相同|true|true
+原 meanHeight 返回和逐位相同|true|true
+原 portRatio|1|1
+producer minA|0.9999999999869661|0.9999999999994033
+producer minD|0.9999999999999885|0.9999999999999988
+producer maxRootRelative|7.899111427052261e-14|5.2399674131638593e-14
 
 表中 scalar 均照录实际原返回，未本地重求 guard 或范数。原 no-J 和候选均真实返回，原 guard 没有抛错；没有另外添加 A/D 或 root 误差阈值。[stage11](public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/stage-011-result.json)；[stage12](public-actions-43656397000-1-modelresponse/noj-matched-variational-probe/stage-012-result.json)。
 
@@ -56,10 +56,10 @@ stage11 的 ordinary index0–10 保原 `h=0.08333333333333333`，最后 ordinar
 
 本次原报告再次保留了旧保存 with-J 对当前原 no-J 的实际差：
 
-|段|不同输出字数|最大原σ归一差|该路径差最大分量|
-|---|---:|---:|---|
-|11|203|6.144400021985094e-5|Pi104，frequency208|
-|12|203|6.638335060581278e-7|Pi76，frequency152|
+段|不同输出字数|最大原σ归一差|该路径差最大分量
+-|-:|-:|-
+11|203|6.144400021985094e-5|Pi104，frequency208
+12|203|6.638335060581278e-7|Pi76，frequency152
 
 这里的“最大分量”是两个实现的**输出路径差**，不是第69轮原 residual norm 的 argmax。原 same-state no-J/with-J norm 共同 argmax 是 stage11/Pi75，这两个定位不可混用。新候选和原 no-J 的不同输出字数则均为0。[第69轮结论](2026-11-14-actual69-same-state-noJ-withJ-discrepancy.md)。
 
@@ -80,10 +80,10 @@ stage11 的 ordinary index0–10 保原 `h=0.08333333333333333`，最后 ordinar
 
 新完整 post-port J 的实际身份为：
 
-|段|新224×224 J SHA256|
-|---|---|
-| 11 | `1bbd15a65a59b437ef5354403b1df21e950ac248b627915c731a9d8340090b2b` |
-| 12 | `b8356dacd5ae64fdea15393ea190ab754f0bf7e55fb710e0b1698d9367bbae9a` |
+段|新224×224 J SHA256
+-|-
+11|`1bbd15a65a59b437ef5354403b1df21e950ac248b627915c731a9d8340090b2b`
+12|`b8356dacd5ae64fdea15393ea190ab754f0bf7e55fb710e0b1698d9367bbae9a`
 
 ## 6. 后继与边界
 

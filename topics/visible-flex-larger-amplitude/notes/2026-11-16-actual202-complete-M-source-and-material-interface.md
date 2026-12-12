@@ -6,25 +6,25 @@
 
 ## 1. 最终文件与父源
 
-|新源码|字节数|SHA-256|
-|---|---:|---|
-|geometry_20261116_current_C_actual202_frozen_M_owned_launch.py|72739|23a3b218662003d74824ad19b48bda9b641346a3d15cbf108885ed995e2aee40|
-|geometry_20261116_current_C_actual202_M_common_material_phase.py|38151|059d0df3ab5957b8ba5adf69e305ee4663ba06378242fe4c5f2116bab437af41|
-|geometry_20261116_current_C_actual202_M_postsolve_geometry.py|71452|a177cd7a80ede901843763f90d52d3a0c723d76b0c2be381122d91e6a68394bb|
-|root_20261116_current_C_actual202_frozen_M_necessary_readout.py|29934|fff29708f5c2ea24415392444af8860b06cf9a62db5fa24b57a1d1637dc6a753|
-|root_20261116_current_C_actual202_M_postsolve_necessary.py|27343|9e4a00dc5ce3c3299d7d0cf43387139bd20dc6713d092b9d79ce99dca9305605|
-|geometry_20261116_current_C_actual202_M_postsolve_held.py|44390|99634dccd54de2f33e27c63039aa9747b08ce026f3232c576596fbdbd2a10936|
+新源码|字节数|SHA-256
+-|-:|-
+geometry_20261116_current_C_actual202_frozen_M_owned_launch.py|72739|23a3b218662003d74824ad19b48bda9b641346a3d15cbf108885ed995e2aee40
+geometry_20261116_current_C_actual202_M_common_material_phase.py|38151|059d0df3ab5957b8ba5adf69e305ee4663ba06378242fe4c5f2116bab437af41
+geometry_20261116_current_C_actual202_M_postsolve_geometry.py|71452|a177cd7a80ede901843763f90d52d3a0c723d76b0c2be381122d91e6a68394bb
+root_20261116_current_C_actual202_frozen_M_necessary_readout.py|29934|fff29708f5c2ea24415392444af8860b06cf9a62db5fa24b57a1d1637dc6a753
+root_20261116_current_C_actual202_M_postsolve_necessary.py|27343|9e4a00dc5ce3c3299d7d0cf43387139bd20dc6713d092b9d79ce99dca9305605
+geometry_20261116_current_C_actual202_M_postsolve_held.py|44390|99634dccd54de2f33e27c63039aa9747b08ce026f3232c576596fbdbd2a10936
 
 条件结论为 R457-actual202-complete-M-source-and-first-material-registration.md，18406 字节，SHA-256 f7242649f641c2b03cc34aaf52abf049c0a911210c6ca427e835a643d9dd5334。
 
-|新角色|实际父源 SHA|差异范围|
-|---|---|---|
-|M owner|47fc1aba734742c67d772eac7479a4f56165f711c5f646f4ff6e47c17c53829b|205来源/候选receipt；真实R456父/原配置及far来源；旧R442-M与新自身M父分开|
-|owner必要reader|845f4d8414905ee308bb2deb6db3628f1b63eb25ffb69875b78f818e9b2658d0|新owner/source/schema；候选来源小字段；新标记|
-|五阶段runner|c5aeb8ba8cfd1aebeeaf4f0305006398fedbc3de868f9e74a78135129d548642|新owner/material来源；205钟；R452真实first source A/B|
-|五阶段reader|e48b7b2626d478efb1e591db462a49bbc5b50573547ced0ce6bd122b8d4445da|新runner身份；紧凑A/B来源；新标记|
-|独立held wrapper|0020018c238f18f5afc9b9ac343d50b053a052bcc752d362e7f1bc1cd8b70647|并列真实R451/R457五阶段tuple；自身新schema/标记|
-|公共材料API|db7df14743f1f91dc507918e1676ee8198227a8f28c60d25fc55c83993af7fb7|R437/R452首112来源并列，R452真实A/B绑定；逆/六jet正文不变|
+新角色|实际父源 SHA|差异范围
+-|-|-
+M owner|47fc1aba734742c67d772eac7479a4f56165f711c5f646f4ff6e47c17c53829b|205来源/候选receipt；真实R456父/原配置及far来源；旧R442-M与新自身M父分开
+owner必要reader|845f4d8414905ee308bb2deb6db3628f1b63eb25ffb69875b78f818e9b2658d0|新owner/source/schema；候选来源小字段；新标记
+五阶段runner|c5aeb8ba8cfd1aebeeaf4f0305006398fedbc3de868f9e74a78135129d548642|新owner/material来源；205钟；R452真实first source A/B
+五阶段reader|e48b7b2626d478efb1e591db462a49bbc5b50573547ced0ce6bd122b8d4445da|新runner身份；紧凑A/B来源；新标记
+独立held wrapper|0020018c238f18f5afc9b9ac343d50b053a052bcc752d362e7f1bc1cd8b70647|并列真实R451/R457五阶段tuple；自身新schema/标记
+公共材料API|db7df14743f1f91dc507918e1676ee8198227a8f28c60d25fc55c83993af7fb7|R437/R452首112来源并列，R452真实A/B绑定；逆/六jet正文不变
 
 R442 已刊22a454e3a4705fef552a1938beef655a8bd1ac53；R451已刊7a1a30ef879197237e063dae5380b047ba4de957。其原20运行源和12后处理源没有复制为20/12个新文件，也没有在原路径覆盖。新源仍直接调用真实旧科学文件。
 
@@ -64,18 +64,18 @@ describe和cell分别加 -definition、-complete-active-six-jets。
 
 新增205 origin严格为：
 
-|字段|值|
-|---|---|
-|kind|actual202205|
-|launcher|geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py|
-|launcher SHA|227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7|
-|launcher schema|R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1|
-|driver|geometry_20261116_actual202_accurate_ten_full453_frozen450.py|
-|driver SHA|56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615|
-|driver schema|R449-actual202-projected-accurate-ten-joint-full453-to-frozen450-physical-DN-v1|
-|deadline schema|request205-owned-job-science-deadline-v1|
-|adapter|geometry_20261116_actual202_accurate_ten_candidate.py|
-|adapter SHA|ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38|
+字段|值
+-|-
+kind|actual202205
+launcher|geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py
+launcher SHA|227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7
+launcher schema|R449-actual202-accurate-ten-full453-frozen450-owned-process-launch-v1
+driver|geometry_20261116_actual202_accurate_ten_full453_frozen450.py
+driver SHA|56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615
+driver schema|R449-actual202-projected-accurate-ten-joint-full453-to-frozen450-physical-DN-v1
+deadline schema|request205-owned-job-science-deadline-v1
+adapter|geometry_20261116_actual202_accurate_ten_candidate.py
+adapter SHA|ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38
 
 原193/joint203三元组原样保留。actual202205尚未真实返回时，不能填其accepted父；本接口不作此断言。当前冻结205只执行它原来的首次闭面链，本条需以后新的实际完整入口接在cleanup前。
 
@@ -88,23 +88,23 @@ describe和cell分别加 -definition、-complete-active-six-jets。
 
 输入必须来自本次实际namespace，使用本节的输入schema，并显式给出以下字段；大写占位名不是已选择数值或可直接派发配方。
 
-|字段|实际内容|
-|---|---|
-|namespace|RUNNER_TEMP内本次唯一已有总namespace|
-|origin_launch_directory|真实原193/joint203/actual202205 BVP-launch目录|
-|parent_launch_directory|真实原450或已注册精化/M owner目录|
-|job_deadline, job_deadline_sha256|原origin实际消费的同一deadline文件和SHA|
-|computations|完整已pin运行源码目录|
-|accepted, accepted_sha256|与origin.actual_input_files.accepted相同原输入|
-|tail_config, tail_config_sha256|与origin.actual_input_files.current_native_config相同原输入|
-|tail_source_root|origin实际command中唯一--tail-source-root|
-|out|fresh同namespace独占后继目录|
-|field_modes|显式整数，实际绑定后须大于真实parent的M|
-|max_nodes|原完整seed/preflight容量，显式整数|
-|refinement_factors|field_and_native_angles/native_steps/material_angles/physical_angles四个正整数|
-|deep|原完整C/deep输入与明确工作精度|
-|sampling|原cover/far来源、proof和全部明确采样参数|
-|resources|deep/sampling/BVP和静止/磁盘的明确资源值|
+字段|实际内容
+-|-
+namespace|RUNNER_TEMP内本次唯一已有总namespace
+origin_launch_directory|真实原193/joint203/actual202205 BVP-launch目录
+parent_launch_directory|真实原450或已注册精化/M owner目录
+job_deadline, job_deadline_sha256|原origin实际消费的同一deadline文件和SHA
+computations|完整已pin运行源码目录
+accepted, accepted_sha256|与origin.actual_input_files.accepted相同原输入
+tail_config, tail_config_sha256|与origin.actual_input_files.current_native_config相同原输入
+tail_source_root|origin实际command中唯一--tail-source-root
+out|fresh同namespace独占后继目录
+field_modes|显式整数，实际绑定后须大于真实parent的M
+max_nodes|原完整seed/preflight容量，显式整数
+refinement_factors|field_and_native_angles/native_steps/material_angles/physical_angles四个正整数
+deep|原完整C/deep输入与明确工作精度
+sampling|原cover/far来源、proof和全部明确采样参数
+resources|deep/sampling/BVP和静止/磁盘的明确资源值
 
 deep的键集恰为 config、config_sha256、ledger_ready、ledger_ready_sha256、stored_ready、stored_ready_sha256、proof、tail_proof、mode_extension_proof、precision_bits。
 
@@ -155,14 +155,14 @@ source_topic仍是原实际runtime源码根，和M owner的tail_source_root一�
 
 读取关系如下：
 
-|真实字段|绑定到|
-|---|---|
-|previous.input|原R452 input schema、upstream_kind=actual202205、initial-construction|
-|previous.inputs.original_launch / original_deadline|当前M源origin和同一个deadline receipt|
-|previous.stages中shared_field.original_result|本次给出的first_shared结果|
-|previous.inputs.genuine_frozen450_checkpoint|first_shared真实原450 checkpoint|
-|previous.actual_selected_construction.outputs.first_construction_freeze|原A文件|
-|previous.actual_material_transport.original_record（如果有）|原B文件|
+真实字段|绑定到
+-|-
+previous.input|原R452 input schema、upstream_kind=actual202205、initial-construction
+previous.inputs.original_launch / original_deadline|当前M源origin和同一个deadline receipt
+previous.stages中shared_field.original_result|本次给出的first_shared结果
+previous.inputs.genuine_frozen450_checkpoint|first_shared真实原450 checkpoint
+previous.actual_selected_construction.outputs.first_construction_freeze|原A文件
+previous.actual_material_transport.original_record（如果有）|原B文件
 
 R452 runner与policy分别固定89a90b2d5d762510c228c5d3a4f6fe27a573c890b760268aecace2a44ab9e010、b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8。A/B均读取原完整JSON，但必要摘要只保存receipt和明确范围。
 
@@ -172,13 +172,13 @@ B存在时还读取first plan/assembly并核B的实际文件receipt；registrati
 
 五阶段顺序保持：
 
-|阶段|实际程序|
-|---|---|
-|radial_replay|原完整M全部576×steps重放、所有实际角/均值|
-|original_cuff_atlas|原R451-M atlas，使用完整当前radial及冻结construction|
-|shared_field|原R442-M shared builder，保亲生M场和完整两帽|
-|metric|原R451完整Loewner/live-C查询程序|
-|reach|原R451完整block/leaf reach，不依metric成功|
+阶段|实际程序
+-|-
+radial_replay|原完整M全部576×steps重放、所有实际角/均值
+original_cuff_atlas|原R451-M atlas，使用完整当前radial及冻结construction
+shared_field|原R442-M shared builder，保亲生M场和完整两帽
+metric|原R451完整Loewner/live-C查询程序
+reach|原R451完整block/leaf reach，不依metric成功
 
 construction仍恰为cut_correction_width、cap_height、fixed_cap{markers:[完整列表]}；不得在M后按新场重新选择H/markers。
 
@@ -228,10 +228,10 @@ resources包含free_bytes_reserve、node_heap_mib、child_shutdown_reserve_secon
 
 首来源现在是两个明确的source/schema组合：
 
-|首记录|policy schema|source SHA|
-|---|---|---|
-|原R437|R437-current-ten450-explicit-closed-parameter-policy-v1|d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871|
-|actual202 R452|R452-actual202-ten450-explicit-closed-parameter-policy-v1|b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8|
+首记录|policy schema|source SHA
+-|-|-
+原R437|R437-current-ten450-explicit-closed-parameter-policy-v1|d7d01460f5a22f4fa2ca75ad36475688d65a465ba488d9caff65cb5ef13fb871
+actual202 R452|R452-actual202-ten450-explicit-closed-parameter-policy-v1|b49769f13f69bf30b82988b1ca57382c602d4b74bc3ae8a6c2b5d1e0ee3df7a8
 
 B schema分别为policy schema加-actual-material-transport-record-v1。其完整首材料定义schema分别加-complete112-material-angle-definition-v1；112系数原words/准确dyadic/频率/密度/正弦系数全同原合同。R452分支另外读取B中first_construction_freeze指向的A，核A/B完整相同首定义与clock/CP/target/words。不是把R452 JSON重标R437。
 

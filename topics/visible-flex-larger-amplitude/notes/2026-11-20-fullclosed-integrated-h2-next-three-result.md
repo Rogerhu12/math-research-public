@@ -6,12 +6,12 @@ This is the already-started three-direction continuation of the first successful
 
 The original metric equations, all free variables and A/E/D coordinates, exact-model endpoint projection, and 173 physical directions whitened in the same H2-type norm are retained. This batch uses three directions, 256 maximum inner iterations each, atol=btol=1e-6, and initial mu=.005. The unchanged rule halves damping after a full step whose actual-to-predicted decrease exceeds .75. All three directions reach the inner budget (LSMR stop 7), and all accept alpha=1 by the original metric and sampled positivity line search. This source version does not impose a sampled curvature cap.
 
-| State | mu | Complete Frobenius SSE | Max relative Gram | Max sampled absolute principal curvature |
-|---|---:|---:|---:|---:|
-| Real parent | — | 492.20269298748 | .22964195543170085 | 13.234204952480813 |
-| Direction 0 | .005 | 298.9173756463267 | .1836468070438757 | 15.01946666166532 |
-| Direction 1 | .0025 | 221.3902581604458 | .152251323486025 | 16.308541846993847 |
-| Direction 2 | .00125 | 194.07587774292625 | .149256286181628 | 17.481029835512427 |
+State|mu|Complete Frobenius SSE|Max relative Gram|Max sampled absolute principal curvature
+-|-:|-:|-:|-:
+Real parent|—|492.20269298748|.22964195543170085|13.234204952480813
+Direction 0|.005|298.9173756463267|.1836468070438757|15.01946666166532
+Direction 1|.0025|221.3902581604458|.152251323486025|16.308541846993847
+Direction 2|.00125|194.07587774292625|.149256286181628|17.481029835512427
 
 Maximum absolute nodal delta A is respectively .15971318029454123, .12881269905265078, and .05397554353113471. Literal projected endpoint errors are 4.118274189550408e-18, 2.07014852308951e-18, and 1.229891839413244e-18. The direction/line-search/curvature readout times are 83.7630372120002, 89.22842604799916, and 76.7329059069998 seconds.
 

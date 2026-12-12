@@ -28,18 +28,18 @@ M8 到 M32 时保留空间、采样均值与有限广义角谱也相应改变。
 
 物理 BVP 在5轮、4594节点、93.31秒后接受。始终保留 S,D,L,N 正性；此接受场的 y 也仍正。
 
-| 量 | 实际值 |
-|---|---:|
-| source-index collocation RMS | 9.988768630813888e-7 |
-| BC 最大值 | 1.9109063290057016e-18 |
-| sampled weighted mean 漂移 | 3.9233196905000614e-12 |
-| sampled min D | .9997424424777003 |
-| sampled min L | .9398888318104633 |
-| sampled min y | .9461587788762995 |
-| sampled max abs P | .013287471660835645 |
-| sampled max abs K | .05384122112370049 |
-| 浅端 K sampled mismatch | 3.376631638841168e-5 |
-| 实际 physical-r 完整 K 方程余项 max | 4.54350761163216 |
+量|实际值
+-|-:
+source-index collocation RMS|9.988768630813888e-7
+BC 最大值|1.9109063290057016e-18
+sampled weighted mean 漂移|3.9233196905000614e-12
+sampled min D|.9997424424777003
+sampled min L|.9398888318104633
+sampled min y|.9461587788762995
+sampled max abs P|.013287471660835645
+sampled max abs K|.05384122112370049
+浅端 K sampled mismatch|3.376631638841168e-5
+实际 physical-r 完整 K 方程余项 max|4.54350761163216
 
 最后两行完整保留：没有完成 prefix-tail jet 接合，也不能把 collocation 接受替代真实 Cartesian Gram。K 比较参考的均值规范限制已在 best4 note 说明。几何径向积分读出、N 加密与进一步 lambda 延拓另行处理。
 

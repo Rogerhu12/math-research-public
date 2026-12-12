@@ -10,14 +10,14 @@ run `45820592817/1` 的实际第 36 步：
 `complete-added-gamma-nine-KKT-strict-same-reference-first-20261126-03b`，
 source commit `29bd4c0b94a9f777e2e40248fe911cf8bb51d9b7`。
 
-| 角色 | 完整源码 SHA256 |
-|---|---|
-| launcher | `e0925d2628bf88760042dcdc3d998ec3a4ff51977d49a4568f6a543bf5fa4bb0` |
-| driver | `5134d34d4f4393fc57d86eed329bd107b631b693668d1d04d602af5f286dc3f5` |
-| gamma/KKT endpoint operator | `b712a24a0c0223356b4a53e6aa1fa78ba9cea66e4be39c7ee39931be99cb782a` |
-| 完整几何 | `0c4886237d642382a1ae329d36517d5752ba717f0fa1471993bb98769e828f17` |
-| 独立 new-input binder（本次未选其 new-reference 模式） | `ea94cff11a975b44a6f91d46d3d08423ce386225b6eb8154bfb3f834706c9e39` |
-| 完整 base operator | `7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf` |
+角色|完整源码 SHA256
+-|-
+launcher|`e0925d2628bf88760042dcdc3d998ec3a4ff51977d49a4568f6a543bf5fa4bb0`
+driver|`5134d34d4f4393fc57d86eed329bd107b631b693668d1d04d602af5f286dc3f5`
+gamma/KKT endpoint operator|`b712a24a0c0223356b4a53e6aa1fa78ba9cea66e4be39c7ee39931be99cb782a`
+完整几何|`0c4886237d642382a1ae329d36517d5752ba717f0fa1471993bb98769e828f17`
+独立 new-input binder（本次未选其 new-reference 模式）|`ea94cff11a975b44a6f91d46d3d08423ce386225b6eb8154bfb3f834706c9e39`
+完整 base operator|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`
 
 本次 input_mode=same-reference。固定 g 为 `6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb`，Q definition 为 `05dc5ed735db9860ae745eeb4caecde142111ff13f40b33bd8e29701039b968e`，实际 reference 初点仍为 `cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3`。H-only 的报告作为完整地点来源，不把其 efe120 初点当本次初值。
 
@@ -38,17 +38,17 @@ gamma 支撑三节点是 (1/16,1/8,3/16)。数值 control radius=2、multiplier 
 stop=`actual_initial_zero_closure_field_read_failed`；
 真实 failure_reason=`Continuation step exhausted before the original endpoint equation was reached`。
 
-| 实际量 | 返回值 |
-|---|---:|
-| 最小最后接受 continuation 参数 | .8610908091068268 |
-| 最大最后接受 continuation 参数 | .8611559867858887 |
-| rejected stages | 140 |
-| KKT angle evaluations | 42200 |
-| KKT matrix angle evaluations | 3712 |
-| nine-dimensional solve angle attempts | 3294 |
-| implicit_matrix_angle_rows 原计数 | 33408 |
-| 成功缓存 root 数 | 0 |
-| 初始曲率 / 半径永久地址 | 1851 / 1851 |
+实际量|返回值
+-|-:
+最小最后接受 continuation 参数|.8610908091068268
+最大最后接受 continuation 参数|.8611559867858887
+rejected stages|140
+KKT angle evaluations|42200
+KKT matrix angle evaluations|3712
+nine-dimensional solve angle attempts|3294
+implicit_matrix_angle_rows 原计数|33408
+成功缓存 root 数|0
+初始曲率 / 半径永久地址|1851 / 1851
 
 最后参数均未达到 1，final_original_KKT_reread=false。当前 endpoint / KKT / stationarity residual、controls、multipliers、最小 KKT 奇异值均 null。矩阵计数包含实际工作中的 KKT Jacobian 行，不能把字段名 implicit_matrix_angle_rows 改写为“成功完成了自由点的隐式 J/J*”。
 

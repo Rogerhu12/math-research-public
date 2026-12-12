@@ -20,10 +20,10 @@ $$D_{0241}\le4.164062712,\qquad
 
 两个输入如下；名称只是方便复算，数学对象由完整字节和下述准确解释确定。
 
-| 场 | 完整 bundle | SHA256 |
-|---|---|---|
-| 已有全域证书的基场 | curvature-qp-arbitrary-def1-six-step.npz | 607732377449f07611553ebc1ad1e7f2aa20e835d3f613a3018ae56957dd6941 |
-| 本次新场 | curvature-qp-physical-h2-next-six.npz | 0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023 |
+场|完整 bundle|SHA256
+-|-|-
+已有全域证书的基场|curvature-qp-arbitrary-def1-six-step.npz|607732377449f07611553ebc1ad1e7f2aa20e835d3f613a3018ae56957dd6941
+本次新场|curvature-qp-physical-h2-next-six.npz|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023
 
 两者均有 J=923 个径向节点、M=160 个偶角模。原 mesh、a_stages、radius、width 和 fixed_core_first3 相同；并非把两个不同标量模型强行配对。准确节点由同一原报告给出
 
@@ -187,14 +187,14 @@ L_\rho=\sum_j|(1-\nu_j^2)\Delta c_j|,$$
 
 输出中的关键向外界如下。
 
-| 项 | 向外返回 |
-|---|---:|
-| 完整核心 phase 差 $L_\delta$ 上界 | 0.00005991594384564333 |
-| 核心 rho 差 $L_\rho$ 上界 | 0.0010871347347972571 |
-| 帽位置差上界 | 0.02858794886657634 |
-| 带面全部胞的位置差上界 | 0.02862185524069972 |
-| 完整像 Hausdorff 差上界 | 0.02862185524069972 |
-| 见证位移 $\eta$ 上界 | 0.0000006045805365741819 |
+项|向外返回
+-|-:
+完整核心 phase 差 $L_\delta$ 上界|0.00005991594384564333
+核心 rho 差 $L_\rho$ 上界|0.0010871347347972571
+帽位置差上界|0.02858794886657634
+带面全部胞的位置差上界|0.02862185524069972
+完整像 Hausdorff 差上界|0.02862185524069972
+见证位移 $\eta$ 上界|0.0000006045805365741819
 
 准确高度差与准确见证位移分别为
 
@@ -254,12 +254,12 @@ f3b5acf135589c2ad6f10c80bebf7dfdf919350d4b06e9dbb764ba2a2ca0ade0。
 
 Bernstein 凸性、有限角系数 l1、完整单位圆 Lipschitz 界和(17)–(21)已付所有连续区间间隙；本次不存在另外隐藏的角或径向余项。
 
-| 依赖/新输出 | SHA256 |
-|---|---|
-| 同一准确节点报告 fullclosed-hold-warm.json | fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692 |
-| R656 几何源 fullclosed_geometry_interval.py | 2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377 |
-| 原向外核 parallel_20261117_arclength_interval_positive.py | f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d |
-| 本次完整922胞报告 C0-0241-from-6077-full.json | 76bd3e4d41589e006db1a915dbc5084cb8dc415b79786030273a4627b5aba246 |
+依赖/新输出|SHA256
+-|-
+同一准确节点报告 fullclosed-hold-warm.json|fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692
+R656 几何源 fullclosed_geometry_interval.py|2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377
+原向外核 parallel_20261117_arclength_interval_positive.py|f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d
+本次完整922胞报告 C0-0241-from-6077-full.json|76bd3e4d41589e006db1a915dbc5084cb8dc415b79786030273a4627b5aba246
 
 完整逐胞 raw 只留 scratch；可公开复核的完整算法、准确参数、候选身份、结果和命令均在这里。没有重跑 R658 的全位置半径界或 R659 的全见证距离界。6077 的重建沿 R658/R659，0241 的实际求解重建沿本日 physical-H² 粗 QP 记录。
 

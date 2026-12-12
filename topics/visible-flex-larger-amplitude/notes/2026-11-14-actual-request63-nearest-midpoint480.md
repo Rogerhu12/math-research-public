@@ -65,12 +65,12 @@ it does not turn that warm into a solved nonlinear field.
 The old actual62 pair remains present under parent62 and is preserved
 at original bytes. The restart pair from this run is:
 
-|File|Original bytes|SHA256|
-|---|---:|---|
-|New eighteen-condensed-warm/warm-001.json.gz|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a|
-|New eighteen-condensed-warm/driver-status.json|1810333|8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46|
-|Original parent62/warm-001.json.gz|4792420|dffaa532026e07357d5115089d968c1be4472c44d9a5f5da25ebcb3e2291ac73|
-|Original parent62/driver-status.json|1466059|4f8239522cef511aca6721ddc9c4541cc9d4e65db3e7260d277b090ad226c054|
+File|Original bytes|SHA256
+-|-:|-
+New eighteen-condensed-warm/warm-001.json.gz|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a
+New eighteen-condensed-warm/driver-status.json|1810333|8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46
+Original parent62/warm-001.json.gz|4792420|dffaa532026e07357d5115089d968c1be4472c44d9a5f5da25ebcb3e2291ac73
+Original parent62/driver-status.json|1466059|4f8239522cef511aca6721ddc9c4541cc9d4e65db3e7260d277b090ad226c054
 
 The new original status is larger than the public JSON threshold and
 its public gzip alias has231286 bytes. A future consumer must restore
@@ -91,10 +91,10 @@ trial records.
 
 Additional original report identities in that receipt are:
 
-|Original report|Bytes|SHA256|
-|---|---:|---|
-|model-000.json|739340|68549fb677c2a255895a3dcef701c4f2e6b25586874e697f63527bb3c65646e0|
-|physical-response/response-check.json|1060728|db0bceb142cccac9c68d550917eaf26c93d3a5e98ed8bee76372d64715b762cc|
+Original report|Bytes|SHA256
+-|-:|-
+model-000.json|739340|68549fb677c2a255895a3dcef701c4f2e6b25586874e697f63527bb3c65646e0
+physical-response/response-check.json|1060728|db0bceb142cccac9c68d550917eaf26c93d3a5e98ed8bee76372d64715b762cc
 
 The primary receipt is a byte/report binding check. It does not claim
 that the entire B/condensed/raw array audit has already completed.
@@ -126,12 +126,12 @@ RMS and fresh FD checks were unchanged.
 
 The actual frozen source identities remain:
 
-|Source|SHA256|
-|---|---|
-|geometry_20261114_eighteen_query_domain_operator.py|ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051|
-|geometry_20261114_eighteen_query_condensed_warm.py|b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335|
-|geometry_20261114_eighteen_query_condensed_response.py|5885daeced8a8961f7f12d259ed5479683e7fd8dc2cccb8a2873ac9424918c9e|
-|geometry_20261114_eighteen_query_collocation_observer_warm.py|6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca|
+Source|SHA256
+-|-
+geometry_20261114_eighteen_query_domain_operator.py|ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051
+geometry_20261114_eighteen_query_condensed_warm.py|b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335
+geometry_20261114_eighteen_query_condensed_response.py|5885daeced8a8961f7f12d259ed5479683e7fd8dc2cccb8a2873ac9424918c9e
+geometry_20261114_eighteen_query_collocation_observer_warm.py|6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca
 
 ## 5. The computed quadratic direction
 
@@ -141,20 +141,20 @@ R270-condensed complete-H candidate with objective43.54719205984342.
 
 Saved original full-model values for the selected direction are:
 
-|Quantity|Saved value|
-|---|---:|
-|Actual directional derivative|-0.48526811564111894|
-|Damped model decrease|0.24705152070483538|
-|Weighted J-direction square|0.17822912069780125|
-|Damping penalty|0.29820406917476583|
-|Scaled direction L2|0.002022520901748054|
-|Maximum coefficient direction magnitude|0.00015778990238230725|
-|Final complete linear slack minimum|5.551115123125783e-17|
-|Final complete negative slack count|0|
-|Final original stationarity L2|1.3101150794789128e-5|
-|Final complementarity sum|2.893841978133817e-13|
-|R267 cross-point gap, raw floating point|2.913225216616411e-13|
-|Factor/condensation/QP/recovery helper seconds|242.84952017199998|
+Quantity|Saved value
+-|-:
+Actual directional derivative|-0.48526811564111894
+Damped model decrease|0.24705152070483538
+Weighted J-direction square|0.17822912069780125
+Damping penalty|0.29820406917476583
+Scaled direction L2|0.002022520901748054
+Maximum coefficient direction magnitude|0.00015778990238230725
+Final complete linear slack minimum|5.551115123125783e-17
+Final complete negative slack count|0
+Final original stationarity L2|1.3101150794789128e-5
+Final complementarity sum|2.893841978133817e-13
+R267 cross-point gap, raw floating point|2.913225216616411e-13
+Factor/condensation/QP/recovery helper seconds|242.84952017199998
 
 The local QP reached the512 working-row budget. Its final saved
 unrepaired slack minimum was -1.1518563880486e-13 with296 negative
@@ -188,16 +188,16 @@ All eight trials had zero original node-domain failures and retained the
 original uniform-phi density guard with minimum0.16604058243274977.
 The failures below are the saved original midpoint readouts.
 
-|Alpha|Original bad midpoints|Failed modeled query grids|Outcome|
-|---:|---|---|---|
-|1|475,481,482,485,486|All thirteen left RMS grids; mid475,481,482|Rejected before finite merit/RMS acceptance|
-|1/2|480,481|left467,left481,mid481|Rejected before finite merit/RMS acceptance|
-|1/4|485|None of the eighteen|Rejected at original midpoint RHS|
-|1/8|480|None of the eighteen|Rejected at original midpoint RHS|
-|1/16|480|None of the eighteen|Rejected at original midpoint RHS|
-|1/32|480,484|None of the eighteen|Rejected at original midpoint RHS|
-|1/64|480|None of the eighteen|Nearest rejected trial|
-|1/128|None|None of the eighteen|Accepted after all original checks|
+Alpha|Original bad midpoints|Failed modeled query grids|Outcome
+-:|-|-|-
+1|475,481,482,485,486|All thirteen left RMS grids; mid475,481,482|Rejected before finite merit/RMS acceptance
+1/2|480,481|left467,left481,mid481|Rejected before finite merit/RMS acceptance
+1/4|485|None of the eighteen|Rejected at original midpoint RHS
+1/8|480|None of the eighteen|Rejected at original midpoint RHS
+1/16|480|None of the eighteen|Rejected at original midpoint RHS
+1/32|480,484|None of the eighteen|Rejected at original midpoint RHS
+1/64|480|None of the eighteen|Nearest rejected trial
+1/128|None|None of the eighteen|Accepted after all original checks
 
 A nonfinite original midpoint RHS prevents claiming a finite actual
 merit for the rejected trials. Their positive predicted model reductions
@@ -219,18 +219,18 @@ the left RMS station in interval480.
 
 For the accepted alpha1/128:
 
-|Quantity|Saved value|
-|---|---:|
-|Predicted unregularized merit decrease|0.0037857180323311963|
-|Actual fixed-weight merit|43.79041968996707|
-|Actual merit decrease|0.0038238905811880386|
-|Actual/predicted ratio|1.010083304813205|
-|Complete boundary maximum|3.2903722327075875e-8|
-|Physical collocation maximum|0.0071092556155250685|
-|Left residual maximum|0|
-|Constant-state collocation maximum|0|
-|Selected linear beta minimum|0.0015595910673733972|
-|Selected reserve-slack minimum|0.0007767375119859666|
+Quantity|Saved value
+-|-:
+Predicted unregularized merit decrease|0.0037857180323311963
+Actual fixed-weight merit|43.79041968996707
+Actual merit decrease|0.0038238905811880386
+Actual/predicted ratio|1.010083304813205
+Complete boundary maximum|3.2903722327075875e-8
+Physical collocation maximum|0.0071092556155250685
+Left residual maximum|0
+Constant-state collocation maximum|0
+Selected linear beta minimum|0.0015595910673733972
+Selected reserve-slack minimum|0.0007767375119859666
 
 The accepted trial had zero original midpoint failures and zero invalid
 points in each complete698-point RMS scan, at fractions

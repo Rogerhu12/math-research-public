@@ -26,29 +26,29 @@ R616最终bridge为 `root_20261116_R583_literal_source_bridge_and_complete_ances
 
 路径以仓库根为准。完整证明与接口即本文，另以其真实身份刊入results；源计划中的十展开全文不重复刊Git。
 
-|角色|仓库路径|UTF-8 bytes|SHA-256|
-|---|---|---:|---|
-|generator|`topics/visible-flex-larger-amplitude/computations/root_20261116_live128_literal_loop_source_views.py`|41033|`ad4b534ad213a70b0d9fbeead4f3d00586c347fbc144a5f19b892690679ccc13`|
-|plan|`topics/visible-flex-larger-amplitude/notes/r617-live128-literal-loop-source-complete-plan.json`|59477|`879fe15ce8cbb6eb5a20fd3bf1b2d1116a7e9733639efe617b6a7ddb91635f44`|
-|outer|`topics/visible-flex-larger-amplitude/computations/public-live128-literal-loop-source-composition-request.json`|25972|`89fa91a4536487651d5eb5dc2cae5a6c84d3e4488ccea3f03f06f982d2a5ace4`|
-|workflow|`.github/workflows/visible-larger-live128-literal-loop-source-full112.yml`|25823|`c825441aadcfebbfcf1c7edbf333d859205cf2d585a521cd046178060da7edb8`|
+角色|仓库路径|UTF-8 bytes|SHA-256
+-|-|-:|-
+generator|`topics/visible-flex-larger-amplitude/computations/root_20261116_live128_literal_loop_source_views.py`|41033|`ad4b534ad213a70b0d9fbeead4f3d00586c347fbc144a5f19b892690679ccc13`
+plan|`topics/visible-flex-larger-amplitude/notes/r617-live128-literal-loop-source-complete-plan.json`|59477|`879fe15ce8cbb6eb5a20fd3bf1b2d1116a7e9733639efe617b6a7ddb91635f44`
+outer|`topics/visible-flex-larger-amplitude/computations/public-live128-literal-loop-source-composition-request.json`|25972|`89fa91a4536487651d5eb5dc2cae5a6c84d3e4488ccea3f03f06f982d2a5ace4`
+workflow|`.github/workflows/visible-larger-live128-literal-loop-source-full112.yml`|25823|`c825441aadcfebbfcf1c7edbf333d859205cf2d585a521cd046178060da7edb8`
 
 新source preparation schema严格为 `R616-literal-repaired-R583-original248-complete-source-preparation-v1`，以便实际R616 bridge的明确当前scope识别。当前outer/runner/caller/reader用R617与254独立标识，不用原252标签冒称新执行。
 
 ### 2.2 十个真实caller view
 
-|角色|实际新basename|全文bytes|全文SHA-256|literal数|
-|---|---|---:|---|---:|
-|owner|`geometry_20261116_live128_literal_loop_source_same_call_owner.py`|27073|`93f43a7c3e25d44a8a463fd116735479d8799a8b23a6b5970d1cc3b1ac8bb26b`|6|
-|system|`exact_20261116_live128_literal_loop_source_current576_system.py`|29061|`49278f82ec2d06f3ce3696a9a69238c26cbd9f5d8f0c5c2bfc6f8c5a831edb9a`|2|
-|qr|`exact_20261116_live128_literal_loop_source_current576_chain_qr.py`|21850|`45540bc6a8f1550bb81cbec15eb71c64ff55e61c10ee2e618a750f216a710cde`|2|
-|pipeline|`geometry_20261116_live128_literal_loop_source_call_pipeline.py`|43253|`e4de5f7cccac4fa3e724e9e39188bcfd38472ae154b24f32cfb95ca58bbc4735`|10|
-|call|`geometry_20261116_live128_literal_loop_source_current_call.mjs`|45430|`c079c1cc86ee59648da6eb578cf405fd0cd3b90092f8f53a4820af2e374e897c`|6|
-|worker|`geometry_20261116_live128_literal_loop_source_worker.mjs`|8319|`9834981db300884e244822fd28cf02a933592e66a8cbb5db707931c04e0ad624`|2|
-|client|`geometry_20261116_live128_literal_loop_source_tail_client.py`|41861|`db84ef43b23ebe5459235812383718da2fe04e4ccad2e99bd44740c0d6766a2d`|9|
-|fulldn|`geometry_20261116_live128_literal_loop_source_original_full_dn.py`|48140|`1ba3bd7254eecb2c8987505b83613b904b1bf74951af0526b2d684cba61c0671`|7|
-|runner|`geometry_20261116_live128_literal_loop_source_owned_run.py`|39322|`720b69656e21b9ab23fcb1e356ab927b7a99ef1762d9979388965abfd7fbce2f`|19|
-|reader|`root_20261116_live128_literal_loop_source_necessary.py`|67204|`ec1979013582af106be8f4f2bc2964b87ba9757a4d8046110fd2dda4a622cd0b`|30|
+角色|实际新basename|全文bytes|全文SHA-256|literal数
+-|-|-:|-|-:
+owner|`geometry_20261116_live128_literal_loop_source_same_call_owner.py`|27073|`93f43a7c3e25d44a8a463fd116735479d8799a8b23a6b5970d1cc3b1ac8bb26b`|6
+system|`exact_20261116_live128_literal_loop_source_current576_system.py`|29061|`49278f82ec2d06f3ce3696a9a69238c26cbd9f5d8f0c5c2bfc6f8c5a831edb9a`|2
+qr|`exact_20261116_live128_literal_loop_source_current576_chain_qr.py`|21850|`45540bc6a8f1550bb81cbec15eb71c64ff55e61c10ee2e618a750f216a710cde`|2
+pipeline|`geometry_20261116_live128_literal_loop_source_call_pipeline.py`|43253|`e4de5f7cccac4fa3e724e9e39188bcfd38472ae154b24f32cfb95ca58bbc4735`|10
+call|`geometry_20261116_live128_literal_loop_source_current_call.mjs`|45430|`c079c1cc86ee59648da6eb578cf405fd0cd3b90092f8f53a4820af2e374e897c`|6
+worker|`geometry_20261116_live128_literal_loop_source_worker.mjs`|8319|`9834981db300884e244822fd28cf02a933592e66a8cbb5db707931c04e0ad624`|2
+client|`geometry_20261116_live128_literal_loop_source_tail_client.py`|41861|`db84ef43b23ebe5459235812383718da2fe04e4ccad2e99bd44740c0d6766a2d`|9
+fulldn|`geometry_20261116_live128_literal_loop_source_original_full_dn.py`|48140|`1ba3bd7254eecb2c8987505b83613b904b1bf74951af0526b2d684cba61c0671`|7
+runner|`geometry_20261116_live128_literal_loop_source_owned_run.py`|39322|`720b69656e21b9ab23fcb1e356ab927b7a99ef1762d9979388965abfd7fbce2f`|19
+reader|`root_20261116_live128_literal_loop_source_necessary.py`|67204|`ec1979013582af106be8f4f2bc2964b87ba9757a4d8046110fd2dda4a622cd0b`|30
 
 这十个view仍分别以真实原248所含 R573 owner/system/QR/pipeline/call/worker/client/fullDN，以及R593 extended-budget runner/reader完整源码为baseline。每一个before、after、count、baseline全文身份和生成全文身份都在当前source plan中明列。R605只提供已完整的作者文字变换结构；运行时没有import其generator、调用252 prepare或读取252科学目录。
 
@@ -66,17 +66,17 @@ $$
 
 ### 2.3 原header、两个CPP与六个计划一字保留
 
-|原完整对象|bytes|SHA-256|
-|---|---:|---|
-|`root_20261116_loop_rounding_observation.hpp`|4657|`0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c`|
-|`root_20261116_loop_rounding_observation_primal128.cpp`|28149|`dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76`|
-|`root_20261116_loop_rounding_observation_trace128.cpp`|36388|`37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0`|
-|`notes/R583-loop-rounding-observation-complete-source-plan.json`|24218|`9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1`|
-|`notes/R572-exact-root-synthesis-products-complete-source-plan.json`|14796|`25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64`|
-|`notes/R564-exact-lifted-factor-product-complete-source-plan.json`|13514|`cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a`|
-|`notes/R561-normal-dyadic-average-complete-source-plan.json`|13708|`5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7`|
-|`notes/R550-accepted-root-evaluation-complete-source-plan.json`|12303|`14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457`|
-|`notes/R535-native-root-finite-words-complete-source-plan.json`|10232|`f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b`|
+原完整对象|bytes|SHA-256
+-|-:|-
+`root_20261116_loop_rounding_observation.hpp`|4657|`0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c`
+`root_20261116_loop_rounding_observation_primal128.cpp`|28149|`dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76`
+`root_20261116_loop_rounding_observation_trace128.cpp`|36388|`37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0`
+`notes/R583-loop-rounding-observation-complete-source-plan.json`|24218|`9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1`
+`notes/R572-exact-root-synthesis-products-complete-source-plan.json`|14796|`25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64`
+`notes/R564-exact-lifted-factor-product-complete-source-plan.json`|13514|`cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a`
+`notes/R561-normal-dyadic-average-complete-source-plan.json`|13708|`5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7`
+`notes/R550-accepted-root-evaluation-complete-source-plan.json`|12303|`14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457`
+`notes/R535-native-root-finite-words-complete-source-plan.json`|10232|`f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b`
 
 R600 helper `root_20261116_complete_six_layer_R583_source_relations.py` 为17,338 B / `2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f`。它和原R588关系只作用明确metadata范围，不重新计算科学。新adapter仍核原R583计划 `9e1ac431...`；没有把修后的源身份反写到原计划来冒其旧字节。R583计划规定的数学输出、header与编译器文字全部保持。
 
@@ -105,12 +105,12 @@ owner view在实际完整source receipt中核当前R616 schema/request254/run、
 
 原R583改动的四个位置是：
 
-|函数 / 原内循环|一次实际mode observation的局部变量|消费路径|
-|---|---|---|
-|root_evaluate，j=0…M−1|r583_synthesis_rounding|fixed_fallback_P、fixed_fallback_Pt、L、evaluation_u_words、evaluation_u_fallback|
-|root_evaluate，i=0…J−1|r583_residual_rounding|root_residual|
-|root_matrix，k=0…2M|r583_gram_rounding|root_gram|
-|rhs，j=0…M−1|r583_flux_rounding|primal_flux|
+函数 / 原内循环|一次实际mode observation的局部变量|消费路径
+-|-|-
+root_evaluate，j=0…M−1|r583_synthesis_rounding|fixed_fallback_P、fixed_fallback_Pt、L、evaluation_u_words、evaluation_u_fallback
+root_evaluate，i=0…J−1|r583_residual_rounding|root_residual
+root_matrix，k=0…2M|r583_gram_rounding|root_gram
+rhs，j=0…M−1|r583_flux_rounding|primal_flux
 
 “四处”指源码位置及其每次真实循环进入，不是整个root一共只读mode四次。原外层角行/函数调用依旧。每次原left/factor词、layout/finite/normal/53-bit factor/result-range/signed-zero资格仍逐乘积检查；只把FE_TONEAREST判断所用的实际观察放在同一完整内循环入口。
 
@@ -164,23 +164,23 @@ workflow仍逐当前完整471 map读取全文/hash，对每个Python调用原 `c
 
 ### 5.1 原数值对象一项不缩
 
-|原责任|当前保持值|
-|---|---|
-|field / tail modes；spacing|112 / 112；2|
-|原tail depth / radial nodes|576 / 577|
-|每节点shooting state；完整本地state|224；226含两mean|
-|全stage方向；完整物理J|224；338×112原混合导数|
-|338行实际顺序|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112|
-|owner max iterations / trials / solve tol|32 / 10 / 2e−9|
-|FD组与方向|direct_boundary、separated_boundary；各10|
-|FD step layers / Richardson layers / relative threshold|3 / 2 / 5e−5|
-|prefix inner trials / RMS / boundary tol|17 / 1e−6 / 1e−11|
-|outer iterations / max_nodes|8 / 1200|
-|material / physical angles|4096 / 4096|
-|extension_step / taper_fraction / native_eta|0.005 / 0.4 / 原字符串`"1"`|
-|node_heap / jac_workers / native_exact_workers|6144 / 2 / 2|
-|native_max_factor_bytes|2147483648|
-|最终接受|原所有physical RMS/domain/FD收缩/fullDN条件，同当前H的fresh audit|
+原责任|当前保持值
+-|-
+field / tail modes；spacing|112 / 112；2
+原tail depth / radial nodes|576 / 577
+每节点shooting state；完整本地state|224；226含两mean
+全stage方向；完整物理J|224；338×112原混合导数
+338行实际顺序|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112
+owner max iterations / trials / solve tol|32 / 10 / 2e−9
+FD组与方向|direct_boundary、separated_boundary；各10
+FD step layers / Richardson layers / relative threshold|3 / 2 / 5e−5
+prefix inner trials / RMS / boundary tol|17 / 1e−6 / 1e−11
+outer iterations / max_nodes|8 / 1200
+material / physical angles|4096 / 4096
+extension_step / taper_fraction / native_eta|0.005 / 0.4 / 原字符串`"1"`
+node_heap / jac_workers / native_exact_workers|6144 / 2 / 2
+native_max_factor_bytes|2147483648
+最终接受|原所有physical RMS/domain/FD收缩/fullDN条件，同当前H的fresh audit
 
 原338行混合导数合同保留，不能加入“全部解析J”作为前门。原原始模型、当前态、投影诊断、root容差与各原gate各自负责；source repair不更改阈值，也不把任何声明false读作已测数值失败。原noJ请求的完整物理readout可能仍形成原内部全分量，不能因标志省去其原责任。
 
@@ -190,14 +190,14 @@ workflow仍逐当前完整471 map读取全文/hash，对每个Python调用原 `c
 
 下列所有Git输入固定在 `8bd267107cc8710d371f3b62c02986655ac965b0`。bytes/SHA是原stored件；真实解码和producer源绑定在公开Actions原prepare完成，不在本地重读这些大件。
 
-|角色|原topic相对路径|stored bytes|stored SHA-256|Git blob|
-|---|---|---:|---|---|
-|accepted|`notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz`|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|`6a9dfda743c464af6ae1190208e7157fa66df30f`|
-|warm|`notes/public-actions-43646179305-1-condensedqp/eighteen-condensed-warm/warm-001.json.gz`|4799943|`6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a`|`1b8fdc0305244cb6063b49e538665c0178fc330a`|
-|warm_status|`notes/public-actions-43646179305-1-condensedqp/eighteen-condensed-warm/driver-status.json.gz`|231286|`6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005`|`a146da49f3e972a891010cab5928ffead72fa14e`|
-|tail_config|`notes/public-actions-43588155190-1-prepare112/T112-config.json`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|`543d8364593985305438dda6a0c89b4b1a9c7ec5`|
-|frozen_ledger_ready|`notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|`4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`|
-|frozen_stored_ready|`notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|`b6c44fe237750f13c8b10366f15525b481a74e09`|
+角色|原topic相对路径|stored bytes|stored SHA-256|Git blob
+-|-|-:|-|-
+accepted|`notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz`|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|`6a9dfda743c464af6ae1190208e7157fa66df30f`
+warm|`notes/public-actions-43646179305-1-condensedqp/eighteen-condensed-warm/warm-001.json.gz`|4799943|`6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a`|`1b8fdc0305244cb6063b49e538665c0178fc330a`
+warm_status|`notes/public-actions-43646179305-1-condensedqp/eighteen-condensed-warm/driver-status.json.gz`|231286|`6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005`|`a146da49f3e972a891010cab5928ffead72fa14e`
+tail_config|`notes/public-actions-43588155190-1-prepare112/T112-config.json`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|`543d8364593985305438dda6a0c89b4b1a9c7ec5`
+frozen_ledger_ready|`notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|`4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`
+frozen_stored_ready|`notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|`b6c44fe237750f13c8b10366f15525b481a74e09`
 
 actual63原producer为 `db6d728f30ee2d0c9ea62c96c622d8d85d2354b2`，decoded status完整为1,810,333 B / `8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46`。其完整producer source ledger保。port从实际 `/complete_scalar_profile/complete_original_port` 读取完整对象，本job另写 `actual63-original-port-object.json`，新transport identity不冒旧port文件SHA。actual63仅prefix初猜，不继承已接受的current native/fullDN。
 
@@ -207,19 +207,19 @@ actual91 artifact仍为run43672150224 / id14145200674，名 `visible-mainline-mo
 
 ### 5.3 所有caps在同一实际原钟内
 
-|资源|当前合同|
-|---|---|
-|总科学钟|19,200 s；每个新H不重置|
-|最终读回/cleanup原reserve|120 s|
-|owner cap / replay reserve|12,000 / 1,200 s，后者在owner allowance之内|
-|owner threads|4|
-|stage / boundary / endpoint / audit caps|8,000 / 600 / 600 / 1,800 s|
-|factor cap|19,200 s，仍按真正remaining clip|
-|job / science step|350 / 320 min|
-|source prepare / 原输入恢复|10 / 30 min|
-|source necessary / science necessary / cleanup / report|5 / 20 / 5 / 5 min|
-|start free gate / free resource stop|68,719,476,736 / 21,474,836,480 B|
-|最大uncached protocol calls|原18|
+资源|当前合同
+-|-
+总科学钟|19,200 s；每个新H不重置
+最终读回/cleanup原reserve|120 s
+owner cap / replay reserve|12,000 / 1,200 s，后者在owner allowance之内
+owner threads|4
+stage / boundary / endpoint / audit caps|8,000 / 600 / 600 / 1,800 s
+factor cap|19,200 s，仍按真正remaining clip
+job / science step|350 / 320 min
+source prepare / 原输入恢复|10 / 30 min
+source necessary / science necessary / cleanup / report|5 / 20 / 5 / 5 min
+start free gate / free resource stop|68,719,476,736 / 21,474,836,480 B
+最大uncached protocol calls|原18
 
 12,000 s已经是248的正式参数，本次未改它。stage cap不是更早owner的最小保证，replay reserve不可加到总钟之外；所有上限不相加成可用预算，也不保证所有可能call都能fit。source-only准备与输入恢复在原科学钟之前，却仍消耗整个Actions job时间，不能称免费。
 
@@ -262,16 +262,16 @@ R616 `complete_source_relation` 只处理合同列明的当前 R616 必要正文
 
 科学 reader 的关系位置不同：原 `RootWordMetadata` 有八个明确 catalogue：
 
-|catalogue|原实际上下文|
-|---|---|
-|root_statistics|同 call 的原完整 RootStats|
-|root_finite_word_cache|该 RootStats 实际已有的同名成员|
-|owner_compilation|同 owner 原 compilation 完整对象|
-|root_cache_compile_binding|compilation 的真实 source-binding 成员|
-|root_finite_word_cache_source_preparation|owner procedure 原实际 preparation 字段|
-|root_finite_word_cache_source_binding|owner procedure 原实际 binding 字段|
-|root_finite_word_cache_compiler_installation|原实际 installation 返回|
-|physical_source_input_binding|同 call 实际物理 source-input manifest|
+catalogue|原实际上下文
+-|-
+root_statistics|同 call 的原完整 RootStats
+root_finite_word_cache|该 RootStats 实际已有的同名成员
+owner_compilation|同 owner 原 compilation 完整对象
+root_cache_compile_binding|compilation 的真实 source-binding 成员
+root_finite_word_cache_source_preparation|owner procedure 原实际 preparation 字段
+root_finite_word_cache_source_binding|owner procedure 原实际 binding 字段
+root_finite_word_cache_compiler_installation|原实际 installation 返回
+physical_source_input_binding|同 call 实际物理 source-input manifest
 
 原同值共享先比较完整对象、值和类型；不存在的字段不进入共享，present null/scalar/list仍字面保留。原数组序与actual index保留。R600只在这些明确 catalogue的完整行内处理其登记的 source关系；不是遍历所有科学树并删“重复”字段。逆顺序是：还原外层完整列/行表，应用 `R600.restore_relation` 还原每个catalogue原行，再按原R573 reference keys回到其原上下文。原 reader 明确不声称普通dictionary序列化顺序等于原文件字节序；实际原文件身份仍另保。
 
@@ -294,14 +294,14 @@ quiet后保原完整选择范围：
 
 `fullDN_accepted` 仍只消费原status里的实际 `full_BVP_accepted is True`；transport0、sourcecomplete、componentcomplete、ownerstatistics或candidate初点都不能升格成该字段。原338×112 mixed响应不是“全解析J”前门；原完整FD/fullDN门按原合同保留。
 
-|实际分支|返回和范围|
-|---|---|
-|原完整必要范围读成|真实body；科学接受字段独立|
-|普通源/metadata读取错误|真实原error/partial，原2，不造通过|
-|未证owned quiet|原明确quiet失败/3及未读范围|
-|任一整body超过90,000 B|原70与实际完整本地body身份；外传fallback.false|
-|原完整scope尚未返回|不以descriptor还原内部数值，不从另一个run补齐|
-|source与science完整且真正quiet|才有原cleanup资格；仍按原runner再核真实绑定|
+实际分支|返回和范围
+-|-
+原完整必要范围读成|真实body；科学接受字段独立
+普通源/metadata读取错误|真实原error/partial，原2，不造通过
+未证owned quiet|原明确quiet失败/3及未读范围
+任一整body超过90,000 B|原70与实际完整本地body身份；外传fallback.false
+原完整scope尚未返回|不以descriptor还原内部数值，不从另一个run补齐
+source与science完整且真正quiet|才有原cleanup资格；仍按原runner再核真实绑定
 
 当前 source 与 science **各一份**完整 body，上限各90,000 B。未把一个超限正文拆成数份scope、没抬原限、没传任意编码后的科学对象。source超限留 `request254-source-preparation/necessary-source-overflow.json`，science超限留 `visible-live128-literal-loop-source254/necessary-summary-overflow.json`；这只是本job临时原件，原始Actions输出不另存Git或artifact。超限文件的存在/SHA不是它的内容已返回。
 
@@ -321,14 +321,14 @@ python -u "$VISIBLE_COMPUTATIONS/root_20261116_live128_literal_loop_source_views
 
 本步真实生成的元数据是：
 
-|路径，相对RUNNER_TEMP|含义|
-|---|---|
-|request254-source-preparation/source-views.json|当前prepare的完整实际阶段、child、source、生成与错误记录|
-|request254-source-preparation/complete-source-map.json|原454加本次17项的实际471表|
-|request254-source-preparation/current-request254.json|由实际248当前请求作父元数据、明确新source/namespace的真正执行请求|
-|request254-source-preparation/R583/source-binding.json|R616六参数bridge真正写出的原R583完整绑定|
-|request254-source-preparation/R583/bridge-receipt.json|同次实际bridge receipt|
-|request248-source-preparation|原R593 source-only祖先的真实本job工作范围，不冒旧run|
+路径，相对RUNNER_TEMP|含义
+-|-
+request254-source-preparation/source-views.json|当前prepare的完整实际阶段、child、source、生成与错误记录
+request254-source-preparation/complete-source-map.json|原454加本次17项的实际471表
+request254-source-preparation/current-request254.json|由实际248当前请求作父元数据、明确新source/namespace的真正执行请求
+request254-source-preparation/R583/source-binding.json|R616六参数bridge真正写出的原R583完整绑定
+request254-source-preparation/R583/bridge-receipt.json|同次实际bridge receipt
+request248-source-preparation|原R593 source-only祖先的真实本job工作范围，不冒旧run
 
 新caller/两CPP按实际plan在同一 `computations` 生成并核完整身份；已存在项只能按同字规则消费，不能覆盖不同源而继续称旧SHA。原公开sources/requests不原地改写。
 
@@ -375,10 +375,10 @@ python -u "$VISIBLE_COMPUTATIONS/root_20261116_live128_literal_loop_source_neces
   --out "$RUNNER_TEMP/visible-live128-literal-loop-source254-necessary.json"
 ~~~
 
-|范围|当前schema|单body路径与frame|
-|---|---|---|
-|source|R616-literal-repaired-R583-original248-complete-source-preparation-v1-necessary-v1|`request254-source-preparation-necessary.json`；`BEGIN_REQUEST254_LITERAL_LOOP_SOURCE_SOURCE_NECESSARY` 至同名END|
-|science|R617-live128-literal-loop-source-original-full112-necessary-v1|`visible-live128-literal-loop-source254-necessary.json`；`BEGIN_REQUEST254_LITERAL_LOOP_SOURCE_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY` 至同名END|
+范围|当前schema|单body路径与frame
+-|-|-
+source|R616-literal-repaired-R583-original248-complete-source-preparation-v1-necessary-v1|`request254-source-preparation-necessary.json`；`BEGIN_REQUEST254_LITERAL_LOOP_SOURCE_SOURCE_NECESSARY` 至同名END
+science|R617-live128-literal-loop-source-original-full112-necessary-v1|`visible-live128-literal-loop-source254-necessary.json`；`BEGIN_REQUEST254_LITERAL_LOOP_SOURCE_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY` 至同名END
 
 第一帧中 `SOURCE_SOURCE` 是实际字面，不能自行简写后错配。两步骤均 `if: always()`，分别保原执行退出码/是否真有正文/bytes/SHA以及metadata读取失败；source70不会通过shell短路吞掉另一个原科学必要scope。若prepare早期失败而真正当前request/reader未形成，workflow明确报告absence与cleanup=false，不填造科学摘要。report job重新核同一body的schema/request/run/source/bytes/SHA与90,000限，只打印这两份已经形成的body或实际缺失；不在report另跑科学。
 

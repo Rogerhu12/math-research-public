@@ -12,20 +12,20 @@ no nonlinear native tail at the new height or complete BVP was solved.
 
 ## 1. Actual run and preserved input
 
-|Identity|Actual value|
-|---|---|
-|Public run|`43614132961`|
-|Job|`132505423542`, `Mainline fullhprojection`|
-|Source commit|`8ed43e0b1119f009642eb983141ad3e86f28af78`|
-|Artifact|`14121154981`, `visible-mainline-fullhprojection-43614132961-1`|
-|Downloaded ZIP|244,400,092 bytes|
-|ZIP SHA256|`4cadfd6133f1e3e29fbfb5f5df05862b14c567a74439ae1447493e3ba3a07e37`|
-|Actual request29 parent warm SHA256|`f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9`|
-|Actual parent status SHA256|`a24ebbe3d39d64d7676754c67fc56589652bf6fcd31c93c7eca97e1641bebde4`|
-|New warm|`full-H-warm/warm-001.json.gz`, 4,723,248 bytes|
-|New warm SHA256|`8a91f696168a5d4b49c6a10e08ba23333839476117e9f7755b46bf21340607fc`|
-|Warm elapsed time|`616.183787271` seconds|
-|Fresh response elapsed time|`22.180583147999982` seconds|
+Identity|Actual value
+-|-
+Public run|`43614132961`
+Job|`132505423542`, `Mainline fullhprojection`
+Source commit|`8ed43e0b1119f009642eb983141ad3e86f28af78`
+Artifact|`14121154981`, `visible-mainline-fullhprojection-43614132961-1`
+Downloaded ZIP|244,400,092 bytes
+ZIP SHA256|`4cadfd6133f1e3e29fbfb5f5df05862b14c567a74439ae1447493e3ba3a07e37`
+Actual request29 parent warm SHA256|`f2e999e7c61d28683dc09adf387e0867b2dd36d271ebe0433fafbec68466fbd9`
+Actual parent status SHA256|`a24ebbe3d39d64d7676754c67fc56589652bf6fcd31c93c7eca97e1641bebde4`
+New warm|`full-H-warm/warm-001.json.gz`, 4,723,248 bytes
+New warm SHA256|`8a91f696168a5d4b49c6a10e08ba23333839476117e9f7755b46bf21340607fc`
+Warm elapsed time|`616.183787271` seconds
+Fresh response elapsed time|`22.180583147999982` seconds
 
 The entry consumed the actual request29 field described in
 [the request29 note](2026-11-14-actual-request29-observed-seven-query-warm.md).
@@ -84,13 +84,13 @@ tolerance, not the iteration bound.
 
 ## 3. The C candidate was retained for an actual objective reason
 
-|Same-model quantity|Original C candidate|Complete-H candidate|
-|---|---|---|
-|Actual full damped objective|`43.905058168501064`|`44.35849607633413`|
-|Actual directional derivative|`-0.7397834189900147`|`-0.014019469795567244`|
-|Actual damped-model decrease|`0.4673643909042686`|`0.013926483071170486`|
-|Minimum over all 14,336 linear slacks|`1.942890293094024e-16`|`4.6629367034256575e-15`|
-|Complete stationarity norm with the reported multipliers|`298457.19124813564`|`1093214.7807709817`|
+Same-model quantity|Original C candidate|Complete-H candidate
+-|-|-
+Actual full damped objective|`43.905058168501064`|`44.35849607633413`
+Actual directional derivative|`-0.7397834189900147`|`-0.014019469795567244`
+Actual damped-model decrease|`0.4673643909042686`|`0.013926483071170486`
+Minimum over all 14,336 linear slacks|`1.942890293094024e-16`|`4.6629367034256575e-15`
+Complete stationarity norm with the reported multipliers|`298457.19124813564`|`1093214.7807709817`
 
 The helper was both attempted and completed, and its candidate was
 usable and feasible in the supplied finite linear model. There was no
@@ -198,17 +198,17 @@ matrix computation was performed while reading the artifact.
 Every tested trial had finite original nodal RHS values. The original
 collocation-midpoint outcomes were:
 
-|Alpha|Actual nonfinite midpoint RHS indices|Further original outcome|
-|---|---|---|
-|`1`|`471,472,475,477,478`|Rejected|
-|`1/2`|`473,475,477`|Rejected|
-|`1/4`|`473,477`|Seven selected left RMS grids positive; rejected at midpoints|
-|`1/8`|`473,475,477`|Seven selected left RMS grids positive; rejected at midpoints|
-|`1/16`|`473`|Seven selected left RMS grids positive; rejected at midpoint|
-|`1/32`|`473`|Seven selected left RMS grids positive; rejected at midpoint|
-|`1/64`|`473`|Seven selected left RMS grids positive; rejected at midpoint|
-|`1/128`|None|Actual merit decreases, but the original complete left RMS check rejects interval471|
-|`1/256`|None|Original nodes, midpoints, both complete RMS grids and rho check pass; warm step accepted|
+Alpha|Actual nonfinite midpoint RHS indices|Further original outcome
+-|-|-
+`1`|`471,472,475,477,478`|Rejected
+`1/2`|`473,475,477`|Rejected
+`1/4`|`473,477`|Seven selected left RMS grids positive; rejected at midpoints
+`1/8`|`473,475,477`|Seven selected left RMS grids positive; rejected at midpoints
+`1/16`|`473`|Seven selected left RMS grids positive; rejected at midpoint
+`1/32`|`473`|Seven selected left RMS grids positive; rejected at midpoint
+`1/64`|`473`|Seven selected left RMS grids positive; rejected at midpoint
+`1/128`|None|Actual merit decreases, but the original complete left RMS check rejects interval471
+`1/256`|None|Original nodes, midpoints, both complete RMS grids and rho check pass; warm step accepted
 
 At `1/64`, midpoint473 is the original station
 `1.2018391887397941`. Its original input is finite, but its original RHS
@@ -223,15 +223,15 @@ collocation midpoints. Its actual fixed-weight merit is
 actual-to-predicted ratio `1.0449203003085934`. Nevertheless the original
 complete left RMS check reports this failure:
 
-|Original RMS quantity|Actual value|
-|---|---|
-|Interval|`471`|
-|Fraction|`0.17267316464601146`|
-|Station|`1.1902387410048825`|
-|Minimum beta-squared|`-0.013795646025840158`|
-|Reported phi|`0`|
-|Scalar a, ap, app|`1.1913434951459982`, `-0.12394221883211583`, `-2.4807235920076978`|
-|Curve curvature at the reported minimum|`0.10332539113360148`|
+Original RMS quantity|Actual value
+-|-
+Interval|`471`
+Fraction|`0.17267316464601146`
+Station|`1.1902387410048825`
+Minimum beta-squared|`-0.013795646025840158`
+Reported phi|`0`
+Scalar a, ap, app|`1.1913434951459982`, `-0.12394221883211583`, `-2.4807235920076978`
+Curve curvature at the reported minimum|`0.10332539113360148`
 
 The complete right RMS grid has no failure at that trial. All seven
 selected left RMS angular grids are positive, including RMS473 with
@@ -243,16 +243,16 @@ without its own actual evaluation.
 
 The accepted `1/256` step has
 
-|Fixed-model quantity|Actual value|
-|---|---|
-|Merit before|`44.3724225594053`|
-|Merit after|`44.369488776621324`|
-|Actual decrease|`0.002933782783976824`|
-|Predicted undamped merit decrease|`0.0028878154177191698`|
-|Actual-to-predicted ratio|`1.0159176954231928`|
-|Physical collocation maximum after|`0.007110437270942378`|
-|Complete affine boundary maximum after|`8.831813076391987e-8`|
-|Original 4096-angle rho minimum|`0.16604058243274977`|
+Fixed-model quantity|Actual value
+-|-
+Merit before|`44.3724225594053`
+Merit after|`44.369488776621324`
+Actual decrease|`0.002933782783976824`
+Predicted undamped merit decrease|`0.0028878154177191698`
+Actual-to-predicted ratio|`1.0159176954231928`
+Physical collocation maximum after|`0.007110437270942378`
+Complete affine boundary maximum after|`8.831813076391987e-8`
+Original 4096-angle rho minimum|`0.16604058243274977`
 
 Both original RMS fractions checked all 698 intervals and reported zero
 failures. All core rows and all control rows remain exactly constant;
@@ -323,18 +323,18 @@ The complete producer source ledger remains in the saved intent and
 warm. Under the artifact root, the following actual bytes were read and
 hashed:
 
-|Relative path|SHA256|
-|---|---|
-|`full-H-warm/full-H-versus-C-comparison.json`|`f4d7c53c235ced94100e4096006b31fac35653ae6c306dde376ebf5cde208255`|
-|`full-H-warm/full-H-result.json.gz`|`aaff45531e1dce4cff15f80155a86c95f408c709b2c669e2a3a20dc0d8303fa7`|
-|`full-H-warm/full-H-array-manifest.json`|`95e205c7ef90bbfba08817daf248f464a26a88d8ff4ea0f001a6f3909b84f852`|
-|`full-H-warm/full-H-final-selected-evidence.json`|`7024a200e7c274ac50b4baf8e501337ae73ff9a2d483e4885aca2284f6c2aa8b`|
-|`full-H-warm/model-000.json`|`4771b53ba505101a065b74650b7b369d3a4b12efc47254b46f251f4048461d46`|
-|`full-H-warm/driver-status.json`|`52f4a8d7577cd80f78cd29b244a0c549a00f0cea2d4561bbc83362f20f2fcb19`|
-|`full-H-warm/optimization-intent.json`|`709d673cfbd4c5f14ab3a2087ce29e32ba7e4f1f6f6c44c855b562652722d614`|
-|`full-H-warm/direction-00.json.gz`|`7da7509d71b2a9e9c76148454116281ee42565872747142ca843da29ce80a532`|
-|`full-H-warm/domain-operator/manifest.json`|`1a949ada2d51d44678beab947028047e742fff7587002b9ccd7c3685deebe716`|
-|`full-H-response/response-check.json`|`d151d51a525583486b306a96c12ad276aa8e6b205e97652fcf36f76509cbbf0a`|
+Relative path|SHA256
+-|-
+`full-H-warm/full-H-versus-C-comparison.json`|`f4d7c53c235ced94100e4096006b31fac35653ae6c306dde376ebf5cde208255`
+`full-H-warm/full-H-result.json.gz`|`aaff45531e1dce4cff15f80155a86c95f408c709b2c669e2a3a20dc0d8303fa7`
+`full-H-warm/full-H-array-manifest.json`|`95e205c7ef90bbfba08817daf248f464a26a88d8ff4ea0f001a6f3909b84f852`
+`full-H-warm/full-H-final-selected-evidence.json`|`7024a200e7c274ac50b4baf8e501337ae73ff9a2d483e4885aca2284f6c2aa8b`
+`full-H-warm/model-000.json`|`4771b53ba505101a065b74650b7b369d3a4b12efc47254b46f251f4048461d46`
+`full-H-warm/driver-status.json`|`52f4a8d7577cd80f78cd29b244a0c549a00f0cea2d4561bbc83362f20f2fcb19`
+`full-H-warm/optimization-intent.json`|`709d673cfbd4c5f14ab3a2087ce29e32ba7e4f1f6f6c44c855b562652722d614`
+`full-H-warm/direction-00.json.gz`|`7da7509d71b2a9e9c76148454116281ee42565872747142ca843da29ce80a532`
+`full-H-warm/domain-operator/manifest.json`|`1a949ada2d51d44678beab947028047e742fff7587002b9ccd7c3685deebe716`
+`full-H-response/response-check.json`|`d151d51a525583486b306a96c12ad276aa8e6b205e97652fcf36f76509cbbf0a`
 
 The full H arrays are preserved by their own manifest, including the
 raw and refined evidence, basis, candidate directions, actual actions,

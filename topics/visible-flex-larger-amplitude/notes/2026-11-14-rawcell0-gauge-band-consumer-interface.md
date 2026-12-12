@@ -6,10 +6,10 @@
 
 两份新文件没有修改任何冻结的原求解、捕获、整数核或矩阵绑定源：
 
-| 文件（computations/） | UTF-8字节 | SHA256 | Git blob |
-|---|---:|---|---|
-| exact_20261114_rawcell0_gauge_system.py | 26256 | 24a51a4e804859bcdbed78b133599a073c6a0a890039e5fe5500281ef7e90b92 | 33b7bc06e0bebcb04fea6d1f29fd5dc489af03aa |
-| exact_20261114_rawcell0_gauge_equilibrated_correction.py | 36045 | 16fca40ec0ff21a119ce1563241692248005ec6587af000efb968c5158ad9a00 | bd32c41686fd781ef669744cf6eb4e3e8780cbf6 |
+文件（computations/）|UTF-8字节|SHA256|Git blob
+-|-:|-|-
+exact_20261114_rawcell0_gauge_system.py|26256|24a51a4e804859bcdbed78b133599a073c6a0a890039e5fe5500281ef7e90b92|33b7bc06e0bebcb04fea6d1f29fd5dc489af03aa
+exact_20261114_rawcell0_gauge_equilibrated_correction.py|36045|16fca40ec0ff21a119ce1563241692248005ec6587af000efb968c5158ad9a00|bd32c41686fd781ef669744cf6eb4e3e8780cbf6
 
 入口必须运行于 GITHUB_ACTIONS=true、GITHUB_REPOSITORY=Rogerhu12/math-research-public。不会调用 Node、原 native、ODE、root、J、DN 或试步。
 
@@ -95,12 +95,12 @@ $$
 
 最终四个结果键保持清楚：
 
-| result键 | 内容 |
-|---|---|
-| step_delta | 全部1373节点、原Q/Pi的binary64 delta |
-| step_direction_checkpoint | 全部1373节点checkpoint |
-| restricted_old_node_delta | 由oldToNew逐行选出的577节点原Q/Pi，逐bits可复核 |
-| restricted_direction_checkpoint | 577节点限制checkpoint |
+result键|内容
+-|-
+step_delta|全部1373节点、原Q/Pi的binary64 delta
+step_direction_checkpoint|全部1373节点checkpoint
+restricted_old_node_delta|由oldToNew逐行选出的577节点原Q/Pi，逐bits可复核
+restricted_direction_checkpoint|577节点限制checkpoint
 
 full checkpoint schema是 complete-original1372-direction-from-saved-node-gauge-v1；限制schema是 complete-original577-restriction-of-gauge1372-direction-v1。两者均保存新producer、original_input_binding、gauge_binding_file、gauge_matrix_identity_sha256、coordinate_identity_sha256、original1372_matrix_identity_sha256、M/K/depth/original_depth/step_depth/old_to_new，及rows={node,state,negative_zero_columns}和完整delta_float64le_sha256。没有把xi冒成原Q/Pi。
 

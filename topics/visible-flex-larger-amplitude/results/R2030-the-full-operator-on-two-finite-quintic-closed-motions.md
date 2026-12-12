@@ -29,12 +29,12 @@ Multiply each cell peak by its own three factors, including $\sec(\pi/(2L))$ in 
 
 Run 48785832410 at f3cd8dad1f3e10c404ec32ad9368885b141b5447. Use [the script expansion](../scripts/r2030/source.py) with R2018 dependencies, SECTION 0 and 1. The configurations $(N_x,N_y,L,n_q,n_r)$ are $(108,60,6,384,32)$ and $(173,91,7,448,35)$.
 
-| Section | Chart | Max $\sqrt{b/a}$ of R2026 | Peak in ppm | Extended in ppm | Peak absolute curvature | Min weighted support |
-|---|---|---|---|---|---|---|
-| 0 | Shoulder | 2.662 | 247.33 | 782.71 | 2.98478 | .29765 |
-| 0 | Disk | 2.959 | 37.31 | 56.66 | 2.96560 | .12758 |
-| 1 | Shoulder | 2.537 | 247.66 | 542.36 | 2.98486 | .29765 |
-| 1 | Disk | 2.771 | 37.34 | 50.35 | 2.96568 | .12758 |
+Section|Chart|Max $\sqrt{b/a}$ of R2026|Peak in ppm|Extended in ppm|Peak absolute curvature|Min weighted support
+-|-|-|-|-|-|-
+0|Shoulder|2.662|247.33|782.71|2.98478|.29765
+0|Disk|2.959|37.31|56.66|2.96560|.12758
+1|Shoulder|2.537|247.66|542.36|2.98486|.29765
+1|Disk|2.771|37.34|50.35|2.96568|.12758
 
 The sampled spectral peaks are near $(t,x,q)=(.44,1.12,2.64)$. Weighted support uses $(P-.33185 N)\cdot WN$, $W=\operatorname{diag}(1,1,.12)$. Both motions have sampled initial diameter below 3.30500 and final diameter above 3.60550. The marked half-chords start at 1.36711697 and end at .70211755. The last two columns, diameters and half-chords are sampled diagnostics. The secants for the Gram do not certify the normal tube. The two independent spatial fits already miss the metric target at actual nodes. Their comparison is not a convergence test on a fixed input.
 

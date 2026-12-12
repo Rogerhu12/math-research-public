@@ -6,11 +6,11 @@
 
 目录 `/workspace/visible-larger-working/actual202-accurate-ten205/`；公开源码路径为 `topics/visible-flex-larger-amplitude/computations/`。
 
-|当前文件|字节|SHA256|Git blob|
-|---|---:|---|---|
-|`geometry_20261116_actual202_accurate_ten_pipeline.py`|32025|`baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba`|`e2f7719a7fffa39283c9b12667d2e4791a92f510`|
-|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`|20657|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`70a455364cd96e7ab2a69016ce8173904e05fc01`|
-|`root_20261116_actual202_accurate_ten_two_phase_necessary_readout.py`|29882|`80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f`|`4006c3b348ee6ad66d3f55c94b47a2a9ac8b8a09`|
+当前文件|字节|SHA256|Git blob
+-|-:|-|-
+`geometry_20261116_actual202_accurate_ten_pipeline.py`|32025|`baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba`|`e2f7719a7fffa39283c9b12667d2e4791a92f510`
+`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py`|20657|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`70a455364cd96e7ab2a69016ce8173904e05fc01`
+`root_20261116_actual202_accurate_ten_two_phase_necessary_readout.py`|29882|`80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f`|`4006c3b348ee6ad66d3f55c94b47a2a9ac8b8a09`
 
 三份完整文本差异均在同目录：`pipeline.complete.diff`46746字节、SHA256 `a4b2fc75a5236f86562645cea376ad504172b2a190f3ce679291c19b8a6a3837`；`launcher.complete.diff`7202字节、SHA256 `e4ab623caaa7234637d3079face99d0825bb3a23ec2aeaf71e45354aa03b9813`；`reader.complete.diff`10975字节、SHA256 `4d1a7a1cb257e2b4cc44aa84c067a55adea66db8e8b83ef2cf463033b3087d50`。临时 `publication-files.json` 汇总实际发布路径/身份，不要求把该交接清单或旧raw入库。
 
@@ -20,16 +20,16 @@ R449当前 helper 是31509字节、`ee3675ce3465930f2ce32283a468f5fad464639ca6cc
 
 ## 2. 总请求的明确名字
 
-|对象|实际合同|
-|---|---|
-|request路径|`notes/current-C-actual202-accurate-ten-closed-geometry205-request.json`|
-|workflow路径|`.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml`|
-|request schema|`public-actual202-accurate-ten450-closed-geometry-request-v1`|
-|request_number|`205`|
-|namespace|`visible-current-C-actual202-ten450-closed-geometry205`，严格位于本job的RUNNER_TEMP直接子目录|
-|lane|root声明的 `actual202accuratetenclosedgeometry`|
-|postsolve上游kind|`actual202205`，由root/geometry的独立R452来源分支显式注册|
-|namespace及current deadline schema|`request205-owned-job-science-deadline-v1`|
+对象|实际合同
+-|-
+request路径|`notes/current-C-actual202-accurate-ten-closed-geometry205-request.json`
+workflow路径|`.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml`
+request schema|`public-actual202-accurate-ten450-closed-geometry-request-v1`
+request_number|`205`
+namespace|`visible-current-C-actual202-ten450-closed-geometry205`，严格位于本job的RUNNER_TEMP直接子目录
+lane|root声明的 `actual202accuratetenclosedgeometry`
+postsolve上游kind|`actual202205`，由root/geometry的独立R452来源分支显式注册
+namespace及current deadline schema|`request205-owned-job-science-deadline-v1`
 
 本pipeline不负责创建这个namespace或原deadline，只核真实同job来源。BVP组件launcher只要求新的、独占的RUNNER_TEMP子目录，并核具体205 deadline schema；它不新建全job钟。
 
@@ -80,17 +80,17 @@ python computations/geometry_20261116_actual202_accurate_ten_pipeline.py PHASE \
 
 `PHASE` 精确为 `selection`、`construction`、`binding` 或 `readback`。前三项分别使用root总体owner的原rules流程；`binding`新增独占role及 `candidate-bind-rule-sync` 路径，不能再次用construction role撞其独占 `xb` 收据。全部仍受原18900秒namespace科学截止、原2700秒规则同步及2700秒读回/清理余量；实际截止前能否完成各项由真实执行决定。
 
-|顺序|phase / 外部原阶段|实际作用与输出|
-|---|---|---|
-|1|`selection`|复用1738冻结恢复函数，真实恢复旧165/180小来源文件；输出 `selected-recovery-result.json` 和原restored子目录。当前字段明确它们只为结构来源，旧全419域不迁移。|
-|2|原完整C与cut|原f12f当前C、原完整cut读回；仍为本job真正来源，不能复用已清理旧场。|
-|3|`construction`|调用R449 `prepare`，再调用原72c factory；输出 `construction/candidate-preparation/`、`construction/factory/` 及 `construction/procedure-result.json`。|
-|4|原完整far/sampling|原197 joint所有112 mode、全部原C/source/一般Robin责任；采样预算由同原owner在真实启动时以3600预留和真实剩余时间裁剪。|
-|5|`binding`|检查实际current geometry，生成真实native config，再调用R449 `bind`，形成最终BVP recipe和当前deadline收据；输出见§6。|
-|6|一次 `readback`|在binding尝试后、BVP前读全部恢复/prepare/factory/bind现存字段；包括原异常/未起。只调用一次，避免重复输出/独占文件冲突。|
-|7|当前BVP launcher|一个真实owner串联原453接受与同十词fresh450接受；每phase原全部终门。|
-|8|独立R452完整闭面分支|只有实际450场才有现场输入；保首次construction、radial/atlas/shared/metric/reach与独立held同钟运行。|
-|9|最终必要读回/quiet/清理|root总体wrapper核所有必要marker、全部owner静止后才清理；BVP前的construction marker不能单独授权清理。|
+顺序|phase / 外部原阶段|实际作用与输出
+-|-|-
+1|`selection`|复用1738冻结恢复函数，真实恢复旧165/180小来源文件；输出 `selected-recovery-result.json` 和原restored子目录。当前字段明确它们只为结构来源，旧全419域不迁移。
+2|原完整C与cut|原f12f当前C、原完整cut读回；仍为本job真正来源，不能复用已清理旧场。
+3|`construction`|调用R449 `prepare`，再调用原72c factory；输出 `construction/candidate-preparation/`、`construction/factory/` 及 `construction/procedure-result.json`。
+4|原完整far/sampling|原197 joint所有112 mode、全部原C/source/一般Robin责任；采样预算由同原owner在真实启动时以3600预留和真实剩余时间裁剪。
+5|`binding`|检查实际current geometry，生成真实native config，再调用R449 `bind`，形成最终BVP recipe和当前deadline收据；输出见§6。
+6|一次 `readback`|在binding尝试后、BVP前读全部恢复/prepare/factory/bind现存字段；包括原异常/未起。只调用一次，避免重复输出/独占文件冲突。
+7|当前BVP launcher|一个真实owner串联原453接受与同十词fresh450接受；每phase原全部终门。
+8|独立R452完整闭面分支|只有实际450场才有现场输入；保首次construction、radial/atlas/shared/metric/reach与独立held同钟运行。
+9|最终必要读回/quiet/清理|root总体wrapper核所有必要marker、全部owner静止后才清理；BVP前的construction marker不能单独授权清理。
 
 `readback`所谓完整两个adapter阶段指真实 `prepare` 和 `bind`；它不预读尚未执行的453/450。这两完整问题由本文独立phase reader在终态quiet后读取，closed消费者又有自己的必要scope。每份必要输出单独硬限90000字节，不把科学大表分片或编码运输。
 
@@ -132,13 +132,13 @@ python <R449-helper> bind \
 
 真正的输出与消费关系：
 
-|路径|实际内容|
-|---|---|
-|`actual202-ten-BVP-input/adapter-result.json`|R449当前 `BVP-input-bound` 报告；helper source/run/commit、当前 C/cut/factory/config/driver、十个投影词、coast center诊断及资源绑定|
-|`actual202-ten-BVP-input/actual202-accurate-ten-full453-frozen450-recipe.json`|新完整双问题recipe；生成后不再改任何字段|
-|`actual202-ten-BVP-input/result.json`|当前pipeline的 `…-actual-BVP-input`来源汇总，指向上两件实际receipt|
-|`candidate-binding-procedure-result.json`|当前binding外层原调用/错误/partial/未起范围|
-|`current-BVP-deadline.json`|原namespace deadline内容原样保留，再附最终recipe SHA、实际pipeline/adapter绑定receipts；不改start或截止|
+路径|实际内容
+-|-
+`actual202-ten-BVP-input/adapter-result.json`|R449当前 `BVP-input-bound` 报告；helper source/run/commit、当前 C/cut/factory/config/driver、十个投影词、coast center诊断及资源绑定
+`actual202-ten-BVP-input/actual202-accurate-ten-full453-frozen450-recipe.json`|新完整双问题recipe；生成后不再改任何字段
+`actual202-ten-BVP-input/result.json`|当前pipeline的 `…-actual-BVP-input`来源汇总，指向上两件实际receipt
+`candidate-binding-procedure-result.json`|当前binding外层原调用/错误/partial/未起范围
+`current-BVP-deadline.json`|原namespace deadline内容原样保留，再附最终recipe SHA、实际pipeline/adapter绑定receipts；不改start或截止
 
 pipeline汇总schema为 `request205-actual202-accurate-ten-construction-v1-actual-BVP-input`，保 `direct_BVP_input_created,generated_BVP_recipe,actual_candidate_binding,actual_candidate_preparation,actual_ten_factory_result,actual_ten_definition,actual_ten_model_recipe,actual_current_native_configuration,actual_current_geometry_result,all_ten_initial_parameters,actual_projected_binary64le,actual_new_accurate_ten_parameters,candidate_policy,explicit_resource_binding,complete_native_source_sha256` 和明确的旧接受不继承标志。
 

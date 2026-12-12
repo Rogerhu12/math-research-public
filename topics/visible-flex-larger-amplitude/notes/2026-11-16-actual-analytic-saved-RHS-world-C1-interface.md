@@ -11,10 +11,10 @@ schema：R601-actual-analytic-projection-saved-RHS-world-C1-defect-v1
 
 完整证明：[R601 同一实际残差与完整解析投影的 world 角导数界](../results/R601-actual-analytic-projection-and-saved-RHS-world-C1-defect.md)。
 
-| 实际对象 | 必须实际加载的源 | 完整 SHA-256 |
-|---|---|---|
-| R580 BoundAnalyticProjection | geometry_20261116_same_evaluation_analytic_angle_projection.py | 0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f |
-| R596 BoundSavedRHSDefect | geometry_20261116_actual_saved_RHS_reference_defect.py | 8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f |
+实际对象|必须实际加载的源|完整 SHA-256
+-|-|-
+R580 BoundAnalyticProjection|geometry_20261116_same_evaluation_analytic_angle_projection.py|0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f
+R596 BoundSavedRHSDefect|geometry_20261116_actual_saved_RHS_reference_defect.py|8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f
 
 调用者继续完整登记原 R575/R553/R521、R596 已核四个原 flow 来源、真实 checkpoint、原同次 cubic capsule 和 deadline。R601 不复制这些数组、不另导入原求解器、不另选择 C 根或初猜。class owner 的真实 module/source/file/class identity 会在构造时核验；同名不同字节不接受。
 
@@ -88,18 +88,18 @@ complete_prefix_physical_RHS_C0_and_world_C1_bound 只在当前完整组合返�
 
 ## 6. 新完整结果中的主要字段
 
-| 字段 | 准确意义 |
-|---|---|
-| actual_eta_Q_upper | 原 R596 全系数、全闭单元 finite 残差界 |
-| complete_coefficient_C0_norm_upper | 原 R596 已向外形成的完整合成常数 |
-| complete_coefficient_world_C1_component_weights | M(M+2)、(M+1)^2、M(M+1) |
-| complete_coefficient_world_C1_norm_upper | 三条完整权平方和平方根的原有理上端点 |
-| actual_projection_world_C0_upper | 原 R580 已形成的完整 C0 projection defect |
-| complete_rotating_derivative_tail_upper | 所有无限 Fourier 尾的加权导数界 |
-| complete_all_retained_alias_derivative_upper | 原全部 alias_upper_used 乘2M后的向外上界 |
-| complete_world_projection_derivative_upper | 上两项及原C0连接项之和 |
-| complete_prefix_unprojected_physical_RHS_defect_upper | 同一准确 prefix r=X_s-V_+ 的world C0界 |
-| complete_prefix_unprojected_physical_RHS_world_phi_derivative_upper | 同一r的物理角world导数界 |
+字段|准确意义
+-|-
+actual_eta_Q_upper|原 R596 全系数、全闭单元 finite 残差界
+complete_coefficient_C0_norm_upper|原 R596 已向外形成的完整合成常数
+complete_coefficient_world_C1_component_weights|M(M+2)、(M+1)^2、M(M+1)
+complete_coefficient_world_C1_norm_upper|三条完整权平方和平方根的原有理上端点
+actual_projection_world_C0_upper|原 R580 已形成的完整 C0 projection defect
+complete_rotating_derivative_tail_upper|所有无限 Fourier 尾的加权导数界
+complete_all_retained_alias_derivative_upper|原全部 alias_upper_used 乘2M后的向外上界
+complete_world_projection_derivative_upper|上两项及原C0连接项之和
+complete_prefix_unprojected_physical_RHS_defect_upper|同一准确 prefix r=X_s-V_+ 的world C0界
+complete_prefix_unprojected_physical_RHS_world_phi_derivative_upper|同一r的物理角world导数界
 
 角单位始终是物理 phi 弧度；径向始终是原numeric prefix s。q 或共同材料坐标的真实链式因子不在本组件中被默认为1。原rho/BC锚/径向积分没有新数值输出。
 

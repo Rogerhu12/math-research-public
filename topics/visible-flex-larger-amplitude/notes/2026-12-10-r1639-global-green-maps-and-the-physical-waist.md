@@ -10,15 +10,15 @@ Restore `uniform`, 10182 bytes, Git `94d29af255004e32dee90de8a89ecbe70a9a9eb2`. 
 
 Restore `anchors`, 12121 bytes, Git `74660904a68ee07ed6316534d4c5c6079438c38c`. Push `76da3059420ca042301da15d1570a1a35abb2fcd`, native run **48630674904**. Both original discrete control consumers preserve the two known physical Green coordinates $v_\pm=\operatorname{asinh}(F_{\pm,z}/|F_{\pm,h}|)$ and $\theta_\pm=\arg(F_{\pm,x}+iF_{\pm,y})$. Their interpolated angular flux is divergence-free. Subtracting it before Galerkin quadrature gives an identically zero forcing on the original exact endpoint in exact arithmetic. The angular reconstruction also adds the known angular coordinate before taking the Fourier primitive of the correction. The updated objective includes both components of $d(a-u)$ in the actual $g$-orthonormal frame. The physical initial Gram control improves to $1.64\cdot10^{-10}$ in the independent world audit. The words `anchored` and `gradient` use $9/5,16/9$ and $15/9,22/14$, with the indicated quintic radial Green spline spaces.
 
-| $\alpha$ | Original direct Gram | Original resolved Gram | Anchored Gram | Gradient Gram | Gradient maximum curvature |
-|---:|---:|---:|---:|---:|---:|
-|0.332|0.067140|0.0060963|1.6365e-10|1.6236e-10|2.9086|
-|0.32|0.14382|0.016859|0.0050496|0.0055844|4.3137|
-|0.28|0.17999|0.25259|0.019580|0.024549|8.2923|
-|0.2|0.15962|0.27086|0.034430|0.051553|17.673|
-|0.12|0.10968|0.25267|0.041522|0.064502|23.767|
-|0.04|0.071217|0.063386|0.036312|0.063220|27.072|
-|0|0.080016|0.017653|0.034361|0.058491|27.556|
+$\alpha$|Original direct Gram|Original resolved Gram|Anchored Gram|Gradient Gram|Gradient maximum curvature
+-:|-:|-:|-:|-:|-:
+0.332|0.067140|0.0060963|1.6365e-10|1.6236e-10|2.9086
+0.32|0.14382|0.016859|0.0050496|0.0055844|4.3137
+0.28|0.17999|0.25259|0.019580|0.024549|8.2923
+0.2|0.15962|0.27086|0.034430|0.051553|17.673
+0.12|0.10968|0.25267|0.041522|0.064502|23.767
+0.04|0.071217|0.063386|0.036312|0.063220|27.072
+0|0.080016|0.017653|0.034361|0.058491|27.556
 
 The refined gradient terminal error is concentrated at $x=.03940$. The positive sampled orientation is retained, while the terminal curvature $27.56$ lies far above the target curvature threshold for this computed world. The sampled diagnostic leaves other exact realizations open.
 
@@ -28,9 +28,9 @@ Restore `free_waist`, 17048 bytes, Git `5e8ec511f59aa0737fa3ae44b6e65f13a9f980fc
 
 ## Original output identities
 
-|Native job|JSON SHA-256|NPZ SHA-256|
-|---|---|---|
-| 149449182483 | `a6f021cc7b0a2b99c6eb57ae411202c62edb803f99dc32642dd0871fe4d8f568` | `c8e11e833aaf9f8ef58964e232ffce62599f30b77f3d5243a38030b9f634eb88` |
-| 149449183194 | `f0c2272fac13daee4ec0575699101ce4e7bf702c1706e26ccc25d1ec8227225c` | `aa47ee5c23b7a8b71e95d6c20cdd3b0328686337418762d4cc8586a66245ca64` |
-| 149453445717 | `24e2ae456ec25c4d3c3c6acf53729c937d4bee822d2b94391d514a4809ec835b` | `b046ceb38a451ed490a4a2cc076c0d8b2a915d5037e94b22ff86cb835b7ad2b3` |
-| 149453446570 | `cc163b6e60bc82a46a5df2ba01bca70a29f398e40f4a98b38aa027257ea43088` | `3aa0da0bb551858da83abe7480c811e82d56c2ebc10307e417cc5b2de435f597` |
+Native job|JSON SHA-256|NPZ SHA-256
+-|-|-
+149449182483|`a6f021cc7b0a2b99c6eb57ae411202c62edb803f99dc32642dd0871fe4d8f568`|`c8e11e833aaf9f8ef58964e232ffce62599f30b77f3d5243a38030b9f634eb88`
+149449183194|`f0c2272fac13daee4ec0575699101ce4e7bf702c1706e26ccc25d1ec8227225c`|`aa47ee5c23b7a8b71e95d6c20cdd3b0328686337418762d4cc8586a66245ca64`
+149453445717|`24e2ae456ec25c4d3c3c6acf53729c937d4bee822d2b94391d514a4809ec835b`|`b046ceb38a451ed490a4a2cc076c0d8b2a915d5037e94b22ff86cb835b7ad2b3`
+149453446570|`cc163b6e60bc82a46a5df2ba01bca70a29f398e40f4a98b38aa027257ea43088`|`3aa0da0bb551858da83abe7480c811e82d56c2ebc10307e417cc5b2de435f597`

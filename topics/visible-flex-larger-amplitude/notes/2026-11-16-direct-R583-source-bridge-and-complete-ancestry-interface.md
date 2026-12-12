@@ -16,18 +16,18 @@ actual244 只返回了联合来源 guard 的外层错误和 source 必要体溢�
 
 ## 2. 文件和来源依赖
 
-| 角色 | topic 内路径 | bytes | SHA256 |
-|---|---|---:|---|
-| 独立 helper | computations/root_20261116_R583_direct_source_bridge_and_complete_ancestry.py | 25170 | 95ed33dfce8d335a7a1881c8d0ab5f5bce07345707d2bddf38f14a8f5b4599e5 |
-| 完整条件证明 | results/R604-direct-six-plan-source-bridge-and-exact-ancestry-inverse.md | 19134 | f2d1c08994f2ac7b33677a6970ebcda52f1375a3e4c71419ad9b55ada74accd9 |
+角色|topic 内路径|bytes|SHA256
+-|-|-:|-
+独立 helper|computations/root_20261116_R583_direct_source_bridge_and_complete_ancestry.py|25170|95ed33dfce8d335a7a1881c8d0ab5f5bce07345707d2bddf38f14a8f5b4599e5
+完整条件证明|results/R604-direct-six-plan-source-bridge-and-exact-ancestry-inverse.md|19134|f2d1c08994f2ac7b33677a6970ebcda52f1375a3e4c71419ad9b55ada74accd9
 
 固定直接依赖：
 
-| basename | bytes | SHA256 |
-|---|---:|---|
-| root_20261116_loop_rounding_observation.py | 22648 | 0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e |
-| root_20261116_complete_six_layer_R583_source_relations.py | 17338 | 2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f |
-| root_20261116_complete_named_source_and_root_statistics_relations.py | 19120 | 6f7cb8049e8b77b26964deb675e5868d6b374ac2e07c49b6517c8e51d7db0dad |
+basename|bytes|SHA256
+-|-:|-
+root_20261116_loop_rounding_observation.py|22648|0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e
+root_20261116_complete_six_layer_R583_source_relations.py|17338|2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f
+root_20261116_complete_named_source_and_root_statistics_relations.py|19120|6f7cb8049e8b77b26964deb675e5868d6b374ac2e07c49b6517c8e51d7db0dad
 
 原 R583 source plan 为 notes/R583-loop-rounding-observation-complete-source-plan.json，24218 B / 9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1。原 header4657/0bc58、primal28149/dc8a、trace36388/37e5 和 compiler8626/5783 的完整身份仍从该原 plan 绑定，R604 不重新派生它们。原完整六代合同及 24 编译依赖同样由原 adapter 保持。
 
@@ -41,10 +41,10 @@ R583 已刊主线 7c16a9e89d8ec9d2630825f2bedbfd4f44fbd352；R600 已刊主线 b
 
 两个新 schema 分别为：
 
-| 对象 | schema |
-|---|---|
-| 来源桥 receipt | R604-direct-original-R583-six-argument-source-bridge-v1 |
-| 完整旧逆+R600 metadata 关系报告 | R604-explicit-R593-R589-complete-source-relations-v1 |
+对象|schema
+-|-
+来源桥 receipt|R604-direct-original-R583-six-argument-source-bridge-v1
+完整旧逆+R600 metadata 关系报告|R604-explicit-R593-R589-complete-source-relations-v1
 
 原 binding 自身 schema **仍为** R583-loop-rounding-observation-source-binding-v1。新桥不会把原 binding 的 schema/source/run 改成自己的来源。新 bridge receipt 使用新 schema 和新实际 source，两个对象明确分开。
 

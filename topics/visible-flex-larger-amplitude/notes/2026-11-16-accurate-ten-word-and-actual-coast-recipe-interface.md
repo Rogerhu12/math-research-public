@@ -5,9 +5,9 @@
 
 ## 1　交付与适用对象
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `computations/geometry_20261116_accurate_ten_source_boundaries.py` | 8620 | `236c24d0f8e101240c9469f29180c05e71838734cc76b4d35f383c27073a59b7` |
+文件|字节数|SHA256
+-|-:|-
+`computations/geometry_20261116_accurate_ten_source_boundaries.py`|8620|`236c24d0f8e101240c9469f29180c05e71838734cc76b4d35f383c27073a59b7`
 
 完整条件证明为
 `results/R599-accurate-ten-word-and-actual-coast-recipe-boundaries.md`。
@@ -20,15 +20,15 @@ schema：
 
 ## 2　已核原来源
 
-| 角色 | 实际来源 |
-|---|---|
-| 准确报告生产者 | `geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`，46691 / `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682` |
-| 完整 report/definition binder | `geometry_20261115_continuous_ten_same_metric_profile.py`，30299 / `3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6` |
-| R503 实际 coast-base candidate | `geometry_20261116_actual202_coast_base_zero_linear_gzip_accurate_ten_candidate.py`，34123 / `237882e9fee9943e11b897c52118087753eb1d63e5c917e7382f14b5e8cb9399` |
-| actual238 已读 driver | `geometry_20261116_actual202_coast_base_zero_linear_gzip_ten_full453_frozen450.py`，34462 / `b754fc536d00e90e8e18ecb1f160bb01f635b0ba2b77b2f685a942b7df942d6c` |
-| R597 采用的已刊 capture-driver 祖先 | `geometry_20261116_request239_same_call_cubic_full453_frozen450.py`，35203 / `51960b100c5d14bb8f8790fca161051e61df8aab93273c59fbec19d4ab91953f` |
-| 该 capture-driver 的真实 launcher | `geometry_20261116_request239_same_call_cubic_full453_frozen450_launch.py`，20615 / `3d6e12241230707ff38567be204d46c059c3aca35f8360d6d90a68d3e0ae865d` |
-| R597 采用的已刊 closed-entry 祖先 | `geometry_20261116_request239_actual202_bound_coast_closed_postsolve.py`，47503 / `ba8c49fa3894e745557ae9d04e3ae4eb09307ef227e792dbe331e963958b696f` |
+角色|实际来源
+-|-
+准确报告生产者|`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`，46691 / `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`
+完整 report/definition binder|`geometry_20261115_continuous_ten_same_metric_profile.py`，30299 / `3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6`
+R503 实际 coast-base candidate|`geometry_20261116_actual202_coast_base_zero_linear_gzip_accurate_ten_candidate.py`，34123 / `237882e9fee9943e11b897c52118087753eb1d63e5c917e7382f14b5e8cb9399`
+actual238 已读 driver|`geometry_20261116_actual202_coast_base_zero_linear_gzip_ten_full453_frozen450.py`，34462 / `b754fc536d00e90e8e18ecb1f160bb01f635b0ba2b77b2f685a942b7df942d6c`
+R597 采用的已刊 capture-driver 祖先|`geometry_20261116_request239_same_call_cubic_full453_frozen450.py`，35203 / `51960b100c5d14bb8f8790fca161051e61df8aab93273c59fbec19d4ab91953f`
+该 capture-driver 的真实 launcher|`geometry_20261116_request239_same_call_cubic_full453_frozen450_launch.py`，20615 / `3d6e12241230707ff38567be204d46c059c3aca35f8360d6d90a68d3e0ae865d`
+R597 采用的已刊 closed-entry 祖先|`geometry_20261116_request239_actual202_bound_coast_closed_postsolve.py`，47503 / `ba8c49fa3894e745557ae9d04e3ae4eb09307ef227e792dbe331e963958b696f`
 
 上述生成源来自完整已刊 literal plan，并非按 basename 假定其来源；后继必须继续核其实际字节。actual238 与 capture239/241 是不同源合同。R568 只证明 actual238 真实错误，R599 对后者的同一残留语句是源码事实，不能预填仍在运行的241/247结果。
 

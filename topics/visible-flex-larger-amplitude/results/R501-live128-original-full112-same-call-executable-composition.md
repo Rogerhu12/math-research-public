@@ -25,16 +25,16 @@
 
 ## 501.2 三种维数不可混写
 
-| 对象 | 完整维数 | 在本实现中的作用 |
-|---|---:|---|
-| 真实物理高度请求 H | 112 | 每次当前 boundary 的完整非均值偶频输入 |
-| shooting 节点状态 | 577 × 224 | 原576段两组112 shooting变量；是 checkpoint/warm 状态 |
-| 局部 RK 状态 | 226 | 全224 shooting分量与两条均值状态，供每个真实局部推进 |
-| stage 敏感度 | 576段 × 224方向；局部226输出 | 全方向形成，不能把它叫577×224的导数表 |
-| 物理 endpoint jets | 338 | height112、meanHeight、slope112、meanSlope、second112 |
-| 请求的 endpoint J | 338 × 112 | 原合法混合导数合同；保留全部行与列 |
-| 原 augmented prefix | 453 | 338物理行、112 core行和3 scalar controls |
-| 原 affine FD | 2组 × 10方向 | 每方向3层、2个 Richardson 结果、2条收缩记录 |
+对象|完整维数|在本实现中的作用
+-|-:|-
+真实物理高度请求 H|112|每次当前 boundary 的完整非均值偶频输入
+shooting 节点状态|577 × 224|原576段两组112 shooting变量；是 checkpoint/warm 状态
+局部 RK 状态|226|全224 shooting分量与两条均值状态，供每个真实局部推进
+stage 敏感度|576段 × 224方向；局部226输出|全方向形成，不能把它叫577×224的导数表
+物理 endpoint jets|338|height112、meanHeight、slope112、meanSlope、second112
+请求的 endpoint J|338 × 112|原合法混合导数合同；保留全部行与列
+原 augmented prefix|453|338物理行、112 core行和3 scalar controls
+原 affine FD|2组 × 10方向|每方向3层、2个 Richardson 结果、2条收缩记录
 
 两条均值行既进入返回 jets，也进入原接缝消费。本文没有从 shooting 的224维外形推断均值已经为零，也没有为了方便将完整局部226维降为224维。[S1–S6]
 

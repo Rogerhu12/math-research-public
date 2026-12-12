@@ -24,12 +24,12 @@ The selection rule is unchanged: top16 separated curvature locations, top2 radiu
 
 One BLAS thread; one direction;256 maximum LSMR iterations; mu=.0025; atol=btol=1e-6. The inner solve returns stop7. All listed values are actual full-observation nonlinear evaluations.
 
-| State or trial | Weighted SSE | All raw SSE | Legacy raw SSE | Max Gram | Gauss necessary product |
-|---|---:|---:|---:|---:|---:|
-| Genuine parent | 1.3604706615368882 | 1108.6689095307765 | 276.8493731902904 | .12250456992212366 | .9730101709423132 |
-| alpha1, rejected geometry | .4347588396759938 | 1110.048664198167 | 277.45932150165106 | .04950508883403537 | 1.0681985875159627 |
-| alpha1/2, rejected geometry | .7011697660292736 | 866.8064742837383 | 216.39926156983273 | .08187981575315151 | .9939768213473531 |
-| alpha1/4, accepted | .9812955395142278 | 926.5506583275067 | 231.29820409605992 | .10186568199218482 | .9730072941797351 |
+State or trial|Weighted SSE|All raw SSE|Legacy raw SSE|Max Gram|Gauss necessary product
+-|-:|-:|-:|-:|-:
+Genuine parent|1.3604706615368882|1108.6689095307765|276.8493731902904|.12250456992212366|.9730101709423132
+alpha1, rejected geometry|.4347588396759938|1110.048664198167|277.45932150165106|.04950508883403537|1.0681985875159627
+alpha1/2, rejected geometry|.7011697660292736|866.8064742837383|216.39926156983273|.08187981575315151|.9939768213473531
+alpha1/4, accepted|.9812955395142278|926.5506583275067|231.29820409605992|.10186568199218482|.9730072941797351
 
 The accepted weighted mean is .00020206141718546146. Its min relative determinant is .94606368805809 and min relative E is .9485375999915028. H=1.9112007287168216, sampled rho min .16595945250161437 and its simple angular Lipschitz lower estimate .13813981316920124.
 

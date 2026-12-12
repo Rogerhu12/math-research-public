@@ -26,23 +26,23 @@ The first-parent schema must be the exact frozen `ec9` schema and the above deco
 
 ## 2. Frozen entry, reused sources and dependencies
 
-| File | Bytes | SHA-256 |
-|---|---:|---|
-| `geometry_20261115_small_core_p3_inner_root_search.py` | 43,598 | `3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9` |
-| Original model/checks: `geometry_20261114_small_core_resonance.py` | 25,799 | `3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5` |
-| Parent resume provenance: `geometry_20261115_small_core_damped_resume.py` | 15,452 | `ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a` |
-| Parent direction provenance: `geometry_20261115_small_core_damped_search.py` | 13,733 | `1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728` |
+File|Bytes|SHA-256
+-|-:|-
+`geometry_20261115_small_core_p3_inner_root_search.py`|43,598|`3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9`
+Original model/checks: `geometry_20261114_small_core_resonance.py`|25,799|`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`
+Parent resume provenance: `geometry_20261115_small_core_damped_resume.py`|15,452|`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
+Parent direction provenance: `geometry_20261115_small_core_damped_search.py`|13,733|`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`
 
 The new entry imports the pinned original `3b9` model directly. It calls its original `CircleReference.evaluate`, `jacobian`, `description`, `scalar_spec`, `scalar_domain` and `complete_reference_check`. The old `ec9` and `1691` files are retained and checked as actual-parent provenance. Their three-coordinate direction loop is not executed or monkey-patched into the new two-coordinate algorithm.
 
 The source itself pins the original eleven consumed mathematical/provenance files and records those eleven plus its own actual SHA. The Actions workflow retains all original 70 source pins, adds this one source, and keeps the original 78-file public-source restoration. Four original mathematical files are unchanged:
 
-| Input | SHA-256 |
-|---|---|
-| Accepted96 source | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| Original prepared112 mesh/profile | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| Actual full T112 zero slope-J anchor | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| Actual T112 native configuration | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+Input|SHA-256
+-|-
+Accepted96 source|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+Original prepared112 mesh/profile|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+Actual full T112 zero slope-J anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+Actual T112 native configuration|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 Runtime is the existing Python `3.12.14`, NumPy `2.3.5`, SciPy `1.17.0`, python-flint `0.9.0`, with BLAS/OpenMP threads fixed to one. No mathematical package or source is imported by the new entry until its public repository Actions guard passes. The complete computations directory and the original public-source restoration are required; the latter does not replace the topic's independently pinned local scalar sources.
 

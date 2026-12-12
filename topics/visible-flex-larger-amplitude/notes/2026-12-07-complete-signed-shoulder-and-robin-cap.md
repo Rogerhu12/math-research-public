@@ -6,14 +6,14 @@ Session Astra-larger-6b811939-20261207, 2026-12-07 (Asia/Taipei). This records r
 
 The only shared solver dependency is the already published [larger_block_lobatto.js](../computations/larger_block_lobatto.js), Git blob 710c354b01026d712772930d88588ce726ceb6e6. The following complete UTF-8 sources contain their inputs and use only Node built-ins. No generated state, omitted seed, or unpublished function is needed.
 
-|Source|SHA-256|
-|---|---|
-|[larger_signed_layers.js](../computations/larger_signed_layers.js)|8907469e16bbf20c9e5cebb281108c1f239bcec05abe7dc474263a5677e1c2d6|
-|[larger_signed_layer_branches.js](../computations/larger_signed_layer_branches.js)|144660bd240ea608ff8de68a057215fa9a1454b90030eab7d4335b0394245398|
-|[larger_signed_layer_refine.js](../computations/larger_signed_layer_refine.js)|0c96932946666aaf477be3d269b4c0bf776b063900f5b8736f9768ff4782b008|
-|[larger_signed_layer_reciprocal.js](../computations/larger_signed_layer_reciprocal.js)|86cf7193b7a95e08bd7391027e1566efdf057ff55e16f86be6e609da33a6b6f1|
-|[larger_signed_metric.js](../computations/larger_signed_metric.js)|90b78e47f30f0b2b3ac8ee825707e7786122578f52a6942a37124f4ca9c2b68c|
-|[r1381_sphere_mixed.js](../computations/r1381_sphere_mixed.js)|d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964|
+Source|SHA-256
+-|-
+[larger_signed_layers.js](../computations/larger_signed_layers.js)|8907469e16bbf20c9e5cebb281108c1f239bcec05abe7dc474263a5677e1c2d6
+[larger_signed_layer_branches.js](../computations/larger_signed_layer_branches.js)|144660bd240ea608ff8de68a057215fa9a1454b90030eab7d4335b0394245398
+[larger_signed_layer_refine.js](../computations/larger_signed_layer_refine.js)|0c96932946666aaf477be3d269b4c0bf776b063900f5b8736f9768ff4782b008
+[larger_signed_layer_reciprocal.js](../computations/larger_signed_layer_reciprocal.js)|86cf7193b7a95e08bd7391027e1566efdf057ff55e16f86be6e609da33a6b6f1
+[larger_signed_metric.js](../computations/larger_signed_metric.js)|90b78e47f30f0b2b3ac8ee825707e7786122578f52a6942a37124f4ca9c2b68c
+[r1381_sphere_mixed.js](../computations/r1381_sphere_mixed.js)|d99b271d9c1160768c05210d1b6e1ff68d3b5e7af25c5eb96660466453b5b964
 
 The four-layer input is exactly:
 
@@ -44,12 +44,12 @@ The reciprocal waist has the exact full function R=rho(phi), V=0. In contrast, t
 
 Completed numerical evaluations of the literal four-layer word gave:
 
-|Formulation / degree|Actual Cartesian Gram sample|Sampled C times D|Material witness divided by D|
-|---|---:|---:|---:|
-|ordinary n, J=9|.05209916|10.06984|.15803313|
-|reciprocal R,V, J=9|.00643293362|9.63127|below .2|
-|reciprocal R,V, J=12|.00730638845|9.89863|below .2|
-|reciprocal R,V, J=16|.00582012|10.46411|.15650893|
+Formulation / degree|Actual Cartesian Gram sample|Sampled C times D|Material witness divided by D
+-|-:|-:|-:
+ordinary n, J=9|.05209916|10.06984|.15803313
+reciprocal R,V, J=9|.00643293362|9.63127|below .2
+reciprocal R,V, J=12|.00730638845|9.89863|below .2
+reciprocal R,V, J=16|.00582012|10.46411|.15650893
 
 The ordinary J=12 homotopy stalled at fraction .12203125, so that stage did not complete. The reciprocal three-level sequence also does not establish convergence, ppm accuracy, or sufficient thickness. Its final physical weld has a second-jet discrepancy about .007695. The default five-layer coarse endpoint instead returned Gram .004654146666, D 2.263593532, sampled C 4.10499381, C D 9.29203744 and a material ratio .04648429. Its fixed-word J=8/10/12 successors failed the joint error/thickness requirements. A minimum evaluated normal chord is an upper bound on reach, not a lower bound.
 
@@ -84,10 +84,10 @@ The completed 202-station comparison between maximum optical cells .072 and .035
 
 Two further complete sources are supplied:
 
-|Source|SHA-256|
-|---|---|
-|[larger_signed_layer_primitive.js](../computations/larger_signed_layer_primitive.js)|6d1f39ca8382488d9da2668ee2bf63a7db0c56dbbadbf1830449f3941573ac89|
-|[larger_signed_layer_mass.js](../computations/larger_signed_layer_mass.js)|c53a8e724defeb6633abe034c884cd9dc5fe4872956e2f700b42f9cef246e1e5|
+Source|SHA-256
+-|-
+[larger_signed_layer_primitive.js](../computations/larger_signed_layer_primitive.js)|6d1f39ca8382488d9da2668ee2bf63a7db0c56dbbadbf1830449f3941573ac89
+[larger_signed_layer_mass.js](../computations/larger_signed_layer_mass.js)|c53a8e724defeb6633abe034c884cd9dc5fe4872956e2f700b42f9cef246e1e5
 
 The common base keeps the old evaluator as its default. The explicit word option radial_solver=gauss16 selects integralMetric and is used by the new mass command. The optional angular primitive and mass recovery are invoked explicitly; the old replay commands retain their original geometry. The base also fixes the raw unpatched Gram diagnostic to include its actual E-1 term, which is necessary once X_s is supplied by the angular primitive.
 
@@ -131,21 +131,21 @@ All higher prescribed sine modes are exactly zero at every refinement. The outwa
 
 An actual independent native run under Node 24.22.3 used precisely that command and completed all three levels:
 
-|J / radial order / angles / radial steps|Actual spatial Gram sample|Independent sampled det S-K defect|
-|---|---:|---:|
-|4 / 5 / 48 / 80|9.180072482406487e-6|5.136065365571874e-4|
-|6 / 8 / 64 / 100|1.9412706220300897e-8|2.6189629231954115e-6|
-|7 / 12 / 80 / 160|2.1132448889130107e-10|2.1287260842939304e-9|
+J / radial order / angles / radial steps|Actual spatial Gram sample|Independent sampled det S-K defect
+-|-:|-:
+4 / 5 / 48 / 80|9.180072482406487e-6|5.136065365571874e-4
+6 / 8 / 64 / 100|1.9412706220300897e-8|2.6189629231954115e-6
+7 / 12 / 80 / 160|2.1132448889130107e-10|2.1287260842939304e-9
 
 The complete stdout SHA-256 is f3e3e91a21a9bf9ce0b344a9c397ca9e9a54328c100ad831db22cb20c71d17b2. The third returned complementary hoop coefficients begin (1.1358998445514263, .21028932141052156, .0620918151337379). Sampled maximum principal curvature is about 1.4082461026. The actual Gram calculation differentiates spatial positions in the material angular variable; it does not substitute the formal orthonormal frame identity.
 
 All three output meshes have the same 64 angular by 32 radial material grid, 2049 vertices and 4032 faces. Their UV coordinates are identical. The native byte/hash identities are:
 
-|Mesh|Bytes|SHA-256|
-|---|---:|---|
-|cap-j4.obj|323119|59937fdf8668853bc4ad8e5820b740f642151582428bf0e3dcfcc7a5140a756e|
-|cap-j6.obj|323136|f8b0f59d7f50faba8fef634069ed2201fbd3333e2e93a38791e35c4e61bf2621|
-|cap-j7.obj|323135|7e3e294ecd1f35fc19e9d8ac6ae3f0a2352174fc0434bf6c17efe1e4122969be|
+Mesh|Bytes|SHA-256
+-|-:|-
+cap-j4.obj|323119|59937fdf8668853bc4ad8e5820b740f642151582428bf0e3dcfcc7a5140a756e
+cap-j6.obj|323136|f8b0f59d7f50faba8fef634069ed2201fbd3333e2e93a38791e35c4e61bf2621
+cap-j7.obj|323135|7e3e294ecd1f35fc19e9d8ac6ae3f0a2352174fc0434bf6c17efe1e4122969be
 
 These are refinements of one open disk, not three movie times. Floating-point output from a different Node version has a separate identity. A continuous numerical cap certificate and refinement to the original approximately 1e-11 tolerance are still absent.
 
@@ -171,21 +171,21 @@ Run [47778334206](https://github.com/Rogerhu12/math-research-public/actions/runs
 
 The spherical-cap Gram samples were 9.180072481518309e-6, 1.9412706220300897e-8 and 2.1132448889130107e-10. The public check compared every UV and face row across the three 2049-vertex, 4032-face meshes. Its separate output identities are:
 
-|Public mesh|Bytes|SHA-256|
-|---|---:|---|
-|cap-j4.obj|323136|690f565f8128ab996aafc091c0fda235d70eacbc798cba6d7b915ab9a0a66095|
-|cap-j6.obj|323136|f8b0f59d7f50faba8fef634069ed2201fbd3333e2e93a38791e35c4e61bf2621|
-|cap-j7.obj|323136|c19f5939fa273717fa8abe19c212b3cd0868db92f27d8081d869d14a88e47ab4|
+Public mesh|Bytes|SHA-256
+-|-:|-
+cap-j4.obj|323136|690f565f8128ab996aafc091c0fda235d70eacbc798cba6d7b915ab9a0a66095
+cap-j6.obj|323136|f8b0f59d7f50faba8fef634069ed2201fbd3333e2e93a38791e35c4e61bf2621
+cap-j7.obj|323136|c19f5939fa273717fa8abe19c212b3cd0868db92f27d8081d869d14a88e47ab4
 
 The independent metric check returned r/p/K differences 4.440892098500626e-16, 8.881784197001252e-16 and 3.0142555118573e-14 between the two quadrature cell sizes; K+r_ss/r was at most 4.440892098500626e-16 and the spherical closed-form curvature discrepancy was 1.3322676295501878e-15.
 
 The complete new mass chain used precisely the same entire word, including radial_solver=gauss16, at all three resolutions:
 
-|J / cap radial order|Actual Cartesian Gram sample|Sampled C D|Material witness / D|Original physical hoop-mean residual|
-|---|---:|---:|---:|---:|
-|9 / 8|.00039584378048873603|9.647068709523744|.15501958869107213|-1.3232343178499558e-6|
-|12 / 9|.0002516210827846605|9.930055650404451|.15578204101125406|-8.695043231350433e-7|
-|16 / 10|.00015679769118593447|10.445156464354055|.1567414645578376|-1.3017208708181939e-6|
+J / cap radial order|Actual Cartesian Gram sample|Sampled C D|Material witness / D|Original physical hoop-mean residual
+-|-:|-:|-:|-:
+9 / 8|.00039584378048873603|9.647068709523744|.15501958869107213|-1.3232343178499558e-6
+12 / 9|.0002516210827846605|9.930055650404451|.15578204101125406|-8.695043231350433e-7
+16 / 10|.00015679769118593447|10.445156464354055|.1567414645578376|-1.3017208708181939e-6
 
 All retained homotopies reached fraction one. The final retained collocation residuals were 1.1336114338900135e-11, 2.98589450598043e-9 and 4.547031279921505e-9. The J16 physical seam discrepancies in position, first derivative and second derivative were .000011589855247182365, .00026845970303220144 and .009193116151609258. Its diameter sample was 2.59154495341246 and curvature sample 4.030474736932586. The J9 raw unpatched Gram diagnostic, including the corrected radial E term, was .000303816921480448.
 

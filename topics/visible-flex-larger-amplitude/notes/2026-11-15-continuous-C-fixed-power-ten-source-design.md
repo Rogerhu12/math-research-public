@@ -9,14 +9,14 @@
 
 这能在准确表达层保持同一个 $a,a',a''$，不复用 R298 的提前选段、clip 或独立 ap/app 标签。它仍是不同于164/178有限旧基底的目标族：旧参数至多作为明确初猜，旧 mesh、基底表、J、尾响应、merit、FD和域记录均不能改名继承。
 
-| 原件 | 字节 | SHA256 |
-|---|---:|---|
-| [R298](../results/R298-original-finite-Gauss-clip-seam-and-same-target.md) | 15097 | 55f0c6ac9f3b4ecf1ea173c8f62438aac012cda077312128d2596d3abea54af9 |
-| [R300](../results/R300-continuous-nine-control-scalar-family-and-cut-calibration.md) | 20787 | 5df99d5de2296fe830b8a51e76f27ea41cce217dd343a9803f7f1a830fec3147 |
-| [R323](../results/R323-finite-cut-boxes-and-explicit-uniform-dyadic-windows.md) | 8532 | 3830f0cb1b5ecd4bd4382826068721551140392cb3a29639e2cd9bb308e0922d |
-| geometry_20261115_continuous_nine_scalar_factory_v3.py | 42270 | 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e |
-| geometry_20261115_continuous_nine_scalar_numeric_v3.py | 22469 | 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60 |
-| geometry_20261115_continuous_nine_augmented_v3.py | 6138 | d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b |
+原件|字节|SHA256
+-|-:|-
+[R298](../results/R298-original-finite-Gauss-clip-seam-and-same-target.md)|15097|55f0c6ac9f3b4ecf1ea173c8f62438aac012cda077312128d2596d3abea54af9
+[R300](../results/R300-continuous-nine-control-scalar-family-and-cut-calibration.md)|20787|5df99d5de2296fe830b8a51e76f27ea41cce217dd343a9803f7f1a830fec3147
+[R323](../results/R323-finite-cut-boxes-and-explicit-uniform-dyadic-windows.md)|8532|3830f0cb1b5ecd4bd4382826068721551140392cb3a29639e2cd9bb308e0922d
+geometry_20261115_continuous_nine_scalar_factory_v3.py|42270|0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e
+geometry_20261115_continuous_nine_scalar_numeric_v3.py|22469|7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60
+geometry_20261115_continuous_nine_augmented_v3.py|6138|d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b
 
 这些文本已实际读取并作字节身份计算，未导入、构造或执行任何数学模块。
 
@@ -26,11 +26,11 @@
 
 准确 factory 的 build_expression 构造：
 
-| 零基索引 | 物理支持 | 准确来源 |
-|---|---|---|
-| 0 | $[\ell_0,\ell_0+w_0]\Subset(0,L_0)$ | 原真实 first_support 的 left/stored_width |
-| 1 | $[L_0,L_0+\delta_A]$ | tree.constant(end) 与 tree.constant(da) |
-| 2 | $[S_1,S_1+L_C]$ | 同一表达树的 $S_1=L_0+\delta_A$ 与准确 $L_C$ |
+零基索引|物理支持|准确来源
+-|-|-
+0|$[\ell_0,\ell_0+w_0]\Subset(0,L_0)$|原真实 first_support 的 left/stored_width
+1|$[L_0,L_0+\delta_A]$|tree.constant(end) 与 tree.constant(da)
+2|$[S_1,S_1+L_C]$|同一表达树的 $S_1=L_0+\delta_A$ 与准确 $L_C$
 
 故本设计固定
 $$

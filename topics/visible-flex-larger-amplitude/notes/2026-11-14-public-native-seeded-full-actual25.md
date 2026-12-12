@@ -4,16 +4,16 @@
 
 ## 1. 本次实际身份
 
-|项|实际值|
-|---|---|
-|Run|[43607404925](https://github.com/Rogerhu12/math-research-public/actions/runs/43607404925)|
-|Job|`132484959081`，`Mainline nativeseed`|
-|Source|`4d384dc563749e7e8b9680e234fbb1b61251873a`|
-|Artifact|`14118968502`，`visible-mainline-nativeseed-43607404925-1`|
-|Artifact ZIP|`2,449,354` B；SHA256 `480f69d0efa896e754af1ff24b4475886246353fe4e0e799f0c8729c86df94bb`|
-|输出子目录|`native-actual23-seeded-full`|
-|Python entry SHA|`afa2588db686ba54b3e434e0ddf40503a74061ecd5fa389dbb41ced7a0b085c7`|
-|Hook SHA|`22fa88aaaf2385a34dc3a373138f1b7fec08c903fd7151717b1f3dfb4d707e8d`|
+项|实际值
+-|-
+Run|[43607404925](https://github.com/Rogerhu12/math-research-public/actions/runs/43607404925)
+Job|`132484959081`，`Mainline nativeseed`
+Source|`4d384dc563749e7e8b9680e234fbb1b61251873a`
+Artifact|`14118968502`，`visible-mainline-nativeseed-43607404925-1`
+Artifact ZIP|`2,449,354` B；SHA256 `480f69d0efa896e754af1ff24b4475886246353fe4e0e799f0c8729c86df94bb`
+输出子目录|`native-actual23-seeded-full`
+Python entry SHA|`afa2588db686ba54b3e434e0ddf40503a74061ecd5fa389dbb41ced7a0b085c7`
+Hook SHA|`22fa88aaaf2385a34dc3a373138f1b7fec08c903fd7151717b1f3dfb4d707e8d`
 
 入口与改变范围见 [独立 native seeded solve 接口](2026-11-14-native-candidate-seeded-solve-interface.md)。本次只在原首次请求的 `let initial,predicted=false` 后恢复并赋入 [actual23](2026-11-14-public-same-RK-candidate-v3-actual23.md) 完整候选，设置 `predicted=true`。原数学 worker、原 solve、所有十个 trials、原域、原容差 `2e-9`、完整 DN Jacobian/audit 请求均未更改。
 
@@ -23,23 +23,23 @@
 
 原 trace 的实际顺序为：
 
-|UTC|原事件与返回值|
-|---|---|
-|14:56:50.579|`request`，call 1，完整 H、Jacobian 与 audit 均请求|
-|14:56:50.671|唯一 `actual23_complete_candidate_initial_assignment`，577×224 状态，恢复 9,546 个负零|
-|15:07:36.946|iteration 0 的原 `evaluate(...,true,...)` 返回，`elapsed_ms=646367`|
-|15:08:12.227|原 `correction` 完成，`elapsed_ms=681648`，写下原程序的 `chartCondition`|
-|15:08:14.985—15:08:40.245|原十个 trial 全部触发守卫拒绝|
-|15:08:40.246|原失败事件：`Error: multiple-shooting line search failed at 0.04177307820740199`|
+UTC|原事件与返回值
+-|-
+14:56:50.579|`request`，call 1，完整 H、Jacobian 与 audit 均请求
+14:56:50.671|唯一 `actual23_complete_candidate_initial_assignment`，577×224 状态，恢复 9,546 个负零
+15:07:36.946|iteration 0 的原 `evaluate(...,true,...)` 返回，`elapsed_ms=646367`
+15:08:12.227|原 `correction` 完成，`elapsed_ms=681648`，写下原程序的 `chartCondition`
+15:08:14.985—15:08:40.245|原十个 trial 全部触发守卫拒绝
+15:08:40.246|原失败事件：`Error: multiple-shooting line search failed at 0.04177307820740199`
 
 原 iteration 0 的实际读数：
 
-|量|值|
-|---|---:|
-|原归一残差 `norm`|`0.04177307820740199`|
-|原 withJac 返回 `minA`|`0.9999999999759498`|
-|原 withJac 返回 `minD`|`0.9999999999999858`|
-|原 correction 报告 `chartCondition`|`8.810946110232247e59`|
+量|值
+-|-:
+原归一残差 `norm`|`0.04177307820740199`
+原 withJac 返回 `minA`|`0.9999999999759498`
+原 withJac 返回 `minD`|`0.9999999999999858`
+原 correction 报告 `chartCondition`|`8.810946110232247e59`
 
 该 `norm` 与 actual23 的完整原 no-J norm **数值完全相同**。因此，本次保留了已观察到的初猜改善，并且原带 Jacobian 的基态评估真实返回了同一残差和上述分支余量。这里的带 Jacobian **stage flow 评估**不等于最终已返回完整切口 `heightJetJacobian`。
 
@@ -79,14 +79,14 @@ original far      395804bb32582680dd544c6278862f51919c7598b3a1a526f1194f18deffda
 
 关键输出身份：
 
-|文件|SHA256|
-|---|---|
-|`result.json`|`f5f4acdb055c6964fd591ac2da566bc581607b1d32ebc8096af557f4a3f8abbf`|
-|`native_0001.json.gz`|`b836abc69da476967d3b464462fed55f90f10a54d966dd7d1a1fc379f0a55ddc`|
-|`native_iteration.json.gz`|`2e7edf5566f6cd80f7217d8e6a07d3c64d3f3a88050b8e11d782b5c8415d07a5`|
-|`native_trace.jsonl`|`dd1ddbbc7c00911c354fe34baadad331b3145b7cfbdc0c151a08628522b21218`|
-|`native_trials.jsonl`|`6bb65a50911bd095c70985bbbdaa321d21d495e808881f7cff05f5f682470f57`|
-|`seed-binding.json`|`5a60e750c9fae905ee7351d94b66bfb7eb86944c264da05ed37ea1116589355e`|
+文件|SHA256
+-|-
+`result.json`|`f5f4acdb055c6964fd591ac2da566bc581607b1d32ebc8096af557f4a3f8abbf`
+`native_0001.json.gz`|`b836abc69da476967d3b464462fed55f90f10a54d966dd7d1a1fc379f0a55ddc`
+`native_iteration.json.gz`|`2e7edf5566f6cd80f7217d8e6a07d3c64d3f3a88050b8e11d782b5c8415d07a5`
+`native_trace.jsonl`|`dd1ddbbc7c00911c354fe34baadad331b3145b7cfbdc0c151a08628522b21218`
+`native_trials.jsonl`|`6bb65a50911bd095c70985bbbdaa321d21d495e808881f7cff05f5f682470f57`
+`seed-binding.json`|`5a60e750c9fae905ee7351d94b66bfb7eb86944c264da05ed37ea1116589355e`
 
 ## 4. 当前缺口与下一项有因检查
 

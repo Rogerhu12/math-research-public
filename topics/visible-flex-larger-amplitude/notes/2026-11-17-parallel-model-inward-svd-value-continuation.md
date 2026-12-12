@@ -32,17 +32,17 @@ $U$、原327项母值与109项 $c_{\rm parent}$ 全程固定；没有随 Newton 
 
 实际求解保持 `tol=1e-8, bc_tol=1e-11, max_nodes=1800`。510节点，1次外迭代；第一次完整 QR 的约化条件数为 $6.84932980167\times10^7$。接受三个 $\alpha=1$ 的 Newton 步，约44.923秒后成功，无需加节点。
 
-| 终态量 | 实际结果 |
-|---|---:|
-| 完整 collocation RMS | $9.3688564006614\times10^{-9}$ |
-| 109项组合对固定目标的最大残差 | $4.319644541989073\times10^{-12}$ |
-| 109项组合函数值最大绝对值 | $.00007654312734257256$ |
-| 全327项原始谱最大绝对值 | $.00010623419066030799$ |
-| 原始R谱最大绝对值 | $.00010623419066030799$ |
-| 原始T谱最大绝对值 | $.000015233317835459494$ |
-| 原始Z谱最大绝对值 | $.00000782140745627725$ |
-| 采样 core $\rho_{\min}$ | $.16601838127643642$ |
-| 轴向 core gap | $.9599974531114652$ |
+终态量|实际结果
+-|-:
+完整 collocation RMS|$9.3688564006614\times10^{-9}$
+109项组合对固定目标的最大残差|$4.319644541989073\times10^{-12}$
+109项组合函数值最大绝对值|$.00007654312734257256$
+全327项原始谱最大绝对值|$.00010623419066030799$
+原始R谱最大绝对值|$.00010623419066030799$
+原始T谱最大绝对值|$.000015233317835459494$
+原始Z谱最大绝对值|$.00000782140745627725$
+采样 core $\rho_{\min}$|$.16601838127643642$
+轴向 core gap|$.9599974531114652$
 
 全部327项原谱单独留在最终输出中；不能把109项组合的残差当成所有遗漏速度已经消失。由于高阶 core 变化，原约 `.9600010` 的 gap 亦有微小变化，本场不能无条件继续使用 `.96` 作为严格下界。
 
@@ -70,12 +70,12 @@ $$
 
 其复用的 only-Z 基础 driver 为 `d6b9f58cf75f2e9dc0aa6777263d901edd71f4e5216eff3bbe82c59c8782b4eb`；全过程没有修改它。
 
-| 固定输入 | SHA256 |
-|---|---|
-| `parallel-inward0997-reachable-rows.json` | `295b6d9e54d9d23d6b3c6934f94d8d0b1e4c0849ac4bf0ea15a0ac04231c6a32` |
-| `parallel-inward0997-svd-boundary.json` | `51df267686fe6b4336a9ba0c3252069956d93a180fe6a7fca7159bedd98e949a` |
-| `parallel-inward0997-svd-boundary.arrays.npz` | `526ccc77a5fcd2cf77b7968c691617945820dc4ee6eb44fc3bfdd8192f9ebccb` |
-| U 的 little-endian float64/C-order 字节 | `31afd5135a6f09fcc5b2efa501a2e7e87bf10f3675e8c44923b943b89a3003da` |
+固定输入|SHA256
+-|-
+`parallel-inward0997-reachable-rows.json`|`295b6d9e54d9d23d6b3c6934f94d8d0b1e4c0849ac4bf0ea15a0ac04231c6a32`
+`parallel-inward0997-svd-boundary.json`|`51df267686fe6b4336a9ba0c3252069956d93a180fe6a7fca7159bedd98e949a`
+`parallel-inward0997-svd-boundary.arrays.npz`|`526ccc77a5fcd2cf77b7968c691617945820dc4ee6eb44fc3bfdd8192f9ebccb`
+U 的 little-endian float64/C-order 字节|`31afd5135a6f09fcc5b2efa501a2e7e87bf10f3675e8c44923b943b89a3003da`
 
 两个算子源分别为 `875969591ef9a73bc22ff0ddccf9ce1e900fd7b83a736188c93e8e6ff01d51ce`、`38d9a9924a452506135e9bd049e911bba98f59ba5b01e575415c40e39891de98`。driver核对上述母父、报告、数组、U字节、原母向量与源身份后才启动。运行前 definition（其中同时保存实际初始 probe）在仓库外 `parallel-model-inward-svd-b63of64.json.gz.solver.definition.json`，SHA256 `05ce2708bfe7adeaa4159d824cf5933c0d41ed7ba9e9c171a90ca93f0bd72418`。
 

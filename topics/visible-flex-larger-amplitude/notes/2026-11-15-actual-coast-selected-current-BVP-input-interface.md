@@ -16,22 +16,22 @@
 
 本次更新同路径 [geometry_20261115_accurate_coast_selected_bvp_inputs.py](../computations/geometry_20261115_accurate_coast_selected_bvp_inputs.py)：
 
-|项目|完整身份|
-|---|---|
-|新源码|34,871 B；SHA256 e5ab2a8cd5e6f787b9ef37121b1adfba9ea3236ee227b93f31f1f78577b494f2；blob 5dabcf646c9589c3e7bb67d5348023c4f834a821|
-|已发表基线|commit ba74d562d06244ce31100eb2fd1b3c99b0ad3ee1，同路径；21,230 B；SHA256 37ea635a6673e6cac3b41622ae3557075904184d6371c48385e335afaa43c6cf；blob 7a7e7b7e76d1cf71ab63f3963c2fec2df835c48d|
-|完整源码差异|20,585 B；SHA256 72ed66c0ae3cc52a56e2f892bbbcd9e5eaa537bea97642231a2371c5963caf5f；临时审阅 blob 4e4e769b5ad03396cd2e523b3244025e254b66ff，可由两版源码重得，不要求另存仓库|
-|原已发表接口|同本文路径，14,723 B；SHA256 2f53b04d3c94f71e0add4a875cadb63b571b36b3260a7924ad1fb665bdd8e4f6；包含原 root 补记，不以更早短稿冒基线|
-|数学依据|R383，17,682 B；SHA256 71b1b3061c0cf613237fa2fb1f6fc622f267f353e9e3486376ca63d6f058b4ed|
+项目|完整身份
+-|-
+新源码|34,871 B；SHA256 e5ab2a8cd5e6f787b9ef37121b1adfba9ea3236ee227b93f31f1f78577b494f2；blob 5dabcf646c9589c3e7bb67d5348023c4f834a821
+已发表基线|commit ba74d562d06244ce31100eb2fd1b3c99b0ad3ee1，同路径；21,230 B；SHA256 37ea635a6673e6cac3b41622ae3557075904184d6371c48385e335afaa43c6cf；blob 7a7e7b7e76d1cf71ab63f3963c2fec2df835c48d
+完整源码差异|20,585 B；SHA256 72ed66c0ae3cc52a56e2f892bbbcd9e5eaa537bea97642231a2371c5963caf5f；临时审阅 blob 4e4e769b5ad03396cd2e523b3244025e254b66ff，可由两版源码重得，不要求另存仓库
+原已发表接口|同本文路径，14,723 B；SHA256 2f53b04d3c94f71e0add4a875cadb63b571b36b3260a7924ad1fb665bdd8e4f6；包含原 root 补记，不以更早短稿冒基线
+数学依据|R383，17,682 B；SHA256 71b1b3061c0cf613237fa2fb1f6fc622f267f353e9e3486376ca63d6f058b4ed
 
 原4个直接依赖逐字不变：
 
-|文件|字节 / SHA256|
-|---|---|
-|geometry_20261115_continuous_nine_scalar_factory_v3.py|42,270 / 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e|
-|geometry_20261115_continuous_nine_scalar_numeric_v3.py|22,469 / 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60|
-|geometry_20261115_continuous_C_full112_binding.py|42,658 / c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952|
-|geometry_20261115_current_C_riccati_full453_physical_dn.py|63,057 / 76c51a05c8ce40f78225aa3bfbd5db2b1ac39e0d6fb7f8b84f02e0dfaafd122f|
+文件|字节 / SHA256
+-|-
+geometry_20261115_continuous_nine_scalar_factory_v3.py|42,270 / 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e
+geometry_20261115_continuous_nine_scalar_numeric_v3.py|22,469 / 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60
+geometry_20261115_continuous_C_full112_binding.py|42,658 / c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952
+geometry_20261115_current_C_riccati_full453_physical_dn.py|63,057 / 76c51a05c8ce40f78225aa3bfbd5db2b1ac39e0d6fb7f8b84f02e0dfaafd122f
 
 原 BVP 模板仍为 current-C-riccati-full453-physical-DN179-recipe.json，10,294 B / d926cecf92f35cf4c7ae8cc86ad243287846d73df98c78e8ba1005c568ab8811，source commit ccf1b02341f365e4b6eff5d5eeeba9be2b0487ad。实际 selection producer 的最终源码身份由未来公开 request pin 及必需 CLI 参数绑定；不在这里预填尚未实际产生的结果身份。
 
@@ -55,16 +55,16 @@ R386 对 βp 给出的可行缩放论证与此兼容；β 的实际选择不会�
 
 ## 4. 源码执行的字段分层
 
-|层|必须比较或保内部一致的内容|不要求跨运行相同、但各自保存的证据|
-|---|---|---|
-|准确 C 来源|f12f及9aa0/0040祖先；原公式源集合的完整 bytes/SHA；原 config/calibration_ledger/stored_reference 三输入的 bytes/SHA及原 decoded 身份；原 source revision|file路径、checkout、source-origin 文档位置、runtime与工作预算|
-|原数学 C|完整160浅段表、physical_parameters、冻结 warp、原 fingerprints、原 calibration interpretation、完整 convention|积分面板/叶数、误差宽度、计时、resource 状态和具体输出文件|
-|全根族|original-exact-root-family；对 half-to-two 内所有原根的统一包围；原根存在性；未数值挑根、未重选warp、未把自然外半径改为nominal cut等原声明；chosen_root_scope同值|某次 root-family 包围账本、自然外半径盒、query result SHA|
-|准确 cut|definition.cut_radius、physical.rCut、original_binary_cut.exact_rational；完整点 query 的原 id/index/kind、左右闭端点；cuff坐标|其他查询的执行情况、完整 query 文件路径和实际 SHA|
-|准确 core|geometry_pointer、selected_geometry_canonical_sha256、a9a25d准确 shared-jet 源、core_end；全部准确多项式由DAG/pieces再次保留|承载 geometry 的完整外层文件名和其他元数据；两份完整原文件 receipt 仍各自保留|
-|原 R323 recipe|同一真实 selected recipe 的 bytes/SHA；准确κ、d、δA、δB、core_end/cut、first_support.left及stored_width、collar_mode、root_choice和九有理点|两次 factory 的域报告、计时、输出路径|
-|完整表达式|schema/source/exact_definition、参数顺序、全部 expression_nodes/pieces/local_interval、three_true_supports、derived_expression_roots及原语义flags、R300证明身份|actual_enclosure_leaves、construction_conditions的实际边界、base_domain 工作报告|
-|每个实际来源|各自 selection/recipe/definition/factory result/C input/读回之间的完整原身份绑定|不覆盖旧 run/source，不把旧 result 改标签为新结果|
+层|必须比较或保内部一致的内容|不要求跨运行相同、但各自保存的证据
+-|-|-
+准确 C 来源|f12f及9aa0/0040祖先；原公式源集合的完整 bytes/SHA；原 config/calibration_ledger/stored_reference 三输入的 bytes/SHA及原 decoded 身份；原 source revision|file路径、checkout、source-origin 文档位置、runtime与工作预算
+原数学 C|完整160浅段表、physical_parameters、冻结 warp、原 fingerprints、原 calibration interpretation、完整 convention|积分面板/叶数、误差宽度、计时、resource 状态和具体输出文件
+全根族|original-exact-root-family；对 half-to-two 内所有原根的统一包围；原根存在性；未数值挑根、未重选warp、未把自然外半径改为nominal cut等原声明；chosen_root_scope同值|某次 root-family 包围账本、自然外半径盒、query result SHA
+准确 cut|definition.cut_radius、physical.rCut、original_binary_cut.exact_rational；完整点 query 的原 id/index/kind、左右闭端点；cuff坐标|其他查询的执行情况、完整 query 文件路径和实际 SHA
+准确 core|geometry_pointer、selected_geometry_canonical_sha256、a9a25d准确 shared-jet 源、core_end；全部准确多项式由DAG/pieces再次保留|承载 geometry 的完整外层文件名和其他元数据；两份完整原文件 receipt 仍各自保留
+原 R323 recipe|同一真实 selected recipe 的 bytes/SHA；准确κ、d、δA、δB、core_end/cut、first_support.left及stored_width、collar_mode、root_choice和九有理点|两次 factory 的域报告、计时、输出路径
+完整表达式|schema/source/exact_definition、参数顺序、全部 expression_nodes/pieces/local_interval、three_true_supports、derived_expression_roots及原语义flags、R300证明身份|actual_enclosure_leaves、construction_conditions的实际边界、base_domain 工作报告
+每个实际来源|各自 selection/recipe/definition/factory result/C input/读回之间的完整原身份绑定|不覆盖旧 run/source，不把旧 result 改标签为新结果
 
 三原 C 输入及原公式源仍比较完整字节身份，只有 receipt.file 不作为准确系数。core 的数学核是明确选中的 canonical geometry、pointer 和固定准确构造源；完整承载文件 receipt 不丢，只不强迫两个外层文件的无关元数据相同。
 
@@ -120,15 +120,15 @@ c0bda bind_definition 和76c51 bind_current_native 中原强绑定仍逐字不�
 
 适配器不联网，只读实际文件和明确SHA：
 
-|输入|原责任|
-|---|---|
-|selection summary及SHA|实际180必要摘要、原完整419/全根族范围及selected point|
-|selection source及SHA|当次实际producer源码，未来request明确pin|
-|selected recipe/definition|原selected记录绑定的完整实际文件|
-|factory目录/result SHA|当前job用相同recipe真实运行原0d893后的完整结果|
-|原179 BVP模板|固定d926cecf，完整原算法/初猜/资源合同|
-|code目录|原4个直接依赖源码字节核对；不冒完整科学闭包已经运行|
-|后继请求号|CLI明确给定，不用179/180冒未来run|
+输入|原责任
+-|-
+selection summary及SHA|实际180必要摘要、原完整419/全根族范围及selected point
+selection source及SHA|当次实际producer源码，未来request明确pin
+selected recipe/definition|原selected记录绑定的完整实际文件
+factory目录/result SHA|当前job用相同recipe真实运行原0d893后的完整结果
+原179 BVP模板|固定d926cecf，完整原算法/初猜/资源合同
+code目录|原4个直接依赖源码字节核对；不冒完整科学闭包已经运行
+后继请求号|CLI明确给定，不用179/180冒未来run
 
 原CLI保持：
 

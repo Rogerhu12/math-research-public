@@ -14,15 +14,15 @@
 
 下面七个运行／请求正文与本接口组成八件发布包。R423 proof独立登记；新header也可先作为R423的源码结论发布，199仍逐字pin它。
 
-|文件 basename|UTF-8 字节|SHA256|
-|---|---:|---|
-|`geometry_20261115_native_preassembled_namespace_qualified_trace128.hpp`|24775|`f82cd9504fc7396664941a76e687abd489aae8766482977c80a675c9e9a9b9ae`|
-|`geometry_20261115_native_simd_namespace_qualified_final128.py`|31607|`5ccfbf1344c2d524c2a74262ff481db0d4d36c363a16f7edec90ecd0102f19a3`|
-|`geometry_20261115_native_simd_namespace_qualified_final128_bridge.mjs`|15775|`8462ff0e94afb00a4681c1ee5d65aeb1d2aff1424f92430067fc0a5c0a419841`|
-|`geometry_20261115_native_simd_namespace_qualified_final128_same_job.py`|38369|`d01fb2edc7af8503fc39b5bfde9d8019de22d197f81138a23e84ae077815b476`|
-|`root_20261115_native_simd_namespace_qualified128_necessary.py`|37555|`0e494660309d7c8e001eeb51c3809e268ce0df299643863bd93be3eb5dbb9b84`|
-|`public-native-simd-namespace-qualified-final128-request.json`|67933|`7901f228bef74811d70e93fefe3eb8bc8e70675bfc4ffcc2d841112d889125d5`|
-|`visible-larger-public-native-simd-namespace-qualified-final128.yml`|31493|`08427667b607b75f7431144d58d3269d955dd5b903cd4f0845aa99f34657133b`|
+文件 basename|UTF-8 字节|SHA256
+-|-:|-
+`geometry_20261115_native_preassembled_namespace_qualified_trace128.hpp`|24775|`f82cd9504fc7396664941a76e687abd489aae8766482977c80a675c9e9a9b9ae`
+`geometry_20261115_native_simd_namespace_qualified_final128.py`|31607|`5ccfbf1344c2d524c2a74262ff481db0d4d36c363a16f7edec90ecd0102f19a3`
+`geometry_20261115_native_simd_namespace_qualified_final128_bridge.mjs`|15775|`8462ff0e94afb00a4681c1ee5d65aeb1d2aff1424f92430067fc0a5c0a419841`
+`geometry_20261115_native_simd_namespace_qualified_final128_same_job.py`|38369|`d01fb2edc7af8503fc39b5bfde9d8019de22d197f81138a23e84ae077815b476`
+`root_20261115_native_simd_namespace_qualified128_necessary.py`|37555|`0e494660309d7c8e001eeb51c3809e268ce0df299643863bd93be3eb5dbb9b84`
+`public-native-simd-namespace-qualified-final128-request.json`|67933|`7901f228bef74811d70e93fefe3eb8bc8e70675bfc4ffcc2d841112d889125d5`
+`visible-larger-public-native-simd-namespace-qualified-final128.yml`|31493|`08427667b607b75f7431144d58d3269d955dd5b903cd4f0845aa99f34657133b`
 
 前五个源的仓库路径均在 `topics/visible-flex-larger-amplitude/computations/`；request同目录；workflow在 `.github/workflows/`；本接口在topic `notes/`。完整 `publication-files.json` 另给每件实际路径、blob与本地字节身份，供root发布；不向Git提交这份工作清单或可重算原输出。
 
@@ -40,17 +40,17 @@
 
 直接复用的核心身份如下：
 
-|角色|SHA256|
-|---|---|
-|196 SIMD数学 header|`b183eeecf4f3009bf202dd0f465c8d4fdb17d8cc0ce14bb90d1ed5e6ecf485ac`|
-|196 SIMD stage C++|`b6537c6ce86754a6a2a75eb928e543a7083fa2311eb70a4764066f2a70dda91a`|
-|R405完整113bit／wide／RN kernel|`5c2a0cb17c5fedfa5fe98b193d586b2e82171de20ddc61bcbfdf04ec556329fc`|
-|R414 signed even／odd SIMD kernel|`1695b945c706523036ab85d46e1db89494719ff1b5a86efe469c39d696a556e6`|
-|原190 recorded header基线|`b16fac2b38cc873da63a759f505fde7ccf5b3b6fd9bd0f709647b65be78a7dc8`|
-|共享186 hoisted primal／fallback header|`ab246a536ba65399174aeafb56582d398c648700c51e5b0d3b11c29090c2ec4d`|
-|通用R305 fallback原源|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`|
-|原v2 JSON／统计名限定shim|`5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`|
-|持久128 C++ owner|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`|
+角色|SHA256
+-|-
+196 SIMD数学 header|`b183eeecf4f3009bf202dd0f465c8d4fdb17d8cc0ce14bb90d1ed5e6ecf485ac`
+196 SIMD stage C++|`b6537c6ce86754a6a2a75eb928e543a7083fa2311eb70a4764066f2a70dda91a`
+R405完整113bit／wide／RN kernel|`5c2a0cb17c5fedfa5fe98b193d586b2e82171de20ddc61bcbfdf04ec556329fc`
+R414 signed even／odd SIMD kernel|`1695b945c706523036ab85d46e1db89494719ff1b5a86efe469c39d696a556e6`
+原190 recorded header基线|`b16fac2b38cc873da63a759f505fde7ccf5b3b6fd9bd0f709647b65be78a7dc8`
+共享186 hoisted primal／fallback header|`ab246a536ba65399174aeafb56582d398c648700c51e5b0d3b11c29090c2ec4d`
+通用R305 fallback原源|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`
+原v2 JSON／统计名限定shim|`5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`
+持久128 C++ owner|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
 
 新header只在原第353–354行的三个实际调用前增加 `preassembled_trace128::`，总增69字节。将字段0／1／2的三个新词各逆换一次，全部正文恢复原24706字节b16。声明、原hoisted委托、primal、finite检查、C方向残差、两三角回代、所有stage／column循环、root／RHS／RK数学均不改变。
 
@@ -108,18 +108,18 @@ necessary reader现在准确检查 `request["request_number"]==199`，形成正�
 
 本请求完整保原196资源对象，未延长预算、缩列或减stage：
 
-|范围|原合同|
-|---|---:|
-|全局source factory／fresh64／owner／四组件总钟|19200秒|
-|owner请求上限／fresh replay预留|6000／1200秒|
-|stage科学cap／额外分配|8000／345秒|
-|boundary科学cap／额外分配|600／720秒|
-|endpoint科学cap／额外分配|600／345秒|
-|独立audit科学cap／额外分配|1800／345秒|
-|读回清理预留|120秒|
-|threads／QR workers／factor cap|4／2／2147483648字节|
-|science step／job|330／350分钟|
-|原规则同步周期|2700秒|
+范围|原合同
+-|-:
+全局source factory／fresh64／owner／四组件总钟|19200秒
+owner请求上限／fresh replay预留|6000／1200秒
+stage科学cap／额外分配|8000／345秒
+boundary科学cap／额外分配|600／720秒
+endpoint科学cap／额外分配|600／345秒
+独立audit科学cap／额外分配|1800／345秒
+读回清理预留|120秒
+threads／QR workers／factor cap|4／2／2147483648字节
+science step／job|330／350分钟
+原规则同步周期|2700秒
 
 这是同一个monotonic绝对deadline，从fresh64前开始计费，源码恢复、当前J／R273、packet和组件实际编译全部计入；不通过换入口重设。组件总分配包含绑定、编译及内部读回，科学C++ cap另保，独立audit预留仍影响实际剩余分配。未完成可以是资源、数值或工程，依原实际字段区分；不预填能完成8000秒内全部576×224。
 

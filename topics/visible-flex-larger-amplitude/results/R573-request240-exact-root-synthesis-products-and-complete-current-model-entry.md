@@ -18,25 +18,25 @@
 
 下表列最终生成器、完整来源计划、完整请求和工作流。证明自身最终 bytes/SHA 由交接 manifest 记录，避免自引用；manifest 仅用于传递，不是新的科学输入。
 
-|交付件|完整 bytes|SHA-256|
-|---|---|---|
-|`root_20261116_live128_synthesis_product_projected_source_views.py`|38611|`3bb1084dfb44d675db8f186b138c5fb68ac6da9a1978f25c013e2bc5609f9cf2`|
-|`notes/r573-live128-synthesis-product-projected-model-complete-source-plan.json`|82812|`85fdec3e86821a8a6f85828bbf399347fbd7c3d57e97ab2ad1404561945974ed`|
-|`public-live128-root-synthesis-product-projected-model-original-full112-FD-fullDN-request.json`|97177|`e4ad6178a06d2cf270f3469c4cbcce4747c8876e7c95c50f829be58c9f6c437a`|
-|`.github/workflows/visible-larger-public-live128-root-synthesis-product-projected-model-original-fullDN.yml`|24295|`722ef48081d5d6e4ee58c9a77cf376832682ab050c4e04fb4e71596d4fafeca6`|
+交付件|完整 bytes|SHA-256
+-|-|-
+`root_20261116_live128_synthesis_product_projected_source_views.py`|38611|`3bb1084dfb44d675db8f186b138c5fb68ac6da9a1978f25c013e2bc5609f9cf2`
+`notes/r573-live128-synthesis-product-projected-model-complete-source-plan.json`|82812|`85fdec3e86821a8a6f85828bbf399347fbd7c3d57e97ab2ad1404561945974ed`
+`public-live128-root-synthesis-product-projected-model-original-full112-FD-fullDN-request.json`|97177|`e4ad6178a06d2cf270f3469c4cbcce4747c8876e7c95c50f829be58c9f6c437a`
+`.github/workflows/visible-larger-public-live128-root-synthesis-product-projected-model-original-fullDN.yml`|24295|`722ef48081d5d6e4ee58c9a77cf376832682ab050c4e04fb4e71596d4fafeca6`
 
 
 完整 R565/request237 正式来源：`99347c619e66946b758f6f731ce0a4f76d41fa9e`。祖先请求 public-live128-root-lifted-product-projected-model-original-full112-FD-fullDN-request.json 为96574 B / fff570a800581ed22887734b467ad1b368cdd8d17d9df04ba49ad1e05c6bf605；祖先生成器38098 B / ee6bad1b586c77e94e54714ecff05a980ce9ad11bc50658a55583fd372ddc6f2；祖先 plan71039 B / 6d6ff7d6f95f83e809fc0e260765a47185011ca86e2cc62c0a4dcf544f9789f1。当前生成器实际读取并核这三件全文；祖先 request 数、schema、432个总 pin、75个生成 pin及 R534 core plan 全部核对。
 
 R572 执行源和两件实际 include 的独立身份如下。两件 include 由公开 Actions 从完整 plan 生成；不把它们假作已在 Git 的公开文件。
 
-|R572 来源|bytes|SHA-256|
-|---|---|---|
-|`root_20261116_exact_root_synthesis_products.hpp`|2380|`a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a`|
-|`root_20261116_exact_root_synthesis_products.py`|20999|`cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf`|
-|`notes/R572-exact-root-synthesis-products-complete-source-plan.json`|14796|`25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64`|
-|`root_20261116_exact_root_synthesis_products_primal128.cpp`|27592|`8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a`|
-|`root_20261116_exact_root_synthesis_products_trace128.cpp`|36252|`138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb`|
+R572 来源|bytes|SHA-256
+-|-|-
+`root_20261116_exact_root_synthesis_products.hpp`|2380|`a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a`
+`root_20261116_exact_root_synthesis_products.py`|20999|`cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf`
+`notes/R572-exact-root-synthesis-products-complete-source-plan.json`|14796|`25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64`
+`root_20261116_exact_root_synthesis_products_primal128.cpp`|27592|`8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a`
+`root_20261116_exact_root_synthesis_products_trace128.cpp`|36252|`138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb`
 
 
 R572 原 compiler 插口仍是 geometry_20261115_native_persistent128.py，43371 B / 767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322。原 compile_owner 函数3860 B / be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d；本次明确派生函数7525 B / 898388a3dbcae98c950496bbfa705e2cfa1241f979a6c170f960a3370efa5957。持久 CPP 22364 B / 7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd 本体原字保留。实际 include、compiler 函数和来源 receipt 分别有新身份，不重标为原 primal/trace 字节未变。
@@ -45,49 +45,49 @@ R572 原 compiler 插口仍是 geometry_20261115_native_persistent128.py，43371
 
 来源集合是可审查的有限明确集合：
 
-|集合|public|generated|总数|
-|---|---:|---:|---:|
-|完整原237|357|75|432|
-|R572 新 header/adapter|2|0|2|
-|本条生成器|1|0|1|
-|本条十 caller|0|10|10|
-|R572 两 include|0|2|2|
-|当前完整并集|360|87|447|
+集合|public|generated|总数
+-|-:|-:|-:
+完整原237|357|75|432
+R572 新 header/adapter|2|0|2
+本条生成器|1|0|1
+本条十 caller|0|10|10
+R572 两 include|0|2|2
+当前完整并集|360|87|447
 
 原432每个 basename→完整SHA逐值保持，不删除被当前链替代的历史源。原75个生成文件仍由真正祖先生成器在本 job 重建，不从公共 Git fetch一个不存在的生成文件，也不只把计数当递归导入完整性证明。
 
 十个 caller 的每个 baseline、完整 before/after 字面、准确 occurrence count、输出 bytes/SHA 都在本条 plan。总61条文字替换，完整展开364421 B仅在 Actions。逆序替换能恢复每个完整冻结 baseline；这是有限字节计划的声明，不是新增科学测试或原门。client/fullDN 的旧来源更新块完整保留，再追加当前来源，旧 pin 不因新名字而消失。
 
-|真实角色|生成文件|bytes|SHA-256|完整 literal 数|
-|---|---|---|---|---|
-|owner|`geometry_20261116_live128_synthesis_product_projected_same_call_owner.py`|26666|`2af373696034e49f61e6dcc49707e668ed60d600b5a4f9dbf0d71d85cd24ad17`|9|
-|system|`exact_20261116_live128_synthesis_product_projected_current576_system.py`|29077|`b196cd850f00bfba64a3bda44f129cc2c290fb73bd5da54db4bdf15da495df14`|1|
-|qr|`exact_20261116_live128_synthesis_product_projected_current576_chain_qr.py`|21858|`ae98a05e6b68c17b56a966710760fee27ca4a613e3c3396dbe8f75580870cd7f`|1|
-|pipeline|`geometry_20261116_live128_synthesis_product_projected_call_pipeline.py`|43286|`1ad21f183fb98e859086d96048063a25aaa749803d68bfa67801a4df665ab666`|3|
-|call|`geometry_20261116_live128_synthesis_product_projected_current_call.mjs`|45476|`cf59d20d7fbd315b5a4250f2e691c10292030805c79430a4fa71e1755a98f0c8`|4|
-|worker|`geometry_20261116_live128_synthesis_product_projected_worker.mjs`|8327|`ecad08d60e9bcf668e2c5c82771627cae2c7160f806b8f2573e90dacb898f021`|2|
-|client|`geometry_20261116_live128_synthesis_product_projected_tail_client.py`|40476|`3c35e7a802abdfe4857b59f6335e515207b67b312a1a08c07ff7e39ddd98e83f`|5|
-|fulldn|`geometry_20261116_live128_synthesis_product_projected_original_full_dn.py`|46439|`721aaa94d4bd70fed644aed0ee62e0d19ba526aadd1e6793645636a90f445b63`|6|
-|runner|`geometry_20261116_live128_synthesis_product_projected_owned_run.py`|39422|`13c3de46ba8f4bcadf82856d72bf330bdf9088d9b06a7f4afd7dfdf658cf3658`|15|
-|reader|`root_20261116_live128_synthesis_product_projected_necessary.py`|63394|`e48c769418ffac56a2e931cbee4bc4474ad2067007e561c2aaa49f9a4291701b`|15|
+真实角色|生成文件|bytes|SHA-256|完整 literal 数
+-|-|-|-|-
+owner|`geometry_20261116_live128_synthesis_product_projected_same_call_owner.py`|26666|`2af373696034e49f61e6dcc49707e668ed60d600b5a4f9dbf0d71d85cd24ad17`|9
+system|`exact_20261116_live128_synthesis_product_projected_current576_system.py`|29077|`b196cd850f00bfba64a3bda44f129cc2c290fb73bd5da54db4bdf15da495df14`|1
+qr|`exact_20261116_live128_synthesis_product_projected_current576_chain_qr.py`|21858|`ae98a05e6b68c17b56a966710760fee27ca4a613e3c3396dbe8f75580870cd7f`|1
+pipeline|`geometry_20261116_live128_synthesis_product_projected_call_pipeline.py`|43286|`1ad21f183fb98e859086d96048063a25aaa749803d68bfa67801a4df665ab666`|3
+call|`geometry_20261116_live128_synthesis_product_projected_current_call.mjs`|45476|`cf59d20d7fbd315b5a4250f2e691c10292030805c79430a4fa71e1755a98f0c8`|4
+worker|`geometry_20261116_live128_synthesis_product_projected_worker.mjs`|8327|`ecad08d60e9bcf668e2c5c82771627cae2c7160f806b8f2573e90dacb898f021`|2
+client|`geometry_20261116_live128_synthesis_product_projected_tail_client.py`|40476|`3c35e7a802abdfe4857b59f6335e515207b67b312a1a08c07ff7e39ddd98e83f`|5
+fulldn|`geometry_20261116_live128_synthesis_product_projected_original_full_dn.py`|46439|`721aaa94d4bd70fed644aed0ee62e0d19ba526aadd1e6793645636a90f445b63`|6
+runner|`geometry_20261116_live128_synthesis_product_projected_owned_run.py`|39422|`13c3de46ba8f4bcadf82856d72bf330bdf9088d9b06a7f4afd7dfdf658cf3658`|15
+reader|`root_20261116_live128_synthesis_product_projected_necessary.py`|63394|`e48c769418ffac56a2e931cbee4bc4474ad2067007e561c2aaa49f9a4291701b`|15
 
 
 原 R534 components/boundary/assembly 及其数学体无新副本；R572 include 仅改变公开 plan 的七条 primal 和三条 trace 文字。当前 owner/pipeline/source policy、reader 与真正新文件名同步；系统 honest guard 仍消费实际存在的新字段，不复活旧的“全128 final components”虚假布尔值。
 
 实际 schema：
 
-|用途|实际 schema|
-|---|---|
-|request|`public-live128-root-synthesis-product-projected-model-original-full112-FD-fullDN-request-v1`|
-|source preparation|`R573-root-synthesis-product-current-owner-projected-model-source-preparation-v1`|
-|source plan|`R573-root-synthesis-product-current-owner-projected-model-complete-source-plan-v1`|
-|owner|`R573-current-H-root-synthesis-product-owner128-before-projected-model-v1`|
-|pipeline|`R573-current-H-root-synthesis-product-live128-projected-model-call-pipeline-v1`|
-|pipeline input|`R573-current-H-root-synthesis-product-live128-projected-model-call-pipeline-input-v1`|
-|policy|`R573-current-H-root-synthesis-product-live128-projected-model-client-policy-v1`|
-|fullDN|`R573-live128-root-synthesis-product-projected-model-actual63-H-original-FD-and-complete-fullDN-v1`|
-|runner|`R573-live128-root-synthesis-product-projected-model-original-full112-owned-procedure-v1`|
-|necessary|`R573-live128-root-synthesis-product-projected-model-original-full112-necessary-v1`|
+用途|实际 schema
+-|-
+request|`public-live128-root-synthesis-product-projected-model-original-full112-FD-fullDN-request-v1`
+source preparation|`R573-root-synthesis-product-current-owner-projected-model-source-preparation-v1`
+source plan|`R573-root-synthesis-product-current-owner-projected-model-complete-source-plan-v1`
+owner|`R573-current-H-root-synthesis-product-owner128-before-projected-model-v1`
+pipeline|`R573-current-H-root-synthesis-product-live128-projected-model-call-pipeline-v1`
+pipeline input|`R573-current-H-root-synthesis-product-live128-projected-model-call-pipeline-input-v1`
+policy|`R573-current-H-root-synthesis-product-live128-projected-model-client-policy-v1`
+fullDN|`R573-live128-root-synthesis-product-projected-model-actual63-H-original-FD-and-complete-fullDN-v1`
+runner|`R573-live128-root-synthesis-product-projected-model-original-full112-owned-procedure-v1`
+necessary|`R573-live128-root-synthesis-product-projected-model-original-full112-necessary-v1`
 
 
 原组件、边界、装配、stage clock schema 保 R534 原值。原 job clock schema保 R493-original-full112-live128-job-deadline-v1；schema相同不能替代实际文件、run、request、source和同目录身份核对。
@@ -122,13 +122,13 @@ R572的直接安装拒绝先有 R564/R561/R550/R535 hook的scope；祖先 prepar
 
 五个新增调用点保如下原词、条件与地址：
 
-|统计 path|原分支|本次真实左操作数|本次真实右操作数|
-|---|---|---|---|
-|fixed_fallback_P|!fixed_used|momentum[j]|sn[j]|
-|fixed_fallback_Pt|!fixed_used|pt[j+1]|cs[j+1]|
-|L|原每个mode|L[j+1]|cs[j+1]|
-|evaluation_u_words|u_used|u_words[j]|sn[j]|
-|evaluation_u_fallback|!u_used|(-m*L[j+1]+(m*m-1)*momentum[j])|sn[j]|
+统计 path|原分支|本次真实左操作数|本次真实右操作数
+-|-|-|-
+fixed_fallback_P|!fixed_used|momentum[j]|sn[j]
+fixed_fallback_Pt|!fixed_used|pt[j+1]|cs[j+1]
+L|原每个mode|L[j+1]|cs[j+1]
+evaluation_u_words|u_used|u_words[j]|sn[j]
+evaluation_u_fallback|!u_used|(-m*L[j+1]+(m*m-1)*momentum[j])|sn[j]
 
 最后一行仍先按原括号和原运算次序算完整左表达式，再对其本次结果字与sn[j]调用helper。没有将 \(-mL+(m^2-1)p\) 展开、交换加法，或以理论恒等式代替literal表。Pt的频率因子已在原pt[j+1]中按原式形成，R572不再次归并它。
 
@@ -194,16 +194,16 @@ same_call_complete128_value_components_and_explicit64_linear_model_required
 
 以下八对象逐值与完整237同；表中身份采用普通JSON.stringify紧凑UTF-8（不加LF）仅用于本条元数据核对，实际原请求和大输入各自仍按原完整文件身份恢复。
 
-|原对象|紧凑 UTF-8 JSON bytes|SHA-256|与完整237同对象|
-|---|---|---|---|
-|`original_inputs`|2406|`f4f19b6929cee42f694e2539b5bcd8f91b44db57f1081dc207cb09d26fb4edb7`|true|
-|`actual63`|567|`917036e46adcf1bd6bbad0a140875bf13cab53c9b45bb1efb46f7e11ca0e43cb`|true|
-|`actual91_artifact`|406|`86e1820e3c8c575f010427737e8456d0225601784929f0cd79451c28dcf62d58`|true|
-|`runtime`|241|`984018fb006629e20c6ddfd4efc924950ec8e52b5cff04b39290d37840c66b77`|true|
-|`live_call_resources`|209|`5b12271a1c0a2a3df0c3c5e474edd53ebcbece920b34014a62a70f5127a5b71a`|true|
-|`resources`|611|`71ca1c2e355d12d0e388cce2c2e5416e8ba09493c3d654af20c6a6b2ada84106`|true|
-|`original_scientific_contract`|1598|`6116d0cf0f266b69ed585ab66a34c68a308e1a5740afb36e0611edd58cfdb0ed`|true|
-|`reviewed_README_blobs`|148|`231384d8f954eb0ffef05a48ee77ccf2d1ad381f22ea8004c158072aadff1929`|true|
+原对象|紧凑 UTF-8 JSON bytes|SHA-256|与完整237同对象
+-|-|-|-
+`original_inputs`|2406|`f4f19b6929cee42f694e2539b5bcd8f91b44db57f1081dc207cb09d26fb4edb7`|true
+`actual63`|567|`917036e46adcf1bd6bbad0a140875bf13cab53c9b45bb1efb46f7e11ca0e43cb`|true
+`actual91_artifact`|406|`86e1820e3c8c575f010427737e8456d0225601784929f0cd79451c28dcf62d58`|true
+`runtime`|241|`984018fb006629e20c6ddfd4efc924950ec8e52b5cff04b39290d37840c66b77`|true
+`live_call_resources`|209|`5b12271a1c0a2a3df0c3c5e474edd53ebcbece920b34014a62a70f5127a5b71a`|true
+`resources`|611|`71ca1c2e355d12d0e388cce2c2e5416e8ba09493c3d654af20c6a6b2ada84106`|true
+`original_scientific_contract`|1598|`6116d0cf0f266b69ed585ab66a34c68a308e1a5740afb36e0611edd58cfdb0ed`|true
+`reviewed_README_blobs`|148|`231384d8f954eb0ffef05a48ee77ccf2d1ad381f22ea8004c158072aadff1929`|true
 
 
 lanes仍唯一 live128-original-full112，没有换连续C/十参数/闭面目标。
@@ -218,21 +218,21 @@ lanes仍唯一 live128-original-full112，没有换连续C/十参数/闭面目�
 
 原资源如下，均直接保在请求的runtime/live_call_resources/resources对象：
 
-|项目|原值|
-|---|---:|
-|job timeout|350 min|
-|science step与总科学钟|320 min / 19200 s|
-|reader/cleanup reserve|120 s|
-|owner cap / fresh replay reserve|6000 s / 1200 s|
-|stage / boundary / endpoint / audit cap|8000 / 600 / 600 / 1800 s|
-|owner threads|4|
-|启动最小free|68719476736 B|
-|科学资源stop free|2147483648 B|
-|原outer iterations|8|
-|原推导最大uncached call数|18|
-|node heap / jac workers|6144 MiB / 2|
-|max_nodes / material / physical angles|1200 / 4096 / 4096|
-|原extension_step / taper_fraction|0.005 / 0.4|
+项目|原值
+-|-:
+job timeout|350 min
+science step与总科学钟|320 min / 19200 s
+reader/cleanup reserve|120 s
+owner cap / fresh replay reserve|6000 s / 1200 s
+stage / boundary / endpoint / audit cap|8000 / 600 / 600 / 1800 s
+owner threads|4
+启动最小free|68719476736 B
+科学资源stop free|2147483648 B
+原outer iterations|8
+原推导最大uncached call数|18
+node heap / jac workers|6144 MiB / 2
+max_nodes / material / physical angles|1200 / 4096 / 4096
+原extension_step / taper_fraction|0.005 / 0.4
 
 原depth576、nodes577、tail112、spacing2、224state/方向、226local含双mean及338×112全部保。原native exact workers2、最大factor2147483648B与native_eta="1"保。
 

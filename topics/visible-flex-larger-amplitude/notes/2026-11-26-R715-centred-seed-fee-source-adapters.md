@@ -10,22 +10,22 @@
 
 当前 plain-centered 变体固定接受：
 
-| 角色 | SHA256 |
-|---|---|
-| R715 driver | `92233b4ffb0aaff1644e0c4bc9e7357a8eae37bd68e6d02ef0c6e0dcfbb31b81` |
-| R715 pure reader | `7fc213c108245cb2c555d573a52961fd07f1b941d85411e8e6e8d8c22f20a5bb` |
-| R715 normal field | `b2597012ec8ee063fabbb49a758b592d10f607de55ded3becaa8b62b6a50118d` |
-| R715 calibration helper | `a8e849068b12ffe2876c07ec2518947890c9f09614da2a9882b53e268e3ba873` |
-| 原完整 R711 provider | `0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b` |
-| 原完整 R711 mean kernel | `f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917` |
-| 原完整 R711 base | `6a80361a7f2fe376682fd63d39215630f5b31d4bc26493552b458691404db865` |
+角色|SHA256
+-|-
+R715 driver|`92233b4ffb0aaff1644e0c4bc9e7357a8eae37bd68e6d02ef0c6e0dcfbb31b81`
+R715 pure reader|`7fc213c108245cb2c555d573a52961fd07f1b941d85411e8e6e8d8c22f20a5bb`
+R715 normal field|`b2597012ec8ee063fabbb49a758b592d10f607de55ded3becaa8b62b6a50118d`
+R715 calibration helper|`a8e849068b12ffe2876c07ec2518947890c9f09614da2a9882b53e268e3ba873`
+原完整 R711 provider|`0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b`
+原完整 R711 mean kernel|`f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917`
+原完整 R711 base|`6a80361a7f2fe376682fd63d39215630f5b31d4bc26493552b458691404db865`
 
 新完整执行文件为：
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| `reference_centred_smooth_triangle_seed_angular_jet_error_bounds.py` | 48220 | `ded2f37b2cccd98fff1b812e79013301cc04cc5bc34c3629e068cfc859727b11` |
-| `reference_centred_smooth_triangle_accurate_mean_residuals.py` | 40316 | `7596defae9f81580c9db4e7ff593b98825843dcb9d16d73bc798d2be279ffd74` |
+文件|字节|SHA256
+-|-:|-
+`reference_centred_smooth_triangle_seed_angular_jet_error_bounds.py`|48220|`ded2f37b2cccd98fff1b812e79013301cc04cc5bc34c3629e068cfc859727b11`
+`reference_centred_smooth_triangle_accurate_mean_residuals.py`|40316|`7596defae9f81580c9db4e7ff593b98825843dcb9d16d73bc798d2be279ffd74`
 
 两源均小于 100000 字节。完整源码再生器 `derive_reference_centred_seed_fee_adapters.py` 严格读取原完整数学源与四份新执行源，再核实际 driver source registry、report/reader/field/helper schema 闭包。它只生成完整文件，不 import 科学模块，不构造任何候选。
 

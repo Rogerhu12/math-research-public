@@ -14,17 +14,17 @@
 
 ## 2. 实际数组支持及完整数学责任
 
-|项|原37|新38|
-|---|---|---|
-|LEFT interval顺序|463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485,486,487|在原顺序最前加入462|
-|MID interval顺序|471,472,473,475,477,479,480,481,482,483,484,485,486,487,489,490|全部原样|
-|query数/原角行数|37 / 75776|38 / 77824|
-|unique capture cells|24|25，新增462|
-|实际query端点并集|463…491，共29|462…491，共30|
-|complete B local|9805|10143|
-|zero layout|空|空|
-|原 C 支持|nodes471…482及三个全局控制，4059|原样|
-|全变量|236036|原样|
+项|原37|新38
+-|-|-
+LEFT interval顺序|463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485,486,487|在原顺序最前加入462
+MID interval顺序|471,472,473,475,477,479,480,481,482,483,484,485,486,487,489,490|全部原样
+query数/原角行数|37 / 75776|38 / 77824
+unique capture cells|24|25，新增462
+实际query端点并集|463…491，共29|462…491，共30
+complete B local|9805|10143
+zero layout|空|空
+原 C 支持|nodes471…482及三个全局控制，4059|原样
+全变量|236036|原样
 
 LEFT fraction 保留字面 binary64 `0.17267316464601146`；MID fraction 保留 `.5`。不是用后者替代新 LEFT462。LEFT仍在原 CubicHermiteSpline 站读取原完整端点值/RHS；MID仍直接读取原 `state.middle[j]` 与 `problem.mid[j]`，并保其原 nodal RHS Jacobian/P 链与显式 scalar control jets。
 
@@ -65,12 +65,12 @@ LEFT fraction 保留字面 binary64 `0.17267316464601146`；MID fraction 保留 
 
 四数学输入保持原155字节及历史恢复路径：
 
-|临时名|SHA256|
-|---|---|
-|accepted.json.gz|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|prepared.json.gz|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|tail-anchor.json.gz|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|tail-config.json|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+临时名|SHA256
+-|-
+accepted.json.gz|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+prepared.json.gz|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+tail-anchor.json.gz|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+tail-config.json|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 由原冻结 `exact_20261114_public_resume.py` 恢复其所需原public source；工作流只 fetch 已指名历史 commit，不切换 scientific checkout。原155 `public-thirty-seven-model-recipe.json` 完整27755 bytes / `f8a382475b48cd322b4f44c6a34047fe0552b14ee38832c99924edd08c5156ea` 在171中作为真正的第一阶段原子协议读取和核对。
 
@@ -175,17 +175,17 @@ python -u geometry_20261115_thirty_eight_same_job_batches.py \
 
 除workflow在 `.github/workflows/` 外，新源与两JSON在本课题 `computations/`。全部对象是小UTF8源码/参数，不含raw科学数据。正式基线是原155发布commit `0aa9dca2d8029721cd1e820948699206a7da4388`；四数学source各对应同suffix的 `geometry_20261115_thirty_seven_query_*.py`，newhelper对应原 `root_20261115_thirty_seven_temporary_readout.py`，newworker对应原 `geometry_20261115_thirty_seven_temporary_batches.py`，workflow对应原 `visible-larger-public-thirty-seven-batches.yml`。新recipe和request显式是新的完整协议。
 
-|路径|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_domain_operator.py`|35653|`f1684f4b23d1b50d97779ae79bb90554307a524c0a8932de6af824ca1fa98e17`|`a26f5462fa97bae4b22bc019c9a066ed6c4fda09`|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_warm.py`|49683|`4e93c558c09fcf9e86525834fc09fe206cd36e2df88af4b968f64ae6aaeccc50`|`f5710b23fdb2b5aedab87f07feb9fd45e474d70d`|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_response.py`|2625|`ccc2c242b3806cdea83e05ce9b756a01dc6cf875e12bd2f45e8f2fe7994906ad`|`3f65e28f088c5cc9aa60eaf55ef60b48ae8b3d41`|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_collocation_observer_warm.py`|16736|`96ed2b5d5b98c4d9b18afcd0616046c02874c6d6b569dbc0cd34d2e8918bf920`|`d96236cb600294b8002c76cc9864c42573090aa8`|
-|`topics/visible-flex-larger-amplitude/computations/root_20261115_thirty_eight_temporary_readout.py`|15387|`32c2bca1cb068143dd01d99ef0eced97550fd24331a49684b66c7dad2743b80d`|`a4ccbf181f2b3f9bba101bbc1ea36f5917135aeb`|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_same_job_batches.py`|34840|`2564be712a79aae29b5c2ce99518a8508e10f581e8a204a2162aec7b20859866`|`f73a3a84a29621df8623b72a5fc57cc3a4965785`|
-|`topics/visible-flex-larger-amplitude/computations/public-thirty-eight-same-job-recipe.json`|24111|`947ace5169e6d3037ba61c561ed92a4be554f3e37b133966dd897c321e3fc890`|`c5bee9685b8b1c8abd975a03d35a3c9f2dcf38a3`|
-|`topics/visible-flex-larger-amplitude/computations/public-thirty-eight-same-job-batch-request.json`|6853|`06d3b8c9f207ebcc9ee58cce3e78f59d48b689a193822569bf8e697034d8b748`|`954ee25403452d17aec418084327b996bfa9c299`|
-|`.github/workflows/visible-larger-public-thirty-eight-same-job-batches.yml`|10684|`2895b50da5c2d00a0d003679f21ae0154cdafdba9b01db6b4f847d70b1408636`|`bb0dfd6d8e9ad8c35722e96fc54e21c2c1c818ef`|
+路径|bytes|SHA256|Git blob
+-|-:|-|-
+`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_domain_operator.py`|35653|`f1684f4b23d1b50d97779ae79bb90554307a524c0a8932de6af824ca1fa98e17`|`a26f5462fa97bae4b22bc019c9a066ed6c4fda09`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_warm.py`|49683|`4e93c558c09fcf9e86525834fc09fe206cd36e2df88af4b968f64ae6aaeccc50`|`f5710b23fdb2b5aedab87f07feb9fd45e474d70d`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_condensed_response.py`|2625|`ccc2c242b3806cdea83e05ce9b756a01dc6cf875e12bd2f45e8f2fe7994906ad`|`3f65e28f088c5cc9aa60eaf55ef60b48ae8b3d41`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_query_collocation_observer_warm.py`|16736|`96ed2b5d5b98c4d9b18afcd0616046c02874c6d6b569dbc0cd34d2e8918bf920`|`d96236cb600294b8002c76cc9864c42573090aa8`
+`topics/visible-flex-larger-amplitude/computations/root_20261115_thirty_eight_temporary_readout.py`|15387|`32c2bca1cb068143dd01d99ef0eced97550fd24331a49684b66c7dad2743b80d`|`a4ccbf181f2b3f9bba101bbc1ea36f5917135aeb`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261115_thirty_eight_same_job_batches.py`|34840|`2564be712a79aae29b5c2ce99518a8508e10f581e8a204a2162aec7b20859866`|`f73a3a84a29621df8623b72a5fc57cc3a4965785`
+`topics/visible-flex-larger-amplitude/computations/public-thirty-eight-same-job-recipe.json`|24111|`947ace5169e6d3037ba61c561ed92a4be554f3e37b133966dd897c321e3fc890`|`c5bee9685b8b1c8abd975a03d35a3c9f2dcf38a3`
+`topics/visible-flex-larger-amplitude/computations/public-thirty-eight-same-job-batch-request.json`|6853|`06d3b8c9f207ebcc9ee58cce3e78f59d48b689a193822569bf8e697034d8b748`|`954ee25403452d17aec418084327b996bfa9c299`
+`.github/workflows/visible-larger-public-thirty-eight-same-job-batches.yml`|10684|`2895b50da5c2d00a0d003679f21ae0154cdafdba9b01db6b4f847d70b1408636`|`bb0dfd6d8e9ad8c35722e96fc54e21c2c1c818ef`
 
 这些SHA不含未来171输出身份，实际执行时由各原件形成runtime receipt。
 
@@ -193,15 +193,15 @@ python -u geometry_20261115_thirty_eight_same_job_batches.py \
 
 以下七份完整diff供源码阅读，可由上述原、新source重新得到；不要求发布可重算静态回执。数学新支持、动态父绑定及两个阶段控制流在这些diff中全部显式出现。
 
-|对应新文件|diff bytes|diff SHA256|临时diff blob|
-|---|---:|---|---|
-|`geometry_20261115_thirty_eight_query_domain_operator.py`|13280|`95180378b75b8ca0429b88684ca66f190d8de2f2c44dd8a151afe1ec9b620f7c`|`a80c8c87046f6e059918c58ccf09ef0ad50636d1`|
-|`geometry_20261115_thirty_eight_query_condensed_warm.py`|20860|`975362fd17d8cc28e6430c3d2b50a1413edd71df8df30f95ef45d615c205f7bd`|`2a4fb86146b44961a4c165c1de8d0af251fa01c4`|
-|`geometry_20261115_thirty_eight_query_condensed_response.py`|1393|`cf5f308060f5c6ee0e9f3d0a534045ef554c0c2b31edfa04cfb9212403936a43`|`f5b50ec61dea286d3d10b603e08f5a3318e7dc78`|
-|`geometry_20261115_thirty_eight_query_collocation_observer_warm.py`|1991|`7d8deb3257f802c5a39265cf170002ab575d175c0b9928b74f0701ca6a23859b`|`316c31324f819c57344b236238e10d38110a33ee`|
-|`root_20261115_thirty_eight_temporary_readout.py`|35340|`af75aaa0292cc906fd8c009cb2d2b13949fc182a14efeda33483f911cecaaf43`|`740ce4b28da45222c89e3a06771db44c99f625d2`|
-|`geometry_20261115_thirty_eight_same_job_batches.py`|32040|`d04a7d321548e71b2f739cedb3c3275e33998067acc988a4380fdb355cf8a1ac`|`e4f40c6ac1e968e67812a081f1bbfcc8fceb713e`|
-|`visible-larger-public-thirty-eight-same-job-batches.yml`|12291|`b91216ca28306d0306cfa3af535c3a1da27f926c4d95dd10d724b84663663e0a`|`dbd93428d5fc9fbde4beecc2e78fb118ba98ca5d`|
+对应新文件|diff bytes|diff SHA256|临时diff blob
+-|-:|-|-
+`geometry_20261115_thirty_eight_query_domain_operator.py`|13280|`95180378b75b8ca0429b88684ca66f190d8de2f2c44dd8a151afe1ec9b620f7c`|`a80c8c87046f6e059918c58ccf09ef0ad50636d1`
+`geometry_20261115_thirty_eight_query_condensed_warm.py`|20860|`975362fd17d8cc28e6430c3d2b50a1413edd71df8df30f95ef45d615c205f7bd`|`2a4fb86146b44961a4c165c1de8d0af251fa01c4`
+`geometry_20261115_thirty_eight_query_condensed_response.py`|1393|`cf5f308060f5c6ee0e9f3d0a534045ef554c0c2b31edfa04cfb9212403936a43`|`f5b50ec61dea286d3d10b603e08f5a3318e7dc78`
+`geometry_20261115_thirty_eight_query_collocation_observer_warm.py`|1991|`7d8deb3257f802c5a39265cf170002ab575d175c0b9928b74f0701ca6a23859b`|`316c31324f819c57344b236238e10d38110a33ee`
+`root_20261115_thirty_eight_temporary_readout.py`|35340|`af75aaa0292cc906fd8c009cb2d2b13949fc182a14efeda33483f911cecaaf43`|`740ce4b28da45222c89e3a06771db44c99f625d2`
+`geometry_20261115_thirty_eight_same_job_batches.py`|32040|`d04a7d321548e71b2f739cedb3c3275e33998067acc988a4380fdb355cf8a1ac`|`e4f40c6ac1e968e67812a081f1bbfcc8fceb713e`
+`visible-larger-public-thirty-eight-same-job-batches.yml`|12291|`b91216ca28306d0306cfa3af535c3a1da27f926c4d95dd10d724b84663663e0a`|`dbd93428d5fc9fbde4beecc2e78fb118ba98ca5d`
 
 纯文本已核：新typed列表22+16；unique cells25/endpoint30；ZERO_LAYOUT_NODES为空；新warm/FD/observer依赖pin一致；原模型/evidence、pair validator、model command和move等指名完整函数正文逐字保留；全部原91source身份没有删改。此处整数集合检查是源码布局元数据，不是数学模型运行。
 

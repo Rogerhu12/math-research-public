@@ -15,14 +15,14 @@ Actual200的八次原模型和八次新warm FD都返回0，八次原父交接为
 
 ## 2. 七件发布映射和冻结身份
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-| helper | `root_20261116_thirty_nine_tabular_chain_readout.py` | 75482 | `9840e9ae7c1219b9b3bbef45d4bacb7110f639e980f76a6d592eb9f96c9bb68f` |
-| worker | `geometry_20261116_thirty_nine_tabular_batches.py` | 29658 | `59276c9eae96071211d8990a1b260faf0cc534e7efea3c4e9fd49a59213d7643` |
-| recipe | `public-thirty-nine-tabular-model-recipe.json` | 34102 | `2353548631ab0b7a6a67e25b2f1360c4b78066448df6b85cd0bff56e2b7868ab` |
-| request | `public-thirty-nine-tabular-batch-request.json` | 17310 | `056fc24b4eae26bf36dbc37f67b9c75ca79cdacc99617cbeb101e0990fae79ca` |
-| workflow | `visible-larger-public-thirty-nine-tabular-batches.yml` | 14363 | `9a3b52bc27ea1b50af1997dbc9ad451f705b10802aec7a059275e8438668ad0e` |
-| proof | `R454-complete39-necessary-scalar-tables-and-single-readback.md` | 16863 | `1693b163d0658a7d395a78ce95c09af874eec4303def479d8e0c84c51df94598` |
+角色|basename|bytes|SHA256
+-|-|-:|-
+helper|`root_20261116_thirty_nine_tabular_chain_readout.py`|75482|`9840e9ae7c1219b9b3bbef45d4bacb7110f639e980f76a6d592eb9f96c9bb68f`
+worker|`geometry_20261116_thirty_nine_tabular_batches.py`|29658|`59276c9eae96071211d8990a1b260faf0cc534e7efea3c4e9fd49a59213d7643`
+recipe|`public-thirty-nine-tabular-model-recipe.json`|34102|`2353548631ab0b7a6a67e25b2f1360c4b78066448df6b85cd0bff56e2b7868ab`
+request|`public-thirty-nine-tabular-batch-request.json`|17310|`056fc24b4eae26bf36dbc37f67b9c75ca79cdacc99617cbeb101e0990fae79ca`
+workflow|`visible-larger-public-thirty-nine-tabular-batches.yml`|14363|`9a3b52bc27ea1b50af1997dbc9ad451f705b10802aec7a059275e8438668ad0e`
+proof|`R454-complete39-necessary-scalar-tables-and-single-readback.md`|16863|`1693b163d0658a7d395a78ce95c09af874eec4303def479d8e0c84c51df94598`
 
 本接口是第七件，最终身份在publication manifest中，不在正文自引用自己的SHA。helper、worker、recipe、request发布到 `topics/visible-flex-larger-amplitude/computations/`；workflow到 `.github/workflows/`；R454到topic的 `results/`；本接口到topic的 `notes/`。
 
@@ -42,12 +42,12 @@ Actual200的八次原模型和八次新warm FD都返回0，八次原父交接为
 
 原39四数学源保持：
 
-|角色|文件|SHA256|
-|---|---|---|
-| 全39域/响应 | `geometry_20261115_thirty_nine_query_domain_operator.py` | `0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d` |
-| 原condensed warm | `geometry_20261115_thirty_nine_query_condensed_warm.py` | `568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9` |
-| 原实际warm FD | `geometry_20261115_thirty_nine_query_condensed_response.py` | `fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c` |
-| 原collocation observer | `geometry_20261115_thirty_nine_query_collocation_observer_warm.py` | `59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea` |
+角色|文件|SHA256
+-|-|-
+全39域/响应|`geometry_20261115_thirty_nine_query_domain_operator.py`|`0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d`
+原condensed warm|`geometry_20261115_thirty_nine_query_condensed_warm.py`|`568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9`
+原实际warm FD|`geometry_20261115_thirty_nine_query_condensed_response.py`|`fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c`
+原collocation observer|`geometry_20261115_thirty_nine_query_collocation_observer_warm.py`|`59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea`
 
 非连续支持适配仍为R407已刊 `b7a5f7e6d699a2ed9c9d4068c3f831d633b76a1df457630ca536fd5207186ce4`，原8479完整仿射消元源不改。
 
@@ -71,23 +71,23 @@ Actual200的八次原模型和八次新warm FD都返回0，八次原父交接为
 
 ## 5. 不变的资源和原接受门
 
-|项|206仍用原值|
-|---|---|
-|最大model/FD pairs|8|
-|批间clock预算|10,500秒，仍从原输入/public source恢复之后起|
-|每原model|iterations1、1200秒|
-|原damping/LSMR/projection|270 /200 /200|
-|原回溯档数|17|
-|Condensed factor/optimization|600秒|
-|原trial/recovery reserve|90秒/30秒|
-|原max working / dual sweeps|512/200|
-|FD角网格|4096|
-|原模型jac_workers / BLAS|2 /1|
-|science步骤|175分钟，覆盖恢复和逐批FD|
-|整job|195分钟|
-|always必要读回|10分钟|
-|单份必要JSON|90,000字节，含末LF|
-|超限传输退出|70|
+项|206仍用原值
+-|-
+最大model/FD pairs|8
+批间clock预算|10,500秒，仍从原输入/public source恢复之后起
+每原model|iterations1、1200秒
+原damping/LSMR/projection|270 /200 /200
+原回溯档数|17
+Condensed factor/optimization|600秒
+原trial/recovery reserve|90秒/30秒
+原max working / dual sweeps|512/200
+FD角网格|4096
+原模型jac_workers / BLAS|2 /1
+science步骤|175分钟，覆盖恢复和逐批FD
+整job|195分钟
+always必要读回|10分钟
+单份必要JSON|90,000字节，含末LF
+超限传输退出|70
 
 原完整域、RMS、rho、merit、实际下降/预测ratio及FD全部原判定不改。原 `64*eps*max(1,base_merit)` floor由原producer计算，reader不重新算一个数作为门。原5e−5 FD阈值、所有centered/Richardson层及原contraction规则保持。不同model有不同固定weights，reader不跨model相减merit。
 

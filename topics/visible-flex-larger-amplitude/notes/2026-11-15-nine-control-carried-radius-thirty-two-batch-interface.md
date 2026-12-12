@@ -14,14 +14,14 @@
 
 ## 2. 最终文件与身份
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `geometry_20261115_small_core_nine_control_carried_radius_recipe.py` | 56710 | `ed78684f93c76cf1695a3a54f04d28528b5505fccf115b6fd6afddc7a657cd50` |
-| `root_20261115_small_core_nine_control_carried_radius_scalar_readout.py` | 31218 | `24c5ff04203965bf49ab3a559eaaaa5b90ecccd16a58cc87eb148676cf885cd2` |
-| `geometry_20261115_nine_control_carried_radius_temporary_batches.py` | 53016 | `df856e9ecf9d9bbd52c7c515d75aed0a50efbfd0f54126ec9dd07eed48521209` |
-| `actual134-final-batch-nine-control-carried-radius-recipe.json` | 2407 | `494f73d108669feb547e26dabef6c71ef589cfae149611163453a86b98c45151` |
-| `public-nine-control-carried-radius-request.json` | 46066 | `a68b9556148dcab3cf03e9a1ced32f31560ed2a7c149ac9bf2569d71347ca376` |
-| `visible-larger-public-nine-control-carried-radius.yml` | 20027 | `06ef869693dddcf26819a691a975c2dca767a1ecab054daf8c081d0899e35996` |
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261115_small_core_nine_control_carried_radius_recipe.py`|56710|`ed78684f93c76cf1695a3a54f04d28528b5505fccf115b6fd6afddc7a657cd50`
+`root_20261115_small_core_nine_control_carried_radius_scalar_readout.py`|31218|`24c5ff04203965bf49ab3a559eaaaa5b90ecccd16a58cc87eb148676cf885cd2`
+`geometry_20261115_nine_control_carried_radius_temporary_batches.py`|53016|`df856e9ecf9d9bbd52c7c515d75aed0a50efbfd0f54126ec9dd07eed48521209`
+`actual134-final-batch-nine-control-carried-radius-recipe.json`|2407|`494f73d108669feb547e26dabef6c71ef589cfae149611163453a86b98c45151`
+`public-nine-control-carried-radius-request.json`|46066|`a68b9556148dcab3cf03e9a1ced32f31560ed2a7c149ac9bf2569d71347ca376`
+`visible-larger-public-nine-control-carried-radius.yml`|20027|`06ef869693dddcf26819a691a975c2dca767a1ecab054daf8c081d0899e35996`
 
 前三源、recipe、request 位于本课题 `computations/`；workflow 位于仓库 `.github/workflows/`。接口本身不参与科学来源的循环自引用。
 
@@ -31,12 +31,12 @@
 
 首父是原 run `43704292938`、source commit `19911f56968ad3581636e77d240c4d5e9064645f` 的第32批。原 compute job 为 `132781953477`，report job 为 `132785749291`。
 
-| 原记录 | 字节数 | SHA256 |
-|---|---:|---|
-| 第32批完整 status | 6525034 | `14308777d3f7440e6aa3a1054022800a0800b73c6e51ab6123bc350b92bcba24` |
-| 第32批 primary | 62594 | `7f732c5d4980b1a273682f56ca19de74721797101dbff36a5c5be795eef21fb5` |
-| 第32批完整标量 view | 202798 | `cf4b67c4d4b1c147dadd531836cefd939d49aa698314dba3b084ed64b01e81ca` |
-| 原32批 chain | 61799 | `4209a386f332be26a70c2bf91cfcff158ba4610e219b92067e0400de0702b422` |
+原记录|字节数|SHA256
+-|-:|-
+第32批完整 status|6525034|`14308777d3f7440e6aa3a1054022800a0800b73c6e51ab6123bc350b92bcba24`
+第32批 primary|62594|`7f732c5d4980b1a273682f56ca19de74721797101dbff36a5c5be795eef21fb5`
+第32批完整标量 view|202798|`cf4b67c4d4b1c147dadd531836cefd939d49aa698314dba3b084ed64b01e81ca`
+原32批 chain|61799|`4209a386f332be26a70c2bf91cfcff158ba4610e219b92067e0400de0702b422`
 
 短配方的九个参数直接取原 `final.parameters`，顺序不变：
 

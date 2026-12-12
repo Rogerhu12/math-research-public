@@ -37,10 +37,10 @@ Use the exact polynomial/Fourier packet and outward interval kernel in [the refi
 
 The principal independently read every line of both complete local outputs, checking indices0 through151, positivity, counts and hashes:
 
-|whole-domain test|tested boxes|accepted leaves|max depth|minimum printed positive bound|
-|---|---:|---:|---:|---:|
-|diameter|40578|39745|7|4.767525477449842e−7|
-|curvature and full normal tube|358508|198710|11|2.3414022332585505e−79|
+whole-domain test|tested boxes|accepted leaves|max depth|minimum printed positive bound
+-|-:|-:|-:|-:
+diameter|40578|39745|7|4.767525477449842e−7
+curvature and full normal tube|358508|198710|11|2.3414022332585505e−79
 
 The tube uses $A=\operatorname{diag}(0x1.398cfc3eb92fcp-2,1,1)$. The interval inequalities pay both Sylvester tests for $CI\pm II$ and
 $$
@@ -49,14 +49,14 @@ C=3.8909,\ R=.257002,\ CR=\frac{4999845409}{5000000000}<1.
 $$
 Every offset $|h|\le R$ projects along the $A$-flow as a local diffeomorphism of a sphere, hence one global sheet. Along a fixed flow orbit its intersection parameter satisfies $t'(h)=1/\langle AX_h,n\rangle>0$. Different offset sheets therefore cannot meet. This proves the full injective normal tube, including distant pairs. Exact cap/marker budgets are positive in the packet; $R-D_{\rm upper}/10=1/500000$.
 
-|local output|bytes|SHA256|
-|---|---:|---|
-|generator.json|549|97510f3d5a089db46143b372ce2c8119b7fccdb994df42272d914e603adbea0e|
-|physical.packet|6229591|47ad08128cf5de43dcdbe6980ea579ed37330ca67f08ed318e61440d93eceea3|
-|packet.json|657|cbd6b2a1ae1dee39da5c80bfea3be8a1bf640aefe02c71ec3bb9accc592dea56|
-|diameter.log|13260|5ffa8f00575671b9de6e5f0bbd455e0ad276417fde07a70a3ebdb82775301f50|
-|tube.log|13151|350f31eeee6bddce91203a03e73b0d534159853b70d4dfb67c278c57ed7d7431|
-|fixed-gram.jsonl|1891|f3247d9bbf1552fc9a0b9b87d52f00b9807f10b97181e09187187eec8275f891|
+local output|bytes|SHA256
+-|-:|-
+generator.json|549|97510f3d5a089db46143b372ce2c8119b7fccdb994df42272d914e603adbea0e
+physical.packet|6229591|47ad08128cf5de43dcdbe6980ea579ed37330ca67f08ed318e61440d93eceea3
+packet.json|657|cbd6b2a1ae1dee39da5c80bfea3be8a1bf640aefe02c71ec3bb9accc592dea56
+diameter.log|13260|5ffa8f00575671b9de6e5f0bbd455e0ad276417fde07a70a3ebdb82775301f50
+tube.log|13151|350f31eeee6bddce91203a03e73b0d534159853b70d4dfb67c278c57ed7d7431
+fixed-gram.jsonl|1891|f3247d9bbf1552fc9a0b9b87d52f00b9807f10b97181e09187187eec8275f891
 
 The full packet is regenerated from source and the ten authenticated parents. Generated data stay in Actions artifacts, without binary or split payloads in Git.
 
@@ -90,13 +90,13 @@ The [independent evaluator](../computations/c9e73f4a_repaired_audit.py) reproduc
 
 The workflow .github/workflows/visible-larger-c9e73f4a-knot-repair.yml fixes Python3.12, NumPy2.3.5, SciPy1.18.1, OSQP1.1.3, Clarabel0.11.1 and mpmath1.3.0. It authenticates all full parent ZIPs/members; regenerates the repair; executes152+152 image tests, both finite metric surveys, and the full material interval consumer. It also reads the exact cap-edge slope of the unchanged58e target against the existingR1306 criterion. The local exact Fraction cap-edge consumer also returned slope −27.833803268504244 for58e (full output SHA256 debca2dd5d095a1b6c44e35aa0e38c379b19a820970abdbe674b72ea3b5a6bd3): the positive-slope premise ofR1306 is false for this fixed metric. Its formal Actions receipt remains to be appended; local output and formal publication are distinct.
 
-|new computations source|bytes|SHA256|
-|---|---:|---|
-|c9e73f4a_knot_repair.py|2850|8bfd1269e489b1a99620efbf10505cde4ae34839d05f7cb92069d98e6d7109a4|
-|c9e73f4a_repaired_audit.py|4785|10fc00c4029c0b219fc4b67c094aab3c421a20d3cb18735f7b69371af5a4b6c2|
-|c9e73f4a_material_interval.py|6094|58bf6328d697edbdb393a682b39d78748a09bca44ff1310915ab6cbb2ef31cc2|
-|c9e73f4a_material_chart_bound.py|11749|882d1a7b29e6d8afacaf2a71c2e4dad81622e3d95091a5094d1fadb6b76855a1|
-|c9e73f4a_cap_slope.py|1406|3cbfb63b98e83a1b3321898ecb642f99ded9fb8d85f3418f2e7d5bacd5388f1b|
+new computations source|bytes|SHA256
+-|-:|-
+c9e73f4a_knot_repair.py|2850|8bfd1269e489b1a99620efbf10505cde4ae34839d05f7cb92069d98e6d7109a4
+c9e73f4a_repaired_audit.py|4785|10fc00c4029c0b219fc4b67c094aab3c421a20d3cb18735f7b69371af5a4b6c2
+c9e73f4a_material_interval.py|6094|58bf6328d697edbdb393a682b39d78748a09bca44ff1310915ab6cbb2ef31cc2
+c9e73f4a_material_chart_bound.py|11749|882d1a7b29e6d8afacaf2a71c2e4dad81622e3d95091a5094d1fadb6b76855a1
+c9e73f4a_cap_slope.py|1406|3cbfb63b98e83a1b3321898ecb642f99ded9fb8d85f3418f2e7d5bacd5388f1b
 
 Workflow9907B, SHA256 582ddafe01e4f9c9259a023288195ebf535114c533bb94e8724138b36c53b46f. All five new sources and the imported exact geometry kernels are stored in this topic.
 
@@ -105,18 +105,18 @@ Workflow9907B, SHA256 582ddafe01e4f9c9259a023288195ebf535114c533bb94e8724138b36c
 
 [Run47471877628/job145522124967](https://github.com/Rogerhu12/math-research-public/actions/runs/47471877628/job/145522124967) completed successfully at source51410fca486895ec84325e50447fc7c582f91b78. Artifact15911528944 is1207988B, full ZIP SHA2562095a666a86d6c2d46ff80a09e86ebfd6c06617978cf5181c0cb94d5f6ea8c3b. The complete304 geometric rows passed. Their output files and the1296B material chart agree byte-for-byte with the local directed proof. The formal finite-audit file has its own hash below; its phase covariance roundoff differs from the local run. Both spatial peaks remain .003909756292527576/.003911168503963141, and the192 physical cases give .003852001353640996.
 
-|formal output|SHA256|
-|---|---|
-|tube.log|350f31eeee6bddce91203a03e73b0d534159853b70d4dfb67c278c57ed7d7431|
-|physical.packet|47ad08128cf5de43dcdbe6980ea579ed37330ca67f08ed318e61440d93eceea3|
-|inputs.json|586e170039518a51e967b2d81bb70ea5c6aa9525952a0535714b28a702b025e8|
-|diameter.log|5ffa8f00575671b9de6e5f0bbd455e0ad276417fde07a70a3ebdb82775301f50|
-|repaired.json|7e1a20f8742f45c6d6c69ab9486a6ae104bcd2c71393f8eb96f82f951d286904|
-|fixed-gram.jsonl|8dc6a4a8414ecf7b19f35c0831f39e817101eb9f5a19294379b029b2966a9f0f|
-|generator.json|97510f3d5a089db46143b372ce2c8119b7fccdb994df42272d914e603adbea0e|
-|packet.json|cbd6b2a1ae1dee39da5c80bfea3be8a1bf640aefe02c71ec3bb9accc592dea56|
-|verified.json|d7aeae8b2110a8a2cf4127d26a9ab0110b4b09d97b3399a52f7c23b0a832af98|
-|cap-slope.json|debca2dd5d095a1b6c44e35aa0e38c379b19a820970abdbe674b72ea3b5a6bd3|
-|material-chart.jsonl|faa974ec7dfc62a64077e5c9d0775865705528f38b4d0eed953a7e70e6a6a560|
+formal output|SHA256
+-|-
+tube.log|350f31eeee6bddce91203a03e73b0d534159853b70d4dfb67c278c57ed7d7431
+physical.packet|47ad08128cf5de43dcdbe6980ea579ed37330ca67f08ed318e61440d93eceea3
+inputs.json|586e170039518a51e967b2d81bb70ea5c6aa9525952a0535714b28a702b025e8
+diameter.log|5ffa8f00575671b9de6e5f0bbd455e0ad276417fde07a70a3ebdb82775301f50
+repaired.json|7e1a20f8742f45c6d6c69ab9486a6ae104bcd2c71393f8eb96f82f951d286904
+fixed-gram.jsonl|8dc6a4a8414ecf7b19f35c0831f39e817101eb9f5a19294379b029b2966a9f0f
+generator.json|97510f3d5a089db46143b372ce2c8119b7fccdb994df42272d914e603adbea0e
+packet.json|cbd6b2a1ae1dee39da5c80bfea3be8a1bf640aefe02c71ec3bb9accc592dea56
+verified.json|d7aeae8b2110a8a2cf4127d26a9ab0110b4b09d97b3399a52f7c23b0a832af98
+cap-slope.json|debca2dd5d095a1b6c44e35aa0e38c379b19a820970abdbe674b72ea3b5a6bd3
+material-chart.jsonl|faa974ec7dfc62a64077e5c9d0775865705528f38b4d0eed953a7e70e6a6a560
 
 The final spatial score already converts the physical-normalized eigenvalues by abs(lambda/(1+lambda)); the reported survey is relative to the fixed target. The conic training epigraph and its predicted residual use a different normalization. All geometric/chart signs and the full negative cap-edge slope were actually returned; this receipt does not supply a continuous1e−6 Gram bound.

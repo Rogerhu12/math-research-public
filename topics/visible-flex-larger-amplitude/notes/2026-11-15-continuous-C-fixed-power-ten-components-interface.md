@@ -4,11 +4,11 @@
 
 ## 1. 三件具体实现
 
-|独立源|bytes|SHA256|
-|---|---:|---|
-| `geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py` | 46691 | `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682` |
-| `geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py` | 24933 | `7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd` |
-| `geometry_20261115_continuous_ten_fixed_power_augmented_v3.py` | 6474 | `a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f` |
+独立源|bytes|SHA256
+-|-:|-
+`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`|46691|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`
+`geometry_20261115_continuous_ten_fixed_power_scalar_numeric_v3.py`|24933|`7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd`
+`geometry_20261115_continuous_ten_fixed_power_augmented_v3.py`|6474|`a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f`
 
 准确factory以原0d89370d的完整core/C两jet消费者、表达树、累计长度、construction条件和闭域遍历为基线；数值层以原7cfab12e的同一有限多项式/point/batch路径为基线；物理层以原d86f6fdf为基线，只调整实际独立profile身份与允许视图。旧三源没有修改。完整三个差异及逐项replacement表随交付给出。
 
@@ -20,18 +20,18 @@
 $(p_1,p_2,p_3,\theta_1,\theta_2,\theta_3,\eta_1,\eta_2,\eta_3,\xi)$。
 完整控制表恰有十条：
 
-|parameter_index|support_index|power|
-|---:|---:|---:|
-|0|0|0|
-|1|1|0|
-|2|2|0|
-|3|0|1|
-|4|1|1|
-|5|2|1|
-|6|0|2|
-|7|1|2|
-|8|2|2|
-|9|1|4|
+parameter_index|support_index|power
+-:|-:|-:
+0|0|0
+1|1|0
+2|2|0
+3|0|1
+4|1|1
+5|2|1
+6|0|2
+7|1|2
+8|2|2
+9|1|4
 
 没有把所有三支撑粗暴增加至五个powers。旧九项的准确参数与控制项全部保留，只增加零基support1的power4项。
 
@@ -120,13 +120,13 @@ recipe_from_actual_nine(
 
 ## 6. 七冻结453与全冻450的可调用视图
 
-|类或函数|活动系数|当前112模维度|来源责任|
-|---|---|---:|---|
-| `NumericContinuousTenProfile` | 全10 | 460设计对象 | 十项全部参加当前值/响应；不能直接当原453方阵 |
-| `profile.frozen_seven_shapes(p10[3:10])` | $p_1,p_2,p_3$ | 453 | 原六shape与ξ七项固定，原前三控制真实活动 |
-| `profile.frozen_ten(p10)` | 0 | 450 | 完整十系数冻结为同一个当前数值g |
-| `frozen_seven_shape_flow(flow,p10)` | 3 | 453 | 新建独立flow，并把默认active初猜设为实际p10前3词 |
-| `fully_frozen_flow(flow,p10)` | 0 | 450 | 新建独立全冻flow，不改原flow或已有state |
+类或函数|活动系数|当前112模维度|来源责任
+-|-|-:|-
+`NumericContinuousTenProfile`|全10|460设计对象|十项全部参加当前值/响应；不能直接当原453方阵
+`profile.frozen_seven_shapes(p10[3:10])`|$p_1,p_2,p_3$|453|原六shape与ξ七项固定，原前三控制真实活动
+`profile.frozen_ten(p10)`|0|450|完整十系数冻结为同一个当前数值g
+`frozen_seven_shape_flow(flow,p10)`|3|453|新建独立flow，并把默认active初猜设为实际p10前3词
+`fully_frozen_flow(flow,p10)`|0|450|新建独立全冻flow，不改原flow或已有state
 
 两冻结视图的 `raw_jet/profile/scalar_jets/jets_u` 都委托完整十族当前参数；没有把7个或10个系数漏掉。固定七view的 `base_jet`是固定形状加项的原有限顺序，不声称其“先组成base再加active”与完整raw体在有限算术下必逐字同；物理薄层实际逐节点调用 `profile.raw_jet`，因此采用明确同raw路径。
 

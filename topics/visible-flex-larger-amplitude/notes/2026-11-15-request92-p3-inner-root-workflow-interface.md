@@ -8,11 +8,11 @@ The algorithm is documented in [the independent source interface](2026-11-15-sma
 
 ## 1. Files to publish and exact draft identities
 
-| Repository destination | Bytes | SHA-256 |
-|---|---:|---|
-| `.github/workflows/visible-larger-public-small-core-resonance.yml` | 19,152 | `2e64115aa773347cae9792d391306e678c8d9deed659826ac05a0700dae6437e` |
-| `topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json` | 20,687 | `a8323622283a3aedbcaad4a126997a5916fb007a04adbffaf14b06c37df87206` |
-| `topics/visible-flex-larger-amplitude/computations/geometry_20261115_small_core_p3_inner_root_search.py` | 43,598 | `3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9` |
+Repository destination|Bytes|SHA-256
+-|-:|-
+`.github/workflows/visible-larger-public-small-core-resonance.yml`|19,152|`2e64115aa773347cae9792d391306e678c8d9deed659826ac05a0700dae6437e`
+`topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json`|20,687|`a8323622283a3aedbcaad4a126997a5916fb007a04adbffaf14b06c37df87206`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261115_small_core_p3_inner_root_search.py`|43,598|`3b48efd71eb696fef66acbe7fbd163bb8dc8ca63287bfa8c4e873a2600fbf9d9`
 
 The two workflow/request drafts and their complete differences from actual90 are under `/tmp/visible-larger-request92/`. The scientific source and its separate complete interface are under `/tmp/small-core-p3-inner-root92-source/`. No tracked repository file was written during preparation.
 
@@ -22,16 +22,16 @@ There is one existing push trigger: `topics/visible-flex-larger-amplitude/comput
 
 The real parent is actual90:
 
-| Identity | Original value |
-|---|---|
-| Run | `43670368504` |
-| Source commit | `4424f9c45f8866f54872e876430b8a3dd56aec1b` |
-| Job | `132678845557` |
-| Original artifact | `14143584095`, 269,478 bytes |
-| Original ZIP SHA | `23c18e81de8e4f5d1492e818abf034437961d801bff54dcc0d59b493b179e7e1` |
-| Original status | `small-core-damped-resume/damped-resume-status.json`, 60,951 bytes |
-| Original status SHA | `5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a` |
-| Original parent schema | `R259-original-three-equation-column-scaled-LM-resume-v1` |
+Identity|Original value
+-|-
+Run|`43670368504`
+Source commit|`4424f9c45f8866f54872e876430b8a3dd56aec1b`
+Job|`132678845557`
+Original artifact|`14143584095`, 269,478 bytes
+Original ZIP SHA|`23c18e81de8e4f5d1492e818abf034437961d801bff54dcc0d59b493b179e7e1`
+Original status|`small-core-damped-resume/damped-resume-status.json`, 60,951 bytes
+Original status SHA|`5a4d157aa0bcada3cdd1d319adb419f23b94f52bfc1c945a3c6afe1207cb2f5a`
+Original parent schema|`R259-original-three-equation-column-scaled-LM-resume-v1`
 
 The status is read from its already published `notes/public-actions-43670368504-1-smallcoreresonance/` path. Its copied `final.parameters` are:
 

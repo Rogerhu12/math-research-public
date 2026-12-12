@@ -16,11 +16,11 @@
 
 ## 520.2　三件刊载内容及精确身份
 
-|项目|路径（均在本topic内）|bytes|SHA256|
-|---|---|---:|---|
-|唯一新执行入口|computations/geometry_20261116_current_generated_image_quotient.py|47597|8d48856dcdc642f56779bff949a473b352c26edf0fda9e65937e2ce4feba1ef2|
-|有限来源替换计划|notes/R520-current-generated-image-quotient-source-plan.json|11453|e288f2d037c65f05682ec498ab4230613920d82a3deb15780567d43088fe5877|
-|本文|results/R520-generated-current-images-original-owned-quotient-interface.md|以发表manifest为准|以发表manifest为准|
+项目|路径（均在本topic内）|bytes|SHA256
+-|-|-:|-
+唯一新执行入口|computations/geometry_20261116_current_generated_image_quotient.py|47597|8d48856dcdc642f56779bff949a473b352c26edf0fda9e65937e2ce4feba1ef2
+有限来源替换计划|notes/R520-current-generated-image-quotient-source-plan.json|11453|e288f2d037c65f05682ec498ab4230613920d82a3deb15780567d43088fe5877
+本文|results/R520-generated-current-images-original-owned-quotient-interface.md|以发表manifest为准|以发表manifest为准
 
 新入口schema：
 
@@ -36,11 +36,11 @@
 
 下面短名只作表格显示；完整basename、bytes、SHA256和schema均逐项写在有限来源计划的 `families` 中。入口还把wrapper/postsolve逐对象对照真实派生220的 `native_registration.current_roles` 或 `roles`，并通过原 `H.bind_request` 核对原完整public/generated来源集合和生成回执。
 
-|family / 原level|完整像producer|当前帽source|实际held wrapper|实际postsolve|
-|---|---|---|---|---|
-|original112 / 0|原c87b，53711B|原0ff1，23622B|R505 first，5745B/fc6bceb1|R505 first，27226B/4c53c700|
-|resolution112 / 1|R441，53737B/144da57a|R441，23665B/ca53bdc5|44218B/2fbf7500|65905B/e9b24e4a|
-|incrementalM / 2|当前coast-base/gzip union，53906B/c9d4d7cb|当前coast-base/gzip union，23724B/f7f657f4|44358B/fc118341|72420B/77a235f6|
+family / 原level|完整像producer|当前帽source|实际held wrapper|实际postsolve
+-|-|-|-|-
+original112 / 0|原c87b，53711B|原0ff1，23622B|R505 first，5745B/fc6bceb1|R505 first，27226B/4c53c700
+resolution112 / 1|R441，53737B/144da57a|R441，23665B/ca53bdc5|44218B/2fbf7500|65905B/e9b24e4a
+incrementalM / 2|当前coast-base/gzip union，53906B/c9d4d7cb|当前coast-base/gzip union，23724B/f7f657f4|44358B/fc118341|72420B/77a235f6
 
 增量M两项完整身份为：
 
@@ -67,10 +67,10 @@
 
 所有有理数解析、帽函数求值、全位置账本解码、包含球、四元数矩阵、距离平方根外包、全目标最小值、双向见证、八根六维闭DFS、预算边界及完整pending算法逐字来自R517。
 
-|只在Actions形成的新文件|bytes|SHA256|
-|---|---:|---|
-|geometry_20261116_R520_resolution112_quotient_kernel.py|40003|5e53b80c1dd1db9f2817241bb6de06755b51381b4d61e5842847fe3784e9a02a|
-|geometry_20261116_R520_incrementalM_quotient_kernel.py|40066|372a7d3cb7000e21fb3427568175b48d86e589538d3897116e3cc53f7aa63139|
+只在Actions形成的新文件|bytes|SHA256
+-|-:|-
+geometry_20261116_R520_resolution112_quotient_kernel.py|40003|5e53b80c1dd1db9f2817241bb6de06755b51381b4d61e5842847fe3784e9a02a
+geometry_20261116_R520_incrementalM_quotient_kernel.py|40066|372a7d3cb7000e21fb3427568175b48d86e589538d3897116e3cc53f7aa63139
 
 先核原R517完整字节及所有目标不存在，再在内存形成两份全部替换并核输出SHA；全部通过后才以 `xb` 写新basename。旧源不覆盖，未以修改模块全局的方式冒旧source。中断时保 `current_target` 和全部 `complete_unconfirmed_sources`；成功与失败的 `result.json` 均位于原namespace的 `R520-quotient-source-views`。
 
@@ -201,23 +201,23 @@ python -u "$COMP/geometry_20261116_current_generated_image_quotient.py" readback
 
 输入是一个独立对象，字段如下；省略运行具体值的表格不是可派发的预填recipe。
 
-|字段|实际责任|
-|---|---|
-| schema | R520主schema+`-input-v1` |
-|entry|新入口的真实file/bytes/sha256，逐字绑定|
-|family|original112 / resolution112 / incrementalM之一|
-|namespace|原真实BASE|
-|computations|真实COMP，必须等于本入口HERE|
-|source_plan|本来源计划实际完整路径|
-|source_plan_identity|实际plan bytes/SHA|
-|held_directory|所选族真实held wrapper输出目录|
-|held_procedure_sha256|该目录procedure.json真实SHA；未返时不能虚构|
-|out|原namespace内全新独占child结果目录|
-|actual_owner_role|显式role basename|
-| actual_owner_record | 独立owner目录内该role+`-ownership.json` |
-|cap_point_plan|真实计划完整file/bytes/sha256|
-|desired_gamma|显式正有理字符串或整数，禁止隐式float近似|
-|resources|下表的完整工作资源|
+字段|实际责任
+-|-
+schema|R520主schema+`-input-v1`
+entry|新入口的真实file/bytes/sha256，逐字绑定
+family|original112 / resolution112 / incrementalM之一
+namespace|原真实BASE
+computations|真实COMP，必须等于本入口HERE
+source_plan|本来源计划实际完整路径
+source_plan_identity|实际plan bytes/SHA
+held_directory|所选族真实held wrapper输出目录
+held_procedure_sha256|该目录procedure.json真实SHA；未返时不能虚构
+out|原namespace内全新独占child结果目录
+actual_owner_role|显式role basename
+actual_owner_record|独立owner目录内该role+`-ownership.json`
+cap_point_plan|真实计划完整file/bytes/sha256
+desired_gamma|显式正有理字符串或整数，禁止隐式float近似
+resources|下表的完整工作资源
 
 `resources` 必须提供：
 

@@ -103,15 +103,15 @@ same-original-stored-tail-closed-E-envelope-premises-v1
 
 必需字段：
 
-| 字段 | 真实含义 |
-|---|---|
-| `target_definition` | 原stored $E=1+w^2$ 字面定义，禁止B′替代 |
-| `original_target_identity` | 与本次 `required-original-tail-target-identity.json` 完整字典相同 |
-| `enclosure_provenance` | 非空、明确列生产源码/证明或其他来源的对象；其真假不由schema证明 |
-| `closed_radial_envelopes` | 按顺序覆盖整个原 `[cuff,cut]` 的闭有理区间 |
-| 每行 `closed_radial_interval` | 两个有理文本/整数端点，连续覆盖无缺口 |
-| 每行 `E_lower/E_upper` | 精确有理文本/整数，满足 $0<E_{lower}\le E_{upper}$ |
-| 每行 `proof_reference` | 对该行真正连续包围的外部证明定位；原样保存 |
+字段|真实含义
+-|-
+`target_definition`|原stored $E=1+w^2$ 字面定义，禁止B′替代
+`original_target_identity`|与本次 `required-original-tail-target-identity.json` 完整字典相同
+`enclosure_provenance`|非空、明确列生产源码/证明或其他来源的对象；其真假不由schema证明
+`closed_radial_envelopes`|按顺序覆盖整个原 `[cuff,cut]` 的闭有理区间
+每行 `closed_radial_interval`|两个有理文本/整数端点，连续覆盖无缺口
+每行 `E_lower/E_upper`|精确有理文本/整数，满足 $0<E_{lower}\le E_{upper}$
+每行 `proof_reference`|对该行真正连续包围的外部证明定位；原样保存
 
 `original_target_identity`绑定同完整field、config、实际tail response及complete readout、原reference table的全部字节SHA、原profile fingerprint、原target-background SHA、原source adapter/revision、完整径向域、原scalar数学identity、完整材料核心和正密度界。路径来自原loader的 `paths['background']`，不误用不存在的 `paths['heights']`。
 
@@ -172,12 +172,12 @@ python geometry_20261115_shared_field_relative_metric.py
 
 所有field及数值原loader在 `GITHUB_ACTIONS=true` 且 `GITHUB_REPOSITORY=Rogerhu12/math-research-public` 之后才导入/运行。直接四source pins：
 
-| 依赖 | SHA256 |
-|---|---|
-| `geometry_20261115_shared_active_interval_balls.py` | `675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b` |
-| `geometry_20261115_fixed_cap_rational_balls.py` | `a3ada50b5389a075f1da2d2237269a1a1ccc83c29aa35bc889d721eac0e2552e` |
-| `geometry_20261114_full_prefix_operator.py` | `a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703` |
-| `geometry_20261114_direct_operator_cell.py` | `1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce` |
+依赖|SHA256
+-|-
+`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`
+`geometry_20261115_fixed_cap_rational_balls.py`|`a3ada50b5389a075f1da2d2237269a1a1ccc83c29aa35bc889d721eac0e2552e`
+`geometry_20261114_full_prefix_operator.py`|`a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703`
+`geometry_20261114_direct_operator_cell.py`|`1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce`
 
 此外复用active模块原9项依赖核、原full-prefix的10项源核以及旧完整loader自己的来源核，运行件须沿已付source闭包提供它们，不只拷上述四文件。Arb来自原python-flint运行环境，NumPy负责原FFT/loader，原closed/source链其余runtime照旧。当前没有实际field可派，没有新fixture或workflow请求；所有重新生成的cell/证书payload只临时读取后按Rule15处置，不上传Git/Release。
 

@@ -11,14 +11,14 @@
 只发布下列六件；交接 manifest 是临时传递清单，不作为第七个 Git 文件。
 不提交完整派生 99330-byte 请求、复制目录索引、生成的 46 源、展开 diff 或科学 raw。
 
-|仓库相对路径（均属本题，工作流除外）|bytes|SHA-256|
-|---|---:|---|
-| computations/root_20261116_request222_source_classification_repair.py | 28224 | `20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f` |
-| notes/request222-coast-base-source-only-repair-plan.json | 66182 | `7a74a8e65b7283bfe9acb36a27a38dbef01e8ee0507eff0ac4c3548015288ddf` |
-| notes/current-C-coast-base-source-classification-repair222-request.json | 9442 | `37f0b3b767eb233d2e714a143b4055e47dfc4629f2963e046b0511e05ba63672` |
-| .github/workflows/visible-current-C-coast-base-source-classification-repair222.yml | 99393 | `312005867b9a144c04e2cc47afb7620de2d43b1ecb3f9f9ad2a509f8746458d3` |
-| results/R510-frozen220-source-list-repair-and-single-clock-composition.md | 14224 | `98ab0a653dc31f86fc89b0f80bea2cc01a2de8db6bb54a0d3c097e791cb9a3ec` |
-|notes/2026-11-16-request222-frozen220-source-classification-repair-interface.md|本文|以交接清单与实际 Git blob 为准|
+仓库相对路径（均属本题，工作流除外）|bytes|SHA-256
+-|-:|-
+computations/root_20261116_request222_source_classification_repair.py|28224|`20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f`
+notes/request222-coast-base-source-only-repair-plan.json|66182|`7a74a8e65b7283bfe9acb36a27a38dbef01e8ee0507eff0ac4c3548015288ddf`
+notes/current-C-coast-base-source-classification-repair222-request.json|9442|`37f0b3b767eb233d2e714a143b4055e47dfc4629f2963e046b0511e05ba63672`
+.github/workflows/visible-current-C-coast-base-source-classification-repair222.yml|99393|`312005867b9a144c04e2cc47afb7620de2d43b1ecb3f9f9ad2a509f8746458d3`
+results/R510-frozen220-source-list-repair-and-single-clock-composition.md|14224|`98ab0a653dc31f86fc89b0f80bea2cc01a2de8db6bb54a0d3c097e791cb9a3ec`
+notes/2026-11-16-request222-frozen220-source-classification-repair-interface.md|本文|以交接清单与实际 Git blob 为准
 
 小请求的 schema 为
 `public-frozen220-source-classification-repair-request-v1`，
@@ -44,12 +44,12 @@ R506 证明的是实际 220 在第六层源名单分类处停止，不是数学�
 
 原四 outer 为：
 
-|角色|文件|bytes / SHA-256|
-|---|---|---|
-| composer | root_20261116_request220_sampling_refinement_composition.py | 47343 / `f3e8ce8ebdfdd7df7f2ccd78da7c203f185de3f9c17403e0fb489e2f5cf18fca` |
-| owner | geometry_20261116_request220_owned_roles.py | 25670 / `4afc01350bbaa239556f3b3edab6260b727e772df3b04351e357b0831149efc3` |
-| runner | geometry_20261116_request220_joint_refinement.py | 48824 / `7dbc1dc3a52a812eef742e892601a539bd8908cf62179e0c68527f6a0b5af55b` |
-| reader | root_20261116_request220_refinement_necessary.py | 42493 / `e887a1ced3906a4975d34815c12900a2b817318c02e9354db2e23883b7309a1c` |
+角色|文件|bytes / SHA-256
+-|-|-
+composer|root_20261116_request220_sampling_refinement_composition.py|47343 / `f3e8ce8ebdfdd7df7f2ccd78da7c203f185de3f9c17403e0fb489e2f5cf18fca`
+owner|geometry_20261116_request220_owned_roles.py|25670 / `4afc01350bbaa239556f3b3edab6260b727e772df3b04351e357b0831149efc3`
+runner|geometry_20261116_request220_joint_refinement.py|48824 / `7dbc1dc3a52a812eef742e892601a539bd8908cf62179e0c68527f6a0b5af55b`
+reader|root_20261116_request220_refinement_necessary.py|42493 / `e887a1ced3906a4975d34815c12900a2b817318c02e9354db2e23883b7309a1c`
 
 四文件原字节保持。原 46 当前生成源与 133 历史生成源也保持完整描述。
 两个已知错误的历史 owner 仅按原历史身份保留，实际当前源不转向它们；
@@ -80,21 +80,21 @@ R506 证明的是实际 220 在第六层源名单分类处停止，不是数学�
 
 ## 4. 目录与环境合同
 
-|实际位置|用途|
-|---|---|
-|Actions 初始 GITHUB_WORKSPACE|原 checkout，保原文件原字节|
-|RUNNER_TEMP/visible-current-C-actual202-ten450-closed-geometry205|唯一原科学 namespace|
-|RUNNER_TEMP/request222-runtime-metadata-workspace|真实 metadata/source 工作视图|
-|工作视图/topics/visible-flex-larger-amplitude/computations|原各 caller 实际 HERE|
-|工作视图/topics/visible-flex-larger-amplitude/results|原 proof_directory|
-|RUNNER_TEMP/request222-runtime-env.sh|明确 shell 环境视图脚本|
-|namespace/source-preparation222|新 immutable 来源准备 receipts|
-|namespace/source-materialization220|原六层物化事务 result/logs|
-|namespace/source-preparation220|原全部生成源/语法绑定 receipt|
-|namespace/refinement220-request.json|原 owner.prepare 创建的同字派生220副本|
-|namespace/request220-derived205-dispatch.json|原 composer 本次重新形成的真实205运行合同|
-|namespace/dispatch-request.json|原后续实际 science dispatch，同上实际字节|
-|namespace/job-science-deadline.json|原 schema、真实 derived205 SHA 和唯一最初时钟|
+实际位置|用途
+-|-
+Actions 初始 GITHUB_WORKSPACE|原 checkout，保原文件原字节
+RUNNER_TEMP/visible-current-C-actual202-ten450-closed-geometry205|唯一原科学 namespace
+RUNNER_TEMP/request222-runtime-metadata-workspace|真实 metadata/source 工作视图
+工作视图/topics/visible-flex-larger-amplitude/computations|原各 caller 实际 HERE
+工作视图/topics/visible-flex-larger-amplitude/results|原 proof_directory
+RUNNER_TEMP/request222-runtime-env.sh|明确 shell 环境视图脚本
+namespace/source-preparation222|新 immutable 来源准备 receipts
+namespace/source-materialization220|原六层物化事务 result/logs
+namespace/source-preparation220|原全部生成源/语法绑定 receipt
+namespace/refinement220-request.json|原 owner.prepare 创建的同字派生220副本
+namespace/request220-derived205-dispatch.json|原 composer 本次重新形成的真实205运行合同
+namespace/dispatch-request.json|原后续实际 science dispatch，同上实际字节
+namespace/job-science-deadline.json|原 schema、真实 derived205 SHA 和唯一最初时钟
 
 entry 逐字节复制当前已检出的普通文件，不复制 `.git` 对象目录。
 完整临时 copy index 保每个相对路径、bytes/SHA；必要摘要只返回其实际身份、
@@ -192,24 +192,24 @@ python -u "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations/r
 
 `source-preparation222/result.json` 使用 entry SCHEMA，明确包含：
 
-|字段|真正含义|
-|---|---|
-|source|新 entry 实际全文 receipt|
-|actual_entry_request|小222请求的实际路径/bytes/SHA|
-|primary_checkout / actual_working_view|原 checkout 与实际新工作视图分别记录|
-|original_frozen_request|原 checkout f6ca 原件的真实 receipt|
-|original_frozen_workflow|原 c1cb 原工作流完整 receipt|
-|actual_derived_request|视图固定220路径中的99330/2d1c实际 receipt|
-|original_plan / actual_repaired_plan|原14970与新7a74全文 receipt|
-|explicit_policy_JSON|完整R503 JSON真实 receipt，未冒成可执行源码|
-|source_copy|实际复制数量/bytes/完整临时索引身份|
-|unchanged_outer_sources|四原outer在实际HERE的完整字节身份|
-|actual_derived205|本次原composer真实形成的运行合同 receipt|
-|actual_composition|本次原composer真实来源 receipt|
-|actual_job_deadline|原schema、真derived205、唯一时钟 receipt|
-|actual_environment_script|真实env脚本完整 receipt|
-|completed / error|实际来源准备状态与完整异常|
-|scientific_computation_started|entry自身没有科学求值，不代后续工作流状态|
+字段|真正含义
+-|-
+source|新 entry 实际全文 receipt
+actual_entry_request|小222请求的实际路径/bytes/SHA
+primary_checkout / actual_working_view|原 checkout 与实际新工作视图分别记录
+original_frozen_request|原 checkout f6ca 原件的真实 receipt
+original_frozen_workflow|原 c1cb 原工作流完整 receipt
+actual_derived_request|视图固定220路径中的99330/2d1c实际 receipt
+original_plan / actual_repaired_plan|原14970与新7a74全文 receipt
+explicit_policy_JSON|完整R503 JSON真实 receipt，未冒成可执行源码
+source_copy|实际复制数量/bytes/完整临时索引身份
+unchanged_outer_sources|四原outer在实际HERE的完整字节身份
+actual_derived205|本次原composer真实形成的运行合同 receipt
+actual_composition|本次原composer真实来源 receipt
+actual_job_deadline|原schema、真derived205、唯一时钟 receipt
+actual_environment_script|真实env脚本完整 receipt
+completed / error|实际来源准备状态与完整异常
+scientific_computation_started|entry自身没有科学求值，不代后续工作流状态
 
 失败的初始化保实际已形成字段和原错误；没有生成的值保持 null。
 “完整读取来源元数据”不把 source preparation failure 升格成 completed。
@@ -224,20 +224,20 @@ python -u "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations/r
 
 下列完全沿原220/205合同，不在小222请求中重新任意选值：
 
-|责任|既存设置与范围|
-|---|---|
-|C 构建|原完整 source/input/query/root family，原3600秒与256-bit参数|
-|factory/candidate|R503新准确点；全域记录及所有原条件；原300秒/65536 cells/depth32|
-|physical sampler|全112 far/joint代表/完整field；depth2、value32、work1000000，原clock裁剪|
-|first BVP|原三 active p、七冻结shape；fresh453后同实际十词fresh450|
-|storage|原32GiB startup与2GiB live条件；R498实际完整gzip/stored+decoded责任|
-|full-DN|原FD/RMS/边界/fresh final/audit，不增全解析J条件|
-|same-far后继|原五factor均2，实际accepted父与全新场，不凭旧warm接受|
-|M后继|M128、原四factor1、真实父steps继承、原112完整far与新增16 modes分责|
-|几何|各层原radial/atlas/shared/metric/reach、独立held、实际A/B/完整construction|
-|测量|原R459同目标/t与误差字段；B缺失按未付，不变成求解门|
-|显示|原R461 physical-angle-image，3/5/9有限times与原小网格；非全t证书|
-|总钟|原18900+2700、各实际remaining cap、原900测量/关闭余量|
+责任|既存设置与范围
+-|-
+C 构建|原完整 source/input/query/root family，原3600秒与256-bit参数
+factory/candidate|R503新准确点；全域记录及所有原条件；原300秒/65536 cells/depth32
+physical sampler|全112 far/joint代表/完整field；depth2、value32、work1000000，原clock裁剪
+first BVP|原三 active p、七冻结shape；fresh453后同实际十词fresh450
+storage|原32GiB startup与2GiB live条件；R498实际完整gzip/stored+decoded责任
+full-DN|原FD/RMS/边界/fresh final/audit，不增全解析J条件
+same-far后继|原五factor均2，实际accepted父与全新场，不凭旧warm接受
+M后继|M128、原四factor1、真实父steps继承、原112完整far与新增16 modes分责
+几何|各层原radial/atlas/shared/metric/reach、独立held、实际A/B/完整construction
+测量|原R459同目标/t与误差字段；B缺失按未付，不变成求解门
+显示|原R461 physical-angle-image，3/5/9有限times与原小网格；非全t证书
+总钟|原18900+2700、各实际remaining cap、原900测量/关闭余量
 
 具体原参数完整存在被冻结的 99218-byte220 请求及 97406-byte205 子合同，
 小222只通过真派生来源交给原消费者，未将其缩成上述表来替代完整参数。

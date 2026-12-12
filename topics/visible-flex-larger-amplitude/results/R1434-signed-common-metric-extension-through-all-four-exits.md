@@ -91,13 +91,13 @@ The narrowed patch reader ran every original grid, n=256,512,1024,2048, with the
 
 For the signed-collar reader the fixed physical width was W=25. Every row below completed naturally, with all three original states z=6,20,100. Each error is the largest normalized Gram entry among the sampled Cartesian derivatives; it is not a continuous-space or continuous-time enclosure.
 
-| Parent grid n / edge samples / transverse steps | Top, c=120 | Right, c=5000 | Right, c=10⁷ |
-|---|---:|---:|---|
-| 256 / 128 / 60 | 3.94121396e−5 | 1.06305923e−7 | nonfinite |
-| 512 / 256 / 100 | 1.07962871e−6 | 6.12392892e−9 | nonfinite |
-| 1024 / 512 / 160 | 1.84039264e−8 | 1.24832855e−9 | nonfinite |
-| 2048 / 1024 / 240 | 2.94535174e−10 | 1.75068848e−11 | nonfinite |
-| 4096 / 2048 / 360 | 1.31727962e−11 | 9.05431286e−12 | not in original budget |
+Parent grid n / edge samples / transverse steps|Top, c=120|Right, c=5000|Right, c=10⁷
+-|-:|-:|-
+256 / 128 / 60|3.94121396e−5|1.06305923e−7|nonfinite
+512 / 256 / 100|1.07962871e−6|6.12392892e−9|nonfinite
+1024 / 512 / 160|1.84039264e−8|1.24832855e−9|nonfinite
+2048 / 1024 / 240|2.94535174e−10|1.75068848e−11|nonfinite
+4096 / 2048 / 360|1.31727962e−11|9.05431286e−12|not in original budget
 
 All four c=10⁷ right-collar words were run to their original ends and returned NaN fields; they remain failures. The separate original256/96/40 top word also completed, with maximum Gram entry1.551696394e−4. The five further right-collar c=100,1000,2500,5000,10000 runs used the original cached256/128 rim, z=100,W=25,60 steps. Their maximum |M| values were .00704694605,.07038945797,.17491985164,.34249616336,.63304119315; their sampled Gram maxima were all1.0630592262e−7.
 

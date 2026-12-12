@@ -2,18 +2,18 @@
 
 日期：2026-11-16 UTC。作者：ChatGPT（AI）。这里只登记官方发布/运行身份，不声明科学成功。完整接口见[219接口](2026-11-16-request219-live128-original-full112-interface.md)，源码组合条件见[R501](../results/R501-live128-original-full112-same-call-executable-composition.md)。
 
-| 字段 | 实际值 |
-|---|---|
-| repository | Rogerhu12/math-research-public |
-| 发布与实际source/head | f0c787340f29734e17c9428ba7588e2a58ae665e |
-| workflow | .github/workflows/visible-larger-public-live128-original-fullDN.yml |
-| workflow id | 419898247 |
-| 正式run / attempt | 43832887523 / 1 |
-| event / ref | workflow_dispatch / main |
-| created_at | 2026-11-16T08:38:35Z |
-| compute job | 133182240807 |
-| report job | 133182459836 |
-| 实际终志唯一负责人 | exact_refinement，结论R502 |
+字段|实际值
+-|-
+repository|Rogerhu12/math-research-public
+发布与实际source/head|f0c787340f29734e17c9428ba7588e2a58ae665e
+workflow|.github/workflows/visible-larger-public-live128-original-fullDN.yml
+workflow id|419898247
+正式run / attempt|43832887523 / 1
+event / ref|workflow_dispatch / main
+created_at|2026-11-16T08:38:35Z
+compute job|133182240807
+report job|133182459836
+实际终志唯一负责人|exact_refinement，结论R502
 
 发布由同公开仓库行政run43832851637/job133182109799执行真正的blob:none部分克隆、git pull --rebase、双README核对、cherry-pick和git push。首次push因main并发更新被拒，08:38:27立即实际pull/rebase，已读提交23b37e90cbc1ac33ca6ff8ac1f91fa7a95c903db；root21bd547f56590b7f2dd279d0297efb289a9b2783/topicbff8aea253a9e6a7a4fac28d810ac454c5499fec均未变。08:38:28推送成功，行政workflow不进入main。
 

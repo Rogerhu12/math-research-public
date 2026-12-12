@@ -12,17 +12,17 @@
 
 ## 公开执行绑定
 
-| 项目 | 实际值 |
-| --- | --- |
-| 仓库 | `Rogerhu12/math-research-public` |
-| run / job | `43586618658 / 132422438101` |
-| 固定 checkout | `b96924e0a23fa3d4815b6e70e0e1a896e38afd91` |
-| artifact | `14110013476` |
-| artifact 名称 | `visible-mainline-geometry-43586618658-1` |
-| 覆盖结果 | `R241-cover-v3-q8.json` |
-| 原场 | RK24 原 A 的完整有限闭组装 |
-| 算法源 SHA256 | `3362fc35c09b98a8feb10706f2b126c9bc45e7d45a4294c928b4b72e59d2c7a1` |
-| 实际运行时间 | `77.56542894 s` |
+项目|实际值
+-|-
+仓库|`Rogerhu12/math-research-public`
+run / job|`43586618658 / 132422438101`
+固定 checkout|`b96924e0a23fa3d4815b6e70e0e1a896e38afd91`
+artifact|`14110013476`
+artifact 名称|`visible-mainline-geometry-43586618658-1`
+覆盖结果|`R241-cover-v3-q8.json`
+原场|RK24 原 A 的完整有限闭组装
+算法源 SHA256|`3362fc35c09b98a8feb10706f2b126c9bc45e7d45a4294c928b4b72e59d2c7a1`
+实际运行时间|`77.56542894 s`
 
 source preparation 的 `actual_public_commit` 与上表一致。所用数值源
 字节继续由原公开恢复清单绑定，没有转回私有仓库执行。
@@ -38,12 +38,12 @@ parent 覆盖为 665 条活动纬圈、每圈 96 个角格，共 63840 个活动
 原 SavedPrefix/PPoly、原材料逆映射和原完整高度均值，实际检查
 `2157568` 个 child pairs，结果为：
 
-| child 门 | 互斥通过计数 |
-| --- | --- |
-| 整格距离门 | `1616400` |
-| 排除前项后的短内蕴路径门 | `357408` |
-| 排除前两项后的法向锥门 | `183760` |
-| 未覆盖 | `0` |
+child 门|互斥通过计数
+-|-
+整格距离门|`1616400`
+排除前项后的短内蕴路径门|`357408`
+排除前两项后的法向锥门|`183760`
+未覆盖|`0`
 
 三项之和等于全部 child pairs；`33712/33712` 个 parent 对因此全部
 付清。最终 self cells、cap-active pairs、其他所有 piece 类型的余项

@@ -6,11 +6,11 @@
 
 使用同一次 `CompleteLinearization` 已产生的 `L/R/P/BY/BC/BP`、`chart.inlet`、`chart.scale` 及该模型固定的行权重 $W_r$。不再次调用 `flow.jac`，不重新计算 RHS 或边界，不改变原数学方程。所读源为：
 
-| 源 | SHA-256 |
-|---|---|
-| `geometry_20261114_constrained_collocation.py` | `70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8` |
-| `geometry_20261114_full_metric_inequality_correction.py` | `d5e9432e979859ed7d5277452ac058eb93e99da1cae7f96f700f15d7359d919c` |
-| `geometry_20261114_full_metric_projection_warm.py` | `8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0` |
+源|SHA-256
+-|-
+`geometry_20261114_constrained_collocation.py`|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`
+`geometry_20261114_full_metric_inequality_correction.py`|`d5e9432e979859ed7d5277452ac058eb93e99da1cae7f96f700f15d7359d919c`
+`geometry_20261114_full_metric_projection_warm.py`|`8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0`
 
 当前 $m=699$，物理块维数 $n=338$，独立物理节点数 $N=m-1=698$。全局变量 $u$ 含 $109$ 个自由 core 系数和 $3$ 个 scalar 控制，共 $d=112$。总未知量 $Nn+d=236036$。以下公式也适用于同类接口中其他满足相同块结构的维数。
 
@@ -169,13 +169,13 @@ $$
 
 用 full binary64 块保存，而不做三角打包，当前因子需要：
 
-| 内容 | bytes |
-|---|---:|
-| $N$ 个 $338\times338$ 对角块 | 637,938,496 |
-| $N-1$ 个相邻上块 | 637,024,544 |
-| $N$ 个 $338\times112$ global 块 | 211,387,904 |
-| 最后 $112\times112$ 块 | 100,352 |
-| 合计 | 1,486,451,296 |
+内容|bytes
+-|-:
+$N$ 个 $338\times338$ 对角块|637,938,496
+$N-1$ 个相邻上块|637,024,544
+$N$ 个 $338\times112$ global 块|211,387,904
+最后 $112\times112$ 块|100,352
+合计|1,486,451,296
 
 现有 $L/R/P$ 和边界系数约需 1,281,942,368 B。两者合计约 2.77 GB；还要加现有程序状态、全角 B、BLAS workspace 和数组临时量。最大常规 front 为 $1014\times788$，约 6.4 MB。无需建立约 891 GB 的全稠密矩形矩阵，也无需建立全 $H$。
 

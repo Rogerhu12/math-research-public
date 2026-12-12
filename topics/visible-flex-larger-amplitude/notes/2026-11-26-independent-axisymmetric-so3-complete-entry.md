@@ -105,17 +105,17 @@ $\Theta_c(\phi_c)=\Theta_{c_0}(\phi)$，实际完整 current core 进入 Gamma�
 
 独立准备显式读取已刊 scripts/resume_20261120/a04_historical_location_seeds.json，不能因为它位于 scripts 而误去 computations 找空路径。文件包含11个有序 seed payload，均保留：
 
-| payload | 原位置 / 参数结构 |
-|---|---|
-| legacy_memory |32 curvature、4 radius 的 legacy indexed列表与容量/计数|
-| restore_grid |32/4 indexed列表与2048/1845/7377绑定|
-| restore_local |12/2 literal点与容量|
-| witness_positive、witness_lowphi |各一个实际字面终点|
-| full13_curvature、full13_radius |57/13字面 witness dictionaries|
-| r17_grid |32/4 indexed列表|
-| r17_local |12/2字面点以及5个 protected点|
-| r17_fixed |45/7字面点及65/9原优化角grid位置|
-| continue_union |1107/180字面点及18个 protected点|
+payload|原位置 / 参数结构
+-|-
+legacy_memory|32 curvature、4 radius 的 legacy indexed列表与容量/计数
+restore_grid|32/4 indexed列表与2048/1845/7377绑定
+restore_local|12/2 literal点与容量
+witness_positive、witness_lowphi|各一个实际字面终点
+full13_curvature、full13_radius|57/13字面 witness dictionaries
+r17_grid|32/4 indexed列表
+r17_local|12/2字面点以及5个 protected点
+r17_fixed|45/7字面点及65/9原优化角grid位置
+continue_union|1107/180字面点及18个 protected点
 
 准备先比较原准确 symbolic node definitions 的 canonical SHA 与原完整 scalar definition 的 canonical SHA，核 J=923、M=160、N=2048、legacy=1845、observed=7377。旧 grid index 才由同观察地址转换成 (cell,u,phi)。r17_fixed 的 diagnostic N=8192 不拿来重解释其明确标注 N=2048 的优化 grid；已经写成 literal phi 的诊断位置保持原浮点字面。
 
@@ -151,14 +151,14 @@ read_axisymmetric_so3_report.py 只读完整来源与报告，不重算F/J。它
 
 ## 完整刊载身份
 
-| 完整源 | SHA256 |
-|---|---|
-| [so3_axisymmetric_reference.py](../scripts/resume_20261126/so3_axisymmetric_reference.py) | `e3fb126b1d72808188f08371cdd522c5bf3d9183e8e31399432dbfc14157de4b` |
-| [so3_axisymmetric_meridian_operator.py](../scripts/resume_20261126/so3_axisymmetric_meridian_operator.py) | `7624643d9ee05c1c7f0439050d71e1b8401a60a1b7e75fe63915c03ce24aafbb` |
-| [so3_axisymmetric_meridian_geometry.py](../scripts/resume_20261126/so3_axisymmetric_meridian_geometry.py) | `c0aa15ef62a0ad74e34e88ea97a6aad7f69833bf7b11a6b3dd55b13dc4feecaa` |
-| [fullclosed_axisymmetric_so3_qp.py](../scripts/resume_20261126/fullclosed_axisymmetric_so3_qp.py) | `e95725a541c9e920b28b0532e297c8cca85578474ce7f23e33d90906f263cf34` |
-| [launch_axisymmetric_so3_actions.py](../scripts/resume_20261126/launch_axisymmetric_so3_actions.py) | `8d0e88573bf13fb5d35a8bc05b29903b0f80e3712c8293394bbd3c211eadb575` |
-| [read_axisymmetric_so3_report.py](../scripts/resume_20261126/read_axisymmetric_so3_report.py) | `0c44ed4962fa6812f91c888d869d50ab089a70438fc933d0fc5589a53a23700c` |
+完整源|SHA256
+-|-
+[so3_axisymmetric_reference.py](../scripts/resume_20261126/so3_axisymmetric_reference.py)|`e3fb126b1d72808188f08371cdd522c5bf3d9183e8e31399432dbfc14157de4b`
+[so3_axisymmetric_meridian_operator.py](../scripts/resume_20261126/so3_axisymmetric_meridian_operator.py)|`7624643d9ee05c1c7f0439050d71e1b8401a60a1b7e75fe63915c03ce24aafbb`
+[so3_axisymmetric_meridian_geometry.py](../scripts/resume_20261126/so3_axisymmetric_meridian_geometry.py)|`c0aa15ef62a0ad74e34e88ea97a6aad7f69833bf7b11a6b3dd55b13dc4feecaa`
+[fullclosed_axisymmetric_so3_qp.py](../scripts/resume_20261126/fullclosed_axisymmetric_so3_qp.py)|`e95725a541c9e920b28b0532e297c8cca85578474ce7f23e33d90906f263cf34`
+[launch_axisymmetric_so3_actions.py](../scripts/resume_20261126/launch_axisymmetric_so3_actions.py)|`8d0e88573bf13fb5d35a8bc05b29903b0f80e3712c8293394bbd3c211eadb575`
+[read_axisymmetric_so3_report.py](../scripts/resume_20261126/read_axisymmetric_so3_report.py)|`0c44ed4962fa6812f91c888d869d50ab089a70438fc933d0fc5589a53a23700c`
 
 全部源保原始字节。完整三步参数另见 `computations/resume-20261126-axisymmetric-so3-first-steps.json`；控制器只接标量dot-path，因此四项标量误差、历史计数、算子计数及幅度分量逐项取值，不把数组/字典送入紧凑scalar summary。原科学argv/输入/预算不变。
 

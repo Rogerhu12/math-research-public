@@ -8,10 +8,10 @@
 
 完整证明在 [R416](../results/R416-current-C-cut-atlas-compatibility-and-accurate-geometric-patch.md)。当前源码和证明只经过源阅读、纸面推导与文本身份核对；没有本地 import、AST、编译或科学运行，也没有实际 field、实际 cut 包围结果或新的成功证书。没有新增工作流、科学请求或 fixture 前门。
 
-|件|bytes|SHA256|
-|---|---:|---|
-|[geometry_20261115_current_C_accurate_cut_patch.py](../computations/geometry_20261115_current_C_accurate_cut_patch.py)|26041|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
-|[R416 完整证明](../results/R416-current-C-cut-atlas-compatibility-and-accurate-geometric-patch.md)|17093|`3aac8f522649a1375adf937d6be411038aab216e0e2e4bbb71a2cea4816ce7f7`|
+件|bytes|SHA256
+-|-:|-
+[geometry_20261115_current_C_accurate_cut_patch.py](../computations/geometry_20261115_current_C_accurate_cut_patch.py)|26041|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`
+[R416 完整证明](../results/R416-current-C-cut-atlas-compatibility-and-accurate-geometric-patch.md)|17093|`3aac8f522649a1375adf937d6be411038aab216e0e2e4bbb71a2cea4816ce7f7`
 
 独立顶层 schema：
 
@@ -52,12 +52,12 @@ $$
 
 源码逐文件核以下直接源：
 
-|basename|SHA256|实际使用|
-|---|---|---|
-|`geometry_20261115_current_C_ten450_shared_field.py`|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`|原 `exact_field`／`load_shared_bundle`，完整新径向、B、同场七元组绑定|
-|`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`|原 `AccurateTenTarget` 的全十DAG、全piece／support及公共u绑定|
-|`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`|原 `Tree`、`Expression`、闭有理 `Box`，不调用新的factory搜索|
-|`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|原完整338／112材料映射、全部径向模态、六jet与piece分割|
+basename|SHA256|实际使用
+-|-|-
+`geometry_20261115_current_C_ten450_shared_field.py`|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`|原 `exact_field`／`load_shared_bundle`，完整新径向、B、同场七元组绑定
+`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`|原 `AccurateTenTarget` 的全十DAG、全piece／support及公共u绑定
+`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`|原 `Tree`、`Expression`、闭有理 `Box`，不调用新的factory搜索
+`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|原完整338／112材料映射、全部径向模态、六jet与piece分割
 
 R416 proof的完整 SHA 也由 source 固定。原 Shared loader继续按自身 source闭包核 R400 checkpoint／SavedPrefix、原物理kernel、R249、共享背景、完整Node径向源等；没有删原source pin或新增另一套数学接受规则。
 
@@ -83,15 +83,15 @@ R416继而通过原 `AccurateTenTarget` 绑定当前父的实际十个dyadic参�
 
 `AccurateCutModel` 复制原完整有序DAG，原节点逐对象不变，只追加七个root：
 
-|root|准确表达|
-|---|---|
-|`k`|原准确长度／实际数值长度|
-|`radial_first`|$kv_*$|
-|`radial_second`|$k^2b_*$|
-|`radial_third`|$k^3c_*$|
-|`target_first_multiplier`|$-\sqrt{E_0}/k$|
-|`target_second_multiplier`|$E_0/k^2$|
-|`target_first_in_second_multiplier`|$E_1/(2k\sqrt{E_0})$|
+root|准确表达
+-|-
+`k`|原准确长度／实际数值长度
+`radial_first`|$kv_*$
+`radial_second`|$k^2b_*$
+`radial_third`|$k^3c_*$
+`target_first_multiplier`|$-\sqrt{E_0}/k$
+`target_second_multiplier`|$E_0/k^2$
+`target_first_in_second_multiplier`|$E_1/(2k\sqrt{E_0})$
 
 三个语义叶不复制或增加，原选择根scope不改。准确对象由上述共享实函数定义；`actual_enclosures` 只是一次向外包围，不是新的实际系数或可任意精化real-name。
 
@@ -152,15 +152,15 @@ jets = handle.evaluate(
 
 参数字段：
 
-|字段|要求|
-|---|---|
-|`computations`|本job真实完整源目录|
-|`directory`|完整R409实际输出目录|
-|`result_sha256`|上述目录原result实际SHA|
-|`checkpoint_directory`|可省，原R409结果自带；如提供仍需原loader匹配|
-|`proof_directory`|可省，默认computations相邻results；需完整R416原文|
-|`sqrt_bits`|调用方明确的正整数工作精度，不是准确系数|
-|`interval_bits`|调用方明确的Arb工作精度，至少2bit；不作为数学目标|
+字段|要求
+-|-
+`computations`|本job真实完整源目录
+`directory`|完整R409实际输出目录
+`result_sha256`|上述目录原result实际SHA
+`checkpoint_directory`|可省，原R409结果自带；如提供仍需原loader匹配
+`proof_directory`|可省，默认computations相邻results；需完整R416原文
+`sqrt_bits`|调用方明确的正整数工作精度，不是准确系数
+`interval_bits`|调用方明确的Arb工作精度，至少2bit；不作为数学目标
 
 没有预选参数、阈值、根成员或执行run。完整目标比较可继续用原R251四Loewner式，但必须同时使用此新准确场及原完整target，在正确坐标中支付所有闭片。原a601/旧nine schema不能重标成当前结果。
 
@@ -184,14 +184,14 @@ python computations/geometry_20261115_current_C_accurate_cut_patch.py \
 
 新临时目录包含：
 
-|文件|原范围|
-|---|---|
-|`accurate-cut-expression.json`|原全部DAG+新增节点/七root、全原C及目标绑定、当前完整包围和闭窗|
-|`complete-original-target-binding.json`|原准确十族与完整目标上下文|
-|`binding.json`|四直接源、完整祖先绑定identity、原父和新表达身份|
-|`new-exact-field-identity.json`|新场身份，旧数值图明确只作为来源，未访native节点按原解释器实报|
-|`result.json`|本定义阶段完整/未完整、成员identity、所有未付范围|
-|`necessary-summary.json`|单份不超过90000B必要回传，不内联完整DAG或原raw|
+文件|原范围
+-|-
+`accurate-cut-expression.json`|原全部DAG+新增节点/七root、全原C及目标绑定、当前完整包围和闭窗
+`complete-original-target-binding.json`|原准确十族与完整目标上下文
+`binding.json`|四直接源、完整祖先绑定identity、原父和新表达身份
+`new-exact-field-identity.json`|新场身份，旧数值图明确只作为来源，未访native节点按原解释器实报
+`result.json`|本定义阶段完整/未完整、成员identity、所有未付范围
+`necessary-summary.json`|单份不超过90000B必要回传，不内联完整DAG或原raw
 
 `completed=true` 仅表示表达与API成功构造；`explicit_closed_cell_evaluations_performed=0`，全帽覆盖和新field几何接受均false。没有将定义成功称为BVP/native/metric成功。
 

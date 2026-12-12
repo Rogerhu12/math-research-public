@@ -2,11 +2,11 @@
 
 R2179's three-contact dual witness at $t=5/256$ assigns every member of the original R2167 convex position family a price strictly above $1.4720634\cdot10^{-9}$. Independent position splines on the same material sphere and initial metric have smaller prices. In particular the coarse spatial R2225 word with a 16th-order temporal interpolant has certified price below $1.344852\cdot10^{-9}$. The fine spatial word with cubic Hermite temporal interpolation is below $1.358826\cdot10^{-9}$. Thus these independent physical fields remove this specific separating inequality as a barrier at the original lower bound. Their more modest price at these three labels alone does not give an upper bound for their full-surface relative metric discrepancy.
 
-| Spatial spline | Linear time | Cubic Hermite time | Order-16 temporal cardinal | Frozen selected section |
-|---|---:|---:|---:|---:|
-| Coarse | 1.409118 | 1.410487 | 1.344852 | 1.411862 |
-| Middle | 1.417438 | 1.431021 | 2.454068 | 1.427102 |
-| Fine | 1.363285 | 1.358826 | 3.338525 | 1.416943 |
+Spatial spline|Linear time|Cubic Hermite time|Order-16 temporal cardinal|Frozen selected section
+-|-:|-:|-:|-:
+Coarse|1.409118|1.410487|1.344852|1.411862
+Middle|1.417438|1.431021|2.454068|1.427102
+Fine|1.363285|1.358826|3.338525|1.416943
 
 The entries are **upper roundings in parts per billion** for precisely the same three-contact functional. The first three columns are values of complete continuous position fields, each vanishing at time zero. The last column treats the twenty binary coefficients selected by the numerical R2233 guard at the indicated time as a single exact dyadic section. This avoids inferring the exact optimizer of a floating selection from its output. The public reports also give all four interval prices on R2179's two other registered contact systems, at $t=.015225383132953851\ldots$ and $t=1$.
 
@@ -18,8 +18,8 @@ For each corrected state, evaluate the clamped quintic B-splines, their first tw
 
 **Reproduction.** Restore [the two price programs](../notes/r2261-198.json), R2233's numerical selection program and the source and spline inputs in the pinned workflow. The witness JSON from run 48881650974 is checked against SHA-256 1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6. Run price.py per level. Run 48884331102 yielded these three interval reports, with all selected binary weights and source digests retained.
 
-| Level | Artifact | Report SHA-256 |
-|---:|---:|---|
-| 0 | 16572169691 | fecf001e1b93f88073aa71e6b06c0da142a0cb84e74bf27b22cddcce1e0b5c48 |
-| 1 | 16574626084 | 4f535719b563e5d9827b018193d6f27921f2ae7ac082bc3a40531938451b3166 |
-| 2 | 16574820884 | 25f3b6278af47404b7a5d55d4f51268d454c167af75be9b2e1ed8c48f6645c3c |
+Level|Artifact|Report SHA-256
+-:|-:|-
+0|16572169691|fecf001e1b93f88073aa71e6b06c0da142a0cb84e74bf27b22cddcce1e0b5c48
+1|16574626084|4f535719b563e5d9827b018193d6f27921f2ae7ac082bc3a40531938451b3166
+2|16574820884|25f3b6278af47404b7a5d55d4f51268d454c167af75be9b2e1ed8c48f6645c3c

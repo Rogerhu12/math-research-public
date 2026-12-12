@@ -26,11 +26,11 @@ $$[1, 1.9999999999847768].$$
 
 没有零行或零列。对全部 29,030,736 个实际形成项，producer 记录：
 
-| 形成读数 | 实际结果 |
-|---|---:|
-| 非有限项 | 0 |
-| 非零形成值舍入成零 | 0 |
-| 逆幂二缩放不能恢复原 bits | 0 |
+形成读数|实际结果
+-|-:
+非有限项|0
+非零形成值舍入成零|0
+逆幂二缩放不能恢复原 bits|0
 
 初始 RHS 没有舍入损失或下溢。初解恢复与后续 correction 恢复各含全部 129,248 项，也都为零非有限、零下溢、零不可逆幂二缩放。
 
@@ -40,10 +40,10 @@ $$[1, 1.9999999999847768].$$
 
 初始 factor/solve 与一次 refinement solve 的 `info` 均为 0。每个候选随后都对**全部 129,248 个原 cut/stage/far 方程**做 exact dyadic 读回，以全部实际原 σ 作整数交叉乘比较。
 
-| 完整候选 | 精确全局原 σ 范数 | 实际最坏原行 | 处理 |
-|---|---:|---|---|
-| iteration 0，初始均衡 LU 解 | `3.727905535268398551668020511575651933427977800419910423331267609e31` | stage43，row220，Pi109，频率218 | 首个候选保留 |
-| iteration 1，一次 exact-residual 修正后 | `4.510783064131982963978587010765632390750087409075695460308293626e31` | stage43，row221，Pi110，频率220 | 未改善，停止，保留 iteration0 |
+完整候选|精确全局原 σ 范数|实际最坏原行|处理
+-|-:|-|-
+iteration 0，初始均衡 LU 解|`3.727905535268398551668020511575651933427977800419910423331267609e31`|stage43，row220，Pi109，频率218|首个候选保留
+iteration 1，一次 exact-residual 修正后|`4.510783064131982963978587010765632390750087409075695460308293626e31`|stage43，row221，Pi110，频率220|未改善，停止，保留 iteration0
 
 两行位置都是 rawCell0/rawSegment3。这里范数数值是精确分数的十进制显示，最大值比较没有使用显示舍入。两次全行扫描分别耗时 13.285927205 和 13.147221532 秒。所用保存基态 r 的精确原 σ 范数为
 
@@ -71,14 +71,14 @@ Producer 的 `best_iteration=0`，停止原因为：
 
 该 best 只是本次候选中所保留者，不是通过原 native 门的校正。全部 129,248 个方向项 finite，负零数 0。
 
-| 保留件 | SHA256 |
-|---|---|
-| 完整 best 原坐标 δ | `167d9c503d2d85fbd21c5865fe99d0e24d9fe532da0dfa513e22559eec03e215` |
-| iteration1 完整原坐标 δ | `3647f7d189de5298fa8af1a9609592b0a537161dd827cc08cb637b2a40609c60` |
-| `direction-checkpoint.json.gz`，1,314,946 B | `1578a417431faa9e3670ac4539966e944577af0264a09d366948039ef961b05f` |
-| iteration1 checkpoint，1,313,711 B | `97269b181aa1f0f7d6e5572121449f27318a75f790672b76f4c4b843ec3e20a7` |
-| `output-array-manifest.json`，17,001 B | `a34a2a8fbefa6c7bdd4f1a132618ca79c91ad02c34eff3b9fe5e8831e634407c` |
-| 最终浮点最坏行的完整 exact witness | `ba1efbc3df2caef5b94c3c13b6338d55807d649f8680145117a73865a2353716` |
+保留件|SHA256
+-|-
+完整 best 原坐标 δ|`167d9c503d2d85fbd21c5865fe99d0e24d9fe532da0dfa513e22559eec03e215`
+iteration1 完整原坐标 δ|`3647f7d189de5298fa8af1a9609592b0a537161dd827cc08cb637b2a40609c60`
+`direction-checkpoint.json.gz`，1,314,946 B|`1578a417431faa9e3670ac4539966e944577af0264a09d366948039ef961b05f`
+iteration1 checkpoint，1,313,711 B|`97269b181aa1f0f7d6e5572121449f27318a75f790672b76f4c4b843ec3e20a7`
+`output-array-manifest.json`，17,001 B|`a34a2a8fbefa6c7bdd4f1a132618ca79c91ad02c34eff3b9fe5e8831e634407c`
+最终浮点最坏行的完整 exact witness|`ba1efbc3df2caef5b94c3c13b6338d55807d649f8680145117a73865a2353716`
 
 最终 checkpoint 与 iteration0 checkpoint 逐文件身份相同。两候选、全部 exact-row ledger、原 RHS、恢复增量、行列指数、pivots 和原 σ 下的普通全行读回均保留。大阵仍只在 artifact。
 

@@ -18,28 +18,28 @@ R534原229入口已经单独发布并开始自己的实际运行；其科学结�
 
 实际R534基础发布提交是924ea9315f76eeeda789d0bcff82e9f5d213edbd；实际R535发布提交是7ba35e365e3314af5f96bcdf3cc34172141103d0。request229实际source为4a0f185ba990b8c2ae2ff39ddd7dcc2d582b8a06；这里只使用该冻结入口的来源合同，不消费该run的科学文件。
 
-|完整基础文件|bytes|SHA256|
-|---|---:|---|
-|computations/public-live128-projected-model-original-full112-FD-fullDN-request.json|79743|934dee4bfe60ebae9432f3ceccf439af7d535f50a17307833ba6ca9d545d5c14|
-|computations/root_20261116_live128_projected_model_source_views.py|18862|990c14b8a11ee2443d880fdbf9aa819640ebe9dd2bd2a64217fb92bd1eed5eee|
-|notes/r534-live128-projected-model-complete-source-plan.json|83541|def126fd8ae7159fd1a4709aea0e33fe1a50222556329dbb68cea8188cd7a9a7|
-|notes/r534-live128-projected-model-core-source-plan.json|72022|826aabbd34c2282bdaa4b8298a79bb92b90dc8758134b309f665d863301a4648|
-|notes/R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b|
+完整基础文件|bytes|SHA256
+-|-:|-
+computations/public-live128-projected-model-original-full112-FD-fullDN-request.json|79743|934dee4bfe60ebae9432f3ceccf439af7d535f50a17307833ba6ca9d545d5c14
+computations/root_20261116_live128_projected_model_source_views.py|18862|990c14b8a11ee2443d880fdbf9aa819640ebe9dd2bd2a64217fb92bd1eed5eee
+notes/r534-live128-projected-model-complete-source-plan.json|83541|def126fd8ae7159fd1a4709aea0e33fe1a50222556329dbb68cea8188cd7a9a7
+notes/r534-live128-projected-model-core-source-plan.json|72022|826aabbd34c2282bdaa4b8298a79bb92b90dc8758134b309f665d863301a4648
+notes/R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b
 
 R536最终owner21969 B /934e92b1d381e5c268346556327fb76147c20e73bb9b4b9ddb6ca91aad7ab3fb和reader52189 B /e90e3abd2e40ebd469bcd8d4dd7f221848c9926c91b86c8e2ee29235b1be864a是本项新增安装函数与八类具名表的确切文本来源。完整R536计划62193 B /772e3da8b00d692672802b0e61f0e038b08b0014b03ad7e136f9cb312412ba69记录在新计划的textual_implementation_provenance中。该来源说明不声称R536科学已执行，也不要求先在本job运行一个226 owner。所有实际变更已写入R547自身完整literal计划并以新输出全SHA绑定。
 
 完整运行源集合是：
 
-|类别|数量|
-|---|---:|
-|request229原公开源|345|
-|request229原现场生成源|27|
-|原R535 header与adapter|2|
-|原R535两个真实生成include|2|
-|R547新源准备器|1|
-|R547新调用者|10|
-|合计|387|
-|其中公开源 / 现场生成源|348 / 39|
+类别|数量
+-|-:
+request229原公开源|345
+request229原现场生成源|27
+原R535 header与adapter|2
+原R535两个真实生成include|2
+R547新源准备器|1
+R547新调用者|10
+合计|387
+其中公开源 / 现场生成源|348 / 39
 
 原372个basename及其SHA全部保留。两份旧模型数学库、R515物理缓存、原R522组件祖先以及全部原输入生产源码继续存在。notes中的source plan和冻结request也各自绑定，但不伪列为Python/C++运行源。因此387是这个明确source表的实际集合，不是对任意未来动态import的无条件保证。
 
@@ -122,17 +122,17 @@ R534两个投影/同DN库逐字保持。binary64模型是这次实际128点一�
 
 本项不修改原fullDN、原全112响应、完整338×112 J、原FD层级/Richardson、RMS/域/BC/merit、final fresh J和独立audit条件。线性模型可以改变Newton预测；实际候选仍由原非线性消费者重新评价与重新anchor。原128值/残差/replay/fresh audit继续权威，不由“缓存安装成功”或“模型文件齐全”替代。
 
-|实际资源项|保持值|
-|---|---:|
-|原科学总钟|19200 s|
-|原必要读回/清理预留|120 s|
-|owner cap|6000 s|
-|fresh replay reserve|1200 s|
-|完整stage模型窗口cap|8000 s|
-|boundary cap|600 s|
-|endpoint cap|600 s|
-|独立audit cap|1800 s|
-|原owner threads|4|
+实际资源项|保持值
+-|-:
+原科学总钟|19200 s
+原必要读回/清理预留|120 s
+owner cap|6000 s
+fresh replay reserve|1200 s
+完整stage模型窗口cap|8000 s
+boundary cap|600 s
+endpoint cap|600 s
+独立audit cap|1800 s
+原owner threads|4
 
 每项仍裁到同一实际绝对deadline，原audit预留与345/330等既有分配逻辑原字保持。缓存安装不重置owner deadline，编译仍在原调用生命周期内。source准备不是新科学allowance；未来entry须按原R542将其单列而非偷给第二个19200。
 
@@ -142,16 +142,16 @@ R534独立owned stage guard保实际PID/PGID/SID/start_ticks、original1516进�
 
 R536最终reader的具名结构已真正合入新R547 reader。原R534全部必要选择留存，新增以下八类目录：
 
-|目录|真实读取范围|
-|---|---|
-|root_statistics|原evaluation/current/final实际完整RootStats对象|
-|root_finite_word_cache|其实际root_finite_word_cache完整对象，含18计数及所有已返键|
-|owner_compilation|原完整owner compilation实际对象|
-|root_cache_compile_binding|compilation中的真实cache source binding|
-|root_finite_word_cache_source_preparation|当前owner procedure实际源准备文件回执|
-|root_finite_word_cache_source_binding|实际source-binding文件与完整对象|
-|root_finite_word_cache_compiler_installation|原adapter安装真实回执|
-|physical_source_input_binding|原R534同次五物理源只读副本完整记录|
+目录|真实读取范围
+-|-
+root_statistics|原evaluation/current/final实际完整RootStats对象
+root_finite_word_cache|其实际root_finite_word_cache完整对象，含18计数及所有已返键
+owner_compilation|原完整owner compilation实际对象
+root_cache_compile_binding|compilation中的真实cache source binding
+root_finite_word_cache_source_preparation|当前owner procedure实际源准备文件回执
+root_finite_word_cache_source_binding|实际source-binding文件与完整对象
+root_finite_word_cache_compiler_installation|原adapter安装真实回执
+physical_source_input_binding|原R534同次五物理源只读副本完整记录
 
 原选中的owner事件继续原位置；其他原owner事件只有实际返回root_statistics时才作为带original_record_index的additional_root_evaluation_records加入。fresh replay.records的实际列表按原顺序遍历；如果该成员原本不是list，就保原成员值而不是假造空列表。原owner summary未齐时，仍只从原persistent128_raw_owner_record事件恢复真实journal行，保原文件/行地址及解析错误。
 
@@ -259,42 +259,42 @@ END_REQUEST231_CACHED_PROJECTED_MODEL_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY
 
 ## 547.12 正式源与完整输出身份
 
-|正式文件|bytes|SHA256|
-|---|---:|---|
-|computations/root_20261116_live128_cached_projected_source_views.py|23546|57a28670e2fe167c816f470052923ce130197eb4e182dbf3e959547e07846de3|
-|notes/r547-live128-root-cached-projected-model-complete-source-plan.json|54357|d16616edbadfa2d5bf0c3d4f55b2f3a9b6724dc7a1ae09251898fb945ead1aab|
+正式文件|bytes|SHA256
+-|-:|-
+computations/root_20261116_live128_cached_projected_source_views.py|23546|57a28670e2fe167c816f470052923ce130197eb4e182dbf3e959547e07846de3
+notes/r547-live128-root-cached-projected-model-complete-source-plan.json|54357|d16616edbadfa2d5bf0c3d4f55b2f3a9b6724dc7a1ae09251898fb945ead1aab
 
 本文自身完整身份由外部publication manifest登记，不作自引用。十个完整新输出仅在真实HERE临时生成，不重复写Git：
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-|owner|geometry_20261116_live128_cached_projected_same_call_owner.py|25621|3917eee80cda28d5f56113a42cef0450324c06394274cf0e0745f666f73cb4ee|
-|system|exact_20261116_live128_cached_projected_current576_system.py|29009|9ebf910f19856f05eacd48b3278ad2d6b0bbbc2f0055d17a130ff31af7a823db|
-|qr|exact_20261116_live128_cached_projected_current576_chain_qr.py|21847|4156bf688d4fcec917a62d52b56a5f47340c9c39b1cfa95b6da80a6e98597af2|
-|pipeline|geometry_20261116_live128_cached_projected_call_pipeline.py|43209|280c6d7a83a82bd8dae55ddccf98d278069354295dc6536233d69112e1728dde|
-|call|geometry_20261116_live128_cached_projected_current_call.mjs|45399|8c3a3f36c8e837fa4abf8a90b4c61993334a6f15b2677d91ca12fa8d1f055718|
-|worker|geometry_20261116_live128_cached_projected_worker.mjs|8305|374e6e667c7f29c6a42f4c3e9ee2e9c8275c5b51f3e547bd0cd67e214825eeb0|
-|client|geometry_20261116_live128_cached_projected_tail_client.py|34939|89874678004442e1a1eab19ac14e11adfe604afae5aab30ca3f88ac1bb361b6d|
-|fulldn|geometry_20261116_live128_cached_projected_original_full_dn.py|40373|a35cf28a196f748ef2429dcd319b7867019b684eec36981599f639b59b40f338|
-|runner|geometry_20261116_live128_cached_projected_owned_run.py|39356|8feb1402a654fc4538bc61df14005d121151ed5165a895a88b076f460ad8836e|
-|reader|root_20261116_live128_cached_projected_necessary.py|59700|bc26bbbe138ba75e0af66ba8793825ae31eeea7fb0d908196f0465594c3f3c98|
+角色|basename|bytes|SHA256
+-|-|-:|-
+owner|geometry_20261116_live128_cached_projected_same_call_owner.py|25621|3917eee80cda28d5f56113a42cef0450324c06394274cf0e0745f666f73cb4ee
+system|exact_20261116_live128_cached_projected_current576_system.py|29009|9ebf910f19856f05eacd48b3278ad2d6b0bbbc2f0055d17a130ff31af7a823db
+qr|exact_20261116_live128_cached_projected_current576_chain_qr.py|21847|4156bf688d4fcec917a62d52b56a5f47340c9c39b1cfa95b6da80a6e98597af2
+pipeline|geometry_20261116_live128_cached_projected_call_pipeline.py|43209|280c6d7a83a82bd8dae55ddccf98d278069354295dc6536233d69112e1728dde
+call|geometry_20261116_live128_cached_projected_current_call.mjs|45399|8c3a3f36c8e837fa4abf8a90b4c61993334a6f15b2677d91ca12fa8d1f055718
+worker|geometry_20261116_live128_cached_projected_worker.mjs|8305|374e6e667c7f29c6a42f4c3e9ee2e9c8275c5b51f3e547bd0cd67e214825eeb0
+client|geometry_20261116_live128_cached_projected_tail_client.py|34939|89874678004442e1a1eab19ac14e11adfe604afae5aab30ca3f88ac1bb361b6d
+fulldn|geometry_20261116_live128_cached_projected_original_full_dn.py|40373|a35cf28a196f748ef2429dcd319b7867019b684eec36981599f639b59b40f338
+runner|geometry_20261116_live128_cached_projected_owned_run.py|39356|8feb1402a654fc4538bc61df14005d121151ed5165a895a88b076f460ad8836e
+reader|root_20261116_live128_cached_projected_necessary.py|59700|bc26bbbe138ba75e0af66ba8793825ae31eeea7fb0d908196f0465594c3f3c98
 
 三件原数学consumer继续逐字使用：
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-|boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9|
-|components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e|
-|assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a|
+角色|basename|bytes|SHA256
+-|-|-:|-
+boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9
+components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e
+assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a
 
 R535实际依赖四件如下，前两公开、后两原adapter真实生成：
 
-|basename|bytes|SHA256|
-|---|---:|---|
-|root_20261116_native_root_finite_words.hpp|7102|6706eae670bf5746eb42d194bd456d290c290d451ddc52d80359d0263f90e7cc|
-|root_20261116_native_root_finite_words.py|10892|1c99623e2cd63d0a4700011c96e5054645cf7dd8ee5cf3357f0c77d1727026db|
-|root_20261116_native_root_finite_words_primal128.cpp|25230|3e1cb0a416418fe56fbee889df5debdfc9ed097b797a1b8e086b563ce4fd9241|
-|root_20261116_native_root_finite_words_trace128.cpp|34950|2e122e0ca6ad21e1c11ab711cc5af40a6955d3ff054f6cd445dbd885fbb98b12|
+basename|bytes|SHA256
+-|-:|-
+root_20261116_native_root_finite_words.hpp|7102|6706eae670bf5746eb42d194bd456d290c290d451ddc52d80359d0263f90e7cc
+root_20261116_native_root_finite_words.py|10892|1c99623e2cd63d0a4700011c96e5054645cf7dd8ee5cf3357f0c77d1727026db
+root_20261116_native_root_finite_words_primal128.cpp|25230|3e1cb0a416418fe56fbee889df5debdfc9ed097b797a1b8e086b563ce4fd9241
+root_20261116_native_root_finite_words_trace128.cpp|34950|2e122e0ca6ad21e1c11ab711cc5af40a6955d3ff054f6cd445dbd885fbb98b12
 
 新计划包含十份完整literal差异、每个原baseline完整identity、每个新output完整identity和真实来源映射。完整差异另作临时审读交接，不作为新的科学fixture或Git大raw。R532两库fab37909/2279a605、原boundary数值body、原R515 endpoint/audit及全部原372身份没有被新source名称覆盖。
 

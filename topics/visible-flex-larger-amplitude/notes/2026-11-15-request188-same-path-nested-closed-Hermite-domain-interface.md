@@ -72,19 +72,19 @@ $$
 
 新完整result的域字段为 `query_domain_188`；schema为 `R398-complete37-same-path-nested-closed-domain-v1`。原 `query_step_results` 仍有最多37×17个真实记录。
 
-|字段|本次含义|
-|---|---|
-|query_angle_step_responsibilities_committed|已整角提交的直接分类与包含继承总数|
-|query_angle_step_direct_evaluations_committed|实际执行原完整系数分类的角×档数，不是底层区间操作次数|
-|query_angle_step_inclusion_inheritances_committed|使用同路径闭区间包含推论的角×档数|
-|query_angle_step_direct_strict_proofs|直接分类得到严格证明的数量|
-|query_angle_step_inherited_strict_proofs|继承得到严格证明的数量|
-|query_angle_step_strictly_proved|上述两类严格证明之和|
-|first_direct_strict_parent_trial_histogram|各k作为某已提交角首次直接严格父档的次数|
-|all_requested_query_angle_step_responsibilities_accounted_for|所有629档均有原差额依赖，且每档2048角责任已直接或继承处理|
-|all_requested_direct_step_range_evaluations_performed|所有责任确由直接分类支付且没有继承时才为true|
-|complete_accurate_query_domain_on_all_closed_steps|每个声明query/angle/闭段都实际获得严格域证明|
-|committed_method_counts_consistent|只核已提交计数相加关系，不重算任何科学区间|
+字段|本次含义
+-|-
+query_angle_step_responsibilities_committed|已整角提交的直接分类与包含继承总数
+query_angle_step_direct_evaluations_committed|实际执行原完整系数分类的角×档数，不是底层区间操作次数
+query_angle_step_inclusion_inheritances_committed|使用同路径闭区间包含推论的角×档数
+query_angle_step_direct_strict_proofs|直接分类得到严格证明的数量
+query_angle_step_inherited_strict_proofs|继承得到严格证明的数量
+query_angle_step_strictly_proved|上述两类严格证明之和
+first_direct_strict_parent_trial_histogram|各k作为某已提交角首次直接严格父档的次数
+all_requested_query_angle_step_responsibilities_accounted_for|所有629档均有原差额依赖，且每档2048角责任已直接或继承处理
+all_requested_direct_step_range_evaluations_performed|所有责任确由直接分类支付且没有继承时才为true
+complete_accurate_query_domain_on_all_closed_steps|每个声明query/angle/闭段都实际获得严格域证明
+committed_method_counts_consistent|只核已提交计数相加关系，不重算任何科学区间
 
 每个query/step另存 `direct_angle_evaluations_committed`、`inherited_angle_proofs_committed`、两类strict计数及对应完整角连续范围。原rigorously_refuted/unresolved/未完成范围保留。
 
@@ -107,12 +107,12 @@ $$
 
 ## 7. 文件清单与固定身份
 
-|相对路径|bytes|SHA256|
-|---|---:|---|
-|computations/exact_20261115_R398_thirty_seven_nested_query_domain.py|46107|51d12ef4f224f2b579bd4afbda0f9fd568b2c6eea61e13eec4a1bcbd89422365|
-|computations/geometry_20261115_R398_thirty_seven_nested_query_same_job.py|38320|e1f80243405667ba037d826e86004ae8a0fc61747a2b634cd8da0c10fe5a4627|
-|computations/public-thirty-seven-R398-nested-query-domain-request.json|40401|658621725d67ad7642bb8e2f43224e9b38914b2826d7a173ae959e1e8e3f7641|
-|.github/workflows/visible-larger-public-thirty-seven-R398-nested-query-domain.yml|10927|c99d4a5dcf380c6dc55af33f8d6f55c7045a532b7459b123b2b8579f8984c074|
+相对路径|bytes|SHA256
+-|-:|-
+computations/exact_20261115_R398_thirty_seven_nested_query_domain.py|46107|51d12ef4f224f2b579bd4afbda0f9fd568b2c6eea61e13eec4a1bcbd89422365
+computations/geometry_20261115_R398_thirty_seven_nested_query_same_job.py|38320|e1f80243405667ba037d826e86004ae8a0fc61747a2b634cd8da0c10fe5a4627
+computations/public-thirty-seven-R398-nested-query-domain-request.json|40401|658621725d67ad7642bb8e2f43224e9b38914b2826d7a173ae959e1e8e3f7641
+.github/workflows/visible-larger-public-thirty-seven-R398-nested-query-domain.yml|10927|c99d4a5dcf380c6dc55af33f8d6f55c7045a532b7459b123b2b8579f8984c074
 
 以上computations路径均相对本topic；workflow相对仓库根。完整源码以本文件和明确published baseline提供，没有只给diff冒可执行源。14条私有module替换全部保存在新consumer源码中，逐条检查唯一次数并记录old/new字节SHA。
 
@@ -120,16 +120,16 @@ $$
 
 原资源保持：
 
-|范围|预算|
-|---|---:|
-|全science，从恢复/transport前开始的单调时钟|10800秒|
-|新诊断上限|5400秒|
-|完整结果finalization margin|60秒|
-|读回/清理预留|300秒|
-|未压缩临时ledger总上限|8589934592 B|
-|workflow science step|190分钟|
-|job含setup/必要读回/cleanup|215分钟|
-|always必要读回|15分钟|
+范围|预算
+-|-:
+全science，从恢复/transport前开始的单调时钟|10800秒
+新诊断上限|5400秒
+完整结果finalization margin|60秒
+读回/清理预留|300秒
+未压缩临时ledger总上限|8589934592 B
+workflow science step|190分钟
+job含setup/必要读回/cleanup|215分钟
+always必要读回|15分钟
 
 同job runtime按全局剩余时间裁剪所有child启动和wait。诊断只得到 `min(5400, remaining−60)`；不足时明确未启动，不把剩余预算假定为5400。原子17档事务不因继承而取消预算检查。此优化没有测得加速或完成保证；仍可能被端点参考、全部629差额、原model/FD、ledger容量或域未决限制。
 

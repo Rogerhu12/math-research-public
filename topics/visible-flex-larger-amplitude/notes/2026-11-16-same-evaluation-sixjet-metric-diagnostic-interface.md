@@ -6,12 +6,12 @@
 
 ## 1. 完整发表件与生成件
 
-|种类|相对 computations 的文件|字节数|SHA256|
-|---|---|---:|---|
-|发表的纯局部 helper|geometry_20261116_same_evaluation_sixjet_defects.py|15385|f70474b3857b3decc0542ae50b5c32b107532cc739e529e818ec7264dfe1f2b4|
-|发表的字面 generator|root_20261116_same_evaluation_sixjet_source_view.py|9950|4ebd9c6a387bce5e4d0c377c17f0a6895f3b6bbc6acfff58b3dff72b4c80d18a|
-|发表的完整一 view 计划|R519-same-evaluation-sixjet-source-view-plan.json|18003|e600977365ec57e527886065fc00823b26c1b75aee92f206ab2e0532187a8d32|
-|Actions 生成，不另入 Git|geometry_20261116_same_evaluation_sixjet_metric_evidence.py|69439|8159e9f2e2d28fb31d27c719b54581d1db32b14935edefefec5b1730eda14781|
+种类|相对 computations 的文件|字节数|SHA256
+-|-|-:|-
+发表的纯局部 helper|geometry_20261116_same_evaluation_sixjet_defects.py|15385|f70474b3857b3decc0542ae50b5c32b107532cc739e529e818ec7264dfe1f2b4
+发表的字面 generator|root_20261116_same_evaluation_sixjet_source_view.py|9950|4ebd9c6a387bce5e4d0c377c17f0a6895f3b6bbc6acfff58b3dff72b4c80d18a
+发表的完整一 view 计划|R519-same-evaluation-sixjet-source-view-plan.json|18003|e600977365ec57e527886065fc00823b26c1b75aee92f206ab2e0532187a8d32
+Actions 生成，不另入 Git|geometry_20261116_same_evaluation_sixjet_metric_evidence.py|69439|8159e9f2e2d28fb31d27c719b54581d1db32b14935edefefec5b1730eda14781
 
 基线是 geometry_20261116_fixed_target_complete_metric_evidence.py，62091 字节/494fea70b97404af2be8ef0f3d685fadc2f59c6a30ea3af771de98a56b868b05，正式来源提交 1f8213c7bd64ed064f959eca10c0ab5d4c973a0c。所有 source 固定完整 bytes/SHA；不能用 label 接受另一实现。完整计划列 17 条按序 literal 替换及各自唯一计数，最终输出全文件身份也固定。
 
@@ -65,16 +65,16 @@ python "$VISIBLE_COMPUTATIONS/geometry_20261116_same_evaluation_sixjet_metric_ev
 
 这些变量须由实际同 job owner 填真实已存在的原件和新输出地址，不能从旧 hash 恢复或伪填 accepted/checkpoint。
 
-|身份|当前新字面值|
-|---|---|
-|主 schema|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1|
-|measure input|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1-measure-input-v1|
-|series result|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1-actual-series-v1|
-|compare input|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1-compare-input-v1|
-|helper result|R519-same-evaluation-sixjet-local-defect-v1|
-|same-call target context|R519-same-evaluation-target-context-v1|
-|小诊断摘要|R519-same-evaluation-sixjet-local-diagnostic-summary-v1|
-|必要 frame|BEGIN/END_R519_SAME_EVALUATION_SIXJET_METRIC_EVIDENCE|
+身份|当前新字面值
+-|-
+主 schema|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1
+measure input|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1-measure-input-v1
+series result|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1-actual-series-v1
+compare input|R519-same-evaluation-sixjet-complete-relative-metric-evidence-v1-compare-input-v1
+helper result|R519-same-evaluation-sixjet-local-defect-v1
+same-call target context|R519-same-evaluation-target-context-v1
+小诊断摘要|R519-same-evaluation-sixjet-local-diagnostic-summary-v1
+必要 frame|BEGIN/END_R519_SAME_EVALUATION_SIXJET_METRIC_EVIDENCE
 
 Measure 顶层是原完整 14 字段加一个 bool，共 15 字段：
 
@@ -119,11 +119,11 @@ Measure 顶层是原完整 14 字段加一个 bool，共 15 字段：
 
 生成文件使用原 R459 的完整 FAMILIES，不重新命名/修改原数学源：
 
-|实际 family|原 metric 源|完整 SHA|
-|---|---|---|
-|original112|geometry_20261115_current_C_ten_live_query_complete_metric.py|77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892|
-|resolution112|geometry_20261116_current_C_resolution_live_query_complete_metric.py|fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b|
-|completeM|geometry_20261116_current_C_M_live_query_complete_metric.py|fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47|
+实际 family|原 metric 源|完整 SHA
+-|-|-
+original112|geometry_20261115_current_C_ten_live_query_complete_metric.py|77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892
+resolution112|geometry_20261116_current_C_resolution_live_query_complete_metric.py|fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b
+completeM|geometry_20261116_current_C_M_live_query_complete_metric.py|fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47
 
 Material 仍是 geometry_20261116_current_C_actual202_M_common_material_phase.py，38151 字节/059d0df3ab5957b8ba5adf69e305ee4663ba06378242fe4c5f2116bab437af41，schema R457-current-C-actual202-capable-complete-M-common-material-phase-v1。它的真实 evaluate_active_cell 返回 value,u,q,uu,uq,qq；prefix 的 u 是公共坐标，radial 的 u slot 表示原 r 导数。当前新 helper 的通用 x slot 只按这次实际 API 映射，不将其误称所有族都是数值 s。
 
@@ -169,16 +169,16 @@ Helper 可分别返回 angular_ratio_available、radial_angular_defect_available
 
 Result 新字段 same_evaluation_sixjet_diagnostics 包含：
 
-|必要域|含义|
-|---|---|
-|counts / evaluation_kinds|实际开始/返回及可用分项；重复 live-C 求值也实际计数|
-|unpaid_reason_counts|原局部未付种类的出现次数，不替代完整未付地址|
-|largest_observed_local_upper_bounds|仅已观察局部量的最大上界及实际地址；不是全域最大值|
-|last_started / last_completed|实际最新观察及其 index/address|
-|first_unpaid / last_unpaid|首末真实未付对象，不冒完整中间列表已运输|
-|every_completed_observation_in_original_temporary_ledgers|原 cell/phase ledger 的 bytes/SHA/rows|
-|original_complete_coverage_and_pending|原完整 coverage/pending 原件身份|
-|明确 scope 布尔|没有积分、BC锚、solver稳定界、原分支或metric floor声明|
+必要域|含义
+-|-
+counts / evaluation_kinds|实际开始/返回及可用分项；重复 live-C 求值也实际计数
+unpaid_reason_counts|原局部未付种类的出现次数，不替代完整未付地址
+largest_observed_local_upper_bounds|仅已观察局部量的最大上界及实际地址；不是全域最大值
+last_started / last_completed|实际最新观察及其 index/address
+first_unpaid / last_unpaid|首末真实未付对象，不冒完整中间列表已运输
+every_completed_observation_in_original_temporary_ledgers|原 cell/phase ledger 的 bytes/SHA/rows
+original_complete_coverage_and_pending|原完整 coverage/pending 原件身份
+明确 scope 布尔|没有积分、BC锚、solver稳定界、原分支或metric floor声明
 
 原必要摘要还完整保有 R459 的 planned roots、实际 DFS stack、untouched root suffix、已退休无 bound 计数、原 resource/error 和全量原件身份。不能用局部诊断计数抹掉这些未付范围；已退休未付的完整原行仍只在实际 Actions ledger，必要摘要明说未全部重传。
 

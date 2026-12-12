@@ -14,17 +14,17 @@ $$J_{rr}=\frac{w_r}{w}\left(\operatorname{diag}\frac{(2j)^2}{r}-J_r\right).$$
 
 完整保存 J 的实际诊断为：
 
-| 诊断 | 原输出值 |
-| --- | ---: |
-| 二阶 J 与上述恒等式的最大绝对差 | `3.2531097531318665e-6` |
-| 按各条目/各列尺度归一的最大相对差 | `1.3205334828336765e-12` |
-| slope J 的全部非对角项最大绝对值 | 0 |
-| second J 的全部非对角项最大绝对值 | 0 |
-| mean-slope J 最大绝对值 | 0 |
-| mean-second J 最大绝对值 | 0 |
-| height block 与单位阵的最大差 | 0 |
-| slope J 最大绝对条目 | `32802.403742635055` |
-| second J 最大绝对条目 | `2853441.7406707397` |
+诊断|原输出值
+-|-:
+二阶 J 与上述恒等式的最大绝对差|`3.2531097531318665e-6`
+按各条目/各列尺度归一的最大相对差|`1.3205334828336765e-12`
+slope J 的全部非对角项最大绝对值|0
+second J 的全部非对角项最大绝对值|0
+mean-slope J 最大绝对值|0
+mean-second J 最大绝对值|0
+height block 与单位阵的最大差|0
+slope J 最大绝对条目|`32802.403742635055`
+second J 最大绝对条目|`2853441.7406707397`
 
 相对条目诊断的分母是 `max(1,abs(reference_entry))`；列诊断使用相应列的最大绝对值与 1 的较大者。这里的二阶绝对差具有自身单位和很大的系数尺度，不能直接把曲面 metric 的 `1e-6` 阈值移作该导数恒等式的验收门。
 
@@ -44,12 +44,12 @@ $$J_{rr}=\frac{w_r}{w}\left(\operatorname{diag}\frac{(2j)^2}{r}-J_r\right).$$
 
 ## 3. 原始证据
 
-| 文件 | SHA-256 |
-| --- | --- |
-| `zero-height-J-audit.json` | `6399790a1d1565102767e4a3b6b418915082e309f4c2e0195395b613f9cd6c35` |
-| `full-DN-tail-diagnostics.json.gz` | `1e86a58d92851e4e30a2b3145847102a9a6efbf407da624fbf3c7d0a3f513dfc` |
-| `full-DN/true-tail_imported-zero-uses.jsonl` | `d838e9ad2acacfa6f0442b7c4236cad0874f265733180b1439d204acbb036c55` |
-| `full-DN/true-tail_trace.jsonl` | `e0a71ca4b7c17d6bcd4835aae7d69238c2b576cd603b25735f9dcd94c6301030` |
-| `full-DN/driver-status.json` | `dc2d88ac60892d888c317ecce6185918e6fa4e0544887f8e3754bbe2dcdf8b63` |
+文件|SHA-256
+-|-
+`zero-height-J-audit.json`|`6399790a1d1565102767e4a3b6b418915082e309f4c2e0195395b613f9cd6c35`
+`full-DN-tail-diagnostics.json.gz`|`1e86a58d92851e4e30a2b3145847102a9a6efbf407da624fbf3c7d0a3f513dfc`
+`full-DN/true-tail_imported-zero-uses.jsonl`|`d838e9ad2acacfa6f0442b7c4236cad0874f265733180b1439d204acbb036c55`
+`full-DN/true-tail_trace.jsonl`|`e0a71ca4b7c17d6bcd4835aae7d69238c2b576cd603b25735f9dcd94c6301030`
+`full-DN/driver-status.json`|`dc2d88ac60892d888c317ecce6185918e6fa4e0544887f8e3754bbe2dcdf8b63`
 
 本条没有新的非零尾、完整前缀接受、完整六 jet 闭合、全族嵌入/reach 或目标幅度结论。课题仍未完成。

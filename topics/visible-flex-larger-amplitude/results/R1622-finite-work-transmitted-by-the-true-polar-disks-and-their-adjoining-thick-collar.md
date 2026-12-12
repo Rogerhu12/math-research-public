@@ -101,12 +101,12 @@ The following conclusion assumes a genuine isometric extension attached with its
 
 For every $q$, integrating $\sqrt{g_{xx}}$ bounds the physical arclength from the edge. The directed calculation used a more precise lower enclosure for $.1D_0$ than the displayed decimal. It used $4096$ cells on $[3,4]\times[0,\pi/4]$ and the exact dihedral symmetry of $g$. These are uniform bounds on closed subcollars.
 
-| Inner cut | Meridian length to $x=4$ at most | Signed vertical normal component exceeds | $K$ exceeds | $\chi$ exceeds |
-|---:|---:|---:|---:|---:|
-| $3.9375$ | $.025452$ | $.6659$ | $.5534$ | $.7610$ |
-| $3.75$ | $.101890$ | $.4720$ | $.5534$ | $.7019$ |
-| $3.5$ | $.202787$ | $.17755$ | $.5534$ | $.5921$ |
-| $3.375$ | $.252359$ | $.02468$ | $.5534$ | $.5213$ |
+Inner cut|Meridian length to $x=4$ at most|Signed vertical normal component exceeds|$K$ exceeds|$\chi$ exceeds
+-:|-:|-:|-:|-:
+$3.9375$|$.025452$|$.6659$|$.5534$|$.7610$
+$3.75$|$.101890$|$.4720$|$.5534$|$.7019$
+$3.5$|$.202787$|$.17755$|$.5534$|$.5921$
+$3.375$|$.252359$|$.02468$|$.5534$|$.5213$
 
 In fact, for meridian length bounded by $d$ and $\gamma=d/(.1D_0)$ the lower bound is $Z_4\cos\gamma-\sqrt{1-Z_4^2}\sin\gamma$ while $\arccos Z_4+\gamma<\pi$. The cut at $3.3125$ gives no positive lower bound by this estimate. At $3.375$ the entire claimed collar has positive normal component, so its vertical height solves the same scalar equation throughout. This does not require the whole planar projection to be one-to-one. Since $K>0$ everywhere on the collar and the Hessian is positive on the outer cap, its signature stays positive on the connected collar.
 

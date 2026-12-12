@@ -52,18 +52,18 @@ The complete $8\times4\times1$ operator check passed. The actual $96\times4\time
 
 For $\epsilon=.01$, this actual initial map reports:
 
-| Quantity | Actual sampled value |
-|---|---:|
-| Whole-movie relative Gram error | $2.636055224361352\,10^{-5}$ |
-| Maximum absolute principal curvature | $3.587158203005194$ |
-| Initial centered diameter proxy | $2.749930621944478$ |
-| Curvature times initial proxy | $9.86443618820331$ |
-| Minimum area density | $.21091992235578527$ |
-| Minimum target determinant | $.044487213935868956$ |
-| Four-label material lower bound | $.01587147466141664$ |
-| Bound divided by initial centered proxy | $.005771590939335738$ |
-| Minimum sampled normal-chord radius | $.2788610270889331$ |
-| Pinned metric magnitude | $.0009197247201902068$ |
+Quantity|Actual sampled value
+-|-:
+Whole-movie relative Gram error|$2.636055224361352\,10^{-5}$
+Maximum absolute principal curvature|$3.587158203005194$
+Initial centered diameter proxy|$2.749930621944478$
+Curvature times initial proxy|$9.86443618820331$
+Minimum area density|$.21091992235578527$
+Minimum target determinant|$.044487213935868956$
+Four-label material lower bound|$.01587147466141664$
+Bound divided by initial centered proxy|$.005771590939335738$
+Minimum sampled normal-chord radius|$.2788610270889331$
+Pinned metric magnitude|$.0009197247201902068$
 
 These numbers show a small nonstatic movie input with sampled thickness room. They do not pay the macroscopic requirement. The reported change in co-moving positions, $.00017146899485558835$, is not a distance modulo all ambient motions and is not called $\delta_E$.
 

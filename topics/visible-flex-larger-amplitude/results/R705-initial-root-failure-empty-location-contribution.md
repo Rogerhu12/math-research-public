@@ -16,11 +16,11 @@ $$
 W(R_{28})=W(R_{34})=W(R_{36})=(\varnothing,\varnothing,\varnothing).
 $$
 
-| 实际报告 | 完整 driver SHA256 | 实际报告 SHA256 |
-|---|---|---|
-| 28：同端点 residual continuation | `9649ed99b614c468258646145948d7c06feb356c72806c73727728ea498ed88e` | `a2442ccad906f5fbc473376c5bd1644328235ae484ba8bebfcd8e4fa3019d335` |
-| 34：只改初始 H | `34c9273aad6ccc3299c8b64ac250a37b3ae758eec34945ef00a4b14a3acaf1b3` | `75b868c7b8bd7b3f79950f26700a2ef7190c61195530f7043a34831e216dc1a8` |
-| 36：新 gamma 六控制九维 KKT | `5134d34d4f4393fc57d86eed329bd107b631b693668d1d04d602af5f286dc3f5` | `b154a2399af7c2b36273c853c3b0eecab03bfb60e22ee47a87f24b23820eca9e` |
+实际报告|完整 driver SHA256|实际报告 SHA256
+-|-|-
+28：同端点 residual continuation|`9649ed99b614c468258646145948d7c06feb356c72806c73727728ea498ed88e`|`a2442ccad906f5fbc473376c5bd1644328235ae484ba8bebfcd8e4fa3019d335`
+34：只改初始 H|`34c9273aad6ccc3299c8b64ac250a37b3ae758eec34945ef00a4b14a3acaf1b3`|`75b868c7b8bd7b3f79950f26700a2ef7190c61195530f7043a34831e216dc1a8`
+36：新 gamma 六控制九维 KKT|`5134d34d4f4393fc57d86eed329bd107b631b693668d1d04d602af5f286dc3f5`|`b154a2399af7c2b36273c853c3b0eecab03bfb60e22ee47a87f24b23820eca9e`
 
 实际 stop 都是 `actual_initial_zero_closure_field_read_failed`；原因是端点根求解/延拓失败。实际 28、34 的纯 reader 已成功返回；实际 36 的科学报告已返回，纯 reader 尚未准入。该最后一项不妨碍由完整初始失败保存分支验证字段结构，但不补造其未读角状态或根值。
 
@@ -63,16 +63,16 @@ $$
 
 其余初始字段由以下完整来源产生，逐项不含第 2 节的识别结构：
 
-| 字段族 | 完整生产与检查依据 |
-|---|---|
-| 来源/输入/历史文件记录 | driver `file_record`、`actual_reference`、`all_locations`：只有 path、SHA、bytes、标量状态和计数，不复制文件正文 |
-| reference context / base model | 4e 完整 reference、7f 完整 base：固定定义、shape、哈希、固定三个 core hex、方程字符串和 scalar 包围；无 node/query 地址表 |
-| 固定 scalar definition | e091 `DeepValleyTail.definition`：exact 常数和公式、input SHA；其键 angle 是公式字符串，所在 dict 无 stage |
-| FullHold / derivative metadata | a1ed FullHold.metadata 和 4e WholeAxisymmetricLaw.metadata：整数/有理包围、参数、误差和调用计数，无 cell/u/phi 或 tagged 点 |
-| 坐标范数 | 7f `RotationH2Coordinates.record`：公式、全变量标志、各矩阵/权的 hash、阶数/带宽；无物理地点列表 |
-| 幅度预算、谱参数、运行配置 | 标量预算、μ、p/epsilon/scale、source/version 和 support 三节点字符串；没有物理三元入口 |
-| H-only 新字段 | 34c `explicit_height_seed` / `initial_point_record`：字面 H、准确有理值、整点/非H前缀 hash、shape、索引和标志；不复制自由变量数组或空间地点 |
-| restart / direct seed | 三次实际 argv 均未使用这两种模式，相应初报告字段为 null |
+字段族|完整生产与检查依据
+-|-
+来源/输入/历史文件记录|driver `file_record`、`actual_reference`、`all_locations`：只有 path、SHA、bytes、标量状态和计数，不复制文件正文
+reference context / base model|4e 完整 reference、7f 完整 base：固定定义、shape、哈希、固定三个 core hex、方程字符串和 scalar 包围；无 node/query 地址表
+固定 scalar definition|e091 `DeepValleyTail.definition`：exact 常数和公式、input SHA；其键 angle 是公式字符串，所在 dict 无 stage
+FullHold / derivative metadata|a1ed FullHold.metadata 和 4e WholeAxisymmetricLaw.metadata：整数/有理包围、参数、误差和调用计数，无 cell/u/phi 或 tagged 点
+坐标范数|7f `RotationH2Coordinates.record`：公式、全变量标志、各矩阵/权的 hash、阶数/带宽；无物理地点列表
+幅度预算、谱参数、运行配置|标量预算、μ、p/epsilon/scale、source/version 和 support 三节点字符串；没有物理三元入口
+H-only 新字段|34c `explicit_height_seed` / `initial_point_record`：字面 H、准确有理值、整点/非H前缀 hash、shape、索引和标志；不复制自由变量数组或空间地点
+restart / direct seed|三次实际 argv 均未使用这两种模式，相应初报告字段为 null
 
 这里使用的 reference source 为
 `4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`；

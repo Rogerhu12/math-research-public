@@ -191,13 +191,13 @@ science保持完整157词、所有原数值、5对pending CLI、全部变量和n
 
 紧凑完整queue实际字节：
 
-| 内容 | bytes |
-|---|---:|
-| 两输入+science，共3step | 80264 |
-| science+pure，共2step | 136410 |
-| 两输入+science+pure，共4step | 143009 |
-| pure单step | 62838 |
-| 原active queue上限 | 95000 |
+内容|bytes
+-|-:
+两输入+science，共3step|80264
+science+pure，共2step|136410
+两输入+science+pure，共4step|143009
+pure单step|62838
+原active queue上限|95000
 
 因此初始只排完整三步。完整pure不是省略：它已在单独whole ready中完整保护，science真正自然返回后，按同一个 `visible-larger-resume-20261128-33` 接续完整pure对象。不能为塞入同一queue删掉selector、outputs、cleanup或任何预算。初始与纯读后队列都保 `finish_when_done=false`，给自然后继留原等待机制。
 
@@ -261,16 +261,16 @@ node reproduce_fixed_fejer_halfwave_R729_run33_complete_launch.mjs --source-dire
 
 官方 /actions/runs?head_sha=3ff5795e46cc5a2b50f0ba27d6c747a00bc54d03 与 /actions/runs/46130690181/jobs 已真实返回：
 
-| 字段 | 本次值 |
-|---|---|
-| run/attempt | 46130690181/1 |
-| workflow | .github/workflows/visible-larger-20261128-parallel33.yml |
-| head | 3ff5795e46cc5a2b50f0ba27d6c747a00bc54d03 |
-| run created/started | 2026-11-28T09:29:16Z |
-| job | 140934949073 |
-| job started | 2026-11-28T09:29:18Z |
-| research step started | 2026-11-28T09:30:05Z |
-| 当前官方状态 | in_progress；conclusion=null |
+字段|本次值
+-|-
+run/attempt|46130690181/1
+workflow|.github/workflows/visible-larger-20261128-parallel33.yml
+head|3ff5795e46cc5a2b50f0ba27d6c747a00bc54d03
+run created/started|2026-11-28T09:29:16Z
+job|140934949073
+job started|2026-11-28T09:29:18Z
+research step started|2026-11-28T09:30:05Z
+当前官方状态|in_progress；conclusion=null
 
 [官方运行](https://github.com/Rogerhu12/math-research-public/actions/runs/46130690181)。安装/checkout阶段已成功不代科学完成；当前两个输入的source/report、科学detached source/PID、model/point/最终typed/R729触发与采用均待本次自己的完整记录，不用28或32相同输入数值填空。
 

@@ -9,12 +9,12 @@ $$
 $$
 These equations impose conformality to the given positive tensor. The scale must also agree. The physical readback uses all three entries of $d\rho^2+\rho^2\operatorname{sech}^2W(dW^2+dU^2)$ relative to $g_0$. The angular linear least-squares solve runs on both joined material regions for each trial radius. The nine radial control derivatives on the fine run include the change of the entire angular solve. Perform at most two radial steps. The radial and angle cutoffs preserve both polar regularity through order two and the specified waist marks. The reflected motion uses natural cubic time splines of the returned coefficients.
 
-| Radial spline intervals per region, maximum angular mode | Training knots | Independent radii per region and angles | Independent times | Incoming motion, ppm | Reconstructed motion, ppm |
-|---|---:|---:|---:|---:|---:|
-| 4, 10 | 9 | 42, 112 | 17 | 13.30966 | 13.16579 |
-| 4, 10 | 9 | 61, 148 | 25 | 23.98409 | 23.31221 |
-| 6, 16 | 13 | 42, 112 | 25 | 22.04337 | 24.57938 |
-| 6, 16 | 13 | 61, 148 | 37 | 26.91581 | 28.36529 |
+Radial spline intervals per region, maximum angular mode|Training knots|Independent radii per region and angles|Independent times|Incoming motion, ppm|Reconstructed motion, ppm
+-|-:|-:|-:|-:|-:
+4, 10|9|42, 112|17|13.30966|13.16579
+4, 10|9|61, 148|25|23.98409|23.31221
+6, 16|13|42, 112|25|22.04337|24.57938
+6, 16|13|61, 148|37|26.91581|28.36529
 
 The finest angular and time readback peaks at $t=2/9$. Five separate Cartesian finite-difference checks at $t=0,1/4,1/2,3/4,1$ give fine maxima $.000451,3.43589,2.46689,1.76557,5.54492$ ppm on their own radial grid. The largest pointwise disagreement of the Cartesian and chart spectral norms is below $.000451$ ppm in both runs. On the fine run, the greatest measured absolute principal curvature at those checks is approximately $3.0111$. These are sampled measurements. The R2074 uniform reach and error proof applies to its own positions.
 

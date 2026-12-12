@@ -10,27 +10,27 @@
 
 ## 1. 运行、源码与真实父状态
 
-|身份|原记录|
-|---|---|
-|公开运行|[43665944742](https://github.com/Rogerhu12/math-research-public/actions/runs/43665944742)|
-| source commit | `f1a2c80826d106d1c92db7aeffd1dbfcd84625c6` |
-| job | `132665204485`，success |
-| artifact | `14141564704`，`visible-mainline-smallcoreresonance-43665944742-1` |
-| ZIP | 267,442 B；`fa07a132734ca9cc604cbccc74926c8840683fd6c0eff4d2c7b510ab898c2214` |
-|原件|11 个文件，共 451,795 B；两个日志原本为空|
-| phase / diagnostic_completed | `diagnostic-completed` / `true` |
-|原记录用时|2.6710125859999962 s|
-| 科学成功 / 小残差候选 | `false` / `false` |
+身份|原记录
+-|-
+公开运行|[43665944742](https://github.com/Rogerhu12/math-research-public/actions/runs/43665944742)
+source commit|`f1a2c80826d106d1c92db7aeffd1dbfcd84625c6`
+job|`132665204485`，success
+artifact|`14141564704`，`visible-mainline-smallcoreresonance-43665944742-1`
+ZIP|267,442 B；`fa07a132734ca9cc604cbccc74926c8840683fd6c0eff4d2c7b510ab898c2214`
+原件|11 个文件，共 451,795 B；两个日志原本为空
+phase / diagnostic_completed|`diagnostic-completed` / `true`
+原记录用时|2.6710125859999962 s
+科学成功 / 小残差候选|`false` / `false`
 
 root 唯一下载完整 ZIP，核对 size/SHA、全部 CRC、安全路径和完成 marker。本次从这一已解包原目录读取，没有重复下载或重复运行科学计算。
 
 三层科学源码保持冻结：
 
-|层|文件及 SHA256|
-|---|---|
-| 本次续接入口 | [geometry_20261115_small_core_damped_resume.py](../computations/geometry_20261115_small_core_damped_resume.py)，15,452 B；`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a` |
-| 原阻尼方向 | [geometry_20261115_small_core_damped_search.py](../computations/geometry_20261115_small_core_damped_search.py)，13,733 B；`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728` |
-| 原 R259 模型及检查 | [geometry_20261114_small_core_resonance.py](../computations/geometry_20261114_small_core_resonance.py)，25,799 B；`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5` |
+层|文件及 SHA256
+-|-
+本次续接入口|[geometry_20261115_small_core_damped_resume.py](../computations/geometry_20261115_small_core_damped_resume.py)，15,452 B；`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
+原阻尼方向|[geometry_20261115_small_core_damped_search.py](../computations/geometry_20261115_small_core_damped_search.py)，13,733 B；`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`
+原 R259 模型及检查|[geometry_20261114_small_core_resonance.py](../computations/geometry_20261114_small_core_resonance.py)，25,799 B；`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`
 
 实际父是 run `43664043053`、source `5a17ad802c28a0a00f2776201cea4cef27f68da7` 的 actual80。其原 `damped-search-status.json` 为 52,985 B / `ebe5b50c6af5ec9cfbe201e4d19a1b24dc9357e28ac8fe89354d5c04fd13ee2a`，本次 `prior-candidate/` 与 `parent-damped-status.json` 两个副本逐字节相同。续接只取该文件的 `final.parameters`：
 
@@ -65,16 +65,16 @@ $$m(p+\alpha d)\leq m(p)+0.2\alpha\,r^T Jd.$$
 
 允许的回溯档位仍为 20 档 $\alpha=2^{-j}$，$j=0,\ldots,19$。本次八个原斜率均严格为负，每个方向都只执行并接受第一档 α=1；不存在需要推测原因的最近拒绝点。
 
-|迭代|原 merit_before|原 actual_merit|原真实方向斜率|实际 α / 试步数|
-|---:|---:|---:|---:|---:|
-|0|15492237698.871288|14941880862.545143|-1912218886.673851|1 / 1|
-|1|14941880862.545143|13325010811.661715|-2794026790.454113|1 / 1|
-|2|13325010811.661715|12871747563.190142|-584966174.4814471|1 / 1|
-|3|12871747563.190142|12575167583.72954|-351042676.5697698|1 / 1|
-|4|12575167583.72954|12359375495.575476|-243632957.3839583|1 / 1|
-|5|12359375495.575476|12192682289.281822|-183241125.56912273|1 / 1|
-|6|12192682289.281822|12059090468.87741|-144407165.41703865|1 / 1|
-|7|12059090468.87741|11949245423.478903|-117391322.21940584|1 / 1|
+迭代|原 merit_before|原 actual_merit|原真实方向斜率|实际 α / 试步数
+-:|-:|-:|-:|-:
+0|15492237698.871288|14941880862.545143|-1912218886.673851|1 / 1
+1|14941880862.545143|13325010811.661715|-2794026790.454113|1 / 1
+2|13325010811.661715|12871747563.190142|-584966174.4814471|1 / 1
+3|12871747563.190142|12575167583.72954|-351042676.5697698|1 / 1
+4|12575167583.72954|12359375495.575476|-243632957.3839583|1 / 1
+5|12359375495.575476|12192682289.281822|-183241125.56912273|1 / 1
+6|12192682289.281822|12059090468.87741|-144407165.41703865|1 / 1
+7|12059090468.87741|11949245423.478903|-117391322.21940584|1 / 1
 
 源码最多执行八次，本次正好记录八次已接受迭代，随后进入原最终诊断。这说明本次结束于已给迭代预算完成；它不是新增的收敛判断，也不是 line search 失败。
 
@@ -120,11 +120,11 @@ $$m(p+\alpha d)\leq m(p)+0.2\alpha\,r^T Jd.$$
 
 原奇异值 `[85388631.23710111, 127343.35147604346, 6.36700620570951]`、原数值条件数 `13411111.67137394` 均属于这次浮点报告，不能代替参数横截的区间证明。
 
-|最终原有限差分步长|原 maximum_relative_error|valid|
-|---:|---:|---|
-|2e-5|7.60517568680229e-9|true|
-|1e-5|1.874469986361574e-9|true|
-|5e-6|5.09761710307341e-10|true|
+最终原有限差分步长|原 maximum_relative_error|valid
+-:|-:|-
+2e-5|7.60517568680229e-9|true
+1e-5|1.874469986361574e-9|true
+5e-6|5.09761710307341e-10|true
 
 这三个检查针对原三项方程的参数导数。它们不是新的非零高度 native full-J，也不是原完整 nonlinear BVP 的边界检查。
 
@@ -138,16 +138,16 @@ $$m(p+\alpha d)\leq m(p)+0.2\alpha\,r^T Jd.$$
 
 同一最终参数另有完整 circle 原检查。该文件保存 699 个节点、每节点 453 个增广状态及 RHS、112 模、N=2048、完整均值高度；不是只保低三角模。
 
-|原 circle 读数|实际值|
-|---|---|
-|finite / boundary_finite|true / true|
-|node / midpoint 域失败|0 / 0|
-|原均匀 φ rho guard|4096 点，通过；min rho=1.0|
-|physical_collocation_max|3.8903884454211113e-16|
-|left_residual_max / complete_boundary_max|0.0 / 0.0|
-|constant_collocation_max|0.0|
-|两组原 RMS 查询|fraction .17267316464601146 与 .8273268353539885，各 698 点，均 0 invalid|
-|全 core / controls 跨节点一致|true / true|
+原 circle 读数|实际值
+-|-
+finite / boundary_finite|true / true
+node / midpoint 域失败|0 / 0
+原均匀 φ rho guard|4096 点，通过；min rho=1.0
+physical_collocation_max|3.8903884454211113e-16
+left_residual_max / complete_boundary_max|0.0 / 0.0
+constant_collocation_max|0.0
+两组原 RMS 查询|fraction .17267316464601146 与 .8273268353539885，各 698 点，均 0 invalid
+全 core / controls 跨节点一致|true / true
 
 原 scalar a 与 source-circle R 仍分别保留：最终节点/中点最小 a=`0.30000000000000027`、最小 R=`0.29999999841436714`、circle 最小 β²=`0.0051531254094319134`，节点上原 `R_minus_supplied_a` 最大值=`1.9861667865939125e-9`。不能因 circle 残差很小就把 a 与 R 逐值视作同一对象。
 
@@ -181,12 +181,12 @@ $$m(p+\alpha d)\leq m(p)+0.2\alpha\,r^T Jd.$$
 
 本 note 冻结时，request85 仍是待主控发布的后继草稿，未实际执行。新父唯一身份是：
 
-|新父项|原值|
-|---|---|
-| file | `small-core-damped-resume/damped-resume-status.json` |
-| bytes / SHA | 54,263 B / `1e56d89cf97e6e26904c7092e974a516905c52dd0dd47d10bd40dd4e3c3384fd` |
-| schema | `R259-original-three-equation-column-scaled-LM-resume-v1` |
-| producer | `ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a` |
-|parent meaning|已完成的三参数候选诊断；不是非零幅度已接受场|
+新父项|原值
+-|-
+file|`small-core-damped-resume/damped-resume-status.json`
+bytes / SHA|54,263 B / `1e56d89cf97e6e26904c7092e974a516905c52dd0dd47d10bd40dd4e3c3384fd`
+schema|`R259-original-three-equation-column-scaled-LM-resume-v1`
+producer|`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
+parent meaning|已完成的三参数候选诊断；不是非零幅度已接受场
 
 仍需真实解决低三共振及相关参数横截、高块条件和非零幅度完整 BVP，之后才谈目标大幅与闭面验收。actual82 的这次预算改善不替代这些尚未完成的工作。

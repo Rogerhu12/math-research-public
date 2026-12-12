@@ -24,11 +24,11 @@ $$
 $$
 It follows from the chord lower bound and the tangent upper bound for the square root on the relevant interval and the exact mean of $\sin^22q$. If the lower bound is $b$, the program checks the maximum curvature of $F_\alpha$ below $3.035b$ and the weighted support quotient above $.329/b$. A homothety by $s_\alpha$ divides curvature and multiplies the support quotient by that factor. The scaled inequalities (1) follow. All three [original native jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48567533552) completed.
 
-| SCIENCE_INPUT | Whole region | Successful boxes | arc_family.json SHA-256 |
-|---|---|---:|---|
-| waist | $0\le x\le4$ | 118729 | b8ea3a709d7ae6689eab56c6ca98a2e5540ee58ba0aa294b84216bf5a7fb7f09 |
-| shoulder | $4\le x\le16$ | 73728 | 1c73ed8878ae8ca7c20164abeebaa1425dfb0897f629433c153592b7a672c2c3 |
-| tail | $16\le x\le\infty$, including the pole | 1536 | e648be3bcb77c9bda9da14b58c9a1c6c7e7747ffa08c29d4db77d5ec05320a53 |
+SCIENCE_INPUT|Whole region|Successful boxes|arc_family.json SHA-256
+-|-|-:|-
+waist|$0\le x\le4$|118729|b8ea3a709d7ae6689eab56c6ca98a2e5540ee58ba0aa294b84216bf5a7fb7f09
+shoulder|$4\le x\le16$|73728|1c73ed8878ae8ca7c20164abeebaa1425dfb0897f629433c153592b7a672c2c3
+tail|$16\le x\le\infty$, including the pole|1536|e648be3bcb77c9bda9da14b58c9a1c6c7e7747ffa08c29d4db77d5ec05320a53
 
 The initial diameter bound always refers to the full $F_e$ and stays $D_0<3.28$. The inequalities in (1) have a uniform strict margin by continuity on the compact space of parameters and surface points. In particular $3.035\cdot.329<1$. The orbit projection and normal speed proof in R1600 yields an injective signed normal tube and reach at least $.329$. The same strict inequalities hold after any sufficiently small uniform spatial-$C^2$ perturbation of the family on the compact material sphere.
 
@@ -111,9 +111,9 @@ The reflected return now carries one closed embedded movie on which the entire w
 
 The [direct cap source](../scripts/r1600/cap_transport.py) tests extension beyond the positive analytic waist strip on exactly the same rational input. It integrates the two full nonlinear Codazzi equations from the explicitly rescaled curves $\gamma_\alpha$, eliminating $II_{xx}$ by Gauss. The unknowns are the differences from the actual initial $II_{xq},II_{qq}$ divided by $r^2$. The entire original metric and connection are held fixed on each integration. For angular orders 12, 24, 36, 48 the [four native jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48568777624) each tested $\alpha=.33199,.331,.32,.29,.24,.16,.08,0$, with the scalar interpolation and step guards in the source. All 32 trials returned at the physical curvature guard 4.2 before the prescribed polar audit at $x=16$. The circular end stopped at $x=1.98,2.03,1.99,2.01$ respectively (rounded); the near-initial $.33199$ endpoint moved from $3.31$ to $2.23$ across the angular refinements. The discarded higher-frequency equation residuals are significant. These finite trials give no nonexistence or exact continuation to either pole.
 
-| SCIENCE_INPUT | cap_transport.json SHA-256 |
-|---|---|
-| 12 | 808ece6b84af184c35af4fca1ff350694a73ecc533c8d7f86a63375b3234dd86 |
-| 24 | 140d663190169f176c5f48ad590cc34609a0bb88f90f7c9c77deb3d06116f164 |
-| 36 | dc79cd29280b28286ed556e089348279717dafb8f2ba23865da5890327f94d11 |
-| 48 | aa2583c0642135fa4d47360a870df1525527c1d1640baa1f42b676f917876cf0 |
+SCIENCE_INPUT|cap_transport.json SHA-256
+-|-
+12|808ece6b84af184c35af4fca1ff350694a73ecc533c8d7f86a63375b3234dd86
+24|140d663190169f176c5f48ad590cc34609a0bb88f90f7c9c77deb3d06116f164
+36|dc79cd29280b28286ed556e089348279717dafb8f2ba23865da5890327f94d11
+48|aa2583c0642135fa4d47360a870df1525527c1d1640baa1f42b676f917876cf0

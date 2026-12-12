@@ -67,32 +67,32 @@ R549 同时真实显示：原 R547 源准备 complete=true/exit0，但原 source
 
 所有九份输出都由完整计划明确给定，不靠正则猜函数、不在运行时猴补已刊模块全局，也不把修改后模块冒原SHA。原源码在新map中仍各占自己的名字；新caller必须通过其真实新引用被调用。
 
-|项目|数量|
-|---|---:|
-|原231 public|348|
-|原231 generated|39|
-|原完整祖先集合|387|
-|新public generator|1|
-|新caller views|9|
-|当前public|349|
-|当前generated|48|
-|当前完整声明集合|397|
+项目|数量
+-|-:
+原231 public|348
+原231 generated|39
+原完整祖先集合|387
+新public generator|1
+新caller views|9
+当前public|349
+当前generated|48
+当前完整声明集合|397
 
 397是这个已明确组合的完整声明集合，不是对任意动态import图的自动发现或任意未来源的泛化保证。原历史metadata plans在topic notes单独以完整bytes/SHA绑定，不把它们当.py/.mjs执行源码计数。
 
 ## 554.4 九个真实新caller
 
-|role|本次新 basename|bytes|SHA256|
-|---|---|---:|---|
-|system|`exact_20261116_live128_declared_model_request_current576_system.py`|29067|`84de243ca9aedde1d8c5d64a6232a6afc184e3f6409d8ef0de988971160a630c`|
-|qr|`exact_20261116_live128_declared_model_request_current576_chain_qr.py`|21853|`50983fd5cff70ab88fb8fdc0724cb2c71b974e78a41e872e95a83f5089bbdbe7`|
-|pipeline|`geometry_20261116_live128_declared_model_request_call_pipeline.py`|43197|`d114a1ee06b93bda09e76556ae4955f75bfb2d11a6e61352e8f57af3c2764b9e`|
-|call|`geometry_20261116_live128_declared_model_request_current_call.mjs`|45410|`9e46f0e2907c87c8bdcce8e51b9a225b17f66d5451fc62e936043f459d7d62fd`|
-|worker|`geometry_20261116_live128_declared_model_request_worker.mjs`|8315|`8ad33ef4380be4a66b9d7cb98931a271fc979d0a5c8e17a4276833b828ec68e7`|
-|client|`geometry_20261116_live128_declared_model_request_tail_client.py`|35661|`0613afe5dc875639f53c1c97971b87e4ddff72083d92321eb45dbb899f488c66`|
-|fulldn|`geometry_20261116_live128_declared_model_request_original_full_dn.py`|41197|`d4f8e87fa0e78243dee302a9a230b69e71d6ec3f7caa4778efa596cc4ea7547d`|
-|runner|`geometry_20261116_live128_declared_model_request_owned_run.py`|39329|`ad26ceef60e7be66c5f4b6cd80dd210eb7cdb5b9ce2ca3fb7dd106438ab4485b`|
-|reader|`root_20261116_live128_declared_model_request_necessary.py`|59752|`8c6e80a5a1ecb9fd9265c2e9e03e636460b0dd628ebb305c54b6f19754365e2e`|
+role|本次新 basename|bytes|SHA256
+-|-|-:|-
+system|`exact_20261116_live128_declared_model_request_current576_system.py`|29067|`84de243ca9aedde1d8c5d64a6232a6afc184e3f6409d8ef0de988971160a630c`
+qr|`exact_20261116_live128_declared_model_request_current576_chain_qr.py`|21853|`50983fd5cff70ab88fb8fdc0724cb2c71b974e78a41e872e95a83f5089bbdbe7`
+pipeline|`geometry_20261116_live128_declared_model_request_call_pipeline.py`|43197|`d114a1ee06b93bda09e76556ae4955f75bfb2d11a6e61352e8f57af3c2764b9e`
+call|`geometry_20261116_live128_declared_model_request_current_call.mjs`|45410|`9e46f0e2907c87c8bdcce8e51b9a225b17f66d5451fc62e936043f459d7d62fd`
+worker|`geometry_20261116_live128_declared_model_request_worker.mjs`|8315|`8ad33ef4380be4a66b9d7cb98931a271fc979d0a5c8e17a4276833b828ec68e7`
+client|`geometry_20261116_live128_declared_model_request_tail_client.py`|35661|`0613afe5dc875639f53c1c97971b87e4ddff72083d92321eb45dbb899f488c66`
+fulldn|`geometry_20261116_live128_declared_model_request_original_full_dn.py`|41197|`d4f8e87fa0e78243dee302a9a230b69e71d6ec3f7caa4778efa596cc4ea7547d`
+runner|`geometry_20261116_live128_declared_model_request_owned_run.py`|39329|`ad26ceef60e7be66c5f4b6cd80dd210eb7cdb5b9ce2ca3fb7dd106438ab4485b`
+reader|`root_20261116_live128_declared_model_request_necessary.py`|59752|`8c6e80a5a1ecb9fd9265c2e9e03e636460b0dd628ebb305c54b6f19754365e2e`
 
 这些展开源码不作为额外大副本入Git。generator和完整plan中保存其准确baseline、每个literal的before/after/count及完整输出身份；公开Actions在真实HERE生成，然后真实调用。
 
@@ -110,11 +110,11 @@ system的声明字段修订后，QR绑定新system；pipeline绑定新system/QR�
 
 以下R534子件原字保留：
 
-|子件|bytes|SHA256|
-|---|---:|---|
-|`geometry_20261116_live128_projected_model_boundary128.cpp`|12844|`0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9`|
-|`geometry_20261116_live128_projected_model_final_components.py`|38561|`c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e`|
-|`geometry_20261116_live128_projected_model_response_assembly.py`|33269|`863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a`|
+子件|bytes|SHA256
+-|-:|-
+`geometry_20261116_live128_projected_model_boundary128.cpp`|12844|`0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9`
+`geometry_20261116_live128_projected_model_final_components.py`|38561|`c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e`
+`geometry_20261116_live128_projected_model_response_assembly.py`|33269|`863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a`
 
 R532的真实当前owner投影绑定库与同DN完整stage库也保持原字；原R515物理径向有限词cache仍由真实compiler路径支付。R550 accepted-RootEval复用不在本次组合中，不能因为同时开发其它入口而自动加入。
 
@@ -226,34 +226,34 @@ scientific reader仍用原同namespace PID/startticks/uid/pgid/sid、registered 
 
 request233直接完整保留冻结231的以下JSON对象：`original_inputs`、`actual63`、`actual91_artifact`、`runtime`、`live_call_resources`、`resources`、`original_scientific_contract`。它们没有改变任何原值；source-map与明确来源元数据另列。
 
-|项目|本次仍使用的原值|
-|---|---|
-|field / tail modes|112 /112|
-|spacing / depth / radial nodes|2 /576 /577|
-|shootingstate / localstate|224 /226，含完整两mean|
-|stage direction count|全224|
-|output jets|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112，共338|
-|physicalJ|完整338×112的原mixed导数合同|
-|original owner iterations / trials|32 /10|
-|solve tolerance|2e-9|
-|affineFD|direct_boundary与separated_boundary各10方向、3层原步长、2层Richardson|
-|FD相对阈值|0.00005，并保全部原适用contraction|
-|prefix inner trials|17|
-|prefix RMS / BC容差|0.000001 /1e-11|
-|outer iterations / max_nodes|8 /1200|
-|material / physical angles|4096 /4096|
-|node heap|6144 MiB|
-|jac workers / native exact workers|2 /2|
-|extension_step / taper_fraction|0.005 /0.4|
-|native_eta|字符串 `"1"`|
-|native max factor bytes|2147483648|
-|maximum original uncached calls|18，非预算保证|
-|science总钟 / cleanup reserve|19200 /120秒|
-|owner / replay reserve|6000 /1200秒|
-|stage / boundary / endpoint / audit|8000 /600 /600 /1800秒|
-|owner threads|4|
-|science step / job|320 /350分钟|
-|startup free门 / running free stop|68719476736 /2147483648 B|
+项目|本次仍使用的原值
+-|-
+field / tail modes|112 /112
+spacing / depth / radial nodes|2 /576 /577
+shootingstate / localstate|224 /226，含完整两mean
+stage direction count|全224
+output jets|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112，共338
+physicalJ|完整338×112的原mixed导数合同
+original owner iterations / trials|32 /10
+solve tolerance|2e-9
+affineFD|direct_boundary与separated_boundary各10方向、3层原步长、2层Richardson
+FD相对阈值|0.00005，并保全部原适用contraction
+prefix inner trials|17
+prefix RMS / BC容差|0.000001 /1e-11
+outer iterations / max_nodes|8 /1200
+material / physical angles|4096 /4096
+node heap|6144 MiB
+jac workers / native exact workers|2 /2
+extension_step / taper_fraction|0.005 /0.4
+native_eta|字符串 `"1"`
+native max factor bytes|2147483648
+maximum original uncached calls|18，非预算保证
+science总钟 / cleanup reserve|19200 /120秒
+owner / replay reserve|6000 /1200秒
+stage / boundary / endpoint / audit|8000 /600 /600 /1800秒
+owner threads|4
+science step / job|320 /350分钟
+startup free门 / running free stop|68719476736 /2147483648 B
 
 所有每call cap仍受同一实际绝对总钟裁剪，不为新H、stage或model重开钟。source准备与初始输入恢复在原science clock前；真正规则同步与首次native factory前开原总钟。原规则runner周期2700秒，实际README变化停止语义不改。这里保留预算，不声称声明资源必能完成所有18calls。
 
@@ -323,24 +323,24 @@ PYTHONPATH="$COMP" python -u "$COMP/geometry_20261116_live128_declared_model_req
 
 ## 554.12 当前schema与直接callee
 
-|role|实际schema或namespace|
-|---|---|
-|owner|`R547-current-H-root-cached-owner128-before-projected-model-v1`|
-|components|`R534-current-H-owner-projected64-model-components-v1`|
-|stage|`R534-current-owner-projected64-exact-lifted-stage-model-v1`|
-|boundary|`R534-current-owner-projected64-model-boundary128-v1`|
-|assembly|`R534-current-H-live128-projected-model-response-assembly-v1`|
-|pipeline|`R554-current-H-declared-model-request-call-pipeline-v1`|
-|pipeline_input|`R554-current-H-declared-model-request-call-pipeline-input-v1`|
-|policy|`R554-current-H-declared-model-request-client-policy-v1`|
-|runner|`R554-live128-declared-model-request-original-full112-owned-procedure-v1`|
-|reader|`R554-live128-declared-model-request-original-full112-necessary-v1`|
-|request|`public-live128-declared-model-request-original-full112-FD-fullDN-request-v1`|
-|fulldn|`R554-live128-declared-model-request-actual63-H-original-FD-and-complete-fullDN-v1`|
-|namespace|`visible-live128-declared-model-request233`|
-|window|`R534-current-owner-projected-model-stage-clock-v1`|
-|source|`R554-declared-model-request-source-preparation-v1`|
-|plan|`R554-declared-model-request-complete-source-plan-v1`|
+role|实际schema或namespace
+-|-
+owner|`R547-current-H-root-cached-owner128-before-projected-model-v1`
+components|`R534-current-H-owner-projected64-model-components-v1`
+stage|`R534-current-owner-projected64-exact-lifted-stage-model-v1`
+boundary|`R534-current-owner-projected64-model-boundary128-v1`
+assembly|`R534-current-H-live128-projected-model-response-assembly-v1`
+pipeline|`R554-current-H-declared-model-request-call-pipeline-v1`
+pipeline_input|`R554-current-H-declared-model-request-call-pipeline-input-v1`
+policy|`R554-current-H-declared-model-request-client-policy-v1`
+runner|`R554-live128-declared-model-request-original-full112-owned-procedure-v1`
+reader|`R554-live128-declared-model-request-original-full112-necessary-v1`
+request|`public-live128-declared-model-request-original-full112-FD-fullDN-request-v1`
+fulldn|`R554-live128-declared-model-request-actual63-H-original-FD-and-complete-fullDN-v1`
+namespace|`visible-live128-declared-model-request233`
+window|`R534-current-owner-projected-model-stage-clock-v1`
+source|`R554-declared-model-request-source-preparation-v1`
+plan|`R554-declared-model-request-complete-source-plan-v1`
 
 source必要schema为 `R554-declared-model-request-source-preparation-v1-necessary-v1`。完整source map schema为 `R554-declared-model-request-source-preparation-v1-complete-source-map-v1`。
 
@@ -383,12 +383,12 @@ concurrency group为独立 `visible-larger-live128-declared-model-request233`，
 
 以下四个执行/来源文件均是本次完整原件：
 
-|repo内位置|bytes|SHA256|
-|---|---:|---|
-|`topics/visible-flex-larger-amplitude/computations/root_20261116_live128_declared_model_request_source_views.py`|32840|`543b1d271a7e98cb72babb8a83ebe805ac2f98f72162703283ea3fa3fed56c70`|
-|`topics/visible-flex-larger-amplitude/notes/r554-live128-declared-model-request-complete-source-plan.json`|61341|`abe66ecc6d25f870bec2b96a4e429c67d110a54e3f5a377feee7e8331f0903e0`|
-|`topics/visible-flex-larger-amplitude/computations/public-live128-declared-model-request-original-full112-FD-fullDN-request.json`|97103|`17eff509b58e3097352c9d82f6872f7d968ff43f86d91172383d31a1c0e48983`|
-|`.github/workflows/visible-larger-public-live128-declared-model-request-original-fullDN.yml`|23031|`dd75adc2283b6982ed656385e49c99a9e50735486633261e5b99a44d7281dbb9`|
+repo内位置|bytes|SHA256
+-|-:|-
+`topics/visible-flex-larger-amplitude/computations/root_20261116_live128_declared_model_request_source_views.py`|32840|`543b1d271a7e98cb72babb8a83ebe805ac2f98f72162703283ea3fa3fed56c70`
+`topics/visible-flex-larger-amplitude/notes/r554-live128-declared-model-request-complete-source-plan.json`|61341|`abe66ecc6d25f870bec2b96a4e429c67d110a54e3f5a377feee7e8331f0903e0`
+`topics/visible-flex-larger-amplitude/computations/public-live128-declared-model-request-original-full112-FD-fullDN-request.json`|97103|`17eff509b58e3097352c9d82f6872f7d968ff43f86d91172383d31a1c0e48983`
+`.github/workflows/visible-larger-public-live128-declared-model-request-original-fullDN.yml`|23031|`dd75adc2283b6982ed656385e49c99a9e50735486633261e5b99a44d7281dbb9`
 
 正文与最终manifest另有各自完整身份，不将自引用SHA写入自身内容。
 

@@ -30,10 +30,10 @@ The projected disk is convex. Indeed the squared inverse horizontal coordinate $
 
 The [literal producer](../scripts/r1719/aligned_saddle_shoulders.py) uses actual $C^2$ Cartesian hard jets, an independent horizontal equatorial ring with vertical transverse pose, and mirror reflection. The static amplitude varies from $a=1$ to $e^{0.045}$. Each shoulder is optimized at three successive Fourier resolutions with iteration caps 175, 325 and 380. The final 17-phase, 51-by-192 grid directly compares all three world Gram rows to the initial material map including the actual angular shift. The raw Cartesian degrees of freedom can lose immersion between fitting samples. Every returned word misses the common metric, diameter and positive rolling-support tests. The result is a finite search diagnostic. The analytic obstruction above is independent of all optimization.
 
-| Physical word | Run / job | Final maximum relative Gram defect | Minimum scaled area | JSON SHA-256 | NPZ SHA-256 |
-|---|---|---:|---:|---|---|
-| broad | 48692736148 / 149672023161 | 15763.60 | 0.0000795860 | `829e97c10bd95d644d23cf9970642f6c994652b51f26b20fb0dfd7eb30bd61d3` | `711c97f842fb7a89516403866897ba4e52232710a108489b9ec551c0a446deb7` |
-| low | 48692736148 / 149672023607 | 22463.26 | 0.0000743645 | `13532a5f594808ce20321af0305d98bf63703818931513586a4a89cccf510331` | `d267a94f5c389c5c46b50659bb3001e5fd4a61b62bb4cca4cc7fb27491fc87ea` |
-| steep | 48692736148 / 149672023692 | 10741.04 | 0.000123065 | `93285ed36e291f1fe46f9b36c1f17cd073cd6ab80b8771bae71306f23c997559` | `69a885dbf2001f64210e99143888b9df8b5fb38ebd1298e379987c1e38e93653` |
+Physical word|Run / job|Final maximum relative Gram defect|Minimum scaled area|JSON SHA-256|NPZ SHA-256
+-|-|-:|-:|-|-
+broad|48692736148 / 149672023161|15763.60|0.0000795860|`829e97c10bd95d644d23cf9970642f6c994652b51f26b20fb0dfd7eb30bd61d3`|`711c97f842fb7a89516403866897ba4e52232710a108489b9ec551c0a446deb7`
+low|48692736148 / 149672023607|22463.26|0.0000743645|`13532a5f594808ce20321af0305d98bf63703818931513586a4a89cccf510331`|`d267a94f5c389c5c46b50659bb3001e5fd4a61b62bb4cca4cc7fb27491fc87ea`
+steep|48692736148 / 149672023692|10741.04|0.000123065|`93285ed36e291f1fe46f9b36c1f17cd073cd6ab80b8771bae71306f23c997559`|`69a885dbf2001f64210e99143888b9df8b5fb38ebd1298e379987c1e38e93653`
 
 The reproducible scientific trigger is 2ee2c5171ad7aec89a1e3253cda2a32e33c17e99. All stages in all three words reached their stated budgets. The staggered geometry above was not used in that run.

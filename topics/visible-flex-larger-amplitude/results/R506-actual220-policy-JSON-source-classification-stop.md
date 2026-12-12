@@ -6,19 +6,19 @@
 
 ## 1. 独立实际绑定与直接结论
 
-|项目|本次实际值|
-|---|---|
-|仓库|Rogerhu12/math-research-public|
-|正式发布动作的source commit|d8c5372e8bb9a0c7e2028329be08734afc81e695|
-|实际运行head|3ea0620a199e08deb542eaca10b4cee2db5dd45b|
-|run / attempt|43833995131 / 1|
-|event / ref|workflow_dispatch / main|
-|创建时间|2026-11-16T08:46:39Z|
-|workflow ID|419904804|
-|compute job|133185959623，completed/failure|
-|report job|133187249530，completed/failure|
-|原八件请求|99218 B / f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba|
-|工作流|94508 B / c1cb332dc9bd9b9b2c0b94b94477152c55d4448323dbd32f6b727142ae39524f|
+项目|本次实际值
+-|-
+仓库|Rogerhu12/math-research-public
+正式发布动作的source commit|d8c5372e8bb9a0c7e2028329be08734afc81e695
+实际运行head|3ea0620a199e08deb542eaca10b4cee2db5dd45b
+run / attempt|43833995131 / 1
+event / ref|workflow_dispatch / main
+创建时间|2026-11-16T08:46:39Z
+workflow ID|419904804
+compute job|133185959623，completed/failure
+report job|133187249530，completed/failure
+原八件请求|99218 B / f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba
+工作流|94508 B / c1cb332dc9bd9b9b2c0b94b94477152c55d4448323dbd32f6b727142ae39524f
 
 官方记录为 [run43833995131](https://github.com/Rogerhu12/math-research-public/actions/runs/43833995131)。创建时间、head和job来自官方metadata；日志只在两job均终态后由amplitude各取一次，root不重复下载。发布行政run43833964052/job133185844267不与上述科学run混记。
 
@@ -30,10 +30,10 @@
 
 Connector返回的是解码后的日志文本。以下SHA按该返回文本重新UTF-8编码计算，**不是原HTTP下载字节身份**，也不声称保留了传输压缩或原编码字节。
 
-|返回文本|UTF-8重编码bytes|SHA256|物理行|
-|---|---:|---|---:|
-|compute133185959623|137431|2e8ae7ad06a10d476c1eca452ba73a614dd6c7b7459fee7939aa681e131c4a75|1459|
-|report133187249530|14489|ffefc8213ff387daaf579fbddaf2289c5b7689e281eed765a73fad4aa5cef194|159|
+返回文本|UTF-8重编码bytes|SHA256|物理行
+-|-:|-|-:
+compute133185959623|137431|2e8ae7ad06a10d476c1eca452ba73a614dd6c7b7459fee7939aa681e131c4a75|1459
+report133187249530|14489|ffefc8213ff387daaf579fbddaf2289c5b7689e281eed765a73fad4aa5cef194|159
 
 两份完整返回文本均已取入；必要JSON帧、全部实际错误栈、实际source-materialization事件、缺失文件链、原资源事件与cleanup事件逐项读完。剥timestamp只为定位原行和还原帧；每物理行先处理单个行首BOM，原文本身份保持上述完整返回值。
 
@@ -90,16 +90,16 @@ step6原依赖安装、step7容量记录成功。容量事件的原值为：befo
 
 08:49:23.1301240Z的原事务事件为request220_actual_source_materialization，返回：
 
-|字段|原值|
-|---|---|
-|actual_exit|2|
-|completed|false|
-|current_generation.index|5|
-|current_generation.schema|R496-current-C-zero-linear-three-level-source-generation-v1|
-|scientific_computation_started|false|
-|raw_deleted|false|
-|result bytes|4165|
-|result SHA256|8c2862248ee87e5812ec06067502978fb9de9948de69939571ca2d9f3bdcec76|
+字段|原值
+-|-
+actual_exit|2
+completed|false
+current_generation.index|5
+current_generation.schema|R496-current-C-zero-linear-three-level-source-generation-v1
+scientific_computation_started|false
+raw_deleted|false
+result bytes|4165
+result SHA256|8c2862248ee87e5812ec06067502978fb9de9948de69939571ca2d9f3bdcec76
 
 index从零开始，故5是第六层，不是第五层。其父error.message为“The actual source generator did not complete: R496-current-C-zero-linear-three-level-source-generation-v1”。
 
@@ -107,20 +107,20 @@ index从零开始，故5是第六层，不是第五层。其父error.message为�
 
 ## 5. 后续步骤真实状态
 
-|原步骤|官方状态|原实际原因与范围|
-|---|---|---|
-|1–7|success|setup、checkout、namespace、runtime、容量元数据|
-|8|failure|第六层source-only列表收到JSON，退出2|
-|9–10|skipped|原provider/full-source绑定和整体AST未调用|
-|11–14|skipped|原五输入、78源、旧selection恢复、完整C生产未调用|
-|15–23|failure|相应wrapper进入后先读dispatch-request.json，文件不存在，退出1；原科学callee尚未启动|
-|24|success|只返回原C无result的小范围说明|
-|25–26|failure|原far、两phase必要入口缺dispatch，未生成正文|
-|27|failure|当前rules reader新view尚未生成，Python无法打开该文件，退出2|
-|28|skipped|mesh/M真实后继未启动|
-|29|failure|独立composition必要步骤仍缺dispatch，未返回其body|
-|30|failure|refinement220-request.json不存在，必要reader绑定退出1|
-|31|success|cleanup命令实际返回skip事件，并未删除payload|
+原步骤|官方状态|原实际原因与范围
+-|-|-
+1–7|success|setup、checkout、namespace、runtime、容量元数据
+8|failure|第六层source-only列表收到JSON，退出2
+9–10|skipped|原provider/full-source绑定和整体AST未调用
+11–14|skipped|原五输入、78源、旧selection恢复、完整C生产未调用
+15–23|failure|相应wrapper进入后先读dispatch-request.json，文件不存在，退出1；原科学callee尚未启动
+24|success|只返回原C无result的小范围说明
+25–26|failure|原far、两phase必要入口缺dispatch，未生成正文
+27|failure|当前rules reader新view尚未生成，Python无法打开该文件，退出2
+28|skipped|mesh/M真实后继未启动
+29|failure|独立composition必要步骤仍缺dispatch，未返回其body
+30|failure|refinement220-request.json不存在，必要reader绑定退出1
+31|success|cleanup命令实际返回skip事件，并未删除payload
 
 后续FileNotFoundError重复指向原临时namespace内dispatch-request.json。initialize形成的request220-derived205-dispatch.json与该正式dispatch文件不是同一文件；只有后续原binding成功才会写正式dispatch。本次前置失败，不能把派生合同存在当作正式运行绑定已经完成。
 

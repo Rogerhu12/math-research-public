@@ -32,15 +32,15 @@ R759/R761/R763本来就在物理世界坐标中：右握整个头逐点不动，
 
 [完整请求](../computations/run44-shared-rim-phase-request.json)与[完整交付](../computations/run44-complete-shared-rim-source-and-launch-delivery.json)列22个冻结科学输入（18个真实import、两导出和入口/参数），以及三个既有控制父件。新七件如下；所有物理父已在main实读留存，R763完整源为3985B/`dee28269b2031d5c5eb70caaf999f181adc5dbb6`。
 
-| 文件 | 字节 | SHA256 | Git blob |
-|---|---:|---|---|
-| scripts/resume_20261128/bent_shared_rim_phase.py | 15951 | `85eba7c076be5583e3da380bb418e909cd41aba5fac1564ec69036d942ab2a21` | `68e75f0335be5b5d0382cd58fb1a2e29d55c40b7` |
-| scripts/resume_20261128/bent_shared_rim_fields.py | 5952 | `1640e90ef01bb03cd99ae1fb866d66348ed8af33543685573f26c5a4572f1bf9` | `850c8a1f1f9df163d2d462ec8ba6e505151ee674` |
-| computations/bent-shared-rim-phase-design-v1.json | 5795 | `2bc4c956d286d273928e298c58bd0799974d751ae93d022a5d730170dfa8c6e2` | `c20ee9f91ea0f1eb664a1be4ab53aa71037c819c` |
-| scripts/resume_20261128/observe_bent_shared_rim_search.py | 17265 | `cdcb914a0caac5d16e7bb05a659bfaecd17362a745928285e7a4ab5d717b1879` | `0bb96a0c3338895e85e3b863c58cc68ebaa5294b` |
-| .github/workflows/visible-larger-run44-shared-rim-phase.yml | 4785 | `4ea24eb9ebbd702afecb1eff6cad3f4e5f5ee50ff012193c42c02067df80fe95` | `81a2d4b92582259e0ef45f9e3c6ebc69829b7d5f` |
-| computations/run44-shared-rim-phase-request.json | 23398 | `15724a14fa96ade39bbb9f50e554cc8ce1cbe3c5b347050d05bacfcaee98a39e` | `e40f8a76a2f05d81e7cfd3c50f03e25cf2489f12` |
-| computations/run44-complete-shared-rim-source-and-launch-delivery.json | 23181 | `41daf6f1af1cb12c2cdb2f4b194f61f0a2e5f8b41d220480e52e912aa816b1c5` | `6d7a6868566ad7b3a0de9f1c6abd5b0b3caa8adf` |
+文件|字节|SHA256|Git blob
+-|-:|-|-
+scripts/resume_20261128/bent_shared_rim_phase.py|15951|`85eba7c076be5583e3da380bb418e909cd41aba5fac1564ec69036d942ab2a21`|`68e75f0335be5b5d0382cd58fb1a2e29d55c40b7`
+scripts/resume_20261128/bent_shared_rim_fields.py|5952|`1640e90ef01bb03cd99ae1fb866d66348ed8af33543685573f26c5a4572f1bf9`|`850c8a1f1f9df163d2d462ec8ba6e505151ee674`
+computations/bent-shared-rim-phase-design-v1.json|5795|`2bc4c956d286d273928e298c58bd0799974d751ae93d022a5d730170dfa8c6e2`|`c20ee9f91ea0f1eb664a1be4ab53aa71037c819c`
+scripts/resume_20261128/observe_bent_shared_rim_search.py|17265|`cdcb914a0caac5d16e7bb05a659bfaecd17362a745928285e7a4ab5d717b1879`|`0bb96a0c3338895e85e3b863c58cc68ebaa5294b`
+.github/workflows/visible-larger-run44-shared-rim-phase.yml|4785|`4ea24eb9ebbd702afecb1eff6cad3f4e5f5ee50ff012193c42c02067df80fe95`|`81a2d4b92582259e0ef45f9e3c6ebc69829b7d5f`
+computations/run44-shared-rim-phase-request.json|23398|`15724a14fa96ade39bbb9f50e554cc8ce1cbe3c5b347050d05bacfcaee98a39e`|`e40f8a76a2f05d81e7cfd3c50f03e25cf2489f12`
+computations/run44-complete-shared-rim-source-and-launch-delivery.json|23181|`41daf6f1af1cb12c2cdb2f4b194f61f0a2e5f8b41d220480e52e912aa816b1c5`|`6d7a6868566ad7b3a0de9f1c6abd5b0b3caa8adf`
 
 普通公开push触发；固定Python3.12.14/NumPy2.3.5/SciPy1.17.0/JAX与JAXlib0.7.1，每库单线程、CPU64位。科学目录冻结trigger提交，发布main独立普通pull/rebase；2700秒真实pull并仅读根及课题README差异，记录读过SHA，变规立即遵守。NFF立即拉取整合再推，禁止force。原平台360分钟，没有新子进程截止或提前科学门。
 

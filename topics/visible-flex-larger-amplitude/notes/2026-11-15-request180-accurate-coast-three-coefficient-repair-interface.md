@@ -32,13 +32,13 @@ $[p_1,p_2,p_3,\theta_1,\theta_2,\theta_3,\eta_1,\eta_2,\eta_3]$，原词为：
 
 官方实际源 tuple：
 
-|项|固定实际值|
-|---|---|
-|run|43736208020|
-|source commit|1f2ec637430e5c6b27b1a93720e106539281a156|
-|compute job|132879253906|
-|原完整log bytes|1486048285|
-| 原完整log SHA256 | `4ab8c6d688a27869353bb428288d467502c7aed6ad8cd96140a6cfaea508aea2` |
+项|固定实际值
+-|-
+run|43736208020
+source commit|1f2ec637430e5c6b27b1a93720e106539281a156
+compute job|132879253906
+原完整log bytes|1486048285
+原完整log SHA256|`4ab8c6d688a27869353bb428288d467502c7aed6ad8cd96140a6cfaea508aea2`
 
 恢复器用官方 `GET /repos/Rogerhu12/math-research-public/actions/runs/...`、
 `actions/jobs/...` 和 `actions/jobs/.../logs`。
@@ -50,11 +50,11 @@ $[p_1,p_2,p_3,\theta_1,\theta_2,\theta_3,\eta_1,\eta_2,\eta_3]$，原词为：
 完整原流SHA仍包括所有这些原bytes。全部所选原分段按原index重建，并核原group/成员完整bytes/SHA，
 不是从哈希“恢复”正文。只保存下列3个完整必要原成员到当次RUNNER_TEMP：
 
-|原成员|bytes（含原LF）|SHA256|
-|---|---:|---|
-| original-input-binding.json | 62398 | `996593f3a615c3694596463c949990a4967cc5c5a1bf48b100fbc4e149e73e48` |
-| original-target-result.json | 105512 | `e5ec825f39c2f57aa6f04b46c56371b6876670a04ac7c5c9129bdcc80af2c619` |
-| original-construction-summary.json | 27207 | `6ff7fb33455be8dbc4eef1eb819a8f7b90329c8575c442dc810c83db13117fb8` |
+原成员|bytes（含原LF）|SHA256
+-|-:|-
+original-input-binding.json|62398|`996593f3a615c3694596463c949990a4967cc5c5a1bf48b100fbc4e149e73e48`
+original-target-result.json|105512|`e5ec825f39c2f57aa6f04b46c56371b6876670a04ac7c5c9129bdcc80af2c619`
+original-construction-summary.json|27207|`6ff7fb33455be8dbc4eef1eb819a8f7b90329c8575c442dc810c83db13117fb8`
 
 其中input保存原cut完整E/E_r/E_rr球、原C实际binding、全部定义字段SHA；
 construction的 `actual_recipe` 保存原完整recipe。definition正文没有假定存在于旧小摘要中。
@@ -145,16 +145,16 @@ coast已出现一个足够严格反证可停止该候选，但把尚未访问的
 
 selected保存：
 
-|字段|实际含义|
-|---|---|
-|nine_parameters_exact|完整九个准确有理词，非仅coast三项|
-|beta_exact|本次实际选中共同缩放|
-|recipe / accurate_definition|两个实际新文件的basename、bytes、SHA|
-|factory_source_sha256 / new_selection_source_sha256|原定义函数与当前选择器身份|
-|continuous_model_schema|原准确R323 family schema|
-|semantic_C_remains_original_all_root_family|原全部许可C根族责任|
-|full_length_expression_unchanged|长度表达式没有以新参数重定义|
-|binary64_projection|每项准确词、真实double词及是否逐词精确可表|
+字段|实际含义
+-|-
+nine_parameters_exact|完整九个准确有理词，非仅coast三项
+beta_exact|本次实际选中共同缩放
+recipe / accurate_definition|两个实际新文件的basename、bytes、SHA
+factory_source_sha256 / new_selection_source_sha256|原定义函数与当前选择器身份
+continuous_model_schema|原准确R323 family schema
+semantic_C_remains_original_all_root_family|原全部许可C根族责任
+full_length_expression_unchanged|长度表达式没有以新参数重定义
+binary64_projection|每项准确词、真实double词及是否逐词精确可表
 
 输出文件为
 `selected-accurate-nine-recipe.json` 和 `selected-accurate-nine-definition.json`。
@@ -176,16 +176,16 @@ $Q(\operatorname{binary64}(p_i))-p_i$；`binary64_word` 为小端double的16个h
 
 ## 6. 资源、真实规则与失败读回
 
-|阶段|明确资源|
-|---|---|
-|官方旧log流式恢复|600 s，完整1486048285 B；workflow15 min|
-|新科学总clock|900 s，从源/定义重建开始|
-|其余418片|最多300 s、65536节点|
-|每个coast候选|最多8192节点；共用科学剩余clock|
-|二分深度|28|
-|sqrt外包|原256bits|
-|science workflow step / job|25 min / 55 min|
-|always必要读回 / report|8 min / 10 min|
+阶段|明确资源
+-|-
+官方旧log流式恢复|600 s，完整1486048285 B；workflow15 min
+新科学总clock|900 s，从源/定义重建开始
+其余418片|最多300 s、65536节点
+每个coast候选|最多8192节点；共用科学剩余clock
+二分深度|28
+sqrt外包|原256bits
+science workflow step / job|25 min / 55 min
+always必要读回 / report|8 min / 10 min
 
 clock在受控节点/阶段检查，不能保证单次大有理运算恰在截止瞬间中断。
 workflow还有独立墙钟上限；外部取消或规则停止后只按实际留存progress返回partial，
@@ -239,12 +239,12 @@ python geometry_20261115_accurate_coast_three_coefficient_repair.py \
   --out "$RUNNER_TEMP/visible-accurate-coast-repair180/science"
 ```
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-| 恢复 | root_20261115_restore_actual165_coast_inputs.py | 12957 | `630c288e45efa1f1f6649e9a9588f2dc7d01aea64e7fc9544107c83925f69ee2` |
-| 科学 | geometry_20261115_accurate_coast_three_coefficient_repair.py | 33533 | `595bf01cd89690629ca167d5be9d674951d9959d7fd61717a296ecbd3fcd8c4c` |
-| 请求 | public-accurate-coast-three-coefficient-repair-request.json | 16925 | `3df438b87ecdd659b7796169d50f84d7daa9e0d02280d3ae5007fa45b212e954` |
-| 工作流 | visible-larger-public-accurate-coast-three-coefficient-repair.yml | 20757 | `ee7044e4ab7181d46c92b8cdb1a70b0c8c692e6c017ecff0e47667b8a02d4c66` |
+角色|basename|bytes|SHA256
+-|-|-:|-
+恢复|root_20261115_restore_actual165_coast_inputs.py|12957|`630c288e45efa1f1f6649e9a9588f2dc7d01aea64e7fc9544107c83925f69ee2`
+科学|geometry_20261115_accurate_coast_three_coefficient_repair.py|33533|`595bf01cd89690629ca167d5be9d674951d9959d7fd61717a296ecbd3fcd8c4c`
+请求|public-accurate-coast-three-coefficient-repair-request.json|16925|`3df438b87ecdd659b7796169d50f84d7daa9e0d02280d3ae5007fa45b212e954`
+工作流|visible-larger-public-accurate-coast-three-coefficient-repair.yml|20757|`ee7044e4ab7181d46c92b8cdb1a70b0c8c692e6c017ecff0e47667b8a02d4c66`
 
 新两源均独立文件，旧21源完全不改。没有修改179、178或任何既有科学预算/接受标准。
 工作流只监听新 `computations/public-accurate-coast-three-coefficient-repair-request.json`，未派发未来run。

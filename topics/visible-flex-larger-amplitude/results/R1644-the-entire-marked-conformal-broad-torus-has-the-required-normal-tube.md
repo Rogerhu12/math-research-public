@@ -37,11 +37,11 @@ The contact tests use positions $(1+u)g+Ev$ in the original uncentered spatial f
 
 The first native certificate partition uses 32 focal and 32 contact words. Its full first passes and their refinements prove both signs of every focal box in 30 words and of every contact box in 31 words. The three partly covered words retain their exact dyadic complement. A second native calculation starts from those original complements, verified against the byte length and SHA-256 of each original archive. Its 27 disjoint index classes partition those complements. It certifies
 
-| Initial word | Original cells still open | New disjoint classes | Cells verified after subdivision | Cells still open |
-| --- | ---: | ---: | ---: | ---: |
-| Focal 1 | 3,059 | 8 | 3,218 | 0 |
-| Focal 3 | 4,951 | 12 | 5,392 | 0 |
-| Contact 3 | 3,152 | 7 | 12,332 | 0 |
+Initial word|Original cells still open|New disjoint classes|Cells verified after subdivision|Cells still open
+-|-:|-:|-:|-:
+Focal 1|3,059|8|3,218|0
+Focal 3|4,951|12|5,392|0
+Contact 3|3,152|7|12,332|0
 
 Here a focal cell covers an interval of time, normalized longitude and speed fraction, and the entire continuous material meridian by interval integration. A contact cell also includes the second angular interval, both continuous meridians, and the indicated relative quarter and offset sign. Each accepted parent or child covers a closed rectangle. Bisection is at the dyadic midpoint in a single active variable, retaining both halves. The continuation verifies for each class the equality of the input volume and the sum of accepted and outstanding volumes as exact integers in units of $2^{-144}$. The outstanding cell lists are all empty. Thus the interval tests above hold throughout the strip, including all shared boundaries.
 

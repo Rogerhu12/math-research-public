@@ -4,11 +4,11 @@
 
 Only the three generated reports below leave the current tree. They contain source-composition/AST records, no accepted numerical state, independent input, physical field, or solver result. Every original program, parameter, generated adapter program, retained historical inventory, resource observation, canonical winner, active/unknown parent and numerical final state remains. The complete reports are still available at historical commit `60321451c058c6a51da58c37ae5ec6f2d1145f74`; their current bytes were checked before removal.
 
-| File in this notes directory | Bytes | SHA-256 |
-|---|---:|---|
-| `2026-11-12-strong-cached-pulse-actual-source-prepared.json` | 20524 | `22d60ee742920f33918833eaad6d7902f985436bc85ea8dacbed82f25f212b22` |
-| `2026-11-12-strong-pulse-actual-source-prepare-r1.json` | 16637 | `b46cd8284cfb289aa7fedfdba188dc29857d1a775c26676bfa75f0b39aef7b02` |
-| `2026-11-13-strong-initial-laws-geometry-source-prepare.json` | 17738 | `621ec2fa05cd808236d0495d74484aef8a941b811f28af5c514d974a6f56af56` |
+File in this notes directory|Bytes|SHA-256
+-|-:|-
+`2026-11-12-strong-cached-pulse-actual-source-prepared.json`|20524|`22d60ee742920f33918833eaad6d7902f985436bc85ea8dacbed82f25f212b22`
+`2026-11-12-strong-pulse-actual-source-prepare-r1.json`|16637|`b46cd8284cfb289aa7fedfdba188dc29857d1a775c26676bfa75f0b39aef7b02`
+`2026-11-13-strong-initial-laws-geometry-source-prepare.json`|17738|`621ec2fa05cd808236d0495d74484aef8a941b811f28af5c514d974a6f56af56`
 
 ## Genuine producer replays
 
@@ -20,11 +20,11 @@ For geometry the directory is `/workspace/scratch/d1aa462cfc02/geometry-work`. W
 
 All three jobs succeeded. Their real logs and producer stdout were read; no physical BVP was claimed or needed for these source-only reports.
 
-| Case | Run / job | Artifact | ZIP bytes / SHA-256 |
-|---|---|---|---|
-| Cached pulse | 47587724620 / 145886603850 | 15960698372 | 5764 / `212b5b650d1430a820d7aa1b5f2325cf2fdec75ab9ff2e816586c0afed596e2c` |
-| Pulse | 47587724673 / 145886604163 | 15960849127 | 5158 / `2e8cfb29904f8ab0655a35721e6aa445c01253d1e39baf40133ffa58160ae9c9` |
-| Geometry | 47587724673 / 145886603900 | 15960384933 | 4913 / `0a098d7a5c57336a41f1492884433aa7f0d2ab0f34db5bae43da525f7bb1917e` |
+Case|Run / job|Artifact|ZIP bytes / SHA-256
+-|-|-|-
+Cached pulse|47587724620 / 145886603850|15960698372|5764 / `212b5b650d1430a820d7aa1b5f2325cf2fdec75ab9ff2e816586c0afed596e2c`
+Pulse|47587724673 / 145886604163|15960849127|5158 / `2e8cfb29904f8ab0655a35721e6aa445c01253d1e39baf40133ffa58160ae9c9`
+Geometry|47587724673 / 145886603900|15960384933|4913 / `0a098d7a5c57336a41f1492884433aa7f0d2ab0f34db5bae43da525f7bb1917e`
 
 Artifacts contain the reproduced reports, true stdout, and the consumer-reference list. The pinned source commands remain sufficient if artifacts expire.
 

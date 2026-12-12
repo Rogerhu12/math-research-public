@@ -21,12 +21,12 @@
 
 四数学输入从原历史 commit 8bd267107cc8710d371f3b62c02986655ac965b0 精确恢复：
 
-|输入|原 bytes|原 SHA256|
-|---|---:|---|
-|accepted.json.gz|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|prepared.json.gz|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
-|tail-anchor.json.gz|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
-|tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+输入|原 bytes|原 SHA256
+-|-:|-
+accepted.json.gz|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+prepared.json.gz|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
+tail-anchor.json.gz|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
+tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
 
 e788 的零尾 J 仅用于未接受初猜，不替当前 $H$ 的真实尾响应。原 T112 config 无 initialCheckpoint；modes112、spacing2、quadrature2048、solveTolerance $2\cdot10^{-9}$、maxIterations32 均原字面。
 
@@ -59,13 +59,13 @@ $D C_i$ 来自原独立 Gram 标量及全部225项 literal-table 组合，不用
 
 原实际生产模块：
 
-|原文件|SHA256|本次作用|
-|---|---|---|
-| 78718-tail-fourier-root-momentum.mjs | cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88 | 可选成功/失败 root tape；不改原 $F,C$、停止、试步或 solve 数值正文 |
-|78718-tail-fourier-root-split-engine.mjs|a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372|明确包入新完整变分 engine|
-|f6tail_momentum_split_flux.mjs|5d77ca058adb634547c91998002eeffb9de5395a9e1e130f7edd4fa65014f578|原 split RHS 的值仍原调用；新切向微分同式|
-|78718-tail-tangent-core.mjs|ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|原 evaluate/32×10/阈值/终检；当前修正入口接原 R273|
-|78718-prefix-tail-tangent-fourier-worker.mjs|36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a|原协议、warm、last、响应及额外来源/失败标量记录|
+原文件|SHA256|本次作用
+-|-|-
+78718-tail-fourier-root-momentum.mjs|cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88|可选成功/失败 root tape；不改原 $F,C$、停止、试步或 solve 数值正文
+78718-tail-fourier-root-split-engine.mjs|a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372|明确包入新完整变分 engine
+f6tail_momentum_split_flux.mjs|5d77ca058adb634547c91998002eeffb9de5395a9e1e130f7edd4fa65014f578|原 split RHS 的值仍原调用；新切向微分同式
+78718-tail-tangent-core.mjs|ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|原 evaluate/32×10/阈值/终检；当前修正入口接原 R273
+78718-prefix-tail-tangent-fourier-worker.mjs|36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a|原协议、warm、last、响应及额外来源/失败标量记录
 
 Node 实际顺序是已有 capacity import → 新 finite-trace loader → 新 R273 correction hook → 原 worker/config。base client 原八项启动合同仍真实核对；不会因只改标签而漏装 loader。原1cdf协议复制为独立有名 source，仅增加明确身份及新文件闭包；其 complete response、cache/audited request 行为保留。
 
@@ -100,16 +100,16 @@ $H(s)$ 仍先真 $H=0$，首正 $s=1/64$；接受后增量乘2、上限1/4；最
 
 ## 7. 原接受门和资源计划
 
-|层|原配置/预算|真正责任|
-|---|---|---|
-| 全部物理场 | $M=112,N=2048$；material/physical angles4096 | 完整高109、core112、全部physical/mean和设计参数 |
-|增广 BVP|每 node453；left341/right112；max_nodes1200|原全部方程与边界，非降维替身|
-|fullDN|outer8、原inner17|原域、RMS、merit和全部原接受条件|
-| 原 native | max32方向，每轮原10档 | 原 $2\cdot10^{-9}$、D/S/A、strict residual下降 |
-| 原误差门 | collocation $10^{-6}$、BC $10^{-11}$、FD $5\cdot10^{-5}$ | 不放宽、不另加数值对拍或诊断门 |
-|R273|eta1、2 workers、2GiB factor|原完整系统及实际global remaining时间|
-| 科学总墙钟 | 18000秒 | 从 runner 启动科学 child 前计，包括初猜、preflight、全部 $H$/J/QR/FD/fullDN/audit |
-|Actions|science step330分钟、compute job350分钟|停止/读回/清理必须明确，不能声称资源上限保证全部32完成|
+层|原配置/预算|真正责任
+-|-|-
+全部物理场|$M=112,N=2048$；material/physical angles4096|完整高109、core112、全部physical/mean和设计参数
+增广 BVP|每 node453；left341/right112；max_nodes1200|原全部方程与边界，非降维替身
+fullDN|outer8、原inner17|原域、RMS、merit和全部原接受条件
+原 native|max32方向，每轮原10档|原 $2\cdot10^{-9}$、D/S/A、strict residual下降
+原误差门|collocation $10^{-6}$、BC $10^{-11}$、FD $5\cdot10^{-5}$|不放宽、不另加数值对拍或诊断门
+R273|eta1、2 workers、2GiB factor|原完整系统及实际global remaining时间
+科学总墙钟|18000秒|从 runner 启动科学 child 前计，包括初猜、preflight、全部 $H$/J/QR/FD/fullDN/audit
+Actions|science step330分钟、compute job350分钟|停止/读回/清理必须明确，不能声称资源上限保证全部32完成
 
 runner 将同一 monotonic absolute deadline 传给 child；本实际 Linux Python time.monotonic 与 Node process.hrtime 所用时钟口径明确。新方向循环周期性检查此 deadline，原 R273仍按当时剩余量 clip并保原60秒transport余量。wrapper到时停止自己创建的新session；18000秒没有排除首次当前J或前置preflight费用。
 
@@ -186,23 +186,23 @@ runner完整diff相对已真实172的442ab034，未带172的额外secant科学�
 
 除workflow进 .github/workflows/ 外，下表全部源与配方/request进 topics/visible-flex-larger-amplitude/computations/。七旧预览或带多余末LF版本均由表中精确bytes/SHA替代；表中的blob只创建对象，不移动ref。
 
-|文件|Bytes|SHA256|Git blob|
-|---|---:|---|---|
-|geometry_20261115_original64_finite_trace_variation.mjs|11427|742ab15a2168084167eeab9879a074ee1cd586d33f324e837223134a8cbf9705|74f63fd0b40e095508de840700ad3bbc002ef7b6|
-|geometry_20261115_original64_finite_trace_flow.mjs|9248|a7a90668a7d2f4df93e0bd03d665f439dab2fb2461bedf544725cd01c2a7b470|91552a0e5820bb0fa98d1effac0a5cd258ba2ecf|
-|geometry_20261115_original64_finite_trace_loader.mjs|10180|55b2a4a344ae2eb7d78f26b7954b20f9cbe4e4969588bf3a236e7828d6f299ae|a8b8bf2cf0af4fa16ebf414bcd10e9041b7a42bd|
-|exact_20261115_original64_finite_trace_tail_base.py|19972|4f22690b9b72c8b2eaee919200b5329cd74342a9394ec8aaa49c0e8e10e18999|79a06327478ace5cc78d51edc3218f97982fd815|
-|geometry_20261115_finite_trace_r273_tail_client_hook.mjs|53723|53d614393600affd5e4778c4966b94de0cf3dde14883d4b9bb616e33d604e123|6da913352c5a26403144d7e38f44ee5fdacdea7f|
-|geometry_20261115_finite_trace_r273_tail_client.py|20168|b5dd4d8171e1f7452eba036d0c6518b76176bcc4420ba84c4e8d7357a143a2c8|56906451cdce14de4b77e987ad44bd3cff26a647|
-|exact_20261115_finite_trace_r273_current576_system.py|29153|e78b220aa620c45fbc6c4719915a89af61e8afeb3599b272575e999de374d27c|f21a310bc8abad5dbf30051cce7a87caf2aea041|
-|exact_20261115_finite_trace_r273_current576_chain_qr.py|21967|c0997c9eee50ca96f2e50785251dec966cb5560a541dfc15c9fedd423911d309|0b90bfae3b855acd46e23bee054ab8e63141f5b2|
-|geometry_20261115_finite_trace_r273_height_path.py|23915|1194400acb9060e913e1fd8746b8fefa631b4e5cdd17c030564cafa1166d55af|523807f0ccb8ffc1ab985956abd5f55f52a125d0|
-|geometry_20261115_six_control_finite_trace_r273_full112.py|48523|b468c64860272c35f523bcfc52e36ada0833e003a586eeb1e21ae574fe95df48|3ee795dff597d0a5bba3925a88d934c35afc6ef1|
-|root_20261115_six_control_finite_trace_r273_run.py|14387|55acd82e3f0585ffce63911851fe4b5e65cb537de8b7c0baf7a32e150789d8e4|682c3f860daa33ae3c294c83a0496e077bb32c2b|
-|root_20261115_six_control_finite_trace_r273_scalar_readout.py|38967|b6d22546b7258e0dc23f016238d7e0ed4769fa35f602d3db503f49f6ca45bbd9|7fef7ee139c709d7e47c3a1a0a04b4b684207d29|
-|actual119-batch3-finite-trace195-lambda0p001-recipe.json|7985|70145aca5431029987f5c79d9fcd9830e5a4112c1e17d5626a9a2a139e93f124|b9d828ef68c520e48a710e8cdcd360f337bc72eb|
-|public-six-control-finite-trace-r273-request.json|33381|fd65aeff4517f481f1a78ad23c2b3514c9df6ec58c433d693788de5df000787b|fb5b27de14e7dab1ab6d3803d227d30122b67563|
-|visible-larger-public-six-control-finite-trace-r273.yml|29958|0a18de732a08670b8a65c4ab61436655396066081aa7fba057fbddc9c507e4c2|f6503b0a2335c1449810e89238097c9135c791d2|
+文件|Bytes|SHA256|Git blob
+-|-:|-|-
+geometry_20261115_original64_finite_trace_variation.mjs|11427|742ab15a2168084167eeab9879a074ee1cd586d33f324e837223134a8cbf9705|74f63fd0b40e095508de840700ad3bbc002ef7b6
+geometry_20261115_original64_finite_trace_flow.mjs|9248|a7a90668a7d2f4df93e0bd03d665f439dab2fb2461bedf544725cd01c2a7b470|91552a0e5820bb0fa98d1effac0a5cd258ba2ecf
+geometry_20261115_original64_finite_trace_loader.mjs|10180|55b2a4a344ae2eb7d78f26b7954b20f9cbe4e4969588bf3a236e7828d6f299ae|a8b8bf2cf0af4fa16ebf414bcd10e9041b7a42bd
+exact_20261115_original64_finite_trace_tail_base.py|19972|4f22690b9b72c8b2eaee919200b5329cd74342a9394ec8aaa49c0e8e10e18999|79a06327478ace5cc78d51edc3218f97982fd815
+geometry_20261115_finite_trace_r273_tail_client_hook.mjs|53723|53d614393600affd5e4778c4966b94de0cf3dde14883d4b9bb616e33d604e123|6da913352c5a26403144d7e38f44ee5fdacdea7f
+geometry_20261115_finite_trace_r273_tail_client.py|20168|b5dd4d8171e1f7452eba036d0c6518b76176bcc4420ba84c4e8d7357a143a2c8|56906451cdce14de4b77e987ad44bd3cff26a647
+exact_20261115_finite_trace_r273_current576_system.py|29153|e78b220aa620c45fbc6c4719915a89af61e8afeb3599b272575e999de374d27c|f21a310bc8abad5dbf30051cce7a87caf2aea041
+exact_20261115_finite_trace_r273_current576_chain_qr.py|21967|c0997c9eee50ca96f2e50785251dec966cb5560a541dfc15c9fedd423911d309|0b90bfae3b855acd46e23bee054ab8e63141f5b2
+geometry_20261115_finite_trace_r273_height_path.py|23915|1194400acb9060e913e1fd8746b8fefa631b4e5cdd17c030564cafa1166d55af|523807f0ccb8ffc1ab985956abd5f55f52a125d0
+geometry_20261115_six_control_finite_trace_r273_full112.py|48523|b468c64860272c35f523bcfc52e36ada0833e003a586eeb1e21ae574fe95df48|3ee795dff597d0a5bba3925a88d934c35afc6ef1
+root_20261115_six_control_finite_trace_r273_run.py|14387|55acd82e3f0585ffce63911851fe4b5e65cb537de8b7c0baf7a32e150789d8e4|682c3f860daa33ae3c294c83a0496e077bb32c2b
+root_20261115_six_control_finite_trace_r273_scalar_readout.py|38967|b6d22546b7258e0dc23f016238d7e0ed4769fa35f602d3db503f49f6ca45bbd9|7fef7ee139c709d7e47c3a1a0a04b4b684207d29
+actual119-batch3-finite-trace195-lambda0p001-recipe.json|7985|70145aca5431029987f5c79d9fcd9830e5a4112c1e17d5626a9a2a139e93f124|b9d828ef68c520e48a710e8cdcd360f337bc72eb
+public-six-control-finite-trace-r273-request.json|33381|fd65aeff4517f481f1a78ad23c2b3514c9df6ec58c433d693788de5df000787b|fb5b27de14e7dab1ab6d3803d227d30122b67563
+visible-larger-public-six-control-finite-trace-r273.yml|29958|0a18de732a08670b8a65c4ab61436655396066081aa7fba057fbddc9c507e4c2|f6503b0a2335c1449810e89238097c9135c791d2
 
 
 本接口的存放路径为 notes/2026-11-15-request195-original64-finite-trace-r273-complete112-interface.md。源/配方/workflow是可重算工作的可执行定义；本接口不保存raw、不给未来成功回执，也不要求另一个fixture或独立审核门才能执行已授权195。

@@ -32,11 +32,11 @@ SHA256 e805446d14713957dd67e715d9d28193c14c20002e00b0a1ace2e4ac1c03dd80
 [0.057323451817869575, 0.002679377797021207, -0.11058649307511116]
 ```
 
-| 角色 | 原文件与字节 | 完整SHA256 |
-|---|---|---|
-| 同schema续接 | `geometry_20261115_small_core_damped_resume.py`，15452 B | `ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a` |
-| 原列缩放正阻尼方向 | `geometry_20261115_small_core_damped_search.py`，13733 B | `1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728` |
-| 原三方程及最终检查 | `geometry_20261114_small_core_resonance.py`，25799 B | `3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5` |
+角色|原文件与字节|完整SHA256
+-|-|-
+同schema续接|`geometry_20261115_small_core_damped_resume.py`，15452 B|`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
+原列缩放正阻尼方向|`geometry_20261115_small_core_damped_search.py`，13733 B|`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`
+原三方程及最终检查|`geometry_20261114_small_core_resonance.py`，25799 B|`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`
 
 全部70源pin、四原数学输入、runtime、原78公共源恢复和proofs与87逐值相同。accepted96、prepared112、真实T112零锚和原配置的完整公开路径、字节、SHA保存在新request中。publisher仍是 `root_20261114_publish_actions.py` / `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`；不修改其大小界限或普通同步规则。
 
@@ -81,10 +81,10 @@ python -u geometry_20261115_small_core_damped_resume.py
 
 ## 5. 唯一发布目标与完整diff
 
-| 草稿basename | 既有仓库目标 | 字节 / SHA256 |
-|---|---|---|
-| `visible-larger-public-small-core-resonance.yml` | `.github/workflows/visible-larger-public-small-core-resonance.yml` | 15267 / `aba91c0d4e94d8576484fccc4420482a97ace6bd6ed715af67af5861bff89271` |
-| `public-small-core-resonance-request.json` | `topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json` | 19213 / `016ee1e1bd39bceb8b498de32f69a564c6f66d10cc8886635d9465a9cd772e54` |
+草稿basename|既有仓库目标|字节 / SHA256
+-|-|-
+`visible-larger-public-small-core-resonance.yml`|`.github/workflows/visible-larger-public-small-core-resonance.yml`|15267 / `aba91c0d4e94d8576484fccc4420482a97ace6bd6ed715af67af5861bff89271`
+`public-small-core-resonance-request.json`|`topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json`|19213 / `016ee1e1bd39bceb8b498de32f69a564c6f66d10cc8886635d9465a9cd772e54`
 
 只更新这一个既有workflow及其原computations request trigger，不新建第二派发入口。原单job、60分钟job预算、45分钟科学预算、concurrency、单线程BLAS、Python3.12.14/numpy2.3.5/scipy1.17.0/python-flint0.9.0及全部action pins保持。
 

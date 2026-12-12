@@ -2,16 +2,16 @@
 
 **Numerical result.** The open height interval $.073<z<.323$ survives the same whole-sphere screen at eight positive times on the finest of three independent material grids. At each observed point within that interval the actual K is below $-.05$ and both physically unit asymptotic directions satisfy $|dz(v)|>.05$. The table gives the largest surviving band at each time in this screen. The final column is the smaller of the two signed products $dx(v)dz(v)$ over the long native-material ring sampled with $K<-.03$.
 
-| Time | Padded height interval ($K<-.05$) | Lowest signed product on $[.262153,1.548275]$ |
-|---|---|---:|
-| 0.01953125 | $(0.072358,0.410367)$ | 0.1179811 |
-| 0.015225383132953851 | $(0.072358,0.410489)$ | 0.1155866 |
-| 0.0234375 | $(0.072358,0.410253)$ | 0.1201818 |
-| 0.125 | $(0.072359,0.406549)$ | 0.1877361 |
-| 0.2730435313490123 | $(0.072359,0.398550)$ | 0.3263391 |
-| 0.51953125 | $(0.072360,0.378942)$ | 0.4765334 |
-| 0.7566990905482439 | $(0.072360,0.353911)$ | 0.1930960 |
-| 1 | $(0.072360,0.323562)$ | 0.0498844 |
+Time|Padded height interval ($K<-.05$)|Lowest signed product on $[.262153,1.548275]$
+-|-|-:
+0.01953125|$(0.072358,0.410367)$|0.1179811
+0.015225383132953851|$(0.072358,0.410489)$|0.1155866
+0.0234375|$(0.072358,0.410253)$|0.1201818
+0.125|$(0.072359,0.406549)$|0.1877361
+0.2730435313490123|$(0.072359,0.398550)$|0.3263391
+0.51953125|$(0.072360,0.378942)$|0.4765334
+0.7566990905482439|$(0.072360,0.353911)$|0.1930960
+1|$(0.072360,0.323562)$|0.0498844
 
 **What was checked.** Reconstruct the true R2151 fine position and its second fundamental form. On both shoulder and regularized disk charts, diagonalize the second form relative to the fixed reference frame and normalize each resulting null tangent with the actual moving Gram. On $(149+111)\times131$, $(261+193)\times223$, and $(389+279)\times317$ grids mark every cell incident to a vertex failing either curvature or directional threshold. Remove the entire interval spanned by that bad cell's four corner heights, expanded at each end by $30\%$ of its range and $10^{-12}$. Include the reflected lower hemisphere before taking the complementary height intervals. The independent material-ring test keeps rows where every longitude passes the curvature and signed-product thresholds. These finite-grid screens locate possible supports for $P-\chi(z)e_z$ and $P-\chi(x)e_z$. R2299 gives a directed whole-material theorem for the latter at two times.
 

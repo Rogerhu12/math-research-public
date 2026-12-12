@@ -10,15 +10,15 @@ actual184 已终态。它确实恢复了 actual180 的真实选点，逐原字�
 
 官方身份：
 
-|项目|原值|
-|---|---|
-|run|43756949463|
-|source|`cd4598157eaeae933a3c04cbef986c146c902908`|
-|workflow|`.github/workflows/visible-larger-public-selected-coast-current-C-full453.yml`|
-|compute job|132943014084，failure|
-|report job|132961435880，failure|
-|创建 / 更新|2026-11-15 20:14:37Z / 21:18:04Z|
-|request|59,665 B / `867fbe70943feb4fb6208849abe2ca84d4f8e88baa45c28f14ee27c0ee9ae17f`|
+项目|原值
+-|-
+run|43756949463
+source|`cd4598157eaeae933a3c04cbef986c146c902908`
+workflow|`.github/workflows/visible-larger-public-selected-coast-current-C-full453.yml`
+compute job|132943014084，failure
+report job|132961435880，failure
+创建 / 更新|2026-11-15 20:14:37Z / 21:18:04Z
+request|59,665 B / `867fbe70943feb4fb6208849abe2ca84d4f8e88baa45c28f14ee27c0ee9ae17f`
 
 [官方运行](https://github.com/Rogerhu12/math-research-public/actions/runs/43756949463)。compute 的 source/input 绑定、选点恢复、C、cut、factory、deep 均成功；step17 物理 far 传播和依赖它的 step18 BVP 步骤 failure。后续四个必要结果读回步骤及临时清理均 success。report 保留 compute 的失败状态，不把读回成功改成科学成功。
 
@@ -26,20 +26,20 @@ actual184 已终态。它确实恢复了 actual180 的真实选点，逐原字�
 
 本读者各取一次官方 connector 返回的完整 compute/report 文本；以下日志身份是该返回文本重新按 UTF-8 编码的字节身份，不冒称未解码 HTTP 原响应身份：
 
-|原日志|UTF-8 bytes|SHA256|
-|---|---:|---|
-|compute132943014084|502493|`ffa6904707466673e65494d7bbc20dc0f9cd6a58edf2a8c4f8180aa71616c528`|
-|report132961435880|230121|`de6542bb40828ea9e748c5c6176238d4ca44c26a92263462bd5519feb5fcf993`|
+原日志|UTF-8 bytes|SHA256
+-|-:|-
+compute132943014084|502493|`ffa6904707466673e65494d7bbc20dc0f9cd6a58edf2a8c4f8180aa71616c528`
+report132961435880|230121|`de6542bb40828ea9e748c5c6176238d4ca44c26a92263462bd5519feb5fcf993`
 
 解析只在物理行起点剥离一个可证运输 BOM 与时间戳；原日志字符串未改。以下五帧均来自唯一真实非 ANSI 的 BEGIN/END 标记，不使用 report 的环境变量回显。每帧正文与 compute 中对应原 JSON 行逐字相等；只做原文本、JSON 字段、计数和 SHA 工作。
 
-|必要帧|正文 bytes，不含分隔 LF|SHA256|
-|---|---:|---|
-|SCALAR_SUMMARY|30402|`8cf025dc1bf45750b896413ab115b5a71a39ba887cb5a8e2234362e377d7db72`|
-|CUT_TWOJET_SUMMARY|5829|`ae86b7ffb42c81f9ebd0ac48081244213ba087f383d07bcbc4b976cb4c857004`|
-|FAR_SUMMARY|7326|`bec745684412aa90dfc05e4c83b7262b866cfa74238fda1ade6f9f87477ee9d9`|
-|CONSTRUCTION_SUMMARY|45753|`9898165cc12cbf1df8e10d4fd08b4d7a07a9e16c463da3931687f16d8a15dc6b`|
-|BVP_SUMMARY|21344|`09927f49d78b33bd8070f6d6c62ed0c63a3d77f7e661b63325472518f7aff7ac`|
+必要帧|正文 bytes，不含分隔 LF|SHA256
+-|-:|-
+SCALAR_SUMMARY|30402|`8cf025dc1bf45750b896413ab115b5a71a39ba887cb5a8e2234362e377d7db72`
+CUT_TWOJET_SUMMARY|5829|`ae86b7ffb42c81f9ebd0ac48081244213ba087f383d07bcbc4b976cb4c857004`
+FAR_SUMMARY|7326|`bec745684412aa90dfc05e4c83b7262b866cfa74238fda1ade6f9f87477ee9d9`
+CONSTRUCTION_SUMMARY|45753|`9898165cc12cbf1df8e10d4fd08b4d7a07a9e16c463da3931687f16d8a15dc6b`
+BVP_SUMMARY|21344|`09927f49d78b33bd8070f6d6c62ed0c63a3d77f7e661b63325472518f7aff7ac`
 
 原四个文件型摘要含末 LF，分别为 CUT 5830 B/`c073414965b4c37e8dcc9933379ed778231fe8c2857018034391faf4ed340211`、FAR 7327 B/`d288ed07d9c87248eaf796947582e2b19c8f923fddf6dc0e5847a5c5b7b39636`、CONSTRUCTION 45754 B/`a70cf5fd490845b30381105063b9aeadf3d8e784a6166ccbe12fdb97a79743d1`、BVP 21345 B/`306859d4322e814e566bebaf3d2411a8ff8d87695dd7f110f0634778dcfc84a1`。SCALAR 原身份即表内无 LF 正文。两种口径不混用。
 
@@ -49,16 +49,16 @@ actual184 已终态。它确实恢复了 actual180 的真实选点，逐原字�
 
 作业 source 绑定实际列出并核对74份源。关键运行身份：
 
-|源|SHA256|
-|---|---|
-|selected coast pipeline，41412 B|`9feed8bac1dea852d3f41e379367f2221c90640d09832754ea7b110a49f27fe9`|
-|selected reconstruction，16759 B|`ba8fb7f317550018511d60b8103a1ddef030573876e9da2fa45d2f8830db9162`|
-|语义 BVP 输入 adapter，34871 B|`e5ab2a8cd5e6f787b9ef37121b1adfba9ea3236ee227b93f31f1f78577b494f2`|
-|原 continuous C producer|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
-|原 v3 factory|`0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e`|
-|R380 Prüfer kernel，93880 B|`250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122`|
-|当前物理 far sampler，63337 B|`2edb99a3fd67c085a88f5bc3201e6e6e210da9b029ce97d3eab91b246cc215f5`|
-|必要 BVP reader，50754 B|`4cefd4a8860b75f30ac590a38ff12fb06c0afd64f49586465cc8a31617b7d4e1`|
+源|SHA256
+-|-
+selected coast pipeline，41412 B|`9feed8bac1dea852d3f41e379367f2221c90640d09832754ea7b110a49f27fe9`
+selected reconstruction，16759 B|`ba8fb7f317550018511d60b8103a1ddef030573876e9da2fa45d2f8830db9162`
+语义 BVP 输入 adapter，34871 B|`e5ab2a8cd5e6f787b9ef37121b1adfba9ea3236ee227b93f31f1f78577b494f2`
+原 continuous C producer|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+原 v3 factory|`0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e`
+R380 Prüfer kernel，93880 B|`250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122`
+当前物理 far sampler，63337 B|`2edb99a3fd67c085a88f5bc3201e6e6e210da9b029ce97d3eab91b246cc215f5`
+必要 BVP reader，50754 B|`4cefd4a8860b75f30ac590a38ff12fb06c0afd64f49586465cc8a31617b7d4e1`
 
 五个历史原输入均从固定公共历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复，分别是原 ledger ready、config、stored ready、accepted core 与完整453 seed。其 SHA 依次为：
 
@@ -122,19 +122,19 @@ cut 二阶读者完整消费所选唯一原 point leaf，`point_twojet_enclosure
 
 本次原记录：
 
-|范围|processed nodes|passed leaves|unresolved / unvisited|elapsed seconds|
-|---|---:|---:|---|---:|
-|base domain|485|452|0 / 0|0.26308446700022614|
-|当前九参数 domain|3273|1846|0 / 0|27.843178126999646|
+范围|processed nodes|passed leaves|unresolved / unvisited|elapsed seconds
+-|-:|-:|-|-:
+base domain|485|452|0 / 0|0.26308446700022614
+当前九参数 domain|3273|1846|0 / 0|27.843178126999646
 
 两组闭覆盖均 `complete=true`；全套 construction strict conditions、`nonempty_family_conditions_paid`、`full_current_nine_domain_certificate_complete` 均 true，error null。当前参数原充分域证书不是完整 BVP 成功，也没有变为新的 BVP 前置接受阈值。
 
 语义 adapter 另按已付 R383 合同，核准确 C 定义、原根族、准确 core、cut、DAG、支撑与九有理点相同；旧/新 enclosure 与运行来源分别保留。没有要求两次证据盒逐字相等，也没有把旧域结论借给以后更改的 active p。实际生成：
 
-|新文件|bytes|SHA256|
-|---|---:|---|
-|当前 selected BVP recipe|22644|`cad1bc7a98159aa87cd77153f9cbe6d9208ea38c831a289c8c14838f2d10ffce`|
-|当前 Prüfer provider recipe|24262|`a40e2dc61735de393a9b916dd08002f9716cc23af15fa632ccfa23fce4cd697c`|
+新文件|bytes|SHA256
+-|-:|-
+当前 selected BVP recipe|22644|`cad1bc7a98159aa87cd77153f9cbe6d9208ea38c831a289c8c14838f2d10ffce`
+当前 Prüfer provider recipe|24262|`a40e2dc61735de393a9b916dd08002f9716cc23af15fa632ccfa23fce4cd697c`
 
 原 native、full453、FD、final audit 控制字段保留，旧 R375 sampler 没有执行后冒新输入。construction 阶段28.900537213000007秒、两个原 child return0，resource_partial=false。新输入已具备，不等于下游所有物理远端行已支付。
 

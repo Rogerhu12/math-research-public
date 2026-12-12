@@ -16,17 +16,17 @@
 
 以下SHA均指最终完整UTF-8源码/配置原字节。除workflow位于仓库根.github/workflows，运行源码和request位于本题computations。kernel是已经发布的R405原件，其余六运行源、request、workflow和本接口是192独立发布件。
 
-|角色|文件|bytes|SHA256|
-|---|---|---:|---|
-|kernel|geometry_20261115_native_exact_digit128.hpp|18871|5c2a0cb17c5fedfa5fe98b193d586b2e82171de20ddc61bcbfdf04ec556329fc|
-|header|geometry_20261115_native_exact_digit_operator_trace128.hpp|28018|c80e4288f39ffc32fd569a7810d95ffa01fa14671fc2b1bc6acdb0d890698809|
-|stage|geometry_20261115_native_exact_digit_operator_stage128.cpp|12664|a9f13b780ee41d2233a238ac3e833afe7228a69f254040576c91bdcb2a3e236c|
-|launcher|geometry_20261115_native_exact_digit_operator_final128.py|28767|b6fc7a0e2053b51baf5c47273614f57858238a377289215accc53a50bba6311f|
-|helper|geometry_20261115_native_exact_digit_operator_final128_same_job.py|38353|a1bd516f9c7af35ce4e04154edc31e70363cd066cb7188df15edc359b02b26b4|
-|bridge|geometry_20261115_native_exact_digit_operator_final128_bridge.mjs|15783|8a42c96fb50c9fbfecc881ba10ad7e067c36deb28e69184873b63517719874a6|
-|reader|root_20261115_native_exact_digit128_necessary.py|36795|cb01ec862ad0ae0164ba73c9b25c21cb5a1657f9ea64fafbcbb104aa99862c9e|
-|request|public-native-exact-digit-final128-request.json|54752|a04aa73c1ae4a1f73af77203233295914937f421c45295f9bbac8908e17352cd|
-|workflow|visible-larger-public-native-exact-digit-final128.yml|29498|6c56f6f4d36faacc214b6706e891fb454399b62ecc475fadc3f75febf7498def|
+角色|文件|bytes|SHA256
+-|-|-:|-
+kernel|geometry_20261115_native_exact_digit128.hpp|18871|5c2a0cb17c5fedfa5fe98b193d586b2e82171de20ddc61bcbfdf04ec556329fc
+header|geometry_20261115_native_exact_digit_operator_trace128.hpp|28018|c80e4288f39ffc32fd569a7810d95ffa01fa14671fc2b1bc6acdb0d890698809
+stage|geometry_20261115_native_exact_digit_operator_stage128.cpp|12664|a9f13b780ee41d2233a238ac3e833afe7228a69f254040576c91bdcb2a3e236c
+launcher|geometry_20261115_native_exact_digit_operator_final128.py|28767|b6fc7a0e2053b51baf5c47273614f57858238a377289215accc53a50bba6311f
+helper|geometry_20261115_native_exact_digit_operator_final128_same_job.py|38353|a1bd516f9c7af35ce4e04154edc31e70363cd066cb7188df15edc359b02b26b4
+bridge|geometry_20261115_native_exact_digit_operator_final128_bridge.mjs|15783|8a42c96fb50c9fbfecc881ba10ad7e067c36deb28e69184873b63517719874a6
+reader|root_20261115_native_exact_digit128_necessary.py|36795|cb01ec862ad0ae0164ba73c9b25c21cb5a1657f9ea64fafbcbb104aa99862c9e
+request|public-native-exact-digit-final128-request.json|54752|a04aa73c1ae4a1f73af77203233295914937f421c45295f9bbac8908e17352cd
+workflow|visible-larger-public-native-exact-digit-final128.yml|29498|6c56f6f4d36faacc214b6706e891fb454399b62ecc475fadc3f75febf7498def
 
 本请求源表为原190完整70 pins原值保留，再加七个实际新运行源，共77。保留旧文件作来源约束不等于执行旧入口：
 
@@ -43,18 +43,18 @@
 
 参数与数学输入完整沿原190：
 
-|来源|真实身份|
-|---|---|
-|原91 run/source|43672150224 / b78f0dd1471a118d2ed21467602509d188c2ab67|
-|原artifact|14145200674，10267458B，SHA78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6|
-|原result SHA|0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04|
-|原binding SHA|0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a|
-|真实BASE state SHA|f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6|
-|状态范围|原73失败BASE，native call1 / nonlinear iteration2 / snapshot2；不是已接受尾|
-|原两ready恢复commit|8bd267107cc8710d371f3b62c02986655ac965b0|
-|ledger ready|109004B / 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
-|stored ready|29774B / c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
-|原78源|由原pinned public_resume恢复；按manifest实际原bytes/SHA逐件绑定|
+来源|真实身份
+-|-
+原91 run/source|43672150224 / b78f0dd1471a118d2ed21467602509d188c2ab67
+原artifact|14145200674，10267458B，SHA78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6
+原result SHA|0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04
+原binding SHA|0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a
+真实BASE state SHA|f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6
+状态范围|原73失败BASE，native call1 / nonlinear iteration2 / snapshot2；不是已接受尾
+原两ready恢复commit|8bd267107cc8710d371f3b62c02986655ac965b0
+ledger ready|109004B / 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+stored ready|29774B / c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
+原78源|由原pinned public_resume恢复；按manifest实际原bytes/SHA逐件绑定
 
 两ready仍只是constructor geometry输入。原失败BASE只是本次初猜。全当前H、target、far、sigma、所有cells、原577节点和129248行均由原现场重生，不能从旧输出SHA“恢复”一个不存在的current-state文件。
 
@@ -123,20 +123,20 @@ subnormal直接按2^-16494量子舍入，不先113位再二次舍入。准确总
 
 ## 6. 资源保持原值
 
-|职责|预算|
-|---|---:|
-|全调用绝对monotonic预算|19200秒|
-|最终读回/清理预留|120秒|
-|128 owner上限|6000秒|
-|owner独立replay预留|1200秒|
-|完整stages|8000秒|
-|boundary|600秒|
-|endpoint|600秒|
-|独立audit|1800秒|
-|各组件allocation overhead|345 / 720 / 345 / 345秒|
-|stage线程|4|
-|科学step/job|330 / 350分钟|
-|原规则真实pull间隔|2700秒|
+职责|预算
+-|-:
+全调用绝对monotonic预算|19200秒
+最终读回/清理预留|120秒
+128 owner上限|6000秒
+owner独立replay预留|1200秒
+完整stages|8000秒
+boundary|600秒
+endpoint|600秒
+独立audit|1800秒
+各组件allocation overhead|345 / 720 / 345 / 345秒
+stage线程|4
+科学step/job|330 / 350分钟
+原规则真实pull间隔|2700秒
 
 全fresh64恢复、真实J/R273、packet和physical导出、实际编译、缓存形成均收费到同一个绝对deadline。不存在只放宽外层job却漏旧child timeout的变更。所有guard、进程组、原uid/pid-starttime和grace规则沿原190。资源未完不冒数学反证。
 
@@ -146,13 +146,13 @@ subnormal直接按2^-16494量子舍入，不先113位再二次舍入。准确总
 
 新的主要schema为：
 
-|实际对象|schema|
-|---|---|
-|request|public-native-persistent128-exact-digit-final-components-request-v1|
-|same-job helper|native-persistent128-exact-digit-same-job-final-components-procedure-v1|
-|component launcher|native-persistent128-exact-digit-contracted-trace-final-components-launch-v1|
-|stage|native-persistent128-complete-dyadic-recorded-stage-maps-v1|
-|必要summary|native-exact-digit128-complete-chain-necessary-readback-v1|
+实际对象|schema
+-|-
+request|public-native-persistent128-exact-digit-final-components-request-v1
+same-job helper|native-persistent128-exact-digit-same-job-final-components-procedure-v1
+component launcher|native-persistent128-exact-digit-contracted-trace-final-components-launch-v1
+stage|native-persistent128-complete-dyadic-recorded-stage-maps-v1
+必要summary|native-exact-digit128-complete-chain-necessary-readback-v1
 
 内部资源计划/lifecycle的独立exact_digit schema由同一helper与bridge逐字对接；它不是旧190字段的重标签。当前源SHA、真实run/source环境和所有原输入/输出file receipts仍绑定本次执行。
 

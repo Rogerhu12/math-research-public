@@ -60,12 +60,12 @@ $L_{LL}-L_{LH}L_{HH}^{-1}L_{HL}$。冻结入口只传输低三模式，真实
 
 全部路径均在本公开仓库，SHA与原trust入口`EXPECTED`逐项相同：
 
-| 输入 | 字节数 | SHA256 |
-|---|---:|---|
-| accepted96 | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` |
-| 原699-node prepared112 | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` |
-| 真T112零高度完整响应/J | 6815 | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` |
-| 原T112配置 | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+输入|字节数|SHA256
+-|-:|-
+accepted96|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+原699-node prepared112|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+真T112零高度完整响应/J|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+原T112配置|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 它们分别位于：
 
@@ -121,13 +121,13 @@ step限45分钟，给原件上传与发布留时间；这些是首次执行的�
 
 草稿仅位于`/tmp/visible-larger-request75/`，未修改仓库文件或分支。
 
-| 草稿 | 字节数 | SHA256 |
-|---|---:|---|
-| `visible-larger-public-small-core-resonance.yml` | 10771 | `891e79c2f917e5679d07d5bbb7b39ee909e1b240c1a7dffb31e60ea61c5b8822` |
-| `public-small-core-resonance-request.json` | 11542 | `5359a2d34f17a6c828ffaed020734757bd35e49ca7bd87364fed0519edc15522` |
-| `root_20261114_publish_actions.py` | 14455 | `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca` |
-| `root_20261114_publish_actions.py.diff` | 2685 | `d0e8563765dc90a8f7d98b91ee8be7f2b1fbf669572d1ba07abe30e6e31678c1` |
-| `request75-static-check.json` | 14145 | `7be67c0bb0836af883ffbc709ba9f4c31d5b62b4bcbfb9eca51d6db828c1c903` |
+草稿|字节数|SHA256
+-|-:|-
+`visible-larger-public-small-core-resonance.yml`|10771|`891e79c2f917e5679d07d5bbb7b39ee909e1b240c1a7dffb31e60ea61c5b8822`
+`public-small-core-resonance-request.json`|11542|`5359a2d34f17a6c828ffaed020734757bd35e49ca7bd87364fed0519edc15522`
+`root_20261114_publish_actions.py`|14455|`22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`
+`root_20261114_publish_actions.py.diff`|2685|`d0e8563765dc90a8f7d98b91ee8be7f2b1fbf669572d1ba07abe30e6e31678c1`
+`request75-static-check.json`|14145|`7be67c0bb0836af883ffbc709ba9f4c31d5b62b4bcbfb9eca51d6db828c1c903`
 
 工作流目标为`.github/workflows/visible-larger-public-small-core-resonance.yml`。
 唯一push trigger指向

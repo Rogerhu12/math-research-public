@@ -12,38 +12,38 @@
 
 ## 2. 九个独立入口
 
-|角色|文件|作用|
-|---|---|---|
-|sampler|`geometry_20261116_current_C_same_far_registered_resampling.py`|原 R450 完整 far binder、fresh-grid、配置生成和可选必要读回；新增实际205 clock 来源|
-|worker|`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|只接新 sampler 身份，原 full112 live native、敏感度及独立 audit 算法保持|
-|client|`geometry_20261116_current_C_same_far_registered_tail_client.py`|原四参 TailClient，接独立 worker/sampler 来源|
-|driver|`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|原 R448 全细分 seed、fresh450、当前H/FD/fullDN/final/audit 与 bf7 writer|
-|owner|`geometry_20261116_current_C_frozen450_same_far_owned_launch.py`|原绝对钟下 sampler→配置→450，来源、父链、进程和资源完整绑定|
-|solve reader|`root_20261116_current_C_frozen450_same_far_necessary_readout.py`|同far范围及真正450的单份必要读回，原 FD/native 选择器复用|
-|postsolve|`geometry_20261116_current_C_same_far450_postsolve_geometry.py`|真新 checkpoint 的五个原 R441 几何角色，205分支绑定R452首A/B|
-|postsolve reader|`root_20261116_current_C_same_far450_postsolve_necessary.py`|原闭覆盖/frontier/错误加第一A/B来源的单份必要读回|
-|held wrapper|`geometry_20261116_current_C_same_far450_postsolve_held.py`|在真 shared/atlas 后独立调用原 R441 held 源及其必要读回|
+角色|文件|作用
+-|-|-
+sampler|`geometry_20261116_current_C_same_far_registered_resampling.py`|原 R450 完整 far binder、fresh-grid、配置生成和可选必要读回；新增实际205 clock 来源
+worker|`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|只接新 sampler 身份，原 full112 live native、敏感度及独立 audit 算法保持
+client|`geometry_20261116_current_C_same_far_registered_tail_client.py`|原四参 TailClient，接独立 worker/sampler 来源
+driver|`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|原 R448 全细分 seed、fresh450、当前H/FD/fullDN/final/audit 与 bf7 writer
+owner|`geometry_20261116_current_C_frozen450_same_far_owned_launch.py`|原绝对钟下 sampler→配置→450，来源、父链、进程和资源完整绑定
+solve reader|`root_20261116_current_C_frozen450_same_far_necessary_readout.py`|同far范围及真正450的单份必要读回，原 FD/native 选择器复用
+postsolve|`geometry_20261116_current_C_same_far450_postsolve_geometry.py`|真新 checkpoint 的五个原 R441 几何角色，205分支绑定R452首A/B
+postsolve reader|`root_20261116_current_C_same_far450_postsolve_necessary.py`|原闭覆盖/frontier/错误加第一A/B来源的单份必要读回
+held wrapper|`geometry_20261116_current_C_same_far450_postsolve_held.py`|在真 shared/atlas 后独立调用原 R441 held 源及其必要读回
 
 worker/client 的派生只含来源、文件和 schema 字面变化。sampler 的原 `bind_original_far`、`fresh_grid` 和完整停止责任不改科学。driver 的 `resolution_seed`、原真正 `run_phase` 和末门保持；独立变化位于当前 native family/配置/原 far 来源绑定。owner、postsolve 和 reader 的变化是本接口逐条列出的真实调用责任。
 
 ## 3. 精确 schema
 
-|入口或原件|schema|
-|---|---|
-|新 sampler result|`R456-current-C-same-complete-far-family-fresh-radial-sampling-v1`|
-|新 sampler standalone necessary|`R456-same-far-fresh-grid-one-necessary-readback-v1`|
-|新 native worker|`R456-current-C-complete112-live-native-worker-v1`|
-|新 TailClient|`R456-current-C-complete112-live-tail-client-v1`|
-|新 450 driver|`R456-current-C-continuous-ten-frozen450-same-far-resolution-original-full-DN-v1`|
-|新实际 recipe|`R456-explicit-current-C-ten-frozen450-same-far-resolution-refinement-v1`|
-|新 owner|`R456-current-C-frozen450-same-far-resolution-owned-launch-v1`|
-|新 owner input|owner schema 加 `-input-v1`|
-|solve necessary|`R456-current-C-same-far-resolution450-one-necessary-readback-v1`|
-|新 postsolve|`R456-current-C-same-far-resolution450-same-job-live-query-block-geometry-v1`|
-|新 postsolve input|postsolve schema 加 `-input-v1`|
-|postsolve necessary|`R456-current-C-same-far-resolution450-block-postsolve-one-necessary-conclusion-v1`|
-|held wrapper|`R456-current-C-same-far-resolution450-same-job-held-after-shared-v1`|
-|held input / necessary|held schema 分别加 `-input-v1` / `-necessary-v1`|
+入口或原件|schema
+-|-
+新 sampler result|`R456-current-C-same-complete-far-family-fresh-radial-sampling-v1`
+新 sampler standalone necessary|`R456-same-far-fresh-grid-one-necessary-readback-v1`
+新 native worker|`R456-current-C-complete112-live-native-worker-v1`
+新 TailClient|`R456-current-C-complete112-live-tail-client-v1`
+新 450 driver|`R456-current-C-continuous-ten-frozen450-same-far-resolution-original-full-DN-v1`
+新实际 recipe|`R456-explicit-current-C-ten-frozen450-same-far-resolution-refinement-v1`
+新 owner|`R456-current-C-frozen450-same-far-resolution-owned-launch-v1`
+新 owner input|owner schema 加 `-input-v1`
+solve necessary|`R456-current-C-same-far-resolution450-one-necessary-readback-v1`
+新 postsolve|`R456-current-C-same-far-resolution450-same-job-live-query-block-geometry-v1`
+新 postsolve input|postsolve schema 加 `-input-v1`
+postsolve necessary|`R456-current-C-same-far-resolution450-block-postsolve-one-necessary-conclusion-v1`
+held wrapper|`R456-current-C-same-far-resolution450-same-job-held-after-shared-v1`
+held input / necessary|held schema 分别加 `-input-v1` / `-necessary-v1`
 
 新 native config 仍是原 `current-C-complete112-client-config-v1`，完整 geometry 仍是 `current-C-native-radial-geometry-bundle-v1`。它们保持原字段数学意义，但明确指向新 sampler/worker/client 的真实完整 source map；这不是把旧科学结果改 schema。
 
@@ -55,11 +55,11 @@ worker/client 的派生只含来源、文件和 schema 字面变化。sampler �
 
 owner 的 `origin_launch_directory/result.json` 必须是以下三者之一，且为同一实际 run/source。新 sampler 的 `ORIGINS` 也独立列同三个 launcher/clock；不会修改已发表 R450 的全局常量。
 
-|kind|launcher 文件及完整SHA|driver 文件及完整SHA|
-|---|---|---|
-|`original193`|`geometry_20261115_continuous_ten_full453_frozen450_launch.py` / `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` / `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|
-|`joint203`|`geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py` / `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py` / `5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592`|
-|`actual202205`|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py` / `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py` / `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|
+kind|launcher 文件及完整SHA|driver 文件及完整SHA
+-|-|-
+`original193`|`geometry_20261115_continuous_ten_full453_frozen450_launch.py` / `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py` / `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`
+`joint203`|`geometry_20261116_continuous_ten_joint_full453_frozen450_launch.py` / `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`geometry_20261116_continuous_ten_joint_full453_frozen450_physical_dn.py` / `5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592`
+`actual202205`|`geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py` / `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py` / `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`
 
 三者原 clock schema 分别为 `request193-owned-job-science-deadline-v1`、`request203-owned-job-science-deadline-v1`、`request205-owned-job-science-deadline-v1`。实际 deadline 文件必须正是该 launcher 的 `actual_job_deadline`，并与其 recipe SHA 和原18900/2700字段一致。
 
@@ -90,22 +90,22 @@ python geometry_20261116_current_C_frozen450_same_far_owned_launch.py \
 
 `ACTUAL_*` 在本文仅表示调用位置，不是已经存在的运行数据。输入 JSON 必须由未来同job调用者基于真实文件生成并绑定。必须有以下字段：
 
-|字段|合同|
-|---|---|
-|`schema`|本 owner schema 加 `-input-v1`|
-|`namespace`|实际 RUNNER_TEMP 下的原 owned namespace，不创建新科学起点|
-|`origin_launch_directory`|4.1中实际原两阶段 launcher 目录|
-|`parent_launch_directory`|4.2中真实父；可等于 origin|
-|`job_deadline`, `job_deadline_sha256`|origin 真正消费的原绝对钟原件|
-|`computations`|当前真实源码目录|
-|`accepted`, `accepted_sha256`|origin原 `actual_input_files.accepted` 构造来源，不是给它改成新的场结果|
-|`tail_config`, `tail_config_sha256`|origin原 `actual_input_files.current_native_config` 原件；与下面originalfar配置用途不同|
-|`tail_source_root`|origin真command中的唯一 `--tail-source-root` 原目录|
-|`out`|新鲜 owned sibling，不能包含任何父/源码/输入，也不能在旧父树中|
-|`max_nodes`|显式完整seed/solver容量，整数≥2，不自动沿用1200|
-|`refinement_factors`|下列5键，正整数且至少一个>1|
-|`resources`|下列5个明确资源键|
-|`sampling`|完整同far/fresh-grid来源与工作参数|
+字段|合同
+-|-
+`schema`|本 owner schema 加 `-input-v1`
+`namespace`|实际 RUNNER_TEMP 下的原 owned namespace，不创建新科学起点
+`origin_launch_directory`|4.1中实际原两阶段 launcher 目录
+`parent_launch_directory`|4.2中真实父；可等于 origin
+`job_deadline`, `job_deadline_sha256`|origin 真正消费的原绝对钟原件
+`computations`|当前真实源码目录
+`accepted`, `accepted_sha256`|origin原 `actual_input_files.accepted` 构造来源，不是给它改成新的场结果
+`tail_config`, `tail_config_sha256`|origin原 `actual_input_files.current_native_config` 原件；与下面originalfar配置用途不同
+`tail_source_root`|origin真command中的唯一 `--tail-source-root` 原目录
+`out`|新鲜 owned sibling，不能包含任何父/源码/输入，也不能在旧父树中
+`max_nodes`|显式完整seed/solver容量，整数≥2，不自动沿用1200
+`refinement_factors`|下列5键，正整数且至少一个>1
+`resources`|下列5个明确资源键
+`sampling`|完整同far/fresh-grid来源与工作参数
 
 `refinement_factors` 恰含：`radial_mesh`、`field_and_native_angles`、`native_steps`、`material_angles`、`physical_angles`。field/native angular quadrature 共用第二个因子；material 与 physical 角网格分别用各自因子。M=112、stage576保持。纯mesh时其它四因子允许1。没有推断未来合适因子或误差结果。
 
@@ -138,15 +138,15 @@ parameters
 
 `sampling.parameters` 恰含7键：
 
-|键|类型/范围|
-|---|---|
-|`precision_bits`|正整数，原sampler继续核其实际资源域|
-|`budget_seconds`|显式有限正数，原fresh-grid内部合作式预算；仍受外部owner裁剪|
-|`free_bytes_reserve`|正整数|
-|`max_geometry_cache_records`|正整数|
-|`sample_max_nodes`|正整数，原fresh sampling工作容量|
-|`sample_inverse_depth`|正整数|
-|`sample_value_bits`|正整数|
+键|类型/范围
+-|-
+`precision_bits`|正整数，原sampler继续核其实际资源域
+`budget_seconds`|显式有限正数，原fresh-grid内部合作式预算；仍受外部owner裁剪
+`free_bytes_reserve`|正整数
+`max_geometry_cache_records`|正整数
+`sample_max_nodes`|正整数，原fresh sampling工作容量
+`sample_inverse_depth`|正整数
+`sample_value_bits`|正整数
 
 本次不再接受原fullfar专用的 `linear_budget_seconds/max_panels/max_depth/local_defect_bits/panel_norm_limit/taylor_terms/representative_max_precision_bits` 作为假装会执行的参数。原已完成far的完整误差和工作来源仍保在原对象；没有重新生产代表行，故不追加一次代表精化。
 
@@ -319,28 +319,28 @@ held仅依实际radial/cuff/shared来源，不依metric/reach通过。它再次�
 
 本九源不复制新的native数学核。它们继续绑定：
 
-|原角色|完整SHA|
-|---|---|
-|full112 general Robin native|`fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349`|
-|synchronous bridge|`67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286`|
-|complete general Robin QR|`946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5`|
-|original capacity loader|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`|
-|joint numeric row representation|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`|
-|metadata lifecycle / OwnedChild|`84d0450f2f362138045c222f5a47162e030fd0be8b6c7a99c5d66c0e41da425a`|
-|R441 checkpoint|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`|
-|R441 SavedPrefix|`fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb`|
-|R441 radial|`3d711d395693cdf8ad222e0838bb29b99ffb5043defb8a66c992dc854df018f4`|
-|R441 shared|`1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`|
-|R441 cuff atlas|`d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`|
-|R441 accurate cut|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`|
-|R441 caps|`ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`|
-|R441 live-query metric|`fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`|
-|R441 original reach|`745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05`|
-|R441 block reach|`f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957`|
-|R441 held/rigidity|`144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1`|
-|R441 phase necessary API|`448c35c390abd78d169db8bad0c292d89b18cb0109fe5216420b5133479132bf`|
-|original positive necessary|`34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9`|
-|original joint necessary|`19878e48ed25dec8bdcbd36c3d7ea7168796a08fb60675ad7455dbb296a0918c`|
+原角色|完整SHA
+-|-
+full112 general Robin native|`fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349`
+synchronous bridge|`67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286`
+complete general Robin QR|`946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5`
+original capacity loader|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`
+joint numeric row representation|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`
+metadata lifecycle / OwnedChild|`84d0450f2f362138045c222f5a47162e030fd0be8b6c7a99c5d66c0e41da425a`
+R441 checkpoint|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`
+R441 SavedPrefix|`fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb`
+R441 radial|`3d711d395693cdf8ad222e0838bb29b99ffb5043defb8a66c992dc854df018f4`
+R441 shared|`1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`
+R441 cuff atlas|`d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0`
+R441 accurate cut|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`
+R441 caps|`ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`
+R441 live-query metric|`fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b`
+R441 original reach|`745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05`
+R441 block reach|`f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957`
+R441 held/rigidity|`144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1`
+R441 phase necessary API|`448c35c390abd78d169db8bad0c292d89b18cb0109fe5216420b5133479132bf`
+original positive necessary|`34b49f026338b90b691cbd170d6d6303c7ec3549f2329ba0f4457a2cfeab75c9`
+original joint necessary|`19878e48ed25dec8bdcbd36c3d7ea7168796a08fb60675ad7455dbb296a0918c`
 
 这些数学源继续各自读取原完整依赖，不能把上表当删减后的唯一运行闭包。真实配置的全部source map、原runtime pin、writer完整closure和每个下游consumer自身pin都必须可用。R441 radial实际按最终response checkpoint source唯一选择worker、按result source唯一选择sampler，因此新worker/newresult可真实接入；它不是固定导入旧worker后试图骗过schema。
 
@@ -356,14 +356,14 @@ held仅依实际radial/cuff/shared来源，不依metric/reach通过。它再次�
 
 以下运行源身份由当前实际文件字节生成。九个单源完整diff分别对应已发表R450或R448，均只作临时review材料；`publication-files.json`、builder和diff不提交为科学产物。实际发表仅九运行源、R456证明和本接口。全文差异不会被一个schema摘要代替。
 
-|运行源|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|18780|`43ab8159593c240a68e399ab739c56c6681ac1cbf6b3cc0fae0f5309ef8a7e8c`|
-|`geometry_20261116_current_C_same_far_registered_tail_client.py`|23250|`b778a3e15ec16a1f9f6cfcda2f75dc520a94a26d12fb50046e2dd5b22684fbd7`|
-|`geometry_20261116_current_C_same_far_registered_resampling.py`|50459|`5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5`|
-|`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|53190|`9d76552d2a7b1dfc9e80ae9a3236fbb0d961007ca5052f702ffa6e18c3ac4a35`|
-|`geometry_20261116_current_C_frozen450_same_far_owned_launch.py`|58629|`1a1df5136492abe5066a91139bd22554f8e83db21d13c981439532911f4b3c8d`|
-|`geometry_20261116_current_C_same_far450_postsolve_geometry.py`|65588|`4770c16a51da7c384354c2999a8c97c76b7a8c315dbfedd304f7c9ff622614f2`|
-|`geometry_20261116_current_C_same_far450_postsolve_held.py`|43986|`4f1e8a9d396a741934c50ebdf413f2d825ad99a53848e633881174899cf172e1`|
-|`root_20261116_current_C_frozen450_same_far_necessary_readout.py`|36696|`59ed4273ca45c93931c6e6786adc87b4bd4fabf94f036e97e230a73687f7b596`|
-|`root_20261116_current_C_same_far450_postsolve_necessary.py`|27343|`21e61e28c867cad82bff012f453f41a2c08d069669f470c6dc5d088b3ff14fd8`|
+运行源|字节数|SHA256
+-|-:|-
+`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|18780|`43ab8159593c240a68e399ab739c56c6681ac1cbf6b3cc0fae0f5309ef8a7e8c`
+`geometry_20261116_current_C_same_far_registered_tail_client.py`|23250|`b778a3e15ec16a1f9f6cfcda2f75dc520a94a26d12fb50046e2dd5b22684fbd7`
+`geometry_20261116_current_C_same_far_registered_resampling.py`|50459|`5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5`
+`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|53190|`9d76552d2a7b1dfc9e80ae9a3236fbb0d961007ca5052f702ffa6e18c3ac4a35`
+`geometry_20261116_current_C_frozen450_same_far_owned_launch.py`|58629|`1a1df5136492abe5066a91139bd22554f8e83db21d13c981439532911f4b3c8d`
+`geometry_20261116_current_C_same_far450_postsolve_geometry.py`|65588|`4770c16a51da7c384354c2999a8c97c76b7a8c315dbfedd304f7c9ff622614f2`
+`geometry_20261116_current_C_same_far450_postsolve_held.py`|43986|`4f1e8a9d396a741934c50ebdf413f2d825ad99a53848e633881174899cf172e1`
+`root_20261116_current_C_frozen450_same_far_necessary_readout.py`|36696|`59ed4273ca45c93931c6e6786adc87b4bd4fabf94f036e97e230a73687f7b596`
+`root_20261116_current_C_same_far450_postsolve_necessary.py`|27343|`21e61e28c867cad82bff012f453f41a2c08d069669f470c6dc5d088b3ff14fd8`

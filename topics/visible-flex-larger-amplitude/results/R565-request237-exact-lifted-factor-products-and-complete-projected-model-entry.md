@@ -24,39 +24,39 @@
 
 下表均为完整UTF-8文件身份；除workflow外，路径相对本题。生成器、计划、request和本文按普通Git文本发布；展开caller和C++ include不另存入Git。
 
-|当前文件|bytes|SHA256|
-|---|---:|---|
-|computations/root_20261116_live128_lifted_product_projected_source_views.py|38098|ee6bad1b586c77e94e54714ecff05a980ce9ad11bc50658a55583fd372ddc6f2|
-|notes/r565-live128-lifted-product-projected-model-complete-source-plan.json|71039|6d6ff7d6f95f83e809fc0e260765a47185011ca86e2cc62c0a4dcf544f9789f1|
-|computations/public-live128-root-lifted-product-projected-model-original-full112-FD-fullDN-request.json|96574|fff570a800581ed22887734b467ad1b368cdd8d17d9df04ba49ad1e05c6bf605|
-|.github/workflows/visible-larger-public-live128-root-lifted-product-projected-model-original-fullDN.yml|23955|0059a6c510d453b63f05fe9fe49ea574a0ad14cc5d1d2842949c82e4a28003fb|
+当前文件|bytes|SHA256
+-|-:|-
+computations/root_20261116_live128_lifted_product_projected_source_views.py|38098|ee6bad1b586c77e94e54714ecff05a980ce9ad11bc50658a55583fd372ddc6f2
+notes/r565-live128-lifted-product-projected-model-complete-source-plan.json|71039|6d6ff7d6f95f83e809fc0e260765a47185011ca86e2cc62c0a4dcf544f9789f1
+computations/public-live128-root-lifted-product-projected-model-original-full112-FD-fullDN-request.json|96574|fff570a800581ed22887734b467ad1b368cdd8d17d9df04ba49ad1e05c6bf605
+.github/workflows/visible-larger-public-live128-root-lifted-product-projected-model-original-fullDN.yml|23955|0059a6c510d453b63f05fe9fe49ea574a0ad14cc5d1d2842949c82e4a28003fb
 
 正式236四来源为：
 
-|角色|bytes|SHA256|
-|---|---:|---|
-|root_20261116_live128_dyadic_projected_source_views.py|37603|0f984347d801b3b8132b7814494b3f883f72ef1bd73d00aa15d01b767c2de85c|
-|notes/r562-live128-dyadic-projected-model-complete-source-plan.json|64999|a72e2d5a225a977c6eec7d3f7d65066b102a405b1362af5b855d38495b8c4780|
-|public-live128-root-dyadic-projected-model-original-full112-FD-fullDN-request.json|97937|299cf5532e510c3629354347d1ba03aa57135077a1530b605867b0f71e08cb45|
-|.github/workflows/visible-larger-public-live128-root-dyadic-projected-model-original-fullDN.yml|23459|b683e42765e1ca758ddf8d189fbb501057f733e5dcc920594a9e9878ea082b66|
+角色|bytes|SHA256
+-|-:|-
+root_20261116_live128_dyadic_projected_source_views.py|37603|0f984347d801b3b8132b7814494b3f883f72ef1bd73d00aa15d01b767c2de85c
+notes/r562-live128-dyadic-projected-model-complete-source-plan.json|64999|a72e2d5a225a977c6eec7d3f7d65066b102a405b1362af5b855d38495b8c4780
+public-live128-root-dyadic-projected-model-original-full112-FD-fullDN-request.json|97937|299cf5532e510c3629354347d1ba03aa57135077a1530b605867b0f71e08cb45
+.github/workflows/visible-larger-public-live128-root-dyadic-projected-model-original-fullDN.yml|23459|b683e42765e1ca758ddf8d189fbb501057f733e5dcc920594a9e9878ea082b66
 
 本次直接使用R564三个完整执行来源：
 
-|文件（相对本题）|bytes|SHA256|
-|---|---:|---|
-|computations/root_20261116_exact_lifted_factor_product.hpp|10146|bb4dfb08db7c4593afd93addb804a20876e0bb1facb1bc7e8a7e3f9aaeb40cc1|
-|computations/root_20261116_exact_lifted_factor_product.py|19738|2f2cf734f2012d64ea5d19c1e8bed0ee95918b8e24fab0d4f8766ae0e174c0de|
-|notes/R564-exact-lifted-factor-product-complete-source-plan.json|13514|cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a|
+文件（相对本题）|bytes|SHA256
+-|-:|-
+computations/root_20261116_exact_lifted_factor_product.hpp|10146|bb4dfb08db7c4593afd93addb804a20876e0bb1facb1bc7e8a7e3f9aaeb40cc1
+computations/root_20261116_exact_lifted_factor_product.py|19738|2f2cf734f2012d64ea5d19c1e8bed0ee95918b8e24fab0d4f8766ae0e174c0de
+notes/R564-exact-lifted-factor-product-complete-source-plan.json|13514|cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a
 
 R564完整算术与安装证明为 results/R564-exact-binary64-factor-products-and-complete-integer-rounding.md，27336 B / 22a7dea15cbf1f9ed287aa90d76f37a7d23ec5ebbb1d33d7eed277e53b926f10。本文采用这组完整冻结字节；其实际公开登记由root在本入口正式派发前完成，不把detached source commit写成已经发布的main。
 
 原祖先计划亦逐件绑定：
 
-|计划|bytes|SHA256|
-|---|---:|---|
-|R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7|
-|R550-accepted-root-evaluation-complete-source-plan.json|12303|14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457|
-|R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b|
+计划|bytes|SHA256
+-|-:|-
+R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7
+R550-accepted-root-evaluation-complete-source-plan.json|12303|14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457
+R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b
 
 R561 adapter为18526 B / 9d954a23b1a8991c4aff38c1ffb6879229552cc9894ba70e7c3fb485fa928082，R550 adapter为16634 B / 66c2ff0d0b29c41cef00cc6a77764e4e168d2885c52b3f56c2abd961fad8f97c。19738 B的R564 adapter与这些祖先是不同文件，不能互换身份。
 
@@ -112,46 +112,46 @@ $$
 
 本次集合是：
 
-|来源集合|public|generated|total|
-|---|---:|---:|---:|
-|原236全部来源|354|63|417|
-|R564 header与adapter|2|0|2|
-|R564两个include|0|2|2|
-|当前独立generator|1|0|1|
-|当前十个caller view|0|10|10|
-|本次真实并集|357|75|432|
+来源集合|public|generated|total
+-|-:|-:|-:
+原236全部来源|354|63|417
+R564 header与adapter|2|0|2
+R564两个include|0|2|2
+当前独立generator|1|0|1
+当前十个caller view|0|10|10
+本次真实并集|357|75|432
 
 这里的数目表示实际明确source map的并集，不冒成任意动态import闭包的普遍定理。每个旧417名字和完整SHA原值都保留；旧生成源仍按原计划真实生成，不能把它们误列为仓库里已有的公共文件。原R562和更早caller作为来源祖先留存，当前科学调用的是下表十个独立view。
 
 当前R565计划含61个逐字replacement，全部before/after/count及完整基线、输出bytes/SHA在该普通JSON中。Actions在实际原computations目录生成；先核公开generator及原输入来源，运行真实source-only祖先，再对每个明确view按顺序替换，并核完整输出和逆向恢复。原源文件不覆盖。新输出已存在时只能接受完整同字，不能给不同文件贴旧SHA。
 
-|当前角色|实际basename|bytes|SHA256|
-|---|---|---:|---|
-|owner|geometry_20261116_live128_lifted_product_projected_same_call_owner.py|26325|b92065dd41d918046bd04c10ec4edec3e118090347691b91f0ee779c903bc8dd|
-|system|exact_20261116_live128_lifted_product_projected_current576_system.py|29071|f2f9db0189412c8dc2f75cda57627a03137dbf83d863d53033e0e2de40fcb346|
-|qr|exact_20261116_live128_lifted_product_projected_current576_chain_qr.py|21855|579977e8b794eb21c314465e0d74b0157769f77d13918a6f631d9c694ff604aa|
-|pipeline|geometry_20261116_live128_lifted_product_projected_call_pipeline.py|43265|d1b36754b39c168e3421d7ce804fd9b25e04583cf4b94ef3d907c127a83e077d|
-|call|geometry_20261116_live128_lifted_product_projected_current_call.mjs|45455|504a7314bb0242455dae2fdb9853dee135387ab9459ed7e72b6d710c46757573|
-|worker|geometry_20261116_live128_lifted_product_projected_worker.mjs|8321|57379bef7abd1483df1a10ff1ad1ab7256ccc9a2ae1f4d0fb548bc66dbc304af|
-|client|geometry_20261116_live128_lifted_product_projected_tail_client.py|39043|c2bd41b83f178bce138370433c5790b88233eeafff326ff7684a5e27350677db|
-|fulldn|geometry_20261116_live128_lifted_product_projected_original_full_dn.py|44874|1d5299ed8cc90de02ca0dbd1f2ca1358cbc421e6b1ddaea74534c8831788f325|
-|runner|geometry_20261116_live128_lifted_product_projected_owned_run.py|39404|d61c81c14532bd5be2dc5a5f718196be1be922082a419e06dcc2c5463574b1ff|
-|reader|root_20261116_live128_lifted_product_projected_necessary.py|62562|9d3b25b88f31b7d1ddc383d566b13a10d845759ab7887aa2946b0b7d578d1d68|
+当前角色|实际basename|bytes|SHA256
+-|-|-:|-
+owner|geometry_20261116_live128_lifted_product_projected_same_call_owner.py|26325|b92065dd41d918046bd04c10ec4edec3e118090347691b91f0ee779c903bc8dd
+system|exact_20261116_live128_lifted_product_projected_current576_system.py|29071|f2f9db0189412c8dc2f75cda57627a03137dbf83d863d53033e0e2de40fcb346
+qr|exact_20261116_live128_lifted_product_projected_current576_chain_qr.py|21855|579977e8b794eb21c314465e0d74b0157769f77d13918a6f631d9c694ff604aa
+pipeline|geometry_20261116_live128_lifted_product_projected_call_pipeline.py|43265|d1b36754b39c168e3421d7ce804fd9b25e04583cf4b94ef3d907c127a83e077d
+call|geometry_20261116_live128_lifted_product_projected_current_call.mjs|45455|504a7314bb0242455dae2fdb9853dee135387ab9459ed7e72b6d710c46757573
+worker|geometry_20261116_live128_lifted_product_projected_worker.mjs|8321|57379bef7abd1483df1a10ff1ad1ab7256ccc9a2ae1f4d0fb548bc66dbc304af
+client|geometry_20261116_live128_lifted_product_projected_tail_client.py|39043|c2bd41b83f178bce138370433c5790b88233eeafff326ff7684a5e27350677db
+fulldn|geometry_20261116_live128_lifted_product_projected_original_full_dn.py|44874|1d5299ed8cc90de02ca0dbd1f2ca1358cbc421e6b1ddaea74534c8831788f325
+runner|geometry_20261116_live128_lifted_product_projected_owned_run.py|39404|d61c81c14532bd5be2dc5a5f718196be1be922082a419e06dcc2c5463574b1ff
+reader|root_20261116_live128_lifted_product_projected_necessary.py|62562|9d3b25b88f31b7d1ddc383d566b13a10d845759ab7887aa2946b0b7d578d1d68
 
 三个R534实际科学消费者保持原文件、完整原字节：
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-|boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9|
-|components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e|
-|assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a|
+角色|basename|bytes|SHA256
+-|-|-:|-
+boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9
+components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e
+assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a
 
 R564两件include为：
 
-|角色|basename|bytes|SHA256|
-|---|---|---:|---|
-|primal|root_20261116_exact_lifted_factor_product_primal128.cpp|26887|5a13551c0d68f3e12577d2da9c096bfb340a27787ac5bf3b658cf6fb9973e798|
-|trace|root_20261116_exact_lifted_factor_product_trace128.cpp|36019|ed8c674215ffe1f94a65010d115447804d07812b7f5f70c387b080f56c140447|
+角色|basename|bytes|SHA256
+-|-|-:|-
+primal|root_20261116_exact_lifted_factor_product_primal128.cpp|26887|5a13551c0d68f3e12577d2da9c096bfb340a27787ac5bf3b658cf6fb9973e798
+trace|root_20261116_exact_lifted_factor_product_trace128.cpp|36019|ed8c674215ffe1f94a65010d115447804d07812b7f5f70c387b080f56c140447
 
 primal相对R561仅七处完整literal，trace三处；真实callers另有自己的来源/当前schema/读回变换。所有完整替换表已随原plan保留，不依赖未公开的私库，也不靠sys.path加入未绑定目录来补来源。
 
@@ -210,24 +210,24 @@ B.same(current['same_call_complete128_value_components_and_explicit64_linear_mod
 
 actual63真实prefix与actual91 tail仍沿原公开来源恢复；后二者仅承担原声明的输入/初猜责任，不能继承旧native接受或J。原78source及原其余闭包真实恢复，不因当前432计数而省略它们。
 
-|原科学范围|本次保持|
-|---|---|
-|field/tail modes与spacing|112 / 112 / 2|
-|radial stage / node|576 / 577|
-|每node shooting state|224|
-|完整local RK state|226，含两个mean|
-|每stage方向列|224，全部形成|
-|owner原迭代 / 每轮trial|32 / 10|
-|owner solve tolerance|2e−9|
-|physical输出|338，原slope112、second112、两mean、height112次序|
-|requested physical J|mixed338×112，原有限差分/混合语义保持|
-|FD groups|direct_boundary与separated_boundary|
-|每组FD方向 / step层 / Richardson层|10 / 3 / 2|
-|FD相对阈值|5e−5，原全部适用收缩保持|
-|prefix inner原trial|17|
-|prefix RMS / boundary阈值|1e−6 / 1e−11|
-|原physical RMS/domain/fullDN|全部原函数及阈值|
-|最后fresh audit|同一真实current H，原要求保持|
+原科学范围|本次保持
+-|-
+field/tail modes与spacing|112 / 112 / 2
+radial stage / node|576 / 577
+每node shooting state|224
+完整local RK state|226，含两个mean
+每stage方向列|224，全部形成
+owner原迭代 / 每轮trial|32 / 10
+owner solve tolerance|2e−9
+physical输出|338，原slope112、second112、两mean、height112次序
+requested physical J|mixed338×112，原有限差分/混合语义保持
+FD groups|direct_boundary与separated_boundary
+每组FD方向 / step层 / Richardson层|10 / 3 / 2
+FD相对阈值|5e−5，原全部适用收缩保持
+prefix inner原trial|17
+prefix RMS / boundary阈值|1e−6 / 1e−11
+原physical RMS/domain/fullDN|全部原函数及阈值
+最后fresh audit|同一真实current H，原要求保持
 
 外部noJ请求不意味着内部可省J、mean、predictor或完整physical读出。原same-H cache只有实际完成该current call之后才成立；本次不借source准备造cache。可选predictor沿原可选失败规则，不增加验收条件。
 
@@ -235,24 +235,24 @@ actual63真实prefix与actual91 tail仍沿原公开来源恢复；后二者仅�
 
 ## 565.8 原绝对钟与全部资源上限
 
-|资源|原值|
-|---|---:|
-|job timeout|350 min|
-|science step timeout|320 min|
-|唯一科学总钟|19200 s|
-|readback/cleanup reserve|120 s|
-|factor cap|19200 s|
-|owner cap / replay reserve|6000 s / 1200 s|
-|stage cap|8000 s|
-|boundary / endpoint cap|600 s / 600 s|
-|audit cap|1800 s|
-|threads|4|
-|Node heap|6144 MiB|
-|jac workers / native exact workers|2 / 2|
-|native max factor bytes|2147483648|
-|startup free storage|68719476736 B|
-|resource free stop|2147483648 B|
-|uncached protocol calls最多声明数|18|
+资源|原值
+-|-:
+job timeout|350 min
+science step timeout|320 min
+唯一科学总钟|19200 s
+readback/cleanup reserve|120 s
+factor cap|19200 s
+owner cap / replay reserve|6000 s / 1200 s
+stage cap|8000 s
+boundary / endpoint cap|600 s / 600 s
+audit cap|1800 s
+threads|4
+Node heap|6144 MiB
+jac workers / native exact workers|2 / 2
+native max factor bytes|2147483648
+startup free storage|68719476736 B
+resource free stop|2147483648 B
+uncached protocol calls最多声明数|18
 
 其余runtime仍为max_nodes1200、material/physical角4096/4096、outer_iterations8、extension_step0.005、taper_fraction0.4、native_eta原字符串“1”。
 
@@ -324,17 +324,17 @@ source_result等整对象引用仅在与另一个已真实完整读取的source 
 
 ## 565.11 真实schema、路径与CLI
 
-|用途|当前schema|
-|---|---|
-|request|public-live128-root-lifted-product-projected-model-original-full112-FD-fullDN-request-v1|
-|source|R565-root-lifted-product-current-owner-projected-model-source-preparation-v1|
-|plan|R565-root-lifted-product-current-owner-projected-model-complete-source-plan-v1|
-|owner|R565-current-H-root-lifted-product-owner128-before-projected-model-v1|
-|policy|R565-current-H-root-lifted-product-live128-projected-model-client-policy-v1|
-|pipeline|R565-current-H-root-lifted-product-live128-projected-model-call-pipeline-v1|
-|fulldn|R565-live128-root-lifted-product-projected-model-actual63-H-original-FD-and-complete-fullDN-v1|
-|runner|R565-live128-root-lifted-product-projected-model-original-full112-owned-procedure-v1|
-|reader|R565-live128-root-lifted-product-projected-model-original-full112-necessary-v1|
+用途|当前schema
+-|-
+request|public-live128-root-lifted-product-projected-model-original-full112-FD-fullDN-request-v1
+source|R565-root-lifted-product-current-owner-projected-model-source-preparation-v1
+plan|R565-root-lifted-product-current-owner-projected-model-complete-source-plan-v1
+owner|R565-current-H-root-lifted-product-owner128-before-projected-model-v1
+policy|R565-current-H-root-lifted-product-live128-projected-model-client-policy-v1
+pipeline|R565-current-H-root-lifted-product-live128-projected-model-call-pipeline-v1
+fulldn|R565-live128-root-lifted-product-projected-model-actual63-H-original-FD-and-complete-fullDN-v1
+runner|R565-live128-root-lifted-product-projected-model-original-full112-owned-procedure-v1
+reader|R565-live128-root-lifted-product-projected-model-original-full112-necessary-v1
 
 实际路径变量为：
 

@@ -32,15 +32,15 @@ current_target_identity
 
 只用 Python 标准库，不 import 下列科学源。以下五份源码和两个既有证明按完整原 bytes/SHA 读取：
 
-| 文件 | SHA256 |
-|---|---|
-| `geometry_20261115_continuous_ten_frozen450_checkpoint.py` | `43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae` |
-| `geometry_20261115_continuous_ten_same_metric_profile.py` | `3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6` |
-| `geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py` | `72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682` |
-| `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| `geometry_20261115_current_C_ten450_shared_field.py` | `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3` |
-| `R286-original-stored-continuous-integral-and-metric-bridge.md` | `81d061a6db372a531a119d54298a68d1b9804a7e08fea0fd33bc5fe75a809efb` |
-| `R294-nine450-exact-C2-seams-and-target-atlas.md` | `6e04015255df15998333d2b1274e0423808b10c63a5209a02de6d7588a7f034e` |
+文件|SHA256
+-|-
+`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`
+`geometry_20261115_continuous_ten_same_metric_profile.py`|`3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6`
+`geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py`|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`
+`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+`geometry_20261115_current_C_ten450_shared_field.py`|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`
+`R286-original-stored-continuous-integral-and-metric-bridge.md`|`81d061a6db372a531a119d54298a68d1b9804a7e08fea0fd33bc5fe75a809efb`
+`R294-nine450-exact-C2-seams-and-target-atlas.md`|`6e04015255df15998333d2b1274e0423808b10c63a5209a02de6d7588a7f034e`
 
 这五个直接源 pin 不是原完整 BVP 闭包的替代。完整 source／数组／响应认证继续由原 R400 和 R409 源按自己的全部闭包执行。本入口没有额外读取该大闭包，也不把“文件 SHA 相同”称为数学成功。
 
@@ -77,14 +77,14 @@ R413-current-C-original-cuff-target-atlas-binding-v1-construction-v1
 
 字段：
 
-| 字段 | 要求／处理 |
-|---|---|
-| `schema` | 上述独立 schema |
-| `checkpoint_sha256` | 此次实际原 `checkpoint.json` 的完整 SHA |
-| `cut_correction_width` | 原计划明确选择的有限 binary64 数值；保持原 R409 正宽及后续 `rFar < cut-W` 责任 |
-| `cap_height` | 原计划明确有限字词；正、负、零都可，不新增正高度条件 |
-| `fixed_cap.markers` | 两帽全部 marker，允许空表，不能静默省略任何一项 |
-| `cuff` | 可省略；若给出，必须与原 C `rCuff` 的 IEEE 字词完全一致，不用容差 |
+字段|要求／处理
+-|-
+`schema`|上述独立 schema
+`checkpoint_sha256`|此次实际原 `checkpoint.json` 的完整 SHA
+`cut_correction_width`|原计划明确选择的有限 binary64 数值；保持原 R409 正宽及后续 `rFar < cut-W` 责任
+`cap_height`|原计划明确有限字词；正、负、零都可，不新增正高度条件
+`fixed_cap.markers`|两帽全部 marker，允许空表，不能静默省略任何一项
+`cuff`|可省略；若给出，必须与原 C `rCuff` 的 IEEE 字词完全一致，不用容差
 
 每个 marker 恰有 `upper`（布尔）、`center`（两个有限数值）、`radius`（正有限数值）、`height`（有限数值）。这些与 R409 的既有 cap 定义一致，完整相交 marker 会保留。来源文件 SHA 明确绑定；不会读取未来尚不存在的参数或填一个示例成功值。
 

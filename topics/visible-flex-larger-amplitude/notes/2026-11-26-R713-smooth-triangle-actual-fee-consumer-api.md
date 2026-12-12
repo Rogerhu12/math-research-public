@@ -14,12 +14,12 @@
 
 前驱是已刊 R710 完整 85e90f67a588f886f068532d76d678aa9fd8e24c1283f73e24d4f5e00ac172b9。没有修改它。新来源严格绑定：
 
-| 角色 | 完整 SHA256 |
-|---|---|
-| R711 provider | 0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b |
-| R711 mean kernel | f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917 |
-| R711 complete driver | fd95d91abe9525cbfa34d55bd576be7dfba1fe25fcafb73bdaaea40e003ad65f |
-| R711 pure reader | 3914004ac39b838c33411bd11660bb8fbec1372630c3569f3ea4ad5ae16c0f97 |
+角色|完整 SHA256
+-|-
+R711 provider|0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b
+R711 mean kernel|f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917
+R711 complete driver|fd95d91abe9525cbfa34d55bd576be7dfba1fe25fcafb73bdaaea40e003ad65f
+R711 pure reader|3914004ac39b838c33411bd11660bb8fbec1372630c3569f3ea4ad5ae16c0f97
 
 新输出 schema 为 complete-supported-smooth-triangle-seed-angular-and-node-error-bounds-v1；输入请求 schema 为 actual-supported-smooth-triangle-seed-accurate-fee-request-v1。原五段请求、旧报告、不同 profile/模型/批次不能冒充。
 
@@ -65,15 +65,15 @@ mean_jet_bounds(seed, working, fees, bits=160, taylor_order=48, profile_series_o
 
 仍必须提供的外部准确输入如下；它们没有0默认：
 
-| fees键 | 准确含义 |
-|---|---|
-| accurate_S_enclosure | 同固定符号域S的正区间 |
-| K_norm_lower / K_norm_upper / K_vertical_lower | 同一准确K的完整界 |
-| accurate_reference_unit_and_nonnegative_vertical_on_complete_boundary | 已付完整端层参考性质的明确声明 |
-| accurate_centered_total_equation_residual_norms | 三个准确总方程零/一/二阶残差范数上界 |
-| boundary_reference_phi_norm_upper / boundary_reference_phiphi_norm_upper | 全端层原参考两角导界 |
-| accurate_fixed_chart_radial_jets.e / ep / epp | 同固定材料角径向架的三个准确向量盒 |
-| fixed_chart_e_is_the_accurate_horizontal_unit_radial_vector | 该完整架性质的明确声明 |
+fees键|准确含义
+-|-
+accurate_S_enclosure|同固定符号域S的正区间
+K_norm_lower / K_norm_upper / K_vertical_lower|同一准确K的完整界
+accurate_reference_unit_and_nonnegative_vertical_on_complete_boundary|已付完整端层参考性质的明确声明
+accurate_centered_total_equation_residual_norms|三个准确总方程零/一/二阶残差范数上界
+boundary_reference_phi_norm_upper / boundary_reference_phiphi_norm_upper|全端层原参考两角导界
+accurate_fixed_chart_radial_jets.e / ep / epp|同固定材料角径向架的三个准确向量盒
+fixed_chart_e_is_the_accurate_horizontal_unit_radial_vector|该完整架性质的明确声明
 
 这些外部对象的真实性不是本模块自动认证的。root存在条件、正性或包围不一致时会保留实际不完整输出并失败；不会解释成物理不存在。
 

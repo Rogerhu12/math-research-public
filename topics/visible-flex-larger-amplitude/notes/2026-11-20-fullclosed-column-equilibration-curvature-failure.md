@@ -36,14 +36,14 @@ The diagonal estimate ranges from 9.956161026312131e-16 to 1052.4326920596438. T
 
 LSMR reaches its declared iteration budget (stop code 7): normr=.0035132420839087985, normar=7.255666470297799e-5, normA=81.00334149060573, condA=11.40482982871251, normx=.11215595539065831. The original normalized objective is .00021635388536757599; the linearized full-step prediction is .000011084974107179255, with half-objective directional derivative -.00020098558756173062. The full physical jet correction has max |delta Y|=.018211863422556478, |delta U|=.34119969304827913, |delta A|=49727.21765113396, and delta H=-.002687446450021759.
 
-| Actual step alpha | Complete SSE | Max relative Gram | Accepted by original metric criterion |
-|---:|---:|---:|:---|
-| 1 | 22647428.69776603 | 209.6495598287618 | no |
-| 1/2 | 1415725.6108005 | 52.41238061161578 | no |
-| 1/4 | 88958.46270933442 | 13.103091053117039 | no |
-| 1/8 | 6170.752893795105 | 3.275771286388763 | no |
-| 1/16 | 1071.6866836444885 | .8189426561605666 | no |
-| 1/32 | 792.5303770626725 | .30083663759909696 | yes |
+Actual step alpha|Complete SSE|Max relative Gram|Accepted by original metric criterion
+-:|-:|-:|:-
+1|22647428.69776603|209.6495598287618|no
+1/2|1415725.6108005|52.41238061161578|no
+1/4|88958.46270933442|13.103091053117039|no
+1/8|6170.752893795105|3.275771286388763|no
+1/16|1071.6866836444885|.8189426561605666|no
+1/32|792.5303770626725|.30083663759909696|yes
 
 All these trials have finite residuals and positive sampled rho, relative E and metric determinant. The accepted trial has determinant minimum .8037231681156474, relative E minimum .7546720024659035, rho minimum .16601946618026764, and the simple angular Lipschitz rho lower estimate .1383286452814113.
 

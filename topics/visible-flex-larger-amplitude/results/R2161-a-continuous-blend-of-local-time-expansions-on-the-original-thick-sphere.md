@@ -16,11 +16,11 @@ Its score $b$ on the fixed probe grid for this level is the maximum, in ppm, of 
 
 Use the union of the 129 phases $j/128$ and the 128 interior phases $(j+.357)/128$. The training grid at each center uses the relative offset $.5$ and subdivision factor 3. The spatial probe uses offset $.319$ and factor 4. Peaking over the two welded material charts and all registered test phases gives:
 
-| Spline intervals (shoulder, disk, quadrant) | Time intervals | Regularizer | Original ppm | Blended ppm | Largest sampled displacement | Largest sampled derivative correction |
-|---|---:|---:|---:|---:|---:|---:|
-| $(32,20,16)$ | 24 | $10^{-6}$ | .803118 | .806753 | .000009054 | .000044377 |
-| $(48,32,23)$ | 32 | $3\cdot10^{-7}$ | .803326 | .750854 | .000009068 | .000177824 |
-| $(66,44,31)$ | 40 | $10^{-7}$ | .805574 | .736171 | .000016268 | .000397041 |
+Spline intervals (shoulder, disk, quadrant)|Time intervals|Regularizer|Original ppm|Blended ppm|Largest sampled displacement|Largest sampled derivative correction
+-|-:|-:|-:|-:|-:|-:
+$(32,20,16)$|24|$10^{-6}$|.803118|.806753|.000009054|.000044377
+$(48,32,23)$|32|$3\cdot10^{-7}$|.803326|.750854|.000009068|.000177824
+$(66,44,31)$|40|$10^{-7}$|.805574|.736171|.000016268|.000397041
 
 The original peak increases slightly as more spatial points are tested. The derivative changes grow as the refined fits reduce the sampled peak. The second-jet diagnostic in the code is a pointwise estimate incorporating tangential and normal components of the correction. It is sampled and does not enclose reach or exclude a distant normal collision.
 

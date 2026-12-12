@@ -10,29 +10,29 @@
 
 本次六个运行/入口文件：
 
-|role|repo-relative 路径|bytes|SHA256|
-|---|---|---:|---|
-|bridge|`topics/visible-flex-larger-amplitude/computations/geometry_20261116_current_C_same_call_cubic_bridge.py`|24718|`861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb`|
-|composer|`topics/visible-flex-larger-amplitude/computations/root_20261116_request239_sampling_refinement_composition.py`|76607|`ebd89315edd17a1e9da8b49c73ec770e108213ef4f4c58d59ddaf0da92224d41`|
-|entry|`topics/visible-flex-larger-amplitude/computations/root_20261116_request239_actual_source_entry.py`|38204|`27ef948f256d32994192e8fffb550add9697e69e92d7186c3eeb90f385db4a16`|
-|plan|`topics/visible-flex-larger-amplitude/notes/r570-same-call-cubic-complete-source-plan.json`|71198|`05513054b03e64c1d82c16db2458ec270e5364198dfa382c39fb81fed3128504`|
-|request|`topics/visible-flex-larger-amplitude/notes/current-C-same-call-cubic-refinement239-request.json`|54783|`6eb0b2572b8ef204b80e1c5d6172e902c0b37254d305f641cb11bef4f818812f`|
-|workflow|`.github/workflows/visible-current-C-same-call-cubic-refinement239.yml`|91712|`f49152d9f22af88a35be61056117e07de7cd2d0e54ac985599a42a900b3a8c4d`|
+role|repo-relative 路径|bytes|SHA256
+-|-|-:|-
+bridge|`topics/visible-flex-larger-amplitude/computations/geometry_20261116_current_C_same_call_cubic_bridge.py`|24718|`861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb`
+composer|`topics/visible-flex-larger-amplitude/computations/root_20261116_request239_sampling_refinement_composition.py`|76607|`ebd89315edd17a1e9da8b49c73ec770e108213ef4f4c58d59ddaf0da92224d41`
+entry|`topics/visible-flex-larger-amplitude/computations/root_20261116_request239_actual_source_entry.py`|38204|`27ef948f256d32994192e8fffb550add9697e69e92d7186c3eeb90f385db4a16`
+plan|`topics/visible-flex-larger-amplitude/notes/r570-same-call-cubic-complete-source-plan.json`|71198|`05513054b03e64c1d82c16db2458ec270e5364198dfa382c39fb81fed3128504`
+request|`topics/visible-flex-larger-amplitude/notes/current-C-same-call-cubic-refinement239-request.json`|54783|`6eb0b2572b8ef204b80e1c5d6172e902c0b37254d305f641cb11bef4f818812f`
+workflow|`.github/workflows/visible-current-C-same-call-cubic-refinement239.yml`|91712|`f49152d9f22af88a35be61056117e07de7cd2d0e54ac985599a42a900b3a8c4d`
 
 本说明及 R570 proof 也是正式文稿。完整 final manifest 为交接元数据，不是运行科学输入；生成的56个完整 Python/MJS 输出仅在同 job 真实 computations 中形成，不把2MB以上展开副本再刊 Git。
 
 真实冻结祖先为：
 
-|祖先|bytes|SHA256|
-|---|---:|---|
-|完整238外层请求 `current-C-prefix-tube-complete-refinement238-request.json`|47456|`cd71c4dff1629eeab92961994034b4a18b62b9665554653163dbf6ada444ee6e`|
-|实际238 workflow `visible-current-C-generation-complete-refinement238.yml`|91505|`006fd8292ac2d177423837484a08c4c2ba8c35c9c72f06064ece6623466559a4`|
-|R567七输出plan|27356|`36fc6e09fef6e0b80c491fbb60464211417434082464a876851f1ddce2c7f537`|
-|原235 metadata六输出plan|90706|`a13eca1ca47d21ba5f5afc42fecd4a6e9d0d9794f21bf961cd570edc7db93913`|
-|R544完整49输出plan|76039|`10002d1bacbf88792750884537ae16b0c1993049be8bb2306502339032a98a2b`|
-|原222修复后完整220源合同|99330|`2d1c3a7d56093f0009367bce0e201af14692b51541b759aa3d60b7737dfdaad2`|
-|原冻结220完整合同|99218|`f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba`|
-|原205完整科学子合同|97406|`06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`|
+祖先|bytes|SHA256
+-|-:|-
+完整238外层请求 `current-C-prefix-tube-complete-refinement238-request.json`|47456|`cd71c4dff1629eeab92961994034b4a18b62b9665554653163dbf6ada444ee6e`
+实际238 workflow `visible-current-C-generation-complete-refinement238.yml`|91505|`006fd8292ac2d177423837484a08c4c2ba8c35c9c72f06064ece6623466559a4`
+R567七输出plan|27356|`36fc6e09fef6e0b80c491fbb60464211417434082464a876851f1ddce2c7f537`
+原235 metadata六输出plan|90706|`a13eca1ca47d21ba5f5afc42fecd4a6e9d0d9794f21bf961cd570edc7db93913`
+R544完整49输出plan|76039|`10002d1bacbf88792750884537ae16b0c1993049be8bb2306502339032a98a2b`
+原222修复后完整220源合同|99330|`2d1c3a7d56093f0009367bce0e201af14692b51541b759aa3d60b7737dfdaad2`
+原冻结220完整合同|99218|`f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba`
+原205完整科学子合同|97406|`06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`
 
 238已刊 source head `a4c45fc70851164436ed2be48c531a54fbbec11b` 仅为来源，不是239的 actual head。238/233的实际运行不被本入口读取、复用或推断。新 run/head 必须由根端唯一正式 dispatch 后的官方回执另记。
 
@@ -70,11 +70,11 @@ actual computations 必须等于当前已加载文件的 HERE，proof directory 
 
 实际集合为：
 
-|范围|原238|新增|本次完整|
-|---|---:|---:|---:|
-|public|302|5|307|
-|generated|255|56|311|
-|合计|557|61|618|
+范围|原238|新增|本次完整
+-|-:|-:|-:
+public|302|5|307
+generated|255|56|311
+合计|557|61|618
 
 新增public是 R569原库、新桥、新composer、新entry和新plan。原557逐名称/完整SHA保留；旧已知 syntax-only历史排除仍只有原两个owner，当前调用不引用它们。
 
@@ -230,11 +230,11 @@ R569.bind_loaded_cubic_quintic(
 
 三个新phase reader实际调用 `phase_capture_necessary`，均在原quiet后：
 
-|reader责任|实际phase位置|新必要键|
-|---|---|---|
-|first|launch/full-BVP/design453、frozen450|`actual_same_call_cubic_phases`|
-|refined112|owner/refined-BVP/refined450|`actual_same_call_literal_cubic`|
-|incrementalM|owner/refined-BVP/refined-M|`actual_same_call_literal_cubic`|
+reader责任|实际phase位置|新必要键
+-|-|-
+first|launch/full-BVP/design453、frozen450|`actual_same_call_cubic_phases`
+refined112|owner/refined-BVP/refined450|`actual_same_call_literal_cubic`
+incrementalM|owner/refined-BVP/refined-M|`actual_same_call_literal_cubic`
 
 此API只用标准库完整读取JSON/流式核成员bytes/SHA；不 import R569数值函数、不重算PPoly、RHS或Bernstein。完整status/result原值及所有成员identity直接保留，未知文件身份也保。原reader先前的另一个scope错误不自动跳过这项独立quiet读回。
 
@@ -244,15 +244,15 @@ refined112的原phase API是R441 `448c35c3…`；union的phase API是原真实 `
 
 关键frames：
 
-|scope|BEGIN/END中间固定名称|
-|---|---|
-|当前source entry|`REQUEST239_ACTUAL_SOURCE_BINDING_NECESSARY`|
-|十一代完整generation|`REQUEST239_COMPLETE_SOURCE_GENERATION_NECESSARY`|
-|当前source composition|`REQUEST239_SOURCE_COMPOSITION_NECESSARY`|
-|完整refinement|`REQUEST239_REFINEMENT_NECESSARY`|
-|same-C source composition|`REQUEST239_SAME_C_SOURCE_COMPOSITION_NECESSARY`|
-|同次cubic measurement/compare|`REQUEST239_SAME_CALL_CUBIC_COMPLETE_METRIC_EVIDENCE`|
-|same-C合并必要|`REQUEST239_SAME_C_COMPLETE_NECESSARY`|
+scope|BEGIN/END中间固定名称
+-|-
+当前source entry|`REQUEST239_ACTUAL_SOURCE_BINDING_NECESSARY`
+十一代完整generation|`REQUEST239_COMPLETE_SOURCE_GENERATION_NECESSARY`
+当前source composition|`REQUEST239_SOURCE_COMPOSITION_NECESSARY`
+完整refinement|`REQUEST239_REFINEMENT_NECESSARY`
+same-C source composition|`REQUEST239_SAME_C_SOURCE_COMPOSITION_NECESSARY`
+同次cubic measurement/compare|`REQUEST239_SAME_CALL_CUBIC_COMPLETE_METRIC_EVIDENCE`
+same-C合并必要|`REQUEST239_SAME_C_COMPLETE_NECESSARY`
 
 first原R505与successor原R496算法family frame保留，实际producer source descriptor改为本plan真实新文件，报告会包含新scope。其原字段、原errors及原markers不删。same-C首head/三个metric仍其原request230算法schema/frame，真实来源文件已在56表独立登记；不因basename含239就编造新的数值算法schema。
 

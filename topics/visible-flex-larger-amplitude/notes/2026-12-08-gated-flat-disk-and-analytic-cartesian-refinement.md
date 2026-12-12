@@ -113,11 +113,11 @@ $L$ 是实际图的非局部径向误差；不能删除它后声称等距。读�
 
 ## 4. 完整实际返回与失败范围
 
-|阶段|完整目标|实际读法|最大相对 Gram|
-|---|---|---|---|
-| design | 尚在设计，末字随后冻结 | 优化器非局部 held 网 | $6.436751135004582\,10^{-11}$ |
-| fixed-8 | 同一 $E_\star$ | 独立分断点实际 XYZ，Q112/N48，五点步长 .00004 | $9.139835755310002\,10^{-11}$ |
-| fixed-11 | 同一 $E_\star$ | 独立实际 Cartesian 解析微分，Q128/N72 | $4.704581169079347\,10^{-11}$ |
+阶段|完整目标|实际读法|最大相对 Gram
+-|-|-|-
+design|尚在设计，末字随后冻结|优化器非局部 held 网|$6.436751135004582\,10^{-11}$
+fixed-8|同一 $E_\star$|独立分断点实际 XYZ，Q112/N48，五点步长 .00004|$9.139835755310002\,10^{-11}$
+fixed-11|同一 $E_\star$|独立实际 Cartesian 解析微分，Q128/N72|$4.704581169079347\,10^{-11}$
 
 fixed-8 最大点 $(r,q)=(.2263875,0)$，归一三个分量 $(9.139822232384631\,10^{-11},-1.1064165457524077\,10^{-13},8.737455203799982\,10^{-13})$；实际差分曲率采样最大2.1990593621900603，Cartesian补偿最大 $1.4746522518955138\,10^{-13}$，新高度自由周期与目标最大差 $5.7975846345925675\,10^{-12}$。这些是有限审计，未证明全点曲率界。
 
@@ -131,26 +131,26 @@ fixed-11 最坏点 $(.235,\pi/2)$，分量 $(-4.704581169079347\,10^{-11},7.3041
 
 生成数组和日志保留在运行临时区，不写Git。完整生成链无需依赖临时区；SHA辨识本次实际完成的字，不补写缺失的未来返回。
 
-|实际文件|字节|SHA-256|
-|---|---:|---|
-|target.json|1375|225ce65a4e7cc45a632db3e9eea0074153e4f9e5e6ae6595588a5f460d7b2377|
-|fixed-8.json|2268|84e72e1c765798d9be1a4438fe900e8d9fd49b9089c688fb3addd97fe37e6db6|
-|fixed-11.json|3601|50c846f8994fabbf19194e7b0ac7b7f00adf57aef8871769c56cdb6fcb8f75e7|
-|fixed-8-world112.json|370|40f46e11f2efddcd116fdb1705d161aa36ec9a3a5cc15c5ce49cb124fd819dea|
-|fixed-11-analytic128.json|526|15b9334938c8b28d73cd5b9ce82b9eafa98cef2b9c0d198c141a641b33cfc89a|
-|原11阶 stdout|873|b1f33b266b374299b838d9f37e1a42d8901961e1746c9e0d3e31a79151702cad|
+实际文件|字节|SHA-256
+-|-:|-
+target.json|1375|225ce65a4e7cc45a632db3e9eea0074153e4f9e5e6ae6595588a5f460d7b2377
+fixed-8.json|2268|84e72e1c765798d9be1a4438fe900e8d9fd49b9089c688fb3addd97fe37e6db6
+fixed-11.json|3601|50c846f8994fabbf19194e7b0ac7b7f00adf57aef8871769c56cdb6fcb8f75e7
+fixed-8-world112.json|370|40f46e11f2efddcd116fdb1705d161aa36ec9a3a5cc15c5ce49cb124fd819dea
+fixed-11-analytic128.json|526|15b9334938c8b28d73cd5b9ce82b9eafa98cef2b9c0d198c141a641b33cfc89a
+原11阶 stdout|873|b1f33b266b374299b838d9f37e1a42d8901961e1746c9e0d3e31a79151702cad
 
 本次新增／修改的纯源：
 
-|文件|字节|SHA-256|
-|---|---:|---|
-|four_roll_flat_gate.js|501|daad45bb6f2cf96257d4cc312cf18313bf8455f09a719f89e0122d7f8109f2ae|
-|four_roll_gated.js|2642|39ed3430f2f4c8a03266c39b74d3aa4189e7da085798fa6be5cc3509baac590f|
-|four_roll_gated_cold.js|2007|63591405d57b0b9338fbba5efffda26f49d7c38a05c700516747727e3607760d|
-|four_roll_gated_resume.js|1503|8f8cb2d33fc382df44dfa0981c73f9ca2686737316cbfc6310fb0e65d38377b0|
-|four_roll_analytic_world.js|6810|e5723954c31e0a1f799528ebfef6b7aa656ee9b07d6481dd717ef85b410a1f0b|
-|four_roll_bridge.js|10421|91e31cc4d04df08761b43a227967bdd63440ad51619f667926575fe317ee59d9|
-|four_roll_split_world.js|6675|157b85a940a0d539ca59468c3ade2b7b1e71b465e4a90e292327dede495809f9|
+文件|字节|SHA-256
+-|-:|-
+four_roll_flat_gate.js|501|daad45bb6f2cf96257d4cc312cf18313bf8455f09a719f89e0122d7f8109f2ae
+four_roll_gated.js|2642|39ed3430f2f4c8a03266c39b74d3aa4189e7da085798fa6be5cc3509baac590f
+four_roll_gated_cold.js|2007|63591405d57b0b9338fbba5efffda26f49d7c38a05c700516747727e3607760d
+four_roll_gated_resume.js|1503|8f8cb2d33fc382df44dfa0981c73f9ca2686737316cbfc6310fb0e65d38377b0
+four_roll_analytic_world.js|6810|e5723954c31e0a1f799528ebfef6b7aa656ee9b07d6481dd717ef85b410a1f0b
+four_roll_bridge.js|10421|91e31cc4d04df08761b43a227967bdd63440ad51619f667926575fe317ee59d9
+four_roll_split_world.js|6675|157b85a940a0d539ca59468c3ade2b7b1e71b465e4a90e292327dede495809f9
 
 
 
@@ -185,7 +185,7 @@ console.log(JSON.stringify(require('./four_roll_cap_audit').audit(cap,96,1800)))
 
 新增纯源：
 
-|文件|字节|SHA-256|
-|---|---:|---|
-|four_roll_cap_word.js|2376|be53bf07641155852ce34d1edffc60fdd619a095fff8fa1369621bcca44b01dd|
-|four_roll_gated_stage.js|1548|c7f903240bcc49c1e3eb9c91ed303186c8010b8f4a2ef1ffb5963bbcc5b1cec2|
+文件|字节|SHA-256
+-|-:|-
+four_roll_cap_word.js|2376|be53bf07641155852ce34d1edffc60fdd619a095fff8fa1369621bcca44b01dd
+four_roll_gated_stage.js|1548|c7f903240bcc49c1e3eb9c91ed303186c8010b8f4a2ef1ffb5963bbcc5b1cec2

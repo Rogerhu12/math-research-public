@@ -14,10 +14,10 @@ actual130的七份完整摘要有33次真实试探、7次接受、26次拒绝；
 
 每组保持原2048个物理phi角行，完整行数71680。顺序为全部LEFT再全部MID：
 
-|类型|原fraction|完整interval，按源码次序|
-|---|---|---|
-|LEFT21|0.17267316464601146|463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485,486,487|
-|MID14|0.5|471,472,473,475,477,479,480,481,482,483,484,485,486,487|
+类型|原fraction|完整interval，按源码次序
+-|-|-
+LEFT21|0.17267316464601146|463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,484,485,486,487
+MID14|0.5|471,472,473,475,477,479,480,481,482,483,484,485,486,487
 
 22个唯一capture interval为463,464,465,466,467,468,469,470,471,472,473,475,477,479,480,481,482,483,484,485,486,487。端点由这些interval与其右端点的真实并集形成，完整覆盖26个节点463..488。LEFT463新增capture463和node463；MID472使用已有472/473，没有第二份完整J。
 
@@ -45,10 +45,10 @@ trial的selected查询从该trial真实state读取，只另作角值观察，不
 
 安全transport核官方身份及整个ZIP，只提取以下两件并核成员CRC/原bytes；其它成员不解压、不冒完整payload审计：
 
-|原父件|bytes|SHA256|
-|---|---:|---|
-|warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67|
-|driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff|
+原父件|bytes|SHA256
+-|-:|-
+warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67
+driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff
 
 初父schema为exact-constraint-thirty-one-query-condensed-complete-H-warm-v1。原accepted_warm_steps=1、optimization_progress=true而success/new_coupled_finite_acceptance=false，不是native锚。
 
@@ -56,12 +56,12 @@ trial的selected查询从该trial真实state读取，只另作角值观察，不
 
 四数学输入从原918fdb11历史提交恢复到本请求临时目录，逐SHA绑定：
 
-|输入|SHA256|
-|---|---|
-|accepted|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
-|zero-tail anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
-|tail config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+输入|SHA256
+-|-
+accepted|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
+zero-tail anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
+tail config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
 
 准确历史路径在model recipe和helper.INPUTS中；公开原78来源只恢复一次。没有使用已删118/130末场，也不先重跑它们以伪称连续轨迹。
 
@@ -69,17 +69,17 @@ trial的selected查询从该trial真实state读取，只另作角值观察，不
 
 每批新进程重新形成原A、唯一fresh完整J、当前权重、B、C、完整H及g；不复用父方向、旧J或旧QP结果。原完整square-root凝缩、C候选与H候选比较、外部恢复和原后验均不改。原后验可能非有限或不佳，不成为额外接受门，也不被解释成严格QP最优证书。
 
-|参数|本次沿用原值|
-|---|---|
-|iterations / damping|1 / 270|
-|lsmr iterations / projection sweeps|200 / 200|
-|line-search steps|17|
-|原model预算|1200秒|
-|condensed预算|600秒|
-|trial reserve / recovery reserve|90秒 / 30秒|
-|max working / dual sweeps|512 / 200|
-|guard/FD角度参数|4096|
-|jac workers|2|
+参数|本次沿用原值
+-|-
+iterations / damping|1 / 270
+lsmr iterations / projection sweeps|200 / 200
+line-search steps|17
+原model预算|1200秒
+condensed预算|600秒
+trial reserve / recovery reserve|90秒 / 30秒
+max working / dual sweeps|512 / 200
+guard/FD角度参数|4096
+jac workers|2
 
 17档原试探正文、原候选选择、真实有限域、完整RHS、BC、两套RMS与同一批冻结权重的实际下降判断保留。warm下降不是原最终RMS/BC容差已通过；跨批重新形成W，不能拿首W减末W冒同一目标总下降。
 
@@ -115,16 +115,16 @@ stdout使用BEGIN_THIRTY_FIVE_BATCH_SCALAR_SUMMARY和END_THIRTY_FIVE_BATCH_SCALA
 
 model recipe绑定85源码及1份参数manifest；worker再单独绑定，合计86源码。前80份冻结依赖和原source/input恢复保持，新增4科学薄入口+1readout；旧33仅来源核而不执行其search。全部完整pin以recipe为准，不靠文件名替代身份。
 
-|本次文件|bytes|SHA256|
-|---|---:|---|
-|geometry_20261115_thirty_five_query_domain_operator.py|35086|31b41de105bdfabbdc4bb1df2f562643249e8dd4baabf40aed5280c502369cbf|
-|geometry_20261115_thirty_five_query_condensed_warm.py|49005|18796ca062c4e68f4e15f975cb2617161a675ef2fa547a9a44ae8d340793a0ff|
-|geometry_20261115_thirty_five_query_condensed_response.py|2622|2df69f7f0d01870792458b9587ab0fb7b62e8c1cce9103fc0a5f6d106d3b7d92|
-|geometry_20261115_thirty_five_query_collocation_observer_warm.py|16732|4867364d1f1bbbf0185b1dafa769d58e6bd14d1271b4e41c5b29716c39ed28c5|
-|root_20261115_thirty_five_temporary_readout.py|16955|7a58bf11cb169548c6df50a8b75831bafe023f79478bf7251cf2b03798d54e5d|
-|public-thirty-five-model-recipe.json|26893|c190e447b35e073db54ad5b06d10d6e85c94931280164093fd79b0a42b2f1f93|
-|geometry_20261115_thirty_five_temporary_batches.py|27150|99e8a10fee51ac9eaf4569783734d306f8be4380a20db4364bcff244d9371a0d|
-|public-thirty-five-batch-request.json|8330|a6d0f90fa83ca5c3d8011f446beec79e676c27ce8c9198792238539f8a6f1e95|
-|visible-larger-public-thirty-five-batches.yml|7995|826017b25b9b6076d116ff0065ac953fcd1ca29349c8beba69dd98c5af39ddb9|
+本次文件|bytes|SHA256
+-|-:|-
+geometry_20261115_thirty_five_query_domain_operator.py|35086|31b41de105bdfabbdc4bb1df2f562643249e8dd4baabf40aed5280c502369cbf
+geometry_20261115_thirty_five_query_condensed_warm.py|49005|18796ca062c4e68f4e15f975cb2617161a675ef2fa547a9a44ae8d340793a0ff
+geometry_20261115_thirty_five_query_condensed_response.py|2622|2df69f7f0d01870792458b9587ab0fb7b62e8c1cce9103fc0a5f6d106d3b7d92
+geometry_20261115_thirty_five_query_collocation_observer_warm.py|16732|4867364d1f1bbbf0185b1dafa769d58e6bd14d1271b4e41c5b29716c39ed28c5
+root_20261115_thirty_five_temporary_readout.py|16955|7a58bf11cb169548c6df50a8b75831bafe023f79478bf7251cf2b03798d54e5d
+public-thirty-five-model-recipe.json|26893|c190e447b35e073db54ad5b06d10d6e85c94931280164093fd79b0a42b2f1f93
+geometry_20261115_thirty_five_temporary_batches.py|27150|99e8a10fee51ac9eaf4569783734d306f8be4380a20db4364bcff244d9371a0d
+public-thirty-five-batch-request.json|8330|a6d0f90fa83ca5c3d8011f446beec79e676c27ce8c9198792238539f8a6f1e95
+visible-larger-public-thirty-five-batches.yml|7995|826017b25b9b6076d116ff0065ac953fcd1ca29349c8beba69dd98c5af39ddb9
 
 本接口只据原R309及这些实际源码/metadata编写，没有执行producer、J、方向、试探或FD。没有实际本次输出前，不能填写接受alpha、域已修好、QP最优或任何最终完成标志。

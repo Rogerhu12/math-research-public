@@ -9,11 +9,11 @@
 
 父入口是 [R273 原十次试探接口](2026-11-14-native-damped-chain-original-trial-interface.md)，不再采用旧52的 producer pin。
 
-| 父文件 | SHA256 |
-|---|---|
-| `geometry_20261114_native_damped_chain_trial_replay.py` | `ebd3110e7ba9b2edeca155370d2c7fd6f02d3757ae285379d54a2b4a39793ccd` |
-| `geometry_20261114_native_damped_chain_trial_replay_hook.mjs` | `884d2d44439151d0dbc5d474e20ebe5c024e577396088f01717d33a522b50323` |
-| `exact_20261114_native_damped_chain_qr.py` | `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33` |
+父文件|SHA256
+-|-
+`geometry_20261114_native_damped_chain_trial_replay.py`|`ebd3110e7ba9b2edeca155370d2c7fd6f02d3757ae285379d54a2b4a39793ccd`
+`geometry_20261114_native_damped_chain_trial_replay_hook.mjs`|`884d2d44439151d0dbc5d474e20ebe5c024e577396088f01717d33a522b50323`
+`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`
 
 父 result、spec、summary 的 schema 分别是 `original-native-damped-chain-trial-replay-result-v1`、`original-native-damped-chain-trial-replay-spec-v1`、`original-native-damped-chain-trial-replay-summary-v1`。完整 spec 是 gzip 文件，身份是其压缩字节 SHA。一次接受的计划停止标记是 `VISIBLE_NATIVE_DAMPED_CHAIN_TRIAL_REPLAY_ACCEPTED_STOP_V1`。
 
@@ -31,15 +31,15 @@
 
 若父 replay 真有一条原试探接受，消费以下实际证据。
 
-| 原件 | 必须保留的事实与身份 |
-|---|---|
-| 父 result | 完整 SHA、新 producer/hook、`replay_completed=true`、`trial_accepted=true`、一次请求和正常 worker 退出、真正的计划停止消息 |
-| summary 与试探记录 | 原 alpha 顺序；唯一 accepted 是实际最后记录；真实有限 `trialNorm < baseNorm`；完整原 guard 与尺度来源 |
-| `selected-state-checkpoint.json.gz` | `original-native-one-trial-selected-state-v1`；source/hook/spec/direction/capture/step/direct/matrix 身份；实际 eta 与 R273 model scope |
-| `selected-state.f64le.gz` | 压缩与未压缩 SHA、完整 `[577,224]` 原坐标二进制、f64 little-endian、C 顺序、负零原位 |
-| checkpoint rows | node0…576完整、每行224项、合法负零侧表；编码后与 selected binary 全字节相同 |
-| H / parameters / rawNode | 同完整 H、原参数、原节点与原方向约定，不插值、不重网格、不重新求初猜 |
-| 原 graphs/gains/scales/far | 与父 trial 使用的原构造器字节与记录一致，不用 R273 的列坐标或内部缩放替代 |
+原件|必须保留的事实与身份
+-|-
+父 result|完整 SHA、新 producer/hook、`replay_completed=true`、`trial_accepted=true`、一次请求和正常 worker 退出、真正的计划停止消息
+summary 与试探记录|原 alpha 顺序；唯一 accepted 是实际最后记录；真实有限 `trialNorm < baseNorm`；完整原 guard 与尺度来源
+`selected-state-checkpoint.json.gz`|`original-native-one-trial-selected-state-v1`；source/hook/spec/direction/capture/step/direct/matrix 身份；实际 eta 与 R273 model scope
+`selected-state.f64le.gz`|压缩与未压缩 SHA、完整 `[577,224]` 原坐标二进制、f64 little-endian、C 顺序、负零原位
+checkpoint rows|node0…576完整、每行224项、合法负零侧表；编码后与 selected binary 全字节相同
+H / parameters / rawNode|同完整 H、原参数、原节点与原方向约定，不插值、不重网格、不重新求初猜
+原 graphs/gains/scales/far|与父 trial 使用的原构造器字节与记录一致，不用 R273 的列坐标或内部缩放替代
 
 恢复时直接采用 selected binary。不能重新计算 `base + alpha*delta` 生成“同一个”状态；该计算的浮点次序与真实原 trial 有可能不同。JSON 只提供独立的完整行与负零身份核对。
 

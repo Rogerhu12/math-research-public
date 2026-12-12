@@ -24,24 +24,24 @@ Error: multiple-shooting line search failed at 0.04177307820740199
 
 本次只复用已经完成的两个对象：actual28 的原 with-J 基态回执，以及 actual54 产生并保存的方向。基态原值如下，均直接抄自 Actions number-record；十六进制为 little-endian binary64 原字节。
 
-|基态字段|原保存值|原字节|
-|---|---:|---|
-|原 scaled infinity norm|`0.04177307820740199`|`c61182e94763a53f`|
-|`minA`|`0.9999999999759498`|`cfb1fcffffffef3f`|
-|`minD`|`0.9999999999999858`|`80ffffffffffef3f`|
+基态字段|原保存值|原字节
+-|-:|-
+原 scaled infinity norm|`0.04177307820740199`|`c61182e94763a53f`
+`minA`|`0.9999999999759498`|`cfb1fcffffffef3f`
+`minD`|`0.9999999999999858`|`80ffffffffffef3f`
 
 本次真实计数为：
 
-|操作|记录计数|
-|---|---:|
-|原 native request|1|
-|新原 no-J trial 求值|10|
-|新基态求值|0|
-|新 J 求值|0|
-|新 correction 求解|0|
-|缓存基态消费|1|
-|保存方向消费|1|
-|完整记录的原 trial callback|10|
+操作|记录计数
+-|-:
+原 native request|1
+新原 no-J trial 求值|10
+新基态求值|0
+新 J 求值|0
+新 correction 求解|0
+缓存基态消费|1
+保存方向消费|1
+完整记录的原 trial callback|10
 
 请求仍使用原完整接口的 `jacobian=true`、`audit=true`，但本轮在失败处退出，没有生成新的 endpoint J 或 fresh endpoint audit。这两个请求标志不能取代实际完成字段。
 
@@ -53,18 +53,18 @@ actual54 曾在进入 native 之前因原 actual28 文件名写成 `result.json.
 
 下表的 `stage` 是原 native 576 段系统的编号，`rawSegment` 是该系统已有的布局标签，输入节点为求值现场所记录的原节点。它们不是新 1372 段系统的段号。十次均位于 `rawCell=0`。
 
-|trial|步长 $\alpha$|原 stage|rawSegment|实际失败输入节点|原失败原因|
-|---:|---:|---:|---:|---:|---|
-|0|`1`|14|7|15|`momentum branch D/S/A rejected`|
-|1|`0.5`|14|7|15|`momentum branch D/S/A rejected`|
-|2|`0.25`|16|6|17|`momentum branch D/S/A rejected`|
-|3|`0.125`|19|6|20|`momentum branch D/S/A rejected`|
-|4|`0.0625`|23|6|24|`momentum Newton line search failed`|
-|5|`0.03125`|28|5|29|`momentum branch D/S/A rejected`|
-|6|`0.015625`|28|5|29|`momentum branch D/S/A rejected`|
-|7|`0.0078125`|28|5|29|`momentum branch D/S/A rejected`|
-|8|`0.00390625`|28|5|29|`momentum branch D/S/A rejected`|
-|9|`0.001953125`|28|5|29|`momentum branch D/S/A rejected`|
+trial|步长 $\alpha$|原 stage|rawSegment|实际失败输入节点|原失败原因
+-:|-:|-:|-:|-:|-
+0|`1`|14|7|15|`momentum branch D/S/A rejected`
+1|`0.5`|14|7|15|`momentum branch D/S/A rejected`
+2|`0.25`|16|6|17|`momentum branch D/S/A rejected`
+3|`0.125`|19|6|20|`momentum branch D/S/A rejected`
+4|`0.0625`|23|6|24|`momentum Newton line search failed`
+5|`0.03125`|28|5|29|`momentum branch D/S/A rejected`
+6|`0.015625`|28|5|29|`momentum branch D/S/A rejected`
+7|`0.0078125`|28|5|29|`momentum branch D/S/A rejected`
+8|`0.00390625`|28|5|29|`momentum branch D/S/A rejected`
+9|`0.001953125`|28|5|29|`momentum branch D/S/A rejected`
 
 `D/S/A` 是原实现的合并拒绝消息。现有回执没有指出其中哪一项先失败，也没有给出对应的全角 root 条件；不能据此宣布某个特定角度或某个单独不等式是原因。trial 4 的消息属于动量 root 的 Newton line search 失败，也不能替换为已证明的几何分支不存在。
 
@@ -88,14 +88,14 @@ e1ac6c83434ac3b269663e930b1370a38f280b2d31c5e720955b5ed0aed7e105
 
 独立审计读取了 actual54 的完整原件，并对照本轮 spec / binding / summary 核得：
 
-|对象|SHA-256|
-|---|---|
-|完整 1373 节点方向 raw|`e72f3cf56bf4abe29ce8292462566f763d1dfbb69e3229e83404e0c260b99de5`|
-|原 577 节点限制方向 raw|`5d4f941c0850892d5b3a8c7fd10bfe96d60002dfac12ca342ad62efc94ba8b0d`|
-|原 577 节点基态 raw|`6b01b385de34af22094bc47fd7c8c2c2da9ac6d07bc40b5ce6362fea241218b8`|
-|原 577 个 residual scales|`ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc`|
-|原完整物理 cut height $H$|`c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f`|
-|原 far graph|`395804bb32582680dd544c6278862f51919c7598b3a1a526f1194f18deffda54`|
+对象|SHA-256
+-|-
+完整 1373 节点方向 raw|`e72f3cf56bf4abe29ce8292462566f763d1dfbb69e3229e83404e0c260b99de5`
+原 577 节点限制方向 raw|`5d4f941c0850892d5b3a8c7fd10bfe96d60002dfac12ca342ad62efc94ba8b0d`
+原 577 节点基态 raw|`6b01b385de34af22094bc47fd7c8c2c2da9ac6d07bc40b5ce6362fea241218b8`
+原 577 个 residual scales|`ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc`
+原完整物理 cut height $H$|`c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f`
+原 far graph|`395804bb32582680dd544c6278862f51919c7598b3a1a526f1194f18deffda54`
 
 用保存的 `old_to_new` 仅选择字节区间，完整 1373 节点方向在全部 577 个原节点上的字逐一等于被消费的限制方向。基态和 scales 的相同限制也逐字吻合；这只是保存字节的索引核对，没有计算射线或方程。请求中的全部 112 个 height 数与 checkpoint 的 `cutHeight`，打包回 binary64 后均与上述 $H$ 原件相同。
 
@@ -141,15 +141,15 @@ instrumentation 保存了实际内部函数文本、原文本及可逆替换记�
 
 独立 byte audit 完整读取 artifact 中 47 个文件，记录其字节数与 SHA；对其中所有 gzip 原件完成解压与 CRC 检查。`result.json` 的 32 件小文件清单均逐件通过 file/bytes/SHA 校验，另核十个失败现场向量、source/launch/spec/baseline/direction 交叉身份及 prior54 被引用的原件。关键小文件如下。
 
-|文件|字节数|SHA-256|
-|---|---:|---|
-|`result.json`|18707|`6bc14cd78db7754d281fd6fa9cb764c185b7c11c88755caa6c8ff5ce6ee81db5`|
-|`trial-replay-summary.json`|10438|`8e8572b8b8c424ae5d14dc8acc5d8fc5c2e08d06d21cbaaeda7de982ac7e6da8`|
-|`trial-replay-spec.json`|235579|`d2354b22960b6e0b89b2baee132cc96d7604d983d0d4a20f6e882fb09f0f1146`|
-|`baseline-reuse.json`|2694|`5ae891a201f5eff06f102e1301a0b56d9768a02909b5c33161e42c3126ab4f56`|
-|`trial-direction-binding.json`|7341|`f45bcc4f56c7a0ab012ced463e84463c0ab43f87ad6b91add9112aa88bec9a83`|
-|`native_trials.jsonl`|2354|`d7d8e4bcccba4cfb3f49ff55e079be7085c10e00f88a0c9217789d4d26a419a4`|
-|`trial-replay-records.jsonl`|7608|`69c89fac9b430133043fac6e6f468fef1e2d95b5c3164b91f4ba561ebf84572c`|
+文件|字节数|SHA-256
+-|-:|-
+`result.json`|18707|`6bc14cd78db7754d281fd6fa9cb764c185b7c11c88755caa6c8ff5ce6ee81db5`
+`trial-replay-summary.json`|10438|`8e8572b8b8c424ae5d14dc8acc5d8fc5c2e08d06d21cbaaeda7de982ac7e6da8`
+`trial-replay-spec.json`|235579|`d2354b22960b6e0b89b2baee132cc96d7604d983d0d4a20f6e882fb09f0f1146`
+`baseline-reuse.json`|2694|`5ae891a201f5eff06f102e1301a0b56d9768a02909b5c33161e42c3126ab4f56`
+`trial-direction-binding.json`|7341|`f45bcc4f56c7a0ab012ced463e84463c0ab43f87ad6b91add9112aa88bec9a83`
+`native_trials.jsonl`|2354|`d7d8e4bcccba4cfb3f49ff55e079be7085c10e00f88a0c9217789d4d26a419a4`
+`trial-replay-records.jsonl`|7608|`69c89fac9b430133043fac6e6f468fef1e2d95b5c3164b91f4ba561ebf84572c`
 
 该审计证明本结论引用的是这次已保存的完整执行回执及原字段/原字节，并不独立重演其数学计算。所有范数、guard 结果、失败类别和时间均来自 Actions 已有输出；本地没有重算它们，也没有由失败输入合成整条试探曲线。
 

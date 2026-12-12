@@ -29,18 +29,18 @@ Bound the center values by the coefficient and trigonometric midpoint sums. Ever
 
 Apply the waist formulas to the enclosures of the homogeneous jets, multiplying each curvature quotient by $|D_t|$ once. Start with 128 cosine-time intervals and 64 angular intervals. Subdivide a rectangle into four equal children whenever either curvature upper bound reaches 3.022. The largest accepted upper value below is rounded upward.
 
-| Physical interval | Rectangles tested | Unresolved | Upper bound for both absolute curvatures |
-|---|---:|---:|---:|
-| $[0,1/4]$ | 9,532 | 0 | 3.021852742 |
-| $[1/4,3/4]$ | 25,700 | 0 | 3.021049990 |
-| $[3/4,1]$ | 219,804 | 0 | 3.021999361 |
+Physical interval|Rectangles tested|Unresolved|Upper bound for both absolute curvatures
+-|-:|-:|-:
+$[0,1/4]$|9,532|0|3.021852742
+$[1/4,3/4]$|25,700|0|3.021049990
+$[3/4,1]$|219,804|0|3.021999361
 
 ## Reproduction
 
 [Run 48871986246](https://github.com/Rogerhu12/math-research-public/actions/runs/48871986246). Restore the [two script fragments](../notes/r2217-185.json). The matrix archive is the one with internal SHA-256 `244d228fa488a0916809c4bc3fa90e51de36609ea71279b5443eb98f0492b668` and ordered basis digest `3d4125773d6d8ce92c58809c041351878c0237f6e37af302093acb9c85d4a616`. The final fine position state has SHA-256 `49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4`.
 
-| Slab | Job | Artifact | ZIP SHA-256 |
-|---:|---:|---:|---|
-| 0 | 150290640580 | 16566844175 | `5a409cbf80ba6e93f81d9cdfb6e87d8f8dacffe8df759fad865e631aeb181283` |
-| 1 | 150290641157 | 16567542200 | `cbdb22f1b8b78218820e9b9a9a10ea6593a95a17386a5cf4af31ea2efea3f57a` |
-| 2 | 150290641115 | 16567559610 | `64b68d483c2190123caf1959e36b41637f3026350d54be29c8dd8b771e95ec5d` |
+Slab|Job|Artifact|ZIP SHA-256
+-:|-:|-:|-
+0|150290640580|16566844175|`5a409cbf80ba6e93f81d9cdfb6e87d8f8dacffe8df759fad865e631aeb181283`
+1|150290641157|16567542200|`cbdb22f1b8b78218820e9b9a9a10ea6593a95a17386a5cf4af31ea2efea3f57a`
+2|150290641115|16567559610|`64b68d483c2190123caf1959e36b41637f3026350d54be29c8dd8b771e95ec5d`

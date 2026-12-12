@@ -27,15 +27,15 @@ $$
 
 ## 530.2　发布件、生成件及原依赖
 
-|角色|完整 basename|Bytes|SHA256|
-|---|---|---:|---|
-|新内核|`geometry_20261116_bidirectional_distance_correspondence.py`|29146|`d73e4ad2839ad4f058b840895a5708dda3cf324d2574b5ab5a9c82536df77eec`|
-|新 source plan|`R530-original-owned-distance-correspondence-source-plan.json`|10974|`bae555ea0617fdd1efb3e895e9471a9018fb8060298f321a8253c238c1a98ed6`|
-|Actions生成的新调用器|`geometry_20261116_current_generated_distance_correspondence.py`|46134|`3d6ff2c2547e0096c79e9cfe1490399364c55ed571a4c80eac49a2e101ba15f0`|
-|原调用器|`geometry_20261116_current_generated_image_quotient.py`|47597|`8d48856dcdc642f56779bff949a473b352c26edf0fda9e65937e2ce4feba1ef2`|
-|原三族binding计划|`R520-current-generated-image-quotient-source-plan.json`|11453|`e288f2d037c65f05682ec498ab4230613920d82a3deb15780567d43088fe5877`|
-|原 owned helper|`geometry_20261116_request220_owned_roles.py`|25670|`4afc01350bbaa239556f3b3edab6260b727e772df3b04351e357b0831149efc3`|
-|原222修复入口|`root_20261116_request222_source_classification_repair.py`|28224|`20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f`|
+角色|完整 basename|Bytes|SHA256
+-|-|-:|-
+新内核|`geometry_20261116_bidirectional_distance_correspondence.py`|29146|`d73e4ad2839ad4f058b840895a5708dda3cf324d2574b5ab5a9c82536df77eec`
+新 source plan|`R530-original-owned-distance-correspondence-source-plan.json`|10974|`bae555ea0617fdd1efb3e895e9471a9018fb8060298f321a8253c238c1a98ed6`
+Actions生成的新调用器|`geometry_20261116_current_generated_distance_correspondence.py`|46134|`3d6ff2c2547e0096c79e9cfe1490399364c55ed571a4c80eac49a2e101ba15f0`
+原调用器|`geometry_20261116_current_generated_image_quotient.py`|47597|`8d48856dcdc642f56779bff949a473b352c26edf0fda9e65937e2ce4feba1ef2`
+原三族binding计划|`R520-current-generated-image-quotient-source-plan.json`|11453|`e288f2d037c65f05682ec498ab4230613920d82a3deb15780567d43088fe5877`
+原 owned helper|`geometry_20261116_request220_owned_roles.py`|25670|`4afc01350bbaa239556f3b3edab6260b727e772df3b04351e357b0831149efc3`
+原222修复入口|`root_20261116_request222_source_classification_repair.py`|28224|`20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f`
 
 发布内核位于本题 `computations/`；source plan位于 `notes/`。计划包含18个完整 `before/after/count` 替换以及完整输出SHA，未删数学核的任何必要输入。
 
@@ -43,11 +43,11 @@ $$
 
 原R520的三个真实 binder 保持：
 
-|family|原实际 binder|Bytes|SHA256|
-|---|---|---:|---|
-|`original112`|`geometry_20261116_full_E3_quotient_lower_bound.py`|39936|`0c69c61c09a8f518e792495fd1109b7f310d57da69676368a51233b648a4ba89`|
-|`resolution112`|`geometry_20261116_R520_resolution112_quotient_kernel.py`|40003|`5e53b80c1dd1db9f2817241bb6de06755b51381b4d61e5842847fe3784e9a02a`|
-|`incrementalM`|`geometry_20261116_R520_incrementalM_quotient_kernel.py`|40066|`372a7d3cb7000e21fb3427568175b48d86e589538d3897116e3cc53f7aa63139`|
+family|原实际 binder|Bytes|SHA256
+-|-|-:|-
+`original112`|`geometry_20261116_full_E3_quotient_lower_bound.py`|39936|`0c69c61c09a8f518e792495fd1109b7f310d57da69676368a51233b648a4ba89`
+`resolution112`|`geometry_20261116_R520_resolution112_quotient_kernel.py`|40003|`5e53b80c1dd1db9f2817241bb6de06755b51381b4d61e5842847fe3784e9a02a`
+`incrementalM`|`geometry_20261116_R520_incrementalM_quotient_kernel.py`|40066|`372a7d3cb7000e21fb3427568175b48d86e589538d3897116e3cc53f7aa63139`
 
 后两件由原 R520 `prepare` 真正生成；它们仍仅改变原R517输入来源登记。R530 不调用其 pose 遍历，而调用其完整 `bind_r425`、准确距离原语与原账本工具。
 
@@ -156,11 +156,11 @@ produce(
 
 新 `Work` 只增加对应法自身三个明确的工作计数：
 
-|字段|准确计数对象|
-|---|---|
-|`max_prefixes`|实际开始评价的非空候选前缀|
-|`max_distance_evaluations`|实际有理平方距离平方根外包次数；每条新边两次|
-|`max_cover_balls`|原完整位置ledger真实terminal球数，由原binder收费|
+字段|准确计数对象
+-|-
+`max_prefixes`|实际开始评价的非空候选前缀
+`max_distance_evaluations`|实际有理平方距离平方根外包次数；每条新边两次
+`max_cover_balls`|原完整位置ledger真实terminal球数，由原binder收费
 
 它没有另起时间起点。每次 `check` 调回同一个原 owned caller 的绝对截止、原信号和原余量检查。到限抛原K.Stop并保原原因。没有“为了新算法能过”修改时间、容量或原求解门。
 
@@ -173,12 +173,12 @@ produce(
 
 返回码：
 
-|情形|kernel返回码|必要读回|
-|---|---:|---|
-|全候选已退役|0|完整必要对象|
-|未分离完整对应，或原资源停止|2|保完整未访与原原因|
-|实际异常|1|原类型/文本/完整traceback及未访|
-|必要正文超90000B|70|原正文bytes/SHA及真实result身份，明确未完整回传|
+情形|kernel返回码|必要读回
+-|-:|-
+全候选已退役|0|完整必要对象
+未分离完整对应，或原资源停止|2|保完整未访与原原因
+实际异常|1|原类型/文本/完整traceback及未访
+必要正文超90000B|70|原正文bytes/SHA及真实result身份，明确未完整回传
 
 返回码不改原BVP/metric/reach任何门。原调用者仍须真实观察owned进程静止，才能讨论其原清理条件。
 
@@ -270,21 +270,21 @@ python -u "$COMP/geometry_20261116_current_generated_distance_correspondence.py"
 
 `R530-current-generated-images-original-owned-distance-correspondence-v1-input-v1`。
 
-|字段|真正来源/含义|
-|---|---|
-|`entry`|新生成46134B调用器的实际file/bytes/SHA|
-|`family`|原已登记 `original112`、`resolution112` 或 `incrementalM`|
-|`namespace`|同一实际原BASE，不能建立第二个science起点|
-|`computations`|实际metadata工作视图的COMP/HERE|
-|`source_plan`、`source_plan_identity`|**原R520三族plan**路径和11453B/e288身份；不是R530 caller plan|
-|`held_directory`|同job该族原held wrapper目录|
-|`held_procedure_sha256`|原真实procedure.json完整SHA；原未返时按原not_started责任保留，不能捏造|
-|`cap_point_plan`|实际有理帽点计划receipt；其schema仍是原 `R520-current-generated-images-original-owned-quotient-v1-explicit-cap-points-v1`|
-|`desired_gamma`|明确正有理字符串，不提供默认值|
-|`out`|原BASE内新自有结果目录，不包含原source/input/held|
-|`actual_owner_role`|原OwnedTree记录的新明确role名|
-|`actual_owner_record`|原BASE内该role实际 `role-ownership.json`；与child结果目录分开|
-|`resources`|下表明确工作预算|
+字段|真正来源/含义
+-|-
+`entry`|新生成46134B调用器的实际file/bytes/SHA
+`family`|原已登记 `original112`、`resolution112` 或 `incrementalM`
+`namespace`|同一实际原BASE，不能建立第二个science起点
+`computations`|实际metadata工作视图的COMP/HERE
+`source_plan`、`source_plan_identity`|**原R520三族plan**路径和11453B/e288身份；不是R530 caller plan
+`held_directory`|同job该族原held wrapper目录
+`held_procedure_sha256`|原真实procedure.json完整SHA；原未返时按原not_started责任保留，不能捏造
+`cap_point_plan`|实际有理帽点计划receipt；其schema仍是原 `R520-current-generated-images-original-owned-quotient-v1-explicit-cap-points-v1`
+`desired_gamma`|明确正有理字符串，不提供默认值
+`out`|原BASE内新自有结果目录，不包含原source/input/held
+`actual_owner_role`|原OwnedTree记录的新明确role名
+`actual_owner_record`|原BASE内该role实际 `role-ownership.json`；与child结果目录分开
+`resources`|下表明确工作预算
 
 `resources` 保：
 

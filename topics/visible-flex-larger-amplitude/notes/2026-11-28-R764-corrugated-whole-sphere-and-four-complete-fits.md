@@ -25,11 +25,11 @@ $$
 
 79个环境标量函数及三组周期角×横向C²三次张量空间，最细1080个局部标量×三物理分量；精化mask $(1,4,6,4,1)/8$ 原样延拓。唯真握 $\alpha\in[.18,.96],|y|\le.70$ 及平滑邻领硬固定。全部11张物理图含两cap-normal及两regular Cartesian重叠；flux积分用七张不重叠图，避免把重叠图的体积重复算。
 
-|层|基础角/径|求积阶|局部张量角/径|nonlinear/inner原预算|独立角/径|
-|---|---|---:|---|---|---|
-|0|24/6|16|6/3|12/12|64/12|
-|1|40/9|24|12/6|20/16|96/18|
-|2|64/12|32|24/12|30/20|144/26|
+层|基础角/径|求积阶|局部张量角/径|nonlinear/inner原预算|独立角/径
+-|-|-:|-|-|-
+0|24/6|16|6/3|12/12|64/12
+1|40/9|24|12/6|20/16|96/18
+2|64/12|32|24/12|30/20|144/26
 
 每层七实际拟合相 $0,.15,.30,.45,.60,.75,.90$ 加六中相；全真实feature节点加入。三项Gram残差、两主曲率矩阵约束 $1/.132$、support .132、真实held见证目标.878、每条预带首末弦价格，均来自同一整面系数。每次真实fit后以原独立整图网重测谱误差、11/12/22、面积、主曲率、support、held与弦；每个原相及中相都对原始/修正整个球另测定向flux体积，原角径积分阶(48,6)/(72,9)/(112,12)。这些数值体积不是连续体积证。
 
@@ -39,14 +39,14 @@ $$
 
 实际冻结11个Python：完整8个父源（含真实R760几何与publisher），加新geometry/solver/controller三件。无R762 solver运行时依赖。原路径、bytes、整SHA256/Git逐件在联合inventory内，R762已刊源身份亦保。工作流自己另列。Python3.12/NumPy2.2.6/SciPy1.15.3、各进程单BLAS线程；四条全fit并行；355分钟是原平台上限，未设新子进程截止、未缩三层或相位预算。原trigger冻结源和规则pull提交分别记；2700秒至少真实pull/rebase并仅读双README差异，变化立刻处理。
 
-|本次完整文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|scripts/resume_20261126/r764_corrugated_pre_roll_and_movable_complete_caps.py|4270|`17f6462df8b5760a187c0ba4fe9271ea11b19998701af5dc08f8e3891a3bcf9e`|`9e0082c53f021ad637ebdb1b71a636d750af5c82`|
-|scripts/resume_20261126/solve_r764_corrugated_whole_sphere.py|18757|`09cb262a9103d3350a9f51d65410238c63b05df5b6349c11028f8cb403d35a36`|`24a5484e5e06afa09f265730fa6017dfafbd35ba`|
-|scripts/resume_20261126/run_r764_all_corrugated_whole_fits.py|11299|`7ff236a988af5931a373fac555248f53dfff3fb692b4529acc4befde017c8ed4`|`4ee10e7f10a75b158fd0342a7c75d4b842a0e5b2`|
-|.github/workflows/visible-larger-r764-corrugated-whole-physical-fits.yml|3644|`d23e3e397a969854d457f22a9ddb3b6c4d5db94f0426d4f9b1743879d076a153`|`254d703f2bfe511b8650ad4e7655a8679545edc6`|
-|results/R764-corrugated-pre-rolls-and-free-boundary-whole-caps.md|21509|`8e544c3a2b3e1b9a00a40704bcd5c67c6ae83fc1860467cf5726ba17adb2bfc7`|`d61220e7b5535bbe4be6c9b8db0e0e46d1119a36`|
-|computations/r762-r764-complete-public-source-and-launch-inventory.json|4586|`84a08bbea52551164d5a571979397701fe55378cdfce6832e5c2e8e76ad2d05b`|`143618052102614ab6298bbb7627e421d235cd7a`|
+本次完整文件|bytes|SHA256|Git blob
+-|-:|-|-
+scripts/resume_20261126/r764_corrugated_pre_roll_and_movable_complete_caps.py|4270|`17f6462df8b5760a187c0ba4fe9271ea11b19998701af5dc08f8e3891a3bcf9e`|`9e0082c53f021ad637ebdb1b71a636d750af5c82`
+scripts/resume_20261126/solve_r764_corrugated_whole_sphere.py|18757|`09cb262a9103d3350a9f51d65410238c63b05df5b6349c11028f8cb403d35a36`|`24a5484e5e06afa09f265730fa6017dfafbd35ba`
+scripts/resume_20261126/run_r764_all_corrugated_whole_fits.py|11299|`7ff236a988af5931a373fac555248f53dfff3fb692b4529acc4befde017c8ed4`|`4ee10e7f10a75b158fd0342a7c75d4b842a0e5b2`
+.github/workflows/visible-larger-r764-corrugated-whole-physical-fits.yml|3644|`d23e3e397a969854d457f22a9ddb3b6c4d5db94f0426d4f9b1743879d076a153`|`254d703f2bfe511b8650ad4e7655a8679545edc6`
+results/R764-corrugated-pre-rolls-and-free-boundary-whole-caps.md|21509|`8e544c3a2b3e1b9a00a40704bcd5c67c6ae83fc1860467cf5726ba17adb2bfc7`|`d61220e7b5535bbe4be6c9b8db0e0e46d1119a36`
+computations/r762-r764-complete-public-source-and-launch-inventory.json|4586|`84a08bbea52551164d5a571979397701fe55378cdfce6832e5c2e8e76ad2d05b`|`143618052102614ab6298bbb7627e421d235cd7a`
 
 workflow `.github/workflows/visible-larger-r764-corrugated-whole-physical-fits.yml` 与全部完整源同次普通push触发。此条刊出时实际run/job/PID尚待真实入口，不以启动配置当数值返回。
 
@@ -66,12 +66,12 @@ ROOT逐字核取固定提交 `df08b6a9be5cd73386323f253b7e56ac27fcd906` 上的�
 
 ### 最后一级、相位 .90 的整图极值
 
-|整球支路|relative metric op|max abs principal|min support|sampled held witness|最大预带端弦减原路径|
-|---|---:|---:|---:|---:|---:|
-|fully_free-130|0.8453647812080508|505.0615252918661|0.07354979950501211|1.626001721810098|-0.07071488905666556|
-|fully_free-140|0.8684054811721758|271.12837595053526|0.055129163019204674|1.6262975685717405|-0.07766811009906044|
-|rigid_caps-130|1.2511834566178237|55.852283824211845|-1.2258829328294167|1.5481160677505628|0.011925675825186832|
-|rigid_caps-140|1.387679093139585|51.33466625915243|-1.3089054655858652|1.543768350190407|0.01202105965891398|
+整球支路|relative metric op|max abs principal|min support|sampled held witness|最大预带端弦减原路径
+-|-:|-:|-:|-:|-:
+fully_free-130|0.8453647812080508|505.0615252918661|0.07354979950501211|1.626001721810098|-0.07071488905666556
+fully_free-140|0.8684054811721758|271.12837595053526|0.055129163019204674|1.6262975685717405|-0.07766811009906044
+rigid_caps-130|1.2511834566178237|55.852283824211845|-1.2258829328294167|1.5481160677505628|0.011925675825186832
+rigid_caps-140|1.387679093139585|51.33466625915243|-1.3089054655858652|1.543768350190407|0.01202105965891398
 
 这些是原独立网格的实际极值，不能当作连续误差上界或法管证明。四支仍都远离 `1e−6`。两条free支虽然 sampled support 为正、末弦价为负，仍不构成全有序法球、全嵌入或真reach证书；原初reach不自动继承给优化后的物理场。
 
@@ -79,12 +79,12 @@ ROOT逐字核取固定提交 `df08b6a9be5cd73386323f253b7e56ac27fcd906` 上的�
 
 下面比较同一固定g定义、同一e/模式、同一末相在三原层的实际完整报告：
 
-|支路|末相metric三层|末相曲率峰三层|
-|---|---|---|
-|fully_free-130|0.8525895961177363 → 0.8578132172777739 → 0.8453647812080508|74.61326716009003 → 254.5009278234999 → 505.0615252918661|
-|fully_free-140|0.8812071603650168 → 0.8833711611257904 → 0.8684054811721758|44.98810085071638 → 189.36308567322214 → 271.12837595053526|
-|rigid_caps-130|0.872162171153696 → 0.9062899321380227 → 1.2511834566178237|127.60361739860859 → 212.05460650088398 → 55.852283824211845|
-|rigid_caps-140|0.6951619152699616 → 0.9188138827142318 → 1.387679093139585|32.16070348860965 → 263.73112276109066 → 51.33466625915243|
+支路|末相metric三层|末相曲率峰三层
+-|-|-
+fully_free-130|0.8525895961177363 → 0.8578132172777739 → 0.8453647812080508|74.61326716009003 → 254.5009278234999 → 505.0615252918661
+fully_free-140|0.8812071603650168 → 0.8833711611257904 → 0.8684054811721758|44.98810085071638 → 189.36308567322214 → 271.12837595053526
+rigid_caps-130|0.872162171153696 → 0.9062899321380227 → 1.2511834566178237|127.60361739860859 → 212.05460650088398 → 55.852283824211845
+rigid_caps-140|0.6951619152699616 → 0.9188138827142318 → 1.387679093139585|32.16070348860965 → 263.73112276109066 → 51.33466625915243
 
 free两支的度量误差停留在 .85/.88 量级；曲率峰随网格增加明显暴露。rigid_caps两支末相metric反而上升到1以上。上述行为不支持向机器精度或原容差收敛，也不允许以更好的一个采样点或较小目标函数代替精化标准。
 
@@ -112,20 +112,20 @@ rigid_caps两支确实把两整真帽保持为机器精度原metric（polar图�
 
 固定提交同上，各原件位于本课题notes目录。完整7拟合/6中相、每图九列、实际预算/状态/系数whole身份、所有体积与旧路径必要价格均保原文件；raw字段词与逐点工作数组仅在runner。
 
-|完整原件|字节|SHA256|Git blob|
-|---|---:|---|---|
-|`r764-corrugated-whole-46162184631-1-index.json`|7751|`6528b17b6910c12756c93f8f86d0739e83422beebca3af1f0a189c5e010f474d`|`296bade288117665f8edcb3c8d3e6e4a599e6f7c`|
-|`r764-corrugated-whole-46162184631-1-fully_free-130-level-0.json`|54202|`371b67b05e6e5f6e34835f959357d79e97a18e7edc97e3d8bbac024eca7a2739`|`c4aad140425fcb8e22d1b00d184b6c583d2149a2`|
-|`r764-corrugated-whole-46162184631-1-fully_free-130-level-1.json`|54345|`42d49d41276eb4b18fb9f0d974fc0c20a4afc25c3595f21d0fad876c8859694e`|`e64a0b9c80866bafe4d1282c7e8b307e9c4cad11`|
-|`r764-corrugated-whole-46162184631-1-fully_free-130-level-2.json`|54290|`291639d4f34bd10fefa609bf80098dd8180821f1d65121ecb491e23bd4e59d47`|`515b3d0271fcabda3a721332188be2eb41d392a2`|
-|`r764-corrugated-whole-46162184631-1-fully_free-140-level-0.json`|54313|`89d6f2e208d7fcb326f28a1832067275d028a7a4d78eda0606dabd63642eeaad`|`e0c5a26b72995a91437c64e8e92a94f0735662b1`|
-|`r764-corrugated-whole-46162184631-1-fully_free-140-level-1.json`|54358|`a2bc0f0e61bb0e06c17b5fe55477ad79d8a0cef599f177c3887f2d0c77ac90dd`|`4514503524ebdb8142fb0374c4bc731be35e09ee`|
-|`r764-corrugated-whole-46162184631-1-fully_free-140-level-2.json`|54298|`19df6fde90724ecd9e0ec1ef31a8ea692e9b3f642976a9c8e5b5260b023e14d0`|`560c0fcfe2f786e40d96c67bd6f90a83a8375b35`|
-|`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-0.json`|54416|`4567a40fe3d36bda7f07defe4e15e8e3bc725b94bd9d84c4033e202ac6157172`|`fee3763a2a2c969302a29ec62ec97b1fa70e7f81`|
-|`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-1.json`|54403|`6b579e445207624b30e82c8ea97e43338a2338f8b5e685f2a7e5b7addc771353`|`f98031f0d08e7f8784dd09f1c38214c6544df53f`|
-|`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-2.json`|54644|`ccbc4149c98dd1172466c94823c44ea98c83bbe305ce3c51a9b973f9cbed0646`|`48690cd677c48b098c9b642ac1fdf73a70b47bc3`|
-|`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-0.json`|54377|`c7cf06427aae0ef2a7543df38ed92a26b48087a8828030959a5fb593a03450a3`|`4ff768d811094bd10b681b8745c083577df5d38e`|
-|`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-1.json`|54393|`1487447e1a8c366d2918409b395f910d83c18fbe347ac01d30c1f2eb7668c3fa`|`84e202892ee5880ff575071bc8fe4f2ab91a1ab1`|
-|`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-2.json`|54599|`613642e6dc73d08016bcb858c29571806b93496b045b276122f7b322d051e5c2`|`86968ac1592171d2bd9c84a2d19c9ca21bece1be`|
+完整原件|字节|SHA256|Git blob
+-|-:|-|-
+`r764-corrugated-whole-46162184631-1-index.json`|7751|`6528b17b6910c12756c93f8f86d0739e83422beebca3af1f0a189c5e010f474d`|`296bade288117665f8edcb3c8d3e6e4a599e6f7c`
+`r764-corrugated-whole-46162184631-1-fully_free-130-level-0.json`|54202|`371b67b05e6e5f6e34835f959357d79e97a18e7edc97e3d8bbac024eca7a2739`|`c4aad140425fcb8e22d1b00d184b6c583d2149a2`
+`r764-corrugated-whole-46162184631-1-fully_free-130-level-1.json`|54345|`42d49d41276eb4b18fb9f0d974fc0c20a4afc25c3595f21d0fad876c8859694e`|`e64a0b9c80866bafe4d1282c7e8b307e9c4cad11`
+`r764-corrugated-whole-46162184631-1-fully_free-130-level-2.json`|54290|`291639d4f34bd10fefa609bf80098dd8180821f1d65121ecb491e23bd4e59d47`|`515b3d0271fcabda3a721332188be2eb41d392a2`
+`r764-corrugated-whole-46162184631-1-fully_free-140-level-0.json`|54313|`89d6f2e208d7fcb326f28a1832067275d028a7a4d78eda0606dabd63642eeaad`|`e0c5a26b72995a91437c64e8e92a94f0735662b1`
+`r764-corrugated-whole-46162184631-1-fully_free-140-level-1.json`|54358|`a2bc0f0e61bb0e06c17b5fe55477ad79d8a0cef599f177c3887f2d0c77ac90dd`|`4514503524ebdb8142fb0374c4bc731be35e09ee`
+`r764-corrugated-whole-46162184631-1-fully_free-140-level-2.json`|54298|`19df6fde90724ecd9e0ec1ef31a8ea692e9b3f642976a9c8e5b5260b023e14d0`|`560c0fcfe2f786e40d96c67bd6f90a83a8375b35`
+`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-0.json`|54416|`4567a40fe3d36bda7f07defe4e15e8e3bc725b94bd9d84c4033e202ac6157172`|`fee3763a2a2c969302a29ec62ec97b1fa70e7f81`
+`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-1.json`|54403|`6b579e445207624b30e82c8ea97e43338a2338f8b5e685f2a7e5b7addc771353`|`f98031f0d08e7f8784dd09f1c38214c6544df53f`
+`r764-corrugated-whole-46162184631-1-rigid_caps-130-level-2.json`|54644|`ccbc4149c98dd1172466c94823c44ea98c83bbe305ce3c51a9b973f9cbed0646`|`48690cd677c48b098c9b642ac1fdf73a70b47bc3`
+`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-0.json`|54377|`c7cf06427aae0ef2a7543df38ed92a26b48087a8828030959a5fb593a03450a3`|`4ff768d811094bd10b681b8745c083577df5d38e`
+`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-1.json`|54393|`1487447e1a8c366d2918409b395f910d83c18fbe347ac01d30c1f2eb7668c3fa`|`84e202892ee5880ff575071bc8fe4f2ab91a1ab1`
+`r764-corrugated-whole-46162184631-1-rigid_caps-140-level-2.json`|54599|`613642e6dc73d08016bcb858c29571806b93496b045b276122f7b322d051e5c2`|`86968ac1592171d2bd9c84a2d19c9ca21bece1be`
 
 **R764这次四支原全预算拟合已经完整返回，结果未达全g及全reach，关闭为明确失败的四个有限求解。** 这不证明同一初g的所有自由场都不可能。接续R766把旧正K–平中央C²边界障碍严格定域，真实保持共动右域/两整帽并直接求两整预带的周期三边条件与完整标准卷连接；同时保留新R767初g方向。课题完成标准仍全部照README支付。

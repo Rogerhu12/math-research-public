@@ -10,14 +10,14 @@
 
 真实源码父是 R589 正式主线 `f70acbf1886f0f363c3c1d6b60760438f59e545c` 的 request246 完整合同。其必要表示修复不改变 R573 数学。本请求只消费该冻结源码与参数，不消费246的运行结果、native、J、必要正文或临时场；也不需要246先数值成功才执行。原R573/R572数学来源仍按父完整合同保留。
 
-|实际父对象|bytes|SHA-256|
-|---|---:|---|
-|`computations/public-live128-named-necessary-original-full112-FD-fullDN-request.json`|98952|`5c48bf2add2def97a6f1d86dc85d6159822e035ce50d61ca42e2179dc3a924b0`|
-|`root_20261116_live128_named_necessary_source_views.py`|26794|`80e74595d24b0aa8d1de2a95ec77cfe0d37e25288d36f277718c66149edbed0a`|
-|`notes/r589-live128-named-necessary-complete-source-plan.json`|20112|`e615b290d30f00867cb106906548491b84b7a02e7ba3f260a96cc261b9e352a9`|
-|R589 owned runner|39330|`457a1ca8f575f2192664b0e5583b0bb3672d3b4dce4c6d56ec0e17844dc6b3a6`|
-|R589 necessary reader|65528|`e210adeaa8925ffa3daa5e2287808098f6be3ad553c398914341fc96714357eb`|
-|R573 原实际 fullDN|46439|`721aaa94d4bd70fed644aed0ee62e0d19ba526aadd1e6793645636a90f445b63`|
+实际父对象|bytes|SHA-256
+-|-:|-
+`computations/public-live128-named-necessary-original-full112-FD-fullDN-request.json`|98952|`5c48bf2add2def97a6f1d86dc85d6159822e035ce50d61ca42e2179dc3a924b0`
+`root_20261116_live128_named_necessary_source_views.py`|26794|`80e74595d24b0aa8d1de2a95ec77cfe0d37e25288d36f277718c66149edbed0a`
+`notes/r589-live128-named-necessary-complete-source-plan.json`|20112|`e615b290d30f00867cb106906548491b84b7a02e7ba3f260a96cc261b9e352a9`
+R589 owned runner|39330|`457a1ca8f575f2192664b0e5583b0bb3672d3b4dce4c6d56ec0e17844dc6b3a6`
+R589 necessary reader|65528|`e210adeaa8925ffa3daa5e2287808098f6be3ad553c398914341fc96714357eb`
+R573 原实际 fullDN|46439|`721aaa94d4bd70fed644aed0ee62e0d19ba526aadd1e6793645636a90f445b63`
 
 旧240、246及221等字段在其各自来源合同中保留；当前运行的request/source/head/job/namespace全部使用本次实际值。原算术policy schema是未改客户端的真实接口，不因此把本次称为旧240运行。
 
@@ -25,13 +25,13 @@
 
 以下路径除workflow外均相对于 `topics/visible-flex-larger-amplitude/`；helper/generator真实文件放 `computations/`。文件名、字节数与SHA均以含实际末LF的完整文件计算。
 
-|作用|正式路径|bytes|SHA-256|
-|---|---|---:|---|
-|原98输入与新初猜helper|`computations/geometry_20261116_actual98_three_scalar_initial_guess.py`|19843|`71047ad5513594449011ab708da76fff51acd29577d373032bef6086ecce1ef9`|
-|实际 source generator|`computations/root_20261116_actual98_three_scalar_live128_source_views.py`|25191|`f6575d9b113224d839c1d49acd8e12b748622e2372159aacbcb1f2ba0cbd7790`|
-|三view完整literal计划|`notes/r578-actual98-three-scalar-live128-complete-source-plan.json`|27046|`ffe6ed860da1322f3882829303e51fc50160348dc57abf8e8bb7ff2e86ac3df8`|
-|当前小outer request|`computations/public-actual98-three-scalar-live128-initialization-composition-request.json`|10226|`38945428ae5cc4f2022c37e0ae20a856322ce1a1a4ea78e8bea36d8211a4cdad`|
-|实际workflow|`.github/workflows/visible-larger-actual98-three-scalar-live128-full112.yml`|25169|`145ab344e1432cec8986700f9c0f169b62c49f835cb5371df43af10222eefef6`|
+作用|正式路径|bytes|SHA-256
+-|-|-:|-
+原98输入与新初猜helper|`computations/geometry_20261116_actual98_three_scalar_initial_guess.py`|19843|`71047ad5513594449011ab708da76fff51acd29577d373032bef6086ecce1ef9`
+实际 source generator|`computations/root_20261116_actual98_three_scalar_live128_source_views.py`|25191|`f6575d9b113224d839c1d49acd8e12b748622e2372159aacbcb1f2ba0cbd7790`
+三view完整literal计划|`notes/r578-actual98-three-scalar-live128-complete-source-plan.json`|27046|`ffe6ed860da1322f3882829303e51fc50160348dc57abf8e8bb7ff2e86ac3df8`
+当前小outer request|`computations/public-actual98-three-scalar-live128-initialization-composition-request.json`|10226|`38945428ae5cc4f2022c37e0ae20a856322ce1a1a4ea78e8bea36d8211a4cdad`
+实际workflow|`.github/workflows/visible-larger-actual98-three-scalar-live128-full112.yml`|25169|`145ab344e1432cec8986700f9c0f169b62c49f835cb5371df43af10222eefef6`
 
 原98 reader是已发表旧文件，本次不重新复制：`root_20261115_read_existing98_scalar_summary.py`，28252 B／`e2e8ec32c30bbc9ff0e77709524ff09f100f0ff5f4decd23c43b6445562b7484`。它只有原byte transport与安全ZIP索引API被调用，不运行其科学摘要选择器。
 
@@ -41,11 +41,11 @@
 
 R589先在同一真实checkout生成原451项，随后本生成器按逐项literal补丁生成：
 
-|角色|实际basename|bytes|SHA-256|
-|---|---|---:|---|
-|fullDN入口|`geometry_20261116_actual98_three_scalar_live128_original_full_dn.py`|47779|`bd509a2c157948525f9665ade0fc0332eb2a5f5b20c2afa5193de2b1afcc3335`|
-|owned procedure|`geometry_20261116_actual98_three_scalar_live128_owned_run.py`|40009|`34a6e4da2c00319ad50008148f3db7d6b559cdba4b39e86a4d1153a98da3e958`|
-|necessary reader|`root_20261116_actual98_three_scalar_live128_necessary.py`|68491|`68be73bde230ce09c0c02efbf5080ece8a2233d62da3e1b7b86445dca7fb80a0`|
+角色|实际basename|bytes|SHA-256
+-|-|-:|-
+fullDN入口|`geometry_20261116_actual98_three_scalar_live128_original_full_dn.py`|47779|`bd509a2c157948525f9665ade0fc0332eb2a5f5b20c2afa5193de2b1afcc3335`
+owned procedure|`geometry_20261116_actual98_three_scalar_live128_owned_run.py`|40009|`34a6e4da2c00319ad50008148f3db7d6b559cdba4b39e86a4d1153a98da3e958`
+necessary reader|`root_20261116_actual98_three_scalar_live128_necessary.py`|68491|`68be73bde230ce09c0c02efbf5080ece8a2233d62da3e1b7b86445dca7fb80a0`
 
 fullDN基线为上表R573原721a源；runner/reader分别以R589的457a/e210为基线。计划含每条before/after、准确出现次数和全部output bytes/SHA。按原基线形成全文后核完整结果，不猴补旧模块全局、不改原文件、不把新展开名冒旧SHA。
 
@@ -71,11 +71,11 @@ fullDN基线为上表R573原721a源；runner/reader分别以R589的457a/e210为�
 
 原98 source918fdb11dbb7a424b6149b405e2c7fab3cc0c737，run43677587785，artifact14147700690，名 `visible-followup-condensedqp-43677587785-1`。
 
-|输入|完整字节身份|
-|---|---|
-|完整ZIP|809042943 B／`9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`|
-|`thirty-one-condensed-warm/warm-001.json.gz`|4927052 B／`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`|
-|`thirty-one-condensed-warm/driver-status.json`|3379453 B／`b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`|
+输入|完整字节身份
+-|-
+完整ZIP|809042943 B／`9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`
+`thirty-one-condensed-warm/warm-001.json.gz`|4927052 B／`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`
+`thirty-one-condensed-warm/driver-status.json`|3379453 B／`b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`
 
 原transport为 `exact_20261114_fetch_pinned_public_artifact.py`／`51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859`。helper通过原reader.load_transport真实设置其明确原98 PIN，读官方artifact/source metadata、完整下载SHA，然后核两个实际选中成员bytes/SHA及完整读取CRC。没有宣称其他未用成员逐个CRC或科学值已读取。
 
@@ -116,18 +116,18 @@ helper保留原全部mesh与每节点前450列，将最后三列设为新参数�
 
 原同liveclient正常链和所有数量保留：
 
-|范围|当前原责任|
-|---|---|
-|native未知量|112 even modes，224 shooting variables|
-|局部RK|226态，两个mean均保|
-|stage|全576段、全部224方向|
-|radial state|全577节点×224 shooting state，不能混成226局部态|
-|J|全338×112，原mixed derivative合同|
-|338正常响应行序|slope112，second112，meanSlopeCorrection1，meanSecondCorrection1，height112|
-|native|原32 iteration、10 trial、solveTolerance2e-9|
-|FD|direct/separated两组，各10方向、原3层step、2层Richardson、全部适用contraction、原5e-5阈值|
-|prefix/fullDN|原453未知、原17档、所有nodes/midpoints/RMS/domain；原RMS1e-6、BC1e-11|
-|最后返回|原当前H fresh native/final audit及完整J，不能只靠component exit0|
+范围|当前原责任
+-|-
+native未知量|112 even modes，224 shooting variables
+局部RK|226态，两个mean均保
+stage|全576段、全部224方向
+radial state|全577节点×224 shooting state，不能混成226局部态
+J|全338×112，原mixed derivative合同
+338正常响应行序|slope112，second112，meanSlopeCorrection1，meanSecondCorrection1，height112
+native|原32 iteration、10 trial、solveTolerance2e-9
+FD|direct/separated两组，各10方向、原3层step、2层Richardson、全部适用contraction、原5e-5阈值
+prefix/fullDN|原453未知、原17档、所有nodes/midpoints/RMS/domain；原RMS1e-6、BC1e-11
+最后返回|原当前H fresh native/final audit及完整J，不能只靠component exit0
 
 原338physical state columns与338响应jet rows是不同布局，不相互换名。这里的输入修改没有重排任何正常native响应。
 

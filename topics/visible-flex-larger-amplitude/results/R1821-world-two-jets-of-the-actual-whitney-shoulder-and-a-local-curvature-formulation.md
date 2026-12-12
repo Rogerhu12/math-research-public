@@ -117,13 +117,13 @@ The outward normal is computed from F_theta cross F_x. The two principal curvatu
 
 The repaired native audit completed all ten prescribed states. It evaluated 6,489 actual world points in each state. The grid combines 33 transverse fractions and 129 azimuths with nine transverse depths at the actual angular transition samples.
 
-| Phase | Seed curvature interval | Saved final curvature interval | Saved final minimum support |
-|---|---|---|---|
-| 0.00 | [-16.095220, 18.992004] | [-17.788806, 20.358942] | 0.380028708 |
-| 0.25 | [-14.862590, 13.117550] | [-23.995763, 33.631676] | 0.515116439 |
-| 0.50 | [-16.180996, 16.317585] | [-13.456268, 21.469891] | 0.633857069 |
-| 0.75 | [-25.766197, 27.505392] | [-19.910748, 44.156427] | 0.461430704 |
-| 1.00 | [-107.265994, 69.023607] | [-134.432451, 360.144465] | 0.041896254 |
+Phase|Seed curvature interval|Saved final curvature interval|Saved final minimum support
+-|-|-|-
+0.00|[-16.095220, 18.992004]|[-17.788806, 20.358942]|0.380028708
+0.25|[-14.862590, 13.117550]|[-23.995763, 33.631676]|0.515116439
+0.50|[-16.180996, 16.317585]|[-13.456268, 21.469891]|0.633857069
+0.75|[-25.766197, 27.505392]|[-19.910748, 44.156427]|0.461430704
+1.00|[-107.265994, 69.023607]|[-134.432451, 360.144465]|0.041896254
 
 The largest discrepancy between the audited positions and the original saved position producer is 3.82e-14. The two hard-port checks give normal error at most 1.27e-13 and principal-curvature error at most 1.99e-10. Independent centered differences of the actual position function, with final step 4e-7, agree with the analytic normals at the four most curved queried points of each state to within 2.44e-9.
 

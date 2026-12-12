@@ -38,11 +38,11 @@ SHA256 72397df159924d54bfcf7892b0f22d0a6b9e796238b5d29f8802e22120fb1a0a
 
 科学入口、原方向函数及原模型不变：
 
-| 角色 | 文件 | 原SHA256 |
-|---|---|---|
-| 同schema续接，15452 B | `geometry_20261115_small_core_damped_resume.py` | `ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a` |
-| 原正阻尼方向，13733 B | `geometry_20261115_small_core_damped_search.py` | `1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728` |
-| 原三方程及最终检查，25799 B | `geometry_20261114_small_core_resonance.py` | `3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5` |
+角色|文件|原SHA256
+-|-|-
+同schema续接，15452 B|`geometry_20261115_small_core_damped_resume.py`|`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
+原正阻尼方向，13733 B|`geometry_20261115_small_core_damped_search.py`|`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`
+原三方程及最终检查，25799 B|`geometry_20261114_small_core_resonance.py`|`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`
 
 入口已有自身schema `R259-original-three-equation-column-scaled-LM-resume-v1` 的合法续接分支。它仍核真实父字节、完整11消费源集合、ec9/1691/3b9、四原数学输入及父诊断范围。没有替换父schema、绕过原guard或建立新科学gate。
 
@@ -81,10 +81,10 @@ python -u geometry_20261115_small_core_damped_resume.py
 
 只有以下两件进入已有目标；没有第二workflow、第二request或额外dispatch：
 
-| 草稿basename | 既有仓库目标 | 字节 / SHA256 |
-|---|---|---|
-| `visible-larger-public-small-core-resonance.yml` | `.github/workflows/visible-larger-public-small-core-resonance.yml` | 15232 / `c9ba367f40b9dd8de04ed4af9783efc4609ce39ab7a616467bba24fe659313d8` |
-| `public-small-core-resonance-request.json` | `topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json` | 19239 / `5863a5b991149d5e04a4b5ddd903a52fffe03d26e3d6cbd416435cefa92aa3d0` |
+草稿basename|既有仓库目标|字节 / SHA256
+-|-|-
+`visible-larger-public-small-core-resonance.yml`|`.github/workflows/visible-larger-public-small-core-resonance.yml`|15232 / `c9ba367f40b9dd8de04ed4af9783efc4609ce39ab7a616467bba24fe659313d8`
+`public-small-core-resonance-request.json`|`topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json`|19239 / `5863a5b991149d5e04a4b5ddd903a52fffe03d26e3d6cbd416435cefa92aa3d0`
 
 原push trigger仍是上述computations request路径。原单job、concurrency、60分钟job预算、45分钟科学step预算、runtime、单线程BLAS及全部action pins不变。
 

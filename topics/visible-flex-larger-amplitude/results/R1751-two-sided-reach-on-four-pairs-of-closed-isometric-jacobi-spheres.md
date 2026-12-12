@@ -52,9 +52,9 @@ The explicit first derivatives and the second-order field equations bound the ne
 
 Workflow trigger 08b693df8dde981e50cd059f3631307bec4e3dd2, run 48706165361. The exact producer has Git blob f7a100b412e9186d804595d18d5b91c01c4d3337. Every word naturally completed with the infinite-tail flag true, and the weights $1/4,3/8,1/2$ survived across every signed end, compact slab, angular interval and polar tail.
 
-| TWO_EIGHT_TUBE | Job | Accepted compact slabs | Maximum subdivision | SHA-256 of endpoint_tube.json |
-|---|---:|---:|---:|---|
-| narrow323 | 149717812513 | 3599 | 4 | 094a19874817c9830f5a03a7754c82bb6109180b32a94adeff20b020f85c1d8e |
-| narrow330 | 149717812976 | 3621 | 4 | ddf56688c05a4ed2474843850066e07cde128ed9c69e813595139eb51bcebdf2 |
-| middle323 | 149717812856 | 2420 | 6 | 099a81dcba6cabfc17cbeec4ff7bde202911debcb7daba3f4ce5c7a3e172695e |
-| middle330 | 149717812827 | 2472 | 6 | 9fbd14bee6e64109b0f5ff796a3f70040f9923d9e16d17cbda7d7182e44ae924 |
+TWO_EIGHT_TUBE|Job|Accepted compact slabs|Maximum subdivision|SHA-256 of endpoint_tube.json
+-|-:|-:|-:|-
+narrow323|149717812513|3599|4|094a19874817c9830f5a03a7754c82bb6109180b32a94adeff20b020f85c1d8e
+narrow330|149717812976|3621|4|ddf56688c05a4ed2474843850066e07cde128ed9c69e813595139eb51bcebdf2
+middle323|149717812856|2420|6|099a81dcba6cabfc17cbeec4ff7bde202911debcb7daba3f4ce5c7a3e172695e
+middle330|149717812827|2472|6|9fbd14bee6e64109b0f5ff796a3f70040f9923d9e16d17cbda7d7182e44ae924

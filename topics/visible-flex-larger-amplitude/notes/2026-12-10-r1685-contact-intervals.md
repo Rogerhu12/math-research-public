@@ -18,10 +18,10 @@ Use $.2505$ as the length unit, so the starting radius is $3.99202$ rounded and 
 
 The program uses reflections in the two median planes and the resulting half turn in the horizontal variables. Thus the four central labels agree up to those symmetries. For the signed arc take the two signed values on each mirror neighbourhood. For (3) take individual projections onto the respective median, sufficient to bound the half differences. For (4) take the two samples on opposite sides of angle zero, rotate the second one by $\pi$, then project the half difference. The reflected comparisons cover the other sign and centres. Each set of grid indices includes one angular mesh width of padding at the cutoff.
 
-| $N$ | (2) height | (2) tangent | (3) position | (3) tangent | (4) position | (4) tangent |
-|---|---|---|---|---|---|---|
-| 1040 | 1.06492 | .93416 | 2.44908 | −.42216 | 1.88377 | .21487 |
-| 2080 | 1.06492 | .93416 | 2.45243 | −.41894 | 1.88376 | .21486 |
-| 4160 | 1.06572 | .93469 | 2.45243 | −.41894 | 1.88527 | .21680 |
+$N$|(2) height|(2) tangent|(3) position|(3) tangent|(4) position|(4) tangent
+-|-|-|-|-|-|-
+1040|1.06492|.93416|2.44908|−.42216|1.88377|.21487
+2080|1.06492|.93416|2.45243|−.41894|1.88376|.21486
+4160|1.06572|.93469|2.45243|−.41894|1.88527|.21680
 
 The table rounds sampled minima down. These interior margins motivate the theorem's bounds. The development still lacks a validated error estimate. In particular the measurements cannot establish a smooth annulus or its tube. The obstruction applies to every actual input satisfying the inequalities, with the full phase and chord conditions of the theorem.

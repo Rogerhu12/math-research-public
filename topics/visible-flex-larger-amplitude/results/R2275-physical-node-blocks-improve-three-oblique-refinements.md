@@ -2,14 +2,14 @@
 
 **Numerical result.** At 33 retained times the independent material grid $(241+171)\times173$ gives the following maximum relative Gram errors (ppb). All entries use the physical R2243 initial sphere with its own pullback metric. The uncut third level reaches $1.26148580$ ppb, and the fourth reaches its worst $2.16947560$ at $t=3/16$.
 
-| Allowed additional Gram budget (ppb) | $h=.15$ | $.085$ | $.05$ | $.029$ |
-|---|---:|---:|---:|---:|
-| Full ambient budget | 1.49543375 | 1.36383222 | 1.26148580 | 2.16947560 |
-| 11.6 | 1.56439313 | 1.56432524 | 1.56527932 | 1.56537191 |
-| 300 | 1.49543375 | 1.47049300 | 1.54660501 | 1.55411497 |
-| 600 | 1.49543375 | 1.40123212 | 1.52718025 | 1.54240573 |
-| 800 | 1.49543375 | 1.38057966 | 1.51423079 | 1.53459985 |
-| 840 | 1.49543375 | 1.37883997 | 1.51164093 | 1.53303871 |
+Allowed additional Gram budget (ppb)|$h=.15$|$.085$|$.05$|$.029$
+-|-:|-:|-:|-:
+Full ambient budget|1.49543375|1.36383222|1.26148580|2.16947560
+11.6|1.56439313|1.56432524|1.56527932|1.56537191
+300|1.49543375|1.47049300|1.54660501|1.55411497
+600|1.49543375|1.40123212|1.52718025|1.54240573
+800|1.49543375|1.38057966|1.51423079|1.53459985
+840|1.49543375|1.37883997|1.51164093|1.53303871
 
 The baseline peak is $1.56551243$ ppb at $5/256$. The third-level uncut maximum also occurs at $5/256$. Increased spatial resolution on this fixed input does not reduce all of the held peaks.
 

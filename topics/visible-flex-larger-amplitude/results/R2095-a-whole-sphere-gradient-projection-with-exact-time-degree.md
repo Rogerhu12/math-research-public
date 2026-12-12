@@ -6,10 +6,10 @@ $$
 $$
 With $E=AA^T-I$, the metric error of $A+T$ is exactly $-3E^2/4+E^3/4$. A prescribed differential need not integrate. Here one fixed least-squares solve projects this target to the differentials of actual global displacement fields, including the material two-jet constraints. The results give modest RMS improvement and bounded time interpolation in both spatial spaces. They do not demonstrate a vanishing maximum norm.
 
-| Panels | Largest RMS among 65 test times, initial / half / unit step (ppm) | Largest peak at those test times, initial / half / unit step (ppm) | Separate whole-time envelope, half / unit (ppm) |
-|---|---|---|---|
-| 36, 23, 18 | .21576 / .18861 / .17575 | .78650 / .74812 / .77230 | .78836 / .82218 |
-| 84, 54, 37 | .21777 / .18365 / .16841 | .78647 / .77319 / .77759 | .80594 / .81812 |
+Panels|Largest RMS among 65 test times, initial / half / unit step (ppm)|Largest peak at those test times, initial / half / unit step (ppm)|Separate whole-time envelope, half / unit (ppm)
+-|-|-|-
+36, 23, 18|.21576 / .18861 / .17575|.78650 / .74812 / .77230|.78836 / .82218
+84, 54, 37|.21777 / .18365 / .16841|.78647 / .77319 / .77759|.80594 / .81812
 
 The test-time columns use three shifted samples per spatial panel. The whole-time column uses two other samples per panel. A result on either finite collection of spatial nodes does not bound the complementary spatial regions.
 
@@ -23,7 +23,7 @@ On each of the three original time slabs $A$ has denominator $d$ of degree 25. T
 
 Use run 48840663118 with NumPy 2.2.6 and SciPy 1.15.3. Its complete project.py source, the exact previous atlas, the radius and angle data, and the frozen state are specified in .github/workflows/larger-6b811939-whole-sphere-gradient-projection-of-the-fixed-polar-frames.yml at commit 846478296361402bc3efe4922790e099aabcee96.
 
-| Job | Archive and bytes | Archive SHA-256 | polar-gradient.npz SHA-256 | gradient.json SHA-256 |
-|---|---|---|---|---|
-| 150179421979 | 16553523441, 5919252 | 01b2f07594f976ac155b8a81f11e828db6dbe842d41907e5f6e004fcd0ce0b36 | da57beac9634e0a81690e6fad8da6e32648ca22c394e04f32c1279505b4a4e9b | 30c03f71473a292fdf1fda96d5bdf3cc2f5a0f56bed5eb7f41542291d64ef218 |
-| 150179423040 | 16554351019, 27612015 | c04f40b28d77c8d4f4b70ecf08f77c33ef26800db4897201af66f0c59e733200 | b264617725cba203b65656ad4a5ba8bacd57b6fd318f2c674c961ac4fedb7488 | 63a01a7f871a665ba326f5331de6033a13bfb96bd1e3ceb3dddd77f03be34d19 |
+Job|Archive and bytes|Archive SHA-256|polar-gradient.npz SHA-256|gradient.json SHA-256
+-|-|-|-|-
+150179421979|16553523441, 5919252|01b2f07594f976ac155b8a81f11e828db6dbe842d41907e5f6e004fcd0ce0b36|da57beac9634e0a81690e6fad8da6e32648ca22c394e04f32c1279505b4a4e9b|30c03f71473a292fdf1fda96d5bdf3cc2f5a0f56bed5eb7f41542291d64ef218
+150179423040|16554351019, 27612015|c04f40b28d77c8d4f4b70ecf08f77c33ef26800db4897201af66f0c59e733200|b264617725cba203b65656ad4a5ba8bacd57b6fd318f2c674c961ac4fedb7488|63a01a7f871a665ba326f5331de6033a13bfb96bd1e3ceb3dddd77f03be34d19

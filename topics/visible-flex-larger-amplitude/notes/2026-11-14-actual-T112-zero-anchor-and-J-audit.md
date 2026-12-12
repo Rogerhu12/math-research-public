@@ -19,20 +19,20 @@ finite audit。它与已完成 prepare112 的全部数值配置和数学源相�
 - 总耗时 `1351.7417891979999 s`，实际 request 耗时
   `1330.3097704309998 s`。worker 正常退出 `0`，stderr 为空。
 
-|实际字段|值|
-|---|---:|
-|全 112 项 cut H|全部精确为 0|
-|非线性 shooting residual|`0`|
-|全 Jacobian|`338 × 112`，共 `37856` 个有限条目|
-|完整 shooting 状态|`577 × 224`|
-|actual shooting depth|`576`|
-|原 physical depth|`8`|
-|rawNode / rawStates|9 个节点及完整对应状态|
-|fullD / normalizedFullDefect|`0 / 0`|
-|minLeading / minD|`1 / 1`|
-|actualMetric|`9.992007221626409e-16`|
-|formalCurvature|`7.994254693518797`|
-|maxPhysicalPV / holonomy|`0 / 0`|
+实际字段|值
+-|-:
+全 112 项 cut H|全部精确为 0
+非线性 shooting residual|`0`
+全 Jacobian|`338 × 112`，共 `37856` 个有限条目
+完整 shooting 状态|`577 × 224`
+actual shooting depth|`576`
+原 physical depth|`8`
+rawNode / rawStates|9 个节点及完整对应状态
+fullD / normalizedFullDefect|`0 / 0`
+minLeading / minD|`1 / 1`
+actualMetric|`9.992007221626409e-16`
+formalCurvature|`7.994254693518797`
+maxPhysicalPV / holonomy|`0 / 0`
 
 切口实际读数为
 `r=0.30000000000000004`、`w=0.08000000000000027`、
@@ -81,17 +81,17 @@ J_{rr}=\frac{w_r}{w}
 \left[\operatorname{diag}\left(\frac{(2j)^2}{r}\right)-J_r\right].
 \]
 
-|检查项|实际误差|
-|---|---:|
-|二阶 J 与线性化 Darboux 关系，最大绝对误差|`5.223322659730911e-6`|
-|同项最大相对条目 / 列误差|`1.5240178845565773e-12`|
-|slope J 的 Fourier 非对角误差|`0`|
-|second J 的 Fourier 非对角误差|`0`|
-|meanSlopeCorrection 的全部 J 行|`0`|
-|meanSecondCorrection 的全部 J 行|`0`|
-|height J 与单位矩阵之差|`0`|
-|最大 slope J 绝对值|`32802.403742635055`|
-|最大 second J 绝对值|`3839524.316526198`|
+检查项|实际误差
+-|-:
+二阶 J 与线性化 Darboux 关系，最大绝对误差|`5.223322659730911e-6`
+同项最大相对条目 / 列误差|`1.5240178845565773e-12`
+slope J 的 Fourier 非对角误差|`0`
+second J 的 Fourier 非对角误差|`0`
+meanSlopeCorrection 的全部 J 行|`0`
+meanSecondCorrection 的全部 J 行|`0`
+height J 与单位矩阵之差|`0`
+最大 slope J 绝对值|`32802.403742635055`
+最大 second J 绝对值|`3839524.316526198`
 
 原 second 行仍是原源码在实际 tangent graph 上的对称差分，步长 `1e-4`；
 上述检查没有更改该方法、原容差或任何验收门。
@@ -113,15 +113,15 @@ J_{rr}=\frac{w_r}{w}
 
 ## 完整七件缓存包指纹
 
-|文件|SHA-256|
-|---|---|
-|`result.json`|`10493cd7ff3eef8698d9d39a59f3a009d1b327a560fcaf8eb0388ab2a5282389`|
-|`tail_0001.json.gz`|`6b4ff3e5bc11e23419242ee018b668c57f08b6dbdd791cd43d81883bf6f4960e`|
-|`tail_ready.json.gz`|`ab21aac94e8c3e28bebc5bbcdf66c57b37b3c8c73a672e132087bbdb4b62ab0e`|
-|`tail_intent.json`|`e36bbacfcf7d3708be34e6d8c350132184b4c46c76ce6be391a643a2d1bb127d`|
-|`config.json`|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
-|`tail_runtime-config.json`|`a6c0425250b2db5e477928a29a4c550d97e733af254611f8daf367e3f9378f6c`|
-|`tail_capacity.json`|`4f0f7aaab43f8ed90c478c2983026671f4c17ddcbe25d494746a4dafc96210dc`|
+文件|SHA-256
+-|-
+`result.json`|`10493cd7ff3eef8698d9d39a59f3a009d1b327a560fcaf8eb0388ab2a5282389`
+`tail_0001.json.gz`|`6b4ff3e5bc11e23419242ee018b668c57f08b6dbdd791cd43d81883bf6f4960e`
+`tail_ready.json.gz`|`ab21aac94e8c3e28bebc5bbcdf66c57b37b3c8c73a672e132087bbdb4b62ab0e`
+`tail_intent.json`|`e36bbacfcf7d3708be34e6d8c350132184b4c46c76ce6be391a643a2d1bb127d`
+`config.json`|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
+`tail_runtime-config.json`|`a6c0425250b2db5e477928a29a4c550d97e733af254611f8daf367e3f9378f6c`
+`tail_capacity.json`|`4f0f7aaab43f8ed90c478c2983026671f4c17ddcbe25d494746a4dafc96210dc`
 
 独立 J 核对 JSON 的 SHA-256 为
 `6fb7b6461e38311c262e51fd0af92e92c9272c413d259275c5c11422652ec9d9`。

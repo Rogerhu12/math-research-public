@@ -10,23 +10,23 @@
 
 五份完整地点输入含实际26的cfe87积分报告，实际已被消费；没有发生因该前序文件不存在而跳过历史的情况。Q未重算，旧球/场证书未继承。数值policy仍是原开球0.75、root tolerance 2e-12、每阶段Newton24/回溯18，以及明确的辅助初步长0.25、最小步长1/65536、最多64次阶段尝试、predictor=true。
 
-| 实际返回 | 值 |
-|---|---|
-| 控制器状态 / exit | failed / 1 |
-| 实际子进程秒数 | 41.35794009900201 |
-| report complete | false |
-| stop_reason | actual_initial_zero_closure_field_read_failed |
-| 最后batch最小已完成lambda | 0.8342783749103546 |
-| 最后batch最大已完成lambda | 0.8343435525894165 |
-| 已记录拒绝阶段合计 | 149 |
-| 最终原C是否独立读取验收 | false |
+实际返回|值
+-|-
+控制器状态 / exit|failed / 1
+实际子进程秒数|41.35794009900201
+report complete|false
+stop_reason|actual_initial_zero_closure_field_read_failed
+最后batch最小已完成lambda|0.8342783749103546
+最后batch最大已完成lambda|0.8343435525894165
+已记录拒绝阶段合计|149
+最终原C是否独立读取验收|false
 
 没有达到lambda=1。这里的中间值只属于辅助残差方程；没有任何一条被返回为原闭合初场、QP接受场或物理弯曲族成员。当前公开首摘要未包含具体失败角、当前Cz、最后残差和阶段失败原因；不能把旧15/19的角5或其奇异值复制过来，也不能把batch min/max猜成每角完整轨迹。
 
-| runner真实输出 | 字节 | SHA256 |
-|---|---:|---|
-| zero-closure-frozen-moment-Q-continuation-first/report.json | 366286 | a2442ccad906f5fbc473376c5bd1644328235ae484ba8bebfcd8e4fa3019d335 |
-| zero-closure-frozen-moment-Q-continuation-first-command.json | 14792 | 849c5880b536c27a80d2acbc256369adba60ba96dae2505e0c292691ec9a32b5 |
+runner真实输出|字节|SHA256
+-|-:|-
+zero-closure-frozen-moment-Q-continuation-first/report.json|366286|a2442ccad906f5fbc473376c5bd1644328235ae484ba8bebfcd8e4fa3019d335
+zero-closure-frozen-moment-Q-continuation-first-command.json|14792|849c5880b536c27a80d2acbc256369adba60ba96dae2505e0c292691ec9a32b5
 
 完整报告仍在runner，只保上述身份和紧凑结论。28 summary_errors和missing_outputs均为空，意味着已声明的报告/命令确实产生；它不把complete=false改为成功。没有新的initial/final字段文件、Phi或完整方向结果可宣称。
 

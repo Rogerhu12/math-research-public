@@ -17,26 +17,26 @@
 
 LSMR 在第80次迭代以 `istop=2` 停止，实际11.039037173秒。它没有耗尽本次200上限。记录为：
 
-|量|实际值|
-|---|---:|
-|damping|270|
-|normr（含正则项）|9.371378069626763|
-|normar|2.6149467597152025e−5|
-|normA|29.50180759498129|
-|估计 condA|4.28184748670011|
-|scaled direction L2|.00290540343337052|
-|physical coordinate direction max|.0002071568422591971|
-|完整模型实际一阶导数|−1.071626910018626|
-|加权 J 方向平方范数|.4562510494137782|
+量|实际值
+-|-:
+damping|270
+normr（含正则项）|9.371378069626763
+normar|2.6149467597152025e−5
+normA|29.50180759498129
+估计 condA|4.28184748670011
+scaled direction L2|.00290540343337052
+physical coordinate direction max|.0002071568422591971
+完整模型实际一阶导数|−1.071626910018626
+加权 J 方向平方范数|.4562510494137782
 
 此事实只排除了**本次λ270方向因80次上限而截停**的解释；它没有回溯证明 request17 的λ90方向已收敛，也不将含正则项的非零 normr 当作线性失败。
 
 α从1到1/16时有3至5个无效 midpoint。α≤1/32时，所有节点和midpoint已有效，真实 merit 也下降，但原 RMS 查询拒绝前面的步长。最接近接受的两层如下；全17层回执都保留：
 
-|α|固定本模型 Wr 的实际 merit|实际/预测下降比|原 RMS 结果|
-|---|---:|---:|---|
-|2^-15|44.44714423978154|1.0000043544832091|interval473 内 β²=−6.05166211278263e−5，拒绝|
-|2^-16|44.4471605914814|1.0000007444488113|两组各698个查询全部有效，warm下降接受|
+α|固定本模型 Wr 的实际 merit|实际/预测下降比|原 RMS 结果
+-|-:|-:|-
+2^-15|44.44714423978154|1.0000043544832091|interval473 内 β²=−6.05166211278263e−5，拒绝
+2^-16|44.4471605914814|1.0000007444488113|两组各698个查询全部有效，warm下降接受
 
 本模型自己的初始 merit 为 `44.44717694316943`，实际下降 `1.6351688032045786e−5`。不把不同模型重算的 Wr merit 作直接差分。
 
@@ -70,13 +70,13 @@ LSMR 在第80次迭代以 `istop=2` 停止，实际11.039037173秒。它没有�
 
 ## 5. 关键文件 SHA256
 
-|文件（相对本次公开输出目录）|SHA256|
-|---|---|
-| constrained-warm/driver-status.json | `4c37bb395ccefbb42733136dd46bfcaa6381f9f4de582feb675050367c90c7f9` |
-| constrained-warm/model-000.json | `a94a351d39680ed1100a442411d320ae775b8e2f6b1d6f624785ef921986f923` |
-| constrained-warm/model-000-operator-check.json | `f01df0cd705b1dcf3a8603f044fe3598aa5e13ce6c159ff7eedab14dae0665e4` |
-| constrained-warm/optimization-intent.json | `35060c913710dc70ea824922207ed9e46d2f27016dc3a184ad26430b863eca50` |
-| physical-response/response-check.json | `4bc9015590b8a375efa268c1e6da04ba9420bb730c2144ee674d84e6bbedf4f2` |
-| resume-source-ledger.json | `a0d5f6c561b3e79e6d3c729a3c44839c8029e98129902c886e2a6f831237c9c7` |
+文件（相对本次公开输出目录）|SHA256
+-|-
+constrained-warm/driver-status.json|`4c37bb395ccefbb42733136dd46bfcaa6381f9f4de582feb675050367c90c7f9`
+constrained-warm/model-000.json|`a94a351d39680ed1100a442411d320ae775b8e2f6b1d6f624785ef921986f923`
+constrained-warm/model-000-operator-check.json|`f01df0cd705b1dcf3a8603f044fe3598aa5e13ce6c159ff7eedab14dae0665e4`
+constrained-warm/optimization-intent.json|`35060c913710dc70ea824922207ed9e46d2f27016dc3a184ad26430b863eca50`
+physical-response/response-check.json|`4bc9015590b8a375efa268c1e6da04ba9420bb730c2144ee674d84e6bbedf4f2`
+resume-source-ledger.json|`a0d5f6c561b3e79e6d3c729a3c44839c8029e98129902c886e2a6f831237c9c7`
 
 所有新增数值均来自上述公开Actions实际输出；本地只读、取回与SHA核对。

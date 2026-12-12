@@ -25,12 +25,12 @@ Check that the resulting squared distance exceeds $(9H+.00002)^2$. This is the s
 
 The following table gives the entire new cover. The indices in the starting box loops have lengths $21,45,15$ with respective widths $.020,.020,.0024$ on $x,y,\rho$. Start at $.58,.30,.254$ with the same $10^{-6}$ overlap and $.289856$ upper clipping as before.
 
-| Depth | Empty | Two pairs | Further subdivisions | No interior start | Intermediate path |
-|---|---|---|---|---|---|
-| 0 | 12498 | 1657 | 5 | 0 | 15 |
-| 1 | 29 | 0 | 2 | 0 | 9 |
-| 2 | 8 | 0 | 1 | 0 | 7 |
-| 3 | 8 | 0 | 0 | 0 | 0 |
+Depth|Empty|Two pairs|Further subdivisions|No interior start|Intermediate path
+-|-|-|-|-|-
+0|12498|1657|5|0|15
+1|29|0|2|0|9
+2|8|0|1|0|7
+3|8|0|0|0|0
 
 All $14175$ initial boxes are included. Each subsequent row has eight times as many boxes as the preceding subdivision count. This proves (1) independently of any upper data on the other two arms.
 

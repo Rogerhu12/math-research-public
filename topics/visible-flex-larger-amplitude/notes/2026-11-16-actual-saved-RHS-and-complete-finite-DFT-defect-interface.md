@@ -61,17 +61,17 @@ necessary = observer.summary(
 
 下表列本库实际逐字绑定的来源；完整当前场自身的 loader 闭包仍由原 caller 保留，不能只下载表中几件就宣称整个科学链齐备。
 
-|文件|SHA256|本库实际用途|
-|---|---|---|
-|geometry_20261116_same_evaluation_full_angle_projection_defect.py|d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7|实际 R575 对象、原 grid 合同、M/N、原 Budget、R553/current/field|
-|geometry_20261116_actual_prefix_coefficient_tube_majorants.py|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|R575 已核的真实 R553 类、原 scalar 返回、准确 polynomial/interval 工具|
-|geometry_20261116_finite_frenet_tube_residual_majorants.py|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|真实四块 Lipschitz、cubic power、sample fill distance、quintic transfer|
-|geometry_20261116_same_call_cubic_quintic_defect.py|6d27df22093e339fe8940bf24c57cff880d247a5f7f4fd478135adf2e4032f66|同次完整 PPoly binder、全部准确 cubic 系数及 Q−C 差|
-|geometry_20261116_current_C_same_call_cubic_bridge.py|861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb|原 phase capture status 与真实捕获来源；本库不修改它|
-|geometry_20261114_r225_free_core_bvp.py|a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|原 irfft/d/dd/normal/binormal/rfft 完整物理流|
-|geometry_20261114_full_dn_augmented.py|f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e|原逐节点增广 RHS、物理块与完整常数块|
-|geometry_20261115_continuous_ten_fixed_power_augmented_v3.py|a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f|当前 raw scalar jets 的真实适配|
-|geometry_20261114_full_dn_solve.py|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|原保存 DY、DU、完整结果和实际 fullDN 字段|
+文件|SHA256|本库实际用途
+-|-|-
+geometry_20261116_same_evaluation_full_angle_projection_defect.py|d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7|实际 R575 对象、原 grid 合同、M/N、原 Budget、R553/current/field
+geometry_20261116_actual_prefix_coefficient_tube_majorants.py|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|R575 已核的真实 R553 类、原 scalar 返回、准确 polynomial/interval 工具
+geometry_20261116_finite_frenet_tube_residual_majorants.py|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|真实四块 Lipschitz、cubic power、sample fill distance、quintic transfer
+geometry_20261116_same_call_cubic_quintic_defect.py|6d27df22093e339fe8940bf24c57cff880d247a5f7f4fd478135adf2e4032f66|同次完整 PPoly binder、全部准确 cubic 系数及 Q−C 差
+geometry_20261116_current_C_same_call_cubic_bridge.py|861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb|原 phase capture status 与真实捕获来源；本库不修改它
+geometry_20261114_r225_free_core_bvp.py|a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|原 irfft/d/dd/normal/binormal/rfft 完整物理流
+geometry_20261114_full_dn_augmented.py|f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e|原逐节点增广 RHS、物理块与完整常数块
+geometry_20261115_continuous_ten_fixed_power_augmented_v3.py|a248e9577bf6f522b86c7c9b32d3fd51cc49dc9468760ef1d3e78e33062f9e0f|当前 raw scalar jets 的真实适配
+geometry_20261114_full_dn_solve.py|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|原保存 DY、DU、完整结果和实际 fullDN 字段
 
 675 的真实 prefix_coefficients、准确 field class、当前 R416/R441/动态 M bundle 及 CP 来源，不由本库改名泛化。它们来自已经被 R575/R553 实际绑定的 field，并保完整来源记录。R553 原 class/method owner 核定仍执行。特别是现有 generated evidence 必须显式传入自己的实际 R575 对象，不能在请求表中写一个“R596 enabled”就算接通。
 
@@ -123,14 +123,14 @@ original_job_deadline 是实际文件 receipt，至少包含 file、bytes、sha2
 
 库读取 CP arrays 中六件完整原数组，逐件核 shape、float64 类型、有限性、little-endian raw SHA、arrays.array_identity 和 manifest.complete_arrays：
 
-|CP arrays 键|原 complete_arrays 键|全部 shape|
-|---|---|---|
-|mesh|mesh|[nodes]|
-|physical|physical_states|[nodes,3M+2]|
-|physical_rhs|physical_rhs|[nodes,3M+2]|
-|augmented|augmented_states|[nodes,4M+2]|
-|augmented_rhs|augmented_rhs|[nodes,4M+2]|
-|core|core|[M]|
+CP arrays 键|原 complete_arrays 键|全部 shape
+-|-|-
+mesh|mesh|[nodes]
+physical|physical_states|[nodes,3M+2]
+physical_rhs|physical_rhs|[nodes,3M+2]
+augmented|augmented_states|[nodes,4M+2]
+augmented_rhs|augmented_rhs|[nodes,4M+2]
+core|core|[M]
 
 所有节点的物理 Y 字必须与 U 的物理块逐字相同。675 nodal[0]、nodal[1] 的全部字必须与 Y、DY 相同。全部 mesh 字的准确提升必须等于原 field.x。
 
@@ -193,20 +193,20 @@ actual_same_R553_return 必须是本 cell 的原 R553 输出，带实际 scalar_
 
 prefix 返回 schema 为 R596 基 schema 加 -cell，包含：
 
-|字段组|必要含义|
-|---|---|
-|original_cell、actual_R553_return_identity|原真实地址与同次完整输入身份|
-|same_actual_scalar_return、actual_scalar_box|A、nu、mu 和准确二阶 scalar 来源|
-|actual_cubic_record|原 R569 完整同次返回或明确缺失|
-|actual_polynomial_input|Q、C_lit、全 powers/boxes/导数的完整身份|
-|complete_reference|当前闭单元整个状态盒的全 N 点参考或完整首失败/未访|
-|direct_quintic_residual、direct_literal_cubic_residual|全部逐行差区间、最大列和完整行身份|
-|whole_pair_majorants|实际原 R521 四块常数及整个 pair/domain 责任|
-|actual_node_formation|当前闭单元内全部实际原 mesh 端点的真实形成差|
-|actual_R521_sample_extension|实际节点、fill distance、scalar derivative、cubic derivative 上界|
-|actual_R521_quintic_transfer|同一 E0/E1/Ky 的原 transfer 实际调用|
-|eta_Q_upper、eta_C_upper|只有相应已完成责任才为准确有理上界|
-|pending、error、unpaid|完整实际未付、异常栈和当前 grid/column 游标|
+字段组|必要含义
+-|-
+original_cell、actual_R553_return_identity|原真实地址与同次完整输入身份
+same_actual_scalar_return、actual_scalar_box|A、nu、mu 和准确二阶 scalar 来源
+actual_cubic_record|原 R569 完整同次返回或明确缺失
+actual_polynomial_input|Q、C_lit、全 powers/boxes/导数的完整身份
+complete_reference|当前闭单元整个状态盒的全 N 点参考或完整首失败/未访
+direct_quintic_residual、direct_literal_cubic_residual|全部逐行差区间、最大列和完整行身份
+whole_pair_majorants|实际原 R521 四块常数及整个 pair/domain 责任
+actual_node_formation|当前闭单元内全部实际原 mesh 端点的真实形成差
+actual_R521_sample_extension|实际节点、fill distance、scalar derivative、cubic derivative 上界
+actual_R521_quintic_transfer|同一 E0/E1/Ky 的原 transfer 实际调用
+eta_Q_upper、eta_C_upper|只有相应已完成责任才为准确有理上界
+pending、error、unpaid|完整实际未付、异常栈和当前 grid/column 游标
 
 所有准确有理输出编码为分数字符串；原负零和字节来源另由原 raw 身份保存。该编码是准确算术值表示，不是为运输任意 JSON 引入通用压缩。
 
@@ -296,15 +296,15 @@ C_M 包含两个 mean。原平方根上界在初始化时受预算计算并保�
 
 ## 12　异常、预算与未访责任表
 
-|发生处|本库行为|原科学行为|
-|---|---|---|
-|当前 CP/source/数组硬来源不相同|构造抛出实际来源错误；caller 应保绑定失败|不凭此改变原已付 BVP/metric 结果|
-|原 cubic capsule 缺失/普通来源错误|binding.available=false，完整错误；Q/节点可独立继续|原 metric/DFS 继续原规则|
-|当前全 N 参考某一点 P 未分离|complete_reference unavailable，保当前点/未访 suffix|不加拒收门|
-|whole pair 不合法而节点参考合法|只给已付节点差，不声明 whole-cell sample transfer|原科学不变|
-|可选节点/transfer 普通错误发生在合法直接上界之后|已付范围独立保留，错误完整记录|原科学不变|
-|ResourceStop、外部信号、MemoryError|原异常穿透，保 inflight/原 DFS frontier|原 owned stop/TERM/KILL/quiet 不变|
-|必要 summary 超限|后继 caller 依原 70/保 raw|无成功 marker 或 cleanup 推断|
+发生处|本库行为|原科学行为
+-|-|-
+当前 CP/source/数组硬来源不相同|构造抛出实际来源错误；caller 应保绑定失败|不凭此改变原已付 BVP/metric 结果
+原 cubic capsule 缺失/普通来源错误|binding.available=false，完整错误；Q/节点可独立继续|原 metric/DFS 继续原规则
+当前全 N 参考某一点 P 未分离|complete_reference unavailable，保当前点/未访 suffix|不加拒收门
+whole pair 不合法而节点参考合法|只给已付节点差，不声明 whole-cell sample transfer|原科学不变
+可选节点/transfer 普通错误发生在合法直接上界之后|已付范围独立保留，错误完整记录|原科学不变
+ResourceStop、外部信号、MemoryError|原异常穿透，保 inflight/原 DFS frontier|原 owned stop/TERM/KILL/quiet 不变
+必要 summary 超限|后继 caller 依原 70/保 raw|无成功 marker 或 cleanup 推断
 
 完整未访含两层：本库当前 N-grid/频率/行游标，以及原 DFS 完整 cell stack/root suffix。前者不能取代后者，后者也不能抹去一个正在形成的 N 点参考尚未完成。
 

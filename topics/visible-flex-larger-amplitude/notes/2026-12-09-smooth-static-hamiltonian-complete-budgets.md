@@ -6,10 +6,10 @@ The actual C-infinity body uses26e0aaa28384272078c2dedb1c8b219375bdb396's full c
 
 Joint real spherical harmonics modify the physical positions by X=(1+f)Xbase and the Hamiltonian u,with the entire waist and both hard patches fixed. Every first and second jet comes from this same product and potential. For actual g=I(X),V=(u_q,-u_s)/sqrt(det g) and eta=hypot(H11-H22,2H12),where H is the actual covariant Hessian in an orthonormal frame. Eta is the relative Lie-derivative operator norm. A TRUE whole bound would imply metric distortion<=exp(eta*T)-1;the values below are only samples.
 
-| Degree,controls | Original attempts/accepted | Dense eta | Dense C | Sample2R | C*2R |
-|---|---:|---:|---:|---:|---:|
-|12,56|24/18|.577608876|10.6139002|1.63066307|17.3076951|
-|20,132|32/10|.442492993|9.79111117|1.63773338|16.0352296|
+Degree,controls|Original attempts/accepted|Dense eta|Dense C|Sample2R|C*2R
+-|-:|-:|-:|-:|-:
+12,56|24/18|.577608876|10.6139002|1.63066307|17.3076951
+20,132|32/10|.442492993|9.79111117|1.63773338|16.0352296
 
 Both originals and BOTH independent103020-point audits returned naturally. The second starts from the first with zero new modes and is a changed physical design,not precision refinement. Runtime control-word hashes are0326175a6828175a8189f666ba5bee2e6154222cbb577edfe0248f4c4ea8494d and fe050bf7c80ab4b531866c2e88fe249dc274e0350b33da6e9fba74e6b9a65ed5;no coefficient arrays are uploaded. True hard-patch six-jets are unchanged exactly;their sampled Lie/velocity check is2.23e-16. The separate finite-difference check returns9.17e-5 at its declared steps,not a derivative certificate. Waist RK4 gives the sampled full-O3 chord lower.3292668191. Continuous diameter,reach,full Lie and image-change proofs remain unpaid.
 
@@ -41,10 +41,10 @@ NEW Cartesian pure36755d215c9c7c178a2ec0047466c02bebcb4354 declares L15/32 attem
 
 Native48265670827/job148170331077 returned BOTH original32/40 attempts and every scheduled98980-point feedback/final audit. The153/325 independent real controls contain108/234 actual XYZ modes and45/91 potential modes. Accepted24/28. Complete scalar receiptc88ca5a66499bfff65495763f9166fecc6d1b5f6 preserves every original setting,all phase-I contractions,terminal numbers and runtime word identities.
 
-| Degree | Dense Lie | Dense C | Dense2R | Dense C*2R | minimum relative area |
-|---|---:|---:|---:|---:|---:|
-|15|1.1581522651107088|6.127206227875645|1.6258070149289534|9.961654867196595|.46993958557828397|
-|23|1.0717230483148381|6.1386533079825405|1.6241422741546114|9.970046343873491|.5099566874248677|
+Degree|Dense Lie|Dense C|Dense2R|Dense C*2R|minimum relative area
+-|-:|-:|-:|-:|-:
+15|1.1581522651107088|6.127206227875645|1.6258070149289534|9.961654867196595|.46993958557828397
+23|1.0717230483148381|6.1386533079825405|1.6241422741546114|9.970046343873491|.5099566874248677
 
 Both fail the metric task. The second also exceeds the chosen9.97 curvature-diameter gate at its independent samples,despite the last training value9.969993225519527. Both minimum sampled support ratios are.279777904721733. These actual Cartesian fields retain the entire waist and hard patches but change the rest of the physical input;no previous body tube is transferred.
 
@@ -70,10 +70,10 @@ An independent analytic-sphere check gives six-jet error8.640e-11 at spatial ste
 
 Both original36/44 attempts and all98980-point feedback/final audits returned in native48268992022/job148181620631. Accepted22/27. Complete scalar receipt71d37489deba41c39dbe72ea4cd21392e83f99c9 retains every setting,phase-I contraction and terminal identity.
 
-| Actual degree | Dense Lie | Dense C | Dense2R | Dense C*2R | waist derivative absolute-column sum |
-|---|---:|---:|---:|---:|---:|
-|13|1.7531314669776263|5.9708700048898375|1.606192847475983|9.590368695062946|.4499998063578626|
-|21|1.7525732477487532|5.970726640279823|1.6062018880153413|9.590192402440946|.44999986043930523|
+Actual degree|Dense Lie|Dense C|Dense2R|Dense C*2R|waist derivative absolute-column sum
+-|-:|-:|-:|-:|-:
+13|1.7531314669776263|5.9708700048898375|1.606192847475983|9.590368695062946|.4499998063578626
+21|1.7525732477487532|5.970726640279823|1.6062018880153413|9.590192402440946|.44999986043930523
 
 Both fail the Lie/metric task. Sampled support is.279777904721733 in both;minimum relative areas are.8421280157917852/.8421414914384704. The imposed triangle-bound gate is active. These samples do not certify new continuous geometry. Runtime control words4887B/SHA256944c1cb3833f5d9e5b7112246fdf53f16bfa92aabd17a4128dc991eb934b83af and8312B/SHA2560b82b2dd440c0d0d37f46bc1c40bcfc91d60cec276fb6b85983c67c8830a34df remain in artifact16267685748,19371B/SHA256e2208150ad6eea2da553f6ff92ecdae45ef0c336cf8f424f573c8ccaf8808b5d.
 
@@ -93,9 +93,9 @@ Native48272307718/job148193001322 declares L21/40 and L29/48 ORIGINAL attempts,w
 
 All40/48 original attempts returned,with27/31 acceptances and every98980-point feedback/final audit. Native48272307718/job148193001322 succeeded;complete scalar receipt d5eb8d49e22cadcd8bb565ad8a7d1ff27e9a120e retains each phase-I contraction and terminal input identity.
 
-| Degree | Dense Lie | Dense C | Dense2R | Dense C*2R | waist lower/upper |
-|---|---:|---:|---:|---:|---:|
-|21|1.17887454066711|6.157983716278773|1.6141594371156964|9.939967529236169|1/1.354596958006967|
-|29|1.0754374975394905|6.143227074306942|1.6180406851924685|9.939991344604529|1/1.3641864444246208|
+Degree|Dense Lie|Dense C|Dense2R|Dense C*2R|waist lower/upper
+-|-:|-:|-:|-:|-:
+21|1.17887454066711|6.157983716278773|1.6141594371156964|9.939967529236169|1/1.354596958006967
+29|1.0754374975394905|6.143227074306942|1.6180406851924685|9.939991344604529|1/1.3641864444246208
 
 Both fail the Lie/metric task. Sampled support.279777904721733 and minimum relative area.7479221125985089/.7484140355806658. The curvature-diameter gate is now active. These samples do not establish a continuous geometric or metric certificate. Runtime words8603B/SHA256c0850530a05d5c711b8b006b9adbb48e0e6427c6993edf5f047d1c5c50bdfde9 and13740B/SHA25619547f7a14b80d377e0d74fae6212f7921c16739c15412e5a38577d9be1a44f5 are in artifact16270360804,25440B/SHA256d4ff50b90b4848d4c908a0836dba359c724338270114de6563fb9097f488c93c. They are not deposited as coefficient arrays in Git.

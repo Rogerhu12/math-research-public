@@ -30,12 +30,12 @@
 
 新的四项 ADDITIONAL 为：
 
-|成员|实际用途|
-|---|---|
-|root_20261116_request247_sampling_refinement_composition.py|本次公开 composer 自身|
-|root_20261116_current_C_gzip_sampling_scope_necessary_readout.py|已发表完整 gzip/采样必要范围|
-|root_20261116_actual202_captured239_coast_base_zero_linear_gzip_two_phase_necessary_readout.py|原 R570 实际两阶段/capture reader|
-|root_20261116_coast_base_zero_linear_gzip_rule_resource_readback.py|原真实规则/资源必要选择|
+成员|实际用途
+-|-
+root_20261116_request247_sampling_refinement_composition.py|本次公开 composer 自身
+root_20261116_current_C_gzip_sampling_scope_necessary_readout.py|已发表完整 gzip/采样必要范围
+root_20261116_actual202_captured239_coast_base_zero_linear_gzip_two_phase_necessary_readout.py|原 R570 实际两阶段/capture reader
+root_20261116_coast_base_zero_linear_gzip_rule_resource_readback.py|原真实规则/资源必要选择
 
 集合恰有四项，没有放宽成子集检查，也没有无来源的别名兜底。尚未生成的 captured239 文件，在初始化时只是与完整来源计划逐字段一致的 deferred descriptor；declared_source_identity 不把声明冒充实际文件回执。之后仍须真实执行全部来源生成和源字节绑定，才进入原科学程序。
 
@@ -53,20 +53,20 @@ $$
 
 十二层的顺序和基数如下。前十一层整个描述、原输出与身份保持；新层只有六个 metadata 输出。
 
-|索引|原职责|输出数|
-|---|---|---:|
-|0|R464 完整 incremental-M 来源视图|15|
-|1|R483 coast Bernstein 来源视图|5|
-|2|R487 原三层 coast/union 来源|13|
-|3|R496 当前 zero-linear 来源|49|
-|4|完整 gzip writer/decoder 来源|51|
-|5|原 R503 coast-base 来源、222 source-only 分类修复|46|
-|6|R559 原 historical217 八项＋R544 四十九项|57|
-|7|原230六 metadata 来源|6|
-|8|原235六 metadata 来源|6|
-|9|原 R567 prefix tube 与 metadata 来源|7|
-|10|原 R570 same-call cubic 完整来源|56|
-|11|本 R591 六 metadata 来源|6|
+索引|原职责|输出数
+-|-|-:
+0|R464 完整 incremental-M 来源视图|15
+1|R483 coast Bernstein 来源视图|5
+2|R487 原三层 coast/union 来源|13
+3|R496 当前 zero-linear 来源|49
+4|完整 gzip writer/decoder 来源|51
+5|原 R503 coast-base 来源、222 source-only 分类修复|46
+6|R559 原 historical217 八项＋R544 四十九项|57
+7|原230六 metadata 来源|6
+8|原235六 metadata 来源|6
+9|原 R567 prefix tube 与 metadata 来源|7
+10|原 R570 same-call cubic 完整来源|56
+11|本 R591 六 metadata 来源|6
 
 新 plan 使用已发表的原 R496 ordinary literal generator：root_20261116_current_C_zero_linear_source_views.py，11895 bytes，SHA256 4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4。plan 的物理 schema 保持 R496-current-C-zero-linear-three-level-source-view-plan-v1，独立 logical_schema 为 R591-actual-captured-reader-and-metadata-source-plan-v1。
 
@@ -74,14 +74,14 @@ plan 中有20个具名 literal before/after、37次带准确 occurrence count �
 
 六个新输出如下；完整 baseline 和全部 literal 操作就在计划内，不能用本表替代生成计划。
 
-|role|actual basename|bytes|SHA256|
-|---|---|---:|---|
-|meta_owner|geometry_20261116_request247_owned_roles.py|25736|135dd5bb30081c2b2067086093c6cb37ea332f02567e502a0b0baede23d869f8|
-|meta_runner|geometry_20261116_request247_joint_refinement.py|48824|702bc37f82e1fab4cbc5b81693ba9e903b5e458b98351cb047c16ff85229be6b|
-|meta_reader|root_20261116_request247_refinement_necessary.py|44584|3535c678c017bd5c44dda8e5333deb4814e1b8d53d53bca16f507fa9fe57531e|
-|meta_same_composer|root_20261116_request247_same_C_composition.py|33381|67d50c732ef1c4ccbf35e2eb489944d2daa0783b906dfc1e3c5c4b90b4f84047|
-|meta_same_runner|geometry_20261116_request247_same_C_refinement.py|45658|e0d791a5c2938af7d0fb2a76dcc743f0f6812fc860dc41aa268f41e459f43388|
-|meta_same_reader|root_20261116_request247_same_C_necessary.py|35746|549e1791274e97a17e1154419ffeff46c552ccdb729294eb071a2c67a6ab8132|
+role|actual basename|bytes|SHA256
+-|-|-:|-
+meta_owner|geometry_20261116_request247_owned_roles.py|25736|135dd5bb30081c2b2067086093c6cb37ea332f02567e502a0b0baede23d869f8
+meta_runner|geometry_20261116_request247_joint_refinement.py|48824|702bc37f82e1fab4cbc5b81693ba9e903b5e458b98351cb047c16ff85229be6b
+meta_reader|root_20261116_request247_refinement_necessary.py|44584|3535c678c017bd5c44dda8e5333deb4814e1b8d53d53bca16f507fa9fe57531e
+meta_same_composer|root_20261116_request247_same_C_composition.py|33381|67d50c732ef1c4ccbf35e2eb489944d2daa0783b906dfc1e3c5c4b90b4f84047
+meta_same_runner|geometry_20261116_request247_same_C_refinement.py|45658|e0d791a5c2938af7d0fb2a76dcc743f0f6812fc860dc41aa268f41e459f43388
+meta_same_reader|root_20261116_request247_same_C_necessary.py|35746|549e1791274e97a17e1154419ffeff46c552ccdb729294eb071a2c67a6ab8132
 
 旧 six metadata 仍先真实生成并保留，随后六个新名独占创建；不会覆盖旧文件，也不在旧 module 全局猴补后仍称旧来源。新 owner 真实加载新 composer；新 joint runner/reader 真实硬绑定新 owner。same-C composer/runner/reader 通过当前 outer 的真实 descriptor 绑定同一条新来源。
 
@@ -136,12 +136,12 @@ current_dispatch 的数学输入仍取完整原205子合同，通过原 R503/浅
 
 不可混淆以下四份对象：
 
-|对象|路径/身份责任|
-|---|---|
-|原冻结220 request|原checkout中99218/f6ca6387…，源祖先只读|
-|原222 repaired220|按冻结原文literal形成，99330/2d1c3a7d…|
-|本次实际 inner247|工作视图中的原220固定路径；schema/number为247；完整bytes/SHA只能由本次formation实际取得|
-|本次 derived205 dispatch|base/request220-derived205-dispatch.json；原205 runtime schema/索引保留，source map等明确派生，deadline.request_sha256绑定这份真实全文|
+对象|路径/身份责任
+-|-
+原冻结220 request|原checkout中99218/f6ca6387…，源祖先只读
+原222 repaired220|按冻结原文literal形成，99330/2d1c3a7d…
+本次实际 inner247|工作视图中的原220固定路径；schema/number为247；完整bytes/SHA只能由本次formation实际取得
+本次 derived205 dispatch|base/request220-derived205-dispatch.json；原205 runtime schema/索引保留，source map等明确派生，deadline.request_sha256绑定这份真实全文
 
 实际inner另原字复制到base/refinement220-request.json，所有原后继以同一实际SHA使用它。原220文件名和205 runtime schema是被保留的接口路径，不能用于混淆本次run/source。新outer是独立247 request，必须使用下节公布的完整SHA。
 
@@ -170,18 +170,18 @@ python3 "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations/roo
 
 所有常规metadata CLI还要求 --base 和 --computations；实际commands如下。
 
-|source|command/附加参数|request种类|
-|---|---|---|
-|public entry|initialize；readback；cleanup|outer|
-|public entry|guard-cleanup，--new-composition-outcome、--new-readback-outcome，完整“-- cleanup …”后缀|outer|
-|public sampling/refinement composer|materialize、generation-readback、prepare、verify、readback|inner|
-|generated owner|prepare|inner|
-|generated joint runner|rules；原rules内部run；--source-topic、--proof-directory|inner|
-|generated joint runner|witness；--input、--input-sha256、--computations，原现场生成输入|原显式input|
-|generated joint reader|readback；component带--role/--directory/--out；cleanup|inner|
-|generated same-C composer|bind、preflight、prepare、readback；cleanup带两个outcome及原后缀|outer|
-|generated same-C runner|rules；原rules内部run；--phase first或successors，--source-topic、--proof-directory|outer|
-|generated same-C reader|无position command；--prepare-outcome、--first-outcome、--successors-outcome|outer|
+source|command/附加参数|request种类
+-|-|-
+public entry|initialize；readback；cleanup|outer
+public entry|guard-cleanup，--new-composition-outcome、--new-readback-outcome，完整“-- cleanup …”后缀|outer
+public sampling/refinement composer|materialize、generation-readback、prepare、verify、readback|inner
+generated owner|prepare|inner
+generated joint runner|rules；原rules内部run；--source-topic、--proof-directory|inner
+generated joint runner|witness；--input、--input-sha256、--computations，原现场生成输入|原显式input
+generated joint reader|readback；component带--role/--directory/--out；cleanup|inner
+generated same-C composer|bind、preflight、prepare、readback；cleanup带两个outcome及原后缀|outer
+generated same-C runner|rules；原rules内部run；--phase first或successors，--source-topic、--proof-directory|outer
+generated same-C reader|无position command；--prepare-outcome、--first-outcome、--successors-outcome|outer
 
 public composer仍保initialize API，然而本工作流只由公开entry创建namespace；不再独立调用composer.initialize重开钟。materialize顺序创建十二层。same-C bind/preflight再使用完整冻结222 PYPINS，经原四项精确metadata替换，核真正247当前workflow，而不是旧220。该原PYPINS的科学断言保持，包括本次仍为原单worker采样schema；本修复不接R556两worker，不触及234特有schema断口。
 
@@ -195,14 +195,14 @@ owner.prepare原样做完整来源和原Actions语法处理；两项历史syntax
 
 新metadata帧如下；BEGIN_与END_分别包住表中stem。原科学caller自己的帧/schema保持旧真实值，包括captured239 reader的R505 schema和same-C cubic evidence的REQUEST239_SAME_CALL_CUBIC_COMPLETE_METRIC_EVIDENCE。
 
-|scope|frame stem|实际必要/marker路径|
-|---|---|---|
-|entry原始完整metadata|REQUEST247_ACTUAL_SOURCE_BINDING_NECESSARY|request247-source-binding-readback/summary.json；request247-source-binding-readback-complete.json|
-|十二层generation|REQUEST247_COMPLETE_SOURCE_GENERATION_NECESSARY|source-generation247-readback/summary.json；同目录readback-complete.json|
-|完整来源composition|REQUEST247_SOURCE_COMPOSITION_NECESSARY|request247-composition-necessary-summary.json；原request220-composition-readback-complete.json|
-|原三层refinement|REQUEST247_REFINEMENT_NECESSARY|原refinement220-readback完整scope及当前schema|
-|same-C来源注册|REQUEST247_SAME_C_SOURCE_COMPOSITION_NECESSARY|same-C247-composition-readback/summary.json及其marker|
-|same-C两slot/evidence|REQUEST247_SAME_C_COMPLETE_NECESSARY|same-C247-readback/summary.json及其marker|
+scope|frame stem|实际必要/marker路径
+-|-|-
+entry原始完整metadata|REQUEST247_ACTUAL_SOURCE_BINDING_NECESSARY|request247-source-binding-readback/summary.json；request247-source-binding-readback-complete.json
+十二层generation|REQUEST247_COMPLETE_SOURCE_GENERATION_NECESSARY|source-generation247-readback/summary.json；同目录readback-complete.json
+完整来源composition|REQUEST247_SOURCE_COMPOSITION_NECESSARY|request247-composition-necessary-summary.json；原request220-composition-readback-complete.json
+原三层refinement|REQUEST247_REFINEMENT_NECESSARY|原refinement220-readback完整scope及当前schema
+same-C来源注册|REQUEST247_SAME_C_SOURCE_COMPOSITION_NECESSARY|same-C247-composition-readback/summary.json及其marker
+same-C两slot/evidence|REQUEST247_SAME_C_COMPLETE_NECESSARY|same-C247-readback/summary.json及其marker
 
 entry marker schema为request247-current-C-source-binding-entry-v1-readback-complete-v1；generation marker为request247-current-C-actual-source-composition-v1-generation-readback-complete-v1；composition marker为request247-current-C-actual-source-composition-v1-readback-complete；same-C necessary marker为request247-complete-same-C-consumer-readback-marker-v1。所有marker仍绑定实际repository/run/source/必要body身份，不预填未来ID。
 
@@ -226,13 +226,13 @@ guard-cleanup先验证本次generation marker及完整必要summary identity、�
 
 下表列本次五个完整运行/入口文本。六metadata展开只在Actions由plan创建，未将展开副本重复存入Git；完整plan含其全部来源及修改。
 
-|role|basename|bytes|SHA256|
-|---|---|---:|---|
-|composer|root_20261116_request247_sampling_refinement_composition.py|77251|d7520c1897ee3bbc53d60fdd9f2a6ebd21d24f13e46b8712acbe99d0a79446c2|
-|entry|root_20261116_request247_actual_source_entry.py|38200|156d6738ae064af53e66420ecc5f59d291b2c2f1878ec1dbe6134483c00e6847|
-|plan|r591-actual-captured-reader-metadata-source-plan.json|11508|f48be38bc84853fb3fb411bf39e52c56349239244ad3dcd89c94aab9c386090d|
-|request|current-C-captured-reader-refinement247-request.json|59436|42547b2d206c9a783dad9f10724770523edcd92e935ffda2869b02536cc12f04|
-|workflow|visible-current-C-captured-reader-refinement247.yml|92020|11bf60e5d66a13c96c9e1914d331031cde78f116203c0138a500e8092059205b|
+role|basename|bytes|SHA256
+-|-|-:|-
+composer|root_20261116_request247_sampling_refinement_composition.py|77251|d7520c1897ee3bbc53d60fdd9f2a6ebd21d24f13e46b8712acbe99d0a79446c2
+entry|root_20261116_request247_actual_source_entry.py|38200|156d6738ae064af53e66420ecc5f59d291b2c2f1878ec1dbe6134483c00e6847
+plan|r591-actual-captured-reader-metadata-source-plan.json|11508|f48be38bc84853fb3fb411bf39e52c56349239244ad3dcd89c94aab9c386090d
+request|current-C-captured-reader-refinement247-request.json|59436|42547b2d206c9a783dad9f10724770523edcd92e935ffda2869b02536cc12f04
+workflow|visible-current-C-captured-reader-refinement247.yml|92020|11bf60e5d66a13c96c9e1914d331031cde78f116203c0138a500e8092059205b
 
 workflow完整92020 bytes，小于原100000单文件界；没有为此删科学步骤或改变clock。它保原workflow_dispatch实际入口；未来只由根端按完整发表tuple单次dispatch，实际run/head/jobs另由官方回执绑定。此文没有request247实际run或source_head值。实际结论号R592只预留，不在本证明中提前填验收。
 

@@ -11,15 +11,15 @@
 
 前五件是完整执行入口；最后两件是本文与条件证明。执行件文本已固定，不需要为新增结果再改科学源。
 
-|Git 位置|字节|SHA-256|
-|---|---:|---|
-|`computations/root_20261116_input_support_contracted_source_views.py`|23213|`7b83c7c69b155bb99d402f9d03e24dbb11bf0d57ab239c1d23c9839d2e583f1f`|
-|`computations/request224-input-support-contracted-source-plan.json`|36611|`9a184000c0b8e81dc3d247e39b873a2c66cc7be4a42cfa01090df8ebf2fd7326`|
-|`computations/actual119-batch3-input-support-contracted-trace224-lambda0p001-recipe.json`|21539|`0c9fa04642835dd37f9da5aeb03a35abae4be4e75283c3e2203a73dcec6544ea`|
-|`computations/public-six-control-input-support-contracted-trace-r273-request.json`|88551|`6aa2f23f2e92f326ea2bf17b58f084c28580f5a44420c8cf47816597e9e5b980`|
-|`.github/workflows/visible-larger-public-six-control-input-support-contracted-trace-r273.yml`（仓库根）|42646|`599f32c8a238dfd7bee7affacabcc1a3aeb51cb185619e509a477136e9320a41`|
-|`results/R524-actual-input-support-complete-original-full112-composition.md`|16432|`b9fbd230da3b22235793aa94692356dc3f66c875c20571dff6af46b97ded723e`|
-|`notes/2026-11-16-request224-actual-input-support-full112-interface.md`|本文件|以交接manifest实际身份为准|
+Git 位置|字节|SHA-256
+-|-:|-
+`computations/root_20261116_input_support_contracted_source_views.py`|23213|`7b83c7c69b155bb99d402f9d03e24dbb11bf0d57ab239c1d23c9839d2e583f1f`
+`computations/request224-input-support-contracted-source-plan.json`|36611|`9a184000c0b8e81dc3d247e39b873a2c66cc7be4a42cfa01090df8ebf2fd7326`
+`computations/actual119-batch3-input-support-contracted-trace224-lambda0p001-recipe.json`|21539|`0c9fa04642835dd37f9da5aeb03a35abae4be4e75283c3e2203a73dcec6544ea`
+`computations/public-six-control-input-support-contracted-trace-r273-request.json`|88551|`6aa2f23f2e92f326ea2bf17b58f084c28580f5a44420c8cf47816597e9e5b980`
+`.github/workflows/visible-larger-public-six-control-input-support-contracted-trace-r273.yml`（仓库根）|42646|`599f32c8a238dfd7bee7affacabcc1a3aeb51cb185619e509a477136e9320a41`
+`results/R524-actual-input-support-complete-original-full112-composition.md`|16432|`b9fbd230da3b22235793aa94692356dc3f66c875c20571dff6af46b97ded723e`
+`notes/2026-11-16-request224-actual-input-support-full112-interface.md`|本文件|以交接manifest实际身份为准
 
 除根工作流外，表内相对位置均在 `topics/visible-flex-larger-amplitude/` 下。临时manifest只传 path/bytes/SHA/blob，不另入Git。所有展开generated源、临时diff、数组、tape、QR factor与原必要摘要都不入Git。新36KB literal计划不是科学数据编码；它完整列出新增45种before/after、各view确切应用次数、原base及生成全文身份。
 
@@ -27,13 +27,13 @@
 
 ## 2. 完整source集合与实际目录
 
-|source角色|数量|取得方式|
-|---|---:|---|
-|原211全部公开源|147|实际公开repo文件精确复制|
-|R523 helper、R523 flow、新generator|3|真公开新source|
-|原211全部21临时view|21|从原211完整81398B计划在本job重生，其中11是原210历史view|
-|当前224 view|10|以本job实际current211输出作base再生成|
-|source_sha256完整并集|**181**|**150 published + 31 generated**|
+source角色|数量|取得方式
+-|-:|-
+原211全部公开源|147|实际公开repo文件精确复制
+R523 helper、R523 flow、新generator|3|真公开新source
+原211全部21临时view|21|从原211完整81398B计划在本job重生，其中11是原210历史view
+当前224 view|10|以本job实际current211输出作base再生成
+source_sha256完整并集|**181**|**150 published + 31 generated**
 
 原168source逐项同值保留；new_source_pins=13明确相对原211。原145的115、195的127、208的140、210的154也作为既有子集保留。源数只描述实际映射，不自动证明任意动态import都完备。
 
@@ -63,18 +63,18 @@ generator文本读取旧plan，只执行自身标准库source变换；不运行�
 
 以下仅Actions临时生成；完整parent与application list在计划。不可误列为Git预存public源。
 
-|序|实际输出basename|字节|SHA-256|
-|---:|---|---:|---|
-|1|`geometry_20261116_original64_input_support_contracted_finite_trace_loader.mjs`|12041|`208fae784a8922b0d2c1fd16b0740ea4580e6050f5989243942d0d40c75b7a7f`|
-|2|`exact_20261116_original64_input_support_contracted_finite_trace_tail_base.py`|20312|`cdce0914ca0b27ad5171cbd950f7ddf56cfc82040bff81596f4fa4a16c421f2e`|
-|3|`geometry_20261116_input_support_contracted_trace_r273_tail_client_hook.mjs`|55119|`a1ed1ac6b02bc01c5d0261dd5e9e361c0a831798f42e981f2e96f72ffff0d83c`|
-|4|`exact_20261116_input_support_contracted_trace_r273_current576_system.py`|29352|`465a8789867037e2e4fe8af80462790e8af67a799aad5e5a027f76385a775f70`|
-|5|`exact_20261116_input_support_contracted_trace_r273_current576_chain_qr.py`|22093|`75ff9ef6b212c9b7338479fa262d783a169d3833ee012bf25d64b00725471294`|
-|6|`geometry_20261116_input_support_contracted_trace_r273_tail_client.py`|20997|`aa9139a85d3debf268568167249c23af0f12a31b4ad7352da7e8e80a64f26fe1`|
-|7|`geometry_20261116_input_support_contracted_trace_r273_height_path.py`|23988|`e5b52b2bc1b2068dc264ea26ac01a8b0c9adff3e17c28dce1008365f0011e1ee`|
-|8|`geometry_20261116_six_control_input_support_contracted_trace_r273_full112.py`|50982|`0a1a7cca83bdd0b3738df6e92f2534a280cd00b1a17e218b75256dd6283e342d`|
-|9|`root_20261116_six_control_input_support_contracted_trace_r273_run.py`|14990|`3ce47137edc42df9e97997d6819860deedea74909970dfcac9bdab1ce89fda2d`|
-|10|`root_20261116_six_control_input_support_contracted_trace_r273_scalar_readout.py`|49693|`e9be110da50ccdb71dc066bc246aea78564b793d9e82580280c3813abf93712f`|
+序|实际输出basename|字节|SHA-256
+-:|-|-:|-
+1|`geometry_20261116_original64_input_support_contracted_finite_trace_loader.mjs`|12041|`208fae784a8922b0d2c1fd16b0740ea4580e6050f5989243942d0d40c75b7a7f`
+2|`exact_20261116_original64_input_support_contracted_finite_trace_tail_base.py`|20312|`cdce0914ca0b27ad5171cbd950f7ddf56cfc82040bff81596f4fa4a16c421f2e`
+3|`geometry_20261116_input_support_contracted_trace_r273_tail_client_hook.mjs`|55119|`a1ed1ac6b02bc01c5d0261dd5e9e361c0a831798f42e981f2e96f72ffff0d83c`
+4|`exact_20261116_input_support_contracted_trace_r273_current576_system.py`|29352|`465a8789867037e2e4fe8af80462790e8af67a799aad5e5a027f76385a775f70`
+5|`exact_20261116_input_support_contracted_trace_r273_current576_chain_qr.py`|22093|`75ff9ef6b212c9b7338479fa262d783a169d3833ee012bf25d64b00725471294`
+6|`geometry_20261116_input_support_contracted_trace_r273_tail_client.py`|20997|`aa9139a85d3debf268568167249c23af0f12a31b4ad7352da7e8e80a64f26fe1`
+7|`geometry_20261116_input_support_contracted_trace_r273_height_path.py`|23988|`e5b52b2bc1b2068dc264ea26ac01a8b0c9adff3e17c28dce1008365f0011e1ee`
+8|`geometry_20261116_six_control_input_support_contracted_trace_r273_full112.py`|50982|`0a1a7cca83bdd0b3738df6e92f2534a280cd00b1a17e218b75256dd6283e342d`
+9|`root_20261116_six_control_input_support_contracted_trace_r273_run.py`|14990|`3ce47137edc42df9e97997d6819860deedea74909970dfcac9bdab1ce89fda2d`
+10|`root_20261116_six_control_input_support_contracted_trace_r273_scalar_readout.py`|49693|`e9be110da50ccdb71dc066bc246aea78564b793d9e82580280c3813abf93712f`
 
 每项按明确source层核base完整UTF-8 bytes/SHA，再核每个literal出现次数、最终完整输出bytes/SHA。只接受独立basename、fresh私有目录和排他写入，不覆盖原公开源码。失败保留真实source错误和已写范围，不造完整receipt或先导入科学模块。
 
@@ -92,14 +92,14 @@ python "$VISIBLE_PUBLIC_COMPUTATIONS/root_20261116_input_support_contracted_sour
   --out "$VISIBLE_BASE/runtime-source-views/computations"
 ```
 
-|合同|schema|
-|---|---|
-|request|`public-six-control-input-support-contracted-trace-r273-request-v1`|
-|source计划|`request224-layered-exact-literal-source-view-plan-v1`|
-|source receipt|`request224-actual-private-source-views-v1`|
-|source_views政策|`request224-layered-exact-literal-source-view-policy-v1`|
-|recipe|`explicit-six-control-input-support-contracted-trace-r273-height-path-nonzero112-recipe-v1`|
-|height政策|`explicit-input-support-contracted-trace-r273-complete112-height-path-policy-v1`|
+合同|schema
+-|-
+request|`public-six-control-input-support-contracted-trace-r273-request-v1`
+source计划|`request224-layered-exact-literal-source-view-plan-v1`
+source receipt|`request224-actual-private-source-views-v1`
+source_views政策|`request224-layered-exact-literal-source-view-policy-v1`
+recipe|`explicit-six-control-input-support-contracted-trace-r273-height-path-nonzero112-recipe-v1`
+height政策|`explicit-input-support-contracted-trace-r273-complete112-height-path-policy-v1`
 
 request_number=224、repository=`Rogerhu12/math-research-public`、lanes=`["inputSupportContractedTraceR273"]`。generator要求真实Actions、repository、GITHUB_WORKSPACE和RUNNER_TEMP；receipt保存本run/attempt/GITHUB_SHA、真实public/private目录、request/recipe/plan原件与精确副本、全部copied源、两层view实际base/output/applications、祖先208/210/211身份及完整181map canonicalSHA。
 
@@ -119,33 +119,33 @@ R472发现的6817B `geometry_20261114_lifted_modes_response.py`／`c216d2a857670
 
 $\lambda=0.001$；顺序p1,p2,p3,theta1,theta2,theta3，active[0,1,2]、frozen[3,4,5]。R475真实接受没有写回这些词；$s$高度路径不是$\lambda$或曲面相位。
 
-|原问题／资源|值|
-|---|---|
-|physical/tail modes|112 / 112|
-|stages / complete nodes|576 / 577|
-|state rows / shape columns|226 / 224|
-|endpoint jet × H|338 × 112|
-|core unknowns / free high core|112 / 109|
-|active scalar / augmented unknowns|3 / 453|
-|left/right boundary rows|341 / 112|
-|field angular quadrature|2048|
-|material / physical angles|4096 / 4096|
-|max nodes / jac workers / Node heap|1200 / 2 / 6144|
-|outer / inner trials|8 / 17|
-|native iterations / trials|32 / 10|
-|root iterations / backtracks|30 / 20|
-|collocation / boundary / native / FD tolerances|1e-6 / 1e-11 / 2e-9 / 5e-5|
-|R273 eta / exact workers|原字符串 `"1"` / 2|
-|original rows / factor bytes cap|129248 / 2147483648|
+原问题／资源|值
+-|-
+physical/tail modes|112 / 112
+stages / complete nodes|576 / 577
+state rows / shape columns|226 / 224
+endpoint jet × H|338 × 112
+core unknowns / free high core|112 / 109
+active scalar / augmented unknowns|3 / 453
+left/right boundary rows|341 / 112
+field angular quadrature|2048
+material / physical angles|4096 / 4096
+max nodes / jac workers / Node heap|1200 / 2 / 6144
+outer / inner trials|8 / 17
+native iterations / trials|32 / 10
+root iterations / backtracks|30 / 20
+collocation / boundary / native / FD tolerances|1e-6 / 1e-11 / 2e-9 / 5e-5
+R273 eta / exact workers|原字符串 `"1"` / 2
+original rows / factor bytes cap|129248 / 2147483648
 
 原四输入：
 
-|项|bytes|SHA-256|
-|---|---:|---|
-|accepted|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|tail_anchor|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|tail_config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+项|bytes|SHA-256
+-|-:|-
+accepted|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+tail_anchor|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+tail_config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 原root成功最多29次accepted更新，第30次可更新后原limit throw的语义保持。literal trig表、225 Gram slots、原两回代与defect投影、noJ/rootprimal、RK括号/cusp/port/完整226和双mean都不改。R466 formalmap/误差、R471资格失败原angular loop仍各守原范围；不新增全解析endpoint门。
 
@@ -230,17 +230,17 @@ python "$VISIBLE_COMPUTATIONS/root_20261116_six_control_input_support_contracted
 
 工作流实际传steps.science.outcome，示例变量只说明真实来源，非预填success。out是RUNNER_TEMP内fresh sibling，不在科学输入目录内。
 
-|项|合同|
-|---|---|
-|body schema|`request224-original64-input-support-contracted-trace-r273-necessary-readback-v1`|
-|BEGIN|`BEGIN_REQUEST224_INPUT_SUPPORT_CONTRACTED_TRACE_R273_NECESSARY_SUMMARY`|
-|END|对应 `END_REQUEST224_INPUT_SUPPORT_CONTRACTED_TRACE_R273_NECESSARY_SUMMARY`|
-|summary文件|`$VISIBLE_BASE/scalar-readout/scalar-summary.json`|
-|marker路径|`$VISIBLE_BASE/scalar-readout/readback-complete.json`|
-|marker schema|`request224-owned-complete-necessary-readback-v1`|
-|GITHUB_OUTPUT|scalar_summary、scalar_summary_bytes、scalar_summary_sha256|
-|body硬限|90000 B ASCII JSON，不含分隔LF|
-|完整／未完成返回|原0／70|
+项|合同
+-|-
+body schema|`request224-original64-input-support-contracted-trace-r273-necessary-readback-v1`
+BEGIN|`BEGIN_REQUEST224_INPUT_SUPPORT_CONTRACTED_TRACE_R273_NECESSARY_SUMMARY`
+END|对应 `END_REQUEST224_INPUT_SUPPORT_CONTRACTED_TRACE_R273_NECESSARY_SUMMARY`
+summary文件|`$VISIBLE_BASE/scalar-readout/scalar-summary.json`
+marker路径|`$VISIBLE_BASE/scalar-readout/readback-complete.json`
+marker schema|`request224-owned-complete-necessary-readback-v1`
+GITHUB_OUTPUT|scalar_summary、scalar_summary_bytes、scalar_summary_sha256
+body硬限|90000 B ASCII JSON，不含分隔LF
+完整／未完成返回|原0／70
 
 summary磁盘文件含末LF，marker绑定其实际含LF bytes/SHA；frame/GITHUB_OUTPUT身份绑定无分隔LF正文，两口径不混。
 

@@ -60,10 +60,10 @@ Public run [47755190516](https://github.com/Rogerhu12/math-research-public/actio
 
 The actual completed successors are:
 
-| World resolution | Final sampled relative Gram | Continuous all-s/all-angle/all-time bound | Complete state SHA-256 |
-|---|---:|---:|---|
-| 160 x 8 x 3 | 2.5433300614400975e-10 | 332 / 10^12 | 1f1dd20992ca7cd33b11c20e3963291a952339b799b46b2dd296a2eec8cb3a5b |
-| 192 x 10 x 4 | 2.2804221754446078e-10 | 275 / 10^12 | cecc52ebc5123f07cae7d0f8f2a4736b5c84003c30a920b7240f67633a60a678 |
+World resolution|Final sampled relative Gram|Continuous all-s/all-angle/all-time bound|Complete state SHA-256
+-|-:|-:|-
+160 x 8 x 3|2.5433300614400975e-10|332 / 10^12|1f1dd20992ca7cd33b11c20e3963291a952339b799b46b2dd296a2eec8cb3a5b
+192 x 10 x 4|2.2804221754446078e-10|275 / 10^12|cecc52ebc5123f07cae7d0f8f2a4736b5c84003c30a920b7240f67633a60a678
 
 The exact rational continuous checker used 8192 and 16384 radial cells respectively. Both saved targets retained every frequency and every complex coefficient byte for byte, including content digest 3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474. These bounds improve the completed parent bound 2.674e-9, but remain above the requested approximately 1e-11. Each nonlinear pass reached its specified evaluation limit, with optimizer status zero; normal process completion is not convergence to the target.
 
@@ -110,11 +110,11 @@ Public [47815944627](https://github.com/Rogerhu12/math-research-public/actions/r
 
 There were3326400 actual metric rows and8 actual physical columns; the central-difference relative check was1.6418814234484314e−9. All three scaled linear systems had rank8; the first normalized singular values were [1.375047842440947,1.357376796441791,1.0929349226044087,1.005597981769426,0.9495552365578155,0.7545912137406017,0.5876494725594514,0.49461365505269916]. Every trial preserved the original strict geometry maximum−2.0000420202781477e−5.
 
-| Pass | Accepted | Physical coefficient step norm | Starting full cost | Final sampled relative Gram |
-|---|---|---:|---:|---:|
-| 0 | true | 6.634816692513344e-14 | 4.821167440927395e-16 | 2.2803772154644096e-10 |
-| 1 | true | 1.5279004871350114e-15 | 4.821157637451738e-16 | 2.2803772153324926e-10 |
-| 2 | false | 1.4880923915645928e-15 | 4.821157581718373e-16 | 2.2803772153324926e-10 |
+Pass|Accepted|Physical coefficient step norm|Starting full cost|Final sampled relative Gram
+-|-|-:|-:|-:
+0|true|6.634816692513344e-14|4.821167440927395e-16|2.2803772154644096e-10
+1|true|1.5279004871350114e-15|4.821157637451738e-16|2.2803772153324926e-10
+2|false|1.4880923915645928e-15|4.821157581718373e-16|2.2803772153324926e-10
 
 Pass0 accepted alpha1; pass1 accepted only alpha1/256; pass2 accepted none of12 trials. The full cost changed from4.821167440927395e−16 to4.821157581718373e−16. These are extremely small corrections, not substantive further convergence. Final state SHA2563e316b5c6c73bb7f13870eb03dbdc8d195bba8ca24fc96bc2600388a27c21f7b retained every signed frequency and all three metric arrays byte for byte: SHA2563980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474. Final Fourier coefficient diagnostics still have angular2 L1=8.850886304080008e−10 and temporal0 L1=1.1271925644415992e−9. The original full geometry screen exchanged294052 pairs and had sampled normal-chord radius.27880454852027126, but that sample is not a fresh continuous reach proof.
 

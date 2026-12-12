@@ -29,18 +29,18 @@ actual28 的基态或 Jacobian，不把57的方向或1372段对象更名为当�
 
 ## 2. 冻结源码与借用边界
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`computations/exact_20261114_current576_damped_system.py`|22749|`695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90`|
-|`computations/exact_20261114_current576_damped_chain_qr.py`|21013|`ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f`|
+文件|字节数|SHA256
+-|-:|-
+`computations/exact_20261114_current576_damped_system.py`|22749|`695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90`
+`computations/exact_20261114_current576_damped_chain_qr.py`|21013|`ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f`
 
 子进程只借用以下冻结组件。
 
-|组件|SHA256|使用范围|
-|---|---|---|
-|`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`|动态 `NativeDampedChainQR` 类；不调用该历史文件的1372段 `main` 或固定 exact context|
-|`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`|原576维数的完整整数 cut/stage/far 行核、行序和原始 operand 选择器|
-|`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`|JSON/gzip、原始数组输出、SHA和相等性工具；不实例化旧 `CapturedArrays`，不调用旧 band solver|
+组件|SHA256|使用范围
+-|-|-
+`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`|动态 `NativeDampedChainQR` 类；不调用该历史文件的1372段 `main` 或固定 exact context
+`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`|原576维数的完整整数 cut/stage/far 行核、行序和原始 operand 选择器
+`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`|JSON/gzip、原始数组输出、SHA和相等性工具；不实例化旧 `CapturedArrays`，不调用旧 band solver
 
 新 adapter 的 `Current576System` 只核当前快照及来源。其构造不执行
 RHS、ODE、J、QR或原 native solve。当前主入口的所有科学计算必须在
@@ -59,12 +59,12 @@ launcher/hook 的固定文件名为
 
 父来源固定为公开 run `43640772654` 的实际选定状态，而不是其线性方向。
 
-|父文件|字节数|SHA256|
-|---|---:|---|
-|`result.json`|10047|`c0a9b191e843e9036e84707ffa1855d5881dce13e4b71bf94812e9526b59d00e`|
-|`trial-replay-summary.json`|5762|`770b97e62eda7cbcc10b045c42298b95ef2c55a0f2dd5ac1930690175a156709`|
-|`selected-state-checkpoint.json.gz`|1255992|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`|
-|`selected-state.f64le.gz`|954571|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`|
+父文件|字节数|SHA256
+-|-:|-
+`result.json`|10047|`c0a9b191e843e9036e84707ffa1855d5881dce13e4b71bf94812e9526b59d00e`
+`trial-replay-summary.json`|5762|`770b97e62eda7cbcc10b045c42298b95ef2c55a0f2dd5ac1930690175a156709`
+`selected-state-checkpoint.json.gz`|1255992|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`
+`selected-state.f64le.gz`|954571|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`
 
 完整577×224选定状态的解压后1033984B SHA为
 `384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03`。
@@ -117,18 +117,18 @@ worker 请求，必须定义新的启动和多请求合同，不能复用本次�
 
 ### 完整10数组
 
-|数组名|形状|数据来源|
-|---|---|---|
-|`base-states`|577×224|该次原 `evaluate` 的完整输入 states|
-|`stage-jacobians`|576×224×224|原 `ev.flows[n].J`，每4个stage一个chunk|
-|`stage-out`|576×224|原 `ev.flows[n].out`|
-|`stage-residuals`|576×224|原已保存 `ev.residuals[n]`，不重新相减定义另一舍入对象|
-|`original-scales`|1×577|本次原 scaleFor 结果|
-|`cut-residual`|1×112|原表达式 `states[0][j]-target[j]` 的当前结果|
-|`end-residual`|1×112|原 `ev.end`|
-|`original-far-graph`|1×112|原 diagonal far graph|
-|`physical-height`|1×112|请求的完整原 H|
-|`cut-target`|1×112|原 solve 的 target|
+数组名|形状|数据来源
+-|-|-
+`base-states`|577×224|该次原 `evaluate` 的完整输入 states
+`stage-jacobians`|576×224×224|原 `ev.flows[n].J`，每4个stage一个chunk
+`stage-out`|576×224|原 `ev.flows[n].out`
+`stage-residuals`|576×224|原已保存 `ev.residuals[n]`，不重新相减定义另一舍入对象
+`original-scales`|1×577|本次原 scaleFor 结果
+`cut-residual`|1×112|原表达式 `states[0][j]-target[j]` 的当前结果
+`end-residual`|1×112|原 `ev.end`
+`original-far-graph`|1×112|原 diagonal far graph
+`physical-height`|1×112|请求的完整原 H
+`cut-target`|1×112|原 solve 的 target
 
 manifest schema 是 `current-native576-withJ-snapshot-arrays-v1`。每阵保
 `dtype:<f8/order:C/shape/total_bytes/raw_sha256/completed/chunks`；每chunk保
@@ -168,13 +168,13 @@ snapshot result SHA 必须从本轮真正完成的文件取得，不能预写一
 
 主要输出 schema 和字段为：
 
-|对象|schema / 主要字段|
-|---|---|
-|`result.json.gz`|`complete-native-current576-damped-square-root-direction-v1`；`native_delta/native_direction_checkpoint/input_binding/factor_summary/factor_report/factor_index/formed_stage_inventory/formed_model_diagnostic/original_exact_readback/array_manifest`|
-|`native-direction-checkpoint.json.gz`|`complete-native-current576-damped-direction-v1`；完整577行、显式负零列、原坐标raw SHA、完整input binding|
-|`output-array-manifest.json.gz`|`complete-native-current576-damped-direction-arrays-v1`；全部因子、纯常数、输入副本、z、delta及exact ledger收据|
-|`input-binding.json.gz`|`current-native576-complete-linear-system-binding-v1`；完整当前矩阵来源|
-|`summary.json`|`native-current576-damped-chain-small-summary-v1`；小于95000B，否则给明确compact指针，不裁剪完整result|
+对象|schema / 主要字段
+-|-
+`result.json.gz`|`complete-native-current576-damped-square-root-direction-v1`；`native_delta/native_direction_checkpoint/input_binding/factor_summary/factor_report/factor_index/formed_stage_inventory/formed_model_diagnostic/original_exact_readback/array_manifest`
+`native-direction-checkpoint.json.gz`|`complete-native-current576-damped-direction-v1`；完整577行、显式负零列、原坐标raw SHA、完整input binding
+`output-array-manifest.json.gz`|`complete-native-current576-damped-direction-arrays-v1`；全部因子、纯常数、输入副本、z、delta及exact ledger收据
+`input-binding.json.gz`|`current-native576-complete-linear-system-binding-v1`；完整当前矩阵来源
+`summary.json`|`native-current576-damped-chain-small-summary-v1`；小于95000B，否则给明确compact指针，不裁剪完整result
 
 result、CP、manifest和关键报告统一保存当前 `snapshot_result`、
 `native_call/nonlinear_iteration/snapshot_sequence/current_state_sha256` 和
@@ -221,14 +221,14 @@ $$
 
 每轮固定二进制存储可直接由维数与冻结class格式计算，和本次求得的数值无关。
 
-|固定部分|字节数|
-|---|---:|
-|snapshot完整576×224×224 J|231211008|
-|snapshot另外9阵|3107464|
-|child保留的9阵原输入副本|3107464|
-|child完整z与完整delta|2067968|
-|全577节点三角因子/下一块/affine及全部纯常数|464891392|
-|每轮固定部分合计|704385296|
+固定部分|字节数
+-|-:
+snapshot完整576×224×224 J|231211008
+snapshot另外9阵|3107464
+child保留的9阵原输入副本|3107464
+child完整z与完整delta|2067968
+全577节点三角因子/下一块/affine及全部纯常数|464891392
+每轮固定部分合计|704385296
 
 32轮固定部分合计22540329472B。以上尚未包含精确整数ledger、CP/JSON/gzip、
 进度日志、流返回均值/guard元数据、原worker较小checkpoint以及初始输入原件。

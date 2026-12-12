@@ -6,11 +6,11 @@
 
 本次将 [R435 完整根对块](R435-complete-root-pair-blocks-and-closed-separation-cover.md) 作为一个明确的新 reach 角色接入 [R436](R436-original-or-refined450-same-job-complete-geometry-source-binding.md) 已有的原始／细化 450 五阶段流程。实现为三个独立文件，没有修改、重标或猴补任何冻结源码的全局变量。
 
-|新文件|bytes|SHA-256|
-|---|---:|---|
-|`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py`|66873|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`|
-|`root_20261116_current_C_ten450_original_or_refined_block_postsolve_necessary.py`|26912|`57413c73db29cb9f65451f631771c07c642edf162dfbe6cdbaa292b5fb451fe5`|
-|`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve_held.py`|44769|`119ec38cc9351a2d040ce8c7101b933e1e572d19deabb7baf62c4c1cec62eada`|
+新文件|bytes|SHA-256
+-|-:|-
+`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py`|66873|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`
+`root_20261116_current_C_ten450_original_or_refined_block_postsolve_necessary.py`|26912|`57413c73db29cb9f65451f631771c07c642edf162dfbe6cdbaa292b5fb451fe5`
+`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve_held.py`|44769|`119ec38cc9351a2d040ce8c7101b933e1e572d19deabb7baf62c4c1cec62eada`
 
 三个实际基础源分别仍为 R436 的 `43565f7c...` producer、`a565bc88...` reader、`ad492e57...` held。新 producer 仍读取真实原始 193 或真实 R431 细化入口，完整重做 radial、原 cuff atlas、shared field、R426 live-query metric 和 reach。只有 reach 可执行角色从冻结 R422 改为冻结 R435；R422 仍是 R435 真正调用的数学依赖，旧 pin 没有删除。
 
@@ -45,13 +45,13 @@ R438 每次真实读取并保存 `construction` 原词、实际生成 plan/atlas
 
 固定 stage 名、执行次序和三个来源前置不变：
 
-|stage|执行入口|原完整输入及责任|
-|---|---|---|
-|`radial_replay`|原 `5cc3134e` Node radial|当前真实 checkpoint、真实 geometry、全形状／均值／两阶节点|
-|`original_cuff_atlas`|原 `02bb0c70` R413|原 cuff、明确 W/H/全 marker construction、同 target|
-|`shared_field`|原 `6a5f949a` R409 `prepare`|以上真实 radial/plan，完整当前 shared field|
-|`metric`|原 `77be1d98` R426|当前 shared field/atlas、同 C 和 `07fc4e41` live-query provider|
-|`reach`|新角色 `e3fcd9eb` R435|同一个 shared field/atlas/accepted450，完整原 R422 曲率与块/叶责任|
+stage|执行入口|原完整输入及责任
+-|-|-
+`radial_replay`|原 `5cc3134e` Node radial|当前真实 checkpoint、真实 geometry、全形状／均值／两阶节点
+`original_cuff_atlas`|原 `02bb0c70` R413|原 cuff、明确 W/H/全 marker construction、同 target
+`shared_field`|原 `6a5f949a` R409 `prepare`|以上真实 radial/plan，完整当前 shared field
+`metric`|原 `77be1d98` R426|当前 shared field/atlas、同 C 和 `07fc4e41` live-query provider
+`reach`|新角色 `e3fcd9eb` R435|同一个 shared field/atlas/accepted450，完整原 R422 曲率与块/叶责任
 
 前三个 producer 必须实际产生相应完整原件。R413 原 result/plan 已完成而仅 stdout 超限返回 70 的原合法分支仍保留；同 job 下游读取实际文件，不把传输超限冒几何失败。
 
@@ -69,24 +69,24 @@ producer 的 `RESULT_SOURCES/RESULT_SCHEMAS` 同时改成该真实新 source/sch
 
 原 R436 的 15 个 basename/SHA 对逐个保留，只新增 R435，因此新 producer 直接表为 16 件。各科学入口的原转递闭包继续由其自己的原 loader 实际核验；这里不以16个文件代替完整数学来源。
 
-|原／新直接源|SHA-256|
-|---|---|
-|`geometry_20261115_continuous_ten_full453_frozen450_launch.py`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|
-|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|
-|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`|
-|`geometry_20261115_current_C_ten450_radial_readout.mjs`|`5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568`|
-|`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
-|`geometry_20261115_current_C_ten450_shared_field.py`|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`|
-|`geometry_20261115_current_C_ten_complete_relative_metric.py`|`28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590`|
-|`geometry_20261115_current_C_ten_live_query_complete_metric.py`|`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`|
-|`geometry_20261115_same_job_C_live_query_provider.py`|`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`|
-|`geometry_20261115_current_C_ten_complete_reach_cover.py`|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`|
-|`geometry_20261116_current_C_ten_complete_block_reach_cover.py`|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`|
-|`exact_20261114_tail_capacity_loader.mjs`|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`|
-|`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
-|`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
-|`geometry_20261116_current_C_frozen450_mesh_owned_launch.py`|`4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868`|
-|`geometry_20261115_continuous_ten_frozen450_mesh_refinement.py`|`70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928`|
+原／新直接源|SHA-256
+-|-
+`geometry_20261115_continuous_ten_full453_frozen450_launch.py`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`
+`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`
+`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`
+`geometry_20261115_current_C_ten450_radial_readout.mjs`|`5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568`
+`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`
+`geometry_20261115_current_C_ten450_shared_field.py`|`6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`
+`geometry_20261115_current_C_ten_complete_relative_metric.py`|`28b7245a134d3556085bc1884cd2edf6b0cdaf4976c58e3dc6d5327ce19a7590`
+`geometry_20261115_current_C_ten_live_query_complete_metric.py`|`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`
+`geometry_20261115_same_job_C_live_query_provider.py`|`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`
+`geometry_20261115_current_C_ten_complete_reach_cover.py`|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`
+`geometry_20261116_current_C_ten_complete_block_reach_cover.py`|`e3fcd9eb7ed304cd502c7e03186d65a2d414366c8ad47313c5754aa43ded66ad`
+`exact_20261114_tail_capacity_loader.mjs`|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`
+`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`
+`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`
+`geometry_20261116_current_C_frozen450_mesh_owned_launch.py`|`4375375b343bc2e3b359a2e1ca566bb6648e08b691d7208cced348f185272868`
+`geometry_20261115_continuous_ten_frozen450_mesh_refinement.py`|`70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928`
 
 新 held 仍固定原 `root_20261115_current_C_ten450_postsolve_necessary.py` 的 `79296f4f...`，只调用其通用 `process_quiet`；不会运行它的旧必要选择器。真正 held 数学入口仍是 `geometry_20261115_current_C_ten_held_and_rigidity_inputs.py`，完整 SHA `c87b3a9b9d17f74d8c4f4066f65318e50fed5a56143f620628049a86dcf77ef2`。R425 的全像位置覆盖、D、反射责任、真实 witness plan 和误差条件一项不改。
 
@@ -151,13 +151,13 @@ current-C-ten450-original-or-refined-block-postsolve-one-necessary-conclusion-v1
 
 在 `stage_rows` 中 `name=reach` 的 `necessary_original_values` 下，以下路径具有准确意义：
 
-|路径|返回范围|
-|---|---|
-|`original_reach_fields.values`|原阶段、绑定/全账身份、全 $D$、常数、unstarted、reach 和 README flags|
-|`original_pair_fields.values`|完整原 pair 计划／退休计数、块／singleton attempts、逐 family、原 gate flags、report error|
-|`original_pair_pending.values.pending`|**完整**当前未退休块 frontier、当前原 single-rank 栈、未启动 RP1 根、当前 union frame、原未付计数及账地址范围|
-|`original_curvature_pending.values.pending`|**完整**当前闭曲率 DFS frontier、实际 root 与原未访 root 后缀|
-|`original_union_bounds`|原联合状态全文，或与上述 `pending.current_union_work` 完全规范字节相同后的显式引用|
+路径|返回范围
+-|-
+`original_reach_fields.values`|原阶段、绑定/全账身份、全 $D$、常数、unstarted、reach 和 README flags
+`original_pair_fields.values`|完整原 pair 计划／退休计数、块／singleton attempts、逐 family、原 gate flags、report error
+`original_pair_pending.values.pending`|**完整**当前未退休块 frontier、当前原 single-rank 栈、未启动 RP1 根、当前 union frame、原未付计数及账地址范围
+`original_curvature_pending.values.pending`|**完整**当前闭曲率 DFS frontier、实际 root 与原未访 root 后缀
+`original_union_bounds`|原联合状态全文，或与上述 `pending.current_union_work` 完全规范字节相同后的显式引用
 
 引用去重必须先比较两个完整 `canonical(value)` byte string；不是只看数值近似、对象个数或 hash，也不会把 `1`、`true`、`1.0` 等不同 JSON 字面类型随意混同。摘要明示引用在同一个结果投影中的准确字段路径及 canonical identity。若不相同，就分别保原值。
 

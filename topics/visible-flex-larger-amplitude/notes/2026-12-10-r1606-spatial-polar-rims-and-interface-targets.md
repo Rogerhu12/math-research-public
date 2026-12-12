@@ -6,12 +6,12 @@ The [spatial interface theorem](../results/R1606-cartesian-boundary-positions-an
 
 [Literal verifier](../scripts/r1606/physical_rims.py), 11,401 bytes, Git blob `cdefb99786f91cdb5e2584f8431b9f8c66e15133`. [Run 48576649085](https://github.com/Rogerhu12/math-research-public/actions/runs/48576649085). The integer input is $8X$. All four runs integrated 1,024 full quarter-rim angle cells and 128 closed parameter intervals, as well as the individual initial and terminal parameter. Output is `physical_rims.json`.
 
-| $X$ | Job | Coordinate and tangent certificate | Output SHA-256 |
-|---:|---:|---|---|
-| 3 | 149258855749 | All nodes and angular cells, all amplitudes | `5d2d67c631856696943b3541b852454214201026d257edbf35dc2b2c399a27c5` |
-| 3.25 | 149258855612 | All nodes and angular cells, all amplitudes | `7c960b3ab17d366b437aaf295587957631f88fad0776cfb85b9412a7b5188ca8` |
-| 3.5 | 149258855856 | All nodes and angular cells, all amplitudes | `97beb45547517d26937bd8ba9abddea5db5065a861c65b564da50d4e72e30257` |
-| 4 | 149258855052 | All nodes and angular cells, all amplitudes | `1d3f7eda75117ed5bc9513ad9ee140b56deeb920cb812195843665d14c3140a8` |
+$X$|Job|Coordinate and tangent certificate|Output SHA-256
+-:|-:|-|-
+3|149258855749|All nodes and angular cells, all amplitudes|`5d2d67c631856696943b3541b852454214201026d257edbf35dc2b2c399a27c5`
+3.25|149258855612|All nodes and angular cells, all amplitudes|`7c960b3ab17d366b437aaf295587957631f88fad0776cfb85b9412a7b5188ca8`
+3.5|149258855856|All nodes and angular cells, all amplitudes|`97beb45547517d26937bd8ba9abddea5db5065a861c65b564da50d4e72e30257`
+4|149258855052|All nodes and angular cells, all amplitudes|`1d3f7eda75117ed5bc9513ad9ee140b56deeb920cb812195843665d14c3140a8`
 
 ## Fixed physical cap polynomials
 
@@ -19,11 +19,11 @@ At $X=4$, the original R1604 run 48572760571 supplied its finest 9 by 9 solve fo
 
 The [comparison verifier](../scripts/r1606/certified_normal.py) is the complete corrected source `2398d2302d625edf23a1e0782ef265aec3c6604b`. Its original input reader recovers the same rational words from the parent. The original source `ac354cb670cedf6fe635187a614a904bb2ed4eb8` is recovered by replacing the two consecutive lines `dp=[i*p[i] for i in range(1,len(p))] or [A(0)]` and `t=horner(p,mid)+dy*horner(dp,y)` by the one equally indented line `t=horner(p,mid)+dy*horner(deriv(p),y)`. The [first comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48577016033) selected and saved all three original inputs, then stopped each word before any covered boxes because a constant radial mode returned a Python Fraction zero to Arb addition. The [corrected comparison](https://github.com/Rogerhu12/math-research-public/actions/runs/48577857527) changed that zero to an Arb zero. All three unchanged words certified the strict signed residual and both positive Hessians over the entire disk. In both runs the output identifier denotes `certified_normal.json`. Input hashes denote the original compact per-pose serialization `rational_input.json`.
 
-| $\alpha$ | First job and output hash | Corrected job and output hash | Rational input SHA-256 |
-|---:|---|---|---|
-| 0 | 149260153923, `327063be156f7dec47494e6c76c84626abaf3258f28308e7624ed9fc3204988a` | 149263147276, `201c637f376519a45086d5fcc4f4b188bc636f37e105c260aaa426667106808d` | `fad0c30654578ffacc7d462e9ac891d446224d425de51ce0ad08891b973d762e` |
-| 0.16 | 149260154790, `e091a9f300ca90e190c95caff69045923f3a41cde6356e1146fa6a1f1a90cbf8` | 149263147444, `ba0240b1f9f29d8cc96b20320a2d84de3ec1272ad7f5d625d09321bea45cec68` | `fcc7f8ffa3ae701358774ca3d4e94e5f367654230bbb966f54b46f0c6a1086df` |
-| 0.28 | 149260154863, `dabd4639cb960460ba0331803911b2e5dd8b9e9795b5b75372b9d6ef68f2ea2e` | 149263146858, `4299398f3922bb7959cf52e5b94f74932dcf7a6e08082b51defeb35f48cab055` | `191ad92ae592e3ed489190c0f6d45df5bd83645a71db243a789361a69daeee10` |
+$\alpha$|First job and output hash|Corrected job and output hash|Rational input SHA-256
+-:|-|-|-
+0|149260153923, `327063be156f7dec47494e6c76c84626abaf3258f28308e7624ed9fc3204988a`|149263147276, `201c637f376519a45086d5fcc4f4b188bc636f37e105c260aaa426667106808d`|`fad0c30654578ffacc7d462e9ac891d446224d425de51ce0ad08891b973d762e`
+0.16|149260154790, `e091a9f300ca90e190c95caff69045923f3a41cde6356e1146fa6a1f1a90cbf8`|149263147444, `ba0240b1f9f29d8cc96b20320a2d84de3ec1272ad7f5d625d09321bea45cec68`|`fcc7f8ffa3ae701358774ca3d4e94e5f367654230bbb966f54b46f0c6a1086df`
+0.28|149260154863, `dabd4639cb960460ba0331803911b2e5dd8b9e9795b5b75372b9d6ef68f2ea2e`|149263146858, `4299398f3922bb7959cf52e5b94f74932dcf7a6e08082b51defeb35f48cab055`|`191ad92ae592e3ed489190c0f6d45df5bd83645a71db243a789361a69daeee10`
 
 ## Numerical interface and orientation checks
 

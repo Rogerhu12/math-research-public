@@ -99,12 +99,12 @@ The function \(\sin x-\cos x\) is \(\sqrt2\)-Lipschitz. Therefore, with \(\theta
 \]
 These are bounds on the entire analytic curve, independent of quadrature resolution.
 
-| \(c_-\) and physical waist input | \(\sigma\) | rigorous \(a-b\) lower bound | rigorous \(W\) lower bound | \(5(a-b)\) lower bound |
-|---|---:|---:|---:|---:|
-| \(20561/34000\), original curvature ceiling | .065 | .545245793310160 | 1.984096577126824 | 2.726228966550800 |
-| same \(c_-\) | .073 | .543569484478952 | 1.984096577126824 | 2.717847422394761 |
-| \(1000/2057=(32/25)/(R^2c_+)\), \(K_0=-(32/25)/R^2\) | .065 | .637347094553578 | 1.880554885533410 | 3.186735472767894 |
-| \(8625/16456=(69/50)/(R^2c_+)\), \(K_0=-(69/50)/R^2\) | .065 | .609054911256585 | 1.912785924329878 | 3.045274556282929 |
+\(c_-\) and physical waist input|\(\sigma\)|rigorous \(a-b\) lower bound|rigorous \(W\) lower bound|\(5(a-b)\) lower bound
+-|-:|-:|-:|-:
+\(20561/34000\), original curvature ceiling|.065|.545245793310160|1.984096577126824|2.726228966550800
+same \(c_-\)|.073|.543569484478952|1.984096577126824|2.717847422394761
+\(1000/2057=(32/25)/(R^2c_+)\), \(K_0=-(32/25)/R^2\)|.065|.637347094553578|1.880554885533410|3.186735472767894
+\(8625/16456=(69/50)/(R^2c_+)\), \(K_0=-(69/50)/R^2\)|.065|.609054911256585|1.912785924329878|3.045274556282929
 
 All four windows exceed \(\pi/2\). At the two new waists \(m=0,\ell=K_0/n\), so both principal curvatures are bounded by \(c_+=3.4\). The new macro gates exceed \(10/3.4=50/17\); this supplies additional design room, not a whole-body curvature or diameter bound. Each changed \(K_0,c_-\) is a new physical input, not a refinement of the old fixed metric.
 

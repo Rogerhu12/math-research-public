@@ -33,12 +33,12 @@ by the four unit cylinders of the ideal belt, $S_i=\arccos(-k_i^2)/2$ and $c_i=(
 
 Run 48791115528, job 150004123163, used the whole outer belt arc $X=0$ to d at $Y_{\rm belt}=w$ and the two length-6.14 arm arcs between its ends and the pole. The data are the ideal R1925 profiles. At zero we also tried the rounded R1961 centre parameter as an input. Set $r=.996$ and provisionally $\mathcal H_i=114.20490$. The resulting whole-area lower tests are numerical measurements.
 
-| Central flat | Phases | Positions | Positions and normals | Best individual offset |
-| ---: | ---: | ---: | ---: | ---: |
-| .42 | 3 | 192.2554 | 193.5026 | 198.1680 |
-| .3011946267 | 3 | 191.8396 | 193.1421 | 196.6967 |
-| .3011946267 | 11 | 194.5038 | 195.2288 | 202.2999 |
-| .3011946267 | 41 | 194.5576 | 195.2349 | 202.2999 |
+Central flat|Phases|Positions|Positions and normals|Best individual offset
+-:|-:|-:|-:|-:
+.42|3|192.2554|193.5026|198.1680
+.3011946267|3|191.8396|193.1421|196.6967
+.3011946267|11|194.5038|195.2288|202.2999
+.3011946267|41|194.5576|195.2349|202.2999
 
 The three phases are $0,\pm .67$. The eleven add both signs of $.31,.47,.61,.645$. For 41 use both signs of $.03,.06,.09,.12,.16,.21,.26,.31,.36,.41,.46,.51,.56,.61,.626,.635,.645,.655,.665,.67$ and zero. Each quadrature splits at the union of true turn endpoints. Orders 10 and 18 differed by less than $4\cdot10^{-14}$ entrywise in B. The two searches in (1) used one position coefficient per time or a full two-by-two matrix, with up to 300 L-BFGS iterations. They took 4, 4, 24, 98 steps and 23, 20, 113, 300 steps respectively. The last reached its cap. The individual offset uses 81 equally spaced t values. The best for the larger grids occurred at $|k|=.31,t=-.996$. These are tested bounds, with no claim of optimality or verified rounding. All stay below $204.93092$, allowing further changes to the end interiors under this test.
 

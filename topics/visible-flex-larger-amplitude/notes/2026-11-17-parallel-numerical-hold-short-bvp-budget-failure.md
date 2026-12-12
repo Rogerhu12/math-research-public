@@ -10,19 +10,19 @@
 
 下表由冻结 `feasible_newton` 与原 `separated_qr_solve` 日志逐步核出：每个 finite trial 必调用一次线性 solve，扣除各 fresh-J 的初始线性解即可计数。没有虚构未记录的每次坏点/角度。
 
-| 网格 | 内部步 | 接受 α | finite trials | nonfinite trials |
-|---:|---:|---:|---:|---:|
-|602|0|1/1024|5|6|
-|602|1|1/512|1|9|
-|602|2|1/256|2|7|
-|602|3|1/16|1|4|
-|602|4|1/8|2|2|
-|602|5|1/64|1|6|
-|602|6|1/16|1|4|
-|602|7|1/256|2|7|
-|1719|0|1/4096|4|9|
-|1719|1|1/8192|4|10|
-|1719|2|未接受|4|13|
+网格|内部步|接受 α|finite trials|nonfinite trials
+-:|-:|-:|-:|-:
+602|0|1/1024|5|6
+602|1|1/512|1|9
+602|2|1/256|2|7
+602|3|1/16|1|4
+602|4|1/8|2|2
+602|5|1/64|1|6
+602|6|1/16|1|4
+602|7|1/256|2|7
+1719|0|1/4096|4|9
+1719|1|1/8192|4|10
+1719|2|未接受|4|13
 
 最后 17 次试步含 13 次非有限残差与 4 次 finite merit 未过；最小实际试 α 为 `1/65536`。合计 104 个 trial、10 个内部接受，不等于 BVP 接受。
 
@@ -32,14 +32,14 @@
 
 最坏胞为 1642，区间 `[1.0261263240374572,1.0262652808411958]`。其 midpoint `s=1.0261958024393265` 的完整 ODE 系数缺陷最大 `0.00459066577936`（Z 第6模），相对向量 L2 为 `0.0547237531653`。这里属于 rise、仍早于真类型界面 `1.0283496328972757`；参考曲率约 `−0.800276`，不是旧桥、固定负曲率 hold 内的 1.0066 点或末二 jet 外推区。
 
-| 原参考区间标签 | 最坏 RMS |
-|---|---:|
-|旧 prefix|3.85633e-5|
-|原 warm 桥区|3.67471e-5|
-|余下 curvature fall|1.53731e-4|
-|negative-curvature hold|1.93294e-4|
-|rise 至真 κ=0 界面|4.3348062e-2|
-|界面后的显式参考区|6.27065e-4|
+原参考区间标签|最坏 RMS
+-|-:
+旧 prefix|3.85633e-5
+原 warm 桥区|3.67471e-5
+余下 curvature fall|1.53731e-4
+negative-curvature hold|1.93294e-4
+rise 至真 κ=0 界面|4.3348062e-2
+界面后的显式参考区|6.27065e-4
 
 这些标签只定位空间区间，未把全局 Newton 后的场冒作仍等于原桥或二次参考。
 
@@ -73,11 +73,11 @@ python "$T/scripts/parallel_20261117_hold_short_bvp_diagnose.py" \
 
 实际仓库外输出 SHA256：
 
-| 文件 | SHA256 |
-|---|---|
-| `parallel-hold-m160-short-bvp-once.json.gz` | `e313da8db55cb1729c142f877324b352334ff030b350d9dc7f618b3753f410b5` |
-| `parallel-hold-m160-short-bvp-once.json.report.json` | `bdcb6250a161691f694c468804fbb483fa99a102189a0332959dfb5ac29fdc61` |
-| `parallel-hold-m160-short-bvp-once.log` | `aad042eeda8d10257a6ccb8a1c46ef0ab9dd2d45950fc4779ad996b6cfdfdd54` |
-| `parallel-hold-m160-short-bvp-diagnosis.json` | `222138e8e30039cd609522a718b2e125f1ca5b3fa6bff109a06c7fc575b5d4ab` |
+文件|SHA256
+-|-
+`parallel-hold-m160-short-bvp-once.json.gz`|`e313da8db55cb1729c142f877324b352334ff030b350d9dc7f618b3753f410b5`
+`parallel-hold-m160-short-bvp-once.json.report.json`|`bdcb6250a161691f694c468804fbb483fa99a102189a0332959dfb5ac29fdc61`
+`parallel-hold-m160-short-bvp-once.log`|`aad042eeda8d10257a6ccb8a1c46ef0ab9dd2d45950fc4779ad996b6cfdfdd54`
+`parallel-hold-m160-short-bvp-diagnosis.json`|`222138e8e30039cd609522a718b2e125f1ca5b3fa6bff109a06c7fc575b5d4ab`
 
 报告含计时/路径，跨环境不要求其字节相同；原真实输入、源码与数学字段须核。所有 raw、log、expanded source 和报告留仓库外。

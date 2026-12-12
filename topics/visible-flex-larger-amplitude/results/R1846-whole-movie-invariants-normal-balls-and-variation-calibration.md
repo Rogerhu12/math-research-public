@@ -10,12 +10,12 @@ The normal is N=(F_q cross F_y)/sqrt(EG-f²), and the second form is II_ij=N dot
 
 The following are the complete time ranges returned by the 10-node quadrature. They are numerical diagnostics with a finite polar truncation.
 
-|word|area range|total mean curvature range|Gaussian integral range|volume range|maximum Gaussian integral error|
-|---|---|---|---|---|---|
-|0|0.02794383453919025|0.03015061035162958|8.843770160638087e-11|0.8093947023366184|5.782219147931755e-11|
-|1|0.030217636894501965|0.0240662494517494|6.289813114790377e-10|0.7812368810885069|4.0307845949882903e-10|
-|2|0.030760668351110354|0.023454293647077407|8.732570222491631e-11|0.7442192812254653|8.119016570162785e-11|
-|3|0.03468212141132199|0.024642703684918388|3.045419205705002e-08|0.7554996265201037|1.5787879448225794e-08|
+word|area range|total mean curvature range|Gaussian integral range|volume range|maximum Gaussian integral error
+-|-|-|-|-|-
+0|0.02794383453919025|0.03015061035162958|8.843770160638087e-11|0.8093947023366184|5.782219147931755e-11
+1|0.030217636894501965|0.0240662494517494|6.289813114790377e-10|0.7812368810885069|4.0307845949882903e-10
+2|0.030760668351110354|0.023454293647077407|8.732570222491631e-11|0.7442192812254653|8.119016570162785e-11
+3|0.03468212141132199|0.024642703684918388|3.045419205705002e-08|0.7554996265201037|1.5787879448225794e-08
 
 The area and total mean curvature variations remain much larger than the accuracy required for a fixed full metric. For the current family, which has differentiable time dependence on the open time interval and strong C² endpoint limits, exact isometry would make both quantities constant. This statement does not assert a conservation theorem for every merely continuous path in the strong C² topology. R1812 gives the time-regularity distinctions. Volume is recorded as a geometric observable, with no imposed volume-conservation constraint.
 
@@ -27,12 +27,12 @@ The audit constructs the full closed sampled cloud using both northern points an
 
 The nearest-point search includes the entire sampled closed image and the source point itself. A negative margin detects a violation. A nonnegative numerical margin cannot certify all unsampled pairs.
 
-|word|time|radius|side|distance minus radius|point separation|
-|---|---|---|---|---|---|
-|0|0.25|0.32|-1.0|-0.00021692616733987036|0.03518507893901085|
-|1|0.0|0.32|-1.0|-0.00011255686600442072|0.15785571208817992|
-|2|1.0|0.32|1.0|-0.0002985633439302471|0.10047873995712853|
-|3|0.375|0.32|1.0|-0.00020516184354307798|0.06401185036627337|
+word|time|radius|side|distance minus radius|point separation
+-|-|-|-|-|-
+0|0.25|0.32|-1.0|-0.00021692616733987036|0.03518507893901085
+1|0.0|0.32|-1.0|-0.00011255686600442072|0.15785571208817992
+2|1.0|0.32|1.0|-0.0002985633439302471|0.10047873995712853
+3|0.375|0.32|1.0|-0.00020516184354307798|0.06401185036627337
 
 All four movies have an actual sampled violation at radius .32. The source and target indices and their Euclidean separation remain in every full output row. At radius .30 the second and third words have substantially fewer sampled violations, but this smaller diagnostic radius does not replace the required quantitative threshold. The curvature data independently exclude certification of the requested tube for these states.
 
@@ -68,12 +68,12 @@ and the rotational identity integral K(F cross N) dA=0. At time .37 with 16 Gaus
 
 For the same genuine random coefficient direction, normalized by its actual maximum six-jet magnitude, the three returned mean-curvature variations are
 
-|word|normal-speed formula|metric-cofactor formula|direct two-jet formula|
-|---|---|---|---|
-|0|-0.0021841129614934727|-0.002184112961493549|-0.002184112961493008|
-|1|-0.0018289588239152447|-0.0018289588239154058|-0.0018289588239136833|
-|2|-0.00030178964202831995|-0.0003017896419740524|-0.00030178964156446167|
-|3|0.0004774249683613822|0.0004774249684545374|0.0004774249693007062|
+word|normal-speed formula|metric-cofactor formula|direct two-jet formula
+-|-|-|-
+0|-0.0021841129614934727|-0.002184112961493549|-0.002184112961493008
+1|-0.0018289588239152447|-0.0018289588239154058|-0.0018289588239136833
+2|-0.00030178964202831995|-0.0003017896419740524|-0.00030178964156446167
+3|0.0004774249683613822|0.0004774249684545374|0.0004774249693007062
 
 The direct central differences at physical steps 1e-3 through 1e-4 agree with these formulas to the displayed numerical accuracy. All seven tested step sizes remain in the output. Each perturbed position derivative is also compared with the exact linear coefficient field.
 
@@ -85,20 +85,20 @@ The [original integral and ball producer](../scripts/r1846-whole-integrals-and-b
 
 The first [native run](https://github.com/Rogerhu12/math-research-public/actions/runs/48723679900) contains four artifacts named larger-whole-film-invariants-and-normal-balls-WORD-48723679900. The file whole-movie-integrals-and-balls.npz contains case, integrals, normal_balls and mean_curvature_variations. The last field preserves the rejected original auxiliary test.
 
-|word|bytes|SHA256|
-|---|---|---|
-|0|4167|d9cd480f6c7a73428751789fc37d09036e735eabe7372366e5ee5ea7bdc08c2e|
-|1|3935|3b9dda5d4b06920eb1b41c5bf1efcc4729b663fdcdc38e71e87ef7776583d3cb|
-|2|3901|0a402a3b1d46b3960eef05c11f25a80975219ea601fbdf6cce246a93dd78b958|
-|3|4406|288b758d354bf92230069af5b19240ce572a45408b44c3d2b432f36bdda4c058|
+word|bytes|SHA256
+-|-|-
+0|4167|d9cd480f6c7a73428751789fc37d09036e735eabe7372366e5ee5ea7bdc08c2e
+1|3935|3b9dda5d4b06920eb1b41c5bf1efcc4729b663fdcdc38e71e87ef7776583d3cb
+2|3901|0a402a3b1d46b3960eef05c11f25a80975219ea601fbdf6cce246a93dd78b958
+3|4406|288b758d354bf92230069af5b19240ce572a45408b44c3d2b432f36bdda4c058
 
 The second [native run](https://github.com/Rogerhu12/math-research-public/actions/runs/48725922812) contains larger-closed-mean-curvature-variation-calibration-WORD-48725922812. The file closed-mean-curvature-variation-calibration.npz contains case, variations, y, first_error and second_error.
 
-|word|bytes|SHA256|
-|---|---|---|
-|0|1837|9ff02ad5edf319a6afd900e261ce2f5a715f5345b89d29cac8332818a6b95ef1|
-|1|1856|afc8e7c9da23825c6fffd806c3563c93070d685a3fd79f590f50f5b2da1945eb|
-|2|1848|9d63368f33cbfc155dd694eae1535d04daedbe73a94e368349b94632d8f26e07|
-|3|1847|74cf80da59421f9381c4534e14660da6622f2bee8d8a7d27b787c4bc4c682f8d|
+word|bytes|SHA256
+-|-|-
+0|1837|9ff02ad5edf319a6afd900e261ce2f5a715f5345b89d29cac8332818a6b95ef1
+1|1856|afc8e7c9da23825c6fffd806c3563c93070d685a3fd79f590f50f5b2da1945eb
+2|1848|9d63368f33cbfc155dd694eae1535d04daedbe73a94e368349b94632d8f26e07
+3|1847|74cf80da59421f9381c4534e14660da6622f2bee8d8a7d27b787c4bc4c682f8d
 
 The complete original sources, all quadrature rows, all 102 normal-ball rows per word, and every calibration row are retained in the native artifacts. The audits add necessary geometric diagnostics. They do not close the fixed-metric or reach gaps.

@@ -12,20 +12,20 @@
 
 ## 2. 完整源码与父来源
 
-| 文件 | SHA256 | 字节数 |
-| --- | --- | ---: |
-| fullclosed_zero_moment_height_so3_qp.py | 34c9273aad6ccc3299c8b64ac250a37b3ae758eec34945ef00a4b14a3acaf1b3 | 65801 |
-| launch_zero_moment_height_so3_actions.py | c1d3e0e5da47d3edef42124a8020cba705e99ac4b522c758ee195e8d575a58bd | 14459 |
-| read_zero_moment_height_so3_report.py | 2e5b340d622993af55060f22d1dc26bd1cc451218feb27f8b8ce7b1366de1fe9 | 40458 |
-| derive_zero_moment_height_entry.py | e996c9bf3dc0e8607a87a8289bac2bbaf4abef50771aa944675a24a6d6901f5e | 28638 |
+文件|SHA256|字节数
+-|-|-:
+fullclosed_zero_moment_height_so3_qp.py|34c9273aad6ccc3299c8b64ac250a37b3ae758eec34945ef00a4b14a3acaf1b3|65801
+launch_zero_moment_height_so3_actions.py|c1d3e0e5da47d3edef42124a8020cba705e99ac4b522c758ee195e8d575a58bd|14459
+read_zero_moment_height_so3_report.py|2e5b340d622993af55060f22d1dc26bd1cc451218feb27f8b8ce7b1366de1fe9|40458
+derive_zero_moment_height_entry.py|e996c9bf3dc0e8607a87a8289bac2bbaf4abef50771aa944675a24a6d6901f5e|28638
 
 这些文件的预定目录都是 scripts/resume_20261126。完整原始父文件保留：
 
-| 父文件 | SHA256 |
-| --- | --- |
-| fullclosed_zero_moment_so3_qp.py | ff500abfa24de27c22f8a8993b9104cc265c5c96289a927c18755d318fbf0766 |
-| launch_zero_moment_so3_actions.py | 082bb92e0e9f01067cf1bd8ecaae65cb559e38bba90dd79b97bf492c11d758f4 |
-| read_zero_moment_so3_report.py | c942aa60db84698215e53dd2427a19c693ca73e6c3c8553ef0b73fa75edf295a |
+父文件|SHA256
+-|-
+fullclosed_zero_moment_so3_qp.py|ff500abfa24de27c22f8a8993b9104cc265c5c96289a927c18755d318fbf0766
+launch_zero_moment_so3_actions.py|082bb92e0e9f01067cf1bd8ecaae65cb559e38bba90dd79b97bf492c11d758f4
+read_zero_moment_so3_report.py|c942aa60db84698215e53dd2427a19c693ca73e6c3c8553ef0b73fa75edf295a
 
 这里 reader 的父版本是实际刊出的 c942 全体，不是早先的 94f 初稿。派生器只读这三个严格 SHA 匹配的完整文件，执行明确的纯文本替换，再验证输出的完整 SHA、AST、原函数范围和完整求解后缀。它不导入任何科学模块。
 

@@ -16,21 +16,21 @@ closed surface is accepted by this execution.
 
 ## 1. Execution, parent and saved output identities
 
-|Identity|Actual value|
-|---|---|
-|Public run|`43618014985`|
-|Job|`132517259808`, `Mainline elevenquery`|
-|Source commit|`6e9af38927c58e173c7922052ab58ca594af4bc7`|
-|Artifact|`14122829001`, `visible-mainline-elevenquery-43618014985-1`|
-|ZIP size|209,109,318 bytes|
-|ZIP SHA256|`606a69a8d4b417e51b763a29a222fbdcc2b3a97f61965fc462e4bc3b518d3301`|
-|Actual35 parent warm SHA256|`24ca673e64fb60d1d5206ec742ce08c653b390bafd5ecd3ffbe54f0b1c1cd25a`|
-|Paired actual35 status SHA256|`214d4eed229c8b63af29bda765dca4506de1646a3addcbd02d0b626068ebf1ff`|
-|New warm|`eleven-query-warm/warm-001.json.gz`, 4,732,645 bytes|
-|New warm SHA256|`dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8`|
-|New paired status SHA256|`37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0`|
-|Warm elapsed time|`158.098622954` seconds|
-|Fresh complete boundary FD time|`16.201004794` seconds|
+Identity|Actual value
+-|-
+Public run|`43618014985`
+Job|`132517259808`, `Mainline elevenquery`
+Source commit|`6e9af38927c58e173c7922052ab58ca594af4bc7`
+Artifact|`14122829001`, `visible-mainline-elevenquery-43618014985-1`
+ZIP size|209,109,318 bytes
+ZIP SHA256|`606a69a8d4b417e51b763a29a222fbdcc2b3a97f61965fc462e4bc3b518d3301`
+Actual35 parent warm SHA256|`24ca673e64fb60d1d5206ec742ce08c653b390bafd5ecd3ffbe54f0b1c1cd25a`
+Paired actual35 status SHA256|`214d4eed229c8b63af29bda765dca4506de1646a3addcbd02d0b626068ebf1ff`
+New warm|`eleven-query-warm/warm-001.json.gz`, 4,732,645 bytes
+New warm SHA256|`dd83748341c8d6172096fc644361018be7b29d856de621a0b333104d20aafdb8`
+New paired status SHA256|`37e70ad5a3c9ef828d93bcbf371b3a107e3890026731d7944d98e370987d29e0`
+Warm elapsed time|`158.098622954` seconds
+Fresh complete boundary FD time|`16.201004794` seconds
 
 The parent is the actual saved field described in
 [request35](2026-11-14-actual-request35-ten-query-step-and-midpoint475.md).
@@ -75,11 +75,11 @@ All three midpoint inputs are the original returned `state.middle`
 rows at `problem.mid`. Their reported reconstruction differences from
 the original midpoint formula are zero. Their base minima are:
 
-|Original midpoint|Station|Base minimum beta-squared|
-|---|---|---|
-|`473`|`1.2018391887397941`|`0.3864762681003041`|
-|`475`|`1.2072539807467981`|`0.7761387099092815`|
-|`477`|`1.212238432246558`|`0.8729004506058384`|
+Original midpoint|Station|Base minimum beta-squared
+-|-|-
+`473`|`1.2018391887397941`|`0.3864762681003041`
+`475`|`1.2072539807467981`|`0.7761387099092815`
+`477`|`1.212238432246558`|`0.8729004506058384`
 
 The complete original nodal J/P, global scalar-control and exact-inlet
 chains remain in every typed row. The actual B verification reports
@@ -120,16 +120,16 @@ minimum `-0.0012580906123994956`. The actual radial factor
 `5.551115123125783e-17`. The same-model feasible-segment minimization
 selected the repaired endpoint at parameter1 with no further repair.
 
-|Selected complete-model diagnostic|Actual value|
-|---|---|
-|Directional derivative|`-0.608596910318609`|
-|Damped-model decrease|`0.3946333646992678`|
-|Squared weighted A-action|`0.1902665941640983`|
-|Damping penalty|`0.23766049707458403`|
-|Scaled-direction norm|`0.0018055716887202648`|
-|Original complete model gradient norm|`327510.3261738139`|
-|Zero-dual posterior expression E|`735685.9653667898`|
-|Original-ray backup model decrease|`0.00011980691371850548`|
+Selected complete-model diagnostic|Actual value
+-|-
+Directional derivative|`-0.608596910318609`
+Damped-model decrease|`0.3946333646992678`
+Squared weighted A-action|`0.1902665941640983`
+Damping penalty|`0.23766049707458403`
+Scaled-direction norm|`0.0018055716887202648`
+Original complete model gradient norm|`327510.3261738139`
+Zero-dual posterior expression E|`735685.9653667898`
+Original-ray backup model decrease|`0.00011980691371850548`
 
 The selected vector has a real negative complete-model derivative.
 The loose zero-dual model expression is retained honestly and is not
@@ -142,13 +142,13 @@ is excluded from their nonlinear merit.
 All five original nodal RHS evaluations were finite and retained
 exact inlet and constant-variable relations. The outcomes are:
 
-|Alpha|Original bad collocation midpoints|Complete RMS outcome|
-|---|---|---|
-|`1`|`473,475,477`|Not reached after original midpoint rejection|
-|`1/2`|`472,473,475,477,482`|Not reached after original midpoint rejection|
-|`1/4`|None|Only left RMS470 invalid; complete right RMS valid|
-|`1/8`|None|Only left RMS470 invalid; complete right RMS valid|
-|`1/16`|None|Both complete original RMS grids valid; warm step accepted|
+Alpha|Original bad collocation midpoints|Complete RMS outcome
+-|-|-
+`1`|`473,475,477`|Not reached after original midpoint rejection
+`1/2`|`472,473,475,477,482`|Not reached after original midpoint rejection
+`1/4`|None|Only left RMS470 invalid; complete right RMS valid
+`1/8`|None|Only left RMS470 invalid; complete right RMS valid
+`1/16`|None|Both complete original RMS grids valid; warm step accepted
 
 The first two midpoint failures are real nonlinear limitations even
 on selected grids. All selected linear-beta minima remain positive:
@@ -170,24 +170,24 @@ midpoint473/477 minima are `0.3716759297799376` and
 
 These two trials also decrease the actual fixed-weight merit:
 
-|Alpha|Actual merit|Actual decrease|Actual/predicted ratio|
-|---|---|---|---|
-|`1/4`|`44.18566447711165`|`0.14420798226760212`|`0.9863517928309009`|
-|`1/8`|`44.25508326048422`|`0.07478919889503288`|`1.0026953726011407`|
+Alpha|Actual merit|Actual decrease|Actual/predicted ratio
+-|-|-|-
+`1/4`|`44.18566447711165`|`0.14420798226760212`|`0.9863517928309009`
+`1/8`|`44.25508326048422`|`0.07478919889503288`|`1.0026953726011407`
 
 Both are correctly rejected by the complete original left RMS rule at
 the previously unmodeled interval470:
 
-|Quantity|Alpha `1/4`|Alpha `1/8`|
-|---|---|---|
-|Actual station|`1.1852542895051228`|Same station|
-|Interval endpoints|`1.1843936084906348`, `1.1893780599903945`|Same endpoints|
-|Minimum beta-squared|`-0.24713929103386545`|`-0.2501880308616917`|
-|Reported phi|`3.009670305831628`|`0`|
-|Curvature at that angle|`0.08381673628270844`|`0.08371447510485115`|
-|Scalar a|`1.1919304470480967`|Same|
-|Returned ap|`-0.11156786967520294`|Same|
-|Returned app|`-2.484392041395813`|Same|
+Quantity|Alpha `1/4`|Alpha `1/8`
+-|-|-
+Actual station|`1.1852542895051228`|Same station
+Interval endpoints|`1.1843936084906348`, `1.1893780599903945`|Same endpoints
+Minimum beta-squared|`-0.24713929103386545`|`-0.2501880308616917`
+Reported phi|`3.009670305831628`|`0`
+Curvature at that angle|`0.08381673628270844`|`0.08371447510485115`
+Scalar a|`1.1919304470480967`|Same
+Returned ap|`-0.11156786967520294`|Same
+Returned app|`-2.484392041395813`|Same
 
 Each complete RMS check evaluated 698 stations for each fraction. At
 both rejected trials its left invalid count is one and its right
@@ -207,35 +207,35 @@ them fixed. Its starting merit is `44.32987245937925`, not the preceding
 model's final `44.32940101648062`. Those two different-weight values
 must not be subtracted to infer progress or deterioration.
 
-|Accepted-step quantity|Actual value|
-|---|---|
-|Alpha|`0.0625`|
-|Fixed-weight initial merit|`44.32987245937925`|
-|Actual final merit|`44.292172704126806`|
-|Actual decrease|`0.037699755252447176`|
-|Predicted unregularized decrease|`0.03766569245318631`|
-|Actual/predicted ratio|`1.0009043454943303`|
-|Physical collocation maximum|`0.007110320785400957`|
-|Complete affine boundary maximum|`8.074771843017406e-8`|
-|Original rho minimum|`0.16604058243274977`|
-|Exact inlet/constant-row residual maxima|`0 / 0`|
-|Invalid original left/right RMS stations|`0 / 0`, 698 stations each|
+Accepted-step quantity|Actual value
+-|-
+Alpha|`0.0625`
+Fixed-weight initial merit|`44.32987245937925`
+Actual final merit|`44.292172704126806`
+Actual decrease|`0.037699755252447176`
+Predicted unregularized decrease|`0.03766569245318631`
+Actual/predicted ratio|`1.0009043454943303`
+Physical collocation maximum|`0.007110320785400957`
+Complete affine boundary maximum|`8.074771843017406e-8`
+Original rho minimum|`0.16604058243274977`
+Exact inlet/constant-row residual maxima|`0 / 0`
+Invalid original left/right RMS stations|`0 / 0`, 698 stations each
 
 The accepted selected-grid minima are:
 
-|Kind|Interval|Minimum beta-squared|Angle index|
-|---|---|---|---|
-|Left RMS|`471`|`0.021770130579212732`|`0`|
-|Left RMS|`472`|`0.19983054908853914`|`0`|
-|Left RMS|`473`|`0.6465538855873549`|`76`|
-|Left RMS|`475`|`0.5479303480082631`|`0`|
-|Left RMS|`477`|`0.48326299488698077`|`0`|
-|Left RMS|`479`|`0.5126277647018241`|`0`|
-|Left RMS|`480`|`0.005420214419654346`|`0`|
-|Left RMS|`481`|`0.08875107286486683`|`0`|
-|Collocation midpoint|`473`|`0.3785689893800356`|`0`|
-|Collocation midpoint|`475`|`0.758522334525311`|`0`|
-|Collocation midpoint|`477`|`0.8518954503614481`|`0`|
+Kind|Interval|Minimum beta-squared|Angle index
+-|-|-|-
+Left RMS|`471`|`0.021770130579212732`|`0`
+Left RMS|`472`|`0.19983054908853914`|`0`
+Left RMS|`473`|`0.6465538855873549`|`76`
+Left RMS|`475`|`0.5479303480082631`|`0`
+Left RMS|`477`|`0.48326299488698077`|`0`
+Left RMS|`479`|`0.5126277647018241`|`0`
+Left RMS|`480`|`0.005420214419654346`|`0`
+Left RMS|`481`|`0.08875107286486683`|`0`
+Collocation midpoint|`473`|`0.3785689893800356`|`0`
+Collocation midpoint|`475`|`0.758522334525311`|`0`
+Collocation midpoint|`477`|`0.8518954503614481`|`0`
 
 Three independent real directional merit slopes are
 `-0.6085968617242088`, `-0.60859707240013`, and
@@ -307,14 +307,14 @@ Only file reading, byte comparisons, hashing and metadata reassembly
 were done locally. No solver, matrix action or new scientific
 diagnostic was executed locally.
 
-|Artifact-relative file|SHA256|
-|---|---|
-|`eleven-query-warm/model-000.json`|`2d0ea022f312756ab2278e230999c4b15504556ac2c42c5fe8129feaf76c1839`|
-|`eleven-query-warm/optimization-intent.json`|`1f05052687012c70c0619f2e3a8294c51879d426d33c1408d90c4616aee2333c`|
-|`eleven-query-warm/direction-00.json.gz`|`d233fc46d5714fcb1ff646f43c5a6b645bd0961595772d99a6fa0562ff6f5ffd`|
-|`eleven-query-warm/full-angle-operator-check.json`|`c95c89d6f72cb7721a2a4b3cf1d5a26ec1529ce343a53358bb019f2de4c1679a`|
-|`eleven-query-warm/domain-operator/manifest.json`|`13f62ebdf20b7a44b1a71ab01fe4dae934429fbfcbebaed4b0108e24b8ba330f`|
-|`physical-response/response-check.json`|`e1a0db6ef08d583d8d5568563f7439464a8faad250a0bca61821e385554a0c66`|
+Artifact-relative file|SHA256
+-|-
+`eleven-query-warm/model-000.json`|`2d0ea022f312756ab2278e230999c4b15504556ac2c42c5fe8129feaf76c1839`
+`eleven-query-warm/optimization-intent.json`|`1f05052687012c70c0619f2e3a8294c51879d426d33c1408d90c4616aee2333c`
+`eleven-query-warm/direction-00.json.gz`|`d233fc46d5714fcb1ff646f43c5a6b645bd0961595772d99a6fa0562ff6f5ffd`
+`eleven-query-warm/full-angle-operator-check.json`|`c95c89d6f72cb7721a2a4b3cf1d5a26ec1529ce343a53358bb019f2de4c1679a`
+`eleven-query-warm/domain-operator/manifest.json`|`13f62ebdf20b7a44b1a71ab01fe4dae934429fbfcbebaed4b0108e24b8ba330f`
+`physical-response/response-check.json`|`e1a0db6ef08d583d8d5568563f7439464a8faad250a0bca61821e385554a0c66`
 
 ## 7. Implication for continuation
 

@@ -26,12 +26,12 @@ e5d40dd6d86f17e5706cb545e6b557b52e81f0777dba30ec8d07e0f889008bb6
 
 ## 2. 直接依赖与实际加载
 
-|源|SHA256|本源实际调用|
-|---|---|---|
-|geometry_20261115_current_C_ten450_shared_field.py|6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3|验当前CurrentSharedAssembly类与七元组来源；不再调用runtime/load_shared_bundle|
-|geometry_20261115_current_C_original_cuff_target_atlas.py|02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2|bind_loaded_shared_bundle与canonical|
-|geometry_20261115_fixed_cap_rational_balls.py|a3ada50b5389a075f1da2d2237269a1a1ccc83c29aa35bc889d721eac0e2552e|disk_partition、minimum_distance_squared、cap_cell及其内部graph_at|
-|root_mixed_phase_normal_balls.py|ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6|仅sqrt_upper|
+源|SHA256|本源实际调用
+-|-|-
+geometry_20261115_current_C_ten450_shared_field.py|6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3|验当前CurrentSharedAssembly类与七元组来源；不再调用runtime/load_shared_bundle
+geometry_20261115_current_C_original_cuff_target_atlas.py|02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2|bind_loaded_shared_bundle与canonical
+geometry_20261115_fixed_cap_rational_balls.py|a3ada50b5389a075f1da2d2237269a1a1ccc83c29aa35bc889d721eac0e2552e|disk_partition、minimum_distance_squared、cap_cell及其内部graph_at
+root_mixed_phase_normal_balls.py|ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6|仅sqrt_upper
 
 上述四个直接源都按完整字节核SHA。Shared模块严格从实际A的 type(A).__module__ 在sys.modules中取得，再核其真实__file__、冻结SHA和 module.CurrentSharedAssembly is type(A)；不扫描并取第一个同路径模块。R416可能在旧R409已加载后用自己的模块名再载入相同文件，源码相同并不使两份Python类相同。其他无此类对象交接的纯函数模块仍按原同路径复用／独立非main名字加载。R413 binder只比较实际字段、source、word和loader guard，不依赖A的Python类身份。旧帽的 bind_geometry、load_sqrt_kernel、main 完全不执行；它们所需的e70d/ac635旧field和marker.index/kappa不是此输入合同。
 
@@ -51,19 +51,19 @@ e5d40dd6d86f17e5706cb545e6b557b52e81f0777dba30ec8d07e0f889008bb6
 
 相关实际字段：
 
-|位置|含义|
-|---|---|
-|plan.cuff|R413从原C rCuff保留的同一半径字词|
-|plan.cap_height|完整显式准确帽高度的原JSON数值|
-|plan.fixed_cap.markers|两侧全部四字段marker列表|
-|A.shared_background.radii[0]|必须是同一准确cuff|
-|A.shared_background.nodal[0][0]|必须是同一准确H|
-|target.complete_current_ten_target|当前完整十词及准确C target identity|
-|saved.checkpoint.receipt / target_identity|原实际真450来源，由原loader负责全部内容认证|
-|assembly.mean_gauge.whole_lower_sheet_reflected|原整体lower反射|
-|assembly.core_and_hold_gauge.native_cap_rotation_axis_xy|原Cartesian轴，不重选registration|
-|atlas.original_cuff / fixed_caps|R413原cuff和完整帽内平坦环带|
-|attachment.original_shared_binding|与这一个实际七元组一致的R413附件|
+位置|含义
+-|-
+plan.cuff|R413从原C rCuff保留的同一半径字词
+plan.cap_height|完整显式准确帽高度的原JSON数值
+plan.fixed_cap.markers|两侧全部四字段marker列表
+A.shared_background.radii[0]|必须是同一准确cuff
+A.shared_background.nodal[0][0]|必须是同一准确H
+target.complete_current_ten_target|当前完整十词及准确C target identity
+saved.checkpoint.receipt / target_identity|原实际真450来源，由原loader负责全部内容认证
+assembly.mean_gauge.whole_lower_sheet_reflected|原整体lower反射
+assembly.core_and_hold_gauge.native_cap_rotation_axis_xy|原Cartesian轴，不重选registration
+atlas.original_cuff / fixed_caps|R413原cuff和完整帽内平坦环带
+attachment.original_shared_binding|与这一个实际七元组一致的R413附件
 
 每个marker恰有 upper（布尔）、center（两个原有限数值）、radius（正）、height（有符号有限值）。当前格式没有index或kappa，R417不会读取或写入这些原字段。其内部列表序号和 $8A/R^2$ 只供旧数学纯函数使用，明确标记为派生。
 
@@ -116,14 +116,14 @@ R417-current-ten450-fixed-cap-rational-six-jets-and-balls-v1-cell
 
 关键字段：
 
-|字段|完整语义|
-|---|---|
-|same_field_binding_sha256|上述独立完整binding的canonical SHA|
-|original_ball_record|原cap_cell完整输出，含路径、闭box、盘交域、原中心／半径与全部界的推导数据|
-|Cartesian_six_jets.value/x/y/xx/xy/yy|各三个坐标，每分量均为准确有理lower/upper|
-| graph_six_jets.value/x/y/xx/xy/yy | 原 $b_\sigma$ 完整和的六个准确闭区间 |
-| curvature.induced_metric | 完整2×2帽目标Gram $I+Db\otimes Db$ |
-| curvature.squared_area_density | $1+b_x^2+b_y^2$，准确下界至少1 |
+字段|完整语义
+-|-
+same_field_binding_sha256|上述独立完整binding的canonical SHA
+original_ball_record|原cap_cell完整输出，含路径、闭box、盘交域、原中心／半径与全部界的推导数据
+Cartesian_six_jets.value/x/y/xx/xy/yy|各三个坐标，每分量均为准确有理lower/upper
+graph_six_jets.value/x/y/xx/xy/yy|原 $b_\sigma$ 完整和的六个准确闭区间
+curvature.induced_metric|完整2×2帽目标Gram $I+Db\otimes Db$
+curvature.squared_area_density|$1+b_x^2+b_y^2$，准确下界至少1
 | curvature.unit_normal | $(-b_x,-b_y,\sigma)/\sqrt{1+|Db|^2}$ 的完整分量区间 |
 | curvature.oriented_second_fundamental_form | 按 $N\cdot F_{ij}$ 的完整2×2区间 |
 | curvature.shape_operator | $g^{-1}\mathrm{II}$ 完整2×2区间 |

@@ -16,27 +16,27 @@
 
 除workflow外，以下路径均相对topics/visible-flex-larger-amplitude。workflow路径相对仓库根。
 
-|正式路径|bytes|SHA-256|
-|---|---:|---|
-|computations/root_20261116_complete_generation_source_relations.py|13605|0ed83517eb6dd726e4e82f6b2b5f6dc391432994f7fcff93ef3b0e0692717484|
-|computations/root_20261116_request245_sampling_refinement_composition.py|72830|386f7d7c9ddb2d0323be8bd361290a719ff64d88362946d0bb98968d7c28a6c8|
-|computations/root_20261116_request245_actual_source_entry.py|35671|f3e345a57dc6bd0983ebcb271dfb13d7e0eb16896a658f6e9095335b2c98bf6f|
-|notes/request245-complete-generation-relations-metadata-source-plan.json|12280|a4b74b30dc7561608383c28d00c8ec3d8bc7aa3ed886bde29dafd0b2c9556509|
-|notes/current-C-two-worker-preflight-complete-refinement245-request.json|56775|7dd11af14ebd05d1c319dc2b1541e0b85350077b30acb6631a49c44f8fe3b868|
-|.github/workflows/visible-current-C-two-worker-preflight-complete-refinement245.yml|92181|945b1816e96422e1ca01e4d8f0a3c90f2dacb07fa1d210cd79a22bedd9b28dfc|
+正式路径|bytes|SHA-256
+-|-:|-
+computations/root_20261116_complete_generation_source_relations.py|13605|0ed83517eb6dd726e4e82f6b2b5f6dc391432994f7fcff93ef3b0e0692717484
+computations/root_20261116_request245_sampling_refinement_composition.py|72830|386f7d7c9ddb2d0323be8bd361290a719ff64d88362946d0bb98968d7c28a6c8
+computations/root_20261116_request245_actual_source_entry.py|35671|f3e345a57dc6bd0983ebcb271dfb13d7e0eb16896a658f6e9095335b2c98bf6f
+notes/request245-complete-generation-relations-metadata-source-plan.json|12280|a4b74b30dc7561608383c28d00c8ec3d8bc7aa3ed886bde29dafd0b2c9556509
+notes/current-C-two-worker-preflight-complete-refinement245-request.json|56775|7dd11af14ebd05d1c319dc2b1541e0b85350077b30acb6631a49c44f8fe3b868
+.github/workflows/visible-current-C-two-worker-preflight-complete-refinement245.yml|92181|945b1816e96422e1ca01e4d8f0a3c90f2dacb07fa1d210cd79a22bedd9b28dfc
 
 条件证明正文为results/R586-current-sampler-schema-and-complete-generation-relations.md，19218B/83bfc7c1aa2f28c4aec11071105958e3321cb5574cb9ac7c99c51c70af673210。当前接口、证明、metadata plan、源码为正式小文本；展开的六view、临时diff、handoff manifest不加入主题主树。原R557的57消费者plan仍是81824/1c0bf991e80212dd902dc68e83bfe73be460c36e029f6e66fad22d76bae83a77，不复制或改其全部算法文件。
 
 新的六个实际输出如下，均须先经正常Actions字面生成才成为实际computations文件：
 
-|角色|实际生成basename|bytes|SHA-256|
-|---|---|---:|---|
-|owner|geometry_20261116_request245_owned_roles.py|25834|a2b3466bbb368774753b974c70def0709ba4dc8f38fd335cf0d5e41ef003781d|
-|runner|geometry_20261116_request245_joint_refinement.py|48822|4b4abbebd315a55e91cc95b87851b00cef6b1b6a71cb3e02d427d9d2d694f8d5|
-|reader|root_20261116_request245_refinement_necessary.py|44531|46a65462e8ba9f4ec348063fe7207855f3c26b0f1e58c2c65d80e9add326dcc2|
-|same_composer|root_20261116_request245_same_C_composition.py|29875|172daea876e962f52f605ce4a43db830ecf352b05f35107f9d7a93c3ddc72a1e|
-|same_runner|geometry_20261116_request245_same_C_refinement.py|45661|a5cfdd561c56d83372501b08205a5e71b77fd2cc5b9da22485a50173eb51f61e|
-|same_reader|root_20261116_request245_same_C_necessary.py|35746|8c9d42cb4b7a05f9d0bc1e26018bbcf26c4d84ee06f149568bdf4482aa80fd65|
+角色|实际生成basename|bytes|SHA-256
+-|-|-:|-
+owner|geometry_20261116_request245_owned_roles.py|25834|a2b3466bbb368774753b974c70def0709ba4dc8f38fd335cf0d5e41ef003781d
+runner|geometry_20261116_request245_joint_refinement.py|48822|4b4abbebd315a55e91cc95b87851b00cef6b1b6a71cb3e02d427d9d2d694f8d5
+reader|root_20261116_request245_refinement_necessary.py|44531|46a65462e8ba9f4ec348063fe7207855f3c26b0f1e58c2c65d80e9add326dcc2
+same_composer|root_20261116_request245_same_C_composition.py|29875|172daea876e962f52f605ce4a43db830ecf352b05f35107f9d7a93c3ddc72a1e
+same_runner|geometry_20261116_request245_same_C_refinement.py|45661|a5cfdd561c56d83372501b08205a5e71b77fd2cc5b9da22485a50173eb51f61e
+same_reader|root_20261116_request245_same_C_necessary.py|35746|8c9d42cb4b7a05f9d0bc1e26018bbcf26c4d84ee06f149568bdf4482aa80fd65
 
 六view以完整baseline identity和before/after/count构造；当前计划的required_public_sources只有三个真正Python源码。完整JSON plan另由public_source_plan_copies逐字复制，避免原source-only列表混入JSON的已知错误。
 
@@ -44,21 +44,21 @@
 
 当前图为308个公开source/plan与318个实际生成文件，共626项。它保全部旧304公共+312生成=616，额外四公共、六生成均独立basename。外层request/workflow/证明不假计入science source集合。
 
-|索引|保留或追加的实际来源层|输出数|
-|---:|---|---:|
-|0|原R464 union基础|15|
-|1|原R483 coast range|5|
-|2|原216外层|13|
-|3|原R496 native|49|
-|4|原gzip完整调用链|51|
-|5|原R503 coast-base|46|
-|6|R559真实引擎的历史8与当前49|57|
-|7|原230 metadata|6|
-|8|原235 metadata|6|
-|9|原R556两worker sampler|1|
-|10|原R557完整当前消费者|57|
-|11|原234 metadata|6|
-|12|当前245 metadata|6|
+索引|保留或追加的实际来源层|输出数
+-:|-|-:
+0|原R464 union基础|15
+1|原R483 coast range|5
+2|原216外层|13
+3|原R496 native|49
+4|原gzip完整调用链|51
+5|原R503 coast-base|46
+6|R559真实引擎的历史8与当前49|57
+7|原230 metadata|6
+8|原235 metadata|6
+9|原R556两worker sampler|1
+10|原R557完整当前消费者|57
+11|原234 metadata|6
+12|当前245 metadata|6
 
 第12层仍用root_20261116_current_C_zero_linear_source_views.py，11895B/4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4。前十二层计划/引擎/输出字节保持。其旧metadata只是明确来源祖先，真正运行由第12层caller接入；不改旧文件、旧schema或原source-map标签来冒当前。
 
@@ -151,38 +151,38 @@ same-C runner保rules --phase first、rules --phase successors，参数--request
 
 首sampler参数沿原234：
 
-|参数|当前值/明确来源|
-|---|---|
-|precision_bits|256|
-|representative_max_precision_bits|4096|
-|原linear cap|14400秒，现场按原剩余量clip|
-|原point-sampling cap|1800秒，同一原clip比例|
-|共享max_panels/work|25000000，一份而非每worker一份|
-|free_bytes_reserve|2147483648|
-|max_depth|32|
-|local_defect_bits|12|
-|panel_norm_limit|准确1/4|
-|taylor_terms|24|
-|max_geometry_cache_records|65536，两个worker的ceil/floor半额合计不增|
-|sample_max_nodes|1000000|
-|sample_inverse_depth|2，原已发表工作策略|
-|sample_value_bits|32|
-|首native steps|12，后继依真实父计数精化|
+参数|当前值/明确来源
+-|-
+precision_bits|256
+representative_max_precision_bits|4096
+原linear cap|14400秒，现场按原剩余量clip
+原point-sampling cap|1800秒，同一原clip比例
+共享max_panels/work|25000000，一份而非每worker一份
+free_bytes_reserve|2147483648
+max_depth|32
+local_defect_bits|12
+panel_norm_limit|准确1/4
+taylor_terms|24
+max_geometry_cache_records|65536，两个worker的ceil/floor半额合计不增
+sample_max_nodes|1000000
+sample_inverse_depth|2，原已发表工作策略
+sample_value_bits|32
+首native steps|12，后继依真实父计数精化
 
 首far点和$\mu$仍由本job原实际sample形成；cover/result、far/result、code/proofs、全部source panels与inverse叶仍真实绑定。原共享linear started/absolute deadline和work计数由R556保持，父等待/完整搬运/fsync计入同一阶段；每进程显式继承同一真实Arb上下文。
 
 startup按原实际剩余$R$为后续BVP保留3600秒，原比例为$\min(1,\max(0,R-3600)/16200)$，分别裁14400/1800。新metadata层没有调整这项资源策略。首次BVP仍full453、真正接受后同点full450，共用原7200最大process cap并裁剩余，原全J、FD和末门不减。
 
-|后继|原明确工作/资源上限|
-|---|---|
-|真R456五factor|radial_mesh、field_and_native_angles、native_steps、material_angles、physical_angles均2|
-|M级|M128，四factor均1，保真正加密父计数，max_nodes2400只作容量|
-|same-far|sampling900、BVP7200|
-|M级完整责任|deep300、sampling12000、BVP7200；原old112/new-M union及全field|
-|geometry|radial600、atlas120、shared300、metric600、reach600|
-|witness/held/evidence|witness120、held300、measurement300、compare120|
-|终末余量|measurement/关闭reserve900|
-|精化启动/运行容量|原8GiB startup、2GiB live reserve|
+后继|原明确工作/资源上限
+-|-
+真R456五factor|radial_mesh、field_and_native_angles、native_steps、material_angles、physical_angles均2
+M级|M128，四factor均1，保真正加密父计数，max_nodes2400只作容量
+same-far|sampling900、BVP7200
+M级完整责任|deep300、sampling12000、BVP7200；原old112/new-M union及全field
+geometry|radial600、atlas120、shared300、metric600、reach600
+witness/held/evidence|witness120、held300、measurement300、compare120
+终末余量|measurement/关闭reserve900
+精化启动/运行容量|原8GiB startup、2GiB live reserve
 
 原job360分钟，science18900+readback2700，不重启。所有后继cap是裁剩余的上限，不是总预算新增或完成保证。原首32GiB启动门保留，不能由此承诺全部ledger和多次native占用都能存下。
 
@@ -218,14 +218,14 @@ request245_complete_generation_transport_relationship事件分别记录原whole/
 
 原所有C/cut/factory/deep/sampler/BVP/rules/closed/refinement/evidence/display scope保持；本件新metadata层如下。BEGIN/END表示一对完整literal marker。
 
-|scope|实际caller|当前frame|
-|---|---|---|
-|完整13层generation|root_20261116_request245_sampling_refinement_composition.py generation-readback|BEGIN/END_REQUEST245_COMPLETE_SOURCE_GENERATION_NECESSARY|
-|source composition关系|同composer readback，原R544关系|BEGIN/END_REQUEST245_SOURCE_COMPOSITION_NECESSARY|
-|原主refinement必要|root_20261116_request245_refinement_necessary.py readback|BEGIN/END_REQUEST245_REFINEMENT_NECESSARY|
-|唯一起点/真实source副本|root_20261116_request245_actual_source_entry.py readback|BEGIN/END_REQUEST245_ACTUAL_SOURCE_BINDING_NECESSARY|
-|same-C来源组合|root_20261116_request245_same_C_composition.py readback|BEGIN/END_REQUEST245_SAME_C_SOURCE_COMPOSITION_NECESSARY|
-|same-C完整8角色|root_20261116_request245_same_C_necessary.py|BEGIN/END_REQUEST245_SAME_C_COMPLETE_NECESSARY|
+scope|实际caller|当前frame
+-|-|-
+完整13层generation|root_20261116_request245_sampling_refinement_composition.py generation-readback|BEGIN/END_REQUEST245_COMPLETE_SOURCE_GENERATION_NECESSARY
+source composition关系|同composer readback，原R544关系|BEGIN/END_REQUEST245_SOURCE_COMPOSITION_NECESSARY
+原主refinement必要|root_20261116_request245_refinement_necessary.py readback|BEGIN/END_REQUEST245_REFINEMENT_NECESSARY
+唯一起点/真实source副本|root_20261116_request245_actual_source_entry.py readback|BEGIN/END_REQUEST245_ACTUAL_SOURCE_BINDING_NECESSARY
+same-C来源组合|root_20261116_request245_same_C_composition.py readback|BEGIN/END_REQUEST245_SAME_C_SOURCE_COMPOSITION_NECESSARY
+same-C完整8角色|root_20261116_request245_same_C_necessary.py|BEGIN/END_REQUEST245_SAME_C_COMPLETE_NECESSARY
 
 generation summary为source-generation245-readback/summary.json，marker为同目录readback-complete.json，schema是request245-current-C-actual-source-composition-v1-generation-readback-complete-v1。entry必要marker为request245-source-binding-readback-complete.json，schema为request245-current-C-source-binding-entry-v1-readback-complete-v1。same-C marker为same-C245-readback/readback-complete.json，schema为request245-complete-same-C-consumer-readback-marker-v1。
 

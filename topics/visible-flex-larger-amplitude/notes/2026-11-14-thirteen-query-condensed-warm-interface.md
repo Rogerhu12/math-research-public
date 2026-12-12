@@ -19,11 +19,11 @@ The new schema is `exact-constraint-thirteen-query-condensed-complete-H-warm-v1`
 
 ## 2. Frozen sources
 
-| New file | Bytes | SHA256 |
-|---|---:|---|
-| `computations/geometry_20261114_thirteen_query_domain_operator.py` | 28524 | `d674a64e11cfac1f57f0c24166546a55045847633935dddb8ef53df4024d3cff` |
-| `computations/geometry_20261114_thirteen_query_condensed_warm.py` | 38686 | `7785f4eb905da4c3e80ba988c79fa8a34b0a27017e6b8abc99764d8105eccc7c` |
-| `computations/geometry_20261114_thirteen_query_condensed_response.py` | 2613 | `2cbd850a3a810f4296920e13629e86a9ca11545d7dd002d1a0d569e9e6d2319a` |
+New file|Bytes|SHA256
+-|-:|-
+`computations/geometry_20261114_thirteen_query_domain_operator.py`|28524|`d674a64e11cfac1f57f0c24166546a55045847633935dddb8ef53df4024d3cff`
+`computations/geometry_20261114_thirteen_query_condensed_warm.py`|38686|`7785f4eb905da4c3e80ba988c79fa8a34b0a27017e6b8abc99764d8105eccc7c`
+`computations/geometry_20261114_thirteen_query_condensed_response.py`|2613|`2cbd850a3a810f4296920e13629e86a9ca11545d7dd002d1a0d569e9e6d2319a`
 
 The old numerical sources remain byte for byte unchanged, including:
 
@@ -36,10 +36,10 @@ The old numerical sources remain byte for byte unchanged, including:
 
 ## 3. Typed queries and complete coordinates
 
-| Query indices | Kind | Intervals | Fraction |
-|---|---|---|---|
-| 0 through8 | Original left RMS | 470,471,472,473,475,477,479,480,481 | `0.17267316464601146` |
-| 9 through12 | Original collocation midpoint | 473,475,477,482 | `0.5` |
+Query indices|Kind|Intervals|Fraction
+-|-|-|-
+0 through8|Original left RMS|470,471,472,473,475,477,479,480,481|`0.17267316464601146`
+9 through12|Original collocation midpoint|473,475,477,482|`0.5`
 
 Every block has2048 original physical angle rows, for26624 actual finite constraints. The unique capture intervals are `(470,471,472,473,475,477,479,480,481,482)`. The same original `CompleteLinearization` supplies14 physical nodes470 through483. Endpoint483 is in the original chunk supplying interval482; no second complete Jacobian is requested.
 

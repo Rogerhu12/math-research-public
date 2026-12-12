@@ -63,12 +63,12 @@ $$
 $$
 Indeed $(v_0-B)'=-(v_0+B)(v_0-B)+V-B^2$ and the absolute variation-of-constants kernel has integral at most $1/(l+B)$. Also $0\le z(x)-z(16)\le L/(2lG(16)^2)$. These bounds include the infinite end in one polar interval, with angular subdivision.
 
-| Meridian indices in units of $1/640$ | Successful angular checks including subdivisions | $K$ lower bound | $-A_{11}$ lower bound | $\det A$ lower bound | $\mathcal D(\zeta)/K$ lower bound |
-|---|---:|---:|---:|---:|---:|
-| 2048 to 2272 | 14848 | .926 | 2.25 | .89 | $1.32\cdot10^{-7}$ |
-| 2272 to 2592 | 9184 | .555 | 1.20 | .557 | $6.14\cdot10^{-6}$ |
-| 2592 to 3456 | 24336 | .242 | .55 | .25 | $1.62\cdot10^{-6}$ |
-| 3456 to 10240 and infinity | 531108 | .183 | .436 | .190 | $2.65\cdot10^{-9}$ |
+Meridian indices in units of $1/640$|Successful angular checks including subdivisions|$K$ lower bound|$-A_{11}$ lower bound|$\det A$ lower bound|$\mathcal D(\zeta)/K$ lower bound
+-|-:|-:|-:|-:|-:
+2048 to 2272|14848|.926|2.25|.89|$1.32\cdot10^{-7}$
+2272 to 2592|9184|.555|1.20|.557|$6.14\cdot10^{-6}$
+2592 to 3456|24336|.242|.55|.25|$1.62\cdot10^{-6}$
+3456 to 10240 and infinity|531108|.183|.436|.190|$2.65\cdot10^{-9}$
 
 The verified $\lambda$ is everywhere above $.98449$. Every interval was covered, with no unresolved leaf. The rim used 4096 boxes in $[0,\pi]$. The counts include successful partial checks before a radial subdivision. The survey in run 48750088618 is separate from the continuum proof in run 48750554976.
 

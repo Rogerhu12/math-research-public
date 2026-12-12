@@ -14,10 +14,10 @@
 
 ## 2. 冻结源码及唯一改动范围
 
-|文件|字节|SHA256|
-|---|---:|---|
-|`exact_20261114_noj_primal_current576_damped_system.py`|27150|`48297483617c56179fdd4d6b80e9aeeb1151bf89c90fd816ca41d2e3ccc0bcb3`|
-|`exact_20261114_noj_primal_current576_damped_chain_qr.py`|27750|`70bc10dfb31717b662265485d10a15028365dbba5db85ccf9c8f592226e33955`|
+文件|字节|SHA256
+-|-:|-
+`exact_20261114_noj_primal_current576_damped_system.py`|27150|`48297483617c56179fdd4d6b80e9aeeb1151bf89c90fd816ca41d2e3ccc0bcb3`
+`exact_20261114_noj_primal_current576_damped_chain_qr.py`|27750|`70bc10dfb31717b662265485d10a15028365dbba5db85ccf9c8f592226e33955`
 
 它们分别从已公开的单call61 adapter `695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90` 和QR入口 `ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f` 独立派生，未修改旧文件。完整相对diff随接口提供。
 
@@ -35,13 +35,13 @@
 
 父run固定为 `43645948199`。`parent_failed61.schema`是`actual61-failed-native-final-snapshot-anchor-v1`；其`native_accepted`明确为`false`，源call/iteration/sequence为`1/3/3`。五份收据如下；同名`result.json`各自相对其真实native目录或snapshot目录。
 
-|键|原文件名|字节|SHA256|
-|---|---|---:|---|
-|`native_result`|`result.json`|6891|`b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef`|
-|`summary`|`current-correction-summary.json`|12691|`f75e96707b7af6f191777145108c646c9aa863082b882dbdfc5b15e316bceeed`|
-|`snapshot_result`|`result.json`|1301|`5e801fe00f206b4dec50c64ac0fcfb8e1fe9225a7d37280e4da9bd4875709286`|
-|`snapshot_context`|`context.json.gz`|8339|`c42bd7ddc98489b2b22ddd7f641b05913d3a816f8ba43b640d1ae415ec1da4e7`|
-|`snapshot_manifest`|`array-manifest.json`|171205|`a7525246aabfeab518e3f7f9cda6529da4f60b032c1834acc7b3686679ee24bc`|
+键|原文件名|字节|SHA256
+-|-|-:|-
+`native_result`|`result.json`|6891|`b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef`
+`summary`|`current-correction-summary.json`|12691|`f75e96707b7af6f191777145108c646c9aa863082b882dbdfc5b15e316bceeed`
+`snapshot_result`|`result.json`|1301|`5e801fe00f206b4dec50c64ac0fcfb8e1fe9225a7d37280e4da9bd4875709286`
+`snapshot_context`|`context.json.gz`|8339|`c42bd7ddc98489b2b22ddd7f641b05913d3a816f8ba43b640d1ae415ec1da4e7`
+`snapshot_manifest`|`array-manifest.json`|171205|`a7525246aabfeab518e3f7f9cda6529da4f60b032c1834acc7b3686679ee24bc`
 
 首轮`base-states`的完整raw SHA必须是`b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013`。后续轮使用其各自真实状态；不再强制等于初猜。完整物理H固定为原`c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f`。
 
@@ -53,23 +53,23 @@
 
 目录仍为每轮独立`iteration-000/snapshot/`等，内含`result.json`、`context.json.gz`、`array-manifest.json`及`large-arrays/`。单协议call严格为1；本call的`nonlinear_iteration`和`snapshot_sequence`从0起且相等。
 
-|对象|schema|
-|---|---|
-|result|`noj-primal-current-native576-withJ-snapshot-result-v1`|
-|context|`noj-primal-current-native576-current-point-context-v1`|
-|manifest|`noj-primal-current-native576-snapshot-arrays-v1`|
-|有限矩阵定义|`noj-primal-current-native576-finite-matrix-definition-v1`|
-|完整输入binding|`noj-primal-current-native576-complete-linear-system-binding-v1`|
+对象|schema
+-|-
+result|`noj-primal-current-native576-withJ-snapshot-result-v1`
+context|`noj-primal-current-native576-current-point-context-v1`
+manifest|`noj-primal-current-native576-snapshot-arrays-v1`
+有限矩阵定义|`noj-primal-current-native576-finite-matrix-definition-v1`
+完整输入binding|`noj-primal-current-native576-complete-linear-system-binding-v1`
 
 全部十个数组仍使用原`<f8`、C-order、完整chunk ledger；所有原始词均保留，包括负零。
 
-|数组|形状|
-|---|---|
-|`base-states`|`[577,224]`|
-|`stage-residuals`、`stage-out`|各`[576,224]`|
-|`stage-jacobians`|`[576,224,224]`|
-|`original-scales`|`[1,577]`|
-|`cut-residual`、`end-residual`、`original-far-graph`、`physical-height`、`cut-target`|各`[1,112]`|
+数组|形状
+-|-
+`base-states`|`[577,224]`
+`stage-residuals`、`stage-out`|各`[576,224]`
+`stage-jacobians`|`[576,224,224]`
+`original-scales`|`[1,577]`
+`cut-residual`、`end-residual`、`original-far-graph`、`physical-height`、`cut-target`|各`[1,112]`
 
 `rawNode`仍是九个物理边界索引`[0,72,144,216,288,360,432,504,576]`，不是577个状态索引。每个stage保留原`rawCell/rawSegment/portRatio/mu/profiles`。current source/config/parameters、graph/gain/far SHA、完整raw数组摘要以及core插入收据都进入binding。
 
@@ -115,13 +115,13 @@ $$
 
 主要文件名与577完整方向保持：`result.json.gz`、`summary.json`、`input-binding.json.gz`、`factor-index.json.gz`、`factor-report.json.gz`、`formed-stage-inventory.json.gz`、`output-array-manifest.json.gz`、`native-direction-checkpoint.json.gz`、`current576-exact-readback.json.gz`、`current576-worst-witness.json`和`large-arrays/current576-all-exact-rows.jsonl.gz`。
 
-|对象|新schema|
-|---|---|
-|QR result|`complete-native-noj-primal-current576-damped-square-root-direction-v1`|
-|full checkpoint|`complete-native-noj-primal-current576-damped-direction-v1`|
-|arrays manifest|`complete-native-noj-primal-current576-damped-direction-arrays-v1`|
-|exact detail|`noj-primal-current-native576-complete-exact-direction-readback-v1`|
-|small summary|`native-noj-primal-current576-damped-chain-small-summary-v1`|
+对象|新schema
+-|-
+QR result|`complete-native-noj-primal-current576-damped-square-root-direction-v1`
+full checkpoint|`complete-native-noj-primal-current576-damped-direction-v1`
+arrays manifest|`complete-native-noj-primal-current576-damped-direction-arrays-v1`
+exact detail|`noj-primal-current-native576-complete-exact-direction-readback-v1`
+small summary|`native-noj-primal-current576-damped-chain-small-summary-v1`
 
 顶层`native_delta`仍指完整`[577,224]`原坐标数组；`native_direction_checkpoint`仍逐node写224值及负零列。manifest和checkpoint绑定新矩阵、snapshot、call/it/sequence、current state及`primal_flow_source_sha256`。输入binding另外保完整`parent_failed61`与`primal_flow_implementation`。
 

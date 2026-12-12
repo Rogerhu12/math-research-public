@@ -7,10 +7,10 @@
 
 ## 1. 交付、来源与发布边界
 
-|仓库相对路径（本题目录内）|bytes|SHA256|作者 Git blob|
-|---|---:|---|---|
-|computations/geometry_20261116_same_evaluation_analytic_angle_projection.py|35149|0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f|f782b585f74025ab04dfd0bb14f5dad4b359d53f|
-|results/R580-complete-complex-angle-strip-and-exponential-tail-alias.md|22439|b6cbc74f504ba6cf4bc0694a4080acfffba1be893c74d236db919b5e0c2f36b0|521626162800ea09013fa9f964955ab7a19f7a47|
+仓库相对路径（本题目录内）|bytes|SHA256|作者 Git blob
+-|-:|-|-
+computations/geometry_20261116_same_evaluation_analytic_angle_projection.py|35149|0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f|f782b585f74025ab04dfd0bb14f5dad4b359d53f
+results/R580-complete-complex-angle-strip-and-exponential-tail-alias.md|22439|b6cbc74f504ba6cf4bc0694a4080acfffba1be893c74d236db919b5e0c2f36b0|521626162800ea09013fa9f964955ab7a19f7a47
 
 以上是作者源码/证明对象，不是 Actions raw。完整交付为这两件及本接口三件。交接 manifest 仅传路径/身份，不是新的运行输入，也不要求把可再生的展开输出入 Git。后继 request 必须真正把新增源加入原完整 source pins；单有运行中记录的自身 SHA 不代替外层源绑定。
 
@@ -56,16 +56,16 @@ R580 检查 type(actual_R575_observer).__module__ 对应的**实际定义模块*
 
 ## 3. 参数与继承项
 
-|项|实际类型/约束|责任|
-|---|---|---|
-|strip_width_cap|Fraction、整数或可准确解释的 rational 字符串；严格正；bool/float 拒绝|真实显式政策，不是实际已付 strip|
-|exponential_terms|Python int，非 bool，且至少 1|所有 0..L 项完整形成；上界分支另覆盖完整余项|
-|M|原实际正整数 field_modes|全部 M 模式，不下采样|
-|N|原实际偶 angular_count，N>=4M+4|原网格，所有保留 bins 严格低于 Nyquist|
-|sqrt_bits|原实际 R553/R575 正包围精度|同时用于相对 dyadic 上下包围，不改原系数精度|
-|budget_check|原实际 callable|所有新增工作消耗原绝对钟；没有新总钟|
-|field/current/api|原同一对象|不重新求 BVP、root、场或 target|
-|sigma|本接口不数值选择|两固定符号同一界；实际分支识别仍未付|
+项|实际类型/约束|责任
+-|-|-
+strip_width_cap|Fraction、整数或可准确解释的 rational 字符串；严格正；bool/float 拒绝|真实显式政策，不是实际已付 strip
+exponential_terms|Python int，非 bool，且至少 1|所有 0..L 项完整形成；上界分支另覆盖完整余项
+M|原实际正整数 field_modes|全部 M 模式，不下采样
+N|原实际偶 angular_count，N>=4M+4|原网格，所有保留 bins 严格低于 Nyquist
+sqrt_bits|原实际 R553/R575 正包围精度|同时用于相对 dyadic 上下包围，不改原系数精度
+budget_check|原实际 callable|所有新增工作消耗原绝对钟；没有新总钟
+field/current/api|原同一对象|不重新求 BVP、root、场或 target
+sigma|本接口不数值选择|两固定符号同一界；实际分支识别仍未付
 
 本次没有实际 recipe、h0、L、终端 leaf 或实际 bound。宽度上限不强制随 1/M 缩小；过大的 h0 可使有限指数上界很松或昂贵。有限 L/precision 也可能使最终包围很松；合法政策不等于可达到科学目标。
 
@@ -104,17 +104,17 @@ analytic_retirement = observer.commit_original_retirement(
 
 inspect(cell, actual_tube_record) 真正消费的 R553 return 至少含：
 
-|原键|要求/用途|
-|---|---|
-|schema/original_cell/available|必须是原 R553 cell schema、同 cell；available 非 true 明确未付|
-|coefficient_tube.field_modes/physical_size|同 M、3M+2|
-|coefficient_tube.radial/prefix_span|同原径向 interval 与 field.pieces 当前 span|
-|coefficient_tube.complete_coefficient_box|完整 r0..rM,t1..tM,z0..zM，每个准确闭区间|
-|angular_box.angular|同原 cell 的 q 区间，0<=qlo<=qhi<=1|
-|angular_box.complete_frequency_count/frequencies|M 和完整 [2,4,...,2M]|
-|angular_box.d/e|原物理角导数的完整三个旋转分量|
-|scalar_box.A/mu/nu/actual_same_target_return|原同一准确径向 target 的角常量及真实 return|
-|joint_invariants.d_squared/cross/W/P|原同一完整 joint 盒；不重选独立中点|
+原键|要求/用途
+-|-
+schema/original_cell/available|必须是原 R553 cell schema、同 cell；available 非 true 明确未付
+coefficient_tube.field_modes/physical_size|同 M、3M+2
+coefficient_tube.radial/prefix_span|同原径向 interval 与 field.pieces 当前 span
+coefficient_tube.complete_coefficient_box|完整 r0..rM,t1..tM,z0..zM，每个准确闭区间
+angular_box.angular|同原 cell 的 q 区间，0<=qlo<=qhi<=1
+angular_box.complete_frequency_count/frequencies|M 和完整 [2,4,...,2M]
+angular_box.d/e|原物理角导数的完整三个旋转分量
+scalar_box.A/mu/nu/actual_same_target_return|原同一准确径向 target 的角常量及真实 return
+joint_invariants.d_squared/cross/W/P|原同一完整 joint 盒；不重选独立中点
 
 完整 coefficient/tube return 留在原同次账本。R580 的 source_tube_record_identity 与 coefficient/joint identities 只绑定实际读过的对象；它们不允许以后从已删除 payload 的 SHA 重造原输入。
 
@@ -124,18 +124,18 @@ inspect(cell, actual_tube_record) 真正消费的 R553 return 至少含：
 
 analytic_strip 的完整主要组为：
 
-|组|实际字段范围|
-|---|---|
-|布局|M/N、完整系数数目、全部 frequencies、两个均值保留范围|
-|来源|complete_coefficient_box_identity、actual_joint_box_identity、实际 scalar return identity|
-|标量|A/mu/nu 区间，角常量声明，rho 未被插入 P/速度|
-|实轴|D/E/C0、Q/W/P intervals、nu_abs|
-|全部有限角差|d/e 三分量 slope、a/b、完整 exp factor identity/定义与同对象 cache scope|
-|宽度|h0、C1/Q1/W1/P1、两 half-margin caps（零 slope 时为 null）、准确 h*、下包围 chosen h、bits|
-|复差|d/e/cross/Q/W/P 全部差界|
-|正域|abs(W) 下界、Re(P) 下界、右半平面主根与双线性说明|
-|向量界|完整 Hermitian C3 norm 上界；direct/near-real 两式及 B/dot/sqrt/numerator 中间界|
-|责任|固定 sigma、两符号同界、没有识别实际 worker/root、local 不等于 fullcircle|
+组|实际字段范围
+-|-
+布局|M/N、完整系数数目、全部 frequencies、两个均值保留范围
+来源|complete_coefficient_box_identity、actual_joint_box_identity、实际 scalar return identity
+标量|A/mu/nu 区间，角常量声明，rho 未被插入 P/速度
+实轴|D/E/C0、Q/W/P intervals、nu_abs
+全部有限角差|d/e 三分量 slope、a/b、完整 exp factor identity/定义与同对象 cache scope
+宽度|h0、C1/Q1/W1/P1、两 half-margin caps（零 slope 时为 null）、准确 h*、下包围 chosen h、bits
+复差|d/e/cross/Q/W/P 全部差界
+正域|abs(W) 下界、Re(P) 下界、右半平面主根与双线性说明
+向量界|完整 Hermitian C3 norm 上界；direct/near-real 两式及 B/dot/sqrt/numerator 中间界
+责任|固定 sigma、两符号同界、没有识别实际 worker/root、local 不等于 fullcircle
 
 普通 rational 字符串由 Fraction 完整输出；整数、bool、null 类型保留。没有任意树数字编码、压缩原科学字段或把缺失值冒 null。源在数学输入异常时保 type/message/actual_phase，并将本诊断标 unpaid。
 

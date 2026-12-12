@@ -14,23 +14,23 @@
 
 四件独立运行/接线文件如下。前三件目标目录为topics/visible-flex-larger-amplitude/computations；workflow目标为.github/workflows。
 
-|文件|字节|SHA256|
-|---|---:|---|
-|geometry_20261115_literal_root_certificate_v2_same_job.py|40299|804421565b5dc1e46126133207006e3c02f8e3a7a5fa8359b6cecc06e694999a|
-|geometry_20261115_literal_root_certificate_v2_bridge.mjs|17806|9e5d351095557f12fa6551664d0b5f429b69f94feedd38c978aee619316bd786|
-|public-native-literal-root-certificate-v2-request.json|36856|0af82d3e294ac39e19b5712bf7bdf629c8a8abee747dd35f886dba790d8cceb4|
-|visible-larger-public-native-literal-root-certificate-v2.yml|25756|0e637dafcd44b8f57f27e76460e825edf6cbcc5e27d4fcd39322951053df4478|
+文件|字节|SHA256
+-|-:|-
+geometry_20261115_literal_root_certificate_v2_same_job.py|40299|804421565b5dc1e46126133207006e3c02f8e3a7a5fa8359b6cecc06e694999a
+geometry_20261115_literal_root_certificate_v2_bridge.mjs|17806|9e5d351095557f12fa6551664d0b5f429b69f94feedd38c978aee619316bd786
+public-native-literal-root-certificate-v2-request.json|36856|0af82d3e294ac39e19b5712bf7bdf629c8a8abee747dd35f886dba790d8cceb4
+visible-larger-public-native-literal-root-certificate-v2.yml|25756|0e637dafcd44b8f57f27e76460e825edf6cbcc5e27d4fcd39322951053df4478
 
 共用新入口geometry_20261115_native128_qualified_json_components_v2.py为17484字节，SHA2565e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf；其完整接口见[native128资格化v2](2026-11-15-native128-qualified-json-statistics-v2-interface.md)。旧共用e609入口保留为来源，本轮不执行它。
 
 四件派生基线全是实际150触发提交d1d4c01a283d20a1d20131ece43cdcfb05ce757d中的真实文件：
 
-|原件|字节 / SHA256|
-|---|---|
-|geometry_20261115_literal_root_certificate_same_job.py|40195 / 44f888683fc1b0c0e61da33e7a011e77782e6f5d717e4f4608dcbcdab2916e9a|
-|geometry_20261115_literal_root_certificate_bridge.mjs|17751 / 476c8f789395ef1c0630c6bbb86f2e1fbd3adcf9af241b90442adcfc796bb5c2|
-|public-native-literal-root-certificate-request.json|32920 / f6171df844a9688d3674c4bdb9f31885aae512e8440bb4118b13ff2a9a4906d2|
-|visible-larger-public-native-literal-root-certificate.yml|25462 / 102770152cdb3956ea3cdef2896e81fabe48ba6b30d4d4b0dbda875c9b47bc59|
+原件|字节 / SHA256
+-|-
+geometry_20261115_literal_root_certificate_same_job.py|40195 / 44f888683fc1b0c0e61da33e7a011e77782e6f5d717e4f4608dcbcdab2916e9a
+geometry_20261115_literal_root_certificate_bridge.mjs|17751 / 476c8f789395ef1c0630c6bbb86f2e1fbd3adcf9af241b90442adcfc796bb5c2
+public-native-literal-root-certificate-request.json|32920 / f6171df844a9688d3674c4bdb9f31885aae512e8440bb4118b13ff2a9a4906d2
+visible-larger-public-native-literal-root-certificate.yml|25462 / 102770152cdb3956ea3cdef2896e81fabe48ba6b30d4d4b0dbda875c9b47bc59
 
 request列61份source pin：actual150原58份全部原值保留，再加本次runtime、bridge、共用v2三件。旧run source并不因此成为本轮执行的代码别名。原source-dependencies.json恢复的78份历史原源另外逐件保持；61与78不是互相替代的计数。workflow直接绑定完整61名称集合、所有原bytes SHA、Python语法及Node语法，再沿原科学程序正常执行，不导入本地科学。
 
@@ -38,10 +38,10 @@ request列61份source pin：actual150原58份全部原值保留，再加本次ru
 
 strict exporter实际include operator header，因此本次编译实际生成两份临时副本：
 
-|原件|确切替换|完整执行副本|
-|---|---|---|
-|geometry_20261115_literal_root_field_tape128.cpp|2个quoted调用改为带前导空格的 ::quoted；3个BatchStats &stats及1个局部BatchStats stats显式operator_trace128::资格化|13519字节/af2f46fd754ab4282e0e79500c5a19122c30e6a352145b9bef2f686ef2d10a34|
-|geometry_20261115_native_operator_trace128.hpp|12个quoted调用改为同一带前导空格token；类定义、基类和统计类型使用保持原样|24653字节/4610e1e851a1f3b51f829355f08ef4555d1dc212b61f193db2edce5bb2a13435|
+原件|确切替换|完整执行副本
+-|-|-
+geometry_20261115_literal_root_field_tape128.cpp|2个quoted调用改为带前导空格的 ::quoted；3个BatchStats &stats及1个局部BatchStats stats显式operator_trace128::资格化|13519字节/af2f46fd754ab4282e0e79500c5a19122c30e6a352145b9bef2f686ef2d10a34
+geometry_20261115_native_operator_trace128.hpp|12个quoted调用改为同一带前导空格token；类定义、基类和统计类型使用保持原样|24653字节/4610e1e851a1f3b51f829355f08ef4555d1dc212b61f193db2edce5bb2a13435
 
 v2同时声明stage/boundary/physical三份完整执行副本，供独立160使用；161不执行它们。这三份身份在本request保留明确来源，不能读成161已请求或完成其科学责任。
 
@@ -75,18 +75,18 @@ packet布局及verify_literal_tables仍沿原150完整接口：QPR11301、24B头
 
 全部预算原值不变：
 
-|范围|上限/预留|
-|---|---:|
-|science全局绝对期限，从fresh源/J/R273前起|19200秒|
-|全局读回和cleanup预留|120秒|
-|owner请求上限，含fresh replay|6000秒|
-|owner内fresh replay预留|1200秒|
-|selected-field exporter|1200秒|
-|strict integer certificate|9000秒|
-|组件额外allowance|1650秒|
-|单次编译|300秒|
-|science step / compute job|330 / 350分钟|
-|原规则同步周期|2700秒|
+范围|上限/预留
+-|-:
+science全局绝对期限，从fresh源/J/R273前起|19200秒
+全局读回和cleanup预留|120秒
+owner请求上限，含fresh replay|6000秒
+owner内fresh replay预留|1200秒
+selected-field exporter|1200秒
+strict integer certificate|9000秒
+组件额外allowance|1650秒
+单次编译|300秒
+science step / compute job|330 / 350分钟
+原规则同步周期|2700秒
 
 每个阶段依据同一CLOCK_MONOTONIC真实剩余时间裁剪。不能在fresh64耗时后重新赠送19200秒。export、编译、证书child都继承原规则进程组，不另session逃逸；受控timeout仅停止真实匹配PID/starttime后代。缺预算未启动、active column中断、严格未决、编译/I/O错误和原数学拒绝分别保存。没有承诺230列在9000秒内完成，没有用共享primal预估替代真实计时。
 

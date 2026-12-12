@@ -16,11 +16,11 @@ actual133 已真实用 current128 residual 形成完整 R273 RHS，持久 binary
 
 所有文件与既有计算源同放 `topics/visible-flex-larger-amplitude/computations/`；旧源不修改。
 
-|新源|bytes|SHA-256|
-|---|---:|---|
-|`geometry_20261115_native_operator_trace128.hpp`|24617|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`|
-|`geometry_20261115_native_operator_stage128.cpp`|10682|`86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926`|
-|`geometry_20261115_native_operator_final128.py`|21548|`a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`|
+新源|bytes|SHA-256
+-|-:|-
+`geometry_20261115_native_operator_trace128.hpp`|24617|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`
+`geometry_20261115_native_operator_stage128.cpp`|10682|`86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926`
+`geometry_20261115_native_operator_final128.py`|21548|`a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`
 
 两个新 schema：
 
@@ -116,13 +116,13 @@ header 的一般参数接口为：
 
 每个完成 stage 只有在所有请求列与全部原子步均返回后才写出下面五个 payload；不完整stage只保真实root事件与进度，不制造J。
 
-|临时文件|binary128 C-order shape|
-|---|---|
-|`primal-full-output.f128`|`[226]`，port之前的原完整输出|
-|`full-columns-before-port.f128`|`[226, columns]`|
-|`shape-columns-after-port.f128`|`[224, columns]`|
-|`mean-columns.f128`|`[2, columns]`|
-|`stage-residual.f128`|`[224]`|
+临时文件|binary128 C-order shape
+-|-
+`primal-full-output.f128`|`[226]`，port之前的原完整输出
+`full-columns-before-port.f128`|`[226, columns]`
+`shape-columns-after-port.f128`|`[224, columns]`
+`mean-columns.f128`|`[2, columns]`
+`stage-residual.f128`|`[224]`
 
 完整原 residual 总文件仍为129248行，原cut112、全部stage576×224、far112顺序不变。缺少的stage段是 NaN 占位并带未完成标记，不能当零。只有576段全完成才读完整原归一化norm；只有576段且第0列起全部224列完成，才令 `complete_224_stage_columns=true`。
 
@@ -142,12 +142,12 @@ header 的一般参数接口为：
 
 新 launcher 提供四种组件，实际命令和返回源分别记录：
 
-|component|真正科学源/输入责任|
-|---|---|
-|`stages`|新R305 stageCPP，真同job128状态，完整请求范围|
-|`boundary`|未改 R302 boundaryCPP；必须读取新schema下同状态的完整576×224映射、两个mean行和原physical height forcing|
-|`endpoint`|未改 R302 physicalCPP；读取真完整boundary输出与原cut物理定义|
-|`audit`|未改 R302 physicalCPP；独立读实际状态/原physical query schedule，不以stage或boundary完成为前门|
+component|真正科学源/输入责任
+-|-
+`stages`|新R305 stageCPP，真同job128状态，完整请求范围
+`boundary`|未改 R302 boundaryCPP；必须读取新schema下同状态的完整576×224映射、两个mean行和原physical height forcing
+`endpoint`|未改 R302 physicalCPP；读取真完整boundary输出与原cut物理定义
+`audit`|未改 R302 physicalCPP；独立读实际状态/原physical query schedule，不以stage或boundary完成为前门
 
 boundary保112全部far齐次模式、577网格、完整cut/stage/far129248×112读回及两个mean；没有改成阻尼响应或只算低模。它消费的是本新数值实现的stage列，来源由wrapper显式保留。
 
@@ -203,21 +203,21 @@ bounded JSON上限90000bytes。若超限，科学状态不改，但明确 `summa
 
 新launcher直接硬锁前述新header/newstage及 `ddbe` 原组件模块；该模块的原12源 closure仍完整核对。它们是来源/绑定与可能消费者的闭包，不意味着stage-only调用执行了所有组件。实际执行范围由 `component`、完整compiler/scientific命令及lifecycle记录给出。
 
-|原源|固定SHA-256|
-|---|---|
-|`geometry_20261115_native_final128_components.py`|`ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045`|
-|`geometry_20261115_native_shared_trace128.hpp`|`bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b`|
-|`geometry_20261115_native_batched_stage128.cpp`|`7c59da157746292d89c0857e7a0fa44bb590de1ae1a2e1b9cbea8ff18e006eab`|
-|`geometry_20261115_native_boundary128.cpp`|`c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96`|
-|`geometry_20261115_native_final128_packet.mjs`|`824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2`|
-|`geometry_20261115_native_physical128.hpp`|`4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35`|
-|`geometry_20261115_native_physical_final128.cpp`|`a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415`|
-|`geometry_20261115_native_trace_variation128.cpp`|`8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d`|
-|`geometry_20261115_native_trace_variation128.py`|`8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76`|
-|`geometry_20261115_native_trace_variation128_bridge.mjs`|`61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7`|
-|`geometry_20261115_native_primal128.cpp`|`1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d`|
-|`geometry_20261115_native_primal128_bridge.mjs`|`3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8`|
-|`geometry_20261115_native_persistent128.cpp`|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`|
+原源|固定SHA-256
+-|-
+`geometry_20261115_native_final128_components.py`|`ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045`
+`geometry_20261115_native_shared_trace128.hpp`|`bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b`
+`geometry_20261115_native_batched_stage128.cpp`|`7c59da157746292d89c0857e7a0fa44bb590de1ae1a2e1b9cbea8ff18e006eab`
+`geometry_20261115_native_boundary128.cpp`|`c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96`
+`geometry_20261115_native_final128_packet.mjs`|`824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2`
+`geometry_20261115_native_physical128.hpp`|`4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35`
+`geometry_20261115_native_physical_final128.cpp`|`a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415`
+`geometry_20261115_native_trace_variation128.cpp`|`8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d`
+`geometry_20261115_native_trace_variation128.py`|`8229212bb6804db7eee99ea661a490d3cced756e8a98471c09e22ad74cdb8b76`
+`geometry_20261115_native_trace_variation128_bridge.mjs`|`61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7`
+`geometry_20261115_native_primal128.cpp`|`1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d`
+`geometry_20261115_native_primal128_bridge.mjs`|`3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8`
+`geometry_20261115_native_persistent128.cpp`|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
 
 R283完整prefix为31738bytes / `fd676b38fbc83abeccf85ca6956b325d15b26425f9147e3d52d2283cd1ae4956`。本新source集合不改变前缀、原四133源、七个R302科学源、原137bridge/request/workflow或任何原容差。
 

@@ -50,14 +50,14 @@
 
 下表为六个运行／参数文件的完整 UTF-8 字节身份；本文是第七件文档。临时 `publication-files.json` 列七件准确映射，清单与文本差异是可从源重新生成的临时元数据，不作为科学输出保存。
 
-|仓库相对路径|字节|SHA256|
-|---|---:|---|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual201_ten_predictor_normal_resume.py`|56686|`874d81aeeaaaf68e4802fe8b11b4e87e334ebf27b9ed39e21e4618dd92b98c24`|
-|`topics/visible-flex-larger-amplitude/computations/root_20261116_actual201_ten_predictor_normal_resume_readout.py`|49199|`b146e743a397386613393afe807849375df4c790b1c251d1d522fc04ace8d2b4`|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual201_ten_predictor_normal_resume_temporary.py`|22890|`e07f1cf82d582d3f23bcb8964e5cec987f417ca2c27854439c0a34454ec3e87d`|
-|`topics/visible-flex-larger-amplitude/computations/actual201-returned-ten-predictor-normal-parameters.json`|23072|`4ccea87c28a79f4714169ca7a670e3fd61cbc1a7bcda3bfb8394bdd45e5451b9`|
-|`topics/visible-flex-larger-amplitude/computations/public-actual201-ten-predictor-normal-resume-request.json`|80466|`f56f97cb96ee37a53b3a5fb19e73386f53f2d6b84e5421b1485a840e358d749c`|
-|`.github/workflows/visible-larger-public-actual201-ten-predictor-normal-resume.yml`|33535|`193fa3af9e6e404858fd229cabd3075b19555f54b5ba2eeefb5d9cf6984ac7b5`|
+仓库相对路径|字节|SHA256
+-|-:|-
+`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual201_ten_predictor_normal_resume.py`|56686|`874d81aeeaaaf68e4802fe8b11b4e87e334ebf27b9ed39e21e4618dd92b98c24`
+`topics/visible-flex-larger-amplitude/computations/root_20261116_actual201_ten_predictor_normal_resume_readout.py`|49199|`b146e743a397386613393afe807849375df4c790b1c251d1d522fc04ace8d2b4`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual201_ten_predictor_normal_resume_temporary.py`|22890|`e07f1cf82d582d3f23bcb8964e5cec987f417ca2c27854439c0a34454ec3e87d`
+`topics/visible-flex-larger-amplitude/computations/actual201-returned-ten-predictor-normal-parameters.json`|23072|`4ccea87c28a79f4714169ca7a670e3fd61cbc1a7bcda3bfb8394bdd45e5451b9`
+`topics/visible-flex-larger-amplitude/computations/public-actual201-ten-predictor-normal-resume-request.json`|80466|`f56f97cb96ee37a53b3a5fb19e73386f53f2d6b84e5421b1485a840e358d749c`
+`.github/workflows/visible-larger-public-actual201-ten-predictor-normal-resume.yml`|33535|`193fa3af9e6e404858fd229cabd3075b19555f54b5ba2eeefb5d9cf6984ac7b5`
 
 新身份明确为：
 
@@ -93,12 +93,12 @@ reader 只更新当前 producer/schema/status/hash、request202标记与53件当
 
 四个原数学输入仍由既定历史 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复原文件字节：
 
-|输入角色|原字节|SHA256|
-|---|---:|---|
-|`accepted`|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|`prepared`|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|`tail_anchor`|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|`tail_config`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+输入角色|原字节|SHA256
+-|-:|-
+`accepted`|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+`prepared`|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+`tail_anchor`|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+`tail_config`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 原公开78源缓存仍由原恢复接口生成于 RUNNER_TEMP，原source身份全部保持。它与123科学pins、21支持pins、当前53消费闭包是不同层级，不能合并一个计数来省略真实来源。
 
@@ -124,16 +124,16 @@ reader 只更新当前 producer/schema/status/hash、request202标记与53件当
 
 该有限低核搜索本身不调用非线性 native/full-DN求解，不生成已接受的非零完整场。所有这类标志按原 producer范围保存；真实低三接近根也不自动支付后继112非线性场、完整J／FD和独立审计。
 
-|资源|原固定范围|
-|---|---|
-|producer与whole-child|各2400秒，含本次import/setup/初FD/搜索/末消费者|
-|原方向预算|16×8，最多128；每方向20档原alpha|
-|法向预算|每alpha最多3次更新，每更新20档|
-|终止宽限|SIGTERM后90秒，之后才强制结束并等待回收|
-|必要reader|300秒，终止宽限30秒|
-|科学step／compute job|50分钟／65分钟|
-|规则同步|原2700秒真实pull/rebase／双README变化即原停止|
-|必要正文|单份ASCII JSON最多90000字节|
+资源|原固定范围
+-|-
+producer与whole-child|各2400秒，含本次import/setup/初FD/搜索/末消费者
+原方向预算|16×8，最多128；每方向20档原alpha
+法向预算|每alpha最多3次更新，每更新20档
+终止宽限|SIGTERM后90秒，之后才强制结束并等待回收
+必要reader|300秒，终止宽限30秒
+科学step／compute job|50分钟／65分钟
+规则同步|原2700秒真实pull/rebase／双README变化即原停止
+必要正文|单份ASCII JSON最多90000字节
 
 预算只定义资源上界，不能保证128方向或末消费者会在一次 run 内付完。原有实际201就是在 final未开始时触及2400秒。202不因当前 W 已下降而缩短或跳过任何门，也不为“必须完成”延长2400秒。
 
@@ -186,13 +186,13 @@ python -u geometry_20261116_actual201_ten_predictor_normal_resume.py
 
 六份完整文本差异如下，可由两份公开正文重新生成：
 
-|临时完整diff|字节|SHA256|
-|---|---:|---|
-|`producer-relative-to-actual201.diff`|13696|`da688356fbdd8ace071f93e619b65064712efcea10d169ec1b1d1a1dab69b37e`|
-|`reader-relative-to-actual201.diff`|5588|`e5551f7e51f1ceaeb848743af1dd25e6143ef113c89c6daea23eb8c06aa8a2c4`|
-|`wrapper-relative-to-actual201.diff`|12654|`6b23ffae276a2e2da7ef9f4e2c97f22bfac930654935d1f090a6ebe0677db3c3`|
-|`recipe-relative-to-actual201.diff`|9872|`fae22aab7e1f412862b5eb646f646378e9d30ccf8efc03d4fc10c76a457836c4`|
-|`request-relative-to-actual201.diff`|23338|`850ec49c4ed986f7f00d758746281baf17b7778f5c343aeed6552ea5178cdd22`|
-|`workflow-relative-to-actual201.diff`|35023|`abbb14cf6cbfee51f7fc87ab127887c9f81792c50476e7034af8c7c9c43afe9b`|
+临时完整diff|字节|SHA256
+-|-:|-
+`producer-relative-to-actual201.diff`|13696|`da688356fbdd8ace071f93e619b65064712efcea10d169ec1b1d1a1dab69b37e`
+`reader-relative-to-actual201.diff`|5588|`e5551f7e51f1ceaeb848743af1dd25e6143ef113c89c6daea23eb8c06aa8a2c4`
+`wrapper-relative-to-actual201.diff`|12654|`6b23ffae276a2e2da7ef9f4e2c97f22bfac930654935d1f090a6ebe0677db3c3`
+`recipe-relative-to-actual201.diff`|9872|`fae22aab7e1f412862b5eb646f646378e9d30ccf8efc03d4fc10c76a457836c4`
+`request-relative-to-actual201.diff`|23338|`850ec49c4ed986f7f00d758746281baf17b7778f5c343aeed6552ea5178cdd22`
+`workflow-relative-to-actual201.diff`|35023|`abbb14cf6cbfee51f7fc87ab127887c9f81792c50476e7034af8c7c9c43afe9b`
 
 本地仅进行了原源读取、精确字符串修改、JSON字段比较、完整SHA与逐字方法正文比较；没有import、AST、compile、fixture或科学数值执行。原Actions内源码语法步骤仍在原workflow，不另造审核门。本次不创建Gitref、commit或dispatch；主控唯一发布。当前没有202 run/job、输出SHA或科学结论，不预填R439。源与参数一旦正式执行，全部当前结果及未付范围以真实Actions必要读回为准。

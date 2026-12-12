@@ -103,20 +103,20 @@ s_c+f+h=\frac{586260585092581685}{576460752303423488}.$$
 
 以下文件都在仓库外，统一前缀为 `parallel-model-hold-`：
 
-| 报告后缀 | SHA256 |
-|---|---|
-| `cell498-gram.json` | `0f2f7ca757c88d08fd67eaa12c859bdc173536bacc05568d8d72c0fd92f7a6be` |
-| `cell498-nodes.json` | `09eb629131e891319c4e55caf76807d902fac890d2965e0d4e839d617d9ab743` |
-| `cell626-piece0-gram.json` | `2f365008abe4645f179d7e74fa29529b6593f46d48af3b32112ac72cd9417f7a` |
-| `cell626-piece0-nodes.json` | `74c82458631d372a8b5c774efbab25093a9227d3be0cc45276ff27a5cc730872` |
-| `cell626-piece1-gram.json` | `c6c97dcfb101c70072295c10f770c848c66e1f931fb82266c7c7625cd40a7c74` |
-| `cell626-piece1-nodes.json` | `13bcc3e3d828cc45bbce053f735a349c3d22b7d71fb3a89b1fdfd809571bdce3` |
-| `cell1905-piece0-gram.json` | `6d98ccf624b7624fa0529d06230b44b18f62ff457231cc356b4dab98e5efcfae` |
-| `cell1905-piece0-nodes.json` | `1df8b289fd7f2cfe43142853a4b7a6997f80f0aa9cd81599068e431876ace0e1` |
-| `cell1905-piece1-gram.json` | `48e452f3179ad00f04997cdd05981be9dad33830fe0d63039bf3956f82a50a59` |
-| `cell1905-piece1-nodes.json` | `61afbd7c80cbe11b974cd582f3b3ed34dc32285a45dffd62718e77e9e1a2bcc8` |
-| `cell2097-gram.json` | `a96d3033da779ad5dc9cda70c655e1befe4a5669cf81b29afdef2ed7d1a2eee8` |
-| `cell2097-nodes.json` | `afe5284f7c19fcf236959aec3843bd8a31f4cd7cf7e37ee79e408951e4a5612f` |
+报告后缀|SHA256
+-|-
+`cell498-gram.json`|`0f2f7ca757c88d08fd67eaa12c859bdc173536bacc05568d8d72c0fd92f7a6be`
+`cell498-nodes.json`|`09eb629131e891319c4e55caf76807d902fac890d2965e0d4e839d617d9ab743`
+`cell626-piece0-gram.json`|`2f365008abe4645f179d7e74fa29529b6593f46d48af3b32112ac72cd9417f7a`
+`cell626-piece0-nodes.json`|`74c82458631d372a8b5c774efbab25093a9227d3be0cc45276ff27a5cc730872`
+`cell626-piece1-gram.json`|`c6c97dcfb101c70072295c10f770c848c66e1f931fb82266c7c7625cd40a7c74`
+`cell626-piece1-nodes.json`|`13bcc3e3d828cc45bbce053f735a349c3d22b7d71fb3a89b1fdfd809571bdce3`
+`cell1905-piece0-gram.json`|`6d98ccf624b7624fa0529d06230b44b18f62ff457231cc356b4dab98e5efcfae`
+`cell1905-piece0-nodes.json`|`1df8b289fd7f2cfe43142853a4b7a6997f80f0aa9cd81599068e431876ace0e1`
+`cell1905-piece1-gram.json`|`48e452f3179ad00f04997cdd05981be9dad33830fe0d63039bf3956f82a50a59`
+`cell1905-piece1-nodes.json`|`61afbd7c80cbe11b974cd582f3b3ed34dc32285a45dffd62718e77e9e1a2bcc8`
+`cell2097-gram.json`|`a96d3033da779ad5dc9cda70c655e1befe4a5669cf81b29afdef2ed7d1a2eee8`
+`cell2097-nodes.json`|`afe5284f7c19fcf236959aec3843bd8a31f4cd7cf7e37ee79e408951e4a5612f`
 
 从仓库根执行，`WORK` 为仓库外工作目录。完整 aa1 输入沿已发表 hold C² 拼接源 `5f0390f9...` 再生，不需把 raw 入库。
 

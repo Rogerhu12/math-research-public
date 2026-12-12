@@ -25,15 +25,15 @@ The workflow retains the existing single push trigger on that **computations req
 
 The parent is the completed **actual request-84** optimization output, not the old actual79 input:
 
-| Item | Required original identity |
-|---|---|
-| Parent public run | `43666177645` |
-| Parent source | `39799fc1a52b91629b3deed3b4fb45e29ae7b6e7` |
-| Public directory | `notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm` |
-| `warm-001.json.gz` | `4880394` bytes; `fead4e7b8c1c78b62c8adef0d122a09ea12e7e3a94b0586ba2e59a63c3b429af` |
-| Original decoded `driver-status.json` | `2620898` bytes; `8ad4ae64ccf4a84106a22db9f60c3abedfe4efae67d467b59aa6c06480b9bbde` |
-| Published `driver-status.json.gz` | `305169` bytes; `bbd61744b2457b40654573460fbd25433f406f3a41d79bbae4fd3f56e5a65d38` |
-| Parent schema | `exact-constraint-twenty-five-query-condensed-complete-H-warm-v1` |
+Item|Required original identity
+-|-
+Parent public run|`43666177645`
+Parent source|`39799fc1a52b91629b3deed3b4fb45e29ae7b6e7`
+Public directory|`notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm`
+`warm-001.json.gz`|`4880394` bytes; `fead4e7b8c1c78b62c8adef0d122a09ea12e7e3a94b0586ba2e59a63c3b429af`
+Original decoded `driver-status.json`|`2620898` bytes; `8ad4ae64ccf4a84106a22db9f60c3abedfe4efae67d467b59aa6c06480b9bbde`
+Published `driver-status.json.gz`|`305169` bytes; `bbd61744b2457b40654573460fbd25433f406f3a41d79bbae4fd3f56e5a65d38`
+Parent schema|`exact-constraint-twenty-five-query-condensed-complete-H-warm-v1`
 
 The workflow checks both warm size/SHA and original status size/SHA. If the published gzip alias is used, its exact size/SHA is checked before transparent decompression. If both status aliases are present, the decompressed bytes must be identical. The original status is copied without JSON reserialization into the temporary `parent84/` directory. The saved restore receipt records the exact transport and decoded identities.
 
@@ -45,12 +45,12 @@ No mathematical, response or observer source changes. All **55** request source 
 
 The four current entry sources remain:
 
-| Source | SHA-256 |
-|---|---|
-| `geometry_20261114_twenty_five_query_domain_operator.py` | `55fe72b1bad9cf3ee26b1d29a1a6cefb7f0f62f2570d7703bb8f3dfcd01b2260` |
-| `geometry_20261114_twenty_five_query_condensed_warm.py` | `5dbd5948f815a1fcf4eaf2a08f7d130407ce52c96b25240738d26c6476b48b0c` |
-| `geometry_20261114_twenty_five_query_condensed_response.py` | `8d55ce7f29520318db39de5dcdb0790cdce43452dc29085ec26cbfe042dfa75d` |
-| `geometry_20261114_twenty_five_query_collocation_observer_warm.py` | `be6815071387c34fb25b4f064508af2ab65691bba4ff512d1fa999236a1f4d55` |
+Source|SHA-256
+-|-
+`geometry_20261114_twenty_five_query_domain_operator.py`|`55fe72b1bad9cf3ee26b1d29a1a6cefb7f0f62f2570d7703bb8f3dfcd01b2260`
+`geometry_20261114_twenty_five_query_condensed_warm.py`|`5dbd5948f815a1fcf4eaf2a08f7d130407ce52c96b25240738d26c6476b48b0c`
+`geometry_20261114_twenty_five_query_condensed_response.py`|`8d55ce7f29520318db39de5dcdb0790cdce43452dc29085ec26cbfe042dfa75d`
+`geometry_20261114_twenty_five_query_collocation_observer_warm.py`|`be6815071387c34fb25b4f064508af2ab65691bba4ff512d1fa999236a1f4d55`
 
 The mathematical source already supports its own twenty-five-query schema. Its first-parent `ACTUAL79_*` constants remain unchanged for the initial older-schema branch; the own-schema branch instead binds the actual new warm/status arguments. Frozen `initial_actual79_*` and query-introduction metadata retain their historical meaning. The new request explicitly records `same_schema_parent=true`, `new_queries_added=false`, `added_query=null` and preserves the first-introduction history rather than rewriting it to pretend a new query was added.
 

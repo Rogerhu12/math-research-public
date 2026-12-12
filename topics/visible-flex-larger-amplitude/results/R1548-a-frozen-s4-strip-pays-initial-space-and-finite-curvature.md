@@ -161,12 +161,12 @@ $$
 $$
 Its interval tests check both diagonal entries and the determinant. They therefore bound both principal curvatures everywhere on each whole cell. The support is enclosed directly as $(z-xp-yq)/\sqrt w$. All arithmetic enclosing these quantities uses 128-bit Arb balls; the accepted inequalities are strict.
 
-| Partition | Initial closed cells | Final accepted cells | Largest subdivision depth | Directed support lower bound | Directed outward upper bound |
-|---|---:|---:|---:|---:|---:|
-| 0 | 36 | 715 | 9 | $.506922845728$ | $.001461996556$ |
-| 1 | 36 | 357 | 6 | $.513966882601$ | $.001436812474$ |
-| 2 | 36 | 528 | 8 | $.498490792699$ | $.000354707505$ |
-| 3 | 36 | 845 | 9 | $.494640560355$ | $.000718682999$ |
+Partition|Initial closed cells|Final accepted cells|Largest subdivision depth|Directed support lower bound|Directed outward upper bound
+-|-:|-:|-:|-:|-:
+0|36|715|9|$.506922845728$|$.001461996556$
+1|36|357|6|$.513966882601$|$.001436812474$
+2|36|528|8|$.498490792699$|$.000354707505$
+3|36|845|9|$.494640560355$|$.000718682999$
 
 All four parts finished with no pending or unresolved cell. The 144 root rectangles cover the whole closed positive rectangle, and the 2,445 accepted closed descendants cover those roots. Evenness gives the other three quadrants without changing curvature, centered support, or outward height. $C^2$ agreement across every partition boundary includes the axes and outer seams.
 

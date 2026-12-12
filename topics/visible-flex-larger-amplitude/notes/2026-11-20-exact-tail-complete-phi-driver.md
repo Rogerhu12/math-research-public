@@ -10,10 +10,10 @@
 
 新源放在 `scripts/resume_20261120/`：
 
-| 源文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `fullclosed_gauss_exact_tail_inequality_qp.py` | 44585 | `b1b0725acffde7958d9a4ad245057ea243d4319bde15bd9a7778ade3b0f844e8` |
-| `launch_full_phi_exact_tail_actions.py` | 8415 | `c9ba1d73db3e3608dffa1dbc9aeeda2a355d2ff4c2b9fc8eed2140c985869ec7` |
+源文件|字节数|SHA256
+-|-:|-
+`fullclosed_gauss_exact_tail_inequality_qp.py`|44585|`b1b0725acffde7958d9a4ad245057ea243d4319bde15bd9a7778ade3b0f844e8`
+`launch_full_phi_exact_tail_actions.py`|8415|`c9ba1d73db3e3608dffa1dbc9aeeda2a355d2ff4c2b9fc8eed2140c985869ec7`
 
 依赖工厂当前完整源码 SHA256 为 `2e0219c50543d859a9c649553bc4dde863df24daab26ffa75e5112baa4a90216`；运行时再次记录实际 factory/source/input SHA。它的接口和 scalar carrier 误差范围由相应工厂说明完整给出。
 
@@ -31,16 +31,16 @@ $$
 
 全部旧自由变量和原 $a\rho$ 分母保留；$\lambda$ 不是此次 QP 的未知量。新报告使用 `original_free_coordinates_preserved`，不把旧物理仿射空间称为不变。
 
-| 消费处 | 实际绑定 |
-|---|---|
-| 全部原节点/中点及 Gauss 行的 residual/Jv/VJP | `ctx.create_pair` 返回的 observed 对象 |
-| 构造 coarse $B/B^T$ 的原节点模板 | 同一 `ctx.create_pair` 返回的 native 对象 |
-| 全观察网格位置、速度和二阶导数 | context-owned `six_jets`，含 $k,k_s,k_{ss}$ |
-| 几何 working rows 的 stage 场 | `geometry_module.fields_block = exact_tail.fields_block_observed` |
-| 全部永久任意点真读、曲率/半径 cotangent | `exact_tail.point_adapter(original_point_module)` 的隔离命名空间 |
-| 物理高度方向 | native 的新 `_lift_scalar` 给出 $B_H=(q_Z=b-h_\lambda,H=1)$ |
-| 同范数 coarse 白化 | 用该实际 $B_H$ 的 `PhysicalHeight` 与原完整 DI/角尺度 |
-| 接受点与终态 NPZ | `ctx.bundle_arrays(problem,x)` 加本次源与 profile SHA |
+消费处|实际绑定
+-|-
+全部原节点/中点及 Gauss 行的 residual/Jv/VJP|`ctx.create_pair` 返回的 observed 对象
+构造 coarse $B/B^T$ 的原节点模板|同一 `ctx.create_pair` 返回的 native 对象
+全观察网格位置、速度和二阶导数|context-owned `six_jets`，含 $k,k_s,k_{ss}$
+几何 working rows 的 stage 场|`geometry_module.fields_block = exact_tail.fields_block_observed`
+全部永久任意点真读、曲率/半径 cotangent|`exact_tail.point_adapter(original_point_module)` 的隔离命名空间
+物理高度方向|native 的新 `_lift_scalar` 给出 $B_H=(q_Z=b-h_\lambda,H=1)$
+同范数 coarse 白化|用该实际 $B_H$ 的 `PhysicalHeight` 与原完整 DI/角尺度
+接受点与终态 NPZ|`ctx.bundle_arrays(problem,x)` 加本次源与 profile SHA
 
 固定的 $k$ 没有独立自由变量方向，因此 Jv/VJP 和点 cotangent 只需要前六 scalar 列 $(h,h_s,h_{ss},f,f_s,f_{ss})$。但所有基场必须含 $k_s$，所有几何读出必须含 $k,k_{ss}$；否则 Gram 微分和曲率会针对另一个场。新 driver 没有只更换 residual。
 

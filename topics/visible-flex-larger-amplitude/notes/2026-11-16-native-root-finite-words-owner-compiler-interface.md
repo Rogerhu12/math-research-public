@@ -12,12 +12,12 @@ R535针对R509的先行owner重复计算；R532/R534后置同DN模型另立真�
 
 ## 2. 文件身份
 
-| 正式文件 | bytes | SHA256 |
-|---|---:|---|
-| computations/root_20261116_native_root_finite_words.hpp | 7102 | 6706eae670bf5746eb42d194bd456d290c290d451ddc52d80359d0263f90e7cc |
-| computations/root_20261116_native_root_finite_words.py | 10892 | 1c99623e2cd63d0a4700011c96e5054645cf7dd8ee5cf3357f0c77d1727026db |
-| notes/R535-native-root-finite-words-complete-source-plan.json | 10232 | f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b |
-| results/R535-original128-local-finite-root-words-and-real-compiler-hook.md | 17788 | 564379516762900d03ea7b743905bbf113f45286ca6a1df1deb0f0562f42bcd3 |
+正式文件|bytes|SHA256
+-|-:|-
+computations/root_20261116_native_root_finite_words.hpp|7102|6706eae670bf5746eb42d194bd456d290c290d451ddc52d80359d0263f90e7cc
+computations/root_20261116_native_root_finite_words.py|10892|1c99623e2cd63d0a4700011c96e5054645cf7dd8ee5cf3357f0c77d1727026db
+notes/R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b
+results/R535-original128-local-finite-root-words-and-real-compiler-hook.md|17788|564379516762900d03ea7b743905bbf113f45286ca6a1df1deb0f0562f42bcd3
 
 接口自身身份由外部publication metadata登记，无自引用。两份生成CPP只作本次工作目录的include依赖，不收入Git或另作旧standalone请求入口：
 
@@ -30,12 +30,12 @@ R535针对R509的先行owner重复计算；R532/R534后置同DN模型另立真�
 
 adapter的HERE必须是真正公开checkout内本课题computations目录。必须保留四份原源：
 
-| basename | bytes | SHA256 |
-|---|---:|---|
-| geometry_20261115_native_primal128.cpp | 23890 | 1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d |
-| geometry_20261115_native_trace_variation128.cpp | 34622 | 8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d |
-| geometry_20261115_native_persistent128.cpp | 22364 | 7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd |
-| geometry_20261115_native_persistent128.py | 43371 | 767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322 |
+basename|bytes|SHA256
+-|-:|-
+geometry_20261115_native_primal128.cpp|23890|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d
+geometry_20261115_native_trace_variation128.cpp|34622|8c40b4c7ed214a16afd06cd0157bf861822cb217a72bd0117bbed7f2c954204d
+geometry_20261115_native_persistent128.cpp|22364|7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd
+geometry_20261115_native_persistent128.py|43371|767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322
 
 其余原packet launcher、bridge、R273、captured-band等PINS与所有原完整输入来源也必须由未来完整request保留。本模块不以这四项冒全部336或356来源闭包。
 

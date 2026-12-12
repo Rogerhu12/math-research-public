@@ -16,12 +16,12 @@
 
 所有时间结点系数共同进入自然左端、右端零导数的三次样条；每个正结点及中点都进入同一个Gauss–Newton正规方程。原初g的正交标架测三行真实Gram，面积屏障及真单位法向四方向曲率惩罚可变，但最终独立报告整主曲率。每方向增量在实际训练点限制欧位移.045、原标架切向变动.23，九次原标量回溯，原CG上限160/rtol.0002/damping.0015。此限制是新算法的原步长定义，未删旧预算，也未声称它构成全局收敛。
 
-|原阶段|ns/nv|积分阶|时间区间|原迭代|独查ns/nv/阶/相|
-|---|---|---:|---:|---:|---|
-|每个六初值|20/8|8|2|4|27/11/12/7|
-|两族各细化1|28/12|10|4|7|37/15/14/17|
-|两族各细化2|38/16|12|8|8|49/19/16/33|
-|两族各细化3|50/20|16|16|9|65/25/20/65|
+原阶段|ns/nv|积分阶|时间区间|原迭代|独查ns/nv/阶/相
+-|-|-:|-:|-:|-
+每个六初值|20/8|8|2|4|27/11/12/7
+两族各细化1|28/12|10|4|7|37/15/14/17
+两族各细化2|38/16|12|8|8|49/19/16/33
+两族各细化3|50/20|16|16|9|65/25/20/65
 
 两族各自择优并保全4/8/16，合12完整stage。每族最后同一点再以定义积分阶20读取65相，并加入七原mesh相；保整闭拓扑、每点真二jet、两侧中央/桥内/卷/帽缝、宽0/.003/.01的真实normal→polar与三半径polar→Cartesian过渡、全三Gram、主曲率、双有向法弦、接触候选、直径、held、体积/中心矩。两个索引和14个压缩PLY整身份各对应自身全点。原系数与完整网格仅留runner，不上传raw/Release/artifact；完整源、参数、逻辑报告和整身份公开保留。
 
@@ -29,18 +29,18 @@
 
 完整清单[run46-complete-preloaded-bridge-source-and-launch-delivery.json](../computations/run46-complete-preloaded-bridge-source-and-launch-delivery.json)为25758B/SHA256 80d1e7580a38c673644ea5a143066dca5c2c40574efe238794b68233f5150d0f/Git e7616b0ccd4ce7959c6ec33a8f931c531e84067c，列13科学物理输入（5新+8完整父）、4共享控制父、所有源/参数/observer/workflow的path/bytes/SHA256/Git。root已全文读各新源，参数文件与清单/请求完整对象逐项相同，现有父身份按新main保留；这只是源码和参数核对，未加fixture、微基准或科学准入。
 
-|新文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|results/R770-shortened-rigid-caps-and-compensated-two-edge-bridge.md|10293|a62de7ad629ac19ebd5f12223b06287e25f8d4d6e8d0e69caaeb18836d79d271|c584d63572ea48152cd497056f81b418c6f97bcc|
-|scripts/resume_20261126/r770_compensated_negative_bridge_two_jets.py|13504|572f640a935cf10d64c8f0c828002eac18497d2ea5c32298980c45530f33c8c7|0c8ca6ed7f515d0f3ac9856f4eaffb013f285eb9|
-|scripts/resume_20261128/bent_preloaded_bridge_phase.py|11469|9a32455ae600332b62f7cba3619e641d13f19bfaf0a0f9c509559274c8b1db62|2d8d324083fcc8d44b681f1654dfcfb7cd2ec2bc|
-|scripts/resume_20261128/bent_preloaded_bridge_fields.py|5037|c37e7f9455cb4a2caffaff3bbbc8614ea389a8b86b709c897e9b628332d7f67f|802a18ae4062caca6c1b1c26ccadf85a5e6abb19|
-|scripts/resume_20261128/bent_preloaded_bridge_system.py|5861|507c6a8036b9a86b32b3477a0b7f7622382f134239f47d82a5758f598b1d23ba|bd32e670fcc15c8dee95d4ff846d18053dacbe8a|
-|computations/bent-preloaded-bridge-phase-design-v1.json|4156|4c9a47a7421c5ea95c8313067c65280a9dd6ee190b8477dc82e3eb534ff4c962|cad4cabce135402a0e6562122a2806523e150098|
-|scripts/resume_20261128/closed_body_mesh_r767_terminal.py|9070|2d7b3ffaeb67caf1e1962436b53608e79ffaca9c1c219d9909c3282e34b47720|9a3f96430485a976f6caf2ff7873b8cad035741b|
-|scripts/resume_20261128/observe_bent_preloaded_bridge_search.py|1536|61ebcf6289aeb241cc80357cad1cab9371923c2a6094dd8f3979a122ea3e75ac|a65bf8db700d208f1ae39050410c52c0b0e7e992|
-|.github/workflows/visible-larger-run46-preloaded-bridge.yml|3957|2f1feedd74f1265accc101f1455d9b711e17309bda5734c273c04889dc861fe8|f13688651255944b0c194c9c373a242083946d02|
-|computations/run46-preloaded-bridge-request.json|19444|3636ef2ef67f667df6c636c833787157bd1a4e015384c9d7ba2dc46a53e2c244|7f85f40d968b2fa8b1d246511cece943126b13f0|
+新文件|bytes|SHA256|Git blob
+-|-:|-|-
+results/R770-shortened-rigid-caps-and-compensated-two-edge-bridge.md|10293|a62de7ad629ac19ebd5f12223b06287e25f8d4d6e8d0e69caaeb18836d79d271|c584d63572ea48152cd497056f81b418c6f97bcc
+scripts/resume_20261126/r770_compensated_negative_bridge_two_jets.py|13504|572f640a935cf10d64c8f0c828002eac18497d2ea5c32298980c45530f33c8c7|0c8ca6ed7f515d0f3ac9856f4eaffb013f285eb9
+scripts/resume_20261128/bent_preloaded_bridge_phase.py|11469|9a32455ae600332b62f7cba3619e641d13f19bfaf0a0f9c509559274c8b1db62|2d8d324083fcc8d44b681f1654dfcfb7cd2ec2bc
+scripts/resume_20261128/bent_preloaded_bridge_fields.py|5037|c37e7f9455cb4a2caffaff3bbbc8614ea389a8b86b709c897e9b628332d7f67f|802a18ae4062caca6c1b1c26ccadf85a5e6abb19
+scripts/resume_20261128/bent_preloaded_bridge_system.py|5861|507c6a8036b9a86b32b3477a0b7f7622382f134239f47d82a5758f598b1d23ba|bd32e670fcc15c8dee95d4ff846d18053dacbe8a
+computations/bent-preloaded-bridge-phase-design-v1.json|4156|4c9a47a7421c5ea95c8313067c65280a9dd6ee190b8477dc82e3eb534ff4c962|cad4cabce135402a0e6562122a2806523e150098
+scripts/resume_20261128/closed_body_mesh_r767_terminal.py|9070|2d7b3ffaeb67caf1e1962436b53608e79ffaca9c1c219d9909c3282e34b47720|9a3f96430485a976f6caf2ff7873b8cad035741b
+scripts/resume_20261128/observe_bent_preloaded_bridge_search.py|1536|61ebcf6289aeb241cc80357cad1cab9371923c2a6094dd8f3979a122ea3e75ac|a65bf8db700d208f1ae39050410c52c0b0e7e992
+.github/workflows/visible-larger-run46-preloaded-bridge.yml|3957|2f1feedd74f1265accc101f1455d9b711e17309bda5734c273c04889dc861fe8|f13688651255944b0c194c9c373a242083946d02
+computations/run46-preloaded-bridge-request.json|19444|3636ef2ef67f667df6c636c833787157bd1a4e015384c9d7ba2dc46a53e2c244|7f85f40d968b2fa8b1d246511cece943126b13f0
 
 公开ubuntu-latest、Python3.12.14/numpy2.3.5/scipy1.17.0、原4CPU/16GB；每数值库一线程。workflow超时360min是公共原资源上限，控制不额外切断child。触发提交固定所有科学和控制文件，2700s真正pull/rebase只推进规则/发表工作树，每次双README查差异即遵守；结果普通推遇NFF立即pull/rebase循环。marker为run46-preloaded-bridge。完整请求actual全null直到真实返回；程序成功也不产生精确度量/全相法管证书。
 
@@ -71,15 +71,15 @@ ROOT固定读 `47343a9ff8277efcd0d2d9a522ce328b14133d3a` 的16个完整逻辑文
 
 两个终段都按原65相与7指定mesh时刻并集做69/69完整测量、69份细报告及7/7真正PLY.GZ闭网，errors=[]。每网22916顶点、45828三角、68742边、1组件、Euler=2、无缺双incident边/定向冲突、零零面积triangle。全faces i32身份 `de1b7f60238d7401cb30a7709cd09393f248d92683fa90e475110b1890ccf779`；完整14网字节/SHA256和每时刻顶点hash都保两index，raw未通过API取回或重复发布。
 
-|同点终段有限量|non_even|even|
-|---|---:|---:|
-|69相全Gram算子峰|1.426950971540192|1.4219372085533144|
-|69相主曲率绝对峰|883724.3665781836|36017.07835596919|
-|全对有序逆法球弦峰|8354.736458596884|7364.684888385221|
-|69相直径峰|2.336740715823402|2.3366303212729505|
-|69相finite-mesh Hausdorff下界峰|.5809006534240537|.5998040163978433|
-|疑似额外三角接触对峰|568|474|
-|全六jet接缝峰|2.8203280999412093e-10|2.816728379290958e-10|
+同点终段有限量|non_even|even
+-|-:|-:
+69相全Gram算子峰|1.426950971540192|1.4219372085533144
+69相主曲率绝对峰|883724.3665781836|36017.07835596919
+全对有序逆法球弦峰|8354.736458596884|7364.684888385221
+69相直径峰|2.336740715823402|2.3366303212729505
+69相finite-mesh Hausdorff下界峰|.5809006534240537|.5998040163978433
+疑似额外三角接触对峰|568|474
+全六jet接缝峰|2.8203280999412093e-10|2.816728379290958e-10
 
 同点65相独立stage10最坏Gram1.4230741971在end−、t1.055378782065321、u1.9521663103256524、v.33；K394174.5057在end+、tπ/4、u3.85391350703255、v.33，最小相对面积.00488938。even stage11的K253690.2866和相对面积.00628931在另一end−地址；整网不同空间采样的K峰不同，不能相互挑小值。终段area_density_min约.00036是未归一物理面积密度，不能与stage相对面积混为同量。
 

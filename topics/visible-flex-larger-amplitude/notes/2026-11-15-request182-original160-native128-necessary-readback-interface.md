@@ -12,12 +12,12 @@
 
 ## 2. 四件冻结文件
 
-| 目标路径 | 字节 / SHA256 | Git blob |
-|---|---|---|
-| computations/root_20261115_read_actual160_native128_necessary.py | 77510 / `1536a01102f2c6620adbb43c0b8e1708bd57e194961079f0aa3016a152629c28` | `546459ea55109dc51366e955cebc5d0273964b91` |
-| computations/public-actual160-native128-necessary-readback-request.json | 12054 / `378d9707f46e03d2247eff9294fd3a9b0ae25abd1ea2389c12ba73719fc1fc0c` | `a30871cc96c30da337c43c0d8987ecee72ff3ff7` |
-| .github/workflows/visible-larger-public-actual160-native128-necessary-readback.yml | 8336 / `d6bf649a6e46bdaed4c07a18f7dfaec18fe2f89756ab1b8b6d7ada88ebf46ca6` | `f6f15b5f856c5f28bacb2e047949539782c8bab6` |
-| notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md | 本完整接口 | 交付回执给出 |
+目标路径|字节 / SHA256|Git blob
+-|-|-
+computations/root_20261115_read_actual160_native128_necessary.py|77510 / `1536a01102f2c6620adbb43c0b8e1708bd57e194961079f0aa3016a152629c28`|`546459ea55109dc51366e955cebc5d0273964b91`
+computations/public-actual160-native128-necessary-readback-request.json|12054 / `378d9707f46e03d2247eff9294fd3a9b0ae25abd1ea2389c12ba73719fc1fc0c`|`a30871cc96c30da337c43c0d8987ecee72ff3ff7`
+.github/workflows/visible-larger-public-actual160-native128-necessary-readback.yml|8336 / `d6bf649a6e46bdaed4c07a18f7dfaec18fe2f89756ab1b8b6d7ada88ebf46ca6`|`f6f15b5f856c5f28bacb2e047949539782c8bab6`
+notes/2026-11-15-request182-original160-native128-necessary-readback-interface.md|本完整接口|交付回执给出
 
 前序纯日志读回实现为 request176r2，发布 source `48e55d2e0f6f07405c216b5417ef97844654124e`。本次复用其官方 API／HTTPS redirect／只在环境中传递 token／原数值 JSON token 按字面保存的路径，改为真实160 owner 与四组件协议；不是将165结果改标签。
 
@@ -36,16 +36,16 @@ python -u root_20261115_read_actual160_native128_necessary.py
 
 新 request 明列八个原小文本，全部从原160 source 亲读并核 SHA。工作流稀疏恢复新 source/request 加这八件；Actions 预检与入口分别核其 bytes/SHA，原七个程序又与原160 request 的 source map 逐项相等。它们只被读作来源证据，不被导入或编译：
 
-| 原文本 | 字节 / SHA256 |
-|---|---|
-| `geometry_20261115_native_operator_qualified_v2_final128_same_job.py` | 41364 / `024a3c67ada93c908d86c68c4ba0326270d81d314a9c154439f5fc42266b8d2d` |
-| `geometry_20261115_native_persistent128.py` | 43371 / `767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322` |
-| `geometry_20261115_native_persistent128_probe.py` | 17879 / `2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107` |
-| `geometry_20261115_native128_qualified_json_components_v2.py` | 17484 / `5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf` |
-| `geometry_20261115_native_operator_final128.py` | 21548 / `a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef` |
-| `geometry_20261115_native_persistent128.cpp` | 22364 / `7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd` |
-| `geometry_20261115_native_trace122_probe.py` | 26740 / `05ad668da4bec72cedb0fa2f14d4c59a7ab99a280c47b137c94a5fafcf99105f` |
-| `public-native-operator-qualified-v2-final128-request.json` | 37592 / `cfa6fe343d227a98a3a755263ea7302ad7f3437f71adc82effd5a639d88ee697` |
+原文本|字节 / SHA256
+-|-
+`geometry_20261115_native_operator_qualified_v2_final128_same_job.py`|41364 / `024a3c67ada93c908d86c68c4ba0326270d81d314a9c154439f5fc42266b8d2d`
+`geometry_20261115_native_persistent128.py`|43371 / `767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322`
+`geometry_20261115_native_persistent128_probe.py`|17879 / `2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107`
+`geometry_20261115_native128_qualified_json_components_v2.py`|17484 / `5e68f581d75f3a9fe61acadd016f8c7b6f3bcec245fb39b342a3fecdd0b267bf`
+`geometry_20261115_native_operator_final128.py`|21548 / `a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`
+`geometry_20261115_native_persistent128.cpp`|22364 / `7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
+`geometry_20261115_native_trace122_probe.py`|26740 / `05ad668da4bec72cedb0fa2f14d4c59a7ab99a280c47b137c94a5fafcf99105f`
+`public-native-operator-qualified-v2-final128-request.json`|37592 / `cfa6fe343d227a98a3a755263ea7302ad7f3437f71adc82effd5a639d88ee697`
 
 每个官方日志原字节在解析前加入完整 SHA256；统计真实 bytes、物理行数、是否到达 EOF，以及若有 Content-Length 的全字节相等。只在解析视图中去掉每个物理行开头的一个 UTF8 BOM、时间戳和已有 `NATIVE_PERSISTENT128 ` marker。原 SHA 不去 BOM、不改 LF；原 watcher 的 `marker/record` 嵌套对象同样识别。Actions 的青色命令回显不被当作已执行错误文本。
 

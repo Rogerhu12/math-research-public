@@ -26,14 +26,14 @@
 
 第 61 轮仅处理明确的一次请求，故其 scope 中有以下真实限制：
 
-| 第 61 轮固定项 | 多请求对象必须保留的真实身份 |
-|---|---|
-| `native_call=1` | 原 worker 每个实际协议请求的正整数 `call` |
-| 闭包抓取第一个 H，`spec.fresh_request.height` | 当前 request 的完整 112 模态 H |
-| 固定 target/σ 的 SHA | 本次原 solve 实际产生的 target/σ；同 call 内不改，下一个 call 可变 |
-| 全局 `iteration-000` 路径 | `call-0001/iteration-000` 等独立目录 |
-| 每个 `it=0` 都核 actual59 状态 | 只首次 bootstrap 的 `it=0` 核 literal anchor 初猜；其后使用原 predictor/fallback 的实际状态 |
-| actual59 选中态来源 | 真正完成的第 61 轮原 response 的显式实际 receipt |
+第 61 轮固定项|多请求对象必须保留的真实身份
+-|-
+`native_call=1`|原 worker 每个实际协议请求的正整数 `call`
+闭包抓取第一个 H，`spec.fresh_request.height`|当前 request 的完整 112 模态 H
+固定 target/σ 的 SHA|本次原 solve 实际产生的 target/σ；同 call 内不改，下一个 call 可变
+全局 `iteration-000` 路径|`call-0001/iteration-000` 等独立目录
+每个 `it=0` 都核 actual59 状态|只首次 bootstrap 的 `it=0` 核 literal anchor 初猜；其后使用原 predictor/fallback 的实际状态
+actual59 选中态来源|真正完成的第 61 轮原 response 的显式实际 receipt
 
 far Robin graph、原 geometry、原 profiles、原 integration grid、gains 和原科学 source 仍随同一个 immutable native 对象固定。本接口不全局改 `linearSteps`、steps、远端门或残差尺度公式。
 
@@ -170,12 +170,12 @@ Python 外部 `.solve` 继续让原 client 决定真实 native response 是否�
 
 四份运行源码的最终身份如下。前两份在 `/tmp/current576-live-multi/`，后两份在 `/tmp/current576-live-adapter/`，由 root 复制到本题 `computations/` 后统一提交；原第 61 轮四源不修改。
 
-| 文件 | UTF-8 字节数 | SHA256 |
-|---|---:|---|
-| `geometry_20261114_current576_live_tail_client.py` | 26,175 | `c9f3377748480d4905a32f7f858e2b9a5bcb8a697b7b7806ffc409e635ed1189` |
-| `geometry_20261114_current576_live_tail_client_hook.mjs` | 44,032 | `7e83b398fe0f8a8801700d50c640b1e97bc185ec07627468f94fc54de61a58f5` |
-| `exact_20261114_live_current576_damped_system.py` | 28,963 | `9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a` |
-| `exact_20261114_live_current576_damped_chain_qr.py` | 21,688 | `ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f` |
+文件|UTF-8 字节数|SHA256
+-|-:|-
+`geometry_20261114_current576_live_tail_client.py`|26,175|`c9f3377748480d4905a32f7f858e2b9a5bcb8a697b7b7806ffc409e635ed1189`
+`geometry_20261114_current576_live_tail_client_hook.mjs`|44,032|`7e83b398fe0f8a8801700d50c640b1e97bc185ec07627468f94fc54de61a58f5`
+`exact_20261114_live_current576_damped_system.py`|28,963|`9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a`
+`exact_20261114_live_current576_damped_chain_qr.py`|21,688|`ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f`
 
 截至冻结，两份新运行源码只做了 AST、Node 语法和纯字符串变换检查；没有导入 numerical module、实例化 native constructor 或执行任何 RHS/J/ODE/QR/native 计算。exact agent 的两个子源只做源码/AST核；其数学 QR engine、整数 kernel 和原 raw-array 读出方法保持冻结来源。
 

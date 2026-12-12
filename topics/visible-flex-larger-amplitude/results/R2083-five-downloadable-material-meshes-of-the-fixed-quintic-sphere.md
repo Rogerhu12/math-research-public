@@ -2,13 +2,13 @@
 
 **Five closed, embedded triangulated spheres have been generated and checked.** Each PLY uses the same ordered material vertices and outward triangles at $t=0,1/4,1/2,3/4,1$. The package includes exact material ring labels, per-file SHA-256 checksums, and the shared triangle-connectivity checksum. Open the PLY files directly in MeshLab or Blender. Corresponding vertex IDs can be used as shape keys. [Download the five meshes and validation](https://github.com/Rogerhu12/math-research-public/actions/runs/48834312429/artifacts/16549887307)
 
-| Time | Binary PLY | Bytes | SHA-256 |
-|---|---|---:|---|
-| $0$ | `sphere-t-00-of-04.ply` | 915466 | `ba49942e1fab20491780fbbb5b513f4890e1d56d4d4539877612d9a4cbc8ad55` |
-| $1/4$ | `sphere-t-01-of-04.ply` | 915466 | `6ad2e1e89860fd91ded117d600f38877d50cbc666116b565eb1ff3553e6d2fd1` |
-| $1/2$ | `sphere-t-02-of-04.ply` | 915466 | `e8b138146075b324c88d60a4d1af0ec206d2002470d9fc32055adcc496d51362` |
-| $3/4$ | `sphere-t-03-of-04.ply` | 915466 | `c959fb201516274fd673e0c29e9094dd6586691a08227f62e35ab1b098913705` |
-| $1$ | `sphere-t-04-of-04.ply` | 915466 | `4b8b430784ab5d77cf81f7f26593775472215aec735dde1e299e12765cda1ae3` |
+Time|Binary PLY|Bytes|SHA-256
+-|-|-:|-
+$0$|`sphere-t-00-of-04.ply`|915466|`ba49942e1fab20491780fbbb5b513f4890e1d56d4d4539877612d9a4cbc8ad55`
+$1/4$|`sphere-t-01-of-04.ply`|915466|`6ad2e1e89860fd91ded117d600f38877d50cbc666116b565eb1ff3553e6d2fd1`
+$1/2$|`sphere-t-02-of-04.ply`|915466|`e8b138146075b324c88d60a4d1af0ec206d2002470d9fc32055adcc496d51362`
+$3/4$|`sphere-t-03-of-04.ply`|915466|`c959fb201516274fd673e0c29e9094dd6586691a08227f62e35ab1b098913705`
+$1$|`sphere-t-04-of-04.ply`|915466|`4b8b430784ab5d77cf81f7f26593775472215aec735dde1e299e12765cda1ae3`
 
 The inner file `r2118-five-material-meshes.zip` is 4589036 bytes, SHA-256 `647f77b5abf062452dad3ccf241273f0006f95e9e4d50794b83a72660dd37888`. The downloadable Actions archive is 4592491 bytes, SHA-256 `8f31e4cda0f40f19ab510ce74d7556537b33de446b4d81d4d57e77597c4c5624`. Unpack it once to obtain the inner ZIP and the independent `validation.json`. The latter gives the values for all five frames. With the authenticated GitHub CLI, `gh run download 48834312429 --repo Rogerhu12/math-research-public --name r2118-five-material-meshes-48834312429` retrieves the same two files. The matching R2118 state also allows regeneration after artifact retention ends.
 

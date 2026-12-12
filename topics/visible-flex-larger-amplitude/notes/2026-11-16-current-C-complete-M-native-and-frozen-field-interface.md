@@ -24,20 +24,20 @@ The old original193 and joint203 source families remain identifiable. Genuine R4
 
 For declared finite M, physical coefficients are ordered as complete r_0,...,r_M, t_1,...,t_M, z_0,...,z_M. The physical size is n=3M+2. The next M augmented rows carry the complete constant core. With k active design variables the dimension is 4M+2+k.
 
-|Object|Actual dimension|
-|---|---|
-|Frozen ten-parameter BVP|4M+2, k=K=0, T=M|
-|Complete physical trace|3M+2|
-|Complete constant core|M|
-|Separated left/right frozen boundary|3M+2 / M|
-|Native shape at each shooting node|2M|
-|Native RK state with both means|2M+2|
-|Root multipliers and Gram side|2M+1|
-|Native nodes and stages|577 nodes / 576 stages|
-|General physical-far boundary matrix|M by 2M|
-|Full native cut/stage/far system|1154M rows and 1154M unknowns|
-|Complete endpoint response|(3M+2) by M|
-|Complete sensitivity right-hand sides|M|
+Object|Actual dimension
+-|-
+Frozen ten-parameter BVP|4M+2, k=K=0, T=M
+Complete physical trace|3M+2
+Complete constant core|M
+Separated left/right frozen boundary|3M+2 / M
+Native shape at each shooting node|2M
+Native RK state with both means|2M+2
+Root multipliers and Gram side|2M+1
+Native nodes and stages|577 nodes / 576 stages
+General physical-far boundary matrix|M by 2M
+Full native cut/stage/far system|1154M rows and 1154M unknowns
+Complete endpoint response|(3M+2) by M
+Complete sensitivity right-hand sides|M
 
 The independent profile supports the original zero-active or three-active views, but this implemented successor driver chooses the actual all-ten-frozen view. It does not obtain a square problem by relabelling a rectangular design search.
 
@@ -190,28 +190,28 @@ The first eight runtime sources derive from the actual fixed112 current-C joint 
 
 The direct native source dictionary includes every retained old native pin plus the explicit new complete-M sources. The full driver additionally uses the original193 runtime closure and every actual new profile/utility/checkpoint/hook dependency. These are real filename/SHA bindings; the original worker is an ancestor, not a current new-M result.
 
-|Role|New basename|Bytes|SHA256|
-|---|---|---:|---|
-|native|`geometry_20261116_current_C_M_general_robin_native.mjs`|24496|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`|
-|bridge|`geometry_20261116_current_C_M_synchronous_linear_bridge.mjs`|20453|`8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de`|
-|linear|`exact_20261116_current_C_M_general_robin_chain.py`|29831|`d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737`|
-|farGraph|`geometry_20261116_stored_continuous_C_M_far_graph.py`|19465|`5f16872e6e2e71914a73345b2f9b9142dbb0a7438e68805033a3277d3eb3d528`|
-|kernel|`geometry_20261116_stored_C_finite_M_head_pruefer_positive.py`|97303|`82a3f3e28e506320f474c64fd50d9ceadf3b39e9de9dc07f70c3df3c5c66bde6`|
-|sampler|`geometry_20261116_current_C_M_pruefer_joint_radial_sampling.py`|70333|`9a85d7d17796ea567cdcfdac567ee531fcf5c225bfe9f57699bbb403aead41c1`|
-|worker|`geometry_20261116_current_C_M_pruefer_joint_native_worker.mjs`|18691|`17a58fde59a4dbc126bce6c7f4584edf74a94690ec0aace831a31f10783c8509`|
-|client|`geometry_20261116_current_C_M_pruefer_joint_tail_client.py`|23669|`ab326e5b4814341b9cf6fbb054d56e8183e4560922c16878a4c57ca6620b135d`|
-|profile|`geometry_20261116_continuous_ten_M_same_metric_profile.py`|34111|`cc70e7699a817c5715e12de2b131d1a381082f630f0fdadf3648d9a8bec0151a`|
-|checkpoint|`geometry_20261116_continuous_ten_frozen_M_checkpoint.py`|45664|`18399ec7d7ad44f03d491fdf60a54794decfe8854c8115d7ebd55ed014ed5e93`|
-|utility|`geometry_20261116_current_C_M_full_DN_utilities.py`|13027|`7b7046c3c576a27bdd8e4dc798d5f7bdd84124c0b48b13cf2c087839af4f4a49`|
-|hooks|`geometry_20261116_continuous_ten_M_live_full_DN_hooks.py`|10794|`e197e156e108ef63960d3551f2fd55efdc19f4bdf93a21c0ab4d1ba3b2b87848`|
-|driver|`geometry_20261116_continuous_ten_frozen_M_refinement.py`|46180|`395da6c8d43c0d31e59c58a2089fb4b116900a9b3192fa8d76456fc680adde12`|
-|saved|`geometry_20261116_continuous_ten_frozen_M_saved_prefix.py`|19242|`86a88a66a57c05b64c21efa650374746ad42be272f0d741188ff81bdf4fed2f6`|
-|radial|`geometry_20261116_current_C_ten_M_radial_readout.mjs`|24108|`109507cd981bbff9f0d5e18e2c498ec512876e017fe6f72096876e1b7e9e2853`|
-|shared|`geometry_20261116_current_C_ten_M_shared_field.py`|49452|`db1f6fd39bef3d9ce2543276771cbcea1c2432a7221b8f295ed5b553b2171f87`|
-|owned|`geometry_20261116_current_C_frozen_M_owned_launch.py`|63195|`47fc1aba734742c67d772eac7479a4f56165f711c5f646f4ff6e47c17c53829b`|
-|nativeReader|`root_20261116_current_C_M_native_necessary_api.py`|51497|`22923f449d363543169446eb970c78f0aaa7410648df4ebc02cd7fd6fafc96c1`|
-|phaseReader|`root_20261116_continuous_ten_M_phase_readout.py`|19411|`31891fe66be3e707173631dd000f625715f34f57110f865797c0a4ecaf22ed56`|
-|ownerReader|`root_20261116_current_C_frozen_M_necessary_readout.py`|29817|`845f4d8414905ee308bb2deb6db3628f1b63eb25ffb69875b78f818e9b2658d0`|
+Role|New basename|Bytes|SHA256
+-|-|-:|-
+native|`geometry_20261116_current_C_M_general_robin_native.mjs`|24496|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`
+bridge|`geometry_20261116_current_C_M_synchronous_linear_bridge.mjs`|20453|`8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de`
+linear|`exact_20261116_current_C_M_general_robin_chain.py`|29831|`d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737`
+farGraph|`geometry_20261116_stored_continuous_C_M_far_graph.py`|19465|`5f16872e6e2e71914a73345b2f9b9142dbb0a7438e68805033a3277d3eb3d528`
+kernel|`geometry_20261116_stored_C_finite_M_head_pruefer_positive.py`|97303|`82a3f3e28e506320f474c64fd50d9ceadf3b39e9de9dc07f70c3df3c5c66bde6`
+sampler|`geometry_20261116_current_C_M_pruefer_joint_radial_sampling.py`|70333|`9a85d7d17796ea567cdcfdac567ee531fcf5c225bfe9f57699bbb403aead41c1`
+worker|`geometry_20261116_current_C_M_pruefer_joint_native_worker.mjs`|18691|`17a58fde59a4dbc126bce6c7f4584edf74a94690ec0aace831a31f10783c8509`
+client|`geometry_20261116_current_C_M_pruefer_joint_tail_client.py`|23669|`ab326e5b4814341b9cf6fbb054d56e8183e4560922c16878a4c57ca6620b135d`
+profile|`geometry_20261116_continuous_ten_M_same_metric_profile.py`|34111|`cc70e7699a817c5715e12de2b131d1a381082f630f0fdadf3648d9a8bec0151a`
+checkpoint|`geometry_20261116_continuous_ten_frozen_M_checkpoint.py`|45664|`18399ec7d7ad44f03d491fdf60a54794decfe8854c8115d7ebd55ed014ed5e93`
+utility|`geometry_20261116_current_C_M_full_DN_utilities.py`|13027|`7b7046c3c576a27bdd8e4dc798d5f7bdd84124c0b48b13cf2c087839af4f4a49`
+hooks|`geometry_20261116_continuous_ten_M_live_full_DN_hooks.py`|10794|`e197e156e108ef63960d3551f2fd55efdc19f4bdf93a21c0ab4d1ba3b2b87848`
+driver|`geometry_20261116_continuous_ten_frozen_M_refinement.py`|46180|`395da6c8d43c0d31e59c58a2089fb4b116900a9b3192fa8d76456fc680adde12`
+saved|`geometry_20261116_continuous_ten_frozen_M_saved_prefix.py`|19242|`86a88a66a57c05b64c21efa650374746ad42be272f0d741188ff81bdf4fed2f6`
+radial|`geometry_20261116_current_C_ten_M_radial_readout.mjs`|24108|`109507cd981bbff9f0d5e18e2c498ec512876e017fe6f72096876e1b7e9e2853`
+shared|`geometry_20261116_current_C_ten_M_shared_field.py`|49452|`db1f6fd39bef3d9ce2543276771cbcea1c2432a7221b8f295ed5b553b2171f87`
+owned|`geometry_20261116_current_C_frozen_M_owned_launch.py`|63195|`47fc1aba734742c67d772eac7479a4f56165f711c5f646f4ff6e47c17c53829b`
+nativeReader|`root_20261116_current_C_M_native_necessary_api.py`|51497|`22923f449d363543169446eb970c78f0aaa7410648df4ebc02cd7fd6fafc96c1`
+phaseReader|`root_20261116_continuous_ten_M_phase_readout.py`|19411|`31891fe66be3e707173631dd000f625715f34f57110f865797c0a4ecaf22ed56`
+ownerReader|`root_20261116_current_C_frozen_M_necessary_readout.py`|29817|`845f4d8414905ee308bb2deb6db3628f1b63eb25ffb69875b78f818e9b2658d0`
 
 The public destinations are computations/<new basename>, results/R442-fixed-accurate-C-finite-M-modes-and-deep-tail-range.md and notes/2026-11-16-current-C-complete-M-native-and-frozen-field-interface.md under this topic. No request, workflow or current run is edited by this requestless package.
 

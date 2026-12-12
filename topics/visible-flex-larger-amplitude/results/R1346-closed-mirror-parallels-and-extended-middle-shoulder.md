@@ -18,23 +18,23 @@ Holding the field fixed, 1,173 radial stations and 768 angular RK4 substeps per 
 
 The retained [.169,.440] world is `435b9cb5ab9b246be28459689fb70dca0bac6995bab3d29c387f5c0a7cceba03`. Three 714-row full-angle evaluation grids gave the following maxima.
 
-| Angles | Relative spectral Gram | Principal modulus | Origin radius |
-|---:|---:|---:|---:|
-| 175 | 8.475307e−7 | 3.779407 | 1.286352 |
-| 241 | 8.806557e−7 | 3.779415 | 1.286358 |
-| 277 | 8.825273e−7 | 3.779426 | 1.286358 |
+Angles|Relative spectral Gram|Principal modulus|Origin radius
+-:|-:|-:|-:
+175|8.475307e−7|3.779407|1.286352
+241|8.806557e−7|3.779415|1.286358
+277|8.825273e−7|3.779426|1.286358
 
 Each Gram maximum was at $v=.440$. The added [.169,.184] interval reached 1.176e−7 and principal modulus 3.734 on its separate grid. The corresponding rightward Cauchy trial [.440,.449] reached 2.459e−6 and is excluded from the retained surface. The retained left/right boundary-jet differences in the order $X,X_v,X_q,X_{vv},X_{vq},X_{qq}$, in the common donor frame and rounded up, are (.008405,.104842,.101785,6.919370,.908322,1.923724) and (.006039,.069281,.071839,8.316595,1.203908,1.313778). A full closed candidate must still join these actual interfaces. The tabulated Gram, curvature and radius statements are numerical tests over the specified grids. Continuous Gram, global tube injectivity and the complete closed problem remain open for these constructions.
 
 **Inputs and replay.** The two source files use the published R1335 GC profile, R1339 retuning and R1324 physical input loader. Place the public original R1324 parent files under `continuation-inputs/`. The following generated input objects are identified by SHA-256.
 
-| Object | SHA-256 |
-|---|---|
-| Extra compact radial design `full-q3.npz` | `806062c05054b26a5e8a9776a671ba8a6bbf031e22f48398291f79b513548376` |
-| 24 true R1330 donor traces `donor-interface.npz` | `d4aa07b313174d3df630c7612b51ea74afabd6dcbf96b9ff4d649f2b8bbeafcf` |
-| Coarse six-control J20 wide field `wide.npz` | `6ed52c1fe16a3f5f134520d5ef565553494a123730f5b084d06a614e04b35086` |
-| Ten-control J26 center field `q3-j26.npz` | `5dc3fda224f734aa14dc43dbc3c6d6988f83e13497499fca05995927eb89abf7` |
-| Cartesian center `q3-j26world.npz` | `45e73ddcfe3572c490964e1e4022d1e5bf497c206c80eeb8d367859032859a6a` |
+Object|SHA-256
+-|-
+Extra compact radial design `full-q3.npz`|`806062c05054b26a5e8a9776a671ba8a6bbf031e22f48398291f79b513548376`
+24 true R1330 donor traces `donor-interface.npz`|`d4aa07b313174d3df630c7612b51ea74afabd6dcbf96b9ff4d649f2b8bbeafcf`
+Coarse six-control J20 wide field `wide.npz`|`6ed52c1fe16a3f5f134520d5ef565553494a123730f5b084d06a614e04b35086`
+Ten-control J26 center field `q3-j26.npz`|`5dc3fda224f734aa14dc43dbc3c6d6988f83e13497499fca05995927eb89abf7`
+Cartesian center `q3-j26world.npz`|`45e73ddcfe3572c490964e1e4022d1e5bf497c206c80eeb8d367859032859a6a`
 
 Run with the computations directory on `PYTHONPATH` and one OpenBLAS thread.
 

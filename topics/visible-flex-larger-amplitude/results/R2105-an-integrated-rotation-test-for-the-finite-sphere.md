@@ -58,13 +58,13 @@ Run 48834342066, job 150156883658. Restore [rotation_stress.py](../notes/r2105-1
 
 Use $t=j/16$ for $0\le j\le16$, with one Gauss point per original radial cell and 21 quadrant midpoint angles, then two Gauss points and 33 angles. Selected values on the latter grid follow. The last column is the numerical evaluation of the lower-bound expression for the **exact** initial target, without the one ppm allowance.
 
-| $t$ | $10^6 b$ | $n$ | $r$ | required derivative scale |
-|---:|---:|---:|---:|---:|
-| .125 | −.97994 | 30.209 | .001034 | .0001491 |
-| .25 | .84588 | 27.826 | .000794 | .0001481 |
-| .4375 | −.55101 | 26.549 | .000588 | .0001236 |
-| .5 | .06580 | 26.439 | .000769 | .0000287 |
-| 1 | −.50613 | 32.848 | .006942 | .0000338 |
+$t$|$10^6 b$|$n$|$r$|required derivative scale
+-:|-:|-:|-:|-:
+.125|−.97994|30.209|.001034|.0001491
+.25|.84588|27.826|.000794|.0001481
+.4375|−.55101|26.549|.000588|.0001236
+.5|.06580|26.439|.000769|.0000287
+1|−.50613|32.848|.006942|.0000338
 
 The exact cancellation $\int G:dF=0$ has terminal quadrature residual $-8.66\cdot10^{-5}$ on the first grid and $1.28\cdot10^{-8}$ on the second. The terminal $b$ changes from $-5.06393\cdot10^{-7}$ to $-5.06133\cdot10^{-7}$. The table suggests that very small Cartesian derivative adjustments will be inadequate at some intermediate phases. None of the quadrature values is a rigorous enclosure.
 

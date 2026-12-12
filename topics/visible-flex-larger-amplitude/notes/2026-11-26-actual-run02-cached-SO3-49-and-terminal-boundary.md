@@ -12,13 +12,13 @@
 
 终态完整job日志给出以下实际事件：
 
-|UTC|实际事件|
-|---|---|
-|15:26:08|第49步子进程启动，PID15050|
-|15:52:34.0799656|followup_budget_admission_closed；同一第49步仍在运行|
-|16:08:12.5770220|followup_returned；completed/0，耗时2521.706654018999秒|
-|16:08:14.8504097|followup_controller_checkpoint；reason=budget_checkpoint，实际返回followup数21，research_complete=false|
-|16:08:25|总job终态cancelled|
+UTC|实际事件
+-|-
+15:26:08|第49步子进程启动，PID15050
+15:52:34.0799656|followup_budget_admission_closed；同一第49步仍在运行
+16:08:12.5770220|followup_returned；completed/0，耗时2521.706654018999秒
+16:08:14.8504097|followup_controller_checkpoint；reason=budget_checkpoint，实际返回followup数21，research_complete=false
+16:08:25|总job终态cancelled
 
 本workflow的真实job时限是350分钟，job起点为10:18:24 UTC，并非以10:18创建时间机械加6小时推断16:18。实际控制器step于10:19:08开始。20000秒准入预算在已有活动子进程尚未返回时只关闭新任务准入；第49步仍完成了自然返回和发布。
 
@@ -28,15 +28,15 @@
 
 本次科学子进程实际源码提交为5100a2e3709d592429cf9f4e651463afd3eee206。
 
-|角色|完整SHA256|
-|---|---|
-|完整launcher：launch_so3_cached_interior_restore_actions.py|9b87e0e42c310464a369e8a1e09225c939910cab3a7bcd7c053ac3e6ace12159|
-|完整driver：fullclosed_so3_cached_interior_restore_qp.py|174b79f4b2393a719e7ddee70f59fe5c500e89d41e8d181497f1b4329f8b015f|
-|实际原物理算子：so3_closed_meridian_operator.py|234ac8db3ebc34fc1c146c56bec810f1c777cf6e2689858c7234124eece7ea42|
-|原全jet provider：so3_parent_meridian_jet.py|d3f25bb74e179865b20f7759bc1ee8dcdf2c2771f062ac096ee4d5398a8be4b9|
-|完整缓存helper：so3_frozen_parent_cache.py|4e9ed6949bf42f8ef103b06d0e15dbfa1a8f7d21317a9492f71dca33195824cd|
-|同实际父固定目标binder|9ca39afd9f840ba89fbb75d7365220c2d85d26ddb26b2d66b6c55e611313fd55|
-|本次实际目标/四输入绑定|c6fb362652de15bfdaef13ce71e3b5cce472cc61debe6510969d06142619c432|
+角色|完整SHA256
+-|-
+完整launcher：launch_so3_cached_interior_restore_actions.py|9b87e0e42c310464a369e8a1e09225c939910cab3a7bcd7c053ac3e6ace12159
+完整driver：fullclosed_so3_cached_interior_restore_qp.py|174b79f4b2393a719e7ddee70f59fe5c500e89d41e8d181497f1b4329f8b015f
+实际原物理算子：so3_closed_meridian_operator.py|234ac8db3ebc34fc1c146c56bec810f1c777cf6e2689858c7234124eece7ea42
+原全jet provider：so3_parent_meridian_jet.py|d3f25bb74e179865b20f7759bc1ee8dcdf2c2771f062ac096ee4d5398a8be4b9
+完整缓存helper：so3_frozen_parent_cache.py|4e9ed6949bf42f8ef103b06d0e15dbfa1a8f7d21317a9492f71dca33195824cd
+同实际父固定目标binder|9ca39afd9f840ba89fbb75d7365220c2d85d26ddb26b2d66b6c55e611313fd55
+本次实际目标/四输入绑定|c6fb362652de15bfdaef13ce71e3b5cce472cc61debe6510969d06142619c432
 
 下列“父”并不是同一角色：
 
@@ -54,25 +54,25 @@
 
 实际命令完整见第5卷第49步，其关键配置如下：
 
-|项目|配置|
-|---|---|
-|新度量方向预算 / 内层预算|1 / 64|
-|恢复方向上限 / 内层预算|4 / 64|
-|初始度量、恢复阻尼|0.01 / 0.01|
-|Phase I 搜索内缩量|1e-8；原真实物理g<=0验收不变|
-|原ray回溯上限|15|
-|QP atol / rtol|0 / 1e-6|
-|损失|p=4、epsilon=0.001、scale=0.05；centered_phi_normalized|
-|完整观测混合比例|legacy_fraction=0.5，原正权全保留|
-|径向工作积分阶数 / angle_block / stage_block|8 / 8 / 64|
-|范数长度 / 角向过渡参数|0.05 / 24，norm_kind=jet-sum|
-|eta起点|原node885|
-|数值reach比例 / 安全系数|0.03 / 0.992|
-|标记直径预算 / 见证下界预算 / H下限|4.2 / 0.9 / 1.01|
-|active band / 原几何行预算|0.025 / 192|
-|Torch CPU线程|4|
-|同scalar准备预算 / 积分容差 / 尾截断|300秒 / 1e-18 / 1/8|
-|solver target|1e-9，仅数值方向参数，并非README完成证书|
+项目|配置
+-|-
+新度量方向预算 / 内层预算|1 / 64
+恢复方向上限 / 内层预算|4 / 64
+初始度量、恢复阻尼|0.01 / 0.01
+Phase I 搜索内缩量|1e-8；原真实物理g<=0验收不变
+原ray回溯上限|15
+QP atol / rtol|0 / 1e-6
+损失|p=4、epsilon=0.001、scale=0.05；centered_phi_normalized
+完整观测混合比例|legacy_fraction=0.5，原正权全保留
+径向工作积分阶数 / angle_block / stage_block|8 / 8 / 64
+范数长度 / 角向过渡参数|0.05 / 24，norm_kind=jet-sum
+eta起点|原node885
+数值reach比例 / 安全系数|0.03 / 0.992
+标记直径预算 / 见证下界预算 / H下限|4.2 / 0.9 / 1.01
+active band / 原几何行预算|0.025 / 192
+Torch CPU线程|4
+同scalar准备预算 / 积分容差 / 尾截断|300秒 / 1e-18 / 1/8
+solver target|1e-9，仅数值方向参数，并非README完成证书
 
 实际返回是 **1个度量方向、1个接受；0个恢复方向、0个恢复接受**。末阻尼仍为0.01/0.01。驱动停止原因是declared_metric_direction_budget。
 
@@ -80,22 +80,22 @@
 
 同一新执行内部的初值与末值是：
 
-|实际量|本次新初读|本次末态|
-|---|---:|---:|
-|finite max relative Gram|0.03677022561576172|0.03662269652001199|
-|centered Phi|0.0067327958799266755|0.006640209697890763|
-|maximum physical g|-6.229264548629487e-9|-4.0351764152291025e-9|
-|数值K乘积|本卷未单列|0.9919999959648236|
+实际量|本次新初读|本次末态
+-|-:|-:
+finite max relative Gram|0.03677022561576172|0.03662269652001199
+centered Phi|0.0067327958799266755|0.006640209697890763
+maximum physical g|-6.229264548629487e-9|-4.0351764152291025e-9
+数值K乘积|本卷未单列|0.9919999959648236
 
 末态complete=true、final_geometry_feasible=true，all_permanent_read=true，all_signs_read=true；永久curvature位置2856、radius位置2821。末态五种幅度约束值分别为：
 
-|家族|实际g|
-|---|---:|
-|body diameter|-0.0478153145908794|
-|distance plus|-0.09045738519919455|
-|distance minus|-3.3090759484028496|
-|cap diameter|-0.12674458207439843|
-|H floor|-0.9649120599891324|
+家族|实际g
+-|-:
+body diameter|-0.0478153145908794
+distance plus|-0.09045738519919455
+distance minus|-3.3090759484028496
+cap diameter|-0.12674458207439843
+H floor|-0.9649120599891324
 
 工作逆图的root_residual为4.440892098500626e-16，工作采样root_rho为0.16590034653773367。它们不是全角连续root误差或rho正下界证书。报告明确metric_certified=false、geometry_certified=false、accepted_isometry=false。
 
@@ -103,11 +103,11 @@
 
 本次initial-new-field.npz逐字SHA等于旧793b文件；但本次全场新初读的标量不能强行替换为旧0f末报告值：
 
-|量|旧0f末报告|本次174b初报告|
-|---|---:|---:|
-|max|0.0367702256157602|0.03677022561576172|
-|centered Phi|0.006732795879926417|0.0067327958799266755|
-|g|-6.229263438406463e-9|-6.229264548629487e-9|
+量|旧0f末报告|本次174b初报告
+-|-:|-:
+max|0.0367702256157602|0.03677022561576172
+centered Phi|0.006732795879926417|0.0067327958799266755
+g|-6.229263438406463e-9|-6.229264548629487e-9
 
 完整源/模型/目标/四输入/自由点身份都已明确绑定；缓存复用不授权直接继承旧标量。这里应以 **本次真实初读** 比较本次最终Phi和max。现有返回没有足够证据把这些末位差异唯一归因于缓存、执行顺序或某一具体浮点操作；本条不推测其唯一原因。
 
@@ -115,30 +115,30 @@
 
 本次缓存是原固定T0 meridian工作值的复用，不是当前场残差、J、约束或证书的复用。完整原operator/provider方法保持真实原source，缺失或无法识别的键仍走原provider。
 
-|实际缓存量|返回值|
-|---|---:|
-|adopted files|2216|
-|adopted points|22954625|
-|adopted bytes|2205842272|
-|hardlinked / copied files|2216 / 0|
-|missing planned files|13|
-|unidentified legacy files not used|0|
-|fresh files / fresh points|3 / 22128|
-|final complete manifest entries|2219|
-|setup seconds|9.948729793999519|
-|fresh-file validation seconds|0.8788728139988962|
-|final-byte audit seconds|1.642414584999642|
+实际缓存量|返回值
+-|-:
+adopted files|2216
+adopted points|22954625
+adopted bytes|2205842272
+hardlinked / copied files|2216 / 0
+missing planned files|13
+unidentified legacy files not used|0
+fresh files / fresh points|3 / 22128
+final complete manifest entries|2219
+setup seconds|9.948729793999519
+fresh-file validation seconds|0.8788728139988962
+final-byte audit seconds|1.642414584999642
 
 缓存绑定身份为983e73e94a6d088a512161af38fb79c06bd8961b81879d20196ddcf8eaed1208；最终完整manifest SHA256为b873741c45792097d3dc04246b7464583c5014285ca0b503e8e206718cd0b034，大小4052407字节，仅留runner。
 
 实际 legacy_adoption_without_historical_checksums=true。旧producer没有历史checksum/queryhash，本次采用的是明确记录的首次新绑定，不能倒写为旧报告已经具有这些校验。same-run实际producer/完整物理父与四输入/模型/source/query设置等检查仍适用；未来完整manifest复用与首次legacy绑定也不能混称。
 
-|实际成本|秒|
-|---|---:|
-|初始化、缓存采用后完整首场读取|400.9209956880004|
-|driver实际total_seconds|2515.198085983|
-|包括缓存manifest的total|2517.1932090869996|
-|控制器测得完整子进程|2521.706654018999|
+实际成本|秒
+-|-:
+初始化、缓存采用后完整首场读取|400.9209956880004
+driver实际total_seconds|2515.198085983
+包括缓存manifest的total|2517.1932090869996
+控制器测得完整子进程|2521.706654018999
 
 峰值RSS为3291096 KiB。前0f实际initial_seconds为1812.1884115920002；可以并列记录两次实际成本，但两次当前场、永久地址/读取条件并不构成只改缓存的配对试验，故不能由这两个值直接宣称严格加速倍数或把其全部差额归于缓存。
 
@@ -148,11 +148,11 @@
 
 所有下列文件前缀均为当前runner research/so3-closed-actual-profile-cached-interior-next/：
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|report.json|24434262|d2d0ec295fcb4af7eba6b9bf7528a8b79d88d2c1eda70797abf911eaf90895fe|
-|initial-new-field.npz|10720258|793bde458be303034d3f3a0b1b7f9fd17d7cf84ec99fc1b3bb5313ce10008044|
-|final.npz|10720258|f66cb8b896822632e6f53bd9a0c259c9e21f6180552375aaef50abd2ab6e2c27|
+文件|字节数|SHA256
+-|-:|-
+report.json|24434262|d2d0ec295fcb4af7eba6b9bf7528a8b79d88d2c1eda70797abf911eaf90895fe
+initial-new-field.npz|10720258|793bde458be303034d3f3a0b1b7f9fd17d7cf84ec99fc1b3bb5313ce10008044
+final.npz|10720258|f66cb8b896822632e6f53bd9a0c259c9e21f6180552375aaef50abd2ab6e2c27
 
 同runner research/so3-closed-actual-profile-cached-interior-next-command.json为13962字节，SHA256 2593be3a15a2fc4087f919d10d759422a62bd438fb137987d6fc2759b72462f4。全部命令和输入文件身份已在实际第49步紧凑记录公开；本条不复制完整raw报告、cache manifest或NPZ。
 

@@ -14,18 +14,18 @@ R361 已记录 actual171 最后六个38阶段的最近拒绝均指向未选 RIGH
 
 下表文件除workflow外均放 `topics/visible-flex-larger-amplitude/computations/`；workflow放 `.github/workflows/`。本接口放 `notes/2026-11-15-request191-independent39-gap-condensation-and-one-chain-readback-interface.md`。
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|`geometry_20261115_thirty_nine_query_domain_operator.py`|38705|`0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d`|
-|`geometry_20261115_thirty_nine_query_condensed_warm.py`|50914|`568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9`|
-|`geometry_20261115_thirty_nine_query_condensed_response.py`|2622|`fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c`|
-|`geometry_20261115_thirty_nine_query_collocation_observer_warm.py`|16732|`59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea`|
-|`root_20261115_noncontiguous_local_qp_condensation.py`|13361|`b7a5f7e6d699a2ed9c9d4068c3f831d633b76a1df457630ca536fd5207186ce4`|
-|`root_20261115_thirty_nine_temporary_readout.py`|52090|`f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1`|
-|`geometry_20261115_thirty_nine_temporary_batches.py`|28049|`9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b`|
-|`public-thirty-nine-model-recipe.json`|29930|`bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e`|
-|`public-thirty-nine-batch-request.json`|11027|`941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11`|
-|`visible-larger-public-thirty-nine-batches.yml`|13045|`90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e`|
+文件|bytes|SHA256
+-|-:|-
+`geometry_20261115_thirty_nine_query_domain_operator.py`|38705|`0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d`
+`geometry_20261115_thirty_nine_query_condensed_warm.py`|50914|`568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9`
+`geometry_20261115_thirty_nine_query_condensed_response.py`|2622|`fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c`
+`geometry_20261115_thirty_nine_query_collocation_observer_warm.py`|16732|`59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea`
+`root_20261115_noncontiguous_local_qp_condensation.py`|13361|`b7a5f7e6d699a2ed9c9d4068c3f831d633b76a1df457630ca536fd5207186ce4`
+`root_20261115_thirty_nine_temporary_readout.py`|52090|`f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1`
+`geometry_20261115_thirty_nine_temporary_batches.py`|28049|`9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b`
+`public-thirty-nine-model-recipe.json`|29930|`bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e`
+`public-thirty-nine-batch-request.json`|11027|`941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11`
+`visible-larger-public-thirty-nine-batches.yml`|13045|`90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e`
 
 R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本请求逐原字节引用，没有复制成旧8479同名文件，也不改其科学正文。
 
@@ -44,25 +44,25 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 
 初始父场必须来自官方完整已完成的 actual98 artifact：
 
-|字段|固定值|
-|---|---|
-|run / artifact|43677587785 / 14147700690|
-|artifact name|visible-followup-condensedqp-43677587785-1|
-|source|`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`|
-|完整ZIP|809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`|
-|原 warm-001.json.gz|4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`|
-|原 driver-status.json|3379453 B / `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`|
+字段|固定值
+-|-
+run / artifact|43677587785 / 14147700690
+artifact name|visible-followup-condensedqp-43677587785-1
+source|`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`
+完整ZIP|809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`
+原 warm-001.json.gz|4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`
+原 driver-status.json|3379453 B / `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`
 
 原transport是 `exact_20261114_fetch_pinned_public_artifact.py`，SHA `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859`。同一次完整ZIP size/SHA验证后，只提原 warm/status 两成员并核CRC、size/SHA。完整中心目录检查与原路径安全规则保留；未解压成员没有冒称逐CRC/科学审计。ZIP随后删除，不上传raw。
 
 原四数学输入从同固定历史source恢复：
 
-|文件|SHA256|
-|---|---|
-|accepted.json.gz|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|prepared.json.gz|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|tail-anchor.json.gz|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|tail-config.json|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+文件|SHA256
+-|-
+accepted.json.gz|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+prepared.json.gz|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+tail-anchor.json.gz|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+tail-config.json|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 完整历史相对路径逐字在reader.INPUTS。原 actual98 schema 为 `exact-constraint-thirty-one-query-condensed-complete-H-warm-v1`。它必须真实返回一个进展warm，`optimization_progress=true, accepted_warm_steps=1`，同时 `success=false,new_coupled_finite_acceptance=false`。该进展pair从来不是完整native或fullDN接受锚。
 
@@ -83,16 +83,16 @@ R407 adapter 已单独发表在 `94c9eac2461e2b7285413b56639104a4765ea540`，本
 全部真实physical endpoint是
 `[459,460,462,463,...,491]`，共32节点。**节点461不是保留的B列**，也不补零B列；它仍是完整H中的真实自由变量。
 
-|范围|维数 / 责任|
-|---|---|
-|完整原外变量坐标|236036|
-|B的真实physical节点|32×338|
-|全3 scalar controls|保留|
-|真实local B维数|10819|
-|原C选择|节点471..482与原全3 controls，共4059|
-|自由core|原109|
-|B在C外节点|459,460,462..470,483..491|
-|真实gap|node461的338物理坐标在完整H内被消元|
+范围|维数 / 责任
+-|-
+完整原外变量坐标|236036
+B的真实physical节点|32×338
+全3 scalar controls|保留
+真实local B维数|10819
+原C选择|节点471..482与原全3 controls，共4059
+自由core|原109
+B在C外节点|459,460,462..470,483..491
+真实gap|node461的338物理坐标在完整H内被消元
 
 当前query的端点集合不再连续，因而不能直接调用8479原仅支持连续保留窗口的binder。这是本次必须实作的数学适配，而不是一般审计项目。
 
@@ -241,20 +241,20 @@ workflow随后只读原rules `runner-result.json`。最终cleanup同时要求：
 
 资源是原155八批合同，不因39查询或gap461自动声称可在原时间内完成：
 
-|层|原值及范围|
-|---|---|
-|每model|1200秒；原内部check和原判据|
-|condensation|600秒|
-|trial/recovery reserve|90 /30秒|
-|working rows /dual sweeps|512 /200|
-|line-search limit|17档|
-|damping /LSMR /projection|270 /200 /200|
-|fresh FD|原完整方向/steps/Richardson，原流程|
-|批次数|最多8|
-|between-batches loop|10500秒，从初始恢复/public-source完成后计时，不中断已进入的原call|
-|Actions science step|175分钟，包含该step内的恢复、模型及FD|
-|always必要读回|10分钟|
-|job|195分钟，包含setup、science、读回、cleanup|
+层|原值及范围
+-|-
+每model|1200秒；原内部check和原判据
+condensation|600秒
+trial/recovery reserve|90 /30秒
+working rows /dual sweeps|512 /200
+line-search limit|17档
+damping /LSMR /projection|270 /200 /200
+fresh FD|原完整方向/steps/Richardson，原流程
+批次数|最多8
+between-batches loop|10500秒，从初始恢复/public-source完成后计时，不中断已进入的原call
+Actions science step|175分钟，包含该step内的恢复、模型及FD
+always必要读回|10分钟
+job|195分钟，包含setup、science、读回、cleanup
 
 外层175分钟可能先于内部between-batches检查终止一个原call；这是可复现资源partial，不能称原模型拒绝或所有8批完成。LAPACK/QR原不可抢占调用仍可能越过内部deadline后才返回；没有新性能保证。已刊R407只支付其数学消元，不支付本次运行速度、内存或实际QP可用性。
 

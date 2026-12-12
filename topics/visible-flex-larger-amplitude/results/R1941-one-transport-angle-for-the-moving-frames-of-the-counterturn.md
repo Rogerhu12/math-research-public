@@ -88,11 +88,11 @@ Run 48779994102, job 149965614297, used the ideal belt and arm formulas at 23 eq
 * $m=.006$ and $\delta=.84q$ through $.25$, then a linear decrease to zero at $.40$ with zero beyond,
 * $m=.046-.04q/.67$ and $\delta=0$.
 
-| Schedule and adjacent arms | Retained pairs | Chord failures | Matrix flags | Spin flags | Mixed arc flags |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| R1925 | 7119 | 0 | 0 | 0 | 0 |
-| First short flat | 9813 | 7209 | 7167 | 2213 | 5824 |
-| Second short flat | 9585 | 6274 | 6284 | 683 | 4826 |
+Schedule and adjacent arms|Retained pairs|Chord failures|Matrix flags|Spin flags|Mixed arc flags
+-|-:|-:|-:|-:|-:
+R1925|7119|0|0|0|0
+First short flat|9813|7209|7167|2213|5824
+Second short flat|9585|6274|6284|683|4826
 
 All three schedules had 33034 retained belt-to-arm pairs each. The opposite-arm counts were 4216, 4961 and 4798 respectively. Neither group gave flags on this grid. The code divides each slack by $\min(1,U)^2$ and reports values below $-10^{-8}$. For an already failed chord it continues with $\sigma$ clamped to zero. A matrix impossibility receives a negative width. Thus the flags are diagnostic counts and cannot be added as independent exclusions. The second short-flat row has more matrix flags than chord failures. The real R1925 schedule survives this finite screening. It still needs the whole face metrics.
 

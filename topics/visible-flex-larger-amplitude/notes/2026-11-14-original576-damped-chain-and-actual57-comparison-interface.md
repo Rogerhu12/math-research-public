@@ -15,18 +15,18 @@
 
 ## 2. 独立源码及冻结身份
 
-|源码|字节数|SHA-256|
-|---|---:|---|
-|`computations/exact_20261114_original576_damped_system.py`|10616|`c78dfc6a5ef64a9de8bbbc857a927c6cd1078bbfb2281be62be4eb942014b207`|
-|`computations/exact_20261114_original576_damped_chain_qr.py`|27828|`e1a35bd82433cfe6525047cb3ceb3d0c434c1ebaa62680cb0f1fdab0e76cfaec`|
+源码|字节数|SHA-256
+-|-:|-
+`computations/exact_20261114_original576_damped_system.py`|10616|`c78dfc6a5ef64a9de8bbbc857a927c6cd1078bbfb2281be62be4eb942014b207`
+`computations/exact_20261114_original576_damped_chain_qr.py`|27828|`e1a35bd82433cfe6525047cb3ceb3d0c434c1ebaa62680cb0f1fdab0e76cfaec`
 
 必要冻结依赖如下。入口检查实际文件 SHA，并检查导入路径，不复制或修改其科学正文。
 
-|用途|源码|SHA-256|
-|---|---|---|
-|原捕获字节绑定|`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`|
-|动态完整平方根类|`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`|
-|原二进有理数行内核|`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`|
+用途|源码|SHA-256
+-|-|-
+原捕获字节绑定|`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`
+动态完整平方根类|`exact_20261114_native_damped_chain_qr.py`|`9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33`
+原二进有理数行内核|`exact_20261114_native_allrows_dyadic_residual.py`|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`
 
 借用的是 `NativeDampedChainQR` 类，**不调用**冻结文件中绑定 1372 目标的 `main` 或精确读回函数。因子报告自己的 `source_sha256` 真实保留 `9b951f…`；新总结果、因子索引、输入绑定另外记录当前入口和适配器身份，不冒称借用代码来自新源码。
 
@@ -50,13 +50,13 @@
 
 `--reference57-directory` 指选择性取入的 `native-damped-chain-qr/`。只需要以下五件，保原相对目录。
 
-|文件|字节数|SHA-256|
-|---|---:|---|
-|`result.json.gz`|4712|`c6feb54847e96778b076076ba17b4ccd666c2548c72f8c36414b2897d176cdc1`|
-|`input-binding.json.gz`|335715|`32cb5a0b92ab4ce642b65c0b75ba010ff26dcab5cbf77b1b847b5b469ea5279f`|
-|`output-array-manifest.json.gz`|133187|`8a77b6b6365562ae3d41b3ff4832576f0bd880f41f2b5ed0a8fdefa86a650401`|
-|`large-arrays/complete-old-node-restricted-delta.f64le`|1033984|`5b6e7bb4205ce79c6d0f20b63e491def9747e95a3272e8add1712595ea1c4a85`|
-|`restricted-original-node-direction.json.gz`|1590751|`691d2b98bbd767c7c524bc9e7d6dd287067a0e9283939401d8b80bf028d72d84`|
+文件|字节数|SHA-256
+-|-:|-
+`result.json.gz`|4712|`c6feb54847e96778b076076ba17b4ccd666c2548c72f8c36414b2897d176cdc1`
+`input-binding.json.gz`|335715|`32cb5a0b92ab4ce642b65c0b75ba010ff26dcab5cbf77b1b847b5b469ea5279f`
+`output-array-manifest.json.gz`|133187|`8a77b6b6365562ae3d41b3ff4832576f0bd880f41f2b5ed0a8fdefa86a650401`
+`large-arrays/complete-old-node-restricted-delta.f64le`|1033984|`5b6e7bb4205ce79c6d0f20b63e491def9747e95a3272e8add1712595ea1c4a85`
+`restricted-original-node-direction.json.gz`|1590751|`691d2b98bbd767c7c524bc9e7d6dd287067a0e9283939401d8b80bf028d72d84`
 
 入口核 result、四个完整 descriptor、manifest 同名 alias、checkpoint 全行及负零，再核 actual57 的 `original1372_input_binding.original_capture_binding` 与当前 actual28 原绑定逐值相同。它记录 actual57 的原 1372 目标与原 producer，不把来源目标改为 576。
 
@@ -97,20 +97,20 @@ cut 行用 $\sigma_0$，stage $n$ 行用 $\sigma_n$，far 行用 $\sigma_{576}$�
 
 ### 主要输出
 
-|文件或键|契约|
-|---|---|
-|`result.json.gz`|schema `complete-native-original576-damped-square-root-direction-v1`，完整结果与新/借用源码身份|
-|`summary.json`|小于 95 KB 的摘要；完整 result descriptor 保留，即使需要紧凑 fallback|
-|`input-binding.json.gz`|schema `actual28-original576-complete-linear-system-binding-v1`，原 576 完整矩阵身份|
-|`reference57-binding.json`|五件实际来源、新旧目标区分、577 原方向字节不变及不重审 1373 限制的范围|
-|`native_delta`|原 Q/Pi 坐标 `[577,224]` 完整方向，`large-arrays/complete-original-coordinate-delta.f64le`|
-|`native_direction_checkpoint`|`native-direction-checkpoint.json.gz`，schema `complete-native-original576-damped-direction-v1`|
-|`factor-index.json.gz`、`factor-report.json.gz`|全 577 个因子/纯常数；真实 borrowed factor source 为 `9b951f…`|
-|`formed-stage-inventory.json.gz`|同一形成模型的全部 576 组系数身份；不等于重新导出所有形成系数|
-|`formed_model_diagnostic`|原冻结类的完整形成模型/因子能量、梯度及实际资源读数；不是精确有理证书|
-|`original_exact_readback`|新方向在原 576 矩阵上的全部精确行账|
-|`reference57_original576_exact_readback`|actual57 原 577 限制方向在同一原 576 矩阵上的全部精确行账|
-|`output-array-manifest.json.gz`|schema `complete-native-original576-damped-direction-arrays-v1`；所有数组留 artifact|
+文件或键|契约
+-|-
+`result.json.gz`|schema `complete-native-original576-damped-square-root-direction-v1`，完整结果与新/借用源码身份
+`summary.json`|小于 95 KB 的摘要；完整 result descriptor 保留，即使需要紧凑 fallback
+`input-binding.json.gz`|schema `actual28-original576-complete-linear-system-binding-v1`，原 576 完整矩阵身份
+`reference57-binding.json`|五件实际来源、新旧目标区分、577 原方向字节不变及不重审 1373 限制的范围
+`native_delta`|原 Q/Pi 坐标 `[577,224]` 完整方向，`large-arrays/complete-original-coordinate-delta.f64le`
+`native_direction_checkpoint`|`native-direction-checkpoint.json.gz`，schema `complete-native-original576-damped-direction-v1`
+`factor-index.json.gz`、`factor-report.json.gz`|全 577 个因子/纯常数；真实 borrowed factor source 为 `9b951f…`
+`formed-stage-inventory.json.gz`|同一形成模型的全部 576 组系数身份；不等于重新导出所有形成系数
+`formed_model_diagnostic`|原冻结类的完整形成模型/因子能量、梯度及实际资源读数；不是精确有理证书
+`original_exact_readback`|新方向在原 576 矩阵上的全部精确行账
+`reference57_original576_exact_readback`|actual57 原 577 限制方向在同一原 576 矩阵上的全部精确行账
+`output-array-manifest.json.gz`|schema `complete-native-original576-damped-direction-arrays-v1`；所有数组留 artifact
 
 新 checkpoint 含 `depth=original_depth=576`、恒等 `old_to_new`、完整输入绑定、eta bits、577 行全部 224 系数和负零列，**没有 `step_depth`**。`original576_full_direction=True`、`not_a_restriction_of_a1372_direction=True` 明确它是本次完整未知量。新的 result 用 `native_delta/native_direction_checkpoint`，不使用误导性的 `step_delta/restricted_old_node_delta` 别名。
 

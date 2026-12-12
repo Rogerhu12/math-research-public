@@ -8,12 +8,12 @@
 
 本次先对照当前 open 第 3、4 项，并阅读了以下已实现入口，避免重复：
 
-| 已有入口 | 已付责任 | 本次不重复的范围 |
-|---|---|---|
-| R251 / geometry_20261114_full_prefix_operator.py | 同一原 scalar 的完整 prefix 相对 Gram 四正性；明确 finite-Gauss 真实函数及 scalar 包络 | 不重做 prefix 证书、旧解析 fixture，或以 $B'$ 改目标 $g$ |
-| R279 / geometry_20261115_shared_active_interval_balls.py | 同一准确有限表达的全部六 jet、正则法向球；指定 $K$ 时逐闭 cell 的真实 R279 区间 | 不重求 jet、FFT、native 或另一条曲率公式 |
-| geometry_20261115_fixed_cap_rational_balls.py | 原实际两帽完整 Cartesian disk cover、真实 graph 位置/法向球和各 cell 的 Hessian 上界 | 不重造帽、替换 stored height/radius 或把另存 kappa 当导数 |
-| shared cover / shared held 两入口 | 同场绑定、原全对/static+R24 路线、整像 held 距离及原阈值消费者 | 不把样点或另一组场接进已有结果，不把 reach 通过当 held 的前置门 |
+已有入口|已付责任|本次不重复的范围
+-|-|-
+R251 / geometry_20261114_full_prefix_operator.py|同一原 scalar 的完整 prefix 相对 Gram 四正性；明确 finite-Gauss 真实函数及 scalar 包络|不重做 prefix 证书、旧解析 fixture，或以 $B'$ 改目标 $g$
+R279 / geometry_20261115_shared_active_interval_balls.py|同一准确有限表达的全部六 jet、正则法向球；指定 $K$ 时逐闭 cell 的真实 R279 区间|不重求 jet、FFT、native 或另一条曲率公式
+geometry_20261115_fixed_cap_rational_balls.py|原实际两帽完整 Cartesian disk cover、真实 graph 位置/法向球和各 cell 的 Hessian 上界|不重造帽、替换 stored height/radius 或把另存 kappa 当导数
+shared cover / shared held 两入口|同场绑定、原全对/static+R24 路线、整像 held 距离及原阈值消费者|不把样点或另一组场接进已有结果，不把 reach 通过当 held 的前置门
 
 活动结果仍明确 full_surface_curvature_certified=False；原 cover/held 使用的连续 $K$ 和完整像 $D$ 仍含外部包络责任。现在已有完整的正确位置球、活动 R279 记录和帽的真实 Hessian，缺的是一个**同场、完整覆盖、不改变尺度定义**的汇总器。
 
@@ -254,11 +254,11 @@ python computations/geometry_20261115_shared_curvature_diameter_budget.py \
 
 三个直接 source pin：
 
-| 源 | SHA-256 |
-|---|---|
-| complete_mixed_phase_component | dbdedb450ca2280f37802258377e5fd8728b9f20ce2545f22ec141b6965bc3ed |
-| fixed_cap_rational_balls | a3ada50b5389a075f1da2d2237269a1a1ccc83c29aa35bc889d721eac0e2552e |
-| shared_active_interval_balls | 675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b |
+源|SHA-256
+-|-
+complete_mixed_phase_component|dbdedb450ca2280f37802258377e5fd8728b9f20ce2545f22ec141b6965bc3ed
+fixed_cap_rational_balls|a3ada50b5389a075f1da2d2237269a1a1ccc83c29aa35bc889d721eac0e2552e
+shared_active_interval_balls|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b
 
 实际导入的 frozen mixed/cap/root-R62 模块仅用标准库。复用 cap 的 load_sqrt_kernel 还核其原四个 source pin：R62 ecea0ef5...、refined tail 6b06db6c...、large-core assembly e70d27a9...、shared assembly ac635c11...。后面三者这里只核原定义 source 字节，不重新实例化 field。原 producer 的更完整 source closure 留在输入 binding，不将“此汇总器只需要七个源文件”冒成整个场只有七个来源。
 

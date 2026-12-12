@@ -26,24 +26,24 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 关键保持的原公开源如下。表内 SHA 均是完整文件 SHA-256，不是 Git blob ID 或科学结果身份。
 
-|来源|文件|bytes|SHA-256|
-|---|---|---:|---|
-|R580|`geometry_20261116_same_evaluation_analytic_angle_projection.py`|35149|`0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f`|
-|R575|`geometry_20261116_same_evaluation_full_angle_projection_defect.py`|24673|`d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7`|
-|R553|`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`|
-|R521|`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`|
-|R586 完整来源表示|`root_20261116_complete_generation_source_relations.py`|13605|`0ed83517eb6dd726e4e82f6b2b5f6dc391432994f7fcff93ef3b0e0692717484`|
-|实际 source-view engine|`root_20261116_current_C_zero_linear_source_views.py`|11895|`4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4`|
+来源|文件|bytes|SHA-256
+-|-|-:|-
+R580|`geometry_20261116_same_evaluation_analytic_angle_projection.py`|35149|`0abe4629415a0e9219a50cf248f30bdceb9819b4338189b811101bdadf3d543f`
+R575|`geometry_20261116_same_evaluation_full_angle_projection_defect.py`|24673|`d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7`
+R553|`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`
+R521|`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`
+R586 完整来源表示|`root_20261116_complete_generation_source_relations.py`|13605|`0ed83517eb6dd726e4e82f6b2b5f6dc391432994f7fcff93ef3b0e0692717484`
+实际 source-view engine|`root_20261116_current_C_zero_linear_source_views.py`|11895|`4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4`
 
 新的公开执行／入口五件：
 
-|角色|仓库路径或 basename|bytes|SHA-256|
-|---|---|---:|---|
-|题 computations 内公开 composer|`root_20261116_request243_sampling_refinement_composition.py`|80370|`63df678f3866da6ab72b22a24312d0e632451905121766a736297f43be49d547`|
-|题 computations 内公开 entry|`root_20261116_request243_actual_source_entry.py`|38245|`a551b0db301a3d3503833a9bcc068da79087a0f3cae3373d34c373961ea71a5b`|
-|题 notes 内 literal plan|`r581-same-return-analytic-angle-projection-source-plan.json`|44750|`2557ec25fd33d4c5b940bdbc7bb8b89e80ef1431ff98dfe2cedd633c8ad5fca7`|
-|完整请求|`topics/visible-flex-larger-amplitude/notes/current-C-analytic-angle-projection-refinement243-request.json`|80877|`e5d33f5d7b62e31cf81d2de44ba9863b35babd699ade2c1be06bbea30037abf1`|
-|工作流|`.github/workflows/visible-current-C-analytic-angle-projection-refinement243.yml`|92823|`58555a52abd20a08ecf9dcdfc8fc967a300341411bd6d9092d3a459a2566873b`|
+角色|仓库路径或 basename|bytes|SHA-256
+-|-|-:|-
+题 computations 内公开 composer|`root_20261116_request243_sampling_refinement_composition.py`|80370|`63df678f3866da6ab72b22a24312d0e632451905121766a736297f43be49d547`
+题 computations 内公开 entry|`root_20261116_request243_actual_source_entry.py`|38245|`a551b0db301a3d3503833a9bcc068da79087a0f3cae3373d34c373961ea71a5b`
+题 notes 内 literal plan|`r581-same-return-analytic-angle-projection-source-plan.json`|44750|`2557ec25fd33d4c5b940bdbc7bb8b89e80ef1431ff98dfe2cedd633c8ad5fca7`
+完整请求|`topics/visible-flex-larger-amplitude/notes/current-C-analytic-angle-projection-refinement243-request.json`|80877|`e5d33f5d7b62e31cf81d2de44ba9863b35babd699ade2c1be06bbea30037abf1`
+工作流|`.github/workflows/visible-current-C-analytic-angle-projection-refinement243.yml`|92823|`58555a52abd20a08ecf9dcdfc8fc967a300341411bd6d9092d3a459a2566873b`
 
 本文件同时是条件证明和完整调用接口。以上两 Python 源、literal plan、request 与本文件进入题目录；workflow 进入仓库 .github。七个展开 Python 输出只在真实 Actions 工作区生成；本次不把展开文件、实际 field 或任何 raw 结果复制进 Git 主树。
 
@@ -51,15 +51,15 @@ R580 已发布于 `e7cc70fcb8bf6a4f5f6950c18bff203407bc7a2c`。本次 R576 祖�
 
 七个输出均有独立新名和真实 SHA。对应的七个 R576 基线全文、每个 replacement 的 before／after／精确次数及输出全文 SHA 都在新 plan 内。plan 使用 54 个具名 literal patch；各 view 按其 applications 的原顺序应用。没有执行动态 Python patch，也没有同名覆盖旧科学文件。
 
-|角色|实际 Actions 生成文件|bytes|SHA-256|
-|---|---|---:|---|
-|same-C evidence|`geometry_20261116_request243_same_C_analytic_projection_metric_evidence.py`|89475|`fbf1746c5b5f66d9c49a6b6ed512cc9f2cae4ac5fb9870ec1f3d5249a161d057`|
-|联合 owned roles|`geometry_20261116_request243_owned_roles.py`|25776|`b60c072ddce6eff41fa9df503d3a06bb79190e7ab79238a538a4d1f0e1ad39a9`|
-|联合 refinement runner|`geometry_20261116_request243_joint_refinement.py`|48824|`03585e54c46d5182a11b9b50b4977b9431525345fd5935962c43375329be24f9`|
-|联合 necessary reader|`root_20261116_request243_refinement_necessary.py`|44584|`bd898ec5d5b97081b7540404e1c5a19e9501026965916a65bab903ab7a39d0c3`|
-|same-C composer|`root_20261116_request243_same_C_composition.py`|37829|`3581c694c4dd1996bce5faf0baaef29f29e0e9f76e825b9de046d7cedee0fb6c`|
-|same-C runner|`geometry_20261116_request243_same_C_refinement.py`|45760|`69d0c663b4c16646fc3054b8787e6ad608eb278bb9ae40b6e634be6700814a0d`|
-|same-C necessary reader|`root_20261116_request243_same_C_necessary.py`|35746|`ed4c0c15d7f23438a26a8046c7cd733b31c5d28420d0def8723c4a84241d718c`|
+角色|实际 Actions 生成文件|bytes|SHA-256
+-|-|-:|-
+same-C evidence|`geometry_20261116_request243_same_C_analytic_projection_metric_evidence.py`|89475|`fbf1746c5b5f66d9c49a6b6ed512cc9f2cae4ac5fb9870ec1f3d5249a161d057`
+联合 owned roles|`geometry_20261116_request243_owned_roles.py`|25776|`b60c072ddce6eff41fa9df503d3a06bb79190e7ab79238a538a4d1f0e1ad39a9`
+联合 refinement runner|`geometry_20261116_request243_joint_refinement.py`|48824|`03585e54c46d5182a11b9b50b4977b9431525345fd5935962c43375329be24f9`
+联合 necessary reader|`root_20261116_request243_refinement_necessary.py`|44584|`bd898ec5d5b97081b7540404e1c5a19e9501026965916a65bab903ab7a39d0c3`
+same-C composer|`root_20261116_request243_same_C_composition.py`|37829|`3581c694c4dd1996bce5faf0baaef29f29e0e9f76e825b9de046d7cedee0fb6c`
+same-C runner|`geometry_20261116_request243_same_C_refinement.py`|45760|`69d0c663b4c16646fc3054b8787e6ad608eb278bb9ae40b6e634be6700814a0d`
+same-C necessary reader|`root_20261116_request243_same_C_necessary.py`|35746|`ed4c0c15d7f23438a26a8046c7cd733b31c5d28420d0def8723c4a84241d718c`
 
 新 evidence 的 schema 是 `request243-same-evaluation-analytic-angle-and-complete-metric-evidence-v1`，frame 是 `REQUEST243_ANALYTIC_ANGLE_PROJECTION_COMPLETE_METRIC_EVIDENCE`。其 INPUT_SCHEMA、SERIES_INPUT 与 SERIES_SCHEMA 由该真实 schema 派生，不拿原 request241 schema 代称新文件。其他六个 caller 的当前 schema 同样独立使用 request243；原祖先 schema、原 source pins、旧 source-view 输出以及仍在使用的科学角色不全局改名。
 
@@ -313,18 +313,18 @@ same-C 原八阶段的每个原必要body仍独立完整读取；合并摘要保
 
 same-C 具体资源对象逐结构未改，供实际调用复核如下：
 
-|范围|原明确值|
-|---|---|
-|head精度与积分|precision_bits384；absolute_bits128；relative_bits112；guard_bits8；evaluation_limit100000|
-|head cover|value_width_bits32；max_depth48；query_depth16；max_panels400000；max_query_nodes400000；budget1650s|
-|head owned|complete_phase1800s；cut_readout120s；shutdown30s；free2147483648B|
-|最后测量与close|原900s reserve；每child shutdown30s；free2147483648B|
-|单 metric／comparison|metric240s；comparison120s；metadata reader cap300s|
-|单 measurement|300s；interval_bits256；sqrt_bits128；angular initial depth2；max_depth20；max_cells100000|
-|measurement政策|width_goal1/100000000；metric_reference_eta1/1000000；max_inverse_steps80；max_phase_query_cells100000|
-|same-C live query|precision256；absolute128；relative128；guard8；evaluation_limit200000；value_width80；integral_depth40；inverse_depth40；max_panels100000；max_nodes200000；budget900s|
-|实际有限 t 网格|原三个level subdivisions4／8／16；原四prefix witness，coordinate1/2，q为0、1/4及两反射|
-|本次唯一新增诊断政策|物理角 half-width cap1/256；完整Taylor阶数24；其余M/N/precision/budget从实际R575继承|
+范围|原明确值
+-|-
+head精度与积分|precision_bits384；absolute_bits128；relative_bits112；guard_bits8；evaluation_limit100000
+head cover|value_width_bits32；max_depth48；query_depth16；max_panels400000；max_query_nodes400000；budget1650s
+head owned|complete_phase1800s；cut_readout120s；shutdown30s；free2147483648B
+最后测量与close|原900s reserve；每child shutdown30s；free2147483648B
+单 metric／comparison|metric240s；comparison120s；metadata reader cap300s
+单 measurement|300s；interval_bits256；sqrt_bits128；angular initial depth2；max_depth20；max_cells100000
+measurement政策|width_goal1/100000000；metric_reference_eta1/1000000；max_inverse_steps80；max_phase_query_cells100000
+same-C live query|precision256；absolute128；relative128；guard8；evaluation_limit200000；value_width80；integral_depth40；inverse_depth40；max_panels100000；max_nodes200000；budget900s
+实际有限 t 网格|原三个level subdivisions4／8／16；原四prefix witness，coordinate1/2，q为0、1/4及两反射
+本次唯一新增诊断政策|物理角 half-width cap1/256；完整Taylor阶数24；其余M/N/precision/budget从实际R575继承
 
 same-C runner的 `invoke` 取实际剩余原钟和声明cap的较小值；非measurementrole保原900s余量，measurementrole按原可用时间。每role只启动一次；没有内部失败重开原clock或自动重试科学。前一ownedtree不quiet、missingactualfield、head不完整、firstB缺失、资源余量不足或未知来源都使用原准确not-started/partial原因。没有因为新增R580诊断可选而绕过必要来源，也没有因R580未付截断其他原合法场。
 

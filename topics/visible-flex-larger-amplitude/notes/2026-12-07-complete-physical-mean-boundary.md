@@ -22,12 +22,12 @@ Crucially, this later refine() invokes the existing 2J nonconstant endpoint rows
 
 The original complete execution used first-curvature as its second control. At the end of the J9 design its first length was .42612769066209394 and first sign −1.4839767983153156; every other literal metric field was unchanged. The waist gap was .401665406014479. The two endpoint C values were .7292557906141292 and .7292557906020704, giving a physical mean mismatch about −1.35820407368e−11. The retained residual was 4.67414e−9.
 
-| angular/polar order | sampled full Cartesian Gram | sampled C D | material witness / D | physical n mean mismatch |
-|---|---:|---:|---:|---:|
-| 9 / 8, complete mean design | 3.49013805807e−4 | 9.64551213 | .154928798 | −1.3582e−11 |
-| 12 / 9, same radial word | 1.85738978e−4 | 9.92596 | .15581774 | −5.6428e−7 |
-| 16 / 10, same radial word | 1.28187239e−4 | 10.36410 | .15628570 | −7.6798e−7 |
-| 20 / 12, same radial word | 3.52376606e−5 | 10.39894 | .15701318 | −4.4218e−7 |
+angular/polar order|sampled full Cartesian Gram|sampled C D|material witness / D|physical n mean mismatch
+-|-:|-:|-:|-:
+9 / 8, complete mean design|3.49013805807e−4|9.64551213|.154928798|−1.3582e−11
+12 / 9, same radial word|1.85738978e−4|9.92596|.15581774|−5.6428e−7
+16 / 10, same radial word|1.28187239e−4|10.36410|.15628570|−7.6798e−7
+20 / 12, same radial word|3.52376606e−5|10.39894|.15701318|−4.4218e−7
 
 The J9 positional/first/second rim seams were approximately 1.12124e−5, 8.95454e−6 and 6.46727e−5. The J20 second-jet seam was .00865107. The high-order geometry therefore fails the thickness budget as well as complete seam matching, and its material amplitude is still below .2D. These are sampled Cartesian measurements, not continuous upper certificates. The sampled normal-chord radius remains an upper bound on reach, never a lower certificate.
 

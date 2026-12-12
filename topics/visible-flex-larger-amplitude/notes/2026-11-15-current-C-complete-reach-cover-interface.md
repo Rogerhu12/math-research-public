@@ -16,9 +16,9 @@ R422-current-C-ten450-complete-closed-reach-cover-v1
 
 运行文件当前身份：
 
-|文件|bytes|SHA-256|
-|---|---:|---|
-|`geometry_20261115_current_C_ten_complete_reach_cover.py`|60426|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`|
+文件|bytes|SHA-256
+-|-:|-
+`geometry_20261115_current_C_ten_complete_reach_cover.py`|60426|`3ea1ef9fb56ec10301defa18d832681d6061d8646e78893957ca160279b71834`
 
 R418 源码/已冻结全域 metric 消费者不变。本组件不读取或要求 R418 成功；实际路径直接由同场完整一 jet 包围。reach 成功也不会替代 R418 的同一原目标责任。
 
@@ -69,17 +69,17 @@ R417 `cell(path, upper, sqrt_bits)` 实际回传的下列字段直接使用，�
 
 ## 3. 原 callee 与完整来源 pins
 
-|直接源|SHA-256|调用范围|
-|---|---|---|
-|`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|`load_accurate_cut_field`、准确 field/target/model|
-|`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|`bound_json`、`bind_loaded_shared_bundle`|
-|`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|当前类 owner 绑定、`cell`、`dyadic_box`|
-|`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|实际 R416 所持模块的 `certify_cell`、`bounds`、原 `cell_specs` 索引定义；不运行旧初始化|
-|`geometry_20261115_local_cuff_cross_gram_owner.py`|`0b52a408e08a12c1a16594658510b589ce20d9b2a75430ed5676869e12290456`|`CuffOwner`、完整系数/常数、`test`|
-|`geometry_20261115_rational_phase_cover.py`|`f6214d1dc66f9890e99f5d9bbbc93fa0e6524acd6ac879f0058ea023ebc17537`|`GATE_ORDER`、`catalog_for`、`strict_interval`|
-|`geometry_20261115_joint_phase_normal_balls.py`|`c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466`|`evaluate_joint`，旧两单端 OR 与 joint 全保|
-|`root_mixed_phase_normal_balls.py`|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`|原准确有理核、向上根、法向球、Sturm/多项式|
-|`geometry_20261115_shared_curvature_diameter_budget.py`|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`|仅纯 `ImageBounds`；不调用旧 loader/old tau 比较器|
+直接源|SHA-256|调用范围
+-|-|-
+`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|`load_accurate_cut_field`、准确 field/target/model
+`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|`bound_json`、`bind_loaded_shared_bundle`
+`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|当前类 owner 绑定、`cell`、`dyadic_box`
+`geometry_20261115_shared_active_interval_balls.py`|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`|实际 R416 所持模块的 `certify_cell`、`bounds`、原 `cell_specs` 索引定义；不运行旧初始化
+`geometry_20261115_local_cuff_cross_gram_owner.py`|`0b52a408e08a12c1a16594658510b589ce20d9b2a75430ed5676869e12290456`|`CuffOwner`、完整系数/常数、`test`
+`geometry_20261115_rational_phase_cover.py`|`f6214d1dc66f9890e99f5d9bbbc93fa0e6524acd6ac879f0058ea023ebc17537`|`GATE_ORDER`、`catalog_for`、`strict_interval`
+`geometry_20261115_joint_phase_normal_balls.py`|`c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466`|`evaluate_joint`，旧两单端 OR 与 joint 全保
+`root_mixed_phase_normal_balls.py`|`ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6`|原准确有理核、向上根、法向球、Sturm/多项式
+`geometry_20261115_shared_curvature_diameter_budget.py`|`b1c2dfb9bd99c0777805da938c38e428da32db8ed5fa6238c9433ed9aede5ad0`|仅纯 `ImageBounds`；不调用旧 loader/old tau 比较器
 
 这些是直接源；R416 与 R417 自己的原完整闭包仍由原入口核。675 虽然在其历史文件里保留旧 source pins，但本组件**不调用**旧 `initialise_runtime`。实际已初始化的 `current.Active.__file__` 及 SHA 另核为本次 pinned 675；`certify_cell` 只在传入的 R416 field 上计算。
 
@@ -213,21 +213,21 @@ accurate_family_reach_lower = 原 tau
 
 主要原件：
 
-|成员|完整作用|
-|---|---|
-|`input-binding.json`|本次所有真实输入/当前场/帽/原目标/直接源身份与显式 K/tau|
-|`large-arrays/complete-root-universe.json`|每原 piece、两 sheet、两帽与完整 rank 公式|
-|`large-arrays/complete-spatial-enclosures.jsonl.gz`|每次真实活动六 jet/帽 cell 的完整原包围、球、正则/曲率值及来源|
-|`large-arrays/complete-curvature-cover.jsonl.gz`|全部实际闭 split、terminal、原未付地址|
-|`large-arrays/complete-pair-space-phase-cover.jsonl.gz`|全 root begin/end、每空间×phase 原门、完整 Sturm catalog、split 和 terminal|
-|`large-arrays/actual-complete-collar-coefficients.json`|原 R282 完整当前系数，含 mean/Nyquist|
-|`large-arrays/actual-cuff-local-constants.json`|原 CuffOwner 全候选/实际选择与范围|
-|`large-arrays/same-accurate-cut-DAG.json`|同一 R416 实系数表达|
-|`large-arrays/complete-original-ten-target-binding.json`|同一十参数/原 C/原目标|
-|`large-arrays/current-complete-cap-binding.json`|R417完整 marker/side/cuff/高度与来源|
-|`large-arrays/actual-used-complete-field-identity.json`|本次真实使用的原节点/表达身份；不补造未用数组|
-|`result.json`|完整计数、所有 pending、曲率/路径/D/pair/最终范围|
-|`necessary-summary.json`|唯一对外必要摘要，最多90000 B|
+成员|完整作用
+-|-
+`input-binding.json`|本次所有真实输入/当前场/帽/原目标/直接源身份与显式 K/tau
+`large-arrays/complete-root-universe.json`|每原 piece、两 sheet、两帽与完整 rank 公式
+`large-arrays/complete-spatial-enclosures.jsonl.gz`|每次真实活动六 jet/帽 cell 的完整原包围、球、正则/曲率值及来源
+`large-arrays/complete-curvature-cover.jsonl.gz`|全部实际闭 split、terminal、原未付地址
+`large-arrays/complete-pair-space-phase-cover.jsonl.gz`|全 root begin/end、每空间×phase 原门、完整 Sturm catalog、split 和 terminal
+`large-arrays/actual-complete-collar-coefficients.json`|原 R282 完整当前系数，含 mean/Nyquist
+`large-arrays/actual-cuff-local-constants.json`|原 CuffOwner 全候选/实际选择与范围
+`large-arrays/same-accurate-cut-DAG.json`|同一 R416 实系数表达
+`large-arrays/complete-original-ten-target-binding.json`|同一十参数/原 C/原目标
+`large-arrays/current-complete-cap-binding.json`|R417完整 marker/side/cuff/高度与来源
+`large-arrays/actual-used-complete-field-identity.json`|本次真实使用的原节点/表达身份；不补造未用数组
+`result.json`|完整计数、所有 pending、曲率/路径/D/pair/最终范围
+`necessary-summary.json`|唯一对外必要摘要，最多90000 B
 
 每个 gzip ledger 保压缩原 bytes/SHA、decoded bytes/SHA 与完整行数。这里只记录这次实际流，不把它当 root 本地逐数值复核。完整大 ledger、DAG、输入数组和 source tree 不分包、编码或上传到 Git/Release/artifact。
 

@@ -6,15 +6,15 @@
 
 现有链确有全场有限表达式，而现有点值 `jets()` 并不是连续区间包围。新入口使用以下边界：
 
-| 对象 | 实际来源 | 新解释规则 |
-|---|---|---|
-| 完整 prefix | 同一 `load_shared_bundle` 返回的 `saved.quintic.x/nodal`，含实际 R249 选择 | 每组共有节点的全部值、一阶、二阶数值作为精确二进制有理数，定义唯一实 quintic；导数由该多项式求出 |
-| 完整 native/collar | 同一 `A.tail.node_coefficients(index)`，三组全部 Cartesian FFT 幅度 | 保每个实际节点的全部 $0\ldots N/2$ 模，包括均值及 Nyquist；精确同节点 Hermite/collar，非 truncated cardinal witness |
-| 几何背景 | 同一 `A.shared_background` 的 exact descriptor、全部节点及幂系数 | 使用唯一 $B,B',B''$；原目标度量表不换成 $B'$ |
-| 材料角 | 完整 actual core 与已有严格正密度证明 | 直接复合完整 $\Phi(\phi)$，不 FFT 截断复合角，也不数值求逆 |
-| 配准 | 原唯一 `saved.registration` | 记录角的准确实 $\cos\beta,\sin\beta$ 与全部平移；不把打印的近似矩阵当精确正交阵 |
-| 完整 cut correction | 原 cut 的全部 prefix/node jets 与原 $W,v,b$ | R279 所列整个角函数的 Hermite 校正，包含均值和平移 |
-| 两个帽 | 已冻 `geometry_20261115_fixed_cap_rational_balls.py` | 同一 plan/assembly、原图参数、完整上下帽 quadtree，不造帽数据 |
+对象|实际来源|新解释规则
+-|-|-
+完整 prefix|同一 `load_shared_bundle` 返回的 `saved.quintic.x/nodal`，含实际 R249 选择|每组共有节点的全部值、一阶、二阶数值作为精确二进制有理数，定义唯一实 quintic；导数由该多项式求出
+完整 native/collar|同一 `A.tail.node_coefficients(index)`，三组全部 Cartesian FFT 幅度|保每个实际节点的全部 $0\ldots N/2$ 模，包括均值及 Nyquist；精确同节点 Hermite/collar，非 truncated cardinal witness
+几何背景|同一 `A.shared_background` 的 exact descriptor、全部节点及幂系数|使用唯一 $B,B',B''$；原目标度量表不换成 $B'$
+材料角|完整 actual core 与已有严格正密度证明|直接复合完整 $\Phi(\phi)$，不 FFT 截断复合角，也不数值求逆
+配准|原唯一 `saved.registration`|记录角的准确实 $\cos\beta,\sin\beta$ 与全部平移；不把打印的近似矩阵当精确正交阵
+完整 cut correction|原 cut 的全部 prefix/node jets 与原 $W,v,b$|R279 所列整个角函数的 Hermite 校正，包含均值和平移
+两个帽|已冻 `geometry_20261115_fixed_cap_rational_balls.py`|同一 plan/assembly、原图参数、完整上下帽 quadtree，不造帽数据
 
 九个原 defining/kernel 源已从实际公开 commit `763f5d841ac86548aca689fd0154ce31875b5dd9` 的小源码对象逐 SHA 核对。它们由新源 `SOURCE_PINS` 明列；旧 loader 内部还执行其原全部来源核。当前新增源码不是那个历史 commit 的内容，最终身份以本次交付 SHA 为准。
 
@@ -164,9 +164,9 @@ future SHA 均来自实际输出，不预编。`complete-mixed-pairs.jsonl.gz` �
 
 ## 7. 本次公开源码身份
 
-| 完整入口 | 字节 | SHA256 |
-|---|---:|---|
-| `geometry_20261115_shared_active_interval_balls.py` | 33310 | `675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b` |
-| `geometry_20261115_complete_mixed_phase_component.py` | 22006 | `dbdedb450ca2280f37802258377e5fd8728b9f20ce2545f22ec141b6965bc3ed` |
+完整入口|字节|SHA256
+-|-:|-
+`geometry_20261115_shared_active_interval_balls.py`|33310|`675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`
+`geometry_20261115_complete_mixed_phase_component.py`|22006|`dbdedb450ca2280f37802258377e5fd8728b9f20ce2545f22ec141b6965bc3ed`
 
 root已逐段读完整两源、此接口及相应原生产者，核六jet乘积/链式法则、全部cut三权、法向完整归一化、两反射片、原旋转family和完整rank未访问后缀。Arb外向区间及精确端点API已对官方文档核对；这里没有把静态检查当实际执行。可重算的本地静态receipt不提交。没有实际run或场输出SHA可报告；待原流程自然产生真实完整接受场后，直接执行此参数化入口，继续支付明确保留的local与全局责任。

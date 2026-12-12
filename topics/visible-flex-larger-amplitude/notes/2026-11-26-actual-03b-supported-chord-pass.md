@@ -22,22 +22,22 @@
 
 完整准确必要式、所有界的方向和适用范围已在 [支持外弦长完整证明](2026-11-26-supported-initial-meridian-chord-necessity.md) 给出。本次实际返回为：
 
-| 字段 | 实际返回 |
-| --- | --- |
-| complete | true |
-| radial_cover | true |
-| all_tail | true |
-| angle_cover | true |
-| rho_positive | true |
-| all_supported_chords | true |
-| point_obstruction | false |
-| supported_closure_impossible_at_this_input | false |
-| Q_independent | true |
-| newQ_report_consumed | false |
-| radial_leaves / angle_leaves | 384 / 256 |
-| whole_scalar_calls | 765 |
-| radial_accuracy / angle_accuracy | false / false |
-| root_calls / F_residual_calls / J_calls / JT_calls | 0 / 0 / 0 / 0 |
+字段|实际返回
+-|-
+complete|true
+radial_cover|true
+all_tail|true
+angle_cover|true
+rho_positive|true
+all_supported_chords|true
+point_obstruction|false
+supported_closure_impossible_at_this_input|false
+Q_independent|true
+newQ_report_consumed|false
+radial_leaves / angle_leaves|384 / 256
+whole_scalar_calls|765
+radial_accuracy / angle_accuracy|false / false
+root_calls / F_residual_calls / J_calls / JT_calls|0 / 0 / 0 / 0
 
 两项请求精度没有达到，完整覆盖及严格包围并未因此失效。实际径向和角向分别因完整 cover 的叶数准入预算自然结束，没有删掉余段、尾段或未达到精度的胞。summary_errors 和 missing_outputs 都为空。
 

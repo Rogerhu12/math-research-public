@@ -10,12 +10,12 @@ $$
 $$
 Thus the target radial width $L$, slope ratio $w_1/w_0$ and primary amplitude ratio $A_1/A_0$ are three linear moment conditions on $g$. The mode-2 phase was specified at each end modulo a half-turn, with two half-turn choices per word. Terminal transitions use the smooth selector on $\nu=w/\sqrt{1+w^2}$; they carry a different physical curvature field from log interpolation. Two actual modes $j=2,5$ were used for the terminal line at depth/stations-per-leg $24/36,48/72,64/96$. The normalized mode-2 terminal jet allowances were $4$ and $14$, with mode-5 allowance $8$. Each seed used thirty degree-four gated splines and retained the actual open endpoint germs; the linear programs enforced the literal three moments, the sampled log-slope bound $90$, $0.008\le y_u\le32$, the slope interval $[.001,2]$ and coefficient bounds in the source.
 
-| Terminal word | Allowance 4, zero extra half-turn | Allowance 4, one extra half-turn | Allowance 14, zero extra half-turn | Allowance 14, one extra half-turn |
-|---|---|---|---|---|
-| 0 | status 2 | status 2 | status 2 | status 2 |
-| 1 | status 2 | status 2 | status 2 | status 2 |
-| 2 | status 2 | status 2 | status 2 | status 2 |
-| 3 | status 2 | status 2 | status 2 | status 2 |
+Terminal word|Allowance 4, zero extra half-turn|Allowance 4, one extra half-turn|Allowance 14, zero extra half-turn|Allowance 14, one extra half-turn
+-|-|-|-|-
+0|status 2|status 2|status 2|status 2
+1|status 2|status 2|status 2|status 2
+2|status 2|status 2|status 2|status 2
+3|status 2|status 2|status 2|status 2
 
 All sixteen original linear programs ended with HiGHS infeasibility in their fixed, finite representation. All sixteen have null domain exceptions. The conditional mode-5 fits, independent fine chart, finite bridge and first-cell checks received zero feasible seeds; consequently there are no realized shapes from those stages. Infeasibility of these particular constrained linear programs gives no uniform exclusion for other angular clocks or radial geometries.
 

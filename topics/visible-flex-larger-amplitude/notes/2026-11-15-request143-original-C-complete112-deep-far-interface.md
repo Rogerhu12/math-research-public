@@ -11,10 +11,10 @@
 
 生产器为geometry_20261115_stored_continuous_C_far_graph.py，16,333 B，SHA256 fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a。参数只有：
 
-| 参数 | 实际请求值 |
-|---|---:|
-| far_port | 159 |
-| precision_bits | 256 |
+参数|实际请求值
+-|-:
+far_port|159
+precision_bits|256
 
 准确根选择仍未解析为某一具体序列。每个输出区间依据R312，统一包含原允许根族的每一种固定选择；mode2的准确零图来自原准确校准定义和半线唯一性。源码不运行有限RK校准、不用65/64替代原根、不读取旧zero-J或readylineargraph。
 
@@ -22,10 +22,10 @@
 
 ## 2. 冻结运行文件
 
-| 文件 | bytes | SHA256 |
-|---|---:|---|
-| public-original-continuous-C-far-graph-request.json | 9331 | c5e9931aaefe1b8d4cd8c45a77009b3e7975ed43c77dd319f13304f7855bb3b5 |
-| visible-larger-public-continuous-C-far-graph.yml | 22674 | 93bcf11b4058b2fe04dd4bc7767fdce8193490faa830f7966849c213ab80e7b5 |
+文件|bytes|SHA256
+-|-:|-
+public-original-continuous-C-far-graph-request.json|9331|c5e9931aaefe1b8d4cd8c45a77009b3e7975ed43c77dd319f13304f7855bb3b5
+visible-larger-public-continuous-C-far-graph.yml|22674|93bcf11b4058b2fe04dd4bc7767fdce8193490faa830f7966849c213ab80e7b5
 
 提交目标为本题computations/请求文件、仓库.github/workflows/工作流和本题notes/本完整接口。可重算static receipt及两份完整diff仅保留临时草稿，不提交Git。两份相对request139的完整diff身份如下：
 
@@ -38,11 +38,11 @@
 
 三份输入逐dict沿用139，全部来自已知历史commit 8bd267107cc8710d371f3b62c02986655ac965b0。恢复只使用确切Git对象及原文件字节，不重序列化，不执行原native或calibration来“重新生成相似输入”。
 
-| 输入 | bytes | SHA256 |
-|---|---:|---|
-| 原T112完整config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| 原calibration ledger ready | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| 原stored reference ready | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+输入|bytes|SHA256
+-|-:|-
+原T112完整config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
+原calibration ledger ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+原stored reference ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 准确历史路径分别为：
 

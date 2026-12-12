@@ -12,21 +12,21 @@ actual191 已完成八次真实 model 调用及八次对应新 warm 的 fresh FD
 
 ## 404.2 实际运行与源身份
 
-|项目|本次实际身份|
-|---|---|
-| repository | `Rogerhu12/math-research-public` |
-|request|191|
-| source commit | `7891ee252147194137c2a933b6407a7c2c0ac19f` |
-| run | `43766271165` |
-| compute job | `132971948907`，`original-thirty-nine-batches` |
-|创建|2026-11-15 21:54:31 UTC|
-|官方终态|completed / failure|
-| workflow | `.github/workflows/visible-larger-public-thirty-nine-batches.yml` |
-| request | `public-thirty-nine-batch-request.json`，11027 B / `941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11` |
-| recipe | `public-thirty-nine-model-recipe.json`，29930 B / `bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e` |
-| batch worker | 28049 B / `9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b` |
-| necessary reader / lifecycle helper | 52090 B / `f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1` |
-| workflow bytes | 13045 B / `90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e` |
+项目|本次实际身份
+-|-
+repository|`Rogerhu12/math-research-public`
+request|191
+source commit|`7891ee252147194137c2a933b6407a7c2c0ac19f`
+run|`43766271165`
+compute job|`132971948907`，`original-thirty-nine-batches`
+创建|2026-11-15 21:54:31 UTC
+官方终态|completed / failure
+workflow|`.github/workflows/visible-larger-public-thirty-nine-batches.yml`
+request|`public-thirty-nine-batch-request.json`，11027 B / `941dd0cda2dff96f6889a3b327c86aee2df3f0a3484d96f12344e55801962b11`
+recipe|`public-thirty-nine-model-recipe.json`，29930 B / `bf443e95b3f49438b45b81212485bae2261056238f20e5d9cec85b596c46dd0e`
+batch worker|28049 B / `9631f34cb0a0ccbcc08666e9ea8476174edaf3cfaf9bf544304cff4cdec8468b`
+necessary reader / lifecycle helper|52090 B / `f10cb06439daef0be952a465bf75790703265bd6565f39274d7fea8ce94fc4b1`
+workflow bytes|13045 B / `90e51773a675b6d0576ae8d1ff5dd3df0ce4183e1a40ccd89ab964d917762c3e`
 
 原官方日志只取得一次。连接器返回的完整字符串按 UTF-8 编码为 99194 B，SHA256 为 `e8ced76b8c034d5605b116495cb98df2f16c0c0f5cab110d089470ec06c63ace`。这是连接器解码字符串的 UTF-8 身份，不冒称未经解码的 HTTP 原响应字节身份。解析视图仅逐物理行移去一个行首 BOM，再移去锚定的 Actions 时间前缀；原字符串保留。实际没有完整 `BEGIN_REQUEST191_...` 摘要帧，因为超限 guard 在正文打印前已停止。
 
@@ -49,12 +49,12 @@ actual191 已完成八次真实 model 调用及八次对应新 warm 的 fresh FD
 
 本次原 39-query 科学源：
 
-|源|SHA256|
-|---|---|
-| domain operator | `0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d` |
-| condensed warm | `568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9` |
-| condensed response / FD | `fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c` |
-| collocation observer warm | `59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea` |
+源|SHA256
+-|-
+domain operator|`0dc60f8a43da0eed700e9e70235759b42890c038121c1f5a973fc6a417bf038d`
+condensed warm|`568d1f22ef9de4fe31d1a9e570ed66b3b91fb51525fc5dd5eb27f99c4901d3a9`
+condensed response / FD|`fc92e7d900b0ccc24f6d6a162443112122f0e724c1e6b235914d23c593b4754c`
+collocation observer warm|`59fa547d08f01f43b9000f8f58bb2c3eb03cc06a3a6f92dbeeedf728b08b19ea`
 
 原完整 H、A/AT、B/BT、outside 恢复、线性 reserve、真实域与 merit 判据、17 档试步、fresh FD 和资源停止语义都未改。本次请求最多八个 model/FD 对；between-batches 预算 10500 s，科学 step 175 min，job 195 min；这些是资源上限，不是最终数学判据。
 
@@ -62,16 +62,16 @@ actual191 已完成八次真实 model 调用及八次对应新 warm 的 fresh FD
 
 原 child finished 事件直接给出下表。表中秒数和 trial 数均为原输出，没有重新计算科学量。
 
-|batch|model exit|model 秒|fresh FD exit|FD 秒|已保存原 trial 数|必要单批文件 B|
-|---:|---:|---:|---:|---:|---:|---:|
-|0|0|794.193616772|0|20.517259364999973|4|33820|
-|1|0|796.0074844|0|30.13381656499996|3|34381|
-|2|0|793.856281613|0|18.100008745000196|4|37735|
-|3|0|796.52703367|0|18.060375514000043|3|33476|
-|4|0|790.564009493|0|17.79744062000009|3|33076|
-|5|0|791.8431398230005|0|18.011741061000066|2|29871|
-|6|0|799.2981521470001|0|18.149529799999982|2|27633|
-|7|0|802.3557987649992|0|18.033178139000483|3|34039|
+batch|model exit|model 秒|fresh FD exit|FD 秒|已保存原 trial 数|必要单批文件 B
+-:|-:|-:|-:|-:|-:|-:
+0|0|794.193616772|0|20.517259364999973|4|33820
+1|0|796.0074844|0|30.13381656499996|3|34381
+2|0|793.856281613|0|18.100008745000196|4|37735
+3|0|796.52703367|0|18.060375514000043|3|33476
+4|0|790.564009493|0|17.79744062000009|3|33076
+5|0|791.8431398230005|0|18.011741061000066|2|29871
+6|0|799.2981521470001|0|18.149529799999982|2|27633
+7|0|802.3557987649992|0|18.033178139000483|3|34039
 
 十六个 child 的 stderr 都是 0 B，完整 stderr 读回标志为 true。model stdout 及 FD stdout 只保原 bytes/SHA，没有输出其完整科学正文；不能把它们的身份等同已读内容。
 

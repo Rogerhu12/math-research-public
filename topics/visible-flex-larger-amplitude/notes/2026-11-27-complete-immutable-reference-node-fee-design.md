@@ -21,17 +21,17 @@
 
 节点生产器固定使用：
 
-| 角色 | 完整 SHA256 |
-|---|---|
-| 全批费用协调器 | `3feff893d09257748d153f0423e75d64eafe75777933ba85ee67611ce61cad6d` |
-| 准确均值生产器 | `ce686a593cd81167167adfda966b423e2d95f1c9ce708f5d7252089baed24f1d` |
-| 完整均值/profile/节点公式消费者 | `2859943d522cd764b686112acd0acdb065dc6a893625f4a8e237641caf041d36` |
-| 原准确 reference | `4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3` |
-| 全域标量闭包 | `a846d373421df655da3bbba2491847b0cd016ae6db09b5d4176be227b2bc9ce6` |
-| 实际四 jet provider | `0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b` |
-| 实际均值核 | `f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917` |
-| 完整材料包络/历史消费者 | `c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152` |
-| 原完整地点 walker | `4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60` |
+角色|完整 SHA256
+-|-
+全批费用协调器|`3feff893d09257748d153f0423e75d64eafe75777933ba85ee67611ce61cad6d`
+准确均值生产器|`ce686a593cd81167167adfda966b423e2d95f1c9ce708f5d7252089baed24f1d`
+完整均值/profile/节点公式消费者|`2859943d522cd764b686112acd0acdb065dc6a893625f4a8e237641caf041d36`
+原准确 reference|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
+全域标量闭包|`a846d373421df655da3bbba2491847b0cd016ae6db09b5d4176be227b2bc9ce6`
+实际四 jet provider|`0d09ca45500e85c2cdada0155c79a8db71b92d84600743a90db88889ac58662b`
+实际均值核|`f8487dfe917e76dae12e3ba5667f66423ada305c077160d606d6f6aea6dc3917`
+完整材料包络/历史消费者|`c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152`
+原完整地点 walker|`4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`
 
 完整 actual report 和五输入（reference bundle、carrier、node report、scalar input、preparation report）按已刊完整 binder 再核。seed model、原固定 core/H、固定 chart、完整 scalar definition、source 全文 SHA、全部径向节点均不能改变。原报告失败时仍保持实际失败字段；没有首个完整场不妨碍处理已有成功参考批次，但不得写成场已存在。
 
@@ -110,11 +110,11 @@ central 分支调用原 `285994.bound_reference_node` 与完整 `central_profile
 
 两源均是独立完整入口，不修改已刊数学源、provider 或当前正在运行的 solver：
 
-| 文件 | bytes | SHA256 |
-|---|---:|---|
-| `material_envelope_reference_node_inputs.py` | 35219 | `80744e058f95e4d91192b74c9a01c2ed9018858a15b5c8fd83d3b960069e62eb` |
-| `material_envelope_reference_node_fees.py` | 37276 | `81ce42aa036808cb4c429afe8c88f12c13c0afbce179bd3c8167139cd4941917` |
-| `material-envelope-run07-complete-reference-node-fees-ready.json` | 5023 | `ef3a811a765473698167ece2bb9fe1fd635707a153f67739be4dccedf268ae8e` |
+文件|bytes|SHA256
+-|-:|-
+`material_envelope_reference_node_inputs.py`|35219|`80744e058f95e4d91192b74c9a01c2ed9018858a15b5c8fd83d3b960069e62eb`
+`material_envelope_reference_node_fees.py`|37276|`81ce42aa036808cb4c429afe8c88f12c13c0afbce179bd3c8167139cd4941917`
+`material-envelope-run07-complete-reference-node-fees-ready.json`|5023|`ef3a811a765473698167ece2bb9fe1fd635707a153f67739be4dccedf268ae8e`
 
 输入源负责完整实际绑定、所有历史地址及径向/角查询、原 `_plan`/`_mean_cache` 实际只读恢复、原 `evaluate` 新四 jet；费用源负责完整实际 mean/profile producer→request→consumer 来源、所有准确分支、四 jet 范数费和自然预算恢复。费用源完整硬钉输入源的实际 SHA，全部八个既有依赖的实际文件 SHA 已在本地**纯字节**核相等。
 

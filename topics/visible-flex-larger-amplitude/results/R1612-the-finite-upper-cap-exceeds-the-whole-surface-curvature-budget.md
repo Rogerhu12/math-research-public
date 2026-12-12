@@ -93,10 +93,10 @@ The characteristic times use $dt=dr/(rp)$. Propagate the same exponential error 
 
 The enclosed fields are finite dyadic polynomials obtained by quantizing a stored space-time polynomial. Their use does not constrain the Fourier content of an isometric extension. Exact Chebyshev restriction gives polynomials on each subcell. Cleared residuals are evaluated by integer convolution through all triple-product frequencies. For each angular coefficient the sum of absolute local monomial coefficients bounds its modulus on the full real time cell. The radial coefficients $p,K,rp$ and $pK$ are enclosed by Taylor arithmetic at 240-bit interval precision. The analytic continuation in the normalized cell variable to $|x|\le3$ is certified by a positive denominator bound and $|\nu|<1$; a bound $M$ on the complex circle gives a remainder $\le M/[(3-1)3^d]$ after degree $d$. The calculation bounds the differentiated curvature separately. At the cap, separate weighted binomial series of orders $\pm1/2$ through 30 and geometric tail estimates enclose the **entire** Fourier discrepancy. In the hyperbolic cells interval trigonometry subdivides a whole angular period of the finite model. The error along the competitor is uniform on the entire material circle.
 
-| Model and subcells per slab | Geometry degree, angular boxes | Total cells, analytic cells | Initial norm below | Error at $.9$ below | Final invariant error below | $-\ell(9/8,0)$ above | $-\ell(233/200,0)$ above |
-|---|---|---|---:|---:|---:|---:|---:|
-| U24, 2 | 30, 48 | 72, 26 | $8.867\,10^{-14}$ | $1.183\,10^{-7}$ | $3.663\,10^{-6}$ | .88006 | 1.09934 |
-| U40, 2 | 30, 48 | 72, 26 | $2.781\,10^{-14}$ | $8.153\,10^{-9}$ | $2.345\,10^{-7}$ | .88006 | 1.09934 |
-| U40, 4 | 36, 96 | 144, 52 | $2.459\,10^{-14}$ | $2.223\,10^{-9}$ | $5.692\,10^{-8}$ | .88268 | 1.09946 |
+Model and subcells per slab|Geometry degree, angular boxes|Total cells, analytic cells|Initial norm below|Error at $.9$ below|Final invariant error below|$-\ell(9/8,0)$ above|$-\ell(233/200,0)$ above
+-|-|-|-:|-:|-:|-:|-:
+U24, 2|30, 48|72, 26|$8.867\,10^{-14}$|$1.183\,10^{-7}$|$3.663\,10^{-6}$|.88006|1.09934
+U40, 2|30, 48|72, 26|$2.781\,10^{-14}$|$8.153\,10^{-9}$|$2.345\,10^{-7}$|.88006|1.09934
+U40, 4|36, 96|144, 52|$2.459\,10^{-14}$|$2.223\,10^{-9}$|$5.692\,10^{-8}$|.88268|1.09946
 
 For the last row the initial angular width is below $.317983$; the sums of cell growth exponents are below $1.481009$ and $3.241684$. At a witness the finite model has $\bar m=0$ on its first axis. Enlarge each invariant by the full directed error and use $n=2\eta/(R_+-R_-)$, $\ell=nR_+R_-$. This computes a true normal curvature without assuming an axis symmetry of the competitor. The radius and angle identify material points and rotate with any prescribed cap phase. The comparison with the initial diameter now proves the assertion.

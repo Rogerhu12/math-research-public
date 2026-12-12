@@ -19,13 +19,13 @@ The orthonormal traceless components are proportional to $(P_i,\sqrt\Delta B_i)$
 
 Pure source 8398d648dfa6b0f00b19904cd6a95166d7f984b1 contains the full kernel, proof and complete scalar receipts. It regenerates the true regular mode on all337 radial cells, both hemispheres, four rational quarter-angle charts and12 initial angular cells, available depth22.
 
-| Radial indices | Visited | Accepted | Unknown |
-|---|---:|---:|---:|
-| [0,85) | 8160 | 8160 | 0 |
-| [85,169) | 8064 | 8064 | 0 |
-| [169,253) | 75284 | 41674 | 0 |
-| [253,337) | 13620 | 10842 | 0 |
-| Total | 105128 | 68740 | 0 |
+Radial indices|Visited|Accepted|Unknown
+-|-:|-:|-:
+[0,85)|8160|8160|0
+[85,169)|8064|8064|0
+[169,253)|75284|41674|0
+[253,337)|13620|10842|0
+Total|105128|68740|0
 
 Maximum accepted depth13; minimum positive disjunctive lower bound $>1.8355\,10^{-11}$. These four original budgets returned directly in V8, with no invented native job IDs. A variable-shadow invocation failed before its first box; the repair preceded the four complete runs.
 

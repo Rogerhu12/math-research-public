@@ -4,18 +4,18 @@
 
 ## 1. 交付与实际生成
 
-| Git中的源 | bytes | SHA256 |
-|---|---:|---|
-| computations/root_20261116_explicit_coast_base_source_views.py | 6663 | 0c19c91b5b5a02eb68582427b91674b681a5eeebde5d731ad2ab91f3cb167e2e |
-| computations/r503-explicit-coast-base-source-plan.json | 18919 | 2f6113ce7b1928d2954d8768d2117db4452abf89cbb7f2f8b1a57719228e9dd3 |
+Git中的源|bytes|SHA256
+-|-:|-
+computations/root_20261116_explicit_coast_base_source_views.py|6663|0c19c91b5b5a02eb68582427b91674b681a5eeebde5d731ad2ab91f3cb167e2e
+computations/r503-explicit-coast-base-source-plan.json|18919|2f6113ce7b1928d2954d8768d2117db4452abf89cbb7f2f8b1a57719228e9dd3
 
 三个展开源仅Actions实际生成；它们的预览身份如下，不冒当前218或未来220完成来源级联的最终身份。
 
-| 输出basename | bytes | SHA256 |
-|---|---:|---|
-| geometry_20261116_actual202_coast_base_ten_candidate.py | 33550 | 5c62dd98ae8bf2e861248ccb0eabbacc86aceaa5f13cbc195cc6e42b511eae5c |
-| geometry_20261116_actual202_coast_base_ten_full453_frozen450.py | 34418 | 02ca1f2476f74cf3a5d83a044f689449fd785e4bc1018a039b5709340a211890 |
-| geometry_20261116_actual202_coast_base_ten_full453_frozen450_launch.py | 20494 | d2a3107b5f3a556828a8031180fdf9b52ab8d2725061a1f68077a241cdf8b18b |
+输出basename|bytes|SHA256
+-|-:|-
+geometry_20261116_actual202_coast_base_ten_candidate.py|33550|5c62dd98ae8bf2e861248ccb0eabbacc86aceaa5f13cbc195cc6e42b511eae5c
+geometry_20261116_actual202_coast_base_ten_full453_frozen450.py|34418|02ca1f2476f74cf3a5d83a044f689449fd785e4bc1018a039b5709340a211890
+geometry_20261116_actual202_coast_base_ten_full453_frozen450_launch.py|20494|d2a3107b5f3a556828a8031180fdf9b52ab8d2725061a1f68077a241cdf8b18b
 
 generator仅处理完整源码文字、literal count和字节身份；没有import、AST、compile、fixture或科学测试。实际执行须在原入口已建立的RUNNER_TEMP独占computations/HERE里，三个原文件31509/ee367、34835/56cb、20657/227e及plan真实存在。它不启动或重置原科学钟，不覆盖旧源，生成文件用xb/flush/fsync。receipt必须为当前原namespace中的新路径。
 

@@ -4,10 +4,10 @@
 
 ## 1. 唯一入口与冻结身份
 
-| 文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| public-joint-phase-normal-balls-request.json | 5053 | 1899a66371506abb558fa166cf92f9657b1935fb3c1b45658cf2e3aa7ae60e30 |
-| visible-larger-public-joint-phase-normal-balls.yml | 9209 | c5d92273c4bf5f105841c194b9b761e4e585a39026304bfafecf2d167cb00948 |
+文件|字节数|SHA-256
+-|-:|-
+public-joint-phase-normal-balls-request.json|5053|1899a66371506abb558fa166cf92f9657b1935fb3c1b45658cf2e3aa7ae60e30
+visible-larger-public-joint-phase-normal-balls.yml|9209|c5d92273c4bf5f105841c194b9b761e4e585a39026304bfafecf2d167cb00948
 
 workflow 放 .github/workflows/；request 放 topics/visible-flex-larger-amplitude/computations/。唯一 push trigger 正是该 computations request 路径，concurrency 为 visible-larger-r280-joint-phase-normal-balls，cancel-in-progress=false。
 
@@ -24,11 +24,11 @@ workflow 放 .github/workflows/；request 放 topics/visible-flex-larger-amplitu
 
 所有坐标和半径均为整数或准确有理字符串。这里的预期来自下述解析恒等式，尚不是实际运行结果。
 
-| 案例 | 输入要点 | 解析预期 |
-|---|---|---|
-| joint-strict-extension | $p_0=(1,0,0)$，$q_0=(1/2,0,0)$；$n_0=(1,0,0)$，$m_0=(0,1,0)$；四半径为0，$\tau=1/3$ | 两个旧单端均失败；新联合通过；最终 OR 通过 |
-| old-endpoint-retained-when-joint-fails | $p_0=0$，$q_0=(1,0,0)$；$n_0=(0,0,1)$，$m_0=(1,0,0)$；仅固定端法向半径为2，其他半径0，$\tau=1$ | 移动端旧门通过、联合门失败；最终 OR 仍通过 |
-| phase-pi-equality-is-not-a-strict-pass | $p_0=(1,0,0)$，$q_0=(-1,0,0)$；$n_0=(1,0,0)$，$m_0=(0,1,0)$；四半径0，$\tau=1$ | 旧门和联合门均严格拒绝；不能遗漏π等号 |
+案例|输入要点|解析预期
+-|-|-
+joint-strict-extension|$p_0=(1,0,0)$，$q_0=(1/2,0,0)$；$n_0=(1,0,0)$，$m_0=(0,1,0)$；四半径为0，$\tau=1/3$|两个旧单端均失败；新联合通过；最终 OR 通过
+old-endpoint-retained-when-joint-fails|$p_0=0$，$q_0=(1,0,0)$；$n_0=(0,0,1)$，$m_0=(1,0,0)$；仅固定端法向半径为2，其他半径0，$\tau=1$|移动端旧门通过、联合门失败；最终 OR 仍通过
+phase-pi-equality-is-not-a-strict-pass|$p_0=(1,0,0)$，$q_0=(-1,0,0)$；$n_0=(1,0,0)$，$m_0=(0,1,0)$；四半径0，$\tau=1$|旧门和联合门均严格拒绝；不能遗漏π等号
 
 第一例正是证明 §280.4 的严格新增配置，令 $c=\cos\phi$：
 

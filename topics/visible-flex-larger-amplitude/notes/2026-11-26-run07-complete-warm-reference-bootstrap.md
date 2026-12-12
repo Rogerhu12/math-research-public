@@ -16,10 +16,10 @@
 
 随后分别以此确切公开 ref 读取两份 README，并核完整文本 SHA256：
 
-| 文件 | SHA256 |
-|---|---|
-| 根 README | `581402c2148ee8c4ee2af741198ab54a56d71de2b5a7b0d0edf65359121cb102` |
-| 本题 README | `3c1c03b358792b6c9937b95fcfea05b80a572a4da2cce615c4c9832fe929057d` |
+文件|SHA256
+-|-
+根 README|`581402c2148ee8c4ee2af741198ab54a56d71de2b5a7b0d0edf65359121cb102`
+本题 README|`3c1c03b358792b6c9937b95fcfea05b80a572a4da2cce615c4c9832fe929057d`
 
 两者均与已读规矩一致。这不是未发布的本地 commit。控制器首次真实 pull 及后续每次 publication pull 仍比较这两份 README；变化时打印实际差异并停止该控制器等待研究代理读取新规矩。既有周期3000秒规则检查保持原字节。
 
@@ -53,12 +53,12 @@ run05 第1卷为53029 B，SHA256 `6eca69a388330b3e539aac4e2c793ce8256c724d52abf1
 
 ## 6. 本批四件及实际静态检查
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| `public_actions_controller_parallel07_compact_metadata.py` | 19006 | `9a554b0613a2a6766c25c27f46d5fa3d96c9291af0da475aebefd46ee5d63aea` |
-| `visible-larger-centered-normal-20261126-07.yml` | 2238 | `a3baddc9a489b44f0a444ae2bc740fdb0239ece83d3c8aa8f9ea164afc507c7e` |
-| `resume-20261126-actions-request-07.json` | 2361 | `ba0f4a6afa1e7c7491b1c6e8584f5fe2955192695eb32b5d89a92c26de795337` |
-| `resume-20261126-followups-07.json` | 6078 | `8416f67f118d2e90503901f1bad0dc604f8477a6e035d3f05de4fd3f192722c5` |
+文件|字节|SHA256
+-|-:|-
+`public_actions_controller_parallel07_compact_metadata.py`|19006|`9a554b0613a2a6766c25c27f46d5fa3d96c9291af0da475aebefd46ee5d63aea`
+`visible-larger-centered-normal-20261126-07.yml`|2238|`a3baddc9a489b44f0a444ae2bc740fdb0239ece83d3c8aa8f9ea164afc507c7e`
+`resume-20261126-actions-request-07.json`|2361|`ba0f4a6afa1e7c7491b1c6e8584f5fe2955192695eb32b5d89a92c26de795337`
+`resume-20261126-followups-07.json`|6078|`8416f67f118d2e90503901f1bad0dc604f8477a6e035d3f05de4fd3f192722c5`
 
 实际只执行了纯文本/JSON/AST/compile/哈希检查：控制器全文相等替换核；完整原对象五个科学字段相等核；两份 README 公共 ref 和本地字节 SHA 核；四件无尾空白；队列6078 B低于原95000界。未 import 科学模块，未计算 F/J/root/QP，未修改仓库/refs/活动队列，未 dispatch。
 

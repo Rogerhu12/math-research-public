@@ -16,21 +16,21 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 三个科学组件已发表在 `ea24ec16dae1dbcc59da299a329227fc5fa3369c`，本次原字节使用：
 
-|basename|bytes|SHA256|
-|---|---:|---|
-|`geometry_20261115_native_operator_trace128.hpp`|24617|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`|
-|`geometry_20261115_native_operator_stage128.cpp`|10682|`86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926`|
-|`geometry_20261115_native_operator_final128.py`|21548|`a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`|
+basename|bytes|SHA256
+-|-:|-
+`geometry_20261115_native_operator_trace128.hpp`|24617|`950e1810106f2d268dd87da89be9c042ad3d3a014ea25e7c688701d731a3ddb0`
+`geometry_20261115_native_operator_stage128.cpp`|10682|`86782f8038e57bd87f578ca8a4b48640514ce36e8b11de4df172b20bd10d2926`
+`geometry_20261115_native_operator_final128.py`|21548|`a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef`
 
 本次新接线五件，分别发表到 computations、`.github/workflows` 与 notes 的同名路径：
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|`geometry_20261115_native_operator_final128_same_job.py`|30043|`f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141`|
-|`geometry_20261115_native_operator_final128_bridge.mjs`|16367|`00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1`|
-|`public-native-operator-final128-request.json`|28483|`1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40`|
-|`visible-larger-public-native-operator-final128.yml`|24807|`bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8`|
-|本接口|另列冻结表|不自嵌自身 SHA|
+文件|bytes|SHA256
+-|-:|-
+`geometry_20261115_native_operator_final128_same_job.py`|30043|`f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141`
+`geometry_20261115_native_operator_final128_bridge.mjs`|16367|`00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1`
+`public-native-operator-final128-request.json`|28483|`1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40`
+`visible-larger-public-native-operator-final128.yml`|24807|`bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8`
+本接口|另列冻结表|不自嵌自身 SHA
 
 完整相对137 diff 随交接暂存，可从两份完整源重得；不要求永久保存重复 diff／static receipt。全部新源码和参数单件小于100KB，没有 raw 分块或数据重上传。
 
@@ -40,16 +40,16 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 唯一恢复的历史数值输入是 actual91 完整公开包，仍使用冻结运输 helper：
 
-|项|固定值|
-|---|---|
-|run|`43672150224`|
-|source|`b78f0dd1471a118d2ed21467602509d188c2ab67`|
-|artifact ID|`14145200674`|
-|artifact name|`visible-mainline-modelresponse-43672150224-1`|
-|ZIP bytes / SHA|`10267458` / `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6`|
-|original result SHA|`0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04`|
-|original binding SHA|`0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a`|
-|原失败初猜 state SHA|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|
+项|固定值
+-|-
+run|`43672150224`
+source|`b78f0dd1471a118d2ed21467602509d188c2ab67`
+artifact ID|`14145200674`
+artifact name|`visible-mainline-modelresponse-43672150224-1`
+ZIP bytes / SHA|`10267458` / `78b8ae3da20890c5726f7f53228ffeeb8a7fae41eb2c12477139089860aea2b6`
+original result SHA|`0b7200064336361ecb36b0627495fca298b7af758ed37d34d6ae6b1a1898db04`
+original binding SHA|`0119e12bfc7f98732189b76b3fdfa23ae05229937a8ea998c9aa38890ff11d0a`
+原失败初猜 state SHA|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`
 
 重新执行原 source factory、完整 J 和 R273；不读取旧113／122／133／137 packet 或旧 delta 作本次科学输入。原91的 H／target／sigma／far 与原 context 全部保留。所谓“失败父态”只表示明确初猜，不能冒接受锚或 native cache。
 
@@ -57,10 +57,10 @@ stage 数学实现使用已发表 [R305](../results/R305-literal-gram-root-contr
 
 两份原 geometry ready 输入从历史 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 暂时恢复，只使用原 client 已支持的环境槽：
 
-|环境槽|bytes|SHA256|
-|---|---:|---|
-|`VISIBLE_FLEX_FROZEN_LEDGER_READY`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
-|`VISIBLE_FLEX_FROZEN_STORED_READY`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
+环境槽|bytes|SHA256
+-|-:|-
+`VISIBLE_FLEX_FROZEN_LEDGER_READY`|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
+`VISIBLE_FLEX_FROZEN_STORED_READY`|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
 
 对应 Git blobs 为 `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`、`b6c44fe237750f13c8b10366f15525b481a74e09`；完整 paths 在 request 中，恢复不改变 science checkout。它们是几何输入，不是当前 native 解。没有混入 small-core 四输入或其他未消费的历史材料。
 
@@ -97,12 +97,12 @@ guard／owner 的 stderr 单独写入本工作根 `owner-child.stderr.log`，std
 
 ## 6. R305 新 stage 与后三组件的范围
 
-|组件|请求与依赖|真完成责任|仍不宣称|
-|---|---|---|---|
-|stages|同一实际128末态，576段 × 224列，完整226输出|原有限root分支、独立literal Gram、几何响应及两个mean；各段全列|旧逐dL word等价、IEEE roundmap导数、方向误差界|
-|boundary|完整新stage矩阵与当前cut forcing|全577节点、112输入列、完整cut/stage/far行及sigma读回|严格实非共振、native/fullDN接受|
-|endpoint|同态完整boundary图和physical packet|完整338×112的已声明混合读数|全338解析导数或已经得到原完整H响应|
-|audit|同态128节点及全部原默认audit查询，独立于前三者完成|原C-based physical jet／metric程序的真实全量执行及原字段|连续ODE、无限尾、全局metric／strong C2证明|
+组件|请求与依赖|真完成责任|仍不宣称
+-|-|-|-
+stages|同一实际128末态，576段 × 224列，完整226输出|原有限root分支、独立literal Gram、几何响应及两个mean；各段全列|旧逐dL word等价、IEEE roundmap导数、方向误差界
+boundary|完整新stage矩阵与当前cut forcing|全577节点、112输入列、完整cut/stage/far行及sigma读回|严格实非共振、native/fullDN接受
+endpoint|同态完整boundary图和physical packet|完整338×112的已声明混合读数|全338解析导数或已经得到原完整H响应
+audit|同态128节点及全部原默认audit查询，独立于前三者完成|原C-based physical jet／metric程序的真实全量执行及原字段|连续ODE、无限尾、全局metric／strong C2证明
 
 新 stage schema 是 `native-persistent128-shared-angular-contracted-trace-stage-maps-v1`。从同一真实 root tape 缓存角量 partials及名义 Cholesky，方向使用 R305 收缩作用；完整独立 literal Gram、所有113 root坐标、完整226／mean／port及原成功／fallback分支保留。默认 `reference-columns=none`，不额外重复昂贵旧参考列。
 
@@ -118,18 +118,18 @@ boundary 源 `c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96`�
 
 新 parent 在 source factory／fresh64 J／R273 **之前**设置 Python `time.monotonic_ns` 绝对期限，全子树继承。Node 通过同一 Python 的只读 `--budget-read` 得到真实剩余时长；不假设 Node/Python 时钟原点一致。两ready与原91运输是workflow准备步骤；fresh科学开始后的全部绑定、packet导出、编译和数值工作在同一科学deadline内。
 
-|资源|明确请求|
-|---|---:|
-|整个科学子树，从fresh开始|19200 s|
-|末清理／有界读回预留|120 s|
-|owner，含原独立replay|6000 s|
-|owner内独立replay预留|1200 s|
-|stages 主科学cap|8000 s|
-|boundary 主科学cap|600 s|
-|endpoint 主科学cap|600 s|
-|audit 主科学cap|1800 s|
-|请求 threads|4|
-|science step／整个job|330／350 min|
+资源|明确请求
+-|-:
+整个科学子树，从fresh开始|19200 s
+末清理／有界读回预留|120 s
+owner，含原独立replay|6000 s
+owner内独立replay预留|1200 s
+stages 主科学cap|8000 s
+boundary 主科学cap|600 s
+endpoint 主科学cap|600 s
+audit 主科学cap|1800 s
+请求 threads|4
+science step／整个job|330／350 min
 
 组件附加分配为 stages345、boundary720、endpoint345、audit345秒；包含实际编译、子进程grace和组件清理读回。boundary 含两次编译及forcing。它们是分配上限，不能承诺编译或科学会结束。新 wrapper 的 `--seconds` 明确是组件**总**时间；`--scientific-seconds-cap` 另限制主 C++ 科学，`--absolute-deadline-monotonic` 再与父期限相交。内层还预留30秒读回，并从主科学余量中扣15秒child grace。
 
@@ -147,14 +147,14 @@ owner开始前也按真实剩余时间截6000及其replay预留，先保独立au
 
 主要新schema：
 
-|对象|schema|
-|---|---|
-|request|`public-native-persistent128-contracted-trace-final-components-request-v1`|
-|fresh procedure|`native-persistent128-contracted-trace-same-job-final-components-procedure-v1`|
-|live precleanup record|`native-persistent128-contracted-trace-precleanup-components-v1`|
-|bridge return|`native-persistent128-contracted-trace-precleanup-owner-return-v1`|
-|component launcher|`native-persistent128-contracted-trace-final-components-launch-v1`|
-|budget metadata|`native-operator-final128-current-global-resource-plan-v1`|
+对象|schema
+-|-
+request|`public-native-persistent128-contracted-trace-final-components-request-v1`
+fresh procedure|`native-persistent128-contracted-trace-same-job-final-components-procedure-v1`
+live precleanup record|`native-persistent128-contracted-trace-precleanup-components-v1`
+bridge return|`native-persistent128-contracted-trace-precleanup-owner-return-v1`
+component launcher|`native-persistent128-contracted-trace-final-components-launch-v1`
+budget metadata|`native-operator-final128-current-global-resource-plan-v1`
 
 完整组件summary和raw只暂存同job供依赖者读取；父报告拷贝原科学聚合与未完成stage／step／column／query后缀。完整逐stage／逐列详情若不进入有界聚合，另保其count与canonical bytes／SHA，不能声称被删除的全部详情已永久保存。
 

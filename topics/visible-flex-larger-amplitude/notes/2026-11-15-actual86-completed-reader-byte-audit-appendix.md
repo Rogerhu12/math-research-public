@@ -14,15 +14,15 @@ The original result remains one accepted optimization step at $\alpha=1/16$, wit
 
 ## Two different runs and their exact identities
 
-|Item|Original scientific run|Completed byte-reader run|
-|---|---|---|
-|Run|[43668743515](https://github.com/Rogerhu12/math-research-public/actions/runs/43668743515)|[43671332524](https://github.com/Rogerhu12/math-research-public/actions/runs/43671332524)|
-|Source commit|`8d199eda5c1f1df162ded244e8dfd012e0c8d127`|`34d26d1e220a9222ee0559253eb3c61be855493b`|
-|Job|`132673870743`|`132681821546`|
-|Artifact ID|`14143632174`|`14144590986`|
-|Artifact name|`visible-followup-condensedqp-43668743515-1`|`visible-completed-readback-43671332524-1`|
-|ZIP bytes|`668271416`|`1006464`|
-|ZIP SHA256|`1fb22c28c479cd1132ead304d32642abfacb1d7149e0028ef5036f30a915bc75`|`2d373d6c3ca68fe486d6f5e391f20c121469824d3640978fa32a48b9db906185`|
+Item|Original scientific run|Completed byte-reader run
+-|-|-
+Run|[43668743515](https://github.com/Rogerhu12/math-research-public/actions/runs/43668743515)|[43671332524](https://github.com/Rogerhu12/math-research-public/actions/runs/43671332524)
+Source commit|`8d199eda5c1f1df162ded244e8dfd012e0c8d127`|`34d26d1e220a9222ee0559253eb3c61be855493b`
+Job|`132673870743`|`132681821546`
+Artifact ID|`14143632174`|`14144590986`
+Artifact name|`visible-followup-condensedqp-43668743515-1`|`visible-completed-readback-43671332524-1`
+ZIP bytes|`668271416`|`1006464`
+ZIP SHA256|`1fb22c28c479cd1132ead304d32642abfacb1d7149e0028ef5036f30a915bc75`|`2d373d6c3ca68fe486d6f5e391f20c121469824d3640978fa32a48b9db906185`
 
 Root uniquely verified and downloaded the small reader artifact, including its official metadata, ZIP digest, CRCs and member paths. The local appendix consumes that completed extraction. It did not download or re-extract the 668 MB scientific ZIP.
 
@@ -38,13 +38,13 @@ The appendix's standard-library reader hashes all eighteen files in the download
 
 Five complete, unreformatted original JSON reports are included in the reader artifact:
 
-|Original file|Bytes|SHA256|
-|---|---:|---|
-|`twenty-five-condensed-warm/driver-status.json`|2,870,978|`7d6e7fa1fa3e92397d353f1e9b7c2a9c12d750f9714c2e79b1cfdfc40862a235`|
-|`twenty-five-condensed-warm/model-000.json`|709,843|`a11cc6f925021c3a9ed2bf0de32a371132ddbf697c92926ece8d461ccab603d2`|
-|`physical-response/response-check.json`|2,164,303|`8c6df8ccb7c9b7e1ba983b6073de8d794a1c60600f016b2f6a1b482a1fb13acc`|
-|`twenty-five-condensed-warm/condensed-versus-C-comparison.json`|27,303|`bceeea0b619a900eef1d7b948cd3d46abc674dd5c3aa14ce1930c2c81201708e`|
-|`twenty-five-condensed-warm/condensed-QP-summary.json`|108,437|`1c6177636c4e5318b06a9d9c610eba55d66d8a5fb1df13da734bdb7ca474c272`|
+Original file|Bytes|SHA256
+-|-:|-
+`twenty-five-condensed-warm/driver-status.json`|2,870,978|`7d6e7fa1fa3e92397d353f1e9b7c2a9c12d750f9714c2e79b1cfdfc40862a235`
+`twenty-five-condensed-warm/model-000.json`|709,843|`a11cc6f925021c3a9ed2bf0de32a371132ddbf697c92926ece8d461ccab603d2`
+`physical-response/response-check.json`|2,164,303|`8c6df8ccb7c9b7e1ba983b6073de8d794a1c60600f016b2f6a1b482a1fb13acc`
+`twenty-five-condensed-warm/condensed-versus-C-comparison.json`|27,303|`bceeea0b619a900eef1d7b948cd3d46abc674dd5c3aa14ce1930c2c81201708e`
+`twenty-five-condensed-warm/condensed-QP-summary.json`|108,437|`1c6177636c4e5318b06a9d9c610eba55d66d8a5fb1df13da734bdb7ca474c272`
 
 Four of these reports were already available in the earlier primary public packet and are now compared byte for byte. The fifth, the complete standalone comparison report, was not in that earlier five-file packet, which instead included the new warm. Its bytes match both the original transport entry and the reader's copy manifest. Its fields agree with the comparison embedded in the already checked QP summary, except for the latter's declared compaction of `condensed_QP_entry.query_specs`: the full 25-entry list is represented there by its count, first entry, last entry and `complete_entries_in_result=true`. No scientific field is replaced by this presentation difference.
 
@@ -54,25 +54,25 @@ The derived trial table, FD summary and QP scalar report are also compared with 
 
 The earlier [primary identity receipt](2026-11-15-actual86-primary-identity-readback.json) recorded the following seventeen true checks. Each is repeated locally against the original published bytes and paired actual84 originals. The complete reader then adds the indicated evidence for the same identities.
 
-|Primary relationship|Complete-reader connection|
-|---|---|
-|Original parent warm SHA|Same `parent84/warm-001.json.gz` transport identity and `summary.parent_warm` receipt|
-|Original decoded parent status SHA|Same decoded parent-status SHA and explicit requested parent-status pin|
-|Parent status identity is a subset of its warm producer|Reader's original parent subset check; same original pair repeated locally|
-|Parent status points to parent warm|Original `latest_warm_sha256` and pinned parent bytes|
-|Complete parent producer retained|Reader's `full_original_parent_producer_retained=true`, bound to the complete status/warm/FD producer|
-|New warm bytes match status|New warm receipt and unchanged status `latest_warm_sha256`|
-|Current status identity is a subset of new producer|`status_and_newwarm_and_FD_original_producer_bound=true` and original producer fields|
-|Status iteration agrees with the original model|Complete unchanged status and model copies, including all five original trials|
-|FD binds the actual new warm|Original `prepared_sha256` equals the current warm's exact gzip-file SHA|
-|Entire FD producer agrees with new warm|Complete producer equality and the FD producer's canonical metadata digest|
-|Mesh preserved|Equality on the same two pinned warm objects; no new mesh or scientific evaluation|
-|Status transparent gzip decode|Reader's raw JSON copy is byte-identical to the primary decoded status|
-|FD transparent gzip decode|Reader's raw JSON copy is byte-identical to the primary decoded FD report|
-|Current schema binds all reports|Original status/warm/FD and entries retain the same twenty-five-query schema|
-|Original scientific nonacceptance flags|Original status, warm and FD false-acceptance fields remain intact|
-|Accepted original trial read back|Same fifth trial at $1/16$, complete original trial table and accepted-trial projection|
-|Public primary fetch manifest agrees with files|Primary manifest rehashed, four overlapping copies compared, and complete transport descriptors matched|
+Primary relationship|Complete-reader connection
+-|-
+Original parent warm SHA|Same `parent84/warm-001.json.gz` transport identity and `summary.parent_warm` receipt
+Original decoded parent status SHA|Same decoded parent-status SHA and explicit requested parent-status pin
+Parent status identity is a subset of its warm producer|Reader's original parent subset check; same original pair repeated locally
+Parent status points to parent warm|Original `latest_warm_sha256` and pinned parent bytes
+Complete parent producer retained|Reader's `full_original_parent_producer_retained=true`, bound to the complete status/warm/FD producer
+New warm bytes match status|New warm receipt and unchanged status `latest_warm_sha256`
+Current status identity is a subset of new producer|`status_and_newwarm_and_FD_original_producer_bound=true` and original producer fields
+Status iteration agrees with the original model|Complete unchanged status and model copies, including all five original trials
+FD binds the actual new warm|Original `prepared_sha256` equals the current warm's exact gzip-file SHA
+Entire FD producer agrees with new warm|Complete producer equality and the FD producer's canonical metadata digest
+Mesh preserved|Equality on the same two pinned warm objects; no new mesh or scientific evaluation
+Status transparent gzip decode|Reader's raw JSON copy is byte-identical to the primary decoded status
+FD transparent gzip decode|Reader's raw JSON copy is byte-identical to the primary decoded FD report
+Current schema binds all reports|Original status/warm/FD and entries retain the same twenty-five-query schema
+Original scientific nonacceptance flags|Original status, warm and FD false-acceptance fields remain intact
+Accepted original trial read back|Same fifth trial at $1/16$, complete original trial table and accepted-trial projection
+Public primary fetch manifest agrees with files|Primary manifest rehashed, four overlapping copies compared, and complete transport descriptors matched
 
 The immediate parent remains actual84, warm SHA `fead4e7b8c1c78b62c8adef0d122a09ea12e7e3a94b0586ba2e59a63c3b429af` and decoded-status SHA `8ad4ae64ccf4a84106a22db9f60c3abedfe4efae67d467b59aa6c06480b9bbde`. The actual86 warm remains `d38c6968225535cb26c46c9dc3f9892603ef0c94942d9c571356fa016bccf69e`.
 
@@ -88,14 +88,14 @@ The complete reader reports zero source claims absent from its receipt checkout.
 
 ## What the public Actions byte reader actually inspected
 
-|Exported family|Actual completed audit scope|Limit of that claim|
-|---|---|---|
-|Domain operator|224 NPZ files, 1,454 NPY members; 76 complete byte combinations: rows, Gamma and Pi for every one of 25 queries, plus all typed-query beta values|Existing saved arrays and metadata only; no B action, adjoint, beta evaluation or new Jacobian|
-|Condensed/QP outputs|108 NPZ files/members; 38 distinct full arrays and 42 references, with complete part-byte combinations|Existing output arrays; no QP, recovery, A/AT/B/BT action or posterior recomputation|
-|Condensed root raw files|14 files, 454,456,080 bytes, including complete local root/affine/gradient/center, original g and recovery files|Exported raw payloads only; omitted RAM factor arrays are not inferred from their hashes|
-|Original collocation observer|13 original evaluate JSON records and the original run summary|Readback of calls that happened in request86; no additional evaluate call|
-|Bad-midpoint observer|All eight saved NPZ packets, their original descriptors and declared NPY identities|Full preserved bad-midpoint packets; no additional midpoint or angular calculation|
-|Sources|74 exact source-file hashes, including all 64 FD entries|Source identity, not a new proof of numerical correctness|
+Exported family|Actual completed audit scope|Limit of that claim
+-|-|-
+Domain operator|224 NPZ files, 1,454 NPY members; 76 complete byte combinations: rows, Gamma and Pi for every one of 25 queries, plus all typed-query beta values|Existing saved arrays and metadata only; no B action, adjoint, beta evaluation or new Jacobian
+Condensed/QP outputs|108 NPZ files/members; 38 distinct full arrays and 42 references, with complete part-byte combinations|Existing output arrays; no QP, recovery, A/AT/B/BT action or posterior recomputation
+Condensed root raw files|14 files, 454,456,080 bytes, including complete local root/affine/gradient/center, original g and recovery files|Exported raw payloads only; omitted RAM factor arrays are not inferred from their hashes
+Original collocation observer|13 original evaluate JSON records and the original run summary|Readback of calls that happened in request86; no additional evaluate call
+Bad-midpoint observer|All eight saved NPZ packets, their original descriptors and declared NPY identities|Full preserved bad-midpoint packets; no additional midpoint or angular calculation
+Sources|74 exact source-file hashes, including all 64 FD entries|Source identity, not a new proof of numerical correctness
 
 The original B model SHA is `a8b4a03cfae38ea285fa93108f70982258c13f59074e592539905aa67ac52052`. The declared local layout and the actual compiled B column union both contain 7,439 coordinates. The zero-layout node list is empty. The actual set includes 22 endpoint nodes and the original control columns; the audit retains the full query-column maps rather than discarding inactive-looking columns.
 

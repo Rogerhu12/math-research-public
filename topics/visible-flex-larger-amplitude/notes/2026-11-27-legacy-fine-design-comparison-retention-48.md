@@ -28,20 +28,20 @@ Both JSON documents use one-space indentation to preserve all fields under the p
 
 All paths in this table are within topics/visible-flex-larger-amplitude/notes/. The provenance gives their complete repository paths, original whole SHA-256, expected Git blob and byte count. “Fine” describes the actual M32 core baseline; it does not mean that a new fine Jacobian was computed.
 
-|ID|Original file after its date prefix|Bytes|Retained conclusion|
-|---|---|---:|---|
-|ret48_01|root-fine-core-tail-proxy-fine32-tail2-q002to006-r2.json|101154|Three initial finite LPs reported infeasible.|
-|ret48_02|root-fine-core-tail-proxy-fine32-tail4-q004to008-r2.json|101145|Three initial finite LPs reported infeasible.|
-|ret48_03|root-fine-tail-size-tradeoff-fine32-tail2-size102to103-r3.json|146788|Four proposals passed all original finite rows.|
-|ret48_04|root-fine-tail-size-tradeoff-fine32-tail4-size1035to1045-r3.json|145287|Four proposals passed all original finite rows.|
-|ret48_05|strong-eight-fine-tail2-q008-design-r1-primary.json|132539|Both finite LPs reported infeasible.|
-|ret48_06|strong-eight-fine-tail4-q008-design-r1-primary.json|157641|Two complete finite-row proposals; one later used by the actual warm preparer.|
-|ret48_07|strong-eight-fine-tail4-q012-design-r1-primary.json|156399|Two complete finite-row proposals.|
-|ret48_08|strong-eight-fine-sync-tail4-q008-design-r1-primary.json|157907|Two complete finite-row proposals under the actual reduced positive-vd bound.|
-|ret48_09|strong-eight-fine-sync-tail4-q008-size105-design-r1-primary.json|141028|One complete finite-row proposal.|
-|ret48_10|strong-eight-fine-frontload04-nochange-r1-primary.json|142432|Expanded frontload box returned the same saved candidate.|
-|ret48_11|strong-binary-background-C2-comparison-r1.json|270428|Continuous interval comparison-radius result, with separate unpaid surface obligations.|
-|ret48_12|strong-q095-bottleneck-screen.json|293129|Finite raw-prefix screen; no continuous reach certificate.|
+ID|Original file after its date prefix|Bytes|Retained conclusion
+-|-|-:|-
+ret48_01|root-fine-core-tail-proxy-fine32-tail2-q002to006-r2.json|101154|Three initial finite LPs reported infeasible.
+ret48_02|root-fine-core-tail-proxy-fine32-tail4-q004to008-r2.json|101145|Three initial finite LPs reported infeasible.
+ret48_03|root-fine-tail-size-tradeoff-fine32-tail2-size102to103-r3.json|146788|Four proposals passed all original finite rows.
+ret48_04|root-fine-tail-size-tradeoff-fine32-tail4-size1035to1045-r3.json|145287|Four proposals passed all original finite rows.
+ret48_05|strong-eight-fine-tail2-q008-design-r1-primary.json|132539|Both finite LPs reported infeasible.
+ret48_06|strong-eight-fine-tail4-q008-design-r1-primary.json|157641|Two complete finite-row proposals; one later used by the actual warm preparer.
+ret48_07|strong-eight-fine-tail4-q012-design-r1-primary.json|156399|Two complete finite-row proposals.
+ret48_08|strong-eight-fine-sync-tail4-q008-design-r1-primary.json|157907|Two complete finite-row proposals under the actual reduced positive-vd bound.
+ret48_09|strong-eight-fine-sync-tail4-q008-size105-design-r1-primary.json|141028|One complete finite-row proposal.
+ret48_10|strong-eight-fine-frontload04-nochange-r1-primary.json|142432|Expanded frontload box returned the same saved candidate.
+ret48_11|strong-binary-background-C2-comparison-r1.json|270428|Continuous interval comparison-radius result, with separate unpaid surface obligations.
+ret48_12|strong-q095-bottleneck-screen.json|293129|Finite raw-prefix screen; no continuous reach certificate.
 
 The first eleven files carry the date prefix 2026-11-13-. The last carries 2026-11-12-. No port, original checkpoint, original array, source, parameter file, plan, proof, resource, live-run output or unknown Nelder source is included.
 
@@ -69,13 +69,13 @@ The first size-one records reported HiGHS infeasibility in the initial 640-row L
 
 The two later size-r3 records each returned formal exit zero. Together, their eight scenarios checked all 14,453,760 original finite rows. The original result table is retained in notes/2026-11-13-root-fine-tail-size-tradeoff-record.md:
 
-|Tail factor|q1 increment|Size cap factors|Reported predicted kappa S|
-|---|---:|---|---:|
-|2|0.002|1.02 and 1.03|32.8587533407|
-|2|0.004|1.02 and 1.03|33.1614893704|
-|4|0.006|1.035 and 1.045|33.3575048757|
-|4|0.008|1.035|33.6820937621|
-|4|0.008|1.045|33.8443260211|
+Tail factor|q1 increment|Size cap factors|Reported predicted kappa S
+-|-:|-|-:
+2|0.002|1.02 and 1.03|32.8587533407
+2|0.004|1.02 and 1.03|33.1614893704
+4|0.006|1.035 and 1.045|33.3575048757
+4|0.008|1.035|33.6820937621
+4|0.008|1.045|33.8443260211
 
 Here S is the sampled fixed-origin proxy 2 max|X|. It is not renamed the full closed-surface diameter D. The coregap/S columns in the original record are not full-image Hausdorff amplitudes.
 
@@ -124,10 +124,10 @@ The complete preparation resources, full-core inlet records and subsequent full 
 
 The frontload archive reads both ret48_10 and ret48_08 prediction 1. It also hard-pins an earlier warm manifest. The exact historical and later same-spelling records must remain distinct:
 
-|Record|Exact original identity required by its consumer|Later identity|
-|---|---|---|
-|Fine common source manifest|21545 B; a38a17ca59834be715e576c1881a8b717e81c556d3b58e4e01178e21d6055888; blob da1411cb3020feee7bc611f7ccf3e96d15a3ab0a|32586 B; 96e631f6fd52304298b1d7b30551124ead76c1564f25f0f56f9e0d717ab836a2|
-|Synchronized size 1.035 warm manifest|5496 B; c39bdd33a87166422b75992b348894defc58a794c2623c1b64eb327b5cdadadb; blob f6d1004766e407ddf62aa4954db3e310d0cc272d|5703 B; 2affc8b20d9d21446fd728e89343b5d900343eb9b613063425dae9fa4e6f5efe|
+Record|Exact original identity required by its consumer|Later identity
+-|-|-
+Fine common source manifest|21545 B; a38a17ca59834be715e576c1881a8b717e81c556d3b58e4e01178e21d6055888; blob da1411cb3020feee7bc611f7ccf3e96d15a3ab0a|32586 B; 96e631f6fd52304298b1d7b30551124ead76c1564f25f0f56f9e0d717ab836a2
+Synchronized size 1.035 warm manifest|5496 B; c39bdd33a87166422b75992b348894defc58a794c2623c1b64eb327b5cdadadb; blob f6d1004766e407ddf62aa4954db3e310d0cc272d|5703 B; 2affc8b20d9d21446fd728e89343b5d900343eb9b613063425dae9fa4e6f5efe
 
 Both originals were retrieved as complete small files from fixed commit 60321451c058c6a51da58c37ae5ec6f2d1145f74 and hashed. Their later versions carry explicit alias-retention additions. Those additions do not make the whole files equal to the old hard-pinned bytes.
 

@@ -16,19 +16,19 @@ For $P\ne0$ the minimizer is the projection of $p/P$ onto $[m-h,m+h]$. Indeed th
 
 At 129 uniform times fit the resulting vector values $10^{-6}sN$ in Cartesian components, with a squared spline-derivative penalty, then interpolate the saved displacement coefficients linearly in time. The initial field is zero. The domain, welds and initial form come from the input. Independent audits use the full quadratic metric of the displaced maps, including the effect of spatial variations of the realized normal displacement.
 
-| Penalty | Uncorrected | Fraction $1/8$ | Full step |
-|---|---:|---:|---:|
-| $.00001$ | .770657 | .750900 | 1.032415 |
-| $.000225$ | .770657 | .760180 | .891513 |
+Penalty|Uncorrected|Fraction $1/8$|Full step
+-|-:|-:|-:
+$.00001$|.770657|.750900|1.032415
+$.000225$|.770657|.760180|.891513
 
 ## Interpolation using derivatives at the 21 original knots
 
 A second calculation differentiated the degree-25 rational input on each time slab, included the actual derivative of the downloaded piecewise-linear control field, then solved both the linearized spatial normal equations and a second pass including the quadratic Gram term. On the same spline space $(60,38,27)$ it produced one-sided quadratic Taylor data for each knot and penalty. Independent coordinate and first-metric evaluation included all original knots, the 257 uniform phases, and $.07736,.833$. The largest errors for the first-pass positional field are in ppm.
 
-| Penalty | Linear interpolation | Cubic Hermite | Quintic Hermite |
-|---|---:|---:|---:|
-| $10^{-5}$ | 1.599079 | 5.689138 | 4.033422 |
-| $3\cdot10^{-7}$ | 2.888490 | 11.635869 | 9.901743 |
+Penalty|Linear interpolation|Cubic Hermite|Quintic Hermite
+-|-:|-:|-:
+$10^{-5}$|1.599079|5.689138|4.033422
+$3\cdot10^{-7}$|2.888490|11.635869|9.901743
 
 On this differently shifted audit grid the seed peaks at $.765885$ ppm. The cubic and quintic interpolants attain the displayed high errors at $.96875$. The numbers give a reproducible failure of interpolating independently selected time derivatives, even with the original moving controls present.
 

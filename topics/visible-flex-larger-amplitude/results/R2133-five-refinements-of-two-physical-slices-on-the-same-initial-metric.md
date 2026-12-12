@@ -4,13 +4,13 @@ Extend R2113 using exactly the same reference, displacement spaces, knot bias, s
 
 Each entry below gives a maximum on the shifted five-subcell grid after the last step. Errors are relative spectral norms in ppm. Curvatures are the largest absolute principal curvature.
 
-| Spatial level | Terminal peak | Terminal curvature | Peak at $t=.40625$ | Curvature at $t=.40625$ |
-|---:|---:|---:|---:|---:|
-| 1 | .316081 | 2.98979 | .317095 | 2.86599 |
-| 2 | .121544 | 2.99522 | .150232 | 2.86959 |
-| 3 | .055034 | 3.00194 | .116658 | 2.86892 |
-| 4 | .026052 | 3.00653 | .084907 | 2.86926 |
-| 5 | .025691 | 3.00948 | .070086 | 2.86953 |
+Spatial level|Terminal peak|Terminal curvature|Peak at $t=.40625$|Curvature at $t=.40625$
+-:|-:|-:|-:|-:
+1|.316081|2.98979|.317095|2.86599
+2|.121544|2.99522|.150232|2.86959
+3|.055034|3.00194|.116658|2.86892
+4|.026052|3.00653|.084907|2.86926
+5|.025691|3.00948|.070086|2.86953
 
 The two new spaces have 27071 and 40721 coefficients. On level 5 the RMS errors are .009255 and .019288 ppm respectively. The terminal peak is on the band near $(x,q)=(1.06436,1.52322)$, away from the earlier join. The intermediate peak is on the cap near $(y,q)=(.55213,.87865)$. At these two phases the largest displacements over the test grid are below .0000143 and .0000223. The largest Frobenius changes of the position derivative in the original initial metric are below .000496 and .000969. On the first level both displacements exceed the R2121 threshold. On the last four levels the sampled changes and curvatures satisfy its numerical tests, without a between-grid certificate.
 

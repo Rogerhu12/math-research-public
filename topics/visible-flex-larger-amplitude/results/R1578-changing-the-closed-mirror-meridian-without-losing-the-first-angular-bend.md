@@ -85,16 +85,16 @@ $$
  T(y)=4-6y+y(1-y)[a+b(2y-1)+c(8y^2-8y+1)] .
 $$
 
-| Seed | $a$ | $b$ | $c$ | $H$ |
-|---|---:|---:|---:|---:|
-| 41 | -17.574172992704305 | 10.994447097967452 | -5.314440764617785 | 3.3492632711182533 |
-| 73 | -12.82976319306335 | 9.790496542150366 | -3.5993149714178405 | 3.5583946959304833 |
+Seed|$a$|$b$|$c$|$H$
+-|-:|-:|-:|-:
+41|-17.574172992704305|10.994447097967452|-5.314440764617785|3.3492632711182533
+73|-12.82976319306335|9.790496542150366|-3.5993149714178405|3.5583946959304833
 
 Here is the directed extension needed for these actual non-base shapes. Construct $B$ from its polynomial identity above over exact dyadic rationals. Write $t=(T+2)/(1-y)$, $u=(B-3)/(1-y)$ and $d=\sqrt{B/12}$. Polynomial division is exact, including both endpoint remainders. Rationalizing (2) gives $\partial_x\log R=xE$ with $E=t/4+u/[12(d+1/2)]$. Consequently the preceding curvature, support and diameter formulas apply with this $E$ and its actual derivative. The [selected-word verifier](../scripts/r1578/selected.py) encloses the exact polynomial and its derivative by the mean-value theorem on each interval, accumulates signed integrals for $\log R$, and checks $B>0$ on all cells. Its exponential applies the preceding enclosure to absolute values divided by eight, then squares three times and uses an inverse for negative inputs. Both 1024 and 4096 cells cover the complete interval for both words.
 
-| Seed | Upper $D_0$ | Upper $\max_i\lvert k_i\rvert$ | Lower $P$ | Lower $B$ | Upper $D_0\max_i\lvert k_i\rvert$ | Whole initial reach |
-|---|---:|---:|---:|---:|---:|---:|
-| 41 | 6.699 | 1.258 | .899 | 2.773 | 8.424 | at least .794 |
-| 73 | 7.118 | 1.064 | .903 | 2.999 | 7.570 | at least .939 |
+Seed|Upper $D_0$|Upper $\max_i\lvert k_i\rvert$|Lower $P$|Lower $B$|Upper $D_0\max_i\lvert k_i\rvert$|Whole initial reach
+-|-:|-:|-:|-:|-:|-:
+41|6.699|1.258|.899|2.773|8.424|at least .794
+73|7.118|1.064|.903|2.999|7.570|at least .939
 
 The last column follows from the embedded-normal-parallel argument above: the proposed radii are smaller than $H$ and their products with the curvature upper bounds are below one. Thus each selected input has a smooth global nonrigid first field and initial reach strictly larger than one tenth of its own initial diameter. The numbers concern the entire initial body of the corresponding word. Neither its later reach nor a nonzero fixed-metric time interval is established by the finite scalar solves.

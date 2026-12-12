@@ -19,21 +19,21 @@ These are the angular and mixed entries in the actual orthonormal frame, even wh
 
 Run 48774200074, WORD=0, PART=waist, SECTION 0–3, using `python scripts/r1978/source.py > coupled.py` in the topic with [the edit](../scripts/r1978/source.py), the R1938 program and dependencies. Read each corresponding R1938 accepted state (36, 36, 36, 45 updates), and the R1872 high-order uncommitted archive 16517151383, SHA256 edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff, member whole-radial-cartesian-cap.npz. No prior iterates are repeated.
 
-| Section | Phase | $D,M$ | Fit grid | $\gamma$ | Accepted |
-|---|---|---|---|---|---|
-|0|1/2|27,22|57 by 72|0|62|
-|1|1/8|27,22|57 by 72|0|53|
-|2|1/24|28,23|59 by 75|.0015|51|
-|3|1/2|34,29|71 by 91|.4|63|
+Section|Phase|$D,M$|Fit grid|$\gamma$|Accepted
+-|-|-|-|-|-
+0|1/2|27,22|57 by 72|0|62
+1|1/8|27,22|57 by 72|0|53
+2|1/24|28,23|59 by 75|.0015|51
+3|1/2|34,29|71 by 91|.4|63
 
 All updates returned. At step $10^{-8}$ the scaled directional gradient and normal discrepancies were below $1.15\cdot10^{-8}$. On the final 165 by 412 full-angle audit, the maximum six component interface difference over all sections was below $1.14\cdot10^{-9}$. The numerical discrepancies in the waist parity of $k,m_S,T,D$ were below $1.70\cdot10^{-12}$. Sampled absolute errors and actual measured half-distances follow.
 
-| Section | $m$ | Perpendicular half-distance | Radial Gram | Mixed Gram | Angular Gram | Max absolute curvature |
-|---|---|---|---|---|---|---|
-|0|1.006158|1.003986|.00441385|.00432165|.00490861|3.17986|
-|1|1.253595|.736832|.00542900|.00475523|.00478896|3.39251|
-|2|1.310274|.692705|.00234355|.00185964|.00176734|3.42439|
-|3|1.000071|.996187|.00416880|.00401805|.00404275|3.21841|
+Section|$m$|Perpendicular half-distance|Radial Gram|Mixed Gram|Angular Gram|Max absolute curvature
+-|-|-|-|-|-|-
+0|1.006158|1.003986|.00441385|.00432165|.00490861|3.17986
+1|1.253595|.736832|.00542900|.00475523|.00478896|3.39251
+2|1.310274|.692705|.00234355|.00185964|.00176734|3.42439
+3|1.000071|.996187|.00416880|.00401805|.00404275|3.21841
 
 In every section the largest demonstrated Gram error occurs in $.35<x<1.5$, whereas the new cap join is at $3.2$. On the half-time waist, the sampled minimum of $k$ was $-.14823$ in section 0 and $-.65329$ in section 3, with positive maxima in both. The same fields therefore fail the nonvanishing condition as well. The direct outer boundary has removed the earlier numerical interface discrepancy to high accuracy, but simply releasing the intermediate amplitude does not yield a metric-compatible connection in these attempts. The results do not exclude another motion, including change of the trace or loss of the imposed mirror.
 

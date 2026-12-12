@@ -17,16 +17,16 @@ bounded moving memories, direction-pinned constraint locations, and the
 final local re-evaluation. This is **not** a continuous metric, embedding, or
 reach certificate.
 
-|Quantity|Input e19|Output 0241|
-|---|---:|---:|
-|Positive radial Gram sum Jw|0.19933799357553592|0.13368399851982452|
-|Jw/(S·2048)|4.104626573633294e-5|2.75272607570466e-5|
-|All 7,377-stage raw sum|639.1846917448484|608.2059957615014|
-|Legacy 1,845-stage raw sum|159.90671659019984|152.17766336711398|
-|Maximum sampled Gram operator norm|0.03058934153500248|0.024013578471355768|
-|Minimum sampled relative Gram determinant|0.9733882381025515|0.974207252946016|
-|Current known-point 0.03·D_lb·K|0.9908179272691353|0.9918941656379913|
-|H|1.8953801947486573|1.879857759511436|
+Quantity|Input e19|Output 0241
+-|-:|-:
+Positive radial Gram sum Jw|0.19933799357553592|0.13368399851982452
+Jw/(S·2048)|4.104626573633294e-5|2.75272607570466e-5
+All 7,377-stage raw sum|639.1846917448484|608.2059957615014
+Legacy 1,845-stage raw sum|159.90671659019984|152.17766336711398
+Maximum sampled Gram operator norm|0.03058934153500248|0.024013578471355768
+Minimum sampled relative Gram determinant|0.9733882381025515|0.974207252946016
+Current known-point 0.03·D_lb·K|0.9908179272691353|0.9918941656379913
+H|1.8953801947486573|1.879857759511436
 
 The final worst sampled metric value is on an added Gauss observation; its
 legacy-only counterpart is 0.023812027917665457. The final highest known
@@ -45,14 +45,14 @@ alone does not prove failure of the actual reach target.
 
 ## 2. Paid directions and rejections
 
-|Direction|Square-root damping mu|Accepted alpha|Jw after|Max Gram after|Known-point product after|
-|---|---:|---:|---:|---:|---:|
-|1|0.0025|1/2|0.16233756278426964|0.027131100250244566|0.9916009619043427|
-|2|0.0025|1/4|0.15322691320235285|0.026213824144398767|0.9917734649591986|
-|3|0.0025|1/2|0.14156925868939035|0.024947186954118017|0.9917624160903644|
-|4|0.0025|1/2|0.13535729576354327|0.02425940862563003|0.9917563860402296|
-|5|0.0025|1/8|0.13431466556002963|0.024134147287862007|0.9917718638894878|
-|6|0.01|1/2|0.13368399851982452|0.024013578471355768|0.9918941656379883|
+Direction|Square-root damping mu|Accepted alpha|Jw after|Max Gram after|Known-point product after
+-|-:|-:|-:|-:|-:
+1|0.0025|1/2|0.16233756278426964|0.027131100250244566|0.9916009619043427
+2|0.0025|1/4|0.15322691320235285|0.026213824144398767|0.9917734649591986
+3|0.0025|1/2|0.14156925868939035|0.024947186954118017|0.9917624160903644
+4|0.0025|1/2|0.13535729576354327|0.02425940862563003|0.9917563860402296
+5|0.0025|1/8|0.13431466556002963|0.024134147287862007|0.9917718638894878
+6|0.01|1/2|0.13368399851982452|0.024013578471355768|0.9918941656379883
 
 The nine rejected trials had lower true Jw, but failed the numerical geometry
 screen. In direction 2, alpha=1/2 passed the Gauss-only product
@@ -95,16 +95,16 @@ not certify the continuous surface.
 
 ## 4. Files and hashes
 
-|Item|SHA-256|
-|---|---|
-|Executed source fullclosed_curvature_qp_v5_h2.py|fac7b5834a932242f320d91af1dad4466dd2c895b0074a7d4b7ab6601fb5e693|
-|Input curvature-qp-physical-h2-first.npz|e19acbc3cc600b37ac5d50bc7448ffe229a6a1c8119798b62165d7460ac9fec7|
-|Output curvature-qp-physical-h2-next-six.npz|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023|
-|Complete output JSON|a271ce1eb1cc2ec6b64ebc29241fb0863c3e37ed19de67a3d36425f4187b5481|
-|Output grid-memory JSON|8209201dc289ed22185c2d3790b8cfaf46744dee2c026f685e10225a16da65c3|
-|Output arbitrary-memory JSON|1212b26a617b851d5a67651c712e35a73266ed0a8d9a3e064790d05c987710ba|
-|Immutable initial witness manifest|52723ab1e61df0bb52c23f32d5c9396e54d7ef3e1869f05bc285a45910845f60|
-|Same-scalar observation carrier|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112|
+Item|SHA-256
+-|-
+Executed source fullclosed_curvature_qp_v5_h2.py|fac7b5834a932242f320d91af1dad4466dd2c895b0074a7d4b7ab6601fb5e693
+Input curvature-qp-physical-h2-first.npz|e19acbc3cc600b37ac5d50bc7448ffe229a6a1c8119798b62165d7460ac9fec7
+Output curvature-qp-physical-h2-next-six.npz|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023
+Complete output JSON|a271ce1eb1cc2ec6b64ebc29241fb0863c3e37ed19de67a3d36425f4187b5481
+Output grid-memory JSON|8209201dc289ed22185c2d3790b8cfaf46744dee2c026f685e10225a16da65c3
+Output arbitrary-memory JSON|1212b26a617b851d5a67651c712e35a73266ed0a8d9a3e064790d05c987710ba
+Immutable initial witness manifest|52723ab1e61df0bb52c23f32d5c9396e54d7ef3e1869f05bc285a45910845f60
+Same-scalar observation carrier|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112
 
 The run stem is `work/geometry_path/curvature-qp-physical-h2-next-six`.
 Each accepted field was also written separately as `.accepted-i.npz` before

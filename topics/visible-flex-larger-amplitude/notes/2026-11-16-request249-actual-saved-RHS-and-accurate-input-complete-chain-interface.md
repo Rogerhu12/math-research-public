@@ -18,15 +18,15 @@ R599 在原准确 factory/definition/C/recipe 已绑定后，把 factory 报告�
 
 以下路径除 workflow 外均相对于本 topic。表中 SHA256 对完整 UTF-8 字节计算，包含实际末换行；作者展开源不另作为公开源重复保存。
 
-|角色|文件|bytes|SHA256|
-|---|---|---:|---|
-|composer|`computations/root_20261116_request249_sampling_refinement_composition.py`|81200|`62fb5eeab21230b2091db61c23b1abd7c52b3436abacab87245dd8b7a22417cb`|
-|entry|`computations/root_20261116_request249_actual_source_entry.py`|38242|`a3068a4102c70321d1c24b6800c11dc8ba63445634efe376b0e039df2917f3f9`|
-|core_plan|`notes/request249-accurate-input-current-field-source-plan.json`|66948|`76ad03b100d193d4ca3955ba38bac3a9252c30de4c98483f2b40f6f29964a76f`|
-|consumer_plan|`notes/request249-saved-RHS-complete-consumer-source-plan.json`|37876|`ce860964d893262d70a5dfb1ab95c18ef2d4b3fca2b99f0a8e8b686ff342ebfe`|
-|request|`notes/current-C-saved-RHS-accurate-input-refinement249-request.json`|84809|`2617b281a828ea7e0217eb62ad770c7518115ef125be195bba39c88275a2073d`|
-|workflow|`.github/workflows/visible-current-C-saved-RHS-accurate-input-refinement249.yml`|92887|`e260d5c4d9f23226b5d852d27a5737cdaaae61a779c10dff8c6dbdd94601be97`|
-|proof|`results/R597-current-saved-RHS-and-accurate-input-complete-caller.md`|25759|`87a4fbbe8408bcb03fcf90ae552c985773359787ac9dcf8f885a2d7131e77b16`|
+角色|文件|bytes|SHA256
+-|-|-:|-
+composer|`computations/root_20261116_request249_sampling_refinement_composition.py`|81200|`62fb5eeab21230b2091db61c23b1abd7c52b3436abacab87245dd8b7a22417cb`
+entry|`computations/root_20261116_request249_actual_source_entry.py`|38242|`a3068a4102c70321d1c24b6800c11dc8ba63445634efe376b0e039df2917f3f9`
+core_plan|`notes/request249-accurate-input-current-field-source-plan.json`|66948|`76ad03b100d193d4ca3955ba38bac3a9252c30de4c98483f2b40f6f29964a76f`
+consumer_plan|`notes/request249-saved-RHS-complete-consumer-source-plan.json`|37876|`ce860964d893262d70a5dfb1ab95c18ef2d4b3fca2b99f0a8e8b686ff342ebfe`
+request|`notes/current-C-saved-RHS-accurate-input-refinement249-request.json`|84809|`2617b281a828ea7e0217eb62ad770c7518115ef125be195bba39c88275a2073d`
+workflow|`.github/workflows/visible-current-C-saved-RHS-accurate-input-refinement249.yml`|92887|`e260d5c4d9f23226b5d852d27a5737cdaaae61a779c10dff8c6dbdd94601be97`
+proof|`results/R597-current-saved-RHS-and-accurate-input-complete-caller.md`|25759|`87a4fbbe8408bcb03fcf90ae552c985773359787ac9dcf8f885a2d7131e77b16`
 
 实际基线为 main 7af9e725e58983a740d3cb53c66b73166914e247 的 request241：
 
@@ -45,23 +45,23 @@ $324+380=704,\qquad 318+6=324,\qquad 324+49+7=380.$
 
 生成层的输出数依原序为：
 
-|层|实际来源责任|本层完整输出数|
-|---:|---|---:|
-|1|R464 incremental-M 原显式来源|15|
-|2|R483 完整 coast metric 消费者|5|
-|3|R487 union 三层 coast 消费者|13|
-|4|R496 当前 zero-linear 三层来源|49|
-|5|其后原 native/gzip 完整来源层|51|
-|6|原 R503 coast-base policy 完整来源层|46|
-|7|R559 实际 engine 与 R544 当前绑定，含原八个 same-C 源|57|
-|8|原 request230 六 metadata 来源|6|
-|9|原 request235 六 metadata 来源|6|
-|10|R567 prefix-tube 来源|7|
-|11|R570 同 call cubic、完整字段与消费者|56|
-|12|R591 实际捕获读回 metadata|6|
-|13|R576 同次全角投影及 metadata|7|
-|14|R597/R599 当前字段与准确输入来源|49|
-|15|R597/R596 当前 evidence 与六 metadata|7|
+层|实际来源责任|本层完整输出数
+-:|-|-:
+1|R464 incremental-M 原显式来源|15
+2|R483 完整 coast metric 消费者|5
+3|R487 union 三层 coast 消费者|13
+4|R496 当前 zero-linear 三层来源|49
+5|其后原 native/gzip 完整来源层|51
+6|原 R503 coast-base policy 完整来源层|46
+7|R559 实际 engine 与 R544 当前绑定，含原八个 same-C 源|57
+8|原 request230 六 metadata 来源|6
+9|原 request235 六 metadata 来源|6
+10|R567 prefix-tube 来源|7
+11|R570 同 call cubic、完整字段与消费者|56
+12|R591 实际捕获读回 metadata|6
+13|R576 同次全角投影及 metadata|7
+14|R597/R599 当前字段与准确输入来源|49
+15|R597/R596 当前 evidence 与六 metadata|7
 
 第 7 层的 57 包含历史八源与其 49 个当前输出；它不是把 49 说成 57 个新数学核。各层名字互异，后层真实读前层的完整字节。原前十三层输出不被覆盖或冒名，当前 56 个视图使用独立 basename。普通 literal 生成器只做作者源构造，不是科学 raw 的转码保存。
 
@@ -78,11 +78,11 @@ $324+380=704,\qquad 318+6=324,\qquad 324+49+7=380.$
 
 本次同时存在三个明确的请求对象。
 
-|对象|角色与真实身份|
-|---|---|
-|正式 outer249|本次公开的 84809 B / 2617b281… 请求，所有 same-C 调用使用它|
-|当前 inner249|在原历史 220 pathname 下实际形成的新 schema/object；bytes/SHA 由真实形成回执给出|
-|derived205 dispatch|由当前 inner 形成的完整原科学分派对象；其实际 SHA 绑定原 job deadline|
+对象|角色与真实身份
+-|-
+正式 outer249|本次公开的 84809 B / 2617b281… 请求，所有 same-C 调用使用它
+当前 inner249|在原历史 220 pathname 下实际形成的新 schema/object；bytes/SHA 由真实形成回执给出
+derived205 dispatch|由当前 inner 形成的完整原科学分派对象；其实际 SHA 绑定原 job deadline
 
 当前 inner schema 为 public-current-C-bound249-coast-base-source-closure-request-v1，request_number=249。它在临时工作视图内仍使用路径 topics/visible-flex-larger-amplitude/notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json。这里的 220 是历史合同 pathname，不能把该文件读作旧 f6ca… 正文。其实际身份来自 source-binding249/result.json 的 actual_derived_request；所有当前 caller 使用同一真实 SHA。
 
@@ -90,20 +90,20 @@ $324+380=704,\qquad 318+6=324,\qquad 324+49+7=380.$
 
 运行目录合同为：
 
-|位置|含义|
-|---|---|
-|RUNNER_TEMP/visible-current-C-actual202-ten450-closed-geometry205|唯一实际 namespace|
-|RUNNER_TEMP/request249-runtime-metadata-workspace|当前 checkout 的临时 metadata/source 工作视图|
-|RUNNER_TEMP/request249-runtime-env.sh|所有后续块显式 source 的真实环境|
-|namespace/source-binding249/namespace-start.json|唯一起点，先于新复制、形成和安装|
-|namespace/source-binding249/result.json|完整 entry 状态、当前 inner/dispatch/deadline/环境身份|
-|namespace/source-binding249/frozen220-request.json|真旧请求副本，祖先身份|
-|namespace/source-binding249/repaired222-source-contract.json|真原 repaired222 副本，祖先身份|
-|namespace/request220-derived205-dispatch.json|本次完整实际科学分派对象|
-|namespace/request220-composition.json|当前主 composition 完整回执|
-|namespace/refinement220-request.json|当前 inner 的相同字节，供 refinement/reader 使用|
-|namespace/job-science-deadline.json|原唯一绝对 science/readback deadline|
-|namespace/refinement220|原后继内部目录，保留其既有用途|
+位置|含义
+-|-
+RUNNER_TEMP/visible-current-C-actual202-ten450-closed-geometry205|唯一实际 namespace
+RUNNER_TEMP/request249-runtime-metadata-workspace|当前 checkout 的临时 metadata/source 工作视图
+RUNNER_TEMP/request249-runtime-env.sh|所有后续块显式 source 的真实环境
+namespace/source-binding249/namespace-start.json|唯一起点，先于新复制、形成和安装
+namespace/source-binding249/result.json|完整 entry 状态、当前 inner/dispatch/deadline/环境身份
+namespace/source-binding249/frozen220-request.json|真旧请求副本，祖先身份
+namespace/source-binding249/repaired222-source-contract.json|真原 repaired222 副本，祖先身份
+namespace/request220-derived205-dispatch.json|本次完整实际科学分派对象
+namespace/request220-composition.json|当前主 composition 完整回执
+namespace/refinement220-request.json|当前 inner 的相同字节，供 refinement/reader 使用
+namespace/job-science-deadline.json|原唯一绝对 science/readback deadline
+namespace/refinement220|原后继内部目录，保留其既有用途
 
 环境文件把 GITHUB_WORKSPACE 与 VISIBLE_COMPUTATIONS 指向真实临时工作视图，调用块在该视图下工作；VISIBLE_SOURCE_TOPIC 则是原实际恢复的源 topic。二者不能相互冒充。原 checkout 不改，完整当前 source 的 HERE、真实导入路径和 source receipt 均相符。
 
@@ -143,13 +143,13 @@ python -u "$COMP/root_20261116_request249_same_C_composition.py" prepare \
 
 当前完整主链角色如下；完整 56 个新输出表仍以两 source plans 为准。
 
-|角色|真实生成 basename|bytes|SHA256|
-|---|---|---:|---|
-|owned roles|`geometry_20261116_request249_owned_roles.py`|25764|`521af3737adfcbaebaa97fe86bbb7a70d5f02448f2e4be868d1d1bd259dd1431`|
-|joint refinement|`geometry_20261116_request249_joint_refinement.py`|48824|`7559b639faa356e416d78a13c95de9d986f4aa8e63f37e11522ba1cc8713ade5`|
-|necessary reader|`root_20261116_request249_refinement_necessary.py`|44584|`01e3c64694f9a774c15ead4d61d03d6f55917cd6c1c55487c91188b861cfd590`|
-|first full453/frozen450 driver|`geometry_20261116_request249_same_call_cubic_full453_frozen450.py`|35578|`9ae37ef938cbf035c6ae24a587cd59a434afdb78bc496f0524c8f369321c0742`|
-|first owned launcher|`geometry_20261116_request249_same_call_cubic_full453_frozen450_launch.py`|20615|`0b3b1790a6488c8f55f10ac30c6c8518614b9964e0437a7d19de8b174cbd8546`|
+角色|真实生成 basename|bytes|SHA256
+-|-|-:|-
+owned roles|`geometry_20261116_request249_owned_roles.py`|25764|`521af3737adfcbaebaa97fe86bbb7a70d5f02448f2e4be868d1d1bd259dd1431`
+joint refinement|`geometry_20261116_request249_joint_refinement.py`|48824|`7559b639faa356e416d78a13c95de9d986f4aa8e63f37e11522ba1cc8713ade5`
+necessary reader|`root_20261116_request249_refinement_necessary.py`|44584|`01e3c64694f9a774c15ead4d61d03d6f55917cd6c1c55487c91188b861cfd590`
+first full453/frozen450 driver|`geometry_20261116_request249_same_call_cubic_full453_frozen450.py`|35578|`9ae37ef938cbf035c6ae24a587cd59a434afdb78bc496f0524c8f369321c0742`
+first owned launcher|`geometry_20261116_request249_same_call_cubic_full453_frozen450_launch.py`|20615|`0b3b1790a6488c8f55f10ac30c6c8518614b9964e0437a7d19de8b174cbd8546`
 
 实际首来源 kind 保持其已声明历史合同名 actual202220，同时 driver/launcher 全身份都是本次新源；它不指向原 220 run。原 driver/recipe schema 保持已证明的 R503 数学接口，不靠改标签继承一个未运行的接受结果。
 
@@ -161,16 +161,16 @@ python -u "$COMP/root_20261116_request249_same_C_composition.py" prepare \
 
 same-C 第一 slot 位于首个实际 shared field 及其原必要读回之后、完整 mesh/M refinement 之前。第二 slot 位于实际后继链返回之后。八个明确 stage 是：
 
-|顺序|stage|真正条件/作用|
-|---:|---|---|
-|1|head_recompute|同原 C/root 语义，完整 1440 有序 head 与六 primitives、原 query plan 重算|
-|2|level0_metric|原实际 first field 用新同 C 目标/准确 cut/尾查询包围|
-|3|level0_measure|相同 first field、首材料和当前 CP 的完整 relative-metric/R596 证据|
-|4|level1_metric|真正 same-far 精化返回的新场重求 metric|
-|5|level1_measure|对该真实 resolution112 场形成相同完整证据|
-|6|level2_metric|真正 incremental-M union 新场重求 metric|
-|7|level2_measure|对该真实 incrementalM 场形成相同完整证据|
-|8|compare|仅消费实际已返回、身份一致的 measurement 对象|
+顺序|stage|真正条件/作用
+-:|-|-
+1|head_recompute|同原 C/root 语义，完整 1440 有序 head 与六 primitives、原 query plan 重算
+2|level0_metric|原实际 first field 用新同 C 目标/准确 cut/尾查询包围
+3|level0_measure|相同 first field、首材料和当前 CP 的完整 relative-metric/R596 证据
+4|level1_metric|真正 same-far 精化返回的新场重求 metric
+5|level1_measure|对该真实 resolution112 场形成相同完整证据
+6|level2_metric|真正 incremental-M union 新场重求 metric
+7|level2_measure|对该真实 incrementalM 场形成相同完整证据
+8|compare|仅消费实际已返回、身份一致的 measurement 对象
 
 每层仍使用其准确字段家族 original112、resolution112、incrementalM。没有 accepted 父、没有完整现场、没有必要成员或时钟耗尽时，保真实未启动/未付地址与原因，不以空对象补齐层数。某个 metric 或 reach 未通过，不成为其它独立几何/原 refinement 的新拒绝门；缺 first material B 只使依赖 B 的测量未付。
 
@@ -197,19 +197,19 @@ python -u "$COMP/geometry_20261116_request249_same_C_refinement.py" rules --phas
 
 ## 7. 同 C 八个消费源和当前 schema
 
-|role|真实 basename|bytes|SHA256|
-|---|---|---:|---|
-|runner|`geometry_20261116_request249_same_C_refinement.py`|45658|`30395f4617190443dd0538cb2d9e89251f5143fce80169f6b8bcd6bed67662fb`|
-|reader|`root_20261116_request249_same_C_necessary.py`|35746|`a45154609b59b825089920536146d7048dd3ee217cdf0d6366a272fd6ee6b06e`|
-|composer|`root_20261116_request249_same_C_composition.py`|38506|`6b58a266bbbfe0282dd17c4fb99b471fd5a244840ee4fe1bd9f70ef13f708f97`|
-|head|`geometry_20261116_request249_same_C_full_head.py`|42275|`3a0af874abab49e4fc42bc866a310027db48fe0bf51f44b8647debc51f231445`|
-|leaf|`geometry_20261116_request249_same_C_leaf_target_cut.py`|35531|`27277635e2e0dc0de845b19522b7ed1a263d53fe747ad5abb4b5a241be65fb42`|
-|bridge|`geometry_20261116_request249_same_C_metric_family.py`|12382|`42bebcdbcf7bcb9ca9af0057599ea29f4373dc4201c566c47895d59d6ad44b74`|
-|tail|`geometry_20261116_request249_same_C_tail_queries.py`|29686|`261398efa1c1145979f2fbd8f331d891f4a96fc876e2873b2c0ea9226b2ae878`|
-|metric0|`geometry_20261116_request249_same_C_original112_metric.py`|57273|`0c6a21516900ba4278a9ecdbe214f6e9bbc3ce60fdf3587f886946b27c1b2321`|
-|metric1|`geometry_20261116_request249_same_C_resolution112_metric.py`|57300|`0807ea0f7ede364e0a92da37fb51c9effb8f6b382e9e5ca3e510cef7752b36a4`|
-|metric2|`geometry_20261116_request249_same_C_incremental_M_metric.py`|57477|`b1be7eee603f0a0b183b5db2a9ede97bdde2fa0f8870f058531c652fc30708b0`|
-|evidence|`geometry_20261116_request249_same_C_saved_RHS_metric_evidence.py`|84394|`c4aaa9e8e97967cef5b540ab9b9c62f7dc8d5887538d9dd41bbd03a37da479bf`|
+role|真实 basename|bytes|SHA256
+-|-|-:|-
+runner|`geometry_20261116_request249_same_C_refinement.py`|45658|`30395f4617190443dd0538cb2d9e89251f5143fce80169f6b8bcd6bed67662fb`
+reader|`root_20261116_request249_same_C_necessary.py`|35746|`a45154609b59b825089920536146d7048dd3ee217cdf0d6366a272fd6ee6b06e`
+composer|`root_20261116_request249_same_C_composition.py`|38506|`6b58a266bbbfe0282dd17c4fb99b471fd5a244840ee4fe1bd9f70ef13f708f97`
+head|`geometry_20261116_request249_same_C_full_head.py`|42275|`3a0af874abab49e4fc42bc866a310027db48fe0bf51f44b8647debc51f231445`
+leaf|`geometry_20261116_request249_same_C_leaf_target_cut.py`|35531|`27277635e2e0dc0de845b19522b7ed1a263d53fe747ad5abb4b5a241be65fb42`
+bridge|`geometry_20261116_request249_same_C_metric_family.py`|12382|`42bebcdbcf7bcb9ca9af0057599ea29f4373dc4201c566c47895d59d6ad44b74`
+tail|`geometry_20261116_request249_same_C_tail_queries.py`|29686|`261398efa1c1145979f2fbd8f331d891f4a96fc876e2873b2c0ea9226b2ae878`
+metric0|`geometry_20261116_request249_same_C_original112_metric.py`|57273|`0c6a21516900ba4278a9ecdbe214f6e9bbc3ce60fdf3587f886946b27c1b2321`
+metric1|`geometry_20261116_request249_same_C_resolution112_metric.py`|57300|`0807ea0f7ede364e0a92da37fb51c9effb8f6b382e9e5ca3e510cef7752b36a4`
+metric2|`geometry_20261116_request249_same_C_incremental_M_metric.py`|57477|`b1be7eee603f0a0b183b5db2a9ede97bdde2fa0f8870f058531c652fc30708b0`
+evidence|`geometry_20261116_request249_same_C_saved_RHS_metric_evidence.py`|84394|`c4aaa9e8e97967cef5b540ab9b9c62f7dc8d5887538d9dd41bbd03a37da479bf`
 
 其中 head/leaf/tail/bridge 和三个 standalone metric 的 schema 保留 request230 原数学接口；完整新文件名/SHA 和 creator receipt 把它们明确绑定为当前 249 来源。不能只看旧 schema 前缀而把当前源当成旧文件。
 
@@ -237,15 +237,15 @@ measure 的原完整输入对象保留 namespace、computations、proof_director
 
 本次真实用到的数学库完整身份如下。R580 的独立指数尾界与 R601 的 world-C1 传递没有登记进本次来源，不能由本次 R596 返回冒称这两项已经执行。
 
-|helper|bytes|SHA256|
-|---|---:|---|
-|`geometry_20261116_actual_saved_RHS_reference_defect.py`|56627|`8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f`|
-|`geometry_20261116_accurate_ten_source_boundaries.py`|8620|`236c24d0f8e101240c9469f29180c05e71838734cc76b4d35f383c27073a59b7`|
-|`geometry_20261116_same_evaluation_full_angle_projection_defect.py`|24673|`d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7`|
-|`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`|
-|`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`|
-|`geometry_20261116_same_call_cubic_quintic_defect.py`|39272|`6d27df22093e339fe8940bf24c57cff880d247a5f7f4fd478135adf2e4032f66`|
-|`geometry_20261116_current_C_same_call_cubic_bridge.py`|24718|`861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb`|
+helper|bytes|SHA256
+-|-:|-
+`geometry_20261116_actual_saved_RHS_reference_defect.py`|56627|`8a242686845844df64d248b7b9fd47096ff2c7a8c2044346c85fc9b7425afb3f`
+`geometry_20261116_accurate_ten_source_boundaries.py`|8620|`236c24d0f8e101240c9469f29180c05e71838734cc76b4d35f383c27073a59b7`
+`geometry_20261116_same_evaluation_full_angle_projection_defect.py`|24673|`d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7`
+`geometry_20261116_actual_prefix_coefficient_tube_majorants.py`|24412|`81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b`
+`geometry_20261116_finite_frenet_tube_residual_majorants.py`|18782|`4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad`
+`geometry_20261116_same_call_cubic_quintic_defect.py`|39272|`6d27df22093e339fe8940bf24c57cff880d247a5f7f4fd478135adf2e4032f66`
+`geometry_20261116_current_C_same_call_cubic_bridge.py`|24718|`861a7d7b9125df75cc233627d664419183163080677b5b90c96905ca69490eeb`
 
 当前 evidence 在已经建立的 R553 prefix-tube 对象上形成原 R575 实例，然后调用：
 
@@ -291,18 +291,18 @@ entry 在 namespace 创建时记录唯一起点 $t_0$，早于新复制/源生�
 
 同 C 额外工作全部裁剩余原钟：
 
-|角色|明确上限|
-|---|---:|
-|full head wrapper 总额|1800 s|
-|head 重算|1650 s|
-|cut|120 s|
-|head shutdown reserve|30 s|
-|每层 standalone metric|240 s|
-|每层完整 measurement|300 s|
-|compare|120 s|
-|metadata reader|300 s|
-|同 C child shutdown reserve|30 s|
-|原末端 terminal reserve|900 s|
+角色|明确上限
+-|-:
+full head wrapper 总额|1800 s
+head 重算|1650 s
+cut|120 s
+head shutdown reserve|30 s
+每层 standalone metric|240 s
+每层完整 measurement|300 s
+compare|120 s
+metadata reader|300 s
+同 C child shutdown reserve|30 s
+原末端 terminal reserve|900 s
 
 head 工作参数为 precision384、integral absolute128/relative112、analytic guard8、evaluation limit100000、value width32、max depth48、query depth16、max panels400000、max query nodes400000。measurement 保 interval256、sqrt128、初始角深2、max depth20、max cells100000、inverse80、max phase query cells100000。measurement_width_goal=1/100000000 是工作目标；metric_reference_eta=1/1000000 是原参考值，均不新增 solver 接受门。
 
@@ -316,14 +316,14 @@ head 工作参数为 precision384、integral absolute128/relative112、analytic 
 
 下面都是不同原语义对象的必要 scope；不是把一个超过 90000 B 的对象切成多个包。每个 scope 原选择树和真实字段责任保留。相同来源事实只有明确、可逆、类型/键序/缺键/null/负零都保持的已发表具名关系才能共享；未知字段和错误保原值。
 
-|scope|实际 frame / marker|
-|---|---|
-|entry/source preparation|BEGIN/END_REQUEST249_ACTUAL_SOURCE_BINDING_NECESSARY；request249-source-binding-readback-complete.json|
-|十五层 generation|BEGIN/END_REQUEST249_COMPLETE_SOURCE_GENERATION_NECESSARY；source-generation249-readback/readback-complete.json|
-|主完整 composition|BEGIN/END_REQUEST249_SOURCE_COMPOSITION_NECESSARY；实际主 composer marker|
-|同 C source composition|BEGIN/END_REQUEST249_SAME_C_SOURCE_COMPOSITION_NECESSARY|
-|同 C 汇总和八 stage|BEGIN/END_REQUEST249_SAME_C_COMPLETE_NECESSARY；same-C249-readback/readback-complete.json|
-|每层当前 evidence/compare|BEGIN/END_REQUEST249_ACTUAL_SAVED_RHS_COMPLETE_METRIC_EVIDENCE|
+scope|实际 frame / marker
+-|-
+entry/source preparation|BEGIN/END_REQUEST249_ACTUAL_SOURCE_BINDING_NECESSARY；request249-source-binding-readback-complete.json
+十五层 generation|BEGIN/END_REQUEST249_COMPLETE_SOURCE_GENERATION_NECESSARY；source-generation249-readback/readback-complete.json
+主完整 composition|BEGIN/END_REQUEST249_SOURCE_COMPOSITION_NECESSARY；实际主 composer marker
+同 C source composition|BEGIN/END_REQUEST249_SAME_C_SOURCE_COMPOSITION_NECESSARY
+同 C 汇总和八 stage|BEGIN/END_REQUEST249_SAME_C_COMPLETE_NECESSARY；same-C249-readback/readback-complete.json
+每层当前 evidence/compare|BEGIN/END_REQUEST249_ACTUAL_SAVED_RHS_COMPLETE_METRIC_EVIDENCE
 
 generation-readback 的完整已选源对象先存 source-generation249-readback/original-selected-state.json；显式关系报告存 source-transport.json；选中实际完整 transport body 存 summary.json。它保全部十五层的返回码、真正调用/未调用、生成或未生成 source、完整错误、父请求与 actual result 身份。关系只针对已声明的 source-generation 元数据，不对科学树作通用字典压缩。
 

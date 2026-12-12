@@ -323,15 +323,15 @@ $$\sigma=\frac{\|Ad\|^2+\mu^2\|d\|^2}{\|d\|^2}>0,\qquad \beta=1/\sigma,$$
 
 ## 10. 本次实际读过的源码身份
 
-| 源 | SHA256 | 本条用途 |
-|---|---|---|
-| `notes/2026-11-17-parallel-root-fullclosed-integrated-coordinates.py` | `d429d68baded58908454e49f4bfdf8e43ce9d3f857ed666eafa95c1c366462db` | 完整端口、inverse 与投影 |
-| `scripts/resume_20261120/physical_height_coordinates.py` | `f26738f9ee5a27ec861a9a9cbdc99b301edb6c6b3b271320e567a3892fab5f0e` | 物理高度三角映射 |
-| `scripts/resume_20261120/angular_h2_coordinates.py` | `11fd0b8c3bc8139cbce19374cc81ba73b47bddecb007eed3cd296285951c298b` | 当前母范数与无 ridge 白化 |
-| `scripts/resume_20261120_physical_subspace_v3.py` | `118e1a89745988c06ecf89c392b84f7e47397f58aad86f90c3efff2c401ffae8` | literal 全 coarse 列及零 core-c 槽 |
-| `scripts/resume_20261120_curvature_qp_v3.py` | `3131377740b06ff400b1a74e3efe349c987769c4c4d3c2cbf40ea40ad9c9308e` | 原 nodal 列在所有观察行的真实重建 |
-| `scripts/resume_20261120_curvature_qp_v7_spectral_hessian.py` | `702c9e13db661d39771aa673dca7c19120c695da16556919e63918705b038ec8` | 当前正谱 coarse 角矩公式，不复用它的旧范数 |
-| `scripts/resume_20261120/positive_spectral_gram_hessian.py` | `29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4` | R664 正块、真正梯度与外尺度 |
+源|SHA256|本条用途
+-|-|-
+`notes/2026-11-17-parallel-root-fullclosed-integrated-coordinates.py`|`d429d68baded58908454e49f4bfdf8e43ce9d3f857ed666eafa95c1c366462db`|完整端口、inverse 与投影
+`scripts/resume_20261120/physical_height_coordinates.py`|`f26738f9ee5a27ec861a9a9cbdc99b301edb6c6b3b271320e567a3892fab5f0e`|物理高度三角映射
+`scripts/resume_20261120/angular_h2_coordinates.py`|`11fd0b8c3bc8139cbce19374cc81ba73b47bddecb007eed3cd296285951c298b`|当前母范数与无 ridge 白化
+`scripts/resume_20261120_physical_subspace_v3.py`|`118e1a89745988c06ecf89c392b84f7e47397f58aad86f90c3efff2c401ffae8`|literal 全 coarse 列及零 core-c 槽
+`scripts/resume_20261120_curvature_qp_v3.py`|`3131377740b06ff400b1a74e3efe349c987769c4c4d3c2cbf40ea40ad9c9308e`|原 nodal 列在所有观察行的真实重建
+`scripts/resume_20261120_curvature_qp_v7_spectral_hessian.py`|`702c9e13db661d39771aa673dca7c19120c695da16556919e63918705b038ec8`|当前正谱 coarse 角矩公式，不复用它的旧范数
+`scripts/resume_20261120/positive_spectral_gram_hessian.py`|`29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4`|R664 正块、真正梯度与外尺度
 
 源码身份来自文件字节读取；本次没有导入这些科学模块，没有数值试算，没有更改冻结源，也没有创建新运行计划。
 

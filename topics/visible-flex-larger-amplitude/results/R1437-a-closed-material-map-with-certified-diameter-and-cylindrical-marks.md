@@ -30,20 +30,20 @@ because the quotient equals $(1+u+u^2)/(1+u)$ with $u=\sqrt{1-t}\ge3/4$. The ver
 
 For each $q$ the first three degree-five Bernstein control points of the base quintic have the cylinder's horizontal coordinate and heights $1/40,\ 1/40+L/5,\ 1/40+2L/5$. Their squared radii are bounded by $A^2+B^2+(1/40+2L/5)^2$. The remaining three, in reverse order starting at the cap seam, are $F$, $F-LF_s/5$, and $F-2LF_s/5+L^2 F_{ss}/20$. Use $p=\cos^2 q$, $1-p=\sin^2 q$. The squared norm of each becomes $pX^2+(1-p)Y^2+Z_c^2$ after extracting the factors $\cos q,\sin q$ from the two horizontal components. The analytic cap formulas are differentiated in the inward proper radial coordinate, with $F_s=-F_y/h$, $F_{ss}=F_{yy}/h^2-F_y h_y/h^3$, $h=2(1-y^2)/\sqrt{K_p}$. Evaluating the full formulas on 128 closed intervals covering $p\in[0,1]$, using directed $2^{-80}$ arithmetic and integer square roots, gives these four squared bounds in units of $2^{-80}$:
 
-| Control group | Upper numerator |
-|---|---:|
-| All three at the cylindrical end | 622265076073670418035905 |
-| Cap-end position | 675342082548927284692088 |
-| Cap-end first control | 635985086152483967140053 |
-| Cap-end second control | 544002672817644834417424 |
+Control group|Upper numerator
+-|-:
+All three at the cylindrical end|622265076073670418035905
+Cap-end position|675342082548927284692088
+Cap-end first control|635985086152483967140053
+Cap-end second control|544002672817644834417424
 
 All lie below $(3/4)^2$. Positivity and partition of unity of the degree-five Bernstein basis put the complete base shoulder in the ball of radius $3/4$. The cardinal cubic basis is nonnegative, with summed weight at most one after omission of endpoint radial controls. Reflecting a control replaces it by an orthogonal image. A forbidden tangential component at a symmetry axis amounts to an orthogonal projection, which can only decrease its norm. The physical frame rotation also preserves each vector norm. Thus the supremum of the shoulder correction is at most the largest Euclidean norm of its $16\times13=208$ control vectors. The certificate decodes each of the 624 IEEE-754 doubles as an exact dyadic, rounds its absolute value *up* on the $2^{-80}$ grid and sums squared integer bounds. The following three **upper** numerators have denominator $2^{160}$.
 
-| Complete input | Upper numerator for max coefficient norm squared | Convenient norm upper bound |
-|---|---:|---:|
-| cylinder24 | 143039104775405499780923301176048022970171392 | .009892994 |
-| cylinder-joint | 1407051963333343131160573372663034993790943232 | .031028117 |
-| cylinder-anchor | 1028624532187322907362646162282095093366128640 | .026529483 |
+Complete input|Upper numerator for max coefficient norm squared|Convenient norm upper bound
+-|-:|-:
+cylinder24|143039104775405499780923301176048022970171392|.009892994
+cylinder-joint|1407051963333343131160573372663034993790943232|.031028117
+cylinder-anchor|1028624532187322907362646162282095093366128640|.026529483
 
 Each is below $(1/25)^2$. The entire shoulder, both caps and the cylinder therefore lie in the ball of radius $.75+.04=.79$. The poles at $\pm .79$ realize its diameter. For every one of these three images $D=1.58$ exactly. The proof also applies to other controls satisfying the certified vector bound with the same cap, waist and Hermite base. A changed physical cap, scale, height or boundary curve requires its own bounds.
 
@@ -65,34 +65,34 @@ Root independently ran the complete8192-panel waist certificate, the complete128
 
 All27 source files below are copied verbatim from pure-source tree b3405bcb2ea81d64b5f7f31d89dac2d784f11a15. Root verified each complete Git blob identity and byte count, compiled every file, and checked the35-module closure and101 literal require edges. This tree contains source code only. The main entry preserves every original numerical budget and generates its states at runtime; no fitted array is a repository input.
 
-|Source in `computations/reverse_6b811939/circle_front`|Bytes|
-|---|---:|
-|weak_variable_axis_transfer.js|2170|
-|weak_variable_bernstein_metric.js|2491|
-|weak_variable_chart.js|5455|
-|weak_variable_cold_alternation.js|1024|
-|weak_variable_cold_boundary.js|5511|
-|weak_variable_cold_world.js|2103|
-|weak_variable_curvature_radius.js|4403|
-|weak_variable_cylinder.js|3840|
-|weak_variable_cylinder_anchor.js|3789|
-|weak_variable_cylinder_certificate.js|3400|
-|weak_variable_cylinder_diameter.js|2834|
-|weak_variable_cylinder_fit.js|1132|
-|weak_variable_cylinder_front.js|1839|
-|weak_variable_cylinder_front_fd.js|1855|
-|weak_variable_cylinder_joint.js|1751|
-|weak_variable_cylinder_quadrant.js|3547|
-|weak_variable_cylinder_support.js|1942|
-|weak_variable_episode_cold.js|2731|
-|weak_variable_fd_hard.js|1848|
-|weak_variable_jacobi.js|1752|
-|weak_variable_joint.js|5640|
-|weak_variable_normal_balls.js|2577|
-|weak_variable_normal_balls_v2.js|3141|
-|weak_variable_periodic_d1.js|388|
-|weak_variable_pull_world.js|2367|
-|weak_variable_refine_world.js|2046|
-|weak_variable_smooth_radius.js|1572|
+Source in `computations/reverse_6b811939/circle_front`|Bytes
+-|-:
+weak_variable_axis_transfer.js|2170
+weak_variable_bernstein_metric.js|2491
+weak_variable_chart.js|5455
+weak_variable_cold_alternation.js|1024
+weak_variable_cold_boundary.js|5511
+weak_variable_cold_world.js|2103
+weak_variable_curvature_radius.js|4403
+weak_variable_cylinder.js|3840
+weak_variable_cylinder_anchor.js|3789
+weak_variable_cylinder_certificate.js|3400
+weak_variable_cylinder_diameter.js|2834
+weak_variable_cylinder_fit.js|1132
+weak_variable_cylinder_front.js|1839
+weak_variable_cylinder_front_fd.js|1855
+weak_variable_cylinder_joint.js|1751
+weak_variable_cylinder_quadrant.js|3547
+weak_variable_cylinder_support.js|1942
+weak_variable_episode_cold.js|2731
+weak_variable_fd_hard.js|1848
+weak_variable_jacobi.js|1752
+weak_variable_joint.js|5640
+weak_variable_normal_balls.js|2577
+weak_variable_normal_balls_v2.js|3141
+weak_variable_periodic_d1.js|388
+weak_variable_pull_world.js|2367
+weak_variable_refine_world.js|2046
+weak_variable_smooth_radius.js|1572
 
 The eight existing parents are `local_cartesian_fit.js`, `whole_metric_step.js`, `local_cartesian_rows.js`, `material.js`, `hard_prefix.js`, `explicit_flexible_cap.js`, `coherent_d2_strip.js`, and `../r389_receiver_core.js`; their complete35-module dependency closure was checked against the immutable current source identities. A later file with the same basename is not authority for an earlier input.

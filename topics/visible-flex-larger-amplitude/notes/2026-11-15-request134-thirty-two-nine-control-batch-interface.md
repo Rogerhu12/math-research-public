@@ -6,13 +6,13 @@
 
 ## 1. 直接接线文件与身份
 
-| 角色 | 文件 | SHA-256 |
-|---|---|---|
-| 新编排入口，48,045 B | `geometry_20261115_nine_control_thirty_two_temporary_batches.py` | `fd5d78f3a24b4f5bbcb38c59bc25ca9405244f6253de5438bc00776b4e1fb5bb` |
-| 八批历史编排，只核身份、不执行 | `geometry_20261115_nine_control_temporary_batches.py` | `b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb` |
-| 原九控制科学入口 | `geometry_20261115_small_core_nine_control_curved_recipe.py` | `824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf` |
-| 原九控制标量族 | `geometry_20261115_small_core_nine_control_family.py` | `086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629` |
-| 原完整分段读者 | `root_20261115_small_core_nine_control_curved_scalar_readout.py` | `f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d` |
+角色|文件|SHA-256
+-|-|-
+新编排入口，48,045 B|`geometry_20261115_nine_control_thirty_two_temporary_batches.py`|`fd5d78f3a24b4f5bbcb38c59bc25ca9405244f6253de5438bc00776b4e1fb5bb`
+八批历史编排，只核身份、不执行|`geometry_20261115_nine_control_temporary_batches.py`|`b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb`
+原九控制科学入口|`geometry_20261115_small_core_nine_control_curved_recipe.py`|`824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf`
+原九控制标量族|`geometry_20261115_small_core_nine_control_family.py`|`086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629`
+原完整分段读者|`root_20261115_small_core_nine_control_curved_scalar_readout.py`|`f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d`
 
 新的 workflow 为 `.github/workflows/visible-larger-public-nine-control-thirty-two-batches.yml`。它只由 `main` 上独立请求路径 `topics/visible-flex-larger-amplitude/computations/public-nine-control-thirty-two-batch-request.json` 的变更触发，使用独立 concurrency group，不更改旧八批 workflow。
 
@@ -26,11 +26,11 @@
 
 直接可发布接线为：
 
-| 文件 | bytes | SHA-256 |
-|---|---:|---|
-| `actual131-final-batch-nine-control-parameter-recipe.json` | 2287 | `bf8e80aada9f4b009257f4bd8144fbbbeadda1dc99ec1808c25ee2bdb02d95cc` |
-| `public-nine-control-thirty-two-batch-request.json` | 43351 | `aaef1c381c2e15ef3f0552b8360b26ce8628fa4ebd1617653a5f6ad5863aabd7` |
-| `visible-larger-public-nine-control-thirty-two-batches.yml` | 18690 | `262e5175fb27d4fae9f54e92c298f94a6ad418a28e0b7fd99f90aed3c6fbc896` |
+文件|bytes|SHA-256
+-|-:|-
+`actual131-final-batch-nine-control-parameter-recipe.json`|2287|`bf8e80aada9f4b009257f4bd8144fbbbeadda1dc99ec1808c25ee2bdb02d95cc`
+`public-nine-control-thirty-two-batch-request.json`|43351|`aaef1c381c2e15ef3f0552b8360b26ce8628fa4ebd1617653a5f6ad5863aabd7`
+`visible-larger-public-nine-control-thirty-two-batches.yml`|18690|`262e5175fb27d4fae9f54e92c298f94a6ad418a28e0b7fd99f90aed3c6fbc896`
 
 新 pretty recipe 不冒等于原 compact recipe；由原字段按原紧凑编码重建的原 restart 正好 1,840 B / `21bebe26f6690981d8cf13c396d090e7194e51723e17fbc08c2343f26450f2b3`。这些是 JSON 字节与参数位串核对，没有新模型运算。Request134 的未来 run 与实际结果仍未预填。
 

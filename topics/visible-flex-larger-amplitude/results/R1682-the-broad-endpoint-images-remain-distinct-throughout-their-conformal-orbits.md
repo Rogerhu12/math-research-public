@@ -30,13 +30,13 @@ Use 4096 equally spaced closed panels on one quarter in $q$ and 8192 closed pane
 
 Average the interval endpoints of each radial density over the equal radial panels. For any binary64 addition order a valid absolute allowance for this average is $16n2^{-52}(1+\max_i\max(|a_i|,|b_i|))$, where $[a_i,b_i]$ are the individual interval endpoints and $n=8192$. This exceeds the standard accumulated roundoff bound for at most $n-1$ additions and the final dyadic scaling on the finite arrays here. The implementation also rounds each returned endpoint outwards. Sum the four quarter-longitude shards with Arb bounds, including the angular factor $4\pi/(2\cdot4096)$. The unchanged quarter action makes this the integral on the complete torus. The terminal longitude calculation is repeated over four disjoint-interior, meeting-endpoint subintervals of the certified speed interval; each speed enclosure is outward enlarged by the R1644 constructor.
 
-| Endpoint and terminal speed class | Lower $W$ | Upper $W$ | Enclosure of $\int K\,dA$ | Enclosure of area before normalization |
-| --- | ---: | ---: | ---: | ---: |
-| Initial | 52.31878464 | 53.71864630 | $[-.51619,.51786]$ | $[24.84740,24.89081]$ |
-| Terminal, first | 48.64728804 | 50.93594976 | $[-.75921,.76119]$ | $[23.96188,24.04657]$ |
-| Terminal, second | 48.70163820 | 50.98940497 | $[-.75768,.75966]$ | $[24.00290,24.08761]$ |
-| Terminal, third | 48.75609467 | 51.04297365 | $[-.75616,.75814]$ | $[24.04392,24.12865]$ |
-| Terminal, fourth | 48.81065658 | 51.09665485 | $[-.75465,.75662]$ | $[24.08494,24.16970]$ |
+Endpoint and terminal speed class|Lower $W$|Upper $W$|Enclosure of $\int K\,dA$|Enclosure of area before normalization
+-|-:|-:|-:|-:
+Initial|52.31878464|53.71864630|$[-.51619,.51786]$|$[24.84740,24.89081]$
+Terminal, first|48.64728804|50.93594976|$[-.75921,.76119]$|$[23.96188,24.04657]$
+Terminal, second|48.70163820|50.98940497|$[-.75768,.75966]$|$[24.00290,24.08761]$
+Terminal, third|48.75609467|51.04297365|$[-.75616,.75814]$|$[24.04392,24.12865]$
+Terminal, fourth|48.81065658|51.09665485|$[-.75465,.75662]$|$[24.08494,24.16970]$
 
 Each row includes zero in its signed Gaussian integral, as required by Gauss–Bonnet for a torus. The direct inequalities on $W$ are the certificate. Each individual job's scalar interval and original archive are identified in the [quadrature and hard-wall record](../notes/2026-12-10-r1682-endpoint-curvature-and-hard-material-walls.md).
 

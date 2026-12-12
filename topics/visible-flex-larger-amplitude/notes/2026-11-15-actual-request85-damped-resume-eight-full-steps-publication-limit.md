@@ -31,26 +31,26 @@ RuntimeError: Preserve a unique rule-read line and the original HANDOFF size bou
 
 ## 2. 运行、来源与真正父候选
 
-|项目|实际身份|
-|---|---|
-|公开 run|[43667636063](https://github.com/Rogerhu12/math-research-public/actions/runs/43667636063)|
-|source commit|`c9daab1a9f7b1330c6099450bd018bfab9026b0d`|
-|job|`132670464205`|
-|artifact|`14143056682`，`visible-mainline-smallcoreresonance-43667636063-1`|
-|原 ZIP|`268505` B；`708ce51fb634552d376013d05b57e4f42cdc07d699e25753a2af0a2ea36e5775`|
-|已解包原成员|11 件，共 `455455` B；两个原日志为零字节|
-|原诊断用时|`2.867001565999999` s|
-|原 schema|`R259-original-three-equation-column-scaled-LM-resume-v1`|
+项目|实际身份
+-|-
+公开 run|[43667636063](https://github.com/Rogerhu12/math-research-public/actions/runs/43667636063)
+source commit|`c9daab1a9f7b1330c6099450bd018bfab9026b0d`
+job|`132670464205`
+artifact|`14143056682`，`visible-mainline-smallcoreresonance-43667636063-1`
+原 ZIP|`268505` B；`708ce51fb634552d376013d05b57e4f42cdc07d699e25753a2af0a2ea36e5775`
+已解包原成员|11 件，共 `455455` B；两个原日志为零字节
+原诊断用时|`2.867001565999999` s
+原 schema|`R259-original-three-equation-column-scaled-LM-resume-v1`
 
 主控唯一下载原 ZIP 并核 size、SHA、CRC、安全路径和完成 marker。本文只消费该已解包目录，没有重复下载或重新求解。原件恢复的目标公开目录为 `notes/public-actions-43667636063-1-smallcoreresonance/`。
 
 本次沿用已冻结的三层科学源码：
 
-|层|文件 / SHA256|
-|---|---|
-|own-schema 续接入口|[geometry_20261115_small_core_damped_resume.py](../computations/geometry_20261115_small_core_damped_resume.py)，`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`|
-|列尺度阻尼方向|[geometry_20261115_small_core_damped_search.py](../computations/geometry_20261115_small_core_damped_search.py)，`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`|
-|原 R259 方程与检查|[geometry_20261114_small_core_resonance.py](../computations/geometry_20261114_small_core_resonance.py)，`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`|
+层|文件 / SHA256
+-|-
+own-schema 续接入口|[geometry_20261115_small_core_damped_resume.py](../computations/geometry_20261115_small_core_damped_resume.py)，`ec9a56fd184ff7d68fd1caadc9d350312b075172d20dabdee5203ce5b491ad1a`
+列尺度阻尼方向|[geometry_20261115_small_core_damped_search.py](../computations/geometry_20261115_small_core_damped_search.py)，`1691c7d9aad782f9f1a6308ca16fa9630a44988a1b99decdca594a412cdb1728`
+原 R259 方程与检查|[geometry_20261114_small_core_resonance.py](../computations/geometry_20261114_small_core_resonance.py)，`3b9c45abed425a92be662c3547d088a3074ebcc5923c23ac2ef7aaf003124bd5`
 
 真正父状态来自 actual82，run `43665944742`、source `f1a2c80826d106d1c92db7aeffd1dbfcd84625c6`。父原 `damped-resume-status.json` 是 `54263` B / `1e56d89cf97e6e26904c7092e974a516905c52dd0dd47d10bd40dd4e3c3384fd`。本次 `prior-candidate/actual82-damped-resume-status.json` 与 `small-core-damped-resume/parent-damped-status.json` 两个副本逐字节相同。
 
@@ -85,16 +85,16 @@ $$m(p+\alpha d)\leq m(p)+0.2\alpha r^TJd.$$
 
 回溯预算仍为 20 档 $\alpha=2^{-j}$，$j=0,\ldots,19$。本次没有走到第二档，也没有一个失败 trial。
 
-|迭代|原 merit_before|原 actual_merit|原真实斜率 $r^TJd$|实际 α / 试步数|
-|---:|---:|---:|---:|---:|
-|0|`11949245423.478903`|`11857177282.869364`|`-97590551.78529117`|`1 / 1`|
-|1|`11857177282.869364`|`11778842971.475813`|`-82524876.18599023`|`1 / 1`|
-|2|`11778842971.475813`|`11711382129.186562`|`-70732657.79707752`|`1 / 1`|
-|3|`11711382129.186562`|`11652701574.972935`|`-61294383.16658413`|`1 / 1`|
-|4|`11652701574.972935`|`11601227422.48267`|`-53602148.21022714`|`1 / 1`|
-|5|`11601227422.48267`|`11555749495.037792`|`-47238005.10096173`|`1 / 1`|
-|6|`11555749495.037792`|`11515319616.403164`|`-41905324.62610968`|`1 / 1`|
-|7|`11515319616.403164`|`11479182858.417969`|`-37387953.12203577`|`1 / 1`|
+迭代|原 merit_before|原 actual_merit|原真实斜率 $r^TJd$|实际 α / 试步数
+-:|-:|-:|-:|-:
+0|`11949245423.478903`|`11857177282.869364`|`-97590551.78529117`|`1 / 1`
+1|`11857177282.869364`|`11778842971.475813`|`-82524876.18599023`|`1 / 1`
+2|`11778842971.475813`|`11711382129.186562`|`-70732657.79707752`|`1 / 1`
+3|`11711382129.186562`|`11652701574.972935`|`-61294383.16658413`|`1 / 1`
+4|`11652701574.972935`|`11601227422.48267`|`-53602148.21022714`|`1 / 1`
+5|`11601227422.48267`|`11555749495.037792`|`-47238005.10096173`|`1 / 1`
+6|`11555749495.037792`|`11515319616.403164`|`-41905324.62610968`|`1 / 1`
+7|`11515319616.403164`|`11479182858.417969`|`-37387953.12203577`|`1 / 1`
 
 八次原斜率均为负，八次实际接受完成所给的迭代预算，然后执行最终检查。这不是 line search 截断，没有“最近被拒档”需要推断，也不需要因 publisher 失败而扩大回溯或重复同一次候选。
 
@@ -148,11 +148,11 @@ final 原三参数 Jacobian 为：
 
 保存的 final 奇异值是 `[82516487.07773717, 85436.77882713315, 3.1617049680040474]`，数值条件数 `26098730.87868442`。这些是原浮点诊断，不能作为严格横截证书。
 
-|最终原参数 FD 步长|原 maximum_relative_error|valid|
-|---:|---:|---|
-|`2e-5`|`8.84379391402425e-9`|true|
-|`1e-5`|`2.1750304800170322e-9`|true|
-|`5e-6`|`6.167107431449232e-10`|true|
+最终原参数 FD 步长|原 maximum_relative_error|valid
+-:|-:|-
+`2e-5`|`8.84379391402425e-9`|true
+`1e-5`|`2.1750304800170322e-9`|true
+`5e-6`|`6.167107431449232e-10`|true
 
 这些检查针对同一三项原共振方程的参数导数；不是新非零高度 native full-J 或完整 nonlinear BVP 边界验证。原完整circle切向系统仍区分源码返回的 `a/ap` 与有限 Gauss 半径表达式的真导数，不使用独立 `app` 字段冒充后者。
 
@@ -164,16 +164,16 @@ final 原三参数 Jacobian 为：
 
 同一final参数的 `circle-reference.json.gz` 保存699节点、每节点453项增广状态和RHS、全112模及完整均值高度；不是仅三个低模示意。
 
-|原 circle 指标|实际值|
-|---|---|
-|全原reference finite / boundary finite|true / true|
-|node / midpoint 失败|`0 / 0`|
-|原4096角rho guard|valid，minimum `1.0`|
-|physical_collocation_max|`4.487783842460624e-16`|
-|left / complete boundary residual max|`0.0 / 0.0`|
-|constant_collocation_max|`0.0`|
-|两原RMS查询族|fraction `.17267316464601146`、`.8273268353539885`，各698点，均0 invalid|
-|core / controls 跨节点同值|true / true|
+原 circle 指标|实际值
+-|-
+全原reference finite / boundary finite|true / true
+node / midpoint 失败|`0 / 0`
+原4096角rho guard|valid，minimum `1.0`
+physical_collocation_max|`4.487783842460624e-16`
+left / complete boundary residual max|`0.0 / 0.0`
+constant_collocation_max|`0.0`
+两原RMS查询族|fraction `.17267316464601146`、`.8273268353539885`，各698点，均0 invalid
+core / controls 跨节点同值|true / true
 
 原半径对象仍分开：final sampled `a` minimum为 `0.30000000000000027`，source-circle `R` minimum为 `0.2999999984148426`；source-circle sampled最小 $\beta^2$ 为 `0.005153125406278547`，节点原 `R_minus_supplied_a` 最大值 `1.9856352673208733e-9`。circle的很小collocation残差不使这两个有限对象逐位相同。
 
@@ -185,15 +185,15 @@ final 原三参数 Jacobian 为：
 
 本次完整读取全部11个原小包成员，并核对其字节、记录和来源。关键文件如下：
 
-|原文件|字节数|SHA256|
-|---|---:|---|
-|`small-core-damped-resume/damped-resume-status.json`|`54251`|`72397df159924d54bfcf7892b0f22d0a6b9e796238b5d29f8802e22120fb1a0a`|
-|两份原父82 status，各一份|`54263`|`1e56d89cf97e6e26904c7092e974a516905c52dd0dd47d10bd40dd4e3c3384fd`|
-|`small-core-damped-resume/circle-reference.json.gz`|`139790`|`f9d38046788b71765d44015187d3ca7513b4b040883bd1aee177a8fb387207b0`|
-|`small-core-damped-resume/complete-scalar-domain.json.gz`|`75230`|`b2daeccc275dff4c88aaf7747bcd7ae513d02f5ddbcf729f304ef370ac915896`|
-|`small-core-resonance-readback.json`|`19871`|`26d501b8a1c7db33ef1faf3d9401d69651925546ead18f1c4c954f4ce10fa917`|
-|`request85-input-and-source-identity.json`|`34364`|`1fce1159375e734b0386fefd04bbf5717d34042df74179493deb3b56ee98745b`|
-|`exact-diagnostic-command.json`|`2999`|`809b413c0e17680ce7802447556c4268e3ad20d73f4f3a91714f2b5534674cd7`|
+原文件|字节数|SHA256
+-|-:|-
+`small-core-damped-resume/damped-resume-status.json`|`54251`|`72397df159924d54bfcf7892b0f22d0a6b9e796238b5d29f8802e22120fb1a0a`
+两份原父82 status，各一份|`54263`|`1e56d89cf97e6e26904c7092e974a516905c52dd0dd47d10bd40dd4e3c3384fd`
+`small-core-damped-resume/circle-reference.json.gz`|`139790`|`f9d38046788b71765d44015187d3ca7513b4b040883bd1aee177a8fb387207b0`
+`small-core-damped-resume/complete-scalar-domain.json.gz`|`75230`|`b2daeccc275dff4c88aaf7747bcd7ae513d02f5ddbcf729f304ef370ac915896`
+`small-core-resonance-readback.json`|`19871`|`26d501b8a1c7db33ef1faf3d9401d69651925546ead18f1c4c954f4ce10fa917`
+`request85-input-and-source-identity.json`|`34364`|`1fce1159375e734b0386fefd04bbf5717d34042df74179493deb3b56ee98745b`
+`exact-diagnostic-command.json`|`2999`|`809b413c0e17680ce7802447556c4268e3ad20d73f4f3a91714f2b5534674cd7`
 
 其余public source准备报告和两个空日志完整列入audit；另行取得的官方joblog属于外部出版证据，不混入科学artifact的11件成员计数。完整audit通过218项文件/字段/结构检查：
 

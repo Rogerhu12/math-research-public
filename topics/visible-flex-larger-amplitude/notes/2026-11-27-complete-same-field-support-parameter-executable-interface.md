@@ -45,16 +45,16 @@ $$
 
 `field.definition` 的 schema 为 `complete-physical-field-support-binding-v1`，至少包含：
 
-| 字段 | 完整责任 |
-|---|---|
-| `mathematical_model` / `mathematical_model_identity_sha256` | 完整实际模型对象及其 canonical SHA256 |
-| `current_full_point_sha256` | 全部当前自由量的真实完整身份 |
-| `checkpoint_sha256` | 实际同场完整 checkpoint 的字节身份 |
-| `fixed_metric_identity_sha256` | 固定准确目标的身份 |
-| `fixed_material_chart_identity_sha256` | 固定材料图身份 |
-| `source_by_role` | 所有实际场和本合同所用生产者的完整 source SHA256 |
-| `normal_convention` | 固定字面 `F_phi cross F_s, accurately outward` |
-| `fixed_cap_recipe` | 下述完全固定 R661 p4 配方对象 |
+字段|完整责任
+-|-
+`mathematical_model` / `mathematical_model_identity_sha256`|完整实际模型对象及其 canonical SHA256
+`current_full_point_sha256`|全部当前自由量的真实完整身份
+`checkpoint_sha256`|实际同场完整 checkpoint 的字节身份
+`fixed_metric_identity_sha256`|固定准确目标的身份
+`fixed_material_chart_identity_sha256`|固定材料图身份
+`source_by_role`|所有实际场和本合同所用生产者的完整 source SHA256
+`normal_convention`|固定字面 `F_phi cross F_s, accurately outward`
+`fixed_cap_recipe`|下述完全固定 R661 p4 配方对象
 
 `field.identity_sha256` 是整个 definition 的 canonical SHA256。canonical 算法是 `json.dumps(value, sort_keys=True, separators=(',', ':'), allow_nan=False).encode('utf-8')` 后 SHA256，保持 Python 默认 `ensure_ascii=True`。`source_files` 的完整 role 集合必须与 `source_by_role` 相同，并逐文件核全文哈希；`checkpoint` 必须实际与 definition 中的 SHA 相同。
 
@@ -97,16 +97,16 @@ $$ (\lambda,\eta)\quad\Longleftrightarrow\quad s=\lambda S+\eta. $$
 
 所有固定必需角色为：
 
-| 角色 | claim 的明确内容 |
-|---|---|
-| `current_field_binding` | 当前完整点、checkpoint、完整数学模型三身份 |
-| `physical_six_jets` | 同 cover、同 support producer、**全部 chunk SHA/字节顺序**；真实当前 lift 与所有根、标量、积分、节点、舍入、算术费用均已包含 |
-| `complete_activity_domain_and_seams` | 完整原径向片、全部准确尾、全部物理接缝 $C^2$，并绑定 cover SHA |
-| `closed_sphere_immersion` | 完整标记闭合连通 $C^2$ 球面浸入、实际活动/帽/cuff相接 |
-| `all_physical_phases` | 固定原点 z轴，活动旋转、帽固定，准确 $S_\alpha=R_\alpha A\cup C$ 全相位公式 |
-| `diameter_bound` | 当前 $D_+$，范围为全部物理 phase 的完整标记曲面 |
-| `activity_curvature_bound` | 当前 $K_A$，完整准确 base-phase 活动域及全部尾 |
-| `fixed_cap_parameters` | 当前 $H_-,R_-$、固定配方 SHA、物理高度沿 phase 固定、own induced cap metric 与 $C^2$ 接合 |
+角色|claim 的明确内容
+-|-
+`current_field_binding`|当前完整点、checkpoint、完整数学模型三身份
+`physical_six_jets`|同 cover、同 support producer、**全部 chunk SHA/字节顺序**；真实当前 lift 与所有根、标量、积分、节点、舍入、算术费用均已包含
+`complete_activity_domain_and_seams`|完整原径向片、全部准确尾、全部物理接缝 $C^2$，并绑定 cover SHA
+`closed_sphere_immersion`|完整标记闭合连通 $C^2$ 球面浸入、实际活动/帽/cuff相接
+`all_physical_phases`|固定原点 z轴，活动旋转、帽固定，准确 $S_\alpha=R_\alpha A\cup C$ 全相位公式
+`diameter_bound`|当前 $D_+$，范围为全部物理 phase 的完整标记曲面
+`activity_curvature_bound`|当前 $K_A$，完整准确 base-phase 活动域及全部尾
+`fixed_cap_parameters`|当前 $H_-,R_-$、固定配方 SHA、物理高度沿 phase 固定、own induced cap metric 与 $C^2$ 接合
 
 实际 `claim` 的精确键名和字面在源码 `read_input` 的完整 `claims` 对象中保留；角/径向基本域还分别增加 `validate_cover` 中的完整动态 claim。外部生产者必须输出这些真实声明及完整来源，不能拿其他 scope 的旧报告改 schema。这一输入合同目前尚无实际数据，不声称现有六jet入口已在生成它。
 

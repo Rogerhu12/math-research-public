@@ -58,11 +58,11 @@ The complete prototype.jsonl SHA256 is268116b05eae1a9ad18281ceafa707ec18f8fe15cf
 
 The new entry consumes the actual `guide.json` and `first0.json` from run 47441876220/job145421407058/artifact15896947387, whose full ZIP and member SHA-256s are recorded above and independently checked by the workflow. It verifies the complete physical parent and every chart option. No new cold guide replaces that state.
 
-| Complete source | Bytes | SHA-256 |
-|---|---:|---|
-| computations/c9e73f4a_knot_release.py | 4676 | `8077d75e59601c66ce099a90192c16f6eb62311c1231e91677f0f9972e888660` |
-| computations/c9e73f4a_knot_joint.py | 9891 | `da85a47d8d0893c65b7e2501f46a56db95966bc2b2a6512a49919ee782984dc3` |
-| .github/workflows/visible-larger-c9e73f4a-knot-joint.yml | 4359 | `f930dd23e73added2f8605b309732891791622a6176cd78b1b90d8f6c576443a` |
+Complete source|Bytes|SHA-256
+-|-:|-
+computations/c9e73f4a_knot_release.py|4676|`8077d75e59601c66ce099a90192c16f6eb62311c1231e91677f0f9972e888660`
+computations/c9e73f4a_knot_joint.py|9891|`da85a47d8d0893c65b7e2501f46a56db95966bc2b2a6512a49919ee782984dc3`
+.github/workflows/visible-larger-c9e73f4a-knot-joint.yml|4359|`f930dd23e73added2f8605b309732891791622a6176cd78b1b90d8f6c576443a`
 
 The three compact C² radial directions use centers (1/35,22/35,3/35), h=.0009 and outer-width ratios (4,16,6). Their angular coefficients come from the actual donor's third-derivative jump projected on its sectional normal. A fourth optional direction cancels the donor's normal meridional second derivative at the mirror waist using a t²/2 times (1−t²/.006²)³ compact factor. It preserves the waist position and first jet and does not divide by the circumferential principal curvature. The original 240 world columns remain available.
 
@@ -82,13 +82,13 @@ For eventual rigorous certification, interpret the stored binary64 guide station
 
 工件15900298637，29049B，官方ZIP SHA256 `2fabbb5c15a44de2e6521b7349fd756c624604733b1678a0a06d5837f7680b6f`。完整输出成员SHA256：
 
-|成员（out内）|SHA256|
-|---|---|
-|joint/joint0.json|0c0f3ac64bee5494ce67a1cef9e0641d759d6c6330eebfe92a5e957994e21f71|
-|joint/jointrelease.json|4d26ddc1cef3c6832cc7e86f8842f815ce7d1b6accc837baccafa8569bc35daf|
-|joint/joint1.json|98554f3d337a25a083d977e2698f9133da90b3a262a6786fb95d191d0641f1ae|
-|joint.jsonl|6b7414800d2f6ba296a9b0370ae680bc1e1132f4adec8349ddd4eda91c885f26|
-|inputs.json|1bbfea846d7eba16b67d3a1dde5e7c5c05ce602a258dccf0f212e6b6b7956148|
+成员（out内）|SHA256
+-|-
+joint/joint0.json|0c0f3ac64bee5494ce67a1cef9e0641d759d6c6330eebfe92a5e957994e21f71
+joint/jointrelease.json|4d26ddc1cef3c6832cc7e86f8842f815ce7d1b6accc837baccafa8569bc35daf
+joint/joint1.json|98554f3d337a25a083d977e2698f9133da90b3a262a6786fb95d191d0641f1ae
+joint.jsonl|6b7414800d2f6ba296a9b0370ae680bc1e1132f4adec8349ddd4eda91c885f26
+inputs.json|1bbfea846d7eba16b67d3a1dde5e7c5c05ce602a258dccf0f212e6b6b7956148
 
 没有将weak残差、线性模型或有限几何读数写成完成条件。
 
@@ -98,15 +98,15 @@ For eventual rigorous certification, interpret the stored binary64 guide station
 
 令腰弧长半径为$R_0$，参考为$g=A(v)^2dv^2+R(v)^2dθ^2$，$h=1/R$。该首参考在腰有$A(0)=L$、$h'(0)=0$，唯一非零二阶贡献是首倒径系数$c_0$，故$h''(0)=6c_0/(h_1h_2)$、$K_0=R_0h''(0)/L^2$。实际精确二进有理数为：
 
-|量|精确值|
-|---|---|
-|$c_0$|−6894880715380425/9223372036854775808|
-|$L$|1010420198189117/562949953421312|
-|$h_1$|1372525600722437/144115188075855872|
-|$h_2$|$2h_1$|
-|固定帽轴点$p$|36839412720369/35184372088832|
-|实际z238|−8962560974940365/18446744073709551616|
-|实际z239|−1649005873851497/4611686018427387904|
+量|精确值
+-|-
+$c_0$|−6894880715380425/9223372036854775808
+$L$|1010420198189117/562949953421312
+$h_1$|1372525600722437/144115188075855872
+$h_2$|$2h_1$
+固定帽轴点$p$|36839412720369/35184372088832
+实际z238|−8962560974940365/18446744073709551616
+实际z239|−1649005873851497/4611686018427387904
 
 两cardinal系数绝对值和为15558584470346353/18446744073709551616，严格小于1/500。原2228转自由cardinal时精确追加(0,0)，其余差频基在四轴为零；新增结点/腰加速度列的腰位置也为零。R1311已证原轴半长$a>1.11260911,b>.59420440$，所以实际两半轴至少为.998倍。闭曲线周长至少为四轴点弦长之和，结合$π<22/7$，真积分定义的半径满足
 

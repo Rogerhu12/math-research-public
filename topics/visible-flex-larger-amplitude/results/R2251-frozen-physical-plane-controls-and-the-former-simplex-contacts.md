@@ -2,13 +2,13 @@
 
 On the R2151 initial metric and full physical interval, fit the R2235 mirror-equivariant bivariate cubic displacements at 33 control times. The emitted controls are the **actual coefficients after** chart and derivative acceptance, for each of the first three resolutions. On the independent $(241,171,173,.683)$ material grid the 33-time peaks below all occur at $5/256$. The fourth column tests only R2179's three registered material points at this time, using the entire two-dimensional tangent plane at each.
 
-| Position word | Independent peak (ppb) | Original rationally weighted signed test (ppb) | Maximum of the three contact-plane norms (ppb) |
-|---|---:|---:|---:|
-| R2195 input | 1.635641229 | 1.516500769 | 1.637636998 |
-| Add spacing .14 | 1.458572278 | 1.112159878 | 1.371009924 |
-| Add .07 | 1.340359187 | .891171041 | 1.089964696 |
-| Add .035 | 1.333037473 | .863668873 | 1.081873428 |
-| Add .018 | 1.434289467 | .859416066 | 1.082593382 |
+Position word|Independent peak (ppb)|Original rationally weighted signed test (ppb)|Maximum of the three contact-plane norms (ppb)
+-|-:|-:|-:
+R2195 input|1.635641229|1.516500769|1.637636998
+Add spacing .14|1.458572278|1.112159878|1.371009924
+Add .07|1.340359187|.891171041|1.089964696
+Add .035|1.333037473|.863668873|1.081873428
+Add .018|1.434289467|.859416066|1.082593382
 
 The fourth correction improves the original signed witness while worsening the independent peak. At the third correction the three individually signed strains are $.735549637,.523842450,1.001137752$ ppb. At time $.015225383132953851$ the two-contact weighted test decreases from $1.002896463$ to $.891270710$ ppb by this level; at $t=1$ the single signed value changes from $.549749040$ to $.539093040$ ppb. All contact readbacks here are binary64 diagnostics. The directed simplex bounds in R2179 and R2317 apply to their specified positions.
 

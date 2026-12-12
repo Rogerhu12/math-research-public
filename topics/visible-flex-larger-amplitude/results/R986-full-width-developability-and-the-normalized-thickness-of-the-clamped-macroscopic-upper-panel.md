@@ -129,12 +129,12 @@ Here are explicit estimates for every possible \(A\). For \(A\le .16\), take \(k
                                       \frac{4\sin h_0-.161}{k}.           \tag{12}
 \]
 
-| range of \(A\) | \(\ell_0\) | \(k\) | \(h_0\) | lower bound for (12) |
-|---|---:|---:|---:|---:|
-| \([.16,.23]\) | .1664 | 35 | 1.308 | .1110 |
-| \([.23,.28]\) | .1641 | 36 | 1.241 | .1101 |
-| \([.28,.31]\) | .1625 | 36.7 | 1.192 | .1102 |
-| \([.31,.327]\) | .1615 | 37.1 | 1.163 | .1102 |
+range of \(A\)|\(\ell_0\)|\(k\)|\(h_0\)|lower bound for (12)
+-|-:|-:|-:|-:
+\([.16,.23]\)|.1664|35|1.308|.1110
+\([.23,.28]\)|.1641|36|1.241|.1101
+\([.28,.31]\)|.1625|36.7|1.192|.1102
+\([.31,.327]\)|.1615|37.1|1.163|.1102
 
 For clarity, for a row \([a,b]\) use \(\sqrt{1-b^2}(.171)>\ell_0,\ K/(1-b^2)<k\), and \([K(.1713-.14a)/\sqrt{1-b^2}+.161]/4<h_0\). These imply the bounds in (11), including \(Q<2\pi-\delta\). The last column follows by substitution in (12), for instance using \(u-u^3/6+u^5/120-u^7/5040\) for a lower sine bound and \(1-u^2/2+u^4/24-u^6/720\) for a lower cosine bound. The displayed coefficient of \(\cos h_0\) is positive in all four rows. Every bound exceeds (2). This contradiction proves the full-width obstruction for exact \(C^2\) and for the stated \(C^{1,1}\) limit class.
 

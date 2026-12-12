@@ -8,12 +8,12 @@
 
 新文件目标均在本公开库。两 Python/JavaScript 运行文件及 request 位于 topics/visible-flex-larger-amplitude/computations；workflow 位于 .github/workflows；本接口位于本课题 notes。
 
-|新文件|字节|SHA256|
-|---|---:|---|
-|geometry_20261115_literal_root_certificate_same_job.py|40195|44f888683fc1b0c0e61da33e7a011e77782e6f5d717e4f4608dcbcdab2916e9a|
-|geometry_20261115_literal_root_certificate_bridge.mjs|17751|476c8f789395ef1c0630c6bbb86f2e1fbd3adcf9af241b90442adcfc796bb5c2|
-|public-native-literal-root-certificate-request.json|32920|f6171df844a9688d3674c4bdb9f31885aae512e8440bb4118b13ff2a9a4906d2|
-|visible-larger-public-native-literal-root-certificate.yml|25462|102770152cdb3956ea3cdef2896e81fabe48ba6b30d4d4b0dbda875c9b47bc59|
+新文件|字节|SHA256
+-|-:|-
+geometry_20261115_literal_root_certificate_same_job.py|40195|44f888683fc1b0c0e61da33e7a011e77782e6f5d717e4f4608dcbcdab2916e9a
+geometry_20261115_literal_root_certificate_bridge.mjs|17751|476c8f789395ef1c0630c6bbb86f2e1fbd3adcf9af241b90442adcfc796bb5c2
+public-native-literal-root-certificate-request.json|32920|f6171df844a9688d3674c4bdb9f31885aae512e8440bb4118b13ff2a9a4906d2
+visible-larger-public-native-literal-root-certificate.yml|25462|102770152cdb3956ea3cdef2896e81fabe48ba6b30d4d4b0dbda875c9b47bc59
 
 编排基线是 actual140 source commit 242c1f0251c57f56f19e67b88b2e4dc4d5cac614 的以下四件：same_job 30043 B/f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141；bridge 16367 B/00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1；request 28483 B/1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40；workflow 24807 B/bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8。完整四份文本 diff 随交付提供，不改这些旧文件。
 
@@ -25,20 +25,20 @@
 
 本轮真正科学由以下三个已发表文件执行，不改其数学正文：
 
-|文件|字节|SHA256|
-|---|---:|---|
-|geometry_20261115_literal_root_field_tape128.cpp|13437|2aa2ad6737ca16854350967bddf49846e345ba5195d799d21dcc40a870c925bb|
-|exact_20261115_literal_root_field_certificate.py|40570|659ecdc003eb54a4fc22b8b42828a2b33f576690559de14b7cde54d7efe11849|
-|geometry_20261115_literal_root_field_certificate.py|18294|cd73cb044e72052b38c6fc9d6517a7e436517f15777a4ace74333bb8a92af596|
+文件|字节|SHA256
+-|-:|-
+geometry_20261115_literal_root_field_tape128.cpp|13437|2aa2ad6737ca16854350967bddf49846e345ba5195d799d21dcc40a870c925bb
+exact_20261115_literal_root_field_certificate.py|40570|659ecdc003eb54a4fc22b8b42828a2b33f576690559de14b7cde54d7efe11849
+geometry_20261115_literal_root_field_certificate.py|18294|cd73cb044e72052b38c6fc9d6517a7e436517f15777a4ace74333bb8a92af596
 
 三件及基础接口已在 633cf931b2cc79758d8813cca518b636d51b476c 发表。本次直接调用共用入口 geometry_20261115_native128_qualified_json_components.py 的 --strict-field-certificate 模式；该入口 15058 B/e609fb0aeae3142fcdb779004ddc0966e86c87c437da0984f50ffa814fb40d36，已在 62120ebe8dbdcd9d06693267d950add2bf494340 发表。其完整合同见 [显式 JSON qualification 接口](2026-11-15-native128-explicit-JSON-qualification-interface.md)。
 
 实际 C++ 编译目录只生成两份有完整预定 SHA 的副本：
 
-|文件|唯一文本变化及次数|执行副本 SHA256|
-|---|---|---|
-|literal_root_field_tape128.cpp|quoted( → ::quoted(，2 次|425422732388512435fc2dbecadc1098ff3a1c2400ac3f620b91879fb6cd846e|
-|native_operator_trace128.hpp|quoted( → ::quoted(，12 次|046fafc0421ebf22a68437abab62594a525acbec815a660719f91a2c18cd0a0e|
+文件|唯一文本变化及次数|执行副本 SHA256
+-|-|-
+literal_root_field_tape128.cpp|quoted( → ::quoted(，2 次|425422732388512435fc2dbecadc1098ff3a1c2400ac3f620b91879fb6cd846e
+native_operator_trace128.hpp|quoted( → ::quoted(，12 次|046fafc0421ebf22a68437abab62594a525acbec815a660719f91a2c18cd0a0e
 
 完整 basename 见 request 和 shim。每个原文件的完整 SHA、次数、新文件完整 SHA、逆替换恢复全文都核对；原 Git 文件不写入。实际编译 argv 仅其输入 CPP 路径改成这个副本，其余 include、flags、executable、预算均沿原 launcher。原 R283 generated prefix 仍由原 launcher 生成并保完整 SHA；没有将全局 JSON helper 本身改写成另一数学函数。
 
@@ -61,10 +61,10 @@ actual140 的科学与编译失败范围见 [R321](../results/R321-actual140-com
 
 两个旧 ready 仅用于原几何构造。历史 commit 固定 8bd267107cc8710d371f3b62c02986655ac965b0：
 
-|环境槽|原文件及 SHA256|
-|---|---|
-|VISIBLE_FLEX_FROZEN_LEDGER_READY|2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json；109004 B；563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
-|VISIBLE_FLEX_FROZEN_STORED_READY|2026-11-13-strong-m28-recovered-full-audit-r1-ready.json；29774 B；c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
+环境槽|原文件及 SHA256
+-|-
+VISIBLE_FLEX_FROZEN_LEDGER_READY|2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json；109004 B；563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+VISIBLE_FLEX_FROZEN_STORED_READY|2026-11-13-strong-m28-recovered-full-audit-r1-ready.json；29774 B；c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 request 同时列各 Git blob。只恢复这两个真正被原 client 消费的输入，不增加无用的 small-core 四输入。固定 science checkout 不受规则同步镜像中的 pull/rebase 影响。
 
@@ -88,10 +88,10 @@ request 同时列各 Git blob。只恢复这两个真正被原 client 消费的�
 
 列序固定如下：
 
-|索引|真正独立输入|完整输出|
-|---|---|---|
-|0..223|selected field 的 224 个独立 shape 输入方向|每列全部 226 RHS，含两个 mean|
-|224..229|r、dr、w、w2、E、mu 六个独立环境方向|每列全部 226 RHS，含两个 mean|
+索引|真正独立输入|完整输出
+-|-|-
+0..223|selected field 的 224 个独立 shape 输入方向|每列全部 226 RHS，含两个 mean
+224..229|r、dr、w、w2、E、mu 六个独立环境方向|每列全部 226 RHS，含两个 mean
 
 这不是将六个环境列宣称为全 H 的响应，也不是一份 226×226 输入态 Jacobian。state 的两个 mean 输入槽不被虚构成新增 shape 列。实际 RK geometry 的参数链、port 映射、cut/far 和整段响应仍由独立完整消费者承担。
 
@@ -103,31 +103,31 @@ request 同时列各 Git blob。只恢复这两个真正被原 client 消费的�
 
 不是靠相似命名猜偏移。已直接比较原113 bridge 3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8 与 R283 bridge 61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7 的完整 writePacket 函数：两段原文本完全相同，4043 B/SHA4d30d2cddaeefc75b6284de5185d9d338db878dc812e720d32ec3d5d1b208eac。此处只是文本和字节核对，没有执行 writer 或数值 fixture。
 
-|原串行区域|完整顺序/大小|
-|---|---|
-|头|QPR11301，随后 M、N、depth、orientation 四个 u32；共24 B|
-|常数|六个 binary64；48 B|
-|literal 表|frequency112；cosine[2048,113]；sine[2048,112]；独立 gram[2048,225]|
-|表后的原数组|base-states[577,224]、native-delta[577,224]、target112、scales577、far112|
-|cell 头|mu:f64、portRatio:f64、atomic_step_count:u32；20 B|
-|单原子 RK step|h:f64，加起点/中点/终点三组 r/dr/w/w2/E；128 B|
-|四 field 的 geometry 索引|[0,1,1,2]|
+原串行区域|完整顺序/大小
+-|-
+头|QPR11301，随后 M、N、depth、orientation 四个 u32；共24 B
+常数|六个 binary64；48 B
+literal 表|frequency112；cosine[2048,113]；sine[2048,112]；独立 gram[2048,225]
+表后的原数组|base-states[577,224]、native-delta[577,224]、target112、scales577、far112
+cell 头|mu:f64、portRatio:f64、atomic_step_count:u32；20 B
+单原子 RK step|h:f64，加起点/中点/终点三组 r/dr/w/w2/E；128 B
+四 field 的 geometry 索引|[0,1,1,2]
 
 因此 consumer 在 literal 表后跳过 8*(2*577*224+112+577+112) 字节，正是上述五数组，不丢或多跳一个 sigma/边界行。之后逐 cell/step 到真实 EOF，并把 selected geometry、mu、portRatio、h 和导出常数逐 word 核同。运行时仍会核原完整 packet SHA、所有 literal words 和完整 EOF；文本布局检查不替代这些实际身份。
 
 ## 7. 绝对期限、阶段上限和 controlled partial
 
-|资源|显式值/责任|
-|---|---|
-|全 science 绝对期限|19200 s，在 fresh source factory、全 J/R273 和所有 packet 形成之前建立 CLOCK_MONOTONIC deadline|
-|最后读回/清理预留|120 s；外 parent 的60s停止宽限在这个预留内|
-|原 owner 请求上限|6000 s；其中独立 fresh128 replay 请求预留1200 s|
-|certificate science 上限|9000 s，进入前按实际剩余量再裁剪|
-|certificate 额外总 allowance|1650 s，包含导出1200、编译300及子进程/记录开销|
-|实际编译|原 launcher 上限300 s，仍受同一阶段和全局期限约束|
-|单 field exporter|最多1200 s，original policy|
-|Actions science step/job|330/350 min|
-|原规则 runner|每2700 s真实同步；规则变化照原机制停止整组 science|
+资源|显式值/责任
+-|-
+全 science 绝对期限|19200 s，在 fresh source factory、全 J/R273 和所有 packet 形成之前建立 CLOCK_MONOTONIC deadline
+最后读回/清理预留|120 s；外 parent 的60s停止宽限在这个预留内
+原 owner 请求上限|6000 s；其中独立 fresh128 replay 请求预留1200 s
+certificate science 上限|9000 s，进入前按实际剩余量再裁剪
+certificate 额外总 allowance|1650 s，包含导出1200、编译300及子进程/记录开销
+实际编译|原 launcher 上限300 s，仍受同一阶段和全局期限约束
+单 field exporter|最多1200 s，original policy
+Actions science step/job|330/350 min
+原规则 runner|每2700 s真实同步；规则变化照原机制停止整组 science
 
 bridge 先读真实全局剩余时间，扣 certificate allowance、原 guard 330 s，再裁剪 owner 和 replay 上限；owner 不够启动则明确 owner-not-started/resource-partial。不能把 fresh64/J/R273 已耗时遗漏后另开一整份19200 s。
 

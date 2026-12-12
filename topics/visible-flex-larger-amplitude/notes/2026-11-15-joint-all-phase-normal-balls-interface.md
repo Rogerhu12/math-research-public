@@ -4,11 +4,11 @@
 
 ## 1. 文件
 
-| 文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| geometry_20261115_joint_phase_normal_balls.py | 8454 | c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466 |
-| R280-joint-endpoint-all-phase-normal-balls-and-finite-cover.md | 19219 | 6d32cd819d19adeb721780c692100d59a2d361a19f8274f60394a548c3a30aab |
-| 冻结依赖 root_mixed_phase_normal_balls.py | 9012 | ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6 |
+文件|字节数|SHA-256
+-|-:|-
+geometry_20261115_joint_phase_normal_balls.py|8454|c5548f28bfe56a283403a7d16e1879c1c1243d0a0bc80761586fe50e1aec1466
+R280-joint-endpoint-all-phase-normal-balls-and-finite-cover.md|19219|6d32cd819d19adeb721780c692100d59a2d361a19f8274f60394a548c3a30aab
+冻结依赖 root_mixed_phase_normal_balls.py|9012|ecea0ef58aa5755270807596da5512552ac52fab27e90492fcf85fab095716c6
 
 新源放 computations；证明放 results。新源与冻结依赖必须处于同一源码目录。没有第三方依赖，仅 Python 标准库。没有改动旧计算或数据文件。
 
@@ -16,14 +16,14 @@
 
 与原 R62 同样，输入对象具有完整 cases 数组。每个 case 必须保留：
 
-| 键 | 含义 |
-|---|---|
-| name | 可选案例标签 |
-| moving_position、fixed_position | 三个准确有理数表示的中心坐标 |
-| moving_normal_centre、fixed_normal_centre | 三个准确有理数表示的法向中心，可非单位长 |
-| moving_position_radius、fixed_position_radius | 覆盖真实连续块的位置半径 |
-| moving_normal_radius、fixed_normal_radius | 包含法向中心数值误差的连续单位法向半径 |
-| tau | 原 reach 目标，正有理数 |
+键|含义
+-|-
+name|可选案例标签
+moving_position、fixed_position|三个准确有理数表示的中心坐标
+moving_normal_centre、fixed_normal_centre|三个准确有理数表示的法向中心，可非单位长
+moving_position_radius、fixed_position_radius|覆盖真实连续块的位置半径
+moving_normal_radius、fixed_normal_radius|包含法向中心数值误差的连续单位法向半径
+tau|原 reach 目标，正有理数
 
 所有科学数字必须是整数或有理/十进制字符串。浮点 JSON 数字不被当作准确输入。中心若来自 binary64 实际词，可在 Actions 中把该词准确转换为有理数，但中心的几何误差仍须在相应半径中支付。转换并不证明连续包围。
 

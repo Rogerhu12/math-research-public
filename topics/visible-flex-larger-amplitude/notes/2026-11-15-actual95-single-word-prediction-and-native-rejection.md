@@ -14,23 +14,23 @@
 
 主要输出均在 `native-word-first-current576/`：
 
-| 原件 | SHA256 |
-|---|---|
-| result.json | `b6b247fa9e447777d80dfc2e6fc00da640cdbfd041e631fce27a38f6aa860655` |
-| current-correction-summary.json | `456c27ae24f4d5cc45744988aa011a4e82c3f1aa6d318c992e6a7488c79154d0` |
-| native_trials.jsonl | `7722a22d7cb9f9a8ee7da03eccbfaaba6dd84af99c635e2ffe9c2eeaab06b130` |
-| native_iteration.json.gz | `c9dcafcd8e3f567b24efc672706a46c61c0a9b200728259e019196637508558b` |
-| native_0001.json.gz | `576ac4c323fa290e640fb35458557821fb7fa8dccfa709cc4bdd5cd5ecf90a76` |
-| iteration-000/word-candidate/result.json.gz | `81bfb12fc11fe00accf46b25df868b9de9fbbab4ce4933954e71306d51da73b9` |
+原件|SHA256
+-|-
+result.json|`b6b247fa9e447777d80dfc2e6fc00da640cdbfd041e631fce27a38f6aa860655`
+current-correction-summary.json|`456c27ae24f4d5cc45744988aa011a4e82c3f1aa6d318c992e6a7488c79154d0`
+native_trials.jsonl|`7722a22d7cb9f9a8ee7da03eccbfaaba6dd84af99c635e2ffe9c2eeaab06b130`
+native_iteration.json.gz|`c9dcafcd8e3f567b24efc672706a46c61c0a9b200728259e019196637508558b`
+native_0001.json.gz|`576ac4c323fa290e640fb35458557821fb7fa8dccfa709cc4bdd5cd5ecf90a76`
+iteration-000/word-candidate/result.json.gz|`81bfb12fc11fe00accf46b25df868b9de9fbbab4ce4933954e71306d51da73b9`
 
 ## 首个原线搜索已失败
 
 实际一次fresh with-J、一个单词方向，未调用后续R273完整QR。基点native norm为 `6.0618737006888706e-5`（小端binary64 `71f299f11bc80f3f`）。
 
-| 原步长 | 原noJ norm | 原判定 |
-|---|---:|---|
-| 1 | 6.848278937534994e-5 | residual-not-decreasing |
-| 1/2至1/512，共9档 | 每档6.0618737006888706e-5 | 每档residual-not-decreasing |
+原步长|原noJ norm|原判定
+-|-:|-
+1|6.848278937534994e-5|residual-not-decreasing
+1/2至1/512，共9档|每档6.0618737006888706e-5|每档residual-not-decreasing
 
 全部试探无原domain guard失败，bridge_failure=null；失败发生iteration0线搜索，耗时1863.593109387s，不是32步或时间预算耗尽。零接受、零后续QR，未到最终J/audit。native_accepted、success、task_completed、accepted_prefix、complete_tail_matching均false。不能据此启动要求成功95锚的completed95-live/fullDN适配器。
 
@@ -38,11 +38,11 @@
 
 唯一改变为node11/Q76，节点内零基列75：
 
-| 项 | 原保存值 |
-|---|---|
-| 基点 | 7.191817341159996e-16；词 `6e1cafdb47e9c93c` |
-| 候选 | 7.191817341159995e-16；词 `6d1cafdb47e9c93c` |
-| δ | -9.860761315262648e-32；词 `00000000000080b9` |
+项|原保存值
+-|-
+基点|7.191817341159996e-16；词 `6e1cafdb47e9c93c`
+候选|7.191817341159995e-16；词 `6d1cafdb47e9c93c`
+δ|-9.860761315262648e-32；词 `00000000000080b9`
 
 这是向下相邻一个binary64字，其余方向坐标均零。完整129248方向数组SHA256为 `41d325e923391b3ca8ea34c01cec7961ab4f7c513621c86b8776a917c654d7ac`；单位步候选状态SHA256为 `00368a89bb3fda1c2fd6809ca445c1d49bf6ab6c7b4c3b640608b497fd47d892`。
 

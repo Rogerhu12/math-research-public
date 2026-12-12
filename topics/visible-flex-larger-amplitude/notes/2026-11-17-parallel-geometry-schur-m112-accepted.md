@@ -42,14 +42,14 @@ L\{y_{.995}+.002\,y'_{.995}+.5(.002)^2y''_{.995}\}.
 再使用原 inward 共同 quintic 读者：每节点共用实际 0/1/2 jets，
 509 胞元，每胞 4 等分，N2048，共 5,212,160 采样点。
 
-| 真实 C² 读数 | 原主符号边界 .997 | 新移动 Schur 边界 .997 |
-|---|---:|---:|
-| 最大相对 Gram 算子范数 | 2.75357866284e−6 | 2.42109048665e−6 |
-| Gram 最坏 s | .997 | .997 |
-| Gram 最坏角 | 2.70594210983 | 0 |
-| 最大主曲率绝对值 | 6.30172063576 | 6.30172604979 |
-| 镜像 open-prefix 直径上界代理 | 3.50901958310 | 3.50901962098 |
-| 对实际 core 见证的最小采样距离 | .960001035377 | .960001072900 |
+真实 C² 读数|原主符号边界 .997|新移动 Schur 边界 .997
+-|-:|-:
+最大相对 Gram 算子范数|2.75357866284e−6|2.42109048665e−6
+Gram 最坏 s|.997|.997
+Gram 最坏角|2.70594210983|0
+最大主曲率绝对值|6.30172063576|6.30172604979
+镜像 open-prefix 直径上界代理|3.50901958310|3.50901962098
+对实际 core 见证的最小采样距离|.960001035377|.960001072900
 
 新场最小采样 Gram 行列式 `.02756827132078923`，
 core gap `.9600010728998606`，最小采样 `rho=.16603695769553584`。
@@ -64,12 +64,12 @@ solver 自带的 101 个径向样本不能替代这里的全胞元实际共同 q
 
 输入：
 
-| 对象 | SHA256 |
-|---|---|
-| 原 .997 warm `parallel-inward0997-m112.json.gz` | `11960350cb15cc43334d039e161184a8f7b7caa0650311c96ae8b33eac69e327` |
-| 真 .995 reference `parallel-continue0995-m112.json.gz` | `d6441e642b0bb0903915d42e0d4dd9fd564a2e0378e32070110fe6cc7922403f` |
-| 新接受 raw `parallel-inward0997-m112-schur.json.gz` | `dd566c28b0f3a51c1d052bd22d9644c707570afdb0dfcc927849568eb4f082dd` |
-| 实际读出 `parallel-inward0997-m112-schur-readout.json` | `cbc9175ed34389876e47aa29e2e3d17043c14e4282127c62679f6d137e6d7620` |
+对象|SHA256
+-|-
+原 .997 warm `parallel-inward0997-m112.json.gz`|`11960350cb15cc43334d039e161184a8f7b7caa0650311c96ae8b33eac69e327`
+真 .995 reference `parallel-continue0995-m112.json.gz`|`d6441e642b0bb0903915d42e0d4dd9fd564a2e0378e32070110fe6cc7922403f`
+新接受 raw `parallel-inward0997-m112-schur.json.gz`|`dd566c28b0f3a51c1d052bd22d9644c707570afdb0dfcc927849568eb4f082dd`
+实际读出 `parallel-inward0997-m112-schur-readout.json`|`cbc9175ed34389876e47aa29e2e3d17043c14e4282127c62679f6d137e6d7620`
 
 新 driver：
 [`2026-11-17-parallel-geometry-schur-bvp.py`](2026-11-17-parallel-geometry-schur-bvp.py)。

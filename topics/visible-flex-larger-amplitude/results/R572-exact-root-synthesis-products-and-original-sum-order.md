@@ -12,23 +12,23 @@
 
 实际完整作者文件为下表，SHA均为完整UTF-8字节。源计划含全部old/new字面替换及完整输出身份；原文件不覆盖，展开源只在公开Actions同次临时工作域产生。
 
-|文件|bytes|SHA-256|
-|---|---:|---|
-| `root_20261116_exact_root_synthesis_products.hpp` | 2380 | `a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a` |
-| `root_20261116_exact_root_synthesis_products.py` | 20999 | `cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf` |
-| `R572-exact-root-synthesis-products-complete-source-plan.json` | 14796 | `25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64` |
+文件|bytes|SHA-256
+-|-:|-
+`root_20261116_exact_root_synthesis_products.hpp`|2380|`a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a`
+`root_20261116_exact_root_synthesis_products.py`|20999|`cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf`
+`R572-exact-root-synthesis-products-complete-source-plan.json`|14796|`25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64`
 
 本组件依赖R564的header10146/bb4dfb08db7c4593afd93addb804a20876e0bb1facb1bc7e8a7e3f9aaeb40cc1、adapter19738/2f2cf734f2012d64ea5d19c1e8bed0ee95918b8e24fab0d4f8766ae0e174c0de和plan13514/cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a；R564已正式2ebb2fc71afaf68ca2758175c8a0f9000626ac6b发表。全R561/R550/R535来源链及完整旧证明分别见[R561](R561-exact-normal-dyadic-average-and-original-first-products.md)、[R550](R550-same-root-accepted-complete-evaluation-reuse.md)和原R535实际plan；R572不会把祖先历史安装或编译结果冒充本次执行。
 
 ## 572.2 五处实际位置与精确不变项
 
-|路径统计名|原条件|原左表达式|原右表词|原累加器|
-|---|---|---|---|---|
-|fixed_fallback_P|!fixed_used|momentum[j]|sn[j]|P|
-|fixed_fallback_Pt|!fixed_used|pt[j+1]|cs[j+1]|Pt|
-|L|每个原j|L[j+1]|cs[j+1]|Lv|
-|evaluation_u_words|u_used|u_words[j]|sn[j]|U|
-|evaluation_u_fallback|!u_used|(−m*L[j+1]+(m*m−1)*momentum[j])|sn[j]|U|
+路径统计名|原条件|原左表达式|原右表词|原累加器
+-|-|-|-|-
+fixed_fallback_P|!fixed_used|momentum[j]|sn[j]|P
+fixed_fallback_Pt|!fixed_used|pt[j+1]|cs[j+1]|Pt
+L|每个原j|L[j+1]|cs[j+1]|Lv
+evaluation_u_words|u_used|u_words[j]|sn[j]|U
+evaluation_u_fallback|!u_used|(−m*L[j+1]+(m*m−1)*momentum[j])|sn[j]|U
 
 原组合语句中P先累加、Pt后累加；新语句仍严格P后Pt，既不融合也不重排。原L、U路径和原j循环位置不变。U fallback左边的各乘法、减法和加法原括号/类型/顺序完全保留；仅它与表词相乘的最外层乘积改为核调用。传参不引入别的状态/表值，也不重算m、L、momentum或u_words。
 
@@ -76,11 +76,11 @@ join复用原R564统计join，全部计数相加，last取原stage index顺序�
 
 两个展开源均从已声明完整R564父源生成；只允许计划中唯一count=1替换，正向每一步检查唯一old，逆序每一步检查唯一new，最后恢复完整父文本。它是可复现source构造，不是fixture或数值验收门。
 
-|角色|完整父bytes/SHA|完整输出bytes/SHA|替换数|
-|---|---|---|---:|
-|primal|26887 / 5a13551c0d68f3e12577d2da9c096bfb340a27787ac5bf3b658cf6fb9973e798|27592 / 8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a|7|
-|trace|36019 / ed8c674215ffe1f94a65010d115447804d07812b7f5f70c387b080f56c140447|36252 / 138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb|3|
-|原compile_owner函数|3860 / be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d|7525 / 898388a3dbcae98c950496bbfa705e2cfa1241f979a6c170f960a3370efa5957|4|
+角色|完整父bytes/SHA|完整输出bytes/SHA|替换数
+-|-|-|-:
+primal|26887 / 5a13551c0d68f3e12577d2da9c096bfb340a27787ac5bf3b658cf6fb9973e798|27592 / 8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a|7
+trace|36019 / ed8c674215ffe1f94a65010d115447804d07812b7f5f70c387b080f56c140447|36252 / 138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb|3
+原compile_owner函数|3860 / be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d|7525 / 898388a3dbcae98c950496bbfa705e2cfa1241f979a6c170f960a3370efa5957|4
 
 primal七处依次是追加header、追加RootStats、追加join、原组合P/Pt乘积、原L乘积、原U两分支乘积、输出统计。trace三处仅include目标、保旧primal SHA为ancestor并登记新primal SHA、输出新统计；方向算术正文不在替换中。
 

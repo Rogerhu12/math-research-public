@@ -180,18 +180,18 @@ partial 返回 `complete=False` 与已完成胞数；不暴露 total，不允许
 积分键固定为 `('T','Tp','Tpp')`，分别对应角导数 0/1/2。
 设 $C=922$、每胞 Q 个实际节点、当前角 block 大小 $A$：
 
-| 公开属性 | 形状/含义 |
-|---|---|
-| `.phi` | 只读 literal float64(A) |
-| `.complete` | 同一 phi 的全部 C 胞真正准备完毕 |
-| `.integrated_working[key]` | float64(CQ,A,3)，按原 cell-major/Q 顺序 |
-| `.integrated_error[key]` | Fraction(CQ,A) |
-| `.cell_exact[key]` | Fraction(C,A,3) |
-| `.cell_error[key]` | Fraction(C,A) |
-| `.prefix_exact[key]` | Fraction(C+1,A,3)，首项准确零 |
-| `.prefix_error[key]` | Fraction(C+1,A) |
-| `.total_exact[key]` | complete 后才有 Fraction(A,3) |
-| `.total_error[key]` | complete 后才有 Fraction(A) |
+公开属性|形状/含义
+-|-
+`.phi`|只读 literal float64(A)
+`.complete`|同一 phi 的全部 C 胞真正准备完毕
+`.integrated_working[key]`|float64(CQ,A,3)，按原 cell-major/Q 顺序
+`.integrated_error[key]`|Fraction(CQ,A)
+`.cell_exact[key]`|Fraction(C,A,3)
+`.cell_error[key]`|Fraction(C,A)
+`.prefix_exact[key]`|Fraction(C+1,A,3)，首项准确零
+`.prefix_error[key]`|Fraction(C+1,A)
+`.total_exact[key]`|complete 后才有 Fraction(A,3)
+`.total_error[key]`|complete 后才有 Fraction(A)
 
 partial 时仅前 completed_cells 个胞及其 prefix 有效，
 其余缓存不得读取为科学数据；所有全积分消费者必须先核 `.complete`。

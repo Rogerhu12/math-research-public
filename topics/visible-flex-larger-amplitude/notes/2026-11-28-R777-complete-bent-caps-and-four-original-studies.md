@@ -20,16 +20,16 @@
 
 ## 新件完整身份
 
-|路径|UTF-8字节|SHA-256|Git blob|
-|---|---:|---|---|
-|results/R777-bent-complete-caps-original-relative-metric-and-directed-normal-balls.md|25232|e49c66b62c08f2439d28a08e93bf3e842fe46ae4fa140205cebd833b6acc2e8f|9daaa39afc62b47ef4400e6392ca0af0afbb90a7|
-|computations/r777-complete-bent-caps-and-original-metric-launch-inventory.json|11649|a62464c837914598c94e3dc480ac8e9f6aa5abdaad42e5ca83bec89df36b6bd3|d60dc3a7000783e2107fe4dd181a431dc45d77dd|
-|scripts/resume_20261126/r777_bent_complete_caps_and_true_terminal_collars.py|6497|f11b538b4f4d8a7b6205c6da56f6efc2a7196f177fede1957fa6ce48ed51f155|82452b673378146c8912f167209474b7a6eb800a|
-|scripts/resume_20261126/r777_cartesian_original_cap_metric_restoration.py|6633|cdc12a64f46662db51f51cd631ff91dac3d0a0e0164286ecabe5963db0e4b45d|183fe667603f6541451efda04da0f71a1c344d5b|
-|scripts/resume_20261126/solve_r777_double_cap_and_free_whole_spheres.py|11759|8841b60f5353085fa33766fe5db73e6c044b2de12f346fe63027e8fa1c451bc9|6f8f75513f9f8d67c229cb8aebf816abf7f49317|
-|scripts/resume_20261126/run_r777_complete_bent_cap_studies.py|15772|ed6f6dec9e0ff98484795481ddc17b77862ad1518881573c7d4e573f6130df1d|0109ef5710439bff4bfd1bfa063cf2d757ae209a|
-|.github/workflows/visible-larger-r777-full-bent-caps-and-terminal-collars.yml|5017|6e9f06594a8ec68894fac8e09465187558f8c09e447388a17d6bd841af15793d|65744349bcdc5321c9de660c3d7da6fe5ff48bb6|
-|results/R777-retained-opposite-cap-intrinsic-path-bound.md|3644|50dcbb099d9695de5876902e8cc1c09c3d0b03406b42277687a5ffb981253cc8|92f8ccf4f4bcb3f5a055176238c5e5e0bc4ab0ee|
+路径|UTF-8字节|SHA-256|Git blob
+-|-:|-|-
+results/R777-bent-complete-caps-original-relative-metric-and-directed-normal-balls.md|25232|e49c66b62c08f2439d28a08e93bf3e842fe46ae4fa140205cebd833b6acc2e8f|9daaa39afc62b47ef4400e6392ca0af0afbb90a7
+computations/r777-complete-bent-caps-and-original-metric-launch-inventory.json|11649|a62464c837914598c94e3dc480ac8e9f6aa5abdaad42e5ca83bec89df36b6bd3|d60dc3a7000783e2107fe4dd181a431dc45d77dd
+scripts/resume_20261126/r777_bent_complete_caps_and_true_terminal_collars.py|6497|f11b538b4f4d8a7b6205c6da56f6efc2a7196f177fede1957fa6ce48ed51f155|82452b673378146c8912f167209474b7a6eb800a
+scripts/resume_20261126/r777_cartesian_original_cap_metric_restoration.py|6633|cdc12a64f46662db51f51cd631ff91dac3d0a0e0164286ecabe5963db0e4b45d|183fe667603f6541451efda04da0f71a1c344d5b
+scripts/resume_20261126/solve_r777_double_cap_and_free_whole_spheres.py|11759|8841b60f5353085fa33766fe5db73e6c044b2de12f346fe63027e8fa1c451bc9|6f8f75513f9f8d67c229cb8aebf816abf7f49317
+scripts/resume_20261126/run_r777_complete_bent_cap_studies.py|15772|ed6f6dec9e0ff98484795481ddc17b77862ad1518881573c7d4e573f6130df1d|0109ef5710439bff4bfd1bfa063cf2d757ae209a
+.github/workflows/visible-larger-r777-full-bent-caps-and-terminal-collars.yml|5017|6e9f06594a8ec68894fac8e09465187558f8c09e447388a17d6bd841af15793d|65744349bcdc5321c9de660c3d7da6fe5ff48bb6
+results/R777-retained-opposite-cap-intrinsic-path-bound.md|3644|50dcbb099d9695de5876902e8cc1c09c3d0b03406b42277687a5ffb981253cc8|92f8ccf4f4bcb3f5a055176238c5e5e0bc4ab0ee
 
 ## 实际状态
 
@@ -41,12 +41,12 @@ public run46179547740/1、job141085767161，source/trigger 4b0c2b0fa772c18af608f
 
 ROOT按metadata全文实读30份完整逻辑报告、原14207B总index及933B真pull ledger，全部bytes/SHA256/Git核同，并与index逐项交叉。12whole报告各7真实拟合+6独立中相，所有seed/fit/independent均完整11图、两真端及最终10种不同chart对；12原guide报告各13相/11图；6独立cap恢复各13相。原21冻结source的完整长度/SHA逐一等于原11649B launch inventory；三个whole网格和三个帽恢复网格均保原预算，未重跑。cap记录内部顺序不是相位排序，终相显式取phase=.90，不误取最后存储的.825。
 
-| 族 | 真终相三层全operator | finest K及chart | finest最小support | finest端弦减原路径 | finest held样本 |
-|---|---|---|---:|---:|---:|
-| balanced-restored | 19.852427236863935 / 19.852423819204734 / 19.852382287757784 | 364227.18636703544 (preband+) | -2.5429396617860847 | 0.8507279523071425 | 1.1411842997635946 |
-| balanced-retained | 10.281493768888723 / 14.546325626527668 / 2.73357695961167 | 675204.1155553507 (cylinder) | -2.4953927962909295 | 0.17322227566818643 | 1.518826482806015 |
-| pair-restored | 20.588502477512527 / 20.58850277646067 / 20.58844350581844 | 46421.130151687525 (preband-) | -2.5195987962275064 | 0.8676785239266998 | 1.1411844064036358 |
-| pair-retained | 10.458991484191976 / 11.68375433745746 / 2.7812563208427394 | 210173.94255313842 (round+) | -2.4511725616607136 | 0.17076512556607853 | 1.5317467171688515 |
+族|真终相三层全operator|finest K及chart|finest最小support|finest端弦减原路径|finest held样本
+-|-|-|-:|-:|-:
+balanced-restored|19.852427236863935 / 19.852423819204734 / 19.852382287757784|364227.18636703544 (preband+)|-2.5429396617860847|0.8507279523071425|1.1411842997635946
+balanced-retained|10.281493768888723 / 14.546325626527668 / 2.73357695961167|675204.1155553507 (cylinder)|-2.4953927962909295|0.17322227566818643|1.518826482806015
+pair-restored|20.588502477512527 / 20.58850277646067 / 20.58844350581844|46421.130151687525 (preband-)|-2.5195987962275064|0.8676785239266998|1.1411844064036358
+pair-retained|10.458991484191976 / 11.68375433745746 / 2.7812563208427394|210173.94255313842 (round+)|-2.4511725616607136|0.17076512556607853|1.5317467171688515
 
 这些原固定输入均不满足1e−6全域度量阈值，也没有机器/原容差精化趋势。端弦正价和真实大曲率还分别显示未支付原路径/厚度约束。负support只是该几何充分条件失败，不能单独当自交证明；held有限样本也不是对所有后来表面点的距离下界。两retained已证镜帽路径阻碍保持；两restored不属该限定反证，其失败是各自实际完整计算的结果，不扩成一般C²不可能。
 

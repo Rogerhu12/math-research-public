@@ -34,12 +34,12 @@ The sphere used physical inverse-radius angle $\arcsin(.997/|P|)$, cosine harmon
 
 For the Cartesian comparison the computation located each of $33^2$ interior square points in an actual positive-orientation harmonic triangle, then inverted that triangle's affine map and formed the three real position dot products in $(U,V)$. The reported differences use its own initial $E_0,\sqrt{E_0G_0},G_0$. Every query was located. Nonpositive harmonic triangles elsewhere mean this discrete selection is not a globally one-to-one material map.
 
-| Word | Relative capacity spread from initial | Largest area moment difference / initial area | Maximum absolute rim $V$ difference | Independent three Gram discrepancies | Nonpositive triangles over 13 phases |
-|---|---:|---:|---:|---|---:|
-| short6 | .10625 | .07247 | .05523 | 3.245, 1.219, 1.858 | 1 |
-| short10 | .07708 | .08081 | .08910 | 3.855, .700, 3.673 | 79 |
-| metric10 | .02039 | .08509 | .08548 | 18.377, 3.120, 10.263 | 1 |
-| wide6 | .04738 | .20151 | .06268 | 14.605, 2.992, 24.644 | 2 |
+Word|Relative capacity spread from initial|Largest area moment difference / initial area|Maximum absolute rim $V$ difference|Independent three Gram discrepancies|Nonpositive triangles over 13 phases
+-|-:|-:|-:|-|-:
+short6|.10625|.07247|.05523|3.245, 1.219, 1.858|1
+short10|.07708|.08081|.08910|3.855, .700, 3.673|79
+metric10|.02039|.08509|.08548|18.377, 3.120, 10.263|1
+wide6|.04738|.20151|.06268|14.605, 2.992, 24.644|2
 
 The final sampled minimum supports ranged from $.075$ to $.145$, and all final initial-radius maxima exceeded $5.21$. Maximum absolute sampled principal curvatures ranged from about $131$ to $346$. These are not uniform bounds near the narrow physical transition where the hard belt's second jet varies rapidly in angle. No word met the full-metric or quantitative geometric requirements.
 

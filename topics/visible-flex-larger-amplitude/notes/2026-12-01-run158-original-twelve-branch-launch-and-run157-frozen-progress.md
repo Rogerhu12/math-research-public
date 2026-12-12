@@ -22,20 +22,20 @@ The actual CLI dispatch was attempted2026-12-01T06:07:38.546120+00:00 and return
 
 Run46588052099/attempt1 has actual event head A and workflow visible-larger-run158-spindle-cores.yml. At the real jobs observation06:08:46 UTC all12 original jobs were in_progress. Their recorded start times were06:07:44 or06:07:45 UTC:
 
-| Seed | Actual job |
-|---:|---:|
-| 0 | 142438711472 |
-| 1 | 142438711833 |
-| 2 | 142438711894 |
-| 3 | 142438711801 |
-| 4 | 142438711821 |
-| 5 | 142438711866 |
-| 6 | 142438711829 |
-| 7 | 142438711794 |
-| 8 | 142438711850 |
-| 9 | 142438711845 |
-| 10 | 142438711792 |
-| 11 | 142438711815 |
+Seed|Actual job
+-:|-:
+0|142438711472
+1|142438711833
+2|142438711894
+3|142438711801
+4|142438711821
+5|142438711866
+6|142438711829
+7|142438711794
+8|142438711850
+9|142438711845
+10|142438711792
+11|142438711815
 
 Root then read the complete26020-byte current note at main e5caade4d995f0f5f244c6117daffef98c735bd8, Git5e6c80cf8862038221724e6143076a01e9f39c86. It records actual five original scientific-source matches plus the complete18140-byte request identity, actual separate executor identities, and the real original design commands. At note UTC06:10:29.443253, seed04 was in D1 with64/96 original steps and seeds05/10/11 with32/96. Other recorded workers were still executing or had no last report; seed09 had not yet appeared in this particular current-note snapshot. The independent jobs response already contained all12 jobs. This note snapshot is not claimed to be a simultaneous complete worker dump.
 

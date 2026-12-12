@@ -21,10 +21,10 @@ The identity $\operatorname{sym}(dX^TdY)=0$ and skew symmetry give $I_+=I_-$ exa
 
 Write $J_\pm(m)=\int H_\pm\,dA_\pm$ using the same material orientation. The directed whole-sphere calculation gives
 
-| Exact parameter | Enclosure of $J_--J_+$ |
-|---|---:|
-| $m=1.0002$ | $[-1.696317,-1.689242]\,10^{-5}$ |
-| $m=1.00041$ | $[6.57953,6.65061]\,10^{-6}$ |
+Exact parameter|Enclosure of $J_--J_+$
+-|-:
+$m=1.0002$|$[-1.696317,-1.689242]\,10^{-5}$
+$m=1.00041$|$[6.57953,6.65061]\,10^{-6}$
 
 These signs hold for every shooting root in the narrow bracket; continuity supplies an exact $m_*$ with $J_-=J_+$.
 
@@ -48,13 +48,13 @@ Positive weights let the two coordinate errors add. Exact integer signs enclose 
 
 Pure0b6302bdd5d6ba1d9ca71d2e4ce0c2d4ef51fc5d contains the complete proof/kernel and original budgets;4756cb9a33c87ff6c5f172587f65a7485bfb953a contains every terminal scalar. All eight originals in native48255807585 completed naturally:
 
-| Radial cells | Integral job; visits/accepted/unknown | Geometry job; visits/accepted/unknown |
-|---|---|---|
-| [0,85) | 148137106729;5568/5504/0 | 148137106764;32640/32640/0 |
-| [85,169) | 148137106702;5376/5376/0 | 148137106855;78700/55478/0 |
-| [169,253) | 148137106753;10192/7784/0 | 148137106330;569988/301122/0 |
-| [253,337) | 148137106860;12040/8708/0 | 148137106800;613200/322728/0 |
-| Total | 33176/27372/0 | 1294528/711968/0 |
+Radial cells|Integral job; visits/accepted/unknown|Geometry job; visits/accepted/unknown
+-|-|-
+[0,85)|148137106729;5568/5504/0|148137106764;32640/32640/0
+[85,169)|148137106702;5376/5376/0|148137106855;78700/55478/0
+[169,253)|148137106753;10192/7784/0|148137106330;569988/301122/0
+[253,337)|148137106860;12040/8708/0|148137106800;613200/322728/0
+Total|33176/27372/0|1294528/711968/0
 
 Integral budgets use8 initial angular boxes,depth14,tolerance1e-7 per normalized analytic cell. Geometry uses12 angular boxes,4 initial affine-time cells,depth24. It covers the entire $m$ interval and $c\in[-1,1]$ in $F_c=MX+cD$, bounding the actual radius by .765. Both focal inequalities and positive support use
 \[

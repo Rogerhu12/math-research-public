@@ -10,17 +10,17 @@
 
 新独立文件为 `root_20261114_read_completed_twenty_six_prefix.py`：50,510 B，SHA256 `36743c90d689525b975cec0acc66cdfa8051588ff8ce38f61e52120ad94c8527`。新文件只改下列来源或有限布局元数据：
 
-|项目|冻结 25 reader|本独立 26 reader|
-|---|---|---|
-|warm 目录|`twenty-five-condensed-warm`|`twenty-six-condensed-warm`|
-|reader schema|`completed-twenty-five-prefix-artifact-readback-and-byte-audit-v1`|`completed-twenty-six-prefix-artifact-readback-and-byte-audit-v1`|
-|数学 producer schema|`exact-constraint-twenty-five-query-condensed-complete-H-warm-v1`|`exact-constraint-twenty-six-query-condensed-complete-H-warm-v1`|
-|全角行数|51,200|53,248|
-|typed groups|25|26|
-|MID 列表|八组|在原顺序中加入 MID479，九组|
-|全局/局部列数|236,036 / 7,439|原值保留，仍须实际 payload 核对|
-|捕获节点|465…486|同一节点集合；不增加 endpoint|
-|reader 来源|shared24|完整绑定上述 shared25 SHA|
+项目|冻结 25 reader|本独立 26 reader
+-|-|-
+warm 目录|`twenty-five-condensed-warm`|`twenty-six-condensed-warm`
+reader schema|`completed-twenty-five-prefix-artifact-readback-and-byte-audit-v1`|`completed-twenty-six-prefix-artifact-readback-and-byte-audit-v1`
+数学 producer schema|`exact-constraint-twenty-five-query-condensed-complete-H-warm-v1`|`exact-constraint-twenty-six-query-condensed-complete-H-warm-v1`
+全角行数|51,200|53,248
+typed groups|25|26
+MID 列表|八组|在原顺序中加入 MID479，九组
+全局/局部列数|236,036 / 7,439|原值保留，仍须实际 payload 核对
+捕获节点|465…486|同一节点集合；不增加 endpoint
+reader 来源|shared24|完整绑定上述 shared25 SHA
 
 35 个顶层类/函数定义中，34 个 AST 与冻结 shared25 原样相同。唯一变化的定义是 `audit_domain`；全部文本差异可精确反向还原成原 50,404 字节。`readout`、`source_audit`、NPZ 解码/拼块、condensed 检查、14 raw 检查、observer 检查、下载器接线和 `main` 均保持原 AST。完整 diff 与源级检查随稿，不导入新 reader 来作该比较。
 
@@ -28,26 +28,26 @@
 
 本请求只允许 actual89 这一份完整 artifact：
 
-|字段|实际值|
-|---|---|
-|repository|`Rogerhu12/math-research-public`|
-|original request|`89`|
-|run|`43671882961`|
-|source commit|`032c513ab5db8aff98a6efca2070375418846098`|
-|job（来源记录）|`132683564697`|
-|artifact|`14145231618`|
-|artifact name|`visible-followup-condensedqp-43671882961-1`|
-|ZIP bytes|`687750414`|
-|ZIP SHA256|`e2859210d8baf814f4b6f88fbea5a0157ebbfce55c4c6a02429d4c64848c3583`|
+字段|实际值
+-|-
+repository|`Rogerhu12/math-research-public`
+original request|`89`
+run|`43671882961`
+source commit|`032c513ab5db8aff98a6efca2070375418846098`
+job（来源记录）|`132683564697`
+artifact|`14145231618`
+artifact name|`visible-followup-condensedqp-43671882961-1`
+ZIP bytes|`687750414`
+ZIP SHA256|`e2859210d8baf814f4b6f88fbea5a0157ebbfce55c4c6a02429d4c64848c3583`
 
 这组值来自 root 已核的官方 metadata，并与已有 actual89 primary identity JSON 逐字段相等。本地仅核既有小 JSON 和源文本，没有取得该 ZIP。artifact 名称沿 actual89 原 condensed 工作流的 first-attempt 上传约定；运行时仍由冻结下载器核官方名称、run、id、size、SHA 和 head SHA。
 
 实际父件从**同一 actual89 extraction 内的 `parent86/`**读取，不再次请求 actual86 或任何更旧 artifact：
 
-|原父件|绑定|
-|---|---|
-|`parent86/warm-001.json.gz`|`d38c6968225535cb26c46c9dc3f9892603ef0c94942d9c571356fa016bccf69e`|
-|`parent86/driver-status.json` 的原 decoded bytes；兼容透明 `.gz`|`7d6e7fa1fa3e92397d353f1e9b7c2a9c12d750f9714c2e79b1cfdfc40862a235`|
+原父件|绑定
+-|-
+`parent86/warm-001.json.gz`|`d38c6968225535cb26c46c9dc3f9892603ef0c94942d9c571356fa016bccf69e`
+`parent86/driver-status.json` 的原 decoded bytes；兼容透明 `.gz`|`7d6e7fa1fa3e92397d353f1e9b7c2a9c12d750f9714c2e79b1cfdfc40862a235`
 
 reader 核父 warm/status 成对关系、完整 `resume_producer`、actual89 新 warm/status producer，以及 FD 的 prepared SHA 和完整 producer。它不会把 parent86 改名为 parent84，也不会把历史 zero-tail provenance 改写成本轮真实非零 native 响应。
 
@@ -67,12 +67,12 @@ LEFT 的原 fraction 为 `0.17267316464601146`；MID 的原 fraction 为 `0.5`�
 
 四个 actual26 数学/observer 入口来源独立锁为：
 
-|原 basename|SHA256|
-|---|---|
-|`geometry_20261114_twenty_six_query_domain_operator.py`|`b5b72fde97ece27c034a5f1ae3c81f0c0288b4092050f63e96296f764e7068c8`|
-|`geometry_20261114_twenty_six_query_condensed_warm.py`|`b9954eb5caffca7e3e001e66b07b0628a8275a22139ca3000cf527e258023197`|
-|`geometry_20261114_twenty_six_query_condensed_response.py`|`17908d4cb301f2073ce6539a8fcdc218a434529586722f013202c69378933b01`|
-|`geometry_20261114_twenty_six_query_collocation_observer_warm.py`|`e10055b6e6d5604d247ecfbe637f8ca01b2b1337a7a528da8e25cbe48e6b8b25`|
+原 basename|SHA256
+-|-
+`geometry_20261114_twenty_six_query_domain_operator.py`|`b5b72fde97ece27c034a5f1ae3c81f0c0288b4092050f63e96296f764e7068c8`
+`geometry_20261114_twenty_six_query_condensed_warm.py`|`b9954eb5caffca7e3e001e66b07b0628a8275a22139ca3000cf527e258023197`
+`geometry_20261114_twenty_six_query_condensed_response.py`|`17908d4cb301f2073ce6539a8fcdc218a434529586722f013202c69378933b01`
+`geometry_20261114_twenty_six_query_collocation_observer_warm.py`|`e10055b6e6d5604d247ecfbe637f8ca01b2b1337a7a528da8e25cbe48e6b8b25`
 
 `source_audit` 还遍历原 status/FD 中的全部嵌套 Python/MJS SHA 声明，逐一核 checkout 中实际文件；同 basename 的冲突声明明确失败。未在本次 checkout 中出现的历史文件明确记为未独立文件核，不冒全部通过；四个本轮入口必须存在且逐 SHA 相同。完整 source count 由本次真实输出产生，不把 primary 的 62 数学 producer、66 FD source 数误当成包括所有历史/observer 声明的恒定数目。
 
@@ -139,11 +139,11 @@ python -u "$VISIBLE_COMPUTATIONS/root_20261114_read_completed_twenty_six_prefix.
 
 已完成：新 reader AST/compile-only；34/35 顶层定义 AST 不变；全部源修改可逆；既有四个26入口和三request pins 的原 bytes SHA；actual89 原 model/status/query metadata 的一致性；唯一 trigger/concurrency/三项变动 step 的结构比较；8 段 shell `bash -n` 与 5 段 inline Python AST/compile。上述检查程序不导入 reader，不执行 workflow 命令。
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|新 reader|50,510|`36743c90d689525b975cec0acc66cdfa8051588ff8ce38f61e52120ad94c8527`|
-|completed-reader workflow 草稿|见冻结清单|`0b11f0796b268e98812b18e167f2862336093ea983df5fd036dd1162499be720`|
-|actual89 request 草稿|见冻结清单|`3ac6ac20b7f993b9a71900283738f3dcf1758056823e88450e8bfc569345dca9`|
-|request89 静态检查 JSON|14,801|`91e9d445e284ed55dbe098596f08c7242fcb4d47c16c2d2e25b905cb75f44b1f`|
+文件|bytes|SHA256
+-|-:|-
+新 reader|50,510|`36743c90d689525b975cec0acc66cdfa8051588ff8ce38f61e52120ad94c8527`
+completed-reader workflow 草稿|见冻结清单|`0b11f0796b268e98812b18e167f2862336093ea983df5fd036dd1162499be720`
+actual89 request 草稿|见冻结清单|`3ac6ac20b7f993b9a71900283738f3dcf1758056823e88450e8bfc569345dca9`
+request89 静态检查 JSON|14,801|`91e9d445e284ed55dbe098596f08c7242fcb4d47c16c2d2e25b905cb75f44b1f`
 
 source 及 workflow 没有待填科学 SHA，也没有新数学结果占位；未来 actual reader run/artifact tuple 必须等真实运行产生。root 统一审读、复制和普通 Git 发布，本稿不要求另设审核门，也不阻 request94。

@@ -8,12 +8,12 @@
 
 路径相对仓库根；下表的 workflow 位于 .github，其余位于主题。所有文件单件小于100000 B。
 
-|当前文件路径|bytes|SHA256|
-|---|---:|---|
-|topics/visible-flex-larger-amplitude/computations/geometry_20261116_live128_scoped_original_fullDN_owned_run.py|38924|6f211144ec8411f60981d699841e18c75d7f3f8000ee8ba8fe5d500322ad8dde|
-|topics/visible-flex-larger-amplitude/computations/root_20261116_live128_scoped_original_fullDN_necessary.py|35283|687168ef5ec3414c79667deda4df40c233e60265c1b12605c40a891964f709a7|
-|topics/visible-flex-larger-amplitude/computations/public-live128-scoped-original-full112-FD-fullDN-request.json|54884|0fa9fe29153913252fd569cb2b99711c85b0afe72d8bc576adf629bd3e3f789e|
-|.github/workflows/visible-larger-public-live128-scoped-original-fullDN.yml|13301|83849e83d91baffa78ee2cde101a11e8474ce808d191f9dc44cf8c321ebd90ef|
+当前文件路径|bytes|SHA256
+-|-:|-
+topics/visible-flex-larger-amplitude/computations/geometry_20261116_live128_scoped_original_fullDN_owned_run.py|38924|6f211144ec8411f60981d699841e18c75d7f3f8000ee8ba8fe5d500322ad8dde
+topics/visible-flex-larger-amplitude/computations/root_20261116_live128_scoped_original_fullDN_necessary.py|35283|687168ef5ec3414c79667deda4df40c233e60265c1b12605c40a891964f709a7
+topics/visible-flex-larger-amplitude/computations/public-live128-scoped-original-full112-FD-fullDN-request.json|54884|0fa9fe29153913252fd569cb2b99711c85b0afe72d8bc576adf629bd3e3f789e
+.github/workflows/visible-larger-public-live128-scoped-original-fullDN.yml|13301|83849e83d91baffa78ee2cde101a11e8474ce808d191f9dc44cf8c321ebd90ef
 
 完整条件说明为 results/R508-live128-scoped-ownership-and-original-input-repair.md，12168 B / a28c1cec4acd4c2ff461b649193a208cb71856eebbed5e845bb43cc64acf083d。本接口、完整原 baseline diff 和小 publication manifest 供精确交接；后两者无需作为重复主题数据发表。
 
@@ -25,14 +25,14 @@ outer schema 是 R508-live128-scoped-original-full112-owned-procedure-v1。必�
 
 原全部六个输入的 bytes/SHA 是：
 
-|原键|bytes|SHA256|
-|---|---:|---|
-|accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|warm|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a|
-|warm_status|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005|
-|tail_config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
-|frozen_ledger_ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
-|frozen_stored_ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
+原键|bytes|SHA256
+-|-:|-
+accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+warm|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a
+warm_status|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005
+tail_config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
+frozen_ledger_ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+frozen_stored_ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 同一 historical commit 8bd267107cc8710d371f3b62c02986655ac965b0、各自原 path/Git blob 均保。唯一输入字面修复是 frozen_ledger_ready 的原64字符完整值；它来自原204/208的同一109004 B原件和 blob4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3。219原 request 及旧 R501 接口少一个 e，已由 R502 明确勘误；本次不修改219历史或科学数据。
 
@@ -46,22 +46,22 @@ prepare 必须真实取得原内容；仅有 SHA 不构成取得，更不会从 
 
 以下均是 actual219/R501 原公开字节。两件新的 outer/reader 不替换其中任何一个函数。
 
-|basename|bytes|SHA256|
-|---|---:|---|
-|exact_20261116_binary128_live_response_projection.py|19902|b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e|
-|geometry_20261116_native128_live_scalar_source.py|15897|06a257765276863a487c1b2db6a13990c0dd6ec7dca4bc5422eda4af63d3bb2b|
-|geometry_20261116_live128_actual91_seed.py|9131|219f5f8b26af05c17e596a1534e1fe5390c72ecb895de3b5606505525b8e429a|
-|geometry_20261116_live128_final_components.py|32027|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866|
-|geometry_20261116_live128_response_assembly.py|28584|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb|
-|geometry_20261116_live128_same_call_owner.py|18850|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|
-|exact_20261116_live128_current576_system.py|28975|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2|
-|exact_20261116_live128_current576_chain_qr.py|21830|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49|
-|geometry_20261116_live128_current_call.mjs|34356|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|
-|geometry_20261116_live128_call_pipeline.py|19240|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8|
-|geometry_20261116_live128_worker.mjs|8167|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|
-|geometry_20261116_live128_owned_process.py|9068|1516306f3ead5a5e8b54f389da172ef9544298b13ccf659c390cb874d26ed6a7|
-|geometry_20261116_live128_tail_client.py|30316|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|
-|geometry_20261116_live128_original_full_dn.py|35318|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e|
+basename|bytes|SHA256
+-|-:|-
+exact_20261116_binary128_live_response_projection.py|19902|b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e
+geometry_20261116_native128_live_scalar_source.py|15897|06a257765276863a487c1b2db6a13990c0dd6ec7dca4bc5422eda4af63d3bb2b
+geometry_20261116_live128_actual91_seed.py|9131|219f5f8b26af05c17e596a1534e1fe5390c72ecb895de3b5606505525b8e429a
+geometry_20261116_live128_final_components.py|32027|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866
+geometry_20261116_live128_response_assembly.py|28584|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb
+geometry_20261116_live128_same_call_owner.py|18850|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5
+exact_20261116_live128_current576_system.py|28975|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2
+exact_20261116_live128_current576_chain_qr.py|21830|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49
+geometry_20261116_live128_current_call.mjs|34356|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21
+geometry_20261116_live128_call_pipeline.py|19240|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8
+geometry_20261116_live128_worker.mjs|8167|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72
+geometry_20261116_live128_owned_process.py|9068|1516306f3ead5a5e8b54f389da172ef9544298b13ccf659c390cb874d26ed6a7
+geometry_20261116_live128_tail_client.py|30316|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894
+geometry_20261116_live128_original_full_dn.py|35318|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e
 
 当前336个 source pin 是原334逐值保留加两件新工程源。旧 outer/reader 仅作原来源 pin，当前实际执行由新 request.execution_entry 和 necessary_reader 指向上表第一节的新 basename。原数学入口仍 geometry_20261116_live128_original_full_dn.py，实际 original fullDN baseline 仍7ba3fd5f183a7772e8f4d5a7b23073610dece4fdd5ba8c1ccbf7d05052597502。
 
@@ -98,23 +98,23 @@ run 自己调用 rules/science。原3b8 rule monitor源码不变；按实际核�
 
 run 首次建立 R493-original-full112-live128-job-deadline-v1：总科学19200秒，在实际原输入恢复完成之后、第一次原rule sync和native factory之前开始。新的 H 或组件不重启 clock；全部每 call cap裁实际剩余。
 
-|参数|原值保持|
-|---|---:|
-|workflow job timeout|350分钟|
-|science step timeout|320分钟|
-|原科学秒数|19200|
-|末读回/清理reserve|120秒|
-|node heap|6144|
-|Jacobian workers|2|
-|max_nodes|1200|
-|material_angles / physical_angles|4096 / 4096|
-|outer_iterations|8|
-|extension_step / taper_fraction|0.005 / 0.4|
-|native eta|字符串1|
-|exact workers / factor bytes cap|2 / 2147483648|
-|owner / replay caps|6000 / 1200秒|
-|stage / boundary / endpoint / audit caps|8000 / 600 / 600 / 1800秒|
-|最少起始空闲 / 运行reserve|68719476736 / 2147483648 B|
+参数|原值保持
+-|-:
+workflow job timeout|350分钟
+science step timeout|320分钟
+原科学秒数|19200
+末读回/清理reserve|120秒
+node heap|6144
+Jacobian workers|2
+max_nodes|1200
+material_angles / physical_angles|4096 / 4096
+outer_iterations|8
+extension_step / taper_fraction|0.005 / 0.4
+native eta|字符串1
+exact workers / factor bytes cap|2 / 2147483648
+owner / replay caps|6000 / 1200秒
+stage / boundary / endpoint / audit caps|8000 / 600 / 600 / 1800秒
+最少起始空闲 / 运行reserve|68719476736 / 2147483648 B
 
 原数学最多18个 uncached protocol call只是控制流上限，不保证资源足以全部完成。临时容量不足、绝对钟或实际错误按原记录保留。没有借用另一条连续 C 链的18900/2700钟。
 

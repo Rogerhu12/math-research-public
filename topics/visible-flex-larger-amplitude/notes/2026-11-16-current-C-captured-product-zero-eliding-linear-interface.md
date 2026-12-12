@@ -11,11 +11,11 @@
 
 正式源码只有下列新 caller。R474 helper 已刊，原字节直接依赖，不复制再刊。证明、接口和发布清单只保存研究结论与源码身份；临时 baseline/diff/身份表可供协作读取，不能当作科学结果。
 
-|角色|basename|bytes|SHA-256|
-|---|---|---:|---|
-|新 caller|`geometry_20261116_current_C_noj_zero_eliding_variational_engine.mjs`|12857|`eafb41179f08105ac2cbc2708a3db84e1a3ae14eeec67027a94d3d7db70ea3c4`|
-|原 helper，保原已刊字节|`geometry_20261116_finite_trace_zero_coefficient_linear.mjs`|4832|`eb487b2dff111d0af543a722c0882d28f7408eeb61e4e25559cef147d2e16e02`|
-|条件证明|`R494-current-C-captured-product-zero-eliding-linear-source.md`|18109|`62c241e21cf3a7fe190cc0a75bb0de568ed02f1d7014a4f0cab67ca884924bc6`|
+角色|basename|bytes|SHA-256
+-|-|-:|-
+新 caller|`geometry_20261116_current_C_noj_zero_eliding_variational_engine.mjs`|12857|`eafb41179f08105ac2cbc2708a3db84e1a3ae14eeec67027a94d3d7db70ea3c4`
+原 helper，保原已刊字节|`geometry_20261116_finite_trace_zero_coefficient_linear.mjs`|4832|`eb487b2dff111d0af543a722c0882d28f7408eeb61e4e25559cef147d2e16e02`
+条件证明|`R494-current-C-captured-product-zero-eliding-linear-source.md`|18109|`62c241e21cf3a7fe190cc0a75bb0de568ed02f1d7014a4f0cab67ca884924bc6`
 
 R474 发布 commit 为 `9ff15fddedfa1be31f9e486b225c4a64c9f6e7fd`。R491 原门／正向消费责任已发布于 `abeed0e09fc341a90c56ddd5f51f96e373f7f4fd`，该结论没有因为新增 caller 而改变。
 
@@ -27,26 +27,26 @@ R474 发布 commit 为 `9ff15fddedfa1be31f9e486b225c4a64c9f6e7fd`。R491 原门�
 
 216目前仅作为已读取草稿的来源上下文；后置coast metric/evidence改变不意味着native工厂改变。本接口不冻结216的草稿全文SHA、不借用其未来发布或运行结果。下表是已亲读实际调用点与完整原字节身份；它不是“已经执行全部代码”的声明。
 
-|实际角色|basename|bytes|SHA-256|
-|---|---|---:|---|
-|`original_f9b`|`geometry_20261114_noj_matched_variational_engine.mjs`|8624|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`|
-|`fixed112_owner`|`geometry_20261115_current_C_general_robin_native.mjs`|24004|`fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349`|
-|`completeM_owner`|`geometry_20261116_current_C_M_general_robin_native.mjs`|24496|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`|
-|`first205_driver`|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|
-|`first205_legacy_driver`|`geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py`|64245|`c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d`|
-|`first205_client`|`geometry_20261115_current_C_pruefer_joint_tail_client.py`|23164|`02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`|
-|`first205_worker`|`geometry_20261115_current_C_pruefer_joint_native_worker.mjs`|18377|`d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a`|
-|`samefar112_driver`|`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|53190|`9d76552d2a7b1dfc9e80ae9a3236fbb0d961007ca5052f702ffa6e18c3ac4a35`|
-|`samefar112_sampler`|`geometry_20261116_current_C_same_far_registered_resampling.py`|50459|`5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5`|
-|`samefar112_client`|`geometry_20261116_current_C_same_far_registered_tail_client.py`|23250|`b778a3e15ec16a1f9f6cfcda2f75dc520a94a26d12fb50046e2dd5b22684fbd7`|
-|`samefar112_worker`|`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|18780|`43ab8159593c240a68e399ab739c56c6681ac1cbf6b3cc0fae0f5309ef8a7e8c`|
-|`unionM_driver`|`geometry_20261116_continuous_ten_incremental_M_refinement.py`|51265|`cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28`|
-|`unionM_checkpoint`|`geometry_20261116_continuous_ten_incremental_M_checkpoint.py`|55236|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`|
-|`unionM_sampler`|`geometry_20261116_current_C_incremental_M_far_union.py`|52848|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`|
-|`unionM_client`|`geometry_20261116_current_C_incremental_M_tail_client.py`|23746|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`|
-|`unionM_worker`|`geometry_20261116_current_C_incremental_M_native_worker.mjs`|18663|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`|
-|`first112_checkpoint`|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|36989|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`|
-|`refined112_checkpoint`|`geometry_20261116_continuous_ten_resolution_checkpoint.py`|43561|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`|
+实际角色|basename|bytes|SHA-256
+-|-|-:|-
+`original_f9b`|`geometry_20261114_noj_matched_variational_engine.mjs`|8624|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`
+`fixed112_owner`|`geometry_20261115_current_C_general_robin_native.mjs`|24004|`fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349`
+`completeM_owner`|`geometry_20261116_current_C_M_general_robin_native.mjs`|24496|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`
+`first205_driver`|`geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`
+`first205_legacy_driver`|`geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py`|64245|`c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d`
+`first205_client`|`geometry_20261115_current_C_pruefer_joint_tail_client.py`|23164|`02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`
+`first205_worker`|`geometry_20261115_current_C_pruefer_joint_native_worker.mjs`|18377|`d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a`
+`samefar112_driver`|`geometry_20261116_continuous_ten_frozen450_same_far_refinement.py`|53190|`9d76552d2a7b1dfc9e80ae9a3236fbb0d961007ca5052f702ffa6e18c3ac4a35`
+`samefar112_sampler`|`geometry_20261116_current_C_same_far_registered_resampling.py`|50459|`5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5`
+`samefar112_client`|`geometry_20261116_current_C_same_far_registered_tail_client.py`|23250|`b778a3e15ec16a1f9f6cfcda2f75dc520a94a26d12fb50046e2dd5b22684fbd7`
+`samefar112_worker`|`geometry_20261116_current_C_same_far_registered_native_worker.mjs`|18780|`43ab8159593c240a68e399ab739c56c6681ac1cbf6b3cc0fae0f5309ef8a7e8c`
+`unionM_driver`|`geometry_20261116_continuous_ten_incremental_M_refinement.py`|51265|`cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28`
+`unionM_checkpoint`|`geometry_20261116_continuous_ten_incremental_M_checkpoint.py`|55236|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`
+`unionM_sampler`|`geometry_20261116_current_C_incremental_M_far_union.py`|52848|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`
+`unionM_client`|`geometry_20261116_current_C_incremental_M_tail_client.py`|23746|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`
+`unionM_worker`|`geometry_20261116_current_C_incremental_M_native_worker.mjs`|18663|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`
+`first112_checkpoint`|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|36989|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`
+`refined112_checkpoint`|`geometry_20261116_continuous_ten_resolution_checkpoint.py`|43561|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`
 
 完整原链还保所有原 C/factory/cut/finite-head/far、线性child、profile、full-DN、physical audit和source恢复职责。未来入口从原请求完整 map 作并集，不能只用本表重建一个较短的“完整闭包”。本表列出本项真实调用与来源注册的相关节点，未列的原 pin 必须按原完整请求逐项保持。
 
@@ -142,15 +142,15 @@ runtime.receipts.noJ
 
 ## 4. 原runtime七个源及原程序对象
 
-|key|原位置／职责|SHA-256|
-|---|---|---|
-|`engine`|原source topic的 `scripts/78718-tail-fourier-root-split-engine.mjs`|`a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372`|
-|`product`|原source topic的 `scripts/78718-tail-fourier-product-jacobian.mjs`|`205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25`|
-|`root`|原source topic的 `scripts/78718-tail-fourier-root-momentum.mjs`|`cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88`|
-|`cusp`|原repro source-root的 `f6tail_cusp_grid.mjs`|`b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`|
-|`physicalJet`|原repro source-root的 `f6tail_momentum_physical_jets.mjs`|`2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8`|
-|`metric`|原repro source-root的 `f6tail_actual_metric.mjs`|`36e4e642014d5afd733ed3fecc13267d23c40927e1bd2113e53abcdbb588dcb4`|
-|`noJ`|computations中的原 `geometry_20261114_noj_matched_variational_engine.mjs`|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`|
+key|原位置／职责|SHA-256
+-|-|-
+`engine`|原source topic的 `scripts/78718-tail-fourier-root-split-engine.mjs`|`a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372`
+`product`|原source topic的 `scripts/78718-tail-fourier-product-jacobian.mjs`|`205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25`
+`root`|原source topic的 `scripts/78718-tail-fourier-root-momentum.mjs`|`cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88`
+`cusp`|原repro source-root的 `f6tail_cusp_grid.mjs`|`b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`
+`physicalJet`|原repro source-root的 `f6tail_momentum_physical_jets.mjs`|`2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8`
+`metric`|原repro source-root的 `f6tail_actual_metric.mjs`|`36e4e642014d5afd733ed3fecc13267d23c40927e1bd2113e53abcdbb588dcb4`
+`noJ`|computations中的原 `geometry_20261114_noj_matched_variational_engine.mjs`|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`
 
 本文只改变最后一项的实际工厂调用，通过单独新receipt说明；原文件仍先加载且保持。product中六组矩、一次Cholesky和全列两回代不变。原root迭代、root容差、角参数、geometry exponentials、字面三角表、port比例与physicalJet独立责任不变。
 
@@ -217,17 +217,17 @@ R494-current-C-noJ-captured-product-zero-eliding-linear-v1-actual-statistics
 
 九项实际整数计数为：
 
-|字段|实际含义|
-|---|---|
-|`calls_started`|已分配原输出并进入helper的调用|
-|`calls_completed`|该次完整原loop或完整省零loop返回|
-|`finite_input_calls`|实际全部A与被用T前K²有限|
-|`original_complete_loop_calls`|实际资格不符，进入原完整loop|
-|`actual_A_entries_checked`|实际读过的A项，含可能的终止非有限项|
-|`actual_used_T_entries_checked`|实际读过的前K²个T项|
-|`zero_j_terms_skipped`|实际省去的整条j项，含两符号零|
-|`scalar_products_skipped`|每省一条j项累计原K次乘加|
-|`retained_j_terms_completed`|原非零j项完整k循环已经返回|
+字段|实际含义
+-|-
+`calls_started`|已分配原输出并进入helper的调用
+`calls_completed`|该次完整原loop或完整省零loop返回
+`finite_input_calls`|实际全部A与被用T前K²有限
+`original_complete_loop_calls`|实际资格不符，进入原完整loop
+`actual_A_entries_checked`|实际读过的A项，含可能的终止非有限项
+`actual_used_T_entries_checked`|实际读过的前K²个T项
+`zero_j_terms_skipped`|实际省去的整条j项，含两符号零
+`scalar_products_skipped`|每省一条j项累计原K次乘加
+`retained_j_terms_completed`|原非零j项完整k循环已经返回
 
 必须一起保 `fallback_reason_counts` 和 `last_observation`。后者包含原阶段、输入地址、当前i/j、该j是否完成、原k内部未单独记地址的范围、资格/决定/完成状态。资源异常不被helper捕获重试，若某调用未返回，不由calls_started补成完成。
 

@@ -6,13 +6,13 @@ Astra-larger-e4e2a2bf-20261126 / 2026-12-01. These are actual administrative and
 
 The complete public job logs were retrieved only after metadata showed small UTF-8 text, then read in full by root. Public216 is run 46692258853 / job 142802556293, control d32fe1db9c5974683b4d9944e1be7ccb19bcb2bb; its full 22790-byte log has Git 29fb4286a4c0eb4cafa119d4c8777e1b8ae16eb6 and SHA256 8d063179a9a5a6900979e16772772b39f7e6869a58db5c51fc7740ed78b69405. Public217 is run 46696246453 / job 142816935785, control 4c777e68604ec08a9c869ae844cffdbb91c58228; its full 20243-byte log has Git 45ae8df4873c680cbcfb64e7fe915bfab400e14e and SHA256 e717344b3e9ea1a31250b7c31d37a97029a74ea334ada54cf83a763ad3c540b8. Whole administrative logs remain control attachments, not scientific output copies.
 
-| Item | Actual commit | Actual parent after pull | Actual pull UTC | Topic bytes before → after |
-|---|---|---|---|---|
-| NAV216 | 48b9fcf653dfb1676f2c31ecd18828daca346356 | 034884935fe59fa3a44832f89675f6f2cecd95c7 | 16:38:52.570924 | 199809928 → 199809975 |
-| R1285 | ba122b81d3f0e7648cef214ceab48c37b1b5d605 | 48b9fcf653dfb1676f2c31ecd18828daca346356 | 16:38:57.360010 | 199809975 → 199855442 |
-| R1286 | 742827238fca76fddee2267bf7c01462cd1fa436 | ba122b81d3f0e7648cef214ceab48c37b1b5d605 | 16:39:01.929309 | 199855442 → 199870116 |
-| ACTUAL215 | 039aaeaf385e5f3d7769ecc823b0d588d723d05d | 742827238fca76fddee2267bf7c01462cd1fa436 | 16:39:06.175254 | 199870116 → 199878838 |
-| R1287 | 9c869244c50ebf7a8f357081dd09ad94fdb11185 | 693bac0b0911dad048aa73c256e9687210f78d67 | 16:57:08.480783 | 199878842 → 199891792 |
+Item|Actual commit|Actual parent after pull|Actual pull UTC|Topic bytes before → after
+-|-|-|-|-
+NAV216|48b9fcf653dfb1676f2c31ecd18828daca346356|034884935fe59fa3a44832f89675f6f2cecd95c7|16:38:52.570924|199809928 → 199809975
+R1285|ba122b81d3f0e7648cef214ceab48c37b1b5d605|48b9fcf653dfb1676f2c31ecd18828daca346356|16:38:57.360010|199809975 → 199855442
+R1286|742827238fca76fddee2267bf7c01462cd1fa436|ba122b81d3f0e7648cef214ceab48c37b1b5d605|16:39:01.929309|199855442 → 199870116
+ACTUAL215|039aaeaf385e5f3d7769ecc823b0d588d723d05d|742827238fca76fddee2267bf7c01462cd1fa436|16:39:06.175254|199870116 → 199878838
+R1287|9c869244c50ebf7a8f357081dd09ad94fdb11185|693bac0b0911dad048aa73c256e9687210f78d67|16:57:08.480783|199878842 → 199891792
 
 Every row returned success on its actual first publication attempt, after real git pull --rebase and immediate comparison of both READMEs. Root blob 7995ed481ede27c17bd5bc67b80604612403a328 and topic blob ae89a2f979b9505f32f3c8fe44a30b97d63e249e were unchanged. Source conclusions remain conditional in exactly their original proved scope; none asserts a full common-metric movie or a machine floor.
 

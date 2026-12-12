@@ -10,15 +10,15 @@
 
 除 workflow 外，源码位于本题 computations，两个新 JSON 位于 notes。本接口位于 notes。以下 SHA256 指文件完整 UTF-8 字节，均包含文件原来的末尾换行约定。
 
-|角色|文件|字节|SHA256|
-|---|---|---:|---|
-| composition | `root_20261116_request218_sampling_refinement_composition.py` | 44508 | `c1da749b238539fdf38d273ca19f1ead201819b642a194c00b8ece1000f24859` |
-| owner | `geometry_20261116_request218_owned_roles.py` | 24261 | `483fe835e651ec8b499e30e73f6b8bcc7e2b1bf9289b6d0114141b2fa9b66ba9` |
-| runner | `geometry_20261116_request218_joint_refinement.py` | 48701 | `11f5359b4c9b0930643483d3d6ae86871f2c481c1a14048046205c556a6b28bb` |
-| reader | `root_20261116_request218_refinement_necessary.py` | 42460 | `f61ddaf8d7ba1b5dfdef6499a0b720c28abbd99b9d291cf732c90572f5d29470` |
-| gzip_plan | `request218-complete-gzip-native-source-plan.json` | 60306 | `7621ddc780b16a0c07fa52cbd97c45dee67a26625c4b7322e79dc09f9cee7136` |
-| request | `current-C-zero-linear-gzip-incremental-M-refinement218-request.json` | 95251 | `8945e38bd7dec8ad72355515b09051f88ff275fb14ab888b1cfad654efc7a615` |
-| workflow | `.github/workflows/visible-current-C-zero-linear-gzip-incremental-M-refinement218.yml` | 92730 | `1c32571314db923c2beb8ca61df47214b2826dd0cebeca92b63426701cd5c3fa` |
+角色|文件|字节|SHA256
+-|-|-:|-
+composition|`root_20261116_request218_sampling_refinement_composition.py`|44508|`c1da749b238539fdf38d273ca19f1ead201819b642a194c00b8ece1000f24859`
+owner|`geometry_20261116_request218_owned_roles.py`|24261|`483fe835e651ec8b499e30e73f6b8bcc7e2b1bf9289b6d0114141b2fa9b66ba9`
+runner|`geometry_20261116_request218_joint_refinement.py`|48701|`11f5359b4c9b0930643483d3d6ae86871f2c481c1a14048046205c556a6b28bb`
+reader|`root_20261116_request218_refinement_necessary.py`|42460|`f61ddaf8d7ba1b5dfdef6499a0b720c28abbd99b9d291cf732c90572f5d29470`
+gzip_plan|`request218-complete-gzip-native-source-plan.json`|60306|`7621ddc780b16a0c07fa52cbd97c45dee67a26625c4b7322e79dc09f9cee7136`
+request|`current-C-zero-linear-gzip-incremental-M-refinement218-request.json`|95251|`8945e38bd7dec8ad72355515b09051f88ff275fb14ab888b1cfad654efc7a615`
+workflow|`.github/workflows/visible-current-C-zero-linear-gzip-incremental-M-refinement218.yml`|92730|`1c32571314db923c2beb8ca61df47214b2826dd0cebeca92b63426701cd5c3fa`
 
 完整入口请求 schema 为 `public-current-C-zero-linear-gzip-incremental-M-refinement-and-displays-request-v1`，编号218。它明确绑定以下已刊来源，而不消费其旧运行现场：
 
@@ -35,13 +35,13 @@
 
 实际生成顺序固定如下。
 
-|次序|来源|本层生成数|当前收据|
-|---:|---|---:|---|
-|1|原 R464 完整显式 source views|15|source-views/source-view-result.json|
-|2|原 R483 完整 coast 区间适配|5|原该层 result 收据|
-|3|原 R487 coast / union 来源组合|13|原该层 result 收据|
-|4|已刊 R496 原计划|49|source-views-native496/result.json|
-|5|本次 R498 / R499 与来源级联计划|51|source-views-gzip218/result.json|
+次序|来源|本层生成数|当前收据
+-:|-|-:|-
+1|原 R464 完整显式 source views|15|source-views/source-view-result.json
+2|原 R483 完整 coast 区间适配|5|原该层 result 收据
+3|原 R487 coast / union 来源组合|13|原该层 result 收据
+4|已刊 R496 原计划|49|source-views-native496/result.json
+5|本次 R498 / R499 与来源级联计划|51|source-views-gzip218/result.json
 
 第五层使用原 R496 生成器 `root_20261116_current_C_zero_linear_source_views.py`，11895字节 / `4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4`。第四层原计划为77274字节 / `e1bef5ad7727107014c9a4c494b22fd066a2866b7f5d97eb8dc1a424b0268360`，其全部49个输出仍真实生成。原 R496 first_owner 的14812字节输出继续复用，因此第五层是51个新输出，不伪称52个。
 
@@ -103,20 +103,20 @@ workflow同时声明 push和 `workflow_dispatch: {}`；没有仅允许push的条
 
 原首次具体预算/参数保持：
 
-|对象|当前值或原责任|
-|---|---|
-|环境|Python3.12.14、Node24.22.1、python-flint0.9.0、numpy2.3.5、scipy1.17.0|
-|C求值|3600秒，precision256，absolute96/relative80，guard8，evaluation100000，value_width24|
-|C覆盖|max_depth48、max_panels200000、query_depth12、max_query_nodes200000|
-|准确factory域|原两次pass，各300秒；max_cells65536、max_depth32、sqrt_bits256|
-|首次sampling|linear14400秒、point1800秒；max_panels25000000、max_depth32、Taylor24、defect12、norm_limit1/4|
-|物理点work|cache65536、sample_max_nodes1000000、value_bits32、inverse_depth2、steps12；joint代表上限4096bits|
-|未来BVP采样预留|明确3600秒；原linear/point按同一min(1,max(0,remaining−3600)/16200)比例裁剪|
-|首次BVP|两phase共用最多7200秒，jac_workers2、Node heap6144MiB、原QR子预算1800秒|
-|native|原32轮、每轮10档、2e−9容差，全部实际自由度与两mean保留|
-|fullDN及检查|原8 outer、17 inner、FD5e−5、RMS1e−6、BC1e−11；真实fresh final J与独立audit保留|
-|存储|首次启动34359738368字节、live reserve2147483648字节；没有降低32GiB门|
-|原规则|2700秒同步周期；原真实超时、资源partial、外部signal分别记录|
+对象|当前值或原责任
+-|-
+环境|Python3.12.14、Node24.22.1、python-flint0.9.0、numpy2.3.5、scipy1.17.0
+C求值|3600秒，precision256，absolute96/relative80，guard8，evaluation100000，value_width24
+C覆盖|max_depth48、max_panels200000、query_depth12、max_query_nodes200000
+准确factory域|原两次pass，各300秒；max_cells65536、max_depth32、sqrt_bits256
+首次sampling|linear14400秒、point1800秒；max_panels25000000、max_depth32、Taylor24、defect12、norm_limit1/4
+物理点work|cache65536、sample_max_nodes1000000、value_bits32、inverse_depth2、steps12；joint代表上限4096bits
+未来BVP采样预留|明确3600秒；原linear/point按同一min(1,max(0,remaining−3600)/16200)比例裁剪
+首次BVP|两phase共用最多7200秒，jac_workers2、Node heap6144MiB、原QR子预算1800秒
+native|原32轮、每轮10档、2e−9容差，全部实际自由度与两mean保留
+fullDN及检查|原8 outer、17 inner、FD5e−5、RMS1e−6、BC1e−11；真实fresh final J与独立audit保留
+存储|首次启动34359738368字节、live reserve2147483648字节；没有降低32GiB门
+原规则|2700秒同步周期；原真实超时、资源partial、外部signal分别记录
 
 上述主表补充说明关键值；完整非数值配置、原数学输入、所有完整source pins及每个实际有效 argv仍由完整原205对象与本次有限来源变换逐字段绑定。保留所有原阈值，不按本接口另造测试或数值门。
 
@@ -138,12 +138,12 @@ workflow同时声明 push和 `workflow_dispatch: {}`；没有仅允许push的条
 
 helper为 `geometry_20261116_complete_jsonl_gzip_storage.py`，15744字节 / `d07d1844aaf54b5aaea550a1c0d8aea63b9306f9ce44f66bd0b1e18aa3e40089`。原完整四点literal合同16786字节 / `eb4925e33fe4cc98001dd0cfbb2fc472c5c2e00b94c9cabd10f384b6eb7851f3`，本次新计划完整纳入各before/after并级联所有真实新pin。
 
-|实际接点|不省略的责任|
-|---|---|
-|首次32b衍生sampler的far-accepted-panels|从首行起每个原canonical JSONL完整行一个gzip member；不先写95GB plain再压缩|
-|同far重采样的bound_stream|完整读取原prepared/commits等实际复用账本，分别核stored与decoded身份；selected=false也不跳过读取|
-|新M union的new-mode-accepted-panels|新mode完整行同样压缩；原模式/列索引/μ/完整112来源保留；每个 detailed_ledger 的readback仍调用新bound_stream|
-|首次原47d7必要 reader视图|对真正.gz全流读入并比较decoded bytes/SHA/rows，保原已选pending/stack字段|
+实际接点|不省略的责任
+-|-
+首次32b衍生sampler的far-accepted-panels|从首行起每个原canonical JSONL完整行一个gzip member；不先写95GB plain再压缩
+同far重采样的bound_stream|完整读取原prepared/commits等实际复用账本，分别核stored与decoded身份；selected=false也不跳过读取
+新M union的new-mode-accepted-panels|新mode完整行同样压缩；原模式/列索引/μ/完整112来源保留；每个 detailed_ledger 的readback仍调用新bound_stream
+首次原47d7必要 reader视图|对真正.gz全流读入并比较decoded bytes/SHA/rows，保原已选pending/stack字段
 
 行顺序、完整canonical字节、负零词、原commit spans与读取责任不改；gzip存储descriptor为真实stored身份，decoded bytes/SHA/rows另存。原plain账本走原分支，R456新生成coefficient/inverse/numeric/unpaid仍按原plain。原binding不把未生成文件当空文件，不从deleted-hash恢复正文，不因selected=false删除后继需要的账本。
 
@@ -169,11 +169,11 @@ R498改变RUNNER_TEMP内的完整存储方式；它不将科学raw编码后经�
 
 后继只在真实前一级checkpoint满足原solver接受合同后进入；这仍是原source/caller的真实父条件，不增加metric/reach/held成功要求。它不是从同一个首父各开一条独立支路。
 
-|级别|真实父/自由度|本次操作|
-|---|---|---|
-|0|本job真实full453→full450末十词，112modes|首次完整闭面、实际metric/t见证、独立held与显示|
-|1|上述实际450 checkpoint|radial mesh、field/native角、native steps、material角、physical角五factor各2；同完整112far复用，所有新格点/响应/full450重求|
-|2|level1实际接受的bf7来源checkpoint及真实actual_resolution|M=128；四角/steps factor均1，从父actual_resolution继承真实steps/网格，不恢复为12；只有新增m226…256做新far，全部M deep/新field/fullnative/J/FD/final仍真实执行|
+级别|真实父/自由度|本次操作
+-|-|-
+0|本job真实full453→full450末十词，112modes|首次完整闭面、实际metric/t见证、独立held与显示
+1|上述实际450 checkpoint|radial mesh、field/native角、native steps、material角、physical角五factor各2；同完整112far复用，所有新格点/响应/full450重求
+2|level1实际接受的bf7来源checkpoint及真实actual_resolution|M=128；四角/steps factor均1，从父actual_resolution继承真实steps/网格，不恢复为12；只有新增m226…256做新far，全部M deep/新field/fullnative/J/FD/final仍真实执行
 
 输入组装删除旧多余steps键，符合原14keys接口；删除的是重复参数，不删实际steps，后者由真实父actual_resolution继承。完整M Π列重排到M+i，原112原配置、μ和全候选区间来源与真实当前父checkpoint分列。cfg.computations与driver HERE一致；可选modes若存在明确更新newM，spacing兼容规则沿原callee。
 

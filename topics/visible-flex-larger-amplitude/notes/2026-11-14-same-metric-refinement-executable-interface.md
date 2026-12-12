@@ -21,10 +21,10 @@ In the common material angle the same function defines
 and `k=0` active scalar parameters.  Every core coefficient is an embedding
 unknown.  With `M=T`, the exact finite count is:
 
-| Field/tail M | Physical rows | Constant core rows | Active scalar rows | Left rows | Right rows | Total |
-| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 112 | 338 | 112 | 0 | 338 | 112 | 450 |
-| 128 | 386 | 128 | 0 | 386 | 128 | 514 |
+Field/tail M|Physical rows|Constant core rows|Active scalar rows|Left rows|Right rows|Total
+-:|-:|-:|-:|-:|-:|-:
+112|338|112|0|338|112|450
+128|386|128|0|386|128|514
 
 The physical left boundary has `2M+2` rows; identifying the constant core
 with the inlet adds M rows.  The right side retains all M native DN rows.

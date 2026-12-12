@@ -10,30 +10,30 @@ The residual of the half-distance $m(t)$ between the marked opposite waist label
 
 Run 48774191636 at a0fc0104175aeb45d1b239f95cdc7add4fc501eb. Use [the source expansion](../scripts/r1966/source.py) with the same R1962 dependencies and SECTION 0 through 3. The table gives the shoulder degree, last angular harmonic and disk radial count, then shoulder, disk and half-angle grid sizes. All four budgets were accepted in full. The two scaled differential errors at centered step $10^{-8}$ were below $7.0\,10^{-9}$.
 
-| Section | $D,M,K$ | Spatial sizes | $\eta$ | $\gamma$ | Accepted |
-|---|---|---|---|---|---|
-|0|17,14,6|37,19,45|.00019|0|96|
-|1|21,18,7|43,22,49|.00022|0|78|
-|2|23,16,7|47,21,45|.00026|.003|70|
-|3|19,21,8|41,23,59|.00022|.00005|64|
+Section|$D,M,K$|Spatial sizes|$\eta$|$\gamma$|Accepted
+-|-|-|-|-|-
+0|17,14,6|37,19,45|.00019|0|96
+1|21,18,7|43,22,49|.00022|0|78
+2|23,16,7|47,21,45|.00026|.003|70
+3|19,21,8|41,23,59|.00022|.00005|64
 
 ## Independent time and spatial readback
 
 Evaluate the actual position formula on 119 shoulder and 62 disk radii and 288 angles over the full circle. Use 49 equally spaced times for the direct geometry check. Independently recover the three normalized signed Gram polynomials by a degree-12 cosine transform, with the mixed denominator $\sqrt{E_0G_0}$ and diagonal denominators $E_0,G_0$. For each spatial sample apply the R1962 time extension inequality on the 193 angles $j\pi/192$. In the table the three Gram columns are the sample peaks in ppm. The last two columns include the extension term, with the last restricted to the disk. All numbers are rounded floating-point diagnostics, without directed enclosures of roundoff or extension in space.
 
-|Section|Radial|Mixed|Angular|Time estimate|Disk estimate|
-|---|---|---|---|---|---|
-|0|300.63|254.68|297.16|301.01|297.67|
-|1|244.56|229.34|300.94|301.46|199.23|
-|2|246.97|240.44|292.60|293.03|184.97|
-|3|258.44|233.55|293.66|294.13|97.98|
+Section|Radial|Mixed|Angular|Time estimate|Disk estimate
+-|-|-|-|-|-
+0|300.63|254.68|297.16|301.01|297.67
+1|244.56|229.34|300.94|301.46|199.23
+2|246.97|240.44|292.60|293.03|184.97
+3|258.44|233.55|293.66|294.13|97.98
 
-| Section | Peak $t$ | Shoulder $x$ | $q$ | $m(0)$ | $m(1)$ | Sampled $2\max \Vert P_0\Vert$ |
-|---|---|---|---|---|---|---|
-|0|.044568|.611961|.545415|1.3334965|.6665037|3.30727|
-|1|.034991|1.303538|6.130469|1.3334983|.6665017|3.30733|
-|2|.038060|1.261788|6.108652|1.3334981|.6665016|3.30809|
-|3|.034991|1.220277|3.010693|1.3334987|.6665012|3.30695|
+Section|Peak $t$|Shoulder $x$|$q$|$m(0)$|$m(1)$|Sampled $2\max \Vert P_0\Vert$
+-|-|-|-|-|-|-
+0|.044568|.611961|.545415|1.3334965|.6665037|3.30727
+1|.034991|1.303538|6.130469|1.3334983|.6665017|3.30733
+2|.038060|1.261788|6.108652|1.3334981|.6665016|3.30809
+3|.034991|1.220277|3.010693|1.3334987|.6665012|3.30695
 
 For any two positive diagonal values $A,B$ at one material point, the smallest possible maximum relative error over all common positive target entries is $|A-B|/(A+B)$, attained at $(A+B)/2$ by equalizing the two errors. Consequently, even optimizing the reference a posteriori cannot repair the observed diagonal mismatch if the two measured values are retained. Each section has a diagonal pair with measured ratio difference exceeding .000292 relative to its initial value. This gives over 145 ppm by the two-value test. These finite returns do not exclude a change of the physical path. In particular their motion, diameter and curvature samples alone would not provide a reach or image certificate. This is design of different initial metrics and no fixed-input refinement is claimed.
 

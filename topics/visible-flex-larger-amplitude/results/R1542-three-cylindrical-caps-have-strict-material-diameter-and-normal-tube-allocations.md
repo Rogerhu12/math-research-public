@@ -42,11 +42,11 @@ The trial $T$ is generated in binary64, its entries are then frozen as exact dya
 
 **Directed results.** The complete original run 48452470571, job 148831904436, checked all three frozen words. The table uses outward-rounded weaker strict values. $r_\mathrm{enc}$ is the maximum of the four radius bounds for the actual upper disk, its requisite inner tangent balls, the side, and the lower body.
 
-| $A$ (display) | $D_*$ | $z_c$ | five-point lower | $\rho_*$ lower | vertical separation lower | $r_\mathrm{enc}$ upper |
-|---|---:|---:|---:|---:|---:|---:|
-| 1.83565 | 3.82 | .500 | .822827 | .412894 | .806484 | 1.842415 |
-| 1.76673 | 3.72 | .500 | .797160 | .396997 | .846852 | 1.848420 |
-| 1.70622 | 3.68 | .535 | .777033 | .393202 | .841912 | 1.839791 |
+$A$ (display)|$D_*$|$z_c$|five-point lower|$\rho_*$ lower|vertical separation lower|$r_\mathrm{enc}$ upper
+-|-:|-:|-:|-:|-:|-:
+1.83565|3.82|.500|.822827|.412894|.806484|1.842415
+1.76673|3.72|.500|.797160|.396997|.846852|1.848420
+1.70622|3.68|.535|.777033|.393202|.841912|1.839791
 
 The raw radius certificate in the third row is $1.83979016$, still below $D_*/2=1.84$. Each row uses $w_m=.97$. All input geometry and the $112$-bit integer interval kernel are in 3e5123f845687b8a56100e2c2ecbc97200b0690d. The program encloses both exact decimal and native binary64 choices of the two constant coefficients $.05,.10$. Its elementary $\pi$ enclosure uses Machin's identity; each trigonometric Taylor sum includes a rigorous first omitted term. The search for trial SPD matrices or centers does not replace any of its directed inequalities.
 

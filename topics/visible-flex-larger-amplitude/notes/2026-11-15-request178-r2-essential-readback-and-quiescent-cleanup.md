@@ -24,11 +24,11 @@
 
 以下三件逐字保留：
 
-| 角色 | basename | bytes | SHA256 |
-|---|---|---:|---|
-| 完整十维Newton/Cauchy数学 | geometry_20261115_fixed_power_ten_scaled_newton.py | 15144 | `6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861` |
-| 持久十坐标科学producer | geometry_20261115_fixed_power_ten_joint_newton_recipe.py | 30304 | `3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e` |
-| actual157原父/固定shape配方 | fixed-power-ten-joint-newton-actual157-parameters.json | 8891 | `c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7` |
+角色|basename|bytes|SHA256
+-|-|-:|-
+完整十维Newton/Cauchy数学|geometry_20261115_fixed_power_ten_scaled_newton.py|15144|`6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861`
+持久十坐标科学producer|geometry_20261115_fixed_power_ten_joint_newton_recipe.py|30304|`3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e`
+actual157原父/固定shape配方|fixed-power-ten-joint-newton-actual157-parameters.json|8891|`c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7`
 
 原0924十族、8cb8十模型、433d完整QR和其余所有数学源也不变。当前producer仍为原41加4，完整45消费闭包；workflow仍112源与10支持。只有其中metadata wrapper和reader两项SHA更新，未把旧失败源或旧raw改名为新科学来源。
 
@@ -152,12 +152,12 @@ workflow原9个shell块/6个inline Python位置保留。
 
 ## 6. 冻结文本
 
-| 角色 | basename | bytes | SHA256 |
-|---|---|---:|---|
-| reader | root_20261115_fixed_power_ten_joint_newton_scalar_readout.py | 44505 | `4094e8fa2413e6fca4a0f4c64dadd0279de6772163c1cd060c73347e038ced16` |
-| wrapper | geometry_20261115_fixed_power_ten_joint_newton_temporary.py | 21817 | `d0fa9a4c507af63f275dc2a9792dc985a31986382a078710342ad4536e9e9590` |
-| request | public-fixed-power-ten-joint-newton-request.json | 46521 | `c7ee49c60e8bc938d8a2d2e9f6b15c0f773857d0183d90de1ce1487c282a075f` |
-| workflow | visible-larger-public-fixed-power-ten-joint-newton.yml | 24818 | `81d90eaf457ea08961c0e2c53a108c22fab9c6088a01552f94d646787b8163a9` |
+角色|basename|bytes|SHA256
+-|-|-:|-
+reader|root_20261115_fixed_power_ten_joint_newton_scalar_readout.py|44505|`4094e8fa2413e6fca4a0f4c64dadd0279de6772163c1cd060c73347e038ced16`
+wrapper|geometry_20261115_fixed_power_ten_joint_newton_temporary.py|21817|`d0fa9a4c507af63f275dc2a9792dc985a31986382a078710342ad4536e9e9590`
+request|public-fixed-power-ten-joint-newton-request.json|46521|`c7ee49c60e8bc938d8a2d2e9f6b15c0f773857d0183d90de1ce1487c282a075f`
+workflow|visible-larger-public-fixed-power-ten-joint-newton.yml|24818|`81d90eaf457ea08961c0e2c53a108c22fab9c6088a01552f94d646787b8163a9`
 
 运行件位置仍computations；workflow位置仍.github/workflows。
 reader schema为

@@ -37,16 +37,16 @@
 
 原 TailClient.solve 的返回前检查是：
 
-|已有责任|实际判定/消费|
-|---|---|
-|完整输入|当前 H 有 M 个有限分量|
-|真响应|response.failed 不成立，converged 必须为 true|
-|原残差|residual 有限且严格小于实际 config.solveTolerance|
-|物理 jets|height、slope、second 各为完整 M 向量且有限|
-|均值|meanSlope、meanSecond、meanSlopeCorrection、meanSecondCorrection 都为有限标量|
-|请求 J|heightJetJacobian 有完整 (3M+2)M 个有限值|
-|请求 audit|audit 不是缺失或 null|
-|当前调用|请求/响应与实际 config/source 保存；非 audit 同 H 可按原缓存合同使用，audit 请求不走该缓存捷径|
+已有责任|实际判定/消费
+-|-
+完整输入|当前 H 有 M 个有限分量
+真响应|response.failed 不成立，converged 必须为 true
+原残差|residual 有限且严格小于实际 config.solveTolerance
+物理 jets|height、slope、second 各为完整 M 向量且有限
+均值|meanSlope、meanSecond、meanSlopeCorrection、meanSecondCorrection 都为有限标量
+请求 J|heightJetJacobian 有完整 (3M+2)M 个有限值
+请求 audit|audit 不是缺失或 null
+当前调用|请求/响应与实际 config/source 保存；非 audit 同 H 可按原缓存合同使用，audit 请求不走该缓存捷径
 
 TailClient 在保存真实返回后才检查，不把失败记录丢掉。仅该函数的 audit 非空检查不是连续几何证明，也不是对 audit 所有极值另加阈值。[S3]
 
@@ -157,17 +157,17 @@ audit 中的 C-based 径向公式是原程序公式的新128实现；不是“F_
 
 本节列的是 d2f2 reader 的**逻辑原字段**：读取时按R485实际同值共享组、引用和 key-set还原语义，保 absent/null、全部数字原词、数组原序与负零；不把固定 schema/source 共享解释成科学复算。若215仍因90KB或错误返回70，本节未返回内容仍必须写“未读”。[S19、R485]
 
-|来源/逻辑字段|原实际可判范围|不能据此宣称|
-|---|---|---|
-|owner.records 中 persistent128_owner_final；evaluation_columns、all_distinct_original_evaluation_rows、原 key sets|真末 residual norm、complete、stages/rows、below_original_tolerance、stop_reason；全部实际trial/接受/未访原记录|215预定成功；fullDN已有prefix解|
-|owner.original_selected_fields 的 final_state128、packet/input/call identity、fresh replay两逐词比较和 independent_fresh_replay_complete|实际128末态/原调用与独立原primal replay的关系|新stage J就是准确DF；等于原64末态|
-|stages.scientific_report|完整请求stage/224列/226含mean范围、实际 primal norm/root/方向/backend统计、原error/未付地址|覆盖计数等于导数误差证书或测速保证|
-|boundary.scientific_report 及 forcing_report|完整112响应、全129248×112线性readback极值与最坏行列、cut forcing/归一化合同|为这些诊断私设阈值；cut chart已严格非奇异|
-|endpoint.scientific_report|base jet scalars、完整338×112形状、symmetric与first-slope各完成列数、原步长/方法/错误/后缀|摘要含完整jets/J数组；全部338解析；physical Ldot是有限root trace径向导数|
-|audit.scientific_report 及所有原stage accounting|原完整query/advance覆盖、全部列明的全段极值、真实未完成phase/query/advance/错误|连续角度/径向误差界，闭面metric/reach/held通过|
-|各 component.input_identity、原summary/source/temporary manifests及父record|同真实owner末态和来源，实际临时产物身份及覆盖；reader在Actions核state receipt|仅凭SHA恢复已删矩阵/状态或远端已逐值读大数组|
-|fresh_original64_procedure、bridge/owner记录|真受控停止、原响应是否实际产生、原64是否执行终端J/audit、是否强转128state|把控制流false当数学拒绝|
-|lifecycle、error、cleanup_evidence|真process/transport70分责，原错误选择、owner quiet、实际cleanup是否获准|quiet或summarycomplete就是科学接受|
+来源/逻辑字段|原实际可判范围|不能据此宣称
+-|-|-
+owner.records 中 persistent128_owner_final；evaluation_columns、all_distinct_original_evaluation_rows、原 key sets|真末 residual norm、complete、stages/rows、below_original_tolerance、stop_reason；全部实际trial/接受/未访原记录|215预定成功；fullDN已有prefix解
+owner.original_selected_fields 的 final_state128、packet/input/call identity、fresh replay两逐词比较和 independent_fresh_replay_complete|实际128末态/原调用与独立原primal replay的关系|新stage J就是准确DF；等于原64末态
+stages.scientific_report|完整请求stage/224列/226含mean范围、实际 primal norm/root/方向/backend统计、原error/未付地址|覆盖计数等于导数误差证书或测速保证
+boundary.scientific_report 及 forcing_report|完整112响应、全129248×112线性readback极值与最坏行列、cut forcing/归一化合同|为这些诊断私设阈值；cut chart已严格非奇异
+endpoint.scientific_report|base jet scalars、完整338×112形状、symmetric与first-slope各完成列数、原步长/方法/错误/后缀|摘要含完整jets/J数组；全部338解析；physical Ldot是有限root trace径向导数
+audit.scientific_report 及所有原stage accounting|原完整query/advance覆盖、全部列明的全段极值、真实未完成phase/query/advance/错误|连续角度/径向误差界，闭面metric/reach/held通过
+各 component.input_identity、原summary/source/temporary manifests及父record|同真实owner末态和来源，实际临时产物身份及覆盖；reader在Actions核state receipt|仅凭SHA恢复已删矩阵/状态或远端已逐值读大数组
+fresh_original64_procedure、bridge/owner记录|真受控停止、原响应是否实际产生、原64是否执行终端J/audit、是否强转128state|把控制流false当数学拒绝
+lifecycle、error、cleanup_evidence|真process/transport70分责，原错误选择、owner quiet、实际cleanup是否获准|quiet或summarycomplete就是科学接受
 
 endpoint临时基础338输出的数组不是必要摘要全部展开的对象；它还不等于可直接传给 Python TailClient 的完整响应字典。成功stage的逐列大数组、完整J、所有角jets只在本次Actions保留，必要reader明确不读取或不返其数值正文。故“215完整必要字段能判断组件完成与报告值”与“215在聊天传回全nativepayload”不同，后者未被要求，也未实现。
 
@@ -193,13 +193,13 @@ endpoint临时基础338输出的数组不是必要摘要全部展开的对象；
 
 下面是不同研究声明的技术责任，不是给原有限接受另加的前门。
 
-|想声明的对象|现有源已做/尚未做|如要得到该更强声明的真实实现责任|
-|---|---|---|
-|原有限混合338×112响应|已明确保留原second/meanSecond/height差分；新first行沿真实trace/G|不必为了原门改全解析；保实际误差读回/原门即可|
-|当前C-based physical program 的完整形式方向导数|second等行目前有限差分，不是其完整AD|沿实际roottrace、C形成、实际Cholesky和两回代、physical_jets、cut_readout的全部依赖作AD；新实现单独身份|
-|准确代数模型 Cℓ=b 的导数|该模型与已舍入factor程序要分开|在准确可逆条件下用式(491.3)；不能将实际浮点因子残差自动置0|
-|有限root trace的真正径向导数及其对H的导数|当前physical Ldot仍原C-based公式，源未宣称等于该径向导数|对实际径向状态/几何输入及固定执行trace传播；若要其H导数，保所需混合二阶依赖、选分支与误差责任|
-|准确物理隐式根/连续ODE几何导数|C=F_e未证，有限停止不等准确根，有限RK/模式仍在|准确根与实际F_e、根族/分支、相应误差外包及连续离散误差；不能由解析列数或SIMD准确点积直接支付|
+想声明的对象|现有源已做/尚未做|如要得到该更强声明的真实实现责任
+-|-|-
+原有限混合338×112响应|已明确保留原second/meanSecond/height差分；新first行沿真实trace/G|不必为了原门改全解析；保实际误差读回/原门即可
+当前C-based physical program 的完整形式方向导数|second等行目前有限差分，不是其完整AD|沿实际roottrace、C形成、实际Cholesky和两回代、physical_jets、cut_readout的全部依赖作AD；新实现单独身份
+准确代数模型 Cℓ=b 的导数|该模型与已舍入factor程序要分开|在准确可逆条件下用式(491.3)；不能将实际浮点因子残差自动置0
+有限root trace的真正径向导数及其对H的导数|当前physical Ldot仍原C-based公式，源未宣称等于该径向导数|对实际径向状态/几何输入及固定执行trace传播；若要其H导数，保所需混合二阶依赖、选分支与误差责任
+准确物理隐式根/连续ODE几何导数|C=F_e未证，有限停止不等准确根，有限RK/模式仍在|准确根与实际F_e、根族/分支、相应误差外包及连续离散误差；不能由解析列数或SIMD准确点积直接支付
 
 为说明其中一个严格边界，若只定义准确实可逆系统 C(x)ℓ(x)=b(x)，对方向v求导得
 
@@ -224,36 +224,36 @@ R491没有修改204/215、没有调用新科学程序、没有新增阈值或请
 
 下表是本次按实际204发布头189579b508930d99d9c2dbc481967fd972766919读取的源；S7/S8是215按原SHA继续引用的204同job、bridge、component launcher和科学stage；S6仍是原owner，S19是已刊R485的新必要reader。原tangent三件同时核对source-dependencies.json中的原字节，不把同名另一root/split文件作替身。长源码仅用于源码/纸证，本结论未执行或导入它们。
 
-|标识|完整文件与阅读接点|字节 / SHA-256|
-|---|---|---|
-|S1|[78718-tail-tangent-core.mjs](../../visible-flexible-closed-surface/scripts/78718-tail-tangent-core.mjs)；solve / evaluate / heightJetJacobian / audit|17250 / ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|
-|S2.1|[tail_frozen_worker.mjs](../computations/tail_frozen_worker.mjs)；原两行组替换、原成功路径与受控来源适配|5149 / 3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054|
-|S2.2|[tail_resumable_engine.mjs](../computations/tail_resumable_engine.mjs)；原两行组替换、原成功路径与受控来源适配|4193 / 1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8|
-|S3|[exact_20261114_true_tail_client.py](../computations/exact_20261114_true_tail_client.py)；TailClient.solve / close|19526 / 1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09|
-|S4.1|[78718-prefix-tail-tangent-fourier-worker.mjs](../../visible-flexible-closed-surface/scripts/78718-prefix-tail-tangent-fourier-worker.mjs)；原请求、真实checkpoint与完整worker返回|12294 / 36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a|
-|S4.2|[78718-tail-tangent-split.mjs](../../visible-flexible-closed-surface/scripts/78718-tail-tangent-split.mjs)；原请求、真实checkpoint与完整worker返回|1948 / bacb4f2d57d75fa648ae880ef029152263052d6a15030154082732b8a89e1089|
-|S5|[geometry_20261114_full_dn_solve.py](../computations/geometry_20261114_full_dn_solve.py)；AffineTail / frozen_physical_residual / main / final_height_seam|30017 / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|
-|S6.1|[geometry_20261115_native_persistent128.py](../computations/geometry_20261115_native_persistent128.py)；真实配置、owner、trial、final与fresh replay|43371 / 767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322|
-|S6.2|[geometry_20261115_native_persistent128.cpp](../computations/geometry_20261115_native_persistent128.cpp)；真实配置、owner、trial、final与fresh replay|22364 / 7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd|
-|S7.1|[geometry_20261116_native_simd_stats_qualified_final128_same_job.py](../computations/geometry_20261116_native_simd_stats_qualified_final128_same_job.py)；precleanup_components、post-owner flags与受控原64停止|38408 / 8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c|
-|S7.2|[geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs](../computations/geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs)；precleanup_components、post-owner flags与受控原64停止|15829 / 718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471|
-|S8.1|[geometry_20261116_native_simd_stats_qualified_final128.py](../computations/geometry_20261116_native_simd_stats_qualified_final128.py)；四组件启动/完成与完整stage范围|31930 / e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f|
-|S8.2|[geometry_20261116_native_simd_stats_qualified_stage128.cpp](../computations/geometry_20261116_native_simd_stats_qualified_stage128.cpp)；四组件启动/完成与完整stage范围|12691 / eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e|
-|S9.1|[geometry_20261115_native_word_first_current576_solve.py](../computations/geometry_20261115_native_word_first_current576_solve.py)；原native_accepted分支与原64no-response范围|20966 / 69c9a8d5cccfcfdcdda35c475b089609c789747803a7b363a17fb67c5bae28d0|
-|S9.2|[geometry_20261115_native_persistent128_probe.py](../computations/geometry_20261115_native_persistent128_probe.py)；原native_accepted分支与原64no-response范围|17879 / 2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107|
-|S10|[geometry_20261115_six_control_height_continuation_full112.py](../computations/geometry_20261115_six_control_height_continuation_full112.py)；actual_boundary_fd / SharedNativeClient / original_full_solve|45097 / 557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21|
-|S11|[geometry_20261114_full_dn_boundary.py](../computations/geometry_20261114_full_dn_boundary.py)；data与实际完整tail-map消费|10619 / 4517274cc4e79a7264d5980e79bbd209d73761f86ae7b015a2fa5671cca35ca2|
-|S12|[geometry_20261114_physical_test_boundary.py](../computations/geometry_20261114_physical_test_boundary.py)；PhysicalTestBoundary / pullback / jacobian|6269 / 3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681|
-|S13|[geometry_20261114_projected_core_bvp.py](../computations/geometry_20261114_projected_core_bvp.py)；仅本文所用released_newton与finite_second_derivative调用合同；不执行其独立main|25181 / 2326720f124d2edc40e63089f8e07d6671e053ff108281efb59091d919f15c5b|
-|S14|[geometry_20261114_physical_test_cut_audit.py](../computations/geometry_20261114_physical_test_cut_audit.py)；audit_cut的已有合法性/来源检查与报告范围|19257 / 7a548961ff0bd3e5171db18f1133d42f606be19e65e5d2e919432514042ba420|
-|S15|[geometry_20261115_native_boundary128.cpp](../computations/geometry_20261115_native_boundary128.cpp)；完整QR/所有原行readback/双mean|12493 / c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96|
-|S16|[geometry_20261115_native_physical_final128.cpp](../computations/geometry_20261115_native_physical_final128.cpp)；forcing / endpoint / audit|18055 / a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415|
-|S17.1|[geometry_20261115_native_physical128.hpp](../computations/geometry_20261115_native_physical128.hpp)；cut_readout / physical_jets / physical_metric / rhs_direction / replay_root|12683 / 4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35|
-|S17.2|[geometry_20261115_native_shared_trace128.hpp](../computations/geometry_20261115_native_shared_trace128.hpp)；cut_readout / physical_jets / physical_metric / rhs_direction / replay_root|13605 / bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b|
-|S18.1|[public-native-simd-stats-qualified-final128-request.json](../computations/public-native-simd-stats-qualified-final128-request.json)；本次原参数与94pin合同；78旧源的实际恢复/哈希来源|76649 / 7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871|
-|S18.2|[source-dependencies.json](../computations/source-dependencies.json)；本次原参数与94pin合同；78旧源的实际恢复/哈希来源|24057 / 7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941|
-|S18.3|[exact_20261114_public_resume.py](../computations/exact_20261114_public_resume.py)；本次原参数与94pin合同；78旧源的实际恢复/哈希来源|13907 / 11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5|
-|S19|[root_20261116_native_simd_shared_metadata_necessary.py](../computations/root_20261116_native_simd_shared_metadata_necessary.py)；component_view / owner_records_view / build / fixed_semantic_sharing / write_result|46653 / d2f2b000310f3e04f3a60e51e74000bcf32516ac50b1f1fac97a4534c06d028b|
+标识|完整文件与阅读接点|字节 / SHA-256
+-|-|-
+S1|[78718-tail-tangent-core.mjs](../../visible-flexible-closed-surface/scripts/78718-tail-tangent-core.mjs)；solve / evaluate / heightJetJacobian / audit|17250 / ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3
+S2.1|[tail_frozen_worker.mjs](../computations/tail_frozen_worker.mjs)；原两行组替换、原成功路径与受控来源适配|5149 / 3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054
+S2.2|[tail_resumable_engine.mjs](../computations/tail_resumable_engine.mjs)；原两行组替换、原成功路径与受控来源适配|4193 / 1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8
+S3|[exact_20261114_true_tail_client.py](../computations/exact_20261114_true_tail_client.py)；TailClient.solve / close|19526 / 1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09
+S4.1|[78718-prefix-tail-tangent-fourier-worker.mjs](../../visible-flexible-closed-surface/scripts/78718-prefix-tail-tangent-fourier-worker.mjs)；原请求、真实checkpoint与完整worker返回|12294 / 36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a
+S4.2|[78718-tail-tangent-split.mjs](../../visible-flexible-closed-surface/scripts/78718-tail-tangent-split.mjs)；原请求、真实checkpoint与完整worker返回|1948 / bacb4f2d57d75fa648ae880ef029152263052d6a15030154082732b8a89e1089
+S5|[geometry_20261114_full_dn_solve.py](../computations/geometry_20261114_full_dn_solve.py)；AffineTail / frozen_physical_residual / main / final_height_seam|30017 / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162
+S6.1|[geometry_20261115_native_persistent128.py](../computations/geometry_20261115_native_persistent128.py)；真实配置、owner、trial、final与fresh replay|43371 / 767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322
+S6.2|[geometry_20261115_native_persistent128.cpp](../computations/geometry_20261115_native_persistent128.cpp)；真实配置、owner、trial、final与fresh replay|22364 / 7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd
+S7.1|[geometry_20261116_native_simd_stats_qualified_final128_same_job.py](../computations/geometry_20261116_native_simd_stats_qualified_final128_same_job.py)；precleanup_components、post-owner flags与受控原64停止|38408 / 8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c
+S7.2|[geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs](../computations/geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs)；precleanup_components、post-owner flags与受控原64停止|15829 / 718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471
+S8.1|[geometry_20261116_native_simd_stats_qualified_final128.py](../computations/geometry_20261116_native_simd_stats_qualified_final128.py)；四组件启动/完成与完整stage范围|31930 / e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f
+S8.2|[geometry_20261116_native_simd_stats_qualified_stage128.cpp](../computations/geometry_20261116_native_simd_stats_qualified_stage128.cpp)；四组件启动/完成与完整stage范围|12691 / eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e
+S9.1|[geometry_20261115_native_word_first_current576_solve.py](../computations/geometry_20261115_native_word_first_current576_solve.py)；原native_accepted分支与原64no-response范围|20966 / 69c9a8d5cccfcfdcdda35c475b089609c789747803a7b363a17fb67c5bae28d0
+S9.2|[geometry_20261115_native_persistent128_probe.py](../computations/geometry_20261115_native_persistent128_probe.py)；原native_accepted分支与原64no-response范围|17879 / 2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107
+S10|[geometry_20261115_six_control_height_continuation_full112.py](../computations/geometry_20261115_six_control_height_continuation_full112.py)；actual_boundary_fd / SharedNativeClient / original_full_solve|45097 / 557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21
+S11|[geometry_20261114_full_dn_boundary.py](../computations/geometry_20261114_full_dn_boundary.py)；data与实际完整tail-map消费|10619 / 4517274cc4e79a7264d5980e79bbd209d73761f86ae7b015a2fa5671cca35ca2
+S12|[geometry_20261114_physical_test_boundary.py](../computations/geometry_20261114_physical_test_boundary.py)；PhysicalTestBoundary / pullback / jacobian|6269 / 3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681
+S13|[geometry_20261114_projected_core_bvp.py](../computations/geometry_20261114_projected_core_bvp.py)；仅本文所用released_newton与finite_second_derivative调用合同；不执行其独立main|25181 / 2326720f124d2edc40e63089f8e07d6671e053ff108281efb59091d919f15c5b
+S14|[geometry_20261114_physical_test_cut_audit.py](../computations/geometry_20261114_physical_test_cut_audit.py)；audit_cut的已有合法性/来源检查与报告范围|19257 / 7a548961ff0bd3e5171db18f1133d42f606be19e65e5d2e919432514042ba420
+S15|[geometry_20261115_native_boundary128.cpp](../computations/geometry_20261115_native_boundary128.cpp)；完整QR/所有原行readback/双mean|12493 / c218f12850e513cc58151e679c26de038f37b105dd187696e6f785ec4667fe96
+S16|[geometry_20261115_native_physical_final128.cpp](../computations/geometry_20261115_native_physical_final128.cpp)；forcing / endpoint / audit|18055 / a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415
+S17.1|[geometry_20261115_native_physical128.hpp](../computations/geometry_20261115_native_physical128.hpp)；cut_readout / physical_jets / physical_metric / rhs_direction / replay_root|12683 / 4b0569a245147e346149d462d974a80cac853bcf9d5abf13700b743acd33af35
+S17.2|[geometry_20261115_native_shared_trace128.hpp](../computations/geometry_20261115_native_shared_trace128.hpp)；cut_readout / physical_jets / physical_metric / rhs_direction / replay_root|13605 / bcca73719ffb98d5d0aed5bc4c88c789343be048475aae22a3b495097f345c6b
+S18.1|[public-native-simd-stats-qualified-final128-request.json](../computations/public-native-simd-stats-qualified-final128-request.json)；本次原参数与94pin合同；78旧源的实际恢复/哈希来源|76649 / 7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871
+S18.2|[source-dependencies.json](../computations/source-dependencies.json)；本次原参数与94pin合同；78旧源的实际恢复/哈希来源|24057 / 7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941
+S18.3|[exact_20261114_public_resume.py](../computations/exact_20261114_public_resume.py)；本次原参数与94pin合同；78旧源的实际恢复/哈希来源|13907 / 11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5
+S19|[root_20261116_native_simd_shared_metadata_necessary.py](../computations/root_20261116_native_simd_shared_metadata_necessary.py)；component_view / owner_records_view / build / fixed_semantic_sharing / write_result|46653 / d2f2b000310f3e04f3a60e51e74000bcf32516ac50b1f1fac97a4534c06d028b
 
 
 结果引用：

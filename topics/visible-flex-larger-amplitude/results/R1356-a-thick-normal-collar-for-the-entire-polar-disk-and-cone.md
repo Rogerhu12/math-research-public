@@ -149,12 +149,12 @@ Division by the full R1350 Gram lower bound gives central-disk curvature at most
 
 The exact 727-cell calculation then yields
 
-| Region | Upper bound for both absolute principal curvatures |
-|---|---:|
-| Cartesian polynomial | .545503301905060443 |
-| Entire sewn central disk | .545608593680374491 |
-| Full annulus including the actual chart switch | .691631303803762478 |
-| Entire switched polar cap | .691631303803762478 |
+Region|Upper bound for both absolute principal curvatures
+-|-:
+Cartesian polynomial|.545503301905060443
+Entire sewn central disk|.545608593680374491
+Full annulus including the actual chart switch|.691631303803762478
+Entire switched polar cap|.691631303803762478
 
 The maximum annular bound occurs on \([9/500,147/8000]\). These are continuous cell bounds, not maximum values sampled on a mesh.
 
@@ -172,8 +172,8 @@ The vectors \(e_1,e_2\) are the actual radial first- and second-jet discrepancie
 
 The directed kernel uses 240-bit intervals and 257 closed angular cells on a symmetry quarter. It now retains Taylor coefficients through order four in the moving frame. This is necessary because \(e_2\) already contains two angular derivatives of the frame. Differentiating the same physical vectors twice, rather than merely differentiating scalar component norms, gives
 
-| Quantity | Directed upper bound |
-|---|---:|
+Quantity|Directed upper bound
+-|-:
 | \(|e_1|\) | \(743365/10^{18}\) |
 | \(|e_{1,\theta}|\) | \(519377/10^{18}\) |
 | \(|e_{1,\theta\theta}|\) | \(2588084/10^{18}\) |
@@ -235,15 +235,15 @@ This proves the asserted normal collar for the whole joined disk, without replac
 
 The parent disk is public [run47583648821](https://github.com/Rogerhu12/math-research-public/actions/runs/47583648821), artifact15959756718. The actual terminal switch and word packet are public [run47588569638](https://github.com/Rogerhu12/math-research-public/actions/runs/47588569638), artifact15960579724.
 
-| Input | SHA-256 |
-|---|---|
-| Field | a3fb3ac79a2e08324408ff5904f28e5aa5d34a0e69aa4e91ab097db5bc63d950 |
-| Cartesian terms | e2238ce19336165c4a2b4edb4f182d7aa550c344cd098a40ba6725efe0204898 |
-| Whole-cap receipt | 5e2fdd7fdcd145336598e0e1adf430804d284c9d9feacf96186196e22a089d7c |
-| Terminal switch | 4da678cf1713534a99d09f579ce85982eddf327c7fa09677ac44365c2f08cd82 |
-| Cone word packet | ffeb5c9e667dd88d09572d309cb2746eb037a373d81505657582c813a3c82ba1 |
-| Raw radial parameters | 9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7 |
-| Thirteen metric controls | acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5 |
+Input|SHA-256
+-|-
+Field|a3fb3ac79a2e08324408ff5904f28e5aa5d34a0e69aa4e91ab097db5bc63d950
+Cartesian terms|e2238ce19336165c4a2b4edb4f182d7aa550c344cd098a40ba6725efe0204898
+Whole-cap receipt|5e2fdd7fdcd145336598e0e1adf430804d284c9d9feacf96186196e22a089d7c
+Terminal switch|4da678cf1713534a99d09f579ce85982eddf327c7fa09677ac44365c2f08cd82
+Cone word packet|ffeb5c9e667dd88d09572d309cb2746eb037a373d81505657582c813a3c82ba1
+Raw radial parameters|9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7
+Thirteen metric controls|acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5
 
 The new sources are computations/199e704e_cap_second_geometry.py
 (SHA79b63b86ba6fedb3e38017a900eec57b21c18efa7dfa35b0ce4c6422ab60cb39)

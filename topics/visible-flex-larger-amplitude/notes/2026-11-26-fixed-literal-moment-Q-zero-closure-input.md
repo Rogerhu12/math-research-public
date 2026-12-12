@@ -26,19 +26,19 @@ cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3，
 
 真实读数如下；它们属于浮点求解轨迹，不是严格奇异值或残差区间：
 
-|项目|实际返回|
-|---|---:|
-|初始工作雅可比最小奇异值|0.6001684218904573|
-|失败角索引|5|
-|该角失败工作雅可比最小奇异值|0.0003935073141565039|
-|该角旧残差范数|0.03487958921534087|
-|最后实际试探alpha|7.62939453125e-6|
-|最后实际候选根范数|0.5028248375102611|
-|最后实际候选在0.75球内|true|
-|最后实际试探残差范数|0.03487965558944885|
-|同次Armijo右端|0.034879589188729854|
-|新工作矩候选的初始雅可比最小奇异值|0.9999999999999994|
-|新工作矩候选的初始雅可比与I之差|4.718447854656915e-16|
+项目|实际返回
+-|-:
+初始工作雅可比最小奇异值|0.6001684218904573
+失败角索引|5
+该角失败工作雅可比最小奇异值|0.0003935073141565039
+该角旧残差范数|0.03487958921534087
+最后实际试探alpha|7.62939453125e-6
+最后实际候选根范数|0.5028248375102611
+最后实际候选在0.75球内|true
+最后实际试探残差范数|0.03487965558944885
+同次Armijo右端|0.034879589188729854
+新工作矩候选的初始雅可比最小奇异值|0.9999999999999994
+新工作矩候选的初始雅可比与I之差|4.718447854656915e-16
 
 失败原因是原完整根回溯未找到下降试探。最后候选本身仍在指定0.75球内；该条证据支持优先检查控制映射和工作雅可比，不能把这次失败归结为最后候选触及半径。也不能从一次浮点轨迹推出真实端点映射必有奇点、没有别的根或不存在满足课题要求的曲面。
 
@@ -84,14 +84,14 @@ $\widehat v_i=\operatorname{quad}(b_iT_0)$，再按明确的轴对称输入选�
 
 两个矩阵按行排列，下面的18个字符串全部来自实际16；符号和字面binary64值均保留：
 
-|矩阵/行|第0列|第1列|第2列|
-|---|---|---|---|
-|Q0，第0行|0x0.0p+0|-0x1.f54b784ca956ap-1|0x0.0p+0|
-|Q0，第1行|0x1.972524c4f8e87p+0|0x0.0p+0|-0x1.e6c4f7d8b8182p+0|
-|Q0，第2行|0x0.0p+0|0x1.956cca02ca83bp-3|0x0.0p+0|
-|Q1，第0行|0x0.0p+0|-0x1.7be87d3213c4cp-1|0x0.0p+0|
-|Q1，第1行|0x1.03bb57b63d53dp-1|0x0.0p+0|0x1.41266339b41f3p+1|
-|Q1，第2行|0x0.0p+0|-0x1.3dc38eaa8f3a4p-1|0x0.0p+0|
+矩阵/行|第0列|第1列|第2列
+-|-|-|-
+Q0，第0行|0x0.0p+0|-0x1.f54b784ca956ap-1|0x0.0p+0
+Q0，第1行|0x1.972524c4f8e87p+0|0x0.0p+0|-0x1.e6c4f7d8b8182p+0
+Q0，第2行|0x0.0p+0|0x1.956cca02ca83bp-3|0x0.0p+0
+Q1，第0行|0x0.0p+0|-0x1.7be87d3213c4cp-1|0x0.0p+0
+Q1，第1行|0x1.03bb57b63d53dp-1|0x0.0p+0|0x1.41266339b41f3p+1
+Q1，第2行|0x0.0p+0|-0x1.3dc38eaa8f3a4p-1|0x0.0p+0
 
 精确相对bubble节点保持
 
@@ -186,15 +186,15 @@ b934a3ba5a557c54a38ff5b1dbaf5d32604757b3cf91cb3e598038edb904d498。
 
 文件均位于本课题 scripts/resume_20261126/；ready由root纳入公开计算请求。新执行model/source绝不冒用原5b4/b4d身份。
 
-|完整文件|字节|SHA256|
-|---|---:|---|
-|frozen_zero_moment_input.py|19678|4dc3e1a8ba8f128e1d05176f4d0f4b18c62d278fed603cc46f7ed686f6e4e611|
-|so3_zero_closure_moment_operator.py|55610|44ac53f1fcecceae55ed3b3230e1925292ce76ced85dc75f08e15ff0b70f5e4e|
-|so3_zero_closure_moment_geometry.py|46504|e4a3271d829a1fc52080b0ac1bdb719f5a13065f23223e64288c77ea6bbc514c|
-|fullclosed_zero_moment_so3_qp.py|58216|ff500abfa24de27c22f8a8993b9104cc265c5c96289a927c18755d318fbf0766|
-|launch_zero_moment_so3_actions.py|13127|082bb92e0e9f01067cf1bd8ecaae65cb559e38bba90dd79b97bf492c11d758f4|
-|read_zero_moment_so3_report.py|30004|c942aa60db84698215e53dd2427a19c693ca73e6c3c8553ef0b73fa75edf295a|
-|derive_zero_moment_complete_entry.py|16116|95e866d937e344ee7edc1081a28b699c9e1c16f04bbc4b95759d622afe3a2a43|
+完整文件|字节|SHA256
+-|-:|-
+frozen_zero_moment_input.py|19678|4dc3e1a8ba8f128e1d05176f4d0f4b18c62d278fed603cc46f7ed686f6e4e611
+so3_zero_closure_moment_operator.py|55610|44ac53f1fcecceae55ed3b3230e1925292ce76ced85dc75f08e15ff0b70f5e4e
+so3_zero_closure_moment_geometry.py|46504|e4a3271d829a1fc52080b0ac1bdb719f5a13065f23223e64288c77ea6bbc514c
+fullclosed_zero_moment_so3_qp.py|58216|ff500abfa24de27c22f8a8993b9104cc265c5c96289a927c18755d318fbf0766
+launch_zero_moment_so3_actions.py|13127|082bb92e0e9f01067cf1bd8ecaae65cb559e38bba90dd79b97bf492c11d758f4
+read_zero_moment_so3_report.py|30004|c942aa60db84698215e53dd2427a19c693ca73e6c3c8553ef0b73fa75edf295a
+derive_zero_moment_complete_entry.py|16116|95e866d937e344ee7edc1081a28b699c9e1c16f04bbc4b95759d622afe3a2a43
 
 可移植deriver只接受原b4d完整driver、2741完整launcher及b25完整reader的真实SHA；随后完整生成新三个正文，并检查预定未改函数/主体。它不是运行时注入片段或给原模型换标签。已在本地进行纯标准库AST、compile、字面重复dict-key、完整派生字节和未改函数比较；已实际执行纯 --print-command。这些检查没有导入NumPy/Torch，没有产生F/J、根或矩的科学数值。阶段16的纯参数抽取则已经在公开Actions真实执行。
 

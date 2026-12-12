@@ -27,16 +27,16 @@ Error: multiple-shooting line search failed at 0.000060618737006888706
 
 ## 2. 两层实际公开来源
 
-|对象|原始身份|
-|---|---|
-|第 73 轮 source|`9515d5aaf7c68f8efd366438d6bd81ce73c3486f`|
-|第 73 轮 run / job|`43657001633` / `132637631246`|
-|原 artifact|`14141540502`，`visible-mainline-nojprimalnative-43657001633-1`|
-|原 ZIP bytes / SHA256|`1752742419` / `3430597bc72c02c387b62fd908b229c87c7caa01d4d14e2599c66f834480eef9`|
-|完整原件 reader source|`4a2824deaf68a6fd1a55ae464aa87737956a42f7`|
-|reader run / job|`43664753410` / `132661544403`，SUCCESS|
-|reader artifact|`14142311462`，`visible-completed-readback-43664753410-1`|
-|reader ZIP bytes / SHA256|`4389973` / `e75cb8837efc6779d0f3a24df892bcc42928a25dca950f2bf594ba3b7abecf55`|
+对象|原始身份
+-|-
+第 73 轮 source|`9515d5aaf7c68f8efd366438d6bd81ce73c3486f`
+第 73 轮 run / job|`43657001633` / `132637631246`
+原 artifact|`14141540502`，`visible-mainline-nojprimalnative-43657001633-1`
+原 ZIP bytes / SHA256|`1752742419` / `3430597bc72c02c387b62fd908b229c87c7caa01d4d14e2599c66f834480eef9`
+完整原件 reader source|`4a2824deaf68a6fd1a55ae464aa87737956a42f7`
+reader run / job|`43664753410` / `132661544403`，SUCCESS
+reader artifact|`14142311462`，`visible-completed-readback-43664753410-1`
+reader ZIP bytes / SHA256|`4389973` / `e75cb8837efc6779d0f3a24df892bcc42928a25dca950f2bf594ba3b7abecf55`
 
 公开运行可直接定位：[原生第 73 轮](https://github.com/Rogerhu12/math-research-public/actions/runs/43657001633)、[完整字节读回](https://github.com/Rogerhu12/math-research-public/actions/runs/43664753410)。原大 artifact 的下载、完整数组审计及 R276 精确计算只在公开 Actions reader 内进行。本地仅消费 root 唯一下载并核定大小、ZIP SHA、CRC 和完成 marker 的小 reader artifact，没有第二次下载原 1.75 GB 包，也没有执行科学数值。
 
@@ -46,37 +46,37 @@ reader 的 `request73-readback/large-arrays/original-native-packets/` 保存本 
 
 原 trace 的三次 fresh-withJ 基态分别为：
 
-|原 iteration|原基态范数|float64 little-endian bits|本轮实际接受|
-|---:|---:|---|---|
-|0|`0.000103579366549043`|`b162acf717271b3f`|trial 1，`alpha=1/2`|
-|1|`0.00006749978282929229`|`c5655f70d5b1113f`|trial 6，`alpha=1/64`|
-|2|`0.000060618737006888706`|`71f299f11bc80f3f`|十步全拒|
+原 iteration|原基态范数|float64 little-endian bits|本轮实际接受
+-:|-:|-|-
+0|`0.000103579366549043`|`b162acf717271b3f`|trial 1，`alpha=1/2`
+1|`0.00006749978282929229`|`c5655f70d5b1113f`|trial 6，`alpha=1/64`
+2|`0.000060618737006888706`|`71f299f11bc80f3f`|十步全拒
 
 第 0 轮接受的 noJ 范数与第 1 轮实际 fresh-withJ 基态范数逐位一致；第 1 轮接受的 noJ 范数与第 2 轮实际 fresh-withJ 基态范数也逐位一致。这是本次实际两对读数的事实，不能扩大为所有未来状态必然重复，也不能把此前第 61 轮不同 primal 路径的读数差继续当成本次已观察原因。
 
 下面逐条照录原 `native_trials.jsonl` 的 `trialNorm`。trial 索引从 0 开始；所有 call 均为 1。
 
-|iteration|trial|alpha|原 trialNorm|原分类|
-|---:|---:|---:|---:|---|
-|0|0|1|`0.000152014583766289`|residual-not-decreasing|
-|0|1|1/2|`0.00006749978282929229`|accepted|
-|1|0|1|`0.00010897587112785563`|residual-not-decreasing|
-|1|1|1/2|`0.00013090599247904327`|residual-not-decreasing|
-|1|2|1/4|`0.00012144901300393549`|residual-not-decreasing|
-|1|3|1/8|`0.00011814265821233656`|residual-not-decreasing|
-|1|4|1/16|`0.00011665011013217503`|residual-not-decreasing|
-|1|5|1/32|`0.00010632854139856965`|residual-not-decreasing|
-|1|6|1/64|`0.000060618737006888706`|accepted|
-|2|0|1|`0.00019266928302730032`|residual-not-decreasing|
-|2|1|1/2|`0.00013090599247904327`|residual-not-decreasing|
-|2|2|1/4|`0.00012144901300393549`|residual-not-decreasing|
-|2|3|1/8|`0.00011814265821233656`|residual-not-decreasing|
-|2|4|1/16|`0.00006569760416151993`|residual-not-decreasing|
-|2|5|1/32|`0.00010632854139856965`|residual-not-decreasing|
-|2|6|1/64|`0.00006848278937534994`|residual-not-decreasing|
-|2|7|1/128|`0.000060618737006888706`|residual-not-decreasing|
-|2|8|1/256|`0.000060618737006888706`|residual-not-decreasing|
-|2|9|1/512|`0.000060618737006888706`|residual-not-decreasing|
+iteration|trial|alpha|原 trialNorm|原分类
+-:|-:|-:|-:|-
+0|0|1|`0.000152014583766289`|residual-not-decreasing
+0|1|1/2|`0.00006749978282929229`|accepted
+1|0|1|`0.00010897587112785563`|residual-not-decreasing
+1|1|1/2|`0.00013090599247904327`|residual-not-decreasing
+1|2|1/4|`0.00012144901300393549`|residual-not-decreasing
+1|3|1/8|`0.00011814265821233656`|residual-not-decreasing
+1|4|1/16|`0.00011665011013217503`|residual-not-decreasing
+1|5|1/32|`0.00010632854139856965`|residual-not-decreasing
+1|6|1/64|`0.000060618737006888706`|accepted
+2|0|1|`0.00019266928302730032`|residual-not-decreasing
+2|1|1/2|`0.00013090599247904327`|residual-not-decreasing
+2|2|1/4|`0.00012144901300393549`|residual-not-decreasing
+2|3|1/8|`0.00011814265821233656`|residual-not-decreasing
+2|4|1/16|`0.00006569760416151993`|residual-not-decreasing
+2|5|1/32|`0.00010632854139856965`|residual-not-decreasing
+2|6|1/64|`0.00006848278937534994`|residual-not-decreasing
+2|7|1/128|`0.000060618737006888706`|residual-not-decreasing
+2|8|1/256|`0.000060618737006888706`|residual-not-decreasing
+2|9|1/512|`0.000060618737006888706`|residual-not-decreasing
 
 因此最后三个 trial 的**标量范数**和本轮基态具有完全相同的二进制值；本次源没有导出这些 trial 的完整状态与全残差，不能据此断言“状态没变”“所有分量没变”或“只有某一个分量量化”。同样，表中不同试步出现相同标量，也不足以说明它们的完整原生输出相同。
 
@@ -86,25 +86,25 @@ reader 的 `request73-readback/large-arrays/original-native-packets/` 保存本 
 
 三轮状态分别为原第 61 轮失败初猜和本次两个已接受状态：
 
-|iteration|完整 577×224 当前状态 SHA256|对应新矩阵身份 SHA256|
-|---:|---|---|
-|0|`b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013`|`3394f1eafb4a2b22400c92ebf0378a5cb37a7cdd77484bb79bcf3887ba214dfe`|
-|1|`a45516548d6a4862da3d1a7e1c86b37a3cd97a6eed00fc34ea00ff4cbc0ee0ef`|`bcbf0e418f338e3366fdb569d4549b46ee52b64756bd9e3e13a8b12bc38e6ed0`|
-|2|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|`6ea4b16fa7e41ae1099a3e792b67c19cf6c9d4ae41f5c3209fa84d43c5f8fbd8`|
+iteration|完整 577×224 当前状态 SHA256|对应新矩阵身份 SHA256
+-:|-|-
+0|`b34daaf8ad1841b452707c669236ba38731d1f97506af4bbfe1a22e39d814013`|`3394f1eafb4a2b22400c92ebf0378a5cb37a7cdd77484bb79bcf3887ba214dfe`
+1|`a45516548d6a4862da3d1a7e1c86b37a3cd97a6eed00fc34ea00ff4cbc0ee0ef`|`bcbf0e418f338e3366fdb569d4549b46ee52b64756bd9e3e13a8b12bc38e6ed0`
+2|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|`6ea4b16fa7e41ae1099a3e792b67c19cf6c9d4ae41f5c3209fa84d43c5f8fbd8`
 
 三份实际 `qr-exit.json` 都是 `status=0`、`signal=null`、`error=null`，stderr 为空。每份 stdout 都保存 18 条因子进度、18 条完整 exact 读回进度和 1 条完成消息；每轮 `returned-correction.json` 与总 summary、JSONL、QR summary 和实际 snapshot 的 call、iteration、sequence、状态 SHA 逐字段一致。完整方向没有被投影去掉 cut/far 分量，其负零分别为 18、22、25 个；这只是源写出的字节计数，本次未局部重算任何方向。
 
 末轮方向关键身份为：
 
-|末轮对象|bytes|SHA256|
-|---|---:|---|
-|snapshot/result.json|1313|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`|
-|snapshot/context.json.gz|8728|`6e7c3c9d02d4caff9ea565c7898b4b1bb1baf91b2153fb782fbc8e1a411f685f`|
-|snapshot/array-manifest.json|171210|`47e84aeae29a1736217ff3d0774d38a1dbc1a0337501c098c3f8c1820434a610`|
-|qr/result.json.gz|4596|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`|
-|qr/native-direction-checkpoint.json.gz|1368657|`148fd06966490b16c8a65d1f1f2595c01d49c44cc817f9fbe8510f647c4cc2f8`|
-|qr/output-array-manifest.json.gz|57490|`3dbce9268dcb6667b2365f4c389dbc17c9e854c485b1873aa5fc222b2b0d00cf`|
-|完整原坐标 delta raw|1033984|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`|
+末轮对象|bytes|SHA256
+-|-:|-
+snapshot/result.json|1313|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`
+snapshot/context.json.gz|8728|`6e7c3c9d02d4caff9ea565c7898b4b1bb1baf91b2153fb782fbc8e1a411f685f`
+snapshot/array-manifest.json|171210|`47e84aeae29a1736217ff3d0774d38a1dbc1a0337501c098c3f8c1820434a610`
+qr/result.json.gz|4596|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`
+qr/native-direction-checkpoint.json.gz|1368657|`148fd06966490b16c8a65d1f1f2595c01d49c44cc817f9fbe8510f647c4cc2f8`
+qr/output-array-manifest.json.gz|57490|`3dbce9268dcb6667b2365f4c389dbc17c9e854c485b1873aa5fc222b2b0d00cf`
+完整原坐标 delta raw|1033984|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`
 
 本小包导出了各 manifest 的描述器，不含全部上述大数组；本地审计没有把“描述器已核”写成“payload 已独立重核”。完整 J、因子、常数、delta 与每轮 129248 行 exact ledger 的 Actions 字节审计和精确模型结论由[独立 QR/R276 note](2026-11-15-actual73-complete-QR-exact-affine-infinity-and-byte-readback.md)负责。
 

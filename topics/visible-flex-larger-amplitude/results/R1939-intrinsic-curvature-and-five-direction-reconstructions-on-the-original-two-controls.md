@@ -6,10 +6,10 @@ The [initial sphere calculation](R1927-ordered-rolling-balls-in-the-inverse-radi
 
 For each stored control the original independently refined material grid and its full hard angle transitions were reconstructed. The two archived control arrays were required to match the original byte counts and SHA-256. The two word-specific original spline spaces were used. Each sampled inverse radius and its two spatial derivatives came from the immutable controls. The intrinsic curvature was evaluated from the two signed principal curvatures of that actual position. Both witnesses occur on smooth material neighborhoods away from radial spline breaks, hard rims and turn cutoffs.
 
-| Original word | Material $u,q$ of witness | Principal curvatures | Product | Upper reach from that point |
-|---|---|---|---:|---:|
-| coarse | $.003, .6108652381980153$ | $.67099619328$, $2418.45298844$ | $1622.77275$ | $.024824$ |
-| fine | $.003, 5.432337296832351$ | $.67097417320$, $3277.17259909$ | $2198.89818$ | $.021326$ |
+Original word|Material $u,q$ of witness|Principal curvatures|Product|Upper reach from that point
+-|-|-|-:|-:
+coarse|$.003, .6108652381980153$|$.67099619328$, $2418.45298844$|$1622.77275$|$.024824$
+fine|$.003, 5.432337296832351$|$.67097417320$, $3277.17259909$|$2198.89818$|$.021326$
 
 The two fixed polar marks are separated by $2(4.795)=9.59$, so an admissible initial sphere retaining these marks would require $r\ge .959$. The computed discrepancies persist as obstacles to changing the embedding while retaining each of these two numerical metrics and the original hard marks.
 
@@ -21,11 +21,11 @@ $$
 $$
 At all 7728 coarse-word nodes and 9384 fine-word nodes the relative spectral gap was above the $10^{-7}$ reporting threshold in all five phases. At $t=0$ the recovered $\lambda$ equals the stored squared inverse radius to $7.22\cdot10^{-16}$ and $4.45\cdot10^{-16}$, respectively. The initial reconstructed first whitened metric entry differs from 1 by less than $1.45\cdot10^{-9}$ in the coarse word and $1.12\cdot10^{-9}$ in the fine word. Independently whitening the actual initial Gram gives errors below $4.45\cdot10^{-14}$.
 
-| $t$ | Coarse maximum first whitened error | Fine maximum first whitened error |
-|---:|---:|---:|
-| .25 | $1.0573\cdot10^9$ | $1.2618\cdot10^9$ |
-| .50 | $4.2454\cdot10^9$ | $4.1588\cdot10^9$ |
-| .75 | $6.8405\cdot10^9$ | $6.8405\cdot10^9$ |
-| 1 | $1.3145\cdot10^{10}$ | $1.2668\cdot10^{10}$ |
+$t$|Coarse maximum first whitened error|Fine maximum first whitened error
+-:|-:|-:
+.25|$1.0573\cdot10^9$|$1.2618\cdot10^9$
+.50|$4.2454\cdot10^9$|$4.1588\cdot10^9$
+.75|$6.8405\cdot10^9$|$6.8405\cdot10^9$
+1|$1.3145\cdot10^{10}$|$1.2668\cdot10^{10}$
 
 The sampled terminal mixed and transverse errors were also large, above $6.15\cdot10^8$ and $4.85\cdot10^7$ in each word. The prescribed direction maps therefore fail the complete radius-only reconstruction on these particular metrics. Freely changing the spherical directions or the initial metric changes this test. The two curvature and five-phase tables were produced in run 48765711837. Its [restoration ledger](../notes/r1939-intrinsic-ray-restoration.json) records the original control SHA-256 checks and both complete outputs.

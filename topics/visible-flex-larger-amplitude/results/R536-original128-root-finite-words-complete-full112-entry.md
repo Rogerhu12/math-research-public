@@ -16,12 +16,12 @@ R509中当前H的owner在6000秒内未完成原容差和fresh replay，是本优
 
 路径除workflow外均相对于topics/visible-flex-larger-amplitude。
 
-|角色|路径|bytes|SHA256|
-|---|---|---:|---|
-|生成器|computations/root_20261116_live128_root_words226_source_views.py|30464|14a86c71268ccd017c6e85294c7af9b714c2234063c2ef1953caf35458bd6052|
-|完整字面计划|notes/r536-live128-root-words226-complete-source-plan.json|62193|772e3da8b00d692672802b0e61f0e038b08b0014b03ad7e136f9cb312412ba69|
-|实际226请求|computations/public-live128-root-words-original-full112-FD-fullDN-request.json|71828|668518481e635c4832df3a5ab8a9709585d2358546904cee0eeab0df032e2c64|
-|公开Actions入口|.github/workflows/visible-larger-public-live128-root-words-original-full112.yml|18755|0d23754153779173dc6d4973ba06325896f193c0316f043cc10258cae4dd93c1|
+角色|路径|bytes|SHA256
+-|-|-:|-
+生成器|computations/root_20261116_live128_root_words226_source_views.py|30464|14a86c71268ccd017c6e85294c7af9b714c2234063c2ef1953caf35458bd6052
+完整字面计划|notes/r536-live128-root-words226-complete-source-plan.json|62193|772e3da8b00d692672802b0e61f0e038b08b0014b03ad7e136f9cb312412ba69
+实际226请求|computations/public-live128-root-words-original-full112-FD-fullDN-request.json|71828|668518481e635c4832df3a5ab8a9709585d2358546904cee0eeab0df032e2c64
+公开Actions入口|.github/workflows/visible-larger-public-live128-root-words-original-full112.yml|18755|0d23754153779173dc6d4973ba06325896f193c0316f043cc10258cae4dd93c1
 
 本证明与[完整接口](../notes/2026-11-16-request226-root-finite-words-full112-interface.md)另以实际发布身份记录，不循环写自身SHA。
 
@@ -33,19 +33,19 @@ R509中当前H的owner在6000秒内未完成原容差和fresh replay，是本优
 
 下表各项是完整plan输出，不是已经在科学运行中生成的文件。它们不能在源准备前当普通Git文件下载。
 
-|角色|实际basename|bytes|SHA256|
-|---|---|---:|---|
-|owner|geometry_20261116_live128_root_words226_same_call_owner.py|21969|934e92b1d381e5c268346556327fb76147c20e73bb9b4b9ddb6ca91aad7ab3fb|
-|assembly|geometry_20261116_live128_root_words226_response_assembly.py|28611|1a67a3fe236b97fca188a9fea454b863855bb3b63260a3d75bff9e272176d620|
-|system|exact_20261116_live128_root_words226_current576_system.py|29003|a147c07d859db9207da385f582706fe908d9264aacffbc51b1b62bf6064e4151|
-|qr|exact_20261116_live128_root_words226_current576_chain_qr.py|21844|54ffe440189fdc645e3c6aa8ffab8e6abb6c4e704b97479742bf88e4760137d5|
-|pipeline|geometry_20261116_live128_root_words226_call_pipeline.py|19340|cab766daf5549d957454c14ca0365817fdf287a25a01944d597a19c6a4e42318|
-|call|geometry_20261116_live128_root_words226_current_call.mjs|36879|aa05fa425b41382b0177772c21b8134040925fdca323e3aa35ab3473c414055c|
-|worker|geometry_20261116_live128_root_words226_worker.mjs|8181|39f54dec2d7ff23d28a343296a5b5bfa33085d3ccbf3f96b1545b7cbe08de8f8|
-|client|geometry_20261116_live128_root_words226_tail_client.py|32599|dfb8fcf39a118020fc59ea9febc0d2be6bb0d85edd82ac98bf6d8fe645357fa4|
-|fulldn|geometry_20261116_live128_root_words226_original_full_dn.py|37692|97bb244447ef809ed17cf73fe3dde75c440630e9d9441c3b188a73f7d7cd32bc|
-|runner|geometry_20261116_live128_root_words226_owned_run.py|38985|8801c39604dfa6c7a6087886fffb3aefefdcf9f1a0c51152acbb6ff93793a0fd|
-|reader|root_20261116_live128_root_words226_necessary.py|52189|e90e3abd2e40ebd469bcd8d4dd7f221848c9926c91b86c8e2ee29235b1be864a|
+角色|实际basename|bytes|SHA256
+-|-|-:|-
+owner|geometry_20261116_live128_root_words226_same_call_owner.py|21969|934e92b1d381e5c268346556327fb76147c20e73bb9b4b9ddb6ca91aad7ab3fb
+assembly|geometry_20261116_live128_root_words226_response_assembly.py|28611|1a67a3fe236b97fca188a9fea454b863855bb3b63260a3d75bff9e272176d620
+system|exact_20261116_live128_root_words226_current576_system.py|29003|a147c07d859db9207da385f582706fe908d9264aacffbc51b1b62bf6064e4151
+qr|exact_20261116_live128_root_words226_current576_chain_qr.py|21844|54ffe440189fdc645e3c6aa8ffab8e6abb6c4e704b97479742bf88e4760137d5
+pipeline|geometry_20261116_live128_root_words226_call_pipeline.py|19340|cab766daf5549d957454c14ca0365817fdf287a25a01944d597a19c6a4e42318
+call|geometry_20261116_live128_root_words226_current_call.mjs|36879|aa05fa425b41382b0177772c21b8134040925fdca323e3aa35ab3473c414055c
+worker|geometry_20261116_live128_root_words226_worker.mjs|8181|39f54dec2d7ff23d28a343296a5b5bfa33085d3ccbf3f96b1545b7cbe08de8f8
+client|geometry_20261116_live128_root_words226_tail_client.py|32599|dfb8fcf39a118020fc59ea9febc0d2be6bb0d85edd82ac98bf6d8fe645357fa4
+fulldn|geometry_20261116_live128_root_words226_original_full_dn.py|37692|97bb244447ef809ed17cf73fe3dde75c440630e9d9441c3b188a73f7d7cd32bc
+runner|geometry_20261116_live128_root_words226_owned_run.py|38985|8801c39604dfa6c7a6087886fffb3aefefdcf9f1a0c51152acbb6ff93793a0fd
+reader|root_20261116_live128_root_words226_necessary.py|52189|e90e3abd2e40ebd469bcd8d4dd7f221848c9926c91b86c8e2ee29235b1be864a
 
 计划含78项明确字面修改。每项有完整before/after/count；生成器逐项核原出现次数，逐中间源核完整身份，最终逐新source核全部字节。文本级完整逆可还原相应225原件。这里只进行了源码文字、JSON、字节与身份组成，没有本地AST/import/compile/科学测试或fixture。
 
@@ -89,19 +89,19 @@ R535子目录为R535，真实输出source-binding.json。子进程的command、s
 
 原M112/N2048、depth576、577×224 owner state、226局部状态、全224方向、338×112响应及两mean保留。当前H的完整J/R273仍重新形成，不用旧H/J/state补父；原fresh replay、所有FD组/层、BC、physical RMS、domain、merit、fullDN及final same-H fresh J/audit都由原消费者决定。
 
-|合同|原值|
-|---|---|
-|总科学钟|19200秒，一次建立|
-|owner / fresh replay reserve|6000 /1200秒|
-|stage / boundary / endpoint / audit|8000 /600 /600 /1800秒|
-|readback/cleanup reserve|120秒|
-|原native iterations / trials / tolerance|32 /10 /2e-9|
-|原root Newton / line trials|30 /20|
-|外层迭代 / prefix inner trials|8 /17|
-|RMS / boundary / FD相对阈值|1e-6 /1e-11 /5e-5|
-|原Node heap / native threads|6144MiB /4|
-|启动free /运行free资源停|68719476736 /2147483648 bytes|
-|原job /science step|350 /320分钟|
+合同|原值
+-|-
+总科学钟|19200秒，一次建立
+owner / fresh replay reserve|6000 /1200秒
+stage / boundary / endpoint / audit|8000 /600 /600 /1800秒
+readback/cleanup reserve|120秒
+原native iterations / trials / tolerance|32 /10 /2e-9
+原root Newton / line trials|30 /20
+外层迭代 / prefix inner trials|8 /17
+RMS / boundary / FD相对阈值|1e-6 /1e-11 /5e-5
+原Node heap / native threads|6144MiB /4
+启动free /运行free资源停|68719476736 /2147483648 bytes
+原job /science step|350 /320分钟
 
 输入恢复与source准备沿原合同在总科学钟之前；原runner在规则同步和首factory前只建一次钟。compiler安装在实际owner流程内，原g++过程、原编译时限和PGID仍沿R535接点保留。新H、root、trial、源准备receipt或缓存资格都不能重新开科学钟。
 

@@ -12,16 +12,16 @@ node circle_front/three_gram_shape.js 3
 
 This performs the original20+24+28 attempts from zero. The final audit keeps the entire continuous target g, trained polar coefficients y, and the single axial position wz fixed. It uses466 radial stations,2048-angle/1840-step negative development with stride10,308 positive radial steps and256 physical angles; cap and pose differences are exactly zero in that comparison.
 
-|Fixed-word diagnostic|Value|
-|---|---:|
-|Whole sampled relative Gram maximum|.0227627789482|
-|Weighted Gram RMS|.0062381207735|
-|Actual world C|3.52662927142|
-|Symmetric sampled D|2.82195684388|
-|C D|9.95199560834|
-|Candidate quarter-turn four-mark ratio|.225925304679|
-|Maximum actual K minus frozen-function K magnitude|7.50160570037|
-|Unweighted sampled K-difference RMS|.9551223672|
+Fixed-word diagnostic|Value
+-|-:
+Whole sampled relative Gram maximum|.0227627789482
+Weighted Gram RMS|.0062381207735
+Actual world C|3.52662927142
+Symmetric sampled D|2.82195684388
+C D|9.95199560834
+Candidate quarter-turn four-mark ratio|.225925304679
+Maximum actual K minus frozen-function K magnitude|7.50160570037
+Unweighted sampled K-difference RMS|.9551223672
 
 The last peak is at s=.360077907379,q=.220893233456: K_world=−7.31419621635 and K_g=.187409484020. Earlier −.13959 was a natural latitude-mean curvature, not this frozen g. This complete audit supersedes the old sparse-negative-grid figures; it establishes neither an exact isometry nor a movie.
 
@@ -35,13 +35,13 @@ For the original fixed D2 g, full-boundary120×6→320×12→768×24 refinement 
 
 The actual Cartesian reconstruction is squared_radius_cap_world ac0405e6 and positive_disk_world_cold49f9c59f. The scalar base z and modal correction are each one explicit C² quintic-Hermite function, with consistent derivatives; pole curvature is included. An earlier cubic-z/analytic-derivative mixture was corrected before main publication. The output maxD is only twice the cap's maximum radius; the cap is not already a closed surface.
 
-|Same D2 target g|320×12/Q96|640×22/Q160|
-|---|---:|---:|
-|Actual reconstructed Gram|.00016272243535|.0000076076030613|
-|Actual cap C|3.9204288201|4.0763052107|
-|Pole C|.9249382|.92494294|
-|Independent derivative check, U|9.688e−5|1.015e−4|
-|Independent derivative check, second derivative|.11214|.069315|
+Same D2 target g|320×12/Q96|640×22/Q160
+-|-:|-:
+Actual reconstructed Gram|.00016272243535|.0000076076030613
+Actual cap C|3.9204288201|4.0763052107
+Pole C|.9249382|.92494294
+Independent derivative check, U|9.688e−5|1.015e−4
+Independent derivative check, second derivative|.11214|.069315
 
 The fine single-pose full-rim X/U/T/N discrepancies are .019322969/.203380088/.077540193/.203380088. The long-axis radial tangent is positive on the true negative shoulder and negative on this cap. Refinement has not repaired this physical turning mismatch. A separate fixed-modal-word smaller-step derivative audit decreases its discrepancy, but no continuous two-jet enclosure is claimed.
 
@@ -80,20 +80,20 @@ The old fixed D2 metric is now independently excluded in [R1414](../results/R141
 
 The complete native full-field job147256423407/run48001187512,source59880eb9be4dcd8afd447b3cf2d494b13e3fff4e,naturally returned07:14:55UTC. Its full cold selected word repeats15304B/SHA256660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18. The independent full-grid boundary-value returns are:
 
-|Grid|First bulk RMS|Second bulk RMS|Second H maximum|
-|---|---:|---:|---:|
-|36×32|.6766288308|1.6204788542|25.17396194|
-|72×64|.6172215221|1.9157848370|115.74891014|
-|144×128|.5997266538|1.9366365242|139.83685787|
+Grid|First bulk RMS|Second bulk RMS|Second H maximum
+-|-:|-:|-:
+36×32|.6766288308|1.6204788542|25.17396194
+72×64|.6172215221|1.9157848370|115.74891014
+144×128|.5997266538|1.9366365242|139.83685787
 
 The first/second complete output is4473B/SHA2565ec00a84c3ead2c08a42b4fcf0661d6636ceafcd72e7251f3be90b012acc0c1c. The separate eight-window mother direction output is13651B/2e6bafc8d7d5dc562ad275c4b7a397462fa30073e6e8701e78a9ae2bf7d37b5a; its improving directions violate the geometry budget. The native runtime succeeded; the scientific equations did not converge.
 
 Native complete macro-circle job147250715216/run47999449295,source7f115df68a94f208b456bd369004fd1ba1cc26fb,naturally returned07:21:53UTC with J11/Nr24:
 
-|α|Prefix Gram|Whole Gram|C|D|CD|Four-mark ratio|
-|---|---:|---:|---:|---:|---:|---:|
-|1.28|3.9912945e−8|.2051878039|3.4000145923|2.7573006163|9.3748623309|.2312230505|
-|1.38|1.2604755e−7|.2285695050|3.4000138323|2.8853790249|9.8103285960|.2111332151|
+α|Prefix Gram|Whole Gram|C|D|CD|Four-mark ratio
+-|-:|-:|-:|-:|-:|-:
+1.28|3.9912945e−8|.2051878039|3.4000145923|2.7573006163|9.3748623309|.2312230505
+1.38|1.2604755e−7|.2285695050|3.4000138323|2.8853790249|9.8103285960|.2111332151
 
 The complete stdout identities are1018B/d9d1fce13f2b53b9a74b9c8955ebaf16284ec55b049a75665bffc0f55763d0bb and1030B/4d3e0bef1d54cf745fb86c3df6502b6573d0d513608731c6ddbce0270ea04955. These full original budgets returned; large mixed/cap errors remain. The workflows bind all cold commands and independently read source/rules. All runtime numerical arrays remain temporary.
 
@@ -200,35 +200,35 @@ Source04bde172e341dc94c32e7e963a7e41769f610d45,run48027270241/job147342980838 na
 
 The repaired true body has frozen sampled D0=4.920912969638418,baseline Gram.10668735736883533,C=2.0114487694240424,CD0=9.898164337222006,marked quotient.20231888722700034D0. All140 variables ran14/14 accepted steps with9 training phases,N33,Q22,K7,J3,M2 and released endpoint interior labels. The independent17-phase true metric has max Gram.09275963190604006 at u=.3125,s=1.4599582279476389,p=.74176493209759,RMS.040403612393554694. Minimum sampled map determinant.9808459628741913; full basis bounds ux=.0989399693604164,vy=.10487784370118901 give det≥.8065587975807768. Pin error1.21e−20. The same sampled physical geometry has CD0=9.887629732211112,support.5852227609831782,min shoulder area squared1.2646776882076933 and unchanged terminal marks. These facts do not close the continuous tube, actual diameter or isometry requirements.
 
-|Phase|Independent Gram maximum|
-|---:|---:|
-|0|1.7501451218011619e-15|
-|0.0625|0.041304127567699474|
-|0.125|0.06641280205154533|
-|0.1875|0.08190257082482359|
-|0.25|0.09083146164386895|
-|0.3125|0.09275963190604006|
-|0.375|0.08800568787124727|
-|0.4375|0.07971289243319382|
-|0.5|0.07827733899323538|
-|0.5625|0.07879002357026965|
-|0.625|0.07908145970391432|
-|0.6875|0.07949675316627815|
-|0.75|0.07901270291943428|
-|0.8125|0.07592947436500985|
-|0.875|0.07414247333321043|
-|0.9375|0.0706277945458558|
-|1|0.06817277910544145|
+Phase|Independent Gram maximum
+-:|-:
+0|1.7501451218011619e-15
+0.0625|0.041304127567699474
+0.125|0.06641280205154533
+0.1875|0.08190257082482359
+0.25|0.09083146164386895
+0.3125|0.09275963190604006
+0.375|0.08800568787124727
+0.4375|0.07971289243319382
+0.5|0.07827733899323538
+0.5625|0.07879002357026965
+0.625|0.07908145970391432
+0.6875|0.07949675316627815
+0.75|0.07901270291943428
+0.8125|0.07592947436500985
+0.875|0.07414247333321043
+0.9375|0.0706277945458558
+1|0.06817277910544145
 
 Both full-cap mark graphs returned: coarseQ48/radial208/16 directions and fineQ72/radial291/32 directions. A-triangle squared-distance differences are−.0101380851307088/−.0117522755301378; B-triangle +.0099359495233244/+.0116403808843299. The fine pole-to-pole difference is−.004069215925823, largest fine north/mark+.0018879050536773. Mirror-path diagnostics remain +.00436303555 at the largest signed fine cost, and do not constrain a freely moved mirror arc. These are finite weighted-graph distances, not certified intrinsic distances.
 
 The original9-phase42×30/450-CG and selected91×64/820-CG boundary-energy budgets all returned. Fine own-form bracket≈1.01521; finite trial fields are valid variational fields, but their sampled triangle Hodge coefficients still need true integral/rounding enclosures before any numerical exclusion theorem.
 
-|Fine phase|Area|Relative area discrepancy|Candidate forward energy ratio|Candidate I0 Dirichlet floor|
-|---:|---:|---:|---:|---:|
-|0|40.34608139533953|0|0.9998454796277896|0|
-|0.875|40.26214949398449|0.0020802987168101472|1.001006883726592|0.0010063768194292723|
-|1|40.25081212061786|0.002361301802476401|1.0010405428191345|0.0010400014547479752|
+Fine phase|Area|Relative area discrepancy|Candidate forward energy ratio|Candidate I0 Dirichlet floor
+-:|-:|-:|-:|-:
+0|40.34608139533953|0|0.9998454796277896|0
+0.875|40.26214949398449|0.0020802987168101472|1.001006883726592|0.0010063768194292723
+1|40.25081212061786|0.002361301802476401|1.0010405428191345|0.0010400014547479752
 
 The coarse9-phase largest candidate area discrepancy is.0023620508068849 and energy ratio1.0002483372282622. The actual fine end area is40.25081212061786 versus40.34608139533953 initially; the fine terminal candidate ratio1.0010405428191345 includes all9 frozen full-boundary traces. A fixed-image material map cannot simply erase these invariant deficits. This unchanged corrected budget is complete; its failed first attempt is retained above as an assembly error, not a metric obstruction. Actual new physical shape controls continue from separately identified parents.
 
@@ -236,11 +236,11 @@ The coarse9-phase largest candidate area discrepancy is.0023620508068849 and ene
 
 Original source7ab50a79cb6430e993a91325c08ccee99f7044ee,run48007658815/job147277652605 naturally completed09:08:27 UTC. All6 original cold stages and all3 requested scientific stages returned exit0. No original budget was cancelled or replaced by its later coherent-position successor. The frozen call chain is B.seed→L.run/R.advance for mother refinement, B.seed→M.run/R.advance for the product, and B.seed→M.run→R.advance(...,3).ref→prepare96/64→fit for the film. B.seed compiles the old c3_harmonic_437_case.surface with independent ss/sq/qq slots; it does not use later c3_coherent_hermite_world.make or its true material clock. Thus the following retain every original failure without conferring finite C²-position validity on that old input.
 
-|Stage|Natural end UTC|stdout bytes|SHA256|
-|---|---|---:|---|
-|actual_mother_refine|2026-12-08T09:05:12.059569+00:00|23026|8fe3ef67d90beda6fd50b099ca5507ca4241f9a7b165b782e9771bdf3244d2f0|
-|actual_mother_product|2026-12-08T09:07:02.065411+00:00|24053|75f518f76e4e5c87ea4d373ec948d9a45b293f60007ce3fe4697e34fb4221dbd|
-|actual_three_round_film|2026-12-08T09:08:27.069462+00:00|14947|5d4226da7cf3a7871153c806ac1c5abb92fb80cec1d689000e04676545f3fa96|
+Stage|Natural end UTC|stdout bytes|SHA256
+-|-|-:|-
+actual_mother_refine|2026-12-08T09:05:12.059569+00:00|23026|8fe3ef67d90beda6fd50b099ca5507ca4241f9a7b165b782e9771bdf3244d2f0
+actual_mother_product|2026-12-08T09:07:02.065411+00:00|24053|75f518f76e4e5c87ea4d373ec948d9a45b293f60007ce3fe4697e34fb4221dbd
+actual_three_round_film|2026-12-08T09:08:27.069462+00:00|14947|5d4226da7cf3a7871153c806ac1c5abb92fb80cec1d689000e04676545f3fa96
 
 The3-round mother refinement accepted all3 tested rounds. On72×64 it changes cost.32097203424→.29866158255,Gauss residual peak2.367251411→2.246343026,RMS.5597057781→.540125614,formal rim.026134797→.023762850,formal CD9.98464528→9.992764731,formal sampled D4.94025845845,mark.202584302735D. Several larger fine proposals exceededCD10 and were rejected; their best decreasing cost is not substituted for the retained constrained result. The two full8-step time fits each accepted all8 steps, with independent9-phase64×64 Gauss maxima1.6079139726 initially and1.6053193379 after refinement. Final time-fit maximum formal C3.106552967 at u=.875 and rim mode.06841528129 at1; the last Gauss residual is1.3565703671. These are explicit failures.
 
@@ -248,29 +248,29 @@ The4-round product budget accepted3 and rejected its fourth after all4 requested
 
 The3-round-film stage returned all21 original96×64 cases. The width is.23,all use the same mother reference D0=4.940258458446701,full6210-point material diagnostics and100 minimax iterations. A null blend denotes the separately fitted time correction, not a missing row.
 
-|Phase|Blend|Gram|CD0|Sample support|Reported material fraction|
-|---:|---:|---:|---:|---:|---:|
-|0|0|0|9.96691287944232|0.6890421021711487|1.946216683355647e-17|
-|0.25|0|0.2824404862096215|9.965513643003543|0.6884963078754227|0.077098385546958|
-|0.25|-0.025|0.2944165661644863|10.23904486367178|0.6796211950150842|0.07813036002967866|
-|0.25|0.025|0.2712016648477376|9.894911981133722|0.6950594497932103|0.07421880426169508|
-|0.25|0.08|0.24877588063162648|10.042534169653146|0.6958019103813279|0.06706789655107938|
-|0.25|fitted|0.6189543183859572|18.793715539679894|0.6464172398128611|0.03198950901061425|
-|0.5|0|0.35818751281565964|9.940914302559746|0.6886673325891081|0.12872059399631938|
-|0.5|-0.025|0.3725939253826762|10.236743890416971|0.6685963176474281|0.1347112101079861|
-|0.5|0.025|0.344066561621168|9.865252300146942|0.6997233755092342|0.12775575586855023|
-|0.5|0.08|0.31394570070209166|10.43435534972306|0.7124951197247308|0.1255283332482901|
-|0.5|fitted|1.0905201121759138|49.07825313654482|0.7510118211419843|0.06046394277927791|
-|0.75|0|0.44420340611096687|9.980042702238787|0.6894811176961048|0.18469489217554752|
-|0.75|-0.025|0.4612201239841507|10.11005210575685|0.6683746083317956|0.17221238154225424|
-|0.75|0.025|0.42734679169465695|10.431241937916537|0.6917539682094441|0.17220575421883258|
-|0.75|0.08|0.3911894403287317|12.173770933194856|0.6508272420614287|0.17219846418405915|
-|0.75|fitted|1.492568982113475|66.85518299704579|0.9603215743424929|0.08751410071854032|
-|1|0|0.5075267343813364|9.931781936032456|0.6896250853417392|0.2017263529013755|
-|1|-0.025|0.5187301091769162|10.064699562992173|0.6661646162831264|0.2017303798550161|
-|1|0.025|0.4963648353582035|10.773820708478421|0.6773220752512065|0.20172232595272854|
-|1|0.08|0.47536923332284464|12.877073776687642|0.6168601878889103|0.20171346668328433|
-|1|fitted|1.704968756301976|66.52887033829842|1.025592839360208|0.09820623957538217|
+Phase|Blend|Gram|CD0|Sample support|Reported material fraction
+-:|-:|-:|-:|-:|-:
+0|0|0|9.96691287944232|0.6890421021711487|1.946216683355647e-17
+0.25|0|0.2824404862096215|9.965513643003543|0.6884963078754227|0.077098385546958
+0.25|-0.025|0.2944165661644863|10.23904486367178|0.6796211950150842|0.07813036002967866
+0.25|0.025|0.2712016648477376|9.894911981133722|0.6950594497932103|0.07421880426169508
+0.25|0.08|0.24877588063162648|10.042534169653146|0.6958019103813279|0.06706789655107938
+0.25|fitted|0.6189543183859572|18.793715539679894|0.6464172398128611|0.03198950901061425
+0.5|0|0.35818751281565964|9.940914302559746|0.6886673325891081|0.12872059399631938
+0.5|-0.025|0.3725939253826762|10.236743890416971|0.6685963176474281|0.1347112101079861
+0.5|0.025|0.344066561621168|9.865252300146942|0.6997233755092342|0.12775575586855023
+0.5|0.08|0.31394570070209166|10.43435534972306|0.7124951197247308|0.1255283332482901
+0.5|fitted|1.0905201121759138|49.07825313654482|0.7510118211419843|0.06046394277927791
+0.75|0|0.44420340611096687|9.980042702238787|0.6894811176961048|0.18469489217554752
+0.75|-0.025|0.4612201239841507|10.11005210575685|0.6683746083317956|0.17221238154225424
+0.75|0.025|0.42734679169465695|10.431241937916537|0.6917539682094441|0.17220575421883258
+0.75|0.08|0.3911894403287317|12.173770933194856|0.6508272420614287|0.17219846418405915
+0.75|fitted|1.492568982113475|66.85518299704579|0.9603215743424929|0.08751410071854032
+1|0|0.5075267343813364|9.931781936032456|0.6896250853417392|0.2017263529013755
+1|-0.025|0.5187301091769162|10.064699562992173|0.6661646162831264|0.2017303798550161
+1|0.025|0.4963648353582035|10.773820708478421|0.6773220752512065|0.20172232595272854
+1|0.08|0.47536923332284464|12.877073776687642|0.6168601878889103|0.20171346668328433
+1|fitted|1.704968756301976|66.52887033829842|1.025592839360208|0.09820623957538217
 
 All21 cases retain the original raw north-position gaps:0 at0,.19500947264 at.25,.31615764813 at.5,.33259725694 at.75,.27035711752 at1. The unblended end has material.20172635290D0 and formalCD9.931781936, but Gram.50752673438; fitted time fields worsen its Gram to1.7049687563 andCD66.528870338. Distinct old jets or sampled marks cannot supply the missing coherent C² isometric movie. Together with macro_three,positive_disk,polar_world, this completes every original scientific budget in run48007658815. The actual coherent-body, whole-time and whole-metric successors remain active research.
 

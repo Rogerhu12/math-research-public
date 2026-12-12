@@ -35,11 +35,11 @@ Indeed both signs of $\pm A-pB$ are nonpositive on the grid. At each one's maxim
 
 Native run 48778304572 at 5c197b1c41d3d58aacd8df7b4cec2806e5d87fcd. Use [the source expansion](../scripts/r1998/source.py) with R1966 dependencies, WORD 0, PART waist, SECTION as listed. Keep its spatial discretizations, endpoint chord residuals with weight .64, zero interior chord weight, and soft guards. Use the indicated scale $\eta$ of $v\sqrt{1+(v/\eta)^2}$ in the design objective with fixed seed normalization. Use 119 shoulder and 62 disk radii and 288 full-circle angles for the independent time check.
 
-| Section | R1966 source | $n,k$ | $\eta$ | Accepted | Measured radial, mixed, angular in ppm | Time estimate in ppm |
-|---|---|---|---|---|---|---|
-| 0 | 0 | 8,6 | .000094 | 78 | 247.04,139.76,166.73 | 247.32 |
-| 1 | 0 | 8,1 | .000094 | 78 | 252.11,129.32,167.39 | 252.16 |
-| 2 | 2 | 8,6 | .000130 | 64 | 141.58,69.61,87.66 | 141.66 |
+Section|R1966 source|$n,k$|$\eta$|Accepted|Measured radial, mixed, angular in ppm|Time estimate in ppm
+-|-|-|-|-|-|-
+0|0|8,6|.000094|78|247.04,139.76,166.73|247.32
+1|0|8,1|.000094|78|252.11,129.32,167.39|252.16
+2|2|8,6|.000130|64|141.58,69.61,87.66|141.66
 
 The centered differential checks at step $10^{-8}$ have scaled errors below $2.09\cdot10^{-8}$. All three peaks occur in the radial entry on the disk side of the seam. Their $(t,y)$ are respectively $(1,.983514)$, $(.432710,.989428)$, $(.438795,.958158)$. At the seam itself the corresponding estimated maxima over the entries are 100.13, 104.48 and 45.82 ppm. Improving just the boundary data would leave substantial interior error. The last film has sampled initial diameter 3.29768 and the two marked half-chords 1.33349983 and .66650020. This is separate from a continuum diameter or tube proof. These designs do not demonstrate fixed-metric refinement. The degree-ten section of the same run is separate from the three degree-eight comparisons.
 

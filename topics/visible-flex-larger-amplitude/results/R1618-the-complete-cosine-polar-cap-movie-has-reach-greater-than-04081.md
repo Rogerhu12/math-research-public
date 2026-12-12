@@ -70,15 +70,15 @@ $$
 $$
 All entries except $N$ are given by $g$ and the boundary height. The outward conormal enclosure therefore bounds the complete tangent defect and both affine support comparisons.
 
-| Full amplitude interval | Upper $E$ | Upper boundary $T$ |
-|---|---:|---:|
-| $[0,.08]$ | .040965 | 1.900861 |
-| $[.08,.16]$ | .057880 | 2.033227 |
-| $[.16,.24]$ | .072815 | 2.205821 |
-| $[.24,.28]$ | .078935 | 2.303880 |
-| $[.28,.32]$ | .085263 | 2.418797 |
-| $[.32,.331]$ | .086500 | 2.448285 |
-| $[.331,.332]$ | .086635 | 2.450063 |
+Full amplitude interval|Upper $E$|Upper boundary $T$
+-|-:|-:
+$[0,.08]$|.040965|1.900861
+$[.08,.16]$|.057880|2.033227
+$[.16,.24]$|.072815|2.205821
+$[.24,.28]$|.078935|2.303880
+$[.28,.32]$|.085263|2.418797
+$[.32,.331]$|.086500|2.448285
+$[.331,.332]$|.086635|2.450063
 
 The native directed run uses 24 closed time intervals and 192 closed quarter-boundary segments per row. The two mirror symmetries cover the entire physical boundary. Every box has $h_{ss}>.4927946$; none has a crossed comparison interval. The whole closed-turning integral contains $2\pi$ in all 168 time intervals. The R1614 intrinsic maximum principle moves the trace bound from the boundary to the full cap including the pole. Its geodesic reach criterion applies because the projected domain is convex, the inward material boundary curvature is positive, and $Z\ge\sqrt{.561914}>2/\pi$. This gives $\operatorname{reach}\ge1/2.450063>.4081$ for the entire continuous path. These are true spatial cap shapes for the unchanged full metric.
 
@@ -113,11 +113,11 @@ In particular $\max_{|\sigma|\le R}h_\sigma(k)=\max_q[k\cdot F_{\rm rim}(q)+R|k\
 
 The support identity applies to the entire two-parameter family. The following numerical bounds use the two material mirror axes of the cosine subfamily and already apply at every cosine amplitude. The pole is vertically below the origin in this convex-height convention, the two material vertical mirror planes are the coordinate planes, and the mean prescribed rim height is zero. Each row encloses the entire indicated physical offset disk:
  
-| Offset $\sigma$ | Upper horizontal distance to the pole axis | Upper signed height $w-H_b+\sigma n_z$ |
-|---:|---:|---:|
-| $-.329$ | 1.182127 | $-.199558$ |
-| $0$ | .999129 | .047065 |
-| $+.329$ | .842651 | .293737 |
+Offset $\sigma$|Upper horizontal distance to the pole axis|Upper signed height $w-H_b+\sigma n_z$
+-:|-:|-:
+$-.329$|1.182127|$-.199558$
+$0$|.999129|.047065
+$+.329$|.842651|.293737
 
 The radius bound uses the exact support identity in every horizontal direction; equivalently no horizontal linear functional has an interior maximum on an offset disk. The upper height uses $k=e_z$. For sharper directional comparisons, the retained source bounds both mirror-axis supports and the diagonal on each time interval, and encloses every azimuth of a quadrant. For example, on $[.331,.332]$ the $+.329$ layer has first-axis support in $[.8309437,.8424922]$, second-axis support in $[.7339842,.7457647]$ and positive diagonal support in $[.7800551,.7982641]$.
 

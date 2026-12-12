@@ -11,12 +11,12 @@ The outward orientation is the one used in R1751. The intermediate $Z_b$ are imm
 
 The producer evaluates the displayed response directly, avoiding subtraction of the two much larger total curvatures. Three Gauss nodes integrate in $b$, the angular quadrature is periodic, and Simpson integration uses positive $y$ and equatorial reflection. The $(y,q)$ grids are $(129,96),(257,192),(513,384)$. The final values below are diagnostics on the chosen finite meridians.
 
-| $s$ | $e_2$ | $\Delta I/(2e_8)$ | $\Delta I$ |
-|---|---:|---:|---:|
-| .12 | .323 | -.05140265159 | $-3.5981856113\,10^{-6}$ |
-| .12 | .330 | -.05552131177 | $-3.8864918236\,10^{-6}$ |
-| .32 | .323 | -.05334178142 | $-3.7339246997\,10^{-6}$ |
-| .32 | .330 | -.05760535242 | $-4.0323746693\,10^{-6}$ |
+$s$|$e_2$|$\Delta I/(2e_8)$|$\Delta I$
+-|-:|-:|-:
+.12|.323|-.05140265159|$-3.5981856113\,10^{-6}$
+.12|.330|-.05552131177|$-3.8864918236\,10^{-6}$
+.32|.323|-.05334178142|$-3.7339246997\,10^{-6}$
+.32|.330|-.05760535242|$-4.0323746693\,10^{-6}$
 
 ## Changing the response without dividing at the higher-mode nodes
 
@@ -35,7 +35,7 @@ Each $s$ takes both $b=e^{-(y/w)^2}$ and $b=(y/w)^2e^{-(y/w)^2}$, widths $.23,.4
 
 Reproduce using [mean_curvature_balance.py](../scripts/r1755/mean_curvature_balance.py) with [deformed_two_eight_geometry.py](../scripts/r1739/deformed_two_eight_geometry.py) on the import path. Original run 48706638367. Each word writes mean_curvature_balance.json with the diagnostics, all sampled settings and bracket list.
 
-| I_BALANCE | Job | SHA-256 of mean_curvature_balance.json |
-|---|---:|---|
-| narrow | 149719366169 | 18dd14d4958586ec087ae0fd2b2290f23f429efbd421253b7e13e27a738a35e9 |
-| middle | 149719365988 | aefab305f4d018952d4e088fd58f0315519573a8c0010f921e544939a54da2f1 |
+I_BALANCE|Job|SHA-256 of mean_curvature_balance.json
+-|-:|-
+narrow|149719366169|18dd14d4958586ec087ae0fd2b2290f23f429efbd421253b7e13e27a738a35e9
+middle|149719365988|aefab305f4d018952d4e088fd58f0315519573a8c0010f921e544939a54da2f1

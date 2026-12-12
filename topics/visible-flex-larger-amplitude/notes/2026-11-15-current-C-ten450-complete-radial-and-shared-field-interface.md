@@ -6,10 +6,10 @@
 
 ## 1. 两个最终运行文件
 
-|文件|bytes|SHA-256|Git blob|
-|---|---:|---|---|
-|[geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs)|23039|5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568|94d02ecfdd27c31fa4948f1919244167bab4ecde|
-|[geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py)|48583|6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3|afffa5d69e2ee69c9574300850c5fc6ff42530db|
+文件|bytes|SHA-256|Git blob
+-|-:|-|-
+[geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs)|23039|5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568|94d02ecfdd27c31fa4948f1919244167bab4ecde
+[geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py)|48583|6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3|afffa5d69e2ee69c9574300850c5fc6ff42530db
 
 两个源各自要求 GITHUB_ACTIONS=true 及 GITHUB_REPOSITORY=Rogerhu12/math-research-public。源码读取、文字差异与身份已准备；没有本地 import、AST、编译或科学执行记录。公开 Actions 自己负责相应实际运行及必要结果读回。本文不预填尚未产生的 request/run。
 
@@ -41,17 +41,17 @@ R409 额外执行 root、RK、FFT 和新字段构造。这是新的科学重放�
 
 同一模块也导出 async produce(spec)。spec 的实际字段如下：
 
-|字段|含义|
-|---|---|
-|schema|current-C-ten450-complete-radial-Cartesian-readout-v1-input-v1|
-|computations|此次真实 checkout 的 computations 目录|
-|source_topic|恢复后的 visible-flexible-closed-surface topic 根，内含原 repro/source-root|
-|checkpoint_directory|真450的 R400 checkpoint 目录|
-|checkpoint_sha256|实际 checkpoint.json SHA-256|
-|geometry_directory|这次最终原生响应实际使用的完整当前 C geometry 目录|
-|out|尚不存在的本 job 自有 RUNNER_TEMP 子目录|
-|budget_seconds|显式有限正数，入口开始计时|
-|free_bytes_reserve|显式非负安全整数，按实际 out 文件系统检查|
+字段|含义
+-|-
+schema|current-C-ten450-complete-radial-Cartesian-readout-v1-input-v1
+computations|此次真实 checkout 的 computations 目录
+source_topic|恢复后的 visible-flexible-closed-surface topic 根，内含原 repro/source-root
+checkpoint_directory|真450的 R400 checkpoint 目录
+checkpoint_sha256|实际 checkpoint.json SHA-256
+geometry_directory|这次最终原生响应实际使用的完整当前 C geometry 目录
+out|尚不存在的本 job 自有 RUNNER_TEMP 子目录
+budget_seconds|显式有限正数，入口开始计时
+free_bytes_reserve|显式非负安全整数，按实际 out 文件系统检查
 
 本源不为 future field 选择 steps、cuff、cap_height、W 或任何门值。读取步骤数来自真实 config，全部 576 stage 都使用它。
 
@@ -74,14 +74,14 @@ worker 不硬锁到旧179名字。代码在实际 config.source_sha256 中找到
 
 重要临时文件：
 
-|文件|内容|
-|---|---|
-|result.json|完整/partial 状态、所有身份、计数与 pending|
-|complete.json|仅全部阶段成功后形成；全部节点描述、两个均值锚与完整源关系|
-|nodes/node-*.f64le.gz|每节点全部角点十二列原字词|
-|complete-radial-nodes.jsonl|每个已提交节点的完整描述与原 domain 读数|
-|actual-stage-replay.jsonl|所有阶段返回、原均值增量、内点 x+h/next-grid 字词关联|
-|loadGeometry 自有记录|该实际 geometry 的使用与观测信息|
+文件|内容
+-|-
+result.json|完整/partial 状态、所有身份、计数与 pending
+complete.json|仅全部阶段成功后形成；全部节点描述、两个均值锚与完整源关系
+nodes/node-*.f64le.gz|每节点全部角点十二列原字词
+complete-radial-nodes.jsonl|每个已提交节点的完整描述与原 domain 读数
+actual-stage-replay.jsonl|所有阶段返回、原均值增量、内点 x+h/next-grid 字词关联
+loadGeometry 自有记录|该实际 geometry 的使用与观测信息
 
 原两个均值分别以实际完整增量从内端反向累加。内点使用同一 stage 中的实际均值返回加对应内端锚。反向加法顺序只定义新读数，不承诺逐词等于父 reduction。未回完整均值时不能构造完整新背景。
 
@@ -107,18 +107,18 @@ prepare(args) 是同一科学 API。绑定/setup 异常可由 CLI 写入实际 w
 
 计划只有下列必需结构。实际参数尚未给定；本接口不生成假计划：
 
-|计划字段|要求|
-|---|---|
-|schema|R409-current-C-ten450-shared-field-plan-input-v1|
-|checkpoint_sha256|同一个真450 checkpoint|
-|cuff|显式有限 binary64 数，严格大于零|
-|cut_correction_width|显式有限 binary64 正数 W|
-|cap_height|任意显式有限 binary64 高度 H，不要求 H>0|
-|fixed_cap.markers|完整列表；可为空，但不能默删原已指定 marker|
-|markers[].upper|严格 bool，指定实际帽|
-|markers[].center|两个有限 binary64 Cartesian 坐标|
-|markers[].radius|正的有限 binary64 半径|
-|markers[].height|有限 binary64 bump 高度|
+计划字段|要求
+-|-
+schema|R409-current-C-ten450-shared-field-plan-input-v1
+checkpoint_sha256|同一个真450 checkpoint
+cuff|显式有限 binary64 数，严格大于零
+cut_correction_width|显式有限 binary64 正数 W
+cap_height|任意显式有限 binary64 高度 H，不要求 H>0
+fixed_cap.markers|完整列表；可为空，但不能默删原已指定 marker
+markers[].upper|严格 bool，指定实际帽
+markers[].center|两个有限 binary64 Cartesian 坐标
+markers[].radius|正的有限 binary64 半径
+markers[].height|有限 binary64 bump 高度
 
 准确字词检查 $0<cuff<rFar<cut-W<cut$。每个 marker 支撑必须严格在 cuff 圆盘内部；半径与中心平方条件都按字词提升的有理数比较。不是仅检查中心落在帽内。
 
@@ -132,16 +132,16 @@ R249 入口投影只改第一个节点的原三个块；完整 correction witnes
 
 临时输出：
 
-|文件/目录|内容|
-|---|---|
-|coefficients/node-*.c128le|每节点完整 binary64 复系数原字词|
-|node-coefficient-identities.jsonl|所有已提交 coefficient 描述|
-|radial-definition.json|完整径向节点顺序、全部 coefficient、原重放身份及定义范围|
-|plan.json|独立 R409 plan、全切口/相位/配准和新 loader guard|
-|assembly.json|全场来源、反射/均值/入口/帽及明确未付几何责任|
-|shared-background.json|准确有理 B 节点、系数及原差值包围|
-|target-contract.json|原连续十 DAG 与模型 C 目标，不是 B′ 目标|
-|result.json|所有文件 bytes/SHA、完整或 partial、source/run/field 关系|
+文件/目录|内容
+-|-
+coefficients/node-*.c128le|每节点完整 binary64 复系数原字词
+node-coefficient-identities.jsonl|所有已提交 coefficient 描述
+radial-definition.json|完整径向节点顺序、全部 coefficient、原重放身份及定义范围
+plan.json|独立 R409 plan、全切口/相位/配准和新 loader guard
+assembly.json|全场来源、反射/均值/入口/帽及明确未付几何责任
+shared-background.json|准确有理 B 节点、系数及原差值包围
+target-contract.json|原连续十 DAG 与模型 C 目标，不是 B′ 目标
+result.json|所有文件 bytes/SHA、完整或 partial、source/run/field 关系
 
 背景以新 RK 大均值和当前 w/wr 字词为定义数据，加明确 cuff 节点 (H,0,0)。小均值保留在扰动 Fourier 的竖直零模态中；两均值没有合并后丢失责任。完整全角 patch 使用保存的真实 prefix 全338节点，不只匹配 2048 个点。
 
@@ -157,15 +157,15 @@ guard 路径固定为：
 
 返回次序是：
 
-|位置|变量|实际含义|
-|---:|---|---|
-|0|paths|radial/plan/assembly/background/target 的实际文件路径及已核成员|
-|1|plan|独立 R409 plan；完整 phase_rule、所有径向/帽与 guard|
-|2|assembly|新完整有限表达、配准、均值、入口投影及未付责任|
-|3|target|新 target-contract 对象；不是旧 stored 几何表|
-|4|saved|已作本次 R249 投影的 ContinuousTenSavedPrefix|
-|5|A|CurrentSharedAssembly，拥有同一个 saved/tail/B/plan|
-|6|bindings|完整 current target、真450、全部源及 payload 关系|
+位置|变量|实际含义
+-:|-|-
+0|paths|radial/plan/assembly/background/target 的实际文件路径及已核成员
+1|plan|独立 R409 plan；完整 phase_rule、所有径向/帽与 guard
+2|assembly|新完整有限表达、配准、均值、入口投影及未付责任
+3|target|新 target-contract 对象；不是旧 stored 几何表
+4|saved|已作本次 R249 投影的 ContinuousTenSavedPrefix
+5|A|CurrentSharedAssembly，拥有同一个 saved/tail/B/plan
+6|bindings|完整 current target、真450、全部源及 payload 关系
 
 loader 会重新加载 R400 prefix、执行原 DDY 路径并重复准确入口构造，再核完整 prefix definition 身份。因此它不是单纯文件读回；再次执行也属于 Actions 科学范围。跨环境重建若改变定义字词，不能以“数值近似”放行。它不会调用旧几何 loader 作为备用。
 
@@ -203,18 +203,18 @@ target.complete_current_ten_target 逐字段保同真450目标。前缀在数值
 
 下面列直接固定边。表中 SHA 是代码约束，未来 workflow 应从真实 checkout 按这些版本准备，不能从相近文件名选择。
 
-|依赖|SHA-256|
-|---|---|
-|geometry_20261115_continuous_ten_frozen450_saved_prefix.py|1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520|
-|geometry_20261115_continuous_ten_frozen450_checkpoint.py|43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae|
-|geometry_20261115_continuous_ten_same_metric_profile.py|3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6|
-|geometry_20261114_shared_background_normal_form.py|da4a0b5004ef8466119025d8e39e23ffb0366a5367e6761c8321299aeb19c3f9|
-|geometry_20261114_inlet_parity_normal_form.py|ce5f287c1de870b6bf71d1650d6942e23fd2bdd23a25af72ec5b637599a97410|
-|geometry_20261115_shared_active_interval_balls.py|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|
-|geometry_20261114_large_core_saved_prefix.py|51eab8cdc878e22ad2c57bab129b1ef31463799596fcc40399fd8b0714ccbea0|
-|geometry_20261115_current_C_general_robin_native.mjs|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|
-|exact_20261114_tail_capacity_loader.mjs|07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395|
-|原 source_topic 内 f6tail_relative_development.mjs|90878cc529bb842743602547d997922de69c8e8966a9fd08ea8a353be1d1ff6e|
+依赖|SHA-256
+-|-
+geometry_20261115_continuous_ten_frozen450_saved_prefix.py|1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520
+geometry_20261115_continuous_ten_frozen450_checkpoint.py|43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae
+geometry_20261115_continuous_ten_same_metric_profile.py|3bc68fa42cdf186bb21c29db331e1790923ca2ed33d4d5bf0905dbf68e938ad6
+geometry_20261114_shared_background_normal_form.py|da4a0b5004ef8466119025d8e39e23ffb0366a5367e6761c8321299aeb19c3f9
+geometry_20261114_inlet_parity_normal_form.py|ce5f287c1de870b6bf71d1650d6942e23fd2bdd23a25af72ec5b637599a97410
+geometry_20261115_shared_active_interval_balls.py|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b
+geometry_20261114_large_core_saved_prefix.py|51eab8cdc878e22ad2c57bab129b1ef31463799596fcc40399fd8b0714ccbea0
+geometry_20261115_current_C_general_robin_native.mjs|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349
+exact_20261114_tail_capacity_loader.mjs|07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395
+原 source_topic 内 f6tail_relative_development.mjs|90878cc529bb842743602547d997922de69c8e8966a9fd08ea8a353be1d1ff6e
 
 最后一项的准确相对路径为 repro/source-root/topics/large-amplitude-twist-flex/scripts/f6tail_relative_development.mjs。
 

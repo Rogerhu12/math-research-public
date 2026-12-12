@@ -8,11 +8,11 @@ The middle has $T=3/4$, $a=\sqrt{10/21}$, $A=13/21$, $r(0)=r_X(0)=1$ before the 
 
 Each new right end had a positive plateau amplitude sequence $c_0 2^{-n}(1+n)^{-p}$, a wider shoulder and a changed ratio of high to low impedance. Terminal cuts used depths 12/24/48, with 28/44/72 integration steps per piece. Each proposed pair of entrance amplitudes was set by the actual mode accelerations on its first twelve natural cells. Three distinct 40-evaluation fits aimed at both phase directions and both logarithmic amplitudes, followed by seven independent full physical difference-Jacobian corrections and the 4101-station radial audit. The two incident modes were then propagated into the actual first cell. Twelve projected natural cells were measured separately. The sums of the finite fields were tested at both signs and amplitudes .025 and .08, as well as the two single modes at .025 and the reference.
 
-| Join and final radii | Four held-out errors (two sine differences, then two log amplitudes) | Bridge Gram at +.025 | Genuine first-cell Gram at +.025 | Genuine first-cell curvature at +.025 |
-|---|---|---:|---:|---:|
-| 1.52, 2.22 | .00695, .00655, 5.459, 5.715 | .21311 | 395931 | 1244.44 |
-| 1.74, 2.65 | −.04876, .00837, 4.941, 5.282 | .08937 | 337725 | 1195.67 |
-| 1.60, 2.55 | −.05808, .00896, 5.209, 7.203 | 3.28590 | 129908285 | 518.77 |
-| 2.02, 3.05 | −.13680, .01337, 4.381, 4.933 | .04943 | 3057116 | 1322.79 |
+Join and final radii|Four held-out errors (two sine differences, then two log amplitudes)|Bridge Gram at +.025|Genuine first-cell Gram at +.025|Genuine first-cell curvature at +.025
+-|-|-:|-:|-:
+1.52, 2.22|.00695, .00655, 5.459, 5.715|.21311|395931|1244.44
+1.74, 2.65|−.04876, .00837, 4.941, 5.282|.08937|337725|1195.67
+1.60, 2.55|−.05808, .00896, 5.209, 7.203|3.28590|129908285|518.77
+2.02, 3.05|−.13680, .01337, 4.381, 4.933|.04943|3057116|1322.79
 
 The broadest word reduced its bridge curvature to 7.398 at +.025, but its Cauchy data missed the two natural amplitudes and directions. The four positive reference ends reached sampled curvatures 4.283, 3.107, 3.535 and 3.850 over their first twelve cells. Neither those reference measurements nor any isolated bridge value verifies one complete physical same-metric disk, its closed-body diameter, or its signed tube over a finite material motion.

@@ -12,13 +12,13 @@ actual191（run43766271165/source7891ee252147194137c2a933b6407a7c2c0ac19f）已�
 
 ## 2. 五件运行文件与来源闭包
 
-| 目标路径 | bytes | SHA256 |
-|---|---:|---|
-| computations/root_20261115_thirty_nine_necessary_chain_readout.py | 62855 | `abf42d92c980566e20a4c8a7fbd90976669240bf8cc8bed06d3b6e1705fa79b8` |
-| computations/geometry_20261115_thirty_nine_necessary_batches.py | 29611 | `68d53286565c892cdcebd131fb73c2c32b25d6ff865a6da706bec03dbfdbe8e5` |
-| computations/public-thirty-nine-necessary-model-recipe.json | 31236 | `2b9c71c067dfb8a7ff9fcd7111e4eff884a68e197504c38e14b128b6ecb8692f` |
-| computations/public-thirty-nine-necessary-batch-request.json | 13428 | `305088672e8eeccb46e48931b87f5a55b9ed41ccc9b8f19d958b71711b7e1ad9` |
-| .github/workflows/visible-larger-public-thirty-nine-necessary-batches.yml | 13285 | `0de9e7174a2f291481583c91f76f8f43c9aa951e2515617358d8b6e9af8d4536` |
+目标路径|bytes|SHA256
+-|-:|-
+computations/root_20261115_thirty_nine_necessary_chain_readout.py|62855|`abf42d92c980566e20a4c8a7fbd90976669240bf8cc8bed06d3b6e1705fa79b8`
+computations/geometry_20261115_thirty_nine_necessary_batches.py|29611|`68d53286565c892cdcebd131fb73c2c32b25d6ff865a6da706bec03dbfdbe8e5`
+computations/public-thirty-nine-necessary-model-recipe.json|31236|`2b9c71c067dfb8a7ff9fcd7111e4eff884a68e197504c38e14b128b6ecb8692f`
+computations/public-thirty-nine-necessary-batch-request.json|13428|`305088672e8eeccb46e48931b87f5a55b9ed41ccc9b8f19d958b71711b7e1ad9`
+.github/workflows/visible-larger-public-thirty-nine-necessary-batches.yml|13285|`0de9e7174a2f291481583c91f76f8f43c9aa951e2515617358d8b6e9af8d4536`
 
 表中 computations 均相对 `topics/visible-flex-larger-amplitude/`，workflow 相对仓库根。
 
@@ -117,12 +117,12 @@ python -u <comp>/root_20261115_thirty_nine_necessary_chain_readout.py
 
 与actual191的完整临时源差异：
 
-| 差异 | bytes | SHA256 |
-|---|---:|---|
-| 两核心源 | 48448 | `1667d64525c185b6f8a95533b1c284cc9b6af205f1ce0bbb9ec7047bc1bdce71` |
-| recipe | 5839 | `e3ac01f813fc938ba36cf7cdd8bf6d6946fb34b143360138c6eb98b33f0a376c` |
-| request | 6403 | `095a4b557b42741d1d347f1874ad97e91241768d7765f63087e54957fc7ae3b6` |
-| workflow | 13723 | `d76afc29fecf2da1219c962dcb4f8129cba2f61ed4c85ed2f598a988b71b683f` |
+差异|bytes|SHA256
+-|-:|-
+两核心源|48448|`1667d64525c185b6f8a95533b1c284cc9b6af205f1ce0bbb9ec7047bc1bdce71`
+recipe|5839|`e3ac01f813fc938ba36cf7cdd8bf6d6946fb34b143360138c6eb98b33f0a376c`
+request|6403|`095a4b557b42741d1d347f1874ad97e91241768d7765f63087e54957fc7ae3b6`
+workflow|13723|`d76afc29fecf2da1219c962dcb4f8129cba2f61ed4c85ed2f598a988b71b683f`
 
 这些差异和纯文本身份回执可从公开源码再生，不属于需要永久保存的大数据。已在本地做的只有完整源码阅读、字符串修订和SHA/JSON字段身份检查；未做本地AST/编译/科学/fixture。原104pin、三参数来源、query/spec/gap/完整模型flags逐项文本核同。reader/worker/report的200guard与独立namespace一致。
 

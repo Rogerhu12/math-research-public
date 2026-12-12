@@ -9,14 +9,14 @@
 
 topic前缀是 `topics/visible-flex-larger-amplitude/`。只发布下列正常源码、计划、请求和文档；展开view、完整diff和交接manifest不入Git。
 
-|路径|B|完整SHA256|
-|---|---:|---|
-|computations/root_20261116_live128_paired_cache225_source_views.py|22915|b30d418965454b63d5a0e8f6bc50277e38849e959e24ec92552bc722ec83a3ce|
-|notes/r527-live128-paired-cache225-complete-source-plan.json|55391|6e8109e64bafb6e78428298ccc25a5b4d71df29c0b224b0ea20076da006dd1c6|
-|computations/public-live128-paired-cache-original-full112-FD-fullDN-request.json|64734|42fe3eff48338d540707c690d6aadd0cfdfeaa278a1145b1db885bea9df37285|
-|根路径 .github/workflows/visible-larger-public-live128-paired-cache-original-fullDN.yml|18518|5ed7a2c3fd2fdab0d2fe02aeb050a07e3bfe8f3344b23ba3bd16f7573b274d53|
-|results/R527-live128-paired-stage-and-radial-cache-complete-chain.md（同日行序勘误后）|18998|2028212ff18f560383c6bc4f71fb17a2ea66898d8d5d3d50a903cfe31f166b52|
-|本接口|最终manifest给真实完整身份|不在自身嵌入自身SHA|
+路径|B|完整SHA256
+-|-:|-
+computations/root_20261116_live128_paired_cache225_source_views.py|22915|b30d418965454b63d5a0e8f6bc50277e38849e959e24ec92552bc722ec83a3ce
+notes/r527-live128-paired-cache225-complete-source-plan.json|55391|6e8109e64bafb6e78428298ccc25a5b4d71df29c0b224b0ea20076da006dd1c6
+computations/public-live128-paired-cache-original-full112-FD-fullDN-request.json|64734|42fe3eff48338d540707c690d6aadd0cfdfeaa278a1145b1db885bea9df37285
+根路径 .github/workflows/visible-larger-public-live128-paired-cache-original-fullDN.yml|18518|5ed7a2c3fd2fdab0d2fe02aeb050a07e3bfe8f3344b23ba3bd16f7573b274d53
+results/R527-live128-paired-stage-and-radial-cache-complete-chain.md（同日行序勘误后）|18998|2028212ff18f560383c6bc4f71fb17a2ea66898d8d5d3d50a903cfe31f166b52
+本接口|最终manifest给真实完整身份|不在自身嵌入自身SHA
 
 固定原221请求54884 B / `0fa9fe29153913252fd569cb2b99711c85b0afe72d8bc576adf629bd3e3f789e`，来源 `8b352f90b97f7c340a2fbebbb11c19080d9a5e08`。R515发布 `02320c3a035d03c31c4e1fada1d19d9661bf7179`；R518发布 `bfe02a5249db7c01665fef163034d436d66ebdbd`；R522发布 `3514dfb8333ec3d42cf62ba6165c0f799dd3bf6f`。
 
@@ -24,20 +24,20 @@ R522正式component是33416 B/`93ecdd83…`，不是旧33207 B draft。原R518�
 
 ## 2. 当前 schema、目录和计数
 
-|对象|当前准确值|
-|---|---|
-|请求schema|`public-live128-paired-cache-original-full112-FD-fullDN-request-v1`|
-|request_number|225|
-|科学namespace|`RUNNER_TEMP/visible-live128-paired-cache225`|
-|源准备metadata目录|`RUNNER_TEMP/request225-source-preparation`|
-|源准备schema|`R527-live128-paired-cache-source-view-preparation-v1`|
-|来源计划schema|`R527-live128-paired-cache-complete-source-plan-v1`|
-|client policy|`R527-current-H-live128-paired-cache-client-policy-v1`|
-|owned runtime|`R527-live128-paired-cache-original-full112-owned-procedure-v1`|
-|科学necessary schema|`R527-live128-paired-cache-original-full112-necessary-v1`|
-|原唯一deadline schema|`R493-original-full112-live128-job-deadline-v1`，由当前真实225源写|
-|科学necessary文件|`RUNNER_TEMP/visible-live128-paired-cache225-necessary.json`|
-|源necessary文件|`RUNNER_TEMP/request225-source-necessary.json`|
+对象|当前准确值
+-|-
+请求schema|`public-live128-paired-cache-original-full112-FD-fullDN-request-v1`
+request_number|225
+科学namespace|`RUNNER_TEMP/visible-live128-paired-cache225`
+源准备metadata目录|`RUNNER_TEMP/request225-source-preparation`
+源准备schema|`R527-live128-paired-cache-source-view-preparation-v1`
+来源计划schema|`R527-live128-paired-cache-complete-source-plan-v1`
+client policy|`R527-current-H-live128-paired-cache-client-policy-v1`
+owned runtime|`R527-live128-paired-cache-original-full112-owned-procedure-v1`
+科学necessary schema|`R527-live128-paired-cache-original-full112-necessary-v1`
+原唯一deadline schema|`R493-original-full112-live128-job-deadline-v1`，由当前真实225源写
+科学necessary文件|`RUNNER_TEMP/visible-live128-paired-cache225-necessary.json`
+源necessary文件|`RUNNER_TEMP/request225-source-necessary.json`
 
 原336public项逐值保留；6新增public形成342；实际3个R522与11个R527输出形成14；最终source map356。`generated_source_sha256` 仅列14个实际输出。原request内旧source_contract作为 `inherited_frozen221_source_contract` 完整保留，历史336/219/221说明不是当前文件计数。
 
@@ -79,22 +79,22 @@ source准备失败不产生科学成功receipt；当前phase、原错误及已�
 
 下表是本次真实生成的全集合；不另外提交这些展开文件。原R522三份保持其已发表计划输出字节。
 
-|role / basename|B|SHA256|
-|---|---:|---|
-|operator / `geometry_20261116_native_paired_digit_operator_trace128.hpp`|29617|082d5a1fdd900071fb1cc008304c5a4c97bce92b173851bda1514ec1682eb7be|
-|stage / `geometry_20261116_native_paired_digit_stage128.cpp`|12880|49a7e226eadc7748d5d2b3f94119c2e4dd7024348e6878c673e73b1a33db3b55|
-|components / `geometry_20261116_live128_paired_digit_final_components.py`|33416|93ecdd833922f833bdb50a8f264bc5db1913f5ce16dbb0cb4f7fbc7d285070f1|
-|owner / `geometry_20261116_live128_paired_cache225_same_call_owner.py`|18905|a587dd6833532c60296ed40ce105d9c190717071e8d6fb3e137f79a27d9209be|
-|assembly / `geometry_20261116_live128_paired_cache225_response_assembly.py`|28613|5fa469847019a8fdaf040245a93ff6a447da13ecda468fc6285f90e2c096504c|
-|system / `exact_20261116_live128_paired_cache225_current576_system.py`|29007|6158c460dc9abd7ea153a0b2708decdf1378f8b0a79e46bbe947d4d8b59074f6|
-|qr / `exact_20261116_live128_paired_cache225_current576_chain_qr.py`|21846|9e393cd970554e48203f80f86d6734a74ba67ff7bfa51964cbd5ff9d4450b48c|
-|pipeline / `geometry_20261116_live128_paired_cache225_call_pipeline.py`|19356|c01aae5614d00c746c671eb98abcdc6ab90aa39366e8c0a7d3b5da3ed83fd515|
-|call / `geometry_20261116_live128_paired_cache225_current_call.mjs`|34385|c9f83fd2f1db33c66dae653291bf48db7e2cfe3a8f5f87b4ba01b92d6626eb50|
-|worker / `geometry_20261116_live128_paired_cache225_worker.mjs`|8183|0be16b9bbfd1635c5bc0155f45b222534486c5491e1e6c14b32ad8e605ffb2bf|
-|client / `geometry_20261116_live128_paired_cache225_tail_client.py`|32147|cfcc205cf0c291dc6a4dfd280a4c60f67f1d84062761e68c62117714867cb328|
-|fulldn / `geometry_20261116_live128_paired_cache225_original_full_dn.py`|37222|4c5c0c0dab7fe1b96dc4065acc4c027ea872fedbf6b4f750f462cb0af6ee3aca|
-|runner / `geometry_20261116_live128_paired_cache225_owned_run.py`|38997|9e3d7508cfd771e34003e6056020b316cd227f92154280a449226d415f86f400|
-|reader / `root_20261116_live128_paired_cache225_necessary.py`|41304|85631e35dc9f8f3e2ce5b19a05e8b540ee802b2e8c9e6b3cb01cb3c730cbe8e3|
+role / basename|B|SHA256
+-|-:|-
+operator / `geometry_20261116_native_paired_digit_operator_trace128.hpp`|29617|082d5a1fdd900071fb1cc008304c5a4c97bce92b173851bda1514ec1682eb7be
+stage / `geometry_20261116_native_paired_digit_stage128.cpp`|12880|49a7e226eadc7748d5d2b3f94119c2e4dd7024348e6878c673e73b1a33db3b55
+components / `geometry_20261116_live128_paired_digit_final_components.py`|33416|93ecdd833922f833bdb50a8f264bc5db1913f5ce16dbb0cb4f7fbc7d285070f1
+owner / `geometry_20261116_live128_paired_cache225_same_call_owner.py`|18905|a587dd6833532c60296ed40ce105d9c190717071e8d6fb3e137f79a27d9209be
+assembly / `geometry_20261116_live128_paired_cache225_response_assembly.py`|28613|5fa469847019a8fdaf040245a93ff6a447da13ecda468fc6285f90e2c096504c
+system / `exact_20261116_live128_paired_cache225_current576_system.py`|29007|6158c460dc9abd7ea153a0b2708decdf1378f8b0a79e46bbe947d4d8b59074f6
+qr / `exact_20261116_live128_paired_cache225_current576_chain_qr.py`|21846|9e393cd970554e48203f80f86d6734a74ba67ff7bfa51964cbd5ff9d4450b48c
+pipeline / `geometry_20261116_live128_paired_cache225_call_pipeline.py`|19356|c01aae5614d00c746c671eb98abcdc6ab90aa39366e8c0a7d3b5da3ed83fd515
+call / `geometry_20261116_live128_paired_cache225_current_call.mjs`|34385|c9f83fd2f1db33c66dae653291bf48db7e2cfe3a8f5f87b4ba01b92d6626eb50
+worker / `geometry_20261116_live128_paired_cache225_worker.mjs`|8183|0be16b9bbfd1635c5bc0155f45b222534486c5491e1e6c14b32ad8e605ffb2bf
+client / `geometry_20261116_live128_paired_cache225_tail_client.py`|32147|cfcc205cf0c291dc6a4dfd280a4c60f67f1d84062761e68c62117714867cb328
+fulldn / `geometry_20261116_live128_paired_cache225_original_full_dn.py`|37222|4c5c0c0dab7fe1b96dc4065acc4c027ea872fedbf6b4f750f462cb0af6ee3aca
+runner / `geometry_20261116_live128_paired_cache225_owned_run.py`|38997|9e3d7508cfd771e34003e6056020b316cd227f92154280a449226d415f86f400
+reader / `root_20261116_live128_paired_cache225_necessary.py`|41304|85631e35dc9f8f3e2ce5b19a05e8b540ee802b2e8c9e6b3cb01cb3c730cbe8e3
 
 source map中的全部原336、6newpublic、14actual没有重名。新client下层31项包括原18项、8新lower views、R515两公开源及R522operator/stage/kernel3项。新fullDN保所有原祖先literal keys，同时将真实client、worker、pipeline、owner、assembly/system/QR/component指向本表当前源。
 
@@ -104,14 +104,14 @@ owner私有engineering文本39152 B / `ea97b5f7abf5842acf2d74907ab361fff1002a7f8
 
 原六份输入完整字典与221逐对象相同，Git来源commit均为 `8bd267107cc8710d371f3b62c02986655ac965b0`：
 
-|用途|B|完整SHA256|
-|---|---:|---|
-|historical accepted prefix|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|actual63 warm-001 gzip|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a|
-|actual63 driver-status gzip|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005|
-|原112 tail config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
-|frozen ledger-ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
-|frozen stored-ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
+用途|B|完整SHA256
+-|-:|-
+historical accepted prefix|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+actual63 warm-001 gzip|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a
+actual63 driver-status gzip|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005
+原112 tail config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
+frozen ledger-ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+frozen stored-ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 ledger-ready保原完整64字符SHA，继承R508已付修正，未重新引入R502所记的旧63字符错误。
 
@@ -156,37 +156,37 @@ R515缓存只在单次原physical调用有效，不跨state、H或query；非有
 
 原阈值与迭代：
 
-|项目|原值/范围|
-|---|---|
-|field/tail modes|112 / 112，spacing2|
-|原native迭代和档位|32次 × 10档|
-|原solve tolerance|2e-9|
-|FD分组与方向|direct_boundary、separated_boundary，各10|
-|FD层|原3step、2Richardson、全部原适用contraction|
-|FD相对阈值|5e-5|
-|prefix内层档位|17|
-|prefix RMS / boundary|1e-6 / 1e-11|
-|最终责任|原完整物理RMS/domain、同当前H fresh audit、原fullDN判据|
+项目|原值/范围
+-|-
+field/tail modes|112 / 112，spacing2
+原native迭代和档位|32次 × 10档
+原solve tolerance|2e-9
+FD分组与方向|direct_boundary、separated_boundary，各10
+FD层|原3step、2Richardson、全部原适用contraction
+FD相对阈值|5e-5
+prefix内层档位|17
+prefix RMS / boundary|1e-6 / 1e-11
+最终责任|原完整物理RMS/domain、同当前H fresh audit、原fullDN判据
 
 没有新全解析338J、shadow对拍、benchmark或fixture门。现有mixed J仍合法，但需原实际FD/fullDN自行返回。source complete、compiler return、component complete、normal response、FD pass和fullDN accepted严格分层。
 
 ## 8. 原资源与单钟
 
-|资源|原保持值|
-|---|---|
-|job|350分钟|
-|science step / 总科学钟|320分钟 / 19200秒|
-|readback/cleanup终末保留|120秒|
-|初始可用盘|68719476736 B（64 GiB）|
-|可用盘资源停止保留|2147483648 B（2 GiB）|
-|owner / replay cap|6000 / 1200秒|
-|stage / boundary / endpoint / audit cap|8000 / 600 / 600 / 1800秒|
-|C++线程 / exact workers|4 / 2|
-|Node heap / Jacobian workers|6144 / 2|
-|最大factor字节|2147483648|
-|max nodes / material / physical angles|1200 / 4096 / 4096|
-|outer iterations / extension / taper / eta|8 / 0.005 / 0.4 / 字面“1”|
-|原声明最多未缓存protocol calls|18，不保证全部可完成或可存放|
+资源|原保持值
+-|-
+job|350分钟
+science step / 总科学钟|320分钟 / 19200秒
+readback/cleanup终末保留|120秒
+初始可用盘|68719476736 B（64 GiB）
+可用盘资源停止保留|2147483648 B（2 GiB）
+owner / replay cap|6000 / 1200秒
+stage / boundary / endpoint / audit cap|8000 / 600 / 600 / 1800秒
+C++线程 / exact workers|4 / 2
+Node heap / Jacobian workers|6144 / 2
+最大factor字节|2147483648
+max nodes / material / physical angles|1200 / 4096 / 4096
+outer iterations / extension / taper / eta|8 / 0.005 / 0.4 / 字面“1”
+原声明最多未缓存protocol calls|18，不保证全部可完成或可存放
 
 每个call cap按同一真实deadline剩余裁剪，不重新启动19200秒；不能把表中各cap相加当总允许量。源准备、runtime安装、原输入恢复发生在原科学clock之前，但仍受job350分钟硬上限；科学clock含原规则同步。实际预备耗时可能使job先耗尽，不保证完成任何特定轮数。
 
@@ -202,11 +202,11 @@ stage实际绑定路径：
 
 R515保三个实际编译site：
 
-|component/site|相对component目录|
-|---|---|
-|boundary / height-forcing|forcing-compiler/compile/physical-radial-mode-cache-source-binding.json|
-|endpoint / main|compile/physical-radial-mode-cache-source-binding.json|
-|audit / main|compile/physical-radial-mode-cache-source-binding.json|
+component/site|相对component目录
+-|-
+boundary / height-forcing|forcing-compiler/compile/physical-radial-mode-cache-source-binding.json
+endpoint / main|compile/physical-radial-mode-cache-source-binding.json
+audit / main|compile/physical-radial-mode-cache-source-binding.json
 
 原R518选择器保这些文件的完整bytes/SHA、actual/prepared source、header copies、完整作用范围标志与对应返回进程index/fields。其余完整binding仅本job身份，不冒全正文已返回。旧compile.command仍是qualifier前的requested argv；actual_executed_source与实际binding给出最后执行源。
 

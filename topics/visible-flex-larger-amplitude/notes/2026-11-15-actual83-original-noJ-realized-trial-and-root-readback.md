@@ -14,14 +14,14 @@
 
 主控唯一下载并核对官方 tuple、ZIP 和 CRC；本分支读取该已完成目录，没有第二次下载，也没有重新执行其数学计算。本文负责 `actual73-realized-trial/`；同包后续精确增量分解由独立消费者及其正式报告负责。
 
-|原对象|实际 SHA-256|
-|---|---|
-|第 73 轮原 native result，7,583 B|`ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`|
-|第 73 轮 iteration 002 snapshot result，1,313 B|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`|
-|同轮 QR direction result，4,596 B|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`|
-|原完整 base，577×224 binary64|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|
-|原完整 delta，577×224 binary64|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`|
-|本次原表达式实际形成的 trial state|`395ba7f618fdca317eba1fc720b1829437157e8fcb75a0a9b0fbe744756f07a4`|
+原对象|实际 SHA-256
+-|-
+第 73 轮原 native result，7,583 B|`ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`
+第 73 轮 iteration 002 snapshot result，1,313 B|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`
+同轮 QR direction result，4,596 B|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`
+原完整 base，577×224 binary64|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`
+原完整 delta，577×224 binary64|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`
+本次原表达式实际形成的 trial state|`395ba7f618fdca317eba1fc720b1829437157e8fcb75a0a9b0fbe744756f07a4`
 
 选定的是原 call 1 / iteration 2 / trial 9，原事件时间 `2026-11-15T01:32:57.175Z`，原类型 `residual-not-decreasing`。步长严格为原第十项 `2**(-9)=1/512`，binary64 小端词 `000000000000603f`。实际状态形成仍为：
 
@@ -33,17 +33,17 @@ const lambda=2**(-k),trial=states.map((s,n)=>Float64Array.from(s,(v,j)=>v+lambda
 
 ## 2. 此次真正执行与真正未执行的范围
 
-|原保存字段|读数|
-|---|---:|
-|`original_noJ_evaluate_calls`|1|
-|`original_native_solve_calls` / `newton_corrections`|0 / 0|
-|`new_J_evaluations` / `new_withJ_evaluations`|0 / 0|
-|`completed_stages`|576|
-|`original_root_returns_observed`|27,772|
-|`observer_failure_count`|0|
-|worker exit|0|
-|原 noJ 段记录用时|70.766 s|
-|Python 完整 probe result 用时|90.602832433 s|
+原保存字段|读数
+-|-:
+`original_noJ_evaluate_calls`|1
+`original_native_solve_calls` / `newton_corrections`|0 / 0
+`new_J_evaluations` / `new_withJ_evaluations`|0 / 0
+`completed_stages`|576
+`original_root_returns_observed`|27,772
+`observer_failure_count`|0
+worker exit|0
+原 noJ 段记录用时|70.766 s
+Python 完整 probe result 用时|90.602832433 s
 
 原 constructor trace 实记 `fourier-root-and-product-moments-v1` / `full-shooting-tangent-v1`；stderr 为空。stdout 只有既定诊断开始和完成事件。所有 noJ flow 的 `J` 均为 null。保存的末轮 J 只以原完整 descriptor 身份绑定；本 native probe 没有读取 J payload，更没有据它重建一个替代 nonlinear 返回。后续 exact-h 消费者另行读取已保存 J，两项工作的范围不能混写。
 
@@ -57,17 +57,17 @@ const lambda=2**(-k),trial=states.map((s,n)=>Float64Array.from(s,(v,j)=>v+lambda
 
 本次原规范化扫描也返回相同词；这项扫描在 Actions 内已经完成，本文仅读取其原结果，没有本地重算范数或 argmax。
 
-|原报告控制位置|原读数|
-|---|---|
-|stage / rawCell / rawSegment|10 / 0 / 7|
-|block / mode / frequency|Pi / 76 / 152|
-|stage 内零基列 / 完整零基行|187 / 2539|
-|原 residual|`3.1340219048409113e-19`|
-|residual 小端词|`000000000020173c`|
-|原 scale|`5.170054771158893e-15`|
-|scale 小端词|`08d0dad5aa48f73c`|
-|非有限残差项|0|
-|原严格范数下降|false|
+原报告控制位置|原读数
+-|-
+stage / rawCell / rawSegment|10 / 0 / 7
+block / mode / frequency|Pi / 76 / 152
+stage 内零基列 / 完整零基行|187 / 2539
+原 residual|`3.1340219048409113e-19`
+residual 小端词|`000000000020173c`
+原 scale|`5.170054771158893e-15`
+scale 小端词|`08d0dad5aa48f73c`
+非有限残差项|0
+原严格范数下降|false
 
 保存的 base 与本次 trial 的控制行描述逐字段相同；相应 residual/scales 的真实数组切片又独立匹配这些词。**这只证明控制读数与位置相同，不证明两个完整 residual 向量逐词相同。** 例如同 stage 的 Pi 第 73 模，保存的 base residual 为 `2.795208725939191e-20`，本次实际 residual 为 `6.903318520122548e-20`；这些也是直接解码原保存数组，未由 out−state 在本地重建。
 
@@ -75,13 +75,13 @@ const lambda=2**(-k),trial=states.map((s,n)=>Float64Array.from(s,(v,j)=>v+lambda
 
 下表给出 stage 10 的出端 node 10。Pi76 是原完整 noJ 的控制行；Pi73 是后续精确分解报告的另一重要行，本文不代替该分解计算。
 
-|原词对应对象|Pi73，column 184|Pi76，column 187|
-|---|---:|---:|
-|base state|`-1.5265602177351432e-6`|`1.0198514712387176e-5`|
-|actual trial state|`-1.5265602177351432e-6`|`1.0198514712387176e-5`|
-|原 delta|`1.548283387599687e-35`|`1.2386267100797497e-34`|
-|本次 stage output|`-1.5265602177350742e-6`|`1.019851471238749e-5`|
-|本次原 stage residual|`6.903318520122548e-20`|`3.1340219048409113e-19`|
+原词对应对象|Pi73，column 184|Pi76，column 187
+-|-:|-:
+base state|`-1.5265602177351432e-6`|`1.0198514712387176e-5`
+actual trial state|`-1.5265602177351432e-6`|`1.0198514712387176e-5`
+原 delta|`1.548283387599687e-35`|`1.2386267100797497e-34`
+本次 stage output|`-1.5265602177350742e-6`|`1.019851471238749e-5`
+本次原 stage residual|`6.903318520122548e-20`|`3.1340219048409113e-19`
 
 Pi73 的 base/trial 小端词都是 `8402bcb5869cb9be`，out 为 `3e01bcb5869cb9be`；Pi76 的 base/trial 都是 `fae064304963e53e`，out 为 `b3e164304963e53e`。入端 node 11 的这两个分量也各自 base=trial，完整字面词及 delta 已保存于 [两行字面读数](actual83-two-rows-literal-words.json)。
 
@@ -95,20 +95,20 @@ Pi73 的 base/trial 小端词都是 `8402bcb5869cb9be`，out 为 `3e01bcb5869cb9
 
 stage 10 的 48 个 root 返回中，42 条的 iterations=1，6 条为 0；全部无 fallback。其第一个及最后一个原返回如下，未在本地形成任何 err/scale 比值：
 
-|原字段|root return 0|root return 47|
-|---|---:|---:|
-|profile index|0|0|
-|x|0|1|
-|err|`6.979497708007332e-39`|`9.183549615799121e-40`|
-|scale|`4.566791142683049e-12`|`3.676674651929948e-12`|
-|r|`0.2965051898918676`|`0.2978214791588106`|
-|drdx|`0.00018604093414859566`|`0.0018252499449338856`|
-|w|`0.10368669699556751`|`0.09341689960422137`|
-|E|`1.0107509311338507`|`1.0087267171316652`|
-|minA|`0.9999999999869664`|`0.9999999999863609`|
-|minD|`0.9999999999999886`|`0.9999999999999859`|
-|minS|1|1|
-|maxQuad|`7.98780643341984e-24`|`6.169567913770856e-24`|
+原字段|root return 0|root return 47
+-|-:|-:
+profile index|0|0
+x|0|1
+err|`6.979497708007332e-39`|`9.183549615799121e-40`
+scale|`4.566791142683049e-12`|`3.676674651929948e-12`
+r|`0.2965051898918676`|`0.2978214791588106`
+drdx|`0.00018604093414859566`|`0.0018252499449338856`
+w|`0.10368669699556751`|`0.09341689960422137`
+E|`1.0107509311338507`|`1.0087267171316652`
+minA|`0.9999999999869664`|`0.9999999999863609`
+minD|`0.9999999999999886`|`0.9999999999999859`
+minS|1|1
+maxQuad|`7.98780643341984e-24`|`6.169567913770856e-24`
 
 本 noJ 总体返回的 minA/minD 都是原 `+Infinity` 占位词 `000000000000f07f`；每个 noJ flow 的相应可选字段缺省。它们不是一个新增 finite 门，也不能误报成域失败。实际 root 的那些局部原字段已另存，二者层级不同。
 
@@ -138,13 +138,13 @@ worker 只替换原请求 loop 以进行这一次诊断。worker 回执保存了
 
 审计状态为 PASS。它证明的是上述读取、身份和字节对应，不代替原科学验收。
 
-|本轮原件|字节|SHA-256|
-|---|---:|---|
-|result.json|2,679|`7be2d7f0a98445e5efcd0ba146b7f8257483fa7593a54a6b389e8279f7fcf6ea`|
-|summary.json|6,091|`3142ac7893e2adc5d03168c38be69e5e513e999cd1d65a0e37ef4b084caffc5e`|
-|array-manifest.json|4,068|`455a896ea3fa4842c349849bb3a2be203fad94009b2be6c225df750dd4b2c1ea`|
-|complete-flow-return-metadata.json.gz|70,711|`8bec81df599a2e854a9a04ef0520fc75dfc93df0053105bbfa45bbd80f660bd2`|
-|root-return-packet-manifest.json|157,973|`539b6729c26ed3e4ea8c591751bd09822bf097c7ef6026dd7e247f20fc4437f1`|
+本轮原件|字节|SHA-256
+-|-:|-
+result.json|2,679|`7be2d7f0a98445e5efcd0ba146b7f8257483fa7593a54a6b389e8279f7fcf6ea`
+summary.json|6,091|`3142ac7893e2adc5d03168c38be69e5e513e999cd1d65a0e37ef4b084caffc5e`
+array-manifest.json|4,068|`455a896ea3fa4842c349849bb3a2be203fad94009b2be6c225df750dd4b2c1ea`
+complete-flow-return-metadata.json.gz|70,711|`8bec81df599a2e854a9a04ef0520fc75dfc93df0053105bbfa45bbd80f660bd2`
+root-return-packet-manifest.json|157,973|`539b6729c26ed3e4ea8c591751bd09822bf097c7ef6026dd7e247f20fc4437f1`
 
 与本文同存的 [byte audit](2026-11-15-actual83-original-noJ-probe-byte-audit.json)、[全部件及段级 inventory](2026-11-15-actual83-original-noJ-probe-complete-byte-inventory.json.gz)、[完整原字段读数](2026-11-15-actual83-original-noJ-probe-literal-readout.json.gz) 给出全部原件清单、原 summary/result/flow metadata、根清单、完整 stage10 root 返回以及来源文本。字面读数文件是明确的字段转录，原文件字节身份仍以各自 SHA 为准。
 

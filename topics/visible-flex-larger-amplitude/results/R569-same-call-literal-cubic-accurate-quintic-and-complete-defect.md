@@ -11,16 +11,16 @@
 
 下列来源均为真实原文的只读核对；没有 import、AST、compile、fixture 或本地科学执行。
 
-| 来源 | SHA256 | 本文使用的真实接口 |
-|---|---|---|
-| geometry_20261114_full_dn_solve.py | c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162 | main 中真实 solve_bvp 返回 sol；frozen_physical_residual；最终 actual.json.gz |
-| geometry_20261115_continuous_ten_frozen450_checkpoint.py | 43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae | complete_arrays、LiveCheckpointWriter.capture |
-| geometry_20261115_continuous_ten_frozen450_saved_prefix.py | 1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520 | ContinuousTenSavedPrefix：真实 Y/DY、重新形成的 DDY、原 PhysicalQuintic |
-| geometry_20261115_shared_active_interval_balls.py | 675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b | ExactFiniteField.prefix_coefficients、registered_world、expression_identity |
-| geometry_20261114_r225_free_core_bvp.py | a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08 | BatchedFFTFlow.synth_real/project_real/__call__ |
-| geometry_20261114_full_dn_augmented.py | f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e | scalar_jets、physical、全部 augmented 行 |
-| R553 实际 coefficient tube helper | 81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b | 原准确多项式区间、全角 d/e、实际 defining module |
-| R521 finite Frenet helper | 4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad | 原全部频率 synthesis/四块 majorant、原条件残差传递 |
+来源|SHA256|本文使用的真实接口
+-|-|-
+geometry_20261114_full_dn_solve.py|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|main 中真实 solve_bvp 返回 sol；frozen_physical_residual；最终 actual.json.gz
+geometry_20261115_continuous_ten_frozen450_checkpoint.py|43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae|complete_arrays、LiveCheckpointWriter.capture
+geometry_20261115_continuous_ten_frozen450_saved_prefix.py|1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520|ContinuousTenSavedPrefix：真实 Y/DY、重新形成的 DDY、原 PhysicalQuintic
+geometry_20261115_shared_active_interval_balls.py|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|ExactFiniteField.prefix_coefficients、registered_world、expression_identity
+geometry_20261114_r225_free_core_bvp.py|a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|BatchedFFTFlow.synth_real/project_real/__call__
+geometry_20261114_full_dn_augmented.py|f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e|scalar_jets、physical、全部 augmented 行
+R553 实际 coefficient tube helper|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|原准确多项式区间、全角 d/e、实际 defining module
+R521 finite Frenet helper|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|原全部频率 synthesis/四块 majorant、原条件残差传递
 
 原 c6a 最终结果保存 mesh、physical states、frozen physical rhs、augmented states 和再次计算的 augmented rhs。它没有保存 sol.sol.c。43f 的 complete_arrays 明确不要求两份 RHS 相等：physical RHS 使用终点冻结的参数，而 augmented RHS 使用每个实际节点的参数。这个区别即使非常小，也不能抹去。
 

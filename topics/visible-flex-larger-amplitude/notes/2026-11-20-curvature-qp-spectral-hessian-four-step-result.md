@@ -62,17 +62,17 @@ step. Their actual/predicted Phi decrease ratios were 1.0003347843,
 objective prediction, but its larger steps failed the finite geometry
 screen; its quarter step was accepted.
 
-|Quantity|Input ca3679|Output 077087|
-|---|---:|---:|
-|True normalized Phi|1.907280008101566e-7|1.8198200809540876e-7|
-|Maximum sampled Gram operator norm|0.01507268828896618|0.01495643901349162|
-|Old positive radial Jw|0.20417889354529722|0.20418344137988473|
-|Old mean Jw/(S·2048)|4.204306952169127e-5|4.2044005979531824e-5|
-|All raw quadratic sum|754.4818009811452|754.3946753556374|
-|Legacy raw quadratic sum|188.73441998911667|188.71193594730013|
-|Minimum sampled relative Gram determinant|0.9797826242389714|0.979849823470919|
-|Current known-point 0.03·D_lb·K|0.9918324577164394|0.9918000012232376|
-|H|1.8782943995597212|1.8782497136899416|
+Quantity|Input ca3679|Output 077087
+-|-:|-:
+True normalized Phi|1.907280008101566e-7|1.8198200809540876e-7
+Maximum sampled Gram operator norm|0.01507268828896618|0.01495643901349162
+Old positive radial Jw|0.20417889354529722|0.20418344137988473
+Old mean Jw/(S·2048)|4.204306952169127e-5|4.2044005979531824e-5
+All raw quadratic sum|754.4818009811452|754.3946753556374
+Legacy raw quadratic sum|188.73441998911667|188.71193594730013
+Minimum sampled relative Gram determinant|0.9797826242389714|0.979849823470919
+Current known-point 0.03·D_lb·K|0.9918324577164394|0.9918000012232376
+H|1.8782943995597212|1.8782497136899416
 
 Jw is still a diagnostic, and its very small increase is not hidden. The
 final highest known curvature is K=8.071398530758998 at cell 191, u=1,
@@ -88,12 +88,12 @@ certificate is claimed. The maximum error remains far above 1e-6.
 
 ## 3. Paid directions and actual rejection cause
 
-|Direction|mu|Accepted alpha|Phi after|Max Gram after|Known product after|
-|---|---:|---:|---:|---:|---:|
-|1|0.015440957971131026|1|1.902485943128411e-7|0.01504084772857216|0.9917999950935417|
-|2|0.007720478985565513|1|1.8882235259348782e-7|0.015028029937779318|0.9918000679591348|
-|3|0.0038602394927827566|1|1.8471306545259696e-7|0.0149894789606816|0.9918002732754005|
-|4|0.0019301197463913783|1/4|1.8198200809540876e-7|0.01495643901349162|0.9918000012232385|
+Direction|mu|Accepted alpha|Phi after|Max Gram after|Known product after
+-|-:|-:|-:|-:|-:
+1|0.015440957971131026|1|1.902485943128411e-7|0.01504084772857216|0.9917999950935417
+2|0.007720478985565513|1|1.8882235259348782e-7|0.015028029937779318|0.9918000679591348
+3|0.0038602394927827566|1|1.8471306545259696e-7|0.0149894789606816|0.9918002732754005
+4|0.0019301197463913783|1/4|1.8198200809540876e-7|0.01495643901349162|0.9918000012232385
 
 After the first three full accepted steps, the existing trust rule halved
 mu each time. The final damping is 0.0019301197463913783.
@@ -125,11 +125,11 @@ was enabled. It compares the separated 1,964-column assembly with the
 original complete Jv under R664's new positive block, while independently
 checking the **unchanged true Phi gradient**:
 
-|Check|Actual relative difference|
-|---|---:|
-|New residual-Hessian quadratic versus original full Jv|1.1955538000871935e-13|
-|True Phi gradient versus complex polynomial derivative|3.820441431093225e-14|
-|Coarse actual Phi versus original operator|6.939143568133946e-16|
+Check|Actual relative difference
+-|-:
+New residual-Hessian quadratic versus original full Jv|1.1955538000871935e-13
+True Phi gradient versus complex polynomial derivative|3.820441431093225e-14
+Coarse actual Phi versus original operator|6.939143568133946e-16
 
 The two mean quadratic readings are 0.00015552681323724693 and
 0.00015552681323726552. The predicted and complex Phi derivatives are
@@ -160,19 +160,19 @@ included in the results above.
 
 ## 6. Exact artifacts
 
-|Item|SHA-256|
-|---|---|
-|Executed v7 source, 49,261 bytes|702c9e13db661d39771aa673dca7c19120c695da16556919e63918705b038ec8|
-|R664 exact residual-Hessian source|29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4|
-|R660 true-Phi source|e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91|
-|Input bundle|ca3679b4d6401febdf89b222d253ae6ae88b0b3ab2cd7b4464185ae2d9c2c632|
-|Output bundle|077087b778921efd85e1b6bbe3b8389bd60f385e2de0e5a767b8f705bc847dc3|
-|Complete result JSON|ec681d29056787f7ac2ff47eb5b49df7fbb26cc0b9c0aedba2624bd53a7f3a90|
-|Output grid memory|7c35bd8f181c4e9e733de3e44351e368520bd2ad8fb53012fd7a05e1e5d7d345|
-|Output arbitrary memory|1e34c9b1929eccdbe0c4c43b4341b1b9368d9785d7b8df9756f3e3805af0c49e|
-|Initial immutable history manifest|7c07f3f39f609f0c3ff0b3b3b160e72a83df27be4f2da91b8605f6b87864974c|
-|Final immutable history manifest|377b3837348fc455b7cd81452906fe427051602c4b4911646a4ca41b7879ce0c|
-|New 077087 spectrum JSON|360f990b888fc25e9c4749c74d85462a4ac887e105949de3c8ac726393fa11c9|
+Item|SHA-256
+-|-
+Executed v7 source, 49,261 bytes|702c9e13db661d39771aa673dca7c19120c695da16556919e63918705b038ec8
+R664 exact residual-Hessian source|29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4
+R660 true-Phi source|e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91
+Input bundle|ca3679b4d6401febdf89b222d253ae6ae88b0b3ab2cd7b4464185ae2d9c2c632
+Output bundle|077087b778921efd85e1b6bbe3b8389bd60f385e2de0e5a767b8f705bc847dc3
+Complete result JSON|ec681d29056787f7ac2ff47eb5b49df7fbb26cc0b9c0aedba2624bd53a7f3a90
+Output grid memory|7c35bd8f181c4e9e733de3e44351e368520bd2ad8fb53012fd7a05e1e5d7d345
+Output arbitrary memory|1e34c9b1929eccdbe0c4c43b4341b1b9368d9785d7b8df9756f3e3805af0c49e
+Initial immutable history manifest|7c07f3f39f609f0c3ff0b3b3b160e72a83df27be4f2da91b8605f6b87864974c
+Final immutable history manifest|377b3837348fc455b7cd81452906fe427051602c4b4911646a4ca41b7879ce0c
+New 077087 spectrum JSON|360f990b888fc25e9c4749c74d85462a4ac887e105949de3c8ac726393fa11c9
 
 The run stem is `work/geometry_path/curvature-qp-spectral-hessian-four-step`.
 The exported final immutable history has 578 curvature points, 100 radius

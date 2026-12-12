@@ -103,10 +103,10 @@ The positive-support objective uses X dot n at least 1 as a numerical margin. R1
 
 The check evaluates positions of the same finite reconstruction at y-h, y, and y+h. It compares their central difference with the implemented X_y. Eight radial locations include both narrow end regions and the full interior. The middle physical phase is used.
 
-| Finite word | h=2e-4 | h=6e-5 | h=2e-5 |
-|---|---:|---:|---:|
-| Zero control | 3.2367432e-4 | 2.9130542e-5 | 3.2369468e-6 |
-| Final fitted control | 2.9559010e-5 | 2.6612703e-6 | 2.9569588e-7 |
+Finite word|h=2e-4|h=6e-5|h=2e-5
+-|-:|-:|-:
+Zero control|3.2367432e-4|2.9130542e-5|3.2369468e-6
+Final fitted control|2.9559010e-5|2.6612703e-6|2.9569588e-7
 
 The decrease has the expected second-order scale. It is evidence for the physical derivative implementation over this range. It is not a certificate of arbitrary-precision convergence.
 
@@ -116,11 +116,11 @@ The independent comparison of the canonical rim source with the vectorized full 
 
 The three reported errors below are the maxima of |E_t-E_0|/E_0, |F_t-F_0|/sqrt(E_0 G_0), and |G_t-G_0|/G_0 over the physical validation samples.
 
-| Word | Radial row | Mixed row | Angular row | Largest absolute principal curvature |
-|---|---:|---:|---:|---:|
-| Initial zero control | 1078.140742 | 65.206177 | 4.259030 | 2433.126895 |
-| First fitted word | 15938.909067 | 202.088557 | 13.321956 | 353018.378501 |
-| Second fitted word | 5019.069240 | 108.086382 | 16.350004 | 146523.476387 |
+Word|Radial row|Mixed row|Angular row|Largest absolute principal curvature
+-|-:|-:|-:|-:
+Initial zero control|1078.140742|65.206177|4.259030|2433.126895
+First fitted word|15938.909067|202.088557|13.321956|353018.378501
+Second fitted word|5019.069240|108.086382|16.350004|146523.476387
 
 The zero control has sampled minimum support about -5.01155, initial maximum radius 5.16667, and minimum area factor .12477. The final finer validation has minimum support about -9.29406, initial maximum radius 4.98708, and minimum area factor .0068343. Opposite-side rolling centres approach much closer than their required distance 1.994.
 

@@ -2,15 +2,15 @@
 
 These finite runs used the actual Cartesian first and second derivatives and the radial metric of their respective input. The diameter column is the sampled origin-centred quantity $\bar D=2\max|X|$, including the retained prefix. The material column uses the actual axis marks of that input. A continuous diameter, the full normal tube and an exact isometric movie remain open.
 
-| Input and completed budget | Independent spatial check | Max Gram | $C$ | $\bar D$ | $C\bar D$ | Mark/$\bar D$ | Max curvature gap |
-|---|---|---:|---:|---:|---:|---:|---:|
-|First signed pulse, 16 Cartesian updates|Coherent reconstruction, 872 stations × 256 angles|.0575950|3.46763|2.75937|9.56849|.213926|6.37129|
-|Same pulse, 13 local spline updates, 32 radial × 15 angular cells|745 × 256|.0505443|3.57360|2.76454|9.87938|.213526|5.63004|
-| Longer hard collar to $s=.480628541577$, 14 Cartesian updates | 128-angle design grid | .171967 | 3.71552 | 2.76199 | 10.26223 | .213724 | 6.90476 |
-|Longer collar, 24 radial metric coefficients, nine metric attempts followed by 15 shape updates|703 × 256|.122398|3.69327|2.76695|10.21908|.213340|7.05239|
-| Same long input, new last positive disk at $s=1.35$ and width .17 weld | 329 × 128 | .121196 | 3.67289 | 2.76695 | 10.16269 | .213340 | 6.93871 |
-|Low-turn waist, 28 updates on a new complete radial metric|Design grid|.177122|3.38694|2.91789|9.88272|.208476|8.98914|
-|Same low-turn input, 24 further attempts, 18 accepted|589 × 256|.154310|3.41511|2.91792|9.96501|.208474|9.0082|
+Input and completed budget|Independent spatial check|Max Gram|$C$|$\bar D$|$C\bar D$|Mark/$\bar D$|Max curvature gap
+-|-|-:|-:|-:|-:|-:|-:
+First signed pulse, 16 Cartesian updates|Coherent reconstruction, 872 stations × 256 angles|.0575950|3.46763|2.75937|9.56849|.213926|6.37129
+Same pulse, 13 local spline updates, 32 radial × 15 angular cells|745 × 256|.0505443|3.57360|2.76454|9.87938|.213526|5.63004
+Longer hard collar to $s=.480628541577$, 14 Cartesian updates|128-angle design grid|.171967|3.71552|2.76199|10.26223|.213724|6.90476
+Longer collar, 24 radial metric coefficients, nine metric attempts followed by 15 shape updates|703 × 256|.122398|3.69327|2.76695|10.21908|.213340|7.05239
+Same long input, new last positive disk at $s=1.35$ and width .17 weld|329 × 128|.121196|3.67289|2.76695|10.16269|.213340|6.93871
+Low-turn waist, 28 updates on a new complete radial metric|Design grid|.177122|3.38694|2.91789|9.88272|.208476|8.98914
+Same low-turn input, 24 further attempts, 18 accepted|589 × 256|.154310|3.41511|2.91792|9.96501|.208474|9.0082
 
 The coherent reconstruction interpolates each angular Fourier coefficient of Cartesian $X$ with a radial quintic using position, velocity and acceleration at both ends. All measured derivatives then come from that same field. In the first 16-step word, the training-grid Gram was .0570925 and $C\bar D=9.48935$. The independent maximum Gauss difference was at $s=.41310233,q=0$, where the physical and intrinsic curvatures were +4.84099 and −1.53030. A discrete axis prescription that assigns position and acceleration separately does not give these derivatives.
 

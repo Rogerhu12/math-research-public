@@ -8,49 +8,49 @@
 
 ## 1　两个新增文件和准确身份
 
-|实际文件|bytes|SHA256|
-|---|---:|---|
-|[geometry_20261116_continuous_ten_incremental_M_refinement.py](../computations/geometry_20261116_continuous_ten_incremental_M_refinement.py)|51265|`cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28`|
-|[geometry_20261116_continuous_ten_incremental_M_checkpoint.py](../computations/geometry_20261116_continuous_ten_incremental_M_checkpoint.py)|55236|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`|
+实际文件|bytes|SHA256
+-|-:|-
+[geometry_20261116_continuous_ten_incremental_M_refinement.py](../computations/geometry_20261116_continuous_ten_incremental_M_refinement.py)|51265|`cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28`
+[geometry_20261116_continuous_ten_incremental_M_checkpoint.py](../computations/geometry_20261116_continuous_ten_incremental_M_checkpoint.py)|55236|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`
 
 新 driver 直接基于已发表 `geometry_20261116_continuous_ten_frozen_M_refinement.py`（46180 B / `395da6c8d43c0d31e59c58a2089fb4b116900a9b3192fa8d76456fc680adde12`）。新 CP 基于 `geometry_20261116_continuous_ten_frozen_M_checkpoint.py`（45664 B / `18399ec7d7ad44f03d491fdf60a54794decfe8854c8115d7ebd55ed014ed5e93`）。两份完整文本 diff 可从上述四份实际源码重建，临时 diff/manifest/builder 不提交。
 
 新 schema：
 
-|角色|字面值|
-|---|---|
-|driver/session|`R463-current-C-continuous-ten-incremental-M-original-full-DN-v1`|
-|recipe|`R463-explicit-current-C-ten-incremental-M-refinement-v1`|
-|recipe.operation|`same-job-genuine-incremental-M-fresh-original-solve`|
-|checkpoint|`R463-current-continuous-ten-incremental-M-physical-DN-checkpoint-v1`|
-|driver stdout event|`R463-original-complete-incremental-M-refinement-returned`|
+角色|字面值
+-|-
+driver/session|`R463-current-C-continuous-ten-incremental-M-original-full-DN-v1`
+recipe|`R463-explicit-current-C-ten-incremental-M-refinement-v1`
+recipe.operation|`same-job-genuine-incremental-M-fresh-original-solve`
+checkpoint|`R463-current-continuous-ten-incremental-M-physical-DN-checkpoint-v1`
+driver stdout event|`R463-original-complete-incremental-M-refinement-returned`
 
 ## 2　复用实际数学源，不改其全局标签
 
 以下主要 callee 保持原字节；完整递归 closure 仍由原 `runtime()`、原 utilities `PINS`、当前 profile 实际 consumed sources 与配置 `source_sha256` 逐文件绑定。下表不是截短该 closure 的替代清单。
 
-|作用|文件|SHA256|
-|---|---|---|
-|原 193 完整 runtime|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|
-|同准确十参数、实际 M profile|`geometry_20261116_continuous_ten_M_same_metric_profile.py`|`cc70e7699a817c5715e12de2b131d1a381082f630f0fdadf3648d9a8bec0151a`|
-|原完整 current H/FD/配置兼容|`geometry_20261116_current_C_M_full_DN_utilities.py`|`7b7046c3c576a27bdd8e4dc798d5f7bdd84124c0b48b13cf2c087839af4f4a49`|
-|原完整 live full-DN hooks|`geometry_20261116_continuous_ten_M_live_full_DN_hooks.py`|`e197e156e108ef63960d3551f2fd55efdc19f4bdf93a21c0ab4d1ba3b2b87848`|
-|原未注释 full-DN core|`geometry_20261114_full_dn_solve.py`|`c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162`|
-|原物理边界|`geometry_20261114_physical_test_boundary.py`|`3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681`|
-|原物理 cut audit|`geometry_20261114_physical_test_cut_audit.py`|`7a548961ff0bd3e5171db18f1133d42f606be19e65e5d2e919432514042ba420`|
+作用|文件|SHA256
+-|-|-
+原 193 完整 runtime|`geometry_20261115_continuous_ten_full453_frozen450_physical_dn.py`|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`
+同准确十参数、实际 M profile|`geometry_20261116_continuous_ten_M_same_metric_profile.py`|`cc70e7699a817c5715e12de2b131d1a381082f630f0fdadf3648d9a8bec0151a`
+原完整 current H/FD/配置兼容|`geometry_20261116_current_C_M_full_DN_utilities.py`|`7b7046c3c576a27bdd8e4dc798d5f7bdd84124c0b48b13cf2c087839af4f4a49`
+原完整 live full-DN hooks|`geometry_20261116_continuous_ten_M_live_full_DN_hooks.py`|`e197e156e108ef63960d3551f2fd55efdc19f4bdf93a21c0ab4d1ba3b2b87848`
+原未注释 full-DN core|`geometry_20261114_full_dn_solve.py`|`c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162`
+原物理边界|`geometry_20261114_physical_test_boundary.py`|`3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681`
+原物理 cut audit|`geometry_20261114_physical_test_cut_audit.py`|`7a548961ff0bd3e5171db18f1133d42f606be19e65e5d2e919432514042ba420`
 
 新主动配置必须含以下八个实际 source pins；其他在配置内列出的原来源同样全部按真实本地字节读核，不能省略或换名。
 
-|主动来源文件|SHA256|
-|---|---|
-|`geometry_20261116_current_C_incremental_M_far_union.py`|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`|
-|`geometry_20261116_current_C_incremental_M_native_worker.mjs`|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`|
-|`geometry_20261116_current_C_incremental_M_tail_client.py`|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`|
-|`geometry_20261116_current_C_M_general_robin_native.mjs`|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`|
-|`geometry_20261116_current_C_M_synchronous_linear_bridge.mjs`|`8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de`|
-|`exact_20261116_current_C_M_general_robin_chain.py`|`d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737`|
-|`exact_20261114_tail_capacity_loader.mjs`|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`|
-|`geometry_20261115_pruefer_joint_row_representative.py`|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`|
+主动来源文件|SHA256
+-|-
+`geometry_20261116_current_C_incremental_M_far_union.py`|`5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46`
+`geometry_20261116_current_C_incremental_M_native_worker.mjs`|`b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08`
+`geometry_20261116_current_C_incremental_M_tail_client.py`|`d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710`
+`geometry_20261116_current_C_M_general_robin_native.mjs`|`fb951f3688673a01b698bb7c606d6a854c061816e139bae55e51a176b4439f8c`
+`geometry_20261116_current_C_M_synchronous_linear_bridge.mjs`|`8f189c095ec5bfbc3c323e2421cd98f931931334603ec902a94a75a60a3854de`
+`exact_20261116_current_C_M_general_robin_chain.py`|`d4f6d4ffa7f54c38fb251ed72ef7d5bcdd8c5371c99506b0b8d98095506c3737`
+`exact_20261114_tail_capacity_loader.mjs`|`07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395`
+`geometry_20261115_pruefer_joint_row_representative.py`|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`
 
 原 M sampler/worker/client 在 utilities 的原 `PINS` 中仍是被绑定的祖先源码；它们不是新 config 的主动角色。新 driver 不要求用它们替代这八个实际主动来源。完整实际配置的所有 source 同时合并进 driver 的 `consumed_source_sha256`，冲突保留为真实来源错误。
 
@@ -64,12 +64,12 @@
 
 父必须是同 job 的真实零活跃参数接受 checkpoint。`load_parent_checkpoint` 按以下四个**真实 reader 源**读取，而非统一改 schema：
 
-|父类型|实际 reader|精确 SHA|
-|---|---|---|
-|R400，真实 450|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`|
-|R441/R448/R456 使用的真实 resolution450 CP|`geometry_20261116_continuous_ten_resolution_checkpoint.py`|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`|
-|原 R442 完整 M CP|`geometry_20261116_continuous_ten_frozen_M_checkpoint.py`|`18399ec7d7ad44f03d491fdf60a54794decfe8854c8115d7ebd55ed014ed5e93`|
-|本 R463 完整 M CP|本包新 CP|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`|
+父类型|实际 reader|精确 SHA
+-|-|-
+R400，真实 450|`geometry_20261115_continuous_ten_frozen450_checkpoint.py`|`43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae`
+R441/R448/R456 使用的真实 resolution450 CP|`geometry_20261116_continuous_ten_resolution_checkpoint.py`|`bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad`
+原 R442 完整 M CP|`geometry_20261116_continuous_ten_frozen_M_checkpoint.py`|`18399ec7d7ad44f03d491fdf60a54794decfe8854c8115d7ebd55ed014ed5e93`
+本 R463 完整 M CP|本包新 CP|`7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39`
 
 检查实际 reader class/module、源码路径/SHA、manifest writer、维数、零活跃状态和实际分辨率。前两项调用原 `require_frozen450`，后两项调用各自 `require_frozen_M`。R449/actual202205 若使用真实 43f writer，它的实际 driver/source 仍保留在原 manifest/完整 closure，不能冒原 193/203。原 outer origin/deadline tuple 的明确注册仍是 R464 调用层职责。
 
@@ -125,28 +125,28 @@ python COMPUTATIONS/geometry_20261116_continuous_ten_incremental_M_refinement.py
 
 recipe 必须真实新写并按完整 bytes/SHA 绑定。它不得把父接受当新 M 接受；本接口不选其中任何未来参数。
 
-|字段|必须含义或原值|
-|---|---|
-|`schema`|本 R463 recipe schema|
-|`operation`|`same-job-genuine-incremental-M-fresh-original-solve`|
-|`parameter_order`|`p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3,xi` 的完整列表|
-|`all_ten_selected_from_actual_parent_without_changes`|`true`；实际仍从完整父读词|
-|`parent_checkpoint_sha256`|实际父 manifest SHA，与 CLI 相等|
-|`accepted_source_sha256`|原 accepted96 文件 SHA|
-|`radial_seed_policy`|`all-parent-nodes-and-all-literal-knots`|
-|`field_modes`|显式新正整数 M，严格大于真实父 M|
-|`physical_state_dimension`|`3*M+2`|
-|`state_dimension`|`4*M+2`|
-|`tail_modes`|M|
-|`active_parameter_count`, `fixed_core_targets`|均 0|
-|`outer_iterations`, `original_inner_trial_count`|8、17|
-|`collocation_tolerance`, `boundary_tolerance`|`1e-6`、`1e-11`|
-|`original_boundary_FD_threshold`|`5e-5`|
-|`native_stage_count`|576|
-|`height_sign`|与实际父物理边界一致的原 ±1|
-|`max_nodes`|显式整数容量，至少 2；不足完整 seed 就资源 partial|
-|`refinement_factors`|下一段四个键各为正整数 ≥1|
-|`actual_resolution`|实际父 resolution 按该四因子和新 M 形成的完整七字段|
+字段|必须含义或原值
+-|-
+`schema`|本 R463 recipe schema
+`operation`|`same-job-genuine-incremental-M-fresh-original-solve`
+`parameter_order`|`p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3,xi` 的完整列表
+`all_ten_selected_from_actual_parent_without_changes`|`true`；实际仍从完整父读词
+`parent_checkpoint_sha256`|实际父 manifest SHA，与 CLI 相等
+`accepted_source_sha256`|原 accepted96 文件 SHA
+`radial_seed_policy`|`all-parent-nodes-and-all-literal-knots`
+`field_modes`|显式新正整数 M，严格大于真实父 M
+`physical_state_dimension`|`3*M+2`
+`state_dimension`|`4*M+2`
+`tail_modes`|M
+`active_parameter_count`, `fixed_core_targets`|均 0
+`outer_iterations`, `original_inner_trial_count`|8、17
+`collocation_tolerance`, `boundary_tolerance`|`1e-6`、`1e-11`
+`original_boundary_FD_threshold`|`5e-5`
+`native_stage_count`|576
+`height_sign`|与实际父物理边界一致的原 ±1
+`max_nodes`|显式整数容量，至少 2；不足完整 seed 就资源 partial
+`refinement_factors`|下一段四个键各为正整数 ≥1
+`actual_resolution`|实际父 resolution 按该四因子和新 M 形成的完整七字段
 
 四因子是 `field_and_native_angles`、`native_steps`、`material_angles`、`physical_angles`。前者同时乘原 `field_angular_quadrature` 与 `native_quadrature`；其他各乘对应字段。新七字段为 `field_modes`、`field_angular_quadrature`、`native_quadrature`、`native_steps_per_stage`、`material_angles`、`physical_angles`、`native_stage_count`。M 本身必须真实增加；四因子可以全为 1，但新 N 必须仍为偶数且 `N>8M`，两角数必须为偶数且各 `>4M`。不能为满足条件暗改 recipe。JS 整数接口容量不足产生明确资源 partial。
 
@@ -172,14 +172,14 @@ driver 对 `R462_actual_union_origin` 核实际 union sampling/geometry receipt�
 
 可选 `R464_incremental_M_owner_origin` 若存在，按以下六个真实字段核，而不是允许任意 opaque origin：
 
-|字段|对应实际来源|
-|---|---|
-|`actual_parent_checkpoint`|当前接受父完整 manifest 的 bytes/SHA|
-|`original112_config`|R462 configure 真读取的原 112 config receipt|
-|`actual_R462_configure_configuration`|原 configure 生成文件 receipt；该原件由外层保留|
-|`actual_new_M_deep_result`|新实际输入 binding 的完整 M deep result|
-|`actual_union_sampling_result`|本次实际 union result|
-|`actual_resolution`|本 recipe 的实际七字段|
+字段|对应实际来源
+-|-
+`actual_parent_checkpoint`|当前接受父完整 manifest 的 bytes/SHA
+`original112_config`|R462 configure 真读取的原 112 config receipt
+`actual_R462_configure_configuration`|原 configure 生成文件 receipt；该原件由外层保留
+`actual_new_M_deep_result`|新实际输入 binding 的完整 M deep result
+`actual_union_sampling_result`|本次实际 union result
+`actual_resolution`|本 recipe 的实际七字段
 
 R464 独立配置只添加自己的 provenance、正规化可选 `modes`；不得改变原 root/RK、linear、native acceptance 等数学 policy。driver 进一步真实读取新 union member 和当前 geometry；原 112 binding 不用新 M 或 owner metadata 覆盖。若外层没有这个可选 provenance，合法原 R462 配置仍可直接作为该 driver 的输入，前提是已存在的兼容字段符合上面的实际值。
 
@@ -248,19 +248,19 @@ python COMPUTATIONS/geometry_20261116_continuous_ten_incremental_M_checkpoint.py
 
 driver 主要原输出保留：
 
-|路径（相对 `out`）|原范围|
-|---|---|
-|`adapter-status.json`|实际 phase、source/recipe/输入、当前维数、原 gates、异常/未起范围、native calls/关闭状态|
-|`refined-M/initial-guess/mode-seed-plan.json`|原节点/knots 并集、字词身份、显式容量、旧/新维数、真初猜来源|
-|`refined-M/initial-guess/complete-nested-seed-binding.json`|完整原 preflight 返回后的 seed/RHS 和固定 target 绑定|
-|`refined-M/initial-guess/phase-binding.json`|完整当前 phase、原配置与全部 source closure|
-|`refined-M/initial-guess/prepared.json.gz`|真完整初猜/新 RHS，仅临时|
-|`refined-M/actual-H-response/actual-first-height-input.json`|真当前 H 全字词与来源|
-|`refined-M/actual-H-response/initial-actual-H-tail.json.gz`|真 current H 的完整 native/J|
-|`refined-M/actual-H-response/original-five-cut-comparisons.json`|原五字段实际双方值/字与原 `isclose`|
-|`refined-M/actual-H-response/response-check.json`|完整两组 FD、所有原层/方向与原接受字段|
-|`refined-M/full-DN/`|原完整 solve、末 J/audit、物理 cut 与所有状态|
-|`refined-M/accepted-checkpoint/`|仅真正末接受后写出的新 CP；未接受时不捏造|
+路径（相对 `out`）|原范围
+-|-
+`adapter-status.json`|实际 phase、source/recipe/输入、当前维数、原 gates、异常/未起范围、native calls/关闭状态
+`refined-M/initial-guess/mode-seed-plan.json`|原节点/knots 并集、字词身份、显式容量、旧/新维数、真初猜来源
+`refined-M/initial-guess/complete-nested-seed-binding.json`|完整原 preflight 返回后的 seed/RHS 和固定 target 绑定
+`refined-M/initial-guess/phase-binding.json`|完整当前 phase、原配置与全部 source closure
+`refined-M/initial-guess/prepared.json.gz`|真完整初猜/新 RHS，仅临时
+`refined-M/actual-H-response/actual-first-height-input.json`|真当前 H 全字词与来源
+`refined-M/actual-H-response/initial-actual-H-tail.json.gz`|真 current H 的完整 native/J
+`refined-M/actual-H-response/original-five-cut-comparisons.json`|原五字段实际双方值/字与原 `isclose`
+`refined-M/actual-H-response/response-check.json`|完整两组 FD、所有原层/方向与原接受字段
+`refined-M/full-DN/`|原完整 solve、末 J/audit、物理 cut 与所有状态
+`refined-M/accepted-checkpoint/`|仅真正末接受后写出的新 CP；未接受时不捏造
 
 阶段名仍是 `refined-M`，方便外层明确保持原路径合同；schema/source 已为新 R463，不因目录名相同重标原 M 结果。
 

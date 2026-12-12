@@ -55,16 +55,16 @@ $$
 
 ## 4. 现成源码可复用到哪里
 
-| 原文件/对象 | 可直接复用的职责 | 需要明确的新绑定 |
-|---|---|---|
-| `geometry_20261115_small_core_four_control_family.py` / `ThetaFrozenProfile` | 当前θ进base、三个原p active、同一数学标量函数 | 实际四参数及新scalar身份；不能声称两个求和顺序逐位同 |
-| `geometry_20261114_full_dn_augmented.py` / `AugmentedFlow`、`SeparatedBoundary` | 全物理338、全部core112、三个参数；常数core/p方程与所有导数 | 一个真正3active的新profile，不塞四active进旧平方边界 |
-| `geometry_20261114_physical_test_boundary.py` / `PhysicalTestBoundary` | 全112个物理φ测试右行、完整material height映射及core导数 | 明确当前profile/新λ目标/实际native返回，保原physical-test身份 |
-| `geometry_20261114_full_dn_solve.py` / `main`、`true_height` | 原完整BVP、真实尾更新、17次Newton回溯、最终RMS/BC与native audit | `main` 当前直接取 `coefficients[:3]`，没有λ参数；需独立显式目标层 |
-| `geometry_20261114_lifted_modes_full_dn.py`、`..._banded_full_dn.py` | 112模完整维数、原全部行、完整banded方向与原回溯 | 旧scalar schema、warm出处与旧profile重建器不能接新family后改标签 |
-| `geometry_20261114_noj_primal_live_full_dn.py`、`geometry_20261115_completed95_noj_primal_live_full_dn.py` | 一实际worker接当前H→J→原FD→full-DN→fresh audit的编排结构 | 入口要求其指定真实completed父件，失败73/95或小核circle均不能伪装为该父件 |
-| `geometry_20261114_same_metric_physical_full_dn.py`、`..._same_metric_full_dn.py` | 真正接受之后冻结scalar、K=k=0、保全112自由core的same-g细化 | 必须先有真实accepted场并冻结四值；此450维阶段不是当前453维设计问题 |
-| `geometry_20261114_lifted_modes_after_accept.py` | 真实最终尾response与prefix→cut→有限闭场读出 | 新完整scalar loader/source及同一实际尾；有限闭场仍不支付连续metric/reach证书 |
+原文件/对象|可直接复用的职责|需要明确的新绑定
+-|-|-
+`geometry_20261115_small_core_four_control_family.py` / `ThetaFrozenProfile`|当前θ进base、三个原p active、同一数学标量函数|实际四参数及新scalar身份；不能声称两个求和顺序逐位同
+`geometry_20261114_full_dn_augmented.py` / `AugmentedFlow`、`SeparatedBoundary`|全物理338、全部core112、三个参数；常数core/p方程与所有导数|一个真正3active的新profile，不塞四active进旧平方边界
+`geometry_20261114_physical_test_boundary.py` / `PhysicalTestBoundary`|全112个物理φ测试右行、完整material height映射及core导数|明确当前profile/新λ目标/实际native返回，保原physical-test身份
+`geometry_20261114_full_dn_solve.py` / `main`、`true_height`|原完整BVP、真实尾更新、17次Newton回溯、最终RMS/BC与native audit|`main` 当前直接取 `coefficients[:3]`，没有λ参数；需独立显式目标层
+`geometry_20261114_lifted_modes_full_dn.py`、`..._banded_full_dn.py`|112模完整维数、原全部行、完整banded方向与原回溯|旧scalar schema、warm出处与旧profile重建器不能接新family后改标签
+`geometry_20261114_noj_primal_live_full_dn.py`、`geometry_20261115_completed95_noj_primal_live_full_dn.py`|一实际worker接当前H→J→原FD→full-DN→fresh audit的编排结构|入口要求其指定真实completed父件，失败73/95或小核circle均不能伪装为该父件
+`geometry_20261114_same_metric_physical_full_dn.py`、`..._same_metric_full_dn.py`|真正接受之后冻结scalar、K=k=0、保全112自由core的same-g细化|必须先有真实accepted场并冻结四值；此450维阶段不是当前453维设计问题
+`geometry_20261114_lifted_modes_after_accept.py`|真实最终尾response与prefix→cut→有限闭场读出|新完整scalar loader/source及同一实际尾；有限闭场仍不支付连续metric/reach证书
 
 上述旧链均可保原算法责任，但不是一个现成“115结果→非零λ”的一键入口。旧v3 scalar identity和旧warm来源的硬核是实在的接口边界，应由独立明确adapter处理，不能放宽或伪造它们。
 

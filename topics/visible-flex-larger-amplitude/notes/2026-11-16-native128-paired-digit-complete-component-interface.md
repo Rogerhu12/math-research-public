@@ -6,13 +6,13 @@
 
 ## 1. 本次五份文件
 
-|topic内路径|B / SHA256|
-|---|---|
-|computations/geometry_20261116_native_paired_exact_digit128.hpp|8729 / 480b1b9a197659722dfa19f8f3e491939b13b414fc60e63f9265b30aa20b1d47|
-|computations/root_20261116_native128_paired_digit_source_views.py|10717 / 1554a5e5fb80f382c382aa6530b19b1bfc7b065371e96d66847195ecc396dfce|
-|notes/r522-native128-paired-digit-source-plan.json|16347 / 724e46e0d70aefd70309e03d77d4719666058e56001c7a78f7544bada76b9ce7|
-|results/R522-complete-dyadic-matrix-pairs-and-shared-integer-plane-loads.md|14577 / 12db5415ef190e70c9683c3517df652b72744173006274b6e944487a0d006702|
-|本接口|发布清单给真实完整身份，不在自身嵌入自身SHA|
+topic内路径|B / SHA256
+-|-
+computations/geometry_20261116_native_paired_exact_digit128.hpp|8729 / 480b1b9a197659722dfa19f8f3e491939b13b414fc60e63f9265b30aa20b1d47
+computations/root_20261116_native128_paired_digit_source_views.py|10717 / 1554a5e5fb80f382c382aa6530b19b1bfc7b065371e96d66847195ecc396dfce
+notes/r522-native128-paired-digit-source-plan.json|16347 / 724e46e0d70aefd70309e03d77d4719666058e56001c7a78f7544bada76b9ce7
+results/R522-complete-dyadic-matrix-pairs-and-shared-integer-plane-loads.md|14577 / 12db5415ef190e70c9683c3517df652b72744173006274b6e944487a0d006702
+本接口|发布清单给真实完整身份，不在自身嵌入自身SHA
 
 三份展开view合计75913B，仅在未来Actions中生成，不额外保存到Git/Release/artifact。原数组、root tape、原科学现场没有新增永久副本。
 
@@ -45,11 +45,11 @@ std::vector<__float128> multiply(
 
 ## 3. 真实三view及完整来源计划
 
-|role / 新basename|B / SHA256|
-|---|---|
-|operator / geometry_20261116_native_paired_digit_operator_trace128.hpp|29617 / 082d5a1fdd900071fb1cc008304c5a4c97bce92b173851bda1514ec1682eb7be|
-|stage / geometry_20261116_native_paired_digit_stage128.cpp|12880 / 49a7e226eadc7748d5d2b3f94119c2e4dd7024348e6878c673e73b1a33db3b55|
-|component / geometry_20261116_live128_paired_digit_final_components.py|33416 / 93ecdd833922f833bdb50a8f264bc5db1913f5ce16dbb0cb4f7fbc7d285070f1|
+role / 新basename|B / SHA256
+-|-
+operator / geometry_20261116_native_paired_digit_operator_trace128.hpp|29617 / 082d5a1fdd900071fb1cc008304c5a4c97bce92b173851bda1514ec1682eb7be
+stage / geometry_20261116_native_paired_digit_stage128.cpp|12880 / 49a7e226eadc7748d5d2b3f94119c2e4dd7024348e6878c673e73b1a33db3b55
+component / geometry_20261116_live128_paired_digit_final_components.py|33416 / 93ecdd833922f833bdb50a8f264bc5db1913f5ce16dbb0cb4f7fbc7d285070f1
 
 Operator来源为原29035/b183eeec，5个明确literal项：include、guard、完整multiply、RightCache全列循环和必要范围标记。它保simd_digit_trace128 namespace及原BatchStats；准确所有coefficients/RK/nominalfactor/C readback/两mean都不换正文。
 
@@ -99,28 +99,28 @@ paired_digit_source_receipt_sha256=<实际生成receipt的完整SHA>
 
 原实际 argparse 合同逐项保留：
 
-|参数|实际责任|
-|---|---|
-|--component|必填；stages、boundary、endpoint、audit|
-|--packet / --expected-packet-sha256|原当前literal packet和真实完整SHA|
-|--packet-binding / --expected-packet-binding-sha256|原packet绑定|
-|--owner-summary / --expected-owner-summary-sha256|原实际owner summary|
-|--owner-source / --expected-owner-source-sha256|原实际owner源码|
-|--state / --expected-state-sha256|原同call完整binary128末state|
-|--physical-packet / --expected-physical-packet-sha256|原物理packet，按原component适用|
-|--physical-binding / --expected-physical-binding-sha256|对应完整binding|
-|--original-source-root|原可选源码根合同|
-|--stage-output / --expected-stage-summary-sha256|boundary消费同source真实完整stage|
-|--boundary-output / --expected-boundary-summary-sha256|endpoint消费同source真实完整boundary|
-|--seconds|必填；含绑定/编译的原component总wall allowance|
-|--scientific-seconds-cap|原主C++的可选独立上限，不增加总clock|
-|--absolute-deadline-monotonic|原同host父绝对clock；实际入口继续明确传入|
-|--threads|必填，原1至4范围|
-|--first-stage / --stages|原默认0/576；完整入口继续全576|
-|--first-column / --columns|原默认0/224；完整入口继续全224|
-|--reference-columns|原默认none；仅原显式诊断，不新增门|
-|--retain-temporary-for-same-job|原完整caller必须继续传入，直到必要读回及quiet|
-|--out|必填，真实原RUNNER_TEMP下fresh输出|
+参数|实际责任
+-|-
+--component|必填；stages、boundary、endpoint、audit
+--packet / --expected-packet-sha256|原当前literal packet和真实完整SHA
+--packet-binding / --expected-packet-binding-sha256|原packet绑定
+--owner-summary / --expected-owner-summary-sha256|原实际owner summary
+--owner-source / --expected-owner-source-sha256|原实际owner源码
+--state / --expected-state-sha256|原同call完整binary128末state
+--physical-packet / --expected-physical-packet-sha256|原物理packet，按原component适用
+--physical-binding / --expected-physical-binding-sha256|对应完整binding
+--original-source-root|原可选源码根合同
+--stage-output / --expected-stage-summary-sha256|boundary消费同source真实完整stage
+--boundary-output / --expected-boundary-summary-sha256|endpoint消费同source真实完整boundary
+--seconds|必填；含绑定/编译的原component总wall allowance
+--scientific-seconds-cap|原主C++的可选独立上限，不增加总clock
+--absolute-deadline-monotonic|原同host父绝对clock；实际入口继续明确传入
+--threads|必填，原1至4范围
+--first-stage / --stages|原默认0/576；完整入口继续全576
+--first-column / --columns|原默认0/224；完整入口继续全224
+--reference-columns|原默认none；仅原显式诊断，不新增门
+--retain-temporary-for-same-job|原完整caller必须继续传入，直到必要读回及quiet
+--out|必填，真实原RUNNER_TEMP下fresh输出
 
 原source允许由wrapper前置--operator-components，仍按原分支弹出该标志。原参数范围、原错误、当前stage/column矩形校验和原component deadline形成完全未改。命令参数名不能用binding/owner等同义名替代。
 

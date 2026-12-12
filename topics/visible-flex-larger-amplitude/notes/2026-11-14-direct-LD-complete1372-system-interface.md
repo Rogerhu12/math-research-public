@@ -15,10 +15,10 @@ actual50 只对 old43/step11 的完整给定四个有限局部导数矩阵做了
 
 源码字节身份（仅静态语法检查，尚无本轮数值执行）：
 
-| 源码 | SHA256 |
-|---|---|
-| `exact_20261114_rawcell0_direct_ld_system.py` | `b64b6ed8b387834b5cc9332675127a1dcbb15a317c3400f5b768d18cdbdf5a8e` |
-| `exact_20261114_rawcell0_direct_ld_equilibrated_correction.py` | `42e10320252935015c65bbc34579947e559182bb1b2a74ca1aa13a6597c064b9` |
+源码|SHA256
+-|-
+`exact_20261114_rawcell0_direct_ld_system.py`|`b64b6ed8b387834b5cc9332675127a1dcbb15a317c3400f5b768d18cdbdf5a8e`
+`exact_20261114_rawcell0_direct_ld_equilibrated_correction.py`|`42e10320252935015c65bbc34579947e559182bb1b2a74ca1aa13a6597c064b9`
 
 本版 source pin 跟随完整 spec 的 gzip 传输修复。request52 在写入完整明文 spec 的 1MB 上限处停止，尚未启动 native、worker 或新矩阵形成；旧52源码仍由 Git 历史保留。本次仅更新 capture/hook/worker 的传输源码身份及 adapter/consumer 的对应 pin，窗口、actual50 算术、矩阵定义、均衡、LU、精确残差和原接受规则不变。
 
@@ -26,14 +26,14 @@ actual50 只对 old43/step11 的完整给定四个有限局部导数矩阵做了
 
 原件固定如下。
 
-| 对象 | 身份 |
-|---|---|
-| actual28 完整原系统 result | `ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7` |
-| actual41 完整逐步 capture result | `6e9485dcc8bc512481d714d794f87e76f785b577fd6f714ae12fd9d8e9468adf` |
-| actual41 原 1372 有限矩阵身份 | `e929e642a9738c98d97dc06129c396b8fdff09aac32430892a412701d5dd4521` |
-| 原逐步 system binder | `fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81` |
-| 完整均衡与修正 helper | `8f5cb5da0826e3deedf935eca2e62b91c6628861804b2e66c6f853e9459e1dd3` |
-| 深度无关精确 dyadic row kernel | `0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f` |
+对象|身份
+-|-
+actual28 完整原系统 result|`ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7`
+actual41 完整逐步 capture result|`6e9485dcc8bc512481d714d794f87e76f785b577fd6f714ae12fd9d8e9468adf`
+actual41 原 1372 有限矩阵身份|`e929e642a9738c98d97dc06129c396b8fdff09aac32430892a412701d5dd4521`
+原逐步 system binder|`fde0e03918814c9400a37eeb7719ecd0894c204490ee830fa128a3a49797cc81`
+完整均衡与修正 helper|`8f5cb5da0826e3deedf935eca2e62b91c6628861804b2e66c6f853e9459e1dd3`
+深度无关精确 dyadic row kernel|`0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f`
 
 新 adapter 先实例化冻结的 `RawCell0StepSystem`，核原 `e929…` 身份。之后直接借用其只读 `base-states`、`stage-residuals`、`stage-out`、`original-scales`、`cut-residual`、`end-residual`、`original-far-graph`、`physical-height` 和 `cut-target`；每个数组都重新核原 raw SHA，包含 signed zero。**不从新 producer 的状态另造残差。**
 
@@ -73,14 +73,14 @@ cut 行仍为 $\delta_{0,Q}+r_{\mathrm{cut}}=0$，far 行仍为 $\delta_{D,\Pi}-
 
 ## 5. 输出合同
 
-| 输出 | schema 或关键合同 |
-|---|---|
-| `result.json.gz` | `native-rawcell0-direct-LD-f64-J1372-equilibrated-band-correction-v1` |
-| `summary.json` | `native-direct-LD-f64-J1372-equilibrated-small-summary-v1`；完整 result 描述器和已存小读数 |
-| full checkpoint | `complete-native-direct-LD-f64-J1372-shooting-direction-v1` |
-| 原577节点限制 checkpoint | `complete-original-node-restriction-of-direct-LD-f64-J1372-direction-v1` |
-| 输出数组清单 | `native-direct-LD-f64-J1372-shooting-direction-arrays-v1` |
-| 输入 binding | `native-rawcell0-direct-longdouble-system-binding-v1` |
+输出|schema 或关键合同
+-|-
+`result.json.gz`|`native-rawcell0-direct-LD-f64-J1372-equilibrated-band-correction-v1`
+`summary.json`|`native-direct-LD-f64-J1372-equilibrated-small-summary-v1`；完整 result 描述器和已存小读数
+full checkpoint|`complete-native-direct-LD-f64-J1372-shooting-direction-v1`
+原577节点限制 checkpoint|`complete-original-node-restriction-of-direct-LD-f64-J1372-direction-v1`
+输出数组清单|`native-direct-LD-f64-J1372-shooting-direction-arrays-v1`
+输入 binding|`native-rawcell0-direct-longdouble-system-binding-v1`
 
 顶层继续保留 `step_delta`、`step_direction_checkpoint`、`restricted_old_node_delta`、`restricted_direction_checkpoint` 四个完整描述器。两个 checkpoint 都保存完整来源对象、逐节点方向、negative-zero 列、raw SHA 与 `old_to_new`；限制明确是该完整新方向在原 577 节点的字节抽取，不能冒原 producer/schema。
 

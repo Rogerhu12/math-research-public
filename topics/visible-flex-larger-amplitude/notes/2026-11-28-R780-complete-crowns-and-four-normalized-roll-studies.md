@@ -28,13 +28,13 @@ ROOT逐项核I_uu的分部积分边界项、a的全部一/二隐式导数，以�
 
 [全部23冻结源、真实参数及工作流](../computations/r780-exact-crowns-and-normalized-rolls-complete-launch.json)逐件列UTF-8长度/SHA256/Git blob；ROOT重算6新启动件身份，18完整父与主线tree一致。最早17父的固定来源、R777真实帽父、所有不相容迹和未付项在原manifest明确保留。六件如下。
 
-| 完整文件 | 字节 | SHA256 | Git blob |
-|---|---:|---|---|
-| scripts/resume_20261126/r780_exact_bent_caps_and_closed_spatially_shifted_center.py | 7152 | fd049c726ed34f6060d2a4d7822457ca50ee6763b41b5ad125f3af320f1bf69e | c060440babebfd9712603d4df004513d9fcdc6b8 |
-| scripts/resume_20261126/r780_complete_ring_arclength_and_physical_jets.py | 7243 | 2a0f03fe17a930cc7a11a1f1bf141892dc890c9d4d7ef6bdd9899a6ab26baeae | 8630fcd4c0531dbad84a7da81d4b1b59ca9eea56 |
-| scripts/resume_20261126/fit_r780_two_remaining_complete_roll_components.py | 6292 | cf8750b912d9ecb42c42e4cb8bd85f413f0f294f5f6f4ee01687e3466f3d2d1b | b54f7ab2e866f7067fec92c8fad5b5c8af1c319c |
-| scripts/resume_20261126/solve_r780_exact_crowns_and_normalized_whole_rolls.py | 9764 | 3d96428646a72ea93d50912d9ebc7b68e3eec32e66b770c35212c69ed0b20132 | 7f66b35338788a5536686d19084da70601f2faeb |
-| scripts/resume_20261126/run_r780_exact_crowns_and_normalized_rolls.py | 13842 | 5284c464883dacc58565eeb798d550443bff1716f00ff8683b9022980910e6eb | f628819f8bdd434d915b35e14ec8f4a90935f153 |
-| .github/workflows/visible-larger-r780-exact-crowns-and-normalized-rolls.yml | 5331 | 49a1877613ae43825fef4cf5d070900e0531c34f64e10dcb3c0bda01d54aa9e0 | 32822f481863ba8233ea1cf69c4518dd247afb89 |
+完整文件|字节|SHA256|Git blob
+-|-:|-|-
+scripts/resume_20261126/r780_exact_bent_caps_and_closed_spatially_shifted_center.py|7152|fd049c726ed34f6060d2a4d7822457ca50ee6763b41b5ad125f3af320f1bf69e|c060440babebfd9712603d4df004513d9fcdc6b8
+scripts/resume_20261126/r780_complete_ring_arclength_and_physical_jets.py|7243|2a0f03fe17a930cc7a11a1f1bf141892dc890c9d4d7ef6bdd9899a6ab26baeae|8630fcd4c0531dbad84a7da81d4b1b59ca9eea56
+scripts/resume_20261126/fit_r780_two_remaining_complete_roll_components.py|6292|cf8750b912d9ecb42c42e4cb8bd85f413f0f294f5f6f4ee01687e3466f3d2d1b|b54f7ab2e866f7067fec92c8fad5b5c8af1c319c
+scripts/resume_20261126/solve_r780_exact_crowns_and_normalized_whole_rolls.py|9764|3d96428646a72ea93d50912d9ebc7b68e3eec32e66b770c35212c69ed0b20132|7f66b35338788a5536686d19084da70601f2faeb
+scripts/resume_20261126/run_r780_exact_crowns_and_normalized_rolls.py|13842|5284c464883dacc58565eeb798d550443bff1716f00ff8683b9022980910e6eb|f628819f8bdd434d915b35e14ec8f4a90935f153
+.github/workflows/visible-larger-r780-exact-crowns-and-normalized-rolls.yml|5331|49a1877613ae43825fef4cf5d070900e0531c34f64e10dcb3c0bda01d54aa9e0|32822f481863ba8233ea1cf69c4518dd247afb89
 
 本次root云端小文本发布依根README fallback授权，不是本地pull。所有原结论和新输入的剩余全域责任继续；原四项受限研究不会被用作课题完成。

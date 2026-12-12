@@ -2,12 +2,12 @@
 
 **Physical numerical experiment.** Use one material phase shared by the initial and eight moving R2151 positions. Add the actual compactly supported normal and tangent displacements of R2270, including its slow-derivative correction. The rows below use initial wave energy 30 ppb and material frequency scale $h=.0015$. Each peak covers all nine physical times as appropriate, two common phase shifts and a separate $137\times113$ material grid. The remainder is the norm of the actual incremental Gram difference minus the ideal shared-wave increment.
 
-| Patch | Remainder without slow term (ppb) | With slow term (ppb) | Actual total relative peak (ppb) | Largest sampled absolute principal curvature |
-|---|---:|---:|---:|---:|
-| Near-mirror shoulder contact | 532.55282 | 290.40948 | 627.72262 | 1.79814140 |
-| Shoulder near $(1.3563,.5139)$ | 158.11582 | 38.46667 | 39.78638 | 1.74870155 |
-| Interior saddle | 125.31035 | 52.74081 | 70.79657 | 2.42612842 |
-| Positive-curvature shoulder | 67.05346 | 14.30980 | 13.80611 | 3.06368120 |
+Patch|Remainder without slow term (ppb)|With slow term (ppb)|Actual total relative peak (ppb)|Largest sampled absolute principal curvature
+-|-:|-:|-:|-:
+Near-mirror shoulder contact|532.55282|290.40948|627.72262|1.79814140
+Shoulder near $(1.3563,.5139)$|158.11582|38.46667|39.78638|1.74870155
+Interior saddle|125.31035|52.74081|70.79657|2.42612842
+Positive-curvature shoulder|67.05346|14.30980|13.80611|3.06368120
 
 At 1 ppb reference energy and the same scale, the corrected remainders for these four patches are $51.78982,7.02342,9.63222,2.61567$ ppb. Thus the small-parameter existence formula alone does not pay the observed finite costs. At 30 ppb the positive patch exceeds the existing sphere's curvature budget.
 

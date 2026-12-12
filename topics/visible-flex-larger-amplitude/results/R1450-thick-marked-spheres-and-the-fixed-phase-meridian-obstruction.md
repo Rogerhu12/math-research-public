@@ -41,10 +41,10 @@ The bare planar core contributes exactly.016. On every one of the319 remaining r
 
 In units of2^-84 the separate executed intervals are:
 
-| Body | y-meridian lower / upper | z-meridian lower / upper |
-|---|---|---|
-| V8 a5bc | 43038802206732094911299464 / 43038803430323189185112948 | 43010179813750108157594642 / 43010182155010518770977488 |
-| Native c386 | 43038802207104065877312885 / 43038803430695160844299158 | 43010179814301723128350976 / 43010182155562134083719433 |
+Body|y-meridian lower / upper|z-meridian lower / upper
+-|-|-
+V8 a5bc|43038802206732094911299464 / 43038803430323189185112948|43010179813750108157594642 / 43010182155010518770977488
+Native c386|43038802207104065877312885 / 43038803430695160844299158|43010179814301723128350976 / 43010182155562134083719433
 
 Both tagged lengths dominate the corresponding bare lengths. The shorter tagged meridian increases by less than1e-10: on its only changed segment the planar length is at most.013 and the transported graph gradient is below.000085, so the extra length is at most .013·.000085²/2<1e-10.
 
@@ -63,15 +63,15 @@ The two canonical physical byte streams have identical length5901049 and differe
 
 The serialization has a fixed ASCII header, dimensions as unsigned32-bit big-endian integers, then the exact xc,L,flat/taper radii, every radial node and every retained position/first-/second-jet Fourier coefficient as big-endian binary64. Signed zero is normalized. Only pure generators and these compact identities are stored. Every future reconstruction must check its own complete word before transferring a certificate.
 
-| Complete pure source object | Git blob / bytes |
-|---|---|
-| Geometric programs, original full proof and failed-budget ledger | a663c8a98d3de58197838eb134f76437f2e765f6 / 73502 |
-| Corrected arithmetic kernels, canonical digest and cold entry | 506e14f997763a1defa2ef67d67318316b152e57 / 14063 |
-| Exact full cold module manifest | 86b0db4b8fb2d395e31375db3c94adf0eccedad4 / 24129 |
-| Full meridian interval program and scope proof | 185d85e6cd89933431acc6260f18021031aa25a6 / 4935 |
-| Staged reconstruction reader without large binary reads | cbe901afd5cd5d39cd1837d7e85d8dcdb5fd0545 / 2253 |
-| Independent native geometry/energy reviewer | ef44925757d21aa419a82ab444e604b584c766a9 / 7584 |
-| Independent native identity/axis reviewer | 3a4efe825f33136c26fd0539c7c7a55e848b5a60 / 7792 |
+Complete pure source object|Git blob / bytes
+-|-
+Geometric programs, original full proof and failed-budget ledger|a663c8a98d3de58197838eb134f76437f2e765f6 / 73502
+Corrected arithmetic kernels, canonical digest and cold entry|506e14f997763a1defa2ef67d67318316b152e57 / 14063
+Exact full cold module manifest|86b0db4b8fb2d395e31375db3c94adf0eccedad4 / 24129
+Full meridian interval program and scope proof|185d85e6cd89933431acc6260f18021031aa25a6 / 4935
+Staged reconstruction reader without large binary reads|cbe901afd5cd5d39cd1837d7e85d8dcdb5fd0545 / 2253
+Independent native geometry/energy reviewer|ef44925757d21aa419a82ab444e604b584c766a9 / 7584
+Independent native identity/axis reviewer|3a4efe825f33136c26fd0539c7c7a55e848b5a60 / 7792
 
 The manifest fixes all90 selected source modules,277 literal relative dependencies,308187 source bytes and18 complete small source packs, including its fixed main-source identities. Restore those exact modules; run `node c2_tangent_mirror_fixed_certificate_case.js all`. The axis program is a separate complete budget. The staged reader may reconstruct once and reject any SHA256 different from the intended body before running it.
 

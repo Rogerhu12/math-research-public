@@ -29,14 +29,14 @@ The separate frozen latitude-arclength target gave full Gram .01707355998184536,
 
 The actual normal screen examined 111539560 ordered near chords and retained 81822. Its finite radius upper estimate was .25685215725266836, ratio .10005251092619313. This finite positive chord screen is not a reach lower certificate, and the independent curvature already fails the necessary sampled bound.
 
-| Actual output member | Bytes | SHA-256 |
-|---|---:|---|
-| equal-rays.jsonl | 7947 | 17d3210e6d8d523cc468cda928a77db351d15d7e709fc340cfe22752be6050d4 |
-| maps/field.npy | 86456 | 1c35704d2b1716241e0046c5b410c4f52c3b5e91420737151e6c02bdacad755c |
-| maps/latitude_metric.npz | 3160 | 07d3a77850ca095a382d89afb13f7278703d3a5f9074d34133d97dc0fca08a5c |
-| maps/metric.npz | 5650 | 404d4bb88cf5f399db20e1a6255546063abc26236ecf73da73e800940ea3a21b |
-| maps/physical.npy | 416 | bf5bfc1298b94b16d261e958c725c2cff2f9e45fde02e6e92df5599838577369 |
-| maps/rays.npz | 353400 | 9afa9d0b2ce91c2f273d6d9b4c81bf1d0fc880f8475433d2bfe9820749ece78d |
+Actual output member|Bytes|SHA-256
+-|-:|-
+equal-rays.jsonl|7947|17d3210e6d8d523cc468cda928a77db351d15d7e709fc340cfe22752be6050d4
+maps/field.npy|86456|1c35704d2b1716241e0046c5b410c4f52c3b5e91420737151e6c02bdacad755c
+maps/latitude_metric.npz|3160|07d3a77850ca095a382d89afb13f7278703d3a5f9074d34133d97dc0fca08a5c
+maps/metric.npz|5650|404d4bb88cf5f399db20e1a6255546063abc26236ecf73da73e800940ea3a21b
+maps/physical.npy|416|bf5bfc1298b94b16d261e958c725c2cff2f9e45fde02e6e92df5599838577369
+maps/rays.npz|353400|9afa9d0b2ce91c2f273d6d9b4c81bf1d0fc880f8475433d2bfe9820749ece78d
 
 The complete parent is retained for a joint genuine world, angular-coordinate and radial-metric solve. No frozen-input solver refinement, full all-time metric bound or complete thickness claim has been obtained by this run.
 
@@ -80,18 +80,18 @@ python computations/c9e73f4a_constructive_mixed_cone.py warm/source.json warm/sh
 
 工件15902443282，65777B，官方ZIP SHA256 `af269df5e0f976e9f99a0d336a841839b199cf3c26e565372ad1fe16f32e42ad`。Python3.12.16/numpy2.5.5/scipy1.18.1/osqp1.1.3/clarabel0.11.1；实际topic199979432B。完整成员：
 
-|成员|B|SHA256|
-|---|---:|---|
-|exact-mark.json|1080|724f128e661cc3079306f13c014852bfc21822122d542725eb7c1269c3a765fe|
-|input.json|288|a2c34b920bcfb5cb871f442c05959b324c4aaee178b2b1e9e1d6d07d763620fd|
-|maps/step0.npz|13272|4136a996475cc650a43fd94305c4feec7d5356c69d9747aca1cd5cc14fb2c23d|
-|maps/step1.npz|13272|ff4ad28c74ecea184e723fa89eb93d856a0989650d2fb82d5e06a51a892f4b57|
-|maps/step2.npz|13272|c8b822376f4854d4cb607e9eae92bab8244ab002cfbb92190340eb54d0545834|
-|maps/step3.npz|13272|7f76b9d028e05659e75a1e37cc5ca8735af0fbc6a57aeed350b32f864009b46e|
-|maps/step4.npz|13272|005fa2e3976648515aed350f3c04e720365b9246cc8d4d4eda9fbcb16bfa5db3|
-|maps/step5.npz|13272|c9cfd21b7e98c5e3d84849a149c7e5f7bcf892dc4241a3b4bbba5a9fd49012e3|
-|mixed.jsonl|8727|0d0da36b1c12eaebd876fdad5edf8906c90b8618b1e32a3b27c98d06a051a6ea|
-|physical-lineage.json|126|83b28779aecb1f00d6ebb230df5f08cc039a0d13a2aec10470d9fc9075073014|
+成员|B|SHA256
+-|-:|-
+exact-mark.json|1080|724f128e661cc3079306f13c014852bfc21822122d542725eb7c1269c3a765fe
+input.json|288|a2c34b920bcfb5cb871f442c05959b324c4aaee178b2b1e9e1d6d07d763620fd
+maps/step0.npz|13272|4136a996475cc650a43fd94305c4feec7d5356c69d9747aca1cd5cc14fb2c23d
+maps/step1.npz|13272|ff4ad28c74ecea184e723fa89eb93d856a0989650d2fb82d5e06a51a892f4b57
+maps/step2.npz|13272|c8b822376f4854d4cb607e9eae92bab8244ab002cfbb92190340eb54d0545834
+maps/step3.npz|13272|7f76b9d028e05659e75a1e37cc5ca8735af0fbc6a57aeed350b32f864009b46e
+maps/step4.npz|13272|005fa2e3976648515aed350f3c04e720365b9246cc8d4d4eda9fbcb16bfa5db3
+maps/step5.npz|13272|c9cfd21b7e98c5e3d84849a149c7e5f7bcf892dc4241a3b4bbba5a9fd49012e3
+mixed.jsonl|8727|0d0da36b1c12eaebd876fdad5edf8906c90b8618b1e32a3b27c98d06a051a6ea
+physical-lineage.json|126|83b28779aecb1f00d6ebb230df5f08cc039a0d13a2aec10470d9fc9075073014
 
 后继只能接实存step5的c9cfd21b…，把真实偏网峰纳入新完整世界/叶/自由参考锥，不重跑旧首步为新结果。
 

@@ -37,14 +37,14 @@ All derivatives are obtained before truncation. The retained degrees are 23, 60 
 
 On each box the lower eigenvalue of a real symmetric matrix with lower diagonal bounds $a,c$ and absolute off-diagonal upper bound $b$ is at least $(a+c-\operatorname{hypot}(a-c,2b))/2$. The computation separately encloses $H$ and $3.014g-H$. At $y=1$, set $D=(V\cdot V)U-(U\cdot V)V$ and $A=T-U=\widehat P_{qq}$. The planar orientation numerator is $e_z\cdot(V\times A)$. The inward geodesic curvature numerator is $-D\cdot A$, since $D$ points out of the disk and is orthogonal to the rim tangent. The table rounds all lower bounds down.
 
-| Time cells in cosine order | $H$ | $3.014g-H$ | Planar rim numerator | Inward rim numerator |
-|---|---:|---:|---:|---:|
-| 0–23 | .48965 | 2.93363 | 1.21315 | 1.85683 |
-| 24–47 | .50192 | 2.95300 | 1.24641 | 1.84894 |
-| 48–71 | .53860 | 3.01579 | 1.33046 | 1.84816 |
-| 72–95 | .53860 | 3.01130 | 1.32995 | 1.84924 |
-| 96–119 | .50192 | 2.94655 | 1.24621 | 1.85022 |
-| 120–143 | .48965 | 2.92686 | 1.21316 | 1.85841 |
+Time cells in cosine order|$H$|$3.014g-H$|Planar rim numerator|Inward rim numerator
+-|-:|-:|-:|-:
+0–23|.48965|2.93363|1.21315|1.85683
+24–47|.50192|2.95300|1.24641|1.84894
+48–71|.53860|3.01579|1.33046|1.84816
+72–95|.53860|3.01130|1.32995|1.84924
+96–119|.50192|2.94655|1.24621|1.85022
+120–143|.48965|2.92686|1.21316|1.85841
 
 ## The closed disk and its boundary normal cones
 

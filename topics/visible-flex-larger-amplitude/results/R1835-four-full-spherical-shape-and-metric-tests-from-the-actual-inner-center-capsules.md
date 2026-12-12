@@ -8,12 +8,12 @@ At each of five time anchors use $v=\arcsin(.997/\rho)$, where $\rho$ is the ful
 
 The fit penalizes the true signed support, both principal curvatures, the initial radial ceiling, and all components of the first form whitened against the time mean. The geometric terms use independent material-free world charts. The reported full metric assessment uses first derivatives of the registered Cartesian positions and compares against its own initial $E_0,\sqrt{E_0G_0},G_0$. The complete native run 48728014630 used 65 first-stage and 95 second-stage iteration limits. The final independent chart had 53 latitude samples before insertion of four additional rows, 88 angles and 13 phases. The native belt calibration error was below $4.89\times10^{-15}$.
 
-| Word | Radial controls | Sampled minimum support | Principal curvature interval | Initial radius | Peak radius | Relative $qq$ error |
-|---|---:|---:|---:|---:|---:|---:|
-| geometry7 | 7 | .3724 | [-2.577,9.013] | 5.099 | 16.627 | $2.1683\,10^5$ |
-| geometry11 | 11 | .2721 | [-2.478,11.153] | 5.077 | 14.435 | $4.4781\,10^5$ |
-| coupled7 | 7 | .2747 | [-2.464,11.112] | 5.047 | 13.525 | $2.8697\,10^5$ |
-| coupled11 | 11 | .2754 | [-2.373,10.835] | 5.031 | 10.980 | $3.4240\,10^5$ |
+Word|Radial controls|Sampled minimum support|Principal curvature interval|Initial radius|Peak radius|Relative $qq$ error
+-|-:|-:|-:|-:|-:|-:
+geometry7|7|.3724|[-2.577,9.013]|5.099|16.627|$2.1683\,10^5$
+geometry11|11|.2721|[-2.478,11.153]|5.077|14.435|$4.4781\,10^5$
+coupled7|7|.2747|[-2.464,11.112]|5.047|13.525|$2.8697\,10^5$
+coupled11|11|.2754|[-2.373,10.835]|5.031|10.980|$3.4240\,10^5$
 
 At the terminal time the initial finite projection already missed the sampled capsule value of $v$ by as much as $.231$ for the seven-control basis and $.229$ for the eleven-control basis. The initial controls gave all-phase radii about $16$. The very large final angular discrepancies were less visible in the fitted time-mean whitening norm, whose maximum was between $11.39$ and $11.73$. Against the actual initial tensor the final $ss$ errors ranged from $257$ to $4874$ and the mixed errors ranged from $655$ to $3045$. Even the best sampled maximum absolute principal curvature was above nine. These observations apply to these finite physical representations and preserve the separate exact capsule statement of R1831.
 

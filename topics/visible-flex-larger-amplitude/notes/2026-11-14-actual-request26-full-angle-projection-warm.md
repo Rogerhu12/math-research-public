@@ -87,11 +87,11 @@ not KKT data of the complete R265 quadratic.
 
 The actual radial repair and selection were:
 
-|Candidate|Actual repair factor|Damped-model decrease / selection|
-|---|---:|---|
-|Original-ray feasible backup|`6.499225294503624e-6`|`6.961475996012835e-6`|
-|Locally projected candidate|`0.8606834326670906`|Selected by the feasible-segment minimization|
-|Final segment combination|`1`|Segment parameter `tau=1`; decrease `0.4990204300440543`|
+Candidate|Actual repair factor|Damped-model decrease / selection
+-|-:|-
+Original-ray feasible backup|`6.499225294503624e-6`|`6.961475996012835e-6`
+Locally projected candidate|`0.8606834326670906`|Selected by the feasible-segment minimization
+Final segment combination|`1`|Segment parameter `tau=1`; decrease `0.4990204300440543`
 
 Thus this run actually selected the repaired projection, not the tiny
 original-ray fallback. The final full 10,240-row slack minimum is
@@ -117,18 +117,18 @@ locations; no particular midpoint is inferred from them.
 
 The next three trials show the relevant remaining limitation:
 
-|Alpha|Node / midpoint failures|Actual fixed-weight merit|Actual / predicted ratio|Original two-RMS result|
-|---|---|---:|---:|---|
-|`2^-4`|0 / 0|`44.39021619489074`|`0.9995801037337599`|Left RMS intervals472 and481 invalid; right RMS valid|
-|`2^-5`|0 / 0|`44.41714278968988`|`0.9985290905945535`|Left RMS interval481 invalid; right RMS valid|
-|`2^-6`|0 / 0|`44.43069444899323`|`0.9990257930877813`|Both original RMS sets valid; accepted warm step|
+Alpha|Node / midpoint failures|Actual fixed-weight merit|Actual / predicted ratio|Original two-RMS result
+-|-|-:|-:|-
+`2^-4`|0 / 0|`44.39021619489074`|`0.9995801037337599`|Left RMS intervals472 and481 invalid; right RMS valid
+`2^-5`|0 / 0|`44.41714278968988`|`0.9985290905945535`|Left RMS interval481 invalid; right RMS valid
+`2^-6`|0 / 0|`44.43069444899323`|`0.9990257930877813`|Both original RMS sets valid; accepted warm step
 
 At `2^-4`, the two actually reported left RMS minima are:
 
-|Interval|Physical phi|Actual beta squared|
-|---|---:|---:|
-|472|`0`|`-0.17651823084561058`|
-|481|`3.107845076256309`|`-0.08892785650304247`|
+Interval|Physical phi|Actual beta squared
+-|-:|-:
+472|`0`|`-0.17651823084561058`
+481|`3.107845076256309`|`-0.08892785650304247`
 
 At `2^-5`, interval481 alone fails, at phi0 with beta squared
 `-0.008204128545981293`. At these two rejected steps **every angle in all
@@ -138,13 +138,13 @@ omitted angle within that set.
 
 At the accepted `2^-6` step, the five modeled actual minima are:
 
-|Interval|Minimum actual beta squared|Original angle index|
-|---|---:|---:|
-|473|`0.0005257483169005539`|0|
-|475|`0.5930339726704557`|0|
-|477|`0.522823660008334`|0|
-|479|`0.5545465562835165`|0|
-|480|`0.00598628254080491`|1013|
+Interval|Minimum actual beta squared|Original angle index
+-|-:|-:
+473|`0.0005257483169005539`|0
+475|`0.5930339726704557`|0
+477|`0.522823660008334`|0
+479|`0.5545465562835165`|0
+480|`0.00598628254080491`|1013
 
 The model's merit decreases from `44.44434208099914` to
 `44.43069444899323`, a genuine decrease of `0.013647632005913124` under
@@ -185,16 +185,16 @@ the current H occurred.
 
 ## Principal output identities and immediate continuation
 
-|File relative to the artifact root|SHA256|
-|---|---|
-|`full-angle-warm/model-000.json`|`25cc92bf220aa8645ef6a1b8983da19ef9ae422eb16d029d4e5482c2c02f62eb`|
-|`full-angle-warm/driver-status.json`|`b607c17d5a8a3c9f6ef96899a90dad1d6b59b7a550b78a539f42ac5c659ae64d`|
-|`full-angle-warm/direction-00.json.gz`|`01b02e8b403f5c22618b4ce12630c0025d10b0877cdaf059b3f58800dac5e18e`|
-|`full-angle-warm/all-angle-selection-candidates.json.gz`|`c504e1b7a9341edb02f0c19881b4ec67e0121251b160704cc11fc20a4a4c05c1`|
-|`full-angle-warm/all-angle-linear-margins.json.gz`|`8a620bb2ff143be7327ccdaa5f9ec1db390012bae335ea30b19c6530ff1b5f67`|
-|`full-angle-warm/full-angle-operator-check.json`|`6fcc057cdd93544f80adda93627771631e5f829c7d9deb401c26a1fc61a803c9`|
-|`full-angle-warm/domain-operator/manifest.json`|`b06b88f5d426c84a6e7697d561caa7cc68e523d6414d2d6d647cc08e9acdac11`|
-|`physical-response/response-check.json`|`340f51dcadf735efddb5ad6ed733f77b9dd4b2701a16641fc68d0c84f43f7d5c`|
+File relative to the artifact root|SHA256
+-|-
+`full-angle-warm/model-000.json`|`25cc92bf220aa8645ef6a1b8983da19ef9ae422eb16d029d4e5482c2c02f62eb`
+`full-angle-warm/driver-status.json`|`b607c17d5a8a3c9f6ef96899a90dad1d6b59b7a550b78a539f42ac5c659ae64d`
+`full-angle-warm/direction-00.json.gz`|`01b02e8b403f5c22618b4ce12630c0025d10b0877cdaf059b3f58800dac5e18e`
+`full-angle-warm/all-angle-selection-candidates.json.gz`|`c504e1b7a9341edb02f0c19881b4ec67e0121251b160704cc11fc20a4a4c05c1`
+`full-angle-warm/all-angle-linear-margins.json.gz`|`8a620bb2ff143be7327ccdaa5f9ec1db390012bae335ea30b19c6530ff1b5f67`
+`full-angle-warm/full-angle-operator-check.json`|`6fcc057cdd93544f80adda93627771631e5f829c7d9deb401c26a1fc61a803c9`
+`full-angle-warm/domain-operator/manifest.json`|`b06b88f5d426c84a6e7697d561caa7cc68e523d6414d2d6d647cc08e9acdac11`
+`physical-response/response-check.json`|`340f51dcadf735efddb5ad6ed733f77b9dd4b2701a16641fc68d0c84f43f7d5c`
 
 The next bounded experiment can start from this actual new warm and add
 the two actually observed neighboring left-RMS queries, intervals472 and

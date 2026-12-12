@@ -49,12 +49,12 @@ Their positions in the very same reconstructed Euclidean world have radial diffe
 
 The original 384/order5 price returns C>30.8317710 and C D0>13.398966. It already contradicts the necessary curvature condition C D0<=10 for reach>=D0/10. The later original grids give stronger lower bounds, as shown below. These are not claims that C is equal to a computed upper estimate. The strict obstruction also survives the sufficiently small smoothing that preserves the actual donor neighborhoods. Consequently this particular bridge cannot sit inside a qualifying sphere; it is not merely waiting for an outer closure to repair it.
 
-|Original cells/order|Inverse defect upper|Four-control correction upper|Corrected support lower|Certified lower bound on C D0|
-|---|---:|---:|---:|---:|
-|192/4|0.528161127692204|0.005862216496637058|0.14433584895441712|>12.004798|
-|384/5|0.5262329213482028|0.000059257091554289004|0.299006743494043|>13.398966|
-|768/5|0.5262297111264063|0.000056466268737270275|0.3728098069089008|>14.079318|
-|1536/6|0.5262296083357206|0.000056397920270051755|0.40926770892141134|>14.292855|
+Original cells/order|Inverse defect upper|Four-control correction upper|Corrected support lower|Certified lower bound on C D0
+-|-:|-:|-:|-:
+192/4|0.528161127692204|0.005862216496637058|0.14433584895441712|>12.004798
+384/5|0.5262329213482028|0.000059257091554289004|0.299006743494043|>13.398966
+768/5|0.5262297111264063|0.000056466268737270275|0.3728098069089008|>14.079318
+1536/6|0.5262296083357206|0.000056397920270051755|0.40926770892141134|>14.292855
 
 The displayed lower bounds use exact integer downward rounding at 10^-6. The source also checks the exact Boolean `priceAboveTen`; all four original grids return true. Its printed binary64 diagnostic fields are not used to decide that inequality.
 
@@ -76,11 +76,11 @@ A diagnostic true-frame reader integrates F'=dx_j F_j, (F_j)'=−p'_j(p^k F_k)/P
 
 Root reviewed the normalized equations, the noncharacteristic integral construction, the determinant of Dx, the exact donor matching, the smoothing/recorrection argument, the fixed-point Taylor enclosure and the whole-time curvature prices. It independently executed every original first-input budget 192/order4,384/order5,768/order5,1536/order6, every lower-curvature input budget 384/order5,768/order5,1536/order6, and the full 1536-moment/600-space/five-time true-frame diagnostic. All original return fields match exactly. The first input's price extension was also run on all four original grids; all original existence fields are unchanged.
 
-|Lower-curvature cells/order|Exact upward C bound|Exact upward length bound|Exact upward C times length bound|Inverse defect upper|Exact correction upper|Corrected support lower|
-|---|---:|---:|---:|---:|---:|---:|
-|384/5|<4.114911|<1.752208|<7.210175|0.002213128050710836|0.0000039737444767507725|0.29715722783726034|
-|768/5|<4.08811|<1.703696|<6.964896|0.0022048946814968787|0.0000023996110085123224|0.37112544861145136|
-|1536/6|<4.074916|<1.679494|<6.843792|0.0022046313280731237|0.0000023491195844606415|0.4076564245484178|
+Lower-curvature cells/order|Exact upward C bound|Exact upward length bound|Exact upward C times length bound|Inverse defect upper|Exact correction upper|Corrected support lower
+-|-:|-:|-:|-:|-:|-:
+384/5|<4.114911|<1.752208|<7.210175|0.002213128050710836|0.0000039737444767507725|0.29715722783726034
+768/5|<4.08811|<1.703696|<6.964896|0.0022048946814968787|0.0000023996110085123224|0.37112544861145136
+1536/6|<4.074916|<1.679494|<6.843792|0.0022046313280731237|0.0000023491195844606415|0.4076564245484178
 
 For every grid the proved coefficient correction is strictly below the preliminary 0.0001 box used for the curvature prices. The certificate reports exact integer upper numerators at denominator 10^6 before conversion to display decimals. In particular the final continuous inequalities C<4.074916 and L<1.679494 are decided by integer enclosures, not rounded floating outputs. Every whole chronological interval [j/8,(j+1)/8] is bounded; no interpolation between sampled times is assumed.
 
@@ -88,13 +88,13 @@ To obtain the stated smooth strip diameter bound, first choose smoothing suffici
 
 The true-frame diagnostic returns the following finite data for the lower-curvature word. All 601 centerline points were used at every listed time, including all pair distances. The sampled diameter is a lower bound for the continuous centerline diameter, and the sampled reach expression is only an upper obstruction; neither certifies a tube.
 
-|Time|Sample curvature maximum|Sample centerline diameter|Polygonal centerline length|Sample reach upper obstruction|
-|---|---:|---:|---:|---:|
-|0|4.061427506101151|1.3019635366827635|1.6546082104765991|0.3407318822482578|
-|0.25|2.9523048904786577|1.3020635887395415|1.654608212067985|0.44708992353621274|
-|0.5|2.2500000001085882|1.3021139121802556|1.6546082128357833|0.5658447136000488|
-|0.75|1.7147619193574621|1.3021436014922438|1.6546082132661697|0.7119181076397036|
-|1|1.805078891410402|1.3021617846584752|1.654608213491048|0.9124231479588396|
+Time|Sample curvature maximum|Sample centerline diameter|Polygonal centerline length|Sample reach upper obstruction
+-|-:|-:|-:|-:
+0|4.061427506101151|1.3019635366827635|1.6546082104765991|0.3407318822482578
+0.25|2.9523048904786577|1.3020635887395415|1.654608212067985|0.44708992353621274
+0.5|2.2500000001085882|1.3021139121802556|1.6546082128357833|0.5658447136000488
+0.75|1.7147619193574621|1.3021436014922438|1.6546082132661697|0.7119181076397036
+1|1.805078891410402|1.3021617846584752|1.654608213491048|0.9124231479588396
 
 The original finite endpoint moment residual has max absolute value 2.052e-10, consistent across all five times. It is a diagnostic of the independent floating solver; exact moment solvability comes from the interval inverse bound and linear equations above. No fitted state arrays are stored. The six committed files contain pure algorithms and the explicit independent rational/algebraic inputs only.
 

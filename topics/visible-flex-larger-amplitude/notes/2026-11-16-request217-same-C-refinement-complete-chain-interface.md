@@ -34,16 +34,16 @@ $$
 
 新增 source plan 有八个实际输出，全部写入真实 computations/HERE 的新 basename。旧文件不覆盖，不通过运行时 monkey-patch 修改旧类或模块全局。
 
-|新角色|真实原数学正文|本次确切来源修改|
-|---|---|---|
-|head|R489 完整头部与 cut 重算|登记实际220首 driver / launcher / deadline，独立 schema 和必要 frame|
-|leaf|R492 同语义 E0/E1/E2 与准确 cut 求值|绑定本次真实 head 源与 schema|
-|bridge|R495 实际场族适配|绑定本次 leaf，明确实际220增模态 Cut / Prefix 来源|
-|tail|R500 完整 E(r) 查询桥|绑定本次 head / leaf，原 old/new 完整域与 live refine 算法保留|
-|metric0|R495→R504 原112 live完整 metric|使用本次 bridge / tail；原四 Loewner、闭 DFS 和全覆盖不变|
-|metric1|R495→R504 分辨率112 live完整 metric|同上，实际 CP 属于原真实五因子精化|
-|metric2|R495→R504 增模态 live完整 metric|同上，并登记实际220 M 的 Cut / Prefix / Cuff / Cap|
-|evidence|R495→R504 全域 operator-norm 与系列比较|三层使用同一新必要 schema，实际220材料来源；原测量、全t证明和比较不变|
+新角色|真实原数学正文|本次确切来源修改
+-|-|-
+head|R489 完整头部与 cut 重算|登记实际220首 driver / launcher / deadline，独立 schema 和必要 frame
+leaf|R492 同语义 E0/E1/E2 与准确 cut 求值|绑定本次真实 head 源与 schema
+bridge|R495 实际场族适配|绑定本次 leaf，明确实际220增模态 Cut / Prefix 来源
+tail|R500 完整 E(r) 查询桥|绑定本次 head / leaf，原 old/new 完整域与 live refine 算法保留
+metric0|R495→R504 原112 live完整 metric|使用本次 bridge / tail；原四 Loewner、闭 DFS 和全覆盖不变
+metric1|R495→R504 分辨率112 live完整 metric|同上，实际 CP 属于原真实五因子精化
+metric2|R495→R504 增模态 live完整 metric|同上，并登记实际220 M 的 Cut / Prefix / Cuff / Cap
+evidence|R495→R504 全域 operator-norm 与系列比较|三层使用同一新必要 schema，实际220材料来源；原测量、全t证明和比较不变
 
 生成器逐个核完整 baseline 的 bytes/SHA，按完整 literal replacement/count 顺序形成每个中间文本，再核每个中间与最终 bytes/SHA。三个 metric 和 evidence 的 R495、R504 中间文本只在内存中按真实完整身份核定，不需要另写无关的旧输出文件。所有八个最终目标在任何写入之前必须不存在；实际写入采用独占新文件，不能覆盖祖先。
 
@@ -81,18 +81,18 @@ measure 使用真实首材料 B、首 plan 和 assembly，核同准确闭目标�
 
 唯一 namespace、初始时间及18900秒科学计划、2700秒读回预留来自真正原 job。科学来源严格取 BVP-launch 实际绑定的 actual_job_deadline；缺失时不能用一份自造截止时间启动科学。
 
-|新责任|显式计划|
-|---|---:|
-|完整新 head + cut +自身关闭|1800秒|
-|其中原 f12f head 工作 cap|1650秒|
-|原完整 cut 读回预留|120秒|
-|子进程关闭预留|30秒|
-|每个完整 metric|240秒|
-|每个全域 operator measurement|300秒|
-|系列 compare|120秒|
-|每个必要 metadata reader|至多300秒，裁同一原读回截止时间|
-|暂存盘 free reserve|2147483648 bytes|
-|后继开始前的终测/关闭计划预留|900秒|
+新责任|显式计划
+-|-:
+完整新 head + cut +自身关闭|1800秒
+其中原 f12f head 工作 cap|1650秒
+原完整 cut 读回预留|120秒
+子进程关闭预留|30秒
+每个完整 metric|240秒
+每个全域 operator measurement|300秒
+系列 compare|120秒
+每个必要 metadata reader|至多300秒，裁同一原读回截止时间
+暂存盘 free reserve|2147483648 bytes
+后继开始前的终测/关闭计划预留|900秒
 
 新 head 工作参数为 precision384、积分 absolute128/relative112、analytic guard8、evaluation limit100000、value-width32、原 max_depth48、query_depth16、max_panels400000、max_query_nodes400000。每个均是实际新声明的工作参数，原 f12f CLI 自己检查原合法域。它们不是一个已经完成的精度证书。
 
@@ -108,12 +108,12 @@ measure 使用真实首材料 B、首 plan 和 assembly，核同准确闭目标�
 
 所有路径均取真实工作视图 computations/HERE、原 namespace 和相同 GITHUB_RUN_ID / GITHUB_SHA。入口 CLI 在 Actions 中调用；文中命令只是接口，不是已执行记录。`OUTER`与`OUTER_SHA`表示末表所列真实217请求路径与完整SHA。
 
-|路径参数|workflow实际来源|
-|---|---|
-| `--base` | `$VISIBLE_BASE`，原205 namespace，起点不重开 |
-| `--computations` | `$VISIBLE_COMPUTATIONS`，222工作视图内topic/computations，与实际脚本HERE一致 |
-| `--source-topic` | `$VISIBLE_SOURCE_TOPIC`，原恢复步骤写入GITHUB_ENV、位于原BASE的公开数学源码目录；它不是工作视图的topic目录 |
-| `--proof-directory` | `$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/results`，GITHUB_WORKSPACE经222环境文件明确指向工作视图 |
+路径参数|workflow实际来源
+-|-
+`--base`|`$VISIBLE_BASE`，原205 namespace，起点不重开
+`--computations`|`$VISIBLE_COMPUTATIONS`，222工作视图内topic/computations，与实际脚本HERE一致
+`--source-topic`|`$VISIBLE_SOURCE_TOPIC`，原恢复步骤写入GITHUB_ENV、位于原BASE的公开数学源码目录；它不是工作视图的topic目录
+`--proof-directory`|`$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/results`，GITHUB_WORKSPACE经222环境文件明确指向工作视图
 
 每个实际slot先加载同一222环境文件。下列请求参数和路径不能用一个存在于别处的同名文件替代。
 
@@ -178,12 +178,12 @@ marker schema是 request217-complete-same-C-consumer-readback-marker-v1，路径
 
 八个stage按原固定顺序全部保留。未启动者返回其真正reason，不要求不存在的结果文件。已启动者必须有真实result，按对应原source/schema和完整bytes/SHA绑定后读取其必要对象：
 
-|stage|原必要对象的真实取得方式|
-|---|---|
-|head_recompute|调同一head source的readback；保原complete/quiet marker和新source/cut未付范围|
-|level0_metric、level1_metric、level2_metric|各自原metric目录的summary.json，核source/schema/result指针后完整发该角色frame|
-|level0_measure、level1_measure、level2_measure|同一evidence source的readback；核原actual_complete_result|
-|compare|同一evidence source的series readback；保持完整系列schema和原层/比较结果|
+stage|原必要对象的真实取得方式
+-|-
+head_recompute|调同一head source的readback；保原complete/quiet marker和新source/cut未付范围
+level0_metric、level1_metric、level2_metric|各自原metric目录的summary.json，核source/schema/result指针后完整发该角色frame
+level0_measure、level1_measure、level2_measure|同一evidence source的readback；核原actual_complete_result
+compare|同一evidence source的series readback；保持完整系列schema和原层/比较结果
 
 这些是不同语义责任的独立原必要对象，不是把一个超过90000 B的对象切成八份。主摘要只再保这些正文的完整身份及实际scope；report不复制每个大对象，唯一终态读取者仍须按compute中原角色frame读齐实际必要正文。
 
@@ -219,73 +219,73 @@ expand_rule_files给出明确逆表示，但不在运行中新增对拍或接受
 
 本次只组合真实来源和调用，不重复以下已发表条件证明，也不增加一个独立审核或科学前门：
 
-|已刊结果|本次使用的准确责任|
-|---|---|
-|[R489](../results/R489-same-C-complete-head-recomputation-and-cut-enclosure-intersection.md)|原全1440/six、同语义完整重算与cut叶交、原钟及真实子程|
-|[R492](../results/R492-same-C-leaf-refinement-for-the-fixed-target-and-accurate-cut-field.md)|同根族三语义叶进入准确target/L与准确cut七系数/完整六jet|
-|[R495](../results/R495-same-C-refined-leaf-complete-metric-consumers.md)|四明确真实场族的先原loader后独立新叶view，以及metric/evidence入口|
-|[R500](../results/R500-same-C-recomputed-head-and-complete-tail-query-enclosures.md)|新真实source累计半径进入全尾0阶E闭查询，旧/新/live覆盖交与fallback|
-|[R504](../results/R504-recomputed-C-query-complete-metric-and-evidence-consumers.md)|完整metric和series真实consumer、原root/DFS/全t与必要范围|
+已刊结果|本次使用的准确责任
+-|-
+[R489](../results/R489-same-C-complete-head-recomputation-and-cut-enclosure-intersection.md)|原全1440/six、同语义完整重算与cut叶交、原钟及真实子程
+[R492](../results/R492-same-C-leaf-refinement-for-the-fixed-target-and-accurate-cut-field.md)|同根族三语义叶进入准确target/L与准确cut七系数/完整六jet
+[R495](../results/R495-same-C-refined-leaf-complete-metric-consumers.md)|四明确真实场族的先原loader后独立新叶view，以及metric/evidence入口
+[R500](../results/R500-same-C-recomputed-head-and-complete-tail-query-enclosures.md)|新真实source累计半径进入全尾0阶E闭查询，旧/新/live覆盖交与fallback
+[R504](../results/R504-recomputed-C-query-complete-metric-and-evidence-consumers.md)|完整metric和series真实consumer、原root/DFS/全t与必要范围
 
 ### 9.1 最终六个执行与元数据文件
 
 以下表为实际冻结字节，不包含尚未产生的运行结果。除workflow外，路径均在本课题；完整diff及临时publication清单只作交接，不另存可再生展开。
 
-|责任|正式相对路径|bytes|SHA-256|
-|---|---|---:|---|
-|同C两slot runner|topics/visible-flex-larger-amplitude/computations/geometry_20261116_request217_same_C_refinement.py|45394|3c56bbdd264babfe128d2895a8498bb3003669b60fc17245c608a3b59004a2f7|
-|全部必要 reader|topics/visible-flex-larger-amplitude/computations/root_20261116_request217_same_C_necessary.py|35746|c64ef46a766d91ccb2f5dc684b4b663f8bdc75aa31e57c3f1f866f186c63600e|
-|完整composition|topics/visible-flex-larger-amplitude/computations/root_20261116_request217_same_C_composition.py|30178|ea0b98b410e04dc1abcc0eeb20f38d3cbd74a84a4854a258ce3ab749cdc4406f|
-|完整八view计划|topics/visible-flex-larger-amplitude/notes/request217-complete-same-C-source-plan.json|80964|68c284041ccb330e4d61f66161a0799643b9fd83c90016ddcdde3d9649a4b4de|
-|独立217请求|topics/visible-flex-larger-amplitude/notes/current-C-same-semantic-head-refinement217-request.json|26106|dbb6c4c6b4e8fecb955c40fa90c271733dccddef70c3bda9104829bd86a6a75c|
-|独立217完整workflow|.github/workflows/visible-current-C-same-semantic-head-refinement217.yml|86586|e361dfc2b7b932a6ec9ddbf923612c95af329ad23c2181252a9f3f8fdaf6c2a7|
+责任|正式相对路径|bytes|SHA-256
+-|-|-:|-
+同C两slot runner|topics/visible-flex-larger-amplitude/computations/geometry_20261116_request217_same_C_refinement.py|45394|3c56bbdd264babfe128d2895a8498bb3003669b60fc17245c608a3b59004a2f7
+全部必要 reader|topics/visible-flex-larger-amplitude/computations/root_20261116_request217_same_C_necessary.py|35746|c64ef46a766d91ccb2f5dc684b4b663f8bdc75aa31e57c3f1f866f186c63600e
+完整composition|topics/visible-flex-larger-amplitude/computations/root_20261116_request217_same_C_composition.py|30178|ea0b98b410e04dc1abcc0eeb20f38d3cbd74a84a4854a258ce3ab749cdc4406f
+完整八view计划|topics/visible-flex-larger-amplitude/notes/request217-complete-same-C-source-plan.json|80964|68c284041ccb330e4d61f66161a0799643b9fd83c90016ddcdde3d9649a4b4de
+独立217请求|topics/visible-flex-larger-amplitude/notes/current-C-same-semantic-head-refinement217-request.json|26106|dbb6c4c6b4e8fecb955c40fa90c271733dccddef70c3bda9104829bd86a6a75c
+独立217完整workflow|.github/workflows/visible-current-C-same-semantic-head-refinement217.yml|86586|e361dfc2b7b932a6ec9ddbf923612c95af329ad23c2181252a9f3f8fdaf6c2a7
 
 四个额外公开数学baseline属于已有论文/source责任，仍明确绑定原字节：
 
-|原baseline|bytes|SHA-256|
-|---|---:|---|
-|computations/geometry_20261116_same_C_full_head_refinement.py|42246|0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8|
-|computations/geometry_20261116_same_C_refined_leaf_target_and_cut.py|35549|a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7|
-|computations/geometry_20261116_same_C_refined_metric_family_bridge.py|12303|06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74|
-|computations/geometry_20261116_same_C_refined_head_tail_queries.py|29687|2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580|
+原baseline|bytes|SHA-256
+-|-:|-
+computations/geometry_20261116_same_C_full_head_refinement.py|42246|0ce2f7ab8d1cfc95097ac8089c41ecc1f888343c8432255bd91b1d6cc5d3f8f8
+computations/geometry_20261116_same_C_refined_leaf_target_and_cut.py|35549|a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7
+computations/geometry_20261116_same_C_refined_metric_family_bridge.py|12303|06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74
+computations/geometry_20261116_same_C_refined_head_tail_queries.py|29687|2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580
 
 ### 9.2 八个实际生成源
 
 这些身份是计划规定的完整输出；只有本次 Actions 已生成且 source-generation receipt 实际核回后，才是该运行已绑定的真实文件。它们不作为 Git 中已存在的 source 文件声明。
 
-|角色|computations/HERE 中的新 basename|bytes|SHA-256|
-|---|---|---:|---|
-|head|geometry_20261116_request217_same_C_full_head.py|42305|061cccfe69eea8121ceac1026d3962a06b067bdf877de580d35633a40d5c1b99|
-|leaf|geometry_20261116_request217_same_C_leaf_target_cut.py|35531|d856dd587792a7954d8b2973c6f64ae10c72d2e7907f78c15434c7e4093b9c97|
-|bridge|geometry_20261116_request217_same_C_metric_family.py|12358|380669effe0187bfee7a09aa9e6e8585292a7ed0f828a9d0ffbfa405472c4877|
-|tail|geometry_20261116_request217_same_C_tail_queries.py|29686|c5f08411bc4d051e23f7107197c395d320cfc2c6fbf230ae51d853bd7b977ba3|
-|metric0|geometry_20261116_request217_same_C_original112_metric.py|57273|ed8b07eaf0cf44913892c64dca54f2bfc2c51d662137f0ee8f3492d43fc2e776|
-|metric1|geometry_20261116_request217_same_C_resolution112_metric.py|57300|f133274cf0296083e93b9582056e84bbe1cabd5ec11b0a473033eb0380fbd987|
-|metric2|geometry_20261116_request217_same_C_incremental_M_metric.py|57429|41b6ea186be015b59f30d01f1de06f5e28e6bc455cacded0fdc9489201d7ead8|
-|evidence|geometry_20261116_request217_same_C_metric_evidence.py|65311|86477b9ee1610ed363bcd898d423552c02ca5134b4712c5f5914de6d1922cb2a|
+角色|computations/HERE 中的新 basename|bytes|SHA-256
+-|-|-:|-
+head|geometry_20261116_request217_same_C_full_head.py|42305|061cccfe69eea8121ceac1026d3962a06b067bdf877de580d35633a40d5c1b99
+leaf|geometry_20261116_request217_same_C_leaf_target_cut.py|35531|d856dd587792a7954d8b2973c6f64ae10c72d2e7907f78c15434c7e4093b9c97
+bridge|geometry_20261116_request217_same_C_metric_family.py|12358|380669effe0187bfee7a09aa9e6e8585292a7ed0f828a9d0ffbfa405472c4877
+tail|geometry_20261116_request217_same_C_tail_queries.py|29686|c5f08411bc4d051e23f7107197c395d320cfc2c6fbf230ae51d853bd7b977ba3
+metric0|geometry_20261116_request217_same_C_original112_metric.py|57273|ed8b07eaf0cf44913892c64dca54f2bfc2c51d662137f0ee8f3492d43fc2e776
+metric1|geometry_20261116_request217_same_C_resolution112_metric.py|57300|f133274cf0296083e93b9582056e84bbe1cabd5ec11b0a473033eb0380fbd987
+metric2|geometry_20261116_request217_same_C_incremental_M_metric.py|57429|41b6ea186be015b59f30d01f1de06f5e28e6bc455cacded0fdc9489201d7ead8
+evidence|geometry_20261116_request217_same_C_metric_evidence.py|65311|86477b9ee1610ed363bcd898d423552c02ca5134b4712c5f5914de6d1922cb2a
 
-|角色|实际新 schema|原必要 frame（存在时）|
-|---|---|---|
-|head|request217-actual220-same-C-complete-head-and-cut-refinement-v1|REQUEST217_SAME_C_FULL_HEAD_REFINEMENT_NECESSARY|
-|leaf|request217-same-C-refined-leaf-target-cut-v1|由调用者读原结果；无独立最终必要 frame|
-|bridge|request217-same-C-refined-leaf-actual220-metric-family-v1|由调用者读原结果；无独立最终必要 frame|
-|tail|request217-same-semantic-C-recomputed-head-tail-queries-v1|由调用者读原结果；无独立最终必要 frame|
-|metric0|request217-same-C-original112-live-complete-metric-v1|REQUEST217_RECOMPUTED_C_ORIGINAL112_METRIC|
-|metric1|request217-same-C-resolution112-live-complete-metric-v1|REQUEST217_RECOMPUTED_C_RESOLUTION112_METRIC|
-|metric2|request217-same-C-incremental_M-live-complete-metric-v1|REQUEST217_RECOMPUTED_C_INCREMENTAL_M_METRIC|
-|evidence|request217-fixed-target-recomputed-C-metric-evidence-v1|REQUEST217_RECOMPUTED_C_FIXED_TARGET_EVIDENCE|
+角色|实际新 schema|原必要 frame（存在时）
+-|-|-
+head|request217-actual220-same-C-complete-head-and-cut-refinement-v1|REQUEST217_SAME_C_FULL_HEAD_REFINEMENT_NECESSARY
+leaf|request217-same-C-refined-leaf-target-cut-v1|由调用者读原结果；无独立最终必要 frame
+bridge|request217-same-C-refined-leaf-actual220-metric-family-v1|由调用者读原结果；无独立最终必要 frame
+tail|request217-same-semantic-C-recomputed-head-tail-queries-v1|由调用者读原结果；无独立最终必要 frame
+metric0|request217-same-C-original112-live-complete-metric-v1|REQUEST217_RECOMPUTED_C_ORIGINAL112_METRIC
+metric1|request217-same-C-resolution112-live-complete-metric-v1|REQUEST217_RECOMPUTED_C_RESOLUTION112_METRIC
+metric2|request217-same-C-incremental_M-live-complete-metric-v1|REQUEST217_RECOMPUTED_C_INCREMENTAL_M_METRIC
+evidence|request217-fixed-target-recomputed-C-metric-evidence-v1|REQUEST217_RECOMPUTED_C_FIXED_TARGET_EVIDENCE
 
 
 ### 9.3 实际修复子合同和祖先绑定
 
-|责任|真实路径/角色|bytes|SHA-256|
-|---|---|---:|---|
-|冻结220祖先请求（原checkout）|topics/visible-flex-larger-amplitude/notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json|99218|f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba|
-|actual derived220（工作视图）|topics/visible-flex-larger-amplitude/notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json|99330|2d1c3a7d56093f0009367bce0e201af14692b51541b759aa3d60b7737dfdaad2|
-|222修复entry|topics/visible-flex-larger-amplitude/computations/root_20261116_request222_source_classification_repair.py|28224|20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f|
-|222完整source-only plan|topics/visible-flex-larger-amplitude/notes/request222-coast-base-source-only-repair-plan.json|66182|7a74a8e65b7283bfe9acb36a27a38dbef01e8ee0507eff0ac4c3548015288ddf|
-|222独立小请求|topics/visible-flex-larger-amplitude/notes/current-C-coast-base-source-classification-repair222-request.json|9442|37f0b3b767eb233d2e714a143b4055e47dfc4629f2963e046b0511e05ba63672|
-|222完整祖先workflow|.github/workflows/visible-current-C-coast-base-source-classification-repair222.yml|99393|312005867b9a144c04e2cc47afb7620de2d43b1ecb3f9f9ad2a509f8746458d3|
+责任|真实路径/角色|bytes|SHA-256
+-|-|-:|-
+冻结220祖先请求（原checkout）|topics/visible-flex-larger-amplitude/notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json|99218|f6ca63871733d3f5e48ef3eb8d540fc137806ceb1ae74cef01af6b21e25f3aba
+actual derived220（工作视图）|topics/visible-flex-larger-amplitude/notes/current-C-coast-base-zero-linear-gzip-incremental-M-refinement220-request.json|99330|2d1c3a7d56093f0009367bce0e201af14692b51541b759aa3d60b7737dfdaad2
+222修复entry|topics/visible-flex-larger-amplitude/computations/root_20261116_request222_source_classification_repair.py|28224|20360bb001f3849b3468071b4ca6f7b4017d5aa2bb7fb476791316d1a96a432f
+222完整source-only plan|topics/visible-flex-larger-amplitude/notes/request222-coast-base-source-only-repair-plan.json|66182|7a74a8e65b7283bfe9acb36a27a38dbef01e8ee0507eff0ac4c3548015288ddf
+222独立小请求|topics/visible-flex-larger-amplitude/notes/current-C-coast-base-source-classification-repair222-request.json|9442|37f0b3b767eb233d2e714a143b4055e47dfc4629f2963e046b0511e05ba63672
+222完整祖先workflow|.github/workflows/visible-current-C-coast-base-source-classification-repair222.yml|99393|312005867b9a144c04e2cc47afb7620de2d43b1ecb3f9f9ad2a509f8746458d3
 
 222修复子合同的完整接口为 [request222接口](2026-11-16-request222-frozen220-source-classification-repair-interface.md)，其源码条件见 [R510](../results/R510-frozen220-source-list-repair-and-single-clock-composition.md)。这里消费它的真实文件与声明，不消费某个222运行中或尚未返回的科学结果。217建立自己的真实run/source，并从同现场输入重做全部原科学。
 

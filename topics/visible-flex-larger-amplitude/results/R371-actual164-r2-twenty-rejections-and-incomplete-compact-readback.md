@@ -18,20 +18,20 @@ compute job最终failure的直接原因是metadata reader退出70：构造出的
 
 ## 2. 运行与原读回身份
 
-|项目|真实值|
-|---|---|
-|run|43742275745|
-|source|bab76df48309984c2b78d898bdc84dc4019ca51f|
-|创建时间|2026-11-15T17:38:50Z|
-|compute|132897836261，failure|
-|report|132898181128，success|
-|compute完整原日志|80969B / SHA256 48e3e4a059f0f863f83a3b609c534da04635c91bdff54f2c69ac5e4d0e946fbb|
-|report完整原日志|15189B / SHA256 8b5222394bf6e8e355a84ad0bdecb0b8a58e637a2f2f09d8d3ebb68469465119|
-|最终fallback，含wrapper元数据|5243B / SHA256 d7de8945e492caeb91713ec00709cdce687a8c1e4cd3fe5cb92bc3aad258e24a|
-|reader原fallback，尚未加wrapper|3847B / SHA256 0e0da6a12ceef29a488c05e433395958b4f139132ae0889eab13b578bd78b556|
-|未传出的原summary|148101B / SHA256 6733294343997e17bb9f57fce4b5822778b6c52c457d8350afb8844d18114856|
-|原scientific status|565694B / SHA256 7cbba62b0db919a4d15c0b5dd609932a0ef01a4ae57b36d582f660461a0824e0|
-|reader完整stdout|7739B / SHA256 ba3a4be0d1b2de235d7a806cc627b145b18570f8be2bd795ea61b7d5c484cee8|
+项目|真实值
+-|-
+run|43742275745
+source|bab76df48309984c2b78d898bdc84dc4019ca51f
+创建时间|2026-11-15T17:38:50Z
+compute|132897836261，failure
+report|132898181128，success
+compute完整原日志|80969B / SHA256 48e3e4a059f0f863f83a3b609c534da04635c91bdff54f2c69ac5e4d0e946fbb
+report完整原日志|15189B / SHA256 8b5222394bf6e8e355a84ad0bdecb0b8a58e637a2f2f09d8d3ebb68469465119
+最终fallback，含wrapper元数据|5243B / SHA256 d7de8945e492caeb91713ec00709cdce687a8c1e4cd3fe5cb92bc3aad258e24a
+reader原fallback，尚未加wrapper|3847B / SHA256 0e0da6a12ceef29a488c05e433395958b4f139132ae0889eab13b578bd78b556
+未传出的原summary|148101B / SHA256 6733294343997e17bb9f57fce4b5822778b6c52c457d8350afb8844d18114856
+原scientific status|565694B / SHA256 7cbba62b0db919a4d15c0b5dd609932a0ef01a4ae57b36d582f660461a0824e0
+reader完整stdout|7739B / SHA256 ba3a4be0d1b2de235d7a806cc627b145b18570f8be2bd795ea61b7d5c484cee8
 
 摘要字节身份不含日志分隔LF。两job的BEGIN_VISIBLE164_COMPACT_SUMMARY正文按原文字提取；完整compute、report和reader错误通道原文均由同一代理读取，未重复科学计算。原reader stdout通过工程错误通道完整保留，其内容是section字节计数与小fallback，不包含未传出的科学大表。
 
@@ -41,22 +41,22 @@ producer stderr和reader stderr均为0B，SHA256均是e3b0c44298fc1c149afbf4c899
 
 原科学producer和外层工程状态必须分别读：
 
-|字段|原保存值|
-|---|---|
-|phase|diagnostic-completed|
-|accepted_point_count|0|
-|child_exit_code|0|
-|scientific_diagnostic_completed|true|
-|started_experiments / completed_experiments|1 / 1|
-|reader_exit_code|70|
-|actual_scientific_step_outcome|failure|
-|wrapper partial|true|
-|wrapper_exception / traceback|null / null|
-|explicit_wall_termination|false|
-|received_signal|null|
-|wrapper_wall_seconds|28.020946971|
-|complete_original_readback_not_transported|true|
-|scientific_failure_not_inferred_from_summary_size|true|
+字段|原保存值
+-|-
+phase|diagnostic-completed
+accepted_point_count|0
+child_exit_code|0
+scientific_diagnostic_completed|true
+started_experiments / completed_experiments|1 / 1
+reader_exit_code|70
+actual_scientific_step_outcome|failure
+wrapper partial|true
+wrapper_exception / traceback|null / null
+explicit_wall_termination|false
+received_signal|null
+wrapper_wall_seconds|28.020946971
+complete_original_readback_not_transported|true
+scientific_failure_not_inferred_from_summary_size|true
 
 actual_scientific_step_outcome记录的是整个Actions步骤的结果；该步骤包含producer和reader。它不能覆盖child_exit_code=0与scientific_diagnostic_completed=true。wrapper partial=true在这里反映读回没有完整输出，不是producer2400秒预算中断。
 
@@ -92,27 +92,27 @@ r2 producer的唯一正文改动是：
 
 原reader已经在长度检查之前打印完整section_UTF8_byte_counts，因此本次有具体运输原因，不必猜测：
 
-|原section|字节|
-|---|---:|
-|all_original_real_trials|45395|
-|complete_six_candidate_catalogue|18964|
-|initial|8765|
-|final|8765|
-|initial_binary64_projection|5016|
-|final_binary64_projection|5016|
-|zero_extension_binary64_readback|8659|
-|zero_extension_literal_readback|7630|
-|original_nine_adjoint_comparison|4613|
-|adjoint_build|3888|
-|adjoint_final_report|3879|
-|original_complete_circle_check_at_binary64_projection|3222|
-|new_ten_literal_binding|2971|
-|fresh_original_nine|2546|
-|original_nine_literal_binding|2257|
-|final_projection_contract|1547|
-|complete_planned_real_trial_rows|1381|
-|selected_shape|1204|
-|complete_scalar_domain_at_binary64_projection|1066|
+原section|字节
+-|-:
+all_original_real_trials|45395
+complete_six_candidate_catalogue|18964
+initial|8765
+final|8765
+initial_binary64_projection|5016
+final_binary64_projection|5016
+zero_extension_binary64_readback|8659
+zero_extension_literal_readback|7630
+original_nine_adjoint_comparison|4613
+adjoint_build|3888
+adjoint_final_report|3879
+original_complete_circle_check_at_binary64_projection|3222
+new_ten_literal_binding|2971
+fresh_original_nine|2546
+original_nine_literal_binding|2257
+final_projection_contract|1547
+complete_planned_real_trial_rows|1381
+selected_shape|1204
+complete_scalar_domain_at_binary64_projection|1066
 
 这些是实际输出JSON各section的字节数，不是科学评价结果。全summary另包含其余小字段和JSON结构，实际总数为148101B。不能把长度53的merit字段解读为某个具体数值，也不能从长度4或5猜一个未展开的布尔门。
 

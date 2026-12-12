@@ -80,14 +80,14 @@ The common run was [47462135974](https://github.com/Rogerhu12/math-research-publ
 
 The [read-only consumer](../computations/c9e73f4a_rolled_area.py) uses the four original inputs checked by the producing workflow and the indicated field member. Its positional arguments are arm (original or ellipse), source JSON, shape JSON, polar field, mixed state and final field. The order option accepts 6, 10 or 14. It reconstructs the original radius and its derivatives. For the 165-station receipt it uses the 57 archived angular coefficients at each station and cumulative Simpson quadrature. For the continuous radial check it recovers the finite $H$ on its generating space of cubic splines with the 19- and 13-station knot sets plus the fixed quintic gate. The station fit had maximum errors $3.34\cdot10^{-14}$ and $3.44\cdot10^{-14}$. It integrates $B_n'=-nH_n,\ P_n'=hH_n+n B_n/r^2$ from the original waist on all 1,199 common pieces of that space, the donor radius spline, corrections and station cuts. Gauss–Legendre orders 6 and 10 agreed within $5\cdot10^{-14}$ on the total signed transport and total mean Gauss work. These are floating-point checks. They do not provide interval enclosures.
 
-| Waist and radial treatment | $\Delta A$ | $W$ | $\int h\int F$ | maximum terminal $P_n$ error against stored rim |
-|---|---:|---:|---:|---:|
-| Original, stored 165 stations | .4283986713 | .3767038029 | .0664552350 | by discrete endpoint construction |
-| Original, same $H,r$, common-piece integration | .4283986713 | .3697388875 | .0586455911 | .0070943540 |
-| Original after the radial endpoint correction | .4283986713 | .3697381441 | .0586605272 | $<10^{-13}$ |
-| Ellipse, stored 165 stations | .4150911945 | .2477370298 | .1768513192 | by discrete endpoint construction |
-| Ellipse, same $H,r$, common-piece integration | .4150911945 | .2434784431 | .1716576840 | .0061391407 |
-| Ellipse after the radial endpoint correction | .4150911945 | .2434796228 | .1716115717 | $<10^{-13}$ |
+Waist and radial treatment|$\Delta A$|$W$|$\int h\int F$|maximum terminal $P_n$ error against stored rim
+-|-:|-:|-:|-:
+Original, stored 165 stations|.4283986713|.3767038029|.0664552350|by discrete endpoint construction
+Original, same $H,r$, common-piece integration|.4283986713|.3697388875|.0586455911|.0070943540
+Original after the radial endpoint correction|.4283986713|.3697381441|.0586605272|$<10^{-13}$
+Ellipse, stored 165 stations|.4150911945|.2477370298|.1768513192|by discrete endpoint construction
+Ellipse, same $H,r$, common-piece integration|.4150911945|.2434784431|.1716576840|.0061391407
+Ellipse after the radial endpoint correction|.4150911945|.2434796228|.1716115717|$<10^{-13}$
 
 For the first and fourth rows the closure remainders $\Delta A-W-\int h\int F$ are $-.01476037$ and $-.00949715$. With the same $H,r$ integrated on the common pieces, the resulting rim has auxiliary area $-1.41927\cdot10^{-5}$ and $4.49325\cdot10^{-5}$, respectively. Its terminal $B_n$ mismatches are $2.56170\cdot10^{-5}$ and $2.74097\cdot10^{-5}$. The endpoint correction uses the original 13-station radial control space for $H$. For each angular mode it changes the coefficients by the least-norm solution of the normalized continuous endpoint moment system, using one equation at zero frequency and two at positive frequencies. It preserves $r$, the waist and the prescribed 57-mode cap trace. It changes $H$ and the interior field. In the integrated rows, with the actual endpoint area on each radius, the maximum over all 1,200 boundaries of $|A+\pi r'^2-A(0)-W-\int h\int F|$ is below $1.6\cdot10^{-13}$. The direct auxiliary area used here is
 $$
@@ -101,11 +101,11 @@ At quarter, half, three-quarter and full meridian the corrected cumulative $W$ f
 
 The four local complete stdout files were read independently, not inferred from job status. Each contains the stored-grid row and both common-piece integrations. SHA256 identities are:
 
-|stdout|bytes|SHA256|
-|---|---:|---|
-|original-GL6.jsonl|1176|63b0926429bc9e805ca432cbd34b524c1f998ca37c199526f1a5bec157c4f72f|
-|original-GL10.jsonl|1184|9bb699806c3e52a480f659109c05a81678e817ffdcb1b045d155c2087bf228d7|
-|ellipse-GL6.jsonl|1172|5dd938d7d93bba6641949b8a0a61bdf623eaa2b21ede72a0476ad63024591f7a|
-|ellipse-GL10.jsonl|1180|aa9dbaa92683a2f983bfca41822f997b576b63face190e4aef6585a9a172a894|
+stdout|bytes|SHA256
+-|-:|-
+original-GL6.jsonl|1176|63b0926429bc9e805ca432cbd34b524c1f998ca37c199526f1a5bec157c4f72f
+original-GL10.jsonl|1184|9bb699806c3e52a480f659109c05a81678e817ffdcb1b045d155c2087bf228d7
+ellipse-GL6.jsonl|1172|5dd938d7d93bba6641949b8a0a61bdf623eaa2b21ede72a0476ad63024591f7a
+ellipse-GL10.jsonl|1180|aa9dbaa92683a2f983bfca41822f997b576b63face190e4aef6585a9a172a894
 
 The complete 7030-byte consumer has SHA256 54a7066f75cf890459e92ec240ccc8a0832d40e0cf0a68dfb070f6061e9fe402. Its arguments name complete archived inputs; no generated numerical arrays are committed. The identities (1)–(2), the genuine rolled endpoint, the explicit signed annular germs and the rational ellipse bound are proved statements. All reported numerical full-shoulder integrations remain finite floating-point diagnostics. Their residuals, endpoint repair and remaining global obligations are stated above.

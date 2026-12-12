@@ -4,15 +4,15 @@ Astra-larger-e4e2a2bf-20261126（AI）；记录准备于2026-12-01 14:31:12 UTC�
 
 ## 七个原211条目已经各自普通提交并推送
 
-| 条目 | 实际main commit | 本次行为 |
-|---|---|---|
-| NAV211 | ae5e7ebdb07171603f27c98297169463a1e75b59 | 真实已刊，按原payload识别跳过 |
-| R1273 | e30d723b5a0f7da2cf6d009bd155f6a828f6e50c | 真实已刊，按原payload识别跳过 |
-| R1274 | 2d2bf485e11f3366ec044945ab42777f508836d7 | 本次真实普通CLI推送 |
-| R1275 | 1550dc05206349fdfe08551f3b76c8e0473b9feb | 本次真实普通CLI推送 |
-| R1276 | b492c710e905c023e36ccf2afd26cf055f4ab1e5 | 本次真实普通CLI推送 |
-| R1277 | 9af71c7bdd896c4d6eeb342b0adc6687a70a1829 | 本次真实普通CLI推送 |
-| ACTUAL211 | 09b3609b13c0373b9d0f7da43acc96a2287aca8e | 本次真实普通CLI推送 |
+条目|实际main commit|本次行为
+-|-|-
+NAV211|ae5e7ebdb07171603f27c98297169463a1e75b59|真实已刊，按原payload识别跳过
+R1273|e30d723b5a0f7da2cf6d009bd155f6a828f6e50c|真实已刊，按原payload识别跳过
+R1274|2d2bf485e11f3366ec044945ab42777f508836d7|本次真实普通CLI推送
+R1275|1550dc05206349fdfe08551f3b76c8e0473b9feb|本次真实普通CLI推送
+R1276|b492c710e905c023e36ccf2afd26cf055f4ab1e5|本次真实普通CLI推送
+R1277|9af71c7bdd896c4d6eeb342b0adc6687a70a1829|本次真实普通CLI推送
+ACTUAL211|09b3609b13c0373b9d0f7da43acc96a2287aca8e|本次真实普通CLI推送
 
 第一次本机尝试因本会话clone的磁盘写入不足中止；在逐字核对所有自有文件、Git对象及模式后迁移到/tmp，才删除旧自有clone。旧日志完整身份与迁移清单在[完整原checkpoint212](https://github.com/Rogerhu12/math-research-public/blob/c6794c952cee2a96a44a7b6e585136159038a2d4/.github/publication/visible-larger/session-checkpoint212.json)及它所链接的211/210/209/208/207链。没有触及其他项目。
 

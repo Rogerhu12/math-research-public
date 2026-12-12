@@ -14,12 +14,12 @@
 
 原140四份接线基线：
 
-|角色|原文件|原字节|原SHA256|
-|---|---|---:|---|
-|同job helper|geometry_20261115_native_operator_final128_same_job.py|30043|f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141|
-|bridge|geometry_20261115_native_operator_final128_bridge.mjs|16367|00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1|
-|请求|public-native-operator-final128-request.json|28483|1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40|
-|workflow|visible-larger-public-native-operator-final128.yml|24807|bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8|
+角色|原文件|原字节|原SHA256
+-|-|-:|-
+同job helper|geometry_20261115_native_operator_final128_same_job.py|30043|f0ca0d4300252a7db2cb95da4ea6991605b59cea2132fa2526faafb58e120141
+bridge|geometry_20261115_native_operator_final128_bridge.mjs|16367|00f1a43b95295cb29bec930b06a6418e7b5245cfb06d122fd9c1314cfa68dfd1
+请求|public-native-operator-final128-request.json|28483|1eb108e7834b4e3c8644dc346ae1965d376fb0c93cc662f63d28a2b9ec9f3d40
+workflow|visible-larger-public-native-operator-final128.yml|24807|bd511de4fc1e578641aa4a4e2d2a8e49d847b5ea595740f98c50b2054d56aca8
 
 新请求逐值保留原52个source pins，另外加入两个新运行源和共享shim，总数55。原140 helper/bridge仍属于历史来源闭包，不再作为活动entry执行。原R305 launcher `geometry_20261115_native_operator_final128.py` 的a2ee773ccc553f8e77567efc1e4f43f7f6aae3ebea6d06833e1f4a4554306fef仍由共享shim显式载入并执行原main；完整数值consumer和binder的原身份仍保留。
 
@@ -27,21 +27,21 @@
 
 在本入口实际触及的临时编译副本中，共享shim严格核原源SHA、预先声明的替换次数、派生全文SHA、整篇逆变换，以及唯一被改的CPP命令参数；stage另复制其operator header。数值源的Git文件不被修改。
 
-|编译文件|替换次数|执行副本SHA256|
-|---|---:|---|
-|geometry_20261115_native_operator_trace128.hpp|12|046fafc0421ebf22a68437abab62594a525acbec815a660719f91a2c18cd0a0e|
-|geometry_20261115_native_operator_stage128.cpp|9|ad61daf7f86f46bac20102764e65d4448f23a725a7db4917235ea789cf7075bd|
-|geometry_20261115_native_boundary128.cpp|4|994c0b8b52f1f5d7bc18db0fc5430d962bafcb6060bb61b276a50f8bddceb8ed|
-|geometry_20261115_native_physical_final128.cpp|49|05a4a97c41e0e53347b51fc6eb9936eba62a73e224e267e3c3e14c6e5b74014f|
+编译文件|替换次数|执行副本SHA256
+-|-:|-
+geometry_20261115_native_operator_trace128.hpp|12|046fafc0421ebf22a68437abab62594a525acbec815a660719f91a2c18cd0a0e
+geometry_20261115_native_operator_stage128.cpp|9|ad61daf7f86f46bac20102764e65d4448f23a725a7db4917235ea789cf7075bd
+geometry_20261115_native_boundary128.cpp|4|994c0b8b52f1f5d7bc18db0fc5430d962bafcb6060bb61b276a50f8bddceb8ed
+geometry_20261115_native_physical_final128.cpp|49|05a4a97c41e0e53347b51fc6eb9936eba62a73e224e267e3c3e14c6e5b74014f
 
 同shim中列出的field exporter两处限定属于150使用范围，不由152执行。完整来源说明见已发表的共享shim接口。
 
 ## 3. 两个新运行源及实际身份
 
-|新活动文件|字节|SHA256|
-|---|---:|---|
-|geometry_20261115_native_operator_qualified_final128_same_job.py|41293|7c6b02680f4159e4666bf5111438b9fcaaf043b4994cd258bad43a2ab397c4f6|
-|geometry_20261115_native_operator_qualified_final128_bridge.mjs|17193|0ccbc8241740b830b3eed0ba2b0e257a21ce93922848c88ad5b500ac5e5e9258|
+新活动文件|字节|SHA256
+-|-:|-
+geometry_20261115_native_operator_qualified_final128_same_job.py|41293|7c6b02680f4159e4666bf5111438b9fcaaf043b4994cd258bad43a2ab397c4f6
+geometry_20261115_native_operator_qualified_final128_bridge.mjs|17193|0ccbc8241740b830b3eed0ba2b0e257a21ce93922848c88ad5b500ac5e5e9258
 
 顶层实际schema为 `native-persistent128-qualified-JSON-same-job-final-components-procedure-v1`。每个stage/boundary/endpoint/audit的launcher摘要必须来自 `native-persistent128-qualified-JSON-contracted-trace-components-launch-v1` 和共享shim的真实SHA。stage数值报告仍为原 `native-persistent128-shared-angular-contracted-trace-stage-maps-v1`，其数学实现未改。
 
@@ -76,20 +76,20 @@ workflow的always诊断步骤在owned cleanup之前，再读取仍存在的stder
 
 ## 6. 不变的实际预算与依赖
 
-|层次|原值|
-|---|---:|
-|全科学单调时钟总预算，从fresh64 factory开始计|19200秒|
-|清理/读回保留|120秒|
-|持久128 owner请求预算|6000秒|
-|owner独立fresh replay保留|1200秒|
-|stage科学cap|8000秒|
-|boundary科学cap|600秒|
-|endpoint科学cap|600秒|
-|独立audit科学cap|1800秒|
-|stage/boundary/endpoint/audit overhead|345 / 720 / 345 / 345秒|
-|线程|4|
-|science step / job|330 / 350分钟|
-|原规则runner真实pull周期|2700秒|
+层次|原值
+-|-:
+全科学单调时钟总预算，从fresh64 factory开始计|19200秒
+清理/读回保留|120秒
+持久128 owner请求预算|6000秒
+owner独立fresh replay保留|1200秒
+stage科学cap|8000秒
+boundary科学cap|600秒
+endpoint科学cap|600秒
+独立audit科学cap|1800秒
+stage/boundary/endpoint/audit overhead|345 / 720 / 345 / 345秒
+线程|4
+science step / job|330 / 350分钟
+原规则runner真实pull周期|2700秒
 
 原32方向、每方向十个alpha、eta CLI `1`、129248完整行、576stage、577node、226态、224shape、原solve tolerance $2\times10^{-9}$ 全保。原root30×20及原8e−14/fallback5e−12字面策略不变。既有预算分配和剩余时间裁剪公式逐字保持，不把打印日志当额外科学预算，也不增加模型评估。
 
@@ -109,10 +109,10 @@ actual91为原失败73 BASE的真实输入，只作初猜，绝非accepted ancho
 
 唯一触发文件为 `topics/visible-flex-larger-amplitude/computations/public-native-operator-qualified-final128-request.json`；独立workflow `.github/workflows/visible-larger-public-native-operator-qualified-final128.yml`。Python3.12.14、Node24.22.1、numpy2.3.5、scipy1.17.0及原action commit全部保留。Git的merge.stat=false只减少规则同步diffstat，不改变规则检查；两README必须是已读21bd547f…/bff8aea2…，改变则按原runner停科学。
 
-|接线文件|字节|SHA256|
-|---|---:|---|
-|public-native-operator-qualified-final128-request.json|34173|9b69f49733d53c23395871a9311e4d0eedea58a221f30cb9fe10de58cac51cd8|
-|visible-larger-public-native-operator-qualified-final128.yml|28467|7cc94e0b66f432a54ae8626ae7a22da0282b39dfe6b33a551a5558ac8a36df7f|
+接线文件|字节|SHA256
+-|-:|-
+public-native-operator-qualified-final128-request.json|34173|9b69f49733d53c23395871a9311e4d0eedea58a221f30cb9fe10de58cac51cd8
+visible-larger-public-native-operator-qualified-final128.yml|28467|7cc94e0b66f432a54ae8626ae7a22da0282b39dfe6b33a551a5558ac8a36df7f
 
 报告job打印 `BEGIN_VISIBLE152_SCALAR_SUMMARY` / `END_VISIBLE152_SCALAR_SUMMARY` 内的原有限索引以及其原SHA。完整阶段/列/诊断分段保留在compute日志，不把它们重新拼入GITHUB_OUTPUT导致重复超限。若无索引则诚实标明missing；原未完成suffix只从实际记录读取。
 

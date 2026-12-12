@@ -10,16 +10,16 @@
 先依据CLI取得的五个原报告/父场文件记录了真实结果，并明确当时尚未读取
 全部大数组。随后本仓公开只读工作流已经完成此范围：
 
-| 身份 | 值 |
-|---|---|
-| 只读run/job | `43655562831` / `132633181022`，全部步骤success |
-| 只读source commit | `61551535031de3bced001d7fb4926938c708a028` |
-| reader | `root_20261114_read_completed_twenty_one_prefix.py` |
-| reader SHA256 | `0feeb16e350d06ed03abb93c8ff80dd6e9e10a2703d47135f3c36ee3c289ea3a` |
-| 原science run/source | `43653811809` / `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14` |
-| 原artifact | `14137921466`，`visible-followup-condensedqp-43653811809-1` |
-| 原ZIP | 590574983B；`0fe545ea42c48bb2d5551afddb86190af3c7ff1a14509b9f1ed5a6e5d0e53784` |
-| 只读完成时刻 | `2026-11-14T23:55:23.225488+00:00` |
+身份|值
+-|-
+只读run/job|`43655562831` / `132633181022`，全部步骤success
+只读source commit|`61551535031de3bced001d7fb4926938c708a028`
+reader|`root_20261114_read_completed_twenty_one_prefix.py`
+reader SHA256|`0feeb16e350d06ed03abb93c8ff80dd6e9e10a2703d47135f3c36ee3c289ea3a`
+原science run/source|`43653811809` / `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14`
+原artifact|`14137921466`，`visible-followup-condensedqp-43653811809-1`
+原ZIP|590574983B；`0fe545ea42c48bb2d5551afddb86190af3c7ff1a14509b9f1ed5a6e5d0e53784`
+只读完成时刻|`2026-11-14T23:55:23.225488+00:00`
 
 工作流按显式原run/artifact/source/SHA下载并校验完整既有ZIP，再只读原报告、
 producer和数组字节。使用冻结transport
@@ -36,16 +36,16 @@ producer和数组字节。使用冻结transport
 
 原Actions回执记录以下实际范围：
 
-| 已审对象 | 原回执数量/身份 |
-|---|---|
-| domain NPZ/NPY | 190个NPZ、1226个NPY数组 |
-| 原B模型 | `7e5512fa872b45e87fd88e5a2a0c4857ab8881fef8a2e47b3d78b77075486bcc` |
-| 完整typed query/列映射 | 21组全部通过原global→local整数映射核 |
-| condensed NPZ/完整数组 | 108个NPZ、38个完整数组、42个数组引用 |
-| R270 root/affine/recovery raw | 14个文件，共415120992B |
-| source SHA | 62个源逐字核；缺少的源声明为0 |
-| 原midpoint文件 | 每个实际文件均有原descriptor |
-| 完整QR因子文件 | 原producer没有导出；未宣称独立因子payload审计 |
+已审对象|原回执数量/身份
+-|-
+domain NPZ/NPY|190个NPZ、1226个NPY数组
+原B模型|`7e5512fa872b45e87fd88e5a2a0c4857ab8881fef8a2e47b3d78b77075486bcc`
+完整typed query/列映射|21组全部通过原global→local整数映射核
+condensed NPZ/完整数组|108个NPZ、38个完整数组、42个数组引用
+R270 root/affine/recovery raw|14个文件，共415120992B
+source SHA|62个源逐字核；缺少的源声明为0
+原midpoint文件|每个实际文件均有原descriptor
+完整QR因子文件|原producer没有导出；未宣称独立因子payload审计
 
 实际68仍是旧21-query布局：声明7101列，实际B编译列并集6763，node484
 的338列在该旧模型中为零；实际端点20个。reader已核这两套索引、零列

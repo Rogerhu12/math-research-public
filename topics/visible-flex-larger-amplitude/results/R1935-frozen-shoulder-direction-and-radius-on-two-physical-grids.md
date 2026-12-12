@@ -26,12 +26,12 @@ For the actual nonplanar belt entrance and the ordinary horizontal disk exit, th
 
 Each word used 65 steps at each of two weights on the first space and 85 steps at each of two weights on the prolonged space. No step budget was stopped early. The coarse grid used 29 by 40 ordinary radial and angular nodes, the next 43 by 64, both with extra near-collar radial nodes. Angular mode counts increased from five to eight in the even frequencies. The independent meshes doubled the ordinary resolution and included the actual hard micro-angle locations. The two-jet entrance and exit tests use world position and the five world first and second derivatives. All table entries below refer to the independent meshes. The ratio is the ordered normal-chord ratio at radius $.992$ on the restored sphere, including its separate hard pieces.
 
-| Word and space | Three whitened Gram maxima | Max. absolute curvature | Ordered ratio | Maximum radius |
-|---|---|---:|---:|---:|
-| metric, first | .8828, .8323, .2603 | 57.28 | 411.72 | 4.474 |
-| metric, prolonged | .8566, .7878, .2563 | 42.03 | 225.37 | 4.468 |
-| curvature, first | 1.3605, 1.1094, .4789 | 64.90 | 724.39 | 4.538 |
-| curvature, prolonged | 1.1368, 1.1076, .4705 | 35.62 | 191.82 | 4.541 |
+Word and space|Three whitened Gram maxima|Max. absolute curvature|Ordered ratio|Maximum radius
+-|-|-:|-:|-:
+metric, first|.8828, .8323, .2603|57.28|411.72|4.474
+metric, prolonged|.8566, .7878, .2563|42.03|225.37|4.468
+curvature, first|1.3605, 1.1094, .4789|64.90|724.39|4.538
+curvature, prolonged|1.1368, 1.1076, .4705|35.62|191.82|4.541
 
 The final true hard two-jet mismatches were below $6.91\cdot10^{-13}$ in both words. All fitted-radius values were retained. At the independently sampled simple roots, replacing the fitted radii algebraically by the radii determined from their angular maps produced maximum first whitened entries above $6.67\cdot 10^5$ and $1.85\cdot10^7$, respectively. The repeated-root filter used a relative spectral gap threshold $10^{-7}$ and rejected zero nodes in these four returned fine checks. This observation does not establish a gap between samples. In the actual fitted-radius positions even the direct metric and tube diagnostics fail by large margins. The geometry of the true belt and the separate reference shell is unchanged by these failed candidate solves.
 

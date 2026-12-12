@@ -8,10 +8,10 @@
 
 ## 1. 冻结文件与来源
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|computations/geometry_20261116_finite_frenet_tube_residual_majorants.py|18782|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|
-|results/R521-complete-finite-Frenet-tube-and-cubic-residual-enclosures.md|21611|d8df73d7ab08657317f67ba4f0d992cce2a499639a3a0ad08f6ca46b2f4a10d1|
+文件|bytes|SHA256
+-|-:|-
+computations/geometry_20261116_finite_frenet_tube_residual_majorants.py|18782|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad
+results/R521-complete-finite-Frenet-tube-and-cubic-residual-enclosures.md|21611|d8df73d7ab08657317f67ba4f0d992cce2a499639a3a0ad08f6ca46b2f4a10d1
 
 公开链接：
 
@@ -24,11 +24,11 @@
 
 真实源码责任来自：
 
-|原作用点|原 bytes / SHA256|本次读取/引用的事实|
-|---|---|---|
-|geometry_20261114_r225_free_core_bvp.py|23914 / a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|BatchedFFTFlow.synth_real、project_real、__call__ 的完整物理角 jet/投影/正支|
-| geometry_20261114_full_dn_solve.py | 30017 / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162 | frozen_physical_residual 实际计算方式及 $.05$ 节点附项 |
-|geometry_20261115_continuous_ten_frozen450_prefix_metric.py|32761 / 011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84|全 piece/support 准确 target，准确 length 与 numeric length 分列|
+原作用点|原 bytes / SHA256|本次读取/引用的事实
+-|-|-
+geometry_20261114_r225_free_core_bvp.py|23914 / a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|BatchedFFTFlow.synth_real、project_real、__call__ 的完整物理角 jet/投影/正支
+geometry_20261114_full_dn_solve.py|30017 / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|frozen_physical_residual 实际计算方式及 $.05$ 节点附项
+geometry_20261115_continuous_ten_frozen450_prefix_metric.py|32761 / 011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84|全 piece/support 准确 target，准确 length 与 numeric length 分列
 
 源已做文本/代数工作；没有在本地 import、AST、compile、执行数值或建立新 fixture。
 
@@ -120,13 +120,13 @@ coefficient_abs_upper 长度必须为 $3M+2$，每项非负，覆盖整个所需
 
 domain 必需字段：
 
-|key|含义|
-|---|---|
-|A_lower, A_upper|同准确半径/路径的正下端及上端|
-|mu_lower, mu_upper|同径向速度的正下端及上端|
-| nu_abs_upper | 同 $\nu$ 的绝对上界 |
-|d_upper, e_upper|同角 jet 的 Euclidean 上界|
-| P_lower | 原 $A^2\mu^2W-\nu^2Q^3$ 在完整所需 tube 上的严格正下界 |
+key|含义
+-|-
+A_lower, A_upper|同准确半径/路径的正下端及上端
+mu_lower, mu_upper|同径向速度的正下端及上端
+nu_abs_upper|同 $\nu$ 的绝对上界
+d_upper, e_upper|同角 jet 的 Euclidean 上界
+P_lower|原 $A^2\mu^2W-\nu^2Q^3$ 在完整所需 tube 上的严格正下界
 
 W_lower 可选，默认0仅表示准确恒有 $W\ge0$；它不替代 P_lower。direction 的 d、e、A、nu、mu 全部必需，都是非负方向上界，不能缺列当零。
 
@@ -183,16 +183,16 @@ $$
 
 每个 sample 必须显式给：
 
-|key|真实含义|
-|---|---|
-|original_address|原 piece/cell/sample等实际位置|
-|x|同原闭单元内的准确样点|
-|literal_residual_norm_upper|所声明原字面残差最大范数的有效上界|
-|formation_error_upper|C′、RHS、相减和必要 norm形成的完整差额|
-|state_gap_upper|当前准确 C(x)与 nominal输入状态的差|
-|A_gap_upper|当前准确 A与 nominal半径的差|
-| nu_gap_upper | 当前准确 $A_x$与 nominal ap的差 |
-|mu_gap_upper|当前准确径向速度与 nominal速度的差|
+key|真实含义
+-|-
+original_address|原 piece/cell/sample等实际位置
+x|同原闭单元内的准确样点
+literal_residual_norm_upper|所声明原字面残差最大范数的有效上界
+formation_error_upper|C′、RHS、相减和必要 norm形成的完整差额
+state_gap_upper|当前准确 C(x)与 nominal输入状态的差
+A_gap_upper|当前准确 A与 nominal半径的差
+nu_gap_upper|当前准确 $A_x$与 nominal ap的差
+mu_gap_upper|当前准确径向速度与 nominal速度的差
 
 所有字段必需；代码不为 formation/gap提供零默认。某项若准确同一，应由 caller按真实关系显式传0。
 

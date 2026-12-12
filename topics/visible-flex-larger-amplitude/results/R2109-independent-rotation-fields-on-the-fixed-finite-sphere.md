@@ -25,12 +25,12 @@ Run 48834956496, job 150159100486. Restore [dual_probe.py](../notes/r2109-153.js
 
 For the larger space at $10^{-14}$ the independent quadrature gives
 
-| $t$ | $10^8 b$ | $n$ | $10^4 r$ | $10^5 d_*$ |
-|---:|---:|---:|---:|---:|
-| .25 | 11.7894 | 3.8257 | 1.777 | 13.514 |
-| .50 | 4.6074 | 3.9574 | 5.263 | 3.827 |
-| .75 | 3.2942 | 3.7584 | 2.321 | 5.040 |
-| 1 | 5.3672 | 3.1789 | 6.921 | 3.583 |
+$t$|$10^8 b$|$n$|$10^4 r$|$10^5 d_*$
+-:|-:|-:|-:|-:
+.25|11.7894|3.8257|1.777|13.514
+.50|4.6074|3.9574|5.263|3.827
+.75|3.2942|3.7584|2.321|5.040
+1|5.3672|3.1789|6.921|3.583
 
 For these four tests the absolute residual of $\int G:dF=0$ is below $6.6\cdot10^{-10}$ on the five-point rule. On the three-point rule it reaches $5.83\cdot10^{-7}$, larger than the pairings themselves. These are numerical diagnostics, with no interval error estimate.
 

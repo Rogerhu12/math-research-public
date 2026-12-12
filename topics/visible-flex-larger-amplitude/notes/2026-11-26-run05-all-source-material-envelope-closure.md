@@ -60,11 +60,11 @@ schema 为 `a04-historical-location-parameters-v1`，完整有序名称为：
 
 当准备器生成 `supplied-location-provenance.json` 时，它保存的是完整 `original_payload`、完整 `ordered_records` 和准确节点/scalar 绑定；不是只保存十一份文件名或计数。新消费者从该完整来源重新按原规则读十一份，并在真实旧 dc5 上解析 indexed 点，最后核三套准确字集合的既有实际指纹：
 
-|集合|实际条数|完整有序化字集合 SHA256|
-|---|---:|---|
-|curvature|1250|`0d18c105c0899f463979a1a99b28c7c74cc26dd3f3132ad58bae8803374ba9a8`|
-|radius|208|`1758d6f5c7376dacf573d8495f576e62d06277f0b3be158e7b7b444def79d471`|
-|protected curvature|18|`4959a1e7725524fee90517420406f6d3c1e1d12c1ca2255967d5b6056b43872a`|
+集合|实际条数|完整有序化字集合 SHA256
+-|-:|-
+curvature|1250|`0d18c105c0899f463979a1a99b28c7c74cc26dd3f3132ad58bae8803374ba9a8`
+radius|208|`1758d6f5c7376dacf573d8495f576e62d06277f0b3be158e7b7b444def79d471`
+protected curvature|18|`4959a1e7725524fee90517420406f6d3c1e1d12c1ca2255967d5b6056b43872a`
 
 这些条数只用于完整来源读取后的身份核验，不能代替十一份 payload 或集合证明。角色并集也不删除原三套独立责任。
 
@@ -72,26 +72,26 @@ schema 为 `a04-historical-location-parameters-v1`，完整有序名称为：
 
 实际记录在 `notes/2026-11-26-public-actions-45870334713-1-part-001.md` 至 `part-005.md`；各条保留实际 launcher/source、CLI、输入与输出身份。下表的序号是本 run 的真实执行顺序，不是历史编号 3/17/21/26/30。
 
-|Run 05 步|实际作用与科学主体|物理地址来源|
-|---:|---|---|
-|1|067b warm 再生；实际未传完整求解 `--implementation`|产生 warm、节点、scalar 输入；不运行本轮 SO3 几何选点或永久点更新|
-|2|4e 独立轴对称参考准备|完整十一份参数，按 §2 真实绑定成 $P_0$|
-|3|606 独立 direct 首方向|`locations.json`，完整实际 $G_{05}$|
-|4|359 direct-SOC，02875 完整分离 helper|`locations.json`、真实第 3 步 restart report；同 $G_{05}$|
-|5|7b7 / d2 R696 角向表示首方向|`locations.json`、真实第 3 步 report；同 $G_{05}$|
-|6|606 原 integral 范数首方向|`locations.json` 与第 3、4、5 步完整报告；同 $G_{05}$|
-|7|e54 纯来源/初点/地址指纹读取|只消费既有第 2–6 步输入和报告，不生成场或新地址|
-|8|606 integral 真实 restart|`locations.json` 与第 3、4、5、6 步完整报告，第 6 步真实父；同 $G_{05}$|
-|9|6d54 纯读取第 8 步|只转录和核已有报告字段|
-|10|e54 全历史指纹读取至第 8 步|完整既有报告与真实 carrier，不生成新场地址|
-|11|6253 所有实际 trial 家族读取|只从第 8 步实际记录复制已有地址，不作连续位置搜索|
-|12|8f37 / b712 gamma-KKT 显式 H 初读，实际失败|`locations.json` 与第 3、4、5、6、8 步报告；根状态不是额外物理地址|
-|13|c3fd 纯读取第 12 步|来源、原点、根与已有几何字段归因|
-|14|b3d 实际保存 KKT 矩阵归因|读取已保存矩阵/状态，计算诊断；不读新场或生成物理位置|
-|15|68a6 / 42ea fixed-normal 初读，实际失败|上述完整输入再加第 12 步；同 $G_{05}$|
-|16|8381 纯读取第 15 步|只核完整来源及已记录 normal 状态|
-|17|e8e0 / 42ea 显式 H fixed-normal 初读，实际失败|上述输入再加第 15 步完整报告；同 $G_{05}$|
-|18|f826 纯读取第 17 步|只核完整来源及已记录状态|
+Run 05 步|实际作用与科学主体|物理地址来源
+-:|-|-
+1|067b warm 再生；实际未传完整求解 `--implementation`|产生 warm、节点、scalar 输入；不运行本轮 SO3 几何选点或永久点更新
+2|4e 独立轴对称参考准备|完整十一份参数，按 §2 真实绑定成 $P_0$
+3|606 独立 direct 首方向|`locations.json`，完整实际 $G_{05}$
+4|359 direct-SOC，02875 完整分离 helper|`locations.json`、真实第 3 步 restart report；同 $G_{05}$
+5|7b7 / d2 R696 角向表示首方向|`locations.json`、真实第 3 步 report；同 $G_{05}$
+6|606 原 integral 范数首方向|`locations.json` 与第 3、4、5 步完整报告；同 $G_{05}$
+7|e54 纯来源/初点/地址指纹读取|只消费既有第 2–6 步输入和报告，不生成场或新地址
+8|606 integral 真实 restart|`locations.json` 与第 3、4、5、6 步完整报告，第 6 步真实父；同 $G_{05}$
+9|6d54 纯读取第 8 步|只转录和核已有报告字段
+10|e54 全历史指纹读取至第 8 步|完整既有报告与真实 carrier，不生成新场地址
+11|6253 所有实际 trial 家族读取|只从第 8 步实际记录复制已有地址，不作连续位置搜索
+12|8f37 / b712 gamma-KKT 显式 H 初读，实际失败|`locations.json` 与第 3、4、5、6、8 步报告；根状态不是额外物理地址
+13|c3fd 纯读取第 12 步|来源、原点、根与已有几何字段归因
+14|b3d 实际保存 KKT 矩阵归因|读取已保存矩阵/状态，计算诊断；不读新场或生成物理位置
+15|68a6 / 42ea fixed-normal 初读，实际失败|上述完整输入再加第 12 步；同 $G_{05}$
+16|8381 纯读取第 15 步|只核完整来源及已记录 normal 状态
+17|e8e0 / 42ea 显式 H fixed-normal 初读，实际失败|上述输入再加第 15 步完整报告；同 $G_{05}$
+18|f826 纯读取第 17 步|只核完整来源及已记录状态
 
 第 1 步 `reproduce_and_solve.py` 的真实无 `--implementation` 分支顺序调用 `rebuild_fullclosed.py`、`rebuild_closed_warm.py`，然后返回 warm 输入；它不会进入该脚本可选的完整非线性求解分支。warm 再生含节点积分和既有桥接，不能称为无科学计算，但这不是新的 SO3 几何选点过程。其报告、节点和 scalar 输入也不是下列完整 driver 的新增位置 manifest。新增位置的初始来源严格由第 2 步的十一份包决定。
 
@@ -173,11 +173,11 @@ b3d 对来源已绑定的真实 saved 9×9 KKT 矩阵、同矩阵点 state 和 r
 
 Run 07 首参考实际载体与旧 Run 05 全文件不同，不能由同 CLI 推出地址字相同：
 
-|角色|SHA256|bytes|
-|---|---|---:|
-|旧 Run 05 carrier|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|227202|
-|当前 Run 07 carrier|`7c8b3cbffd66a360b01341db8e1179f211da3c264de85812020a5e48ad5637c3`|227211|
-|完整原 warm，两 run 相同|`3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c`|由实际 input record 保留|
+角色|SHA256|bytes
+-|-|-:
+旧 Run 05 carrier|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|227202
+当前 Run 07 carrier|`7c8b3cbffd66a360b01341db8e1179f211da3c264de85812020a5e48ad5637c3`|227211
+完整原 warm，两 run 相同|`3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c`|由实际 input record 保留
 
 必要消费者 `restore_actual_run05_observation_carrier.py` 的完整 SHA 为 `ef67425800ae9de626a7f8f48fd89deb125fbf0e4d6af72cf79741d1e254664e`。它按已公开真实 2397 live leaves 恢复原准确积分的同一优先级/序号/拆分顺序；完整原 scalar 参数、node recipe、旧准确区间及原保存顺序都实际重核。只有重建文件全 SHA 和字节数都与旧 dc5 相同才写绑定。这是必要输入再生，不是从摘要假造数组。
 
@@ -195,11 +195,11 @@ Run 07 首参考实际载体与旧 Run 05 全文件不同，不能由同 CLI 推
 
 实际旧/新共同的三个数组摘要为：
 
-|数组|实际摘要|
-|---|---|
-|observation cells|`3ecef008e7512aa30ef85790e6a0e9bf0414adfed8698249be4fd5df7b19f31b`|
-|observation u|`ab35773d7256855fcca1355c933ebb2affd8f2e6a1544ea3c6cabf5950152c69`|
-|six Gauss unit nodes|`0d6887a8bbd6ba21f90a86b350730858552df0d2ff00d087a40de05f705e95e6`|
+数组|实际摘要
+-|-
+observation cells|`3ecef008e7512aa30ef85790e6a0e9bf0414adfed8698249be4fd5df7b19f31b`
+observation u|`ab35773d7256855fcca1355c933ebb2affd8f2e6a1544ea3c6cabf5950152c69`
+six Gauss unit nodes|`0d6887a8bbd6ba21f90a86b350730858552df0d2ff00d087a40de05f705e95e6`
 
 此处引用既有实际返回，未本地重算这些数组。下游仍实际 rehash 两个完整 NPZ 并读全部地址成员，不能把一个自报 `equal=true` 代替消费。若用于另一个未来 carrier，必须重新按真实文件构造旧/新并集，不能把本次等号自动移植。
 
@@ -235,36 +235,36 @@ Run 07 首参考实际载体与旧 Run 05 全文件不同，不能由同 CLI 推
 
 下表是本次地址闭包直接核读的完整小源；不以简称代替实际来源身份。
 
-|源码|SHA256|
-|---|---|
-|`scripts/resume_20261120/reproduce_and_solve.py`|`067b3f2e14145a6f88b2d171c555f1174f0505b45a5aaf670c3ec2610f7c286d`|
-|`scripts/resume_20261120/rebuild_closed_warm.py`|`63950b72e75e8b6497ad2119ca16076c2c8749f9615166beb6d52adcab86708e`|
-|`so3_axisymmetric_reference.py`|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`|
-|`scripts/resume_20261120/launch_refinement_from_full_report.py`|`4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`|
-|`fullclosed_axisymmetric_so3_qp.py`|`606e00485be3625378916cfa66f6da1803b82005ba14959610bb1a4be7cfb1f9`|
-|`fullclosed_axisymmetric_so3_separation_soc.py`|`359ffc94df1b33485c2cda4de0f5662ef7bc802c588f583a023fcd5723a7872d`|
-|`complete_axisymmetric_so3_rows_soc.py`|`02875e4a150644f8addb6073b346e2de3b0f3cf50498e9cf6efe8fe0333d7c97`|
-|`fullclosed_angular_unit_qp.py`|`7b7cc0c9b27a0339debab0319c6854323dfc6c21f3e92c64946cbffc70824c7d`|
-|`fullclosed_zero_gamma_kkt_height_so3_qp.py`|`8f37529deaa8e07d4561e00371b39b82cb641a4e52e0790d41555b2ae9e320a9`|
-|`fullclosed_zero_normal_lift_so3_qp.py`|`68a6e483a4916d72411d08647622a1e539b26f9eca3c1449b4e7399bec17dd38`|
-|`fullclosed_zero_normal_lift_height_so3_qp.py`|`e8e096f9a2a2acd5b08e907aa2b9df1fc9a402d033f67e1420f072dc579c6fe7`|
-|`so3_axisymmetric_meridian_geometry.py`|`2240a1f68021991a85c502ed3cf67c82f6bac6e1e4e10b3b3286eab120d4f229`|
-|`so3_angular_unit_geometry.py`|`8fa941feb48f9c7a8a180a14d7f3ead9df00decb63e287531bf773b27285a6a5`|
-|`so3_zero_gamma_kkt_geometry.py`|`0c4886237d642382a1ae329d36517d5752ba717f0fa1471993bb98769e828f17`|
-|`so3_zero_normal_lift_geometry.py`|`255760e188d13f22ffef86c029f35f5d1629384411d2e32f03f75df60f4ab71c`|
-|`so3_supported_unit_normal_lift_geometry.py`|`d84b540d21622d4d609efa5ea85fef432a2dcebb51bea0f3c7c24376294918f4`|
-|`so3_axisymmetric_meridian_operator.py`|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`|
-|`so3_angular_unit_operator.py`|`d2f8a93c3356fc172e5c6ac365b0bff65660fea2bb3bf8350ab124537a0f4a14`|
-|`so3_zero_gamma_kkt_operator.py`|`b712a24a0c0223356b4a53e6aa1fa78ba9cea66e4be39c7ee39931be99cb782a`|
-|`so3_zero_normal_lift_operator.py`|`42ea8ec5920e3815b99c83c41448efb38ee37860f4d9362ddea6bce2418d39fe`|
-|`scripts/resume_20261120/fullclosed_point_inequalities_v2.py`|`e783c8a3929a7a31946e8f9ceba86e504a1c4f2139c62c0e7d5eb0c21417abb8`|
-|`scripts/resume_20261120_curvature_qp.py`|`a2a5d27edddc6fc20f88fde62677d904bb52db5fa9af37ca82d95272cb21a854`|
-|`read_complete_so3_location_and_initial_fingerprints.py`|`e54cad5e7e78f3576412fef82701a3b276fb9af8795ca16d3e016cb9bc0382e7`|
-|`read_axisymmetric_so3_report.py`|`6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb`|
-|`read_axisymmetric_so3_trial_families.py`|`625317b44fd3610903b395d6e8fd5374a4764d6930ef08fb92c33f45e15c7cd3`|
-|`read_zero_gamma_kkt_height_so3_report.py`|`c3fdd83c29dabeb00974899bb183360da01c57fcf364704759efcc1ac643b9ec`|
-|`read_actual_gamma_height_kkt_matrices.py`|`b3d424b30563ad883b3dcbed8aa82537138243a1b7a12a93baf9045b2316347d`|
-|`read_zero_normal_lift_so3_report.py`|`8381cd9e034fda5917cae5f221f0c3f5420953cab6ca8dd809c82f3de0f7e1e8`|
-|`read_zero_normal_lift_height_so3_report.py`|`f8261f971d7993534d7e020efaef5ca480c51ba2d2da7861d18e6a18d2af799b`|
+源码|SHA256
+-|-
+`scripts/resume_20261120/reproduce_and_solve.py`|`067b3f2e14145a6f88b2d171c555f1174f0505b45a5aaf670c3ec2610f7c286d`
+`scripts/resume_20261120/rebuild_closed_warm.py`|`63950b72e75e8b6497ad2119ca16076c2c8749f9615166beb6d52adcab86708e`
+`so3_axisymmetric_reference.py`|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
+`scripts/resume_20261120/launch_refinement_from_full_report.py`|`4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`
+`fullclosed_axisymmetric_so3_qp.py`|`606e00485be3625378916cfa66f6da1803b82005ba14959610bb1a4be7cfb1f9`
+`fullclosed_axisymmetric_so3_separation_soc.py`|`359ffc94df1b33485c2cda4de0f5662ef7bc802c588f583a023fcd5723a7872d`
+`complete_axisymmetric_so3_rows_soc.py`|`02875e4a150644f8addb6073b346e2de3b0f3cf50498e9cf6efe8fe0333d7c97`
+`fullclosed_angular_unit_qp.py`|`7b7cc0c9b27a0339debab0319c6854323dfc6c21f3e92c64946cbffc70824c7d`
+`fullclosed_zero_gamma_kkt_height_so3_qp.py`|`8f37529deaa8e07d4561e00371b39b82cb641a4e52e0790d41555b2ae9e320a9`
+`fullclosed_zero_normal_lift_so3_qp.py`|`68a6e483a4916d72411d08647622a1e539b26f9eca3c1449b4e7399bec17dd38`
+`fullclosed_zero_normal_lift_height_so3_qp.py`|`e8e096f9a2a2acd5b08e907aa2b9df1fc9a402d033f67e1420f072dc579c6fe7`
+`so3_axisymmetric_meridian_geometry.py`|`2240a1f68021991a85c502ed3cf67c82f6bac6e1e4e10b3b3286eab120d4f229`
+`so3_angular_unit_geometry.py`|`8fa941feb48f9c7a8a180a14d7f3ead9df00decb63e287531bf773b27285a6a5`
+`so3_zero_gamma_kkt_geometry.py`|`0c4886237d642382a1ae329d36517d5752ba717f0fa1471993bb98769e828f17`
+`so3_zero_normal_lift_geometry.py`|`255760e188d13f22ffef86c029f35f5d1629384411d2e32f03f75df60f4ab71c`
+`so3_supported_unit_normal_lift_geometry.py`|`d84b540d21622d4d609efa5ea85fef432a2dcebb51bea0f3c7c24376294918f4`
+`so3_axisymmetric_meridian_operator.py`|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`
+`so3_angular_unit_operator.py`|`d2f8a93c3356fc172e5c6ac365b0bff65660fea2bb3bf8350ab124537a0f4a14`
+`so3_zero_gamma_kkt_operator.py`|`b712a24a0c0223356b4a53e6aa1fa78ba9cea66e4be39c7ee39931be99cb782a`
+`so3_zero_normal_lift_operator.py`|`42ea8ec5920e3815b99c83c41448efb38ee37860f4d9362ddea6bce2418d39fe`
+`scripts/resume_20261120/fullclosed_point_inequalities_v2.py`|`e783c8a3929a7a31946e8f9ceba86e504a1c4f2139c62c0e7d5eb0c21417abb8`
+`scripts/resume_20261120_curvature_qp.py`|`a2a5d27edddc6fc20f88fde62677d904bb52db5fa9af37ca82d95272cb21a854`
+`read_complete_so3_location_and_initial_fingerprints.py`|`e54cad5e7e78f3576412fef82701a3b276fb9af8795ca16d3e016cb9bc0382e7`
+`read_axisymmetric_so3_report.py`|`6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb`
+`read_axisymmetric_so3_trial_families.py`|`625317b44fd3610903b395d6e8fd5374a4764d6930ef08fb92c33f45e15c7cd3`
+`read_zero_gamma_kkt_height_so3_report.py`|`c3fdd83c29dabeb00974899bb183360da01c57fcf364704759efcc1ac643b9ec`
+`read_actual_gamma_height_kkt_matrices.py`|`b3d424b30563ad883b3dcbed8aa82537138243a1b7a12a93baf9045b2316347d`
+`read_zero_normal_lift_so3_report.py`|`8381cd9e034fda5917cae5f221f0c3f5420953cab6ca8dd809c82f3de0f7e1e8`
+`read_zero_normal_lift_height_so3_report.py`|`f8261f971d7993534d7e020efaef5ca480c51ba2d2da7861d18e6a18d2af799b`
 
 完整 scan/row 方法与 driver 的静态相等只用于缩减重复的源码论证，不会把不同 constructor 的 model、不同 source SHA 或不同真实场归并。所有结论均保留当前完整自由变量、原完整 nonlinear 阈值与新政策的独立身份；没有新增精度门或完成标准。

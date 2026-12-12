@@ -27,14 +27,14 @@ ROOT读完整证明、四个新Python源和完整workflow，并核18源身份/�
 
 原nfev12/20/30和LSMR12/16/20未改；一部分前相按原ftol条件status2自然返回，一部分耗尽原nfev为status0。两种状态都不表示全相对Gram达到1e−6。原可行形层(32,2,8,3,10,24)/(64,3,12,4,16,36)/(128,4,16,6,24,48)均完成，不能把较低的内部目标函数等同全域准确。
 
-|支系|层|末相独立全Gram|图|max abs principal|图|
-|---|---:|---:|---|---:|---|
-|convex-300|0|22585.450980310146|cap+|3596197.4246914256|cap+|
-|convex-300|1|54857.96401356767|cap+|3576061.7971554846|cap+|
-|convex-300|2|79257.89712057449|cap-|3541344.7186910454|cap+|
-|convex-420|0|15545.688369679763|cap-|502022286.8721503|cap-|
-|convex-420|1|32424.16993724268|cap-|468118993035.0242|cap-|
-|convex-420|2|47203.38139296087|cap-|15649125.40434073|cap-|
+支系|层|末相独立全Gram|图|max abs principal|图
+-|-:|-:|-|-:|-
+convex-300|0|22585.450980310146|cap+|3596197.4246914256|cap+
+convex-300|1|54857.96401356767|cap+|3576061.7971554846|cap+
+convex-300|2|79257.89712057449|cap-|3541344.7186910454|cap+
+convex-420|0|15545.688369679763|cap-|502022286.8721503|cap-
+convex-420|1|32424.16993724268|cap-|468118993035.0242|cap-
+convex-420|2|47203.38139296087|cap-|15649125.40434073|cap-
 
 最高层guide各655真实全周期角点；.30/.42的凸root最大残差分别2.4631527945896476e−13、2.998575811734132e−13，但另一个更高阶求积独立端残差分别9.848218962113484e−8、2.897455817208022e−5，二者不是同一量。两支fallback0；最小Hessian特征值5.301952772280309e−5、2.8480912898146998e−5；最小正轴参数.008854233285119431、.002751757650463096。完整隐导数、实际root次数10349/10682、所有接缝与角价地址在guide原文保留。
 
@@ -48,24 +48,24 @@ ROOT读完整证明、四个新Python源和完整workflow，并核18源身份/�
 
 ### 19份完整原文三身份
 
-|文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|[r771-convex-meridian-46171324381-1-convex-300-level-0-feasible.json](r771-convex-meridian-46171324381-1-convex-300-level-0-feasible.json)|6488|`e541bf13818ad48caac7dc3d25b3d3952299c3e63489f021740c40231ac3722d`|`d00735dfc99ad0cffce6c665c7bdc8a5e3542b3e`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-0-geometry.json](r771-convex-meridian-46171324381-1-convex-300-level-0-geometry.json)|44472|`6fdf5c33a4282147e3ca9ec223670640acc8626da6e7b5a3db625b8769d92093`|`2dc5f0a7fad414a483e9957ef66d2c488d6657bb`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-0.json](r771-convex-meridian-46171324381-1-convex-300-level-0.json)|53827|`ab66f68a2a5ee0ec708e402ba79c62aee82208978504b768c76c4cd5725f42ce`|`b38fec3b8c5288baae8952deb039872267c60f36`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-1-feasible.json](r771-convex-meridian-46171324381-1-convex-300-level-1-feasible.json)|6461|`f0a71b44d8c6a318bb0e1d42255e5478d9ea0fa9b6cbded98662ca95edfb9311`|`3a22679632c97015abd2a56197f4043d7a5a25e5`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-1-geometry.json](r771-convex-meridian-46171324381-1-convex-300-level-1-geometry.json)|44412|`30954e9fed47f53f6a4a86354d84cf6c92653b212b360efd2d27fd5023441da7`|`cce2fc79e63c0c303a38f4fbc41fb4c4fe8ef7a8`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-1.json](r771-convex-meridian-46171324381-1-convex-300-level-1.json)|53896|`579412afc62e353ab7ce9329b10ffbf48ccc07642fe3c1c70cbd8c824ae27ac8`|`d8492c49b799877acb087ffa719108dff52acdf8`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-2-feasible.json](r771-convex-meridian-46171324381-1-convex-300-level-2-feasible.json)|6433|`32e00089801b7ef8bd2cd89a89c0af488683776e392105575f7f0b4fcbc69bb6`|`273358da758d27a7ed34d228664efddd17b3cacc`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-2-geometry.json](r771-convex-meridian-46171324381-1-convex-300-level-2-geometry.json)|44435|`6f21e268e5825ea0b452d1bf6624a6699672161e1a4e799afa09fb2b75b4fc1b`|`fba3abbcd98c2e2773bbda8a581c9de3ce92409e`|
-|[r771-convex-meridian-46171324381-1-convex-300-level-2.json](r771-convex-meridian-46171324381-1-convex-300-level-2.json)|54043|`736900fe9ab0af51c36e00ceab92b070143bf7d2ad4a51d41738d11f2e3cb8a6`|`a34db8af9f448525150d4a6c450efb1ddf1351df`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-0-feasible.json](r771-convex-meridian-46171324381-1-convex-420-level-0-feasible.json)|6487|`70d26f76bde68130751e8b3607fa77db9aa17b119a9d00bc0ecc9e31c6b16772`|`0bacc7b2c14e228886cdc22b6f26533913dc0cde`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-0-geometry.json](r771-convex-meridian-46171324381-1-convex-420-level-0-geometry.json)|44487|`f653eb08878dc65ff4097d813d270871db64241d335e13c8d6a3437a3d33ceaf`|`253e8e96372c2c9ff8047119668d7ad589afd2cb`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-0.json](r771-convex-meridian-46171324381-1-convex-420-level-0.json)|53700|`f4027899645df3df06918ed01877a1591735b5c01f6488d158d43ab2c10f2870`|`bc5c2af142617bf2d2162a7f734c8e7772121e16`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-1-feasible.json](r771-convex-meridian-46171324381-1-convex-420-level-1-feasible.json)|6457|`e0ad24b047669f4615aa0e790e68f0115f63adc70255a005967cd4aa6e7a5065`|`b929b3a05aec61d642aeb99a91c5ab85ba49cb3c`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-1-geometry.json](r771-convex-meridian-46171324381-1-convex-420-level-1-geometry.json)|44417|`5a266b3dc700bfc45b934ed9baacfc296e398e217fab5dea442180adcef8f102`|`6d585d9da410f1d11127a83388494c028ae95dfe`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-1.json](r771-convex-meridian-46171324381-1-convex-420-level-1.json)|53707|`fd00c144f9662bd9ea836b560a8ffccb83c645b6307d67d726e6b1e44d546210`|`edd70adc045692681eb174b2439f8014e6cce40f`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-2-feasible.json](r771-convex-meridian-46171324381-1-convex-420-level-2-feasible.json)|6417|`e5382fdcdb75e614c59f407c4d9528db045aa8d7393d6da3a6688e4d61d057df`|`13b46621565d67e590834a2c9529d2e15fa2cb61`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-2-geometry.json](r771-convex-meridian-46171324381-1-convex-420-level-2-geometry.json)|44465|`79e6d203cdebb18589cd2490a8903fe84933e7742e810a5cc47f9b5916669c10`|`b0010b82961531e6624716925c06892154f35228`|
-|[r771-convex-meridian-46171324381-1-convex-420-level-2.json](r771-convex-meridian-46171324381-1-convex-420-level-2.json)|53801|`671c79928c9fec45b9cd2bdfff636990cba94b65d7a6eb9494446bd52c7c1bc2`|`3156c5c746f3e8efd8366468c647c98d4bcdd477`|
-|[r771-convex-meridian-46171324381-1-index.json](r771-convex-meridian-46171324381-1-index.json)|9353|`81be9305ad07ae637a0a290b81855a5e1447d82ad1280f95a0cc94d8fe707858`|`47b0150986617d36d41ebf06a72a8e3efb3974e8`|
+文件|bytes|SHA256|Git blob
+-|-:|-|-
+[r771-convex-meridian-46171324381-1-convex-300-level-0-feasible.json](r771-convex-meridian-46171324381-1-convex-300-level-0-feasible.json)|6488|`e541bf13818ad48caac7dc3d25b3d3952299c3e63489f021740c40231ac3722d`|`d00735dfc99ad0cffce6c665c7bdc8a5e3542b3e`
+[r771-convex-meridian-46171324381-1-convex-300-level-0-geometry.json](r771-convex-meridian-46171324381-1-convex-300-level-0-geometry.json)|44472|`6fdf5c33a4282147e3ca9ec223670640acc8626da6e7b5a3db625b8769d92093`|`2dc5f0a7fad414a483e9957ef66d2c488d6657bb`
+[r771-convex-meridian-46171324381-1-convex-300-level-0.json](r771-convex-meridian-46171324381-1-convex-300-level-0.json)|53827|`ab66f68a2a5ee0ec708e402ba79c62aee82208978504b768c76c4cd5725f42ce`|`b38fec3b8c5288baae8952deb039872267c60f36`
+[r771-convex-meridian-46171324381-1-convex-300-level-1-feasible.json](r771-convex-meridian-46171324381-1-convex-300-level-1-feasible.json)|6461|`f0a71b44d8c6a318bb0e1d42255e5478d9ea0fa9b6cbded98662ca95edfb9311`|`3a22679632c97015abd2a56197f4043d7a5a25e5`
+[r771-convex-meridian-46171324381-1-convex-300-level-1-geometry.json](r771-convex-meridian-46171324381-1-convex-300-level-1-geometry.json)|44412|`30954e9fed47f53f6a4a86354d84cf6c92653b212b360efd2d27fd5023441da7`|`cce2fc79e63c0c303a38f4fbc41fb4c4fe8ef7a8`
+[r771-convex-meridian-46171324381-1-convex-300-level-1.json](r771-convex-meridian-46171324381-1-convex-300-level-1.json)|53896|`579412afc62e353ab7ce9329b10ffbf48ccc07642fe3c1c70cbd8c824ae27ac8`|`d8492c49b799877acb087ffa719108dff52acdf8`
+[r771-convex-meridian-46171324381-1-convex-300-level-2-feasible.json](r771-convex-meridian-46171324381-1-convex-300-level-2-feasible.json)|6433|`32e00089801b7ef8bd2cd89a89c0af488683776e392105575f7f0b4fcbc69bb6`|`273358da758d27a7ed34d228664efddd17b3cacc`
+[r771-convex-meridian-46171324381-1-convex-300-level-2-geometry.json](r771-convex-meridian-46171324381-1-convex-300-level-2-geometry.json)|44435|`6f21e268e5825ea0b452d1bf6624a6699672161e1a4e799afa09fb2b75b4fc1b`|`fba3abbcd98c2e2773bbda8a581c9de3ce92409e`
+[r771-convex-meridian-46171324381-1-convex-300-level-2.json](r771-convex-meridian-46171324381-1-convex-300-level-2.json)|54043|`736900fe9ab0af51c36e00ceab92b070143bf7d2ad4a51d41738d11f2e3cb8a6`|`a34db8af9f448525150d4a6c450efb1ddf1351df`
+[r771-convex-meridian-46171324381-1-convex-420-level-0-feasible.json](r771-convex-meridian-46171324381-1-convex-420-level-0-feasible.json)|6487|`70d26f76bde68130751e8b3607fa77db9aa17b119a9d00bc0ecc9e31c6b16772`|`0bacc7b2c14e228886cdc22b6f26533913dc0cde`
+[r771-convex-meridian-46171324381-1-convex-420-level-0-geometry.json](r771-convex-meridian-46171324381-1-convex-420-level-0-geometry.json)|44487|`f653eb08878dc65ff4097d813d270871db64241d335e13c8d6a3437a3d33ceaf`|`253e8e96372c2c9ff8047119668d7ad589afd2cb`
+[r771-convex-meridian-46171324381-1-convex-420-level-0.json](r771-convex-meridian-46171324381-1-convex-420-level-0.json)|53700|`f4027899645df3df06918ed01877a1591735b5c01f6488d158d43ab2c10f2870`|`bc5c2af142617bf2d2162a7f734c8e7772121e16`
+[r771-convex-meridian-46171324381-1-convex-420-level-1-feasible.json](r771-convex-meridian-46171324381-1-convex-420-level-1-feasible.json)|6457|`e0ad24b047669f4615aa0e790e68f0115f63adc70255a005967cd4aa6e7a5065`|`b929b3a05aec61d642aeb99a91c5ab85ba49cb3c`
+[r771-convex-meridian-46171324381-1-convex-420-level-1-geometry.json](r771-convex-meridian-46171324381-1-convex-420-level-1-geometry.json)|44417|`5a266b3dc700bfc45b934ed9baacfc296e398e217fab5dea442180adcef8f102`|`6d585d9da410f1d11127a83388494c028ae95dfe`
+[r771-convex-meridian-46171324381-1-convex-420-level-1.json](r771-convex-meridian-46171324381-1-convex-420-level-1.json)|53707|`fd00c144f9662bd9ea836b560a8ffccb83c645b6307d67d726e6b1e44d546210`|`edd70adc045692681eb174b2439f8014e6cce40f`
+[r771-convex-meridian-46171324381-1-convex-420-level-2-feasible.json](r771-convex-meridian-46171324381-1-convex-420-level-2-feasible.json)|6417|`e5382fdcdb75e614c59f407c4d9528db045aa8d7393d6da3a6688e4d61d057df`|`13b46621565d67e590834a2c9529d2e15fa2cb61`
+[r771-convex-meridian-46171324381-1-convex-420-level-2-geometry.json](r771-convex-meridian-46171324381-1-convex-420-level-2-geometry.json)|44465|`79e6d203cdebb18589cd2490a8903fe84933e7742e810a5cc47f9b5916669c10`|`b0010b82961531e6624716925c06892154f35228`
+[r771-convex-meridian-46171324381-1-convex-420-level-2.json](r771-convex-meridian-46171324381-1-convex-420-level-2.json)|53801|`671c79928c9fec45b9cd2bdfff636990cba94b65d7a6eb9494446bd52c7c1bc2`|`3156c5c746f3e8efd8366468c647c98d4bcdd477`
+[r771-convex-meridian-46171324381-1-index.json](r771-convex-meridian-46171324381-1-index.json)|9353|`81be9305ad07ae637a0a290b81855a5e1447d82ad1280f95a0cc94d8fe707858`|`47b0150986617d36d41ebf06a72a8e3efb3974e8`

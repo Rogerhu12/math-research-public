@@ -4,10 +4,10 @@
 
 ## 冻结文件
 
-|文件|字节数|SHA-256|
-|---|---:|---|
-|public-rational-phase-cover-request.json|5555|ee9d115df498362d48507a7ee89a5f6be6345619fcb1eec611e8a2feaec8ffe7|
-|visible-larger-public-rational-phase-cover.yml|10850|7f5ff78090a563bf818d9584e50e394c8396aa133e499a4f3aa379773c3fe259|
+文件|字节数|SHA-256
+-|-:|-
+public-rational-phase-cover-request.json|5555|ee9d115df498362d48507a7ee89a5f6be6345619fcb1eec611e8a2feaec8ffe7
+visible-larger-public-rational-phase-cover.yml|10850|7f5ff78090a563bf818d9584e50e394c8396aa133e499a4f3aa379773c3fe259
 
 workflow 放 .github/workflows/；request 放 topics/visible-flex-larger-amplitude/computations/。唯一触发路径为该 request，concurrency group 为 visible-larger-r281-rational-phase-cover，cancel-in-progress=false。
 
@@ -32,22 +32,22 @@ $$
 
 两次都用 sqrt-bits=128、max-cells=16。唯一差别是最大深度：
 
-|执行标签|最大深度|解析预期已测单元|二分单元|终止叶|已付叶|未付叶|
-|---|---:|---:|---:|---:|---:|---:|
-|complete-depth2|2|8|3|5|5|0|
-|limited-depth1|1|4|1|3|1|2|
+执行标签|最大深度|解析预期已测单元|二分单元|终止叶|已付叶|未付叶
+-|-:|-:|-:|-:|-:|-:
+complete-depth2|2|8|3|5|5|0
+limited-depth1|1|4|1|3|1|2
 
 两次旧全圆距离、移动端、固定端和联合项都应未付，因而两次都实际执行新的两图分区。原全部法向弦条件也应未付。
 
 完整深度二分区的解析预期为：
 
-|图|二进制路径|闭区间|支付门|
-|---|---|---|---|
-| t | 空路径 | $[-1,1]$ | moving |
-| u | 00 | $[-1,-1/2]$ | moving |
-| u | 01 | $[-1/2,0]$ | distance |
-| u | 10 | $[0,1/2]$ | distance |
-| u | 11 | $[1/2,1]$ | moving |
+图|二进制路径|闭区间|支付门
+-|-|-|-
+t|空路径|$[-1,1]$|moving
+u|00|$[-1,-1/2]$|moving
+u|01|$[-1/2,0]$|distance
+u|10|$[0,1/2]$|distance
+u|11|$[1/2,1]$|moving
 
 在 u 根区间，moving 多项式端点严格正，内部却有一个不同的偶重实根0；请求显式核该根计数为1，不能以同号端点冒连续严格正性。
 

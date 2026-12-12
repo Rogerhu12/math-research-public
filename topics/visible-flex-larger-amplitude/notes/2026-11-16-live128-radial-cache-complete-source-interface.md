@@ -6,12 +6,12 @@
 
 ## 1. 本条四份公开文件
 
-|路径（topic内）|B|完整SHA256|
-|---|---:|---|
-|computations/root_20261116_live128_cached_radial_source_views.py|17055|c694b2b937d8953169fb62c869e4ebe7acdf421eae12ea1393b7faee9e4d9f69|
-|notes/r518-live128-cached-radial-complete-source-plan.json|48391|4f2097053bddff0bf07a18f09ffa846bd64eb2fa6dd3d9707ab7f24f3ef62f6b|
-|results/R518-live128-radial-cache-complete-source-composition.md|15739|8f8819d69cef31d113c87b4f7a53bcd4ce9a0e6fb557d7ac1516e6dd312ac7f6|
-|本接口|由最终交接manifest记录|不将自己的SHA嵌入自己|
+路径（topic内）|B|完整SHA256
+-|-:|-
+computations/root_20261116_live128_cached_radial_source_views.py|17055|c694b2b937d8953169fb62c869e4ebe7acdf421eae12ea1393b7faee9e4d9f69
+notes/r518-live128-cached-radial-complete-source-plan.json|48391|4f2097053bddff0bf07a18f09ffa846bd64eb2fa6dd3d9707ab7f24f3ef62f6b
+results/R518-live128-radial-cache-complete-source-composition.md|15739|8f8819d69cef31d113c87b4f7a53bcd4ce9a0e6fb557d7ac1516e6dd312ac7f6
+本接口|由最终交接manifest记录|不将自己的SHA嵌入自己
 
 交接manifest仅供发布者取文件，不是新增数学输入，不进Git。12份展开source、engineering view、compiler生成CPP和任何实际科学raw均不在本条Git清单中。
 
@@ -23,10 +23,10 @@
 
 R515已发表提交 `02320c3a035d03c31c4e1fada1d19d9661bf7179`。本条不复制它的两个公开代码：
 
-|R515已有文件|B / SHA256|
-|---|---|
-|geometry_20261116_native_physical_radial_mode_cache128.hpp|5253 / 959d43bffc27665f30dffe4e98bb00fc007ee10fc3f3e519589c0c3d854fcd51|
-|geometry_20261116_native128_physical_radial_cache_source.py|13235 / 22e64c73005918527815269930f94ad4413bbc129120cb9dd5686a78a58873c6|
+R515已有文件|B / SHA256
+-|-
+geometry_20261116_native_physical_radial_mode_cache128.hpp|5253 / 959d43bffc27665f30dffe4e98bb00fc007ee10fc3f3e519589c0c3d854fcd51
+geometry_20261116_native128_physical_radial_cache_source.py|13235 / 22e64c73005918527815269930f94ad4413bbc129120cb9dd5686a78a58873c6
 
 另完整绑定R515来源JSON：8662 B/`5950052fac0d9c23e96f29421c03df79f4748828b2d7a6e9a4ed7f40bd090666`。其完整kernel/component literal合同保留，本条component输出仍0a7f原字。
 
@@ -62,11 +62,11 @@ plan schema：`R518-live128-radial-cache-complete-source-plan-v1`。
 
 固定输出：
 
-|实际路径|内容与责任|
-|---|---|
-|RUNNER_TEMP/R518-live128-source-view-metadata/source-views.json|全部public读核、12view实际文件/完整SHA/替换receipt、真正未生成role、实际错误；是完整source metadata|
-|同目录derived-component-contract.json|从原221请求形成的新完整内部组件合同，写成后真实计算SHA|
-|实际computations下12个新文件|对应下表的完整输出，没有旧文件被换字|
+实际路径|内容与责任
+-|-
+RUNNER_TEMP/R518-live128-source-view-metadata/source-views.json|全部public读核、12view实际文件/完整SHA/替换receipt、真正未生成role、实际错误；是完整source metadata
+同目录derived-component-contract.json|从原221请求形成的新完整内部组件合同，写成后真实计算SHA
+实际computations下12个新文件|对应下表的完整输出，没有旧文件被换字
 
 成功时写GITHUB_ENV：
 
@@ -118,20 +118,20 @@ results, publication
 
 文件名均在plan的 `views[].output.file` 与 `roles` 中完整给出。下列全部输出身份均由纯字面操作形成；尚无运行结果。
 
-|role|原完整SHA|新B / 完整SHA|
-|---|---|---|
-|components|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866|32429 / 0a7f47213789bc4779a6241b121f636d2356302b9f258fdf7a94b3dec4b02f8b|
-|owner|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|18902 / 561c1db5122086abab05aa968db4597b46fad77ab887bd7c5faac985a6bdd3ae|
-|assembly|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb|28615 / 2807377e96e127af2aee6ca3257bafbd8f6b884a5c80e0959d985e8b4d35bffc|
-|system|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2|29003 / 1cf6338e47541cb3af65d507de462dd6143f35aea7661575e8bc45c07fb5c86b|
-|qr|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49|21844 / 9c2cf83ec714f1e225071228320c169416a6ff86eddce0c717163a323a3a83dd|
-|pipeline|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8|19348 / 436db54132702cf448169e93a1d6d6d1327a63d5fbce1de1c4dd30ec87912fcd|
-|call|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|34383 / e9978c3a4692cee5ab7c27339272a45c18ffe5108fd32e8e3531cc4044b29296|
-|worker|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|8181 / 16dd7cb9f1ee91c43d06620aebc3cdf2e67fe75d416caf3c1d118aff9f3e39ae|
-|client|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|31726 / d4b9a1cae39c744e1b579faa4d3559a5fe2ad3e33a052324cb3099d3c26f56aa|
-|fulldn|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e|36808 / 9799a1b33ae52d1e5137ac51207bf48b01d41753732ec67225f738e17f764f91|
-|runner|6f211144ec8411f60981d699841e18c75d7f3f8000ee8ba8fe5d500322ad8dde|39021 / 86e416fb5d905bc85864931953d2fbc978f0585f117269b295c5bab3de0cefbe|
-|reader|687168ef5ec3414c79667deda4df40c233e60265c1b12605c40a891964f709a7|38722 / c186444eacb89add6e75ff6730851978ad8ba581f99dd447154fd5c258b15c2a|
+role|原完整SHA|新B / 完整SHA
+-|-|-
+components|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866|32429 / 0a7f47213789bc4779a6241b121f636d2356302b9f258fdf7a94b3dec4b02f8b
+owner|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|18902 / 561c1db5122086abab05aa968db4597b46fad77ab887bd7c5faac985a6bdd3ae
+assembly|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb|28615 / 2807377e96e127af2aee6ca3257bafbd8f6b884a5c80e0959d985e8b4d35bffc
+system|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2|29003 / 1cf6338e47541cb3af65d507de462dd6143f35aea7661575e8bc45c07fb5c86b
+qr|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49|21844 / 9c2cf83ec714f1e225071228320c169416a6ff86eddce0c717163a323a3a83dd
+pipeline|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8|19348 / 436db54132702cf448169e93a1d6d6d1327a63d5fbce1de1c4dd30ec87912fcd
+call|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|34383 / e9978c3a4692cee5ab7c27339272a45c18ffe5108fd32e8e3531cc4044b29296
+worker|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|8181 / 16dd7cb9f1ee91c43d06620aebc3cdf2e67fe75d416caf3c1d118aff9f3e39ae
+client|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|31726 / d4b9a1cae39c744e1b579faa4d3559a5fe2ad3e33a052324cb3099d3c26f56aa
+fulldn|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e|36808 / 9799a1b33ae52d1e5137ac51207bf48b01d41753732ec67225f738e17f764f91
+runner|6f211144ec8411f60981d699841e18c75d7f3f8000ee8ba8fe5d500322ad8dde|39021 / 86e416fb5d905bc85864931953d2fbc978f0585f117269b295c5bab3de0cefbe
+reader|687168ef5ec3414c79667deda4df40c233e60265c1b12605c40a891964f709a7|38722 / c186444eacb89add6e75ff6730851978ad8ba581f99dd447154fd5c258b15c2a
 
 全部12个展开源合计338982 B，仅未来Actions内部生成。计划不保存它们作为base64、压缩源码或分块数据；只保存完整明示literal差异，旧source全文pin和最终输出SHA。这里不是规避科学raw输出预算。
 
@@ -167,18 +167,18 @@ runtime schema：`R518-live128-cached-radial-original-full112-owned-procedure-v1
 
 它在真实source/input准备完成后，按原R508 `run` 一次形成 `R493-original-full112-live128-job-deadline-v1`，总19200秒；在rules与第一次factory之前开始。保旧输入恢复在该科学钟之前的既定范围，不把source准备声称为计入本不存在的更早科学钟。每H/call、owner、replay、component和组装均消费原绝对截止，不能reset。
 
-|原资源/范围|保留值或语义|
-|---|---|
-|job/科学step|350分钟 / 320分钟|
-|总科学钟 / 末reserve|19200 s / 120 s|
-|开始可用盘 / 退出保留|68719476736 B / 2147483648 B|
-|owner / fresh replay|上限6000 / 1200 s|
-|stages / boundary / endpoint / audit|上限8000 / 600 / 600 / 1800 s|
-|native threads|4|
-|Node heap / Jacobian workers|6144 / 2|
-|exact workers / factor bytes|2 / 2147483648|
-|uncached calls|原外循环上界18|
-|原初猜|actual63真实prefix；actual91 failed73完整原artifact仅tail guess|
+原资源/范围|保留值或语义
+-|-
+job/科学step|350分钟 / 320分钟
+总科学钟 / 末reserve|19200 s / 120 s
+开始可用盘 / 退出保留|68719476736 B / 2147483648 B
+owner / fresh replay|上限6000 / 1200 s
+stages / boundary / endpoint / audit|上限8000 / 600 / 600 / 1800 s
+native threads|4
+Node heap / Jacobian workers|6144 / 2
+exact workers / factor bytes|2 / 2147483648
+uncached calls|原外循环上界18
+原初猜|actual63真实prefix；actual91 failed73完整原artifact仅tail guess
 
 所有cap按当前剩余绝对钟clip，不许加和变新总预算或声称所有call能完成。64GiB启动门、原内存/磁盘要求不降低。每个worker属于原真实pid/start_ticks/uid/pgid/sid/namespace链；R508已修的限定归属算法、unknown保留、wait/reap、静止后读回/删除均整段原样。
 

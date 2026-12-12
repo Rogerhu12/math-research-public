@@ -2,12 +2,12 @@
 
 **Finite-dimensional experiment.** At each material label the same initial nonnegative wave energies serve all clocks. On an independent $(99+71)\times89$ material grid, the peaks in ppb over eight training and five interleaved additional times are
 
-| Directions, budget (ppb) | Physical only | Prolonged energy | Energy fit to eight clocks at fresh labels | Energy fit jointly to all 13 |
-|---|---:|---:|---:|---:|
-| 12, 3000 | 2.4983287 | 3.6610702 | 2.8615509 | 2.4832015 |
-| 24, 3000 | 2.5022480 | 3.8768116 | 2.9343758 | 2.4769437 |
-| 24, 300000 | 2.5022480 | 3.8768116 | 2.9343758 | 2.4769437 |
-| 24 (one active), 300000 | 2.5017158 | 3.3762598 | 2.9421355 | 2.4764733 |
+Directions, budget (ppb)|Physical only|Prolonged energy|Energy fit to eight clocks at fresh labels|Energy fit jointly to all 13
+-|-:|-:|-:|-:
+12, 3000|2.4983287|3.6610702|2.8615509|2.4832015
+24, 3000|2.5022480|3.8768116|2.9343758|2.4769437
+24, 300000|2.5022480|3.8768116|2.9343758|2.4769437
+24 (one active), 300000|2.5017158|3.3762598|2.9421355|2.4764733
 
 The 24-direction multiwave solution uses maximum total reference trace $181.638$ ppb. The two budgets produce the same solution. Conservatively suppress all directions that lose the transverse-sign and ratio checks at any of the 13 clocks. For the prolonged eight-clock energies this excludes at most $1.823$ ppb of initial trace at a label. Each table entry uses the same per-label energies across its 13 evaluations. The energy-refit columns are pointwise diagnostics. The physical-only column includes the actual fitted Cartesian deformation.
 

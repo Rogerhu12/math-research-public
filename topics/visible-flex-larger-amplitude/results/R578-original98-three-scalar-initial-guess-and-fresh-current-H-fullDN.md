@@ -16,14 +16,14 @@
 
 本次完整前缀初猜来自 actual98 的两个原始成员。其明确来源为：
 
-| 项 | 原身份 |
-|---|---|
-| source commit | `918fdb11dbb7a424b6149b405e2c7fab3cc0c737` |
-| run / artifact | `43677587785 / 14147700690` |
-| artifact 名 | `visible-followup-condensedqp-43677587785-1` |
-| 完整 ZIP | 809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a` |
-| `thirty-one-condensed-warm/warm-001.json.gz` | 4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
-| `thirty-one-condensed-warm/driver-status.json` | 3379453 B / `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff` |
+项|原身份
+-|-
+source commit|`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`
+run / artifact|`43677587785 / 14147700690`
+artifact 名|`visible-followup-condensedqp-43677587785-1`
+完整 ZIP|809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`
+`thirty-one-condensed-warm/warm-001.json.gz`|4927052 B / `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`
+`thirty-one-condensed-warm/driver-status.json`|3379453 B / `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`
 
 原 status 的 schema 是 `exact-constraint-thirty-one-query-condensed-complete-H-warm-v1`，accepted_warm_steps=1、optimization_progress=true、success=false、new_coupled_finite_acceptance=false。本次不把它改写为已接受 prefix，更不把它叫作 native 父。原63 prefix 的历史声明仍保留在原来源合同中，但它的两份 prefix 文件不作为本次求解的初猜；实际98与原63的字节、生产者和作用始终分列。
 
@@ -152,13 +152,13 @@ $$
 
 新增源与视图的完整身份如下；只有前两项及完整literal plan作为程序文件刊入main，后三项由Actions按明确原基线与literal补丁生成：
 
-| 角色 | bytes | SHA-256 |
-|---|---:|---|
-| initial guess helper | 19843 | `71047ad5513594449011ab708da76fff51acd29577d373032bef6086ecce1ef9` |
-| source generator | 25191 | `f6575d9b113224d839c1d49acd8e12b748622e2372159aacbcb1f2ba0cbd7790` |
-| actual fullDN view | 47779 | `bd509a2c157948525f9665ade0fc0332eb2a5f5b20c2afa5193de2b1afcc3335` |
-| actual owned runner view | 40009 | `34a6e4da2c00319ad50008148f3db7d6b559cdba4b39e86a4d1153a98da3e958` |
-| actual necessary reader view | 68491 | `68be73bde230ce09c0c02efbf5080ece8a2233d62da3e1b7b86445dca7fb80a0` |
+角色|bytes|SHA-256
+-|-:|-
+initial guess helper|19843|`71047ad5513594449011ab708da76fff51acd29577d373032bef6086ecce1ef9`
+source generator|25191|`f6575d9b113224d839c1d49acd8e12b748622e2372159aacbcb1f2ba0cbd7790`
+actual fullDN view|47779|`bd509a2c157948525f9665ade0fc0332eb2a5f5b20c2afa5193de2b1afcc3335`
+actual owned runner view|40009|`34a6e4da2c00319ad50008148f3db7d6b559cdba4b39e86a4d1153a98da3e958`
+actual necessary reader view|68491|`68be73bde230ce09c0c02efbf5080ece8a2233d62da3e1b7b86445dca7fb80a0`
 
 当前 source-only 必要读回实际调用原R589 reader一次，并读其完整同job原body；如原R589曾返回70，则只从该同job仍存完整overflow文件实际读取、核完整字节，不以描述符恢复内容。原70/false及源错误保持。外层只增加本次三view/source/request的实际scope，所有内容仍是一个source必要body。科学body则沿R589的R588完整RootStats关系与逆序；新增初始化记录保持原值、类型、负零范围、phase和错误。两scope各自仍单90000 B，未知实际大小不预填fit；任何超限保70与禁止清理。
 

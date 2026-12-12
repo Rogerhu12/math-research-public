@@ -289,19 +289,19 @@ Thus the determinant checks include all phases and all smaller towers, with unkn
 
 The final native record has 2,053 q intervals after subdivision and 7,822 shape test calls. There were zero unresolved shape boxes. The least certified lower bounds for the tested determinants were \(953939\cdot10^{-11}\) on the crown and \(848284\cdot10^{-11}\) on the outer part. The following lower bounds use the integer results with downward rounding.
 
-| quantity | strict lower bound |
-|---|---:|
-| target minus upper base area minus .005 | .0750 |
-| \(X_0-R-.001\) | .1687 |
-| unmodified phases, \(B-R-.004\) | .3622 |
-| \(B-tU^2-p-.002\) | .0762 |
-| \(B-Ct\) | .1878 |
-| \(A' -2.440\) | .1990 |
-| active phases, residual of (3) | .3541 |
-| active phases, \(A-2tU\) | 2.2278 |
-| active phases, \(2q^2 cS-qtU^2-.0001\) | .0034 |
-| active phases, \(\rho+B-tU^2-R\) | 1.2522 |
-| active phases, maximum of the two sufficient foundation-slope margins | .6124 |
+quantity|strict lower bound
+-|-:
+target minus upper base area minus .005|.0750
+\(X_0-R-.001\)|.1687
+unmodified phases, \(B-R-.004\)|.3622
+\(B-tU^2-p-.002\)|.0762
+\(B-Ct\)|.1878
+\(A' -2.440\)|.1990
+active phases, residual of (3)|.3541
+active phases, \(A-2tU\)|2.2278
+active phases, \(2q^2 cS-qtU^2-.0001\)|.0034
+active phases, \(\rho+B-tU^2-R\)|1.2522
+active phases, maximum of the two sufficient foundation-slope margins|.6124
 
 For the last row these margins are \(qE-1\) and
 \(\rho C/\sqrt{1+C^2}-R+B-tU^2\). The active intervals are all within \(q>.639\), where the explicit central profile is available.

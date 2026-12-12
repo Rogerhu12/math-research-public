@@ -22,11 +22,11 @@ r3必须沿原actual157配方重新做完整科学，既不继承未知178/r2末
 
 以下三件没有任何修改：
 
-| 角色 | bytes | SHA256 |
-|---|---:|---|
-| geometry_20261115_fixed_power_ten_scaled_newton.py | 15144 | `6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861` |
-| geometry_20261115_fixed_power_ten_joint_newton_recipe.py | 30304 | `3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e` |
-| fixed-power-ten-joint-newton-actual157-parameters.json | 8891 | `c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7` |
+角色|bytes|SHA256
+-|-:|-
+geometry_20261115_fixed_power_ten_scaled_newton.py|15144|`6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861`
+geometry_20261115_fixed_power_ten_joint_newton_recipe.py|30304|`3e5c8a34f5043fac35addf09627e16e59dcfc7287bb7ec087805be5dcac1474e`
+fixed-power-ten-joint-newton-actual157-parameters.json|8891|`c8bb1ca8dfbd745845fab11e421ca9189bfdd20af101931c5ddb7a4ab8cd37a7`
 
 0924固定support1/k4十族、8cb8完整Decimal50十模型、433d QR及其余科学闭包原样。
 actual157的九个原持久词与ξ=0、固定物理尺度0.01、trust1、8方向×20真实档、
@@ -114,12 +114,12 @@ request schema与trigger仍原178；新engineering_revision为
 
 ## 5. 冻结与差异
 
-| 角色 | basename | bytes | SHA256 |
-|---|---|---:|---|
-| reader | root_20261115_fixed_power_ten_joint_newton_scalar_readout.py | 51304 | `728ac09e7f008f06396bf578822b1107fa9cfcdb806a64e01d0cc130c303d3ef` |
-| wrapper | geometry_20261115_fixed_power_ten_joint_newton_temporary.py | 21817 | `9605079c45ba38a9029bad675b272a8f62d1c433bd8453dcf749bc0355976444` |
-| request | public-fixed-power-ten-joint-newton-request.json | 47611 | `03ed39d23262b4ee84252cf0c594a35572fa0f0325847878f5d22f05cb1743d7` |
-| workflow | visible-larger-public-fixed-power-ten-joint-newton.yml | 24843 | `c5cb267aa55114d9561e257d9b61a8a4d272b993163b3340b46b40c0e8f570bd` |
+角色|basename|bytes|SHA256
+-|-|-:|-
+reader|root_20261115_fixed_power_ten_joint_newton_scalar_readout.py|51304|`728ac09e7f008f06396bf578822b1107fa9cfcdb806a64e01d0cc130c303d3ef`
+wrapper|geometry_20261115_fixed_power_ten_joint_newton_temporary.py|21817|`9605079c45ba38a9029bad675b272a8f62d1c433bd8453dcf749bc0355976444`
+request|public-fixed-power-ten-joint-newton-request.json|47611|`03ed39d23262b4ee84252cf0c594a35572fa0f0325847878f5d22f05cb1743d7`
+workflow|visible-larger-public-fixed-power-ten-joint-newton.yml|24843|`c5cb267aa55114d9561e257d9b61a8a4d272b993163b3340b46b40c0e8f570bd`
 
 四运行件位置与原178一致；本接口为独立notes文件，不改旧178/r2历史接口。
 本地完整差异位于 `/tmp/visible-fixed-power-ten178-r3/request178r3-full.diff`，

@@ -4,22 +4,22 @@
 
 本条只记录官方运行元数据。R545完整来源、原科学门及条件证明见[正文](../results/R545-request230-complete-current-source-and-same-C-chain.md)与[接口](2026-11-16-request230-current-source-complete-chain-interface.md)；不把派发或前置步骤成功当作科学结果。
 
-| 项目 | 官方实值 |
-|---|---|
-| 公开仓库 | Rogerhu12/math-research-public |
-| workflow | .github/workflows/visible-current-C-actual-source-bound-refinement230.yml |
-| workflow ID | 420103708 |
-| 正式发布 main head | 9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a |
-| dispatch | ref=main；仅一次 POST；API version 2026-03-10；HTTP 200 |
-| 实际 POST 开始 | 2026-11-16T12:32:01.271016+00:00 |
-| 实际响应读回 | 2026-11-16T12:32:08.311+00:00 |
-| actual run / attempt | 43867442383 / 1 |
-| actual head | 9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a，与正式发布完全相同 |
-| actual created_at | 2026-11-16T12:32:08Z |
-| actual event | workflow_dispatch |
-| compute job | 133299541234 |
-| 12:33 UTC 元数据 | run in_progress；前1–6步骤success，第7步临时容量记录运行中 |
-| 唯一终态读者 | exact_refinement；预留实际结论R546 |
+项目|官方实值
+-|-
+公开仓库|Rogerhu12/math-research-public
+workflow|.github/workflows/visible-current-C-actual-source-bound-refinement230.yml
+workflow ID|420103708
+正式发布 main head|9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a
+dispatch|ref=main；仅一次 POST；API version 2026-03-10；HTTP 200
+实际 POST 开始|2026-11-16T12:32:01.271016+00:00
+实际响应读回|2026-11-16T12:32:08.311+00:00
+actual run / attempt|43867442383 / 1
+actual head|9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a，与正式发布完全相同
+actual created_at|2026-11-16T12:32:08Z
+actual event|workflow_dispatch
+compute job|133299541234
+12:33 UTC 元数据|run in_progress；前1–6步骤success，第7步临时容量记录运行中
+唯一终态读者|exact_refinement；预留实际结论R546
 
 [官方运行](https://github.com/Rogerhu12/math-research-public/actions/runs/43867442383)。上述元数据由root和指定读者读取；运行中科学日志未读。各终态job只由指定读者一次取回，root不重复读取其日志。
 

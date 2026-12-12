@@ -21,13 +21,13 @@ still has metric peaks near s=1.096524 and s=0.997471. All 17 existing radial
 centers and 12 angular modes were retained. Five additional existing mesh
 nodes were selected:
 
-|Requested center|Actual mesh node|Actual coordinate|
-|---|---:|---:|
-|0.99|481|0.99|
-|0.995|498|0.995|
-|1.0|818|1.0|
-|1.02|823|1.0195|
-|1.097|833|1.0972015564873356|
+Requested center|Actual mesh node|Actual coordinate
+-|-:|-:
+0.99|481|0.99
+0.995|498|0.995
+1.0|818|1.0
+1.02|823|1.0195
+1.097|833|1.0972015564873356
 
 Each adds the existing position, velocity, and acceleration cardinal
 columns for the same 38 angular channels. The physical dimension therefore
@@ -51,14 +51,14 @@ mu=0.0019301197463913783. It takes 283.776178158 seconds and evaluates 21
 actual nonlinear trials. Five directions have accepted fields; the sixth
 has no accepted trial among its 12 backtracks.
 
-|Direction|mu used|Accepted alpha|Phi after|Max Gram after|Known product at acceptance|
-|---|---:|---:|---:|---:|---:|
-|1|0.0019301197463913783|1/2|1.674467403654608e-7|0.014386153593399342|0.9917995785978043|
-|2|0.0019301197463913783|1/2|1.5761251922454412e-7|0.014009354792815731|0.9917994427213914|
-|3|0.0019301197463913783|1|1.441572909461266e-7|0.013712100530398633|0.9918244023431956|
-|4|0.0009650598731956891|1/4|1.379253877814557e-7|0.013633939180940646|0.9918182234587922|
-|5|0.0009650598731956891|1|1.192714730154522e-7|0.013342898586344592|0.9918179685269672|
-|6|0.00048252993659784457|none|unchanged|unchanged|final recheck 0.992401641076606|
+Direction|mu used|Accepted alpha|Phi after|Max Gram after|Known product at acceptance
+-|-:|-:|-:|-:|-:
+1|0.0019301197463913783|1/2|1.674467403654608e-7|0.014386153593399342|0.9917995785978043
+2|0.0019301197463913783|1/2|1.5761251922454412e-7|0.014009354792815731|0.9917994427213914
+3|0.0019301197463913783|1|1.441572909461266e-7|0.013712100530398633|0.9918244023431956
+4|0.0009650598731956891|1/4|1.379253877814557e-7|0.013633939180940646|0.9918182234587922
+5|0.0009650598731956891|1|1.192714730154522e-7|0.013342898586344592|0.9918179685269672
+6|0.00048252993659784457|none|unchanged|unchanged|final recheck 0.992401641076606
 
 Every rejected trial in this batch decreased actual Phi but failed the
 numerical geometry screen. The accepted model ratios range from
@@ -93,11 +93,11 @@ is feasible.
 The enlarged-space checks compare the actual complete operator with the
 new separated assembly:
 
-|New r22 check|Relative difference|
-|---|---:|
-|Exact residual-Hessian quadratic versus original Jv|5.320066768835291e-15|
-|True Phi gradient versus complex polynomial derivative|2.344979260913562e-13|
-|Actual Phi versus coarse evaluator|1.7454327410973126e-15|
+New r22 check|Relative difference
+-|-:
+Exact residual-Hessian quadratic versus original Jv|5.320066768835291e-15
+True Phi gradient versus complex polynomial derivative|2.344979260913562e-13
+Actual Phi versus coarse evaluator|1.7454327410973126e-15
 
 The failed sixth direction increases mu by ten, giving the recorded next
 value 0.004825299365978445.
@@ -113,11 +113,11 @@ required; no feasibility-only or nonmonotone objective is substituted.
 
 Three directions and 14 actual trials take 156.232240657 seconds:
 
-|Restoration direction|mu used|Outcome|True Phi after|Known product after|
-|---|---:|---|---:|---:|
-|1|0.004825299365978445|all 12 trials rejected|1.192714730154522e-7|still outside margin|
-|2|0.04825299365978446|full step accepted|1.1926426160927617e-7|0.9917999986972358|
-|3|0.02412649682989223|full step accepted|1.1923035857631737e-7|0.9918918984053476|
+Restoration direction|mu used|Outcome|True Phi after|Known product after
+-|-:|-|-:|-:
+1|0.004825299365978445|all 12 trials rejected|1.192714730154522e-7|still outside margin
+2|0.04825299365978446|full step accepted|1.1926426160927617e-7|0.9917999986972358
+3|0.02412649682989223|full step accepted|1.1923035857631737e-7|0.9918918984053476
 
 The first restoration full step reduces Phi but gives product
 0.9925842020709303 at the known low-phi cell-821 basin. Its half step gives
@@ -145,16 +145,16 @@ that larger list at their own exact parent.
 
 ## 4. State comparison and norm units
 
-|Quantity|Initial 077087|r22 bede53ea, failed final margin|Restored 35f74961|
-|---|---:|---:|---:|
-|True Phi|1.8198200809540876e-7|1.192714730154522e-7|1.1923035857631737e-7|
-|Maximum sampled Gram norm|0.01495643901349162|0.013342898586344592|0.013343526276563303|
-|Old positive radial Jw|0.20418344137988473|0.1965553862223486|0.19654005323887383|
-|All raw quadratic sum|754.3946753556374|671.7162632622396|671.7092342682915|
-|Legacy raw quadratic sum|188.71193594730013|168.0365560380149|168.03479015845517|
-|Minimum sampled relative Gram determinant|0.979849823470919|0.9815219316201177|0.9815235525282252|
-|H|1.8782497136899416|1.8777133385127733|1.8777124287284133|
-|Final finite margin flag|true|false|true|
+Quantity|Initial 077087|r22 bede53ea, failed final margin|Restored 35f74961
+-|-:|-:|-:
+True Phi|1.8198200809540876e-7|1.192714730154522e-7|1.1923035857631737e-7
+Maximum sampled Gram norm|0.01495643901349162|0.013342898586344592|0.013343526276563303
+Old positive radial Jw|0.20418344137988473|0.1965553862223486|0.19654005323887383
+All raw quadratic sum|754.3946753556374|671.7162632622396|671.7092342682915
+Legacy raw quadratic sum|188.71193594730013|168.0365560380149|168.03479015845517
+Minimum sampled relative Gram determinant|0.979849823470919|0.9815219316201177|0.9815235525282252
+H|1.8782497136899416|1.8777133385127733|1.8777124287284133
+Final finite margin flag|true|false|true
 
 The small maximum-error increase during restoration is recorded. The final
 true Phi is still lower; this is not a retrospective replacement of one
@@ -184,23 +184,23 @@ far above the README's continuous 1e-6 target.
 
 ## 5. Exact sources and files
 
-|Item|SHA-256|
-|---|---|
-|Same executed v7 source, 49,261 bytes|702c9e13db661d39771aa673dca7c19120c695da16556919e63918705b038ec8|
-|R664 residual-Hessian module|29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4|
-|R660 true-Phi module|e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91|
-|Initial 077087 bundle|077087b778921efd85e1b6bbe3b8389bd60f385e2de0e5a767b8f705bc847dc3|
-|First r22 output bundle|bede53ea69f41d6bb4dedd4805cb94e2bc5abefc8ec69fff3a793f4fd3beffa2|
-|First r22 complete JSON|2adf08f2baaff22f81dcca0381da4b683ab70c039da4c8815db10507d3d69df4|
-|First r22 grid memory|719db4931881c39d0d38f1f7fc03327c179c0de997c84903332c4b8d64d6eca2|
-|First r22 arbitrary memory|aea5a6cf6f0d45528cb05a71d41b1c055e5e2091323d7a69ce39aa35c8e8d99d|
-|First r22 immutable handoff|63cc7cd64036f8ab18cc3a5eb4c94577eafbad43544f40bf2437f0d07675b7db|
-|Restored final bundle|35f74961a297775f7e38c01cee7f9ed5516e98c48964f758f1795b76d2061ebf|
-|Restoration complete JSON|05a1474edb5d4b54f4f04bf70487f995dc93403a2c536e23f887097fc7e82088|
-|Restoration grid memory|2404ea1d17fb65243a557849f85079e6f9684227905850c59fa6b42ef22d8170|
-|Restoration arbitrary memory|908b79d48b10b8ae4dcc6578c90874a7d21df50240406c61c47513610e5e6754|
-|Restored immutable all-history handoff|9226cba553ac24c2d8303a94019c87715f8ff16f7f02c293fa9bf9fae763258c|
-|Same-scalar carrier|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112|
+Item|SHA-256
+-|-
+Same executed v7 source, 49,261 bytes|702c9e13db661d39771aa673dca7c19120c695da16556919e63918705b038ec8
+R664 residual-Hessian module|29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4
+R660 true-Phi module|e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91
+Initial 077087 bundle|077087b778921efd85e1b6bbe3b8389bd60f385e2de0e5a767b8f705bc847dc3
+First r22 output bundle|bede53ea69f41d6bb4dedd4805cb94e2bc5abefc8ec69fff3a793f4fd3beffa2
+First r22 complete JSON|2adf08f2baaff22f81dcca0381da4b683ab70c039da4c8815db10507d3d69df4
+First r22 grid memory|719db4931881c39d0d38f1f7fc03327c179c0de997c84903332c4b8d64d6eca2
+First r22 arbitrary memory|aea5a6cf6f0d45528cb05a71d41b1c055e5e2091323d7a69ce39aa35c8e8d99d
+First r22 immutable handoff|63cc7cd64036f8ab18cc3a5eb4c94577eafbad43544f40bf2437f0d07675b7db
+Restored final bundle|35f74961a297775f7e38c01cee7f9ed5516e98c48964f758f1795b76d2061ebf
+Restoration complete JSON|05a1474edb5d4b54f4f04bf70487f995dc93403a2c536e23f887097fc7e82088
+Restoration grid memory|2404ea1d17fb65243a557849f85079e6f9684227905850c59fa6b42ef22d8170
+Restoration arbitrary memory|908b79d48b10b8ae4dcc6578c90874a7d21df50240406c61c47513610e5e6754
+Restored immutable all-history handoff|9226cba553ac24c2d8303a94019c87715f8ff16f7f02c293fa9bf9fae763258c
+Same-scalar carrier|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112
 
 The first run stem is
 `work/geometry_path/curvature-qp-spectral-hessian-r22-six-step`;

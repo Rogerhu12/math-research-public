@@ -29,13 +29,13 @@
 
 ## 2. 五个独立执行／接线文件
 
-| 文件（均置于本题 computations，workflow 除外） | 字节数 | SHA256 |
-|---|---:|---|
-| `geometry_20261115_small_core_nine_control_same_trace_merit_recipe.py` | 50825 | `e8704af6daa13eac4d0301a6ef1debdca4c9cb0b10a806544644a2e1d162329a` |
-| `root_20261115_small_core_nine_control_same_trace_merit_scalar_readout.py` | 32682 | `4973404938189fc37b8563508da7212959a34d1527abd1c5910f717f27e504cd` |
-| `geometry_20261115_nine_control_same_trace_merit_temporary_batches.py` | 55234 | `79c178f4ea76880e0a1cc01ead06cf95fb0e98e74f8f6b8dacedfa98b5f95ad6` |
-| `public-nine-control-same-trace-merit-request.json` | 52545 | `1f203c07b9d6780acdc1e9422fb48840d1579dda735b10cc9947eea6cf914ea4` |
-| `.github/workflows/visible-larger-public-nine-control-same-trace-merit.yml` | 21180 | `2effcf049445664a0b164876f9df0934d592015fe961b7a01d7e6e80b01c3d30` |
+文件（均置于本题 computations，workflow 除外）|字节数|SHA256
+-|-:|-
+`geometry_20261115_small_core_nine_control_same_trace_merit_recipe.py`|50825|`e8704af6daa13eac4d0301a6ef1debdca4c9cb0b10a806544644a2e1d162329a`
+`root_20261115_small_core_nine_control_same_trace_merit_scalar_readout.py`|32682|`4973404938189fc37b8563508da7212959a34d1527abd1c5910f717f27e504cd`
+`geometry_20261115_nine_control_same_trace_merit_temporary_batches.py`|55234|`79c178f4ea76880e0a1cc01ead06cf95fb0e98e74f8f6b8dacedfa98b5f95ad6`
+`public-nine-control-same-trace-merit-request.json`|52545|`1f203c07b9d6780acdc1e9422fb48840d1579dda735b10cc9947eea6cf914ea4`
+`.github/workflows/visible-larger-public-nine-control-same-trace-merit.yml`|21180|`2effcf049445664a0b164876f9df0934d592015fe961b7a01d7e6e80b01c3d30`
 
 调用已经独立发布的 R299 helper：
 
@@ -173,11 +173,11 @@ wrapper逐批给原child完整四输入／短配方／实际半径及全部原�
 
 尤其首次共同方向 alpha1 的原135记录是：
 
-| 已保存字段 | 原值 |
-|---|---:|
-| uncorrected seed full3 merit | 3189.9257010514043 |
-| original working-return full3 merit | 4.963821695184112 |
-| original full3 Armijo bound | 4.963213527858338 |
+已保存字段|原值
+-|-:
+uncorrected seed full3 merit|3189.9257010514043
+original working-return full3 merit|4.963821695184112
+original full3 Armijo bound|4.963213527858338
 
 所以不能预言仅选择seed便能救回首次大步；138完整输出将检验其余已走过normal候选是否有实际价值。R299也不保证两条随后分叉的32批轨迹有终点支配关系。
 

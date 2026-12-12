@@ -20,31 +20,31 @@
 
 真实公开执行：[request83 run43668743706](https://github.com/Rogerhu12/math-research-public/actions/runs/43668743706)。
 
-|对象|实际身份|
-|---|---|
-|源提交|`8d199eda5c1f1df162ded244e8dfd012e0c8d127`|
-|Job|`132673843713`，success|
-|Artifact|`14143009723`；`visible-mainline-modelresponse-43668743706-1`|
-|完整 ZIP|48375172 B；`9eadec9633a1260597268a760b5870bf59bd18ef808e8c5eb6ac5e006df5634c`|
-|精确分解源|`exact_20261115_native_realized_step_affine_decomposition.py`；`3570aa9f6bb3b24eb28678a57f88b145a8725a3a7bda05fe14a0860e136c917d`|
-|原 noJ probe|`305f5db2c6bc0fef85bd3115045531b1b366334b33300852634692a537f7d9cb`|
-|原 noJ hook|`c03f59e4c3b6555a7a47187f1905a70f1e5a92dafacc222c327f4913c3ccdce0`|
-|本次真实 probe result|2679 B；`7be2d7f0a98445e5efcd0ba146b7f8257483fa7593a54a6b389e8279f7fcf6ea`|
-|完整精确 result.gz|26350 B；`60feb7732547dcd04ef2469c5a1adf7cef5fd93f714107ac41cdb8f71282ff61`|
+对象|实际身份
+-|-
+源提交|`8d199eda5c1f1df162ded244e8dfd012e0c8d127`
+Job|`132673843713`，success
+Artifact|`14143009723`；`visible-mainline-modelresponse-43668743706-1`
+完整 ZIP|48375172 B；`9eadec9633a1260597268a760b5870bf59bd18ef808e8c5eb6ac5e006df5634c`
+精确分解源|`exact_20261115_native_realized_step_affine_decomposition.py`；`3570aa9f6bb3b24eb28678a57f88b145a8725a3a7bda05fe14a0860e136c917d`
+原 noJ probe|`305f5db2c6bc0fef85bd3115045531b1b366334b33300852634692a537f7d9cb`
+原 noJ hook|`c03f59e4c3b6555a7a47187f1905a70f1e5a92dafacc222c327f4913c3ccdce0`
+本次真实 probe result|2679 B；`7be2d7f0a98445e5efcd0ba146b7f8257483fa7593a54a6b389e8279f7fcf6ea`
+完整精确 result.gz|26350 B；`60feb7732547dcd04ef2469c5a1adf7cef5fd93f714107ac41cdb8f71282ff61`
 
 原数学对象来自 request73/run43657001633/source`9515d5aaf7c68f8efd366438d6bd81ce73c3486f` 的 iteration002：
 
-|原件|SHA256|
-|---|---|
-|原 native result|`ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`|
-|当前 snapshot result|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`|
-|原 QR direction result|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`|
-|完整当前矩阵绑定|`6ea4b16fa7e41ae1099a3e792b67c19cf6c9d4ae41f5c3209fa84d43c5f8fbd8`|
-|原 $577\times224$ 基态|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`|
-|原完整 $\delta$|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`|
-|原 $576\times224\times224$ J 流|`1f5e3cfd7d7fec8c127841c3c859b43ed4264e55c7bf7805e84f4dae73b453d4`|
-|已付 signed-$e$ ledger|`2d3f377c0126562375420bb174ced9d5d6b8201beae8fd3efda8d9a4a8fa94c4`|
-|已付 R276 iteration002 gzip|`b7812e06716bb1d22d4d32ff6ca12c62cb926dd9df12f41c199988f933ccd029`|
+原件|SHA256
+-|-
+原 native result|`ade4fdac3adce104cb4e216e9d2f40b219bfca47d2c027ac548e6c65f65ab394`
+当前 snapshot result|`2f9bf170c0366e9d5adaf003a9d0746f28a536171a32339e8a5f502313495e92`
+原 QR direction result|`9d464f8239c375a2e95f207a3cfbad33e1f36037cd450cfefa2e3b165d86e3ff`
+完整当前矩阵绑定|`6ea4b16fa7e41ae1099a3e792b67c19cf6c9d4ae41f5c3209fa84d43c5f8fbd8`
+原 $577\times224$ 基态|`f6abeb044a692342f2e3184776bacb34ddb2cf499517fecbc41fb36e7e279ad6`
+原完整 $\delta$|`4b4b1aaacd96910635a03f97d45957ae995c724997a0e18b66ac1d06408e294a`
+原 $576\times224\times224$ J 流|`1f5e3cfd7d7fec8c127841c3c859b43ed4264e55c7bf7805e84f4dae73b453d4`
+已付 signed-$e$ ledger|`2d3f377c0126562375420bb174ced9d5d6b8201beae8fd3efda8d9a4a8fa94c4`
+已付 R276 iteration002 gzip|`b7812e06716bb1d22d4d32ff6ca12c62cb926dd9df12f41c199988f933ccd029`
 
 完整原 result 的压缩字节另存为 [original exact result](2026-11-15-actual83-original-exact-result.json.gz)，SHA 保持完全相同。便于阅读的 [原读数及坐标摘录](2026-11-15-actual83-original-exact-readout.json.gz) 保留原分子／分母、原十六进制 dyadic 编码、三类方程最大值、交叉行与所选节点的完整增量记录，不以本文缩短显示替换原件。所有十进制长串均来自原 Actions 输出；**显示不是区间包络，也没有用于精确比较。**
 
@@ -60,16 +60,16 @@ $$
 
 是两组 binary64 原词所代表实数的**精确 dyadic 差**，不是先用浮点减法得到的向量。$A$ 为原完整有限线性系统，$r$ 为原保存残差，$t$ 为本次原 noJ 保存残差。其分量包括全部 $112$ 条 cut、$576\times224$ 条 stage、$112$ 条 far 方程，均使用各自原正 $\sigma$。完整 mean-height increments 仍保存在原 probe 输入，但不被虚增为新的 native 残差行。
 
-|本文记号|原结果键|精确定义|
-|---|---|---|
-|$r$|`stored_base_residual`|原保存残差|
-|$e$|`saved_direction_endpoint`|已付 $r+A\delta$ signed ledger|
-|$m$|`ideal_affine_residual`|$r+\alpha A\delta=(511r+e)/512$|
-|$a$|`realized_affine_residual`|$r+Ah$|
-|$t$|`stored_trial_residual`|原 noJ 实际返回的有限残差|
-|$s$|`state_addition_term`|$a-m=A(h-\alpha\delta)$|
-|$f$|`remaining_flow_tangent_model_term`|$t-a$|
-|$d$|`total_trial_minus_ideal`|$t-m=s+f$|
+本文记号|原结果键|精确定义
+-|-|-
+$r$|`stored_base_residual`|原保存残差
+$e$|`saved_direction_endpoint`|已付 $r+A\delta$ signed ledger
+$m$|`ideal_affine_residual`|$r+\alpha A\delta=(511r+e)/512$
+$a$|`realized_affine_residual`|$r+Ah$
+$t$|`stored_trial_residual`|原 noJ 实际返回的有限残差
+$s$|`state_addition_term`|$a-m=A(h-\alpha\delta)$
+$f$|`remaining_flow_tangent_model_term`|$t-a$
+$d$|`total_trial_minus_ideal`|$t-m=s+f$
 
 原 source 的 `state_addition_term` 名字涵盖完整原 `v+alpha*delta` 表达式形成状态的结果，包括乘法、加法与存入的效应；本次没有把这些效应再分开。$f$ 包含实际有限流输出与该保存切向模型的差；它不能被自动解释为单独的非线性、root 停止、J 表示、正向误差或某一种舍入错误。
 
@@ -92,16 +92,16 @@ $$
 
 三类方程的最大值均有单独记录，没有只检查最后的最大 stage 行：
 
-|向量|cut 最大值原显示（节录）|stage 最大值原显示（节录）|far 最大值原显示（节录）|
-|---|---|---|---|
-|$r$|`1.095890370930852075315184936802808465...E-11`|`6.061873700688870870601158412977629481...E-5`|`2.644226252975331955509481424488075403...E-40`|
-|$e$|`1.105549421666884290780647994592304174...E-11`|`9.685623139820915231897967296720853552...E-11`|`4.746394403460106140468603991159717834...E-18`|
-|$m$|`1.095909236264320888236015919337553574...E-11`|`6.050034103617212922120446766849601512...E-5`|`9.270301569258019805602742170233823896...E-21`|
-|$a$|`1.095905671960855857003427588291691808...E-11`|`6.061873700688862235358556541943579837...E-5`|`2.644226252975331955509481424488075403...E-40`|
-|$t$|`1.095905671960855857003427588291691808...E-11`|`6.061873700688870870601158412977629481...E-5`|`2.644226252975331955509481424488075403...E-40`|
-|$s$|`3.564303465031232588331045861765581498...E-17`|`1.183959707164931323810977509397832458...E-7`|`9.270301569258019805602742170233823896...E-21`|
-|$f$|精确 $0$，全部 112 行|`7.956651912272332512045985205525640087...E-6`|`1.544133698150126363429708201097327970...E-50`|
-|$d$|`3.564303465031232588331045861765581498...E-17`|`7.956529221264187820388931168082779100...E-6`|`9.270301569258019805602742170233823896...E-21`|
+向量|cut 最大值原显示（节录）|stage 最大值原显示（节录）|far 最大值原显示（节录）
+-|-|-|-
+$r$|`1.095890370930852075315184936802808465...E-11`|`6.061873700688870870601158412977629481...E-5`|`2.644226252975331955509481424488075403...E-40`
+$e$|`1.105549421666884290780647994592304174...E-11`|`9.685623139820915231897967296720853552...E-11`|`4.746394403460106140468603991159717834...E-18`
+$m$|`1.095909236264320888236015919337553574...E-11`|`6.050034103617212922120446766849601512...E-5`|`9.270301569258019805602742170233823896...E-21`
+$a$|`1.095905671960855857003427588291691808...E-11`|`6.061873700688862235358556541943579837...E-5`|`2.644226252975331955509481424488075403...E-40`
+$t$|`1.095905671960855857003427588291691808...E-11`|`6.061873700688870870601158412977629481...E-5`|`2.644226252975331955509481424488075403...E-40`
+$s$|`3.564303465031232588331045861765581498...E-17`|`1.183959707164931323810977509397832458...E-7`|`9.270301569258019805602742170233823896...E-21`
+$f$|精确 $0$，全部 112 行|`7.956651912272332512045985205525640087...E-6`|`1.544133698150126363429708201097327970...E-50`
+$d$|`3.564303465031232588331045861765581498...E-17`|`7.956529221264187820388931168082779100...E-6`|`9.270301569258019805602742170233823896...E-21`
 
 这里的省略号只缩短原字符串，不是新数值计算。完整原函数输出没有省略方程。
 
@@ -179,15 +179,15 @@ $$
 
 原 Actions 对全部状态坐标的原记录为：
 
-|原字段|原计数|
-|---|---:|
-|`total_coordinates`|129248|
-|`stored_words_changed`|103123|
-|`exact_h_nonzero`|103123|
-|`exact_h_zero_with_nonzero_ideal_increment`|26072|
-|`exact_h_equals_ideal_increment`|112|
-|`negative_zero_base_words`|0|
-|`negative_zero_trial_words`|0|
+原字段|原计数
+-|-:
+`total_coordinates`|129248
+`stored_words_changed`|103123
+`exact_h_nonzero`|103123
+`exact_h_zero_with_nonzero_ideal_increment`|26072
+`exact_h_equals_ideal_increment`|112
+`negative_zero_base_words`|0
+`negative_zero_trial_words`|0
 
 全部 $577$ 个节点均保存完整224维 `exact_h`、`ideal_alpha_delta`、`exact_h_minus_ideal_increment`，以及三组节点原字节 SHA。直接读取这些已算出的编码，得到：
 
@@ -223,12 +223,12 @@ geometry 另按原 raw word 读取控制目标：node10/Pi76 的 base/trial 均�
 
 关键输出原件：
 
-|输出|压缩字节|SHA256|
-|---|---:|---|
-|全节点增量账|2551767|`45dd501a0f4058c2875b62404572b8974c0c050b36dd39df056fd97432ac5be9`|
-|全行八向量分解账|30969747|`d7d64ca3b181d35f9d926274e0317a5d6343e8c00185bc9925fdf4bb13ef70c3`|
-|完整输入绑定|180791|`7ae02dc0f733b8e2203f46dd52ffd23dfe0a0f31a7890288facbc5505191de20`|
-|完整输入文件收据|8556|`1b479549de1ccff9f13d9911e7832fb601da0036df93814721a46d16809e5561`|
+输出|压缩字节|SHA256
+-|-:|-
+全节点增量账|2551767|`45dd501a0f4058c2875b62404572b8974c0c050b36dd39df056fd97432ac5be9`
+全行八向量分解账|30969747|`d7d64ca3b181d35f9d926274e0317a5d6343e8c00185bc9925fdf4bb13ef70c3`
+完整输入绑定|180791|`7ae02dc0f733b8e2203f46dd52ffd23dfe0a0f31a7890288facbc5505191de20`
+完整输入文件收据|8556|`1b479549de1ccff9f13d9911e7832fb601da0036df93814721a46d16809e5561`
 
 全行分解账解压66185035 B，SHA`98202e4ccb69f43d6f2d0174a3cc799c5423b72a88759a0903078d5a498cb0f5`；全节点增量账解压8501384 B，SHA`63a88a2a924d8ded8dca28e1b98b8708378a8f63fdc63422b985832eec8f4f3e`。大账继续只在完整 artifact，不放入 Git。
 

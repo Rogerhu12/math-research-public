@@ -17,12 +17,12 @@ in absolute length, independent of all the free coefficients. For an embedded mo
 
 The [literal source](../scripts/r1704-two-moving-saddles.py) has selectors in the environment variable HIGHER_POWER. Its parameters use $G$ for the axial travel of one center, $N$ uniform spline cells in the bridge, largest angular order $J$, temporal order $T$ and curvature weight $c$.
 
-|selector|$k$|$a$|$Z$|$G$|$\gamma$|$N$|$J$|$T$|$c$|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|3.25|.46|2.70|.86|.42|13|6|6|.03|
-|1|3.65|.39|2.57|1.10|.28|14|6|7|.07|
-|2|3.08|.48|2.73|.80|.56|16|8|7|.008|
-|3|3.42|.45|2.58|.85|.36|15|8|6|.15|
+selector|$k$|$a$|$Z$|$G$|$\gamma$|$N$|$J$|$T$|$c$
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|3.25|.46|2.70|.86|.42|13|6|6|.03
+1|3.65|.39|2.57|1.10|.28|14|6|7|.07
+2|3.08|.48|2.73|.80|.56|16|8|7|.008
+3|3.42|.45|2.58|.85|.36|15|8|6|.15
 
 Use a clamped quintic spline in $x\in[0,1]$, Fourier modes in $u$ with odd horizontal and even vertical orders, and Chebyshev polynomials of $2t-1$ for every free coefficient. The first and last three coefficient rows are recomputed from the true time functions at the lips. With $z=d\,11/[k(1+a^2)]$ the three targets are $F,z F_v,z^2(F_{vv}-2a F_v/(1+a^2))$. These are exactly the material two-jets in coordinates extending disk arclength. The Gram columns used in the fit are $F_x/11,F_u/3$. Reference-free least squares penalizes deviation of the three entries from their time means with shear weight two, together with weak radius, speed, smoothness and small-determinant terms. Four normal-curvature hinges use limit $.92$ on the two unit coordinate directions and the two diagonals in these scaled coordinates. The hinge is not a global principal-curvature or reach bound.
 
@@ -30,23 +30,23 @@ The training grid has $T+4$ times, $3N+1$ transverse positions and $2J+4$ angles
 
 All four [original jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48684575641) used Python 3.12, NumPy 2.2.6, SciPy 1.15.3 and single-threaded BLAS. The directional gradient discrepancy was below $4\cdot10^{-13}$ in each word. Each stage reached its iteration cap.
 
-|selector|max $E$|max $F$|max $G$|worst at end|min det|max curvature|sample diameter|mark|mark / diameter|focal ratio|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|14.073881081084126|0.6604434785516706|0.5576812522343811|14.073881081084126|1.5699729944348984e-05|171383.88569573747|9.573917133865331|2.205183720111594|0.23033244274815262|6.094531845635609e-07|
-|1|0.1881329356129376|0.1033828138871859|0.17324799131965618|0.1881329356129376|0.09143403988501464|4.509613994993325|9.601294977410658|2.1994665270747777|0.22908019514550365|0.02309568341620611|
-|2|2.3177310154135524|0.3415944207535861|0.6298682289487618|1.7235172163237726|6.405859399483127e-06|435565.10271372844|9.111587366441219|2.163991385598698|0.2374988351172343|2.519723458431496e-07|
-|3|84.77680074771878|1.3227674911342666|0.4261010835642963|12.962099457548899|6.814527730991671e-07|2045240.9688239195|10.104386946422979|2.212721898880827|0.21898625919746129|4.838887745130679e-08|
+selector|max $E$|max $F$|max $G$|worst at end|min det|max curvature|sample diameter|mark|mark / diameter|focal ratio
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|14.073881081084126|0.6604434785516706|0.5576812522343811|14.073881081084126|1.5699729944348984e-05|171383.88569573747|9.573917133865331|2.205183720111594|0.23033244274815262|6.094531845635609e-07
+1|0.1881329356129376|0.1033828138871859|0.17324799131965618|0.1881329356129376|0.09143403988501464|4.509613994993325|9.601294977410658|2.1994665270747777|0.22908019514550365|0.02309568341620611
+2|2.3177310154135524|0.3415944207535861|0.6298682289487618|1.7235172163237726|6.405859399483127e-06|435565.10271372844|9.111587366441219|2.163991385598698|0.2374988351172343|2.519723458431496e-07
+3|84.77680074771878|1.3227674911342666|0.4261010835642963|12.962099457548899|6.814527730991671e-07|2045240.9688239195|10.104386946422979|2.212721898880827|0.21898625919746129|4.838887745130679e-08
 
 These are point evaluations. The best of the four maximum Gram discrepancies is still $.18813$ (selector 1), and even that word has a sampled focal radius below $.024$ of the sampled diameter. The mark ratios use sampled initial diameters, which do not certify a lower bound on normalized displacement. The large spikes of the other three words coincide with extremely small sampled metric determinants in the same designs. No embedding, global tube or refinement is inferred.
 
 The untracked output is actual-film.npz in each job. It contains the free controls, knot vector, stage history and timewise maxima and minima.
 
-|selector|job|stage evaluation counts|bytes|SHA-256|
-|---:|---:|---:|---:|---|
-|0|149643863446|230/625/642|16340|08e42b62dea89738dba7c9f5b12e7c2df960b178d1dc610273a4b9589f4d0291|
-|1|149643863037|231/582/553|19643|1bbba855aa18d116ffac5d9bd0d417c6ba7cf580eb18ba2eefa7616f99848040|
-|2|149643863591|229/609/652|27986|65e1c3373f7cdb91d85bb319dc584472e17d815710fcdd1a064fd1c499953e4f|
-|3|149643863303|240/841/869|23358|2d3c81f680dde26307abc32f0aada6b587db81546d73e0fcb4eb4a09b72edcfb|
+selector|job|stage evaluation counts|bytes|SHA-256
+-:|-:|-:|-:|-
+0|149643863446|230/625/642|16340|08e42b62dea89738dba7c9f5b12e7c2df960b178d1dc610273a4b9589f4d0291
+1|149643863037|231/582/553|19643|1bbba855aa18d116ffac5d9bd0d417c6ba7cf580eb18ba2eefa7616f99848040
+2|149643863591|229/609/652|27986|65e1c3373f7cdb91d85bb319dc584472e17d815710fcdd1a064fd1c499953e4f
+3|149643863303|240/841/869|23358|2d3c81f680dde26307abc32f0aada6b587db81546d73e0fcb4eb4a09b72edcfb
 
 ## Two fixed-space obstructions
 

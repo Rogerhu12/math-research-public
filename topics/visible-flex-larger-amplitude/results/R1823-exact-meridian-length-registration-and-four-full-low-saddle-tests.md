@@ -43,12 +43,12 @@ The clock computation uses positive trapezoidal quadrature, monotone inversion o
 
 All four jobs in run 48725277969 completed. The first fit used 17 radial points, 24 angles and 5 times with a 40-iteration limit. The second used 25 radial points, 40 angles and 7 times with a 62-iteration limit. Both had two additional near-end radial pairs. The final independent evaluation used 49 radial points, 80 angles, 13 times and three near-end pairs.
 
-| Word | Final $ss$ | Final $sq$ | Final $qq$ | $\max\lvert\ell_t-\ell_0\rvert$ | $\max\lvert\kappa_i\rvert$ | Worst inner ray deficit |
-|---|---:|---:|---:|---:|---:|---:|
-| soft_shape | 31.638 | 4.655 | 11.198 | 9.055 | 14.469 | 1.549 |
-| short | 66.082 | 11.791 | 16.177 | 14.467 | 42.363 | 2.064 |
-| rolling | 124.156 | 23.462 | 26.740 | 18.586 | 36.917 | 1.965 |
-| middle | 74.669 | 10.904 | 17.270 | 14.450 | 45.374 | 2.081 |
+Word|Final $ss$|Final $sq$|Final $qq$|$\max\lvert\ell_t-\ell_0\rvert$|$\max\lvert\kappa_i\rvert$|Worst inner ray deficit
+-|-:|-:|-:|-:|-:|-:
+soft_shape|31.638|4.655|11.198|9.055|14.469|1.549
+short|66.082|11.791|16.177|14.467|42.363|2.064
+rolling|124.156|23.462|26.740|18.586|36.917|1.965
+middle|74.669|10.904|17.270|14.450|45.374|2.081
 
 Table entries round upwards. Across the four final evaluations the length-root error was below $7.11\times10^{-15}$. The minimum sampled unsigned support was between $.269$ and $.594$. The minimum sampled area element was between $.054$ and $.074$. The independent initial radii stayed below $4.78$, while the all-phase sampled maxima ranged from $8.37$ to $13.39$. The physical belt implementation agreed with the original hard producer within $4.89\times10^{-15}$. The reported finite-difference comparisons at the ends were measured before substituting exact hard values into the radial quadrature, and reached $7.01\times10^{-5}$ at the belt. The tiny scalar root errors do not correct the actual differences of meridian length or the independent transverse and mixed errors.
 

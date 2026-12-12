@@ -10,11 +10,11 @@ The later inverse meridian changes the actual axial derivative and metric. Neith
 
 The three complete records are:
 
-| Record | Whole bytes | Git blob |
-|---|---:|---|
-|[Original scientific drivers and construction](../scripts/r1509/skew-physical-original-budget-source.json)|26939|4b7c7f838157ea7ea62d5e34bdb1c6c66e30dc82|
-|[All original returns, artifacts and later separate derivative calibration](../notes/2026-12-09-skew-twenty-one-original-returns.json)|54272|5499f2fa9cbde7cf23e710030f692bc8493fc2b3|
-|[Previously missing verbatim dependency closure](../scripts/r1509/skew-physical-missing-source-closure.json)|41671|89fb7e094660b41a8fd9f446770f6a7cc421998a|
+Record|Whole bytes|Git blob
+-|-:|-
+[Original scientific drivers and construction](../scripts/r1509/skew-physical-original-budget-source.json)|26939|4b7c7f838157ea7ea62d5e34bdb1c6c66e30dc82
+[All original returns, artifacts and later separate derivative calibration](../notes/2026-12-09-skew-twenty-one-original-returns.json)|54272|5499f2fa9cbde7cf23e710030f692bc8493fc2b3
+[Previously missing verbatim dependency closure](../scripts/r1509/skew-physical-missing-source-closure.json)|41671|89fb7e094660b41a8fd9f446770f6a7cc421998a
 
 The return package has an empty top-level files object: by itself it is not the original runnable source. The dependency package supplies seven missing programs. Together with the seven original drivers and three whole programs already retained in R1503, the original workflow has17 modules,73391 source bytes, with no missing local require/import. Source text is literal; fitted arrays remain solely in the named original Actions artifacts.
 
@@ -30,11 +30,11 @@ The actual original command entries, frozen input identities and12 output artifa
 
 Each trial varies16 real meridian parameters and actual XYZ time coefficients, recomputes the actual initial first form, and holds that chosen form fixed throughout its own time movie. The three trials are distinct inputs; their metrics cannot be pooled.
 
-| Level | XYZ coefficients / time harmonics | Original steps / accepted | Independent grid | Independent max relative Gram | Sampled C times diameter proxy |
-|---|---|---|---|---:|---:|
-|0|216 /2|10 /10|30×44×25|.13863206150794993|11.010673720133408|
-|1|324 /3|16 /16|30×44×25|.18006335445527322|10.790441563362865|
-|2|495 /3|20 /15|34×48×25|.07336085076129928|10.621010505631597|
+Level|XYZ coefficients / time harmonics|Original steps / accepted|Independent grid|Independent max relative Gram|Sampled C times diameter proxy
+-|-|-|-|-:|-:
+0|216 /2|10 /10|30×44×25|.13863206150794993|11.010673720133408
+1|324 /3|16 /16|30×44×25|.18006335445527322|10.790441563362865
+2|495 /3|20 /15|34×48×25|.07336085076129928|10.621010505631597
 
 All scheduled steps completed, including rejected updates. All three final independent errors exceed one ppm. The receipt retains initial, fitted and guard results, endpoint derivative rates, material probes, sign diagnostics and integral quantities. Sampled diameters and supports are diagnostics, not continuum bounds. In particular an isolated endpoint certificate for the original word does not certify these changed inputs or their intermediate states.
 
@@ -44,11 +44,11 @@ At each of the two actual endpoints, the trial spaces use cubic radial B-splines
 
 Each original returns five candidate modes, their true mass/strain/bending scores, a quadratic corrector and independent guards. The best mode at the plus endpoint has:
 
-| Azimuth degree / intervals | Independent strain L2 | Independent bending L2 | Independent quadratic residual |
-|---|---:|---:|---:|
-|4 /6|.4241066788712921|4.509253103647047|.23533890711056615|
-|6 /9|.19939352739105887|6.409398941390297|.25095051561600257|
-|8 /12|.11682234534789777|8.195386896263507|.22489499845860908|
+Azimuth degree / intervals|Independent strain L2|Independent bending L2|Independent quadratic residual
+-|-:|-:|-:
+4 /6|.4241066788712921|4.509253103647047|.23533890711056615
+6 /9|.19939352739105887|6.409398941390297|.25095051561600257
+8 /12|.11682234534789777|8.195386896263507|.22489499845860908
 
 The minus-end values are separately retained, as are all other modes and six-amplitude physical forecasts. None of the reported vectors is a certified infinitesimal kernel. Decreasing finite-dimensional least strain, while the bending norm grows, does not establish a global kernel or rigidity theorem.
 
@@ -62,11 +62,11 @@ Actual pole regularity is part of the construction: align the two leading pole p
 
 Nine original cases use three independent grids32×48×8,64×96×12,96×144×16 and gains0,+.65,-.65. On the finest grid:
 
-| Gain | Largest radial Gram error | Largest mixed Gram error | Angular normalization error at sampled nodes |
-|---|---:|---:|---:|
-|0|.25797996877015816|.04423997930648066|<1.9e-15|
-|+.65|.24086330996397487|.09718644050162971|<1.8e-15|
-|-.65|.24653021221344795|.10092865011877643|<1.8e-15|
+Gain|Largest radial Gram error|Largest mixed Gram error|Angular normalization error at sampled nodes
+-|-:|-:|-:
+0|.25797996877015816|.04423997930648066|<1.9e-15
++.65|.24086330996397487|.09718644050162971|<1.8e-15
+-.65|.24653021221344795|.10092865011877643|<1.8e-15
 
 These are full returned calculations, not certificates of every time or angle. The numerical primitive uses finite Fourier quadrature, and its Nyquist and position-derivative diagnostics are retained. The extremely small nodal angular normalization error must not be mistaken for a verified whole metric of the finite interpolant.
 

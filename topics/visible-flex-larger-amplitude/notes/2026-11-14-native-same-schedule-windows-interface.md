@@ -12,10 +12,10 @@
 
 actual28 的 stage43 和 stage58 各自只有一个 profile，`integrationBreakpoints=[]`，都是 12 步，原 `portRatio=1`。
 
-| 原 stage | 实际位置 | 原 profile 参数范围 |
-|---|---|---|
-| 43 | rawCell0 / rawSegment3 / part4 | $[4/8,5/8]$ |
-| 58 | rawCell0 / rawSegment1 / part5 | $[5/8,6/8]$ |
+原 stage|实际位置|原 profile 参数范围
+-|-|-
+43|rawCell0 / rawSegment3 / part4|$[4/8,5/8]$
+58|rawCell0 / rawSegment1 / part5|$[5/8,6/8]$
 
 模块继续使用这个**原 profile 对象**，不把它重新参数化到半区间。局部 x 是该原子 profile 的 x，原 h 一律是原算式 `1/12`。两种后台按其原表达式分别保留：
 
@@ -37,11 +37,11 @@ actual28 的 stage43 和 stage58 各自只有一个 profile，`integrationBreakp
 
 逐项撤销这两处变换必须恢复完整原函数文本。纯源检查得到：
 
-| 源身份 | SHA256 |
-|---|---|
-| 提取的原函数 | `177cf5f563aecdcab4431d842d8dfdd7f7915667b73fe956c87c48c1571c9fe4` |
-| 范围化函数 | `30d86f562b19cf362e51b40179f25770fac95051d52957faecf8004922fe4a36` |
-| 两项变换记录 | `fee03d28780e7c23b914185b9b7f35a0642e46c471a2c0a4fb70a18931116d48` |
+源身份|SHA256
+-|-
+提取的原函数|`177cf5f563aecdcab4431d842d8dfdd7f7915667b73fe956c87c48c1571c9fe4`
+范围化函数|`30d86f562b19cf362e51b40179f25770fac95051d52957faecf8004922fe4a36`
+两项变换记录|`fee03d28780e7c23b914185b9b7f35a0642e46c471a2c0a4fb70a18931116d48`
 
 新函数关闭于**原 live engine 的 `rhsWithJacobian` 对象**，不另造局部数学 RHS。每个短块 tangent 由单位阵重启；其两块 J 因而有新身份，不会冒作 actual28 的长段 J。模块本身不把两块乘回一个巨大长矩阵。
 
@@ -88,10 +88,10 @@ const layout = originalNodeSplitLayout(576, [43, 58], originalScales);
 
 原 stage n 的输入方向是旧节点 $n+1\to n$。若其旧节点 n 的新索引为 j，新节点顺序是：
 
-| 新 stage | 输入 → 输出 | 原 RK 步 | 出口端口 |
-|---|---|---|---|
-| j，outer 半段 | 中间节点 $j+1\to j$ | 6..11 | 原 `portRatio` |
-| j+1，inner 半段 | 旧输入节点 $j+2\to j+1$ | 0..5 | 1 |
+新 stage|输入 → 输出|原 RK 步|出口端口
+-|-|-|-
+j，outer 半段|中间节点 $j+1\to j$|6..11|原 `portRatio`
+j+1，inner 半段|旧输入节点 $j+2\to j+1$|0..5|1
 
 这与 shooting 列表的 outer→inner 顺序一致；不能把执行顺序 0..5、6..11 直接当作 cell 列表顺序。选择 [43,58] 后新 depth 为 578、节点 579，形状系统增加 448 个未知量和 448 个匹配方程。
 

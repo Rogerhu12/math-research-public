@@ -76,14 +76,14 @@ There are two starting heights. The first is the larger of the two straight onse
 
 For selected inclinations the table gives the **areas** in the lowest reported combined residual fits. That residual uses the area error, three times the curvature-sum error and geometric penalties. These values do not minimize area alone.
 
-| Inclination | After sampled interference | From straight onsets |
-| ---: | ---: | ---: |
-| .13 | 204.93092 | 204.93092 |
-| .22 | 207.35825 | 205.27477 |
-| .37 | 214.57148 | 209.50625 |
-| .47 | 216.04017 | 212.21089 |
-| .57 | 214.21631 | 212.54835 |
-| .64 | 209.21839 | 209.21839 |
+Inclination|After sampled interference|From straight onsets
+-:|-:|-:
+.13|204.93092|204.93092
+.22|207.35825|205.27477
+.37|214.57148|209.50625
+.47|216.04017|212.21089
+.57|214.21631|212.54835
+.64|209.21839|209.21839
 
 The near hit at .13 in the later chamber has long flat .064 and return setting .13. At .47 the later chamber fit uses a long flat .0065 and no extra short counterturn. Its baseline has area 217.57872 and curvature sum 113.64177. The proposed cut raises the sum to 114.45545 while reducing area only to 216.04017. No continuous choice of controls or phase-uniform obstruction follows from this table. It motivates changing the upstream long arm and the original clipping region.
 

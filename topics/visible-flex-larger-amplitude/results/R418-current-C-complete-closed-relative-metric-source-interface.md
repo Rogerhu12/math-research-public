@@ -16,14 +16,14 @@ R400 的 `AccurateTenTarget` 和 `inspect` 已正确实现新的 prefix 目标�
 
 旧 nine450 的连续 C 消费者硬绑定旧 9aa0 producer、旧字段和旧 shared loader；R417 的帽 source 也有自己的实际实例来源。新 R418 因而只补以下组合责任：
 
-|区域／对象|真实来源与调用|当前目标|本次补上的连接|
-|---|---|---|---|
-|完整 prefix，两张反射片|R416 当前 field；原 R400 `inspect`|$\operatorname{diag}((L_*/L_{\rm num})^2,a_*(L_*t/L_{\rm num};p)^2\Phi_q^2)$|不调用旧 scalar，不把径向系数写成 $1$|
-|全部 native radial spans|R416 `evaluate`，原 675 六 jet|$\operatorname{diag}(E_C(r),r^2\Phi_q^2)$|绑定真正 f12f 完整 query 输出|
-|collar、原共享 B 的所有分片|同一个 R416 field 的实际 piece 列表|同一个 $E_C(r)$ 目标|B 只进入场；不以 $1+B'^2$ 替换目标|
-|cut patch 的全部闭子片|R416 新 cut coefficients 与原三 quintic 权重|同一径向目标与 R416 共同 cut atlas|不评价旧 R409 数值 patch|
-|两帽，包含极点与整条 cuff|R417 实际 graph；R413 原目标 attachment|$I+Db_{\rm side}\otimes Db_{\rm side}$|完整同图恒等式给误差 $0$，无需另扫帽格作前门|
-|当前 source、原真实450父、所有 root 参数|R416/R409/R400 原 guard，全输入来源保留|同一个预先绑定的准确目标|不删除453的三行冒450，不制造未来父点|
+区域／对象|真实来源与调用|当前目标|本次补上的连接
+-|-|-|-
+完整 prefix，两张反射片|R416 当前 field；原 R400 `inspect`|$\operatorname{diag}((L_*/L_{\rm num})^2,a_*(L_*t/L_{\rm num};p)^2\Phi_q^2)$|不调用旧 scalar，不把径向系数写成 $1$
+全部 native radial spans|R416 `evaluate`，原 675 六 jet|$\operatorname{diag}(E_C(r),r^2\Phi_q^2)$|绑定真正 f12f 完整 query 输出
+collar、原共享 B 的所有分片|同一个 R416 field 的实际 piece 列表|同一个 $E_C(r)$ 目标|B 只进入场；不以 $1+B'^2$ 替换目标
+cut patch 的全部闭子片|R416 新 cut coefficients 与原三 quintic 权重|同一径向目标与 R416 共同 cut atlas|不评价旧 R409 数值 patch
+两帽，包含极点与整条 cuff|R417 实际 graph；R413 原目标 attachment|$I+Db_{\rm side}\otimes Db_{\rm side}$|完整同图恒等式给误差 $0$，无需另扫帽格作前门
+当前 source、原真实450父、所有 root 参数|R416/R409/R400 原 guard，全输入来源保留|同一个预先绑定的准确目标|不删除453的三行冒450，不制造未来父点
 
 本源未修改以上旧文件，不调用 a601 的旧 `main`、675 的旧 `initialise_runtime`，也不调用旧帽的 `bind_geometry`。它直接复用 a601 的纯函数 `angle_density`、`loewner_certificate`、`root_plan`、`roots`、`split_cell` 与 `Journal`。
 
@@ -35,14 +35,14 @@ R400 的 `AccurateTenTarget` 和 `inspect` 已正确实现新的 prefix 目标�
 
 六个直接 source pin 如下；完整运行依赖仍由这些源原先的 loader 逐级检查，六项并不意味着完整闭包只有六文件。
 
-|文件|SHA-256|
-|---|---|
-|`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|
-|`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`|
-|`geometry_20261115_shared_field_relative_metric.py`|`a601e5b5dca3c7d87ea7b78a4eb0cebf0b7884d9d4663570f262d6cda578ed17`|
-|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
-|`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`|
-|`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|
+文件|SHA-256
+-|-
+`geometry_20261115_current_C_accurate_cut_patch.py`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`
+`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`|`011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84`
+`geometry_20261115_shared_field_relative_metric.py`|`a601e5b5dca3c7d87ea7b78a4eb0cebf0b7884d9d4663570f262d6cda578ed17`
+`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+`geometry_20261115_current_C_original_cuff_target_atlas.py`|`02bb0c70198c54e4ebe8d0fa2ebb6f74d0b17a6193378b0169746926a3b52fd2`
+`geometry_20261115_current_C_ten450_fixed_cap_balls.py`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`
 
 R416 的已发表结构证明原 SHA 为 `3aac8f522649a1375adf937d6be411038aab216e0e2e4bbb71a2cea4816ce7f7`。R416 原入口继续读取并核此证明；R418 不重写其数学前提。
 
@@ -226,14 +226,14 @@ cell／wall 预算在 **stack.pop 之前**检查。当前 cell 在完整原记�
 
 主要独立接口：
 
-|函数／类|输入与用途|
-|---|---|
-|`ActualCompleteCTarget(C,current,result_path,result_sha256)`|完整同 C 输出绑定；缺原件时保持所有非 prefix 目标未付|
-|`ActualCompleteCTarget.bounds(a,b)`|整个闭径向区间的 actual query 并集包围，或 `None`|
-|`cap_metric_identity(current,atlas,attachment,cap)`|完整 actual graph／target 身份与两个闭 disk 的零误差恒等式|
-|`inspect_cell(Prefix,Kernel,M,current,tail,spec,eta)`|类型分派到原 prefix 判据或新尾来源连接，原四 Loewner 不变|
-|`coverage_state(...)`|原整域 root／DFS／全部未访后缀责任|
-|`run(args)`|当前真实输入的完整组合、临时账本、单份必要摘要|
+函数／类|输入与用途
+-|-
+`ActualCompleteCTarget(C,current,result_path,result_sha256)`|完整同 C 输出绑定；缺原件时保持所有非 prefix 目标未付
+`ActualCompleteCTarget.bounds(a,b)`|整个闭径向区间的 actual query 并集包围，或 `None`
+`cap_metric_identity(current,atlas,attachment,cap)`|完整 actual graph／target 身份与两个闭 disk 的零误差恒等式
+`inspect_cell(Prefix,Kernel,M,current,tail,spec,eta)`|类型分派到原 prefix 判据或新尾来源连接，原四 Loewner 不变
+`coverage_state(...)`|原整域 root／DFS／全部未访后缀责任
+`run(args)`|当前真实输入的完整组合、临时账本、单份必要摘要
 
 CLI 如下；大写占位值均必须来自一次未来真实同 job 构造及显式工作计划，本结果不填场、阈值、精度或成功结果。
 
@@ -276,13 +276,13 @@ python computations/geometry_20261115_current_C_ten_complete_relative_metric.py 
 
 必要 summary 区分以下布尔量，不能只看 `completed`：
 
-|字段|确切含义|
-|---|---|
-|`complete_active_partition`|全部 active root 的完整闭细分已经结束，允许存在 unresolved terminal|
-|`complete_active_relative_operator_bound`|全 active cell 严格判据通过，且无执行异常|
-|`complete_two_cap_relative_operator_identity`|原两帽同图来源已完全绑定；不等于帽区间 cover 已运行|
-|`complete_closed_relative_operator_bound_for_bound_accurate_target`|完整 active 判据、两帽恒等式及同 C 原域条件全部满足|
-|`completed`|active partition 完整且无执行异常；不是完整任务成功|
+字段|确切含义
+-|-
+`complete_active_partition`|全部 active root 的完整闭细分已经结束，允许存在 unresolved terminal
+`complete_active_relative_operator_bound`|全 active cell 严格判据通过，且无执行异常
+`complete_two_cap_relative_operator_identity`|原两帽同图来源已完全绑定；不等于帽区间 cover 已运行
+`complete_closed_relative_operator_bound_for_bound_accurate_target`|完整 active 判据、两帽恒等式及同 C 原域条件全部满足
+`completed`|active partition 完整且无执行异常；不是完整任务成功
 
 stdout 只打印一份必要 JSON，使用 `BEGIN_R418_CURRENT_C_COMPLETE_CLOSED_METRIC_SUMMARY` 与匹配的 END marker。必要 JSON 上限为90000B。超限仅报告原 summary 的 bytes/SHA 与未传范围，退出70；不分块、编码、截去科学未付地址或删除原件。
 

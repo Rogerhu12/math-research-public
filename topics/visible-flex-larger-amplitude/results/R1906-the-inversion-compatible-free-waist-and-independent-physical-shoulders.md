@@ -33,12 +33,12 @@ These give objective functions in the true spatial positions. They do not assume
 
 Run 48759967426 used [this program](../scripts/r1906/independent.py) with the R1902 section 0 archive, fixed numerical shear and original dependencies. Evaluate its time polynomial, prolong the angular and radial coefficients, re-expand former vanishing modes where necessary, then project the derivative condition by the displayed $P_N$ term. This changes the starting field. The initial state of each job comes from the same accepted 20-step parent. Each new fit has a single independent time, the same integrated closure weight 1.75, a free disk and the two rim conditions. The two normalized directional differential errors were below $1.3\cdot10^{-10}$ at the smallest increment.
 
-| SECTION | Time | Orders $(m,N,m_c,N_c)$ | Accepted / requested | Physical mixed | Physical angular | Disk equation |
-|---|---|---|---|---|---|---|
-| 0 | 1/2 | 19,18,17,9 | 24/24 | .001959 | .003133 | .003630 |
-| 1 | 1/8 | 19,18,17,9 | 22/24 | .000002594 | .000001272 | .00020381 |
-| 2 | 1/24 | 19,18,17,9 | 16/24 | .000000864 | .000000424 | .00006793 |
-| 3 | 1/2 | 27,24,21,11 | 23/23 | .000828 | .002088 | .001219 |
+SECTION|Time|Orders $(m,N,m_c,N_c)$|Accepted / requested|Physical mixed|Physical angular|Disk equation
+-|-|-|-|-|-|-
+0|1/2|19,18,17,9|24/24|.001959|.003133|.003630
+1|1/8|19,18,17,9|22/24|.000002594|.000001272|.00020381
+2|1/24|19,18,17,9|16/24|.000000864|.000000424|.00006793
+3|1/2|27,24,21,11|23/23|.000828|.002088|.001219
 
 Sections 1 and 2 each exhausted all 18 trial dampings on their next step. The unresolved steps are not counted. The first three sections fit on $36\times49$ shoulder and $23\times49$ disk nodes, tested the field on distinct $51\times81$ and $29\times81$ nodes and developed actual shoulders on $101\times320$. The last used $44\times65,29\times65$ for fitting, $65\times97,37\times97$ for independent fields and $129\times384$ for positions. The worst measured discrepancy across the six waist jets in these four intermediate shapes was below $8\cdot10^{-12}$. The half-time spatial order increase improves both physical errors. The tiny early-time shoulder errors alone are not evidence for progress along a material stroke. An independent solve can move back toward the original endpoint, and even the early disk equation errors remain nonzero.
 

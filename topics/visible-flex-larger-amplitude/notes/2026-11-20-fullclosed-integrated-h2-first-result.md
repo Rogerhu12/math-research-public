@@ -39,15 +39,15 @@ The coarse norm's diagonally normalized condition number is 1005.2932062706129. 
 
 One BLAS thread; 256 maximum LSMR iterations; mu=.01; atol=btol=1e-6. LSMR reaches the declared inner budget, stop code 7. The linearized and actual full-step decreases agree well, and the first alpha=1 trial is accepted by the original full metric objective and sampled positivity rules.
 
-| Quantity | Genuine parent | Accepted full step |
-|---|---:|---:|
-| Complete Frobenius SSE | 817.5061370945074 | 492.20269298748 |
-| Normalized objective | .00021635388536757599 | .00013026197625219132 |
-| Maximum relative Gram error | .31047503010094935 | .22964195543170085 |
-| Minimum relative determinant | .7976487736505589 | .8329792213741505 |
-| Minimum relative E | .746756849810117 | .792525465382657 |
-| Maximum sampled absolute principal curvature | 14.093376646895273 | 13.234204952480813 |
-| Minimum sampled area | .09375628136909153 | .0936719131253985 |
+Quantity|Genuine parent|Accepted full step
+-|-:|-:
+Complete Frobenius SSE|817.5061370945074|492.20269298748
+Normalized objective|.00021635388536757599|.00013026197625219132
+Maximum relative Gram error|.31047503010094935|.22964195543170085
+Minimum relative determinant|.7976487736505589|.8329792213741505
+Minimum relative E|.746756849810117|.792525465382657
+Maximum sampled absolute principal curvature|14.093376646895273|13.234204952480813
+Minimum sampled area|.09375628136909153|.0936719131253985
 
 The accepted metric worst point is s=1.3179405969408993, phi=pi/2. Its curvature worst point is s=1.30790700419301, phi=1.2793399770966247. The curvature readout uses the actual common-quintic six jets at all 946,485 representative nodes/midpoints and angles, equivalent to 3,778,560 complete angular orbit points. These are point values, not continuous upper bounds.
 

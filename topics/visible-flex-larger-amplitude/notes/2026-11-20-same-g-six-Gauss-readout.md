@@ -8,12 +8,12 @@
 
 所有候选均为 J923/M160、原角数 2048、带准确重数的 513 个角。保留原 1845 个径向行块，再追加 922×6=5532 个点，共 7377 个径向行块／3784401 个实际角点／15108096 个完整角轨道点。原精确 lift 起点为符号网格节点 894，故本次没有穿界胞需要额外分片。
 
-| 实际候选 | 旧点最大相对 Gram | 新 Gauss 点最大相对 Gram | 旧点最大绝对主曲率 | 新 Gauss 点最大绝对主曲率 |
-|---|---:|---:|---:|---:|
-| physical v1 六步，af89a441 | 0.5864263699217938 | 0.5866364329932279 | 7.211250722623774 | 7.211809155813935 |
-| H² reach-screen 首步，e8b2ca40 | 0.33329462549082134 | 0.33426098300234397 | 7.958664294054651 | 7.966176659104062 |
-| curvature QP 六步，0c535377 | 0.1801261226964055 | 0.17983931829794297 | 7.982277645632978 | 8.20029854656145 |
-| curvature QP memory 十二步，c71db2bc | 0.07324989313371955 | 0.07270386385936001 | 7.972797448014856 | 8.220342313508384 |
+实际候选|旧点最大相对 Gram|新 Gauss 点最大相对 Gram|旧点最大绝对主曲率|新 Gauss 点最大绝对主曲率
+-|-:|-:|-:|-:
+physical v1 六步，af89a441|0.5864263699217938|0.5866364329932279|7.211250722623774|7.211809155813935
+H² reach-screen 首步，e8b2ca40|0.33329462549082134|0.33426098300234397|7.958664294054651|7.966176659104062
+curvature QP 六步，0c535377|0.1801261226964055|0.17983931829794297|7.982277645632978|8.20029854656145
+curvature QP memory 十二步，c71db2bc|0.07324989313371955|0.07270386385936001|7.972797448014856|8.220342313508384
 
 最后两项的全点最大 Gram 仍发生在旧点，但内部曲率更大。六步 QP 的新曲率峰位于原胞 836、局部 u=0.8306046932331322、s=1.1740710114274446、φ=1.2670681307935396；memory 十二步的峰位于同一 s/u，φ=1.217980745581199。旧节点／中点的数值曲率筛选没有覆盖这两个点。
 
@@ -72,12 +72,12 @@ op = module.create(dense_source, mesh, a_old, radius, fixed_core,
 
 四个输入 bundle 的完整 SHA-256：
 
-| 文件名 | SHA-256 |
-|---|---|
-| physical-fit-six-step.npz | `af89a4414fb0cee35d75dba5530e9b45b62abd248ddf7509cca92c2a9696a505` |
-| integrated-h2-reach-screen-first/final.npz | `e8b2ca40e184157abba15c3c85ebdd651e38cbb4035edb2cfd652c8b57ad0637` |
-| curvature-qp-six-step.npz | `0c53537771085266634794d82a0f133e2d1f149d1af7e0248e136d9ceee6812d` |
-| curvature-qp-memory-twelve-step.npz | `c71db2bcf628d0126fe178037bf9f04cb22a3baeb593a196daf5ddec5a92dbca` |
+文件名|SHA-256
+-|-
+physical-fit-six-step.npz|`af89a4414fb0cee35d75dba5530e9b45b62abd248ddf7509cca92c2a9696a505`
+integrated-h2-reach-screen-first/final.npz|`e8b2ca40e184157abba15c3c85ebdd651e38cbb4035edb2cfd652c8b57ad0637`
+curvature-qp-six-step.npz|`0c53537771085266634794d82a0f133e2d1f149d1af7e0248e136d9ceee6812d`
+curvature-qp-memory-twelve-step.npz|`c71db2bcf628d0126fe178037bf9f04cb22a3baeb593a196daf5ddec5a92dbca`
 
 第一轮本地 session10939 自然返回 0：一次 scalar 准备后依次读前三个父，各实际读出约 1.3 秒。参数 `--order 6 --angles 2048 --stage-block 64`，其余完整 CLI 在工作根 `/workspace/scratch/24b2ab87057a` 为：
 

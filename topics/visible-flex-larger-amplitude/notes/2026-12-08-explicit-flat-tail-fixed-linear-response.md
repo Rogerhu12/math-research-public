@@ -33,17 +33,17 @@ The incoming regular line is propagated from the third deep peak of
 
 All rows below have exactly the same t, j, mathematical slope, angular target, deep peak and exterior. Only the integration resolution changes. The primitive defining the ramp is evaluated with 16 panels and eight Gauss points per panel.
 
-| Maximum inner step in y | Actual steps | Signed normalized determinant |
-|---|---:|---:|
-| 0.0001 | 1826 | 3.715543819401e-4 |
-| 0.00005 | 3648 | 1.416592265330e-5 |
-| 0.000025 | 7292 | 7.810360286853e-7 |
-| 0.0000125 | 14582 | 4.564193722967e-8 |
-| 0.00000625 | 29161 | 2.756975259199e-9 |
-| 0.000003125 | 58318 | 1.695628637499e-10 |
-| 0.0000015625 | 116630 | 9.922451749134e-12 |
-| 7.8125e-7 | 233256 | 1.327438159393e-12 |
-| 3.90625e-7 | 466509 | -1.886268918838e-13 |
+Maximum inner step in y|Actual steps|Signed normalized determinant
+-|-:|-:
+0.0001|1826|3.715543819401e-4
+0.00005|3648|1.416592265330e-5
+0.000025|7292|7.810360286853e-7
+0.0000125|14582|4.564193722967e-8
+0.00000625|29161|2.756975259199e-9
+0.000003125|58318|1.695628637499e-10
+0.0000015625|116630|9.922451749134e-12
+7.8125e-7|233256|1.327438159393e-12
+3.90625e-7|466509|-1.886268918838e-13
 
 The fixed boundary lines have fr/f=167.23655095746074 at .078 and fr/f=-388.0482484260017 at .081. Replacing the deep starting peak by peaks 2 and 4 and halving the boundary step preserved the left ratio to about 1.5e-13. At the older literal t=.01954074257899402 and inner step 1.5625e-6, the then-current four-panel evaluation in that independent check gave absolute determinants 8.29520e-12 at all three peaks, with the expected alternating global sign. This is a truncation diagnostic, not an interval enclosure of the infinite tail.
 

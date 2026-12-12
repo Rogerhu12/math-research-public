@@ -28,13 +28,13 @@ $$
 $$
 Use reflection in the original plane for the lower side. The angular tangent near the pole rim is specified through second order by $g=\log r$, $p=\omega t$, $w=0$ and the above mean height, with $dr/ds=-(1+C^2r^2)^{-1/2}$. These data and the exact mean give the whole matching two-jets. Near the waist $g,w$ have zero jets and $p$ has the prescribed waist angle correction with both transverse derivatives zero.
 
-|index|$A_0$|$d$|$B_1$|$P$|$\omega$|$a$|$H$|$C$|$L$|$N$|$J$|$T$|penalty|$b$|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|.735|.020|.027|0|0|.33|.95|.60|1.55|13|4|5|.001|.10|
-|1|.784|-.015|-.015|.021|.08|.25|.84|1.8|1.69|14|5|6|.003|-.06|
-|2|.797|-.039|.026|-.022|-.05|.42|.91|.80|1.44|13|4|7|.009|.16|
-|3|.758|.007|.012|-.02|.10|.215|1.06|1.55|1.87|15|6|7|.00015|-.09|
-|4|.790|.030|-.048|.043|.20|.30|1.04|.20|1.70|14|6|7|.030|0|
+index|$A_0$|$d$|$B_1$|$P$|$\omega$|$a$|$H$|$C$|$L$|$N$|$J$|$T$|penalty|$b$
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|.735|.020|.027|0|0|.33|.95|.60|1.55|13|4|5|.001|.10
+1|.784|-.015|-.015|.021|.08|.25|.84|1.8|1.69|14|5|6|.003|-.06
+2|.797|-.039|.026|-.022|-.05|.42|.91|.80|1.44|13|4|7|.009|.16
+3|.758|.007|.012|-.02|.10|.215|1.06|1.55|1.87|15|6|7|.00015|-.09
+4|.790|.030|-.048|.043|.20|.30|1.04|.20|1.70|14|6|7|.030|0
 
 For these five inputs $3\min A>24\max |B|$ and $3\min A>1+6\max |B|$ even using $|B_1|+|P|$. Thus they all have a simple sweep at the waist. The smoothness used in R1730 holds on each closed annulus for the continuous ansatz when regular with $M\ne0$. In particular the quintics have simple interior knots so are $C^{4,1}$, and on the disk rim $K=C^2/(1+C^2a^2)^2>0$. No such exact common immersion exists.
 
@@ -46,22 +46,22 @@ For a check covering continuous time set $2t-1=\cos\theta$. For each control coe
 
 Use $4T+5$ times, $7N+1$ levels and $16J+15$ angles per third-turn and compare to the same initial metric by its diagonal entries and their geometric mean. Curvature is maximum absolute principal curvature. The reported minimum determinant and positive off-waist height are annular samples. The cap has zero metric error and peak curvature $C$. The initial diameter sample includes both sides with 77 levels, 11 disk radii and 150 angles. The mark is the largest sampled waist circumradius change of a threefold orbit. The focal column uses the reciprocal of sampled curvature times sampled initial diameter in the denominator. A second angular check uses 95 and 285 nodes per third-turn at 19 levels, four times and 19 common angles, with maximum change below $4\cdot10^{-14}$ across position and all first and second derivatives.
 
-|index|max $E$|max $F$|max $G$|last worst|curvature|min det|min $\lvert M\rvert$|min height|$D_0$|mark|ratio|focal|tilt bound|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|0.19048045805858363|0.046152677475682725|1.7336167736292739e-15|0.11846190667219753|5.405032154469695|0.10889999999999998|0.33|0.016888590020035635|2.470344380792496|0.5288107880367772|0.2140635905456763|0.07489351558995233|0.35481298618461066|
-|1|0.13973909130543297|0.05006747036617762|1.9662684376164755e-15|0.09207305925060415|12.130043579875407|0.06249999999999966|0.25|0.01706046532830069|2.344440908710415|0.5463779026357265|0.2330525374325888|0.03516400619930987|0.6002686911226169|
-|2|0.2877377040523447|0.05785912911921302|1.7958621486077583e-15|0.12810333617004319|6.6337030758095|0.17639999999999964|0.42|0.015663545481531066|2.3960036824898485|0.5636375278072029|0.2352406767678626|0.06291533163673337|0.48616118928426505|
-|3|0.1251253597863374|0.053264867858946706|1.7736618684934253e-15|0.08675201306401116|11.315212081836991|0.04622499999999975|0.21499999999999989|0.017578234350134416|2.547908105513469|0.5359457192576131|0.21034735047856298|0.03468594580666806|0.46616109947835543|
-|4|0.15408336486130494|0.04673936612876247|2.074465528782643e-15|0.13708588497667745|6.351050374060431|0.08999999999999987|0.3|0.017176639429462022|2.607524697202827|0.5776842256048313|0.22154506387783449|0.06038457473055954|0.5395095021004868|
+index|max $E$|max $F$|max $G$|last worst|curvature|min det|min $\lvert M\rvert$|min height|$D_0$|mark|ratio|focal|tilt bound
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|0.19048045805858363|0.046152677475682725|1.7336167736292739e-15|0.11846190667219753|5.405032154469695|0.10889999999999998|0.33|0.016888590020035635|2.470344380792496|0.5288107880367772|0.2140635905456763|0.07489351558995233|0.35481298618461066
+1|0.13973909130543297|0.05006747036617762|1.9662684376164755e-15|0.09207305925060415|12.130043579875407|0.06249999999999966|0.25|0.01706046532830069|2.344440908710415|0.5463779026357265|0.2330525374325888|0.03516400619930987|0.6002686911226169
+2|0.2877377040523447|0.05785912911921302|1.7958621486077583e-15|0.12810333617004319|6.6337030758095|0.17639999999999964|0.42|0.015663545481531066|2.3960036824898485|0.5636375278072029|0.2352406767678626|0.06291533163673337|0.48616118928426505
+3|0.1251253597863374|0.053264867858946706|1.7736618684934253e-15|0.08675201306401116|11.315212081836991|0.04622499999999975|0.21499999999999989|0.017578234350134416|2.547908105513469|0.5359457192576131|0.21034735047856298|0.03468594580666806|0.46616109947835543
+4|0.15408336486130494|0.04673936612876247|2.074465528782643e-15|0.13708588497667745|6.351050374060431|0.08999999999999987|0.3|0.017176639429462022|2.607524697202827|0.5776842256048313|0.22154506387783449|0.06038457473055954|0.5395095021004868
 
 [Five original runs](https://github.com/Rogerhu12/math-research-public/actions/runs/48693548300) used Python 3.12, NumPy 2.2.6, SciPy 1.15.3, CPU PyTorch 2.7.1 and single-threaded BLAS and torch. Untracked vector-tangent.npz contains the coefficient matrix, selector, knots, stage history, metric discrepancies, curvature, determinant, height, mean modulus, diameter, orbit mark, grid changes and tilt bound.
 
-|index|job|stage evaluation counts|bytes|SHA-256|
-|---:|---:|---:|---:|---|
-|0|149674813474|290/670/875|14592|8fb54f5e5c57ce3152a500b6ef63b9814ecde7fdb36f38ef22f89ffe1047036f|
-|1|149674813400|287/661/869|20468|1370d66065c0c89a190d33c4d2c8884bdbe1c38a33ff059f3361671c30c78895|
-|2|149674813534|289/661/868|18234|4db5a33003c2b173e35ec3cc555bc5286828fe7a80efb7171b719349f5340f94|
-|3|149674812955|291/665/880|27920|38e5f0d79eb52d7b56ce1e834a4a0cc4dad055e8e2e217bdd4c480d0bd6d6713|
-|4|149674813373|292/664/870|26158|779d921d8a57473b529e8bc14be1068465e9a75ddfd417c05b854c6fe1bfa069|
+index|job|stage evaluation counts|bytes|SHA-256
+-:|-:|-:|-:|-
+0|149674813474|290/670/875|14592|8fb54f5e5c57ce3152a500b6ef63b9814ecde7fdb36f38ef22f89ffe1047036f
+1|149674813400|287/661/869|20468|1370d66065c0c89a190d33c4d2c8884bdbe1c38a33ff059f3361671c30c78895
+2|149674813534|289/661/868|18234|4db5a33003c2b173e35ec3cc555bc5286828fe7a80efb7171b719349f5340f94
+3|149674812955|291/665/880|27920|38e5f0d79eb52d7b56ce1e834a4a0cc4dad055e8e2e217bdd4c480d0bd6d6713
+4|149674813373|292/664/870|26158|779d921d8a57473b529e8bc14be1068465e9a75ddfd417c05b854c6fe1bfa069
 
 The largest angular errors on the five grids are at roundoff. The smallest maximum longitudinal discrepancy is still $.125125$ to $.125126$ on input 3 and its focal ratio is below $.035$. None passes. The measured errors are properties of these optimized films and give no numerical lower bound for all closures.

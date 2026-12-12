@@ -34,12 +34,12 @@ The original real-domain and actual-merit backtracking remains decisive.
 All four nineteen-query sources and every earlier mathematical source
 remain unchanged. The new files in `computations/` are:
 
-|File|Bytes|SHA256|
-|---|---:|---|
-|geometry_20261114_twenty_query_domain_operator.py|32067|16157412cbb4af0d01ade0cb3e373413fda175059186ccf17ef3b1d727d27ce1|
-|geometry_20261114_twenty_query_condensed_warm.py|41368|9d750fcba45624f23dbae19ca44fded0437f1f5dc15943879cbf046064fe22ee|
-|geometry_20261114_twenty_query_condensed_response.py|2607|6890d58c28ea697bf025de85f0d276e351041ea8928afdb325d1162dadcece17|
-|geometry_20261114_twenty_query_collocation_observer_warm.py|16712|4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05|
+File|Bytes|SHA256
+-|-:|-
+geometry_20261114_twenty_query_domain_operator.py|32067|16157412cbb4af0d01ade0cb3e373413fda175059186ccf17ef3b1d727d27ce1
+geometry_20261114_twenty_query_condensed_warm.py|41368|9d750fcba45624f23dbae19ca44fded0437f1f5dc15943879cbf046064fe22ee
+geometry_20261114_twenty_query_condensed_response.py|2607|6890d58c28ea697bf025de85f0d276e351041ea8928afdb325d1162dadcece17
+geometry_20261114_twenty_query_collocation_observer_warm.py|16712|4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05
 
 The implementation-origin domain is the frozen nineteen-query source,
 SHA 945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e.
@@ -105,13 +105,13 @@ The entire338-column node484 block is explicitly zero in B. It is an
 ordinary unknown of the full quadratic model and retains all original
 Hessian couplings; it is not fixed or silently eliminated from H.
 
-|Object|Nodes or columns|Dimension|
-|---|---|---:|
-|Actual query endpoint capture|467..483, 485, 486|19 physical nodes|
-|Actual compiled B column union|Those endpoints and all p|6425|
-|Declared continuous R270 local layout|467..486 and all p|6763|
-|Explicit zero B layout block|Node484|338|
-|Baseline C correction support|471..482 and all p|4059|
+Object|Nodes or columns|Dimension
+-|-|-:
+Actual query endpoint capture|467..483, 485, 486|19 physical nodes
+Actual compiled B column union|Those endpoints and all p|6425
+Declared continuous R270 local layout|467..486 and all p|6763
+Explicit zero B layout block|Node484|338
+Baseline C correction support|471..482 and all p|4059
 
 The constructor computes the union of every block's actual global
 columns, computes the independent declared layout, and checks that the
@@ -202,10 +202,10 @@ The initial parent is completed request64 run43648987661, source
 d625bb293e07541b4bf717524e14a45392be03aa. Its public directory is
 `notes/public-actions-43648987661-1-condensedqp/`.
 
-|Original parent file|Bytes|SHA256|
-|---|---:|---|
-|nineteen-condensed-warm/warm-001.json.gz|4809173|3b25ea84dfababece99e1dc098d56cdcebd94737e428e509140e818d48e8eb1e|
-|nineteen-condensed-warm/driver-status.json, original decoded bytes|1798797|037fb9eeaeb196f74976188efb9515736396f2c86a44fde4e93251e92ca01466|
+Original parent file|Bytes|SHA256
+-|-:|-
+nineteen-condensed-warm/warm-001.json.gz|4809173|3b25ea84dfababece99e1dc098d56cdcebd94737e428e509140e818d48e8eb1e
+nineteen-condensed-warm/driver-status.json, original decoded bytes|1798797|037fb9eeaeb196f74976188efb9515736396f2c86a44fde4e93251e92ca01466
 
 The workflow copies the compressed warm bytes exactly. It accepts the
 published status JSON or its gzip alias, decompresses an alias and
@@ -224,21 +224,21 @@ complete BVP.
 
 ## 7. Preserved budgets, observers and original checks
 
-|Parameter|Intended request66 value|
-|---|---:|
-|Complete model calls|1|
-|Damping lambda|270|
-|Original LSMR iterations|200|
-|Baseline C projection sweeps|200|
-|Maximum local working rows|512|
-|Local dual sweeps|200|
-|Overall budget seconds|1200|
-|Complete-H candidate seconds|600|
-|Original-trial reserve seconds|90|
-|Final recovery reserve seconds|30|
-|Original backtracking trials|17|
-|Material-angle check count|4096|
-|Original physical angles per selected query|2048|
+Parameter|Intended request66 value
+-|-:
+Complete model calls|1
+Damping lambda|270
+Original LSMR iterations|200
+Baseline C projection sweeps|200
+Maximum local working rows|512
+Local dual sweeps|200
+Overall budget seconds|1200
+Complete-H candidate seconds|600
+Original-trial reserve seconds|90
+Final recovery reserve seconds|30
+Original backtracking trials|17
+Material-angle check count|4096
+Original physical angles per selected query|2048
 
 The original actual-merit decrease test, all-node and original midpoint
 domain checks, both full RMS scans, core/material-angle guards and

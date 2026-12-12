@@ -105,13 +105,13 @@ as a sufficient remaining allowance. Equation (7) is an explicit remaining condi
 
 The literal kernel is [quarter_screw_finite_seed_diameter.py](../scripts/r1545/quarter_screw_finite_seed_diameter.py), Git blob 4b3af9a31e03c498ae0bd66cd855080227f2ac54. The selected-word driver is [quarter_screw_selected_symmetric_diameter.py](../scripts/r1545/quarter_screw_selected_symmetric_diameter.py), blob c423933abedb2dc9f42fac715342d556596f6a52. The source restorer copies the exact retained dependencies and runs no science.
 
-| Original word | $n_q$ | $\eta$ | Upper bound for the union diameter |
-|---|---:|---:|---:|
-| Unaveraged | 8192 | $4\,10^{-8}$ | 1.868266293916 |
-| Unaveraged | 8192 | $1.2\,10^{-7}$ | 1.868268358354 |
-| Unaveraged | 32768 | $4\,10^{-8}$ | 1.868272350278 |
-| Unaveraged | 32768 | $1.2\,10^{-7}$ | 1.868274636523 |
-| Selected exact half-turn input | 8192 | $1.2\,10^{-7}$ | 1.868268358354 |
+Original word|$n_q$|$\eta$|Upper bound for the union diameter
+-|-:|-:|-:
+Unaveraged|8192|$4\,10^{-8}$|1.868266293916
+Unaveraged|8192|$1.2\,10^{-7}$|1.868268358354
+Unaveraged|32768|$4\,10^{-8}$|1.868272350278
+Unaveraged|32768|$1.2\,10^{-7}$|1.868274636523
+Selected exact half-turn input|8192|$1.2\,10^{-7}$|1.868268358354
 
 The first four original cases completed in [run 48458838119](https://github.com/Rogerhu12/math-research-public/actions/runs/48458838119), job 148853758170, trigger 3e23be5613d6ba307004dd0cf6ef5b585e657391. Artifact 16361115080 has 1380 bytes and ZIP SHA-256 1ef06b84251d5a419c253a8d885d10b24596ef26bc546e490810c9cd17c0fa94. The original scalar log SHA-256 is 288bc38a2d468a8fb43723c820de4cc9148a92c0bdda0bebbfed02e2a5cd67a6. Its actual pull was 02:44:05.411957341Z on 2026-12-10 at 43f862ba09466b7b4070d2295255635b665d4193, with all three governing README comparisons unchanged.
 

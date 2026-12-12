@@ -28,17 +28,17 @@
 
 ## 2. 公开运行身份
 
-|项目|实际值|
-|---|---|
-|run|[43640772654](https://github.com/Rogerhu12/math-research-public/actions/runs/43640772654)|
-|source commit|`c61725631d20191bd5e02054cefa41cc1af5f245`|
-|job|`132587632535`|
-|artifact|`14132106883`|
-|ZIP bytes|`368592441`|
-|ZIP SHA256|`e8f4862114772a627ddea61b24be3bd50cc6f9c306e71e90010e324511e36a74`|
-|原接受 callback 时间|`2026-11-14T21:07:20.599Z`|
-|trial launcher elapsed|`104.20004066099997 s`|
-|trial context elapsed|`78.395 s`|
+项目|实际值
+-|-
+run|[43640772654](https://github.com/Rogerhu12/math-research-public/actions/runs/43640772654)
+source commit|`c61725631d20191bd5e02054cefa41cc1af5f245`
+job|`132587632535`
+artifact|`14132106883`
+ZIP bytes|`368592441`
+ZIP SHA256|`e8f4862114772a627ddea61b24be3bd50cc6f9c306e71e90010e324511e36a74`
+原接受 callback 时间|`2026-11-14T21:07:20.599Z`
+trial launcher elapsed|`104.20004066099997 s`
+trial context elapsed|`78.395 s`
 
 两个 elapsed 来自不同计时范围，不相加，也不据此拆分本次原 flow 的耗时。
 
@@ -50,25 +50,25 @@
 
 实际试探输入、selected binary 解压结果及 selected checkpoint 逐行恢复后的全部字节一致：
 
-|项目|事实|
-|---|---|
-|shape|`[577,224]`|
-|raw bytes|`1033984`|
-|raw SHA256|`384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03`|
-|有限 words|`129248 / 129248`|
-|zero words|`31`|
-|其中负零|`8`|
-|相对 actual28 基态改变的 words|`118878`|
-|有改变的原节点|`577 / 577`|
+项目|事实
+-|-
+shape|`[577,224]`
+raw bytes|`1033984`
+raw SHA256|`384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03`
+有限 words|`129248 / 129248`
+zero words|`31`
+其中负零|`8`
+相对 actual28 基态改变的 words|`118878`
+有改变的原节点|`577 / 577`
 
 变化数由已保存字节对照核验，没有在本地重新算 `base+alpha*delta`。本次不是全零方向或候选数组逐位不变的情形；这项实际证据不倒推 actual57 范数不变的唯一原因。
 
 selected 文件身份：
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|`selected-state.f64le.gz`|`954571`|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`|
-|`selected-state-checkpoint.json.gz`|`1255992`|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`|
+文件|bytes|SHA256
+-|-:|-
+`selected-state.f64le.gz`|`954571`|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`
+`selected-state-checkpoint.json.gz`|`1255992`|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`
 
 checkpoint 的 raw JSON SHA 是 `b38dcd3bbdc8645ebfe3eabdcfa096c540357130cf0f712e45604f0715ec09ef`，raw JSON 大小 `3005552`。其中完整 rows 和 `negative_zero_columns` 恢复后与 raw 状态逐字相同。
 
@@ -78,25 +78,25 @@ checkpoint 的 raw JSON SHA 是 `b38dcd3bbdc8645ebfe3eabdcfa096c540357130cf0f712
 
 原 `evaluate` 返回的完整 stage residuals 和 far residual 直接复制原字节。cut 数组是同一原减法的事后只读拷贝，范围在接口与 metadata 中明确，不冒称原函数原先已返回该数组。
 
-|实际数组|shape|raw SHA256|
-|---|---:|---|
-|全 stage residuals|`[576,224]`|`41d327736bb0f462b2dd920933a2af25933a9e4ef395dc5c0e9f564141158592`|
-|far residual|`[1,112]`|`61fcea40cbd9eb1ae4220143937a1d8a6d43e6a7b97c1674b9c60125d1dae3ff`|
-|cut residual 只读拷贝|`[1,112]`|`6937668b754c82597e8a40024d14a77ea11fdf82797c812821e5c2f809c0d595`|
+实际数组|shape|raw SHA256
+-|-:|-
+全 stage residuals|`[576,224]`|`41d327736bb0f462b2dd920933a2af25933a9e4ef395dc5c0e9f564141158592`
+far residual|`[1,112]`|`61fcea40cbd9eb1ae4220143937a1d8a6d43e6a7b97c1674b9c60125d1dae3ff`
+cut residual 只读拷贝|`[1,112]`|`6937668b754c82597e8a40024d14a77ea11fdf82797c812821e5c2f809c0d595`
 
 三数组中的全部129248个 word均有限。producer 的只读 argmax 扫描记录只有一个最大位置，其扫描 norm bits 与原返回 norm 完全相同：
 
-|位置/数|原记录|
-|---|---|
-|stage|`11`|
-|raw cell / segment|`0 / 7`|
-|component / mode / frequency|`Pi / 76 / 152`|
-|stage column / complete global row|`187 / 2763`|
-|residual|`6.674619624363887e-19`|
-|residual f64le|`0000000000a0283c`|
-|原 sigma|`5.176434974219545e-15`|
-|sigma f64le|`3d3e5ef00550f73c`|
-|原尺度绝对 residual|`0.0001289424025918576`|
+位置/数|原记录
+-|-
+stage|`11`
+raw cell / segment|`0 / 7`
+component / mode / frequency|`Pi / 76 / 152`
+stage column / complete global row|`187 / 2763`
+residual|`6.674619624363887e-19`
+residual f64le|`0000000000a0283c`
+原 sigma|`5.176434974219545e-15`
+sigma f64le|`3d3e5ef00550f73c`
+原尺度绝对 residual|`0.0001289424025918576`
 
 本地审计逐字核该 witness 的 residual 和 sigma 确实来自本次保存的原数组；**没有在本地重算除法、norm 或 argmax**。最大位置及其数值结论来自公开 Actions 的完整原求值及只读记录。
 

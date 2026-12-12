@@ -112,12 +112,12 @@ Regular separated Sturm–Liouville simplicity and the zero count used in §3 ar
 
 The complete cold checker is [flat_tail_reference_boxes.py](../computations/flat_core_6b811939/flat_tail_reference_boxes.py). Run `python3 computations/flat_core_6b811939/flat_tail_reference_boxes.py` from this topic. It uses only the Python standard library and all seven original weight literals. Both exact decimal inputs and their nearest IEEE binary64 words actually returned exit 0 with the same four interval boxes; the endpoints in the following table are scaled by 1000.
 
-| Box in $t$ | $\beta$ | $z$ | $p$ | $\lambda$ |
-|---|---|---|---|---|
-| $[0,1/4]$ | $[1955,2476]$ | $[1955,2278]$ | $[430,1000]$ | $[2494,3255]$ |
-| $[1/4,1/2]$ | $[1813,2475]$ | $[2258,2332]$ | $[-130,431]$ | $[1870,2495]$ |
-| $[1/2,3/4]$ | $[689,1814]$ | $[1916,2259]$ | $[-438,-129]$ | $[1437,1871]$ |
-| $[3/4,1]$ | $[127,690]$ | $[1527,1917]$ | $[-528,-437]$ | $[1160,1438]$ |
+Box in $t$|$\beta$|$z$|$p$|$\lambda$
+-|-|-|-|-
+$[0,1/4]$|$[1955,2476]$|$[1955,2278]$|$[430,1000]$|$[2494,3255]$
+$[1/4,1/2]$|$[1813,2475]$|$[2258,2332]$|$[-130,431]$|$[1870,2495]$
+$[1/2,3/4]$|$[689,1814]$|$[1916,2259]$|$[-438,-129]$|$[1437,1871]$
+$[3/4,1]$|$[127,690]$|$[1527,1917]$|$[-528,-437]$|$[1160,1438]$
 
 The checker source is 2510 UTF-8 bytes, SHA256 `6cef0590fcd5cd9659e559c2981ca310c1bf5ebfe28d5706348d5634ad35c36f`. Its rational exponential enclosure uses a 20-term Taylor sum and a geometric bound for the remaining positive tail. No generated array is required or committed.
 

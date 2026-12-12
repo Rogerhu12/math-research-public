@@ -123,11 +123,11 @@ Here are more details on rounding margins. With unit roundoff at most $2^{-64}$ 
 
 The resulting counts are as follows.
 
-| Depth | Empty | Two pairs | Further subdivisions | No interior start | Intermediate path |
-|---|---|---|---|---|---|
-| 0 | 9579 | 1415 | 8 | 0 | 14 |
-| 1 | 50 | 1 | 3 | 0 | 10 |
-| 2 | 21 | 0 | 0 | 0 | 3 |
+Depth|Empty|Two pairs|Further subdivisions|No interior start|Intermediate path
+-|-|-|-|-|-
+0|9579|1415|8|0|14
+1|50|1|3|0|10
+2|21|0|0|0|3
 
 The first row covers $17\cdot36\cdot18=11016$ boxes. Each subsequent row accounts for eight children per subdivision. No terminal box remains. All tests use inequalities valid for the whole box, including the common lower bound for the material length. For sufficiently close polar inputs one can otherwise take a sequence tending to the stated data, pass to a subsequence of the three parameters and repeat the fixed finite witnesses in a box containing the limit. The geometric strict inequalities persist. The initial restrictions (6) are necessary in the limit by the four-radius threshold and the lower phase comparison. No limiting closed surface is needed.
 

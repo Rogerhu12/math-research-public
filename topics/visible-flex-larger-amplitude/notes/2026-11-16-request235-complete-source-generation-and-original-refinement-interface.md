@@ -16,14 +16,14 @@ actual230在来源生成索引6停止，六个前序来源层返回。它没有�
 
 下表是全部六个运行发布件。主题内路径相对 `topics/visible-flex-larger-amplitude/`；工作流位于仓库 `.github/workflows/`。
 
-|角色|文件|字节|SHA256|
-|---|---|---:|---|
-|generator|computations/root_20261116_current_C_actual_engine_source_views.py|16553|e094576644fc7a048de8f47af02b49aab776162a66de538e21b044326df936dc|
-|composer|computations/root_20261116_request235_sampling_refinement_composition.py|74598|090f33c586fd3667c2cb630ad364d83c8b1a52cb2298a43813db3fbfc209b5c7|
-|entry|computations/root_20261116_request235_actual_source_entry.py|35660|fafe3ec5306b252e9189a39f8a5f82491c1bb54cc868e7304fb39222d2683fe8|
-|metadataPlan|notes/request235-complete-generation-metadata-source-plan.json|90706|a13eca1ca47d21ba5f5afc42fecd4a6e9d0d9794f21bf961cd570edc7db93913|
-|outer|notes/current-C-complete-generation-refinement235-request.json|40569|35c1e4230d5ae9b48157d280028cc5f364113a00b2df1041b2193087fe6d4378|
-|workflow|.github/workflows/visible-current-C-generation-complete-refinement235.yml|91176|a65d73cbb8f974c8d7a3e9e6e6a29d846877a84999c516b506019865674ab5d6|
+角色|文件|字节|SHA256
+-|-|-:|-
+generator|computations/root_20261116_current_C_actual_engine_source_views.py|16553|e094576644fc7a048de8f47af02b49aab776162a66de538e21b044326df936dc
+composer|computations/root_20261116_request235_sampling_refinement_composition.py|74598|090f33c586fd3667c2cb630ad364d83c8b1a52cb2298a43813db3fbfc209b5c7
+entry|computations/root_20261116_request235_actual_source_entry.py|35660|fafe3ec5306b252e9189a39f8a5f82491c1bb54cc868e7304fb39222d2683fe8
+metadataPlan|notes/request235-complete-generation-metadata-source-plan.json|90706|a13eca1ca47d21ba5f5afc42fecd4a6e9d0d9794f21bf961cd570edc7db93913
+outer|notes/current-C-complete-generation-refinement235-request.json|40569|35c1e4230d5ae9b48157d280028cc5f364113a00b2df1041b2193087fe6d4378
+workflow|.github/workflows/visible-current-C-generation-complete-refinement235.yml|91176|a65d73cbb8f974c8d7a3e9e6e6a29d846877a84999c516b506019865674ab5d6
 
 另公开两份正文：`results/R559-actual-source-engine-interface-and-complete-generation-readback.md` 与本notes接口。**八个正式文件**以外，完整diff、source展开、交付manifest都不入Git，也不保存科学原数据。
 
@@ -69,17 +69,17 @@ entry先记录 `source-binding235/namespace-start.json`，再读取/复制/形�
 
 九层依赖顺序如下；前六层和其179个输出均原字不变：
 
-|索引|来源层|输出|receipt目录|
-|---:|---|---:|---|
-|0|R464 union-M原完整来源|15|source-views|
-|1|R483完整coast range|5|source-views-coast483|
-|2|R487完整三级coast消费|13|source-views-coast216|
-|3|R496 zero-linear native|49|source-views-native496|
-|4|R498完整gzip|51|source-views-gzip218|
-|5|R503完整coast-base政策，保原222分类修正|46|source-views-coast-base220|
-|6|新R559真实引擎，历史217八件＋当前R544四十九件|57|source-views-binding235|
-|7|原230六个metadata输出|6|source-views-metadata230|
-|8|本次235六个metadata输出|6|source-views-metadata235|
+索引|来源层|输出|receipt目录
+-:|-|-:|-
+0|R464 union-M原完整来源|15|source-views
+1|R483完整coast range|5|source-views-coast483
+2|R487完整三级coast消费|13|source-views-coast216
+3|R496 zero-linear native|49|source-views-native496
+4|R498完整gzip|51|source-views-gzip218
+5|R503完整coast-base政策，保原222分类修正|46|source-views-coast-base220
+6|新R559真实引擎，历史217八件＋当前R544四十九件|57|source-views-binding235
+7|原230六个metadata输出|6|source-views-metadata230
+8|本次235六个metadata输出|6|source-views-metadata235
 
 当前source准备父目录为 `source-materialization235`。索引6的真实producer为公开新生成器，schema `R559-complete-current-C-binding-source-generation-v1`；它仍消费原R544完整49view plan及原historical217完整plan。历史R544生成器留在public闭包作祖先，本次不再调用其缺失属性接口。
 
@@ -87,14 +87,14 @@ entry先记录 `source-binding235/namespace-start.json`，再读取/复制/形�
 
 本次新metadata输出如下。它们真实写在同一 `VISIBLE_COMPUTATIONS`，不公开展开副本：
 
-|角色|生成basename|字节|SHA256|
-|---|---|---:|---|
-|owner|geometry_20261116_request235_owned_roles.py|25728|20f0d82f0fa576292a1ae9d3ddbae889f806d210aa7b42d7c541514996f609c0|
-|runner|geometry_20261116_request235_joint_refinement.py|48824|4f467b928ae8ef11c50f56884a858c8769409a2805ca52cdbdea7b5d6c73b75a|
-|reader|root_20261116_request235_refinement_necessary.py|44534|53254693871d728d04efd7d20500e3d633f77e230281d76c3c8631021cec5afb|
-|same_composer|root_20261116_request235_same_C_composition.py|29444|6ff55739b0c0855dea5af1f3f5deed4983c050ab06242cf666a1b107a749fb29|
-|same_runner|geometry_20261116_request235_same_C_refinement.py|45658|694826d1927ad70d1f6c908f1c7640cd8f4dafe7321e4fe28c7e2470ffadd07d|
-|same_reader|root_20261116_request235_same_C_necessary.py|35746|8608d163d22a28ee5381f68b837fc41dcae4deeb3cced7bc43b44160ca830f51|
+角色|生成basename|字节|SHA256
+-|-|-:|-
+owner|geometry_20261116_request235_owned_roles.py|25728|20f0d82f0fa576292a1ae9d3ddbae889f806d210aa7b42d7c541514996f609c0
+runner|geometry_20261116_request235_joint_refinement.py|48824|4f467b928ae8ef11c50f56884a858c8769409a2805ca52cdbdea7b5d6c73b75a
+reader|root_20261116_request235_refinement_necessary.py|44534|53254693871d728d04efd7d20500e3d633f77e230281d76c3c8631021cec5afb
+same_composer|root_20261116_request235_same_C_composition.py|29444|6ff55739b0c0855dea5af1f3f5deed4983c050ab06242cf666a1b107a749fb29
+same_runner|geometry_20261116_request235_same_C_refinement.py|45658|694826d1927ad70d1f6c908f1c7640cd8f4dafe7321e4fe28c7e2470ffadd07d
+same_reader|root_20261116_request235_same_C_necessary.py|35746|8608d163d22a28ee5381f68b837fc41dcae4deeb3cced7bc43b44160ca830f51
 
 这些调用者相对于原230版本的更改仅是实际235producer/schema/pin/路径、生成必要scope接线及当前读回/清理接口。原科学阶段体、参数和成功谓词保持。原230六件也由其固定计划真实生成和绑定，因此新的六件不是省略祖先后假称原535完整。
 
@@ -102,16 +102,16 @@ entry先记录 `source-binding235/namespace-start.json`，再读取/复制/形�
 
 新的same-C runner/composer/reader schema使用235，但以下实际数学源与自己的schema/frame仍明确是request230来源，bytes/SHA不改。它们在新run中运行时继续记录该run/source；没有拿旧230的数值结果作为输入。
 
-|角色|实际生成basename|字节|SHA256|
-|---|---|---:|---|
-|head|geometry_20261116_request230_same_C_full_head.py|42314|a46fb5c36dc0304dbd71e6ddf054b72551a08d2116e36f0453c9f02b546f6739|
-|leaf|geometry_20261116_request230_same_C_leaf_target_cut.py|35531|ffc7e77bff220b1b046cd831bd99eddc5aa4e586eb4a09afab3c9705331c494d|
-|bridge|geometry_20261116_request230_same_C_metric_family.py|12376|2db28f661562836dbe253130c01b7975881c07958f686a7df418c6377ece05d6|
-|tail|geometry_20261116_request230_same_C_tail_queries.py|29686|613a4054d84347f1bd367919dfb1fb174655b4ef54929d754e7537b74117a4cc|
-|metric0|geometry_20261116_request230_same_C_original112_metric.py|57273|486fbd45dd419c8b430a972b974b018df725e8c184aef42f9566c5964a4b9eba|
-|metric1|geometry_20261116_request230_same_C_resolution112_metric.py|57300|fd020ca0e92e4c6d8dadaca495255fdf74498a5824137f2788f9bcb78c83edc6|
-|metric2|geometry_20261116_request230_same_C_incremental_M_metric.py|57465|de2683e5f9a3f5dbf76881f7429c6631c1a493bf00881a47160b6dc7feb1e8b7|
-|evidence|geometry_20261116_request230_same_C_metric_evidence.py|65329|a95af2e6c240ef920a6fb8cd730f82812acb2d6e4a28d76a4cfe9a5e0c3039d6|
+角色|实际生成basename|字节|SHA256
+-|-|-:|-
+head|geometry_20261116_request230_same_C_full_head.py|42314|a46fb5c36dc0304dbd71e6ddf054b72551a08d2116e36f0453c9f02b546f6739
+leaf|geometry_20261116_request230_same_C_leaf_target_cut.py|35531|ffc7e77bff220b1b046cd831bd99eddc5aa4e586eb4a09afab3c9705331c494d
+bridge|geometry_20261116_request230_same_C_metric_family.py|12376|2db28f661562836dbe253130c01b7975881c07958f686a7df418c6377ece05d6
+tail|geometry_20261116_request230_same_C_tail_queries.py|29686|613a4054d84347f1bd367919dfb1fb174655b4ef54929d754e7537b74117a4cc
+metric0|geometry_20261116_request230_same_C_original112_metric.py|57273|486fbd45dd419c8b430a972b974b018df725e8c184aef42f9566c5964a4b9eba
+metric1|geometry_20261116_request230_same_C_resolution112_metric.py|57300|fd020ca0e92e4c6d8dadaca495255fdf74498a5824137f2788f9bcb78c83edc6
+metric2|geometry_20261116_request230_same_C_incremental_M_metric.py|57465|de2683e5f9a3f5dbf76881f7429c6631c1a493bf00881a47160b6dc7feb1e8b7
+evidence|geometry_20261116_request230_same_C_metric_evidence.py|65329|a95af2e6c240ef920a6fb8cd730f82812acb2d6e4a28d76a4cfe9a5e0c3039d6
 
 `same-C235-source-views/result.json` 是当前登记receipt，不重复生成这八件。它绑定真实 `source-views-binding235/result.json` 及当前545来源，而不是因目录名有same-C就声称源已形成。
 
@@ -136,21 +136,21 @@ first slot在真实首shared及其原必要读回之后、原联合精化之前�
 
 下文 `OUTER` 表示实际工作目录中的235小请求，`INNER` 表示同视图原220 pathname内本次形成的完整235 inner，`BASE` 为唯一namespace，`COMP` 为实际computations。两个请求身份不能混用。完整可复制命令和原所有step参数均在发布workflow；下表给每个真实CLI责任。
 
-|实际源|命令/API|请求与用途|
-|---|---|---|
-|公开entry|initialize|外层235；建立唯一起点、形成当前工作视图/inner/dispatch/原deadline|
-|公开composer|materialize|真实inner＋实际SHA；顺序执行九层完整来源生成|
-|generated same-C composer|bind / preflight / prepare|外层235；绑定当前actual inner，执行原完整PYPINS，再登记8same-C源|
-|generated owner|prepare|真实inner＋实际SHA；绑定297public/248generated和原owned环境|
-|generated joint runner|原rules/run与原role调用|真实inner，执行原完整mesh/M/几何/evidence/display|
-|generated same-C runner|rules或run，--phase first或successors|外层235，8个真实same-C阶段|
-|公开composer|generation-readback|真实inner；独立读取来源生成必要scope，不导入生成科学reader|
-|公开composer|readback|真实inner；原完整composition具名关系必要scope|
-|generated refinement reader|readback / component / cleanup|真实inner；原全部精化来源与原9outcome清理合同|
-|公开entry|readback / cleanup|外层235；actualsource准备必要scope；经原完整条件委托|
-|generated same-C composer|readback / cleanup|外层235；same-C来源必要scope与原清理委托|
-|generated same-C reader|无额外operation，真实3outcomes|外层235；全部8stage必要正文、原owner quiet、marker|
-|公开entry|guard-cleanup|外层235；生成文件尚缺时可读地报告skip，正常时委托原链|
+实际源|命令/API|请求与用途
+-|-|-
+公开entry|initialize|外层235；建立唯一起点、形成当前工作视图/inner/dispatch/原deadline
+公开composer|materialize|真实inner＋实际SHA；顺序执行九层完整来源生成
+generated same-C composer|bind / preflight / prepare|外层235；绑定当前actual inner，执行原完整PYPINS，再登记8same-C源
+generated owner|prepare|真实inner＋实际SHA；绑定297public/248generated和原owned环境
+generated joint runner|原rules/run与原role调用|真实inner，执行原完整mesh/M/几何/evidence/display
+generated same-C runner|rules或run，--phase first或successors|外层235，8个真实same-C阶段
+公开composer|generation-readback|真实inner；独立读取来源生成必要scope，不导入生成科学reader
+公开composer|readback|真实inner；原完整composition具名关系必要scope
+generated refinement reader|readback / component / cleanup|真实inner；原全部精化来源与原9outcome清理合同
+公开entry|readback / cleanup|外层235；actualsource准备必要scope；经原完整条件委托
+generated same-C composer|readback / cleanup|外层235；same-C来源必要scope与原清理委托
+generated same-C reader|无额外operation，真实3outcomes|外层235；全部8stage必要正文、原owner quiet、marker
+公开entry|guard-cleanup|外层235；生成文件尚缺时可读地报告skip，正常时委托原链
 
 共同必要参数为 `--request`、`--request-sha256`、`--base`、`--computations`。same-C runner还须 `--source-topic "$VISIBLE_SOURCE_TOPIC"` 与 `--proof-directory "$GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/results"`。`VISIBLE_SOURCE_TOPIC` 是原恢复步骤的真实来源目录；不能改称另一未定义环境变量。
 
@@ -172,22 +172,22 @@ python -u "$VISIBLE_COMPUTATIONS/root_20261116_request235_sampling_refinement_co
 
 本次不重写原source math。全部初始输入、准确十词、完整C/root族与原query语义由当前inner和所有固定source保持；旧run任何已付域或native结果均不转移。
 
-|责任|本入口保留值或范围|
-|---|---|
-|唯一科学计划|namespace起点＋18900s|
-|必要读回预留|2700s；job360min|
-|首C|原完整1440 ordered head、six primitives、全部原query/cut|
-|首deep/far|全部112模式、全部候选与原实际rFar/μ、原数值行选择与全momentum消费|
-|首点采样|原浅inverse深度2、value32、1M工作限；所有实际点/原完整未访|
-|完整解算|原full453后同点frozen450，全部native/J/FD/原final predicates|
-|精化|真实R456五factor方案、随后M128 union，原全部新场几何/独立held|
-|原startup与停止|32GiB原startup要求和原资源/owned stop，不降低|
-|新来源必要scope|每次最多300s且裁原21600s剩余；不重启科学钟|
-|same-C头总段|1800s＝1650head＋120cut＋30shutdown|
-|same-C每metric|240s|
-|same-C每measurement|300s|
-|same-Ccompare|120s|
-|原末测量/关闭预留|900s|
+责任|本入口保留值或范围
+-|-
+唯一科学计划|namespace起点＋18900s
+必要读回预留|2700s；job360min
+首C|原完整1440 ordered head、six primitives、全部原query/cut
+首deep/far|全部112模式、全部候选与原实际rFar/μ、原数值行选择与全momentum消费
+首点采样|原浅inverse深度2、value32、1M工作限；所有实际点/原完整未访
+完整解算|原full453后同点frozen450，全部native/J/FD/原final predicates
+精化|真实R456五factor方案、随后M128 union，原全部新场几何/独立held
+原startup与停止|32GiB原startup要求和原资源/owned stop，不降低
+新来源必要scope|每次最多300s且裁原21600s剩余；不重启科学钟
+same-C头总段|1800s＝1650head＋120cut＋30shutdown
+same-C每metric|240s
+same-C每measurement|300s
+same-Ccompare|120s
+原末测量/关闭预留|900s
 
 原deadline字段明确不是对全部前置步骤重新施加一个全局绝对kill；实际phase仍由原caller/owner及其本来剩余裁剪控制。生成准备耗时计入原起点；即使新工程接线正常，也不保证原有限job能完成全部精化。所有未开始后缀、实际超时、异常、每个未付科学范围照原返回。
 

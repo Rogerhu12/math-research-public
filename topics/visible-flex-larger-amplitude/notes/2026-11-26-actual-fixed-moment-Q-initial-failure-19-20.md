@@ -25,19 +25,19 @@ base模型仍为9d4ccb16efe9a0c0f5b077c0e8919e76d1d04b06e669588b32e2de78c92f0258
 
 阶段19 child在11.023559466999359秒返回exit1，完整report成功落盘，complete=false，stop_reason为actual_initial_zero_closure_field_read_failed。阶段20的完整纯reader exit0，确认同一来源、同一目标、同一18参数和下列真实状态：
 
-| 项目 | 实际返回 |
-|---|---:|
-| 第一失败角索引 | 5 |
-| 失败角数 | 1 |
-| 最大实际校正坐标范数 | 0.4392978790956161 |
-| 最大实际端点残差 | 0.034892231118679465 |
-| 实际root回溯角评价数 | 432 |
-| 已完成返回的root计数 | 0 |
-| root失败计数 | 1 |
-| implicit块/角jet升级 | 0 / 0 |
-| metric/restoration方向 | 0 / 0 |
-| initial/final checkpoint | 均无 |
-| initial/final Phi、max、几何通过 | 均未定义 |
+项目|实际返回
+-|-:
+第一失败角索引|5
+失败角数|1
+最大实际校正坐标范数|0.4392978790956161
+最大实际端点残差|0.034892231118679465
+实际root回溯角评价数|432
+已完成返回的root计数|0
+root失败计数|1
+implicit块/角jet升级|0 / 0
+metric/restoration方向|0 / 0
+initial/final checkpoint|均无
+initial/final Phi、max、几何通过|均未定义
 
 异常的确切理由是“No actual endpoint-root backtrack decreased the same complete equation”。最大校正坐标范数小于原0.75球；这个汇总值本身不记录所有候选点的admissibility，不能把它扩大成“每个回溯候选都未触球”的新事实。阶段15旧Q的最后实际候选球内证据属于其原轨迹，不能拿来充本次新Q全部试探的逐项读数。
 

@@ -8,10 +8,10 @@
 
 ## 1. 冻结文件与实际基线
 
-|独立文件|Bytes|SHA256|
-|---|---:|---|
-|[geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py](../computations/geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py)|47084|`88996287da8df21b997cd55835dbf40315766bfb4533e949e7091d7f642c32f8`|
-|[root_20261116_current_C_ten450_live_query_postsolve_necessary.py](../computations/root_20261116_current_C_ten450_live_query_postsolve_necessary.py)|24444|`ebed189dfcc879a1d357b5595a2cf29d697d4cc92620f11b8cf0e5ed721e6fa0`|
+独立文件|Bytes|SHA256
+-|-:|-
+[geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py](../computations/geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py)|47084|`88996287da8df21b997cd55835dbf40315766bfb4533e949e7091d7f642c32f8`
+[root_20261116_current_C_ten450_live_query_postsolve_necessary.py](../computations/root_20261116_current_C_ten450_live_query_postsolve_necessary.py)|24444|`ebed189dfcc879a1d357b5595a2cf29d697d4cc92620f11b8cf0e5ed721e6fa0`
 
 两份直接基线均来自公开 commit `c13c165bb28b00256822ba9554707e86d6d543f7`：
 
@@ -21,11 +21,11 @@
 
 R426 三件公开于 `ba69b9b28be421ced147cc6aeb0da3371b95f4a9`：
 
-|角色|文件|Bytes／SHA256|
-|---|---|---|
-|实际 metric entry|`geometry_20261115_current_C_ten_live_query_complete_metric.py`|55040／`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`|
-|同现场查询 provider|`geometry_20261115_same_job_C_live_query_provider.py`|31603／`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`|
-|R426 完整接口|`R426-same-job-continuous-C-live-query-refinement-and-complete-metric-interface.md`|19556／`e26e2fd2945927b9092a2ba6d5b43a1c8678832fc98d834280125736441bc8b1`|
+角色|文件|Bytes／SHA256
+-|-|-
+实际 metric entry|`geometry_20261115_current_C_ten_live_query_complete_metric.py`|55040／`77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892`
+同现场查询 provider|`geometry_20261115_same_job_C_live_query_provider.py`|31603／`07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9`
+R426 完整接口|`R426-same-job-continuous-C-live-query-refinement-and-complete-metric-interface.md`|19556／`e26e2fd2945927b9092a2ba6d5b43a1c8678832fc98d834280125736441bc8b1`
 
 原 R429、R418、R426、R431 mesh、R433 held 以及正在运行的科学源均未被改写。
 
@@ -71,22 +71,22 @@ python geometry_20261116_current_C_ten450_live_query_postsolve_geometry.py
 
 这些大写名称说明调用方应提供的真实文件，不是已选输入或可执行示例值。输入对象保留下列原字段，并新增第4节的 `c_queries`：
 
-|字段|原实际含义|
-|---|---|
-|`schema`|本接口独立 input schema|
-|`namespace`|当前 job 的 RUNNER_TEMP 内已存在独占 namespace|
-|`upstream_launch_directory`|当前真实两阶段 launcher 输出目录|
-|`upstream_result_sha256`|若提供，核真实上游 result；原可选语义不变|
-|`job_deadline`、`job_deadline_sha256`|原 launcher 已消费的同一绝对期限文件与实际摘要|
-|`geometry_directory`|checkpoint 原 native binding 所指的实际 geometry 目录|
-|`continuous_e_directory`、`continuous_e_result_sha256`|同一个实际当前 C 目录及 result|
-|`computations`、`proof_directory`、`source_topic`|当前固定科学 checkout 中的来源路径|
-|`out`|同 namespace 内独立新 postsolve 目录，不覆盖上游树|
-|`construction`|原 W、cap height及完整 fixed_cap.markers|
-|`metric`|原六项 metric 参数|
-|`reach`|原十二项 reach 参数|
-|`resources`|原五阶段预算、内存／磁盘／shutdown 配置|
-|`c_queries`|新增、无默认值的十一项 R426 工作参数|
+字段|原实际含义
+-|-
+`schema`|本接口独立 input schema
+`namespace`|当前 job 的 RUNNER_TEMP 内已存在独占 namespace
+`upstream_launch_directory`|当前真实两阶段 launcher 输出目录
+`upstream_result_sha256`|若提供，核真实上游 result；原可选语义不变
+`job_deadline`、`job_deadline_sha256`|原 launcher 已消费的同一绝对期限文件与实际摘要
+`geometry_directory`|checkpoint 原 native binding 所指的实际 geometry 目录
+`continuous_e_directory`、`continuous_e_result_sha256`|同一个实际当前 C 目录及 result
+`computations`、`proof_directory`、`source_topic`|当前固定科学 checkout 中的来源路径
+`out`|同 namespace 内独立新 postsolve 目录，不覆盖上游树
+`construction`|原 W、cap height及完整 fixed_cap.markers
+`metric`|原六项 metric 参数
+`reach`|原十二项 reach 参数
+`resources`|原五阶段预算、内存／磁盘／shutdown 配置
+`c_queries`|新增、无默认值的十一项 R426 工作参数
 
 原 `Procedure.bind` 的数学来源核保持：只接受真正的上游两阶段成功结果与 quiet；原 phases 必须依次是 design453、frozen450，维数453与450、两者原完整DN返回及各自实际接受标志均保。checkpoint 必须是原独立450 writer 所写，active parameter count与fixed core targets均为零，不是从453删除三行的伪450。
 
@@ -98,19 +98,19 @@ deadline 必须逐 bytes／SHA 匹配原 launcher 的 `actual_job_deadline`，�
 
 `c_queries` 必须恰含下表全部十一键。除 budget_seconds 是正有限 int／float 外，其余是明确整数；不接受 bool 冒整数。取值域与已刊 R426 parser／parameter_record 相同，只约束工作参数，不增加对结果的数学门。
 
-|输入 `c_queries` 键|传给 R426 的 CLI|资源合法域|
-|---|---|---|
-|`precision_bits`|`--c-query-precision-bits`|128至8192|
-|`integral_absolute_bits`|`--c-query-integral-absolute-bits`|1至precision_bits|
-|`integral_relative_bits`|`--c-query-integral-relative-bits`|1至precision_bits|
-|`analytic_guard_bits`|`--c-query-analytic-guard-bits`|0至64|
-|`integral_evaluation_limit`|`--c-query-integral-evaluation-limit`|正整数|
-|`value_width_bits`|`--c-query-value-width-bits`|1至precision_bits|
-|`integral_max_depth`|`--c-query-integral-max-depth`|0至80|
-|`inverse_max_depth`|`--c-query-inverse-max-depth`|0至60|
-|`max_panels`|`--c-query-max-panels`|正整数，查询间累计|
-|`max_nodes`|`--c-query-max-nodes`|正整数，查询间累计|
-|`budget_seconds`|`--c-query-budget-seconds`|正有限数，累计活跃查询时间|
+输入 `c_queries` 键|传给 R426 的 CLI|资源合法域
+-|-|-
+`precision_bits`|`--c-query-precision-bits`|128至8192
+`integral_absolute_bits`|`--c-query-integral-absolute-bits`|1至precision_bits
+`integral_relative_bits`|`--c-query-integral-relative-bits`|1至precision_bits
+`analytic_guard_bits`|`--c-query-analytic-guard-bits`|0至64
+`integral_evaluation_limit`|`--c-query-integral-evaluation-limit`|正整数
+`value_width_bits`|`--c-query-value-width-bits`|1至precision_bits
+`integral_max_depth`|`--c-query-integral-max-depth`|0至80
+`inverse_max_depth`|`--c-query-inverse-max-depth`|0至60
+`max_panels`|`--c-query-max-panels`|正整数，查询间累计
+`max_nodes`|`--c-query-max-nodes`|正整数，查询间累计
+`budget_seconds`|`--c-query-budget-seconds`|正有限数，累计活跃查询时间
 
 原 metric 六键仍为 `eta, interval_bits, sqrt_bits, initial_angular_depth, max_depth, max_visited_cells`。其中 `eta` 仍是明确准确有理文本。原 reach 十二键仍为 `curvature_upper, target_reach, active_depth, curvature_max_depth, pair_max_depth, interval_bits, sqrt_bits, max_cells, max_pair_nodes, max_pairs, cache_entries, max_constant_levels`；$K$ 与 $\tau$ 的准确文本不由本组件代选。
 
@@ -120,13 +120,13 @@ deadline 必须逐 bytes／SHA 匹配原 launcher 的 `actual_job_deadline`，�
 
 阶段名、顺序和输出目录均保持：
 
-|Stage|实际执行|原依赖|
-|---|---|---|
-|`radial_replay`|原 R409 radial mjs|genuine450 + 原实际 geometry|
-|`original_cuff_atlas`|原 R413 atlas|genuine450 + 原 construction|
-|`shared_field`|原 R409 prepare|上述两份真实完整输出|
-|`metric`|本次固定 R426 entry／provider|同一 shared field、checkpoint、atlas和当前 C|
-|`reach`|原 R422|同一 shared field、checkpoint、atlas；不以metric成功为前门|
+Stage|实际执行|原依赖
+-|-|-
+`radial_replay`|原 R409 radial mjs|genuine450 + 原实际 geometry
+`original_cuff_atlas`|原 R413 atlas|genuine450 + 原 construction
+`shared_field`|原 R409 prepare|上述两份真实完整输出
+`metric`|本次固定 R426 entry／provider|同一 shared field、checkpoint、atlas和当前 C
+`reach`|原 R422|同一 shared field、checkpoint、atlas；不以metric成功为前门
 
 原 radial 与 atlas 的尝试顺序不改；只有其真实完成结果可产生后续 shared。原 R413 若已写完整 plan、结果 completed=true且无error，但只因stdout摘要过界返回70，仍沿 R429 已有分支读取实际文件，不添加科学门。
 

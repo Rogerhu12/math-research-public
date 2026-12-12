@@ -50,11 +50,11 @@ Use the R1949 clipped face atlas with $v=T-\delta$, $\delta=.72\sin^2(\pi q/.67)
 
 Here are outward bounds from run 48788822715, job 149996119442. The last column is a **lower** bound.
 
-| q | T | $H-V$ | $A_K$ | $H_K$ | $A_K-8(S-\lVert D\rVert)$ |
-| ---: | ---: | ---: | ---: | ---: | ---: |
-| .626 | 1.0037 to 1.0038 | .929 to .930 | 110.2780 to 110.2806 | 89.1905 to 89.1951 | 103.6853 |
-| .635 | .9515 to .9516 | .810 to .811 | 109.2066 to 109.2090 | 89.0769 to 89.0811 | 103.6580 |
-| .645 | .8831 to .8832 | .657 to .658 | 107.8475 to 107.8497 | 88.9779 to 88.9817 | 103.6751 |
+q|T|$H-V$|$A_K$|$H_K$|$A_K-8(S-\lVert D\rVert)$
+-:|-:|-:|-:|-:|-:
+.626|1.0037 to 1.0038|.929 to .930|110.2780 to 110.2806|89.1905 to 89.1951|103.6853
+.635|.9515 to .9516|.810 to .811|109.2066 to 109.2090|89.0769 to 89.0811|103.6580
+.645|.8831 to .8832|.657 to .658|107.8475 to 107.8497|88.9779 to 88.9817|103.6751
 
 The positive straight root is bracketed with outward signs. In all three cases $x_*>1.20$ with $R=2.01$, and the checks give
 $$

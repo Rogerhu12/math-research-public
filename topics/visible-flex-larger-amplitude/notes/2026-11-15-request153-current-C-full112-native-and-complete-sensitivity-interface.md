@@ -16,37 +16,37 @@
 
 八件独立新源位于 computations。旧源不改写。本表长度与 SHA 对应最终完整文本，不以失联旧草稿的 SHA 代替恢复后的实际文本。
 
-|文件|字节|SHA256|责任|
-|---|---:|---|---|
-|geometry_20261115_current_C_general_robin_native.mjs|24004|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|每次真实有限非线性评价、方向、端点和有限审计|
-|exact_20261115_current_C_general_robin_chain.py|28822|946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5|完整一般 Robin 链、方向和全112敏感度|
-|geometry_20261115_current_C_synchronous_linear_bridge.mjs|20092|67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286|现场全数组同步子进程桥|
-|geometry_20261115_current_C_native_worker.mjs|18173|173d82b09f0511346c1deedfd9b6563d1a0555b9a9e12636c0a6d842deebccce|唯一 live worker、实际几何字词与请求关联|
-|geometry_20261115_current_C_radial_sampling.py|41983|1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812|同次 C 完整闭点包围、真实物理远端列及数值代表|
-|geometry_20261115_current_C_tail_client.py|23068|8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616|同一进程完整 TailClient 协议|
-|geometry_20261115_current_C_native_launch.py|14469|faf11a8fbe3c9c43175be902b27a782cc295d7dba487bb15d0f90670399be13c|明确请求、全源绑定、资源及进程组生命周期|
-|root_20261115_current_C_native_scalar_readout.py|29751|2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff|逐原记录读回与无损分段，不做科学算术|
+文件|字节|SHA256|责任
+-|-:|-|-
+geometry_20261115_current_C_general_robin_native.mjs|24004|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|每次真实有限非线性评价、方向、端点和有限审计
+exact_20261115_current_C_general_robin_chain.py|28822|946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5|完整一般 Robin 链、方向和全112敏感度
+geometry_20261115_current_C_synchronous_linear_bridge.mjs|20092|67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286|现场全数组同步子进程桥
+geometry_20261115_current_C_native_worker.mjs|18173|173d82b09f0511346c1deedfd9b6563d1a0555b9a9e12636c0a6d842deebccce|唯一 live worker、实际几何字词与请求关联
+geometry_20261115_current_C_radial_sampling.py|41983|1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812|同次 C 完整闭点包围、真实物理远端列及数值代表
+geometry_20261115_current_C_tail_client.py|23068|8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616|同一进程完整 TailClient 协议
+geometry_20261115_current_C_native_launch.py|14469|faf11a8fbe3c9c43175be902b27a782cc295d7dba487bb15d0f90670399be13c|明确请求、全源绑定、资源及进程组生命周期
+root_20261115_current_C_native_scalar_readout.py|29751|2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff|逐原记录读回与无损分段，不做科学算术
 
 原已发布源的直接闭包仍逐件保留；与上述八件合为 request 和 native recipe 相同的24项 source_sha256：
 
-|保留源|SHA256|
-|---|---|
-|geometry_20261115_stored_continuous_E_cover_v3.py|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
-|geometry_20261115_stored_continuous_E_cover_v2.py|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea|
-|geometry_20261115_stored_continuous_E_cover.py|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed|
-|tail_frozen_geometry.mjs|db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3|
-|strong_frozen_calibration_factory.mjs|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247|
-|closure_bounded_point_cache.mjs|35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043|
-|exact_20261114_closed_background.mjs|be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b|
-|exact_20261114_public_resume.py|11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5|
-|source-dependencies.json|7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941|
-|root_20261114_current576_rules_runner.py|3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde|
-|geometry_20261115_stored_C_v3_cut_twojet_readout.py|1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed|
-|geometry_20261115_stored_continuous_C_far_graph.py|fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a|
-|geometry_20261115_stored_C_finite_head_flux.py|4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d|
-|exact_20261114_tail_capacity_loader.mjs|07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395|
-|geometry_20261114_noj_matched_variational_engine.mjs|f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9|
-|exact_20261114_native_damped_chain_qr.py|9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33|
+保留源|SHA256
+-|-
+geometry_20261115_stored_continuous_E_cover_v3.py|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df
+geometry_20261115_stored_continuous_E_cover_v2.py|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea
+geometry_20261115_stored_continuous_E_cover.py|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed
+tail_frozen_geometry.mjs|db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3
+strong_frozen_calibration_factory.mjs|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247
+closure_bounded_point_cache.mjs|35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043
+exact_20261114_closed_background.mjs|be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b
+exact_20261114_public_resume.py|11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5
+source-dependencies.json|7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941
+root_20261114_current576_rules_runner.py|3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde
+geometry_20261115_stored_C_v3_cut_twojet_readout.py|1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed
+geometry_20261115_stored_continuous_C_far_graph.py|fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a
+geometry_20261115_stored_C_finite_head_flux.py|4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d
+exact_20261114_tail_capacity_loader.mjs|07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395
+geometry_20261114_noj_matched_variational_engine.mjs|f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9
+exact_20261114_native_damped_chain_qr.py|9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33
 
 另外，public78原源恢复器按原 source-dependencies.json 和其内实际 revision 恢复原公式模块。recipe 明确锁原 split engine、product-J、momentum root、cusp、physical-jet、metric 模块和 noJ-matched 引擎。它们不是新 C 系数来源；其有限方程与完整返回结构被复用，实际 profile 只由本次采样器供应。
 
@@ -54,14 +54,14 @@
 
 下面六件证明原文也按完整字节绑定：
 
-|证明|字节|SHA256|
-|---|---:|---|
-|R286-original-stored-continuous-integral-and-metric-bridge.md|37491|81d061a6db372a531a119d54298a68d1b9804a7e08fea0fd33bc5fe75a809efb|
-|R297-continuous-E-unit-panel-and-piecewise-enclosure.md|15793|3505389d22bc63f6d7b5c7cde62e36e856d94993841fc7eb3cdd034ff92a10e0|
-|R306-complete-cap-endpoint-primitives-and-budget-preserving-integration.md|13875|6f3593306fa66098c73f2aaa12ca21788263c24eac6f31c881bb52308b601ea1|
-|R312-continuous-C-complete112-zero-tail-and-head-connection.md|26907|036289ed624b59456cfee700217f442d26104cae76bf33d9affd8ec618c9ac73|
-|R324-continuous-C-finite-head-flux-and-closed-tube.md|14346|f99acd8b025b38f5f2cdacbc8e129debbb48467587e72f92f74df5065fcad796|
-|R331-current-C-zero-seed-general-Robin-and-complete-sensitivity.md|24156|044ae2a9d9d3cb31450cf8487b31a0577b5a7742e8776d66fef8a0453d1649e8|
+证明|字节|SHA256
+-|-:|-
+R286-original-stored-continuous-integral-and-metric-bridge.md|37491|81d061a6db372a531a119d54298a68d1b9804a7e08fea0fd33bc5fe75a809efb
+R297-continuous-E-unit-panel-and-piecewise-enclosure.md|15793|3505389d22bc63f6d7b5c7cde62e36e856d94993841fc7eb3cdd034ff92a10e0
+R306-complete-cap-endpoint-primitives-and-budget-preserving-integration.md|13875|6f3593306fa66098c73f2aaa12ca21788263c24eac6f31c881bb52308b601ea1
+R312-continuous-C-complete112-zero-tail-and-head-connection.md|26907|036289ed624b59456cfee700217f442d26104cae76bf33d9affd8ec618c9ac73
+R324-continuous-C-finite-head-flux-and-closed-tube.md|14346|f99acd8b025b38f5f2cdacbc8e129debbb48467587e72f92f74df5065fcad796
+R331-current-C-zero-seed-general-Robin-and-complete-sensitivity.md|24156|044ae2a9d9d3cb31450cf8487b31a0577b5a7742e8776d66fef8a0453d1649e8
 
 本环境恢复源码后没有进行新的本地 Python import、数值计算、Node构造器或科学调用。当前完整文本可重现；真正 Python AST/compile 与所有 mjs 的 Node --check 安排在本次 Actions、科学开始之前。没有把先前失联版本的 AST 记录冒称当前文本已经执行过。
 
@@ -69,11 +69,11 @@
 
 三原始数学输入只恢复一次，逐字取自原历史公开提交8bd267107cc8710d371f3b62c02986655ac965b0：
 
-|角色|临时 basename|字节|SHA256|
-|---|---|---:|---|
-|config|tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
-|calibration_ledger|ledger-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
-|stored_reference|stored-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
+角色|临时 basename|字节|SHA256
+-|-|-:|-
+config|tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
+calibration_ledger|ledger-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6
+stored_reference|stored-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d
 
 其确切仓库路径、Git blob（适用时）、历史提交和角色保存在 public-current-C-full112-native-request.json，恢复后文件只在本请求自有 RUNNER_TEMP 目录。没有把旧ready包中的原逐点表、48步 selector 或旧 graph 当作新模型 C 的连续几何。
 
@@ -207,34 +207,34 @@ python root_20261115_current_C_native_scalar_readout.py
 
 所有原始文件位于 BASE=$RUNNER_TEMP/visible-current-C-native153：
 
-|目录|原件责任|
-|---|---|
-|original-inputs|三件原数学输入，只恢复一次|
-|source-topic|public78原公式源，源闭包身份固定|
-|continuous-E|当前f12f原完整结果/primitive/query/未付账|
-|cut-twojet-readout|原point全部leaf的独立读出|
-|deep-far|本次全112深端原列与输入绑定|
-|current-geometry|全部采样包围/逆像/字段计划/数值代表/远端列/原数组|
-|native-launch/live-client/native/call-*|每次实际请求、trace/trials、原state、成功或失败响应|
-|native-launch/live-client/native/linear-children/call-*|每次现场snapshot、child输入/日志/完整factor和所有RHS|
-|native-scalar-readout|原读回索引，必要时完整语义分段索引|
-|rule-sync、rule-sync-far、rule-sync-sampling、rule-sync-native|各实际规则runner同步与真实child退出记录|
+目录|原件责任
+-|-
+original-inputs|三件原数学输入，只恢复一次
+source-topic|public78原公式源，源闭包身份固定
+continuous-E|当前f12f原完整结果/primitive/query/未付账
+cut-twojet-readout|原point全部leaf的独立读出
+deep-far|本次全112深端原列与输入绑定
+current-geometry|全部采样包围/逆像/字段计划/数值代表/远端列/原数组
+native-launch/live-client/native/call-*|每次实际请求、trace/trials、原state、成功或失败响应
+native-launch/live-client/native/linear-children/call-*|每次现场snapshot、child输入/日志/完整factor和所有RHS
+native-scalar-readout|原读回索引，必要时完整语义分段索引
+rule-sync、rule-sync-far、rule-sync-sampling、rule-sync-native|各实际规则runner同步与真实child退出记录
 
 实际source-topic目录以原恢复器返回的 VISIBLE_SOURCE_TOPIC 为准；表中只是其在自有BASE中的职责，不以名字替代真实路径与SHA。
 
 ## 11. 全预算与实际时序
 
-|阶段|明确源码预算|Actions step cap|范围|
-|---|---|---:|---|
-|C六primitive/全1440/闭query|3600秒；原200000panel等不变|75分钟|实际partial与完整域分开|
-|point全leaf两jet读出|原读回程序|10分钟|真闭点/真源条件|
-|R312全112deep|原代码参数|5分钟|不冒cutDN|
-|物理取样与新far列|独立linear1800秒、sampling1800秒|70分钟|同一sampler中分别计时|
-|当前完整native请求列表|全部列表合计3600秒；本次仅1条|75分钟|原32/10不变，资源中断诚实partial|
-|每次QR子程|1800秒；2GiB原factor预算|包在native总预算内|不是额外无限延长整call|
-|原native完整读回|无科学算术|20分钟|先读后清理|
-|compute job|—|300分钟|包括环境、恢复、所有阶段和读回|
-|compact report|—|5分钟|只重复实际已读小块身份|
+阶段|明确源码预算|Actions step cap|范围
+-|-|-:|-
+C六primitive/全1440/闭query|3600秒；原200000panel等不变|75分钟|实际partial与完整域分开
+point全leaf两jet读出|原读回程序|10分钟|真闭点/真源条件
+R312全112deep|原代码参数|5分钟|不冒cutDN
+物理取样与新far列|独立linear1800秒、sampling1800秒|70分钟|同一sampler中分别计时
+当前完整native请求列表|全部列表合计3600秒；本次仅1条|75分钟|原32/10不变，资源中断诚实partial
+每次QR子程|1800秒；2GiB原factor预算|包在native总预算内|不是额外无限延长整call
+原native完整读回|无科学算术|20分钟|先读后清理
+compute job|—|300分钟|包括环境、恢复、所有阶段和读回
+compact report|—|5分钟|只重复实际已读小块身份
 
 sampler的linear预算在绑定/建geometry之后、实际列传播开始时建立。sampling预算保留先取得far点已耗的时间，只从其墙钟中扣除独立linear阶段的实际时长，不重置原已计采样工作。sampler总elapsed还包含输入绑定/setup。QR子程自己的deadline以其main开始计时，包括其runtime/binding阶段；桥还有原预算加120秒的进程等待界。外层native资源总3600秒统管owner与所有同步children。
 

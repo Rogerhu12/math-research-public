@@ -14,18 +14,18 @@
 
 新输入类型是 `new-reference-literal-zero-endpoint-Q-input-v1`，其 definition schema 是 `new-reference-literal-two-bubble-endpoint-Q-v1`。完整数学输入精确包含以下十项：
 
-| 项 | 内容 |
-|---|---|
-| `schema` | 新独立 definition 类型 |
-| `Q0_binary64_hex` | 原样全部十八个字，形状 2×3×3 |
-| `exact_relative_bubble_nodes` | 两组完整宽支持有理节点 |
-| `fixed_scalar_metric_identity_sha256` | 当前完整固定标量定义的 canonical SHA256 |
-| `fixed_scalar_profile_definition` | 当前完整固定标量定义正文 |
-| `initial_reference_bundle_sha256` | 当前实际 reference bundle 字节摘要 |
-| `initial_reference_model_identity_sha256` | 当前完整 reference model 的 canonical 摘要 |
-| `base_model_identity_sha256` | 当前完整 7f base model 的 canonical 摘要 |
-| `initial_full_point_sha256` | 调用方从当前完整 base.initial 真数组得到的摘要 |
-| `fixed_chart_core_sha256` | 当前固定材料坐标的全 core 摘要 |
+项|内容
+-|-
+`schema`|新独立 definition 类型
+`Q0_binary64_hex`|原样全部十八个字，形状 2×3×3
+`exact_relative_bubble_nodes`|两组完整宽支持有理节点
+`fixed_scalar_metric_identity_sha256`|当前完整固定标量定义的 canonical SHA256
+`fixed_scalar_profile_definition`|当前完整固定标量定义正文
+`initial_reference_bundle_sha256`|当前实际 reference bundle 字节摘要
+`initial_reference_model_identity_sha256`|当前完整 reference model 的 canonical 摘要
+`base_model_identity_sha256`|当前完整 7f base model 的 canonical 摘要
+`initial_full_point_sha256`|调用方从当前完整 base.initial 真数组得到的摘要
+`fixed_chart_core_sha256`|当前固定材料坐标的全 core 摘要
 
 新 definition 不含旧 trace report、旧 source、旧 base、旧 reference 或旧初点身份。这些都保留在 `provenance.complete_origin_definition` 等明确来源字段中。调用方把新 definition 及其 canonical identity 纳入模型；provenance 中的绝对读取路径不改变模型。
 

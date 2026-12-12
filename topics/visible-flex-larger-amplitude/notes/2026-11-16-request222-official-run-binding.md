@@ -7,20 +7,20 @@
 
 R510六件已通过本公开仓库Actions的真实部分克隆、pull/rebase、双README检查和普通push发布：
 
-| 项目 | 真实值 |
-|---|---|
-| 主分支源提交 | 6643ea831419fb5adf1fd5d21fdbc918fe86c4cd |
-| 行政出版run / job | 43837951744 / 133199196804 |
-| 本次真实pull读head | af1a49743e4dd32d2e3921173720646b596225e3 |
-| README检查UTC | 2026-11-16 09:14:35；根21bd547f56590b7f2dd279d0297efb289a9b2783、题bff8aea253a9e6a7a4fac28d810ac454c5499fec均未变 |
-| 正式workflow | .github/workflows/visible-current-C-coast-base-source-classification-repair222.yml |
-| workflow id | 419928547 |
-| 唯一dispatch | 官方API版本2026-03-10；单次POST，200 |
-| 科学run / attempt | [43837980277](https://github.com/Rogerhu12/math-research-public/actions/runs/43837980277) / 1 |
-| 正式事件 / branch | workflow_dispatch / main |
-| 官方实际source | 6643ea831419fb5adf1fd5d21fdbc918fe86c4cd |
-| 创建UTC | 2026-11-16T09:14:40Z |
-| compute | [133199299786](https://github.com/Rogerhu12/math-research-public/actions/runs/43837980277/job/133199299786) |
+项目|真实值
+-|-
+主分支源提交|6643ea831419fb5adf1fd5d21fdbc918fe86c4cd
+行政出版run / job|43837951744 / 133199196804
+本次真实pull读head|af1a49743e4dd32d2e3921173720646b596225e3
+README检查UTC|2026-11-16 09:14:35；根21bd547f56590b7f2dd279d0297efb289a9b2783、题bff8aea253a9e6a7a4fac28d810ac454c5499fec均未变
+正式workflow|.github/workflows/visible-current-C-coast-base-source-classification-repair222.yml
+workflow id|419928547
+唯一dispatch|官方API版本2026-03-10；单次POST，200
+科学run / attempt|[43837980277](https://github.com/Rogerhu12/math-research-public/actions/runs/43837980277) / 1
+正式事件 / branch|workflow_dispatch / main
+官方实际source|6643ea831419fb5adf1fd5d21fdbc918fe86c4cd
+创建UTC|2026-11-16T09:14:40Z
+compute|[133199299786](https://github.com/Rogerhu12/math-research-public/actions/runs/43837980277/job/133199299786)
 
 09:14:51官方jobs metadata显示前1–2步骤success，第3步冻结220/创建222真实metadata视图in_progress；后续物化/来源/科学仍pending。本次只读取官方metadata，没有取running科学日志，没有据入口发布或初始化步骤状态预填生成、C/far、BVP、geometry或接受。
 

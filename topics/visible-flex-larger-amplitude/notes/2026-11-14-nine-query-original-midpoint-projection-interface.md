@@ -29,11 +29,11 @@ relabeled.
 
 The row order is explicit:
 
-| Query indices | Kind | Intervals | Fraction and station source |
-| --- | --- | --- | --- |
-| `0..6` | `left-RMS` | `472,473,475,477,479,480,481` | Original fraction `0.17267316464601146` and original spline query |
-| `7` | `collocation-midpoint` | `473` | Fraction `0.5`, directly `state.middle[473]` and `problem.mid[473]` |
-| `8` | `collocation-midpoint` | `477` | Fraction `0.5`, directly `state.middle[477]` and `problem.mid[477]` |
+Query indices|Kind|Intervals|Fraction and station source
+-|-|-|-
+`0..6`|`left-RMS`|`472,473,475,477,479,480,481`|Original fraction `0.17267316464601146` and original spline query
+`7`|`collocation-midpoint`|`473`|Fraction `0.5`, directly `state.middle[473]` and `problem.mid[473]`
+`8`|`collocation-midpoint`|`477`|Fraction `0.5`, directly `state.middle[477]` and `problem.mid[477]`
 
 The matrix has18,432 rows. Its coordinate dimension remains236,036 and
 its possible local support remains3,721 columns: the same eleven
@@ -207,11 +207,11 @@ remains outstanding until actually satisfied.
 Only AST parsing, source reads and byte hashing were performed locally.
 All scientific execution belongs to this public repository's Actions.
 
-| New source | Bytes | SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_mixed_query_domain_operator.py` | 26,683 | `34115f81cf5a09c3d07a6b79f408459fb014ca580ad0a992f8a639ff937ba854` |
-| `geometry_20261114_mixed_query_projection_warm.py` | 10,173 | `d74d7a1c86cb131d262025cffa079a1a01a1ed7e5128ea339744c61cf4cfeac6` |
-| `geometry_20261114_mixed_query_projection_response.py` | 2,829 | `5c871d96966a681e4fce607c0491db337c319854b568c5a038e46a560a0fa87c` |
+New source|Bytes|SHA256
+-|-:|-
+`geometry_20261114_mixed_query_domain_operator.py`|26,683|`34115f81cf5a09c3d07a6b79f408459fb014ca580ad0a992f8a639ff937ba854`
+`geometry_20261114_mixed_query_projection_warm.py`|10,173|`d74d7a1c86cb131d262025cffa079a1a01a1ed7e5128ea339744c61cf4cfeac6`
+`geometry_20261114_mixed_query_projection_response.py`|2,829|`5c871d96966a681e4fce607c0491db337c319854b568c5a038e46a560a0fa87c`
 
 The original observed-seven entry, seven-query entry, projection engine
 and full-angle operator stay byte-for-byte frozen. With the same original

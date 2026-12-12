@@ -59,11 +59,11 @@ $$
 
 本次明确形成：
 
-| 原责任 | 当前新 driver | 原 phase |
-|---|---|---|
-| first 三主动453后冻结450 | `geometry_20261116_request239_same_call_cubic_full453_frozen450.py` | `design453`、`frozen450` |
-| 固定112的真实五分辨率重求 | `geometry_20261116_request239_same_call_cubic_refined112.py` | `refined450` |
-| 完整旧112/新增模态 union 后重求 | `geometry_20261116_request239_same_call_cubic_incremental_M.py` | `refined-M` |
+原责任|当前新 driver|原 phase
+-|-|-
+first 三主动453后冻结450|`geometry_20261116_request239_same_call_cubic_full453_frozen450.py`|`design453`、`frozen450`
+固定112的真实五分辨率重求|`geometry_20261116_request239_same_call_cubic_refined112.py`|`refined450`
+完整旧112/新增模态 union 后重求|`geometry_20261116_request239_same_call_cubic_incremental_M.py`|`refined-M`
 
 三个切点均位于原 actual current-H、五 cut 比较、完整原 FD 已真实返回之后，原 `d.hooks.solve` 之前。新段在形式上为：
 
@@ -100,17 +100,17 @@ R570 不在失败后自行重试 solve。原 main 若本来进行多次 `solve_b
 
 完整成员为：
 
-| 成员 | 实际责任 |
-|---|---|
-| `mesh` | 所有实际 solver 节点 |
-| `augmented_states` | 全增广状态字，含主动参数所需状态责任 |
-| `original_spline_rhs` | 原返回的 spline RHS，非事后新的 RHS |
-| `ppoly_coefficients` | 实际 `sol.sol.c` 的全部四个降幂系数、所有 span、所有列 |
-| `original_rms_residuals` | 原返回每 span RMS 数组 |
-| `solver_parameters` | 原返回参数字 |
-| `physical_states` | 原完整物理状态 |
-| `frozen_physical_rhs` | 原接受结果内的物理 RHS |
-| `recomputed_augmented_rhs` | 原接受结果内重算的增广 RHS |
+成员|实际责任
+-|-
+`mesh`|所有实际 solver 节点
+`augmented_states`|全增广状态字，含主动参数所需状态责任
+`original_spline_rhs`|原返回的 spline RHS，非事后新的 RHS
+`ppoly_coefficients`|实际 `sol.sol.c` 的全部四个降幂系数、所有 span、所有列
+`original_rms_residuals`|原返回每 span RMS 数组
+`solver_parameters`|原返回参数字
+`physical_states`|原完整物理状态
+`frozen_physical_rhs`|原接受结果内的物理 RHS
+`recomputed_augmented_rhs`|原接受结果内重算的增广 RHS
 
 所有数组以完整 C-order、little-endian binary64 保存，保留实际 shape、负零、bytes 和 SHA；不抽样、不低精度转写、不按列截断。物理维为 $3M+2$，增广维由真实 flow.dimension 给出。首453阶段和后冻结阶段的维数各按其真实 flow；增 M 不固定成112。
 

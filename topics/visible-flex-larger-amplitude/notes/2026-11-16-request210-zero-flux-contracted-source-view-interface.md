@@ -22,24 +22,24 @@
 
 R471 四件已发表于 `d004a4e421408e9b4b7b7dcd871d661f1d28b3e1`。本入口使用：
 
-|角色|原完整字节身份|
-|---|---|
-|零通量资格 helper|geometry_20261116_zero_nonlinear_split_flux.mjs；7111 B；e6ce93089c0ee03324fbaeb86ced15b1852b3ad498b322c4adfd959d7c869fde|
-|新完整 variation|geometry_20261116_original64_zero_flux_contracted_finite_trace_variation.mjs；12597 B；d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0|
-|R471 条件证明|15466 B；3d1a57be21c549f7f8bfdb9abe99d945d8f10bb92576bf82c1e48c300fb97922|
-|R471 模块接口|11811 B；bf631c438a9b470f0fd30903d6a8ea61490f2d9b1297ed5aac18c485be97d634|
+角色|原完整字节身份
+-|-
+零通量资格 helper|geometry_20261116_zero_nonlinear_split_flux.mjs；7111 B；e6ce93089c0ee03324fbaeb86ced15b1852b3ad498b322c4adfd959d7c869fde
+新完整 variation|geometry_20261116_original64_zero_flux_contracted_finite_trace_variation.mjs；12597 B；d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0
+R471 条件证明|15466 B；3d1a57be21c549f7f8bfdb9abe99d945d8f10bb92576bf82c1e48c300fb97922
+R471 模块接口|11811 B；bf631c438a9b470f0fd30903d6a8ea61490f2d9b1297ed5aac18c485be97d634
 
 ## 2. 公开新增文件与源码闭包
 
 下表是本入口新增的五个运行/参数文件；本接口是第六个发表文件。准确完整源码视图与逐文件完整差异作为主控临时阅读材料，不重复入库。
 
-|文件|Bytes|SHA256|
-|---|---:|---|
-|root_20261116_zero_flux_contracted_source_views.py|15871|d07ec0105b261f044b1ce3def30853bd7a5f0345603280d032416b40e9091039|
-|request210-zero-flux-contracted-source-plan.json|35215|bc167385010dbcb29e561bca39f0b133716360d0fbcb600b0a84de275137bed0|
-|actual119-batch3-zero-flux-contracted-trace210-lambda0p001-recipe.json|13544|67d7db28500af90f3995d2eb9557b3f55c4e39403f82b47d6b66d7d4d82b4f28|
-|public-six-control-zero-flux-contracted-trace-r273-request.json|67622|5b6e87877abdeaa8c089ca1cbfb2df85769a9dc6c28b7869cbd816c6cb919fed|
-|visible-larger-public-six-control-zero-flux-contracted-trace-r273.yml|37506|818a97f7dbaad4d6c4f40befde72871a26f943a7a84674a6efe03b1c0ae9b5eb|
+文件|Bytes|SHA256
+-|-:|-
+root_20261116_zero_flux_contracted_source_views.py|15871|d07ec0105b261f044b1ce3def30853bd7a5f0345603280d032416b40e9091039
+request210-zero-flux-contracted-source-plan.json|35215|bc167385010dbcb29e561bca39f0b133716360d0fbcb600b0a84de275137bed0
+actual119-batch3-zero-flux-contracted-trace210-lambda0p001-recipe.json|13544|67d7db28500af90f3995d2eb9557b3f55c4e39403f82b47d6b66d7d4d82b4f28
+public-six-control-zero-flux-contracted-trace-r273-request.json|67622|5b6e87877abdeaa8c089ca1cbfb2df85769a9dc6c28b7869cbd816c6cb919fed
+visible-larger-public-six-control-zero-flux-contracted-trace-r273.yml|37506|818a97f7dbaad4d6c4f40befde72871a26f943a7a84674a6efe03b1c0ae9b5eb
 
 新请求分开声明：
 
@@ -83,18 +83,18 @@ root_20261116_zero_flux_contracted_source_views.py
 
 ## 4. 真实路径与导入
 
-|责任|实际路径/来源|
-|---|---|
-| Git 与规则同步 | 原真实 `GITHUB_WORKSPACE`，从不改成临时源码目录 |
-| 公开源输入 | `GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations` |
-| 新实际模块目录 | `RUNNER_TEMP/visible-original64-zero-flux-contracted-trace210/runtime-source-views/computations` |
-|新 request/recipe|该私有目录中的原字节副本|
-| 78 原 source 恢复 | 原 `prepare_public_source(Path.cwd(), ...)` 明确收到真实仓库，输出独立 `original-public-source` |
-| 原数学输入 | 原历史 commit 恢复到新 namespace 的 `mathematical-inputs` |
-| 两冻结 ready | 原真实文件恢复到新 namespace 的 `frozen-geometry-inputs`，经原环境变量显式传入 |
-| Node 原 source root/topic | 恢复的真实 `VISIBLE_FLEX_SOURCE_ROOT`/`VISIBLE_FLEX_SOURCE_TOPIC`，不指向生成源目录 |
-| 科学/规则/reader 导入 | 实际私有 `VISIBLE_COMPUTATIONS` 和相应 `PYTHONPATH` |
-| 生成 receipt | `runtime-source-views/source-views.json`，完整 source/run/job 与 public/private 身份 |
+责任|实际路径/来源
+-|-
+Git 与规则同步|原真实 `GITHUB_WORKSPACE`，从不改成临时源码目录
+公开源输入|`GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations`
+新实际模块目录|`RUNNER_TEMP/visible-original64-zero-flux-contracted-trace210/runtime-source-views/computations`
+新 request/recipe|该私有目录中的原字节副本
+78 原 source 恢复|原 `prepare_public_source(Path.cwd(), ...)` 明确收到真实仓库，输出独立 `original-public-source`
+原数学输入|原历史 commit 恢复到新 namespace 的 `mathematical-inputs`
+两冻结 ready|原真实文件恢复到新 namespace 的 `frozen-geometry-inputs`，经原环境变量显式传入
+Node 原 source root/topic|恢复的真实 `VISIBLE_FLEX_SOURCE_ROOT`/`VISIBLE_FLEX_SOURCE_TOPIC`，不指向生成源目录
+科学/规则/reader 导入|实际私有 `VISIBLE_COMPUTATIONS` 和相应 `PYTHONPATH`
+生成 receipt|`runtime-source-views/source-views.json`，完整 source/run/job 与 public/private 身份
 
 已逐文本检查的实际 caller 边界如下。
 
@@ -112,19 +112,19 @@ root_20261116_zero_flux_contracted_source_views.py
 
 下表均由 source plan 从对应正式 208 baseline 生成。完整 baseline bytes/SHA、literal patch 顺序/计数和每份全差异均另有明确记录。
 
-|实际临时文件|Bytes|SHA256|
-|---|---:|---|
-|geometry_20261116_original64_zero_flux_contracted_finite_trace_flow.mjs|9463|800a1a5f3bed422ecb343284416cc143b8932c498d4e6f5dae788f65087fa1c2|
-|geometry_20261116_original64_zero_flux_contracted_finite_trace_loader.mjs|11289|fccf2c7c528a377300bba85dad976ae407ed4f0ec141ce1066ce52541ab92f61|
-|exact_20261116_original64_zero_flux_contracted_finite_trace_tail_base.py|20250|b58896d529b979910d5bcb8955bd2ff8629c0bf3c387476e7b1df314e8311530|
-|geometry_20261116_zero_flux_contracted_trace_r273_tail_client_hook.mjs|54780|d02da6b8d7bbb4a6ce1a30d3ed55559401e75a312d811258ed671b339de19971|
-|exact_20261116_zero_flux_contracted_trace_r273_current576_system.py|29325|4197aa0ac5f29a947f753380489797efe2ef8c9c1d5375ca39e80deb1cd90180|
-|exact_20261116_zero_flux_contracted_trace_r273_current576_chain_qr.py|22065|099a0d2919cb3d3569d827e6d8fa90461d7b67c9fa31a7ead189d9b0476f7dcd|
-|geometry_20261116_zero_flux_contracted_trace_r273_tail_client.py|20837|2936e1bb32043c9cd7a5487ff4767c5d25cf6ab0d96f3054a0f8bd5911329104|
-|geometry_20261116_zero_flux_contracted_trace_r273_height_path.py|23989|6f2a0d42921a92689d62b58766152175d91b8fed8850959942d4255b07c6e4ea|
-|geometry_20261116_six_control_zero_flux_contracted_trace_r273_full112.py|50182|79d174b34c8bd3574db189c727c0fba633f82bca85d09c1b000ee8d56c870dcf|
-|root_20261116_six_control_zero_flux_contracted_trace_r273_run.py|14904|6cbb2404a314061916d9e6e68ebee77a2bdb1379b86a869b161998bdb13e14dd|
-|root_20261116_six_control_zero_flux_contracted_trace_r273_scalar_readout.py|45743|a13fe1105958d7439c609b4d8cf229c0c5c29ac79224c206235a3ebab1e801a6|
+实际临时文件|Bytes|SHA256
+-|-:|-
+geometry_20261116_original64_zero_flux_contracted_finite_trace_flow.mjs|9463|800a1a5f3bed422ecb343284416cc143b8932c498d4e6f5dae788f65087fa1c2
+geometry_20261116_original64_zero_flux_contracted_finite_trace_loader.mjs|11289|fccf2c7c528a377300bba85dad976ae407ed4f0ec141ce1066ce52541ab92f61
+exact_20261116_original64_zero_flux_contracted_finite_trace_tail_base.py|20250|b58896d529b979910d5bcb8955bd2ff8629c0bf3c387476e7b1df314e8311530
+geometry_20261116_zero_flux_contracted_trace_r273_tail_client_hook.mjs|54780|d02da6b8d7bbb4a6ce1a30d3ed55559401e75a312d811258ed671b339de19971
+exact_20261116_zero_flux_contracted_trace_r273_current576_system.py|29325|4197aa0ac5f29a947f753380489797efe2ef8c9c1d5375ca39e80deb1cd90180
+exact_20261116_zero_flux_contracted_trace_r273_current576_chain_qr.py|22065|099a0d2919cb3d3569d827e6d8fa90461d7b67c9fa31a7ead189d9b0476f7dcd
+geometry_20261116_zero_flux_contracted_trace_r273_tail_client.py|20837|2936e1bb32043c9cd7a5487ff4767c5d25cf6ab0d96f3054a0f8bd5911329104
+geometry_20261116_zero_flux_contracted_trace_r273_height_path.py|23989|6f2a0d42921a92689d62b58766152175d91b8fed8850959942d4255b07c6e4ea
+geometry_20261116_six_control_zero_flux_contracted_trace_r273_full112.py|50182|79d174b34c8bd3574db189c727c0fba633f82bca85d09c1b000ee8d56c870dcf
+root_20261116_six_control_zero_flux_contracted_trace_r273_run.py|14904|6cbb2404a314061916d9e6e68ebee77a2bdb1379b86a869b161998bdb13e14dd
+root_20261116_six_control_zero_flux_contracted_trace_r273_scalar_readout.py|45743|a13fe1105958d7439c609b4d8cf229c0c5c29ac79224c206235a3ebab1e801a6
 
 这些视图合计 302827 B。它们保存在主控临时 review 目录和未来 Actions 私有源码目录；这 302827 B 不作为重复源码新增到公开库。
 
@@ -175,24 +175,24 @@ lambda 0.001
 
 原四数学输入、两冻结 ready、历史 `8bd267107cc8710d371f3b62c02986655ac965b0`、全部源恢复和原无 initialCheckpoint 约束不变。不从旧 SHA 构造已清状态，不复用当前 H 的旧响应/J，不把失败场当可续 pair。
 
-|原责任|保持的实际值|
-|---|---|
-|物理/尾 modes|全112|
-|field/native quadrature|2048|
-|每节点物理未知量|338|
-|core 完整未知量/自由高模|112/109|
-|三 active 后增广未知量|453|
-|全 current original rows|129248|
-|全 current stage/penalty node|576/577|
-|完整 shape/state|224/226|
-|原 native|至多32轮、每轮原10档、tol2e−9|
-|原 outer|至多8轮、原17档|
-|原域/RMS/BC/FD门|原实现不变；RMS1e−6、BC1e−11、FD5e−5|
-|原离散容量|max_nodes1200，material_angles=physical_angles4096|
-|R273|eta CLI文字1，2 exact workers，factor容量2GiB|
-|Node|heap6144|
-|高度路径|先真H=0；首正s=1/64，成功增量×2、最大1/4；最多64请求含zero及endpointJ|
-|失败策略|首正H原数学拒绝后停止，不额外反复减半；零/中间请求jacobian=false，endpoint=true，原内部withJ责任保留|
+原责任|保持的实际值
+-|-
+物理/尾 modes|全112
+field/native quadrature|2048
+每节点物理未知量|338
+core 完整未知量/自由高模|112/109
+三 active 后增广未知量|453
+全 current original rows|129248
+全 current stage/penalty node|576/577
+完整 shape/state|224/226
+原 native|至多32轮、每轮原10档、tol2e−9
+原 outer|至多8轮、原17档
+原域/RMS/BC/FD门|原实现不变；RMS1e−6、BC1e−11、FD5e−5
+原离散容量|max_nodes1200，material_angles=physical_angles4096
+R273|eta CLI文字1，2 exact workers，factor容量2GiB
+Node|heap6144
+高度路径|先真H=0；首正s=1/64，成功增量×2、最大1/4；最多64请求含zero及endpointJ
+失败策略|首正H原数学拒绝后停止，不额外反复减半；零/中间请求jacobian=false，endpoint=true，原内部withJ责任保留
 
 新 source-view schema 说明当前不同来源，不能据此削减完整112、224、225、226、338×112及原453/fullDN相关责任。原全 residual、域、merit、trial、finalJ、sensitivity、物理审计仍按原 driver 决定；没有加入低三元达到阈值才允许本实验的额外前门。
 

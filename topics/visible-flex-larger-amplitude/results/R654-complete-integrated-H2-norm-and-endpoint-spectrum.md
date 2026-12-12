@@ -62,13 +62,13 @@ $\frac12h_i+\sum_{\ell>i}h_\ell=S-(s_i+s_{i+1})/2=t_i$，故 (4) 包含非均匀
 
 设固定 lift 宽度 $\ell>0$。仅对实际存在的自由槽定义正对角矩阵 $\mathcal S_r$，其中 $r=0$ 是原 L² 缺陷尺度，$r=2$ 是本次 H² 型尺度：
 
-| 坐标 | $\mathcal S_0$ | $\mathcal S_2$ |
-|---|---:|---:|
-| 自由 core $c_j$ | $\lambda_j^{-2}$ | $\lambda_j^{-2}$ |
-| 自由 $A_{jk}$ | $(\sqrt{w_j}\lambda_k)^{-1}$ | 同左 |
-| 全部 $E_{ik}$ | $(\sqrt{h_i}\lambda_k)^{-1}$ | 同左 |
-| 全部 $D_{ik}$ | $(\sqrt{h_i}\lambda_k)^{-1}$ | $\sqrt{h_i}/\lambda_k$ |
-| $H$ | $\ell$ | $\ell$ |
+坐标|$\mathcal S_0$|$\mathcal S_2$
+-|-:|-:
+自由 core $c_j$|$\lambda_j^{-2}$|$\lambda_j^{-2}$
+自由 $A_{jk}$|$(\sqrt{w_j}\lambda_k)^{-1}$|同左
+全部 $E_{ik}$|$(\sqrt{h_i}\lambda_k)^{-1}$|同左
+全部 $D_{ik}$|$(\sqrt{h_i}\lambda_k)^{-1}$|$\sqrt{h_i}/\lambda_k$
+$H$|$\ell$|$\ell$
 
 H² 尺度恰是把原 D 尺度乘以各自的 $h_i$，没有删除自由度。坐标范数为
 
@@ -349,14 +349,14 @@ $$
 
 原完整实现是 [DoubleIntegrated 源码](../notes/2026-11-17-parallel-root-fullclosed-integrated-coordinates.py)，SHA-256 `d429d68baded58908454e49f4bfdf8e43ce9d3f857ed666eafa95c1c366462db`，Git blob `f4effeb788f156c7fdc2e260db54b06a91f976e1`；此前的完整坐标说明见[原证明](../notes/2026-11-17-parallel-root-fullclosed-double-integrated-coordinates.md)。本次检查的对应关系为：
 
-| 原方法或数据 | 本文中的完整对象 |
-|---|---|
-| `_parts` 的 A0 水平槽、内部 A、全部 E/D | 第 1 节真实自由槽；A0Z、末端 A 固定零 |
-| `w`, `v`, `t` | (3) 的非均匀权，含两个端点的半胞项 |
-| `raw`, `inverse` | 完整递推 (2) 及真实缺陷 (1) |
-| `endpoint`, `endpoint_transpose` | (4) 的 B、Bᵀ；仿射 offset 独立 |
-| `_gram_blocks` | (12) 加 (17)，自由 core R/T 为 4×4，其余为 2×2 |
-| `project`, `lift`, `pullback`, `repair` | (21)、(22)、(24)；lift/pullback 内已含尺度 |
+原方法或数据|本文中的完整对象
+-|-
+`_parts` 的 A0 水平槽、内部 A、全部 E/D|第 1 节真实自由槽；A0Z、末端 A 固定零
+`w`, `v`, `t`|(3) 的非均匀权，含两个端点的半胞项
+`raw`, `inverse`|完整递推 (2) 及真实缺陷 (1)
+`endpoint`, `endpoint_transpose`|(4) 的 B、Bᵀ；仿射 offset 独立
+`_gram_blocks`|(12) 加 (17)，自由 core R/T 为 4×4，其余为 2×2
+`project`, `lift`, `pullback`, `repair`|(21)、(22)、(24)；lift/pullback 内已含尺度
 
 原 [L² 尺度 helper](../scripts/integrated_l2_scale_20261120.py) 的 SHA-256 为 `ff147637f4d5ebc52700e0ee58ba168374fb86ff72f641ae004ba67e2eb5c560`，准确实现表中 $\mathcal S_0$。[本次 H² LM 源](../scripts/resume_20261120/fullclosed_integrated_h2_lm.py) 的 SHA-256 为 `861a9de1a1ae9859cae0adcc813de3f4f76d656c7f9e48821b3069ec483f02c6`；它只把该尺度向量的完整 D 分段逐胞乘 h，得到 $\mathcal S_2$，并在相同范数中白化粗列。
 

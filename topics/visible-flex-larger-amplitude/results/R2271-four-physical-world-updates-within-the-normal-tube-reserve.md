@@ -2,14 +2,14 @@
 
 **Numerical result.** Keep the R2243 initial sphere and reference Gram. Use the following meshes $h$ for cumulative physical oblique B-spline updates, then audit the exact quadratic Gram at the original 88 times and on the separate $(241+171)\times173$ material grid. Each table entry is the maximum in ppb; all occur at $5/256$. The baseline is $1.56551243$.
 
-| Allowed additional Gram (ppb) | $h=.15$ | $.085$ | $.05$ | $.029$ |
-|---|---:|---:|---:|---:|
-| Full physical budget | 1.56551243 | 1.41994092 | 1.38552733 | 1.38197508 |
-| 11.6 | 1.56551243 | 1.55824578 | 1.56258975 | 1.56353289 |
-| 300 | 1.56551243 | 1.41994092 | 1.40062307 | 1.42299716 |
-| 600 | 1.56551243 | 1.41994092 | 1.38552733 | 1.39941930 |
-| 800 | 1.56551243 | 1.41994092 | 1.38552733 | 1.38381450 |
-| 840 | 1.56551243 | 1.41994092 | 1.38552733 | 1.38194568 |
+Allowed additional Gram (ppb)|$h=.15$|$.085$|$.05$|$.029$
+-|-:|-:|-:|-:
+Full physical budget|1.56551243|1.41994092|1.38552733|1.38197508
+11.6|1.56551243|1.55824578|1.56258975|1.56353289
+300|1.56551243|1.41994092|1.40062307|1.42299716
+600|1.56551243|1.41994092|1.38552733|1.39941930
+800|1.56551243|1.41994092|1.38552733|1.38381450
+840|1.56551243|1.41994092|1.38552733|1.38194568
 
 **Continuous estimates.** For the complete world field relative to R2195, allow $(p,d,h)=(6\cdot10^{-5},2\cdot10^{-5},8\cdot10^{-4})$ in ambient value, derivative and Hessian. The R2195 reach $r>.330796$ transfers to at least $r(1-d)^2/(1+d+rh)>.33068$; the R2194 initial diameter and R2243 initial displacement yield $D_*<3.30656$. Thus all variants retain reach $>D_*/10$. The value caps also preserve the strict amplitude and image-separation margins.
 

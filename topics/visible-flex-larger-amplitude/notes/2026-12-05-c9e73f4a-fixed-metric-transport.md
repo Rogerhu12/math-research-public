@@ -20,12 +20,12 @@ Astra-larger-c9e73f4a-20261205。未完成。本文记录实际固定g伴随求�
 
 完整源码：
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|computations/c9e73f4a_material_companion.py|3253|0360c23f0903cea3d83ba654da6ad03ab9b556b58d989ea6b71ddb52908a9696|
-|computations/c9e73f4a_transport_parent.py|2426|2c0bbac851ab15d9d401a31ad4a567fd45e80b9795a14b0261e3c829615f960d|
-|computations/c9e73f4a_transport_solve.py|8036|b3cf64ccc98f90c94771ddabe642edaa5148a193d1f36bb91b32d638c46b3491|
-|computations/c9e73f4a_first_gram.py|28934|1bdf17773f837fff2da7a3a7a7bd53c0e3ea939a5d57fbcd56e70da013912969|
+文件|bytes|SHA256
+-|-:|-
+computations/c9e73f4a_material_companion.py|3253|0360c23f0903cea3d83ba654da6ad03ab9b556b58d989ea6b71ddb52908a9696
+computations/c9e73f4a_transport_parent.py|2426|2c0bbac851ab15d9d401a31ad4a567fd45e80b9795a14b0261e3c829615f960d
+computations/c9e73f4a_transport_solve.py|8036|b3cf64ccc98f90c94771ddabe642edaa5148a193d1f36bb91b32d638c46b3491
+computations/c9e73f4a_first_gram.py|28934|1bdf17773f837fff2da7a3a7a7bd53c0e3ea939a5d57fbcd56e70da013912969
 
 first_gram.py仅在Bank中增加127B伴随hook；原接口不带transport时逐字沿旧计算。父实际归一化谱转换及新正宽芯都保持。主代理整读完整新源和工作流、核唯一127B差异，并检查所有新Python语法。正式接受值和最终身份已在下文登记；仍未完成收敛。
 
@@ -38,36 +38,36 @@ first_gram.py仅在Bank中增加127B伴随hook；原接口不带transport时逐�
 
 [47462135764/job145489990687](https://github.com/Rogerhu12/math-research-public/actions/runs/47462135764/job/145489990687)，源60bb78e28892f52b8d27ec4182e2af07d0546dc5，于2026-12-05 02:03:12 UTC completed/success。artifact15908965704，452536B，ZIP SHA256 371e3667e505634bbac64da83bd062443a3529ae55bf5f5c8a7f9a0882239cda。根完整取得91380字符正式日志，整读42科学行及全部输出SHA，核全部实数有限。第一锥status=Solved，其余为AlmostSolved；它们仅供试方向，真实接受仍由非线性全调查及几何防护决定，不能用近解状态宣称锥的最终误差界已付。
 
-|阶段/步|实际接受α|实际调查峰|
-|---|---:|---:|
-|transport/1|0.65|0.00420539728675873|
-|transport/2|0.38|0.004063292913378055|
-|transport/3|0.2|0.004024892509585227|
-|transport/4|0.2|0.0040015471716276976|
-|transport/5|0.04|0.003998332200967418|
-|enriched/1|0.2|0.0039602649808499115|
-|enriched/2|0.2|0.003933141471987477|
-|enriched/3|0.2|0.003909756292527554|
+阶段/步|实际接受α|实际调查峰
+-|-:|-:
+transport/1|0.65|0.00420539728675873
+transport/2|0.38|0.004063292913378055
+transport/3|0.2|0.004024892509585227
+transport/4|0.2|0.0040015471716276976
+transport/5|0.04|0.003998332200967418
+enriched/1|0.2|0.0039602649808499115
+enriched/2|0.2|0.003933141471987477
+enriched/3|0.2|0.003909756292527554
 
 角模8→10时真实材料六jet最大差2.22044605e−16、Gram差5.74627152e−16，物理世界与目标完全保留。末态4880×253、1841导引站峰.003909756292527554；独立4886×253错位峰.0039111630088214605、RMS .0023593610730922258，最小有限Jac .6739863016090352、v_t .7003624971636357、角导 .8090808861071627。8个材料起点×24相位共192个有限case峰.003852001353640996，固定目标协变误差3.35412339e−12。连续g的129片/903正叶|Kg|<14核保持；这些有限图/相位数不支付全材料Jac或整域1e−6。
 
 原有限几何报告Dsample2.569973676653803、κDsample9.998922400361659、有限法弦比.10004782405632495，**以下连续核发现真实窄峰，这个末态不满足10%厚度**。约.00391不是一个合格最终解。完整SHA256：
 
-|工件成员|SHA256|
-|---|---|
-|states/material-transport.json|14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7|
-|transport.jsonl|203581f9169114196ebcdb82e6c2a622a847fef31a6506697f942d67d469de58|
-|states/state-model.json|3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727|
-|states/enriched3.json|414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49|
-|states/transport-final.json|414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49|
-|states/transport5.json|454f857d149312528bf7541e46b405d62cf2b73318db217faa485cfdc92f59c0|
-|states/enriched1.json|646b81a3cb3b0d71bcb4027d083f82e43837faec09b0eafbd888c5a7607e06fc|
-|states/transport3.json|6e0abfa49fc5bcf09f482f955f9aa5ae14f6e7ba71833f8d8b8f857a5ecfcca9|
-|states/transport2.json|8edde103dcc6f9738d704bf3189fc64652ef6e81cceeaf82f297278618bec2a6|
-|states/transport4.json|91333e83aa3a79a9f0129983c29afe34e64def78fe797fee9d6b8b881e74f7a2|
-|states/enriched2.json|973d8f660d2700dcaafe7c50adca4bc30288174ba1a131b3ef4c71f9c2502277|
-|states/transport1.json|97d0c5afed1701742425f159c82937df1ac2cff539f1b1cdc195a74a08684a91|
-|inputs.json|ec2da037196daf1536423028b988cbcf7e96033840f1bade6db932aec5f579cd|
+工件成员|SHA256
+-|-
+states/material-transport.json|14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7
+transport.jsonl|203581f9169114196ebcdb82e6c2a622a847fef31a6506697f942d67d469de58
+states/state-model.json|3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727
+states/enriched3.json|414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49
+states/transport-final.json|414c60ed47dd3900cf06860ba9149384f3603ab098726ae854e07ab6109f6a49
+states/transport5.json|454f857d149312528bf7541e46b405d62cf2b73318db217faa485cfdc92f59c0
+states/enriched1.json|646b81a3cb3b0d71bcb4027d083f82e43837faec09b0eafbd888c5a7607e06fc
+states/transport3.json|6e0abfa49fc5bcf09f482f955f9aa5ae14f6e7ba71833f8d8b8f857a5ecfcca9
+states/transport2.json|8edde103dcc6f9738d704bf3189fc64652ef6e81cceeaf82f297278618bec2a6
+states/transport4.json|91333e83aa3a79a9f0129983c29afe34e64def78fe797fee9d6b8b881e74f7a2
+states/enriched2.json|973d8f660d2700dcaafe7c50adca4bc30288174ba1a131b3ef4c71f9c2502277
+states/transport1.json|97d0c5afed1701742425f159c82937df1ac2cff539f1b1cdc195a74a08684a91
+inputs.json|ec2da037196daf1536423028b988cbcf7e96033840f1bade6db932aec5f579cd
 
 ## 同一414c末世界的严格曲率反证
 
@@ -95,17 +95,17 @@ $$
 
 先复原原1841站调查并作4次真实纠正，再材料10→12增模，并在同一g再2次真实步。非法厚度的414c只作为中间父，所有接受须真实调查Gram下降、κDsample≤9.99996、材料见证和法弦防护；最终新世界另付连续几何。完整新增源如下，shared true_core_joint只增加351B可选strategy/逐结检查hook，不设策略时旧算法逐字不变。
 
-|computations文件|bytes|SHA256|
-|---|---:|---|
-|c9e73f4a_shape_integrals.py|2403|39b69c54486b6fba2472f34eda9ccb6e065148a15c09fae2e0933adfac438f10|
-|c9e73f4a_physical_hierarchy.py|3469|32e9ac0ae754f8aced9dc211c187624bf29e14cacf308a00b3a77d24294f4f07|
-|c9e73f4a_boundary_forcing.py|4739|9eb03976cfcc4c89c60fc3e497f8015d40fb163dfe53473590b4c32bf8b6a633|
-|c9e73f4a_boundary_tractions.py|3423|1cc7e186a25bcfd54f37d33ea917b48ea930a4e6eb05e7d79afa340a2576d7c2|
-|c9e73f4a_hierarchical_step.py|6427|283151b306eac6e8495b420f2a696eae29050cb70c38284b3a065f2be0157598|
-|c9e73f4a_wide_continuation.py|4242|d416387354ed054ea0393f79e04579b139543d0a86635be63845a74322cf3ed2|
-|c9e73f4a_true_core_joint.py|10815|41c4d3b058b47b9f861c6d9420e8317af6a3b84605bcc4bc622a04e319b87337|
-|c9e73f4a_refined_packet.py|7281|6624c7003c22bf5d9b6d63c6a3b6b1cee9d4850c3a188e0210fca82954a56425|
-|c9e73f4a_refined_bound.cpp|8218|e6eb76348bf58921b94cf52f4c00892f45d2f048f25e69a8bbb3af115cd4def0|
+computations文件|bytes|SHA256
+-|-:|-
+c9e73f4a_shape_integrals.py|2403|39b69c54486b6fba2472f34eda9ccb6e065148a15c09fae2e0933adfac438f10
+c9e73f4a_physical_hierarchy.py|3469|32e9ac0ae754f8aced9dc211c187624bf29e14cacf308a00b3a77d24294f4f07
+c9e73f4a_boundary_forcing.py|4739|9eb03976cfcc4c89c60fc3e497f8015d40fb163dfe53473590b4c32bf8b6a633
+c9e73f4a_boundary_tractions.py|3423|1cc7e186a25bcfd54f37d33ea917b48ea930a4e6eb05e7d79afa340a2576d7c2
+c9e73f4a_hierarchical_step.py|6427|283151b306eac6e8495b420f2a696eae29050cb70c38284b3a065f2be0157598
+c9e73f4a_wide_continuation.py|4242|d416387354ed054ea0393f79e04579b139543d0a86635be63845a74322cf3ed2
+c9e73f4a_true_core_joint.py|10815|41c4d3b058b47b9f861c6d9420e8317af6a3b84605bcc4bc622a04e319b87337
+c9e73f4a_refined_packet.py|7281|6624c7003c22bf5d9b6d63c6a3b6b1cee9d4850c3a188e0210fca82954a56425
+c9e73f4a_refined_bound.cpp|8218|e6eb76348bf58921b94cf52f4c00892f45d2f048f25e69a8bbb3af115cd4def0
 
 工作流visible-larger-c9e73f4a-wide-shoulder.yml（6393B，c6ab35ac3ad57c5f52920269a4177dfb035752c51daa56d95cf80699c18b2abf）和visible-larger-c9e73f4a-transport-geometry.yml（8263B，05f232bf57f9601fa8620d5bf9361d83f3035b9b03ce50e92d1521866bf77b38）分别运行新真实纠正和已定位的严格失败复现；完整路径均在.github/workflows。实际依赖固定为父NumPy2.3.5/SciPy1.18.1/OSQP1.1.3及Clarabel0.11.1。旧两工作流只按本提交标记跳过冷重跑，其原输入与入口保持。根全文审新增源/工作流及仅两处shared hook，核全部真实父身份；正式新结果继续收取。
 
@@ -114,25 +114,25 @@ $$
 
 The failed414c thickness proof was reproduced by [47467668780/job145508392194](https://github.com/Rogerhu12/math-research-public/actions/runs/47467668780/job/145508392194), sourceab2a38c65f30418cacf0005dc19d44710857fbaf. Artifact15908884752 is1173364B, ZIP SHA25654538fc73d8a57e03b2fbbe80f9c7c91390915c4efa62d9390b18709031df69d. All152 diameter pieces passed (40578 tested,39745 leaves,depth7), giving2.56996<D<2.57000. The strict negative curvature pencils have upper bounds−3.1576358185623499e−16 at cutoff3.89112807 and−5.6479521747550687e−13 at10/2.56996. They independently reproduce D max|κ|−10>108736943/2500000000000. The exclusion concerns that complete414c state only.
 
-|formal failure output|SHA256|
-|---|---|
-|physical.packet|2065f87ffc516746ba67178bb580c744abf7bcf5e00ecf6ff7aeb3e324beaa23|
-|point.log|3b3e1ae8ce5a2a0a0247b485cc49f7507c303f027047f806291fd847c4263a4c|
-|inputs.json|5070c2affed93d20e30ca04a3092c7f54ab09351f94c6f794e373c0e9a4cce82|
-|packet.json|632e393ff5322fb1330f2b218e10e203a7bcfe8edd27b7f6bf0d48a04c653d03|
-|diameter.log|afa0d624c6b5a89eeea279ca2056c4e5d6e9db93c9a34fa3e03310ad09e359eb|
-|verified.json|ef2d6f3a039459bf8f7504d527e241ac0b800ef559a0b894a5f6c44915d44524|
+formal failure output|SHA256
+-|-
+physical.packet|2065f87ffc516746ba67178bb580c744abf7bcf5e00ecf6ff7aeb3e324beaa23
+point.log|3b3e1ae8ce5a2a0a0247b485cc49f7507c303f027047f806291fd847c4263a4c
+inputs.json|5070c2affed93d20e30ca04a3092c7f54ab09351f94c6f794e373c0e9a4cce82
+packet.json|632e393ff5322fb1330f2b218e10e203a7bcfe8edd27b7f6bf0d48a04c653d03
+diameter.log|afa0d624c6b5a89eeea279ca2056c4e5d6e9db93c9a34fa3e03310ad09e359eb
+verified.json|ef2d6f3a039459bf8f7504d527e241ac0b800ef559a0b894a5f6c44915d44524
 
 The distinct wide-shoulder continuation completed in [47467668839/job145508392626](https://github.com/Rogerhu12/math-research-public/actions/runs/47467668839/job/145508392626), at the same sourceab2. Artifact15910807668 is409008B, ZIP SHA2561224aebc7c500bf89ccc515ab16fbf524764901399ade03a40b4820f44b0fa35. The root read all35 scientific rows and all11 output hashes. It preserves the full58e target,7add anchor and original nonzero14845 carrier. Six actual accepted steps were:
 
-|stage|accepted multiplier|finite fixed-g spectral peak|complete state SHA256|
-|---|---:|---:|---|
-|wide 1|0.04|0.003907905256616592|c43082e995cb2a30afe35e13f3b70c5f88538274ff6764576588560d28afedb2|
-|wide 2|0.04|0.0039071525750029815|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25|
-|wide 3|0.04|0.0039061041311097187|ca2d4cb082632f0e3c63f1792431de1e399cc47fe4ea20bca527879710849b9e|
-|wide 4|0.1|0.003904464743621982|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c|
-|wide-refined 1|0.04|0.0038994956885983843|042b593906972e0358815f02236a3a7dae45ebda97dafed5b6ab585db30ffb12|
-|wide-refined 2|0.2|0.0038812803557163756|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f|
+stage|accepted multiplier|finite fixed-g spectral peak|complete state SHA256
+-|-:|-:|-
+wide 1|0.04|0.003907905256616592|c43082e995cb2a30afe35e13f3b70c5f88538274ff6764576588560d28afedb2
+wide 2|0.04|0.0039071525750029815|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25
+wide 3|0.04|0.0039061041311097187|ca2d4cb082632f0e3c63f1792431de1e399cc47fe4ea20bca527879710849b9e
+wide 4|0.1|0.003904464743621982|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c
+wide-refined 1|0.04|0.0038994956885983843|042b593906972e0358815f02236a3a7dae45ebda97dafed5b6ab585db30ffb12
+wide-refined 2|0.2|0.0038812803557163756|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f
 
 The actual10→12 material enrichment copied all six jets within2.220446049250313e−16 and changed the Gram readout by6.096739866429113e−16. It retained the identical physical object and target before taking two further physical steps. Both final4880/4886×253 surveys peak at(.2284090909090909,0), with .0038812803557163756, and sampled Jacobian minimum .6741847167203571. The192 physical phase cases give .003807699415839045, target covariance1.8399974617492286e−12. These final survey peaks already convert each physical-normalized eigenvalue λ to abs(λ/(1+λ)), so are target-g relative scores, not raw conic epigraphs.
 
@@ -140,19 +140,19 @@ The final finite geometry readout was Dsample2.5692389464298633, κDsample9.9994
 
 Each of the six cut-exchange solves reached its20-round cap while still discovering87–102 geometric rows near its final rounds. Their final whole-work predictions .00404–.00463 were above their active epigraphs; the first returned Solved and the next five AlmostSolved. These are finite linearized solve statuses. They are not certificates of a converged whole-domain minimax solution. The original side constraints, physical candidate line searches and changed peak locations explain the small accepted multipliers. The new route adds independent Cartesian directions and continues from the real2396 state.
 
-|complete wide output|SHA256|
-|---|---|
-|states/wide-refined1.json|042b593906972e0358815f02236a3a7dae45ebda97dafed5b6ab585db30ffb12|
-|states/material-transport.json|14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7|
-|states/wide-final.json|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f|
-|states/wide-refined2.json|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f|
-|states/state-model.json|3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727|
-|inputs.json|586e170039518a51e967b2d81bb70ea5c6aa9525952a0535714b28a702b025e8|
-|states/wide1.json|c43082e995cb2a30afe35e13f3b70c5f88538274ff6764576588560d28afedb2|
-|states/wide3.json|ca2d4cb082632f0e3c63f1792431de1e399cc47fe4ea20bca527879710849b9e|
-|wide.jsonl|dcebcd1d83cf58e4f40ce6745fddeea9c66ef3c421789bf51dce5803c165a8b4|
-|states/wide2.json|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25|
-|states/wide4.json|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c|
+complete wide output|SHA256
+-|-
+states/wide-refined1.json|042b593906972e0358815f02236a3a7dae45ebda97dafed5b6ab585db30ffb12
+states/material-transport.json|14845cc8b23487bfa6d81c200343b61fd450377dca737b59e6fd8939ea0652d7
+states/wide-final.json|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f
+states/wide-refined2.json|2396da47dba8eba60c2ab6ca752fd7c8f18b5a159e8d1d80b24c203e0463334f
+states/state-model.json|3f64e99b4daeb7a21111dbb6e5ee0817c8f65648a9ee190d9790925d33fb0727
+inputs.json|586e170039518a51e967b2d81bb70ea5c6aa9525952a0535714b28a702b025e8
+states/wide1.json|c43082e995cb2a30afe35e13f3b70c5f88538274ff6764576588560d28afedb2
+states/wide3.json|ca2d4cb082632f0e3c63f1792431de1e399cc47fe4ea20bca527879710849b9e
+wide.jsonl|dcebcd1d83cf58e4f40ce6745fddeea9c66ef3c421789bf51dce5803c165a8b4
+states/wide2.json|e1ffe8b67cc4a64e94082be2d74192ac57b6f9d018d6cff61554611600e99e25
+states/wide4.json|e46a0c2d1bcb08829f9afa3275ec6f0443ec08eb45bab855b00ef50b6cf0e28c
 
 ## Actual cancellation of the earlier five-hour phase-cone job
 
