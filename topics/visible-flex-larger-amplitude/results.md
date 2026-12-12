@@ -19,3 +19,5 @@
 - [R2946](results/R2946-twelve-poses-and-degree-sixteen.md) R2698 的同一度量上，十二个整球合格钟不动，全时真实最大值按 1、2、4、8、16 次连续严格下降。第 8 档另换有理插值可达全时 <183 ppb。
 
 - [R2950](results/R2950-continuous-first-five-twelfths.md) B 的真实初段 [0,5/12] 已全时 reach>.3307；十二钟改初面的末两路在这一段只余 81/256 的开支撑。
+
+- [R2954](results/R2954-free-normals-by-dual-inequalities.md) 原 R2151 不必冻结新法向。全时存在性的一个充分条件仅需核范数积分；反例在归一化后曲率乘数总量 <4×10⁻⁶，且与原极标架配对的亏损 <8.68×10⁻⁹。
