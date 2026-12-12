@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1564f9df6fd589534be263aa7a5878cd0161f13a
+最近读过的提交：07005b01c61f7396993cb39f84b2fbc3d423eba4
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2509：All-depth fixed-level contractions and separation of the unary residues without raising the level
-
-任意 $m,\ p^m\mid q+1$，一辅助的完整 Hilbert 导数按一元变量 $n\bmod p$ 的正负对可逐一分离，仍只用与 $p,q,m$ 无关的固定水平。以次数 $c p^M$ 逼近零并用有限 Weil 商在模 $p^m$ 下降，精确保留每个同余块的高位。任一非零即整个通常主部有限。[完整证明](results/R2509-all-depth-fixed-level-contractions-and-separation-of-the-unary-residues-without-raising-the-level.md)。
-
 ### R2510：Unit Heegner derivative norms on cyclic groups of unbounded study-prime power order at one fixed split ideal prime
 
 固定容许 $p,m,q,r$，每个充分大 $a$ 在极大域实现阶 $2p^a$ 的素理想类及固定分歧群，完整 $p^a$ 子群真双导迹和平移读数成指定单位矩阵，给 $n2^{b+1}p^a$ 个饱和独立点。循环素数可固定为七。完整补迹未控。[完整证明](results/R2510-unit-heegner-derivative-norms-on-cyclic-groups-of-unbounded-study-prime-power-order-at-one-fixed-split-ideal-prime.md)。
+
+### R2511：A single exterior prime reads the height-normalized original ordinary derivative with an effective precision budget
+
+固定标定真整商 $U_r=D_r/(L(\log_r\Gamma)/\log_r(1+r))$ 有 $2v_r(U_r)=t_r$，含无限。一枚外部分裂素数同时用 CM 模点及 $\Gamma$ 与主单位读 $U_r\bmod r^n$，额外精度 $O(r^{12}(1+\log r)^7)$，有限研究窗可共用。[完整证明](results/R2511-a-single-exterior-prime-reads-the-height-normalized-original-ordinary-derivative-with-an-effective-precision-budget.md)。
