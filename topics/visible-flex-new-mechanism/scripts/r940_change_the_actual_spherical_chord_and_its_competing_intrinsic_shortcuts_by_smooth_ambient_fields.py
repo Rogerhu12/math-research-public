@@ -111,10 +111,77 @@ def report(rows):
                 scale=scale,offset=q,links=len(path)-1)
 
 
+
+def actual_cone_test(model, cfg, out):
+    """Pointwise necessity and available gain for two true asymptotic covector squares."""
+    directions,weight=old.lat.loop.joint.quad(cfg['cone_order'])
+    clocks=np.linspace(0,1,cfg['cone_times'])
+    G=[]; forms=[]
+    for t in clocks:
+        sample=tangent_sample(model,float(t),directions,weight)
+        jac=bank.frame(model,float(t),directions)[1]
+        g=jac.transpose(0,2,1)@jac
+        L=np.linalg.cholesky(g)
+        G.append(g); forms.append(L@sample[4]@L.transpose(0,2,1))
+    base=np.linalg.inv(np.linalg.cholesky(G[0]))
+    grams=base[None]@np.asarray(G)@base.transpose(0,2,1)[None]
+    form=base[None]@np.asarray(forms)@base.transpose(0,2,1)[None]
+    ang=np.arange(20)*np.pi/20
+    rays=np.array([np.cos(ang),np.sin(ang)]).T
+    Hr=np.column_stack([rays[:,0]**2,2*rays[:,0]*rays[:,1],rays[:,1]**2])
+    samples=[]; coefficients=[]
+    for p in range(len(directions)):
+        tensors=grams[:,p,:,:]
+        basis=np.zeros((len(clocks),2,2,2))
+        hyper=np.zeros(len(clocks),bool)
+        for i,B in enumerate(form[:,p]):
+            val,e=np.linalg.eigh(B)
+            if min(-val[0],val[1])<.01:
+                continue
+            hyper[i]=True
+            for sign,j in [(-1,0),(1,1)]:
+                v=e[:,1]*np.sqrt(val[1])+sign*e[:,0]*np.sqrt(-val[0])
+                v=v/np.linalg.norm(v)
+                basis[i,j]=np.outer(v,v)
+        M=np.zeros((len(clocks)*len(rays),4+2*len(clocks)))
+        rhs=[]
+        for i,g in enumerate(tensors):
+            sl=slice(i*len(rays),(i+1)*len(rays))
+            M[sl,:3]=-Hr
+            M[sl,4+2*i:6+2*i]=np.einsum('ri,jik,rk->rj',rays,basis[i],rays)
+            rhs.extend(np.einsum('ri,ij,rj->r',rays,g,rays))
+        M=np.vstack([M,-M]);M[:,3]=-1
+        b=np.r_[-np.asarray(rhs),rhs]
+        costs=[]; fits=[]
+        for cap in cfg['cone_caps']:
+            bounds=[(None,None)]*3+[(0,None)]+[(0,cap if hyper[i] else 0.) for i in range(len(clocks)) for j in range(2)]
+            lp=linprog(np.eye(1,len(bounds),3)[0],A_ub=M,b_ub=b,bounds=bounds,method='highs')
+            if not lp.success:raise RuntimeError(('pointwise true cone',p,lp.message))
+            h=np.array([[lp.x[0],lp.x[1]],[lp.x[1],lp.x[2]]])
+            if np.linalg.eigvalsh(h)[0]<=0:raise RuntimeError(('indefinite static center',p))
+            c=lp.x[4:].reshape(len(clocks),2)
+            diff=tensors+np.einsum('tj,tjab->tab',c,basis)-h[None]
+            costs.append([lp.x[3],np.max(abs(np.linalg.eigvalsh(diff)))])
+            fits.append(lp.x)
+        samples.append([int(hyper.sum()),*np.ravel(costs)])
+        coefficients.append(fits)
+    samples=np.asarray(samples)
+    w=weight/np.sum(weight)
+    for j,cap in enumerate(cfg['cone_caps']):
+        basecost=samples[:,2]
+        this=samples[:,2+2*j]
+        print('TRUE MULTI-POSE ASYMPTOTIC-SQUARE CONES',cap,'sites',len(w),'hyper sites',np.sum(samples[:,0]>0),
+              'whole maximum',np.max(this),'weighted mean',w@this,'max gain',np.max(basecost-this),
+              'material solid angle fraction above 1 percent gain',w@(this<.99*basecost),flush=True)
+    np.savez_compressed(out/'simultaneous-actual-asymptotic-cones.npz',marks=directions,weights=weight,
+                        times=clocks,grams=grams,secondforms=form,pointwise=samples,solutions=coefficients)
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text())
     root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     model=old.Actual(root,cfg)
+    actual_cone_test(model,cfg,out)
     saved=np.load(next(root.rglob('exhaustive-newly-matched-physical-sphere-chords.npz')))
     fine=saved['fine']
     # The no-allowance initial/terminal contraction rows in the actual saved fine audit.
@@ -176,7 +243,10 @@ def main():
             # Global, all-world invertibility margin for every intermediate ambient deformation.
             if np.linalg.norm(trial,axis=1).sum()*np.exp(-.5)/width>.84:
                 continue
-            new=evaluate(trial)
+            try:
+                new=evaluate(trial)
+            except (ValueError,np.linalg.LinAlgError):
+                continue
             if new[2].max()<1 and new[3].min()>.02 and score(new)>score(rows)+1e-7:
                 if keep is None or score(new)>keep[0]:
                     keep=(score(new),trial,new,ratio)
