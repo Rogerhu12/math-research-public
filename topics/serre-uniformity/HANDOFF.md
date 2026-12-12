@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：912ade4a7e3b28e93254ce005e5c83e32f0c0b73。
+最近读过 README 的提交：23003e23211d9b0fba5a0789d20dcc5a48d958e5。
 
 ## 近期已证明
+
+- [**R2119-a-common-tate-normalization-and-simultaneous-ray-orders-on-the-odd-side**](results/R2119-a-common-tate-normalization-and-simultaneous-ray-orders-on-the-odd-side.md) 已证明。在实际 K(μ_p) 最大实子域的奇角各层，统一配对根和 Tate 根可精确消掉坐标差的首单位。所有余下共轭方向的射线类群直积中，极点理想比共同生成群的阶仍整除同一个 Δ_m，不按模数数目重复支付。
 
 - [**R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders**](results/R2119-the-odd-pole-ideal-with-the-exact-multiplicities-and-simultaneous-class-orders.md) 已证明。非整点在 K(μ_p) 的最大实子域内，可对每个极点统一选一处上方素理想。保留实际重数 −v_q(j)/p 后，其乘积在 ω ε_K 整 p 进类群分量严格为零。所有奇角子域上相反理想的共轭生成群阶同时整除只由 p 与子域次数决定的显式整数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-reflection-parity-and-even-elementary-divisors-in-the-mixed-class-module**](results/R2119-reflection-parity-and-even-elementary-divisors-in-the-mixed-class-module.md) 已证明。混合类群的最小关系阵可取反射不变系数。纯反圆分特化的每一个初等因子赋值皆偶；混合时直到显式阈值前亦然。相应类数下界从 r(1+(p+1)(p^{h−1}−1)/(p−1)) 加强到 r(1+(p+2)(p^{h−1}−1)/(p−1))。
 
-- [**R2119-one-shallow-prime-interpolates-all-projected-divisors-and-finite-local-data**](results/R2119-one-shallow-prime-interpolates-all-projected-divisors-and-finite-local-data.md) 已证明。任意有限组同一 K 的惰性 p，给定所有有限处相容单位及本地规范，可由同一个浅极点同时实现全部首层根式、指定射线余数及投影除子。分裂、惰性任选，还能在各有限分点层及阿贝尔域指定恒等或复共轭。无类数假设。
-
 ## 当前缺口和工作文件
 
-这把非整点的真实重数接入全局类群，仍允许一切投影均主化。需要保留这些主元在本身素点的完整同余与实对数。
+这仍是必要条件。要从有限同余推进到排除，需把主元的实大小与全部极点的高精度及同一标记联立。
 
-把奇角除子算子与同一点的实对数矩阵联立，研究不依赖极点位置的精确射线条件。
+用 Fourier 逆算子孤立单个方向的主除子，比较恢复的单位与阿基米德误差及各地 Tate 项。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
