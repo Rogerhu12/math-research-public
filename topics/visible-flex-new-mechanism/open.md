@@ -10,6 +10,8 @@
 
 ## A root　同一真实闭球上的两向度量
 
+[固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。
+
 [前序构造、障碍和各个真实输入](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)。整时直弦、面积族和五姿联解是不同的物形，不拼用证书。
 
 [肩峰修复后的整时球](results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md) 同一固定g全域谱<.00454，2594094叶0余，D₀<2.98524、整时管≥.29855、临末同刻双签。继续新中心及加密。 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。

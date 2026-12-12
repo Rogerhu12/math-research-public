@@ -334,3 +334,19 @@ Use [script](https://github.com/Rogerhu12/math-research-public/blob/0a6f201a01c5
 |0.00235|28|48848|0.00224910882|0.00228014124|0.990235888|
 
 For the first choice the lattice numerators are 0, 10, 41, 101, 147, 190, 220, 250, 285, 318, 351, 383, 414, 443, 471, 498, 526, 555, 583, 612, 641, 670, 700, 732, 763, 794, 827, 862, 897, 932, 967, 1007, 1052, 1080. The smallest sampled divided vertical and cylindrical margins exceed .07261 and .12050, respectively. The maximum initial radius on that grid is below 1.493553. The grid maximum of the five middle loss tests occurs on the short first-shoulder portion at time .08199074. A full interval enclosure is needed to use this as a whole-sphere result. This changes the time path without changing the central tensor.
+
+## A quadratic spline through the two fixed boundary controls of the walked disks
+
+**Numerical evidence.** Use [script](https://github.com/Rogerhu12/math-research-public/blob/00f808e7c387cd9a0c5ea7f025197e105774e695/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/00f808e7c387cd9a0c5ea7f025197e105774e695/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48910442672. Input annulus/bridge.npz SHA-256 8a4dfad31301c1f5df0c6820574adf7c827dd2c770a4bbb405b9a911d9dd706c from archive 16585764809 SHA-256 193d4728766af2ad466d3c5385554bd965be0180096aba0d0d9bc5708311116d. Output archive 16591080207 SHA-256 72419ab96fb94554fabc456cb41413a56848f9cd2177ba8d82900396a14f6523. string-0.npz SHA-256 c03bf5d372f7c1938c1ccff499da0413adcef590d7e8b10dbe5d3add1dd35284, string-1.npz SHA-256 bdaa16519d3cb47c27d5a1859d8a1ed742a6b81de78b2786ca1a3a2137f6a6c8. 
+
+On the half path hold the initial and middle controls from the walked disks and the entire central comparison tensor. Use a clamped quadratic spline in the parameter vectors on 21 intervals. The 21 inner controls, each with 1,837 coordinates, are now free together. Rebuild the actual geometry and its derivatives at each observation. The Gauss–Newton matrix has block half-bandwidth two since at most three consecutive controls enter at any time. The worst of the four best relative directional tests was 1.72340210e-9. The focal column uses radius 0.29872. Counts include reflection.
+
+|stage|times|peak relative Gram|time|focal ratio|vertical margin|cylindrical margin|
+|---|---:|---:|---:|---:|---:|---:|
+|input|337|0.0669553394|0.119047619|1.11133377|0.0502015737|0.0994052620|
+|work 0|85|0.0192033702|0.119047619|1.10811128|0.0735098184|0.148597849|
+|check 0|337|0.0195836293|0.119047619|1.25035505|0.0599454698|0.119404720|
+|work 1|127|0.0189559918|0.119047619|1.12806663|0.0561992425|0.104903792|
+|check 1|337|0.0190482194|0.119047619|1.13047789|0.0510511539|0.0915589295|
+
+The final independent tensor sample is worst at $(v,\phi,t)=(0.154063840, 0.0857594379, 0.119047619)$ and the highest sampled focal ratio occurs at $(0.00589760000, 0.00000000, 0.136904762)$. The initial radius and half-gap are 1.49306216 and 0.897795579. The residual is strongly concentrated in the interior. The result fails both the metric and focal targets on samples. The construction holds the comparison fixed but does not show convergence.
