@@ -136,7 +136,7 @@ def cell_geometry(g,bounds,n,s,off):
             ga=mass.mul(mass.mul(u,mass.det(v)),mass.outward(sq[1]**-1.5,sq[0]**-1.5))
             area=mass.add(mass.add(mass.mul(mass.sq(s),A0),mass.mul(mass.mul(s,off),ts)),mass.mul(mass.sq(off),ga))
             hu=mass.add(mass.mul(s,mass.outward(1/w[1],1/w[0])),off);minarea=min(minarea,area[0]);support=min(support,hu[0])
-            vals=np.maximum(abs(v[:,0]),abs(v[:,1]));l=u[0];grad=np.hypot(vals[1],vals[2]);S=max(vals[3],vals[5])+vals[4]
+            vals=np.maximum(np.abs(v[:,0]),np.abs(v[:,1]));l=u[0];grad=np.hypot(vals[1],vals[2]);S=max(vals[3],vals[5])+vals[4]
             H=max(H,1/l+(2*grad+S+u[1])/(l*l)+2*grad**2/l**3)
     return minarea,support,H*(1+1e-12)+2e-7
 def diam(F,H,n):
@@ -158,7 +158,7 @@ def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True);ctx.prec=192
     get=lambda f:np.load(next(root.rglob(f)))
     Q=get('actual-fold-sphere-with-both-endpoints-and-own-initial-diameter-released.npz');seed=get('actual-higher-angular-and-physical-sphere-from-the-saved-eight-power-updates.npz')
-    frozen=get('frozen-full-tensor-parallel-physical-and-material-movie.npz');orig=get('complete-three-integral-contact-corrected-spherical-motion.npz')
+    frozen=get(cfg.get('frozen_material_reference','frozen-full-tensor-parallel-physical-and-material-movie.npz'));orig=get('complete-three-integral-contact-corrected-spherical-motion.npz')
     bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz')
     axes,ell,C,bank=native_coefficients(Q,seed);X=samples(axes,ell,C)
     np.savez_compressed(out/'literal-physical-tenth-degree-mode-axes-and-support-basis.npz',axes=axes,degrees=ell,mode_matrix=bank,
@@ -173,6 +173,8 @@ def main():
         grid0,U,l,w,A=geomlimits(F,cfg['shape_grid']);(a,m),ng,er=moments(F,l,w,A)
         scale=(ref/(m*m-4*arb.pi()*a)).sqrt();off=offset+(m0-scale*m)/(4*arb.pi())
         asbox=lambda z:(float(z.lower())-2e-12,float(z.upper())+2e-12)
+        print('DIRECTED RAW HIGHER SECTION MOMENTS',j,ng,str(a),str(m),str(scale),str(off),flush=True)
+        (out/f'directed-moment-bounds-section-{j}.json').write_text(json.dumps(dict(area=asbox(a),mean=asbox(m),scale=asbox(scale),offset=asbox(off))))
         J,Hs,H=cell_geometry(grid0,U,cfg['shape_grid'],asbox(scale),asbox(off));assert J>0 and Hs>0
         size=scale*diam(F,H,cfg['diameter_grid'])+2*off
         dd.append(size);pts.append([point(prior.angular.mapped(v,mats[j],harm),ax,ell,C[j],scale,off) for v in dirs])
