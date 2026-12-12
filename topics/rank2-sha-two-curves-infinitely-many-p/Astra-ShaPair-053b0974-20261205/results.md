@@ -253,3 +253,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.723.** [A nonsingular quadratic translate has cyclic rank above five eighths of the study prime](results/R57-723.md). 短分裂族上同一个非平方参数的二次函数给两行完整乘积。沿 p 阶对数纤维相乘，循环矩阵秩恰为 p 减新半长，且能反演恢复整行小整数。首次系数为原一次矩乘同一单位。
 
 - **R57.724.** [Two indices in the same real circular units at the study prime give the entire new primary order](results/R57-724.md). 每个 p 的两行、全部短辅助素数给同一分圆单位群内的嵌套子群。逐特征精确确定各子群，两个指数乘 p 后平方是新主部的阶；二次特征幂 ω² 读出原一次检验。
+
+- **R57.725.** [The full local unit quotient at every depth and the exact cost of a common conductor](results/R57-725.md). 实分圆局部单位的平方特征商恰为 Z/p^a。显式实分圆单位同时读出每个原一次矩，损失恰为其他素因子的 s−1 因子，在分圆数子群内最优，同倍区间任意多个素数和任意深度都无损。
