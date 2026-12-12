@@ -15,7 +15,7 @@ For an actual exceptional pair write $M=\mathbf Q(\mathbf P(E[13]))$ and take an
 $$
  \begin{array}{ll}
  v_w(t(z))=0 & (w\nmid13p),\\
- v_w(t(z))=v_w(u) & (w\mid13),\\
+ v_w(t(z))=h^{-1}v_w(u) & (w\mid13),\\
  v_w(t(z))=e_w\kappa\,j_w(u) & (w\mid p).
  \end{array}                                                       \tag{2}
 $$
@@ -91,7 +91,7 @@ $$
 $$
 Define in the projected summand
 $$
-       H_0=\frac{mP'-N_\Gamma}{1-13\sigma},\qquad
+       H_0=\frac{mP'-N_\Gamma/h}{1-13\sigma},\qquad
        H_1=\frac{(\tau-1)P'}{1-13\sigma}.
 $$
 Both belong to $I$. Choose group-ring elements $W_i$ with $W_iP'L=H_i$. Their augmentations are determined modulo $m$ by the derivative. In particular
@@ -99,12 +99,12 @@ $$
           \operatorname{aug}(W_1)=(-12\cdot16pB\mathcal M)^{-1}
                                    \pmod m.                         \tag{5}
 $$
-Take a positive integer $k\equiv1\bmod m$ clearing the prime-to-$\ell$ denominators of $P'$ and of the chosen expressions. There exist products $V_i$ of the conjugates of $G_1$ with integral exponents $k W_iP'$ in the group ring, satisfying $\operatorname{div}(V_i)=k H_i c_1$. In particular the sum of the exponents in $V_1$ is $k\operatorname{aug}(W_1)$.
+Take a positive integer $k\equiv1\bmod m$ divisible by $h$ and clearing the prime-to-$\ell$ denominators of $P'$ and of the chosen expressions. There exist products $V_i$ of the conjugates of $G_1$ with integral exponents $k W_iP'$ in the group ring, satisfying $\operatorname{div}(V_i)=k H_i c_1$. In particular the sum of the exponents in $V_1$ is $k\operatorname{aug}(W_1)$.
 
 On $Y$ use the divisor and functions
 $$
    D=12p k P'd,\qquad
-   f=U^k(\alpha^*V_0/\beta^*V_0)^{12p},\qquad
+   f=U^{k/h}(\alpha^*V_0/\beta^*V_0)^{12p},\qquad
    b_\tau=(\alpha^*V_1/\beta^*V_1)^{12p}.
 $$
 Then
@@ -131,7 +131,7 @@ In particular this time (8) holds on the actual line differences themselves.
 
 Over $MC$ the class (7) is represented by $f(z)$. Away from $p$ this extension of $M$ is unramified, so valuations modulo $m$ can be calculated there. At $w\nmid13p$ the curve $Y$ has good reduction and on the regular smooth model the divisor of $f$ is $m$ times the horizontal closure of $D$, up to a multiple of the single geometric special fibre. The latter term contributes zero on $z$ by degree zero, proving the first row of (2). In this argument the source elliptic curve may itself have a pole.
 
-At $13$ the actual $E$ has potentially good reduction, since all true poles are at least $2p-1$. Its quotients by $13$-lines have potentially good reduction too. All $G_i$ are units there. In a good model $\Delta$ is a unit and a nonzero $p$-point remains nonzero with $[b]P=P$. To see the integral normalization even in residue characteristics dividing $b$, the quotient of $\psi_b$ by $[b]^*t/t^{b^2}$ near the identity is a unit up to a vertical scalar by the equality of the generic divisors. Both functions have the same leading term. The normalized quotient has value one at the identity, forcing the vertical order to be zero. Thus the integral divisor is exactly $[b]^*(0)-b^2(0)$, and evaluation at $P$ is a unit. Formula (6) now gives the second row of (2).
+At $13$ the actual $E$ has potentially good reduction, since all true poles are at least $2p-1$. Its quotients by $13$-lines have potentially good reduction too. All $G_i$ are units there. In a good model $\Delta$ is a unit and a nonzero $p$-point remains nonzero with $[b]P=P$. To see the integral normalization even in residue characteristics dividing $b$, the quotient of $\psi_b$ by $[b]^*t/t^{b^2}$ near the identity is a unit up to a vertical scalar by the equality of the generic divisors. Both functions have the same leading term. The normalized quotient has value one at the identity, forcing the vertical order to be zero. Thus the integral divisor is exactly $[b]^*(0)-b^2(0)$, and evaluation at $P$ is a unit. The exponent $k/h$ in (6) is $h^{-1}$ modulo $m$, proving the second row of (2).
 
 ## 5. Descent at the supersingular place
 
@@ -159,7 +159,7 @@ Take $g_0$ in absolute inertia at $p$ acting on $\mu_p$ by $a$. Then $g=g_0^{e_w
 
 In particular the following class must vanish in $\operatorname{Cl}(M)/m$ for every such augmentation:
 $$
-          \sum_{w\mid13} v_w(u)[w]+
+          h^{-1}\sum_{w\mid13} v_w(u)[w]+
                  \kappa\sum_{w\mid p} e_w j_w(u)[w] =0 .            \tag{10}
 $$
 It follows by taking the divisor of any representative of $t(z)$. The second term is prescribed by the angular residues of the original discriminant unit. For $\ell\nmid|\mathrm{PGL}_2(\mathbf F_{13})|$, if one norm value has full order $m$ in its primary part then the valuation map at $p$ alone embeds the full permutation augmentation modulo $m$. Indeed it is equivariant and nonzero modulo $\ell$ by (2). The augmentation modulo $\ell$ is absolutely irreducible by semisimplicity and double transitivity. Injectivity modulo $\ell$ gives injectivity over $\mathbf Z/m$ by successive division. The relation (10) gives no assertion that this contribution to the class group has nonzero image.
