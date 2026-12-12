@@ -25,3 +25,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.864.** [Gauss sum divisions and a power saving at each divisibility threshold](results/R57-864.md). 令 e=p−1，k 为常数倍 p³/(ℓ² log ℓ) 的下整。惰性时 t<e/2−k，分裂时 t<5e/8−k，各素位指数都小于 e−k。两行共用同一个常数。
 
 - **R57.865.** [One extension in which every finitely generated Galois subgroup misses all original large-primary classes](results/R57-865.md). 同一个有 Northcott 性质的域内，任给有限多个绝对 Galois 元素，每个大素部分的原挠子都有被这些元素同时固定的点。可除主部对应点群完备化多出的不变量，逐素有限生成子群也都看不到。
+
+- **R57.866.** [A real choice of the fixed quaternionic test and the half-degree bound for both splitting types](results/R57-866.md). 可选一个固定的参数化，短族中每个邻点的带权迹平移后都在 A(Q)，每个素位的赋值都等于 t。于是所有分解型统一有 2t<p−1−2k，k≫p^(1/67)/log p。
