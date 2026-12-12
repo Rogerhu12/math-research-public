@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-a-cubic-class-number-range-for-actual-rotation-support-on-full-markings",
+  "summary": "全射影标记模曲线有一个几何上等于 X(p) 的有理模型，CM 标记仍在同一个导子 p 环类域上。取 5 处 Frobenius 精确杀挠，以单个下降 5 同源靶点排除主除子抵消。由此 h_K=o(p³) 已强制某个非二次实际旋转特征有非挠 CM 投影，h_K≤p^{3−ε} 可取满阶 m。",
+  "gap": "三次范围允许出现 p² 级形式，须在同一局部表示中把检测到的特征和实际点相匹配。单有非挠投影尚不能当作对数行列式非零的证明。",
+  "more": "计算满标记上实际旋转与 Heegner 投影的有限群对应，并对原 j 在 1728 附近的相遇作符号检验。",
+  "msg": "Raise actual rotation support from linear to cubic class number range on full markings"
+ }
+]
