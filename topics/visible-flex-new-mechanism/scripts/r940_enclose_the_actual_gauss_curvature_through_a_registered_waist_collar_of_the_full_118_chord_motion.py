@@ -89,6 +89,70 @@ def cutoff_jet(v,small,large,zone):
     return f,first/span,second/(span**2)-first/span,loss
 
 
+def direct_flat_core_constants(cfg0,root,out,cfg,V,K,n,scale,old):
+    """Actual Cartesian jet sizes for the finite-width equatorial replacement."""
+    from math import factorial
+    nt=cfg0['quadrant'];degree=cfg0['angular_order']
+    if degree%2!=1:raise ValueError('odd angle Taylor remainder required')
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),
+               mesh=[A(str(k)) for k in cfg['knots']],h=src.pi/(4*nt))
+    weights=Matrix(arc.cardinal_rows(cfg))
+    coeff=[power_rows(src.bernstein(cfg,v[n:],K).tolist()[:18])*scale for v in V]
+    az=[src.angles(A(0),v[:n],cfg['top'],2*nt,degree,cfg['C'])[1] for v in V]
+    span=cfg['mesh'][1];outer=A('.001')
+    assert span>outer
+    factors=[[(A(factorial(k)//factorial(k-i))/span**i*(outer/span)**(k-i)
+               if k>=i else A(0)) for k in range(6)] for i in range(4)]
+    f=A(old['absolute_log_scale_bound']).upper().exp()
+    bound=A(1);mu=A(1);tested=0
+    for j in range(nt):
+        base=[(c*m[j]).tolist() for c,m in zip(coeff,az)]
+        raw=(weights*Matrix([[v for row in a for v in row] for a in base])).tolist()
+        rows=[[Poly(x[k:k+degree+1]) for k in range(0,len(x),degree+1)] for x in raw]
+        prev=None
+        for row in rows:
+            U=angular_box(row,A(0,1),cfg['h'])
+            # The actual time model is a convex interpolation of these control
+            # rows. An arbitrary calibrated diagonal has operator norm <= f.
+            for i in range(4):
+                for m in range(3):
+                    b=sum(sum(abs(U[d][k][m])*factors[i][k] for k in range(i,6))
+                          for d in range(3))
+                    bound=max(bound,(f*b).upper())
+            waist=[U[2][1][0]/span,U[0][0][1],U[1][0][1]]
+            if prev is not None:
+                dz,xa,ya=[q.union(r) for q,r in zip(prev,waist)]
+                sq=xa**2+ya**2
+                if not (dz>0 and sq>0):raise ValueError(('enclose waist tangent',j))
+                mu=min(mu,(dz/f).lower(),(sq.sqrt()/f).lower())
+                tested+=1
+            prev=waist
+    # Use outward decimal/integer constants so the published finite-width
+    # construction need not reproduce the final binary outward rounding.
+    B=A(int(float(bound))+2)
+    if not B>bound:raise ArithmeticError('integer upper bound')
+    mu0=A(int(float(mu)*1000)-1)/1000
+    if not 0<mu0<mu:raise ArithmeticError('decimal lower bound')
+    L=(A('5e-11')*mu0**3/B**2).lower()
+    q=(A('1e-9')*mu0**2/B).lower()
+    core=(q*L).lower();r=A('.29872095');R=A('.298721')
+    assert 0<L<outer and 0<q<A(1)/32 and 4*B*L<mu0/4
+    foc=512*B**2*L/mu0**3+256*B*q/mu0**2
+    d=B*L**2;dn=24*B*L/mu0;b=R/8
+    far=(4*d+2*r*dn)/b+4*r*d/b**2
+    assert 1/R+foc<1/r and 2*d<b and far<1-r/R
+    assert A('2.987208791422')+2*d<A('2.987209')
+    result=dict(sharp_jet_bound=str(bound),lower_waist_speed=str(mu),
+        integer_jet_bound=str(B),rounded_lower_speed=str(mu0),chord_panels=tested,
+        source_comparison_width=str(outer),exterior_material_width=str(L),
+        core_material_width=str(core),core_world_half_height=str((mu0*core/2).lower()),
+        focal_increase=str(foc),far_ratio_cost=str(far),position_change=str(d),
+        tube=str(r),uniform_initial_diameter='2.987209')
+    print('FINITE WIDTH FOR THE ACTUAL CYLINDER BY TWO MOMENTS',json.dumps(result),flush=True)
+    (out/'true-two-moment-curvature-cutoff-and-certified-core-width.json').write_text(json.dumps(result,indent=2)+'\n')
+
+
 def radial_factors(v,span,small,large,zone):
     y=v/span
     f,df,ddf,loss=cutoff_jet(v,small,large,zone)
@@ -742,6 +806,8 @@ def main():
         return moment_fit(cfg0,cfg,V,K,n,scale,old,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('reference_clock'):
         return reference_clock_bounds(cfg0,root,out,cfg,V,K,n,scale)
+    if cfg0.get('direct_core'):
+        return direct_flat_core_constants(cfg0,root,out,cfg,V,K,n,scale,old)
     if cfg0.get('literal_cylinder'):
         return cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old)
     bound=A(old['absolute_log_scale_bound']).upper();r=A(old['reach_lower']).lower()
