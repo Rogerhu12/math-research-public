@@ -31,3 +31,5 @@
 - [R2574](results/R2574-direct-time-interpolation-of-the-thirteen-accurate-spheres-misses-one-ppm.md) 实际高层 B 的十三正时刻直接插值，四种选择在 354 个时刻测得峰值 13.49 到 70.05 ppm。
 
 - [R2578](results/R2578-angular-enrichment-of-the-fixed-b-sphere-at-thirteen-clocks.md) 同一 B 初面第五层增至 209 频，最早正时刻错格峰值 .009638 ppb，跨时刻峰值仍 .03937 ppb。
+
+- [R2582](results/R2582-using-the-true-second-derivative-jumps-of-the-gram-discrepancy.md) 按实物度量差的二阶跳跃选取 104 个三重结点，十三时刻错格峰值均下降，最大 .030011 ppb。
