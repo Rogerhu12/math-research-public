@@ -475,3 +475,5 @@
 - [第二环面扩大空间与时间检验](<results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md#the-enlarged-spatial-and-temporal-check>)给同靶谱峰.386891597、焦1.001040811，原实体的严双签保留；新的全坐标位置样条按自己的初径重价。
 
 - R940 已证明 [三面镜的精确对齐与异像](results/R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md) 变号腰同样可用。五姿末件轴向弦差二阶>16.8，腰内标点严格增强。限流与环境重置后恢复双仓工作。
+
+[六次球内藏曲面片的有向法向逆像与非零面积修复荷](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#certified-inverse-sheets-on-the-terminal-physical-sphere)。两对终球内藏异号逆片均有凸包内余与主率余。另[六步球](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)全时法管达 .0999D₀；[九剖面球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)三层材料图与同末双签已严过，整管待证。
