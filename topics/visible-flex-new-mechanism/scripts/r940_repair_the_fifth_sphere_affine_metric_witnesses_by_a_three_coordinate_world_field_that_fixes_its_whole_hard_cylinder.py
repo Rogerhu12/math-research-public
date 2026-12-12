@@ -162,9 +162,19 @@ def run(world0,first,middle,axis,affine_report,grid,cylinder,contact,r,folder,ti
     for v in hot:
         p=v['material_feet'];labels.extend([*p[:4],p[5],*p[6]])
     proof=obj['all_affine_terminal_floor']
-    for item in [proof]+[v for v in proof.values() if isinstance(v,dict)]:
-        for row in item.get('directions',[])+item.get('direction_rows',[]):
-            if 'material' in row:labels.append(row['material'])
+    # Some sections store the direction count and their witness records under
+    # separate keys. Collect the explicitly reported material pairs at any depth.
+    def witness_sites(node):
+        if isinstance(node,dict):
+            material=node.get('material')
+            if isinstance(material,list) and len(material)==2 and all(np.isscalar(x) for x in material):
+                yield material
+            for value in node.values():
+                if isinstance(value,(dict,list)):yield from witness_sites(value)
+        elif isinstance(node,list):
+            for value in node:
+                if isinstance(value,(dict,list)):yield from witness_sites(value)
+    labels.extend(witness_sites(proof))
     q=sec.canonical(grid(16,33,.357,labels));initial=orig(0.,q)
     times=np.unique(np.r_[times,knots,[v['t'] for v in hot]])
     # A fixed world box is part of the new field at every time, independent of refinements.
