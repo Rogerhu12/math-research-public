@@ -374,3 +374,4 @@
 - R940 已证明 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
 
 - [六顶平片、十二柱带和精确的共同度量](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)。在实际三镜闭球中任意小地改动位置和一喷，保全部严格几何界及原弧长；包含六顶点和十二边的开集全时精确等距。尚余八面。
+- [半展 Hu 近柱的连续 Codazzi 唯一域与焦障碍](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)。在第一负坡只知实物为 C²，物质坐标换元后两守恒有空间 Lipschitz 特征；实际侧移 <.33355，小于纵宽 .4，精确同 g 强制焦比 >1.1379，任远面摆位皆不能消除。
