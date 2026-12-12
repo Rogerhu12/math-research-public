@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：60d1b3312d890e09b3cf79bdae1e5347ac91917e
+最近读过的提交：ddba28da6a855f5c0b98601240ead98f9901bf8e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,3 +28,7 @@
 终端多次断开时由 Actions 部分克隆续推，恢复后接回终端。
 
 ## 新增数学结论
+
+### R2199：The exact cost of an integral CM second difference and minimal integer representatives for both native slopes
+
+平移外推在奇数序列上由真实 Mellin 的阶乘系数得到 $b_{p,s}=s(1+v_pW)+1+v_p(\mathrm{Cat}_s)$ 位，步长仅需 tame 整除。单个 CM 对称二差在每处恰取该阶。有理形式参考可处理所有普通处。单位倍校准后真外推的最小正整数是 $\prod_p p^{\min(v_p\lambda_p,b_{p,s})}$，原外推和校正系数高度仍须控制。[完整证明](results/R2199-the-exact-cost-of-an-integral-cm-second-difference-and-minimal-integer-representatives-for-both-native-slopes.md)。
