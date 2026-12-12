@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair**](results/R2119-every-fixed-auxiliary-nebentypus-with-a-prescribed-even-principal-pair.md) 已证明。对任意固定 m>1、任意模 m 的偶角色 χ（可非本原），每个充分大素数 p 的每个正则偶主系都在某个精确级 t p²、t|m、中心为 χ 的解析秩零新形式上出现。全 m 标记的首频因此能带非平凡标量角色。证明只用两个尖的 Mellin 积分。
+
+还须把原像不传递的某个向量投进这一指定中心的顶层，在真实尖的剩余特征中保持非零。 对固定 m 区分线失传递及仅生成元失传递。用标量角的齐次诱导空间和满标记上的有理映射做下降。
+
 [**R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower**](results/R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower.md) 已证明。任意好超奇异短式的系数模 p² 同时确定所有深度 n≥2、所有 [m]P_n+R（R 为 p 挠点）的横向坐标差比值及相容判别式函数的 p-Hilbert 符号。非本原倍数由加法缺陷恒等式和奇数次 Cartier 化到同一权二消失。
 
 任意高层在这些标记上至多读出形变首位，仍可能完全自动消失。还需处理有分母及非好约化。 用曲线上的互反将同一障碍降到有限个首层配对，查明首位是否可见。并行处理原点辅助标记上的全部轨道。
