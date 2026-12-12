@@ -356,3 +356,5 @@
 - R940 已证明 [任意时喷共靶接帽](results/R940-one-exact-positive-cap-motion-with-arbitrary-finite-hermite-contact-at-the-exterior.md) 任意固定总阶N，时钟可合并，邻域与最小时距无关。整时盘同g精确，接缝误含时间节点乘积。缺随N估计和外环。
 
 - R940 已证明 [整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
+
+- R940 已证明 [无镜偏极整时盘](results/R940-exact-hermite-contact-on-an-off-axis-positive-patch-using-the-complete-planar-holonomy.md) 正二型复根为正则单弧即任有限重时喷可全接。边界平面转角与双平移消全部仿射项，余紧支双号。需实外环及整时统一控制。

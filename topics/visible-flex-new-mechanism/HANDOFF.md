@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0113df95c6dd2db816ab82d3332cca888c59d334。
+最近已读公开根与本题 README 的提交：f69e57c6c3d681fb0bb97a9016071f50b28cd1f2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [过零通量与实平段](results/R940-transport-and-signed-boundary-work-of-the-polar-response-across-a-change-of-type.md) 正帽边界功正且对称，系数行列式av⁴/J。通量穿零，平段可按入射一喷唯一显式推进。余匹配正负两段。
 
-[有限任意多姿全接帽](results/R940-completing-any-finite-set-of-near-parabolic-collars-by-one-positive-metric.md) 任意固定N个互异正二喷同κ附近，真外环一套度量边喷即可同时接盘。紧支二次项双号，分支撑求正规零。待构外环和整时控制。
+[无镜偏极整时盘](results/R940-exact-hermite-contact-on-an-off-axis-positive-patch-using-the-complete-planar-holonomy.md) 正二型复根为正则单弧即任有限重时喷可全接。边界平面转角与双平移消全部仿射项，余紧支双号。需实外环及整时统一控制。
 
 [整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
 
