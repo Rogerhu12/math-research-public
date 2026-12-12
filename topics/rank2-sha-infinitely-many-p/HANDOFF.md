@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bd8d0e5c2541f3a9bebc889094408d296a2c5e1b
+最近读过的提交：9a2c758751a00cbf00d2943e0e9ce5930678ac0e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358 密度一处须压有限 Sha 极化核。R2342、R2352、R2362 须界真�
 
 ## 新增数学结论
 
-### R2358：The full original prime Selmer group as the polarization kernel on a finite usual Tate–Shafarevich group at density-one primes
-
-密度一的原研究素数 $r$ 有众多普通辅助 $p$，反射域范数核 $B$ 解析秩零且整个通常 Sha 有限。原 $\mathrm{Sel}_r(E_{225}/\mathbf Q)$ 恰为 $\Sha(B)\to\Sha(B^\vee)$ 自然极化的核。若核仅 $r^2$ 即原通常 $r$ 主部为零。另得全普通反圆分野塔点群等式。[完整证明](results/R2358-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md)。
-
 ### R2359：The actual toric augmentation order gives the cardinality of the entire auxiliary primary group
 
 密度一 $r$ 的众多辅助 $p$ 上，定四元函数下推 $A$ 给 $w=\mathrm{ord}_{X=1}(A\bmod r)=v_r\#\Sha(B/\mathbf Q)$。整个辅助 $r$ 主部为维 $w$ 的初等群。$\dim\mathrm{Sel}_r\le w\le r-2-(1-o(1))\sqrt r$。实际二阶二项式和非零即原通常 $r$ 主部为零。[完整证明](results/R2359-the-actual-toric-augmentation-order-gives-the-cardinality-of-the-entire-auxiliary-primary-group.md)。
+
+### R2360：One rational place simultaneously tests distinct study primes and fixed CM twists without a degree loss
+
+真单处标记在各研究素数和固定 CM 扭间独立。非空相位上可非正规辅助域若保证乘积有局部周期 $N$ 的扭子，$p>d$ 时必含每个 $p$ 的某一固定曲线稳定求值域，次数至少 $\prod p^{e\min_i s_{i,p}}$，无 $d^{\omega(N)}$ 损耗。无穷多互素 $N$ 上严格低于 $N^2$ 即足够。[完整证明](results/R2360-one-rational-place-simultaneously-tests-distinct-study-primes-and-fixed-cm-twists-without-a-degree-loss.md)。
