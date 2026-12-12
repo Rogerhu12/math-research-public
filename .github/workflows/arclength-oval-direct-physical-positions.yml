@@ -43,15 +43,7 @@ jobs:
           mkdir -p annulus
           unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
           echo '9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8  annulus/arrow-1.npz' | sha256sum -c -
-          id=16617235713
-          for delay in 0 60 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
-          done
-          echo '6242606d1f421bdbb3b0bf0e2aab167599ddb8ebf6bfcf11e177aa21c01f4504  previous.zip' | sha256sum -c -
-          unzip -p previous.zip 'adjust-0.npz' > 'annulus/adjust-0.npz'
-          printf '%s  %s\n' 'c3f31f4b7d27fc2cdec14257aa10511d9375ed68701625557343efbd507d663c' 'annulus/adjust-0.npz' | sha256sum -c -
-      - name: Fit physical midpoint lifts in every gap of the corrected degree eighteen path
+      - name: Update the actual complete trajectory on a shared time spline with joint line search
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
