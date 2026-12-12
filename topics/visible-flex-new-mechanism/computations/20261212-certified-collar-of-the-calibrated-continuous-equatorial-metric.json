@@ -1,21 +1,36 @@
 {
   "precision": 180,
   "angular_order": 13,
-  "quadrant": 192,
+  "quadrant": 144,
   "radial_splits": 4,
   "calibration_archive": {
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
-  "expanded_initial": {
-    "width": [
-      "0",
-      ".000723",
-      ".000385"
+  "normal_moments": true,
+  "fft_count": 18432,
+  "moment_quadratures": [
+    [
+      8,
+      96
     ],
-    "diameter": "2.98746",
-    "radial_depth": 11,
-    "angular_depth": 8,
-    "strict": true
+    [
+      11,
+      144
+    ]
+  ],
+  "moment_steps_per_chord": 2,
+  "maximum_world_coefficient": 0.005,
+  "objective_normalization": [
+    0.0013,
+    0.00004,
+    0.00008
+  ],
+  "physical_steps": 4,
+  "step_scale": 0.0001,
+  "trust_units": 3,
+  "constrained_moment_archive": {
+    "id": 16615644158,
+    "zip": "9270f0b6e2c9610621322a6740ce8c91664f8f21f2090d1e93e0951523ace611"
   }
 }
