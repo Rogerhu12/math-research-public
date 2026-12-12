@@ -1,0 +1,210 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-649]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-649
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","62c6398607bde3ad8235fdbec30c953469222345","37c0211592ba10b7ca09a0cf1dbdfd839c53c583","Enclose physical length derivatives and critical parallels on the original dyadic sphere"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","37c0211592ba10b7ca09a0cf1dbdfd839c53c583","18bbe16c0d9fc82b58f61f6d3fa92b2f19c27d9f","Reprice the full angular obstruction after four rounds of physical correction"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","10924f7d5e39459afb4132f3577e3c0a9b030a68","ae8f520de9fdd26c3672ebb8ef57a9ab20017e79","Apply the full and reflection-odd inverse to the actual material wave patches"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","18bbe16c0d9fc82b58f61f6d3fa92b2f19c27d9f","008d5c4b1de4f14171d84b55f663f7ac39709b7c","Enclose the signed Jacobi integral before taking the supremum in time"],["main",".github/workflows/larger-6b811939-physical-duals-for-the-characteristic-remainder-of-each-parity.yml","","10c0eea7210901984b90f9d91b841b2114f4a580","Compare parity-dependent lower and upper bounds of the physical wave remainder"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2318":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2302 and R2322 address the existence of first-order signed corrections. They do not give a finite size. Keep the fixed R2246 section 3 reference in R2298 separate. Fit positive characteristic energies jointly with integrable positions, and audit the true finite-frequency correction across both ends of every ring. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              if "aaab1fab" not in h:h=h.rstrip()+"\n\n2026-12-12 UTC. Terminal reconnected for direct partial git and went offline again. Native git on public Actions continues. At 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 (also f2546c9af726bb328ab2330f975a185e940a6d50) only root rule 16 changed (aaab1fab). Future agents use gpt-6.3-astra with effort chosen for the task.\n"
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2350,"message":"Continue the cubic physical correction through both vanishing amplitudes","entry":"[R2350](results/R2350-uniform-cubic-wave-correction-through-vanishing-physical-tapers.md) 两快相同时反射时真实三阶 Gram 系数为奇，两个周期和三个均值自动消失。混频校正可光滑穿过整段零振幅过渡，尚须定价两特征平均与四阶代价。","log":"Use actual slow and fast parity to remove all amplitude denominators in the cubic physical wave solve, including where both amplitudes vanish.","files":[{"path":"results/R2350-uniform-cubic-wave-correction-through-vanishing-physical-tapers.md","body":"# R2350. Continue the cubic physical correction through both vanishing amplitudes\n\n**The actual cubic coefficient has a symmetry that removes all small amplitude denominators.** Work on the smooth patches of R2238, with a strict lower bound on $|b|$ and the inverse-phase denominator. Allow either or both amplitudes to vanish, with arbitrary smooth compact tapers. The entire $h^3$ Gram coefficient can be reduced to the two one-variable obstructions of R2346, by genuine position corrections extending smoothly through the tapers. Nothing is divided by either amplitude. If the two obstruction functions vanish identically, the Gram expansion has uniform remainder $O(h^4)$ on the whole patch including its transition. This does not assume that the functions vanish for the physical data.\n\n### Reflection including the slow derivatives\n\nUse the simultaneous torus involution $I(U,V)=(\\pi-U,\\pi-V)$ and the same involution on $(\\xi,\\eta)$. Parity below means the component values at reflected arguments, in the original coordinate frame. The R2238 sines $F,H$ are even, the slopes $p,q$ odd, and $T I=I T$. The normal wave $W$ is even, the two tangential entries of $Z$ odd. Indeed the zero-mean primitives of even functions are odd, as are all terms involving an odd power of $p+q$ times even factors in that formula. A slow derivative at **fixed fast phase** preserves parity, and a fast derivative reverses it.\n\nFor a fixed smooth surface $P$, include also any smooth slow normal height at order $h^2$. The physical position takes the form $P+h^2 V+h^3 U$ with $V$ even normal and $U$ odd tangential. In the physical first differential the four terms at orders zero through three are\n$$\n dP,\\quad d_f V,\\quad d_s V+d_f U,\\quad d_s U ,\n$$\nwhere $d_f$ includes the slow phase covectors. Their parities are even, odd, even, odd. Hence the full coefficient $R_3$ in Gram is odd, including connection terms from derivatives of the normal and the dual tangents. This applies as well to a smooth even-in-$h$ base expansion with smooth even-in-$h$ slow data. Alternatively freeze the base and parameters separately for each $h$ and use the exact polynomial expansion in the displayed four fields, with uniform bounds on the slow derivatives.\n\n### Uniform periodic correction\n\nUse the R2346 notation with right hand side $R=-R_3$. Both $T_\\xi,T_\\eta$ and $J$ are even. Thus $r,s$ are odd and $H=(r_\\eta+s_\\xi)/J$ is even. Its two conditional averages minus the joint average give an even function $H_0$. The zero-mean solution of $\\Delta u=JH_0$ exists by the separated form of $J$ and is even. Let $R_*$ have pulled-back entries $(2u_\\eta,0,2u_\\xi)$. It is odd as well. Replace $R$ by $R-R_*$ so the scalar to integrate is $H-H_0$.\n\nThe double zero-mean primitive $S_0$ is even. The two entries $r-a(S_0)_\\xi$ and $(1+d)(S_0)_\\eta-s$ for the modified right side are odd. They are a closed periodic one-form. Each period is independent of the transverse coordinate by closedness and is zero by the joint mean. Consequently one can use $S=S_0$ directly, **including at $a=0$ or $d=0$ identically**. The zero-mean potential $A_1$ is even, $A_2=S-A_1$ even, the resulting normal $w$ odd and the tangential entries $Z_1=A-w\\nabla W$ even.\n\nOnly the bounded phase inverse, $bJ$, and fixed torus integrations or Poisson inversion enter this solution. All are smooth in the slow parameters through vanishing amplitudes. On compact families the required derivatives are bounded, for example by differentiating the Fourier series after sufficiently many integrations by parts. In any open region where the original waves vanish identically the cubic coefficient vanishes, so all the corrected fields vanish there. At a support boundary they therefore glue smoothly. This claim concerns support of the pair together.\n\nAdding the normal $h^3 w n$ and tangential $h^4(Z_1)_iP^i$ leaves coefficient $-R_*$ at order three, with a uniform $O(h^4)$ remainder. Its effect on the second form is $O(h)$. The same parity removes the three means in R2405's scalar inversion, since the compatibility source, its mixed primitive and the isotropic residual are odd and the effective Hessian is even. Thus a different representative of the remaining obstruction can be used without a taper singularity. Neither inversion gives a numerical bound on the surviving functions or on the fourth-order cost at a given finite frequency.\n"}]},{"num":2405,"message":"Invert the periodic two-wave variation by its scalar compatibility equation","entry":"[R2405](results/R2405-an-exact-periodic-scalar-inverse-for-the-linearized-metric-of-an-interacting-double-wave-cell.md) 余子式法独立解出全部混频变分，三常量可精确补齐。一般余项可只留一个各向同性谱误差场。","log":"Use the exact cofactor identity for the scalar compatibility condition and solve a positive elliptic torus equation for the unresolved residual.","files":[{"path":"results/R2405-an-exact-periodic-scalar-inverse-for-the-linearized-metric-of-an-interacting-double-wave-cell.md","body":"# R2405. Exact periodic scalar inverse for the linearized metric of one interacting two-wave cell\n\nUse the phase torus of R2238 with coordinates $y=(u,v)$, constant mixed form $B=\\left(\\begin{smallmatrix}0&b\\\\b&0\\end{smallmatrix}\\right)$, and $\\xi,\\eta$ the two inverse phases. Write $p=p(\\xi)$, $q=q(\\eta)$ for the slopes, set $x=p'(\\xi),\\,z=q'(\\eta)$, and put\n$$\n X(\\xi,\\eta)=(\\xi,\\eta)+\\tfrac{p+q}{2b}(1,1),\\quad d=2b+x+z,\\quad J=\\det DX=d/(2b)>0.\n$$\nThe periodic slope functions have mean-zero derivatives and $b\\ne0$. Assume both derivatives are nonconstant in the sense $\\langle x^2\\rangle,\\langle z^2\\rangle>0$. For sinusoidal waves this means both amplitudes are nonzero.\n\nLet $W$ be the R2238 normal wave and let $\\sigma$ be a scalar normal change and $U$ a tangential covector change. For any smooth periodic material tensor $R$, consider the frozen linearization\n$$\n L(U,\\sigma)=2\\,\\mathrm{sym}\\,DU-2\\sigma B+\n     DW\\otimes D\\sigma+D\\sigma\\otimes DW=R.\n$$\nUse $\\mathcal C R=\\partial_{uu}R_{22}-2\\partial_{uv}R_{12}+\\partial_{vv}R_{11}$.\nThere is a smooth periodic solution precisely when the function $H=J(\\mathcal C R)\\circ X$ has zero integral along every horizontal and every vertical phase circle.\n\n**Proof.** Set $A=U+\\sigma DW$ and $Q=B+D^2W$. Then $L=2\\,\\mathrm{sym}\\,DA-2\\sigma Q$. The two columns of $DX$ are the null vectors of $Q$. More explicitly,\n$$\n Q\\circ X=B-\\operatorname{diag}(x,z)+d^{-1}(x,z)^T(x,z),\\qquad\n DX^T(Q\\circ X)DX=\\begin{pmatrix}0&d/2\\\\d/2&0\\end{pmatrix}.\n$$\nConsequently $\\det Q=-b^2$ and $JDX^{-1}(\\operatorname{cof}Q\\circ X)DX^{-T}=-b\\left(\\begin{smallmatrix}0&1\\\\1&0\\end{smallmatrix}\\right)$. The cofactor is divergence free because $B$ is constant and $D^2W$ is a Hessian. Direct differentiation gives $\\mathcal C(\\sigma Q)=(\\operatorname{cof}Q):D^2\\sigma$. Transforming this divergence in the test-function integral therefore gives the exact scalar equation\n$$\n \\partial_{\\xi\\eta}(\\sigma\\circ X)=H/(4b).\n$$\nThis proves necessity. Under the stated two line-integral conditions take the Fourier coefficients of $\\sigma_m\\circ X$ equal to $-\\widehat H(k,l)/(4bkl)$ for $kl\\ne0$, and zero on the axes. This solves compatibility, with no small divisor.\n\nIt remains to cancel all three torus means of $E=R+2\\sigma_m Q$. Write $M=\\langle E\\rangle_y$, $X_2=\\langle x^2\\rangle_\\xi$, $Z_2=\\langle z^2\\rangle_\\eta$. In inverse phases add $c+\\alpha x+\\beta z$ to $\\sigma_m\\circ X$. From the displayed formula for $Q$, its contribution to the mean of $\\sigma Q$ equals\n$$\n cB+\\alpha X_2\n   \\begin{pmatrix}-1&1/2\\\\1/2&0\\end{pmatrix}\n +\\beta Z_2\n   \\begin{pmatrix}0&1/2\\\\1/2&-1\\end{pmatrix}.\n$$\nThus choose $\\alpha=M_{11}/(2X_2)$, $\\beta=M_{22}/(2Z_2)$, and $c=-(M_{12}+\\alpha X_2+\\beta Z_2)/(2b)$. Recompute $E=R+2\\sigma Q$. Now $\\langle E\\rangle_y=0$ and $\\mathcal C E=0$. Its periodic displacement has, for $k\\in\\mathbb Z^2\\setminus\\{0\\}$, coefficients\n$$\n \\widehat A(k)=\\frac{1}{i|k|^2}\n \\left(\\widehat E(k)k-\\frac{k^T\\widehat E(k)k}{2|k|^2}k\\right).\n$$\nIndeed $\\mathcal CE=0$ forces $k^\\perp{}^T\\widehat E(k)k^\\perp=0$, and substitution yields $2\\,\\mathrm{sym}\\,DA=E$. Set $U=A-\\sigma DW$.\n\n**A scalar residual for arbitrary inputs.** Given any constant positive-definite $G$, let $H_a$ be the sum of the two line means of $H$ minus its total mean. The total mean is zero by change of variables and integration by parts. Solve the periodic constant-coefficient equation\n$$\n (\\operatorname{cof}G):D^2\\psi=(H_a/J)\\circ X^{-1},\\qquad \\langle\\psi\\rangle_y=0 .\n$$\nThe right side has mean zero. Since $\\mathcal C(\\psi G)=(\\operatorname{cof}G):D^2\\psi$, the theorem gives an explicit solution of $L(U,\\sigma)=R-\\psi G$. With $G$ equal to the frozen material metric, the remaining relative spectral norm is exactly $|\\psi|$. The formula is linear in $R$ and smooth in slow parameters while $J$, $|b|$, $X_2$, and $Z_2$ remain bounded away from zero. Vanishing taper amplitudes require a separate transition.\n\nFor a physical fast coordinate $y=\\ell/h$, the leading displacement scales as $hU^\\sharp+\\sigma n$. At finite $h$ the full pullback metric also contains slow derivatives and squares of the actual tangent increment. Those terms and curvature require evaluation on the updated position.\n"}]},{"num":2342,"message":"Exact finite observations with simultaneous uniform descent","entry":"[R2342](results/R2342-exact-finite-observations-and-uniform-descent-in-a-single-physical-movie.md) 同一原初面上，可将任意有限组独立观测的残差准确乘上同一小步因子，同时严格降低全域谱峰。半径依赖观测和精度。","log":"Use continuously parameterized physical loads and a fixed point on a finite observation ball. Obtain exact fractional correction at all selected tests and uniform descent elsewhere.","files":[{"path":"results/R2342-exact-finite-observations-and-uniform-descent-in-a-single-physical-movie.md","body":"# R2342. Exact finite observations with simultaneous uniform descent\n\n**Theorem.** Take any center $Q$ from R2338 with $m=\\|R\\|>0$, $R=g-G(Q)$. Let $X$ be the continuous symmetric tensor paths vanishing initially with uniform $g$-spectral norm. Let $L:X\\to\\mathbb R^k$ be a bounded surjection, for instance independent moments or entry evaluations at any finite list of positive times. For every $0<\\eta<m$ and every sufficiently small $s>0$ there is an actual movie $Y$ with $Y_0=P_0$ and\n$$\n L(G(Y)-G(Q))=sL(R),\\qquad\n \\|G(Y)-G(Q)-sR\\|\\le s\\eta .\n$$\nThe full error is at most $(1-s)m+s\\eta$, while the selected measurements of the error are multiplied **exactly** by $1-s$. An arbitrarily small spatial $C^2$ budget may be specified in advance. The time and geometry statements of R2338 persist.\n\n### A simultaneous compact family\n\nFor any compact $D\\subset X$ and $\\delta,\\rho>0$ there exist, for every sufficiently small $s>0$, continuous choices $H\\mapsto Y_s(H)$ on $D$ with original initial position, cost below $\\rho$ in $C([0,1];C^2)$ and\n$$\n \\left\\|\\frac{G(Y_s(H))-G(Q)}s-H\\right\\|\\le\\delta .\n$$\nThis requires continuity **of the positions** in the parameter.\n\nUse one cutoff near zero time, losing less than $\\delta/5$ uniformly by compactness. Work on the remaining compact interval of smooth polynomial centers. Fix one system of disjoint R2258 spacetime boxes before selecting fields. Its polar argument works at every time with these boxes. Cover $D$ by finitely many balls of radius $\\delta/10$ centered in $D$ and use a continuous partition of unity. For each representative approximate its cut target by a continuous linear variation and finitely many nonnegative characteristic loads supported compactly inside the boxes, to within $\\delta/5$. Use the zero approximant on a common initial collar. Combine their linear fields and their *loads* by the partition weights. This costs at most $\\delta/10$ more. Use the same ordered unit covector squares for each occurrence of a given box.\n\nApproximate each resulting continuous square root of a nonnegative coefficient by finite sums of products of continuous parameter weights with spatially smooth functions on the box. Use a second finite net in the uniform norm, then smooth its finite list with a common cutoff in the box, avoiding the initial collar. The finite sums have uniform spatial derivative bounds and the errors after squaring can have total norm below $\\delta/5$. The same small amplitude factor and wavelength $\\sqrt{s}/c$ then work for all parameters. R2238's inverse phase change is smooth with a common denominator margin. The physical formula is continuous in the parameter in spatial $C^2$ and R2258's uniform errors can use the remaining $3\\delta/10$. Extend by $Q$ near zero.\n\n### Exact measurement equations\n\nChoose a bounded linear right inverse $B$ of $L$ by lifting a basis, and $a>0$ so small that $a\\|B\\|<\\eta/2$. Apply the compact-family assertion on $D=\\{R+Bx:|x|\\le a\\}$ with $\\delta<\\eta/2$ and $\\|L\\|\\delta<a$. The continuous self-map\n$$\n x\\longmapsto -L\\left(\\frac{G(Y_s(R+Bx))-G(Q)}s-R-Bx\\right)\n$$\nof the closed ball has a fixed point by Brouwer. Its movie satisfies both conclusions. An open ball of nearby measurements is also attained by adding a constant of length less than $a-\\|L\\|\\delta$ to this self-map. The radius and admissible $s$ can shrink with the measurement list or the accuracy. No extrapolation to $s=1$ or to a limit over dense grids follows.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
