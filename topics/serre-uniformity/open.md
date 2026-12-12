@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test**](results/R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test.md) 已证明。K=Q(√−3) 的两种配对中，除至多 X exp(−c√(log X log log X)) 个 p≤X 外，实际去 6p 导子若全是三次素因子，必含一个扩大检验奇异素数。奇异集在二处分歧四型的任一可解 Frobenius 条件下密度均 ≪_A p^{−A}，九倍层另有密度 ≤p^{−2/3+o(1)} 的剩余类。结论包含整点和任意大导子。
+
+固定 p 下任意可解条件中的密度上界不决定实际素因子。仍须消除个别奇异素数、例外层和变化的原始二次域。 缩小抽样中需要的主系列指数集合，用不同的删行代价控制偶发的奇异对，争取对每个有界三幂层成立。
+
 [**R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series**](results/R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series.md) 已证明。实际 K=Q(√−3) 的两种配对中，若去 6p 导子全是扩大的模三检验可逆的三次素数，则剩余角阶 d 满足 λ(d)≤(g·τ(p−1)log p)^C，其中 λ 为 Carmichael 函数，g=(p+1)/d。可有任意多个分解和惰性素数。证明用循环商的逐位子集同时隔离所有小稳定子，再将不同主系列排成同一个矩阵。无需 p+1 有大二幂。
 
 仍须控制扩大检验的奇异因子、三幂很高或角单位群指数特别小的层，以及 K 变化的情形。 估计新检验的素数密度和新指数门槛漏掉的层数，继续压低对主系列阶数和剩余角指数的损失。
