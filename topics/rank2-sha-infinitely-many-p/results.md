@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2671（A denominator-free rational integer from the unsquared theta sections recovers the full first-derivative valuation）**。同一原分点群上目标与参考的 sigma 值乘法交叉群环经固定整化下降至 $\mathcal O_K$。取其线性矩 $m_n$ 及单位根 $\gamma$，有理整数 $\operatorname{Tr}(\gamma^n m_n)$ 在模 $p^n$ 精确读 $t=v_p U'(0)$，分离共轭处的单标量高度 $p^{n/2}$ 最优。[完整证明](results/R2671-a-denominator-free-rational-integer-from-the-unsquared-theta-sections-recovers-the-full-first-derivative-valuation.md)。
+
 - **R2670（A cyclic tower of squarefree degrees with exact primary growth and simultaneous nonvanishing at every nonidentity character）**。R2 固定非 CM 秩至少二曲线有单一全实阿贝尔塔，各层为不同 $p_j$ 的平方自由循环合成，所有非平凡有限字符中心值真非零。每个新 $p_j$ 阶角色与任意旧非平凡角色乘积的中心代数值在所有 $p_j$ 处为单位，本征轨道赋值 $\le\dim\operatorname{Sel}_{p_j}/(p_j-1)$。同一扩域使有限约化初等因子指数增一，模 $p_j$ Selmer 和真点不变。无限域上原整群单射，最大可除部分恰为原分量，研究素数全裂，域有 Northcott 性且各处局部度有限。[完整证明](results/R2670-a-cyclic-tower-of-squarefree-degrees-with-exact-primary-growth-and-simultaneous-nonvanishing-at-every-nonidentity-character.md)。
 
 - **R2669（One original Robert value in the glued reference lattice and the entire ordinary central derivative）**。所有大普通 $p$，第三、四野层的整相容性唯一校准三次根 $\xi$。秩零参考逐层加权增量和 $B_n$ 的真旋转格 $\mathcal L_n$ 中，单个原 Robert 值 $a_{n,A}\in(\sigma-1)^2\mathcal L_n$。它在二次至三次差分商（循环阶 $p^n$）的阶恰 $p^{(n-2v_p U'_p(0))_+}$，任一层非零即判原整个通常主部有限，反之亦然。[完整证明](results/R2669-one-original-robert-value-in-the-glued-reference-lattice-and-the-entire-ordinary-central-derivative.md)。
