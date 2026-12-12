@@ -133,6 +133,10 @@
     {
       "id": 16592156261,
       "sha256": "397e8a329280492af7edbcef47ca38cf62893308cce82b38aa0421b0e84b917b"
+    },
+    {
+      "id": 16593878181,
+      "sha256": "4e7c856e09c775e3c2d6196bc6cb9c6520127d3fb5dce4d133e44f631bd789d5"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -233,6 +237,10 @@
     {
       "id": 16592156261,
       "sha256": "397e8a329280492af7edbcef47ca38cf62893308cce82b38aa0421b0e84b917b"
+    },
+    {
+      "id": 16593878181,
+      "sha256": "4e7c856e09c775e3c2d6196bc6cb9c6520127d3fb5dce4d133e44f631bd789d5"
     }
   ],
   "restored_environment_layers": 28,
@@ -248,5 +256,7 @@
   "fit_physical_middle_scales_after_the_initial_germ_fields": true,
   "release_terminal_vertical_scale_after_the_true_middle_scale": true,
   "stable_near_material_secant_source": "59270acda4f4b7e74a9b12b0138d0b3853a4e1de",
-  "fit_full_fifth_affine_metric_preserving_both_true_terminal_chords": true
+  "fit_full_fifth_affine_metric_preserving_both_true_terminal_chords": true,
+  "apply_nonlinear_beyond_both_endpoint_affines_and_conformal_factors": true,
+  "release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls": true
 }
