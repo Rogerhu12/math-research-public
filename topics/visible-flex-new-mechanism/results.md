@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [闭球绝对焦饱和下的正则刚性](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)与[三镜粗球反例](results/R940-a-three-mirror-sphere-with-dense-changes-of-meridian-curvature-has-a-complete-normal-tube-and-no-smooth-patch.md)。C²嵌入且K可微时，几乎处处至少一主率绝对值等于1/R迫整球为R球；C¹,¹可有同管、全饱和、任意开片都非C²，甚至可C¹任近半径5R的圆球。三镜五个真积分等值时，[C²,α材料图可保全球同面积及十二镜弧全部三Gram](results/R940-three-equal-area-material-forms-give-the-exact-static-metric-error-for-all-times.md#exact-registrations-at-the-regularity-of-a-piecewise-smooth-polar-sphere)。
 - [真实四个腰标给出单段时间多项式的阶数下界](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)。保初始四分之一腰弧长及四轴端标时，全空间场与静度量均可重选，单段三次仍须误差 >2.44 ppm。任固定段数及固定次数都存在精度下限；同标达到二进制64舍入误差需要至少六次。
 - [完整纵齐柱口排除一整类 Hu 初子午](results/R940-all-pure-cylindrical-Hu-phases-together-bound-the-growth-of-every-convex-initial-meridian.md)。实际尺寸下每相只要有总宽 .34 的纯齐柱口，亦迫首象限转角小于 1.565，和初形要求的 π/2 矛盾。
 
