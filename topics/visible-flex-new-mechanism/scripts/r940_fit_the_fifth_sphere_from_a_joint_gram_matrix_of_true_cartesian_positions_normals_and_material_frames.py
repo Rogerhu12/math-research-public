@@ -807,6 +807,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                             import r940_choose_a_positive_middle_scale_for_the_actual_fifth_sphere_using_all_material_eigenvalues_and_cylinder_heights as scaling
                             trials=list(directory.rglob('positive-initial-germ-three-Gram-and-focal-transitions-on-the-complete-fifth-sphere.json'))
                             if len(trials)!=1:raise ValueError('the genuine priced initial-germ artifact is required')
+                            if config.get('release_terminal_vertical_scale_after_the_true_middle_scale'):
+                                import r940_release_the_terminal_vertical_scale_of_the_fifth_sphere_and_test_its_full_metric_and_actual_tube as axial
+                                runs=list(directory.rglob('true-positive-middle-scales-of-the-fifth-sphere-and-all-cylinder-heights.json'))
+                                if len(runs)!=1:raise ValueError('the completed actual middle-scale movie is required')
+                                return axial.run(parent,trials[0],runs[0],grid,cylinder,contact,r,out/'free-terminal-axial-scale',times,merit)
                             return scaling.run(parent,trials[0],grid,cylinder,contact,r,out/'physical-middle-scale',times,merit)
                         return localized.run(parent,selected,grid,cylinder,contact,r,out/'positive-initial-germs',times,win,merit)
                     obj=apply_disks(parent,grid,cylinder,contact,r,out/'complete-conical-material-cap',merit,times,O,C,win,bounds,ruled=float(az),conical=True)
