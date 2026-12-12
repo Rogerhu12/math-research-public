@@ -782,6 +782,90 @@ def chord_interpolant(times,coefficients,index,h):
     return answer
 
 
+def mirror_expansion(options,root,cfg,V,K,n,scale,report,shared):
+    from scipy.optimize import minimize,brentq
+    from math import comb,pi
+    src_data=json.loads((root/'actual-moment-covered-clocks-1.json').read_text())['full']
+    AM=np.asarray(src_data['raw']);stamps=np.asarray(src_data['chord_time'])
+    if AM.shape!=(237,2) or not np.array_equal(4*stamps,np.arange(237)):
+        raise ValueError('wrong original independent moment clocks')
+    axes=np.asarray(src_data['actual_scale_roots'])[0]
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(k)) for k in cfg['knots']])
+    # Include the actual pole, waist, mirror vertices and every original spline span.
+    nt=options['diameter_angle'];nr=options['diameter_radial']
+    u=np.arange(nr+1)/nr
+    B=np.array([comb(5,k)*u**k*(1-u)**(5-k) for k in range(6)]).T
+    H=trig_jets(np.asarray(V[0][:n],dtype=float),shared,cfg['top'],float(cfg['C']),options['fft_count'],nt)[0]
+    C=np.array(src.bernstein(cfg,V[0][n:],K).tolist(),dtype=float).reshape(len(cfg['mesh'])-1,3,6,-1)
+    field=np.einsum('jk,dimk->dimj',H.T,C,optimize=True)
+    X0=np.einsum('vm,dimj->dvji',B,field,optimize=True)*float(scale)*np.exp(axes)
+    X=np.abs(X0.reshape(-1,3));mark0=X0[0,0,0,0]-X0[0,0,-1,1]
+    if not .89704<mark0<.89708:raise ValueError(('different true macro',mark0))
+    vlength=4*2.286170309431882;wlength=4*1.5932973804618084
+    lengths=np.array([vlength,vlength,wlength]);a=AM[:,0];m=AM[:,1]
+    radius=.29872095;old_radius=np.max(np.linalg.norm(X,axis=1))
+    def wholeD(s):
+        return 2*np.sqrt(np.max(np.sum((X+s)**2,axis=1)))
+    def targets(s):
+        return (a[0]+2*np.dot(lengths,s)+8*(s[0]*s[1]+s[0]*s[2]+s[1]*s[2]),
+                m[0]+2*pi*np.sum(s))
+    def cones(s):
+        area,mean=targets(s);total=(mean-m)/(2*pi);ask=area-a
+        return total,ask-2*wlength*total,2*vlength*total+2*total**2-ask
+    # Optimize a small set of active material radii, verifying against all points after every solve.
+    samples=set(np.argpartition(np.linalg.norm(X,axis=1),-24)[-24:].tolist())
+    best=None;last=None
+    for delta in ((0.,.03),(.003,.015),(.01,.0075),(.02,.003),(.03,.001)):
+        moment_guard,macro_guard=delta
+        hits=set(samples);trial=np.array([.45,.55,.55,2*old_radius*1000+2.0]) if last is None else last.copy()
+        for _ in range(7):
+            points=X[list(hits)]
+            def inequalities(z):
+                s=z[:3]*1e-3;D=z[3]*1e-3;mu,lo,hi=cones(s)
+                return np.r_[1000*mu-moment_guard/8,1000*lo-moment_guard,1000*hi-moment_guard,
+                             1000*(mark0+s[0]-s[1]-.3*D)-macro_guard,
+                             z[3]-2000*np.sqrt(np.sum((points+s)**2,axis=1))]
+            ans=minimize(lambda z:z[3],trial,method='SLSQP',
+                bounds=[(0,6)]*3+[(2*old_radius*1000,2*old_radius*1000+15)],
+                constraints=[dict(type='ineq',fun=inequalities)],options=dict(ftol=1e-11,maxiter=100))
+            trial=ans.x.copy();s=trial[:3]*1e-3
+            norm=np.linalg.norm(X+s,axis=1);worst=int(np.argmax(norm))
+            if 2000*norm[worst]<trial[3]+1e-8 or worst in hits:break
+            hits.add(worst)
+        last=trial;D=wholeD(s);mu,lo,hi=cones(s)
+        report_row=dict(initial_additions=s.tolist(),diameter=D,true_sampled_reach_margin=radius-D/10,
+                     true_sampled_mark_margin=mark0+s[0]-s[1]-.3*D,
+                     minimum_mean_allocation=float(min(mu)),minimum_area_slacks=[float(min(lo)),float(min(hi))],
+                     guard=list(delta),final_constraint=float(min(inequalities(trial))),optimizer=str(ans.message))
+        if best is None:best=[]
+        best.append(report_row);samples.update(hits)
+    # Lift the selected time-tagged allocation continuously at sampled clocks. Vary the ratio of x to y
+    # towards one half at the central time so reflection/time exchange agrees.
+    chosen=max(best,key=lambda z:min(z['true_sampled_reach_margin'],z['true_sampled_mark_margin'],
+                                      *z['minimum_area_slacks']))
+    s=np.asarray(chosen['initial_additions']);aim,mean=targets(s);total=(mean-m)/(2*pi)
+    widths=[];errs=[]
+    ratio=s[0]/(s[0]+s[1]) if s[0]+s[1]>1e-14 else .5
+    for tm,S,area in zip(stamps,total,a):
+        if S < -1e-9:raise ValueError('negative width'); 
+        S=max(0,S);z=ratio+(.5-ratio)*tm/stamps[-1]
+        f=lambda w: area+2*wlength*S+2*(vlength-wlength)*w+8*(w*(S-w)+z*(1-z)*w*w)-aim
+        if f(0)>0:w=0.
+        elif f(S)<0:w=S
+        else:w=brentq(f,0,S,xtol=1e-15) if S>0 else 0.
+        widths.append([z*w,(1-z)*w,S-w]);errs.append(f(w))
+    out=dict(clocks=len(stamps),arc_perimeters=lengths.tolist(),old_diameter=2*old_radius,
+             original_axis_difference=mark0,proposals=best,selected=chosen,moment_targets=[aim,mean],
+             min_width=np.min(widths,axis=0).tolist(),max_width=np.max(widths,axis=0).tolist(),
+             area_error_after_positive_lift=float(np.max(np.abs(errs))),
+             initial_reconstructed_widths=widths[0],central_widths=widths[-1])
+    np.savez_compressed(report/'actual-positive-mirror-widths-and-original-moments.npz',
+                  times=stamps,widths=widths,raw=AM,initial_calibration=axes)
+    print('ACTUAL THREE-MIRROR POSITIVE EXPANSION',json.dumps(out),flush=True)
+    (report/'actual-positive-mirror-expansion-and-its-own-diameter.json').write_text(json.dumps(out,indent=2)+'\n')
+
+
 def continue_normal_moments(options,root,cfg,V,K,n,scale,report,weights,shared):
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
        top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
@@ -1039,6 +1123,8 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('mirror_moment_archive'):
+        return mirror_expansion(cfg0,root,cfg,V,K,n,scale,out,np.asarray(Ks,dtype=float))
     if cfg0.get('continued_moment_archive'):
         return continue_normal_moments(cfg0,root,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('joint_moments'):
