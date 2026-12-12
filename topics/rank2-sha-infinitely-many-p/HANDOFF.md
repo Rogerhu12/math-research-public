@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2637：The whole relative primary and the actual three-generator orbit quotient are free at the prescribed exponent
-
-R2633 三生成域，$n=p^m,\ s_p=2k+2\le p+1$，$b=\sum_{j=1}^k j^2$。惯性范数核上的实际单轨道单槽余群恰 $(O/n)^b$，实相对范数核整个通常主部恰 $(\mathbf Z/n)^{2b}$。更精确地，后者的单槽模型是前者两份，保留完整群环作用。由交替三变量初项的几何余维三和两种自由分解直接得到。[完整证明](results/R2637-the-whole-relative-primary-and-the-actual-three-generator-orbit-quotient-are-free-at-the-prescribed-exponent.md)。
-
 ### R2638：Five native sextic shifts vanish at the study prime of one fixed Fermat cubic of rational rank at least two
 
 用通过 $C_{65}$ 两独立点的圆锥及范数四次盖特化出固定秩至少二的 $C_n$，正上密度分裂 $p$ 同时有全部五个非平凡原生六次扭全 $\operatorname{Sel}_3=0$、解析秩零且 $K$ 上整个 $\operatorname{Sel}_{p^\infty}=0$。点群、通常 $p$ 主 Selmer 及通常主部在 $K(\sqrt[6]p)/K$ 不增，十个非平凡 CM 平移的类群及单边射线分量皆零。未控平凡槽。[完整证明](results/R2638-five-native-sextic-shifts-vanish-at-the-study-prime-of-one-fixed-fermat-cubic-of-rational-rank-at-least-two.md)。
+
+### R2639：A nonzero conductor-p-cubed central norm with exact study valuation four times the original ordinary Weierstrass degree
+
+两研究处每非零原始层 $v_p(c_\eta)=h/2+2\lambda_p/\varphi(p^{h-1})$，故 $v_p(N_{p,h})=4\lambda_p$，尤其 $h=3$ 永不零。第一层消失恰当 $v_p(N_{p,3})\ge4(p-1)$，其时实际至少 $4p$。非零侧的外部原根类群例外还从 $\lambda_p/(p-1)$ 的上界中按半权扣除。[完整证明](results/R2639-a-nonzero-conductor-p-cubed-central-norm-with-exact-study-valuation-four-times-the-original-ordinary-weierstrass-degree.md)。
