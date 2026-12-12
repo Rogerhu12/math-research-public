@@ -35,3 +35,5 @@
 - [R2362](results/R2362-a-constrained-gram-residual-iteration-with-the-band-factor-as-preconditioner.md) 取消线性目标内的阻尼项，以带解为预条件。六组主步仅用到一至三方向，末级仍有 .369299 至 .578382 ppb。
 
 - [R2387](results/R2387-matching-the-measured-asymptotic-compression-before-paying-the-physical-height-waves.md) 实际高度带双波七钟，.51953125 窄核从 .761580 到 .118288 ppb，另组含过渡整环 .761580 到 .750809 ppb。末时仍有曲率障碍。
+
+- [R2378](results/R2378-the-curvature-weight-of-transported-characteristic-energies.md) Codazzi 将两支传输化成乘以负曲率四次根后的闭形式。给出可消三阶误差的能量族与横穿过渡的精确最优代价。
