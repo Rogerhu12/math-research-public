@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2698（The integral Selmer lift to two fixed semiabelian surfaces and the height of every simultaneously matching rational point）**。固定两条 Poincaré 半阿贝尔曲面所有奇 $m$ 上的整 Selmer 同构通常 $\operatorname{Sel}_m(E)$，逐处环面赋值校正给唯一性。额外可除方向在静默 $q$ 上由真有限域环面类读取，点矩阵可逆处共同匹配点为模 $M$ 均匀余类，最低高度除 $M^2$ 收敛到高度环面离格距离平方分布。几乎所有 $q\le X$ 与 $\log_3X\le M\mid q-1$、$M\le(\log X)^{1/50}$ 的每个匹配点高度 $>M^{2-\epsilon}$。[完整证明](results/R2698-the-integral-selmer-lift-to-two-fixed-semiabelian-surfaces-and-the-height-of-every-simultaneously-matching-rational-point.md)。
+
 - **R2697（Deleting even one fixed orbit makes the split product uniform independently of the complete usual primary）**。固定任意多个有理素方向的反演正负轨，在共同旧射线上各有同一非零权。对任一充分大 $p$ 和任意深度 $h$，取正则标量 $-1$ 的 $q$，各真轨贡献在模 $p^h$ 独立均匀且与完整乘积独立，后者均匀于 $p^{t_p/2}$ 倍子群。去掉任一非空部分后阶素支撑无条件余有限。完整主部由删前删后联合相关精确决定。[完整证明](results/R2697-deleting-even-one-fixed-orbit-makes-the-split-product-uniform-independently-of-the-complete-usual-primary.md)。
 
 - **R2696（A common nonzero residual Katz measure and one Weierstrass degree for all active inert tame depths）**。同批惯性处各非平凡角的真实 Katz 测度除去各自生成元差后，任意深度有同一非零剩余测度及同一 Weierstrass 次数 $d_S$。原正号偶集若 $d_S=0$ 则原残余维数不超 $|S|$，故一对即足够。[完整证明](results/R2696-a-common-nonzero-residual-katz-measure-and-one-weierstrass-degree-for-all-active-inert-tame-depths.md)。
