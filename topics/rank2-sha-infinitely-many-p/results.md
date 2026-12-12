@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2556（One ideal in a field of degree twice the totient constructs every ordinary two-place singular value）**。普通 $n=p^e$ 的度 $2\varphi(n)$ 一侧除点域中，惰性 $\ell$ 单个二次素理想的 $\bar\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\{p,\ell\}$ 支撑且在 $\ell$ 本原。群阶 $np^{b_n}|\Sha[n]|$，须将增长率压至三以下。[完整证明](results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md)。
+
 - **R2555（Three unweighted level-36 CM points realize every first-digit pair with simultaneous x-height at most one half the prime budget）**。固定非分歧态射到 $X_0(36)$ 的每个裸 CM 点主高度为 $(\log r)/12$。乘法角色和、典范高度核的正 Fourier 系数和 Hecke 迹使任有限组真实双槽首位能以每素数至多三个裸点实现，实际 $x$ 高度至多 $(1/2+o(1))\sum\log r$。[完整证明](results/R2555-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md)。
 
 - **R2554（One tame generator and independent prescribed Heegner derivatives over arbitrarily many quadratic fields at the same conductor）**。任多负秩一 Heegner 域及同一组已证研究素数，共用一个 $q$ 和一个真生成元，沿同一有理点方向可独立指定各域导数系数（受最小含量限制）。任意深度可同余同一固定点，以同一外处读取。各域旋转特征分属不同反射二次特征，真轨道秩下界相加。[完整证明](results/R2554-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md)。
