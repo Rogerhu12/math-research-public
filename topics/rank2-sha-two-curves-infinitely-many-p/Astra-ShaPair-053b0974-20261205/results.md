@@ -359,3 +359,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.776.** [Exact interpolation on two boundary strips of the homogeneous array](results/R57-776.md). 证明同时固定任意多条初始行列的完整延拓定理，余下的条件只有 5 与 13 正处的支撑限制。任意有限个完整输入均可自由指定，保留整性、首圈零迹和单位盘正规可和性。
 
 - **R57.777.** [The full ordinary distribution law with exactly two defects per effective auxiliary prime](results/R57-777.md). 若 G1 失败，全部输入可在所有分裂环层零质量。对预定的任意小半径损失，可令每个普通组和保留原测度完整递推。在各有效辅助素数上只有两个输入例外、缺陷相反，且不能再少。
+
+- **R57.778.** [Arbitrary simultaneous precision on the full disk and the size of the exceptional defects](results/R57-778.md). 逐素数任意预设有限精度，仍可保留整个开单位盘和全部分裂环层的零质量。两例外缺陷的赋值总量有界，原列表中有无穷多个素数的缺陷在次线性精度已可见。
