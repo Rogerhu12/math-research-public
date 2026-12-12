@@ -7,14 +7,15 @@ permissions:
   contents: read
   actions: read
 jobs:
-  science:
+  development:
     runs-on: ubuntu-latest
-    timeout-minutes: 290
+    timeout-minutes: 140
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 3
       matrix:
-        level: [0,1]
+        level: [0,1,2]
+        part: [0,1,2]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -38,121 +39,135 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Measure pure height bands, parabolic crossings and central projection on the frozen physical sphere
+      - name: Develop seven physical phases outward from the complete original-metric waist and test the actual interpolated positions
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > elliptic_root.py <<'ROOT'
-          """Track the real R2151 elliptic components and their time-dependent complex roots in fixed material frames."""
+          cat > small_cauchy.py <<'SMALL'
+          """Develop the waist Cauchy solution as a small true position difference on the exact fixed physical sphere."""
           from pathlib import Path
-          import json,hashlib,sys
+          import hashlib,json,sys,gc
           import numpy as np
-          from scipy.ndimage import label
           import fixed_local as S
           import three as T
-          import joined as J
-          def tr(a):return np.swapaxes(a,-1,-2)
           def dot(a,b):return np.sum(a*b,axis=-1)
-          def forms(j):
-              d=j[:,:,1:3];g=d@tr(d);n=np.cross(d[:,:,0],d[:,:,1]);n/=np.linalg.norm(n,axis=-1,keepdims=True)
-              a,b,c=[dot(j[:,:,k],n) for k in (3,4,5)]
-              return g,np.stack((a,b,b,c),axis=-1).reshape(g.shape)
-          def join(a,b):return np.concatenate((a,b[::-1]),axis=0)
-          def cover(a):
-              a=np.concatenate((a,a[:,-2:0:-1],a,a[:,-2:0:-1]),axis=1)
-              return np.concatenate((a[::-1],a[1:]),axis=0)
-          def labels(mask):
-              a,n=label(mask);parent=list(range(n+1))
-              def root(k):
-                  while parent[k]!=k:parent[k]=parent[parent[k]];k=parent[k]
-                  return k
-              for i,j in zip(a[:,0],a[:,-1]):
-                  if i and j:parent[root(i)]=root(j)
-              return np.array([root(i) for i in range(n+1)])[a]
-          def segments(points,t):
-              a=points[:-1];v=np.diff(points,axis=0);ds=np.linalg.norm(v,axis=-1)
-              hits=[];gap=(float('inf'),0,0)
-              def cross(a,b):return a[0]*b[1]-a[1]*b[0]
-              for i in range(len(v)):
-                  for j in range(i+2,len(v)):
-                      delta=a[j]-a[i];d=cross(v[i],v[j])
-                      if abs(d)>1.e-24:
-                          A=cross(delta,v[j])/d;B=cross(delta,v[i])/d
-                          if 1.e-7<A<1.-1.e-7 and 1.e-7<B<1.-1.e-7:hits.append([i,j,float(t[i]+A*(t[i+1]-t[i])),float(t[j]+B*(t[j+1]-t[j]))])
-                      if t[j]-t[i+1]<.025:continue
-                      for x,b,w,ww in ((a[i],a[j],v[j],ds[j]),(a[i+1],a[j],v[j],ds[j]),(a[j],a[i],v[i],ds[i]),(a[j+1],a[i],v[i],ds[i])):
-                          r=np.clip(((x-b)@w)/max(ww*ww,1.e-30),0.,1.);value=float(np.linalg.norm(x-(b+r*w)))
-                          if value<gap[0]:gap=(value,i,j)
-              return hits[:5],list(gap)
-          def run(lev):
-              L,curve,L4,path=T.geometry();nx,ny,nq=[(95,65,75),(155,105,115)][lev]
-              x,y,q=J.coords(nx,ny,nq,.413);x=np.unique(np.r_[0.,x,S.X]);y=np.unique(np.r_[min(.001*S.geom.R,.4*np.min(y)),y,S.geom.R]);q=np.unique(np.r_[0.,q,np.pi/2])
-              G,O,D=J.grid((x,y,q),L,L4);times=np.unique(np.r_[np.linspace(0,1,73),.5*(1-np.cos(np.pi*np.arange(65)/64)),7/512.,5/256.,.0166015625,.0199404296875,.443359375])
-              times=times[np.r_[True,np.diff(times)>1.e-10]];times[0]=0.;times[-1]=1.
-              UU=[];VV=[];E=[];K=[];sign=None;W=None;nr=len(x)+len(y)
-              for t in times:
-                  j=O.baseline(t)+O.real(curve(t));g,b=forms(j);kk=np.linalg.det(b)/np.linalg.det(g)
-                  if W is None:W=np.linalg.inv(np.linalg.cholesky(g))
-                  B=W@b@tr(W);A=B[:,:,0,0];M=B[:,:,0,1];N=B[:,:,1,1]
-                  disc=np.hypot(.5*(A-N),M);mean=.5*(A+N)
-                  if sign is None:sign=np.where(mean>=0.,1.,-1.)
-                  positive=sign*mean-disc
-                  safe=np.where(abs(N)>1.e-7,N,np.where(N>=0.,1.e-7,-1.e-7))
-                  def flat(z):return join(z[:len(x)],z[len(x):]).ravel()
-                  UU.append(flat(M/safe));VV.append(flat(A/safe));E.append(flat(positive));K.append(flat(kk))
-              U=np.array(UU);V=np.array(VV);el=np.min(E,axis=0);K=np.array(K);ids=np.arange(nr*len(q)).reshape(nr,len(q));world=cover(ids)
-              du=np.diff(U,axis=0);dv=np.diff(V,axis=0);z=np.hypot(du,dv);w=np.maximum(z,1.e-15)
-              arg=np.arctan2(V[-1]-V[0],U[-1]-U[0]);best=np.full(len(el),-2.);theta=np.zeros_like(best)
-              for deg in np.r_[0.,np.arange(-165,181,15)]:
-                  a=arg+np.deg2rad(deg);score=np.min((du*np.cos(a)+dv*np.sin(a))/w,axis=0)
-                  better=score>best;best[better]=score[better];theta[better]=a[better]
-              ranges=np.hypot(np.ptp(U,axis=0),np.ptp(V,axis=0));speed=np.min(z/np.diff(times)[:,None],axis=0)
-              phases=[0.,7/512.,5/256.,.0166015625,.0199404296875,.25,.443359375,.5,.75,1.]
-              docs=[];points={};cache={}
-              def point(k):
-                  k=int(k)
-                  if k not in points:
-                      rr,qq=divmod(k,len(q));side=int(rr>=len(x));r=float(y[-1-(rr-len(x))] if side else x[rr])
-                      zs=np.stack((U[:,k],V[:,k]),axis=1);hits,gap=segments(zs,times)
-                      points[k]=dict(chart=side,r=r,scaled_r=float(r/(S.geom.R if side else S.X)),q=float(q[qq]),positive=float(el[k]),direction=float(theta[k]),monotonic=float(best[k]),
-                                     slope=float(np.min((du[:,k]*np.cos(theta[k])+dv[:,k]*np.sin(theta[k]))/np.diff(times))),speed=float(speed[k]),range=float(ranges[k]),chord_crossings=hits,nonlocal_gap=gap)
-                      cache[k]=zs
-                  return points[k]
+          def normalize(a):return a/np.sqrt(dot(a,a))[...,None]
+          class Fourier:
+              def __init__(self,n):
+                  self.n=n;self.m=np.arange(n//2+1);self.use=self.m<=n//3
+                  self.q=np.arange(n)*(2*np.pi/n)
+              def transform(self,x,power):
+                  c=np.fft.rfft(x,axis=0)
+                  factor=(1j*self.m)**power if power>=0 else np.r_[0.,1./(1j*self.m[1:])]
+                  return np.fft.irfft(c*(factor*self.use)[:,None],n=self.n,axis=0)
+              def at(self,q):
+                  m=np.arange(1,self.n//3+1)
+                  return [2.*np.exp(1j*q[:,None]*m)*(1j*m)**p for p in range(3)]
+              def evaluate(self,c,k,P):
+                  a=np.fft.rfft(c,axis=0)/self.n
+                  return (P[k]@a[1:self.n//3+1]).real+(a[0].real if k==0 else 0.)
+          
+          def hermite(s,h,low,high):
+              y,u,a=low;Y,U,A=high;k=h*u;l=.5*h*h*a;v=Y-y-k-l;b=h*U-k-2*l;c=.5*h*h*A-l
+              z=[y,k,l,10*v-4*b+c,-15*v+7*b-2*c,6*v-3*b+c]
+              return [sum(s**j*z[j] for j in range(6)),sum(j*s**(j-1)*z[j] for j in range(1,6))/h,
+                  sum(j*(j-1)*s**(j-2)*z[j] for j in range(2,6))/h**2]
+          
+          def audit(jet,target):
+              y,u,q,a,b,c=jet;pu,pq=target[:,1],target[:,2]
+              E=dot(pu,pu);C=dot(pu,pq);G=dot(pq,pq);den=G-C*C/E
+              f=u/np.sqrt(E)[:,None];g=(q-u*(C/E)[:,None])/np.sqrt(den)[:,None]
+              e=dot(f,f)-1;d=dot(g,g)-1;m=dot(f,g)
+              metric=float(np.max(.5*abs(e+d)+np.hypot(.5*(e-d),m)))
+              n=normalize(np.cross(u,q));E=dot(u,u);C=dot(u,q);G=dot(q,q);det=E*G-C*C
+              l=dot(a,n);m=dot(b,n);r=dot(c,n);tr=.5*(G*l-2*C*m+E*r)/det
+              k=float(np.max(abs(tr)+np.sqrt(np.maximum(0.,tr*tr-(l*r-m*m)/det))))
+              return [metric,k]
+          
+          
+          class Physical:
+              def __init__(self):
+                  self.L,self.curve,L4,path=T.geometry()
+              def operator(self,x,q):
+                  return S.operators((np.atleast_1d(x),np.array([1.]),q),self.L,59,32)
+              def pose(self,O,x,t):
+                  return (O.baseline(t)+O.real(self.curve(t)))[:len(x)].copy()
+          def connection(P):
+              a,b,c,d,e=[P[:,:,i] for i in range(1,6)]
+              n=normalize(np.cross(a,b));E=dot(a,a);G=dot(b,b);C=dot(a,b);D=E*G-C*C
+              h=dot(a,c);k=dot(b,c)
+              return np.stack(((G*h-C*k)/D,(E*k-C*h)/D,dot(n,c)*dot(n,e)-dot(n,d)**2),axis=-1)
+          def rhs(s,g,b,F,t):
+              y,ux=s;u=b[:,1]+ux;q=b[:,2]+F.transform(y,1)
+              qq=b[:,5]+F.transform(y,2);uq=b[:,4]+F.transform(ux,1)
+              n=normalize(np.cross(u,q));N=dot(n,qq);mix=dot(n,uq)
+              if np.min(N)*np.max(N)<=0 or np.min(abs(N))<5.e-7 or not np.isfinite(n).all():raise ArithmeticError('characteristic')
+              L=(g[:,2]+mix*mix)/N
+              a=g[:,0,None]*u+g[:,1,None]*q+L[:,None]*n-b[:,3]
+              if not np.isfinite(a).all() or abs(a).max()>100.:raise ArithmeticError('large correction jet')
+              return np.array((ux,F.transform(a,0))) if t else np.zeros_like(s)
+          def grid(steps):
+              marks=np.array([.0125,.025,.05,.1,.2,.4,.8,1.2,1.6,1.8,2.,2.2,2.4,2.6,2.8,3.,3.2])
+              cuts=np.unique(np.r_[0.,np.array(S.xk),marks,S.X])
+              rr=[cuts[0]]
+              for a,b in zip(cuts,cuts[1:]):
+                  m=max(1,int(np.ceil((b-a)*steps/S.X)))
+                  rr.extend(np.linspace(a,b,m+1)[1:])
+              return np.array(rr),marks
+          def main(level,part):
+              n,steps=[(192,480),(288,800),(384,1280)][level];phases=[0.,7/512.,5/256.,.25,.5,.75,1.]
+              phases=[t for i,t in enumerate(phases) if i%3==part]
+              F=Fourier(n);P=Physical();r,marks=grid(steps)
+              qh=2*np.pi*(np.arange(n+23)+.289)/(n+23);proj=F.at(qh)
+              zero=np.array([0.]);O=P.operator(zero,F.q);initial=P.pose(O,zero,0.)[0];w0=initial[:,2];s0=np.sqrt(dot(w0,w0))
+              states={};docs={};save={}
               for t in phases:
-                  i=int(np.argmin(abs(times-t)));assert abs(times[i]-t)<1e-13
-                  for threshold in (0.,.015):
-                      lc=labels(K[i][world]>threshold);records=[]
-                      for ix in np.unique(lc):
-                          if not ix:continue
-                          sel=lc==ix;ks=np.unique(world[sel]);pos=ks[el[ks]>.003]
-                          row=dict(label=int(ix),nodes=int(sel.sum()),distinct=int(len(ks)),max_K=float(np.max(K[i,ks])),usable=int(len(pos)))
-                          cr=ks//len(q)>=len(x);row['cap_material_nodes']=int(np.sum(cr))
-                          cap=pos[pos//len(q)>=len(x)];row['cap_all_time_positive_nodes']=int(len(cap))
-                          def choose(pool):
-                              score=best[pool]*np.minimum(1.,np.maximum(.05,np.sqrt(el[pool])))
-                              good=pool[(best[pool]>.005)&(ranges[pool]>1.e-7)]
-                              if len(good):return good[np.argmax(np.minimum(best[good],.8)*np.minimum(el[good],1.)*np.minimum(ranges[good],1.))]
-                              return pool[int(np.argmax(score))]
-                          if len(pos):
-                              b=choose(pos);row['candidates']=[int(b),int(pos[np.argmax(el[pos])])];row['witness']=point(b)
-                          if len(cap):
-                              ids0=cap//len(q)-len(x);ang=cap%len(q);rrr=y[len(y)-1-ids0]/S.geom.R
-                              core=cap[(rrr>.005)&(rrr<.995)&(q[ang]>.01)&(q[ang]<np.pi/2-.01)]
-                              row['cap_witness']=point(choose(core if len(core) else cap))
-                          records.append(row)
-                      docs.append(dict(t=t,level=threshold,components=sorted(records,key=lambda z:-z['nodes'])))
-                      print('ELLIPTIC_REAL',lev,t,threshold,len(records),[(r['nodes'],r['usable'],r.get('witness',{}).get('monotonic'),r.get('witness',{}).get('chart'),r.get('witness',{}).get('scaled_r'),r.get('witness',{}).get('q')) for r in sorted(records,key=lambda z:-z['nodes'])[:20]],flush=True)
-              np.savez_compressed('elliptic-traces-%d.npz'%lev,t=times,**{'p%d'%k:z for k,z in cache.items()})
-              p=Path('elliptic-components-%d.json'%lev);p.write_text(json.dumps(dict(level=lev,times=len(times),results=docs,points=points),allow_nan=False))
-              print('ELLIPTIC_HASH',lev,hashlib.sha256(p.read_bytes()).hexdigest(),hashlib.sha256(Path('elliptic-traces-%d.npz'%lev).read_bytes()).hexdigest())
-          if __name__=='__main__':run(int(sys.argv[1]))
-          ROOT
+                  p=P.pose(O,zero,t)[0];w=p[:,2];sp=np.sqrt(dot(w,w));v=w*((s0-sp)/sp)[:,None]
+                  assert np.linalg.norm(v.mean(0))<5.e-10
+                  y=F.transform(v,-1);u=F.transform(initial[:,1]-p[:,1],0)
+                  # The mean-zero primitive fixes the horizontal translation and respects both vertical mirrors.
+                  states[t]=np.array((y,u));docs[t]=dict(t=t,path=[],failed=None,peak=[0.,0.,0.,0.],initial=float(np.max(np.linalg.norm(y,axis=1))))
+              for jj in range(0,len(r)-1,14):
+                  if not states:break
+                  nt=min(14,len(r)-1-jj);left=r[jj:jj+nt];right=r[jj+1:jj+nt+1]
+                  half=np.empty(2*nt+1);half[::2]=r[jj:jj+nt+1];half[1::2]=.5*(left+right);held=left+.371*(right-left)
+                  O=P.operator(half,F.q);OH=P.operator(held,qh);p0=P.pose(O,half,0.);ref=P.pose(OH,held,0.);cc=connection(p0)
+                  for t in list(states):
+                      base=p0 if not t else P.pose(O,half,t);hbase=ref if not t else P.pose(OH,held,t)
+                      for j in range(nt):
+                          dx=right[j]-left[j];# A native break closer than roundoff has the same physical representative.
+                          if dx<2.e-14:continue
+                          s=states[t]
+                          try:
+                              a=rhs(s,cc[2*j],base[2*j],F,t)
+                              b=rhs(s+dx*a/2,cc[2*j+1],base[2*j+1],F,t)
+                              c=rhs(s+dx*b/2,cc[2*j+1],base[2*j+1],F,t)
+                              d=rhs(s+dx*c,cc[2*j+2],base[2*j+2],F,t)
+                              ne=s+dx*(a+2*b+2*c+d)/6;e=rhs(ne,cc[2*j+2],base[2*j+2],F,t)
+                              vals=hermite(.371,dx,(s[0],s[1],a[1]),(ne[0],ne[1],e[1]))
+                              add=[F.evaluate(vals[i],d,proj) for i,d in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
+                              jet=[hbase[j,:,i]+v for i,v in enumerate(add)]
+                              gram,kk=audit(jet,ref[j]);pos=float(np.max(np.linalg.norm(add[0],axis=1)));first=max(np.max(abs(add[1])),np.max(abs(add[2])))
+                              assert np.isfinite([gram,kk,pos,first]).all()
+                          except (ArithmeticError,AssertionError) as exc:
+                              docs[t]['failed']=[float(left[j]),str(exc),docs[t]['peak']];del states[t];break
+                          states[t]=ne;docs[t]['peak']=[max(x,float(y)) for x,y in zip(docs[t]['peak'],(gram,kk,pos,first))]
+                          if np.min(abs(marks-right[j]))<1.e-13:
+                              rx=float(right[j]);rec=[rx,*docs[t]['peak'],gram,kk];docs[t]['path'].append(rec)
+                              tag='f%d_x%04d'%(phases.index(t),round(10000*rx))
+                              for k,word in enumerate((ne[0],ne[1],e[1])):save[tag+'_d%d'%k]=(np.fft.rfft(word,axis=0)/n)[:n//3+1]
+                              print('SMALL_CAUCHY',level,t,rec,flush=True)
+                  del O,OH,p0,ref;gc.collect()
+              stem='small-cauchy-%d-%d'%(level,part);np.savez_compressed(stem+'.npz',**save)
+              p=Path(stem+'.json');p.write_text(json.dumps(dict(n=n,steps=len(r)-1,level=level,part=part,results=[docs[t] for t in phases],sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
+              for t in phases:print('SMALL_CAUCHY_END',level,t,docs[t]['failed'],docs[t]['path'][-1:],flush=True)
+              print('SMALL_CAUCHY_HASH',hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':main(*map(int,sys.argv[1:]))
+          SMALL
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u elliptic_root.py ${{ matrix.level }}
+          python -u small_cauchy.py ${{ matrix.level }} ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: elliptic-components-${{ matrix.level }}
-          path: |
-            ${{ runner.temp }}/data/elliptic-components-*.json
-            ${{ runner.temp }}/data/elliptic-traces-*.npz
+          name: small-cauchy-${{ matrix.level }}-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/small-cauchy-*
