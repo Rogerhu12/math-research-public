@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-near-quadratic-twists-for-every-prescribed-regular-type-at-squarefree-level**](results/R2119-near-quadratic-twists-for-every-prescribed-regular-type-at-squarefree-level.md) 已证明。任意无平方 n 上逐处指定正则主系或深度零尖系，允许二处符号型和任意二进二次扭。当除二外互素的二次扭导子 D≤c n²/(C^{ω(n)} log⁴ n) 且扭后根数正时，必有该型的扭后中心非零权二新形式。关键为固定尖系矩阵系数的全部加性 Fourier 和一致有界。
+
 - [**R2119-automatic-isotropy-of-all-transverse-normalized-coordinate-differences**](results/R2119-automatic-isotropy-of-all-transverse-normalized-coordinate-differences.md) 已证明。任意好超奇异有理局部提升及二次扭，每层 ZP+E[p] 上全部坐标差比值与归一化判别式函数间的 p-Hilbert 符号自动平凡。由精确 θ 常数去平滑，在模 p² 提升上取得次数特征系，再由 CM 互反消去常数。
 
 - [**R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity**](results/R2119-a-single-exceptional-prime-with-ramified-binary-sign-and-either-parity.md) 已证明。单个大异常素数 p 若在二挠符号 δ 中分歧，δ 或 δε 的导子剥去 p 后不超过 c√p 即迫使 j 整。包括任意二进导子和两种奇偶。关键是 p 处正则主系和尖系经同一二次行列式扭后的根数相反。
