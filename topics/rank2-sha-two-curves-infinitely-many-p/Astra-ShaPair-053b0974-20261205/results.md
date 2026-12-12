@@ -251,3 +251,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.722.** [On the short split family the entire new primary is killed by the study prime](results/R57-722.md). 在 R559 共同短分裂族上，单支 theta 和在导子处分歧的一半位置平均贡献四分之一对数。两行迹核新主部的长度都小于 3(p−1)/4 并被 p 杀死；模 p 的线性和二次多项式精确读出全半长和全长。
 
 - **R57.723.** [A nonsingular quadratic translate has cyclic rank above five eighths of the study prime](results/R57-723.md). 短分裂族上同一个非平方参数的二次函数给两行完整乘积。沿 p 阶对数纤维相乘，循环矩阵秩恰为 p 减新半长，且能反演恢复整行小整数。首次系数为原一次矩乘同一单位。
+
+- **R57.724.** [Two indices in the same real circular units at the study prime give the entire new primary order](results/R57-724.md). 每个 p 的两行、全部短辅助素数给同一分圆单位群内的嵌套子群。逐特征精确确定各子群，两个指数乘 p 后平方是新主部的阶；二次特征幂 ω² 读出原一次检验。
