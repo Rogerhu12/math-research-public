@@ -444,3 +444,5 @@
 - [远侧 Hu 开壳跨两条抛物纬的精确变螺距解和整法管](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)。全 |螺距|≤.8、全纵宽 .8 内保持同一初三 Gram；±.270259 法偏无焦且两足全分离。与保护芯之间的两个开口仍需补面。
 
 - R940 已证明 [有限任意多姿全接帽](results/R940-completing-any-finite-set-of-near-parabolic-collars-by-one-positive-metric.md) 任意固定N个互异正二喷同κ附近，真外环一套度量边喷即可同时接盘。紧支二次项双号，分支撑求正规零。待构外环和整时控制。
+
+- R940 已证明 [任意时喷共靶接帽](results/R940-one-exact-positive-cap-motion-with-arbitrary-finite-hermite-contact-at-the-exterior.md) 任意固定总阶N，时钟可合并，邻域与最小时距无关。整时盘同g精确，接缝误含时间节点乘积。缺随N估计和外环。

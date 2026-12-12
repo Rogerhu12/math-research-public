@@ -475,3 +475,5 @@
 - 2026-12-12 09:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [多姿共靶接帽](results/R940-simultaneous-positive-disks-with-full-height-and-all-but-finitely-many-normal-data.md) 同正曲率异二喷附近可给全高及除有限维外的法导。投影闭合消常数，余(N−1)(N−2)/2标量。续扰动内部消余项、接实外环。
 
 - 2026-12-12 09:43:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限任意多姿全接帽](results/R940-completing-any-finite-set-of-near-parabolic-collars-by-one-positive-metric.md) 任意固定N个互异正二喷同κ附近，真外环一套度量边喷即可同时接盘。紧支二次项双号，分支撑求正规零。待构外环和整时控制。
+
+- 2026-12-12 09:56:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意时喷共靶接帽](results/R940-one-exact-positive-cap-motion-with-arbitrary-finite-hermite-contact-at-the-exterior.md) 任意固定总阶N，时钟可合并，邻域与最小时距无关。整时盘同g精确，接缝误含时间节点乘积。缺随N估计和外环。 调整 .github/workflows/arclength-oval-direct-physical-positions.yml 以联算五次真实位置的五姿与另一非圆单物两个径向速度。
