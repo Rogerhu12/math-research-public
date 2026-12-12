@@ -429,3 +429,5 @@
 - 2026-12-12 11:07:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。待实族验证、定量迭代。
 
 - 2026-12-12 11:09:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十六隙实五次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#quintic-time-fields-at-the-same-seventeen-whole-spheres) 原十七姿同g，独网三次717.66→五次255.72 ppm，焦1.03009和1.00130两隙失守。续密时和三次全域。 共享的 arclength-oval-direct-physical-positions.yml 加八组实三次及五次来源以重算时间场。
+
+- 2026-12-12 11:14:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。

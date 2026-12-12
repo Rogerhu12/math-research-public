@@ -377,3 +377,5 @@
 - [半展 Hu 近柱的连续 Codazzi 唯一域与焦障碍](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)。在第一负坡只知实物为 C²，物质坐标换元后两守恒有空间 Lipschitz 特征；实际侧移 <.33355，小于纵宽 .4，精确同 g 强制焦比 >1.1379，任远面摆位皆不能消除。
 
 - R940 已证明 [零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。待实族验证、定量迭代。
+
+- R940 已证明 [118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。
