@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：577114ae513c28409a446b527073f7c2ae1c28e9
+最近读过的提交：47e9521a4888881661b22a438a853348061ad3db
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358 密度一处须压有限 Sha 极化核。R2342、R2352、R2362 须界真�
 
 ## 新增数学结论
 
-### R2352：Exact local conductors at every CM division depth and a single-jump test on ordinary ideal class groups
-
-单侧 CM 除点域 $F_e$ 中阶 $p^j$ 的局部 Kummer 类 Artin 导子恰为 $2p^{j-1}$，扩底不降。严格类群与通常 Selmer 间真实射线过滤只在这些点跳，每步至多 $p$，另给旧普通增长判据的单步推论。[完整证明](results/R2352-exact-local-conductors-at-every-cm-division-depth-and-a-single-jump-test-on-ordinary-ideal-class-groups.md)。
-
 ### R2353：A uniform jet bound for every exterior prime via products of the vector extension
 
 对原真截面，只要 $6m\mid j,\ 0<j<\ell$ 的导数全消，就有 $\log\ell\ll\varphi(6m)\log(2m)$，含惯性外素数，无同余限制。用通用向量扩张的幂、归一化交数及短复乘关系作正特征零估计。两型各有无穷多 $p$ 使原公分子的每个素因子均满足 $\log\ell\ll p\log p/\log\log p$。[完整证明](results/R2353-a-uniform-jet-bound-for-every-exterior-prime-via-products-of-the-vector-extension.md)。
+
+### R2354：Large-order tame nonvanishing at almost every study prime and unmasked descent of the native numerator order
+
+密度一普通 $p$ 两条真曲线除 $p^{1/2+o(1)}$ 枚外全部驯角色临界值非零，含所有有限野扭。惯性给同范围正偶导子值。每型至少 $1/2-o(1)$ 比例可去掉 $M$ 的大素因子 $r$，全深公分子商无损保留 $\nu_{p,k+1}$，其外素 $t\ne r$ 必有 $6r\mid e_t$。[完整证明](results/R2354-large-order-tame-nonvanishing-at-almost-every-study-prime-and-unmasked-descent-of-the-native-numerator-order.md)。
