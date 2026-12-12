@@ -321,3 +321,5 @@
 - R940 已证明 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。
 
 [释放十阶球的两个真实端点并重算初径](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#both-physical-endpoints-and-the-reference-diameter-can-move)。独立33钟对新初相的正Gauss质量峰差由 .646764 降至 .563807，初张量对数伸长峰 .522768 降至 .522209。半时的六阶原物另有整球有向质量证。[抛物线处的定向切微分及其奇绕](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md)给真实边界法喷必须改变的下界。 原六步球全圈环流另严迫固定终材法图的共同误差≥.01514134204。
+
+- R940 已证明 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。

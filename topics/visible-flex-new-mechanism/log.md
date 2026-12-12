@@ -481,3 +481,5 @@
 - 2026-12-12 02:26:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。 三组正则，首阶峰基本不动。
 
 - 2026-12-12 02:26:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定同一中盘的真实径向九阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-actual-first-span-cauchy-recurrence-on-the-two-noncentral-disks) 首跨1/16谱≤1.55e−11，1/8焦1.09756，紧支回接过焦。改中盘高阶喷。 较长带的真曲率或紧支回接均越界，放开中心高阶喷。
+
+- 2026-12-12 02:32:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。 不固定角分割，零点变重也有矩公式。
