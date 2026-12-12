@@ -31,3 +31,5 @@
 2026-12-12 04:27 UTC Astra-larger-6b811939-20261207 R2413. Compute the complete finite cubic transport price, including the singular and absolutely continuous costs of the stress. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:27 UTC Astra-larger-6b811939-20261207 R2374. Reduce the entire cubic price to two one-dimensional profile transports. The no-fold inequalities and the transported boundary data remain physical constraints. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 04:27 UTC Astra-larger-6b811939-20261207 R2358. Use a positive reduced energy system coupled to all spatial position coefficients. A small ideal residual can have a large physical realization price. Continue the whole metric and tube checks on the current physical inputs.

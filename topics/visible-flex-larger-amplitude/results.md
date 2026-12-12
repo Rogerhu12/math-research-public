@@ -29,3 +29,5 @@
 - [R2413](results/R2413-the-transverse-transport-stress-prices-the-full-cubic-gram-coefficient-exactly.md) 两支 tent 应力精确提取全幅三阶传输误差，含核范数线价与面价、有限步五阶余量和过渡宽度下界。
 
 - [R2374](results/R2374-transverse-transport-and-an-energy-preserving-profile-for-the-entire-cubic-obstruction.md) 完整三阶应力价只有两组单变量函数。借单支 Burgers 相位变形，精确保留目标平方能量并消掉额外二次谐波，零振幅过渡也无除零。仍须付横向输运。
+
+- [R2358](results/R2358-nonnegative-asymptotic-loads-and-three-dimensional-positions-in-one-physical-schur-system.md) 冻结 R2246 第 3 组初面。三钟位置与理想双载荷共同拟合，早钟剩 .039466 ppb，去掉载荷实际为 65.933 ppb。
