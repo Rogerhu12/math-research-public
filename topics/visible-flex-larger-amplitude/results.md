@@ -121,3 +121,5 @@
 - [R2271](results/R2271-four-physical-world-updates-within-the-normal-tube-reserve.md) 固定 R2243 初面，新增 800 ppb 预算内四层世界场在 88 钟上降至 1.3838145 ppb，保住整域 .962 ppm 及厚度。
 
 - [R2283](results/R2283-three-widths-of-world-tangent-strain-on-one-frozen-initial-sphere.md) 固定 R2279 初面，三种宽度 468 个系数的附加切向应变均未改善 88 钟 1.618405267 ppb 的峰。
+
+- [R2311](results/R2311-shared-wave-energies-coupled-to-physical-fields-across-time.md) 共同初能量及实物场在 13 钟联合逐点拟合为 2.476944 ppb，八钟训练后外推为 2.934376 ppb。
