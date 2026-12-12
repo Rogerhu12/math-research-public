@@ -35,3 +35,5 @@
 - [R2726](results/R2726-two-strict-decreases-on-the-full-pair-of-interior-intervals.md) 同一 B 初面及两个高峰时段的并集上，整时整球真最大值连续两次严格下降。八次大于 566.448 ppb，十六次在 125.586 与 350 之间，正分母有理运动低于 20。
 
 - [R2597](results/R2597-one-scalar-per-antipodal-meridian-closes-both-physical-poles.md) 每条对跖半子午线只需一个总长标量即可在原两极固定时精确配准，位置改动小于 4.4e−5，配准保持整像。
+
+- [R2730](results/R2730-separate-strict-decreases-on-each-of-the-two-interior-slabs.md) 第 8 和第 13 时段各自的全时真峰值均连续两次严格下降。第 13 段的十六次实物在一个肩点超过 25.18 ppb，改钟后全段低于 20。
