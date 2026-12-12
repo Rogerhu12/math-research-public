@@ -1,4 +1,4 @@
-name: Measure angular-isometric reparametrization on the affinely waist-matched fixed physical movie
+name: Refine the full physical sphere with a common spectral minimax objective on native meridians
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,7 +13,7 @@ jobs:
       matrix:
         section: [0,1,2,3]
     runs-on: ubuntu-latest
-    timeout-minutes: 280
+    timeout-minutes: 300
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -41,12 +41,12 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Match complete parallel lengths by a material meridian displacement on a single affine image
+      - name: Rebuild the entire typed physical first and second jets and solve a local spline system
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > steer.py <<'SPHERE'
+          cat > minimax.py <<'SPHERE'
           """Evaluate the complete angular normalization on the R2151 movie through both true poles."""
           import numpy as np,os,json
           from pathlib import Path
@@ -186,106 +186,217 @@ jobs:
                   out[take]=z
               return out
           
-          from scipy.interpolate import CubicSpline
-          def cut(x,w):
+          def cutoff(x,w):
               u=np.clip(x/w,0,1)
-              return 1-u**3*(10-15*u+6*u*u)
+              return (1-u**3*(10-15*u+6*u*u),-30*u*u*(1-u)**2/w,-60*u*(1-u)*(1-2*u)/w**2)
           
-          def based(x):
-              a=ang(x,-1);return a-a[:,:1]
-          def around(a,d):
-              z=d.reshape(d.shape+(1,)*(a.ndim-2))
-              return a+z*(ang(a,1)+z*ang(a,2)/2)
-          def length_density(j):
-              u=j[:,:,2];v=np.linalg.norm(u,axis=2);T=u/v[:,:,None]
-              Tq=(j[:,:,5]-T*dot(T,j[:,:,5])[:,:,None])/v[:,:,None]
-              return -dot(j[:,:,1],Tq)
+          def product(j,f,fx,fxx):
+              a,b,c,d,e,g=np.moveaxis(j,2,0);f,fx,fxx=[y[:,None,None] for y in (f,fx,fxx)]
+              return np.stack((f*a,f*b+fx*a,f*c,f*d+2*fx*b+fxx*a,f*e+fx*c,f*g),axis=2)
           
-          class Steering:
-              def __init__(self,f0):
-                  q=2*np.pi*np.arange(256)/256;x=np.linspace(0,END,601);safe=x.copy();safe[-1]=END-.000001
-                  j=row_grid(f0,safe,q);k=length_density(j)
-                  mod=np.fft.rfft(k,axis=1).real[:,::2][:,:25]/len(q);mod[:,1:]*=2
-                  # Exact radial steering at a pole gives a smooth isotropic material first jet.
-                  h=cut(END-x,.34);mod*=1-h[:,None];mod[:,0]-=h*(END-x)
-                  mod[0]=0.;mod[-1]=0.
-                  self.spline=CubicSpline(x,mod,bc_type=((2,np.zeros(25)),(1,np.r_[1.,np.zeros(24)])))
-              def at(self,x,q):
-                  m=2*np.arange(25);a=self.spline(x);b=self.spline(x,1);c=np.cos(q[:,None]*m);s=-m*np.sin(q[:,None]*m)
-                  return a@c.T,b@c.T,a@s.T,b@s.T
-          def length_diff(a,b):
-              return np.mean(dot(a-b,a+b)/(np.linalg.norm(a,axis=2)+np.linalg.norm(b,axis=2)),axis=1,keepdims=True)
+          class Anchored:
+              def __init__(self,initial,model,aff):
+                  self.model=model;self.aff=aff-1
+                  q=2*np.pi*np.arange(512)/512
+                  a,b=[row_grid(m,np.array([0.]),q)[0] for m in (initial,model)]
+                  u,v=np.linalg.norm(a[:,2],axis=1),np.linalg.norm(b[:,2],axis=1)
+                  dv=((a[:,2]-b[:,2])*(a[:,2]+b[:,2])).sum(axis=1)/((u+v)*v)
+                  da=ang((b[:,2]*dv[:,None])[None],-1)[0]
+                  db=a[:,1]-b[:,1]
+                  self.coeff=np.fft.rfft(np.stack((da,db),axis=1),axis=0)/len(q)
+                  self.coeff[1:-1]*=2
+              def grid(self,x,q):
+                  raw=row_grid(self.model,x,q)
+                  f,fx,fxx=cutoff(END-x,.35)
+                  raw+=product(raw*self.aff,f,-fx,fxx)
+                  k=np.arange(len(self.coeff))
+                  waves=np.exp(1j*q[:,None]*k)
+                  v=[np.einsum('qk,kih->qih',waves,self.coeff*(1j*k[:,None,None])**d).real for d in range(3)]
+                  a,b=v[0][:,0],v[0][:,1];aq,bq=v[1][:,0],v[1][:,1];aqq,bqq=v[2][:,0],v[2][:,1]
+                  z=np.zeros_like(raw);y=x[:,None,None]
+                  z[:,:,0]=a+y*b;z[:,:,1]=b;z[:,:,2]=aq+y*bq;z[:,:,4]=bq;z[:,:,5]=aqq+y*bqq
+                  return raw+product(z,*cutoff(x,.24))
           
-          def solve(f0,ft,st,sc,x,q):
-              ref=row_grid(f0,x,q);j=row_grid(ft,x,q)*sc
-              w,wx,wq,wxq=st.at(x,q);xg,qg=np.meshgrid(x,q,indexing='ij')
-              u=ref[:,:,2];v0=np.linalg.norm(u,axis=2);v0x=dot(u,ref[:,:,4])/v0
-              sigma=np.zeros((len(x),1));der0=np.mean(length_density(j)*w,axis=1,keepdims=True)
-              def partial(j,s):
-                  X,Q,XX,XQ=[j[:,:,i] for i in (1,2,3,4)]
-                  yq=s*wq;yx=1+s*wx
-                  Hq=Q+yq[:,:,None]*X
-                  v=np.linalg.norm(Hq,axis=2);T=Hq/v[:,:,None]
-                  Z=XQ+yq[:,:,None]*XX
-                  HH=(w[:,:,None]*Z+wq[:,:,None]*X)
-                  deriv=dot(T,HH).mean(axis=1,keepdims=True)
-                  return X,Z,Hq,T,v,yx,deriv
-              for step in range(3):
-                  X,Z,Hq,T,v,yx,deriv=partial(j,sigma)
-                  diff=length_diff(u,Hq)
-                  sigma+=diff/deriv
-                  if np.max(abs(sigma*w))>.01:raise ValueError(('large steering',float(abs(sigma*w).max())))
-                  j=ft(xg+sigma*w,qg)*sc
-              X,Z,Hq,T,v,yx,deriv=partial(j,sigma);Xqpartial=yx[:,:,None]*Z+(sigma*wxq)[:,:,None]*X
-              sigmax=np.mean(v0x-dot(T,Xqpartial),axis=1,keepdims=True)/deriv
-              yx+=sigmax*w
-              Hx=yx[:,:,None]*X
-              Hxq=yx[:,:,None]*Z+(sigma*wxq+sigmax*wq)[:,:,None]*X
-              vx=dot(T,Hxq)
-              dv=dot(u-Hq,u+Hq)/(v0+v)
-              prim=based(dv);delta=prim/v
-              for k in range(2):delta+=(prim-delta*(v+delta*(ang(v,1)/2+delta*ang(v,2)/6)))/around(v,delta)
-              vv=around(v,delta);dx=(based(v0x-vx)-delta*(vx+delta*ang(vx,1)/2))/vv
-              Y=j.copy();Y[:,:,0]=around(j[:,:,0],delta);Q=around(Hq,delta)
-              Y[:,:,1]=around(Hx,delta)+dx[:,:,None]*Q;Y[:,:,2]=(v0/vv)[:,:,None]*Q
-              met=stats(Y,ref);idx=met['location']
-              loc=float(x[idx[0]]),float(q[idx[1]])
-              wscale=np.minimum(np.minimum(x**2,END-x),1)
-              return dict(gram=met['gram'],angular=met['angular'],meridional=met['meridional'],shear=met['shear'],location=loc,
-                  min_scaled_response=float(np.min(der0[:,0]/wscale)),least_response_radius=float(x[np.argmin(der0[:,0]/wscale)]),
-                  min_jac=float(yx.min()),max_shift=float(abs(sigma*w).max()),max_phase=float(abs(delta).max()),
-                  max_s=float(abs(sigma).max()),max_sx=float(abs(sigmax).max()),perimeter=float(np.max(abs(length_diff(u,Hq))/np.mean(v0,axis=1,keepdims=True))),
-                  area_original=float(np.min(np.linalg.norm(np.cross(ref[:,:,1],ref[:,:,2]),axis=2))))
+          def knots(n):
+              # Chebyshev density at both faces of the actual shoulder-cap seam.
+              a=int(round((n-3)*.61));b=n-3-a
+              s=np.linspace(0,1,a+1);u=(.58*s+.21*(1-np.cos(np.pi*s)))*S.X
+              s=np.linspace(0,1,b+1);v=S.X+(.58*s+.21*(1-np.cos(np.pi*s)))*(END-S.X)
+              interior=np.r_[u[1:],v[1:-1]]
+              return np.r_[[0.]*4,interior,[END]*4]
+          
+          def basis(x,n):
+              k=knots(n);sp=BSpline(k,np.eye(n),3)
+              a,ax,axx=cutoff(x,.12);b,bx,bxx=cutoff(END-x,.12)
+              # Vanishing through the second jet on the exact initial waist and pole data.
+              f=(1-a)*(1-b);fx=-ax*(1-b)+(1-a)*bx;fxx=-axx*(1-b)-2*ax*bx-(1-a)*bxx
+              return [sp(x)*f[:,None],sp(x,1)*f[:,None]+sp(x)*fx[:,None],
+                      sp(x,2)*f[:,None]+2*sp(x,1)*fx[:,None]+sp(x)*fxx[:,None]]
+          
+          def harmonic(q,m):
+              ws=np.r_[2*np.arange(m)+1,2*np.arange(m)+1,2*np.arange(m+1)]
+              h=np.r_[np.zeros(m,int),np.ones(m,int),np.full(m+1,2)]
+              phase=ws[None]*q[:,None];odd=(h==1)[None]
+              v=np.where(odd,np.sin(phase),np.cos(phase));d=ws[None]*np.where(odd,np.cos(phase),-np.sin(phase))
+              return h,(v,d,-ws[None]**2*v)
+          
+          def matrices(j,ref,q,m):
+              err,p,b,h,U,A,c,d,v=gram(j,ref);coords,(H,Hq,Hqq)=harmonic(q,m)
+              du=Hq[None]/v[:,:,None];da=-Hq[None]*(c/d)[:,:,None];ar=H[None]/d[:,:,None]
+              u=U[:,:,coords];a=A[:,:,coords];root=np.sqrt(2)
+              J=np.stack((2*u*du,root*(u*da+a*du),2*a*da),axis=2)
+              Jr=np.stack((np.zeros_like(ar),root*u*ar,2*a*ar),axis=2)
+              return J,Jr,np.stack((p,root*b,h),axis=2)*1e9
+          
+          def predicted(C,R,Z,A,Ar,B,Br):
+              E=R+np.einsum('xqij,xj->xqi',A,B@C)+np.einsum('xqij,xj->xqi',Ar,Br@C)
+              p,b,h=np.moveaxis(E,2,0)
+              return E,abs((h+p)/2)+np.sqrt(((h-p)/2)**2+b*b/2)
+          
+          def displacement(x,q,C,n,m):
+              B=basis(x,n);h,H=harmonic(q,m)
+              out=np.empty((len(x),len(q),6,3))
+              for v in range(3):
+                  k=h==v;cc=C[k]
+                  for j,(i,l) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
+                      out[:,:,j,v]=(B[i]@cc.T)@H[l][:,k].T
+              return out
+          
+          def nodes(n,split,shift,iv):
+              # Distinct offset nodes in each physical spline cell including all knot positions.
+              k=np.unique(knots(n));u=(np.arange(split)+shift)/split
+              z=(k[:-1,None]+np.diff(k)[:,None]*u).ravel()
+              return np.unique(np.r_[k[:-1],z,END-iv])[np.unique(np.r_[k[:-1],z,END-iv])<=END-iv]
+          from scipy.linalg import cholesky_banded,cho_solve_banded
+          
+          def assemble(A,Ar,B,Br):
+              N,H=B.shape[1],A.shape[-1];blocks=np.zeros((4,N,H,H))
+              for i in range(len(A)):
+                  ii=np.flatnonzero((B[i]!=0)|(Br[i]!=0))
+                  U=A[i].reshape(-1,H).astype(float);V=Ar[i].reshape(-1,H).astype(float)
+                  UU=U.T@U;UV=U.T@V;VV=V.T@V
+                  for a in ii:
+                      for b in ii[ii<=a]:
+                          blocks[a-b,b]+=B[i,a]*B[i,b]*UU+B[i,a]*Br[i,b]*UV+Br[i,a]*B[i,b]*UV.T+Br[i,a]*Br[i,b]*VV
+              sc=1/np.sqrt(np.maximum(np.diagonal(blocks[0],axis1=1,axis2=2),1e-18))
+              width=4*H-1;band=np.zeros((width+1,N*H));ii,jj=np.indices((H,H))
+              for d in range(4):
+                  jj0,ii0=(jj,ii) if d else (jj[ii>=jj],ii[ii>=jj]);ww=d*H+ii0-jj0
+                  for j in range(N-d):
+                      K=blocks[d,j]*sc[j+d,:,None]*sc[j,None,:];band[ww,j*H+jj0]=K[ii0,jj0]
+              del blocks
+              for ridge in (1e-11,1e-10,1e-9):
+                  trial=band.copy();trial[0]+=ridge
+                  try:return cholesky_banded(trial,lower=True,overwrite_ab=True,check_finite=False),sc,ridge
+                  except LinAlgError:continue
+              raise ValueError('regularized position system')
+          
+          def adjoint(E,A,Ar,B,Br):
+              # The sparse matrix uses only four neighboring radial splines.
+              a=np.einsum('xqij,xqi->xj',A,E,dtype=np.float64,optimize=False)
+              b=np.einsum('xqij,xqi->xj',Ar,E,dtype=np.float64,optimize=False)
+              return B.T@a+Br.T@b
+          
+          def apply(C,A,Ar,B,Br):
+              return np.einsum('xqij,xj->xqi',A,B@C,dtype=np.float64,optimize=False)+np.einsum('xqij,xj->xqi',Ar,Br@C,dtype=np.float64,optimize=False)
+          
+          def prox(E,mass):
+              p,b,h=np.moveaxis(E,2,0);t=(p+h)*.5;d=np.hypot((p-h)*.5,b/np.sqrt(2))
+              hi,lo=t+d,t-d;u=np.abs(hi);v=np.abs(lo)
+              l=0.;r=max(u.max(),v.max())
+              for k in range(26):
+                  w=.5*(l+r)
+                  if np.maximum(u-w,0).sum()+np.maximum(v-w,0).sum()>mass:l=w
+                  else:r=w
+              a=np.clip(hi,-r,r);z=np.clip(lo,-r,r);c=(a+z)*.5;g=(a-z)/(2*np.maximum(d,1e-40))
+              return np.stack((c+g*(p-t),g*b,c+g*(h-t)),axis=-1),r
+          
+          def peak(E):
+              p,b,h=np.moveaxis(E,2,0);return .5*np.max(abs(p+h)+np.hypot(p-h,np.sqrt(2)*b))
+          def fit(A,Ar,R,B,Br):
+              chol,sc,ridge=assemble(A,Ar,B,Br)
+              def solve(y):
+                  rhs=adjoint(y,A,Ar,B,Br)*sc
+                  return cho_solve_banded((chol,True),rhs.ravel(),check_finite=False).reshape(sc.shape)*sc
+              c=solve(-R);E=R+apply(c,A,Ar,B,Br)
+              best=(float(peak(E)),c.copy());base=float(peak(R));hist=[]
+              for epochs,k in ((38,.018),(52,.004),(60,.0007)):
+                  mass=max(base,.03)*R.shape[0]*R.shape[1]*k
+                  Z=E.copy();U=np.zeros_like(Z)
+                  for epoch in range(epochs):
+                      c=solve(Z-R-U);E=R+apply(c,A,Ar,B,Br)
+                      # Relaxed ADMM has one normal factorization throughout a level.
+                      e=1.6*E-.6*Z
+                      Z,tau=prox(e+U,mass);U+=e-Z
+                      if not epoch%4 or epoch==epochs-1:
+                          obj=float(peak(E))
+                          if obj<best[0]:best=(obj,c.copy())
+                  hist.append([epochs,mass,best[0],tau,ridge])
+                  c=best[1].copy();E=R+apply(c,A,Ar,B,Br)
+              return best[1].T/1e9,hist
+          
           def run():
-              sec=int(os.environ['SECTION']);phases=[[0.,.015225383132953851,5/256],[.0625,.125,.25],[.2730435313490123,.4,.5],[.625,.7566990905482439,1.]][sec]
-              L,curve,_,_=V.geometry();f0=FullSurface(L,curve,0.);st=Steering(f0);out=[]
-              for t in phases:
-                  ft=FullSurface(L,curve,t);q0=np.arange(512)*2*np.pi/512;A=affine(L,curve,t)
-                  wa=row_grid(f0,np.array([0.]),q0)[:,:,2];wb=(row_grid(ft,np.array([0.]),q0)*A)[:,:,2]
-                  alpha=1+length_diff(wa,wb)[0,0]/np.mean(np.linalg.norm(wb,axis=2))
-                  sc=alpha*A
-                  for n,nq in ((94,152),(183,256)):
-                      # The exact endpoints are handled by parity and the affine polar/waist normalization.
-                      x=.004+(END-.007)*.5*(1-np.cos(np.pi*np.r_[0,(np.arange(n)+.463)/n,1.]));q=np.arange(nq)*2*np.pi/nq
-                      rows=[solve(f0,ft,st,sc,x[j:j+13],q) for j in range(0,len(x),13)]
-                      peak=max(rows,key=lambda r:r['gram']);weak=min(rows,key=lambda r:r['min_scaled_response'])
-                      record=dict(time=t,grid=[n+2,nq],affine=sc.tolist(),radius_factor=float(np.min(sc)**2/np.max(sc)),
-                          gram=peak['gram'],location=peak['location'],angular=max(a['angular'] for a in rows),
-                          response=weak['min_scaled_response'],response_x=weak['least_response_radius'],min_jac=min(a['min_jac'] for a in rows),
-                          max_shift=max(a['max_shift'] for a in rows),max_phase=max(a['max_phase'] for a in rows),
-                          max_perimeter=max(a['perimeter'] for a in rows))
-                      out.append(record);print('SAME_IMAGE_STEERING',json.dumps(record),flush=True)
-                      Path('steer-%d.json'%sec).write_text(json.dumps(out))
+              part=int(os.environ['SECTION'])
+              times=[.015225383132953851,5/256,.5,1.]
+              t=times[part];L,curve,_,_=V.geometry()
+              f0=FullSurface(L,curve,0.);ft=FullSurface(L,curve,t);base=Anchored(f0,ft,affine(L,curve,t))
+              qtest=np.linspace(0,np.pi/2,15);xs=np.linspace(.01,S.X-.01,7);ys=np.linspace(.02,.999,13)
+              xdisk=np.array([brentq(lambda xx:meridian_radius(xx)[0]-y*S.geom.R,S.X,END) for y in ys])
+              pos=np.r_[xs,xdisk];xg,qg=np.meshgrid(pos,qtest,indexing='ij')
+              ref,z=fetch(L,curve,xs,ys,qtest,t)
+              r,rx,rxx=meridian_radius(xdisk);r=r[:,None,None];rx=rx[:,None,None];rxx=rxx[:,None,None]
+              def chart(j):
+                  p,fr,ft,rr,rt,tt=np.moveaxis(j[len(xs):],2,0)
+                  return np.concatenate((j[:len(xs)],np.stack((p,rx*fr,r*ft,rx*rx*rr+rxx*fr,rx*(r*rt+ft),r*r*tt-r*fr),axis=2)))
+              c0=row_grid(f0,pos,qtest);ct=row_grid(ft,pos,qtest)
+              native_difference=max(np.max(abs(c0-chart(ref))),np.max(abs(ct-chart(z))))
+              print('NATIVE_JET_CONTROL',float(native_difference),flush=True)
+              assert native_difference<2e-9
+              book=[]
+              for lev,(n,m) in enumerate(((117,34),(205,44),(321,56),(449,64))):
+                  x=nodes(n,3,.371,.00032);q=np.linspace(0,np.pi/2,3*m+29)
+                  J=np.empty((len(x),len(q),3,3*m+1),dtype='f4');Jr=np.empty_like(J);R=np.empty(J.shape[:3])
+                  for b0 in range(0,len(x),23):
+                      u=x[b0:b0+23];Js,Ds,Rs=matrices(base.grid(u,q),row_grid(f0,u,q),q,m)
+                      J[b0:b0+len(u)]=Js;Jr[b0:b0+len(u)]=Ds;R[b0:b0+len(u)]=Rs
+                  del Js,Ds,Rs
+                  B,Br,Brr=basis(x,n);c,hist=fit(J,Jr,R,B,Br)
+                  del J,Jr,R
+                  # Same high-resolution grid for every degree, plus separate cell-interior checks.
+                  xx=np.unique(np.r_[nodes(501,3,.633,.00010),nodes(n,2,.713,.00010)])
+                  qq=np.pi/2*np.r_[0,(np.arange(310)+.487)/310,1.]
+                  rows={a:dict(gram=0.,curvature=0.,angular=0.,meridional=0.,shear=0.,support=1.e9,
+                          peak=None,waist=0.,position=0.,cap=0.,shoulder=0.) for a in (0.,.5,1.)}
+                  for j in range(0,len(xx),33):
+                      u=xx[j:j+33];ref=row_grid(f0,u,qq);raw=base.grid(u,qq);D=displacement(u,qq,c,n,m)
+                      for a,row in rows.items():
+                          y=raw+a*D;g=stats(y,ref)
+                          if g['gram']>row['gram']:
+                              i,k=g['location'];row['peak']=[float(u[i]),float(qq[k])]
+                          for key in ('gram','curvature','angular','meridional','shear'):
+                              row[key]=max(row[key],g[key])
+                          go=gram(y,ref)[0]
+                          for side,ix in [('cap',u>=S.X),('shoulder',u<=S.X)]:
+                              if ix.any():row[side]=max(row[side],float(go[ix].max()))
+                          nor=np.cross(y[:,:,1],y[:,:,2]);nor/=np.linalg.norm(nor,axis=2)[...,None]
+                          W=np.array([1.,1.,.12]);row['support']=min(row['support'],float(np.min(abs(dot(nor,y[:,:,0]*W))-.3308*dot(nor,nor*W))))
+                          row['position']=max(row['position'],float(np.linalg.norm(a*D[:,:,0],axis=2).max()))
+                          if j==0:row['waist']=stats(y[:1],ref[:1])['gram']
+                  record=dict(time=t,level=lev,radial=n,angular=m,unknowns=c.size,hold=[len(xx),len(qq)],training=hist,physical=rows)
+                  print('MINIMAX_WHOLE_POSITION',json.dumps(record),flush=True);book.append(record)
+                  np.savez_compressed('minimax-whole-%d-%d.npz'%(part,lev),c=c,n=n,m=m,time=t,end=END,waist=base.coeff,aff=base.aff)
+                  Path('minimax-whole-%d.json'%part).write_text(json.dumps(book))
           if __name__=='__main__':run()
           SPHERE
-          python -m py_compile steer.py
+          python -m py_compile minimax.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u steer.py
+          python -u minimax.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: material-latitude-steering-${{ matrix.section }}
+          name: minimax-whole-sphere-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/steer-*.json
-            ${{ runner.temp }}/data/steer.py
+            ${{ runner.temp }}/data/minimax-whole-*.json
+            ${{ runner.temp }}/data/minimax-whole-*.npz
+            ${{ runner.temp }}/data/minimax.py
           retention-days: 30
