@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-divided-kronecker-boundary-and-all-positive-digit-angles**](results/R2119-the-divided-kronecker-boundary-and-all-positive-digit-angles.md) 已证明。建立 Cartier–Kronecker 在 q=p 的除 p 边界恒等式及其转置。由此两位数字均非零的所有非平凡非圆分偶权上，局部本原性与对偶同时成立，配对仍自动消去。
+
+剩下零数字轨道含两个不同深度，较深读数超出通常的模 p 展开。在整体类群上还需额外限制。 分离零数字轨道的第二读数和浅层的原始回返项，检查是否给出非自动斜率。
+
 [**R2119-the-fixed-angular-index-and-descent-of-the-original-ideal-classes**](results/R2119-the-fixed-angular-index-and-descent-of-the-original-ideal-classes.md) 已证明。每个坐标子域上，实际单位指数商的旋转不动部分在 ℓ≥5 时恒零，原 K 的 ℓ 类群恰等于上层不动类群。D>4 时连 2、3 也确定，单位指数商的不动部分至多有一个由 j 和 p 决定的三阶例外。
 
 三次例外须区分类群在三次层主化与 3 处有分歧。其余分量尚可承担全部下界。 把三次例外和原有严格惯性指数三的相对单位、类群公式联立，并补足局部互反边界。
