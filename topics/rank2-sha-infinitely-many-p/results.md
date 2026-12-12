@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2754（The square degree of torsion-difference orbits and relative Lehmer bounds for minimal splitting points）**。任意大非 CM 素数或 CM 惰素上，周期 $p^m$ 挠子之模挠单块轨道次数必被 $p^{2m}$ 整除，且可取等。最小闭点任两共轭差均非挠，CM 小点的大量共轭差在最大阿贝尔域上有近线性次数下界。[完整证明](results/R2754-the-square-degree-of-torsion-difference-orbits-and-relative-lehmer-bounds-for-minimal-splitting-points.md)。
+
 - **R2753（A unit cofactor over every finite abelian p-extension by one cyclotomic descent）**。对 $389\mathrm a1$ 每个充分大素数，包含异常普通及超奇异，任意在 $389$ 不分歧的有限阿贝尔 $p$ 扩张上原 Kato 类都是全局余子式的单位倍。用 Bullach–Honnor (3.6) 的整性和 Castella–Sano 的行列式主猜想，在合域上只用一枚圆分特化查单位，再无因子投回，允许 $p$ 野分歧。全导子单、混二阶比较已推广至超奇异。[完整证明](results/R2753-a-unit-cofactor-over-every-finite-abelian-p-extension-by-one-cyclotomic-descent.md)。
 
 - **R2752（Simultaneous CM traces at distinct switching primes force nonnormality of the global point lattice）**。任意 $d$ 枚切换素数上共同 CM 数据生成的真点格，其整闭化商指数至少 $p^h$，长度至少为 $hr^t$ 的固定正倍数。向内收至最大整闭子格所得商有 $(\mathbf Z/p^h)^d$ 子商。[完整证明](results/R2752-simultaneous-cm-traces-at-distinct-switching-primes-force-nonnormality-of-the-global-point-lattice.md)。
