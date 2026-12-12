@@ -123,6 +123,19 @@ function certifyWholeRollingMotion(){
  const error=g.div(g.sub(M,g.one),g.add(M,g.one)),factor=g.root(M),chord=g.mul(factor,g.I(macros.terminalChordLower)),haus=g.div(g.sub(chord,g.I(macros.diameterUpper)),g.I(2));
  return {tube,macros,maximumLongitudinalFactor:p.J[p.J.length-1][1],scaleSquaredAtTerminal:M,spectralUpper:error[1],scaledTerminalChordLower:chord[0],scaledHausdorffNormalizedLower:g.div(haus,g.I(macros.diameterUpper))[0],scaledMaterialNormalizedLower:g.div(g.add(g.I(macros.markedHalfChordIncreaseLower),g.div(g.mul(g.sub(factor,g.one),g.I(macros.terminalChordLower)),g.I(2))),g.I(macros.diameterUpper))[0]};
 }
+function certifyTruncatedRollingMovie(g,profile,cStar,theta,diameterUpper,grid=4000){
+ const {I,Q,one,k,pi,add,sub,mul,div,root,scale}=g, p=profile(g,grid,4,10,97,true), M=Q(2827,1000),R=Q(270259,1000000),r=Q(2704,10000),h=Q(2,10000),a=Q(94,100),e=Q(8,1000),half=Q(2,5),D=I(diameterUpper);
+ if(!(p.J[p.J.length-1][1]<M[0]&&cStar[0]>0&&cStar[1]<1&&theta[0]>0&&theta[1]<div(pi,I(2))[0]))throw Error('invalid meridian certificate or terminal parameters');
+ const sin=x=>p.trig(x,false),cos=x=>p.trig(x,true);
+ const A=mul(r,sub(one,cos(theta))),B=mul(r,sin(theta)),Awin=[A[0],add(A,h)[1]],Bwin=[B[0],add(B,h)[1]];
+ function halfChord(c){
+   const t0=mul(mul(k,c),half),phi=mul(mul(k,c),add(half,div(e,I(2)))),cx=add(div(sin(t0),mul(k,c)),mul(e,[cos(phi)[0],cos(t0)[1]]));
+   return add(add(cx,mul(add(a,Bwin),cos(phi))),mul(Awin,sin(phi)));
+ }
+ const old=halfChord(one),ratio=div(M,add(one,mul(cStar,sub(M,one)))),scale1=root(ratio),end=mul(scale1,halfChord(cStar)),delta=div(sub(end,old),D),haus=div(sub(scale(end,2),D),scale(D,2)),error=div(sub(ratio,one),add(ratio,one));
+ if(delta[0]<=.30||haus[0]<=0||D[1]>=scale(R,10)[0])throw Error('a whole-body inequality is undecided');
+ return {terminalCurvatureFraction:cStar,capAngle:theta,initialMarkedHalfChord:old,terminalMarkedHalfChord:end,terminalSimilarity:scale1,commonMetricFactor:ratio,spectralUpper:error[1],signedMaterialNormalizedLower:delta[0],unmarkedNormalizedLower:haus[0],initialDiameterUpper:D[1],uniformReachLower:R[0]};
+}
 function proveClosedInitial(){return certifyHuClosedInitialCaps(geometry(100,0,true),profile,parent.certify());}
 module.exports={certifyHuClosedInitialCaps,proveClosedInitial,makeClosedHuReference,transportClosedHuEnds,priceHuCompleteClosedSkin};
 function actualClosed(t,data,capSettings){
@@ -138,9 +151,10 @@ function actualClosed(t,data,capSettings){
 }
 module.exports.actualClosed=actualClosed;module.exports.makeFullyRollingHuMovie=makeFullyRollingHuMovie;module.exports.certifyWholeRollingMotion=certifyWholeRollingMotion;
 if(require.main===module){
- if(process.argv[2]==='--complete-proof')console.log(JSON.stringify(certifyWholeRollingMotion()));
+ if(process.argv[2]==='--truncated-proof'){const g=geometry(100,0,true),m=certifyLongHuLegs(g,profile,940,690);console.log(JSON.stringify(certifyTruncatedRollingMovie(g,profile,g.Q(584,1000),g.Q(13,10),m.diameterUpper)));}
+ else if(process.argv[2]==='--complete-proof')console.log(JSON.stringify(certifyWholeRollingMotion()));
  else if(process.argv[2]==='--complete-world'){
- const base=parent.actual(0),ref=makeClosedHuReference(base.base,base.clipped,768,.94),u=Number(process.argv[3]??1),a=makeFullyRollingHuMovie(base.base,base.clipped,ref,0),b=makeFullyRollingHuMovie(base.base,base.clipped,ref,u,{uniform:true,similarity:process.argv[4]!=='unscaled'});console.log(JSON.stringify(priceHuCompleteClosedSkin(base.base,a.open,b.open,a.caps,b.caps,{end:ref.end,radial:71,longitudinal:11,capRings:26,capAngles:43})));
+ const base=parent.actual(0),ref=makeClosedHuReference(base.base,base.clipped,768,.94),u=Number(process.argv[3]??1)*(process.argv[4]==='truncated'?.416:1),a=makeFullyRollingHuMovie(base.base,base.clipped,ref,0),b=makeFullyRollingHuMovie(base.base,base.clipped,ref,u,{uniform:true,similarity:process.argv[4]!=='unscaled'});console.log(JSON.stringify(priceHuCompleteClosedSkin(base.base,a.open,b.open,a.caps,b.caps,{end:ref.end,radial:71,longitudinal:11,capRings:26,capAngles:43})));
  }else if(process.argv[2]==='--long-legs'){const g=geometry(100,0,true);console.log(JSON.stringify(certifyLongHuLegs(g,profile,940,690,4000)));}
  else if(process.argv[2]==='--world'||process.argv[2]==='--long-world'){
   const data=require('../computations/20261212-the-repositioned-Hu-shoulders-and-both-rounded-polar-disks.json'),t=Number(process.argv[3]??.8),settings=process.argv[2]==='--long-world'?{reflectionWidth:Number(process.argv[4]??.039),cut:.42,leg:.94,followNear:true}:{reflectionWidth:Number(process.argv[4]??.145),cut:.42};
