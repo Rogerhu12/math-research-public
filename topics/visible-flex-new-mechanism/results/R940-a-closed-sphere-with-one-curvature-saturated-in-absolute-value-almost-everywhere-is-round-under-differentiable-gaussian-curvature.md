@@ -36,6 +36,12 @@ The curvature circle is an intrinsic geodesic because its ambient curvature vect
 \]
 This version can be used when regularity has been proved only on that positive-curvature cap. Every enclosing ball and curvature estimate still pertains to the fixed target under test.
 
+### A positive-curvature patch in a rough isometry of the fixed metric
+
+The precise local upgrade needed by the preceding test is Corollary 4 of Conti, De Lellis and Székelyhidi Jr. For a \(C^{2,\beta}\) metric of positive Gaussian curvature on an open material coordinate set, the image of a \(C^{1,\alpha}\) isometric immersion with \(\alpha>2/3\) is locally a \(C^{2,\beta}\) strictly convex graph. The theorem and its appendix address open sets. In particular it applies to a \(C^{1,1}\) isometry on a positive-curvature part of the *actual fixed metric*. [Conti, De Lellis and Székelyhidi Jr., Corollary 4 and its proof](https://www.math.ias.edu/delellis/sites/math.ias.edu.delellis/files/iso60.pdf)
+
+For a closed actual \(C^{2,\beta}\) metric on \(S^2\), assume a separate variational conclusion rules out every \(C^2\) open image patch except a spherical patch of radius \(R\). Then on every point with \(K>0\) the local upgrade gives \(K=R^{-2}\). Gauss–Bonnet guarantees such a point. By continuity and connectedness this forces \(K=R^{-2}\) everywhere. The same local upgrade and the rigidity of the round metric give the round sphere. A bound on the uniform logarithmic error from a smooth comparison metric does not confer its local coefficient regularity on the induced metric of a particular maximizing map.
+
 ### Integral consequences that allow a rough second fundamental form
 
 For a \(C^{1,1}\) embedded sphere of positive reach, assume the a.e. Gauss equation and a.e. saturation at the same \(R\). With \(H=\tfrac12\operatorname{tr} S\), the unordered principal curvatures give \(|2H|=R^{-1}+RK\). Hence
