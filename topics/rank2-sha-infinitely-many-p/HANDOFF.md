@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c22b17bf4fcd013d5fa7738db47a7b47a5483a95
+最近读过的提交：974c3d708ecdc22032ced92e6c87cbb8127a17c0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2592：Fixed adjacent depths and sharp local loss in an ordinary two-point determinant
-
-有限个伸缩使亚纯函数的多点评价列满秩，例外只有有限条单、双坐标 CM 关系及有限残特征。固定辅助 Kummer 商保证正密度普通 $p$ 的全部连续六列独立，故对每个 $e>a_p$ 可直接取 $M=e,N=e+1$。同一 $q$ 的两主阶精确为 $2e+1,2e$，损失至多 $a_p$。[完整证明](results/R2592-fixed-adjacent-depths-and-sharp-local-loss-in-an-ordinary-two-point-determinant.md)。
-
 ### R2593：A free two-inert companion module and the specialization of its actual quotient on one primitive axis
 
 惯性 $q$ 检测伴曲线固定点 $Q$ 后，取另一惯性 $\ell$ 检测交换系的 $q$ 首类，任意可用 $\ell$ 深度下，两范数核上的 $B$ 完成点群由交换系真双源迹自由生成，系数环为两个范数元的整商。原系商在 $\ell$ 增广、$q$ 本原处逐位等于 $A$ 原迹有限定位与 $C$ 参考迹定位之比（经实际传递），无精度损失。[完整证明](results/R2593-a-free-two-inert-companion-module-and-the-specialization-of-its-actual-quotient-on-one-primitive-axis.md)。
+
+### R2594：All three nontrivial quartic shifts vanish integrally in one rank-two curve's own division fields
+
+固定秩二 $y^2=x^3+39x$，密度 $1/32$ 的 $p$ 上三条四次扭 $E_{39p^j}$ 的整个通常 $p$ 主 Selmer 都零。三扭与原曲线的 $p^m$ 除点域相同，三非平凡角移位及共轭六槽的真类群与单侧射线每层皆零，双侧截断可精确算。在 $K(p^{1/4})$ 与实四次域通常群和点群的 $p$ 部分恰为原群。[完整证明](results/R2594-all-three-nontrivial-quartic-shifts-vanish-integrally-in-one-rank-two-curves-own-division-fields.md)。
