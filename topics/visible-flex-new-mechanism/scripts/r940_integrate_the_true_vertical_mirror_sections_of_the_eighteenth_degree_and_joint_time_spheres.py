@@ -71,6 +71,9 @@ def run(options, root, out):
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
     joint=options['joint_time_sections']
+    if joint.get('intrinsic_point_witnesses'):
+        import r940_certify_the_intrinsic_focal_resultant_on_the_analytic_radial_cells_of_the_actual_time_polynomial_sphere as focal
+        return focal.run(options,root,out,cfg,raw)
     if joint.get('whole_time_moments'):
         return enclose_t18_moments_between_controls(options,root,out,cfg,raw)
     if joint.get('equal_moment_extrusion'):
