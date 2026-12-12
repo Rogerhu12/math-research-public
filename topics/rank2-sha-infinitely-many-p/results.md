@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2203（Geometric weight interpolation for the native slopes and removal of exterior poles before calibration）**。用范一 CM 相位的幂作全局插值节点，两型真精度在所有阶提升至 $s(1+v_pW)+v_p((2s)!/s!)$。固定节点后可扩充 $W$ 使所有良的几何外极被原比率逐项吸收。未校准有理数的高度至多原比率行射影高度加 $O_Q(s)$，旧坏处的几何分母仅多项式。[完整证明](results/R2203-geometric-weight-interpolation-for-the-native-slopes-and-removal-of-exterior-poles-before-calibration.md)。
+
 - **R2204（Linear-in-the-period visibility bounds from the angular signs and mixed orbit polytopes）**。任意几何 $E_{225}^g$ 中消去阶 $p^m$ 原类，分裂处必有 $g\ge p^{m-3}$，惰性处 $g\ge p^{m-1}$。先剔除已知秩零的角扭，在有限投影商上用混合多面体界计入每个高阶因子，再由角变量的幂零长度同时支付两种损失。无需中心 CM 整性。[完整证明](results/R2204-linear-in-the-period-visibility-bounds-from-the-angular-signs-and-mixed-orbit-polytopes.md)。
 
 - **R2202（One explicit gluing represents all small geometric-power visibility）**。分裂 $p$ 的所有几何幂在维数 $g\le p-1$ 的可见核皆零或等于唯一显式 $J=(E\times B_p)/E[p]$ 的核，其由真 Kummer 线判别。有例外时最小维数恰 $1+\varphi(p-1)/2$。充分大惰性 $p$ 无例外，任一非零阶 $p$ 通常类的最小几何幂维数恰为 $p$。[完整证明](results/R2202-one-explicit-gluing-represents-all-small-geometric-power-visibility.md)。

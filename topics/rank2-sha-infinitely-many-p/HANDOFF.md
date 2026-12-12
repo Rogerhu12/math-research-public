@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：90b7b5c5bc61c6584c03f7f829ce5d09c22b4671
+最近读过的提交：0876d3805615f07a05e5380c1197f34890552539
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,10 +29,6 @@
 
 ## 新增数学结论
 
-### R2199：The exact cost of an integral CM second difference and minimal integer representatives for both native slopes
-
-平移外推在奇数序列上由真实 Mellin 的阶乘系数得到 $b_{p,s}=s(1+v_pW)+1+v_p(\mathrm{Cat}_s)$ 位，步长仅需 tame 整除。单个 CM 对称二差在每处恰取该阶。有理形式参考可处理所有普通处。单位倍校准后真外推的最小正整数是 $\prod_p p^{\min(v_p\lambda_p,b_{p,s})}$，原外推和校正系数高度仍须控制。[完整证明](results/R2199-the-exact-cost-of-an-integral-cm-second-difference-and-minimal-integer-representatives-for-both-native-slopes.md)。
-
 ### R2202：One explicit gluing represents all small geometric-power visibility
 
 分裂 $p$ 的所有几何幂在维数 $g\le p-1$ 的可见核皆零或等于唯一显式 $J=(E\times B_p)/E[p]$ 的核，其由真 Kummer 线判别。有例外时最小维数恰 $1+\varphi(p-1)/2$。充分大惰性 $p$ 无例外，任一非零阶 $p$ 通常类的最小几何幂维数恰为 $p$。[完整证明](results/R2202-one-explicit-gluing-represents-all-small-geometric-power-visibility.md)。
@@ -40,3 +36,7 @@
 ### R2204：Linear-in-the-period visibility bounds from the angular signs and mixed orbit polytopes
 
 任意几何 $E_{225}^g$ 中消去阶 $p^m$ 原类，分裂处必有 $g\ge p^{m-3}$，惰性处 $g\ge p^{m-1}$。先剔除已知秩零的角扭，在有限投影商上用混合多面体界计入每个高阶因子，再由角变量的幂零长度同时支付两种损失。无需中心 CM 整性。[完整证明](results/R2204-linear-in-the-period-visibility-bounds-from-the-angular-signs-and-mixed-orbit-polytopes.md)。
+
+### R2203：Geometric weight interpolation for the native slopes and removal of exterior poles before calibration
+
+用范一 CM 相位的幂作全局插值节点，两型真精度在所有阶提升至 $s(1+v_pW)+v_p((2s)!/s!)$。固定节点后可扩充 $W$ 使所有良的几何外极被原比率逐项吸收。未校准有理数的高度至多原比率行射影高度加 $O_Q(s)$，旧坏处的几何分母仅多项式。[完整证明](results/R2203-geometric-weight-interpolation-for-the-native-slopes-and-removal-of-exterior-poles-before-calibration.md)。
