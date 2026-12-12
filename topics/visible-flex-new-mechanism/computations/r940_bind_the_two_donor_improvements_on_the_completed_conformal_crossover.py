@@ -1,0 +1,2 @@
+FULL=48972903498
+PROOF='positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json'
