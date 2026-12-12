@@ -20,7 +20,7 @@ jobs:
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
           EXPECTED={'README.md':'aaab1fabd751117ca136844e2163e6442ee15917',TOPIC+'/README.md':'aeb3e498c9d8ae4bd7da8367ee214a3831c67de8'}
-          PRIVATE='1ff514f564e9404e2642aa3d86ced60c2c9d9462'
+          PRIVATE='5727ffee8b7323bd58705178cdfff5461620067c'
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
           stage=os.environ['STAGED_BRANCH']
