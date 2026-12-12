@@ -410,3 +410,5 @@
 - R940 已证明 [短螺片去标见证](results/R940-a-short-open-screw-patch-forces-a-quantitative-unmarked-gap-after-arbitrary-closed-completions.md) 同一短片五法定螺距，分离足够的末段任意闭补均有一刻δE≥10⁻¹⁴⁰。可换远端，仍须管与共同g。
 
 - [A separately bendable return sheet on the revised screw body](./results/R940-a-separately-bendable-return-sheet-of-positive-area-on-the-same-connected-exterior-boundary-as-the-revised-screw.md) has fixed material area .79807 and exact fixed first form throughout. The 309-leaf all-time mixed-ball cover and 37-leaf exterior-connection cover keep the new sheet on the unbounded boundary, together with the original screw at both endpoint neighborhoods. Initial body diameter <8.654943. Full smooth closed matching remains open.
+
+- [两种有完整滚动管的闭环面在首、中、末的刚姿Hausdorff下界](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#exact-enclosed-volumes-separate-the-chart-loaded-and-period-loaded-surfaces-by-a-definite-distance)分别超过.0005159784、.0001766582、.0000379054。两物及新的正椭球均有各自全域三Gram上界。
