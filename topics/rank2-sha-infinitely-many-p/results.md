@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2192（Elliptic Kummer classes in finite unipotent groupoids of punctured curves）**。任意数域、椭圆曲线及素数，有限族开曲线的有限幂幺群胚中，下降到该算术作用的 $H^1(k,V_pE)$ 均为有理点 Kummer，条件包括亏格至多三、超椭圆、椭圆积 Jacobian 或指定余维二对应。开曲线边界项经广义 Jacobian 与 cusp Kummer 后由外导子关系消去。[完整证明](results/R2192-elliptic-kummer-classes-in-finite-unipotent-groupoids-of-punctured-curves.md)。
+
 - **R2193（Moving one named conductor while retaining a genuine trace axis）**。保持真实轴不动，任换其遗漏导子时可独立指定真 trace 点整个 $R/P$ 约化数组的任一单位多项式，以及让零 $P$-Kummer 的旧点仍有精确 $P$ 阶约化。互反固定另一端真正交叉值的阶。标准 Euler 系混合迹的约化是下层总迹，一处零惰性范数就使之零。[完整证明](results/R2193-moving-one-named-conductor-while-retaining-a-genuine-trace-axis.md)。
 
 - **R2190（One total weight without prime selectors and an ordinary nonzero determinant in every size）**。加深同一总重 $r$ 后，同一有理互补行 $X_l=B_{r,6Ul}/(r\prod p)$ 在任意多惰性素数和指定精度读取真实矩，无独立素数选择器或互撞限制。$2N_p\mid U$ 时坏处整矩阵逐项消失。19 的普通单位球插值给无对角扰动的实际行列式精确阶 $m+v_{19}(2m-1)$。外部分母仍须控制。[完整证明](results/R2190-one-total-weight-without-prime-selectors-and-an-ordinary-nonzero-determinant-in-every-size.md)。
