@@ -11,25 +11,29 @@ import r940_move_the_exposed_hu_support_feet_by_an_invertible_full_chord_and_pri
 prev=chord.prev;patch=chord.patch;shift=chord.shift;shared=chord.shared;actual=chord.actual
 
 
-def clock_curvature(P):
+def fixed_phase_clock(P):
     r=P.radii;nu=P.angular;init=P.initial_registered.reshape(6,len(r),nu,3)
     a,b=init[1:3];speed=np.median(np.linalg.norm(np.cross(a,b),axis=2)/np.maximum(1e-12,np.sum(b*b,axis=2)),axis=1)
-    f=PchipInterpolator(r,np.minimum(45,speed));intg=f.antiderivative();out=[]
+    return np.asarray(r).copy(),np.minimum(45.,speed)
+
+
+def phase_jet(knots,rates,r):
+    f=PchipInterpolator(knots,rates);integral=f.antiderivative();V=[];D=[];DD=[]
     for a,b,c,d in ((.018,.115,.32,1.050),(.075,.41,.59,1.052),(.29,.60,.83,1.049)):
-        col=[]
+        col=[];grad=[];hess=[]
         for p in r:
-            l=actual.world.old.cutoff(float(intg(p)),float(intg(a)),float(intg(b)))
-            u=actual.world.old.cutoff(float(intg(p)),float(intg(c)),float(intg(d)))
-            v=(1-l[0])*u[1]-l[1]*u[0]
-            vv=(1-l[0])*u[2]-2*l[1]*u[1]-l[2]*u[0]
-            col.append(f(p,1)*v+f(p)**2*vv)
-        out.append(col)
-    return np.asarray(out).T
+            l=actual.world.old.cutoff(float(integral(p)),float(integral(a)),float(integral(b)))
+            u=actual.world.old.cutoff(float(integral(p)),float(integral(c)),float(integral(d)))
+            d1=(1-l[0])*u[1]-l[1]*u[0]
+            d2=(1-l[0])*u[2]-2*l[1]*u[1]-l[2]*u[0]
+            col.append((1-l[0])*u[0]);grad.append(f(p)*d1);hess.append(f(p,1)*d1+f(p)**2*d2)
+        V.append(col);D.append(grad);DD.append(hess)
+    return tuple(np.asarray(z).T for z in (V,D,DD))
 
 
-def complete(P,t,old,ddbasis):
+def complete(P,t,old,material_basis):
     r=P.radii;nu=P.angular;v=t*t*(3-2*t)*old[13:16]
-    V,D=shared.phase_basis(P);ph=V@v;d=D@v;dd=ddbasis@v
+    V,D,DD=material_basis;ph=V@v;d=D@v;dd=DD@v
     z=P.apply(None).reshape(6,len(r),nu,3)
     f=np.fft.rfftfreq(nu)*nu
     raw=np.fft.irfft(np.fft.rfft(z,axis=2)*np.exp(1j*ph[:,None]*f)[None,:,:,None],n=nu,axis=2)
@@ -138,9 +142,13 @@ def run(c,parent,make,geometry,rs):
     path=out/'shared-true-open-hu-material-disks-with-a-released-induced-initial-metric.json'
     def save():
         tmp=path.with_suffix('.partial');tmp.write_text(json.dumps(rec,separators=(',',':')));tmp.replace(path)
+    clock_rows=np.unique(np.r_[rs,np.linspace(.00116,1.059,95),np.array(c['Plate'].SPANS).ravel()])
+    clock_bank=restore(181,128,clock_rows,[0.],rad)
+    fixed_knots,fixed_rates=fixed_phase_clock(clock_bank[0.][1]);del clock_bank
+    rec['literal_material_clock']=[fixed_knots.tolist(),fixed_rates.tolist()];save()
     def world(n,nu,ranges,tt):
-        bank=restore(n,nu,ranges,tt,rad);R=bank[0.][1].radii;dd=clock_curvature(bank[0.][1])
-        z={t:complete(b[1],t,old,dd) for t,b in bank.items()}
+        bank=restore(n,nu,ranges,tt,rad);R=bank[0.][1].radii;basis=phase_jet(fixed_knots,fixed_rates,R)
+        z={t:complete(b[1],t,old,basis) for t,b in bank.items()}
         return z,R
     p=.32671;h=.00019;u0=.125
     for n,nu in ((125,104),(217,192)):
