@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2604：A nonzero central commutator of two genuine global point products at every large prime
-
-两类充分大 $p$，固定 Poincaré 1-motive 及独立有理源 $P,Q$，有限函数表中同一函数在两源的真辅助 Frobenius 积，其中心交换子阶恰 $p^{e-w_p(U)-w_p(V)+2}$。源交换取逆，相等则为一。存在一对真实支撑上的带权中心同样大，尚需回到原角矩。[完整证明](results/R2604-a-nonzero-central-commutator-of-two-genuine-global-point-products-at-every-large-prime.md)。
-
 ### R2605：The difference of two actual trace indices is the real norm kernel length without a companion row condition
 
 去掉 R2601 的伴点检测。令 $j_D$ 为 $D=A,C$ 两单迹在各 CM 槽的旋转含量之和（惯性计两次）。原迹非挠当且仅当交换迹非挠且实范数核通常 Selmer 余秩为 $p-1$，此时整个核主部长度 $j_A-j_C$。在短导子族等于两套真实剩余轨道长度之差（计两槽），相等即给原通常主部零。[完整证明](results/R2605-the-difference-of-two-actual-trace-indices-is-the-real-norm-kernel-length-without-a-companion-row-condition.md)。
+
+### R2606：Strict primitive class-number bounds in the original split and inert CM division fields
+
+自然密度一集合，固定两秩二 CM 曲线实际分裂和惯性除点域的 $d\le\log p/(\log\log p)^5$ 次子域，本原 $p$ 类长严格小于 $b\varphi(d)/2$，$b=1,2$。分裂二、三、四、六次单边群零，惯性 $p\equiv-1\bmod d$ 时相应槽全野层零。高斯实际双轴四次域全 $p$ 类群至多 $(\mathbf Z/p)^3$。[完整证明](results/R2606-strict-primitive-class-number-bounds-in-the-original-split-and-inert-cm-division-fields.md)。
