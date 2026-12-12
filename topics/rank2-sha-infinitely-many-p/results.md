@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2658（Exact orders and highest elementary divisors of the three-primary groups in a rank-stable cubic tower）**。R2654 实塔次数 $M=3^t$、$J$ 个新分支素数，整个三主部的阶的三进赋值为 $2\cdot3^{t-1}J-2t$，合成 CM 场后阶为实层平方。阶 $3^{t+1}$ 循环因子数在两场均为 $2\operatorname{rank}(\sum_{h\ne0}a_h^{-1}h_Ih_B)$，标记子集 $I,B$ 非空。$t\ge2$ 时非零配对至少给两个，能分别达到 $2$ 或 $2(2^t-1)$。同一正上密度研究 $p$ 的 $\mathbf Q(\sqrt[3]p),\mathbf Q(\sqrt[6]p),K(\sqrt[3]p),K(\sqrt[6]p)$ 四域原曲线全 $\Sha[3^\infty]$ 均零，两纯平移的秩二阶三群在实三次域同处完全主化。原 $p$ 主部仍未定。[完整证明](results/R2658-exact-orders-and-highest-elementary-divisors-of-the-three-primary-groups-in-a-rank-stable-cubic-tower.md)。
+
 - **R2657（One list of inert primes attaining all Smith minima at every wild order with uniform positive density）**。普通 $p\equiv1\bmod360$，任意精度 $h$ 同一组 $s_p$ 个惯素的每个偶前缀，在平凡角、全部野层、剩余整轴同时达到原 Smith 尾和的可见最小值，逐次相对密度下界 $e^{-1/5}-o(1)$，一致于 $h$。若第一原轨非零则只须平凡角及剩余轴两套检验。[完整证明](results/R2657-one-list-of-inert-primes-attaining-all-smith-minima-at-every-wild-order-with-uniform-positive-density.md)。
 
 - **R2656（The unsquared Selmer Pfaffian in the actual two-source Heegner point lattice at short split conductors）**。所有 $p>\sqrt s+1$、$p\mid s-1$ 的好分裂素 $s$，实际 $B$ 自由双源点格内 $(\Theta_s)=(\operatorname{Pf}N_s)$。$p>s^{2/3+\epsilon}$ 时每一本原角色真非零，有限通常 Selmer 长度 $2m_s$，最小生成数为原维数 $d$，$d/2\le m_s\le(p-1)/2$。幂次多个不同短导子，尚须 $m_s=1$。[完整证明](results/R2656-the-unsquared-selmer-pfaffian-in-the-actual-two-source-heegner-point-lattice-at-short-split-conductors.md)。
