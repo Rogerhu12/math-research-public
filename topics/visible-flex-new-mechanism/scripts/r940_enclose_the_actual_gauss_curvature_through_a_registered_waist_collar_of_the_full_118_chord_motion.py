@@ -1421,12 +1421,40 @@ def enclose_expanded_initial(options,root,out,cfg,V,K,n,scale,old):
     (out/'directed-initial-diameter-and-physical-mark-after-positive-mirror-insertion.json').write_text(json.dumps(ret,indent=2)+'\n')
 
 
+def initial_mirror_sections(options,cfg,V,K,n,scale,shared,old,out):
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+               top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(x)) for x in cfg['knots']])
+    v=V[0];wa,ax,ay=arc.angle_data(v[:n],options['quadrant'],options['angular_order'],cfg['C'])
+    coeff=src.bernstein(cfg,v[n:],K)
+    diag=[A(o).exp()*scale for o in old['endpoints'][0]['log_scale']]
+    areas=[]
+    for side in range(2):
+        phi=arc.boundary_vector(v[:n],shared,ax,ay,cfg['C'],cfg['top'],side)
+        raw=(coeff*Matrix([[w] for w in phi])).tolist()
+        value=A(0)
+        for k in range(len(cfg['mesh'])-1):
+            x=[row[0]*diag[side] for row in raw[18*k+6*side:18*k+6*side+6]]
+            z=[row[0]*diag[2] for row in raw[18*k+12:18*k+18]]
+            dz=[5*(b-a) for a,b in zip(z,z[1:])]
+            product=src.times(x,dz)
+            value+=4*sum(product)/len(product)
+        areas.append(value)
+    # y=0 contains the long x-axis intercept; x=0 contains the short y-axis intercept.
+    gap=areas[0]-areas[1];b=A(options['initial_mirror_sections']['extra_width'])
+    ret=dict(area_y_zero=str(areas[0]),area_x_zero=str(areas[1]),difference=str(gap),
+             positive_volume_difference=str((2*b*abs(gap)).lower()),width=str(b))
+    (out/'directed-initial-plane-section-areas-and-terminal-volume-difference.json').write_text(json.dumps(ret,indent=2)+'\n')
+    print('DIRECTED MIRROR SECTION AND VOLUME GAP',json.dumps(ret),flush=True)
+
+
 def main():
     cfg0=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True);ctx.prec=cfg0['precision']
     cfg=json.loads((root/'controls.json').read_text());spec=cfg['sources'][0]
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('initial_mirror_sections'):
+        return initial_mirror_sections(cfg0,cfg,V,K,n,scale,Ks,old,out)
     if cfg0.get('directed_moments'):
         import r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders as directed
         return directed.run(cfg0,root,out,cfg,V,K,n,scale,Ks,old)
