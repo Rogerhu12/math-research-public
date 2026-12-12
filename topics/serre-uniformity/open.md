@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-logarithmic-norm-order-on-the-thirteen-new-negative-free-part**](results/R2119-logarithmic-norm-order-on-the-thirteen-new-negative-free-part.md) 已证明。所有原点的 13 新负号自由 Hecke 商模数统一加强为 n≫log p。对几何特殊纤维的 Frobenius 轨道乘积取关系格，将最短关系提升到总高度 O(λ₁) 的点，在另一条失败的短关系上用乘积公式。特殊剩余 j 用局部范数回到同一格。
+
+新下界仍比可用的 (p−1)/2 小。关键在于能否证明复提升上至少两条独立的乘法方向以同时压制最后两项逐次极小值。 估计所有轨道乘积在各无穷及有限处的对数向量，检验全体共线是否可能。
+
 [**R2119-growing-norm-order-on-the-actual-thirteen-new-negative-free-part**](results/R2119-growing-norm-order-on-the-actual-thirteen-new-negative-free-part.md) 已证明。局部尖点范数在两个旧退化像的全部 M 有理点上恒零。下降后再作负号差及扭点消除，原直线差在 13 新负号自由 Hecke 子模上仍有 T_q↦q+1 的 Z/n 商，n|(p−1)/2 且 n≫√log p。整旧像不损失任何因子。
 
 必须区分实际全局点所到达的特征系与整个 13 新负号空间本来就有的 Eisenstein 同余。 联合使用全部原直线上的局部范数值，以短的乘法关系格及第二条非恒等关系改进统一增长阶。
