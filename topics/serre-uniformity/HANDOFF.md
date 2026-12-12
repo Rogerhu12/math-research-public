@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9b2b1275f3e94fc1324a48011ba43661f098db1a。
+最近读过 README 的提交：2068542f9a621f5efd8abb578c4ad4881f960b8e。
 
 ## 近期已证明
+
+- [**R2119-the-final-wild-layers-with-arbitrary-poles-and-an-exact-finite-count**](results/R2119-the-final-wild-layers-with-arbitrary-poles-and-an-exact-finite-count.md) 已证明。真极点在中间反圆分域全分裂。全深度 Miller 赋值给出模 p^h 的全支撑类群关系。固定前 h 层后，最后 h−1 层通过全部赋值条件的域数由射线类群和普通类群的有限线性问题精确给出，包含导子看不见的极点，且不重复计数。
 
 - [**R2119-integral-reflection-and-two-specializations-of-the-same-minus-class-module**](results/R2119-integral-reflection-and-two-specializations-of-the-same-minus-class-module.md) 已证明。纯圆分子塔上，反射类群与负类群有任意 j≤h 的模 p^j 完美配对。对同一个负类群令 γ=1 和 γ=1+p，分别恢复底层实际类群与反射类群的相应截断。混合塔上的偏差全落在反圆分增广理想内。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-full-doubled-anticyclotomic-field-of-an-integral-source**](results/R2119-the-full-doubled-anticyclotomic-field-of-an-integral-source.md) 已证明。整点的整个双倍层反圆分域（次数 p^{2h−1}）只由 K,p,h 决定，无任何类数假设。先在已知的中间域上除圆分差，再取反圆分范数，得到整个单位格的生成元；另用同一根式付单位根。由此排除反射类群主化，消去全部未分歧扭转。
 
-- [**R2119-the-quadratic-unit-logarithm-and-the-common-cubic-disk-rule**](results/R2119-the-quadratic-unit-logarithm-and-the-common-cubic-disk-rule.md) 已证明。对所有 p≡1 mod8，h(p)log₂(η_p)/√p≡h(−4p)−(p−1) mod16。故二处三阶惯性且 v₂(ε−1)≤4 时统一有 v₂(b_P)=k−3，原来分开的导子二与四两种判据合一。
-
 ## 当前缺口和工作文件
 
-两种特化的 p 秩相同，但更高阶可分开。混合塔上须扣除唯一 p 素点；不能直接假定其在所有层都是主理想。
+此处计算的是满足必要条件的域。即使类群关系自动成立，仍须令原曲线在同一个域上实现这些 Tate 系数、良约化素数的迹及整数单位值。
 
-检查 p 不整除 h_K 时整个单位与类群条件能否自动实现，确定还需哪些真正依赖原曲线的输入。
+在 p 不除 h_K 时求出所有通过条件的精确数，比较指定 Frobenius 与原曲线的附加关系。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
