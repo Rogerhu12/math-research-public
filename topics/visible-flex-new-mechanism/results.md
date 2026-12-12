@@ -414,3 +414,5 @@
 - R940 已证明 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
 - R940 已证明 [一个负曲率实螺面片](results/R940-a-thick-negative-curvature-helicoidal-patch-has-no-continuous-active-principal-line.md)在半径R满足全部有向法弦且R²K∈(−3/8,−1/8)，其唯一饱和的主方向在每个开子片都没有连续代表。固定正则负曲率度量下，两张C¹候选二型若在每个开集都以正测度出现，则与Codazzi矛盾。
+
+- R940 [十二个材料平移弦改变实际世界并定量缩小初径](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md#a-strictly-smaller-diameter-cap-for-a-physical-average-of-twelve-material-translations)。新435段闭环有414段承原物、21变段双足与焦全闭，双签>.30340035/.57204404D₀；同文给真谐坐标到试平标的显式线性位移界。
