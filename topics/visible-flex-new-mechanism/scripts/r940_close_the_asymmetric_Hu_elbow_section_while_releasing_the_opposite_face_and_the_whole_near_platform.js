@@ -1,7 +1,7 @@
 // The two straight faces impose different physical longitudinal curvatures.
-function buildAsymmetricHuSection(base,balanced){
+function buildAsymmetricHuSection(base,balanced,negativeOnly=false){
   const B=base.bend,st=base.straight,w=.30*B;
-  const low=.32*B,high=.64*B,span=high-low;
+  const low=(negativeOnly ? .22 : .32)*B,high=(negativeOnly ? .46 : .64)*B,span=high-low;
   const {val,div,add}=base.jet;
   const nodes=[.1834346424956498,.5255324099163290,.7966664774136267,.9602898564975363];
   const weights=[.3626837833783620,.3137066458778873,.2223810344533745,.1012285362903763];
@@ -33,7 +33,7 @@ function buildAsymmetricHuSection(base,balanced){
     function jets(v){const [curv,rr]=balanced.profile.values(v,v<=w?t:0);
       if(v<=low||v>=high)return [curv,rr];
       const z=bump(v),newK=add(curv,[lambda*z[1],lambda*z[2],lambda*z[3]]);
-      return [newK,div(val(1/.28),newK)];
+      return [newK,div(balanced.profile.values(v,0)[0],newK)];
     }
     const profile={cuts,values:jets,rate:(v)=>raw(v)+lambda*bump(v)[1]};
     const initial=base.makeArc(t,n,profile);
@@ -53,3 +53,26 @@ function buildAsymmetricHuSection(base,balanced){
   return {make,bump,end:high,begin:low,transitions:{width:high,starts:[st,base.period-high]}};
 }
 if(typeof module!=='undefined')module.exports=buildAsymmetricHuSection;
+function certifyAsymmetricClosure(){
+  function gcd(a,b){while(b!==0n){const r=a%b;a=b;b=r;}return a<0n?-a:a;}
+  function rat(x,y=1n){x=BigInt(x);y=BigInt(y);if(y<0n){x=-x;y=-y;}const d=gcd(x,y);return [x/d,y/d];}
+  const add=(a,b)=>rat(a[0]*b[1]+b[0]*a[1],a[1]*b[1]), mul=(a,b)=>rat(a[0]*b[0],a[1]*b[1]), div=(a,b)=>rat(a[0]*b[1],a[1]*b[0]);
+  const sub=(a,b)=>add(a,rat(-b[0],b[1])),le=(a,b)=>a[0]*b[1]<=b[0]*a[1];
+  const power=(a,n)=>rat(a[0]**BigInt(n),a[1]**BigInt(n)),factorial=n=>{let r=1n;for(let j=2;j<=n;j++)r*=BigInt(j);return r;};
+
+
+ const one=rat(1),zero=rat(0),pi=rat(314160,100000),w=mul(rat(12,100),pi),R=rat(28,100);
+ function antitail(m){
+   const c=Array.from({length:2*m+1},()=>zero),B=div(rat(factorial(2*m-1)),rat(factorial(m-1)**2n));
+   for(let j=0;j<=m-1;j++){
+     const comb=factorial(m-1)/(factorial(j)*factorial(m-1-j));
+     c[m+1+j]=mul(B,rat((j&1)?-comb:comb,(m+j)*(m+j+1)));
+   }return c;
+ }
+ const p=antitail(4),r=antitail(8);let net=zero;
+ for(let i=0;i<p.length;i++)for(let j=0;j<r.length;j++)
+   net=add(net,div(mul(p[i],sub(p[j]||zero,r[j])),rat(i+j+1)));
+ const upper=mul(net,div(power(w,3),power(R,2)));
+ if(le(rat(381,1000000),upper))throw Error('closure debt upper');
+ return {closureUpper:0.000381,upper:Number(upper[0])/Number(upper[1])};
+}
