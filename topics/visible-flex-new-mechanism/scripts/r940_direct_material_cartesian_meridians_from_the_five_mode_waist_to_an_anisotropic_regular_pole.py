@@ -230,7 +230,7 @@ class Image:
         if abs(z[-1])>4. or abs(z[N.ns-1])>3.:raise ValueError("pole")
         w=z[N.ns:N.ns+N.nw]
         turn=1.+w@N.turn
-        if turn.min()<.047 or turn.max()>4.:raise ValueError("waist")
+        if turn.min()<.024 or turn.max()>4.:raise ValueError("waist")
         if abs(z[0])>.27:raise ValueError('scale')
         scale=self.scale=np.exp(z[0])
         J,T,gap=N.seamjet(z)
@@ -256,9 +256,9 @@ class Image:
                 b[...,0]=a
                 Z.append(scale*b)
         self.aux=dict(scale=float(scale),gap=float(gap),waist=float(gap),mark=[0.,0.],turn=[float(turn.min()),float(turn.max())],w=w.tolist())
-        ruler=.976*N.C*scale/N.cfg['R']
-        lo=turn<.074;hi=turn>ruler
-        r=np.r_[turn[lo]-.074,turn[hi]-ruler]
+        ruler=.981*N.C*scale/N.cfg['R']
+        lo=turn<.054;hi=turn>ruler
+        r=np.r_[turn[lo]-.054,turn[hi]-ruler]
         G=np.zeros((len(r),N.nh))
         G[:,N.ns:N.ns+N.nw]=np.column_stack([N.turn[:,lo],N.turn[:,hi]]).T
         G[np.count_nonzero(lo):,0]=-ruler
@@ -456,6 +456,129 @@ def ev(Y,Z):
 
 # Joint physical clock using a Cholesky factor of the collocated
 # metric equations as a preconditioner for the dense time objective.
+
+import ctypes,subprocess,tempfile
+def build_price():
+    with tempfile.TemporaryDirectory() as path:
+        dst=Path(path)/"work.so"
+        src=r"""
+#include <cmath>
+#include <algorithm>
+#include <omp.h>
+struct Vec{
+ double x,y,z;
+};
+static inline Vec operator+(Vec x,Vec y){return {x.x+y.x,x.y+y.y,x.z+y.z};}
+static inline Vec operator-(Vec x,Vec y){return {x.x-y.x,x.y-y.y,x.z-y.z};}
+static inline Vec operator*(double t,Vec x){return {t*x.x,t*x.y,t*x.z};}
+static inline double dot(Vec x,Vec y){return x.x*y.x+x.y*y.y+x.z*y.z;}
+static inline Vec cross(Vec x,Vec y){return {x.y*y.z-x.z*y.y,x.z*y.x-x.x*y.z,x.x*y.y-x.y*y.x};}
+struct Eigen{
+ double u,v,w,p,y,r,hi,lo;
+ Eigen(Vec Y,Vec Z){
+    double D=Y.x*Y.z-Y.y*Y.y;
+    u=1./std::sqrt(Y.x);v=-Y.y/std::sqrt(Y.x*D);w=std::sqrt(Y.x/D);
+    double x=Z.x*u*u,z=Z.x*v*v+2*Z.y*v*w+Z.z*w*w;
+    y=u*(Z.x*v+Z.y*w);
+    p=(x-z)*.5;r=std::sqrt(p*p+y*y+1.e-28);
+    hi=(x+z)*.5+r;lo=(x+z)*.5-r;
+ }
+ Vec pull(double f,double g){
+    double a=(f+g)*.5,b=(f-g)*.5/r;
+    double d=a+b*p,e=b*y,k=a-b*p;
+    return {d*u*u+2*e*u*v+k*v*v,2*(e*u*w+k*v*w),k*w*w};
+ }
+};
+static constexpr int size=32;
+extern "C" double field(int n,int nt,int power,double R,double threshold,double margin,double fw,
+         double ball,const double *F,const double *H,const double *Q,const double *weight,
+         const double *radial,double *adj){
+    constexpr int M=19;
+    double energy=0.;int bad=0;
+    #pragma omp parallel for num_threads(4) reduction(+:energy) reduction(|:bad) schedule(static)
+    for(int p0=0;p0<n;p0+=size){
+        int b=std::min(n-p0,size);
+        alignas(64) double A[18][M][size],Z[18][M][size],X[18][size],G[18][size];
+        Vec W[size],sum[size];
+        for(int i=0;i<18;i++)for(int j=0;j<M;j++){
+            int pos=(i*M+j)*n+p0;
+            for(int k=0;k<size;k++){A[i][j][k]=(k<b)?F[pos+k]:0.;Z[i][j][k]=0.;}
+        }
+        for(int k=0;k<b;k++){int q=p0+k;W[k]={Q[q],Q[n+q],Q[2*n+q]};sum[k]={};}
+        auto term=[&](double x,double w){
+            if(x<=0.)return 0.;
+            double d=x*w*1000.,a=1.;
+            for(int j=0;j<power-1;j++)a*=d;
+            energy+=a*d/power;return a*w*1000.;
+        };
+        for(int t=0;t<nt;t++){
+            for(int i=0;i<18;i++){
+                std::fill_n(X[i],size,0.);
+                for(int j=0;j<M;j++){
+                    double u=H[t*M+j];
+                    #pragma omp simd
+                    for(int k=0;k<size;k++)X[i][k]+=u*A[i][j][k];
+                }
+            }
+            bool active=false;
+            for(int k=0;k<b;k++){
+                auto at=[&](int i)->Vec{return {X[i][k],X[i+1][k],X[i+2][k]};};
+                Vec pos=at(0),U=at(3),V=at(6),B=at(9),C=at(12),D=at(15);
+                Vec P={dot(U,U),dot(U,V),dot(V,V)};
+                double ar=std::sqrt(P.x*P.z-P.y*P.y);
+                if(!(ar>.0625)){bad=1;continue;}
+                Vec N=(1./ar)*cross(V,U);
+                Eigen e(W[k],P),f(P,{-R*dot(N,B),-R*dot(N,C),-R*dot(N,D)});
+                double h=radial[p0+k];
+                double l=term(e.hi-1.-threshold,1.),m=-term(1.-e.lo-threshold,1.);
+                double r=term(f.hi-margin,fw),s=-term(-f.lo-margin,fw);
+                double up=-term(.062-U.z/h,.43)/h;
+                double cyl=(pos.x*N.x+pos.y*N.y-R*(N.x*N.x+N.y*N.y))/(h*h);
+                double y=-term(.104-cyl,.21)/(h*h);
+                double rad=t==0?std::sqrt(dot(pos,pos)):1.;
+                double q=t==0?term(rad-ball,5.)/rad:0.;
+                if((l==0.)&&(m==0.)&&(r==0.)&&(s==0.)&&(up==0.)&&(y==0.)&&(q==0.)){
+                    for(int i=0;i<18;i++)G[i][k]=0.;
+                    continue;
+                }
+                active=true;
+                Vec K=e.pull(l,m)+f.pull(-f.hi*r,-f.lo*s);
+                sum[k]=sum[k]+e.pull(-e.hi*l,-e.lo*m);
+                Vec T=f.pull(r,s);
+                Vec n=-R*(T.x*B+T.y*C+T.z*D)+y*Vec{pos.x-2*R*N.x,pos.y-2*R*N.y,0.};
+                Vec u=(1./ar)*(n-dot(n,N)*N);
+                auto put=[&](int i,Vec v){G[i][k]=v.x;G[i+1][k]=v.y;G[i+2][k]=v.z;};
+                put(0,q*pos+y*Vec{N.x,N.y,0.});
+                put(3,2*K.x*U+K.y*V+Vec{0.,0.,up}+cross(u,V));
+                put(6,2*K.z*V+K.y*U+cross(U,u));
+                put(9,(-R*T.x)*N);put(12,(-R*T.y)*N);put(15,(-R*T.z)*N);
+            }
+            if(active)for(int i=0;i<18;i++)for(int j=0;j<M;j++){
+                double u=H[t*M+j];
+                #pragma omp simd
+                for(int k=0;k<b;k++)Z[i][j][k]+=u*G[i][k];
+            }
+        }
+        for(int i=0;i<3;i++)for(int j=0;j<M;j++)for(int k=0;k<b;k++){
+            Vec S=sum[k];double u=A[i+3][j][k],v=A[i+6][j][k];
+            Z[i+3][j][k]+=weight[j]*(2*S.x*u+S.y*v);
+            Z[i+6][j][k]+=weight[j]*(2*S.z*v+S.y*u);
+        }
+        for(int i=0;i<18;i++)for(int j=0;j<M;j++){
+            int pos=(i*M+j)*n+p0;
+            for(int k=0;k<b;k++)adj[pos+k]=Z[i][j][k];
+        }
+    }
+    return bad?-1.:energy;
+}
+"""
+        subprocess.run(["g++","-O3","-fno-math-errno","-ffp-contract=off","-march=native","-std=c++20","-fopenmp","-fPIC","-shared","-x","c++","-","-o",str(dst)],input=src,text=True,check=True)
+        test=ctypes.CDLL(str(dst)).field
+    test.argtypes=[ctypes.c_int]*3+[ctypes.c_double]*5+[ctypes.c_void_p]*6
+    test.restype=ctypes.c_double
+    return test
+native_price=build_price()
+
 class Arrow(Joint):
     def build(self,x,st):
         N=self.N
@@ -503,7 +626,7 @@ class Arrow(Joint):
         Z=Y[:,[1,0,2],:,:,::-1].copy()
         Z[[2,4]]*=-1
         return Z
-    def cost_grad(self,z,args,detail=False):
+    def cost_grad(self,z,args,detail=False,native=True):
         x=self.direct(z);parts=list(self.unpack(x));N=self.N
         m=len(self.ims)-1;R=self.cfg["R"]
         power,threshold,margin,fw=args
@@ -516,13 +639,25 @@ class Arrow(Joint):
             energy+=np.sum(P*Q)/power
             return Q*(weight/unit)
         F=[o.map(q,not detail) for o,q in zip(self.ims,parts)]
-        ref=F[0];G=gram(ref)
+        ref=F[0]
         controls=np.stack(F[1:]+F[:1],axis=2)
         fields=np.concatenate([controls,self.flip(controls[:,:,m-1::-1])],axis=2)
+        u=self.cfg["fraction"]
+        w=np.full(2*m+1,u/(2*m));w[0]*=.5;w[-1]*=.5;w[m]+=1.-u
+        # Positive tensor on the same material disk, independent of time.
+        G=np.einsum("ikrp,k->irp",gram(fields),w)
         base=fields.reshape(6,3,2*m+1,-1)
         grad=np.zeros_like(fields) if not detail else None
         peak={}
-        for i0 in range(0,len(self.T),10):
+        if not detail and native:
+            az=len(N.phi)
+            arrays=[np.ascontiguousarray(M,dtype=float) for M in [fields,self.T,G,w,np.repeat(N.radial[:,0],az)]]
+            grad=np.zeros_like(arrays[0])
+            assert arrays[1].shape==(len(self.times),19) and arrays[0].shape==(6,3,19,len(N.v),az)
+            energy=native_price(az*len(N.v),len(self.times),power,R,threshold,margin,fw,self.cfg["outer"],
+                *[M.ctypes.data for M in arrays+[grad]])
+            if energy<0.:raise ValueError("nonimmersion")
+        for i0 in range(0,len(self.T) if detail or not native else 0,10):
             h=self.T[i0:i0+10]
             T=(h@base).reshape(6,3,len(h),len(N.v),len(N.phi))
             X,U,V,B,C,D=T
@@ -561,8 +696,8 @@ class Arrow(Joint):
             J=np.stack([dX,dU,dV,-R*f*normal,-R*g*normal,-R*j*normal])
             grad+=(h.T@J.reshape(6,3,len(h),-1)).reshape(grad.shape)
             l,b0,c0=[np.sum(t,axis=0) for t in proj(-gh*p,-gl*q)]
-            grad[1,:,m]+=2*l*ref[1]+b0*ref[2]
-            grad[2,:,m]+=2*c0*ref[2]+b0*ref[1]
+            grad[1]+=w[None,:,None,None]*(2*l*fields[1]+b0*fields[2])
+            grad[2]+=w[None,:,None,None]*(2*c0*fields[2]+b0*fields[1])
         if detail:
             return dict(**peak,waist=min(u.aux['turn'][0] for u in self.ims),
                 gap=self.ims[1].aux['gap'],mark=self.ims[1].aux['mark'],scale=self.ims[0].scale)
@@ -583,134 +718,67 @@ class Arrow(Joint):
         val=(power*energy+1.e-45)**(1./power)
         return val,self.adjoint(np.concatenate(d))/(val**(power-1))
 
-def weighted(cfg,U):
-    m=len(U)//2;f=cfg['fraction']
-    w=np.full(len(U),f/(2*m));w[0]*=.5;w[-1]*=.5;w[m]+=1.-f
-    return sum(t*gram(X) for t,X in zip(w,U))
-def grid(cfg,rows,K,groups):
+def price(cfg,rows,K,x,count):
     from types import SimpleNamespace
-    o=Arrow(cfg,groups,rows,K)
-    N=o.N
-    assert len(coeff)==len(o.x)
-    F=[im.map(t) for im,t in zip(o.ims,o.unpack(coeff))]
-    controls=np.stack(F[1:]+F[:1],axis=2)
-    fields=np.concatenate([controls,o.flip(controls[:,:,-2::-1])],axis=2)
-    x=fields.transpose(2,0,1,3,4).reshape(len(rows),6,3,-1)
-    v=np.repeat(N.v,len(N.phi))
-    return SimpleNamespace(V=v,nodes=len(v)),x,N.phi
-def lattice(cfg,rows,K,groups):
-    o,P,phi=grid(cfg,rows,K,groups)
-    a,b,c=weighted(cfg,P)
-    D=a*c-b*b
-    E=np.column_stack([a,b,c])
-    u=1./np.sqrt(a);w=np.sqrt(a/D);v=-b/np.sqrt(a*D)
-    # Express all maps in one and the same material orthonormal frame.
-    A=P[:,1]*u
-    B=P[:,1]*v+P[:,2]*w
-    R=np.stack([A,B],axis=1).reshape(len(rows),-1)
-    n=cfg["den"]
-    T=interpolation(len(rows),np.arange(n//2+1)/n)
-    def at(j):return (T[j]@R).reshape(2,3,-1)
-    def quadratic(U):
-        a,b=U
-        return np.stack([dot(a,a),dot(a,b),dot(b,b)])
-    def peak(M):
-        a,b,c=M
-        return .5*(a+c+np.hypot(a-c,2*b))
-    def walk(e):
-        t=0
-        breakpoints=[0]
-        X=at(0)
-        I=np.array([1.,0.,1.])[:,None]
-        L=I-quadratic(X)
-        G=cfg["ng"]
-        record=[]
-        while t<n//2:
-            def test(k):
-                Y=at(k)
-                Q=I-quadratic(Y)
-                GG=quadratic(X-Y)
-                price=-1.
-                for j in range(G):
-                    u=j/G;v=(j+1)/G
-                    Z=peak((1-(u+v)/2)*L+(u+v)/2*Q+((u+v)/2-u*v)*GG)
-                    z=np.max(Z)
-                    if z>price:
-                        price=z
-                        i=Z.argmax()
-                        site=[j,float(o.V[i]),float(phi[i%len(phi)])]
-                return float(price),site
-            left=t
-            right=min(n//2,t+cfg["trial_jump"])
-            while test(right)[0]<e:
-                left=right
-                if left==n//2:break
-                right=min(n//2,t+2*(left-t))
-            while right-left>1:
-                mid=(left+right)//2
-                if test(mid)[0]<e:left=mid
-                else:right=mid
-            if left==t:raise ValueError("no first step")
-            k=left if left==n//2 else t+max(1,int((left-t)*cfg["safety"]))
-            value,site=test(k)
-            record.append([value,t,k,site])
-            t=k
-            X=at(t);L=I-quadratic(X)
-            breakpoints.append(t)
-        return dict(breakpoints=breakpoints,price=max(record),target=e)
-    return [walk(e) for e in cfg["budgets"]]
-def inspect(cfg,rows,K,groups,items):
-    o,P,phi=grid(cfg,rows,K,groups)
-    n=cfg["den"]
-    t=np.arange(n//2+1)/n
-    T=interpolation(len(rows),t)
-    P=P.reshape(len(rows),-1)
-    def at(k):return (T[k]@P).reshape(6,3,-1)
-    G=weighted(cfg,P.reshape(len(rows),6,3,-1))
-    def check(item):
-        seq=item["breakpoints"]
-        best={}
-        def save(key,Z,time):
-            i=np.argmax(Z);val=float(Z[i])
-            if key not in best or val>best[key][0]:best[key]=[val,time,float(o.V[i]),float(phi[i%len(phi)])]
-        X=at(0)
-        for a,b in zip(seq,seq[1:]):
-            Y=at(b)
-            gx=gram(X);gy=gram(Y);z=gram(Y-X)
-            for j in range(cfg["ng"]):
-                u=j/cfg["ng"];v=(j+1)/cfg["ng"]
-                h=(u+v)/2
-                _,lo,_=ev(G,(1-h)*gx+h*gy-(h-u*v)*z)
-                save("mixed",1-lo,(a*(1-h)+b*h)/n)
-            for r in range(cfg["probe"]+1):
-                w=r/cfg["probe"];time=(a*(1-w)+b*w)/n
-                Q=(1-w)*X+w*Y
-                F,U,V,A,B,D=Q
-                g=gram(Q)
-                hi,lo,_=ev(G,g)
-                save("metric",np.maximum(hi-1.,1.-lo),time)
-                normal=outer(V,U)/np.sqrt(g[0]*g[2]-g[1]*g[1])
-                kh,kl,_=ev(g,[-cfg["R"]*dot(normal,q) for q in [A,B,D]])
-                save("focus",np.maximum(kh,-kl),time)
-                save("height",-U[2]/(1.-o.V),time)
-                save("cylinder",(cfg["R"]*dot(normal[:2],normal[:2])-dot(normal[:2],F[:2]))/(1.-o.V)**2,time)
-                if not a and not r:save("radius",np.sqrt(dot(F,F)),0.)
-            X=Y
-        return dict(n=len(seq)-1,sites=o.nodes,best=best,**item)
-    return [check(d) for d in items]
+    st=cfg["check"]
+    obj=Arrow(cfg,st,rows,K)
+    obj.times=(1.-np.cos(.5*np.pi*np.arange(count+1)/count))/2
+    obj.T=interpolation(19,obj.times)
+    obj.direct=lambda v:v
+    check=obj.cost_grad(x,(4,.001,.97,.21),True)
+    log("ARROW_AUDIT",clocks=len(obj.times),angles=len(obj.N.phi),radii=len(obj.N.v),motion=check)
+    return check
+
 def main():
+    from scipy.optimize import minimize
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
-    raw=Path(cfg["sources"][0]["input"])
-    assert hashlib.sha256(raw.read_bytes()).hexdigest()==cfg["sources"][0]["sha"]
-    data=np.load(raw,allow_pickle=False)
-    global coeff
-    coeff=data["x"].copy()
-    y=data["rows"].copy();K=float(data["K"])
-    y[18]=y[9]
-    begin=time.monotonic()
-    items=lattice(cfg,y,K,cfg["search"])
-    log("BREAKS",items=items,seconds=time.monotonic()-begin)
-    verify=inspect(cfg,y,K,cfg["validation"],items)
-    dest=out/"limits.json";dest.write_text(json.dumps(verify))
-    log("PROBE",data=verify,sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+    item=cfg["sources"][0];source=Path(item["input"])
+    assert hashlib.sha256(source.read_bytes()).hexdigest()==item["sha"]
+    prev=np.load(source,allow_pickle=False)
+    K=float(prev["K"]);saved=prev["rows"]
+    assert len(saved)==19
+    rows=saved.copy()
+    rows[18]=rows[9]
+    init=Joint(cfg,cfg["fit"][0],rows,K)
+    x=prev['x'].copy()
+    assert x.shape==init.x.shape
+    start=time.monotonic()
+    log("ARROW_INITIAL",n=len(x),shared=x[:init.N.ns].tolist(),disks=init.audit(x))
+    first=price(cfg,rows,K,x,cfg["count"])
+    assert first["metric"][0]<.00225 and first["focus"][0]<1.025
+    for k,st in enumerate(cfg["fit"]):
+        control=Arrow(cfg,st,rows,K)
+        control.build(x,st)
+        z=np.zeros_like(x)
+        for steps,*args in st["prices"]:
+            def fun(v):
+                try:return control.cost_grad(v,args)
+                except ValueError:return 1.e6+float(v@v),2*v
+            c,g=fun(z);assert c<1.e5
+            if args==st["prices"][0][1:]:
+                v,h=control.cost_grad(z,args,False,False)
+                test=float(np.linalg.norm(g-h)/np.linalg.norm(h))
+                log("MATRIX_CHECK",value=abs(v-c),gradient=test)
+                assert abs(v-c)<1.e-7*max(abs(v),1.) and test<1.e-6
+            u=g/np.linalg.norm(g)
+            errors=[]
+            for h in [.001,.00003,.000001]:
+                diff=(fun(z+h*u)[0]-fun(z-h*u)[0])/(2*h)
+                errors.append(float(abs(diff-g@u)/max(1.e-9,abs(g@u))))
+            log("ARROW_DERIV",errors=errors,start=float(c))
+            assert min(errors)<.003
+            seq=[0]
+            def callback(v):
+                seq[0]+=1
+                if seq[0]%35==0:log("ARROW_STEP",index=seq[0],check=control.cost_grad(v,args,True),seconds=time.monotonic()-start)
+            result=minimize(fun,z,jac=True,method="L-BFGS-B",callback=callback,options=dict(maxiter=steps,maxcor=56,ftol=1.e-13,gtol=1.e-10,maxls=36))
+            z=result.x
+            log("ARROW_PASS",steps=result.nit,end=float(result.fun),reason=str(result.message),check=control.cost_grad(z,args,True),seconds=time.monotonic()-start)
+        x=control.direct(z)
+        # The packed x vector contains every moving first harmonic too.
+        dst=out/f"arrow-{k}.npz"
+        np.savez_compressed(dst,x=x,rows=rows,K=K)
+        check=price(cfg,rows,K,x,cfg["count"])
+        log("ARROW_END",index=k,shared=x[:control.N.ns].tolist(),check=check,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-start)
+        del control
 if __name__=="__main__":main()
