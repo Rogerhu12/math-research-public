@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2706（At most twelve rank-one quadratic twists annihilate a fixed rational $p$-adic direction in the anticyclotomic height）**。对 $389\mathrm a1$ 每个普通 $p$，非零 Mordell–Weil $p$ 进方向与虚二次解析秩一扭反不变点的反圆分高度至多在十二域为零，有理方向至多四域。任意十三域的半阿贝尔局部对数在完备域或 $\mathbf C_p$ 上张满三维。惰性分歧用非零反不变迹，分裂时两局部项相加。真通用范数有同一例外界。[完整证明](results/R2706-at-most-twelve-rank-one-quadratic-twists-annihilate-a-fixed-rational-p-adic-direction-in-the-anticyclotomic-height.md)。
+
 - **R2705（Two fixed-level cusp form sequences and a half-range Rankin–Cohen return for the complete ordinary first digit）**。原普通一导首位在强射线上由两列固定级别尖形式的第 $p$ 项读出，权 $p+1$ 的整系数除 $p$ 与权 $2p-2$ 的修正。旧表每个左平移的方向多项式内项都是固定截面互补 Taylor 系数。右单位配对消中项及端项，只留 $1\le t<(p-1)/2$，Rankin–Cohen 括号阶 $t-1$ 的归一分母均为单位，原始输入没有活动素数层或插值表。[完整证明](results/R2705-two-fixed-level-cusp-form-sequences-and-a-half-range-rankin-cohen-return-for-the-complete-ordinary-first-digit.md)。
 
 - **R2704（All integral $q$-level translates give one angular ideal despite uniform primitive values on free tangent frames）**。固定 Brandt 顶点自由选标架，正比例端点令积在 $\mathbf F_q^\times/(\mathbf F_q^\times)^{p^h}$ 均布。固定原三次包后全部 $q$ 主同余深度真整测试向量到 $\Theta_q$ 的像仍为原理想，逐层射影直线增量剩余不可约并在真函数中饱和。[完整证明](results/R2704-all-integral-q-level-translates-give-one-angular-ideal-despite-uniform-primitive-values-on-free-tangent-frames.md)。
