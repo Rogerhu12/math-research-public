@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3fdff28f9439c2d9ffefa4d1e637e38d8d08bca5。
+最近读过 README 的提交：92d7281f8624a358d50eb0e49867b9fff88bf9b8。
 
 ## 近期已证明
+
+- [**R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime**](results/R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime.md) 已证明。在每个充分大的惰性层，K=Q(√−3) 的两种实际配对若去 6p 全为三次局部因子，则导子或含小阶剩余类 q^{2a}=1（模 p，a≤exp((log₂p)²)），或含一个相对密度 ≤exp(−p^ε) 的奇异素数，或至少有 p^{1−2ε} 个不同的奇异素因子。相对密度对任意可解域条件成立。二处分歧型在除 X^{o(1)} 个层外可删首项。
 
 - [**R2119-unconditional-in-the-inert-level-nearly-quadratic-singular-multiplicity**](results/R2119-unconditional-in-the-inert-level-nearly-quadratic-singular-multiplicity.md) 已证明。去掉三幂大小和 p+1 分解的全部限制。在 K=Q(√−3) 的两种实际配对且去 6p 全为三次局部因子的条件下，每个充分大惰性 p 的实际导子必须击中至少 p² exp(−C log₂p log₃p) 个带标号的复系统，仅计主系列指数 ≤exp((log₂p)²)。这里 log_j 是迭代对数。没有预设可逆性或奇异素数数目。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-linear-rank-from-sampling-the-principal-series-exponent-on-two-angular-sets**](results/R2119-linear-rank-from-sampling-the-principal-series-exponent-on-two-angular-sets.md) 已证明。在特征三将若干主系列配对按指数和排成一个矩阵。若有一个孤立的非正规化子双陪集，两边角集合各容纳正比例短等差数列，则用与角密度倒数及角指数成正比的主系列抽样即可得线性秩。不要求角集合由小模数余类构成，且容许舍弃稀少的主系列指数。
 
-- [**R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level**](results/R2119-preserving-the-two-pairing-exclusions-through-nearly-linearly-many-cubic-primes-at-every-level.md) 已证明。在全部惰性 p 上，对两种配对排除构造共同素数集，漏掉的密度小于 p 的任意负幂，九倍层另去掉 ±1。允许其中 φ(p−1)/(4 log²p) 个不同三次素因子，并可另加任意多个全可逆素因子，仍得 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。用初始配对子式的单项式指数分配损失，不要求各剩余系统可逆。
-
 ## 当前缺口和工作文件
 
-尚须从实际分歧与共同角条件排除如此多的奇异系统，并处理不匹配的低层、非三次余因子和变化 Cartan 域。
+即使极小密度的素数也可能出现在实际导子里。还须排除可约系统、多素因子累积和单个高度奇异的因子，不能由密度直接估计实际个数。
 
-对每个 p 估计单个 q 同时击中的系统数，利用大像独立性，在无任何例外层下得到必须出现的低密度因子或很多不同素因子。
+在二处分歧型尝试直接舍去所有可能可约的主系列，研究角方向限定的奇异轨迹与真实局部惯性是否相容。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
