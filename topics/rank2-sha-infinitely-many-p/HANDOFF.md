@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2727：One fixed primitive exterior valuation within a power-saving distance of almost every original prime index
-
-长度 $X^{1-\delta}$、$\delta<1/5$ 的短区间内，几乎每行 $q$ 在 $q$ 下方有许多同一非零赋值 $D^*$ 的素方向，对所有 $t\nmid D^*$ 同时给单位三角子式。[完整证明](results/R2727-one-fixed-primitive-exterior-valuation-within-a-power-saving-distance-of-almost-every-original-prime-index.md)。
-
-### R2728：A single integral torus character and the full Brandt array in global CM point reductions
-
-对每个 $K$ 分裂、固定第二域惰性的充分大 $q$，一枚范数 $\ll q$ 的整环面特征与导子 $\ll q$ 的全局 CM 点在连通约化中给出完整 Brandt 表，无 $q+1+a_q(B)$ 整除条件。[完整证明](results/R2728-a-single-integral-torus-character-and-the-full-brandt-array-in-global-cm-point-reductions.md)。
-
 ### R2729：A nonisotropic local line and integral global cofactors at a completely split residual conductor
 
 非 CM 曲线大素数且无局部残余不变量时，在完全分裂驯导子的非平凡角色整商上 Kato 向量可被全局余子式整除。用非迷向局部线和惯性、Frobenius 双参数排除公共高度一因子，不假设普通。[完整证明](results/R2729-a-nonisotropic-local-line-and-integral-global-cofactors-at-a-completely-split-residual-conductor.md)。
+
+### R2730：A natural quotient of genuine elliptic units at every large prime and the ramification test for the whole principal series
+
+非 CM、有理三挠、秩三的固定曲线，其挠切线比值给真坏处单位。一次标量单位模在所有大素数满射 $E[p]$，通常 Selmer 在 $p$ 非零定位迫使出现完整 $p+1$ 维主级数。普通、超奇异两型的单位根与通常点分歧跳不同。真单位总模维数 $\gg p^{4/3}/(\log p)^2$。[完整证明](results/R2730-a-natural-quotient-of-genuine-elliptic-units-at-every-large-prime.md)。
