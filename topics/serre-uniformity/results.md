@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point**](results/R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point.md) 已证明。只要有一个充分大异常素数，则所有达到的非裂正规化子素数幂层（包括小素数）在阿贝尔闭包和任一互素本原点之上同时给出完整范数一群。各单点域的最大阿贝尔子域恰为范数角色域。全部大素数的完整塔也同时保留各自在阿贝尔闭包上的像。
+
 - [**R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime**](results/R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime.md) 已证明。存在绝对常数 B。若有理非 CM 曲线有一枚超过 B 的非满素数，则在每一个正整数 n 的所有本原挠点上同时传递，不论 j 是否有分母。每个单点域、横坐标域和循环子群域均达到最大次数。证明在同一真实尖以投影交项的精确平均排除所有辅助层失败。
 
 - [**R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character**](results/R2119-no-primitive-auxiliary-frequency-at-a-true-pole-with-any-even-central-character.md) 已证明。固定 m>1，非整 j 的大异常素数迫使原 Galois 像在每个真实 Tate 标架下所有偶中心的 m 阶本原协向量不变函数，其仿射本原加法 Fourier 系数精确为零。采用对偶标记，使中心与模曲线上的钻石算子相符。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point**](results/R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point.md) 已证明。只要有一个充分大异常素数，则所有达到的非裂正规化子素数幂层（包括小素数）在阿贝尔闭包和任一互素本原点之上同时给出完整范数一群。各单点域的最大阿贝尔子域恰为范数角色域。全部大素数的完整塔也同时保留各自在阿贝尔闭包上的像。
+
+完整互补分点域与一个互补点域仍有区别。尤其小素数的额外层可能通过共同可解商与某些大素数纠缠。全阶向量传递本身不排除孤立大素数。 分析所有阶传递后的完整互补塔及跨素数分歧的实际二次角色。
+
 [**R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime**](results/R2119-simultaneous-transitivity-on-all-primitive-torsion-with-one-large-exceptional-prime.md) 已证明。存在绝对常数 B。若有理非 CM 曲线有一枚超过 B 的非满素数，则在每一个正整数 n 的所有本原挠点上同时传递，不论 j 是否有分母。每个单点域、横坐标域和循环子群域均达到最大次数。证明在同一真实尖以投影交项的精确平均排除所有辅助层失败。
 
 全阶传递仍容许完整非裂正规化子。要排除单个大素数，须利用超过单点域的信息，或证明某一辅助层必然真减次。 在任意分母下把全阶传递搬到阿贝尔闭包上的联合像、所有扭曲和单点基变换，定位还可能存在的非阿贝尔交域。
