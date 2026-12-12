@@ -72,6 +72,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_fit_shared_interior_and_exterior_cylinder_fields_to_the_retained_fifth_sphere_without_freezing_the_solid_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_rebuild_each_fifth_sphere_inside_its_own_hull_while_solving_for_one_actual_initial_metric_across_all_times.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_independent_true_contact_regions_of_the_fifth_sphere_with_spatially_certified_convex_chord_budgets.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_normal_second_jets_on_the_true_focal_and_two_contact_feet_of_the_fifth_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_separate_the_complete_metric_windows_of_two_independently_moving_fifth_sphere_tangent_frames.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_material_supported_world_chords_up_to_both_protected_ends_of_the_actual_fifth_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_interpolate_the_registered_first_and_second_forms_of_two_true_surface_disks_in_a_moving_orthonormal_frame.py
@@ -249,6 +250,8 @@ jobs:
               programs.append('r940_rebuild_each_fifth_sphere_inside_its_own_hull_while_solving_for_one_actual_initial_metric_across_all_times.py')
           if cfg.get('release_local_chord_budgets_and_signed_first_jets_in_the_true_fifth_sphere'):
               programs.append('r940_fit_independent_true_contact_regions_of_the_fifth_sphere_with_spatially_certified_convex_chord_budgets.py')
+          if cfg.get('restore_ordered_foot_eighth_for_normal_second_jet_controls'):
+              programs.append('r940_fit_normal_second_jets_on_the_true_focal_and_two_contact_feet_of_the_fifth_sphere.py')
           if cfg.get('separate_every_direction_of_the_two_independently_moving_true_fifth_sphere_metric_frames'):
               programs.append('r940_separate_the_complete_metric_windows_of_two_independently_moving_fifth_sphere_tangent_frames.py')
           if cfg.get('support_fifth_sphere_world_chords_in_the_entire_open_material_cap'):
