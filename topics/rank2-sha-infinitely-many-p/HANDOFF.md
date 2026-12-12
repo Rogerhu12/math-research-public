@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：cc2104815f061814d792a1643b1bfbdd2d83bd7b
+最近读过的提交：43626c9789147db212b62e28310380ef6a0c640c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2313：One binomial normalizes both types and linear forms in the target alone read all depths
-
-用 $\binom{(a-1)/2}{e_a/6}$ 同时归一两型，真线性组合只用原 $C$ 导数，无参考导数输入。普通最大权至多 $(2X+1)(1+O(1/X))M$，惯性改为 $5/4+O(1/X)$，整段分母恰为 $\prod_{X<p\le2X}p^{(M-t_p)_+}$。每项高度 $O(XM\log(2XM))$，精度任意。[完整证明](results/R2313-one-binomial-normalizes-both-types-and-linear-forms-in-the-target-alone-read-all-depths.md)。
-
 ### R2314：A degree-p one-sided ray bound for the original corank and the stable and transient unit norm groups
 
 一侧完整 pro-$p$ 群在 $F_\infty$ 上自由。两旧点严格方向的度 $p$ 标记域 $J$ 满足 $2+r\le d_\pi(J)=1+\dim V_\pi(J)$，仅须在选定 $\pi$ 位检验虚单位。单线循环上各权真单位范数指数最终恒定，向下范数像恰为旧 Iwasawa 歧义商。[完整证明](results/R2314-a-degree-p-one-sided-ray-bound-for-the-original-corank-and-the-stable-and-transient-unit-norm-groups.md)。
@@ -41,3 +37,7 @@
 ### R2315：A factorial correction below the Gaussian threshold and an order-two entire test with only genuine first-digit denominator primes
 
 固定 Euler 原函数乘 $\lfloor(n+1)/5\rfloor!^2$ 得十阶双 Laplace 整函数。用二分中央二项递推则保留二阶、型 $2^{16/5}\kappa$。两者约分分母精确给 $n\pm1$ 中原一导为单位的素数乘积，消去全部非主背景，无固定素数转嫁。[完整证明](results/R2315-a-factorial-correction-below-the-gaussian-threshold-and-an-order-two-entire-test-with-only-genuine-first-digit-denominator-primes.md)。
+
+### R2316：Dividing the generic K3 cycle on curve covers forces a Prym congruence with an explicit height bound
+
+任意常数不变盖 $C\to T$ 上若实际 K3 循环可 $p^{e+s}$ 除，$f^*$ 与整个有理 Hom 格的 Rosati 配对可 $p^s$ 除。格内容不足时强迫 $E[p^{s-t}]$ 嵌入同源部与正交余因子之交，联合受同一 Jacobian 显式高度约束。属一盖必有 $p^{2s}\mid\deg f$。[完整证明](results/R2316-dividing-the-generic-k3-cycle-on-curve-covers-forces-a-prym-congruence-with-an-explicit-height-bound.md)。
