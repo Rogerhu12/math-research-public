@@ -98,6 +98,8 @@ function certifyLongHuLegs(g,profile,length,centerY,grid=4000){
 function makeFullyRollingHuMovie(base,initial,ref,u,options={}){
  const uniform=options.uniform??true,globalScale=options.similarity??false,M=2.827,c=1-u,k=base.elbow,e=ref.ext;
  if(!(u>=0&&u<=1)||globalScale&&!uniform)throw Error('unsupported centerline or scaling clock');
+ const neutral=options.neutralOrigin??0;
+ if(neutral&&(!uniform||c<=0||neutral>0))throw Error('the neutral section requires a positive uniform curvature fraction');
  const sigma=globalScale?Math.sqrt(M/(1+c*(M-1))):1;
  const nodes=[.1834346424956498,.525532409916329,.7966664774136267,.9602898564975363],wt=[.362683783378362,.3137066458778873,.2223810344533745,.1012285362903763];
  const integrate=(f,a,b)=>{let v=0;const m=(a+b)/2,h=(b-a)/2;for(let i=0;i<4;i++)v+=wt[i]*(f(m+h*nodes[i])+f(m-h*nodes[i]));return h*v;},sum=(x,y)=>x.map((a,i)=>a+y[i]),mul=(x,s)=>x.map(a=>a*s);
@@ -107,9 +109,11 @@ function makeFullyRollingHuMovie(base,initial,ref,u,options={}){
  function curve(s){if(cache.has(s))return cache.get(s);const sg=Math.sign(s)||1,abs=Math.abs(s),d=Math.max(0,Math.min(1,(abs-.4)/e)),lo=Math.min(.4,abs)*sg,w=1-3*d*d+2*d*d*d,kw=x=>rawCurv(sg*(.4+x*e))*(1-3*x*x+2*x**3),ang=x=>clock(lo)+sg*e*integrate(kw,0,x);
  const a=ang(d),T=[Math.cos(a),Math.sin(a),0],n=[-Math.sin(a),Math.cos(a),0];let X=[0,0,0];for(let i=0;i<4;i++){X[0]+=integrate(x=>Math.cos(clock(x)),lo*i/4,lo*(i+1)/4);X[1]+=integrate(x=>Math.sin(clock(x)),lo*i/4,lo*(i+1)/4);}X[0]+=sg*e*integrate(x=>Math.cos(ang(x)),0,d);X[1]+=sg*e*integrate(x=>Math.sin(ang(x)),0,d);
  const s1=sg*Math.min(abs,.4+e),K=rawCurv(s1)*w,K1=rawSlope(s1)*w+rawCurv(s1)*sg*(-6*d+6*d*d)/e;
- const data={X,T,n,K,K1,a};cache.set(s,data);return data;}
- function tube(s,p,sg){const o=curve(s),hv=(x,z)=>[o.n[0]*x,o.n[1]*x,z],J=1-o.K*p.x;
- return [sum(o.X,hv(p.x,p.z)),mul(o.T,sg*J),hv(p.x1,p.z1),sum(mul(o.T,-o.K1*p.x),mul(o.n,o.K*J)),mul(o.T,-sg*o.K*p.x1),hv(p.x2,p.z2)].map(x=>mul(x,sigma));}
+ if(neutral){const offset=-(1-c)*neutral/c; X[0]+=offset*Math.sin(a);X[1]+=offset*(1-Math.cos(a));}
+ const speed=neutral?1+(c-1)*neutral*K/c:1,acceleration=neutral?(c-1)*neutral*K1/c:0;
+ const data={X,T,n,K,K1,a,speed,acceleration};cache.set(s,data);return data;}
+ function tube(s,p,sg){const o=curve(s),hv=(x,z)=>[o.n[0]*x,o.n[1]*x,z],J=o.speed-o.K*p.x;
+ return [sum(o.X,hv(p.x,p.z)),mul(o.T,sg*J),hv(p.x1,p.z1),sum(mul(o.T,o.acceleration-o.K1*p.x),mul(o.n,o.K*J)),mul(o.T,-sg*o.K*p.x1),hv(p.x2,p.z2)].map(x=>mul(x,sigma));}
  const open={at(v){const m=initial(v);return {at(s){return tube(s,m,1);}};}};
  const caps=[-1,1].map(side=>{const end=curve(side*(.4+e)),old=ref.frame(side,e),angle=end.a-Math.atan2(old.T[1],old.T[0]),co=Math.cos(angle),si=Math.sin(angle),R=x=>[co*x[0]-si*x[1],si*x[0]+co*x[1],x[2]],point=x=>mul(sum(end.X,R(x.map((v,k)=>v-old.X[k]))),sigma);
  return {side,axis:end.T.map(x=>x*side),disk(f,v){return point(ref.disk(side,f,v));},
