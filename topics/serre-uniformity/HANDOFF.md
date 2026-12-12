@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1d63f71e3123a0a372b934953cbd1969cb11f17a。
+最近读过 README 的提交：1d450044177007a30aa89a43dbc931817d2645cf。
 
 ## 近期已证明
+
+- [**R2119-the-exact-reduction-image-of-the-rational-module-at-each-pole**](results/R2119-the-exact-reduction-image-of-the-rational-module-at-each-pole.md) 已证明。p≡1 mod8 时在任一真极点 r，整个局部化有理 Mordell–Weil 模约化像恰等于尖点上两个显式算子像所生成的群。不同真极点的完整约化映射经尖点域上的 Galois 平移完全相同。任意好素数处也给出实际约化必须满足的 Hecke 生成检验。
 
 - [**R2119-the-full-localized-rational-mordell-weil-module-at-two**](results/R2119-the-full-localized-rational-mordell-weil-module-at-two.md) 已证明。任意 p≡1 mod8，模二 Eisenstein 局部化后所有有理除子减次数倍尖点的自由格由任一实际点或奇类数 CM 迹在整 Hecke 环上自由生成。次数零子格恰为次数理想 I=(A−2,Tℓ−1−ℓ)，含挠的整个有理 Mordell–Weil 模为二生成一关系，确定所有系数模 I 的值。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-large-rational-hecke-rank-at-every-true-pole-of-depth-one-or-more**](results/R2119-large-rational-hecke-rank-at-every-true-pole-of-depth-one-or-more.md) 已证明。无条件覆盖全部非整实际 j。任一真极点即强制原有理 Hecke 秩 ≥ p exp((1/log2−o(1))(loglog p)²)，不要求深度增大；相对密度一的 p 上强制全部 (p−1)/2 阶主系列，秩 ≫ p²/loglog p。可任意指定约 log₂log p 个满素幂同时整除被检测阶。
 
-- [**R2119-the-rational-hecke-spectrum-at-a-true-tate-pole**](results/R2119-the-rational-hecke-spectrum-at-a-true-tate-pole.md) 已证明。真极点 ℓ 的归一深度 H=−vℓ(j)/p 若满足 4H≥p−1，原有理点自由 Hecke 轨道已含原 Jacobian 全谱。另有适用任意深度的大阶主系列逐阶单位检验及除法层改进。有限表示投影的角向范数限制尖点首系数，Tate 盘首项检测非挠。
-
 ## 当前缺口和工作文件
 
-实际有理点和 CM 迹的比较系数在整个整局部环中是单位，须把这种整性与好素数上的实际标记及真极点约化结合。
+需证明同时满足全部约化检验的实际非 CM 候选不存在。单个极点处的必要条件尚不能控制全部分母。
 
-对真极点比较整 Hecke 模在极点处的约化，另检查大阶主系列单共轭的行列式界。
+用 Kummer 理论检验上述条件能在两个剩余类上各排除哪些素数，并研究统一性。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
