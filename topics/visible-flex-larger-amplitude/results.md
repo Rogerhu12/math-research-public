@@ -39,3 +39,5 @@
 - [R2465](results/R2465-exact-metric-on-a-complete-island-attachment.md) 整岛接合环用双端保二喷的长度修正与弧长反演可精确满足径向分量，原生 C² 足够，另两分量待付。
 
 - [R2475](results/R2475-finite-multiple-crossings-and-the-cost-of-a-continuous-common-metric-clock.md) 冻结模型任意有限个斜率分离重根仍有半阶估计；给连续斜率族失效例及孤立简单时间根的无网格常数。
+
+- [R2458](results/R2458-a-finite-physical-jet-test-of-the-two-cell-potentials-with-both-parities.md) 两奇偶合算并重建完整有限位置二喷，1/16 的两环六点度量均低于 .01 ppb，但两内点主曲率超过 3.7，尚缺整片拼接。
