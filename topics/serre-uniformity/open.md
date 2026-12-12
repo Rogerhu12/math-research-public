@@ -1,76 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-removing-all-large-torsion-slots-from-the-unramified-pair-column**](results/R2119-removing-all-large-torsion-slots-from-the-unramified-pair-column.md) 已证明。三外不分歧且按 ηξ 变换的立方类，在原 E 全扭点域中至多损失 14 加符号 ξ、≡2 mod3 且自身二挠惯性含三阶的实际大例外素数个数。对 ξ=εδ 非平凡该附加项恒为零。对 ξ=ε 且 p≡1 mod3 也为零。
+[**R2119-linear-rank-over-original-torsion-without-any-rotation-coincidences**](results/R2119-linear-rank-over-original-torsion-without-any-rotation-coincidences.md) 已证明。原始两列 s=0,…,m 的 W(r_i^{3^s}),W(z_i^{3^s}) 在原 E 全挠点域中模立方秩为 k_r,k_z。若 δ≠ε 则 3k_r+k_z≥m−26。恒有 3k_z+k_r≥m−26−b_ε。前者或 p≡1 mod3 时保留线性秩，不要求任何旋转重合。
 
-单条根式列的旋转类未必相等，分歧本身也可能随输入增加。 把任意短余维的提升关系通过局部赋值的稀疏性转成逐项不分歧，避免假设各标记的类已经相等。
-
-[**R2119-bounding-the-raw-cubic-radicals-supplied-by-all-original-torsion**](results/R2119-bounding-the-raw-cubic-radicals-supplied-by-all-original-torsion.md) 已证明。固定一个标记，任意多 W(z_i^d) 的立方类在原 E 全扭点域中损失的维数至多 17 加同一符号且 ≡2 mod3 的实际大例外素数个数。对 W(r_i^d) 用 εδ 非平凡的版本。旋转交换子只来自 3，其余按实际剩余像分解。
-
-根式若从原挠点而来则已限制同符号大素数的数目下界。但任意多根式的提升仍未被原异常点强迫。 利用相邻退化后的三外不分歧性，在同一界中去掉已知在本位有三阶惯性的例外素数。
-
-[**R2119-exact-original-binary-module-and-an-etale-torsor-on-the-hyperelliptic-model**](results/R2119-exact-original-binary-module-and-an-etale-torsor-on-the-hyperelliptic-model.md) 已证明。有理亏格三模型的八个 Weierstrass 点恰按 Cartan 两点集乘原 E[2] 变换。二挠域等于 K Q(E[2])，二挠模辛分解成平凡双曲平面及交换的两份原二挠模。配套的亏格五曲线又是亏格二曲线上的原 E[2] 主齐性覆盖。
-
-低层的共同域精确到二挠。高层能否有与原素数 p 关联的共同约束仍未知。 比较原曲线全扭点域跟三标记给出的三次根式，限制可能消失的独立维数。
-
-[**R2119-a-rational-hyperelliptic-jacobian-in-the-exact-cubic-isogeny-class**](results/R2119-a-rational-hyperelliptic-jacobian-in-the-exact-cubic-isogeny-class.md) 已证明。五点完全交取带权坐标后得到有理亏格三超椭圆曲线。其 Jacobian 与原三次域限制标量之间有次数 64 的有理同源，精确分解为两次次数 8 的同源。改变 Cartan 符号只在亏格一商上平移一个二挠点。
-
-三维最小性可在有理超椭圆 Jacobian 中实现。尚缺这种实现与原 E 的高阶扭点之间的限制。 确定分歧八点和亏格五覆盖的有理扭点群作用，比较与原 E 的共同有限域。
-
-[**R2119-a-sharp-rational-dimension-threshold-for-the-three-tate-towers**](results/R2119-a-sharp-rational-dimension-threshold-for-the-three-tate-towers.md) 已证明。在三对曲线模 ℓ≥5 联合像满的全部 ℓ 上，即使合成所有有理阿贝尔曲面的一切挠点域，仍保留完整联合特殊线性像。对每一实际输入仅有限多个 ℓ 例外，加入有理三维簇则这些挠点全部出现。由共轭迫使一个曲面同一素数层提供三个简单商。
-
-依赖输入的有限例外集尚不能给出与原例外素数 p 同时适用的满像。 在固定 ℓ 的剩余像发生对角识别时，排除无限多曲面的深层同余商共同提供一个完整三元组。
-
-[**R2119-an-exact-cubic-model-and-a-simple-rational-threefold-for-two-root-torsion**](results/R2119-an-exact-cubic-model-and-a-simple-rational-threefold-for-two-root-torsion.md) 已证明。由原二挠三次域上的 v 得到 s=P_{24d}(v)，曲线 y²=x(x²−sx+1) 在标记域上精确实现两根曲线；其 −1 扭有有理四阶点。限制标量给出有理单三维簇，End_Q=Z，三组完整 Tate 模都在其中实现。
-
-三维实现与原曲线的椭圆幂不是同一同源类。需要判断任何更小的有理目标能否同时供应三个射影剩余核。 证明在足够大的剩余像下维数三是精确下界，并确定五点分歧几何中的三维因子。
-
-[**R2119-uniform-geometric-monodromy-for-moving-covers-on-the-full-elliptic-tower**](results/R2119-uniform-geometric-monodromy-for-moving-covers-on-the-full-elliptic-tower.md) 已证明。允许覆盖次数任意大、分支集随 p 移动且基数有界。对原三标记任意固定零和指数 a，其商单项式在全部椭圆挠点级有提升的连通覆盖只能是次数整除 16 gcd(a) 的幂。利用椭圆 theta 极限的竖直弧和中点的局部逆支，构造含全部给定分支值的开圆盘截面。
-
-几何结果已统一覆盖任意级三分支模曲线，特殊点的算术仍可能有更小的像。须找出让实际单点额外提升的障碍。 研究变分支数增长及多元对应，判断实际正规化子图还会迫使哪些不属于一般三标记的特殊关系。
-
-[**R2119-openness-of-the-actual-two-root-images-over-all-rational-elliptic-torsion**](results/R2119-openness-of-the-actual-two-root-images-over-all-rational-elliptic-torsion.md) 已证明。每个原始剖面三对根及任意固定有限个正幂，在加入全部有理椭圆曲线的一切挠点域后，任意固定有限组 ℓ≥7 的联合特殊线性像仍开。相同射影剩余核只容许有限多个有理 j，若像不开则其李代数被迫来自其中一条有理曲线，与几何不同源矛盾。
-
-此为有限指数结论，指数可变。要应用于一致性须由实际异常点强迫这些表示的某个因子只能来自原有理分点塔，或产生别的直接矛盾。 分析移动分支的模函数覆盖，另找对原 p 处及所有真极点同时施加限制的算术条件。
-
-[**R2119-geometric-separation-across-all-powers-of-the-three-two-root-curves**](results/R2119-geometric-separation-across-all-powers-of-the-three-two-root-curves.md) 已证明。同一实际剖面上任意预先固定有限个不同正幂和三对根的全部曲线两两几何不同源。不同幂的稳定高度主项相差线性量，次数有界的定义域上同源定理仅允许对数差。这也覆盖二挠的循环三次情形。
-
-几何分离只给固定数域上的开像，合成全部有理曲线的挠点域后能否保留开像需要额外证明。 按同一射影剩余核筛出有限多个有理 j，再用共轭和李代数排除因子消失。
-
-[**R2119-all-fixed-covers-admitting-lifts-of-a-raw-pair-on-the-elliptic-torsion-tower**](results/R2119-all-fixed-covers-admitting-lifts-of-a-raw-pair-on-the-elliptic-torsion-tower.md) 已证明。对整个原椭圆挠点塔，原始有序对商能沿无界 p 提升的固定连通覆盖恰为次数整除 16 的幂映射。对相容十六次根则只有一次覆盖，所有固定 Galois 覆盖保持全群。三个局部极限均为指数函数的 Möbius 变换且遗漏值交集为空。
-
-此为几何全群，不能直接推出有理特殊点全群。若希望由固定覆盖得出一致性，须强迫实际点独有的额外提升。 分析完整共轭二根曲线在全部有理分点塔上的联合像，同时寻找区别于通用模函数的原始点限制。
-
-[**R2119-joint-three-pair-images-from-the-original-denominator-depth**](results/R2119-joint-three-pair-images-from-the-original-denominator-depth.md) 已证明。任何固定有限组 ℓ≥5，在半次幂个实际剖面上，三对曲线在 L 合成全部阿贝尔扩张上同时包含深度 h_ℓ=min_q v_ℓ(d_q) 的三个主同余核。若各 h_ℓ=0，满直积在加入全部有理椭圆挠点后仍保持。用同一真极点的三种惯性位置及共轭简单商的非稳定性。
-
-深度可能任大，更未处理整源上的有限层三对独立性。满像已表明这些二根曲线不可能由有理椭圆挠点统一供应。 研究无极点时在全部有理挠点域上余下的李代数，并检验固定覆盖提升的几何必要条件。
-
-[**R2119-separate-simple-collisions-of-all-three-cyclic-ratios-on-the-elliptic-tower**](results/R2119-separate-simple-collisions-of-all-three-cyclic-ratios-on-the-elliptic-tower.md) 已证明。任意平衡剖面在原椭圆模曲线的所有更深挠点级上，三个 W(r_i) 的函数域幂类逐一独立。Poisson 次项把第三标记分开，再比较十六个目标的简单原像数和次项零点数。特别地原始三分点的旋转范数在这些函数域中不能成为立方。
-
-这排除了用整个模曲线上的根式恒等式迫使范数为零，仍需专属于实际点及其有理性的约束。 比较同一组标记的完整轨道与分点域上的同源图，寻找原点被迫落在特殊子簇的条件。
-
-[**R2119-the-three-conjugate-two-root-curves-are-never-geometrically-isogenous**](results/R2119-the-three-conjugate-two-root-curves-are-never-geometrically-isogenous.md) 已证明。三个共轭的两根曲线在所有高度两两几何不同源，也不与任何有理椭圆曲线同源。若同源，每棵素数同源树的等距中心给出有理曲线。奇方向由固定奇级满群排除，二方向只剩边次数 4 或 16，三个尖点参数的比不可能同时是本原二次或四次单位根。
-
-由实际标记得到的这些非 CM 曲线不是把原曲线同源类搬到小固定域的途径。要在变化曲线上建立比存在性更强的约束。 检验三对的模 ℓ 局部惯性能否同时分离，以及彼此独立的曲线如何受同一几何构造制约。
-
-[**R2119-full-joint-odd-level-images-for-the-actual-two-root-elliptic-curves**](results/R2119-full-joint-odd-level-images-for-the-actual-two-root-elliptic-curves.md) 已证明。由原始三次标记中固定两根 z_i,z_j 及零组成的椭圆曲线，对任意固定互异正幂 d 同时有固定奇级满特殊线性群。在全部阿贝尔域上任意固定有限组 ℓ≥5 的完整 Tate 模亦是直积。尽管端点分歧，x^{48d} 在 1 上的新分支足以通过亏格检验。
-
-固定一对已得全群和非同源，三对间的相关性仍需检查。尚无让这些曲线传递原异常表示的构造。 利用真极点三个碰撞深度的比排除三对间几何同源，并研究无极点时可否用无穷展开替代。
-
-[**R2119-no-shifted-pair-power-on-any-elliptic-torsion-level-by-two-poisson-limits**](results/R2119-no-shifted-pair-power-on-any-elliptic-torsion-level-by-two-poisson-limits.md) 已证明。全部原平衡剖面的有序对商作为模函数，同时对每个非零复数 a 都有 R_i/R_j−a 的内部单零点。选旋转的下左元同时控制两个约化方向，再由 Poisson 极限、第二次缩放及全分歧值上界得出。任何更深的原椭圆挠点级都不能使移位成为幂。
-
-由固定小次数同源和共同标记直接强迫函数域幂的办法已排除。若有提升必须使用特殊点的算术，或改用分支不同的对应。 把固定覆盖满群定理用于未经改动的两根 Legendre 曲线，控制三个不同有序对的几何同源关系。
-
-[**R2119-full-specialization-of-fixed-regular-covers-at-the-raw-theta-values**](results/R2119-full-specialization-of-fixed-regular-covers-at-the-raw-theta-values.md) 已证明。原始两两商及 z_i 对任何固定且在 0、∞ 不分歧的正则 Galois 覆盖，在十六次根生成的次数至多六的域上保持全群，在标记域上指数至多二。极大子群商经十六次拉回后亏格至少 15(n−1)，原始性把 Faltings 论证推广到合数次数。
-
-足以排除任何这种固定覆盖的额外有理提升。尚须找出异常模源强迫的提升，或证明相关变化覆盖具有一致的有界次数点结论。 检查实际模函数的内部分歧，再分析固定奇级 Legendre 系统与原曲线的局部和全局相容性。
-
-[**R2119-adjacent-rotation-obstructions-in-two-actual-quadratic-class-groups**](results/R2119-adjacent-rotation-obstructions-in-two-actual-quadratic-class-groups.md) 已证明。相邻退化给出的两列三秩分别下推到 K 和 K_{εδ} 的真极点分裂类群商。仅可能另损失二挠三阶惯性素数个数及绝对常数，第二列仅损失其中 q≡1 mod3 者；p≡1 mod3 时此项全无。
-
-类群下推仍只约束连续两组三次旋转都退化的情形。非退化的三次扩张与正常分点塔未发生必然冲突。 检查固定移位的取根能否由模恒等式强制，利用短二元向量的 Poisson 极限研究其内部单零点。
-
-[**R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field**](results/R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field.md) 已证明。原始 r,z,r³,z³,… 相邻两组三次旋转都退化为单一立方类时，后一组在 L 中三以外全部不分歧。固定长度下所有这样的 z 列、r 列分别独立，二挠符号非平凡时两列直和。扣除三上局部维数后均进入真极点全分裂的无分歧类群商。
-
-类群仍是变化域的类群。需将这一限制下推到实际二次域并控制新增分歧，或排除旋转不退化时的另一支。 下推到 ε、εδ 两个符号的三次扩张，计入二挠惯性三阶素数，比较共同真极点给出的额外关系。
+只剩 δ=ε 且 p≡2 mod3 时需要控制同号例外素数自身的三阶二挠惯性，或换取不产生该项的根式。 从多个实际例外素数同时作用于二挠惯性及其三部分出发，区分能在原挠点域生成不分歧扩张的组合。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -183,3 +115,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-the-one-edge-ordinary-products-and-two-variable-binary-forms-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-successive-rotation-coincidences-force-unramified-cubic-rank-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-linear-rank-over-original-torsion-without-any-rotation-coinc-20261212.md)。
