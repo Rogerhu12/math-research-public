@@ -118,8 +118,9 @@ def evaluate(jet, material, modes, coefficients, derivatives, capture_capacity=F
         H = (inverse[..., 0, 0]*b[..., 0]+2*inverse[..., 0, 1]*b[..., 1]
              +inverse[..., 1, 1]*b[..., 2])/2
         K = (b[..., 0]*b[..., 2]-b[..., 1]**2)/np.linalg.det(gram)
-        result = (moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi)
-        return (*result,value.reshape(-1,2)) if capture_capacity=='local' else result
+        if capture_capacity!='fixed':
+            result = (moments/area, area, capacities, 4*measure.ravel()/area, H.ravel(), K.ravel(), phi)
+            return (*result,value.reshape(-1,2)) if capture_capacity=='local' else result
     if not derivatives:
         return moments/area, area, capacities
     m = len(modes)
@@ -136,6 +137,18 @@ def evaluate(jet, material, modes, coefficients, derivatives, capture_capacity=F
     dual_p = np.einsum('qhrabc,qhracim->qhrabim', inverse, gp, optimize=True)
     contraction = np.einsum('qhrabi,qhrabim->qhram', dual_u, gp, optimize=True)
     phi = phi.reshape(*measure.shape, m)
+    if capture_capacity=='fixed':
+        # C is the derivative against dG for each normalized canonical charge.
+        centered=phi-moments/area
+        cov=.5*inverse[...,None]*(centered-contraction/4)[...,None,None,:]
+        cross=np.einsum('...ai,...bim->...abm',dual_u,dual_p,optimize=True)
+        cov+=(cross+cross.swapaxes(-3,-2))/8
+        bb=b[...,[0,1,1,2]].reshape(*measure.shape,2,2)
+        response=2*np.einsum('...abm,...ab->...m',cov,bb,optimize=True)
+        return dict(obs=moments/area,area=area,energy=capacities,weights=4*measure.ravel()/area,
+                    H=H.ravel(),K=K.ravel(),N=normal.reshape(-1,3),pos=pos.reshape(-1,3),
+                    tangent=tang.reshape(-1,2,3),charge=centered.reshape(-1,m),
+                    response=response.reshape(-1,m),cov=cov.reshape(-1,2,2,m))
     jac = []
     for axis in range(3):
         for freq in range(1, 4):
@@ -183,6 +196,8 @@ def round_check():
 def run(options, root, out, cfg, raw):
     round_check()
     s = options['joint_time_sections']['true_cartesian_area_loads']
+    if s.get('fixed_normal_degrees'):
+        return fixed_normal_worlds(s,root,out,cfg,raw)
     if s.get('local_density_levels'):
         return local_density_price(s,root,out,cfg,raw)
     if s.get('signed_capacity_radius'):
@@ -420,3 +435,176 @@ def local_density_price(settings, root, out, cfg, raw):
         tables.append(dict(grid=(nr,na,order),verification=verification,fits=fits))
         (out/'t18-local-density-prices.json').write_text(json.dumps(tables,indent=2)+'\n')
         print('TRUE T18 CANONICAL LOCAL DENSITY PRICES',nr,na,order,json.dumps(fits),flush=True)
+
+
+def mirror_wave_bank(total_frequency):
+    """Each scalar component is odd in its own coordinate and even in the others."""
+    modes=[]
+    for wave in np.ndindex((total_frequency+1,)*3):
+        if not 1<=sum(wave)<=total_frequency:
+            continue
+        for axis in range(3):
+            if wave[axis]:
+                modes.append((axis,wave))
+    return modes
+
+
+def wave_value_gradient(pos, axis, wave):
+    a=np.asarray(wave)*pos
+    factors=np.cos(a)
+    deriv=-np.asarray(wave)*np.sin(a)
+    factors[...,axis]=np.sin(a[...,axis])
+    deriv[...,axis]=wave[axis]*np.cos(a[...,axis])
+    value=np.prod(factors,axis=-1)
+    grad=np.stack([deriv[...,k]*factors[...,(k+1)%3]*factors[...,(k+2)%3]
+                   for k in range(3)],axis=-1)
+    return value,grad
+
+
+def apply_mirror_waves(jet, bank, coeff):
+    updated=jet[:3].copy()
+    for (axis,wave),a in zip(bank,coeff):
+        if a==0:
+            continue
+        value,grad=wave_value_gradient(jet[0],axis,wave)
+        updated[0,...,axis]+=a*value
+        updated[1:3,...,axis]+=a*np.einsum('vrak,rak->vra',jet[1:3],grad)
+    return updated
+
+
+def parallel_jets(jet, shift):
+    """Exact first spatial jets of the parallel of the raw upper quarter-sphere."""
+    tangent=np.moveaxis(jet[1:3],0,-2)
+    normal=np.cross(tangent[...,1,:],tangent[...,0,:])
+    normal/=np.linalg.norm(normal,axis=-1)[...,None]
+    gram=tangent@tangent.swapaxes(-2,-1)
+    second=-np.einsum('krai,rai->rak',jet[3:],normal)[...,[0,1,1,2]].reshape(*gram.shape)
+    derivative=second@np.linalg.solve(gram,tangent)
+    return np.concatenate([(jet[0]+shift*normal)[None],np.moveaxis(tangent+shift*derivative,-2,0)])
+
+
+def fixed_normal_worlds(settings,root,out,cfg,raw):
+    from scipy.linalg import eigvalsh
+    from scipy.optimize import linprog
+    degrees=settings['fixed_normal_degrees']
+    top=max(degrees)
+    modes=[(n,m) for n in range(top+1) for m in range(n+1)]
+    weights=np.asarray([np.sqrt((1 if n==m else 2)*(1+(n>0))*(1+(m>0)))/
+                        (2*np.pi*np.hypot(n,m)) if n else 0. for n,m in modes])
+    bank=mirror_wave_bank(settings['world_order'])
+    radi=.30075
+    norm=np.array([np.linalg.norm(wave) for axis,wave in bank])
+    limits=np.maximum(norm,radi*norm**2)
+    budget=float(settings['derivative_budget'])
+    if not (0<budget<=.001 and settings['clocks'][0]==0 and settings['clocks'][-1]==36):
+        raise ValueError('the complete-film geometric budget or endpoint changed')
+    zero=np.zeros(9)
+    inherited=None
+    levels=[]
+    for nr,na,order in settings['meshes']:
+        rr,ww=np.polynomial.legendre.leggauss(order)
+        off,wr=(rr+1)/2,ww/2
+        controls,interpolate=physical_jets(cfg,raw,root,nr,na,off,second=True)
+        mat=material_integration(nr,na,off,wr)
+        records,world_controls=[],[]
+        for index,j in enumerate(settings['clocks']):
+            time=(1-np.cos(np.pi*j/36))/2
+            jet=np.einsum('j,jirak->irak',interpolate(19,time)[0],controls)
+            z=evaluate(jet,mat,modes,zero,True,capture_capacity='fixed')
+            w,N=z['weights'],z['N']
+            H,K,R=z['H'],z['K'],z['response']
+            constraints=np.stack([2*H,K],axis=1)
+            Q=np.linalg.lstsq(np.sqrt(w[:,None])*constraints,np.sqrt(w[:,None])*R,rcond=1.e-11)[0]
+            projected=R-constraints@Q
+            singular={}
+            for n in degrees:
+                m=(n+1)*(n+2)//2
+                vals=z['charge'][:,1:m]
+                load=projected[:,1:m]
+                variance=vals.T@(w[:,None]*vals)
+                output=load.T@(w[:,None]*load)
+                spec=eigvalsh(output,variance)
+                if spec[0]<0:
+                    raise ArithmeticError('negative constrained response Gram')
+                singular[n]=[float(np.sqrt(spec[0])),float(np.sqrt(spec[-1]))]
+            true_columns=[]
+            shape_columns=[]
+            moments=[]
+            T=z['tangent']
+            for axis,wave in bank:
+                value,grad=wave_value_gradient(z['pos'],axis,wave)
+                f=value*N[:,axis]
+                shape_columns.append((w*f)@R)
+                moments.append((w*f)@constraints)
+                dd=np.einsum('rai,ri->ra',T,grad)
+                dg=dd[:,:,None]*T[:,None,:,axis]+T[:,:,None,axis]*dd[:,None,:]
+                true_columns.append(np.einsum('r,rab,rabm->m',w,dg,z['cov'],optimize=True))
+            J=np.stack(true_columns,axis=1)
+            Jshape=np.stack(shape_columns,axis=1)
+            moment_cols=np.stack(moments,axis=1)
+            if index==0:
+                target=z['obs'].copy()
+            residual=weights*(z['obs']-target)
+            before=float(np.linalg.norm(residual))
+            chosen=np.zeros(len(bank))
+            best=before
+            transport=None
+            def measured(coeff):
+                changed=apply_mirror_waves(jet,bank,coeff)
+                obs,_,_=evaluate(changed,mat,modes,zero,False)
+                return float(np.linalg.norm(weights*(obs-target)))
+            if inherited is not None:
+                transport=measured(inherited[index])
+            if j not in (0,36):
+                # Frank-Wolfe on the fixed first-order area and mean-curvature
+                # constraints, with a certified global ambient derivative bound.
+                operator=weights[:,None]*J*(budget/limits)
+                Aeq=moment_cols/limits
+                Aeq=Aeq/np.maximum(np.linalg.norm(Aeq,axis=1)[:,None],1.e-20)
+                x=np.zeros(len(bank))
+                for _ in range(15):
+                    grad=operator.T@(residual+operator@x)
+                    obj=np.r_[grad,-grad]
+                    if np.max(abs(obj))<1.e-30:
+                        break
+                    result=linprog(obj/np.max(abs(obj)),A_ub=np.ones((1,len(obj))),b_ub=[1],
+                                   A_eq=np.c_[Aeq,-Aeq],b_eq=[0,0],bounds=(0,None),method='highs')
+                    if not result.success:
+                        raise RuntimeError(result.message)
+                    direction=result.x[:len(x)]-result.x[len(x):]-x
+                    velocity=operator@direction
+                    scale=np.clip(-np.dot(residual+operator@x,velocity)/max(1.e-40,velocity@velocity),0,1)
+                    x+=scale*direction
+                    if scale<1.e-10:
+                        break
+                trial=budget*x/limits
+                trial/=max(1.,float(np.abs(trial)@limits/budget))
+                for gain in (1.,.5,.25,.125):
+                    price=measured(gain*trial)
+                    if price<best:
+                        chosen=gain*trial
+                        best=price
+            audit={}
+            if j==settings['audit_clock']:
+                h=2.e-6
+                pp=evaluate(parallel_jets(jet,h),mat,modes,zero,False)[0]
+                pm=evaluate(parallel_jets(jet,-h),mat,modes,zero,False)[0]
+                audit['normal_parallel']=float(max(abs((pp-pm)/(2*h)-w@R)))
+                d=np.cos(np.arange(1.,len(bank)+1));d/=limits@abs(d)
+                pp=evaluate(apply_mirror_waves(jet,bank,h*d),mat,modes,zero,False)[0]
+                pm=evaluate(apply_mirror_waves(jet,bank,-h*d),mat,modes,zero,False)[0]
+                audit['world']=float(max(abs((pp-pm)/(2*h)-J@d)))
+                if max(audit.values())>3.e-6:
+                    raise ArithmeticError(f'fixed physical derivative mismatch {audit}')
+            world_controls.append(chosen)
+            records.append(dict(clock=j,area=z['area'],gauss=float(z['area']*(w@K)),
+                                mean=float(z['area']*(w@H)),singular=singular,before=before,after=best,
+                                transferred=transport,coefficients=chosen.tolist(),
+                                physical_budget=float(abs(chosen)@limits),
+                                integrated_first_variations=(moment_cols@chosen).tolist(),
+                                normal_vs_world_columns=float(np.max(abs(J-Jshape))),audit=audit))
+            print('FIXED T18 CANONICAL NORMAL AND WORLD',nr,na,order,j,singular,before,best,transport,audit,flush=True)
+        inherited=world_controls
+        levels.append(dict(mesh=(nr,na,order),records=records))
+        (out/'t18-fixed-world-normal-response-and-feasible-harmonic-loads.json').write_text(
+            json.dumps(dict(modes=modes,world=bank,levels=levels),indent=2)+'\n')
