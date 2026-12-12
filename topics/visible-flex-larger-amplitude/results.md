@@ -19,3 +19,5 @@
 - [R2603](results/R2603-exact-full-time-isometric-annulus-through-the-three-root-material-direction.md) 含三零钟射线的整圈 x=1/4 有全时共同正宽的精确等距环带。宽度及与外部拼接仍待定量。
 
 - [R2557](results/R2557-finite-noncharacteristic-arcs-at-twelve-actual-polar-tangencies.md) 六时刻共十二个真实极盘抛物相切点附近得到双侧有限弧与线性分离价。
+
+- [R2602](results/R2602-common-initial-position-from-eight-projected-stresses-per-clock.md) 38 钟投影代价的平方根最大值可由 2.135 降至 .422 个容差单位，仍须核实未投影的运动。
