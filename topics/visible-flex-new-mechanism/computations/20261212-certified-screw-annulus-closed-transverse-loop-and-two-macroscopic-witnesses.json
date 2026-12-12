@@ -1,0 +1,255 @@
+{
+  "critical": {
+    "concavityCells": 64,
+    "numeratorDegreeX": 22,
+    "numeratorDegreePitchSquared": 2,
+    "positiveOuterCoefficients": [
+      "31766285433600",
+      "610255735872000",
+      "1458804819880000",
+      "1262252594400000",
+      "2279705170000000",
+      "1167192840000000",
+      "3509480425000000",
+      "1621294500000000",
+      "2417760000000000"
+    ],
+    "R": "12/5",
+    "axisAmplitude": "1",
+    "heightVelocity": "8/5",
+    "pitchRange": [
+      "0",
+      "5/4"
+    ]
+  },
+  "endpoint": {
+    "pitch": [
+      1.2499999999999996,
+      1.2500000000000004
+    ],
+    "initialDiameterLower": 6.959007930265885,
+    "terminalDiameterUpper": 6.701693860205798,
+    "unmarkedHausdorffFloor": 0.1286570350300437,
+    "turningFrequency": [
+      1.2072553228006462,
+      1.2072553228012803
+    ],
+    "signedMaximumCoordinate": [
+      0.1856355542548726,
+      0.1856355542549864
+    ],
+    "diameterUpper": 6.959685665783592,
+    "closureU": [
+      -0.002852648356150804,
+      0.0028526477104634383
+    ],
+    "closureZ": [
+      -0.007231756322836827,
+      0.00723175756620523
+    ],
+    "marked": [
+      {
+        "sign": 1,
+        "numberOfMarkedFeet": 4,
+        "certifiedFloor": 2.3871789673095236
+      },
+      {
+        "sign": -1,
+        "numberOfMarkedFeet": 6,
+        "certifiedFloor": 2.1428106946244725
+      }
+    ],
+    "cells": 147456,
+    "paid": true
+  },
+  "weights": [
+    {
+      "sign": 1,
+      "entries": [
+        [
+          29,
+          292241
+        ],
+        [
+          80,
+          209445
+        ],
+        [
+          135,
+          290236
+        ],
+        [
+          186,
+          208077
+        ]
+      ]
+    },
+    {
+      "sign": -1,
+      "entries": [
+        [
+          18,
+          181361
+        ],
+        [
+          32,
+          309098
+        ],
+        [
+          35,
+          10538
+        ],
+        [
+          128,
+          180639
+        ],
+        [
+          138,
+          303453
+        ],
+        [
+          141,
+          14911
+        ]
+      ]
+    }
+  ],
+  "samples": [
+    {
+      "h": 0,
+      "om": 1,
+      "wStar": 0,
+      "closureU": -4.579669976578771e-16,
+      "closureZ": -3.0393079512283563e-15,
+      "reachPrice": 0.8148442511684995,
+      "diameterSample": 6.958975805976412,
+      "effectiveRatio": 0.11709255411819453,
+      "worstPair": [
+        638,
+        490
+      ],
+      "quotientPairScreen": 0.041142015784042224,
+      "axialTranslation": 0,
+      "turn": 0.7
+    },
+    {
+      "h": 0.2,
+      "om": 1.003497106201378,
+      "wStar": -0.0045788430826123674,
+      "closureU": 9.376180387654642e-16,
+      "closureZ": 5.287987726193023e-15,
+      "reachPrice": 0.817596552239981,
+      "diameterSample": 7.1407441788674575,
+      "effectiveRatio": 0.11449738735349209,
+      "worstPair": [
+        783,
+        636
+      ],
+      "quotientPairScreen": 0.037096602027289816,
+      "axialTranslation": 0.13999999999999999,
+      "turn": 0.7024479743409645
+    },
+    {
+      "h": 0.4,
+      "om": 1.0143001202146456,
+      "wStar": -0.019048223740392858,
+      "closureU": 1.0735769911951465e-15,
+      "closureZ": -2.5310313469650153e-14,
+      "reachPrice": 0.8131320940814092,
+      "diameterSample": 7.247657880541244,
+      "effectiveRatio": 0.11219239476859602,
+      "worstPair": [
+        495,
+        348
+      ],
+      "quotientPairScreen": 0.03137678203849502,
+      "axialTranslation": 0.27999999999999997,
+      "turn": 0.7100100841502518
+    },
+    {
+      "h": 0.6,
+      "om": 1.0334554740063964,
+      "wStar": -0.045949965584281424,
+      "closureU": -3.6528939595381615e-15,
+      "closureZ": -1.6746790044118443e-14,
+      "reachPrice": 0.8139168380114252,
+      "diameterSample": 7.2336403075166436,
+      "effectiveRatio": 0.11251829001860453,
+      "worstPair": [
+        782,
+        635
+      ],
+      "quotientPairScreen": 0.01733769182950225,
+      "axialTranslation": 0.42,
+      "turn": 0.7234188318044774
+    },
+    {
+      "h": 0.8,
+      "om": 1.063185851157241,
+      "wStar": -0.09101493323512716,
+      "closureU": -4.025642666438678e-15,
+      "closureZ": -7.000205536761284e-15,
+      "reachPrice": 0.8215762763114571,
+      "diameterSample": 7.021013133330164,
+      "effectiveRatio": 0.11701676961851404,
+      "worstPair": [
+        419,
+        278
+      ],
+      "quotientPairScreen": 0.030836633674726166,
+      "axialTranslation": 0.5599999999999999,
+      "turn": 0.7442300958100686
+    },
+    {
+      "h": 1,
+      "om": 1.1082195061560993,
+      "wStar": -0.1673143767471748,
+      "closureU": -1.2902005852577503e-16,
+      "closureZ": -1.2481714880413497e-14,
+      "reachPrice": 0.8253877682296731,
+      "diameterSample": 6.699364303323511,
+      "effectiveRatio": 0.12320389381126856,
+      "worstPair": [
+        352,
+        59
+      ],
+      "quotientPairScreen": 0.03189391884297831,
+      "axialTranslation": 0.7,
+      "turn": 0.7757536543092695
+    },
+    {
+      "h": 1.2,
+      "om": 1.1808992984244258,
+      "wStar": -0.31018306056403266,
+      "closureU": 2.590701091154113e-15,
+      "closureZ": -6.294552552799093e-15,
+      "reachPrice": 0.8233714514298939,
+      "diameterSample": 6.617216555014182,
+      "effectiveRatio": 0.1244286694540752,
+      "worstPair": [
+        782,
+        636
+      ],
+      "quotientPairScreen": 0.03839531460936781,
+      "axialTranslation": 0.84,
+      "turn": 0.826629508897098
+    },
+    {
+      "h": 1.25,
+      "om": 1.2072553228009633,
+      "wStar": -0.3670924399484755,
+      "closureU": -4.205294966419526e-15,
+      "closureZ": 2.0521236619719385e-14,
+      "reachPrice": 0.8233190674994257,
+      "diameterSample": 6.580209591715294,
+      "effectiveRatio": 0.1251204928998025,
+      "worstPair": [
+        420,
+        278
+      ],
+      "quotientPairScreen": 0.034196206337853204,
+      "axialTranslation": 0.875,
+      "turn": 0.8450787259606742
+    }
+  ]
+}

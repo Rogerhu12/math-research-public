@@ -403,3 +403,5 @@
 - R940 已证明 [非负K满支撑的斜率纤维](results/R940-in-a-nonnegative-graph-with-full-curvature-support-each-slope-is-isolated-convex-or-continues-in-a-fiber.md) 非局部凸凹点同梯度同切面要有非平凡连通集，两非共线同梯度线段不能分叉。续球片边界。
 
 - R940 已证明 [非负K开片必为球片](results/R940-every-nonnegative-curvature-open-patch-of-the-selected-peak-is-spherical-including-arbitrary-zero-sets.md) 斜率纤维在球片边界a.e.为直线，三角形恒等式排角，扫出平坦开带矛盾。故任非球开片负K占正面积。
+
+- [螺旋商为8字的真等距整环带](results/R940-an-exactly-isometric-screw-annulus-with-a-closed-figure-eight-quotient-attains-both-macroscopic-signs.md) 全h∈[0,5/4]由64有理胞锁唯一签平方根，全两端圆周闭合。初D<6.959686，双向刚体位移>2.38717896/2.14281069、去标>.12865703。全时法管与两张口盘待证。
