@@ -206,7 +206,7 @@ def true_waist_energy_matrix(root,out,cfg,raw):
     slack=(period*(ratio-1)**2/2).upper()
     result=dict(period=str(period),q_minus_p_slack=str(slack),matrix_entry_error=str(remainder),
                 cosine_coefficients=[str(x) for x in coeff])
-    (out/'actual-horizontal-waist-energy-time-coefficients.json').write_text(json.dumps(result,indent=2)+'\\n')
+    (out/'actual-horizontal-waist-energy-time-coefficients.json').write_text(json.dumps(result,indent=2)+'\n')
     print('TRUE T18 HORIZONTAL WAIST ENERGY COSINE COEFFICIENTS',json.dumps(result),flush=True)
 
 def run(options, root, out, cfg, raw):
