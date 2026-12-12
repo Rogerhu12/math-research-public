@@ -74,3 +74,29 @@ for all time and all points of the two patches. In each of 216 time intervals, i
 The endpoint-normal test above also determines the controls of this second motion. On an independent grid of 50 times and 11,198,750 near/far pairs, the largest ratio of chord plus the two endpoint angular costs to the length of an evaluated initial material path was .921296 or less. For this diagnostic each transverse interval used the initial meridian speed and radius. Trial paths have longitudinal slope proportional to \(Hc/[J\sqrt{J^2-c^2}]\). Interpolating two slopes to obtain the prescribed net longitudinal increment bounds the path length above by the corresponding convex average. Both ways around the closed meridian were evaluated. These finite path comparisons guide the transition, and the separate directed computation gives the all-time cross-patch separation. The surrounding annulus and both longitudinal end caps still require their own fixed-metric and reach estimates.
 
 [Exact control values and directed separation calculation](../scripts/r940_enclose_the_full_Hu_opening_with_a_synchronized_axis_roll_and_two_real_translations.js)
+
+## Recovering both registered endpoint tangents rules out the synchronized placement at time .8
+
+The synchronized cross-patch clearance and the preceding endpoint-normal comparisons both hold. There is nevertheless a separate obstruction on the intervening shoulder at time .8. It uses the directions of the registered radial coordinate in the two protected interiors.
+
+Suppose a closed completion has both endpoint metrics within \(\epsilon=10^{-6}\) of the same positive tensor and has reach at least \(D_0/10\). The preceding initial chord already gives reach greater than \(r=.16\). Write \(b=\sqrt{(1+\epsilon)/(1-\epsilon)}\) and \(a=1/b\), so new lengths on each material path lie between \(a\) and \(b\) times the initial length. On the upper shoulder use initial transverse arclength \(\rho\); the metric is \(d\rho^2+J_m^2ds^2\) with \(1\le J_m<2.83\). Select the two marks at \(s=.35,\ u_A=.035,\ u_B=.88B\). Their initial radial length \(\ell\) is at most \(1.070840615\).
+
+Take a length minimizer on the material rectangle with longitudinal endpoints \(\pm.4\) and transverse endpoints \(u_A-.005,u_B+.005\). The straight material radial path bounds its new length by \(b\ell\). A path touching a longitudinal edge has initial length at least \(\sqrt{\ell^2+4(.05)^2}\) by the Euclidean coordinate projection in \((s,\rho)\). One touching a transverse edge has length at least \(\ell+2(.0048)\), because the near buffer has \(H\ge\cos(.000643)\) and the far buffer has \(H=1\). Each alternative exceeds \(b\ell/a\). The minimizer is therefore an interior geodesic of the proposed surface. This restriction removes any dependence on the unknown longitudinal end caps.
+
+Let \(P\) be a point at new arclength \(h\) along this geodesic from one endpoint. Measure its transverse displacement \(d_\rho\) towards the other endpoint and its change of longitude \(d_s\). Comparing the lengths of the first segment and the remaining segment to their initial transverse projections gives
+\[
+ h/a-\Delta\le d_\rho\le h/a,\qquad
+ |d_s|\le\sqrt{2h\Delta/a},\qquad
+ \Delta=(b/a-1)\ell .
+\]
+For example, the first segment has material length at most \(h/a\); the remaining segment has material length at most \((b\ell-h)/a\) and at least \(\ell-d_\rho\). If \(P_*\) is the registered point at the same longitude and initial transverse distance \(h\), the straight path in \((s,\rho)\) bounds its world distance from \(P\) by
+\[
+ b\sqrt{2(2.83)^2 h\Delta/a+(\Delta+h/a-h)^2}.
+\]
+Since the true geodesic has ambient acceleration bounded by \(1/r\), its endpoint tangent differs from the actual registered world secant to \(P_*\), divided by \(h\), by at most this last expression divided by \(h\), plus \(h/(2r)\). At the terminal endpoint use the secant towards that endpoint in the direction of traversal.
+
+Take \(h_A=.02\) and \(h_B=.015B\). Both comparison points lie strictly inside their respective protected patches. At time .8 the near radial secant is exactly vertical. For the far secant the checker integrates its projection by enclosing the physical radial derivative along the interval from \(.865B\) to \(.88B\), using the stored rotation, roll, and translations. The two tangent-error bounds are .103916 and .101566. The unit-speed tangents projected onto the chord direction are respectively below \(-.81489974\) and \(.04559185\). Their angles with the oriented chord are therefore at least \(2.4\) and \(1.43\) radians. The true chord exceeds .76318497, larger than \(.16(2.4+1.43)\). The two nonoverlapping angular costs force the geodesic length above **1.10949413**, while the initial radial path forces it below **1.07084169**.
+
+This excludes the synchronized placement at one ppm on the actual shoulder. A replacement can change the relative screw axis, its pitch or the world directions in one of the two protected regions. The two positive patchwise metric results and their directed all-time separation remain available as individual inputs.
+
+[Directed finite-strain radial endpoint and length calculation](../scripts/r940_exclude_the_synchronized_Hu_terminal_placement_by_the_two_registered_directions_of_a_short_radial_geodesic.js)
