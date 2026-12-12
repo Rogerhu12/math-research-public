@@ -411,3 +411,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.802.** [An exact three-term decomposition on the whole plane with corrections of exponential type](results/R57-802.md). 若仅有有限个成功素数，则原 theta 源可用三张固定矩阵在二元整函数上分解，满足统一除幂整除。用三个短关系证明任意指定复解可修正到整解，修正只需指数型。逆向也成立。
 
 - **R57.803.** [A forced transcendental series on three edges of the binary lift](results/R57-803.md). 任何满足 R802 的整解，其 U 修正项三条固定边的指定组合均有超越的普通生成函数。分裂素数同余迫使非零，而惰性处线性增长的整除会迫使代数解的整段抽取为多项式。
+
+- **R57.804.** [A necessary loss of elliptic integrality on almost the full split prime sum](results/R57-804.md). 两项整解都不可能在对数调和和发散的分裂素集上椭圆整。U 修正项的实际分母斜率与 1/(p−1) 相差可求和，两个原像也有正比例下界。
