@@ -435,3 +435,5 @@
 - 2026-12-12 11:17:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿第六层焦约束](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#focal-derivatives-in-the-projection-at-the-unchanged-middle-of-the-five-spheres) 同g选择网4.766→3.202 ppm，焦.998455。双号主方向导有用。续第七层和全域。 共享的 arclength-oval-direct-physical-positions.yml 改接上一轮实系数。
 
 - 2026-12-12 11:18:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。
+
+- 2026-12-12 11:18:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。

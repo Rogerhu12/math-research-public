@@ -431,3 +431,17 @@ with $e(u)=1-10u^3+15u^4-6u^5$. This permits direct changes of the pole height a
 | 0.125 | 0.227860 | 0.00290282 | 1.126297 | middle-1.npz c6ad6bf1e16124920b36d72bbdc394111ea4275f30cfec04d6d545c00e2fcf1b |
 
 These values are on the second grid, which participates in selection. At $t=1/8$ even the height and inner-cylinder signs fail near $v=.9844$, despite the much smaller error. Thus direct global quartic prediction of the large gaps is poor. A short predictor from a single endpoint can retain the focal margins and will require a progress condition on an actual axis or another material observable to keep the fit from returning to its parent.
+
+## A nonround position with the actual axis gap constrained throughout
+
+**Numerical evidence including failure of the focal test.** Take the previous two-level nonround radial fit, impose the new target gap .8969 at the start and impose zero increment in the gap in both the linear and the quadratic-correction solves. The radial comparison profile is still free, as are the polar corrections. See [the constrained calculation](https://github.com/Rogerhu12/math-research-public/blob/3521bf51da6747fb251bfd058b5a467f88c891ee/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3521bf51da6747fb251bfd058b5a467f88c891ee/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48962828033, archive 16613433880 SHA-256 4fdf9a0fa2188f81a582734581a6838a4812d78fcb3503775d5f706b9eedc67f, local-0.npz SHA-256 50427110998375bb2584337586d34c62f669aedab7fe31d950d4a7f47d5e18cf. The denser grid with 490960 points per octant gives
+$$
+ \begin{array}{c|cc}
+  &\text{after gap insertion}&\text{after fit}\\\hline
+  \text{spectral peak}&.04850405&.04149524\\
+  \text{RMS}&.01042973&.01095965\\
+  \text{focal ratio}&2.829604&1.104593\\
+  \text{radius}&1.49432072&1.49321896
+ \end{array}
+$$
+rounded up. The final two waist marks are 1.31772083 and .42082083. The gap is maintained to numerical tolerance, but the geometric margin is missing at $v=.380188572$, $\phi=.041445813$. The fitting grid itself already shows a violation at a different station. This remains an unsuccessful single-position test of the proposed metric with a circle action.

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a7419891558534a8beec57bb3fdbf31208cf3578。
+最近已读公开根与本题 README 的提交：bc84a039f3419217d89ca75f397ef3c36f6bc602。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [五姿真峰严格降](results/R940-strict-reduction-of-the-true-five-sphere-supremum-at-the-same-fixed-central-metric.md) 同g同五时，6.66786<新全域峰<7.48<8.47424<旧峰<9.6 ppm。D₀<2.986228、管≥.298654、末腰差>.89645109378，近末双距。续降峰及补隙。
 
-[非圆单物自由径规](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-radial-metric-solve-on-the-nonround-member-of-the-five-control-disks) 双速度和两极曲率皆放开，独谱1.370→.0471，焦1.050，腰差.88784不足。需加物理约束及独立动片。
+[非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。
 
 [整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
 
