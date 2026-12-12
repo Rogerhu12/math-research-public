@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：64df5a09d7a6eca34fe2cedf3b3c58b0b3ce667d。
+最近读过 README 的提交：62a08a3c1ec0d627cfc8185798f7946e8a6bb7d0。
 
 ## 近期已证明
+
+- [**R2119-rational-shift-operators-for-coupled-hecke-and-high-order-rotation-characters**](results/R2119-rational-shift-operators-for-coupled-hecke-and-high-order-rotation-characters.md) 已证明。对任意奇数 d>1 整除 p+1，使用 X₀(4p²) 上二挠有序对的符号和 p 挠有序对的旋转标号。若每个正则主系列和每个原始角都有 t 个相应实际有理点分量为零的复系统，则原 j 整且高度 O(p² log p/t)。整格与有理算子同时保留 Hecke 和角的嵌入，不要求单个系统同时满足所有共轭角。
 
 - [**R2119-a-power-exclusion-for-the-ramified-binary-cubic-product-with-variable-base-order**](results/R2119-a-power-exclusion-for-the-ramified-binary-cubic-product-with-variable-base-order.md) 已证明。在 θ=βψ 于 p 分歧、于 2 未歧且 2 在共同 K 惰性的分支，写 M=Dc² 为去 p 后的导子。证明 MD² log⁸(2D) log²(2M) ≫ p/log⁴ p，即 M≫p^{1/3}/log^{14/3} p，固定域 M≫_K p/log⁶ p。对有序线对的真实尖差用两个小的分裂素数杀挠，每个主系列保留同一尖首频率。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-power-lower-bound-for-every-small-inertia-conductor-at-arbitrary-rational-height**](results/R2119-a-power-lower-bound-for-every-small-inertia-conductor-at-arbitrary-rational-height.md) 已证明。同一原点在复高度或分母占优两侧分别用二、三维周期。所有小惯性实际导子满足 M³D log³(2D) ≫ p/log³ p，因而 M≫p^{1/4}/log^{3/2} p，固定 K 得 M≫_K p^{1/3}/log p。上篇两族 Frey–Mazur 排除扩大到 B≤c p^{1/6}/√log p，整点可取 B≤c√p/log p。
 
-- [**R2119-growth-of-the-small-inertia-conductor-and-frey-mazur-for-moving-sextic-twists**](results/R2119-growth-of-the-small-inertia-conductor-and-frey-mazur-for-moving-sextic-twists.md) 已证明。所有小惯性原点都满足 M≥(1/4−o(1))log p/log log p。对 p≡2、5 mod 9 分别取 v_p(n)≡2、1 mod 3，B 为 6p 外 n 赋值非三倍的素数积。若 972B²≤(1−δ)log p/log log p，充分大 p 时 y²=x³+n 与任一有理椭圆曲线的模 p 同余必来自素于 p 次的有理同源。包括所有相应 p²、p 族和任意二次扭，不排除例外分母素数。
-
 ## 当前缺口和工作文件
 
-当二挠符号域不同，二挠三次角不能直接同 p 角相乘。仍须覆盖二处分裂与其它局部类型，或从无共同二次域的原点提取有用的扭曲。
+须在实际二进局部型上供给这样的成对谱数，并核对整个角色轨道对应的导子和局部欧拉因子。
 
-考察由二挠标记的符号而非三次角给出的 4p² 新商，并检验高阶旋转字符同整投影兼容性。
+在二处使用 Hurwitz 序模极大理想的两个非平凡字符，计算其在 CM 轨道与实际二挠符号上的作用。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
