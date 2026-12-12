@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：44b67d93165820bd2d4e6932be2071b463de9cf0。
+最近已读公开根与本题 README 的提交：b3dc992685d4437ce5e013b0d835d6d110ddc2a8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。
 
-[同权热耗与真接触平衡](results/R940-an-equilibrium-of-true-reach-contacts-at-smoothness-above-two-derivatives.md) 固定初g及六标，正下确界、左斜率有限则有C²,¹ᐟ³峰物，有限网对真逆管极值接触的平衡，总乘子≤R²(1+η)M，M任大于左斜率。续取热权趋零。
+[同饱和物的稠向高频权](results/R940-one-saturated-equilibrium-testing-superlacunary-directions-in-the-physical-octant.md) 热权和有限频截断同取极限，保真校准、a.e.焦饱和，焦质量小球下界沿列升至ch¹³ᐟ⁴。续排圆弧族。
 
 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
 
