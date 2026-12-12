@@ -1,5 +1,5 @@
 {
- "entry": "r940_bound_the_single_changed_spectral_interval_and_exact_volume_polynomial_of_the_matrix_chord_torus.py",
+ "entry": "r940_finish_the_actual_late_scaled_material_rectangles_of_the_three_world_cartesian_projection.py",
  "programs": {
   "continue_from_the_accepted_three_sixteenths.py": [
    "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1939,7 +1939,7 @@
   ],
   "localized_focal_scale_repairs.py": [
    "@/r940_repair_the_two_actual_late_focal_slabs_of_the_harmonic_and_anisotropic_world_candidates_by_a_positive_local_spatial_scale.py",
-   "1409bc2f3aeeef2c9652d499b0f205cc3c986b4b"
+   "21e293501cb0a5293a9fb5d7b72ddb1f841a5a5d"
   ],
   "prior_conformal_metric_rays.py": [
    "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
@@ -1973,13 +1973,57 @@
    "@/r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py",
    "4f4bfbd1dbab7c22e08dd108ecc35090e5cc2562"
   ],
-  "returned_integer_shift_window.py": [
-   "@/r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py",
-   "4f4bfbd1dbab7c22e08dd108ecc35090e5cc2562"
+  "r940_recombine_the_two_rolling_late_repaired_tori_and_the_smaller_shift_torus_by_centered_world_chord_matrices.py": [
+   "@/r940_recombine_the_two_rolling_late_repaired_tori_and_the_smaller_shift_torus_by_centered_world_chord_matrices.py",
+   "fa1c4ef1ab75364514cf8ee9b3af9f01df74f084"
   ],
-  "original_eighth_rectangle_repair.py": [
-   "@/r940_finish_the_thirty_seven_original_registered_tensor_boxes_on_the_accepted_eighth_halfdensity_torus.py",
-   "6226b1c2ce321b42437489b702398b4f86c99240"
+  "physical_matrix_chords.py": [
+   "@/r940_mix_the_true_translated_cartesian_chords_by_independent_spatial_matrices_on_the_selected_smaller_diameter_torus.py",
+   "21b70343495ec3335fe05ef96e56a7c826431ddc"
+  ],
+  "recovered_two_rolling_cores.py": [
+   "@/r940_bind_the_reconstructed_late_focal_matrix_and_harmonic_tori_and_their_attained_scaling_parameters.py",
+   "3814e20f6eb8e598bab0f329451a165b92ea1eb4"
+  ],
+  "actual_three_world_matrix_projection.py": [
+   "@/r940_recombine_the_two_rolling_late_repaired_tori_and_the_smaller_shift_torus_by_centered_world_chord_matrices.py",
+   "fa1c4ef1ab75364514cf8ee9b3af9f01df74f084"
+  ],
+  "true_physical_scale_enclosure.py": [
+   "@/r940_enclose_a_diameter_constrained_physical_torus_clock_and_price_exact_fixed_and_freely_scaled_whole_spectrum_rays.py",
+   "43882ba53200f226c475a7785f6e48b01e6a6f9d"
+  ],
+  "r940_enclose_true_initial_diameters_and_choose_all_time_positive_scales_with_both_signed_terminal_witnesses_on_two_rolling_tori.py": [
+   "@/r940_enclose_true_initial_diameters_and_choose_all_time_positive_scales_with_both_signed_terminal_witnesses_on_two_rolling_tori.py",
+   "36e2162bfba5a9b5528cb4753c163c8b41beb13c"
+  ],
+  "four_foot_diameter.hpp": [
+   "@/r940_enclose_the_true_diameter_of_a_closed_biquintic_torus_by_adaptive_world_chords_and_four_stationarity_conditions.hpp",
+   "ce839d81cf3e7235b48885024233cf008af2230b"
+  ],
+  "independent_pinned_disk_fields.py": [
+   "@/r940_change_the_true_harmonic_load_torus_with_anisotropic_worlds_and_independent_endpoint_material_disks_that_fix_its_witnesses.py",
+   "a3be1072a0c9d3ca07d933c9d9b202949f239620"
+  ],
+  "terminal_signed_procrustes.py": [
+   "@/r940_price_both_signed_material_motions_exactly_after_a_true_terminal_ellipsoid_on_a_closed_torus.py",
+   "150bb8640c4983e0a44c1525466acfe5d75881c5"
+  ],
+  "physical_ellipsoid_material_chart.py": [
+   "@/r940_simultaneously_change_the_full_spatial_ellipsoid_and_a_positive_material_chart_of_the_accepted_two_sign_torus_on_one_fixed_metric.py",
+   "6592916434f92339a739225b270f5b51fcbb5e08"
+  ],
+  "selected_diameter_physical_scales.py": [
+   "@/r940_enclose_true_initial_diameters_and_choose_all_time_positive_scales_with_both_signed_terminal_witnesses_on_two_rolling_tori.py",
+   "36e2162bfba5a9b5528cb4753c163c8b41beb13c"
+  ],
+  "r940_enclose_a_diameter_constrained_physical_torus_clock_and_price_exact_fixed_and_freely_scaled_whole_spectrum_rays.py": [
+   "@/r940_enclose_a_diameter_constrained_physical_torus_clock_and_price_exact_fixed_and_freely_scaled_whole_spectrum_rays.py",
+   "43882ba53200f226c475a7785f6e48b01e6a6f9d"
+  ],
+  "actual_diameter_and_scale_selection.py": [
+   "@/r940_bind_the_directed_initial_chords_and_selected_positive_knot_scales_of_the_two_repaired_torus_worlds.py",
+   "04d25d4f3c263f789782fa5feaa61fe21784a580"
   ],
   "r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py": [
    "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
@@ -2009,6 +2053,18 @@
    "@/r940_enclose_the_complete_frozen_metric_of_the_eighth_halfdensity_torus_and_compare_its_true_rays_with_the_locally_dilated_fourth_world.py",
    "e4c59361b40df62f516b5c48b8df3d6c7cd531c6"
   ],
+  "r940_enclose_the_entire_three_world_matrix_projection_on_its_original_frozen_metric_and_compare_all_three_donors.py": [
+   "@/r940_enclose_the_entire_three_world_matrix_projection_on_its_original_frozen_metric_and_compare_all_three_donors.py",
+   "17d8c2d0f740f2e58f8a7c446198935215fc789d"
+  ],
+  "returned_integer_shift_window.py": [
+   "@/r940_bound_the_full_fixed_metric_of_the_changed_integer_shift_torus_and_inherit_only_the_exactly_unmodified_time_intervals.py",
+   "4f4bfbd1dbab7c22e08dd108ecc35090e5cc2562"
+  ],
+  "original_eighth_rectangle_repair.py": [
+   "@/r940_finish_the_thirty_seven_original_registered_tensor_boxes_on_the_accepted_eighth_halfdensity_torus.py",
+   "6226b1c2ce321b42437489b702398b4f86c99240"
+  ],
   "old_eighth_halfdensity_window.py": [
    "@/r940_enclose_the_complete_frozen_metric_of_the_eighth_halfdensity_torus_and_compare_its_true_rays_with_the_locally_dilated_fourth_world.py",
    "e4c59361b40df62f516b5c48b8df3d6c7cd531c6"
@@ -2025,24 +2081,20 @@
    "@/r940_finish_the_unresolved_second_and_third_spectral_windows_on_the_actual_integer_shift_torus.py",
    "8f51895faadc9b71016d869e03ee69c29f216b18"
   ],
-  "exact_quintic_volume.py": [
-   "@/r940_exact_signed_volume_of_a_periodic_integer_quintic_torus_modulo_a_prime.py",
-   "5c2665bf6d7942416c260c0ec5a5125771829ab0"
+  "saved_projection_window.py": [
+   "@/r940_enclose_the_entire_three_world_matrix_projection_on_its_original_frozen_metric_and_compare_all_three_donors.py",
+   "17d8c2d0f740f2e58f8a7c446198935215fc789d"
   ],
-  "recovered_geometric_volume.py": [
-   "@/r940_recover_exact_enclosed_torus_volumes_and_a_rigid_image_separation_from_integer_cardinal_controls.py",
-   "f24d02c9e29f894d981668691e2569bd3153b29d"
-  ],
-  "r940_bound_the_single_changed_spectral_interval_and_exact_volume_polynomial_of_the_matrix_chord_torus.py": [
-   "@/r940_bound_the_single_changed_spectral_interval_and_exact_volume_polynomial_of_the_matrix_chord_torus.py",
-   "6d211898540c3dfb7cd229245775c59e6005760a"
+  "r940_finish_the_actual_late_scaled_material_rectangles_of_the_three_world_cartesian_projection.py": [
+   "@/r940_finish_the_actual_late_scaled_material_rectangles_of_the_three_world_cartesian_projection.py",
+   "8643dc3c9374a7b8cf6fd469cdbb87c4b66bc50c"
   ]
  },
  "previous": [
   16608483279,
   "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
  ],
- "subject": "Enclose the one new matrix-chord interval and exactly integrate its entire physical volume difference",
+ "subject": "Finish only the actual scaled material and time rectangles of the rolling three-world projection",
  "additional_previous": [
   [
    16614810046,
@@ -2061,16 +2113,16 @@
    "eb36f2dedfcb3d28923570ed42bb0db45083930b3e1834928ff508aa6624f291"
   ],
   [
-   16634398066,
-   "dad1711d60dfd6b975077a9e66068b6365ee2e81d3652df7c5b4179204cf19d9"
+   16628152532,
+   "dc3eafa81224a8b3aa445a4202decee1db403a483211df06cac267e3975fa6ec"
   ],
   [
-   16640707772,
-   "885a81ebcf7e7a43f16bbfd256e6c2f5077ac3e4c87d622e9b16783596375ab1"
+   16634582366,
+   "fb10451756b4c288f0beddc2ca9f65ce7a1da95016ffae28eaf472dea5e2a6a3"
   ],
   [
-   16641658193,
-   "c12a36bfc46af2e3737af1fa8c851b47566cf9c56dc6349007a14425993d25b7"
+   16642353025,
+   "8696a94764e670f80dd41891d6568224d2690a9b437a7aa70b82087a132bce53"
   ]
  ],
  "restore_members": [],
@@ -2093,19 +2145,21 @@
    "integral_cartesian_shift_updates_at_the_true_peak_times_of_the_certified_conformal_torus.json",
    "selected_cartesian_torus_with_a_strict_initial_variance_diameter_reduction_and_its_physical_knot_controls.npz"
   ],
-  "16634398066": {
-   "complete_spatial_and_temporal_fixed_metric_windows_on_the_genuinely_changed_cartesian_shift_torus.json": "complete_spatial_and_temporal_fixed_metric_windows_on_the_genuinely_changed_cartesian_shift_torus.json",
-   "all-final-material-grade-counts.txt": "shift-original-grades.txt",
-   "true-three-level-strain-boxes.txt": "shift-original-boxes.txt",
-   "continuous-joined-material-tile-counts.txt": "shift-original-tile-counts.txt"
-  },
-  "16640707772": [
-   "complete_two_wider_tolerances_of_the_variance_reducing_integer_shift_torus.json"
+  "16628152532": [
+   "localized_physical_scales_for_the_two_late_curvature_slabs_of_two_actual_proved_endpoint_repairs.json",
+   "matrix-all_space_dilation_on_two_interior_slabs_of_a_retained_harmonic_or_matrix_torus.npz",
+   "harmonic-all_space_dilation_on_two_interior_slabs_of_a_retained_harmonic_or_matrix_torus.npz"
   ],
-  "16641658193": [
-   "directed_geometry_of_saved_matrix_chords_with_representable_diameter_arguments.json",
-   "accepted_saved_integer_matrix_chord_world_with_its_own_diameter_and_focal_cover.npz"
-  ]
+  "16634582366": [
+   "matrix_projections_of_the_two_repaired_late_worlds_and_the_smaller_shift_world_on_the_same_static_metric.json",
+   "selected_dynamic_three_world_matrix_projection_with_the_true_harmonic_carrier_scale.npz"
+  ],
+  "16642353025": {
+   "full_material_and_time_window_of_the_closed_three_world_matrix_projection.json": "full_material_and_time_window_of_the_closed_three_world_matrix_projection.json",
+   "all-final-material-grade-counts.txt": "projection-grade-ledger.txt",
+   "true-three-level-strain-boxes.txt": "projection-classifier-addresses.txt",
+   "continuous-joined-material-tile-counts.txt": "projection-tile-ledger.txt"
+  }
  },
  "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
 }
