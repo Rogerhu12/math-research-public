@@ -377,3 +377,5 @@
 - 2026-12-12 04:35:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [九腰修复](results/R940-all-nine-turns-admit-a-single-degree-fourteen-waist-repair-through-the-full-clock.md) 阶2/3/5原腰焦>1.070/1.122/1.011。末组J加sin¹⁴(2φ)/100，整钟腰焦<.990，接实盘。
 
 - 2026-12-12 04:50:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控实腰联动](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#moving-all-turn-laws-with-the-common-scale-and-nineteen-actual-positions) 181钟谱.00133760、焦.98564。核新的整段物理弦。
+
+- 2026-12-12 05:06:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全经线硬闭合](results/R940-one-meridian-coefficient-and-both-end-patches-exact-by-an-interior-direction-flow.md) 保.36整带、变号圈和圆极片，H=2.24、极高1.35；全钟同一径向度量。余两项与整管。 另更新 .github/workflows/arclength-oval-direct-physical-positions.yml 的输入、依赖与时限，接整族闭合和曲率计算。

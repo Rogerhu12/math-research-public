@@ -380,3 +380,5 @@
 - R940 已证明 [连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。
 
 - R940 已证明 [九腰修复](results/R940-all-nine-turns-admit-a-single-degree-fourteen-waist-repair-through-the-full-clock.md) 阶2/3/5原腰焦>1.070/1.122/1.011。末组J加sin¹⁴(2φ)/100，整钟腰焦<.990，接实盘。
+
+- R940 已证明 [全经线硬闭合](results/R940-one-meridian-coefficient-and-both-end-patches-exact-by-an-interior-direction-flow.md) 保.36整带、变号圈和圆极片，H=2.24、极高1.35；全钟同一径向度量。余两项与整管。
