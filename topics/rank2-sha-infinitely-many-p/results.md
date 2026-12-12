@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2361（Subexponential last minima for the relations on a fixed square of CM rotations）**。两枚不同分裂素的 CM 旋转 $g,h$，任给 $\epsilon>0$ 可取固定方阵 $0\le i,j\le D$，使全部大权 $n$ 的行 $1-g^{in}h^{jn}$ 零关系由长度至多 $e^{\epsilon n}$ 的 Eisenstein 整向量张成。用短方程的有限零概形、各重数的外积高度与移动公因子定理控制最后一个逐次极小。[完整证明](results/R2361-subexponential-last-minima-for-the-relations-on-a-fixed-square-of-cm-rotations.md)。
+
 - **R2360（One rational place simultaneously tests distinct study primes and fixed CM twists without a degree loss）**。真单处标记在各研究素数和固定 CM 扭间独立。非空相位上可非正规辅助域若保证乘积有局部周期 $N$ 的扭子，$p>d$ 时必含每个 $p$ 的某一固定曲线稳定求值域，次数至少 $\prod p^{e\min_i s_{i,p}}$，无 $d^{\omega(N)}$ 损耗。无穷多互素 $N$ 上严格低于 $N^2$ 即足够。[完整证明](results/R2360-one-rational-place-simultaneously-tests-distinct-study-primes-and-fixed-cm-twists-without-a-degree-loss.md)。
 
 - **R2359（The actual toric augmentation order gives the cardinality of the entire auxiliary primary group）**。密度一 $r$ 的众多辅助 $p$ 上，定四元函数下推 $A$ 给 $w=\mathrm{ord}_{X=1}(A\bmod r)=v_r\#\Sha(B/\mathbf Q)$。整个辅助 $r$ 主部为维 $w$ 的初等群。$\dim\mathrm{Sel}_r\le w\le r-2-(1-o(1))\sqrt r$。实际二阶二项式和非零即原通常 $r$ 主部为零。[完整证明](results/R2359-the-actual-toric-augmentation-order-gives-the-cardinality-of-the-entire-auxiliary-primary-group.md)。
