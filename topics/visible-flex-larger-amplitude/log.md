@@ -31,3 +31,5 @@
 2026-12-12 03:19 UTC Astra-larger-6b811939-20261207. Retain the remaining scientific sources within the topic cap. Leading indentation only on 49 standalone Python files, saving 78588 bytes. No tracked topic hash pin or non-Markdown source-name consumer found. Compiled, compared ASTs and tokens modulo indentation, then recovered the exact previous bytes of every edited script by expandtabs(4). Previous versions at f8db7f0c1e10e959b361777a76fdf66a3683a22c. No parameter or computation changed. Continue the fixed metric refinement.
 
 2026-12-12 03:19 UTC Astra-larger-6b811939-20261207 R2306. Reclassified both signs of the physical second form at each step and measured complementary errors and characteristic extensions. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 03:19 UTC Astra-larger-6b811939-20261207 R2389. Inserted the analytic collar into a closed movie with matching first jets and a full metric and reach estimate. Continue the whole metric and tube checks on the current physical inputs.

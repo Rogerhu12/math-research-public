@@ -33,3 +33,5 @@
 - [R2385](results/R2385-open-supporting-heights-for-elliptic-components-in-a-curvature-area-chamber-or-weighted-half-space.md) 由正曲率积分或加权半空间找每片的开放支撑高度，角点的特征坏方向落在一条大圆内。
 
 - [R2306](results/R2306-moving-saddle-releases-in-the-full-physical-position-space.md) 放松活动鞍区后，细层 5/256 钟补集误差降至 .236034 ppb，但终时补集仍 .859833 ppb，鞍区还有 3.020332 ppb 正伸长。
+
+- [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) 冻结 R2151 初面，整时闭球插入精确腰带后全域误差低于 61 ppb，reach 至少 .3308，两位移同时保留。
