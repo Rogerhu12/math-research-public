@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-entire-prime-to-p-hecke-orbit-of-a-good-lift-modulo-frobenius-norms**](results/R2119-the-entire-prime-to-p-hecke-orbit-of-a-good-lift-modulo-frobenius-norms.md) 已证明。每个有理超奇异顶点都由无穷多不同域的奇类数 CM 有理迹在模二 Frobenius 商中精确实现。良好 Z_p 提升时，每一固定精度上全体素于 p 的 Hecke 对应同时成立，并可沿逼近序列固定一批解析秩一形式在所有二次扭上非消失。
+
+同一剩余作用商可来自实际点和这批秩一形式的不同特征零提升。单用这些二元局部条件不能把实际点与有理 CM 迹分开。 在剩余二面体局部化中判断提升是否唯一，并在原有理迹中寻找不能由上述 Frobenius 范数吸收的分量。
+
 [**R2119-odd-class-cm-points-approximate-every-good-supersingular-lift**](results/R2119-odd-class-cm-points-approximate-every-good-supersingular-lift.md) 已证明。每个 Z_p 上的良好超奇异提升，在任意 p 进精度都由无穷多不同域的奇类数 CM 提升逼近，所取奇异模数在 Q_p 中。模二 Frobenius 非标量时判别式为 −q，标量时为 −4q，q 素且 p 惰性。由 Lubin–Tate、反交换格和同源唯一固定点给出。
 
 逼近的是所选 p 进点，不是整个有理 CM 迹。须确定哪部分全局有理投影信息在取迹后仍保留。 证明任意有理超奇异约化在 Frobenius 商上的逐精度实现，并把实际点的二面体剩余支撑与解析秩一因子联系。
