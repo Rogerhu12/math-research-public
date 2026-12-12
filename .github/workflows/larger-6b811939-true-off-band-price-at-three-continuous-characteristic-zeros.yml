@@ -202,9 +202,9 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP"
-          cat > triple.py <<'THREEROOTS'
+    cat > triple.py <<'THREEROOTS'
           """Certify three simple actual characteristic times, their spatial brackets, and a finite transverse chirp Gram."""
-          import hashlib,json,math
+          import hashlib,json,math,sys
           from fractions import Fraction
           from pathlib import Path
           import numpy as np
@@ -387,7 +387,7 @@ jobs:
                   if mode!='later':ref=[i+j for i,j in zip(ref,mat.tolist()[0])]
               g0=sum((direction[0]*ref[9*i]+direction[1]*ref[9*i+1])**2 for i in range(3))
               T=[direction[0]*a+direction[1]*b for a,b in zip(ux,vq)];G=sum((v*v for v in T),arb_poly([]));G0=den*den*g0;err=G-G0
-              eta=arb('7.400849e-9');R=arb(174)
+              eta=arb('7.400849e-9');R=arb('1.792134')
               def point(poly,tm):return poly(aq((tm-lo)/(hi-lo)))
               def kval(t):
                   d=point(den,t);n=point(f,t);l2=sum(point(q,t)**2 for q in CROSS)
