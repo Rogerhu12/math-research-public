@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2745（A four by four Frobenius determinant for the entire integral tame regulator and its exact square on split division fields）**。$389\mathrm a1$ 真约化指数修正调节子由四阶 Frobenius 行列式 $\det[[F-I,V],[V^tJF,C]]$ 读取，$C-C^t=V^tJV$。在 $E[m]$ 全裂处恰为两条点 Kummer 列的 $\det(V)^2$，同一枚导子可将任意有限组大素数与预订深度的几何读数同时调成一。[完整证明](results/R2745-a-four-by-four-frobenius-determinant-for-the-entire-integral-tame-regulator-and-its-exact-square-on-split-division-fields.md)。
+
 - **R2744（Twice the single Steinberg congruence depth is supported on actual high-conductor CM point constituents）**。每个经典 $q$ 新系统对旧伴随曲线同余深度至多 $h$，高相对导子上的真迹零 CM 差所支持各系统的归一化深度总和至少 $2h$，按嵌入计重。[完整证明](results/R2744-twice-the-single-steinberg-congruence-depth-is-supported-on-actual-high-conductor-cm-point-constituents.md)。
 
 - **R2743（The original tame self-pairing as a good-prime Hecke coefficient of a weight-two form at every depth）**。真单点去因子权二形式 $F_q$ 有 $a_q(F)=d_q$、$a_1(WF)=0$。每个 $t^h$ 深度有正密度好素数 $s$ 使 $a_s(F)=d_q$。[完整证明](results/R2743-the-original-tame-self-pairing-as-a-good-prime-hecke-coefficient-of-a-weight-two-form-at-every-depth.md)。
