@@ -285,3 +285,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.739.** [Separation of the rational and norm-one inputs and an unconditional simultaneous congruence](results/R57-739.md). 实系数局部变换后，第一坐标对所有分裂素数无条件满足同时同余。第二坐标单独精确检测原普通主部，额外赋值损失只在 Pell 方程给出的稀疏集上可能发生。
 
 - **R57.740.** [The full inert vanishing table at one CM branch for a fixed-level sequence of harmonic forms](results/R57-740.md). 若 G1 失败，每个充分大惰性 p 在连续三个权类都必须使两行同时多消失四阶。一个固定级序列适用于所有 p，已给全部权类的精确阶表和共同初段整除。
+
+- **R57.741.** [Exact saturation on every finite set of Gaussian valuations, even in the unconditional congruence](results/R57-741.md). 在任意预设的分裂素数深度上，除明确的零坐标外，两种坐标的任意有限组良赋值在所有良剩余特征同时满射。无条件满足同余的有理坐标也有完整有限投影，真正的局部对数须涉及无限支撑。
