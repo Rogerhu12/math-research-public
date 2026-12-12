@@ -409,3 +409,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.801.** [Two fixed integral substitutions with no large-prime obstruction, retaining both usual primary tests](results/R57-801.md). 用二元除幂格及标记向量 (1,i)，同一对整代换的余核在两类素数检出原指数。超过次数加一的素数不参与，且不依赖任何原根或主对数深度假设。
 
 - **R57.802.** [An exact three-term decomposition on the whole plane with corrections of exponential type](results/R57-802.md). 若仅有有限个成功素数，则原 theta 源可用三张固定矩阵在二元整函数上分解，满足统一除幂整除。用三个短关系证明任意指定复解可修正到整解，修正只需指数型。逆向也成立。
+
+- **R57.803.** [A forced transcendental series on three edges of the binary lift](results/R57-803.md). 任何满足 R802 的整解，其 U 修正项三条固定边的指定组合均有超越的普通生成函数。分裂素数同余迫使非零，而惰性处线性增长的整除会迫使代数解的整段抽取为多项式。
