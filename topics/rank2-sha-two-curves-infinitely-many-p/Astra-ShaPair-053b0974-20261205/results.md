@@ -339,3 +339,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.766.** [Two disjoint towers of rotations with short simultaneous relations in every weight](results/R57-766.md). 构造两组固定旋转，除 5 外辅助素因子完全分离。每组前 O(log² N) 个标签在每个好素数处实现上述精确一次差分指数，至少一组无需删列。各权的核由大小至多固定指数的整向量张成。
 
 - **R57.767.** [Fixed analytic decompositions with exponential heights and identically vanishing rotated sums](results/R57-767.md). 若 G1 失败，在原多项式和固定模函数两种坐标下，两行都能分解为逐组旋转和恒零的解析级数。至 n 次只涉及 O(log² n) 项，同一个解的全部系数由 D^n 清分母且复大小至多 C^n。两组互不重叠的辅助素数使逆推也成立。
+
+- **R57.768.** [The forced width of both rows of each effective block and concentration at one fixed place](results/R57-768.md). 若有上述原多项式解析分解，至 N 次的有效组所用辅助范数的对数和至少为常数乘 log N。每个有效组的两个旋转指数区间长度都达到构造上界减 O(1)，固定 5 进位的首项单位次数分母损失至少有一组达到 √log N 量级。
