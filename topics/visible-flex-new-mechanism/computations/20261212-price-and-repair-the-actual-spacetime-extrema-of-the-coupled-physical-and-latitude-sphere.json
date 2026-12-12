@@ -1,0 +1,39 @@
+{
+  "order": 50,
+  "audit_order": 72,
+  "level": 4,
+  "audit_level": 4,
+  "times": 25,
+  "audit_times": 49,
+  "contacts": [
+    7,
+    9,
+    2
+  ],
+  "mesh_contacts": [
+    23,
+    20,
+    4
+  ],
+  "audit_contacts": [
+    11,
+    13,
+    3
+  ],
+  "oracle_iterations": 18,
+  "steps": 4,
+  "fd": 0.0000012,
+  "diameter_upper": 7.1058,
+  "levels": [
+    2,
+    3,
+    2,
+    3,
+    4,
+    4
+  ],
+  "physical_trust": 0.0005,
+  "material_trust": 0.003,
+  "focal_goal": 0.996,
+  "sign_guard": 0.0004
+}
