@@ -37,13 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16597115478/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596879967/zip" > parent.zip; then break; fi
           done
-          echo 'e8c57b1adf582037241981b9de5366385310af6c6bf79d83d39959d6cd2c8af1  parent.zip' | sha256sum -c -
+          echo 'c3dd3ebb58755a62cbc29fc95878b2aa29ae23ca4dbf7a11604941e2f80b8ece  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'scalar-2.npz' > 'annulus/scalar-2.npz'
-          echo '793f9303fdd3a5a2083aac1920f114e16a2630fd3be4ac0104403a3f55d0b749  annulus/scalar-2.npz' | sha256sum -c -
-      - name: Eliminate the physical equatorial moments in the Codazzi inversion
+          unzip -p parent.zip 'moment-2.npz' > 'annulus/moment-2.npz'
+          echo 'fc5aa8bd742f4378590c92588946a02967b40dfe060b66808174d2c614f473fb  annulus/moment-2.npz' | sha256sum -c -
+      - name: Release the angular modes in the common geodesic metric
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
