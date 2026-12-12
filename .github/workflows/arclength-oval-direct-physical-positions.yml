@@ -37,12 +37,12 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16585764809/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16585313106/zip" > parent.zip; then break; fi
           done
-          echo '193d4728766af2ad466d3c5385554bd965be0180096aba0d0d9bc5708311116d  parent.zip' | sha256sum -c -
+          echo 'bf0813f665e4d74e4439cbac96be123d7178a9f51e805f2df076095b995e497c  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'bridge.npz' > 'annulus/bridge.npz'
-          echo '8a4dfad31301c1f5df0c6820574adf7c827dd2c770a4bbb405b9a911d9dd706c  annulus/bridge.npz' | sha256sum -c -
+          unzip -p parent.zip 'half-0.npz' > 'annulus/half-0.npz'
+          echo 'dc6ad07b9a48451d4f3923ba12dfe0569e757722b62a33497d9fa3ad63f0f273  annulus/half-0.npz' | sha256sum -c -
       - name: Solve the physical map and common metric on both caps
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
