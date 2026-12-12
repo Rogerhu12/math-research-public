@@ -1,0 +1,3 @@
+COVERRUN=48970158523
+COVERHASH='07f4e9f8f91041618a4ed5e43878cd11b2874ee16ef096f30340e251c28be3e1'
+PARTIAL='remaining_true_material_time_cells_of_the_six_dimensional_projection_below_all_scaled_original_worlds.json'
