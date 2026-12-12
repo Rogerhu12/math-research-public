@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f6819aa86fad06f137e2d2a49db35ee55a91fcc6
+Latest README comparison: f54aa3f5735d93a099d26a802173cfa56e71b8ac
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/6bcb2d5ebcf5c00266fd4e4d9b1c2df3a097d480/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -41,3 +41,5 @@ Latest README comparison: f6819aa86fad06f137e2d2a49db35ee55a91fcc6
 [R2986](results/R2986-two-more-continuous-b-slabs.md) 固定 B 的 Y_R、Y_16 及其同伦已证 reach >.3307，余 (133/256,.622) 及 (2/3,.703125)。
 
 [R2990](results/R2990-terminal-octic-refinement.md) R2698 同一初面末段 [.972,1] 的整球全时峰，四次粗网 >3.471、八次中网在 (.55384,2.15) ppb。
+
+[R2863](results/R2863-a-strict-whole-material-decrease-on-both-adjacent-original-b-intervals.md) 固定 B、同一三端姿，在 [5/8,2/3] 全段有理本体加八次位移的整球峰值降至 .735781 ppb 以下，至少下降 .045739。
