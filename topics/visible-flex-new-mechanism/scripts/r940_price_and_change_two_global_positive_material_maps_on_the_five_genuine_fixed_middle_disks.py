@@ -56,12 +56,34 @@ def sites(n,m,shift):
     return np.stack(np.meshgrid(a,b,indexing='ij'),axis=-1).reshape(-1,2)
 
 
-def geometry(tab,k,q,c,B):
+def polar_jets(tab,k,material,log_scales):
+    # The degree-one sphere map n -> diag(exp(-x),exp(-y),1)n / |...| cancels the polar distortion.
+    if log_scales is None:return jets(tab,k,material)
+    ax,ay=np.exp(-np.asarray(log_scales[:2]))
+    v,phi=material.T
+    theta=(np.pi/2)*(1-v);sn=np.sin(theta);cs=np.cos(theta)
+    u=np.cos(phi);w=np.sin(phi);delta=ay*ay-ax*ax
+    a=np.hypot(ax*u,ay*w);ap=delta*u*w/a;app=(delta*(u*u-w*w)-ap*ap)/a
+    den=cs*cs+(a*sn)**2
+    hat=np.column_stack((1-(2/np.pi)*np.arctan2(a*sn,cs),np.arctan2(ay*w,ax*u)))
+    J=jets(tab,k,hat);F,Fv,Fp,Fvv,Fvp,Fpp=np.moveaxis(J,1,0)
+    qv=a/den;qp=-(2/np.pi)*sn*cs*ap/den;pp=ax*ay/a**2
+    qvv=np.pi*a*(a*a-1)*sn*cs/den**2
+    qvp=ap/den-2*a*a*sn**2*ap/den**2
+    qpp=-(2/np.pi)*sn*cs*(app/den-2*a*sn**2*ap**2/den**2)
+    ppp=-2*pp*ap/a
+    def m(z,V):return z[:,None]*V
+    return np.stack((F,m(qv,Fv),m(qp,Fv)+m(pp,Fp),
+          m(qv*qv,Fvv)+m(qvv,Fv),m(qv*qp,Fvv)+m(qv*pp,Fvp)+m(qvp,Fv),
+          m(qp*qp,Fvv)+m(2*qp*pp,Fvp)+m(pp*pp,Fpp)+m(qpp,Fv)+m(ppp,Fp)),axis=1)
+
+
+def geometry(tab,k,q,c,B,log_scales=None):
     lengths=[g[0].shape[1] for g in B];U=np.column_stack([B[a][0]@v for a,v in enumerate(np.split(c,np.cumsum(lengths)[:-1]))])
     DW=np.broadcast_to(np.eye(2),(len(q),2,2)).copy()
     for a,v in enumerate(np.split(c,np.cumsum(lengths)[:-1])):
         for b in (0,1):DW[:,a,b]+=1e-6*(B[a][1+b]@v)
-    raw=jets(tab,k,q+1e-6*U);X=raw[:,1:3];g=X@np.swapaxes(X,-1,-2)
+    raw=polar_jets(tab,k,q+1e-6*U,log_scales);X=raw[:,1:3];g=X@np.swapaxes(X,-1,-2)
     G=np.swapaxes(DW,-1,-2)@g@DW;d=[]
     for a in (0,1):
         v=raw[:,[3+a,4+a]]@np.swapaxes(X,-1,-2);d.append(v+np.swapaxes(v,-1,-2))
@@ -74,8 +96,8 @@ def spectrum(G,target,inv):
     v,Q=np.linalg.eigh(z);return 1e6*v,np.swapaxes(inv,-1,-2)@Q
 
 
-def minimal_step(base,tab,k,q,c,B,cfg,bank):
-    target,I=base;G,d,g,DW=geometry(tab,k,q,c,B);ev,vec=spectrum(G,target,I)
+def minimal_step(base,tab,k,q,c,B,cfg,bank,log_scales):
+    target,I=base;G,d,g,DW=geometry(tab,k,q,c,B,log_scales);ev,vec=spectrum(G,target,I)
     old=np.array([-ev[:,0].min(),ev[:,1].max()]);pairs=[]
     for j,sign in enumerate((-1,1)):
         h=np.argsort(-sign*ev[:,j])[:cfg['contacts']]
@@ -98,7 +120,7 @@ def minimal_step(base,tab,k,q,c,B,cfg,bank):
               options={'primal_feasibility_tolerance':1e-9,'dual_feasibility_tolerance':1e-9})
     if not s.success:return c,None
     for factor in (1,.5,.25,.125,.0625,.03125):
-        v=c+factor*s.x[:-1];Y=geometry(tab,k,q,v,B)[0]
+        v=c+factor*s.x[:-1];Y=geometry(tab,k,q,v,B,log_scales)[0]
         rates=spectrum(Y,target,I)[0];new=np.array([-rates[:,0].min(),rates[:,1].max()])
         if max(new/scales)<.99998:return v,[factor,old.tolist(),new.tolist(),float(abs(v).max())]
     return c,None
@@ -156,13 +178,13 @@ def main():
         for j in (0,1):init.extend(lsqr(oldmap[j][0],raw[:,j],damp=.03,atol=1e-10,btol=1e-10)[0])
         init=np.clip(np.asarray(init),-c['coefficient_limit'],c['coefficient_limit']);history=[]
         def extrema(z,B,Q,T):
-            G=geometry(surface,k,Q,z,B)[0];e=spectrum(G,*T)[0]
+            G=geometry(surface,k,Q,z,B,fit.x)[0];e=spectrum(G,*T)[0]
             return np.array([-e[:,0].min(),e[:,1].max()])
         base=extrema(z,K,train,target)
         for f in (.5,.25,.125):
             if np.max(extrema(f*init,K,train,target)/base)<.99998:z=f*init;break
         for j in range(c['iterations']):
-            z,step=minimal_step(target,surface,k,train,z,K,c,bank)
+            z,step=minimal_step(target,surface,k,train,z,K,c,bank,fit.x)
             if step is None:break
             history.append(step)
         audit0=extrema(np.zeros_like(z),A,check,other);audit1=extrema(z,A,check,other)
