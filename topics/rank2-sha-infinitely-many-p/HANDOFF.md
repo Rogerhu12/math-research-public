@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：5a7cf2103612732b6fe457b1304e5fde5ef3598b
+最近读过的提交：88b611e3b725c2d2a9a5603429b38cd48973ea96
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2451：An integral CM Fourier reader of controlled canonical height and at most two global divisions
-
-在固定 CM 椭圆幂上以 $O(\sqrt r)$ 锯齿整系数取真点读原普通二次项，Fourier 乘子 $O(r\log r)$，典范高度 $O(r^2\log^3r)$。强分裂射线上除每二倍区间 $O(\log\log x)$ 个可能例外，此点非挠且在整个 $F^{\rm ab}$ 不被所选素元三次整除。[完整证明](results/R2451-an-integral-cm-fourier-reader-of-controlled-canonical-height-and-at-most-two-global-divisions.md)。
-
 ### R2452：The full inert period exponent up to a fixed additive constant for reductions over arbitrary point fields
 
 惰性射影域 $T_t$ 原标记不可检测核 $\ell_O\le t-1+C_p$。任意非正规点域 $L$ 中模拟通常阶 $p^a$ 必有 $v_p([L:K])\ge a-C_p$，而实际分裂上界为 $a$，故最小次数指数的渐近斜率恰为一。常数依赖固定 $p$。[完整证明](results/R2452-the-full-inert-period-exponent-up-to-a-fixed-additive-constant-for-reductions-over-arbitrary-point-fields.md)。
+
+### R2453：The halfway gap and a sparse integral Gauss quotient for the actual tame period
+
+真阶 $r$ 环类和，令 $g=(q-1)/(3r)$、$h=(r-1)/2$，$g=o(\sqrt r)$。非零周期阶 $w$ 要么 $\le h-(1-o(1))\sqrt r$，要么为 $h+O_E(g^2)$。后一情形是二次 Gauss 和卷积至多 $O_E(g^2)$ 支撑的整向量，$w>h$ 时真系数除 $O_E(g^2)$ 项全偶。正比例辅助上整个辅助通常主部维数 $\le h+O(r^{0.96})$。[完整证明](results/R2453-the-halfway-gap-and-a-sparse-integral-gauss-quotient-for-the-actual-tame-period.md)。
