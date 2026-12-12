@@ -10,7 +10,7 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 345
+    timeout-minutes: 350
     env:
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -41,9 +41,9 @@ jobs:
           done
           echo 'ba7284d771701f643829c8dfe27190f310b0ea989d9562824705db894afaba87  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-4.npz' > 'annulus/pivot-4.npz'
-          echo '0c6abc4ad551e2c1bd25681901cd5465aa415f6798281731481a9661becf136c  annulus/pivot-4.npz' | sha256sum -c -
-      - name: Cover the whole physical time series against the frozen central disk
+          unzip -p parent.zip 'pivot-5.npz' > 'annulus/pivot-5.npz'
+          echo '1f5382fba640b4a80c59955efec905ee288f44d7e016827b37665f4d37d28388  annulus/pivot-5.npz' | sha256sum -c -
+      - name: Open and price the alternating new physical positions
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
