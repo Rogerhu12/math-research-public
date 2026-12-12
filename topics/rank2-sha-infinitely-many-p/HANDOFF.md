@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：11f427db0a88980e55a868ac8a511698bb30e66a
+最近读过的提交：ef809e6339751f0639c976eb5c13deb1f39637e5
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2318：Low translation degrees recover the residual Selmer group up to one scalar in a strict marked field
-
-严格标记度 $p$ 域的一次平移分量为完整剩余 Selmer 对一个局部单位标量的核，维 $2+\dim\Sha[p]-\operatorname{rk}\lambda$，维至多二则整个通常主部为零。到 $B=\sqrt p/(\log p)^a$ 的中间次数无新分量，各次真单位商由范数亏损及主化核计数。[完整证明](results/R2318-low-translation-degrees-recover-the-residual-selmer-group-up-to-one-scalar-in-a-strict-marked-field.md)。
-
 ### R2319：The norm-one torus factorial, all inert reference factors, and the exact Gaussian types in every weight progression
 
 范数一环面阶乘结合惯性修正给出两个二阶整函数，权 $n$ 约分分母恰为 $\prod_{e_p\mid n}p^{(1+v_p n-t_p)_+}$。前缀公分母的幂增长指数等于通过的素数总数，算出各固定进度的精确型。[完整证明](results/R2319-the-norm-one-torus-factorial-all-inert-reference-factors-and-the-exact-gaussian-types-in-every-weight-progression.md)。
@@ -42,3 +38,7 @@
 ### R2320：Every centered rank-one isogeny test on the fixed elliptic square vanishes by a semiabelian norm identity
 
 K3 类在中心秩一同源下的拉回恰为 $\pm\beta(x)\cup h$。借半阿贝尔扩张 $G_P$ 上的真上同调类，$(g,h)\mapsto g+nh$ 与第一投影拉回相同。故所有中心斜率和全部精度的杯积皆零，素数层函数确为约化范数。[完整证明](results/R2320-every-centered-rank-one-isogeny-test-on-the-fixed-elliptic-square-vanishes-by-a-semiabelian-norm-identity.md)。
+
+### R2321：Determinants of evaluation and pairwise descent give actual reduced norms at every odd depth
+
+任意奇数 $n$ 的挠子除子给显式约化范数。限制截面的行列式在 $x+ny=R$ 恰一重，余项按除子上有序点对交换后作为分裂域的范数消去。故 R2317 标记循环本身整系数为零，R2320 全部中心斜率的首项归一函数在所有深度均为实际约化范数。[完整证明](results/R2321-determinants-of-evaluation-and-pairwise-descent-give-actual-reduced-norms-at-every-odd-depth.md)。
