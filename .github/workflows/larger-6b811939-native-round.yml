@@ -1,0 +1,207 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-573]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-573
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>55000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>41000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2140,"message":"Independent angular and mixed second forms at finitely many marks on an actual closed waist","entry":"[R2140](results/R2140-independent-angular-and-mixed-curvatures-on-closed-physical-waists.md) 两条新闭腰可在任意有限标点同时独立小改角向、混合第二形式，并维持解析等距领。","log":"Tangent Hermite directions have an invertible triangular derivative at each prescribed mark on the closed waist. Carry the full-circle controls into the launch frame.","files":[{"path":"results/R2140-independent-angular-and-mixed-curvatures-on-closed-physical-waists.md","body":"# R2140. Independent angular and mixed second forms at finitely many marks on an actual closed waist\n\n**Proved on the R2132 waists.** Fix either clock, and choose any finite set of material angles distinct modulo $\\pi$. All sufficiently small independent changes in both $(\\mathrm{II}_{qq},\\mathrm{II}_{xq})$ at these marks are attained by analytic closed, centrally symmetric waist curves with the same material metric and compatible frames. They have actual isometric Cauchy collars of positive width. The opposite marks acquire the changes prescribed by central symmetry. The construction gives explicit tangent directions for a coupled search that had kept the incoming mixed component identically zero.\n\nWrite $v=\\sqrt{g_{qq}}$, $a=g_{xq}/v$, $b=\\sqrt{g_{xx}-a^2}$, $T=X_q/v$, and let $k_g$ be the signed waist geodesic curvature for the material conormal pointing toward increasing $x$. At the balanced waist $v,b$ are $\\pi$-periodic, while $a,k_g$ are antiperiodic under $q\\mapsto q+\\pi$. This follows either by applying the material isometry $(x,q)\\mapsto(-x,q+\\pi)$ to tangent and positive conormal, or by the original endpoint jets. The R2132 tangent is antiperiodic. Its vertical derivative agrees with the original waist and its horizontal heading turns by $\\pi$ in a half-period. By R1972 its angular second form is minus its horizontal speed times its new positive heading rate. In particular $k_n=\\mathrm{II}_{qq}/v^2<0$ uniformly.\n\nFor any sufficiently close analytic unit tangent $\\widetilde T$ with the same antiperiodicity, suppress tildes and put\n$$\n K=T_q/v,\\qquad k_n=-\\sqrt{|K|^2-k_g^2},\\qquad\n D=\\frac{k_g K-k_n(T\\times K)}{|K|^2},\\qquad N=T\\times D .\n$$\nThese formulas give a unit conormal $D$, with $K\\cdot D=k_g$ and $K\\cdot N=k_n$. Also $D$ is periodic in a half-turn and $N$ antiperiodic. Integrating $vT$ produces a closed waist which may be translated so opposite points are negatives. The choice $X_x=aT+bD$ gives all three metric coefficients and the correct signed geodesic curvature on the waist. The compatible frame supplies\n$$\n n=v^2 k_n,\\qquad m=N\\cdot(aT+bD)_q .\n$$\nIndeed the tangential components of $X_{qq}$ are fixed by $v_q,k_g$ and those of $X_{xq}$ by $a_q,b_q$ and the tangential frame connection. These are the intrinsic Gauss formula components for the given material metric. The displayed normal components complete the angular frame equation.\n\nAt a selected mark consider two variations of $T$. Both have value zero there. If the first satisfies $\\delta T_q=N$, differentiation at fixed $k_g$ gives $\\delta n=v(K\\cdot N)/k_n=v$. If the second has $\\delta T_q=0$ and $\\delta T_{qq}=D$, then $\\delta n=\\delta D=\\delta N=0$ there. Differentiating $(K\\cdot D)_q=(k_g)_q$ gives $K\\cdot\\delta D_q=-1/v$. The unit-length and orthogonality constraints make $\\delta D_q$ a multiple of $N$. Consequently $\\delta m=-b/(v k_n)$, which is nonzero. Thus the two directions give a triangular invertible matrix at this mark.\n\nFor explicit simultaneous directions let $\\Pi(q)=I-T(q)T(q)^{\\mathsf T}$. At the $i$th mark put $s=q-q_i$ and\n$$\n p_i(q)=\\prod_{j\\ne i}\\frac{\\sin^4(q-q_j)}{\\sin^4(q_i-q_j)},\\qquad\n u_i=p_i\\sin s\\,\\Pi N(q_i),\\qquad\n w_i=\\tfrac12p_i\\sin^2 s\\cos s\\,\\Pi D(q_i).\n$$\nBoth fields are antiperiodic, have the stated jets at $q_i$, and have zero jets through order two at all other selected marks. Normalize $T+\\sum_i(\\lambda_i u_i+\\mu_i w_i)$ pointwise. Its first parameter derivatives at zero are exactly the displayed fields. The finite-dimensional derivative of the map to all marked $(n,m)$ is block diagonal with the invertible triangular blocks just computed. The inverse function theorem gives exact prescribed values in a neighborhood. Compactness preserves the strict negative chart globally for sufficiently small controls. The periodic, strictly hyperbolic Codazzi problem and development of [R2000](R2000-the-entire-balanced-waist-is-strictly-hyperbolic-for-the-two-codazzi-equations.md) now produce the collars. Their widths need not reach the terminal latitude of the strip. The boundary values and intervals in this conclusion concern the true launch circle.\n"}]},{"num":2144,"message":"Three explicit corrections close arbitrary small full-circle curvature controls on both physical waists","entry":"[R2144](results/R2144-three-explicit-corrections-close-full-circle-curvature-controls.md) 两条闭腰的完整曲率控制函数只需三个常数校正即可闭合，半周矩阵最小特征值 >.547，并有显式收缩条件。","log":"Three fixed integral controls close the full Darboux frame. On both physical input curves the half-period bounds suffice for the local construction.","files":[{"path":"results/R2144-three-explicit-corrections-close-full-circle-curvature-controls.md","body":"# R2144. Three explicit corrections close arbitrary small full-circle curvature controls on both physical waists\n\n**Proved.** On either R2132 curve, take the complete angular functions $k_n=n/G$ and $\\tau=(m-Fn/G)/\\sqrt{\\det g}$ as independent inputs. Preserve their respective even and odd parity under a half-turn. A single vector $c\\in\\mathbb R^3$ corrects any sufficiently small change of both functions to the exact shape data of a centrally symmetric closed framed waist. The estimates below give a directly testable convergence condition. They apply to the entire functions, including between angular samples.\n\nUse $T,D,N=T\\times D$ on the reference curve, with $D$ the positive material conormal. Put $v=\\sqrt G$, $P=TT^{\\mathsf T}+DD^{\\mathsf T}$ and let $\\delta k,\\delta\\tau$ be the proposed changes from the reference. Use the corrected changes\n$$\n \\delta k_c=\\delta k-D\\cdot c,\\qquad \\delta\\tau_c=\\delta\\tau+T\\cdot c .\n$$\nOnly the reference $T,D$ enter these functions. On $0\\le q\\le\\pi$ define\n$$\n \\omega_0=v(\\delta\\tau T-\\delta kD),\\qquad\n A=\\int|\\omega_0|\\,dq,\\quad L=\\int v\\,dq,\\quad\n M=\\int vP\\,dq,\\quad \\mu=\\lambda_{\\min}(M).\n$$\nHere $\\mu>.547$ at both clocks. The reference meridian is vertical, so $N$ is horizontal and turns through $\\pi$ with the physical heading. The horizontal speed of the R2000 waist exceeds $1/2$. Indeed if $|\\sin q|\\ge 1/2$ its first coordinate derivative has magnitude at least $(c_0+d)/(2\\sqrt{1+b_0^2})>1/2$ with the R2000 constants. Otherwise the second coordinate derivative has magnitude greater than $(\\sqrt3/2)(1-3(.332)/4)>1/2$. Speed on R2132 is the same. The R2132 maximum heading rate is below 1.434. For any unit vector $y$, changing variable to the heading therefore gives\n$$\n y^{\\mathsf T}My=\\int v(1-(y\\cdot N)^2)\\,dq\n >\\frac{1}{2(1.434)}\\,\\frac{\\pi}{2}>.547 .\n$$\nThe angular integral bound also holds for nonhorizontal $y$, since its horizontal projection has norm at most one.\n\nLet $H(0)=I$ and solve $H'=H[\\omega_0+vPc]_\\times$ on the half-period, where $[z]_\\times y=z\\times y$. This is the exact relative rotation of the perturbed spatial frame against the reference. Indeed the angular Darboux angular velocity in the moving frame is $v(\\tau T-k_nD+k_g N)$ in spatial coordinates; conjugating the difference of the two body connections by the reference frame gives the displayed equation. The half-turn reflection of $(T,D,N)$ is $(-T,D,-N)$. An identity endpoint $H(\\pi)$ imposes precisely the same reflection on the new frame; uniqueness for the continued Darboux equation and the parity of the coefficients impose it at every angle. Integration of the new $vT$ then closes position automatically.\n\nDefine $\\Phi(c)=\\operatorname{vee}((H(\\pi)-H(\\pi)^{\\mathsf T})/2)$. If the constants and a radius $r>0$ satisfy\n$$\n B=A+Lr<\\pi/2,\\qquad \\lambda=LB/\\mu<1,\\qquad\n A/\\mu\\le (1-\\lambda)r ,\n$$\niteration $c\\mapsto c-M^{-1}\\Phi(c)$ starting at zero converges to the unique closure correction in the closed radius-$r$ ball. To see this, the total rotation length throughout that ball is bounded by $B$, and $\\|\\Phi(0)\\|\\le A$. Expand $H(\\pi)-I=\\int[\\omega]_\\times+\\int(H-I)[\\omega]_\\times$ with $\\omega=\\omega_0+vPc$. The derivative of the first term in a direction $e$ is $[Me]_\\times$. In the second term use\n$\\|H(q)-I\\|\\le\\int_0^q|\\omega|$ and $\\|\\partial_eH(q)\\|\\le |e|\\int_0^q v$; the latter follows by the orthogonal variation-of-constants formula. The two triangular double integrals give $\\|D\\Phi(c)-M\\|\\le BL$, since antisymmetrization followed by vee has norm at most one from matrix operator norm. This proves the displayed contraction and ball invariance. With rotation length below $\\pi/2$, vanishing skew part implies $H(\\pi)=I$. For sufficiently small $A$ one may take $r=2A/\\mu$; when $A=0$ there is no correction.\n\nFor small smooth controls in a uniform norm the corrected $k_n$ remains strictly negative. The Darboux frame fixes all angular compatibility conditions, and the [R2000](R2000-the-entire-balanced-waist-is-strictly-hyperbolic-for-the-two-codazzi-equations.md) Cauchy development produces an isometric collar with this exact incoming data. The construction also permits large controls whenever the closure equation can be solved separately and the required chart maintained. Matching the far end of a finite strip to a polar cap remains a further equation.\n"}]},{"num":2247,"message":"A common-metric obstruction on two strictly positive time sections","entry":"[R2247](results/R2247-a-common-metric-obstruction-on-two-strictly-positive-time-sections.md) 正时刻 5/256 与 1/16 各自任选十二方向凸包的一点。对任意共同正度量，二者误差仍至少 .8575984181 ppb。","log":"The two positive sections have a material contact obstruction independent of the initial metric. New directions must alter the positive sections.","files":[{"path":"results/R2247-a-common-metric-obstruction-on-two-strictly-positive-time-sections.md","body":"# R2247. A common-metric obstruction on two strictly positive time sections\n\n**Computer-assisted theorem.** At each of $t=5/256$ and $s=1/16$ independently choose any position in the full twelve-direction R2317 simplex on the R2151 material sphere. For every positive definite material metric $g$, the maximum relative spectral error of these two induced metrics with respect to $g$ exceeds $.8575984181$ ppb. In particular, changing only the physical initial surface or declaring a new reference metric cannot produce $.01$ ppb while retaining these two sections inside the simplex with their material labels. The R2243 positive-time fields modify those sections.\n\n**Proof.** Use the R2179 contacts of the $5/256$ section. At a contact $i$ with material direction $v_i$, normalize the two squared tangent lengths by the same original $g_0(v_i,v_i)$, obtaining $a_i(t),a_i(s)$. Write $\\sigma_i$ for its sign and $m_i$ for its positive rational weight, with $\\sum m_i=1$. If both times are within $\\epsilon<1$ of some common metric, then $|a_i(t)-a_i(s)|\\le\\epsilon(a_i(t)+a_i(s))$, by comparing the extremes $(1\\pm\\epsilon)g(v_i,v_i)$. Consequently\n$$\n \\epsilon\\ \\ge\\\n \\frac{\\sum_i m_i\\sigma_i(a_i(t)-a_i(s))}\n      {\\sum_i m_i(a_i(t)+a_i(s))}.\n$$\n\nFor a single section write its tangent vector as $A+\\sum w_j B_j$, including the zero displacement as vertex zero and using nonnegative weights summing to one. The quadratic term lies between zero and $\\sum_j w_j|B_j|^2$. Therefore the signed length error at a contact is bounded on each side by the corresponding weighted vertex expressions, interchanging sides when the contact sign is negative. First aggregate using $m_i$ with the *same* vertex index at every contact. Minimizing the lower expression and maximizing the upper expression over the thirteen vertices gives bounds $L_t,U_t$ for the signed sum of $a_i(t)-1$. Maximizing the unsigned quadratic vertex sum gives $C_t$ bounding $\\sum m_i(a_i(t)-1)$. Thus a positive numerator gives $(L_t-U_s)/(2+C_t+C_s)$ as a lower bound valid for every pair of section choices, including unrelated weights.\n\nThe 320-bit Arb run uses the exact dyadics of R2317, the repaired azimuthal bases, exact material contacts and rational weights of R2179, and the three constrained spline families with their actual continuous blends. Every aggregated vertex interval radius is below $10^{-20}$; the reported bounds are rounded outward and checked against the intervals. Using the same $t=5/256$ and changing $s$ to $1/2$ and $1$ gives respective lower bounds $.6546589867$ and $.6231715149$ ppb. The result applies to the stated position sections. New physical directions or material re-registrations require their own evaluation.\n\n[Immutable program and parameters](https://github.com/Rogerhu12/math-research-public/blob/5ca088eca53dc8ca6fa1033cd9ad1adbbb063c14/.github/workflows/larger-6b811939-two-strictly-positive-contact-sections.yml) · [Run 48907820166](https://github.com/Rogerhu12/math-research-public/actions/runs/48907820166) · [Original physical simplex](R2317-a-contact-lower-bound-for-every-full-twelve-direction-sphere.md). The SHA-256 of the uncompressed two-positive.json is `c38c6677cc2bf86c938648fe88240975531454a764441a1d0133c77165636375`.\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
