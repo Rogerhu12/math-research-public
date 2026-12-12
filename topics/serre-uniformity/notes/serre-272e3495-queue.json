@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "R2119-subpower-multiplicity-of-a-fixed-contact-boundary-across-the-entire-large-minimum-spectrum",
+  "summary": "固定原 j 分母素因子数上界。r≥c√p 的全部实际极化中，同一扭曲和同一接触边界（允许正负）至多出现 Oε,c(p^ε) 次。故有至少 p^{1/2−o(1)} 个不同的实际匹配类，且在同一三维簇的同一 Kummer 商上，不同极化合计至少这么多个互异非挠点，均在同一个 F 上有理。用模 p 同一直线内的短向量强制秩至多四，再由对偶格取值把各二元型限制到有界多整数的表示。",
+  "gap": "匹配类的总数下界并未给出同一扭曲上的相同量级下界。二次特征仍可变化，同一小次数域的 Kummer 商也可能有很多点。",
+  "more": "继续利用同一扭曲内 u 作用的双向条件，或从有理曲线上的有界次除子产生更强的共同约束。",
+  "msg": "bound the multiplicity of each signed contact boundary across all large minimum polarizations"
+ },
+ {
+  "slug": "R2119-equality-of-all-p-division-fields-in-a-plane-of-actual-points-and-an-all-height-equivalence",
+  "summary": "对每个实际异常 p>37 和任意非标量范数负一的 Cartan 元，在原 Cartan 二次域 K 上存在一个六次扭曲族及非空局部开集。开集中每个 K 参数的扭曲曲线都有两个模 p 独立的 K 点。加入 p 挠点后，所有非零线性组合的 p 除点域完全相同、次数均为 p²。反之若原残余满像，则所有二次域和全部二次扭曲上任意两个模 p 独立点的联合次数都是 p⁴。给出无高度和分母限制的双向归约。",
+  "gap": "要排除单个实际任大素数，须证明双点联合次数的统一下界严格大于 p²，或从整族交叠中产生矛盾。单点 p² 的下界在全部组合上已经取等。",
+  "more": "对二次域上的六次多项式计数，量化同一原点的扭曲数和彼此独立的域，并寻找二点 Kummer 下界的输入。",
+  "msg": "force equal division fields throughout a plane of actual points at every height and prove the converse"
+ },
+ {
+  "slug": "R2119-many-independent-dihedral-quadratic-twists-with-the-same-division-field-defect",
+  "summary": "在每个实际异常 p 的二亏格族上，相对判别式范数 ≤X 的扭曲中，至少 ≫_{E,p} X^{1/3}/log⁷X 个在全部非零组合上有同一 p² 次除点域。这些二次域与各自共轭域在 K(E[p]) 上一起线性无关，每个四次域的正规闭包是八阶二面体扩张。取共同合成域后，每对点的相同除点域与其他各对（含共轭）全部独立。无整性或高度限制。",
+  "gap": "下界常数和起始 X 均依赖原点。同一平面内的扩张重合仍与不同平面间的完全独立相容，须限制这些扭曲上允许的异常素数或加强扭曲计数上界。",
+  "more": "研究这些非正规四次域内匹配点的下降及二次扭曲的数域条件，寻求能对单个任大 p 使用的矛盾。",
+  "msg": "produce many independent dihedral specializations with equal division fields in every plane"
+ }
+]
