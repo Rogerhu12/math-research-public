@@ -18,7 +18,7 @@ function huRegisteredGaugeAt(base,registration,options,s,v,t,initial,bernstein){
   for(let i=0;i<=ns;i++)for(let j=3;j<=nv-3;j++){const id=i*(nv-5)+j-3,q=t*coefficients[id]+4*t*(1-t)*coefficients[n+id],[a,as,ass]=A[i],[b,bv,bvv]=B[j];
    w+=side*q*a*b;ws+=q*as*b;wv+=q*a*bv;wss+=side*q*ass*b;wsv+=side*q*as*bv;wvv+=side*q*a*bvv;}}
  const g=initial(w),vs=-ws/wv,vz=1/(wv*g.H);
- return {J:g.J,vs,vz,vss:-(wss+2*wsv*vs+wvv*vs*vs)/wv,vsz:-(wsv+wvv*vs)/(wv*wv*g.H),vzz:-wvv/(wv**3*g.H**2)-g.H1/(wv*g.H**3)};
+ return {w,ws,wv,wss,wsv,wvv,J:g.J,vs,vz,vss:-(wss+2*wsv*vs+wvv*vs*vs)/wv,vsz:-(wsv+wvv*vs)/(wv*wv*g.H),vzz:-wvv/(wv**3*g.H**2)-g.H1/(wv*g.H**3)};
 }
 function composeHuGaugeJet(row,g){const [p,s,v,ss,sv,vv]=row;return [p,s+g.vs*v,g.vz*v,ss+2*g.vs*sv+g.vs*g.vs*vv+g.vss*v,g.vz*(sv+g.vs*vv)+g.vsz*v,g.vz*g.vz*vv+g.vzz*v];}
 function prepareHuWaistRelease(base,balanced,open,build,evaluate,bernstein,initial,seed,ns,nv,span,times,nx,ny,phase,retained=[]){
