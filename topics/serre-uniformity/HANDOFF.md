@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：c7080d6d6967f8cd311408660da98ef8e7f88adb。
+最近读过 README 的提交：ccd25f9207d7eefd35e2d7b9b088e58e339ba228。
 
 ## 近期已证明
+
+- [**R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound**](results/R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound.md) 已证明。设实际虚二次域判别式绝对值 D 的最大和次大奇素因子指数极限为 λ₁、λ₂，b=min(1/4,max(λ₁/2,λ₂))。b>0 时实际增强乘积的指数严格小于 1/4+b/2，b=0 时至多 1/4+o(1)。给出允许差分次数增长的特征和界。无需对早期分裂素数作稀疏假设。
 
 - [**R2119-exact-ordinary-swapped-valuation-away-from-complete-splitting**](results/R2119-exact-ordinary-swapped-valuation-away-from-complete-splitting.md) 已证明。对 q>7、q∤p 的普通潜在好处，若双切域分解群非平凡且自由交换比值赋值不为零，则必为三椭圆因子。精确绝对赋值为 16 min(v_q(L/2),u)，其中 u 为原椭圆 Serre–Tate 参数减一的赋值。此处所有非零比值都属于重复标签为 N 的同一行，同一方向的两个相等。即使提升任意接近典范提升，绝对赋值也至多 16 log_q p。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-frobenius-fixed-projections-and-the-supersingular-product-test**](results/R2119-frobenius-fixed-projections-and-the-supersingular-product-test.md) 已证明。q>3、q≠p 且原 E 或共同二次扭在 q 好超奇异时，若 q 在 K 分裂，主极化可分解有完全的二次阶表示判据，阶为 Frobenius 中心化子，特别 q≤p²/r。q 惰性时，要么 q<2p 且有独立投影行，要么有反交换 Frobenius 的带标记迹零自同态和相应四元数局部符号限制。后者也足以构造分解。
 
-- [**R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold**](results/R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold.md) 已证明。任意普通潜在好约化 q∤2p，极化可分解当且仅当 CM 阶模 p 等于实际标记 Cartan 代数，且有原始表示 L 和正奇数 d 满足 d(2p−dL)=|Δ|t²。CM 共轭与第三坐标变号合成的对合保持整端环并固定至少一个椭圆因子，消去独立行例外。无二挠 Frobenius 条件。
-
 ## 当前缺口和工作文件
 
-须处理超奇异小素数和全分裂素数。普通非全分裂处的全部赋值都能用两列的商一起消去，尚需证明这种新比值有足够多的独立方向。
+判别式含一个或两个大素因子时，上界仍可能高于四分之一次方。即使增强乘积指数降到四分之一，也须对可变域得到独立于 D 的上界。
 
-用角向二挠互换下的两个首项计算同行商的精确深度。同时研究超奇异的固定因子和交换因子标记。
+直接在两个接近平方根的尺度相减，尝试量化平滑判别式的分裂素数供应。同时排除可分解匹配的正号超奇异纤维。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

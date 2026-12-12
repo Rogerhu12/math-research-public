@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound**](results/R2119-two-largest-prime-factors-of-the-actual-discriminant-and-the-quarter-power-bound.md) 已证明。设实际虚二次域判别式绝对值 D 的最大和次大奇素因子指数极限为 λ₁、λ₂，b=min(1/4,max(λ₁/2,λ₂))。b>0 时实际增强乘积的指数严格小于 1/4+b/2，b=0 时至多 1/4+o(1)。给出允许差分次数增长的特征和界。无需对早期分裂素数作稀疏假设。
+
+判别式含一个或两个大素因子时，上界仍可能高于四分之一次方。即使增强乘积指数降到四分之一，也须对可变域得到独立于 D 的上界。 直接在两个接近平方根的尺度相减，尝试量化平滑判别式的分裂素数供应。同时排除可分解匹配的正号超奇异纤维。
+
 [**R2119-exact-ordinary-swapped-valuation-away-from-complete-splitting**](results/R2119-exact-ordinary-swapped-valuation-away-from-complete-splitting.md) 已证明。对 q>7、q∤p 的普通潜在好处，若双切域分解群非平凡且自由交换比值赋值不为零，则必为三椭圆因子。精确绝对赋值为 16 min(v_q(L/2),u)，其中 u 为原椭圆 Serre–Tate 参数减一的赋值。此处所有非零比值都属于重复标签为 N 的同一行，同一方向的两个相等。即使提升任意接近典范提升，绝对赋值也至多 16 log_q p。
 
 须处理超奇异小素数和全分裂素数。普通非全分裂处的全部赋值都能用两列的商一起消去，尚需证明这种新比值有足够多的独立方向。 用角向二挠互换下的两个首项计算同行商的精确深度。同时研究超奇异的固定因子和交换因子标记。
