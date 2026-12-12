@@ -43,3 +43,5 @@
 - [R2627](results/R2627-one-nonnegative-seam-energy-for-joining-exact-physical-annuli-and-caps.md) 用闭圈单位切向的平方距离判定所有相邻环和两帽的拼接。在统一的二喷 Lipschitz 界、角迹四阶界和非特征条件下，总能量 $\varepsilon$ 可给出 $O(\varepsilon^{2/7})$ 度量误差。尚须做出小能量解。
 
 - [R2573](results/R2573-explicit-polar-height-shear-with-the-fixed-gauss-determinant.md) 在 R2151 的两极半径 .001 的环境球内给出显式校正，全部时刻严格满足固定初度量的极点 Darboux 行列式。全域误差保持 7.400849 ppb 以内，reach 大于 .33079。
+
+- [R2622](results/R2622-full-physical-linear-prices-of-the-common-initial-directions.md) 13 个 B 高档时刻在共同 129 个初面方向上的全空间线性代价已算齐。给出无需假设数值逆精确的联合对偶与差额公式。单时刻最优初面仍须联合选择。
