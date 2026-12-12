@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：fa9b6dd0ff46ea4145bc15a3eb2089885bc2bf5c。
+最近已读公开根与本题 README 的提交：4d5807eee80efc43146ceaf47f24e593f53e3547。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [十六隙实三次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#all-sixteen-gaps-of-the-seventeen-corrected-spheres-with-unchanged-endpoints) 同一十七姿中心靶，独谱整时网18299→714.36 ppm，最大焦.99484，除首隙及对称隙外均<420。续全材全时、首隙精化。
 
-[十七闭球696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶全清，D₀<2.98638、管≥.298648、腰标>.89683046990。整时开腰精确，十六隙补盘中。
+[旧十七姿696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶过。加密极端后[旧补隙](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#repricing-the-polar-focus-of-the-earlier-interpolation-on-the-696-ppm-endpoints)独峰1003 ppm，三段焦超限。后续改用实三次端姿。
 
 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。
 

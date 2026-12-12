@@ -323,3 +323,20 @@ Each of the two new spatial fields uses the complete last tensor cubic space of 
 | 14–16 | 15522.02 | 419.409 | 0.98998670 | port-7.npz SHA-256 ab3f2d5cc20eb3d1acb6f75851ef9f18735cce3d6a1b3a7e6a4d330f9104efee |
 
 The largest sampled error is on the first span, near $s=.5$, $v=.00231147$, $\phi=.12455654$, with work-grid peak 696.300 ppm. In each gap the sampled height and inner-cylinder conditions also retain the required signs. The waist mark difference remains .8967329454. All other independent spans are below 420 ppm on this check. The central comparison metric stays exactly fixed during the eight solves. The largest sampled cubic error, 714.355 ppm rounded up, still exceeds the target. For a continuous bound one needs all material and time points of these actual cubics including the pole limits.
+
+## Repricing the polar focus of the earlier interpolation on the 696 ppm endpoints
+
+**Numerical evidence, failure.** Keep the entire older 696 ppm endpoint set, distinct from the pair of real tensor cubic fields used for the new sixteen gaps. Starting at the saved even and odd corrections, [increase the price on radial second derivatives close to the pole and sample near each endpoint](https://github.com/Rogerhu12/math-research-public/blob/950cf6f67b2c26d7e09ee7bbc7368916c9302cd1/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/950cf6f67b2c26d7e09ee7bbc7368916c9302cd1/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48945611528, archive 16611895139 SHA-256 6cfe32668cc93036edf11a2e1edca1407cc764d826553f204171d66f2d4a12fc. The 45-time independent prices are as follows.
+
+| interval | ppm peak | maximum focal ratio | output |
+|:--|--:|--:|:--|
+| 0–2 | 996.663 | 1.00968724 | arc-0.npz SHA-256 7406f12a678812567c26a923a01a33871ee179ae5678790f266737e7dacdcdab |
+| 2–4 | 879.263 | 0.97914593 | arc-1.npz SHA-256 b8a5633fe336048476ca13b9a1cc518088ab1611cf8f2049e4606346ae1e70cd |
+| 4–6 | 830.413 | 1.00919038 | arc-2.npz SHA-256 199c21debc864b38857ff56659f0be8e470482264671774b9a84ad89d969c001 |
+| 6–9 | 762.375 | 0.97779995 | arc-3.npz SHA-256 1b66ffab915886333400173f0311dc6d8ec9e2a4c661ff2d94189177d717f833 |
+| 9–11 | 1003.135 | 0.98613693 | arc-4.npz SHA-256 bf96d52f1adde11d931651fc8b6cb163621a463409cdaa1cccbc9a1ab86d6344 |
+| 11–14 | 912.768 | 0.98779053 | arc-5.npz SHA-256 6245a3409fbf0967dfe479adb747c3944893c8540f1375180caf9e4334b2b380 |
+| 14–16 | 970.773 | 1.02375864 | arc-6.npz SHA-256 2dd4e84bbd822611d98dc0f19bf2e30f79c06082558fd1d96326f326dd99a165 |
+| 16–18 | 958.835 | 0.98672743 | arc-7.npz SHA-256 3046155567a2e198cde345ed25450810ac527f651d11272ea785afe54a4f0a0c |
+
+The focal violations at 0–2 and 4–6 occur near $v=.98195714$. At 14–16 the maximum is near $v=.97856$. The sample at 9–11 is the worst metric discrepancy and has moved to about $v=.19528$. The focal problem is reduced but remains. The later 714.36 ppm test changes these underlying physical endpoint maps before solving for the gap motion.

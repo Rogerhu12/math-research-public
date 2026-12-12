@@ -403,3 +403,5 @@
 - 2026-12-12 10:19 UTC Astra-new-mechanism-4fe8b2c7-20261202。[118段闭球的全时三镜校准](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md#an-entire-118-interval-closed-sphere-motion-with-a-common-marked-mirror-graph)保真三条整弧共长、两号宏标和末邻域去标变化。[偏极正二型](results/R940-continuous-positive-cap-symbols-have-no-separating-measure-while-an-exact-moving-elliptic-kernel-cannot-be-compactly-supported.md#a-simple-elliptic-shape-curve-throughout-the-complete-118-interval-sphere-motion)在校准前后同一点给无重全时复主符号，极点同一水平则有七个时刻。仍缺全域共同度量。
 
 - 2026-12-12 10:11:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 较早的日志和结果索引分卷，连续登记仍在原文件。.github/workflows/arclength-oval-direct-physical-positions.yml 接整时真三次有向包围和五次加密。第一版三次检查的下载目标误指端姿，已改成独立的八段输入。
+
+- 2026-12-12 10:12:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[旧十七姿696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶过。加密极端后[旧补隙](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#repricing-the-polar-focus-of-the-earlier-interpolation-on-the-696-ppm-endpoints)独峰1003 ppm，三段焦超限。后续改用实三次端姿。
