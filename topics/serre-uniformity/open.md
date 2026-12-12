@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-two-theta-nulls-generate-the-mixed-product-ideal-at-a-triple**](results/R2119-two-theta-nulls-generate-the-mixed-product-ideal-at-a-triple.md) 已证明。三个椭圆因子的乘积处，取在第一、二因子奇、在第三因子偶的任意两个不同 theta 零值。取幂前，它们在标记形变环中恰生成 (s₁₂,s₁₃s₂₃)，s 为同时适配三个乘积分支的局部坐标。两个零值的最小赋值因而是两个单项式赋值的最小值。适用于所有奇特征。
+
+单个零值仍可能在两个单项式同阶时消去。须利用实际分解群交换两个零值，或另算第二项。 将这个理想用于普通三因子，求非全分裂处自由比值确切的赋值差，消去曲线与典范提升极接近造成的无界项。
+
 [**R2119-a-half-level-bound-at-every-supersingular-product-with-unequal-swapped-valuations**](results/R2119-a-half-level-bound-at-every-supersingular-product-with-unequal-swapped-valuations.md) 已证明。所有潜在好超奇异匹配的可分解纤维在 q>3 时都满足 q<p/2，允许非二次好约化扩张。任一 Frobenius 提升在几何纤维上给出平方为 −q 的自同态。正号下甚至无须不等赋值，只要可分解就有 q<2p。负号且三因子交换时，用两个法方向被同时交换排除大 q。
 
 由此 q>p 的所有匹配在整个双切域全分裂。尚不能从匹配规模本身断定有这样的素数。小 q 仍有普通三因子和超奇异分解可能。 进一步用短阶的判别式及形变的第二个法方向，约束普通三因子能贡献的赋值差与小素数总量。
