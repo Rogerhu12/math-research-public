@@ -7,17 +7,11 @@
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
-  "parallel_moments": true,
-  "fft_count": 8192,
-  "moment_quadratures": [
-    [
-      4,
-      64
-    ],
-    [
-      8,
-      128
-    ]
-  ],
-  "moment_steps_per_chord": 2
+  "reference_clock": true,
+  "reference_corr": ".35",
+  "reference_log_slope": "6",
+  "reference_radial_depth": 4,
+  "reference_angular_depth": 3,
+  "stop_after": 2,
+  "correlated_reference": true
 }
