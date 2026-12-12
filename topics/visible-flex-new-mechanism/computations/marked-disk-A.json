@@ -131,25 +131,25 @@
    "path": "HANDOFF.md",
    "op": "replace",
    "old": "[三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。\n\n",
-   "text": ""
+   "text": "物理三次插值的焦峰在肩部，详见 open。\n\n"
   },
   {
    "path": "HANDOFF.md",
    "op": "replace",
    "old": "[联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。\n\n",
-   "text": ""
+   "text": "联动钟直接原样细分未降误差。\n\n"
   },
   {
    "path": "HANDOFF.md",
    "op": "replace",
    "old": "[正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。\n\n",
-   "text": ""
+   "text": "正三次参数钟的肩焦1.00234超限。\n\n"
   },
   {
    "path": "HANDOFF.md",
    "op": "replace",
    "old": "[双峰修复后的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#all-four-positive-reconstruction-tests-on-the-corrected-degree-eighteen-motion) 48051材点，N=1152时谱.00195418、充分焦.990808，四检都过；尚缺空间包围。\n\n",
-   "text": ""
+   "text": "十八次修峰解已做正定恢复，现验非匀整弦。\n\n"
   },
   {
    "path": "HANDOFF.md",
