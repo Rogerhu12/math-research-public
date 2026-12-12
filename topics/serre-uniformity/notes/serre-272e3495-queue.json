@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-split-directions-from-the-first-even-layer-when-the-odd-value-map-vanishes",
+  "summary": "对 p≡1 mod 4、实际 a₀ 满足 ψ(a₀)=1 的每个可用非平凡轨道，保留颜色群的一个二次分量后得到 f 维匹配空间，f 为轨道大小。至多损失一个阶条件，故单轨已足以给分裂方向。普通二进情形覆盖此前排除的 ψ(7)=1。整点仅需一侧 Uₒ 变换非零，给 H≪ord(ψ)p³。非整点在相应偶赋值条件下也有联合质量限制。",
+  "gap": "尚有奇商平凡、符号投影不足及单轨有阶障碍的情形。已有方向时仍须处理高度上界以下或真极点平衡的原点。",
+  "more": "继续确定奇商变换何时必非零，并压低高度界。",
+  "msg": "lift the zero odd signature component through a quadratic layer and split the cusp"
+ }
+]
