@@ -427,3 +427,5 @@
 - C. [Corrected signed-trace interval and complete four-level curvature enclosure](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md) — at radius .715 every accepted focal ratio is below .949999582. The original .907609 figure is superseded. The two-piece distance and diameter use separate checks.
 
 - R940 已证明 [17姿同靶严格降到127](results/R940-seventeen-closed-poses-strictly-improved-on-the-same-center-to-127-ppm.md) E₂>256.19401816、115.56282062<E₃<127 ppm，23912234叶全过，D₀<2.986448、管≥.298648，末腰差>.8965401057568。续64隙。
+
+- C. [Fifth-sphere sparse full-gain physical return](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md) — the metric/focal/ordinary/cylinder grid peaks all fall to .5682922801/1.0670033293/1.0520142160/1.0066817685. Continuation restores the genuine ordinary coefficient array and its archive hash before adding compact neighboring cubics.

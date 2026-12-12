@@ -38,7 +38,7 @@
 
 ## C exact jet extension
 
-第五球固定初g：35层及1/16真实初改，四个实际峰.570217/1.074450/1.062347/1.011119；49008714773/A16637706009实收新定幅1的.56829228/1.06700333/1.05201422/1.00668177。
+第五球固定初g：35层及1/16真实初改，四个实际峰.570217/1.074450/1.062347/1.011119；[实收普通controls定幅1](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md)，49008714773/A16637706009四项.56829228/1.06700333/1.05201422/1.00668177。后继仅在该真场新选坏足加三次邻域场。
 
 [双弯椭圆球](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)全管≥.26890939411、D₀<2.687369、双签>.30161047D₀、去标>.14470429D₀，整谱精确.1082733157。原8字共g真环带的闭T²薄层可达1ppm和两宏，管≤层厚/2。独立刚回带18a3ad01局部共g和几何成立，原初圈单个点会引入过短内路。
 

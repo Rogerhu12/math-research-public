@@ -15,6 +15,7 @@ def patch_basis(q, design):
     powers = np.asarray(powers)
     if powers.dtype == np.bool_:
         powers = 2 * powers.astype(int)
+    is_cubic = powers == 3
     linear = powers == 1
     is_quadratic = powers == 2
     dx = (q[:, None, 0]-c[None, :, 0])/size[:, 0]
@@ -28,14 +29,15 @@ def patch_basis(q, design):
     byu = 12*p*p*ry*ru
     sy, su = direction.T/size.T
     a = dx*direction[:, 0]+du*direction[:, 1]
-    h = np.where(is_quadratic, a*a, np.where(linear, a, 1.))
-    slope = np.where(is_quadratic, 2*a, linear.astype(float))
+    h = np.where(is_cubic, a**3, np.where(is_quadratic, a*a, np.where(linear, a, 1.)))
+    slope = np.where(is_cubic, 3*a*a, np.where(is_quadratic, 2*a, linear.astype(float)))
+    second = np.where(is_cubic, 6*a, 2*is_quadratic.astype(float))
     hy, hu = slope*sy, slope*su
     # At each true center, a quadratic load preserves position and its first jet.
     return np.stack((b*h, by*h+b*hy, bu*h+b*hu,
-                     byy*h+2*by*hy+2*b*sy*sy*is_quadratic,
-                     byu*h+by*hu+bu*hy+2*b*sy*su*is_quadratic,
-                     buu*h+2*bu*hu+2*b*su*su*is_quadratic), axis=2)
+                     byy*h+2*by*hy+b*sy*sy*second,
+                     byu*h+by*hu+bu*hy+b*sy*su*second,
+                     buu*h+2*bu*hu+b*su*su*second), axis=2)
 
 
 def basis_for_contacts(orig, history):
@@ -201,8 +203,10 @@ def release_cylinder_foot_values_and_slopes(design, mode, rows):
     return tuple(map(np.asarray,(centers,sizes,axes,powers))),np.asarray(modes)
 
 
-def restore_coupled_sixteenth(parent, directory):
-    members = list(directory.rglob('fifth-sphere-finite-coupled-cylinder-foot-value-and-derivative-controls.json'))
+def restore_coupled_sixteenth(parent, directory, sparse_parent=False):
+    name = ('fifth-sphere-sparse-world-jet-correction-of-the-coupled-cylinder-sixteenth.json'
+            if sparse_parent else 'fifth-sphere-finite-coupled-cylinder-foot-value-and-derivative-controls.json')
+    members = list(directory.rglob(name))
     if len(members) != 1:
         raise ValueError(('expected one completed cylinder fit', members))
     report = json.loads(members[0].read_text())
@@ -211,11 +215,17 @@ def restore_coupled_sixteenth(parent, directory):
     mode = np.asarray(report['world_direction_index'])
     knots = np.asarray(report['knots'])
     controls = np.asarray(report['controls'])
-    winner, = [test for test in report['independent'] if test['gain'] == .0625]
-    rejected, = [test for test in report['independent'] if test['gain'] == .125]
+    gain = 1. if sparse_parent else .0625
+    winner, = [test for test in report['independent'] if test['gain'] == gain and 'coefficients' not in test]
+    if sparse_parent:
+        rejected, = [test for test in report['independent']
+                     if test.get('coefficients') == 'actual_centers_after_exchange']
+    else:
+        rejected, = [test for test in report['independent'] if test['gain'] == .125]
     peak = [max(row[key] for row in winner['rows']) for key in hull.keys]
-    if np.max(np.abs(np.asarray(peak[:4]) - [.570216764520941, 1.0744499755459351,
-            1.0623466044478855, 1.0111182927598363])) > 1.e-10 or np.any(controls[0] != 0):
+    expected = ([.568292280084087,1.0670033292935517,1.0520142159623103,1.0066817684616154]
+                if sparse_parent else [.570216764520941,1.0744499755459351,1.0623466044478855,1.0111182927598363])
+    if np.max(np.abs(np.asarray(peak[:4]) - expected)) > 1.e-10 or np.any(controls[0] != 0):
         raise ValueError(('changed accepted cylinder field or fixed initial', peak))
     points, inverse = np.unique(design[0], axis=0, return_inverse=True)
     cache = {}
@@ -237,10 +247,42 @@ def restore_coupled_sixteenth(parent, directory):
                 active = mode == k+3
                 axes[active] = np.eye(3)[k]*scale[active,None]
             cache[t] = axes
-        return z + .0625*np.einsum('pkj,k,ka->pja',patch_basis(q,design),
+        return z + gain*np.einsum('pkj,k,ka->pja',patch_basis(q,design),
                      hull.temporal(t,knots)@controls,cache[t],optimize=True)
-    print('RESTORED CYLINDER SIXTEENTH WITH ALL REJECTED EIGHTH CONTACTS',peak,flush=True)
+    print('RESTORED PLAIN SPARSE UNIT GAIN' if sparse_parent else 'RESTORED CYLINDER SIXTEENTH WITH ALL REJECTED EIGHTH CONTACTS',peak,flush=True)
     return actual, winner, rejected['rows']
+
+
+def add_cubic_neighbours(design, modes, rows):
+    """Add controls with a vanishing two-jet at each selected central foot."""
+    centers, widths, axes, powers = design
+    extra = []
+    points = []
+    for kind, positions in (('gram',(0,)),('focal',(1,)),('ordinary',(2,3)),('cylinder',(5,))):
+        picked = 0
+        for row in sorted(rows,key=lambda rec: -rec[kind]):
+            for idx in positions:
+                p = np.asarray(row['material_feet'][idx],dtype=float)
+                if p.shape != (2,) or not .0001 < p[0] < .9999:
+                    continue
+                if any(np.hypot(p[0]-q[0],2*((p[1]-q[1]+.5)%1.-.5)) < .021 for q in points):
+                    continue
+                points.append(p)
+                for angle in (.105,.18):
+                    radius=min(.86*p[0],.86*(1.-p[0]),1.1*angle)
+                    for direction in ((1.,0.),(0.,1.),(2**-.5,2**-.5)):
+                        for axis in range(3,6):
+                            extra.append((p,(radius,angle),direction,axis))
+                picked += 1
+                if picked >= 3:
+                    break
+            if picked >= 3:
+                break
+    if not extra:
+        raise ValueError('missing full-gain hotspot')
+    p,w,a,m = zip(*extra)
+    return (np.vstack((centers,p)),np.vstack((widths,w)),np.vstack((axes,a)),
+            np.r_[powers.astype(int),np.full(len(extra),3)]), np.r_[modes,m]
 
 
 def run(orig, winner, grid, contact, r, folder):
@@ -248,6 +290,7 @@ def run(orig, winner, grid, contact, r, folder):
     advanced=json.loads(settings.read_text()).get('continue_the_attained_normal_quarter_with_full_tangent_first_jets',False)
     cylinder_release=json.loads(settings.read_text()).get('couple_all_cap_values_and_first_jets_at_the_fifth_sphere_cylinder_feet',False)
     sparse_correction=json.loads(settings.read_text()).get('use_attained_cylinder_sixteenth_and_sparse_bounded_world_jets',False)
+    cubic_continuation = json.loads(settings.read_text()).get("continue_the_plain_sparse_full_gain_with_cubic_neighboring_world_jets",False)
     rejected_rows=[]
     if advanced:
         import os
@@ -260,6 +303,8 @@ def run(orig, winner, grid, contact, r, folder):
             orig,winner=restore_tangent_eighth(orig,archive_root)
         if sparse_correction:
             orig,winner,rejected_rows=restore_coupled_sixteenth(orig,archive_root)
+            if cubic_continuation:
+                orig,winner,rejected_rows=restore_coupled_sixteenth(orig,archive_root,sparse_parent=True)
     history=winner['rows']+rejected_rows
     design, labels = basis_for_contacts(orig, history)
     if advanced:
@@ -268,6 +313,8 @@ def run(orig, winner, grid, contact, r, folder):
             design,mode=release_cylinder_foot_values_and_slopes(design,mode,history)
     else:
         mode = np.zeros(len(design[0]),dtype=int)
+    if cubic_continuation:
+        design,mode=add_cubic_neighbours(design,mode,history)
     centers, size, axes, quad = design
     n = len(centers)
     knots = np.linspace(0,1,8)
@@ -310,6 +357,8 @@ def run(orig, winner, grid, contact, r, folder):
         path=Path(folder)/'fifth-sphere-finite-coupled-cylinder-foot-value-and-derivative-controls.json'
     if sparse_correction:
         path=Path(folder)/'fifth-sphere-sparse-world-jet-correction-of-the-coupled-cylinder-sixteenth.json'
+    if cubic_continuation:
+        path=Path(folder)/'fifth-sphere-cubic-neighbours-of-the-real-sparse-full-gain.json'
     path.parent.mkdir(parents=True,exist_ok=True)
     doc=dict(parent_gain=winner['gain'],centers=centers.tolist(),widths=size.tolist(),
              material_axes=axes.tolist(),quadratic=quad.tolist(),knots=knots.tolist(),exchange=[])
@@ -354,7 +403,7 @@ def run(orig, winner, grid, contact, r, folder):
         if any(v.shape!=center.shape or not np.all(np.isfinite(v)) or np.any(v[0]!=0) for v in restored_co):
             raise ValueError('invalid retained cylinder controls')
         print('RESTORED CYLINDER EXCHANGES',len(restored_co),[r['peak'] for r in old_exchanges],flush=True)
-    for turn in range(2 if sparse_correction else 3 if cylinder_release else 2):
+    for turn in range(3 if cubic_continuation else 2 if sparse_correction else 3 if cylinder_release else 2):
         phase=((.427+.291*turn) if advanced else (.283+.381*turn))%1.
         q=hull.sec.canonical(grid(17+4*turn,37+8*turn,phase,labels))
         if not np.all(np.isfinite(q)) or np.min(q[:,0])<0 or np.max(q[:,0])>1:
@@ -395,6 +444,9 @@ def run(orig, winner, grid, contact, r, folder):
                 limits=np.array([.568,1.067,1.052,1.006])
                 scale=np.array([.014,.012,.012,.004])
                 cap=.006
+                if cubic_continuation:
+                    limits=np.array([.560,1.052,1.038,1.0025])
+                    scale=np.array([.014,.013,.012,.004]);cap=.009
                 count=len(knots)*n
                 M=hstack([A,-A,-csr_matrix(scale[k,None])],format='csr')
                 one_side=[(0.,0.)]*n+[(0.,cap)]*(count-n)
@@ -448,6 +500,6 @@ def run(orig, winner, grid, contact, r, folder):
             row['rows'].append(a)
         hull.fields.loc.save(path,doc)
     for row in doc['independent']:
-        print('SPARSE BOUNDED FULL-WORLD JETS AFTER THE CYLINDER SIXTEENTH' if sparse_correction else 'COUPLED ACTUAL CYLINDER FEET AFTER THE TANGENTIAL EIGHTH' if cylinder_release else 'FULL TANGENT METRIC JETS AFTER THE ATTAINED NORMAL QUARTER' if advanced else 'ACTUAL FOCAL PATCHES WITH FIXED EIGHTH INITIAL METRIC',row['gain'],
+        print('CUBIC NEIGHBOURING FIELDS ON THE TRUE SPARSE FULL GAIN' if cubic_continuation else 'SPARSE BOUNDED FULL-WORLD JETS AFTER THE CYLINDER SIXTEENTH' if sparse_correction else 'COUPLED ACTUAL CYLINDER FEET AFTER THE TANGENTIAL EIGHTH' if cylinder_release else 'FULL TANGENT METRIC JETS AFTER THE ATTAINED NORMAL QUARTER' if advanced else 'ACTUAL FOCAL PATCHES WITH FIXED EIGHTH INITIAL METRIC',row['gain'],
               [max(a[k] for a in row['rows']) for k in hull.keys],flush=True)
     return doc
