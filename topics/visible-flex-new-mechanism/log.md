@@ -360,3 +360,5 @@
 
 
 B　十八次实物973钟的有号焦独网给内.301696、外.303580。单镜半宽10⁻⁶并按真面积逐时正相似后，同末体积差>4.49×10⁻⁶。为同一物的两矩，零腰球支撑把总均曲化为线性、面积化为负定二次；末位沿精确等值球的小转可留真腰坐标并改体积。[两矩与末体积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-quadratic-normal-support-keeps-every-waist-point-and-adjusts-both-integrals)。
+
+- 2026-12-12 14:54:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有界像代价给真二阶振幅及轴焦价格](results/R940-a-bounded-heat-cost-controls-spatial-curvature-oscillation-and-probes-the-true-axes.md) 沿均曲流可积D，D有界即给C²,¹ᐟ³。六轴热探针有单侧速界。待取正下确界的光滑临界物并续实解。
