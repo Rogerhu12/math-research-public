@@ -37,13 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16597358741/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16597598153/zip" > parent.zip; then break; fi
           done
-          echo '4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50  parent.zip' | sha256sum -c -
+          echo 'a3ebb4fb0a46a86af667f82e0815cf944d053fb2e5a916adfabdd909cf167c8d  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
-          echo '4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4  annulus/arrow-1.npz' | sha256sum -c -
-      - name: Select chords with all movable turn laws and common curvature
+          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
+          echo '7442f440f3364199756dea97867fc3c75685aedf8080d0a3b83676fd350e55ac  annulus/pivot-1.npz' | sha256sum -c -
+      - name: Decrease the turn penalty and include the second waist curvature throughout
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
