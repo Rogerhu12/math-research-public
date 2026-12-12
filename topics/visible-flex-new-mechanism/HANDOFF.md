@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d6df30d06a6b7272d4a6e1223d82ba7d3022f47f。
+最近已读公开根与本题 README 的提交：25ff292795774bca214a75fcdcc9e3ec3b095eae。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [五闭球49.5 ppm](results/R940-five-full-thick-spheres-with-one-center-metric-at-49-5-ppm.md) 3038668叶全清，初径<2.98622、管≥0.298654、末标>.89643603312。精确带贯穿全钟，仍缺外盘跨隙。
 
-[非径向帽保整带](results/R940-exact-waist-projection-for-longitude-dependent-polynomial-and-smooth-cap-metrics.md) 反积h可保跨号带实边。多项式a一次逐模相除锁定，光滑a收缩<1/2。须降Gauss且验实管。
+[对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
 
 [全经线硬闭合](results/R940-one-meridian-coefficient-and-both-end-patches-exact-by-an-interior-direction-flow.md) 保.36整带、变号圈和圆极片，H=2.24、极高1.35；全钟同一径向度量。余两项与整管。
 

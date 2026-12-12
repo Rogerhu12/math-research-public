@@ -396,3 +396,5 @@
 - R940 [保同一极开片跨有限阶负曲率的唯一性](results/R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md)。完整纬圈法率不零、阶p≤2(j−2)时Cʲ等距解不能在过渡后分离。
 
 - R940 已证明 [渐近方向的一次真实C²小变形](results/R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md)。令幅δ，频率δ^(−3/4)，则正度量补量阶δ²，余O(δ^(5/2))，物理C²代价O(δ^(1/4))。原样迭代存在已量化的频率损失。
+
+- R940 已证明 [对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
