@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2721：The integral Kato cofactor and the usual Selmer determinant on the whole silent tame group ring
-
-$389\mathrm a1$ 在普通非异常大素数的全静默驯群环上，原实周期 Kato 类是松弛矩阵余子式的单位倍。补入奇异定位行，真实加号元素生成通常 Selmer 对偶的第零 Fitting 理想，含全部非本原面。[完整证明](results/R2721-the-integral-kato-cofactor-and-the-usual-selmer-determinant-on-the-whole-silent-tame-group-ring.md)。
-
 ### R2722：Polynomial orders for complete divisor sums of the original rank-two modular symbols in every minus-one progression
 
 对 $389\mathrm a1$ 每条 $-1$ 进度，固定旧素分母及有限固定 $L$ 的完整除数矩阶的最小公倍数在正下密度 $q$ 上至少 $q^{1-\epsilon}$。一个固定无重数除数筛条件在正上密度达到此界，全张量余项抵消仍待排除。[完整证明](results/R2722-polynomial-orders-for-complete-divisor-sums-of-the-original-rank-two-modular-symbols-in-every-minus-one-progression.md)。
@@ -43,3 +39,7 @@ $389\mathrm a1$ 在普通非异常大素数的全静默驯群环上，原实周�
 ### R2723：A nearly linear rank of the original prime angular values modulo the entire group of short directions
 
 除去所有范数至多 $\sqrt{3X}$ 的短方向，剩余真行的秩仍 $\gg X/\log^2 X$，并控制模 $t$ 的秩损失。[完整证明](results/R2723-a-nearly-linear-rank-of-the-original-prime-angular-values-modulo-the-entire-group-of-short-directions.md)。
+
+### R2724：One global CM divisor tensor whose toric reduction recovers the split Brandt product
+
+取 $K$ 分裂而在固定第二虚二次域惰的 $q$，在切换 Jacobian 上用该第二域的 CM 点构成一枚全局除子张量。导子均 $\ll q$，局部落连通分量，环面特征读出分裂 Brandt 乘积在 $n=\gcd(q-1,q+1+a_q(B))_{(6)'}$ 上的张量。[完整证明](results/R2724-one-global-cm-divisor-tensor-whose-toric-reduction-recovers-the-split-brandt-product.md)。
