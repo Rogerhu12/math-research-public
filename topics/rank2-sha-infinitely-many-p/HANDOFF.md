@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a9a4bbcaa6e94e6c7a7aff91112cc322416b3272
+最近读过的提交：547864a0a152d07b650c41f60a1cd25ff2c652d1
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2292：A quartic dichotomy inside the derived group of the actual unramified tower
-
-光滑锥上四次关系若为零，全部 $p+1$ 原轴各有真四阶差分四次类域。若非零，实际类四未分歧域度 $p^{15}$，第二导群恰一条四次标记，原平方二维类域在 $Y$ 上有非交换 Heisenberg 提升。另给低次关系反例说明仅亚交换上界不足。[完整证明](results/R2292-a-quartic-dichotomy-inside-the-derived-group-of-the-actual-unramified-tower.md)。
-
 ### R2293：Prescribed alternating matrices multiply the genuine modular-symbol moments on every face of an old auxiliary conductor
 
 对有限批 $p^e$ 的任意交替矩阵 $B$ 同时实现全部旧新子集的 $S(c\ell_J)=S(c)\oplus\ker B_J$，真整矩 $M(c\ell_J)=M(c)(\prod w_i)\det(-B_J)$。还得四槽消元式和混合网格的二阶子式关系。高阶非消失且原群局部行张成至多二维可证通常有限。[完整证明](results/R2293-prescribed-alternating-matrices-multiply-the-genuine-modular-symbol-moments-on-every-face-of-an-old-auxiliary-conductor.md)。
@@ -41,3 +37,7 @@
 ### R2294：Short simultaneous directions for genuine adjacent denominators on an infinite depth tower
 
 每个非中心 Weierstrass 根全深度至多破坏一个单位剩余类。存在一条方向 $a\le P$ 或 $(1+\epsilon)\log_2 m+2$ 条至多 $m^2$ 的方向在全塔同时精确。取固定 $r+1$ 条短方向时全部未达 Gauss 最低的 $(p,j)$ 累计 $\log p$ 质量至多 $(2^{-r}+o(1))\theta(S)$，故 $T$ 层平均假阳性至多该量除以 $T$。[完整证明](results/R2294-short-simultaneous-directions-for-genuine-adjacent-denominators-on-an-infinite-depth-tower.md)。
+
+### R2295：The two reflection groups at every small-content prime-order trace and their entire upper layers
+
+负十一的所有整除阶 $b<(p-1)/2$ 的次数 $p$ 真分裂迹上，负扭整个主部为初等群，维数 $r\le b+1$。正号约化部分 $P$ 的维数为 $r-\delta-2\epsilon$，$\epsilon$ 由负扭有理点范数或 $b$ 的奇偶给出。高层 $pP\simeq U^\perp/U$，$U$ 是原约化限制核。适用于无穷多大素因子的所有保留导子，不要求研究素数分裂或原始迹。[完整证明](results/R2295-the-two-reflection-groups-at-every-small-content-prime-order-trace-and-their-entire-upper-layers.md)。
