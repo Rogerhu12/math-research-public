@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-two-independent-mordell-points-and-a-rational-third-from-the-three-odd-marks**](results/R2119-two-independent-mordell-points-and-a-rational-third-from-the-three-odd-marks.md) 已证明。三个奇粘合标记给出二挠与原曲线在 K 上同构的伴随曲线，其有理判别式 Δ 的平方类固定。Mordell 曲线 y²=x³−1728Δ 及其 K 扭均有非挠有理点，且迹显式被三整除。真极点上两符号的形式深度分别是 (b+g/6)d 和 gd/6，实处用有限的低次挠点排除所有退化。
+
 - [**R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple**](results/R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple.md) 已证明。二挠局部作用含三循环的普通三椭圆积，若自由标记消失则 |Δ|≤4f⁸。两符号间的 f² 极化同源在模二酉标架上的一个四步复合非标量。结合投影迹估计，删去所有此类普通素数后自由标记的半次幂秩和匹配数不变。
 
 - [**R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings**](results/R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings.md) 已证明。六自由标记乘积在 K 分裂而 F 不全分裂的普通素数处，椭圆乘不可分曲面时赋值为零；三椭圆积时，对每个实际 CM 判别式，绝对赋值乘 log q 之和 ≤576 log(fp)。用共轭投影迹作为两边 Serre–Tate 非对角项的共同整数界，独立于类数及接触深度。
