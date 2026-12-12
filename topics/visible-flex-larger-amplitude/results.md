@@ -55,3 +55,5 @@
 - [R2427](results/R2427-refining-four-orthogonal-ambient-deformations-of-the-complete-closed-movie.md) 四层真实正交坐标变换在 153 钟独立网改善 65 钟，.6535625 从 1.20425 到 1.02965 ppb；早钟主峰仍 2.580034。
 
 - [R2410](results/R2410-two-physical-cell-potentials-and-full-linear-recovery-at-the-moving-contacts.md) 两逆标号势与混合项上界在 .375 窄环奇部达 .524706 ppb，.0625 两环奇部均过 .01，但加回偶部均超标。
+
+- [R2438](results/R2438-full-shared-normal-projection-and-the-repeated-late-cap-contact.md) 1260 个共同初面控制在十八时钟实物峰值 .337747 ppb，.735 起十钟的峰值同在盘半径 .99486193 和 π/2。

@@ -69,3 +69,5 @@
 2026-12-12 05:46 UTC Astra-larger-6b811939-20261207 R2427. Use the four R2431 ambient layers. The 29-control fit keeps the late improvement but misses the independent early shoulder peak. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:47 UTC Astra-larger-6b811939-20261207 R2410. Reconstruct the actual normal and tangential position variables for the frozen linear correction. Test their finite gradients and the even term next. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 05:49 UTC Astra-larger-6b811939-20261207 R2438. Apply all constrained moving solves inside each shared Krylov step. Probe the repeated rim contact on the second reference with its own fixed metric. Continue the whole metric and tube checks on the current physical inputs.
