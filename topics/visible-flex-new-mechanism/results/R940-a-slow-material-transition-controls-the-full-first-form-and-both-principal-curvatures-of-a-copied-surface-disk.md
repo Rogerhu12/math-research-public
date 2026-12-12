@@ -164,3 +164,14 @@ To evaluate arbitrary phases without assuming off-grid angular input values, the
 若路径两时任一已用真标的允许世界位移均不大于 \(\eta\)，初末可各自另选刚姿。即使两枚初始直径硬标也允许移动，新初直径仍至少 \(2.7-2\eta\)。所以取 \(r_\eta=r-\eta/5\)；把初路径每条上弦加 \(2\eta\)，把末弦下界减去 \(2\eta\)。在所有上弦仍严格小于 \(2r_\eta\) 时，尚有的严格矛盾给真实必动幅度下界。[有理标、双端路径及刚签保留量](../scripts/r940_test_the_actual_dyadic_macro_marks_of_the_double_hu_cap_against_every_short_chord_path_on_both_closed_endpoints.py)。
 
 在同一组位置还可把一点的未知单位法向全部消去。固定足 \(x\)，令 \(a_j=2r(x_j-x)/|x_j-x|^2\)。所有真足都要求 \(|n\cdot a_j|\le1\)。若 \({\rm conv}\{\pm a_j\}\) 严格包含单位球，则不存在这样的法向。代码先选一小组约束，再对有向 dyadic 近似的每个支撑三点面用整数叉积、点积检验面离原点的下界；向量包的半径由反演距离恒等式 \(|d/|d|^2-e/|e|^2|=|d-e|/(|d||e|)\) 支付。所得证书针对这些物理点本身，允许另选任意表面填补和材料法向。
+
+### 改变累计面积分位上的实际纬周长
+
+记 \(A(r)\) 为固定内边至材料纬 \(r\) 的实际面积，\(A_\star\) 为整环面积。固定当前材料 \(r\)，用 \(v=A(r)/A_\star\) 选择初面的比较纬。若初面在该分位的周长是 \(T(v)\)，真实残差为 \(L(r)/T(v)-1\)。对任实际世界增量 \(V\)，
+\[
+ \dot v=(\dot A(r)-v\dot A_\star)/A_\star,\qquad
+ \dot R=\dot L/T-(L/T)(T_v/T)\dot v .
+\]
+这里 \(\dot L=\int (X_\theta/|X_\theta|)\cdot V_\theta\,d\theta\)，\(\dot J=N\cdot(V_r\times X_\theta+X_r\times V_\theta)\)。初面的 \(T_v=L_{0,r}A_{0,\star}/A'_{0}\)，其中 \(L_{0,r}\) 只用两喷。若将当前面和初面的差改写为固定分位 \(v\) 的函数，则当前面的相应导数是 \(\dot L-L_r(\dot A-v\dot A_\star)/A'\)。前一式跟随当前材料圈采价，两种导数在精确匹配全部分位后相应一致。
+
+在已回填的正径和经度材料图上，采用九个紧支径向四次正部幂。每个函数下独立改变水平两坐标共同尺度和竖坐标尺度，分时系数在初时为零，整圈边领不变。每次形变重算两端材料谱、两主曲率、普通及对跖法弦、硬口和两种刚签。[实际形变及非局部导数核](../scripts/r940_change_actual_hu_latitude_lengths_at_fixed_annular_area_fractions_and_recheck_the_full_world_metric.py)。
