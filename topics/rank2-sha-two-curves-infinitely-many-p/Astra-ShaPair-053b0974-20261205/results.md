@@ -473,3 +473,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.833.** [A uniform strict-line constraint in all imaginary fields and at arbitrary conductor length](results/R57-833.md). 对任意深度 p^a、任意合格 K 和导子 n，若通常 Selmer 类 z 在 n 上定位为零且阶为 p^t，则 p^{a−t}c_n 异号时为零，同号时属于 z 的循环群。故 G1 失败迫使任意多个指定定位为零的辅助素数及至多二或三个其余因子的导数全消失。
 
 - **R57.834.** [Simultaneous control of the two supersingular signs independently of rational Selmer values](results/R57-834.md). 任意深度可同时预设两曲线的有理类在 q 的定位，且两符号下自由选择非分裂嵌入的多重导数权均有满阶值。指定 CM 输入仍可全消，137 的 −7 域甚至只有一项。
+
+- **R57.835.** [The nonsplit derivative line has a cuspidal lift, with exact torus trace loss](results/R57-835.md). 每个导数向量可提升为有限尖点表示中的本原环面不变泛函。完整环面迹恰多出 (1−ζ)(1−ζ⁻¹)，多素数时逐项相乘，直接约化完整迹会丢掉导数。
