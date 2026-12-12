@@ -191,3 +191,14 @@ To evaluate arbitrary phases without assuming off-grid angular input values, the
 独立的单端法向检验还得出：任何保留全部指定位置的闭曲面，初端的 reach 不超过 .233382328，末端不超过 .031291985。两者都低于硬赤道所需的 .27。此处程序对两端各找到五组严格整数支撑面证书；重新剖分、另选法线和更换共同度量均不改变这些带标结论。
 
 一次按已见证冲突逐点删除的尝试最后保留了3个软标及全部硬标。剩余的两种刚签下界分别是 .659394899998 和 1.080910799998；该子集未能由正刚签证明所需的 .810777。删除顺序未穷举所有子集。曲率较缓的另一实际帽取自己的材料和位置数据。[双端路径、任法向与两签重算](../scripts/r940_test_the_actual_dyadic_macro_marks_of_the_double_hu_cap_against_every_short_chord_path_on_both_closed_endpoints.py)。
+
+### 从双端短弦窗选取实际补面位移
+
+在某个固定初态的两材料点间记欧氏距离为 \(c_0\)，同一对材料在时刻 \(t\) 的距离为 \(c_t\)。两端均有 reach 至少 \(r\)，各自的度量落在同一张量的 \(1\pm\epsilon\) 窗内。令 \(K=\sqrt{(1+\epsilon)/(1-\epsilon)}\)。由短弦内距上界和另一端的弦长下界交换两端，得到每一实际材料对都须满足
+\[
+ 2r\sin\!\min\{\pi/2,c_0/(2Kr)\}\le c_t,
+ \qquad c_t\le 2Kr\arcsin(c_0/(2r))\quad(c_0<2r).
+\]
+后一项仅在给定开区间取用。前一项在 \(c_t\ge2r\) 时自动成立，对 \(c_t<2r\) 由单调性推出。两式还可用于异号帽、任一硬腰点与软点、同帽的两软点。
+
+在曲率较缓的真实帽上，用两端弦窗和有权刚体误差的活动材料点，选至多12个紧支物理位移。每个方向在材料平面为 \((1-|p-c|^2/h^2)_+^4 e\)，保住边领、极点和初形。它们和按累计面积比较纬圈周长的18个方向一起改变三维位置。若当前加权端标为 \(X,Y\)，实际末位移为线性场 \(V\)，则对每个给定刚姿 \(R\)，\(\sum w(|Y-RX|^2+2(Y-RX)\cdot V)\) 下界更新后的加权平方残差。固定 \(V\) 时，最不利的每种刚姿均可从 \(\sum w(Y+V)X^T\) 的有号奇异值分解求出。有限线性子问题中交换这两种刚姿，独立材料网上再用改变后的实际坐标重价两签、弦窗、三Gram与两号法足。弦窗在统一空间网和刚姿切面上的建设值只作求解载荷。[双端弦窗与刚体载荷](../scripts/r940_move_both_material_cap_sheets_using_the_two_directional_short_chord_windows_and_the_active_signed_rigid_witnesses.py)。
