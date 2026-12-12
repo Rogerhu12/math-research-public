@@ -35,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2662：An elementary cubic extension with unchanged points and a countably divisible whole three-primary Tate–Shafarevich group
 
 固定秩二 Fermat 曲线在 $K=\mathbf Q(\omega)$ 的一个初等阿贝尔三次塔中点群不增，各有限层全三主有限、限制单射且进入下一层三倍子群，极限整个通常 $\Sha[3^\infty]$ 精确为 $(\mathbf Q_3/\mathbf Z_3)^{(\aleph_0)}$，实根子塔原曲线与三同源伙伴亦然。每个 $\ell\ne3$ 的最大可除部仅从基域拉回，保留每层 $6\cdot3^t-1$ 个非恒等研究平移的全 $\operatorname{Sel}_{p^\infty}$ 消失。三枚定向符号修正素数容纳任意真检测素数，使下层 $\operatorname{Sel}_3$ 局部化单射、上层范数零。[完整证明](results/R2662-an-elementary-cubic-extension-with-unchanged-points-and-a-countably-divisible-whole-three-primary-tate-shafarevich-group.md)。
+
+### R2663：One unstabilized integer CM orbit recovers every native ordinary Taylor coefficient with logarithmic precision loss
+
+研究 $p$ 自身导子 $p^{n+1}$ 的固定整 Brandt 原轨道 $A_n$，截断至 $T^k$ 的系数模 $p^{n-b_p(k)}$ 等于同一 Frobenius 单位乘整稳定 theta 射流，$b_p(k)=\#\{d:\varphi(p^d)\le k\}$。二次矩无损恢复 $\min(n,2v_p U'_p(0))$，$A_n\in I^2$ 且某一层不属 $I^3$ 当且仅当原通常主部有限。[完整证明](results/R2663-one-unstabilized-integer-cm-orbit-recovers-every-native-ordinary-taylor-coefficient-with-logarithmic-precision-loss.md)。
