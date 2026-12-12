@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2535（One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent）**。固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\operatorname{ord}_{r^N}((-q)^f)$。[完整证明](results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md)。
+
 - **R2534（Dyadic ideal classes of a full Heegner witness at every prime splitting a fixed finite extension）**。从一个完整非零种子造固定 $h,K$，种子分歧处不加标架，合并环导子并调节幂次。每个充分大全裂 $L$ 有 $\Lambda(U_2^hT_L)=2S_{\rm seed}$，给判别式至多 $4\cdot2^hL$ 且赋值不增的新完整见证，$L$ 真分裂且 $[\mathfrak l]=[\mathfrak p_2]^{-h}$。可使 $L$ 同时惰于已有有限串见证。[完整证明](results/R2534-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md)。
 
 - **R2533（One split and inert calibration and the factor three in the actual toric pair up to sign）**。同一整本征向量、环类取共同单位轨道一次，R2429 的 $\gamma_r$ 同时校准惰性 Brandt 对。实际二元矩为 $\pm3\gamma_r\rho_i\rho_j\det(f_i,f_j)^2\bmod r^a$。先证真 CM 分裂二次系数用 R2529 的 $\Lambda_r/(-3)$，再在多角轴未平方恒等式里跟踪单位平方根，保满精度。[完整证明](results/R2533-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md)。
