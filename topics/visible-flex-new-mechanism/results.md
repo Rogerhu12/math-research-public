@@ -442,3 +442,5 @@
 - R940 已证明 [出平材纬的真实空间桥](results/R940-true-spatial-Hu-bridge-sections-leave-the-normal-circle-class-while-keeping-the-complete-rolling-and-endpoint-bounds.md)保整管>.26993053、两签>.30732437D₀、去标>.15041819D₀；四足混积>.0001676742。固定新两端均值度量，3265728时材盒、1632960正叶、零余，严证 E≤.412。
 
 - R940 已证明 [峰物a.e.必有真主率绝对值1/R](results/R940-actual-principal-curvature-saturation-almost-everywhere-with-no-exception-for-other-contacts.md) 固定初g和六标；a.e.R正下确界则同一C¹,¹峰物满足，含全体远足区域。焦测度满支撑且强校准。续排混号饱和或新物真精化。
+
+- R940 已证明 [两真肘与初直腿共弯](results/R940-opening-the-two-actual-elbows-and-bending-both-straight-legs-retains-the-full-tube-and-both-macroscopic-witnesses.md)给同一闭球 E<.136116、D₀<2.687369、全管≥.270259、两签>.30056296D₀、去标>.14365677D₀；A、V、总平均曲率历时不变。[两臂不变时的24个真口标](results/R940-two-complete-rim-circles-restrict-arbitrary-rigid-arm-poses-even-when-the-entire-middle-surface-is-replaced.md)排六自由度末姿仅靠两极标达到 .30D₀。
