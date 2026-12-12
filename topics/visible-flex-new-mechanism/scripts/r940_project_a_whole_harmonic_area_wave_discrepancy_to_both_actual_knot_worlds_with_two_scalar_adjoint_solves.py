@@ -63,8 +63,19 @@ def price(a,b,ngrid=256,smooth=2e-6):
 
 
 def row(section,coefs,B):
-    f=section.gradient(coefs).reshape(-1,2,3)
-    return csr_matrix((B.b[1].T@f[:,0]+B.b[2].T@f[:,1]).T.reshape(1,-1))
+    h=section.h
+    force=section.gradient(coefs)
+    q=B.x.reshape(*section.shape,2)
+    v=.007*np.stack((np.sin(2*np.pi*(q[...,0]+q[...,1])),np.cos(2*np.pi*(2*q[...,0]-q[...,1]))),axis=-1)
+    # A true material transport changes this mean-zero harmonic gauge only by a common translation.
+    delta=np.einsum('...i,...ic->...c',v,h.tangent)
+    tr=np.stack([h.grad(delta[...,j]) for j in range(3)],axis=-1)
+    velocity=np.mean(np.einsum('...ia,...i->...a',h.forms,v),axis=(0,1))
+    translation=2*np.pi*(np.imag(coefs*section.wave)@section.k)
+    test=dict(direct=float(np.sum(force*tr)),gauge=float(translation@velocity),
+              phase_derivative_norm=float(np.linalg.norm(translation)))
+    f=force.reshape(-1,2,3)
+    return csr_matrix((B.b[1].T@f[:,0]+B.b[2].T@f[:,1]).T.reshape(1,-1)),test
 
 
 def pair_rows(T,T0,q,B,sh,initial=None,radius=5):
@@ -72,7 +83,9 @@ def pair_rows(T,T0,q,B,sh,initial=None,radius=5):
     a=Section(T.reshape(*sh,2,3),q,k)
     b=initial if initial is not None else Section(T0.reshape(*sh,2,3),q,k)
     summary,c,d=price(a,b)
-    return summary,row(a,c,B),row(b,d,B),b
+    ra,ta=row(a,c,B);rb,tb=row(b,d,B)
+    summary['tangential_transport_quadrature_test']=[ta,tb]
+    return summary,ra,rb,b
 
 
 def finite_difference(T,T0,dT,dT0,q,sh,radius=4):
