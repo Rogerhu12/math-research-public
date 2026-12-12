@@ -1,0 +1,373 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-701]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-701
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-finite-cell-reconstruction.yml","c816ed5d5af34002467f78b9a629e03a7c1ef447","8e784b647d52bfd853a85c2c759cb38c238afa3e","Screen the carrier curvature at the actual requested threshold before the wave calculation"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","d9404b5ce581ceba4029115ae888a4d6c9a4cf8b","1946e7d05e7de6bb31f1f4da74ecbf3dd32543ca","Fit overlapping Cartesian position corrections at the actual R2200 peaks"],["main",".github/workflows/larger-6b811939-certified-positive-radius-of-the-true-gauss-compatible-cubic-metric-patch.yml","","0be39cb5e581b6bb801a405a551d20b0f0ac4a0f","Certify true cubic metric contact on an entire positive-width material neighborhood"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              assert git("remote","get-url","--push","origin",cwd=repo)==url
+              assert git("rev-parse","HEAD^",cwd=repo)==git("rev-parse","origin/"+branch,cwd=repo)
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s in [topic+k for k in ["log.md","results.md","HANDOFF.md"]] or re.fullmatch(topic+r"(?:results|notes)/[0-9A-Za-z_./-]+\.md",s) or s in [spec[1] for spec in research if spec[0]==branch] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2378":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2322 and R2342 give first-order signed corrections without a finite step size. R2351 controls the nonflat curvature signs, R2338 separates the polar and saddle Gauss images. R2391 excludes common nonresonant waves even with independent normal heights on that reference. R2387 reduces the narrow central peak at .51953125 to .118288 ppb with a real physical wave but the tapers then cost 2.841673 ppb. R2350 and R2374 give the cubic profile correction and its residual, R2378 gives the intrinsic transport law. Fit the carrier and tapered loads together. Separately R2246 Tile 3 peaks near 45/64 even with matched radial knots. R2354 varies a second shared initial field, check also the polar rim at t=1. Do not mix the resulting metrics. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              h=re.sub(r'\n2026-12-12 UTC\. Terminal reconnected[^\n]*', '', h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          import collections,ast,io,tokenize
+          head=pull()
+          items=[line.split('\t',1) for line in git("ls-tree","-r","HEAD","--",topic,".github/workflows/").splitlines() if '\t' in line]
+          allfiles={p:a.split()[2] for a,p in items if p.startswith((topic,".github/workflows/"))}
+          avail={p:h for p,h in allfiles.items() if p.endswith((".json",".md",".txt",".py",".jl",".cpp",".tsv",".csv",".yml",".yaml",".sh"))}
+          print('SCAN_TOTAL',len(items),len(avail),flush=True)
+          objects=list(set(avail.values()))
+          for i in range(0,len(objects),520):
+              p=subprocess.run(["git","-c","fetch.negotiationAlgorithm=noop","fetch","--no-auto-maintenance","--quiet","--no-tags","--no-write-fetch-head","--recurse-submodules=no","--filter=blob:none","--stdin","origin"],cwd=work,input=('\n'.join(objects[i:i+520])+'\n').encode(),capture_output=True)
+              if p.returncode:
+                  print("SCAN_FETCH",p.stderr.decode()[-260:])
+                  git("sparse-checkout","add","--no-cone",*["/"+topic+"**/*"+ext for ext in [".json",".md",".txt",".py",".jl",".cpp",".tsv",".csv"]])
+                  break
+          def texts():
+              pipe=subprocess.Popen(['git','cat-file','--batch'],cwd=work,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
+              for path,key in avail.items():
+                  pipe.stdin.write((key+'\n').encode());pipe.stdin.flush()
+                  bits=pipe.stdout.readline().split()
+                  assert len(bits)==3 and bits[1]==b'blob'
+                  size=int(bits[2]);b=pipe.stdout.read(size)
+                  assert pipe.stdout.read(1)==b'\n'
+                  if size<100000:yield path.removeprefix(topic),key,b
+              pipe.stdin.close();assert pipe.wait()==0
+          
+          refs=set();pinned=set();names=collections.Counter();sizes=collections.Counter();stems=collections.Counter()
+          paths={}
+          for path,key,b in texts():
+              refs.update(re.findall(rb'(?<![a-f0-9])(?:[a-f0-9]{64}|[a-f0-9]{40})(?![a-f0-9])',b))
+              if not path.endswith('.md'):
+                  pinned.update(re.findall(rb'(?<![a-f0-9])(?:[a-f0-9]{64}|[a-f0-9]{40})(?![a-f0-9])',b))
+                  names.update(re.findall(rb'[a-zA-Z0-9._-]+\.(?:json|py|md)',b))
+                  stems.update(re.findall(rb'(?m)\b(?:from|import) +([a-zA-Z0-9._]+)',b))
+              sizes[P(path).suffix]+=len(b)
+              if path.endswith('.py') and len(b)>1000:paths[path]=(key,b)
+          print('WORK_SIZES',sizes.most_common(18))
+          
+          
+          def safe(s):
+              if '\t' in s or any(t in s for t in ['__file__','__loader__','inspect.','coding:','__spec__']):return
+              t=re.sub('^(?:    )+',lambda x:'\t'*(len(x.group())//4),s,flags=re.M)
+              if len(s)-len(t)<80 or t.expandtabs(4)!=s:return
+              def tokens(u):
+                  return [(a.type,a.string if a.type!=tokenize.INDENT else '') for a in tokenize.generate_tokens(io.StringIO(u).readline)]
+              if tokens(t)!=tokens(s) or ast.dump(ast.parse(t,type_comments=True))!=ast.dump(ast.parse(s,type_comments=True)):return
+              compile(t,'<candidate>','exec')
+              return t
+          
+          rows=[];buckets=collections.Counter()
+          for p,(key,b) in paths.items():
+              if any(t in p for t in ['restore','legacy','resume_helper','shared','reader']) or '__file__' in str(b):continue
+              k=hashlib.sha256(b).hexdigest().encode()
+              if k in pinned or key.encode() in pinned:continue
+              if names[P(p).name.encode()] or stems[P(p).stem.encode()]:continue
+              try:
+                  s=b.decode()
+                  t=safe(s)
+              except Exception:continue
+              if not t:continue
+              weight=(k in refs or key.encode() in refs)
+              size=len(s)-len(t)
+              if not weight:rows.append((size,p,key,t.encode()))
+          print('SMALL_PY',len(rows),sum(x[0] for x in rows))
+          
+          subprocess.run([sys.executable,'-m','pip','--disable-pip-version-check','install','-q','--target',str(work.parent/'renderer'),'cmarkgfm'],check=True)
+          sys.path.insert(0,str(work.parent/"renderer"))
+          from cmarkgfm import github_flavored_markdown_to_html as render
+          from cmarkgfm.cmark import Options
+          def html(b):return render(b.decode(),options=Options.CMARK_OPT_UNSAFE)
+          def format_table(b):
+              new=b.splitlines(keepends=True)
+              cells=[]
+              tab=False;cols=0;fence=None
+              for i,line in enumerate(new):
+                  x=line.rstrip(b'\r\n');h=x.lstrip()
+                  if h.startswith((b'~~~',b'\x60\x60\x60')):
+                      if fence==h[:3]:fence=None
+                      elif not fence:fence=h[:3]
+                      tab=False
+                  if fence or not x.startswith(b'|') or not x.endswith(b'|'):
+                      tab=False
+                      continue
+                  row=x.split(b'|')[1:-1]
+                  if not tab and i>0 and len(row)>1 and all(re.fullmatch(rb' *:?-{3,}:? *',v) for v in row):
+                      head=new[i-1].rstrip(b'\r\n')
+                      if not head.startswith(b'|') or not head.endswith(b'|') or head.count(b'|')!=len(row)+1:continue
+                      cols=len(row);tab=True
+                      cells.extend([(i-1,False),(i,True)])
+                  elif tab and len(row)==cols:cells.append((i,False))
+                  else:tab=False
+              used=set()
+              for i,sep in cells:
+                  if i in used:continue
+                  used.add(i)
+                  line=new[i]
+                  if b'\\|' in line or b'<pre' in line:continue
+                  fields=line.rstrip(b'\r\n').split(b'|')
+                  assert fields[0]==fields[-1]==b''
+                  orig=[e.strip(b' ') for e in fields]
+                  after=[re.sub(rb'-{2,}',b'-',e) if sep else e for e in orig]
+                  if sep:assert all(u.startswith(b':')==v.startswith(b':') and u.endswith(b':')==v.endswith(b':') for u,v in zip(orig,after))
+                  else:assert orig==after
+                  new[i]=b'|'.join(after[1:-1])+line[len(line.rstrip(b'\r\n')):]
+              return b''.join(new)
+          
+          eligible=[];repeats=[];longlinks=[];overall=collections.Counter();dup=collections.defaultdict(list);free=[]
+          for p,key,b in texts():
+              if p.startswith('.github/'):continue
+              k=hashlib.sha256(b).hexdigest().encode()
+              protected=key.encode() in pinned or k in pinned
+              doc=key.encode() in refs or k in refs
+              named=names[P(p).name.encode()] or stems[P(p).stem.encode()]
+              group='protected' if protected else ('doc' if doc else ('named' if named else 'free'))
+              ext=P(p).suffix
+              overall[group,ext,'crlf']+=b.count(b'\r\n')
+              if group=='free' and ext=='.json':free.append((len(b),p,b[:85],key))
+              if ext!='.md' or not p.startswith(('notes/','results/')):continue
+              if doc or named:continue
+              day=collections.Counter(re.findall(rb'(?m)^(?:\w|[ |\-]).{70,}',b))
+              repeats.append((sum((n-1)*len(ln) for ln,n in day.items()),p))
+              for chunk in b.split(b'\n\n'):
+                  if len(chunk)>160:dup[chunk].append(p)
+              links=collections.Counter(re.findall(rb'\]\(([^() \n]{55,})\)',b))
+              longlinks.append((sum((n-1)*len(l) for l,n in links.items()),p))
+              overall['open',ext,'latex']+=b.count(b'\\(')+b.count(b'\\)')
+              overall['open',ext,'math']+=b.count(b'$')
+              overall['open',ext,'spaces']+=sum(len(v)-1 for v in re.findall(rb'(?<=\S) {2,}(?=\S)',b))
+              overall['open',ext,'nums']+=len(re.findall(rb'(?<=[,;]) +(?=[-0-9])',b))
+              if b'TABLE-LAYOUT-KEEP' in b:continue
+              nb=format_table(b)
+              if len(nb)+19>len(b):continue
+              if html(nb)!=html(b):continue
+              assert re.findall(rb'[A-Za-z0-9.]+',nb)==re.findall(rb'[A-Za-z0-9.]+',b)
+              eligible.append((len(b)-len(nb),p,key,nb))
+          print('MD_RENDER',len(eligible),sum(x[0] for x in eligible),sorted(((x[0],x[1]) for x in eligible),reverse=True)[:12])
+          print('OVERALL',overall.most_common(14))
+          print('FREEDATA',len(free),sum(x[0] for x in free),sorted(free,reverse=True)[:22])
+          print('DUPLINES',sum(n for n,p in repeats),sorted(repeats,reverse=True)[:8])
+          print('DUPLINKS',sum(n for n,p in longlinks),sorted(longlinks,reverse=True)[:8])
+          duplicates=sorted([((len(ps)-1)*len(para),len(ps),para[:95],ps[0],ps[-1]) for para,ps in dup.items() if len(ps)>1],reverse=True)
+          print('DUPLICATE_MD',sum(t[0] for t in duplicates),duplicates[:14])
+          # Incorporate independent new work before recording just table layout changes.
+          head=pull()
+          gain=0;files=[]
+          for n,p,key,nb in sorted(eligible,reverse=True):
+              if gain>=87000 or len(files)>=1000:break
+              if rev(topic+p)!=key:continue
+              stage(topic+p,nb.decode())
+              gain+=n;files.append(p)
+          print('RENDER_IDENTICAL',gain,len(files))
+          if files:
+              lp=topic+"log.md";hp=topic+"HANDOFF.md"
+              stage(lp,read(lp).rstrip()+'\n\n'+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207. Simplify table delimiters on "+str(len(files))+" unpinned files for room under the topic cap. Saved "+str(gain)+" bytes. Checked the same cell contents and alignments plus byte-identical complete GitHub Flavored Markdown HTML with cmarkgfm for each reformatted Markdown file. Original formatting at "+head+". No equations, program behavior, data, results or pending work changed. Continue the physical refinement.\n")
+              stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,read(hp)))
+              git("commit","-m","Simplify unpinned Markdown tables with identical rendered HTML and unchanged values")
+              assert len(git("diff","--name-only","HEAD^","HEAD").splitlines())<=len(files)+2
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,read(hp)))
+                  git("commit","--amend","--no-edit");check_size()
+              print('TABLE_SAVING',git('rev-parse','HEAD'))
+          
+          for v in json.loads(r'''[]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
