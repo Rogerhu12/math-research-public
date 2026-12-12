@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2342（A single residual unramified detector for every nonzero usual primary and the exact wild class-group cost of delaying it）**。对完整有限 Selmer，转移模旧点长度至少 $\ell(\Sha[p^k])-k$。任一非零通常主部可用一个未分歧的 $p$ 次标记检出。若在指定 $F_m$ 仍未检出，$s=\dim\Sha[p]>0$ 迫使至少 $s-1$ 个 Jordan 块长于 $p^{m-1}$，给 $d_{m+1}\ge1+s+(s-1)p^{m-1}$ 及 $m\ge2$ 时 $d_m-d_{m-1}\ge(s-1)(p-1)p^{m-2}$。[完整证明](results/R2342-a-single-residual-unramified-detector-for-every-nonzero-usual-primary-and-the-exact-wild-class-group-cost-of-delaying-it.md)。
+
 - **R2341（One new prime divides a prescribed usual class and realizes the largest index defect on its own base）**。指定任意通常类 $\xi$ 可构造 $p^e\eta=\xi$，仅在一枚新标记素局部阶 $p^e$，算出素数相对密度及除根障碍像。取 $\operatorname{ord}\xi=p^e$，则在 $k(T_\xi)$ 上新曲线周期 $p^e$、指标 $p^{2e}$，尽管只一处局部不解。指定各槽可用不同新素或在同素给两个方向。[完整证明](results/R2341-one-new-prime-divides-a-prescribed-usual-class-and-realizes-the-largest-index-defect-on-its-own-base.md)。
 
 - **R2340（The exact density of one-place genus-one torsors gives a sharp finite-level test for usual primary finiteness）**。标记分裂素中有单处局部全周期扭子的密度等于通常 $\Sha[n]$ 对偶随机两元生成循环群的概率。通常主部有限等价于某层超过 $C_p/n+(1-C_p)/n^4$，首层阈值 $1/p+1/p^2-1/p^3$。若度小于 $n^2$ 的辅助域使每个一次标记素均有单处扭也足够。[完整证明](results/R2340-the-exact-density-of-one-place-genus-one-torsors-gives-a-sharp-finite-level-test-for-usual-primary-finiteness.md)。
