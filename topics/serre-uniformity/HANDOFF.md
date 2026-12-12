@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：066341730827a5554ca81ec27600d80769bc9e18。
+最近读过 README 的提交：c7080d6d6967f8cd311408660da98ef8e7f88adb。
 
 ## 近期已证明
+
+- [**R2119-exact-ordinary-swapped-valuation-away-from-complete-splitting**](results/R2119-exact-ordinary-swapped-valuation-away-from-complete-splitting.md) 已证明。对 q>7、q∤p 的普通潜在好处，若双切域分解群非平凡且自由交换比值赋值不为零，则必为三椭圆因子。精确绝对赋值为 16 min(v_q(L/2),u)，其中 u 为原椭圆 Serre–Tate 参数减一的赋值。此处所有非零比值都属于重复标签为 N 的同一行，同一方向的两个相等。即使提升任意接近典范提升，绝对赋值也至多 16 log_q p。
 
 - [**R2119-two-theta-nulls-generate-the-mixed-product-ideal-at-a-triple**](results/R2119-two-theta-nulls-generate-the-mixed-product-ideal-at-a-triple.md) 已证明。三个椭圆因子的乘积处，取在第一、二因子奇、在第三因子偶的任意两个不同 theta 零值。取幂前，它们在标记形变环中恰生成 (s₁₂,s₁₃s₂₃)，s 为同时适配三个乘积分支的局部坐标。两个零值的最小赋值因而是两个单项式赋值的最小值。适用于所有奇特征。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold**](results/R2119-an-exact-criterion-for-every-ordinary-product-in-the-marked-threefold.md) 已证明。任意普通潜在好约化 q∤2p，极化可分解当且仅当 CM 阶模 p 等于实际标记 Cartan 代数，且有原始表示 L 和正奇数 d 满足 d(2p−dL)=|Δ|t²。CM 共轭与第三坐标变号合成的对合保持整端环并固定至少一个椭圆因子，消去独立行例外。无二挠 Frobenius 条件。
 
-- [**R2119-a-dependent-elliptic-projection-at-any-good-fibre-and-the-odd-degree-condition**](results/R2119-a-dependent-elliptic-projection-at-any-good-fibre-and-the-odd-degree-condition.md) 已证明。在任意几何潜在好纤维 q∤2p，只要主极化椭圆投影的前两映射有理相关，其原始公因子次数 d 必为奇数，且存在迹零自同态 β，β²=−dm，m=2p−dL。其二进合同迫使判别式恰为 −dm 的阶嵌入原纤维，dm≤p²/r，模 p 作用给出实际 Cartan。反过来这样的带标记迹零自同态足以构造投影。无需普通或 Frobenius 假设。
-
 ## 当前缺口和工作文件
 
-单个零值仍可能在两个单项式同阶时消去。须利用实际分解群交换两个零值，或另算第二项。
+须处理超奇异小素数和全分裂素数。普通非全分裂处的全部赋值都能用两列的商一起消去，尚需证明这种新比值有足够多的独立方向。
 
-将这个理想用于普通三因子，求非全分裂处自由比值确切的赋值差，消去曲线与典范提升极接近造成的无界项。
+用角向二挠互换下的两个首项计算同行商的精确深度。同时研究超奇异的固定因子和交换因子标记。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
