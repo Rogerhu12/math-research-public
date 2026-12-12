@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2764：Lossless global Tate-module maps at an inert switch and the original finite and singular Kummer coordinates
-
-惯切换两符号各有无损全局 $G_{\mathbf Q}$ 等变映射 $T_pJ^\pm\to B[p^h]$。每个连通点的环面读数与任一点的分量读数分别给其有限和奇异 Kummer 坐标。[完整证明](results/R2764-lossless-global-tate-module-maps-at-an-inert-switch-and-the-original-finite-and-singular-kummer-coordinates.md)。
-
 ### R2765：One coefficient of a Siegel symbol in the rational Picard group and its simultaneous finite field tests
 
 对 $389\mathrm a1$ 和 $n\mid q-1$，一枚 $Y(389qn^2)$ 双 Siegel 单位符号用行列式根去扭，保留 $q$ 分量取首导，得到 $H^2(E,\mu_n)^-$ 中 Brauer 像为零的真有理 Picard 类。在一枚 $r\equiv1\bmod q$ 的合格有限域上同时读全部有理点坐标，余处欧拉因子显式。所得点阶的素支撑在固定例外外恰为通常主部有限的素数集。[完整证明](results/R2765-one-coefficient-of-a-siegel-symbol-in-the-rational-picard-group-and-its-simultaneous-finite-field-tests.md)。
+
+### R2766：Many jointly independent minimal splitting points on one rational CM torsor at one prime
+
+同一原周期 $p$ 挠子上移动真度 $p$ 线丛，固定正规闭包的标记只能共一 CM 仿射线。在密度一可用素数处有至少 $p^{3/2-\epsilon}$ 个联合独立的交错群闭包，限制原像高度为 $O(p\log p)$ 仍有 $\gg p\log p$ 个。固定多二次基变换后可超任意固定幂。[完整证明](results/R2766-many-jointly-independent-minimal-splitting-points-on-one-rational-cm-torsor-at-one-prime.md)。
