@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2530（A spherical Hecke functional for all complete Heegner derivatives and propagation of one nonzero maximal-field reading）**。仅用 $Npqr$ 线性框架得全部良壳的 Hecke 泛函，除 unary theta 后读完整两导数。以二维迹恒等式和 Chebotarev，从一个完整非零域推出某固定 diamond 乘 $T_L$ 正密度非零，密度至少帧点数倒数的四分之一。进而有无穷多个完整非零域，其判别式在种子判别式外两两互素，可逐步匹配种子的不分歧分裂型。[完整证明](results/R2530-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md)。
+
 - **R2529（One determinant with actual scalars for all inert CM moments and one point-pairing constant）**。在含横截零核心的全惯性群环中直接以局部二阶投影作矩阵行，先消去删处欧拉因子。全部子集的真 CM 整矩除显式局部比例后，同为一个单位乘同一交替图的主子行列式。任意两处用同一个 $\Lambda_r$ 乘两真点约化行列式平方，$v_r(\Lambda_r)=t_r$，无逐对单位及参考条件。[完整证明](results/R2529-one-determinant-with-actual-scalars-for-all-inert-cm-moments-and-one-point-pairing-constant.md)。
 
 - **R2528（One fixed compensating prime and a two-place torsor density equal to the inverse power of the original corank）**。一个旧点满秩锚同时覆盖两条原曲线与任意有限研究窗，惰性移动素上局部阶 $p$ 的双支撑真扭子有精确相对密度 $p^{-\delta}$，可令两处局部阶恰 $p$。[完整证明](results/R2528-one-fixed-compensating-prime-and-a-two-place-torsor-density-equal-to-the-inverse-power-of-the-original-corank.md)。
