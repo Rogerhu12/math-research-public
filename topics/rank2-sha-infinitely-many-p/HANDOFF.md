@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2729：A nonisotropic local line and integral global cofactors at a completely split residual conductor
-
-非 CM 曲线大素数且无局部残余不变量时，在完全分裂驯导子的非平凡角色整商上 Kato 向量可被全局余子式整除。用非迷向局部线和惯性、Frobenius 双参数排除公共高度一因子，不假设普通。[完整证明](results/R2729-a-nonisotropic-local-line-and-integral-global-cofactors-at-a-completely-split-residual-conductor.md)。
-
 ### R2730：A natural quotient of genuine elliptic units at every large prime and the ramification test for the whole principal series
 
 非 CM、有理三挠、秩三的固定曲线，其挠切线比值给真坏处单位。一次标量单位模在所有大素数满射 $E[p]$，通常 Selmer 在 $p$ 非零定位迫使出现完整 $p+1$ 维主级数。普通、超奇异两型的单位根与通常点分歧跳不同。真单位总模维数 $\gg p^{4/3}/(\log p)^2$。[完整证明](results/R2730-a-natural-quotient-of-genuine-elliptic-units-at-every-large-prime.md)。
+
+### R2731：Near-linear exterior Kummer rank on the original star-eligible prime rows for almost all moving study primes
+
+$X^{2/5+\epsilon}\le T\le X^{1/2-\epsilon}$ 时，几乎每个 $t\asymp T$ 的 $t\parallel q-1$ 合格行在短提升之外有 $\gg X/(t\log^3X)$ 的真 Kummer 秩。[完整证明](results/R2731-near-linear-exterior-kummer-rank-on-the-original-star-eligible-prime-rows-for-almost-all-moving-study-primes.md)。
