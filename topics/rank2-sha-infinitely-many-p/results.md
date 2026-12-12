@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2271（One rational prime carries the cubic norm conics at any finite set of study primes）**。任意有限批完全分裂研究素数和各自两个共轭槽的 $Y$ 的完整 $p$ 主理想类可由一个有理素数两侧独立同时指定。联合整范数方程保持原单位，全部分母仅用 $\lceil\max d/2\rceil$ 个相同有理素数。三维配对秩二时所有实际锥的尖锐 $0/1/2$ 个有效项尽落同一辅助有理素数，其同时分裂强制 $1200\prod p^2\mid\#E(\mathbf F_q)$。[完整证明](results/R2271-one-rational-prime-carries-the-cubic-norm-conics-at-any-finite-set-of-study-primes.md)。
+
 - **R2270（Both usual primary groups in the reflection field of an exact cyclic splitting）**。任意指定周期的循环主化域，在每一反射层算出两条曲线的整个通常主部。负扭恰为 $(\mathbf Z/p^m)^{d-2}$，正号有限约化部分由原交替格沿给定类扩大后将各对指数加 $m$ 得到。两群的 $p^m$ 层完全相同。[完整证明](results/R2270-both-usual-primary-groups-in-the-reflection-field-of-an-exact-cyclic-splitting.md)。
 
 - **R2269（A determinant formula for the full reduced primary and its minimal growth over abelian fields）**。在任意全谱驯交换域，以增广理想、同一实际点的 Pfaffian 理想及原有限约化限制核像算出整个通常约化主部长度。循环最小长度逐层显式，双循环最小斜率为 $\delta(\delta+3)$，$\delta$ 是原余秩。[完整证明](results/R2269-a-determinant-formula-for-the-full-reduced-primary-and-its-minimal-growth-over-abelian-fields.md)。
