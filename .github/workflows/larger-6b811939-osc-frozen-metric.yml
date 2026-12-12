@@ -1,4 +1,4 @@
-name: Refine both true remaining Gram fields from the exactly matched physical waist through the cap of the same embedded sphere
+name: Refine physical Cartesian positions on the complete waist-matched sphere across its actual seam
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        section: [0,1,2]
+        section: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 280
     env:
@@ -41,12 +41,12 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Differentiate the actual whole-sphere angular normalization up to the poles
+      - name: Rebuild the entire typed physical first and second jets and solve a local spline system
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > global_fields.py <<'SPHERE'
+          cat > direct.py <<'SPHERE'
           """Evaluate the complete angular normalization on the R2151 movie through both true poles."""
           import numpy as np,os,json
           from pathlib import Path
@@ -69,13 +69,6 @@ jobs:
           def affine(L,curve,t):
               a,b=fetch(L,curve,np.empty(0),np.array([0.]),np.array([0.,np.pi/2]),t)
               return np.array([a[0,0,1,0]/b[0,0,1,0],a[0,1,1,1]/b[0,1,1,1],1.])
-          def speed(u,ux,uxx):
-              v=np.linalg.norm(u,axis=-1);vx=dot(u,ux)/v
-              return v,vx,(dot(ux,ux)+dot(u,uxx)-vx*vx)/v
-          def jet_vel(bounds,j,r):
-              u=j[:,:,2];ux=j[:,:,4];uxx=ang(j[:,:,3],1)
-              if len(r):uxx=(uxx-2*ux)/np.where(r>0,r,1)[:,None,None]
-              return u,ux,uxx
           def stats(a,b):
               u0,v0=b[:,:,1],b[:,:,2];e,f,g=dot(u0,u0),dot(u0,v0),dot(v0,v0)
               u,v=a[:,:,1],a[:,:,2];E,F,G=dot(u,u),dot(u,v),dot(v,v);det=e*g-f*f
@@ -87,77 +80,7 @@ jobs:
               return dict(gram=float(peak.max()),angular=float(np.max(abs(r)/g)),meridional=float(np.max(abs(p)/e)),
                   shear=float(np.max(abs(q)/np.sqrt(e*g))),curvature=float(cur.max()),minimum_area=float(da.min()),
                   location=[int(pos[0]),int(pos[1])])
-
-          WW=np.array([1.,1.,.12])
-          def based(a):
-              v=ang(a,-1);return v-v[:,:1]
-          def around(a,delta):
-              z=delta.reshape(delta.shape+(1,)*(a.ndim-2))
-              return a+z*(ang(a,1)+z*(ang(a,2)/2+z*ang(a,3)/6))
-          def no_pole_uxx(ref,p,r,extra):
-              u,ux,uxx=jet_vel(None,p,r);v,vx,vxx=jet_vel(None,ref,r)
-              if len(r) and np.any(r==0):
-                  assert extra is not None
-                  a,b=extra
-                  if not len(a):raise ValueError('polar third derivative samples absent')
-                  # The four-point derivative is exact on the cubic F_rr of the native quintic word.
-                  # The independent halved-step formula probes the added Jacobi polynomial tail.
-                  for out,field in ((vxx,a),(uxx,b)):
-                      f0,f1,f2,f3,step=field
-                      dd=(-11*f0+18*f1-9*f2+2*f3)/(6*step)
-                      out[r==0]=ang(dd[None],1)/3
-              return (u,ux,uxx),(v,vx,vxx)
-          def flow(initial,prior,sc,r,extra=None):
-              p=prior*sc;u0,target=no_pole_uxx(initial,p,r,extra);u,ux,uxx=u0
-              v0,v0x,v0xx=speed(*target);ss=np.zeros((len(p),1));z=u
-              mean=lambda x:np.mean(x,axis=1,keepdims=True)
-              for k in range(4):
-                  E=np.exp(ss[...,None]*WW);z=E*u;v=np.linalg.norm(z,axis=2);vs=dot(z,z*WW)/v
-                  res=mean((dot(z,z)-dot(target[0],target[0]))/(v+v0))
-                  ss-=res/mean(vs)
-              E=np.exp(ss[...,None]*WW);z=E*u;zx=E*ux;zxx=E*uxx
-              v,vx,vxx=speed(z,zx,zxx);vs=dot(z,z*WW)/v;Ls=mean(vs)
-              vss=(2*dot(z*WW,z*WW)-vs*vs)/v
-              vxs=(2*dot(z*WW,zx)-vs*vx)/v
-              s1=mean(v0x-vx)/Ls;s2=(mean(v0xx-vxx)-2*s1*mean(vxs)-s1*s1*mean(vss))/Ls
-              if len(r) and np.any(r==0):
-                  ss[r==0]=0;s1[r==0]=0;E[r==0]=1
-              pp,pr,pt,prr,prt,ptt=np.moveaxis(p,2,0)
-              h=s1[...,None];hh=s2[...,None]
-              Sx=E*(pr+h*WW*pp)
-              Sxx=E*(prr+2*h*WW*pr+hh*WW*pp+h*h*WW**2*pp)
-              Sxq=E*(prt+h*WW*pt)
-              if len(r):
-                  slope=s1/np.where(r>0,r,1)[:,None];slope[r==0]=s2[r==0]
-                  Sqq=E*(ptt+slope[...,None]*WW*pp)
-              else:Sqq=E*ptt
-              real=np.stack((E*pp,Sx,E*pt,Sxx,Sxq,Sqq),axis=2)
-              # The coordinate inverse has the same normalized equation in flat polar radius.
-              v= np.linalg.norm(real[:,:,2],axis=2);vx=dot(real[:,:,2],real[:,:,4])/v
-              dv=(dot(target[0],target[0])-dot(real[:,:,2],real[:,:,2]))/(v0+v)
-              prim=based(dv);delta=prim/v;vq=ang(v,1);vqq=ang(v,2);vqqq=ang(v,3)
-              for k in range(2):
-                  integ=delta*(v+delta*(vq/2+delta*(vqq/6+delta*vqqq/24)))
-                  delta+=(prim-integ)/around(v,delta)
-              vv=around(v,delta);dq=v0/vv
-              ix=based(v0x-vx)-delta*(vx+delta*(ang(vx,1)/2+delta*ang(vx,2)/6))
-              dx=ix/vv
-              if len(r) and np.any(r==0):delta[r==0]=0;dx[r==0]=0;dq[r==0]=1
-              near=around(real[:,:,2],delta);Y=real.copy();Y[:,:,0]=around(real[:,:,0],delta)
-              mult=r[:,None] if len(r) else 1
-              Y[:,:,1]=around(real[:,:,1],delta)+(mult*dx)[...,None]*near
-              Y[:,:,2]=dq[...,None]*near
-              nx=np.cross(real[:,:,1],real[:,:,2]);nx/=np.linalg.norm(nx,axis=2)[...,None]
-              weighted=abs(dot(nx,real[:,:,0]*WW))-.3308*dot(nx,nx*WW)
-              res=dict(max_s=float(np.max(abs(ss))),max_sx=float(np.max(abs(s1))),max_sxx=float(np.max(abs(s2))),
-                  max_phase=float(np.max(abs(delta))),max_phase_x=float(np.max(abs(dx))),min_support=float(weighted.min()),
-                  perimeter=float(np.max(abs(mean(dv))/np.maximum(mean(v0),1e-99))),max_position=float(np.linalg.norm(Y[:,:,0]-prior[:,:,0],axis=2).max()))
-              return Y,real,res
-          def extras(L,curve,q,t,sc,divide):
-              h=S.yk[1]/divide
-              a,b=fetch(L,curve,np.empty(0),np.arange(4)*h/S.geom.R,q,t)
-              return [a[0,:,3],a[1,:,3],a[2,:,3],a[3,:,3],h],[b[0,:,3]*sc,b[1,:,3]*sc,b[2,:,3]*sc,b[3,:,3]*sc,h]
-
+          
           from numpy.polynomial.chebyshev import chebval,chebder
           from scipy.interpolate import BSpline
           from scipy.linalg import lstsq
@@ -188,7 +111,7 @@ jobs:
                               out[:,h0,h]=np.sum(vec[v][:,:,h]*ang,axis=1)+np.sum(seed[:,h0,:,h]*baseang[:,:26],axis=1)
                       all.append(out)
                   return np.concatenate(all).reshape(sh+(6,3))
-
+          
           def pair(u,v):return np.einsum('xqc,xqck->xqk',u,v)
           def gram(j,ref):
               fx,fq=j[:,:,1],j[:,:,2];sx,sq=ref[:,:,1],ref[:,:,2];G=dot(sq,sq);c=dot(sx,sq)/G;d=np.sqrt(dot(sx,sx)-c*c*G);v=np.sqrt(G)
@@ -198,7 +121,7 @@ jobs:
               return e,p,b,h,U,A,c,d,v
           from scipy.fft import dct
           from scipy.optimize import brentq
-
+          
           def meridian_radius(s):
               a,b=map(float,S.seam);d=s-S.X;k=b/a;ell=1/(1+abs(k));v=d/ell;g=np.exp(-v*v)
               return S.geom.R+a*(d+.5*k*ell**2*(-np.expm1(-v*v))),a*(1+k*d*g),b*g*(1-2*v*v)
@@ -233,133 +156,117 @@ jobs:
                       out[sub]=np.stack((f,rx*fr,r*ft,rx*rx*rr+rxx*fr,rx*(r*rt+ft),r*r*tt-r*fr),axis=1)
                   return out.reshape(shape+(6,3))
               def grid(self,x,q):return self(*np.meshgrid(x,q,indexing='ij'))
-          class WaistMatched:
-              def __init__(self,initial,body,sc):
-                  self.source=body;self.scale=sc
-                  n=384;q=np.arange(n)*2*np.pi/n;a=initial.grid(np.array([0.]),q);b=body.grid(np.array([0.]),q)*sc
-                  unused,S0,meta=flow(a,b,np.ones(3),np.empty(0))
-                  u=np.linalg.norm(a[:,:,2],axis=2);v=np.linalg.norm(S0[:,:,2],axis=2);D=based(v-u);delta=D/u
-                  for k in range(2):
-                      old=delta*(u+delta*(ang(u,1)/2+delta*ang(u,2)/6))
-                      delta+=(D-old)/around(u,delta)
-                  B=around(np.linalg.norm(a[:,:,1],axis=2),delta)/np.linalg.norm(S0[:,:,1],axis=2)-1
-                  self.bc=np.fft.rfft(B[0])/n;self.bc[1::2]=0;self.bc[:]=self.bc.real
-                  self.bc[-1]=0
-              def __call__(self,x,q):
-                  shape=x.shape;x=x.ravel();q=q.ravel()
-                  k=np.arange(len(self.bc));a=self.bc.copy();a[0]*=.5
-                  wave=np.exp(1j*q[:,None]*k)
-                  f,fq,fqq=[2*(wave@(a*(1j*k)**d)).real for d in (0,1,2)]
-                  # Mild, directly checked radial diffeomorphism with the exact waist slope.
-                  w=.15;u=np.clip(x/w,0.,1.);H=1-u**3*(10-15*u+6*u*u)
-                  H1=-30*u*u*(1-u)**2/w;H2=-60*u*(1-u)*(1-2*u)/w**2
-                  g=x*H;g1=H+x*H1;g2=2*H1+x*H2
-                  y=x+g*f;mx=1+g1*f;mq=g*fq
-                  if mx.min()<=0:raise ValueError('waist merit relabeling')
-                  a=self.source(y,q)*self.scale;p,px,pq,xx,xq,qq=np.moveaxis(a,1,0)
-                  def z(a):return a[:,None]
-                  return np.stack((p,z(mx)*px,pq+z(mq)*px,z(mx*mx)*xx+z(g2*f)*px,
-                          z(mx)*(z(mq)*xx+xq)+z(g1*fq)*px,qq+2*z(mq)*xq+z(mq*mq)*xx+z(g*fqq)*px),axis=1).reshape(shape+(6,3))
-              def grid(self,x,q):return self(*np.meshgrid(x,q,indexing='ij'))
-          def radial_basis(x,n):
-              knots=np.r_[[0.]*4,np.linspace(0,END,n-2)[1:-1],[END]*4];sp=BSpline(knots,np.eye(n),3,axis=0)
-              wd=.15;u=np.clip(x/wd,0.,1.);z=np.clip((END-x)/wd,0.,1.)
-              f=lambda s:s**3*(10-15*s+6*s*s)
-              df=lambda s:30*s*s*(1-s)**2
-              ddf=lambda s:60*s*(1-s)*(1-2*s)
-              a=f(u)*f(z);b=(df(u)*f(z)-f(u)*df(z))/wd;d=(ddf(u)*f(z)-2*df(u)*df(z)+f(u)*ddf(z))/wd**2
-              return a[:,None]*sp(x),a[:,None]*sp(x,1)+b[:,None]*sp(x),a[:,None]*sp(x,2)+2*b[:,None]*sp(x,1)+d[:,None]*sp(x)
-
-          class Balanced:
-              def __init__(self,data,x,q,sc,n,m):
-                  self.ref,self.j=data;self.j=self.j*sc
-                  F,X,Q,XX,XQ,QQ=np.moveaxis(self.j,2,0);XXQ=ang(XX,1)
-                  v=np.linalg.norm(Q,axis=2);T=Q/v[...,None];vx=dot(T,XQ);vq=dot(T,QQ);Tx=(XQ-T*vx[...,None])/v[...,None]
-                  J=dot(T,Q*WW);Jx=dot(Tx,Q*WW)+dot(T,XQ*WW)
-                  modes=np.arange(m+1)*2;f=np.cos(q[:,None]*modes);df=-modes*np.sin(q[:,None]*modes)
-                  def field(v,z):return v[:,:,:,None]*z[None,:,None,:]
-                  def make(V,Vx,Vq,Vxq):
-                      return field(V,f),field(Vx,f),field(V,df)+field(Vq,f),field(Vx,df)+field(Vxq,f)
-                  shape=make(F*WW,X*WW,Q*WW,XQ*WW);material=make(X,XX,XQ,XXQ)
-                  R,Rx,Rq,Rxq=[np.concatenate((a[...,1:],b),axis=-1) for a,b in zip(shape,material)]
-                  def solve(k,kx):
-                      c=k.mean(axis=1,keepdims=True)/J.mean(axis=1,keepdims=True)[...,None]
-                      cx=(kx.mean(axis=1,keepdims=True)-c*Jx.mean(axis=1,keepdims=True)[...,None])/J.mean(axis=1,keepdims=True)[...,None]
-                      h=based(k-c*J[...,None])/v[...,None]
-                      hx=(based(kx-cx*J[...,None]-c*Jx[...,None])-h*vx[...,None])/v[...,None]
-                      hq=(k-c*J[...,None]-h*vq[...,None])/v[...,None]
-                      def times(a,z):return a[:,:,None,:]*z[:,:,:,None]
-                      return (times(c,F*WW)+times(h,Q),times(cx,F*WW)+times(c,X*WW)+times(hx,Q)+times(h,XQ),
-                              times(c,Q*WW)+times(hq,Q)+times(h,QQ))
-                  sq=self.ref[:,:,2];sxq=self.ref[:,:,4]
-                  k=((dot(sq,sq)-dot(Q,Q))/(2*v))[...,None]
-                  kx=((dot(sq,sxq)-dot(Q,XQ))/v)[...,None]-k*(vx/v)[...,None]
-                  self.zero=[a[...,0] for a in solve(k,kx)]
-                  k=-pair(T,Rq);kx=-pair(Tx,Rq)-pair(T,Rxq)
-                  self.P,self.Px,self.Pq=solve(k,kx);self.P+=R;self.Px+=Rx;self.Pq+=Rq
-                  self.nb=n;self.h=2*m+1;self.B,self.Bx,self.Bxx=radial_basis(x,n)
-              def read(self,c):
-                  a=self.B@c.T;ax=self.Bx@c.T
-                  def mul(v,c):return np.einsum('xqck,xk->xqc',v,c)
-                  j=self.j.copy();j[:,:,1]+=self.zero[1]+mul(self.Px,a)+mul(self.P,ax);j[:,:,2]+=self.zero[2]+mul(self.Pq,a)
-                  return gram(j,self.ref)
-              def fit(self):
-                  scale=1e9;take=slice(0,self.j.shape[1]//4+1);c=np.zeros((self.h,self.nb));rec=[]
-                  for power in (0,1,3,7):
-                      e,g,b,h,U,A,w,d,v=self.read(c);U=U[:,take];A=A[:,take];w=w[:,take];d=d[:,take];v=v[:,take]
-                      P=self.P[:,take];Pq=self.Pq[:,take];Px=self.Px[:,take]
-                      dU=Pq/v[...,None,None];dA=(Px-w[...,None,None]*Pq)/d[...,None,None];dX=P/d[...,None,None]
-                      raw=np.stack((np.sqrt(2)*(pair(U,dA)+pair(A,dU)),2*pair(A,dA)),axis=2)
-                      der=np.stack((np.sqrt(2)*pair(U,dX),2*pair(A,dX)),axis=2)
-                      jac=raw[...,None]*self.B[:,None,None,None,:]+der[...,None]*self.Bx[:,None,None,None,:]
-                      weights=.04+.96*(e[:,take]/max(e.max(),1e-25))**power
-                      mat=(jac*weights[:,:,None,None,None]).reshape(-1,c.size)
-                      r=np.stack((np.sqrt(2)*b[:,take],h[:,take]),axis=2)
-                      rhs=-(scale*r*weights[:,:,None]).ravel()
-                      norms=np.maximum(np.linalg.norm(mat,axis=0),1e-15)
-                      step=lstsq(mat/norms,rhs,cond=5e-9,lapack_driver='gelsy')[0]/norms/scale
-                      dc=step.reshape(c.shape);options=[]
-                      for alpha in (0.,.03125,.125,.25,.5,.75,1.):
-                          ee=self.read(c+alpha*dc)[0];peak=ee.max()
-                          cost=peak*(1+.28*np.mean((ee/max(peak,1e-25))**14)**(1/14))
-                          options.append((cost,alpha))
-                      cost,a=min(options);c+=a*dc;rec.append((power,float(cost),a))
-                  return c,rec
-
-          def scalar(c,x,q):
-              n=c.shape[1];modes=np.arange(c.shape[0])*2
-              B=radial_basis(x,n);phase=np.cos(q[:,None]*modes);dphase=-modes*np.sin(q[:,None]*modes);ddphase=-modes*modes*phase
-              return [a@c.T@b.T for a,b in ((B[0],phase),(B[1],phase),(B[0],dphase),(B[2],phase),(B[1],dphase),(B[0],ddphase))]
-          def true_map(body,sc,c,x,q):
-              cut=len(c)//2;orbit=np.vstack((np.zeros_like(c[:1]),c[:cut]));u,ux,uq,uxx,uxq,uqq=scalar(orbit,x,q);b,bx,bq,bxx,bxq,bqq=scalar(c[cut:],x,q)
-              xx,qq=np.meshgrid(x,q,indexing='ij');y=xx+b;yx=1+bx
-              if yx.min()<=0 or y.min()<-1e-13 or y.max()>END+1e-13:raise ValueError(('meridian diffeomorphism',float(yx.min())))
-              P=body(y,qq)*sc
-              p,pr,pq,prr,prq,pqq=np.moveaxis(P,2,0)
-              def z(a):return a[...,None]
-              px=pr*z(yx);qt=pq+pr*z(bq)
-              pxx=prr*z(yx*yx)+pr*z(bxx)
-              pxq=(prr*z(bq)+prq)*z(yx)+pr*z(bxq)
-              pqq=pqq+2*prq*z(bq)+prr*z(bq*bq)+pr*z(bqq)
-              E=np.exp(z(u)*WW)
-              raw=np.stack((p,px+z(ux)*WW*p,qt+z(uq)*WW*p,
-                  pxx+2*z(ux)*WW*px+z(uxx)*WW*p+z(ux*ux)*WW**2*p,
-                  pxq+z(ux)*WW*qt+z(uq)*WW*px+z(uxq)*WW*p+z(ux*uq)*WW**2*p,
-                  pqq+2*z(uq)*WW*qt+z(uqq)*WW*p+z(uq*uq)*WW**2*p),axis=2)
-              return E[:,:,None,:]*raw,float(yx.min())
           from scipy.linalg import solveh_banded,LinAlgError
-          def retained(data,x,q,sc,n,m):
-              z=Balanced(data,x,q,sc,n,m);v=z.read(np.zeros((z.h,n)))
-              take=slice(0,len(q)//4+1);e,g,b,h,U,A,w,d,sv=[a[:,take] for a in v]
-              P,Pq,Px=z.P[:,take],z.Pq[:,take],z.Px[:,take]
-              du=Pq/sv[...,None,None];dv=(Px-w[...,None,None]*Pq)/d[...,None,None];dx=P/d[...,None,None]
-              raw=np.stack((np.sqrt(2)*(pair(U,dv)+pair(A,du)),2*pair(A,dv)),axis=2)
-              der=np.stack((np.sqrt(2)*pair(U,dx),2*pair(A,dx)),axis=2)
-              return raw,der,np.stack((np.sqrt(2)*b,h),axis=-1)*1e9,g*1e9
+          
+          def row_grid(surface,x,q):
+              ks=np.arange(58)
+              angle=ks[:,None]*q[None];co,sn=np.cos(angle),np.sin(angle)
+              native=surface.shoulder
+              out=np.empty((len(x),len(q),6,3))
+              shoulder=x<=S.X
+              for kind,take in ((0,shoulder),(1,~shoulder)):
+                  if not take.any():continue
+                  xx=x[take]
+                  if kind==0:
+                      z=2*xx/S.X-1
+                      vals=[np.moveaxis(chebval(z,a),-1,0) for a in native.rows]
+                      c=np.stack((vals[0],vals[1],vals[0],vals[2],vals[1],-ks[None,:,None]**2*vals[0]),axis=1)
+                      c[:,:,:26]+=S.sample(S.xk,native.base,xx,False)
+                  else:
+                      r,rx,rxx=meridian_radius(xx);r=np.maximum(r,0)
+                      c=np.moveaxis(chebval(2*r/S.geom.R-1,surface.coeff),-1,0)
+                      c[:,:,:26]+=S.sample(S.yk,surface.disk,r,True)
+                  z=np.empty((len(xx),len(q),6,3))
+                  for h in range(3):
+                      f,g=(sn,ks[:,None]*co) if h==1 else (co,-ks[:,None]*sn)
+                      for j in range(6):z[:,:,j,h]=c[:,j,:,h]@(g if j in (2,4) else f)
+                  if kind:
+                      f,fr,ft,rr,rt,tt=np.moveaxis(z,2,0);r=r[:,None,None];rx=rx[:,None,None];rxx=rxx[:,None,None]
+                      z=np.stack((f,rx*fr,r*ft,rx*rx*rr+rxx*fr,rx*(r*rt+ft),r*r*tt-r*fr),axis=2)
+                  out[take]=z
+              return out
+          
+          def cutoff(x,w):
+              u=np.clip(x/w,0,1)
+              return (1-u**3*(10-15*u+6*u*u),-30*u*u*(1-u)**2/w,-60*u*(1-u)*(1-2*u)/w**2)
+          
+          def product(j,f,fx,fxx):
+              a,b,c,d,e,g=np.moveaxis(j,2,0);f,fx,fxx=[y[:,None,None] for y in (f,fx,fxx)]
+              return np.stack((f*a,f*b+fx*a,f*c,f*d+2*fx*b+fxx*a,f*e+fx*c,f*g),axis=2)
+          
+          class Anchored:
+              def __init__(self,initial,model,aff):
+                  self.model=model;self.aff=aff-1
+                  q=2*np.pi*np.arange(512)/512
+                  a,b=[row_grid(m,np.array([0.]),q)[0] for m in (initial,model)]
+                  u,v=np.linalg.norm(a[:,2],axis=1),np.linalg.norm(b[:,2],axis=1)
+                  dv=((a[:,2]-b[:,2])*(a[:,2]+b[:,2])).sum(axis=1)/((u+v)*v)
+                  da=ang((b[:,2]*dv[:,None])[None],-1)[0]
+                  db=a[:,1]-b[:,1]
+                  self.coeff=np.fft.rfft(np.stack((da,db),axis=1),axis=0)/len(q)
+                  self.coeff[1:-1]*=2
+              def grid(self,x,q):
+                  raw=row_grid(self.model,x,q)
+                  f,fx,fxx=cutoff(END-x,.35)
+                  raw+=product(raw*self.aff,f,-fx,fxx)
+                  k=np.arange(len(self.coeff))
+                  waves=np.exp(1j*q[:,None]*k)
+                  v=[np.einsum('qk,kih->qih',waves,self.coeff*(1j*k[:,None,None])**d).real for d in range(3)]
+                  a,b=v[0][:,0],v[0][:,1];aq,bq=v[1][:,0],v[1][:,1];aqq,bqq=v[2][:,0],v[2][:,1]
+                  z=np.zeros_like(raw);y=x[:,None,None]
+                  z[:,:,0]=a+y*b;z[:,:,1]=b;z[:,:,2]=aq+y*bq;z[:,:,4]=bq;z[:,:,5]=aqq+y*bqq
+                  return raw+product(z,*cutoff(x,.24))
+          
+          def knots(n):
+              # Chebyshev density at both faces of the actual shoulder-cap seam.
+              a=int(round((n-3)*.61));b=n-3-a
+              u=.5*(1-np.cos(np.linspace(0,np.pi,a+1)))*S.X
+              v=S.X+.5*(1-np.cos(np.linspace(0,np.pi,b+1)))*(END-S.X)
+              interior=np.r_[u[1:],v[1:-1]]
+              return np.r_[[0.]*4,interior,[END]*4]
+          
+          def basis(x,n):
+              k=knots(n);sp=BSpline(k,np.eye(n),3)
+              a,ax,axx=cutoff(x,.12);b,bx,bxx=cutoff(END-x,.12)
+              # Vanishing through the second jet on the exact initial waist and pole data.
+              f=(1-a)*(1-b);fx=-ax*(1-b)+(1-a)*bx;fxx=-axx*(1-b)-2*ax*bx-(1-a)*bxx
+              return [sp(x)*f[:,None],sp(x,1)*f[:,None]+sp(x)*fx[:,None],
+                      sp(x,2)*f[:,None]+2*sp(x,1)*fx[:,None]+sp(x)*fxx[:,None]]
+          
+          def harmonic(q,m):
+              ws=np.r_[2*np.arange(m)+1,2*np.arange(m)+1,2*np.arange(m+1)]
+              h=np.r_[np.zeros(m,int),np.ones(m,int),np.full(m+1,2)]
+              phase=ws[None]*q[:,None];odd=(h==1)[None]
+              v=np.where(odd,np.sin(phase),np.cos(phase));d=ws[None]*np.where(odd,np.cos(phase),-np.sin(phase))
+              return h,(v,d,-ws[None]**2*v)
+          
+          def matrices(j,ref,q,m):
+              err,p,b,h,U,A,c,d,v=gram(j,ref);coords,(H,Hq,Hqq)=harmonic(q,m)
+              du=Hq[None]/v[:,:,None];da=-Hq[None]*(c/d)[:,:,None];ar=H[None]/d[:,:,None]
+              u=U[:,:,coords];a=A[:,:,coords];root=np.sqrt(2)
+              J=np.stack((2*u*du,root*(u*da+a*du),2*a*da),axis=2)
+              Jr=np.stack((np.zeros_like(ar),root*u*ar,2*a*ar),axis=2)
+              return J,Jr,np.stack((p,root*b,h),axis=2)*1e9
+          
           def predicted(C,R,Z,A,Ar,B,Br):
-              a=B@C;ar=Br@C;err=R+np.einsum('xqij,xj->xqi',A,a)+np.einsum('xqij,xj->xqi',Ar,ar)
-              b,h=np.moveaxis(err,2,0);v=abs((h+Z)*.5)+np.sqrt(((h-Z)*.5)**2+b*b/2)
-              return err,v
+              E=R+np.einsum('xqij,xj->xqi',A,B@C)+np.einsum('xqij,xj->xqi',Ar,Br@C)
+              p,b,h=np.moveaxis(E,2,0)
+              return E,abs((h+p)/2)+np.sqrt(((h-p)/2)**2+b*b/2)
+          
+          def displacement(x,q,C,n,m):
+              B=basis(x,n);h,H=harmonic(q,m)
+              out=np.empty((len(x),len(q),6,3))
+              for v in range(3):
+                  k=h==v;cc=C[k]
+                  for j,(i,l) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
+                      out[:,:,j,v]=(B[i]@cc.T)@H[l][:,k].T
+              return out
+          
+          def nodes(n,split,shift,iv):
+              # Distinct offset nodes in each physical spline cell including all knot positions.
+              k=np.unique(knots(n));u=(np.arange(split)+shift)/split
+              z=(k[:-1,None]+np.diff(k)[:,None]*u).ravel()
+              return np.unique(np.r_[k[:-1],z,END-iv])[np.unique(np.r_[k[:-1],z,END-iv])<=END-iv]
           def solve_blocks(R,Z,A,Ar,B,Br,powers):
               N,H=B.shape[1],A.shape[-1];C=np.zeros((N,H));hist=[]
               for power in powers:
@@ -399,51 +306,64 @@ jobs:
                   C+=f*(new-C);hist.append((power,float(cost),f,ridge))
               return C.T/1e9,hist
           def run():
-              part=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5][part];L,curve,_,_=V.geometry()
-              sc=affine(L,curve,t);initial=FullSurface(L,curve,0.);original=FullSurface(L,curve,t);body=WaistMatched(initial,original,sc)
-              qtest=2*np.pi*np.arange(40)/40;xt=np.linspace(.2,S.X-.1,7);yy=np.linspace(.1,.92,11)
-              rr,ff=fetch(L,curve,xt,yy,qtest,t);xx=np.array([brentq(lambda x:meridian_radius(x)[0]-S.geom.R*y,S.X,END) for y in yy])
-              f=original.grid(np.r_[xt,xx],qtest);assert np.max(abs(f[:,:,0]-ff[:,:,0]))<1e-10
-              print('GLOBAL_COORDINATE_CHECK',float(np.max(abs(f[:,:,0]-ff[:,:,0]))),flush=True)
-              book=[];ones=np.ones(3)
-              for lev,(n,m) in enumerate(((26,18),(51,28),(83,38),(119,53))):
-                  nx=2*n+53;u=np.r_[0,(np.arange(nx)+.337)/nx,1.];x=(END-.001)*.5*(1-np.cos(np.pi*u));q=2*np.pi*np.arange(8*m+80)/(8*m+80)
-                  pieces=[[],[],[],[]]
-                  for j in range(0,len(x),9):
-                      xr=x[j:j+9];pack=retained((initial.grid(xr,q),body.grid(xr,q)),xr,q,ones,n,m)
-                      for a,b in zip(pieces,pack):a.append(b)
-                  A,Ar,R,Z=map(np.concatenate,pieces);del pieces
-                  B,Br,_=radial_basis(x,n);c,hist=solve_blocks(R,Z,A,Ar,B,Br,(0,2,5,11,20));del A,Ar,R,Z
-                  xx=(END-.0003)*.5*(1-np.cos(np.pi*np.r_[0,(np.arange(323)+.682)/323,1.]));qq=2*np.pi*np.arange(8*m+128)/(8*m+128)
-                  best={a:dict(gram=0.,angular=0.,waist=0.,curvature=0.,support=1.e9,min_dchi=1.e9,height=0.,where=None) for a in (0.,.5,1.)}
-                  for k in range(0,len(xx),10):
-                      xr=xx[k:k+10];ref=initial.grid(xr,qq)
-                      for a,row in best.items():
-                          pre,dy=true_map(body,ones,a*c,xr,qq);y,img,st=flow(ref,pre,ones,np.empty(0))
-                          met=stats(y,ref);geometry=stats(img,ref)
-                          if met['gram']>row['gram']:
-                              i,j=met['location'];row['gram']=met['gram'];row['where']=[float(xr[i]),float(qq[j])]
-                          row['angular']=max(row['angular'],met['angular']);row['curvature']=max(row['curvature'],geometry['curvature'])
-                          row['support']=min(row['support'],st['min_support']);row['min_dchi']=min(row['min_dchi'],dy)
-                          if k==0:row['waist']=stats(y[:1],ref[:1])['gram']
-                          sw=scalar(np.vstack((np.zeros_like(c[:1]),a*c[:len(c)//2])),xr,qq)[0]
-                          row['height']=max(row['height'],float(abs(sw).max()+st['max_s']))
-                  # At the pole all three entries agree by the prescribed angular normalization.
-                  row=dict(time=t,level=lev,radial=n,harmonic=m,unknowns=c.size,fit=hist,actual=best)
-                  book.append(row);print('FULL_MERIDIAN_TWO_FIELDS',json.dumps(row),flush=True)
-                  np.savez_compressed('global-rings-%d-%d.npz'%(part,lev),time=t,n=n,m=m,c=c,waist=body.bc,end=END)
-                  Path('global-rings-%d.json'%part).write_text(json.dumps(book))
+              part=int(os.environ['SECTION'])
+              times=[.015225383132953851,5/256,.5,1.]
+              t=times[part];L,curve,_,_=V.geometry()
+              f0=FullSurface(L,curve,0.);ft=FullSurface(L,curve,t);base=Anchored(f0,ft,affine(L,curve,t))
+              qtest=np.linspace(0,np.pi/2,15);xs=np.linspace(.01,S.X-.01,7);ys=np.linspace(.02,.999,13)
+              xdisk=np.array([brentq(lambda xx:meridian_radius(xx)[0]-y*S.geom.R,S.X,END) for y in ys])
+              pos=np.r_[xs,xdisk];xg,qg=np.meshgrid(pos,qtest,indexing='ij')
+              ref,z=fetch(L,curve,xs,ys,qtest,t)
+              r,rx,rxx=meridian_radius(xdisk);r=r[:,None,None];rx=rx[:,None,None];rxx=rxx[:,None,None]
+              def chart(j):
+                  p,fr,ft,rr,rt,tt=np.moveaxis(j[len(xs):],2,0)
+                  return np.concatenate((j[:len(xs)],np.stack((p,rx*fr,r*ft,rx*rx*rr+rxx*fr,rx*(r*rt+ft),r*r*tt-r*fr),axis=2)))
+              c0=row_grid(f0,pos,qtest);ct=row_grid(ft,pos,qtest)
+              native_difference=max(np.max(abs(c0-chart(ref))),np.max(abs(ct-chart(z))))
+              print('NATIVE_JET_CONTROL',float(native_difference),flush=True)
+              assert native_difference<2e-9
+              book=[]
+              for lev,(n,m) in enumerate(((27,13),(51,21),(87,31),(135,43),(201,55))):
+                  x=nodes(n,3,.339,.00045);q=np.linspace(0,np.pi/2,4*m+28)
+                  ref=row_grid(f0,x,q);raw=base.grid(x,q)
+                  J,Jr,R=matrices(raw,ref,q,m);B,Br,Brr=basis(x,n)
+                  c,hist=solve_blocks(R,None,J,Jr,B,Br,(0,1,3,7,13,23,38))
+                  del J,Jr,R,raw,ref
+                  # Same high-resolution grid for every degree, plus separate cell-interior checks.
+                  xx=np.unique(np.r_[nodes(219,4,.673,.00012),nodes(n,2,.713,.00012)])
+                  qq=np.pi/2*np.r_[0,(np.arange(262)+.487)/262,1.]
+                  rows={a:dict(gram=0.,curvature=0.,angular=0.,meridional=0.,shear=0.,support=1.e9,
+                          peak=None,waist=0.,position=0.,cap=0.,shoulder=0.) for a in (0.,.5,1.)}
+                  for j in range(0,len(xx),33):
+                      u=xx[j:j+33];ref=row_grid(f0,u,qq);raw=base.grid(u,qq);D=displacement(u,qq,c,n,m)
+                      for a,row in rows.items():
+                          y=raw+a*D;g=stats(y,ref)
+                          if g['gram']>row['gram']:
+                              i,k=g['location'];row['peak']=[float(u[i]),float(qq[k])]
+                          for key in ('gram','curvature','angular','meridional','shear'):
+                              row[key]=max(row[key],g[key])
+                          go=gram(y,ref)[0]
+                          for side,ix in [('cap',u>=S.X),('shoulder',u<=S.X)]:
+                              if ix.any():row[side]=max(row[side],float(go[ix].max()))
+                          nor=np.cross(y[:,:,1],y[:,:,2]);nor/=np.linalg.norm(nor,axis=2)[...,None]
+                          W=np.array([1.,1.,.12]);row['support']=min(row['support'],float(np.min(abs(dot(nor,y[:,:,0]*W))-.3308*dot(nor,nor*W))))
+                          row['position']=max(row['position'],float(np.linalg.norm(a*D[:,:,0],axis=2).max()))
+                          if j==0:row['waist']=stats(y[:1],ref[:1])['gram']
+                  record=dict(time=t,level=lev,radial=n,angular=m,unknowns=c.size,hold=[len(xx),len(qq)],training=hist,physical=rows)
+                  print('DIRECT_WHOLE_POSITION',json.dumps(record),flush=True);book.append(record)
+                  np.savez_compressed('direct-whole-%d-%d.npz'%(part,lev),c=c,n=n,m=m,time=t,end=END,waist=base.coeff,aff=base.aff)
+                  Path('direct-whole-%d.json'%part).write_text(json.dumps(book))
           if __name__=='__main__':run()
           SPHERE
-          python -m py_compile global_fields.py
+          python -m py_compile direct.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u global_fields.py
+          python -u direct.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: global-meridian-fields-${{ matrix.section }}
+          name: direct-whole-sphere-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/global-rings-*.json
-            ${{ runner.temp }}/data/global-rings-*.npz
-            ${{ runner.temp }}/data/global_fields.py
+            ${{ runner.temp }}/data/direct-whole-*.json
+            ${{ runner.temp }}/data/direct-whole-*.npz
+            ${{ runner.temp }}/data/direct.py
           retention-days: 30
