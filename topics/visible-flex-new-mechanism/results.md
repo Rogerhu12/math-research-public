@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [第五球有序双足八分之一步](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)使独网普通法弦比下降至 1.048710、柱法弦比下降至 1.008255，焦比升至 1.057837。
+
 - [胡氏弯肘两硬面在指定螺距和姿态下不满足 30 ppm](results/R940-a-short-geodesic-in-the-actual-Hu-elbow-rules-out-the-two-terminal-face-poses-even-at-thirty-ppm.md)。两条真测地线和远面中点的相反竖向落差消去任意三维平移。
 
 - [Hu 弯肘两硬面共用刚姿并补全双过渡](results/R940-moving-the-two-Hu-rigid-faces-together-resolves-a-cross-face-contact-before-refitting-the-complete-transverse-section.md)：原固定普通足比 1.4559；新 97% 宽过渡通过五时联窗，完整电影已在同一初度量上检查三 Gram、焦点及跨面足。
