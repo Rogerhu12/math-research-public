@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d5943247622446ce73789430d098e36c2558e1db。
+最近读过 README 的提交：58cb89055d4b3db6a0f0e52c40f9cc21cc1ee06c。
 
 ## 近期已证明
+
+- [**R2119-exact-ramified-ideal-relations-and-a-dyadic-test-on-the-actual-oriented-twist**](results/R2119-exact-ramified-ideal-relations-and-a-dyadic-test-on-the-actual-oriented-twist.md) 已证明。对 p≡3 mod 4、实际 ψ(a₀)=1 且 H 超过四次界的整点，在对应 f 维单分量上，实际定向域 E 的所有单位到 F 的范数模平方为零。设 t 个判别式素因子满足 ψ(q)=1，分歧理想给出的二类群子空间恰有 (t−1)f 维，全部 f 维关系由实际原点产生。t=1、ψ 忠实且正反变换非零时给出二进初等条件与 q 处圆分单位平方剩余的等价，后者在 q≡1 mod p 中相对密度 2^{-f}。
 
 - [**R2119-density-one-uniform-height-and-mass-bounds-and-the-actual-ramification-exception**](results/R2119-density-one-uniform-height-and-mass-bounds-and-the-actual-ramification-exception.md) 已证明。有一组相对密度一的素数，所有实际奇整点在其上有同一上界 H≪p⁴。平方分母且 H/p⁴ 趋于无穷时，每个真极及实处的质量比例一致趋零，唯一保留的情形须同时满足 p≡3 mod 4、J 在二处非单位、实际 a₀=1、某 q 整除 Cartan 判别式且 q≡1 mod p。用稀疏群环投影强制忠实轨道存在，小子群的全部特征提供任意多个方向。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-order-p-forced-zero-and-a-fourth-power-height-or-balance-alternative**](results/R2119-an-order-p-forced-zero-and-a-fourth-power-height-or-balance-alternative.md) 已证明。在全部已获分裂方向上，若某一非零线性标记的有符号质量绝对值超过 δH，则 H≪δ^{−2}p⁴ log p。特别整点有方向时 H≪p⁴ log p。使用 2pj(j−1728)d/dj 保持各处整性，除 H≪δ^{−2}p² log p 外强迫辅助函数在原点至少 p+1 重消失，由范数多项式的重数改进高度上界。
 
-- [**R2119-split-lifts-and-simultaneous-pole-balance-on-the-maximal-odd-quotient-at-every-prime**](results/R2119-split-lifts-and-simultaneous-pole-balance-on-the-maximal-odd-quotient-at-every-prime.md) 已证明。对所有充分大 p，用颜色群最大奇阶商的半区函数给出统一分裂检验。条件满足时整点 H≪p⁵ log p，任意分母有 H≪δ^{−2}p⁵ log p 或每个非零标记的有符号质量 ≤δH。J 为二进单位时可只用 p 和分母奇偶条件检验，其他情形用实际实标记。证明把小极阶基先在全水平上插值再取迹，并给出全部尖点阶的确定性总界。
-
 ## 当前缺口和工作文件
 
-密度一上的高度控制仍未给出任意异常素数的绝对界，超四次高度还可有很多深极点或指定大分歧素数。四次窗口本身仍需消去。
+唯一相关分歧素数仍允许很大，二进条件的两个取值均需处理。多素数时类群可随 d 变大，尚无矛盾。
 
-研究单轨和实标记退化分支的统一限制，寻找越过多项式窗口所需的原点约束。
+继续在同一实际域上比较分歧理想关系与二进局部化，研究其对所有分支的限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
