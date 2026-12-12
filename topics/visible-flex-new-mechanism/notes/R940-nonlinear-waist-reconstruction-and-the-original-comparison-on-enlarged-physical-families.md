@@ -371,3 +371,27 @@ The following are finite samples. Here a block is the work between two penalty c
 
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.988200000, 1.03403659, 0.777777778)$. The minimum divided vertical speed is 0.0839955471, the minimum divided area is 0.657394296 and the minimum sampled cylinder margin is 0.162522920. 
 The maximum over the local best relative directional differences is 3.09370e-10. The last finite free-comparison window is 0.00220978298 to 0.00220980298, with active pair sampled at 0.000000 and 1.000000. The final independent focal maximum is below one but the largest relative tensor error on the independent grid moves to the terminal time. Its .00250691 exceeds the parent's .00242448. Retain the earlier maximum as the better one on its own grid. Neither the comparisons on different grids nor this unsuccessful continuation establish a floor.
+
+## Physical disks through a moving diagonal waist harmonic
+
+**Numerical evidence.** Use the [diagonal reflection basis](../results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) with the two ordinary coordinate reflections released. Lift the retained five-position field exactly into the larger half-turn basis. The solve has 9,135 variables. Change the sine coefficient of the first nonconstant middle turn harmonic to .013, solve all the independent disks together, change this coefficient to .032 and solve again. Before the two corrections the largest training tensor discrepancies were .010779 and .015956 respectively. Only this harmonic of the middle turn and one cosine coefficient of position nine are prescribed in the moving waist blocks.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/bd01e7bf3a357e4e6ae34d5c056831493f1414ee/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bd01e7bf3a357e4e6ae34d5c056831493f1414ee/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48912285374. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16591300605 SHA-256 5d7553df6fea9be76fdbbf311b115b72d5404f8560167b99ade3b0f42b580174. pivot-0.npz SHA-256 877a43c0903ef7de306a32053949ad0af7ba2057a95d3e9fb0402e90c0433a05, pivot-1.npz SHA-256 e357cdc2459ad48bcc84dfec14fc761a1506892ac0b8ac09744ac16c73d89696. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 315 angles and 14 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|half-chord gap|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.00058049009|0.028775857|0.18688963|0|1.006364|0.0001262857|2.144112|1.493073986|0.8977955788|
+|0|9|0.00080523040|0.031918714|0.20696371|0|1.008695|0.09236153|2.806556|1.493112986|0.8977972847|
+|1|9|0.00066784797|0.030347286|0.20696371|0|0.9948091|0.004126286|0.9798156|1.493152179|0.8977944971|
+
+Maximum of the best relative directional gradient discrepancies 7.062050e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.281266542,-0.419075056,0.319242343,0.230570789,-0.163692182,0.0320742433,0.185834590,-0.172113268,0.175870238,-0.0605259098,0.0361077395,0.0423597784)$. The smallest sampled divided area is 0.39368307. Finite stages give neither an all-time path nor a reach bound.
+
+The half-circle test uses the half-chord **norm** difference. The common curvature basis is $1,\cos(4\phi),\ldots,\cos(20\phi),\sin(2\phi),\sin(6\phi),\ldots,\sin(18\phi)$, followed by the shared polar logarithm. In the second output the first interior radial samples have a maximum focal ratio below one. In particular, the radius column alone cannot decide the reach.
+
+**Boundary check.** Separately use the saved waist coefficients from each PIVOT_END line. For $j=0,\ldots,20000$ put $\phi=\pi j/20000$. With $K_0$ in the preceding basis and $w$ in the logged order, evaluate
+$$
+ .29872\cdot1.0477\,|K_0(\phi)|\bigg/\left(1+\sum_{i=1}^8 [w_i\cos(2i\phi)+w_{i+8}\sin(2i\phi)]\right).
+$$
+This is the ratio for transverse normal curvature exactly at the waist. In disk order 18, 0, 9 the floating maxima are 0.67462049, 1.0203323, 1.0185506 for the first solve and 0.80834600, 1.0533228, 1.0215797 for the second. The last initial-disk maximum is at $\phi$ near 1.530584. Thus the interior maximum .994810 on its grid misses the limiting contact at the waist. Include the boundary curvature explicitly in further solves. This is a defect of the saved positions at the specified radius, with no exclusion of the diagonal mechanism.

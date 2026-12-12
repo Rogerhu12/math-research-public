@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7dfe1a1024f26d3364e7c8978df4a3d0b627aa34。
+最近已读公开根与本题 README 的提交：4ed264111407ad98bed511d22c6465501c7ce4b6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。
 
-[对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。
+[对角镜9135维联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#physical-disks-through-a-moving-diagonal-waist-harmonic) 中盘正弦.032时独谱.00066785、内网焦.99481，腰线本身1.05333越界。把边界代数约束入解。
 
 [双峰修复后的正定恢复](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#all-four-positive-reconstruction-tests-on-the-corrected-degree-eighteen-motion) 48051材点，N=1152时谱.00195418、充分焦.990808，四检都过；尚缺空间包围。
 
