@@ -47,3 +47,5 @@
 - [R2353](results/R2353-uniform-density-of-physical-variations-and-signed-waves-across-weakly-elliptic-graph-disks.md) 若非负曲率区为分离的弱凸单边界图盘且几乎处处严格凸，物理一阶变化加鞍区有号波张量在全域一致稠密，允许抛物界上的奇异测度。
 
 - [R2250](results/R2250-signed-physical-metric-correction-on-a-closed-saddle-annulus.md) 若环带两渐近方向横穿同一族截面且沿固定空间方向同向，则任意有号短缺 ε 可由两侧刚性平移和两根全周波修到 O(ε^{5/4})，光滑时 O(ε^{3/2})，二阶代价可预定。
+
+- [R2246](results/R2246-aligned-radial-knots-in-a-shared-physical-initial-basis.md) 六张共结点设计的最大误差均落在极盘外缘 .0051 以内。第 3 张在 22 钟测得 .305644 ppb，峰值曲率 3.014007，最大位置改动 <.000064。
