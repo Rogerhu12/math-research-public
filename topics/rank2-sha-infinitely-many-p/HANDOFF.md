@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b1223c529be440c0a8cf69d36c524ea269d7fc06
+最近读过的提交：8da2d774fdb054e0701ff12cebab21df33f5d904
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2519：One regular auxiliary prime realizes every compatible split CM Bockstein matrix simultaneously
-
-分裂研究素数、任多指定严格纤维，置 $D=\sum W_I\otimes U_I$ 为双边全局像张量之和。一枚可任意加深的正则单侧辅助素数可同时实现 $D$ 的任意线性泛函，所有严格边界列为零。用同选杯积原像及一个 Frobenius 乘多枚交换子给出实际元组的充要相容条件。[完整证明](results/R2519-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md)。
-
 ### R2520：One fixed rational point and positive single-place torsor certificates for the third moment at every prime
 
 固定一真点的反不变 CM 倍，在仅一处可局部不可解的实际有理扭子上的 Tate 配对最大阶同时读全部研究素数。每个尾部在实际极限分布三阶矩发散等价于固定高斯曲线原目标，给出正向见证。[完整证明](results/R2520-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md)。
+
+### R2521：Classical homogeneous weights for the full Katz measure by the Tate formal group
+
+以 Tate 形式群指数在同权内处理所有除法，固定驯水平的真正单权尖点形式逐项恢复测度。读到指标 $K$ 取 $J=2\lfloor\sqrt{pqK/a}\rfloor$，最大权 $J+2v_p(J!)+6m+5$ 即足够，保模 $p^m$ 全精度。由逆坐标的等距性与有限区间 Vandermonde 行列式为单位消去取整到 $p$ 幂的代价。[完整证明](results/R2521-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md)。
