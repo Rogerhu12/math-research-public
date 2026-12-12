@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2643（The totally positive cyclotomic integer of the cubed conductor and three integral correlation moments deciding first wild nonvanishing）**。$x=-J^2 c_\eta c_{\eta^{-1}}/p^3$ 为全正实圆分整数，唯一 $p$ 素整数赋值 $2\lambda_p$，第一层消失等价于 $(2-\zeta_p-\zeta_p^{-1})^2\mid x$。真有理相关 $z_j$ 同一模 $p$ 行内差全被 $p^3$ 除。所得整坐标前三个二项式矩中有非零模 $p$ 恰判原第一层非零。[完整证明](results/R2643-the-totally-positive-cyclotomic-integer-of-the-cubed-conductor-and-three-integral-correlation-moments-deciding-first-wild-nonvanishing.md)。
+
 - **R2642（All nonidentity shifts in arbitrarily large cubic radical extensions vanish for one fixed rank-at-least-two Fermat curve）**。固定秩至少二 Fermat 曲线和独立三次方向。每个 $t$ 的正上密度 $p$，$C_6(p)\times C_3^t$ 所有非平凡扭解析秩零、全 $\mathrm{Sel}_3$ 及 $K$ 上研究主 Selmer 零。以双向三次符号编程下降矩阵。固定无限三次塔点群不增，$\ell\ne3$ 的通常可除部分来自底层。[完整证明](results/R2642-all-nonidentity-shifts-in-arbitrarily-large-cubic-radical-extensions-vanish-for-one-fixed-rank-at-least-two-fermat-curve.md)。
 
 - **R2641（The entire original truncation in the group cohomology of one finite orbit quotient）**。三生成域的真轨道有限余群 $J$，回收原 $T_m=\Sha[p^m]$。置 $a=\min(m,t_p/2)$，单槽 $J^G=O/p^a$，$H^1(G,J)\simeq O/p^a\oplus (T_m\otimes O)$，兼给各高次同调。真实惯性范数恰为原点严格线，且由实际轨道的第一导数生成其指数 $p^a$ 子线。[完整证明](results/R2641-the-entire-original-truncation-in-the-group-cohomology-of-one-finite-orbit-quotient.md)。
