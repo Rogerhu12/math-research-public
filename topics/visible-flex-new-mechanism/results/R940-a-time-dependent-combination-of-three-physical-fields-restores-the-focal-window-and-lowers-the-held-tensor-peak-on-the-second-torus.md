@@ -136,3 +136,19 @@ The selected quarter-amplitude all-knot XYZ field has its own continuous geometr
 Four rational moving-foot violations exclude the 66-knot physical change selected by the knot graph from the required rolling radius. The largest supported ratio exceeds $1.0062867943$ even with the attained lower bound for $D_0$; the floating maxima at the upper working radius were $1.00648596,0.99382646,1.00643054$. Its endpoint witnesses still give $>0.307816533653D_0,0.580653354703D_0$ and unmarked separation $>0.189415532827$. The rational witness records are in run 48932243347, artifact 16598549425, SHA-256 `2e4db4cfcf89768131e1efb5d2aab38afbedc1236722f0cc25483b9567bcdc01`.
 
 On the independently retained endpoint-released world with its 17 material disks, directed registered tangents at terminal labels $(0.0128524590164,0.8325970149254)$ and $(0.6428297872340,0.3059056603774)$ force a relative error $>0.819807590661$ against its own first metric and $>0.320618692459$ against every static metric at the same material labels. The second conclusion uses the first label's comparison with the initial tangent. A genuine world step on this registration, the full second computed direction, subsequently reduced the sampled first-metric side pair from $(0.485208771035,0.840133254667)$ to $(0.479476730999,0.823494954281)$ and passed the retained contact and directed endpoint checks. Its separate moving-foot and whole-slab test uses its own initial diameter. The world coefficients and the two directed tangent certificates are in run 48929989780, artifact 16598532075, SHA-256 `a03540b51c3b3c8900a7c6251ce68ba963676c5e5133296f5befb3c5ed68c8ff`.
+
+### A projective change with a certified rolling radius
+
+Let $F(M)$ be a closed embedded surface of reach at least $r$. Translate the origin into any convenient frame and let $H_c(x)=x/w_x$, where $w_x=1+c\cdot x>0$ on a convex set containing the surface. Write $A_x=I+xc^\top$. For $d=y-x$ one has
+\[
+ H_c(y)-H_c(x)=A_x^{-1}d/w_y,\qquad
+ n'_x=A_x^\top n_x/|A_x^\top n_x|.
+\]
+Indeed $A_x^{-1}=I-xc^\top/w_x$, and $DH_c(x)=A_x^{-1}/w_x$. This map is injective since its inverse is $H_{-c}$. For the two ordered signs the transformed absolute normal-chord numerator is therefore $|n_x\cdot d|/(w_y|A_x^\top n_x|)$. Put $a_x=|x||c|$ and $s_x=(\sqrt{4w_x+a_x^2}+a_x)/2$. The singular values of $A_x$ are $s_x,1,w_x/s_x$, including the collinear case by continuity. The formula follows from its determinant and the trace of $A_x^\top A_x$ on the plane spanned by $x,c$. The squared new chord is at least $|d|^2/(w_y^2s_x^2)$ and $|A_x^\top n_x|\ge w_x/s_x$. The two-point reach criterion gives
+\[
+ \operatorname{reach}(H_c(F(M)))\ \ge\
+ \frac{r}{(\max_y w_y)\max_x(s_x^3/w_x)} .
+\]
+Both maxima can be taken on a finite list of vertices containing the surface in its convex hull. The first function is affine. For the second, $(u,v)\mapsto u^3/v$ is convex for $u\ge0,v>0$ and nondecreasing in $u$. Substitution of $u=\|I+xc^\top\|_{\rm op}$ and $v=w_x$ gives a convex function of $x$. Multiplying the changed surface by the product of the two finite maxima preserves the original radius bound. The product varies continuously with a finite control net and $c$. It is exactly one when $c=0$. These facts apply to positive spline bases and to positive time interpolation at each physical time.
+
+This operation generally changes the conformal class. If $T$ is a material tangent vector in the old frame, its new value before the scaling is $T/w_x-(c\cdot T)x/w_x^2$. The physical $2\times2$ Gram matrix follows from these two transformed rows. A comparison tensor chosen during fitting must be held fixed when comparing the parent and the physically changed world. The two signed registered landmarks and the unmarked chord must be priced on the changed terminal geometry.
