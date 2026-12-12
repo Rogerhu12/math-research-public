@@ -70,3 +70,13 @@ Every \(C_t\) has total turn at most \(.8k<\pi\). The meridian \(\beta_t=(x_t,z_
 With \(R_*=.31<1/k\), the center of either tangent ball at \((s_1,y_1)\) has horizontal offset \(a_1=x_t(y_1)\pm R_* z_t'(y_1)\) and height \(z_t(y_1)\mp R_*x_t'(y_1)\). At a second arbitrary point put \(a_2=x_t(y_2)\). Both offsets satisfy the planar inequality. It bounds the world distance from the ball center to that second point below by the planar distance from \(\beta_t(y_1)\pm R_*(z_t',-x_t')(y_1)\) to \(\beta_t(y_2)\). Apply the inequality on the meridian itself with offsets \(\pm R_*,0\), choosing the orientation of the inward normal consistently. The result is at least \(R_*\) for both signs. It includes all pairs across the two shoulders and across the central face. Infinitesimal limits give both focal signs.
 
 The [same certificate](../scripts/r940_certify_the_full_terminal_flat_Hu_face_and_both_adjacent_shoulders_from_a_prescribed_height.js) encloses the actual initial section on 1,800 transverse cells. Its 1-ppm bound is \(9.9172428792\,10^{-7}\), and \(R/R_*<0.871803226\). The test concerns the displayed moving domain. Its contact with the exterior of that domain is still required in any closed completion.
+
+### Continuous attachment to the explicit terminal shoulder
+
+On that same fixed .0589 material width, the moving strip can reach the explicit terminal position from the first part. Carry out the original opening on the first half of time and then set \(H_\lambda=\lambda H\), \(0\le\lambda\le1\), rebuilding both components of \(P\) by the displayed integrals. At \(\lambda=0\) these integrals give the plane reached by the opening. The true initial surface, the nonconstant opening and the curved terminal shoulders therefore belong to a single continuous movie on the common material strip.
+
+In the curvature integral the numerator before taking its absolute value is
+\[
+ JJ''+\lambda^2\{\det\nabla^2_g H-JJ''|dH|_g^2\}.
+\]
+Its magnitude is bounded on each full cell by the greater of the two endpoint magnitudes. All denominators are bounded with the whole interval \(\lambda\in[0,1]\). The longitudinal derivatives used for the focal and chord estimates include this same amplitude. The directed test uses 800 transverse cells and 32 trace intervals and covers all amplitudes in one pass. It gives spectral error \(<.997\) ppm and ordered-contact ratio \(<.591\) on the second half of time. Combined with the actual opening, the full movie has spectral error \(<.997\) ppm and every within-strip signed ratio \(<.872\) for the stated \(R\). The wider .069 terminal region has its separate final-time certificate above.
