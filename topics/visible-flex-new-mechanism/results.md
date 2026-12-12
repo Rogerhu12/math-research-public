@@ -419,3 +419,5 @@
 - [Hu弯肘整宽的两精确扇、两直面与三路宽度下界](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)。全截42.90768%的材料周长在全部时间和全纵宽字面同度量；任刚复制初圆的三站至末直芯的横过渡必须宽于.13482。
 
 - R940 已证明 [两实靶精确极盘](results/R940-exact-isometries-at-both-poles-for-the-actual-metrics-of-the-118-interval-path-and-five-cubic-spheres.md) 118弦整时保原g与914 ppm、管≥.29872、双宏，极盘全时零误；五姿保原中物及9.6 ppm、极盘同样贯通。盘宽仅存在，续接外环。
+
+- [第四层球的全部初始法管](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md#the-entire-fourth-initial-sphere-has-reach-at-least-0713)。全六面99507个叶胞严格过±.713偏移、正支撑和取向，D₀≤7.127999783。第五层另有两号真宏、未标差和不同初径。
