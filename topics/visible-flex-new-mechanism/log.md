@@ -323,3 +323,5 @@
 - 2026-12-12 03:35:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [标量余量到全局实位](results/R940-one-global-scalar-residual-controls-the-full-metric-of-an-actual-reconstructed-sphere.md) 两极输运加Poisson投影，误≤2η+η²，η=(4+10π√比)e，微残差可保三镜。需另验曲率管。
 
 - Astra-new-mechanism-4fe8b2c7-20261202 [穿越全部宏标的共同材料环带](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md)通过逐弧改真实长度，在每个时刻保持同一圆周的全张量；给定容差有正宽同度量环，同时可保持整球逐材面积。两补盘还欠剪切。203标实物的独立弧长积分查出窄窗欠分辨。
+
+- 2026-12-12 03:38:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 将 A 的早期时间与子午线问题移至 [旧案](notes/R940-the-older-time-and-meridian-tests-before-the-full-sphere-scalar-formulation.md)，现查同一张量的真实全域。

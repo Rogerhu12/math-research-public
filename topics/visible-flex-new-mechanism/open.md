@@ -16,17 +16,11 @@
 
 [五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。
 
-[固定同一中盘的真实径向九阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-actual-first-span-cauchy-recurrence-on-the-two-noncentral-disks) 首跨1/16谱≤1.55e−11，1/8焦1.09756，紧支回接过焦。改中盘高阶喷。 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
-
-[调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。 [五实盘共选十一阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#successive-projection-of-the-five-first-spans-with-a-full-return-to-their-original-caps) 带宽1/16谱1.12e−13、内焦.97572，回接焦1.06907。独立缩短二阶导数的回接。
-
-物理三次与邻时细分的旧数值见下方时钟记录。
+[早期时间喷、径向喷、三次离网及子午线问题](notes/R940-the-older-time-and-meridian-tests-before-the-full-sphere-scalar-formulation.md)。
 
 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。
 
-[独读原中心的端点延续](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-direct-reference-read-for-the-enlarged-physical-end-contacts) 253时焦.994615、谱.00250691，终时峰未降。 [原度量下十八到二十六次](<notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#raising-the-actual-cartesian-motion-from-degree-eighteen-to-degree-twenty-six>) 365时谱.00191622、焦1.00824；另729时谱.00192165、焦1.010082，需修肩。
-
-[固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。 [五姿加两独立实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#inserting-two-physical-disks-on-the-near-side-of-the-five-position-clock) 九姿先锁中心谱.006008再放开到.002395，新4号腰焦1.07458。 [中盘与真速度联解](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-moving-middle-disk-linked-to-its-odd-velocity-and-a-nonzero-physical-excursion) 归一一阶谱.02569→.02233。走.014真盘误.00033051、焦.98738，远姿两盘误≤.000530、三盘焦.99345。加二阶。
+正宽回接要同时检查内带谱和外带焦。
 
 [前序构造、障碍和各个真实输入](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)。整时直弦、面积族和五姿联解是不同的物形，不拼用证书。
 
@@ -36,7 +30,7 @@
 
 [旧正三次、九段联解、角极限和正定恢复问题](notes/R940-earlier-questions-on-the-physical-clocks-before-the-five-disk-enclosure.md)。
 
-[五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。 [联解改用腰内标记](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-moving-marked-point-from-the-best-sampled-interior-sign-orbit) 末标v=.008207增.000131，独谱.00045209劣于父.00039133；续放共同尺度。 [共同尺度及非线性改步](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonlinear-correction-of-the-three-relative-metric-entries-with-a-common-spatial-scale) 独网谱.00022708，内焦.98450但真腰1.06830。已在全腰保留边节点。
+同一角频提升要从旧物重放全部两喷。
 
 改变角模必须同验腰线二喷、整肩、极限两向度量与同刻材料签。
 
