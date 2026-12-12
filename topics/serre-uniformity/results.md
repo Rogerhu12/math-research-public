@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-hyperelliptic-reduction-of-the-original-quartics-at-ramified-cartan-primes**](results/R2119-hyperelliptic-reduction-of-the-original-quartics-at-ramified-cartan-primes.md) 已证明。对原 p 图及全部 2p 图有理三维极化，实际符号域分歧素数 q>3 在 q≡1 mod 4 或 q>2p 时一律给潜在好超椭圆约化，非二粘合只需 q>p。所有 28 对接触同时落到互异魏尔斯特拉斯点对，因而排除全部超拐。2p 图有理接触二次域判别式含上述全部素数。
+
 - [**R2119-opposite-inertia-on-the-two-rational-bitangent-contacts-with-and-without-two-gluing**](results/R2119-opposite-inertia-on-the-two-rational-bitangent-contacts-with-and-without-two-gluing.md) 已证明。在实际 Cartan 域分歧 q>3 且图三维簇特殊纤维不可分解时，非二粘合 p 图的唯一有理双切接触二次代数在 q 不分歧，2p 图的必分歧。并精确标出全部四条惯性不变双切中哪一条的两个接触点分别固定。用对称 theta 线丛在八个固定二挠点上的作用算出。
 
 - [**R2119-the-exact-normal-closure-of-pole-inertia-in-the-entire-torsion-field**](results/R2119-the-exact-normal-closure-of-pole-inertia-in-the-entire-torsion-field.md) 已证明。真极点 q 的 pro-p 惯性 p^a 次幂在全部分点域的正规闭包恰为纯 p 位 SL₂ 主核 U_p(s+a) 与一个纯 q 位因子的直积，s 是极点阶的 p 赋值。给出同时约束所有 q 上位分歧指数的最大正规子域。特别不能用任意其他挠层抵消浅极点在第二层的贡献。
