@@ -126,3 +126,16 @@ There is also a sharp minimax characterization for this finite test. Let \(r_*=\
                                (r_*-\varepsilon)/(1-r_*\varepsilon).
 \]
 The lower estimate is the odd-winding inequality on each essential circle; the transverse construction gives the upper estimate by taking \(\varepsilon'\uparrow\varepsilon\). It removes this specific obstruction. Constructing a position with a common metric still requires solving the full physical equations.
+
+### A certified material passage on the joint terminal sphere
+
+The circle and the admissible transverse interval belong to the same returned physical terminal normal. Use the azimuth of the directed winding calculation about its previously specified center. On
+\[
+ .18-2^{-16}\le r_{\rm mat}\le .18+2^{-16},\qquad
+ \left|\phi-2\pi\,156/512\right|\le 2^{-13},
+\]
+four radial bands and eight angular intervals per band give \(|a|/|b|<.198599025665\) everywhere, with \(b\ne0\). The sampled central value .17041075 was used only to choose the direction. The bound on the rectangle comes from evaluating the actual tensor and normal differential with 160-bit ball arithmetic. A small change of the transverse arc within this open passage avoids every member of a prescribed finite marked set.
+
+Take \(\varepsilon'=1/(2\,000\,000)\) in the compact chart above. The pointwise shear required along the transverse arc is below .198598545386. The strict margin permits a smooth global inverse chart with \(\|\mu\|_\infty<.198598546\) whose shear defeats the strict one-ppm winding test on every essential circle of the entire annulus. The directed lower bound >.08009628465 for at least one material distortion on each essential circle still applies. Both bounds concern the cost of opening this single normal test. The chart preserves the old spatial image and the chosen marks. No full metric residual was used in deriving either bound.
+
+The runnable input and source are listed under `20261212-certify-a-crossing-band-for-the-integrable-registering-shear-of-the-joint-sphere.json`. Run 48922814178, artifact 16594701540, ZIP SHA-256 `1c8b4e3e4c5fb832add4c9bc72fa40d9e53a9ddcfa511510580f0e0c2ed7efc1`.
