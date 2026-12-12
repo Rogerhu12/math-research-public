@@ -9,7 +9,7 @@ permissions:
 jobs:
   prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 110
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -40,7 +40,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Certify real image modifications at the three exact plane systems
+      - name: Recover exact space and time coefficients at every registered physical plane
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -56,77 +56,270 @@ jobs:
               Path(n).write_text(''.join(l[10:] if l.startswith(' '*10) else l for l in a.splitlines(keepends=True)))
           assert hashlib.sha256(Path('witness/convex-hull-witness.json').read_bytes()).hexdigest()=='1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6'
           PY
-          cat > register.py <<'REGISTER'
-          """Exactly metric-normalize each complete tangent plane at the registered finite contact systems."""
+          cat > timeplanes.py <<'TIMEPLANES'
+          """Verified all-time metric and ambient point separation from rational degree and angular sampling."""
+          from pathlib import Path
+          from fractions import Fraction as Q
+          import json,hashlib,math,sys
+          from itertools import combinations
+          from flint import arb,arb_mat,ctx
+          def ex(x):
+              p,q=float(x).as_integer_ratio();return arb(p)/q
+          def aq(z):return arb(z.numerator)/z.denominator
+          def up(a):return math.nextafter(float(a.upper()),math.inf)
+          def dn(a):return math.nextafter(float(a.lower()),-math.inf)
+          def qa(a):return Q.from_float(float(a))
+          
+          class Card:
+              def __init__(self,nodes):
+                  self.z=list(map(ex,nodes));n=len(nodes)
+                  self.w=[arb(((-1)**i)*(1 if i in (0,n-1) else 2))/2 for i in range(n)]
+                  self.scale=arb(self.w[0])
+                  for a in self.z[1:]:self.scale*=self.z[0]-a
+                  self.w=[a/self.scale for a in self.w]
+              def __call__(self,t):
+                  p=[arb(1)]
+                  for a in self.z:p.append(p[-1]*(t-a))
+                  r=arb(1);out=[]
+                  for k in reversed(range(len(self.z))):
+                      out.append(self.w[k]*p[k]*r);r*=t-self.z[k]
+                  return out[::-1]
+          def weights(bank,s,t,wt,ca,cb):
+              cuts=[arb(0),arb(1)/4,arb(3)/4,arb(1)];z=(t-cuts[s])/(cuts[s+1]-cuts[s])
+              w=[wt[s][k]*math.comb(25,k)*z**k*(1-z)**(25-k) for k in range(26)]
+              u=ca(t);v=cb(t);a,b,c=sum(w),sum(u),sum(v)
+              return [j*(b*c) for j in w]+[j*(a*c) for j in u]+[j*(a*b) for j in v],a*b*c
+          def dot(a,b):return sum(x*y for x,y in zip(a,b))
+          def extrema(l,h,c):
+              a,b=qa(l),qa(h)
+              m=(a+b)/2;w=(b-a)/2/(1-c)
+              return m-w,m+w
+          
+          def main(part):
+              ctx.prec=320;data=json.loads(Path('plane-time.json').read_text());labels=data['labels'];groups=data['groups'];np=len(labels)
+              pairs=list(combinations(range(np),2));wt=[list(map(ex,row)) for row in data['wt']]
+              ca,cb=Card(data['ta']),Card(data['tb'])
+              degree=25+len(ca.z)-1+len(cb.z)-1;n=8*degree;cs=Q(11*degree,7*n);cm=2*cs
+              jets=[arb_mat([[arb(x) for x in v] for v in data['old'][s]+data['a']+data['b']]) for s in range(3)]
+              z,g=weights(None,0,arb(0),wt,ca,cb);p0=arb_mat([z])*jets[0];frames=[]
+              for j in range(np):
+                  x=[p0[0,9*j+3+k]/g for k in range(3)];y=[p0[0,9*j+6+k]/g for k in range(3)]
+                  a,b,c=dot(x,x),dot(x,y),dot(y,y);frames.append((1/a.sqrt(),b/a,1/(c-b*b/a).sqrt()))
+              allrows=[];s=part//2;half=part%2;cuts=[Q(0),Q(1,4),Q(3,4),Q(1)]
+              omega=[(1-(arb.pi()*k/n).cos())/2 if 0<k<n else arb(int(k==n)) for k in range(n+1)]
+              for block in range(4*half,4*half+4):
+                  l=cuts[s]+(cuts[s+1]-cuts[s])*block/8;r=l+(cuts[s+1]-cuts[s])/8
+                  ds=[math.inf,-math.inf];rr=[0.]*np;bounds=[[math.inf,-math.inf] for _ in pairs]
+                  for off in range(0,n+1,32):
+                      ts=[aq(l)+aq(r-l)*a for a in omega[off:off+32]];batch=[weights(None,s,t,wt,ca,cb) for t in ts]
+                      Y=arb_mat([u for u,v in batch])*jets[s]
+                      for row,(u,d) in enumerate(batch):
+                          ds=[min(ds[0],dn(d)),max(ds[1],up(d))];pp=[]
+                          for j,(wi,k,hi) in enumerate(frames):
+                              pp.append([Y[row,9*j+a] for a in range(3)])
+                              dx=[Y[row,9*j+3+a] for a in range(3)];dy=[Y[row,9*j+6+a] for a in range(3)]
+                              u=[wi*a for a in dx];v=[hi*(a-k*b) for a,b in zip(dy,dx)]
+                              x=dot(u,u)-d*d;y=dot(u,v);z=dot(v,v)-d*d
+                              er=abs((x+z)/2)+(((x-z)/2)**2+y*y).sqrt();rr[j]=max(rr[j],up(er))
+                          for k,(i,j) in enumerate(pairs):
+                              d0=[a-b for a,b in zip(pp[i],pp[j])];v=dot(d0,d0)
+                              bounds[k]=[min(bounds[k][0],dn(v)),max(bounds[k][1],up(v))]
+                  dl,du=extrema(*ds,cs);assert dl>0
+                  err=[up(aq(qa(v)/(1-cm)/dl**2)) for v in rr]
+                  dst=[]
+                  for a,b in bounds:
+                      el,eh=extrema(a,b,cm);dst.append(dn(aq(max(Q(0),el)/du**2).sqrt()))
+                  allrows.append(dict(s=s,block=block,degree=degree,n=n,err=err,sep=dst))
+                  print('PLANE_CLOCK',s,block,max(err),min(dst,default=1.),flush=True)
+              p=Path('plane-clock-%d.json'%part);p.write_text(json.dumps(allrows,allow_nan=False,separators=(',',':')))
+          if __name__=='__main__':main(int(sys.argv[1]))
+          
+          TIMEPLANES
+          cat > staticplanes.py <<'STATICPLANES'
+          """Material-plane positions and tangent coefficients of the exact rational R2151 time movie."""
           from pathlib import Path
           import hashlib,json
-          from flint import arb,ctx
-          import price as P
+          import numpy as np
+          from flint import arb,arb_mat,ctx
           import contactbase as E
+          import price as P
           import fixed_local as S
           
-          def label(t,p,sets,base):
-              x,q,u,v,sign=p
-              def axes(t,z):
-                  out=[]
-                  for U,V in [(1.,0.),(0.,1.)]:
-                      v=E.jet_old(t,x,q,U,V)
-                      out.append([sum(r) for r in zip(v,*[E.jet_series(h,x,q,U,V) for h in z[:3]])])
-                  return out
-              def gram(a):return [E.dot(a[0],a[0]),E.dot(a[0],a[1]),E.dot(a[1],a[1])]
-              e,f,g=gram(axes(0.,base));a,b,c=gram(axes(t,sets));d=g-f*f/e;assert e>0 and d>0
-              h=a-e;j=b-f;k=c-g;p=f/e
-              h,j,k=h/e,(j-p*h)/(e*d).sqrt(),(k-2*p*j+p*p*h)/d
-              tr=(h+k)/2;sp=(((h-k)/2)**2+j*j).sqrt()
-              lo=tr-sp;hi=tr+sp
-              dev=abs(tr)+sp
-              change=1/(1-dev).sqrt()-1
-              assert change.rad()<arb('1e-22') and dev.rad()<arb('1e-22')
-              print('FRAME_AT',t,x,q,u,v,sign,str(lo),str(hi),str(change),flush=True)
-              return [x,q,str(lo),str(hi),str(change),float(change.upper())+1e-22]
-          def position(t,p,sets):
-              import inspect
-              if not hasattr(E,'pos_old'):
-                  funcs=[('jet_old','total+=ex(u)*d*ang+ex(v)*p*der','total+=p*ang'),('jet_series','y+=ex(u)*(2/X)*dot(c,D)*a+ex(v)*dot(c,T)*b','y+=dot(c,T)*a')]
-                  for fn,before,after in funcs:
-                      src=inspect.getsource(getattr(E,fn));assert src.count(before)==1
-                      exec(src.replace('def '+fn,'def '+fn.replace('jet_','pos_')).replace(before,after),vars(E))
-              x,q=p
-              old=E.pos_old(t,x,q,0.,0.)
-              return [sum(v) for v in zip(old,*[E.pos_series(w,x,q,0.,0.) for w in sets[:3]])]
-          def main():
-              ctx.prec=320
-              doc=json.loads(Path('witness/convex-hull-witness.json').read_text())
-              ts=[0.]+[c['time'] for c in doc];cfg,bases,zs=P.model();sets=E.exact_coefficients(ts,cfg,bases,zs)
+          def raw(s,c,labels):
               out=[]
-              for it,c in enumerate(doc,1):
-                  t=c['time'];lab=sorted(set(tuple(p[:2]) for p in c['contacts']))
-                  pp=[position(t,p,sets[it]) for p in lab]
-                  rr=[label(t,p,sets[it],sets[0]) for p in c['contacts']]
-                  m=arb(1)
-                  while m/2>max(r[-1] for r in rr):m/=2
-                  sep=arb(1)
-                  for k,p in enumerate(pp):
-                      for q in pp[k+1:]:
-                          z=[a-b for a,b in zip(p,q)];d=E.dot(z,z).sqrt()
-                          assert d>0
-                          if d<sep:sep=d
-                  rho=arb(1)/32
-                  while not 3*rho<sep:rho/=2
-                  b=17*m/rho;L=2*m;Emax=arb('1.01')*m*rho;r=arb('.3308')
-                  reach=r*(1-L)**2/(1+L+r*b)
-                  eta=((1+arb('.869e-6'))*(1+L)**2-1)*int(1e6)
-                  rec=dict(time=t,unique=lab,earliest_gap=str(sep),stage_bound=str(m),radius=str(rho),displacement=str(Emax),L=str(L),H=str(b),tube=str(reach),metric_ppm=str(eta),positions=[[str(x) for x in p] for p in pp])
-                  out.append(rec)
-                  print('PHYSICAL_PATCH',t,len(lab),str(sep),str(m),str(rho),str(Emax),str(b),str(reach),str(eta),flush=True)
-              p=Path('physical-register.json');p.write_text(json.dumps(out,allow_nan=False))
-              print('PHYSICAL_PATCH_SHA',hashlib.sha256(p.read_bytes()).hexdigest())
+              for x,phi in labels:
+                  j=int(np.clip(np.searchsorted(S.xk,x,side='right')-1,0,len(S.xk)-2))
+                  h=E.ex(S.xk[j+1])-E.ex(S.xk[j]);v=(E.ex(x)-E.ex(S.xk[j]))/h
+                  b1,b2=map(E.ex,S.seam)
+                  def coef(k,d,m,ax):
+                      if k<len(S.xk)-1:return E.ex(S.U0[s,c,k,d,m,ax])
+                      a=[E.ex(S.V0[s,c,-1,i,m,ax]) for i in range(3)]
+                      return (a[0],b1*a[1],b1*b1*a[2]+b2*a[1])[d]
+                  vv=[[arb(0) for ax in range(3)] for k in range(3)]
+                  for ax in range(3):
+                      for m in range(int(ax!=2),26,2):
+                          a,ad,add=[coef(j,i,m,ax) for i in range(3)];z,zd,zdd=[coef(j+1,i,m,ax) for i in range(3)]
+                          y=h*ad;e=h*h*add/2;i=z-a-y-e;k=h*zd-y-2*e;l=h*h*zdd/2-e
+                          w=(a,y,e,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l)
+                          p=sum(g*v**k for k,g in enumerate(w));d=sum(k*g*v**(k-1) for k,g in enumerate(w) if k)/h
+                          arg=E.ex(phi)*m;f=arg.sin() if ax==1 else arg.cos();df=m*(arg.cos() if ax==1 else -arg.sin())
+                          for k,q in enumerate((p*f,d*f,p*df)):vv[k][ax]+=q
+                  out.extend(a for row in vv for a in row)
+              return out
+          
+          def spec(group,base,state,labels):
+              D,M,K=group;U,t,mode=state
+              mats=[E.repaired(l,D,K,m) for m,l in enumerate(base)]
+              pol=[]
+              for x,q in labels:
+                  z=2*E.ex(x)/E.ex(S.X)-1;T=[arb(1),z];dT=[arb(0),arb(1)]
+                  for j in range(2,D+1):T.append(2*z*T[-1]-T[-2]);dT.append(2*T[-2]+2*z*dT[-1]-dT[-2])
+                  pol.append((T,[v*2/E.ex(S.X) for v in dT],E.ex(q)))
+              out=[[arb(0) for j in range(9*len(labels))] for i in range(len(U))];off=0
+              for ax in range(3):
+                  for m in range(int(ax!=2),M+1,2):
+                      A=mats[m];n=A.ncols();basis=[]
+                      for T,dT,q in pol:
+                          v=m*q;f=v.sin() if ax==1 else v.cos();g=m*(v.cos() if ax==1 else -v.sin())
+                          basis.extend([[f*a for a in T],[f*a for a in dT],[g*a for a in T]])
+                      Y=E.amat(U[:,off:off+n])*(A.transpose()*arb_mat(basis).transpose());off+=n
+                      for i in range(len(U)):
+                          for j in range(3*len(labels)):out[i][3*j+ax]+=Y[i,j]
+              assert off==U.shape[1]
+              return out
+          
+          def main():
+              ctx.prec=384
+              doc=json.loads(Path('witness/convex-hull-witness.json').read_text())
+              labels=sorted({tuple(p[:2]) for case in doc for p in case['contacts']})
+              assert len(labels)<=12 and all(0<=x<=S.X for x,q in labels)
+              groups=[sorted({labels.index(tuple(p[:2])) for p in case['contacts']}) for case in doc];cfg,bases,zs=P.model()
+              old=[[raw(s,c,labels) for c in range(26)] for s in range(3)]
+              ad=[spec(g,b,z,labels) for g,b,z in zip(cfg,bases,zs)]
+              assert len(ad[0])==1 and len(ad[0])+len(ad[1])==len(zs[0][1]) and np.array_equal(zs[0][1],zs[1][1])
+              enc=lambda rows:[[str(x) for x in row] for row in rows]
+              data=dict(labels=labels,times=[c['time'] for c in doc],groups=groups,wt=S.wt.tolist(),ta=zs[0][1].tolist(),tb=zs[2][1].tolist(),old=[enc(a) for a in old],a=enc(ad[0]+ad[1]),b=enc(ad[2]))
+              from timeplanes import Card,weights
+              ca,cb=Card(data['ta']),Card(data['tb']);wt=[list(map(E.ex,w)) for w in data['wt']]
+              times=[0.]+data['times'];checks=E.exact_coefficients(times,cfg,bases,zs)
+              for it,t in enumerate(times):
+                  s=0 if t<=.25 else (1 if t<=.75 else 2)
+                  a,den=weights(None,s,E.ex(t),wt,ca,cb)
+                  calc=arb_mat([a])*arb_mat(old[s]+ad[0]+ad[1]+ad[2])
+                  for j,(x,q) in enumerate(labels):
+                      for h,(u,v) in enumerate(((1.,0.),(0.,1.))):
+                          base=E.jet_old(t,x,q,u,v)
+                          vv=[sum(c) for c in zip(base,*[E.jet_series(w,x,q,u,v) for w in checks[it][:3]])]
+                          assert all(abs(calc[0,j*9+(h+1)*3+c]/den-vv[c])<arb('1e-60') for c in range(3)),(t,j,h)
+              p=Path('plane-time.json');p.write_text(json.dumps(data,separators=(',',':'),allow_nan=False))
+              print('PLANE_TIME_DATA',labels,groups,len(data['ta']),len(data['tb']),hashlib.sha256(p.read_bytes()).hexdigest())
           if __name__=='__main__':main()
-          REGISTER
+          STATICPLANES
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u register.py
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2
+          python -u staticplanes.py
       - uses: actions/upload-artifact@v4
         with:
-          name: physical-full-contact-planes
-          path: ${{ runner.temp }}/data/physical-register.json
+          name: static-plane-time
+          path: |
+            ${{ runner.temp }}/data/timeplanes.py
+            ${{ runner.temp }}/data/staticplanes.py
+            ${{ runner.temp }}/data/plane-time.json
+  science:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          name: static-plane-time
+          path: ${{ runner.temp }}/data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Enclose physical point separations and the fixed metric throughout each time slab
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check python-flint==0.8.0
+          python -u timeplanes.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plane-time-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/plane-clock-*.json
+  summary:
+    needs: science
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/download-artifact@v4
+        with:
+          name: static-plane-time
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: plane-time-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconcile the whole-time physical correctors for each registered group and the union
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check python-flint==0.8.0
+          python - <<'SUMMARY'
+          from pathlib import Path
+          import json,hashlib,math
+          from itertools import combinations
+          from flint import arb,ctx
+          ctx.prec=240
+          def ex(x):
+              a,b=float(x).as_integer_ratio();return arb(a)/b
+          p=Path('plane-time.json');doc=json.loads(p.read_text());files=sorted(Path('.').glob('plane-clock-*.json'));assert len(files)==6
+          v=[r for p in files for r in json.loads(p.read_text())]
+          assert len(v)==24 and {(r['s'],r['block']) for r in v}=={(s,b) for s in range(3) for b in range(8)}
+          N=len(doc['labels']);pairs=list(combinations(range(N),2))
+          print('JOINT_CLOCK_NODES',v[0]['n'],v[0]['degree'],N)
+          for group,ix in enumerate(doc['groups']+[list(range(N))]):
+              er=max(r['err'][j] for j in ix for r in v)
+              slope=1/(1-ex(er)).sqrt()-1;m=arb(1)
+              while m/2>slope:m/=2
+              sep=min([1.]+[r['sep'][i] for i,(a,b) in enumerate(pairs) if a in ix and b in ix for r in v])
+              if sep<=0:
+                  print('MOVING_PLANE_UNRESOLVED',group,ix,er);continue
+              rho=arb(1)/32
+              while not 3*rho<ex(sep):rho/=2
+              L=2*m;H=17*m/rho;r=arb('.3308')
+              reach=r*(1-L)**2/(1+L+r*H);eta=((1+arb('.869e-6'))*(1+L)**2-1)*10**6
+              print('MOVING_PLANES',group,ix,er,sep,str(m),str(rho),str(reach),str(eta),flush=True)
+          print('PLANE_TIME_SHA',hashlib.sha256(b''.join(p.read_bytes() for p in files)).hexdigest(),hashlib.sha256(Path('plane-time.json').read_bytes()).hexdigest())
+          SUMMARY
