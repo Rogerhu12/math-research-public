@@ -405,7 +405,7 @@
 
 [Hu 完整闭球的两端圆盖、全时滚珠和统一谱界](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)给同一连续物理运动的全时 reach ≥.270259、初径 <2.641370409、静度量谱误 <.155300、双签材标 >.30148835D₀、无标 >.10954352D₀。此物终弯率为初值的 .584 倍。独立的变直纹背片末环仍需修焦。
 
-另有[两积分恒定的 Hu 闭球](results/R940-one-closed-rolling-Hu-motion-with-both-endpoint-displacements-preserves-area-and-integrated-mean-curvature-on-every-longitudinal-slice.md)，真面积与总平均曲率在整纵向环切片上逐片守恒，全时共同谱误 <.348546，双签 >.30125562D₀、无标 >.07778588D₀，完整管 ≥.270259。
+[Hu 整闭球的四个恒定积分](results/R940-one-closed-rolling-Hu-motion-with-both-endpoint-displacements-preserves-area-and-integrated-mean-curvature-on-every-longitudinal-slice.md)保同一面积、总平均曲率及正负 Gauss 总量，整管 ≥.270259。两签 >.30098526D₀、无标 >.07751552D₀；静谱误 <.348546。较小谱界 .155300 的缩放物由总面积迫任配准误差 >.07681343。
 
 - R940 已证明 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
 
