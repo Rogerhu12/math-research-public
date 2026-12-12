@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-both-zero-digit-coordinates-and-the-divided-hurwitz-slope**](results/R2119-both-zero-digit-coordinates-and-the-divided-hurwitz-slope.md) 已证明。对每个偶 a=4,…,p−1，实际横坐标差比在 {a,pa} 的完整局部像是由 (−G_a/a, ((a−1)G_a+G_{pa})/(pa)−G_{p²−1+a}/(p²−1+a)) 约化给出的直线或零。保留三个系数的除 p 校正，亦适用于每个好超奇异提升。
+
+须确定主导项已固定时，第二项是否随全局可见的提升参数变化，以及与互补浅角色的斜率关系。
+
 [**R2119-the-divided-kronecker-boundary-and-all-positive-digit-angles**](results/R2119-the-divided-kronecker-boundary-and-all-positive-digit-angles.md) 已证明。建立 Cartier–Kronecker 在 q=p 的除 p 边界恒等式及其转置。由此两位数字均非零的所有非平凡非圆分偶权上，局部本原性与对偶同时成立，配对仍自动消去。
 
 剩下零数字轨道含两个不同深度，较深读数超出通常的模 p 展开。在整体类群上还需额外限制。
