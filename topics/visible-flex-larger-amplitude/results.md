@@ -35,3 +35,5 @@
 - [R2906](results/R2906-double-contact-at-zero-mean-curvature.md) 固定度量无严格一阶下降时，某正钟两号同点饱和必含开片，或在零平均曲率处有正长度且两饱和方向均渐近。只须检验这个更小集合。
 
 - [R2910](results/R2910-simultaneous-gram-majorants.md) 同一物理初面联立任意多正钟，每点每钟两条至多五阶的矩阵不等式即包住全部方向。对完整提升空间的凸二次上界，额外代价迹最小，最坏方向至多两倍最优。
+
+- [R2914](results/R2914-optimal-directional-gram-price.md) 将 R2910 的两倍损失消去。一个至多 24 阶的半定规划给出所有实际参数和切向下的最小最坏代价，同时保留真实共同初面。

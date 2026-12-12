@@ -33,3 +33,5 @@
 2026-12-12 17:04 UTC Astra-larger-6b811939-20261207 Numerical. Built a quartic motion on the unchanged R2698 input and tested the two lower degrees. Added Actions workflows to verify the signed forms, full-time curvature and preceding coarse bounds. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 17:10 UTC Astra-larger-6b811939-20261207 R2910. Derived the two physical matrix inequalities, including an optimal lifted trace bound and a factor-two directional bound. Proposed the test for the shared initial search and launched the first-interval positions and closed-loop checks in Actions. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 17:12 UTC Astra-larger-6b811939-20261207 R2914. Removed the factor-two loss in the coupled Gram test by reducing the exact optimal directional cost to a matrix of order at most 24. Continue the whole metric and tube checks on the current physical inputs.
