@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2758：Superpolynomial normal degrees and alternating groups for small splitting points of CM torsors
-
-CM 惰素幂 $n=p^m$ 的最小小轨道，正规闭包在最大阿贝尔域上的次数超过 $n$ 的任意固定幂。素层在相对密度一的惰素上其群为 $A_p$ 或 $S_p$，相异此类素数在最大可解域上给出线性不交的交错群扩张。[完整证明](results/R2758-superpolynomial-normal-degrees-and-alternating-groups-for-small-splitting-points-of-cm-torsors.md)。
-
 ### R2759：The original tame diagonal from a linear-size window of complete off-diagonal angular products
 
 固定倍数 $C$ 下，只用 $n\le Cq$ 且 $q\nmid n$ 的完整全局角乘积和固定小项可恢复真对角。系数与角读数无关，所有深度共用。[完整证明](results/R2759-the-original-tame-diagonal-from-a-linear-size-window-of-complete-off-diagonal-angular-products.md)。
@@ -43,3 +39,7 @@ CM 惰素幂 $n=p^m$ 的最小小轨道，正规闭包在最大阿贝尔域上�
 ### R2760：The opposite CM orientations on an inert switch read the original single-inert trace index in both Steinberg signs
 
 同一惯素 $q$ 的旧分量周期在奇角上全零，反向 CM 取向的连通环面读数则在两 Steinberg 符号、每个本原角特征上同时给出 $1+\nu_A$ 的精确赋值。[完整证明](results/R2760-the-opposite-cm-orientations-on-an-inert-switch-read-the-original-single-inert-trace-index-in-both-steinberg-signs.md)。
+
+### R2761：The first tame derivative of the global Kato vector is a rational point combination at every prime conductor
+
+任意大 $p$ 和 $m=p^a\mid q-1$ 上真全局 Kato 类首导恰为有理点 $\pm\gamma_p P\operatorname{adj}(H_q)\lambda$ 的 Kummer 类，$\lambda=(N_p/p)\log P^t$。证明扰动奇异定位的整余子式，严格行消指标。所有原导数恰遍历 $p^{h_p+\min v_p\lambda_i}$ 倍有理点子群，定向静默导子上等分布。[完整证明](results/R2761-the-first-tame-derivative-of-the-global-kato-vector-is-a-rational-point-combination-at-every-prime-conductor.md)。
