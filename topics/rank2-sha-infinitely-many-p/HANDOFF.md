@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7784051ceb0ecfd1ed5eb04011b6924730894688
+最近读过的提交：95c069101d87306c51921c75a9d8bff2df6170ea
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2324：All linear isogeny pullbacks on the elliptic square have exactly the order of their visible residues
-
-一切整非退化同源令 $\ell_i=|\det M|/\gcd(\mathrm{row}_i)$，则 $\operatorname{ord}M^*z=p^{e-\min(e,v_p\ell_1,v_p\ell_2)}$，恰为剩余所见阶，最小消类次数 $n^2$。双标记半阿贝尔群中通常类在 WC 群内任意深可除，固定有限支撑的相容根链恰检测通常可除部。[完整证明](results/R2324-all-linear-isogeny-pullbacks-on-the-elliptic-square-have-exactly-the-order-of-their-visible-residues.md)。
-
 ### R2325：The full reduced norm group of a genus-one Brauer class and the exact local order in quadratic fibers
 
 扭 Fourier–Mukai 与局部化给出属一 Brauer 类的约化范数模常数恰由逐点指标整除刻画。数域上通常 Sha 等价于函数域全部元素都是约化范数。模常数的范数商指数恰为通常 Sha 外的阶，非平凡时一族互异二次纤维各给一个满阶独立直和因子。[完整证明](results/R2325-the-full-reduced-norm-group-of-a-genus-one-brauer-class-and-the-exact-local-order-in-quadratic-fibers.md)。
@@ -42,3 +38,7 @@
 ### R2326：Exact ray capitulation of the reflected Selmer classes and its stabilization through the wild tower
 
 射线主化核正是上域单侧调节子亏格模 $p$ 的 $C$ 不变量，一次局部虚单位能在同一 $J$ 全精度提升当且仅当射线类主化。野层主化核最终由固定旧层扩张且范数为零，原整 Selmer 的相容射线类无非零方向在无界层反复主化。[完整证明](results/R2326-exact-ray-capitulation-of-the-reflected-selmer-classes-and-its-stabilization-through-the-wild-tower.md)。
+
+### R2327：The exact second moment of the original theta energy and separation of its weighted and unweighted distributions
+
+原能量 $\sum_{n\le X} b_n^2\sim (D_C/2)X\log X$，显式尖点常数。无权分布与能量加权质量在对数幂精度相互分离。[完整证明](results/R2327-the-exact-second-moment-of-the-original-theta-energy-and-separation-of-its-weighted-and-unweighted-distributions.md)。
