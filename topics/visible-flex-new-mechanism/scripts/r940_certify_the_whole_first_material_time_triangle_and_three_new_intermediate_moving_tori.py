@@ -1,7 +1,7 @@
 """Close a convex material-time triangle and separately price three genuine intermediate initial shapes."""
 from fractions import Fraction as F
 from pathlib import Path
-from math import isqrt
+from math import isqrt, lcm, prod
 import hashlib
 import json
 import os
@@ -12,7 +12,8 @@ import saved_first_chord_spectrum as parent
 from localized_focal_scale_repairs import law
 import physical_bottleneck as geometric
 from exact_product_metric_window import complete_window
-from recovered_geometric_volume import recover
+from recovered_geometric_volume import primes
+import exact_quintic_volume as quadrature
 
 OUT='all_convex_first_material_chords_and_three_intermediate_physical_initial_shapes.json'
 
@@ -44,6 +45,74 @@ def triangle(Y,ref,w,c,d,rd,eps):
     try:return complete_window(Y,ref,w,c,eps,net_den=d,reference_den=rd)
     finally:header.write_text(s);raw.write_text(q)
 
+def unrestricted_volume(net,den):
+    """Exact signed volume with a bound that also covers nonembedded parameterizations."""
+    den=int(den)
+    q=3*(14400*den)**3*lcm(*range(1,16))**2
+    widths=[F(int(net[:,:,i].max())-int(net[:,:,i].min()),den) for i in range(3)]
+    # Translate each component by its control minimum. On the unit torus its two
+    # derivatives have magnitude at most nx*width and ny*width by cardinal differencing.
+    # The six determinant terms divided by three give the stated absolute integral bound.
+    bound=2*q*net.shape[0]*net.shape[1]*prod(widths)
+    value=0;modulus=1;ledger=[];old=quadrature.PRIME
+    try:
+        for prime in primes():
+            if q%prime==0:continue
+            quadrature.PRIME=prime
+            residue=quadrature.volume(net,den);target=q*residue%prime
+            ledger.append([prime,residue])
+            if modulus>2*bound:
+                if value>modulus//2:value-=modulus
+                if abs(value)>bound or value%prime!=target:
+                    raise ArithmeticError('independent prime or signed parametrized-volume bound failed')
+                return F(value,q),ledger
+            value+=modulus*((target-value)*pow(modulus,-1,prime)%prime)
+            modulus*=prime
+    finally:
+        quadrature.PRIME=old
+    raise ArithmeticError('not enough distinct invertible primes')
+
+def volume_polynomial(first,second,common,den):
+    """Integrate and differentiate the cubic volume on the complete triangle."""
+    basis=[(i,j) for i in range(4) for j in range(4-i)]
+    matrix=[];ledger=[]
+    for i,j in basis:
+        x,y=F(i,3),F(j,3)
+        net=(3-i-j)*first+i*second+j*common
+        volume,residues=unrestricted_volume(net,3*den)
+        matrix.append([x**a*y**b for a,b in basis]+[volume])
+        ledger.append(dict(x=str(x),y=str(y),volume=str(volume),residues=residues))
+    for k in range(len(basis)):
+        pivot=next(i for i in range(k,len(basis)) if matrix[i][k])
+        matrix[k],matrix[pivot]=matrix[pivot],matrix[k]
+        divisor=matrix[k][k];matrix[k]=[v/divisor for v in matrix[k]]
+        for i,row in enumerate(matrix):
+            if i!=k:
+                factor=row[k];matrix[i]=[v-factor*w for v,w in zip(row,matrix[k])]
+    field={power:row[-1] for power,row in zip(basis,matrix)}
+    for station in ledger:
+        x,y=F(station['x']),F(station['y'])
+        if sum(c*x**a*y**b for (a,b),c in field.items())!=F(station['volume']):
+            raise ArithmeticError('cubic volume interpolation did not recover a measured station')
+    q={(i-1,j):i*c for (i,j),c in field.items() if i}
+    def value(x,y):return sum(c*x**i*y**j for (i,j),c in q.items())
+    vertices=[(F(0),F(0)),(F(1),F(0)),(F(0),F(1))]
+    sites=vertices.copy()
+    for (ax,ay),(bx,by) in zip(vertices,vertices[1:]+vertices[:1]):
+        c0=value(ax,ay);cm=value((ax+bx)/2,(ay+by)/2);c1=value(bx,by)
+        quadratic=2*(c0+c1-2*cm);linear=c1-c0-quadratic
+        t=-linear/(2*quadratic) if quadratic else F(-1)
+        if 0<t<1:sites.append((ax+t*(bx-ax),ay+t*(by-ay)))
+    a,b,c=2*q[2,0],q[1,1],2*q[0,2]
+    det=a*c-b*b
+    if det:
+        x=(b*q[0,1]-c*q[1,0])/det;y=(b*q[1,0]-a*q[0,1])/det
+        if x>0 and y>0 and x+y<1:sites.append((x,y))
+    lo=min(value(x,y) for x,y in sites);hi=max(value(x,y) for x,y in sites)
+    return dict(samples=ledger,coefficients={f'{i},{j}':str(v) for (i,j),v in field.items()},
+                scaled_shape_derivative_lower=str(lo),scaled_shape_derivative_upper=str(hi),
+                monotone=bool(lo>0 or hi<0),minimum_absolute_derivative=str(max(lo,-hi,F(0))))
+
 def main():
     ctx.prec=210;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     rec=json.loads((p/parent.OUT).read_text())
@@ -67,6 +136,12 @@ def main():
     out=dict(finished=False,parent=rec['donor'],changed=rec['world'],common_tolerance=str(eps),intermediates=[])
     def save():(o/OUT).write_text(json.dumps(out))
     save()
+    if 3*max(int(np.abs(K[0]).max()),int(np.abs(Y[0]).max()),int(np.abs(K[1]).max()))>=2**62:
+        raise OverflowError('triangle cubics exceed signed integer coordinates')
+    out['physical_volume_cubic']=volume_polynomial(K[0],Y[0],K[1],d)
+    print('signed volume derivative over the whole material-time triangle',
+          out['physical_volume_cubic']['scaled_shape_derivative_lower'],
+          out['physical_volume_cubic']['scaled_shape_derivative_upper'],flush=True);save()
     Path('static-log-factor.meta').write_text(f'{f.shape[0]} {f.shape[1]} {fd}\n'+' '.join(str(int(x)) for x in f.ravel())+'\n')
     # Only the first three frames are used by the triangle kernel; the rest preserve the shared file layout.
     tmp=K.copy();tmp[0]=K[0];tmp[1]=Y[0];tmp[2]=K[1]
@@ -83,8 +158,8 @@ def main():
         # The common parent cap suffices by convexity and is exactly representable as the same two integer arguments.
         law.DEN=den;cover.DEN=den;cert.DEN=den
         ep=law.endpoints(M,raw,cap)
-        volume,_,primes=recover(M[0],den)
-        row=dict(lambda_value=str(x),world=hashlib.sha256(M.tobytes()).hexdigest(),endpoint=ep,initial_volume=str(volume),volume_residues=primes)
+        volume,residues=unrestricted_volume(M[0],den)
+        row=dict(lambda_value=str(x),world=hashlib.sha256(M.tobytes()).hexdigest(),endpoint=ep,initial_volume=str(volume),volume_residues=residues)
         out['intermediates'].append(row);save()
         if not ep['valid']:continue
         inherited={k:0 for k in range(1,435)}
