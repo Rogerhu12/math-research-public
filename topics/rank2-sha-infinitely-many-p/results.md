@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2225（A height bound for ordinary Artin coverage and a linear multiplier criterion）**。纯原始理想所见 Artin 类在严格对偶商中的比例至多 $O_E((1+\widehat h(W))/(m\log p\cdot|\Sha[p^m]|))$。线性乘数的正比例覆盖即可迫使原残余群为零。给有限窗口的纯端全实现，利用 Streng 证明各深度互异原始支撑存在。[完整证明](results/R2225-a-height-bound-for-ordinary-artin-coverage-and-a-linear-multiplier-criterion.md)。
+
 - **R2224（Integral point saturation, independent abelian conductor relations, and a uniform height threshold）**。普通两步可解塔中，$E(V)$ 的整饱和模去指定除点给整个通常主部。独立阿贝尔导子塔的饱和指数 $I_j=\prod_{i<j}|\Sha[p^i]|$，二阶对数差最终为原可除余秩。全 $K^{\rm ab}$ 任一非零原类的厚度 $n$ 代表去迹后标准高度至少 $(1-p^{-a})\beta_E p^{2n}/2$。[完整证明](results/R2224-integral-point-saturation-independent-abelian-conductor-relations-and-a-uniform-height-threshold.md)。
 
 - **R2220（One rational coefficient for both types by tracing a single fixed rotation potential）**。固定 $g=(2+\sqrt{-3})/(2-\sqrt{-3})$，对同一旋转原函数取一次有限求和的一个系数，加原 $u_N/N^2$。所得有理数分母与 $N$ 取 gcd，素因子只来自通常主部有限处，每个此类保留素数最终皆出现。完全不用第一格、局部生成元选择或素数分型，允许任意异常提升。[完整证明](results/R2220-one-rational-coefficient-for-both-types-by-tracing-a-single-fixed-rotation-potential.md)。

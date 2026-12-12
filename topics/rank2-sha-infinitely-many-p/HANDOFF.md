@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e55e08e2bb3676bc707ae260b61d0b90e7868d38
+最近读过的提交：5adaa17c7c58ce283680b2cec9d9c9b665e96733
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -37,3 +37,7 @@
 ### R2224：Integral point saturation, independent abelian conductor relations, and a uniform height threshold
 
 普通两步可解塔中，$E(V)$ 的整饱和模去指定除点给整个通常主部。独立阿贝尔导子塔的饱和指数 $I_j=\prod_{i<j}|\Sha[p^i]|$，二阶对数差最终为原可除余秩。全 $K^{\rm ab}$ 任一非零原类的厚度 $n$ 代表去迹后标准高度至少 $(1-p^{-a})\beta_E p^{2n}/2$。[完整证明](results/R2224-integral-point-saturation-independent-abelian-conductor-relations-and-a-uniform-height-threshold.md)。
+
+### R2225：A height bound for ordinary Artin coverage and a linear multiplier criterion
+
+纯原始理想所见 Artin 类在严格对偶商中的比例至多 $O_E((1+\widehat h(W))/(m\log p\cdot|\Sha[p^m]|))$。线性乘数的正比例覆盖即可迫使原残余群为零。给有限窗口的纯端全实现，利用 Streng 证明各深度互异原始支撑存在。[完整证明](results/R2225-a-height-bound-for-ordinary-artin-coverage-and-a-linear-multiplier-criterion.md)。
