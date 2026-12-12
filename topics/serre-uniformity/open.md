@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-all-exact-order-class-numbers-on-the-actual-torsion-coordinate-field**](results/R2119-all-exact-order-class-numbers-on-the-actual-torsion-coordinate-field.md) 已证明。整点在整个 p 挠横坐标域上，所有非平凡旋转角的实对数同时具有 pH 量级，各精确阶都有整指数公式。h_K>1 且 H≤p^{2+o(1)} 时，每个在 p 分歧的精确阶类数因子几何均值至少 p^{2/3+δ}，相对类数至少 p^{(2/3+δ/2)(p²−1)/2}。
+
+这个增长与一般类数上界仍相容。尤其判别式增长远快于高度时，只能得类数的对数接近判别式对数的一半。需加强原单位指数或约束相应类群。 把全旋转角的格指数与 p 局部饱和条件、非整点极点的对应除子比较，寻找同一标记的额外整性。
+
 [**R2119-a-common-tate-normalization-and-simultaneous-ray-orders-on-the-odd-side**](results/R2119-a-common-tate-normalization-and-simultaneous-ray-orders-on-the-odd-side.md) 已证明。在实际 K(μ_p) 最大实子域的奇角各层，统一配对根和 Tate 根可精确消掉坐标差的首单位。所有余下共轭方向的射线类群直积中，极点理想比共同生成群的阶仍整除同一个 Δ_m，不按模数数目重复支付。
 
 这仍是必要条件。要从有限同余推进到排除，需把主元的实大小与全部极点的高精度及同一标记联立。 用 Fourier 逆算子孤立单个方向的主除子，比较恢复的单位与阿基米德误差及各地 Tate 项。
