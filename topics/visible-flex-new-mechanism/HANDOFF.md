@@ -46,6 +46,8 @@
 
 ## D cap　Bour 环面的共同度量
 
-[381段初面靶](results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md)已严证三Gram误差由旧物≥.7662597039937降到新物≤49/64。再改物保此全域窗，双签>.30029896/.57025532D₀、去标>.15688785、管≥.259866897。最新保标应力步全域误差≤781/1024，标记H、40波及(1,−1)差同降。
+[381段真初面靶](results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md)上，改变世界将全域误差由旧物>.76625970降至≤49/64，再作保标应力步得≤781/1024。最新物全管≥.259866897，两向材幅>.30029896/.57025532D₀，去标>.15688785。
 
-[435段五次环](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)冻结原两端截面和的度量，原物全域 $g/2\preceq G_t\preceq3g/2$。两件真实后继各自全管≥.258686377：整体应力半步双签>.30893776/.57705222D₀、去标>.18924530，同靶全域误差严夹在(3/8,25/64]，全材活峰面积零（原物真下界>.44304324）。另一局部满步独网峰.38466841。原物另取真实随时尺度后，同靶全域误差≤211/512，严低于全部恒定尺度的>.41492059，仍保自有管及双宏。再放末仿射又严降至≤379/1024，比直接父物严格少>5/1024；新管>.26067609、两签>.30893793/.57705244D₀、去标>.19070195。完整同一度量到1ppm仍欠。[其余实物与任注册下界](open.md)。
+[435段五次环](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)冻结原两端Gram和。原物全域误差≤1/2且>.44304324；应力半步得3/8<误差≤25/64，管≥.258686377，双签>.30893776/.57705222D₀、去标>.18924530。再改末端仿射的真物得≤379/1024，比直接父物严降>5/1024，新管>.26067609、双签>.30893793/.57705244D₀、去标>.19070195。原物另取真实随时尺度可低于所有常尺度，误差≤211/512。
+
+另一条真全管435段交叉路径冻结9×11对数共形靶，已严证 $r^2|K|<.999964711$、$\int K_+dA>17.79542737$。同靶两父有向误差>.3378804389/.3568025591，新物有向误差>.3222752821。345/1024尚余86盒。共同度量的1ppm与机器精度仍待完成。[其余实物及任注册下界](open.md)。
