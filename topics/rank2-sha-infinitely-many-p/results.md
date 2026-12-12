@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2338（Two everywhere unramified marked towers with the same old point layers detect positive usual corank beyond both old points）**。一侧射线经整坐标和转移保有精确标记读数。连接分解群单权为循环，未分歧标记至多漏一线。若通常余秩正，则两条在任意指定深度前同旧点的处处未分歧标记塔联合转移模两旧点仍有阶至少 $p^{k-O(1)}$ 的新类。[完整证明](results/R2338-two-everywhere-unramified-marked-towers-with-the-same-old-point-layers-detect-positive-usual-corank-beyond-both-old-points.md)。
+
 - **R2337（An exact index formula on two locally soluble genus-one curves and counting the maximal defects）**。两条处处局部可解的属一曲线 $T_\xi,T_\eta$，令 $d=\operatorname{ord}\xi$，$m=\operatorname{ord}(\eta\bmod\xi)$，$m\eta=a\xi$。在 $k(T_\xi)$ 上第二条的周期为 $m$，指标恰 $m\gcd(m,d)/\gcd(m,d,a)$。最大 $p$ 进缺口为原指数赋值的一半下整，分层计数精确恢复通常可除余秩。[完整证明](results/R2337-an-exact-index-formula-on-two-locally-soluble-genus-one-curves-and-counting-the-maximal-defects.md)。
 
 - **R2336（The same exceptional primes and local periods realize every detection thickness including zero）**。同样的 $d+1$ 个外素、局部全周期、全局周期指标 $n$ 和全部局部零常数群，可用 $e+1$ 条属一盖把整个通常 $\Sha[n]$ 的拉回逐档乘 $p^h$，从指定自由槽全忠实到全零。[完整证明](results/R2336-the-same-exceptional-primes-and-local-periods-realize-every-detection-thickness-including-zero.md)。
