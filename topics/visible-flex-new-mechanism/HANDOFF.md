@@ -30,9 +30,9 @@
 
 ## C exact jet extension
 
-[第五球真实末场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球的完整圆锥母线与真实初帽过渡)保D₀<2.065，材幅余>.00252292、去标见证>.30944491。保留的关联盘步独网谱差.616681717、焦1.05265747、普通足1.05193811。两个非零圆锥试场焦>1.65。正在该末物的实际热点安装固定初帽材片。
+[第五球实际初帽与两足](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一初帽复制后的真实过渡环与普通弦)保D₀<2.065、材幅余>.00252292、去标见证>.30944491。最近全芯复制在50/52站的相对Gram误差<2.03e−15，整帽谱.810275/.804984、焦1.53912/1.47008。原关联盘谱.616682、焦1.05266。近材普通弦由沿线两喷积分复价，再选中时物理尺度，保持原两端。
 
-[双坡Hu实际联合过渡](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#measured-complete-positive-form-transition)以十六个真正匹配的开芯接全帽。L=3.4独网全谱3.607697、焦3.953540、普通足3.938212，31芯站三Gram差<2.67e−15，初正定Gauss面积求积由.159647增至.173163。正/反签.762781/1.056015，正签需>.810777。全帽角平均将用本物的有限经度移位重价。
+[双坡Hu整纬真滤波和共同刚姿](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#both-global-rigid-motions-on-the-same-cap)在19格宽两强度得整谱2.01294/2.18381、焦3.69096/3.32262、普通3.23230/3.20988。正刚签仅.72757/.73369，目标>.810777。初正定Gauss面积求积由.172255降至2.25e−8/.00022782；在相同已达末帽上释放初滤及物理姿态。四元数小球的真实二次标记窗同时检两签。
 
 ## D cap　Bour 环面的共同度量
 
