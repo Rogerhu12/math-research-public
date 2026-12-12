@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4fafc283ef7f007f7e8d5616ed8bb8209804a9e9
+Latest README comparison: 043d5965dc4da09b6f9ba5505ea9d8026ee3ca0a
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/2e1225a2209e928c015ce73e44cd8021f2928e7e/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -33,3 +33,5 @@ Latest README comparison: 4fafc283ef7f007f7e8d5616ed8bb8209804a9e9
 [R2586](results/R2586-fixed-endpoint-position-corrections-over-all-twenty-six-time-intervals.md) 同一 B 初面保留 26 个正时刻，段内位置修正到八次后 650 次抽查最大 .56645 ppm，24 段低于 1.886 ppb。
 
 [R2598](results/R2598-six-actual-early-time-spheres-on-a-common-material-grid.md) 同一 B 初面在早钟共用 16,184 个径向取值、1,281 个角，四个加密层采样峰 .032358、.016694、.010429、.009686 ppb。
+
+[R2599](results/R2599-three-true-curvature-zeros-force-a-positive-full-time-scalar-price.md) 原球一条射线三次曲率为零，任意共同参考与有界法向乘子仍须 .04699055 ppb，需完整空间修复。

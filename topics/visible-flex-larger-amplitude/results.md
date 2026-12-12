@@ -55,3 +55,5 @@
 - [R2586](results/R2586-fixed-endpoint-position-corrections-over-all-twenty-six-time-intervals.md) 同一 B 初面保留 26 个正时刻，段内位置修正到八次后 650 次抽查最大 .56645 ppm，24 段低于 1.886 ppb。
 
 - [R2598](results/R2598-six-actual-early-time-spheres-on-a-common-material-grid.md) 同一 B 初面在早钟共用 16,184 个径向取值、1,281 个角，四个加密层采样峰 .032358、.016694、.010429、.009686 ppb。
+
+- [R2599](results/R2599-three-true-curvature-zeros-force-a-positive-full-time-scalar-price.md) 原球一条射线三次曲率为零，任意共同参考与有界法向乘子仍须 .04699055 ppb，需完整空间修复。
