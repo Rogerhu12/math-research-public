@@ -760,8 +760,79 @@ jobs:
           if __name__=='__main__':run(int(sys.argv[1]))
           REGISTERED
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u registered.py ${{ matrix.part }}
+      - name: Evaluate two independent material-leaf gates and the complete physical crossing price
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > leaf.py <<'LEAF'
+          """Test gate-by-characteristic registration on the actual cap and pay for nonasymptotic diagonal curvature before comparing full finite jets."""
+          from pathlib import Path
+          import sys,hashlib,json
+          import numpy as np
+          from scipy.ndimage import distance_transform_edt,gaussian_filter
+          import material as M
+          import fullwave as F
+          import interface_waves as I
+          import registered as R
+          def gates(p,data,act,method,labelmode,width):
+              s,y,S,Y=p[:4];sy=[];meta=[];streams=[]
+              for i,(a,targets) in enumerate(data):
+                  b=targets[labelmode];v=b-a;span=np.quantile(a[act],.90)-np.quantile(a[act],.10);center=np.median(a[act]);den=span*width
+                  if method=='material':u=.5+S/(s[-1]*width);chi=M.flat(u)[0];k=np.ones_like(chi)
+                  else:
+                      sg=(-1.) if method=='opposite_leaf' and i else 1.;u=.5+sg*(a-center)/den;chi,f,_=M.flat(u);k=1.+sg*f*v/den
+                  ao=F.spl(s,y,a);sp=F.spl(s,y,a+chi*v);sy.append(sp);streams.append(chi)
+                  j0=R.vector(F.ev(ao,S,Y,1,0),F.ev(ao,S,Y,0,1));jj=R.vector(F.ev(sp,S,Y,1,0),F.ev(sp,S,Y,0,1))
+                  angle=abs(j0[...,0]*jj[...,1]-j0[...,1]*jj[...,0])/(np.linalg.norm(j0,axis=-1)*np.linalg.norm(jj,axis=-1)+1.e-22)
+                  meta.append(dict(k_min=float(k[act].min()),k_max=float(k[act].max()),angle95=float(np.quantile(angle[act],.95)),angle_max=float(angle[act].max())))
+              J=np.stack([np.stack((F.ev(f,S,Y,1,0),F.ev(f,S,Y,0,1)),axis=-1) for f in sy],axis=-2).reshape(-1,2,2);det=np.linalg.det(J)
+              valid=p[15]&(abs(det)>.025);E=J.copy();E[~valid]=np.eye(2);C=np.linalg.inv(E).swapaxes(1,2);b=C@p[8]@M.tr(C);off=b[:,0,1]
+              sg=np.sign(np.median(off[valid]));use=valid&(sg*off>.012);G=act.ravel()&use;idx=distance_transform_edt(~use.reshape(S.shape),return_distances=False,return_indices=True)
+              def fill(v):
+                  a=v.reshape(S.shape+v.shape[1:]);return a[idx[0],idx[1]]
+              mask=gaussian_filter(use.reshape(S.shape).astype(float),1.2)
+              o=list(p);o[12:20]=[J,C,off,use,fill,mask,sg,sy];two=streams[0]*(1-streams[0])+streams[1]*(1-streams[1])
+              return o,b,F.spl(s,y,two),meta,dict(valid=int(G.sum()),detmin=float(abs(det[G]).min()),max_diag_over_off=float(np.max(abs(np.diagonal(b,axis1=1,axis2=2)[G])/abs(off[G,None]))))
+          def defect(p,B,fs,transport,h,width,act):
+              s,y,S,Y=p[:4];use=p[15];K=p[9].reshape(S.shape);tau=M.flat((-K-.0015)/.0085)[0]*M.flat((p[17]-.895)/.085)[0]*M.flat((.985-abs(S/s[-1]))/.09)[0]*M.flat((.985-abs(Y/y[-1]))/.09)[0]
+              tt=.5*np.pi*M.flat(.5+S/(s[-1]*width))[0];gg=.5*np.pi*M.flat(.5+Y/(y[-1]*width))[0];s0,s1=np.cos(tt),np.sin(tt);g0,g1=np.cos(gg),np.sin(gg)
+              a,b=np.exp(fs[3](s,y)),np.exp(fs[4](s,y));c,d=np.exp(transport[3](s,y)),np.exp(transport[4](s,y))
+              A=tau*np.sqrt((s0*a)**2+(s1*g0*c)**2+(s1*g1*a)**2)/h;D=tau*np.sqrt((s0*b)**2+(s1*d)**2)/h
+              bb=np.maximum(abs(p[14]).reshape(S.shape),1.e-30);factor=(1.+((A+D)/(np.sqrt(2)*.80*bb))**24)**(-1./24)
+              A*=factor;D*=factor;upper=np.sqrt(2)*(A+D)+(2*(A+D)**2+A*A+D*D)/(4*bb)
+              diag=np.zeros_like(B);diag[:,0,0]=B[:,0,0];diag[:,1,1]=B[:,1,1];J=p[12];W=np.linalg.inv(np.linalg.cholesky(p[7]));Q=W@M.tr(J)@diag@J@M.tr(W)
+              price=2*h*h*upper.ravel()*M.spec(Q)*1.e9;ok=act.ravel()&use
+              return [float(np.quantile(price[ok],.95)),float(price[ok].max())]
+          def run(part):
+              src=(0,2)[part%2];lev=part//2;t=(5/256,.31640625)[part%2];path=Path('fit/material-disk-%02d.npz'%src);ref=json.loads(path.with_suffix('.json').read_text())
+              assert ref['t']==t and ref['coef_sha']==hashlib.sha256(path.read_bytes()).hexdigest()
+              with np.load(path,allow_pickle=False) as z:old=[(n,0,z['coef%d'%i]) for i,n in enumerate((8,14,22,31))]
+              source=M.space
+              def physical(*a):
+                  d=source(*a);d['F']=M.basejet(d,old,False);return d
+              M.space=physical;p=F.prep(t,lev);data,info,act=R.charts(p,lev);D=M.space(.319+lev*.492,t,(19,161+31*lev,145+32*lev));cap=D['side']==1;e0=M.spec(M.true_res(D,D['F'])[0])*1.e9
+              rows=[]
+              for width in (.52,.92):
+                  for lm in (0,2):
+                      for method in ('material','own_leaf','opposite_leaf'):
+                          v,B,ts,geo,joins=gates(p,data,act,method,lm,width);ff,r1=F.controls(v,0.,0);gg,r2=F.controls(v,0.,1);Z=F.packet(D,v,ff+[gg[3],gg[4]])
+                          ids,j=Z;sx,sy=j[:,0,0],j[:,0,1];region=(-j[:,0,8]>.0025)&(j[:,0,9]>.945)&(abs(sx)<.38*p[0][-1]);face=ids[region];edge=ids[region&(F.ev(ts,sx,sy)>.14)]
+                          if not len(edge):continue
+                          for h in (max(1.42*max(r1,r2),.000047),max(2.26*max(r1,r2),.000081)):
+                              pred=defect(v,B,ff,gg,h,width,act);vals=[]
+                              for a,b in ((0.,0.),(.731,1.357),(2.331,.487)):
+                                  P=np.array([v[0][-1],v[1][-1],v[18],h,.0015,.010,a,b,width,1.]);Y=I.act(D,v,Z,0.,P,1)
+                                  er=M.spec(M.true_res(D,Y)[0])*1.e9;_,k=M.derivative(Y);vals.append([er[cap].max(),er[face].max(),er[edge].max(),abs(k[cap]).max()])
+                              row=dict(t=t,level=lev,gate=method,registration=lm,width=width,h=h,diagonal_leakage_ppb=pred,geometry=geo,joins=joins,edge_count=len(edge),
+                                       before=[float(e0[x].max()) for x in (cap,face,edge)],true=np.max(vals,axis=0).tolist())
+                              rows.append(row);print('LEAF_GATE_REAL',part,json.dumps(row),flush=True)
+              out=Path('actual-leaf-interface-%d.json'%part);out.write_text(json.dumps(dict(time=t,source=ref['coef_sha'],bridge=info,rows=rows),allow_nan=False))
+              print('LEAF_INTERFACE_END',part,t,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          LEAF
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
+          python -u leaf.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: registered-three-wave-interface-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/registered-real-interface-*
+          name: two-actual-leaf-interfaces-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/actual-leaf-interface-*
