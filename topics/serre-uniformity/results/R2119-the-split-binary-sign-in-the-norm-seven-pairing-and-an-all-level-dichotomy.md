@@ -1,0 +1,36 @@
+# The split binary sign in the norm-seven pairing and an all-level dichotomy
+
+**Theorem (proved).** Let an actual non-CM nonsplit normalizer pair at $p>37$ have $K=\mathbf Q(\sqrt{-3})$. Use the original binary permutation sign $\delta$, either ternary partition direction $\eta$ over $K$ and a projective rotation character $\psi$ of order at least $(p+1)/6$. Suppose
+$$
+                  \theta=\delta|_{G_K}\eta\psi
+$$
+is **unramified at both two and three** and that all its conductor primes away from $6p$ have unit character of order three. The binary sign field need not be $K$. At every sufficiently large $p$, the bound (1) of [the all-level multiplicity theorem](R2119-unconditional-in-the-inert-level-nearly-quadratic-singular-multiplicity.md) holds for the irreducible residual lines of the level $36p^2$ family. In particular, for each fixed $0<\varepsilon<1/4$ the conductor away from $6p$ must contain either a prime in the exceptional set of relative density $\le\exp(-p^\varepsilon)$ of [the distinct prime alternative](R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime.md) or at least $p^{1-2\varepsilon}$ distinct singular primes. This is the unramified-at-three counterpart of the binary sign row with wild ternary marking.
+
+## 1. Local marks and vanishing
+
+Use the algebra $K+Kj$ of discriminant three, $j^2=-1$, $jx=\bar xj$, and the order, unit group $H$ modulo signs, cubic subgroup $S$, and faithful residue character $\nu_3$ of [the norm-seven proof](R2119-an-unbounded-conductor-exclusion-from-the-norm-seven-pairing-of-ternary-periods.md). At the split two take full reduction and the sign $\epsilon_2$ of $\mathrm{GL}_2(\mathbf F_2)=S_3$. The maximal quadratic units reduce to $\mathbf F_4^\times$, on which this sign is trivial. Thus the character unramified at two has the correct unit restriction. At three and at $p$ the marked projections are exactly those of [the ternary period proof](R2119-marked-periods-at-the-ramified-ternary-quotient-with-a-large-p-angle.md). The base conductor away from $p$ has no two- or three-part.
+
+The invariant model is the tensor of $\epsilon_2,\nu_3,V_\alpha$ under $H$. Indeed principality gives the full class set as the quotient by $H$ of the product of the three marking groups. Averaging over the toric fibre at two fixes the sign line and does not shrink the quadratic unit stabilizer. Thus the genuine Fourier columns are the same orbit sums with the additional factor $\epsilon_2$ of the transported two-marking. Every spectral component in their support has nonzero toric period: project the class sum to the component in the definite model, where its pairing with a test vector is integration against $\theta$ up to nonzero volume factors. The sign type has no unipotent invariants and forces exact exponent two at two, with multiplicity one; in particular there is no old spherical contribution. The division type at three gives the ternary partition type as in the cited period proof. At $p$ take a principal type of index $\le p^{1/3}$, hence order greater than four for large $p$. These are exactly the local types of the second row of [the wild ternary theorem](R2119-ordered-poles-with-a-wild-ternary-character-and-both-inert-dyadic-types.md) on the modular side.
+
+By Waldspurger and the joint Nekovář comparison of those two proofs the supported systems have the required Mordell–Weil vanishing. In particular the non-CM check of the wild sign row depends only on the modular types: a quadratic self-twist is unramified at two by the tame cubic inertia, and at $p$ by the principal order. The only possible imaginary quadratic field is $K$, incompatible with the distinct individually Frobenius-fixed inertia characters at the inert $p$. The actual marked point on $X_0(36p^2)$, the sign on binary ordered pairs, the ternary label and the rotation shift are precisely those of §3 of the wild proof. The relation with this point only needs the joint vanishing; it does not again use the degree of ramification of $\theta$ at three. Thus the count of good systems at each angular exponent is $\ll\log p$ by §1 of [the stacked proof](R2119-a-carmichael-bound-for-unbounded-conductors-by-stacking-principal-series.md), including the extension to the displayed principal indices.
+
+## 2. The corrected norm-seven calculation
+
+At the split two, $S$ acts trivially on the sign and $j$ acts by $-1$: in the quadratic line model it is conjugation times a multiplication, with conjugation interchanging the two nonidentity elements of $\mathbf F_4^\times$. At three $\nu_3(j)=-1$. Hence the combined low character is trivial on $H$, and the maximal orbit sum without repetition is now
+$$
+                              W=(1+J_0)w,\qquad J_0=\pi_\alpha(j).
+$$
+Here $w$ may have any of the indicator factors of [the angular fibre theorem](R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor.md). The pairing divided by three is integral by the same free $S$-orbits.
+
+Put $\varpi=\sqrt{-3}$ and $h_\pm=2\pm\varpi j$. Their ternary residue factors are one, but their binary signs are both **negative**, since modulo two they are a quadratic unit times conjugation. The same holds for the left translates by $S$. After removing the horizontal terms under either of the conditions in §1 of the all-level proof, the divided pairing with $T_7$ therefore becomes
+$$
+             -4\big((w,\pi^\vee(h_+)w')+
+                              (w,\pi^\vee(h_+j)w')\big).              \tag{1}
+$$
+Indeed the three translates cancel the denominator, the two signs of $h$ give equal pairings by conjugation by $j$ on $W,W'$, and expansion of $1+J_0$ gives the two positive terms inside the parentheses twice. To replace $h_-$ by $h_+$ after expansion, conjugate by $\varpi$ as in the norm-seven proof: its eigenvalue on both unprojected functions is the same sign, also with the odd-order indicator coordinates. The two torus double cosets remain different, with ratios $-3/4$ and $-4/3$. Consequently (1) has an isolated graph with nonzero coefficient in characteristic three.
+
+## 3. Transfer and the two alternatives
+
+At every extra conductor prime the low binary line must be kept with its transported sign. The horizontal and descending identities are identities of marked sums as before: the binary unit stabilizer is unchanged because the sign kills the quadratic units. In particular at a maximal base order the sign is constant along every $S$-orbit. The left and right Hecke orbit identity preserves the integral lattice since this is another integral character line, inverse to itself. For the fibre inversion the varying three-power character raised to $B$ still factors through conductor $p$, and changing the angular function by an indicator does not affect this low sign. Thus the proof of (3) of the fibre theorem gives the same common-support bound plus failing primary dimension, with the modified initial formula (1).
+
+All remaining hypotheses of the all-level proof are now verified. The multiplicity bound there applies, and [the radial difference](R2119-removing-the-entire-dyadic-reducible-exception-by-a-radial-difference.md) removes reducible labels since the modular family is ramified at two. The final claim follows by the irreducible concentration bound of the distinct prime alternative.
