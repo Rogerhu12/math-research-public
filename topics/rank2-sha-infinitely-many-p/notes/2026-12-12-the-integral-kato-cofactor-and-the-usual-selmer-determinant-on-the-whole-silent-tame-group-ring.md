@@ -68,7 +68,7 @@ $$
  p\exp^*(\operatorname{loc}_p z_F)=c_f e_f\,\omega_E,\qquad
  Z_f=\frac{f c_f}{p-a_p\sigma_p^{-1}+\sigma_p^{-2}} .
 $$
-The denominator is a unit by nonanomaly. Here $c_f\in R$ is the singular coordinate. Use the real-period reciprocity formula of [Kim, §2.3.1](https://arxiv.org/pdf/2203.12159), following Kato, Theorem 6.1 there. For even $\chi$ the sum of the conjugate exponentials weighted by $\chi(\sigma)$ is the central value with the Euler factors at $fp$ deleted, divided by the period and multiplied by the differential. In arithmetic notation the twist uses $\chi(\ell)$ in the Dirichlet series. Thus if the conductor of $\chi$ is $f$ then
+The denominator is a unit by nonanomaly. Here $c_f\in R$ is the singular coordinate. Use the real-period reciprocity formula of [Kim, §2.3.1](https://arxiv.org/pdf/2203.12159), following **Takenori Kataoka**, Theorem 6.1 cited there. Use the unmodified imprimitive Kato classes, as in [Bullach–Honnor, Theorem (2.8)](https://dominikbullach.github.io/MazurTate.pdf), restoring the fixed bad Euler factors by their part (b). For the distinction from the modified norm convention see [Ota, Remark 3.12](https://arxiv.org/pdf/1509.00682). For even $\chi$ the sum of the conjugate exponentials weighted by $\chi(\sigma)$ is the central value with the Euler factors at $fp$ deleted, divided by the period and multiplied by the differential. In arithmetic notation the twist uses $\chi(\ell)$ in the Dirichlet series. Thus if the conductor of $\chi$ is $f$ then
 $$
  \chi^{-1}(c_f)\tau_f(\chi)
      =(p-a_p\chi(p)+\chi(p)^2)L(E,\chi,1)/\Omega_E^+ .
