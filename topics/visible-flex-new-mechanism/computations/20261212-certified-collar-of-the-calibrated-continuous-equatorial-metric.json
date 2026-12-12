@@ -11,22 +11,62 @@
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "physical_integrals": {
-      "spatial": [
-        [
-          4,
-          120
-        ],
-        [
-          7,
-          240
-        ]
-      ],
-      "temporal_subdivisions": 3,
-      "gauge_radius": ".298832",
-      "three_mirror_support": {
-        "terminal_angle": 0.0002
+    "diagnostic_cases": [
+      {
+        "name": "focal_witnesses",
+        "tasks": {
+          "intrinsic_point_witnesses": {
+            "quadrant": 72,
+            "angle_order": 15,
+            "stations": [
+              [
+                19,
+                1,
+                2
+              ],
+              [
+                37,
+                3,
+                5
+              ],
+              [
+                51,
+                2,
+                5
+              ]
+            ],
+            "radii": [
+              ".29883",
+              ".298832"
+            ]
+          }
+        },
+        "settings": {
+          "precision": 200,
+          "quadrant": 120,
+          "angular_order": 13
+        }
+      },
+      {
+        "name": "whole_time_moments",
+        "tasks": {
+          "whole_time_moments": {
+            "disk": {
+              "gauss_order": 4,
+              "max_depth": [
+                12,
+                10
+              ],
+              "density_tolerance": "0.00001"
+            }
+          }
+        },
+        "settings": {
+          "precision": 200,
+          "quadrant": 120,
+          "angular_order": 13
+        }
       }
-    }
+    ]
   }
 }
