@@ -73,3 +73,5 @@
 - [R2479](results/R2479-all-three-joined-ambient-motions-satisfy-one-ppm-throughout-time.md) R2439 三档世界坐标场全时整个物面误差上界依次 172.085、354.874、966.434 ppb。
 
 - [R2481](results/R2481-smooth-physical-two-wave-matching-on-overlaps.md) 同一渐近相位系内用相差四分之一周期的两振幅重叠，在振幅零点仍有光滑单位置。
+
+- [R2485](results/R2485-cap-metric-with-rigid-and-free-island-continuations.md) 自由帽四钟负岛峰 .345531 至 1.048980 ppb，固定整岛的两次拼接均超 1 ppm 和曲率裕量。
