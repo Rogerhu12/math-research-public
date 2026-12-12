@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9e83f0ef19065d8d3e0faac3be1d55b0ae1bd0cb。
+最近读过 README 的提交：093bfd0a36ea7e5a5b35702c7bea360a2e0799f0。
 
 ## 近期已证明
+
+- [**R2119-separated-wild-fourier-progressions-and-a-one-sided-heegner-logarithm-bound**](results/R2119-separated-wild-fourier-progressions-and-a-one-sided-heegner-logarithm-bound.md) 已证明。双倍深度的秩一投影必在匹配的新层 p^{4n} 上。选取联合共轭后，在任一给定尖点两个 Fourier 方向的指标分属 ±1 mod pⁿ。实际极点 q 处固定 Heegner 对数之差 v_q(B₋)−v_q(B₊) 至少为 (pⁿ−2)(−v_q(j))/p^{2n}，包括极点阶恰为 pⁿ 和 q=2pⁿ−1 的边界。整点也有逐盘非恒定方程。
 
 - [**R2119-a-quartic-class-number-range-for-the-diagonal-at-twice-the-attained-depth**](results/R2119-a-quartic-class-number-range-for-the-diagonal-at-twice-the-attained-depth.md) 已证明。原像只在 pⁿ 层正规化时，对 n≤k≤2n 在 pᵏ 层除去反线性方向，得到 gonality ≫p^{2n+k} 且保留同一实际旋转的有理曲线。若极点阶都被 p^{2n} 整除（包括整 j），h_K=o(p^{4n}) 即有野特征的非挠 CM 投影及两个秩一方向。浅极点的代价精确计为环类数乘子。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-actual-nonquadratic-weights-and-every-logarithm-in-the-cubic-range**](results/R2119-all-actual-nonquadratic-weights-and-every-logarithm-in-the-cubic-range.md) 已证明。任一检出的非二次实际旋转投影，在所有联合嵌入、所有有限处均给出逐盘非恒定且每个尖点为简单零的配对方程。复乘局部型恰删去两个四阶权，其他阶用点空间上两个中心化子嵌入的互换证明标量对数单射。因此全部 p 在 h_K=o(p³) 时均有这种方程。
 
-- [**R2119-rank-one-even-when-the-actual-rotation-field-contains-the-cm-field**](results/R2119-rank-one-even-when-the-actual-rotation-field-contains-the-cm-field.md) 已证明。对实际旋转特征 θ⁴≠1，即使新形式的复乘域包含在特征域内，非零 Heegner 投影也强制两个方向各恰为秩一。通过 σ² 分离两种权，σ 互换复乘直线，单个 Kolyvagin 素数的互反关系足以排除第二个独立点。因而不再损失最小非剩余因子，全部 p 的类数范围统一为 o(p³)。
-
 ## 当前缺口和工作文件
 
-尚须在反线性商上验证实际点的两个 Fourier 对数有非零微分，尤其是不同尖点处的一阶项。类数仍可大于新范围。
+新界不再含两个 Heegner 对数线性组合的抵消，但仍需限制单项的相对整除深度。对数方程也尚未给出整点的全局排除。
 
-计算反线性不变量与野环面特征在局部型上的共同重数，并用高阶尖点参数比较实际点和 Heegner 迹。
+比较同一特征轨道的多个尖点指数和局部解的唯一性，并分析大类数时追迹是否可在野层的切向上消失。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
