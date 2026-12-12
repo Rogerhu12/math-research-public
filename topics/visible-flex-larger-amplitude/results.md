@@ -52,3 +52,5 @@
 - [R2643](results/R2643-whole-sphere-cartesian-seam-test-and-quantitative-joining.md) 整个球面三角剖分的边匹配用切向、法向、余法曲率计价，有限网格统一 C²,¹ 下总价 ε 给真实全域 Gram 误差 O(ε^{4/15})。
 
 - [R2658](results/R2658-four-more-whole-material-spheres-below-the-fixed-tolerance.md) 同一 R2634 空间中 .697、.703125、.776、.856 均通过整球 1e−11 严格验算，累计七钟。
+
+- [R2284](results/R2284-four-strict-full-sphere-metric-reductions-on-one-continuously-thick-motion.md) 原固定球全时最大值逐时不升、四个正时刻附近严格降，reach≥.330655，材料位移>.6636542、像变>.0653542。
