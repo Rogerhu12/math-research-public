@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Use exact four-pose elimination on all five registered Gram tensors, varying the actual physical scales and material maps. Optimize the necessary two-pose thresholds by their exact maximum cycle mean. Use the resulting scales for all indefinite pairs of pairs. Compare original and fully harmonically registered labels with and without changes of the actual shapes.",
+  "continuation": "Use exact four-pose elimination on all five registered Gram tensors, varying the actual physical scales and material maps. Optimize the necessary two-pose thresholds by their exact maximum cycle mean. Use the resulting scales for all indefinite pairs of pairs. Compare original and fully harmonically registered labels with and without changes of the actual shapes. Pass the two lists of physical forms as values and the flat blend grid as the parameter list.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
