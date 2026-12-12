@@ -427,3 +427,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.810.** [Full simultaneous separation up to linear width for each parity](results/R57-810.md). 只用 (UW)³ 关系，按奇偶分别在全部素数得到宽度至少二的逐项理想直积，在宽度至次数的 1/20 时构造了指数有界的整调整。偶组两行可同时只留素数幂余类，至 n/log n 宽度按同一整数表对齐。
 
 - **R57.811.** [A fixed positive unitary mixing destroys the usual-primary obstruction in the ordinary elliptic lattice](results/R57-811.md). 固定四个酉代换后，惰性处一阶差分在零常数项上满射，分裂处像恰由各同心层的总质量决定。原两行真实 theta 乘任意同指标单变量整输入在每个良素数均无条件属于任意次差分像，逐个有限截断也有同时整解。
+
+- **R57.812.** [Two positive theta variables with one congruence level and only six short unitary substitutions](results/R57-812.md). 在混合矩阵非对角项加入共同整数 L 后，两行真实同指标 theta 乘积在二次差分格的阶只含 L 的素因子。若 p 在 L 中的指数为 j，则精确保留惰性 j 位和分裂 2j−1 位，给出同一矩阵族、有限截断和非辅助素数的证明。
