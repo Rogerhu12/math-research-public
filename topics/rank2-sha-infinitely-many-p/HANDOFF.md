@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2647：The exact valuation of one native Robert derivative increment and a rank-one integral generator for the entire trace kernel
-
-原野塔迹核的整格由秩零参考一枚导数增量生成，原目标的轨道子格为 $(\zeta-1)^{2\lambda_p}M_n$。同余深度为 $2\lambda_p+\lceil2\lambda_p/(p-1)\rceil$，在 $n\ge2$ 即单个未经差分的 $A_{h,0}$ 的整数赋值。$\lambda_p=1$ 恰当 $w_2(A_{3,0})=3$。[完整证明](results/R2647-the-exact-valuation-of-one-native-robert-derivative-increment-and-a-rank-one-integral-generator-for-the-entire-trace-kernel.md)。
-
 ### R2648：Two simple anticyclotomic factors and the exact quadratic-jet criterion for the original Katz function
 
 在旧稿原反圆高度与简单增长对基础上，写出原 CM Katz 全二变量二次型。原主部有限时恰为 $u(\det(C)X^2+a^2Y^2)$ 且 $a\ne0$，有正可除余秩时整个二次项为零。另给简单对的 Bockstein 证明。[完整证明](results/R2648-two-simple-anticyclotomic-factors-and-the-exact-quadratic-jet-criterion-for-the-original-katz-function.md)。
+
+### R2649：The joint Katz moment law in mixed characteristic and exact recovery of all integral Pfaffian ideals
+
+普通 $p\equiv1\bmod360$，在全部 $\mathbf Z_p[[T]]/(p^h,T^b)$ 上，重叠偶子集的真 Katz 混合一阶矩理想按逐次密度等于同一原野轴矩阵配均匀交替增广的各主行列式理想。由所有精度可实现的平方理想直接恢复原野轴整环上每阶 Pfaffian 理想，不取根基或整闭包。[完整证明](results/R2649-the-joint-katz-moment-law-in-mixed-characteristic-and-exact-recovery-of-all-integral-pfaffian-ideals.md)。
