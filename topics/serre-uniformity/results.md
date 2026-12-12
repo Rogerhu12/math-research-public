@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles**](results/R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles.md) 已证明。非整 j 时每组 μ 只用一个高度 ≤2H/p 的有理参数修改三个标记的表达式，使每个真极点上新判别式阶为 (6b+g)d+2·1_{6|gd}，永不被六整除。仍有原二挠、判别式平方类及有理三分点，且全部有理 p 分点在好模型上强制落入形式群。
+
 - [**R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency**](results/R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency.md) 已证明。若原三分点模 p 秩 ≤p^{1/2−ε}，固定 μ=1 后可同时保留几乎所有参数及 1−o(1) 的高度质量，使每个保留真极点满足 6|d、每条保留 Mordell 曲线局部好且模 p 全分裂。同一素数处 D_{f−2}(Z_r)/D₂(Z_r) 在所有保留角上具有相同三次剩余类。
 
 - [**R2119-an-eisenstein-norm-condition-on-almost-all-pole-mass-from-small-mordell-rank**](results/R2119-an-eisenstein-norm-condition-on-almost-all-pole-mass-from-small-mordell-rank.md) 已证明。若有理三分点的模 p 秩 ≤p^{1/2−ε}，则 1−o(1) 的高度质量在 q≡1 mod 3p 且 q=N(1+pα) 的真极点上，α 为非零 Eisenstein 整数，q≥(p−1)²，某个所选 g 满足 6|gd。利用少量立方扭共同分点的剩余值碰撞，覆盖任意高度。

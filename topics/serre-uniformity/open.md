@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles**](results/R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles.md) 已证明。非整 j 时每组 μ 只用一个高度 ≤2H/p 的有理参数修改三个标记的表达式，使每个真极点上新判别式阶为 (6b+g)d+2·1_{6|gd}，永不被六整除。仍有原二挠、判别式平方类及有理三分点，且全部有理 p 分点在好模型上强制落入形式群。
+
+修改仅对新伴随曲线改变惯性，不能据此断言原三分点有相同的剩余行为。须把局部限制转为不损失合成域次数的秩估计。 用共同固定模型上的短整数组合和典范高度平均，证明所有高度上的模 p 秩。
+
 [**R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency**](results/R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency.md) 已证明。若原三分点模 p 秩 ≤p^{1/2−ε}，固定 μ=1 后可同时保留几乎所有参数及 1−o(1) 的高度质量，使每个保留真极点满足 6|d、每条保留 Mordell 曲线局部好且模 p 全分裂。同一素数处 D_{f−2}(Z_r)/D₂(Z_r) 在所有保留角上具有相同三次剩余类。
 
 逐素数的分圆单位三次剩余条件可由极稀少的完全分裂素数实现。仍需排除实际分母主要由它们组成，或构造对这批素数也保留剩余秩的伴随点。 在有限处用低高度的有理参数改动三个标记的对称表达式，强制分母素数上有非平凡惯性，并保留原二挠和有理三分点。

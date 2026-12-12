@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：0b698c277f3dc70cd4e5a4f5bcde0a3d76366210。
+最近读过 README 的提交：7ab006ac603352ae9cfcba3a3956e05ee0c09e59。
 
 ## 近期已证明
+
+- [**R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles**](results/R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles.md) 已证明。非整 j 时每组 μ 只用一个高度 ≤2H/p 的有理参数修改三个标记的表达式，使每个真极点上新判别式阶为 (6b+g)d+2·1_{6|gd}，永不被六整除。仍有原二挠、判别式平方类及有理三分点，且全部有理 p 分点在好模型上强制落入形式群。
 
 - [**R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency**](results/R2119-simultaneous-full-mordell-splitting-and-the-cubic-residue-of-the-vertical-frequency.md) 已证明。若原三分点模 p 秩 ≤p^{1/2−ε}，固定 μ=1 后可同时保留几乎所有参数及 1−o(1) 的高度质量，使每个保留真极点满足 6|d、每条保留 Mordell 曲线局部好且模 p 全分裂。同一素数处 D_{f−2}(Z_r)/D₂(Z_r) 在所有保留角上具有相同三次剩余类。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-height-free-theta-product-rank-by-eliminating-one-angle**](results/R2119-all-height-free-theta-product-rank-by-eliminating-one-angle.md) 已证明。任意高度下六个自由偶标记的原域乘积比有 p^{1/2−o(1)} 秩，匹配同规模原域分裂素数，实际标记消失且非乘积时全分裂。实处联合两个粘合得到一元行列式，在指定频率上系数为无零的 Jacobi 乘积。
 
-- [**R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings**](results/R2119-six-free-binary-marks-and-an-exact-pole-depth-for-two-small-gluings.md) 已证明。取两个小素数处的标量粘合和六个自由标记，直接得到原域范数一 theta 乘积比。真极点处减一深度为 (t−s+1)/(2f) 乘原来的单位深度，重数 p^{o(1)}。除乘积约化外非单位必来自全分裂处的自由偶标记消失。
-
 ## 当前缺口和工作文件
 
-逐素数的分圆单位三次剩余条件可由极稀少的完全分裂素数实现。仍需排除实际分母主要由它们组成，或构造对这批素数也保留剩余秩的伴随点。
+修改仅对新伴随曲线改变惯性，不能据此断言原三分点有相同的剩余行为。须把局部限制转为不损失合成域次数的秩估计。
 
-在有限处用低高度的有理参数改动三个标记的对称表达式，强制分母素数上有非平凡惯性，并保留原二挠和有理三分点。
+用共同固定模型上的短整数组合和典范高度平均，证明所有高度上的模 p 秩。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
