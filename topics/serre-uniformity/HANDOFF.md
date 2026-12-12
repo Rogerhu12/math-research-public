@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9e56c6d3e6cd80d98e2d095ad0011f96995f21b7。
+最近读过 README 的提交：c85d535d53b7740b12cd02e61a3364a8c050d56f。
 
 ## 近期已证明
+
+- [**R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor**](results/R2119-retaining-three-power-angular-fibres-at-the-entire-actual-conductor.md) 已证明。对两种实际配对，固定角指数模 B=3^b 的一个单位余类，把该余类的全部三幂共轭列先反演为 H 个整示性列。保留 dH 个角坐标，N/(dH)≤108B，不再因高三幂而坍缩。完整导子上的分解水平项变为两个加权平移。坏剩余分量的总秩损失仍只计一次，允许两边余类不同。
 
 - [**R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level**](results/R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level.md) 已证明。对两种实际配对，若剩余角指数 g≤exp(c log₃p·log₄p) 且去 6p 局部全为三次，则每个充分大惰性 p 上必须有 p^{2−o(1)} 个带主系列标号的复系统在同一模三约化中被实际素因子击中。只需指数 ≤exp(C log₂p·log₃p) 的主系列。这里 log_j 表示迭代对数。此结论对导子素因子没有预设 Frobenius 限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels**](results/R2119-simultaneous-residual-inversion-at-almost-all-primes-outside-a-sparse-set-of-levels.md) 已证明。K=Q(√−3) 时，除至多 X^{o(1)} 个 p≤X 外，所有原始主系列、五种低层的模三可逆性在密度至少 1−2/(p−1)−O_A(p^{−A}) 的同一素数集上成立。二处分歧的四种低层连 2/(p−1) 也可去掉。允许任意多个分解或惰性三次素数，适用于整性判据及两种跨角配对。大像误差在任意给定可解 Frobenius 条件下仍一致。
 
-- [**R2119-unbounded-products-in-the-hurwitz-pairing-including-the-wild-ternary-lattice**](results/R2119-unbounded-products-in-the-hurwitz-pairing-including-the-wild-ternary-lattice.md) 已证明。实际 K=Q(√−3) 时，二处未歧的二挠三次乘积和二处温三次的二挠符号乘积，均可带任意三处环导子深度；还可插入三处野分歧的三挠分划角。若去 6p 导子全为指定同一惯性类的三次素数，必要有 2^{v₂(p+1)}≪3^{2v₃(p+1)}4^{ω(p+1)}log⁷p。三处用两条特征线的整格保持配对非退化。
-
 ## 当前缺口和工作文件
 
-必须控制同一原始点能否产生如此多的奇异系统。高三幂、非三次局部因子及变化 Cartan 域仍待处理。
+仍须在反演后的共同支撑上证明上下秩冲突，处理低阶剩余角和高三幂同时出现时的正规化子项。
 
-用投影迹和完整的主系列族估计每个素数平均击中多少系统，处理每个 p 包括小剩余次数的特殊层。
+先利用三幂同余块本身做大三幂情形，再让反演后的三幂坐标参加多主系列抽样，以去掉全部三幂大小限制。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
