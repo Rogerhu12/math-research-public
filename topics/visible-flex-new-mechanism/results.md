@@ -431,3 +431,5 @@
 - C. [Fifth-sphere sparse full-gain physical return](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md) — the metric/focal/ordinary/cylinder grid peaks all fall to .5682922801/1.0670033293/1.0520142160/1.0066817685. Continuation restores the genuine ordinary coefficient array and its archive hash before adding compact neighboring cubics.
 
 - [Moving tapered screw strip passes every ordered normal-ball test](results/R940-all-ordered-normal-balls-of-the-actual-moving-tapered-screw-strip-pass-through-the-full-pitch-interval.md). Complete pitch and both independent material feet at R=.715. 153984 short-path and 285678 other coarse leaves plus four residual addresses. The entire final pitch cell was re-covered with 3996 short-path and 8382 other leaves, zero remaining. Both exact annuli together satisfy all surface-normal pairs. The closing strips remain open.
+
+- R940 已证明 [奇异焦压的签别](results/R940-singular-focal-pressure-cannot-carry-two-independent-directions-of-the-same-sign.md) 奇异部只能单线单号或正交双线异号。同号双向必为面积密度且真形算子为±kI。续沿零线与单线传播。

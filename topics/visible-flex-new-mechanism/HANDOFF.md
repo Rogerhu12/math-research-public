@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：81021fac23fae804f41b35735001d333ac7bf98f。
+最近已读公开根与本题 README 的提交：8dd887865a50830a9fb0a514028e42a2ae0a1cdf。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[焦压放大](results/R940-the-three-pressure-blowups-and-the-normal-jet-on-their-entire-support-plane.md) 任切测度只可沿受力线平移不变、常面密度或双零线乘积之和。双向载荷处真二喷为谱符号乘k。续定号奇异部分。
+[奇异焦压的签别](results/R940-singular-focal-pressure-cannot-carry-two-independent-directions-of-the-same-sign.md) 奇异部只能单线单号或正交双线异号。同号双向必为面积密度且真形算子为±kI。续沿零线与单线传播。
 
 [半数短三次全域161](results/R940-thirty-two-of-the-new-short-cubics-certified-at-161-ppm-on-the-seventeen-pose-metric.md) 36t∈[4,9]∪[14,22]∪[27,32]，同靶32段、490170199叶零余，管≥.298648。续其余32段。
 
