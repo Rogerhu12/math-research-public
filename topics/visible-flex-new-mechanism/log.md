@@ -419,3 +419,5 @@
 - 2026-12-12 10:43:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五姿真峰严格降](results/R940-strict-reduction-of-the-true-five-sphere-supremum-at-the-same-fixed-central-metric.md) 同g同五时，6.66786<新全域峰<7.48<8.47424<旧峰<9.6 ppm。D₀<2.986228、管≥.298654、末腰差>.89645109378，近末双距。续降峰及补隙。
 
 - 2026-12-12 10:47:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时接缝真下降](results/R940-strict-decrease-of-any-small-whole-time-cauchy-mismatch-with-the-exterior-held-fixed.md) 实外环固定，三闭合余为二阶；整边全时小非零法导差都可用单一g内改的精确盘族真降。缺统一步长、真实远端接入。
+
+- 2026-12-12 10:50:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。

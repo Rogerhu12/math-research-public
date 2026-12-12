@@ -370,3 +370,5 @@
 - R940 已证明 [整时接缝真下降](results/R940-strict-decrease-of-any-small-whole-time-cauchy-mismatch-with-the-exterior-held-fixed.md) 实外环固定，三闭合余为二阶；整边全时小非零法导差都可用单一g内改的精确盘族真降。缺统一步长、真实远端接入。
 
 - [整时三镜十二边的定宽共同邻域](results/R940-three-reflection-mirrors-give-one-marked-neighborhood-of-certified-width-on-an-entire-thick-sphere-movie.md)包含六个真顶点与四个腰标。对自由平靶半宽 .000070 内严低于 .935 ppm，改与本物初度量比较可取半宽 .000050、误低于 .982 ppm。八个余盘面待接。
+
+- R940 已证明 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。

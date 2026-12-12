@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：54c72bab493b417949149bd9469a4b639d6a03c9。
+最近已读公开根与本题 README 的提交：769036bee3946845b0c1b492ff69998388b1cf11。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [旧十七姿696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 刚性末标过，旧隙三处焦超限。
 
-[两实靶精确极盘](results/R940-exact-isometries-at-both-poles-for-the-actual-metrics-of-the-118-interval-path-and-five-cubic-spheres.md) 118弦整时保原g与914 ppm、管≥.29872、双宏，极盘全时零误；五姿保原中物及9.6 ppm、极盘同样贯通。盘宽仅存在，续接外环。
+[118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
 
 [实弦整腰精确速](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-exact-speed-corrections-leaving-the-physical-meridian-acceleration-alone) 491时独谱1048 ppm、焦.99077，消去6.29焦失败。续用时间二阶余做连续界、接整带。
 
