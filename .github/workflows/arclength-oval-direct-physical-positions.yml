@@ -37,13 +37,21 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16605520276/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
           done
-          echo '61cc56d0a3d5e310147fe5d3c92ef351683bb07794c4a9f2b591ec480200d24c  parent.zip' | sha256sum -c -
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'arrow-1.npz' > 'annulus/arrow-1.npz'
-          echo 'd42e47d6f1adba6dd8cfc9d06b4b595509417b6bf1fabe0e03ceaf07a2a23544  annulus/arrow-1.npz' | sha256sum -c -
-      - name: Compare two exact common-speed repairs without fixing the old meridian acceleration
+          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
+          id=16608920508
+          for delay in 0 60 180 420 960 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
+          done
+          echo 'fe604c00d323268d8af7b0737f66342a290cd5efb5b3d11054de028e0de55948  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' 'ef16da5e7262893c9a2a7fd0afd9b6f7f98b64e7df4d9d4ae688233887ef251f' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Fit local physical cubics at the real equator and both disks
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
