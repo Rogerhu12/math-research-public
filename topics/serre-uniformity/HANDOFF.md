@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：edc417c4e5c5b667b5b8c6429b152a448808fcf4。
+最近读过 README 的提交：4106400f003a87a84769ae958655b074809d705d。
 
 ## 近期已证明
+
+- [**R2119-the-first-archimedean-term-of-the-actual-rational-contact-from-its-gauss-fibre**](results/R2119-the-first-archimedean-term-of-the-actual-rational-contact-from-its-gauss-fibre.md) 已证明。每条整 j 的原异常曲线，即使 H 仅为 p 的常数倍，除 p^{o(1)} 个极化外，有理双切有两个不同接触，第三投影 S 非挠。写 L=log|Q|^{-1}/p，则其复 Tate 代表满足 log|u−1|=−L min((n+1)/2,l₁,l₂)+O(L+log p)。精确求和短方向的椭圆 theta 函数，由高斯映射的同一纤维直接恢复接触差，排除相邻项消去。
 
 - [**R2119-split-primes-just-above-the-square-root-when-the-first-eighth-is-sparse**](results/R2119-split-primes-just-above-the-square-root-when-the-first-eighth-is-sparse.md) 已证明。若 D 的 1/8 次方以下每个固定正指数处原始理想数均有幂节省，则 √D 上方任意固定小指数区间都有满指数分裂素数，实际增强乘积 ≤D^{1/4+o(1)}。对超过四分之一次方的实际反序列，每个极限素数测度在归一化 (0,1/2) 都有正质量。用卷积对数在 2 的精确公式和加权三重交叠下界证明。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-concentration-of-actual-contact-boundaries-on-a-projective-line-forces-two-height-bounds**](results/R2119-concentration-of-actual-contact-boundaries-on-a-projective-line-forces-two-height-bounds.md) 已证明。固定真极点数上界且二元最小值至少 p^α（2/5<α<1/2）时，若同一扭曲同一射影边界线上有 b≥p^ν 个实际极化，则两边各有非挠有理点，高度至多 p^{1+o(1)}H/b²。第三坐标都是一个原始点的倍数。二元侧若短点不生成指定直线则有两个独立短点。不设秩上界。
 
-- [**R2119-thirty-five-over-ninety-six-for-the-entire-common-ideal-fibre**](results/R2119-thirty-five-over-ninety-six-for-the-entire-common-ideal-fibre.md) 已证明。对普通类群全部共值理想障碍，剔除 P>D^{35/96+ε}，允许共同剩余值不是单位。用任意短素理想列的三线性式，把跨组条件独立、两种角度分组和列处高阶插值合并。实际增强模数超过此界时，在 √D 与 P² 之间有固定指数余量的区间内，分裂素数个数必须有幂节省。
-
 ## 当前缺口和工作文件
 
-低端分裂素数供应密集时，仍需证明 √D 上方有足够多的分裂素数或构造同等强度的其他短迹。四分之一次方界本身仍允许 D 无界。
+整 j 现在也有无条件的垂直坐标分离，仍缺少与此矛盾的实际有理点限制。分歧与不同二次扭曲的联系尚未控制其总秩。
 
-利用早期分裂素数的不同配对同时限制复合范数的迹。并从有理双切的复退化寻找整 j 上的实际短点与秩限制。
+用不同复深度的对数支配和格点打包，在同一组指定扭曲上同时求整 j 的整数秩和模 p 秩。比较每个原点所需的不同接触域和水平投影。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

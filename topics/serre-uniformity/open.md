@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-first-archimedean-term-of-the-actual-rational-contact-from-its-gauss-fibre**](results/R2119-the-first-archimedean-term-of-the-actual-rational-contact-from-its-gauss-fibre.md) 已证明。每条整 j 的原异常曲线，即使 H 仅为 p 的常数倍，除 p^{o(1)} 个极化外，有理双切有两个不同接触，第三投影 S 非挠。写 L=log|Q|^{-1}/p，则其复 Tate 代表满足 log|u−1|=−L min((n+1)/2,l₁,l₂)+O(L+log p)。精确求和短方向的椭圆 theta 函数，由高斯映射的同一纤维直接恢复接触差，排除相邻项消去。
+
+整 j 现在也有无条件的垂直坐标分离，仍缺少与此矛盾的实际有理点限制。分歧与不同二次扭曲的联系尚未控制其总秩。 用不同复深度的对数支配和格点打包，在同一组指定扭曲上同时求整 j 的整数秩和模 p 秩。比较每个原点所需的不同接触域和水平投影。
+
 [**R2119-split-primes-just-above-the-square-root-when-the-first-eighth-is-sparse**](results/R2119-split-primes-just-above-the-square-root-when-the-first-eighth-is-sparse.md) 已证明。若 D 的 1/8 次方以下每个固定正指数处原始理想数均有幂节省，则 √D 上方任意固定小指数区间都有满指数分裂素数，实际增强乘积 ≤D^{1/4+o(1)}。对超过四分之一次方的实际反序列，每个极限素数测度在归一化 (0,1/2) 都有正质量。用卷积对数在 2 的精确公式和加权三重交叠下界证明。
 
 低端分裂素数供应密集时，仍需证明 √D 上方有足够多的分裂素数或构造同等强度的其他短迹。四分之一次方界本身仍允许 D 无界。 利用早期分裂素数的不同配对同时限制复合范数的迹。并从有理双切的复退化寻找整 j 上的实际短点与秩限制。
