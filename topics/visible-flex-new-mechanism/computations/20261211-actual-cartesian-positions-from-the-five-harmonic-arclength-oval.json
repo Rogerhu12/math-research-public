@@ -1,9 +1,10 @@
 {
+  "H": 2.24,
+  "K": 1.1,
   "C": 1.0477,
   "R": 0.29869,
-  "edge_count": 137,
   "frames": 7,
-  "audit": 17,
+  "audit": 11,
   "waist_data": {
     "A": [
       1.269946286792688,
@@ -46,100 +47,89 @@
   },
   "stages": [
     {
-      "degrees": [
-        16,
-        20
+      "size": [
+        5,
+        8,
+        8
+      ],
+      "split": 1,
+      "loss": [
+        [
+          345,
+          [
+            19,
+            0.25,
+            0.43,
+            1e-11
+          ]
+        ],
+        [
+          527,
+          [
+            41,
+            0.61,
+            0.61,
+            4e-12
+          ]
+        ]
+      ]
+    },
+    {
+      "size": [
+        9,
+        12,
+        11
       ],
       "split": 2,
       "loss": [
         [
-          667,
+          645,
           [
-            2000,
-            8,
-            75,
-            4.6,
-            3e-9
+            32,
+            0.3,
+            0.43,
+            5e-13
           ]
         ],
         [
-          905,
+          952,
           [
-            2500,
-            25,
-            106,
-            12,
-            6e-10
+            67,
+            1.5,
+            0.75,
+            2e-13
           ]
         ]
       ]
     },
     {
-      "degrees": [
-        20,
-        26
+      "size": [
+        13,
+        19,
+        15
       ],
       "split": 3,
       "loss": [
         [
-          995,
+          856,
           [
-            2200,
-            6,
-            43,
-            4,
-            1e-9
+            53,
+            0.35,
+            0.46,
+            3e-14
           ]
         ],
         [
-          1225,
+          1308,
           [
-            3300,
-            18,
-            64,
-            18,
-            4e-10
-          ]
-        ]
-      ]
-    },
-    {
-      "degrees": [
-        24,
-        32
-      ],
-      "split": 4,
-      "loss": [
-        [
-          1155,
-          [
-            3000,
-            8,
-            56,
-            6,
-            4e-10
-          ]
-        ],
-        [
-          1486,
-          [
-            4500,
-            11,
-            95,
-            27,
-            8e-11
+            91,
+            2.7,
+            0.71,
+            1e-14
           ]
         ]
       ]
     }
   ],
-  "purpose": "Hard linear constraints for the leading Fourier coefficients of the true equator from degree zero through the current mean curvature cutoff, and simultaneous fitting on the full sphere with higher time interpolation.",
-  "sources": [
-    {
-      "id": 16596058097,
-      "input": "annulus/scalar-2.npz",
-      "sha": "baa4555fa6e24998180dba4da2205914e42b9d21b63a6f65324149aac4fbe90f",
-      "zip": "52d875e55159e57754b44209473f0cb531fb7cd2c1c5eed870810efddb5db140"
-    }
-  ]
+  "purpose": "Solve the one-moment equations for the actual prescribed eight-frequency moving waist of a full sphere. Keep a regular pole, two Codazzi equations and the whole waist in each trial."
 }
