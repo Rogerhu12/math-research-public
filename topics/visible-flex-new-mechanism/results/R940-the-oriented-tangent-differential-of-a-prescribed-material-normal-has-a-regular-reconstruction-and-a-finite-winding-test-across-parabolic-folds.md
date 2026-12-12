@@ -139,3 +139,24 @@ four radial bands and eight angular intervals per band give \(|a|/|b|<.198599025
 Take \(\varepsilon'=1/(2\,000\,000)\) in the compact chart above. The pointwise shear required along the transverse arc is below .198598545386. The strict margin permits a smooth global inverse chart with \(\|\mu\|_\infty<.198598546\) whose shear defeats the strict one-ppm winding test on every essential circle of the entire annulus. The directed lower bound >.08009628465 for at least one material distortion on each essential circle still applies. Both bounds concern the cost of opening this single normal test. The chart preserves the old spatial image and the chosen marks. No full metric residual was used in deriving either bound.
 
 The runnable input and source are listed under `20261212-certify-a-crossing-band-for-the-integrable-registering-shear-of-the-joint-sphere.json`. Run 48922814178, artifact 16594701540, ZIP SHA-256 `1c8b4e3e4c5fb832add4c9bc72fa40d9e53a9ddcfa511510580f0e0c2ed7efc1`.
+
+### Disjoint spherical caps can prescribe true material differentials while keeping their centers fixed
+
+Take disjoint spherical caps of angular radii \(0<R_j<\pi\) with centers \(c_j\), and orthonormal tangent frames \(E_j:\mathbb R^2\to c_j^\perp\). Put \(T_j=E_jA_jE_j^T\) for any real \(2\times2\) matrices \(A_j\), \(h_j=1-\cos R_j\), \(s_j=(1-n\cdot c_j)/h_j\) and \(\chi_j=(1-s_j)_+^4\). For \(x\ne0\) define the positively homogeneous map
+\[
+ L(x)=x+\sum_j\chi_j(x/|x|)\,T_jx,\qquad \Phi(n)=L(n)/|L(n)|.
+\]
+The material map fixes every center and each label outside the open caps. Its tangent differential at the \(j\)-th center is exactly \(I+A_j\) in the specified frame. It agrees to third derivative order with the identity on each cap boundary. If
+\[
+                      b=\frac{432}{343}\max_j\|A_j\|_{\rm op}<1 ,
+\]
+it is an orientation-preserving global \(C^3\) spherical diffeomorphism and its round-metric Beltrami norm is at most \(b\). The same statements hold throughout continuous time under the uniform inequality. The bound is independent of cap radius.
+
+Indeed only one summand has nonzero derivative at any direction. With \(s=s_j\in[0,1]\), \(\|T_jn\|\le\|A_j\|\sin\angle(n,c_j)\) and \(|\nabla_{S^2}s|=\sin\angle(n,c_j)/h_j\). As \(\sin^2\angle(n,c_j)\le2h_js\),
+\[
+ \|DL-I\|\le\|A_j\|\left[(1-s)^4+8s(1-s)^3\right]
+ =\|A_j\|(1-s)^3(1+7s)\le(432/343)\|A_j\|.
+\]
+The bound extends across all cap boundaries. Extending \(L(0)=0\) yields a Lipschitz perturbation of the identity of norm at most \(b\), by integration along straight segments. For each \(y\) the contraction \(x\mapsto y-(L(x)-x)\) gives a unique preimage. Positive homogeneity identifies the induced spherical map with \(\Phi\). On the quotient spaces by the input and output rays, the induced derivative and its inverse have norms at most \(1+b\) and \(1/(1-b)\). Passing to unit directions divides both singular values by \(|L(n)|\). This gives the Beltrami estimate. At a fixed center \(T_jc_j=0\) and \(\chi_j=1\), yielding the asserted differential.
+
+Applied before another physical material map, this construction changes the full registered first form by its true pullback. If a signed displacement certificate uses a finite family of labels, placing each label outside all open caps or at a cap center preserves its material position throughout this change. A simultaneous physical change still requires its own marked and unmarked estimates.
