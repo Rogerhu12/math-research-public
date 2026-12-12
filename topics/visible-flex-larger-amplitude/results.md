@@ -27,3 +27,5 @@
 - [R2666](results/R2666-four-ordered-whole-sphere-errors-at-eighty-one-over-two-hundred-fifty-six.md) 81/256 也完成四层全球面最大值严格递降，末层小于 1/110 ppb，固定同一 B 初面。
 
 - [R2651](results/R2651-closed-curve-prices-for-integrating-a-corrected-frame-on-the-whole-sphere.md) 有向正交切框的闭曲线积分比控制全域实际位置修正，给出图上有号差分约束与二喷误差代价。
+
+- [R2670](results/R2670-power-penalties-on-the-eigenvalues-of-the-full-material-metric.md) 同一第四层用谱函数二阶权重，早钟两套独立网峰小于 9e−12，.972 和末时峰反升。
