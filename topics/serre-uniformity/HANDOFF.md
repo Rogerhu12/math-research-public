@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a1a0785e6e4a37d518bd6469208cf961b8f6f519。
+最近读过 README 的提交：2149b9314145472c3527ad7ebb703d5bdf155c57。
 
 ## 近期已证明
+
+- [**R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower**](results/R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower.md) 已证明。任意好超奇异短式的系数模 p² 同时确定所有深度 n≥2、所有 [m]P_n+R（R 为 p 挠点）的横向坐标差比值及相容判别式函数的 p-Hilbert 符号。非本原倍数由加法缺陷恒等式和奇数次 Cartier 化到同一权二消失。
 
 - [**R2119-an-absolute-cutoff-for-all-primitive-torsion-transitivity-including-even-levels**](results/R2119-an-absolute-cutoff-for-all-primitive-torsion-transitivity-including-even-levels.md) 已证明。对每条有理非 CM 曲线，任意分母，所有按整除关系极小的本原挠点不传递次数皆有绝对上界，包括偶数和任意重数。给任一已传递的层添入任意个充分大素数及其幂，仍然传递。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-fewer-lifting-digit-for-all-transverse-point-field-symbols**](results/R2119-one-fewer-lifting-digit-for-all-transverse-point-field-symbols.md) 已证明。对每个 n≥2，好超奇异方程的系数模 p^{n+1} 一致时，点域中所有带 p 挠偏移的 pⁿ 阶坐标差比之间的 p-Hilbert 符号相同，包含相容范数单位。证明保留临界深度差二的项，由标量惯性消去。
 
-- [**R2119-a-square-root-rank-of-the-actual-first-variation-forms**](results/R2119-a-square-root-rank-of-the-actual-first-variation-forms.md) 已证明。全部互补权的一阶变化系数在几何超奇异点上的评价矩阵，秩至少为 ⌈⌊√((p−5)/2)/4⌋/2⌉。用二幂处的三阶递推消去 Bernoulli 常数项，再以有理频率和合流 Vandermonde 取得一致下界。
-
 ## 当前缺口和工作文件
 
-仅余绝对有限的首个不传递次数，还要证明原大异常素数存在会逐一排除这些次数，并随后处理所有阶已经传递的情形。
+任意高层在这些标记上至多读出形变首位，仍可能完全自动消失。还需处理有分母及非好约化。
 
-把一个固定辅助层的原始轨道投到新找到的 Steinberg 商，保留真实极点的非零首系。
+用曲线上的互反将同一障碍降到有限个首层配对，查明首位是否可见。并行处理原点辅助标记上的全部轨道。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

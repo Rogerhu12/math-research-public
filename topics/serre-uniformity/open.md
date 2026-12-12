@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower**](results/R2119-precision-two-at-every-transverse-depth-in-the-original-point-tower.md) 已证明。任意好超奇异短式的系数模 p² 同时确定所有深度 n≥2、所有 [m]P_n+R（R 为 p 挠点）的横向坐标差比值及相容判别式函数的 p-Hilbert 符号。非本原倍数由加法缺陷恒等式和奇数次 Cartier 化到同一权二消失。
+
+任意高层在这些标记上至多读出形变首位，仍可能完全自动消失。还需处理有分母及非好约化。 用曲线上的互反将同一障碍降到有限个首层配对，查明首位是否可见。并行处理原点辅助标记上的全部轨道。
+
 [**R2119-an-absolute-cutoff-for-all-primitive-torsion-transitivity-including-even-levels**](results/R2119-an-absolute-cutoff-for-all-primitive-torsion-transitivity-including-even-levels.md) 已证明。对每条有理非 CM 曲线，任意分母，所有按整除关系极小的本原挠点不传递次数皆有绝对上界，包括偶数和任意重数。给任一已传递的层添入任意个充分大素数及其幂，仍然传递。
 
 仅余绝对有限的首个不传递次数，还要证明原大异常素数存在会逐一排除这些次数，并随后处理所有阶已经传递的情形。 把一个固定辅助层的原始轨道投到新找到的 Steinberg 商，保留真实极点的非零首系。
