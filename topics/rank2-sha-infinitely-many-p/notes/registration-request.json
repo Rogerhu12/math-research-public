@@ -2,39 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2354,
-      "source": "notes/2026-12-12-large-order-tame-nonvanishing-at-almost-every-study-prime-and-unmasked-descent-of-the-native-numerator-order.md",
-      "result": "results/R2354-large-order-tame-nonvanishing-at-almost-every-study-prime-and-unmasked-descent-of-the-native-numerator-order.md",
-      "title": "Large-order tame nonvanishing at almost every study prime and unmasked descent of the native numerator order",
-      "summary": "密度一普通 $p$ 两条真曲线除 $p^{1/2+o(1)}$ 枚外全部驯角色临界值非零，含所有有限野扭。惯性给同范围正偶导子值。每型至少 $1/2-o(1)$ 比例可去掉 $M$ 的大素因子 $r$，全深公分子商无损保留 $\\nu_{p,k+1}$，其外素 $t\\ne r$ 必有 $6r\\mid e_t$。"
+      "number": 2359,
+      "source": "notes/2026-12-12-the-actual-toric-augmentation-order-gives-the-cardinality-of-the-entire-auxiliary-primary-group.md",
+      "result": "results/R2359-the-actual-toric-augmentation-order-gives-the-cardinality-of-the-entire-auxiliary-primary-group.md",
+      "title": "The actual toric augmentation order gives the cardinality of the entire auxiliary primary group",
+      "summary": "密度一 $r$ 的众多辅助 $p$ 上，定四元函数下推 $A$ 给 $w=\\mathrm{ord}_{X=1}(A\\bmod r)=v_r\\#\\Sha(B/\\mathbf Q)$。整个辅助 $r$ 主部为维 $w$ 的初等群。$\\dim\\mathrm{Sel}_r\\le w\\le r-2-(1-o(1))\\sqrt r$。实际二阶二项式和非零即原通常 $r$ 主部为零。"
     },
     {
-      "number": 2355,
-      "source": "notes/2026-12-12-a-three-row-smith-lattice-for-the-actual-native-slopes-with-every-exterior-common-divisor-removed.md",
-      "result": "results/R2355-a-three-row-smith-lattice-for-the-actual-native-slopes-with-every-exterior-common-divisor-removed.md",
-      "title": "A three-row Smith lattice for the actual native slopes with every exterior common divisor removed",
-      "summary": "三个真实比的既约行给精确格 $R\\times G_hR$，$G_h$ 是所选各素数的有限阶段斜率积。两个实际子式的公因子排完全部外素数，任意阶段目标素因子恰一次即可判通常有限。六个权的实极端可选。"
+      "number": 2360,
+      "source": "notes/2026-12-12-one-rational-place-simultaneously-tests-distinct-study-primes-and-fixed-cm-twists-without-a-degree-loss.md",
+      "result": "results/R2360-one-rational-place-simultaneously-tests-distinct-study-primes-and-fixed-cm-twists-without-a-degree-loss.md",
+      "title": "One rational place simultaneously tests distinct study primes and fixed CM twists without a degree loss",
+      "summary": "真单处标记在各研究素数和固定 CM 扭间独立。非空相位上可非正规辅助域若保证乘积有局部周期 $N$ 的扭子，$p>d$ 时必含每个 $p$ 的某一固定曲线稳定求值域，次数至少 $\\prod p^{e\\min_i s_{i,p}}$，无 $d^{\\omega(N)}$ 损耗。无穷多互素 $N$ 上严格低于 $N^2$ 即足够。"
     },
     {
-      "number": 2356,
-      "source": "notes/2026-12-12-one-place-torsors-of-unbounded-period-are-exactly-eventual-principal-relations-in-the-single-cm-ray-tower.md",
-      "result": "results/R2356-one-place-torsors-of-unbounded-period-are-exactly-eventual-principal-relations-in-the-single-cm-ray-tower.md",
-      "title": "One-place torsors of unbounded period are exactly eventual principal relations in the single CM ray tower",
-      "summary": "精确导子上塔恰乘 $p$，理想延伸满足 $jN=p$。标记单侧分裂素的周期 $p^e$ 可由全局周期至多 $p^{e+c}$ 的单处 torsor 实现，等价于延伸理想在第 $e+c$ 层满足显式射线主关系，不需标记继续分裂。完全松弛的相对主化率为 $p^{-es}$，相邻等待深度比例恢复有限 Sha 初等因子重数。"
+      "number": 2361,
+      "source": "notes/2026-12-12-subexponential-last-minima-for-the-relations-on-a-fixed-square-of-cm-rotations.md",
+      "result": "results/R2361-subexponential-last-minima-for-the-relations-on-a-fixed-square-of-cm-rotations.md",
+      "title": "Subexponential last minima for the relations on a fixed square of CM rotations",
+      "summary": "两枚不同分裂素的 CM 旋转 $g,h$，任给 $\\epsilon>0$ 可取固定方阵 $0\\le i,j\\le D$，使全部大权 $n$ 的行 $1-g^{in}h^{jn}$ 零关系由长度至多 $e^{\\epsilon n}$ 的 Eisenstein 整向量张成。用短方程的有限零概形、各重数的外积高度与移动公因子定理控制最后一个逐次极小。"
     },
     {
-      "number": 2357,
-      "source": "notes/2026-12-12-polynomial-rotations-with-exact-native-gcd-and-pairwise-disjoint-quadratic-exterior-denominators.md",
-      "result": "results/R2357-polynomial-rotations-with-exact-native-gcd-and-pairwise-disjoint-quadratic-exterior-denominators.md",
-      "title": "Polynomial rotations with exact native gcd and pairwise disjoint quadratic exterior denominators",
-      "summary": "用 $O(\\log N\\log\\log N)$ 个多项式大小的旋转，所有前缀同时保留第一格两型精确公分母、普通二次逆与惯性一次逆。各方向在 $N^8$ 以上的分母两两互素，且几乎达到全部圆分因子的总高度 $\\sim B N^2\\log N/(2\\pi^2)$。显示单个巨大分母可完全落在互不相交的外素数上。"
-    },
-    {
-      "number": 2358,
-      "source": "notes/2026-12-12-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md",
-      "result": "results/R2358-the-full-original-prime-selmer-group-as-the-polarization-kernel-on-a-finite-usual-tate-shafarevich-group-at-density-one-primes.md",
-      "title": "The full original prime Selmer group as the polarization kernel on a finite usual Tate–Shafarevich group at density-one primes",
-      "summary": "密度一的原研究素数 $r$ 有众多普通辅助 $p$，反射域范数核 $B$ 解析秩零且整个通常 Sha 有限。原 $\\mathrm{Sel}_r(E_{225}/\\mathbf Q)$ 恰为 $\\Sha(B)\\to\\Sha(B^\\vee)$ 自然极化的核。若核仅 $r^2$ 即原通常 $r$ 主部为零。另得全普通反圆分野塔点群等式。"
+      "number": 2362,
+      "source": "notes/2026-12-12-ordinary-capitulation-in-all-abelian-overfields-and-the-mixed-unit-heights-of-one-fixed-point-at-arbitrarily-many-primes.md",
+      "result": "results/R2362-ordinary-capitulation-in-all-abelian-overfields-and-the-mixed-unit-heights-of-one-fixed-point-at-arbitrarily-many-primes.md",
+      "title": "Ordinary capitulation in all abelian overfields and the mixed unit heights of one fixed point at arbitrarily many primes",
+      "summary": "绝对 $K$-阿贝尔超域的 $p$-Sylow 为 $P$ 时，真根群普通主化核长至多 $c(P)-m$，$c$ 计循环子群。共同整单位对数若至多混合 $d$ 个辅助素数，则 $h(v)\\gg_K N\\sqrt{\\sum(1-1/e_p)^2}/d^2$。一条有理点可同时有任意多个 $e_p\\ge p$。"
     }
   ],
   "read_results": []
