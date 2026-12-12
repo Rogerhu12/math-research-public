@@ -32,9 +32,9 @@
 
 ## C exact jet extension
 
-[第五球实际初帽与两足](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#同一初帽复制后的真实过渡环与普通弦)保D₀<2.065、材幅余>.00252292、去标见证>.30944491。实际复制芯三Gram误差<2.03e−15，整帽谱.810275/.804984、焦1.53912/1.47008；关联盘谱.616682、焦1.05266。近材弦以沿线二喷积分再价，续中时尺度，初末固定。
+[第五球同一近材弦与中时尺度](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#第五球近材弦积分和固定两端的整时间尺度)在材距1e−12的足上得积分比.364497，直接减法误报5.28e8。保原双宏，独网全谱.616682→.612580；焦1.05312、普通1.03879、柱角窗尚欠.000345。以此物释放末竖尺度，继求保持或使用两条末腰弦余量的完整仿射像。
 
-[双坡Hu上下帽五时物形](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#independent-time-sections-cross-both-signed-material-windows)初末同改675坐标，D₀≤2.70259；独网两刚签.81361585/1.05296084，目标.810777。全谱2.515006、焦18.35724、同帽弦17.90036，几何超界。另两端较缓真物焦3.32262、正签.73369，现用完整旋转材圈复价同像谱与两签。
+[双坡Hu五时物形](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#independent-time-sections-cross-both-signed-material-windows)两端同改675坐标，D₀≤2.70259。独网两刚签.81361585/1.05296084越过.810777；全谱2.515006、焦18.35724。较缓物两张整圆注册仅达正签.730601/.744358，焦3.22943/3.32262。接有理端点证明、初曲率补片和正权径角实物改形。
 
 ## D cap　Bour 环面的共同度量
 
