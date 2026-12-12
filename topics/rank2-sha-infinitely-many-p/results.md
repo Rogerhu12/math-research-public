@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2440（One ordinary coordinate detects the full original period after prime-to-p base change and the degree loss at arbitrary places）**。任意有限 $L/K$ 不必正规，$v=v_p([L:K])$。普通只令一侧点模为零保留原阶至少 $p^{a-v}$，在任意互素次域成功频率 $1-1/p$。惰性用线性和半线性两支及射影深度 $t\le v+1$，保留阶至少 $p^{a-v-t}$。[完整证明](results/R2440-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md)。
+
 - **R2439（Three genuine mixed order-$r$ periods recover the original ordinary quadratic coefficient）**。任意正则 $q$，取三个具有共同导子 $qr^2$ 的非零混合斜率，$Y_3-2Y_2+Y_1\ne0$ 当且仅当普通本征 $\bar\lambda=2$。真实联合首式在含本征坐标的所有正则支撑为 $c_r\det D$。[完整证明](results/R2439-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md)。
 
 - **R2438（One residual translation frame gives a quadratic radical bound for simultaneous ordinary tests）**。有限批两型 $r$，分裂处深度任意、惰性处深度一，令 $N=\prod r^{a_r}$、$R=\mathrm{rad}(N)$。有同一好分裂 $q\equiv1\bmod N$ 使 $\gcd(N,B_2(q))$ 恰为各原通常长度截断的乘积，且 $\log q\ll_E R^2\log(2N)$。只用残余除点域，平移标记的最小交换指数为 $\prod\#(\mathcal O_K/r)^\times$。[完整证明](results/R2438-one-residual-translation-frame-gives-a-quadratic-radical-bound-for-simultaneous-ordinary-tests.md)。
