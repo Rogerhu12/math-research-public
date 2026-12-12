@@ -1,0 +1,43 @@
+{
+  "degrees": [
+    3,
+    5,
+    7
+  ],
+  "rank_tolerance": 1e-12,
+  "quad": 96,
+  "support_quad": 100,
+  "times": 65,
+  "angular_banks": [
+    [
+      4,
+      [
+        -0.051,
+        0.093,
+        0.017
+      ]
+    ],
+    [
+      3,
+      [
+        0.026,
+        0.055,
+        0.079
+      ]
+    ]
+  ],
+  "geometry_level": 4,
+  "required_radius": 0.709976457,
+  "geometry_slack": 0.00012,
+  "steps": 6,
+  "active": 10,
+  "step": 0.018,
+  "min_decrease": 1e-7,
+  "fresh_rotation": [
+    0.024,
+    -0.067,
+    0.113
+  ],
+  "fresh_level": 4,
+  "fresh_times": 97
+}
