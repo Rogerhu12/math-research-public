@@ -373,3 +373,5 @@
 - R940 已证明 [Hu 螺旋壳的两口捷径](results/R940-an-intrinsic-shortcut-between-the-two-open-mouths-excludes-all-rigid-placements-of-the-Hu-screw-patch.md)。在改初面上绑住两终材点，螺距 .8、裁口 .46B 时所有刚体摆位与所有共同度量均须误差 >.13900，裁口 .58B 仍须 >.00641。续较窄远壳与非刚性外肩。
 
 - R940 已证明 [管壁须在峰点邻域正面积累积](results/R940-contact-must-accumulate-in-positive-area-at-a-maximizing-material-point.md) 固定光滑初g、六标和双宏。若正下确界则极限接触图两端投影在某峰每邻域正面积，余处无球平片且服从实双极正交关系。待排稠密焦。
+
+- R940 已证明[转轴 Hu 双片的整时交足](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md)。近芯和两肩各 .0589 保原 1 ppm，远螺旋裁至 .86B；全时交片弦 >.54519182>2R，真实连接环和端帽仍需同靶。
