@@ -38,10 +38,9 @@
 
 ## C exact jet extension
 
-[第五球真初面与双足](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)，由有序足八分步的全时系数继续，在同一加密网上法向二阶修正四分步把焦、普通足、柱足降至 1.070812、1.042204、1.007984，固定初谱误 .572430。切一阶的真八分步使同网谱误 .572430→.569769、焦 1.082735→1.079586、普通足 1.054459→1.053195，柱足 1.010594→1.011757；已续柱足的三坐标值与全一阶。
+[第五球](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保原35层与固定初度量。八分切向步在同一网上将谱误 .572430→.569769、焦 1.082735→1.079586、普通足 1.054459→1.053195，柱足 1.010594→1.011757。柱足三坐标续解已保留前两次交换的真实中心，按周期归回偏移后续第三次。
 
-[整时 Hu 开口](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md) 有整长 .8、平芯 .064、两肩各 .0589 的共同初度量误差 <.997 ppm，半径 .270259 的全部片内足及焦 <.872。终肩单独到 .069。120 个外肩世界系数把独网焦比降至 1.26153，整帽仍缺。[闭平截面定理](results/R940-planar-closed-geodesic-sections-of-a-warped-Hu-annulus-force-a-cylinder-or-a-surface-of-revolution.md) 迫严格中时有非平面闭截。[远螺旋壳自身两口](results/R940-an-intrinsic-shortcut-between-the-two-open-mouths-excludes-all-rigid-placements-of-the-Hu-screw-patch.md)在 p=.8、裁口 .46B 时弦>1.82130，改初面材料捷径<1.58350；即使任意摆位并放开共同度量，误差>.13900；裁到 .58B 仍>.00641。改裁.86B的两次转轴均已由材路端向严排。[自由螺旋频率的真双肩](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)同一初形、p到.4、ω到2.4，远片三Gram精确，两有序足/焦<.628510，全部时间两片净距>.54355156。末态两层实体补环后独网谱/焦/普通足 .272507/1.163029/1.152177，中时 .179721/1.105740/1.094177；18时格峰在 τ=.823。[可变曲率的非圆背图](results/R940-a-noncircular-Hu-back-has-a-free-planar-curvature-function-with-a-fixed-metric-and-two-rolling-balls.md)在同一原初面上全部时间谱误<.166714ppm、两侧管半径.270259，近远距>.54209112。两端帽与过渡全谱未合。
-
+[改变初体的精确 Hu 双片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)用非扩张径向变换选择初物和自身度量，全部时间在整长 .8、平芯 .064、近肩各 .072 与远侧开片上三度量分量精确相同。初开环双序全部通过半径 .270259；运动远片为非圆柱可展面，实际双序足比 <.915371，近远分离 >.54202741。补环两层在此新初度量的末态有限网谱/焦/普通足为 .255668/1.164081/1.159251。两端帽以及补环的共同全谱与全管仍缺。[保旧初形的自由频率壳](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)另有 .823 时刻真补层。
 
 ## D cap　Bour 环面的共同度量
 
