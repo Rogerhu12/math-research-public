@@ -413,3 +413,5 @@
 - 2026-12-12 07:52:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
 
 - 2026-12-12 07:57:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
+
+- 2026-12-12 08:02:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿全谱17.11 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#physical-dilations-and-two-independent-fractions-of-the-actual-disk-registrations) 三网17.04/17.14/17.11，末层中间对实放大2.85 ppm。需全张量、跨隙与锁靶。 本轮共用工作流改读双物理尺度及完整四姿二次式。
