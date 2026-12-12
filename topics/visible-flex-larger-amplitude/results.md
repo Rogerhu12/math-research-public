@@ -69,3 +69,5 @@
 - [R2200](results/R2200-physical-position-refinements-move-two-strict-all-direction-wave-witnesses-to-the-outer-shoulder.md) R2151 整球四层实物细化将早时旧点价格降至 .828212 ppb，但外肩 x=2.035668 两处重新出现 >1.21636 与 >1.15887 ppb 的严格价格。
 
 - [R2429](results/R2429-the-physical-wave-energy-must-decay-at-a-transverse-parabolic-arc-at-finite-cubic-price.md) 横截抛物弧上两支有限三次压力的实际根为 O(√|K|)，边界处不可改的误差恰为归一化零方向的残差列长。
+
+- [R2403](results/R2403-giving-the-physical-core-a-spectral-tolerance-before-choosing-the-height-compression.md) R2151 高度环四钟。另配核余量，.51953125 宽带核峰可达 .071903 ppb，含过渡时最佳整带仍为 .829435 ppb，另一时 .8125 宽带整峰降到 .456414。
