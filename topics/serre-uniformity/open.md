@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-actual-ternary-artin-resolvent-and-the-overlapping-rankin-sign**](results/R2119-the-actual-ternary-artin-resolvent-and-the-overlapping-rankin-sign.md) 已证明。原异常 p≡2 mod3、v_p(J) 非三倍、J 在三处为立方时，真实三挠划分商是 Q(√−3,∛J) 的标准表示 ρ。对 p 正则主系、三处四阶尖系的权二新形式，张量根数恒正，导子 (3pC)^4，C 只取三与 p 以外非三倍赋值的支撑。
+
+正号尚不能保证中心非零。为使原标记的有理像成为挠点，必须同时取得这个真实 Artin 商上的秩零和极点处非零的首项。 逐项核实普通辅助素与 Euler 系统假设，再用 Eisenstein 整数的范数求和研究固定型中心值。
+
 [**R2119-the-original-nonsplit-nine-level-and-two-primitive-pole-equations**](results/R2119-the-original-nonsplit-nine-level-and-two-primitive-pole-equations.md) 已证明。原曲线有九阶非裂标记时，J 的分母是 |z|^{9P}，z 的素因子均为 ±1 mod9，实际原点给出 3^e x²+3^{1−e}z^{2P}=4y³ 的互素奇解。并确定三处外号和 J−1728 的赋值。
 
 九阶非裂分支仍须排除两族大指数原始解。无有理立方根时则要利用三挠给出的实际三次扩张。 核对 S₄/V₄ 的立方根表示和两处重叠分歧的 Rankin 根数，研究原点的非整性障碍。
