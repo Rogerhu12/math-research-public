@@ -432,3 +432,5 @@
 - R940 已证明 [过零通量与实平段](results/R940-transport-and-signed-boundary-work-of-the-polar-response-across-a-change-of-type.md) 正帽边界功正且对称，系数行列式av⁴/J。通量穿零，平段可按入射一喷唯一显式推进。余匹配正负两段。
 
 - [Hu 弯肘两组任意刚姿的三材路下界](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md#对面直段与平台不能各自只改刚姿)迫共同谱误 >.0428。改由[独立远侧纵曲率和单参数整周闭合](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)保留保护芯展开、同一初度量及整宽外部真圆面；两条过渡宽 .80425。
+
+- [固定中姿的三整弧与三镜网](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)同时解两经线和四分之一腰线的三个正世界尺度；反射交点的相容二喷产生固定六标的全局正材图，在整镜网上精确匹配三个度量分量。五姿9.6 ppm原物的640扇独算，单靠移材顶点未改善盘内峰；各八分球内仍须修正。
