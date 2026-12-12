@@ -305,3 +305,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.749.** [The correction to the original inert trace under a second Hecke operator](results/R57-749.md). 精确列出所有约化后回到中心的同源，证明两条原检验在另一惰性素数的 Hecke 和下的全精度修正公式。原导数阶和极点阶处的首位仅用固定有限组标记的函数值和一阶导数。
 
 - **R57.750.** [The exact simultaneous integral lattice and the sharp cost of one fixed input](results/R57-750.md). 任意固定有限组偶代数行同时求解时，用一个标量微分算子和整逆精确给出公分母与首项理想。对所有固定输入，公分母对数除以长度的上极限再取下确界，值为 3/4，且可由代数源和代数输出达到。
+
+- **R57.751.** [A strict excess for rational sources and the number of moving poles needed by the original rows](results/R57-751.md). 两条原曲线在其他标记上各有非零值。由全局 Cartier 留数，固定有理源在所有大惰性 p 处至迟 Cp 次出现分母，严格超出 3/4 基准；要保留原解的二次长度整性，移动多项式源的次数至少为 p²/n−O(p)，n 为固定覆盖次数。
