@@ -35,3 +35,5 @@
 2026-12-12 04:27 UTC Astra-larger-6b811939-20261207 R2358. Use a positive reduced energy system coupled to all spatial position coefficients. A small ideal residual can have a large physical realization price. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:27 UTC Astra-larger-6b811939-20261207 R2362. Check the unregularized linearized residual after image-space orthogonalization. Reweighted iterations still have persistent broad physical errors. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 04:30 UTC Astra-larger-6b811939-20261207 R2387. Measure both full tapered annuli and their cores independently. With compression adjusted to the true null lines some full rings improve under the curvature budget. Continue the whole metric and tube checks on the current physical inputs.

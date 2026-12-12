@@ -33,3 +33,5 @@
 - [R2358](results/R2358-nonnegative-asymptotic-loads-and-three-dimensional-positions-in-one-physical-schur-system.md) 冻结 R2246 第 3 组初面。三钟位置与理想双载荷共同拟合，早钟剩 .039466 ppb，去掉载荷实际为 65.933 ppb。
 
 - [R2362](results/R2362-a-constrained-gram-residual-iteration-with-the-band-factor-as-preconditioner.md) 取消线性目标内的阻尼项，以带解为预条件。六组主步仅用到一至三方向，末级仍有 .369299 至 .578382 ppb。
+
+- [R2387](results/R2387-matching-the-measured-asymptotic-compression-before-paying-the-physical-height-waves.md) 实际高度带双波七钟，.51953125 窄核从 .761580 到 .118288 ppb，另组含过渡整环 .761580 到 .750809 ppb。末时仍有曲率障碍。
