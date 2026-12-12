@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2561（Three quarters of the split angular modulus with trivial entire quadratic Selmer components）**。在密度 $1/32$ 的 $\mathcal P_+$ 内相对几乎所有 $q$，$q-1$ 有平方自由正则因子 $D\ge q^{3/4-o(1)}$，素因子均大于任意预定对数幂。每个 $r\mid D$ 上同一整数环类轨道的二次特征平移为全 $r$ 群环单位，全部阶 $2r^j$ 角中心值非零，扭曲在整个环类 $r$ 子域的通常 $r^\infty$ Selmer 群为零。[完整证明](results/R2561-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md)。
+
 - **R2560（Prescribed CM torsion reductions of indivisible formal depth at split primitive divisors）**。对 $E_{225},G_{137},G_{219}$、固定真点 $P$、$h\ge2$，每个充分大分裂 $r=\pi\bar\pi$ 及任择一根均有普通 $q$ 拆尽固定阿贝尔标记，$[\pi]P$ 约化为预设满 CM 扭点，$\operatorname{ord}(P\bmod q)=mr$ 且 $h$ 不整除旧点的局部深度。利用只测单扭点的 Faltings 覆盖，可指定任意多个不同扭阶。[完整证明](results/R2560-prescribed-cm-torsion-reductions-of-indivisible-formal-depth-at-split-primitive-divisors.md)。
 
 - **R2559（Canonical inert division realizes every genuine adelic digit limit at vanishing height with an exact degree and residue cost）**。固定惯性 $\ell$ 及两生成群，其固定域内以 $\ell^k$ 除点实现任意真实双槽研究读数的逐坐标极限，高度趋零，两标记外嵌入同时趋原点。若 $M=F(P)$ 且 $e$ 为 $P$ 在 $M$ 的可除深度，相对次数恰 $\ell^{2(k-e)_+}$，次数乘高度最终为正常数，恰一个共轭留在原剩余域。[完整证明](results/R2559-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md)。
