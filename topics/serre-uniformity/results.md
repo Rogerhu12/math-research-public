@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-unequal-swapped-theta-valuations-on-ordinary-products**](results/R2119-unequal-swapped-theta-valuations-on-ordinary-products.md) 已证明。在普通可分解好纤维上，自由标记若消失则恰有四个，判别式偶、阶指数奇，并由二挠幂零方向给出。交换比值赋值非零时，椭圆曲线乘不可分解曲面的情形必在双切域全分裂。三椭圆因子情形必有 2p=e²L+|Δ|k²，e,k 奇且 q 整除 L/2，故 q<p。
+
 - [**R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios**](results/R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios.md) 已证明。若无穷处占固定正比例高度，或固定正比例分母高度落在 s 个极点，自由标记比值在次数至多十二的原双切域内模 p 次幂的秩（后一情形加 s）至少 p^{1/2−o(1)}。故原域 p 类群或赋值不被 p 整除的素数匹配至少有相应大小。纯交换存在时只需类群负部。
 
 - [**R2119-frobenius-fixed-projections-and-the-supersingular-product-test**](results/R2119-frobenius-fixed-projections-and-the-supersingular-product-test.md) 已证明。q>3、q≠p 且原 E 或共同二次扭在 q 好超奇异时，若 q 在 K 分裂，主极化可分解有完全的二次阶表示判据，阶为 Frobenius 中心化子，特别 q≤p²/r。q 惰性时，要么 q<2p 且有独立投影行，要么有反交换 Frobenius 的带标记迹零自同态和相应四元数局部符号限制。后者也足以构造分解。

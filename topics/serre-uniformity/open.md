@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-unequal-swapped-theta-valuations-on-ordinary-products**](results/R2119-unequal-swapped-theta-valuations-on-ordinary-products.md) 已证明。在普通可分解好纤维上，自由标记若消失则恰有四个，判别式偶、阶指数奇，并由二挠幂零方向给出。交换比值赋值非零时，椭圆曲线乘不可分解曲面的情形必在双切域全分裂。三椭圆因子情形必有 2p=e²L+|Δ|k²，e,k 奇且 q 整除 L/2，故 q<p。
+
+三因子结论用同一原椭圆曲线的 Serre–Tate 参数及两个混合方向，未把 q 整除 L/2 断定为充分。大素数的普通匹配只能在整个双切域全分裂。 用几何 Frobenius 对三因子的置换及法余切方向，把不等赋值约束扩充到超奇异和非二次潜在好约化。
+
 [**R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios**](results/R2119-residual-multiplicative-rank-of-the-swapped-theta-ratios.md) 已证明。若无穷处占固定正比例高度，或固定正比例分母高度落在 s 个极点，自由标记比值在次数至多十二的原双切域内模 p 次幂的秩（后一情形加 s）至少 p^{1/2−o(1)}。故原域 p 类群或赋值不被 p 整除的素数匹配至少有相应大小。纯交换存在时只需类群负部。
 
 此处 p 类群是固定一次异常对的低次域类群，但该域仍随曲线变化。剩余匹配要求赋值模 p 非零，仍需控制可分解及超椭圆支持。 改用二挠标记的几何消失判据和形变的首项限制哪些分解纤维能有不等赋值。另查许多分裂极点的不同 p 次根剩余相位。
