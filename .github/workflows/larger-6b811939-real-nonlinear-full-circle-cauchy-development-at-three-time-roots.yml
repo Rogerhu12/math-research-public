@@ -1,0 +1,235 @@
+name: Develop real compact periodic Cartesian corrections at the three-root material circle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-real-nonlinear-full-circle-cauchy-development-at-three-time-roots.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+      max-parallel: 3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Develop closed Cartesian rings and audit quintic interpolants on shifted material grids
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > physical_ring.py <<'RING'
+          """Develop a closed material latitude by the true nonlinear Cartesian Cauchy equations."""
+          import hashlib,json,sys
+          from fractions import Fraction
+          from pathlib import Path
+          import numpy as np
+          from flint import ctx
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(u,v):return np.sum(u*v,axis=-1)
+          def norm(u):return np.linalg.norm(u,axis=-1)
+          def col(v):return v[...,None]
+          
+          def model():
+              ctx.prec=320
+              last,curve=C.previous()
+              layers=[(repaired(L,D,K),D) for L,D,K in [(S.L0,S.d,S.k),(S.Lo,S.Do,S.Ko),(last,59,32)]]
+              def coefficients(t):
+                  w=S.guess(t)
+                  out=np.zeros((3,58,60))
+                  for (L,D),z in zip(layers,[w[0]*S.zinit,w[1:]@S.zold,curve(t)]):
+                      cur=0
+                      for a in range(3):
+                          for m in S.modes(L,a):
+                              n=L[m].shape[1];out[a,m,:D+1]+=L[m][:D+1]@z[cur:cur+n];cur+=n
+                      assert cur==len(z)
+                  return out
+              return coefficients,curve,layers
+          
+          def native(xs,q,t,co,basis):
+              F=S.basejet(xs,np.array([]),q,t)
+              m=np.arange(58)[:,None];c=np.cos(m*q);s=np.sin(m*q)
+              for a in range(3):
+                  f=s if a==1 else c
+                  g=m*(c if a==1 else -s)
+                  pol=[b@co[a].T for b in basis]
+                  for j,(i,trig) in enumerate([(0,f),(1,f),(0,g),(2,f),(1,g),(0,-m*m*f)]):
+                      F[:,:,j,a]+=pol[i]@trig
+              return F
+          
+          def fourier(a,order=0,shift=0.,cap=None):
+              n=len(a);k=np.fft.rfftfreq(n)*n
+              f=np.fft.rfft(a,axis=0);mult=(1j*k)**order*np.exp(1j*k*shift)
+              if cap is not None:mult[k>cap]=0
+              if order%2:mult[-1]=0
+              return np.fft.irfft(f*mult.reshape((-1,)+(1,)*(a.ndim-1)),n=n,axis=0)
+          
+          def cauchy(j,r):
+              p,u,v,_,_,vv=np.moveaxis(j,1,0)
+              _,u0,v0,_,m0,a0=np.moveaxis(r,1,0)
+              n=len(p);k=np.fft.rfftfreq(n)*n
+              s0=norm(v0);st=norm(v)
+              # The product below is written as a difference of squares to keep the true small signal.
+              df=dot(v-v0,v+v0)/(st+s0)
+              # v-v0 can be a macroscopic rigid component; compare the resulting ring data to its true raw Gram.
+              gm=-df.mean()/st.mean()
+              speed_defect=df+gm*st
+              f=np.fft.rfft(speed_defect);integ=np.zeros_like(f);integ[1:]=f[1:]/(1j*k[1:])
+              arc=np.fft.irfft(integ,n=n);arc-=arc[0]
+              dq=-arc/((1+gm)*st)
+              sprime=dot(v,vv)/st
+              dq-=((1+gm)*(st*dq+.5*sprime*dq*dq)+arc)/((1+gm)*(st+sprime*dq))
+              d=gm*p+(1+gm)*(col(dq)*v+.5*col(dq*dq)*vv)
+              b1=v+fourier(d,1);b2=vv+fourier(d,2)
+              G=dot(v0,v0);E=dot(u0,u0);H=dot(u0,v0);e=E-H*H/G
+              T=b1/col(norm(b1));c=b2-col(dot(b2,T))*T;curv=norm(c)/dot(b1,b1);c/=col(norm(c))
+              b=np.cross(T,c);cb0=a0-col(dot(a0,v0)/G)*v0
+              orientation=np.sign(dot(u0,np.cross(v0,cb0)));assert np.all(orientation==orientation[0])
+              kg=(dot(u0,a0)-H*dot(v0,a0)/G)/(G*np.sqrt(e))
+              price=curv**2-kg**2;assert price.min()>.10
+              W=col(H/np.sqrt(G))*T+col(np.sqrt(e))*(col(kg/curv)*c+col(orientation*np.sqrt(price)/curv)*b)
+              return np.stack((d,W-u)),float(gm),float(np.max(np.abs(dq)))
+          
+          def acceleration(j,r,d,w,cap):
+              _,ux,vq,xx,xq,qq=np.moveaxis(j,1,0)
+              _,u0,v0,xx0,xq0,qq0=np.moveaxis(r,1,0)
+              d1=fourier(d,1);d2=fourier(d,2);wq=fourier(w,1)
+              frame=np.stack([ux+w,vq+d1,qq+d2],axis=1)
+              rhs=np.stack([dot(u0,xx0)-dot(ux,xx)-dot(w,xx),
+                            dot(v0,xx0)-dot(vq,xx)-dot(d1,xx),
+                            dot(qq0,xx0)-dot(xq0,xq0)+dot(xq,xq)-dot(qq,xx)+dot(2*xq+wq,wq)-dot(d2,xx)],axis=1)
+              A=np.linalg.solve(frame,col(rhs))[...,0]
+              return fourier(A,cap=cap)
+          
+          def hermite(y0,v0,a0,y1,v1,a1,h,u):
+              b=h*v0;c=.5*h*h*a0;ep=y1-y0-b-c;vp=h*v1-b-2*c;ap=.5*h*h*a1-c
+              d=10*ep-4*vp+ap;e=-15*ep+7*vp-2*ap;f=6*ep-3*vp+ap
+              z=y0+u*(b+u*(c+u*(d+u*(e+u*f))))
+              g=(b+u*(2*c+u*(3*d+u*(4*e+u*5*f))))/h
+              return z,g
+          
+          def gram(j,r,u,v):
+              g0=r[:,1:3]@r[:,1:3].swapaxes(-1,-2)
+              V=j[:,1:3]+np.stack((u,v),axis=1)
+              A=V@V.swapaxes(-1,-2)-g0
+              W=np.linalg.inv(np.linalg.cholesky(g0));R=W@A@W.swapaxes(-1,-2)
+              return float(np.max(np.abs(np.linalg.eigvalsh(R)))*1.e9)
+          
+          def main(case):
+              coef,curve,layers=model()
+              clocks=[float(Fraction(s)) for s in ('10160283588252625/144115188075855872','4283550181780027581/4611686018427387904','4546179479912863033/4611686018427387904')]
+              t=([0.,.015225380246798,.5,.972,1.]+clocks)[case]
+              coeff=coef(t);ref=coef(0.)
+              checkx=np.array([.1951,.2501,.2937]);checkq=np.array([.019,.361,2.37,5.55])
+              S.L0,S.Lo=layers[0][0],layers[1][0]
+              op=S.operators((checkx,np.array([.5]),checkq),layers[2][0],59,32)
+              truth=(op.baseline(t)+op.real(curve(t)))[:-1]
+              err=np.max(np.abs(truth-native(checkx,checkq,t,coeff,S.basis_x(checkx,59))))
+              assert err<4.e-11,err
+              allrows=[]
+              for N,M in ((144,48),(224,96)):
+                  q=2*np.pi*np.arange(N)/N;shift=.371*2*np.pi/N;h=.06/M
+                  xs=.25+np.arange(-4*M,4*M+1)*(h/4)
+                  basis=S.basis_x(xs,59)
+                  J=native(xs,q,t,coeff,basis);R=native(xs,q,0.,ref,basis)
+                  K=native(xs,q+shift,t,coeff,basis);Q=native(xs,q+shift,0.,ref,basis)
+                  center=4*M;initial,gm,dq=cauchy(J[center],R[center])
+                  initial=np.stack([fourier(v,cap=N//2-3) for v in initial])
+                  print('RING_DATA',case,N,t,gm,dq,flush=True)
+                  for sign in (-1,1):
+                      step=sign*h;I=center
+                      st=initial.copy();summaries=[];buffer=[];taper=0.;full=0.;running_raw=0.;running_pos=0.;running_grad=0.
+                      cap=(N//2)-3
+                      def fun(i,Y):return np.stack([Y[1],acceleration(J[i],R[i],*Y,cap)])
+                      def held(i,d,w):
+                          d=fourier(d,shift=shift);w=fourier(w,shift=shift);v=fourier(d,1)
+                          raw=gram(K[i],Q[i],w*0,v*0);cur=gram(K[i],Q[i],w,v)
+                          # One actual compact C2 motion: multiply the Cartesian displacement by the quintic gate.
+                          z=abs(xs[i]-.25);s=np.clip((z-.03)/.03,0.,1.);gate=1-s**3*(10+s*(-15+6*s))
+                          gp=(-30*s**2*(1-s)**2)*sign/.03
+                          tapered=gram(K[i],Q[i],gate*w+gp*d,gate*v)
+                          return [raw,cur,tapered,float(norm(d).max()),float(max(norm(v).max(),norm(w).max()))]
+                      buffer.append(held(I,*st));saved=0
+                      for k0 in range(M):
+                          a=fun(I,st);mid=I+2*sign;nxt=I+4*sign
+                          b=fun(mid,st+.5*step*a);c=fun(mid,st+.5*step*b);d=fun(nxt,st+step*c)
+                          end=st+(step/6)*(a+2*b+2*c+d)
+                          if not np.all(np.isfinite(end)) or np.max(abs(end))>1e-3:break
+                          ae=fun(nxt,end)[1]
+                          for k in (1,2,3,4):
+                              draw,wr=hermite(*st,a[1],*end,ae,step,k/4)
+                              buffer.append(held(I+k*sign,draw,wr))
+                          st=end;I=nxt
+                          if (k0+1)%(M//6)==0:
+                              scores=np.max(buffer,axis=0);cum=np.maximum(np.asarray([running_raw,full,taper,running_pos,running_grad]),scores)
+                              running_raw,full,taper,running_pos,running_grad=cum.tolist()
+                              summaries.append([round(abs(xs[I]-.25),7),*cum.tolist(),*scores.tolist()])
+                              buffer=[];saved=k0+1
+                      allrows.append(dict(t=t,n=N,steps=M,side=sign,accepted=saved,summary=summaries))
+              out=Path('physical-ring-%d.json'%case);out.write_text(json.dumps(allrows,separators=(',',':'))+'\n')
+              for v in allrows:print('RING_REAL',case,v['n'],v['side'],v['accepted'],json.dumps(v['summary'],separators=(',',':')),flush=True)
+              print('PHYSICAL_RING',case,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          RING
+          python -u physical_ring.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2611-physical-ring-${{ matrix.part }}
+          path: ${{ runner.temp }}/physical-ring-*.json
