@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2667（Two nonnegative integral mixed spectra and their unequal orders at the actual ordinary center）**。由混合积的整下降得 $r=\sqrt{q_Aq_B}$ 正有理，真谱 $Y_\pm=X_\eta+X_{\eta^{-1}}\pm2r P_A(\eta) P_B(\eta)$ 全部为实圆分非负整数。$D_i^\pm\in p^{i-1}\mathbf Z_{\ge0}$，总和 $4D_i$。两支恰一保持原中心阶和首项赋值，另一支恒零或提高两倍奇数阶。[完整证明](results/R2667-two-nonnegative-integral-mixed-spectra-and-their-unequal-orders-at-the-actual-ordinary-center.md)。
+
 - **R2666（Exact growth of every finite primary factor in point-stable cyclic fields and simultaneous divisibility over one Northcott field）**。R2 固定非 CM 秩至少二曲线对所有大 $p$、任意 $n$ 都有无穷多个循环 $p^n$ 域，真点和整个模 $p$ Selmer 不变。第 $i$ 层原整 $\Sha$ 限制嵌为 $p^i$ 倍、范数满射、可除余秩不变，有限约化的初等因子 $p^e$ 精确变 $p^{e+i}$，给出各 $\operatorname{Sel}_{p^m}$ 精确阶。单 $p$ 无限塔整主部为恰 $\dim\Sha(\mathbf Q)[p]$ 条 Prüfer 线。一个全实、各处局部度有限且具 Northcott 性的可解逐层域上所有大 $p$ 的整个通常主部同时可除，原整群不主化，真点不增。[完整证明](results/R2666-exact-growth-of-every-finite-primary-factor-in-point-stable-cyclic-fields-and-simultaneous-divisibility-over-one-northcott-field.md)。
 
 - **R2665（A finite rank-zero Cassels–Tate model for the original Selmer tower and its lift pairings）**。充分大普通 $p\equiv1\bmod360$，第一野层上跨 $h$ 步的实范数核秩零，整个通常主部 $Y_h$ 自由于 $\mathbf Z/p^h$，秩 $2\lambda_p$。自伴有理旋转的不变群 $Z_h$ 就是原 $\operatorname{Sel}_{p^h}$，迹给真实过渡。在 $Y_{2h}$ 的完美 Cassels–Tate 配对中对提升作一次旋转差，得 $Z_h$ 上的交替型，根基恰为 $Z_{2h}$ 的迹像，非退化商与原通常配对去根基后等距。[完整证明](results/R2665-a-finite-rank-zero-cassels-tate-model-for-the-original-selmer-tower-and-its-lift-pairings.md)。
