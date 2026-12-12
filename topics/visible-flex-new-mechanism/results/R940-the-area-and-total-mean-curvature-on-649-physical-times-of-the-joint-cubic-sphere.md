@@ -186,3 +186,35 @@ For T18 fix the physical half-width \(w=10^{-6}\) in the horizontal \(y\) direct
 The section gap exceeds 2.2569. The mirror preparation can be taken close enough to preserve its margin. Hence **the two exact-area endpoints differ in enclosed volume by more than \(4.49\,10^{-6}\)**. This proves image change even at the terminal time after optimizing over every rigid motion. The actual two marked antipodal pairs retain their strict margin at this width: their raw lower bound is .89711524, while \(0.30(D_0+2w)<.896473\). The endpoint normalization displaces a point from the symmetry center by at most \(D_0j\) up to an arbitrarily small preparation cost.
 
 There is also a sufficient all-time budget independent of the finer area quadrature. If the T18 original recomputation at .29902 closes on all boxes, reserve an arbitrarily small part for the mirror preparation. The fixed-width insertion keeps the remaining radius and raises the initial diameter by at most \(2w\) plus its preparation tolerance. With \(e'=.000610001\) and \(d_t=\sqrt{A'_0/A'_t}\), the established two-sided metric bound before rescaling gives \(d_t\ge\sqrt{(1-e')/(1+e')}\). Thus \(d_t(.29902)>.2988376\), while the new initial tenth-diameter is below .2988243 after small preparation. The scaled physical movie then has exactly constant area, the two endpoint witnesses above, and a full tube. In addition, writing \(\mu=A'_0/A_{W'}\), all scaled forms lie between \(\mu(1-e')/(1+e')\) and \(\mu(1+e')/(1-e')\) times the same smooth \(W'\). Centering these two bounds yields registered error \(2e'/(1+e'^2)<.001220002\). The 28-clock area enclosure can sharpen this spectral budget and can certify the radius directly using the original .298832 if the area change is sufficiently small. The stronger-radius comparison here applies only to T18.
+
+
+## A quadratic normal support keeps every waist point and adjusts both integrals
+
+For a regular oriented embedded sphere with position \(X\), outward normal \(N\) and \(S=dN\), let \(z(n)=n\cdot e_3\) on the unit normal sphere. The support displacement of \(h\) is \(W_h=h(n)n+\nabla h(n)\). Its derivative is \(C_h\,dN\), with \(C_h=\nabla^2 h+hI\) tangent to the normal sphere. Along the regular branch from \(h=0\), the normal of \(Y=X+W_h(N)\) is the original normal. Total mean curvature and area of the **physical image** satisfy
+\[
+ M_Y=M_X+\int_{S^2}h\,d\sigma,\qquad
+ A_Y=A_X+2\int_X Hh(N)\,dA+
+       \int_{S^2}\left(h^2-\tfrac12|\nabla h|^2\right)d\sigma .
+\]
+Indeed the area factor is \(\det(I+C_hS)\). Its linear integral is the ordinary first area variation, and its quadratic integral is \(\int_X K\det C_h(N)\,dA\). The degree-one Gauss map and integration by parts on the unit sphere give the stated quadratic term. The curvature numerator for \(M_Y\) gains \(\tfrac12 K\,\mathrm{tr}(C_h)\), which integrates to the displayed linear term. These formulas do not require Gauss-map injectivity. For an initially \(C^2\) position, a regular support image has local \(C^2\) graph representations: in a tangent-plane coordinate its unit normal is \(C^1\) by the \(C^1\) inverse function theorem. A \(C^2\) registration in the prescribed material coordinates still requires its own construction, or a smooth physical input with enough margin.
+
+Taking \(h=-a z^2/2\) leaves \(X\) and \(N\) fixed everywhere \(N_z=0\), including the actual marked equator. Put \(U=\int_X Hz(N)^2\,dA\). The two eigenvalues of \(C_{z^2/2}\) are \(1-3z^2/2\) and \(-z^2/2\), so
+\[
+ A(a)=A-aU-\pi a^2/15,\qquad M(a)=M-2\pi a/3 .
+\]
+A subsequent positive similarity \(d\) can meet prescribed \(A_*,M_*\) by solving
+\[
+ A_*(M-2\pi a/3)^2=M_*^2(A-aU-\pi a^2/15),\qquad
+ d=M_* /(M-2\pi a/3)
+\]
+on a regular branch with \(d>0\) and nonzero denominator. For the new true Cartesian first derivatives one subtracts \(a[(e_3-zN)dz-z^2dN/2]\) before multiplying by \(d\). Dotting those first derivatives with \(dN\) also gives their actual second form. Thus the full Gram matrix, signed principal curvatures, support and both global scalar residuals can all be evaluated using only the original two jets. Near a vertical normal a positive \(a\) adds roughly \(a/2\) to both signed curvature radii. Near the equator it subtracts roughly \(a\) in the vertical tangent direction. This explains the choice from the measured locations in the preceding section.
+
+A version without the final similarity works even where the linear area response vanishes. Choose \(p=3z^2/(4\pi)\) and two independent zero-average axisymmetric polynomials, for example \(z^4-3z^2/5\) and \(z^6-3z^2/7\). Orthogonalize the last two in the positive quadratic form \(-Q(f)=\int_{S^2}(|\nabla f|^2/2-f^2)\,d\sigma\), giving \(q_1,q_2\) of unit norm. Positivity follows from the spherical spectral gap above the coordinate functions, since both polynomials are even and mean zero. All three supports and their first derivatives vanish at the equator. Write \(m_t=M_*-M_t\), \(h_t=m_tp+s_t\cdot(q_1,q_2)\). Then \(M_{Y_t}=M_*\) and
+\[
+ A_{Y_t}=A_m(t)+b(t)\cdot s_t-|s_t|^2
+\]
+with \(A_m\) the area for \(s=0\) and \(b_i=2\int_X Hq_i(N)\,dA+2m_tQ(p,q_i)\), where \(Q(\cdot,\cdot)\) is the polar form of \(Q\). For any \(A_*\le \min_t A_m(t)\), put \(\delta=A_m-A_*\). Approximate the continuous planar vector \(b\) uniformly within \(\eta>0\) by a polygonal path avoiding the origin and take its unit direction \(v\). Such paths exist by perturbing finitely many vertices and avoiding lines through the origin. Thus \(\beta=b\cdot v\ge-\eta\). The continuous choice
+\[
+             s_t=-\frac{\sqrt{\beta^2+4\delta}-\beta}{2}\,v
+\]
+achieves both scalar equalities and satisfies \(|s_t|\le\eta+\sqrt{\max\delta}\). If \(|b|\ge c>0\) one can take \(v=b/|b|\), giving the sharper \(|s_t|\le \max\delta/c\). For a quarter-turn, time-reflected input, construct on the half interval and reflect, since all three supports commute with that rotation. Every waist position is unaltered throughout. These corrections produce embedded regular images when their size fits the original geometric margin. The common metric and the margin at the original normalized radius have to be priced on the changed movies.
