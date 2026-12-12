@@ -487,3 +487,5 @@
 [双积分、凸包与整时法管不变的局部真实球面改形](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#an-actual-changed-spherical-movie-with-the-complete-normal-tube)。新球的末足第一形式相对原物变>.00010245898，仍有两签与正像距；相邻小节给双片对同一冻结比较度量的实测结果。
 
 - R940 已证明 [联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。
+
+[九个真实型面、三叠加材图的整时闭球法管](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#complete-normal-tube-of-the-nine-profile-hersch-sphere)。D₀<6.31802434，两签>1.89655466/3.16269661、去标>.48770，完整时空间嵌入且reach≥D₀/10。97钟固定靶独谱.868463。
