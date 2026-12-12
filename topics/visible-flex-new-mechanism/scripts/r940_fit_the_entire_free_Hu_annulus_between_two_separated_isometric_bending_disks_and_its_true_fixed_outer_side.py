@@ -164,6 +164,46 @@ def restore(c,folder,make,rad,m):
     return base,frame,int(abs(orbit[0])),dict(radii=selected['radii'],gain=win['gain'],controls=win['coefficients'])
 
 
+def rolling_support_cuts(world,controls,H,rad,frame,knots,times):
+    """Choose real movable marks for the support planes forced by the protected inward balls."""
+    pmax=lam*a;ymax=mu*a
+    angles=np.arange(40)*(2*np.pi/40);cp,sp=np.cos(angles),np.sin(angles)
+    ring=np.r_[0.,.5,1.]
+    px=np.ravel(ring[:,None]*pmax*cp);yy=np.ravel(ring[:,None]*ymax*sp)
+    tilt=np.unique(np.r_[np.linspace(-1.15,1.15,13),np.arctan2(.90-.27,pmax)])
+    az=np.array([0.,.16,-.16,.38,-.38])
+    tt,aa=np.broadcast_arrays(tilt[:,None],az[None,:])
+    D=(np.c_[np.ravel(np.cos(tt)*np.cos(aa)),np.ravel(np.cos(tt)*np.sin(aa)),np.ravel(np.sin(tt))]@frame.T)
+    moving=(H[0].sum(axis=1)>2.e-7)
+    ids=np.flatnonzero(moving)
+    if not len(ids):raise ArithmeticError('positive annular chord weights missing')
+    allidx=np.arange(H.shape[1]);rows=[];values=[];record=[]
+    for t in times:
+        h=clock(t,knots);p=step(t);k=2.1*(1.-p);z=.315+.585*p*p
+        X=np.c_[px*np.sinc(k*px/np.pi),yy,z+.5*k*px**2*np.sinc(k*px/(2*np.pi))**2]@frame.T
+        N=np.c_[-np.sin(k*px),np.zeros(len(px)),np.cos(k*px)]@frame.T
+        required=np.max(np.abs(X@D.T)+.27*(1.-np.abs(N@D.T)),axis=0)
+        active=np.flatnonzero(required>1.351295+1.e-8)
+        if not len(active):continue
+        direction=D[active];target=required[active];full=world(t,controls,allidx)[0]
+        projection=full@direction.T;fixed=np.max(abs(projection[~moving]),axis=0)
+        # The finite support is installed on an actual material site. Select
+        # using achievable motion to avoid a clamped site with zero derivative.
+        attain=abs(projection[ids])+.13*H[0,ids].sum(axis=1)[:,None]
+        ii=ids[np.argmax(attain,axis=0)];component=np.arange(len(ii))
+        sign=np.where(projection[ii,component]>=0.,1.,-1.)
+        for j in range(len(target)):
+            if fixed[j]>=target[j]:continue
+            v=direction[j];i=ii[j]
+            T=-sign[j]*H[0,i,:,None]*v
+            rows.append(csr_matrix((h[:,None,None]*T).reshape(1,-1)))
+            values.append(target[j]-sign[j]*projection[i,j])
+        record.append(dict(time=float(t),tested=len(target),
+                           largest_actual_support_deficit=float(np.max(target-abs(projection).max(axis=0)))))
+    if not rows:raise ArithmeticError('no forced overhanging annular support plane found')
+    return vstack(rows),np.asarray(values),record
+
+
 def graph_cut(graph,terminal,reference,H,knots):
     """An integer terminal energy and a finite convex initial squared-chord support."""
     report=net.solve(graph,terminal,27)
@@ -273,8 +313,10 @@ def run(c,folder,make,geometry,saved):
             g=net.network(ref,rad,m,a,hard)
             cut,residual,graph_price,graph_info=graph_cut(g,terminal,ref,H,knots)
             result.setdefault('initial_endpoint_networks',[]).append(graph_info)
-            A=vstack((A,cut));values=np.r_[values,residual];kinds=np.r_[kinds,4]
-            scale=np.r_[scale,1.]
+            support,deficit,support_info=rolling_support_cuts(world,co,H,rad,frame,knots,times)
+            result.setdefault('inward_ball_supports',[]).append(support_info)
+            A=vstack((A,cut,support));values=np.r_[values,residual,deficit];kinds=np.r_[kinds,4,np.full(len(deficit),5)]
+            scale=np.r_[scale,1.,1.]
         Svar=csr_matrix((-scale[kinds],(np.arange(len(kinds)),kinds)),shape=(len(kinds),len(scale)))
         trust=(.085 if turn<4 else .048)
         stepcap=np.full(co.shape,trust)
@@ -282,8 +324,8 @@ def run(c,folder,make,geometry,saved):
         # centered ball; positivity of the annular partition holds in space.
         room=np.maximum(0.,1.343-np.linalg.norm(co[0],axis=1))/np.sqrt(3)
         if not resumed:stepcap[0]=np.minimum(trust,room[:,None])
-        prices=[1.5,2.1,1.1,1.]+([1.5] if resumed else [])
-        goals=[.04,.965,.965,.965]+([0.] if resumed else [])
+        prices=[1.5,2.1,1.1,1.]+([1.5,3.] if resumed else [])
+        goals=[.04,.965,.965,.965]+([0.,0.] if resumed else [])
         Aall=hstack((A,Svar));ball_ub=np.asarray(goals)[kinds]-values
         if resumed:
             # The linear solve may move tangentially on a saturated anchor.
@@ -298,7 +340,7 @@ def run(c,folder,make,geometry,saved):
                     bounds=[(-v,v) for v in stepcap.ravel()]+[(0.,None)]*len(scale),method='highs')
         if not sol.success:raise ArithmeticError(sol.message)
         direction=sol.x[:-len(scale)].reshape(co.shape);sc,baseline=scores(price(co,held,False))
-        if resumed:sc+=1.5*np.log(max(1.,graph_price(ref)))
+        if resumed:sc+=1.5*np.log(max(1.,graph_price(ref)))+3.*max(0.,deficit.max())
         tests=[]
         for g in (.08,.19,.38,.66,1.):
             trial=co+g*direction
@@ -309,7 +351,8 @@ def run(c,folder,make,geometry,saved):
             ratio=0.
             if resumed:
                 ratio=graph_price(world(0.,trial,all_nodes))
-                ss+=1.5*np.log(max(1.,ratio))
+                new_support=deficit+support@(trial-co).ravel()
+                ss+=1.5*np.log(max(1.,ratio))+3.*max(0.,new_support.max())
             tests.append(dict(gain=g,score=ss,peaks=pe.tolist(),old_graph_ratio=ratio,controls=trial.tolist()))
         result['proposals'].append(dict(step=turn,parent=sc,parent_peaks=baseline.tolist(),tested=tests));bestrow=min(tests,key=lambda x:x['score'])
         if bestrow['score']<sc-1.e-6:
