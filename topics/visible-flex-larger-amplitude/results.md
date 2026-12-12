@@ -21,3 +21,5 @@
 - [R2457](results/R2457-whole-time-transport-of-a-reference-saddle-island-and-exclusion-of-other-characteristic-contacts.md) 覆盖整个负曲率岛的刚性内片只须固定边界正性，另给移动原岛的双标量排除及全时根盒判据。
 
 - [R2453](results/R2453-three-independent-physical-saddle-loads.md) 三钟分别拟合两个光滑非负载荷后独立网峰 .147253、.214117、.702040 ppb，同步裸位置仍有 7.100、4.759、12.994 ppb。
+
+- [R2220](results/R2220-full-metric-refinement-on-a-fixed-98-percent-of-the-thick-sphere-with-all-remaining-material-still-below-one-ppm.md) R2151 原像原初面上全时一致收敛于固定超过 98% 面积闭集，全部余区低于 .90 ppm；每个盘的面积不变仍限制全域。
