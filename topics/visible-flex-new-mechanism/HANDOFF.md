@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：0f53986457a02a9393b5baec9c1df7f399ee60b2。
+最近已读公开根与本题 README 的提交：a8325356b54a99b70963ee3176f231da72eb1807。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [正面积空内点仍真降](results/R940-an-open-region-of-exact-spectral-saturation-is-necessary-to-prevent-fixed-metric-descent.md) 固定g，C²整时驻留强迫单姿开片两征值恒1±E或一征值恒峰且其简单特征线映成直母线。保两环几何余及单姿C²紧性时正平台同需此二择。待排开片或控退化。
 
-[118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。
+[应力势有向面积](results/R940-a-signed-area-identity-excludes-balanced-peak-measures-even-with-open-saturation-on-a-thick-sphere.md) 单姿C¹,¹，正误不降须同号双极值落在非严格椭圆处或异号双峰的(F·n,n)围零。适用于两自由环正平台，容许开峰和奇异应力，仍需控几何余、梯度与二择。
 
 [764整时五网和同一时刻](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) 十六段共中面，管≥.298648、D₀<2.986404，0<18(1−t)≤.012316同刻双宏，右端去标>.0000520705D₀，五网各4464229字节。待同靶1 ppm及精化。
 
