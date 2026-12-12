@@ -2,5 +2,28 @@
   "precision": 180,
   "panels": 96,
   "degree": 12,
-  "time_subdivision": 4
+  "time_subdivision": 4,
+  "polar_only": true,
+  "symbol_latitudes": [
+    0.831,
+    0.901,
+    0.963,
+    0.987,
+    0.9973
+  ],
+  "symbol_angles": [
+    [
+      1,
+      16
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      7,
+      32
+    ]
+  ],
+  "curve_subdivision": 4
 }
