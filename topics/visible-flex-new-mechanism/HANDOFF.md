@@ -32,9 +32,9 @@
 
 [定宽末态和三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)：十八次实球沿y镜插.00003，全时全材<610.001 ppm、初径<2.988301、全管≥.2988315，末时材料幅>.3002091D₀、去标>1.1052 ppm D₀。另件三弧118段母全时管≥.298750，沿y插.000349后同末时去标>12.7258 ppm D₀，静靶<1622.160 ppm。四腰标在单段三次上强制误差>2.44 ppm。
 
-[两实物的全表](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：649时两网面积价T18约16.06 ppm、JT54约9.10 ppm；JT54初面积有向23.548822658±8.98e−10。整体平行与相似校正两矩后，JT54同靶样点误差升到7834 ppm。T18可把全时间面积与总平均曲率分别逼近到3.49e−12与2.98e−10，尚需计算有限系数。
+[全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：JT54两完整面积严分，任何配准或静靶误差>9.09648606 ppm。T18面积价约16.06 ppm；双镜交换插条同时等化两矩并给末体积差，后继须自验初径、管、全谱。
 
-[平片扰动](results/R940-one-sided-variations-on-a-planar-disk-keep-the-full-original-reach-and-diameter-of-a-closed-sphere.md)严格保单体原管和直径。[紧参考集的材料光顺与细链](results/R940-a-material-smoothing-of-movies-near-a-compact-family-of-thick-embedded-spheres-loses-vanishing-reach.md)可得整管损失趋零的完整真电影。跨时精确运动、固定输入精化与最新独立物见[全局清单](GAPS.md)。
+[临界球的焦曲率与普通接触](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md)：有中央内球且r<H<5r时，几乎处处饱和须有正立体角的暴露焦足。解析空间胞可按二次、三次齐次结式定位。整球光顺、平片保管、各支实物和精化缺口见[全局清单](GAPS.md)。
 
 ## C exact jet extension
 
