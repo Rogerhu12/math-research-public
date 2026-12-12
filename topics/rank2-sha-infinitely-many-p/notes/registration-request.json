@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2367,
-      "source": "notes/2026-12-12-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md",
-      "result": "results/R2367-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md",
-      "title": "An infinite elementary ring class tower with one fixed rank-zero norm kernel, exact primary lengths and cohomologically trivial descent",
-      "summary": "对密度一 $r$，以真联合初形最小次数 $\\kappa$ 选一固定循环范数核 $A/K$ 和无限初等反圆分塔。每层 $D$ 上点群及整个通常 Sha 有限且 $v_r\\#\\Sha(A/D)=2\\kappa[D:K]$。限制得所有子群不变量，核限制满射，主群上同调平凡。"
+      "number": 2371,
+      "source": "notes/2026-12-12-free-primary-tate-shafarevich-modules-and-simultaneous-corestriction-of-the-original-selmer-group-in-a-selected-ring-class-tower.md",
+      "result": "results/R2371-free-primary-tate-shafarevich-modules-and-simultaneous-corestriction-of-the-original-selmer-group-in-a-selected-ring-class-tower.md",
+      "title": "Free primary Tate–Shafarevich modules and simultaneous corestriction of the original Selmer group in a selected ring class tower",
+      "summary": "以截断指数和齐次 $H^2$ 障碍选取真无限初等塔。范数核的整个主群及原曲线通常 $\\operatorname{Sel}_r$ 分别为底层模张量正则群环，控制所有子域核限制和 $\\pi$ 初等因子。反射域 $F^+$ 上两维数为 $\\kappa[F^+:\\mathbf Q]$ 和 $s_r[F^+:\\mathbf Q]$。"
     },
     {
-      "number": 2368,
-      "source": "notes/2026-12-12-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md",
-      "result": "results/R2368-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md",
-      "title": "One small-height division point marks every study prime and the affine fields have an exact common discriminant",
-      "summary": "全体 $p\\mid N$ 一起只需一枚高度 $O(p_{\\min}^{-1/2})$ 的真除点作标记。仿射域给处处未分歧的循环 $N$ 次覆盖及相同判别式，$E_{225}$ 同倍区间在全部相关分歧处有同局部代数。若所有原余秩均至少二，同一判别式的域数大于 $N^2$。"
+      "number": 2372,
+      "source": "notes/2026-12-12-the-minimum-discriminant-affine-cm-field-tree-has-exactly-p-to-the-usual-corank-infinitely-prolongable-children.md",
+      "result": "results/R2372-the-minimum-discriminant-affine-cm-field-tree-has-exactly-p-to-the-usual-corank-infinitely-prolongable-children.md",
+      "title": "The minimum-discriminant affine CM field tree has exactly $p$ to the usual corank infinitely prolongable children",
+      "summary": "固定单侧线性商的满仿射域有精确判别式下界。所有取等者组成域树，旧点父节点的无穷续枝数为 $p^s$，$s$ 为原通常余秩。某一有限深度可续子枝数低于 $p^2$ 即证明主部有限。"
     },
     {
-      "number": 2369,
-      "source": "notes/2026-12-12-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md",
-      "result": "results/R2369-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md",
-      "title": "One compatible unit disk solution of all two-type rotation equations and the exact cost at every prefix",
-      "summary": "选定每个分裂素的同一取向，单位方向要求一次整差分像，收缩方向要求二次，另一嵌入只要求整系数。对两型同时在单位圆盘有一组逐阶相容、紧子盘绝对收敛的旋转差分解，当且仅当所保留的通常主部全部无限。任一前缀最小倍数恰为惯性阶乘与普通二次逆公分母之积，闭单位盘额外复代价为 $\\exp(o(N))$。"
+      "number": 2373,
+      "source": "notes/2026-12-12-critical-hankel-rigidity-and-a-boundary-energy-obstruction-for-the-compatible-rotation-equation.md",
+      "result": "results/R2373-critical-hankel-rigidity-and-a-boundary-energy-obstruction-for-the-compatible-rotation-equation.md",
+      "title": "Critical Hankel rigidity and a boundary energy obstruction for the compatible rotation equation",
+      "summary": "代数坐标有固定公分母的源若满足 $\\sum_{j\\le m}j|[z^{6j}]A|^2=o(m)$，则 $A/U$ 有理。相容旋转方程仍可令各源分别仅一个代数系数有分母，且除有限源外首项整。将有限回缩推广至亚纯截面，证明这些解的总加权边界能量不为 $o(m)$，尤其不可能在单位圆上总平方可和。"
     },
     {
-      "number": 2370,
-      "source": "notes/2026-12-12-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md",
-      "result": "results/R2370-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md",
-      "title": "Small Weil fibers for every usual class and the minimum degree needed to put several of their points in a solvable extension",
-      "summary": "每个有限通常 Selmer 类有真实小高度 Weil 纤维，点域消去对侧分量。经单位根幂移动可在 $K^{ab}$ 上实现含独立 $\\prod A_{n_i}$ 的分解域。使每纤维有点落入最大可解扩张的底域度至少 $\\prod n_i$，在标量底上取等。"
+      "number": 2374,
+      "source": "notes/2026-12-12-the-center-and-the-degree-of-the-normal-closure-of-small-divided-points-recover-the-subgroup-of-usual-classes.md",
+      "result": "results/R2374-the-center-and-the-degree-of-the-normal-closure-of-small-divided-points-recover-the-subgroup-of-usual-classes.md",
+      "title": "The center and the degree of the normal closure of small divided points recover the subgroup of usual classes",
+      "summary": "固定底域 $F_0=K^{ab}$ 添加全部旧点的全部除点。实际独立小纤维点再取除点的合成域相对次数恰为 $(\\prod n_i)|\\langle z_i\\rangle|$，正规闭包的中心与所选通常类子群对偶。全层次数除去纤维次数读出整个 $\\Sha[p^m]$ 的阶。"
     }
   ],
   "read_results": []
