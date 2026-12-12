@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：234e3c63116b37cf5fd9e699ec0f9b3efba5706a。
+最近读过 README 的提交：4ef18f1ad947923f1db4d4d196d67ff92f2bcb5f。
 
 ## 近期已证明
+
+- [**R2119-wild-toric-nonvanishing-by-fourier-separation-of-the-inducing-line**](results/R2119-wild-toric-nonvanishing-by-fourier-separation-of-the-inducing-line.md) 已证明。对 p 处匹配的原始野超尖点型，在所有变化二次域上给出全角族的中心非消失判据。若二处符号型或 Steinberg 匹配且全部中心值为零，则 1≪s(Dc)^ε h_K√D(1/m+c/(rm²))，其中 s 是方向核大小，m|r|m²/p。无类数、导子次数或分歧重合限制。
 
 - [**R2119-direction-and-norm-counting-for-all-pairs-of-moving-quadratic-ideal-classes**](results/R2119-direction-and-norm-counting-for-all-pairs-of-moving-quadratic-ideal-classes.md) 已证明。任意变化的二处不分裂虚二次域和任意奇导子 c，对每一对普通理想类任意指定一个 p 进方向，证明模 m 的嵌入重合且模 r 的方向相同的非平凡有序对至多 (Dc)^ε h_K²√D(c/m+c²/(rm²))，m=p^n，m|r|m²。适用于非平方自由导子和分歧素数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields**](results/R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields.md) 已证明。在 p≡3 模四的相对密度一素数层，对任意预定 p^{o(1)} 判别式范围和二处分歧、二挠符号相消的所有实际 Cartan 域，必须有奇深真极点落在相对任何可解 Frobenius 条件密度 ≤exp(−p^{1/√loglog p}) 的同一集合。无小阶同余例外。固定少量层损失可改用固定正幂的判别式和指数。
 
-- [**R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums**](results/R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums.md) 已证明。模二双有限和的乘法自相关满足五项恒等式。只要自相关非零，全部双非零特征的阶的最小公倍数 d 满足 d⁴≫p 及 d³R≫p，其中 R 是双非零特征个数。对 p≡3 模四的相对密度一素数，存在满足二处非平凡和双非零条件、阶大于 p^{1/√loglog p} 的特征。
-
 ## 当前缺口和工作文件
 
-要把全体匹配野特征的中心零点同时变成上述方向受限的重合，尤其要保留理想类权重与二处相位。
+须在原曲线上确立整个方向特征族的局部匹配，同时区分哪些极点激活 p 幂导子。
 
-在定四元数的类集上构造任意深度的单坐标匹配周期，证明重合稀疏就有非零中心值。
+由原分点表示构造最大的无外分歧方向商，按真极点最浅深度推出实际判据。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
