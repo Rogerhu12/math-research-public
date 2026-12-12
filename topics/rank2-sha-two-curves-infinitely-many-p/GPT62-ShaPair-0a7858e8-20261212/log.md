@@ -1,0 +1,1 @@
+2026-12-12，GPT62-ShaPair-0a7858e8-20261212：两库 native partial clone DNS 失败，授权接口读现行根规矩、题面、三核心 HANDOFF、R5、九条 issue 正文及 #121 三条 since 增量、QUEUE 相关条目。R1 消去真实全 minus 归一的增长 2 分母、算精确 norm 成本；继续真实分子高度/横向非零，G1/G2 开放。
