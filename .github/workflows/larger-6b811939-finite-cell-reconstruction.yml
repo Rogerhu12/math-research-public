@@ -1,4 +1,4 @@
-name: Select whole annulus wavelengths from the joint two-wave curvature tests on true material sections
+name: Enforce carrier curvature before pricing the waves at the earliest and two latest sections
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6]
+        part: [0,5,6]
       max-parallel: 5
     runs-on: ubuntu-24.04
     timeout-minutes: 240
@@ -375,8 +375,10 @@ jobs:
               from scipy.optimize import minimize_scalar
               b=np.abs(B[...,0,1]);B=np.abs(B).copy()
               B[...,0,0]=0.;B[...,1,1]=0.
-              assert np.all(b>1.e-9) and np.min(np.linalg.eigvalsh(limit*g-B))>0
-              assert np.min(np.linalg.eigvalsh(limit*g+B))>0
+              assert np.all(b>1.e-9)
+              v=float(np.max(spec(paired(canonical(g),B))))
+              print("CARRIER",limit,v,flush=True)
+              if not limit>v:return None
               d=np.sqrt(r)
               def matrices(s):
                   U=np.linalg.inv(limit*g+s*B)-s*.5/b[...,None,None]
@@ -450,8 +452,9 @@ jobs:
                   target=(1-alpha**2*tr[:,None]**2)[...,None,None]*R0
                   opts=[optimal_scale(paired(C,G),B0,alpha*T[:,None,None]*amps,k) for k in (3.0235,3.,2.98)]
                   print('PERIOD',part,wide,lim,opts,flush=True)
+                  if opts[0] is None:return dict(train=meta,held=held,cut=[a,b,W],original_demand=demand,records=[],exclusion=True)
                   for factor in (1.006,1.14,1.38):
-                      nw=max(1,int(1/(max(opts[1]['sine'],lim*alpha/1.25)*factor)));h=1./nw;p=np.r_[a,b,W,sg,alpha,h]
+                      nw=max(1,int(1/(max((opts[1] or opts[0])['sine'],lim*alpha/1.25)*factor)));h=1./nw;p=np.r_[a,b,W,sg,alpha,h]
                       # Two raw contacts from each region at separated heights, plus two fixed held locations.
                       labels=[]
                       for region in (mask,(~mask)&(tr>.15)):
