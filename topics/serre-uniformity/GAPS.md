@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-removing-the-entire-dyadic-reducible-exception-by-a-radial-difference**](results/R2119-removing-the-entire-dyadic-reducible-exception-by-a-radial-difference.md) 已证明。二处分歧四型在每个充分大惰性 p 上均必须击中 p² exp(−C log₂p log₃p) 个不可约剩余系统对应的复线。故要么有一个在任意可解域条件下相对密度 ≤exp(−p^ε) 的奇异因子，要么有 ≥p^{1−2ε} 个不同奇异因子。用径向差分消去全部可能可约的标号，孤立图项的范数比只能成正负一比例，故秩下界保留。
+
+九倍层在二处未歧，不能沿用此消去。大像中的极端 Frobenius 同时奇异在抽象层面仍然可能。
+
 [**R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime**](results/R2119-a-nearly-linear-number-of-distinct-singular-primes-or-one-exponential-tail-prime.md) 已证明。在每个充分大的惰性层，K=Q(√−3) 的两种实际配对若去 6p 全为三次局部因子，则导子或含小阶剩余类 q^{2a}=1（模 p，a≤exp((log₂p)²)），或含一个相对密度 ≤exp(−p^ε) 的奇异素数，或至少有 p^{1−2ε} 个不同的奇异素因子。相对密度对任意可解域条件成立。二处分歧型在除 X^{o(1)} 个层外可删首项。
 
 即使极小密度的素数也可能出现在实际导子里。还须排除可约系统、多素因子累积和单个高度奇异的因子，不能由密度直接估计实际个数。
