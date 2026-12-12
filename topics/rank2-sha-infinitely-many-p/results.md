@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2681（One bounded coefficient-nine table is a rationally calibrated square root of the actual mixed Robert spectrum）**。固定 $E_9$ 三次标记有界整表的居中真环类和 $T_i$ 给 $X_\eta=qT_i(\eta)^2$，正有理 $q$ 与 $p,i$ 无关。取反对称整数坐标再解一次循环差，所得有理矩阵每项分母恰 $p^{(n-t)_+}$，$t=v_p U_{225}'(0)$。经固定有理比例与 Frobenius 标度，其 Gram 恰为选定非负混合谱，所有项分母均 $p^{(n-2t)_+}$。[完整证明](results/R2681-one-bounded-coefficient-nine-table-is-a-rationally-calibrated-square-root-of-the-actual-mixed-robert-spectrum.md)。
+
 - **R2680（Unbounded exceptional inertia with full companion Sha vanishing and exact denominator at every depth）**。任意新惯性 $H=C_{p^h}$，由全范数核 $J[\sigma-1]=B[p^h]$ 与真约化差同长，得到整个 $B(F')$ 通常主部为零，整点格分裂。两点有理商精确整胶合障碍等于 $\Theta\bmod p^h$，若模 $p$ 非零则分母恰 $p^h$。深旧轴在全部非平凡新阶读出 $d/2$。[完整证明](results/R2680-unbounded-exceptional-inertia-with-full-companion-sha-vanishing-and-exact-denominator-at-every-depth.md)。
 
 - **R2679（Maximal Cartier rank of the two old cubic angles of the coefficient-nine orbit）**。各充分大分裂 $p$、每个 $s\ge0$，$E_9$ 稳定轨道及其星号的全部 $2p^s$ 个 Cartier 分支联合满秩。两条残余的各 $p$ 条 Euler 导数在 $\overline{\mathbf F}_p(T)$ 上线性无关，任一非零有理组合超越，两种校准正谱皆在各自充分深层严格正。[完整证明](results/R2679-maximal-cartier-rank-of-the-two-old-cubic-angles-of-the-coefficient-nine-orbit.md)。
