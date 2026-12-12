@@ -121,7 +121,7 @@ def main():
     ref=raw.B@old['coeff'][0];don=old['donor']
     _,_,A0,M0,_=free.geo.moments(ref,np.zeros_like(ref),raw.B@don,ws,0.,0.,True)
     off=float(bal['offset'])+float(saved['offset'])
-    def section(c):return free.prev.Section(model,c,off,tab,ws,don,[M0,M0*M0-4*np.pi*A0])
+    def section(c,numeric_offset=off):return free.prev.Section(model,c,numeric_offset,tab,ws,don,[M0,M0*M0-4*np.pi*A0])
     ctx.prec=192
     rec=get('actual-opposite-unexposed-gauss-sheets-and-the-linear-area-rows.npz')['domains']
     ref_table=exact.mass.build_samples(axes,np.vstack((old['coeff'][[0]],P[[1]])))
@@ -156,7 +156,9 @@ def main():
                 proof.append(result)
                 print('DIRECTED TWO SHEETS AND NONZERO EXACT AREA LOAD',json.dumps(result),flush=True)
                 break
-            except (ArithmeticError,AssertionError,ValueError,ZeroDivisionError):continue
+            except (ArithmeticError,AssertionError,ValueError,ZeroDivisionError) as exc:
+                if exponent==cfg['disk_exponents'][-1]: print('FINAL BOX DIAGNOSTIC',repr(exc),flush=True)
+                continue
     (out/'directed-interior-positive-negative-branches-and-true-area-load.json').write_text(json.dumps(proof))
     if not proof:print('NO DIRECTED PARAMETER BOX CLOSED',flush=True)
 if __name__=='__main__':main()
