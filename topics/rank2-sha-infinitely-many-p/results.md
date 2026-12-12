@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2539（One two-generated fixed field with zero whole Weil–Châtelet primary and prime-supported division differences of the original points）**。在同一固定超奇异纤维的两个 Frobenius 的固定域 $L^*$ 上，全部充分大强分裂 $r$ 同时有完整 Weil–Châtelet 主部为零，$E_1(L^*)/r^N\simeq(\mathbf Z/r^N)^2$，可用真实低层点生成。整除截面差像在直和中稠密。原通常 Selmer 在该域的有限系数限制本身为零。[完整证明](results/R2539-one-two-generated-fixed-field-with-zero-whole-weil-chatelet-primary-and-prime-supported-division-differences-of-the-original-points.md)。
+
 - **R2538（Full Selmer evaluation rows at new ordinary study primes on the same auxiliary primes as complete Heegner witnesses）**。任有限多个新普通 $\ell_i$ 和深度 $k_i$，正密度同一 $L$ 在旧种子惰，$v_{\ell_i}(a_L)=v_{\ell_i}(L+1)=k_i$，同时实现原曲线与种子扭的整个有限层通常 Selmer 群的任意评价行。每个 $L$ 又在有完整旧非零读数的另一域真分裂，有固定二进理想类关系。[完整证明](results/R2538-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md)。
 
 - **R2537（Residual orientations fix every actual Brandt moment and the split scalar at full depth）**。对每个偶子集 $S$，添加足够多的正则分裂角变量。两边各除自身欧拉常数后，模 $r$ 的最低齐次式之比乘 $(-1)^{m_S/2}$ 唯一指定 $C_r$ 的平方根 $\chi_S$，不依赖辅助组。即使两个原矩均非单位或为零，仍在全深有 $A_S=\chi_S H_S$ 和 $\gamma_r=-\chi_\varnothing\Lambda_r/j^2$。用模 $r$ 图行列式及真实整数首项即可定各相对号。[完整证明](results/R2537-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md)。
