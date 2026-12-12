@@ -4,6 +4,7 @@ from itertools import combinations, permutations
 
 import numpy as np
 from scipy.optimize import linprog
+from scipy.linalg import qr, eigvalsh
 
 
 def horizontal_generator(h):
@@ -67,6 +68,7 @@ def run(z,ref,q,waist):
             dict(material=q[(j%n)//len(directions)].tolist(),direction=directions[(j%n)%len(directions)].tolist(),
                  sign=1 if j<n else -1,normalized_coefficients=[str(u) for u in row]) for j,row in zip(take,rows)])
     out['all_affines_without_macro_constraints']=free_affine(z,ref,q,directions,x,y)
+    out['independently_free_initial_and_terminal_affines']=two_ends(x,y,q,directions)
     return out
 
 
@@ -132,3 +134,49 @@ def free_affine(z,ref,q,directions,x,y):
                    coefficient_radius=str(eta),five_signed_directions=details)
         break
     return out
+
+
+def two_ends(x,y,q,directions):
+    def columns(z):
+        u,v,w=z.transpose(2,0,1)
+        return np.stack((u*u,2*u*v,v*v,w*w),axis=2).reshape(-1,4)
+    a,b=columns(x),columns(y)
+    exp=np.ceil(np.log2(np.maximum(abs(a).max(1),abs(b).max(1)))).astype(int)
+    d=np.exp2(exp);minus=np.column_stack((a/d[:,None],-b/d[:,None]))
+    plus=minus*np.r_[np.ones(4),-np.ones(4)]
+    _,_,ip=qr(minus.T,mode='economic',pivoting=True)
+    ids=list(map(int,ip[:8]))
+    for k in range(48):
+        M=minus[ids].T@minus[ids];v=np.linalg.eigh(M)[1][:,0];response=abs(minus@v)
+        response[ids]=-1.;i=int(np.argmax(response));ids.append(i)
+    M=minus[ids].T@minus[ids];N=plus[ids].T@plus[ids]
+    try:e=float(eigvalsh(M,N)[0])
+    except np.linalg.LinAlgError:return dict(certified=False,reason='rank-deficient pair of deformation spaces')
+    out=dict(material_directions=len(ids),canonical_error_floor=float(np.sqrt(max(0.,e))),certified=False)
+    if e<=1e-13:return out
+    den=2**35;err=Q(1,10**8)
+    rows=np.rint(minus[ids]*den).astype(np.int64).tolist()
+    for gain in (.94,.8,.45,.18):
+        threshold=Q(int(np.floor(gain*np.sqrt(e)*1e8)),10**8)
+        if threshold<=0:continue
+        sign=[1]*4+[-1]*4
+        H=[[sum(Q(z[i]*z[j],den*den)*(1-threshold**2*sign[i]*sign[j]) for z in rows)/len(rows)
+            for j in range(8)] for i in range(8)]
+        cap=Q(max(abs(v) for z in rows for v in z),den)
+        damage=8*(1+threshold**2)*(2*cap*err+err**2)
+        for i in range(8):H[i][i]-=damage
+        piv=[]
+        for k in range(8):
+            d0=H[k][k]
+            if d0<=0:break
+            piv.append(str(d0))
+            for i in range(k+1,8):
+                for j in range(k+1,8):H[i][j]-=H[i][k]*H[k][j]/d0
+        if len(piv)==8:
+            out.update(certified=True,common_metric_error_floor=str(threshold),
+                       coefficient_box_radius=str(err),normalization_denominator=den,ldl_pivots=piv,
+                       directions=[dict(material=q[i//len(directions)].tolist(),material_vector=directions[i%len(directions)].tolist(),
+                                    binary_rescaling_exponent=int(exp[i]),eight_integer_coefficients=z) for i,z in zip(ids,rows)])
+            break
+    return out
+
