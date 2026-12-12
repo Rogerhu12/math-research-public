@@ -129,6 +129,7 @@ def waist_verified(shape):
 
 
 def run(world,first,scale,grid,cylinder,contact,r,folder,times,score):
+    secants.check_on_unit_sphere()
     shape,parent,germ,pick=restore(world,first,scale,score);folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
     dest=folder/'positive-horizontal-and-free-terminal-vertical-scales-of-the-fifth-sphere.json'
     u=sorted(parent['work'],key=lambda x:x['t']);peaks=[max(u,key=lambda x:x[k])['t'] for k in ('m','M','focal','ordinary','geometry')]
