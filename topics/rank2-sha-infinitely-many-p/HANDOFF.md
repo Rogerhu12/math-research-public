@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2664：Oriented Euler norms of actual companion points and the exact ideal of the two opposite traces
+### R2666：Exact growth of every finite primary factor in point-stable cyclic fields and simultaneous divisibility over one Northcott field
 
-真低层点定向容斥并去掉 $B$ 共同可逆根，得两套整真点，其逐处范数分别乘原 $A$、参考 $C$ 所择 Euler 根，交换源仍自由生成。容许 $A[p]$ 局部全裂，真点商和共轭的乘积仍生成整标记阵列。所有定向回投生成旧点商乘 $\prod(1-f_q\rho_q,q-1)$，有精确余商。[完整证明](results/R2664-oriented-euler-norms-of-actual-companion-points-and-the-exact-ideal-of-the-two-opposite-traces.md)。
-
-### R2665：A finite rank-zero Cassels–Tate model for the original Selmer tower and its lift pairings
-
-充分大普通 $p\equiv1\bmod360$，第一野层上跨 $h$ 步的实范数核秩零，整个通常主部 $Y_h$ 自由于 $\mathbf Z/p^h$，秩 $2\lambda_p$。自伴有理旋转的不变群 $Z_h$ 就是原 $\operatorname{Sel}_{p^h}$，迹给真实过渡。在 $Y_{2h}$ 的完美 Cassels–Tate 配对中对提升作一次旋转差，得 $Z_h$ 上的交替型，根基恰为 $Z_{2h}$ 的迹像，非退化商与原通常配对去根基后等距。[完整证明](results/R2665-a-finite-rank-zero-cassels-tate-model-for-the-original-selmer-tower-and-its-lift-pairings.md)。
+R2 固定非 CM 秩至少二曲线对所有大 $p$、任意 $n$ 都有无穷多个循环 $p^n$ 域，真点和整个模 $p$ Selmer 不变。第 $i$ 层原整 $\Sha$ 限制嵌为 $p^i$ 倍、范数满射、可除余秩不变，有限约化的初等因子 $p^e$ 精确变 $p^{e+i}$，给出各 $\operatorname{Sel}_{p^m}$ 精确阶。单 $p$ 无限塔整主部为恰 $\dim\Sha(\mathbf Q)[p]$ 条 Prüfer 线。一个全实、各处局部度有限且具 Northcott 性的可解逐层域上所有大 $p$ 的整个通常主部同时可除，原整群不主化，真点不增。[完整证明](results/R2666-exact-growth-of-every-finite-primary-factor-in-point-stable-cyclic-fields-and-simultaneous-divisibility-over-one-northcott-field.md)。
