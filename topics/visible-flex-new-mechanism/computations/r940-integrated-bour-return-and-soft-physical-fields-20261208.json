@@ -1,5 +1,5 @@
 {
- "entry": "r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py",
+ "entry": "r940_use_the_actual_intervalwise_radius_slack_to_change_the_spatial_ellipsoids_of_the_period_loaded_torus.py",
  "programs": {
   "continue_from_the_accepted_three_sixteenths.py": [
    "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1984,13 +1984,29 @@
   "r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py": [
    "@/r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py",
    "9c27ca05288ebebc686b25e140749a3eba5de88e"
+  ],
+  "actual_harmonic_period_worlds.py": [
+   "@/r940_change_the_rolling_period_loaded_torus_using_spatially_local_matrix_fields_of_its_harmonic_transport_sibling.py",
+   "9c27ca05288ebebc686b25e140749a3eba5de88e"
+  ],
+  "exact_world_perturbation.py": [
+   "@/r940_bound_the_full_metric_of_a_different_quintic_torus_using_its_exact_integer_derivatives_and_a_rolling_reference.py",
+   "fc6669172653928b256f91baef953afb8e617607"
+  ],
+  "recovered_geometric_volume.py": [
+   "@/r940_recover_exact_enclosed_torus_volumes_and_a_rigid_image_separation_from_integer_cardinal_controls.py",
+   "f24d02c9e29f894d981668691e2569bd3153b29d"
+  ],
+  "r940_use_the_actual_intervalwise_radius_slack_to_change_the_spatial_ellipsoids_of_the_period_loaded_torus.py": [
+   "@/r940_use_the_actual_intervalwise_radius_slack_to_change_the_spatial_ellipsoids_of_the_period_loaded_torus.py",
+   "5d0e4f77a6abd30dc49a569b4173dd46857e5dee"
   ]
  },
  "previous": [
   16608483279,
   "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
  ],
- "subject": "Fit actual localized Cartesian matrix deformations between the rolling harmonic and period-loaded tori, and distinguish physical volume exactly",
+ "subject": "Use the actual 420 and 15 interval rolling allowances to change the physical ellipsoids, bound both full metrics and recover exact enclosed volumes",
  "additional_previous": [
   [
    16621292180,
