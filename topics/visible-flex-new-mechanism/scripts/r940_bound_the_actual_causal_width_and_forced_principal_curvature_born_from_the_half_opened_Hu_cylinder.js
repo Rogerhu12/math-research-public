@@ -44,4 +44,26 @@ function certifyHuNearCurvatureBand(){
     !less(travel,rat(392558,1000000))||!less(rat(107527,100000),lower))throw Error('band comparison failed');
  return {kappaRelativeMinimum:'1/4',kappaRelativeMaximum:'3/4',station:'63/100',angleUpper:'0.192424',sideTravelUpper:'0.392558',principalRatioLower:'1.07527'};
 }
-if(typeof module!=='undefined'){module.exports=certifyHuNearCharacteristicSector;module.exports.curvatureBand=certifyHuNearCurvatureBand;if(require.main===module)console.log(certifyHuNearCharacteristicSector(),certifyHuNearCurvatureBand());}
+function certifyHuUniformTiltAtCrossing(){
+ const {rat,add,mul,neg,sq,less,B8}=huRationals();
+ const x=rat(67,100),dv=mul(mul(rat(355,113),rat(3,25)),mul(x,rat(1,64)));
+ const R=rat(270259,1000000),k=rat(997,310),h=mul(k,rat(1,2));
+ const inv=a=>{if(a[0]<=0n)throw Error('nonpositive denominator');return rat(a[1],a[0]);};
+ const unit=1000000000000n;
+ function sqrtUp(a){const z=unit*unit*a[0]/a[1];if(z===0n)return rat(1n,unit);let j=1n<<BigInt(Math.ceil(z.toString(2).length/2));for(;;){const u=(j+z/j)/2n;if(u>=j)return rat(j+1n,unit);j=u;}}
+ const M2=mul(h,add(inv(R),neg(h))),M=sqrtUp(M2);
+ let theta=rat(0),J=rat(1),loss=rat(0),cap=rat(0);
+ for(let i=1;i<=64;i++){
+  cap=mul(rat(25,7),B8(mul(x,rat(i,64))));theta=add(theta,mul(dv,cap));
+  J=add(J,mul(dv,mul(k,theta)));
+  const d=add(sq(h),neg(sq(mul(k,theta))));
+  const speed=add(mul(rat(2),sqrtUp(mul(k,cap))),M);
+  loss=add(loss,mul(dv,mul(speed,sqrtUp(inv(d)))));
+ }
+ const cos=add(rat(1),neg(mul(rat(1,2),sq(theta)))),c2=mul(mul(k,cap),mul(cos,inv(J)));
+ const numerator=mul(R,add(c2,neg(M2))),denominator=sqrtUp(add(sq(h),mul(M2,add(rat(1),neg(inv(sq(J)))))));
+ const rate=mul(numerator,inv(denominator));
+ if(!less(loss,rat(719521,1000000))||!less(rat(104063,100000),rate)||!less(theta,rat(241,1000))||!less(J,rat(10384,10000)))throw Error('tilted cylinder comparison failed');
+ return {relativeStation:'67/100',totalInwardWidthLossUpper:'0.719521',principalRatioLower:'1.04063',angleUpper:'0.241',Jupper:'1.0384'};
+}
+if(typeof module!=='undefined'){module.exports=certifyHuNearCharacteristicSector;module.exports.curvatureBand=certifyHuNearCurvatureBand;module.exports.oblique=certifyHuUniformTiltAtCrossing;if(require.main===module)console.log(certifyHuNearCharacteristicSector(),certifyHuNearCurvatureBand(),certifyHuUniformTiltAtCrossing());}
