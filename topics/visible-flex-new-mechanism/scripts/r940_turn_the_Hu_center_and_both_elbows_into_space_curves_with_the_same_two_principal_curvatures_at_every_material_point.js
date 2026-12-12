@@ -71,7 +71,9 @@ function encloseSharedPrincipalCurvatures(g,profile,n=2500){
  }
  const old=cover(0),end=cover(1),h0=div(mul(r,psi),sub(den,mul(r,k))),h1=div(mul(r,spin),sub(rho,r)),h=I(Math.max(h0[1],h1[1])),E=div(h,root(add(I(4),sq(h)))),motion=div(sub(end.half,old.half),old.D),gap=div(sub(end.half,div(old.D,I(2))),old.D),turn=scale(add(k,phi),2);
  if(turn[1]>=pi[0]||add(r,R)[1]>=rho[0]||R[1]>=rim[0]||old.D[1]>=scale(R,10)[0]||motion[0]<=.3||gap[0]<=0||E[1]>=.237)throw Error('incomplete pointwise-curvature enclosure');
- return {initialDiameterUpper:old.D[1],initialHalfChord:old.half,finalHalfChord:end.half,reach:R[0],totalAbsoluteCenterTurn:turn,globalNormalDiskJacobianLower:sub(one,div(add(r,R),rho))[0],registeredTwoSignedLower:motion[0],unmarkedLower:gap[0],centerShear:h0[1],armShear:h1[1],metricErrorUpper:E[1],quadratureIntervalsPerCurvatureBlock:n};
+ const u=div(r,rho),z=sub(one,sq(u));
+ const energy=mul(scale(sub(mul(rho,phi),er),2),mul(div(pi,r),mul(mul(sq(div(one,rho)),sq(div(spin,rho))),div(add(one,div(sq(u),I(4))),mul(mul(sq(z),z),root(z))))));
+ return {terminalDirichletEnergyIncreaseFromConstantElbowsLower:energy[0],initialDiameterUpper:old.D[1],initialHalfChord:old.half,finalHalfChord:end.half,reach:R[0],totalAbsoluteCenterTurn:turn,globalNormalDiskJacobianLower:sub(one,div(add(r,R),rho))[0],registeredTwoSignedLower:motion[0],unmarkedLower:gap[0],centerShear:h0[1],armShear:h1[1],metricErrorUpper:E[1],quadratureIntervalsPerCurvatureBlock:n};
 }
 
 function priceIsocurvedWorld(t){
