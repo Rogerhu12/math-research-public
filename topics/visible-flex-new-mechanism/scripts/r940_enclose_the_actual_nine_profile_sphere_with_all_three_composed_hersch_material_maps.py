@@ -7,6 +7,7 @@ import r940_certify_the_true_inverse_material_witnesses_and_the_physical_tube_of
 import r940_certify_the_material_postmap_and_test_the_actual_quartic_hersch_sphere_for_a_true_interior_focal_obstruction as extra
 
 dot,cross,unit,dy=proof.dot,proof.cross,proof.unit,proof.dy
+evaluated,harmonic_bounds,physical_jet_bounds=proof.evaluated,proof.harmonic_bounds,proof.physical_jet_bounds
 tube,parent,initial,angular,mass=proof.tube,proof.parent,proof.initial,proof.angular,proof.mass
 
 def mat(A,B):
@@ -114,7 +115,7 @@ def main():
             inverse_error=str(err),visible_error=str(cost),world_lipschitz=str(world),inverse_lipschitz=str(inverse))
     ep.update(post_jacobian=str(detpost),post_inverse=str(invpost))
     (out/'directed-full-composed-endpoints-of-the-nine-profile-hersch-sphere.json').write_text(json.dumps(ep))
-    # A fixed-time true focal witness uses all nine specified physical profiles.
+    # All nine physical profiles contribute to the candidate focal addresses. At interior times the floating moment array is a screening calculation.
     extra_indices=st['physical_bernstein_indices'].tolist();assert extra_indices==[1,3,5,7] and len(P)==9
     fields=np.moveaxis(F[:,:,:len(P)],2,0)
     def clock(t):
@@ -143,7 +144,7 @@ def main():
             rad=test[k];used.append((t,y));record.append([k,t,y,str(rad)])
             if k<2 and rad>0 and rad<diams[0].lower()/10:failed=True
             if len(used)==cfg['focal_witness_count']:break
-    print('TRUE NINE-PROFILE FOCAL WITNESSES',record,'actual failure',failed,flush=True)
-    (out/'directed-nine-profile-focal-witnesses.json').write_text(json.dumps(dict(failure=failed,addresses=record)))
+    print('NINE-PROFILE FOCAL ADDRESSES USING FLOATING MOMENT INPUTS',record,'candidate obstruction',failed,flush=True)
+    (out/'nine-profile-focal-addresses-before-directed-time-composition.json').write_text(json.dumps(dict(candidate_obstruction=failed,addresses=record)))
 
 if __name__=='__main__':main()
