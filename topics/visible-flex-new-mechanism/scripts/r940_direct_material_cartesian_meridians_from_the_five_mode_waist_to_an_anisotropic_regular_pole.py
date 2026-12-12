@@ -192,7 +192,7 @@ class Image:
         M=N.M
         self.nm=M+1+(M//2+1) if self.center else 3*(M+1)
         self.h=np.r_[np.arange(N.ns),N.ns+np.r_[np.arange(1,N.nw,2),N.nw]] if self.center else np.arange(N.nh)
-        if not self.center and not self.end:self.h=self.h[self.h!=N.ns]
+        if self.id==9:self.h=self.h[self.h!=N.ns]
         self.nh=len(self.h);self.dim=self.nh+self.nm*N.p
         self.waves=np.zeros((6,3,self.nm,len(N.phi)))
         for k,(_,j) in enumerate(N.pairs):
@@ -463,37 +463,6 @@ class Sheet:
         return dict(gap=self.gap(Y),sites=int(np.prod(self.geometry)),poses=[
             self.N.residual(Y[0],w,i==1,i==0,True) for i,w in enumerate(Y)])
 
-def add_pole(N,maps):
-    # Each correction has three more columns.  These are polynomials
-    # of degree <=5 in the radius on the last quarter and zero elsewhere.
-    # q(v)=1+O((1-v)^3), r(v)=(1-v)^2+O((1-v)^3).
-    P=np.polynomial.Polynomial
-    t=4*(P([1.,-1.]))
-    q=P([1.])-10*t**3+15*t**4-6*t**5
-    r=(P([1.,-1.]))**2*(P([1.])-t)**3
-    for k,(a,b) in enumerate(N.pairs):
-        for ax in range(3):
-            field=[v.deriv(a)(N.v)[:,None]*float(N.L)**(-a)*(N.radial*N.C)**(-b)*np.where(N.v[:,None]>=.75,1.,0.) for v in [q,r,r]]
-            U=np.stack([u*(int(b==0) if j!=2 else np.cos(2*N.phi+b*np.pi/2)*2**b)*np.ones_like(N.phi) for j,u in enumerate(field)],-1)
-            U=sp.csr_matrix(U.reshape(-1,3)) if ax==2 else sp.csr_matrix((len(N.v)*len(N.phi),3))
-            maps[k][ax]=sp.hstack([maps[k][ax],U],format='csr')
-    return maps
-
-def middle(v,t):
-    # v is [center, start, first quarter].
-    def turn(y):
-        a=y[:,[1,0,2],:,::-1].copy()
-        a[[2,4]]*=-1.
-        return a
-    z=[v[1],v[2],v[0],turn(v[2]),turn(v[1])]
-    c=[]
-    for i in range(5):
-        f=1.
-        for j in range(5):
-            if i!=j:f*=(4*t-j)/(i-j)
-        c.append(f)
-    return sum(x*y for x,y in zip(c,z))
-
 # R940 scalewise splitting on a fixed middle surface.
 def whiten(Y,w):
     a,b,c=w
@@ -530,16 +499,17 @@ class Dual:
         self.target=gram(self.X)
         self.initial=old.base[1:]
         self.sizes=old.sizes
-        self.n=old.dims[1]+3;self.shape=old.geometry
+        self.n=old.dims[1];self.shape=old.geometry
         self.mult=create(N,self.X)
-        old.ids=[0];self.maps=maps=add_pole(self.N,old.basis(grid,True)[0])
+        if training:
+            old.ids=[0];self.maps=maps=old.basis(grid,True)[0]
+        else:self.maps=old.maps[1]
         if not training:return
         R=0.
         for j,w in enumerate([.0003,1.,1.,.000013,.000024,.000013]):
             for P in maps[j]:R=R+w*(P.T@P)
         self.reg=R
         mark=maps[0][0][0]-maps[0][1][len(N.phi)-1]
-        self.mark=mark.toarray().ravel()
         self.Hmark=100*(mark.T@mark)
     def apply(self,x):return one_apply(self.maps,x,self.shape)
     def price(self,i,F):
@@ -558,21 +528,21 @@ class Dual:
         O=np.zeros_like(U)
         v=[row(2*U,O),row(np.sqrt(2.)*V,np.sqrt(2.)*U),row(O,2*V)]
         H=sum(B.T@B for B in v)
-        if False:
+        if i==0:
             H+=self.Hmark
             hit=dot(Y[0],Y[0])>1.4926**2
             if hit.any():
                 D=sum(P[hit.ravel()].multiply(u[hit,None]) for P,u in zip(maps[0],Y[0]))
-                H+=.007*(D.T@D)
+                H+=.002*(D.T@D)
         F,A,B,C,D,E=Y
         a,b,c=dot(A,A),dot(A,B),dot(B,B)
         det=a*c-b*b;R=self.N.cfg["R"]
         N=cross(B,A)/np.sqrt(det)
         l,m,n,kh,kl=pencil((a,b,c),[-R*dot(N,t) for t in [C,D,E]])
         foci=[];grad=[]
-        w=self.weight
+        w=.0053
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.973
+            hit=sign*J>.951
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -593,6 +563,12 @@ class Dual:
             mat.eliminate_zeros()
             foci.append(w*sign*J[hit])
             grad.append(mat)
+        if i==0:
+            radius=np.sqrt(dot(F,F))
+            hit=radius>1.49294
+            if hit.any():
+                grad.append(sum(P[hit.ravel()].multiply((.24*t[hit]/radius[hit])[:,None]) for P,t in zip(maps[0],F)).tocsr())
+                foci.append(.24*(radius[hit]-1.493155)+w*.993)
         if grad:
             W=sp.vstack(grad,format='csr')
             k0=np.concatenate(foci)
@@ -601,54 +577,17 @@ class Dual:
         return H,v,err(U,V),W,k0,w
     def bound(self,i,q):
         return (q['focus'][0]<.99871 and q['height'][0]<-.029 and q['cylinder'][0]<-.061
-            and (i or (q["radius"][0]<1.493145 and q["gap"]>.89633)))
-    def path(self,i,st,test,out):
-        self.weight=.00043
-        mu=st["mu"]
+            and (i or (q["radius"][0]<1.493198 and q["gap"]>.89651)))
+    def run(self,i,st,test):
         x=np.zeros(self.n)
-        F=self.initial[i]
-        T=test.initial[i]
-        start=self.price(i,F)["gap"]
-        log("ORIGIN",id=i,start=start,check=test.price(i,T))
-        last=0.
-        for j,goal in enumerate(st["increments"]):
-            shift=goal if i==2 else -goal
-            Y=F+self.apply(x)
-            H,B,e,W,k0,w=self.normal(i,Y)
-            L=factor(H+mu*self.reg+sp.eye(self.n,format="csr")*1.e-16)
-            z=L(self.mark)
-            z/=self.mark@z
-            d=(shift-last)*z
-            lift=quad(*whiten(self.apply(d),self.mult))
-            acc=L(-sum(P.T@u.ravel() for P,u in zip(B,lift)))
-            acc-=z*(self.mark@acc)
-            new=x+d+acc
-            del L,B,W,H
-            assert abs(self.mark@new-shift)<1.e-10
-            x=self.run(i,st,test,new)
-            q=test.price(i,T+test.apply(x))
-            assert abs(q['gap']-start-shift)<1.e-10
-            dst=out/f"walk-{i}-{j}.npz"
-            np.savez_compressed(dst,x=x,anchor=i,increase=shift)
-            log("WALK",id=i,step=j,n=len(x),shift=shift,start=start,train=self.price(i,F+self.apply(x)),
-                check=q,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-started,memory=memory())
-            last=shift
-            if q["focus"][0]>1.07 or q["peak"][0]>.003:break
-    def run(self,i,st,test,start):
-        x=start.copy()
         norm=lambda p:max(p['peak'][0],0.)
-        Y=self.initial[i]+self.apply(x);T=test.initial[i]+test.apply(x)
+        Y=self.initial[i].copy();T=test.initial[i].copy()
         old=self.price(i,Y);orig=test.price(i,T)
-        log("START_MID",id=i,train=old,check=orig)
+        assert self.bound(i,old) and self.bound(i,orig)
         mu=st["mu"]
-        def loss(p,q):
-            danger=max(0.,p["focus"][0]-.997,q["focus"][0]-.997,p["height"][0]+.029,q["height"][0]+.029,p["cylinder"][0]+.061,q["cylinder"][0]+.061)
-            return max(norm(p),norm(q))+.15*(norm(p)+norm(q))+.27*(p["rms"]+q["rms"])+danger*.042
+        def loss(p,q):return max(norm(p),norm(q))+.13*(norm(p)+norm(q))+.02*(p["rms"]+q["rms"])
         for step in range(st["steps"]):
-            hi=max(norm(old),norm(orig))
-            ratio=.043 if hi>.0011 else (.32 if hi>.00048 else st["ratio"])
-            goal=ratio*hi
-            self.weight=np.clip(hi*9.,.00047,.018)
+            hi=max(norm(old),norm(orig));goal=st["ratio"]*hi
             H,B,e,W,k0,w=self.normal(i,Y)
             def apply(z):return np.stack([(P@z).reshape(self.shape) for P in B])
             def adj(r):return sum(P.T@u.ravel() for P,u in zip(B,r))
@@ -660,26 +599,20 @@ class Dual:
                 dif=float(np.max(abs(err(a,b)-e-apply(u)-quad(*whiten(V,self.mult)))))
                 assert dif<1.e-12
                 log("ADJOINT",id=i,n=self.n,gram=dif,nnz=int(H.nnz),memory=memory())
-            fac=factor(H+mu*self.reg+sp.eye(self.n,format="csr")*1.e-16)
-            r0=fac(self.mark)
-            r0/=self.mark@r0
-            def L(h):
-                y=fac(h)
-                return y-(self.mark@y)*r0
+            L=factor(H+mu*self.reg+sp.eye(self.n,format="csr")*1.e-16)
             z=e.copy()
             h=k0.copy()
             guard=w*st["guard"]
             log("FOCAL_ROWS",id=i,step=step,rows=len(h),peak=np.max(h,initial=0.)/w)
             cand=[]
-            its=st["dual"] if hi<=.00085 else 13
-            for j in range(its):
+            for j in range(st["dual"]):
                 r=project(z,goal)
                 p=np.minimum(h,guard)
                 d=L(adj(2*r-z-e)+W.T@(2*p-h-k0))
                 h+=1.75*(k0+W@d-p)
                 v=e+apply(d)
                 z+=1.75*(v-r)
-                if j+1 in (5,its):
+                if j+1 in (11,33,st["dual"]//2,st["dual"]):
                     cand.append((j+1,d))
             best=loss(old,orig);pick=None
             for idx,d in cand:
@@ -688,24 +621,22 @@ class Dual:
                 d2=L(-adj(quad(a,b)))
                 M=self.apply(d2)
                 fine=None
-                for t in [1.,.71,.415,.19,.063,.016]:
+                for t in [1.,.72,.45,.27,.14,.071,.033,.015,.006]:
                     for lift in (1.,0.):
                         f=t*t*lift
-                        try:p=self.price(i,Y+t*D+f*M)
-                        except ValueError:continue
-                        if norm(p)*1.15>=best:continue
+                        p=self.price(i,Y+t*D+f*M)
+                        if not self.bound(i,p) or norm(p)*1.13>=best:continue
                         if fine is None:fine=(test.apply(d),test.apply(d2))
-                        try:q=test.price(i,T+t*fine[0]+f*fine[1])
-                        except ValueError:continue
+                        q=test.price(i,T+t*fine[0]+f*fine[1])
                         cost=loss(p,q)
-                        if cost<best:
+                        if cost<best and max(norm(p),norm(q))<hi and test.bound(i,q):
                             best=cost;pick=(idx,t,lift,t*d+f*d2)
-            del H,B,L,W,fac
+            del H,B,L,W
             if pick is None:
                 mu*=2.1
                 st={**st,"ratio":min(.967,.5*(1.+st["ratio"]))}
                 log("DUAL_LIMIT",id=i,step=step,mu=mu,peak=hi)
-                if mu>3. or (step>5 and mu>st['mu']*26):break
+                if mu>5.:break
                 continue
             idx,t,lift,update=pick
             x+=update
@@ -715,7 +646,7 @@ class Dual:
             log("DUAL_STEP",id=i,step=step,mu=mu,iter=idx,alpha=t,lift=lift,train=old,check=orig,
                 memory=memory(),seconds=time.monotonic()-started)
             if t<.14:mu*=1.55
-            elif t>.7:mu=max(mu*.49,st['low'])
+            elif t>.7:mu*=.6
         return x
 
 def main():
@@ -737,9 +668,16 @@ def main():
         sites=sorted(set(knots+[v for gg,_ in history for v in gg['knots']]))
         test=Sheet(cfg,parent,grid,dict(sites=sites,az=cfg['full'],off=cfg["check"]["off"]),history,False)
         fit=Sheet(cfg,parent,grid,dict(sites=sites,az=st["az"],off=st["off"]),history,False)
+        x=np.zeros(fit.count)
+        log("PATCH_INPUT",level=j,variables=len(x),train=fit.audit(x),check=test.audit(x),seconds=time.monotonic()-started)
         train=Dual(fit,grid,True);check=Dual(test,grid,False)
-        for obj in [train,check]:obj.initial.append(obj.X)
-        assert abs(train.mark@train.mark)>0
-        for i in cfg["anchors"]:
-            train.path(i,st,check,out)
+        for i in range(len(cfg["ids"])-1):
+            x[fit.sizes[i+1]:fit.sizes[i+2]]=train.run(i,st,check)
+        assert np.all(x[:fit.sizes[1]]==0.)
+        history.append((grid,x))
+        dst=out/f"local-{j}.npz"
+        np.savez_compressed(dst,**{f"level{k}":b for k,(g,b) in enumerate(history)})
+        log("PATCH_END",level=j,train=fit.audit(x),check=test.audit(x),sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
+            seconds=time.monotonic()-started,memory=memory())
+        del fit,test
 if __name__=="__main__":main()
