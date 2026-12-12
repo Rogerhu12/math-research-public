@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ce6e84d3a8c298d106203af327e6003c3bb0f2d5。
+最近读过 README 的提交：e7929ecef62ff0d0962eb3a4cc0aa969fb44bd18。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-separation-of-all-small-cm-traces-at-inert-primes**](results/R2119-simultaneous-separation-of-all-small-cm-traces-at-inert-primes.md) 已证明。p 惰性于判别式 −D 的虚二次域，4DM²<p 时，全部 h_K 个最大阶 CM 点与每个 1≤m≤M 的循环 m 迹各有系数恰 w_K 的专属终点，不见于任何较小或同次的其他迹。用一致的 CM 切空间特征迫使短同源保持作用，循环核在整数环下生成全部 m 挠。
 
 - [**R2119-rational-hecke-rank-multiplied-by-every-prime-power-of-the-level-minus-one**](results/R2119-rational-hecke-rank-multiplied-by-every-prime-power-of-the-level-minus-one.md) 已证明。原有理点的有理自由 Hecke 秩下界提升为 ≫ √p/log²p 乘各奇素数幂 s^v∥p−1 的 (s^v−1)/2 之和，另有二部贡献。任意 k 个不同有理约化点可同时用 k p^{1/4−ε}/log p 作第一因子。每一种阶分别得到强制维数，单点时为相异特征零形式数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set**](results/R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set.md) 已证明。固定 k 个不同超奇异约化的有理点，同时独立的有理 Hecke 迹素数个数提高到 ≫_k √p/log²p，且包含 k−1 个点差；Hom 四元格最短二平面内用二次型表示数，平面外用三阶 Gram 行列式整除 p。
 
-- [**R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer**](results/R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer.md) 已证明。实际非 CM 点的每个满辅助 r≥5 的深层循环除法靶点差，自由 Hecke 作用整满射到全分量商作用，含全部剩余素级次数系统以外的系统。每层在一条 rⁿ 线定义域中贡献秩至少 g(X₀(p))，r=13 对所有充分大实际 p 可用。
-
 ## 当前缺口和工作文件
 
-这仍不足以超过原有理秩的可用上界。同一约化点可能已有 CM 类产生这些贡献，需控制非 CM 点与其相关性。
+需要把 CM 迹的分量独立提升到有理自由轨道并逐阶计数，尤其 h_K 含所用剩余素因子时不能直接除以类数。
 
-将分量独立和逐阶放大用于惯性二次域的 CM 迹，直接强制大量有理解析秩一因子。
+从全部整数次数中取三角坐标，给出不损失对数或类数的有理秩与非消失下界。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

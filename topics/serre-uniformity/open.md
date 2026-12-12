@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-separation-of-all-small-cm-traces-at-inert-primes**](results/R2119-simultaneous-separation-of-all-small-cm-traces-at-inert-primes.md) 已证明。p 惰性于判别式 −D 的虚二次域，4DM²<p 时，全部 h_K 个最大阶 CM 点与每个 1≤m≤M 的循环 m 迹各有系数恰 w_K 的专属终点，不见于任何较小或同次的其他迹。用一致的 CM 切空间特征迫使短同源保持作用，循环核在整数环下生成全部 m 挠。
+
+需要把 CM 迹的分量独立提升到有理自由轨道并逐阶计数，尤其 h_K 含所用剩余素因子时不能直接除以类数。 从全部整数次数中取三角坐标，给出不损失对数或类数的有理秩与非消失下界。
+
 [**R2119-rational-hecke-rank-multiplied-by-every-prime-power-of-the-level-minus-one**](results/R2119-rational-hecke-rank-multiplied-by-every-prime-power-of-the-level-minus-one.md) 已证明。原有理点的有理自由 Hecke 秩下界提升为 ≫ √p/log²p 乘各奇素数幂 s^v∥p−1 的 (s^v−1)/2 之和，另有二部贡献。任意 k 个不同有理约化点可同时用 k p^{1/4−ε}/log p 作第一因子。每一种阶分别得到强制维数，单点时为相异特征零形式数。
 
 这仍不足以超过原有理秩的可用上界。同一约化点可能已有 CM 类产生这些贡献，需控制非 CM 点与其相关性。 将分量独立和逐阶放大用于惯性二次域的 CM 迹，直接强制大量有理解析秩一因子。
