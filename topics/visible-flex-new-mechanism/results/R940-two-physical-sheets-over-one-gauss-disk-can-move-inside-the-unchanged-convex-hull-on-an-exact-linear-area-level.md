@@ -131,3 +131,26 @@ The positive sheet's trace bound and \(|q/r_i|<1/2\) give a relative first-form 
 At six clocks of the six-step sphere, invert the actual material map at both normal preimages and evaluate the two full pullback metrics against the same smooth comparison tensor used for the original family. A compactly supported quadratic support prescribes a common central Hessian. An additional scalar bump removes its area variation. An independent radial and angular quadrature checks the corrected positions and both principal logarithmic strains across each patch.
 
 Of sixteen priced patch changes, two lowered the largest sampled absolute log strain on their own two patches while retaining positive sampled curvature and hull margins. At time zero the local maximum went from .257599723322 to .257599715719. At time .25 the change was .230015443574 to .230013964590, with sampled absolute principal radii above 2.31412 and hull clearance above .12218. The unaltered spatial price elsewhere at that time was .24775308. At the terminal time the highest priced patch instead rose from .259289474871 to .259341450883. The samples therefore establish neither a uniform spatial decrease nor a smaller all-time comparison error. The exact integral correction uses the continuous integral ratio; the independent numerical area-row discrepancy for the second accepted patch was below 2.66e-10. Run 48910203834, artifact 16588237364, ZIP SHA-256 `0c42bfb3d2737bd7fef8ff909fd7d3200760da7622b88803daebb82b9a7bf5d4` contains the positions, target prices, changed Hessians and rejected trials.
+
+### A hidden parabolic fold can change the positive Gauss mass independently
+
+Let an outward-oriented smooth embedded sphere have an ordinary Gauss fold at a point \(p\): the shape operator \(S=dN\) has rank one and \(dK(v)\ne0\) for a unit vector \(v\in\ker S(p)\). A true neighborhood of this point lies inside the convex hull. Indeed, along the intrinsic geodesic through \(p\) with initial velocity \(v\), the height above the tangent plane has zero first and second derivatives at zero. Its third derivative is \(-(\nabla_v\mathrm{II})(v,v)\), which is nonzero since \(dK(v)\) is this curvature derivative times the other nonzero principal curvature (with the consistent second-form sign). The tangent plane cannot support the surface. At a regular point of an embedded surface any supporting plane would be its tangent plane. Compactness then gives a smaller closed patch with strictly positive hull clearance.
+
+Use a compact normal displacement \(X_\lambda=X+\lambda fN\) inside this patch. For \(G_+(X)=\int_{\{K>0\}}K\,dA\), the first variation at zero is
+\[
+ G_+'(0)=-\int_{\partial\{K>0\}}\!
+          \langle \operatorname{cof}S\,\nabla f,\nu\rangle\,ds,
+\]
+where \(\nu\) points outward from the positive region and the integral is confined to the support. In fact the variation of \(K\,dA\) is \(-\operatorname{div}(\operatorname{cof}S\,\nabla f)dA\) by the normal variation and Codazzi. Motion of the regular zero curve contributes zero at its boundary. For \(f=\chi K\) with a nonnegative bump on a sufficiently short arc containing \(p\), the right side becomes
+\[
+ \int_{\{K=0\}}
+ \chi\,\frac{\langle\operatorname{cof}S\,\nabla K,\nabla K\rangle}{|\nabla K|}\,ds.
+\]
+Here the cofactor has the other principal curvature on the null line and zero on its orthogonal line. The integrand thus has a strict fixed sign on a smaller arc. For sufficiently small \(\lambda\) the zero set stays regular in the moving patch, and \(G_+(X_\lambda)\) is continuously differentiable with nonzero derivative. This gives finite local control of the actual positive curvature integral.
+
+Both area and total mean curvature can be restored **without altering the resulting value of \(G_+\)**. On the two-sheet side of the fold choose one small disk of regular Gauss values, disjoint in material from the deformation. Its two local inverses have opposite signs and lie inside the hull. Their signed-radius trace difference \(w=\operatorname{tr}(R_+-R_-)\) is nonzero sufficiently near the fold: the two principal curvatures tending to zero have opposite signs, while the other two stay close to the same nonzero curvature. This also allows the two previously certified donor patches whenever they are disjoint from the new change. Choose two disjoint normal subdisks with compact nonnegative bumps \(\psi_1,\psi_2\), positive on open sets, such that \(\int\psi_2 w\ne0\). Denote the actual finite area and mean-curvature changes of the fold alone by \(a,m\). Apply supports \(s+d,s-d\) as above, with
+\[
+ d=-\frac{m}{2\int\psi_1}\psi_1,\qquad
+ s=-\frac{a+\int d\,\operatorname{tr}(R_++R_-)}{\int\psi_2 w}\psi_2.
+\]
+There is no mixed determinant term because the two bumps have disjoint closed supports. These coefficients restore the exact two integrals at finite amplitude. Each regular donor retains its material normal and hence its entire signed Gauss measure. All changes lie strictly inside the old hull and may avoid any fixed finite marks away from the chosen arc. No exposed point is removed or added. This releases \(G_+\) as a third independent physical scalar at fixed hull and fixed first two integrals. Extending the adjustment across a whole movie requires uniform patch, tube, and attainable-range estimates on the selected actual world.
