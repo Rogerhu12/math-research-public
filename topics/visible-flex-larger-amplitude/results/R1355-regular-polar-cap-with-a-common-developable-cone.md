@@ -1,67 +1,67 @@
-# R1355 · A regular polar cap joined in \(C^2\) to an outward developable cone
+# R1355 · A regular polar cap joined in $C^2$ to an outward developable cone
 
-The public R1350 field a3fb3ac7 gives an embedded Cartesian chart from the marked pole through the whole material interval \(0\le r\le R+1\), with relative spectral Gram defect at most \(5.71925449688\,10^{-7}\). Here \(R\) is the binary number stored in the original raw data, approximately .295. The metric through \(R\) is the same marked radial metric as in R1350. Beyond \(R\) it is \(S^2dr^2+r^2d\theta^2\), where \(S=\sqrt{1+W^2}\) uses the same stored \(W\). The continuation is an exact isometry for \(r\ge R+1/8192\). Its ruling stays embedded for arbitrarily large \(r\). A compact shoulder closing this body and the requested material displacement and reach are still open.
+The public R1350 field a3fb3ac7 gives an embedded Cartesian chart from the marked pole through the whole material interval $0\le r\le R+1$, with relative spectral Gram defect at most $5.71925449688\,10^{-7}$. Here $R$ is the binary number stored in the original raw data, approximately .295. The metric through $R$ is the same marked radial metric as in R1350. Beyond $R$ it is $S^2dr^2+r^2d\theta^2$, where $S=\sqrt{1+W^2}$ uses the same stored $W$. The continuation is an exact isometry for $r\ge R+1/8192$. Its ruling stays embedded for arbitrarily large $r$. A compact shoulder closing this body and the requested material displacement and reach are still open.
 
-Field|Switched polar disk Gram|Joined cone Gram|Whole projection \(DP-I\)|\(J\) on width 1|\(J\), all outward radii|Pure cone curvature bound
+Field|Switched polar disk Gram|Joined cone Gram|Whole projection $DP-I$|$J$ on width 1|$J$, all outward radii|Pure cone curvature bound
 -|-:|-:|-:|-:|-:|-:
-Public a3fb3ac7|\(3.70745445454\,10^{-7}\)|\(5.71925449688\,10^{-7}\)|<.097564|>.595412|>.476059|<.366573
-Local 9e4fd8b8|\(4.71640317519\,10^{-7}\)|\(4.31758522629\,10^{-7}\)|<.091182|>.732944|>.654162|<.323662
+Public a3fb3ac7|$3.70745445454\,10^{-7}$|$5.71925449688\,10^{-7}$|<.097564|>.595412|>.476059|<.366573
+Local 9e4fd8b8|$4.71640317519\,10^{-7}$|$4.31758522629\,10^{-7}$|<.091182|>.732944|>.654162|<.323662
 
 ## A common physical circle
 
-Use the actual height \(z\) of the R1350 Fourier–quintic field. In the annulus define \(s=z_r,\ \tau=z_\theta/r,\ \ell=(1-\tau^2)^{1/2},\ L=r\ell,\ a=-s\tau/\ell,\ b=(E-s^2/\ell^2)^{1/2}\). The radial coefficient of the metric is \(E\). Write \(T=(\cos\phi,\sin\phi), U=(\sin\phi,-\cos\phi)\). As in R1347,
+Use the actual height $z$ of the R1350 Fourier–quintic field. In the annulus define $s=z_r,\ \tau=z_\theta/r,\ \ell=(1-\tau^2)^{1/2},\ L=r\ell,\ a=-s\tau/\ell,\ b=(E-s^2/\ell^2)^{1/2}$. The radial coefficient of the metric is $E$. Write $T=(\cos\phi,\sin\phi), U=(\sin\phi,-\cos\phi)$. As in R1347,
 \[
  \omega=\frac{1+s z_{\theta\theta}/(r\ell^2)}
                   {\sqrt{E\ell^2-s^2}},\qquad
  c=(a\omega-b_\theta)/L,\qquad
  \phi_r=c,\quad P_r=aT+bU .
 \]
-Keep the Cartesian center and the inner-seeded annulus \(X_i=(P_i,z)\) of R1350. Define a second, inward-integrated chart \(X_*=(P_*,z)\) from the true endpoint \(R\). Start with
+Keep the Cartesian center and the inner-seeded annulus $X_i=(P_i,z)$ of R1350. Define a second, inward-integrated chart $X_*=(P_*,z)$ from the true endpoint $R$. Start with
 \[
  \phi_*(R,\theta)=\tfrac\pi2+\theta+
        \partial_\theta^{-1}(\omega_R-\langle\omega_R\rangle)+\phi_c,
  \qquad \partial_\theta P_*(R,\theta)=L_RT_* .
 \]
-The inverse derivative has zero mean. The horizontal derivative changes sign after \(\pi\), hence its primitive is exactly periodic. Choose the constant yaw \(\phi_c\) and planar translation so the two phase and position differences at \(R\) have zero mean. The genuine rim \(\gamma=(P_*(R,\cdot),z(R,\cdot))\) consequently has \(|\gamma'|=R\) at every angle. Neither a sampled rim nor a field from the pre-existing shoulder defines this circle.
+The inverse derivative has zero mean. The horizontal derivative changes sign after $\pi$, hence its primitive is exactly periodic. Choose the constant yaw $\phi_c$ and planar translation so the two phase and position differences at $R$ have zero mean. The genuine rim $\gamma=(P_*(R,\cdot),z(R,\cdot))$ consequently has $|\gamma'|=R$ at every angle. Neither a sampled rim nor a field from the pre-existing shoulder defines this circle.
 
-For either development put \(D=P_\theta-LT\), \(\eta=\phi_\theta-\omega\). Then \(D_r=(bT-aU)\eta,\ \eta_r=c_\theta-\omega_r\). R1350 supplies the inner endpoint defect, and the signed turn on the last rational knot with the directly enclosed \(|\omega_r|\) supplies \(|\eta_*(R)|\). The last physical segment lies in the last quintic cell beyond all thirteen compact metric windows. Its smooth background slope has \(|E'|<1\) there from the explicit metric formula and \(0<W<.07\). The two \(\phi\) differ by an \(r\)-independent function. For a zero-mean periodic function \(\|f\|_\infty\le(\pi/2)\|f'\|_\infty\) by integration along the shorter arcs. Apply this at \(R\) first to the phase and then to the position. Integrate the two defect identities on the 727 directed cells and bound the position difference radially by \(\sqrt{\max E}\,|R-r|\,\|\phi_*-\phi_i\|_\infty\) plus the rim value.
+For either development put $D=P_\theta-LT$, $\eta=\phi_\theta-\omega$. Then $D_r=(bT-aU)\eta,\ \eta_r=c_\theta-\omega_r$. R1350 supplies the inner endpoint defect, and the signed turn on the last rational knot with the directly enclosed $|\omega_r|$ supplies $|\eta_*(R)|$. The last physical segment lies in the last quintic cell beyond all thirteen compact metric windows. Its smooth background slope has $|E'|<1$ there from the explicit metric formula and $0<W<.07$. The two $\phi$ differ by an $r$-independent function. For a zero-mean periodic function $\|f\|_\infty\le(\pi/2)\|f'\|_\infty$ by integration along the shorter arcs. Apply this at $R$ first to the phase and then to the position. Integrate the two defect identities on the 727 directed cells and bound the position difference radially by $\sqrt{\max E}\,|R-r|\,\|\phi_*-\phi_i\|_\infty$ plus the rim value.
 
-On \(r\le.06\) retain \(X_i\). Between .06 and .27 take its Cartesian interpolation with \(X_*\), using weight \(10u^3-15u^4+6u^5\), \(u=(r-.06)/.21\). Outside use \(X_*\). The first two derivatives match at the cuts. For the public input the full bounds for the radial and normalized angular derivative changes are respectively \(1.22696256164\,10^{-7}\) and \(6.1097098315\,10^{-8}\). If their sum is \(d\) and the old relative Gram bound is \(\epsilon\), the new bound is \(\epsilon+2(1+\epsilon)d+d^2\). This calculation includes both the original R1350 inner-circle correction and the outward phase interpolation.
+On $r\le.06$ retain $X_i$. Between .06 and .27 take its Cartesian interpolation with $X_*$, using weight $10u^3-15u^4+6u^5$, $u=(r-.06)/.21$. Outside use $X_*$. The first two derivatives match at the cuts. For the public input the full bounds for the radial and normalized angular derivative changes are respectively $1.22696256164\,10^{-7}$ and $6.1097098315\,10^{-8}$. If their sum is $d$ and the old relative Gram bound is $\epsilon$, the new bound is $\epsilon+2(1+\epsilon)d+d^2$. This calculation includes both the original R1350 inner-circle correction and the outward phase interpolation.
 
 ## Ruling and six joined jets
 
-At \(R\) let \(C=\gamma'/R,\ A=X_{*,r}/S,\ n_0=C\times A,\ e=1-\langle\omega_R\rangle\). These are orthonormal directions since \(D_*(R)=0\). Using \(L_r=a_\theta+b\omega\) gives
+At $R$ let $C=\gamma'/R,\ A=X_{*,r}/S,\ n_0=C\times A,\ e=1-\langle\omega_R\rangle$. These are orthonormal directions since $D_*(R)=0$. Using $L_r=a_\theta+b\omega$ gives
 \[
  p=\gamma''\cdot A=-R/S-R\ell b e/S,\quad p_*=-R/S,\quad n=\gamma''\cdot n_0 .
 \]
-The signed interval for \(n\) avoids zero on each complete angular cell. Choose \(n_t=\operatorname{sgn}(n)\sqrt{n^2+p^2-p_*^2}\), \(x=(p_*-p)/(n+n_t)\) and
+The signed interval for $n$ avoids zero on each complete angular cell. Choose $n_t=\operatorname{sgn}(n)\sqrt{n^2+p^2-p_*^2}$, $x=(p_*-p)/(n+n_t)$ and
 \[
  A_c=A-\frac{2x^2}{1+x^2}A+\frac{2x}{1+x^2}n_0,\qquad n_c=C\times A_c .
 \]
-Then \(\gamma''\cdot A_c=p_*\) exactly. Set \(m=A_c'\cdot n_c,\ N=C'\cdot n_c=n_t/R,\ \beta=-m/N\). The ruled surface and its planar development are
+Then $\gamma''\cdot A_c=p_*$ exactly. Set $m=A_c'\cdot n_c,\ N=C'\cdot n_c=n_t/R,\ \beta=-m/N$. The ruled surface and its planar development are
 \[
  Y=\gamma(\theta_0)+t(A_c+\beta C),\qquad
  S r e^{i\theta/S}= e^{i\theta_0/S}(SR+t(1+i\beta)).
 \]
-Indeed \(C'=-A_c/S+N n_c,\ A_c'=C/S+m n_c\) and \(m+\beta N=0\). Comparing the two pairs of derivatives gives identical metrics. At prescribed \(r\) use the positive quadratic root for \(t\), then \(\theta=\theta_0+S\arctan(\beta t/(SR+t))\). With \(u=R/r,\ g=1-u^2,\ B=\sqrt{1+g\beta^2}\),
+Indeed $C'=-A_c/S+N n_c,\ A_c'=C/S+m n_c$ and $m+\beta N=0$. Comparing the two pairs of derivatives gives identical metrics. At prescribed $r$ use the positive quadratic root for $t$, then $\theta=\theta_0+S\arctan(\beta t/(SR+t))$. With $u=R/r,\ g=1-u^2,\ B=\sqrt{1+g\beta^2}$,
 \[
  J=\frac{\partial\theta}{\partial\theta_0}\bigg|_r
    =1+S\beta'\frac{g}{B(B+u)} .
 \]
-The nonnegative factor is \((1-u/B)/(1+\beta^2)\), increasing with \(r\) for fixed \(\beta\) and bounded by one. The angular map has degree one and positive derivative throughout. The nonzero curvature magnitude is \(|N|(1+\beta^2)/[R+t((1+\beta^2)/S+\beta')]\). The lower bound for \(\beta'\) in both runs exceeds \(-1/S\), giving the pure ruling curvature bounds in the table.
+The nonnegative factor is $(1-u/B)/(1+\beta^2)$, increasing with $r$ for fixed $\beta$ and bounded by one. The angular map has degree one and positive derivative throughout. The nonzero curvature magnitude is $|N|(1+\beta^2)/[R+t((1+\beta^2)/S+\beta')]$. The lower bound for $\beta'$ in both runs exceeds $-1/S$, giving the pure ruling curvature bounds in the table.
 
-Define \(e_j=\partial_r^j(X_*-Y)(R,\theta)\) for \(j=1,2\). Differentiating the exact common position also matches the two purely angular jets. The cone radial acceleration is \(Y_{rr}=S^2m^2 n_c/n_t\) at \(R\) by the rank-one second form and the constant radial speed. Put \(h=1/8192,\ d=r-R,\ \chi(v)=1-10v^3+15v^4-6v^5\) for \(0\le v\le1\). On the joining collar take
+Define $e_j=\partial_r^j(X_*-Y)(R,\theta)$ for $j=1,2$. Differentiating the exact common position also matches the two purely angular jets. The cone radial acceleration is $Y_{rr}=S^2m^2 n_c/n_t$ at $R$ by the rank-one second form and the constant radial speed. Put $h=1/8192,\ d=r-R,\ \chi(v)=1-10v^3+15v^4-6v^5$ for $0\le v\le1$. On the joining collar take
 \[
  Z=Y+\chi(d/h)(d\,e_1+\tfrac12d^2e_2).
 \]
-Use \(Y\) outside. At \(R\) this matches \(X_*\) through all six jets, including the mixed jet by differentiation of \(e_1\). At \(R+h\) it matches \(Y\) through order two. The sum of the two normalized first-derivative changes is bounded by
+Use $Y$ outside. At $R$ this matches $X_*$ through all six jets, including the mixed jet by differentiation of $e_1$. At $R+h$ it matches $Y$ through order two. The sum of the two normalized first-derivative changes is bounded by
 \[
  d_1=\tfrac{23}{8}\|e_1\|+\tfrac{31}{16}h\|e_2\|
        +(h\|e_1'\|+h^2\|e_2'\|/2)/R .
 \]
-The relative spectral defect is at most \(2d_1+d_1^2\). On a3fb the directed maxima for \(\|e_1\|,\|e_1'\|,\|e_2\|,\|e_2'\|\) are respectively \(7.43365\,10^{-13},5.19377\,10^{-13},.001208357940147236,.006743819823764769\).
+The relative spectral defect is at most $2d_1+d_1^2$. On a3fb the directed maxima for $\|e_1\|,\|e_1'\|,\|e_2\|,\|e_2'\|$ are respectively $7.43365\,10^{-13},5.19377\,10^{-13},.001208357940147236,.006743819823764769$.
 
-For projection, the orthonormal pair at \((r,\theta)\) of the pure ruling is the initial pair \((A_c,C)\) rotated by \(\delta=\arctan(\beta t/(SR+t))\). Their material azimuths differ by \(S\delta\). Changing from the old projected radial column to \(A_c\), comparing the two planar rotations, converting back to the material radial column and adding the correction costs at most \(2(S-1)+\|e_1\|+(S-1)\pi/2+d_1\) beyond the switched-disk bound. Thus \(\|DP-I\|<1\) on the entire disk of any larger radius, including the joined collar. Integrating on each straight material chord gives global injectivity. The curvature bound in the table pertains to the pure ruling. The interpolation and polar cap require separate second-derivative bounds for a whole-body reach proof.
+For projection, the orthonormal pair at $(r,\theta)$ of the pure ruling is the initial pair $(A_c,C)$ rotated by $\delta=\arctan(\beta t/(SR+t))$. Their material azimuths differ by $S\delta$. Changing from the old projected radial column to $A_c$, comparing the two planar rotations, converting back to the material radial column and adding the correction costs at most $2(S-1)+\|e_1\|+(S-1)\pi/2+d_1$ beyond the switched-disk bound. Thus $\|DP-I\|<1$ on the entire disk of any larger radius, including the joined collar. Integrating on each straight material chord gives global injectivity. The curvature bound in the table pertains to the pure ruling. The interpolation and polar cap require separate second-derivative bounds for a whole-body reach proof.
 
 ## Reproduction
 

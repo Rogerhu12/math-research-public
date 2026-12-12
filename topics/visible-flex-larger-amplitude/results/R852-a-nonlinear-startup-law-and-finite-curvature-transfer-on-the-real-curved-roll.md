@@ -1,26 +1,26 @@
 # R852. A quantitative nonlinear startup law and a finite terminal curvature transfer on the genuine R846 curved roll
 
-Consider any spatial \(C^2\) isometric completion of the R846 prescribed positive cap across its adjacent upper, positive curved roll, even just on the fixed angular subinterval and radial depth specified below. Its metric is the plain R846 initial metric. Denote the true positive cap pulse amplitude by \(A\). The covariant second fundamental form on this roll cannot vary Lipschitz-continuously from its initial value as a function of \(A\). Specifically, its departure \(W\), measured uniformly on the fixed strip in the stated coordinates, must satisfy \(A\le18 e(\rho/3)^{1/3}W^{4/3}\) for sufficiently small \(W\). There is also a finite consequence at \(A>4.374\cdot10^{-5}\), and a macroscopic, positive-angular-measure curvature transfer if the physical principal curvatures satisfy the necessary radius-.1821 bound. No upper control on spatial third derivatives or on any time derivative is assumed.
+Consider any spatial $C^2$ isometric completion of the R846 prescribed positive cap across its adjacent upper, positive curved roll, even just on the fixed angular subinterval and radial depth specified below. Its metric is the plain R846 initial metric. Denote the true positive cap pulse amplitude by $A$. The covariant second fundamental form on this roll cannot vary Lipschitz-continuously from its initial value as a function of $A$. Specifically, its departure $W$, measured uniformly on the fixed strip in the stated coordinates, must satisfy $A\le18 e(\rho/3)^{1/3}W^{4/3}$ for sufficiently small $W$. There is also a finite consequence at $A>4.374\cdot10^{-5}$, and a macroscopic, positive-angular-measure curvature transfer if the physical principal curvatures satisfy the necessary radius-.1821 bound. No upper control on spatial third derivatives or on any time derivative is assumed.
 
 ## Actual fixed angular interval, cap data and reference form
 
-On the upper original section take increasing original abscissa \(w\), arclength \(s\), unit tangent \(T=(T_x,0,T_z)\) and inward normal \(j=(T_z,0,-T_x)\). The reference immersion on the positive roll is
+On the upper original section take increasing original abscissa $w$, arclength $s$, unit tangent $T=(T_x,0,T_z)$ and inward normal $j=(T_z,0,-T_x)$. The reference immersion on the positive roll is
 \[
  F_0(s,u)=q(s)+d(u)j(s)+(B+p(u))e_y,\qquad
  g=U^2 ds^2+du^2,\qquad U=1-\kappa(s)d(u).
 \]
-Use \(e=10^{-6}\), \(\rho=.205\), and \(L_0=\pi\rho/2+e\). The terminal interval \(L_0\le u\le L_0+.006\) is the real flat lip, continuing the true cap isometry, including its complete second jet. Our strip is \(s_1\le s\le s_2,\ L_0-e\le u\le L_0\), where \(s_1,s_2\) are defined by the true outer-lip parallel abscissae \(x(s_1,L_0)=.29,\ x(s_2,L_0)=.34\). This is contained in one of the sectors missing from the previously constructed fields, except for its prescribed lip end. 
+Use $e=10^{-6}$, $\rho=.205$, and $L_0=\pi\rho/2+e$. The terminal interval $L_0\le u\le L_0+.006$ is the real flat lip, continuing the true cap isometry, including its complete second jet. Our strip is $s_1\le s\le s_2,\ L_0-e\le u\le L_0$, where $s_1,s_2$ are defined by the true outer-lip parallel abscissae $x(s_1,L_0)=.29,\ x(s_2,L_0)=.34$. This is contained in one of the sectors missing from the previously constructed fields, except for its prescribed lip end. 
 
-The reference normal \(\nu_0=-j\cos\alpha_0+e_y\sin\alpha_0\) is \(+e_y\) on the lip. Write \(L_*,M_*,N_*\) for the covariant entries \(b_{ss},b_{su},b_{uu}\) of the oriented reference second form. Direct differentiation, using \(T'=\kappa j,j'=-\kappa T,\alpha_0'=k_0\), gives
+The reference normal $\nu_0=-j\cos\alpha_0+e_y\sin\alpha_0$ is $+e_y$ on the lip. Write $L_*,M_*,N_*$ for the covariant entries $b_{ss},b_{su},b_{uu}$ of the oriented reference second form. Direct differentiation, using $T'=\kappa j,j'=-\kappa T,\alpha_0'=k_0$, gives
 \[
  L_*=-U\kappa\cos\alpha_0,\qquad M_*=0,\qquad N_*=-k_0.
 \]
-Here \(\kappa<0,\ |\kappa|<.5,\ T_x>.97,\ 1\le U<1.12\) throughout the strip. In detail \(x(w,L_0)=w+d(L_0)f'(w)/\sqrt{1+f'(w)^2}\), where \(.26<w\le.34\): the lower bound follows from \(x\le(1+.212\cdot.4)w\) and the upper from \(f'\ge0\). These are on the unflattened portion \(f=.70(1+w^2/3)\sqrt{1-w^2/9}\). Its derivative is \(.70w(5/9-w^2/9)/\sqrt{1-w^2/9}\), giving \(0<f'<.136,\ 0<f''<.5\) there by differentiation. Thus \(\kappa=-f''/(1+f'^2)^{3/2}\) has the asserted sign and bound. Also \(x_s(s,L_0)=U T_x\), so with \(\ell_s=s_2-s_1\),
+Here $\kappa<0,\ |\kappa|<.5,\ T_x>.97,\ 1\le U<1.12$ throughout the strip. In detail $x(w,L_0)=w+d(L_0)f'(w)/\sqrt{1+f'(w)^2}$, where $.26<w\le.34$: the lower bound follows from $x\le(1+.212\cdot.4)w$ and the upper from $f'\ge0$. These are on the unflattened portion $f=.70(1+w^2/3)\sqrt{1-w^2/9}$. Its derivative is $.70w(5/9-w^2/9)/\sqrt{1-w^2/9}$, giving $0<f'<.136,\ 0<f''<.5$ there by differentiation. Thus $\kappa=-f''/(1+f'^2)^{3/2}$ has the asserted sign and bound. Also $x_s(s,L_0)=U T_x$, so with $\ell_s=s_2-s_1$,
 \[
                      .05/1.12\le\ell_s\le.05/.97 .
 \]
 
-Use the normal of any proposed continuation determined by its oriented true cap. The positive cylinder was generated by \(P'_+=m\cos B_++n\sin B_+\), \(B_+=-A p_c\) on this cap subarc. In the coordinates \((x,z)\) its form is \(B'_+(Z-x)\,dx^2\), since its positive unit normal is \(-m\sin B_++n\cos B_+\) and \(F_{xx}=P''_+\). At this end \(\cos\alpha_0=k_0=0\). For \(.29\le x\le.34\), \(Z=1.18,\ p_c(s_c)=\sin^2(\pi(s_c-.08)/1.05)\) and
+Use the normal of any proposed continuation determined by its oriented true cap. The positive cylinder was generated by $P'_+=m\cos B_++n\sin B_+$, $B_+=-A p_c$ on this cap subarc. In the coordinates $(x,z)$ its form is $B'_+(Z-x)\,dx^2$, since its positive unit normal is $-m\sin B_++n\cos B_+$ and $F_{xx}=P''_+$. At this end $\cos\alpha_0=k_0=0$. For $.29\le x\le.34$, $Z=1.18,\ p_c(s_c)=\sin^2(\pi(s_c-.08)/1.05)$ and
 \[
  -p_c'(Z-x)= -\frac{\pi}{1.05}\sin(2\pi(1.10-x)/1.05)>2.9 .
 \]
@@ -33,57 +33,57 @@ All these comparisons use the physical outer edge of the flat lip. Moving to an 
 
 ## Exact weak flux and pointwise Gauss constraint
 
-Write \(\Delta L=L-L_*,\ \Delta M=M,\ \Delta N=N+k_0\) and let \(W\) be the maximum over the whole closed strip of the absolute values of these three **covariant** components. The single fixed metric yields the exact difference identity
+Write $\Delta L=L-L_*,\ \Delta M=M,\ \Delta N=N+k_0$ and let $W$ be the maximum over the whole closed strip of the absolute values of these three **covariant** components. The single fixed metric yields the exact difference identity
 \[
        \partial_u(\Delta L/U)=\partial_s(\Delta M/U)+U_u\,\Delta N .        \tag{1}
 \]
-Indeed \(\Gamma^s_{us}=U_u/U,\ \Gamma^s_{ss}=U_s/U,\ \Gamma^u_{ss}=-UU_u\); insert these in \(\nabla_u b_{ss}=\nabla_s b_{us}\), divide by \(U\), and subtract the reference equation. In particular the connection contribution on the right is the actual \(U_u=-\kappa d'\); it is bounded here by .5.
+Indeed $\Gamma^s_{us}=U_u/U,\ \Gamma^s_{ss}=U_s/U,\ \Gamma^u_{ss}=-UU_u$; insert these in $\nabla_u b_{ss}=\nabla_s b_{us}$, divide by $U$, and subtract the reference equation. In particular the connection contribution on the right is the actual $U_u=-\kappa d'$; it is bounded here by .5.
 
-Equation (1) also holds for spatial \(C^2\) immersions. For example use the \(C^1\) orthonormal frame with first two vectors \(F_s/U,F_u\). Its continuous connection matrices obtained by first differentiation satisfy the flat matrix identity weakly: for a smooth vector test function integrate the mixed derivatives of the \(C^1\) frame by parts, using the product rule with its \(C^1\) inverse. Equivalently this rule follows by mollifying the frame on a compact subrectangle, passing its first derivatives uniformly to the limit, and using distributional commutation of mixed second derivatives. The normal-tangent entries give the weak Codazzi equations, and the tangent-tangent entry gives the Gauss identity. In the latter only known derivatives of the metric connection and products of continuous second-form entries occur, so the pointwise equality holds by continuity. Integrating the continuous flux (1) on rectangles, first internally with smoothed characteristic functions and then up to the boundaries by continuity, gives the usual four trace integrals for every rectangle used below. Spatial \(C^3\) at the joins is unnecessary.
+Equation (1) also holds for spatial $C^2$ immersions. For example use the $C^1$ orthonormal frame with first two vectors $F_s/U,F_u$. Its continuous connection matrices obtained by first differentiation satisfy the flat matrix identity weakly: for a smooth vector test function integrate the mixed derivatives of the $C^1$ frame by parts, using the product rule with its $C^1$ inverse. Equivalently this rule follows by mollifying the frame on a compact subrectangle, passing its first derivatives uniformly to the limit, and using distributional commutation of mixed second derivatives. The normal-tangent entries give the weak Codazzi equations, and the tangent-tangent entry gives the Gauss identity. In the latter only known derivatives of the metric connection and products of continuous second-form entries occur, so the pointwise equality holds by continuity. Integrating the continuous flux (1) on rectangles, first internally with smoothed characteristic functions and then up to the boundaries by continuity, gives the usual four trace integrals for every rectangle used below. Spatial $C^3$ at the joins is unnecessary.
 
-At depth \(v=L_0-u\), \(0\le v\le e\), the source clock \(k=k_0(L_0-v)=S_5(v/e)/\rho\) is increasing in \(v\). Hence
+At depth $v=L_0-u$, $0\le v\le e$, the source clock $k=k_0(L_0-v)=S_5(v/e)/\rho$ is increasing in $v$. Hence
 \[
        0\le\cos\alpha_0(L_0-v)
           =\sin\!\left(\int_0^v k_0(L_0-w)\,dw\right)
           \le v k .
 \]
-Consequently \(0\le L_*/U=|\kappa|\cos\alpha_0\le|\kappa|vk\). Equality of the two Gauss determinants gives exactly
+Consequently $0\le L_*/U=|\kappa|\cos\alpha_0\le|\kappa|vk$. Equality of the two Gauss determinants gives exactly
 \[
            (k-\Delta N)\Delta L=L_* \Delta N-(\Delta M)^2 .            \tag{2}
 \]
-Whenever \(k\ge2W>0\), (2) yields the one-sided bound
-\(\Delta L/U\le2|\kappa|v W\). In particular it cannot be evaded by a large mixed term of either sign. Integrating (1) from this depth to the true lip, together with its two real side fluxes, gives
+Whenever $k\ge2W>0$, (2) yields the one-sided bound
+$\Delta L/U\le2|\kappa|v W$. In particular it cannot be evaded by a large mixed term of either sign. Integrating (1) from this depth to the true lip, together with its two real side fluxes, gives
 \[
   2.7 A\,\ell_s
     \le vW\bigl[2+3(.5)\ell_s\bigr],\qquad
                        A\le18vW .                                      \tag{3}
 \]
-The terms on the right come respectively from the two side values of \(\Delta M/U\), the integrated connection term, and the Gauss bound at the inner depth. The last constant uses the actual bounds on \(\ell_s\). If \(W=0\), the cap trace already gives \(A=0\).
+The terms on the right come respectively from the two side values of $\Delta M/U$, the integrated connection term, and the Gauss bound at the inner depth. The last constant uses the actual bounds on $\ell_s$. If $W=0$, the cap trace already gives $A=0$.
 
-For \(0<W\le3/(64\rho)\) choose \(v=e(\rho W/3)^{1/3}\le e/4\). Since \(S_5(h)=h^3(10-15h+6h^2)\ge6h^3\) for \(0\le h\le1/4\), this gives \(k\ge2W\) and proves
+For $0<W\le3/(64\rho)$ choose $v=e(\rho W/3)^{1/3}\le e/4$. Since $S_5(h)=h^3(10-15h+6h^2)\ge6h^3$ for $0\le h\le1/4$, this gives $k\ge2W$ and proves
 \[
         A\le18 e(\rho/3)^{1/3}W^{4/3},\qquad
         W\ge \bigl[A/(18e(\rho/3)^{1/3})\bigr]^{3/4}.                 \tag{4}
 \]
-Separately, for every \(0<W\le2.43\), take \(v=e\); then \(k=1/.205>2W\). Thus \(A\le18eW\). As soon as \(A>4.374\cdot10^{-5}\), some point of this fixed physical strip has a covariant form departure \(W>2.43\). Since \(U<1.12\), the symmetric form difference on the fixed metric has operator norm at least \(W/(1.12)^2\) at a maximizing site. The uniform cost is intrinsic to this boundary prescription and initial realization.
+Separately, for every $0<W\le2.43$, take $v=e$; then $k=1/.205>2W$. Thus $A\le18eW$. As soon as $A>4.374\cdot10^{-5}$, some point of this fixed physical strip has a covariant form departure $W>2.43$. Since $U<1.12$, the symmetric form difference on the fixed metric has operator norm at least $W/(1.12)^2$ at a maximizing site. The uniform cost is intrinsic to this boundary prescription and initial realization.
 
 ## Positive-measure curvature transfer at the physical terminal phase
 
-Now suppose a candidate at \(t=.9\) has both absolute principal curvatures at most \(1/r\), \(r=.1821\), as required by the corresponding physical rolling radius. The final amplitude exceeds 1.25. Then \(|M|/U\le1/r,\ |\Delta N|\le 1/r+1/\rho<10.38\), irrespective of the sign of \(N\). Even without assuming \(k\ge2W\), equation (1) at \(v=e\) gives
+Now suppose a candidate at $t=.9$ has both absolute principal curvatures at most $1/r$, $r=.1821$, as required by the corresponding physical rolling radius. The final amplitude exceeds 1.25. Then $|M|/U\le1/r,\ |\Delta N|\le 1/r+1/\rho<10.38$, irrespective of the sign of $N$. Even without assuming $k\ge2W$, equation (1) at $v=e$ gives
 \[
  \frac1{\ell_s}\int_{s_1}^{s_2}\frac{\Delta L}{U}(s,L_0-e)\,ds
        \ge 2.7(1.25)-e\left(\frac{2}{r\ell_s}+.5(10.38)\right)>3.374 .
 \]
-Here \(W\) is not presumed small. Because \(L_*\ge0\), the same bound holds below the angular mean of \(L/U\). Also \(L/U\le U/r<6.151\). If the set where \(L/U\ge1.6\) has relative \(ds\)-measure \(m\), this mean is at most \(1.6(1-m)+6.151m\), so \(m>.38\). On this set the actual angular normal curvature \(L/U^2\ge1.6/1.12>1.42\).
+Here $W$ is not presumed small. Because $L_*\ge0$, the same bound holds below the angular mean of $L/U$. Also $L/U\le U/r<6.151$. If the set where $L/U\ge1.6$ has relative $ds$-measure $m$, this mean is at most $1.6(1-m)+6.151m$, so $m>.38$. On this set the actual angular normal curvature $L/U^2\ge1.6/1.12>1.42$.
 
-At the same physical points Gauss gives \(LN=M^2-kL_*\). Therefore, using \(L/U\ge1.6\),
+At the same physical points Gauss gives $LN=M^2-kL_*$. Therefore, using $L/U\ge1.6$,
 \[
              N \ge -\frac{k (L_*/U)}{1.6}
                 \ge -\frac{.5e}{1.6\rho^2}
                 >-7.5\cdot10^{-6}.
 \]
-The reference radial normal curvature on that entire depth line is \(N_*=-1/.205\). On over 38 percent of this fixed positive-length angular interval the radial form must consequently change by more than \(1/.205-7.5\cdot10^{-6}\), while the physical angular normal curvature there becomes larger than 1.42. The estimate concerns a depth inside the missing curved roll, not just its prescribed rim. It is consistent with bounded principal curvatures; it specifies how much redistribution a successful continuation must achieve.
+The reference radial normal curvature on that entire depth line is $N_*=-1/.205$. On over 38 percent of this fixed positive-length angular interval the radial form must consequently change by more than $1/.205-7.5\cdot10^{-6}$, while the physical angular normal curvature there becomes larger than 1.42. The estimate concerns a depth inside the missing curved roll, not just its prescribed rim. It is consistent with bounded principal curvatures; it specifies how much redistribution a successful continuation must achieve.
 
 ## Dependence on the parameter
 
-The small-amplitude law (4) excludes a uniform \(W=O(A^\eta)\) for any \(\eta>3/4\), in particular a Lipschitz or differentiable family of these forms in the true pulse amplitude \(A\) starting from the R846 original realization. A spatially \(C^2\) family differentiable into the spatial \(C^2\) topology in that parameter would also have such a Lipschitz estimate, since the fixed metric is positive definite. For the actual R846 clock, expansion of its cap deficit gives \(2Y\sin\phi=(3/8)A^2\int p_c^2+O(A^4)\), and \(\phi=.28S_5(t/.9)\) has leading order \(t^3\). Thus \(A\) has order \(t^{3/2}\); (4) gives a lower rate of order \(t^{9/8}\) under continuity of the forms. This imposes no failure of the requested time continuity into spatial \(C^2\), and a flatter reparametrization such as \(A=t^4\) likewise remains possible. The results neither reject the complete unrestricted R846 problem nor presume a result of Run81. They identify a paid nonlinear flux and a curvature transfer which any complete solution retaining those exact cap data and that initial metric must realize.
+The small-amplitude law (4) excludes a uniform $W=O(A^\eta)$ for any $\eta>3/4$, in particular a Lipschitz or differentiable family of these forms in the true pulse amplitude $A$ starting from the R846 original realization. A spatially $C^2$ family differentiable into the spatial $C^2$ topology in that parameter would also have such a Lipschitz estimate, since the fixed metric is positive definite. For the actual R846 clock, expansion of its cap deficit gives $2Y\sin\phi=(3/8)A^2\int p_c^2+O(A^4)$, and $\phi=.28S_5(t/.9)$ has leading order $t^3$. Thus $A$ has order $t^{3/2}$; (4) gives a lower rate of order $t^{9/8}$ under continuity of the forms. This imposes no failure of the requested time continuity into spatial $C^2$, and a flatter reparametrization such as $A=t^4$ likewise remains possible. The results neither reject the complete unrestricted R846 problem nor presume a result of Run81. They identify a paid nonlinear flux and a curvature transfer which any complete solution retaining those exact cap data and that initial metric must realize.
