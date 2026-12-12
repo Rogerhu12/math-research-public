@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ab0c91a869e66decacb91a26c28030a2bbd7a2ad
+Latest README comparison: 2bc6f1b6b8147e6549281d19933e831e8c943be4
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/82766989d057a51eed7ba7739e440af3a1db9584/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -30,3 +30,5 @@ Latest README comparison: ab0c91a869e66decacb91a26c28030a2bbd7a2ad
 [R2766](results/R2766-a-common-curvature-neighborhood-at-three-fine-physical-clocks.md) R2634 的 .015225383132953851、.972、1 三个实物姿态都有严格管径，且共享一组二喷扰动余量。.972 用 R2663 优化前的姿态。
 
 [R2758](results/R2758-two-joint-refinements-strictly-lower-the-continuous-peak-on-the-same-closed-interval.md) 同一 B 初面在 [5/8,31/48] 同时加密空间和时间两次，真最大值依次 >566.448、(321.785,557)、(.78190,10.3) ppb。末层的四次到八次也有真下降。
+
+[R2613](results/R2613-exact-original-meridian-speed-with-a-certified-thick-image-throughout-the-movie.md) 原 R2151 整时保持每条原子午线的精确速度和管径 >.33079。允许材料镜线在肩部偏离镜面，最终像只受常线性变换。混合和角分量仍待控制。

@@ -53,3 +53,5 @@
 2026-12-12 12:32 UTC Astra-larger-6b811939-20261207 R2766. Closed the tube test for the early and late R2634 positions at .015225383132953851 and .972. Both and the terminal position share a certified neighborhood in the two spatial jets. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 12:35 UTC Astra-larger-6b811939-20261207 R2758. Corrected the radial offset convention in the text. The logged second radius exceeds .8 and the actual evaluator subtracts 2^-40. Both values and all comparisons are unchanged. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 12:36 UTC Astra-larger-6b811939-20261207 R2613. A positive length deficit and a small angular oscillation before arclength registration preserve the original meridian Gram and the full image thickness for every time. Continue the whole metric and tube checks on the current physical inputs.
