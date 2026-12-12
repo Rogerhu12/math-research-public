@@ -1,0 +1,204 @@
+name: Refine the canonical 393-clock real shoulder with nested C2 compact material displacements at the remaining peak bands
+on:
+  push:
+    branches: [larger-6b811939-physical-888]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      SECTION: '${{ matrix.part }}'
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          cat > compact393.py <<'CONSTRUCT'
+          from pathlib import Path
+          from functools import lru_cache
+          import hashlib,json,os
+          import numpy as np
+          import minimax as M
+          Q=np.pi/2
+          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+          def blend(t,d,a):
+              j=min(len(d)-2,max(0,int(np.searchsorted(d,t,side='right')-1)))
+              w=(t-d[j])/(d[j+1]-d[j])
+              return (1-w)*a[j]+w*a[j+1]
+          def basis(x,spec):
+              lo,hi,n,m=spec;h=(hi-lo)/n;z=(x[:,None]-lo)/h-np.arange(2,n-1);a=abs(z);v=np.maximum(0.,2-a)
+              return [np.where(a<1,2./3-z*z+.5*a**3,v**3/6),np.where(a<1,-2*z+1.5*z*a,-.5*np.sign(z)*v**2)/h,np.where(a<1,-2+3*a,v)/h**2]
+          def local(x,q,C,spec):
+              B=basis(x,spec);ax,H=M.harmonic(q,spec[3]);out=np.empty((len(x),len(q),6,3))
+              for h in range(3):
+                  who=ax==h;co=C[who]
+                  for row,(i,j) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
+                      out[:,:,row,h]=(B[i]@co.T)@H[j][:,who].T
+              return out
+          def compactgrid(spec,split,shift):
+              a,b,n,m=spec
+              k=np.arange(n+1);return np.unique(np.r_[a+(b-a)*k/n,(a+(b-a)*(k[:-1,None]+(np.arange(split)+shift)/split)/n).ravel()])
+          def run(part):
+              sf=Path('seed/secant-movie-3.npz');zf=Path('../upper/canonical-physical-393.npz');assert sha(zf)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+              s=np.load(sf);z=np.load(zf);k0=s['knots'];k=z['fine_knots'];assert np.array_equal(k0,k[::2])
+              n=[int(s['n']),165,209];m=[int(s['m']),40,47];fields=[s['feedback'].swapaxes(1,2),z['stage1'],z['stage2']]
+              expanded=[]
+              for f in fields:
+                  if len(f)==len(k):v=f.copy()
+                  else:
+                      v=np.empty((len(k),)+f.shape[1:]);v[::2]=f
+                      frac=((k[1::2]-k0[:-1])/(k0[1:]-k0[:-1]))[:,None,None]
+                      v[1::2]=(1-frac)*f[:-1]+frac*f[1:]
+                  v[0]=0.;expanded.append(v)
+              fields=expanded
+              L,cv,_,_=M.V.geometry();initial=M.FullSurface(L,cv,0.)
+              @lru_cache(maxsize=48)
+              def surface(t):return M.FullSurface(L,cv,t)
+              @lru_cache(maxsize=48)
+              def anchor(t):
+                  if not t:return np.zeros((129,2,3),complex)
+                  v=M.Anchored(initial,surface(t),np.ones(3)).coeff[:129].copy()
+                  for j,row in enumerate(v):
+                      for axis in range(3):
+                          if j%2!=int(axis!=2):row[:,axis]=0
+                          elif axis==1:row[:,axis]=1j*row[:,axis].imag
+                          else:row[:,axis]=row[:,axis].real
+                  v[:,0,2]=0;v[:,1,:2]=0;return v
+              def shoulder(t,x,q):
+                  assert np.min(x)>=0 and np.max(x)<=M.S.X
+                  y=M.row_grid(surface(t),x,q);j=min(len(k)-2,max(0,int(np.searchsorted(k,t,side='right')-1)))
+                  if x.min()<.24:
+                      p=(t-k[j])/(k[j+1]-k[j]);C=(1-p)*anchor(float(k[j]))+p*anchor(float(k[j+1]));modes=np.arange(129);wave=np.exp(1j*q[:,None]*modes)
+                      v=[np.einsum('qk,kih->qih',wave,C*(1j*modes[:,None,None])**d).real for d in range(3)]
+                      x0=x[:,None,None];a,b=v[0][:,0],v[0][:,1];ap,bp=v[1][:,0],v[1][:,1];app,bpp=v[2][:,0],v[2][:,1]
+                      T=np.zeros_like(y);T[:,:,0]=a+x0*b;T[:,:,1]=b;T[:,:,2]=ap+x0*bp;T[:,:,4]=bp;T[:,:,5]=app+x0*bpp
+                      y+=M.product(T,*M.cutoff(x,.24))
+                  for ni,mi,d,f in zip(n,m,(k,k,k),fields):
+                      y+=M.displacement(x,q,blend(t,d,f),ni,mi)
+                  return y
+              # Each pair is a full time neighborhood of an independently frozen peak.
+              idx=[20,24,54,128][part];center=float(k[idx]);tt=list(map(float,k[[idx-1,idx,idx+1]]))
+              controls=[];history=[]
+              specs=[(.14,2.15,83,37),(.42,1.67,111,50),(.64,1.43,101,60)]
+              for level,spec in enumerate(specs):
+                  lo,hi,nr,mm=spec;xx=compactgrid(spec,2,.433);qq=np.r_[0,(np.arange(2*mm+27)+.271)*Q/(2*mm+27),Q]
+                  J=np.empty((len(xx),len(qq)*len(tt),3,3*mm+1),dtype='f4');Jr=np.empty_like(J);R=np.empty(J.shape[:3])
+                  for a in range(0,len(xx),27):
+                      u=xx[a:a+27];ref=M.row_grid(initial,u,qq)
+                      for ntime,t in enumerate(tt):
+                          y=shoulder(t,u,qq)
+                          for C,box in zip(controls,specs):y+=local(u,qq,C,box)
+                          A,B,E=M.matrices(y,ref,qq,mm);ss=slice(ntime*len(qq),(ntime+1)*len(qq))
+                          J[a:a+len(u),ss]=A;Jr[a:a+len(u),ss]=B;R[a:a+len(u),ss]=E
+                  P,Pr,_=basis(xx,spec);C,story=M.fit(J,Jr,R,P,Pr);del J,Jr,R
+                  samples=[0.,.2,.45,.7,.9,1.];cost=np.zeros(len(samples))
+                  xx=np.unique(np.r_[M.S.xk,np.linspace(0,M.S.X,397),compactgrid(spec,3,.801)]);qq=np.r_[0.,(np.arange(216)+.377)*Q/216,Q]
+                  for a in range(0,len(xx),28):
+                      u=xx[a:a+28];ref=M.row_grid(initial,u,qq);d=local(u,qq,C,spec)
+                      for t in tt:
+                          y=shoulder(t,u,qq)
+                          for cf,box in zip(controls,specs):y+=local(u,qq,cf,box)
+                          for it,b in enumerate(samples):cost[it]=max(cost[it],float(M.gram(y+b*d,ref)[0].max())*1e9)
+                  step=samples[int(np.argmin(cost))];controls.append(C*step)
+                  hist=dict(level=level,spec=spec,base=k[idx].item(),actual_step=step,line=cost.tolist(),linear=story);history.append(hist)
+                  print('UPDATED_TRUE_393_SHOULDER',part,idx,hist,flush=True)
+              # Diagnostics at two new angular/radial grids and seven actual clocks, including four not used in fitting.
+              checks=np.unique(np.r_[tt,[tt[0]+v*(tt[1]-tt[0]) for v in (.317,.811)],[tt[1]+v*(tt[2]-tt[1]) for v in (.291,.674)]])
+              rows=[]
+              for rs,qs,shift in ((823,317,.693),(1093,433,.157)):
+                  xx=np.unique(np.r_[0.,M.S.X,M.S.xk,(np.arange(rs)+shift)*M.S.X/rs]);qq=np.r_[0.,(np.arange(qs)+1-shift)*Q/qs,Q]
+                  for t in checks:
+                      out=np.zeros((4,4));kap=np.zeros(4)
+                      for a in range(0,len(xx),21):
+                          u=xx[a:a+21];ref=M.row_grid(initial,u,qq);y=shoulder(float(t),u,qq)
+                          for lev in range(4):
+                              if lev:y+=local(u,qq,controls[lev-1],specs[lev-1])
+                              g=M.gram(y,ref)[0]*1e9;r,c=np.unravel_index(g.argmax(),g.shape)
+                              if g[r,c]>out[lev,0]:out[lev]=[g[r,c],u[r],qq[c],lev]
+                              kap[lev]=max(kap[lev],float(M.stats(y,ref)['curvature']))
+                      rows.append(dict(t=float(t),mesh=[rs,qs,shift],levels=out.tolist(),curvature=kap.tolist()))
+                      print('INDEPENDENT_TRUE_393_SHOULDER',part,t,rs,out[:,0],flush=True)
+              f=Path('compact-393-%d.npz'%part);np.savez_compressed(f,index=idx,time=np.array(tt),spec=np.asarray(specs),**{'C%d'%j:v for j,v in enumerate(controls)})
+              out=dict(part=part,index=idx,range=tt,rows=rows,history=history,canonical=sha(zf),seed=sha(sf),field=sha(f));f=Path('compact-393-%d.json'%part);f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('EXPLICIT_COMPACT_393_POSITION',part,[[max(r['levels'][j][0] for r in rows) for j in range(4)]],sha(f),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          CONSTRUCT
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u compact393.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-393-compact-refinement-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/compact-393-*
+            ${{ runner.temp }}/data/compact393.py
