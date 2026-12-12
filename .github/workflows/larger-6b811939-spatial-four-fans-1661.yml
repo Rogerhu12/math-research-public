@@ -486,9 +486,110 @@ jobs:
               print('COFACTOR_PATCH_END',sec,level,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(*map(int,sys.argv[1:]))
           COFACTOR
+      - name: Prepare price_transport.py
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          cat > price_transport.py <<'TRANSPORT'
+          """Finite-amplitude dual pricing on the six actual R2401 wave patches."""
+          from pathlib import Path
+          import json,hashlib,sys
+          import numpy as np
+          from actual_wave import Material,cell,tr
+          from all_phase import geo,first,spec
+          from cofactor import tor,freq,tap,oddpart,transfer
+          
+          def cof(z):
+              a,b,c=z[...,0,0],z[...,0,1],z[...,1,1]
+              return np.stack((c,-b,-b,a),axis=-1).reshape(z.shape)
+          def nuclear(z,G):
+              L=np.linalg.cholesky(G);v=L.T@z@L
+              return np.maximum(abs(v[...,0,0]+v[...,1,1]),np.hypot(v[...,0,0]-v[...,1,1],2*v[...,0,1]))
+          def contract(a,b):return np.sum(a*b,axis=(-1,-2))
+          def potential(N,j,axis):
+              i=np.arange(N);k=(N//2-j)%N;length=(k-j)%N
+              assert length
+              lo=-np.pi*length/N;hi=lo+np.pi;left=(i-j)%N
+              z=np.where(left<length,hi,lo);w=abs(z)
+              z[[j,k]]=(lo+hi)/2;w[[j,k]]=(abs(lo)+abs(hi))/2
+              return k,(z[:,None],w[:,None]) if axis==0 else (z[None,:],w[None,:])
+          def pressures(R,S,y,fa,gref,b):
+              N=len(R);xc,yc=fa['xz'];d=fa['J']*2*b;J=fa['J'];xi,nu=fa['inv'];A,B=S
+              # The original coordinate map is y=X(xi,nu), where X uses slopes p,q.
+              p=A*np.sqrt(2.)*np.cos(xi);q=B*np.sqrt(2.)*np.cos(nu)
+              H=np.eye(2)-np.ones((2,1))*np.stack((xc,yc),axis=-1)[...,None,:]/d[...,None,None]
+              outer=lambda a:a[...,None]*a[...,None,:]
+              hess=(outer(H[...,0,:])*p[...,None,None]+outer(H[...,1,:])*q[...,None,None])/d[...,None,None]
+              reg=cof(hess);rp=J*contract(reg,R);rd=J*nuclear(reg,gref)
+              output=[];signed=[]
+              for axis in range(2):
+                  sing=cof(outer(H[...,axis,:]));num=J*contract(sing,R);den=J*nuclear(sing,gref)
+                  num,den=np.mean(num,axis=1-axis),np.mean(den,axis=1-axis)
+                  rows=[]
+                  for j in (0,N//16,N//8,3*N//16,9*N//16,5*N//8,11*N//16):
+                      k,(g,w)=potential(N,j,axis)
+                      numer=.5*(num[j]-num[k])+np.mean(g*rp)
+                      norm=.5*(den[j]+den[k])+np.mean(w*rd)
+                      rows.append([j,float(1.e9*numer/norm),float(1.e9*numer),float(norm)])
+                  output.append(max(rows,key=lambda r:abs(r[1])));signed.append(rows[0])
+              return output,signed
+          def one(g,ref,c,h,x,y,rx,ry,lam,coords,mode):
+              tau,dt=tap(rx,ry,x,y);dg=c[3].T@dt
+              sc=(c[0],c[1]*lam*lam,c[2],c[3],c[4],c[5]*lam)
+              cc=(sc[0],sc[1]*tau*tau,sc[2],sc[3],sc[4],sc[5]*tau)
+              if tau<1.e-12:return None
+              fa=freq(sc,h,tau,coords,True);Y=fa['go'];inc=first(g,h,cc,fa)
+              eps=1.e-5;zp=freq(sc,h,tau+eps,Y,False);zm=freq(sc,h,tau-eps,Y,False)
+              dW=(zp['W']-zm['W'])/(2*eps);dZ=(zp['Z']-zm['Z'])/(2*eps)
+              dual=g['gi']@g['u'];ds=(h*h*dW+2*sc[1]*tau)[...,None]*g['n']+h**3*np.einsum('...i,ia->...a',dZ,dual)
+              inc+=dg[None,None,:,None]*ds[:,:,None,:]
+              H=inc@g['u'].T+g['u']@tr(inc)+inc@tr(inc)
+              R=oddpart(H);G=ref['g'];W=ref['W'];peak=float(1.e9*spec(W@R@W.T).max())
+              high,signed=pressures(R,sc[5]*tau/h,coords,fa,G,c[4])
+              # Predicted signed numerators of R2409 for the 0,pi test; divide by Gjj for normalized pressure.
+              pred=4*np.sqrt(2.)*h*h*c[4]*c[5]*np.array([dg[1]-tau*g['Gamma'][1,1,1],dg[0]-tau*g['Gamma'][0,0,0]])*1.e9
+              bound=max(abs(r[1]) for r in high);assert np.isfinite(bound) and np.isfinite(peak)
+              return dict(l=lam,peak=peak,lower=bound,optimized=high,signed=signed,pred=pred.tolist(),den0=[float(G[1,1]),float(G[0,0])],tau=tau)
+          def main(sec,level):
+              mat=Material(sec);N=(48,80)[level];coord,_=tor(N);s=np.array([-.974,-.86,-.78,-.695,-.614,-.535,-.446,-.33,0.,.31,.451,.524,.588,.637,.719,.805,.863,.921,.973])
+              res=[]
+              for idx,(cx,cy,rx,ry,pose,src,baseline) in enumerate(mat.choose()):
+                  c=cell(pose,src);f,r=mat.surface(cx+rx*s,cy+ry*s);f*=1.-c[0]
+                  geos=[[geo(f[i,j],c[3]) for j in range(len(s))] for i in range(len(s))];refs=[[geo(r[i,j],c[3]) for j in range(len(s))] for i in range(len(s))]
+                  h0={1:[.00010,.000075],2:[.00010,.000050],6:[.00016,.000050]}[sec][idx]
+                  for h in (h0,h0*1.55):
+                      vals=[]
+                      for i,x in enumerate(rx*s):
+                          for j,y in enumerate(ry*s):
+                              tau,dt=tap(rx,ry,x,y)
+                              if tau<.02:continue
+                              if not (i%2==j%2==0 or (i==8 or j==8)):continue
+                              z=one(geos[i][j],refs[i][j],c,h,x,y,rx,ry,1.,coord,0)
+                              vals.append((i,j,z))
+                      best=max(vals,key=lambda a:a[2]['lower']);outer=max(vals,key=lambda a:a[2]['peak']);inner=max([a for a in vals if a[2]['tau']>.9999],key=lambda a:a[2]['lower'])
+                      audits=[]
+                      for i,j,v in (best,outer,inner):
+                          if any(a['ij']==[i,j] for a in audits):continue
+                          clock=[v]
+                          for lam in (.5,.25,.125,.03125,.0078125):
+                              clock.append(one(geos[i][j],refs[i][j],c,h,rx*s[i],ry*s[j],rx,ry,lam,coord,0))
+                          high,_=tor(2*N);fine=one(geos[i][j],refs[i][j],c,h,rx*s[i],ry*s[j],rx,ry,1.,high,0)
+                          vlow=one(geos[i][j],refs[i][j],c,h,rx*s[i],ry*s[j],rx,ry,.0078125,high,0)
+                          audits.append(dict(ij=[i,j],slow=[float(cx+rx*s[i]),float(cy+ry*s[j])],scales=clock,fine=fine,fine_low=vlow))
+                      row=dict(patch=idx,section=sec,t=mat.t,h=h,N=N,slow=len(vals),center=[cx,cy],audits=audits,
+                               best=[best[0],best[1],best[2]['lower'],best[2]['peak']],peak=[outer[0],outer[1],outer[2]['lower'],outer[2]['peak']],
+                               plateau=[inner[0],inner[1],inner[2]['lower'],inner[2]['peak']])
+                      res.append(row)
+                      for a in audits:
+                          f=a['fine'];l=a['fine_low'];pra=np.array(l['pred']);me=np.array([z[2] for z in l['signed']])/l['l']
+                          print('TRANSPORT_PRESSURE',sec,idx,h,a['ij'],f['lower'],f['peak'],f['tau'],pra.tolist(),me.tolist(),flush=True)
+              p=Path('transport-pressure-%d-%d.json'%(sec,level));p.write_text(json.dumps(dict(rows=res),allow_nan=False))
+              print('PRESSURE_END',sec,level,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(*map(int,sys.argv[1:]))
+          TRANSPORT
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u cofactor.py ${{ matrix.section }} ${{ matrix.level }}
+          python -u price_transport.py ${{ matrix.section }} ${{ matrix.level }}
       - uses: actions/upload-artifact@v4
         with:
-          name: cofactor-patches-${{ matrix.section }}-${{ matrix.level }}
-          path: ${{ runner.temp }}/data/cofactor-patches-*
+          name: transport-pressure-${{ matrix.section }}-${{ matrix.level }}
+          path: ${{ runner.temp }}/data/transport-pressure-*
