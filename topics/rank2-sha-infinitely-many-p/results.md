@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2654（Two exact three-primary groups over real cubic fields of unbounded discriminant and unchanged rank two）**。同一有理秩二 Fermat 曲线，每 $J\ge3$ 有无穷实三次域 $L$ 点群不变，整个通常 $\Sha(E/L)[3^\infty]$ 可分别精确为 $(\mathbf Z/3)^{2J-2}$ 或 $(\mathbf Z/9)^2\oplus(\mathbf Z/3)^{2J-6}$。任意大初等三次塔的全部非平凡研究扭同时消，固定塔各层 $3$ 主部有限，真有理来源子群维数 $J_t-t$。[完整证明](results/R2654-two-exact-three-primary-groups-over-real-cubic-fields-of-unbounded-discriminant-and-unchanged-rank-two.md)。
+
 - **R2653（The exact usual primary growth from the second wild layer and elementary primitive norm kernels）**。充分大 $p\equiv1\bmod360$，自第二野层起实相邻范数核的整个通常主部总为 $(\mathbf Z/p)^{2\lambda_p}$，单槽对偶的旋转块恰为原剩余 Smith 全谱。上层通常群去可除后各长度补零至 $2\lambda_p-c$ 项再逐层加一，$c$ 是稳定 Selmer 余秩。第一原轨消失恰当最大块长至少 $p-1$，不消则增长从第一步起精确。[完整证明](results/R2653-the-exact-usual-primary-growth-from-the-second-wild-layer-and-elementary-primitive-norm-kernels.md)。
 
 - **R2652（Algebraic linear independence of all four one-sided CM height entries at the original point）**。两份正规化 Ribet 对数代数化 $2h_jz_i$。一个固定半阿贝尔点上的全体环面特征给每个大普通 $p$ 原单侧 CM 高度四项模代数常数、普通阿贝尔及乘法对数的代数线性独立。代数方向 $(x:y)$ 及非零代数向量 $v,w$ 的 $v^t(xC+yA)w$ 仅在 $x=0$ 且向量成比例时落入平凡空间。[完整证明](results/R2652-algebraic-linear-independence-of-all-four-one-sided-cm-height-entries-at-the-original-point.md)。
