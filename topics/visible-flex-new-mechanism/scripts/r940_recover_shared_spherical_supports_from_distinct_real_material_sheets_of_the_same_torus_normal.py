@@ -94,12 +94,14 @@ def modes():
 def mask(n,landmarks,cut=.885):
     value=np.ones(len(n));grad=np.zeros((len(n),3));hess=np.zeros((len(n),3,3))
     for e in landmarks:
-        x=np.maximum(0.,(n@e-cut)/(1-cut))
-        f=1-x**4
+        dot=n@e
+        i=np.flatnonzero(dot>cut)
+        if not len(i):continue
+        x=(dot[i]-cut)/(1-cut);f=1-x**4
         a=(-4*x**3/(1-cut))[:,None]*e
         b=(-12*x*x/(1-cut)**2)[:,None,None]*np.outer(e,e)
-        hess=f[:,None,None]*hess+value[:,None,None]*b+grad[:,:,None]*a[:,None,:]+a[:,:,None]*grad[:,None,:]
-        grad=f[:,None]*grad+value[:,None]*a;value*=f
+        hess[i]=f[:,None,None]*hess[i]+value[i,None,None]*b+grad[i,:,None]*a[:,None,:]+a[:,:,None]*grad[i,None,:]
+        grad[i]=f[:,None]*grad[i]+value[i,None]*a;value[i]*=f
     return value,grad,hess
 
 
@@ -116,7 +118,8 @@ class Features:
         a=self.a;n=self.n
         f=self.value@c
         v=(self.linear*c)@a
-        H=np.einsum('nk,ki,kj->nij',self.second*c,a,a)
+        outer=(a[:,:,None]*a[:,None,:]).reshape(len(a),9)
+        H=((self.second*c)@outer).reshape(-1,3,3)
         h=self.m*f
         grad=self.m[:,None]*v+f[:,None]*self.mg
         H=self.m[:,None,None]*H+f[:,None,None]*self.mh+self.mg[:,:,None]*v[:,None,:]+v[:,:,None]*self.mg[:,None,:]
