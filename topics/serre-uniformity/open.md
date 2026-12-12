@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test**](results/R2119-a-single-integral-generator-for-the-entire-scalar-hilbert-measure-test.md) 已证明。每个好超奇异有理局部提升上，所有倍点归一化差在标量 Iwasawa 代数上有同一个显式整生成元。由二至 p−2 倍的二阶差生成整个权二消没理想。全精度加权积分的所有检验等价于单个函数 f₂² f₃ 的自配对，任意逼近有理轴也成立。
+
+已消去检验中的两个自由倍点参数。仍需决定这个单一函数的所有加权积分能否识别原曲线，特别是与实际极点的关系。 按同一 Weil 标架计算全部极点处的 tame 总和，研究消去后局部测度还给出什么限制。
+
 [**R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions**](results/R2119-full-precision-hilbert-identities-arbitrarily-close-to-the-scalar-directions.md) 已证明。在原 j 整、好超奇异二扭分支，所有非有理单位 α 都满足全精度加权互反式，积分圆盘深度为 h+v_p(α−ᾱ)。先取极限再消去非单位重数，因此可任意逼近有理方向。
 
 这些积分随角深度而增加。是否能用一个明确函数统一所有倍点参数，是否存在自动消失以外的局部限制，均须解决。 将倍点参数改写为标量平移，在每个有限角轨道上消去共同因子。
