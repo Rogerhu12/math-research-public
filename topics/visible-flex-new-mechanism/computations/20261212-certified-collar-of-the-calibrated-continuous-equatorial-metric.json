@@ -7,13 +7,10 @@
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
-  "literal_cylinder": true,
-  "cylinder_core": ".00000390625",
-  "cylinder_outer": ".001",
-  "logarithmic_slices": 24,
-  "angle_depth": 4,
-  "stop_after": 4,
-  "local_original_radius": ".29905",
-  "local_relative_metric": ".0002",
-  "initial_diameter_budget": "2.987208792"
+  "reference_clock": true,
+  "reference_corr": ".95",
+  "reference_log_slope": "70",
+  "reference_radial_depth": 4,
+  "reference_angular_depth": 3,
+  "stop_after": 2
 }
