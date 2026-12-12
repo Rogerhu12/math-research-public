@@ -1,0 +1,33 @@
+# One-sided plane variations at a saturated rolling radius
+
+Let \(S\subset\mathbb R^3\) be a compact embedded \(C^{1,1}\) surface of reach at least \(r>0\) containing a relatively open plane disk. For any finite collection of protected points there is a different plane disk \(Q\) with the following property. Fix a compact subdisk of \(Q\) and any nonnegative smooth function \(f\) supported there. In the plane coordinates write the modified sheet as \(x+t f(x)n\), where \(n\) is a fixed unit normal. For all sufficiently small \(t\ge0\) the new closed surface has reach at least the **original \(r\)** and its Euclidean diameter equals the original diameter. The rest of the surface, including the protected points, is fixed. We may use finitely many disjoint packets with bounded nonnegative coefficients. The assertion also holds equivariantly for the three coordinate reflections acting faithfully on a sphere with the prescribed abstract mirrors.
+
+## Locating a disk with room in one direction
+
+Choose a constant unit normal \(n\) to the original disk \(P\). If a ball with center \(p\pm rn\), \(p\in P\), has a second contact \(q\), the inequalities \(|q-p'- (\pm rn)|^2\ge r^2\) hold as \(p'\) varies in \(P\). Differentiating in two independent plane directions at \(p'=p\) shows that \(q=p\pm2rn\). Conversely, if a rolling ball based at a different point touches \(p\), its center is \(p\pm rn\) by tangency, so the same conclusion applies to the other foot. This treats both orders in the point-pair criterion.
+
+For every relevant integer \(k\) the set \(E_k=\{p\in P:p+2krn\in S\}\) is relatively closed. Compactness of \(S\) leaves only finitely many nonempty \(E_k\). Avoid their relative boundaries and shrink to a disk where each condition is constant. A present translate is an actual open plane patch of the embedded surface. Starting at \(k=0\), take the highest consecutive occupied translate in direction \(n\). Its next translate is absent throughout the disk. Its nearest lower translate either is an entire plane patch or is absent. Take \(Q\) there and shrink away from the finite protected set.
+
+## Checking every ordered chord
+
+On the unchanged surface the Federer inequalities are \(2r|N_p\cdot(q-p)|\le |q-p|^2\). Within the modified graph, including its unchanged plane collar, Taylor's inequality gives
+\[
+ |t f(y)-t f(x)-t Df(x)(y-x)|\le \tfrac12 t\|D^2 f\|_\infty |y-x|^2 .
+\]
+The graph normal has normalization at most one and its chord has length at least \(|y-x|\). Thus both signs hold if \(rt\|D^2 f\|_\infty\le1\). Every chord from the graph to the lower neighboring plane has length at least \(2r\). Then both ordered inequalities follow from Cauchy–Schwarz. All other ordered pairs with at least one point in the packet have a strictly positive uniform margin. Indeed, take a compact neighborhood of the support in \(Q\), remove open neighborhoods on the other factor of its same-plane diagonal and lower-plane contacts, and apply the contact characterization above on the compact complement. Small \(C^1\) change preserves that margin. Unchanged pairs retain their original bound. The local graph and compact separated parts give an embedding for small \(t\). The two-point characterization now gives the full reach assertion.
+
+No interior point in an open plane patch realizes a diameter with any point of \(S\). Squared distance to any fixed point is strictly convex along a straight line through that interior point. Compactness gives a positive diameter margin for all pairs meeting the packet. Small displacement preserves the margin and every old diameter witness remains unchanged.
+
+## Reflection orbits
+
+A nonidentity coordinate reflection in the prescribed abstract action cannot fix an open surface patch pointwise. Take the center away from fixed loci. For each group element \(g\), project \(g p-p\) onto the plane directions of \(Q\). If this affine function is nonzero, its zero set is empty or lower-dimensional. Avoid all such zero sets and shrink the packet. If the projection vanishes identically, orthogonality gives \(g v=v\) for every tangent vector \(v\). The only nonidentity possibility is reflection in a plane parallel to \(Q\), reversing \(n\). Thus a different moving patch that has distance-\(2r\) parallel contacts over the entire packet can only be its reflected lower neighbor. Reflection carries its graph away from the first, and every new crossing chord is still at least \(2r\). The compact strict-margin argument covers all other pairs of packets. Apply the previous diameter argument to the finite union of supports.
+
+## Finite conformal observations
+
+In the three-mirror setting of [finite point control](R940-a-failure-of-finite-conformal-control-forces-a-planar-disk-which-supplies-the-missing-second-variations.md), failure of the ordinary differential supplies an open plane disk. The nonzero meromorphic quadratic differential associated with any nonzero covector of the observations is nonzero somewhere on any smaller open plane disk away from the observations. The disk may therefore be chosen by the procedure above. For a nonnegative cutoff \(\chi\), a covector \(\xi\) in plane coordinates and positive integer \(j\), use
+\[
+ f_j=\chi\big(1+\cos(j\,\xi\cdot x)\big)/j.
+\]
+Its induced metric on the plane patch is exactly \(I+t^2 df_j\otimes df_j\). Its leading directional gradient term is \(-\chi\sin(j\,\xi\cdot x)\xi\). Orthogonal choices of \(\xi\) give the two signs against a nonzero trace-free quadratic differential. If physical plane coordinates differ from the conformal chart, their smooth conformal derivative rotates and scales the two directions, preserving this assertion after localization. For finitely many observations, choose finitely many disjoint packets whose quadratic response vectors surround the origin. Fix their frequencies, sizes and compact supports before choosing \(t\). The positive coefficients and the local degree argument in the cited result then preserve the original reach and diameter throughout this second-order construction. The two-sided open range of the observation vector is obtained using strictly positive combinations of one-sided individual *geometric* displacements.
+
+The radius of the observation neighborhood is attached to this individual surface and finite list. Continuity of that radius under merely \(C^{1,\alpha}\) convergence of different surfaces, control of nonflat first-order perturbations at saturated contacts, and a common fixed metric along the entire movie are separate questions.
