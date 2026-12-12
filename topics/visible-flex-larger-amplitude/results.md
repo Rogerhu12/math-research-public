@@ -19,3 +19,5 @@
 - [R2284](results/R2284-four-strict-full-sphere-metric-reductions-on-one-continuously-thick-motion.md) 原固定球全时最大值逐时不升、四个正时刻附近严格降，reach≥.330655，材料位移>.6636542、像变>.0653542。
 
 - [R2662](results/R2662-whole-sphere-control-through-the-second-interior-peak.md) R2642 的第 13 段在全球面所有实际时刻和方向小于 .122 ppm，两个原高峰全段均过 1 ppm 检查。
+
+- [R2623](results/R2623-joint-cartesian-matching-of-three-nonlinear-cauchy-patches-of-the-actual-r2151-shoulder.md) 同一肩环三条发展带用完整物面三 Gram 共同拟合，仍须降低外带回接费用。
