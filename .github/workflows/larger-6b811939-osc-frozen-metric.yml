@@ -1,4 +1,4 @@
-name: Remove the rounding of material clocks and bound the temporal approximation of the full fixed motion below machine precision
+name: Select one explicit physical deformation and its verified full-time descent step from signed high material boxes
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,14 +8,9 @@ permissions:
   actions: read
 jobs:
   polar:
-    strategy:
-      fail-fast: false
-      matrix:
-        slab: [0,1,2]
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env:
-      SLAB: ${{ matrix.slab }}
       OPENBLAS_CORETYPE: 'Haswell'
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -42,105 +37,139 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Bound the real radial and Fourier time weights before any spatial sampling
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: global-peak-contact-*
+          run-id: 48965908886
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/high
+      - name: Freeze the compactly supported space-time scale field on the genuine physical sphere
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > native_clocks.py <<'CLOCKS'
-          from functools import lru_cache
+          cat > select_field.py <<'SELECT'
           from pathlib import Path
-          import hashlib,json,math,os
-          import numpy as np
-          from flint import arb,arb_mat,ctx
+          from functools import lru_cache
+          import numpy as np,math,json,hashlib,os
+          from flint import arb,ctx
           import fixed_local as S
-          ctx.prec=384
-          N=256
+          ctx.prec=192;root=Path(os.environ['RUNNER_TEMP']);signs={}
           def ex(x):
-              a,b=float(x).as_integer_ratio();return arb(a)/b
-          def up(x):return float(np.nextafter(float(x.upper()),np.inf))
-          def down(x):return float(np.nextafter(float(x.lower()),-np.inf))
-          def co(i,n):return (arb.pi()*i/n).cos()
-          def cas(t,X):
-              n=len(X)-1;p=[arb(1)]
-              for x in X:p.append(p[-1]*(t-x))
-              z=arb(1)
-              for j in range(n,-1,-1):
-                  p[j]*=z*((-1)**j)/(2 if j in (0,n) else 1);z*=t-X[j]
-              return p[:-1]
-          def radial(t,w,a,b):
-              z=(t-a)/(b-a)
-              return [v*math.comb(25,j)*z**j*(1-z)**(25-j) for j,v in enumerate(w)]
-          def cat(s,t,w,X,a,b):
-              return [radial(t,w,a,b),cas(t,X[0]),cas(t,X[1])]
-          def norms(d,n):
-              return 1/co(d,2*n)
+              n,d=float(x).as_integer_ratio();return arb(n)/d
+          def lo(x):return float(np.nextafter(float(x.lower()),-np.inf))
+          def hi(x):return float(np.nextafter(float(x.upper()),np.inf))
+          def blossom(n,i,l,r):
+              # The i-th control of the restricted Bernstein word is its blossom at n-i copies of l and i copies of r.
+              row=[arb(1)]
+              for x in [l]*(n-i)+[r]*i:
+                  y=[arb(0)]*(len(row)+1)
+                  for j,v in enumerate(row):y[j]+=v*(1-x);y[j+1]+=v*x
+                  row=y
+              return row
           @lru_cache(None)
-          def evaluation(d):
-              return arb_mat([[co(j*k,N) for k in range(d+1)] for j in range(N+1)])
-          def interp(d,nodes,l,r):
-              # The interpolation conditions are imposed at the exact dyadic clocks actually passed to each stored physical map.
-              left=ex(l);right=ex(r);a=[]
-              for node in nodes:
-                  z=(2*ex(node)-left-right)/(right-left);row=[arb(1),z]
-                  for k in range(2,d+1):row.append(2*z*row[-1]-row[-2])
-                  a.append(row)
-              C=arb_mat(a).inv()
-              return evaluation(d)*C
-          def measure(s,l,r,w,X,a,b):
-              def weighted(t):
-                  groups=cat(s,t,w,X,a,b);return ([sum(g) for g in groups],groups)
-              mid=(ex(l)+ex(r))/2;half=(ex(r)-ex(l))/2
-              center=weighted(mid)[0]
-              nums=[[],[],[]];den=[[],[],[]];sizes=[25,len(X[0])-1,len(X[1])-1]
-              for j in range(N+1):
-                  z=mid+half*co(j,N);dv,rows=weighted(z)
-                  for k in range(3):
-                      nums[k].append([q/center[k] for q in rows[k]]);den[k].append(dv[k]/center[k])
-              dl=[1-norms(n,N)*max(abs(q-1).upper() for q in de) for n,de in zip(sizes,den)]
-              assert all(z>0 for z in dl),(s,l,r,dl)
-              res=[]
-              for degree in (6,10,14,18,24,32,40,48):
-                  nodes=[r if j==0 else (l if j==degree else float((mid+half*co(j,degree)).mid())) for j in range(degree+1)]
-                  dat=[[],[],[]]
-                  for t in nodes:
-                      dv,rows=weighted(ex(t))
-                      for k in range(3):dat[k].append([q/dv[k] for q in rows[k]])
-                  mat=interp(degree,nodes,l,r);ee=[]
-                  for k in range(3):
-                      trial=(mat*arb_mat(dat[k])).tolist()
-                      dif=max(sum(abs(x-y*z).upper() for x,y in zip(row,coefs)) for row,coefs,z in zip(nums[k],trial,den[k]))
-                      ee.append(norms(sizes[k]+degree,N)*dif/dl[k])
-                  # The 120 native basis mass and 3 fine mass bound are component sums over radius and angle of each time control, not sums over time. The signed cardinal error above is bounded in l1.
-                  ej=arb('120')*ee[0]+3*(ee[1]+ee[2]);op=arb(6).sqrt()*ej/arb('.22777')
-                  # For a common added position D with ||dD||_g0 <= .01:
-                  ge=op*(2*(arb('1.000000004')+arb('.01'))+op)
-                  res.append(dict(degree=degree,clock_nodes=nodes,groups=[up(z) for z in ee],component_error=up(ej),relative_differential=up(op),gram_with_added_field=up(ge)))
-                  if ge<arb('1e-20'):break
-              return dict(interval=[l,r],denominator_lower=[down(z) for z in dl],prices=res)
-          def main():
-              s=int(os.environ['SLAB']);bounds=[0.,.25,.75,1.];left,right=bounds[s:s+2];a,b=map(ex,(left,right))
-              w=list(map(ex,S.wt[s]));fine=Path('fine/coupled-state.npz');raw=fine.read_bytes()
-              assert hashlib.sha256(raw).hexdigest()=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
-              with np.load(fine) as z:X=[list(map(ex,S.told)),list(map(ex,z['t']))]
-              assert list(map(len,X))==[17,97]
-              n=(12,18,12)[s];span=[left]+[float(((a+b)/2-(b-a)*co(i,n)/2).mid()) for i in range(1,n)]+[right]
-              if not s:span.extend([.0078125,.0107421875,.0126953125,.01416015625,.015225383132953851,.0166015625,.01806640625,.01953125,.0234375])
-              span=sorted(set(span))
-              pairs=list(zip(span,span[1:]));exs=[] if s else [(.015225383132953851,.01953125)]
+          def time(sl,k):
+              a=(1-(arb.pi()*k/1536).cos())/2;b=(1-(arb.pi()*(k+8)/1536).cos())/2;w=list(map(ex,S.wt[sl]));out=[]
+              for j in range(26):
+                  c=[v*h for v,h in zip(blossom(25,j,a,b),w)];m=sum(c);row=[]
+                  for v in c:
+                      z=v/m;f=float(z.mid());assert abs(z-ex(f))<arb('4e-16')
+                      row.append(f)
+                  out.append(row)
+              return np.array(out)
+          @lru_cache(None)
+          def radius(u,v):
+              a=arb(u)/v;b=arb(u+1)/v;out=[]
+              for j in range(6):
+                  z=blossom(5,j,a,b);row=[float(t.mid()) for t in z];assert all(abs(t-ex(f))<arb('4e-16') for t,f in zip(z,row));out.append(row)
+              return np.array(out)
+          @lru_cache(maxsize=60)
+          def original(sl,disk,j):
+              table=S.V0 if disk else S.U0;kn=S.yk if disk else S.xk
+              l=table[sl,:,j];r=table[sl,:,j+1].copy()
+              if not disk and j+1==len(kn)-1:
+                  r=S.V0[sl,:,-1].copy();s,ss=S.seam;r[:,2]=r[:,2]*s*s+r[:,1]*ss;r[:,1]*=s
+              h=kn[j+1]-kn[j];p,v,z=l[:,0],h*l[:,1],h*h*l[:,2];P,V,Z=r[:,0],h*r[:,1],h*h*r[:,2]
+              assert max(abs(y).max() for y in (p,v,z,P,V,Z))<50
+              return np.stack((p,p+v/5,p+2*v/5+z/20,P-2*V/5+Z/20,P-V/5,P),axis=1)
+          @lru_cache(None)
+          def angular(a):
               out=[]
-              for l,r in pairs+exs:
-                  v=measure(s,l,r,w,X,a,b);out.append(v);d=v['prices'][-1]
-                  print('GENUINE_NATIVE_CLOCK',s,l,r,d['degree'],d['gram_with_added_field'],flush=True)
-              p=Path('true-dyadic-time-%d.json'%s)
-              p.write_text(json.dumps(dict(slab=s,norming=N,rows=out),separators=(',',':'))+'\n')
-              print('EXACT_NODE_MOVIE_TIME_SHA',s,hashlib.sha256(p.read_bytes()).hexdigest())
+              for ix in range(4):
+                  l=arb.pi()*(4*a+ix)/64;r=arb.pi()*(4*a+ix+1)/64;q=(r+l)/2+arb(0,(r-l)/2)
+                  tab=[[((m*q).sin() if h==1 else (m*q).cos()) for h in range(3)] for m in range(26)]
+                  out.append([np.array([[lo(x) for x in row] for row in tab]),np.array([[hi(x) for x in row] for row in tab])])
+              return out
+          @lru_cache(maxsize=80)
+          def radial_time(sl,disk,j,u,v,k):
+              z=original(sl,disk,j);t=time(sl,k);R=radius(u,v);y=(t@z.reshape(26,-1)).reshape(z.shape);return np.einsum('hk,tknc->thnc',R,y)
+          def box(sl,disk,j,u,v,k,a):
+              z=radial_time(sl,disk,j,u,v,k);sgn=z>0;low=np.full(3,np.inf);up=np.full(3,-np.inf)
+              for ql,qh in angular(a):
+                  l=(np.where(sgn,ql,qh)*z).sum(2).min((0,1));h=(np.where(sgn,qh,ql)*z).sum(2).max((0,1));low=np.minimum(low,l);up=np.maximum(up,h)
+              # R2151's uniform Euclidean distance to R2118 is .000670495. The remaining 5.05e-7 exceeds 26 angular, 26 temporal and six radial rounded sums of entries with absolute size below 50, and the dyadic seam chain.
+              low-=.000671;up+=.000671
+              assert np.isfinite(low).all() and np.isfinite(up).all()
+              return np.r_[np.maximum(0,np.maximum(low,-up)),np.maximum(abs(low),abs(up))]
+          def add_boxes(side,ranges):
+              if len(ranges)==0:return None
+              idx=np.floor(ranges[:,:3]/side).astype('i8')-2;jdx=np.ceil(ranges[:,3:]/side).astype('i8')+2;return np.concatenate((np.maximum(0,idx),jdx),axis=1)
+          def collide(p,n):
+              if p is None or n is None:return False
+              order=np.argsort(n[:,0]);n=n[order];low=n[:,0]
+              for x in p:
+                  y=n[:np.searchsorted(low,x[3],side='right')]
+                  if len(y) and np.any(np.all(y[:,3:]>=x[:3],axis=1)&np.all(y[:,:3]<=x[3:],axis=1)):return True
+              return False
+          def main():
+              paths=sorted((root/'high').rglob('global-peak-contact-*.json'));assert len(paths)==12
+              groups=[[set(),set()] for _ in range(577)];conf=[];tiles=[]
+              for p in paths:
+                  d=json.loads(p.read_text());part=d['part'];sl=part//4;disk=(part//2)%2;assert d['time']==1536 and d['tile']==8
+                  for j,u,v,k,arr in d['blocks']:
+                      both=set((a,si) for a,si,val in arr);key=(sl,disk,j,u,v,k)
+                      for a,si in both:
+                          cell=(*key,a);ii=192*sl+k//8
+                          for ti in (ii,ii+1):groups[ti][si].add(cell)
+                          if si==1 and (a,0) in both:conf.append(list(cell))
+              meta=dict(input_sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},threshold_ppb=2.58,coincident=len(conf),examples=conf[:32])
+              # For coincident material cells the stored data cannot certify disjoint plateau supports. Preserve every interfering true material box for a tighter native recertification.
+              shared=[(i,len(a&b)) for i,(a,b) in enumerate(groups) if a&b];meta['material_conflicts']=shared
+              if not shared:
+                  cache={};r=[]
+                  for group in groups:
+                      m=[]
+                      for side in group:
+                          c=[]
+                          for key in sorted(side):
+                              if key not in cache:cache[key]=box(*key)
+                              c.append(cache[key])
+                          m.append(np.asarray(c).reshape(-1,6))
+                      r.append(m)
+                  meta['position_boxes']=len(cache)
+                  for h in [2.**-k for k in range(0,12)]:
+                      gp=[(add_boxes(h,v),add_boxes(h,w)) for v,w in r]
+                      failed=[i for i,(p,n) in enumerate(gp) if collide(p,n) or i==0 and (p is not None or n is not None)]
+                      if not failed:
+                          t=arb('2.58e-9');floor=arb('2.58646093e-9');D=arb('7.400849e-9');R=arb('1.805447')
+                          # A centered cardinal cubic partition has each first partial bounded by 2/h and each second partial by 4/h^2 for nodal values in {-1,0,1}.
+                          grad=arb(2)*arb(3).sqrt()/ex(h);hes=arb(12)/ex(h)**2
+                          for k in range(25,160):
+                              e=arb(1)/2**k;b=e*(1+R*grad);c=e*(2*grad+R*hes);gain=arb('1.99')*e
+                              if t+(1+D)*(2*b+b*b)<floor-gain and (1+b)*arb('3.0229')+c<arb('3.02424')*(1-b)**2 and e*R<arb('0.0000005') and e<arb('0.25e-9'):break
+                          else:raise RuntimeError('no finite dyadic step')
+                          meta.update(h=h,epsilon_exponent=k,strict_gain_ppb=lo(gain*10**9),max_derivative_change=hi(b),curvature_upper=hi(((1+b)*arb('3.0229')+c)/(1-b)**2))
+                          # Cubic splines live on the full reflected Cartesian lattice. At time nodes without a signed box all coefficients are zero. Time interpolation is linear in physical t.
+                          tiles=[[[x.tolist() if x is not None else [] for x in y] for y in gp]]
+                          break
+                      meta['last_conflicting_time_nodes']=failed
+              d=Path('explicit-closed-spatial-scale.json');d.write_text(json.dumps(dict(report=meta,tiles=tiles,interference=conf),separators=(',',':'))+'\n');print('PHYSICAL_FULL_TIME_SCALE_FIELD',json.dumps({k:v for k,v in meta.items() if k not in ('input_sha256','examples','material_conflicts','last_conflicting_time_nodes')}),hashlib.sha256(d.read_bytes()).hexdigest())
           main()
-          CLOCKS
-          python -u native_clocks.py
+          SELECT
+          python -u select_field.py
       - uses: actions/upload-artifact@v4
         with:
-          name: exact-clock-whole-sphere-time-${{ matrix.slab }}
+          name: explicit-full-time-material-step
           path: |
-            ${{ runner.temp }}/data/true-dyadic-time-*.json
-            ${{ runner.temp }}/data/native_clocks.py
+            ${{ runner.temp }}/data/explicit-closed-spatial-scale.json
+            ${{ runner.temp }}/data/select_field.py
