@@ -311,3 +311,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.752.** [Removing every supersingular pole and transferring a growing original window to fixed cusp convolutions](results/R57-752.md). 用两个 theta 供体同时消去全部超奇点极部，保留原检验常数。在每个大惰性 p，从同一固定卷积表读出 p−1 项同余，所需系数逐项整。若 G1 失败，两行的整段都必须等于固定特征零序列的约化。
 
 - **R57.753.** [A quadratic window in the same fixed array and an exact shifted copy of the inhomogeneous solution](results/R57-753.md). 原两行检验的传递区间延长到 p² 次以前。接下来 p 项中检验常数完全消去，剩下同一非齐次解的平移，首次在 p²+4 次给出 g₄/12。
+
+- **R57.754.** [Exact first inert denominators of the fixed sequence on the right of the cusp congruences](results/R57-754.md). 在所有大惰性 p，CJ 的首分母在 p²+p+1 或 2p²+p+4 次，分别对应原检验通过或未通过，首位都已确定。加回一个与行无关的周期的适当倍数可同时清除到 2p²+p 次以前的全部分母。
