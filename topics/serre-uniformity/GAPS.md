@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-two-opposite-ternary-contact-supports-under-the-actual-binary-sign**](results/R2119-the-two-opposite-ternary-contact-supports-under-the-actual-binary-sign.md) 已证明。K=Q(√−3)、真极点全为偶深、二进符号与旋转的二次惯性相消时，按二、三处实际三次方向判定哪些非三倍正接触子集必须含高度奇异因子或 ≥p^{1−2ε} 个不同奇异因子。二处三次且三处同向、极点深度全被六整除时，两个互不相交的子集各自满足此结论。允许二挠符号域不同。
+
+三处分歧方向不匹配时还可能只能检出正接触总支撑。须处理三进方向、相反的二进二次惯性和奇深极点。
+
 [**R2119-the-split-binary-sign-in-the-norm-seven-pairing-and-an-all-level-dichotomy**](results/R2119-the-split-binary-sign-in-the-norm-seven-pairing-and-an-all-level-dichotomy.md) 已证明。K=Q(√−3) 时，二挠符号、三挠分划角和大旋转的乘积在二、三均未歧，也可用判别式三的范数七配对。去 6p 若均为三次局部因子，则每个充分大惰性层均须击中 p^{2−o(1)} 个不可约剩余系统对应的线，故或有极低相对密度因子，或有 ≥p^{1−2ε} 个不同奇异素因子。二挠符号域任意。
 
 真实二进和三进惯性决定能否选择这一标记。仍需判断哪些原始点同时强迫数个互补导子满足下界，并排除它们。

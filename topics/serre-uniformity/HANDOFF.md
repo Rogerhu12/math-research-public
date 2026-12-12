@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：cb3135c70e295e684da5f1a86a04fee7cbe5964d。
+最近读过 README 的提交：dab71285e2218cc7b1852eecc3a27a0b10656de6。
 
 ## 近期已证明
+
+- [**R2119-the-two-opposite-ternary-contact-supports-under-the-actual-binary-sign**](results/R2119-the-two-opposite-ternary-contact-supports-under-the-actual-binary-sign.md) 已证明。K=Q(√−3)、真极点全为偶深、二进符号与旋转的二次惯性相消时，按二、三处实际三次方向判定哪些非三倍正接触子集必须含高度奇异因子或 ≥p^{1−2ε} 个不同奇异因子。二处三次且三处同向、极点深度全被六整除时，两个互不相交的子集各自满足此结论。允许二挠符号域不同。
 
 - [**R2119-the-split-binary-sign-in-the-norm-seven-pairing-and-an-all-level-dichotomy**](results/R2119-the-split-binary-sign-in-the-norm-seven-pairing-and-an-all-level-dichotomy.md) 已证明。K=Q(√−3) 时，二挠符号、三挠分划角和大旋转的乘积在二、三均未歧，也可用判别式三的范数七配对。去 6p 若均为三次局部因子，则每个充分大惰性层均须击中 p^{2−o(1)} 个不可约剩余系统对应的线，故或有极低相对密度因子，或有 ≥p^{1−2ε} 个不同奇异素因子。二挠符号域任意。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level**](results/R2119-nearly-quadratic-compulsory-singular-multiplicity-at-every-small-three-part-level.md) 已证明。对两种实际配对，若剩余角指数 g≤exp(c log₃p·log₄p) 且去 6p 局部全为三次，则每个充分大惰性 p 上必须有 p^{2−o(1)} 个带主系列标号的复系统在同一模三约化中被实际素因子击中。只需指数 ≤exp(C log₂p·log₃p) 的主系列。这里 log_j 表示迭代对数。此结论对导子素因子没有预设 Frobenius 限制。
 
-- [**R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test**](results/R2119-a-sparse-level-exception-and-uniform-solvable-fibre-density-for-the-stacked-test.md) 已证明。K=Q(√−3) 的两种配对中，除至多 X exp(−c√(log X log log X)) 个 p≤X 外，实际去 6p 导子若全是三次素因子，必含一个扩大检验奇异素数。奇异集在二处分歧四型的任一可解 Frobenius 条件下密度均 ≪_A p^{−A}，九倍层另有密度 ≤p^{−2/3+o(1)} 的剩余类。结论包含整点和任意大导子。
-
 ## 当前缺口和工作文件
 
-真实二进和三进惯性决定能否选择这一标记。仍需判断哪些原始点同时强迫数个互补导子满足下界，并排除它们。
+三处分歧方向不匹配时还可能只能检出正接触总支撑。须处理三进方向、相反的二进二次惯性和奇深极点。
 
-将未歧符号行与野三处分歧行合并，利用原曲线的惯性、极点奇偶和三次接触定向确定所需的共同奇异支撑。
+利用三进二挠 Cardano 类和三挠 Kummer 类确定上述方向相合的精确赋值条件，寻找需两边同时有大支撑的实际分支。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
