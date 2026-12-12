@@ -31,3 +31,50 @@ Here the uniform lower singular value and the second derivative bound give \(|Z(
 Suppose each map of \(\mathcal K\) induces the same smooth positive metric \(g\), and \(\mathcal K\) is connected. Given specified \(X_a,X_b\in\mathcal K\) and any \(\delta>0\), a finite chain in \(\mathcal K\) from \(X_a\) to \(X_b\) has successive \(C^1\) distances below \(\delta\). Indeed chain-accessibility classes are open and partition the connected set. Interpolate successive maps on successive time intervals. The interpolated movie satisfies the displayed hypothesis with \(\delta_j\le\delta\). Its smoothed version has relative metric error \(o(1)\) against the **same** \(g\), full reach at least \(R-o(1)\), and positions of its endpoint maps converge uniformly to \(X_a,X_b\). Initial diameter, marked rigid-alignment distance and unmarked rigid-alignment Hausdorff distance are continuous for this convergence. With strict margins for \(R>D_0/10\) and the two endpoint displacements there are therefore continuous spatially smooth movies for every prescribed positive error, with all these geometric inequalities. Mirror actions on the original maps carry through the construction. A chosen smooth endpoint can be kept exactly by admitting an additional short time interpolation to its smoothed version; its curvature and both-order chord bounds follow by the same estimates or by \(C^2\) continuity at that fixed smooth endpoint.
 
 This implication is conditional on an actual compact connected set of isometric embeddings. Isolated embeddings at arbitrarily many distinct times do not supply one. The finite chains can depend on the requested error and may acquire more time intervals. Without additional control in time they do not supply an exact continuous motion or a fixed time parametrization that converges to such a motion. When applying the smoothing to controlled near-minimizers, all their limit snapshots, including those produced by time-dependent combinations of different controls, must belong to the admissible compact family.
+
+## Explicit reach of an entire chord joining two exactly isometric embeddings
+
+Let \(X,Y:(M,g)\to\mathbb R^3\) be \(C^2\) isometric embeddings of the same closed oriented surface, each of reach at least \(R\). After any chosen rigid alignments put
+\[
+ \delta=\|dX-dY\|_{g\to e,\infty},\quad c=\min(2/\pi,2R/\operatorname{diam}_g M).
+\]
+Suppose \(\delta<\min(1,2c)\). For \(Z=(1-s)X+sY\), \(a=s(1-s)\) and \(m=\min(s,1-s)\), the actual *whole* map has
+\[
+ G_Z=g-a(dY-dX)^T(dY-dX),\qquad
+ \operatorname{reach}Z(M)\ \ge\
+ \frac{R}{1+\displaystyle\frac{a}{(c-m\delta)^2}
+                  \left(3\delta^2+\frac4{\sqrt3}\delta^{3/2}\right)} .
+\]
+The transpose product denotes the quadratic form on \(TM\). No second-derivative difference is required. For a finite fine chain with a common curvature and metric target this gives a quadratic metric cost and a reach cost of order \(\delta^{3/2}\) for every interpolation time, independently of the number of edges.
+
+Take two distinct labels joined by a unit-speed minimizing \(g\)-geodesic of length \(\ell\), and let \(v=\ell\dot\gamma(0)\). For either input, a chord shorter than \(2R\) has intrinsic distance at most \(2R\arcsin(|\Delta X|/(2R))\) by the positive-reach chord-arc inequality. Longer chords are at least \(2R\ell/\operatorname{diam}_g M\). Thus both input chords are at least \(c\ell\), their difference has length at most \(\delta\ell\), and \(|\Delta Z|\ge(c-m\delta)\ell\). These inequalities already give injectivity. Put \(N_X,N_Y,N_Z\) for consistently oriented unit normals at the initial label and write
+\[
+ B_X=\Delta X-dX(v),\qquad B_Y=\Delta Y-dY(v).
+\]
+The acceleration of either physical geodesic is normal with norm at most \(1/R\), so \(|B_i|\le\ell^2/(2R)\). Also \(|B_Y-B_X|\le2\delta\ell\). The Gram identity gives immersion and shows that the area Jacobian \(J_Z\) in an orthonormal basis of \(g\) has \(1-a\delta^2\le J_Z\le1\).
+
+To use the two original Federer bounds we need the error \(E=\sum w_i(N_Z-N_i)\cdot B_i\), where the two weights are \(1-s,s\). The initial linear velocities disappear since \(N_Z\cdot dZ(v)=N_i\cdot dX_i(v)=0\). Orthogonal projection to the initial tangent plane of each embedding gives
+\[
+ |N_Z-N_X|\le\sqrt2\,s\delta,\qquad |N_Z-N_Y|\le\sqrt2(1-s)\delta.
+\]
+Indeed its sine is at most \(s\delta\) or \((1-s)\delta\), respectively, and the oriented angle remains acute by continuation from the corresponding endpoint. For a point at geodesic parameter \(x\), the true normal differs from its initial value by at most \(x/R\). Therefore
+\[
+ |(N_Z-N_i)\cdot N_i(x)|\le \tfrac12|N_Z-N_i|^2+|N_Z-N_i|x/R .
+\]
+Integrating with weight \((\ell-x)/R\) against the normal acceleration gives
+\[
+ 2R|E|/(a\ell^2)\le\delta^2+2\sqrt2\delta\ell/(3R)
+\]
+for \(0<s<1\).
+
+There is a different bound for long chords. In a \(g\)-orthonormal basis, the cross product of the two tangent vectors of \(Z\) differs from \(\bar N=(1-s)N_X+sN_Y\) by minus \(a\) times the cross product of the two differential differences. This has norm at most \(a\delta^2\). Normalizing it to \(N_Z\) costs at most \(1-J_Z\le a\delta^2\). The covariance identity
+\[
+ E=(N_Z-\bar N)\cdot\bar B-a(N_Y-N_X)\cdot(B_Y-B_X)
+\]
+and \(|N_Y-N_X|\le\sqrt2\delta\) give
+\[
+ 2R|E|/(a\ell^2)\le2\delta^2+4\sqrt2\delta^2R/\ell .
+\]
+Use the first estimate up to \(\ell=R\sqrt{6\delta}\) and the second beyond it. The weighted old squared chords equal the new squared chord plus \(a|\Delta Y-\Delta X|^2\). Its excess is at most \(a\delta^2\ell^2\). Hence the two ordered normal inequalities yield the displayed reach bound. At the endpoint times the original bound applies directly. When \(\delta=0\), the maps differ by a translation on the connected domain and the conclusion is exact.
+
+The identity for the two endpoint Grams extends to arbitrary input maps by replacing \(g\) with their weighted mean. The stated \(\delta^{3/2}\) reach estimate uses the common Levi-Civita connection when expressing \(B_X,B_Y\) as integrated *normal* accelerations. Two measured small metric residuals alone do not verify that premise.
