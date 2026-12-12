@@ -1,5 +1,5 @@
 {
- "entry": "r940_finish_the_forty_nine_original_material_time_rectangles_on_the_rolling_torus_and_its_fixed_full_static_tensor_with_certified_second_differences.py",
+ "entry": "r940_change_the_patch_gain_independently_at_every_true_physical_knot_and_recertify_the_resulting_complete_torus.py",
  "programs": {
   "continue_from_the_accepted_three_sixteenths.py": [
    "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1774,119 +1774,123 @@
    "211ee167ad3c4799ddaadbe3ec8ba819797ba4fc"
   ],
   "exact_product_metric_window.py": [
-   "@/r940_enclose_the_true_spatial_matrix_and_reciprocal_scale_together_on_every_registered_quintic_material_cell.py",
-   "d68a455278baf014ef547ec05e809cd647611775"
+   "@/r940_cover_a_physical_quintic_movie_against_two_fixed_integer_reference_sections.py",
+   "467861fcddf90483c318b4f767a65371e107230a"
   ],
   "actual_peak_world_identity.py": [
    "topics/visible-flex-new-mechanism/computations/r940-identify-the-third-stress-half-step-with-a-complete-435-slab-rolling-radius.py",
    "89663cdc1907f04df0f33befdd00161dd54ebebb"
   ],
+  "r940_choose_an_integrable_closed_world_path_through_two_distinct_fully_rolling_metric_repairs_and_certify_every_changed_interval.py": [
+   "@/r940_choose_an_integrable_closed_world_path_through_two_distinct_fully_rolling_metric_repairs_and_certify_every_changed_interval.py",
+   "20941af7bcb67631c9612e72ecbdb3200408e1e0"
+  ],
+  "paired_complete_peak_fields.py": [
+   "topics/visible-flex-new-mechanism/computations/r940-identify-both-fully-rolling-physical-peak-repairs-of-the-same-held-product-surface.py",
+   "723975a4ffd5e4c8fdd16d2b558752567ebe5746"
+  ],
+  "physical_bottleneck.py": [
+   "@/r940_choose_an_integrable_closed_world_path_through_two_distinct_fully_rolling_metric_repairs_and_certify_every_changed_interval.py",
+   "003f4e69d95efdda617fb5f192b5d5dd72675af3"
+  ],
+  "r940_choose_a_new_full_physical_torus_path_and_a_single_curvature_controlled_conformal_material_metric_from_the_two_certified_worlds.py": [
+   "@/r940_choose_a_new_full_physical_torus_path_and_a_single_curvature_controlled_conformal_material_metric_from_the_two_certified_worlds.py",
+   "5bd972347b998e6e27053c5aa8a1b4b3cdf15de9"
+  ],
+  "actual_bottleneck_candidates.py": [
+   "@/r940_actual_native_seven_closed_torus_crossover_paths_for_the_spatial_conformal_metric.py",
+   "570c97045189f0fbacb9134148e0168dc7892afc"
+  ],
+  "r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py": [
+   "@/r940_enclose_the_static_conformal_curvature_measure_and_full_physical_torus_strain_against_the_one_returned_spatial_log_factor.py",
+   "269265cc9a9e03be12104b64c8350ac9564c5ef6"
+  ],
+  "actual_conformal_crossover.py": [
+   "@/r940_identify_the_actual_rolling_crossover_and_its_dyadic_periodic_log_tensor.py",
+   "6990f95ea9d86d0c5016ee181bed016f06463aa2"
+  ],
+  "true_product_reference_curvature.py": [
+   "@/r940_check_the_signed_total_curvature_and_pointwise_gauss_curvature_cap_of_the_actual_quintic_product_reference.py",
+   "72cb4459a7b2355826c655143d3093289b7886d1"
+  ],
+  "frozen_product_curvature.cpp": [
+   "@/r940_check_the_full_conformal_gauss_curvature_and_its_signed_boundary_mass_for_the_actual_resolved_material_torus.cpp",
+   "a3f07f75ae3c370258fa9a904520772be87a1193"
+  ],
+  "static_log_factor.hpp": [
+   "@/r940_enclose_one_log_conformal_quintic_spline_on_an_independent_periodic_material_grid.hpp",
+   "b97ce173e5a8155f0f4fb4e1ceef1bb6d7499e4f"
+  ],
+  "r940_use_the_saved_material_time_fields_on_the_actual_conformal_crossover_with_protected_terminal_witness_neighborhoods.py": [
+   "@/r940_use_the_saved_material_time_fields_on_the_actual_conformal_crossover_with_protected_terminal_witness_neighborhoods.py",
+   "10cb4e2801d035d75afc4cc2bdc6522e5c140dd2"
+  ],
+  "original_material_time_directions.py": [
+   "@/r940_identify_the_material_time_fields_returned_by_the_actual_435_interval_torus_fit.py",
+   "4995e7b85d7df4ac0694505ecbcd3dc8a4234e70"
+  ],
+  "material_time_fields.py": [
+   "@/r940_move_each_material_part_of_the_certified_torus_toward_its_own_neighboring_physical_times_and_retest_every_changed_interval.py",
+   "635bcda57b0162f3df44e1064553c04f7109fcfc"
+  ],
   "rolling_spatial_ellipsoid.py": [
    "@/r940_fit_a_time_dependent_full_spatial_metric_to_the_rescaled_product_torus_with_its_exact_global_rolling_radius_cone.py",
    "f5d55bb857d479c3fa03705f622b3b5a3fdf55a3"
-  ],
-  "fixed_metric_rayleigh_witnesses.py": [
-   "@/r940_enclose_the_entire_changed_product_metric_world_below_a_directed_global_peak_witness_on_its_real_predecessor.py",
-   "e24ff59986176c749ca835232abb795015ea0ef6"
-  ],
-  "r940_free_the_terminal_spatial_ellipsoid_on_the_fully_certified_third_stress_half_step_of_the_quintic_product_torus.py": [
-   "@/r940_free_the_terminal_spatial_ellipsoid_on_the_fully_certified_third_stress_half_step_of_the_quintic_product_torus.py",
-   "1aa6de2ecfdc757540aabc093a16259eb2bc8959"
-  ],
-  "r940_complete_only_the_1079_unresolved_true_torus_tensor_cells_after_releasing_the_terminal_spatial_ellipsoid.py": [
-   "@/r940_complete_only_the_1079_unresolved_true_torus_tensor_cells_after_releasing_the_terminal_spatial_ellipsoid.py",
-   "3de0352a4f5b1f4601e532db8f1b29067736fea4"
-  ],
-  "completed_free_terminal_matrix.py": [
-   "@/r940_identify_the_true_world_and_remaining_addresses_after_releasing_the_terminal_spatial_form.py",
-   "bb87c9cc52c2f37be11d25b4e837a82d4a3a69e4"
-  ],
-  "r940_fit_the_three_components_of_one_fixed_torus_metric_and_real_spatial_ellipsoids_of_the_certified_terminal_release.py": [
-   "@/r940_fit_the_three_components_of_one_fixed_torus_metric_and_real_spatial_ellipsoids_of_the_certified_terminal_release.py",
-   "b62dcb52150db664d568ce415d9f5be52b8abe63"
   ],
   "actual_free_terminal_driver.py": [
    "@/r940_free_the_terminal_spatial_ellipsoid_on_the_fully_certified_third_stress_half_step_of_the_quintic_product_torus.py",
    "1aa6de2ecfdc757540aabc093a16259eb2bc8959"
   ],
-  "joint_spatial_and_material_tensor.py": [
-   "@/r940_fit_the_three_components_of_one_fixed_torus_metric_and_real_spatial_ellipsoids_of_the_certified_terminal_release.py",
-   "b62dcb52150db664d568ce415d9f5be52b8abe63"
+  "fixed_metric_rayleigh_witnesses.py": [
+   "@/r940_enclose_the_entire_changed_product_metric_world_below_a_directed_global_peak_witness_on_its_real_predecessor.py",
+   "e24ff59986176c749ca835232abb795015ea0ef6"
   ],
-  "r940_change_the_real_rolling_spatial_matrices_in_both_directions_on_one_saved_full_static_material_tensor.py": [
-   "@/r940_change_the_real_rolling_spatial_matrices_in_both_directions_on_one_saved_full_static_material_tensor.py",
-   "1ad59e8ad5eb0e108e2ac818cd85188fd794a677"
+  "r940_move_the_certified_crossover_through_two_positive_material_shears_and_physical_spatial_forms_on_its_fixed_log_metric.py": [
+   "@/r940_move_the_certified_crossover_through_two_positive_material_shears_and_physical_spatial_forms_on_its_fixed_log_metric.py",
+   "3be3d4d64831c59759be4b27bed953d5dc363ebf"
   ],
-  "completed_three_component_metrics.py": [
-   "@/r940_bind_the_six_actual_static_metric_trials_without_changing_the_terminal_release_world.py",
-   "961ef444e24245a394bdadff332a90957e4afb56"
+  "returned_marked_physical_shears.py": [
+   "@/r940_move_the_certified_crossover_through_two_positive_material_shears_and_physical_spatial_forms_on_its_fixed_log_metric.py",
+   "3be3d4d64831c59759be4b27bed953d5dc363ebf"
   ],
-  "r940_certify_the_actual_full_static_tensor_and_more_spatial_ellipsoids_by_a_two_jet_curvature_and_continuous_strain_cover.py": [
-   "@/r940_certify_the_actual_full_static_tensor_and_more_spatial_ellipsoids_by_a_two_jet_curvature_and_continuous_strain_cover.py",
-   "b56f9fd39741de0ed7196ac9ac064c327fd2fb01"
+  "r940_move_the_true_cartesian_torus_in_compact_eigenvector_patches_around_both_active_spectral_signs_of_its_fixed_conformal_metric.py": [
+   "@/r940_move_the_true_cartesian_torus_in_compact_eigenvector_patches_around_both_active_spectral_signs_of_its_fixed_conformal_metric.py",
+   "1b955731bb62277be79a43c09c005ac6c480db41"
   ],
-  "full_static_tensor_window.py": [
-   "@/r940_enclose_a_fixed_full_symmetric_spatial_material_tensor_and_the_actual_rolling_spatial_matrix_law.py",
-   "48dfe52a929601d142181b3345907a651886db1a"
+  "r940_move_all_three_true_cartesian_components_of_the_certified_conformal_torus_with_both_signed_nonlocal_ball_and_curvature_loads.py": [
+   "@/r940_move_all_three_true_cartesian_components_of_the_certified_conformal_torus_with_both_signed_nonlocal_ball_and_curvature_loads.py",
+   "c69b81c4586a4619c5b74261e3cd5ff544a0464d"
   ],
-  "true_full_tensor_curvature.py": [
-   "@/r940_use_the_actual_supported_static_material_tensor_in_the_signed_gauss_connection_flux_and_intrinsic_curvature_cover.py",
-   "48973b84f5b5c40fe7c1d5cdceaa3ef707b14992"
+  "certified_complete_conformal_crossover.py": [
+   "@/r940_bind_the_two_donor_improvements_on_the_completed_conformal_crossover.py",
+   "1f651d2adddd9d9b25d11faec769a3ede7a2343b"
   ],
-  "frozen_product_curvature.cpp": [
-   "@/r940_prove_intrinsic_curvature_and_positive_gauss_mass_of_a_full_symmetric_material_tensor_without_third_world_derivatives.cpp",
-   "607124f8b0a762a4eccca9f8039914fe1c5ace84"
+  "returned_conformal_control_patches.py": [
+   "@/r940_move_the_true_cartesian_torus_in_compact_eigenvector_patches_around_both_active_spectral_signs_of_its_fixed_conformal_metric.py",
+   "1b955731bb62277be79a43c09c005ac6c480db41"
   ],
-  "full_static_metric.hpp": [
-   "@/r940_enclose_the_three_components_of_one_fixed_symmetric_spline_material_tensor_and_its_two_jets.hpp",
-   "3fdac4d53bd773ccc6bd94b512c7df472fb421e6"
+  "r940_change_the_patch_gain_independently_at_every_true_physical_knot_and_recertify_the_resulting_complete_torus.py": [
+   "@/r940_change_the_patch_gain_independently_at_every_true_physical_knot_and_recertify_the_resulting_complete_torus.py",
+   "80c883c74a424e296d48d407847ce1c8b80fa752"
   ],
-  "completed_full_material_tensor_fit.py": [
-   "@/r940_identify_the_actual_eighth_spatial_field_on_the_unchanged_full_static_tensor.py",
-   "00aa7f6f26e9937fc9a1ee51ceb54043d94af570"
-  ],
-  "r940_finish_the_forty_nine_original_material_time_rectangles_on_the_rolling_torus_and_its_fixed_full_static_tensor.py": [
-   "@/r940_finish_the_forty_nine_original_material_time_rectangles_on_the_rolling_torus_and_its_fixed_full_static_tensor.py",
-   "ef65438ea9171cea76ae7fe1505867d026f403e9"
-  ],
-  "curved_tensor_material_time_minors.hpp": [
-   "@/r940_enclose_the_joint_material_and_time_derivatives_of_one_full_spatial_tensor_and_the_bent_world_metric.hpp",
-   "eb7711ef71a5d3559e35935a420daba948181af4"
-  ],
-  "returned_whole_full_tensor_ellipsoids.py": [
-   "@/r940_bind_the_genuine_full_tensor_coverage_and_the_original_forty_nine_torus_rectangles.py",
-   "6a7b0fab6d3b2266428f06819ff2dc192d1262c5"
-  ],
-  "r940_finish_the_forty_nine_original_material_time_rectangles_on_the_rolling_torus_and_its_fixed_full_static_tensor_with_certified_second_differences.py": [
-   "@/r940_finish_the_forty_nine_original_material_time_rectangles_on_the_rolling_torus_and_its_fixed_full_static_tensor_with_certified_second_differences.py",
-   "dc1cf200efb6c931007448e3e1b39224f6fc8923"
-  ],
-  "verified_cardinal_second_differences.py": [
-   "@/r940_use_true_second_and_mixed_cardinal_differences_and_test_the_compiled_quintic_evaluator_on_three_independent_quadratic_fields.py",
-   "78c9e842a0bb921414162b37f0db5064ff6a0c45"
+  "accepted_cartesian_patch_world.py": [
+   "@/r940_bind_the_certified_quarter_gain_of_the_spatial_cartesian_eigenvector_patch_at_both_spectral_signs.py",
+   "4f48da457d46cb195c5e5e5c8346cfb55250da75"
   ]
  },
  "previous": [
   16608483279,
   "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
  ],
- "subject": "Verify actual second and mixed cardinal derivatives before certifying G98 material rectangles",
+ "subject": "A separate physical patch gain at each of 436 material time knots on the fixed conformal target",
  "additional_previous": [
   [
-   16608359433,
-   "2ee72bb855324e511714bb9d9aa17bfcaf747291c870e10482cef14b6ba49d34"
+   16614810046,
+   "6147037b817a562b4a5dbfbe49569079cfcb770e4dd1d1f7b800dfd6650f6c8e"
   ],
   [
-   16611738839,
-   "c06b7314b42c22a00e591ba912f977360e0727e74bcbe048c5c807cb4df1bc20"
-  ],
-  [
-   16615895968,
-   "bb55c25dee0ce00ce48f97097cf534945a93630c38fa21d061b5980fc985930a"
-  ],
-  [
-   16617585064,
-   "32a902d5e7489317da982b3aae1405a6a5f6e27a8e0b4c05c521294fba5453df"
+   16617373122,
+   "d86f9bedd39dab4c7abd6692c589a728aae04f4717e22773d6e5fb3323b8b0db"
   ]
  ],
  "restore_members": [],
@@ -1895,22 +1899,14 @@
    "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json": "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json",
    "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz": "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz"
   },
-  "16608359433": [
-   "physical_coframe_and_stress_updates_on_a_fixed_two_section_metric_of_the_verified_quintic_torus.json"
+  "16614810046": [
+   "new_physical_crossover_and_one_smooth_curvature_controlled_conformal_metric_on_the_closed_torus.json",
+   "complete_candidate_world_and_fixed_periodic_log_metric_coefficients_after_two_field_selection.npz"
   ],
-  "16611738839": [
-   "complete_separate_physical_tube_checks_for_the_retained_product_reference_stress_fields.json",
-   "accepted_full_contact_product_metric_and_quintic_spacetime_controls.npz"
-  ],
-  "16615895968": [
-   "true_signed_spatial_matrix_changes_of_the_two_sided_rolling_torus_on_a_frozen_symmetric_material_tensor.json",
-   "retained_true_spatial_matrix_change_and_the_frozen_complete_static_tensor_of_the_rolling_torus.npz"
-  ],
-  "16617585064": {
-   "whole_domain_curvature_positive_mass_and_relative_strain_of_the_joint_static_tensor_and_rolling_physical_ellipsoids.json": "whole_domain_curvature_positive_mass_and_relative_strain_of_the_joint_static_tensor_and_rolling_physical_ellipsoids.json",
-   "continuous-joined-material-boxes-remaining.txt": "original-three-component-boxes.txt",
-   "continuous-joined-material-tile-counts.txt": "original-three-component-ledger.txt"
-  }
+  "16617373122": [
+   "physical_eigenvector_patches_on_the_crossover_against_its_single_fixed_log_metric.json",
+   "accepted_cartesian_control_patches_on_the_true_conformal_crossover.npz"
+  ]
  },
  "common_source_directory": "topics/visible-flex-new-mechanism/scripts"
 }
