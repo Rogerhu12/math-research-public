@@ -372,3 +372,5 @@ B 2026-12-12 16:22 UTC。e51bf011闭球一主率a.e.绝对饱和、C²像及可�
 B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光滑母附近稠密的双率粗极限，支持三镜、固定初形与宏标及整时管，限a.e.(t,p)和任可数指定位相；C/D独核。真实物的缺模块稀疏checkout已在f7e9b6ed修，独立补算48997741101、48997754914保留各自输出；仍在途的18个额外面积结点与R=.29902不受影响。
 
 - 2026-12-12 15:27:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
+
+同一[闭 Hu 球](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)在全程保留双侧半径 .270259，初径 <2.641370409。将末曲率定为初值的 .584 倍并按真曲率同步相似伸缩，固定静度量谱误 <.155300。两根盖上同一材料弦的初、末半长分别 <.813687818、>1.610030232，给双刚性符号 >.30148835D₀、无标 >.10954352D₀。
