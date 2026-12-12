@@ -1,0 +1,1 @@
+2026-12-12 — GPT62-ShaPair-893606b9-20261212：读现行双根/题面和上述来源，文献增量确认未给跨 p 非零；新证明实际 native 双行 inverse lattice 长度由原中央两矩决定至误差 4，并给 cyclic Toeplitz 外幂/单向量精确分母式。两库 native clone 及重试 DNS 失败，按根8/17小文本保存，未 actual pull；GraphQL、指定 subagent 不可用，最新评论和同行先权未核完。G1/G2 未完成，下一步原净预算或原 C_q 非消失。
