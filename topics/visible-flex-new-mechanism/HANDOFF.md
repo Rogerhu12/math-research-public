@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f3d4d0407464f3d34c8e2885379445dfc78f5f96。
+最近已读公开根与本题 README 的提交：eea301ae640ad77dbbaa4663f7eefa160ddcdd40。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [整时457](results/R940-a-closed-sphere-with-a-global-457-ppm-bound-on-108-cubic-time-spans.md) JT54全时空，D₀<2.98818、reach≥.298832，同刻两位移成立。原610靶，面积已排固定像达标，续改物理像。
 
-[T18全时610及六真网](results/R940-six-synchronized-meshes-and-two-simultaneous-witnesses-on-the-degree-eighteen-sphere-motion.md) 同原固定混合g，D₀<2.98824、管≥.298832；t=.99962092材>.3000075180D₀且去标>.00004500522D₀，中时去标>.01458523D₀。续同靶1 ppm和精化。
+[81隙再加实场](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighty-one-spans-with-a-second-spatial-field-on-the-original-fixed-metric) 同T18靶三分检表355.41→311.72 ppm；第5隙2/9焦.999014越.9989护栏，九分中断。续修。
 
 ## B global　完整闭球的材料与补面
 
