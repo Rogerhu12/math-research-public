@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：575384521e87a374163c69d304885c50e9e3d17d。
+最近读过 README 的提交：a52d7c9c662308ffe8b4b4a8d794efe25e901cee。
 
 ## 近期已证明
+
+- [**R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol**](results/R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol.md) 已证明。在椭圆曲线平方上，用一张行列式为 p 幂的矩阵推前 Sharifi–Venkatesh 的基本边，得到到任一较低层的整系数转移公式。横向 p 挠偏移的所有平滑符号在任意深度逐值自动为零，不仅其上同调类为零。
 
 - [**R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point**](results/R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point.md) 已证明。只要有一个充分大异常素数，则所有达到的非裂正规化子素数幂层（包括小素数）在阿贝尔闭包和任一互素本原点之上同时给出完整范数一群。各单点域的最大阿贝尔子域恰为范数角色域。全部大素数的完整塔也同时保留各自在阿贝尔闭包上的像。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-steinberg-place-and-every-even-product-of-principal-types**](results/R2119-one-steinberg-place-and-every-even-product-of-principal-types.md) 已证明。任意奇无平方 M>1 的各个指定正则主系，局部符号乘积为正。再指定任意互素素数 s（含 2,3）为乘法约化型。sM 充分大时，精确级 sM² 上必有 W_s=−1 且中心非零的新形式。第二尖的误差为 O_ε((sM)^{−1/2+ε})。
 
-- [**R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared**](results/R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared.md) 已证明。好超奇异短式上，p² 阶点加任意 p 挠偏移的所有坐标差比值及相容判别式函数的 p-Hilbert 符号，仅依赖方程模 p²。关键残数由两次 Cartier 化为全级一权二形式，故为零。
-
 ## 当前缺口和工作文件
 
-完整互补分点域与一个互补点域仍有区别。尤其小素数的额外层可能通过共同可解商与某些大素数纠缠。全阶向量传递本身不排除孤立大素数。
+平滑后的组合消失尚未给出全部原比值的消失，特别要分离带有形变首位的未平滑分量。
 
-分析所有阶传递后的完整互补塔及跨素数分歧的实际二次角色。
+比较不同循环同源度的平滑算子，检查在首位形变空间中是否仍可出现未被检测的分量。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol**](results/R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol.md) 已证明。在椭圆曲线平方上，用一张行列式为 p 幂的矩阵推前 Sharifi–Venkatesh 的基本边，得到到任一较低层的整系数转移公式。横向 p 挠偏移的所有平滑符号在任意深度逐值自动为零，不仅其上同调类为零。
+
+平滑后的组合消失尚未给出全部原比值的消失，特别要分离带有形变首位的未平滑分量。 比较不同循环同源度的平滑算子，检查在首位形变空间中是否仍可出现未被检测的分量。
+
 [**R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point**](results/R2119-the-joint-image-at-every-attained-normalizer-level-over-any-complementary-point.md) 已证明。只要有一个充分大异常素数，则所有达到的非裂正规化子素数幂层（包括小素数）在阿贝尔闭包和任一互素本原点之上同时给出完整范数一群。各单点域的最大阿贝尔子域恰为范数角色域。全部大素数的完整塔也同时保留各自在阿贝尔闭包上的像。
 
 完整互补分点域与一个互补点域仍有区别。尤其小素数的额外层可能通过共同可解商与某些大素数纠缠。全阶向量传递本身不排除孤立大素数。 分析所有阶传递后的完整互补塔及跨素数分歧的实际二次角色。
