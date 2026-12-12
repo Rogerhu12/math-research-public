@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2382（Everywhere unramified alternating extensions carrying the small points and local splitting over the fixed old-division field）**。小除点联合正规闭包在有限二次符号底上处处未分歧，群恰 $Z^*\times\prod A_{n_i}$，指定有限处全分裂。正余秩时用严格提升在有限 $K$-阿贝尔底上得到至少 $r_p$ 个 $p^m$ 阶中心因子。[完整证明](results/R2382-everywhere-unramified-alternating-extensions-carrying-the-small-points-and-local-splitting-over-the-fixed-old-division-field.md)。
+
 - **R2381（One finite primary group calculates the entire Selmer filtration of a dihedral tame extension）**。R2377 的每个成功顶层 $L_m$ 都有 $\operatorname{Sel}_r(E/L_m)\simeq\Sha(B/\mathbf Q)[r^\infty]$，维数恰 $d$。一个有理自伴算子有成双的 Jordan 块，全部下层 $L_j$ 的通常 Selmer 群同时为其 $r^j$ 次幂的核。原维数恰为块数。特别地 R2359 在密度一研究素数给出许多已知维数 $w$ 的真顶层 Selmer 群。[完整证明](results/R2381-one-finite-primary-group-calculates-the-entire-selmer-filtration-of-a-dihedral-tame-extension.md)。
 
 - **R2380（One mixed ray unit and one mixed class group for all study primes, with a sharp obstruction to linear transfer）**。单一全导子 Robert 单位范数的新增 Euler 因子全可逆。混合二次域对至少半数对数权的 $p$ 整个通常 $p$ 类群为零。整 Artin 表示承载所有原 $\psi_p$ 的最低秩为 $\sum\varphi(p-1)$。[完整证明](results/R2380-one-mixed-ray-unit-and-one-mixed-class-group-for-all-study-primes-with-a-sharp-obstruction-to-linear-transfer.md)。
