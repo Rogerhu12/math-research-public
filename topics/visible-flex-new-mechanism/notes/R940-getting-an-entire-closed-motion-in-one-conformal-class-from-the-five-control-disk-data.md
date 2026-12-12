@@ -249,3 +249,22 @@ Use the actual index order $18,0,9,14,4,2,6,11,16$ within each level. Only index
 | 40 | 48014 | 220704 | 256.179114 | 0.99365966 | 1.493164608 | 0.896732945 |
 
 The first output misses the curvature target. The second gives outermost peak $256.17912$ ppm and the other independent noncentral errors in the order above are 217.791, 212.082, 209.801, 221.186, 203.087, 206.903, 182.111 ppm. The sampled focal test at $.298648$ passes on that second output. These estimates do not cover the full spatial cells or the sixteen intervening time gaps. The new middle change also means this comparison alone is insufficient for refinement on fixed data.
+
+## Two exact speed corrections leaving the physical meridian acceleration alone
+
+**Numerical evidence, with exact boundary speed by construction.** Keep the same annulus/arrow-1.npz of run 48933451965, SHA-256 d42e47d6f1adba6dd8cfc9d06b4b595509417b6bf1fabe0e03ceaf07a2a23544, and the same metric and parent motions as in [the full replacement](#enforcing-both-the-full-seam-acceleration-and-the-pole-product-throughout-time). Use [the two first-order corrections](https://github.com/Rogerhu12/math-research-public/blob/a0fb07cf11ab0891198d507eb89a976493404928/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a0fb07cf11ab0891198d507eb89a976493404928/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48955635434, archive 16609625729 SHA-256 b04700c6cf5d8924a85119ef06b590f2c18dad834a3a86d1956534cf79ffb7c7, output inlet.json SHA-256 30ca7128290f5b4c3c14c114c472ab74138ff31b3ebd46ddccb3f4cd67aee98d.
+
+In the first variant integrate the tangent of angle obtained by averaging the nineteen normal-angle functions with the actual time weights, adding a quarter turn. In the other integrate the **normalized physical waist derivative** of the parent multiplied by $\sigma C$. The reflection parities and half-period antisymmetry give closed symmetric waists. Center each with its axis labels on the two mirrors. Both have the exact prescribed speed where the normalization is defined. For the second variant it is the integral of the derivative difference that is evaluated, with ten Gauss sites per angular interval. Add the resulting position difference multiplied by the quintic end function $e(v/h)$, extended by zero after $h$. Its first two radial derivatives vanish at the waist. No change is made to the polar end.
+
+For 491 symmetric temporal sites, 180 angular and 270 radial sites, the following are the worst relative tensor errors in ppm.
+
+| $h$ | polynomial angle | polynomial tangent | chord angle | chord tangent |
+|---:|---:|---:|---:|---:|
+| 0.09 | 1037.652 | 1039.955 | 1048.121 | 1039.955 |
+| 0.145 | 1098.002 | 1098.246 | 1097.899 | 1098.155 |
+| 0.255 | 1135.020 | 1134.262 | 1134.821 | 1134.072 |
+| 0.4 | 1142.170 | 1141.213 | 1141.953 | 1141.004 |
+| 0.64 | 1144.195 | 1143.181 | 1143.973 | 1142.966 |
+| 0.92 | 1144.647 | 1143.620 | 1176.409 | 1196.815 |
+
+The unmodified polynomial and chord peaks on this grid were $814.501$ and $854.546$ ppm, respectively. The waist errors after repair are below $1.34\cdot10^{-14}$ and all focal ratios are below $.99090$. The largest sampled position shifts are below $.00005176$ and $.00006840$ respectively. Thus avoiding the acceleration replacement removes the sampled focal failure, but the interior error rises. For the angle version of the physical chords the new peak for $h=.09$ occurs at $t\simeq.36412037$, $v\simeq.04724$, $\phi\simeq.509$. The interval calculation of the original chord proof no longer applies in this collar since the correction is nonlinear in time.
