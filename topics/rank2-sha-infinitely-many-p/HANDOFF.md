@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0de219538ce9e640ee7d5673b10bd8cb76682d06
+最近读过的提交：2d583a6d2f4ef22d9c09ec49dfa60d4d15222a7d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,10 +29,10 @@
 
 ## 新增数学结论
 
-### R2211：A common Northcott field for the integral detection of all elliptic Weil–Châtelet classes
-
-构造带预设逐层高度缺口的单个 Northcott 域 $\Omega$，其上所有椭圆曲线的 Weil–Châtelet 群均为零。每个数域阶段上所有椭圆曲线的有限系数仿射像在 $\Omega$ 上同时保持。自由点格 $Y=E(\Omega)/E(\mathbf Q)$ 给全部 $V_p\Sha$ 向 $\widehat Y_p/(Y\otimes\mathbf Z_p)$ 的规范单射。可除线的最小分裂塔可有任意预设的高度增长下界。[完整证明](results/R2211-a-common-northcott-field-for-the-integral-detection-of-all-elliptic-weil-chatelet-classes.md)。
-
 ### R2212：The complete zero divisor and unit content of the original ordinary unary measure
 
 每个大普通 $p$ 及全部 $6\mid b$ 的温和分支在实际坐标有 $K_b(T)=cd^b(1+T)^{z_p}M_b([\alpha]T)^2$，同一 $z_p$ 适用于所有 $b$。群律恒等式与 Hsieh 定理给完整特征理想平方、逐点二倍零除子及 $\mu(K_b)=\mu(M_b)=0$，R2206 在两型均无内容损失。[完整证明](results/R2212-the-complete-zero-divisor-and-unit-content-of-the-original-ordinary-unary-measure.md)。
+
+### R2210：One tame prime faithfully reads the mixed saturation of true capitulation points
+
+一个驯素数的分支差分在两平面纯迹点上整消失，在混合饱和商上以单位 Vandermonde 忠实读出整个原 $\Sha[p^M]$ 各个初等因子。某一处双槽全阶挠差生成整个除点域，同一素数的第一平面纯轴惯性约化为零。[完整证明](results/R2210-one-tame-prime-faithfully-reads-the-mixed-saturation-of-true-capitulation-points.md)。
