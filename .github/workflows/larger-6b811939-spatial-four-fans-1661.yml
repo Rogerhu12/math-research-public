@@ -1,4 +1,4 @@
-name: Continue the two verified complete spheres inward in actual time and price the entire physical motion through 31 over 48
+name: Join two verified complete spheres in physical time with independent higher order corrections at both endpoints
 on:
   push:
     branches: [larger-6b811939-spatial-four-fans-1661]
@@ -1064,76 +1064,103 @@ jobs:
                   return O.baseline(t)
               finally:
                   movie,guess,oldZ=M,G,F;O.baseline.cache_clear()
-          def prepare_raw(A,f,a,b,za,zb,pack,full=False):
-              Y0=f(a)+A.real(za,True);Y1=f(b)+A.real(zb,True)
-              if not full:
-                  H=Y0[:,:,1:3].copy();K=Y1[:,:,1:3].copy()
-              else:H,K=Y0.copy(),Y1.copy()
-              raw=[]
-              for p in pack[1:]:
-                  d=Taylor_native(A.O,a,p)
-                  raw.append(d if full else d[:,:,1:3].copy())
-              closure=K-H-sum(raw)
-              raw[0]+=closure
-              return Y0,Y1,raw
+          def weights(i,k):
+              if i<=k<=2*i:return 4.**i*(-1)**(k-i)*math.comb(i,k-i)
+              return 0.
           def wh(A,d):
               return np.stack((A.O.a[:,:,None]*d[:,:,0],A.O.d[:,:,None]*(d[:,:,1]-A.O.c[:,:,None]*d[:,:,0])),axis=-2)
           def pair(T,S):
               g=T@S.swapaxes(-1,-2)
               return np.stack((g[:,:,0,0],(g[:,:,0,1]+g[:,:,1,0])/np.sqrt(2.),g[:,:,1,1]),axis=-1)
           def Japply(J,D):return np.einsum('ijrhl,ijlh->ijr',J,D)
-          def train_movie(A,f,a,b,za,zb,pack):
-              I=f(0.);Y0,Y1,raw=prepare_raw(A,f,a,b,za,zb,pack)
-              r,J=A.O.residual(Y0,True)
-              r-=A.O.residual(I)
-              del I,Y0,Y1,f,A.raw
-              A.O.baseline.cache_clear()
-              H=A.form(J);H[0]+=2.e-14*np.maximum(H[0],1.e-6)
-              L=cholesky_banded(H,lower=True,overwrite_ab=True,check_finite=False);del H
-              anchored=cho_solve_banded((L,True),A.b,check_finite=False)
-              P=[];zz=[];hist=[]
-              for k,d in enumerate(raw,1):
-                  err=Japply(J,d)
-                  for i in range(1,k):err+=pair(P[i-1],P[k-i-1])
-                  z=np.zeros(A.n);v=err.copy();trace=[]
-                  for rep in range(4):
-                      rhs=-A.adj(np.einsum('ijrhl,ijr->ijhl',J,v))
-                      dz=cho_solve_banded((L,True),rhs,check_finite=False);dz-=anchored*((A.b@dz)/(A.b@anchored))
-                      h=Japply(J,tangents(A,dz))
-                      rate=-np.vdot(v,h)/max(1e-300,np.vdot(h,h))
-                      if rate<=0:break
-                      z+=rate*dz;v=err+Japply(J,tangents(A,z));trace.append([float(rate),*stats(v)[:2]])
-                  tang=wh(A,d+tangents(A,z));mag=float(np.sqrt(np.sum(tang*tang,axis=(-2,-1))).max())
-                  P.append(tang);zz.append(z)
-                  hist.append([k,mag,stats(err)[:2],trace,float(A.b@z)])
-                  print('ACTUAL_TIME_COEFFICIENT',a,b,hist[-1],flush=True)
-                  np.savez_compressed('coupled-state.npz',Z=np.array(zz),ts=[a,b],cfg=[len(xnew)-1,len(ynew)-1,92],x=xnew,y=ynew,za=za,zb=zb)
-                  if not np.isfinite(mag) or mag>1e5:break
-              return np.array(zz),hist
-          def sample_norm(g):
-              a,b,c=np.moveaxis(g,-1,0)
+          def seed(H,f,a,b,za,zb,packs,full):
+              Y=f(a)+H.real(za,True);Z=f(b)+H.real(zb,True)
+              def part(d):return d if full else d[:,:,1:3]
+              A=[part(Y)+.5*(part(Z)-part(Y))];B=[.5*(part(Z)-part(Y))]
+              for k in range(1,len(packs[0])):
+                  L=part(Taylor_native(H.O,a,packs[0][k])).copy()
+                  R=part(Taylor_native(H.O,b,packs[1][k])).copy()
+                  for i in range(k):
+                      c=weights(i,k);e=c-2*weights(i,k-1)
+                      if c:L-=c*A[i];R-=c*A[i]
+                      if e:L+=e*B[i];R-=e*B[i]
+                  A.append((R+L)*(.5/4.**k));B.append((R-L)*(.5/4.**k))
+              return Y,Z,A,B
+          def gram(k,A,B):
+              m=len(A)-1
+              G=np.zeros(A[0].shape[:2]+(3,));H=np.zeros_like(G)
+              for i in range(max(0,k-m),min(k,m)+1):
+                  j=k-i
+                  G+=pair(A[i],A[j])+pair(B[i],B[j]);H+=2*pair(A[i],B[j])
+              for i in range(max(0,k-1-m),min(k-1,m)+1):G-=pair(B[i],B[k-1-i])
+              return G,H
+          def bfact(K,J):
+              H=K.form(J);H[0]+=2.e-14*np.maximum(H[0],1.e-6)
+              return cholesky_banded(H,lower=True,overwrite_ab=True,check_finite=False)
+          def one(K,J,L,e):
+              v=e.copy();z=np.zeros(K.n);trace=[]
+              for it in range(4):
+                  dz=cho_solve_banded((L,True),-K.adj(np.einsum('ijrhl,ijr->ijhl',J,v)),check_finite=False)
+                  h=Japply(J,tangents(K,dz));rate=-np.vdot(v,h)/max(1e-300,np.vdot(h,h))
+                  if rate<=0:break
+                  z+=rate*dz;v=e+Japply(J,tangents(K,z));trace.append([float(rate),*stats(v)[:2]])
+              return z,trace
+          def price(rr):
+              a,b,c=np.moveaxis(rr,-1,0)
               return .5*(abs(a+c)+np.hypot(a-c,np.sqrt(2.)*b))
-          def whole_box(G,maxu,div):
-              degree=len(G)-1;data=np.stack(G).reshape(len(G),-1);shape=G[0].shape
-              best=0.;lower=0.
-              for i in range(div):
-                  left=maxu*i/div;h=maxu/div
-                  weights=np.array([[sum(math.comb(l,k)/math.comb(degree,k)*math.comb(j,k)*left**(j-k)*h**k for k in range(min(l,j)+1)) for j in range(degree+1)] for l in range(degree+1)])
-                  for q0 in range(0,degree+1,4):
-                      tile=(weights[q0:q0+4]@data).reshape(-1,*shape)
-                      for k,H in enumerate(tile):
-                          n=float(sample_norm(H).max());best=max(best,n)
-                          if q0+k in (0,degree):lower=max(lower,n)
-              return np.array([lower,best])*1e9
+          def make_factors(K,left,right):
+              return (bfact(K,left),bfact(K,right))
+          def train(K,Y,Z,A,B,order,save):
+              rL,JL=K.O.residual(Y,True);rR,JR=K.O.residual(Z,True)
+              del Y,Z
+              T=[wh(K,A[0])];U=[wh(K,B[0])]
+              del A[0],B[0]
+              FL,FR=make_factors(K,JL,JR)
+              zA=[];zB=[];history=[]
+              for k in range(1,order+1):
+                  T.append(wh(K,A[k-1]) if k<=len(A) else np.zeros_like(T[0]))
+                  U.append(wh(K,B[k-1]) if k<=len(B) else np.zeros_like(U[0]))
+                  E,O=gram(k,T,U)
+                  left,jL=one(K,JL,FL,E-O);right,jR=one(K,JR,FR,E+O)
+                  s=.5*(left+right);d=.5*(right-left)
+                  zA.append(s);zB.append(d)
+                  T[-1]+=wh(K,tangents(K,s));U[-1]+=wh(K,tangents(K,d))
+                  growth=max(np.max(np.abs(T[-1])),np.max(np.abs(U[-1])))
+                  history.append(dict(k=k,initial=[stats(E-O)[:2],stats(E+O)[:2]],left=jL,right=jR,largest=float(growth)))
+                  print('TWO_ANCHOR_COEFFICIENT',history[-1],flush=True);save(zA,zB,history)
+                  if not np.isfinite(growth) or growth>5.:break
+              return zA,zB,history
+          def pricebox(E,O,left,right,degree,nodes):
+              # Bernstein's cosine inequality applied to a scalar Rayleigh quotient at its maximizing material and time.
+              t=left+(right-left)*(.5-.5*np.cos(np.arange(nodes+1)*np.pi/nodes))
+              x=2*t-1;w=4*t*(1-t)
+              coef=np.r_[np.stack([w**j for j in range(len(E))]),np.stack([x*w**j for j in range(len(O))])].T
+              data=np.stack([*E,*O]).reshape(coef.shape[1],-1);m=0.;where=0.;shape=E[0].shape
+              for k in range(0,len(t),6):
+                  block=(coef[k:k+6]@data).reshape(-1,*shape)
+                  peak=np.max(price(block),axis=(1,2));j=int(peak.argmax())
+                  if peak[j]>m:m=float(peak[j]);where=float(t[k+j])
+              return m*1e9,m*1e9/np.cos(degree*np.pi/(2*nodes)),where
+          def at(A,B,u):
+              x=2*u-1;w=4*u*(1-u)
+              Y=A[-1]+x*B[-1]
+              for i in range(len(A)-2,-1,-1):Y=A[i]+x*B[i]+w*Y
+              return Y
+          def low(H):
+              global peak
+              peak=-2.;K=Band([434,284,83],H.grid);peak=-1.
+              K.O=H.O
+              return K
           def run(part):
               global xnew,ynew,peak,pLevel
               pLevel=2
-              i=part
-              initial=get_old(i)
-              a=[.622,.697][part];b=31/48;ts=[a,b]
+              initial=get_old(0);ox=olderx.copy();oy=oldery.copy()
+              initial.update(get_old(1))
+              assert np.array_equal(ox,olderx) and np.array_equal(oy,oldery)
+              a=.622;b=.697;mid=31/48;ts=[a,b]
               with restore_word([16609797856,'e3fe2d12bd290c81fc61d9c92484d47a5dc78bb37dba134fd54ae21fa1e8688a',4,'934078c3a89ce54bf2419055d0f4e16cf5f7b77df1c5d45c437ae68abbde3511']) as fi:
                   assert np.array_equal(fi['xk'],olderx) and np.array_equal(fi['yk'],oldery)
-                  initial[b]=fi['Z'][list(fi['ts']).index(b)].copy()
+                  initial[mid]=fi['Z'][list(fi['ts']).index(mid)].copy()
               setup=profile(cases[0]),profile(layers[1]),previous(1)
               xnew=allnative(xk,olderx);ynew=allnative(yk,oldery)
               L=92
@@ -1167,54 +1194,70 @@ jobs:
               files=[[16613504148,"8ef39b8158ed447c5124638b6dfa680895f9de74dec649cbcce30cbcbe07eb4f",2,"7887e1471c6e317bd0178bea373e107528ca7814b08dd02bc583f265c47a0558"],[16614936208,"fd325afe4400c18367925ed2b695250e322f2082258f9f219cf3bc8014a1ebf7",2,"3bb829c24834d741e503357f05a5cbdd168a25b7c5afa07b02d665cd7c069e06"]]
               midinfo=[16614915379,"d0ba19d9342bc5489453e2bec891ffcb20d1cd8b4dee8e4243b641917356f955",1,"7cfa8af22df850660b5f2bf671aba1fb79d725b9be69ccfb5ba738580d4d8a05"]
               fields=[]
-              for word,t in [(files[part],a),(midinfo,b)]:
+              for word,t in [(files[0],a),(files[1],b),(midinfo,mid)]:
                   with restore_word(word) as fi:
                       assert np.array_equal(fi['w'],w) and list(fi['cfg'])==cfg and np.array_equal(fi['x'],xnew) and np.array_equal(fi['y'],ynew)
                       fields.append(fi['Z'][list(fi['ts']).index(t)].copy())
-              za,zb=fields
-              pack=time_packets(a,b,8)
-              A,f=problem(3,.493)
-              Z,hist=train_movie(A,f,a,b,za,zb,pack)
-              del A,f
+              za,zb,zm=fields
+              m=[4,0][part];order=6
+              packs=(time_packets(a,b,m),time_packets(b,a,m)) if m else ([None],[None])
+              H,f=problem(2,.5);Y,Z,A,B=seed(H,f,a,b,za,zb,packs,False)
+              K=low(H);K.O.baseline.cache_clear()
+              del H,f,K.raw
               import gc
               gc.collect()
-              np.savez_compressed('coupled-state.npz',Z=Z,w=w,ts=[a,b],cfg=cfg,x=xnew,y=ynew,za=za,zb=zb)
+              def save(sa,sb,hist):
+                  np.savez_compressed('coupled-state.npz',ZA=sa,ZB=sb,w=w,ts=[a,b],cfg=cfg,space=[434,284,83],seed_degree=m,x=xnew,y=ynew,za=za,zb=zb)
+                  Path('coupled-progress.json').write_text(json.dumps(hist)+'\n')
+              # Consumption of these inputs after entry leaves only endpoint derivative rows in the banded factors.
+              cache=[Y,Z,A,B];del Y,Z,A,B
+              SA,SB,hist=train(K,*[cache.pop(0) for _ in range(4)],order,save)
+              del K
+              gc.collect()
               global new_grid
-              original=new_grid;out=[]
-              for pp,phase in [(5,.381),(8,.863)]:
+              original=new_grid;out=[];s0=(mid-a)/(b-a)
+              for pp,phase in [(4,.381),(7,.863)]:
                   peak=-1.;x,y,angle=original(*cfg,pp,phase)
-                  degrees=sorted(set(min(len(Z),d) for d in [1,2,4,6,8]))
-                  radii=[1/4096,1/1024,1/256,1/64,1/16,1/4,1.]
-                  maxima=np.zeros((len(degrees),len(radii),2));kappa=np.zeros((len(degrees),3));ends=np.zeros((len(degrees),2));d0=0.
-                  for k,(xx,yy) in enumerate(zip(np.array_split(x[1:],24),np.array_split(y[1:],24))):
+                  degrees=sorted(set(min(len(SA),d) for d in (0,1,2,4,6)))
+                  domains=[(0.,1.),(0.,1/64),(1.-1/64,1.),(0.,1/8),(7/8,1.)]
+                  price_all=np.zeros((len(degrees),len(domains),3));positions=np.zeros((len(degrees),5,2))
+                  peaks=np.zeros((len(degrees),5));kappa=peaks.copy();basecost=np.zeros(3);rms=np.zeros((len(degrees),5));count=0
+                  for h,(xx,yy) in enumerate(zip(np.array_split(x[1:],24),np.array_split(y[1:],24))):
                       grid=np.r_[0.,xx],np.r_[0.,yy],angle;new_grid=lambda *args:grid
-                      try:T,f=problem(pp,phase)
+                      try:H,f=problem(pp,phase)
                       finally:new_grid=original
-                      ref=T.O.residual(f(0.));Y0,Y1,raw=prepare_raw(T,f,a,b,za,zb,pack,True);del f
-                      V=[Y0]+[d+T.real(z,True) for d,z in zip(raw,Z)]
-                      del raw
-                      base=T.O.residual(Y0)-ref;d0=max(d0,float(sample_norm(base).max()*1e9))
-                      ft=[wh(T,d[:,:,1:3]) for d in V]
-                      for jj,m in enumerate(degrees):
-                          G=[base]
-                          for order in range(1,2*m+1):
-                              Rg=np.zeros_like(base)
-                              for i in range(max(0,order-m),min(order,m)+1):Rg+=pair(ft[i],ft[order-i])
-                              G.append(Rg)
-                          for k0,rho in enumerate(radii):
-                              cost=whole_box(G,rho,2 if rho<.25 else 6)
-                              maxima[jj,k0]=np.maximum(maxima[jj,k0],cost)
-                          for k0,s in enumerate((0.,.5,1.)):
-                              Y=sum((s**i*V[i] for i in range(m+1)),np.zeros_like(Y0))
-                              kappa[jj,k0]=max(kappa[jj,k0],fullk(T,Y,None)[0])
-                              if s==1:
-                                  ends[jj]=np.maximum(ends[jj],[np.linalg.norm(Y[:,:,0]-Y0[:,:,0],axis=2).max(),np.linalg.norm(Y[:,:,0]-Y1[:,:,0],axis=2).max()])
-                      del T,V,ft,Y0,Y1,Y,G
+                      I=f(0.);M=f(mid)+H.real(zm,True)
+                      Y,Z,A,B=seed(H,f,a,b,za,zb,packs,True)
+                      L=H.O.residual(Y)-H.O.residual(I);R=H.O.residual(Z)-H.O.residual(I);Q=H.O.residual(M)-H.O.residual(I)
+                      basecost=np.maximum(basecost,[stats(z)[0]*1e9 for z in (L,R,Q)]);K=low(H);del f
+                      for j,(sa,sb) in enumerate(zip(SA,SB),1):
+                          if j<len(A):
+                              A[j]+=K.real(sa,True);B[j]+=K.real(sb,True)
+                          else:
+                              A.append(K.real(sa,True));B.append(K.real(sb,True))
+                      T=[wh(K,c[:,:,1:3]) for c in A];U=[wh(K,c[:,:,1:3]) for c in B]
+                      count+=L.shape[0]*L.shape[1]
+                      for ii,k in enumerate(degrees):
+                          E=[.5*(L+R)];O=[.5*(R-L)]
+                          for j in range(1,2*k+2):
+                              e,o=gram(j,T[:k+1],U[:k+1]);E.append(e);O.append(o)
+                          for j,(u0,u1) in enumerate(domains):
+                              lower,upper,loc=pricebox(E,O,u0,u1,4*k+2,max(32,4*(4*k+2)))
+                              if lower>price_all[ii,j,0]:price_all[ii,j]=[lower,upper,loc]
+                          for j,s in enumerate((0.,.25,s0,.75,1.)):
+                              F=at(A[:k+1],B[:k+1],s);res=K.O.residual(F)-K.O.residual(I)
+                              peaks[ii,j]=max(peaks[ii,j],stats(res)[0]*1e9)
+                              rms[ii,j]+=np.sum(res*res)*1e18
+                              positions[ii,j]=np.maximum(positions[ii,j],[np.linalg.norm(F[:,:,0]-D[:,:,0],axis=-1).max() for D in (Y,M)])
+                              kappa[ii,j]=max(kappa[ii,j],fullk(K,F,None)[0])
+                      if h%4==0:print('PHYSICAL_BRIDGE_TILES',pp,h,basecost,price_all[:,-5,0],flush=True)
+                      del H,K,I,M,Y,Z,A,B,F,T,U,E,O
                       gc.collect()
-                  rec=dict(p=pp,phase=phase,from_clock=a,to_clock=b,anchor_ppb=d0,degrees=degrees,radii=radii,all_time_held=maxima.tolist(),curvature_three_times=kappa.tolist(),endpoint_distance=ends.tolist())
-                  out.append(rec);print('FULL_SPAN_PHYSICAL_MOTION',json.dumps(rec,separators=(',',':')),flush=True)
-                  Path('coupled-report.json').write_text(json.dumps(dict(held=out,history=hist))+'\n')
-              print('PHYSICAL_TIME_WITNESS_SHA',part,hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
+                  rec=dict(p=pp,phase=phase,frames=count,anchors_plus_old_middle=basecost.tolist(),degree_indices=degrees,intervals=domains,all_time_held=price_all.tolist(),u=[0.,.25,s0,.75,1.],direct_peak=peaks.tolist(),direct_RMS=np.sqrt(rms/count).tolist(),curvature=kappa.tolist(),distance_to_left_and_original_mid=positions.tolist())
+                  out.append(rec)
+                  Path('coupled-report.json').write_text(json.dumps(dict(seed=m,physical_clocks=[a,b],held=out,history=hist))+'\n')
+                  print('ACTUAL_BILATERAL_PHYSICAL_BRIDGE',json.dumps(rec,separators=(',',':')),flush=True)
+              print('BILATERAL_SHA',part,hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),hashlib.sha256(Path('coupled-report.json').read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(os.environ['SECTION']))
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1235,7 +1278,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: physical-time-marching-from-certified-clock-${{ matrix.part }}
+          name: bilateral-anchored-physical-motion-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
