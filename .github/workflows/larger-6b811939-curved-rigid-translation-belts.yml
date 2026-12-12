@@ -1,0 +1,229 @@
+name: Find curved rigid translation belts on the actual saddle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-curved-rigid-translation-belts.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > cone_metric.py <<'CONE'
+          import numpy as np
+          from initial import F
+          
+          def pack(a,b,c):
+              return np.stack([a,F.SQ*b,c],axis=-1)
+          
+          def asymptotic(form,detg):
+              m=np.empty((len(form),2,2));m[:,0,0]=form[:,0];m[:,1,1]=form[:,2]
+              m[:,0,1]=m[:,1,0]=form[:,1]/F.SQ
+              lam,v=np.linalg.eigh(m);a,b=lam.T
+              active=(a*b/detg < -1.e-7)&(a < -1.e-8)&(b > 1.e-8)
+              ua=np.sqrt(np.maximum(0.,-a));ub=np.sqrt(np.maximum(0.,b))
+              den=np.hypot(ua,ub);den[~active]=1.
+              p=ua[:,None]*v[:,:,0]/den[:,None];q=ub[:,None]*v[:,:,1]/den[:,None]
+              def rank(z):return pack(z[:,0]**2,z[:,0]*z[:,1],z[:,1]**2)
+              return active,rank(p+q),rank(p-q)
+          
+          def project(r,cone,subgradient=False):
+              active,P,M=cone
+              # A trace-zero residual is optimal whenever the starting trace is negative.
+              tr=r[:,0]+r[:,2];tau=np.where(active,np.maximum(-tr,0.),0.)
+              D=P-M;norm=np.sum(D*D,axis=1);v=r+tau[:,None]*M
+              a=np.clip(-np.sum(v*D,axis=1)/np.maximum(norm,1.e-300),0.,tau)
+              b=tau-a;out=v+a[:,None]*D
+              size=F.sizes(out)
+              if not subgradient:return out,size,a,b
+              # Positive/negative eigenprojector when the local increments stay zero.
+              delta=r[:,0]-r[:,2];mix=F.SQ*r[:,1];rad=np.hypot(delta,mix)
+              cs=delta/np.maximum(rad,1.e-300);sn=mix/np.maximum(rad,1.e-300)
+              sg=np.where(tr>=0,1.,-1.)
+              Y=pack(.5*(sg+cs),.5*sn,.5*(sg-cs))
+              paid=(tau>0)&(size>0)
+              Z=out[paid]/(2*size[paid,None])
+              C=np.where((a[paid]>=tau[paid])[:,None],P[paid],M[paid])
+              h=np.sum(Z*C,axis=1);Z[:,0]-=h;Z[:,2]-=h
+              Y[paid]=Z;Y[size<1.e-15]=0.
+              return out,size,a,b,Y
+          CONE
+          cat > fitwaves.py <<'WAVES'
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from initial import F,J,C,S
+          from cone_metric import pack,asymptotic
+          TIMES=(5/256,.015225383132953851,6/256,.125,.2730435313490123,.51953125,.7566990905482439,1.)
+          KS=(.006,.03)
+          SHIFTS=range(-9,10)
+          EPS=.0025
+          def geom(x,q,t,L,curve):
+              coords=(np.asarray(x),np.array([.61]),np.asarray(q))
+              op=S.operators(coords,L,59,32)
+              e,f,g=np.moveaxis(op.ref,-1,0);s=1/np.sqrt(e);p=f/e;h=1/np.sqrt(g-p*f)
+              j=(op.baseline(t)+op.real(curve(t)))[:-1];s,p,h=(v[:-1].ravel() for v in (s,p,h))
+              j=j.reshape(-1,6,3)
+              w=np.stack((s[:,None]*j[:,1],h[:,None]*(j[:,2]-p[:,None]*j[:,1])),axis=1)
+              n=np.cross(w[:,0],w[:,1]);det=np.sum(n*n,axis=1);n/=np.sqrt(det)[:,None]
+              bb=np.einsum('nki,ni->nk',j[:,3:6],n)
+              form=pack(s*s*bb[:,0],s*h*(bb[:,1]-p*bb[:,0]),h*h*(bb[:,2]-2*p*bb[:,1]+p*p*bb[:,0]))
+              K=(form[:,0]*form[:,2]-.5*form[:,1]**2)/det
+              _,P,M=asymptotic(form,det);met=F.packed(w);dz=w[:,:,2]
+              def crossz(a,b):return pack(a*dz[:,0],.5*(a*dz[:,1]+b*dz[:,0]),b*dz[:,1])
+              X=crossz(s,-p*h);Q=crossz(0*s,h)
+              A=[];B=[]
+              for ray in (P,M):
+                  l=np.array([1.,0.,1.])-ray;den=np.where(K< -1.e-7,np.sum(l*met,axis=1),1.)
+                  A.append(np.sum(l*X,axis=1)/den);B.append(np.sum(l*Q,axis=1)/den)
+              shape=(len(x),len(q));return K.reshape(shape),np.stack(A,axis=-1).reshape(*shape,2),np.stack(B,axis=-1).reshape(*shape,2)
+          def path(x,q,K,A,B,k,sign):
+              nx,nq=K.shape;d=x[1]-x[0];dq=q[1]-q[0]
+              best=np.where(K[:,0]<-k,sign*A[:,0].min(axis=1) if sign==1 else (-A[:,0]).min(axis=1),-1.e40)
+              back=np.zeros((nq,nx),dtype=np.int16)
+              for col in range(nq-1):
+                  updates=np.full(nx,-1.e40)
+                  for shift in SHIFTS:
+                      if (col==0 or col==nq-2) and shift:continue
+                      slope=shift*d/dq
+                      # Every sampled corner of the entire traversed rectangle pays this slope.
+                      nv=nx-abs(shift);start=max(-shift,0);end=max(shift,0)
+                      if not nv:continue
+                      ok=np.all(K[:,col:col+2]<-k,axis=1)
+                      local=np.min(sign*(A[:,col:col+2]-slope*B[:,col:col+2]),axis=(1,2))
+                      local=np.where(ok,local,-1.e40)
+                      vals=np.minimum.reduce([local[h:h+nv] for h in range(abs(shift)+1)])
+                      cand=np.minimum(vals,best[start:start+nv])
+                      vv=updates[end:end+nv];sel=cand>vv
+                      vv[sel]=cand[sel];back[col+1,end:end+nv][sel]=shift
+                  best=updates
+              idx=int(np.argmax(best));value=best[idx];out=[idx]
+              for col in range(nq-1,0,-1):idx-=int(back[col,idx]);out.append(idx)
+              return float(value),x[out[::-1]]
+          def vals(coeff,q):
+              freq=2*np.arange(len(coeff));z=q[:,None]*freq
+              return np.cos(z)@coeff,-np.sin(z)@(freq*coeff)
+          def approx(x,q,K,A,B,k,sign,co):
+              center,sl=vals(co,q)
+              if center.min()<=x[0] or center.max()>=x[-1]:return -1.e40
+              r=np.searchsorted(x,center)-1;idx=np.arange(len(q))
+              if max(K[r,idx].max(),K[r+1,idx].max())>=-k:return -1.e40
+              return min(np.min(sign*(A[z,idx]-sl[:,None]*B[z,idx])) for z in (r,r+1))
+          def check(t,L,curve,co,sg):
+              q=np.linspace(0.,np.pi/2,761);ofs=np.array([-.012,-.006,-.003,-.001,0.,.001,.003,.006,.012])
+              centers,sl=vals(co,q);hi=np.full(len(ofs),-1.e8);lo=np.full(len(ofs),1.e8)
+              if centers.min()+min(ofs)<=0. or centers.max()+max(ofs)>=S.X:
+                  ofs=ofs*min(1.,.9*min(centers.min(),S.X-centers.max())/.012)
+              for st in range(0,len(q),30):
+                  qi=q[st:st+30];slope=sl[st:st+30];xx=centers[None,st:st+30]+ofs[:,None]
+                  x,ix=np.unique(xx.ravel(),return_inverse=True);ix=ix.reshape(xx.shape)
+                  K,A,B=geom(x,qi,t,L,curve);qi0=np.arange(len(qi))[None,:]
+                  zz=K[ix,qi0];v=sg*(A[ix,qi0]-slope[None,:,None]*B[ix,qi0])
+                  hi=np.maximum(hi,zz.max(axis=1));lo=np.minimum(lo,v.min(axis=(1,2)))
+              return dict(offset=ofs.tolist(),maxK=hi.tolist(),mindxdz=lo.tolist(),xmin=float(centers.min()),xmax=float(centers.max()))
+          def main(part):
+              t=TIMES[part];L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);x=np.linspace(EPS,S.X-EPS,241);q=np.linspace(0,np.pi/2,151)
+              K,A,B=geom(x,q,t,L,curve);rows=[]
+              for k in KS:
+                  for sig in (-1,1):
+                      peak,b=path(x,q,K,A,B,k,sig);row=dict(time=t,k=k,sign=sig,polyline=peak)
+                      if peak>0:
+                          candidates=[]
+                          for n in (4,8,12,18,26,38,52):
+                              coef=np.linalg.lstsq(np.cos(q[:,None]*2*np.arange(n)),b,rcond=None)[0]
+                              candidates.append((approx(x,q,K,A,B,k,sig,coef),coef))
+                          score,co=max(candidates,key=lambda c:c[0])
+                          row.update(training=score,coef=co.tolist())
+                          if score>0:row['audit']=check(t,L,curve,co,sig)
+                      rows.append(row);print('BELT_TEST',json.dumps(row,separators=(',',':')),flush=True)
+              out=Path('graph-belt-%d.json'%part);out.write_text(json.dumps(rows,separators=(',',':'))+'\n')
+              print('BELT_DONE',part,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          WAVES
+          python -u fitwaves.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2307-curved-belts-${{ matrix.part }}
+          path: ${{ runner.temp }}/graph-belt-${{ matrix.part }}.json
