@@ -46,6 +46,8 @@
 
 第五球49023655227/A16641045343实返，累计三次后四峰.56302360/1.06417119/1.04660647/1.00255503。[真数组与后继](results/R940-the-recentered-cubic-contact-fields-again-reduce-four-measured-obstructions-on-the-complete-fifth-sphere.md)。
 
+原回圆姿保持两真足则闭补已排：初异号中心 R上界.626429<D₀/10≥.64。[有向核及新姿条件](results/R940-an-interior-and-an-exterior-rolling-ball-intersect-on-the-connected-screw-and-return-surface-before-any-filling.md)。
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
