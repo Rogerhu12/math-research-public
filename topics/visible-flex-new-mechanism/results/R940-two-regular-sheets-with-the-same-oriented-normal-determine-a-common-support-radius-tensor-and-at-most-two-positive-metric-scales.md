@@ -164,3 +164,13 @@ For the same two fixed endpoint tensors and the same dyadic multiplier, the intr
 The physical inputs and the two-endpoint metric are those of the preceding certificate. Native calculation 48957734627 used [the fixed-metric driver](../scripts/r940_check_the_signed_total_curvature_and_pointwise_gauss_curvature_cap_of_the_actual_quintic_product_reference.py) and the weighted six-dimensional interval kernel. The saved signed flux and cell totals are in artifact 16610590840, SHA-256 `e0c1ba5795f2fd2db31a9cd315fccb84a901ecc14fb372a4cf737134baa78024`.
 
 Independent review of the Gaussian-curvature certificate checked the weighted Cauchy–Binet formula, the inverse effect of the constant multiplier on curvature and the sign of the global connection. On the test metric \(du^2+a(u)^2dv^2\) the same one-form gives \(-a'(u)dv\), hence \(K\,dA=-a''(u)du\wedge dv\). The review also checked forward and backward signs on all four cell edges, cancellation at the periodic seams, and the pure and mixed second differences of the cardinal controls. It covered the derivation and verifier source. The native run supplied the enclosure counts.
+
+## An exact physical deformation that preserves the paired Gram sum up to one common factor
+
+At material time nodes \(i\) and \(435-i\), stack the two actual three-dimensional positions as a vector in \(\mathbb R^6\). Choose integer triples \(a,b\) of Euclidean norm three and integers \(n,d\). Rotate the plane spanned by \((a/3,0)\) and \((0,b/3)\) through the angle \(2\arctan(d/n)\), keeping its orthogonal complement fixed. Its matrix has numerator \(L\) and denominator \(M=9(n^2+d^2)\). The identity \(L^TL=M^2I_6\) holds over the integers. Project \(L/2^{22}\) onto the two sets of three coordinates to get the two new physical states. The squared first fundamental forms satisfy exactly
+
+\[
+  G'_i+G'_{435-i}=(M/2^{22})^2(G_i+G_{435-i}).
+\]
+
+This yields a physical deformation with dyadic Cartesian control nets and a known endpoint sum. It preserves the original pair sum up to the stated factor separately at each knot. The fixed comparison tensor remains the original scaled pair of endpoint metrics. The projection gives no equality between different time pairs and prescribes no metric on the interpolating slabs. The raw projected controls determine those slabs, the new initial diameter, the rolling radius and the terminal displacement witnesses. [The paired-world calculation](../scripts/r940_mix_the_two_real_euclidean_components_of_each_opposite_time_pair_by_an_exact_scaled_orthogonal_transformation_and_check_the_whole_movie.py) implements these tests.
