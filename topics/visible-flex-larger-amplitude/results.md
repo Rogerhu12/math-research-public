@@ -125,3 +125,5 @@
 - [R2311](results/R2311-shared-wave-energies-coupled-to-physical-fields-across-time.md) 共同初能量及实物场在 13 钟联合逐点拟合为 2.476944 ppb，八钟训练后外推为 2.934376 ppb。
 
 - [R2315](results/R2315-finite-scale-gram-and-curvature-costs-of-actual-common-waves.md) 测得四片同相位实物，慢导校正在正曲率片令 30 ppb 初能余差降至 14.310 ppb，曲率仍达 3.06368。
+
+- [R2327](results/R2327-overlapping-common-waves-on-two-actual-periodic-annuli.md) 同一整环上两共相位波及和差项的实测余差随波宽改变，窄环初能各 1 ppb 时曲率仍达 3.90544。
