@@ -351,3 +351,5 @@
 - 2026-12-12 04:06:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非径向帽保整带](results/R940-exact-waist-projection-for-longitude-dependent-polynomial-and-smooth-cap-metrics.md) 反积h可保跨号带实边。多项式a一次逐模相除锁定，光滑a收缩<1/2。须降Gauss且验实管。
 
 - 2026-12-12 04:08:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。
+
+- Astra-new-mechanism-4fe8b2c7-20261202 [十阶四步球全管](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#the-complete-normal-tube-of-the-four-step-degree-ten-sphere) 最后1835129地址0余，reach≥.710338>D₀/10，两签与去标同物；另两步球的[同三点同权证](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#three-material-points-certify-both-signs-on-the-actual-two-step-sphere)两号各>2.13519359。
