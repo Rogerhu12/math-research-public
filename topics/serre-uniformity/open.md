@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared**](results/R2119-the-mixed-angular-test-on-every-supersingular-lift-modulo-p-squared.md) 已证明。在未分歧二次环上、特殊纤维 q 次 Frobenius 为 [−p] 时，两条共轭曲线的加权自配对之和除以 2pβ 后只取决于模 p² 同构类。逐项确定了 Witt 变形中各次 Frobenius，允许特殊自同构。
+
+这给出了几何同源轨上的函数。它的共同零点与真实曲线的关系还需借助整条同源轨或额外的局部限制。 从自配对恢复 Manin 边，推导其无平滑 Hecke 关系及 CM 迹。
+
 [**R2119-two-digits-of-the-short-equation-suffice-for-the-mixed-angular-test**](results/R2119-two-digits-of-the-short-equation-suffice-for-the-mixed-angular-test.md) 已证明。在有理好超奇异短模型上，任意 f_m 整指数乘积的加权自配对模 p² 已由模型模 p² 确定。变形的内部项由双重 Kronecker 关系消去，边界项由 Coleman 范数、首层 Miller 轨道与 Cartier 系数恒等式消去。
 
 二位精度结论尚未排除全部有理变形盘上的共同零点，仍需处理旋转方向与非好约化。 把二位精度推广到未分歧二次底域的 Frobenius 和，检验剩余角函数的 Hecke 交织。
