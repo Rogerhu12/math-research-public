@@ -1,0 +1,147 @@
+name: Certify the full-clock physical Cauchy circle through the three characteristic crossings
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-full-clock-cauchy-circle-across-three-true-characteristic-roots.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 290
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        part: [0,1,2,3,4,5]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: twelve-joint-source
+          run-id: 48892791780
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - name: Enclose the true Gaussian curvature sign and position on every material root
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > signed_gauss.py <<'GAUSS'
+          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
+          from pathlib import Path
+          import json,hashlib,sys
+          import numpy as np
+          import whole as H
+          def halve(w,M):
+              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
+              while len(w):
+                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
+                  d=w[1:]+w[:-1]
+                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
+              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
+          def matrices(w,depth):
+              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
+              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
+              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
+              return [m for v,m in ms]
+          def lo(x):return np.nextafter(x,-np.inf)
+          def hi(x):return np.nextafter(x,np.inf)
+          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
+          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
+          def prod(a,b):
+              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
+              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
+          def sq(a):
+              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
+          def dot(a,b):
+              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+          def cross(a,b):
+              l=[];h=[]
+              for i,j in ((1,2),(2,0),(0,1)):
+                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
+                  l.append(v[0]);h.append(v[1])
+              return np.stack(l,-1),np.stack(h,-1)
+          def radius_bounds(side_raw):
+              lower,upper=side_raw
+              X=(lower[...,0,:],upper[...,0,:]);V=(lower[...,1,:],upper[...,1,:]);W=(lower[...,2,:],upper[...,2,:])
+              V2=dot(V,V);assert np.min(V2[0])>0
+              n=cross(X,V);n2=dot(n,n);n2=(np.maximum(n2[0],.00269),n2[1])
+              vCross=cross(V,W);a2=dot(vCross,vCross)
+              # Explicit squares eliminate the interval product dependence whenever a coordinate crosses zero.
+              def normsq(a):
+                  c=sq(a);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+              n2=normsq(n);n2=(np.maximum(n2[0],.00269),n2[1]);a2=normsq(vCross);V2=normsq(V);assert V2[0].min()>0
+              vc=prod(prod(V2,V2),V2);signed=dot(vCross,n);num=sq(signed)
+              curve=(lo(a2[0]/vc[1]),hi(a2[1]/vc[0]))
+              geod=(lo(num[0]/hi(n2[1]*vc[1])),hi(num[1]/lo(n2[0]*vc[0])))
+              return curve,geod,V2
+          def run(part):
+              slab,level=divmod(part,2);ad=(5,7)[level];td=(5,7)[level]
+              x,y,U,V,wt,seam=H.loadbody();j=int(np.searchsorted(x,.25)-1);s=(.25-x[j])/(x[j+1]-x[j])
+              k=int(64*s);assert 0<=k<64 and 1e-7<64*s-k<1-1e-7
+              angles=H.angles(12);am=[matrices(z[0],ad) for z in angles];f,g=[np.vstack([v[1][i] for v in angles]) for i in range(2)]
+              with np.load('correction0.npz',allow_pickle=False) as d:cor=d['bounds']
+              def raw(st,ref):
+                  a,wr=H.finite_radial(x,U[st],j,0,V[st],seam);R=matrices(wr,6)[k];T=matrices(wt[st],td);nr=len(wr)
+                  if ref:T=[np.eye(26)[:1]]
+                  dw=2**ad
+                  ans=np.zeros((2,len(T),12*dw,3,3))
+                  cells=(1,2,5)
+                  for q in range(12):
+                      ar=np.empty((26,51,nr,3,3))
+                      for ax in range(3):
+                          for n,jet in enumerate(cells):
+                              tab=g if (ax==1)^(jet in (2,4)) else f
+                              ar[:,:,:,n,ax]=(a[:,:,jet,ax]@tab[51*q:51*(q+1)].T).transpose(0,2,1)
+                      assert np.max(abs(ar))<100 and np.min(wt[st])*np.min(angles[q][0])*min(wr)>1e-12
+                      box=np.einsum('ij,tqjab->tqiab',R,ar,optimize=True)
+                      left=box.min(axis=2);right=box.max(axis=2)
+                      for iq,Q in enumerate(am[q]):
+                          l=np.einsum('ij,tjab->tiab',Q,left,optimize=True).min(axis=1).reshape(26,9)
+                          h=np.einsum('ij,tjab->tiab',Q,right,optimize=True).max(axis=1).reshape(26,9)
+                          for it,M in enumerate(T):
+                              quarter=0 if ref else it//(2**(td-2))
+                              L=(M@l).min(axis=0).reshape(3,3)-1.8e-7;Hh=(M@h).max(axis=0).reshape(3,3)+1.8e-7
+                              ans[0,it,q*dw+iq]=lo(L+cor[0,4*st+quarter,j,q][[0,1,4]])
+                              ans[1,it,q*dw+iq]=hi(Hh+cor[1,4*st+quarter,j,q][[0,1,4]])
+                  return ans
+              base=raw(0,True);cur=raw(slab,False)
+              _,kg,_=radius_bounds(base);arc,_,speed=radius_bounds(cur)
+              # The global argument bound follows from degree-57 trigonometric Bernstein, |P|<1.792134,
+              # and the original shoulder singular-value floor .22777. Symmetries fix quadrant endpoints.
+              deltaq=1.6*103/.22777*(np.sqrt((1+7.401e-9)/(1-7.401e-9))-1)
+              assert deltaq<1.e-5 and deltaq<1/(12*2**ad)
+              m=arc[0];m=np.minimum(np.minimum(m,np.concatenate([m[:,:1],m[:,:-1]],axis=1)),np.concatenate([m[:,1:],m[:,-1:]],axis=1))
+              # gamma=L0/L_t implies gamma^-2 >= 1-eta.
+              price=lo(lo(m*(1-7.401e-9))-kg[1])
+              summary=dict(slab=slab,angular=12*2**ad,temporal=2**td,xcell=j,radial_child=k,half_angle_shift_upper=1.e-5,
+                positive=int(np.sum(price>0)),total=int(price.size),floor=float(price.min()),worst=list(map(int,np.unravel_index(np.argmin(price),price.shape))),
+                vmin=float(lo(np.sqrt(speed[0])).min()),vmax=float(hi(np.sqrt(speed[1])).max()))
+              path=Path('full-circle-cauchy-%d.npz'%part);np.savez_compressed(path,margin=price,curve_low=m,reference_geodesic_upper=kg[1],summary=json.dumps(summary,separators=(',',':')))
+              print('FULL_CIRCLE_CAUCHY',part,json.dumps(summary,separators=(',',':')),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          GAUSS
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
+          python -u signed_gauss.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2603-true-cauchy-circle-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/full-circle-cauchy-*.npz
