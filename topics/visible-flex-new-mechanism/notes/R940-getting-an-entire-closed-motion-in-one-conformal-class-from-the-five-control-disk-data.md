@@ -283,3 +283,22 @@ On the common union grid, with 352 angular divisions and twenty radial sites per
 Thus the first enlarged fit has a focal miss at the intermediate pose. The second has a peak regression at the outer pose. Keeping the first output at 0 and the second at 9 gives $22.32678$ ppm combined, maximum sampled focal ratio below $.99525$ on those two poses, and sampled initial radius below $1.492947$. This selection needs no change of comparison metric or reoptimization. It has not been interval verified. In the stored solver the first iteration of each price group assigns the finite-difference diagnostic to the same local name as the quadratic trial vector. None of these eight first iterations accepted that alternate trial, as recorded by the curved flags. The recorded physical evaluations still use the actual saved fields. Subsequent uses should keep the diagnostic in a separate scalar.
 
 The first attempt at the **different** seventeen-cubic checker, run 48956500470, terminated at the input assertion before spatial checks because the unused auxiliary row slots were counted as odd modes in the parameters. The actual packed positions omit them by reflection. The replacement uses zero such slots.
+
+## High powers of the two spectral tails at fixed middle metric
+
+**Numerical evidence.** The three inherited fields use the preceding 84-sector output local-0.npz, and the initial 27-mode file stays unchanged. Run [this fourth-level solve](https://github.com/Rogerhu12/math-research-public/blob/4def0a6554a7ce54768353489a10ceefe99ff9e2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4def0a6554a7ce54768353489a10ceefe99ff9e2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48956051939, archive 16609413820 SHA-256 0951fb02322731ee2395d47a03e3b19d59f7ba3bf8d36e240d0dd92eb19017ee, local-0.npz SHA-256 343b0fbeeb37220b19e77c6acbd4b4251474648a5dcd38ec83ae44446023138d. At either extreme use the excess $z$ over its prescribed threshold $t$, and
+$$
+ y=(z+\sqrt{z^2+(.038t)^2})/2,\qquad
+ r=(1+2e^{-v/.022})\,s\,y(.09+(y/t)^2).
+$$
+The normal equations use the derivative of this same residual. All central increments are zero. The last field has 120 angular spans per quadrant and 89 meridional spans. With 487 angular subdivisions the independent check gives 694912 sites per representative octant.
+
+| fixed middle as metric | initial peak (ppm) | intermediate peak (ppm) |
+|---|---:|---:|
+| input on the same sites | 7.149734 | 7.390897 |
+| last group step 4 | 5.590748 | 6.336823 |
+| saved final arrays | 6.667863 | 6.066880 |
+
+The last peaks are at $(v,\phi)=(.01727508,1.54176724)$ and $(.012352,.03225454)$, both off the waist. The largest sampled focal ratio is .99176514, the initial radius peak is 1.49301817 rounded up and the marked waist difference is .89645109 rounded down. Only the last row is saved as a new file. The improvement between input and output remains limited and the peak does not decrease at every iteration.
+
+A comparison with a moving reference used [one 108-sector field after the original two fields](https://github.com/Rogerhu12/math-research-public/blob/51d41141f3775662b706be982f463f5091466451/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/51d41141f3775662b706be982f463f5091466451/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48951353437, archive 16609429753 SHA-256 c37287e3718ecc47fa2a3940ba6556ada148c7abf3b868b9caec0a2e7d583aeb, local-0.npz SHA-256 efecdc0f8861cb28d692527a7303d20e571719f4778bab3b61f2e10d2ab5f917. With 589536 sites the initial/intermediate peaks go from 8.478282/7.795663 to 6.145882/7.612951 ppm. The intermediate maximum is at the waist at angle .019017. The largest focal ratio is .988108, and the waist mark difference is .89643948. This calculation has its own center. Neither calculation establishes the continuous material bounds by sampling or deals with all intervening times.
