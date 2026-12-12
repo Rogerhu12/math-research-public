@@ -80,7 +80,13 @@ def main():
              diameter_chords=[cal.lower(z) for z in chord],audits=[])
     print('DIRECTED FIFTH WORLD SIX TRUE MARKS BOTH RIGID SIGNS',json.dumps(rep),flush=True)
     for level in cfg['levels']:
-        D,rec=core.exactly_cover(base[0],stages[0],level,cfg['direction_net'],R0)
+        final_map,scale,parallel=stages[0][-1]
+        raw_stages=stages[0][:-1]+[(final_map,arb(1),arb(0))]
+        Draw,rec=core.exactly_cover(base[0],raw_stages,level,cfg['direction_net'],R0)
+        D=scale*(Draw+2*abs(parallel))
+        rec['raw_final_gaussian_diameter_upper']=cal.upper(Draw)
+        rec['diameter_upper']=cal.upper(D)
+        rec['outer_parallel_position_allowance']=cal.upper(scale*2*abs(parallel))
         rec['unmarked_lower']=cal.lower((chord[1]-D)/2);rec['signed_margins']=[cal.lower(a-3*D/10) for a in amps]
         rep['audits'].append(rec)
         (out/'directed-all-nine-tree-fifth-world-diameter-and-six-true-material-witnesses.json').write_text(json.dumps(rep,indent=2)+'\n')
