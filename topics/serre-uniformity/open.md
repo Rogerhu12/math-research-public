@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field**](results/R2119-thirty-six-individual-finite-theta-null-masses-over-the-original-bitangent-field.md) 已证明。整 j 时每个保留的极化都有 36 个独立计量的偶 theta 常数值，定义在同一个次数 ≤12 的原双切域内。取十六次幂并除去椭圆判别式平方后，每个数的有限正赋值总量为 2H+O(H/r+log p)，分母只含有界二次幂。奇数好特征处四类几何纤维分别有 0、1、6、9 个消失。用乘子线丛的四次平凡化降到单个特征的定义域。
+
+这些都是带重数的估计，可能集中于少数地方，需排除可分解、二进和 p 处同时承担大部分质量。非整点无穷处接近内部零因子时还需不同下界。 对 36 类一起使用实际惯性和 Frobenius 置换。强制一批质量在 Cartan 分歧以外，分析可分解特殊纤维对应的短自同态。
+
 [**R2119-the-total-saturation-index-and-a-uniform-depth-for-the-contact-class-group-quotients**](results/R2119-the-total-saturation-index-and-a-uniform-depth-for-the-contact-class-group-quotients.md) 已证明。m=p^{1/2+o(1)} 个独立垂直接触点在各自有理扭曲中饱和的 Smith 指数 b_i 满足平均值 ≤1/2+(1/4)log_p(m(m+s+1))+O((1+log_p(s+1))/√log p)，s 为极点数。在 s≤p^{4k−5/2−ε} 时，第 k 层已强制 p^{1/2−o(1)} 个非零类群方向，k 固定。对任意 s 给出过渡深度。
 
 极点数增大使保证有效的层数增长，类群的共同基域和二次扩张也随之变化。尚无能够排除这些指定增长率的上界。 分析每个极化必须承担的坏约化总量。用有理奇 theta 除子的接触平方类和超椭圆退化条件定位相对分歧。
