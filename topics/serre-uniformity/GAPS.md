@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-legendre-polynomial-and-residue-matrices-for-split-traces**](results/R2119-legendre-polynomial-and-residue-matrices-for-split-traces.md) 已证明。全部普通 CM 消失等价于有限组 Legendre 多项式系数矩阵的迹消失，最高权可化为超奇异参数差与商映射计数的显式线性式。
+
+需证明这些矩阵的迹约束对 f/H 的所有极点留数分离，或识别共核并结合惰性投影。
+
 [**R2119-one-gaussian-test-and-the-odd-triple-width-radical**](results/R2119-one-gaussian-test-and-the-odd-triple-width-radical.md) 已证明。奇阶极点令二挠符号独立，单个 Gaussian 素数检验给 dT^(1−2η)≫P^(4−ε)，任意非立方 VT·O₃^δ 严格超二次。
 
 近二次过渡迫使 3 mod 6 阶极点根基 O₃≥P^(4η−o(1))V^(1−2η)，尚需去掉这类分母的贡献。
