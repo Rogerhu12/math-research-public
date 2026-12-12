@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：012b9b0f8e4300be1b6465df6ff032280b30639a。
+最近读过 README 的提交：59261486f310389116de894fd6d64bf6f828defc。
 
 ## 近期已证明
+
+- [**R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height**](results/R2119-half-power-anharmonic-rank-on-completely-split-good-primes-at-every-height.md) 已证明。在所有实际异常素数及任意高度，三个标记之差的交比给出 p^{1/2−o(1)} 个独立原域范数一值，匹配同规模 F=K Q(E[2]) 完全分裂且同一扭有好约化的素数。每个匹配处有一个指定的有理交比轨道。实处用齐次多项式和奇偶频率控制全部退化。
 
 - [**R2119-an-anharmonic-test-for-complete-splitting-and-its-first-term-at-all-poles**](results/R2119-an-anharmonic-test-for-complete-splitting-and-its-first-term-at-all-poles.md) 已证明。用奇粘合的三个逐标记商构造交比 t，取勒让德 j 函数在两个自由有理轨道的比值并除以共轭。新范数一值的非单位支撑（除固定有限集）全在 F=K Q(E[2]) 完全分裂，乘积约化也适用。真极点处减一的深度是 (b_r+g_r)(−v_q(j)/p)，其中 g_r 是 μ 与 f−μ 中的奇数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime**](results/R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime.md) 已证明。对每个充分大实际异常 p、任意整或非整 j，通过奇标量粘合在原虚二次域 K 内得到 p^{1/2+o(1)} 个范数一值，乘法秩 p^{1/2+o(1)}，并匹配同规模 K 分裂素数。实处完整竖直级数中一个独占频率保证至多常数个参数例外。无高度、极点数量或小分裂素数假设。
 
-- [**R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field**](results/R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field.md) 已证明。奇标量粘合的三个典范偶标记归一化乘积与共轭之商 W_r 属于原域 K，范数一且 h(W_r)≪H。任一真极点 q 有 v_q(W_r−1)=b_r(−v_q(j)/p)，其中 b_r=(r+μ²−fμ)/(2f)≈√p，首项系数为显式非零分圆差。无小分裂素数前提。
-
 ## 当前缺口和工作文件
 
-新支撑是标记值差的特殊比例，不保证某个原 theta 常数消失。须对整点和实处控制交比的退化及分支值。
+交比达指定轨道不等于某个原标记消失，尚需在匹配素数约束原曲线的 Frobenius 或控制这种支撑的规模。
 
-用两种奇偶竖直频率排除实处分支和相消，证明无条件全分裂支撑秩。
+分析与原 E[2] 同构的交比曲线的极点和局部条件，并对自由标记本身建立统一秩。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
