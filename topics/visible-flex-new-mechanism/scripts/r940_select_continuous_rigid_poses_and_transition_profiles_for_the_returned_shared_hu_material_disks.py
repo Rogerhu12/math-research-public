@@ -84,6 +84,66 @@ def new_world(z, templates, stored, gain, t):
     return Y
 
 
+
+def clip(vertices, A, b):
+    if not len(vertices):return vertices
+    out=[];p=vertices[-1];v=float(A@p+b)
+    for q in vertices:
+        w=float(A@q+b)
+        if (v<0.)!=(w<0.):out.append((w*p-v*q)/(w-v))
+        if w>=0.:out.append(q)
+        p=q;v=w
+    return np.asarray(out)
+
+
+def angular_rows(ring, angles):
+    nu=ring.shape[1]
+    f=np.fft.rfftfreq(nu)*nu
+    w=np.exp(1j*angles[:,None]*f)/nu
+    w[:,1:]*=2
+    if nu%2==0:w[:,-1]*=.5
+    return np.einsum('af,jfk->jak',w,np.fft.rfft(ring,axis=1)).real
+
+
+def support_budget(position, rr, nu, tags, cap, flag):
+    z=position.reshape(6,len(rr),nu,3);out=[]
+    for r,a,h,k,phase,_ in tags:
+        best={'area':0.};i=int(np.argmin(abs(rr-r)));ip=int(round(nu*phase))%nu
+        origin=z[0,i,ip];tangent=z[1,i,ip];normal=flag*np.cross(tangent,z[2,i,ip]);normal/=np.linalg.norm(normal)
+        e1=tangent/np.linalg.norm(tangent);frame=np.stack((e1,np.cross(normal,e1),normal))
+        for width in (.20,.275,.35):
+            # Exact parameter part of the plateau test, then a sampled chord-part test.
+            if width**2+2*(1-np.cos(width*k))/k**2>.25:continue
+            sample=np.flatnonzero(abs(rr-r)<=width*h+2.e-13)
+            if len(sample)<3 or rr[sample[0]]>=r or rr[sample[-1]]<=r:continue
+            angles=a+np.linspace(-width*k,width*k,21)
+            jets=np.stack([angular_rows(z[:,j],angles) for j in sample],axis=1)
+            X=jets[0]-origin
+            max_dist=np.linalg.norm(X,axis=2).max()
+            if max_dist>=.49*cap:continue
+            N=flag*np.cross(jets[1],jets[2]);N/=np.linalg.norm(N,axis=2)[:,:,None]
+            edges=np.concatenate((X[0],X[-1],X[1:-1,0],X[1:-1,-1]))@frame.T
+            normals=N.reshape(-1,3)@frame.T
+            if min(edges[:,2])<=0. or min(normals[:,2])<=0.:continue
+            # Each row tests the full direction polygon. Between-station support margins
+            # need a separate interval enclosure before this candidate area is a bound.
+            limit=.48
+            poly=np.array([[-limit,-limit],[limit,-limit],[limit,limit],[-limit,limit]])
+            for B in (edges,normals):
+                for row in B:
+                    poly=clip(poly,row[:2],row[2]); 
+                    if len(poly)<3:break
+                if len(poly)<3:break
+            if len(poly)<3:continue
+            v=np.column_stack((poly,np.ones(len(poly))));v/=np.linalg.norm(v,axis=1)[:,None];u=np.roll(v,-1,axis=0)
+            area=float(np.sum(2*np.arctan2(np.cross(v,u)[:,2],1+v[:,2]+u[:,2]+np.sum(v*u,axis=1))))
+            if area>best['area']:
+                best=dict(area=area,radial=[float(rr[sample[0]]),float(rr[sample[-1]])],angular_half=width*k,
+                          smallest_boundary_dot=float(np.min(edges[:,2])),minimum_normal_dot=float(np.min(normals[:,2])),
+                          max_chord=float(max_dist),direction_polygon=poly.tolist())
+        out.append(best)
+    return out
+
 def run(c,parent,make,geometry,rs):
     name='shared-true-open-hu-material-disks-with-a-released-induced-initial-metric.json'
     previous=json.loads(next(parent.rglob(name)).read_text())
@@ -133,6 +193,12 @@ def run(c,parent,make,geometry,rs):
             m=disks.measures(Y,ref,rr,192,rad,flag,t==1.);m.update(t=float(t),core_gram=err);row.append(m)
         hist['independent'].append(dict(gain=gain,sections=row));save()
         print('INDEPENDENT HU CAP WITH TRUE ROTATING PATCHES AND A RECORDED INITIAL GRAM',gain,{k:max(q[k] for q in row) for k in ('gram','focal','ordinary','opposite','rim','forced','core_gram')},row[0]['positive_area'],row[-1]['signed'],flush=True)
+
+    sample=np.unique(np.r_[rs,centers,extra,np.concatenate([p[0]+p[2]*np.linspace(-.35,.35,11) for p in tags])])
+    data,rr=world(197,192,sample,[0.,1.])
+    coverage=support_budget(data[1.],rr,192,tags,cap,flag)
+    hist['sampled_material_contributions']=coverage;save()
+    print('SAMPLED AVAILABLE POSITIVE GAUSS AREA ON DISJOINT RIGID CORES',sum(q['area'] for q in coverage),[q['area'] for q in coverage],flush=True)
 
 
 if __name__=='__main__':
