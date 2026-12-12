@@ -42,9 +42,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[原两步、四步厚球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)严过全管双宏，两步原两标内距迫误>.11772。[三标两层与三层实物](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层同标且达题管时误>.00249。再修焦的三层真D₀<7.195074、双签>2.166284、去标>.160158，整时桥严管>.0429077；原三标1–3反向内距迫误>.251838，需换真实三标与世界形状。
+[四层闭球九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)，末相真实六标两号>2.46153834/2.47243470、D₀<7.363550，去标>.07568825。其整时线性归一桥已证管>.02888726；所需.1D₀全管尚欠。第五层另用九棵整域测距树联改物形五步，25钟独谱[.15192,3.63715]、距场差4.438093、采样焦.999840。
 
-[闭球测度压力及两连接显式修正](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)给球面全钟线性对偶及简单退秩处的局部右逆。精确厚带的应力矩已可控，仍须闭帽响应、二次余与固定精化。[全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[真厚两步球的固定二标](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#two-original-marks-suffice-for-both-rigid-signs)迫共同误>.11772；三层物换标后的反向内距迫误>.251838。[全钟测度压力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)已控厚带矩，尚须真闭帽响应、全域度量和固定精化。[全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
