@@ -403,3 +403,5 @@
 - 2026-12-12 00:34:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三面镜的精确对齐与异像](results/R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md) 变号腰同样可用。五姿末件轴向弦差二阶>16.8，腰内标点严格增强。限流与环境重置后恢复双仓工作。 改用整轴极值重算真正标幅。
 
 - 2026-12-12 00:41:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿态高模实盘](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#an-exact-lift-of-the-five-positions-before-adding-new-physical-waves) 4613→8653维，末独谱.00039133、焦.98589，非固定g收敛；改用腰内标记。 校正实盘入口的父系数据及频率参数。
+
+- 2026-12-12 00:42:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定五姿中心相向续解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#opposite-continuations-at-a-fixed-middle-metric) 同首谐的两处相遇仍差.1113/.0378，过渡独谱.06696、焦1.140。改行相邻时间联解。 实盘计算入口用四路独立推进及全段复价。
