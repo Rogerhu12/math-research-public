@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2621（The actual odd single inert trace is a unit times the entire Pfaffian vector）**。任一 $q\equiv-1\bmod120p^m$ 检测 $Q$，整范数商上的原单惯性迹恰是最小横截矩阵有符号次大 Pfaffian 向量的单位倍，含所有零分支，不假设原点行或角色非零。加入独立分裂切轴后，通用交替矩阵模剩余的核由 Pfaffian 向量生成，双惯性商在余轴的精确最低次证明乘子为单位。故真迹每个分支非零恰当该处核秩一，任意商上的坐标理想亦相同。[完整证明](results/R2621-the-actual-odd-single-inert-trace-is-a-unit-times-the-entire-pfaffian-vector.md)。
+
 - **R2620（One fixed nonzero quadratic trace of the complete old kernel at both study types）**。同一固定 $M,T,2T$ 和原旧核的完整二次迹 $D\in\sqrt{-3}\mathbf Q^\times$，在普通和惯性各一正密度由真实有理源的素于 $p$ 倍实现。$4D$ 的极化给有限个本处 Frobenius 中心带号积，深度 $e>d$ 阶恰 $p^{e-d}$。仍是非平辅助角色互逆收缩。[完整证明](results/R2620-one-fixed-nonzero-quadratic-trace-of-the-complete-old-kernel-at-both-study-types.md)。
 
 - **R2619（Seventh powers of Robert units and independent supersingular reduction tests for the original first wild orbits）**。原第一野中心消失迫使所有指定角向 Robert 单位差在真单位群为 $\ell$ 次幂，可取 $\ell=7$。对惯性 $t\equiv-1\bmod\ell$，同一二次剩余域检验全零精确相对密度 $\ell^{-r_p}$，各固定有限研究窗独立。$r_p$ 为无类群角分量剩余度总和，正即原第一层非零。[完整证明](results/R2619-seventh-powers-of-robert-units-and-independent-supersingular-reduction-tests-for-the-original-first-wild-orbits.md)。
