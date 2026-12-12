@@ -63,3 +63,5 @@
 - [R2538](results/R2538-coupling-the-periodic-waist-traces-and-the-outer-position-on-the-closed-sphere.md) 腰线自由模与外侧真实位置同解，最细早钟约 2.5343 ppb，t=.75 接回后 .9081 ppb，未获全局达标。
 
 - [R2527](results/R2527-all-directions-have-at-most-second-order-time-contact-throughout-the-movie.md) 指定材料片全时全方向的时间零点重数至多二，607 个时间盒无未决，局部空间增益提高到 1/8。
+
+- [R2505](results/R2505-certified-noncharacteristic-saddle-annulus-through-the-material-circle-x-1-354.md) 原面全时全角 .266872–1.521047 严格负曲率且整圆非特征，腰侧和外侧有正曲率反例。
