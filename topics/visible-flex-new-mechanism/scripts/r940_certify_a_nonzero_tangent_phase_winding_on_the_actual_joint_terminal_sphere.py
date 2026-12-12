@@ -24,7 +24,7 @@ class Winding(reg.Price):
         return [reg.dot(e1,plus),reg.dot(e2,plus)],reg.norm(plus),reg.norm(minus)
 
 def prove(field,pieces,depth,goal):
-    verts=[];sides=[];rat=[];maxdepth=0;unit=2**38
+    verts=[];sides=[];rat=[];margins=[];maxdepth=0;unit=2**38
     def panel(l,h,n):
         nonlocal maxdepth
         try:
@@ -38,7 +38,7 @@ def prove(field,pieces,depth,goal):
         if not accept:raise ArithmeticError("unresolved half-plane or requested ratio")
         at=field.pair(l)[0];vertex=[round(float(q.mid())*unit) for q in at]
         assert vertex[j]*sign>0
-        verts.append(vertex);sides.append((j,sign));rat.append(r);maxdepth=max(maxdepth,depth-n)
+        verts.append(vertex);sides.append((j,sign));rat.append(r);margins.append((a.lower()-arb(1)/1000000*b.upper())/2);maxdepth=max(maxdepth,depth-n)
     for i in range(pieces):panel(2*arb.pi()*i/pieces,2*arb.pi()*(i+1)/pieces,depth)
     wind=0
     for i,((x,y),(k,s)) in enumerate(zip(verts,sides)):
@@ -46,7 +46,7 @@ def prove(field,pieces,depth,goal):
         det=x*vy-y*vx
         if y<=0<vy and det>0:wind+=1
         if vy<=0<y and det<0:wind-=1
-    return dict(winding=wind,leaves=len(verts),min_ratio_lower=str(min(rat).lower()),deepest=maxdepth,vertices=verts,sides=sides)
+    return dict(winding=wind,leaves=len(verts),min_ratio_lower=str(min(rat).lower()),one_ppm_normal_jet_change_lower=str(min(margins).lower()),deepest=maxdepth,vertices=verts,sides=sides)
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True);ctx.prec=160
     get=lambda f:np.load(next(root.rglob(f)))
