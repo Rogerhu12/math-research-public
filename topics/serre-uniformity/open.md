@@ -1,80 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-all-negative-rational-torsion-on-the-one-line-curve-away-from-six-p**](results/R2119-all-negative-rational-torsion-on-the-one-line-curve-away-from-six-p.md) 已证明。单线 Jacobian 负号全部有理挠在 6p 外恰为已知 D、Z 两个尖点因子，且均属对偶新核，含剩余特征 r。把除去 J₀(r) 后的类提升，(t−1)e_U 消去提升歧义并给出迹零 Borel 类。
+[**R2119-every-odd-prime-power-principal-system-in-each-deep-primitive-layer**](results/R2119-every-odd-prime-power-principal-system-in-each-deep-primitive-layer.md) 已证明。对每个奇 s^v∥p−1，实际满辅助除法塔每一深层必出现全部惯性阶 s^j（1≤j≤v）的主系列特征零本征形式，无一遗漏。惯性迹减二的行列式长度与菱形覆盖给出的维数恰相等，含 s=3 顶层分歧。
 
-剩余特征 p 下 Z 有额外 p 因子，对偶新核的负号还有无其他 p 挠尚须控制。 继续检查 r 处环面及其在满射影基上的表示，结合实际除法塔被强制的本征因子。
-
-[**R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources**](results/R2119-quarter-power-separation-simultaneously-from-all-rational-supersingular-sources.md) 已证明。同时允许任意多个不同有理超奇异约化点，原有理 Jacobian 的自由秩下界提高到 ≫_ε k p^{1/4−ε}/log p。若要求每个起点同一整段素数均可用（留一素数），可取指数 1/6−ε。用 Frobenius 反交换格从碰撞同源恢复源核。
-
-仍不能分辨 p 处同一超奇异分量内的有理点，也未限制可能提供这些自由点的全部有理本征因子。 比较除法塔强制的全部特征零本征因子与原有理迹所支持的那部分。
-
-[**R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set**](results/R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set.md) 已证明。固定 k 个不同超奇异约化的有理点，同时独立的有理 Hecke 迹素数个数提高到 ≫_k √p/log²p，且包含 k−1 个点差；Hom 四元格最短二平面内用二次型表示数，平面外用三阶 Gram 行列式整除 p。
-
-k 依赖尚不能用于全体有理超奇异点，尤其是 k 随 p 增长时。所得秩尚小于环境维数。 把碰撞同源与 Frobenius 共轭合成，计数反交换二元格中偏离最短直线的向量，消去起点数损失。
-
-[**R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer**](results/R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer.md) 已证明。实际非 CM 点的每个满辅助 r≥5 的深层循环除法靶点差，自由 Hecke 作用整满射到全分量商作用，含全部剩余素级次数系统以外的系统。每层在一条 rⁿ 线定义域中贡献秩至少 g(X₀(p))，r=13 对所有充分大实际 p 可用。
-
-分量商只看见模 p−1 的特征。需确定这些同余迫使哪些指定的特征零本征形式实际出现，及其算术后果。 按 p 处惯性迹多项式分离每个素数幂阶，比较强制维数和相应菱形覆盖的全部微分维数。
-
-[**R2119-the-integral-good-hecke-image-on-the-full-component-quotient**](results/R2119-the-integral-good-hecke-image-on-the-full-component-quotient.md) 已证明。记 g₀=g(X₀(p))。全分量商 C_p 的好 Hecke 像作为加法群恰为 (Z/(p−1))^{g₀−1} 加 Z/gcd(12,p−1)，模 2 维数为 g₀。用满 p 基上展开的横截变换排除只支持 p 倍数的剩余尖点形式，含特征 2、3。
-
-素级分量商的 Hecke 像还要从实际自由点中实现，并须限制所有可能的 p² 级特征零提升。 在分层的实际辅助幂次除法点上实现全分量商，再按惯性迹分离提升的每种阶。
-
-[**R2119-the-full-supersingular-relation-for-tame-isogeny-targets**](results/R2119-the-full-supersingular-relation-for-tame-isogeny-targets.md) 已证明。原曲线上实际点的任意素于 p 的同源靶点差，在同一 p 处专化得到 B⁰ 模 p−1 再除以 (12/w_x) 的 Hecke 映射。由正则模型各链解出精确关系，适用于分歧的单个靶点，不乘局部次数，模 2 给出整个 B⁰/2 作为分量目标。
-
-单层能否覆盖全部分量取决于该层同源路径终点的生成性。单个有理点的有理 Hecke 轨道未必覆盖。 对辅助素数幂塔每层的同父子群差证明整生成，并把分量 Hecke 像提升到该层实际自由支撑。
-
-[**R2119-no-new-torsion-in-any-full-projective-auxiliary-tower**](results/R2119-no-new-torsion-in-any-full-projective-auxiliary-tower.md) 已证明。任意满射影辅助素数 r≥5 的全部幂次射影域之合成上，原 Jacobian 无任何新增挠点。对任一满足好素数 Eichler–Shimura 关系的有理模 Jacobian 或商，挠点至多降到行列式二次域合成。用行列式一的对合与幺幂元分别处理奇部与二部。
-
-退化到多二次域之后，坏约化辅助素数上的扭曲挠点仍可能存在；原 Jacobian 已无这一损失。 将无新增挠点与 p 处正则模型结合，对实际除法塔每个深层的自由 Hecke 支持做整体下界。
-
-[**R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six**](results/R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six.md) 已证明。整个单线 Jacobian 的正号有理挠在 6 外恰为 D₊ 生成的循环群。两处满基上的变换与尖点首项比较给出 Borel 空间维数上界，无需预设 U_r 本征值。
-
-负号还要处理来自 X₀(r) 的挠以及 r、p 处的坏约化。正号挠本身不控制正号有理自由秩。 比较负号除去 X₀(r) 后的代表与其在满射影基上的差，并把短同源分离用于实际除法塔。
-
-[**R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p**](results/R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p.md) 已证明。任意辅助 r≥5、r≠p，正号 r-new 的 r 与 rp² 权二新形式均无剩余特征 p 的次数系统。由中间尖点严格分母界和 Hasse 除法推得；从而对偶新核正号在 6 外全部有理挠阶恰为 gcd(e,r+1)′。
-
-含 r-old 的正号整体还需控制可能的非循环扩张，不能直接把新旧两部阶相乘。 在两个满射影基上联用横截变换，省去 U_r 本征假设。
-
-[**R2119-exact-positive-dual-new-torsion-away-from-six-p**](results/R2119-exact-positive-dual-new-torsion-away-from-six-p.md) 已证明。所有辅助素数 r≥5、r≠p 的对偶新核正号有理挠除 6p 外恰由 D_b 生成，阶为 gcd((p−1)/2,r+1) 去 6 部。把惯性迹关系搬到满射影基上的对数微分，经 (t−1)e_U 单射到 Borel 不变微分；r 部用两分支模型排除。
-
-剩余特征 p 的正号挠不能由 p 处异特征惯性迹约束排除。 在 rp² 到 r 的迹上控制中间尖点分母，排除剩余特征 p 的正号次数特征。
-
-[**R2119-exact-rational-cusp-images-and-rational-polarization-kernels**](results/R2119-exact-rational-cusp-images-and-rational-polarization-kernels.md) 已证明。以原曲线全部有理挠与退化注入计算单线新商两号的有理尖点像。负号 D、Z 投影独立且阶 e′/m、n′，正号阶 m₊/m。对偶新核到新商极化在有理点上两号核分别恰为 m、gcd(m,r+1) 阶。
-
-此处只确定有理尖点类的像和极化有理核，不能断言新商每个有理挠类都有有理尖点提升。 计算对偶新核以及整个单线 Jacobian 的正号有理挠，分开处理剩余特征 p、r。
-
-[**R2119-independent-rational-hecke-traces-at-every-large-level**](results/R2119-independent-rational-hecke-traces-at-every-large-level.md) 已证明。任取原正规化子曲线上 k 个在 p 处超奇异 j 两两不同的有理点，其 k−1 个点差与各点全部短素数 Hecke 度零迹（留两素数）在有理自由群里同时独立，秩至少 ≫ k p^{1/8}/log p。由正则模型非特殊链交数直接读出模 p−1 的系数差，不要求 Merel 公因子非平凡。
-
-这给出全体充分大 p 上的自由秩下界，但未限制由同一超奇异点提升的非 CM 点与 CM 点之差，也未给出冲突的秩上界。 提高一个固定起点和全体有理起点的分离尺度，研究这些迹在分解因子上的支持与 CM 子群的交。
-
-[**R2119-simultaneous-separation-from-all-rational-supersingular-vertices**](results/R2119-simultaneous-separation-from-all-rational-supersingular-vertices.md) 已证明。每个有理超奇异起点 x，固定 ℓ=101 或 103，每个 q 在 cp^{1/8} 到两倍之间，有一个终点在 T_{ℓq}[x] 中系数恰为 w_x，且在任一别的有理起点或别的 1、ℓ、q′、ℓq′ 级均无贡献。将跨起点碰撞同源与 Frobenius 共轭比较，迫使小自同态交换。
-
-把超奇异点同时分离传到原有理点自由 Hecke 轨道，不经 Merel 非平凡假设。 从已发表的极小正则模型直接提取不同普通权分支之间的分量群读数。
-
-[**R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion**](results/R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion.md) 已证明。3 主部指数和循环性也准确落到有理尖点子群，故原 J_ns⁺(p) 的全部奇数阶有理扭点均来自尖点。由权二 Hasse 不变量和相反留数排除最高一层，降一层后在 étale 钻石覆盖上控制指数，并在特征三处理野分歧稳定子。
-
-需控制实际有理点与 CM 迹对应的自由点的局部 Kummer 值及相遇强制的整除性。 在同一射影直线分裂域内比较不同目标的 Kummer 映射及有理扭点消去。
-
-[**R2119-pairing-arbitrary-local-points-on-the-original-normalizer**](results/R2119-pairing-arbitrary-local-points-on-the-original-normalizer.md) 已证明。任意两个 X_ns⁺(p)(Q_p) 点之差的普通 Kummer 配对为 p^{−3log(Φ₁/Φ₂)} 模 m 次幂。无特征零同源和原域好约化要求。利用 p 级惯性排除形变参数赋值小于一，再在闭圆盘上比较。全局有理点对给出所有相遇素数上的幂剩余条件。
-
-统一排除满足全部相遇素数条件的非 CM 原点，并在 m=1 时寻找不消失的辅助正负号约束。 把比较扩至 CM 迹并用有理扭点自配对控制非 CM 差的全部特征零支撑。
-
-[**R2119-the-rational-cusp-invariants-including-two-and-three**](results/R2119-the-rational-cusp-invariants-including-two-and-three.md) 已证明。计入 2、3 后原曲线的几何尖点子群有理不动部分仍为循环群，精确阶 gcd(e/d,dθ′(1))，d=12/gcd(12,p+1)，θ 为 Carlucci 元。由主除子模的余不变量及分母精确阶得到。
-
-还需确定 2、3 部的尖点不动群和全体有理扭点是否相等。 先处理 3 处的椭圆稳定子和钻石覆盖的分歧修正，并比较非 CM 实际点和 CM 提升。
-
-[**R2119-no-residual-eisenstein-system-in-characteristic-p-at-level-p-squared**](results/R2119-no-residual-eisenstein-system-in-characteristic-p-at-level-p-squared.md) 已证明。对每个 p≥5，权二平凡特征 p² 新形式不存在模 p 迹 T_q≡1+q 的系统。控制中间尖点的严格分母，再以低于 Hasse 滤过的权作一级迹。故 p>37 时原 Jacobian 的全部素于六有理扭点恰为阶 m 的有理尖点循环群。
-
-尚须从局部 Kummer 检测中区别全局非 CM 原点，尤其 m=1 时没有这项扭点。 考察无特征零同源关系的超奇异原点与 CM 提升之差，并在辅助正号层继续比较。
-
-[**R2119-the-kummer-self-pairing-of-the-rational-cusp-generator**](results/R2119-the-kummer-self-pairing-of-the-rational-cusp-generator.md) 已证明。有理尖点生成元 Q 的 Kummer 自配对在 p 的赋值模 m 恰为 −6B(e/m)∑i²l_i，其中 l_i 是除法单位的各尖点阶。故在 J(Q) 整体去扭后可保留的最大检测模数为 m₀=gcd(m,(e/m)∑i²l_i)，且仍满射。对任意奇偶 e 用首项和驯分歧显式下降。
-
-将二次矩与超奇异分量群上的自配对比较，并控制非 CM 原点与有理 CM 一次除子的差。 研究整条同源轨道的差在 p 分量群中的支撑以及扭点配对的非退化条件。
-
-[**R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal**](results/R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal.md) 已证明。在原 J_ns⁺(p) 上，素于 6p 的全部有理扭点恰等于有理尖点子群的相应部分，为阶 m 的循环群。以模 s 的 Cartier 不动微分、Steinberg 单子模及双陪集上的二阶差分控制生成元个数。排除 s | p+1 的奇阶超尖表示。
-
-需控制有理尖点生成元在自身 Kummer 配对中的值，以判定同源迹差族经自由商下降的损失。 计算尖点前导项给出的配对并分离好 Hecke 迹的有理扭点关系。
+这是实际的大扩域自由秩约束，原有理点轨道一般只给出分量商的一部分。还需将原有理输入与指定因子联系或证明扩域秩障碍。 处理二幂惯性特征并对原有理点和任意多个有理约化点量化各个惯性阶必需的维数。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -193,3 +121,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-effective-orbit-product-bounds-at-moving-auxiliary-primes-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-all-rational-torsion-on-the-original-normalizer-away-from-si-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-every-odd-prime-power-principal-system-in-each-deep-primitiv-20261212.md)。
