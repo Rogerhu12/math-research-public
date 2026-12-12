@@ -23,3 +23,5 @@
 - [R2391](results/R2391-common-wave-prices-survive-every-signed-normal-height-at-the-actual-moving-clocks.md) 允许初面和每一正时刻独立有号法高，并允许不限方向数的连续非共振共同波，仍有 >2.39623572 ppb 的一阶价格。
 
 - [R2354](results/R2354-four-shared-initial-updates-and-a-persistent-polar-rim-peak.md) 四次全域联合设计的独立格最坏点全在末时盘外缘同一镜线。最低 .248671 ppb，仍须冻结后返验与几何转移。
+
+- [R2409](results/R2409-all-periodic-cell-stresses-and-the-cost-of-transverse-amplitude-transport.md) 双幅非零周期波的测度对偶完全分类，单线 Airy 势给出有限波长下小振幅过渡输运的主阶下界。
