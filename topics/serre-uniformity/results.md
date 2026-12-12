@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-forcing-a-non-cm-rank-one-rotation-on-full-markings**](results/R2119-forcing-a-non-cm-rank-one-rotation-on-full-markings.md) 已证明。令 κ_p 在 p≡1 mod4 时为 1，否则为最小正二次非剩余加一。实际符号域类数满足 12κ_p b h_K/w_K 小于满层 gonality 时，存在阶不整除四的实际旋转特征，在 p 或 p² 级非 CM 新形式上有非挠 Heegner 投影，两个方向都恰为秩一。对所有 p 覆盖 h_K≤p^{3−1/(4√e)−ε}。
+
 - [**R2119-two-independent-characters-at-every-gaussian-mark-and-the-1728-sieve**](results/R2119-two-independent-characters-at-every-gaussian-mark-and-the-1728-sieve.md) 已证明。所有 p≡1 mod8 时，1728 上被四阶自同构保持的各非分裂标记按旋转奇偶恰给出两个独立二次 Kummer 特征。即使预先规定全部高斯射影除法数据及任意有限个有理二次符号，完全分裂类仍排除恰 1/4，符合条件的反射类排除恰一半。整 j 时反射素因子的允许值只剩三个共同符号参数。
 
 - [**R2119-a-cubic-class-number-range-for-actual-rotation-support-on-full-markings**](results/R2119-a-cubic-class-number-range-for-actual-rotation-support-on-full-markings.md) 已证明。全射影标记模曲线有一个几何上等于 X(p) 的有理模型，CM 标记仍在同一个导子 p 环类域上。取 5 处 Frobenius 精确杀挠，以单个下降 5 同源靶点排除主除子抵消。由此 h_K=o(p³) 已强制某个非二次实际旋转特征有非挠 CM 投影，h_K≤p^{3−ε} 可取满阶 m。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-forcing-a-non-cm-rank-one-rotation-on-full-markings**](results/R2119-forcing-a-non-cm-rank-one-rotation-on-full-markings.md) 已证明。令 κ_p 在 p≡1 mod4 时为 1，否则为最小正二次非剩余加一。实际符号域类数满足 12κ_p b h_K/w_K 小于满层 gonality 时，存在阶不整除四的实际旋转特征，在 p 或 p² 级非 CM 新形式上有非挠 Heegner 投影，两个方向都恰为秩一。对所有 p 覆盖 h_K≤p^{3−1/(4√e)−ε}。
+
+有了非 CM 秩一因子，仍须在原点的标记上得到有非零一阶项的方程，并对类数更大的域取得支撑。 把非 CM 秩一投影转到实际满基轨道，检验各尖点的一阶项并消除内扭造成的线性关系。
+
 [**R2119-two-independent-characters-at-every-gaussian-mark-and-the-1728-sieve**](results/R2119-two-independent-characters-at-every-gaussian-mark-and-the-1728-sieve.md) 已证明。所有 p≡1 mod8 时，1728 上被四阶自同构保持的各非分裂标记按旋转奇偶恰给出两个独立二次 Kummer 特征。即使预先规定全部高斯射影除法数据及任意有限个有理二次符号，完全分裂类仍排除恰 1/4，符合条件的反射类排除恰一半。整 j 时反射素因子的允许值只剩三个共同符号参数。
 
 这约束了 j−1728 每个奇重素因子，但不能保证存在取到禁号的素数。需把剩余条件与 j、分母及 p 处同一射影标记相联。 把高斯标记特征写成显式类域条件，并把三次 gonality 范围内的 CM 投影转为实际满标记微分约束。
