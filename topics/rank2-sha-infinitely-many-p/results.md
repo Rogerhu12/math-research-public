@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2771（An infinite triangular matrix of actual angular coefficients with every diagonal equal to the original coefficient）**。在正密度研究素数上可同时用无穷多个强素数作行列，使真角系数阵下三角为零、主对角为 $c(t)$、上三角为 $-c(t)$，适用于事先给定的有限精度组。[完整证明](results/R2771-an-infinite-triangular-matrix-of-actual-angular-coefficients-with-every-diagonal-equal-to-the-original-coefficient.md)。
+
 - **R2770（Sharp degrees above one fixed elliptic point through every level of a rational CM Selmer covering）**。精确周期 $n=p^m$ 的原覆盖在每个 $t=p^a$ 低层都有目标点高至多 $(t/4)\log t+O(t)$，度恰 $t$。其上每个高层提升恰度 $n^2/t$。兼容塔可固定该点，所有次数达到源像次数下界，另有每个 $d=kn<n^2$ 的低高度构造。[完整证明](results/R2770-sharp-degrees-above-one-fixed-elliptic-point-through-every-level-of-a-rational-cm-selmer-covering.md)。
 
 - **R2769（A norm equation and a divisor on an open Kummer cover compute the actual tame Kato point）**。在正密度的共同读数素数上，真 Kato 首导点由每个开分支上的 $Nw=v$、$\operatorname{div}w=(\sigma-1)B$ 和 $\rho_*B$ 加权旧投影求得。范数方程恒可解，分裂向量丛的行列式保留全部阶，允许非连通 Kummer 盖与合数模。[完整证明](results/R2769-a-norm-equation-and-a-divisor-on-an-open-kummer-cover-compute-the-actual-tame-kato-point.md)。
