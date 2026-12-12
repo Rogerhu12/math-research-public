@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2274（A smooth cubic norm conic forces a Bogomolov multiplier in the ordinary Hilbert class field）**。全联合真单位范数三次商等于有限普通 Hilbert $p$ 类域 $B$ 的相对 Schur 乘子三次部。光滑锥迫使 $B$ 有三次对偶非零 Bogomolov 类且交换概率至多 $(2p^2+p-2)/p^5$。若该分量零又有非零锥，则根基轴为真整单位范数或整条 $p+1$ 轴线均为真范数。[完整证明](results/R2274-a-smooth-cubic-norm-conic-forces-a-bogomolov-multiplier-in-the-ordinary-hilbert-class-field.md)。
+
 - **R2273（Two rank-two twists cover every primary divisor of the auxiliary conductor and their two moments come from level 24）**。Ota 定理给 $p^e\parallel q-1$ 的整二次矩充分判据。Yoshida 两条确秩二扭 $E(39),E(-14)$ 在 $\mathbf Q(\sqrt{-546})$ 的每个惰性 $q$，覆盖 $q-1$ 的每个充分大 $p$ 的全部指数。两行来自同一层 $24$ 形式的实、虚周期。原题反设强制某一整条素数同余类上 $(q-1)/2$ 同时整除两行保护矩。[完整证明](results/R2273-two-rank-two-twists-cover-every-primary-divisor-of-the-auxiliary-conductor-and-their-two-moments-come-from-level-24.md)。
 
 - **R2272（Saturation at low multiplier degree and one projective saving in the original integer window）**。仅对 $m$ 个正权做 $m-1$ 次插值，在质量处除以同一有理单位释放一整份径向模数，把 R2250 上界的 $m\sum k\log p$ 换成 $(m-1)\sum k\log p$，仍保 R2264 宽段近最小估值。低次饱和空间的四节点 Plücker 比恰 $U/(1+U)^2$，整个原 theta 对角因子抵消，饱和高度至少 $\log(1+A^N)$。若 $k(m-s-1)\ge m$，$k$ 列同时低次且每组 $k$ 行独立时，其 Reed–Solomon 对偶恒等行列式迫使整数 $A^N$ 整除相邻真实整数子式积。[完整证明](results/R2272-saturation-at-low-multiplier-degree-and-one-projective-saving-in-the-original-integer-window.md)。
