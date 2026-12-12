@@ -136,3 +136,32 @@ Sixteen changes of both transitional spatial fields gave an independently measur
 Seven further steps retained the actual independent metric address and both ends of the ordinary normal chord in the next derivative calculation, together with nearby material points. At the same three physical resolutions, the registered spectral maximum fell from .299144301 to .284753101, the focal ratio from 1.164737740 to 1.160446756, and the ordered normal-chord ratio from 1.155794261 to 1.146453494. The latter two extrema moved to the terminal time. [Physical coefficients and the retained material addresses](../computations/20261212-hu-two-seam-world-after-the-independent-contact-exchange.json)
 
 A subsequent trial moved the far shell by independent physical rotations and translations at nine times. For a transverse cutoff \(h(v)\) flat to second order at its two endpoints, its position is \(X+h((R-I)X+d)\); the calculation includes \(h'\) and \(h''\) when differentiating it. The near face stays fixed under this additional control and the far face undergoes a true rigid motion. Interpolation of the rotation vectors and translations specifies the motion between nodes. On a matched 17-time comparison (101,584,860 ordered pairs per movie), the spectrum dropped from .284753101 to .282545383, while the focal and ordinary ratios rose from 1.160446756 and 1.146453494 to 1.160878506 and 1.146919797. [Relative pose implementation](../scripts/r940_move_the_far_Hu_shell_by_true_six_parameter_relative_poses_and_reprice_the_complete_shoulder.js) · [Physical poses, reference and changed results](../computations/20261212-hu-nine-physical-rigid-poses-and-direct-seventeen-time-tube-pricing.json)
+
+## A directed curvature obstruction for the actual exponential opening front
+
+Return to the original balanced Hu metric and the actual moving near-face curvature \(\kappa(s,t)=k(1-t)/(1-t+te^{6s})\). Until the Cartesian field across the middle face is added, this near face is a planar extrusion with \(m_0=0\). Consider the phase determined by \(\kappa(L,t)=h\) for \(L=.24\), \(h=23k/40\), namely \(t=(k-h)/(k-h+h e^{6L})\). Consider an interior material interval \([-L,L]\), a terminal station \(v=.74L_0\), and an earlier station \(u=.40L_0\), where \(L_0=.12\pi\) is the actual curvature ramp length. The maximum initial curvature on this interval is \(H=\kappa(-L,t)\).
+
+Write \(q_b(x)=J(x)/\sqrt{b^2-J'(x)^2}\), \(c=\sqrt{J''/J}\), and
+\[
+ \ell(x)=\int_0^x \frac{c(z)}{\sqrt{h^2-J'(z)^2}}\,dz .
+\]
+Throughout the inward characteristic domain both quantities \(P,Q\) of the preceding comparison lie between \(q_H\) and \(q_h\). The sign needed is \(a+c_\tau/(2c)\ge0\), or \((J^3J'')'\ge0\). For this actual birth, \(J''=k\kappa_0\cos\theta\), \(\theta'=\kappa_0=B_8(x/L_0)/.28\). The function \(\kappa_0\) increases, and \((J^3J'')'\) has the sign of \(J\kappa_0'\cos\theta+\kappa_0\sin\theta(3k\cos\theta-J\kappa_0)\). Up to the terminal station \(\theta\le (.25+.24)L_0/.28<.67\), using \(B_8\le1/2\) on the first half and \(B_8\le1\) afterwards. With \(J\le1+kv\) and \(\cos\theta\ge1-.67^2/2\), the last parenthesis is positive. Positivity and comparison from the eighth-order birth thus apply on this prefix.
+
+Trace the **negative-speed** characteristic of \(Q\) from material coordinate zero at \(v\) back to \(u\). Its coordinate \(s_u\) lies in \([0,\ell(v)-\ell(u)]\). Its earlier domain of dependence has initial feet no farther left than \(-\ell(u)\), and no farther right than \(\ell(v)\). In particular \(\ell(u)<.037\) gives a sharper upper bound \(H_u=\kappa(-.037,t)<H\) for this earlier domain. Using the larger bound \(q_h\) for both true speeds justifies comparison on that same domain. Hence \(Q(s_u,u)\ge q_{H_u}(u)\). On the remainder of this characteristic the difference from \(q_H\) satisfies
+\[
+ D_-(Q-q_H)\ge -\frac{c_\tau}{2c}(Q-q_H).
+\]
+Indeed the term in \(P-q_H\) has its nonnegative off-diagonal coefficient, and the remaining nonlinear difference is \(a q_H c^2(Q^2-q_H^2)\ge0\). Its integral gives
+\[
+ \begin{split}
+ P(0,v)&\ge q_H(v),\\
+ Q(0,v)&\ge q_H(v)+\sqrt{c(u)/c(v)}\,[q_{H_u}(u)-q_H(u)] .
+ \end{split}
+\]
+This improves one of the two factors in the harmonic mean \(|l|=2c^2/(1/P+1/Q)\).
+
+The [outward-rounded calculation](../scripts/r940_enclose_the_two_different_characteristic_bounds_at_a_true_phase_of_the_sweeping_Hu_near_cylinder.js) uses \(B_8=\sum_{j=8}^{15}\binom{15}j x^j(1-x)^{15-j}\). Its angle primitive is the degree-16 Bernstein polynomial with coefficient \((j-8)_+/16\), times \(L_0/.28\). On 1480 subintervals it encloses the integral for \(J\) and both side distances. It evaluates the one-sided curvature bounds from the same phase using the denominator \(h+(k-h)e^{-6(L+\ell_*)}\), with \(\ell_*=L\) or \(.037\). The two upper travels are \(.229911592<L\) and \(.034892336<.037\). The terminal bounds are \(P>.3633337696\), \(Q>.3849313995\), giving
+\[
+                       R|l(0,v)|>1.01630961.
+\]
+The strict excess rules out an exact isometry with the specified thickness for the original metric and this specific moving near face. It supplies a directed conclusion at a different phase from the earlier numerical integration at time one half. Changing the initial meridian or physically releasing the middle-time near face changes the data in this statement.
