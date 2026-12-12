@@ -497,3 +497,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.845.** [The actual CM quotient reduces to the simultaneous split differences, at ordinary and supersingular study primes](results/R57-845.md). R552 的具体范数核 A 在分裂层有一条本原 Hom 格。模 T 的商映射恰是原模参数化各分裂差的乘积。用有限平坦群微分检验，研究素数普通和超奇异均适用。
 
 - **R57.846.** [The integral CM quotient on the nonsplit Cartan curve realizes the actual multi-derivative torsor](results/R57-846.md). 每一组非零 Gaussian 指数所给 A 都有有理同态 u，从定向环面商的 Jacobian 映至 A，且 (p/T)u 在 p 扭点上恰为多重导数映射乘单位。商次数含 p 时仍无损。
+
+- **R57.847.** [Exact Kummer identification of the classical derivatives with points on the Gaussian norm kernels](results/R57-847.md). 从完整类轨道减去一处反向轨道，再取符号和，其像的 T-Kummer 类恰等于原多重导数乘单位。奇数因子给 A 上有理点，偶数因子给二次扭有理点。
