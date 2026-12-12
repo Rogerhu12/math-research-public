@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2628（One fixed Galois evaluation for the fine diagonal class and the trace-free CM adjoint）**。无迹伴随积剥出一次原曲线，另两个迹的大 $p$ 有理 Selmer 为零。同一普通 Chebotarev 集上固定 Castella 三重形式，两个区别条件相对比例 $(1-1/d_1)(1-1/d_2)$。固定 $h\in G_{K^{ab}}$ 使 $\kappa_p(h)$ 非零等价原通常主群有限，二次交换子在全部此类上消失。[完整证明](results/R2628-one-fixed-galois-evaluation-for-the-fine-diagonal-class-and-the-trace-free-cm-adjoint.md)。
+
 - **R2627（Unconditional faithful class-free old characters with any prescribed fixed part of the original CM character at every first wild angle）**。固定普通 $p$ 与 $(d,p)=1$，在指定无限外素进程中至少 $\ell^{1/\varphi(d)-o(1)}$ 个忠实旧 $\theta^j$ 在 $H_d$ 精确保留原 $\theta$，每个非平凡第一层角的通常 $\ell$ 类群同时为零。$d=1,2$ 近线性多，$d=6$ 可留住原六次标记。[完整证明](results/R2627-unconditional-faithful-class-free-old-characters-with-any-prescribed-fixed-part-of-the-original-cm-character-at-every-first-wild-angle.md)。
 
 - **R2626（Eight ninths of growing cubic radical packets vanish at the actual study prime of a fixed rank-two Fermat curve）**。固定秩二费马曲线 $C_{65}$，密度 $1/81$ 类中相对密度一处可取无界多三次根，$N=65p^b\prod q_i^{a_i},A=\sum a_i$，所有 $(A,b)\ne0$ 标记全 $\mathrm{Sel}_3=0$、解析秩零、研究 $\mathrm{Sel}_{p^\infty}/K=0$。其余全 $\mathrm{Sel}_3$ 维数恰二。整研究群与通常主部由三次根域精确下降至度九下域，单辅助时与原 $K$ 同且点群不增。[完整证明](results/R2626-eight-ninths-of-growing-cubic-radical-packets-vanish-at-the-actual-study-prime-of-a-fixed-rank-two-fermat-curve.md)。
