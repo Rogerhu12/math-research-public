@@ -5,7 +5,7 @@
   "start_K": -0.25,
   "pole_curvature": 1.4904758947841807,
   "length": 2.285732426255858,
-  "R": 0.298654,
+  "R": 0.298648,
   "knots": [
     0,
     0.008,
@@ -69,7 +69,7 @@
     0.958,
     1
   ],
-  "continuation": "Use gradient (X,Y,Z/32) instead of Euclidean radius. Prove positive transversality on all nodes and even on all four actual straight bridges. The corrected gradient only enters the support tests. The five positions keep all previously verified tube and spectral tests. Keep the already validated 640-panel angular turn primitive and include an explicit pointwise counterexample to the earlier radial chart.",
+  "continuation": "Keep all actual seventeen maps, the whole common metric, all odd corrections and all waist coordinates at the original times. Restart from each saved spatial cubic. Increase trust on real curvature increments near the pole and sample times approaching both ends.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -84,7 +84,7 @@
   "first_motion": 0,
   "start_eta": 0,
   "modes": 27,
-  "outer": 1.49312,
+  "outer": 1.493039,
   "speed_knots": [
     0,
     0.032,
@@ -105,13 +105,55 @@
   ],
   "sources": [
     {
-      "id": 16602995023,
-      "input": "annulus/pivot-1.npz",
-      "sha": "5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a",
-      "zip": "9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55"
+      "input": "annulus/arc-0.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "1511ee30f8b35071e5e39b618884cdd0b5384497e88392615430b99ca4c420e0"
+    },
+    {
+      "input": "annulus/arc-1.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "d957a56eeef85b7448af23e148e0e2e97c91acd9609de9ad94cd7a590bac72c8"
+    },
+    {
+      "input": "annulus/arc-2.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "9b5f5e3aa196dfb4e08c5c51bcd4723fe7615aa9146778789fe9901f79384388"
+    },
+    {
+      "input": "annulus/arc-3.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "cfe22652938ff2421d3cb4cd510dcae975f1295e29a7194ad8c787e4eac0021a"
+    },
+    {
+      "input": "annulus/arc-4.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "bdf90512e726b2bb8aac8c52ca4a106ffcc62157323ef80a0e1e0221fcd66dde"
+    },
+    {
+      "input": "annulus/arc-5.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "7c1a9f9d1e2d5e56c9d5862f52b063ecc35787a7c26ee8ba7e188b33d5864a8a"
+    },
+    {
+      "input": "annulus/arc-6.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "ead50753a257aff1f093144fa8fc67aad8f442bed2dabc81c2ec668e1871c05f"
+    },
+    {
+      "input": "annulus/arc-7.npz",
+      "id": 16604078864,
+      "zip": "f6ef4c01fa8e33eab497ceaf4c1d401ce813fbee802af3d4b40bae32a527df0e",
+      "sha": "c45ceb3118bd41e0a113c2c5490bf8b634f6a0ff20c83fa10ba5f6122d4a5c0d"
     }
   ],
-  "gap": 0.8978,
+  "gap": 0.896837,
   "tensor_terms": 4,
   "tensor_knots": [
     0,
@@ -128,7 +170,7 @@
     0.972,
     1
   ],
-  "odd_terms": 0,
+  "odd_terms": 5,
   "chunk": 380,
   "tolerance": 2e-8,
   "center": 0.5,
@@ -140,132 +182,204 @@
   ],
   "radial_bound": 1.49112,
   "check": {
-    "az": 247,
-    "shift": 0.331,
+    "az": 203,
+    "shift": 0.711,
     "off": [
       0,
       0.0001,
-      0.023809523809523808,
-      0.07142857142857142,
-      0.11904761904761904,
-      0.16666666666666666,
-      0.21428571428571427,
-      0.2619047619047619,
-      0.30952380952380953,
-      0.35714285714285715,
-      0.40476190476190477,
-      0.4523809523809524,
-      0.5,
-      0.5476190476190477,
-      0.5952380952380952,
-      0.6428571428571429,
-      0.6904761904761905,
-      0.7380952380952381,
-      0.7857142857142857,
-      0.8333333333333334,
-      0.8809523809523809,
-      0.9285714285714286,
-      0.9761904761904762
+      0.02642857142857143,
+      0.09785714285714286,
+      0.1692857142857143,
+      0.24071428571428571,
+      0.31214285714285717,
+      0.38357142857142856,
+      0.455,
+      0.5264285714285715,
+      0.5978571428571428,
+      0.6692857142857143,
+      0.7407142857142857,
+      0.812142857142857,
+      0.8835714285714286,
+      0.955
     ]
   },
   "seam_order": 7,
   "ids": [
     18,
     0,
-    9
+    9,
+    14,
+    4,
+    2,
+    6,
+    11,
+    16
   ],
   "fit": [
     {
-      "off": [
-        0,
-        0.004,
-        0.028,
-        0.14,
-        0.31,
-        0.435,
-        0.589,
-        0.745,
-        0.874,
-        0.988
-      ],
       "az": 103,
-      "shift": 0.177,
-      "prices": [
-        [
-          18,
-          0.000018,
-          0.000189,
-          2.5,
-          0.975,
-          0.151,
-          0.000135
-        ],
-        [
-          26,
-          0.000008,
-          0.000156,
-          3.4,
-          0.979,
-          0.182,
-          0.00011
-        ]
-      ]
-    },
-    {
+      "shift": 0.534,
       "off": [
         0,
-        0.008,
-        0.051,
-        0.13,
-        0.268,
-        0.345,
-        0.452,
-        0.612,
-        0.685,
-        0.77,
-        0.876,
-        0.96,
-        0.997
+        0.003,
+        0.034,
+        0.108,
+        0.195,
+        0.316,
+        0.427,
+        0.541,
+        0.67,
+        0.76,
+        0.862,
+        0.954,
+        0.992
       ],
-      "az": 131,
-      "shift": 0.622,
-      "prices": [
-        [
-          32,
-          0.000005,
-          0.00011,
-          4.1,
-          0.977,
-          0.197,
-          0.000091
-        ],
-        [
-          29,
-          0.000002,
-          0.000087,
-          5.4,
-          0.98,
-          0.22,
-          0.00007
-        ]
+      "schedule": [
+        {
+          "times": [
+            [
+              -0.88,
+              1
+            ],
+            [
+              -0.683,
+              1
+            ],
+            [
+              -0.486,
+              1
+            ],
+            [
+              -0.238,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0.238,
+              1
+            ],
+            [
+              0.486,
+              1
+            ],
+            [
+              0.683,
+              1
+            ],
+            [
+              0.88,
+              1
+            ]
+          ],
+          "steps": 17,
+          "limit": 0.00081,
+          "spec": 2.25,
+          "guard": 0.967,
+          "focus": 0.073,
+          "mu": 0.16
+        },
+        {
+          "times": [
+            [
+              -0.928,
+              1
+            ],
+            [
+              -0.756,
+              1
+            ],
+            [
+              -0.594,
+              1
+            ],
+            [
+              -0.392,
+              1
+            ],
+            [
+              -0.2,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0.2,
+              1
+            ],
+            [
+              0.392,
+              1
+            ],
+            [
+              0.594,
+              1
+            ],
+            [
+              0.756,
+              1
+            ],
+            [
+              0.928,
+              1
+            ]
+          ],
+          "steps": 9,
+          "limit": 0.000735,
+          "spec": 3.25,
+          "guard": 0.975,
+          "focus": 0.13,
+          "mu": 0.043
+        }
       ]
     }
   ],
-  "limit": 0.0000312,
-  "ng": 1,
-  "quadrant": 640,
-  "depth": 11,
-  "max_angle": 7,
-  "order": 17,
-  "trial_depth": 22,
-  "mark_tolerance": 1e-10,
-  "stop_after": 30,
   "waist": 12,
   "point_pressure": 112,
   "introduce": false,
-  "ratio": 0.009,
-  "bridge_ratio": 0.006,
-  "bridge_R": 0.002,
-  "kappa": 0.03125,
-  "clear": 0.003
+  "split": true,
+  "insert": [],
+  "old": [
+    18,
+    0,
+    9,
+    14,
+    4,
+    2,
+    6,
+    11,
+    16
+  ],
+  "repair": false,
+  "probe": {
+    "az": 112,
+    "shift": 0.5,
+    "off": [
+      0,
+      0.012,
+      0.095,
+      0.265,
+      0.434,
+      0.568,
+      0.741,
+      0.872,
+      0.986
+    ]
+  },
+  "order": [
+    4,
+    2,
+    7,
+    5,
+    6,
+    0,
+    1,
+    3
+  ],
+  "samples": 44,
+  "physical_units": "Arc.field and Image.jac must agree exactly in physical units for all nonheader entries. The unused damping method keeps its original scale."
 }
