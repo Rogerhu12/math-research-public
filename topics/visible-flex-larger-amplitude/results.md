@@ -55,3 +55,5 @@
 - [R2120](results/R2120-a-value-tube-suffices-for-continuation-of-the-true-waist-cauchy-problem.md) proves that a separated characteristic value enclosure alone continues the actual smooth waist Cauchy solution. A weighted angular derivative cancels the apparent quadratic steepening, and an explicit residual inequality connects a trial field to the R2116 traction tolerance.
 
 - [R2223](results/R2223-three-genuine-time-refinements-of-spline-positions-on-the-same-complete-sphere.md) checks 9, 17, and 34 time nodes on 342 independent time probes of the fixed physical sphere. The peak is unchanged for the first pair, then falls to 1.539964880 ppb.
+
+- [R2231](results/R2231-spatial-corrections-of-the-last-accepted-sphere-using-both-material-charts.md) reaches 1.375630096 ppb on 28 times at the third spatial resolution. The fourth rises to 1.438763365 ppb. For this bounded class the unrestricted advantage over reflection-equivariant fields is at most .000811 ppb.
