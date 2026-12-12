@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 76de73c9e748268623c61460f9b7790002c54267
+Latest README comparison: e9106df59d162874c2f8e63e804134b904d71f85
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/896c6510f91b308826e0c6a3e9db4c149758880b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -29,3 +29,5 @@ Latest README comparison: 76de73c9e748268623c61460f9b7790002c54267
 [R2678](results/R2678-one-common-refinement-crosses-the-threshold-on-nine-material-spheres.md) 固定 B 同一末层在九个正钟各有整球真峰跨过 $10^{-11}$，前两钟同四层严格递降。
 
 [R2682](results/R2682-positive-common-denominators-on-the-two-hard-physical-intervals.md) 保持十七个实际位置不变，证明共同分母整段为正，两段新持出峰降至 1.170 和 3.102 ppb。
+
+[R2686](results/R2686-verified-phase-nodes-for-positive-rational-time-interpolation.md) 共同分母的有理时钟严格化，两段分别 113、101 个全空间检验即足一 ppm，精验用 177、149 个。

@@ -43,3 +43,5 @@
 - [R2678](results/R2678-one-common-refinement-crosses-the-threshold-on-nine-material-spheres.md) 固定 B 同一末层在九个正钟各有整球真峰跨过 $10^{-11}$，前两钟同四层严格递降。
 
 - [R2682](results/R2682-positive-common-denominators-on-the-two-hard-physical-intervals.md) 保持十七个实际位置不变，证明共同分母整段为正，两段新持出峰降至 1.170 和 3.102 ppb。
+
+- [R2686](results/R2686-verified-phase-nodes-for-positive-rational-time-interpolation.md) 共同分母的有理时钟严格化，两段分别 113、101 个全空间检验即足一 ppm，精验用 177、149 个。
