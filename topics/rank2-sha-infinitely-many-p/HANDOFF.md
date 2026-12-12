@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8c44b226db69bdd372651b54fd21fbc248315075
+最近读过的提交：af0f6096532d603f61654e608b16ee5ae5bfe530
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,14 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2559：Canonical inert division realizes every genuine adelic digit limit at vanishing height with an exact degree and residue cost
-
-固定惯性 $\ell$ 及两生成群，其固定域内以 $\ell^k$ 除点实现任意真实双槽研究读数的逐坐标极限，高度趋零，两标记外嵌入同时趋原点。若 $M=F(P)$ 且 $e$ 为 $P$ 在 $M$ 的可除深度，相对次数恰 $\ell^{2(k-e)_+}$，次数乘高度最终为正常数，恰一个共轭留在原剩余域。[完整证明](results/R2559-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md)。
-
-### R2560：Prescribed CM torsion reductions of indivisible formal depth at split primitive divisors
-
-对 $E_{225},G_{137},G_{219}$、固定真点 $P$、$h\ge2$，每个充分大分裂 $r=\pi\bar\pi$ 及任择一根均有普通 $q$ 拆尽固定阿贝尔标记，$[\pi]P$ 约化为预设满 CM 扭点，$\operatorname{ord}(P\bmod q)=mr$ 且 $h$ 不整除旧点的局部深度。利用只测单扭点的 Faltings 覆盖，可指定任意多个不同扭阶。[完整证明](results/R2560-prescribed-cm-torsion-reductions-of-indivisible-formal-depth-at-split-primitive-divisors.md)。
-
 ### R2561：Three quarters of the split angular modulus with trivial entire quadratic Selmer components
 
 在密度 $1/32$ 的 $\mathcal P_+$ 内相对几乎所有 $q$，$q-1$ 有平方自由正则因子 $D\ge q^{3/4-o(1)}$，素因子均大于任意预定对数幂。每个 $r\mid D$ 上同一整数环类轨道的二次特征平移为全 $r$ 群环单位，全部阶 $2r^j$ 角中心值非零，扭曲在整个环类 $r$ 子域的通常 $r^\infty$ Selmer 群为零。[完整证明](results/R2561-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md)。
+
+### R2562：Primitive Weil pairings of fixed points at large prime factors of Heegner conductors
+
+在 $y^2=x^3-17x$ 上，两固定秩一负扭点落入同一负线，配合正秩二高度碰撞筛与 Fouvry 引理，$32/17<L<2$ 时除 $O(P/\log^2 P)$ 个 $p\asymp P$，各有 $\gg P^{L-1}/\log P$ 枚 $q\asymp P^L$ 满足 $p\parallel q+1$、至少一对实际正负点 Weil 配对本原。多固定方向可使固定一对在趋一的上密度见证，仍缺全局标量。[完整证明](results/R2562-primitive-weil-pairings-of-fixed-points-at-large-prime-factors-of-heegner-conductors.md)。
