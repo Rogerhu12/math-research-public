@@ -1,0 +1,259 @@
+name: Certify the signed native metric derivative tables on the complete three-root material circle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-signed-gram-jets-and-surface-normal-price-on-the-complete-three-root-latitude.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5]
+      max-parallel: 3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Certify continuum signed jets and normal angular correction
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > signed_ring.py <<'SIGNEDRING'
+          """Signed all-clock and all-azimuth jets on the native circle x=1/4."""
+          import hashlib,json,math,sys
+          from pathlib import Path
+          from functools import lru_cache
+          import numpy as np
+          from flint import arb,arb_mat,ctx
+          import contactbase as E
+          import price as P
+          S=E.src
+          def ex(z):return E.ex(z)
+          def upper(z):return float(np.nextafter(float(z.upper()),np.inf))
+          def lower(z):return float(np.nextafter(float(z.lower()),-np.inf))
+          def up(z):return np.nextafter(z,np.inf)
+          def down(z):return np.nextafter(z,-np.inf)
+          def ball(z):
+              if z==0:return 0.,0.
+              l,h=lower(z),upper(z);m=(l+h)/2
+              return m,up(max(h-m,m-l))
+          def modes():
+              cfg,bases,zs=P.model()
+              modes=np.arange(58);x=arb(1)/4;xx=2*x/ex(S.X)-1;dr=2/ex(S.X)
+              pol=[[arb(1),arb(0),arb(0),arb(0)],[xx,dr,arb(0),arb(0)]]
+              for k in range(2,61):
+                  u,v=pol[-1],pol[-2];pol.append([2*xx*u[a]+(2*a*dr*u[a-1] if a else 0)-v[a] for a in range(4)])
+              def cols(n):return [[arb(0)]*(3*58*4) for j in range(n)]
+              kn=S.xk;j=int(np.searchsorted(kn,.25)-1);h=ex(kn[j+1])-ex(kn[j]);t=(x-ex(kn[j]))/h
+              body=[]
+              for slab in range(3):
+                  out=cols(26)
+                  for it in range(26):
+                      for a in range(3):
+                          for m in range(int(a!=2),26,2):
+                              p,v,k=map(ex,S.U0[slab,it,j,:,m,a]);b,e,f=map(ex,S.U0[slab,it,j+1,:,m,a])
+                              y=h*v;l=h*h*k/2;u=b-p-y-l;o=h*e-y-2*l;w=h*h*f/2-l
+                              c=[p,y,l,10*u-4*o+w,-15*u+7*o-2*w,6*u-3*o+w]
+                              for n in range(4):out[it][(a*58+m)*4+n]=sum((c[b]*(math.factorial(b)//math.factorial(b-n))*t**(b-n)/h**n for b in range(n,6)),arb(0))
+                  body.append(arb_mat(out))
+              layer=[]
+              for (D,M,K),L,(U,nodes,mode) in zip(cfg,bases,zs):
+                  out=cols(len(U));cur=0;T=arb_mat(pol[:D+1])
+                  for a in range(3):
+                      for m in range(int(a!=2),M+1,2):
+                          basis=E.repaired(L[m],D,K,m);n=basis.ncols()
+                          eq=(E.amat(U[:,cur:cur+n])*basis.transpose())*T;cur+=n
+                          for i,z in enumerate(eq.tolist()):out[i][(a*58+m)*4:(a*58+m+1)*4]=z
+                  assert cur==U.shape[1]
+                  layer.append(([ex(q) for q in nodes],mode,arb_mat(out)))
+              return body,layer
+          def bary(nodes,t):
+              n=len(nodes);pre=[arb(1)];post=[arb(1)]
+              for v in nodes:pre.append(pre[-1]*(t-v))
+              for v in nodes[::-1]:post.append(post[-1]*(t-v))
+              g=[pre[i]*post[n-i-1]*((-1)**i)/(2 if i in (0,n-1) else 1) for i in range(n)]
+              d=sum(g,arb(0));assert d>0 or d<0
+              return d,[v/d for v in g]
+          def weights(ts,slab,layer):
+              lo=[arb(0),arb(1)/4,arb(3)/4][slab];dt=[arb(1)/4,arb(1)/2,arb(1)/4][slab]
+              ds=[];bw=[];allw=[[] for k in layer]
+              normal={len(nodes):bary(nodes,arb(0))[0] for nodes,_,_ in layer}
+              for t in ts:
+                  u=(t-lo)/dt;W=[u**k*(1-u)**(25-k)*math.comb(25,k)*ex(S.wt[slab,k]) for k in range(26)]
+                  den=sum(W,arb(0));assert den>0;bw.append([v/den for v in W]);seen=set()
+                  for j,(nodes,mode,mat) in enumerate(layer):
+                      key=len(nodes);p,w=bary(nodes,t)
+                      if key not in seen:den*=p/normal[key];seen.add(key)
+                      allw[j].append(w[:1] if mode=='first' else (w[1:] if mode=='later' else w))
+                  assert den>0;ds.append(den)
+              return ds,arb_mat(bw),[arb_mat(v) for v in allw]
+          def fields(ts,slab,body,layer):
+              ds,raw,extra=weights(ts,slab,layer);f=raw*body[slab]
+              for W,(_,_,l) in zip(extra,layer):f+=W*l
+              loc=np.zeros((len(ts),3,58,4));rad=np.zeros_like(loc)
+              for i,z in enumerate(f.tolist()):
+                  vals=np.array([ball(v) for v in z]);loc[i]=vals[:,0].reshape(3,58,4);rad[i]=vals[:,1].reshape(3,58,4)
+              return ds,loc,rad
+          def ang(N):
+              out=[]
+              for b in range(6):
+                  mats=[]
+                  for a in range(3):
+                      w=np.empty((58,N));r=np.empty_like(w)
+                      for m in range(58):
+                          for j in range(N):
+                              val=trig((m*j)%N,N,(b+(0 if a==1 else 1))%4)*m**b
+                              w[m,j],r[m,j]=ball(val)
+                      mats.append((w,r))
+                  out.append(mats)
+              return out
+          @lru_cache(None)
+          def trig(k,N,b):
+              z=2*arb.pi()*k/N
+              return [z.sin(),z.cos(),-z.sin(),-z.cos()][b]
+          def jets(C,R,A):
+              out={}
+              for r in range(4):
+                  for q in range(6):
+                      if r+q>5:continue
+                      vals=[];rads=[]
+                      for a in range(3):
+                          x=C[:,a,:,r];e=R[:,a,:,r];w,wr=A[q][a]
+                          z=x@w
+                          rem=up(((abs(x)@wr+e@(abs(w)+wr))+2.e-14*((abs(x)+e)@(abs(w)+wr))+1.e-295)*(1+2.e-14))
+                          vals.append(z);rads.append(rem)
+                      out[r,q]=(np.stack(vals,-1),np.stack(rads,-1))
+              return out
+          def product(a,b):
+              x,r=a;y,s=b;v=x*y
+              d=up((abs(x)*s+r*(abs(y)+s)+3.e-15*abs(v)+1.e-295)*(1+1.e-14))
+              return v,d
+          def add(a,b,sign=1):
+              v=a[0]+sign*b[0];d=up((a[1]+b[1]+3.e-15*(abs(a[0])+abs(b[0]))+1.e-295)*(1+1.e-14))
+              return v,d
+          def dot(a,b):
+              z,e=product(a,b);v=z.sum(axis=-1)
+              return v,up((e.sum(axis=-1)+4.e-15*abs(z).sum(axis=-1)+1.e-295)*(1+1.e-14))
+          def cross(a,b):
+              v=[];e=[]
+              for i in range(3):
+                  j,k=(i+1)%3,(i+2)%3
+                  sub=lambda x,c:(x[0][...,c],x[1][...,c])
+                  z,rr=add(product(sub(a,j),sub(b,k)),product(sub(a,k),sub(b,j)),-1)
+                  v.append(z);e.append(rr)
+              return np.stack(v,-1),np.stack(e,-1)
+          def scale(z,s):
+              if s==1:return z
+              v=z[0]*s;return v,up((abs(s)*z[1]+3.e-15*abs(v)+1.e-295)*(1+1.e-14))
+          def metric(j,r,q,i,h):
+              out=None
+              for a in range(r+1):
+                  for b in range(q+1):
+                      u=j[a+int(i==0),b+int(i==1)];v=j[r-a+int(h==0),q-b+int(h==1)]
+                      term=scale(dot(u,v),math.comb(r,a)*math.comb(q,b))
+                      out=term if out is None else add(out,term)
+              return out
+          def count(term,w,vec):
+              z=up(abs(term[0])+term[1]);factor=w.reshape((-1,)+(1,)*(z.ndim-1))
+              if vec:z=up(np.sqrt(up((z*z).sum(axis=-1)*(1+2.e-15)))) ;factor=w[:,None]
+              return float(up(z*factor).max())
+          def run(part):
+              ctx.prec=540;slab,half=divmod(part,2);Nt,Nq=1024,768
+              ends=[arb(0),arb(1)/4,arb(3)/4,arb(1)];dt=(ends[slab+1]-ends[slab])/2;lo=ends[slab]+dt*half
+              B,L=modes();A=ang(Nq)
+              _,c0,e0=fields([arb(0)],0,B,L);ref=jets(c0,e0,A)
+              ts=[lo+dt*(1-(arb.pi()*j/Nt).cos())/2 for j in range(Nt+1)]
+              keys=[(a,b,r,q) for a,b in [(0,0),(0,1),(1,1)] for r in range(3) for q in range(5) if r+q<=4]
+              fixed={k:metric(ref,k[2],k[3],k[0],k[1]) for k in keys}
+              best={k:0. for k in keys};bm={};dl=[];dh=[]
+              for start in range(0,len(ts),24):
+                  ds,c,e=fields(ts[start:start+24],slab,B,L);j=jets(c,e,A)
+                  wl=np.array([lower(z) for z in ds]);wh=np.array([upper(z) for z in ds]);dl.extend(wl);dh.extend(wh)
+                  wg=up(wh*wh)
+                  for a,b,r,q in keys:
+                      v=add(metric(j,r,q,a,b),fixed[a,b,r,q],-1);best[a,b,r,q]=max(best[a,b,r,q],count(v,wg,False))
+                  N=cross(j[1,0],j[0,1]);Nq1=add(cross(j[1,1],j[0,1]),cross(j[1,0],j[0,2]))
+                  Nqq=add(add(cross(j[1,2],j[0,1]),scale(cross(j[1,1],j[0,2]),2)),cross(j[1,0],j[0,3]))
+                  cs=[dot(N,j[0,2]),add(dot(Nq1,j[0,2]),dot(N,j[0,3])),add(add(dot(Nqq,j[0,2]),scale(dot(Nq1,j[0,3]),2)),dot(N,j[0,4]))]
+                  for label,val,k,vec in [('N',N,2,True),('Nq',Nq1,2,True),('Nqq',Nqq,2,True)]+[('c'+str(i),v,3,False) for i,v in enumerate(cs)]:
+                      wk=np.ones_like(wh)
+                      for h in range(k):wk=up(wk*wh)
+                      bm[label]=max(bm.get(label,0.),count(val,wk,vec))
+              def sec_time(n):return 1/(arb.pi()*n/(2*Nt)).cos()
+              def sec_angle(n):return 1/(arb.pi()*n/Nq).cos()
+              D=ex(max(dh))*sec_time(135)
+              floor=ex(min(dl))-(arb.pi()*135/(2*Nt))**2*D/2
+              assert floor>0
+              def bound(v,k):return upper(ex(v)*sec_time(136*k)*sec_angle(57*k)/floor**k)
+              res={'%d%d_r%dq%d'%k:bound(v,2) for k,v in best.items()}
+              env={k:bound(v,2 if k.startswith('N') else 3) for k,v in bm.items()}
+              # One exact real normal position correction has angular Gram discrepancy |d_q displacement|^2.
+              minarea=arb('.00269').sqrt();vmin=arb('.77258');bmin=arb('.16364392')*vmin**2
+              cmin=bmin*minarea;logB=ex(env['c1'])/cmin+ex(env['Nq'])/minarea
+              f=ex(res['11_r0q0'])/(2*bmin);fq=(ex(res['11_r0q1'])+ex(res['11_r0q0'])*logB)/(2*bmin)
+              # Weingarten: |normal_q| <= sup|k_i|*|P_q|, uniformly in the clock.
+              first=upper((fq+f*arb('3.024')*arb('1.392'))**2/vmin**2*10**9)
+              report=dict(part=part,native_x=.25,slab=slab,half=half,time_nodes=Nt+1,angle_nodes=Nq,Dmin=lower(floor),Dmax=upper(D),metric=res,geometry=env,first_normal_Gqq_ppb=first)
+              dest=Path('signed-ring-jets-%d.json'%part);dest.write_text(json.dumps(report,separators=(',',':'))+'\n')
+              print('SIGNED_RING_JETS',part,json.dumps(report,separators=(',',':')),hashlib.sha256(dest.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          SIGNEDRING
+          python -u signed_ring.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2635-whole-clock-signed-ring-${{ matrix.part }}
+          path: ${{ runner.temp }}/signed-ring-jets-*.json
