@@ -24,10 +24,10 @@ Put the first of these patches back in its displayed frame. For every $x_m$ a cl
 
 If $n'$ is the normal at $y_m$, then $\min_\pm|n_m\pm n'|\le 10\sqrt\eta$. To see this, travel arclength $\sqrt\eta$ in any initial unit tangent direction $v$ by a geodesic on the first surface. The resulting point differs from $x_m+\sqrt\eta\,v$ by at most $\eta$ by the curvature bound 2. Choose a point on the second surface within $\eta$ of this point. Its distance to $y_m$ is at most $\sqrt\eta+2\eta$ and its normal component relative to $y_m$ has magnitude at most the square of that distance. It follows that $|v\cdot n'|\le 5\sqrt\eta$ for every $v$, proving the assertion. These arguments need no common orientation.
 
-In the chosen frame the other screw field is $a\times x+c$ where $|a|=1$ and $|a\cdot c|=\lambda'$ is its positive pitch, also for reflected placements. At the second feet its norm is at most 6. It is tangent there, so
+In the chosen frame the other screw field is $a\times x+c$ where $|a|=1$ and $|a\cdot c|=\lambda'$ is its positive pitch, also for reflected placements. At the second feet its norm is at most 6. It is tangent there. At the central foot use also $|x_0|=r\le4$ and $|x_0-y_0|\le\eta$, giving $|c|\le\sqrt{4^2+2^2}+4+\eta<10$. Thus
 $$
            |n_m\cdot(a\times x_m+c)|\le 80\sqrt\eta,
-                    \qquad |c|\le 7.                                \tag{1}
+                    \qquad |c|\le 10.                                \tag{1}
 $$
 
 ## Determining the pitch
@@ -38,7 +38,7 @@ $$
 $$
 Indeed pass to complex exponentials of bases $1,e^{ib},e^{-ib}$ with the latter two repeated using the columns $m z^m$. Shifting the exponents $-2,\ldots,2$ to $0,\ldots,4$ preserves the determinant modulus by column additions and unit factors. Take one ordinary Vandermonde difference quotient at each repeated base. The two factors $b$ and the two real-to-complex column pairs give the prefactor. The lower bound follows from $|1-e^{ib}|\ge b/2$ and $2\sin b\ge b$.
 
-All entries have magnitude at most one. Cofactors are at most 24, hence every coefficient has magnitude at most $10^{32}\sqrt\eta$. The last pair has norm $\lambda\sqrt{A^2+B^2}\sqrt{a_x^2+a_y^2}$ by expanding the cross product. The constant is $C c_z+rB a_z=C(c_z-\lambda a_z)$ since the first screw is tangent. Thus $|(a_x,a_y)|<6\cdot10^{32}\sqrt\eta$ and $|c_z-\lambda a_z|\le 4\cdot10^{32}\sqrt\eta$. Using $|c|\le7$ and $|a|=1$ gives
+All entries have magnitude at most one. Cofactors are at most 24, hence every coefficient has magnitude at most $10^{32}\sqrt\eta$. The last pair has norm $\lambda\sqrt{A^2+B^2}\sqrt{a_x^2+a_y^2}$ by expanding the cross product. The constant is $C c_z+rB a_z=C(c_z-\lambda a_z)$ since the first screw is tangent. Thus $|(a_x,a_y)|<6\cdot10^{32}\sqrt\eta$ and $|c_z-\lambda a_z|\le 4\cdot10^{32}\sqrt\eta$. Using $|c|\le10$ and $|a|=1$ gives
 $$
        |\lambda'-\lambda|\le |a\cdot c-\lambda|
              <10^{34}\sqrt\eta<10^{-31}.
