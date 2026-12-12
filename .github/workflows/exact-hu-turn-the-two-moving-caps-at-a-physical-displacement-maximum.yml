@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: f18c1688264dbaeeb96dc10ba34497f21cbbb8c4
+          ref: 08b978d1b654c6948c43c89392c0289e0119f7b4
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
@@ -34,6 +34,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_average_actual_rotated_material_longitudes_of_the_returned_hu_world_with_a_fixed_positive_kernel.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_the_filtered_hu_cap_with_a_shared_signed_rigid_motion_witness_and_both_actual_principal_curvatures.py
             /topics/visible-flex-new-mechanism/scripts/r940_correct_all_registered_hu_time_sections_with_independent_cartesian_cap_fields_after_the_true_pose_fit.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_exactly_aligned_material_circles_of_the_returned_hu_world_while_preserving_both_entire_images.py
             /topics/visible-flex-new-mechanism/scripts/r940_test_all_global_rigid_poses_on_the_returned_hu_cap_by_true_antipodal_mark_quadratics.py
             /topics/visible-flex-new-mechanism/scripts/r940_glue_the_same_physical_hu_material_disks_by_interpolating_their_full_tangent_metrics_and_shape_operators.py
             /topics/visible-flex-new-mechanism/scripts/r940_interpolate_the_registered_first_and_second_forms_of_two_true_surface_disks_in_a_moving_orthonormal_frame.py
@@ -136,6 +137,10 @@ jobs:
           echo '47c42ba05dd28231891d6549c48a4f3c478056d6e40c3c59a9a3329b7adbd912  fitted-body.zip' | sha256sum -c -
           mkdir -p actual-pose/fitted-body
           python -m zipfile -e fitted-body.zip actual-pose/fitted-body
+          fetch_zip "repos/Rogerhu12/math-research-public/actions/artifacts/16590556078/zip" attained-hu-time.zip
+          echo 'a83bff2c64670f5ab672b4845196f8683ef96197f5ee9581d2ffee843e9ef5f0  attained-hu-time.zip' | sha256sum -c -
+          mkdir -p actual-pose/time-field
+          python -m zipfile -e attained-hu-time.zip actual-pose/time-field
           mkdir -p actual-pose/coupled actual-pose/normal
           python -m zipfile -e coupled.zip actual-pose/coupled
           python -m zipfile -e normal.zip actual-pose/normal
@@ -149,11 +154,11 @@ jobs:
       - name: Turn both actual plates while evaluating the full metric, focal ratios and normal feet
         run: |
           cd topics/visible-flex-new-mechanism/scripts
-          python r940_correct_all_registered_hu_time_sections_with_independent_cartesian_cap_fields_after_the_true_pose_fit.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results" "$GITHUB_WORKSPACE/actual-pose"
+          python r940_price_exactly_aligned_material_circles_of_the_returned_hu_world_while_preserving_both_entire_images.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results" "$GITHUB_WORKSPACE/actual-pose"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: independent-time-knot-hu-fields-and-signed-pose-repair-${{ github.run_id }}
+          name: aligned-material-orbits-of-the-lower-curvature-hu-image-${{ github.run_id }}
           path: results
           if-no-files-found: error
           retention-days: 30
