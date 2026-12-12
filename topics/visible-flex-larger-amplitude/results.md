@@ -29,3 +29,5 @@
 - [R2633](results/R2633-two-or-four-signed-contacts-determine-the-optimal-common-metric-at-a-material-point.md) 最优公共度量的相对谱峰由同向两接触或交替四接触定值，四条有时必需。
 
 - [R2819](results/R2819-one-whole-time-motion-passes-the-sparse-shell-systems-through-level-289.md) 同一 R2151 全时运动通过 R2870 第 3 至 289 级，三段下弦阈值 .003438764、.002616714、.002376743。
+
+- [R2902](results/R2902-convex-hull-of-double-contacts.md) 固定初度量或消去参考度量后，若每一正时刻两号同点饱和的像共线，则有全时严格一阶下降。一般障碍须承载于各时刻双饱和像的凸包。
