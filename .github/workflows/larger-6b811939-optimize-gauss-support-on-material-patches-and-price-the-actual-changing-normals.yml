@@ -1191,7 +1191,7 @@ jobs:
                   print('MATERIAL_GAUSS_TRAIN',spec,cap,best,len(rows),flush=True)
                   sol.append(np.rint(choice*2**28)/2**28)
               return sol
-          def sample(W,ref,grid,skip):
+          def material_sample(W,ref,grid,skip):
               return flatten_bundle(W,ref,len(grid[0]),skip),mchart(grid,ref,skip)
           def old_grid(shift,rep):
               def nodes(v):return np.unique(np.r_[v,(v[:-1,None]+np.diff(v)[:,None]*(np.arange(rep)+shift)/rep).ravel()])
@@ -1213,7 +1213,7 @@ jobs:
               print('MATERIAL_GAUSS_HASH',clock,hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
           def orig_pose(clock):
               def make(shift,p,skip):
-                  O,ref,grid=old_grid(shift,p);return sample(O.baseline(clock),ref,grid,skip)
+                  O,ref,grid=old_grid(shift,p);return material_sample(O.baseline(clock),ref,grid,skip)
               test_pose(make,clock,True)
           def run(part):
               global xnew,ynew,peak,pLevel
@@ -1390,7 +1390,7 @@ jobs:
                   T,F=acquire(p,shift);W=F+T.real(anchor,True)
                   for val,z in zip(ww,dirs):W+=val*T.real(z,True)
                   old=F+T.real(potbase,True);Y,_,_=physical_phi(old,pc,L);W+=ww[-2]*(Y-old)+ww[-1]*(Y-(F+T.real(anchor,True)))
-                  rec=sample(W,T.O.ref,T.grid,stride)
+                  rec=material_sample(W,T.O.ref,T.grid,stride)
                   del T,F,old,Y,W;gc.collect();return rec
               test_pose(lambda shift,p,skip:prime(p,shift,skip),target,False)
           if __name__=='__main__':
