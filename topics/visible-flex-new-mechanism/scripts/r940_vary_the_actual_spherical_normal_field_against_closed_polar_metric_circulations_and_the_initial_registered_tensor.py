@@ -1,5 +1,6 @@
 """Use closed position circulations of the normal-coordinate metric square root to vary the physical sphere."""
 from pathlib import Path
+from types import SimpleNamespace
 import json,sys
 import numpy as np
 from scipy.optimize import linprog
@@ -23,9 +24,18 @@ class Sphere:
         self.model=joint.Model(6);self.model.centers=list(np.split(self.axes,np.cumsum([2*k+1 for k in range(6)])))
         ns,self.w=joint.quad(order);self.tab=self.model.tab(ns);raw=free.first.last.RawGeometry(self.axes,ns)
         ref=raw.B@old['coeff'][0];_,_,A,M,_=free.geo.moments(ref,np.zeros_like(ref),raw.B@self.don,self.w,0.,0.,True)
-        self.target=[M,M*M-4*np.pi*A];self.offset=float(bal['offset'])+float(saved['offset'])
+        self.target=[M,M*M-4*np.pi*A];self.offset=float(bal['offset'])+float(saved['offset']);self.rawB=raw.B;self.cache={}
+        original=free.prev.Section(self.model,self.P[0],self.offset,self.tab,self.w,self.don,self.target)
+        fast=self.section(self.P[0]);assert abs(original.s-fast.s)+abs(original.d-fast.d)<1e-8
     def section(self,c):
-        return free.prev.Section(self.model,c,self.offset,self.tab,self.w,self.don,self.target)
+        key=c.tobytes()
+        if key in self.cache:return self.cache[key]
+        u,p,q,a,b,d=self.rawB@c;sq=u*u+p*p+q*q
+        area=self.w@(np.sqrt(sq)/u**3);mean=.5*(self.w@((a+d-(a*p*p+2*b*p*q+d*q*q)/sq)/u**2))
+        exc=mean*mean-4*np.pi*area
+        if min(u)<=0 or exc<=0:raise ValueError("invalid physical parallel moment root")
+        scale=np.sqrt(self.target[1]/exc);par=self.offset+(self.target[0]-scale*mean)/(4*np.pi)
+        self.cache[key]=SimpleNamespace(c=c.copy(),s=scale,d=par);return self.cache[key]
     def site(self,t,n):
         f=self.rawfield
         a=(1-t)*f[0]+t*f[1]+t*(1-t)*np.einsum('j,jab->ab',np.cos(np.arange(len(f)-2)*np.arccos(2*t-1)),f[2:])
@@ -110,19 +120,20 @@ def main():
         beta=max(v);eps=((1+beta)**2-1)/((1+beta)**2+1)
         print('ACTUAL MATERIAL NORMAL LOOP CIRCULATION',t,rr[sel].max(),beta,eps,max(abs(v-rr[sel])),flush=True)
     timebases=np.array([[t,4*t*(1-t)] for t in times]);seeds=cfg['degrees'];inds=[i for k in seeds for i in range(k*k,(k+1)**2)]
-    def data(t,pack,c,ids):
+    def data(t,pack,c,ids,small,gt):
         price=loop_rows(model,pack,c)[0]
-        val=metrics(model,t,gs[t],g0,c)[0].ravel()[ids]
+        val=metrics(model,t,small,gt,c)[0].ravel()[ids]
         return np.r_[price,val]
     weights=np.zeros((2,len(inds)));trials=[];selected=[]
     for iteration in range(cfg['steps']):
         allx=[];allj=[];types=[];origin=[];gpeak=max(np.max(abs(geo[t][0])) for t in times)
         for ti,t in enumerate(times):
             c=co[t]+np.eye(len(co[t]))[:,inds]@(timebases[ti]@weights);g=metrics(model,t,gs[t],g0,c)[0].ravel()
-            ids=np.argsort(-abs(g))[:cfg['gram_active']];p=chosen[t];row=data(t,p,c,ids)
+            ids=np.argsort(-abs(g))[:cfg['gram_active']];idx=np.unique(ids//2);small=model.site(t,grid[idx]);gt=g0[idx]
+            ids=2*np.searchsorted(idx,ids//2)+(ids%2);p=chosen[t];row=data(t,p,c,ids,small,gt)
             step=cfg['diff'];D=[]
             for k in inds:
-                dc=np.eye(len(c))[k]*step;D.append((data(t,p,c+dc,ids)-data(t,p,c-dc,ids))/(2*step))
+                dc=np.eye(len(c))[k]*step;D.append((data(t,p,c+dc,ids,small,gt)-data(t,p,c-dc,ids,small,gt))/(2*step))
             DD=np.stack(D,axis=1);J=(DD[:,None,:]*timebases[ti][None,:,None]).reshape(len(row),-1)
             allx.extend(row);allj.extend(J);types.extend([0]*p[2]+[1]*len(ids))
         x=np.asarray(allx);J=np.asarray(allj);types=np.asarray(types);lp=max(x[types==0]);gp=max(abs(x[types==1]))
