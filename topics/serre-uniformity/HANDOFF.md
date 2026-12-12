@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4ef18f1ad947923f1db4d4d196d67ff92f2bcb5f。
+最近读过 README 的提交：3e44a6cb44bb2c07bdfe3a3791cbe3520654ac13。
 
 ## 近期已证明
+
+- [**R2119-a-true-pole-only-conductor-at-twice-the-original-depth-with-no-coefficient-prime-exception**](results/R2119-a-true-pole-only-conductor-at-twice-the-original-depth-with-no-coefficient-prime-exception.md) 已证明。二处分歧且符号相消时，任意原深度 n，奇深真极点和深度未达 2n 的真极点并集乘积 C 满足 1≪(DC)^ε h_K√D(p^{-n}+C/p^{2n+k})，k 是最浅 p 深度截到 2n−1。无本位约化和同余例外。若 D≤p^{(1−δ)n} 则 DC≥p^{(2n+k)(1−o(1))}，只含真极点。
 
 - [**R2119-wild-toric-nonvanishing-by-fourier-separation-of-the-inducing-line**](results/R2119-wild-toric-nonvanishing-by-fourier-separation-of-the-inducing-line.md) 已证明。对 p 处匹配的原始野超尖点型，在所有变化二次域上给出全角族的中心非消失判据。若二处符号型或 Steinberg 匹配且全部中心值为零，则 1≪s(Dc)^ε h_K√D(1/m+c/(rm²))，其中 s 是方向核大小，m|r|m²/p。无类数、导子次数或分歧重合限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-matched-character-at-twice-the-cartan-depth-and-every-primitive-cusp-digit**](results/R2119-the-matched-character-at-twice-the-cartan-depth-and-every-primitive-cusp-digit.md) 已证明。任意实际 Cartan 深度 n，在模 p^{2n} 的 Cartan 线性部分上有匹配特征。其导出超尖点型在每一条有序尖点的幺幂作用下各原始加法频率重数一，匹配直线恰占模 p^n 的一个可逆剩余类。归一化投影的首项系数为 1/p^n，其余非零系数之比为单位根。真极点处野角阶也精确确定。
 
-- [**R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields**](results/R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields.md) 已证明。在 p≡3 模四的相对密度一素数层，对任意预定 p^{o(1)} 判别式范围和二处分歧、二挠符号相消的所有实际 Cartan 域，必须有奇深真极点落在相对任何可解 Frobenius 条件密度 ≤exp(−p^{1/√loglog p}) 的同一集合。无小阶同余例外。固定少量层损失可改用固定正幂的判别式和指数。
-
 ## 当前缺口和工作文件
 
-须在原曲线上确立整个方向特征族的局部匹配，同时区分哪些极点激活 p 幂导子。
+当 h_K>1 时已有判别式下界使这一计数未达实际范围。类数一时仍须排除任大单个真极点和任深分母。
 
-由原分点表示构造最大的无外分歧方向商，按真极点最浅深度推出实际判据。
+对另一个二处局部型实施同样的原分点角族，直接计数两个相对三次方向并检查 p 处的相消选择。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
