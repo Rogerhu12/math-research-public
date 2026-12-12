@@ -43,6 +43,7 @@ function certifyInitialDisk(options={}, goal=1300000000n){
     const l=circ(t[0]),u=circ(t[1]);let ca=[min(l[0][0],u[0][0]),t[0]<=0n&&t[1]>=0n?T:max(l[0][1],u[0][1])];
     let x=mul(r,clamp(ca,0n,T)),y=mul(r,[l[1][0],u[1][1]]);
     let z=add(C(315000000n),mul(C(600000000n),sub(one,smooth(div(sub(r,C(flat)),C(E-flat))))));
+    if(options.heightBudgetBillionths){const error=BigInt(options.heightBudgetBillionths);z=[z[0]-error,z[1]+error];}
     const gate=z=>smooth(div(sub(z,C(319000000n)),C(301000000n)));
     const g=gate(z);x=mul(x,add(one,rat(g,1n,2n)));const grow=mul(C(spread),smooth(div(sub(r,C(A)),C(width))));
     y=mul(y,add(sub(one,rat(g,96n,100n)),mul(g,grow)));
@@ -112,9 +113,10 @@ function makeWorld(){
     const tube=opt.tube||.29,twist=opt.twist||.53,lower=opt.lower||.319,upper=opt.upper||.62;
     const inner=opt.flat||.79,twcore=opt.twcore||.05,spread=opt.spread||0,width=opt.width||.095;
     const h=.915+.135*sm(J(3*t))[0],alpha=.997*(1-sm(J(3*t-1))[0]),beta=Math.PI/2*sm(J(3*t-2))[0];
-    let x=J(x0,1),y=J(y0,0,1),rs=sq(x);rs=add(rs,sq(y));
+    let x=J(x0,opt.heightProbe?0:1),y=J(y0,0,opt.heightProbe?0:1),rs=sq(x);rs=add(rs,sq(y));
     let f=rs[0]<=inner**2?J(1):sub(J(1),sm(scale(plus(sqrt(rs),-inner),1/(1.025-inner))));
-    let z=plus(scale(f,h-.315),.315);const gate=z=>sm(scale(plus(z,-lower),1/(upper-lower)));
+    let z=plus(scale(f,h-.315),.315);if(opt.heightProbe)z[1]=1;
+    if(opt.lift)z=add(z,opt.lift(x0,y0));const gate=z=>sm(scale(plus(z,-lower),1/(upper-lower)));
     let g=gate(z);x=mul(x,plus(scale(g,.5),1));const ext=rs[0]<=.79**2?J(0):sm(scale(plus(sqrt(rs),-.79),1/width));
     y=mul(y,add(plus(scale(g,-.96),1),scale(mul(g,ext),spread)));
     let dz=plus(z,-h),rr=add(sq(y),sq(dz)),tw=scale(sub(J(1),sm(scale(plus(rr,-(twcore**2)),1/(twist**2-twcore**2)))),Math.PI/2-beta);
@@ -197,4 +199,4 @@ function main(){
     finiteDifference:auditJets(world),initial:inspectWorld(world,29,42,13,base),
     spread:inspectWorld(world,29,42,13,spread)},null,2));
 }
-if(typeof module!=='undefined'){module.exports={makeWorld,inspectWorld,certifyInitialDisk,meridianCertificate};if(require.main===module)main();}
+if(typeof module!=='undefined'){module.exports={makeWorld,inspectWorld,certifyInitialDisk,meridianCertificate,auditJets};if(require.main===module)main();}
