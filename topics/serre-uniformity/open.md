@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-weighted-unit-lattice-through-all-attained-depths**](results/R2119-the-weighted-unit-lattice-through-all-attained-depths.md) 已证明。任意已达深度 n，K(μ_{p^n}) 的每个真极点赋值深度精确为 v_p(−v_r(j))−1。相应单位根式候选群的阶等于 p^{n+浅极点数} 乘一个显式加权类群商的阶。扣除 p 处规范后给出域的数目上界。
+
+穿过中间层的范数只保住每个真极点的一位。要控制余下 n−1 层，须在取反圆分范数之前处理各极点的理想类。 在反圆分中间域上直接清除能主化的极点，再用整点的满范数结果证明全部双倍层的唯一性与统一计数。
+
 [**R2119-the-full-doubled-anticyclotomic-field-of-an-integral-source**](results/R2119-the-full-doubled-anticyclotomic-field-of-an-integral-source.md) 已证明。整点的整个双倍层反圆分域（次数 p^{2h−1}）只由 K,p,h 决定，无任何类数假设。先在已知的中间域上除圆分差，再取反圆分范数，得到整个单位格的生成元；另用同一根式付单位根。由此排除反射类群主化，消去全部未分歧扭转。
 
 完整野域已唯一，仍需使这一唯一域给出的 Frobenius 与原曲线迹矛盾，且非整点可能改变根式。 将完整域唯一性接入单一旋转商的全深度原点计数，研究带极点时哪些整格仍有满范数。
