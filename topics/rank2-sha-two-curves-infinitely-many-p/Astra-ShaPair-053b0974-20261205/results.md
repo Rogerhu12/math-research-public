@@ -33,3 +33,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.868.** [Both complete auxiliary Sha groups in the fixed Gaussian orbit index](results/R57-868.md). 用换行互反与逆不同理想的周期确定两簇全部素数的共同上界。短族上原辅助簇整个 Ш 的阶至多 (C√ℓ log ℓ)^(p−1)，t≤(25/67+o(1))p，原 Ш[p] 维数至多 (50/67+o(1))p。
 
 - **R57.869.** [A first angular component at wild conductor $p^2$](results/R57-869.md). 对每个充分大惰性 p，固定映射在导子 p² 的第一角分量的参数赋值至少 p+2。原 Ш[p] 非零时至少 2p+3。区分原通常 Kummer 像与首项靠分歧跳跃 1 和 2p²−1，不预设扭后条件。
+
+- **R57.870.** [Nonzero fixed modular projections for wild descent and density one in characteristic zero at the moving degrees](results/R57-870.md). 用同一条原曲线的两个投影做野分歧下降。两行都可选到固定的 CM 圆盘展开，使五次项非零且对相对密度一的惰性 p，p+2 次项在特征零非零。仍需逐 p 的整除控制。
