@@ -98,7 +98,7 @@ int classify(int i,int j,const Tile&t,int floor,int prior,bool*adverse=nullptr){
         ChartGram L,U;
         for(int k=0;k<3;k++){
             L[k]=scale2*M[k]-(I(1)-I(requested[n]))*c*g[k];
-            U[k]=(I(1)+I(requested[n]))*c*g[k]-scale2*M[k];
+            U[k]=(I(1)+I(requested[n]))*c*g[k]-M[k];
         }
         auto neg=[](const ChartGram&v){return v[0].h<0||v[2].h<0||(v[0]*v[2]-sq(v[1])).h<0;};
         if(adverse&&n==floor&&(neg(L)||neg(U)))*adverse=true;

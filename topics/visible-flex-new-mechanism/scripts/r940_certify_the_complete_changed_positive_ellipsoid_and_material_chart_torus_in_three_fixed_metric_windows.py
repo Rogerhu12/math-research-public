@@ -97,8 +97,9 @@ def main():
     txt=Path('true-positive-chart-and-ellipsoids.meta')
     def line(values):return ' '.join(str(int(v)) for v in values)+'\n'
     txt.write_text(line([len(NODES),*SHAPE,UNIT])+''.join(line([k,*z]) for k,z in zip(NODES,u)))
+    print("saved anisotropy and selected independent spectral values",true["image_anisotropy_on_knots"],true["fine_donor"],true["accepted"][selected],flush=True)
     result=certify_chart(K,ref,w,c,d,rd,f,fd,'frozen_positive_chart_ellipsoids.hpp')
-    report=dict(finished=True,donor=RUN,donor_archive=ZIP,candidate_run=SELECTED_RUN,candidate_archive=SELECTED_ZIP,choice=selected,material_lip=[lip,UNIT],moving_ellipsoid=True,static_product=list(map(int,pr)),physical_scale=[alpha.numerator,alpha.denominator],diameter_cap=str(alpha*cap),tube_radius=str(alpha*cap/10),signed=row['endpoint']['signed'],image=row['endpoint']['image'],**result)
+    report=dict(finished=True,donor=RUN,donor_archive=ZIP,candidate_run=SELECTED_RUN,candidate_archive=SELECTED_ZIP,choice=selected,material_lip=[lip,UNIT],moving_ellipsoid=True,simultaneous_physical_scales=[[1,1],[alpha.numerator,alpha.denominator]],unscaled_cap=str(cap),unscaled_radius=str(cap/10),static_product=list(map(int,pr)),physical_scale=[alpha.numerator,alpha.denominator],diameter_cap=str(alpha*cap),tube_radius=str(alpha*cap/10),signed=row['endpoint']['signed'],image=row['endpoint']['image'],**result)
     (o/OUT).write_text(json.dumps(report))
     print('all actual rolling ellipsoid metric windows',result,flush=True)
 if __name__=='__main__':main()
