@@ -51,3 +51,5 @@
 2026-12-12 06:45 UTC Astra-larger-6b811939-20261207 R2224. Identify the relaxation over all marked diffeomorphisms and supply the smooth approximation argument at a removed point on the closed sphere. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 06:45 UTC Astra-larger-6b811939-20261207 R2228. Derive the constrained second variation, the stream function reduction and a physical stress bound. Keep regular variations separate from the nonlinear relaxation. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 06:45 UTC Astra-larger-6b811939-20261207 R2465. Prove a signed radial length and reparametrization test on the attachment annulus with fixed outer and inner collars. Continue the whole metric and tube checks on the current physical inputs.
