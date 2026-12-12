@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f77a5e3589b5ddc186950fb046dfdff7e0ec0e8d。
+最近已读公开根与本题 README 的提交：c60a61e7a8528280234fdd2310ee34fba54b5162。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。
 
-[三镜球只余法管边界](results/R940-only-the-tube-can-stop-uniform-descent-on-a-three-mirror-sphere-at-one-fixed-initial-metric.md) T18光滑化后改用初面g，全时初面六标冻、同刻双宏统一；整面误趋0或最小管→.29883。不假设梯度模。待控管、实算和固定精化。
+[管壁须在峰点邻域正面积累积](results/R940-contact-must-accumulate-in-positive-area-at-a-maximizing-material-point.md) 固定光滑初g、六标和双宏。若正下确界则极限接触图两端投影在某峰每邻域正面积，余处无球平片且服从实双极正交关系。待排稠密焦。
 
 [同靶六十五实姿](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#sixty-five-sampled-whole-positions-with-the-seventeen-position-metric) 新24内姿选网峰≤128.458 ppm，4–6、6–9两隙三次<109 ppm焦<.997，余隙仍有失败。续真实短弦。
 
