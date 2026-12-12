@@ -1,0 +1,11 @@
+{
+  "order": 64,
+  "normalization_order": 59,
+  "levels": [
+    4,
+    5,
+    6
+  ],
+  "diameter_goal": 7.2,
+  "direction_net": 80
+}
