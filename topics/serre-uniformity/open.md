@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-ramified-cm-trace-calibrates-every-reflection-sign**](results/R2119-the-ramified-cm-trace-calibrates-every-reflection-sign.md) 已证明。反射素数 r 的判别式 −r 最大阶 CM 迹在其自身分歧素数 r 的形式约化模二恰等于 1728 上由 Frobenius 给定的标记。由此每两个射线符号之比等于同一对 CM 迹在 p 和无穷处的两个标记差之积。纳入 r=3 后可由任一反射素数与原点的两位直接定标。
+
+反射符号的相对常数已经由标准 CM 迹确定。在无反射分歧素数或全部同号时仍须结合其他标记和高度来排除原点。 比较 j=0 相遇给出的两位和实际反射约束，处理二处的细分形变和完整符号域上的秩限制。
+
 [**R2119-the-integral-sign-field-and-all-prime-divisors-at-the-gaussian-fibre**](results/R2119-the-integral-sign-field-and-all-prime-divisors-at-the-gaussian-fibre.md) 已证明。p≡1 mod8 的实际整 j 满足 K=Q(√−|j−1728|)，判别式为奇数，二进赋值只可能为 0、4、至少 12。所有反射分歧素数 r≥5 共享同一四次射线符号。每个 1 mod4 的素因子 r∣j−1728，包括偶重因子，均为 A²+4p²B²。按实际域分裂型把两种符号检验延伸到偶重因子。
 
 同一符号和表示条件已同时约束原点及其实际分歧域，但仍未强制出现取禁号的因子，也未处理全部 p 的绝对排除。 在反射素数自身的坏 CM 约化处校准共同符号、纳入三，并检验 j 的素因子与 j−1728 之间的相容性。
