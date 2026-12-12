@@ -832,6 +832,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                     import r940_fit_shared_interior_and_exterior_cylinder_fields_to_the_retained_fifth_sphere_without_freezing_the_solid_waist as rim_fields
                                                     moved=list(directory.rglob('two-moving-spatial-knot-grids-on-the-returned-real-fifth-sphere-half-step.json'))
                                                     if len(moved)!=1:raise ValueError('the attained moving spatial knots are required')
+                                                    if config.get('release_the_common_initial_metric_inside_the_true_hulls_of_all_fifth_sphere_sections'):
+                                                        import r940_rebuild_each_fifth_sphere_inside_its_own_hull_while_solving_for_one_actual_initial_metric_across_all_times as hull_fields
+                                                        layers=list(directory.rglob('fifth-true-cylinder-interior-and-exterior-world-corrections.json'))
+                                                        if len(layers)!=1:raise ValueError('the completed cylinder interior and exterior field is required')
+                                                        return hull_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],grid,contact,r,out/'convex-hull-sections-and-common-initial-metric',merit)
                                                     return rim_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],grid,contact,r,out/'interior-exterior-waist-fields',merit)
                                                 return moving_boxes.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],grid,contact,r,out/'two-moving-spatial-knot-boxes',merit)
                                             return geometry_fix.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],grid,contact,r,out/'separated-geometry-on-the-new-initial-metric',merit)
