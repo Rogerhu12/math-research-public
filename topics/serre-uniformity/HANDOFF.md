@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9513590566aaf5afb0a94751033ed70751bd70cf。
+最近读过 README 的提交：b1420132c32a017acedb28bee7a98e51d7cdc255。
 
 ## 近期已证明
+
+- [**R2119-the-exact-rational-cuspidal-subgroup-of-the-original-normalizer-away-from-six**](results/R2119-the-exact-rational-cuspidal-subgroup-of-the-original-normalizer-away-from-six.md) 已证明。原 J_ns⁺(p) 几何尖点子群的有理不动部分去掉 2、3 后恰为循环群，阶为 gcd(e,Merel 对数) 的素于六部分 m。显式生成元在全部原同源目标差的普通 Kummer 配对等于 T₀ 模 m 次幂。以局部超奇异模型证满阶，不需假定有全局例外点。
 
 - [**R2119-an-absolute-exponent-for-all-squarefree-auxiliary-cuspidal-units**](results/R2119-an-absolute-exponent-for-all-squarefree-auxiliary-cuspidal-units.md) 已证明。任意至少两个素因子的平方自由辅助级 N，在实际射影直线合成域上一切尖点单位的 24 次幂均为单素级判别式比的拉回乘积乘常数。因此在所有退化推前的公共核上范数配对指数整除 gcd(24,e)，包括不连通分支，无满像限制。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-cyclic-tate-class-behind-the-thirteen-new-cuspidal-norm**](results/R2119-the-cyclic-tate-class-behind-the-thirteen-new-cuspidal-norm.md) 已证明。尖点范数来自全局循环 Tate 类 b。在 13 新商上投影的 ℓ≥5 主部是分圆特征乘有理尖点扭点，对偶商上对应普通 Kummer 配对。实际原直线差也有全局对偶提升，13 处精确阶为 ordΓ(13)/gcd(12,ordΓ(13))。
 
-- [**R2119-nearly-cubic-free-rank-simultaneously-at-moving-auxiliary-primes**](results/R2119-nearly-cubic-free-rank-simultaneously-at-moving-auxiliary-primes.md) 已证明。每个可变辅助素数 r 的实际精确 rp² 级有理自由秩 ≥r^{3−o(1)}，满像时 ≫r³/log r。在区间全部辅助标记的共同曲线上，原直线域合成域上可同时实现总秩 ≥R^{4−o(1)}。用旋转和惯性特征的联合共轭处理分圆域交叠。
-
 ## 当前缺口和工作文件
 
-须控制整旧新交叠，或构造不经尖点单位的独立全局泛函。
+从有理尖点扭点走向原同源目标差在未加辅助级的 Jacobian 中的自由支撑。
 
-比较 p 处超奇异公共函数与原 Jacobian 的整 Hecke 作用及 Merel 数。
+计算基级实际目标差的 Hecke 商、各角的重数以及与辅助级精确支撑的比较。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-exact-rational-cuspidal-subgroup-of-the-original-normalizer-away-from-six**](results/R2119-the-exact-rational-cuspidal-subgroup-of-the-original-normalizer-away-from-six.md) 已证明。原 J_ns⁺(p) 几何尖点子群的有理不动部分去掉 2、3 后恰为循环群，阶为 gcd(e,Merel 对数) 的素于六部分 m。显式生成元在全部原同源目标差的普通 Kummer 配对等于 T₀ 模 m 次幂。以局部超奇异模型证满阶，不需假定有全局例外点。
+
 - [**R2119-an-absolute-exponent-for-all-squarefree-auxiliary-cuspidal-units**](results/R2119-an-absolute-exponent-for-all-squarefree-auxiliary-cuspidal-units.md) 已证明。任意至少两个素因子的平方自由辅助级 N，在实际射影直线合成域上一切尖点单位的 24 次幂均为单素级判别式比的拉回乘积乘常数。因此在所有退化推前的公共核上范数配对指数整除 gcd(24,e)，包括不连通分支，无满像限制。
 
 - [**R2119-unconditional-line-kummer-classes-with-exact-local-powers-and-ray-relations**](results/R2119-unconditional-line-kummer-classes-with-exact-local-powers-and-ray-relations.md) 已证明。任意 5≤r<p，原直线增广格有等变循环下降类 T₀，在每个 p 位模 e 次幂恰等于 p 的显式幂，在真极点为 Merel 对数乘判别式赋值的负数，别处赋值为零模 e。无满像、Merel 或整性限制，含 2 和 3 主部，给出射线类等式，满像时 p 赋值商至少含 r−1 个满阶循环因子。
