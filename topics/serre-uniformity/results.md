@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module**](results/R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module.md) 已证明。p≡3 模四、主系列标号为非平凡奇阶。若其平方特征及逆特征的两个显式模二有限和都非零且平方特征在二处非平凡，4p² 符号型每个该标号恰有一条模二可约的复特征线。直接用 Weierstrass 横坐标构造两个常数项，以 Hasse 正合列控制整个主分量。
+
 - [**R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime**](results/R2119-quadratic-conductor-multiplicity-without-a-congruence-condition-on-the-inert-prime.md) 已证明。二处分歧的固定虚二次域，任意充分大惰性层 p，在二处和二挠符号匹配且奇局部因子均二次时，真实导子必须使 p^{2−o(1)} 条标号特征线的模二检验失效。消去了 p≡3 模四的限制。二阶元有固定射影直线时改用完整单位和的像格，截断系数环保留全部径向幂零信息。
 
 - [**R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification**](results/R2119-separating-two-angular-sets-of-unequal-orders-through-the-entire-radial-ramification.md) 已证明。对 p−1 上二或三的任意幂，证明全径向的角阶分离定理。只要合并后有线性多个有界度的非零图项，及每个低指数角的好系统数为对数级，便迫使失效维数和达到 p² exp(−C L₂ L₃)。允许左右角阶不同，不要求特征形的伽罗瓦作用经角群分解。
