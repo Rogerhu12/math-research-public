@@ -69,3 +69,5 @@
 - [R2474](results/R2474-a-one-sided-position-test-for-reach-and-both-displacements-with-material-drift.md) 全时单向像距≤.00032、主曲率≤3.0236 即可传递嵌入、reach≥.33072 和两位移；镜像固定轴让大幅材料重标仍保留腰弦。 终端重连后已恢复逐次限定课题路径的 Git 推送。
 
 - [R2419](results/R2419-actual-raw-Gram-witnesses-at-133-times-and-outside-the-horizontal-wave-rings.md) 133 钟 931 个真标签，原运动峰严格夹于 2.6108966477 至 7.400849 ppb；132 个整面筛选峰在拟修环外，单纯逐时缩放仍超 2.27753 ppb。
+
+- [R2216](results/R2216-two-trace-free-equations-on-the-complete-original-sphere-fall-below-a-tenth-of-a-ppb-at-both-early-clocks.md) 实物保角重标使两早钟无迹误差降到 .081733 和 .067366 ppb，但标量部分都超过 3 ppb；R2200 第四物面还需更细坐标。
