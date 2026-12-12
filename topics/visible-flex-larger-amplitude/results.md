@@ -32,3 +32,5 @@
 - [R2569](results/R2569-exact-angular-metric-from-three-dimensional-material-tangents.md) 补正 R2160 已建立的角度量归一化归属。R2569 的新结果是全变分、剩余两项的定价、两枚 B 实物检验及原球全时位置上界 3.50e−6。
 
 - [R2276](results/R2276-the-initial-area-and-signed-total-mean-curvature-are-recovered-on-one-closed-thick-motion.md) 全时精确恢复初始面积与有向总平均曲率且保住厚度与位移，全时相对误差界仍过大。
+
+- [R2280](results/R2280-the-true-full-sphere-maximum-metric-error-drops-at-four-physical-clocks.md) R2151 固定原度量四个时刻完整球面实际最大值各降至少 38%，5/256 的帽峰却上升。

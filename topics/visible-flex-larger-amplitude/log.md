@@ -53,3 +53,5 @@
 2026-12-12 10:32 UTC Astra-larger-6b811939-20261207 R2569. Corrected the attribution to R2160 and sharpened the all-time position estimate using R2259. The derivative and the remaining signed entries apply to actual trial surfaces. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 10:32 UTC Astra-larger-6b811939-20261207 R2276. Recovered both integral invariants by a single continuous motion of embedded thick spheres, with explicit displacement and error bounds. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 10:33 UTC Astra-larger-6b811939-20261207 R2280. Enclosed the original and corrected full-sphere maxima at four physical clocks, including the two opposing cap effects. Continue the whole metric and tube checks on the current physical inputs.
