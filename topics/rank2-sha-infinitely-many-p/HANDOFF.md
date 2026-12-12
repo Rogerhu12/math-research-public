@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：29d84f97be1626f822c81b45b31eb37750ac82ec
+最近读过的提交：fb74cec88e6f49fb10d97710dd4b770dbdaff2f3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2461：A strict quarter bound with a square-root gap for the actual one-sided period and the original Selmer dimension
-
-正下对数密度的研究素数 $r$，各有幂次多个分裂辅助 $q$，两侧原标记周期阶 $u$ 同时满足 $\dim\mathrm{Sel}_r(E/\mathbf Q)\le u\le(r-1)/4-(1-o(1))\sqrt r/2$。R2457 的真大系数与稀疏整 Gauss 商矛盾，排除整个四分之一以上范围。[完整证明](results/R2461-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md)。
-
 ### R2462：An arbitrary number of genuine first derivative axes from one residual Heegner orbit at the same prime
 
 始于同一 $p$ 阶 $m>0$ 的真实 Heegner 残余轨道，可添任意多导子使真迹 $D_{p-m}^{(1)}\prod_{i\ge2}D_1^{(i)}U_s\ne0$，轨道维数至少 $m(p-1)^{s-1}$。以最高不变向量的实际下降选 Chebotarev 素数，新轴全取首导数。[完整证明](results/R2462-an-arbitrary-number-of-genuine-first-derivative-axes-from-one-residual-heegner-orbit-at-the-same-prime.md)。
+
+### R2463：One effective auxiliary isolates the genuine unit angular row and attains all original primary minima
+
+任意有限批强分裂研究素数，同一异常辅助只留原已除尽 $b=1$ 真角为指定单位，余角清到 $j_r$ 位。两旧点模 $r$ 成基，$\gcd(N,B_2(q))$ 达真实最小截断，$\log q\ll_F (\prod\varphi(r^{j_r})^2)\log(2MN)$。[完整证明](results/R2463-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md)。
