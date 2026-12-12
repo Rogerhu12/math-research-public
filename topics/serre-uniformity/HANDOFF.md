@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：45c978b42aa21a955a93eec3158e8b4f5d1b6a45。
+最近读过 README 的提交：eeca89b0b07e460d07c3ea0d4715c85e013fc611。
 
 ## 近期已证明
+
+- [**R2119-both-actual-binary-orientations-at-a-matched-wild-steinberg-system**](results/R2119-both-actual-binary-orientations-at-a-matched-wild-steinberg-system.md) 已证明。若二挠 S₃ 域的二次子域是实际 Cartan 域，则有真极点时，每个匹配水平 2p^{4n} 的新形式在任一指定相对三次方向都有非零有理化分量。二处惰性且乘积特征未分歧、平方阶大于二时，全部相应中心值为零。无需三整除角阶。
 
 - [**R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system**](results/R2119-simultaneous-central-zeros-at-every-matched-wild-supercuspidal-system.md) 已证明。若有真极点，匹配角特征平方阶大于二时，所有水平 p^{4n} 及符号型 4p^{4n} 的匹配新形式在实际角特征处的 Rankin 中心值同时为零。允许 p 处完全抵消和二处共同分歧。另证二处 Steinberg 的联合零秩判据。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-uniform-physical-rank-bound-at-true-poles-for-moving-fields-and-every-large-principal-order**](results/R2119-a-uniform-physical-rank-bound-at-true-poles-for-moving-fields-and-every-large-principal-order.md) 已证明。非整 j、二处不分裂的变化 Cartan 域，在二挠标记匹配和奇导子局部同为二次或三次时，任取大阶主系列标号 m 及可删因子乘积 Q，只要 m>(2DQ)^C·2^{ω(p−1)+ω(p+1)}τ(p+1)，其余导子必须击中 ≥p/(2DQ)^C 条复线。所有 p 同余类均可，C 绝对，允许三处野导子。含双有限和与三处剩余不可约判据。
 
-- [**R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields**](results/R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields.md) 已证明。对变化的二处不分裂虚二次域，证明全类群分离的绝对多项式界。相同普通类中两个小的平移候选之比落入有界角核，故其分裂赋值差完全一致。每类只须避开一个分裂素数，用四维筛一次选出小范数代表。含任意移动奇导子乘积、模二与模三、单一主系列权重及正规化子。
-
 ## 当前缺口和工作文件
 
-要用实际野特征在同一匹配型中构造一个非零周期。真极点可以改变角导子，不能套用无共同分歧的 Euler 因子比较。
+必须在同一 p 型和二处局部型上给出非零周期，且处理真极点带入的任大导子。
 
-补全二处 Steinberg 的实际标记，再做定四元数上匹配诱导直线与全类群的碰撞估计。
+转向匹配 p 型的定四元数周期。先分离极小诱导直线上的有向最优嵌入，再利用整族角特征分离更深的重合。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
