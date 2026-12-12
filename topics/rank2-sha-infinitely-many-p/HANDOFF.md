@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：908ed9cf955e09acb2f3ebae9cc92c7df6d9be08
+最近读过的提交：aae757807e264a3a28f0f9b9e9d0640eeda6ce36
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2393：A converse to the first obstruction test and simultaneous central nonvanishing at all liftable tame orders
-
-对密度一研究素数，任意正则导子上可升至 $r^2$ 阶的方向，第一提升障碍可逆当且仅当真实周期赋值为 $s=\dim\operatorname{Sel}_r(E/\mathbf Q)$。此时其全部任意深度正则提升的各单值同时非零，所有周期赋值均为 $s$。每个给定深度有正密度单素导子同时通过，并可指定任意可逆交替矩阵至标量。[完整证明](results/R2393-a-converse-to-the-first-obstruction-test-and-simultaneous-central-nonvanishing-at-all-liftable-tame-orders.md)。
-
 ### R2394：Squarefree relative discriminants for small symmetric fields splitting the actual isogeny class
 
 固定处处良底域上，单同源 $d=n$ 或全 $[n]$ 取 $d=n^2$，每个通常升均有满 $S_d$ 点域实现 Kummer，点高与对数根判别式之和 $O(\log d)$，相对判别式无平方因子且与 $2n$ 互素。交错正规闭包在变动二次域上处处未分歧。[完整证明](results/R2394-squarefree-relative-discriminants-for-small-symmetric-fields-splitting-the-actual-isogeny-class.md)。
@@ -42,3 +38,7 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 ### R2395：The orthogonal of the discrete tame image is the original divisible Selmer subgroup at every optimal depth
 
 完整循环范数核给 $S_m[r^m]$ 完美交替配对，$(\tau S_m)^\perp$ 恰为原可除 Selmer 的 $r^m$ 截断。深度一配对与 $D_u$ 成比例。一非零旧点落在实际像的最优素条件频率为 $(r^{s-c}-1)/(r^{s-1}-1)$，精确读出原余秩。[完整证明](results/R2395-the-orthogonal-of-the-discrete-tame-image-is-the-original-divisible-selmer-subgroup-at-every-optimal-depth.md)。
+
+### R2396：An unconditional Linnik bound at the optimal support and an exact minimum abelian base for the strict CM tests
+
+最少检测素数及最小点数成本下，无条件有 $\log\ell_j\ll_E n_j\sum_p(a_{jp}m_p+2)\log p$。$n_j=\prod(p-1)^{a_{jp}}$ 是目标 Frobenius 类相交的交换子群最低指数，未知严格类只加未分歧字符。[完整证明](results/R2396-an-unconditional-linnik-bound-at-the-optimal-support-and-an-exact-minimum-abelian-base-for-the-strict-cm-tests.md)。
