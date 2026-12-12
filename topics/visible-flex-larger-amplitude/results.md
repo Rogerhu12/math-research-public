@@ -101,3 +101,5 @@
 - [R2294](results/R2294-two-interacting-finite-waves-on-ten-real-shoulder-patches.md) 五时十片直接求真实双波位置和两阶导数。三个中心低于 .01 ppb，最小 .000496 ppb；同片最大误差仍可升至 .836535 ppb。
 
 - [R2263](results/R2263-whitened-whole-domain-gram-bounds-for-the-fourth-position-simplex.md) R2167 前三方向及原点全部凸组合，完整闭球、全时段的相对谱误差严格 ≤43.458869 ppb。
+
+- [R2160](results/R2160-a-closed-global-angular-normalization-on-the-physical-fine-sphere.md) 固定 R2151 初面与时段，构成全球角向度量完全相等的实物映射。两极三项也精确，距原映射小于 .00018。
