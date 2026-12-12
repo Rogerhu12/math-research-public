@@ -48,9 +48,9 @@
 
 ## C exact jet extension
 
-[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。邻腰、邻极的实弦六增益择3/4，初g变化≤2e−15；三Gram .57097860、焦1.05980968、普通1.04885710、硬1.01223400、整圈亏.00219010。下一步恢复此实物，初相保持凸包，后时弦放开两号。
+[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。近腰及近极实弦3/4末物的初g变化≤2e−15，谱.57097860、焦1.05980968、普通1.04885710、硬1.01223400、整圈亏.00219010。后时两号弦从此实物接。
 
-[双坡 Hu](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)。旧凸U回壁迫共同误>.7242。新沟截有全时正宽1 ppm领和.270259本领管；两弧两直面占42.90768%截周、全纵宽三Gram精确，余四坡。真横路证距芯≤.13482的三站不能刚复制初圆。另一真周长弧材+逐截刚转在 .4 仍谱.843815、焦7.14774。
+[双坡 Hu 的三标](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)迫远侧直面与初圆各自任取刚姿仍有共谱误>.0428。[新不对称闭截](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)只展开保护面，以唯一连续补角闭合全截，中央全时正宽1 ppm领；外侧39.1015%整纵宽精确，余两宽坡要匹配。
 
 ## D cap　Bour 环面的共同度量
 
