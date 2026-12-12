@@ -85,3 +85,5 @@
 - [R2244](results/R2244-exact-area-at-every-material-point-with-a-quadratic-bound-on-the-mean-metric-excess.md) 保持六个标记和全时厚度，逐点精确面积配准后，球均半迹超额受原谱误差平方控制。
 
 - [R2471](results/R2471-gauss-compatible-cubic-position-jets-and-their-actual-contact-radii.md) 三阶实物喷在最坏初期肩点半径 .004 内测到 .002003 ppb，末时盘 .005066 ppb，带截断拼接后回升。
+
+- [R2466](results/R2466-physical-difference-development-across-the-native-shoulder-joins.md) 实物差分延拓七钟至 x=.4 独立峰低于 .000843 ppb；至 x=1.6 三档峰为 122.083、40.215、.93123 ppb。
