@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2200（The sharp sum of all elementary-divisor costs by mixed orbit polytopes）**。任意有限群整格的一阶上同调中，独立初等因子 $p^{m_i}$ 总共强迫非固定秩至少 $\sum_i(p^{m_i}-1)$，由轨道多面体的混合格点计数证明。原两型任意无新 $p$ 挠的 Galois 反射域均有同一下界，去掉群结构和生成元数限制。中心 CM 整时惰性处最小可见维数也恰为 $p^m$。[完整证明](results/R2200-the-sharp-sum-of-all-elementary-divisor-costs-by-mixed-orbit-polytopes.md)。
+
 - **R2198（Saturating genuine Euler point lattices and reading a tame crossing at one fixed Frobenius for every study prime）**。一个分裂 Kummer 检验素证明真点模 $p$、$z^k$ 的全球可除与整格饱和。固定旧素 11 的算术 Frobenius 跨所有 $p,m$ 及轴读取形式分支与真全局商的挠差。交叉值的单槽阶 $p^a$ 对应分支域 $D(E[\pi^a])$，11 的残余度为 $\operatorname{ord}_{p^a}(-11)$。[完整证明](results/R2198-saturating-genuine-euler-point-lattices-and-reading-a-tame-crossing-at-one-fixed-frobenius.md)。
 
 - **R2197（Orbit polytopes and the exponential dimension cost of visibility in geometric powers）**。有限 $p$ 群作用下，轨道凸包的 Ehrhart 多项式给不变投影最佳分母界。几何 $E_{225}^g$ 中消去阶 $p^m$ 类必须有 $p^m\ll g^2\log\log p$，任意极化和扭均可。分裂且中心 CM 在 Tate 格上整时，每个通常类最小可见维数精确为 $p^m$，由闭点的 Weil 限制达到。[完整证明](results/R2197-orbit-polytopes-and-the-exponential-dimension-cost-of-visibility-in-geometric-powers.md)。
