@@ -9,12 +9,11 @@ permissions:
 jobs:
   science:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
-        mode: [0,1]
-        section: [0,1]
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -29,6 +28,9 @@ jobs:
           git diff "$baseline" origin/main -- "${rules[@]}"
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
           name: new-fit-input
@@ -37,143 +39,109 @@ jobs:
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          name: new-shape-0-2
+          pattern: new-shape-*
           run-id: 48899753979
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/fixed
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-shape-1-3
-          run-id: 48899753979
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/fixed
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Exchange active material metric constraints on existing and enlarged physical spline spaces
+          merge-multiple: true
+          path: ${{ runner.temp }}/data/fresh
+      - name: Test three nested continuous physical spline corrections at distinct times and materials
         run: |
+          set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > exchange.py <<'EXCHANGE'
-          """Exchange true active material directions using the inverse spatial normal operator and a small dual simplex."""
+          cat > continuous_fresh.py <<'PHYSICAL'
+          """Three continuous corrections of the fixed measured R2151 movie."""
           from pathlib import Path
-          import json,hashlib,gc,sys
+          import gc, hashlib, json, sys
           import numpy as np
-          import scipy.sparse as sp
-          from scipy.optimize import minimize
-          import field as U
-          import curved as C
           import adaptive as A
+          import curved as C
           import joined as J
-          import fixed_local as S
-          import three as V
-          from implicit_lib import inverse
+          import three as T
+          from direct import choose
           
-          def adaptive(shape,kn,G,F):
-              x,y,q=G.coords;sh=[(len(x)+len(y)),len(q)]
-              rr=C.residual(C.tangent(G,F));v=np.max(abs(np.linalg.eigvalsh(rr)),axis=1).reshape(sh)
-              charts=[(x/S.X,v[:len(x)].max(1)),(y/S.geom.R,v[len(x):].max(1)),(q/(np.pi/2),v.max(0))]
-              knots=[]
-              for k,(u,e) in zip(kn,charts):
-                  h=k.copy();n=len(k)-1;vmax=max(e.max(),1e-16);power=.02+(e/vmax)**4
-                  while len(h)-1<n+n//2:
-                      costs=[]
-                      for a,b in zip(h,h[1:]):
-                          mask=(u>=a)&(u<=b);w=power[mask].max() if np.any(mask) else np.interp((a+b)*.5,u,power)
-                          costs.append((b-a)*w)
-                      j=int(np.argmax(costs));h=np.insert(h,j+1,(h[j]+h[j+1])*.5)
-                  knots.append(h)
-              return tuple(len(a)-1 for a in knots),knots
+          def bracket(ts,t):
+              k=int(np.clip(np.searchsorted(ts,t,side='right')-1,0,len(ts)-2))
+              return k,float(np.clip((t-ts[k])/(ts[k+1]-ts[k]),0.,1.))
           
-          def unit_rows(at,F,rows):
-              v=[]
-              for i,sign,d in rows:
-                  a=np.zeros(at.n);w=d@F[i]
-                  for h in range(3):
-                      rr=d[0]*at.dr[h][i:i+1]+d[1]*at.dq[h][i:i+1]
-                      a[at.cols[h]]=sign*2*w[h]*np.asarray(rr.toarray()).ravel()
-                  v.append(a)
-              return v
+          def linear(ts,v,t):
+              k,s=bracket(ts,t)
+              return (1.-s)*v[k]+s*v[k+1]
           
-          def propose(matrix,pool,at,count):
-              e,V=np.linalg.eigh(matrix);take=np.abs(e).argmax(axis=1);idx=np.arange(len(take));val=e[idx,take]
-              picked=[];used=set();nq=len(at.coords[2])
-              for i in np.argsort(-abs(val)):
-                  row,col=divmod(int(i),nq);key=(row//2,col//2)
-                  if key in used:continue
-                  d=V[i,:,take[i]].copy();sign=1 if val[i]>=0 else -1
-                  if any(j==i and ss==sign and abs(float(q@d))>.9999 for j,ss,q in pool):continue
-                  picked.append((int(i),sign,d));used.add(key)
-                  if len(picked)==count:break
-              return picked
+          def new_movies(G,B):
+              curves=[]
+              for lev in range(3):
+                  paths=sorted(Path('fresh').glob('new-field-%d-*.npz'%lev))
+                  assert len(paths)==10
+                  times=[]; train=[]; held=[]
+                  for p in paths:
+                      with np.load(p,allow_pickle=False) as f:
+                          sh=tuple(f['shape']);kn=[f[key].copy() for key in ('x','y','q')]
+                          t=float(f['time']);z=f['coeff'].copy()
+                      if times:assert times[-1]<t
+                      A.install(sh,kn)
+                      # The spline difference is linear in z and independent of the base phase.
+                      a=C.physical(sh,G,0.,z);b=C.physical(sh,B,0.,z)
+                      if not times:
+                          times.append(0.);train.append(np.zeros_like(C.tangent(G,a)));held.append(np.zeros_like(b))
+                      if t==0.:continue
+                      times.append(t);train.append(C.tangent(G,a));held.append(b)
+                  assert len(times)>=2 and times[0]==0. and times[-1]<=1.
+                  curves.append((np.array(times),train,held))
+              return curves
           
-          def dual(r,K,strength):
-              k=len(r);scale=max(abs(r).max(),1.e-16);Kr=K*(strength/scale);f=r/scale
-              def obj(p):return float(.5*p@Kr@p-p@f)
-              def jac(p):return Kr@p-f
-              result=minimize(obj,np.full(k,1./k),jac=jac,bounds=[(0,1)]*k,constraints=[dict(type='eq',fun=lambda p:p.sum()-1,jac=lambda p:np.ones(k))],method='SLSQP',options=dict(maxiter=160,ftol=2.e-11))
-              p=np.clip(result.x,0.,1.);return p/p.sum(),int(result.nit)
+          def physical(O,D,H,mapper,curve,path,t,b):
+              f=O.baseline(t)+O.real(curve(t))
+              for v,p in zip(b[:3],path):
+                  f+=v*D.real(p(t))
+              w=mapper(t)
+              for i,h in enumerate(H):
+                  f+=((b[3+3*i:6+3*i]@w)@h).reshape(f.shape)
+              return f
           
-          def fit(at,B,F,G,shape,t):
-              ff=C.tangent(at,F);g=C.tangent(B,G);r0=C.residual(ff);peak=C.size(r0)
-              K,_=at.normal(ff,np.ones(len(ff)))
-              solve=inverse(K+1.e-10*sp.diags(np.maximum(K.diagonal(),1.e-9)));del K
-              mark=C.fixed_mark(at);direct=solve(mark);mv=mark@direct;assert mv>0
-              best=peak;wanted=r0.copy();bestz=np.zeros(at.n);rec=[];pool=[];operator=[];represent=[]
-              for cycle in range(10):
-                  cuts=propose(wanted,pool,at,12);pool.extend(cuts)
-                  for q in unit_rows(at,ff,cuts):
-                      y=solve(q);y-=direct*((mark@y)/mv);operator.append(q);represent.append(y)
-                  A0=np.array(operator);R=np.array(represent);H=A0@R.T;H=.5*(H+H.T)
-                  intercept=np.array([s*(d@r0[j]@d) for j,s,d in pool])
-                  lam=max(H.diagonal().max(),1.e-30);candidates=[]
-                  for factor in (.25,1.,4.,16.):
-                      strength=factor*len(pool)*peak/lam
-                      p,it=dual(intercept,H,strength);z=-strength*(p@R)
-                      v=at.transform(z)*1.e-6
-                      for f in (1.,.5,.25,.125):
-                          res=C.residual(ff+f*v);p0=C.size(res)
-                          candidates.append((p0,z*f,factor,f,it))
-                  val,z,factor,f,it=min(candidates,key=lambda a:a[0])
-                  wanted=C.residual(ff+at.transform(z)*1.e-6)
-                  if val<best:
-                      D=C.physical(shape,at,t,z*1.e-6);k=C.curvature(F+D)
-                      if k<3.015:best=val;bestz=z.copy()
-                  dd=C.physical(shape,B,t,bestz*1.e-6)
-                  line=[cycle,len(pool),1000*val,1000*best,1000*C.size(C.residual(g+C.tangent(B,dd))),C.curvature(G+dd),factor,f,it]
-                  rec.append(line);print('EXCHANGE_STEP',*line,flush=True)
-              return bestz*1.e-6,rec
+          def measure(B,g,X,H):
+              full=g.copy()
+              for x,h in zip(X,H):full+=x*h
+              return [1000.*C.size(C.residual(C.tangent(B,full))),C.curvature(full)]
           
-          def run(mode,case):
-              level,section=[(0,2),(1,3)][case]
-              p=Path('fixed/new-field-%d-%02d.npz'%(level,section))
-              with np.load(p,allow_pickle=False) as f:
-                  sh=tuple(map(int,f['shape']));kn=[f[k].copy() for k in ('x','y','q')];old=f['coeff'].copy();t=float(f['time']);b=f['b'].copy()
-              L,curve,L4,path=V.geometry()
-              def base(G,O,D):
-                  ff=U.baseline(G,O,D,L,curve,L4,path,t,b);A.install(sh,kn)
-                  return ff+C.physical(sh,G,t,old)
-              P,OP,DP=J.grid(J.coords(237,159,173,.437),L,L4)
-              F0=base(P,OP,DP)
-              shape,knots=adaptive(sh,kn,P,F0) if mode else (sh,kn);del F0,P,OP,DP;gc.collect()
-              A.install(shape,knots)
-              tr=C.ap.Atlas(shape,3,.219);O=C.set_reference(tr,L);x,y,q=tr.coords;D=S.Operator(x,y/S.geom.R,q,L4,74,40)
-              B,OB,DB=J.grid(J.coords(319,213,233,.937),L,L4)
-              F=base(tr,O,D);G=base(B,OB,DB);A.install(shape,knots)
-              prior=[1000*C.size(C.residual(C.tangent(B,G))),C.curvature(G)]
-              z,steps=fit(tr,B,F,G,shape,t)
-              stem='exchange-%d-%d'%(mode,case)
-              np.savez_compressed(stem+'.npz',coeff=z,shape=shape,x=knots[0],y=knots[1],q=knots[2],t=t)
-              p=Path(stem+'.json');p.write_text(json.dumps(dict(mode=mode,case=case,t=t,shape=shape,count=int(tr.n),prior=prior,steps=steps),allow_nan=False))
-              print('EXCHANGE_END',mode,case,t,shape,tr.n,prior,steps[-1],hashlib.sha256(p.read_bytes()).hexdigest())
-          if __name__=='__main__':run(*map(int,sys.argv[1:]))
-          EXCHANGE
+          def main(shard):
+              rows=sorted(v for p in Path('nodes').glob('direct-*.json') for v in json.loads(p.read_text()))
+              assert len(rows)==1734 and all(a[0]==i for i,a in enumerate(rows))
+              ts=np.array([a[1] for a in rows]);coeff=np.maximum(0.,np.array([a[-1] for a in rows]))
+              coeff/=np.maximum(1.,coeff.sum(axis=1,keepdims=True))
+              assert ts[0]==0. and ts[-1]==1. and np.all(np.diff(ts)>0.)
+              L,curve,L4,path=T.geometry()
+              G,OG,DG=J.grid(J.coords(181,121,129,.617),L,L4)
+              B,OB,DB=J.grid(J.coords(281,187,197,.831),L,L4)
+              H,Z,mapper=J.splines(G,B)
+              curves=new_movies(G,B);gc.collect()
+              times=np.unique(np.r_[0.,1.,(np.arange(384)+.321)/384.,
+                                .5*(1.-np.cos(np.pi*np.arange(65)/64.)),ts[(ts>=.007)&(ts<=.03)],
+                                *[entry[0] for entry in curves]])
+              out=[]
+              for i,t in enumerate(times):
+                  if i%12!=shard:continue
+                  b=linear(ts,coeff,t)
+                  f=C.tangent(G,physical(OG,DG,H,mapper,curve,path,t,b))
+                  g=physical(OB,DB,Z,mapper,curve,path,t,b)
+                  candidate=np.array([linear(n,v,t) for n,v,h in curves])
+                  audit=[linear(n,h,t) for n,v,h in curves]
+                  current=np.empty(0);stats=[measure(B,g,[],[])]
+                  for d in range(1,4):
+                      anchor=np.r_[current,0.]
+                      current,gap,it=choose(f,candidate[:d],anchor) if t else (anchor,0.,0)
+                      stats.append([*measure(B,g,current,audit[:d]),float(gap),int(it),current.tolist()])
+                  out.append(dict(i=i,t=float(t),s=stats,n=len(times)))
+              p=Path('continuous-fresh-%02d.json'%shard);p.write_text(json.dumps(out,allow_nan=False))
+              print('PHYSICAL_SHARD',shard,len(out),[max(a['s'][d][0] for a in out) for d in range(4)],hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':main(int(sys.argv[1]))
+          PHYSICAL
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u exchange.py ${{ matrix.mode }} ${{ matrix.section }}
+          python -u continuous_fresh.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: active-fit-${{ matrix.mode }}-${{ matrix.section }}
-          path: ${{ runner.temp }}/data/exchange-*
+          name: continuous-fresh-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/continuous-fresh-*.json
   summary:
     needs: science
     runs-on: ubuntu-latest
@@ -193,17 +161,21 @@ jobs:
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/download-artifact@v4
         with:
-          pattern: active-fit-*
+          pattern: continuous-fresh-*
           merge-multiple: true
           path: ${{ runner.temp }}/data
-      - name: Measure the physical correction on the common unused material grid
+      - name: Reconcile the four complete movies on the common material and temporal audit
         run: |
           cd "$RUNNER_TEMP/data"
           python - <<'PY'
-          import json,hashlib
+          import hashlib,json
           from pathlib import Path
-          p=sorted(Path('.').glob('exchange-*.json'));assert len(p)==4
-          for f in p:
-              z=json.loads(f.read_text());print('ACTIVE_FIELD',z['mode'],z['case'],z['shape'],z['count'],z['t'],z['prior'],z['steps'][-1])
-          print('ACTIVE_SHA',hashlib.sha256(b''.join(f.read_bytes() for f in p)).hexdigest())
+          ps=sorted(Path('.').glob('continuous-fresh-*.json'));assert len(ps)==12
+          rs=sorted((r for p in ps for r in json.loads(p.read_text())),key=lambda r:r['i'])
+          assert len(rs)==rs[0]['n'] and all(r['i']==i and r['n']==len(rs) for i,r in enumerate(rs))
+          for d in range(4):
+              r=max(rs,key=lambda a:a['s'][d][0]);k=max(a['s'][d][1] for a in rs)
+              gap=max(a['s'][d][2] for a in rs) if d else 0.
+              print('CONTINUOUS_FRESH',d,len(rs),r['t'],r['s'][d],k,gap)
+          print('FRESH_MOVIE_HASH',hashlib.sha256(b''.join(p.read_bytes() for p in ps)).hexdigest())
           PY
