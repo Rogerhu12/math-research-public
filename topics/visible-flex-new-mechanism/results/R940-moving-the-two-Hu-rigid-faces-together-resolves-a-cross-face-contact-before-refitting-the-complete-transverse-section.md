@@ -39,6 +39,8 @@ With thirteen stations on each boundary, 196 support directions and sixteen samp
 | .75 | −.36319 | −.25255 | −.26614 |
 | 1 | −.32003 | −.21808 | −.27 |
 
+A subsequent test using a constrained geodesic gives a [rigorous 30 ppm obstruction for this pitch and yaw](./R940-a-short-geodesic-in-the-actual-Hu-elbow-rules-out-the-two-terminal-face-poses-even-at-thirty-ppm.md). The two vertical directions that give the obstruction were absent from the five-time finite window above.
+
 ## Physical return across both transitions
 
 The near seed sweeps the actual original meridian along the longitudinal cylinder with curvature `(1−t)k`. The far formula is extended separately along each open ramp and rotated and translated as above. Across the ramp the position interpolates these two actual spatial maps with `q³(10−15q+6q²)`, where `q` is the local material fraction. Its first two derivatives vanish at both seam endpoints. To this position add a vector-valued Bernstein polynomial, with its first and last three meridian control rows zero. The lower ramp receives the reflected field at `−s`. This gives a literal spatially C² periodic meridian for every time and the original field at zero. It fixes each face and its full two-jet throughout the motion. The surfaces have two longitudinal boundary circles; no exterior capping is implicit.
