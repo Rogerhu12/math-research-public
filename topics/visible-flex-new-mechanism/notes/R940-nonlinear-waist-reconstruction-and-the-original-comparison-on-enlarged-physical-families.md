@@ -295,3 +295,24 @@ The following are finite samples. Here a block is the work between two penalty c
 
 On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0841877100, 1.30417837, 1.00000000)$. The minimum divided vertical speed is 0.0817252694, the minimum divided area is 0.381767834 and the minimum sampled cylinder margin is 0.109651321. 
 The maximum over the local best relative directional differences is 3.49739e-9. The last finite free-comparison window is 0.00206782530 to 0.00206784530, with active pair sampled at 0.000000 and 1.000000. The source sets the focal radius to .29878. The independent focal sample still exceeds one and the largest independent tensor sample occurs very near the end. Relative to the earlier independent .00232987 the decrease is small. This single time refinement gives no convergence evidence at the requested tolerance.
+
+## All four positive reconstruction tests on the corrected degree eighteen motion
+
+**Numerical evidence.** The common middle disk is unchanged from the parent. Use the new outer contacts and the corrected physical coordinates throughout. Use [script](https://github.com/Rogerhu12/math-research-public/blob/b33357164a1e9f45a851bae5dc4f335ce8c62c1b/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b33357164a1e9f45a851bae5dc4f335ce8c62c1b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48912315784. Input annulus/half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c from archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. Output archive 16589462873 SHA-256 4f1395a8cbcec04397a5dc1c91ffa6757a0a887aab6323111dc7f1b35cfd4a45. positive-0.json SHA-256 80dde3b951524cfe3a5d5786b3b9acf798b906b9008823b2bcd35d38060a7c2b. positive-1.json SHA-256 e2e28840bfb79083fe26cff157683e7b9927787090883a5a9baeee6cc985359a.
+
+Apply [positive reconstruction](../results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) to physical degree 18. Use degrees 18, 36, 54 and 72 for height velocity, metric, sufficient focal test and sufficient cylindrical test. Interpolate each polynomial from the same 73 cosine nodes. The modified focal pencil applies the degree-54 multiplier to **both** the metric part and the signed curvature part. The ordinary column uses the same sufficient focal test with no modification. It is a comparison with the sufficient matrix bound, not the principal-curvature ratio itself. The test parameters are $R=0.29887$, $\epsilon=0.0022$, $\gamma=0.00000303567147724995$.
+
+|material sites|N|ordinary tensor|modified tensor|ordinary focal|modified focal|min height velocity|min cylinder margin|min modified focal reference|
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|14007|85|0.00194473278|0.00198320206|0.980527586|1.00734525|0.0779522539|0.0553431019|0.996297420|
+|14007|144|0.00194473278|0.00195575927|0.982252291|0.986485152|0.0781306682|0.0556140676|0.996348254|
+|14007|288|0.00194473278|0.00194716690|0.985066468|0.985972720|0.0815869270|0.0556719602|0.996362060|
+|14007|576|0.00194473278|0.00194530699|0.985066468|0.985273145|0.0819368305|0.0556823224|0.996364794|
+|14007|1152|0.00194473278|0.00194487235|0.985066468|0.985115918|0.0819485624|0.0556845527|0.996365406|
+|48051|85|0.00195401631|0.00199710612|0.989131873|1.02695487|0.0779522539|0.0550395256|0.996287561|
+|48051|144|0.00195401631|0.00196636840|0.989303086|0.992612635|0.0781306682|0.0553156651|0.996341280|
+|48051|288|0.00195401631|0.00195674333|0.990782215|0.991242191|0.0814777012|0.0553746526|0.996355866|
+|48051|576|0.00195401631|0.00195465964|0.990782215|0.990886939|0.0815589428|0.0553852109|0.996358758|
+|48051|1152|0.00195401631|0.00195417269|0.990782215|0.990807247|0.0815962825|0.0553874835|0.996359406|
+
+On the last grid at the largest N the modified tensor and focal maximum samples are at $(t,v,\phi)=(1.00000000, 0.0347740000, 1.53430111)$ and $(0.386461868, 0.0598550000, 0.330406115)$. The last grid has positive margins in all four sufficient tests for every N from 144 in the table. In particular inverse reconstruction works on this spatial sample while the preceding physical disk still missed the sufficient focal bound. At N=85 the sufficient focal test fails here as well. No interval spatial enclosure is implied. These calculations use floating point and finite spatial grids.
