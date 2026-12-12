@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-biquadratic-norm-test-for-true-traces-at-eisenstein-inert-primes**](results/R2119-a-biquadratic-norm-test-for-true-traces-at-eisenstein-inert-primes.md) 已证明。任一实际域 K≠M 的系数 r 给 M 惰性且 K 分裂的真实迹检验。最小负层积四次方≪(rD_K)^(1+ε)，近二次迫 rD_K≥T^(12/7+a)
+
+M 惰性与分裂的权重均有导子下界，尚未同时排除小子积在两侧由不同元素取得 联合两类最小值与逐次最小基的不等式，继续加强三循环核的积分估计
+
 [**R2119-from-the-inert-first-lift-kernel-to-both-ternary-theta-vanishings**](results/R2119-from-the-inert-first-lift-kernel-to-both-ternary-theta-vanishings.md) 已证明。惰性一阶核强制 Gross 格与对偶格上的二次调和 theta 同时模 p 消失，后一个由无损 Fricke 迹降到 p/2+3 后作 Shimura 谱排除
 
 双格消失尚未推出系数 f 为零，需要从退化处的混合项反演或控制原格的 p 进可除性 用对偶格在分歧二次序的迹及乘子关系分离修正项，再检验一阶角方向是否仍可能消失
