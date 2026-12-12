@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-two-level-four-moment-forms-test-all-ordinary-cm-traces**](results/R2119-two-level-four-moment-forms-test-all-ordinary-cm-traces.md) 已证明。普通 CM 迹的奇偶 Frobenius 矩各自形成 Γ₀(4) 尖点形式，和为一级。f/H 在两椭圆点为零时，全分裂判别式的普通迹消失等价于 D<2p(p+1) 的本原迹消失。
+
 - [**R2119-recover-all-ordinary-cm-traces-by-level-two-markings**](results/R2119-recover-all-ordinary-cm-traces-by-level-two-markings.md) 已证明。在完整二挠标记上以同源模二迹区分奇偶，任意 n（包括偶数）的算子迹给出分开的 Frobenius 矩。权仅需 4,6,…,p+1，按判别式三角反演即等价于全部普通 CM 迹消失。
 
 - [**R2119-real-product-character-of-two-moving-noneisenstein-rotation-fields**](results/R2119-real-product-character-of-two-moving-noneisenstein-rotation-fields.md) 已证明。非立方且任意两个不同的非爱森斯坦实际域，VT 比两组全部层数乘积的 5/2 次幂多固定正幂。整 j 或两组极点全双深时超过 14/5。实乘积角色只付自身导子。
