@@ -51,3 +51,5 @@
 - [R2870](results/R2870-sparse-chord-constraints.md) R2811 全对判据可化为每层 $O(N)$ 个二次不等式，短弦只检验一个收缩尺度。原整球运动对 $3\le k\le265$ 所有这样的系统同时过关。
 
 - [R2629](results/R2629-waist-spacing-required-to-interpolate-the-thirteen-verified-spheres.md) R2698 的 14 张已验实物任意刚移后做凸插值，完整运动必超 100 ppm。到 $10^{-11}$ 至少要三万余张，继续改运动基底上的位置增量。
+
+- [R2874](results/R2874-five-global-strict-decreases.md) 固定 B 初面、度量、原始全时域上，真实整球谱峰由线性时序到二、四、八、十六次和有理时序严格连续五次下降，最后小于 16.2 ppb，尚未达求解容差。
