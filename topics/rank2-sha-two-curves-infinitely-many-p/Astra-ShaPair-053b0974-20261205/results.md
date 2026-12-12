@@ -69,3 +69,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.886.** [Two base-p digits, reflection of all leading coefficients, and simultaneous detection in wild directions](results/R57-886.md). a_{1+h+pl} 模 p 非零的最小 h+l 等于完整野行列式的阶 t≥s_p。首项交换两数字乘 (−1)^t。二次只需 a₃、a_{p+2}，任一非零则至少 p−1 个方向长度恰为二。
 
 - **R57.887.** [The two moving Hecke coefficients, the two rational wild directions and the tame residual realization](results/R57-887.md). 原固定函数的 p−1、p²+p−2 次系数 H、K 恢复二次项。K/(−p) 为单位恰对应分圆长度二，4H/p²+K/p 为单位恰对应反分圆和第一角位置两处长度同时为二。
+
+- **R57.888.** [The complementary derivative orbit and the transfer from the first angular length to a fixed disk](results/R57-888.md). 角位置 j、p+2−j 的通常剩余维数相差一，逆角位置维数一且定位非零。第一角位置长度 e₁≥4 强制固定圆盘 p+2 项消失，≥6 再强制 2p+3 次同余。
