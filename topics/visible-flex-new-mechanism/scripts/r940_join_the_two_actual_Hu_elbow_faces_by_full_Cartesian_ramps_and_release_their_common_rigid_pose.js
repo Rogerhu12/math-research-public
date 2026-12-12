@@ -168,7 +168,7 @@ function evaluateHuCartesianFilm(base,balanced,openScrew,build,seed,t){
    if(!(y>0&&y<1))return descriptor;
    const by=bernsteinJets(seed.md,y,width),dr=[sign,1,sign],J=descriptor.J;
    const moments=Array.from({length:3},(_,k)=>Array.from({length:seed.nd+1},(_,i)=>[0,0,0].map((_,o)=>{
-     let z=0;for(let j=3;j<=seed.md-3;j++)z+=seed.x[k*n+i*(seed.md-5)+j-3]*by[j][o];return z*t*dr[k];
+     let z=0;for(let j=3;j<=seed.md-3;j++){const index=k*n+i*(seed.md-5)+j-3;z+=(t*seed.x[index]+4*t*(1-t)*(seed.mid?.[index]??0))*by[j][o];}return z*dr[k];
    })));
    return {J,at(s){
      const jet=descriptor.at(s),bx=bernsteinJets(seed.nd,(sign*s+.4)/.8,.8);
