@@ -69,6 +69,9 @@ def run(z,ref,q,waist):
                  sign=1 if j<n else -1,normalized_coefficients=[str(u) for u in row]) for j,row in zip(take,rows)])
     out['all_affines_without_macro_constraints']=free_affine(z,ref,q,directions,x,y)
     out['independently_free_initial_and_terminal_affines']=two_ends(x,y,q,directions)
+    import r940_eliminate_both_endpoint_affine_metrics_and_arbitrary_conformal_factors_on_the_actual_fifth_sphere as conformal_affine
+    out['free_affines_and_pointwise_conformal_factors']=conformal_affine.run(x,y,q,directions)
+    print('BOTH FIFTH ENDPOINT AFFINES AND EVERY POINTWISE CONFORMAL FACTOR',out['free_affines_and_pointwise_conformal_factors'].get('common_metric_error_floor'),flush=True)
     return out
 
 
