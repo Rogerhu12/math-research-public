@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-only-constants-have-the-degree-system-on-all-supersingular-lifts-modulo-p-squared**](results/R2119-only-constants-have-the-degree-system-on-all-supersingular-lifts-modulo-p-squared.md) 已证明。在所有几何超奇异曲线的模 p² 提升上，计入每个循环同源的实际仿射平移后，共同特征值 ℓ+1 的函数只有常数，允许删去任意有限多个素数。最高次数由权过滤约束到 p+1 的倍数，再由 Hasse 导数和精确质量消去。
+
+需将未平滑的真实横向符号置于这个模 p² 函数空间，特别要证明与共轭模型配对后的缩放律和各类常数项。 展开平滑函数的首项与除法恒等式，检验全部横向符号是否自动消失。
+
 [**R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure**](results/R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure.md) 已证明。存在绝对 B。任一非 CM 有理曲线只要有一枚超过 B 的非满素数，其所有大于 37 的完整分点塔在阿贝尔闭包上同时独立，并且独立于全部小素数完整分点塔的合成。无整性或共同域假设。关键是两个固定域支撑上的复合层高度矛盾。
 
 所得是完整塔间的限制，单个大非裂素数与其余各素数只经阿贝尔信息相连的可能仍然存在。须处理该单支的实际算术。 求原始有理底上的交域及非整点的极点惯性所给的整条独立同余核，并研究即使所有非阿贝尔交域消失仍能实现的单素数标记。
