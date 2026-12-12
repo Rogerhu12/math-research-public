@@ -390,3 +390,5 @@
 - R940 已证明 [全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
 
 - R940 [奇法支撑实改初形且精确保直径](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)，全381段管≥.259866897、双签>.30047586/.57007544D₀。真实初靶独网峰.77590825→.77302518，仍需缩小周期与张量误差。
+
+- R940 [释放末端的环面实补焦](<results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md>)，第6组合的838时峰1.00122763→.99658132，双签>.30186419/.56945363D₀，连续法管待证。
