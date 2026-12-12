@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simple-cusp-zeros-for-actual-full-markings-including-small-inertia-and-inner-twists**](results/R2119-simple-cusp-zeros-for-actual-full-markings-including-small-inertia-and-inner-twists.md) 已证明。在非 CM 秩一旋转范围内，所有实际满标记在每个有限处都满足一个逐盘非恒定的对数方程，每个几何尖点均为简单零，并给出归一极点深度界。包括 p 处小惯性及 p² 级内扭，作用按同一实际特征匹配。
+
+一阶系数非零仍允许其在不同真实极点有很高的赋值。须限制它们的总和，或利用同一方程在整点圆盘的约束。 研究多个实际旋转支撑是否固定相同比例，并推导可计算的反射素数条件。
+
 [**R2119-forcing-a-non-cm-rank-one-rotation-on-full-markings**](results/R2119-forcing-a-non-cm-rank-one-rotation-on-full-markings.md) 已证明。令 κ_p 在 p≡1 mod4 时为 1，否则为最小正二次非剩余加一。实际符号域类数满足 12κ_p b h_K/w_K 小于满层 gonality 时，存在阶不整除四的实际旋转特征，在 p 或 p² 级非 CM 新形式上有非挠 Heegner 投影，两个方向都恰为秩一。对所有 p 覆盖 h_K≤p^{3−1/(4√e)−ε}。
 
 有了非 CM 秩一因子，仍须在原点的标记上得到有非零一阶项的方程，并对类数更大的域取得支撑。 把非 CM 秩一投影转到实际满基轨道，检验各尖点的一阶项并消除内扭造成的线性关系。
