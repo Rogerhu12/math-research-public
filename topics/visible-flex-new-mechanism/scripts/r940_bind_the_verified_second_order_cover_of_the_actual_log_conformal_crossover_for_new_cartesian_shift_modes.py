@@ -1,0 +1,3 @@
+AUDIT_RUN=48977335807
+AUDIT_ZIP='b90a3fecc056bc19c00735f356880fe01a74202c56173fed0e681ecd36f55bc3'
+AUDIT='positive_material_minors_and_directed_violations_on_the_last_conformal_crossover_rectangles.json'
