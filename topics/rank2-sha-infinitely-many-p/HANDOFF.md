@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：bab49b20f04036ba10bc9cd96d6f427618d1e648
+最近读过的提交：4be1fafb80fca01d07b34d5bb2a37eb2356405e8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2237：Three tame generators at bounded extra depth and polynomial multipliers for all original marks
-
-每个大双分裂 $p$ 存在常数 $c,K$，在群 $(\mathbf Z/p^{b+c})^3$ 的驯环类域中，一条实际 Heegner 迹轨道同时表示全部原 $\operatorname{Sel}_{p^b}(E/F)$。乘子系数为总次至多 $Kb$ 的三元二项式多项式，第 $a$ 次系数可除以 $p^{\lfloor(a-1)/K\rfloor}$。用形式群中的逐次超平面截取及带权关系消去，不要求 $p>d$。[完整证明](results/R2237-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md)。
-
 ### R2238：Arbitrary simultaneous quadratic blocks and two actual tame generators for the whole divisible group
 
 零首行方向上的二次障碍的每个非零标量投影都有任意大秩。由有限域二次和可同时实现任意多变量二次块，特别在所有剩余维数上实现全正号及可除子空间的同一 Veronese 笔。两生成元驯域上的一条真实 Heegner 迹，恰用 $\delta+1$ 次的二元矩除去固定 $p^w$ 后读整个可除群。所需轴深 $b+w+\lfloor\log_p(\delta+1)\rfloor$。[完整证明](results/R2238-arbitrary-simultaneous-quadratic-blocks-and-two-actual-tame-generators-for-the-whole-divisible-group.md)。
@@ -42,3 +38,7 @@
 ### R2239：Two independent original classes from one abelian point orbit cost the product of their orders
 
 在阿贝尔域中，一条实际点轨道及其饱和若表示两条独立阶 $p^a,p^b$ 的原通常类，则 $p^{a+b}$ 必整除域次数。几何角色重数至多 $k$ 时，任意 $s>k$ 条独立类的长度和至多为群阶赋值的 $s-1$ 倍。循环域中一轨道可表示的全部标记长度至多为群阶赋值。[完整证明](results/R2239-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md)。
+
+### R2240：A positive Hölder quotient of original weights for both usual primary sets and two-weight recovery of the central order
+
+用 $m$ 个真实正权比构造 $0<H_m<1$。窗口中的非简单中心满足 $v_p H_m\ge m!$，单位值只出现在简单中心且在那里 $H_m\to 1$。另以两个正权恢复中央阶。若通常有限素数有限，则约分分母的对数至少为 $(1-o(1))Em$，可预先避开任意给定外区间。[完整证明](results/R2240-a-positive-holder-quotient-of-original-weights-for-both-usual-primary-sets-and-two-weight-recovery-of-the-central-order.md)。
