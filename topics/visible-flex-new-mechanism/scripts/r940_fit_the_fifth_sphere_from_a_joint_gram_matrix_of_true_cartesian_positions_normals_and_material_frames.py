@@ -828,6 +828,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                 import r940_follow_the_returned_fifth_sphere_contact_feet_with_two_moving_spatial_knot_grids_and_its_fixed_changed_initial_metric as moving_boxes
                                                 attained=list(directory.rglob('separated-focal-and-hard-contact-correctors-on-the-changed-fifth-initial-metric.json'))
                                                 if len(attained)!=1:raise ValueError('the attained fixed-initial-metric correction is required')
+                                                if config.get('fit_full_world_fields_inside_the_fifth_waist_footprint'):
+                                                    import r940_fit_shared_interior_and_exterior_cylinder_fields_to_the_retained_fifth_sphere_without_freezing_the_solid_waist as rim_fields
+                                                    moved=list(directory.rglob('two-moving-spatial-knot-grids-on-the-returned-real-fifth-sphere-half-step.json'))
+                                                    if len(moved)!=1:raise ValueError('the attained moving spatial knots are required')
+                                                    return rim_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],grid,contact,r,out/'interior-exterior-waist-fields',merit)
                                                 return moving_boxes.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],grid,contact,r,out/'two-moving-spatial-knot-boxes',merit)
                                             return geometry_fix.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],grid,contact,r,out/'separated-geometry-on-the-new-initial-metric',merit)
                                         resolved=nonlinear_world.run(parent,trials[0],runs[0],applied[0],aff[0],grid,cylinder,contact,r,out/'nonlinear-world-with-fixed-waist',times,merit,config.get('affine_parent_cap_for_spatial_step','1.06-slack'))
