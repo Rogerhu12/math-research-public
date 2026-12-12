@@ -47,3 +47,5 @@
 - [R2491](results/R2491-free-node-positions-fitted-on-overlapping-physical-gram-patches.md) 保留二喷后拟合实物节点值把早钟粗层峰从 67.20 降到 29.81 ppb，仍高于原面。
 
 - [R2490](results/R2490-projected-shared-shape-cost-and-finite-nonlinear-replay.md) 共享投影估计 .128612→.070324 ppb，但两档实际末时峰升到 3.328040 和 .707508 ppb。
+
+- [R2523](results/R2523-positive-spatial-gain-for-continuous-time-and-every-material-covector.md) 三段端点的全方向分离和时间 408 次上界给出空间 1/1632 阶、整段时间和整射影圈的局部估计。
