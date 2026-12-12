@@ -383,3 +383,5 @@
 - 2026-12-12 05:11:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [九闭球499 ppm](results/R940-nine-whole-thick-disks-at-499-ppm-and-their-exact-common-waist-motion.md) 5652014叶全清，初径<2.98642、管≥.29867、末标>.89683498471。全钟精确带，需接外盘。
 
 - 2026-12-12 05:12:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球49.5 ppm](results/R940-five-full-thick-spheres-with-one-center-metric-at-49-5-ppm.md) 3038668叶全清，初径<2.98622、管≥0.298654、末标>.89643603312。精确带贯穿全钟，仍缺外盘跨隙。
+
+- 2026-12-12 05:12:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控的84整弦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#physical-chords-after-the-turn-and-scale-fit) 95340点复算峰.00145808，中控.00146425、焦.98827。核全域。

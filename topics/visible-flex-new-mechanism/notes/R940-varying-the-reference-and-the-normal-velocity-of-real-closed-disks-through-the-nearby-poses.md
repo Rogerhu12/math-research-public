@@ -361,3 +361,18 @@ An independent grid uses 181 half-clock values, 175 angular values and 420 radii
 |1|0.00133759710|0.985632216|1.49359723|0.898078776|0.984072370|
 
 The last peak is near $(t,v,\phi)=(.22768048,.15094305,.50242616)$ and the largest focal ratio near $(.18874268,.98,.59190190)$. Minimum divided vertical speed and cylinder margin were .07683065 and .14816033. The best relative derivative check at each stage differed by at most 8.40295e−8. This improves on the actual input trajectory on the same audit. It changes the metric and maps, and neither the full time and spatial cover nor fixed-metric convergence follows. Use the second field to select a new affine chain with the same middle reference.
+
+## Physical chords after the turn and scale fit
+
+**Numerical evidence.** Take the 19 physical positions with free turns above. Fit a discrete clock on denominator 4320 by forming all Cartesian first derivatives in the same central orthonormal frame. At each trial step use the five interior Bernstein controls of the lower matrix test on five equal time subintervals. Retain 94.5 percent of the successful jump rounded down, except for the final step to the middle. This is a schedule selection, so it requires no monotonicity theorem for unsuccessful jumps.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/5af9d910e426149b060eded966408bfbf2ac05b0/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5af9d910e426149b060eded966408bfbf2ac05b0/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48932806414. Source annulus/arrow-1.npz SHA-256 4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4, archive 16597358741 SHA-256 4e03847040e1dafb10e12476b5b2f5bf006406f782acb86ef4031ab3cee4fb50. Output archive 16599965565 SHA-256 37f78bcbff7d1f3bdfa8c15d395932b11f14f705b632f7bf4cdc2a239ac73797, limits.json SHA-256 21ff9a586f50751e01265b1e5323cb451f7c9bb5ab0cb2650af0e3863cc829b3. The separate evaluation on 95340 sites per independent disk used seven physical times per chord including the ends, plus all five interior controls.
+
+|selection target|full chords|peak Gram|peak mixed loss|peak focal|
+|---:|---:|---:|---:|---:|
+|0.0014|90|0.00143541140|0.00144045281|0.985258493|
+|0.00145|84|0.00145807616|0.00146424696|0.988266197|
+|0.0015|80|0.00148605235|0.00149324240|0.985033984|
+|0.00157|74|0.00154243769|0.00155888077|0.991062324|
+
+Take the second row. Its largest mixed loss occurs around $(t,v,\phi)=(.22476852,.15329211,.50750933)$. Its initial radius sample is 1.49360357 rounded up and its least divided vertical and cylinder margins exceed .06681 and .14738. The first-half grid is $(0,26,119,202,270,342,403,455,513,565,618,678,739,794,849,900,949,993,1034,1075,1116,1155,1192,1229,1270,1312,1355,1398,1444,1493,1543,1591,1637,1684,1726,1770,1820,1871,1925,1981,2039,2105,2160)/4320$. The ensuing enclosure uses this grid unchanged, the central disk as the metric, physical scale included and tube radius .29885. No claim on whole cells follows from this table.
