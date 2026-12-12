@@ -406,3 +406,5 @@
 [Hu 完整闭球的两端圆盖、全时滚珠和统一谱界](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)给同一连续物理运动的全时 reach ≥.270259、初径 <2.641370409、静度量谱误 <.155300、双签材标 >.30148835D₀、无标 >.10954352D₀。此物终弯率为初值的 .584 倍。独立的变直纹背片末环仍需修焦。
 
 - R940 已证明 [共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。续五姿实场和64段。另有[精确C²路径有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md)，仍欠各阶真链。
+
+- R940 已证明 [五真姿同靶降到2.898以内](results/R940-five-complete-poses-at-2-898-ppm-and-a-strict-decrease-below-both-preceding-levels.md) 5224262叶全过，2.65885097<E₈<2.898<2.90058432<E₇，另E₈<3.20106415<E₆。管≥.298654、双宏同刻。现标任靶>1.32942 ppm，需改物、补隙及精化。
