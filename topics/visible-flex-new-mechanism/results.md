@@ -365,3 +365,5 @@
 - R940 已证明 [实球角校正](results/R940-even-angular-recovery-with-a-signed-round-potential-and-a-first-derivative-tube-bound.md) 旧方向图上作带符号积分，容角K尖峰，显式控新实位Gram和管需的一导。31.2 ppm母实物已启动平方径与角标量联解。
 
 - R940 已证明 [定径角图唯一](results/R940-the-angular-equation-at-fixed-radii-is-locally-invertible-and-globally-unique-with-three-mirrors.md) 三镜整球正支撑给半径和共形类则角图至多一，角微分与共形乘子标量式均可逆。待在同一整时物把Φ时差降为零。
+
+- R940 已证明 [实物椭球角逆](results/R940-an-ellipsoidal-level-replaces-the-failed-star-coordinate-on-all-the-real-cylindrical-disk-families.md) 五姿、十七姿及66整弦同取小κ，沿TX角图全局唯一、局部可逆且保管。余把各姿共形类和标量同时拉齐。

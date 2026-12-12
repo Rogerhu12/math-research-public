@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4ca75b0e78f79bb5fca4050cdd431140cadf7ae0。
+最近已读公开根与本题 README 的提交：28ab70013375d587f8542282fafa853d752d0cc1。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [实球角校正](results/R940-even-angular-recovery-with-a-signed-round-potential-and-a-first-derivative-tube-bound.md) 旧方向图上作带符号积分，容角K尖峰，显式控新实位Gram和管需的一导。31.2 ppm母实物已启动平方径与角标量联解。
 
-[五姿新中心](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-low-turns-on-the-actual-five-position-sphere) 低转目标.028，独谱26.4752 ppm、焦.98802、腰标.89643597，查31.2 ppm整域。
+[实物椭球角逆](results/R940-an-ellipsoidal-level-replaces-the-failed-star-coordinate-on-all-the-real-cylindrical-disk-families.md) 五姿、十七姿及66整弦同取小κ，沿TX角图全局唯一、局部可逆且保管。余把各姿共形类和标量同时拉齐。
 
 [66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
 
