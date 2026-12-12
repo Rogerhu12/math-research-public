@@ -1,0 +1,346 @@
+name: Fit the closed tangent traces and rigid placements of a physical chain of three annuli and two outer pieces
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-nonnegative-tangent-seam-energy-in-a-chain-of-three-annuli.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5]
+      max-parallel: 3
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Develop closed Cartesian rings and audit quintic interpolants on shifted material grids
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > physical_ring.py <<'RING'
+          """Develop a closed material latitude by the true nonlinear Cartesian Cauchy equations."""
+          import hashlib,json,sys
+          from fractions import Fraction
+          from pathlib import Path
+          import numpy as np
+          from flint import ctx
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(u,v):return np.sum(u*v,axis=-1)
+          def norm(u):return np.linalg.norm(u,axis=-1)
+          def col(v):return v[...,None]
+          
+          def model():
+              ctx.prec=320
+              last,curve=C.previous()
+              layers=[(repaired(L,D,K),D) for L,D,K in [(S.L0,S.d,S.k),(S.Lo,S.Do,S.Ko),(last,59,32)]]
+              def coefficients(t):
+                  w=S.guess(t)
+                  out=np.zeros((3,58,60))
+                  for (L,D),z in zip(layers,[w[0]*S.zinit,w[1:]@S.zold,curve(t)]):
+                      cur=0
+                      for a in range(3):
+                          for m in S.modes(L,a):
+                              n=L[m].shape[1];out[a,m,:D+1]+=L[m][:D+1]@z[cur:cur+n];cur+=n
+                      assert cur==len(z)
+                  return out
+              return coefficients,curve,layers
+          
+          def native(xs,q,t,co,basis):
+              F=S.basejet(xs,np.array([]),q,t)
+              m=np.arange(58)[:,None];c=np.cos(m*q);s=np.sin(m*q)
+              for a in range(3):
+                  f=s if a==1 else c
+                  g=m*(c if a==1 else -s)
+                  pol=[b@co[a].T for b in basis]
+                  for j,(i,trig) in enumerate([(0,f),(1,f),(0,g),(2,f),(1,g),(0,-m*m*f)]):
+                      F[:,:,j,a]+=pol[i]@trig
+              return F
+          
+          def fourier(a,order=0,shift=0.,cap=None):
+              n=len(a);k=np.fft.rfftfreq(n)*n
+              f=np.fft.rfft(a,axis=0);mult=(1j*k)**order*np.exp(1j*k*shift)
+              if cap is not None:mult[k>cap]=0
+              if order%2:mult[-1]=0
+              return np.fft.irfft(f*mult.reshape((-1,)+(1,)*(a.ndim-1)),n=n,axis=0)
+          
+          def normal_trace(j,r):
+              _,u,v,xx,xq,qq=np.moveaxis(j,1,0)
+              _,u0,v0,_,xq0,_=np.moveaxis(r,1,0)
+              area=np.cross(u,v);length=norm(area);n=area/col(length)
+              ax=np.cross(xx,v)+np.cross(u,xq);nx=(ax-col(dot(ax,n))*n)/col(length)
+              nq=fourier(n,1);nxq=fourier(nx,1)
+              B=dot(n,qq);Bx=dot(nx,qq)+dot(n,fourier(xq,1))
+              assert np.min(abs(B))>1.e-4 and np.all(np.sign(B)==np.sign(B[0]))
+              c=dot(nq,nq);cx=2*dot(nq,nxq)
+              R=dot(v-v0,v+v0);Rx=2*(dot(v,xq)-dot(v0,xq0))
+              f=R/(2*B)
+              for _ in range(8):
+                  fq=fourier(f,1);f=(R+c*f*f+fq*fq)/(2*B)
+              fq=fourier(f,1);den=2*(B-c*f)
+              fx=(Rx-2*Bx*f+cx*f*f)/den
+              for _ in range(8):fx=(Rx-2*Bx*f+cx*f*f+2*fq*fourier(fx,1))/den
+              return np.stack((col(f)*n,col(fx)*n+col(f)*nx))
+          def smooth(z,left,right):
+              a=np.clip((z-left)/(right-left),0.,1.)
+              return (1-a**3*(10+a*(-15+6*a)),-30*a*a*(1-a)**2/(right-left))
+          def cauchy(j,r):
+              p,u,v,_,_,vv=np.moveaxis(j,1,0)
+              _,u0,v0,_,m0,a0=np.moveaxis(r,1,0)
+              n=len(p);k=np.fft.rfftfreq(n)*n
+              s0=norm(v0);st=norm(v)
+              # The product below is written as a difference of squares to keep the true small signal.
+              d=normal_trace(j,r)[0];gm=0.;dq=np.zeros(len(d))
+              b1=v+fourier(d,1);b2=vv+fourier(d,2)
+              G=dot(v0,v0);E=dot(u0,u0);H=dot(u0,v0);e=E-H*H/G
+              T=b1/col(norm(b1));c=b2-col(dot(b2,T))*T;curv=norm(c)/dot(b1,b1);c/=col(norm(c))
+              b=np.cross(T,c);cb0=a0-col(dot(a0,v0)/G)*v0
+              orientation=np.sign(dot(u0,np.cross(v0,cb0)));assert np.all(orientation==orientation[0])
+              kg=(dot(u0,a0)-H*dot(v0,a0)/G)/(G*np.sqrt(e))
+              price=curv**2-kg**2;assert price.min()>1.e-6
+              W=col(H/np.sqrt(G))*T+col(np.sqrt(e))*(col(kg/curv)*c+col(orientation*np.sqrt(price)/curv)*b)
+              return np.stack((d,W-u)),float(gm),float(np.max(np.abs(dq)))
+          
+          def acceleration(j,r,d,w,cap):
+              _,ux,vq,xx,xq,qq=np.moveaxis(j,1,0)
+              _,u0,v0,xx0,xq0,qq0=np.moveaxis(r,1,0)
+              d1=fourier(d,1);d2=fourier(d,2);wq=fourier(w,1)
+              frame=np.stack([ux+w,vq+d1,qq+d2],axis=1)
+              rhs=np.stack([dot(u0,xx0)-dot(ux,xx)-dot(w,xx),
+                            dot(v0,xx0)-dot(vq,xx)-dot(d1,xx),
+                            dot(qq0,xx0)-dot(xq0,xq0)+dot(xq,xq)-dot(qq,xx)+dot(2*xq+wq,wq)-dot(d2,xx)],axis=1)
+              A=np.linalg.solve(frame,col(rhs))[...,0]
+              return fourier(A,cap=cap)
+          
+          def hermite(y0,v0,a0,y1,v1,a1,h,u):
+              b=h*v0;c=.5*h*h*a0;ep=y1-y0-b-c;vp=h*v1-b-2*c;ap=.5*h*h*a1-c
+              d=10*ep-4*vp+ap;e=-15*ep+7*vp-2*ap;f=6*ep-3*vp+ap
+              z=y0+u*(b+u*(c+u*(d+u*(e+u*f))))
+              g=(b+u*(2*c+u*(3*d+u*(4*e+u*5*f))))/h
+              return z,g
+          
+          def gram(j,r,u,v):
+              g0=r[:,1:3]@r[:,1:3].swapaxes(-1,-2)
+              V=j[:,1:3]+np.stack((u,v),axis=1)
+              A=V@V.swapaxes(-1,-2)-g0
+              W=np.linalg.inv(np.linalg.cholesky(g0));R=W@A@W.swapaxes(-1,-2)
+              return float(np.max(np.abs(np.linalg.eigvalsh(R)))*1.e9)
+          
+          def dotcols(a,b):return np.einsum('ni,nik->nk',a,b)
+          def seed(j,r,q,m):
+              st,_,_=cauchy(j,r);dd,w=st
+              U=j[:,1]+w;V=j[:,2]+fourier(dd,1);Q=j[:,5]+fourier(dd,2)
+              T=V/col(norm(V));C=Q-col(dot(T,Q))*T;kn=norm(C)/dot(V,V);C/=col(norm(C))
+              B=np.cross(T,C);p=[];W=[]
+              for k in range(2,m+1,2):
+                  v=np.sin(k*q);g=k*np.cos(k*q)/(kn*norm(V))
+                  p.append((col(v)*T+col(g)*C)/(1+k*k))
+              for k in range(0,m+1,2):p.append(col(np.cos(k*q))*B/(1+k*k))
+              D=np.stack(p,axis=2)*1.e-9
+              Dq=fourier(D,1);Dqq=fourier(D,2)
+              A=np.stack((U,V,Q),axis=1)
+              rhs=np.stack([np.zeros((len(q),len(p))),-dotcols(U,Dq),-dotcols(U,Dqq)],axis=1)
+              X=np.linalg.solve(A,rhs)
+              return np.stack((np.concatenate((dd[:,:,None],D),axis=2),np.concatenate((w[:,:,None],X),axis=2)))
+          def develop(J,R,idx,M,h,q,m):
+              cap=len(q)//2-3;initial=seed(J[idx],R[idx],q,m)
+              initial=np.stack([fourier(v,cap=cap) for v in initial])
+              patch={idx:initial}
+              def fun(i,st):
+                  D,W=st;d,w=D[:,:,0],W[:,:,0]
+                  _,ux,vq,xx,xq,qq=np.moveaxis(J[i],1,0)
+                  _,u0,v0,xx0,xq0,qq0=np.moveaxis(R[i],1,0)
+                  dq=fourier(D,1);dqq=fourier(D,2);wq=fourier(W,1)
+                  U=ux+w;V=vq+dq[:,:,0];Q=qq+dqq[:,:,0];MIX=xq+wq[:,:,0]
+                  frame=np.stack((U,V,Q),axis=1)
+                  rhs=np.stack((dot(u0,xx0)-dot(ux,xx)-dot(w,xx),
+                      dot(v0,xx0)-dot(vq,xx)-dot(dq[:,:,0],xx),
+                      dot(qq0,xx0)-dot(xq0,xq0)+dot(xq,xq)-dot(qq,xx)+dot(2*xq+wq[:,:,0],wq[:,:,0])-dot(dqq[:,:,0],xx)),axis=1)
+                  a0=np.linalg.solve(frame,rhs[:,:,None]);A=xx+a0[:,:,0]
+                  var=np.stack((-dotcols(A,W[:,:,1:]),-dotcols(A,dq[:,:,1:]),2*dotcols(MIX,wq[:,:,1:])-dotcols(A,dqq[:,:,1:])),axis=1)
+                  out=np.concatenate((a0,np.linalg.solve(frame,var)),axis=2)
+                  return np.stack((W,fourier(out,cap=cap)))
+              for sign in (-1,1):
+                  st=initial;i=idx;step=sign*h
+                  for it in range(M):
+                      k=i+sign;j=i+2*sign
+                      a=fun(i,st);b=fun(k,st+.5*step*a);c=fun(k,st+.5*step*b);d=fun(j,st+step*c)
+                      end=st+(step/6)*(a+2*b+2*c+d);ae=fun(j,end)[1]
+                      patch[k]=np.stack(hermite(*st,a[1],*end,ae,step,.5));patch[j]=end
+                      st=end;i=j
+              assert all(np.isfinite(z).all() for z in patch.values())
+              return patch
+          def pieces(i,M):
+              seg=min(i//(2*M),3);u=i/(2*M)-seg;g,dg=smooth(u,0.,1.);dg/=.06
+              return [(seg,g,dg),(seg+1,1-g,-dg)]
+          def trace(patches,index,i,j,shift,m):
+              n=len(j);k=m+1
+              if index in (0,4):return np.zeros((n,3,3,1+k))
+              d,w=patches[index-1][i];v=fourier(d,1,shift=shift)
+              return np.stack((fourier(d,shift=shift),fourier(w,shift=shift),v),axis=1)
+          def lifting(patches,Js,Rs,M,m,q):
+              k=m+1;free=3*k;A=[];bs=[];mask=[]
+              for it in range(4):
+                  i=(2*it+1)*M;j=Js[i];ref=Rs[i]
+                  f=trace(patches,it,i,j,0.,m);g=trace(patches,it+1,i,j,0.,m)
+                  cur=g[:,2,:,0]-f[:,2,:,0];J=np.zeros((len(q),3,free+12))
+                  for n,sg,a in ((it,-1.,f),(it+1,1.,g)):
+                      if 1<=n<=3:J[:,:,k*(n-1):k*n]+=sg*a[:,2,:,1:]
+                      if n:
+                          T=j[:,2]+a[:,2,:,0]
+                          rot=np.cross(np.eye(3)[:,None,:],T[None,:,:]).transpose(1,2,0)
+                          J[:,:,free+3*(n-1):free+3*n]+=sg*1.e-9*rot
+                  w=1/np.sqrt(norm(ref[:,2]))
+                  A.append((J*w[:,None,None]*1.e9).reshape(-1,free+12))
+                  bs.append((cur*w[:,None]*1.e9).ravel())
+                  mask.extend([it in (1,2)]*(3*len(q)))
+              A=np.vstack(A);F=np.concatenate(bs);mask=np.array(mask)
+              controls=[np.zeros(free)]
+              for sel in (mask,np.ones(len(mask),dtype=bool)):
+                  scale=np.maximum(np.linalg.norm(A[sel],axis=0)/np.sqrt(sum(sel)),1.e-5)
+                  D=A[sel]/scale;rhs=F[sel];u,v,w=np.linalg.svd(D,full_matrices=False)
+                  for floor in (1.e-3,1.e-6):
+                      c=w.T@((v/(v*v+len(rhs)*floor**2))*(-u.T@rhs))
+                      controls.append((c/scale)[:free])
+              return controls
+          def corrected(p,coef):
+              return p[:,:,:,0]+p[:,:,:,1:]@coef
+          def align(patches,J,R,M,m,q,coef,shift):
+              n=len(q);k=m+1;rot=[np.eye(3)];trans=[np.zeros(3)];mom=[]
+              for z in range(4):
+                  i=(2*z+1)*M;j=J[i];r=R[i]
+                  left=trace(patches,z,i,j,shift,m);right=trace(patches,z+1,i,j,shift,m)
+                  def field(s,T):return j[:,:3]+corrected(T,(coef[(s-1)*k:s*k] if 1<=s<=3 else np.zeros(k)))
+                  A=field(z,left);B=field(z+1,right)
+                  v,w=A[:,2],B[:,2];speed=norm(r[:,2]);mu=1/speed
+                  corr=(v.T*mu)@w;U,d,V=np.linalg.svd(corr);sg=1. if np.linalg.det(U@V)>0 else -1.
+                  S=(U*np.array([1.,1.,sg]))@V
+                  b=np.average(A[:,0]-B[:,0]@S.T,axis=0,weights=speed)
+                  # Compute the actual residual directly after rotating the displacement's tangent twice.
+                  delta=(B[:,2]-A[:,2])+B[:,2]@(S-np.eye(3)).T
+                  raw=B[:,2]-A[:,2];et=.5*(2*np.pi/n)*np.sum(mu*dot(delta,delta))
+                  e0=.5*(2*np.pi/n)*np.sum(mu*dot(raw,raw))
+                  mom.append([float(e0),float(et),float(np.max(norm(B[:,0]@S.T+b-A[:,0]))),float(np.linalg.norm(S-np.eye(3),2))])
+                  trans.append(rot[-1]@b+trans[-1]);rot.append(rot[-1]@S)
+              return rot,trans,mom
+          def interpolate(patches,i,M,m,j,shift,coef,rot,trans):
+              k=m+1;du=np.zeros_like(j[:,1]);dv=np.zeros_like(du)
+              for n,a,b in pieces(i,M):
+                  zz=trace(patches,n,i,j,shift,m)
+                  local=corrected(zz,(coef[(n-1)*k:n*k] if 1<=n<=3 else np.zeros(k)))
+                  d,w,v=np.moveaxis(local,1,0);E=rot[n]-np.eye(3)
+                  disp=j[:,0]@E.T+d@rot[n].T+trans[n]
+                  du+=a*(j[:,1]@E.T+w@rot[n].T)+b*disp
+                  dv+=a*(j[:,2]@E.T+v@rot[n].T)
+              return du,dv
+          def solve_one(t,N,M,m,coef):
+              q=np.arange(N)*(2*np.pi/N);h=.06/M;shift=.371*2*np.pi/N
+              xs=.13+np.arange(8*M+1)*h/2
+              basis=S.basis_x(xs,59);ct,cr=coef(t),coef(0.)
+              J=native(xs,q,t,ct,basis);R=native(xs,q,0.,cr,basis)
+              K=native(xs,q+shift,t,ct,basis);Q=native(xs,q+shift,0.,cr,basis)
+              patches=[develop(J,R,i,M,h,q,m) for i in (2*M,4*M,6*M)]
+              controls=lifting(patches,J,R,M,m,q)
+              result=[];placed=[]
+              for v in controls:
+                  S,b,ms=align(patches,J,R,M,m,q,v,0.)
+                  # Every placement used below is fitted on unshifted nodes. Its price on shifted nodes is independent.
+                  measured=[]
+                  for z in range(4):
+                      i=(2*z+1)*M;j=K[i];ref=Q[i];pair=[]
+                      for n in (z,z+1):
+                          k=m+1;u=trace(patches,n,i,j,shift,m)
+                          local=corrected(u,v[(n-1)*k:n*k] if 1<=n<=3 else np.zeros(k))
+                          P=j[:,0]@S[n].T+local[:,0]@S[n].T+b[n]
+                          T=j[:,2]@S[n].T+local[:,2]@S[n].T
+                          pair.append((P,T))
+                      dp=pair[0][0]-pair[1][0];dt=pair[0][1]-pair[1][1]
+                      measured.append([.5*(2*np.pi/N)*float(np.sum(dot(dt,dt)/norm(ref[:,2]))),float(norm(dp).max())])
+                  result.append([0.,0.,0.,0.])
+                  placed.append(dict(S=np.array(S).tolist(),b=np.array(b).tolist(),training=ms,held=measured))
+              where=np.zeros((len(controls),4,2))
+              for i in range(8*M+1):
+                  j=K[i];r=Q[i];zero=np.zeros_like(j[:,0])
+                  raw=gram(j,r,zero,zero)
+                  for n,v in enumerate(controls):
+                      rot=np.asarray(placed[n]['S']);trans=np.asarray(placed[n]['b'])
+                      du,dv=interpolate(patches,i,M,m,j,shift,v,rot,trans)
+                      fee=gram(j,r,du,dv)
+                      for l,c in enumerate((raw,fee,raw,fee)):
+                          if l<2 and not 2*M<=i<=6*M:continue
+                          if c>result[n][l]:result[n][l]=c;where[n,l,0]=xs[i]
+              return dict(N=N,M=M,mode=m,raw_and_real=result,where=where.tolist(),alignment=placed,controls=np.asarray(controls).tolist())
+          def main(case):
+              coef,_,_=model()
+              s=['10160283588252625/144115188075855872','4283550181780027581/4611686018427387904','4546179479912863033/4611686018427387904']
+              t=([.015225380246798,.5,.972]+[float(Fraction(v)) for v in s])[case]
+              out=[]
+              for N,M,m in [(144,24,18),(224,48,32)]:
+                  row=solve_one(t,N,M,m,coef);out.append(row)
+                  print('PROCRUSTES_RING',case,t,N,M,m,json.dumps(row['raw_and_real'],separators=(',',':')),json.dumps([v['held'] for v in row['alignment']],separators=(',',':')),flush=True)
+              p=Path('matched-rings-%d.json'%case);p.write_text(json.dumps(dict(time=t,rows=out),separators=(',',':'))+'\n')
+              print('PROCRUSTES_DONE',case,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          RING
+          python -u physical_ring.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2631-procrustes-physical-annuli-${{ matrix.part }}
+          path: ${{ runner.temp }}/matched-rings-*.json
