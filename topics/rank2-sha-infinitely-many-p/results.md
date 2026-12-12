@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2482（One fixed non-CM center supplies arbitrarily deep ordinary Selmer derivatives at all large split study primes）**。固定非 CM 源 $y^2+xy+y=x^3$，普通同源类互反函数的分支公共微分和新邻居的无界不同约化给每层真混合差非 $p$ 整除代表。同一源和旧域同时实现任意有限组大分裂素数的 R2478 无界深度通常 Selmer 类。回原域迹为零。[完整证明](results/R2482-one-fixed-non-cm-center-supplies-arbitrarily-deep-ordinary-selmer-derivatives-at-all-large-split-study-primes.md)。
+
 - **R2481（Integral division at inert auxiliaries and the exact two-place mixed CM moment at every depth）**。惯性辅助逐处取模范数后，真 CM 元每处提出一个增广因子，余下是横截局部条件的通常行列式。两枚惯性辅助 $q_i\equiv-1\bmod r^a$ 的原混合一次矩，截断赋值恰 $\min(a,t_r+2v_r\det(P,Q)_{\rm loc})$。两型、任意深度，不用原主部预先有限。[完整证明](results/R2481-integral-division-at-inert-auxiliaries-and-the-exact-two-place-mixed-cm-moment-at-every-depth.md)。
 
 - **R2480（One fixed rank-one point tests both original Gaussian curves at every study prime in a finite set with summable error）**。同一个 $G_5$ 的秩一点 $(-4,6)$ 可在同一辅助素数检验 $G_{137},G_{219}$ 于任意有限研究素数集的全紧 Selmer 像，双正余秩时误报率至多 $2/p^2$，原有一个成功则必检出。[完整证明](results/R2480-one-fixed-rank-one-point-tests-both-original-gaussian-curves-at-every-study-prime-in-a-finite-set-with-summable-error.md)。
