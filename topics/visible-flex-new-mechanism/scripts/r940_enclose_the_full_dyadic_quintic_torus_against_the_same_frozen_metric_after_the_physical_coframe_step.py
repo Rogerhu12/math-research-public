@@ -29,6 +29,7 @@ def main():
             Y=z['controls'].copy()
             if int(z['parent'])!=law.RUN or str(z['artifact_sha256'])!=law.HASH or not np.array_equal(z['clock'],clock) or not np.array_equal(z['reference_controls'],reference) or F(int(z['reference_weight_eighths']),8)!=w or F(int(z['reference_scalar_numerator']),int(z['reference_scalar_denominator']))!=c:raise ValueError('different physical or reference controls')
     if len(Y)!=len(clock) or np.any(np.diff(clock)<=0) or clock[0]!=0 or clock[-1]!=law.parent.TD or Y.shape!=K.shape:raise ValueError('uncovered physical clock')
+    print('attained two-section target, complete working grid and actual physical proposals',src['reference_sections'],float(w),float(c),src['independent_phases'],src['independent_sites'],price,[(i,z['bank'],z['amplitude'],z['coarse']['peak'],z.get('actual',{}).get('peak'),z.get('endpoint',{}).get('valid'),z.get('cover',{}).get('remaining_box_counts')) for i,z in enumerate(src['proposals'])],flush=True)
     # Dyadic tolerance is selected once, before the directed proof.
     eps=F(int(np.ceil(32*(price['peak']+.045))),32)
     if not 0<eps<1:raise ValueError('numerical tensor already outside required positive two-sided window')
