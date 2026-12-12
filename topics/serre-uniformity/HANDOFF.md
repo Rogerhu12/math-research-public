@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9f9719d3898f56d4c37b9b38c5575c4ab24d11ad。
+最近读过 README 的提交：9b602dd97cff9b97a5fbc94d0404a53e31e5acbe。
 
 ## 近期已证明
+
+- [**R2119-boundedly-many-actual-fields-from-one-large-gaussian-or-eisenstein-level**](results/R2119-boundedly-many-actual-fields-from-one-large-gaussian-or-eisenstein-level.md) 已证明。高斯或爱森斯坦子积 ≥(10+V)^κ 即迫使同曲线全部实际商域个数有界（可取并其余各素数），包含任意分母及立方情形。非立方且该子积 ≥P^κ 时无条件 VT≫P^(2+b)。
 
 - [**R2119-a-uniform-short-split-sieve-for-the-actual-negative-signs**](results/R2119-a-uniform-short-split-sieve-for-the-actual-negative-signs.md) 已证明。短分裂范围内，任意 W 的各层同为负号的素数倒数和至多常数倍 loglog(3Y)(W/φ(W))²/W。对 W≥(loglog(3Y))² 一致趋零，含任意分母及立方情形。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-improved-common-support-by-homogeneous-interpolation**](results/R2119-improved-common-support-by-homogeneous-interpolation.md) 已证明。齐次行列式和对偶格将任意两有理点的共同特征系下界提升到 p^(1/16−ε)，保留逐惯性标签及全体阶的加权结论。
 
-- [**R2119-all-normalizer-system-coincidences-and-the-two-possible-lift-degrees**](results/R2119-all-normalizer-system-coincidences-and-the-two-possible-lift-degrees.md) 已证明。刻画正规化子全部权标的同系可能和纯本征线的最小次数。Hu–Wang 范围内全提升的真本征向量仅余两种次数，每个 Frobenius 符号维数至多二。
-
 ## 当前缺口和工作文件
 
-这还只控制小素数上带负号的频率，须把局部稀少性转为商域总个数或总层数的限制。
+条件仍需指定两个域之一承载相当的深度。两者都小或均不出现时须找到同样可用的正迹来源。
 
-用固定整环范数级数的小素因子子集与长区间符号等分布控制所有大子积的商域。
+推广短迹稀少性到任意小判别式商域，或用独立正级数绕过固定比较曲线。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。
