@@ -27,3 +27,5 @@
 - [R2561](results/R2561-cancel-the-turning-obstruction-on-every-circle-of-a-common-physical-cap.md) 在 R2151 的固定初始度量上，真实两极帽各加一条径向高度函数，全部小圈的最佳转角代价同时为零。全时共同小盘可使角、混合项严格等距，径向相对误差一致为 $O(r^3)$，外圈和具体半径仍需估计。
 
 - [R2565](results/R2565-exact-nonrigid-polar-curvature-on-the-same-closed-thick-ppb-movie.md) 在 R2151 原初值、原幅度、原全时域上，两极一对共同正半径的帽能严格等距且极点曲率可按 $e^{\pm\theta(t)}$ 改变。闭球全域仍小于 7.400849 ppb，reach 至少 .3307。半径尚未量化。
+
+- [R2610](results/R2610-test-both-curvature-forms-of-the-higher-b-cubic-on-all-native-roots.md) 对 B 高档四层三次运动在 20,736 个原生盒逐一检测两侧曲率不等式。分量绝对界在首个极圈把角向二阶导数抬到 2.41071，给出保留径向抵消的锐积分价。各分片仍有未闭盒。

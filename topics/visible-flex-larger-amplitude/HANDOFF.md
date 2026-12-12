@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ea6162ac2c8cb1923a287fd6223e878f0a4317b0
+Latest README comparison: 36c8513caf741fd69bec7d95751fafb4e6e9af78
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/2e1225a2209e928c015ce73e44cd8021f2928e7e/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -49,3 +49,5 @@ Latest README comparison: ea6162ac2c8cb1923a287fd6223e878f0a4317b0
 [R2561](results/R2561-cancel-the-turning-obstruction-on-every-circle-of-a-common-physical-cap.md) 在 R2151 的固定初始度量上，真实两极帽各加一条径向高度函数，全部小圈的最佳转角代价同时为零。全时共同小盘可使角、混合项严格等距，径向相对误差一致为 $O(r^3)$，外圈和具体半径仍需估计。
 
 [R2565](results/R2565-exact-nonrigid-polar-curvature-on-the-same-closed-thick-ppb-movie.md) 在 R2151 原初值、原幅度、原全时域上，两极一对共同正半径的帽能严格等距且极点曲率可按 $e^{\pm\theta(t)}$ 改变。闭球全域仍小于 7.400849 ppb，reach 至少 .3307。半径尚未量化。
+
+[R2610](results/R2610-test-both-curvature-forms-of-the-higher-b-cubic-on-all-native-roots.md) 对 B 高档四层三次运动在 20,736 个原生盒逐一检测两侧曲率不等式。分量绝对界在首个极圈把角向二阶导数抬到 2.41071，给出保留径向抵消的锐积分价。各分片仍有未闭盒。
