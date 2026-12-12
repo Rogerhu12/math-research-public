@@ -1,0 +1,207 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-574]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-574
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="d453520866032d09e2fc5b8ef34eb6db1ee01ffb"
+          root="1e181a8a138367316f92707e3a5cd37fff8ce84c"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","054a51257b823b0c9815c0532734e6aaf9c05000","db663623d9f2abe6b177232d54976c070c9c8a25","Enclose all physical interpolation errors of the new thirty spline fields"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","8a7cab3f0917fee722d1bf52459e67a95ce5144e","7f19dd80c70a71d1fe6c671ca0e69366d12c2be2","Fit the complete shoulder between a centrally symmetric waist and a physical cap"],["main",".github/workflows/larger-6b811939-oblique-cubic-updates-on-redesigned-sphere.yml","","76a2b869c629ee3e3d8d86c0a323a70727747774","Add oblique cubic positions to the fixed redesigned sphere"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s.startswith(topic) or s in [spec[1] for spec in research] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>12700:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680:
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2150](results/R2150-uniform-gram-control-on-the-fine-physical-sphere.md) bounds the whole relative metric by .38 ppm, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          
+          for v in json.loads(r'''[{"num":2218,"message":"Three spatial levels on the same twice adjusted initial sphere","entry":"[R2218](results/R2218-three-spatial-levels-on-the-same-twice-adjusted-initial-sphere.md) 固定 R2198 第 3 张初面及度量，16 钟三层峰值 .399770、.395541、.382754 ppb。末帧曲率仍超 R2194 充分条件。","log":"Re-solved the same twice adjusted metric. The worst of sixteen sampled times stays at .703125. The separate endpoint obstacle motivates joint curvature control.","files":[{"path":"results/R2218-three-spatial-levels-on-the-same-twice-adjusted-initial-sphere.md","body":"# R2218. Three spatial levels on the same twice adjusted initial sphere\n\n**Numerical refinement on one new metric.** Fix section 3 of [R2198](R2198-reprojecting-nonlinear-corrections-on-three-physical-predictors.md), including its input section 3 of R2186. Its initial position is the R2151 position plus both actual initial displacements after the six endpoint repairs. Its Gram matrix is the reference for every computation below. The two stored moving coefficient tables have different time lists. Interpolate each by its own not-a-knot cubic spline, including the initial field with the zero-node weight. Add the resulting corrections to the R2151 position. Use these positions only as predictors for three new independent spatial solves, keeping the initial map and the waist marker as functions of time fixed.\n\nAt each positive clock make seven weighted band solves with exponents $2,2,2,3,4,6,9$. With $D$ the signed damped inverse and $Q$ the quadratic whitened Gram term, test the nonlinear increment $hDr+h^2 DQ(Dr)$, halving $h$ when necessary. Each new mesh uses five radial probes per cell at midpoint offset and $3L+5$ interior angular probes. Check the reconstructed physical position and its first two derivatives at seven radial probes per cell and $4L+9$ interior angular probes with offset $.215$, including the boundary lines. The sixteen positive times in all three tests are\n$$\n .015225383132953851,\\ .051,\\ .109375,\\ .202,\\ .247,\\ .31640625,\\ .421,\\ .515625,\\ \n .622,\\ .703125,\\ .814,\\ .8809,\\ .926,\\ .99475,\\ .995,\\ 1 .\n$$\n\n|Shoulder, disk, frequencies|Knot fraction|Peak ppb|At .247|At .995|At 1|Largest absolute curvature|\n|---|---:|---:|---:|---:|---:|---:|\n|170,118,59|.63|.399770|.135537|.257895|.255752|3.029734|\n|233,161,76|.79|.395541|.056788|.171382|.171247|3.029765|\n|310,205,80|.918|.382754|.030036|.134865|.077776|3.029772|\n\nThe three metric peaks all occur at $.703125$. The curvature peaks all occur at $1$ on the shoulder, near the waist and angular coordinate zero. At $.995$ the finest curvature reading is only $3.011439$ but this is a different time. The reported sequence retains the endpoint. Neither the $.01$ ppb target nor the R2194 sufficient curvature test is attained. The sixteen sections do not control the intervening times.\n\n[resolve.py](../scripts/r2218/resolve.py) prints the solver for SECTION 0–11 in the R2162 environment. [Run 48901256270](https://github.com/Rogerhu12/math-research-public/actions/runs/48901256270), ZIP identifiers and SHA-256.\n\n```\nWarmer 0 16586367121 7cac6b9c6df2c474727d5ba66dd4799bd8d8278e487d26fed39082475bf56d19\nWarmer 1 16586576719 586c4f95f6189ecdec71dfa3331f916787293eae97cdb253b9da232bfd51b26b\nWarmer 2 16585932380 2c738d64de7a475aeba2ef4d2a12520e4cdffacbc80bc3ce5fceee543a56fec1\nWarmer 3 16585479523 0d57ada341172d28867cbd95f61a6e6c2a1ef630e7b434c96a8e41aea8d24d0d\nWarmer 4 16585613294 d7785a06a9dbf9d3c3c4027c9edd6481252037b9a9c3d072e68bc2cd8e697d85\nWarmer 5 16585699150 dbc27c0701fecf578dad964b1456bbf7a607830ec11769ed63ab160e8da01a49\nWarmer 6 16585404364 7bc62efd15e2a64228653522f06d50eb39dcb9a1943f038013b95ff80972d311\nWarmer 7 16585793343 7f737d5cc640b07147145a5e1c5b61e4ab116e4fbe9bdeb7ea1ef50cf950d5a8\nWarmer 8 16585389217 b927ad8441575d536ee51b0836eac7a37420d81f6b996411e22393ef1394becf\nWarmer 9 16585299950 f4bc3642af54074489ccabd68b8053d8d21d3e8e3164baaf17cc7e00d843e69a\nWarmer 10 16586259538 b8e77d39c4c6b42ef23f7e32be8d6d4d1aa1c149aa93acbf13406fdcd9dda333\nWarmer 11 16587042914 a19cdf4df485a7a4fdfdb7f980dd9ba75853ad598c9ca62709611d6fac5e6e57\n```\n"},{"path":"scripts/r2218/resolve.py","body":"from pathlib import Path\nimport subprocess,sys\nbase=Path(__file__).resolve().parents[1]/\"r2198/reproject.py\"\nprefix=subprocess.check_output([sys.executable,str(base)]).decode()[:27733]\nprint(prefix+r\u0027\u0027\u0027higher_designs={3:[16583336146,\"61f7374a9ba6919acc809435437380e16d04be95b2f2e78ac0f8d7a1591adf81\",6,\"4f7a311488c65fc14efb48dfabb66433befdfe759443136f67be8ee76f878066\"]}\nwhich=[3,3]\ndef more(i):\n    aid,sha,count,inside=higher_designs[i]\n    raw=get_file(aid,sha).read('coupled-state.npz')\n    assert hashlib.sha256(raw).hexdigest()==inside\n    with np.load(io.BytesIO(raw)) as f:\n        assert int(f['paid'])==count and int(f['part'])==i\n        D,M,K=[int(z) for z in f['ini']]\n        L=corrected([f['m%d'%m] for m in range(M+1)],D,K)\n        z0=f['z0'].copy();ts=f['ts'].copy();Z=f['Z'].copy()\n        cfg=[int(z) for z in f['cfg']]\n        peak=float(f['peak'])\n    initial=given([3,4,5,3,4,5][i])\n    return initial,(cfg,D,K,L,z0,ts,Z,peak)\ndef variable_knots(peak):\n    def knots(n,R):\n        s=np.arange(n+1)/n\n        x=(s-peak*np.sin(2*np.pi*s)/(2*np.pi))*R\n        x[[0,-1]]=0.,R\n        return x\n    return knots\ndef two(cfg,old,peak,p,shift):\n    global geom_knots\n    initial,(init,D,K,L,z0,ts,Z,oldpeak)=old\n    A,predict=lock(cfg,initial,peak,p,shift)\n    O=A.O\n    grid=A.grid\n    F=Operator(*grid,L,D,K)\n    g=F.real(z0)\n    del F\n    O.ref=togram(predict(0.)+g)\n    E,J,G=np.moveaxis(O.ref,-1,0)\n    O.c=J/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-J*O.c)\n    geom_knots=variable_knots(oldpeak)\n    P=Band(init,grid)\n    del P.O\n    geom_knots=oldknots\n    from scipy.interpolate import CubicSpline\n    blend=CubicSpline(np.r_[0.,ts],np.eye(len(ts)+1),axis=0)\n    def second(t):\n        w=blend(t)\n        return predict(t)+w[0]*g+P.real(w[1:]@Z,True)\n    return A,second\ndef fullk(A,B,ref):\n    E,F,G=np.moveaxis(togram(B),-1,0)\n    D=E*G-F**2\n    u=np.cross(B[:,:,1],B[:,:,2])/np.sqrt(D)[:,:,None]\n    l,m,n=[dot(u,B[:,:,i]) for i in (3,4,5)]\n    t=(l*G-2*m*F+n*E)/(2*D)\n    k=abs(t)+np.sqrt(np.maximum(0,t*t-(l*n-m*m)/D))\n    i,j=np.unravel_index(k.argmax(),k.shape)\n    x,y,q=A.grid\n    return [float(k[i,j]),int(i<len(x)),float(np.r_[x,y][i]),float(q[j])]\ndef fit(A,B):\n    z=np.zeros(A.n);O=A.O;hist=[];start=time.monotonic()\n    for i,(p,h,mu) in enumerate([(2,1.,4.e-12),(2,1.,1.4e-13),(2,1.,3.e-14),(3,.8,9.e-14),(4,.55,2.e-13),(6,.4,4.e-13),(9,.22,8.e-13)]):\n        U=B+A.real(z)\n        r,J=O.residual(U,True)\n        w=dot(r,r);s=w.mean()+1.e-26\n        beta=np.minimum(4.e3,(1.+w/s)**(.25*p-.5))\n        solve=A.solve(J*beta[:,:,None,None,None],mu)\n        y=solve(r*beta[:,:,None])\n        d=A.real(y)\n        linear=np.einsum('ijrhl,ijlh->ijr',J,d[:,:,1:3])\n        u=solve((O.residual(U+d)-r-linear)*beta[:,:,None])\n        del solve\n        for j in range(8):\n            new=z+h*y+h*h*u\n            q=O.residual(B+A.real(new))\n            ratio=np.linalg.norm(q*beta[:,:,None])/np.linalg.norm(r*beta[:,:,None])\n            if ratio<=1.001:break\n            h*=.5\n        else:\n            h=0.;new=z;q=r\n        z=new\n        hist.append([p,h,mu,stats(r),stats(r+linear),stats(q),float(z@A.b)])\n        print('FIT',i,hist[-1],time.monotonic()-start,flush=True)\n    return z,hist\ndef check(cfg,peak,design,part):\n    setup=more(design)\n    ts=[[.015225383132953851,.051,.109375,.202],[.247,.31640625,.421,.515625],\n        [.622,.703125,.814,.8809],[.926,.99475,.995,1.]][part]\n    print(\"WARM\",cfg,peak,design,part,ts,flush=True)\n    A,base=two(cfg,setup,peak,5,.5)\n    Z=[];H=[]\n    for t in ts:\n        z,h=fit(A,base(t))\n        Z.append(z);H.append(h)\n        np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,design=design,ts=ts,Z=Z)\n        Path('coupled-progress.json').write_text(json.dumps(H)+'\\n')\n    del A,base\n    T,base=two(cfg,setup,peak,7,.215)\n    data=[]\n    for t,z in zip([0.]+ts,[np.zeros(T.n)]+Z):\n        b=T.O.baseline(t)\n        old=base(t);u=old+T.real(z,True)\n        note=T.O.inspect(u,b)\n        note.update(t=float(t),anchor=float(z@T.b),start=T.O.inspect(old,b)['peak'],Kpoint=fullk(T,u,b))\n        print(\"RELOCKED\",json.dumps(note),flush=True)\n        data.append(note)\n    Path('coupled-report.json').write_text(json.dumps(dict(history=H,audit=data))+'\\n')\n    print('FINISHED_COUPLED',len(Z),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)\nif __name__==\"__main__\":\n    j=int(os.environ[\"SECTION\"])\n    cfg,peak=[((170,118,59),.63),((233,161,76),.79),((310,205,80),.918)][j//4]\n    check(cfg,peak,3,j%4)\n\u0027\u0027\u0027,end=\"\")\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
