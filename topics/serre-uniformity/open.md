@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-integral-toric-differentials-with-a-prescribed-isolated-fourier-coefficient**](results/R2119-integral-toric-differentials-with-a-prescribed-isolated-fourier-coefficient.md) 已证明。在 p 分歧四元数的近线性导子范围，对所有 r≤p^{−σ}√(p/C)/O(1) 且与 30p 互素，有只用秩零系统的整微分，在 2r 前唯一可能非零的项是 r 次且可归一到 1。任意标记平移也保留此区间的其余零项，包含二处旧形式。
+
+这些系数可逐行检验有限极点上的耦合首频。尚未证明存在命中的单一频率，需要同时使用多行的整除性。 用各行系数空档在真极点给出的整除阶，对有限域环面投影的代数范数作联合估计。
+
 [**R2119-many-disjoint-simple-central-zeros-at-each-individual-inertia-label**](results/R2119-many-disjoint-simple-central-zeros-at-each-individual-inertia-label.md) 已证明。每个精确惯性迹标号上，任意惰性基本判别式 D≤p^{2−δ} 有 ≫p^{1/2−ε}D^{−1/4} 个系统满足 L′(f,1)L(f⊗χ_{−D},1)≠0。对 D≈p^{2/3−δ} 整族能同时分配互异系统，并有同一批 Hecke 行满秩。
 
 这扩大了有理秩一商和不同 CM 迹的独立方向。尚须把原有理非 CM 点及其所有同源像与这些方向比较。 利用整系数小子式在各剩余素数的平均损失，进一步扩大独立的 CM 轨族，并继续处理三次方向的非整极点。
