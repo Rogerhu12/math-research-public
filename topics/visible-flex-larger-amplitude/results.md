@@ -45,3 +45,5 @@
 - [R2437](results/R2437-joint-material-displacements-and-two-saddle-loads-on-three-sections-with-one-initial-surface.md) 同一 R2333 初面三钟共解，计两根理想载荷后实测 .759489、.657275、.786902 ppb，裸位置分别达 2.789006、6.831220、9.392244。放开初形的两步均未入选。
 
 - [R2441](results/R2441-inserting-an-exactly-isometric-open-disk-at-an-isolated-parabolic-tangency.md) 在任意 C² 接缝或抛物切点，用首喷极分解和对数截断插入真正的开等距盘。转接应变代价趋于中心原价，曲率由有号二型混合给出，且可保持嵌入。
+
+- [R2454](results/R2454-an-entire-isometric-band-with-arbitrarily-flat-curvature-degeneracy.md) 固定原面，任取一段非特征负侧弧，K=−b(n)²a，a 光滑正、b 单调趋零，可任意阶甚至无限阶退化。可在弧内指定小的二型变动并封六个周期，得整圈单侧正宽等距运动。
