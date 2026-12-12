@@ -1,8 +1,8 @@
 'use strict';
 const actualMeridian = require('./r940_enclose_the_causal_curvature_of_the_genuinely_changed_initial_Hu_meridian.js');
-function certifyHuTerminalHeight(geometry, radialCells=256, traceCells=32, widthNumerator=65) {
+function certifyHuTerminalHeight(geometry, radialCells=256, traceCells=32, widthNumerator=65, amplitudeFamily=false, widthDenominator=1000) {
  const {I,Q,one,zero,add,sub,mul,div,root,expneg,sq,scale,neg,k,R,W,powers,data}=geometry;
- const width=Q(widthNumerator,1000), dv=div(width,I(radialCells));
+ const width=Q(widthNumerator,widthDenominator), dv=div(width,I(radialCells));
  const a0=div(scale(k,6435),mul(Q(28,100),powers(W,8)[8]));
  const alpha=div(root(a0),I(5)), maxHeight=mul(Q(31,100),alpha);
  const beta=div(mul(Q(5,4),sq(alpha)),maxHeight);
@@ -35,14 +35,19 @@ function certifyHuTerminalHeight(geometry, radialCells=256, traceCells=32, width
   // The two signs of f' are related by reflection in s. Magnitudes of the s derivatives are identical.
   const f=mul(maxHeight,xx[2]),fp=mul(alpha,root(sub(one,xx[5]))),fpp=neg(mul(beta,xx[3]));
   const fppp=neg(mul(div(mul(Q(3,2),beta),maxHeight),mul(x,fp)));
-  const fj=[f,fp,fpp],df=[fp,fpp,fppp];let integralK=zero,defect=zero,angle=[zero,zero,zero],P1=zero,P2=zero;
+  const lambda=amplitudeFamily?I(0,1):one;
+  const fj=[f,fp,fpp].map(z=>mul(z,lambda)),df=[fp,fpp,fppp].map(z=>mul(z,lambda));let integralK=zero,defect=zero,angle=[zero,zero,zero],P1=zero,P2=zero;
   for(const {J,jp,jpp,dR,h,hp,hpp} of rows){
    const hr=jetScale(fj,hp),hs=jetScale(df,h),hrr=jetScale(fj,hpp),c2=jetSub(jetOne,jetMul(hr,hr));
    const nu2=jetSub(c2,jetScale(jetMul(hs,hs),div(one,sq(J))));
    const c=jetSqrt(c2),nu=jetSqrt(nu2),rot=jetScale(jetMul(jetMul(hs,hrr),jetInv(jetMul(nu,c2))),div(one,J));
    nuLower=Math.min(nuLower,nu[0][0]);
    const hss=add(mul(fpp,h),mul(mul(J,jp),hr[0])),hsr=sub(mul(fp,hp),div(mul(jp,hs[0]),J));
-   const kArea=div(mag(add(sub(mul(hss,hrr[0]),sq(hsr)),mul(mul(J,jpp),nu2[0]))),mul(J,mul(nu[0],nu2[0])));
+   const gap=mul(J,jpp),fullHr=mul(f,hp),fullHs=mul(fp,h),fullNu=sub(sub(one,sq(fullHr)),div(sq(fullHs),sq(J)));
+   const fullHss=add(mul(fpp,h),mul(mul(J,jp),fullHr)),fullHsr=sub(mul(fp,hp),div(mul(jp,fullHs),J));
+   const fullResidual=mag(add(sub(mul(fullHss,mul(f,hpp)),sq(fullHsr)),mul(gap,fullNu)));
+   const numerator=amplitudeFamily?I(Math.max(mag(gap)[1],fullResidual[1])):fullResidual;
+   const kArea=div(numerator,mul(J,mul(nu[0],nu2[0])));
    defect=add(defect,add(mul(dR,integralK),mul(Q(1,2),mul(sq(dR),kArea))));integralK=add(integralK,mul(dR,kArea));
    const D=div(defect,J);metric=Math.max(metric,mul(D,add(I(2),D))[1]);
    angle=angle.map((value,j)=>add(value,mul(dR,mag(rot[j]))));
@@ -57,7 +62,7 @@ function certifyHuTerminalHeight(geometry, radialCells=256, traceCells=32, width
   }
  }
  const feet=div(mul(R,I(maxHess)),sq(sub(one,I(maxJac))));
- return {widthNumerator,radialCells,traceCells,arcWidth:rho,J,metric,nuLower,
+ return {widthNumerator,widthDenominator,amplitudeFamily,radialCells,traceCells,arcWidth:rho,J,metric,nuLower,
   horizontalJacobianError:maxJac,worldHessian:maxHess,focalRatioUpper:maxCurvature,allOrderedFootRatioUpper:feet[1]};
 }
 function huTerminalHeightSweep(base, initial, options={}) {
@@ -172,5 +177,7 @@ if(require.main===module){
  if(!(flatError[0]>4.e-6))throw Error('flat comparison unresolved');
  const moving=certifyAllOpeningHuStrips(geometry,1800,58900);
  if(!(moving.materialError<.992e-6 && moving.arc[0]>.0588984 && moving.focalAndOrderedFootRatio<.872))throw Error('all-time opening window failed');
- console.log(JSON.stringify({terminal:result,allTime:moving}));
+ const amplitude=certifyHuTerminalHeight(geometry,800,32,589,true,10000);
+ if(!(amplitude.metric<.997e-6 && amplitude.allOrderedFootRatioUpper<.591))throw Error('complete terminal height homotopy failed');
+ console.log(JSON.stringify({terminal:result,allTime:moving,amplitude}));
 }
