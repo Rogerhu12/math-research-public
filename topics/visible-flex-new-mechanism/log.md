@@ -431,3 +431,5 @@
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 以九个物理型面自己的剩余角时胞封完全法管，连同该物已证两签、去标与双积分。[完整九剖面球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#complete-normal-tube-of-the-nine-profile-hersch-sphere)。
 
 - 2026-12-12 01:11:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。
+
+- 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202 实改六个抛物折点并双片恢复面积、总均曲率，随后对另一组连续形变同时压低真法图闭圈与固定初形谱。[实物与比较](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#a-simultaneous-physical-reduction-of-the-closed-loop-and-initial-tensor-errors)。
