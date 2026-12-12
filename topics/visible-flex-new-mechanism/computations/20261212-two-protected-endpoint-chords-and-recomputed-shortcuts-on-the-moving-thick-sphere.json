@@ -1,0 +1,20 @@
+{
+  "order": 64,
+  "work_order": 27,
+  "verify_order": 47,
+  "audit_level": 5,
+  "width": 1.15,
+  "steps": 12,
+  "trust": 0.042,
+  "contact_rows": 55,
+  "distance_reserve": 0.19,
+  "focus_reserve": 0.002,
+  "audit_times": 13,
+  "cone_order": 12,
+  "cone_times": 7,
+  "cone_caps": [
+    0,
+    0.025,
+    0.07
+  ]
+}
