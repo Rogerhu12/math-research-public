@@ -21,3 +21,5 @@
 - [R2539](results/R2539-no-complete-real-material-circle-persists-through-a-time-slab.md) 576 径段乘三时段均已严格排除整条实纬圈上的持续特征，两极另有笛卡尔椭圆证书。
 
 - [R2551](results/R2551-global-persistent-directions-project-to-finitely-many-material-labels.md) 原物面三段各自的持续特征投影均为有限点集，576 段的模检验和实纬圈检验均齐。
+
+- [R2570](results/R2570-verified-phase-nets-for-all-twenty-six-physical-time-intervals.md) 26 段的两套相位时刻全部通过，最坏相位误差小于 .000011，尚需各节点整面界。
