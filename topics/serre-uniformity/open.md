@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-every-deep-single-line-over-the-solvable-two-and-three-towers**](results/R2119-every-deep-single-line-over-the-solvable-two-and-three-towers.md) 已证明。对任一固定辅助素数 r（含 2、3），所有实际非 CM 点、每条深层单线域，单个中心化靶点的整 Hecke 作用已忠实于原 Jacobian，且相对上层迹为零。每步秩增 ≥g(X)，无需辅助满像；2、3 的正规闭包均可解。
+
+在可解扩张上取得所有因子仍不保证有理秩过大。需要对特定因子的相对秩、迹零方向或有理投影给出额外约束。 研究这些由一个单线点产生的方向和有理 CM 投影之间的局部关系。
+
 [**R2119-the-entire-lie-algebra-from-one-primitive-division-layer**](results/R2119-the-entire-lie-algebra-from-one-primitive-division-layer.md) 已证明。任意实际非 CM 点、任意奇辅助素数 r≠p，只要 r^{k−1}>2p(p−1)，同父靶点差的 p 进对数已张成原 Jacobian 的整个 Lie 空间，无需满像或先作 Hecke 平移。由扩大 Legendre 超奇异圆盘和积分零点计数推出，故实际层包含全部特征零系统。
 
 坐标方向全部出现是在除法扩域中；还需控制固定可解塔中每一条线以及有理点本身的约束。 按每个 Galois 轨道计数，将结果用于 2、3 可解塔的每条单线域，并考察同一零点计数对原点的限制。
