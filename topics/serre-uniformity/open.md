@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-cm-trace-with-large-common-support-for-every-rational-source**](results/R2119-one-cm-trace-with-large-common-support-for-every-rational-source.md) 已证明。每个充分大 p 可先固定一个奇类数惰性域，使其 CM 迹与任意原有理点共同支撑至少 h(−4p)/6 个环面单零系统（p≡1 mod4）；p≡3 mod4 除约化 1728 外共同支撑至少 (4/27)h(−4p)·2^{v₂(p+1)−2} 个二幂型单零系统。两者在每个共同因子上张同一系数域直线。
+
+已对几乎所有有理分量实现同一 CM 迹的大量共同秩一因子，仍需从共同支撑推出点的刚性，并处理高斯分量。 研究共同因子的整格指数和 p 处的相对位置，寻找实际非 CM 点不能满足的同余。
+
 [**R2119-three-simultaneous-toric-multiplicities-for-a-height-collision**](results/R2119-three-simultaneous-toric-multiplicities-for-a-height-collision.md) 已证明。p≡1 mod4 时若两个坏靶相同，每个能区分其奇类群坐标逆序对的剩余二面体系上至少有 5n 个环面系统。F 正号内坐标相等与相反的单零各至少 n 个，导数为零也至少 n 个，n 是 h(−4p) 的二部。另给出全部碰撞的幂零阶版本。
 
 高度碰撞若改变奇类群投影的逆序对，则至少 h(−4p)/6 个 F 正号环面系统中心导数消失。尚缺足够强的反向重数界。 研究二面体同余代数中三种互不相交的配对支撑是否能由同一惯性条件控制。
