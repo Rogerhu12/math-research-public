@@ -73,3 +73,5 @@
 | .40 | .907772 | 8.52943 | .406709 |
 
 此项在整宽的峰远低于原截的 43.1371；在 \(s=.0025\) 仍有交叉或纵向误差超过1 ppm。已消去的分量为整个角向 \(G_{uu}-1\)。[真周长、弧标及全空间二喷重建](../scripts/r940_normalize_the_real_circumference_of_each_Hu_groove_section_and_pull_back_its_complete_material_metric.js)
+
+完整弧坐标归正后的每个截面还可绕保护直母线作真正刚转，取角 \(t(.284x^5-.770x^7+.495x^9),\ x=s/.4\)。该刚转逐点保整条保护线及 \(G_{uu}=1\)。对位置 \(p\) 与本线锚 \(A\)，以 \(d=p-A,\ K(x,y,z)=(-y,x,0)\)，新 \(s\) 一喷在共转架是 \(R^{-1}A_s+d_s+\theta'Kd\)，二喷还含 \(2\theta'Kd_s+\theta''Kd+(\theta')^2K^2d\)。用90份每弯、21个时间、18个纵截的独立格完整复价，\(s=.4\) 的整谱从 .908050 降至 .843815、焦从8.53390降至7.14774；最小相对面积雅可比 .40997。在 \(s=.1\) 谱 .089240、焦1.47049。另一条[整宽精确扇与横材路下界](R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)使用独立的物理曲率形变。[真刚转及完整二喷核](../scripts/r940_rotate_each_closed_arclength_Hu_section_about_the_protected_straight_material_face_and_reprice_all_jets.js)
