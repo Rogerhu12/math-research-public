@@ -1,4 +1,4 @@
-name: Refine the same shoulder and both sides of the seam on two full nested physical spheres
+name: Separate the native Hermite knots from the new position controls and check the additional late shoulder contact
 on:
   push:
     branches: [main]
@@ -135,6 +135,7 @@ jobs:
               s=s/s.sum()
               return tuple((s@p[i].reshape(26,-1)).reshape(p.shape[2:]) for p in (U0,V0))
           def sample(knots,P,r,disk):
+              assert len(P)==len(knots) and np.all(np.diff(knots)>0.)
               j=np.clip(np.searchsorted(knots,r,side='right')-1,0,len(knots)-2)
               a,b,c=np.moveaxis(P[j],1,0);d,e,f=np.moveaxis(P[j+1],1,0)
               h=(knots[j+1]-knots[j])[:,None,None];z=(r[:,None,None]-knots[j,None,None])/h
@@ -720,7 +721,7 @@ jobs:
           def geom_knots(n,R):
               s=np.arange(n+1)/n
               if peak<0:
-                  r=xk if R==X else yk
+                  r=xnew if R==X else ynew
                   assert len(r)==n+1
                   return r.copy()
               x=(s-peak*np.sin(2*np.pi*s)/(2*np.pi))*R
@@ -945,7 +946,7 @@ jobs:
               for t in ts:
                   z,h=fit(A,base(t))
                   Z.append(z);H.append(h)
-                  np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,xk=xk,yk=yk,design=design,level=level,ts=ts,Z=Z)
+                  np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,xk=xnew,yk=ynew,design=design,level=level,ts=ts,Z=Z)
                   Path('coupled-progress.json').write_text(json.dumps(H)+'\n')
               del A,base
               T,base=third(cfg,setup,peak,7,.184)
@@ -970,7 +971,7 @@ jobs:
               print('FINISHED_COUPLED',len(Z),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
           cases=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"]]
           layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
-          times=[[.015225383132953851,.31640625,.51953125,.622],[.697,.703125,.776,.856],[.735,.916,.951,1.]]
+          times=[[.015225383132953851,.31640625,.51953125,.622,.972],[.697,.703125,.776,.856],[.735,.916,.951,1.]]
           def nested(n,R,fine,shoulder):
               e=geom_knots(n,R)
               seq=[]
@@ -991,9 +992,10 @@ jobs:
               pLevel=2
               design,level,part=j//6,j//3%2,j%3
               nx,ny,L,peak=[(152,116,58,.798),(145,95,59,.772)][design]
-              xk=nested(nx,X,level,True)
-              yk=nested(ny,geom.R,level,False)
-              cfg=[len(xk)-1,len(yk)-1,[69,83][level]]
+              xnew=nested(nx,X,level,True)
+              ynew=nested(ny,geom.R,level,False)
+              cfg=[len(xnew)-1,len(ynew)-1,[69,83][level]]
+              assert len(xk)==U0.shape[2] and len(yk)==V0.shape[2]
               check(cfg,-1.,design,part)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
@@ -1014,7 +1016,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-nativeRing-${{ matrix.part }}
+          name: coupled-complete-cap-trueRing-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
