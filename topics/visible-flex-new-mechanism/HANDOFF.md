@@ -50,9 +50,9 @@
 
 ## C exact jet extension
 
-[第五球同一新初度量上的实际半步](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#初度量冻结后同时改善两主率两类法弦和完整谱) 以 .2 新初面为靶，独谱 .580030→.577594、焦1.12427→1.08564、普通1.06379、硬柱1.01844。两硬弦和初径上限仍在，已接此末场的双活动结网。
+[第五球硬柱内外真实位置场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#保护整个硬侧壁而同时释放它内外的空间场) 继续同一.2初面。双活动结网四分之一步独谱.579130不变，焦1.11468→1.10882、普通1.06379→1.05875、硬柱1.02110→1.01785。两硬弦和初径仍保，已接此末场释放硬侧壁以内的帽足。
 
-[双坡胡帽的真实软标和边口](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#真实边口与软标的双端复核以及初面平盘的实际代价) 已严格迫两端管半径分别<.233383、.031292；硬赤道保留时至少一标须动>.0628101，保两对软硬足的厚末补面去标距>.0113856。另一缓帽变初面的最大盘增益.152472得谱2.50336、焦4.21967；公共样条的两个非零接合独谱/焦均升；反足初网投影满射可从一个刚姿和两端真标控制整球材料位移。
+[双坡胡帽的共度量与端标](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#用初端有厚度的反足三角网覆盖全部未知材料) 强物47真标迫初末管<.233383/.031292；须动至少一标>.0628101。缓物12个共负曲率芯虽可转主轴，盘外原切窗仍给终时谱>2.22243880。反足初网投影和两端方差给整球宏上界，已接同一物实价。
 
 ## D cap　Bour 环面的共同度量
 
