@@ -1,4 +1,4 @@
-name: Fit the two remaining physical Gram entries with an exact radial metric and free horizontal phase
+name: Enclose Gaussian curvature on the fixed initial physical cap
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,14 +8,9 @@ permissions:
   actions: read
 jobs:
   polar:
-    strategy:
-      fail-fast: false
-      matrix:
-        section: [0,1,2]
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 180
     env:
-      SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
     steps:
@@ -41,329 +36,197 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Fit the actual Dirichlet cap and independently develop its three Cartesian coordinates
+      - name: Enclose Gaussian curvature on the exact original physical cap
         shell: bash
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > physical_polar.py <<'POLAR'
-          """Solve the fixed fine sphere's polar height equation and develop the actual horizontal coordinates."""
-          import os,json,sys
+          cat > capsign.py <<'CAPSIGN'
+          """Exact frozen initial polar surface, with sampled component map and outward-rounded sign boxes."""
+          import json, math
+          from functools import lru_cache
+          from fractions import Fraction as F
           from pathlib import Path
           import numpy as np
-          from scipy.integrate import cumulative_simpson
-          from scipy.linalg import lstsq
+          from flint import arb,ctx
+          from scipy.ndimage import label
           import fixed_local as S
           import three as V
 
-          def dot(a,b):return np.sum(a*b,axis=-1)
-          def cross(a,b):return a[...,0]*b[...,1]-a[...,1]*b[...,0]
-          def quarter(a):return np.stack((-a[...,1],a[...,0]),axis=-1)
-          def dq(a,num=1):
-              n=a.shape[1];k=np.fft.fftfreq(n,1./n).reshape((1,n)+(1,)*(a.ndim-2))
-              return np.fft.ifft((1j*k)**num*np.fft.fft(a,axis=1),axis=1).real
-          from scipy.optimize import brentq
-
-          def native(L,curve,x,y,q,t):
-              O=S.operators((x,y,q),L,59,32)
-              return O.baseline(0.)+O.real(curve(0.)),O.baseline(t)+O.real(curve(t))
-
-          class Radius:
-              def __init__(self,xcut):
-                  self.cut=xcut;self.a,self.b=map(float,S.seam)
-                  if self.a>=0:raise ValueError(('orientation of polar radial chain rule',self.a,self.b))
-                  self.k=self.b/self.a;self.ell=1/(1+abs(self.k))
-                  self.limit=float(self.at(xcut)[0])
-              def at(self,x):
-                  d=x-S.X;u=d/self.ell;g=np.exp(-u*u)
-                  r=S.geom.R+self.a*(d+.5*self.k*self.ell**2*(-np.expm1(-u*u)))
-                  rx=self.a*(1+self.k*d*g);rxx=self.b*g*(1-2*u*u)
-                  return r,rx,rxx
-              def inverse(self,r):
-                  if abs(r-self.limit)<1e-13:return self.cut
-                  return brentq(lambda x:self.at(x)[0]-r,self.cut,S.X,xtol=1e-14)
-
-          def physical_jets(L,curve,y,q,t):
-              ground=[];moving=[]
-              for i in range(0,len(y),16):
-                  r=chart.limit*y[i:i+16];inside=r<=S.geom.R+1e-14
-                  xp=np.array([chart.inverse(v) for v in r[~inside]])
-                  yy=np.minimum(1,r[inside]/S.geom.R)
-                  x=np.r_[0.,xp]
-                  zero,actual=native(L,curve,x,yy,q,t)
-                  for j,store in [(zero,ground),(actual,moving)]:
-                      out=np.empty((len(r),len(q),6,3));out[inside]=j[len(x):]
-                      if len(xp):
-                          dr=chart.at(xp)[1][:,None,None];d2r=chart.at(xp)[2][:,None,None];rad=r[~inside,None,None]
-                          pos,A,B,AA,AB,BB=np.moveaxis(j[1:len(x)],2,0);U=A/dr;V=B/rad
-                          out[~inside]=np.stack((pos,U,V,AA/dr**2-A*d2r/dr**3,AB/(dr*rad)-V/rad,BB/rad**2+U/rad),axis=2)
-                      store.append(out)
-              return np.concatenate(ground),np.concatenate(moving)
-
-          def cuts(L,curve,t):
-              q=2*np.pi*np.arange(128)/128;x=np.linspace(0,S.X,161);records=[]
-              for j in range(0,len(x),16):
-                  xx=x[j:j+16];I,U=native(L,curve,xx,np.array([1.]),q,t)
-                  I,U=I[:-1],U[:-1];metric,ch,KD=intrinsic(I);_,_,gap,_=geometry(U[:,:,:,2],metric,ch)
-                  values=np.stack((np.min(KD/metric[3],axis=1),np.min(gap,axis=1)),axis=1)
-                  records.extend([float(x0),*list(map(float,v))] for x0,v in zip(xx,values))
-              arr=np.array(records);out=[]
-              for elliptic in (True,False):
-                  good=(arr[:,2]>.018)&((arr[:,1]>.025) if elliptic else True)
-                  invalid=np.flatnonzero(~good)
-                  i=min(len(x)-1,2+(int(invalid[-1]) if len(invalid) else 0))
-                  v=max(.22,float(x[i]))
-                  if v<S.X-.015 and (not out or abs(v-out[-1])>.012):out.append(v)
-              return out,records
-          def intrinsic(U):
-              A,B=U[:,:,1],U[:,:,2];N=np.cross(A,B)
-              E,F,G=dot(A,A),dot(A,B),dot(B,B);det=E*G-F*F
-              N/=np.sqrt(det)[...,None]
-              second=U[:,:,3:]
-              pa=np.sum(second*A[:,:,None],axis=-1);pb=np.sum(second*B[:,:,None],axis=-1)
-              ch=np.stack(((G[...,None]*pa-F[...,None]*pb)/det[...,None],(E[...,None]*pb-F[...,None]*pa)/det[...,None]),axis=-1)
-              ii=np.sum(second*N[:,:,None],axis=-1)
-              KD=ii[...,0]*ii[...,2]-ii[...,1]**2
-              return (E,F,G,det),ch,KD
-          def dictionary(y,q,degree,freq,coeff=None):
-              coll=[];value=np.zeros((len(y),len(q),6))
-              for j,m in enumerate(range(0,2*freq+1,2)):
-                  table=S.radial(np.array([0.]),y,m,0,degree+1)[:,1:,1:]
-                  table=table[:,:,:-1]-table[:,:,1:]
-                  table*=np.array([1,S.geom.R/chart.limit,S.geom.R/chart.limit,*([ (S.geom.R/chart.limit)**2 ]*3)])[:,None,None]
-                  f=np.cos(m*q);g=-m*np.sin(m*q);Q=np.stack((f,f,g,f,g,f))
-                  if coeff is None:coll.append(np.einsum('hyi,hq->yqhi',table,Q))
-                  else:value+=np.einsum('hyi,i,hq->yqh',table,coeff[j*degree:(j+1)*degree],Q)
-              return np.concatenate(coll,axis=-1) if coeff is None else value
-          def geometry(z,metric,ch):
-              E,F,G,D=metric;u=z[...,1];v=z[...,2]
-              hu=(G*u-F*v)/D;hv=(E*v-F*u)/D
-              h=z[...,3:]-np.einsum('...ik,...k->...i',ch,z[...,1:3])
-              return hu,hv,1-hu*u-hv*v,h
-          def residual(z,metric,ch,KD,scale):
-              hu,hv,gap,H=geometry(z,metric,ch)
-              return (H[...,0]*H[...,2]-H[...,1]**2-KD*gap)/scale,H,gap,hu,hv
-          def solve(L,curve,t,degree,freq):
-              y=(1-np.cos(np.pi*np.arange(2*degree+16)/(2*degree+15)))/2
-              q=np.pi/2*np.arange(2*freq+16)/(2*freq+15)
-              init,u=physical_jets(L,curve,y,q,t);metric,ch,KD=intrinsic(init)
-              scale=np.maximum(abs(KD),.005*np.median(abs(KD)))
-              basis=dictionary(y,q,degree,freq);hB=basis[:,:,3:]-np.einsum('...ik,...kj->...ij',ch,basis[:,:,1:3])
-              c=np.zeros(basis.shape[-1]);history=[]
-              for i in range(2):
-                  z=u[:,:,:,2]+basis@c;r,H,gap,hu,hv=residual(z,metric,ch,KD,scale)
-                  hist=[float(np.max(abs(r))),float(np.min(gap))]
-                  A=(H[...,2,None]*hB[...,0,:]+H[...,0,None]*hB[...,2,:]-2*H[...,1,None]*hB[...,1,:]+
-                      2*KD[...,None]*(hu[...,None]*basis[...,1,:]+hv[...,None]*basis[...,2,:]))/scale[...,None]
-                  A=A.reshape(r.size,len(c))
-                  weights=np.ones(r.size) if i==0 else .45+.55*(abs(r.ravel())/max(1.e-30,np.max(abs(r))))
-                  A=A*weights[:,None];col=np.maximum(np.linalg.norm(A,axis=0),1e-16)
-                  step,_,rank,_=lstsq(A/col,-r.ravel()*weights,cond=1.e-11,lapack_driver='gelsy')
-                  c+=step/col;history.append([*hist,int(rank)])
-              return c,history
-          def measured(U,metric):
-              E,F,G,D=metric;A,B=U[:,:,1],U[:,:,2];e,f,g=dot(A,A),dot(A,B),dot(B,B)
-              a,b,c=e-E,f-F,g-G;h=(G*a+E*c-2*F*b)/(2*D)
-              eps=abs(h)+np.sqrt(np.maximum(0,h*h-(a*c-b*b)/D))
-              cr=np.cross(A,B);det=dot(cr,cr);N=cr/np.sqrt(det)[...,None]
-              II=np.sum(U[:,:,3:]*N[:,:,None],axis=-1)
-              l,m,w=np.moveaxis(II,-1,0);hh=(g*l+e*w-2*f*m)/(2*det)
-              curvature=abs(hh)+np.sqrt(np.maximum(0,hh**2-(l*w-m*m)/det))
-              return float(eps.max()),float(eps[-1].max()),float(curvature.max())
-          def develop(L,curve,t,degree,freq,c,nr,nq):
-              y=np.linspace(0,1,nr+1);q=2*np.pi*np.arange(nq)/nq;r=chart.limit*y
-              zero,u=physical_jets(L,curve,y,q,t);metric,ch,KD=intrinsic(zero);E,F,G,D=metric
-              z=u[:,:,:,2]+dictionary(y,q,degree,freq,c)
-              scale=np.maximum(abs(KD),.005*np.median(abs(KD)))
-              residuals,H,gap,hu,hv=residual(z,metric,ch,KD,scale)
-              if np.min(gap)<1.e-5:raise ValueError(('vertical cap chart',gap.min()))
-              uu,vv=z[...,1],z[...,2];aa=np.sqrt(E-uu**2);bb=(F-uu*vv)/aa;cc=np.sqrt(G-vv**2-bb**2)
-              old=u[:,:,1,:2];old2=u[:,:,3,:2];ao=np.linalg.norm(old,axis=-1);unit=old/ao[...,None]
-              sign=np.sign(np.median(cross(old,u[:,:,2,:2])));assert abs(sign)==1
-              rate=sign*cc/aa*(ch[...,0,1]-hv*H[...,0]/gap)
-              delta_rate=rate-cross(old,old2)/ao**2
-              x0=unit[0,0];y0=quarter(x0)*sign
-              wanted=(aa[0,0]*np.cos(q)+bb[0,0]*np.sin(q))[:,None]*x0+(cc[0,0]*np.sin(q))[:,None]*y0
-              want=wanted/np.linalg.norm(wanted,axis=1)[:,None]
-              da0=np.arctan2(cross(unit[0],want),dot(unit[0],want))
-              da=da0[None]+cumulative_simpson(delta_rate,x=r,axis=0,initial=0.)
-              # Evaluate only the correction to the existing physical map.
-              dcos=-2*np.sin(da/2)**2;dsin=np.sin(da)
-              dspeed=(E-(uu**2+ao**2))/(aa+ao)
-              du=dspeed[...,None]*unit+aa[...,None]*(dcos[...,None]*unit+dsin[...,None]*quarter(unit))
-              dx=cumulative_simpson(du,x=r,axis=0,initial=0.)
-              dv=dq(dx)/np.where(r>0,r,1.)[:,None,None]
-              dv[0]=dq(du)[0]
-              newu=u.copy();newu[:,:,:,2]=z
-              newu[:,:,0,:2]+=dx;newu[:,:,1,:2]+=du;newu[:,:,2,:2]+=dv
-              direction=(old+du)/aa[...,None]
-              arr=(dot(zero[:,:,1],zero[:,:,3])-uu*z[...,3])/aa
-              newu[:,:,3,:2]=arr[...,None]*direction+(aa*rate)[...,None]*quarter(direction)
-              qr=np.where(r>0,r,1.)[:,None,None]
-              newu[:,:,4,:2]+=(dq(du)-dv)/qr
-              newu[:,:,5,:2]+=(dq(dx,2)/qr+du)/qr
-              newu[0,:,4,:2]=.5*dq(newu[:,:,3,:2])[0]
-              newu[0,:,5,:2]=np.roll(newu[0,:,3,:2],-nq//4,axis=0)
-              before=measured(u,metric);after=measured(newu,metric)
-              diff=newu[-1][:,[0,1,3]]-u[-1][:,[0,1,3]]
-              field=(newu[:,:,0]-u[:,:,0]);jets=[float(np.linalg.norm(v,axis=-1).max()) for v in np.moveaxis(diff,1,0)]
-              return dict(grid=[nr,nq],input=before,corrected=after,darboux=float(np.max(abs(residuals))),min_gauss=float((KD/D).min()),
-                          max_gauss=float((KD/D).max()),min_vertical_normal_sq=float(gap.min()),rim_changes=jets,
-                          position_change=float(np.linalg.norm(field,axis=-1).max())),diff
-          def extend(L,curve,t,delta,nq,collar,cappk):
-              x0=chart.cut;q=2*np.pi*np.arange(nq)/nq;x=np.linspace(0.,x0,145)
-              left=np.maximum(0,x0-collar);w=x0-left
-              r,rx,rxx=chart.at(x0)
-              cut=np.stack((delta[:,0],rx*delta[:,1],rx**2*delta[:,2]+rxx*delta[:,1]),axis=1)
-              from numpy.polynomial import Polynomial as P
-              polys=[P([0,0,0,10,-15,6]),P([0,0,0,-4,7,-3])*w,P([0,0,0,.5,-1,.5])*w*w]
-              oldpk=0.;newpk=0.;curv=0.;change=0.
-              for j in range(0,len(x),16):
-                  xx=x[j:j+16];g,m=native(L,curve,xx,np.array([1.]),q,t);g,m=g[:-1],m[:-1]
-                  v=np.clip((xx-left)/w,0,1)
-                  h=[np.stack([p.deriv(i)(v)/w**i for p in polys],axis=1) for i in range(3)]
-                  patch=[]
-                  for radial,angular in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
-                      f=np.einsum('ri,qic->rqc',h[radial],cut)
-                      if angular:f=dq(f,angular)
-                      patch.append(f)
-                  patch=np.stack(patch,axis=2)
-                  metric=intrinsic(g)[0];p0=measured(m,metric);p1=measured(m+patch,metric)
-                  oldpk=max(oldpk,p0[0]);newpk=max(newpk,p1[0]);curv=max(curv,p1[2])
-                  change=max(change,float(np.max(np.linalg.norm(patch[:,:,0],axis=-1))))
-              return dict(width=w,inner_before=oldpk,inner_after=newpk,whole_gram=max(newpk,cappk),inner_curvature=curv,position_change=change)
-
-          from scipy.interpolate import BSpline
-
-          def phase_table(y,q,rad,freq):
-              degree=3;kn=np.r_[np.zeros(degree+1),np.linspace(0,1,rad-degree+1)[1:-1],np.ones(degree+1)]
-              spline=BSpline(kn,np.eye(rad),degree)
-              B=spline(y)*y[:,None]**2
-              Bd=(spline.derivative()(y)*y[:,None]**2+2*y[:,None]*spline(y))/chart.limit
-              ang=np.sin(2*q[:,None]*np.arange(1,freq+1)[None,:])
-              def prod(a):return np.einsum('ri,qm->rqim',a,ang).reshape(len(y),len(q),-1)
-              return prod(B),prod(Bd)
-
-          class RadialFit:
-              def __init__(self,L,curve,t,degree,freq,nr,nq):
-                  self.y=np.linspace(0,1,nr+1);self.q=2*np.pi*np.arange(nq)/nq;self.r=chart.limit*self.y
-                  self.zero,self.u=physical_jets(L,curve,self.y,self.q,t);self.metric,self.ch,self.KD=intrinsic(self.zero)
-                  self.degree,self.freq=degree,freq
-              def model(self,theta,jac=False,inspect=False):
-                  y,q,r=self.y,self.q,self.r;u=self.u
-                  E,F,G,D=self.metric;div=np.where(r>0,r,1.)[:,None,None]
-                  nb=self.degree*(self.freq+1);cz=theta[:nb];cp=theta[nb:]
-                  if jac:
-                      B=dictionary(y,q,self.degree,self.freq);z=u[:,:,:,2]+B@cz
-                  else:z=u[:,:,:,2]+dictionary(y,q,self.degree,self.freq,cz)
-                  p,pd=phase_table(y,q,self.degree,self.freq)
-                  U,V=z[...,1],z[...,2];aa=np.sqrt(E-U*U)
-                  bb=(F-U*V)/aa;cc=np.sqrt(G-V*V-bb*bb)
-                  if not np.isfinite(cc).all():raise ValueError('radial graph chart')
-                  old=u[:,:,1,:2];a0=np.linalg.norm(old,axis=-1);unit=old/a0[...,None]
-                  sig=np.sign(np.median(cross(old,u[:,:,2,:2])))
-                  z0=unit[0,0];z1=quarter(z0)*sig
-                  want=(aa[0,0]*np.cos(q)+bb[0,0]*np.sin(q))[:,None]*z0+cc[0,0]*np.sin(q)[:,None]*z1
-                  want/=np.linalg.norm(want,axis=1)[:,None]
-                  d0=np.arctan2(cross(unit[0],want),dot(unit[0],want))
-                  phase=d0[None,:]+p@cp
-                  cs=-2*np.sin(phase/2)**2;sn=np.sin(phase)
-                  dd=cs[...,None]*unit+sn[...,None]*quarter(unit);direction=unit+dd
-                  dspeed=(E-(U*U+a0*a0))/(aa+a0)
-                  du=dspeed[...,None]*unit+aa[...,None]*dd
-                  dx=cumulative_simpson(du,x=r,axis=0,initial=0.)
-                  dv=dq(dx)/div;dv[0]=dq(du)[0]
-                  X=np.concatenate((old+du,U[...,None]),axis=2)
-                  Y=np.concatenate((u[:,:,2,:2]+dv,V[...,None]),axis=2)
-                  rt=np.sqrt(E);rt2=np.sqrt(G-F*F/E);ratio=F/E
-                  T=X/rt[...,None];A=(Y-ratio[...,None]*X)/rt2[...,None]
-                  f=dot(T,A);g=(dot(A,A)-1)/2;e=(dot(T,T)-1)/2
-                  spec=abs(e+g)+np.hypot(e-g,f);err=np.stack((f,g),axis=-1)
-                  if inspect:
-                      zrr=z[...,3];arr=(dot(self.zero[:,:,1],self.zero[:,:,3])-U*zrr)/aa
-                      rate=cross(old,u[:,:,3,:2])/a0**2+pd@cp
-                      new=u.copy();new[:,:,:,2]=z
-                      new[:,:,0,:2]+=dx;new[:,:,1,:2]+=du;new[:,:,2,:2]+=dv
-                      new[:,:,3,:2]=arr[...,None]*direction+(aa*rate)[...,None]*quarter(direction)
-                      new[:,:,4,:2]+=(dq(du)-dv)/div
-                      new[:,:,5,:2]+=(dq(dx,2)/div+du)/div
-                      new[0,:,4,:2]=.5*dq(new[:,:,3,:2])[0];new[0,:,5,:2]=np.roll(new[0,:,3,:2],-len(q)//4,axis=0)
-                      before=measured(u,self.metric);after=measured(new,self.metric)
-                      diff=new[-1][:,[0,1,3]]-u[-1][:,[0,1,3]]
-                      report=dict(input=before,corrected=after,grid=[len(y),len(q)],radial_gram=float(np.max(abs(2*e))),
-                                  phase_size=float(np.max(abs(phase))),position=float(np.max(np.linalg.norm(new[:,:,0]-u[:,:,0],axis=2))),
-                                  rim_changes=np.max(np.linalg.norm(diff,axis=2),axis=0).tolist())
-                      return report,diff
-                  if not jac:return err,spec
-                  J=[];take=slice(0,len(q)//4+1)
-                  unit_perp=quarter(direction)
-                  for first in range(0,len(theta),8):
-                      stop=min(len(theta),first+8);num=stop-first
-                      dU=np.zeros(U.shape+(num,));dV=np.zeros_like(dU);dp=np.zeros_like(dU)
-                      if first<nb:
-                          hi=min(nb,stop);dU[:,:,:hi-first]=B[...,1,first:hi];dV[:,:,:hi-first]=B[...,2,first:hi]
-                      if stop>nb:
-                          lo=max(first,nb);dp[:,:,lo-first:]=p[:,:,lo-nb:stop-nb]
-                      da=(-U/aa)[...,None]*dU
-                      dr=direction[...,None]*da[:,:,None,:]+(aa[...,None]*unit_perp)[...,None]*dp[:,:,None,:]
-                      pos=cumulative_simpson(dr,x=r,axis=0,initial=0.)
-                      dangle=dq(pos)/div[...,None];dangle[0]=dq(dr)[0]
-                      dX=np.concatenate((dr,dU[:,:,None,:]),axis=2);dY=np.concatenate((dangle,dV[:,:,None,:]),axis=2)
-                      dT=dX/rt[:,:,None,None];dA=(dY-ratio[:,:,None,None]*dX)/rt2[:,:,None,None]
-                      jf=np.sum(dT*A[...,None]+dA*T[...,None],axis=2)
-                      jg=np.sum(dA*A[...,None],axis=2)
-                      J.append(np.stack((jf[:,take],jg[:,take]),axis=2))
-                  return err,spec,np.concatenate(J,axis=3)
-          def true_fit(L,curve,t,rad,freq,level):
-              nr=max(72,3*rad+20);nq=8*(freq+8);train=RadialFit(L,curve,t,rad,freq,nr,nq)
-              n=rad*(2*freq+1);theta=np.zeros(n);rec=[]
-              for j,power in enumerate((0,1,2,5)):
-                  r,sp,J=train.model(theta,True);take=slice(0,nq//4+1)
-                  w=.035+.965*(sp[:,take]/max(sp.max(),1.e-25))**power
-                  if j==0:
-                      rng=np.random.default_rng(8961);v=rng.normal(size=n);v/=np.linalg.norm(v)
-                      d=np.einsum('...i,i->...',J,v);eps=2e-7/(1+abs(d).max())
-                      fd=(train.model(theta+eps*v)[0][:,take]-train.model(theta-eps*v)[0][:,take])/(2*eps)
-                      diff=float(np.max(abs(fd-d))/(1+np.max(abs(d))))
-                      print('TRUE_RADIAL_JACOBIAN',t,rad,freq,diff,flush=True)
-                      if diff>2.e-5:raise ValueError('free radial phase derivative')
-                  A=(J*w[:,:,None,None]).reshape(-1,n);b=(r[:,take]*w[...,None]).ravel()
-                  col=np.maximum(np.linalg.norm(A,axis=0),1e-16)
-                  step,_,rank,_=lstsq(A/col,-b,cond=3e-10,lapack_driver='gelsy');step/=col
-                  def objective(v):
-                      _,s=train.model(v);peak=s.max()
-                      return float(peak*(1+.2*np.mean((s/max(peak,1e-25))**12)**(1/12)))
-                  cost,f=min((objective(theta+f*step),f) for f in (0.,.0625,.125,.25,.5,.75,1.))
-                  theta+=f*step;rec.append([int(rank),f,float(sp.max()),cost])
-              return theta,rec
-          def run():
-              global chart
-              sec=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5][sec];L,curve,_,_=V.geometry()
-              out=[];points,screen=cuts(L,curve,t);points=[S.X]+([points[-1]] if points else [])
-              # If the remote shoulder is not in the same projection, the named polar disk still qualifies.
-              for k,x0 in enumerate(points):
-                  chart=Radius(x0)
-                  for j,(rad,freq) in enumerate(((8,7),(16,12),(25,19))):
-                      coeff,rec=true_fit(L,curve,t,rad,freq,j);audit=[]
-                      for nr,nq in ((134,192),(267,280)):
-                          trial=RadialFit(L,curve,t,rad,freq,nr,nq)
-                          val,delta=trial.model(coeff,inspect=True);audit.append(val)
-                      full=[extend(L,curve,t,delta,nq,w,val['corrected'][0]) for w in (.45,1.0,x0)]
-                      row=dict(sec=sec,t=t,inner=x0,rad=rad,freq=freq,history=rec,readback=audit,movie=full)
-                      print('EXACT_RADIAL_PHYSICAL_FIT',json.dumps(row),flush=True);out.append(row)
-                      np.savez_compressed('radial-fit-%d-%d-%d.npz'%(sec,k,j),time=t,cut=x0,degree=rad,frequency=freq,controls=coeff,rim=delta)
-                      Path('fixed-radial-%d.json'%sec).write_text(json.dumps(out))
-          if __name__=='__main__':run()
-          POLAR
-          python -m py_compile physical_polar.py
+          ctx.prec=256
+          def af(x):
+              x=F(x)
+              return arb(x.numerator)/x.denominator
+          def box(a,b):
+              return af(a).union(af(b))
+          def d(v,w): return sum(a*b for a,b in zip(v,w))
+          def cross(v,w):return [v[1]*w[2]-v[2]*w[1],v[2]*w[0]-v[0]*w[2],v[0]*w[1]-v[1]*w[0]]
+          def bfloat(x):return F.from_float(float(x))
+          R=bfloat(S.geom.R)
+          knots=tuple(map(bfloat,S.yk))
+          zero=F(0)
+          def base(i,h,m):
+              p=S.V0[0,0,:, :,m,h]
+              a,b,c=map(bfloat,p[i])
+              j,k,l=map(bfloat,p[i+1])
+              H=knots[i+1]-knots[i]
+              b*=H;c*=H*H/2
+              j=j-a-b-c;k=k*H-b-2*c;l=l*H*H/2-c
+              return [a,b,c,10*j-4*k+l,-15*j+7*k-2*l,6*j-3*k+l]
+          def table():
+              out={}
+              for h,sl in enumerate(S.sep(S.L0)):
+                  modes=list(S.modes(S.L0,h))
+                  for m,word in zip(modes,np.split(S.zinit[sl],len(modes))):
+                      M=S.L0[m][S.d+1:]
+                      coeff=[sum(bfloat(a)*bfloat(b) for a,b in zip(row,word)) for row in M]
+                      g=[zero]*(m+2*(len(coeff)-1)+1)
+                      for j,a in enumerate(coeff):
+                          for k in range(j+1):
+                              c=a*math.comb(j,k)*math.comb(j+m,j-k)
+                              for l in range(j-k+1):
+                                  g[m+2*(k+l)]+=c*math.comb(j-k,l)*(-1)**(j-k-l)
+                      out[h,m]=g
+              return out
+          global_poly=table()
+          def polynomial(p,x):
+              a=arb(0)
+              for c in reversed(p):a=a*x+c
+              return a
+          def shift(p,c):
+              q=[arb(0)]*len(p)
+              for k,a in enumerate(p):
+                  pw=arb(a)
+                  for j in range(k,-1,-1):
+                      q[j]+=pw*math.comb(k,j)
+                      pw*=c
+              return q
+          def times(p,d,scale=1):
+              return [p[k]*math.prod(range(k+1-d,k+1))*scale for k in range(d,len(p))]
+          def divide_r(p,d,mult):
+              assert all(mult(k)*v==0 for k,v in enumerate(p[:d]))
+              return [mult(k)*p[k] for k in range(d,len(p))]
+          @lru_cache(None)
+          def polys(i,h,m):
+              H=knots[i+1]-knots[i];L=knots[i]
+              correction=global_poly.get((h,m),[])
+              # At the pole use the exact pole identities before division by radius.
+              # Elsewhere make ONE expansion of the actual combined position about the
+              # native midpoint. The interval argument for all subsequent refinements
+              # stays in [-1/2,1/2] of that small native strip.
+              g=[af(t) for t in correction]
+              if i==0:
+                  raw=base(i,h,m);q=[af(v) for v in raw]+[arb(0)]*max(len(g)-len(raw),0)
+                  for k,v in enumerate(g):q[k]+=v*af(H/R)**k
+                  inv=af(1/H);inv2=inv*inv
+                  rows=[
+                    times(q,1,inv),
+                    [v*inv for v in divide_r(q,1,lambda k:int(m!=0))],
+                    times(q,2,inv2),
+                    [v*inv2 for v in divide_r(q,2,lambda k:(k-1) if m else 0)],
+                    [v*inv2 for v in divide_r(q,2,lambda k:k-m*m)]]
+                  return [[*shift(p,af(F(1,2)))] for p in rows]
+              q=shift([af(t) for t in base(i,h,m)],af(F(1,2)))
+              gp=shift(g,af((L+H/2)/R));s=af(H/R)
+              q.extend([arb(0)]*max(0,len(gp)-len(q)))
+              for j,v in enumerate(gp):q[j]+=v*s**j
+              return [q,times(q,1,af(1/H)),times(q,2,af(1/(H*H)))]
+          @lru_cache(None)
+          def radial(i,zl,zu):
+              H=knots[i+1]-knots[i]
+              z=box(zl-F(1,2),zu-F(1,2));r=box(knots[i]+zl*H,knots[i]+zu*H)
+              out=[]
+              for h in range(3):
+                  for m in range(0 if h==2 else 1,26,2):
+                      ps=[polynomial(p,z) for p in polys(i,h,m)]
+                      if i==0:rows=ps
+                      else:
+                          p,ds,du=ps;q=p/r
+                          rows=[ds,q,du,(ds-q)/r,(ds-m*m*q)/r]
+                      out.append((h,m,rows))
+              return out
+          @lru_cache(None)
+          def angular(ql,qu):
+              q=box(ql,qu)*arb.pi()
+              return [[(q*m).cos(),(q*m).sin()] for m in range(26)]
+          def proofbox(i,zl,zu,ql,qu):
+              trig=angular(ql,qu);J=[[arb(0) for h in range(3)] for k in range(5)]
+              for h,m,rows in radial(i,zl,zu):
+                  c,s=trig[m];f,g=(s,m*c) if h==1 else (c,-m*s)
+                  for v,w,row in zip(rows,(f,g,f,g,f),J):row[h]+=v*w
+              n=cross(J[0],J[1]);det=d(n,n)
+              u,v,w=[d(n,t) for t in J[2:]]
+              return (u*w-v*v)/(det*det) if det>0 else arb(0).union(arb(0,100000))
+          def scan():
+              yy=np.linspace(0,1,385);q=np.linspace(0,np.pi/2,257)
+              L,curve,_,_=V.geometry()
+              parts=[]
+              for a in range(0,len(yy),16):
+                  y=yy[a:a+16]
+                  O=S.operators((np.array([0.]),y,q),L,59,32)
+                  B=(O.baseline(0)+O.real(curve(0)))[1:]
+                  A=np.cross(B[:,:,1],B[:,:,2])
+                  T=[np.sum(A*B[:,:,j],axis=-1) for j in (3,4,5)]
+                  parts.append((T[0]*T[2]-T[1]*T[1])/np.sum(A*A,axis=-1)**2)
+              K=np.concatenate(parts);ii,jj=np.unravel_index(K.argmin(),K.shape)
+              pos=np.unravel_index(K.argmax(),K.shape)
+              negative=(K<0);lab,n=label(negative);comps=[]
+              for k in range(1,n+1):
+                  i,j=np.where(lab==k);jj0=int(np.argmin(K[i,j]))
+                  comps.append(dict(pixels=len(i),yn=[float(yy[i.min()]),float(yy[i.max()])],
+                      q_over_pi=[float(j.min()/512),float(j.max()/512)],minimum=[int(i[jj0]),int(j[jj0]),float(K[i[jj0],j[jj0]])]))
+              negative_rows=np.where(negative.any(axis=1))[0];first=int(negative_rows[0]) if len(negative_rows) else 384
+              info=dict(minimum=[int(ii),int(jj),float(K[ii,jj])],maximum=[int(pos[0]),int(pos[1]),float(K[pos])],
+                  elliptic_rim_quantiles=np.quantile(K[-1],[0,.1,.5,.9,1]).tolist(),components=comps,
+                  radius_angular_extrema=[[float(yy[k]),float(K[k].min()),float(K[k].max())] for k in range(0,385,12)])
+              print('CAP_SIGN_MAP',json.dumps(info),flush=True)
+              np.savez_compressed('polar-sign-grid.npz',y=yy,q=q,K=K)
+              return info,first
+          def certify():
+              info,first=scan()
+              samples=[(info['minimum'][0],info['minimum'][1]),(info['maximum'][0],info['maximum'][1]),(0,0),(384,0),(384,256)]
+              for c in info['components']:samples.append(tuple(c['minimum'][:2]))
+              signs=[]
+              for k,j in dict.fromkeys(samples):
+                  r=R*F(k,384);i=min(len(knots)-2,max(i for i in range(len(knots)) if knots[i]<=r))
+                  z=(r-knots[i])/(knots[i+1]-knots[i])
+                  val=proofbox(i,z,z,F(j,512),F(j,512))
+                  assert val.rel_accuracy_bits()>60
+                  signs.append(dict(y=str(F(k,384)),q_pi=str(F(j,512)),K=str(val)))
+              print('CAP_SIGN_EXACT_MARKS',json.dumps(signs),flush=True)
+              # Target the largest sixteenth strictly below the first sampled saddle
+              # with a spare sixteenth, then certify the entire central closed disk.
+              ymax=F(max(0,first//24-1),16)
+              leaves=0;unresolved=[];glo=math.inf;ghi=-math.inf
+              def check(i,zl,zu,al,au,depth):
+                  nonlocal leaves,glo,ghi
+                  k=proofbox(i,zl,zu,al,au)
+                  if k>0:
+                      leaves+=1;glo=min(glo,float(k.lower()));ghi=max(ghi,float(k.upper()));return
+                  if depth==8:
+                      unresolved.append((i,str(zl),str(zu),str(al),str(au)));return
+                  if depth%2==0:
+                      mid=(al+au)/2;check(i,zl,zu,al,mid,depth+1);check(i,zl,zu,mid,au,depth+1)
+                  else:
+                      mid=(zl+zu)/2;check(i,zl,mid,al,au,depth+1);check(i,mid,zu,al,au,depth+1)
+              for i in range(len(knots)-1):
+                  if knots[i]>=ymax*R:break
+                  zu=min(F(1),(ymax*R-knots[i])/(knots[i+1]-knots[i]))
+                  for j in range(32):check(i,F(0),zu,F(j,64),F(j+1,64),0)
+                  if i%20==0: print('CAP_SIGN_CONTINUOUS_STRIP',i,leaves,len(unresolved),flush=True)
+                  radial.cache_clear()
+              central=dict(radius=str(ymax),proved_leaves=leaves,unresolved=len(unresolved),unresolved_examples=unresolved[:6],lower=glo,upper=ghi)
+              print('CAP_SIGN_CONTINUOUS_DISK',json.dumps(central),flush=True)
+              Path('polar-sign.json').write_text(json.dumps(dict(sampled=info,marks=signs,central=central)))
+          if __name__=='__main__':certify()
+          CAPSIGN
+          python -m py_compile capsign.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u physical_polar.py
+          python -u capsign.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-free-radial-phase-${{ matrix.section }}
+          name: fixed-cap-Gaussian-sign
           path: |
-            ${{ runner.temp }}/data/fixed-radial-*.json
-            ${{ runner.temp }}/data/radial-fit-*.npz
-            ${{ runner.temp }}/data/radial-screen-*.json
+            ${{ runner.temp }}/data/polar-sign*
           retention-days: 30
