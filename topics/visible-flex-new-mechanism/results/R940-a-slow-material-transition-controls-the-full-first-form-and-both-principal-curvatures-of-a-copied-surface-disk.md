@@ -459,3 +459,24 @@ To evaluate arbitrary phases without assuming off-grid angular input values, the
 实际续接在第3件和第1件上，用同一整芯的三转、三移及过渡环自己的三维位置解此方向。径截断 \(\chi=1\) 的内盘接受同一刚体，\(\chi=0\) 的外口保持原两喷，中间另加 \(4\chi(1-\chi)v\)。每个有限输入均重建成真实全时两帽，并于独立经纬和中间时刻复查。
 
 [完整芯姿与过渡环的位置六喷](../scripts/r940_reorient_the_actual_large_hu_cores_by_a_full_rigid_pose_using_opposite_rolling_balls_and_an_independent_annular_displacement.py)。
+
+
+### 同时消去整片过渡网的所有未知三维顶点
+
+固定一张有限真实材料图，边 \(e=(i,j)\) 在共同度量与初面法管条件下具有有限的末弦上界 \(U_e>0\)。边界锚的末端坐标为 \(b_a\)，图内其余位置全自由。令 \(B\) 为以 \(b_a^\top\) 为行的矩阵。下列条件与存在同一组三维位置、使所有 \(|y_i-y_j|\le U_e\) 等价：
+\[
+ \operatorname{tr}(B^\top S_\lambda B)\le\sum_e\lambda_e U_e^2
+ \quad\hbox{对所有 }\lambda_e\ge0 .
+\]
+这里 \(S_\lambda=L_{AA}-L_{AI}L_{II}^{\dagger}L_{IA}\) 是权图拉普拉斯在锚上的 Schur 补。断开的无锚分量可取常值。证明可将最大边平方超量的上图集最小化；把共同上限取很大给严格可行点。非负对偶权重之和为1，每组权下三个坐标的共同最小能量是离散调和延拓的能量。其余总权由齐次性给出。锚间有效权 \(-S_{\lambda,ab}\) 非负，故左边也是锚间真实平方弦的非负组合。对给定上芯平移 \(h\)、两反射刚芯及硬带，此式仍对同一真姿态 \(Q\) 仿射。这里消去的是一整张未知位置网；下侧长度、面之间单射、连续过渡和焦界仍需分别支付。
+
+单个内足连接一组锚时，条件化为每组 \(\omega_i\ge0,\sum_i\omega_i=1\) 的 \(\sum\omega_i U_i^2\ge\sum_{i<j}\omega_i\omega_j|b_i-b_j|^2\)。这时条件恰等于所有上界闭球有共同交点，三维的严格不可行证可以只取四个球。若有下界 \(L_i\)，对取负的 \(\omega_i\) 把其项中的 \(U_i^2\) 改成 \(L_i^2\) 仍得必要窗。所有锚共平面时可用面上未知 \(v\) 与一个标量 \(s\ge |v|^2\)，逐锚施加 \(L_i^2\le s-2v\cdot b_i+|b_i|^2\le U_i^2\)。任可行解以法向坐标 \(\pm\sqrt{s-|v|^2}\) 给真正空间位置，故上下窗在该单足情形也可精确消元。
+
+实际验证可避开对浮点线性求解残差的假设。任选正整数导度 \(c_e\) 并把三坐标近似通量取整为 \(J_e\)；沿每个有锚分量的一片生成森林，把内点的整数散度从叶至锚逐项抵消。令 \(\partial J\) 为边尾取负、边头取正的散度，现仅在真锚非零。对任未知三维位置都严格有
+\[
+ 2\sum_a (\partial J)_a\cdot b_a-\sum_e |J_e|^2/c_e
+       \ \le\ \sum_e c_e|y_j-y_i|^2 .
+\]
+左端若严格超过 \(\sum c_e U_e^2\)，这些锚便没有任何满足全部上窗的三维过渡顶点。真实原始弦长 \(d<2r\) 时取 \(U=2r\kappa\arcsin(d/(2r))\)，以有理级数的一侧余项和逐项向上整数取整计算 \(U^2\)。所有不等式均针对明示的端点坐标窗；产生这些数值坐标的理想连续世界尚须另核。若初面亦释放，\((2r\kappa\arcsin(|v|/(2r)))^2\) 在 \(|v|<2r\) 内对初弦向量凸，可用其仿射下切得到兼容移动初锚的保守有限步。
+
+[真实材料网、整数散度校正及单边有理弧长](../scripts/r940_eliminate_every_free_hu_annular_vertex_by_an_equilibrated_exact_three_coordinate_chord_network.py)。
