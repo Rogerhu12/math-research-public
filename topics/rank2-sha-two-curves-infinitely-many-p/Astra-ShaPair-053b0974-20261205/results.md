@@ -197,3 +197,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.695.** [One marked finite pairing divided by one rational jet denominator exhausts the usual primary orders](results/R57-695.md). 补证分裂处一次系数赋值等于饱和高度赋值加通常主部半长。每个N两行共用一个权，标记配对阶除以对应的固定级数分母是整数。其平方按整除递增，逐素数穷尽固定例外集外通常Ш的阶。
 
 - **R57.696.** [A uniform height bound and unconditional factorial growth of the marked orders](results/R57-696.md). 四维半阿贝尔群上的固定线性形式给分裂处ν≪p^12(log p)^7、惰性处ν≪p^16(log p)^7。中权标记配对阶的对数除以N log N下极限至少2/13+2/17。若G1失败，则两行R695的通常主部截断乘积都必须有至少两倍的增长常数。
+
+- **R57.697.** [The same rational point gives the geometric factor at split auxiliary primes and the marked height at both study primes](results/R57-697.md). 将R696的点约化，取负环面坐标，所得阶在两型研究素数处比四元数原乘积的阶恰多出截断的通常主部半长。同一对辅助素数同时实现两行中权配对阶与普通级数分母的相对概率至少ζ(2)^−2。
