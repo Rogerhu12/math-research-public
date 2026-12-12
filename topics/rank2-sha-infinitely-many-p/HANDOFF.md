@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f038e09f32ace4fa92f7185fa1b8680ce3ae6f8b
+最近读过的提交：8a177932b095711cd0c8996379262e38c9eabba2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2232：One fixed point removes the old line from the ordinary class-group quotient at every split study prime
-
-固定 $P=(-6,3)$，于每个大分裂处构造范数相容的真理想，其在 $X/ZX$ 中的像与选择无关。各层商 $Q_m=B_m/\langle w_m(P)\rangle$ 的阶介于 $|\Sha[p^m]|$ 与其 $p^{s_p+h_p}$ 倍，旧点指标及非零反圆分高度均为单位时对偶自然同构。[完整证明](results/R2232-one-fixed-point-removes-the-old-line-from-the-ordinary-class-group-quotient-at-every-split-study-prime.md)。
-
 ### R2233：One actual tame Heegner orbit for all original marks, and conductor-independent complete trace operators
 
 在判别式 $-71,-239$ 的辅助域，一条实际完整 Heegner 迹的整共轭轨道模 $p^b$ 已表示全部原标记。可使删除每个整驯坐标的迹算子恰为 $-2$。野迹给乘子谱代价下界，主化两条独立原类所需驯次数指数至少 $b-e_p$。[完整证明](results/R2233-one-actual-tame-heegner-orbit-for-all-original-marks-and-conductor-independent-complete-trace-operators.md)。
@@ -45,3 +41,7 @@
 ### R2235：Additive-shift independence of the actual theta ratios and many distinct unit tame centers
 
 任意多个不同固定六倍平移的原 theta 比与权在两型素数权进度代数独立。两型密度一的 $p$ 各有 $\gg\sqrt p/\log p$ 个真实两分支皆单位且中心比模 $p$ 互异的非平温和角。内区中心不存在任意固定次数和固定多移位的代数递推。[完整证明](results/R2235-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md)。
+
+### R2236：One fixed old point represents every ordinary class-group quotient element by a single tame cup
+
+固定 $(-6,3)$，每个大分裂处的 $B_m$ 各元素都由单个驯素数的杯积实现。在指定标记纤维上各值等频，零率 $\rho=1/|B_m|$。若 $\rho>p^{-3m}$，则该素数的通常主部有限。真实根域的主化仍须处理所选驯素数的分支。[完整证明](results/R2236-one-fixed-old-point-represents-every-ordinary-class-group-quotient-element-by-a-single-tame-cup.md)。
