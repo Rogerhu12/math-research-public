@@ -74,3 +74,17 @@ For a gnomonic half-width \(\delta\), \(f=(1-|v|^2/\delta^2)_+^6\) has
 Indeed the two Euclidean Hessian eigenvalues lie between \(-12/\delta^2\) and \(12/\delta^2\). Along a unit-speed spherical geodesic, gnomonic coordinates satisfy \(|v'|\leq1+\delta^2\) and \(|v''|\leq2\delta(1+\delta^2)\) on the support. Inside each tetrahedron the distance to the boundary is the minimum of its four barycentric coordinates divided by their respective constant gradient norms. These bounds price the signed support amplitude at which every perturbed patch still lies in the old convex hull, retains both signed focal margins, and has \(X\cdot N>0.709976457\).
 
 On the first pair the square with \(\delta=2^{-9}\) certifies area changes of either sign through magnitude \(6.8776\,10^{-14}\). On the second pair the \(32\times32\) subdivision of the \(\delta=2^{-7}\) square gives both signed radii in absolute value above .80212953, \(X\cdot N>1.19375712\), and an inscribed-hull clearance above \(9.4128\,10^{-6}\). The signed weight is throughout between \(-4.21348\) and \(-3.12626\). Adding either sign of the common support with amplitude up to \(3.0618\,10^{-9}\) realizes an interval of area differences containing \([-8.165\,10^{-14},8.165\,10^{-14}]\), with the total mean curvature and the complete original convex hull preserved. These are certified lower bounds on actual capacity. The tetrahedral clearance and the global derivative estimates can limit them substantially. Run 48908680917, artifact 16587525922, ZIP SHA-256 `b93288a1ebef42fd89fb8a20f9d31fc6d97c46009a70eb2caede67826cf2f4c2`.
+
+### Prescribing the metric derivative at a selected material point of each sheet
+
+Suppose \(w=\operatorname{tr}(R_+-R_-)\) has one strict sign on the compact normal disk above. Use its gnomonic coordinate \(v\) centered at \(n_0\), let \(s=|v|^2/\delta^2\) and \(\chi=(1-s)_+^6\). Given any real symmetric matrix \(Q\), set
+\[
+ h(v)=\tfrac12 v^\top Qv\,\chi-b\,\delta^2 s^2\chi,\qquad
+ b=\frac{\int_\Omega \tfrac12 v^\top Qv\,\chi w\,d\sigma}
+         {\int_\Omega\delta^2s^2\chi w\,d\sigma}.
+\]
+The denominator is nonzero. The two-sheet area formula gives exactly zero change; the two sheets' contributions to total mean curvature still cancel. At the central normal \(h=\nabla h=0\) and \(\nabla^2h=Q\), because the center chart is isometric to first order and the correcting term starts in degree four. Both central material points keep the same positions and outward normals. Their actual differentials in the normal tangent frame change from \(J_\pm\) to \(J_\pm+QJ_{N,\pm}\). The two complete first forms, including the cross term, therefore become
+\[
+      (J_\pm+QJ_{N,\pm})^\top(J_\pm+QJ_{N,\pm}).
+\]
+On the positive sheet \(R_+\) is definite. In Gauss coordinates the linear change is \(R_+Q+QR_+\); in an eigenbasis its three component multipliers are \(2r_1,r_1+r_2,2r_2\), all nonzero. Hence every sufficiently small prescribed positive-sheet first form at the center is attained exactly by the inverse function theorem. This simultaneously fixes the change on the other sheet. Scaling toward zero preserves the previously established strict patch margins. Matching a common tensor across all material points and times requires more than this local control.
