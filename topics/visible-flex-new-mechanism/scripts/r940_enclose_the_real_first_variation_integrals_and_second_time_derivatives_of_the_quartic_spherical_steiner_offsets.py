@@ -46,8 +46,8 @@ def hull(grid,der,n,scale,lo,hi):
                 hi[i,j,k]=max(hi[i,j,k],scale*(vals[k,1]+2e-8))
 
 
-def real_bounds(fields,l,h,n):
-    weights=fractions_controls(len(fields),l,h)
+def real_bounds(fields,l,h,n,controls=fractions_controls):
+    weights=controls(len(fields),l,h)
     rule=mass.WorldGrid.axes(None,2*n,False,False)
     groups=[]
     for block in weights:
@@ -58,7 +58,7 @@ def real_bounds(fields,l,h,n):
             while bound>scale:scale*=2
             # Each original 16-by-16 node is within 2e-15 of its stored double.
             # The normalized row has l1 at most one. Its coefficient rounding and
-            # five products add <1e-14 to each source sample (all magnitudes <4).
+            # up to nine products and their sums add <2e-14 to each source sample (all magnitudes <4).
             # Two interpolation matrices have row l1 <4, covered by the cell padding.
             w=np.array([float(v/scale) for v in row])
             nodes=np.einsum('i,iabc->abc',w,fields)
@@ -69,7 +69,7 @@ def real_bounds(fields,l,h,n):
     if not umin>0:
         if n<384:
             print('REFINE THE REAL POSITIVE RECIPROCAL-RADIUS CELLS',n,umin,flush=True)
-            return real_bounds(fields,l,h,2*n)
+            return real_bounds(fields,l,h,2*n,controls)
         raise ArithmeticError(('unresolved positive reciprocal radius',n,l,h,umin))
     def sqr(v):
         a=v.lower();b=v.upper()
