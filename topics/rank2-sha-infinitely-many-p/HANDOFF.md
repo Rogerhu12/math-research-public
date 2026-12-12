@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：80a9f92dbe6b7909e0a75e112a75ee722d2c25f8
+最近读过的提交：0b7184c2bbc53036cbec7b550b67dd6988eac8c3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,14 +29,10 @@
 
 ## 新增数学结论
 
-### R2208：Rigidity at the sharp capitulation rank and all cyclic intermediate fields
-
-任意群达到 R2200 下界时，原包穷尽 Sylow 上整个限制核。旧点与迹零点格整直和，任意代表的余循环值在 $p$ 处生成全部迹零点格。循环 Sylow 时给出唯一的增广理想分解，所有中间层的秩、全核与迹同时确定。原反射域两型均适用。[完整证明](results/R2208-rigidity-at-the-sharp-capitulation-rank-and-all-cyclic-intermediate-fields.md)。
-
-### R2209：The rational content of a protected reference window, its center-order slopes and a uniform exterior unit bound
-
-实有理 CM 节点窗口及可动子集 $J$ 的真实参考变化恰取一个仿射分式理想，半径为全节点积乘同一有理插值多项式 $G_J$ 的系数内容。加深时其斜率为 $(\nu_p-|J|)_+$，可读完整中心阶。次数有界的非常数参考只能在一致有界多个节点取外单位，未排除物理分子消去。[完整证明](results/R2209-the-rational-content-of-a-protected-reference-window-its-center-order-slopes-and-a-uniform-exterior-unit-bound.md)。
-
 ### R2211：A common Northcott field for the integral detection of all elliptic Weil–Châtelet classes
 
 构造带预设逐层高度缺口的单个 Northcott 域 $\Omega$，其上所有椭圆曲线的 Weil–Châtelet 群均为零。每个数域阶段上所有椭圆曲线的有限系数仿射像在 $\Omega$ 上同时保持。自由点格 $Y=E(\Omega)/E(\mathbf Q)$ 给全部 $V_p\Sha$ 向 $\widehat Y_p/(Y\otimes\mathbf Z_p)$ 的规范单射。可除线的最小分裂塔可有任意预设的高度增长下界。[完整证明](results/R2211-a-common-northcott-field-for-the-integral-detection-of-all-elliptic-weil-chatelet-classes.md)。
+
+### R2212：The complete zero divisor and unit content of the original ordinary unary measure
+
+每个大普通 $p$ 及全部 $6\mid b$ 的温和分支在实际坐标有 $K_b(T)=cd^b(1+T)^{z_p}M_b([\alpha]T)^2$，同一 $z_p$ 适用于所有 $b$。群律恒等式与 Hsieh 定理给完整特征理想平方、逐点二倍零除子及 $\mu(K_b)=\mu(M_b)=0$，R2206 在两型均无内容损失。[完整证明](results/R2212-the-complete-zero-divisor-and-unit-content-of-the-original-ordinary-unary-measure.md)。
