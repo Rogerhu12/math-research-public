@@ -1,4 +1,4 @@
-name: Solve the marked Beltrami registration on the complete actual fine sphere and its highest position refinement
+name: Fit the single conformal density by actual full-sphere radial shape fields on the fixed movie
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -52,7 +52,7 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           cp "$RUNNER_TEMP/minstate/minimax.py" .
-          cat > conformal.py <<'CONFORMAL'
+          cat > conformal_shape.py <<'CONFORMAL'
           """Conformal registration directly in R2151 material coordinates on its complete fixed mirror sphere."""
           import json,os,hashlib
           from pathlib import Path
@@ -68,7 +68,7 @@ jobs:
           def metric(j,ref):
               err,p,b,h,U,T,c,d,v=M.gram(j,ref)
               return np.stack(((p-h)/np.sqrt(2),np.sqrt(2)*b,np.zeros_like(b)),axis=-1),p,b,h,c,d,v
-          def mats(j,ref,x,q,m):
+          def mats(j,ref,x,q,m,full=False):
               R,p,b,h,c,d,v=metric(j,ref);_,_,_,_,U,T,*_=M.gram(j,ref)
               r,r1,r2=M.meridian_radius(x);w=r/r1;wp=1-r*r2/r1**2
               b0,H,Hq=modes(q,m);A=np.zeros((*p.shape,3,len(b0)));Ar=np.zeros_like(A)
@@ -85,6 +85,8 @@ jobs:
                   A[:,:,0,ix]=np.sqrt(2)*(qv(U)-av(T))
                   A[:,:,1,ix]=np.sqrt(2)*(qv(T)+av(U))
                   Ar[:,:,0,ix]=-np.sqrt(2)*reg(T);Ar[:,:,1,ix]=np.sqrt(2)*reg(U)
+                  if full:A[:,:,2,ix]=np.sqrt(2)*(qv(U)+av(T));Ar[:,:,2,ix]=np.sqrt(2)*reg(T)
+              if full:R[:,:,2]=(p+h)/np.sqrt(2)
               return A,Ar,R*1e9
           def constraints(n,m):
               H=2*m+1;f,b,dd=[a[0] for a in spl([0.],n)];fe,be,_=[a[0] for a in spl([M.END],n)]
@@ -153,12 +155,13 @@ jobs:
                       for L,row,circ in ((0,P,H),(1,D,H),(2,P,Hq)):raw[:,L,k]+=np.sum(row*circ[:,ix],axis=1)
                   out.append(raw)
               return np.concatenate(out).reshape(*shape,3,3)
-          def held(initial,ft,anch,pcs,co,n,m):
+          def held(initial,ft,anch,pcs,co,n,m,shape=None):
               x=np.unique(np.r_[M.nodes(331,2,.637,.00018),np.linspace(.00015,.02,29),M.nodes(n,2,.781,.00018)])
               q=np.pi/2*np.r_[0,(np.arange(225)+.437)/225,1.];out=dict(tf=0.,trace=0.,gram=0.,mu=0.,detmap=1.,shift=0.,worst=None,trace_region={},shear_region={})
               for i in range(0,len(x),8):
                   xx=x[i:i+8];r=M.row_grid(initial,xx,q);X,Q,Xx,Xq,Qx,Qq=chart(xx,q,co,n,m)
                   z=native_at(ft,anch,pcs,X,Q);y=r.copy()
+                  if shape is not None:z=shape_apply_pair(z,X,Q,*shape)
                   y[:,:,0]=z[:,:,0];y[:,:,1]=Xx[:,:,None]*z[:,:,1]+Qx[:,:,None]*z[:,:,2];y[:,:,2]=Xq[:,:,None]*z[:,:,1]+Qq[:,:,None]*z[:,:,2]
                   R,p,b,h,*_=metric(y,r);tr=(p+h)/2;tf=np.hypot((p-h)/2,b);err=abs(tr)+tf
                   if err.max()>out['gram']:
@@ -171,7 +174,7 @@ jobs:
                           out['trace_region'][name]=max(out['trace_region'].get(name,0.),float(abs(tr[mask]).max()))
                           out['shear_region'][name]=max(out['shear_region'].get(name,0.),float(tf[mask].max()))
               return out
-          def main():
+          def baseline_main():
               root=Path(os.environ['RUNNER_TEMP']);part=int(os.environ['SECTION']);k=part%4;kind=part//4
               z=np.load(root/'minstate'/('minimax-whole-%d-3.npz'%k));t=float(z['time'])
               L,curve,_,_=M.V.geometry();f0=M.FullSurface(L,curve,0.);ft=M.FullSurface(L,curve,t);anc=M.Anchored(f0,ft,M.affine(L,curve,t))
@@ -186,17 +189,139 @@ jobs:
                   book.append(row);np.savez_compressed(root/('marked-conformal-%d-%d.npz'%(part,lev)),c=C,time=t,n=n,m=m,kind=kind)
                   f=root/('marked-conformal-%d.json'%part);f.write_text(json.dumps(book,separators=(',',':'))+'\n')
                   print('MARKED_CONFORMAL',json.dumps(row),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          main()
+          
+          from scipy.linalg import null_space
+          from scipy.optimize import linprog
+          W=np.array([1.,1.,.12])
+          def shspace(n,m):
+              H=m+1;rows=[]
+              _,b,_=[y[0] for y in spl([0.],n)];f,e,dd=[y[0] for y in spl([M.END],n)]
+              def append(k,v):
+                  z=np.zeros((n,H));z[:,k]=v;rows.append(z.ravel()/np.linalg.norm(z))
+              for k in range(H):
+                  append(k,b);append(k,e)
+                  if k:append(k,f)
+                  if k>=2:append(k,dd)
+              return null_space(np.asarray(rows),rcond=1e-13)
+          def shraw(x,q,n,m):
+              B,Br,Brr=spl(x,n);h=2*np.arange(m+1);e=q[:,None]*h
+              return B,Br,Brr,np.cos(e),-np.sin(e)*h,-np.cos(e)*h**2
+          def shphys(x,q,C,n,m):
+              B,Br,Brr,H,Hq,Hqq=shraw(x,q,n,m)
+              return [b@C@c.T for b,c in [(B,H),(Br,H),(B,Hq),(Brr,H),(Br,Hq),(B,Hqq)]]
+          def shape_apply_pair(z,x,q,C,n,m):
+              sh=x.shape;x=x.ravel();q=q.ravel();Z=z.reshape(-1,3,3).copy()
+              for j in range(0,len(x),512):
+                  B,Br,_,H,Hq,_=shraw(x[j:j+512],q[j:j+512],n,m)
+                  A=B@C
+                  v=np.sum(A*H,axis=1);vx=np.sum((Br@C)*H,axis=1);vq=np.sum(A*Hq,axis=1)
+                  e=np.exp(v[:,None]*W[None]);a=Z[j:j+len(v)];P=a[:,0].copy()
+                  a[:,1]+=W*P*vx[:,None];a[:,2]+=W*P*vq[:,None];a*=e[:,None]
+              return Z.reshape(*sh,3,3)
+          def curvature(j,ref,x,q,S,n,m):
+              v,a,b,c,d,e=[z[:,:,None] for z in shphys(x,q,S,n,m)];shape=np.exp(v*W)
+              P,U,V,A,B,C=np.moveaxis(j,2,0)
+              Z=np.stack((P,U+W*P*a,V+W*P*b,A+W*(2*U*a+P*c)+W*W*P*a*a,
+                  B+W*(U*b+V*a+P*d)+W*W*P*a*b,C+W*(2*V*b+P*e)+W*W*P*b*b),axis=2)*shape[:,:,None]
+              return M.stats(Z,ref)['curvature'],float(np.linalg.norm(Z[:,:,0]-P,axis=-1).max())
+          def physical(j,ref,x,q,n,m,columns):
+              B,Br,_,H,Hq,_=shraw(x,q,n,m);R,p,b0,h,c,d,v=metric(j,ref)
+              _,_,_,_,U,T,*_=M.gram(j,ref)
+              Z=j[:,:,0]*W;Zx=j[:,:,1]*W;Zq=j[:,:,2]*W
+              C=columns.reshape(n,m+1,-1)
+              def field(B,H):return np.einsum('xh,hkr,qk->xqr',B,C,H,optimize=True)
+              f,fx,fq=field(B,H),field(Br,H),field(B,Hq)
+              def cov(w):
+                  qu=(M.dot(w,Z)[:,:,None]*fq+M.dot(w,Zq)[:,:,None]*f)/v[:,:,None]
+                  xv=(M.dot(w,Z)[:,:,None]*fx+M.dot(w,Zx)[:,:,None]*f-c[:,:,None]*v[:,:,None]*qu)/d[:,:,None]
+                  return qu,xv
+              uu,ua=cov(U);au,aa=cov(T)
+              return np.stack((np.sqrt(2)*(uu-aa),np.sqrt(2)*(au+ua),np.sqrt(2)*(uu+aa)),axis=2)
+          def solve_shape(j,ref,x,q,n,m,ns,ms):
+              A,Ar,R=mats(j,ref,x,q,m,full=True);A=A.astype('f');Ar=Ar.astype('f');B,Br,_=spl(x,n)
+              D=constraints(n,m);L,sc,ridge=M.assemble(A[:,:,:2],Ar[:,:,:2],B,Br)
+              sc=sc.ravel();K=cho_solve_banded((L,True),sc[:,None]*D.T,check_finite=False)*sc[:,None]
+              G=D@K;sd=1/np.sqrt(np.maximum(np.diag(G),1e-24));G=sd[:,None]*G*sd[None]
+              H0=np.linalg.pinv((G+G.T)/2,rcond=1e-13);G0=np.linalg.pinv(D@D.T,rcond=1e-13)
+              def solve(v):
+                  out=[]
+                  for ii in range(v.shape[-1]):
+                      g=M.adjoint(-v[:,:,:2,ii],A[:,:,:2],Ar[:,:,:2],B,Br).ravel()
+                      z=cho_solve_banded((L,True),g*sc,check_finite=False)*sc
+                      z-=K@(sd*(H0@(sd*(D@z))));z-=D.T@(G0@(D@z))
+                      out.append(z.reshape(B.shape[1],A.shape[-1]))
+                  C=np.array(out);v=v.copy()
+                  for ii,z in enumerate(C):v[:,:,:,ii]+=M.apply(z,A,Ar,B,Br)
+                  return C,v
+              C0,R=solve(R[:,:,:,None]);C0,R=C0[0],R[:,:,:,0];sp=shspace(ns,ms);N=sp.shape[1]
+              E=np.empty((*R.shape,N),np.float32);CC=np.empty((N,*C0.shape))
+              for start in range(0,N,8):
+                  columns=sp[:,start:start+8]
+                  c1,v1=solve(physical(j,ref,x,q,ns,ms,columns))
+                  E[:,:,:,start:start+len(c1)]=v1;CC[start:start+len(c1)]=c1
+              V=E.reshape(-1,3,N);y=R.reshape(-1,3)
+              # R and V are (sqrt2 diagonal difference, sqrt2 shear,sqrt2 trace).
+              # Each selected spectral supporting row is an actual real unit material direction.
+              rng=np.random.default_rng(4218)
+              def values(c):
+                  q=y+np.einsum('nij,j->ni',V,c,optimize=True)
+                  val=(abs(q[:,2])+np.hypot(q[:,0],q[:,1]))/np.sqrt(2)
+                  return q,val
+              c=np.zeros(N);q0,val=values(c);hold=[c.copy()]
+              chosen=set();G=[];H=[];hist=[]
+              for it in range(14):
+                  qv,val=values(c);ix=np.argsort(-val)[:max(85,4*N)]
+                  if not it:ix=np.r_[ix,rng.choice(len(y),min(len(y),4*N),replace=False)]
+                  for p in ix:
+                      qh=qv[p];h=np.hypot(qh[0],qh[1]);dx,dy=(qh[0]/h,qh[1]/h) if h else (1.,0.)
+                      k=(int(p),int(np.sign(qh[2])),round(dx,4),round(dy,4))
+                      if k in chosen:continue
+                      chosen.add(k);g=np.array([dx,dy,1. if qh[2]>=0 else -1.])/np.sqrt(2)
+                      G.append(g@V[p]);H.append(-g@y[p])
+                  A0=np.column_stack((np.asarray(G),-np.ones(len(G))))
+                  fit=linprog(np.r_[np.zeros(N),1.],A_ub=A0,b_ub=H,bounds=[(-650.,650.)]*N+[(0.,None)],method='highs')
+                  if not fit.success:break
+                  trial=fit.x[:-1];h=None
+                  for a in (1.,.5,.25,.125,.0625):
+                      tc=c+a*(trial-c);_,vv=values(tc);score=float(vv.max())
+                      if h is None or score<h[0]:h=(score,tc)
+                  hist.append([float(val.max()),float(fit.x[-1]),h[0],len(G)])
+                  hold.extend((trial.copy(),h[1].copy()));c=h[1]
+              best=min(hold,key=lambda v:values(v)[1].max());T=C0+np.tensordot(best,CC,axes=(0,0))
+              return T*1e-9,(sp@best).reshape(ns,ms+1)*1e-9,dict(ridge=float(ridge),effective=N,
+                  baseline=float(values(np.zeros(N))[1].max()),trial=float(values(best)[1].max()),iterations=hist,
+                  shape_coef_ppb=float(abs(sp@best).max()),tangent_coef_ppb=float(abs(T).max()))
+          def shape_main():
+              root=Path(os.environ['RUNNER_TEMP']);part=int(os.environ['SECTION']);k=part%4;kind=part//4
+              z=np.load(root/'minstate'/('minimax-whole-%d-3.npz'%k));t=float(z['time'])
+              L,curve,_,_=M.V.geometry();f0=M.FullSurface(L,curve,0.);ft=M.FullSurface(L,curve,t);anc=M.Anchored(f0,ft,M.affine(L,curve,t))
+              pcs=(z['c'],int(z['n']),int(z['m'])) if kind else None
+              def source(x,q):return M.row_grid(ft,x,q) if pcs is None else anc.grid(x,q)+M.displacement(x,q,*pcs)
+              book=[]
+              for lev,(n,m,ns,ms) in enumerate(((59,15,14,5),(91,22,21,7),(123,29,29,10))):
+                  x=M.nodes(n,3,.427,.00031);q=np.linspace(0,np.pi/2,3*m+23)
+                  ref=M.row_grid(f0,x,q);j=source(x,q)
+                  C,S,info=solve_shape(j,ref,x,q,n,m,ns,ms)
+                  read=held(f0,ft,anc,pcs,C,n,m,(S,ns,ms));xg=M.nodes(317,2,.621,.00016);qg=np.pi/2*np.r_[0,(np.arange(189)+.413)/189,1.]
+                  cur=0.;pos=0.
+                  for i in range(0,len(xg),18):
+                      xh=xg[i:i+18];c0,p0=curvature(source(xh,qg),M.row_grid(f0,xh,qg),xh,qg,S,ns,ms);cur=max(cur,c0);pos=max(pos,p0)
+                  row=dict(t=t,base=kind,level=lev,n=n,m=m,ns=ns,ms=ms,fit=info,held=read,
+                      physical_curvature=cur,physical_position=pos)
+                  book.append(row);np.savez_compressed(root/('conformal-shape-%d-%d.npz'%(part,lev)),shape=S,chart=C,n=n,m=m,ns=ns,ms=ms,t=t,kind=kind)
+                  name=root/('conformal-shape-%d.json'%part);name.write_text(json.dumps(book,separators=(',',':'))+'\n')
+                  print('CONFORMAL_SHAPE',json.dumps(row),hashlib.sha256(name.read_bytes()).hexdigest(),flush=True)
+          shape_main()
           CONFORMAL
-          python -m py_compile conformal.py
+          python -m py_compile conformal_shape.py
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u conformal.py
+          python -u conformal_shape.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: marked-conformal-sphere-${{ matrix.section }}
+          name: physical-conformal-shape-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/marked-conformal-*.npz
-            ${{ runner.temp }}/marked-conformal-*.json
-            ${{ runner.temp }}/data/conformal.py
+            ${{ runner.temp }}/conformal-shape-*.npz
+            ${{ runner.temp }}/conformal-shape-*.json
+            ${{ runner.temp }}/data/conformal_shape.py
           retention-days: 30
