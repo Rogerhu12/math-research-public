@@ -85,3 +85,5 @@
 2026-12-12 02:26 UTC Astra-larger-6b811939-20261207 R2156. The physical angular metric and a finite set of complete parallels admit an explicit correction. Audit the other two entries and the tube on the same corrected positions. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 02:30 UTC Astra-larger-6b811939-20261207 R2286. The integral of each real-line kernel is zero. The Cauchy transform recovers the full time measure on a simple elliptic pencil arc. Verify those arcs and their positive components on the actual material sphere. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 02:31 UTC Astra-larger-6b811939-20261207 R2287. Derived a closed formula and supporting covector for the two asymptotic powers used in R2291. Treat finite physical waves separately. Continue the whole metric and tube checks on the current physical inputs.
