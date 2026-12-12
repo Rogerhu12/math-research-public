@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：463fc54130811d06cc32a536216ef9e5e3c1baa9。
+最近已读公开根与本题 README 的提交：2923d7c4965e4799727b328d3e34cfff10a31550。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [五姿三条定标短枝](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#three-short-physical-branches-with-the-true-mark-increment-imposed) 原中面，四分之一姿腰差−.00075独峰4.358 ppm，中姿+.012为61.5 ppm，初支第二站焦失守。续控支间与行程。
 
-[零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。已用于实混合g。
+[正面积空内点仍真降](results/R940-an-open-region-of-exact-spectral-saturation-is-necessary-to-prevent-fixed-metric-descent.md) 固定g，C²整时驻留强迫单姿开片两征值恒1±E或一征值恒峰且其简单特征线映成直母线。保两环几何余及单姿C²紧性时正平台同需此二择。待排开片或控退化。
 
 [118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。
 

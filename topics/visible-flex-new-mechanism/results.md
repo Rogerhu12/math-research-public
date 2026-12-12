@@ -397,3 +397,5 @@
 - R940 已证明 [五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。
 
 - R940 已证明 [两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。
+
+- R940 已证明 [正面积空内点仍真降](results/R940-an-open-region-of-exact-spectral-saturation-is-necessary-to-prevent-fixed-metric-descent.md) 固定g，C²整时驻留强迫单姿开片两征值恒1±E或一征值恒峰且其简单特征线映成直母线。保两环几何余及单姿C²紧性时正平台同需此二择。待排开片或控退化。

@@ -357,3 +357,5 @@
 - 2026-12-12 11:54:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿三条定标短枝](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#three-short-physical-branches-with-the-true-mark-increment-imposed) 原中面，四分之一姿腰差−.00075独峰4.358 ppm，中姿+.012为61.5 ppm，初支第二站焦失守。续控支间与行程。
 
 - 2026-12-12 11:55:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新混合固定时隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#holding-the-reoptimized-tensor-fixed-across-actual-temporal-interpolants) 独网Hermite半程9→24隙2234→521 ppm，71直隙561 ppm；初端误差不因加时消失。续原十八次全域与固定靶空间改形。
+
+- 2026-12-12 12:04:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正面积空内点仍真降](results/R940-an-open-region-of-exact-spectral-saturation-is-necessary-to-prevent-fixed-metric-descent.md) 固定g，C²整时驻留强迫单姿开片两征值恒1±E或一征值恒峰且其简单特征线映成直母线。保两环几何余及单姿C²紧性时正平台同需此二择。待排开片或控退化。
