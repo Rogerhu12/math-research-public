@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-both-rational-cusp-signs-and-the-old-new-intersection-at-every-prime**](results/R2119-both-rational-cusp-signs-and-the-old-new-intersection-at-every-prime.md) 已证明。任意 r≥5 不等于 p，Y_r 的有理尖点子群去掉 2、3 后，负号为阶 e 和 p(r−1) 的两循环因子直和，正号为阶 gcd(e,(r+1)S) 的循环群。负号全在新对偶，正号与新对偶之交阶 gcd(e,r+1)。负号首因子过极化核恰损失 m。给出原点上两符号普通 Kummer 类。
+
+确定正号检测在实际自由支撑上的阶，比较两符号共同存在的原点条件。
+
 [**R2119-the-exact-local-kummer-class-of-every-original-isogeny-path**](results/R2119-the-exact-local-kummer-class-of-every-original-isogeny-path.md) 已证明。原有理标记出发的任意不同度数、任意长素于 p 同源路径，目标的任一零次组合 Z 的局部 T₀ 恰为 p 的 −B∑nⱼlog Φ(Eⱼ)/Φ(E₀) 次幂。模 m 次幂给出原 Jacobian 有理尖点生成元的普通 Kummer 配对。每个 q≠p 的有理迹差都给 p^{36(q−1)log q}。
 
 在每个单迹自由轨道上可检测 Merel 深度，全部迹差之和还要确定有理扭点上的实际损失。
