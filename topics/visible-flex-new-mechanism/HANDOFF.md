@@ -48,4 +48,6 @@
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
 
+[8号半密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#the-eighth-half-density-torus-satisfies-the-whole-surface-error-bound-3371024)对同一靶有 .32726264495<E≤337/1024=.3291015625，原形E>.33748661233。37个原余盒全部补闭。
+
 [新整管实物](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#two-new-rolling-tori-from-harmonic-transport-and-independent-period-loads)：谐材图加法向载荷与期/面积节点重接分别全证435段法管，独网误差.322719/.318181。三物投影独网.317527，严格管余>1.49399×10⁻⁹；细化靶2号两处焦余已全补，独网.333865。逆椭球独网.319368。新物对单一靶的连续度量界另核。[旧完整界](open.md)含345/1024、379/1024、49/64。1 ppm与机器精度未达。

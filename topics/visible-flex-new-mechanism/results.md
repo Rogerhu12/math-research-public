@@ -463,3 +463,5 @@
 - R940 已证明 [正曲率有限周长区必脐](results/R940-a-finite-perimeter-definite-region-of-the-peak-sphere-is-umbilic-without-any-sign-hypothesis.md) K≥δ>0无需预定符号，借梯度度数把两号分出有限周长。K₊属BV则正值只许k²，迹属BV则整片圆（无间隙假设）。
 
 - The exact moving screw strip, a genuinely positive-width twisted spoke, and a positive-width rigid return now form one embedded three-boundary surface. The same film has exact full common metric, all directed surface-normal balls at .700, initial diameter <6.99, both signed discrepancies >2.37932 and unmarked displacement >.082 in absolute length. [Transfer through both seams and remaining complements](results/R940-one-connected-positive-width-surface-has-the-exact-common-metric-the-full-normal-ball-window-and-both-macroscopic-marked-motions.md).
+
+- On the accepted eighth half-density torus the complete fixed-metric error lies between .32726264495 and 337/1024, strictly below its donor's certified lower bound .33748661233. [Whole-domain bound](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#the-eighth-half-density-torus-satisfies-the-whole-surface-error-bound-3371024).
