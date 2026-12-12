@@ -426,3 +426,5 @@
 - R940 [两个完整闭环各用小于千分之一的后时形变清去真焦余盒](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md#completing-the-two-late-focal-intervals-in-two-different-physical-worlds)。全部435段闭合，初径、两种有向宏幅、去标距离和实际采样谱分别核价。
 
 - R940 已证明 [同权热耗与真接触平衡](results/R940-an-equilibrium-of-true-reach-contacts-at-smoothness-above-two-derivatives.md) 固定初g及六标，正下确界、左斜率有限则有C²,¹ᐟ³峰物，有限网对真逆管极值接触的平衡，总乘子≤R²(1+η)M，M任大于左斜率。续取热权趋零。
+
+- R940 已证明 [Hu 双弯肘闭球的正半径局部测球律](results/R940-a-macroscopically-moving-thick-Hu-sphere-keeps-the-law-of-all-pointed-embedded-balls-up-to-a-fixed-positive-radius.md)逐时保全部半径不超过 .002 的带真内距、面积和世界嵌入的指点球分布，D₀<2.679026、整管≥.270259、双签>.30570120D₀、去标>.19535831D₀。两负曲率区的全局间距改变，已排这对端像任意重注册 E≤16.66 ppm。
