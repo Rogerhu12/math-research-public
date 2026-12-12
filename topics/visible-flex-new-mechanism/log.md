@@ -412,3 +412,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 18:08:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [异号面积部分互斥](results/R940-opposite-signs-cannot-both-carry-area-density-at-a-focal-pressure-point.md) 用更疏频选择同峰，若双号密度在正面积重合，长尺度块上Codazzi给整方格小协变导，与非零曲率对易矛盾。奇异双号另论。
 
 - 2026-12-12 18:13:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首隙角结超界](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-angular-knot-exposes-an-overshoot-on-the-repaired-fourth-short-interval) 原修补第四短隙π/16处焦约1.00039，另加四层未稳。改联立时间焦约束；已证半域不受影响。 已在 .github/workflows/arclength-oval-direct-physical-positions.yml 接23时直接法球纠正与全域重验。
+
+- 2026-12-12 18:17:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [面积点也反求受力方向](results/R940-focal-direction-concentration-at-area-points-and-roundness-from-one-sided-measure-comparison.md) 纵使焦压无面积密度，疏频尺度归一压力也集中到真极线。任一号在开片被另一号有限倍支配即整片为球。
