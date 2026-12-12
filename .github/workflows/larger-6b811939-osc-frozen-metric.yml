@@ -1,4 +1,4 @@
-name: Fit a sum of actual local Darboux reconstructions across each fixed shoulder
+name: Fit the two remaining physical Gram entries with an exact radial metric and free horizontal phase
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -62,71 +62,59 @@ jobs:
           def dq(a,num=1):
               n=a.shape[1];k=np.fft.fftfreq(n,1./n).reshape((1,n)+(1,)*(a.ndim-2))
               return np.fft.ifft((1j*k)**num*np.fft.fft(a,axis=1),axis=1).real
-          from scipy.special import eval_jacobi
-          from scipy.spatial.transform import Rotation
-          from numpy.polynomial.chebyshev import chebval,chebder
+          from scipy.optimize import brentq
 
-          class ExactShoulder:
-              def __init__(self,L,curve,t):
-                  self.t=t;self.base=S.movie(t)[0]
-                  s=S.guess(t);D=59;M=57;self.D=D
-                  self.co=np.zeros((D+1,M+1,3))
-                  for table,degree,coeff in [(S.L0,S.d,s[0]*S.zinit),(S.Lo,S.Do,s[1:]@S.zold),(L,D,curve(t))]:
-                      columns=S.sep(table)
-                      for h in range(3):
-                          modes=list(S.modes(table,h));v=coeff[columns[h]].reshape(len(modes),-1)
-                          for group,k in enumerate(modes):
-                              self.co[:degree+1,k,h]+=(table[k]@v[group])[:degree+1]
-                  self.rows=[self.co,chebder(self.co,axis=0)*2/S.X,chebder(self.co,2,axis=0)*(2/S.X)**2]
-              def __call__(self,x,q):
-                  sh=x.shape;x=x.ravel();q=q.ravel();all=[]
-                  for i in range(0,len(x),1024):
-                      xx=x[i:i+1024];qq=q[i:i+1024];z=2*xx/S.X-1
-                      vec=[np.moveaxis(chebval(z,a),-1,0) for a in self.rows]
-                      seed=S.sample(S.xk,self.base,xx,False)
-                      k=np.arange(vec[0].shape[1])[None,:]
-                      co=np.cos(qq[:,None]*k);si=np.sin(qq[:,None]*k)
-                      out=np.empty((len(xx),6,3))
-                      for h in range(3):
-                          f=si if h==1 else co;g=k*(co if h==1 else -si)
-                          for h0,(v,ang,baseang) in enumerate(zip([0,1,0,2,1,0],[f,f,g,f,g,-k*k*f],[f,f,g,f,g,f])):
-                              out[:,h0,h]=np.sum(vec[v][:,:,h]*ang,axis=1)+np.sum(seed[:,h0,:,h]*baseang[:,:26],axis=1)
-                      all.append(out)
-                  return np.concatenate(all).reshape(sh+(6,3))
+          def native(L,curve,x,y,q,t):
+              O=S.operators((x,y,q),L,59,32)
+              return O.baseline(0.)+O.real(curve(0.)),O.baseline(t)+O.real(curve(t))
 
-          class Local:
-              def __init__(self,base,now,xc,qc,lx,lq):
-                  self.base=base;self.now=now;self.xc=xc;self.qc=qc;self.lx=lx;self.lq=lq;self.limit=1.
-                  u=now(np.array([xc]),np.array([qc]))[0]
-                  first=u[1]/np.linalg.norm(u[1]);n=np.cross(u[1],u[2]);n/=np.linalg.norm(n)
-                  self.axes=np.column_stack((first,np.cross(n,first),n))
-              def pull(self,y,ang,body):
-                  c=np.cos(ang)[None,:];s=np.sin(ang)[None,:];r=y[:,None]
-                  A=self.lx*c;B=self.lq*s;C=-self.lx*s;D=self.lq*c
-                  f=body(self.xc+r*A,self.qc+r*B)@self.axes
-                  p,u,v,h,m,n=np.moveaxis(f,2,0)
-                  def scaled(a,x):return a[...,None]*x
-                  return np.stack((p,scaled(A,u)+scaled(B,v),scaled(C,u)+scaled(D,v),
-                      scaled(A*A,h)+scaled(2*A*B,m)+scaled(B*B,n),
-                      scaled(A*C,h)+scaled(A*D+B*C,m)+scaled(B*D,n),
-                      scaled(C*C,h)+scaled(2*C*D,m)+scaled(D*D,n)),axis=2)
-          def physical_jets(L,curve,y,q,t):return chart.pull(y,q,chart.base),chart.pull(y,q,chart.now)
+          class Radius:
+              def __init__(self,xcut):
+                  self.cut=xcut;self.a,self.b=map(float,S.seam)
+                  if self.a>=0:raise ValueError(('orientation of polar radial chain rule',self.a,self.b))
+                  self.k=self.b/self.a;self.ell=1/(1+abs(self.k))
+                  self.limit=float(self.at(xcut)[0])
+              def at(self,x):
+                  d=x-S.X;u=d/self.ell;g=np.exp(-u*u)
+                  r=S.geom.R+self.a*(d+.5*self.k*self.ell**2*(-np.expm1(-u*u)))
+                  rx=self.a*(1+self.k*d*g);rxx=self.b*g*(1-2*u*u)
+                  return r,rx,rxx
+              def inverse(self,r):
+                  if abs(r-self.limit)<1e-13:return self.cut
+                  return brentq(lambda x:self.at(x)[0]-r,self.cut,S.X,xtol=1e-14)
 
-          def dictionary(y,q,degree,freq,coeff=None):
-              coll=[];value=np.zeros((len(y),len(q),6));i0=0
-              R=S.geom.R
-              for m in range(freq+1):
-                  more=0
-                  tab=S.radial(np.array([0.]),y,m,0,degree+1+more)[:,1:,1:]
-                  tab=tab[:,:,:-1]-tab[:,:,1:]
-                  tab*=np.array([1,R,R,R*R,R*R,R*R])[:,None,None]
-                  C=np.cos(m*q);T=np.sin(m*q)
-                  for f,g in ([(C,-m*T)] if not m else [(C,-m*T),(T,m*C)]):
-                      Q=np.stack((f,f,g,f,g,f))
-                      if coeff is None:coll.append(np.einsum('hyi,hq->yqhi',tab,Q))
-                      else:value+=np.einsum('hyi,i,hq->yqh',tab,coeff[i0:i0+degree],Q)
-                      i0+=degree
-              return np.concatenate(coll,axis=-1) if coeff is None else value
+          def physical_jets(L,curve,y,q,t):
+              ground=[];moving=[]
+              for i in range(0,len(y),16):
+                  r=chart.limit*y[i:i+16];inside=r<=S.geom.R+1e-14
+                  xp=np.array([chart.inverse(v) for v in r[~inside]])
+                  yy=np.minimum(1,r[inside]/S.geom.R)
+                  x=np.r_[0.,xp]
+                  zero,actual=native(L,curve,x,yy,q,t)
+                  for j,store in [(zero,ground),(actual,moving)]:
+                      out=np.empty((len(r),len(q),6,3));out[inside]=j[len(x):]
+                      if len(xp):
+                          dr=chart.at(xp)[1][:,None,None];d2r=chart.at(xp)[2][:,None,None];rad=r[~inside,None,None]
+                          pos,A,B,AA,AB,BB=np.moveaxis(j[1:len(x)],2,0);U=A/dr;V=B/rad
+                          out[~inside]=np.stack((pos,U,V,AA/dr**2-A*d2r/dr**3,AB/(dr*rad)-V/rad,BB/rad**2+U/rad),axis=2)
+                      store.append(out)
+              return np.concatenate(ground),np.concatenate(moving)
+
+          def cuts(L,curve,t):
+              q=2*np.pi*np.arange(128)/128;x=np.linspace(0,S.X,161);records=[]
+              for j in range(0,len(x),16):
+                  xx=x[j:j+16];I,U=native(L,curve,xx,np.array([1.]),q,t)
+                  I,U=I[:-1],U[:-1];metric,ch,KD=intrinsic(I);_,_,gap,_=geometry(U[:,:,:,2],metric,ch)
+                  values=np.stack((np.min(KD/metric[3],axis=1),np.min(gap,axis=1)),axis=1)
+                  records.extend([float(x0),*list(map(float,v))] for x0,v in zip(xx,values))
+              arr=np.array(records);out=[]
+              for elliptic in (True,False):
+                  good=(arr[:,2]>.018)&((arr[:,1]>.025) if elliptic else True)
+                  invalid=np.flatnonzero(~good)
+                  i=min(len(x)-1,2+(int(invalid[-1]) if len(invalid) else 0))
+                  v=max(.22,float(x[i]))
+                  if v<S.X-.015 and (not out or abs(v-out[-1])>.012):out.append(v)
+              return out,records
           def intrinsic(U):
               A,B=U[:,:,1],U[:,:,2];N=np.cross(A,B)
               E,F,G=dot(A,A),dot(A,B),dot(B,B);det=E*G-F*F
@@ -137,6 +125,16 @@ jobs:
               ii=np.sum(second*N[:,:,None],axis=-1)
               KD=ii[...,0]*ii[...,2]-ii[...,1]**2
               return (E,F,G,det),ch,KD
+          def dictionary(y,q,degree,freq,coeff=None):
+              coll=[];value=np.zeros((len(y),len(q),6))
+              for j,m in enumerate(range(0,2*freq+1,2)):
+                  table=S.radial(np.array([0.]),y,m,0,degree+1)[:,1:,1:]
+                  table=table[:,:,:-1]-table[:,:,1:]
+                  table*=np.array([1,S.geom.R/chart.limit,S.geom.R/chart.limit,*([ (S.geom.R/chart.limit)**2 ]*3)])[:,None,None]
+                  f=np.cos(m*q);g=-m*np.sin(m*q);Q=np.stack((f,f,g,f,g,f))
+                  if coeff is None:coll.append(np.einsum('hyi,hq->yqhi',table,Q))
+                  else:value+=np.einsum('hyi,i,hq->yqh',table,coeff[j*degree:(j+1)*degree],Q)
+              return np.concatenate(coll,axis=-1) if coeff is None else value
           def geometry(z,metric,ch):
               E,F,G,D=metric;u=z[...,1];v=z[...,2]
               hu=(G*u-F*v)/D;hv=(E*v-F*u)/D
@@ -147,7 +145,7 @@ jobs:
               return (H[...,0]*H[...,2]-H[...,1]**2-KD*gap)/scale,H,gap,hu,hv
           def solve(L,curve,t,degree,freq):
               y=(1-np.cos(np.pi*np.arange(2*degree+16)/(2*degree+15)))/2
-              q=2*np.pi*np.arange(2*freq+20)/(2*freq+20)
+              q=np.pi/2*np.arange(2*freq+16)/(2*freq+15)
               init,u=physical_jets(L,curve,y,q,t);metric,ch,KD=intrinsic(init)
               scale=np.maximum(abs(KD),.005*np.median(abs(KD)))
               basis=dictionary(y,q,degree,freq);hB=basis[:,:,3:]-np.einsum('...ik,...kj->...ij',ch,basis[:,:,1:3])
@@ -173,7 +171,7 @@ jobs:
               curvature=abs(hh)+np.sqrt(np.maximum(0,hh**2-(l*w-m*m)/det))
               return float(eps.max()),float(eps[-1].max()),float(curvature.max())
           def develop(L,curve,t,degree,freq,c,nr,nq):
-              y=np.linspace(0,1,nr+1);q=2*np.pi*np.arange(nq)/nq;r=y
+              y=np.linspace(0,1,nr+1);q=2*np.pi*np.arange(nq)/nq;r=chart.limit*y
               zero,u=physical_jets(L,curve,y,q,t);metric,ch,KD=intrinsic(zero);E,F,G,D=metric
               z=u[:,:,:,2]+dictionary(y,q,degree,freq,c)
               scale=np.maximum(abs(KD),.005*np.median(abs(KD)))
@@ -211,124 +209,150 @@ jobs:
               field=(newu[:,:,0]-u[:,:,0]);jets=[float(np.linalg.norm(v,axis=-1).max()) for v in np.moveaxis(diff,1,0)]
               return dict(grid=[nr,nq],input=before,corrected=after,darboux=float(np.max(abs(residuals))),min_gauss=float((KD/D).min()),
                           max_gauss=float((KD/D).max()),min_vertical_normal_sq=float(gap.min()),rim_changes=jets,
-                          position_change=float(np.linalg.norm(field,axis=-1).max())),(y,u,newu,metric)
-          def nearest_pose(old,new,y):
-              band=(y>.53)&(y<.97)
-              p=old[:,:,0];center=p[0,0];relative=new[:,:,0]-center;active=relative[band].reshape(-1,3)
-              A=np.concatenate((np.broadcast_to(np.eye(3),(len(active),3,3)),
-                               np.stack([np.cross(np.eye(3)[i],active) for i in range(3)],axis=2)),axis=2)
-              rhs=(p-new[:,:,0])[band].ravel()
-              move=np.linalg.lstsq(A.reshape(-1,6),rhs,rcond=1.e-12)[0];R=Rotation.from_rotvec(move[3:]).as_matrix()
-              out=new@R.T;out[:,:,0]+=center-center@R.T+move[:3]
-              return out-old
+                          position_change=float(np.linalg.norm(field,axis=-1).max())),diff
+          def extend(L,curve,t,delta,nq,collar,cappk):
+              x0=chart.cut;q=2*np.pi*np.arange(nq)/nq;x=np.linspace(0.,x0,145)
+              left=np.maximum(0,x0-collar);w=x0-left
+              r,rx,rxx=chart.at(x0)
+              cut=np.stack((delta[:,0],rx*delta[:,1],rx**2*delta[:,2]+rxx*delta[:,1]),axis=1)
+              from numpy.polynomial import Polynomial as P
+              polys=[P([0,0,0,10,-15,6]),P([0,0,0,-4,7,-3])*w,P([0,0,0,.5,-1,.5])*w*w]
+              oldpk=0.;newpk=0.;curv=0.;change=0.
+              for j in range(0,len(x),16):
+                  xx=x[j:j+16];g,m=native(L,curve,xx,np.array([1.]),q,t);g,m=g[:-1],m[:-1]
+                  v=np.clip((xx-left)/w,0,1)
+                  h=[np.stack([p.deriv(i)(v)/w**i for p in polys],axis=1) for i in range(3)]
+                  patch=[]
+                  for radial,angular in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2)):
+                      f=np.einsum('ri,qic->rqc',h[radial],cut)
+                      if angular:f=dq(f,angular)
+                      patch.append(f)
+                  patch=np.stack(patch,axis=2)
+                  metric=intrinsic(g)[0];p0=measured(m,metric);p1=measured(m+patch,metric)
+                  oldpk=max(oldpk,p0[0]);newpk=max(newpk,p1[0]);curv=max(curv,p1[2])
+                  change=max(change,float(np.max(np.linalg.norm(patch[:,:,0],axis=-1))))
+              return dict(width=w,inner_before=oldpk,inner_after=newpk,whole_gram=max(newpk,cappk),inner_curvature=curv,position_change=change)
 
-          def ztable(y,m,n):
-              a=S.radial(np.array([0.]),y,m,0,n)[:,1:,1:]
-              R=S.geom.R;return a*np.array([1,R,R,R**2,R**2,R**2])[:,None,None]
+          from scipy.interpolate import BSpline
 
-          class Patch:
-              def __init__(self,chart,y,delta,rad=12,harm=16):
-                  self.meta=np.array([chart.xc,chart.qc,chart.lx,chart.lq]);self.factor=1.
-                  self.rad,self.harm=rad,harm;self.coeff=np.zeros((harm+1,2,rad,3))
-                  fc=np.fft.rfft(delta@chart.axes.T,axis=1)/delta.shape[1]
-                  for m in range(harm+1):
-                      n=max(3,rad-m//3);a=ztable(y,m,n)
-                      b=np.vstack((a[0],.04*a[1],.001*a[3]));norm=np.maximum(np.linalg.norm(b,axis=0),1.e-17)
-                      f=fc[:,m]*(2 if m else 1.)
-                      for phase,data in enumerate((f.real,-f.imag)):
-                          vals=np.concatenate((data[:,0],.04*data[:,1],.001*data[:,3]))
-                          c=lstsq(b/norm,vals,cond=1.e-11,lapack_driver='gelsy')[0]/norm[:,None]
-                          self.coeff[m,phase,:n]=c
-              def value(self,x,q):
-                  sh=x.shape;x=x.ravel();q=q.ravel()
-                  xc,qc,lx,lq=self.meta;u=(x-xc)/lx;v=(q-qc)/lq;radius=np.hypot(u,v)
-                  active=(radius<1);out=np.zeros((len(x),6,3))
-                  if not np.any(active):return out.reshape(sh+(6,3))
-                  r=radius[active];theta=np.arctan2(v[active],u[active])
-                  d=np.zeros((len(r),6,3))
-                  for m in range(self.harm+1):
-                      n=max(3,self.rad-m//3);a=ztable(r,m,n)
-                      co=np.cos(m*theta);sn=np.sin(m*theta)
-                      for ph,(f,g) in enumerate(((co,-m*sn),(sn,m*co))):
-                          if not m and ph:continue
-                          tr=np.stack((f,f,g,f,g,f))
-                          d+=np.moveaxis((a@self.coeff[m,ph,:n])*tr[...,None],0,1)
-                  w=np.clip((r-.48)/.52,0.,1.)
-                  eta=1-(10*w**3-15*w**4+6*w**5)
-                  e1=-(30*w*w-60*w**3+30*w**4)/.52;e2=-(60*w-180*w*w+120*w**3)/.52**2
-                  z=d*eta[:,None,None]
-                  z[:,1]+=e1[:,None]*d[:,0]
-                  z[:,3]+=2*e1[:,None]*d[:,1]+e2[:,None]*d[:,0]
-                  z[:,4]+=e1[:,None]*d[:,2]
-                  z[:,5]+=(e1/np.where(r>0,r,1.))[:,None]*d[:,0]
-                  p,dr,dt,rr,rt,tt=np.moveaxis(z,1,0)
-                  co=np.cos(theta)[:,None];sn=np.sin(theta)[:,None]
-                  out[active]=np.stack((p,(co*dr-sn*dt)/lx,(sn*dr+co*dt)/lq,
-                      (co*co*rr-2*co*sn*rt+sn*sn*tt)/lx**2,
-                      (co*sn*(rr-tt)+(co*co-sn*sn)*rt)/(lx*lq),
-                      (sn*sn*rr+2*co*sn*rt+co*co*tt)/lq**2),axis=1)
-                  return self.factor*out.reshape(sh+(6,3))
+          def phase_table(y,q,rad,freq):
+              degree=3;kn=np.r_[np.zeros(degree+1),np.linspace(0,1,rad-degree+1)[1:-1],np.ones(degree+1)]
+              spline=BSpline(kn,np.eye(rad),degree)
+              B=spline(y)*y[:,None]**2
+              Bd=(spline.derivative()(y)*y[:,None]**2+2*y[:,None]*spline(y))/chart.limit
+              ang=np.sin(2*q[:,None]*np.arange(1,freq+1)[None,:])
+              def prod(a):return np.einsum('ri,qm->rqim',a,ang).reshape(len(y),len(q),-1)
+              return prod(B),prod(Bd)
 
-          class Changing:
-              def __init__(self,base):self.base=base;self.patches=[]
-              def __call__(self,x,q):
-                  v=self.base(x,q)
-                  for p in self.patches:v+=p.value(x,q)
-                  return v
-
-          def strain(jets,metric):
-              E,F,G,D=metric;u,v=jets[:,:,1],jets[:,:,2];e,f,g=dot(u,u)-E,dot(u,v)-F,dot(v,v)-G
-              t=(G*e+E*g-2*F*f)/(2*D)
-              return abs(t)+np.sqrt(np.maximum(0,t*t-(e*g-f*f)/D))
-          def grid(nx,nq,shift):
-              def axis(n,vmax):return vmax*np.r_[0,(np.arange(n)+shift)/n,1.]
-              return np.meshgrid(axis(nx,S.X),axis(nq,np.pi/2),indexing='ij')
-          def score(e):
-              m=float(e.max());return m*(1+.4*np.mean((e/max(m,1e-25))**14)**(1/14))
-
+          class RadialFit:
+              def __init__(self,L,curve,t,degree,freq,nr,nq):
+                  self.y=np.linspace(0,1,nr+1);self.q=2*np.pi*np.arange(nq)/nq;self.r=chart.limit*self.y
+                  self.zero,self.u=physical_jets(L,curve,self.y,self.q,t);self.metric,self.ch,self.KD=intrinsic(self.zero)
+                  self.degree,self.freq=degree,freq
+              def model(self,theta,jac=False,inspect=False):
+                  y,q,r=self.y,self.q,self.r;u=self.u
+                  E,F,G,D=self.metric;div=np.where(r>0,r,1.)[:,None,None]
+                  nb=self.degree*(self.freq+1);cz=theta[:nb];cp=theta[nb:]
+                  if jac:
+                      B=dictionary(y,q,self.degree,self.freq);z=u[:,:,:,2]+B@cz
+                  else:z=u[:,:,:,2]+dictionary(y,q,self.degree,self.freq,cz)
+                  p,pd=phase_table(y,q,self.degree,self.freq)
+                  U,V=z[...,1],z[...,2];aa=np.sqrt(E-U*U)
+                  bb=(F-U*V)/aa;cc=np.sqrt(G-V*V-bb*bb)
+                  if not np.isfinite(cc).all():raise ValueError('radial graph chart')
+                  old=u[:,:,1,:2];a0=np.linalg.norm(old,axis=-1);unit=old/a0[...,None]
+                  sig=np.sign(np.median(cross(old,u[:,:,2,:2])))
+                  z0=unit[0,0];z1=quarter(z0)*sig
+                  want=(aa[0,0]*np.cos(q)+bb[0,0]*np.sin(q))[:,None]*z0+cc[0,0]*np.sin(q)[:,None]*z1
+                  want/=np.linalg.norm(want,axis=1)[:,None]
+                  d0=np.arctan2(cross(unit[0],want),dot(unit[0],want))
+                  phase=d0[None,:]+p@cp
+                  cs=-2*np.sin(phase/2)**2;sn=np.sin(phase)
+                  dd=cs[...,None]*unit+sn[...,None]*quarter(unit);direction=unit+dd
+                  dspeed=(E-(U*U+a0*a0))/(aa+a0)
+                  du=dspeed[...,None]*unit+aa[...,None]*dd
+                  dx=cumulative_simpson(du,x=r,axis=0,initial=0.)
+                  dv=dq(dx)/div;dv[0]=dq(du)[0]
+                  X=np.concatenate((old+du,U[...,None]),axis=2)
+                  Y=np.concatenate((u[:,:,2,:2]+dv,V[...,None]),axis=2)
+                  rt=np.sqrt(E);rt2=np.sqrt(G-F*F/E);ratio=F/E
+                  T=X/rt[...,None];A=(Y-ratio[...,None]*X)/rt2[...,None]
+                  f=dot(T,A);g=(dot(A,A)-1)/2;e=(dot(T,T)-1)/2
+                  spec=abs(e+g)+np.hypot(e-g,f);err=np.stack((f,g),axis=-1)
+                  if inspect:
+                      zrr=z[...,3];arr=(dot(self.zero[:,:,1],self.zero[:,:,3])-U*zrr)/aa
+                      rate=cross(old,u[:,:,3,:2])/a0**2+pd@cp
+                      new=u.copy();new[:,:,:,2]=z
+                      new[:,:,0,:2]+=dx;new[:,:,1,:2]+=du;new[:,:,2,:2]+=dv
+                      new[:,:,3,:2]=arr[...,None]*direction+(aa*rate)[...,None]*quarter(direction)
+                      new[:,:,4,:2]+=(dq(du)-dv)/div
+                      new[:,:,5,:2]+=(dq(dx,2)/div+du)/div
+                      new[0,:,4,:2]=.5*dq(new[:,:,3,:2])[0];new[0,:,5,:2]=np.roll(new[0,:,3,:2],-len(q)//4,axis=0)
+                      before=measured(u,self.metric);after=measured(new,self.metric)
+                      diff=new[-1][:,[0,1,3]]-u[-1][:,[0,1,3]]
+                      report=dict(input=before,corrected=after,grid=[len(y),len(q)],radial_gram=float(np.max(abs(2*e))),
+                                  phase_size=float(np.max(abs(phase))),position=float(np.max(np.linalg.norm(new[:,:,0]-u[:,:,0],axis=2))),
+                                  rim_changes=np.max(np.linalg.norm(diff,axis=2),axis=0).tolist())
+                      return report,diff
+                  if not jac:return err,spec
+                  J=[];take=slice(0,len(q)//4+1)
+                  unit_perp=quarter(direction)
+                  for first in range(0,len(theta),8):
+                      stop=min(len(theta),first+8);num=stop-first
+                      dU=np.zeros(U.shape+(num,));dV=np.zeros_like(dU);dp=np.zeros_like(dU)
+                      if first<nb:
+                          hi=min(nb,stop);dU[:,:,:hi-first]=B[...,1,first:hi];dV[:,:,:hi-first]=B[...,2,first:hi]
+                      if stop>nb:
+                          lo=max(first,nb);dp[:,:,lo-first:]=p[:,:,lo-nb:stop-nb]
+                      da=(-U/aa)[...,None]*dU
+                      dr=direction[...,None]*da[:,:,None,:]+(aa[...,None]*unit_perp)[...,None]*dp[:,:,None,:]
+                      pos=cumulative_simpson(dr,x=r,axis=0,initial=0.)
+                      dangle=dq(pos)/div[...,None];dangle[0]=dq(dr)[0]
+                      dX=np.concatenate((dr,dU[:,:,None,:]),axis=2);dY=np.concatenate((dangle,dV[:,:,None,:]),axis=2)
+                      dT=dX/rt[:,:,None,None];dA=(dY-ratio[:,:,None,None]*dX)/rt2[:,:,None,None]
+                      jf=np.sum(dT*A[...,None]+dA*T[...,None],axis=2)
+                      jg=np.sum(dA*A[...,None],axis=2)
+                      J.append(np.stack((jf[:,take],jg[:,take]),axis=2))
+                  return err,spec,np.concatenate(J,axis=3)
+          def true_fit(L,curve,t,rad,freq,level):
+              nr=max(72,3*rad+20);nq=8*(freq+8);train=RadialFit(L,curve,t,rad,freq,nr,nq)
+              n=rad*(2*freq+1);theta=np.zeros(n);rec=[]
+              for j,power in enumerate((0,1,2,5)):
+                  r,sp,J=train.model(theta,True);take=slice(0,nq//4+1)
+                  w=.035+.965*(sp[:,take]/max(sp.max(),1.e-25))**power
+                  if j==0:
+                      rng=np.random.default_rng(8961);v=rng.normal(size=n);v/=np.linalg.norm(v)
+                      d=np.einsum('...i,i->...',J,v);eps=2e-7/(1+abs(d).max())
+                      fd=(train.model(theta+eps*v)[0][:,take]-train.model(theta-eps*v)[0][:,take])/(2*eps)
+                      diff=float(np.max(abs(fd-d))/(1+np.max(abs(d))))
+                      print('TRUE_RADIAL_JACOBIAN',t,rad,freq,diff,flush=True)
+                      if diff>2.e-5:raise ValueError('free radial phase derivative')
+                  A=(J*w[:,:,None,None]).reshape(-1,n);b=(r[:,take]*w[...,None]).ravel()
+                  col=np.maximum(np.linalg.norm(A,axis=0),1e-16)
+                  step,_,rank,_=lstsq(A/col,-b,cond=3e-10,lapack_driver='gelsy');step/=col
+                  def objective(v):
+                      _,s=train.model(v);peak=s.max()
+                      return float(peak*(1+.2*np.mean((s/max(peak,1e-25))**12)**(1/12)))
+                  cost,f=min((objective(theta+f*step),f) for f in (0.,.0625,.125,.25,.5,.75,1.))
+                  theta+=f*step;rec.append([int(rank),f,float(sp.max()),cost])
+              return theta,rec
           def run():
               global chart
-              sec=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5][sec]
-              L,curve,_,_=V.geometry();initial=ExactShoulder(L,curve,0.);field=Changing(ExactShoulder(L,curve,t))
-              x,q=grid(151,107,.27);hx,hq=grid(223,159,.683)
-              O=S.operators((np.array([0.]),np.linspace(0,1,113),np.linspace(0,np.pi/2,137)),L,59,32)
-              j=O.baseline(t)+O.real(curve(t));i=O.baseline(0.)+O.real(curve(0.));cap=measured(j[1:],intrinsic(i[1:])[0])
-              J=field(x,q);G=intrinsic(initial(x,q))[0]
-              H=field(hx,hq);Q=intrinsic(initial(hx,hq))[0]
-              rr=strain(J,G);eh=strain(H,Q)
-              records=[];tried=[];weights=[]
-              for attempt in range(14):
-                  allowed=(x>.12)&(x<S.X-.12)&(q>.035)&(q<np.pi/2-.035)
-                  for a,b,wx,wq in tried:allowed&=((x-a)/(.46*wx))**2+((q-b)/(.46*wq))**2>1
-                  contact=np.unravel_index(np.argmax(np.where(allowed,rr,-1)),rr.shape);xc,qc=x[contact],q[contact]
-                  width=.34 if attempt%2==0 else .48
-                  lx=min(width,.9*xc,.9*(S.X-xc));lq=min(.7*width,.9*qc,.9*(np.pi/2-qc))
-                  tried.append((xc,qc,lx,lq));chart=Local(initial,field,xc,qc,lx,lq)
-                  degree,freq=(9,7) if attempt<7 else (13,10)
-                  try:
-                      c,hist=solve(L,curve,t,degree,freq)
-                      info,surf=develop(L,curve,t,degree,freq,c,96,128)
-                  except (ValueError,np.linalg.LinAlgError,FloatingPointError) as e:
-                      print('LOCAL_GRAPH_LEFT',attempt,str(e),flush=True);continue
-                  y,old,new,met=surf
-                  p=Patch(chart,y,nearest_pose(old,new,y))
-                  D=p.value(x,q);DH=p.value(hx,hq)
-                  candidates=[]
-                  for f in (-.5,0.,.0625,.125,.25,.5,.75,1.,1.25):
-                      err=strain(J+f*D,G);candidates.append((score(err),f,err))
-                  _,f,next_r=min(candidates,key=lambda row:row[0])
-                  nexth=strain(H+f*DH,Q);prior=float(eh.max())
-                  stat=dict(index=attempt,center=[float(xc),float(qc)],width=[float(lx),float(lq)],weight=f,exterior_cap=cap,
-                            previous_hold=prior,training=float(next_r.max()),hold=float(nexth.max()),
-                            whole_peak=float(max(nexth.max(),cap[0])),local_input=info['input'],local_raw=info['corrected'],
-                            chart_height=info['min_vertical_normal_sq'],position_size=float(np.max(np.linalg.norm(f*D[:,:,0],axis=-1))))
-                  if f:
-                      p.factor=f;field.patches.append(p);J+=f*D;H+=f*DH;rr=next_r;eh=nexth;weights.append(f)
-                      np.savez_compressed('fixed-contact-field-%d-%02d.npz'%(sec,attempt),time=t,meta=p.meta,coeff=p.coeff,factor=f)
-                  records.append(stat);print('PATCHED_TRUE_SHOULDER',json.dumps(stat),flush=True)
-                  Path('fixed-patched-%d.json'%sec).write_text(json.dumps(records))
-              last=measured(H,Q)
-              print('PHYSICAL_COMPLETE_SHOULDER',t,cap,last,weights,flush=True)
+              sec=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5][sec];L,curve,_,_=V.geometry()
+              out=[];points,screen=cuts(L,curve,t);points=[S.X]+([points[-1]] if points else [])
+              # If the remote shoulder is not in the same projection, the named polar disk still qualifies.
+              for k,x0 in enumerate(points):
+                  chart=Radius(x0)
+                  for j,(rad,freq) in enumerate(((8,7),(16,12),(25,19))):
+                      coeff,rec=true_fit(L,curve,t,rad,freq,j);audit=[]
+                      for nr,nq in ((134,192),(267,280)):
+                          trial=RadialFit(L,curve,t,rad,freq,nr,nq)
+                          val,delta=trial.model(coeff,inspect=True);audit.append(val)
+                      full=[extend(L,curve,t,delta,nq,w,val['corrected'][0]) for w in (.45,1.0,x0)]
+                      row=dict(sec=sec,t=t,inner=x0,rad=rad,freq=freq,history=rec,readback=audit,movie=full)
+                      print('EXACT_RADIAL_PHYSICAL_FIT',json.dumps(row),flush=True);out.append(row)
+                      np.savez_compressed('radial-fit-%d-%d-%d.npz'%(sec,k,j),time=t,cut=x0,degree=rad,frequency=freq,controls=coeff,rim=delta)
+                      Path('fixed-radial-%d.json'%sec).write_text(json.dumps(out))
           if __name__=='__main__':run()
           POLAR
           python -m py_compile physical_polar.py
@@ -337,8 +361,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-physical-contact-fields-${{ matrix.section }}
+          name: fixed-free-radial-phase-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/fixed-patched-*.json
-            ${{ runner.temp }}/data/fixed-contact-field-*.npz
+            ${{ runner.temp }}/data/fixed-radial-*.json
+            ${{ runner.temp }}/data/radial-fit-*.npz
+            ${{ runner.temp }}/data/radial-screen-*.json
           retention-days: 30
