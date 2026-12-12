@@ -1,0 +1,62 @@
+name: Price the inverse elliptic shape clock and angular weights on a true closed 118-interval motion
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-inverse-time-and-angular-weight-cost-on-the-true-thick-sphere.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  true_angular_cost:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261212-inverse-time-and-angular-weight-cost-on-the-true-thick-sphere.json
+            /topics/visible-flex-new-mechanism/scripts/r940_calibrate_the_three_complete_mirror_arcs_on_every_time_of_the_certified_118_chord_motion.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_continuous_elliptic_clock_and_actual_metric_signal_on_the_thick_118_chord_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_trace_the_complete_elliptic_curvature_shape_arcs_of_the_actual_118_piece_sphere.py
+      - name: Install numerical and ball arithmetic
+        run: python -m pip install --quiet numpy scipy python-flint
+      - name: Recover the fixed position evaluators and the complete original position data
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p frozen/annulus report
+          inroot=topics/visible-flex-new-mechanism/scripts
+          git fetch --no-tags --depth=1 --filter=blob:none origin 74ff9e0b4d2cf1e3dfc8c1fc5b0b1cad4ff56379
+          git show "74ff9e0b4d2cf1e3dfc8c1fc5b0b1cad4ff56379:topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" > "$inroot/r940_118_physical_source.py"
+          git show "74ff9e0b4d2cf1e3dfc8c1fc5b0b1cad4ff56379:topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json" > frozen/controls.json
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile,subprocess,time
+          root=Path('frozen')
+          for spec in json.loads((root/'controls.json').read_text())['sources']:
+              archive=Path(str(spec['id'])+'.zip')
+              for hold in (0,75,150,300,600,900,1200,1800):
+                  if hold:time.sleep(hold)
+                  with archive.open('wb') as f:
+                      result=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{spec["id"]}/zip'],stdout=f)
+                  if result.returncode==0:break
+              result.check_returncode()
+              assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
+              with zipfile.ZipFile(archive) as z:
+                  matches=[n for n in z.namelist() if n==spec['input'] or n.endswith('/'+spec['input']) or Path(n).name==Path(spec['input']).name]
+                  assert len(matches)==1,z.namelist()
+                  raw=z.read(matches[0])
+              assert hashlib.sha256(raw).hexdigest()==spec['sha']
+              (root/spec['input']).write_bytes(raw)
+          PY
+      - name: Bound the conjugate shape secants and angular mass on the certified fixed material ray
+        run: python -u topics/visible-flex-new-mechanism/scripts/r940_price_the_continuous_elliptic_clock_and_actual_metric_signal_on_the_thick_118_chord_spheres.py topics/visible-flex-new-mechanism/computations/20261212-inverse-time-and-angular-weight-cost-on-the-true-thick-sphere.json frozen report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-time-and-elliptic-angular-weights-on-the-certified-closed-sphere-arc
+          path: report/
