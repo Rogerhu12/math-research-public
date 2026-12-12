@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：a35e3e35c8956c34110d2b0da4b3f855c07845cb
+最近读过的提交：233d4e0b343eb9ded0c3db709df97aa2a07e5a3b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,14 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2556：One ideal in a field of degree twice the totient constructs every ordinary two-place singular value
-
-普通 $n=p^e$ 的度 $2\varphi(n)$ 一侧除点域中，惰性 $\ell$ 单个二次素理想的 $\bar\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\{p,\ell\}$ 支撑且在 $\ell$ 本原。群阶 $np^{b_n}|\Sha[n]|$，须将增长率压至三以下。[完整证明](results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md)。
-
-### R2557：The two cyclic factors of the integral orbit modulo squared rotations and the exact untwisted remainder
-
-用 $8N+1$ 枚整算子给平方旋转商和原截面的整轨道。分裂 $p$ 上该轨道精确分为两循环项，长度 $(e_p(N)-t_p)_+$ 与 $\mathbf1_{p\equiv1\bmod12,\ h_{(p-1)/2}\ {\rm unit}}\sum_{j\ {\rm odd},\,j(p-1)\le2N}(1+v_p j)$。后一项无截断损失，其整体对数至少 $(1/32+o(1))N\log N$。扣去此项恢复全体分裂原群，非循环支撑读同时非零。[完整证明](results/R2557-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md)。
-
 ### R2558：The order of both usual primary groups from one finite Heegner reading and rank-one twists of bounded primary order
 
 任一好分裂 $p>3$，深 $k$ 真单导子读数阶至少 $p^e$ 则 $\ell\mathrm{Sel}_{p^b}(E/F)\le3b+2(k-e)$（$b\ge k$），正负两曲线通常主群阶积至多 $p^{2(k-e)}$，负扭解析秩一且整个 Sha 有限。已证有限组共用 $q,\lambda$，每个研究素数有 $\gg\sqrt X/\log X$ 个私有分歧标记的此类扭曲。[完整证明](results/R2558-the-order-of-both-usual-primary-groups-from-one-finite-heegner-reading-and-rank-one-twists-of-bounded-primary-order.md)。
+
+### R2559：Canonical inert division realizes every genuine adelic digit limit at vanishing height with an exact degree and residue cost
+
+固定惯性 $\ell$ 及两生成群，其固定域内以 $\ell^k$ 除点实现任意真实双槽研究读数的逐坐标极限，高度趋零，两标记外嵌入同时趋原点。若 $M=F(P)$ 且 $e$ 为 $P$ 在 $M$ 的可除深度，相对次数恰 $\ell^{2(k-e)_+}$，次数乘高度最终为正常数，恰一个共轭留在原剩余域。[完整证明](results/R2559-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md)。
