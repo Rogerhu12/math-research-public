@@ -353,5 +353,6 @@
   "signed_material_chord_parent_member": "fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json",
   "expose_the_two_ordered_feet_of_the_attained_signed_quarter": true,
   "attained_ordinary_parent_member": "fifth-sphere-signed-later-material-chords-with-a-convex-initial-body.json",
-  "restore_ordered_foot_eighth_for_normal_second_jet_controls": true
+  "restore_ordered_foot_eighth_for_normal_second_jet_controls": true,
+  "normal_second_jet_source": "e4a8cdae383a5bb5c8bed84b3701a2dca4320b21"
 }
