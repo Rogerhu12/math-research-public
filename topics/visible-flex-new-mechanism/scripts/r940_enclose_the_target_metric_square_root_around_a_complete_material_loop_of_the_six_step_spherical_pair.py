@@ -23,7 +23,7 @@ def jetunit(v,D):
     if not l>0:raise ArithmeticError('vanishing normalization')
     n=v/l;return n,(D-np.outer(n,n@D))/l
 
-def material(p,dp,cc,bank):
+def material_raw(p,dp,cc,bank):
     x,y,z=p;re=[arb(1)];im=[arb(0)];L=math.isqrt(len(cc))-1
     for _ in range(L):
         a=re[-1];b=im[-1];re.append(x*a-y*b);im.append(y*a+x*b)
@@ -35,7 +35,10 @@ def material(p,dp,cc,bank):
         for q,s,t in ([(re[m],dx,-dyi),(im[m],dyi,dx)] if m else [(re[m],dx,dyi)]):
             vals.append(fac*f*q);diff.append([fac*f*s,fac*f*t,fac*g*q])
     vv=cc.T@A(vals);D=cc.T@A(diff)@dp
-    return jetunit(vv,D)
+    return vv,D
+
+def material(p,dp,cc,bank):
+    return jetunit(*material_raw(p,dp,cc,bank))
 
 def unit_normal_and_position(r,dr,ax,c,scale=None,offset=None):
     u=arb(0);g=A([arb(0)]*3);Hd=A([[arb(0)]*2 for _ in range(3)])
