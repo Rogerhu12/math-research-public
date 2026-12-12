@@ -73,3 +73,5 @@
 - [R2216](results/R2216-two-trace-free-equations-on-the-complete-original-sphere-fall-below-a-tenth-of-a-ppb-at-both-early-clocks.md) 实物保角重标使两早钟无迹误差降到 .081733 和 .067366 ppb，但标量部分都超过 3 ppb；R2200 第四物面还需更细坐标。
 
 - [R2426](results/R2426-adaptive-shared-shape-controls-on-twenty-six-to-thirty-physical-sections.md) 共同初面子空间由逐钟物理残差自适应选取，27 钟实物峰 .266915 ppb，最后九钟同一盘半径；30 钟组峰转到腰旁。
+
+- [R2478](results/R2478-scalar-cell-energy-and-total-area-suffice-for-fixed-input-recovery-on-the-whole-sphere.md) 固定初面只需单侧分胞半迹超额趋零和总面积下界，配合曲率、位置及无标号像时间连续模即得 C¹,¹ 真等距与保初面 O(1/n) 的 C² 整球逼近。 终端断线时转由公开作业执行逐条 Git 推送。
