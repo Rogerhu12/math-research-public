@@ -43,3 +43,5 @@
 - [R2747](results/R2747-three-full-grid-tests-of-two-further-position-corrections-with-the-original-b-metric.md) 原 B 在 .972、1 的三套独立网分别降至 .01405、.01186 ppb 以下，仍超标。
 
 - [R2862](results/R2862-ten-validated-material-meshes.md) R2742 和 R2818 各五帧可下载，逐帧闭合、外向、无自交，915479 字节，顶点误差小于 $1.51\cdot10^{-13}$。
+
+- [R2866](results/R2866-rational-time-on-both-second-mesh-peaks.md) 第二空间档的两峰区同时由八次改成 32 次正分母，整区最大谱误差分别从 $>37.9289,321.785$ 降至 $<10,14.1$ ppb。
