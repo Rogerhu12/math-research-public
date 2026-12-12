@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields**](results/R2119-density-one-rare-true-poles-uniformly-over-every-prescribed-subpower-range-of-fields.md) 已证明。在 p≡3 模四的相对密度一素数层，对任意预定 p^{o(1)} 判别式范围和二处分歧、二挠符号相消的所有实际 Cartan 域，必须有奇深真极点落在相对任何可解 Frobenius 条件密度 ≤exp(−p^{1/√loglog p}) 的同一集合。无小阶同余例外。固定少量层损失可改用固定正幂的判别式和指数。
+
+密度一仍允许稀疏的任大异常素数，且随层移动的极小集合可以包含个别曲线的极点。尚未统一处理二进未匹配、变化大判别式或整原点。 转向 p² 层实际角标记的第一系数和全分歧导子，研究指定位数的极点能否与同一个新形式上的消失相容。
+
 [**R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums**](results/R2119-a-five-term-identity-and-the-period-of-the-paired-binary-sums.md) 已证明。模二双有限和的乘法自相关满足五项恒等式。只要自相关非零，全部双非零特征的阶的最小公倍数 d 满足 d⁴≫p 及 d³R≫p，其中 R 是双非零特征个数。对 p≡3 模四的相对密度一素数，存在满足二处非平凡和双非零条件、阶大于 p^{1/√loglog p} 的特征。
 
 密度一仍允许无穷多个例外层，最小公倍数下界不能直接替代单个大阶特征。须把这些标号用于变化域的实际原点。 用大阶因子在剩余域给出的指数下界，迫使密度一层的实际奇二次导子含不可约极端因子，允许判别式和删除因子一起增长。
