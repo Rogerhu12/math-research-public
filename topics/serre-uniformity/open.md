@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-two-pure-lines-exhaust-the-full-lift-eigenspace-in-the-generic-range**](results/R2119-two-pure-lines-exhaust-the-full-lift-eigenspace-in-the-generic-range.md) 已证明。以完备群代数中的双交换子和两个非零斜率排除高次真本征向量。正规化子中一般局部范围内的系统在全提升上恰有两条互换的纯线，每个符号各一维。
+
+此结论尚未覆盖普通分裂、整体可约及端点标签，也没有证明惰性 CM 迹在纯线上非零。 将所有纯线的 CM 正交化为有界权半整数形式及有限系数测试。
+
 [**R2119-improved-common-support-by-homogeneous-interpolation**](results/R2119-improved-common-support-by-homogeneous-interpolation.md) 已证明。齐次行列式和对偶格将任意两有理点的共同特征系下界提升到 p^(1/16−ε)，保留逐惯性标签及全体阶的加权结论。
 
 仍须控制共享系上 Abel–Jacobi 像的线性关系，或从多个不同来源构造足够多独立的约束。 在一端用惰性极大整环 CM 迹，以短纯四元数检测所有理想类上的同源。
