@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：95964eb3c307371f1df0fe17c72532b3eb695ea8。
+最近读过 README 的提交：e7a25b41edce9233b258aa02bd04eec486762927。
 
 ## 近期已证明
+
+- [**R2119-a-cubic-root-of-residual-cusp-support-and-the-seven-thirds-window**](results/R2119-a-cubic-root-of-residual-cusp-support-and-the-seven-thirds-window.md) 已证明。把逐尖正特征下界提高到 p 的三次根。对次数一与二相位乘积做坐标反射，除至多 p^{1/2+o(1)} 个小阶角色外，两个相位的支撑分别落在同一三重积集。用加法平移在正密度参数上恢复纯 Fourier 子矩阵，其秩线性。故两条可用行的原非整点去 p 导子必超过 p^{7/3−ε}。
 
 - [**R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator**](results/R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator.md) 已证明。对 R1923 两条可用二次符号行，把原有理非整点的去 p 导子下界由二次除对数提高到 p^{9/4−ε}，含偶导与 p 分歧。完成 Petersson 和后，随角特征变化的矩阵二范数至多 √2，消失角色数至多 p^ε(1+D/p²)。与每个实际分母尖点至少常数倍 p^{1/4} 个失败角色矛盾。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-when-binary-markings-split-the-actual-cartan-field-integrally**](results/R2119-when-binary-markings-split-the-actual-cartan-field-integrally.md) 已证明。在完整二挠标记层，原有理二挠非零、二挠符号实奇或虚偶、或符号域在级别处分歧时，原 K 中的反向比都有整单位估值阵，消除了先前的二倍因子。全部其余情形在任一与 K 不同的固定奇判别式虚二次域上同样成立，也可改用次数至多三的实二挠点域。
 
-- [**R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field**](results/R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field.md) 已证明。完全去掉一次比较除子。对每个可行二次域 R，在原有向曲线上取系数域为 RK 的第三个二次域的函数，除子只含单边 CM 轨道，原点和反向点的比值直接落在 R 并有范数一，分裂位估值矩阵为整单位阵。包括模二在内全部幂次同时独立。只需两个固定虚二次系数域之一即可无条件得到实二次取值。
-
 ## 当前缺口和工作文件
 
-这是原有理点的严格超二次导子窗口。尚未在全部二次符号行给出矛盾，也没有处理所有大导子或排除相应整点。
+这仍仅约束可用行的非整点。整点、错误根号及导子较大的情形仍可能容纳无界 p。
 
-比较整点的相同实际主系首项，尝试把角均方用于其高度上界，并继续改善正特征中的首项支撑。
+研究复尖的同时高度、分母的总深度以及同次相位乘积是否能进一步降低所需的乘法矩次数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。

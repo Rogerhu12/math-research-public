@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-cubic-root-of-residual-cusp-support-and-the-seven-thirds-window**](results/R2119-a-cubic-root-of-residual-cusp-support-and-the-seven-thirds-window.md) 已证明。把逐尖正特征下界提高到 p 的三次根。对次数一与二相位乘积做坐标反射，除至多 p^{1/2+o(1)} 个小阶角色外，两个相位的支撑分别落在同一三重积集。用加法平移在正密度参数上恢复纯 Fourier 子矩阵，其秩线性。故两条可用行的原非整点去 p 导子必超过 p^{7/3−ε}。
+
 - [**R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator**](results/R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator.md) 已证明。对 R1923 两条可用二次符号行，把原有理非整点的去 p 导子下界由二次除对数提高到 p^{9/4−ε}，含偶导与 p 分歧。完成 Petersson 和后，随角特征变化的矩阵二范数至多 √2，消失角色数至多 p^ε(1+D/p²)。与每个实际分母尖点至少常数倍 p^{1/4} 个失败角色矛盾。
 
 - [**R2119-a-uniform-fourth-root-of-surviving-cusp-types-by-two-representations-of-a-phase**](results/R2119-a-uniform-fourth-root-of-surviving-cusp-types-by-two-representations-of-a-phase.md) 已证明。对两种奇偶性都把逐尖逐素的首项非零角色数下界提高到 p 的四次根。用两个不同分解表示同一相位并相减，直接得到纯加性相位和纯倒数相位的差。偶支再作一次消元，奇支把两个奇偶的 Gauss 和关系送入二次倍乘公式。所有论证在固定剩余域进行。
