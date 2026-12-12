@@ -27,3 +27,5 @@
 - [R2583](results/R2583-explicit-real-distance-order-for-the-full-clock-characteristic-pencil.md) 非竖分支和实圈均已排除的片上，持续方向零集的距离幂次可取肩 952000、盘 1931200。
 
 - [R2587](results/R2587-arbitrarily-small-actual-motions-with-a-uniform-global-pencil-gap.md) 同初终面和时间分母可做任意小实物扰动，整球方向均无持续特征，仍需量化度量逆。
+
+- [R2574](results/R2574-direct-time-interpolation-of-the-thirteen-accurate-spheres-misses-one-ppm.md) 实际高层 B 的十三正时刻直接插值，四种选择在 354 个时刻测得峰值 13.49 到 70.05 ppm。
