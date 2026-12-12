@@ -1,0 +1,4 @@
+RUN=48960433292
+HASH='c06b7314b42c22a00e591ba912f977360e0727e74bcbe048c5c807cb4df1bc20'
+REPORT='complete_separate_physical_tube_checks_for_the_retained_product_reference_stress_fields.json'
+PARAMETERS='accepted_full_contact_product_metric_and_quintic_spacetime_controls.npz'
