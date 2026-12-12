@@ -1,0 +1,4 @@
+RUN=48962035130
+HASH='0644546fcc1c7a5dc2b52df4dbe4076fa795649998901163f2f52755d9cf65a7'
+REPORT='paired_physical_world_rotations_on_the_genuine_six_dimensional_product_metric_movie.json'
+PARAMETERS='accepted_exact_paired_world_rotations_and_their_original_frozen_endpoint_product_metric.npz'
