@@ -11,3 +11,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.857.** [Exact saturation of sums of independent dihedral point groups, including the three-field defect](results/R57-857.md). 合成域点群模单域点群之和的主部恰为原限制核之间的全部加法关系。原主部无限等价于两两饱和商有界时仍能产生无界的三域新商。
 
 - **R57.858.** [Exact simultaneous kernels on the full primary, with the minimum possible degree](results/R57-858.md). 任给两行各一循环子群，最大阶 p^a，可用同一个度 p^a 的二面体子域使限制核恰为这两群。辅助原始层及总范数核的通常主部全零。
+
+- **R57.859.** [Simultaneous independent towers with free single lattices and no mixed points on any pair](results/R57-859.md). 若 G1 失败，每个大 p 和每个 a 都有两行共用的 p 座塔，各单域迹核在旋转环上自由，各二域均无新点方向，但每个 b 域的饱和商恰为 b−2 份 Z/p^a。
