@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2420（Both study-prime types and the forced single inert rational auxiliary in an optimal permanent CM test）**。普通及超奇研究处同测时，超奇处由分裂辅助成对给两条 $\mathbf F_p$ 行，惰性辅助给单行。极小支撑与极小点数成本只在最大 $d$ 偶且某超奇 $d_p$ 奇时差一处。永久群全奇秩，有超奇处时必恰一个惰性辅助，其余全分裂。[完整证明](results/R2420-both-study-prime-types-and-the-forced-single-inert-rational-auxiliary-in-an-optimal-permanent-cm-test.md)。
+
 - **R2419（Factoring the native generator gives exact division above the native depth and a uniform bound on the diagonal）**。本征反圆分深 $j$、tame 深 $i\ge j$ 时实际顶范数核被 $(\sigma-1)^{r^j}$ 杀，长度至多 $2s r^j$。$i>j$ 时 $N_H=r$，$i=j$ 时 $rN_H=r^2$，损失与深度无关。[完整证明](results/R2419-factoring-the-native-generator-gives-exact-division-above-the-native-depth-and-a-uniform-bound-on-the-diagonal.md)。
 
 - **R2418（The ordinary anomalous moment and the two reductions of actual rational points）**。对所有大分裂 $r$，$a=v_r(q-1)$、$b=\max\{j:E[r^j]\subset E(\mathbf F_q)\}>0$，$d$ 为两固定有理点模 $r^b$ 约化行列式赋值。令 $t$ 为原主部长度，可无穷。则 $\min(v_r B_2,a,t+2b)=\min(t+2d,a,t+2b)$。若约化满秩，读到原长度截至 $a$，无须正则辅助。[完整证明](results/R2418-the-ordinary-anomalous-moment-and-the-two-reductions-of-actual-rational-points.md)。
