@@ -64,6 +64,11 @@ def main():
     ret=dict(finished=False,physical_source=ANCHOR_RUN,archive=ANCHOR_ZIP,physical_control=ys,original_control=xs,parent=HARM_RUN,parent_zip=HARM_ZIP,scales=[str(v) for v in ds],endpoint=rows[1]['endpoint'],scaled_diameter=str(caps[1]*scale),scaled_tube=str(caps[1]*scale/10),own_rays=rays,sampled=reports,band_derivative_error=dst['band_derivative_error'],independent_bands=rows[1]['independent_bands'],independent_parent=dst['independent_parent'])
     def save():(o/OUT).write_text(json.dumps(ret))
     save();print('two exactly bound physical tori and true directed signed peaks',ys,xs,ds,caps,float(parent),float(peak),eps,rows[1]['endpoint'],flush=True)
+    result=covered_window(Y,ref,d,rd,w,c,f,fd,eps,scale,p/NEWPAR,o)
+    ret.update(result,finished=True,strict_against_parent=any(v['proven'] and F(*v['epsilon'])<parent for v in result['tests']))
+    save();print('three actual whole-metric windows of the marked-density torus',result,flush=True)
+
+def covered_window(Y,ref,d,rd,w,c,f,fd,eps,scale,packet,o):
     Path('static-log-factor.meta').write_text(f'{f.shape[0]} {f.shape[1]} {fd}\n'+' '.join(str(int(x)) for x in f.ravel())+'\n')
     H=Path('frozen_product_tile.hpp');C=Path('joined_metric.cpp');held=H.read_text();base=C.read_text()
     def at(s,k):
@@ -137,8 +142,8 @@ void visit(int i,int j,Tile t,Count&c,int grade=3){
     if code.count(key)!=1:raise ValueError('unknown conformal factor initialization')
     C.write_text(code.replace(key,key+'\n    read_logfactor();'))
     if not (isinstance(d,int) and d>0 and d&(d-1)==0 and isinstance(ref,np.ndarray) and ref.ndim==4 and ref.shape[0]==2 and ref.shape[1:]==Y.shape[1:]):raise ValueError('invalid physical denominator or frozen reference array at the verifier call')
-    with np.load(p/NEWPAR,allow_pickle=False) as checked:
-        if d!=int(checked['spatial_denominator']) or rd!=int(checked['reference_spatial_denominator']) or not np.array_equal(ref,checked['reference_controls']):raise ValueError('the final input differs from the retained physical movie')
+    with np.load(packet,allow_pickle=False) as checked:
+        if not np.array_equal(checked['controls'],Y) or not np.array_equal(checked['log_metric'],f) or int(checked['log_metric_denominator'])!=fd or d!=int(checked['spatial_denominator']) or rd!=int(checked['reference_spatial_denominator']) or not np.array_equal(ref,checked['reference_controls']):raise ValueError('the final input differs from the retained physical movie')
     print('final dyadic verifier inputs',Y.shape,d,ref.shape,rd,flush=True)
     try:visits,good,left=complete_window(Y,ref,w,c,eps[0],net_den=d,reference_den=rd)
     finally:H.write_text(held);C.write_text(base)
@@ -153,6 +158,5 @@ void visit(int i,int j,Tile t,Count&c,int grade=3){
     if residual!=left or sum(counts)!=good+left:raise ArithmeticError('unmatched graded and material ledgers')
     tests=[dict(epsilon=[v.numerator,v.denominator],proven=sum(counts[k+1:])==0,unresolved=sum(counts[k+1:])) for k,v in enumerate(eps)]
     points=(o/'strict-physical-point-exclusions-at-three-levels.txt').read_text().splitlines()
-    ret.update(finished=True,tests=tests,grade_counts=counts,visits=visits,diagnostic_point_violations=points,strict_against_parent=any(v['proven'] and F(*v['epsilon'])<parent for v in tests))
-    save();print('three actual whole-metric windows of the marked-density torus',tests,counts,visits,points,flush=True)
+    return dict(tests=tests,grade_counts=counts,visits=visits,diagnostic_point_violations=points)
 if __name__=='__main__':main()
