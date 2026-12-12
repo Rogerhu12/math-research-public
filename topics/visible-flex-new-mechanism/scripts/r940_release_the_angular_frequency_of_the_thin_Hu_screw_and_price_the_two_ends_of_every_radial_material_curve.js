@@ -122,7 +122,9 @@ if(require.main===module){
  if(process.argv.includes('--feet'))console.log(JSON.stringify(a.radialAndFeet()));
  else{
   let f=a.field;
-  for(const l of (data.terminalLayers||[])){if(t===1)f=applyHuTransitionWorld(a.base,f,a.gauge,a.J.bernsteinJets,l.options,l.result.c);}
+  const weight=rows=>{const j=rows.findIndex(r=>r[0]>=t),l=rows[Math.max(j-1,0)],h=rows[j],u=l===h?0:(t-l[0])/(h[0]-l[0]);return l[1]+u*(h[1]-l[1]);};
+  for(const [i,l] of (data.terminalLayers||[]).entries()){const w=weight(i===0?data.firstLayerTimeWeights:[[0,0],[.45,0],[1,1]]);if(w)f=applyHuTransitionWorld(a.base,f,a.gauge,a.J.bernsteinJets,l.options,l.result.c.map(x=>w*x));}
+  if(data.middleLayer){const l=data.middleLayer,w=weight(data.middleLayerTimeWeights);if(w)f=applyHuTransitionWorld(a.base,f,a.gauge,a.J.bernsteinJets,l.options,l.result.c.map(x=>w*x));}
   console.log(JSON.stringify(priceHuSectionAt(a.base,a.seed,f,a.gauge,t,171,19)));
  }
 }
