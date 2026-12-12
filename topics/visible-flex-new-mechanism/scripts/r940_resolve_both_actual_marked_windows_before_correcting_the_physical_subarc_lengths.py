@@ -54,11 +54,19 @@ def main():
     root, out = Path(sys.argv[2]), Path(sys.argv[3])
     out.mkdir(exist_ok=True, parents=True)
     model = old.Actual(root, cfg)
-    base = old.marked_base(model.marks)
-    clear, axis, frame, idx, angles, gaps, heights = base
     previous = np.load(next(root.rglob('actual-marked-material-circle-and-its-equal-arclength-amplitude-controls.npz')))
-    assert np.array_equal(previous['indices'], model.mark_ids[idx])
-    assert np.max(np.abs(axis - previous['axis'])) < 1e-13
+    # The antipodal axes can have identical minimum clearance. Continue the saved frame.
+    axis,frame = previous['axis'],previous['frame']
+    angles,gaps,heights = previous['angles'],previous['gaps'],previous['latitude']
+    address = {int(a): i for i,a in enumerate(model.mark_ids)}
+    idx = np.array([address[int(a)] for a in previous['indices']])
+    assert np.array_equal(np.sort(idx), np.arange(len(model.mark_ids)))
+    reconstructed = ((np.cos(angles)*np.cos(heights))[:,None]*frame[:,0]
+        + (np.sin(angles)*np.cos(heights))[:,None]*frame[:,1]
+        + np.sin(heights)[:,None]*axis)
+    assert np.max(np.abs(reconstructed-model.marks[idx])) < 3e-12
+    assert np.max(np.abs(gaps-np.diff(np.r_[angles,angles[0]+2*np.pi]))) < 1e-12
+    base = (min(gaps.min(),(.5*np.pi-abs(heights)).min()),axis,frame,idx,angles,gaps,heights)
     ts = previous['times']
     def chart(t, fine=False):
         key = 'audit_' if fine else ''
