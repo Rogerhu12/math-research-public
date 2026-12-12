@@ -24,9 +24,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[双积分闭球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)。十二步物全管过、任重标仍需误>.004。七步物全管及两签严格、固定登记需误>.27593。十步和八步各证全时reach≥D₀/10、双签与去标，独谱.304080/.273456。[六步球](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)65钟谱.258640，双签>2.13450/2.61264、去标>.21624，全时嵌入且reach≥D₀/10。[奇支持](results/R940-an-odd-gauss-support-can-move-a-closed-spherical-world-on-its-exact-area-and-total-mean-curvature-level-while-keeping-every-width.md)保双积分与全宽，20个线性行保两端同变的双签。[正负双藏片](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)已严得两对物理逆片及非零面积荷，保完整凸包、双积分与逐材Gauss量。九剖面球独谱.868463，双签>1.89655/3.16269、去标>.48770，整管待证。
+[双积分球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)七、十、八步各已封全时管与两签。后两物独谱.304080/.273456。[六步球](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)65钟谱.258640、全时reach≥D₀/10。[双藏片实改](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)在同一六步球末时条上改真位置，重证整时管、两签>2.13436/2.61250、去标>.21624；局部第一形式相对原物真变>.00010245，固定靶全局下降仍待。九剖面另一球独谱.868463，双签>1.89655/3.16269、去标>.48770，已证全时管≥.0975D₀，目标半径仍余21829胞。
 
-[全局缺口与历史入口](GAPS.md)。第276站双积分闭族全管≥.80762、双签>2.42380、去标>.1536，两端任重标误>.0037。另192步三积分球全管≥.815286、双签>2.46644；595段双积分球全管≥.82483、双签>2.47652/3.31783。卷盘、分歧双盖和整盘旋度注册的来源见[前版记录](https://github.com/Rogerhu12/math-research-public/blob/29a6ac900339f47d70e16f41c1ce91f28f361fb0/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[全局缺口与旧物](GAPS.md)。[之前的B摘要](https://github.com/Rogerhu12/math-research-public/blob/8807ff44/topics/visible-flex-new-mechanism/HANDOFF.md)保卷盘、三积分球、任注册限与奇支持等入口。
 
 ## C exact jet extension
 
