@@ -395,6 +395,7 @@ class Joint:
         return v
     def linear(self,x,mu):
         from scipy.linalg import solve_triangular
+        self.saved=[];self.chol=None
         v=0.;leaves=[];G=[]
         c=self.ims[0]
         for o,a in zip(self.ims,self.unpack(x)):
@@ -404,7 +405,9 @@ class Joint:
             der=self.N.deriv(A,Y,o.end,o.center)
             v+=np.sum(der[0]**2)+o.r@o.r
             node=addlocal(c,o,der,H,b,mu)
-            del der
+            r0,d0,h0=der
+            self.saved.append((r0[:3].copy(),d0[:5,1:3].copy(),h0[:5,1:3].copy(),o.scale))
+            del r0,d0,h0,der
             if node is None:continue
             U,w,B=node
             G.append(w)
@@ -413,16 +416,77 @@ class Joint:
             y=solve_triangular(T,w,lower=True,check_finite=False)
             H-=Z.T@Z
             leaves.append((T,Z,y))
-            del o.Z
+
         g=np.concatenate([b,*G])
         for T,Z,y in leaves:b-=Z.T@y
-        if self.N.st.get('fixed',False):
-            u=np.zeros(self.pivot)
-            g[:self.pivot]=0.
-        else:u=-cho_solve(cho_factor(H,lower=True,check_finite=False),b,check_finite=False)
+        self.chol=(cho_factor(H,lower=True,check_finite=False),leaves)
+        u=-cho_solve(self.chol[0],b,check_finite=False)
         dx=np.concatenate([u,*[-solve_triangular(T,y+Z@u,lower=True,trans="T",check_finite=False) for T,Z,y in leaves]])
         return v,g,dx
+    def curved(self,x,v):
+        # Local nonlinear remainder in the three independent Cholesky
+        # coordinates. Linearize the penalty only after this operation.
+        from scipy.linalg import solve_triangular
+        N=self.N
+        def tangent(o,u,s0):
+            body=u[o.nh:].reshape(N.p,-1)
+            V=np.einsum('jkrph,h->jkrp',o.Z[1:3],u[:o.nh])
+            for j in (1,2):
+                T=N.basis[j]@body
+                for i in range(3):V[j-1,i]+=s0*(T@o.waves[j,i])
+            return V
+        def transpose(o,V,s0):
+            T=np.einsum('jkrph,jkrp->h',o.Z[1:3],V)
+            B=np.zeros((N.p,o.nm))
+            for j in (1,2):
+                G=sum(V[j-1,i]@o.waves[j,i].T for i in range(3))
+                B+=s0*(N.basis[j].T@G)
+            return np.r_[T,B.ravel()]
+        rhs=np.zeros_like(x)
+        left=self.pivot
+        c=self.ims[0]
+        full=0.
+        for o,z,u,(r,d,h,s0) in zip(self.ims,self.unpack(x),self.unpack(v),self.saved):
+            Y=o.map(z+u)
+            T=tangent(o,u,s0)
+            if o.center:
+                A=Y;S=T;cs=s0
+                continue
+            f=N.residual(A,Y,o.end)
+            e=f[:3]-r[:3]-np.einsum('ijcrp,jcrp->irp',d[:3],T)-np.einsum('ijcrp,jcrp->irp',h[:3],S)
+            full+=np.sum(e*e)
+            m=.5*(r[0]+r[2]);a=.5*(r[0]-r[2])
+            g=np.sqrt(a*a+.5*r[1]**2+1.e-28)
+            dm=.5*(e[0]+e[2]);da=.5*(e[0]-e[2])
+            dg=(a*da+.5*r[1]*e[1])/g
+            def posprime(z):
+                return .5*N.spec*(1.+z/np.sqrt(z*z+(.038*N.threshold)**2))
+            t=N.threshold
+            V=np.stack([*e,posprime(m+g-t)*(dg+dm),posprime(g-m-t)*(dg-dm)])
+            p=transpose(o,np.einsum('ijcrp,irp->jcrp',d,V),s0)
+            q=transpose(c,np.einsum('ijcrp,irp->jcrp',h,V),cs)
+            rhs[:self.pivot]+=q
+            rhs[:N.ns]+=p[:N.ns]
+            rhs[left:left+len(p)-N.ns]=p[N.ns:]
+            left+=len(p)-N.ns
+        assert left==x.size
+        # Same arrowhead factors, independent right side.
+        H,leaves=self.chol
+        b=rhs[:self.pivot].copy();left=self.pivot
+        moved=[]
+        for T,Z,_ in leaves:
+            u=rhs[left:left+len(T)]
+            left+=len(T)
+            y=solve_triangular(T,u,lower=True,check_finite=False)
+            b-=Z.T@y
+            moved.append(y)
+        assert left==x.size
+        u=-cho_solve(H,b,check_finite=False)
+        out=np.concatenate([u,*[-solve_triangular(T,y+Z@u,lower=True,trans="T",check_finite=False)
+            for (T,Z,_),y in zip(leaves,moved)]])
+        return out,float(np.sqrt(full))
     def solve(self,x,stage):
+        count=0;total=0
         start=time.monotonic()
         for order,(steps,mu,t,spec,guard,gw,sm) in enumerate(stage['prices']):
             self.N.threshold=t;self.N.spec=spec;self.N.guard=guard;self.N.guard_w=gw;self.N.smoothing=sm
@@ -439,17 +503,38 @@ class Joint:
                         errors.append(float(abs(f-g@b)/max(1.e-14,abs(g@b))))
                     log("PIVOT_DERIV",errors=errors)
                     if min(errors)>.0005:raise ValueError("gradient")
-                alpha=1.
-                for q in range(13):
-                    try:w=self.cost(x+alpha*dx)
+                alpha=1.;plain=np.inf;best=np.inf;chosen=0.;trial=None;gain=0;attempts=[]
+                for q in range(14):
+                    h=alpha*dx
+                    try:w=self.cost(x+h)
                     except ValueError:w=np.inf
-                    if w<v:break
+                    if q==0:plain=w
+                    if w<best:best=w;trial=h;chosen=alpha;gain=0
+                    if q<=stage.get("curved_trials",3) and np.isfinite(w):
+                        s=h.copy()
+                        for order2 in range(stage.get("rounds",2)):
+                            try:
+                                corr,norm=self.curved(x,s)
+                                r=h+corr
+                                tcost=self.cost(x+r)
+                            except ValueError:break
+                            attempts.append([alpha,order2,norm,float(tcost),float(w)])
+                            if tcost<best:
+                                best=tcost;trial=r;chosen=alpha;gain=1+order2
+                            elif order2>0 or tcost>w:break
+                            s=r
+                    if best<v and (best<v+.24*alpha*g@dx or q>=4):break
                     alpha*=.5
-                else:
+                if best>=v:
                     mu*=6.
                     if mu>.1:break
                     continue
-                x=x+alpha*dx
+                x=x+trial
+                w=best;alpha=chosen
+                count+=int(gain>0);total+=1
+                if j%10==0 or j==steps-1:
+                    log("REMAINDER",stage=order,index=j,full_plain=float(plain) if np.isfinite(plain) else None,
+                        original=v,accepted=w,alpha=alpha,corrections=gain,samples=attempts[:4])
                 ratio=(v-w)/(-alpha*g@dx)
                 if j%5==0 or j==steps-1:
                     a=self.audit(x)
@@ -458,65 +543,9 @@ class Joint:
                 if alpha<.9 or ratio<.4:mu=min(.00024,mu*1.84)
                 elif ratio>.81:mu=max(2.e-12,mu*.52)
                 else:mu=max(2.e-12,mu*.92)
+        log('CURVED_TOTAL',curved=count,accepted=total)
+        self.saved=[];self.chol=None
         return x
-
-def physical(o,x):
-    # Return the actual physical coefficients, including the fixed harmonic
-    # and the full body of the symmetric reference position.
-    z=o.header(x)
-    B=x[o.nh:].reshape(o.N.p,-1)
-    if not o.center:return z,B.reshape(o.N.p,3,-1)
-    m=o.N.M+1
-    A=np.zeros((o.N.p,3,m))
-    A[:,0]=B[:,:m]
-    A[:,1]=B[:,:m]*(-1.)**np.arange(m)
-    A[:,2,::2]=B[:,m:]
-    return z,A
-def double_nodes(cfg,rows,K,x):
-    # Input is ordered as the middle, then the positive abscissae on
-    # the older cosine grid. The integer ids are storage slots.
-    st=dict(off=[.13,.331,.718,.936],az=44,shift=.245)
-    sub=dict(cfg,ids=cfg["old_ids"])
-    old=Joint(sub,st,rows,K)
-    n=old.N.nw;ns=old.N.ns;M=old.N.M
-    d=len(old.ims)-1
-    assert cfg["ids"][:d+1]==sub["ids"] and len(cfg["ids"])==2*d+1
-    A={}
-    for o,v in zip(old.ims,old.unpack(x)):
-        z,B=physical(o,v)
-        A[o.id]=np.r_[z,B.ravel()]
-    def flip(z):
-        r=z.copy()
-        r[ns:ns+n:2]*=-1.
-        r[ns+n+1]*=-1.
-        B=z[ns+n+2:].reshape(-1,3,M+1)
-        r[ns+n+2:]=(B[:,[1,0,2]]*(-1.)**np.arange(M+1)).ravel()
-        return r
-    yy=[A[i] for i in cfg["old_grid"]]
-    full=np.stack(yy+[flip(v) for v in yy[-2::-1]])
-    from scipy.interpolate import BarycentricInterpolator
-    xx=np.cos(np.pi*np.arange(2*d+1)/(2*d))
-    fit=BarycentricInterpolator(xx,full,wi=(-1.)**np.arange(2*d+1)*np.r_[.5,np.ones(2*d-1),.5])
-    for j,i in enumerate(cfg["ids"][d+1:]):
-        a,b=xx[j:j+2];c=np.cos(np.pi*(j+.5)/(2*d))
-        Z=fit(c)
-        L=((c-b)*full[j]+(a-c)*full[j+1])/(a-b)
-        for mix in [1.,.75,.5,.25,.125,0.]:
-            z=mix*Z+(1.-mix)*L
-            turn=1.+z[ns:ns+n]@old.N.turn
-            if turn.min()>.063 and turn.max()<3.85:break
-        A[i]=z
-        rows[i,0]=z[ns]
-        log("NODE_INSERT",slot=i,abscissa=float(c),high=mix,first=float(z[ns]),minimum=float(turn.min()))
-    new=Joint(cfg,st,rows,K)
-    added=[]
-    for o in new.ims[d+1:]:
-        v=A[o.id]
-        added.append(np.r_[v[o.h[ns:]],v[new.N.nh:]])
-    result=np.concatenate([x,*added])
-    assert result.size==new.x.size
-    assert all(np.array_equal(u,v) for u,v in zip(old.unpack(x),new.unpack(result)))
-    return result
 
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -526,16 +555,12 @@ def main():
     K=float(prev["K"]);rows=prev["rows"]
     assert len(rows)==37
     x=np.r_[0.,prev["x"]] if cfg.get("introduce",False) else prev["x"].copy()
-    if cfg.get('enlarge',False):x=double_nodes(cfg,rows,K,x)
     test=Joint(cfg,cfg["check"],rows,K)
     log("PIVOT_START",n=len(x),positions=test.audit(x),shared=x[:test.N.ns].tolist())
     start=time.monotonic()
     for j,st in enumerate(cfg["fit"]):
         control=Joint(cfg,st,rows,K)
-        mid=x[:control.pivot].copy()
         x=control.solve(x,st)
-        if st.get('fixed',False):assert np.array_equal(mid,x[:control.pivot])
-        log('MID_CHANGE',count=len(mid),drift=float(np.max(abs(mid-x[:control.pivot]))))
         file=out/f"pivot-{j}.npz"
         np.savez_compressed(file,x=x,rows=rows,K=K)
         log("PIVOT_END",stage=j,work=control.audit(x),check=test.audit(x),shared=x[:test.N.ns].tolist(),
