@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-common-rank-one-eisenstein-factor-for-every-rational-source**](results/R2119-a-common-rank-one-eisenstein-factor-for-every-rational-source.md) 已证明。p≡9 mod16 时，每个实际点和所有奇类数惰性 CM 迹在同一预先指定的素级二次扭因子上均非挠，该因子在系数域上秩恰一。每个这样的素级二进 Eisenstein 提升都出现，四次型至多漏一个。一般 p≡1 mod8 至多损失 v₂(p−1)−2 个行列式长度。
+
+有了统一非零系数，可比较同一秩一因子的局部比例。尚须证明非 CM 源与这些比例的整性、专化或高度不相容。 处理 p≡3 mod8 的四次型剩余重数，及任意真极点在全部大阶上的秩损失。
+
 [**R2119-harmonic-truncation-for-every-local-type-at-every-true-pole**](results/R2119-harmonic-truncation-for-every-local-type-at-every-true-pole.md) 已证明。每个真极点 ℓ，无论归一深度 H 大小，原有理点 Hecke 轨道在每一种局部型中至少含 ≫min(p,√(pH)) 个相异本征形式，故有理秩 ≫min(p²,p^{3/2}√H)。用全部尖点的初段独立、两组共轭赋值均值和长度随 Hecke 乘子变化的截断。
 
 大秩在主系列和超尖点各型都成立，但尚缺与其矛盾的有理点或系数约束；所有型各有部分投影不等同于每个指定因子均出现。 对比强制的每型秩与预先指定的有理秩一支撑，考察浅极点的首系数与高阶消失能否同时发生。
