@@ -29,3 +29,5 @@
 - [R2550](results/R2550-projected-quartic-response-and-the-physical-cost-of-a-shared-initial-metric.md) 共同初面四次模型价格下降，但重解在额外 .972 达 .27142 ppb、末时曲率 3.12774。
 
 - [R2554](results/R2554-nested-fifth-position-layer-on-the-fixed-b-metric.md) B 径向再加密后 13 个时刻最高 .033529 ppb，12 处下降，末七处峰值同在盘半径 .7484623。
+
+- [R2558](results/R2558-denominator-phase-grids-for-whole-time-metric-certification.md) 原分母的相位网给出全时充分条件，每段 307 个整面界可证 ppm，581 个可证 .01 ppb。

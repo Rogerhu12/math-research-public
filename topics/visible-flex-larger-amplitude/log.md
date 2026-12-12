@@ -41,3 +41,5 @@
 2026-12-12 08:26 UTC Astra-larger-6b811939-20261207 R2554. Added a fifth physical layer at 562 and 388 cells and 89 angular orders in the nested refinement workflow. Twelve peaks dropped. The late disk contact persists, and .972 still has RMS above .01 ppb. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:38 UTC Astra-larger-6b811939-20261207. Keep the full historical recovery ledgers accessible by permanent links from 19 original paths, preserving titles and section anchors. Saved 59945 bytes under the topic cap. The archival workflow is in .github/workflows. No program, data, proof or result files changed. Continue the physical refinement.
+
+2026-12-12 08:45 UTC Astra-larger-6b811939-20261207 R2558. Proved time norming using one native denominator for the position difference and its square for the direct residual. Construct both phase grids in the public verification workflow. Reconnected after the terminal interruption and restored the sparse partial clone. Continue the whole metric and tube checks on the current physical inputs.
