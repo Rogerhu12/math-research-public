@@ -14,29 +14,61 @@
     "directed_full_disk": {
       "family": "T18"
     },
-    "canonical_area_shape": {
-      "degree": 5,
-      "clock_indices": [
-        0,
-        6,
-        12,
-        18,
-        24,
-        30,
-        36
-      ],
-      "audit_clock": 12,
-      "meshes": [
-        [
-          48,
-          32
-        ],
-        [
-          96,
-          64
-        ]
-      ],
-      "derivative_budget": 0.0001
-    }
+    "diagnostic_cases": [
+      {
+        "name": "equal_area_full_cartesian",
+        "tasks": {
+          "true_cartesian_area_loads": {
+            "degree": 5,
+            "clocks": [
+              0,
+              6,
+              12,
+              18,
+              24,
+              30,
+              36
+            ],
+            "audit_clock": 12,
+            "meshes": [
+              [
+                24,
+                16,
+                3
+              ],
+              [
+                40,
+                28,
+                4
+              ]
+            ],
+            "derivative_budget": 0.0001
+          }
+        }
+      },
+      {
+        "name": "joint_54_complete_gram_energy",
+        "tasks": {
+          "joint_area_energy": {
+            "quadrant": 60,
+            "order": 17,
+            "parts": [
+              [
+                0,
+                18
+              ],
+              [
+                18,
+                36
+              ],
+              [
+                36,
+                54
+              ]
+            ]
+          }
+        }
+      }
+    ]
   }
 }
