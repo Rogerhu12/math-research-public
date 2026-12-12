@@ -367,3 +367,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.780.** [Sharp radius for the full distribution law and the local price of growing accuracy](results/R57-780.md). 固定例外集时，精确分裂递推允许的共同开盘半径恰为 exp(−∑ log p/(p−1)²)。在全单位盘解中每个固定分裂处仅有限项可达到随初始阶线性增长的精度。局部首项代价的两个区间都已证明。
 
 - **R57.781.** [Rigidity of compressed support and classification of the surviving sections](results/R57-781.md). 对奇分裂范数 N 的同源映射，若所有对应处支撑均缩入指定子群，且 Z 收敛半径超过显式 O(N⁻²) 界，非零整输入要求 N 整除 d，并恰为次数至多 d/N 的整多项式截面拉回。
+
+- **R57.782.** [A common denominator lower bound for compressed sums of finitely many integral rotations](results/R57-782.md). 对一侧仅有限个内旋转的有效组，另一侧允许无穷和。本侧高斯共同分母的模至少为辅助高斯整数模的固定正比例，常数由复均匀化确定，不依赖系数大小或项数。
