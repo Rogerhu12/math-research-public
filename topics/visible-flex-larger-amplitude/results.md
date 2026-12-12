@@ -79,3 +79,5 @@
 - [R2192](results/R2192-cartesian-position-corrections-across-the-true-waist-shoulder-seam-and-polar-disk-of-the-fixed-fine-sphere.md) 四时刻真实跨缝闭球五级位置加密，在半时和末时到 .541955、.710881 ppb，两早时末级均回升。
 
 - [R2351](results/R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md) 20,736 根全时覆盖。外法向约定下 K>0 严格负定，K=0 负半定且秩一；不依赖外室曲率积分达标。
+
+- [R2338](results/R2338-all-fixed-initial-metric-directions-near-the-actual-thick-movie.md) 上、中、下各室有半径 .06 的漏向帽。原初面固定，任意邻近可取一个物理中心实现全时所有连续应变的一阶增量，厚度和两位移有余量。

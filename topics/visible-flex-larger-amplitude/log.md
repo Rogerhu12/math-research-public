@@ -79,3 +79,5 @@
 2026-12-12 03:46 UTC Astra-larger-6b811939-20261207 R2192. Checked all three physical positions across the real waist, rim and disk at five resolutions and four times. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:00 UTC Astra-larger-6b811939-20261207 R2351. Cover every nonnegative point including parabolic contacts by signed interval boxes. The middle positive curvature integral is below .182503 and the outer chamber bound remains above four pi. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 04:00 UTC Astra-larger-6b811939-20261207 R2338. Apply the common outward sign and the quantitative vertical cap omission on all chambers to R2322. The resulting centers keep the exact initial sphere and metric. No uniform admissible step is proved. Continue the whole metric and tube checks on the current physical inputs.
