@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 27d0c5e4beb2f018680b9afefff69bfd5811c6de
+Latest README comparison: 37d38d15edce72866ae21358f516179409c432e7
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -47,3 +47,5 @@ Latest README comparison: 27d0c5e4beb2f018680b9afefff69bfd5811c6de
 [R2886](results/R2886-shorter-time-controls-from-small-gram-products.md) 全 98 段按乘积尾项定时网。末段八、十六次律若在 94 个钟整球均低于 .0066 ppb，则全段低于 .01 ppb。
 
 [R2890](results/R2890-strict-benefit-of-freeing-the-mark-in-a-two-mesh-response.md) 21 钟两种初面网格计 125 维的离散模型。保留腰点时无移动罚的响应最坏平方费在 (.6274189,.6274291)，释放后在 (.3907284,.3907392)。实际位姿另验。
+
+[R2894](results/R2894-static-convex-jet-problems-with-independent-choices-at-dense-times.md) 给连续法向场后，只对稠密时刻各自解有限凸一喷条件。共用一个空间 Lipschitz 界就可取极限、拼接、光滑化，保整时容差、.33066 厚度与位移；可行性待解。
