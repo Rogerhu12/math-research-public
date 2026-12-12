@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-remaining-binary-orbits-and-the-unique-possible-cm-field",
+  "summary": "完整二挠像为 S3、符号域 k 在 p 不分歧时，实偶 k 的全部 CM 及尖点有理闭轨道均反向不变。虚奇 k 只有 CM 域恰为 k 才能例外。该例外域中，导子被一个固定整数整除且 p 处标记与 CM 无迹方向的迹配对非零时，六个二挠标记恰两个反向不变、四个分开。给出其余阶的局部群检验。",
+  "gap": "单一 CM 域中有无限多个分开的闭轨道仍不保证原点的取值非平凡。尤其 k=K 时要限制原曲线的普通 Frobenius 域。",
+  "more": "在 k=K 时比较同一普通圆盘的全部 CM 提升，判定无限秩是否等价于带标记的 Frobenius 域条件。",
+  "msg": "determine the only possible CM field and the binary matching obstruction on residual branches"
+ }
+]
