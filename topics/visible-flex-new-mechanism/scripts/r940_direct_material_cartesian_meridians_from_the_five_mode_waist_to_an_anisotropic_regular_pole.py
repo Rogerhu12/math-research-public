@@ -14,6 +14,121 @@ from scipy.linalg import solve_triangular
 def log(tag,**kw):
     print(tag,json.dumps(kw),flush=True)
 
+import ctypes,subprocess,tempfile
+def build():
+    with tempfile.TemporaryDirectory() as folder:
+        target=str(Path(folder)/"transport.so")
+        source=r"""
+#include <array>
+#include <cmath>
+#include <vector>
+#include <algorithm>
+using V=std::array<double,6>;
+static inline V push(const V &z,double f,const V &y){
+    V t;
+    for(int i=0;i<6;i++)t[i]=z[i]+f*y[i];
+    return t;
+}
+static inline V f(const V &x,const double *s){
+    double h=s[0],l=s[1];
+    return {-h*x[2],-l*x[2],h*x[0]+l*x[1]+s[2],
+            -h*x[5]-x[2],-l*x[5],h*x[3]+l*x[4]+x[0]};
+}
+static inline V back(const V &x,const double *s,const V &b,double *g){
+    const double h=s[0],l=s[1];
+    g[0]+=x[0]*b[2]-x[2]*b[0]+x[3]*b[5]-x[5]*b[3];
+    g[1]+=x[1]*b[2]-x[2]*b[1]+x[4]*b[5]-x[5]*b[4];
+    g[2]+=b[2];
+    return {h*b[2]+b[5],l*b[2],-h*b[0]-l*b[1]-b[3],h*b[5],l*b[5],-h*b[3]-l*b[4]};
+}
+struct Step{
+    V a,b,c,d;
+    inline V apply(V z,const double *s,int stride,double dt){
+        a=z;
+        V k=f(a,s);
+        b=push(z,.5*dt,k);
+        V l=f(b,s+stride);
+        c=push(z,.5*dt,l);
+        V m=f(c,s+stride);
+        d=push(z,dt,m);
+        V n=f(d,s+2*stride);
+        for(int i=0;i<6;i++)z[i]+=dt/6.*(k[i]+n[i]+2*(l[i]+m[i]));
+        return z;
+    }
+    inline V reverse(V z,const double *s,int stride,double dt,double *g)const{
+        V r=z;
+        V j=back(d,s+2*stride,push({},dt/6.,z),g+2*stride);
+        r=push(r,1.,j);
+        j=back(c,s+stride,push(push({},dt/3.,z),dt,j),g+stride);
+        r=push(r,1.,j);
+        j=back(b,s+stride,push(push({},dt/3.,z),.5*dt,j),g+stride);
+        r=push(r,1.,j);
+        j=back(a,s,push(push({},dt/6.,z),.5*dt,j),g);
+        return push(r,1.,j);
+    }
+};
+extern "C" double trajectory(int n,int count,double H,const double *inp,double *grad,
+                             double *report,double end,double interior){
+    // n steps on each side, four values h,l,P,a at each half-step.
+    double loss=0.;
+    std::vector<Step> step(2*n);
+    std::vector<V> states(2*n);
+    for(int t=0;t<count;t++){
+        auto get=[&](int i,int j){return i?4*n-2*j:2*j;};
+        for(int i=0;i<2;i++){
+            V z{};
+            for(int j=0;j<n;j++){
+                int k=i*n+j;
+                z=step[k].apply(z,inp+4*get(i,j),i?-4:4,(i?-1.:1.)*H/(2*n));
+                states[k]=z;
+            }
+        }
+        V diff=push(states[n-1],-1.,states[2*n-1]);
+        for(int j=0;j<6;j++){
+            loss+=.5*end*diff[j]*diff[j];
+            report[j]=diff[j];
+        }
+        double maxerr=0.,maxnormal=0.;
+        for(int i=0;i<2;i++){
+            V adj=push({},i?-end:end,diff);
+            for(int j=n-1;j>=0;j--){
+                int k=i*n+j,ix=4*get(i,j+1);
+                double a=inp[ix+3];
+                const V &z=states[k];
+                const double x=z[3]/a,y=z[4]/a,w=z[5]/a;
+                const double A=x*x+y*y+w*w+2*x;
+                double mu=interior/(2*n);
+                loss+=.5*mu*(A*A+2*y*y);
+                const double da=mu*A;
+                const double dx=2*(x+1.)*da,dy=2*y*(da+mu),dw=2*w*da;
+                adj[3]+=dx/a;adj[4]+=dy/a;adj[5]+=dw/a;
+                grad[ix+3]-=(x*dx+y*dy+w*dw)/a;
+                maxerr=std::max(maxerr,.5*(std::abs(A)+std::sqrt(A*A+4*y*y)));
+                maxnormal=std::max(maxnormal,std::abs(w));
+                adj=step[k].reverse(adj,inp+4*get(i,j),i?-4:4,(i?-1.:1.)*H/(2*n),grad+4*get(i,j));
+            }
+        }
+        report[6]=maxerr;report[7]=maxnormal;
+        inp+=4*(4*n+1);grad+=4*(4*n+1);report+=8;
+    }
+    return loss;
+}
+"""
+        subprocess.run(["g++","-O3","-fPIC","-std=c++17","-shared","-o",target,"-x","c++","-"],
+            input=source.encode(),check=True)
+        lib=ctypes.CDLL(target)
+        ptr=np.ctypeslib.ndpointer(np.float64,flags="C_CONTIGUOUS")
+        f=lib.trajectory
+        f.argtypes=[ctypes.c_int,ctypes.c_int,ctypes.c_double,ptr,ptr,ptr,ctypes.c_double,ctypes.c_double]
+        f.restype=ctypes.c_double
+        return f
+transfer=build()
+
+def matrix(u,w,H,n):
+    P=lg.legvander(2*u-1,len(u)-1)
+    V=lg.legvander(np.linspace(-1.,1.,4*n+1),len(u)-1)
+    return V@((P.T*(w/H))*np.arange(1,2*len(u),2)[:,None])
+
 def basis(x,n,i,j,length):
     s=2*x-1
     P=lg.legvander(s,n-1)
@@ -54,7 +169,7 @@ class Shell:
         self.cfg=cfg
         H=self.H=cfg["H"];C=self.C=cfg["C"];K=self.K=cfg["K"]
         d,e,m=stage["size"];self.d=d;self.e=e;self.m=m
-        r=2*d+e+17+extra
+        r=3*d+2*e+23+extra
         f=self.f=cfg["frames"]
         t,self.B=interp(f,stage["split"] if not extra else cfg["audit"])
         self.t=t
@@ -96,6 +211,30 @@ class Shell:
         self.Hp1=self.Z[1,:,0,None]*self.sin[:,None,:]
         self.D1=self.Z[0,:,0,None]*(self.cos*self.mu[:,None])[:,None,:]
 
+        self.nsteps=cfg["steps"]*(2 if extra else 1)
+        self.sample=matrix(u,w,self.H,self.nsteps)
+        self.audit=extra
+    def carry(self,h,L,P,a,end,interior,audit):
+        q=self.sample
+        nt,nr,m=h.shape
+        A=q@a
+        def space(D):return (q@D).transpose(0,2,1)
+        field=np.stack([space(h),space(L),space(P),np.broadcast_to(A.T,(nt,m,len(q)))],axis=-1)
+        field=np.ascontiguousarray(field)
+        g=np.zeros_like(field)
+        out=np.zeros((nt,m,8))
+        count=nt*m
+        value=transfer(self.nsteps,count,self.H,field,g,out,end/count,interior/count)
+        if audit:
+            def peak(r):
+                i,j=np.unravel_index(r.argmax(),r.shape)
+                return [float(r[i,j]),float(self.t[i]),float(self.phi[j])]
+            return dict(spin=peak(np.linalg.norm(out[:,:,:3],axis=2)),
+                        shift=peak(np.linalg.norm(out[:,:,3:6],axis=2)),
+                        metric=peak(out[:,:,6]),normal=peak(out[:,:,7]))
+        def pull(j):return q.T@np.ascontiguousarray(g[:,:,:,j].transpose(0,2,1))
+        return value,pull(0),pull(1),pull(2),q.T@g[:,:,:,3].sum(axis=0).T
+
     def unpack(self,x):
         b=np.r_[x[self.nd:self.nd+self.f-1],0.]
         c=np.zeros(self.mask.shape)
@@ -115,7 +254,7 @@ class Shell:
             a=data["c"]
             b[:]=data["b"]
             assert a.shape[1]<=c.shape[1]
-            y[:len(data["y"]),0]=data["y"]
+            y[:len(data["y"]),:data["y"].shape[1]]=data["y"]
             c[:,:a.shape[1],:a.shape[2]]=a
         else:b[:]=np.linspace(.47,0.,self.f)
         return self.pack(y,b,c)
@@ -190,14 +329,14 @@ class Shell:
             j=np.arange(1,q.shape[1])*2;ang=(v+1)*np.pi/4
             theta=ang+(q[0,1:]/j)@np.sin(np.outer(j,ang))
             gap=self.C*np.pi/4*(w0@(np.sin(theta)-np.cos(theta)))
-            return dict(E=key(absE),P=key(a*absE),rms=float(np.sqrt(np.mean(self.w@(E*E))/self.H)),
+            return dict(carry=self.carry(h,L,E*a,a,1.,1.,True),E=key(absE),P=key(a*absE),rms=float(np.sqrt(np.mean(self.w@(E*E))/self.H)),
                 focus=key(R*(np.abs(mid)+rad)),mass=float(np.max(I[:,-1])),
                 mean_abs=float(np.mean(I[:,-1])),a=float(np.min(a/self.base[0,:,None])),
                 pole=float(np.max(Lt+np.abs(bt))),turn=float(np.max(np.abs(self.q-rim@self.extract))),
                 tail=float(np.max(np.abs(drim))),minimum=float(self.C*np.min(rim)),gap=float(gap),
                 min_k=float(K.min()),max_l=float(L.max()),area=float(4*np.pi*self.C*(self.w@a@self.extract[:,0])))
 
-        price,exc,mix,damp,edge=pars
+        price,exc,mix,damp,edge,gs,end,interior=pars
         measure=self.w[None,:,None]/(self.H*len(T)*len(self.phi))
         weight=mix+(1.-mix)*a*a
         value=0.
@@ -205,14 +344,15 @@ class Shell:
             nonlocal value
             value+=np.sum(y*y*w*(.5+.25*r*y*y))
             return w*y*(1.+r*y*y)
-        g=charge(E,measure*weight,exc)
+        value,fh,fl,fp,fa=self.carry(h,L,E*a,a,end,interior,False)
+        g=charge(E,gs*measure*weight,exc)+fp*a
         up=charge(np.maximum(R*(mid+rad)-.966,0.),measure*price)
         dn=charge(np.maximum(R*(-mid+rad)-.966,0.),measure*price)
         u0=.5*R*(up-dn);u1=R*(up+dn)/rad
         gk=L*g+u0+.5*u1*dif
-        gl=K*g+u0-.5*u1*dif
-        gh=D*(-2*g+u1)
-        ga=np.sum(measure*(1.-mix)*a*E*E*(1.+.5*exc*E*E)-g*a2/(a*a)-gk*K/a,axis=0)
+        gl=K*g+u0-.5*u1*dif+fl
+        gh=D*(-2*g+u1)+fh
+        ga=fa+np.sum(fp*E+gs*measure*(1.-mix)*a*E*E*(1.+.5*exc*E*E)-g*a2/(a*a)-gk*K/a,axis=0)
         gj=np.sum(g,axis=0)/a
         gy=self.W.T@(gk/a)-w*charge(drim,edge/drim.size)[:,None,:]
         def contract(dy,v):
