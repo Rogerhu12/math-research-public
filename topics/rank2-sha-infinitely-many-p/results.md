@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2558（The order of both usual primary groups from one finite Heegner reading and rank-one twists of bounded primary order）**。任一好分裂 $p>3$，深 $k$ 真单导子读数阶至少 $p^e$ 则 $\ell\mathrm{Sel}_{p^b}(E/F)\le3b+2(k-e)$（$b\ge k$），正负两曲线通常主群阶积至多 $p^{2(k-e)}$，负扭解析秩一且整个 Sha 有限。已证有限组共用 $q,\lambda$，每个研究素数有 $\gg\sqrt X/\log X$ 个私有分歧标记的此类扭曲。[完整证明](results/R2558-the-order-of-both-usual-primary-groups-from-one-finite-heegner-reading-and-rank-one-twists-of-bounded-primary-order.md)。
+
 - **R2557（The two cyclic factors of the integral orbit modulo squared rotations and the exact untwisted remainder）**。用 $8N+1$ 枚整算子给平方旋转商和原截面的整轨道。分裂 $p$ 上该轨道精确分为两循环项，长度 $(e_p(N)-t_p)_+$ 与 $\mathbf1_{p\equiv1\bmod12,\ h_{(p-1)/2}\ {\rm unit}}\sum_{j\ {\rm odd},\,j(p-1)\le2N}(1+v_p j)$。后一项无截断损失，其整体对数至少 $(1/32+o(1))N\log N$。扣去此项恢复全体分裂原群，非循环支撑读同时非零。[完整证明](results/R2557-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md)。
 
 - **R2556（One ideal in a field of degree twice the totient constructs every ordinary two-place singular value）**。普通 $n=p^e$ 的度 $2\varphi(n)$ 一侧除点域中，惰性 $\ell$ 单个二次素理想的 $\bar\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\{p,\ell\}$ 支撑且在 $\ell$ 本原。群阶 $np^{b_n}|\Sha[n]|$，须将增长率压至三以下。[完整证明](results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md)。
