@@ -101,6 +101,8 @@ jobs:
           start="          cat > cycles.py <<'CYCLEFIT'\n"
           assert src.count(start)==1
           body=src.split(start,1)[1].split('\n          CYCLEFIT\n',1)[0]
+          assert body.count('tree.query_ball_point(x,rad*')==1
+          body=body.replace('tree.query_ball_point(x,rad*','tree.query_ball_point(x[i],rad*')
           Path('cycles.py').write_text(dedent(body)+'\n')
           CYCLES
       - name: Adjust real neighboring gradients and measure the curvature price and held metric
