@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2642：All nonidentity shifts in arbitrarily large cubic radical extensions vanish for one fixed rank-at-least-two Fermat curve
-
-固定秩至少二 Fermat 曲线和独立三次方向。每个 $t$ 的正上密度 $p$，$C_6(p)\times C_3^t$ 所有非平凡扭解析秩零、全 $\mathrm{Sel}_3$ 及 $K$ 上研究主 Selmer 零。以双向三次符号编程下降矩阵。固定无限三次塔点群不增，$\ell\ne3$ 的通常可除部分来自底层。[完整证明](results/R2642-all-nonidentity-shifts-in-arbitrarily-large-cubic-radical-extensions-vanish-for-one-fixed-rank-at-least-two-fermat-curve.md)。
-
 ### R2643：The totally positive cyclotomic integer of the cubed conductor and three integral correlation moments deciding first wild nonvanishing
 
 $x=-J^2 c_\eta c_{\eta^{-1}}/p^3$ 为全正实圆分整数，唯一 $p$ 素整数赋值 $2\lambda_p$，第一层消失等价于 $(2-\zeta_p-\zeta_p^{-1})^2\mid x$。真有理相关 $z_j$ 同一模 $p$ 行内差全被 $p^3$ 除。所得整坐标前三个二项式矩中有非零模 $p$ 恰判原第一层非零。[完整证明](results/R2643-the-totally-positive-cyclotomic-integer-of-the-cubed-conductor-and-three-integral-correlation-moments-deciding-first-wild-nonvanishing.md)。
+
+### R2644：A nonzero anticyclotomic height of two independent rational CM points in every large ordinary characteristic
+
+旧稿已有原反圆混合高度非零。这里以明确 Ribet 对数吸收单位根连接修正，证明 $H_{\rm ac}(P,JQ)$ 不在代数点通常阿贝尔对数、代数乘法对数和常数的代数线性包。[完整证明](results/R2644-a-nonzero-anticyclotomic-height-of-two-independent-rational-cm-points-in-every-large-ordinary-characteristic.md)。
