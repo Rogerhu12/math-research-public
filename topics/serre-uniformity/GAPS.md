@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-entire-complementary-bracket-span-and-one-odd-period-functional**](results/R2119-the-entire-complementary-bracket-span-and-one-odd-period-functional.md) 已证明。互补一阶括号张成整个权 p+3 尖点空间，等价于权 p−1 的单个 Bernoulli 偶周期向量循环生成，也等价于每个奇周期特征向量有指定线性泛函非零。给出逐特征系判据，不假设模 p 半单。
+
+周期泛函的消失仍可能发生在个别特征系上。该等价关系只刻画括号所见方向，不能把其核直接当成全部 CM 迹核。
+
 [**R2119-the-regular-principal-spectrum-has-constant-bad-height**](results/R2119-the-regular-principal-spectrum-has-constant-bad-height.md) 已证明。对原曲线所有正则主系支撑的迹零 Hecke 方向，完整坏高度在半稳定图上恒定。于是新 CM 族提供 ≫p(log p)²/loglog p 个代数独立、坏项精确为零的二次 Chabauty 方程。
 
 正则主系无需确定有理点落在哪个坏分量，但也不能从这些方向区分各分量。须控制辅助处共同根或者引入环面谱。
