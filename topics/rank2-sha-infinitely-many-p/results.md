@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2568（Finite logarithmic derivative tests preserve arbitrary abelian splitting in the rectangular CM construction）**。任固定有限阿贝尔 $L/K$ 和个数 $s$，对正密度普通 $p$ 及任 $k\ge1$ 有 $s$ 个相异 $q$ 同时全裂 $L,E[p^k]$，保持 R2564 的全部界。用商椭圆曲线上的自同构及 Noetherian 性给任一非恒定亚纯函数的有限个倍乘比例检验。[完整证明](results/R2568-finite-logarithmic-derivative-tests-preserve-arbitrary-abelian-splitting-in-the-rectangular-cm-construction.md)。
+
 - **R2567（Uncalibrated division at two distinct fixed supersingular primes recovers the original success set almost surely）**。两个固定不同外惯性素的 Frobenius 唯一除点作差得真全局扭点。对 Haar 几乎每一固定第二标记，同时恢复所有成功素数。$b$ 个独立标记全部源逐项精确概率为成功素数上 $(1-p^{-2b})(1-p^{1-2b})$ 的乘积。未校准点阶联合平均密度 $p^{-j-v_pc(p)}(1-p^{-2})/(1-p^{-3})^2$。[完整证明](results/R2567-uncalibrated-division-at-two-distinct-fixed-supersingular-primes-recovers-the-original-success-set-almost-surely.md)。
 
 - **R2566（Residual primitivity of the complete ordinary Heegner system and the minimum support through a prescribed short conductor）**。$E_{17}$ 在所有充分大且分裂于 $F,\mathbf Q(i)$ 的 $p$，得积分 BDP 主猜想和完整 Heegner Kolyvagin 族模 $p$ 本原性，可预设辅助深度和有限排除。反号扭曲解析秩一时，令 $s=\dim\Sha(\mathbf Q)[p]$，最小残余非零支撑为 $1+s$，相应原导数给有理通常 Selmer 基。可从任一两侧点行本原的短 $q$ 再添 $s$ 处给 $q$ 严格核的基。[完整证明](results/R2566-residual-primitivity-of-the-complete-ordinary-heegner-system-and-the-minimum-support-through-a-prescribed-short-conductor.md)。
