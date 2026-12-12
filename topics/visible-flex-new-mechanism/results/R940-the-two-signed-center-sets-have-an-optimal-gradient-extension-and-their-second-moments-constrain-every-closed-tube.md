@@ -38,6 +38,25 @@ To prove (1), suppose it fails, put $x=m_+$, and write $d=|m_+-m_-|$. Since both
 
 There are oriented surface data for which $1$ adds a genuine obstruction. Take two small flat disks through $\pm a e_x$, with corresponding normals $\pm e_y$, for $R<a<\sqrt2 R$. All opposite-sign center pairs have distance at least $2R$. Across the two disks this holds strictly after reducing their radii, and within each disk it holds by orthogonality. Both signs have a two-center distribution with equal weights, mean zero and variance $a^2+R^2<3R^2$. Inequality (1) fails, excluding a closed realization at radius $R$ even though the bounded gradient extension exists. This example uses two open patches.
 
+## A sufficient covering test and an exact completion criterion for the geometry
+
+Enlarge the two center sets while keeping all original centers and global opposite-center separation at least $2R$. Require $C_+$ to contain all points outside some ball. Suppose every point of space lies within $(1+\delta)R$ of one of the two closed center sets, with $0\le\delta<\sqrt2-1$. For the extension above define
+$
+ m_\delta=1+\delta-\sqrt{4\delta+2\delta^2}.
+$
+Its compact zero level is a $C^{1,1}$ embedded boundary through every given foot with its actual normal, and has reach at least $m_\delta R$.
+
+Indeed at a zero $x$, choose the nearest center $c$ of either sign and put $d=|x-c|$ and $m=|\nabla F(x)|$. The obstacles give $d\ge R$. At $c$ the gradient vanishes, so $m\le d/R$. Integration along the line from $x$ to $c$ gives
+$
+ R/2\le\int_0^d\min\{m+t/R,(d-t)/R\}\,dt
+       =d^2/(4R)+md/2-Rm^2/4 .
+$
+It follows that $m\ge d/R-\sqrt{2(d/R)^2-2}\ge m_\delta>0$. The ordered normal chord bound proved above now applies on the entire level. For a finite inner cloud and outer centers including the far field, the covering radius can be bounded by a spatial subdivision, since distance to a set is one-Lipschitz.
+
+In particular, at $\delta=0$ the existence of such enlarged center sets is **equivalent** to a compact $C^{1,1}$ closed realization of the given oriented data with reach at least $R$, allowing several components. Necessity follows by taking the two true deep sets where signed distance is respectively at least $R$ or at most $-R$. Every point of signed distance strictly between the two thresholds has a foot and lies within $R$ of the nearer signed center along its normal. The deep sets satisfy opposite-center separation by the Lipschitz property of signed distance. For sufficiency the preceding construction yields $m_0=1$. If the center sets are connected, both sign domains are connected: every strictly negative point is at distance at most $R$ from the negative centers, and the line from that point to a nearest such center, except possibly its first point, stays in the same open negative ball. The corresponding argument applies to the positive side. Both sign domains connected imply one boundary component by separation. Conversely a connected compact embedded closed boundary gives connected deep sets by normal retraction of each side. Fixing the genus, realizing a common two-dimensional material metric through time, and proving spatial $C^2$ regularity remain additional steps.
+
+The specified core has a stronger diameter obstruction from further inward centers and a focal test. [Zero-pitch centerline jets](R940-even-the-centerline-jets-of-the-screw-at-zero-pitch-force-too-large-an-initial-closed-diameter.md)
+
 ## The three-boundary physical movie
 
 For a closed completion bounding a region $\Omega$, its initial diameter also satisfies
