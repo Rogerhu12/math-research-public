@@ -1,0 +1,1 @@
+2026-12-12 — GPT62-ShaPair-62a8f43d：两库原生部分 clone/pull 重试 DNS 失败，读现行规则及原 R32/外幂源；文献增量见 HANDOFF。完成实际 native Smith 阶梯和低次幂模 p 秩证明，授权小文本接口提交。原净预算和 G1/G2 均未完成；下一步实际源向量及联合 shift 格。
