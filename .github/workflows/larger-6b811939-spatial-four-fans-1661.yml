@@ -102,7 +102,7 @@ jobs:
               return '\n'.join(lines[n.lineno-1:next(v.end_lineno for v in n.body if getattr(v,'name','')=='real')])
           Path('bmodel.py').write_text('import numpy as np\nfrom scipy.sparse import csr_matrix\nfrom scipy.interpolate import BSpline\n'+'\n'.join(source(k) for k in ('spline','geom_knots','rawbasis','Band'))+'\n')
           BMODEL
-      - name: Solve the full squared-stretch minimax and characterize the signed axial and latitude means
+      - name: Solve exact one-dimensional ambient squared stretches on the two physical B spheres
         env:
           PART: ${{ matrix.part }}
         run: |
@@ -119,7 +119,7 @@ jobs:
           Path('projection.py').write_text(textwrap.dedent(code)+'\n')
           READ_SOURCE
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > affine.py <<'AFFINE'
+          cat > axis_functions.py <<'AXES'
           """Three exact squared ambient stretches on the genuine native B slices."""
           from pathlib import Path
           import hashlib,json,sys
@@ -155,14 +155,6 @@ jobs:
               a,b,d=z[...,0,0],z[...,0,1],z[...,1,1];mean=(a+d)/2;scale=np.hypot((a-d)/2,b)
               return mean-scale,mean+scale
           
-          def training(part,t):
-              bank=[];tag=[]
-              for side,r,q,f,R,B,B0,measure,density,dq in blocks(part,t,0):
-                  bank.append((R.reshape(-1,2,2),B.reshape(-1,2,3)))
-                  ids=np.stack(np.meshgrid(r,q,indexing='ij'),axis=-1).reshape(-1,2)
-                  tag.append(np.c_[np.full(len(ids),side),ids])
-              return np.concatenate([z[0] for z in bank]),np.concatenate([z[1] for z in bank]),np.concatenate(tag)
-          
           def minimax(R,B,tag):
               lo,hi=eig(R);l,h=lo.min(),hi.max();iso=-(h+l)/(2+(h+l)*1.e-9)
               # Every finite-grid directional inequality is exactly linear in the three squared stretches.
@@ -187,65 +179,138 @@ jobs:
               dual=[[float(weights[k]),tag[sites[k][0]].tolist(),sites[k][1],sites[k][2]] for k in np.flatnonzero(weights>1.e-10)]
               return {'raw':np.zeros(3),'uniform':np.repeat(iso,3),'least_squares':ls,'minimax':coef},history,dual
           
-          def audit(part,t,scales,which):
-              report={k:dict(peak=0.,where=None,pos=[-100.,None],neg=[100.,None],n=0,fro=0.,ws=0.,wfro=0.,curvature=0.,Kwhere=None,
-                             axes_n=np.zeros(3),axes_d=np.zeros(3),ring_signed=[0.,None],ring_axes=[[0.,None] for i in range(3)],near_31=None,mixed_quarter=[0.,None]) for k in scales}
-              for side,r,q,f,R,B,B0,measure,density,dq in blocks(part,t,which):
-                  for name,c in scales.items():
-                      zz=scaled(R,B,c);z=report[name];lo,hi=eig(zz)
-                      for sign,val in ((-1.,-lo),(1.,hi)):
-                          i,j=np.unravel_index(val.argmax(),val.shape);v=float(val[i,j]);where=[side,float(r[i]),float(q[j])]
-                          if v>z['peak']:z['peak']=v;z['where']=[*where,int(sign)]
-                          if sign>0 and v>z['pos'][0]:z['pos']=[v,where]
-                          if sign<0 and -v<z['neg'][0]:z['neg']=[-v,where]
-                      f2=(zz*zz).sum(axis=(-2,-1));z['n']+=int(f2.size);z['fro']+=float(f2.sum());z['ws']+=float(measure.sum());z['wfro']+=float((f2*measure).sum())
-                      num=np.einsum('rqik,rqij,rqjk->rqk',B0,zz,B0);den=(B0**2).sum(axis=-2)
-                      z['axes_n']+=(num*measure[:,:,None]).sum(axis=(0,1));z['axes_d']+=(den*measure[:,:,None]).sum(axis=(0,1))
-                      w=density*dq[None,:];norm=w.sum(axis=1)
-                      # Area-weighted angular mean. Full-circle signed mixed entries cancel exactly by the mirrors.
-                      rav=(zz*w[:,:,None,None]).sum(axis=1)/norm[:,None,None]
-                      score=np.max(abs(rav[:,[0,1],[0,1]]),axis=1);i=score.argmax()
-                      if score[i]>z['ring_signed'][0]:z['ring_signed']=[float(score[i]),[side,float(r[i]),float(rav[i,0,0]),float(rav[i,1,1])]]
-                      i=abs(rav[:,0,1]).argmax()
-                      if abs(rav[i,0,1])>z['mixed_quarter'][0]:z['mixed_quarter']=[float(abs(rav[i,0,1])),[side,float(r[i]),float(rav[i,0,1])]]
-                      an=(num*w[:,:,None]).sum(axis=1);ad=(den*w[:,:,None]).sum(axis=1)
-                      for k in range(3):
-                          usable=ad[:,k]>1.e-8*norm
-                          if usable.any():
-                              quot=np.where(usable,an[:,k]/np.maximum(ad[:,k],1.e-300),0.);i=abs(quot).argmax()
-                              if abs(quot[i])>z['ring_axes'][k][0]:z['ring_axes'][k]=[float(abs(quot[i])),[side,float(r[i]),float(quot[i]),float(ad[i,k]/norm[i])]]
-                      if side==0:
-                          i=np.argmin(abs(r-1.9674694686737697));v=abs(r[i]-1.9674694686737697)
-                          if z['near_31'] is None or v<z['near_31'][0]:
-                              z['near_31']=[float(v),float(r[i]),rav[i,[0,1],[0,1]].tolist(),float(rav[i,0,1]),(an[i]/ad[i]).tolist(),float(max(-lo[i].min(),hi[i].max()))]
-                      # Actual principal curvatures measured from the rescaled physical two-jet.
-                      g=f*np.sqrt(1.+1.e-9*c);u=g[:,:,1:3];gr=u@tr(u);W=np.linalg.inv(np.linalg.cholesky(gr))
-                      normal=np.cross(u[:,:,0],u[:,:,1]);normal/=np.linalg.norm(normal,axis=-1)[...,None]
-                      h=np.einsum('...jk,...k->...j',g[:,:,3:],normal)[:,:,[0,1,1,2]].reshape(gr.shape)
-                      l,h=eig(W@h@tr(W));K=np.maximum(abs(l),abs(h));i,j=np.unravel_index(K.argmax(),K.shape)
-                      if K[i,j]>z['curvature']:z['curvature']=float(K[i,j]);z['Kwhere']=[side,float(r[i]),float(q[j])]
-              for name,z in report.items():
-                  z['rms']=float(np.sqrt(z.pop('fro')/z['n']));z['area_rms']=float(np.sqrt(z.pop('wfro')/z.pop('ws')))
-                  z['axis_signed_mean']=(z.pop('axes_n')/z.pop('axes_d')).tolist()
-                  print('B_ACTUAL_AFFINE_GLOBAL_PRICE',part,which,name,z['peak'],z['rms'],z['where'],z['pos'],z['neg'],z['curvature'],flush=True)
-                  print('B_ACTUAL_AXIAL_RING_MEANS',part,which,name,z['axis_signed_mean'],z['ring_signed'],z['ring_axes'],z['near_31'],flush=True)
-              return report
+          
+          from scipy.interpolate import BSpline
+          from scipy.sparse import csr_matrix,hstack
+          
+          def bank(part,t):
+              rr=[];tt=[];xx=[];labels=[]
+              for sd,r,q,f,R,B,B0,mu,ar,w in blocks(part,t,0):
+                  rr.append(R.reshape(-1,2,2));tt.append(B.reshape(-1,2,3));xx.append(f[:,:,0].reshape(-1,3))
+                  loc=np.stack(np.meshgrid(r,q,indexing='ij'),axis=-1).reshape(-1,2)
+                  labels.append(np.c_[np.full(len(loc),sd),loc])
+              return [np.concatenate(j) for j in (rr,tt,xx,labels)]
+          
+          def basis(kn,x):
+              v=np.minimum(abs(x),kn[-1]);A=csr_matrix(BSpline.design_matrix(v.ravel(),np.r_[[0.]*3,kn,[kn[-1]]*3],3))
+              return hstack((A[:,0]+A[:,1],A[:,2:-2],A[:,-2]+A[:,-1]),format='csr')
+          def rawpoly(cut,C):
+              return BSpline(np.r_[[0.]*3,cut,[cut[-1]]*3],np.r_[C[0],C,C[-1]],3)
+          def knots(x,n):
+              ys=[0.]
+              for y in np.quantile(abs(x),np.linspace(0.,1.,n)[1:-1]):
+                  if y>ys[-1]+.001:ys.append(float(y))
+              ys.append(float(max(abs(x))*1.008+.002));return np.array(ys)
+          def prep(cut,X):
+              mats=[basis(k,X[:,i]) for i,k in enumerate(cut)];off=np.cumsum([0]+[a.shape[1] for a in mats])
+              return mats,off
+          
+          def measure(R,B,c):
+              return R+np.einsum('pik,pk,pjk->pij',B,c,B)
+          
+          def solve(R,B,X,tag,nk):
+              cut=[knots(X[:,i],nk) for i in range(3)]
+              mats,off=prep(cut,X);nc=off[-1];co=np.zeros(nc);active=[];rhs=[];witness=[];log=[]
+              # Keep both signs in each group of material nodes to avoid reducing all cuts to one meridian.
+              groups=np.array_split(np.arange(len(R)),54)
+              cost0=float(np.max(abs(np.linalg.eigvalsh(R))));best=(cost0,co.copy())
+              for it in range(60):
+                  vals=np.stack([m@co[l:r] for m,l,r in zip(mats,off[:-1],off[1:])],axis=1)
+                  z=measure(R,B,vals);lo,hi=eig(z);loss=max(float(-lo.min()),float(hi.max()))
+                  if loss<best[0]+1.e-11:best=loss,co.copy()
+                  for sg,v in ((-1.,-lo),(1.,hi)):
+                      big=np.argpartition(v,-24)[-24:]
+                      ids=np.unique(np.r_[big,*[g[np.argmax(v[g])] for g in groups]])
+                      ev,U=np.linalg.eigh(z[ids]);u=U[:,:,0 if sg<0 else 1];gains=sg*np.einsum('pi,pik->pk',u,B[ids])**2
+                      A=hstack([m[ids].multiply(gains[:,i,None]) for i,m in enumerate(mats)],format='csr')
+                      active.append(hstack((A,-np.ones((len(ids),1))),format='csr'))
+                      rhs.append(-sg*np.einsum('pi,pij,pj->p',u,R[ids],u));witness.extend((int(j),sg,w.tolist()) for j,w in zip(ids,u))
+                  from scipy.sparse import vstack
+                  M=vstack(active,format='csr');V=np.concatenate(rhs)
+                  fit=linprog(np.r_[np.zeros(nc),1.],A_ub=M,b_ub=V,bounds=[(-5.,5.)]*nc+[(0,None)],method='highs',
+                              options={'dual_feasibility_tolerance':1.e-9,'primal_feasibility_tolerance':1.e-9})
+                  if not fit.success:raise RuntimeError(fit.message)
+                  log.append([loss,float(fit.fun),float(abs(co).max()),M.shape[0]])
+                  if best[0]-fit.fun<1.e-7:break
+                  co=fit.x[:-1]
+              dual=-fit.ineqlin.marginals
+              wit=[[float(dual[i]),tag[witness[i][0]].tolist(),witness[i][1],witness[i][2]] for i in np.flatnonzero(dual>1.e-8)]
+              return [list(zip(cut,[best[1][a:b] for a,b in zip(off[:-1],off[1:])])),log,wit]
+          
+          def coordinates(state,x):
+              k,cc=state;F=rawpoly(k,cc);ab=abs(x);v=np.minimum(ab,k[-1])
+              b=F(v);d=F(v,nu=1)*np.sign(x)*(ab<=k[-1])
+              return b,d
+          def map_coordinate(state,x):
+              k,cc=state;F=rawpoly(k,cc);nodes,weights=np.polynomial.legendre.leggauss(8)
+              def piece(left,right):
+                  l=np.asarray(left);r=np.asarray(right);q=(l[...,None]+r[...,None])*.5+(r-l)[...,None]*nodes*.5
+                  b=1.e-9*F(q)
+                  return (r-l)*.5*np.sum(b/(1+np.sqrt(1+b))*weights,axis=-1)
+              pre=np.r_[0.,np.cumsum(piece(k[:-1],k[1:]))];v=np.abs(x);j=np.minimum(np.searchsorted(k,v,side='right')-1,len(k)-2);tc=np.minimum(v,k[-1]);extra=np.maximum(v-k[-1],0.)
+              b=1.e-9*F(k[-1]);return x+np.sign(x)*(pre[j]+piece(k[j],tc)+extra*b/(1+np.sqrt(1+b)))
+          
+          def audit(part,t,models,level):
+              row={k:dict(peak=0.,at=None,fro=0.,n=0,area=0.,wf=0.,K=0.,k_at=None,L=0.,axes_n=np.zeros(3),axes_d=np.zeros(3),near=None,ring=0.,r_at=None) for k in models}
+              for sd,r,q,f,R,B,B0,mu,dens,dq in blocks(part,t,level):
+                  X=f[:,:,0];u=f[:,:,1:3]
+                  for name,model in models.items():
+                      z=row[name]
+                      if isinstance(model,np.ndarray):
+                          bs=np.broadcast_to(model,X.shape);slope=bs*0
+                      else:
+                          ws=[coordinates(m,X[:,:,i]) for i,m in enumerate(model)]
+                          bs=np.stack([v[0] for v in ws],axis=-1);slope=np.stack([v[1] for v in ws],axis=-1)
+                      zz=R+np.einsum('rqik,rqk,rqjk->rqij',B,bs,B)
+                      lo,hi=eig(zz);peak=np.maximum(-lo,hi);frob=(zz*zz).sum(axis=(-2,-1));i,j=np.unravel_index(peak.argmax(),peak.shape)
+                      if peak[i,j]>z['peak']:z['peak']=float(peak[i,j]);z['at']=[sd,float(r[i]),float(q[j]),float(lo[i,j]),float(hi[i,j])]
+                      z['n']+=int(frob.size);z['fro']+=float(frob.sum());z['area']+=float(mu.sum());z['wf']+=float((mu*frob).sum())
+                      an=np.einsum('rqik,rqij,rqjk->rqk',B0,zz,B0);ad=(B0*B0).sum(axis=-2)
+                      z['axes_n']+=(an*mu[:,:,None]).sum(axis=(0,1));z['axes_d']+=(ad*mu[:,:,None]).sum(axis=(0,1))
+                      w=dens*dq;mn=np.einsum('rq,rqij->rij',w,zz)/w.sum(axis=1)[:,None,None]
+                      size=np.max(abs(mn[:,[0,1],[0,1]]),axis=1);i=size.argmax()
+                      if size[i]>z['ring']:z['ring']=float(size[i]);z['r_at']=[sd,float(r[i]),float(mn[i,0,0]),float(mn[i,1,1])]
+                      if sd==0:
+                          i=abs(r-1.9674694686737697).argmin();d=float(abs(r[i]-1.9674694686737697))
+                          if z['near'] is None or d<z['near'][0]:z['near']=[d,float(r[i]),mn[i,[0,1],[0,1]].tolist(),((an[i]*w[i,:,None]).sum(0)/(ad[i]*w[i,:,None]).sum(0)).tolist(),float(peak[i].max())]
+                      scale=np.sqrt(1+1.e-9*bs);second=.5e-9*slope/scale;g=u*scale[:,:,None,:]
+                      nr=np.cross(g[:,:,0],g[:,:,1]);nr/=np.linalg.norm(nr,axis=-1)[...,None];W=np.linalg.inv(np.linalg.cholesky(g@tr(g)))
+                      U,Q=np.moveaxis(u,2,0);hess=f[:,:,3:]*scale[:,:,None,:]+second[:,:,None,:]*np.stack((U*U,U*Q,Q*Q),axis=2)
+                      II=np.einsum('...ji,...i->...j',hess,nr)[:,:,[0,1,1,2]].reshape(W.shape)
+                      kl,kh=eig(W@II@tr(W));K=np.maximum(-kl,kh);i,j=np.unravel_index(K.argmax(),K.shape)
+                      if K[i,j]>z['K']:z['K']=float(K[i,j]);z['k_at']=[sd,float(r[i]),float(q[j])]
+              for name,z in row.items():
+                  z['rms']=float(np.sqrt(z.pop('fro')/z['n']));z['area_rms']=float(np.sqrt(z.pop('wf')/z.pop('area')))
+                  z['axes']=(z.pop('axes_n')/z.pop('axes_d')).tolist()
+                  m=models[name]
+                  if not isinstance(m,np.ndarray):
+                      z['ambient_second_bound']=max(float(np.max(abs(rawpoly(k,c).derivative().c))) for k,c in m)*(.5e-9/np.sqrt(1-5.e-9))
+                  print('AXIS_FUNCTIONS_HELD',part,level,name,z['peak'],z['rms'],z['K'],z['at'],z['axes'],z['r_at'],z.get('ambient_second_bound',0.),flush=True)
+              return row
           
           def run(part):
-              ts,inputs=P.load_B(part);t=ts[0];R,B,tags=training(part,t);sc,log,dual=minimax(R,B,tags);del R,B,tags
-              out=[audit(part,t,sc,k) for k in (1,2)]
-              c=sc['minimax'];stretch=np.sqrt(1.+1.e-9*c);ends=[];q=2*np.pi*np.arange(96)/96
-              for side in (0,1):
-                  r=np.linspace(0.,float(P.S.geom.R if side else P.S.X),65 if side else 81)
-                  f,f0=P.mixed_geom(r,q,t,bool(side));ends.append(f[:,:,0]*stretch)
-              mesh=P.obj_mesh(Path('true-global-affine-%d.obj.gz'%part),*ends)
-              p=Path('true-global-affine-%d.json'%part);p.write_text(json.dumps(dict(t=t,inputs=inputs,scale2_ppb={k:v.tolist() for k,v in sc.items()},train=log,dual=dual,held=out,mesh=mesh),allow_nan=False)+'\n')
-              print('ACTUAL_ALL_AXES_SHA256',part,t,sc['minimax'].tolist(),sha(p),mesh[-1],flush=True)
+              ts,hashes=P.load_B(part);t=ts[0];R,B,X,tag=bank(part,t);aff,_,_=minimax(R,B,tag)
+              models={'raw':np.zeros(3),'affine':aff['minimax']};records={};coef={}
+              for n in (9,23,49):
+                  states,history,du=solve(R,B,X,tag,n);key='actual-%d'%n;models[key]=states;records[key]=dict(trace=history,dual=du)
+                  for i,(k,c) in enumerate(states):coef[key+'-knots%d'%i]=k;coef[key+'-co%d'%i]=c
+                  print('UNIVARIATE_CERTIFICATE_TRAINING',part,n,history[-1],flush=True)
+              del R,B,X,tag
+              results=[audit(part,t,models,k) for k in (1,2)]
+              use=min(list(models)[2:],key=lambda s:max(z[s]['peak'] for z in results));best=models[use]
+              q=2*np.pi*np.arange(96)/96;ends=[]
+              for sd in (0,1):
+                  r=np.linspace(0.,float(P.S.geom.R if sd else P.S.X),65 if sd else 81);f,f0=P.mixed_geom(r,q,t,bool(sd))
+                  ends.append(np.stack([map_coordinate(best[i],f[:,:,0,i]) for i in range(3)],axis=-1))
+              path=Path('axis-function-true-%d'%part);mesh=P.obj_mesh(path.with_suffix('.obj.gz'),*ends)
+              np.savez_compressed(path.with_suffix('.npz'),**coef)
+              j=path.with_suffix('.json');j.write_text(json.dumps(dict(t=t,input=hashes,records=records,output=results,best_new=use,mesh=mesh,sha=sha(path.with_suffix('.npz'))),allow_nan=False)+'\n')
+              print('AXIS_FUNCTION_PHYSICAL_MESH',part,t,use,mesh,sha(j),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
-          AFFINE
+          AXES
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u affine.py "$PART"
+          python -u axis_functions.py "$PART"
       - uses: actions/upload-artifact@v4
         with:
-          name: true-global-affine-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/true-global-affine-*
+          name: axis-function-true-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/axis-function-true-*
