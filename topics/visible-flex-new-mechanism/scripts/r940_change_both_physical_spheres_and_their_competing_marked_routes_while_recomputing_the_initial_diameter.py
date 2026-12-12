@@ -32,7 +32,7 @@ def prior_points(model,prior,t,dirs,sq):
     return sq[0]*(raw+sq[1]*N),N
 
 
-def prior_sample(model,prior,t,d,w,sq):
+def prior_sample(model,prior,t,d,w,sq,return_tangent=False):
     x,n,_,_,S=mover.tangent_sample(model,t,d,w)
     J0=bank.frame(model,t,d)[1]
     initial=J0.transpose(0,2,1)@J0
@@ -56,7 +56,8 @@ def prior_sample(model,prior,t,d,w,sq):
     b=tangent.transpose(0,2,1)@derivative
     whit=np.linalg.inv(np.linalg.cholesky(metric))
     II=whit@((b+b.transpose(0,2,1))/2)@whit.transpose(0,2,1)
-    return pos,N,w*np.sqrt(np.linalg.det(metric)),tangent@whit.transpose(0,2,1),II
+    out=pos,N,w*np.sqrt(np.linalg.det(metric)),tangent@whit.transpose(0,2,1),II
+    return (out,tangent) if return_tangent else out
 
 
 def farthest(x):
@@ -120,6 +121,91 @@ class State:
         support=np.sum(s*(yy+q*nn)*nn,axis=1)
         y,_,N,_=self.full.raw(c,self.n)
         return s*(y+q*N),N,curvature,support,s,q
+
+
+
+def hermitian(d, derivative=False):
+    """Hermitian form for a point of the material unit sphere or its tangent."""
+    d=np.asarray(d);R=np.empty(d.shape[:-1]+(2,2),complex)
+    s=0. if derivative else 1.
+    R[...,0,0]=(s+d[...,2])/2
+    R[...,1,1]=(s-d[...,2])/2
+    R[...,1,0]=(d[...,0]+1j*d[...,1])/2
+    R[...,0,1]=R[...,1,0].conj()
+    return R
+
+
+def direction(R):
+    return np.stack([2*R[...,1,0].real,2*R[...,1,0].imag,(R[...,0,0]-R[...,1,1]).real],axis=-1)
+
+
+def three_spinors(d):
+    ew,e=np.linalg.eigh(hermitian(d))
+    return e[:,:,-1]
+
+
+def third_if_needed(d):
+    if len(d)==3:return d
+    mid=d[0]+d[1]
+    if np.linalg.norm(mid)<1e-8:
+        mid=np.cross(d[0],np.eye(3)[np.argmin(abs(d[0]))])
+    return np.vstack([d,mid/np.linalg.norm(mid)])
+
+
+def marked_matrix(a,b):
+    p=three_spinors(third_if_needed(a));q=three_spinors(third_if_needed(b))
+    rows=np.column_stack([p[:,0]*q[:,1],p[:,1]*q[:,1],-p[:,0]*q[:,0],-p[:,1]*q[:,0]])
+    _,_,vh=np.linalg.svd(rows,full_matrices=True)
+    A=vh[-1].conj().reshape(2,2)
+    A=A/np.sqrt(np.linalg.det(A))
+    return A
+
+
+def map_at(A,t,d,T=None):
+    from scipy.linalg import polar
+    U,H=polar(A)
+    if np.trace(U).real<0:U=-U
+    v,V=np.linalg.eigh(H)
+    theta=np.arccos(np.clip(np.trace(U).real/2,-1,1))
+    if theta<1e-8:
+        W=(1-t)*np.eye(2)+t*U
+    else:
+        W=np.cos(t*theta)*np.eye(2)+np.sin(t*theta)/np.sin(theta)*(U-np.cos(theta)*np.eye(2))
+    A=W@((V*v**t)@V.conj().T)
+    ht=A@hermitian(d)@A.conj().T
+    tr=np.trace(ht,axis1=-2,axis2=-1).real
+    reduced=ht/tr[...,None,None]
+    out=direction(reduced)
+    if T is None:return out
+    cols=[]
+    for j in range(2):
+        D=A@hermitian(T[:,:,j],True)@A.conj().T
+        D=(D-reduced*np.trace(D,axis1=-2,axis2=-1)[...,None,None])/tr[...,None,None]
+        cols.append(direction(D))
+    return out,np.stack(cols,axis=2)
+
+
+def registered_metric(model,prior,t,sq,c,centers,width,new_sq,d,weights,A):
+    frame=bank.old.lat.loop.core.frames(d)
+    e,dm=map_at(A,t,d,frame)
+    at=bank.old.lat.loop.core.frames(e)
+    Bmap=at.transpose(0,2,1)@dm
+    # All subsequent changes are physical, including both computed parallel surfaces.
+    sample,T0=prior_sample(model,prior,t,e,weights,sq,return_tangent=True)
+    field=mover.WorldFields(sample[0],centers,width)
+    _,J,N,norm=field.raw(c,sample[1])
+    G0=T0.transpose(0,2,1)@T0
+    L=np.linalg.cholesky(G0)
+    oldb=L@sample[4]@L.transpose(0,2,1)
+    weights2=(N@c.T)*field.value
+    xi=field.delta@T0
+    hess=np.einsum('nk,nki,nkj->nij',weights2,xi,xi)/width**4
+    hess-=weights2.sum(axis=1)[:,None,None]*G0/width**2
+    b=oldb/norm[:,None,None]-hess
+    tangent=J@T0;g=tangent.transpose(0,2,1)@tangent
+    s,q=new_sq
+    metric=s*s*(g+2*q*b+q*q*(b@np.linalg.solve(g,b)))
+    return Bmap.transpose(0,2,1)@metric@Bmap
 
 
 def main():
@@ -199,13 +285,17 @@ def main():
     shared,inv=np.unique(labdirections,axis=0,return_inverse=True)
     merged=np.vstack([shared,finer[cKDTree(shared).query(finer)[0]>1e-7]])
     trueids=inv.reshape(labels.shape)
-    final=[];profile=[]
+    final=[];profile=[];registered=[]
+    mob=marked_matrix(fine[labels[0]],fine[labels[1]])
+    if np.max(abs(map_at(mob,1.,fine[labels[0]])-fine[labels[1]]))>1e-7:raise ValueError('material mark mismatch')
+    md,mw=quad(cfg['material_order'])
     allc=np.vstack([c[:split],np.zeros_like(c[split:])]),np.vstack([np.zeros_like(c[:split]),c[split:]])
     for t in np.linspace(0,1,cfg['audit_times']):
         pol=prior_normalization(model,prior,float(t),ad,aw)
         D=State(model,prior,float(t),ad,aw,merged,centers,width,pol)
         coef=(1-t)*allc[0]+t*allc[1]
         actual=D.apply(coef)
+        registered.append(registered_metric(model,prior,float(t),pol,coef,centers,width,actual[4:6],md,mw,mob))
         if t==0:
             aa,bb=farthest(actual[0]);D0=np.linalg.norm(actual[0][aa]-actual[0][bb])
         rr=D0/10
@@ -214,10 +304,13 @@ def main():
             idx=trueids[int(t)]
             pp=path_graph(actual[0],idx,rr);ll,uu=lower_upper(actual[0],actual[1],idx,rr,pp)
             final.append((actual[0][idx],ll,uu))
+    inv=np.linalg.inv(np.linalg.cholesky(registered[0]))
+    spectrum=np.linalg.eigvalsh(inv[None]@np.asarray(registered)@inv.transpose(0,2,1)[None])
+    print('ONE EXPLICIT REGULAR MATERIAL SPHERE MOVIE THROUGH EVERY SELECTED LABEL',np.min(spectrum),np.max(spectrum),np.linalg.cond(mob),flush=True)
     amp=procrustes(final[0][0],final[1][0],weights)
     margins=np.r_[amp.min()-.3*D0,stretch*final[1][2]-final[0][1],stretch*final[0][2]-final[1][1]]
     print('INDEPENDENT CHANGED INITIAL DIAMETER AND WHOLE ENDPOINT NETWORK',D0,rr,amp,margins,final,'temporal focal/support',np.max(np.array(profile)[:,2]),np.min(np.array(profile)[:,3]),flush=True)
     np.savez_compressed(out/'physical-corrections-of-both-ends-and-recomputed-initial-diameter.npz',
                         coeff=c,centers=centers,split=split,width=width,labels=labels,weights=weights,marks=labdirections,
-                        curve=profile,history=history,final_margins=margins,initial_diameter=D0,amplitudes=amp)
+                        curve=profile,history=history,mobius=mob,material_directions=md,registered_grams=np.asarray(registered),spectrum=spectrum,final_margins=margins,initial_diameter=D0,amplitudes=amp)
 if __name__=='__main__':main()
