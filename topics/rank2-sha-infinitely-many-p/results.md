@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2583（One quadratically visible half-index reads both principal slopes up to a growing prime bound）**。以 $p\pm1$ 的小公倍数与 Thorner–Zaman 界选择 $q=\exp(o(Y))$ 二次单位种子。$n=(q-1)/2$ 的同一原整数 $B_n$ 同时精确读全部 $p\le Y$ 两型中心斜率至预算深度，且 $q\nmid B_n$。若通常有限处只有有限枚，额外光滑因子中与小中央值 $b_q$ 互素部分已有 $\exp((1+o(1))Y)$，尚须上界。[完整证明](results/R2583-one-quadratically-visible-half-index-reads-both-principal-slopes-up-to-a-growing-prime-bound.md)。
+
 - **R2582（Prescribing all quadratic Monsky nullities and isolating the original usual group over growing tame fields）**。四素数有向图使多二次角色的纯二 Selmer 维数按任意 $f(0)=0$ 取 $2(1-f(x))$。取仅原点为零，得固定无限多二次域 $H_\infty$ 上整点不增，各奇 $p$ 通常主部的可除部分全来自原域。密度一 $p$ 可在共享分歧 $q$ 的整环类塔上消去可增长多二次组合的全部非平凡属主部，仍须界原分量。[完整证明](results/R2582-prescribing-all-quadratic-monsky-nullities-and-isolating-the-original-usual-group-over-growing-tame-fields.md)。
 
 - **R2581（A total bound for the long cyclic factors and divisible parts at all exceptional ray directions）**。沿 R2577 整条射线，例外多项式 $P$ 的根重数逐点限制相对范数核阿贝尔簇通常主 Selmer 对偶的超长 Smith 因子数。长度超过一般最大值者（含全部自由因子）合计至多 $\deg P\le u$。整个合成域相对 $\rho^r,\chi$ 子域的点秩与通常主群可除余秩总增量至多 $2\varphi(r^m)u$，包含所有例外方向。[完整证明](results/R2581-a-total-bound-for-the-long-cyclic-factors-and-divisible-parts-at-all-exceptional-ray-directions.md)。
