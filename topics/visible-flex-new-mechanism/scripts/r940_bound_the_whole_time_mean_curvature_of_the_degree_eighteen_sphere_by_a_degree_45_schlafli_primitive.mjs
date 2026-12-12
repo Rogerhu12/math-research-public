@@ -109,37 +109,51 @@ function certifyMomentKernel(samples) {
       if(!m)throw Error("expected complete directed ball");
       return [decimal(m[1]),decimal(m[2])];
     }
+    const grid=8192;
+    const cosines=Array.from({length:grid+1},(_,j)=>cosine(j,grid));
+    function reconstruct(data,lowDegree,norm,remainder) {
+      const top=data.length-1;
+      const values=data.map(s=>s[0]-data[0][0]);
+      const DCT=Array.from({length:top},(_,k)=>{
+        let sum=point(values[0]+(k%2?-values[top]:values[top]));
+        for(let j=1;j<top;j++)
+          sum=plus(sum,ratio(product(point(values[j]),periodicCosine(k*j,top)),2n,1n));
+        const weight=Math.min(top-lowDegree,top-k);
+        return ratio(sum,BigInt((k?2:1)*weight),BigInt(2*top*(top-lowDegree)));
+      });
+      const radius=data.reduce((p,z)=>z[1]>p?z[1]:p,0n);
+      const error=ceilDiv(radius*norm,scale)+remainder+data[0][1];
+      let low=0n,high=0n,lip=0n;
+      for(let k=1;k<DCT.length;k++) {
+        const p=absolute(DCT[k][0])>absolute(DCT[k][1])?absolute(DCT[k][0]):absolute(DCT[k][1]);
+        lip+=BigInt(k)*p;
+      }
+      for(let i=0;i<=grid;i++) {
+        let sum=DCT[0];
+        for(let k=1;k<DCT.length;k++) {
+          const q=k*i%(2*grid);
+          sum=plus(sum,product(DCT[k],cosines[Math.min(q,2*grid-q)]));
+        }
+        if(sum[0]<low)low=sum[0];
+        if(sum[1]>high)high=sum[1];
+      }
+      const round=ceilDiv(lip*pi[1],2n*BigInt(grid)*scale);
+      return [low-round-error,high+round+error,radius];
+    }
     const mean=samples.map(s=>parseBall(s[2]));
     const L=decimal(".000530");
-    const values=mean.map(s=>s[0]-mean[0][0]);
-    const DCT=Array.from({length:54},(_,k)=>{
-      let sum=point(values[0]+(k%2?-values[54]:values[54]));
-      for(let j=1;j<54;j++)
-        sum=plus(sum,ratio(product(point(values[j]),periodicCosine(k*j,54)),2n,1n));
-      return ratio(sum,BigInt((k?2:1)*Math.min(9,54-k)),972n);
-    });
-    const radius=mean.reduce((p,z)=>z[1]>p?z[1]:p,0n);
-    const error=ceilDiv(L*firstMoment+radius*kernelNorm,scale)+mean[0][1];
-    const grid=8192;
-    let low=0n,high=0n, lip=0n;
-    for(let k=1;k<DCT.length;k++){
-      const p=absolute(DCT[k][0])>absolute(DCT[k][1])?absolute(DCT[k][0]):absolute(DCT[k][1]);
-      lip+=BigInt(k)*p;
-    }
-    const cosines=Array.from({length:grid+1},(_,j)=>cosine(j,grid));
-    for(let i=0;i<=grid;i++) {
-      let sum=DCT[0];
-      for(let k=1;k<DCT.length;k++) {
-        const q=k*i%(2*grid);
-        sum=plus(sum,product(DCT[k],cosines[Math.min(q,2*grid-q)]));
-      }
-      if(sum[0]<low)low=sum[0];
-      if(sum[1]>high)high=sum[1];
-    }
-    const round=ceilDiv(lip*pi[1],2n*BigInt(grid)*scale);
-    output.meanChangeLow=low-round-error;
-    output.meanChangeHigh=high+round+error;
-    output.largestInputRadius=radius;
+    [output.meanChangeLow,output.meanChangeHigh,output.largestMeanInputRadius]=
+      reconstruct(mean,45,kernelNorm,ceilDiv(L*firstMoment,scale));
+    // Area is a degree-18 trace energy plus a nonpositive remainder of magnitude below 0.00000439.
+    // Center this remainder in its allowed interval. For V=(54F54-18F18)/36 the uniform
+    // discrete absolute kernel bound is (54+18)/36=2, since both Fejer kernels are positive.
+    const area=samples.map(s=>parseBall(s[1]));
+    [output.areaChangeLow,output.areaChangeHigh,output.largestAreaInputRadius]=
+      reconstruct(area,18,2n*scale,ceilDiv(3n*decimal(".00000439"),2n));
+    output.initialAreaLow=area[0][0]-area[0][1];
+    output.initialAreaHigh=area[0][0]+area[0][1];
+    output.initialMeanLow=mean[0][0]-mean[0][1];
+    output.initialMeanHigh=mean[0][0]+mean[0][1];
   }
   return Object.fromEntries(Object.entries(output).map(([k,v])=>[k,String(v)]));
 }
