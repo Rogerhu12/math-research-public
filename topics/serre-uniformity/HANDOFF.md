@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f1403bdcf6e9fcd55c69ce2267c0c9b6a55257f9。
+最近读过 README 的提交：9ead07fc3fadfc59cb3d8a1688ab8a6bb32b0dd3。
 
 ## 近期已证明
+
+- [**R2119-simultaneous-attainment-of-every-prescribed-positive-division-depth-over-all-torsion**](results/R2119-simultaneous-attainment-of-every-prescribed-positive-division-depth-over-all-torsion.md) 已证明。固定 E 和同一 Cartan 二次域 K。真异常幂乘积的每个非平凡因子 n，都能在一个六次扭曲族和有限局部开条件下由同一对 K 点实现。对 n 中每个 p^r，加入全部挠点后的联合 p 进平移像恰为指定反辛 Cartan 元的模 p^r 图。还可同时指定有限个其他大素数上满平移。所有非零组合逐素仍取满，指数乘积可达真实深度乘积的平方。可取前条数量级的不同二面体扭曲。
 
 - [**R2119-the-entire-adelic-kummer-defect-is-bounded-by-the-actual-cartan-depth**](results/R2119-the-entire-adelic-kummer-defect-is-bounded-by-the-actual-cartan-depth.md) 已证明。对任意非 CM 有理 E、二次域 K 和其上任意二次扭曲 B，加入 B 全部挠点后，任意 m 个模 p 独立的 K 点的 p 进联合平移像 W 含 p^e 倍全格。e 是原 E 在符号域 K 的真实 Cartan 深度，p>37。指数为平方，至多 p^{2e⌊m/2⌋}。两点时恰为模 p^r 的单个图关系，0≤r≤e。逐素分析证明加入所有其他挠点不再损失任何平移，包括其他异常素数同时存在的情形。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-at-least-nine-nontorsion-contact-pairs-on-every-actual-plane-quartic**](results/R2119-at-least-nine-nontorsion-contact-pairs-on-every-actual-plane-quartic.md) 已证明。对充分大的实际 p，每条四次曲线的双切线接触点之差给同一个三维簇的 Kummer 商上至少九个互异的非挠点，均在原二挠域与 Cartan 域的同一合成域上有理。除 K=Q(i) 且四分点模正负号的域恰为该合成域外，所有真正双切线都给非挠差，至少十六个。唯一有理双切线若非超拐切线，给有理非挠 Kummer 点。证明用射影挠点的共同域、二倍典范线系的分歧和轨道长度。
 
-- [**R2119-an-inert-cm-test-for-every-ordinary-product-reduction-of-the-actual-quartics**](results/R2119-an-inert-cm-test-for-every-ordinary-product-reduction-of-the-actual-quartics.md) 已证明。最小次数 r≥5 的四次曲线若在原曲线的普通好素数 q∤2p 上有可分解的极化约化，则 q 在实际 Cartan 域分裂，原来的整个非分裂 Cartan 代数恰为约化自同态环模 p，p 在相应虚二次域惰性且不除环导子。写 Δ 为约化自同态环判别式，或 |Δ|≤32p/3，或存在二元型表示的 L≥r 与正整数 d,k 使 |Δ|k²=4d(2p−dL)≤4p²/r。特别在所有普通不分裂素数上稳定约化光滑。
-
 ## 当前缺口和工作文件
 
-指数上界按真实异常深度变化。双点平移关系可以达到多深仍须由实际点构造检验，固定曲线的开像不能给一致上界。
+这些条件精确描述一致性失败会造成的二点 Kummer 缺陷，仍须从与原残余像无关的输入限制该缺陷。固定曲线的定性有限性无法给统一常数。
 
-把二亏格连通覆盖的局部条件同时放在整组指定深度，检验全部挠点域上界能否同时取到。
+继续比较全深度升降所迫使的多点、局部与域条件，另检验这些实际图在原曲线上给出的有理下降。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
