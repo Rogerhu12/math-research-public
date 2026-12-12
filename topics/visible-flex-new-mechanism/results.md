@@ -421,3 +421,5 @@
 - R940 已证明 [双侧热至1800 ppm统一寿命](results/R940-positive-heat-time-compactness-and-uniform-lifespan-for-both-sides-of-the-real-metric.md) 光滑物理厚球，正热时C¹,¹⁄³²界独立于原应变导和物理二型连续模，像不动、谱损Cs。续C²原物与固定g累计。
 
 - R940 已证明 [原十六段热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md) 不换真实C²中面g和所有物理像，六轴标全冻，谱上界.000764+69s≤.0018。每个正热时有跨输入统一空间C¹,¹⁄³²界，累积谱损仍需消去。
+
+- R940 已证明 [平终脸的整长精确出生](results/R940-a-terminal-flat-Hu-face-has-an-exact-positive-width-isometric-shoulder-along-its-entire-straight-edge.md) 对八阶负曲率出生换 \(H=v^5f\)，沿有限直缝缩放横向解析坐标接续，给新旧Hu初度量各自正宽的终时精确肩，和硬平面两喷一致。其他时刻、远壳及闭帽尚待连接。
