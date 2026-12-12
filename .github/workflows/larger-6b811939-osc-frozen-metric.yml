@@ -1,4 +1,4 @@
-name: Optimize the two remaining true Gram equations with physical weighted flow and meridian relabeling
+name: Refine the two remaining metric fields of the actual embedded sphere with a full block band solve
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -13,7 +13,7 @@ jobs:
       matrix:
         section: [0,1,2]
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 280
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          cat > two_fields.py <<'SPHERE'
+          cat > large_fields.py <<'SPHERE'
           """Evaluate the complete angular normalization on the R2151 movie through both true poles."""
           import numpy as np,os,json
           from pathlib import Path
@@ -282,45 +282,95 @@ jobs:
                   pxq+z(ux)*WW*qt+z(uq)*WW*px+z(uxq)*WW*p+z(ux*uq)*WW**2*p,
                   pqq+2*z(uq)*WW*qt+z(uqq)*WW*p+z(uq*uq)*WW**2*p),axis=2)
               return E[:,:,None,:]*raw,float(yx.min())
+          from scipy.linalg import solveh_banded,LinAlgError
+          def retained(data,x,q,sc,n,m):
+              z=Balanced(data,x,q,sc,n,m);v=z.read(np.zeros((z.h,n)))
+              take=slice(0,len(q)//4+1);e,g,b,h,U,A,w,d,sv=[a[:,take] for a in v]
+              P,Pq,Px=z.P[:,take],z.Pq[:,take],z.Px[:,take]
+              du=Pq/sv[...,None,None];dv=(Px-w[...,None,None]*Pq)/d[...,None,None];dx=P/d[...,None,None]
+              raw=np.stack((np.sqrt(2)*(pair(U,dv)+pair(A,du)),2*pair(A,dv)),axis=2)
+              der=np.stack((np.sqrt(2)*pair(U,dx),2*pair(A,dx)),axis=2)
+              return raw,der,np.stack((np.sqrt(2)*b,h),axis=-1)*1e9,g*1e9
+          def predicted(C,R,Z,A,Ar,B,Br):
+              a=B@C;ar=Br@C;err=R+np.einsum('xqij,xj->xqi',A,a)+np.einsum('xqij,xj->xqi',Ar,ar)
+              b,h=np.moveaxis(err,2,0);v=abs((h+Z)*.5)+np.sqrt(((h-Z)*.5)**2+b*b/2)
+              return err,v
+          def solve_blocks(R,Z,A,Ar,B,Br,powers):
+              N,H=B.shape[1],A.shape[-1];C=np.zeros((N,H));hist=[]
+              for power in powers:
+                  rr,val=predicted(C,R,Z,A,Ar,B,Br)
+                  blocks=np.zeros((4,N,H,H));rhs=np.zeros((N,H));top=max(val.max(),1e-12)
+                  weight=.03+.97*(val/top)**power
+                  for i in range(len(R)):
+                      ii=np.flatnonzero((B[i]!=0)|(Br[i]!=0))
+                      if not len(ii):continue
+                      U=(A[i]*weight[i,:,None,None]).reshape(-1,H)
+                      V=(Ar[i]*weight[i,:,None,None]).reshape(-1,H)
+                      target=-(R[i]*weight[i,:,None]).ravel()
+                      UU=U.T@U;UV=U.T@V;VV=V.T@V
+                      d0=U.T@target;d1=V.T@target
+                      for a in ii:
+                          ca,da=B[i,a],Br[i,a];rhs[a]+=ca*d0+da*d1
+                          for b in ii[ii<=a]:
+                              cb,db=B[i,b],Br[i,b]
+                              blocks[a-b,b]+=(ca*cb)*UU+(ca*db)*UV+(da*cb)*UV.T+(da*db)*VV
+                  sc=1/np.sqrt(np.maximum(np.diagonal(blocks[0],axis1=1,axis2=2),1e-20))
+                  width=4*H-1;band=np.zeros((width+1,N*H));ii,jj=np.indices((H,H))
+                  for d in range(4):
+                      jj0,ii0=(jj,ii) if d else (jj[ii>=jj],ii[ii>=jj]);ww=d*H+ii0-jj0
+                      for j in range(N-d):
+                          v=blocks[d,j]*sc[j+d,:,None]*sc[j,None,:];band[ww,j*H+jj0]=v[ii0,jj0]
+                  for ridge in (1e-13,1e-11,1e-9,1e-7):
+                      trial=band.copy();trial[0]+=ridge
+                      try:
+                          sol=solveh_banded(trial,(rhs*sc).ravel(),lower=True,overwrite_ab=True,check_finite=False)
+                          break
+                      except LinAlgError:continue
+                  else:raise ValueError('positive physical band solve')
+                  new=sol.reshape(N,H)*sc
+                  def obj(c):
+                      v=predicted(c,R,Z,A,Ar,B,Br)[1];m=v.max();return m*(1+.35*np.mean((v/max(m,1e-20))**16)**(1/16))
+                  cost,f=min((obj(C+a*(new-C)),a) for a in (0.,.0625,.125,.25,.5,.75,1.))
+                  C+=f*(new-C);hist.append((power,float(cost),f,ridge))
+              return C.T/1e9,hist
           def run():
-              part=int(os.environ['SECTION']);times=[[.015225383132953851,5/256],[.25,.4509914298352196],[.5,1.]][part]
-              L,curve,_,_=V.geometry();book=[]
-              for t in times:
-                  sc=affine(L,curve,t);body=ExactShoulder(L,curve,t)
-                  for level,(n,m) in enumerate(((11,7),(20,12),(31,17))):
-                      nx=2*n+43;nq=8*m+96;x=np.r_[0,(np.arange(nx)+.31)*S.X/nx,S.X];q=2*np.pi*np.arange(nq)/nq
-                      data=fetch(L,curve,x,np.empty(0),q,t);M=Balanced(data,x,q,sc,n,m);c,h=M.fit()
-                      xx=np.r_[0,(np.arange(185)+.621)*S.X/185,S.X,S.X*(1-np.cos(np.pi*84.621/185))/2];qq=2*np.pi*np.arange(260)/260
-                      initial,old=fetch(L,curve,xx,np.empty(0),qq,t)
-                      y0,p0,info0=flow(initial,old,sc,np.empty(0));base=stats(y0,initial)
-                      trials=[]
-                      for a in (0.,.25,.5,1.):
-                          Q,dy=true_map(body,sc,a*c,xx,qq)
-                          if a==0:
-                              err=np.max(abs(Q-old*sc));print('SCATTER_CHECK',t,float(err),flush=True);assert err<2.e-9
-                          y,p,info=flow(initial,Q,np.ones(3),np.empty(0))
-                          met=stats(y,initial);im=stats(p,initial)
-                          trials.append(dict(factor=a,gram=met['gram'],angular=met['angular'],shear=met['shear'],meridional=met['meridional'],
-                              location=met['location'],curvature=im['curvature'],support=info['min_support'],min_dchi=dy,
-                              max_orbit=info['max_s'],phase=info['max_phase'],center_ring=stats(y[-1:],initial[-1:])['gram']))
-                      yy=np.linspace(0,1,98);a,b=fetch(L,curve,np.empty(0),yy,qq,t)
-                      z,p,di=flow(a,b,sc,yy*S.geom.R,extras(L,curve,qq,t,sc,12));disk=stats(z,a)
-                      row=dict(time=t,level=level,radial=n,harmonic=m,training=h,baseline=base,branches=trials,
-                               unchanged_cap=disk['gram'],cap_curvature=stats(p,a)['curvature'],cap_support=di['min_support'])
-                      print('TWO_FIELD_EMBEDDED_SPHERE',json.dumps(row),flush=True);book.append(row)
-                      np.savez_compressed('two-embedded-%d-%d-%d.npz'%(part,times.index(t),level),time=t,c=c,n=n,m=m)
-                      Path('two-embedded-summary-%d.json'%part).write_text(json.dumps(book))
+              part=int(os.environ['SECTION']);t=[.015225383132953851,5/256,.5][part];L,curve,_,_=V.geometry()
+              sc=affine(L,curve,t);body=ExactShoulder(L,curve,t);book=[]
+              for level,(n,m) in enumerate(((33,24),(65,36),(97,48),(129,60))):
+                  nx=2*n+35;u=(np.arange(nx)+.337)/nx
+                  x=S.X*np.r_[0,.5*(1-np.cos(np.pi*u)),1];q=2*np.pi*np.arange(8*m+96)/(8*m+96)
+                  pieces=[[],[],[],[]]
+                  for j in range(0,len(x),9):
+                      xx=x[j:j+9];data=fetch(L,curve,xx,np.empty(0),q,t)
+                      pack=retained(data,xx,q,sc,n,m)
+                      for a,b in zip(pieces,pack):a.append(b)
+                  A,Ar,R,Z=map(np.concatenate,pieces);del pieces
+                  B,Br,_=radial_basis(x,n);c,history=solve_blocks(R,Z,A,Ar,B,Br,(0,2,5,11,20))
+                  del A,Ar,R,Z
+                  xx=S.X*.5*(1-np.cos(np.pi*np.r_[0,(np.arange(331)+.682)/331,1]));qq=2*np.pi*np.arange(max(384,8*m+32))/max(384,8*m+32)
+                  best={a:dict(gram=0.,angular=0.,curvature=0.,support=1.e9,min_dchi=1.e9) for a in (0.,.5,1.)}
+                  for k in range(0,len(xx),14):
+                      xr=xx[k:k+14];initial,old=fetch(L,curve,xr,np.empty(0),qq,t)
+                      for a,row in best.items():
+                          pre,dy=true_map(body,sc,a*c,xr,qq);y,img,st=flow(initial,pre,np.ones(3),np.empty(0))
+                          z=stats(y,initial);g=stats(img,initial)
+                          for key,val in [('gram',z['gram']),('angular',z['angular']),('curvature',g['curvature'])]:row[key]=max(row[key],val)
+                          row['support']=min(row['support'],st['min_support']);row['min_dchi']=min(row['min_dchi'],dy)
+                  record=dict(time=t,radial=n,harmonic=m,unknowns=c.size,history=history,hold=best)
+                  book.append(record);print('LARGE_TWO_TRUE_FIELDS',json.dumps(record),flush=True)
+                  Path('large-two-%d.json'%part).write_text(json.dumps(book))
+                  np.savez_compressed('large-two-%d-%d.npz'%(part,level),time=t,n=n,m=m,c=c)
           if __name__=='__main__':run()
           SPHERE
-          python -m py_compile two_fields.py
+          python -m py_compile large_fields.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u two_fields.py
+          python -u large_fields.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: two-field-embedded-${{ matrix.section }}
+          name: large-two-field-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/two-embedded-summary-*.json
-            ${{ runner.temp }}/data/two-embedded-*.npz
-            ${{ runner.temp }}/data/two_fields.py
+            ${{ runner.temp }}/data/large-two-*.json
+            ${{ runner.temp }}/data/large-two-*.npz
+            ${{ runner.temp }}/data/large_fields.py
           retention-days: 30
