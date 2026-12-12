@@ -66,3 +66,37 @@ $$
 Every interior closed radius-$R$ ball lies in $\overline\Omega$, whose diameter is attained on the boundary. The initial screw has two retained points with identical normal and chord $6.4$, so the full completed initial diameter is at least $6.4+2R$. The requirement $R\ge D_0/10$ already forces $D_0\ge8$ and $R\ge0.8$. This argument uses only the retained screw core.
 
 For the connected screw and return surface there is also an obstruction from a single pair of opposite centers across the two pieces. At $R=.700$ the certified limiting center distance is in $[1.21026923932,1.21026923962]$. The limiting critical radius is below $.62642895775$, and sufficiently small positive-width realizations satisfy the strict bound $.627$. The latter bound conflicts even with $D_0\ge6.4$. It applies to every topology of a closed completion preserving these data. A redesigned return piece must be evaluated with its own orientation, all retained initial normals, new initial diameter, and the complete common metric. [Three-boundary movie](R940-one-connected-positive-width-surface-has-the-exact-common-metric-the-full-normal-ball-window-and-both-macroscopic-marked-motions.md) · [Two-foot interval certificate](R940-an-interior-and-an-exterior-rolling-ball-intersect-on-the-connected-screw-and-return-surface-before-any-filling.md)
+
+## Four terminal feet exclude a closed completion of the redesigned screw
+
+The redesigned meridian has a different radius, pitch, shear and initial shape. Its own positive inward orientation passes the initial center-diameter upper test at $R=.92$, with upper bound $7.271183<8R$. Both actual terminal marked witnesses exceed $3R$. The following two-time argument still excludes **every** compact embedded closed realization with reach at least one tenth of its initial diameter that preserves these two physical snapshots and their surface germs. It uses neither a proposed filling nor a rotationally symmetric completion. [Changed meridian and original input](R940-a-changed-screw-meridian-fits-its-initial-inward-rolling-balls-below-the-closed-diameter-budget.md)
+
+Fix the rational test radius $R_*=22/25=.88$. At time zero choose the same material stations $(w,s)=(8\pi/3,-.09),(\pi/2,+.09)$. The two choices of common orientation give the following intervals for the distance $d(R_*)$ of their **interior** rolling centers:
+$$
+ [7.14796068364,7.14796068370],\qquad
+ [7.58129347475,7.58129347482].
+$$
+Both lower ends exceed $8R_*=7.04$. If a purported completion has $R_0=D_0/10\le R_*$, these two interior balls force $10R_0\ge 2R_0+d(R_0)$, whereas $d(R_0)\ge d(R_*)-2(R_*-R_0)>8R_0$. Consequently any such completion must have $R_0>R_*$. The prescribed terminal surface must therefore admit the radius-$R_*$ centers required by a closed boundary.
+
+At the terminal pitch $h=1.579$, form these two pairs of true centers, with weight $1/2$ on each member:
+   
+| Selected sign | First material station $(w,s)$ | Second material station $(w,s)$ |
+|---|---|---|
+| Positive | $(8\pi/3,+.09)$ | $(\pi/3,+.09)$ |
+| Negative | $(8\pi/3,-.09)$ | $(\pi/4,+.09)$ |
+
+Both signs use the same orientation $N=(X_s\times X_w)/|X_s\times X_w|$. This choice costs no generality because swapping both sets preserves (1). In the original polar frame, with $g=\sqrt{j^2-h^2}$, $r=g/\omega$, azimuth $\omega(s+L+U)$ and height $\zeta+h(s+L+U)$, the oriented normal is
+$$
+ N=(g\zeta' e_r+h r'e_\varphi-g r'e_z)/(j\sqrt K),\qquad
+ r'=j j'/(\omega g).
+$$
+It follows directly from the two derivatives: the term from the derivative of $L+U$ is a multiple of $X_s$ and drops from their cross product. Here $K$ denotes the given squared meridional-speed coefficient of the source script.
+
+Using 98,304 equal cells on a full $4\pi$ period, the calculation integrates the real branches of $\zeta'$ and $U'=-h\zeta'/j^2$ through the last retained station. It checks the signs at both ends of the original terminal maximizer bracket. For each equal-weight pair its variance is one quarter of the squared center distance. The resulting outward intervals give
+$$
+ b_+>1.34396186525,\qquad b_->.65144973152,\qquad
+ |m_+-m_-|<.13146592337 .
+$$
+Thus the left side of (1) exceeds its right side by **more than $.10394567340$** at the required terminal radius. This excludes a completion for either orientation and every topology. The stations on the edge also apply to any surface attaching with continuous tangent plane there. By continuity the strict inequalities survive moving the selected stations slightly into the interior of the same strip. The proof does not require that an individual cross-sign pair fail.
+
+The [interval calculation](../scripts/r940_compare_the_two_signed_center_variances_on_the_changed_screw_before_any_closure.js) uses the authenticated original geometry blob; run it from the checkout at **c44ba6659c6b9595550372e3faa6a94252c5a3cc**. Individual same-time marked motions and intrinsic isometry of the open screw retain their original statements.
