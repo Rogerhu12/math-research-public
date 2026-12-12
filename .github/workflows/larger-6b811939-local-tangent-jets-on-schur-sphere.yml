@@ -1,0 +1,177 @@
+name: Three added resolutions of prescribed physical tangent jets on one fixed Schur initial sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-local-tangent-jets-on-schur-sphere.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > local_jets.py <<'JETS'
+          from normal_schur import (np,sys,Path,hashlib,json,body,CENTER,WIDTH,FI,F,B,anchors,bounds,jets,change,fit_positive,
+                                    white_rows,white_gram,cholesky,CAPV,AUDIT_TIMES)
+          from initial import H
+          TWIDTH=(.17,.09,.048)
+          def tangent_jets(x,w):
+              nr,nd,nq,_=CENTER;e=H.frame(w);rows=[]
+              rings=[(0,nr,f) for f in (.06,.22,.42,.64,.82,.95)]+[(nr,nd,f) for f in (.58,.89)]
+              for offset,count,f in rings:
+                  for qf in (.09,.31,.56,.81):
+                      i=(offset+round((count-1)*f))*nq+round((nq-1)*qf)
+                      a,b=e[i]
+                      for m in (np.outer(a,a),np.outer(b,b),(np.outer(a,b)+np.outer(b,a))/np.sqrt(2.)):
+                          rows.append(np.r_[x[i],np.zeros(3),m.ravel()])
+              return np.array(rows)
+          def tangent_bounds(rows,widths):
+              h=np.linalg.norm(rows[:,6:],axis=1)+1.e-12
+              return np.concatenate([np.stack((s*h,2*h,5*h/s)) for s in widths],axis=1)
+          def apply_t(x,w,rows,widths,c):
+              out=[]
+              for i in range(0,len(x),1024):
+                  sl=slice(i,i+1024)
+                  out.append(jets(x[sl],w[sl],rows,widths)[:,:,:,len(FI):]@c)
+              return np.concatenate(out)
+          def main(part):
+              dims=[CENTER,(89,67,79,.339),(63,45,51,.713),(241,171,173,.683)]
+              get=body(dims);ref=Path('normal-reference.npz')
+              assert hashlib.sha256(ref.read_bytes()).hexdigest()=='09f274f615f45e402fa337ea5b23a46e3a9e182cfe3a7ab1ef7bcbe9b4de2391'
+              with np.load(ref,allow_pickle=False) as f:c0,anch=f['c'],f['anchors']
+              frames=[];shift=[]
+              for x,w,r in get(0.)[1:]:
+                  z=change(x,w,anch,WIDTH[:2],c0);frames.append(cholesky(w+z/1.e9))
+                  shift.append(r+B.lin(w,z)+F.packed(z)/1.e9)
+              book=[];controls={}
+              for it,t in enumerate(AUDIT_TIMES):
+                  if it%10!=part:continue
+                  if t==0.:
+                      dim=len(FI)+32*len(WIDTH)+96*len(TWIDTH)
+                      book.append(dict(t=0.,score=[0.]*4));controls['c%d'%it]=np.zeros(dim)
+                      continue
+                  vs=get(float(t));a=anchors(*vs[0][:2]);ta=tangent_jets(*vs[0][:2])
+                  rho=max(0.,1.-256*t)**2
+                  xs=[];ww=[];base_ww=[];rr=[]
+                  for (x,w,r),fr,dr in zip(vs[1:],frames,shift):
+                      w=white_rows(w,fr);r=white_gram(r-dr,fr)
+                      u=rho*change(x,w,anch,WIDTH[:2],c0) if rho else np.zeros_like(w)
+                      xs.append(x);base_ww.append(w);ww.append(w+u/1.e9)
+                      rr.append(r+B.lin(w,u)+F.packed(u)/1.e9)
+                  fitx=np.concatenate(xs[:2]);fbase=np.concatenate(base_ww[:2])
+                  fw=np.concatenate(ww[:2]);fr=np.concatenate(rr[:2]);n=len(xs[0])
+                  normal=(1-rho)*jets(fitx,fbase,a,WIDTH);bd=bounds(a,WIDTH)
+                  c=np.empty(0)
+                  for k in (1,2,3):
+                      count=len(FI)+len(a)*k
+                      c=fit_positive(ww[0],rr[0],normal[:n,:,:,:count],bd[:,:count],CAPV,np.pad(c,(0,count-len(c))))
+                  oldlen=len(c)
+                  def read(c,k):
+                      z=change(xs[-1],base_ww[-1],a,WIDTH,c[:oldlen])
+                      if k:z+=apply_t(xs[-1],base_ww[-1],ta,TWIDTH[:k],c[oldlen:])
+                      z*=1.-rho
+                      return F.all_size(rr[-1]+B.lin(ww[-1],z)+F.packed(z)/1.e9)
+                  scores=[read(c,0)];costs=[]
+                  # A pure tangent-plane strain has zero position at its centre and prescribed symmetric first jet.
+                  local=(1-rho)*jets(fitx,fbase,ta,TWIDTH)[:,:,:,len(FI):]
+                  all_d=np.concatenate((normal,local),axis=3);del normal,local
+                  all_b=np.concatenate((bd,tangent_bounds(ta,TWIDTH)),axis=1)
+                  for k in (1,2,3):
+                      count=oldlen+len(ta)*k
+                      c=fit_positive(fw,fr,all_d[:,:,:,:count],all_b[:,:count],CAPV,np.pad(c,(0,count-len(c))))
+                      scores.append(read(c,k));costs.append((all_b[:,:count]@abs(c)).tolist())
+                  controls['c%d'%it]=c
+                  book.append(dict(t=float(t),score=scores,costs=costs))
+                  print('TANGENT_READ',float(t),scores,costs,flush=True)
+              out=Path('tangent-%d.json'%part);out.write_text(json.dumps(book,separators=(',',':'))+'\n')
+              bank=Path('words-%d.npz'%part);np.savez_compressed(bank,t=AUDIT_TIMES,**controls)
+              print('TANGENT_OUT',part,len(book),hashlib.sha256(out.read_bytes()).hexdigest(),hashlib.sha256(bank.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          JETS
+          python -u local_jets.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2283-physical-jets-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/tangent-${{ matrix.part }}.json
+            ${{ runner.temp }}/words-${{ matrix.part }}.npz
