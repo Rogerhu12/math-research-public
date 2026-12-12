@@ -323,3 +323,24 @@ The final worst spectral sample is still at the left knot. The worst focal test 
 The final nine-subinterval test **rejects** before covering its table. On the fifth span at fraction 2/9 (t=.0016913233466180097), radial .044 on the mirror at π/2, the sampled focal ratio .9990138727 exceeds the .9989 guard although the thirds only saw .9985217433. The Infinity recorded is this guard return, not infinite curvature. No claim on the unvisited points or continuous spectrum. This gives a location and time for repairing the true spline before rechecking.
 
 [Second field](https://github.com/Rogerhu12/math-research-public/blob/8b347f27e89ce51aa15849a7ba30839c3950addd/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8b347f27e89ce51aa15849a7ba30839c3950addd/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48986268043. Output coupled-0.npz SHA-256 1457f6cd852f562bf7d3fffe7bdaf315d16667ccc4731f4528ce24d3968711dc, archive 16627304482 SHA-256 e41d94e840074081cbd175bd66724016a84db36f8d67ed2659b5ad023b691994.
+
+## Area constraints on a new fourth physical field for seventeen poses
+
+**Numerical evidence.** Keep the first three levels 24,40,80, the registration and the central metric from the [127 ppm result](../results/R940-seventeen-closed-poses-strictly-improved-on-the-same-center-to-127-ppm.md). This is a new 120-angle field, separate from the fourth field with the corrected fourteenth pose. Fit independent displacements for the eight representatives with R=.2988. For the discrete area defect A and its gradient c at the current map, use the same factored sparse matrix H as the shape step to form Z=H⁻¹c/(cᵀH⁻¹c). Replace each proposed d by d−Z(A+cᵀd), and the acceleration coefficient by the analogous correction with the true quadratic term in the expansion of area along d. This kills both Taylor coefficients of the quadrature error at a full step. Fractional steps and finite sampling have no exact area claim.
+
+The separate check uses 482 angular subdivisions and eleven radial nodes per joint interval. The estimated central area on the two grids is 23.0608667974658 and 23.0608667977032. Below the first two columns are signed area change against the center in ppm, then the sampled full metric errors in ppm.
+
+| id | old area | new area | old peak | new peak |
+|---:|---:|---:|---:|---:|
+| 0 | 0.1525204 | -0.0000816 | 115.2006154 | 101.6680170 |
+| 9 | -0.5619761 | -0.0001444 | 48.6248102 | 37.0747999 |
+| 14 | -0.8068127 | -0.0007549 | 53.6322777 | 32.4655826 |
+| 4 | 1.1371569 | 0.0103357 | 65.1184531 | 49.0681086 |
+| 2 | 1.6008336 | 0.3931808 | 78.8667639 | 77.5319950 |
+| 6 | -0.1600055 | -0.0004235 | 50.6855630 | 24.9002979 |
+| 11 | -0.3048121 | 0.0124831 | 46.2672754 | 32.1821551 |
+| 16 | -0.3400395 | -0.0001957 | 38.3498427 | 19.5979584 |
+
+Largest absolute area discrepancy falls from 1.600834 to .393181 ppm. Id 2 limits it, with the height test just beyond .029. Largest spectral peak 101.668017 ppm occurs at id 0. Sampled focal ratio .99578742 at id 14, initial radius 1.49319780, intercept gap .896510299. This improves the third field at the finite feet with explicit area control. The fourth field of the other solve has its own full-surface certificate. No interval area test, full-geometry check for these new maps, or time bridge is inferred.
+
+[Area and positions](https://github.com/Rogerhu12/math-research-public/blob/5f03b242746595f2ff8ce7691ba84f606214adf2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5f03b242746595f2ff8ce7691ba84f606214adf2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48990553032. Output local-0.npz SHA-256 5c9b6a5f7318adfda38c59b4486e1e8302e38332d580ac83d40998a4581f1ac5, archive 16628278003 SHA-256 ba39f01318580cd6344a2901ba24e17eb8a1cc6f379ea64172e775fbbdb049d9.
