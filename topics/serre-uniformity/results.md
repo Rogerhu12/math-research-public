@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise**](results/R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise.md) 已证明。固定实际旋转商、反射和一个 Tate 尖点后，只要有一个匹配的野权点空间为一维，该处极点阶至多两种，深极点至多一种。阈值为 (3/4+o(1))p²，不依赖局部对数大小。超过两种就强制每个匹配系统两方向至少各两维，且相应复乘野差为主除子。
+
 - [**R2119-all-shallow-digits-and-single-valued-recovery-at-the-middle-pair**](results/R2119-all-shallow-digits-and-single-valued-recovery-at-the-middle-pair.md) 已证明。实际浅极点的每一对相反首位 a,p−a 都满足整 Hecke 恒等式，强制 T_a 作用后的负向系数被 q^{e−1−2⌊ae/p⌋} 整除。偶 e 时全部半数方向同时受限。中间对只差一位，若相应首项赋值小于 e−k_a，则由 CM 数据唯一恢复整个局部 Tate 参数，包括 e=1。
 
 - [**R2119-unconditional-integral-hecke-transport-of-the-two-opposite-shallow-jets**](results/R2119-unconditional-integral-hecke-transport-of-the-two-opposite-shallow-jets.md) 已证明。任一实际浅极点 q，写极点阶 pe、d 为 e 的最小正模 p 余数。满标记 CM 迹的第 p−d 方向除以相应分歧因子后，在整个整微分格上被 q^{e−1−2⌊e/p⌋} 整除。零投影与秩一投影同时成立，不损失 Hecke 同余指数。e≥2 时无条件得到一个指定纯极部，唯一边界有 Cartier 修正。

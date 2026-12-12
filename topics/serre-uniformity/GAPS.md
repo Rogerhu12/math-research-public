@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise**](results/R2119-two-possible-pole-depths-for-one-marking-and-simultaneous-rank-growth-otherwise.md) 已证明。固定实际旋转商、反射和一个 Tate 尖点后，只要有一个匹配的野权点空间为一维，该处极点阶至多两种，深极点至多一种。阈值为 (3/4+o(1))p²，不依赖局部对数大小。超过两种就强制每个匹配系统两方向至少各两维，且相应复乘野差为主除子。
+
+高秩备选仍未排除。两种深度结论固定商、反射和尖点，未限制不同商同时变化或单个最大深度。
+
 [**R2119-all-shallow-digits-and-single-valued-recovery-at-the-middle-pair**](results/R2119-all-shallow-digits-and-single-valued-recovery-at-the-middle-pair.md) 已证明。实际浅极点的每一对相反首位 a,p−a 都满足整 Hecke 恒等式，强制 T_a 作用后的负向系数被 q^{e−1−2⌊ae/p⌋} 整除。偶 e 时全部半数方向同时受限。中间对只差一位，若相应首项赋值小于 e−k_a，则由 CM 数据唯一恢复整个局部 Tate 参数，包括 e=1。
 
 须统一检出中间对或足够多的其他方向，或排除同时高整除的另一支。唯一恢复仍依赖实际域、标记和极点阶。
