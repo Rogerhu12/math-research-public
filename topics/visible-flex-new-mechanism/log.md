@@ -393,3 +393,5 @@
 - 2026-12-12 07:25:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [椭球1/32全隙](results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) 33657叶全过，五实姿四条仿射桥全嵌入，N·TX>.002。普通星形任中心严败。余桥的管与度量。 共享实盘工作流接五姿统一坐标与共轭角三阶加密。
 
 - 2026-12-12 07:27:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控新实物](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#moving-all-the-actual-controls-against-a-common-positive-mixture) 383时×73500点，静混合g谱峰.001401→.000814886，焦.99234，腰标.89707272。核全域。 实球 workflow 接新父坐标和31%静张量的连续弦时网。
+
+- 2026-12-12 07:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全域三角网距离与初径](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层(1.25,.35)物的原三标虽过六个必要窗，若守题管，初1–2内距>6.82589090、终有向短路强制共同误>.00249。另一次第三物形层修焦，真D₀<7.19507350、双签>2.166284728、去标>.16015870；整时线性归一桥只证管>.0429077088，另一瞬时Steiner归一桥29时独焦.98091436。需该物自己的全标内距、全管和共同g。
