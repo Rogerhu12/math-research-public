@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0180145e9e00bb70bb44d12d82ef8a54dc64316c
+最近读过的提交：afee7bf5b9180489cc40511210e74e6f788bdb7d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2414：A local two-point determinant evaluates the mixed angular derivative through the full invariant depth
-
-令 $b$ 为 $q$ 两个 CM 根减一的最小赋值，$e$ 为严格侧原紧核像长，$a=v_r(q-1)$。若原主部有限，混合核上真一阶配对的非对角元 $D$ 满足 $\min(b-e+v_rD,b,a)=\min(v_r\det(\operatorname{red}_q(P,Q)),b,a)$。两型研究素数的障碍都由两固定点的实际局部坐标读出。[完整证明](results/R2414-a-local-two-point-determinant-evaluates-the-mixed-angular-derivative-through-the-full-invariant-depth.md)。
-
 ### R2415：All native slopes on one tame prime and an integral trace identity over ordinary anticyclotomic layers
 
 对非异常普通 $r$，单个正则辅助可使所有不超过指定深度的本原 tame 角乘阶不高于其阶的本征反圆分角同时中心非零。混合循环顶增广通常主部初等维数为 $2s$。本征层度 $r^j$ 的双层上 $r^j(r-N_H)$ 消整个离散群，顶范数核指数至多 $r^{j+1}$。[完整证明](results/R2415-all-native-slopes-on-one-tame-prime-and-an-integral-trace-identity-over-ordinary-anticyclotomic-layers.md)。
+
+### R2416：Both ordinary and supersingular primes in one quadratic different and the full unramified affine field tree over unramified coefficients
+
+惰性研究处也由满标量的 Teichmüller 作用迫使忠实仿射点稳定子为补群，得到全部极小域及分解距离。统一 $q_p=p,p^2$ 后，一个真二次不同满足 $4D\log(\mathrm{rd}(Y)/\mathrm{rd}(H))=\sum\log(q_p)/q_p^{s_p}$，无界等价于无穷多原通常主群有限。[完整证明](results/R2416-both-ordinary-and-supersingular-primes-in-one-quadratic-different-and-the-full-unramified-affine-field-tree-over-unramified-coefficients.md)。
