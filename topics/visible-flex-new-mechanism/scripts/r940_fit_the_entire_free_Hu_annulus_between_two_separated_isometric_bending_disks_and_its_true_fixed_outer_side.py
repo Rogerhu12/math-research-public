@@ -21,9 +21,13 @@ K=NA*NR
 def step(t):return t**3*(10+t*(-15+6*t))
 
 
-def disk(mat,t,frame):
+def disk(mat,t,frame,simultaneous=False):
     s=step(float(np.clip(2*t,0.,1.)));u=step(float(np.clip(2*t-1.,0.,1.)))
-    k=float(exact.K)*(1-u);h=.315+.585*s
+    if simultaneous:
+        s=step(t);u=s
+        k=float(exact.K)*(1-u);h=.315+.585*s*s
+    else:
+        k=float(exact.K)*(1-u);h=.315+.585*s
     X=lam*mat[:,:,0];Y=mu*mat[:,:,1];v=k*X[0];cs,sn=np.cos(v),np.sin(v)
     z=np.zeros((*X.shape,3));z[:,:,1]=Y
     z[0,:,0]=X[0]*np.sinc(v/np.pi)
@@ -160,8 +164,57 @@ def restore(c,folder,make,rad,m):
     return base,frame,int(abs(orbit[0])),dict(radii=selected['radii'],gain=win['gain'],controls=win['coefficients'])
 
 
+def graph_cut(graph,terminal,reference,H,knots):
+    """An integer terminal energy and a finite convex initial squared-chord support."""
+    report=net.solve(graph,terminal,27)
+    cert=report['certificate'];conduct=cert['conductance'].astype(float)
+    lower=cert['lower']/net.L
+    if lower<=0:
+        raise ArithmeticError('the real Dirichlet energy has no positive lower certificate')
+    ids=graph['ids'];hard=graph['hard']
+    initial=np.r_[reference[0,ids],-reference[0,ids],hard,-hard]
+    aedge,bedge=graph['edges'].T
+    def values(pos):
+        delta=pos[bedge]-pos[aedge];length=np.linalg.norm(delta,axis=1)
+        x=length/.54
+        if np.any(x>=1.):
+            return np.inf,None
+        angle=np.arcsin(x);k2=1.000001/.999999
+        total=conduct@(k2*.54**2*angle**2)
+        fac=np.divide(angle,x*np.sqrt(1.-x*x),out=np.ones_like(angle),where=x>0.)
+        grad=delta*(2*k2*fac*conduct)[:,None]
+        load=np.zeros_like(pos);np.add.at(load,bedge,grad);np.add.at(load,aedge,-grad)
+        return total,load
+    amount,node_load=values(initial)
+    if not np.isfinite(amount):
+        raise ArithmeticError('a fresh short initial chord exceeded its radius interval')
+    count=len(ids);grad=H[0,ids].T@(node_load[:count]-node_load[count:2*count])
+    row=np.zeros((len(knots),K,3));row[0]=-grad/lower
+    # Verify the complete control derivative on a deterministic physical direction.
+    d=np.sin(np.arange(3*K,dtype=float)+.3).reshape(K,3)
+    v=H[0,ids]@d;pert=np.r_[v,-v,np.zeros((2*len(hard),3))]
+    hh=2.e-6
+    difference=(values(initial+hh*pert)[0]-values(initial-hh*pert)[0])/(2*hh)
+    analytic=np.sum(grad*d)
+    if abs(difference-analytic)>2.e-6*max(1.,abs(analytic),abs(amount)):
+        raise ArithmeticError(('initial chord budget derivative',difference,analytic))
+    def price(pos):
+        points=np.r_[pos[0,ids],-pos[0,ids],hard,-hard]
+        return lower/values(points)[0]
+    info=dict(certified_ratio=cert['ratio'],heuristic_upper=report['heuristic_upper'],
+              edges=len(aedge),free=len(graph['free']),initial_allowance=amount,
+              terminal_energy_lower=lower,finite_difference=[difference,analytic])
+    # The row is the global affine lower support of the new allowable budget.
+    return csr_matrix(row.reshape(1,-1)),1.-amount/lower,price,info
+
+
 def run(c,folder,make,geometry,saved):
-    cert=exact.proof();_,_,disks,_=core.restore(c,folder,make)
+    previous=list(folder.rglob('annular-Bernstein-world-between-the-two-rigidly-certified-macro-Hu-disks.json'))
+    if len(previous)>1:raise ValueError('ambiguous previous annular shape')
+    resumed=bool(previous)
+    cert=exact.proof()
+    if resumed:cert.update(exact.simultaneous_clock())
+    _,_,disks,_=core.restore(c,folder,make)
     raw=json.loads(next(folder.rglob('changed-hu-caps-from-the-opposite-label-chord-and-moving-entire-core.json')).read_text())
     rad=np.unique(np.r_[np.linspace(.003,1.058,69),np.linspace(a,b,48),saved,core.reg.rad,
                         np.asarray(c['Plate'].SPANS).ravel(),[v['radius'] for v in disks],raw['witness']['radii'],
@@ -172,10 +225,12 @@ def run(c,folder,make,geometry,saved):
     knots=np.unique(np.rint(3*S*np.linspace(0,1,5)).astype(int))/(3*S)
     times=np.unique(np.r_[knots,np.rint(3*S*(knots[1:]+knots[:-1])/2).astype(int)/(3*S)])
     cache={};path=c['out']/'annular-Bernstein-world-between-the-two-rigidly-certified-macro-Hu-disks.json'
+    if resumed:
+        path=c['out']/'synchronized-Hu-disks-and-an-annulus-priced-against-the-initial-short-chord-network.json'
     def base(t):
         t=float(t)
         if t not in cache:
-            oldworld=orig(t);inside=disk(mat,t,frame)
+            oldworld=orig(t);inside=disk(mat,t,frame,simultaneous=resumed)
             cache[t]=(scalar_times(P,oldworld)+scalar_times(Q,inside),.5*(oldworld[0]+inside[0]))
         return cache[t]
     co=np.zeros((len(knots),K,3));chosen=[]
@@ -183,6 +238,14 @@ def run(c,folder,make,geometry,saved):
         j=int(np.argmin(abs(rad-ir)));chosen.extend((j*m+np.arange(NA)*m//NA).tolist())
     for i,t in enumerate(knots):co[i]=base(t)[1][chosen]
     co[0]*=np.minimum(1.,1.33/np.maximum(1.e-16,np.linalg.norm(co[0],axis=1)))[:,None]
+    if resumed:
+        parent=json.loads(previous[0].read_text())
+        if len(parent['independent'])!=2 or any(not z['sections'] or z['sections'][-1]['t']!=1. for z in parent['independent']):
+            raise ArithmeticError('the complete independent original annulus is required')
+        if parent['knots']!=knots.tolist() or parent['frame']!=frame.tolist():
+            raise ArithmeticError('material frame or time knots differ from the recorded annulus')
+        co=np.asarray(parent['controls'],dtype=float)
+        if co.shape!=(len(knots),K,3):raise ArithmeticError('incomplete preceding physical controls')
     result=dict(certificate=cert,retained=kept,knots=knots.tolist(),frame=frame.tolist(),
                 initial_controls=co.tolist(),accepted=[],proposals=[],independent=[])
     core.reg.save(path,result)
@@ -199,26 +262,55 @@ def run(c,folder,make,geometry,saved):
     def scores(values):
         p=np.max(values,axis=0);a=np.log1p(p)
         return 2.1*a[1]+1.1*a[2]+a[3]+1.5*a[0],p
+    all_nodes=np.arange(N);graph_price=None
     for turn in range(10):
         idx=sample(turn,24 if turn<4 else 32);held=np.unique(np.r_[idx,sample(turn+3,32)])
         rows=price(co,idx,True);A=vstack([x[0] for x in rows]);values=np.concatenate([x[1] for x in rows]);kinds=np.concatenate([x[2] for x in rows])
         pk=np.max([x[3] for x in rows],axis=0);scale=np.maximum(pk,1.)
-        Svar=csr_matrix((-scale[kinds],(np.arange(len(kinds)),kinds)),shape=(len(kinds),4))
+        if resumed:
+            ref=world(0.,co,all_nodes);terminal=world(1.,co,all_nodes)
+            hard=shared.marks(ref[0,:1],ref[0,:1])[0][1:-32]
+            g=net.network(ref,rad,m,a,hard)
+            cut,residual,graph_price,graph_info=graph_cut(g,terminal,ref,H,knots)
+            result.setdefault('initial_endpoint_networks',[]).append(graph_info)
+            A=vstack((A,cut));values=np.r_[values,residual];kinds=np.r_[kinds,4]
+            scale=np.r_[scale,1.]
+        Svar=csr_matrix((-scale[kinds],(np.arange(len(kinds)),kinds)),shape=(len(kinds),len(scale)))
         trust=(.085 if turn<4 else .048)
         stepcap=np.full(co.shape,trust)
         # Every initial cubic control is independently kept inside the proven
         # centered ball; positivity of the annular partition holds in space.
         room=np.maximum(0.,1.343-np.linalg.norm(co[0],axis=1))/np.sqrt(3)
-        stepcap[0]=np.minimum(trust,room[:,None])
-        cost=np.r_[np.zeros(co.size),[1.5,2.1,1.1,1.]]
-        sol=linprog(cost,A_ub=hstack((A,Svar)),b_ub=np.array([.04,.965,.965,.965])[kinds]-values,
-                    bounds=[(-v,v) for v in stepcap.ravel()]+[(0.,None)]*4,method='highs')
+        if not resumed:stepcap[0]=np.minimum(trust,room[:,None])
+        prices=[1.5,2.1,1.1,1.]+([1.5] if resumed else [])
+        goals=[.04,.965,.965,.965]+([0.] if resumed else [])
+        Aall=hstack((A,Svar));ball_ub=np.asarray(goals)[kinds]-values
+        if resumed:
+            # The linear solve may move tangentially on a saturated anchor.
+            # Every tested position is projected into the actual radius ball.
+            dirs=co[0]/np.maximum(1.e-15,np.linalg.norm(co[0],axis=1,keepdims=True))
+            normals=np.zeros((K,co.size+len(scale)))
+            for j,normal in enumerate(dirs):normals[j,3*j:3*j+3]=normal
+            Aall=vstack((Aall,csr_matrix(normals)))
+            ball_ub=np.r_[ball_ub,1.343-np.linalg.norm(co[0],axis=1)]
+        cost=np.r_[np.zeros(co.size),prices]
+        sol=linprog(cost,A_ub=Aall,b_ub=ball_ub,
+                    bounds=[(-v,v) for v in stepcap.ravel()]+[(0.,None)]*len(scale),method='highs')
         if not sol.success:raise ArithmeticError(sol.message)
-        direction=sol.x[:-4].reshape(co.shape);sc,baseline=scores(price(co,held,False))
+        direction=sol.x[:-len(scale)].reshape(co.shape);sc,baseline=scores(price(co,held,False))
+        if resumed:sc+=1.5*np.log(max(1.,graph_price(ref)))
         tests=[]
         for g in (.08,.19,.38,.66,1.):
-            trial=co+g*direction;ss,pe=scores(price(trial,held,False))
-            tests.append(dict(gain=g,score=ss,peaks=pe.tolist(),controls=trial.tolist()))
+            trial=co+g*direction
+            if resumed:
+                norm=np.maximum(1.e-16,np.linalg.norm(trial[0],axis=1))
+                trial[0]*=np.minimum(1.,(1.343-5.e-14)/norm)[:,None]
+            ss,pe=scores(price(trial,held,False))
+            ratio=0.
+            if resumed:
+                ratio=graph_price(world(0.,trial,all_nodes))
+                ss+=1.5*np.log(max(1.,ratio))
+            tests.append(dict(gain=g,score=ss,peaks=pe.tolist(),old_graph_ratio=ratio,controls=trial.tolist()))
         result['proposals'].append(dict(step=turn,parent=sc,parent_peaks=baseline.tolist(),tested=tests));bestrow=min(tests,key=lambda x:x['score'])
         if bestrow['score']<sc-1.e-6:
             co=np.array(bestrow['controls']);result['accepted'].append(dict(step=turn,**bestrow))
