@@ -8,7 +8,9 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root　同一真实闭球上的两向度量 [前十行加到87波](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#extra-waves-supported-on-ten-radial-controls-of-the-five-real-disks) 五姿独网谱.00029363，真腰1.05829。加腰接触与共同尺度。 [五姿腰带回接](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-two-jet-preserving-normal-correction-on-the-outer-part-of-the-first-span) 带宽5/64内谱1.30e−12、内焦.98498，法向修正使回接焦1.10406→.98987、谱.00051519。接中间时刻。 [对角镜保腰焦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#repairing-the-actual-waist-in-the-moving-diagonal-reflection-family) 中央正弦.046时逆权腰焦.97968、内焦.99218，独网谱.00064428。联加速度。
+## A root　同一真实闭球上的两向度量
+
+[真腰共尺度五姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#keeping-the-actual-waist-in-the-common-scale-correction) 独谱.00010360、焦.98238，初半径1.492782、标.89779990，另验全域116 ppm。 [前十行加到87波](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#extra-waves-supported-on-ten-radial-controls-of-the-five-real-disks) 五姿独网谱.00029363，真腰1.05829。加腰接触与共同尺度。 [五姿腰带回接](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-two-jet-preserving-normal-correction-on-the-outer-part-of-the-first-span) 带宽5/64内谱1.30e−12、内焦.98498，法向修正使回接焦1.10406→.98987、谱.00051519。接中间时刻。 [对角镜保腰焦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#repairing-the-actual-waist-in-the-moving-diagonal-reflection-family) 中央正弦.046时逆权腰焦.97968、内焦.99218，独网谱.00064428。联加速度。
 
 [五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。
 

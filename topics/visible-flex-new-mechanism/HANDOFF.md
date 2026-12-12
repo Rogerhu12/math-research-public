@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：a7e31cc084e5fb6f9b112f9cc86c01c3dec3bc53。
+最近已读公开根与本题 README 的提交：4a6a65c46cb6065f022a628492078d754e9b8224。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 [同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。
 
-[共同尺度及非线性改步](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonlinear-correction-of-the-three-relative-metric-entries-with-a-common-spatial-scale) 独网谱.00022708，内焦.98450但真腰1.06830。已在全腰保留边节点。
+[真腰共尺度五姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#keeping-the-actual-waist-in-the-common-scale-correction) 独谱.00010360、焦.98238，初半径1.492782、标.89779990，另验全域116 ppm。
 
 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382，已由半周重验得到异像差>.0004764096。
 

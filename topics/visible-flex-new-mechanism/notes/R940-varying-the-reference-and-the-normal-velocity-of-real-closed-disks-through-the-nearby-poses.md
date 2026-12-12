@@ -89,7 +89,7 @@ Use [script](https://github.com/Rogerhu12/math-research-public/blob/dad835be033d
 
 ## Extra waves supported on ten radial controls of the five real disks
 
-**Numerical evidence.** Insert six radial knots below .05, increase the turn expansion from 12 to 16 harmonics and the common initial curvature from 8 to 11 coefficients. Use the horizontal odd frequencies up to 87 on the first ten body rows only, with the corresponding even vertical frequencies. The extra B-splines are supported in $[0,.0623]$. Pad the angular series with zeros and insert the knots exactly in the body. On the common test grid, the largest observed discrepancy in any Cartesian body jet through order two is below $5.19\cdot 10^{-13}$, and the seam arrays agree to working precision. The dimension changes from 8653 to 11336. In stage 0 all 2277 parameters of the reference remain fixed. In stage 1 these move by up to .171625.
+**Numerical evidence.** Insert seven radial knots below .05, increase the turn expansion from 12 to 16 harmonics and the common initial curvature from 8 to 11 coefficients. Use the horizontal odd frequencies up to 87 on the first ten body rows only, with the corresponding even vertical frequencies. The extra B-splines are supported in $[0,.0623]$. Pad the angular series with zeros and insert the knots exactly in the body. On the common test grid, the largest observed discrepancy in any Cartesian body jet through order two is below $5.19\cdot 10^{-13}$, and the seam arrays agree to working precision. The dimension changes from 8653 to 11336. In stage 0 all 2277 parameters of the reference remain fixed. In stage 1 these move by up to .171625.
 
 Use [script](https://github.com/Rogerhu12/math-research-public/blob/06805d08932f13dd42957ff3024712710bcb543b/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/06805d08932f13dd42957ff3024712710bcb543b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48915200125. Input annulus/pivot-1.npz SHA-256 6ebe3cdcfa7e8220de7d129c98285f0291a9f98ad93318ba449b001d2e20b427 from archive 16585753769 SHA-256 65a1ea8357e8bb1d5be41e62be8f2a6f83c0385cb58d6e4ee44c67c51fc80579. Output archive 16594680973 SHA-256 019f069806911bab1f5e422bbb2d4891ac8c1296d39ab2baf29117827062b1f6. pivot-0.npz SHA-256 28fc421c3c63731634461e101ee3effc8b6b32cb3de8e3d8cdf6a41a3abf0a42, pivot-1.npz SHA-256 c983c4601bd00431245025d679a04441aeac05c5c989a7d7f60da00e119b08ee. 
 
@@ -108,3 +108,29 @@ $$
  R C |J|/q \simeq 1.0582894186
 $$
 at $\phi=0.80888156848$, from $J=-1.2478014709$, $q=0.36901352484$. These numbers use the displayed shared coefficients with all available digits and the turn coefficients in PIVOT_END at step 1, evaluating the two cosine sums at $10299\pi/40000$. Thus even the low interior focal values leave an exposed failure on the seam of this candidate. Include zero explicitly and use a freely scaled common disk as in the nonlinear correction.
+
+## Keeping the actual waist in the common scale correction
+
+**Numerical evidence.** Retain the 8654 controls and restart at the saved second output of the [nonlinear correction](#nonlinear-correction-of-the-three-relative-metric-entries-with-a-common-spatial-scale). Include the zero offset of every span on both work grids, and offsets 0 and .0001 on the finer check. Use the shared exponential on all three Cartesian coordinates of all maps. For the waist turning law include the resulting scale in the planar curvature limit. Correct the three metric entries, reusing the same simultaneous factorization at each step. Retain 22 nonlinear corrections among 44 accepted steps in the first stage and 40 among 60 in the second.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/b6ba519f3c889186da92ebb8d1e518cc339ed017/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/b6ba519f3c889186da92ebb8d1e518cc339ed017/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48920801742. Input annulus/pivot-1.npz SHA-256 2d959f06f44fd4ee110635af8f6cd930e263221be313b131e4134fcf837cfb5a from archive 16591609886 SHA-256 40b4a963cd5182d52fc14dfba24f97036227018878e629c438dff154e222258a. Output archive 16593348102 SHA-256 938cbfa22588e1da84eaf00f0fabbae519f0f3ce92e03f538530816aa1f28509. pivot-0.npz SHA-256 a656a5756ecc0c63fca15cc333eb86ae5100259d32a4e648e2dce55687ee8822, pivot-1.npz SHA-256 8559010450def5b7131a7cc39d0963eb1c315e3675a1effb920adb5bdf9761cb. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 263 angles and 23 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|orbit bound|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.00022707618|0.030000000|0.18017097|18|1.068297|0.000000|0.000000|1.492844532|0.8978000683|
+|0|9|0.00020582360|0.031047619|0.18653047|9|0.9906746|0.000000|1.274005|1.492856501|0.8977998135|
+|1|9|0.00010359176|0.010357143|0.052980989|9|0.9823761|0.2037700|0.6507739|1.492781013|0.8977999040|
+
+Maximum of the best relative directional gradient discrepancies 1.991922e-8. Final shared data, in the order of the common log scale, the waist coefficients followed by the log square root of the polar determinant, are $(-0.0338781159,-0.0457066775,0.188776695,-0.129157267,0.316863319,-0.0132897691,-0.239385179,0.0594899439,0.0285651405,-0.874477212)$. The smallest sampled divided area is 0.44090009. Finite stages give neither an all-time path nor a reach bound.
+
+On the last independent grid the two noncentral peak errors separately are .000094350 and .000103592. The actual waist half-chord gap at the end is .8977528959 and the better orbit uses $(v,\phi)=(.0059047619,0)$. Both use the common scale .966689321496. With $q$ the turning rate and $s$ this scale, direct evaluation on $\phi=i\pi/40000$ for $0\le i\le20000$ gives
+
+|index|largest $RC\lvert J\rvert/(sq)$|angle|largest $Rq/(sC)$|angle|
+|---|---:|---:|---:|---:|
+|18|0.737082388|1.43146669|0.976001160|0.785398163|
+|0|0.981919424|1.28161272|0.976006911|0.105400434|
+|9|0.874399835|1.28302644|0.976036781|0.406365010|
+
+The large waist excess at the previous output is removed on this grid. This is a change of the physical maps, including the comparison. The 116 ppm interval computation uses those unrounded controls with the common physical scale divided out of both length thresholds. The more permissive target is used for cell enclosures.
