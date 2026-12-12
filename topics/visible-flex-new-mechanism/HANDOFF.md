@@ -38,9 +38,9 @@
 
 ## C exact jet extension
 
-[第五球](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保原35层与固定初度量。八分切向步在同一网上将谱误 .572430→.569769、焦 1.082735→1.079586、普通足 1.054459→1.053195，柱足 1.010594→1.011757。柱足三坐标续解已保留前两次交换的真实中心，按周期归回偏移后续第三次。
+[第五球固定初度量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保原35层。从真实柱足三坐标系数取1/16，同网谱误 .570753→.570217、焦 1.079586→1.074450、普通足 1.063427→1.062347、柱足 1.011757→1.011119。1/8 焦 1.235019；继续用该拒足修形。
 
-[闭 Hu 初体](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)双侧 reach ≥.270259，初径 <2.60848984。其[精确运动双片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)保整长 .8、平芯 .064、近肩各 .072，远片有变直纹。原背位在此半径下迫全补固定初谱误 >.04956759；改位后近远全时分离 >.54816560，远片全足比 <.915371。新末补环三层的独网谱误 .266750、焦 1.160240、普通足 1.140889，尚缺整球共同度量与整时管。
+[Hu 完整闭球](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)初径 <2.641370409、全时双侧 reach ≥.270259。保留 .584 倍终弯率，固定完整静张量的全时全材谱误 <.155300，两签材标位移 >.30148835D₀，去标 >.10954352D₀。1 ppm 尚缺。另一路[非柱直纹背片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)的末补环独网谱误 .266750、焦 1.160240、普通足 1.140889，整管尚缺。
 
 ## D cap　Bour 环面的共同度量
 
