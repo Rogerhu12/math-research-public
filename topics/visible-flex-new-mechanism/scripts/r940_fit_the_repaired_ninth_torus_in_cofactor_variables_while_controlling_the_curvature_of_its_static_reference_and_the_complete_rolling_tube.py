@@ -225,6 +225,19 @@ def main():
     peak=np.maximum(1-lower,upper-1)
     valid=[j for j in range(1,len(laws)) if ends[j]['valid'] and peak[j,1]+1.e-7<min(peak[j,0],peak[0,0])]
     best=min(valid,key=lambda j:peak[j,1],default=None)
+    shape=(37,41);sites=parent.core.parent.points(shape,.49);initial=world(sites,0.)
+    audit={}
+    for j in sorted({0,*([best] if best is not None else [])}):
+        A=refs[j].astype(float)/UNIT
+        H=parent.PeriodicForms((initial@np.linalg.cholesky(adj(A))).reshape(*shape,2,3))
+        rows=[]
+        for t in np.unique(np.r_[knots,tk[::12],1.]):
+            i,w=parent.at(t,knots)
+            B=((1-w)*laws[j][i]+w*laws[j][i+1])/UNIT
+            G=parent.PeriodicForms((world(sites,t)@np.linalg.cholesky(adj(B))).reshape(*shape,2,3))
+            rows.append([float(t),float(G.area),*G.H.ravel().tolist()])
+        audit[j]=dict(target=[float(H.area),*H.H.ravel().tolist()],world=rows)
+    D['marked_periods_and_areas']=audit
     D.update(finished=True,selected=best,lower=lower.tolist(),upper=upper.tolist());save()
     for j in sorted({0,*([best] if best is not None else [])}):
         print('cofactor curvature and reach preserving physical fields',j,D['independent'],lower[j],upper[j],curvature[j],[(s,n/d) for s,n,d in ends[j]['signed']],ends[j]['image'],flush=True)
