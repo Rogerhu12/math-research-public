@@ -15,8 +15,8 @@ function certifyHuClosedInitialCaps(g,profile,old){
  if(!(upperK>0&&roundingLoss[1]<reachOldMeridian[0]&&r[1]<radius[0]&&maxTurn[1]<div(pi,I(2))[0]&&cosUpper[1]<.29&&diameter[1]<scale(r,10)[0]))throw Error('closed initial cap geometry failed');
  return {workingRadiusLower:r[0],centerlineHalfTurnUpper:maxTurn[1],meridianCurvatureUpper:upperK,meridianRadiusLower:reachOldMeridian[0],maximumInwardRoundingDistance:roundingLoss[1],normalTubeMinimumJacobianFactor:sub(one,mul(k,r))[0],horizontalHalfWidth:xHalf[1],horizontalOtherWidth:yWidth[1],verticalWidth:zWidth[1],ownDiameterUpper:diameter[1],diameterRelativeReachLower:div(r,diameter)[0]};
 }
-function makeClosedHuReference(base,initial,N=1536){
- const P=base.period,k=base.elbow,r=.2704,h=.0002,ext=.008,L=r*Math.PI/2+h,end=ext+L,C0=2*Math.PI;
+function makeClosedHuReference(base,initial,N=1536,leg=0){
+ const P=base.period,k=base.elbow,r=.2704,h=.0002,ext=.008,L=r*Math.PI/2+h,end=ext+leg+L,C0=2*Math.PI;
  const mul=(a,s)=>a.map(q=>q*s),add=(a,b)=>a.map((q,i)=>q+b[i]),z3=[0,0,0],nodes=[.1834346424956498,.525532409916329,.7966664774136267,.9602898564975363],weights=[.362683783378362,.3137066458778873,.2223810344533745,.1012285362903763];
  function integral(f,a,b){let z=0;const d=(b-a)/2,m=(b+a)/2;if(!d)return 0;for(let j=0;j<4;j++)z+=weights[j]*(f(m-d*nodes[j])+f(m+d*nodes[j]));return d*z;}
  const ps=Array.from({length:N+1},(_,i)=>initial(i*P/N)),ls=[0],angs=[0];
@@ -34,16 +34,17 @@ function makeClosedHuReference(base,initial,N=1536){
   const X=[side*(Math.sin(.4*k)/k+ext*integral(x=>Math.cos(turn(x)),0,u)),(1-Math.cos(.4*k))/k+ext*integral(x=>Math.sin(turn(x)),0,u),0];return {X,T,n,k:k*(1-3*u*u+2*u**3),kp:side*k*(-6*u+6*u*u)/ext};}
  function cap(side,q,v){v=((v%P)+P)%P;const f=frame(side,q),n=f.n,T=f.T,hv=(x)=>[n[0]*x[0],n[1]*x[0],x[1]];
   if(q<=ext){const p=initial(v),J=1-f.k*p.x;return [add(f.X,hv([p.x,p.z])),mul(T,side*J),hv([p.x1,p.z1]),add(mul(T,-f.kp*p.x),mul(n,f.k*J)),mul(T,-side*f.k*p.x1),hv([p.x2,p.z2])];}
-  const u=rounded(q-ext),b=profile(v,u.A),x=add(add(f.X,mul(T,side*u.B)),hv(b.x));
+  if(q<=ext+leg){const p=initial(v);return [add(add(f.X,mul(T,side*(q-ext))),hv([p.x,p.z])),mul(T,side),hv([p.x1,p.z1]),z3,z3,hv([p.x2,p.z2])];}
+  const u=rounded(q-ext-leg),b=profile(v,u.A),x=add(add(f.X,mul(T,side*(leg+u.B))),hv(b.x));
   return [x,add(mul(T,side*u.b),hv(mul(b.A,u.a))),hv(b.v),add(mul(T,side*u.bp),hv(add(mul(b.AA,u.a*u.a),mul(b.A,u.ap)))),hv(mul(b.Av,u.a)),hv(b.vv)];}
  function disk(side,z,v){const b=cap(side,end,v),o=cap(side,end,0),f=frame(side,ext);const ctr=add(o[0],mul(f.n,-(.27105-rounded(L).A))),rel=b[0].map((x,i)=>x-ctr[i]);return add(ctr,mul(rel,z));}
- return {end,ext,L,r,h,cap,disk,mer,profile,frame,rounded};}
+ return {end,ext,L,r,h,leg,cap,disk,mer,profile,frame,rounded};}
 function transportClosedHuEnds(base,ref,initial,current,settings={}){
  const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,c)=>a.map(x=>x*c),zero=()=>[0,0,0],width=settings.reflectionWidth??.145,cut=settings.cut??.425,factors=[[1,6],[2,-8],[3,3]];
  if(!(width>0&&width<.8/3&&cut<ref.end&&cut>0))throw Error('transition must fit inside the genuine cylindrical and rounded domain');
  return [-1,1].map(side=>{const s0=.4*side,midFront=base.straight/2,midBack=base.bend+1.5*base.straight;
   const endpoints=field=>[field.at(midFront).at(s0)[0],field.at(midBack).at(s0)[0]],a=endpoints(initial),b=endpoints(current);
-  const angle=z=>Math.atan2(z[1][1]-z[0][1],z[1][0]-z[0][0]),d=angle(b)-angle(a),cs=Math.cos(d),sn=Math.sin(d),Rot=x=>[cs*x[0]-sn*x[1],sn*x[0]+cs*x[1],x[2]],m0=mul(add(a[0],a[1]),.5),m1=mul(add(b[0],b[1]),.5),tr=sub(m1,Rot(m0));
+  const angle=z=>Math.atan2(z[1][1]-z[0][1],z[1][0]-z[0][0]),nearTheta=f=>{const T=f.at(midFront).at(s0)[1];return Math.atan2(T[1],T[0]);},d=settings.followNear?nearTheta(current)-nearTheta(initial)-(settings.opening??0)*side*base.elbow*ref.ext/2:angle(b)-angle(a),cs=Math.cos(d),sn=Math.sin(d),Rot=x=>[cs*x[0]-sn*x[1],sn*x[0]+cs*x[1],x[2]],m0=settings.followNear?a[0]:mul(add(a[0],a[1]),.5),m1=settings.followNear?b[0]:mul(add(b[0],b[1]),.5),tr=sub(m1,Rot(m0));
   const tf=x=>add(Rot(x),tr);
   return {side,rot:d,translation:tr,at(v){const old=initial.at(v),now=current.at(v);
    return {at(q){const j=ref.cap(side,q,v).map((v,i)=>i?Rot(v):tf(v));if(q>=cut)return j;
@@ -77,6 +78,23 @@ function priceHuCompleteClosedSkin(base,old,newer,p0,p1,settings={}){
  const decode=i=>[feet[i].tag,...feet[i].label];
  return {stats,pairs,materialSites:feet.length,initialDiameterLowerSample:[Math.sqrt(diameter[0]),decode(diameter[1]),decode(diameter[2])],ordinary:Object.fromEntries(Object.entries(chords).map(([k,a])=>[k,[a[0],decode(a[1]),decode(a[2])]]))};
 }
+function certifyLongHuLegs(g,profile,length,centerY,grid=4000){
+ const {I,Q,one,zero,k,pi,add,sub,mul,div,sq,root,neg,scale}=g,p=profile(g,grid,4,10,97,true),B=p.B,R=Q(270259,1e6),ext=Q(8,1000),rh=Q(2704,1e4),h=Q(2,10000),roll=add(rh,h),half=Q(2,5),r0=div(one,k),t0=mul(half,k),t1=mul(add(half,div(ext,I(2))),k);
+ const c0=p.trig(t0,true),s0=p.trig(t0,false),c1=p.trig(t1,true),s1=p.trig(t1,false),cy=Q(centerY,1000),a=Q(length,1000),l=add(a,roll);
+ const cx=add(mul(s0,r0),mul(ext,[c1[0],c0[1]])),cz=add(mul(sub(one,c0),r0),mul(ext,[s0[0],s1[1]]));
+ let z=Q(32,1000),dmax=0,ws=null;
+ for(let i=0;i<grid;i++){const rx=div(sub(one,[p.J[i][0],p.J[i+1][1]]),k),zn=add(z,mul(p.du,p.cs[i])),zz=[Math.min(z[0],zn[0]),Math.max(z[1],zn[1])];
+ // Every blended original meridian lies in the convex hull of the full curve. Its subsequent radial change has size at most .000062.
+ const sph=root(add(sq(sub(rx,cy)),sq(zz))),dx=add(sub(cx,mul(s1,rx)),mul(c1,l)),dy=sub(add(add(cz,mul(c1,rx)),mul(s1,l)),cy),last=root(add(add(sq(dx),sq(dy)),sq(zz)));
+ const extra=mul(ext,sub(one,mul(k,rx))),ma=Math.max(add(sph,extra)[1],last[1]);if(ma>dmax){dmax=ma;ws=i;}z=zn;}
+ const diameter=scale(add(I(dmax),Q(62,1e6)),2);
+ // Use q in the rounded leg where the turn equals half the final centerline angle; A and B differ from r_*(1-cosθ),r_*sinθ by terms between zero and h.
+ const v=div(t1,I(2)),sn=p.trig(v,false),co=p.trig(v,true),support=mul(rh,sub(scale(sn,2),s1));
+ const gain=sub(add(sub(half,cx),add(mul(a,sub(one,c1)),support)),mul(h,s1));
+ // The final rigid image is aligned to the near terminal tangent at s=.4, using the exact position of that material point as pivot.
+ const terminalChord=scale(add(add(half,a),mul(rh,sn)),2),haus=div(sub(terminalChord,diameter),I(2));
+ return {terminalChordLower:terminalChord[0],unmarkedHausdorffLower:haus[0],unmarkedNormalizedLower:div(haus,diameter)[0],length:length/1000,centerY:centerY/1000,diameterUpper:diameter[1],maximumCell:ws,markedHalfChordIncreaseLower:gain[0],normalizedMarkedLower:div(gain,diameter)[0],reachRelativeLower:div(R,diameter)[0],thetaEnd:t1};
+}
 function proveClosedInitial(){return certifyHuClosedInitialCaps(geometry(100,0,true),profile,parent.certify());}
 module.exports={certifyHuClosedInitialCaps,proveClosedInitial,makeClosedHuReference,transportClosedHuEnds,priceHuCompleteClosedSkin};
 function actualClosed(t,data,capSettings){
@@ -86,14 +104,15 @@ function actualClosed(t,data,capSettings){
   const i=l.weights.findIndex(z=>z[0]>=t);if(i<0)throw Error('material clock exceeded');const a=l.weights[Math.max(0,i-1)],b=l.weights[i],w=i? a[1]+(b[1]-a[1])*(t-a[0])/(b[0]-a[0]):b[1];
   if(w)now=apply(Q.base,now,Q.gauge,Q.J.bernsteinJets,l.options,l.controls.map(x=>w*x));
  }
- const ref=makeClosedHuReference(P.base,P.clipped,capSettings.meridianNodes??768);
- const initialCaps=transportClosedHuEnds(P.base,ref,old,old,capSettings),movingCaps=transportClosedHuEnds(Q.base,ref,old,now,capSettings);
+ const ref=makeClosedHuReference(P.base,P.clipped,capSettings.meridianNodes??768,capSettings.leg??0);
+ const initialCaps=transportClosedHuEnds(P.base,ref,old,old,capSettings),movingCaps=transportClosedHuEnds(Q.base,ref,old,now,{...capSettings,opening:Math.min(1,t/.8)});
  return {ref,old,now,initialCaps,movingCaps,base:P.base};
 }
 module.exports.actualClosed=actualClosed;
 if(require.main===module){
- if(process.argv[2]==='--world'){
-  const data=require('../computations/20261212-the-repositioned-Hu-shoulders-and-both-rounded-polar-disks.json'),t=Number(process.argv[3]??.8),settings={reflectionWidth:Number(process.argv[4]??.145),cut:.42};
-  const s=actualClosed(t,data,settings);console.log(JSON.stringify(priceHuCompleteClosedSkin(s.base,s.old,s.now,s.initialCaps,s.movingCaps,{end:s.ref.end,radial:71,longitudinal:11,capRings:14,capAngles:43})));
+ if(process.argv[2]==='--long-legs'){const g=geometry(100,0,true);console.log(JSON.stringify(certifyLongHuLegs(g,profile,940,690,4000)));}
+ else if(process.argv[2]==='--world'||process.argv[2]==='--long-world'){
+  const data=require('../computations/20261212-the-repositioned-Hu-shoulders-and-both-rounded-polar-disks.json'),t=Number(process.argv[3]??.8),settings=process.argv[2]==='--long-world'?{reflectionWidth:Number(process.argv[4]??.039),cut:.42,leg:.94,followNear:true}:{reflectionWidth:Number(process.argv[4]??.145),cut:.42};
+  const s=actualClosed(t,data,settings);console.log(JSON.stringify(priceHuCompleteClosedSkin(s.base,s.old,s.now,s.initialCaps,s.movingCaps,{end:s.ref.end,radial:71,longitudinal:11,capRings:settings.leg?26:14,capAngles:43})));
  }else console.log(JSON.stringify(proveClosedInitial()));
 }
