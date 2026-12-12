@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b797001c0c4a017d0787456c87a20bf51143787d。
+最近读过 README 的提交：2cfb9182e053c2841adb6d878a3e45c5d125b3fe。
 
 ## 近期已证明
+
+- [**R2119-independent-rational-hecke-traces-at-every-large-level**](results/R2119-independent-rational-hecke-traces-at-every-large-level.md) 已证明。任取原正规化子曲线上 k 个在 p 处超奇异 j 两两不同的有理点，其 k−1 个点差与各点全部短素数 Hecke 度零迹（留两素数）在有理自由群里同时独立，秩至少 ≫ k p^{1/8}/log p。由正则模型非特殊链交数直接读出模 p−1 的系数差，不要求 Merel 公因子非平凡。
 
 - [**R2119-simultaneous-separation-from-all-rational-supersingular-vertices**](results/R2119-simultaneous-separation-from-all-rational-supersingular-vertices.md) 已证明。每个有理超奇异起点 x，固定 ℓ=101 或 103，每个 q 在 cp^{1/8} 到两倍之间，有一个终点在 T_{ℓq}[x] 中系数恰为 w_x，且在任一别的有理起点或别的 1、ℓ、q′、ℓq′ 级均无贡献。将跨起点碰撞同源与 Frobenius 共轭比较，迫使小自同态交换。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal**](results/R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal.md) 已证明。在原 J_ns⁺(p) 上，素于 6p 的全部有理扭点恰等于有理尖点子群的相应部分，为阶 m 的循环群。以模 s 的 Cartier 不动微分、Steinberg 单子模及双陪集上的二阶差分控制生成元个数。排除 s | p+1 的奇阶超尖表示。
 
-- [**R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes**](results/R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes.md) 已证明。实际原直线差在 r 新正号精确 rp² 级也有 Eisenstein 商，阶至少 h/gcd(h,log_a r)，h 是 gcd(e,r+1) 的素于六部分。规定原根同余级同时检测两种符号的全部惯性与旋转配对，两符号总秩至少 ∑(m_s−1)(b_s−1)。用特征 s 的权二障碍去掉正号旧形式。
-
 ## 当前缺口和工作文件
 
-把超奇异点同时分离传到原有理点自由 Hecke 轨道，不经 Merel 非平凡假设。
+这给出全体充分大 p 上的自由秩下界，但未限制由同一超奇异点提升的非 CM 点与 CM 点之差，也未给出冲突的秩上界。
 
-从已发表的极小正则模型直接提取不同普通权分支之间的分量群读数。
+提高一个固定起点和全体有理起点的分离尺度，研究这些迹在分解因子上的支持与 CM 子群的交。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
