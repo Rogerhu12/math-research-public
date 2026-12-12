@@ -919,16 +919,21 @@ def price_closed_five_integrals(options,report,raw,times,X,N,lengths,mark,axis):
     from math import pi
     B=np.full((4,4),4.);np.fill_diagonal(B,0.)
     B[0,:]=2*pi;B[:,0]=2*pi;B[0,0]=4*pi
-    V=np.tile(lengths,(len(times),1))
-    bound=np.column_stack((raw[:,1],V))
+    perimeters=np.asarray(lengths)
+    if perimeters.ndim==1:perimeters=np.tile(perimeters,(len(times),1))
+    if perimeters.shape!=(len(times),3):raise ValueError('wrong physical mirror periods')
+    bound=np.column_stack((raw[:,1],perimeters))
     dual=np.linalg.solve(B,bound.T).T
     J=raw[:,0]-np.einsum('ij,ij->i',dual,bound)
     if min(J)<=0:raise ArithmeticError(('opposite quadratic signs',min(J),max(J)))
     scale=np.sqrt(J[0]/J)
     increments=np.linalg.solve(B,(bound[0]-scale[:,None]*bound).T).T
-    if np.max(abs(increments[:,1]-increments[:,2]))>1e-12:raise ValueError('long mirror symmetry lost')
     smallest=np.maximum(0,-np.min(increments[:,1:],axis=0))
-    old_radius=.29872095
+    # Force the common two long-mirror targets to be identical even on an uncalibrated parent.
+    difference=(perimeters[0,0]-perimeters[0,1])/4
+    smallest[1]=max(smallest[1],smallest[0]-difference)
+    smallest[0]=smallest[1]+difference
+    old_radius=options['single_root_moments'].get('old_radius',.29872095)
     X=X.reshape(-1,3);N=N.reshape(-1,3)
     trials=[]
     for guard in options['single_root_moments']['width_guards']:
@@ -949,7 +954,7 @@ def price_closed_five_integrals(options,report,raw,times,X,N,lengths,mark,axis):
         intercepts=scale[:,None]*axis+u[:,0,None]+u[:,1:3]
         spot=np.argmin(scale*old_radius-abs(u[:,0]))
         result=dict(width_guard=guard,initial_normal_offset=z0,initial_widths=width.tolist(),
-                    initial_diameter=10*r0,marked_margin=mark-.3*10*r0,
+                    initial_diameter=10*r0,marked_margin=mark+width[0]-width[1]-.3*10*r0,
                     required_original_radius=required(z0),
                     required_original_inner=float(np.max((r0-u[:,0])/scale)),
                     required_original_outer=float(np.max((r0+u[:,0])/scale)),
@@ -963,7 +968,9 @@ def price_closed_five_integrals(options,report,raw,times,X,N,lengths,mark,axis):
         trials.append(result)
         np.savez_compressed(report/('single-root-physical-five-integrals-'+str(len(trials))+'.npz'),
                             times=times,invariants=J,scale=scale,u=u,raw_moments=raw,intercepts=intercepts)
-    row=dict(all_clocks=len(times),minimum_invariant=min(J),maximum_invariant=max(J),
+    row=dict(all_clocks=len(times),physical_parent=options['single_root_moments'].get('parent','calibrated'),
+             initial_perimeters=perimeters[0].tolist(),maximum_initial_low_high_meridian_gap=float(max(abs(perimeters[:,0]-perimeters[:,1]))),
+             minimum_invariant=min(J),maximum_invariant=max(J),
              initial_invariant=J[0],scale_range=[min(scale),max(scale)],trials=trials)
     print('TRUE FIVE INTEGRALS FROM ONE POSITIVE SQUARE ROOT',json.dumps(row),flush=True)
     (report/'five-physical-integrals-and-the-diameter-required-by-the-real-positive-widths.json').write_text(json.dumps(row,indent=2)+'\n')
@@ -1011,7 +1018,31 @@ def mirror_expansion(options,root,cfg,V,K,n,scale,report,shared):
             marks.append([vals[0,0],vals[1,-1]])
         mk=np.asarray(arc.cardinal_rows(cfg),dtype=float)@np.array(marks)
         oldaxes=np.column_stack([np.interp(stamps,np.arange(len(mk)),mk[:,i]) for i in range(2)])
-        oldaxes*=np.exp(np.array(src_data['actual_scale_roots'])[:,:2])
+        if options['single_root_moments'].get('parent')=='original':
+            # Restore the uncalibrated parent, its true first derivatives and its moving mirror periods.
+            X0/=np.exp(axes)
+            N*=np.exp(axes)
+            N/=np.linalg.norm(N,axis=-1)[:,:,:,None]
+            mark0=oldaxes[0,0]-oldaxes[0,1]
+            ng,na=options['single_root_moments']['quadrature']
+            model=sampled_area_model(cfg,V,K,n,scale,shared,options,ng,na)
+            weights=np.asarray(arc.cardinal_rows(cfg),dtype=float)
+            data=model.pop('data')
+            F=(weights@data.reshape(len(data),-1)).reshape((len(weights),)+data.shape[1:])
+            del data
+            T=np.einsum('ij,jab->iab',weights,model['waists'])
+            quantities=[];arcs=[]
+            for stamp in stamps:
+                j=min(int(stamp),len(weights)-2);t=stamp-j
+                pos=(1-t)*F[j]+t*F[j+1];waist=(1-t)*T[j]+t*T[j+1]
+                quantities.append(integral_rows(pos,model,False)[0])
+                sp=np.linalg.norm(pos[1],axis=-1)
+                meridian=4*model['rv']@sp[:,[0,-1]]
+                equator=4*np.dot(model['wa'],np.linalg.norm(waist,axis=-1))
+                arcs.append([*meridian,equator])
+            AM=np.array(quantities);lengths=np.array(arcs)
+        else:
+            oldaxes*=np.exp(np.array(src_data['actual_scale_roots'])[:,:2])
         if np.max(abs(oldaxes[0]-[X0[0,0,0,0],X0[0,0,-1,1]]))>1e-8:raise ArithmeticError('wrong true marked axes')
         return price_closed_five_integrals(options,report,AM,stamps,X0,N,lengths,mark0,oldaxes)
     radius=.29872095;old_radius=np.max(np.linalg.norm(X,axis=1))
