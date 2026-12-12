@@ -1,0 +1,273 @@
+"""Bound the area over the complete JT54 movie using its time-polynomial physical Gram error."""
+from collections import Counter
+from functools import lru_cache
+from math import comb
+from pathlib import Path
+import importlib.util
+import json
+import os
+import sys
+
+from flint import arb as A, arb_mat as Matrix, arb_poly as Poly
+
+ONE=A(1)
+ZERO=A(0)
+
+
+def bisect_bernstein(row):
+    left, right = [], []
+    current = row
+    while current:
+        left.append(current[0])
+        right.append(current[-1])
+        current = [(x+y)/2 for x,y in zip(current,current[1:])]
+    return left, right[::-1]
+
+
+def positive(row):
+    a,b,c=row
+    return a>0 and a*c-b*b>0
+
+
+@lru_cache(maxsize=50000)
+def radial_moments(degree, level, address):
+    left=A(address)/(2**level)
+    right=A(address+1)/(2**level)
+    moments=[(right**(i+1)-left**(i+1))/(i+1) for i in range(degree+2)]
+    result=[]
+    for i in range(degree+1):
+        coefficients=[comb(degree,i)*comb(degree-i,k)*(-1)**k for k in range(degree-i+1)]
+        result.append(tuple(sum(c*moments[i+k+j] for k,c in enumerate(coefficients)) for j in (0,1)))
+    return result
+
+
+@lru_cache(maxsize=50000)
+def angle_moments(degree, level, address):
+    left=-ONE+A(2*address)/(2**level)
+    right=-ONE+A(2*address+2)/(2**level)
+    return [(right**(i+1)-left**(i+1))/(i+1) for i in range(degree+1)]
+
+
+def build_weights(W, degree, lower, upper, polar):
+    # Radial Bernstein coordinates run from 0 to 1; the angular Taylor coordinate runs from -1 to 1.
+    weights=[[[[ZERO for _ in range(degree+1)] for _ in range(2)] for _ in row] for row in W]
+    tolerance=A(".034")
+    leaves=0
+
+    def bounds(rows, angle):
+        answer=[]
+        for row in rows:
+            values=[p(angle) for p in row]
+            box=values[0]
+            for v in values[1:]:
+                box=box.union(v)
+            answer.append(box)
+        return answer
+
+    def visit(rows,rad_level,rad_address,ang_level,ang_address):
+        nonlocal leaves
+        left=-ONE+A(2*ang_address)/(2**ang_level)
+        right=-ONE+A(2*(ang_address+1))/(2**ang_level)
+        center=(left+right)/2
+        W0=[sum(comb(len(row)-1,i)*p(center) for i,p in enumerate(row))/(2**(len(row)-1)) for row in rows]
+        W0=[v.mid() for v in W0]
+        if not positive(W0):
+            raise ArithmeticError("nonpositive nominal material weight")
+
+        def admitted(box):
+            lo=[b-(1-tolerance)*v for b,v in zip(box,W0)]
+            hi=[(1+tolerance)*v-b for b,v in zip(box,W0)]
+            return positive(lo) and positive(hi)
+
+        if not admitted(bounds(rows,left.union(right))):
+            if rad_level+ang_level>24:
+                raise ArithmeticError("material weight cover failed to contract")
+            if not admitted(bounds(rows,center)):
+                halves=[bisect_bernstein(row) for row in rows]
+                for side in range(2):
+                    visit([pair[side] for pair in halves],rad_level+1,2*rad_address+side,ang_level,ang_address)
+            else:
+                for side in range(2):
+                    visit(rows,rad_level,rad_address,ang_level+1,2*ang_address+side)
+            return
+        leaves+=1
+        a,b,c=W0
+        det_root=(a*c-b*b).sqrt()
+        # Freeze the three coefficients of tr(B0 H), including its factor two at H12.
+        B=[c/det_root,-2*b/det_root,a/det_root]
+        angular=angle_moments(degree,ang_level,ang_address)
+        left_half=ang_address<2**(ang_level-1)
+        for m,(row,coef) in enumerate(zip(W,B)):
+            radial=radial_moments(len(row)-1,rad_level,rad_address)
+            if coef == 0:
+                continue
+            for k,vm in enumerate(angular):
+                # Splitting the two angle signs retains the interval Taylor tail.
+                negative=bool(left_half and k%2)
+                side=int(negative)
+                for i,(r0,r1) in enumerate(radial):
+                    rw=lower*r0+(upper-lower)*r1 if polar else r0
+                    v=coef*vm*rw
+                    # The sign split must also include changes of the off-diagonal spatial weight.
+                    if coef>0:
+                        weights[m][i][side][k]+=v
+                    elif coef<0:
+                        weights[m][i][1-side][k]+=v
+                    else:
+                        weights[m][i][0][k]+=v.union(ZERO)
+                        weights[m][i][1][k]+=v.union(ZERO)
+
+    visit(W,0,0,1,0)
+    visit(W,0,0,1,1)
+    return [[[Poly(pos[::-1]),Poly(neg[::-1])] for pos,neg in row] for row in weights],leaves
+
+
+def apply_weights(weights,H,degree):
+    result=[]
+    for k in range(7):
+        moment=ZERO
+        for m in range(3):
+            row=H[3*k+m]
+            if len(weights[m])!=len(row):
+                raise ValueError("inconsistent radial degree")
+            for poly,(pos,neg) in zip(row,weights[m]):
+                if len(poly)>degree+1:
+                    raise ValueError("insufficient angular degree")
+                moment+=(poly*pos)[degree]+(poly*neg)[degree]
+        result.append(moment)
+    return result
+
+
+def physical_patch(jt,section,destination):
+    cfg=jt.cfg
+    start,end=cfg['first'],cfg['last']
+    mesh=cfg['mesh']
+    fraction=A(str(cfg['fraction']))
+    refw=[fraction*(ONE/2 if i in (0,18) else ONE)/18+(1-fraction if i==9 else ZERO) for i in range(19)]
+    sums=[[ZERO]*7 for _ in range(start,end)]
+    stats=Counter()
+    degree=2*cfg['order']+2
+    for j in range(section,cfg['quadrant'],4):
+        # Same physical raw positions, angle polynomials, radial basis, and not-a-knot displacement as the JT54 proof.
+        raw=[(C*model[1][j]).tolist() for C,model in zip(jt.coeff,jt.models)]
+        W=[]
+        kernels=[]
+        for k in range(len(mesh)-1):
+            last=k+2==len(mesh)
+            G=[jt.make_field(M,k,cfg,last)[1] for M in raw]
+            block=[[sum(w*g[l][r] for w,g in zip(refw,G)) for r in range(len(G[0][l]))] for l in range(3)]
+            W.append(block)
+            kernel,count=build_weights(block,degree,1-mesh[k],1-mesh[k+1],last)
+            kernels.append(kernel)
+            stats['weight_subrectangles']+=count
+        angular,corrections=jt.layers[0]
+        nt=cfg['quadrant']
+        idx=j*angular//nt
+        knots=[A(z)/angular for z in range(-3,angular+4)]
+        local=Poly([A(2*j+1)/(2*nt),ONE/(2*nt)])
+        waves=jt.basis3(local,knots,idx)
+        lift=Matrix([[waves[idx+r][z] for z in range(4)] for r in range(4)])
+        table=Matrix([[z for row in M for z in row] for M in raw])
+        base=(jt.physical*table).tolist()
+        width=cfg['order']+1
+
+        def generate(i):
+            flat=base[i-3*start]
+            panel=[flat[r:r+width] for r in range(0,len(flat),width)]
+            for row,added in zip(panel,(corrections[i][idx]*lift).tolist()):
+                for n,val in enumerate(added):
+                    row[n]+=val
+            return [jt.make_field(panel,k,cfg,k+2==len(mesh),i%3==0) for k in range(len(mesh)-1)]
+
+        current=generate(3*start)
+        for span in range(start,end):
+            controls=[current]+[generate(3*span+i) for i in (1,2,3)]
+            for k in range(len(mesh)-1):
+                F=[s[k][0] for s in controls]
+                H=jt.bridgegram(F,W[k],current[k][1],controls[3][k][1])
+                moment=apply_weights(kernels[k],H,degree)
+                for n,val in enumerate(moment):
+                    sums[span-start][n]+=(mesh[k+1]-mesh[k])*val
+            current=controls[-1]
+        stats['angles']+=1
+        if j%12==section:
+            print("VERIFIED MATERIAL ENERGY PANEL",section,j,start,end,dict(stats),flush=True)
+    dest=destination/f'energy-section-{section}.json'
+    dest.write_text(json.dumps(dict(first=start,last=end,angles=stats['angles'],cover=stats['weight_subrectangles'],
+                                    moment=[[str(x) for x in row] for row in sums]),indent=2))
+    jt.jobs_out.put((section,stats,[]))
+
+
+def run(options,root,out):
+    task=options['joint_time_sections']['joint_area_energy']
+    cfg=json.loads((root/'joint-area-energy-controls.json').read_text())
+    if [cfg['sources'][0]['sha'],cfg['sources'][1]['sha']] != [
+        '9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8',
+        '90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef']:
+        raise ValueError("wrong physical source")
+    cfg['sources'][1]['input']='tangent-0.npz'
+    cfg['quadrant']=int(task['quadrant'])
+    cfg['order']=int(task['order'])
+    assert cfg['nt']==54 and cfg['limit']==.000457 and cfg['quadrant']%60==0
+    module_spec=importlib.util.spec_from_file_location('physical_jt54_area_energy',root/'joint-time-certified-source.py')
+    jt=importlib.util.module_from_spec(module_spec)
+    module_spec.loader.exec_module(jt)
+    jt.kernel=lambda:None  # The complete relative tensor bound is an input to this scalar calculation.
+    original=Path.cwd()
+    out=out.resolve()
+    root=root.resolve()
+    try:
+        os.chdir(root)
+        for first,last in task['parts']:
+            destination=out/f'physical-spans-{first}-{last}'
+            destination.mkdir(parents=True,exist_ok=True)
+            cfg.update(first=first,last=last)
+            control=root/f'jt-energy-{first}-{last}.json'
+            control.write_text(json.dumps(cfg))
+            jt.process=lambda section,left,right:physical_patch(jt,section,destination)
+            sys.argv=[str(root/'joint-time-certified-source.py'),str(control),str(destination)]
+            jt.main()
+            scale=jt.exact(__import__('numpy').load(cfg['sources'][0]['input'],allow_pickle=False)['x'][0]).exp()
+            physical=4*scale**2*jt.cfg['L']*jt.cfg['C']*jt.cfg['h']
+            sections=[json.loads((destination/f'energy-section-{i}.json').read_text()) for i in range(4)]
+            assert sum(s['angles'] for s in sections)==cfg['quadrant']
+            result=[[physical*sum(A(s['moment'][j][i]) for s in sections) for i in range(7)]
+                    for j in range(last-first)]
+            (destination/'scaled-energy-controls.json').write_text(json.dumps([[str(v) for v in row] for row in result],indent=2))
+    finally:
+        os.chdir(original)
+
+    if sorted(k for first,last in task['parts'] for k in range(first,last))!=list(range(54)):
+        return
+    rows=[]
+    for first,last in sorted(task['parts']):
+        f=out/f'physical-spans-{first}-{last}'/'scaled-energy-controls.json'
+        rows.extend([[A(x) for x in row] for row in json.loads(f.read_text())])
+    initial=rows[0][0]
+    def temporal_bounds(row,depth):
+        if depth==0:
+            box=row[0]
+            for x in row[1:]:
+                box=box.union(x)
+            return box
+        a,b=bisect_bernstein(row)
+        return temporal_bounds(a,depth-1).union(temporal_bounds(b,depth-1))
+    lo=temporal_bounds(rows[0],3)
+    for row in rows[1:]:
+        lo=lo.union(temporal_bounds(row,3))
+    # sqrt((1+.034)/(1-.034)) bounds the relative anisotropy of the conductivity.
+    eta=A(".035")
+    tol=A(".034")
+    assert (1+eta)**2*(1-tol)>1+tol
+    e=A(".000457")
+    initial_area=A("[23.548822658 +/- 8.98e-10]")
+    AW=initial_area.upper()/(1-e)
+    gap=AW*e**2/(2*(1-e))
+    total=lo-initial+A(0,1)*(2*e*eta*AW+gap)
+    Araw=initial_area+total
+    normalized_min=(initial_area.lower()/Araw.upper()).sqrt()
+    report=dict(all_raw_area=str(Araw),raw_area_change=str(total),static_weight_error=str(2*e*eta*AW),
+      raw_normalized_tube_lower=str((A(".298832")*normalized_min).lower()),
+      physical_input='JT54 full 108-span 457 ppm spatial tensor; 54 forward spans and exact complement symmetry')
+    (out/'complete-jt54-area-window.json').write_text(json.dumps(report,indent=2))
+    print('COMPLETE JT54 AREA FROM THE TRUE GRAM CONTROLS',json.dumps(report),flush=True)
