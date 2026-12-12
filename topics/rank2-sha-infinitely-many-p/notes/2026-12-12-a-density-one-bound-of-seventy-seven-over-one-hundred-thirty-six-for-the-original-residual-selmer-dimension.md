@@ -6,6 +6,8 @@ $$
 $$
 for a relative density-one set of rational primes $r$, including density one within each decomposition type. This concerns the original curve. The [strict quarter bound](2026-12-12-a-strict-quarter-bound-with-a-square-root-gap-for-the-actual-one-sided-period-and-the-original-selmer-dimension.md) on a positive lower logarithmic density set remains stronger there.
 
+For split study primes the [ordinary rational-block bound](2026-12-12-a-uniform-half-length-bound-for-every-rational-character-block-in-the-ordinary-cm-division-class-group.md) already gives the stronger bound $1+(1/2+o(1))\varphi(r-1)$ for $s_r$, even without a density exception. The new scope here is the inert case and the control of the actual one-sided period orders for both types.
+
 More precisely fix $32/17<A<2$, $X=R^A$. For all but $o(R/\log R)$ primes $R<r\le2R$ there are $\gg_A X/(R\log R)$ split primes $X<q\le2X$, $6r\mid q-1$, for which the following holds at **both** primes $(\lambda)$ over $q$. Let $d$ be the genuine one-sided marking of $E$ with just the new Euler at $\lambda$ removed. For every nontrivial character $\theta$ on the order-$r$ quotient and every place over $r$,
 $$
          s_r\le u:=v_{\zeta_r-1}\theta(d)
