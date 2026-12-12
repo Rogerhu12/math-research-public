@@ -1,4 +1,4 @@
-name: Measure characteristic uncertainty from the smooth conservative Codazzi increments
+name: Build continuous physical Cauchy trials with shared radial endpoints and independent residual audits
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -304,92 +304,99 @@ jobs:
                   return dict(angles=len(self.q),phases=self.t[:,0].tolist(),accepted=count,reason=reason,rows=rows)
 
 
-          def audit_characteristics(d,index,nq,nx):
-              C=Cauchy(d,nq,65)
-              C.t=np.array([[(1-np.cos(np.linspace(0,np.pi,65)[index]))/2]])
-              Hx=[];W=[];coeff=[];increments=[];hinc=[];physical=[];rows=[]
-              state=np.zeros((2,1,nq));x=0.;last=27/16
-              def flux(x,state):
-                  n,m,h,dh,speed,ch,frame=C.fields(x,state);A,B,C0,D,E,G=ch;dn,dm=state
-                  diss=speed.max(axis=1,keepdims=True)
-                  return np.stack((C.diff(dm)+A*dm+B*dn-C0*dh-diss*C.damping(dn),
-                                   C.diff(dh)+D*dm+E*dn-G*dh-diss*C.damping(dm)))
-              for target in np.linspace(0,last,nx+1):
+          def fftd_real(X):
+              k=np.arange(len(X)//2+1,dtype=float);k[5:]=0
+              return np.fft.irfft((1j*k)[:,None]*np.fft.rfft(X,axis=0),n=len(X),axis=0)
+          def certified_target_trial(dstar,index,N,patches,degree,modes,waist):
+              t=float(waist['t'][index-16]);model=Cauchy(dstar,N,65);model.t=np.array([[t]])
+              end=27/16;span=end/patches
+              z=-np.cos(np.arange(degree+1)*np.pi/degree)
+              mesh=np.concatenate([[0.]]+[p*span+(1+z[1:])*span/2 for p in range(patches)])
+              state=np.zeros((2,1,N));x=0.;snap=[];count=0
+              def derivatives(x,U):
+                  n,m,h,dh,sp,ch,_=model.fields(x,U);A,B,K,D,E,G=ch
+                  dn,dm=U;diss=float(sp.max())
+                  return np.stack((model.diff(dm)+A*dm+B*dn-K*dh-diss*model.damping(dn),
+                                   model.diff(dh)+D*dm+E*dn-G*dh-diss*model.damping(dm)))
+              for target in mesh:
                   while x<target-1.e-15:
-                      n,m,h,dh,speed,ch,frame=C.fields(x,state)
-                      step=min(1.6/nq,.35*C.dq/max(1.,float(speed.max())),target-x)
-                      f=flux(x,state);a=flux(x+step/2,state+step*f/2);b=flux(x+step/2,state+step*a/2);c=flux(x+step,state+step*b)
-                      state+=step*(f+2*a+2*b+c)/6;x=min(target,x+step);C.cache={x:C.geometry(x)}
-                  n,m,h,dh,speed,ch,frame=C.fields(target,state)
-                  H=np.sqrt(-C.geometry(target)[4]);Hx.append(np.log(H));coeff.append(ch)
-                  W.append(np.stack(((m[0]+H)/n[0],(m[0]-H)/n[0])))
-                  increments.append(state[:,0].copy());hinc.append(dh[0].copy());physical.append(np.stack((n[0],m[0])))
-              w=np.asarray(W);logH=np.asarray(Hx);cf=np.moveaxis(np.asarray(coeff),1,0);dr=last/nx
-              def angular(a):
-                  k=np.arange(nq//2+1);k[-1]=0
-                  return np.fft.irfft(1j*k*np.fft.rfft(a,axis=-1),n=nq,axis=-1)
-              def radial(a):
-                  out=np.zeros_like(a)
-                  for j in range(nx+1):
-                      i0=min(max(j-4,0),nx-8);ii=i0+np.arange(9);dj=ii-j
-                      coeff=np.linalg.solve(np.vander(dj,9,increasing=True).T,np.array([0.,1.,0.,0.,0.,0.,0.,0.,0.]))
-                      out[j]=np.tensordot(coeff,a[ii],axes=(0,0))/dr
-                  return out
-              def rhs(s,r):
-                  A,B,C,D,E,G=cf;v=(s+r)/2;h=s*r;diff=(s-r)/2;Sn=A*v+B-C*h;Sm=D*v+E-G*h
-                  return np.stack((Sm-s*Sn+diff*(hx-s*hq),Sm-r*Sn-diff*(hx-r*hq)),axis=1)
-              s,r=w[:,0],w[:,1];H=np.exp(logH);delta=-H**2
-              hx=radial(delta)/(2*delta);hq=angular(delta)/(2*delta)
-              physical=np.asarray(physical);n=physical[:,0];m=physical[:,1]
-              nq0,mq=angular(physical)[:,0],angular(physical)[:,1]
-              wq=np.stack(((mq+H*hq-s*nq0)/n,(mq-H*hq-r*nq0)/n),axis=1)
-              inc=np.asarray(increments);dndx,dmdx=np.moveaxis(radial(inc),1,0)
-              dn,dm=inc[:,0],inc[:,1];dh=np.asarray(hinc)
-              A,B,K,D,E,G=cf
-              rn=dndx-angular(dm)-A*dm-B*dn+K*dh
-              rm=dmdx-angular(dh)-D*dm-E*dn+G*dh
-              residual=np.stack(((rm-s*rn)/n,(rm-r*rn)/n),axis=1)
-              eps=1.e-20;ds=rhs(s+1j*eps,r).imag/eps;dd=rhs(s,r+1j*eps).imag/eps
-              diag=np.stack((ds[:,0],dd[:,1]),axis=1);cross=np.abs(np.stack((dd[:,0],ds[:,1]),axis=1)+wq)
-              points=C.q;bound=np.zeros((2,nq,2));bound[:,:,0]=1.;maxgain=1.
-              for j in range(nx):
-                  for div in range(max(1,int(np.ceil(dr*np.max(abs(diag[j])+cross[j])/.45)))):
-                      splits=max(1,int(np.ceil(dr*np.max(abs(diag[j])+cross[j])/.45)));step=dr/splits
-                      u=(div+.5)/splits
-                      adv=(1-u)*w[j,::-1]+u*w[j+1,::-1];a=(1-u)*diag[j]+u*diag[j+1];b=(1-u)*cross[j]+u*cross[j+1]
-                      err=(1-u)*abs(residual[j])+u*abs(residual[j+1])
-                      prev=bound.copy()
-                      for i in range(2):
-                          foot=points+step*adv[i]
-                          for channel in (0,1):prev[i,:,channel]=np.interp(foot,points,bound[i,:,channel],period=2*np.pi)
-                      source=b[:,:,None]*prev[::-1];source[:,:,1]+=err
-                      ex=np.exp(a*step);mult=np.where(abs(a)>1.e-8,np.expm1(a*step)/np.where(abs(a)>1.e-8,a,1),step)
-                      bound=ex[:,:,None]*prev+mult[:,:,None]*source
-                  maxgain=max(maxgain,float(np.max(bound[:,:,0])))
-              result=dict(index=index,angles=nq,radii=nx+1,max_speed=float(abs(w).max()),max_angular_derivative=float(abs(wq).max()),
-                          residual_sup=float(abs(residual).max()),residual_final=float(abs(residual[-1]).max()),
-                          global_log_gronwall=float(dr*np.sum((diag+cross).max(axis=(1,2)))),
-                          initial_gain_final=float(bound[:,:,0].max()),initial_gain_all=maxgain,
-                          residual_error_final=float(bound[:,:,1].max()),chart_separation=float(np.min(abs(s-r))))
-              Es,Er=bound[0,:,1],bound[1,:,1];span=abs(s[-1]-r[-1]);rem=span-Es-Er
-              result.update(physical_residual_n=float(np.max(abs(rn))),physical_residual_m=float(np.max(abs(rm))),
-                            remaining_final_separation=float(np.min(rem)))
-              if np.min(rem)>0:
-                  en=abs(n[-1])*(Es+Er)/rem
-                  em=2*H[-1]*(abs(r[-1])*Es+abs(s[-1])*Er)/(span*rem)
-                  J={30:((1.601586,1.727365),(1.822778,4.313759)),
-                     32:((1.850348,1.195095),(1.945793,4.650188))}[index]
-                  result.update(implied_n_error=float(en.max()),implied_m_error=float(em.max()),
-                                implied_load_errors=[float(a*en.max()+b*em.max()) for a,b in J])
-              print('PHYSICAL_INCREMENT_ERROR_DIAGNOSTIC',json.dumps(result),flush=True)
-              return result
-          
+                      sp=model.fields(x,state)[4].max()
+                      dt=min(1.3/N,.30*model.dq/max(1.,sp),target-x)
+                      u=derivatives(x,state);v=derivatives(x+dt/2,state+dt*u/2)
+                      w=derivatives(x+dt/2,state+dt*v/2);y=derivatives(x+dt,state+dt*w)
+                      state+=dt*(u+2*v+2*w+y)/6;x=min(target,x+dt);model.cache={x:model.geometry(x)};count+=1
+                  b,a,v,gamma=model.geometry(target)[3]
+                  snap.append(np.fft.rfft(state[:,0]*(b*v)[None,:],axis=1)[:,:modes+1]/N)
+              snap=np.asarray(snap);anchors=snap[::degree].copy()
+              assert np.max(np.abs(anchors[0]))==0
+              V=np.polynomial.chebyshev.chebvander(z[1:-1],degree-2)
+              coeffs=[]
+              for p in range(patches):
+                  Z=z[1:-1,None,None]
+                  ref=(1-Z)*anchors[p]/2+(1+Z)*anchors[p+1]/2
+                  interior=(snap[p*degree+1:(p+1)*degree]-ref)/(1-Z**2)
+                  B=np.linalg.solve(V,interior.reshape(degree-1,-1)).reshape(interior.shape);coeffs.append(B)
+              coeffs=np.asarray(coeffs)
+              name=f'physical-raw-increment-{patches}-{degree}-{modes}.npz'
+              np.savez_compressed(name,anchors=anchors,bubble=coeffs,time=np.array([t]),extent=np.array([end]))
+              Q=2048;theta=2*np.pi*(np.arange(Q)+.37)/Q;kk=np.arange(modes+1)
+              shift=np.exp(1j*kk*(.37*2*np.pi/Q))
+              def real(a):return np.fft.irfft(a*shift*Q,n=Q,axis=-1)
+              def geometry(X):
+                  P,U,V,H,M,Q=X;den=np.linalg.norm(np.cross(V,U),axis=1)
+                  n=np.cross(V,U)/den[:,None];G=dot(V,V);F=dot(U,V);E=dot(U,U)
+                  Ex=2*dot(H,U);Fx=dot(H,V)+dot(U,M);Gx=2*dot(M,V)
+                  Eq=2*dot(M,U);Fq=dot(M,V)+dot(U,Q);Gq=2*dot(Q,V)
+                  rx=(Ex*G+E*Gx-2*F*Fx)/(2*den**2)
+                  rq=(Eq*G+E*Gq-2*F*Fq)/(2*den**2)
+                  nq=(np.cross(Q,U)+np.cross(V,M))/den[:,None]-rq[:,None]*n
+                  form=np.stack([dot(v,n) for v in (H,M,Q)])
+                  fq=np.stack([dot(v,nq)+dot(fftd_real(v),n) for v in (H,M,Q)])
+                  def ch(X):
+                      a,b=dot(U,X),dot(V,X)
+                      return (G*a-F*b)/den**2,(E*b-F*a)/den**2
+                  xx,qxx=ch(H);xq,qqx=ch(M);xqq,qqq=ch(Q)
+                  return form,fq,den,rx,rq,(xq-qqq,qqx,xqq,xx-qqx,qxx,xq)
+              resmax=np.zeros(4);enddiff=None;mingap=np.inf;minn=np.inf;peak=None
+              for p in range(patches):
+                  cs=coeffs[p];dc=np.polynomial.chebyshev.chebder(cs,axis=0)
+                  for zz in np.r_[-1.,np.polynomial.legendre.leggauss(degree+3)[0],1.]:
+                      x=(p+(1+zz)/2)*span;B=np.polynomial.chebyshev.chebval(zz,cs)
+                      Bz=np.polynomial.chebyshev.chebval(zz,dc)
+                      left,right=anchors[p],anchors[p+1]
+                      F=(1-zz)*left/2+(1+zz)*right/2+(1-zz**2)*B
+                      Fx=((right-left)/2-2*zz*B+(1-zz**2)*Bz)*2/span
+                      raw=real(F);rawq=real(1j*kk*F);rawx=real(Fx)
+                      I,Iq,sd,sx,sq,ch=geometry(model.P(x,theta));J,Jq,*_=geometry(model.M(x,theta))
+                      f=I+t*(J-I);fq=Iq+t*(Jq-Iq);change=J-I;changeq=Jq-Iq
+                      p0=t*(1-t)*(change[0]*change[2]-change[1]**2)
+                      pq=t*(1-t)*(changeq[0]*change[2]+change[0]*changeq[2]-2*change[1]*changeq[1])
+                      dn,dm=raw/sd;nx,mx=rawx/sd-(raw/sd)*sx;nq,mq=rawq/sd-(raw/sd)*sq
+                      h0,m0,n0=f;hq0,mq0,nq0=fq;n=n0+dn;m=m0+dm
+                      dh=(p0+2*m0*dm+dm**2-h0*dn)/n
+                      dhq=(pq+2*mq0*dm+2*m0*mq+2*dm*mq-hq0*dn-h0*nq-dh*(nq0+nq))/n
+                      A,B,C,D,E,G=ch;R1=nx-mq-A*dm-B*dn+C*dh;R2=mx-dhq-D*dm-E*dn+G*dh
+                      H=np.sqrt(-(I[0]*I[2]-I[1]**2));s=(m+H)/n;r=(m-H)/n
+                      values=np.array([abs(R1).max(),abs(R2).max(),abs((R2-s*R1)/n).max(),abs((R2-r*R1)/n).max()])
+                      if max(values[2:])>max(resmax[2:]):peak=[float(x),int(p)]
+                      resmax=np.maximum(values,resmax);mingap=min(mingap,float(abs(s-r).min()));minn=min(minn,float((-n).min()))
+                      if p==patches-1 and zz==1.:
+                          rr=waist['tensor'][:,index-16];cf=np.fft.rfft(rr,axis=1)/rr.shape[1]
+                          ff=np.exp(1j*np.arange(cf.shape[1])*(.37*2*np.pi/Q))
+                          cf[:,-1]*=.5
+                          orig=np.fft.irfft(cf*ff*Q,n=Q,axis=1)
+                          enddiff=np.max(abs(np.stack((dn,dm))-orig),axis=1).tolist()
+              out=dict(index=index,angles=N,patches=patches,degree=degree,modes=modes,held_angles=Q,
+                       held_radii=patches*(degree+5),residual_sup=resmax.tolist(),worst_characteristic=peak,
+                       minimum_separation=mingap,minimum_minus_n=minn,terminal_frozen_input_difference=enddiff,steps=count)
+              print('ANCHORED_TRUE_CAUCHY_TRIAL',json.dumps(out),flush=True)
+              return out
           if __name__=='__main__':
               index=int(os.environ['SECTION']);d=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
-              os.environ['BALANCED_D']=str(d);results=[]
-              for n,nx in ((384,128),(768,256),(1024,512)):
-                  results.append(audit_characteristics(d,index,n,nx))
-                  Path('riemann-error-diagnostic.json').write_text(json.dumps(results))
+              os.environ['BALANCED_D']=str(d);waist=np.load('physical-768-1.6875.npz');results=[]
+              for N,patch,degree,modes in ((768,32,8,96),(1024,64,10,144)):
+                  results.append(certified_target_trial(d,index,N,patch,degree,modes,waist))
+                  Path('anchored-waist-trials.json').write_text(json.dumps(results))
           RATES
           python -m py_compile *.py
           pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
@@ -408,6 +415,11 @@ jobs:
                   assert pre+".npz" in f.namelist() and all("/" not in p for p in f.namelist())
                   for p in f.namelist():(out/p).write_bytes(f.read(p))
           PY
+      - name: Restore the pinned 768-point terminal trace for independent comparison
+        run: |
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16566560870/zip > waist.zip
+          echo '9df0adeea09e6c5651372fb23a5453241c83ae5d282a6e0b6c48a01ee18a7cde  waist.zip' | sha256sum -c -
+          unzip -p waist.zip physical-768-1.6875.npz > physical-768-1.6875.npz
       - name: March both Codazzi equations and the physical position from the exact framed waist
         run: |
           python - <<'PY'
@@ -421,7 +433,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: increment-waist-constants-${{ matrix.part }}
-          path: riemann-error-diagnostic.json
+          name: true-waist-anchored-trials-${{ matrix.part }}
+          path: |
+            physical-raw-increment-*.npz
+            anchored-waist-trials.json
           retention-days: 30
 
