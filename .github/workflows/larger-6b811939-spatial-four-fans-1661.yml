@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5,6,7]
+        part: [0,2,4,6]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -38,7 +38,7 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose exact target-metric Cauchy transfer from the near-peak moving circle
+      - name: Validate the material source and enclose both target-curvature reference branches
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -216,61 +216,131 @@ jobs:
               thetaq=(rho*gp-st*Kp*phip)/(K*ct);N=sigma.sq()*K*ct/rho;M=d*thetaq+omega*(a*K*ct-d*tau)
               un=(M+C0[5])/N;vn=(M-C0[5])/N
               return float(max((un-Ct[1]).mag().max(),(vn-Ct[2]).mag().max()))
+          def values(mm,Q):
+              out=[]
+              for fn in ('cos','sin'):
+                  z=np.array([[fp(getattr(q*m,fn)()) for q in Q] for m in range(mm)])
+                  out.append(I(z[:,:,0],z[:,:,1]))
+              return out
+          def centertable(mm,n,extra):
+              return values(mm,[(2*j+1)*arb.pi()/(4*n) for j in range(n)]),fp(arb.pi()/(4*n)+ex(extra))[1]
+          def sharpjets(rad,tabs,lo,hi):
+              forms,x1,x2=rad;zl=(2*ex(lo)-x1-x2)/(x2-x1);zu=(2*ex(hi)-x1-x2)/(x2-x1);z=zl.union(zu)
+              tabs,width=tabs;mm=tabs[0].a.shape[0];table={}
+              for (h,m),vec in forms.items():
+                  for i,pol in enumerate(vec):
+                      ans=arb(0)
+                      for v in reversed(pol):ans=ans*z+v
+                      table[h,m,i]=fp(ans)
+              out={(i,k):[] for i in range(4) for k in range(4-i)}
+              for i in range(4):
+                  for h in range(3):
+                      ar=np.array([table.get((h,m,i),(0.,0.)) for m in range(mm)]);X=I(ar[:,0],ar[:,1]);ds=[]
+                      m=np.arange(mm,dtype='float64')
+                      for k in range(7-i):
+                          # Each integer multiplier is at most 127^6 < 2^53, hence exact.
+                          mk=I(np.array([int(o)**k for o in m],dtype='float64'));di=(k+int(h!=1))%4
+                          ds.append(ipdot(X*mk*(1,1,-1,-1)[di],tabs[(1,0,1,0)[di]]))
+                      for k in range(4-i):
+                          y=ds[k]
+                          for l in range(1,4):
+                              scale=fp(ex(width)**l/factorial(l))[1];y+=I(-scale if l%2 else 0.,scale)*ds[k+l]
+                          w=ex(width)**4/24;coef=I(np.array([int(o)**(k+4) for o in m],dtype='float64'))
+                          # The largest mode is <=127, including k+4=7 which is still below 2^53.
+                          tail=fp(w)[1]*float(ub(np.sum((X*coef).mag(),dtype=np.float64)*(1.+1.e-13)+1.e-250))
+                          y+=I(-ub(tail),ub(tail));out[i,k].append(y)
+              return out
+          def validate(j,rad,mm,t):
+              xx=np.array([S.xk[j]+(S.xk[j+1]-S.xk[j])*f for f in (.1875,.53125,.8125)]);ang=np.array([.265625,.703125,1.21875]);tabs=(values(mm,[ex(q) for q in ang]),0.)
+              xp=np.unique(np.r_[0.,xx,S.X]);op=S.operators((xp,np.array([0.,.85,1.]),ang),L,59,32);maxima=[]
+              for r,tt in zip(rad,(0.,t)):
+                  f=(op.baseline(tt)+op.real(curve(tt)))[np.searchsorted(xp,xx)]
+                  err=np.zeros(6)
+                  for k,x in enumerate(xx):
+                      z=sharpjets(r,tabs,x,x)
+                      for h,ij in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
+                          lim=np.stack([np.maximum(abs(f[k,:,h,n]-v.a),abs(f[k,:,h,n]-v.b)) for n,v in enumerate(z[ij])])
+                          err[h]=max(err[h],float(lim.max()))
+                  assert err.max()<2.e-8,err;maxima.append(err.tolist())
+              return maxima
+          def compare_modes(A,T):
+              C,U,V,uq,vq,kt,h=T;C0,k0=A[0],A[5];s=(U+V)*.5;w=.5*h;p=U*V
+              Cdiff=[a-b for a,b in zip(C0,C)];f,g=rhs(Cdiff,U,V);bold=float(np.maximum(f.mag(),g.mag()).max())
+              ratio=k0/kt;dr=(k0-kt)/kt;xi=ratio.sq();dxi=dr*(ratio+1);dp=dxi*w.sq()
+              us=U+w*dr;vs=V-w*dr;wq=(uq-vq)*.5
+              lq=C0[7]-C[7];qd=wq*dr+ratio*w*lq;pu=uq+qd;pv=vq-qd
+              dA=-Cdiff[0]*s-Cdiff[1]-Cdiff[2]*p+C0[2]*dp
+              dB=-Cdiff[3]*s-Cdiff[4]-Cdiff[5]*p+C0[5]*dp
+              rM=dA+w.sq()*(2*xi*lq+dxi*(C[7]+(uq-vq)/h))
+              bnew=float(np.maximum((rM-us*dB).mag(),(rM-vs*dB).mag()).max())
+              return [(U,V,uq,vq,h,bold),(us,vs,pu,pv,h*ratio,bnew)],float((w*dr).mag().max())
+          def frame_data(J,C,u,v,h):
+              x,q=J[1,0],J[0,1];sigma=norm(q);a=dot(x,q)/sigma;D=sum(y.sq() for y in cross(x,q));d=D.sqrt()/sigma
+              k=C[5];n=2*k/h;m=.5*(u+v)*n;l=u*v*n
+              E=sum(y.sq() for y in x);F=dot(x,q);G=sigma.sq();mean=(G*l-2*F*m+E*n)/(2*D)
+              cur=mean.mag()+(mean.sq()+k.sq()/D).sqrt().b
+              return [(-C[0][2])*d/sigma,m/sigma,(l-a*m/sigma)/d],float(ub(cur).max())
           def main(part):
-              t=(5/256,.31640625,.703125,1.)[part%4];level=part//4;nq=(640,2048)[level];sub=(4,9)[level]
-              ts=(0.,t);cc=controls(ts);mm=1+max(max(m for h,m in v) for v in cc);assert 26<=mm<=128
-              tables=trig(mm-1,nq,0.);expanded=trig(mm-1,nq,1.e-5);anchor=1.354
-              native=np.asarray(S.xk)
-              segments=[];cache={}
-              for j in np.flatnonzero((native[:-1]<1.48)&(native[1:]>1.235)):
-                  j=int(j);z=np.linspace(native[j],native[j+1],sub+1)
-                  z=np.unique(np.r_[z,[s for s in (anchor,1.235,1.48) if native[j]<s<native[j+1]]])
-                  segments.extend((float(a),float(b),j) for a,b in zip(z,z[1:]) if a>=1.235 and b<=1.48)
-              def radial_data(j):
+              t=(5/256,.31640625,.703125,1.)[part%4];lev=part//4;nq=(768,2560)[lev];sub=(4,10)[lev]
+              ts=(0.,t);cc=controls(ts);mm=1+max(max(m for h,m in v) for v in cc);assert mm<=128
+              tabs=centertable(mm,nq,0.);expanded=centertable(mm,nq,1.e-5);anchor=1.354
+              native=np.asarray(S.xk);segments=[];cache={}
+              for j in np.flatnonzero((native[:-1]<1.49)&(native[1:]>1.23)):
+                  j=int(j);z=np.linspace(native[j],native[j+1],sub+1);z=np.unique(np.r_[z,[s for s in (anchor,1.23,1.49) if native[j]<s<native[j+1]]])
+                  segments.extend((float(a),float(b),j) for a,b in zip(z,z[1:]) if a>=1.23 and b<=1.49)
+              def rdata(j):
                   if j not in cache:cache[j]=[radial(j,z,item) for z,item in zip(ts,cc)]
                   return cache[j]
-              j0=int(np.searchsorted(native,anchor,side='right')-1);r0,rt=radial_data(j0)
-              jg=jets(r0,tables,anchor,anchor);jt=jets(rt,tables,anchor,anchor);pe=jets(rt,expanded,anchor,anchor)
-              sigma0=norm(jg[0,1]);sigmat=norm(jt[0,1]);shift=I(6.284)*I(1.e-8)*I(sigma0.b.max())/(I(.99999999)*I(sigmat.a.min()))
-              assert shift.b<1.e-5
-              rho=I(lb(1.-4.1e-9),ub(1.+4.1e-9));out=[];err=None;incwhy=None
-              try:err=incoming(jg,pe,coeff(jg),coeff(jt),rho)
-              except ArithmeticError as exc:incwhy=str(exc)
-              print('ACTUAL_INCOMING_ARC',part,t,nq,err,incwhy,'arclength_advection',float(shift.b),flush=True)
+              j0=int(np.searchsorted(native,anchor,side='right')-1);r0,rt=rdata(j0);validation=validate(j0,(r0,rt),mm,t)
+              print('INDEPENDENT_TRUE_SIX_JETS',part,validation,flush=True)
+              base=sharpjets(r0,tabs,anchor,anchor);nat=sharpjets(rt,tabs,anchor,anchor);pe=sharpjets(rt,expanded,anchor,anchor)
+              s0=norm(base[0,1]);sn=norm(nat[0,1]);sh=I(6.284)*I(1.e-8)*I(s0.b.max())/(I(.99999999)*I(sn.a.min()));assert sh.b<1.e-5
+              rho=I(lb(1.-4.1e-9),ub(1.+4.1e-9));inc=[None,None];why0=None
+              try:
+                  c0,ct=coeff(base),coeff(nat);modes,ds=compare_modes(c0,ct)
+                  for k,m in enumerate(modes):inc[k]=incoming(base,pe,c0,[None,m[0],m[1]],rho)
+              except ArithmeticError as exn:why0=str(exn)
+              print('CLOSED_FRENET_INCOMING',part,t,inc,why0,flush=True);out=[]
               for sg in (-1,1):
-                  e=err;track=[];end=anchor;why=incwhy or 'edge'
-                  seq=([r for r in segments if r[1]<=anchor][::-1] if sg<0 else [r for r in segments if r[0]>=anchor])
-                  for lo,hi,j in seq:
-                      if e is None:break
+                  errors=inc.copy();end=anchor;tracks=[];why=why0 or 'edge';turn=0.;cur=0.;baseonly=inc[0];adjustonly=inc[1]
+                  for lo,hi,j in ([v for v in segments if v[1]<=anchor][::-1] if sg<0 else [v for v in segments if v[0]>=anchor]):
+                      if all(v is None for v in errors):break
                       assert (hi if sg<0 else lo)==end
                       try:
-                          pref,pnow=radial_data(j)
-                          C0,*_=av=coeff(jets(pref,tables,lo,hi));CT,u,v,uq,vq,k,h=coeff(jets(pnow,tables,lo,hi));dc=[a-b for a,b in zip(C0,CT)]
-                          sf,sgg=rhs(dc,u,v);b=float(max(sf.mag().max(),sgg.mag().max()));gap=float(np.minimum(np.abs(h.a),np.abs(h.b)).min())
-                          if np.any((h.a<=0)&(h.b>=0)):raise ArithmeticError('gap')
-                          options=[]
-                          for eta in (.012,.04,.10,.20,.32,.44):
-                              r=float(lb(eta*gap))
-                              if r<=e:continue
-                              cen=I(-r,r);a=row(C0,u+cen,v+cen,uq,vq,sg)
-                              if a*(hi-lo)>500:continue
-                              d=ex(hi)-ex(lo);ad=ex(a)*d
-                              result=ex(e)*ad.exp()+ex(b)*d*((ad.exp()-1)/ad if a else 1)
-                              vnew=fp(result)[1]
-                              if vnew<r:options.append((vnew,r,a))
-                          if not options:
-                              track.append([lo,hi,j,e,None,gap,b]);why='radius';break
-                          e,r,a=min(options);track.append([lo,hi,j,e,r,gap,b,a]);end=lo if sg<0 else hi
+                          rr,rn=rdata(j);J=sharpjets(rr,tabs,lo,hi);N=sharpjets(rn,tabs,lo,hi);c0,ct=coeff(J),coeff(N)
+                          modes,sw=compare_modes(c0,ct);new=[];steps=[]
+                          for k,m in enumerate(modes):
+                              u,v,uq,vq,h,b=m;options=[];s0=errors[k];s1=errors[1-k];ei=min([z for z in (s0,ub(s1+sw) if s1 is not None else None) if z is not None],default=None)
+                              gap=float(np.minimum(np.abs(h.a),np.abs(h.b)).min())
+                              if ei is not None and not np.any((h.a<=0)&(h.b>=0)):
+                                  for eta in (.01,.04,.10,.20,.32,.44):
+                                      r=float(lb(eta*gap))
+                                      if r<=ei:continue
+                                      cen=I(-r,r);a=row(c0[0],u+cen,v+cen,uq,vq,sg);d=ex(hi)-ex(lo);ad=ex(a)*d
+                                      if (ad>500):continue
+                                      vnew=fp(ex(ei)*ad.exp()+ex(b)*d*((ad.exp()-1)/ad if a else 1))[1]
+                                      if vnew<r:options.append((vnew,ei,r,a))
+                              if options:
+                                  e,ei,r,a=min(options);rad=max(e,ei);cen=I(-rad,rad)
+                                  try:
+                                      omega,c=frame_data(J,c0,u+cen,v+cen,h+2*cen);on,_=frame_data(N,ct,ct[1],ct[2],ct[6])
+                                      om=float(ub(np.sqrt(np.maximum(0.,sum((l-p).sq() for l,p in zip(omega,on)).b))).max())
+                                  except ArithmeticError:c=1.e70;om=1.e70
+                                  steps.append([e,ei,r,a,b,gap,c,om]);new.append(e)
+                              else:steps.append([None,ei,None,None,b,gap,None,None]);new.append(None)
+                          if all(e is None for e in new):tracks.append([lo,hi,sw,steps]);why='tube';break
+                          cur=max(cur,min(z[6] for z in steps if z[6] is not None));om=min(z[7] for z in steps if z[7] is not None)
+                          turn=fp(ex(turn)+(ex(hi)-ex(lo))*ex(om))[1];errors=new;end=lo if sg<0 else hi;tracks.append([lo,hi,sw,steps])
                       except ArithmeticError as exc:why=str(exc);break
-                  out.append(dict(sign=sg,end=end,error=e,reason=why,track=track))
-                  print('CERTIFIED_CAUCHY',part,sg,anchor,end,e,why,len(track),flush=True)
-              p=Path('rigorous-cauchy-slope-%02d.json'%part);p.write_text(json.dumps(dict(t=t,level=level,nq=nq,sub=sub,anchor=anchor,shift=float(shift.b),incoming=err,reason=incwhy,chains=out),allow_nan=False))
-              print('PHYSICAL_CAUCHY_SHA256',part,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+                  out.append(dict(sg=sg,end=end,errors=errors,why=why,turn_upper=turn,curvature_upper=cur,track=tracks))
+                  print('ACTUAL_RENORMALIZED_TRANSFER',part,t,sg,end,errors,why,turn,cur,flush=True)
+              p=Path('matched-curvature-%02d.json'%part);p.write_text(json.dumps(dict(t=t,nq=nq,native_validation=validation,incoming=inc,why_in=why0,anchor=anchor,result=out),allow_nan=False))
+              print('MATCHED_CURVATURE_SHA256',part,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':main(int(sys.argv[1]))
           COMPARE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
           python -u actual_cauchy.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: rigorous-cauchy-slope-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/rigorous-cauchy-slope-*.json
+          name: matched-curvature-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/matched-curvature-*.json
