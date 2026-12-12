@@ -29,3 +29,5 @@
 - [R2507](results/R2507-directed-material-radii-for-finite-pose-characteristics.md) 263 时相全射影分离和三重横截保持在半宽 4.40887e−12 的材料方盒。
 
 - [R2511](results/R2511-exactly-three-continuous-characteristic-clocks-and-certified-elliptic-complement.md) 指定射线全时三段严格根数 1、0、2，窗内横截且补集椭圆。
+
+- [R2519](results/R2519-continuous-time-half-order-control-at-a-moving-real-material-characteristic.md) 特征随时横移给出负时间范数中的空间半阶估计，R2511 射线邻锥适用全时。
