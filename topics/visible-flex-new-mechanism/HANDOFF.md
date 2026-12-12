@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：462d841d23092a2eff0ff1ba0e27169c68263036。
+最近已读公开根与本题 README 的提交：109f7936239e67a5d3b303db2319c5e08baabf50。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -34,7 +34,7 @@
 
 [实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
 
-[66整弦同共形类](results/R940-one-common-conformal-class-on-the-entire-66-chord-motion-and-the-optimal-scalar-window.md) 单Poisson重标保t*=8639/8640双签与管。首弦一腰弧迫>21 ppm，已作前33隙长度线性化。余全域时差与实物精化。
+[84弦以真中球为g](results/R940-eighty-four-whole-chords-sharing-the-actual-middle-sphere-metric-at-1499-ppm.md) 18993797叶全过，初径<2.98774、管≥.29885、1499 ppm，末轴差>.89807877。留作诱导靶和混合靶对照。
 
 [118弦914 ppm及三网](results/R940-the-full-cubic-volume-and-three-synchronized-meshes-for-the-118-interval-motion.md) 初径<2.98712、全管≥.298725、末0<1−t≤.0911/180双签，左端两距>.30000027/.00006652 D₀。缺1 ppm与固定精化。
 

@@ -451,3 +451,5 @@
 - 2026-12-12 09:00:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻结混合整时加密](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-fixed-positive-mixture-through-three-successive-space-and-time-degrees) 367时峰815→718→756→677 ppm，度26/36实腰焦1.0042/1.0136，拟合网漏峰。续末层加独立整腰时钟。 归档 A 早期共形钟、应力和分离姿势未决条目。
 
 - 2026-12-12 09:03:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控真腰回代](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#enforcing-both-the-full-seam-acceleration-and-the-pole-product-throughout-time) 527时整腰速度精确，t=107/480转率仅.007704，沿旧K回代焦6.29269。改独立修一喷再接平带。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 接入度36与44两张时间和角网的物形导数。
+
+- 2026-12-12 09:07:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [84弦以真中球为g](results/R940-eighty-four-whole-chords-sharing-the-actual-middle-sphere-metric-at-1499-ppm.md) 18993797叶全过，初径<2.98774、管≥.29885、1499 ppm，末轴差>.89807877。留作诱导靶和混合靶对照。 私库根更新数学负责人和独立复核条款，改 .github/workflows/actual-dual-partial-pull-continuation.yml 后恢复双仓拉取，B续统筹，C并查五姿核心。另改 .github/workflows/arclength-oval-direct-physical-positions.yml 以测两种整腰一喷改法。
