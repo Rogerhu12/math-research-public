@@ -40,7 +40,7 @@ def field(raw,C,r,nu,phase,slope,accel):
         pad[:,:len(k)]=nu*C[i]*mult*(1j*k[None,:,None])**order
         return np.fft.irfft(pad,n=nu,axis=1)
     y=np.stack((evaluate(0,0),evaluate(1,0),evaluate(0,1),evaluate(2,0),evaluate(1,1),evaluate(0,2)))
-    chi,dr,dd=taper(r);ix=np.flatnonzero(chi<1.-1e-14)
+    chi,dr,dd=taper(r);ix=np.flatnonzero((r<.085)|(r>1.041))
     if len(ix):
         shifts=nu*phase[ix]/TAU;rounded=np.rint(shifts).astype(int)
         if max(abs(shifts-rounded))>2e-8:raise ArithmeticError('the original collar must use aligned true world values')
@@ -127,7 +127,7 @@ def solve(bank,orbit,t,ref,nu):
     return best,[lo,hi]
 
 
-def phase_at(r,t,amp,orbit,tc,dc,gain):
+def phase_at(r,t,orbit,tc,dc,gain):
     j=np.clip(np.searchsorted(tc,t,side='right')-1,0,len(tc)-2);s=(t-tc[j])/(tc[j+1]-tc[j]);s=s*s*(3-2*s)
     vals=gain*((1-s)*dc[j]+s*dc[j+1]);sp=make_interp_spline(RADIAL,vals,k=5,
               bc_type=([(1,0.),(2,0.)],[(1,0.),(2,0.)]))
@@ -154,7 +154,7 @@ def run(c,parent,make,geom,saved):
     for gain in (0.,.25,.5,.75,1.):
         rows=[]
         for t in tt:
-            bp=phase_at(sites,float(t),1.,orbit,tc,dc,gain)
+            bp=phase_at(sites,float(t),orbit,tc,dc,gain)
             z=field(*full[t],sites,nu,*bp);r=aligned.inspect(z,ref,sites,nu,c['flag'],c['tube'],t==1.);r['t']=float(t);rows.append(r)
         rec['independent'].append(dict(gain=gain,sections=rows));save()
         print('ACTUAL FREE-RADIAL HU CLOCK AFTER ITS COMPLETE SLOPE WINDOW',gain,aligned.angular.peaks(rows),rows[-1]['signed'],flush=True)
