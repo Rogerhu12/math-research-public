@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2312（The integral zero-cycle obstruction after principalizing the K3 residue and its exact generic division cost）**。常数域分裂原通常类后，K3 单剩余类的 Bloch–Ogus 二次微分为 $\pm\nu_*([Y]-[O])$ 模 $p^e$。泛点用 Poincaré 交数送至 $-6p^eP$，除深度至多 $e$。提升至 $e+s$ 须常数域次数被 $p^{2s}$ 整除，同时分裂仿射类的最小次数精确为 $p^{2(e+s)}$。[完整证明](results/R2312-the-integral-zero-cycle-obstruction-after-principalizing-the-k3-residue-and-its-exact-generic-division-cost.md)。
+
 - **R2311（An exact dyadic denominator from positive original theta derivatives at the minimum two-type weights）**。一个正的平方和仅用 $O(X)$ 个原截面真导数，最大权至多 $(2X+1)(2X)^j$，每个主角素数恰用最小权。整个约分分母的平方根恰为 $\prod_{X<p\le2X}p^{(j+1-t_p)_+}$，无外因子或筛分数操作。预筛后的共同乘子对数高度 $O(X/\log X)$。[完整证明](results/R2311-an-exact-dyadic-denominator-from-positive-original-theta-derivatives-at-the-minimum-two-type-weights.md)。
 
 - **R2310（A uniform bound for unit norm indices in all bounded-degree unramified extensions of the CM tower）**。固定 $p$ 的所有野层及所有度至多 $D$ 的未分歧 Galois $p$ 扩张，整个单位范数指数统一有界，深层域均从有限批旧域基变。正常权的单位范数性可由同一固定旧层的范数判定。标记初等扩张中，每个权的普通有理 Iwasawa 模新增 $\Gamma$ 初等因子相同。[完整证明](results/R2310-a-uniform-bound-for-unit-norm-indices-in-all-bounded-degree-unramified-extensions-of-the-cm-tower.md)。
