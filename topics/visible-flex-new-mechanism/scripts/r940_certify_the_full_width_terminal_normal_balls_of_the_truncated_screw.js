@@ -15,7 +15,7 @@ function refine(rows) {
     return children;
 }
 
-function run() {
+function run(timeNeighborhood=false) {
     const cfg={...config,radiusNumerator:905,radiusDenominator:1000,focalNumerator:95,focalDenominator:100};
     const base=certifyCurrentMetric(cfg,1024,128);
     if(!base.defined) throw Error('frequency cover failed');
@@ -23,7 +23,7 @@ function run() {
     for(let band=0;band<64;band+=8)
         focal.push(verifyCurvaturePolynomial(base,cfg,band,band+8,19,95,100));
     if(focal.some(v=>v.failed)) throw Error('focal price failed at the short-path radius');
-    const h=base.g.Q(cfg.h1,1000),pair=[],layers=[[320,64,8],[640,112,16],[1280,144,32]];
+    const endpoint=base.g.Q(cfg.h1,1000),h=timeNeighborhood?[base.g.Q(155499,100000)[0],endpoint[1]]:endpoint,pair=[],layers=[[320,64,8],[640,112,16],[1280,144,32]];
     let rows;
     for(const [F,n,bins] of layers) {
         const cells=phaseCells(base,cfg,...h,F,n);
@@ -32,8 +32,8 @@ function run() {
         rows=refine(unresolved);
     }
     if(rows.length) throw Error('terminal latitude or longitudinal pairs remain');
-    return {cfg,focal,pair};
+    return {cfg,pitchInterval:h,focal,pair};
 }
 
-if(require.main===module) console.log(JSON.stringify(run(),null,2));
+if(require.main===module) console.log(JSON.stringify(run(process.argv.includes('--time-neighborhood')),null,2));
 module.exports={run};
