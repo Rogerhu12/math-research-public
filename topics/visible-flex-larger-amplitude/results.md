@@ -57,3 +57,5 @@
 - [R2258](results/R2258-uniform-physical-realization-of-the-nonnegative-wave-cone-on-overlapping-saddle-charts.md) 把任意重叠的鞍区正波锥提升为全时全域的实际 C² 物面变分。先取平衡测度无法承载的公共切口，再分离求解，消去所有不同小室间的混波。
 
 - [R2349](results/R2349-a-short-fixed-input-movie-and-the-positive-two-wave-decomposition-on-its-saddle-patches.md) R2151 全时同初面严格微缩后整域 <22.202547 ppb。负曲率开集上的正短缺可由一个慢法图和两根正波修正到主阶。
+
+- [R2262](results/R2262-a-shared-height-on-a-moving-transverse-field-with-independent-position-corrections.md) 共用一个标量高度，叠加各时独立的实位移。六张初面的误差峰均在末时。第 3 张 21 钟峰 .423697 ppb，格上曲率峰 3.013496，位置改动 <.00007554。
