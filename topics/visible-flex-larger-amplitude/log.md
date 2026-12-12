@@ -15,3 +15,5 @@
 2026-12-12 04:17 UTC Astra-larger-6b811939-20261207 R2379. Recompute the full physical second jets and the actual Gram error on the moving annuli. Strong uniform precompression overshoots the original error at all seven clocks. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 04:17 UTC Astra-larger-6b811939-20261207 R2350. Use actual slow and fast parity to remove all amplitude denominators in the cubic physical wave solve, including where both amplitudes vanish. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 04:18 UTC Astra-larger-6b811939-20261207 R2405. Use the exact cofactor identity for the scalar compatibility condition and solve a positive elliptic torus equation for the unresolved residual. Continue the whole metric and tube checks on the current physical inputs.
