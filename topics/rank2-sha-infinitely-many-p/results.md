@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2369（One compatible unit disk solution of all two-type rotation equations and the exact cost at every prefix）**。选定每个分裂素的同一取向，单位方向要求一次整差分像，收缩方向要求二次，另一嵌入只要求整系数。对两型同时在单位圆盘有一组逐阶相容、紧子盘绝对收敛的旋转差分解，当且仅当所保留的通常主部全部无限。任一前缀最小倍数恰为惯性阶乘与普通二次逆公分母之积，闭单位盘额外复代价为 $\exp(o(N))$。[完整证明](results/R2369-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md)。
+
 - **R2368（One small-height division point marks every study prime and the affine fields have an exact common discriminant）**。全体 $p\mid N$ 一起只需一枚高度 $O(p_{\min}^{-1/2})$ 的真除点作标记。仿射域给处处未分歧的循环 $N$ 次覆盖及相同判别式，$E_{225}$ 同倍区间在全部相关分歧处有同局部代数。若所有原余秩均至少二，同一判别式的域数大于 $N^2$。[完整证明](results/R2368-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md)。
 
 - **R2367（An infinite elementary ring class tower with one fixed rank-zero norm kernel, exact primary lengths and cohomologically trivial descent）**。对密度一 $r$，以真联合初形最小次数 $\kappa$ 选一固定循环范数核 $A/K$ 和无限初等反圆分塔。每层 $D$ 上点群及整个通常 Sha 有限且 $v_r\#\Sha(A/D)=2\kappa[D:K]$。限制得所有子群不变量，核限制满射，主群上同调平凡。[完整证明](results/R2367-an-infinite-elementary-ring-class-tower-with-one-fixed-rank-zero-norm-kernel-exact-primary-lengths-and-cohomologically-trivial-descent.md)。
