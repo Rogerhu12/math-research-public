@@ -171,3 +171,26 @@ There is a separate obstruction to interpreting this distributional derivative a
  \le\eta\langle |s_1|+|s_2|\rangle.
 \]
 The first inequality follows by integration. For the second, the periodic tensor \(\operatorname{diag}(s_2(y),-s_1(x))\) has zero divergence and is pointwise orthogonal to \(S\). Pair and integrate by parts. At zero error and \(S_0\ne0\) the complete set of achievable constant strains is precisely \(\mathbb R S_0\); for \(E=a S_0\) take \(f=a,\ w=-a\nabla u\). In particular at a nonumbilic point a nonzero constant conformal strain cannot be supplied by this separable cell. The result concerns this frozen cell with periodic correctors. It does not preclude changing the macroscopic material velocity, the true extrinsic film, or the underlying cell design. Related membrane and bending compatibility for periodic shells is studied by Nassar and Weber in [Effective isometries of periodic shells](https://arxiv.org/abs/2310.08531).
+
+
+### Optimizing one target over an interval of physical times
+
+In the preceding price, let the time-dependent data be continuous in the common normalized round chart, with positive uniform minima for \(\rho_t,P_t,J_t\). Allow every probability density \(v\) in \(L^2(d\sigma)\) as a possible common target. Then \(\min_v\max_t C_t(v)\) has a unique minimizer. Indeed its objective is uniformly strongly convex and coercive; the nonnegative unit-mass constraint is weakly closed. There is a probability measure \(\alpha\) on the compact time interval, supported on the maximizers at the optimum, for which \(v\) also minimizes \(\int C_t(v)d\alpha(t)\). One proof applies convex minimax to this continuous linear functional of the compact convex set of time probabilities and the convex density constraint. Weighted infima are upper semicontinuous in the time probability, so its maximum is attained. Equality of the two optimal values and evaluation at the primal minimizer force support on the worst times and weighted optimality.
+
+Put
+\[
+ w=\int {d\alpha(t)\over \rho_tP_t},\qquad b=\int {d\alpha(t)\over P_t},
+ \qquad s_t={\int r_t(v-\rho_t)d\sigma\over J_t}.
+\]
+The constrained optimum has a continuous representative
+\[
+             v(x)=\frac{[\,b(x)-\int s_t r_t(x)d\alpha(t)-\lambda\,]_+}{w(x)}
+\]
+for a scalar \(\lambda\) making its integral one. At the optimum the variational inequality gives that \(v\) also minimizes the same scalar quadratic with the rank-one gradients frozen at their actual values. Its unit-mass nonnegative solution has the stated form. The functions \(r_t\) and the scalars \(s_t\) are continuous on the compact parameter set, so uniform continuity in \(x\) follows. A positive lower bound on the chosen physical comparison density is an additional check when converting the correction to a Riemannian comparator.
+
+For two or more actual times one gets a target-independent lower bound without optimizing functions on a spatial lattice. Choose any weights \(\alpha_i>0\) summing to one and minimize this weighted price even over **signed** densities of integral one. Set \(r_0=1,\ a_0=1,\ a_i=\int r_i\rho_i\,d\sigma\), and \(D_{00}=0,\ D_{ii}=J_i/\alpha_i\) for \(i>0\), with all off-diagonals zero. Solve the positive definite system
+\[
+ \sum_j\left[D_{ij}+\int{r_i r_j\over w}d\sigma\right]\theta_j
+      =\int{r_i b\over w}d\sigma-a_i .
+\]
+Then the unconstrained minimizing density is \((b-\sum_j\theta_jr_j)/w\); its weighted cost is a lower bound for the worst-time cost of **every** common positive target. The only zero direction of the diagonal penalty is the constant-coordinate direction, which the weighted Gram term strictly detects, proving invertibility. Equality on the weighted nonnegative problem holds if this minimizing density is nonnegative. Independently, a mixture of the actual time densities with fixed nonnegative scalar coefficients is a positive common target with a directly evaluable upper price. The integrals can be bounded by the preceding local mass test. This construction concerns the squared physical normal-speed price for normalized canonical area and the first integrated-mean constraint; it does not equate that price with a finite-amplitude metric error.
