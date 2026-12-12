@@ -331,3 +331,5 @@
 - R940 已证明 [五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。
 
 - R940 已证明 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
+
+- [第五球完整仿射末态及逐材共形因子的下界](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#完整仿射补帽的实际末态与逐材共形余量)。真实建设场谱 .595460294、焦比1.08256953。两端自由仿射并可逐材共形伸缩时，36列有理输入箱的谱误差仍大于 .005900985。
