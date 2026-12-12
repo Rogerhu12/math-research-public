@@ -49,7 +49,7 @@ def fit(table,kn,interp,M,trust,initial,weight):
     return C,dict(valid=True,working_peak=float(o.x[m]),objective=float(o.fun))
 
 
-def solve(d):
+def solve(d, completed_bank=False):
     ctx.prec=180;receipt=d.read('exact_partial_curved_profile_setup_before_reducing_the_world_response.json')
     if receipt.get('finished',False):raise ValueError('different completed world')
     if receipt['selected'] is not None or any(v.get('status')==0 for v in receipt['programs']):
@@ -84,7 +84,9 @@ def solve(d):
         cap,marks,ends=stage.endpoints(cap,marks,ends)
         frs=[(np.asarray(v,dtype=np.int64),int(k)) for v,k in receipt['axes']];axes=[a/k for a,k in frs]
     kn=np.unique(np.r_[0.,.13,.31,.51,.69,.82,.92,1.]);zero=np.zeros((len(kn),3,three.op.DIM),np.int64)
-    ep=lambda c:three.directed_endpoint(d,cap,marks,ends,frs,c,DEN)
+    terminal_chord=tuple(ends)
+    if len(terminal_chord)!=2:raise ValueError("incomplete actual terminal diameter chord")
+    ep=lambda c:three.directed_endpoint(d,cap,marks,terminal_chord,frs,c,DEN)
     inc=ep(zero)
     if not inc['valid']:raise ArithmeticError('combined old true macros')
     radius=lambda v:np.nextafter(float((arb(v['D'])/10).upper()),np.inf)
@@ -105,37 +107,49 @@ def solve(d):
     ranks=np.unique(np.r_[np.linspace(0,len(tt)-1,25,dtype=int),np.argsort(-spec[:,0])[:10],np.argsort(-spec[:,1])[:10]])
     datak=sorted(data2);choose=[datak[i] for i in np.unique(np.linspace(0,len(datak)-1,min(6,len(datak)),dtype=int))]
     time_ids=np.unique(np.r_[ranks,[int(np.argmin(abs(tt-t))) for t in choose]])
-    table=[];pool=[]
-    for t,mode in [*[(float(tt[j]),int(j)) for j in time_ids],*[(float(t),-1) for t in choose]]:
-        if mode>=0:
-            grams,_=three.dual_rows(d.pos[mode],d.tang[mode],axes,9);laws=None;geo=[]
-        else:
-            hx,ht,F,s=data2[t];grams=[]
-            laws=three.actual_laws(hx,ht,axes,True,physical_scale=s)
-            geo=three.geometry(F,s,r,axes)
-        table.append((t,grams,laws,geo))
-        for A,b,slot in grams+geo:
-            for row in A:
-                norm=np.linalg.norm(row)
-                if norm>1.e-14:pool.append(row/norm)
-        if laws is not None:
-            for row in laws[1]:
-                norm=np.linalg.norm(row)
-                if norm>1.e-14:pool.append(row/norm)
-    if not pool:raise ArithmeticError('empty physical response space')
-    a=np.array(pool);E,V=np.linalg.eigh(a.T@a)
-    good=np.flatnonzero(E>1.e-10*E[-1])[-16:];M=V[:,good].T.copy()
-    M/=np.maximum(abs(M).max(axis=1,keepdims=True),1.e-15)
-    S.update(response_rows=len(pool),response_basis_count=len(M),time_sections=len(table),intrinsic_and_geometry_times=choose);save()
-    proposals=[]
-    for trust,ini,cost in ((.005,.00025,[.08,.08,.36,.12]),(.013,.0006,[.15,.12,.75,.15]),(.024,.0012,[.045,.045,.18,.08])):
-        a,info=fit(table,kn,d.parent.interpolate,M,trust,ini,cost)
-        S['programs'].append(info)
-        if a is not None:
-            proposals.append((len(S['programs'])-1,a))
-            np.savez_compressed(d.output/BANK,source=RUN,partial_sha=HASH,denominator=DEN,programs=[j for j,_ in proposals],
-                                fields=np.stack([v for _,v in proposals]),knots=kn,axes=np.array([a for a,b in frs]),axis_denominators=[b for a,b in frs])
-        save()
+    if completed_bank:
+        prior=d.read('partial_completed_curved_programs_before_endpoint_pricing.json')
+        if prior['finished'] or prior['parent']!=source or prior['partial_run']!=RUN or prior['partial_zip']!=HASH or prior['reference']!=d.view['reference_sha'] or prior['checked_axes']!=receipt['axes'] or prior['trials'] or not np.array_equal(prior['baseline'],baseline):raise ValueError('different completed optimization stage')
+        with np.load(d.previous/BANK,allow_pickle=False) as z:
+            if int(z['source'])!=RUN or str(z['partial_sha'])!=HASH or int(z['denominator'])!=DEN or not np.array_equal(z['knots'],kn) or not np.array_equal(z['axes'],np.array([v for v,_ in frs])) or not np.array_equal(z['axis_denominators'],np.array([b for _,b in frs])):raise ValueError('wrong saved physical direction bank')
+            ids=z['programs'].tolist();laws=z['fields'].copy()
+        if ids!=[j for j,x in enumerate(prior['programs']) if x['valid']] or not ids or laws.shape!=(len(ids),*zero.shape):raise ArithmeticError('incomplete returned solved fields')
+        proposals=list(zip(ids,laws))
+        for key in ('response_rows','response_basis_count','time_sections','intrinsic_and_geometry_times','programs'):S[key]=prior[key]
+        S['recovered_completed_world_programs']=ids;save()
+        print('recovered completed Cartesian shear programs without solving them again',ids,S['response_rows'],S['time_sections'],flush=True)
+    else:
+        table=[];pool=[]
+        for t,mode in [*[(float(tt[j]),int(j)) for j in time_ids],*[(float(t),-1) for t in choose]]:
+            if mode>=0:
+                grams,_=three.dual_rows(d.pos[mode],d.tang[mode],axes,9);laws=None;geo=[]
+            else:
+                hx,ht,F,s=data2[t];grams=[]
+                laws=three.actual_laws(hx,ht,axes,True,physical_scale=s)
+                geo=three.geometry(F,s,r,axes)
+            table.append((t,grams,laws,geo))
+            for A,b,slot in grams+geo:
+                for row in A:
+                    norm=np.linalg.norm(row)
+                    if norm>1.e-14:pool.append(row/norm)
+            if laws is not None:
+                for row in laws[1]:
+                    norm=np.linalg.norm(row)
+                    if norm>1.e-14:pool.append(row/norm)
+        if not pool:raise ArithmeticError('empty physical response space')
+        a=np.array(pool);E,V=np.linalg.eigh(a.T@a)
+        good=np.flatnonzero(E>1.e-10*E[-1])[-16:];M=V[:,good].T.copy()
+        M/=np.maximum(abs(M).max(axis=1,keepdims=True),1.e-15)
+        S.update(response_rows=len(pool),response_basis_count=len(M),time_sections=len(table),intrinsic_and_geometry_times=choose);save()
+        proposals=[]
+        for trust,ini,cost in ((.005,.00025,[.08,.08,.36,.12]),(.013,.0006,[.15,.12,.75,.15]),(.024,.0012,[.045,.045,.18,.08])):
+            a,info=fit(table,kn,d.parent.interpolate,M,trust,ini,cost)
+            S['programs'].append(info)
+            if a is not None:
+                proposals.append((len(S['programs'])-1,a))
+                np.savez_compressed(d.output/BANK,source=RUN,partial_sha=HASH,denominator=DEN,programs=[j for j,_ in proposals],
+                                    fields=np.stack([v for _,v in proposals]),knots=kn,axes=np.array([a for a,b in frs]),axis_denominators=[b for a,b in frs])
+            save()
     candidates=[zero];ends=[inc];ids=[None]
     for i,a in proposals:
         for k in (1,2,4,8,16):
