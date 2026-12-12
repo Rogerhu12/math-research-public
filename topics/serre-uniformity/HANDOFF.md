@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：f84b4d8e93186bb0e4d7cc7f899156a562424e7f。
+最近读过 README 的提交：7b4f15cfde6889690d9baef0d4462bd2516f8bd8。
 
 ## 近期已证明
+
+- [**R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching**](results/R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching.md) 已证明。新原域匹配可全部落在同一有理二次扭的好素数上。对每个参数，分裂且四阶惯性处三标记全不消失，三或六阶惯性处绝对赋值的总对数代价 ≤96 log(fp)。用高斯格模二的特征向量及 Eisenstein 三椭圆积的联合形变理想证明，秩下界不变。
 
 - [**R2119-a-single-frobenius-lift-through-the-full-two-primary-class-tower**](results/R2119-a-single-frobenius-lift-through-the-full-two-primary-class-tower.md) 已证明。同号辅助 ℓ≡3 mod4 在原 K 惰性时，每个分歧 r（包括二、三）均为模 ℓ 平方。设 d=v₂(ℓ+1)，原二类群中每个阶 2^k≥4 的循环因子再给出次数 2^{min(k,d)−1} 的独立 Kummer 扩张，所有 Frobenius 像被唯一指定。三分歧时另给三挠的理想平方检验。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-common-odd-minimum-cancels-the-entire-elliptic-factor-over-the-cartan-field**](results/R2119-a-common-odd-minimum-cancels-the-entire-elliptic-factor-over-the-cartan-field.md) 已证明。若两个保留极化有相同的奇最小值 N≤√p 且 N≡3 mod4，适当定向后 U₂ 在所有真极点和实尖点有完全相同的椭圆因子。商减一在每个真极点的精确赋值是 min(⌈n/2⌉,⌈n′/2⌉)·(−v_q(j)/p)，两深度不同，实处有相同对数主项。
 
-- [**R2119-fixed-length-products-of-the-oriented-theta-ratios-at-every-integral-height**](results/R2119-fixed-length-products-of-the-oriented-theta-ratios-at-every-integral-height.md) 已证明。若 log⁺|j|≥cp（含所有充分大的整 j），任意 M≥p^ν 个保留极化中，固定 k 阶不同 U₅ 的乘积取值至少 M^k p^{−o(1)} 种。因此所有高度下原虚二次域内的乘法秩与支撑分裂素数个数均趋于无穷。利用椭圆函数最近零极点及正弦子和剔除法处理退化参数。
-
 ## 当前缺口和工作文件
 
-原二类群已逐层限制同号辅助素数，但若没有此类辅助层，或只有大原素，则约束不够；仍需把几何或旋转类群的限制施于单个原素。
+支撑可避开全部非标量惯性，不能直接由原曲线坏素数数目限制。须在好约化下利用赋值可除性和更精细的分裂信息。
 
-在奇标量粘合上区分原二挠的分解类型，继续检验有限极点的多重乘积分离。
+在好约化匹配行上利用十六次幂及高度常数，把实秩转为无类群损失的模 p 赋值秩。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。

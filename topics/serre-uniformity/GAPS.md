@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching**](results/R2119-removing-all-nonscalar-inertia-from-the-odd-gluing-matching.md) 已证明。新原域匹配可全部落在同一有理二次扭的好素数上。对每个参数，分裂且四阶惯性处三标记全不消失，三或六阶惯性处绝对赋值的总对数代价 ≤96 log(fp)。用高斯格模二的特征向量及 Eisenstein 三椭圆积的联合形变理想证明，秩下界不变。
+
+支撑可避开全部非标量惯性，不能直接由原曲线坏素数数目限制。须在好约化下利用赋值可除性和更精细的分裂信息。
+
 [**R2119-a-single-frobenius-lift-through-the-full-two-primary-class-tower**](results/R2119-a-single-frobenius-lift-through-the-full-two-primary-class-tower.md) 已证明。同号辅助 ℓ≡3 mod4 在原 K 惰性时，每个分歧 r（包括二、三）均为模 ℓ 平方。设 d=v₂(ℓ+1)，原二类群中每个阶 2^k≥4 的循环因子再给出次数 2^{min(k,d)−1} 的独立 Kummer 扩张，所有 Frobenius 像被唯一指定。三分歧时另给三挠的理想平方检验。
 
 原二类群已逐层限制同号辅助素数，但若没有此类辅助层，或只有大原素，则约束不够；仍需把几何或旋转类群的限制施于单个原素。
