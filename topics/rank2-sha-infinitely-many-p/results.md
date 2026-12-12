@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2516（One rational auxiliary prime and the Gaussian saturation index of the original integral Selmer image）**。单个有理素数的高斯饱和指数 $J=[\mathbf Z_p[i]W:W]$ 有两型全部深度的精确分布。各 $p>Y$ 的乘积整除高斯 Frobenius 第一不变量。所有 $Y$ 上三阶矩发散当且仅当同一原曲线目标成立。[完整证明](results/R2516-one-rational-auxiliary-prime-and-the-gaussian-saturation-index-of-the-original-integral-selmer-image.md)。
+
 - **R2515（Cross-reducing the actual ring class derivative reads the signed adelic coefficient at half the Brandt depth）**。惯性 $q,t\equiv-1\bmod120$ 的交叉约化有向点 $S_{q,t}$ 在实际有限群里同时读所有好公因子的有符号系数。$r^a\parallel d$ 时阶赋值 $(a-t_r/2-e_{q,t}-w_q)_+$，最优时仅需 $a>t_r/2$。两型兼容。[完整证明](results/R2515-cross-reducing-the-actual-ring-class-derivative-reads-the-signed-adelic-coefficient-at-half-the-brandt-depth.md)。
 
 - **R2514（Uniform congruence mixing for Heegner derivative sums on closed isogeny walks and a bound on the remaining ramified classes）**。非回溯 Heegner Witt 算子在新标记边空间两步范数 $\le\ell^{-1/10}$。R2510 的完整 $p^a$ 单位范数、确切阶及饱和模同时可令额外分歧素数数目绝对有界。即使并入全部二阶类，剩余指数仍达判别式的 $1/2-\epsilon$ 次幂。[完整证明](results/R2514-uniform-congruence-mixing-for-heegner-derivative-sums-on-closed-isogeny-walks-and-a-bound-on-the-remaining-ramified-classes.md)。
