@@ -21,3 +21,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.862.** [A subcritical index bound on both rows by comparison with one fixed Shimura curve](results/R57-862.md). R848 整族两行同时有 t≤(50/67+o(1))p，故 p 消去辅助簇在 K 上的通常主部。用两种高度的乘积和整余切比较得到真指数 2t。原主部首层仍可能非零。
 
 - **R57.863.** [Total length instead of exponent, at the actual coefficient depth](results/R57-863.md). 实际系数精度下正负检验的损失相加，R848 整族的辅助主部总长度至多 2t，原曲线 Ш[p] 维数也至多 2t。单素数经典检验同时控制原曲线和二次扭的总长度。
+
+- **R57.864.** [Gauss sum divisions and a power saving at each divisibility threshold](results/R57-864.md). 令 e=p−1，k 为常数倍 p³/(ℓ² log ℓ) 的下整。惰性时 t<e/2−k，分裂时 t<5e/8−k，各素位指数都小于 e−k。两行共用同一个常数。
