@@ -51,6 +51,10 @@ jobs:
                   ('353c95ca5396aaf113f796516dc1baaa2c1b7ca3','joint-time-position-source.py','scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py')):
                   subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',revision],check=True)
                   (root/name).write_bytes(subprocess.check_output(['git','show',revision+':topics/visible-flex-new-mechanism/'+relative]))
+          if options.get('joint_time_sections',{}).get('higher_tube'):
+              revision='69148cc02bfbdcb6bc6d35a0183bcb8dc946a8d8'
+              relative='topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py'
+              (root/'t18-certified-source.py').write_bytes(subprocess.check_output(['git','show',revision+':'+relative]))
           corr=options.get('calibration_archive')
           continuation=options.get('continued_moment_archive') or options.get('mirror_moment_archive') or options.get('constrained_moment_archive') or options.get('priced_constrained_archive') or options.get('joint_time_sections',{}).get('correction')
           sample=options.get('joint_time_sections',{}).get('area_extrema_archive')
