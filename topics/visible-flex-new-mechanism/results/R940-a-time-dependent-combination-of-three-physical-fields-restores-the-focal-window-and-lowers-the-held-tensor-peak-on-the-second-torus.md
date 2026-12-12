@@ -166,3 +166,37 @@ The coupled-knot quarter-step and the two-field proposal have identical dyadic s
 Of its 381 slabs, 285 agree coefficient by coefficient with the previously certified quarter-step. Separate focal and global double-normal covers passed on all 96 changed slabs. The unchanged initial surface gives $D_0\le2.58859401$. The whole family has reach at least $0.258859401$, signed marked motion above $0.307816533653D_0$ and $0.580653354703D_0$ and unmarked separation above $0.189415532827$. On 990 times and 13,092 material sites, the lower and upper relative errors against the *same* initial tensor moved from $(0.48563298,0.84661642)$ to $(0.48561390,0.84650017)$. The archived coefficients and per-block continuous certificates are in run 48934138888, artifact 16600430409, SHA-256 `1d4de768de07893ebe5b6547f8ead68cde5adf03092c0228386a06c4d697f264`.
 
 A separate physical update releases the initial shape with the original material map. Trial 12 reduced the peak relative to its own initial tensor from $0.86111868$ to $0.84581974$ and the maximum harmonic area wave discrepancy from $0.06215554$ to $0.06018825$. Against the parent's fixed comparison tensor its peak increased to $0.86129186$. Its sampled focal and two signed rolling ratios were $0.99895747,0.99615582,0.99688467$. Its own endpoint radius and continuous geometry require a separate proof. The physical coefficients are in run 48930546980, artifact 16599945953, SHA-256 `3fcb818dd12453ed330ba96af5f9e154bdb83196a34f24367a94fdf211d6de7a`.
+
+### Two strict focal obstructions in the ninth registered physical world
+
+For the selected ninth world the initial diameter is between $2.59809407151$ and $2.59855711$. Moving the focal and ordered chord feet off the original tensor grid, then evaluating their dyadic jets with directed arithmetic, gave two strict violations. The larger focal ratio computed with the **lower** initial diameter exceeds $1.0013653771$. With the diameter upper bound, the moving focal and two signed chord searches reached $1.00154384296$, $0.99667082962$, and $0.99787030516$. Its two signed material witnesses still exceed $0.304446564343D_0$ and $0.576244497838D_0$, and its unmarked separation exceeds $0.184318960513$. The separate metric reductions of this exact world remain valid. Its geometry requires a change in physical shape. The tested feet belong to run 48933903549, artifact 16600326146, SHA-256 `32f445da6d2c72f9aba6e15aca6dd5574528f33c4c0008d5bf9578e049f0df19`.
+
+### A single physical contact controls both projectively transformed supporting balls
+
+Let the original compact embedded oriented surface have reach at least $r>0$. Take $H_c(x)=x/(1+c\cdot x)$ with $w_x=1+c\cdot x>0$ on the surface, an invertible linear map $L$, and a single scale $s>0$. Every old tangent ball gives an exact quadratic inequality on the whole new image. At $x$, use either center $o=x\pm r n(x)$ and put
+\[
+ Q_o=I+oc^T+co^T+(|o|^2-r^2)cc^T .
+\]
+The sufficient inequality at that contact is
+\[
+ w_x\,\lambda_{\max}(L^{-T}Q_oL^{-1})\ \le\ s\,|L^{-T}(n+c(n\cdot x))|.
+\]
+If it holds for both signs at every old contact, the complete transformed image $sLH_c(M)$ has reach at least $r$. This test only needs the original point and its unit normal. Local position and normal enclosures may be used independently on each parameter cell.
+
+Indeed $y=H_c(z)$ gives $1-c\cdot y=1/w_z>0$, and
+\[
+ f_o(y)=|(I+oc^T)y-o|^2-r^2(1-c\cdot y)^2
+      =(1-c\cdot y)^2(|z-o|^2-r^2)\ge0.
+\]
+The polynomial vanishes at $y_0=H_c(x)$. Its quadratic part is $Q_o$, and $\nabla f_o(y_0)/2=\mp r(n+c(n\cdot x))/w_x$. In coordinates $Y=sLy$, the absolute outward projection of any full transformed chord onto the oriented contact normal, with the chosen sign, is at most $w_x\lambda_{\max}(L^{-T}Q_oL^{-1})|Y-Y_0|^2/(2sr|L^{-T}(n+c(n\cdot x))|)$. Taking both signs gives the full ordered-chord bound. The map is injective on the chosen affine chart. This establishes a sufficient geometric check for each new physical candidate; the finite error against a common intrinsic metric remains an independent calculation.
+
+When the whole two old supporting balls remain in the projective chart, $Q_o$ is positive definite. A convenient sufficient condition is $\inf_{x\in M}w_x>2r|c|$. Fix the pole $c$ and allow a full positive spatial matrix $P=L^TL$; its scale is included. At an old contact put $u=n+c(n\cdot x)$, and take any reference $P_0\succ0$. The exact scalar
+\[
+ f_u(P)=1/\sqrt{u^TP^{-1}u}
+       =\sqrt{\min_{u\cdot v=1} v^TPv}
+\]
+is concave. Write $q=u^TP_0^{-1}u$ and $v=P_0^{-1}u$. Its affine upper support is $\tau(P)=q^{-1/2}+v^T(P-P_0)v/(2q^{3/2})$. Thus the whole sufficient contact inequality admits the finite affine inner test
+\[
+ P-w_x\tau(P)Q_o\succeq0.
+\]
+The bound is tangent to the exact contact condition at $P_0$. For fixed poles the transformed material Gram at the same time is linear in $P$, so the contact and both relative spectrum windows are simultaneous linear matrix inequalities. The quantitative proof still needs these windows over the entire parameter domain; sampled contacts can supply search directions. For indefinite $Q_o$, replace $Q_o$ by its positive part for a sufficient condition, or keep its separate signs using certified scalar bounds on $f_u(P)$.
