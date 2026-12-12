@@ -503,3 +503,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.848.** [Simultaneous nontorsion of the actual CM points on a positive logarithmic density family](results/R57-848.md). R550 短辅助素数族上，两条曲线的 R847 有理点都非扭。每个研究素数的许多辅助处有相同的 T 不可除判据，恰为 R542 的 b=0。
 
 - **R57.849.** [A direct all-depth rank and primary bound at the ramified coefficient prime of the CM quotient](results/R57-849.md). R848 两行的辅助簇各有系数环秩一，通常 Ш 主部在 K 和有理域都被实际点指数 T^t 杀死，首层维数等于原曲线 Ш[p] 维数。
+
+- **R57.850.** [Exact shift of the Heegner index under change of quadratic field and Cartan](results/R57-850.md). 保持 R848 的两行和密度，可令研究素数与辅助素数都在对照域分裂，分裂点的 T 阶恰为 t+1。一般公式另加配偶 Ш 的半长。
