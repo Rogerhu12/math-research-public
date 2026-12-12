@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2506（Saturated translates of complete ramified-subgroup norms of the two-prime Heegner derivative at every Witt depth）**。两真惰性辅助的理想立方体读数在每个 Witt 深度可任给且有无穷极大域实现。取标记分歧理想的完整范数后，可取任意多个分裂理想平移使真实点 $p$ 饱和独立。任意深完整补迹若非零由符号互反律即原主部有限，无需奇偶性。[完整证明](results/R2506-saturated-translates-of-complete-ramified-subgroup-norms-of-the-two-prime-heegner-derivative-at-every-witt-depth.md)。
+
 - **R2505（Simultaneous harmonic interpolation on both study lattices and all depths of ramified Hilbert readings）**。任意深 $m$，同一谐多项式在原格及其 $p$ 局部对偶格可独立指定非分歧与分歧真 CM 读数，保持格水平。以大角次数同余校正另一格，得整值 $p^{-L/2}U_p$ 同伴。两种完整 Hilbert 读数任一模 $p^m$ 非零即原通常主部有限，不要求单位。[完整证明](results/R2505-simultaneous-harmonic-interpolation-on-both-study-lattices-and-all-depths-of-ramified-hilbert-readings.md)。
 
 - **R2504（The actual all-inert-prime distribution of Gaussian point generation and of invisible original Selmer obstructions）**。固定全裂族上，所有惰性 $p>Y$ 的整个约化由同一高斯曲线真点生成的事件（两曲线任选一）有实际密度 $1-(1+o(1))/(18Y^9\log Y)$。紧旗及有限下降旗亦有无条件乘积，原成功数可由加权不可见频率读出。[完整证明](results/R2504-the-actual-all-inert-prime-distribution-of-gaussian-point-generation-and-of-invisible-original-selmer-obstructions.md)。
