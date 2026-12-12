@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph**](results/R2119-the-exact-genus-three-jacobian-spectrum-from-the-actual-two-p-graph.md) 已证明。每个实际异常素数 p>37 给出同一个有理三维簇，其全部有理主极化按有理同构计恰有 h(−8p)/4+(1−(2/p))/4 个，在代数闭包上仍互异，全部是光滑三亏格曲线的几何 Jacobian。各曲线都有有理模型，Jacobian 允许二次扭曲。给出每条曲线到任意椭圆曲线的最小几何次数，除至多两个极化外几何极化自同构群仅正负一。
+
 - [**R2119-a-super-square-threshold-for-the-ramified-prime-selected-by-the-dyadic-unit-test**](results/R2119-a-super-square-threshold-for-the-ramified-prime-selected-by-the-dyadic-unit-test.md) 已证明。对 p≡3 mod 4 的实际退化实标记，若整点超过四次界、所有检出 2 的轨道都有非零半区变换及同一唯一分裂分歧素数 q，且每轨有一个非零原点乘积在二进模四为平方，则 q≥4p²/3−2p+1。包含 q≡3 mod 4，无需普通约化。用平方剩余迫使 μ_p 中任意不同两点的和同属一个平方类，再对稀疏多项式的相邻系数比插值。
 
 - [**R2119-exact-ramified-ideal-relations-and-a-dyadic-test-on-the-actual-oriented-twist**](results/R2119-exact-ramified-ideal-relations-and-a-dyadic-test-on-the-actual-oriented-twist.md) 已证明。对 p≡3 mod 4、实际 ψ(a₀)=1 且 H 超过四次界的整点，在对应 f 维单分量上，实际定向域 E 的所有单位到 F 的范数模平方为零。设 t 个判别式素因子满足 ψ(q)=1，分歧理想给出的二类群子空间恰有 (t−1)f 维，全部 f 维关系由实际原点产生。t=1、ψ 忠实且正反变换非零时给出二进初等条件与 q 处圆分单位平方剩余的等价，后者在 q≡1 mod p 中相对密度 2^{-f}。
