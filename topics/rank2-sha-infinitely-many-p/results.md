@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2205（Torsion witnesses for arbitrary Weil–Châtelet classes in geometric powers of the fixed curve）**。固定 $E_{225}$ 的任意 $\mathrm{WC}[p]$ 子空间由一个几何幂中的有理挠点同时见证。分裂 $p$、$2d\le p$ 时精确最小维数 $1+2d(p-1)$。惰性单类 $p^2-p+1\le g_{\min}\le p^2$，相对 Sylow 阿贝尔时精确 $p^2$。次数 $p$ 的通常分裂域给每一独立类一个本原的迹零新点。[完整证明](results/R2205-torsion-witnesses-for-arbitrary-weil-chatelet-classes-in-geometric-powers-of-the-fixed-curve.md)。
+
 - **R2203（Geometric weight interpolation for the native slopes and removal of exterior poles before calibration）**。用范一 CM 相位的幂作全局插值节点，两型真精度在所有阶提升至 $s(1+v_pW)+v_p((2s)!/s!)$。固定节点后可扩充 $W$ 使所有良的几何外极被原比率逐项吸收。未校准有理数的高度至多原比率行射影高度加 $O_Q(s)$，旧坏处的几何分母仅多项式。[完整证明](results/R2203-geometric-weight-interpolation-for-the-native-slopes-and-removal-of-exterior-poles-before-calibration.md)。
 
 - **R2204（Linear-in-the-period visibility bounds from the angular signs and mixed orbit polytopes）**。任意几何 $E_{225}^g$ 中消去阶 $p^m$ 原类，分裂处必有 $g\ge p^{m-3}$，惰性处 $g\ge p^{m-1}$。先剔除已知秩零的角扭，在有限投影商上用混合多面体界计入每个高阶因子，再由角变量的幂零长度同时支付两种损失。无需中心 CM 整性。[完整证明](results/R2204-linear-in-the-period-visibility-bounds-from-the-angular-signs-and-mixed-orbit-polytopes.md)。
