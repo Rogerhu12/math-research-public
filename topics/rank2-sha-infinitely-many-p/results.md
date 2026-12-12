@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2454（A height bound on the number of independent field factors carrying nonzero usual classes of one point）**。互素素次域合成中同一真点 $Q$，各域同在固定良处全分裂时，子域点群分块的活动块数至多 $CH$，$H=\operatorname{Var}(Q)/n$。对联合不交的全对称域，混合秩至少 $(p_{\min}-1)^2(s-CH)$，同窗晚素数全活动且高度有界迫使混合秩 $\gg X^3/\log X$。[完整证明](results/R2454-a-height-bound-on-the-number-of-independent-field-factors-carrying-nonzero-usual-classes-of-one-point.md)。
+
 - **R2453（The halfway gap and a sparse integral Gauss quotient for the actual tame period）**。真阶 $r$ 环类和，令 $g=(q-1)/(3r)$、$h=(r-1)/2$，$g=o(\sqrt r)$。非零周期阶 $w$ 要么 $\le h-(1-o(1))\sqrt r$，要么为 $h+O_E(g^2)$。后一情形是二次 Gauss 和卷积至多 $O_E(g^2)$ 支撑的整向量，$w>h$ 时真系数除 $O_E(g^2)$ 项全偶。正比例辅助上整个辅助通常主部维数 $\le h+O(r^{0.96})$。[完整证明](results/R2453-the-halfway-gap-and-a-sparse-integral-gauss-quotient-for-the-actual-tame-period.md)。
 
 - **R2452（The full inert period exponent up to a fixed additive constant for reductions over arbitrary point fields）**。惰性射影域 $T_t$ 原标记不可检测核 $\ell_O\le t-1+C_p$。任意非正规点域 $L$ 中模拟通常阶 $p^a$ 必有 $v_p([L:K])\ge a-C_p$，而实际分裂上界为 $a$，故最小次数指数的渐近斜率恰为一。常数依赖固定 $p$。[完整证明](results/R2452-the-full-inert-period-exponent-up-to-a-fixed-additive-constant-for-reductions-over-arbitrary-point-fields.md)。
