@@ -87,3 +87,5 @@
 - [R2471](results/R2471-gauss-compatible-cubic-position-jets-and-their-actual-contact-radii.md) 三阶实物喷在最坏初期肩点半径 .004 内测到 .002003 ppb，末时盘 .005066 ppb，带截断拼接后回升。
 
 - [R2466](results/R2466-physical-difference-development-across-the-native-shoulder-joins.md) 实物差分延拓七钟至 x=.4 独立峰低于 .000843 ppb；至 x=1.6 三档峰为 122.083、40.215、.93123 ppb。
+
+- [R2467](results/R2467-physical-first-order-metric-contact-along-moving-material-tracks.md) 沿固定材料轨迹精确匹配度量一阶喷，完整场仍有重叠代价。
