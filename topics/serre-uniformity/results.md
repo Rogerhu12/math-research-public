@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-rank-one-even-when-the-actual-rotation-field-contains-the-cm-field**](results/R2119-rank-one-even-when-the-actual-rotation-field-contains-the-cm-field.md) 已证明。对实际旋转特征 θ⁴≠1，即使新形式的复乘域包含在特征域内，非零 Heegner 投影也强制两个方向各恰为秩一。通过 σ² 分离两种权，σ 互换复乘直线，单个 Kolyvagin 素数的互反关系足以排除第二个独立点。因而不再损失最小非剩余因子，全部 p 的类数范围统一为 o(p³)。
+
 - [**R2119-one-scalar-logarithm-detects-all-relations-even-with-inner-twists**](results/R2119-one-scalar-logarithm-detects-all-relations-even-with-inner-twists.md) 已证明。非 CM 模因子任一 Hecke 嵌入下的单个标量对数，在点模挠并沿该嵌入扩至代数数以后仍单射。满标记配对方程因此覆盖四阶及一切非二次特征，允许全部内扭，并在每个检出的联合嵌入和每个有限处同时有简单尖点。
 
 - [**R2119-an-extra-weight-half-prime-in-the-actual-imaginary-character**](results/R2119-an-extra-weight-half-prime-in-the-actual-imaginary-character.md) 已证明。对 p≡9 mod16 的全部素级二进 Eisenstein 形式及其 p 扭，实际虚符号中允许一个二类投影阶恰为二的奇素数或判别式八，再添任意多权小于 e 的素数（e=1 另有互反条件）。所有这类虚扭的中心值均非零，实际符号域上不增秩。相应的实扭也得到精确秩。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-rank-one-even-when-the-actual-rotation-field-contains-the-cm-field**](results/R2119-rank-one-even-when-the-actual-rotation-field-contains-the-cm-field.md) 已证明。对实际旋转特征 θ⁴≠1，即使新形式的复乘域包含在特征域内，非零 Heegner 投影也强制两个方向各恰为秩一。通过 σ² 分离两种权，σ 互换复乘直线，单个 Kolyvagin 素数的互反关系足以排除第二个独立点。因而不再损失最小非剩余因子，全部 p 的类数范围统一为 o(p³)。
+
+秩一的类数范围已统一，仍须验证复乘直线分裂后单个对数投影的代数独立性，并约束实际点上对数方程的零点。 在实际旋转域上的复乘因子使用同一平方旋转分离对数，再合并二进符号与射线类检验。
+
 [**R2119-one-scalar-logarithm-detects-all-relations-even-with-inner-twists**](results/R2119-one-scalar-logarithm-detects-all-relations-even-with-inner-twists.md) 已证明。非 CM 模因子任一 Hecke 嵌入下的单个标量对数，在点模挠并沿该嵌入扩至代数数以后仍单射。满标记配对方程因此覆盖四阶及一切非二次特征，允许全部内扭，并在每个检出的联合嵌入和每个有限处同时有简单尖点。
 
 复乘域落在特征域中时，不可直接调用已有 Euler 系统秩一定理。需要只对两个相关特征证明局部化映射的充分满性。 考察二面体群中互换复乘直线的旋转，验证作用于两个特征的 Selmer 类能否分别检测，另将 1728 符号显式降为射线类检验。
