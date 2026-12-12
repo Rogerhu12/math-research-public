@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1e81f83064ecae2cdbda11cab4eafd5c23d596a7
+Latest README comparison: 91e7a23cb3b97b6736822d22e4b895a5c5a501df
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1e81f83064ecae2cdbda11cab4eafd5c23d596a7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -25,3 +25,5 @@ Latest README comparison: 1e81f83064ecae2cdbda11cab4eafd5c23d596a7
 [R2621](results/R2621-an-explicit-maximum-for-the-normalized-physical-area-density-and-a-material-coordinate-curvature-test.md) R2617 三标记保角尺度可用显式内蕴常数控制，曲率余项化为原材料积分。
 
 [R2802](results/R2802-five-actual-failures-on-each-input-and-a-two-pose-obstruction-on-four-clocks.md) R2770 两套实物各有五个额外正钟严格失败。第一套即使更换初面也不能同时保留 .972 和前四个姿态中的任一个。
+
+[R2806](results/R2806-joint-physical-costs-when-the-moving-waist-is-free.md) 21 钟同一初面在线性响应中放开运动腰点并消去慢方向，最大残差 RMS 由 1.21691 降到 .67767 个 10⁻¹¹ 量级，需复算实际曲面。

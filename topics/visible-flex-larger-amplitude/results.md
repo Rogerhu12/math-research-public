@@ -39,3 +39,5 @@
 - [R2621](results/R2621-an-explicit-maximum-for-the-normalized-physical-area-density-and-a-material-coordinate-curvature-test.md) R2617 三标记保角尺度可用显式内蕴常数控制，曲率余项化为原材料积分。
 
 - [R2802](results/R2802-five-actual-failures-on-each-input-and-a-two-pose-obstruction-on-four-clocks.md) R2770 两套实物各有五个额外正钟严格失败。第一套即使更换初面也不能同时保留 .972 和前四个姿态中的任一个。
+
+- [R2806](results/R2806-joint-physical-costs-when-the-moving-waist-is-free.md) 21 钟同一初面在线性响应中放开运动腰点并消去慢方向，最大残差 RMS 由 1.21691 降到 .67767 个 10⁻¹¹ 量级，需复算实际曲面。
