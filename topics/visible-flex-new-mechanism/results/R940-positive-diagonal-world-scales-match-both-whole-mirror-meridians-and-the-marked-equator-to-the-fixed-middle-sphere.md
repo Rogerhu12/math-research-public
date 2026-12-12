@@ -68,3 +68,21 @@ Run 48957738821 gives the three lengths of the reference, in the order \(xz,yz,x
 | 18 | 0 | 0 | 0 |
 
 Under a registration carrying each of these complete labeled arcs to its corresponding arc, any upper and lower comparison with \(F_{18}^*e\) must contain the squared length ratio of that arc. This gives a \(0.9436049647\) ppm strict lower bound for the original physical pose 0 on this restricted class of registrations. It leaves \(0.0563950353\) ppm below the one-ppm limit. This particular obstruction disappears after the simultaneous physical changes proved above whenever their input cube closes.
+
+## Five genuinely changed thick spheres with three exactly common arc lengths
+
+**Proved on the actual coefficients.** Apply the cube test to the signed length data above, leaving index 18 fixed. Run 48958321067 produced archive 16610751240 with SHA-256 1a8218e028857e32aad777d80e515d13b4d21d09267064cbd1d084566f9cd796. The following entries are enclosure centers rounded for display; the final column bounds the distance of the exact solution from each displayed center in the maximum norm.
+
+| Index | Horizontal weights on the two meridians and quarter waist | Trial log scales \(x,y,z\), in \(10^{-6}\) | Radius about displayed triple |
+|---:|---|---|---:|
+| 0 | .49560704, .50286018, .81311078 | .522137795, .252806634, −.324111360 | \(2.294\cdot10^{-12}\) |
+| 9 | .46912096, .48269149, .68882593 | −.038487852, −.083319968, .071771908 | \(5.4\cdot10^{-14}\) |
+
+The directed inverse row norms are bounded by \(4.204567\) and \(3.827746\). All five log scales have magnitude below \(5.221401\cdot10^{-7}\). The registered physical positions are the exact unique real roots acting on the original dyadic surfaces. The three whole lengths therefore coincide exactly. Applying the full geometry transfer at these roots gives
+\[
+ D_0<2.986251560,\qquad \operatorname{reach}F_j>.2986535321,\qquad
+ d_{\pm}>.8964344390>.3D_0.
+\]
+The strict reach exceeds \(D_0/10\) on every one of the five spheres. In the original registration the complete relative tensor error against the unchanged \(F_{18}^*e\) is less than \(10.644291\) ppm. This is a whole-domain upper bound on these new spheres before changing the material graph registration. The latter registration yields exact equality of all three Gram components on the three mirror circles; its global price over the eight open faces remains to be determined.
+
+A small genuine motion can preserve the complete registered graph while changing the unmarked image. On the corrected last sphere select an embedded patch separated in space from the mirror graph and all six marked vertices. Choose a smooth ambient field supported near this patch, with positive integrated outward normal component. Average over the three reflections, using a patch whose orbit stays separated from the graph. The derivative of enclosed volume in its ambient flow is the unchanged positive flux sum, up to the averaging factor. The last sphere has the same volume as the corrected initial one by the quarter exchange. Thus at every sufficiently small positive flow time the image is incongruent to the initial image. Its compact rigid-motion orbit has positive Hausdorff separation at each such fixed time; translations can be confined to a bounded set when computing this distance. The marked positions survive exactly, as do all world jets on the graph. The reach remains larger than \(D_0/10\) by the strict starting margin and the two-point criterion for a \(C^2\)-small ambient deformation. This proves simultaneous marked and unmarked displacement on a final neighborhood. It supplies no intervening path between the five positions at one ppm.
