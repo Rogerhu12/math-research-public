@@ -71,3 +71,5 @@
 - [R2279](results/R2279-a-common-physical-initial-sphere-after-eliminating-moving-normal-fields.md) 20 钟共用新初面经真实法向场修正后，88 钟独立峰从 2.628898 降至 1.618480 ppb，在 5/256 后两层无增益，整管 >.33078。
 
 - [R2299](results/R2299-a-complete-strictly-contracting-hyperbolic-annulus-at-two-peak-times.md) 实际 R2151 两早时同一整圈 [x₆₀,x₁₆₇] 所有经度 K<−.03 且两渐近单位方向 dx·dz>.02736。两侧刚移给严格实收缩，可用 R2250。
+
+- [R2274](results/R2274-certified-characteristic-compressions-and-an-infinite-negative-subspace-on-the-fine-sphere.md) R2151 同一初面六时均有真实渐近余向的相对应变 <−.25 ppb，可用一条双波路线严格降低六时平方能量，各时位置 Hessian 都有无限维负子空间。
