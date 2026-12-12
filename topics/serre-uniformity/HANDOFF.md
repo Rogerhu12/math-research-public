@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：1694932c5b0e184a6a2e07ab03c366c79c9a3e91。
+最近读过 README 的提交：4f73bf48fe63fd21a962ebbeb9cb6983759b3fa4。
 
 ## 近期已证明
+
+- [**R2119-nearly-full-height-for-every-distinct-row-and-column-quotient-even-at-linear-height**](results/R2119-nearly-full-height-for-every-distinct-row-and-column-quotient-even-at-linear-height.md) 已证明。固定 1/4<u≤1/3，有 p^{u+o(1)} 个短最小值极化，使十二个自由标记的单项高度，以及任意不同行且不同列的两项之商的高度，均为 2H+O(Hp^{−η})，η>0 仅依赖 u。每个地方只保留一整行或一整列后，丢弃的总正质量为 O(p^{1−η})，包括无穷和二、p。非全分裂的交换赋值在七以上且异于 p 也仅有 O(p^{1−η})。
 
 - [**R2119-an-archimedean-common-bound-from-short-periods-and-integral-projectors**](results/R2119-an-archimedean-common-bound-from-short-periods-and-integral-projectors.md) 已证明。不同行又不同列的两个自由标记在无穷处共同小量的负对数至多 O(p/√r+log p)，r 为二元最小值。在中小椭圆模长下以最短周期限制到 Siegel 边界的距离，若仍同时过小，搬运附近乘积的整投影会给出复 CM 图上不可能的标记对。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-quarter-power-witness-from-an-auxiliary-cartan-normalizer-of-either-type**](results/R2119-a-quarter-power-witness-from-an-auxiliary-cartan-normalizer-of-either-type.md) 已证明。同一实际 K 的原层乘积 P₀ 含 p≡1 mod4 时，任一辅助奇素数 ℓ=D^{o(1)} 的 Cartan 正规化子，除三种明确符号关系外，强制 P₀≤D^{1/4+o(1)}。特别 j=t³ 且 P₀≥D^{1/4+ξ} 时，原三挠必有商特征恰等于 ε 的正规化子。两组相对特征的导子积各自至多 D^{2+o(1)}，允许任意多真极点。
 
-- [**R2119-large-degrees-and-cm-reflections-on-the-actual-horizontal-theta-divisor**](results/R2119-large-degrees-and-cm-reflections-on-the-actual-horizontal-theta-divisor.md) 已证明。二十四个标记的光滑超椭圆水平零点完全无 CM。每个自由光滑目标在正规化子曲线上的剩余域全虚，已经包含全部二挠和定向标记，次数至少常数倍 log p，除 O(p²/log p) 个几何点外至少 p/log²p。所有非 CM 目标只有 O(p log p) 个闭轨道。每个非零最近目标项要求相应全虚域在该素数有一次素位，含二进。
-
 ## 当前缺口和工作文件
 
-需同时控制高度较低时所有地方的共同质量。相同行或列的两个标记有共同水平 CM 除子，不能直接用此方法。
+同一行列内部可能仍有巨大的共同消失，尤其在普通 CM 目标。没有交换质量的下界就不能保证 H 与 p 同阶时在全分裂素数上的正比例质量。
 
-合并有限处和无穷处界，在短最小值族得到互异行列比值的渐近精确高度。用全族横跨几个标记的等式追踪普通乘积的剩余质量。
+比较六个非自由标记轨道与同一行列的局部质量，并研究原曲线上共同 CM 近似对不同极化的可重复性。另处理辅助符号剩下的扭曲。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
