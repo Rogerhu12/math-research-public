@@ -51,3 +51,5 @@
 - [R2443](results/R2443-constructing-one-physical-movie-from-bounded-spacetime-jets.md) 四维有限位置一喷可用精确 Lipschitz 延拓与对称平滑实现，值与梯度归结为至多五活动点加权包围球。给出网格到全时度量估计，以及只需物面上幅度和梯度的厚度界。
 
 - [R2445](results/R2445-true-radial-profile-conditions.md) 对任一有限等距核的径向接合，Gram 约束等价于对数斜率的二次不等式。固定斜率后，曲率约束等价于加速度的闭区间，含角向主子式为零时的条件。
+
+- [R2427](results/R2427-refining-four-orthogonal-ambient-deformations-of-the-complete-closed-movie.md) 四层真实正交坐标变换在 153 钟独立网改善 65 钟，.6535625 从 1.20425 到 1.02965 ppb；早钟主峰仍 2.580034。
