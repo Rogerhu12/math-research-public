@@ -156,6 +156,11 @@ For \(c<b_*\), the old intrinsic distance is at most \(2R\arcsin(c/(2R))\) by th
 Its initial diameter is less than \(2.987209\). The equator remains the entire zero-height set, and the certified time-varying horizontal intercepts are untouched. The finite-placement argument in the three-arc result therefore still gives positive unmarked displacement and the original marked bound at a common late time. The differential change relative to the old one is bounded by \(4BL/\mu\), so in the old labels the full-sphere error against the original tensor is below 1622.159 ppm. In the exact cylindrical waist, the common height half-width is at least \(\mu a/2\), since \(Z_v\ge\mu-BL\). Actual equator arclength and world height give exact product coordinates there. The price across the rest of the sphere in an extension of that arclength registration is a separate comparison.
 
 
+
+### A numerical lower bound for the literal common cylinder
+
+On the actual continuously calibrated three-arc movie, the directed first-span calculation gives \(B=116593086\) and \(\mu=.98\). It covers all 59 independent chords and all 384 original angular panels, with 22,656 chord–angle panels. The resulting construction has material half-width \(a>2.85155\times10^{-44}\) and physical height half-width greater than \(1.39726\times10^{-44}\). Its entire closed motion has reach at least .29872095, initial diameter below 2.987209 and the two strict macroscopic displacements at one time. The conservative width comes from using a single bound for all derivatives through radial order three and angular order two. It gives no additional accuracy on the eight open faces. The localized focal increase is at most \(2.8161\times10^{-7}\), the far two-foot budget costs less than \(1.582\times10^{-16}\), and the position change is below \(1.398\times10^{-45}\). The [directed 180-bit calculation](https://github.com/Rogerhu12/math-research-public/actions/runs/48971280963) produced artifact 16615898644, SHA-256 0c0fa772730942fa2357eb0ecbc0dbed509ad446f9ce150cccea93e24fa6929a.
+
 ## A parallel and axial change that keeps the full equator length
 
 On the actual calibrated sphere write \(P\) for the common equatorial length, \(S=dN\) for the outward shape operator, \(K=\det S\) and \(H_2=\operatorname{tr}S\). Define
