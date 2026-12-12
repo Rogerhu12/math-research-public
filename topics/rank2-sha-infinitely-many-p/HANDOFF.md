@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b42567fdd99c52642c836efc35a742486dbac4f1
+最近读过的提交：b1348ec14739bf63060eee4f6fb6209be1c6db90
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -39,3 +39,7 @@ $E:y^2=x^3+39x$，R2594 素数中相对密度一的 $p$，绝对次数八的纯�
 ### R2599：Nonvanishing at conductor p cubed on the original pure wild orbit by sieving the critical angular shell
 
 所有充分大普通 $p$，导子 $p^3$ 任意合格驯部分正号自对偶 Hecke 族，所有恰阶 $p^2$ 野角色中心非零。原 $E_{225}$ 平凡驯支 $\lambda_p\le(1/2+o(1))p(p-1)$。双截断角逆后，临界壳用格线 Bonferroni 筛、初等短除数上界和四次矩。[完整证明](results/R2599-nonvanishing-at-conductor-p-cubed-on-the-original-pure-wild-orbit-by-sieving-the-critical-angular-shell.md)。
+
+### R2600：The full two-dimensional lattice of balanced Frobenius readings at both study types
+
+两种研究型均由实际支撑的至多两个辅助素数生成含 $p^{w_p(S)-1}$ 的完整二维格。取 $S=R$ 后可控制迹与反实投影，特别 $0\le v_p(q-1)-2e=v_p(a_q-2)-2e\le w_p(R)-1-v_p(w_q(R))$。[完整证明](results/R2600-the-full-two-dimensional-lattice-of-balanced-frobenius-readings-at-both-study-types.md)。
