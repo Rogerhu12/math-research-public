@@ -1,6 +1,6 @@
 # results：当前结论与完整历史索引
 
-- [双坡 Hu 旧末横芯的整管上界](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)。硬盖外法球与同向末芯内法球须在不同补分量，迫使任意保持这两足的补面 reach≤.18375，初径给出的必要值为 .27。
+- [双坡 Hu 的有向滚珠、两个整厚端面和同纬回程](results/R940-opposite-rolling-balls-rule-out-the-old-horizontal-Hu-core-and-two-new-complete-end-caps-have-room-for-the-required-tube.md)。旧末横芯 reach≤.18375；新高帽与U初壁各≥.270259，实际初壁软标回程<.94772，任展开末姿共同误>.7242。
 - [全闭 Hu 双宏环境同伦](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)。两张完整嵌入球均有初径 <2.70259、双签 >.86918、无标 >.231969；新有理子午足分别证法曲率 >2000、>5，外环各须换形。
 
 - [双坡 Hu 的平行腿双芯](results/R940-two-parallel-legged-Hu-cores-unroll-through-complete-isometric-planes-of-uniform-positive-reach-and-force-both-macro-distances.md)在整张材料平面全时同度量且 reach≥.31。提高摆位后两签>.87476、去标>.231969；旧圆芯的初切和低腿的硬圆足分别排共同误差≤.82093、≤.34807，新软环仍待实物全价。
