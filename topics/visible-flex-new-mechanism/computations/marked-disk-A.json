@@ -1,77 +1,29 @@
 {
- "title": "Suspend the even-order half-turn certificates pending a rigorous remainder check",
+ "title": "Insert the exact half-clock knots before changing 36 noncentral positions",
  "edits": [
   {
-   "path": "results/R940-two-higher-frequency-material-spheres-have-a-common-complete-gram-tensor-within-seven-and-a-half-ppm.md",
-   "op": "replace",
-   "old": "# Two physical spheres with one common tensor within 7.5 ppm",
-   "text": "# Two physical spheres with one common tensor within 7.5 ppm\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-the-seven-and-a-half-ppm-end-spheres-are-connected-by-a-full-tube-with-the-waist-and-both-polar-metrics-fixed.md",
-   "op": "replace",
-   "old": "# A complete geometric path through the two 7.5 ppm spheres with the full waist and polar metrics fixed",
-   "text": "# A complete geometric path through the two 7.5 ppm spheres with the full waist and polar metrics fixed\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-a-third-pair-of-thick-marked-spheres-has-a-complete-common-tensor-within-three-and-a-quarter-ppm.md",
-   "op": "replace",
-   "old": "# A third pair of thick marked spheres with full relative error below 3.25 ppm",
-   "text": "# A third pair of thick marked spheres with full relative error below 3.25 ppm\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-enlarged-cartesian-fields-give-a-whole-sphere-0-81-ppm-tensor-window-on-the-two-marked-ends.md",
-   "op": "replace",
-   "old": "# A strict 0.81 ppm common tensor interval on both entire marked spheres",
-   "text": "# A strict 0.81 ppm common tensor interval on both entire marked spheres\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md",
-   "op": "replace",
-   "old": "# A single fixed full tensor on an entire thick motion by physical chords",
-   "text": "# A single fixed full tensor on an entire thick motion by physical chords\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-a-thick-motion-retains-the-0-81-ppm-end-tensors-and-the-same-area-tolerance-at-every-material-point.md",
-   "op": "replace",
-   "old": "# A thick motion retains the 0.81 ppm end tensors and the same area tolerance at every material point",
-   "text": "# A thick motion retains the 0.81 ppm end tensors and the same area tolerance at every material point\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md",
-   "op": "replace",
-   "old": "# An all-time thick sphere after resolving the shoulder with the fixed central disk",
-   "text": "# An all-time thick sphere after resolving the shoulder with the fixed central disk\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
-  },
-  {
-   "path": "results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md",
-   "op": "replace",
-   "old": "# An entire thick motion of a closed sphere with a fixed relative tensor bound of 2848 ppm",
-   "text": "# An entire thick motion of a closed sphere with a fixed relative tensor bound of 2848 ppm\n\n> **Correction pending.** The half-turn primitive in the even-order runs drops the possible difference of the two endpoint remainders. Treat the affected interval claims below as provisional until the angular constants have been re-enclosed and the downstream cells validated."
+   "path": "notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md",
+   "op": "append",
+   "old": null,
+   "text": "\n## Knot insertion at fixed time and fixed central metric for the positive parameter spline\n\n**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/484363a43b64a32fda7d3f1e2415576e3effadc1/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/484363a43b64a32fda7d3f1e2415576e3effadc1/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48909893684. Rescale each half-clock from $[0,18]$ to $[0,36]$, doubling all existing internal knots. Insert the missing integer knots in $2,\\ldots,34$, including those inside the two long end spans. This is exact for the whole parameter vector by the B-spline refinement identity. Recomputing all nonlinear geometric data therefore starts at the same physical path. The largest observed parameter discrepancy at 313 times was $8.89\\cdot10^{-16}$ or less. Optimize the 36 independent noncentral rows with the central disk and polar product unchanged. Its stored middle-row drift is zero. The input sampled training maximum and focal ratio were .002329863 and 1.043975, respectively.\n\nInput annulus/half-1.npz SHA-256 05ff3726dc3a4a170cfe73f7d020141080b704c096607bdbf01525aa52628e2a from archive 16587049759 SHA-256 6afb6828db8c25490d851baea485fc858b4f7f8672df0c30b00b7d1a64dc1b4b. archive 16589124654 SHA-256 0d8272b8198c2856c6b4558ff7ee44c0457235bf3ac8eadf524a109435cd1221. half-0.npz SHA-256 e136ff5b2234fb6c5a7833755bec1b631428c1bb317b316c0b466f07c9968b3f. \n\nThe following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.\n\n|block|steps|peak|focal ratio|cylindrical margin|initial radius|\n|---:|---:|---:|---:|---:|---:|\n|1|336|0.00336334068|0.973328708|0.119975902|1.49352060|\n|2|375|0.00262404816|0.973328708|0.119914097|1.49337619|\n|3|308|0.00219793735|0.973328708|0.119921665|1.49321272|\n\n|saved stage|independent clocks|relative tensor peak|$(t,v,\\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|\n|---:|---:|---:|---|---:|---:|---:|---:|\n|0|289|0.00231970886|0.996527778, 0.0598550910, 1.35910131|1.00234316|1.49321273|0.898163058|0.883677865|\n\nOn the last independent grid the maximum focal sample occurs at $(v,\\phi,t)=(0.0841877100, 1.30417837, 1.00000000)$. The minimum divided vertical speed is 0.0817252694, the minimum divided area is 0.381767834 and the minimum sampled cylinder margin is 0.109651321. \nThe maximum over the local best relative directional differences is 3.49739e-9. The last finite free-comparison window is 0.00206782530 to 0.00206784530, with active pair sampled at 0.000000 and 1.000000. The source sets the focal radius to .29878. The independent focal sample still exceeds one and the largest independent tensor sample occurs very near the end. Relative to the earlier independent .00232987 the decrease is small. This single time refinement gives no convergence evidence at the requested tolerance.\n"
   },
   {
    "path": "HANDOFF.md",
    "op": "replace",
-   "old": "[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。",
-   "text": "偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
+   "old": "[全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。",
+   "text": "[正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。"
   },
   {
    "path": "open.md",
    "op": "replace",
-   "old": "[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。",
-   "text": "[联动新中心后的整时球](results/R940-the-new-central-disk-gives-a-thick-full-time-sphere-at-2848-ppm.md) 单一固定g全域谱<.002848，7237636叶0余，D₀<2.98624、整时管≥.29866、临末同刻双签。续同一原中心加密端点。 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
-  },
-  {
-   "path": "results.md",
-   "op": "append",
-   "old": null,
-   "text": "- **暂撤严格性** 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
+   "old": "[全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。",
+   "text": "[全参数正三次钟](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-positive-cubic-clock-on-the-parameters-with-nonlinear-reconstruction) 217时谱.00232987，肩v=.180291焦1.043921，须连腰同修。 [正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。"
   },
   {
    "path": "log.md",
    "op": "append",
    "old": null,
-   "text": "- 2026-12-12 01:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 偶阶半周原函数的末项两端须独立包围，已暂撤 7.5、3.25、0.81 ppm 端球及相应桥、6270、4540、2848 ppm 整时证书的严格性，正逐片复核。"
+   "text": "- 2026-12-12 01:38:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[正三次参数钟原样插结](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#knot-insertion-at-fixed-time-and-fixed-central-metric-for-the-positive-parameter-spline) 18→36段控列中心不动，289时谱.00231971、肩焦1.002344仍过，瓶颈转至终前。 原始曲线保留，追两端实钟。"
   }
  ]
 }
