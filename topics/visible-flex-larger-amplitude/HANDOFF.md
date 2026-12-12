@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 724e42097f59c7c9053fb4e3d94f78d7a1a6e755
+Latest README comparison: 85de84342de3fbd094c61baaf22e3bdb5872b7b0
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/47c2b732dc7cefb16339d546f24c0694153ffa42/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -35,3 +35,5 @@ Latest README comparison: 724e42097f59c7c9053fb4e3d94f78d7a1a6e755
 [R2738](results/R2738-three-joint-refinements-on-the-two-fixed-regions-of-largest-interior-error.md) 相同 B 初面和两个固定原时段，三层径角时间同步加密，八次时间实物持出峰依次为 566.449、321.786、.782 ppb 以下。线性、二次、四次也逐层实测下降，尚非全程上界。
 
 [R2742](results/R2742-a-common-embedded-homotopy-of-the-three-physical-time-refinements.md) R2586、R2642、R2682 的三条实物路径以及逐时凸组合都为全时嵌入，保同一初面、全部原时刻节点和两种位移余量。对这整个同伦只需另验局部曲率即可判厚度。
+
+[R2746](results/R2746-the-original-eighth-degree-crossing-through-the-later-interior-peak.md) 原第 13 整段的四次时间误差实点高于 1.37657 ppm，八次真整球全时已低于 .931 ppm。连同十六次与有理时间律，真峰三次严格下降。
