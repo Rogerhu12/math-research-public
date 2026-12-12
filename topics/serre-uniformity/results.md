@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-gaussian-test-and-the-odd-triple-width-radical**](results/R2119-one-gaussian-test-and-the-odd-triple-width-radical.md) 已证明。奇阶极点令二挠符号独立，单个 Gaussian 素数检验给 dT^(1−2η)≫P^(4−ε)，任意非立方 VT·O₃^δ 严格超二次。
+
 - [**R2119-strict-quadratic-growth-of-the-binary-discriminant-times-the-ternary-radical**](results/R2119-strict-quadratic-growth-of-the-binary-discriminant-times-the-ternary-radical.md) 已证明。对任意非立方 j，一切实际异常素数完整层数之积 P 均满足 d₂T≍VOT≫P^(2+b)，b 绝对正。整 j 时即 VT，无商域数目、深度占比或类数限制。用两个三循环素数补齐二挠符号。
 
 - [**R2119-a-positive-proportion-at-one-moving-field-at-the-octahedral-transition**](results/R2119-a-positive-proportion-at-one-moving-field-at-the-octahedral-transition.md) 已证明。非立方任意分母，VT≥P^(2+b) 或必有类数大于一的实际商域承载 P^a。整 j 或奇极点根基≤P^a 时可指定为二挠号域与高斯域的合成中唯一可能的非高斯虚二次域。
