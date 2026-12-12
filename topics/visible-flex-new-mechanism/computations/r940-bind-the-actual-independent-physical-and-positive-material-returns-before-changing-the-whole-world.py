@@ -1,0 +1,5 @@
+CHART_RUN=48929094426
+CHART_SHA="ec032df354e541574b327d9067858b56ffdc29f5c8a3275b33d0a989b4b743b6"
+CHART_DATA="actual_periodic_peak_disk_changes_of_the_certified_quintic_registration.json"
+CHART_MEM="positive_chart_layers_and_unfrozen_endpoint_witnesses_on_the_second_torus.npz"
+CHART_TYPE="patches"

@@ -1,0 +1,6 @@
+RUN=48916112820
+HASH="600c4f986a1fcb1cde40eee1541de9991d8948a7c643cbc566a38fe4bc8bd568"
+MEMBER="the_selected_biquintic_world_after_releasing_its_initial_and_final_shapes.npz"
+DATASET="two_free_endpoint_shapes_and_an_interior_field_on_the_explicit_focal_repair_torus.json"
+CHOICE=2
+DIRECTION_GRID=2**32
