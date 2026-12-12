@@ -119,3 +119,38 @@ The smallest sampled singular value of the two relative response rows exceeded .
 ## The exact open mirror neighborhood with the required whole-motion thickness
 
 Apply the physical construction to the [three-arc family with its full normal tube](R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md#full-normal-tube-of-the-calibrated-motion). Choose the changes sufficiently small that the new closed motion has reach at least .29872095, initial diameter less than 2.987209 and late marked displacement greater than .897048. Since \(.29872095>2.987209/10\) and \(.897048>.3(2.987209)\), both strict scale tests hold for this changed motion. Fix a late time of the input with strictly positive unmarked Hausdorff displacement and the strict marked bound. A sufficiently small uniform displacement of both images preserves these strict inequalities at that same time. Thus the exact common open neighborhood of all twelve edges and six vertices occurs on one closed motion with its own required tube and both macroscopic tests. The eight complementary disk interiors still need a whole-surface, one-ppm metric estimate.
+
+
+## A finite-width cylinder from two moments of the transverse acceleration
+
+Here the modification is made only at the waist. It keeps the complete equatorial curve at every time. Let \(F=(H,Z)\) in the original material coordinates \((v,\theta)\), where \(H\) is the two-component horizontal position. On either side \(0\le v\le L_*=.001\). For the physical three-arc family choose \(B\ge1\) and \(0<\mu\le1\) so that
+\[
+ |\partial_v^i\partial_\theta^jF|\le B\quad (0\le i\le3,\ 0\le j\le2),\qquad
+ Z_v(0,\theta)\ge\mu,\quad |H_\theta(0,\theta)|\ge\mu.
+\]
+These are one-sided derivatives on the first spatial spline span. Mirror symmetry gives \(H_v(0,\theta)=0\) and \(Z(0,\theta)=0\). Put \(R=.298721,\ r=.29872095\). Choose
+\[
+ 0<L\le\min(L_*,5\cdot10^{-11}\mu^3/B^2),\qquad
+ 0<q\le10^{-9}\mu^2/B,\qquad a=qL .
+\]
+Let \(\alpha\) equal one through \(v=a\), decrease linearly to zero at \(2a\), and vanish afterwards. In \(x=v/L\), take the two continuous triangular functions of height one, bases \([1/8,3/8]\) and \([5/8,7/8]\), and centers \(1/4,3/4\). Denote them by \(\psi_1,\psi_2\). For \(K=H_{vv}\) define the two vector moments \(D_0=L^{-1}\int\alpha K\,dv,\ D_1=L^{-2}\int v\alpha K\,dv\) and the new horizontal acceleration
+\[
+ \widetilde K=(1-\alpha)K+b_1\psi_1+b_2\psi_2,\qquad
+ b_1=16(3D_0/4-D_1),\quad b_2=16(D_1-D_0/4).
+\]
+The two hats have mass \(1/8\) in \(x\), and their first moments equal their masses times their respective centers. Hence the zeroth and first moments of \(\widetilde K-K\) both vanish. Twice integrate \(\widetilde K\) with the original position and zero horizontal speed at the waist. The resulting \(\widetilde H\) agrees in position, first and second derivatives with \(H\) beyond \(L\). It is identically \(H(0,\theta)\) through \(a\). Keep \(Z\) exactly. The new upper and reflected lower pieces form a closed \(C^2\) surface, continuously in time. The construction commutes with the three spatial reflections.
+
+Here are estimates used to select the thickness and the physical size. The same two moment identities hold after up to two angular derivatives. Each derivative of \(D_0,D_1\) has norm at most \(2qB,2q^2B\), respectively. The disjoint positive bumps therefore contribute at most \(32qB\) to the transverse acceleration or either of its first two angular derivatives. Taking \(q\le1/32\) gives position change \(d\le BL^2\), transverse first-derivative change at most \(2BL\), and angular first-derivative change at most \(BL^2\). The new differential differs from its original waist differential by at most \(4BL\) in operator norm. The minimum waist singular value is at least \(\mu\). Projecting the waist normal into the new tangent plane and using continuity of its orientation gives a new-to-waist normal difference at most \(16BL/\mu\). Comparing the old differential with the same waist gives an old-to-new normal difference at most \(n=24BL/\mu\).
+
+Use the waist-coordinate diagonal form with entries \((1-\alpha)b_{vv}(0),b_{\theta\theta}(0)\), where \(b\) is the old second form. The waist normal is horizontal and \(b_{v\theta}(0)=g_{v\theta}(0)=0\). Thus the two signed forms \(g(0)/R\) plus or minus this diagonal tensor are positive semidefinite. The entries of the new second form differ from this tensor by at most \(64B^2L/\mu+32Bq\). For the transverse entry, the factors are the old change of \(H_{vv}\) across \(L\), the two compensation terms, and the change of normal. For the mixed and angular entries the change of position derivatives adds at most \(2BL\) and \(BL^2\), respectively. The new Gram differs from \(g(0)\) by at most \(16B^2L\) and has minimum eigenvalue at least \(\mu^2/2\). Since \(R>.29\), these estimates give both principal curvatures in absolute value at most
+\[
+ R^{-1}+512B^2L/\mu^3+256Bq/\mu^2 < r^{-1}.
+\]
+
+For the global two-foot check put \(b_*=R/8\). On an old chord of length \(c\ge b_*\), the new chord square is at least \(c^2-4dc\), and twice \(r\) times its absolute projection on the new foot normal is at most \((r/R)c^2+2rnc+4rd\). Our choices give
+\[
+ 2d<b_*,\qquad (4d+2rn)/b_*+4rd/b_*^2<1-r/R.
+\]
+For \(c<b_*\), the old intrinsic distance is at most \(2R\arcsin(c/(2R))\) by the reach bound. The new differential stretches old lengths by at most two, so a shortest path between these material points in the new metric has length \(\ell<\pi r/2\). Its space curvature is at most \(1/r\). Integrating its tangent relative to the initial normal gives absolute normal displacement at most \(r(1-\cos(\ell/r))\). Integrating the scalar products of its tangents at each two arclengths gives squared chord at least \(2r^2(1-\cos(\ell/r))\). This excludes self-coincidences and proves both normal-ball inequalities. The compact new immersion is embedded and has reach at least \(r\).
+
+Its initial diameter is less than \(2.987209\). The equator remains the entire zero-height set, and the certified time-varying horizontal intercepts are untouched. The finite-placement argument in the three-arc result therefore still gives positive unmarked displacement and the original marked bound at a common late time. The differential change relative to the old one is bounded by \(4BL/\mu\), so in the old labels the full-sphere error against the original tensor is below 1622.159 ppm. In the exact cylindrical waist, the common height half-width is at least \(\mu a/2\), since \(Z_v\ge\mu-BL\). Actual equator arclength and world height give exact product coordinates there. The price across the rest of the sphere in an extension of that arclength registration is a separate comparison.
