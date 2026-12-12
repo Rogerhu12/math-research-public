@@ -59,7 +59,7 @@ function makeHuExplicitTerminalChart(base, initial, options={}) {
  }
  return function chart(s,z){
   if(z<0||z>width+1.e-8)throw Error('transverse chart outside extent');
-  if(!store.has(s))store.set(s,{trace:heightTrace(s),anchors:[[0,Math.PI/2,0,0,s,1,0,0,0,0]]});
+  if(!store.has(s))store.set(s,{trace:heightTrace(s).map(x=>x*(options.amplitude??1)),anchors:[[0,Math.PI/2,0,0,s,1,0,0,0,0]]});
   const {trace,anchors}=store.get(s),idx=Math.floor(z/step);
   while(anchors.length<=idx){const k=anchors.length;anchors.push(stepTo(anchors[k-1],(k-1)*step,k*step,trace));}
   const X=stepTo(anchors[idx],idx*step,z,trace),row=site(z),I=interior(row,X[0],trace);
@@ -71,7 +71,7 @@ function makeHuExplicitTerminalChart(base, initial, options={}) {
  };
 }
 function buildHuTerminalChange(base,initial,reference,gauge,options){
- const inner=.069,outer=options.outer,chart=makeHuExplicitTerminalChart(base,initial,{width:outer+.015,steps:Math.ceil((outer+.015)*400)});
+ const inner=.069,outer=options.outer,chart=options.customChart??makeHuExplicitTerminalChart(base,initial,{width:outer+.015,steps:Math.ceil((outer+.015)*400)});
  const cache=new Map();
  return function(v){
   if(cache.has(v))return cache.get(v);
@@ -107,8 +107,8 @@ function prependHuTerminalChange(t,world,effective,from=.625){
  if(!q)return world;
  return {at(v){const F=world.at(v),delta=effective(v);return {...F,at(s){const p=F.at(s),d=delta(s);return d?p.map((a,i)=>a.map((y,j)=>y+q*d[i][j])):p;}};}};
 }
-function buildHuCompressedTerminalChange(base,initial,reference,gauge,outer,compression){
- const inner=.069, raw=buildHuTerminalChange(base,initial,reference,gauge,{outer:.35,rawDifference:true}),cache=new Map();
+function buildHuCompressedTerminalChange(base,initial,reference,gauge,outer,compression,customChart){
+ const inner=.069, raw=buildHuTerminalChange(base,initial,reference,gauge,{outer:.35,rawDifference:true,customChart}),cache=new Map();
  return function(v){
   if(cache.has(v))return cache.get(v);
   const side=v<=base.straight+base.bend+base.straight/2?1:-1,dist=side===1?v-base.straight:base.period-v;
@@ -137,6 +137,65 @@ function buildHuCompressedTerminalChange(base,initial,reference,gauge,outer,comp
   }
   cache.set(v,compute);return compute;
  };
+}
+
+function huMovingSectionChart(base,initial,t){
+ const k=base.elbow,turn=s=>k*(s-Math.log1p(t*Math.expm1(6*s))/6);
+ const nodes=[.1834346424956498,.525532409916329,.7966664774136267,.9602898564975363];
+ const weights=[.362683783378362,.3137066458778873,.2223810344533745,.1012285362903763];
+ const integrate=(a,b,f)=>{let ans=0;const m=(a+b)/2,h=(b-a)/2;for(let i=0;i<4;i++)ans+=weights[i]*(f(m+h*nodes[i])+f(m-h*nodes[i]));return h*ans;};
+ const arcs=new Map(),heights=new Map([[0,0]]),inc=.003;
+ function curve(s){if(!arcs.has(s)){
+  let x=0,y=0;for(let i=0;i<4;i++){const a=s*i/4,b=s*(i+1)/4;x+=integrate(a,b,p=>Math.cos(turn(p)));y+=integrate(a,b,p=>Math.sin(turn(p)));}
+  const a=turn(s),c=Math.cos(a),sn=Math.sin(a),h=k*(1-t)/(1+t*Math.expm1(6*s));arcs.set(s,{x,y,c,sn,h,dh:-6*h*(1-h/k)});
+ }return arcs.get(s);}
+ function zr(u){const p=initial(base.straight+u);return Math.sqrt(p.H*p.H-((1-t)*p.x1)**2);}
+ function height(x){const n=Math.floor(x/inc);for(let i=heights.size;i<=n;i++)heights.set(i,heights.get(i-1)+integrate((i-1)*inc,i*inc,zr));return heights.get(n)+integrate(n*inc,x,zr);}
+ function chart(s,d){
+  const p=initial(base.straight+d),o=curve(s),q=(1-t)*p.x,qp=(1-t)*p.x1,qpp=(1-t)*p.x2;
+  const zp=zr(d),zpp=(p.H*p.H1-qp*qpp)/zp,h=o.h,J=1-h*q;
+  return [[o.x-q*o.sn,height(d),-(o.y+q*o.c)],[J*o.c,0,-J*o.sn],[-qp*o.sn,zp,-qp*o.c],
+    [-o.dh*q*o.c-J*h*o.sn,0,o.dh*q*o.sn-J*h*o.c],[-h*qp*o.c,0,h*qp*o.sn],[-qpp*o.sn,zpp,-qpp*o.c]];
+ }
+ return {curve,chart};
+}
+function evaluateHuWholeProtectedOpening(base,initial,parentAt,actualGauge,clock,options){
+ const stop=.8,t=Math.min(1,clock/stop),amplitude=Math.max(0,(clock-stop)/(1-stop)),parent=parentAt(t);
+ if(t===0)return parent;
+ const g=(s,v)=>actualGauge(s,v,t),sweep=huMovingSectionChart(base,initial,t);
+ const custom=t===1?makeHuExplicitTerminalChart(base,initial,{amplitude,width:.36,steps:144}):sweep.chart;
+ const change=buildHuCompressedTerminalChange(base,initial,parent,g,options.outer,options.compression,custom);
+ return {at(v){const incoming=parent.at(v);
+  if(v>=0&&v<=base.straight){return {...incoming,at(s){const a=sweep.curve(s);return [[a.x,a.y,v-base.straight/2],[a.c,a.sn,0],[0,0,1],[-a.h*a.sn,a.h*a.c,0],[0,0,0],[0,0,0]];}};}
+  const sample=change(v);return {...incoming,at(s){const p=incoming.at(s),d=sample(s);return d?p.map((row,i)=>row.map((x,j)=>x+d[i][j])):p;}};
+ }};
+}
+function priceHuSectionAt(base,seed,field,gauge,t,radial=173,longitudinal=19){
+ const vs=Array.from({length:radial},(_,i)=>base.period*(i+.30972)/radial);
+ for(const q of [0,.15,.3,.46,.5,.7,.85,seed.options.cut,1])vs.push(base.straight+base.bend*q,base.period-base.bend*q);
+ const foot=[],dot=(a,b)=>a.reduce((z,x,i)=>z+x*b[i],0);
+ const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+ const rho=.270259;
+ let metric=[0],regular=[0],ordinary=[0],pairs=0;
+ for(const v of vs){const F=field.at(v);
+  for(let i=0;i<longitudinal;i++){const s=-.4+.8*i/(longitudinal-1),[P,T,V,U,W,Z]=F.at(s),g=gauge(s,v,t);
+   const E=dot(T,T),C=dot(T,V),G=dot(V,V),x=(E+2*g.vs*C+g.vs*g.vs*G)/(g.J*g.J)-1,y=(C+g.vs*G)*g.vz/g.J,z=G*g.vz*g.vz-1;
+   const error=(Math.abs(x+z)+Math.hypot(x-z,2*y))/2;
+   if(error>metric[0])metric=[error,t,s,v,g.w];
+   const raw=cross(T,V),area=Math.hypot(...raw),n=raw.map(x=>x/area),a=dot(n,U),b=dot(n,W),d=dot(n,Z);
+   const tr=(E*d+G*a-2*C*b)/(area*area),disc=Math.sqrt(Math.max(0,tr*tr-4*(a*d-b*b)/(area*area)));
+   const focal=rho*(Math.abs(tr)+disc)/2;if(focal>regular[0])regular=[focal,t,s,v];
+   foot.push([...P,...n,s,v]);
+  }
+ }
+ for(let i=0;i<foot.length;i++)for(let j=0;j<i;j++){
+  const a=foot[i],b=foot[j],x=a[0]-b[0],y=a[1]-b[1],z=a[2]-b[2],q=x*x+y*y+z*z;
+  if(q<1.e-22)continue;
+  const na=2*rho*Math.abs(x*a[3]+y*a[4]+z*a[5])/q,nb=2*rho*Math.abs(x*b[3]+y*b[4]+z*b[5])/q;
+  if(na>ordinary[0])ordinary=[na,t,a[6],a[7],b[6],b[7]];if(nb>ordinary[0])ordinary=[nb,t,b[6],b[7],a[6],a[7]];
+  pairs+=2;
+ }
+ return {t,metric,regular,ordinary,pairs};
 }
 function computeHuTransitionFieldBasis(base,gauge,s,v,bern,options){
  const inner=.069,outer=options.extent,ns=options.ns,nv=options.nv;
@@ -239,7 +298,7 @@ function fitHuTransitionMinmax(t,where,partials,K,params={}){
  return {t,c,init,last:v.max,log,sites:n};
 }
 
-module.exports={makeHuExplicitTerminalChart,buildHuTerminalChange,buildHuCompressedTerminalChange,prependHuTerminalChange,computeHuTransitionFieldBasis,fitHuTransitionWorld,applyHuTransitionWorld,fitHuTransitionMinmax};
+module.exports={priceHuSectionAt,evaluateHuWholeProtectedOpening,makeHuExplicitTerminalChart,buildHuTerminalChange,buildHuCompressedTerminalChange,prependHuTerminalChange,computeHuTransitionFieldBasis,fitHuTransitionWorld,applyHuTransitionWorld,fitHuTransitionMinmax};
 if(require.main===module){
  const fs=require('fs');
  const nominal=require('./r940_fit_both_transition_profiles_around_the_complete_exact_ruled_Hu_face.js').loadHuTransitionWorld();
@@ -253,7 +312,9 @@ if(require.main===module){
  const first=saved?saved.leastSquares:fitHuTransitionWorld(base,end,fixed,J.bernsteinJets,generic,sites,options);
  const second=saved&&saved.minmax?saved.minmax:fitHuTransitionWorld(base,end,fixed,J.bernsteinJets,fitHuTransitionMinmax,sites,{...options,steps:19,parent:first.c,mu:18});
  if(first.c.length!==120||second.c.length!==120)throw Error('wrong transition control dimension');
- const result={leastSquares:first,minmax:second};
+ const changed=applyHuTransitionWorld(base,end,fixed,J.bernsteinJets,options,second.c);
+ const independent={parent:priceHuSectionAt(base,seed,end,gauge,1),changed:priceHuSectionAt(base,seed,changed,gauge,1)};
+ const result={leastSquares:first,minmax:second,independent};
  if(process.argv[2])fs.writeFileSync(process.argv[2],JSON.stringify(result));
  console.log(JSON.stringify({leastSquares:first.last,minmax:second.last}));
 }
