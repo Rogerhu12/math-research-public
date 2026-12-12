@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2258（The sharp cubic bound for how many cyclic fields kill one usual class）**。任一原可除群的阶 $p^b$ 类，在轴深 $b+w$ 的三对角双循环族中，至多被 $p^{b+w}\rho_3(b)$ 个满阶子域消去。精确上界由分裂三次式的根数给出，任意正余秩均能达到，全部命中域的补扩张可同时无分歧。[完整证明](results/R2258-the-sharp-cubic-bound-for-how-many-cyclic-fields-kill-one-usual-class.md)。
+
 - **R2257（The orbit coefficients of every primitive original mark have full-sized support and large energy near the top conductor）**。在全谱双循环域，任一本原标记的有理轨道表达都须用正比例的共轭。限 $p$ 幂分母时最小 $\ell^1$ 和 $\ell^2$ 代价分别为 $|G|p^b$、$\sqrt{|G|}p^b$ 量级，近顶导子上已有大谱能量。[完整证明](results/R2257-the-orbit-coefficients-of-every-primitive-original-mark-have-full-sized-support-and-large-energy-near-the-top-conductor.md)。
 
 - **R2256（A forced cubic class above a vanishing cubic block and its single elliptic unit）**。充分大且在 $K(E[20])$ 完全分裂的 $p$ 上，基域平方与立方特征消失。未分歧线上二次与三次理想层差至多一，由一条椭圆单位的歧义类决定。非零 $\Sha[p]$ 强迫某条线有新三次普通类。[完整证明](results/R2256-a-forced-cubic-class-above-a-vanishing-cubic-block-and-its-single-elliptic-unit.md)。
