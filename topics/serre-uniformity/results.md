@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple**](results/R2119-bounded-ordinary-discriminant-at-cubic-binary-actions-on-the-free-triple.md) 已证明。二挠局部作用含三循环的普通三椭圆积，若自由标记消失则 |Δ|≤4f⁸。两符号间的 f² 极化同源在模二酉标架上的一个四步复合非标量。结合投影迹估计，删去所有此类普通素数后自由标记的半次幂秩和匹配数不变。
+
 - [**R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings**](results/R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings.md) 已证明。六自由标记乘积在 K 分裂而 F 不全分裂的普通素数处，椭圆乘不可分曲面时赋值为零；三椭圆积时，对每个实际 CM 判别式，绝对赋值乘 log q 之和 ≤576 log(fp)。用共轭投影迹作为两边 Serre–Tate 非对角项的共同整数界，独立于类数及接触深度。
 
 - [**R2119-all-height-free-theta-product-rank-by-eliminating-one-angle**](results/R2119-all-height-free-theta-product-rank-by-eliminating-one-angle.md) 已证明。任意高度下六个自由偶标记的原域乘积比有 p^{1/2−o(1)} 秩，匹配同规模原域分裂素数，实际标记消失且非乘积时全分裂。实处联合两个粘合得到一元行列式，在指定频率上系数为无零的 Jacobi 乘积。
