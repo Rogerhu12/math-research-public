@@ -70,6 +70,8 @@ def run(options, root, out):
     member = root / item['input']
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
+    if options['joint_time_sections'].get('directed_full_disk'):
+        return directed_full_disk(options,root,out,cfg,raw)
     if options['joint_time_sections'].get('physical_integrals'):
         return sampled_integrals(options,root,out,cfg,raw)
     V, shared, K, n = src.bycontrol(cfg, raw)
@@ -251,3 +253,75 @@ def sampled_integrals(options, root, out, cfg, raw):
         del fit,N
         gc.collect()
     (out/'two-integral-parallel-and-five-quantity-prices-on-both-time-families.json').write_text(json.dumps(results,indent=2)+'\n')
+
+
+def directed_full_disk(options,root,out,cfg,raw):
+    """Use the published four-point physical controls and the same directed integration as the three-arc sphere."""
+    import importlib.util
+    from flint import arb_poly as Poly
+    import r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders as integration
+
+    joint=options['joint_time_sections'];request=joint['directed_full_disk']
+    file=root/'joint-time-certified-source.py'
+    module=importlib.util.spec_from_file_location('jt54_directed_evaluator',file)
+    jt=importlib.util.module_from_spec(module);module.loader.exec_module(jt)
+    ctx.prec=options['precision']
+    V,shared,K,n=arc.controls(cfg,raw)
+    jt.waist_k=shared
+    scale=src.exact(raw['x'][0]).exp();ng=request['gauss_order'];nt=options['quadrant'];order=options['angular_order']
+    assert order%2==1 and order>=2*ng+3 and nt%joint['angular']==0
+    first=request['time_interval'];num,den=request['time_fraction'];q=A(num)/den
+    assert 0<=first<54 and 0<=num<=den
+    spatial={'angular':joint['angular'],'add':joint['radial_add']}
+    cfg.update(fine=sorted(set(cfg['knots']+spatial['add'])),nt=54,first=first,last=first+1,
+        quadrant=nt,order=order,spatial=spatial,R1=A('.29')/scale,
+        L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),h=jt.pi/(4*nt),
+        top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n))
+    cfg['mesh']=[A(str(v)) for v in cfg['fine']];jt.cfg=cfg
+    base=[]
+    if request['family']=='JT54':
+        jt.interpolate(V)
+        b=[comb(3,j)*q**j*(1-q)**(3-j) for j in range(4)]
+        weights=(Matrix([b])*jt.physical).tolist()[0]
+        lifts=jt.timelift.tolist()[3*first:3*first+4]
+        jt.timelift=Matrix([(Matrix([b])*Matrix(lifts)).tolist()[0]])
+        cfg['first']=cfg['last']=0
+        cfg['sources']=cfg['sources']+[dict(input=str(root/'tangent-0.npz'),sha=joint['correction']['sha'])]
+        m,correction=jt.local_coefficients(cfg,scale)[0]
+        controls=correction[0]
+    elif request['family']=='T18':
+        # Use the exact Lobatto weights at the requested physical time, including for interior samples.
+        a=(1-(jt.pi*first/108).cos())/2
+        end=(1-(jt.pi*(first+1)/108).cos())/2
+        if first==0:a=A(0)
+        if first==53:end=A('.5')
+        x=1-2*((1-q)*a+q*end);cheb=[A(1),x]
+        for _ in range(2,19):cheb.append(2*x*cheb[-1]-cheb[-2])
+        if (first==0 and num==0) or (first==53 and num==den):
+            pose=0 if (first==0 and num==0) else 9
+            weights=[A(int(i==pose)) for i in range(19)]
+        else:
+            weights=[2*(A('.5') if j in (0,18) else A(1))/18*
+                     sum((A('.5') if i in (0,18) else A(1))*ci*(jt.pi*i*j/18).cos() for i,ci in enumerate(cheb))
+                     for j in range(19)]
+        controls=None
+    else:raise ValueError('unknown physical family')
+    for v,w in zip(V,weights):
+        if w==0:continue
+        base.append((jt.bernstein(cfg,v[n:],K)*w,jt.angles(A(0),v[:n],cfg['top'],2*nt,order,cfg['C'])[1]))
+    def panel(j):
+        mass=base[0][0]*base[0][1][j]
+        for coeff,angle in base[1:]:mass+=coeff*angle[j]
+        result=mass.tolist()
+        if controls is not None:
+            ii=j*m//nt;unit=Poly([A(2*j+1)/(2*nt),A(1)/(2*nt)])
+            knots=[A(k)/m for k in range(-3,m+4)]
+            wave=jt.basis3(unit,knots,ii)
+            values=Matrix([[wave[ii+k][l] for l in range(4)] for k in range(4)])
+            for field,inc in zip(result,(controls[ii]*values).tolist()):
+                for k,x in enumerate(inc):field[k]+=x
+        return result
+    rule=integration.gauss_rule(ng)
+    constant=A(4**ng)/((2*ng+1)*comb(2*ng,ng)**2)
+    print('DIRECTED TRUE FULL-DISK INPUT',request['family'],first,num,den,flush=True)
+    integration.integrate_position_panels(request,out,cfg,nt,ng,rule,constant,[scale]*3,first,q,panel)
