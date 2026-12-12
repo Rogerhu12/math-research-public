@@ -405,3 +405,5 @@
 2026-12-12 06:45:07 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2349。若分裂 $\ell\equiv1\bmod 6m$ 整除原真比整条步长 $6m$ 的约分子公因子，则 $\log\ell\ll\varphi(6m)\log(2m)$。用短 CM 提升和关于一个准周期变量的 Wronskian，直接排除特征前整段零。两型各有无穷实际主权使每个饱和分裂外素的对数至多 $O(p\log p/\log\log p)$。
 
 2026-12-12 06:45:09 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2350。以范数至多 $\exp(C\log P\log\log\log P/\log\log P)$ 的 Eisenstein 小角整数列，在每型 $\gg P/\log^2P$ 个主素处，真分子联合公因子的原始部分恰为 $p^{\min(B,\nu_{p,1})}$。模 $p^2$ 格点无碰撞给出筛列本身恰贡献 $p^B$，外素与真因数层全消。
+
+2026-12-12 06:45:12 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2351。$J\le c(\log P/\log\log P)^{1/4}$ 时几乎所有 $p$ 的全部乘子类在 $X=P^{C(J+1)^4}$ 保留真极值。对每个 $p$、任意 $J$ 取 $X=\exp(C((J+1)\log p)^2)$。普通未校正最小权逼近的精确 Euler 上限为 $b_p+e_p+v_p(\beta_C-\beta_V)$。

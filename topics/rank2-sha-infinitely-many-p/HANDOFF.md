@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e4e4d8dfc31776545a26c316489c90ce11d2f8a9
+最近读过的提交：2d35bd04f4c5ce2e215401c6fe72f990024beabe
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2342、R2352 须界真类群跳跃。R2349、R2353 约束原公分子全部外�
 
 ## 新增数学结论
 
-### R2349：A characteristic-ell jet bound for saturated split primes of the original numerator gcd
-
-若分裂 $\ell\equiv1\bmod 6m$ 整除原真比整条步长 $6m$ 的约分子公因子，则 $\log\ell\ll\varphi(6m)\log(2m)$。用短 CM 提升和关于一个准周期变量的 Wronskian，直接排除特征前整段零。两型各有无穷实际主权使每个饱和分裂外素的对数至多 $O(p\log p/\log\log p)$。[完整证明](results/R2349-a-characteristic-ell-jet-bound-for-saturated-split-primes-of-the-original-numerator-gcd.md)。
-
 ### R2350：Isolating the native prime power in the true numerator gcd with small Eisenstein rotations and the exact cost of the filter
 
 以范数至多 $\exp(C\log P\log\log\log P/\log\log P)$ 的 Eisenstein 小角整数列，在每型 $\gg P/\log^2P$ 个主素处，真分子联合公因子的原始部分恰为 $p^{\min(B,\nu_{p,1})}$。模 $p^2$ 格点无碰撞给出筛列本身恰贡献 $p^B$，外素与真因数层全消。[完整证明](results/R2350-isolating-the-native-prime-power-in-the-true-numerator-gcd-with-small-eisenstein-rotations-and-the-exact-cost-of-the-filter.md)。
+
+### R2351：Growing native precision, uniform confluent Wronskians, and the exact ordinary limit of the minimum-weight samples
+
+$J\le c(\log P/\log\log P)^{1/4}$ 时几乎所有 $p$ 的全部乘子类在 $X=P^{C(J+1)^4}$ 保留真极值。对每个 $p$、任意 $J$ 取 $X=\exp(C((J+1)\log p)^2)$。普通未校正最小权逼近的精确 Euler 上限为 $b_p+e_p+v_p(\beta_C-\beta_V)$。[完整证明](results/R2351-growing-native-precision-uniform-confluent-wronskians-and-the-exact-ordinary-limit-of-the-minimum-weight-samples.md)。
