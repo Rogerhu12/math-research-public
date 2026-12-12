@@ -87,3 +87,21 @@ Every iterate can also be implemented with finitely many fixed elliptic loads fo
  s=\det(I+H)-1,\quad |s|\le 2e+e^2=:\eta .
 \]
 Truncating the binomial series after degree \(b\) in \(s\) has conductivity operator error at most \((1+e)\eta^{b+1}/(1-\eta)\). On T18 \(b=4\) gives less than \(2.72\cdot10^{-15}\). Replacing the physical bilinear form in a load by this polynomial costs at most that operator error times the trial potential energy norm in the \(W\) frame, followed by the equivalence factor between energy norms and the stated relaxation factor. In T18 the position degree is 18, so the Gram degree is at most 36, the determinant degree at most 72, and the polynomial conductivity degree at most \(36+72b\). A fixed spatial elliptic inverse acts on its time coefficients one at a time. The same reasoning on each true JT54 cubic interval gives degree at most \(6+12b\). This construction supplies actual time-uniform error control without replacing intermediate times by untested frames or identifying the original material directions with conformal angles.
+
+## Direct verification against one frozen density
+
+The inexpensive positive kernel also turns the real physical area moments into a uniform pointwise certificate. Fix one prescribed positive reference density \(\rho_*\) in the canonical round chart, for example the true initial density, once for the whole refinement. Write \(\rho=\lambda^2\). Then
+\[
+ (J_m*\rho)(x)=\frac1{4\pi}\int_{\rm physical}J_m(x\cdot Z(p))\,dA(p).
+\]
+The right side is a polynomial in \(x\) of degree at most \(2m-2\). Its finitely many coefficients are true whole-surface loads. If the trial directions \(\widetilde Z\) come from the two mixed potentials, Cauchy–Schwarz bounds the absolute error of the load **uniformly in \(x\)** by
+\[
+ \frac{{\rm Lip}_{S^2}(J_m)\sqrt A}{4\pi}
+       \|\widetilde Z-Z\|_{L^2(dA)}
+ \le (m-1)m^2\sqrt A\,C_P\sqrt{\eta_D}.
+\]
+Here the four-lune \(L^2\) error is at most \(2\pi C_P\sqrt{\eta_D}\). Also \(\|J_m\|_\infty\le m^2\) by Cauchy–Schwarz in its Legendre expansion and \(|P_l|\le1\). Bernstein's trigonometric inequality along great circles gives \({\rm Lip}_{S^2}(J_m)\le(2m-2)m^2\).
+
+For the spatial tail take \(\|\Delta\rho\|_\infty\le2B^2(1+kB^2+2D^2)\), which follows by differentiating \(e^{2\log\lambda}\) with the bounds above. For a difference of densities one may bound the Laplacian of the difference directly. Enclose the supremum of the difference of the finite load polynomials on the round sphere, add the two chart errors and the tail, and divide by a positive lower bound for \(\rho_*\). This bounds the true relative metric error after genuine conformal registration at every material point. It uses neither differentiation of a noisy material map nor division by the small high-degree Funk multipliers. Whole-time claims still need continuous time enclosures of the loads. The direct loads serve verification, while the oblique lengths have the independent physical controls proved above.
+
+On fixed data, first choose the kernel degree for a desired spatial tail, then improve the two potentials and certified quadrature to the corresponding error, keeping \(\rho_*\) unchanged. The static-inverse estimate above is uniform throughout either complete certified movie. For a family with continuous parameter dependence, fixed finite meshes and uniform space-time quadrature can be used whenever their physical residual bounds are provided. The estimates certify convergence of the evaluator on fixed input. They do not assert that refining the evaluator will remove a positive physical mismatch.
