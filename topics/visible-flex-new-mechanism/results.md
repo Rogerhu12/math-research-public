@@ -409,3 +409,5 @@
 - R940 已证明 [固定近一权消去面积条件](results/R940-a-fixed-arbitrarily-small-weight-on-the-two-annuli-reduces-positive-plateaux-to-loss-of-compactness-or-thickness.md) 同一g、精确腰极与全时，环境微分同胚搜索。加权误与真误任意近等价，若正平台则失几何余或P=dFg⁻¹dFᵀ的预定模，尤须诱导g梯度无界。待控后二项。
 
 - R940 已证明 [凸合新初肩的特征曲率界](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#the-changed-initial-shoulder-with-its-original-exponential-face) 在真实指数近脸的一个中时强迫 \(R|\mathrm{II}_{\rho\rho}|>1.00873976\)；全区间有向证验证了单侧比较所需的单调性。已经释放近脸的实坡仍可改形。
+
+- R940 已证明 [435段交叉实物在一张固定共形靶上严格改进两父](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md#the-crossover-now-beats-both-complete-worlds-on-the-same-frozen-log-metric)，误差全域在(.32227528218,345/1024]，两父分别>.33788043892/.35680255917；自身全管、双向材幅及去标幅均已证。
