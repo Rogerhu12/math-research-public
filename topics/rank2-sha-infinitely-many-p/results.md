@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2464（Two independent CM reduction coordinates on fixed genus-two curves and sparse common quadratic point fields）**。固定属二双商给出 $E_{225},E_{1/225}$ 或两高斯曲线。任意有限批 $\ell\gg M^8$ 的两曲线局部余类可由同一真实二次域的反不变量点实现。前一对可令无限多个独立实现域的全部分歧素数并集自然密度零。[完整证明](results/R2464-two-independent-cm-reduction-coordinates-on-fixed-genus-two-curves-and-genuinely-sparse-common-quadratic-point-fields.md)。
+
 - **R2463（One effective auxiliary isolates the genuine unit angular row and attains all original primary minima）**。任意有限批强分裂研究素数，同一异常辅助只留原已除尽 $b=1$ 真角为指定单位，余角清到 $j_r$ 位。两旧点模 $r$ 成基，$\gcd(N,B_2(q))$ 达真实最小截断，$\log q\ll_F (\prod\varphi(r^{j_r})^2)\log(2MN)$。[完整证明](results/R2463-one-effective-auxiliary-isolates-the-genuine-unit-angular-row-and-attains-all-original-primary-minima.md)。
 
 - **R2462（An arbitrary number of genuine first derivative axes from one residual Heegner orbit at the same prime）**。始于同一 $p$ 阶 $m>0$ 的真实 Heegner 残余轨道，可添任意多导子使真迹 $D_{p-m}^{(1)}\prod_{i\ge2}D_1^{(i)}U_s\ne0$，轨道维数至少 $m(p-1)^{s-1}$。以最高不变向量的实际下降选 Chebotarev 素数，新轴全取首导数。[完整证明](results/R2462-an-arbitrary-number-of-genuine-first-derivative-axes-from-one-residual-heegner-orbit-at-the-same-prime.md)。
