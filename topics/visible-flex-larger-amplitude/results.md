@@ -34,3 +34,5 @@
 - [R2276](results/R2276-the-initial-area-and-signed-total-mean-curvature-are-recovered-on-one-closed-thick-motion.md) 全时精确恢复初始面积与有向总平均曲率且保住厚度与位移，全时相对误差界仍过大。
 
 - [R2280](results/R2280-the-true-full-sphere-maximum-metric-error-drops-at-four-physical-clocks.md) R2151 固定原度量四个时刻完整球面实际最大值各降至少 38%，5/256 的帽峰却上升。
+
+- [R2642](results/R2642-nested-physical-corrections-at-the-two-interior-peaks.md) 保持 26 段端点不变，仅替换第 8 和 13 段为十六次嵌套位置，合并实测峰降至 .125587 ppm。

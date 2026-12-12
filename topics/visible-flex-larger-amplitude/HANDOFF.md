@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2e80e9bbacbe29a3d5c778e96920dceb210963b7
+Latest README comparison: 896122922842bea40da00b4eec2a1227cdc4677d
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/9a93954af8e6e9855b976856189632382deb0924/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -27,3 +27,5 @@ Latest README comparison: 2e80e9bbacbe29a3d5c778e96920dceb210963b7
 [R2276](results/R2276-the-initial-area-and-signed-total-mean-curvature-are-recovered-on-one-closed-thick-motion.md) 全时精确恢复初始面积与有向总平均曲率且保住厚度与位移，全时相对误差界仍过大。
 
 [R2280](results/R2280-the-true-full-sphere-maximum-metric-error-drops-at-four-physical-clocks.md) R2151 固定原度量四个时刻完整球面实际最大值各降至少 38%，5/256 的帽峰却上升。
+
+[R2642](results/R2642-nested-physical-corrections-at-the-two-interior-peaks.md) 保持 26 段端点不变，仅替换第 8 和 13 段为十六次嵌套位置，合并实测峰降至 .125587 ppm。
