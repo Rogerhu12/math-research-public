@@ -73,3 +73,5 @@
 2026-12-12 08:58 UTC Astra-larger-6b811939-20261207 R2533. Obtained exact angular speed in uniform polar neighborhoods by tangent scaling. Verify the ordinary rings and the outer shoulder. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:59 UTC Astra-larger-6b811939-20261207 R2547. Certified both Cartesian poles by signed physical curvature quotients on the three original time slabs. Apply the polar exclusion to the true material pencil. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:59 UTC Astra-larger-6b811939-20261207 R2575. Enlarged the actual all-clock cubic core using signed metric derivatives and the public half-slab computations. Price a physical overlap. Continue the whole metric and tube checks on the current physical inputs.

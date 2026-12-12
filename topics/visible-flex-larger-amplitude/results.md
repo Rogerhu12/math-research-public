@@ -59,3 +59,5 @@
 - [R2533](results/R2533-polar-tangent-scaling-and-regular-physical-frenet-repair-at-both-poles.md) 两极共用微小水平缩放后可严格修复极邻角速，位置修正为三阶，保留二喷。
 
 - [R2547](results/R2547-actual-cartesian-poles-stay-elliptic-throughout-the-motion.md) 原面两极全时严格椭圆，高斯曲率大于 .0016596437，故存在共同椭圆邻域。
+
+- [R2575](results/R2575-signed-metric-jets-enlarge-the-true-all-clock-shoulder-core.md) 有号四阶度量差使同一肩点的全时共同内蕴半径超过 .00003587512，核心误差低于 .008941 ppb。
