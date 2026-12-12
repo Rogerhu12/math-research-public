@@ -9,6 +9,7 @@ from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 
 import r940_rebuild_the_two_hu_caps_with_a_moving_rigid_core_subject_to_the_true_opposite_label_chord_and_two_signed_poses as broad
+import r940_eliminate_every_free_hu_annular_vertex_by_an_equilibrated_exact_three_coordinate_chord_network as net
 
 core,shared=broad.core,broad.shared
 
@@ -124,8 +125,11 @@ def run(c,parent,make,geometry,saved):
         tt=float(t)
         if tt not in master_cache:master_cache[tt]=actual(master,angular,179,tt)
         return master_cache[tt]
+    graph_bank={};soft_network=[]
+    hard=shared.marks(master_ref[0,:1],master_ref[0,:1])[0][1:-32]
     for j in branches:
         choice=raw['choices'][j];rad=choice['radii'];p=np.zeros((len(knots),9));report=[]
+        graph_bank[j]=net.network(master_ref,master,angular,rad[0],hard);graph=graph_bank[j]
         for k in range(len(knots)-1,0,-1):
             t=knots[k]
             if k+1<len(knots):p[k]=t/knots[k+1]*p[k+1]
@@ -133,18 +137,47 @@ def run(c,parent,make,geometry,saved):
             # Evaluate all ancestor frames on the same fixed 192-angle lattice.
             # Subsample only after the full inherited physical jets are built.
             original=frame((real(t),master_ref),choice,master,angular,t)
+            start_shape=apply(original,master,angular,rad,p[k]);stress=net.solve(graph,start_shape,24);cert=stress['certificate']
+            ncore=len(graph['ids']);anchors=graph['anchor'];soft=anchors<2*ncore;ai=anchors[soft]%ncore
+            opposite=np.where(anchors[soft]<ncore,1.,-1.)
+            B=original[0,graph['ids'][ai]];loads=cert['boundary_load'][soft]*opposite[:,None]
+            anchor0=B@Rotation.from_rotvec(p[k,:3]).as_matrix().T+p[k,3:6]
+            scale=2*net.P/float(cert['upper'])
+            def stress_excess(u):
+                moved=B@Rotation.from_rotvec(u[:3]).as_matrix().T+u[3:6]
+                return float(cert['ratio']-1+scale*np.sum(loads*(moved-anchor0)))
+            soft_network.append(dict(choice=j,t=float(t),phase='before_fit',numerator=cert['lower'],denominator=cert['upper'],
+                     free=stress['all_soft_count'],edges=stress['edge_count'],upper_trial=stress['heuristic_upper']))
             for rcount,m,phase in ((18,24,0),(26,32,1),(33,48,2)):
                 r=np.unique(np.r_[np.linspace(.012,1.056,rcount),witness['radii'],rad])
                 ri=np.searchsorted(master,r);ai=(phase+np.arange(m)*(angular//m))%angular
                 ids=(ri[:,None]*angular+ai[None,:]).ravel()
                 if np.max(abs(master[ri]-r))>1.e-12:raise ArithmeticError('a retained material radius was lost')
                 ref=master_ref[:,ids];z=original[:,ids]
-                f=selected(p[k],ref,z,r,m,rad,tube,flag,.817*t*t*(3-2*t))
-                lo=np.r_[[-1.05]*3,[-.55]*3,[-.22]*3];hi=-lo
+                threshold=.817*t*t*(3-2*t)
+                lo=np.r_[[-1.05]*3,[-.90]*3,[-.22]*3];hi=-lo
+                if choice['fraction']==1. and rcount==18:
+                    # With this translation both antipodal cores undergo the
+                    # same origin-centered rotation. Every mutual chord and
+                    # both of its signed normal tests then equal the initial values.
+                    d=t*t*(3-2*t)*(np.array(choice['fit_shift'])+choice['gain']*np.array(choice['direction']))
+                    available=[p[k].copy()]
+                    for axis in np.eye(3):
+                        for angle in (-.72,-.32,0.,.32,.72):
+                            rot=angle*axis;shift=-Rotation.from_rotvec(rot).as_matrix()@d
+                            trial=np.r_[rot,shift,np.zeros(3)]
+                            if np.all(trial>=lo) and np.all(trial<=hi):available.append(trial)
+                    def total(trial):
+                        residual=selected(trial,ref,z,r,m,rad,tube,flag,threshold)(trial)
+                        return float(residual@residual)
+                    p[k]=min(available,key=total)
+                unlocked=selected(p[k],ref,z,r,m,rad,tube,flag,threshold)
+                def f(u):return np.r_[unlocked(u),9*max(0.,stress_excess(u))]
                 sol=least_squares(f,p[k],bounds=(lo,hi),max_nfev=14,x_scale=np.r_[[.43]*3,[.21]*3,[.085]*3],ftol=2.e-6,xtol=2.e-6)
                 report.append(dict(t=float(t),samples=[len(r),m],old=float(f(p[k])@f(p[k])),new=float(sol.fun@sol.fun)))
                 p[k]=sol.x
             print('TRUE SIX-PARAMETER CORE AND THE THREE ANNULUS VARIABLES',j,t,first.tolist(),p[k].tolist(),flush=True)
+        result['free_network']=soft_network
         result['fits'].append(dict(choice=j,coefficients=p.tolist(),steps=report));core.reg.save(path,result)
     def clock(t,values):
         k=np.clip(np.searchsorted(knots,t)-1,0,len(knots)-2);u=(t-knots[k])/(knots[k+1]-knots[k])
@@ -163,6 +196,16 @@ def run(c,parent,make,geometry,saved):
             row['original_forced_opposite_chord']=float(np.linalg.norm(y[0,idx].sum(axis=0)))
             pick=np.arange(0,len(y[0]),max(1,len(y[0])//1200));ax,ay=shared.marks(ref[0,pick],y[0,pick])
             row['signed_lower']=[shared.signed_rms(ax,ay,sg,shared.make_weights(ax,ay,sg,30)) for sg in (1,-1)]
+            if t==1.:
+                g=graph_bank[j];stats=net.solve(g,y,50);cert=stats['certificate']
+                row['freely_placed_entire_annulus']=dict(numerator=cert['lower'],denominator=cert['upper'],
+                      true_lower_ratio=cert['ratio'],placement_upper=stats['heuristic_upper'],free_vertices=stats['all_soft_count'],edges=stats['edge_count'])
+                np.savez_compressed(c['out']/('free-annulus-choice-%d-gain-%03d.npz'%(j,round(100*out['gain']))),
+                      initial=g['init'],edges=g['edges'],upper=g['cap'],anchor=g['anchor'],coordinates=cert['anchors'],
+                      flow=cert['flows'],conductance=cert['conductance'],anchor_load=cert['boundary_load'],
+                      placement=stats['placed'],P=net.P,J=net.J,L=net.L)
+                print('EXACT EQUILIBRATED LOWER AND CONSTRUCTIVE UPPER AFTER ELIMINATING ALL ANNULAR VERTICES',
+                      j,out['gain'],row['freely_placed_entire_annulus'],flush=True)
             out['sections'].append(row)
         core.reg.save(path,result)
     for out in result['independent']:
