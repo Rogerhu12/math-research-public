@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2448（Tracing every point field to its actual cyclic projective division intersection）**。任意有限非正规 $L$，令 $S=L\cap T_m$，则 $[L:S]X_m(L)\subset X_m(S)\subset X_m(L)$。自身次数互素即可无损压到第一层，惰性全零，普通至多固定一维。旧惰性反循环塔实际主化长度给 $v_p([L:K])\ge2a/3-O_p(1)$。[完整证明](results/R2448-tracing-every-point-field-to-its-actual-cyclic-projective-division-intersection.md)。
+
 - **R2447（A first-derivative Fourier test at formal $r$-torsion with small Eisenstein coefficients）**。普通未移位分支的固定一阶形式导数在实际 $r$ 阶扭点的 Fourier 和之 $\pi$ 赋值为 $2(r-1)-1$ 当且仅当 $\lambda=2$。权可替以绝对值不超过 $r/\sqrt3$ 的 Eisenstein 整数，所有平移同时通过该判据。[完整证明](results/R2447-a-first-derivative-fourier-test-at-formal-r-torsion-with-small-eisenstein-coefficients.md)。
 
 - **R2446（Joint fractional moments of opposite tame central values and logarithmic decay of the true toric mean）**。正比例大素阶辅助上，原 CM 角及逆角中心值的联合分数矩 $\mathbb E L_\chi^u L_{\chi^{-1}}^v\ll(\log q)^{-(u+v-u^2-v^2)/2}$，$u,v\ge0,\ u+v\le1$。实际未平均四元数周期的平均绝对值 $\ll\sqrt q(\log q)^{-1/4}$，中心值几何平均 $\ll(\log q)^{-1/2}$。用正多项式同时控制两个相反转角。[完整证明](results/R2446-joint-fractional-moments-of-opposite-tame-central-values-and-logarithmic-decay-of-the-true-toric-mean.md)。
