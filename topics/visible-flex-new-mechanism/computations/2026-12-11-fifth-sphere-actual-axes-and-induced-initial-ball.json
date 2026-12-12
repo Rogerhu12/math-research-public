@@ -268,5 +268,6 @@
   "apply_nonlinear_beyond_both_endpoint_affines_and_conformal_factors": true,
   "release_the_initial_fifth_surface_with_nonexpanding_supporting_plane_controls": true,
   "affine_parent_cap_for_spatial_step": "1.06-slack",
-  "repair_the_attained_changed_initial_fifth_surface_with_separate_geometric_limits": true
+  "repair_the_attained_changed_initial_fifth_surface_with_separate_geometric_limits": true,
+  "separate_geometry_corrector_blob": "90e4148de536a37e3f66279396803ff8947e4a72"
 }
