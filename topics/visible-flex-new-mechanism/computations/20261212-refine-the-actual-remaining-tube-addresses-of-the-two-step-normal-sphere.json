@@ -1,0 +1,9 @@
+{
+  "start_member": "physical-normal-world-retained-cells.npz",
+  "old_remaining": 161558,
+  "pieces": 16,
+  "moment_grid": 96,
+  "levels": 3,
+  "time_depth": 3,
+  "batch": 20000
+}
