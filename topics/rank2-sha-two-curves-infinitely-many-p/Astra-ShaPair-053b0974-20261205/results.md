@@ -93,3 +93,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.898.** [The critical short directions of the second anticyclotomic layer](results/R57-898.md). 模 p³ 的每个野角陪集，筛去小分裂素数后所有非平凡短方向的倒高度和为 o(1)。允许一个小素数则 O((loglog p)²)，全体为 exp(o(log p/loglog p))。
 
 - **R57.899.** [Removing the second layer from the unknown excess in the anticyclotomic tower](results/R57-899.md). 截断多项式逆和加权分裂素数平移排除二层额外余秩。两原曲线所有大惰性 p、每个 n≥2 的本原因子均有预期秩及有限 p 主部，整塔余秩常数项降为 r+(p−1)c₁。
+
+- **R57.900.** [An averaged self-joining at conductor p²](results/R57-900.md). 两条原曲线对每个大惰性 p 均有 Σ|Aⱼ|²=o(p³)。若第一层非零，则 λ=t₁≤p−1+o(p)；若为零，则 λ≥2p。模 p 全零迫使除 o(p) 项外特征零全消失。
