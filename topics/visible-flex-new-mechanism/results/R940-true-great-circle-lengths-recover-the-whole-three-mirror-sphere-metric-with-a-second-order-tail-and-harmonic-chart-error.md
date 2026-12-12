@@ -1,0 +1,66 @@
+# True great-circle lengths recover the whole three-mirror sphere metric
+
+A closed sphere with three labeled orthogonal mirror symmetries has a normalized round conformal chart \(Z\). The complete function of normalized great-circle lengths in that chart determines the entire metric. There are explicit errors for a finite set of directions, angular quadrature, spatial regularity, and the computation of the chart itself. On a true convex cylindrical waist one can vary any prescribed finite set of oblique lengths independently by genuine changes of the physical surface. The estimates give a test and a local design criterion. Existence of an entire thick one-ppm motion with fixed-input refinement remains open.
+
+## A fixed round chart and the true integral data
+
+Use the [three marked mirror chart](./three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md), fixing the positive axes by their material labels. The three reflections become the coordinate sign changes of the round sphere. Their product gives the antipodal map. In this chart write \(G=\lambda^2 g_{\rm rd}\), with \(\lambda>0\) even. The round great circle \(n^\perp\) has physical length \(2\pi{\cal F}\lambda(n)\), where \({\cal F}\) is the great-circle average. By rotational equivariance or the Funk–Hecke formula its multiplier on degree \(l\) is \(P_l(0)\). On even degrees \(P_{2k}(0)=(-1)^k {2k\choose k}/4^k\ne0\). Thus two charts with the same length for each labeled direction have identical pulled-back metrics. See [Quellmalz, formula (3.19)](https://page.math.tu-berlin.de/~quellm/paper/Dissertation_Quellmalz_Michael.pdf).
+
+For two time slices set \(f=\lambda_t-\lambda_s\). A uniform estimate \(\|f\|_\infty\le d\), together with \(\lambda\ge b>0\) for all times, bounds the ratio of maximal to minimal conformal factors at each material point by \(1+d/b\). Taking the midpoint of the two extreme **squared** factors gives a static positive tensor with relative error at most
+\[
+ \frac{(1+d/b)^2-1}{(1+d/b)^2+1}.
+\]
+Strict slack allows uniform smooth approximation of this continuous midpoint. A nonzero uniform gap from one ppm can therefore be checked on the original fixed input by independent refinement of the spatial chart, directional integrals and time enclosure. Time interpolation also needs a verified uniform modulus or an interval treatment of the actual movie.
+
+## A positive polynomial kernel with explicit second-order error
+
+Write \(d\mu=d\sigma/(4\pi)\). For integer \(m\ge2\), set
+\[
+ v_j=\sqrt{\frac2{m+1}}\sin\frac{(j+1)\pi}{m+1},\qquad
+ J_m(t)=\left(\sum_{j=0}^{m-1}v_j\sqrt{2j+1}\,P_j(t)\right)^2.
+\]
+Then \(\int J_m\,d\mu=1\). In the orthonormal Legendre basis the entries directly above and below the diagonal of multiplication by \(t\) are \((j+1)/\sqrt{(2j+1)(2j+3)}>1/2\). The \(v_j\) are positive and form the first sine vector of the matrix with both adjacent diagonals equal to \(1/2\). It follows that \(\int tJ_m(t)\,d\mu\ge\cos(\pi/(m+1))\).
+
+If \(\|\Delta f\|_\infty\le H\), integrating the spherical mean equation twice bounds the difference between \(f(x)\) and its latitude mean at angular distance \(\theta\) by \(-H\log[(1+\cos\theta)/2]\). Evenness permits replacing \(\cos\theta\) by its absolute value. Since \(-\log[(1+|t|)/2]\le1-|t|\le1-t\),
+\[
+ \|J_m*f-f\|_\infty\le H[1-\cos(\pi/(m+1))]
+ <\frac{\pi^2H}{2(m+1)^2}.
+\]
+Expand the even part of \(J_m\) in Legendre polynomials. Divide its coefficient at each even degree by \(P_l(0)\), obtaining the explicit degree-\((2m-2)\) kernel \(H_m\). Then \(J_m*f=H_m*{\cal F}f\). Let \(D_i\) cover the direction sphere disjointly up to edges, with diameter at most \(\delta\), representative \(n_i\), and each measured average accurate within \(\eta\). Use the actual weights \(\int_{D_i}H_m(x\cdot n)d\mu(n)\). If \(L\) bounds \({\rm Lip}(f)\), rotating an integration circle shows \({\rm Lip}({\cal F}f)\le L\). Thus the additional uniform error is at most \(\|H_m\|_{L^1(d\mu)}(\eta+L\delta)\). The kernel norm is an ordinary one-dimensional polynomial integral. The even part suffices throughout. If the data are differences of two measured circles, use their combined error for \(\eta\).
+
+## The two physical harmonic functions and their finite error
+
+Take the physical lune bounded by the two vertical reflecting planes, containing the positive \(x,y\) quadrant and both hemispheres. Its boundary goes through north pole, positive \(x\)-waist point, south pole and positive \(y\)-waist point, in that order. The round model has sector coordinate \(\zeta=(x+iy)/(1+z)\). Its square coordinate is
+\[
+ w(\zeta)=L_0^{-1}\int_0^\zeta\frac{ds}{\sqrt{1-s^4}},
+ \qquad L_0=\int_0^1(1-s^4)^{-1/2}ds<\pi/2 .
+\]
+The branch equals one at zero. The four vertices map to \(0,1,1+i,i\). The Schwarz–Christoffel formula, or reflection across the four sides, identifies the whole sector with this square. The inverse from the closed square to the round lune is Lipschitz for spherical distance with constant \(2L_0<\pi\), since its spherical length derivative is \(2L_0|1-\zeta^4|^{1/2}/(1+|\zeta|^2)\). The bound extends to the two smooth-side corner marks and to infinity.
+
+The true square coordinates \(U,V\) are the harmonic potentials on the physical lune, with zero and one boundary values on their respective opposing sides and homogeneous Neumann data on the complementary sides. Each has Dirichlet energy **one**, using \(\int |du|^2\). For conforming trial coordinates \(\widetilde U,\widetilde V\) taking the same fixed boundary traces, clamp to the unit interval. By the minimizing equations the sum \(\eta_D=E(\widetilde U)+E(\widetilde V)-2\) is precisely the sum of the two squared energy errors. A useful computable Poincaré bound is \(C_P^2=L_*^3/\ell_*\) when \(\ell_*^2g_{\rm rd,material}\le G\le L_*^2g_{\rm rd,material}\) in a fixed smooth mirror-respecting round **material** chart. In each physical hemisphere the error of each potential vanishes at an endpoint of every material latitude arc. On the angular interval of width \(\pi/2\), the best one-fixed-end Poincaré squared constant is one. The cosine weight in the material round area, at most one, and the conductivity comparison then give \(\|w\|_{L^2(G)}^2\le C_P^2E_G(w)\). These material-chart constants can be priced from the original jets without knowing the conformal registration. Compact immersions with a compact time interval admit uniform bounds in regular charts.
+
+Extend the inverse-square trial directions by the mirror reflections. For a round angular tolerance \(\gamma>0\), the area of all physical points whose estimated directions err by more than \(\gamma\) is at most
+\[
+ B_\gamma=4\pi^2 C_P^2\eta_D/\gamma^2 .
+\]
+The factor four covers the four complete lunes. For every actual spherical cap of radius \(h\), bracket the area of its physical preimage by the measured trial cap areas at \(h-\gamma,h+\gamma\), subtracting and adding \(B_\gamma\). In particular this controls areas on the true sphere even for maps whose pointwise angular derivatives have not been certified. The numeric potentials must use physical energies integrated against the actual metric for this certificate. The energies of flat triangles in a finite triangulation are diagnostic until quadrature and geometric discrepancies are enclosed.
+
+One uniform cap-area bound supplies the density and derivative constants for the preceding estimates. If \(K\le k=R^{-2}\), and every spherical cap of some fixed radius \(0<h<\pi\) has physical area at most \(A_h<4\pi/k\), put \(\rho=\tan(h/2)\). In a stereographic disk about an arbitrary center write \(a(s)\) for the area inside coordinate radius \(s\). The Bol disk inequality and Cauchy–Schwarz on its boundary give
+\[
+ 2\pi s a'(s)\ge4\pi a(s)-k a(s)^2 .
+\]
+Hence \(a(s)/[s^2(4\pi-ka(s))]\) is nondecreasing. At the center the round line density in these coordinates is 2, so its limit is \(\lambda^2\). This proves the explicit bound \(B^2=A_h/[\rho^2(4\pi-kA_h)]\) for \(\lambda^2\) everywhere. Liouville's equation is \(\Delta\log\lambda=1-K\lambda^2\). If also \(|K|\le k\), the \(L^1\) norm of the gradient of the zero-mean round Green kernel is \(\pi/2\). Consequently \(D=(\pi/2)(1+kB^2)\) bounds \(|\nabla\log\lambda|\), \(BD\) bounds \({\rm Lip}(\lambda)\), and \(B(1+kB^2+D^2)\) bounds \(|\Delta\lambda|\). For example \(\lambda_{\min}\ge\sqrt{A/(4\pi)}e^{-\pi D}\), by the measured total area and the round diameter. More localized certified bounds may be used.
+
+For a small cap, the square root of the mean physical area density over its round area differs from \(\lambda\) at its center by at most \(BDh\). Thus the trial area brackets also bound the true sampled lengths. With \(q\) equispaced stations on a great circle the mean quadrature error of a Lipschitz integrand is at most \(BD\pi/(2q)\). Choosing directions densely, refining the two harmonic trial fields and their physical energy integrals, and then shrinking the cap radii yields arbitrarily small certified spatial errors for each fixed smooth input. Fix the positive cap size for the derivative constants first. For a time interval all these estimates use uniform bounds and valid temporal enclosures.
+
+## Independent physical changes of each of finitely many oblique lengths
+
+Suppose the actual world has a true open two-sided product waist with \(g=ds^2+dv^2\), signed second form \(II=\kappa(s)ds^2\), and \(\kappa\ne0\) about the crossing points. Choose distinct mirror-orbits of finitely many unoriented normals \(n_i\) satisfying \(0<|n_{i,z}|<1\). Each great circle crosses the equator with a nonvertical tangent. On the physical product choose a small open subarc on the positive side, away from the waist and from every other measured great circle and its mirror copies. This is possible even for circles that share a point on the waist. At a chosen interior station, a smooth defining function \(b\) for the physical material arc may be chosen with \(b_v\ne0\). The patch may be chosen away from any protected waist core, provided the usable collar contains such a station.
+
+For compactly supported \(f=\chi b^2/2\) there, use the [actual cylindrical variation](./finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md) with normal speed \(h=(f_{ss}+f_{vv})/\kappa\) and tangential speed \(f_s\partial_s-f_v\partial_v\), with the sign of the cited convention. It gives \(\dot g=-2f_{vv}g\), so the normalized conformal chart has zero first variation. On the selected arc \(f_{vv}=\chi b_v^2\), and its physical length has strictly negative derivative if \(\chi\ge0\) is positive on a subarc. Every other selected length has zero derivative. Reflect the velocity over the finite group. Its copies preserve the sign for coincident measurements and retain the zero entries off the chosen orbit. The total area derivative vanishes by integration of \(f_{vv}\) against \(ds\,dv\). The total mean-curvature derivative vanishes since \(K=0\) on the support.
+
+These genuine physical directions give a diagonal invertible Jacobian. If there are already two physical directions of full rank for total area and total mean curvature, the combined Jacobian is block triangular. The finite-dimensional implicit-function theorem reaches a neighborhood of the current length and moment values. For a compact smooth film with a common strictly convex product waist, continuously transported supports in separated arcs give a uniform neighborhood for each **fixed finite** list, as long as the assumed extra moment rank stays uniform. Here the actual derivative, its modulus on the parameter ball, and the own strict tube, diameter and displacement margins govern the size. Adding directional equations may shrink this neighborhood. The result does not establish that the measured errors of a specific T18 film fit inside it.
+
+## Physical input
+
+The [T18 source for the two physical mixed problems](../scripts/r940_recover_the_canonical_round_directions_of_the_true_eighteenth_degree_spheres_by_two_harmonic_functions.py) uses the published nineteen positions and true Cartesian pole heights, a separate round reference square, and an independent cotangent solve for each world shape. The first request uses 24 directions and seven physical positions. Trial diagonal world changes require solving the square again. It preserves the initial and final shapes and restricts each logarithmic scale to \(3\cdot10^{-5}\). The [complete two-module configuration](https://github.com/Rogerhu12/math-research-public/commit/aa75292bcb9eb7baf5256b5b0218c525f9e54a90) runs this separately from the all-time vertical mirror integral. The finite-element and great-circle values will be reported separately from the bounds above.
