@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2266（Large admissible study primes and the exact average required of the tame quaternion moment）**。独立核实 $E_{34}$ 秩至少二及大可用素因子的对数总量 $X/4+o(X)$。在尚未独立证明的 Jaswal 检验与密度命题下，写出精确计数好素数的加权平均。未把该预印本的非消失检验作为已证输入。[完整证明](results/R2266-large-admissible-study-primes-and-the-exact-average-required-of-the-tame-quaternion-moment.md)。
+
 - **R2265（A full cyclic Heegner field of the exact order for every divisible usual class）**。任意原可除群的阶 $p^B$ 类都可在一个次数恰 $p^B$ 的全谱驯循环域上消失，整个 Weil–Châtelet 限制核就是它生成的线，无须约化部分为零。任两条独立可除类由同一真实轨道在次数恰为两阶之积的域上同时消去。[完整证明](results/R2265-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md)。
 
 - **R2264（Simultaneous near-minimum valuations at every Taylor order in a small primitive window）**。同一质量一有理乘子保留原一导，在各保留素数及所有 $d_p\le t\le T$ 同时把可达最小估值误差压到 $\lceil\log_p(2T)\rceil$。与小整数窗合用只多 $O(m+\pi(m)\log T)$ 高度，仍缺主常数节省。[完整证明](results/R2264-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md)。
