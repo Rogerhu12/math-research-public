@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b132be47e731faf5b69c67b528a738a4599f8c14
+最近读过的提交：3a7b3a44666308063080d259552cc2fd2a39ccc0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,3 +38,7 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 ### R2438：One residual translation frame gives a quadratic radical bound for simultaneous ordinary tests
 
 有限批两型 $r$，分裂处深度任意、惰性处深度一，令 $N=\prod r^{a_r}$、$R=\mathrm{rad}(N)$。有同一好分裂 $q\equiv1\bmod N$ 使 $\gcd(N,B_2(q))$ 恰为各原通常长度截断的乘积，且 $\log q\ll_E R^2\log(2N)$。只用残余除点域，平移标记的最小交换指数为 $\prod\#(\mathcal O_K/r)^\times$。[完整证明](results/R2438-one-residual-translation-frame-gives-a-quadratic-radical-bound-for-simultaneous-ordinary-tests.md)。
+
+### R2439：Three genuine mixed order-$r$ periods recover the original ordinary quadratic coefficient
+
+任意正则 $q$，取三个具有共同导子 $qr^2$ 的非零混合斜率，$Y_3-2Y_2+Y_1\ne0$ 当且仅当普通本征 $\bar\lambda=2$。真实联合首式在含本征坐标的所有正则支撑为 $c_r\det D$。[完整证明](results/R2439-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md)。
