@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [完整纵齐柱口排除一整类 Hu 初子午](results/R940-all-pure-cylindrical-Hu-phases-together-bound-the-growth-of-every-convex-initial-meridian.md)。实际尺寸下每相只要有总宽 .34 的纯齐柱口，亦迫首象限转角小于 1.565，和初形要求的 π/2 矛盾。
+
 - [Hu 同一新初度量的八步双缝实场](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#changing-the-initial-shoulder-and-releasing-both-seams)在同一独立网把焦比由 1.170763 降到 1.164738，普通双足由 1.158563 降到 1.155794，谱误升到 .2991443。
 
 - [第五球有序双足八分之一步](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)使独网普通法弦比下降至 1.048710、柱法弦比下降至 1.008255，焦比升至 1.057837。
