@@ -3,72 +3,46 @@
   "angular_order": 15,
   "quadrant": 120,
   "joint_time_sections": {
-    "radial_add": [],
-    "angular": 60,
-    "extra_width": ".00003",
-    "correction": {
-      "id": 16619300918,
-      "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
-      "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
-    },
-    "directed_full_disk": {
-      "family": "T18"
-    },
-    "diagnostic_cases": [
-      {
-        "name": "equal_area_full_cartesian",
-        "tasks": {
-          "true_cartesian_area_loads": {
-            "degree": 5,
-            "clocks": [
-              0,
-              6,
-              12,
-              18,
-              24,
-              30,
-              36
-            ],
-            "audit_clock": 12,
-            "meshes": [
-              [
-                24,
-                16,
-                3
-              ],
-              [
-                40,
-                28,
-                4
-              ]
-            ],
-            "derivative_budget": 0.0001
-          }
-        }
-      },
-      {
-        "name": "joint_54_complete_gram_energy",
-        "tasks": {
-          "joint_area_energy": {
-            "quadrant": 60,
-            "order": 17,
-            "parts": [
-              [
-                0,
-                18
-              ],
-              [
-                18,
-                36
-              ],
-              [
-                36,
-                54
-              ]
-            ]
-          }
-        }
-      }
-    ]
+    "true_cartesian_area_loads": {
+      "signed_capacity_radius": 0.29896,
+      "capacity_degrees": [
+        3,
+        5,
+        8,
+        12
+      ],
+      "clocks": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36
+      ],
+      "meshes": [
+        [
+          26,
+          20,
+          3
+        ],
+        [
+          40,
+          30,
+          4
+        ],
+        [
+          54,
+          42,
+          4
+        ]
+      ]
+    }
   }
 }
