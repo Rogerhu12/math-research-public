@@ -390,3 +390,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 15:57:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复短隙文件和独立修补作分段有向核验。
 
 - 2026-12-12 16:01:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同权热耗与真接触平衡](results/R940-an-equilibrium-of-true-reach-contacts-at-smoothness-above-two-derivatives.md) 固定初g及六标，正下确界、左斜率有限则有C²,¹ᐟ³峰物，有限网对真逆管极值接触的平衡，总乘子≤R²(1+η)M，M任大于左斜率。续取热权趋零。
+
+[Hu 双弯肘闭球的正半径局部测球律](results/R940-a-macroscopically-moving-thick-Hu-sphere-keeps-the-law-of-all-pointed-embedded-balls-up-to-a-fixed-positive-radius.md)逐时保全部半径不超过 .002 的带真内距、面积和世界嵌入的指点球分布，D₀<2.679026、整管≥.270259、双签>.30570120D₀、去标>.19535831D₀。两负曲率区的全局间距改变，已排这对端像任意重注册 E≤16.66 ppm。
