@@ -2,60 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2554,
-      "source": "notes/2026-12-12-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md",
-      "result": "results/R2554-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md",
-      "title": "One tame generator and independent prescribed Heegner derivatives over arbitrarily many quadratic fields at the same conductor",
-      "summary": "任多负秩一 Heegner 域及同一组已证研究素数，共用一个 $q$ 和一个真生成元，沿同一有理点方向可独立指定各域导数系数（受最小含量限制）。任意深度可同余同一固定点，以同一外处读取。各域旋转特征分属不同反射二次特征，真轨道秩下界相加。"
+      "number": 2562,
+      "source": "notes/2026-12-12-primitive-weil-pairings-of-fixed-points-at-large-prime-factors-of-heegner-conductors.md",
+      "result": "results/R2562-primitive-weil-pairings-of-fixed-points-at-large-prime-factors-of-heegner-conductors.md",
+      "title": "Primitive Weil pairings of fixed points at large prime factors of Heegner conductors",
+      "summary": "在 $y^2=x^3-17x$ 上，两固定秩一负扭点落入同一负线，配合正秩二高度碰撞筛与 Fouvry 引理，$32/17<L<2$ 时除 $O(P/\\log^2 P)$ 个 $p\\asymp P$，各有 $\\gg P^{L-1}/\\log P$ 枚 $q\\asymp P^L$ 满足 $p\\parallel q+1$、至少一对实际正负点 Weil 配对本原。多固定方向可使固定一对在趋一的上密度见证，仍缺全局标量。"
     },
     {
-      "number": 2555,
-      "source": "notes/2026-12-12-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md",
-      "result": "results/R2555-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md",
-      "title": "Three unweighted level-36 CM points realize every first-digit pair with simultaneous x-height at most one half the prime budget",
-      "summary": "固定非分歧态射到 $X_0(36)$ 的每个裸 CM 点主高度为 $(\\log r)/12$。乘法角色和、典范高度核的正 Fourier 系数和 Hecke 迹使任有限组真实双槽首位能以每素数至多三个裸点实现，实际 $x$ 高度至多 $(1/2+o(1))\\sum\\log r$。"
+      "number": 2563,
+      "source": "notes/2026-12-12-residue-degree-normalization-on-one-fixed-supersingular-fiber-detects-exactly-infinitely-many-finite-usual-primaries.md",
+      "result": "results/R2563-residue-degree-normalization-on-one-fixed-supersingular-fiber-detects-exactly-infinitely-many-finite-usual-primaries.md",
+      "title": "Residue-degree normalization on one fixed supersingular fiber detects exactly infinitely many finite usual primaries",
+      "summary": "固定外惯性处的两条归约，真 $D_q W_{A,q}$ 规范除点差 $U_q$ 完整记录 $c(p)$，相对次数为 $\\operatorname{ord}(U_q)^2$。全部除点在 $F^{ab}$ 上恰生成两固定点在所有成功素数处的全除点域。每一倍点乘自身剩余次数压掉单处可除塔，原题等价于所得点集无限，亦有有限域交点数相对 $d^2$ 的分界。"
     },
     {
-      "number": 2556,
-      "source": "notes/2026-12-12-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md",
-      "result": "results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md",
-      "title": "One ideal in a field of degree twice the totient constructs every ordinary two-place singular value",
-      "summary": "普通 $n=p^e$ 的度 $2\\varphi(n)$ 一侧除点域中，惰性 $\\ell$ 单个二次素理想的 $\\bar\\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\\{p,\\ell\\}$ 支撑且在 $\\ell$ 本原。群阶 $np^{b_n}|\\Sha[n]|$，须将增长率压至三以下。"
+      "number": 2564,
+      "source": "notes/2026-12-12-a-rectangular-cm-division-quotient-produces-fully-split-primes-with-bounded-excess-at-every-depth.md",
+      "result": "results/R2564-a-rectangular-cm-division-quotient-produces-fully-split-primes-with-bounded-excess-at-every-depth.md",
+      "title": "A rectangular CM division quotient produces fully split primes with bounded excess at every depth",
+      "summary": "三条 CM 曲线的固定正密度普通 $p$，令 $w$ 为真点 $P$ 原处对数深度。任 $k\\ge1$ 有普通 $q$ 全裂 $E[p^k]$，两约化阶的 $p$ 部恰为 $p^{k+w},p^k$，$b=v_p(q-1)=v_p(a_q-2)$ 且 $b-k+v_p(w_q)\\le w-1$。以矩形 Möbius 商筛停止层。"
     },
     {
-      "number": 2557,
-      "source": "notes/2026-12-12-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md",
-      "result": "results/R2557-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md",
-      "title": "The two cyclic factors of the integral orbit modulo squared rotations and the exact untwisted remainder",
-      "summary": "用 $8N+1$ 枚整算子给平方旋转商和原截面的整轨道。分裂 $p$ 上该轨道精确分为两循环项，长度 $(e_p(N)-t_p)_+$ 与 $\\mathbf1_{p\\equiv1\\bmod12,\\ h_{(p-1)/2}\\ {\\rm unit}}\\sum_{j\\ {\\rm odd},\\,j(p-1)\\le2N}(1+v_p j)$。后一项无截断损失，其整体对数至少 $(1/32+o(1))N\\log N$。扣去此项恢复全体分裂原群，非循环支撑读同时非零。"
-    },
-    {
-      "number": 2558,
-      "source": "notes/2026-12-12-the-order-of-both-usual-primary-groups-from-one-finite-heegner-reading-and-rank-one-twists-of-bounded-primary-order.md",
-      "result": "results/R2558-the-order-of-both-usual-primary-groups-from-one-finite-heegner-reading-and-rank-one-twists-of-bounded-primary-order.md",
-      "title": "The order of both usual primary groups from one finite Heegner reading and rank-one twists of bounded primary order",
-      "summary": "任一好分裂 $p>3$，深 $k$ 真单导子读数阶至少 $p^e$ 则 $\\ell\\mathrm{Sel}_{p^b}(E/F)\\le3b+2(k-e)$（$b\\ge k$），正负两曲线通常主群阶积至多 $p^{2(k-e)}$，负扭解析秩一且整个 Sha 有限。已证有限组共用 $q,\\lambda$，每个研究素数有 $\\gg\\sqrt X/\\log X$ 个私有分歧标记的此类扭曲。"
-    },
-    {
-      "number": 2559,
-      "source": "notes/2026-12-12-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md",
-      "result": "results/R2559-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md",
-      "title": "Canonical inert division realizes every genuine adelic digit limit at vanishing height with an exact degree and residue cost",
-      "summary": "固定惯性 $\\ell$ 及两生成群，其固定域内以 $\\ell^k$ 除点实现任意真实双槽研究读数的逐坐标极限，高度趋零，两标记外嵌入同时趋原点。若 $M=F(P)$ 且 $e$ 为 $P$ 在 $M$ 的可除深度，相对次数恰 $\\ell^{2(k-e)_+}$，次数乘高度最终为正常数，恰一个共轭留在原剩余域。"
-    },
-    {
-      "number": 2560,
-      "source": "notes/2026-12-12-prescribed-cm-torsion-reductions-of-indivisible-formal-depth-at-split-primitive-divisors.md",
-      "result": "results/R2560-prescribed-cm-torsion-reductions-of-indivisible-formal-depth-at-split-primitive-divisors.md",
-      "title": "Prescribed CM torsion reductions of indivisible formal depth at split primitive divisors",
-      "summary": "对 $E_{225},G_{137},G_{219}$、固定真点 $P$、$h\\ge2$，每个充分大分裂 $r=\\pi\\bar\\pi$ 及任择一根均有普通 $q$ 拆尽固定阿贝尔标记，$[\\pi]P$ 约化为预设满 CM 扭点，$\\operatorname{ord}(P\\bmod q)=mr$ 且 $h$ 不整除旧点的局部深度。利用只测单扭点的 Faltings 覆盖，可指定任意多个不同扭阶。"
-    },
-    {
-      "number": 2561,
-      "source": "notes/2026-12-12-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md",
-      "result": "results/R2561-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md",
-      "title": "Three quarters of the split angular modulus with trivial entire quadratic Selmer components",
-      "summary": "在密度 $1/32$ 的 $\\mathcal P_+$ 内相对几乎所有 $q$，$q-1$ 有平方自由正则因子 $D\\ge q^{3/4-o(1)}$，素因子均大于任意预定对数幂。每个 $r\\mid D$ 上同一整数环类轨道的二次特征平移为全 $r$ 群环单位，全部阶 $2r^j$ 角中心值非零，扭曲在整个环类 $r$ 子域的通常 $r^\\infty$ Selmer 群为零。"
+      "number": 2565,
+      "source": "notes/2026-12-12-simultaneous-nonvanishing-at-every-large-composite-angular-order-by-oriented-products.md",
+      "result": "results/R2565-simultaneous-nonvanishing-at-every-large-composite-angular-order-by-oriented-products.md",
+      "title": "Simultaneous nonvanishing at every large composite angular order by oriented products",
+      "summary": "结合 R2104 的乘积定向与 R2442 的短向量平均，除幂次少数分裂 $q\\asymp X$，同时对所有 $d\\mid(q-1)/6$、$d\\ge X^{2/3+\\epsilon}$ 的每个 $K$ 上原始轨道得无辅助多项式的真实 Fourier 公式，幂次节省覆盖全部合数阶和短频率，含 R2561 的 $D,2D$。逐特征非零已有 R2104。"
     }
   ],
   "read_results": []
