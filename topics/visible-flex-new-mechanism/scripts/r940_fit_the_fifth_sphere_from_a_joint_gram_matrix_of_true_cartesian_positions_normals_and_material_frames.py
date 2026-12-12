@@ -811,6 +811,11 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                 import r940_release_the_terminal_vertical_scale_of_the_fifth_sphere_and_test_its_full_metric_and_actual_tube as axial
                                 runs=list(directory.rglob('true-positive-middle-scales-of-the-fifth-sphere-and-all-cylinder-heights.json'))
                                 if len(runs)!=1:raise ValueError('the completed actual middle-scale movie is required')
+                                if config.get('fit_full_fifth_affine_metric_preserving_both_true_terminal_chords'):
+                                    import r940_continue_the_actual_axial_fifth_sphere_with_all_affine_metric_components_compatible_with_its_two_required_waist_chords as chord_affine
+                                    applied=list(directory.rglob('positive-horizontal-and-free-terminal-vertical-scales-of-the-fifth-sphere.json'))
+                                    if len(applied)!=1:raise ValueError('the actual free-terminal axial movie is required')
+                                    return chord_affine.run(parent,trials[0],runs[0],applied[0],grid,cylinder,contact,r,out/'full-affine-with-protected-chords',times,merit)
                                 return axial.run(parent,trials[0],runs[0],grid,cylinder,contact,r,out/'free-terminal-axial-scale',times,merit)
                             return scaling.run(parent,trials[0],grid,cylinder,contact,r,out/'physical-middle-scale',times,merit)
                         return localized.run(parent,selected,grid,cylinder,contact,r,out/'positive-initial-germs',times,win,merit)
