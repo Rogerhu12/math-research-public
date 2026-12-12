@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d2837cf26feaf9caee9d3f212625f51ea1d31853
+最近读过的提交：c6b464428af3a62946d66cee1e8fe88c98986662
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2303：A Bernoulli difference for all ordinary centers and the separated dilations of the original theta section
-
-三进剥离 $B_n-B_{n_0}$ 在全部惯性处逐位消去，得到所有普通处原导分母的精确阶、完整前缀跳点和有限主部素数计数极限。复变换完整热型为 $\kappa/l^2$、修正项阶至多 $6/7$。另有双 Bernoulli 单矩的平方分母层同时标出两型主角。[完整证明](results/R2303-a-bernoulli-difference-for-all-ordinary-centers-and-the-separated-dilations-of-the-original-theta-section.md)。
-
 ### R2304：Every usual primary class is the sole residue of a degree-three class on one explicit K3 double plane
 
 固定 $389\mathrm a1$ 的显式 K3 双平面有无穷单节点除子，正规化是原曲线。充分大且无局部 $p$ 挠时，每个通常类的归一 Brauer 像恰为一个三次函数域类的唯一素除子剩余，核迹为零，除固定坏处和 $p$ 外竖直不分歧，整 Tate 塔兼容。所有数域闭点都漏掉这些剩余。[完整证明](results/R2304-every-usual-primary-class-is-the-sole-residue-of-a-degree-three-class-on-one-explicit-k3-double-plane.md)。
@@ -41,3 +37,7 @@
 ### R2305：A short integral polynomial for the complete two-type denominator at all depths
 
 用一个次数 $O(n\log\log(3n))$、平均线性的整系数多项式及双 Bernoulli 评价给两型全深度标尺。除以 $n$ 后分母去根基恰为 $\prod_{e_p\mid n}p^{1+v_p n}$，连非主角的 $p\mid n$ 也至多一次极点。将原两型真导数及平移表所用巨大指标降至近线性，首层必要次数至少 $2n-4$。[完整证明](results/R2305-a-short-integral-polynomial-for-the-complete-two-type-denominator-at-all-depths.md)。
+
+### R2306：Unbounded derived length at one fixed prime from three integral strict classes
+
+固定大分裂研究 $p$，三条整严格类使 $F_\infty$ 上有处处未分歧、研究素位分裂且导出长度无穷的 pro-$p$ 扩张。普通 Hilbert $p$ 类域塔的导长随除点深度趋于无穷。以一条固定高秩 Mordell 曲线，得到原除点塔经固定至多三次基变后的无条件对照。[完整证明](results/R2306-unbounded-derived-length-at-one-fixed-prime-from-three-integral-strict-classes.md)。
