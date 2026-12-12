@@ -28,11 +28,11 @@
 
 [17姿中面同动兼八面积](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-the-middle-for-seventeen-shapes-under-eight-area-equalities) 真中面作靶，另网峰65.553 ppm，最大面积差.01579，初腰差.89620994。待全域及各跨隙。
 
-## B global　完整闭球的材料与补面
+## B global　固定材料度量与闭补
 
-[T18改变后的同一闭球](results/R940-a-closed-thick-sphere-movie-holds-area-total-mean-curvature-and-both-vertical-mirror-perimeters-exactly.md)全时精确共面积、总均曲和两条完整垂镜周；初径<2.989587、整管>.29921598、末双签各>.8970684，体积差>.000329。更低价的三量物保持一个垂镜周，全域误差<.00857。[原JT54与T18的面积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)各排任注册到9.09649与14.56712 ppm；五量联立在T18的649钟有+.00074892余。
+[闭球刚性](results/R940-a-critical-curvature-density-point-locks-its-sign-through-every-exact-thick-sphere-motion.md)。在同一 Lipschitz 度量、同一管半径的 C¹ 连通等距族中，若一相两主率 a.e. 双饱和，整族只作刚动。正极端 Gauss 曲率的密度点锁住凹凸号，无需时间模。单个受力峰须另证落在共享度量的连通极限内。
 
-[方形曲率势](results/R940-true-great-circle-lengths-recover-the-whole-three-mirror-sphere-metric-with-a-second-order-tail-and-harmonic-chart-error.md#uniform-log-potential-recovery-from-a-trial-chart-allowing-folds)以两真调和能及一档局部面积控全点；实物保轴释放末形在49032611723。[截短的等距螺带](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)h≤1.555、R=.905已付两标、所有时间两号焦及初相正宽全异号心。原h=1.565已被五个实球心排闭补。[全局缺口](GAPS.md)。
+[T18改形](results/R940-a-closed-thick-sphere-movie-holds-area-total-mean-curvature-and-both-vertical-mirror-perimeters-exactly.md)全时精确共面积、总均曲与两垂镜周，初径<2.989587、管>.29921598、末双签>.8970684、体积差>.000329。可重标使全球面积密度、两完整垂镜的全部三Gram相同。五量联调待原腰真能量。[截短等距螺带](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)至h=1.555、R=.905，初正宽异号双心及末正宽时间窗的七项全过。全全球共同1 ppm仍开。[全局缺口](GAPS.md)。
 
 ## C exact jet extension
 
