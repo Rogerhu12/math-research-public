@@ -1,4 +1,4 @@
-name: Jointly calibrate true mirrored waist positions over the complete first and second early time bands
+name: Certify curvature and the retained tube of the two real closed reflected-waist movies
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,11 +11,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1]
+        part: [0,1,2,3]
+        patch: [0,1]
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env:
       SECTION: '${{ matrix.part }}'
+      PATCH: '${{ matrix.patch }}'
       OPENBLAS_CORETYPE: 'Haswell'
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -56,193 +58,239 @@ jobs:
           path: ${{ runner.temp }}/upper
       - uses: actions/download-artifact@v4
         with:
-          pattern: true-393-reflected-waist-*
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          name: all-time-geometric-step-for-four-real-fields
+          run-id: 48968686027
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/geo
+      - uses: actions/download-artifact@v4
+        with:
+          name: true-393-reflected-waist-${{ matrix.patch }}
           run-id: 48988571672
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/patches
-      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+          path: ${{ runner.temp }}/newpatch
+      - name: Price uniform curvature and reach for the common closed physical updates
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
-          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
-          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
-          python - <<'RESTORE'
-          import textwrap
-          from pathlib import Path
-          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
-          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
-          RESTORE
-          cat > compact393.py <<'CONSTRUCT'
-          from pathlib import Path
-          from functools import lru_cache
-          import hashlib,json,os
-          import numpy as np
-          import minimax as M
-          Q=np.pi/2
-          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
-          def blend(t,d,a):
-              j=min(len(d)-2,max(0,int(np.searchsorted(d,t,side='right')-1)))
-              w=(t-d[j])/(d[j+1]-d[j])
-              return (1-w)*a[j]+w*a[j+1]
-          def basis(x,spec):
-              lo,hi,n,m=spec;h=(hi-lo)/n;z=(x[:,None]-lo)/h-np.arange(2,n-1);a=abs(z);v=np.maximum(0.,2-a)
-              return [np.where(a<1,2./3-z*z+.5*a**3,v**3/6),np.where(a<1,-2*z+1.5*z*a,-.5*np.sign(z)*v**2)/h,np.where(a<1,-2+3*a,v)/h**2]
-          def local(x,q,C,spec):
-              B=basis(x,spec);ax,H=M.harmonic(q,spec[3]);out=np.empty((len(x),len(q),6,3))
-              for h in range(3):
-                  who=ax==h;co=C[who]
-                  for row,(i,j) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
-                      out[:,:,row,h]=(B[i]@co.T)@H[j][:,who].T
-              return out
-          def compactgrid(spec,split,shift):
-              a,b,n,m=spec
-              k=np.arange(n+1);return np.unique(np.r_[a+(b-a)*k/n,(a+(b-a)*(k[:-1,None]+(np.arange(split)+shift)/split)/n).ravel()])
-          def run(part):
-              sf=Path('seed/secant-movie-3.npz');zf=Path('../upper/canonical-physical-393.npz');assert sha(zf)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
-              s=np.load(sf);z=np.load(zf);k0=s['knots'];k=z['fine_knots'];assert np.array_equal(k0,k[::2])
-              n=[int(s['n']),165,209];m=[int(s['m']),40,47];fields=[s['feedback'].swapaxes(1,2),z['stage1'],z['stage2']]
-              expanded=[]
-              for f in fields:
-                  if len(f)==len(k):v=f.copy()
-                  else:
-                      v=np.empty((len(k),)+f.shape[1:]);v[::2]=f
-                      frac=((k[1::2]-k0[:-1])/(k0[1:]-k0[:-1]))[:,None,None]
-                      v[1::2]=(1-frac)*f[:-1]+frac*f[1:]
-                  v[0]=0.;expanded.append(v)
-              fields=expanded
-              L,cv,_,_=M.V.geometry();initial=M.FullSurface(L,cv,0.)
-              @lru_cache(maxsize=48)
-              def surface(t):return M.FullSurface(L,cv,t)
-              @lru_cache(maxsize=48)
-              def anchor(t):
-                  if not t:return np.zeros((129,2,3),complex)
-                  v=M.Anchored(initial,surface(t),np.ones(3)).coeff[:129].copy()
-                  for j,row in enumerate(v):
-                      for axis in range(3):
-                          if j%2!=int(axis!=2):row[:,axis]=0
-                          elif axis==1:row[:,axis]=1j*row[:,axis].imag
-                          else:row[:,axis]=row[:,axis].real
-                  v[:,0,2]=0;v[:,1,:2]=0;return v
-              def shoulder(t,x,q):
-                  assert np.min(x)>=0 and np.max(x)<=M.S.X
-                  y=M.row_grid(surface(t),x,q);j=min(len(k)-2,max(0,int(np.searchsorted(k,t,side='right')-1)))
-                  if x.min()<.24:
-                      p=(t-k[j])/(k[j+1]-k[j]);C=(1-p)*anchor(float(k[j]))+p*anchor(float(k[j+1]));modes=np.arange(129);wave=np.exp(1j*q[:,None]*modes)
-                      v=[np.einsum('qk,kih->qih',wave,C*(1j*modes[:,None,None])**d).real for d in range(3)]
-                      x0=x[:,None,None];a,b=v[0][:,0],v[0][:,1];ap,bp=v[1][:,0],v[1][:,1];app,bpp=v[2][:,0],v[2][:,1]
-                      T=np.zeros_like(y);T[:,:,0]=a+x0*b;T[:,:,1]=b;T[:,:,2]=ap+x0*bp;T[:,:,4]=bp;T[:,:,5]=app+x0*bpp
-                      y+=M.product(T,*M.cutoff(x,.24))
-                  for ni,mi,d,f in zip(n,m,(k,k,k),fields):
-                      y+=M.displacement(x,q,blend(t,d,f),ni,mi)
-                  return y
-              from scipy.optimize import linprog
-              from scipy import sparse
-              import gc
-              left,right=((9,38),(69,97))[part];K=right-left+1
-              donor=[];codes=[];finger=[]
-              for pp,expected in enumerate(('56500e3a9858bedc410a92814ea88e1ed3f5e8dd0c2d93d5c41ca9246588b76b','1f3bebfcfcf1814b3caef73632466dbd172658dd0d8c62c707c43bb1dad07221',None)):
-                  doc=next(Path('../patches').rglob('reflected-393-%d.json'%pp));f=doc.with_suffix('.npz')
-                  if expected:assert sha(doc)==expected
-                  assert sha(f)==json.loads(doc.read_text())['field'];finger.append(sha(f));a=np.load(f)
-                  for lev,sp0 in enumerate(a['spec']):
-                      lo,hi,n,m=sp0;n,m=int(n),int(m)
-                      for ti in (1,2,3):
-                          c0=a['C%d'%lev][ti]
-                          if not np.any(c0):continue
-                          codes.append((pp,lev,ti));donor.append((c0,(lo,hi,n,m)))
-              D=len(donor);assert 1<=D<=27
-              def coframes(x,q,ref):
-                  u,p,b,h,U,A,c,d,v=M.gram(ref,ref)
-                  out=np.empty((len(x),len(q),2,3,D))
-                  for j,(coef,spec) in enumerate(donor):
-                      radial=basis(x,spec);ax,H=M.harmonic(q,spec[-1])
-                      for a in range(3):
-                          who=ax==a
-                          dx=(radial[1]@coef[who].T)@H[0][:,who].T
-                          dq=(radial[0]@coef[who].T)@H[1][:,who].T
-                          out[:,:,0,a,j]=dq/v
-                          out[:,:,1,a,j]=(dx-c*dq)/d
-                  return out.reshape(-1,2,3,D)
-              def mesh(nx,nq,shift):
-                  return np.unique(np.r_[0.,M.S.X,M.S.xk,(np.arange(nx)+shift)*M.S.X/nx,(np.arange(nx//3)+.523)*.20/(nx//3)]),np.unique(np.r_[0.,Q,(np.arange(nq)+1-shift)*Q/nq])
-              def clocks(fractions):
-                  a=[(i,float(f),float((1-f)*k[left+i]+f*k[left+i+1])) for i in range(K-1) for f in fractions]
-                  return a+[(K-2,1.,float(k[right]))]
-              def make(x,q,ts):
-                  ref=M.row_grid(initial,x,q);P=coframes(x,q,ref);F=[];R=[]
-                  for i,f,t in ts:
-                      e,p,b,h,U,A,*_=M.gram(shoulder(t,x,q),ref)
-                      F.append(np.stack((U,A),axis=-2).reshape(-1,2,3));R.append(1e9*np.stack((p,b,h),axis=-1).reshape(-1,3))
-                  return P,np.stack(F),np.stack(R)
-              def evaluate(P,F,R,ts,Z,x,q,collect):
-                  worst=[];cuts=[]
-                  for it,(j,f,t) in enumerate(ts):
-                      u=(1-f)*Z[j]+f*Z[j+1]
-                      d=(P.reshape(-1,D)@u).reshape(P.shape[:-1])
-                      V=F[it]+.5*d
-                      v=R[it].copy()
-                      v[:,0]+=2e9*np.einsum('ni,ni->n',V[:,0],d[:,0]);v[:,2]+=2e9*np.einsum('ni,ni->n',V[:,1],d[:,1])
-                      v[:,1]+=1e9*(np.einsum('ni,ni->n',V[:,0],d[:,1])+np.einsum('ni,ni->n',V[:,1],d[:,0]))
-                      mid=(v[:,0]+v[:,2])*.5;h=(v[:,0]-v[:,2])*.5;rad=np.hypot(h,v[:,1]);absval=abs(mid)+rad
-                      best=int(absval.argmax());xx,qq=divmod(best,len(q));worst.append([float(absval[best]),float(x[xx]),float(q[qq]),t])
-                      if not collect:continue
-                      # Every chosen support is a signed Rayleigh quotient of the exact Gram at our current trial.
-                      for sign in (1.,-1.):
-                          vals=sign*mid+rad
-                          for ix in np.argpartition(vals,-8)[-8:]:
-                              th=.5*np.arctan2(v[ix,1],h[ix])+(0. if sign==1 else Q)
-                              co,si=np.cos(th),np.sin(th)
-                              grad=2e9*sign*((co*(F[it,ix,0]+d[ix,0])+si*(F[it,ix,1]+d[ix,1]))@(co*P[ix,0]+si*P[ix,1]))
-                              cuts.append((j,f,sign,float(vals[ix]-grad@u),grad))
-                  return worst,cuts
-              def lp(cuts):
-                  nvar=2*K*D+1;A=[];B=[];V=[];bb=[]
-                  def row(ids,val,rhs):
-                      a=len(bb);A.extend([a]*len(ids));B.extend(ids);V.extend(val);bb.append(rhs)
-                  for j,f,sign,off,g in cuts:
-                      ids=np.arange(D)+j*D
-                      row([*ids,*(ids+D),nvar-1],[*((1-f)*g),*(f*g),-1.],-off)
-                  idx=np.arange(D)
-                  for i in range(K):
-                      for j in idx:
-                          u=i*D+j;b=u+K*D;row([u,b],[1.,-1.],0.);row([u,b],[-1.,-1.],0.)
-                      row(list(K*D+i*D+idx),[1.]*D,4.5)
-                  mat=sparse.coo_matrix((V,(A,B)),shape=(len(bb),nvar)).tocsr()
-                  objective=np.zeros(nvar);objective[-1]=1.;objective[K*D:2*K*D]=2e-7/K
-                  bounds=[(0.,0.) if i in (0,K-1) else (-3.,3.) for i in range(K) for _ in idx]+[(0.,3.)]*(K*D)+[(0.,None)]
-                  sol=linprog(objective,A_ub=mat,b_ub=bb,bounds=bounds,method='highs')
-                  assert sol.success,sol.message
-                  return sol.x[:K*D].reshape(K,D),sol.fun
-              train=clocks([0.,.47]);x,q=mesh(229,121,.417);P,F,R=make(x,q,train)
-              Z=np.zeros((K,D));cuts=[];story=[]
-              for iteration in range(10):
-                  a,c=evaluate(P,F,R,train,Z,x,q,True);cuts+=c;before=max(v[0] for v in a)
-                  Y,obj=lp(cuts);items=[(before,Z)]
-                  for step in (.5,1.):
-                      trial=Z+step*(Y-Z);rr,_=evaluate(P,F,R,train,trial,x,q,False);items.append((max(v[0] for v in rr),trial))
-                  best,Z=min(items,key=lambda z:z[0]);story.append([before,best,obj]);print('WHOLE_BAND_SIGNED_EXCHANGE',part,iteration,story[-1],flush=True)
-                  if iteration>4 and before-best<2e-6:break
-              del P,F,R;gc.collect()
-              checks=clocks([0.,.197,.523,.849]);records=[]
-              for nx,nq,sh in [(553,237,.329),(819,325,.763)]:
-                  x,q=mesh(nx,nq,sh);raw=np.zeros((len(checks),4));updated=raw.copy()
-                  for st in range(0,len(x),20):
-                      xx=x[st:st+20];P,F,R=make(xx,q,checks)
-                      a,_=evaluate(P,F,R,checks,np.zeros_like(Z),xx,q,False);b,_=evaluate(P,F,R,checks,Z,xx,q,False)
-                      for dest,wv in ((raw,a),(updated,b)):
-                          arr=np.asarray(wv);ok=arr[:,0]>dest[:,0];dest[ok]=arr[ok]
-                  records.append(dict(mesh=[nx,nq,sh],raw=raw.tolist(),updated=updated.tolist()))
-                  print('HOLDOUT_ACTUAL_REFLECTED_WHOLE_BAND',part,nx,raw[:,0].max(),updated[:,0].max(),updated[updated[:,0].argmax()].tolist(),flush=True)
-              f=Path('reflected-band-%d.npz'%part);np.savez_compressed(f,nodes=k[left:right+1],weights=Z,codes=np.asarray(codes),range=[left,right])
-              doc=dict(part=part,range=[left,right],basis=codes,fields=finger,state=sha(f),story=story,records=records,controls=sha(zf))
-              out=Path('reflected-band-%d.json'%part);out.write_text(json.dumps(doc,separators=(',',':'))+'\n')
-              print('REFLECTED_WHOLE_BAND_ACTUAL',part,sha(out),flush=True)
-          if __name__=='__main__':run(int(os.environ['SECTION']))
-          CONSTRUCT
+          cp ../compiled/native393.py native393.py
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u compact393.py &
+          cat > geometry393.py <<'GEOMETRY'
+          import hashlib,json,math,os
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import fixed_local as S
+          import native393 as N
+          ctx.prec=320
+          ex=N.exact
+          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+          def nearest(v):
+              z=float(v.mid())
+              assert abs(v-ex(z))<arb(2)**-52*abs(v)+arb(2)**-135
+              return z
+          
+          def hermite(a,b,h):
+              f,p,c=a[0],h*a[1],h*h*a[2]/2
+              e=b[0]-f-p-c;k=h*b[1]-p-2*c;l=h*h*b[2]/2-c
+              return [f,p,c,10*e-4*k+l,-15*e+7*k-2*l,6*e-3*k+l]
+          def powers(z):
+              return [arb(1),z,z*z,z**3,z**4,z**5]
+          
+          def words(Craw,n,m):
+              out=np.zeros((len(Craw),n,3,129));j=0
+              for a in range(3):
+                  for k in range(int(a!=2),2*m+1,2):out[:,:,a,k]=Craw[:,j,:];j+=1
+              assert j==Craw.shape[1];return out
+          def rim_data(axis,n,spec):
+              t=np.empty((3,n),dtype=object);t.fill(arb(0))
+              for i,jets in spec:
+                  for l,(a,b) in enumerate(jets):t[l,i]=arb(a)/b
+              return t
+          
+          def source_states():
+              st=np.load('../upper/canonical-physical-393.npz');s=np.load('seed/secant-movie-3.npz')
+              kn=st['fine_knots'];old=st['old_knots'];assert len(kn)==393 and np.array_equal(old,kn[::2])
+              ns=[int(s['n']),165,209];ms=[int(s['m']),40,47];compact=[]
+              for a in (s['feedback'].swapaxes(1,2),st['stage1'],st['stage2']):
+                  if len(a)==393:out=a.copy()
+                  else:
+                      out=np.empty((393,)+a.shape[1:]);out[::2]=a
+                      t=(kn[1::2]-old[:-1])/(old[1:]-old[:-1]);out[1::2]=(1-t[:,None,None])*a[:-1]+t[:,None,None]*a[1:]
+                  out[0]=0
+                  compact.append(out)
+              return [words(C,n,m) for C,n,m in zip(compact,ns,ms)],ns,ms
+          
+          def bjets(x,K,j):
+              a={j:(arb(1),arb(0),arb(0))}
+              for k in (1,2,3):
+                  z={}
+                  for i in range(j-k,j+1):
+                      p=v=b=arb(0)
+                      for idx,l,h,si in ((i,i,i+k,1),(i+1,i+1,i+k+1,-1)):
+                          if idx not in a or K[h]==K[l]:continue
+                          t=(x-K[l] if si==1 else K[h]-x)/(K[h]-K[l]);dt=si/(K[h]-K[l]);u,du,d2=a[idx]
+                          p+=t*u;v+=dt*u+t*du;b+=2*dt*du+t*d2
+                      z[i]=p,v,b
+                  a=z
+              return list(a.values())
+          def cutoff(x,w,active):
+              if not active:return (arb(0),)*3
+              u=x/ex(w);return 1-u**3*(10-15*u+6*u*u),-30*u*u*(1-u)**2/ex(w),-60*u*(1-u)*(1-2*u)/ex(w)**2
+          def multiply(a,b):
+              x,y,z=a;f,g,h=b
+              return x*f,y*f+x*g,z*f+2*y*g+x*h
+          def shparts(rr,mid,ks,F,anchor):
+              rows=[]
+              for x in rr:
+                  c=cutoff(x,.24,mid<ex(.24));rows.append([c,multiply(c,(x,arb(1),arb(0)))])
+              fam=[(rows,anchor)]
+              for kn,C in zip(ks,F):
+                  j=np.searchsorted(kn,float(rr[-1].mid()),side='right')-1;cols=np.arange(j-3,j+1);K=list(map(ex,kn));tab=[]
+                  for x in rr:
+                      f,g,h=cutoff(x,.12,mid<ex(.12));tab.append([multiply((1-f,-g,-h),v) for v in bjets(x,K,int(j))])
+                  fam.append((tab,C[:,cols]))
+              res=[]
+              for tab,C in fam:
+                  s=np.array([[[nearest(v) for v in z] for z in row] for row in tab])
+                  z=np.zeros_like(s[:,:,0]);res.append(([s[:,:,0],s[:,:,1],s[:,:,0],s[:,:,2],s[:,:,1],z,s[:,:,0]],C))
+              return res
+          def reflected(kn):
+              patch=int(os.environ['PATCH'])
+              docfile=next(Path('../newpatch').glob('reflected-393-*.json'))
+              assert sha(docfile)==('56500e3a9858bedc410a92814ea88e1ed3f5e8dd0c2d93d5c41ca9246588b76b','1f3bebfcfcf1814b3caef73632466dbd172658dd0d8c62c707c43bb1dad07221')[patch]
+              p=docfile.with_suffix('.npz');assert sha(p)==json.loads(docfile.read_text())['field']
+              z=np.load(p);idx=int(z['index']);assert idx in (20,24) and np.array_equal(z['clock'],kn[idx-2:idx+3]);levels=[]
+              for i,(lo,hi,n,m) in enumerate(z['spec']):
+                  n,m=int(n),int(m);assert lo==-hi and n%2==0 and m<=64
+                  half=np.array([nearest(ex(hi)*arb(2*j)/n) for j in range(n//2+1)])
+                  T=np.r_[-half[:0:-1],half]
+                  assert np.array_equal(T,-T[::-1]) and np.all(T[1:]>T[:-1]) and T[-1]==hi
+                  pad=np.r_[lo-np.array([3.,2.,1.]),T,hi+np.array([1.,2.,3.])]
+                  h=z['C%d'%i].copy();assert h.shape==(5,3*m+1,n-3) and not np.any(h[[0,-1]])
+                  # Reassert exact even/odd symmetry by copying one binary control to its mate.
+                  for a in range(n-3):
+                      if a>n-4-a:
+                          h[:,:2*m,a]=h[:,:2*m,n-4-a]
+                          h[:,2*m:,a]=-h[:,2*m:,n-4-a]
+                      if a==n-4-a:h[:,2*m:,a]=0.
+                  levels.append((T,list(map(ex,pad)),m,h))
+              return idx,levels
+          def compactfamily(rr,mid,levels):
+              out=[]
+              for T,pad,m,H in levels:
+                  j=int(np.searchsorted(T,float(mid.mid()),side='right')-1)
+                  if not 0<=j<len(T)-1:continue
+                  ids=np.arange(j-3,j+1);ok=(ids>=0)&(ids<H.shape[-1])
+                  B=np.array([[[nearest(y) for y in t] for t in bjets(x,pad,j+3)] for x in rr])[:,ok]
+                  C=words(H,H.shape[-1],m)[:,ids[ok]]
+                  zero=np.zeros_like(B[:,:,0]);out.append(([B[:,:,0],B[:,:,1],B[:,:,0],B[:,:,2],B[:,:,1],zero,B[:,:,0]],C))
+              return out
+          def make_trig(n):
+              q=np.arange(129);ix=(q[:,None]*np.arange(n+1))%(4*n)
+              cs=np.array([nearest((arb.pi()*i/(2*n)).cos()) for i in range(4*n)])
+              sn=np.array([nearest((arb.pi()*i/(2*n)).sin()) for i in range(4*n)])
+              return [(cs[ix],sn[ix],cs[ix]),(-sn[ix],cs[ix],-sn[ix])]
+          def anglebounds(families,nr,trig,nq):
+              q=np.arange(129);whole=np.zeros((5,7,nr,3,129));err=np.zeros(7)
+              for B,C in families:
+                  C=C.reshape(5,-1,3*129);ab=abs(C)
+                  for i,L in enumerate(B):
+                      whole[:,i]+=(L@C).reshape(5,nr,3,129)
+                      fac=q if i in (2,4) else (q*q if i==6 else 1.)
+                      err[i]+=float((((abs(L)@ab).reshape(5,nr,3,129))*fac).sum(-1).max())*2e-13+1e-27
+              whole[:,2]*=q;whole[:,4]*=q;whole[:,5]-=whole[:,6]*q*q;err[5]+=err[6]
+              vals=np.empty((5,6,nr,nq+1))
+              fac=float(((arb.pi()/(2*nq))**2/8).upper())*(1+1e-12)
+              for i in range(6):
+                  sq=0.
+                  for a in range(3):
+                      v=whole[:,i,:,a];w=trig[int(i in (2,4))][a]
+                      # The vector linear interpolant is bounded by its two endpoints. Scalar coordinate second derivatives pay its interpolation gap.
+                      e=((abs(v)@(q*q))*fac+2e-13*abs(v).sum(-1)+err[i]+1e-23)[...,None]
+                      sq=sq+(abs(v@w)+e)**2
+                  vals[:,i]=sq
+              full=np.stack([vals[:,0],vals[:,1]+vals[:,2],vals[:,3]+2*vals[:,4]+vals[:,5]],axis=-1)
+              return np.stack([np.sqrt(full[:,:,a*nq//12:(a+1)*nq//12+1].max(axis=(1,2)))*(1+2e-12)+1e-18 for a in range(12)],axis=1)
+          def polar_columns(rr,left,right,F0,D0,knot,new):
+              width=right-left;first=(rr[-1]==0);l=rr[-1];z=[(r-left)/width for r in rr]
+              outputs=[np.empty((len(rr),len(knot))) for _ in range(7)]
+              for col,(a,b) in enumerate(zip(F0,D0)):
+                  P=hermite(a,b,width)
+                  for j,(x,r) in enumerate(zip(z,rr)):
+                      p=sum(P[k]*x**k for k in range(6));d=sum(k*P[k]*x**(k-1) for k in range(1,6))/width;dd=sum(k*(k-1)*P[k]*x**(k-2) for k in range(2,6))/width**2
+                      if first:
+                          assert left==0 and (not new or all(p==0 for p in P[:3]))
+                          qr=sum(P[k]*x**(k-1) for k in range(1,6))/width
+                          dr=sum(k*P[k]*x**(k-2) for k in range(2,6))/width**2
+                          qq=sum(P[k]*x**(k-2) for k in range(2,6))/width**2
+                          if not new:assert P[1]==0
+                      else:
+                          qr=p/l;dr=r*d/(l*l);qq=p/(l*l)
+                      vals=[p,d,qr,dd,dr-qq,dr,qq]
+                      for out,v in zip(outputs,vals):out[j,col]=nearest(v)
+              return outputs
+          def cap_parts(rr,rk,F,ns,data,book):
+              j=int(np.searchsorted(rk,float(rr[-1].mid()),side='right')-1);left,right=map(ex,rk[j:j+2]);res=[]
+              for it,(C,n) in enumerate(zip(F,ns)):
+                  b=data['cap%d'%it]
+                  end=(j==len(rk)-2);rim=rim_data(it,n,book['exact_cap_rim'][it]) if end else None
+                  sel=np.any(b[j]!=0,axis=0)|np.any(b[j+1]!=0,axis=0)
+                  if end:
+                      for ii,_ in book['exact_cap_rim'][it]:sel[ii]=True
+                  knot=np.flatnonzero(sel)
+                  if not len(knot):continue
+                  lo=[list(map(ex,b[j,:,i])) for i in knot]
+                  hi=[list(rim[:,i]) if end else list(map(ex,b[j+1,:,i])) for i in knot]
+                  out=polar_columns(rr,left,right,lo,hi,knot,True)
+                  res.append((out,C[:,knot]))
+              af=data['affcap'];tab=polar_columns(rr,left,right,[list(map(ex,af[j]))],[list(map(ex,af[j+1]))],[0],False)
+              # For a radial scalar chi use its actual chi'/r. In a positive cell (r*chi')/left^2 overestimates its modulus.
+              return res,[float(abs(tab[k]).max()) for k in (0,1,3,5)]
+          def eval_family(families,nt,nr):
+              q=np.arange(129)
+              whole=np.zeros((nt,7,nr,3,129));err=np.zeros(7)
+              for B,C in families:
+                  C=C.reshape(nt,-1,3*129);absC=abs(C)
+                  for i,L in enumerate(B):
+                      v=(L@C).reshape(nt,nr,3,129);whole[:,i]+=v
+                      # Absolute sum of all unrounded products in this three- or four-knot dot, including angular derivatives.
+                      fac=q if i in (2,4) else (q*q if i==6 else 1.)
+                      err[i]+=float((((abs(L)@absC).reshape(nt,nr,3,129))*fac).sum(-1).max())*1e-13+1e-28
+              whole[:,2]*=q;whole[:,4]*=q
+              whole[:,5]-=whole[:,6]*q*q
+              err[5]+=err[6]
+              A=abs(whole[:,:6]).sum(axis=-1)*(1+1.e-12)+err[None,:6,None,None]
+              AA=(A*A).sum(axis=-1)
+              p=np.sqrt(AA[:,0]);D=np.sqrt(AA[:,1]+AA[:,2]);H=np.sqrt(AA[:,3]+2*AA[:,4]+AA[:,5])
+              return np.stack((p.max(1),D.max(1),H.max(1)),axis=1)
+          def main():
+              part=int(os.environ['SECTION']);disk=part//4;shard=part%4;K=S.yk if disk else S.xk
+              root=Path('../compiled');book=json.loads((root/'native393-book.json').read_text());assert sha(root/'native393-basis.npz')==book['sha']['native393-basis.npz'];assert sha(root/'native393-anchor.npz')==book['sha']['native393-anchor.npz']
+              doc=next(Path('../geo').rglob('whole-time-true-field-step.json'));assert sha(doc)=='ad4fae4f07a66f0b3a8018adae9736086b7870f133eee5a3c75acb729689e939';native=json.loads(doc.read_text())['native_cells'][disk]
+              F,ns,ms=source_states();data=dict(np.load(root/'native393-basis.npz'));af=np.load(root/'native393-anchor.npz');aff=np.max(abs(af['aff']),axis=1);ww=af['waist'];rk=data['cap_knots'];ks=[data['sk%d'%i] for i in range(3)];sig=(.86250 if disk else .22777);fmax=3.084 if disk else 1.554
+              idx,levels=reflected(data['time']);picks=slice(idx-2,idx+3);F=[v[picks] for v in F];ww=ww[picks]
+              cuts=np.unique(np.r_[K,.12,.24,*[v[(v>=0)&(v<=S.X)] for v in ks],*[v[v>=0] for v,_,_,_ in levels]])
+              nk=22;cos=[(arb.pi()*j/nk).cos() for j in range(nk+1)]
+              sf=float((1/(arb(8)*arb.pi()/(2*nk)).cos()).upper())*(1+1e-12)
+              nq=384;trig=make_trig(nq);rows=[]
+              for i,(l,r) in enumerate(zip(cuts,cuts[1:])):
+                  if i%4!=shard:continue
+                  j=int(np.searchsorted(K,l,side='right')-1);ld,rd=ex(l),ex(r);mid=(ld+rd)/2;rr=[rd if a==0 else ld if a==nk else mid+(rd-ld)*v/2 for a,v in enumerate(cos)]
+                  fam=shparts(rr,mid,ks,F,ww)+compactfamily(rr,mid,levels)
+                  g=anglebounds(fam,len(rr),trig,nq)*sf+1e-14
+                  assert g.shape==(5,12,3)
+                  rows.append(dict(i=i,j=j,r=[float(l),float(r)],jets=g.tolist()))
+              out=Path('reflected-geo-%d-%d.json'%(int(os.environ['PATCH']),part))
+              out.write_text(json.dumps(dict(part=part,patch=int(os.environ['PATCH']),index=idx,total=len(cuts)-1,rows=rows),separators=(',',':'))+'\n');print('TRUE_REFLECTED_GEOMETRY',idx,part,len(rows),sha(out))
+          main()
+          GEOMETRY
+          python -u geometry393.py &
           child=$!
           while kill -0 "$child" 2>/dev/null; do
             for j in $(seq 1 250); do
@@ -261,7 +309,71 @@ jobs:
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: actual-coupled-reflected-band-${{ matrix.part }}
+          name: reflected393-geometry-${{ matrix.patch }}-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/reflected-band-*
-            ${{ runner.temp }}/data/compact393.py
+            ${{ runner.temp }}/data/reflected-geo-*.json
+            ${{ runner.temp }}/data/geometry393.py
+  reduce:
+    needs: polar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reflected393-geometry-*
+          path: geo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          github-token: ${{ github.token }}
+          path: old
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          github-token: ${{ github.token }}
+          path: curv
+      - run: |
+          python -m pip install --quiet numpy==2.2.6
+          python - <<'JOIN'
+          import hashlib,json,math
+          import numpy as np
+          from pathlib import Path
+          def docs(fs):return [json.loads(f.read_text()) for f in fs]
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          prior=sorted(Path('curv').rglob('fourthreach*.json'));old=sorted(Path('old').rglob('geometric393-*.json'));new=sorted(Path('geo').rglob('reflected-geo-*.json'))
+          assert (len(prior),len(old),len(new))==(24,8,8)
+          R=np.asarray([r for d in docs(prior) for r in d['roots']]);assert len(R)==20736 and len(set(map(tuple,R[:,:4])))==20736;R=R[R[:,2]==0]
+          disk={}
+          for z in docs(old):
+              if z['disk']!=1:continue
+              for r in z['records']:
+                  j=r['native'];disk[j]=np.maximum(disk.get(j,np.zeros(3)),[r[a] for a in ('max_position','max_flat_first','max_flat_hessian')])
+          up=lambda x:np.nextafter(x,np.inf)
+          dn=lambda x:np.nextafter(x,-np.inf)
+          reports=[];den=2**30
+          for patch in (0,1):
+              d=[v for v in docs(new) if v['patch']==patch];rr=[v for f in d for v in f['rows']];assert len(rr)==len(set(r['i'] for r in rr))==d[0]['total']
+              whole={}
+              for r in rr:
+                  j=r['j'];whole[j]=np.maximum(whole.get(j,np.zeros((5,12,3))),np.array(r['jets']))
+              for i in range(4):
+                  P=np.stack([np.maximum(whole[int(r[1])][i,int(r[3])],whole[int(r[1])][i+1,int(r[3])]) if r[0]==0 else disk[int(r[1])] for r in R])
+                  p,D,H=P.T;s=R[:,11];conn=R[:,14];k=R[:,15]+1e-12
+                  c=up(D/s);cov=up(up(H+up(conn*D))/dn(s*s))
+                  def trial(z):
+                      vc=up(z*c);vv=dn(1-vc)
+                      return np.maximum.reduce([up(up(k+up(z*cov))-dn(dn(3.02424)*dn(vv*vv))),up(vc-1),up(up(z*D)-dn(.008)),up(up(z*p)-dn(.001))])
+                  a,b=0,den
+                  while a<b:
+                      m=(a+b+1)//2
+                      if trial(m/den).max() < -1e-12:a=m
+                      else:b=m-1
+                  top=trial(a/den);assert top.max()< -1e-12
+                  reports.append(dict(patch=patch,i=d[0]['index']-2+i,n=a,full_roots=int((trial(1)< -1e-12).sum()),roots=len(R),max_full=float(trial(1).max()),point=R[int(trial(1).argmax()),:4].astype(int).tolist(),max_position=float(p.max()),max_first=float(D.max()),max_covariant=float(cov.max())))
+          f=Path('true-reflected-shape-and-tube.json');f.write_text(json.dumps(dict(den=den,rows=reports,inputs=[sha(p) for p in prior+old+new]),separators=(',',':'))+'\n');print('REAL_CLOSED_REFLECTED_TUBE',reports,sha(f))
+          JOIN
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-393-reflected-geometric-steps
+          path: true-reflected-shape-and-tube.json
