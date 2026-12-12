@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2783（One fixed prime reference and simultaneous lossless good-prime recovery at every large divisor of a tame row）**。固定一枚参考强素数，在筛净旧迹因子的各行上，同一新好素数的真单点去因子乘积除以固定参考，恰读回自身项乘一个单位，覆盖 $q-1$ 的全部大素幂，容许同时指定任意有限组行。[完整证明](results/R2783-one-fixed-prime-reference-and-simultaneous-lossless-good-prime-recovery-at-every-large-divisor-of-a-tame-row.md)。
+
 - **R2782（Quadratic height upper and lower bounds in the same totally split minimal point fields）**。同一恰度 $n$ 最小闭点可预置有限好处全裂和 $S_n$ 正规群。所有这类全裂点像的中心高度至少 $n^2V_S/2-O(n\log n)$，存在零迹点高至多 $n^2V_S+O(n\log n)$，其中 $V_S=\sum_{\ell\in S}\ell\log\ell/((\ell-1)N_\ell)$。[完整证明](results/R2782-quadratic-height-upper-and-lower-bounds-in-the-same-totally-split-minimal-point-fields.md)。
 
 - **R2781（Near-quadratic height in all solvable minimal fields and a uniform bound with the torsion block size）**。CM 点轨道模挠分块后，只要块作用可解或逐层本原群阶有统一多项式界，块数充分大则重心高度至少 $c_\epsilon/(b_0d^\epsilon)$，$b_0$ 为最大阿贝尔域上块内轨道大小。原有理 CM 周期 $n=p^m$ 的所有可解最小域上覆盖像高度至少 $c_\epsilon n^{2-\epsilon}$，无需限制正规闭包次数。[完整证明](results/R2781-near-quadratic-height-in-all-solvable-minimal-fields-and-a-uniform-bound-with-the-torsion-block-size.md)。
