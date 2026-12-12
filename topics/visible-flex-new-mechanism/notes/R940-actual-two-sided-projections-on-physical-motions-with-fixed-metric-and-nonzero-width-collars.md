@@ -70,3 +70,14 @@ On the first half choose $n$ intervals at $t_j=(1-\cos(j\pi/(2n)))/2$. Interpola
 | chord | 53 | 671.0923 | 0.9866238 |
 
 The sampled Hermite error stabilizes above 520 ppm, close to the initial material error of the polynomial itself. The other components of the geometric checks retain the required signs on this grid. Further time subdivision alone at the very same initial position cannot alter that initial discrepancy. The direct whole-time check should retain the actual degree-18 coefficients, and subsequent spatial improvement should keep this target fixed.
+
+## Seventh correction on the same five-sphere center
+
+**Numerical evidence.** Use [the seventh-layer projection](https://github.com/Rogerhu12/math-research-public/blob/f94716cba53ad683fbfe063a5519056619666f11/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f94716cba53ad683fbfe063a5519056619666f11/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48967521447, archive 16615797495 SHA-256 1644db6f5d86a3c54915bb7db705f417e4a0e4a8bf28b2b599224521bc8b8f5d, local-0.npz SHA-256 3b67253f6f61b73fdf4452e578e7a647aa20f2849f71162634816c9eb49e0c18. The second input is the sixth-layer file, SHA-256 c6b31afcca687604b5dda68769ffd0e876d3db96f408309398e4b6fbcaf6683a. The first six levels and the unmodified parent remain exactly as supplied. This update has a zero middle block. As in the preceding two-sided projection, the signed strain matrices are projected by clipping both eigenvalues separately. Curvature tests are linearized for both principal signs and included in each projection. The new grid has 210 angular spans per quadrant, 630 training subdivisions, 98,856 new scalar unknowns for each of the two noncentral independent poses, and nominal focal target .9932. There are 498,490 training sites and 1,565,148 finer sites per independent fundamental disk. The latter grid participates in step selection.
+
+| pose | input peak ppm | new peak ppm | new focal ratio |
+|--:|--:|--:|--:|
+| 0 | 3.22239 | 2.90059 | .994106 |
+| 9 | 3.22416 | 2.59062 | .994967 |
+
+The initial radius on the finer test is 1.493016573 to within $10^{-9}$, with positive-intercept difference .8964516174 to within $10^{-10}$. The peak at pose zero has moved to $v=.032744$, $\phi=1.51300093$ on this grid. The signed curvature limits remain useful during actual accepted steps. In particular the second accepted step at pose nine approached .9994375 before later moving back below .995. This is still a finite test at five times, with no enclosure of the new spatial fields and no path estimate.

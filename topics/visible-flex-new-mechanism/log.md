@@ -363,3 +363,5 @@
 - 2026-12-12 12:09:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [764整时五网和同一时刻](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) 十六段共中面，管≥.298648、D₀<2.986404，0<18(1−t)≤.012316同刻双宏，右端去标>.0000520705D₀，五网各4464229字节。待同靶1 ppm及精化。
 
 - 2026-12-12 12:13:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [应力势有向面积](results/R940-a-signed-area-identity-excludes-balanced-peak-measures-even-with-open-saturation-on-a-thick-sphere.md) 单姿C¹,¹，正误不降须同号双极值落在非严格椭圆处或异号双峰的(F·n,n)围零。适用于两自由环正平台，容许开峰和奇异应力，仍需控几何余、梯度与二择。
+
+- 2026-12-12 12:17:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。
