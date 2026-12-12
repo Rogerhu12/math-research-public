@@ -86,46 +86,73 @@ def main():
     hot.extend([hbox,law.grid((47,43),.529)[11093-(len(dense)+36+54)],(dense[4006]+np.array([-.002,.002]))%1])
     off=np.vstack([[(z+[a,b])%1 for a in (-.002,0,.002) for b in (-.002,0,.002)] for z in hot])
     train=np.unique(np.vstack([law.grid((41,47),.327),law.grid((37,39),.811),off]),axis=0)
-    fine=np.vstack([dense,off,law.grid((43,47),.491)]);Bf=law.Basis(fine,*law.SH,1);W0=target(fine,ref,rd,w,c,ff,fd)
-    baseline=[law.prices(Y,Bf,W0) for Y in (K,P)]
-    U=law.Basis(law.grid(law.SH,0),*ff.shape,0).b[0];S=law.Basis(train,*ff.shape,0).b[0];W=target(train,ref,rd,w,c,ff,fd)
-    frames=np.unique(np.r_[KNOTS,np.arange(0,436,9),np.arange(.5,435,13),[k+t for row in baseline for k,t,_ in row['arg']]])
-    A,bv=linear(K,delta,d,train,W,U,S,frames,r)
+    fine=np.vstack([dense,off,law.grid((43,47),.491)]);Bf=law.Basis(fine,*law.SH,1)
+    U=law.Basis(law.grid(law.SH,0),*ff.shape,0).b[0]
     gc=law.grid((97,101),.5);K0,L,M,area=metric.operator(gc,ref,rd,w,c,ff.shape)
-    h0=ff.ravel()/fd;oldlog=M@h0;oldK=r*r*(K0-.5*(L@h0));u=np.exp(oldlog)
-    pts=K0>0;weights=pts*area/len(gc);oldflux=float(weights@(K0-.5*(L@h0)))
-    eta=.9992;T=sparse.vstack([-r*r*L*.5-eta*sparse.diags(u)@M,r*r*L*.5-eta*sparse.diags(u)@M,sparse.csr_matrix(.5*weights@L)]).tocsr()
-    # Both curvature signs use exp(h)>=1+h at the frozen donor. The flux uses a single oriented region.
-    boundary=np.r_[eta*u-oldK,eta*u+oldK,oldflux-4*np.pi-.15]
-    H=guards(ff.shape);T=sparse.vstack([T,H,-H]).tocsr();Z=sparse.hstack([T,sparse.csr_matrix((T.shape[0],len(KNOTS)+1))]).tocsr()
-    J=sparse.vstack([A,Z]).tocsr();candidates=[];seen=set()
-    rr=dict(finished=False,source=RUN,archive=ZIP,patch=NEWRUN,patch_archive=NEWZIP,old_target=baseline,metric_shape=list(ff.shape),trials=[],selected=None)
-    save=lambda:(o/OUT).write_text(json.dumps(rr));save()
-    nh=ff.size
-    for width,span in ((.012,.25),(.035,.55),(.075,1.)):
-        rhs=np.r_[bv,boundary,np.full(2*H.shape[0],width*.6)]
-        sol=linprog(np.r_[np.zeros(nh+len(KNOTS)),1.],A_ub=J,b_ub=rhs,bounds=[(-width,width)]*nh+[(-span,span)]*len(KNOTS)+[(0,2)],method='highs')
-        if not sol.success:continue
-        for gain in (1.,.5,.25):
-            hh=np.rint(gain*sol.x[:nh]*fd).astype(np.int64);x=np.rint(gain*sol.x[nh:-1]*2**24)/2**24;key=(hh.tobytes(),x.tobytes())
-            if key in seen:continue
-            seen.add(key);Y=move(K,delta,U,hh/fd,x)
-            if np.array_equal(Y,K):continue
-            Fnew=ff+hh.reshape(ff.shape);hi=cert.diameter(Y[0]) if not np.array_equal(Y[0],K[0]) else cap[0]
-            ep=law.endpoints(Y,raw,hi);WF=target(fine,ref,rd,w,c,Fnew,fd);scores=[law.prices(Z,Bf,WF) for Z in (K,P,Y)]
-            j=len(rr['trials']);row=dict(gain=gain,trust=width,model=float(sol.fun),hs=hh.tolist(),physical_clock=x.tolist(),independent=scores[-1],donors_on_new_static_metric=scores[:2],endpoint=ep);rr['trials'].append(row);save()
-            print('true coupled conformal body, both old bodies on same target',j,[v['peak'] for v in scores],hi,ep['signed'],flush=True)
-            if ep['valid'] and scores[-1]['peak']<max(baseline[0]['peak'],scores[0]['peak'])-1.e-9:candidates.append((scores[-1]['peak'],j,hh,x,hi))
+    checkpoint=os.environ.get('BOUR_COUPLED_CHECKPOINT');candidates=[]
+    if checkpoint:
+        rr=json.loads((p/checkpoint).read_text())
+        if rr['finished'] or rr['selected'] is not None or len(rr['trials'])!=9 or rr['metric_shape']!=list(ff.shape):raise ValueError('incorrect nine-candidate checkpoint')
+        if (rr['source'],rr['archive'],rr['patch'],rr['patch_archive'])!=(RUN,ZIP,NEWRUN,NEWZIP):raise ValueError('wrong physical donor pair')
+        baseline=rr['old_target'];save=lambda:(o/OUT).write_text(json.dumps(rr));save()
+        for j,row in enumerate(rr['trials']):
+            if 'tube' in row:
+                if row['tube'].get('remaining_box_counts')!=[27579,0] or len(set(row['tube']['certified_slabs']))!=428:raise ValueError(('incomplete prior focal record',j))
+                print('original seven unresolved slabs recorded, all prior geometry preserved',j,flush=True);continue
+            if 'focal_witness' in row or not row['endpoint']['valid']:continue
+            hh=np.array(row['hs'],dtype=np.int64);x=np.array(row['physical_clock'])
+            if hh.shape!=(ff.size,) or x.shape!=(len(KNOTS),) or not np.array_equal(x,np.rint(2**24*x)/2**24):raise ValueError('changed retained coefficients')
+            scores=[*row['donors_on_new_static_metric'],row['independent']]
+            if scores[-1]['peak']>=max(baseline[0]['peak'],scores[0]['peak'])-1.e-9:continue
+            hi=F(*row['endpoint']['D_rational']);candidates.append((scores[-1]['peak'],j,hh,x,hi))
+    else:
+        W0=target(fine,ref,rd,w,c,ff,fd)
+        baseline=[law.prices(Y,Bf,W0) for Y in (K,P)]
+        S=law.Basis(train,*ff.shape,0).b[0];W=target(train,ref,rd,w,c,ff,fd)
+        frames=np.unique(np.r_[KNOTS,np.arange(0,436,9),np.arange(.5,435,13),[k+t for row in baseline for k,t,_ in row['arg']]])
+        A,bv=linear(K,delta,d,train,W,U,S,frames,r)
+        h0=ff.ravel()/fd;oldlog=M@h0;oldK=r*r*(K0-.5*(L@h0));u=np.exp(oldlog)
+        pts=K0>0;weights=pts*area/len(gc);oldflux=float(weights@(K0-.5*(L@h0)))
+        eta=.9992;T=sparse.vstack([-r*r*L*.5-eta*sparse.diags(u)@M,r*r*L*.5-eta*sparse.diags(u)@M,sparse.csr_matrix(.5*weights@L)]).tocsr()
+        # Both curvature signs use exp(h)>=1+h at the frozen donor. The flux uses a single oriented region.
+        boundary=np.r_[eta*u-oldK,eta*u+oldK,oldflux-4*np.pi-.15]
+        H=guards(ff.shape);T=sparse.vstack([T,H,-H]).tocsr();Z=sparse.hstack([T,sparse.csr_matrix((T.shape[0],len(KNOTS)+1))]).tocsr()
+        J=sparse.vstack([A,Z]).tocsr();candidates=[];seen=set()
+        rr=dict(finished=False,source=RUN,archive=ZIP,patch=NEWRUN,patch_archive=NEWZIP,old_target=baseline,metric_shape=list(ff.shape),trials=[],selected=None)
+        save=lambda:(o/OUT).write_text(json.dumps(rr));save()
+        nh=ff.size
+        for width,span in ((.012,.25),(.035,.55),(.075,1.)):
+            rhs=np.r_[bv,boundary,np.full(2*H.shape[0],width*.6)]
+            sol=linprog(np.r_[np.zeros(nh+len(KNOTS)),1.],A_ub=J,b_ub=rhs,bounds=[(-width,width)]*nh+[(-span,span)]*len(KNOTS)+[(0,2)],method='highs')
+            if not sol.success:continue
+            for gain in (1.,.5,.25):
+                hh=np.rint(gain*sol.x[:nh]*fd).astype(np.int64);x=np.rint(gain*sol.x[nh:-1]*2**24)/2**24;key=(hh.tobytes(),x.tobytes())
+                if key in seen:continue
+                seen.add(key);Y=move(K,delta,U,hh/fd,x)
+                if np.array_equal(Y,K):continue
+                Fnew=ff+hh.reshape(ff.shape);hi=cert.diameter(Y[0]) if not np.array_equal(Y[0],K[0]) else cap[0]
+                ep=law.endpoints(Y,raw,hi);WF=target(fine,ref,rd,w,c,Fnew,fd);scores=[law.prices(Z,Bf,WF) for Z in (K,P,Y)]
+                j=len(rr['trials']);row=dict(gain=gain,trust=width,model=float(sol.fun),hs=hh.tolist(),physical_clock=x.tolist(),independent=scores[-1],donors_on_new_static_metric=scores[:2],endpoint=ep);rr['trials'].append(row);save()
+                print('true coupled conformal body, both old bodies on same target',j,[v['peak'] for v in scores],hi,ep['signed'],flush=True)
+                if ep['valid'] and scores[-1]['peak']<max(baseline[0]['peak'],scores[0]['peak'])-1.e-9:candidates.append((scores[-1]['peak'],j,hh,x,hi))
     stop=int(os.environ['BOUR_SCIENCE_START'])+307*60;metric.prepare_curvature();bb=law.Basis(train,*law.SH,2)
     for _,j,hh,x,hi in sorted(candidates,key=lambda q:q[0]):
         Y=move(K,delta,U,hh/fd,x);Fnew=ff+hh.reshape(ff.shape);row=rr['trials'][j]
-        proof=metric.directed_curvature(ref,rd,prod,K0,Fnew,fd,hi/10);row['target_curvature']=proof;save()
+        if checkpoint:
+            actual=cert.diameter(Y[0]) if not np.array_equal(Y[0],K[0]) else cap[0]
+            if actual!=hi or law.endpoints(Y,raw,hi)['signed']!=row['endpoint']['signed']:raise ValueError(('changed endpoint or protected marks',j))
+            WF=target(fine,ref,rd,w,c,Fnew,fd);score=law.prices(Y,Bf,WF)
+            if abs(score['peak']-row['independent']['peak'])>2.e-12:raise ValueError(('changed physical price',j))
+            print('reconstructed saved physical candidate',j,actual,score['peak'],flush=True)
+        if 'target_curvature' not in row:
+            row['target_curvature']=metric.directed_curvature(ref,rd,prod,K0,Fnew,fd,hi/10);save()
+        proof=row['target_curvature']
         if proof['remaining'] or not (arb(proof['mass'][0])>4*arb.pi()):continue
         inh={}
         for k in range(435):
             for n,Z in enumerate((K,P)):
                 if hi<=cap[n] and np.array_equal(Y[k:k+2],Z[k:k+2]):inh[k]=n;break
-        first=[int(v[0]) for v in row['independent']['arg']];bad=None
+        first=[min(len(Y)-2,int(v[0])) for v in row['independent']['arg']];bad=None
         for k in dict.fromkeys(first+list(range(435))):
             if k in inh:continue
             for v in (0.,.5,1.):
