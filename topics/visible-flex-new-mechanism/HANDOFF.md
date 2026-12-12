@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：294b1bddc6fcdde2293dede315e50c052fe5bca3。
+最近已读公开根与本题 README 的提交：625440d13c5e46ccc1b5ae6f1702e08fda68ffb8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[五姿两次真峰下降](results/R940-five-spheres-at-5-38-ppm-by-two-sided-projection-with-a-second-strict-decrease-of-the-supremum.md) 同g同五时，E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm，4555212叶全过。D₀<2.986228、管≥.298654，近末双宏。续第六七层及短枝。
+[五姿同靶三次严格降峰](results/R940-five-entire-spheres-at-3-65-ppm-after-a-third-strict-decrease-on-one-unchanged-metric.md) 4818156叶全过，3.20106415<E₆<3.65<4.76586511<E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm。管≥.298654，双宏同刻；仍需1 ppm、整时与精化。
 
 [原十六段热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md) 不换真实C²中面g和所有物理像，六轴标全冻，谱上界.000764+69s≤.0018。每个正热时有跨输入统一空间C¹,¹⁄³²界，累积谱损仍需消去。
 

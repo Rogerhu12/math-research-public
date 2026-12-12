@@ -440,3 +440,5 @@
 - R940 已证明 [整时十八次610 ppm](results/R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) 19物新混合g，539939637叶全清，D₀<2.98824、管≥.298832，末腰差>.897115241073，末邻同刻双宏。待真网、同一输入1 ppm与精化。
 
 - R940 已证明 [同一固定正宽的整时 Hu 开口](results/R940-an-explicit-terminal-Hu-face-and-two-positive-width-shoulders-meet-one-ppm-and-every-local-and-ordinary-foot.md#the-whole-opening-with-the-true-initial-surface-on-both-fixed-shoulders)从真实凸合初面开直后接实际终肩。整长 .8、平芯 .064 与两肩各 .0589 原材宽的全时三Gram <.997 ppm，半径 .270259 的所有片内有序足和焦 <.872。外肩及其足尚缺。
+
+- R940 已证明 [五姿同靶三次严格降峰](results/R940-five-entire-spheres-at-3-65-ppm-after-a-third-strict-decrease-on-one-unchanged-metric.md) 4818156叶全过，3.20106415<E₆<3.65<4.76586511<E₅<5.38<6.66786<E₄<7.48<8.47424<E₂<9.6 ppm。管≥.298654，双宏同刻；仍需1 ppm、整时与精化。
