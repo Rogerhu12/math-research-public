@@ -7,6 +7,14 @@ import r940_calibrate_the_three_complete_mirror_arcs_on_every_time_of_the_certif
 import r940_118_physical_source as src
 
 
+def split_bernstein(line):
+    left=[];right=[]
+    while line:
+        left.append(line[0]);right.append(line[-1])
+        line=[(a+b)*A('.5') for a,b in zip(line,line[1:])]
+    return left,right[::-1]
+
+
 def gauss_rule(count):
     """Enclose every Legendre root and weight. Weights sum to one on [-1,1]."""
     def recurrence(x):
@@ -113,7 +121,7 @@ def integrate_rectangle(fields,left,right,rl,rr,rule,gauss_constant,limits,depth
     if nr>=limits[0] and na>=limits[1]:raise ArithmeticError(('Gauss remainder unresolved',depths,str(re),str(ae)))
     prefer_rad=(nr<=na if re is None or ae is None else max(re)>=max(ae))
     if nr<limits[0] and (na>=limits[1] or prefer_rad):
-        parts=[src.split(row) for row in fields];rm=(rl+rr)/2
+        parts=[split_bernstein(row) for row in fields];rm=(rl+rr)/2
         one=integrate_rectangle([x[0] for x in parts],left,right,rl,rm,rule,gauss_constant,limits,(nr+1,na),tolerance)
         two=integrate_rectangle([x[1] for x in parts],left,right,rm,rr,rule,gauss_constant,limits,(nr+1,na),tolerance)
     else:
