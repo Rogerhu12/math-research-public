@@ -20,7 +20,8 @@
     "centerShear": 0.48766122857647776,
     "armShear": 0.4732851985559579,
     "metricErrorUpper": 0.23689031734385402,
-    "quadratureIntervalsPerCurvatureBlock": 4000
+    "quadratureIntervalsPerCurvatureBlock": 4000,
+    "terminalDirichletEnergyIncreaseFromConstantElbowsLower": 133.06659575714914
   },
   "physicalSections": [
     {
