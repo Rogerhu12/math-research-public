@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2632：Two real involutions and one fixed Frobenius at eleven read the fine line at all large primes
-
-同一 11-Frobenius 的平方在各 $p\ne11$ 上为 $-11$。用两个实对合及固定 7-Frobenius 取两反实槽，能固定一条 11 延拓使各大 $p$ 至少一槽无损。Haar 随机双槽、单槽亏损概率各为 $p^{-2},p^{-1}$，真评价最小赋值读归一化标量。[完整证明](results/R2632-two-real-involutions-and-one-fixed-frobenius-at-eleven-read-the-fine-line-at-all-large-primes.md)。
-
 ### R2633：One three-generator CM orbit with full inert spectrum and the exact original restriction kernel
 
 设 $s_p=2k+2\ge4,\ k<p$（涵盖所有充分大普通及密度一惯性候选）。每 $n=p^m$ 有同一 $C_n^3$ 域，实反射域上原整个 Weil–Châtelet 限制核恰 $\Sha[n]$，点秩 $2+n^2(n-1)$。同一真 CM 点在惯性非平凡的全部角色精确占一秩，惯性平凡的其余新角色全零秩。三个参数同时校正全部混合初等因子，任意下层相容。[完整证明](results/R2633-one-three-generator-cm-orbit-with-full-inert-spectrum-and-the-exact-original-restriction-kernel.md)。
+
+### R2634：A fixed cubic twist with two-dimensional three-Selmer has all five native sextic shifts zero at infinitely many primes
+
+从固定有限列表共选两侧非零三同源类的评价基，固定有限选项 $D$ 使三个真二次混合扭及两纯三次扭全 $\mathrm{Sel}_3=0$。由抽屉有一固定 $C_{65D}$ 全 $\mathrm{Sel}_3$ 维二，正上密度 $p$ 的五个原生六次非平凡扭整个 $\mathrm{Sel}_{p^\infty}/K$ 同时为零。原未移位方向及 $C_{65D}$ 秩二未定。[完整证明](results/R2634-a-fixed-cubic-twist-with-two-dimensional-three-selmer-has-all-five-native-sextic-shifts-zero-at-infinitely-many-primes.md)。
