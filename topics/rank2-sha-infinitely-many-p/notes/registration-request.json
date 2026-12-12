@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2255,
-      "source": "notes/2026-12-12-a-reciprocal-hankel-determinant-of-the-original-weights-and-the-exact-contribution-of-a-multiple-center.md",
-      "result": "results/R2255-a-reciprocal-hankel-determinant-of-the-original-weights-and-the-exact-contribution-of-a-multiple-center.md",
-      "title": "A reciprocal Hankel determinant of the original weights and the exact contribution of a multiple center",
-      "summary": "以同一组 $2D-1$ 个原权 $h^D q_{N/h}$ 作整 Hankel 行列式。在素数带上检出互反初面的首次数，固定素数深处的二阶斜率为 $(d-1)(t_*-d)$，同一归一化有理数在简单处趋于一、多重处趋于零。"
+      "number": 2259,
+      "source": "notes/2026-12-12-almost-periodic-support-of-the-original-taylor-moments-and-an-effective-upper-bound-on-a-missing-interval.md",
+      "result": "results/R2259-almost-periodic-support-of-the-original-taylor-moments-and-an-effective-upper-bound-on-a-missing-interval.md",
+      "title": "Almost periodic support of the original Taylor moments and an effective upper bound on a missing interval",
+      "summary": "真主测度矩的正支撑是模 $p-1$ 的非空余类并，截至 $X$ 只遗漏 $O_p(1+\\log^*X)$ 项。倒数 Hankel 每单位大小的深度斜率趋于 $d_p-1$。用首样本及分层整值多项式给出无未知局部常数的后继矩界。"
     },
     {
-      "number": 2256,
-      "source": "notes/2026-12-12-a-forced-cubic-class-above-a-vanishing-cubic-block-and-its-single-elliptic-unit.md",
-      "result": "results/R2256-a-forced-cubic-class-above-a-vanishing-cubic-block-and-its-single-elliptic-unit.md",
-      "title": "A forced cubic class above a vanishing cubic block and its single elliptic unit",
-      "summary": "充分大且在 $K(E[20])$ 完全分裂的 $p$ 上，基域平方与立方特征消失。未分歧线上二次与三次理想层差至多一，由一条椭圆单位的歧义类决定。非零 $\\Sha[p]$ 强迫某条线有新三次普通类。"
+      "number": 2260,
+      "source": "notes/2026-12-12-one-plane-conic-counts-cubic-class-fields-and-simultaneous-elliptic-unit-norm-failures.md",
+      "result": "results/R2260-one-plane-conic-counts-cubic-class-fields-and-simultaneous-elliptic-unit-norm-failures.md",
+      "title": "One plane conic counts cubic class fields and simultaneous elliptic-unit norm failures",
+      "summary": "以三阶提升识别新三次普通类。在严格维数三的临界情形，一条射影二次曲线同时控制所有轴。非零 $\\Sha[p]$ 迫使每条线都有新三次类，或同一椭圆单位在至少 $p^2-p$ 个域都不是单位范数。"
     },
     {
-      "number": 2257,
-      "source": "notes/2026-12-12-the-orbit-coefficients-of-every-primitive-original-mark-have-full-sized-support-and-large-energy-near-the-top-conductor.md",
-      "result": "results/R2257-the-orbit-coefficients-of-every-primitive-original-mark-have-full-sized-support-and-large-energy-near-the-top-conductor.md",
-      "title": "The orbit coefficients of every primitive original mark have full-sized support and large energy near the top conductor",
-      "summary": "在全谱双循环域，任一本原标记的有理轨道表达都须用正比例的共轭。限 $p$ 幂分母时最小 $\\ell^1$ 和 $\\ell^2$ 代价分别为 $|G|p^b$、$\\sqrt{|G|}p^b$ 量级，近顶导子上已有大谱能量。"
+      "number": 2261,
+      "source": "notes/2026-12-12-the-field-of-one-original-mark-and-the-height-on-the-high-conductor-characters-detected-by-its-binary-derivatives.md",
+      "result": "results/R2261-the-field-of-one-original-mark-and-the-height-on-the-high-conductor-characters-detected-by-its-binary-derivatives.md",
+      "title": "The field of one original mark and the height on the high-conductor characters detected by its binary derivatives",
+      "summary": "单点代表的稳定子受一阶催化矩阵控制，避开有理正规曲线即迫使域次至少 $p^{2b-O_p(1)}$。各阶混合收缩强制真实高层角色同时检测指定惯性，并在这些角色上承载导子高度下界。"
     },
     {
-      "number": 2258,
-      "source": "notes/2026-12-12-the-sharp-cubic-bound-for-how-many-cyclic-fields-kill-one-usual-class.md",
-      "result": "results/R2258-the-sharp-cubic-bound-for-how-many-cyclic-fields-kill-one-usual-class.md",
-      "title": "The sharp cubic bound for how many cyclic fields kill one usual class",
-      "summary": "任一原可除群的阶 $p^b$ 类，在轴深 $b+w$ 的三对角双循环族中，至多被 $p^{b+w}\\rho_3(b)$ 个满阶子域消去。精确上界由分裂三次式的根数给出，任意正余秩均能达到，全部命中域的补扩张可同时无分歧。"
+      "number": 2262,
+      "source": "notes/2026-12-12-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md",
+      "result": "results/R2262-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md",
+      "title": "The entire saturated Kummer lattice on close cyclic directions and unequal orders",
+      "summary": "从一组循环方向逐层分开的数目读其饱和迹零点格中全部原可除 Selmer 标记。约化部分为零时第 $i$ 条的长度恰为 $B-c_i$，$c_i+1$ 是首次能区别 $i$ 条方向的层数。两条不同阶的可除类可用同一轨道同时达到阶数乘积的次数下界。"
     }
   ],
   "read_results": []
