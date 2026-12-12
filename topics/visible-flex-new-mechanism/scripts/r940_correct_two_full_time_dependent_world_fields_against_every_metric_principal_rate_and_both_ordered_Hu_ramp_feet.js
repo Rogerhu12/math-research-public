@@ -28,13 +28,13 @@ function prepareHuTimeSlabs(base,balanced,screw,build,bernstein,seed,times,nx,ny
  return {sheets,n,nd,md};
 }
 function advanceHuPhysicalMovie(physics,train,check,seed,iterations,limits,midSeed=null){
- const R=.270259,n=train.n,len=6*n, {gScale,floor,top=12}=limits;
+ const R=.270259,n=train.n,split=Array.isArray(seed.sideMid),len=(split?9:6)*n, {gScale,floor,top=12}=limits;
  const dot=(x,y)=>x[0]*y[0]+x[1]*y[1]+x[2]*y[2], multiply=(x,a)=>x.map(z=>z*a);
  function geometry(site,alpha,x){
   const jet=site.orig.map(v=>v.slice()),b=site.b;
   if(b)for(let k=0;k<3;k++){const d=k===1?1:site.side;
    for(let i=0;i<n;i++){
-    const f=d*(alpha[0]*x[k*n+i]+alpha[1]*x[(k+3)*n+i]);
+    const f=d*(alpha[0]*x[k*n+i]+alpha[1]*(x[(k+3)*n+i]+(split?site.side*x[(k+6)*n+i]:0)));
     for(let j=0;j<6;j++)jet[j][k]+=f*b[i*6+j];
    }
   }
@@ -75,7 +75,8 @@ function advanceHuPhysicalMovie(physics,train,check,seed,iterations,limits,midSe
   if(!site.b)return;
   for(let c=0;c<3;c++){const sg=c===1?1:site.side;
    for(let i=0;i<n;i++){let v=0;for(const [j,z] of parts)v+=site.b[i*6+j]*z[c];
-    buf[c*n+i]+=sg*alpha[0]*v;buf[(3+c)*n+i]+=sg*alpha[1]*v;}
+    buf[c*n+i]+=sg*alpha[0]*v;buf[(3+c)*n+i]+=sg*alpha[1]*v;
+    if(split)buf[(6+c)*n+i]+=site.side*sg*alpha[1]*v;}
   }
  }
  const fullIndices=Int32Array.from({length:len},(_,i)=>i);
@@ -101,7 +102,7 @@ function advanceHuPhysicalMovie(physics,train,check,seed,iterations,limits,midSe
    out.push({r:sign*Math.max(0,error),ids:fullIndices,grad,entry:q,typ,alpha});
   }
  }
- let x=Float64Array.from([...seed.x,...(midSeed??Array(3*n).fill(0))]);const history=[];
+ let x=Float64Array.from([...seed.x,...(midSeed??Array(3*n).fill(0)),...(split?seed.sideMid:[])]);const history=[];
 
  const audit=[];
  if(limits.audit){
@@ -133,7 +134,7 @@ function advanceHuPhysicalMovie(physics,train,check,seed,iterations,limits,midSe
   if(!ok)break;
  }
  const a=evalMovie(train,x),b=evalMovie(check,x);
- return {x:Array.from(x.slice(0,3*n)),mid:Array.from(x.slice(3*n)),history,check:b.peak,train:a.peak,limits,audit};
+ return {x:Array.from(x.slice(0,3*n)),mid:Array.from(x.slice(3*n,6*n)),...(split?{sideMid:Array.from(x.slice(6*n))}:{}),history,check:b.peak,train:a.peak,limits,audit};
 }
 module.exports={prepareHuTimeSlabs,advanceHuPhysicalMovie};
 if(require.main===module){
