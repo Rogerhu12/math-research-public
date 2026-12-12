@@ -64,3 +64,25 @@ Taking all three maps in the first and second stages, the extrema of the correct
 |.046|.08384490|.97706363|.97967939|
 
 These values have ample margin against zero and unit curvature ratio, even though the tighter optimization targets are missed. No rounding enclosure or complete interior tube test was carried out. Keeping the first sine mode nonzero removes the previous two-axis condition at the middle, while the interior error remains above the desired tolerance.
+
+## A two jet preserving normal correction on the outer part of the first span
+
+**Numerical evidence.** Use the [joint metric recursion](../results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) through position order 11 on the five adjusted disks, retaining the same time samples. Set $u=v/.008$, $\ell=.008L$. Keep the truncated series up to $u=w$. On $[w,1]$ start with the quintic Hermite correction returning to the former cap and add
+$$
+ \frac{\ell^2(1-w)^2}{15\cdot 14}\,n_i(\phi)
+ \sum_{j=3}^{12}\sum_{k=0}^{18} c_{ijk}
+ B^{15}_j((u-w)/(1-w))\cos(2k\phi).
+$$
+Here $n_i$ is the horizontal unit normal of the original waist. All added terms and both derivatives vanish at each join. Odd $k$ are suppressed at the middle pose, whose *new* differential supplies the comparison at every material label. Use symmetry for the other two positions. Precondition the radial columns by the discrete second derivative Gram matrix with a diagonal addition. Penalize the positive parts of both signed principal curvature and relative tensor violations. The numerical work grid has 129 angles and 65 radial sites. The evaluation has 385 angles, including the axes, with 131 radial evaluations inside and 251 in the return. Use $R=0.29869$.
+
+|$w$|core metric|core focal|old join focal|new join focal|new join metric|steps|
+|---:|---:|---:|---:|---:|---:|---:|
+|0.0625|1.1290968e-13|0.97612830|1.0690830|0.98975125|0.00051518284|28+0|
+|0.03125|1.1324275e-14|0.97544266|1.0097003|0.99043409|0.00051518284|9+0|
+|0.078125|1.2946311e-12|0.98497430|1.1040573|0.98986845|0.00051518284|101+0|
+|0.09375|9.4362296e-12|0.99331523|1.1431413|1.0040721|0.00051518284|101+132|
+|0.109375|5.0500604e-11|1.0008113|1.1862420|1.0330278|0.00051518284|101+132|
+
+At $w=5/64$ the new peak occurs at position 9, $u=.1555625$, $\phi=1.23127525$. The outer metric peak is at the unchanged join $u=1$ for every width. At $5/64$ the divided vertical speed stays above .6485, the cylinder margin above .2236 and the sampled initial radius below 1.42 in the return. Wider strips expose two distinct issues. At $6/64$ the return still fails the focal test. At $7/64$ the inner series itself also fails. The best relative directional gradient discrepancy on each pass is at most 4.5113562e-9. Several line searches stopped abnormally in the flat part of the cost (the last pass at each of the three narrowest widths took zero steps). The reported independent checks use the last actual coefficients. No optimality or continuum estimate is inferred. This solves the observed focal overshoot at a finite width for the five poses on the stated grid. Continuation through the missing times and through the cap is still required.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/dad835be033d9f043a049332e0178649c28c012a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/dad835be033d9f043a049332e0178649c28c012a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48922278214. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee, archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16594038474 SHA-256 e212711217a615af376d87003eda25306f0b182f20ef49ce6e4f39eb9e028beb. joint-0.npz SHA-256 1c789611eeca96940a84d10af293546a60e33846e6b56bde18d2ec0e88ff2126, joint-1.npz SHA-256 4f151bdb3af7bb04a5c8c032020c1d18d7f73dba3bf5158d272a0cb7dbacf5fb, joint-2.npz SHA-256 8f85d34c3f96269c939d0c9a4e1d3d3c148947909465e4be88641d7df94b68cd, joint-3.npz SHA-256 76afea712738b1d63013518aa1025baa1e989c98e6b984698158631a39f3d0e3, joint-4.npz SHA-256 5dfe1544285648594ac1ee937fdf85345ec226288f88d9196fe38921dbcd5f8a.

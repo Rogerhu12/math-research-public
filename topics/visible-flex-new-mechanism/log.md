@@ -299,3 +299,5 @@
 - 2026-12-12 02:55:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中盘与真速度联解](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-moving-middle-disk-linked-to-its-odd-velocity-and-a-nonzero-physical-excursion) 归一一阶谱.02569→.02233。走.014真盘误.00033051、焦.98738，远姿两盘误≤.000530、三盘焦.99345。加二阶。 复算.016时焦1.001225，所取速度过界。
 
 - 2026-12-12 02:58:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[对角镜保腰焦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#repairing-the-actual-waist-in-the-moving-diagonal-reflection-family) 中央正弦.046时逆权腰焦.97968、内焦.99218，独网谱.00064428。联加速度。 修原腰焦>1.053；未作全域区间化。
+
+- 2026-12-12 03:03:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿腰带回接](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-two-jet-preserving-normal-correction-on-the-outer-part-of-the-first-span) 带宽5/64内谱1.30e−12、内焦.98498，法向修正使回接焦1.10406→.98987、谱.00051519。接中间时刻。

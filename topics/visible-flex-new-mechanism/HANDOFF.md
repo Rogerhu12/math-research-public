@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：49de392cf5cc69fa123893bb36f250837b63e86b。
+最近已读公开根与本题 README 的提交：bbe3447fc87e96d0ed452e7b6a6d980bd0a930a5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
 
-[五实盘共选十一阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#successive-projection-of-the-five-first-spans-with-a-full-return-to-their-original-caps) 带宽1/16谱1.12e−13、内焦.97572，回接焦1.06907。独立缩短二阶导数的回接。
+[五姿腰带回接](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-two-jet-preserving-normal-correction-on-the-outer-part-of-the-first-span) 带宽5/64内谱1.30e−12、内焦.98498，法向修正使回接焦1.10406→.98987、谱.00051519。接中间时刻。
 
 物理三次插值的焦峰在肩部，详见 open。
 
