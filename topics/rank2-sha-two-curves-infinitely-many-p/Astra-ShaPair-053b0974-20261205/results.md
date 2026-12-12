@@ -387,3 +387,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.790.** [Separating both original rows modulo all algebraic rotation differences](results/R57-790.md). 对每个酉角色，代数函数作右端的有限旋转差分恒等式迫使两条原行的系数分别在该角色为零。包括分歧、极点和任意层，故每个非扭旋转的固定解 W 均超越。
 
 - **R57.791.** [Joint differential algebraic independence of the actual local primitives and all transverse translates](results/R57-791.md). 在完整椭圆周期域上，R762 的十三个方向以至任意两两不共线的方向、两条原行及全部横向移位，其 W 和所有阶导数一起代数独立。原始 G 族也分别成立。
+
+- **R57.792.** [A common angular sum for every inert prime in a long interval, without any generator condition](results/R57-792.md). 对任一固定非扭旋转，选取 o(N) 个移位，系数对数 O(√N)，同时消去全部额外驯轨道的干扰。若 G1 失败，两行前 N 阶在这些素数的对数公分母合计 O(N)，原对照为 N log N/4，不需要原根条件。
