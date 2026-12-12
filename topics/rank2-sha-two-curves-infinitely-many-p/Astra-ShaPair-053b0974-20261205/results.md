@@ -247,3 +247,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.720.** [Nearly disjoint exterior valuations for the entire block of auxiliary primes](results/R57-720.md). 在所有辅助素数的合成域里，每个 L 超过 X 的绝对赋值质量有 1−o(1) 只在该 L 单独出现；任意多整组合因此近乎相加。除密度零例外，每个 L 的外部两行仍保留独立的完整非 CM 主项。
 
 - **R57.721.** [Full rank of the two tame ray tests on ratios of leading coefficients at fixed marked poles](results/R57-721.md). 两行奇异模数有理函数在零处给原乘积。在两个固定整数斜率表内取首项之比，能在同一批无界 p 上生成整个二阶射线群的两份直积。精确公式指出满秩来自删去的两项，零处仍须独立检验。
+
+- **R57.722.** [On the short split family the entire new primary is killed by the study prime](results/R57-722.md). 在 R559 共同短分裂族上，单支 theta 和在导子处分歧的一半位置平均贡献四分之一对数。两行迹核新主部的长度都小于 3(p−1)/4 并被 p 杀死；模 p 的线性和二次多项式精确读出全半长和全长。
