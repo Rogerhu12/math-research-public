@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-exact-rank-of-gaussian-unit-values-and-one-exponent-at-all-contacts**](results/R2119-the-exact-rank-of-gaussian-unit-values-and-one-exponent-at-all-contacts.md) 已证明。每个 p≡1 mod4，二次特征模单位在 1728 的 e 个 i 稳定标记处，模 Q(√p) 的乘法秩精确为 e−1。最后的二次权由高斯两条轴上的判别式商检出。所有整点碰撞必须满足同一个单位指数；任意两个不相容的余数均可由正密度反射素数集强制。任意标记也有统一的排除。
+
+这些局部限制尚不能迫使实际 j−1728 有两个互不相容的素因子。须将全局单位指数和实际域的类数及实处大小联系起来。
+
 [**R2119-all-dyadic-depths-at-actual-gaussian-collisions**](results/R2119-all-dyadic-depths-at-actual-gaussian-collisions.md) 已证明。p≡1 mod8 时，整点在 1728 上的 i 稳定标记碰撞通过前 k−1 层检验后，第 k 层仍有正密度的严格新排除，允许事先指定有限阿贝尔完全分裂。对固定附加域，在相应单位根式分裂素数中可通过比例为 O_p,L(2^{−k})。
 
 此比例相对于变化的分裂域，不能直接推断全部素因子的密度。还须处理反射素数和任意标记，并把不同素数联立。
