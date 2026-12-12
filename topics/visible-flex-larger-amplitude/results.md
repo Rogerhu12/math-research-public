@@ -41,3 +41,5 @@
 - [R2475](results/R2475-finite-multiple-crossings-and-the-cost-of-a-continuous-common-metric-clock.md) 冻结模型任意有限个斜率分离重根仍有半阶估计；给连续斜率族失效例及孤立简单时间根的无网格常数。
 
 - [R2458](results/R2458-a-finite-physical-jet-test-of-the-two-cell-potentials-with-both-parities.md) 两奇偶合算并重建完整有限位置二喷，1/16 的两环六点度量均低于 .01 ppb，但两内点主曲率超过 3.7，尚缺整片拼接。
+
+- [R2486](results/R2486-finer-radial-and-angular-tests-on-the-same-full-normal-reference.md) 固定 R2438 第 1 组初度量十一钟比较，末钟峰 .302914 降至 .088936 ppb，细径向与高角阶两组最高都回到 .972 的肩部。
