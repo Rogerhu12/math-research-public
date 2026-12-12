@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2233（One actual tame Heegner orbit for all original marks, and conductor-independent complete trace operators）**。在判别式 $-71,-239$ 的辅助域，一条实际完整 Heegner 迹的整共轭轨道模 $p^b$ 已表示全部原标记。可使删除每个整驯坐标的迹算子恰为 $-2$。野迹给乘子谱代价下界，主化两条独立原类所需驯次数指数至少 $b-e_p$。[完整证明](results/R2233-one-actual-tame-heegner-orbit-for-all-original-marks-and-conductor-independent-complete-trace-operators.md)。
+
 - **R2232（One fixed point removes the old line from the ordinary class-group quotient at every split study prime）**。固定 $P=(-6,3)$，于每个大分裂处构造范数相容的真理想，其在 $X/ZX$ 中的像与选择无关。各层商 $Q_m=B_m/\langle w_m(P)\rangle$ 的阶介于 $|\Sha[p^m]|$ 与其 $p^{s_p+h_p}$ 倍，旧点指标及非零反圆分高度均为单位时对偶自然同构。[完整证明](results/R2232-one-fixed-point-removes-the-old-line-from-the-ordinary-class-group-quotient-at-every-split-study-prime.md)。
 
 - **R2231（Full ordinary measures with the original Euler trace at the critical split density）**。构造非 theta 的整数射流，在相对密度一的普通处由完整有界整加性测度给出，满足原 $C$ 的精确连通迹，各六整除温和分支 $\mu=0$，平凡分支恰二重零。保留 19 的实际单位测度、两型曲率及全体射线指标。扰动满足 $\log M_G(R)=o(R^2)$。[完整证明](results/R2231-full-ordinary-measures-with-the-original-euler-trace-at-the-critical-split-density.md)。
