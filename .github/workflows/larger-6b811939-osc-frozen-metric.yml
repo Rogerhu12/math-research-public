@@ -1,4 +1,4 @@
-name: Fit the single conformal density by actual full-sphere radial shape fields on the fixed movie
+name: Collect small numerical reports and source digests from the public physical sphere computations
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,14 +8,9 @@ permissions:
   actions: read
 jobs:
   polar:
-    strategy:
-      fail-fast: false
-      matrix:
-        section: [0,1,2,3,4,5,6,7]
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 35
     env:
-      SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
     steps:
@@ -32,296 +27,89 @@ jobs:
           git diff "$baseline" origin/main -- "${rules[@]}"
           echo "READ_HEAD $(git rev-parse origin/main)"
           echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-fit-input
-          run-id: 48899753979
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          name: minimax-whole-sphere-${{ fromJSON('[0,1,2,3,0,1,2,3]')[matrix.section] }}
-          run-id: 48925013981
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/minstate
-      - name: Recover the marked conformal material map using the true finite second jets
+      - name: Gather only the numerical outputs of the pinned public sphere computations
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cp "$RUNNER_TEMP/minstate/minimax.py" .
-          cat > conformal_shape.py <<'CONFORMAL'
-          """Conformal registration directly in R2151 material coordinates on its complete fixed mirror sphere."""
-          import json,os,hashlib
+          cd "$RUNNER_TEMP"
+          cat > collect.py <<'COLLECT'
+          """Collect compact numerical results and archive digests from the pinned public physical runs."""
+          import hashlib,io,json,os,urllib.request,urllib.parse,zipfile
           from pathlib import Path
-          import numpy as np
-          from scipy.interpolate import BSpline
-          from scipy.linalg import cho_solve_banded,lstsq
-          import minimax as M
-          def spl(x,n):return [BSpline(M.knots(n),np.eye(n),3)(x,d) for d in range(3)]
-          def modes(q,m):
-              k=np.r_[2*np.arange(m+1),2*np.arange(1,m+1)];b=np.r_[np.zeros(m+1,bool),np.ones(m,bool)]
-              co,si=np.cos(q[:,None]*k),np.sin(q[:,None]*k)
-              return b,np.where(b[None],si,co),k*np.where(b[None],co,-si)
-          def metric(j,ref):
-              err,p,b,h,U,T,c,d,v=M.gram(j,ref)
-              return np.stack(((p-h)/np.sqrt(2),np.sqrt(2)*b,np.zeros_like(b)),axis=-1),p,b,h,c,d,v
-          def mats(j,ref,x,q,m,full=False):
-              R,p,b,h,c,d,v=metric(j,ref);_,_,_,_,U,T,*_=M.gram(j,ref)
-              r,r1,r2=M.meridian_radius(x);w=r/r1;wp=1-r*r2/r1**2
-              b0,H,Hq=modes(q,m);A=np.zeros((*p.shape,3,len(b0)));Ar=np.zeros_like(A)
-              for tp in (0,1):
-                  ix=np.flatnonzero(b0==tp)
-                  if tp:W=j[:,:,2];Wx=j[:,:,4];Wq=j[:,:,5]
-                  else:
-                      W=j[:,:,1]*w[:,None,None];Wx=j[:,:,3]*w[:,None,None]+j[:,:,1]*wp[:,None,None];Wq=j[:,:,4]*w[:,None,None]
-                  h=H[:,ix];hq=Hq[:,ix]
-                  def pair(f,g,z):return M.dot(f,g)[:,:,None]*z[None]
-                  def qv(f):return (pair(f,W,hq)+pair(f,Wq,h))/v[:,:,None]
-                  def av(f):return (pair(f,Wx,h)-c[:,:,None]*v[:,:,None]*qv(f))/d[:,:,None]
-                  def reg(f):return pair(f,W,h)/d[:,:,None]
-                  A[:,:,0,ix]=np.sqrt(2)*(qv(U)-av(T))
-                  A[:,:,1,ix]=np.sqrt(2)*(qv(T)+av(U))
-                  Ar[:,:,0,ix]=-np.sqrt(2)*reg(T);Ar[:,:,1,ix]=np.sqrt(2)*reg(U)
-                  if full:A[:,:,2,ix]=np.sqrt(2)*(qv(U)+av(T));Ar[:,:,2,ix]=np.sqrt(2)*reg(T)
-              if full:R[:,:,2]=(p+h)/np.sqrt(2)
-              return A,Ar,R*1e9
-          def constraints(n,m):
-              H=2*m+1;f,b,dd=[a[0] for a in spl([0.],n)];fe,be,_=[a[0] for a in spl([M.END],n)]
-              R,D,DD=M.meridian_radius(np.zeros(1));omega=R[0]/D[0];wp=1-R[0]*DD[0]/D[0]**2
-              rows=[]
-              def put(j,v,k=None,w=None):
-                  z=np.zeros((n,H));z[:,j]=v
-                  if k is not None:z[:,k]+=w
-                  rows.append(z.ravel()/np.linalg.norm(z))
-              for i in range(H):
-                  if i<=m:
-                      put(i,f);put(i,omega*dd+2*wp*b)
-                  else:put(i,b)
-                  put(i,be)
-                  # A(0,q)=a0+a2 cos2q and B(0,q)=-a2 sin2q at the material disk center.
-                  if i not in (0,1,m+1):put(i,fe)
-              put(1,fe,m+1,fe)
-              return np.array(rows)
-          def fit(j,ref,x,q,n,m):
-              A,Ar,R=mats(j,ref,x,q,m);A=A.astype('f');Ar=Ar.astype('f')
-              B,Br,_=spl(x,n);D=constraints(n,m);L,S,ridge=M.assemble(A,Ar,B,Br)
-              sc=S.ravel();cc=cho_solve_banded((L,True),(S*M.adjoint(-R,A,Ar,B,Br)).ravel(),check_finite=False)*sc
-              IV=cho_solve_banded((L,True),sc[:,None]*D.T,check_finite=False)*sc[:,None]
-              K=D@IV;sd=1/np.sqrt(np.maximum(np.diag(K),1e-18));K=sd[:,None]*K*sd[None]
-              c=cc-IV@(sd*lstsq((K+K.T)/2,sd*(D@cc),cond=1e-13,lapack_driver='gelsy')[0])
-              # Orthogonalize the residual decimal boundary mismatch also at nearly degenerate poles.
-              c-=D.T@lstsq(D@D.T,D@c,lapack_driver='gelsy')[0]
-              y=c.reshape(S.shape);E=R+M.apply(y,A,Ar,B,Br)
-              return y*1e-9,dict(ridge=float(ridge),max_coef=float(abs(y).max()),constraint_ppb=float(abs(D@y.ravel()).max()),
-                  training_tf_ppb=float(np.max(np.hypot(E[:,:,0],E[:,:,1]))/np.sqrt(2)))
-          def chart(x,q,co,n,m):
-              B,Br,_=spl(x,n);b,H,Hq=modes(q,m);z=[]
-              for tp in (0,1):
-                  ix=(b==tp);C=co[:,ix]
-                  z.append(((B@C)@H[:,ix].T,(Br@C)@H[:,ix].T,(B@C)@Hq[:,ix].T))
-              (a,ax,aq),(b,bx,bq)=z;xx,qq=np.meshgrid(x,q,indexing='ij')
-              r,rx,rxx=[a[:,None] for a in M.meridian_radius(x)];w=r/rx;wp=1-r*rxx/rx**2
-              # Use a genuine smooth Cartesian material map at the pole. At the waist use
-              # the signed normal meridian, which has the native C2 reflection parity.
-              mag=np.hypot(1+a,b);delta=(2*a+a*a+b*b)/(mag+1)
-              rxp=r*delta/rx;rxp-=rxx*rxp**2/(2*rx)
-              xr=xx+rxp;vr=M.meridian_radius(xr)[1];ux=((1+a)*ax+b*bx)/mag;uq=((1+a)*aq+b*bq)/mag
-              xxp=(rx*mag+r*ux)/vr;xqp=r*uq/vr
-              phi=np.arctan2(b,1+a);px=((1+a)*bx-b*ax)/mag**2;pq=1+((1+a)*bq-b*aq)/mag**2
-              z=np.clip((xx-M.S.X+.25)/.5,0,1);f=z**3*(10-15*z+6*z*z);df=60*z*z*(1-z)**2
-              dx=w*a;dx1=1+wp*a+w*ax;dxq=w*aq
-              Xm=xx+dx+f*(rxp-dx);Qm=qq+b+f*(phi-b)
-              return Xm,Qm,dx1+f*(xxp-dx1)+df*(rxp-dx),dxq+f*(xqp-dxq),bx+f*(px-bx)+df*(phi-b),1+bq+f*(pq-1-bq)
-          def native_at(F,anch,pcs,x,q):
-              # Evaluate real new tangents at the moved labels in small batches.
-              shape=x.shape;x=x.ravel();q=q.ravel();out=[]
-              for start in range(0,len(x),440):
-                  xx=x[start:start+440];qq=q[start:start+440];raw=F(xx,qq)[:,:3].copy()
-                  if pcs is None:out.append(raw);continue
-                  C,n,m=pcs;waist=anch.coeff;aff=anch.aff
-                  f,fx,_=M.cutoff(M.END-xx,.35);p=raw[:,0].copy()
-                  raw*=1+f[:,None,None]*aff[None,None];raw[:,1]-=fx[:,None]*p*aff[None]
-                  ks=np.arange(len(waist));em=np.exp(1j*qq[:,None]*ks)
-                  vv=[np.einsum('ik,kjh->ijh',em,waist*(1j*ks[:,None,None])**o).real for o in range(2)]
-                  a,b=vv[0][:,0],vv[0][:,1];aq,bq=vv[1][:,0],vv[1][:,1]
-                  z=a+xx[:,None]*b;zq=aq+xx[:,None]*bq;f,fx,_=M.cutoff(xx,.24)
-                  raw[:,0]+=f[:,None]*z;raw[:,1]+=f[:,None]*b+fx[:,None]*z;raw[:,2]+=f[:,None]*zq
-                  B,Br,_=M.basis(xx,n);h,(H,Hq,_)=M.harmonic(qq,m)
-                  for k in range(3):
-                      ix=h==k;P=B@C[ix].T;D=Br@C[ix].T
-                      for L,row,circ in ((0,P,H),(1,D,H),(2,P,Hq)):raw[:,L,k]+=np.sum(row*circ[:,ix],axis=1)
-                  out.append(raw)
-              return np.concatenate(out).reshape(*shape,3,3)
-          def held(initial,ft,anch,pcs,co,n,m,shape=None):
-              x=np.unique(np.r_[M.nodes(331,2,.637,.00018),np.linspace(.00015,.02,29),M.nodes(n,2,.781,.00018)])
-              q=np.pi/2*np.r_[0,(np.arange(225)+.437)/225,1.];out=dict(tf=0.,trace=0.,gram=0.,mu=0.,detmap=1.,shift=0.,worst=None,trace_region={},shear_region={})
-              for i in range(0,len(x),8):
-                  xx=x[i:i+8];r=M.row_grid(initial,xx,q);X,Q,Xx,Xq,Qx,Qq=chart(xx,q,co,n,m)
-                  z=native_at(ft,anch,pcs,X,Q);y=r.copy()
-                  if shape is not None:z=shape_apply_pair(z,X,Q,*shape)
-                  y[:,:,0]=z[:,:,0];y[:,:,1]=Xx[:,:,None]*z[:,:,1]+Qx[:,:,None]*z[:,:,2];y[:,:,2]=Xq[:,:,None]*z[:,:,1]+Qq[:,:,None]*z[:,:,2]
-                  R,p,b,h,*_=metric(y,r);tr=(p+h)/2;tf=np.hypot((p-h)/2,b);err=abs(tr)+tf
-                  if err.max()>out['gram']:
-                      ii,jj=np.unravel_index(err.argmax(),err.shape);out['gram']=float(err[ii,jj]);out['worst']=[float(xx[ii]),float(q[jj])]
-                  out['tf']=max(out['tf'],float(tf.max()));out['trace']=max(out['trace'],float(abs(tr).max()))
-                  out['mu']=max(out['mu'],float((tf/(1+tr+np.sqrt((1+tr)**2-tf**2))).max()))
-                  out['detmap']=min(out['detmap'],float((Xx*Qq-Xq*Qx).min()));out['shift']=max(out['shift'],float(max(abs(X-xx[:,None]).max(),abs(Q-q[None]).max())))
-                  for name,mask in [('waist',xx<=.05),('body',(xx>.05)&(xx<M.S.X)),('polar',xx>=M.S.X)]:
-                      if mask.any():
-                          out['trace_region'][name]=max(out['trace_region'].get(name,0.),float(abs(tr[mask]).max()))
-                          out['shear_region'][name]=max(out['shear_region'].get(name,0.),float(tf[mask].max()))
-              return out
-          def baseline_main():
-              root=Path(os.environ['RUNNER_TEMP']);part=int(os.environ['SECTION']);k=part%4;kind=part//4
-              z=np.load(root/'minstate'/('minimax-whole-%d-3.npz'%k));t=float(z['time'])
-              L,curve,_,_=M.V.geometry();f0=M.FullSurface(L,curve,0.);ft=M.FullSurface(L,curve,t);anc=M.Anchored(f0,ft,M.affine(L,curve,t))
-              pcs=(z['c'],int(z['n']),int(z['m'])) if kind else None
-              book=[]
-              for lev,(n,m) in enumerate(((47,13),(85,22),(139,32),(205,44))):
-                  x=M.nodes(n,3,.397,.00031);q=np.linspace(0,np.pi/2,3*m+23)
-                  ref=M.row_grid(f0,x,q);base=M.row_grid(ft,x,q) if not kind else anc.grid(x,q)+M.displacement(x,q,*pcs)
-                  C,info=fit(base,ref,x,q,n,m)
-                  row=dict(phase=t,kind=kind,n=n,m=m,training=info,true=held(f0,ft,anc,pcs,C,n,m))
-                  if not lev:row['unregistered']=held(f0,ft,anc,pcs,np.zeros_like(C),n,m)
-                  book.append(row);np.savez_compressed(root/('marked-conformal-%d-%d.npz'%(part,lev)),c=C,time=t,n=n,m=m,kind=kind)
-                  f=root/('marked-conformal-%d.json'%part);f.write_text(json.dumps(book,separators=(',',':'))+'\n')
-                  print('MARKED_CONFORMAL',json.dumps(row),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          
-          from scipy.linalg import null_space
-          from scipy.optimize import linprog
-          W=np.array([1.,1.,.12])
-          def shspace(n,m):
-              H=m+1;rows=[]
-              _,b,_=[y[0] for y in spl([0.],n)];f,e,dd=[y[0] for y in spl([M.END],n)]
-              def append(k,v):
-                  z=np.zeros((n,H));z[:,k]=v;rows.append(z.ravel()/np.linalg.norm(z))
-              for k in range(H):
-                  append(k,b);append(k,e)
-                  if k:append(k,f)
-                  if k>=2:append(k,dd)
-              return null_space(np.asarray(rows),rcond=1e-13)
-          def shraw(x,q,n,m):
-              B,Br,Brr=spl(x,n);h=2*np.arange(m+1);e=q[:,None]*h
-              return B,Br,Brr,np.cos(e),-np.sin(e)*h,-np.cos(e)*h**2
-          def shphys(x,q,C,n,m):
-              B,Br,Brr,H,Hq,Hqq=shraw(x,q,n,m)
-              return [b@C@c.T for b,c in [(B,H),(Br,H),(B,Hq),(Brr,H),(Br,Hq),(B,Hqq)]]
-          def shape_apply_pair(z,x,q,C,n,m):
-              sh=x.shape;x=x.ravel();q=q.ravel();Z=z.reshape(-1,3,3).copy()
-              for j in range(0,len(x),512):
-                  B,Br,_,H,Hq,_=shraw(x[j:j+512],q[j:j+512],n,m)
-                  A=B@C
-                  v=np.sum(A*H,axis=1);vx=np.sum((Br@C)*H,axis=1);vq=np.sum(A*Hq,axis=1)
-                  e=np.exp(v[:,None]*W[None]);a=Z[j:j+len(v)];P=a[:,0].copy()
-                  a[:,1]+=W*P*vx[:,None];a[:,2]+=W*P*vq[:,None];a*=e[:,None]
-              return Z.reshape(*sh,3,3)
-          def curvature(j,ref,x,q,S,n,m):
-              v,a,b,c,d,e=[z[:,:,None] for z in shphys(x,q,S,n,m)];shape=np.exp(v*W)
-              P,U,V,A,B,C=np.moveaxis(j,2,0)
-              Z=np.stack((P,U+W*P*a,V+W*P*b,A+W*(2*U*a+P*c)+W*W*P*a*a,
-                  B+W*(U*b+V*a+P*d)+W*W*P*a*b,C+W*(2*V*b+P*e)+W*W*P*b*b),axis=2)*shape[:,:,None]
-              return M.stats(Z,ref)['curvature'],float(np.linalg.norm(Z[:,:,0]-P,axis=-1).max())
-          def physical(j,ref,x,q,n,m,columns):
-              B,Br,_,H,Hq,_=shraw(x,q,n,m);R,p,b0,h,c,d,v=metric(j,ref)
-              _,_,_,_,U,T,*_=M.gram(j,ref)
-              Z=j[:,:,0]*W;Zx=j[:,:,1]*W;Zq=j[:,:,2]*W
-              C=columns.reshape(n,m+1,-1)
-              def field(B,H):return np.einsum('xh,hkr,qk->xqr',B,C,H,optimize=True)
-              f,fx,fq=field(B,H),field(Br,H),field(B,Hq)
-              def cov(w):
-                  qu=(M.dot(w,Z)[:,:,None]*fq+M.dot(w,Zq)[:,:,None]*f)/v[:,:,None]
-                  xv=(M.dot(w,Z)[:,:,None]*fx+M.dot(w,Zx)[:,:,None]*f-c[:,:,None]*v[:,:,None]*qu)/d[:,:,None]
-                  return qu,xv
-              uu,ua=cov(U);au,aa=cov(T)
-              return np.stack((np.sqrt(2)*(uu-aa),np.sqrt(2)*(au+ua),np.sqrt(2)*(uu+aa)),axis=2)
-          def solve_shape(j,ref,x,q,n,m,ns,ms):
-              A,Ar,R=mats(j,ref,x,q,m,full=True);A=A.astype('f');Ar=Ar.astype('f');B,Br,_=spl(x,n)
-              D=constraints(n,m);L,sc,ridge=M.assemble(A[:,:,:2],Ar[:,:,:2],B,Br)
-              sc=sc.ravel();K=cho_solve_banded((L,True),sc[:,None]*D.T,check_finite=False)*sc[:,None]
-              G=D@K;sd=1/np.sqrt(np.maximum(np.diag(G),1e-24));G=sd[:,None]*G*sd[None]
-              H0=np.linalg.pinv((G+G.T)/2,rcond=1e-13);G0=np.linalg.pinv(D@D.T,rcond=1e-13)
-              def solve(v):
-                  out=[]
-                  for ii in range(v.shape[-1]):
-                      g=M.adjoint(-v[:,:,:2,ii],A[:,:,:2],Ar[:,:,:2],B,Br).ravel()
-                      z=cho_solve_banded((L,True),g*sc,check_finite=False)*sc
-                      z-=K@(sd*(H0@(sd*(D@z))));z-=D.T@(G0@(D@z))
-                      out.append(z.reshape(B.shape[1],A.shape[-1]))
-                  C=np.array(out);v=v.copy()
-                  for ii,z in enumerate(C):v[:,:,:,ii]+=M.apply(z,A,Ar,B,Br)
-                  return C,v
-              C0,R=solve(R[:,:,:,None]);C0,R=C0[0],R[:,:,:,0];sp=shspace(ns,ms);N=sp.shape[1]
-              E=np.empty((*R.shape,N),np.float32);CC=np.empty((N,*C0.shape))
-              for start in range(0,N,8):
-                  columns=sp[:,start:start+8]
-                  c1,v1=solve(physical(j,ref,x,q,ns,ms,columns))
-                  E[:,:,:,start:start+len(c1)]=v1;CC[start:start+len(c1)]=c1
-              V=E.reshape(-1,3,N);y=R.reshape(-1,3)
-              # R and V are (sqrt2 diagonal difference, sqrt2 shear,sqrt2 trace).
-              # Each selected spectral supporting row is an actual real unit material direction.
-              rng=np.random.default_rng(4218)
-              def values(c):
-                  q=y+np.einsum('nij,j->ni',V,c,optimize=True)
-                  val=(abs(q[:,2])+np.hypot(q[:,0],q[:,1]))/np.sqrt(2)
-                  return q,val
-              c=np.zeros(N);q0,val=values(c);hold=[c.copy()]
-              chosen=set();G=[];H=[];hist=[]
-              for it in range(14):
-                  qv,val=values(c);ix=np.argsort(-val)[:max(85,4*N)]
-                  if not it:ix=np.r_[ix,rng.choice(len(y),min(len(y),4*N),replace=False)]
-                  for p in ix:
-                      qh=qv[p];h=np.hypot(qh[0],qh[1]);dx,dy=(qh[0]/h,qh[1]/h) if h else (1.,0.)
-                      k=(int(p),int(np.sign(qh[2])),round(dx,4),round(dy,4))
-                      if k in chosen:continue
-                      chosen.add(k);g=np.array([dx,dy,1. if qh[2]>=0 else -1.])/np.sqrt(2)
-                      G.append(g@V[p]);H.append(-g@y[p])
-                  A0=np.column_stack((np.asarray(G),-np.ones(len(G))))
-                  fit=linprog(np.r_[np.zeros(N),1.],A_ub=A0,b_ub=H,bounds=[(-650.,650.)]*N+[(0.,None)],method='highs')
-                  if not fit.success:break
-                  trial=fit.x[:-1];h=None
-                  for a in (1.,.5,.25,.125,.0625):
-                      tc=c+a*(trial-c);_,vv=values(tc);score=float(vv.max())
-                      if h is None or score<h[0]:h=(score,tc)
-                  hist.append([float(val.max()),float(fit.x[-1]),h[0],len(G)])
-                  hold.extend((trial.copy(),h[1].copy()));c=h[1]
-              best=min(hold,key=lambda v:values(v)[1].max());T=C0+np.tensordot(best,CC,axes=(0,0))
-              return T*1e-9,(sp@best).reshape(ns,ms+1)*1e-9,dict(ridge=float(ridge),effective=N,
-                  baseline=float(values(np.zeros(N))[1].max()),trial=float(values(best)[1].max()),iterations=hist,
-                  shape_coef_ppb=float(abs(sp@best).max()),tangent_coef_ppb=float(abs(T).max()))
-          def shape_main():
-              root=Path(os.environ['RUNNER_TEMP']);part=int(os.environ['SECTION']);k=part%4;kind=part//4
-              z=np.load(root/'minstate'/('minimax-whole-%d-3.npz'%k));t=float(z['time'])
-              L,curve,_,_=M.V.geometry();f0=M.FullSurface(L,curve,0.);ft=M.FullSurface(L,curve,t);anc=M.Anchored(f0,ft,M.affine(L,curve,t))
-              pcs=(z['c'],int(z['n']),int(z['m'])) if kind else None
-              def source(x,q):return M.row_grid(ft,x,q) if pcs is None else anc.grid(x,q)+M.displacement(x,q,*pcs)
-              book=[]
-              for lev,(n,m,ns,ms) in enumerate(((59,15,14,5),(91,22,21,7),(123,29,29,10))):
-                  x=M.nodes(n,3,.427,.00031);q=np.linspace(0,np.pi/2,3*m+23)
-                  ref=M.row_grid(f0,x,q);j=source(x,q)
-                  C,S,info=solve_shape(j,ref,x,q,n,m,ns,ms)
-                  read=held(f0,ft,anc,pcs,C,n,m,(S,ns,ms));xg=M.nodes(317,2,.621,.00016);qg=np.pi/2*np.r_[0,(np.arange(189)+.413)/189,1.]
-                  cur=0.;pos=0.
-                  for i in range(0,len(xg),18):
-                      xh=xg[i:i+18];c0,p0=curvature(source(xh,qg),M.row_grid(f0,xh,qg),xh,qg,S,ns,ms);cur=max(cur,c0);pos=max(pos,p0)
-                  row=dict(t=t,base=kind,level=lev,n=n,m=m,ns=ns,ms=ms,fit=info,held=read,
-                      physical_curvature=cur,physical_position=pos)
-                  book.append(row);np.savez_compressed(root/('conformal-shape-%d-%d.npz'%(part,lev)),shape=S,chart=C,n=n,m=m,ns=ns,ms=ms,t=t,kind=kind)
-                  name=root/('conformal-shape-%d.json'%part);name.write_text(json.dumps(book,separators=(',',':'))+'\n')
-                  print('CONFORMAL_SHAPE',json.dumps(row),hashlib.sha256(name.read_bytes()).hexdigest(),flush=True)
-          shape_main()
-          CONFORMAL
-          python -m py_compile conformal_shape.py
-          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u conformal_shape.py
+          REPO='Rogerhu12/math-research-public';endpoint='https://api.github.com/repos/'+REPO+'/actions/'
+          runs=[
+          ('ring','58abb9f2a7b76673ca3a99c2ce9b8b013366057d'),('jac','b945f3b30ba8970cfe65434319726637acb6bbd9'),('moving','e5696069dd27e3231571502dd53f59759f8469c9'),
+          ('cubic','18b393379ce66b0a1048c1bf89ed87cd0605ab19'),('native','57432137826cd79c06b682c2a52e7a48ff9c3fa2'),
+          ('waist2jet','2f2f70b7ce400cd9203ec5704b74e1203a447b1b'),('steering','8fff89a282058a683a1f89b4b8793dcb23ae71e6'),('developed','9bbf682dc822099b3086718a1d313326d9331345'),
+          ('clock','71b83f99918bf000f7a377458b8d9b4c4bb33123'),('critical','191745c716ac2ec881d8e96e6aeece92c1694fe3'),('reprice','d3d193911798703cd1023c5060f933002257ed54'),
+          ('signed','f62dc43bf475fa5bdce2cae3e441822780175eb3'),('quadratic','6ba095b825bb1de444ec231168b42169ccfe7794'),('localjac','7b2309b2ba2ccc7e3533e472c1ce1bc121b6d505')]
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,*args,**kw):
+                  dest=super().redirect_request(req,*args,**kw)
+                  if dest and urllib.parse.urlsplit(dest.full_url).netloc!=urllib.parse.urlsplit(req.full_url).netloc:
+                      dest.remove_header('Authorization')
+                  return dest
+          opener=urllib.request.build_opener(Redirect())
+          def data(url):
+              req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],'Accept':'application/vnd.github+json'})
+              with opener.open(req,timeout=90) as f:return f.read()
+          def jf(url):return json.loads(data(endpoint+url))
+          def compact(k,v):
+              if k=='ring':
+                  return dict(count=len(v),derivative_max=[max(a['derivative_upper'][i] for a in v) for i in range(3)],
+                           vector_max=[max(a['vector_upper'][i] for a in v) for i in range(3)],first=v[0]['derivative_upper'])
+              if k=='jac':
+                  rows=v[-1]['rows'];return {a:[min(z[a] for z in rows),max(z[a] for z in rows)] for a in ['b','h','I','radius_factor','index_after']}
+              if k in ('native','signed'):return v
+              if k=='reprice':
+                  allrows=v['rows'];old=[x for x in allrows if x['old_contact']]
+                  return dict(t=v['t'],old_max=[max(r['prices'][i]['price_ppb'][0] for r in old) for i in range(5)],
+                      actual_max=[max((r['prices'][i]['price_ppb'][0],r['x'],r['q']) for r in allrows) for i in range(5)])
+              if k in ('moving','waist2jet','developed'):
+                  if not isinstance(v,list):return list(v)
+                  return [[a.get('time'),a.get('level'),a.get('physical',{}).get('1.0',{}).get('gram'),
+                      a.get('physical',{}).get('1.0',{}).get('peak'),a.get('physical',{}).get('1.0',{}).get('curvature')] for a in v]
+              if k in ('cubic','localjac'):
+                  return [[a.get('time'),a.get('physical_width'),a.get('grid'),a.get('gram'),a.get('bands'),a.get('ambient_reach_before_cubic'),a.get('image_curvature')] for a in v]
+              if k=='critical':
+                  return [a for a in v if a['v'][0]<=0<=a['v'][1]]
+              if k=='quadratic':return [[a['t'],a['level'],a['search']['strain_over_gradient'],a['held']['1.0']] for a in v]
+              if isinstance(v,dict):return {a:b for a,b in v.items() if not isinstance(b,(dict,list))}|{'keys':list(v)}
+              if isinstance(v,list):return {'n':len(v),'first':str(v[0])[:380],'last':str(v[-1])[:380]} if v else []
+          def main():
+              out=[]
+              for name,sha in runs:
+                  z=jf('runs?head_sha='+sha+'&event=push&per_page=3')['workflow_runs']
+                  if not z:continue
+                  r=z[0];rid=r['id'];art=jf('runs/%s/artifacts?per_page=100'%rid)['artifacts']
+                  row=dict(name=name,sha=sha,run=rid,status=r['status'],conclusion=r['conclusion'],artifacts=[])
+                  for a in art:
+                      b=dict(id=a['id'],name=a['name'],zip_sha256=a.get('digest'),bytes=a['size_in_bytes'],files=[])
+                      if a['expired'] or b['bytes']>160_000_000:
+                          row['artifacts'].append(b);continue
+                      raw=data(a['archive_download_url']);digest=hashlib.sha256(raw).hexdigest()
+                      if b['zip_sha256']:assert b['zip_sha256']=='sha256:'+digest
+                      b['zip_sha256']=digest
+                      with zipfile.ZipFile(io.BytesIO(raw)) as Z:
+                          for f in Z.namelist():
+                              if not f.endswith('.json'):continue
+                              h=Z.read(f);fr=dict(name=f,sha256=hashlib.sha256(h).hexdigest())
+                              try:fr['result']=compact(name,json.loads(h))
+                              except (ValueError,KeyError,TypeError,IndexError) as e:fr['shape']=str(e)
+                              b['files'].append(fr)
+                      row['artifacts'].append(b)
+                  out.append(row);print('PUBLIC_PHYSICAL_REPORT',name,rid,r['status'],r['conclusion'],len(art),flush=True)
+                  if name in ('native','signed','reprice','steering','waist2jet','developed','critical'):
+                      for b in row['artifacts']:
+                          for f in b['files']:print('SMALL_RESULT',name,b['name'],json.dumps(f.get('result'))[:2100],flush=True)
+              outp=Path('public-physical-report.json');outp.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('PUBLIC_REPORT_SHA256',hashlib.sha256(outp.read_bytes()).hexdigest(),flush=True)
+          main()
+          COLLECT
+          python -u collect.py
       - uses: actions/upload-artifact@v4
-        if: always()
         with:
-          name: physical-conformal-shape-${{ matrix.section }}
-          path: |
-            ${{ runner.temp }}/conformal-shape-*.npz
-            ${{ runner.temp }}/conformal-shape-*.json
-            ${{ runner.temp }}/data/conformal_shape.py
+          name: public-physical-report
+          path: ${{ runner.temp }}/public-physical-report.json
           retention-days: 30
