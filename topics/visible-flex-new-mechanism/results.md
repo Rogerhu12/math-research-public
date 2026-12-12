@@ -473,3 +473,5 @@
 - R940 已证明 [同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
 
 - R940 [两侧滚球心的梯度延拓与闭补的多足方差门](results/R940-the-two-signed-center-sets-have-an-optimal-gradient-extension-and-their-second-moments-constrain-every-closed-tube.md)给不同重心的两组原足新增必要约束，原螺带同法弦迫闭补初径至少8。
+
+- [Changed screw meridian and inward-ball hull](results/R940-a-changed-screw-meridian-fits-its-initial-inward-rolling-balls-below-the-closed-diameter-budget.md) — Real new strip, common metric exact throughout, inward hull diameter <9.111183 at r=.92 and endpoint SO(3)/reversed discrepancies >2.86771522/2.92508282. All-time closed filling remains open.
