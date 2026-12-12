@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-deleting-a-moving-product-of-small-conductor-primes-at-a-single-principal-label**](results/R2119-deleting-a-moving-product-of-small-conductor-primes-at-a-single-principal-label.md) 已证明。非整 j、固定二处分歧域和 p≡3 模四，在阶 ≥p^ε 的单一主系列标号上，可任选乘积 Q≤p^{ε/(10⁵h_K)} 的奇二次导子因子先行排除。其余因子仍须使 ≫K p/Q⁵ 条线失效，双有限和条件下其中至多一条模二可约。特别可排除三，或任意固定有限集合。
+
+仍需在实际奇深真极点上排除不可约系统同时失效，并处理没有双有限和标号的惰性层。 借助二元和的自相关及移位素数筛构造可检测的高阶标号，强制三处之外的极端奇异真极点。
+
 [**R2119-linear-irreducible-singular-support-on-a-single-odd-principal-type-at-a-true-pole**](results/R2119-linear-irreducible-singular-support-on-a-single-odd-principal-type-at-a-true-pole.md) 已证明。非整 j、固定二处分歧域、p≡3 模四，实际奇二次导子在任一满足双有限和条件且阶 ≥p^ε 的单个主系列标号上必须击中 ≫K p 条模二不可约特征线。无需 q 模 p 的小阶例外，允许所有 q≡±1 模 p。一般标号的失效维数也有同一下界，含可约部分。
 
 结论仍需找到适合的单个标号，并排除实际真极点全部落在不可约系统的小密度集合中。非整性在此处用于消去共同好系统。 对二元和的乘法自相关取二及五的平移差，构造能保证该标号的素数层，并估计实际奇二次导子必须命中的不可约小集合。
