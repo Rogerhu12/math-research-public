@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2785（The unique possible rational Sha line with a subquadratic p-torsion block and its exact projective field）**。对 $E_{225}$ 的原通常非零 $p$ 类，若在 $K$ 上次数小于 $p^2$ 的点轨道含大小被 $p$ 整除的模挠块，则必为分裂 $p$、度 $p(p-1)$、块域恰为射影除域。此事当且仅当原类在指定维数至多一的子空间中，由逆扭秩一角点线定出，反向可在原有理域实现同一次数。[完整证明](results/R2785-the-unique-possible-rational-sha-line-with-a-subquadratic-p-torsion-block-and-its-exact-projective-field.md)。
+
 - **R2784（A fixed scalar and one translate identify the bounded cubic Brandt table with the two actual Heegner traces on every prime-order orbit）**。固定标量和一个平移将有界三次 Brandt 表与每一合格素数阶角轨道的两个真 Heegner 迹精确联系，另一端用固定整数参考表。[完整证明](results/R2784-a-fixed-scalar-and-one-translate-identify-the-bounded-cubic-brandt-table-with-the-two-actual-heegner-traces-on-every-prime-order-orbit.md)。
 
 - **R2783（One fixed prime reference and simultaneous lossless good-prime recovery at every large divisor of a tame row）**。固定一枚参考强素数，在筛净旧迹因子的各行上，同一新好素数的真单点去因子乘积除以固定参考，恰读回自身项乘一个单位，覆盖 $q-1$ 的全部大素幂，容许同时指定任意有限组行。[完整证明](results/R2783-one-fixed-prime-reference-and-simultaneous-lossless-good-prime-recovery-at-every-large-divisor-of-a-tame-row.md)。
