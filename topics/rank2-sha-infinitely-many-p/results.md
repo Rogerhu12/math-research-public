@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2333（A birational hyperelliptic pencil with exact visible kernel and no index drop for any higher root）**。秩一极部加一个固定数域给 $n-1$ 参数超椭圆族，总函数域正是 Abel 泛纤维的分裂函数域。常数 WC 的奇主核恰为指定循环子群。高一层根剩周期 $p$ 而指标仍为 $pn$。同时对通常群整层取积，每个新增槽均有这个精确周期指标差。[完整证明](results/R2333-a-birational-hyperelliptic-pencil-with-exact-visible-kernel-and-no-index-drop-for-any-higher-root.md)。
+
 - **R2332（One genus-one cover identifies independent usual classes with all everywhere locally zero Brauer constants）**。通常群中自由 $d$ 槽可用一条周期和指标均 $n$ 的属一 $n$-cover 忠实辨认成全部处处局部为零的常数 Brauer 类，恰有 $d+1$ 个移动处局部不解，达下界。要检测 $d$ 个独立模 $p$ 类必有至少 $d+1$ 个全周期处。[完整证明](results/R2332-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md)。
 
 - **R2331（Finite-order split-prime phases and logarithmic moment bounds for the original theta energy）**。原能量固定射线 Hecke 角色和全部有限处相位范数。每个固定主权及有限赋值进度，$0<s<1$ 分数矩上界 $(\log X)^{-s(1-s)/2}$，有理 $q>1$ 矩下界 $(\log X)^{q(q-1)/2}$。[完整证明](results/R2331-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md)。
