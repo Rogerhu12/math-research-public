@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2571（Polynomial excess over half the residual orbit for pure prime-degree traces of the original CM points）**。充分大 $q\equiv-1\bmod120$、$p\mid q+1$、$p\ge q^{2/3+\epsilon}$，原旧双槽纯 $C_p$ 整迹 $T$ 非挠。在 $K^{ab}$ 饱和点群模 $p$ 轨道长 $L$ 有 $2L-p\gg\min(\sqrt p,p^3/(q^2\log q))$，真张量平方对角迹秩恰 $2L-p$。每个 $X$ 有 $\gg X^{.67}/\log X$ 个不同 $p$ 有多源，真秩 $\gg X^{.01}/\log X$。须使其达到 $p-2$。[完整证明](results/R2571-polynomial-excess-over-half-the-residual-orbit-for-pure-prime-degree-traces-of-the-original-cm-points.md)。
+
 - **R2570（The exact half-order of the ordinary Heegner scalar and the entire usual group at two prescribed point localizations）**。原 Heegner 标量赋值为正负两通常主部的总半长，任一无穷时为无穷。负 $\Sha[p]=0$ 且预选两处正行组成基、一条负行本原时，两处横截的正 Selmer 在每层典范同构于整个通常 $\Sha[p^k]$，负侧为一条自由线。若正 $\Sha[p]$ 非零，含这两处的最小真导数给它一组基。[完整证明](results/R2570-the-exact-half-order-of-the-ordinary-heegner-scalar-and-the-entire-usual-group-at-two-prescribed-point-localizations.md)。
 
 - **R2569（A density-one bound of seventy-seven over one hundred thirty-six for the original residual Selmer dimension）**。对密度一的两型原研究素数 $r$，$\dim_{\mathbf F_r}\mathrm{Sel}_r(E_{225}/\mathbf Q)\le(77/136+o(1))(r-1)$。任取 $32/17<A<2$，几乎每个 $r\asymp R$ 的 $\gg R^{A-1}/\log R$ 枚 $q\asymp R^A$ 两侧真实一侧角首阶均 $\le((4A-3)/8+o(1))(r-1)$。用原有理函数连通核小指数非零、两类互素理想方向至三重的乘积估计及真实自相关整范数。 分裂原维数已有更强 R2376。[完整证明](results/R2569-a-density-one-bound-of-seventy-seven-over-one-hundred-thirty-six-for-the-original-residual-selmer-dimension.md)。
