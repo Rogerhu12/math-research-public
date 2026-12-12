@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2655（Denominator-free positive integer traces of the mixed Robert product recover the original ordinary central derivative）**。真混合 Robert 积 $-J^2c_{\eta,A} c_{\eta^{-1},A_0}/p^{i+1}$ 除正谱差逐层取迹，所得 $D_i\in p^{i-1}\mathbf Z_{\ge0}$，$i\ge2$ 严格正，无外素分母。互逆角 Gauss 积恰 $p^{i+1}$，余因子为 $\beta=\alpha_A\alpha_{A_0}$ 的 $i+1$ 次。正整数数字 $D_i/p^{i-1}$ 在 $z=p/\beta$ 处的级数等于固定单位乘 $U'_p(0)^2$。[完整证明](results/R2655-denominator-free-positive-integer-traces-of-the-mixed-robert-product-recover-the-original-ordinary-central-derivative.md)。
+
 - **R2654（Two exact three-primary groups over real cubic fields of unbounded discriminant and unchanged rank two）**。同一有理秩二 Fermat 曲线，每 $J\ge3$ 有无穷实三次域 $L$ 点群不变，整个通常 $\Sha(E/L)[3^\infty]$ 可分别精确为 $(\mathbf Z/3)^{2J-2}$ 或 $(\mathbf Z/9)^2\oplus(\mathbf Z/3)^{2J-6}$。任意大初等三次塔的全部非平凡研究扭同时消，固定塔各层 $3$ 主部有限，真有理来源子群维数 $J_t-t$。[完整证明](results/R2654-two-exact-three-primary-groups-over-real-cubic-fields-of-unbounded-discriminant-and-unchanged-rank-two.md)。
 
 - **R2653（The exact usual primary growth from the second wild layer and elementary primitive norm kernels）**。充分大 $p\equiv1\bmod360$，自第二野层起实相邻范数核的整个通常主部总为 $(\mathbf Z/p)^{2\lambda_p}$，单槽对偶的旋转块恰为原剩余 Smith 全谱。上层通常群去可除后各长度补零至 $2\lambda_p-c$ 项再逐层加一，$c$ 是稳定 Selmer 余秩。第一原轨消失恰当最大块长至少 $p-1$，不消则增长从第一步起精确。[完整证明](results/R2653-the-exact-usual-primary-growth-from-the-second-wild-layer-and-elementary-primitive-norm-kernels.md)。
