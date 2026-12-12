@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2684（One bounded cubic Brandt table and the exact prime support of a single multiplicative angular residue）**。秩一 $B$ 的有界定四元表与旧三次权在 $A,C$ 同时正则的全部分裂导子整给原 Pfaffian。反演对称后一个整数坐标给每个 $q$ 独立于研究素数的 $M(q)\in\mathbf F_q^\times/\mu_3$，其阶避开 $\#A(\mathbf F_q)\#C(\mathbf F_q)$ 部分的全素支撑恰是成功素数集，除固定有限例外。最优 $q$ 阶指数 $v_p(q-1)-t_p/2$。[完整证明](results/R2684-one-bounded-cubic-brandt-table-and-the-exact-prime-support-of-a-single-multiplicative-angular-residue.md)。
+
 - **R2683（Removing the six fifth-place neighbors and cancelling half the height of the complete angular lift）**。$E_9$ 的惰性五邻点化为单一范五 Möbius 变换，给范一全角平方提升，原 $Z_q^2$ 同法。非分裂赋值全零，分裂 $\ell$ 每层有号差一致 $O(\sqrt q)$，绝对小素预算有主项，高度至多 $\frac12 B_q\log q+O(q)$，$B_q$ 为绝对总权。[完整证明](results/R2683-removing-the-six-fifth-place-neighbors-and-cancelling-half-the-height-of-the-complete-angular-lift.md)。
 
 - **R2682（The entire augmentation kernel is free at each depth and recovers the original finite elementary divisors）**。单一静默 $q$ 的真分次域不借助解析或普通假设，原 $\Sha$ 限制像为 $p^i$ 倍全群，有限指数各增 $i$、可除群原封嵌入。整增广迹核全主群恰 $(\mathbf Z/p^i)^s$，迹即约化，各忠实群即其底 $p$ 扭。$g-1$ 的核为原模 $p^i$ Selmer，Smith 形恢复有限基本因子，$g-g^{-1}$ 反对称整自对偶给相容完美对称配对，$g$ 正交。[完整证明](results/R2682-the-entire-augmentation-kernel-is-free-at-each-depth-and-recovers-the-original-finite-elementary-divisors.md)。
