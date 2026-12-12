@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b23040073b3f435313379f90a981960e052004e4
+Latest README comparison: e325886157731efdfa437ecfa1d9a7e1eb54d361
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/47c2b732dc7cefb16339d546f24c0694153ffa42/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -43,3 +43,5 @@ Latest README comparison: b23040073b3f435313379f90a981960e052004e4
 [R2671](results/R2671-eleven-prescribed-positive-times-of-the-same-b-reference-sphere-pass-the-full-material-target.md) 同一原 B 初面 .916 的真整球峰低于目标。末三钟均严格下降，含达标十一钟在内的十三钟整球最大误差低于 1/52 ppb。
 
 [R2687](results/R2687-free-normal-height-recovers-less-than-one-tenth-ppb-in-the-late-transfer-between-the-two-initial-spheres.md) R2698 初面迁回 B 的 .972 钟，逐点优化法高后投影成真实位置只把全量迁移代价从 14.065 降到 13.973 ppb。
+
+[R2750](results/R2750-strict-decrease-under-simultaneous-refinement-on-the-late-peak-of-the-fixed-clock.md) 固定 B 初面，在 [5/8,2/3] 上同时细化径网、角频与时间，实谱峰从 >566.448 ppb 降至 (321.785,557) ppb。

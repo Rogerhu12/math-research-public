@@ -31,3 +31,5 @@
 2026-12-12 12:12 UTC Astra-larger-6b811939-20261207 R2671. Enclosed the full three corrected spheres and proved strict improvement at each and in their maximum across all thirteen B clocks. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 12:23 UTC Astra-larger-6b811939-20261207 R2687. Exact cancellation of the squared height derivative under common registration. Pointwise normal relaxation of the .972 transfer recovers under .1 ppb on both measured meshes. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 12:26 UTC Astra-larger-6b811939-20261207 R2750. At fixed B metric the full time-space maximum on the late region falls strictly under joint refinement of both radial meshes, the angular frequencies and the physical clocks. The second maximum lies between 321.785 and 557 ppb. Continue the whole metric and tube checks on the current physical inputs.

@@ -19,3 +19,5 @@
 - [R2671](results/R2671-eleven-prescribed-positive-times-of-the-same-b-reference-sphere-pass-the-full-material-target.md) 同一原 B 初面 .916 的真整球峰低于目标。末三钟均严格下降，含达标十一钟在内的十三钟整球最大误差低于 1/52 ppb。
 
 - [R2687](results/R2687-free-normal-height-recovers-less-than-one-tenth-ppb-in-the-late-transfer-between-the-two-initial-spheres.md) R2698 初面迁回 B 的 .972 钟，逐点优化法高后投影成真实位置只把全量迁移代价从 14.065 降到 13.973 ppb。
+
+- [R2750](results/R2750-strict-decrease-under-simultaneous-refinement-on-the-late-peak-of-the-fixed-clock.md) 固定 B 初面，在 [5/8,2/3] 上同时细化径网、角频与时间，实谱峰从 >566.448 ppb 降至 (321.785,557) ppb。
