@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2699（Many large split prime divisors of each genuine angular lift on density-one exterior avoidance subrays）**。由强射线上真实 $89$ 阶锚选定单个非零旧表范数权，改造为 $q=m\ell+nr$ 三素数并排除其他 $\ell$ 壳。任意外部可逆同余的一条正密度强射线子族中几乎每个 $q$ 都有 $\gg q/\log^2 q$ 个不同 $\ell\asymp q$，在 $W_q$ 上一个有向赋值均为固定 $D\ne0$。五线性形式二阶矩给相对密度一。故 $h(W_q)\gg q/\log q$，存在同一序列对每个 $t\nmid D$ 在 $K^\times/K^{\times t}$ 同时独立。仍须原 $q$ 残值非平凡。[完整证明](results/R2699-many-large-split-prime-divisors-of-each-genuine-angular-lift-on-density-one-exterior-avoidance-subrays.md)。
+
 - **R2698（The integral Selmer lift to two fixed semiabelian surfaces and the height of every simultaneously matching rational point）**。固定两条 Poincaré 半阿贝尔曲面所有奇 $m$ 上的整 Selmer 同构通常 $\operatorname{Sel}_m(E)$，逐处环面赋值校正给唯一性。额外可除方向在静默 $q$ 上由真有限域环面类读取，点矩阵可逆处共同匹配点为模 $M$ 均匀余类，最低高度除 $M^2$ 收敛到高度环面离格距离平方分布。几乎所有 $q\le X$ 与 $\log_3X\le M\mid q-1$、$M\le(\log X)^{1/50}$ 的每个匹配点高度 $>M^{2-\epsilon}$。[完整证明](results/R2698-the-integral-selmer-lift-to-two-fixed-semiabelian-surfaces-and-the-height-of-every-simultaneously-matching-rational-point.md)。
 
 - **R2697（Deleting even one fixed orbit makes the split product uniform independently of the complete usual primary）**。固定任意多个有理素方向的反演正负轨，在共同旧射线上各有同一非零权。对任一充分大 $p$ 和任意深度 $h$，取正则标量 $-1$ 的 $q$，各真轨贡献在模 $p^h$ 独立均匀且与完整乘积独立，后者均匀于 $p^{t_p/2}$ 倍子群。去掉任一非空部分后阶素支撑无条件余有限。完整主部由删前删后联合相关精确决定。[完整证明](results/R2697-deleting-even-one-fixed-orbit-makes-the-split-product-uniform-independently-of-the-complete-usual-primary.md)。
