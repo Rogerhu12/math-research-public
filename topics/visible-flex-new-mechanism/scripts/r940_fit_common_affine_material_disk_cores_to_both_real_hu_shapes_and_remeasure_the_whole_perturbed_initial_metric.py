@@ -20,7 +20,11 @@ def restore(c,parent,make):
     allrows=json.loads(next(parent.rglob('physical-hu-shape-with-corrected-lengths-at-matched-cumulative-areas.json')).read_text())
     complete=[x for x in allrows['independent'] if x['sections'] and x['sections'][0]['t']==0. and x['sections'][-1]['t']==1.]
     if not complete:raise ValueError('the true changed physical parent must have both endpoints')
-    row=min(complete,key=lambda x:avg.merit(x['sections']))
+    changed=[x for x in complete if x['gain']>0. and np.any(np.asarray(x['coefficients']))]
+    if not changed:raise ValueError('the fitted parent must include a genuine physical change')
+    # Among the genuinely moved sheets use the resolved quarter step with
+    # the lowest measured focal peak; larger steps approach a singular coframe.
+    row=min(changed,key=lambda x:max(v['focal'] for v in x['sections']))
     centers=allrows['chord_and_signed_world_disks'];co=np.array(row['coefficients'])
     def position(r,nu,density,t):
         z,_=world(r,nu,density,float(t));v=avg.fitted.clock(float(t))@co
