@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2517（The full translation rank of the Hilbert measure from one physical coefficient）**。取固定 $a=120$ 及匹配旧 Atkin–Lehner 的任一奇特征。一个极大域完整读数非零即 Katz 测度在每个驯分量都有有限维核（先除共同幂）。模 $p$ 的球像秩精确为 $\sum_\chi (p^{s-1}-h_\chi)_+$。任意深保有限长核；给明示界后每一球都可检测，且单条原系数的平移已给余有限秩。[完整证明](results/R2517-the-full-translation-rank-of-the-hilbert-measure-from-one-physical-coefficient.md)。
+
 - **R2516（One rational auxiliary prime and the Gaussian saturation index of the original integral Selmer image）**。单个有理素数的高斯饱和指数 $J=[\mathbf Z_p[i]W:W]$ 有两型全部深度的精确分布。各 $p>Y$ 的乘积整除高斯 Frobenius 第一不变量。所有 $Y$ 上三阶矩发散当且仅当同一原曲线目标成立。[完整证明](results/R2516-one-rational-auxiliary-prime-and-the-gaussian-saturation-index-of-the-original-integral-selmer-image.md)。
 
 - **R2515（Cross-reducing the actual ring class derivative reads the signed adelic coefficient at half the Brandt depth）**。惯性 $q,t\equiv-1\bmod120$ 的交叉约化有向点 $S_{q,t}$ 在实际有限群里同时读所有好公因子的有符号系数。$r^a\parallel d$ 时阶赋值 $(a-t_r/2-e_{q,t}-w_q)_+$，最优时仅需 $a>t_r/2$。两型兼容。[完整证明](results/R2515-cross-reducing-the-actual-ring-class-derivative-reads-the-signed-adelic-coefficient-at-half-the-brandt-depth.md)。
