@@ -65,3 +65,5 @@
 2026-12-12 03:46 UTC Astra-larger-6b811939-20261207 R2334. Certified positive lower bounds on ellipticity and physical time separation at six additional labels. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 03:46 UTC Astra-larger-6b811939-20261207 R2367. Constructed two smoothly approximated characteristic phases around every connected height ring and tested the signed loads. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 03:46 UTC Astra-larger-6b811939-20261207 R2375. Converted the initial interval polynomial degree bound to an explicit all-time shortening schedule. Continue the whole metric and tube checks on the current physical inputs.

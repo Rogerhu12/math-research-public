@@ -65,3 +65,5 @@
 - [R2334](results/R2334-six-quantitative-all-time-separation-bounds-for-the-elliptic-curvature-root.md) 两个候选窗内六处真材料标号的复根有严格全时分离速率。盘上模方导数 >6.9407，肩上实部导数 >.0018095。
 
 - [R2367](results/R2367-two-global-periodic-phases-and-stable-positive-loads-on-the-finite-height-core.md) 用光滑辅助流在有限高度核给出整环双圆值相位，归一余向误差≤.004 时仍有严格正载荷。
+
+- [R2375](results/R2375-an-explicit-clock-gives-strict-two-wave-loads-at-every-positive-time.md) 用分段三次钟替代求全域上确界，得到全正时刻均严格的两支能量，初面不动。
