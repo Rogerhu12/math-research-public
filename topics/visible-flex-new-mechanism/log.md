@@ -455,3 +455,5 @@
 - 2026-12-12 09:07:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [84弦以真中球为g](results/R940-eighty-four-whole-chords-sharing-the-actual-middle-sphere-metric-at-1499-ppm.md) 18993797叶全过，初径<2.98774、管≥.29885、1499 ppm，末轴差>.89807877。留作诱导靶和混合靶对照。 私库根更新数学负责人和独立复核条款，改 .github/workflows/actual-dual-partial-pull-continuation.yml 后恢复双仓拉取，B续统筹，C并查五姿核心。另改 .github/workflows/arclength-oval-direct-physical-positions.yml 以测两种整腰一喷改法。
 
 - 2026-12-12 09:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [六层物的真测地扇与有号曲率](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md#a-joint-physical-and-geodesic-change-with-a-frozen-initial-target)，8个真实物步后初形不动，最坏独网两端对数由3.83308/2.95760降至3.21777/2.84846。四层初球.713全管的全局论证已由C独立核对。
+
+- 2026-12-12 09:12:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿局部联改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#applying-physical-cubic-corrections-to-all-seventeen-closed-spheres) 独谱640→343→256 ppm、焦1.0057→.99366，腰标.896733。需全材、固定靶和十六隙。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 以接入锁中盘首层及新腰峰惩罚。
