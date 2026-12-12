@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-exact-universal-norms-on-the-point-and-cyclic-subgroup-towers**](results/R2119-exact-universal-norms-on-the-point-and-cyclic-subgroup-towers.md) 已证明。整 j、至多二次扭好超奇异时，判别式除以坐标差六次幂给出所有单点层的相容范数。取横坐标域后再沿生成元取范数，循环子群域唯一 p 理想的六次幂有逐层范数相容的显式生成元。相邻循环扩张的真单位范数指数等于普通类群投降核的阶。
+
+这把主化限制转到普通单位范数格，却未证明实际域中的范数格不可能取所需指数。联合局部配对需要排除逐层自动成立。 在同一分点塔上检验所有横向平移的相容局部符号，核查椭圆单位 K₂ 特化。
+
 [**R2119-disjoint-hecke-support-of-the-shallow-symbol-and-the-supersingular-module**](results/R2119-disjoint-hecke-support-of-the-shallow-symbol-and-the-supersingular-module.md) 已证明。零数字模符号经良素数扭曲后的全部 Hecke 特征系与超奇异 Brandt 模不相交，即使略去任意有限多个素数。Brandt 的共同 Eisenstein 特征空间恰为常数。因此若经每个辅助差算子后的符号映射均与 Hecke 作用相容，则原映射恒零。
 
 这条不相交性已证明，应用到实际符号尚须证明两种 Hecke 作用确实相容，尤其要保证在独立 p 标架处可特化。 从椭圆曲线上的 K₂ 余循环验证全部特化、归一化与 Hecke 算子的交换关系。
