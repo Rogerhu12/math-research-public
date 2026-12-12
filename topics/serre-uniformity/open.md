@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-almost-quadratic-hecke-rank-at-every-true-pole-by-diamond-descent**](results/R2119-almost-quadratic-hecke-rank-at-every-true-pole-by-diamond-descent.md) 已证明。对每个充分大 p，实际点在任一真极点的有理自由 Hecke 轨道秩至少为常数乘 pφ(e)/2^{ω(e)}=p^{2−o(1)}，e=(p−1)/2。各偶主系列阶 d 的每型有 ≫d/2^{ω(d)} 个系统。牛顿恒等式找短单位频率，Fricke 乘积把不同精度的主部降到素级双尖点。
+
+原点非整时轨道规模已达 p^{2−o(1)}，但该下界仍与每个因子秩一相容。需要额外算术条件迫使某个秩一因子中出现两个独立方向。 比较带二次特征的同一组秩一因子，利用已确定的整格检验真极点和非极点上的约化。
+
 [**R2119-a-kummer-sieve-in-both-pole-classes-at-every-cyclotomic-depth**](results/R2119-a-kummer-sieve-in-both-pole-classes-at-every-cyclotomic-depth.md) 已证明。p≡1 mod8 时在 r≡±1 mod pⁿ 两个方向、任意 n、任意固定在 p 处不分歧的辅助分裂条件下，都有正密度素数不可能是真极点。给定模 2ᵏ 惯性共轭类后，逃过固定 CM 迹 Kummer 检验的相对密度至多 2^{−d(k−O(1))}，d 分别为 2D、2D−e。
 
 这个限制集中于指定的有限 Galois 条件，尚不能迫使每一个分母都含被筛掉的素数。整 j 还需另一路线。 利用惯性余不变量和整 Hecke 格直接找低层 Kummer 冲突，并在真极点上改进主系列各阶下界。
