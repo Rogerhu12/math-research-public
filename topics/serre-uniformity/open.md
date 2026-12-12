@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-odd-class-cm-points-approximate-every-good-supersingular-lift**](results/R2119-odd-class-cm-points-approximate-every-good-supersingular-lift.md) 已证明。每个 Z_p 上的良好超奇异提升，在任意 p 进精度都由无穷多不同域的奇类数 CM 提升逼近，所取奇异模数在 Q_p 中。模二 Frobenius 非标量时判别式为 −q，标量时为 −4q，q 素且 p 惰性。由 Lubin–Tate、反交换格和同源唯一固定点给出。
+
+逼近的是所选 p 进点，不是整个有理 CM 迹。须确定哪部分全局有理投影信息在取迹后仍保留。 证明任意有理超奇异约化在 Frobenius 商上的逐精度实现，并把实际点的二面体剩余支撑与解析秩一因子联系。
+
 [**R2119-prime-norm-in-any-unit-direction-anticommuting-with-frobenius**](results/R2119-prime-norm-in-any-unit-direction-anticommuting-with-frobenius.md) 已证明。对每条 F_p 上超奇异曲线，反交换 Frobenius 自同态格在任意指定的 p 进单位方向及任意精度内都有无穷多素数范数 q≡3 mod4，且 p 惰性于 Q(√−q)。可在模二同时指定 Frobenius 非标量时自同态为标量、标量时自同态非标量。
 
 格中的同余还需转化为指定良好提升上的 CM 作用到任意精度，且要证明定义在 Q_p 上的提升唯一。 由 [−p] 的 Lubin–Tate 结构选取方向，经 Serre–Tate 与同源固定点把素数范数逼近变成 CM 模不变量逼近。
