@@ -403,3 +403,5 @@
 - 2026-12-12 07:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [截断距标签名的整球投影](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)用有限真锚的距离像恢复一个全局材料微分同胚；三条正则距离的eikonal给相对谱显式上界，当前真实物仍需认证整像及切面角。 三层实物1–3反向全域内距迫共同误>.251838。
 
 - 2026-12-12 07:40:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。
+
+- 2026-12-12 07:42:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同时峰平衡](results/R940-time-balanced-physical-descent-with-countably-many-peak-curves.md) 无下降则有同边缘时刻概率，几乎每时两端条件分布均避一切法曲率非零曲线。否则整时同类真降，余定量与面峰。
