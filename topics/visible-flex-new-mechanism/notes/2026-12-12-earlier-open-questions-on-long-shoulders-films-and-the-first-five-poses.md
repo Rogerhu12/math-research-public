@@ -1,0 +1,56 @@
+# 既往开口记录，512 层长肩、真实转场、双格与五姿
+
+### 真实512层已得数值双核，下一缺口是有限内响应
+
+[R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md](../results/R940-the-actual-regular-cap-matches-both-physical-filter-lines-but-its-fields-remain-large-at-the-cut.md)给出实际十三控根与全部源/参数/工件。不可重复寻同根；j2/j3 cut/帽幅约1/.784，先改变帽形与局域化目标，并实付切弦有限位移门。B精化实际尾入线；帽连续几何、真区间根、全j右逆及有限幅共同g仍须在同一真实输入上完成。
+
+### 新物理长平台替换原短平台
+
+[R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md](../results/R940-a-new-compact-physical-filter-permits-a-genuinely-longer-active-cap-platform.md)记旧25控实际0接受及全候选。新cut1.285/u.8824的紧凑512物理尾已完整参考几何认证；造真实新帽并核完整内场/cut比。此时可以用H2.78/νfloor.45新闭合类，禁止借旧短平台或旧尾的匹配/全二喷证书。
+
+### 真实长帽已得到数值双线根，改真回投与单j2目标
+
+[R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md](../results/R940-the-actual-longer-cap-matches-both-tail-lines-and-exposes-a-feasible-projection-problem.md)保全部826候选及真实末25控。不要重寻该数值根；沿实际保留的两近高提案联合回投真实高度/单j2线，释放额外j3约束。新尾已获真实新入线，旧目标残差不代表同精度真根。有限非线性仍须付逐圈门、完整统一g与同物全时管。
+
+- 根线当前实际后继：旧25控双线帽仅校正真j2中心，计算全512物理有限尾的二阶均值/四模强迫及水平场，显式保留末端无限强迫尚未严封的范围。当前固定外降坡任入线纯j2全相位≤.812370（所需≥1.1175），因此停止同输入的纯线性增益追逐；建设方向是r≈1提前接宽正首头以及实际非线性续接。
+
+
+B — [新早头](../results/R940-a-broad-positive-physical-ridge-releases-the-old-tangent-chord-throat-but-its-height-mode-has-a-large-normal-acceleration.md)从r=1、ν=.714改物，保第九层后真尾。48387080333已证新首喉B_exact>.0144929，f(1)/f(r9)<−6325943，但最后.0003测地段的|f_ss|>500000使纯二次竖场在真厚径规下|q|<5.37e−6。须改变归一场的二喷或实求非线性；同一g整闭帽、全时厚度、同相双宏和固定精化未齐。
+
+- 完整旧有限尾二阶已实际计算，见[结果](../results/R940-the-actual-complete-finite-tail-has-a-large-forced-second-response-to-the-matched-long-cap-mode.md)；其四模/mean巨大，不能仅将q上调。当前建设改为释放径向均值、薄常坡的真圆锥方向rf′/f=1，并继续新宽Φ实体的全部归一后二喷；不重复旧512强迫。
+
+[新自由腰完整二阶](../results/R940-the-new-free-cylindrical-waist-has-a-bounded-complete-second-response-on-two-true-polar-truncations.md)48398233568/J148640476882/art16330688411在真r0=.004/.002两次完整BVP给Vmax .342232、Wmax .904094、mean .518886、v4 .290536，公共8193格四高/径差<1.85e−12。q=.1多项式Gram.007083/κD样本.801085；第三r0=.001,tol2e−11超160k节点如实失败，前两结果保全，不重算。后继为全保留角模有限Darboux与构造径规选择，非把二阶多项式当精确闭族。
+
+[有限Darboux双图与真实精化失败](../results/R940-stable-polar-and-waist-equations-expose-a-resolution-failure-in-the-first-compact-finite-darboux-continuation.md)：48400844026/J148649802170/art16331259713全Jac独验3.63e−16、原PDE1.72e−15通过；N24已连已知零幅核都欠分辨，K5N36 q.15虽内残6.96e−10而独网/遗漏1564/2.54e6，固定β后的K9N64真实失败，未作有限解。
+
+[真正固定β的两次非线性精化](../results/R940-two-actual-frozen-metric-refinements-of-the-selected-compact-polar-material.md)：48402228538/J148654763395/art16334580345在同一β=.09176558865438002上K10N192/K12N224均真收敛，物理Gauss误7.78227e−5→1.81306e−5，极幅约.060000063；未达宏观或闭族。
+
+[实际六径控与精确物理残差](../results/R940-one-actual-radial-control-correction-and-the-exact-physical-residual-scale-of-the-compact-finite-carrier.md)：48410176470/J148683287550/art16337047304保唯一实际径控步，κ样本3.18127→3.07506；绝对条件位移略减，直径仍代理，完整独网Gauss变为5.30533e−5。下一.065原raw merit失败，非不存。精确Gauss换算给各保留方程严格正权；后继只恢复 accepted-amplitude-0/SHA eb09857b，自独立新物理容差3e−12继续，所有旧raw残差及全Gauss门保留。 真正三Gram/全时管/宏观及固定精化还须同一物完成。
+
+[物理权续至.070](../results/R940-physically-weighted-continuation-advances-the-actual-compact-carrier-to-amplitude-070.md)：48413246399/J148694256564/art16338427851从已接受真场推至.065/.070，物理残差恒等式独验<6.7e−15；末β=.08342402093668691，真六控另改一步，独网Gauss .000925870。下一.075虽保留方程收敛却全模.00373488>门而拒。仅从末件2f4a564b接K16/20/24并重建真实XYZ；g随β变化，非等距时间。
+
+[真.070坐标及高阶失败](../results/R940-the-actual-changed-compact-carrier-has-a-measured-Cartesian-error-and-an-unresolved-higher-order-corrector.md)：48415005754/J148700568772/art16339237440实得699×376三Gram峰1.92950e−6；原闭缝仍测出。K16真试态物理残2.41890e−10未过3e−12，K20/24亦失败，全部保存。下步只从K16真末态3aef6bf5换已验腰三导积分基；两处曲率峰竞争需同时入有限选步。
+
+
+### 长肩外帽：续24步的真实末件并追踪网格间焦峰
+
+[完整回执](../notes/2026-12-10-twenty-four-physical-contact-steps-reduce-the-complete-cap-metric-but-an-independent-focal-peak-remains.md)48436409888把新6047883f芯与原14步系数组合真收24步，末5e97f853。工作完整Gram .750632→.404825、密焦2.038647→.981994；独立329211足焦1.276632、独网Gram .4058123，仍未通过。只续该已存末件，将实际漏峰及网格间局部极值作为新物理接触，不重14+24步，也不把工作网通过当全域管。新的113位完整积分校正另已触发cdb39a34，直接从81789f38的原生全局积分系数开始，非重做已失败的局部P转移。
+
+### 2026-12-10 A：双格六步已返，继续真末场
+[新7643 B末场](../notes/2026-12-10-twenty-three-further-physical-steps-control-the-moving-extrema-and-reduce-the-chiral-cap-spectrum.md)旧焦反例三格暂消；只接51d4a966、27552/27713足做固定g价及全域管。此前207和eaa均不得重算，联合支另用其自己的末场与注册链。
+
+- C，第五球114原终腰由68真弦有向排除，已换入双宏仍严格成立的新终腰，待同一初g的整时整帽；[实际物和当前误差](../results/R940-the-attained-fifth-waist-and-the-terminal-marked-waist-give-a-complete-embedded-reference-movie-for-one-fixed-initial-metric.md)。
+
+- [同一固定初度量的两种真实改形](../results/R940-a-registered-radius-eighth-and-a-continuous-parallel-profile-lower-the-metric-error-on-the-same-initially-induced-torus.md)。497时的七个紧支世界场把注册上侧误差 .88754086→.88275157，双材幅>.30000114970/.56819373891D₀，像差>.10656440333。独立的445时全仿射把同网基线 .88754086 降至 .88618030，调和差 .13606184→.13442147、面积对数差增至 .01201806，双材幅>.30043848462/.56851476359D₀。各自全时法管和固定初度量精化仍欠。
+
+- D，第四平行物的[实际短弦](../results/R940-four-material-directions-can-obstruct-every-parallel-scale-and-twenty-two-can-obstruct-all-affine-Gauss-deformations-of-one-world.md)对任独立仿射-法向图给严格共同误差下限 .06378362431。现从[实收三正坐标物](../results/R940-independent-increasing-world-coordinates-give-an-exact-linear-full-metric-and-convex-two-sided-normal-bounds-on-a-closed-torus.md)改变初形、各时世界和两基本形；有限的几何、谱及[双向内球选择](../results/R940-real-chords-of-each-torus-section-give-several-hull-preserving-world-directions-and-a-genuinely-variable-induced-initial-metric.md)仍须在同一成员通过整域精化。
+
+- D，[新真实物材混合步](../results/R940-a-saved-world-and-material-direction-lowers-both-extreme-registered-strains-on-the-ninth-torus.md)的两实际峰都在最初 $.00426$ 时间内，在同一冻结g上再降到 .32240836。前一物的第0与315相给任保标注册共同误差>.05100183924，需实改这些相的形状。独立的[紧支共轭极小盘](../results/R940-a-compact-material-pullback-of-an-associated-minimal-disk-changes-the-closed-world-with-an-identical-quadratic-tensor-at-every-time.md)保初凸包且各时二次Gram完全相同，需在真实返回态验证整管与共同g。
+
+[真实时间结点的全谱路径](../results/R940-an-exact-bottleneck-recursion-selects-a-single-continuous-world-and-material-torus-from-the-actual-integer-time-knots.md)逐边按原有三次时间钟重建物与材；[刚姿对齐的物理截面](../results/R940-two-registered-physical-sections-give-an-exact-time-free-lower-tensor-window-for-their-rigidly-aligned-straight-motion.md)在真实材料坐标内以两截面直线插值，整个时间下谱可消去。两者仍需在选定实际新物上同时支付完整管、两种材幅和一张固定度量。
+
+[初中盘肩部校正](../notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#pricing-the-missed-shoulder-of-the-first-moving-waist-field) 同一中心，181时独谱.00445612、焦.983682；正查全时全材。
+
+[固定五次插值的中盘](../notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#the-two-physical-quintics-at-their-first-saved-metric) 221时谱.00336736，焦1.006958，内时腰口超限。
+
+[联解五个姿态与极点行列式](../notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#five-independent-positions-with-a-moving-pole-product) 五时独网谱.0071648，四段直弦41时.128567，未通过。
