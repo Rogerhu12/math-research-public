@@ -1,4 +1,4 @@
-name: Certify the local curvature slack of the same closed metric knees by positive polynomial matrices
+name: Minimize the true fixed metric over twelve C2 cap-to-waist position directions at all phases
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,9 +11,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        section: [0,1,2,3]
+        section: [0,1,2,3,4,5]
     runs-on: ubuntu-latest
-    timeout-minutes: 280
+    timeout-minutes: 340
     env:
       SECTION: ${{ matrix.section }}
       OPENBLAS_NUM_THREADS: '2'
@@ -43,23 +43,35 @@ jobs:
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          name: minimax-whole-sphere-${{ matrix.section }}
+          name: minimax-whole-sphere-0
           run-id: 48925013981
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/minstate
+          path: ${{ runner.temp }}/data/hard-0
       - uses: actions/download-artifact@v4
         with:
-          name: compiled-actual-cap-${{ matrix.section }}
+          name: minimax-whole-sphere-1
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-1
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-2
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-2
+      - uses: actions/download-artifact@v4
+        with:
+          name: minimax-whole-sphere-3
+          run-id: 48925013981
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/hard-3
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: compiled-actual-cap-*
           run-id: 48949303512
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/capinput
-      - uses: actions/download-artifact@v4
-        with:
-          name: curvature-of-closed-correction-${{ matrix.section }}
-          run-id: 48952751997
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/budgets
-      - name: Restore the fixed native base and exact new cap definition
+          path: ${{ runner.temp }}/data/closed
+      - name: Reproduce the original stress test and solve constrained physical shapes
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -73,117 +85,171 @@ jobs:
           s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
           Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
           RESTORE
-          cap=45931f2b2ad2fda92aee04bfc60ac44c14eafd2f
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$cap"
-          git -C "$RUNNER_TEMP/readout-repo" show "$cap:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > cap.yml
-          python - <<'CAPSOURCE'
-          import textwrap
+          cat > closed_oracle.py <<'ADAPT'
           from pathlib import Path
-          s=Path('cap.yml').read_text().split("cat > cap_physical.py <<'CAPPHYSICAL'\n",1)[1].split('\n          CAPPHYSICAL\n',1)[0]
-          Path('cap_physical.py').write_text(textwrap.dedent(s)+'\n')
-          CAPSOURCE
-          python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cp capinput/compile_cap.py .
-          rev=702e1858b50e553a901a881e54a36f879e05b930
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
-          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-osc-frozen-metric.yml" > signed.yml
-          python - <<'NATIVE'
-          import textwrap
-          from pathlib import Path
-          s=Path('signed.yml').read_text().split("cat > signed_integral.py <<'SIGNED'\n",1)[1].split('\n          SIGNED\n',1)[0]
-          s=textwrap.dedent(s)
-          a=s.index('# Q is the exactly specified');b=s.index('def norm(');c=s.index('def integrate(',b)
-          s=(s[:a]+s[b:c]).replace('NR=768;NQ=384','NR=1536;NQ=512').replace('assert nm<=60','assert nm<=130')
-          Path('originaljets.py').write_text(s)
-          NATIVE
-          cat > local_curvature.py <<'LOCAL'
-          from pathlib import Path
-          import math,json,hashlib,os
+          import os,json,hashlib
           import numpy as np
-          import originaljets as X
-          from flint import arb
-          from scipy.fft import dct,dst
-          S=X.S;ex=X.ex
-          def scale(a,c):return X.mul(a,(c,0.))
-          def triple(a,b,c):return X.mul(X.mul(a,b),c)
-          def poly(J,k):
-              # Matrices are congruently preconditioned using exact binary constants. k bounds the true signed principal curvatures exactly when this polynomial matrix is nonnegative.
-              R=[1/np.sqrt(np.mean(np.sum(j[0]**2,-1))) for j in J[:2]]
-              weights=[R[0],R[1],R[0]**2,R[0]*R[1],R[1]**2]
-              # Products of two stored binary64 weights are computed with their own outward allowance.
-              Z=[X.mul(j,(c,4e-15*abs(c))) for j,c in zip(J,weights)]
-              u,v,a,b,c=Z;n=X.cross(u,v);D=X.dot(n,n);E=X.dot(u,u);F=X.dot(u,v);G=X.dot(v,v)
-              A=X.dot(n,a);B=X.dot(n,b);C=X.dot(n,c);K=X.mul((k,0.),(k,0.));T=triple(D,D,K)
-              P=X.add(X.add(triple(A,A,G),scale(triple(A,B,F),-2)),triple(B,B,E))
-              Q=X.add(X.add(triple(B,B,G),scale(triple(B,C,F),-2)),triple(C,C,E))
-              U=X.add(X.add(triple(A,B,G),triple(B,C,E)),X.mul(F,X.add(X.mul(A,C),X.mul(B,B))),-1)
-              return [X.add(X.mul(T,g),p,-1) for g,p in ((E,P),(F,U),(G,Q))]
-          def bound(rr,qq):
-              return X.norm(rr,qq)*(1+1e-12)
-          def fit(v,odd,ar,aq):
-              small=v[::X.NR//ar,::X.NQ//aq]
-              c=dct(small,axis=0,type=1)/ar;c[[0,-1]]*=.5
-              idx=np.arange(aq+1)
-              if odd:
-                  cc=dst(c[:,1:-1],axis=1,type=1)/aq;idx=idx[1:-1]
-                  L=X.SS[(2*idx[:,None])*np.arange(X.NQ+1)[None]%(4*X.NQ)]
-              else:
-                  cc=dct(c,axis=1,type=1)/aq;cc[:,[0,-1]]*=.5
-                  L=X.CS[(2*idx[:,None])*np.arange(X.NQ+1)[None]%(4*X.NQ)]
-              vals=(X.tab(X.RR,ar+1)@cc)@L
-              e=float(abs(cc).sum())*2e-13+1e-27
-              return vals,e
-          def audit(J,degree,mode,k):
-              P=poly(J,k);a,b,c=[v[0] for v in P];R=(a+c)/2
-              gap=float(np.min(R-np.hypot(.5*(a-c),b)))
-              if gap<=0:return False,gap,None
-              margin=.45*gap;p=a-margin;q=c-margin
-              # A numerical square root only selects the coefficients of three real polynomials.
-              root=np.sqrt(np.maximum(p*q-b*b,0.));den=np.sqrt(np.maximum(p+q+2*root,1e-180))
-              U=(p+root)/den;V=b/den;W=(q+root)/den
-              best=math.inf
-              for ar,aq in ((12,64),(24,128),(48,128)):
-                  u=fit(U,False,ar,aq);v=fit(V,True,ar,aq);w=fit(W,False,ar,aq)
-                  squares=[X.add(X.mul(u,u),X.mul(v,v)),X.mul(v,X.add(u,w)),X.add(X.mul(w,w),X.mul(v,v))]
-                  rem=[X.add(g,s,-1) for g,s in zip(P,squares)]
-                  rem[0]=X.add(rem[0],(margin,0.),-1);rem[2]=X.add(rem[2],(margin,0.),-1)
-                  h,l,r=[t[0] for t in rem];nrm=np.abs((h+r)/2)+np.hypot((h-r)/2,l)
-                  er=rem[0][1]+2*rem[1][1]+rem[2][1]
-                  upper=bound(max(10*degree,2*ar),max(10*mode,4*aq))*(float(np.max(nrm+er))*(1+3e-13)+1e-14)
-                  best=min(best,upper)
-                  if upper<margin:return True,gap,best
-              return False,gap,best
-          def run(part):
-              file=Path('budgets/closed-correction-budget-%d.json'%part);z=json.loads(file.read_text());t=z['t'];L=S.position_space(59,57,32)
-              target=3.02423;rows=[];pending=[]
-              for side,edges in enumerate((S.xk,S.yk)):
-                  raw=X.A.model([t],L)[0] if side else X.shoulder(t,L)
-                  span=ex(edges[-1]);ordinary=X.spectral(raw,span,'power' if side else 'cheb');regular=X.spectral(raw,span,'regular') if side else None
-                  orig=X.old(t,side);seen=None
-                  for item in (i for i in z['rows'] if i['side']==side):
-                      left,right=item['range'];db,dc=item['first'],item['covariant_second']
-                      if item['curvature']<target:continue
-                      k=(target*(1-db)**2-dc)*(1-1e-12)-1e-12
-                      lo,hi=ex(left),ex(right);first=bool(side and left==0);s=(lo+hi)/2 if side and not first else arb(1)
-                      j=min(len(edges)-2,np.searchsorted(edges,(left+right)/2,side='right')-1);start,end=map(ex,edges[j:j+2]);dh=end-start
-                      G=regular if first else ordinary;rad=[hi if idx==0 else lo if idx==X.NR else (lo+hi+(hi-lo)*u)/2 for idx,u in enumerate(X.RR)]
-                      if seen!=(j,first):O=X.spectral(orig(j),dh,'regular' if first else 'power');seen=(j,first)
-                      ct=X.tab([2*r/span-1 for r in rad],len(G));ot=X.tab([2*(r-start)/dh-1 for r in rad],len(O))
-                      a,b=X.contract(ct,G);c,d=X.contract(ot,O);J=X.jets(a,b,c,d,X.fl(1/s))
-                      yes,gap,err=audit(J,max(len(G),len(O))-1,max(G.shape[-1],O.shape[-1])-1,k)
-                      row=dict(side=side,x=[left,right],base_requested=k,passed=bool(yes),sample_gap=gap,remainder=err,old=item['curvature'])
-                      rows.append(row)
-                      if not yes:pending.append(row)
-                      if len(rows)%8==1:print('LOCAL_CURVATURE_MARGIN',part,len(rows),row,flush=True)
-              upper=max([target]+[r['old'] for r in pending]);out=dict(t=t,upper=upper,target=target,coarse_cells=len(z['rows']),refined=len(rows),pending=len(pending),rows=rows,input_sha256=hashlib.sha256(file.read_bytes()).hexdigest())
-              f=Path('closed-positive-curvature-%d.json'%part);f.write_text(json.dumps(out,separators=(',',':'))+'\n')
-              print('NATIVE_LOCAL_CURVATURE_PRICE',part,t,upper,len(rows),len(pending),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(os.environ['SECTION']))
-          LOCAL
-          python -u local_curvature.py
+          from scipy.interpolate import BPoly
+          from scipy.optimize import linprog
+          import minimax as M
+          S=M.S;Q=np.pi/2;HARD=[.015225383132953851,5/256,.5,1.]
+          def cutoff(t,x):
+              f,df,_=M.cutoff(x,t);return f[:,None,None],df[:,None,None]
+          def waist(words,x,q):
+              co=words.copy()
+              for k,mat in enumerate(co):
+                  for a in range(3):
+                      if k>128 or k%2!=int(a!=2):mat[:,a]=0.
+                      elif a==1:mat[:,a]=1j*mat[:,a].imag
+                      else:mat[:,a]=mat[:,a].real
+              co[:,0,2]=0.;co[:,1,:2]=0.;kk=np.arange(len(co));tr=np.exp(1j*q[:,None]*kk)
+              val=np.einsum('qk,kda->qda',tr,co).real;dv=np.einsum('qk,kda->qda',tr,co*(1j*kk[:,None,None])).real
+              x3=x[:,None,None];f,df=cutoff(.24,x)
+              y=val[None,:,0]+x3*val[None,:,1]
+              return np.stack((f*val[None,:,1]+df*y,f*(dv[None,:,0]+x3*dv[None,:,1])),axis=2)
+          def capdata(j,z):
+              folder=Path('closed/compiled-actual-cap-%d'%j);p=folder/('cap-polynomial-definition-%d.npz'%j)
+              info=json.loads((folder/('cap-polynomial-gram-%d.json'%j)).read_text());assert hashlib.sha256(p.read_bytes()).hexdigest()==info['definition']
+              d=np.load(p);k=d['radial'];c=d['correction'].copy();a=d['scalar'];m=int(z['m']);idx=0
+              v=M.basis(np.array([S.X]),int(z['n']));rs,rss=S.seam
+              for ax in range(3):
+                  for mode in range(int(ax!=2),2*m+1,2):
+                      y,dy,ddy=[float((e@z['c'][idx]).item()) for e in v];fy=dy/rs
+                      c[-1,:,ax,mode]=[y,fy,(ddy-rss*fy)/rs**2];idx+=1
+              return BPoly.from_derivatives(k,c),BPoly.from_derivatives(k,a)
+          def native_field(x,q,z,body,cap):
+              n,m=int(z['n']),int(z['m']);is_cap=x>S.X
+              shp=M.displacement(x,q,z['c'],n,m)[:,:,1:3].copy()
+              c,b=cap;aff=np.zeros_like(shp)
+              if is_cap.any():
+                  r,rd,_=M.meridian_radius(x[is_cap]);r=np.clip(r,0,S.geom.R);y=c(r);dr=c(r,1)*rd[:,None,None]
+                  kk=np.arange(y.shape[-1]);tab=np.stack([np.cos(q[:,None]*kk),np.sin(q[:,None]*kk),np.cos(q[:,None]*kk)])
+                  dtab=np.stack([-kk*np.sin(q[:,None]*kk),kk*np.cos(q[:,None]*kk),-kk*np.sin(q[:,None]*kk)])
+                  shp[is_cap,:,0]=np.einsum('xak,aqk->xqa',dr,tab);shp[is_cap,:,1]=np.einsum('xak,aqk->xqa',y,dtab)
+                  raw=M.row_grid(body,x[is_cap],q);h=b(r)[:,None,None];hr=(b(r,1)*rd)[:,None,None]
+                  aff[is_cap,:,0]=(h*raw[:,:,1]+hr*raw[:,:,0])*z['aff']
+                  aff[is_cap,:,1]=h*raw[:,:,2]*z['aff']
+              return [waist(z['waist'],x,q),shp,aff]
+          def whit(J):
+              a,b=J[:,0],J[:,1];d=np.sum(b*b,axis=-1);u=np.sum(a*b,axis=-1)/d
+              v=np.linalg.norm(a-u[:,None]*b,axis=-1)
+              w=np.zeros((len(v),2,2));w[:,0,1]=1/np.sqrt(d);w[:,1,0]=1/v;w[:,1,1]=-u/v
+              return w
+          class Sample:
+              def __init__(self,n,nq,shift,L,curve,models,zz,cap):
+                  x=np.unique(np.r_[M.nodes(n,2,shift,.00012),np.geomspace(.00004,.12,35),S.X,1.3969001680482642])
+                  q=np.unique(np.r_[0.,.0002,(np.arange(nq)+shift)*Q/nq,Q]);self.x,self.q=x,q
+                  self.L,self.curve=L,curve;self.pole=S.operators((np.array([0.]),np.array([0.]),q),L,59,32)
+                  shadow=[];ini=self.base(models[0],0.);self.W=whit(ini);self.T0=self.W@ini
+                  for j,t in enumerate(HARD):
+                      z=zz[j];js=native_field(x,q,z,models[t],cap[j]);far=self.end(t)
+                      for h,jets in enumerate(js):
+                          pole=far*z['aff'] if h==2 else np.zeros_like(far)
+                          shadow.append(self.W@np.r_[jets.reshape(-1,2,3),pole])
+                  self.D=np.stack(shadow,axis=1)
+              def end(self,t):
+                  a=(self.pole.baseline(t)+self.pole.real(self.curve(t)))[-1:,:,1:3]
+                  return a.reshape(-1,2,3)
+              def base(self,mod,t):
+                  return np.r_[M.row_grid(mod,self.x,self.q)[:,:,1:3].reshape(-1,2,3),self.end(t)]
+              def clock(self,mod,t):
+                  T=self.W@self.base(mod,t);return T
+          def mat(T,ref):
+              return (T@T.swapaxes(-1,-2)-ref@ref.swapaxes(-1,-2))*1e9
+          def op(A):
+              return np.abs((A[:,0,0]+A[:,1,1])*.5)+np.hypot((A[:,0,0]-A[:,1,1])*.5,A[:,0,1])
+          def price(T,D,T0,c):
+              v=np.einsum('nkij,k->nij',D,c,optimize=False);return op(mat(T+v,T0)),v
+          def solve(T,D,T0):
+              c=np.zeros(D.shape[1]);first=op(mat(T,T0));hist=[];base=first.max()
+              if base<1.e-6:return c,[float(base)]
+              for i in range(3):
+                  Tn=T+np.einsum('nkij,k->nij',D,c);R=mat(Tn,T0);J=(Tn[:,None]@D.swapaxes(-1,-2));J=(J+J.swapaxes(-1,-2))*1e9
+                  rows=[];rhs=[];v=c.copy();val0=op(R).max()
+                  for step in range(32):
+                      E=R+np.einsum('nkij,k->nij',J,v-c);mag=op(E);arg=int(mag.argmax())
+                      inds=np.unique(np.r_[arg,[p[np.argmax(mag[p])] for p in np.array_split(np.arange(len(T)),24)],np.argpartition(mag,-18)[-18:]])
+                      ev,vec=np.linalg.eigh(E[inds]);ix=np.argmax(abs(ev),axis=1);w=vec[np.arange(len(ix)),:,ix];s=np.sign(ev[np.arange(len(ix)),ix])
+                      u=np.einsum('ni,nkij,nj->nk',w,J[inds],w)*s[:,None]
+                      r=s*np.einsum('ni,nij,nj->n',w,R[inds],w)
+                      rows.extend(np.c_[u,-np.ones(len(u))]);rhs.extend(u@c-r)
+                      lp=linprog(np.r_[np.zeros(len(c)),1.],A_ub=np.asarray(rows),b_ub=rhs,bounds=[(-3.,3.)]*len(c)+[(0,None)],method='highs')
+                      if not lp.success:break
+                      if step and mag[arg]<=lp.fun+2.e-5:break
+                      v=lp.x[:-1]
+                  tries=[]
+                  for a in (0.,.25,.5,.75,1.):
+                      cc=(1-a)*c+a*v;pr=price(T,D,T0,cc)[0];tries.append((float(pr.max()),a,cc))
+                  best,amount,c=min(tries,key=lambda x:x[0]);hist.append([float(val0),best,amount,step])
+                  if amount==0:break
+              return c,hist
+          def main(part):
+              L,curve,_,_=M.V.geometry();models={t:M.FullSurface(L,curve,t) for t in [0.]+HARD}
+              zz=[dict(np.load('hard-%d/minimax-whole-%d-3.npz'%(i,i))) for i in range(4)]
+              cap=[capdata(i,z) for i,z in enumerate(zz)]
+              A=Sample(104,81,.37,L,curve,models,zz,cap);V=Sample(189,131,.698,L,curve,models,zz,cap)
+              k=np.unique(np.r_[0.,HARD,.0078125,.02734,.0625,.125,.25,.75,*[(a+b)/2-(b-a)*np.cos(np.pi*np.arange(11)/10)/2 for a,b in ((0.,.25),(.25,.75),(.75,1.))]])
+              idx=np.array_split(np.arange(len(k)-1),6)[part];C=[];rows=[]
+              def check(t,c):
+                  Y=models[t] if t in models else M.FullSurface(L,curve,t);T=V.clock(Y,t)
+                  p,v=price(T,V.D,V.T0,c);orig=op(mat(T,V.T0))
+                  q=float(np.max(np.linalg.norm(v,axis=(1,2))**2))*1e9
+                  zero=float(orig.max());one=float(p.max());a=float(np.clip((zero-one-q)/.04,0,1))
+                  final=price(T,V.D,V.T0,a*c)[0]
+                  return dict(t=float(t),original=zero,candidate=one,quadratic=q,safe_factor=a,screened=float(final.max()),arg=int(final.argmax()))
+              for j in range(idx[0],idx[-1]+2):
+                  t=k[j];Y=models[t] if t in models else M.FullSurface(L,curve,t)
+                  w,h=solve(A.clock(Y,t),A.D,A.T0);C.append(w);rows.append(dict(knot=True,record=check(t,w),history=h))
+                  if len(C)>1:
+                      for a in (.2113248654051871,.5,.7886751345948129):
+                          u=a**3*(10+a*(-15+6*a));t=k[j-1]+a*(k[j]-k[j-1]);c=(1-u)*C[-2]+u*C[-1]
+                          rows.append(dict(knot=False,record=check(t,c)))
+                  print('ORACLE_TRUE_CLOSED',part,int(j),rows[-1],flush=True)
+              f=Path('closed-signed-oracle-%d.npz'%part);np.savez_compressed(f,clock=k[idx[0]:idx[-1]+2],c=C)
+              out=dict(part=part,rows=rows,source_sha256=hashlib.sha256(f.read_bytes()).hexdigest(),train=[104,81],held=[189,131])
+              p=Path('closed-signed-oracle-%d.json'%part);p.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('CLOSED_ORACLE_RESULT',part,[(v,min(x['record'][v] for x in rows),max(x['record'][v] for x in rows)) for v in ('original','candidate','screened','safe_factor')],sum(x['record']['safe_factor']>0 for x in rows),len(rows),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(os.environ['SECTION']))
+          ADAPT
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u closed_oracle.py
       - uses: actions/upload-artifact@v4
         with:
-          name: positive-curvature-of-four-closed-${{ matrix.section }}
+          name: closed-signed-positions-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/closed-positive-curvature-*.json
-            ${{ runner.temp }}/data/local_curvature.py
+            ${{ runner.temp }}/data/closed-signed-oracle-*
+            ${{ runner.temp }}/data/closed_oracle.py
+  merge:
+    needs: polar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed-signed-positions-*
+          path: results
+      - name: Freeze one coefficient law across every time interface
+        run: |
+          python -m pip install --quiet numpy==2.2.6
+          python - <<'MERGE'
+          import hashlib,json
+          from pathlib import Path
+          import numpy as np
+          p=sorted(Path('results').rglob('closed-signed-oracle-*.npz'));assert len(p)==6
+          times=[];coeff=[];seams=[];reports=[]
+          for j,f in enumerate(p):
+              z=np.load(f);t=z['clock'];c=z['c'];h=json.loads(f.with_suffix('.json').read_text())
+              assert hashlib.sha256(f.read_bytes()).hexdigest()==h['source_sha256']
+              if times:
+                  assert times[-1]==t[0];seams.append(float(abs(coeff[-1]-c[0]).max()));times.pop();coeff.pop()
+              times.extend(t.tolist());coeff.extend(c.tolist());reports.extend(h['rows'])
+          assert times[0]==0 and times[-1]==1 and np.all(np.diff(times)>0)
+          f=Path('canonical-closed-position-film.npz');np.savez_compressed(f,clock=times,c=coeff)
+          doc=dict(time=times,seam_coefficient_differences=seams,observations=len(reports),positive=sum(r['record']['safe_factor']>0 for r in reports),data_sha256=hashlib.sha256(f.read_bytes()).hexdigest(),
+                   held_max={m:max(r['record'][m] for r in reports) for m in ('original','candidate','screened')},early=[r['record'] for r in reports if r['record']['t']<=.02734])
+          q=Path('canonical-closed-position-film.json');q.write_text(json.dumps(doc,separators=(',',':'))+'\n')
+          print('COMPLETE_SOURCE_COEFFICIENTS',len(times),seams,doc['positive'],doc['observations'],doc['held_max'],doc['data_sha256'],hashlib.sha256(q.read_bytes()).hexdigest())
+          MERGE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: canonical-closed-position-film
+          path: canonical-closed-position-film.*
