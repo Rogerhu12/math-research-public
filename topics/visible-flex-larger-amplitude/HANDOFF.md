@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 580bddd9e85fc647185c00b1e10f98998b97d00c
+Latest README comparison: 5ed8cfb0a48f218c546499ff01e7bec0efb8892a
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -39,3 +39,5 @@ Latest README comparison: 580bddd9e85fc647185c00b1e10f98998b97d00c
 [R2629](results/R2629-waist-spacing-required-to-interpolate-the-thirteen-verified-spheres.md) R2698 的 14 张已验实物任意刚移后做凸插值，完整运动必超 100 ppm。到 $10^{-11}$ 至少要三万余张，继续改运动基底上的位置增量。
 
 [R2874](results/R2874-five-global-strict-decreases.md) 固定 B 初面、度量、原始全时域上，真实整球谱峰由线性时序到二、四、八、十六次和有理时序严格连续五次下降，最后小于 16.2 ppb，尚未达求解容差。
+
+[R2878](results/R2878-four-strict-refinements-after-the-common-initial-change.md) R2698 同一初面上八张过关实物连成完整嵌入路径，整域真峰四次下降至 .183 ppm 以下。略去 .951 补丁时首季和最后六分之一已证厚度。
