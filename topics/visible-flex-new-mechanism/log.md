@@ -313,3 +313,5 @@
 - 2026-12-12 03:21:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
 
 - 2026-12-12 03:22:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中盘奇速度与偶加速度](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#coupling-even-acceleration-to-the-physical-odd-velocity-of-the-middle-disk) 归一一阶谱.011995，走.038875全步谱.00043666，末焦.99903、内点1.01777。加八分之三及.72两姿同解。
+
+- 2026-12-12 03:26:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。

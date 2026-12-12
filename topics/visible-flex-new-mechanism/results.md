@@ -339,3 +339,5 @@
 - [双坡缓帽实际正径与经度两重注册](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#完整正径与经度重标的独立复价)。倍率 .4 令独网谱2.54930819降到2.48952234，另付焦、普通足、两签。
 
 - R940 已证明 [整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
+
+- R940 已证明 [双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。

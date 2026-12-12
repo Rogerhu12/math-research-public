@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：24a6be80a7174e8c12960d350d890626dbcedf3f。
+最近已读公开根与本题 README 的提交：40f0ae841770fd72f74f49a4b1d940f9941e2da2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,11 +12,11 @@
 
 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
 
-[五姿腰带回接](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#a-two-jet-preserving-normal-correction-on-the-outer-part-of-the-first-span) 带宽5/64内谱1.30e−12、内焦.98498，法向修正使回接焦1.10406→.98987、谱.00051519。接中间时刻。
+五腰联动回接5/64焦.98987，未封域。
 
 [整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
 
-[前十行加到87波](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#extra-waves-supported-on-ten-radial-controls-of-the-five-real-disks) 五姿独网谱.00029363，真腰1.05829。加腰接触与共同尺度。
+前十行87波在实腰仍越焦。
 
 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。
 
@@ -34,9 +34,9 @@
 
 [五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
 
-五姿腰二喷改.948。十八次时间插值改取66弦查整时谱。 配额中断后按退避恢复。
+[双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。 配额中断后按退避恢复。
 
-[对角镜保腰焦](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#repairing-the-actual-waist-in-the-moving-diagonal-reflection-family) 中央正弦.046时逆权腰焦.97968、内焦.99218，独网谱.00064428。联加速度。
+对角镜中盘.046内焦.99218。
 
 十八次修峰解已做正定恢复，现验非匀整弦。
 
