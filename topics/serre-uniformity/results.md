@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-ordinary-cm-traces-from-the-inert-first-lift-kernel**](results/R2119-ordinary-cm-traces-from-the-inert-first-lift-kernel.md) 已证明。若 U_f 的惰性 CM 迹全零，则 R=f/H 的普通 CM 迹在全部 D<p 的分裂判别式均为零。用两对权的投影、同源对应留数和互逆不动点抵消，所有好 Hecke 平移同样成立。
+
 - [**R2119-the-first-lift-trace-kernel-vanishes-at-both-elliptic-invariants**](results/R2119-the-first-lift-trace-kernel-vanishes-at-both-elliptic-invariants.md) 已证明。若第一提升 U_f 的惰性 CM 迹全零，则 f/H 及其来源的所有好 Hecke 平移在 0 与 1728 均为零，无论在该素数是普通还是超奇异。
 
 - [**R2119-quantitative-rank-of-all-rotation-signs-from-any-class-number-one-level**](results/R2119-quantitative-rank-of-all-rotation-signs-from-any-class-number-one-level.md) 已证明。任意类数一实际商域 F 给出全部符号秩 ≪A log(2A)，A=1+log(10+V)/log(2P_F)。非立方且全部类数一层合占固定正幂就有 VT≫P^(2+b)。
