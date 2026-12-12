@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2498（The full first Heegner derivative as one harmonic quadratic ternary theta series at the study prime itself）**。研究素数 $p$ 对辅助域惰性且 $p\nmid\#E(\mathbf F_{p^2})$ 时，权 $7/2$ 的完整 Hilbert 读数扩展到普通非异常情形。超奇异 Cartan 标记至少 $1-2/(p-1)$ 有非零斜率，各给每个第一层读数无穷多个极大 CM 实现。[完整证明](results/R2498-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md)。
+
 - **R2497（The whole usual primary from the scalar distribution at one arbitrarily high fixed order）**。固定任意一个偶阶 $n\ge d=\dim\mathrm{Sel}_r$，只用全 $n$ 元 Brandt 整数矩的标量赋值逐次分布，无需子集或单位参考，即唯一恢复原通常主部。精度 $2j+1$ 反求长度至少 $j+1$ 的个数。给每步频率差闭式，只有旧块内的二维剩余核贡献。[完整证明](results/R2497-the-whole-usual-primary-from-the-scalar-distribution-at-one-arbitrarily-high-fixed-order.md)。
 
 - **R2496（One height-bounded rational prime classifies every original finite depth throughout any finite study window）**。任意有限研究窗，同一枚高斯分裂有理素数无误标出两个固定原曲线全部真实有限深度平台。共同单坐标系数域度 $\le8D$，一次射线类取 $\log\ell\ll D\log(2Q)$。存在性允许最小正旗未知，逐深度可扫遍有限有界素数。[完整证明](results/R2496-one-height-bounded-rational-prime-classifies-every-original-finite-depth-throughout-any-finite-study-window.md)。
