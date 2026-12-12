@@ -55,8 +55,39 @@ function balancedHuSections(base){
   }
   return {make,profile,scan};
 }
+function verifyTheMinimumHuTransitionWidth(){
+  function gcd(a,b){while(b!==0n){const r=a%b;a=b;b=r;}return a<0n?-a:a;}
+  function rat(x,y=1n){x=BigInt(x);y=BigInt(y);if(y<0n){x=-x;y=-y;}const d=gcd(x,y);return [x/d,y/d];}
+  const add=(a,b)=>rat(a[0]*b[1]+b[0]*a[1],a[1]*b[1]), mul=(a,b)=>rat(a[0]*b[0],a[1]*b[1]), div=(a,b)=>rat(a[0]*b[1],a[1]*b[0]);
+  const sub=(a,b)=>add(a,rat(-b[0],b[1])),le=(a,b)=>a[0]*b[1]<=b[0]*a[1];
+  const power=(a,n)=>rat(a[0]**BigInt(n),a[1]**BigInt(n)),factorial=n=>{let r=1n;for(let j=2;j<=n;j++)r*=BigInt(j);return r;};
+  const length=rat(13482,100000),radius=rat(28,100),k=rat(997,310),s=rat(2,5);
+  const rampLower=mul(rat(12,100),rat(314159,100000)),q=div(length,rampLower);
+  let area=rat(0);
+  for(let j=0;j<=7;j++){
+    const c=factorial(7)/(factorial(j)*factorial(7-j));
+    const coeff=rat(51480n*c*(j%2===0?1n:-1n),BigInt((8+j)*(9+j)*(10+j)));
+    area=add(area,mul(coeff,power(q,8+j)));
+  }
+  const J=add(rat(1),mul(div(k,radius),mul(power(length,2),area)));
+  if(!le(J,rat(1000528,1000000)))throw Error("upper J failed");
+  const angle=mul(k,s);
+  function partial(start,n){
+    let sum=rat(0);
+    for(let j=0;j<=n;j++)sum=add(sum,mul(rat(j%2===0?1n:-1n,factorial(start+2*j)),power(angle,start+2*j)));
+    return sum;
+  }
+  const minSag=div(sub(rat(1),partial(0,8)),k), sinUpper=partial(1,8);
+  const endGap=sub(s,mul(J,div(sinUpper,k)));
+  const radiusLower=div(add(power(minSag,2),power(endGap,2)),mul(rat(2),minSag));
+  if(!le(rat(134830,1000000),radiusLower)||!le(endGap,minSag))throw Error("three-station width lower bound failed");
+  const lambda=rat(1000001,999999);
+  if(!le(mul(lambda,power(length,2)),power(radiusLower,2)))throw Error("the two one-ppm windows reached the rigid section");
+  return {materialWidth:.13482,necessaryChordRadiusAbove:.134830};
+}
 if(typeof module!=="undefined")module.exports=balancedHuSections;
 if(typeof module!=="undefined"&&require.main===module){
  const base=require('./r940_bend_a_complete_closed_section_of_the_Hu_groove_through_its_true_material_axial_sliding_and_price_every_spatial_jet.js');
+ console.log(verifyTheMinimumHuTransitionWidth());
  const b=balancedHuSections(base);console.log(JSON.stringify(b.scan(Array.from({length:21},(_,i)=>i/20),[0,.001,.004,.025,.05,.1,.2,.4],480),null,2));
 }
