@@ -12,5 +12,6 @@
     1536,
     3072
   ],
-  "angular_cap": 8500
+  "angular_cap": 8500,
+  "diameter_source": "both actual physical endpoint polynomials"
 }
