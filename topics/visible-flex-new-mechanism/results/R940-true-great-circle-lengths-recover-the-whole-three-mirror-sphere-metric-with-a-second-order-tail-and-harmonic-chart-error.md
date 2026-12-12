@@ -105,3 +105,27 @@ Here the four-lune \(L^2\) error is at most \(2\pi C_P\sqrt{\eta_D}\). Also \(\|
 For the spatial tail take \(\|\Delta\rho\|_\infty\le2B^2(1+kB^2+2D^2)\), which follows by differentiating \(e^{2\log\lambda}\) with the bounds above. For a difference of densities one may bound the Laplacian of the difference directly. Enclose the supremum of the difference of the finite load polynomials on the round sphere, add the two chart errors and the tail, and divide by a positive lower bound for \(\rho_*\). This bounds the true relative metric error after genuine conformal registration at every material point. It uses neither differentiation of a noisy material map nor division by the small high-degree Funk multipliers. Whole-time claims still need continuous time enclosures of the loads. The direct loads serve verification, while the oblique lengths have the independent physical controls proved above.
 
 On fixed data, first choose the kernel degree for a desired spatial tail, then improve the two potentials and certified quadrature to the corresponding error, keeping \(\rho_*\) unchanged. The static-inverse estimate above is uniform throughout either complete certified movie. For a family with continuous parameter dependence, fixed finite meshes and uniform space-time quadrature can be used whenever their physical residual bounds are provided. The estimates certify convergence of the evaluator on fixed input. They do not assert that refining the evaluator will remove a positive physical mismatch.
+
+## Physical derivatives of area loads and a full-time geometric budget
+
+In the actual lune let \(\Psi(U,V)\) be a smooth test and \(F_\Psi=\int\Psi(U,V)\,dA\). Multiplicity factors for reflection can be placed in \(\Psi\). With \(w_1=U,w_2=V\), solve two mixed zero-trace adjoint problems
+\[
+ a_G(p_j,h)=\int(\partial_j\Psi)(U,V)\,h\,dA .
+\]
+On a smooth physical deformation with metric velocity \(H\), differentiation of the minimizing equation for \(w_j\) gives
+\[
+ \dot F_\Psi =
+ \tfrac12\int\Psi\,\operatorname{tr}_G H\,dA
+ -\sum_{j=1}^2\int
+ \left[\tfrac12\operatorname{tr}_G H\,\langle dw_j,dp_j\rangle_G
+       - H(\nabla w_j,\nabla p_j)\right]dA .
+\]
+The fixed material boundary parts and their Dirichlet values remain fixed. The formula is valid for the energy solutions including the corners, by differentiating the coercive weak problems. A weighted sum of any number of loads combines into just one \(\Psi\), so its gradient with respect to every world-position parameter uses the same two adjoints. At a finite triangulation the same computation differentiates the actual discrete load if the same quadrature is used in its value and derivative.
+
+The [T18 physical calculation](../scripts/r940_change_nine_physical_fields_on_the_degree_eighteen_sphere_by_the_mixed_harmonic_area_moment_jacobian.py) fits the 21 square modes \(\tfrac12[\cos(n\pi U)\cos(m\pi V)+(-1)^{n+m}\cos(m\pi U)\cos(n\pi V)]\), \(0\le m\le n\le5\). These are invariant under the horizontal mirror of the physical lune. It changes each Cartesian world coordinate by the genuine odd scalar function
+\[
+ x_i\longmapsto x_i+\sum_{k=1}^{3}c_{ik}(t)\sin(k x_i).
+\]
+It uses the original T18 initial loads on the same spatial grid as reference, checks the derivative against independently recomputed two-sided shape differences at one time, and tests coarse-grid controls directly on a separate fine mesh. The [actual controls request](https://github.com/Rogerhu12/math-research-public/commit/8334b9c340529c32bfc8cb3458a63e8a81c78bfd) distinguishes a newly fitted fine-grid change from this independent transfer of the coarse physical controls.
+
+There is a continuum geometric guarantee for every accepted choice of these controls, including continuous interpolation. Set \(a=\max_i\sum_k k|c_{ik}|\), \(b=\max_i\sum_k k^2|c_{ik}|\) and enforce \(\max(a,.29902b)\le10^{-4}\). The ambient map is a diffeomorphism, its first singular values lie between \(1-a\) and \(1+a\), and its differential is \(b\)-Lipschitz. For two old feet the transformed normal chord bound follows by Taylor expansion at the first foot: its normal component from the old linear term is at most \((1+a)\lvert q-p\rvert^2/(2R)\), since the new normal annihilates the transformed old tangent plane. The remainder is at most \(b\lvert q-p\rvert^2/2\). Comparing with the squared new chord gives new reach at least \((1-a)^2/((1+a)/R+b)\). For the T18 source \(R=.29902\), this exceeds .29890. The original initial image gives \(D_0<2.98824\), hence the entire perturbed movie meets the one-tenth tube rule. Relative to the same original \(W\) the full-space, full-time error is below .000811 by multiplying \(1\pm.000610\) by \((1\pm a)^2\). Take the coefficients zero at both endpoints and in a late neighborhood of one, interpolating linearly between the selected interior samples and zero before that neighborhood. The budgets are convex, and the original simultaneous marked and unmarked displacements on the unchanged late neighborhood apply. The generic guarantee does not assert an improvement in the complete metric error or give any sampled load values before the actual return.
