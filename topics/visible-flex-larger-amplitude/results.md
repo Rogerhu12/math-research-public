@@ -89,3 +89,5 @@
 - [R2466](results/R2466-physical-difference-development-across-the-native-shoulder-joins.md) 实物差分延拓七钟至 x=.4 独立峰低于 .000843 ppb；至 x=1.6 三档峰为 122.083、40.215、.93123 ppb。
 
 - [R2467](results/R2467-physical-first-order-metric-contact-along-moving-material-tracks.md) 沿固定材料轨迹精确匹配度量一阶喷，完整场仍有重叠代价。
+
+- [R2489](results/R2489-branchwise-material-gates-at-a-wave-interface.md) 在各自渐近标签上取权，波相位差本身只改变纵向速度。给非渐近误差和首阶 Gram 的显式余量。
