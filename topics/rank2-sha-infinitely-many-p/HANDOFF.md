@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：6260690e27626b374608c9f5b0acb98c5441f1fa
+最近读过的提交：88fc0e2e703164f7baca2929441a7fb2e23b88a8
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,14 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2498：The full first Heegner derivative as one harmonic quadratic ternary theta series at the study prime itself
-
-研究素数 $p$ 对辅助域惰性且 $p\nmid\#E(\mathbf F_{p^2})$ 时，权 $7/2$ 的完整 Hilbert 读数扩展到普通非异常情形。超奇异 Cartan 标记至少 $1-2/(p-1)$ 有非零斜率，各给每个第一层读数无穷多个极大 CM 实现。[完整证明](results/R2498-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md)。
-
-### R2499：One exterior prime reads the genuine ordinary central derivative to every prescribed precision
-
-真实稳定 CM 塔的中心积分一阶项由预定射线类中一个一次素数的有限域真点平移和给出，有限研究窗全部精度可共用。任一高位非零即全主部有限，单 $r$ 时 $\log q\ll_F(r-1)r^{2n-1}(n+1)\log r$。[完整证明](results/R2499-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md)。
-
 ### R2500：One-place Gaussian point realization and the necessary reduction index and height of any common obstruction
 
 单个高斯地方可给两条曲线全深度检验。任何局部失败的研究素数集强制 $T=\prod p^{t_p}$ 整除约化指数，真点秩四给 $\ell\gg T\log^2(2T)$。指定共同槽的八个独立点给 $\ell\gg T\log^4(2T)$。[完整证明](results/R2500-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md)。
+
+### R2501：One harmonic lift on the two local dual lattices reads inert and ramified full Heegner traces
+
+取 R2498 的物理二阶导数定调和提升，同一权 $7/2$ 整级数在 $p$ 局部对偶格有整伴随 $p^{-1}U_p$。基本指标 $d,pd$ 分别读惰性、分歧辅助域的实际完整 Hilbert 导数，分歧公式为 $[T^{pd}]\Theta/p=(d/2)S_{pd}$，保第二位且不除类数。任一读数非零即原主部为零。[完整证明](results/R2501-one-harmonic-lift-on-the-two-local-dual-lattices-reads-inert-and-ramified-full-heegner-traces.md)。
