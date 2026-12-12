@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ff7de548f6916e22d1ef1957a1d67bf0c22969f6。
+最近读过 README 的提交：a8e966f29ac00d1c215326141a5aa2ce567000fb。
 
 ## 近期已证明
+
+- [**R2119-archimedean-elimination-with-many-cubic-frequencies-and-the-integral-discriminant-product**](results/R2119-archimedean-elimination-with-many-cubic-frequencies-and-the-integral-discriminant-product.md) 已证明。小惯性实际导子 M<p 时，原有理点复高度 O(p^{3/2}√M log p)。整点满足 M·|disc K|·log⁴(2|disc K|) ≫ p/log² p，特别 M≫√p/log³ p。不是挑选另一个复尖，而是保留同一尖上一半独立 Fourier 系数，逐个投掉较早行，在同一圆分范数中合计损失。
 
 - [**R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once**](results/R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once.md) 已证明。在严格小惯性分支，M 为实际三次 Artin 导子，R=floor(sqrt((p−1)/M))≥1，则 log den(j)^{1/p}≤(p−1) log((p−2)(2p+2)/(9(p−1)))/(2R(R+1))≤M log p。全部真极点同时计入。类数一原非整点因此必须有 M≥(1/d−o(1)) log p/log log p，真实 CM 比较时可取 d=1。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-quartic-inertia-at-all-cusps-and-removal-of-every-residual-radical-loss**](results/R2119-quartic-inertia-at-all-cusps-and-removal-of-every-residual-radical-loss.md) 已证明。对四次惯性的剩余主系列，在全部尖点将单位频率与高阶频率分开。前者对每个二次扭完全相同，后者的符号由两条实际整迹承担。因此若所有真极点在所选域均分裂，多域乘积界右端可删去 B 的全部附加因子。整点有 P²≤82944 S·4^{d−1}。
 
-- [**R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster**](results/R2119-a-linear-radical-bound-for-the-square-of-every-original-cartan-cluster.md) 已证明。设 S 为原 j 的非三倍正接触和 j−1728 的奇正接触在五以上的素数积。同一二次域的全部原 Cartan 层数值之积 P 在整点满足 P²≤82944 S。任意分母时，惰性真极点 q 直接给 2P≤q+1，全部分裂时每个极点只在右端添 (q+1)/2。多个不同域有共同的按秩计因子的乘积界。
-
 ## 当前缺口和工作文件
 
-该上界和超多项式下界已经排除类数一且实际三次导子固定的所有非整点。整点及无界导子仍要分开处理。
+有分母时，复高度和全部极点估计仍须同原有限域及正接触算术结合。即使整点也允许 M 无界增长。
 
-将整点的线性根基界接到同一实际小惯性域，检验移动 CM 参考族及正接触未受限的分支。
+合并类数与正接触限制，给全体小惯性原曲线一个实际导子增长定理，并检验 CM 参考族的完整排除。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
