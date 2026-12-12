@@ -486,3 +486,20 @@ There is a cancellation for this actual three-arc initial sphere. Let \(v=(B_{\r
  =d\big[-w(r-pv)x+(2wv(r-pv)-p b)m+w(r-pv)b m^2\big].
 \]
 Use the directed enclosures for \(J_0,v\) above and \(-.446821<b<-.446819\). Under the sufficient true all-time windows \(|x|\le5\,10^{-7},\ |m|\le10^{-5}\) one has \(d<1.0000184,\ 1.582974<w<1.583052\). For \(r=.298721\), the three absolute coefficient bounds inside the brackets are respectively \((.406929,.005502,.181825)\) for the plus sign and \((1.352711,1.056784,.604421)\) for the minus sign. These inequalities follow by multiplying the indicated scalar intervals, with \(r-v<0<r+v\). Thus \(B>.29870975,\ C>.29872074\). The explicit fixed parallel \(z=-.000005495\) guarantees reach \(>.298715245\) and decreases the actual initial diameter by .000010990. It suffices that **\(D_w<2.9871634\)** before this initial parallel shift. The integral windows and the precursor tube remain hypotheses for the changed continuous movie. The coefficients and the diameter improvement use the certified initial sphere, and the time test involves both moments with their signs intact.
+
+### The changed physical field supplies all three strictly positive initial widths
+
+The 54-field movie with 351 accepted constrained steps has identically zero added coefficients at its initial position. In particular the directed initial surface integral bounds above apply to its literal precursor. At the 237 independent saved positions the maximum sampled absolute differences from that initial area and total mean curvature are \(2.694\,10^{-7}\) and \(7.329\,10^{-6}\). Choose initial widths \((11,11,25)10^{-6}\) and initial parallel zero. Solving the five equations then gives the sampled ranges
+\[
+ .99999995736<d<1.00001289221,\qquad
+ -3.891\,10^{-6}<j<1.294\,10^{-8}.
+\]
+Both horizontal half-widths exceed \(3.7851\,10^{-6}\), and the vertical half-width exceeds \(8.8524\,10^{-6}\). The largest of the five algebraic residuals is below \(1.07\,10^{-14}\) on the retained moment values. All drawn positions obey the original spectral sample \([.99747820,1.00245399]\); transferring the two focal forms through the sampled dilations and parallels bounds the octant metric there by \([.99747819,1.00250095]\) before the strips are attached. With an assumed original radius .298721 the smallest sampled inherited reach is .29872087347. These are finite temporal and spatial samples of this changed family.
+
+For the **same three specified initial widths**, a directed enclosure of the complete physical initial surface gave 5,801 accepted angular/radial boxes and no remainder. Reflection and monotonicity of the Euclidean norm give
+\[
+ 2.98660361645264<D_w<2.98699473967023 .
+\]
+This meets the preceding strict diameter threshold **2.9871634**. The margin in the diameter remains positive under sufficiently small mirror preparation. Applying the five corrections throughout this particular movie still requires a uniform tube for the actual 54-field precursor and outward-rounded bounds on its two moment changes for all times and all material points. The tabulated peak .99747541 for radius times curvature checks only the sampled local focal forms.
+
+Native run 48978377859, job 150645058214, artifact 16618789416, SHA-256 `5199a836754183e735fa25b1e4134c9dc3fe78ae3f11c9eae984406d5a257769`.
