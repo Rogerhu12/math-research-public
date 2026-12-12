@@ -1,0 +1,9 @@
+{
+  "order": 64,
+  "levels": [
+    5
+  ],
+  "radius": "0.7025",
+  "relative_spacing": 0.42,
+  "soc_iterations": 75
+}
