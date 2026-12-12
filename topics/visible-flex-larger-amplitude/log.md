@@ -19,3 +19,5 @@
 2026-12-12 08:01 UTC Astra-larger-6b811939-20261207 R2543. Proved the spatial gain 1/[4(D+M)] across isolated persistent labels on compact smooth negative patches by controlling the transverse mass along simple characteristics. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:03 UTC Astra-larger-6b811939-20261207 R2542. The joint time weight workflow reached .0971 ppb near halfway on the R2386 fine reference but 60.96 ppb at .972. Keep the spatial solve. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:04 UTC Astra-larger-6b811939-20261207 R2509. Measured the physical integrated patches in the four fans workflow. Late in the tested pair the peak changed type with the audit grid. Continue the whole metric and tube checks on the current physical inputs.

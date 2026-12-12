@@ -71,3 +71,5 @@
 - [R2543](results/R2543-removing-isolated-persistent-labels-from-continuous-time-material-estimates.md) 负曲率光滑片上孤立持续特征点仍有全时正则增益，需验实际零集。
 
 - [R2542](results/R2542-joint-time-weights-of-three-complete-spline-layers.md) 三层联合调权在中点附近可到 .0971 ppb，但四个输入在 .972 均超过 20 ppb。
+
+- [R2509](results/R2509-integrated-gram-corrections-on-eighty-overlapping-real-polar-patches.md) 真极盘重叠修正在两个早时刻的双网峰值至 .3061 与 .2614 ppb。
