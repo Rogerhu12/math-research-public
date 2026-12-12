@@ -4,4 +4,6 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2239（Two independent original classes from one abelian point orbit cost the product of their orders）**。在阿贝尔域中，一条实际点轨道及其饱和若表示两条独立阶 $p^a,p^b$ 的原通常类，则 $p^{a+b}$ 必整除域次数。几何角色重数至多 $k$ 时，任意 $s>k$ 条独立类的长度和至多为群阶赋值的 $s-1$ 倍。循环域中一轨道可表示的全部标记长度至多为群阶赋值。[完整证明](results/R2239-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md)。
+
 - **R2238（Arbitrary simultaneous quadratic blocks and two actual tame generators for the whole divisible group）**。零首行方向上的二次障碍的每个非零标量投影都有任意大秩。由有限域二次和可同时实现任意多变量二次块，特别在所有剩余维数上实现全正号及可除子空间的同一 Veronese 笔。两生成元驯域上的一条真实 Heegner 迹，恰用 $\delta+1$ 次的二元矩除去固定 $p^w$ 后读整个可除群。所需轴深 $b+w+\lfloor\log_p(\delta+1)\rfloor$。[完整证明](results/R2238-arbitrary-simultaneous-quadratic-blocks-and-two-actual-tame-generators-for-the-whole-divisible-group.md)。

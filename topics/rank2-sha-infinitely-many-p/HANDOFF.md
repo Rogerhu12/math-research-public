@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：74381204a1c483260f22c4de8919f6c72caf2a7c
+最近读过的提交：bab49b20f04036ba10bc9cd96d6f427618d1e648
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2235：Additive-shift independence of the actual theta ratios and many distinct unit tame centers
-
-任意多个不同固定六倍平移的原 theta 比与权在两型素数权进度代数独立。两型密度一的 $p$ 各有 $\gg\sqrt p/\log p$ 个真实两分支皆单位且中心比模 $p$ 互异的非平温和角。内区中心不存在任意固定次数和固定多移位的代数递推。[完整证明](results/R2235-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md)。
-
 ### R2236：One fixed old point represents every ordinary class-group quotient element by a single tame cup
 
 固定 $(-6,3)$，每个大分裂处的 $B_m$ 各元素都由单个驯素数的杯积实现。在指定标记纤维上各值等频，零率 $\rho=1/|B_m|$。若 $\rho>p^{-3m}$，则该素数的通常主部有限。真实根域的主化仍须处理所选驯素数的分支。[完整证明](results/R2236-one-fixed-old-point-represents-every-ordinary-class-group-quotient-element-by-a-single-tame-cup.md)。
@@ -45,3 +41,7 @@
 ### R2238：Arbitrary simultaneous quadratic blocks and two actual tame generators for the whole divisible group
 
 零首行方向上的二次障碍的每个非零标量投影都有任意大秩。由有限域二次和可同时实现任意多变量二次块，特别在所有剩余维数上实现全正号及可除子空间的同一 Veronese 笔。两生成元驯域上的一条真实 Heegner 迹，恰用 $\delta+1$ 次的二元矩除去固定 $p^w$ 后读整个可除群。所需轴深 $b+w+\lfloor\log_p(\delta+1)\rfloor$。[完整证明](results/R2238-arbitrary-simultaneous-quadratic-blocks-and-two-actual-tame-generators-for-the-whole-divisible-group.md)。
+
+### R2239：Two independent original classes from one abelian point orbit cost the product of their orders
+
+在阿贝尔域中，一条实际点轨道及其饱和若表示两条独立阶 $p^a,p^b$ 的原通常类，则 $p^{a+b}$ 必整除域次数。几何角色重数至多 $k$ 时，任意 $s>k$ 条独立类的长度和至多为群阶赋值的 $s-1$ 倍。循环域中一轨道可表示的全部标记长度至多为群阶赋值。[完整证明](results/R2239-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md)。
