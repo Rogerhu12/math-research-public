@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-split-directions-from-the-first-even-layer-when-the-odd-value-map-vanishes**](results/R2119-split-directions-from-the-first-even-layer-when-the-odd-value-map-vanishes.md) 已证明。对 p≡1 mod 4、实际 a₀ 满足 ψ(a₀)=1 的每个可用非平凡轨道，保留颜色群的一个二次分量后得到 f 维匹配空间，f 为轨道大小。至多损失一个阶条件，故单轨已足以给分裂方向。普通二进情形覆盖此前排除的 ψ(7)=1。整点仅需一侧 Uₒ 变换非零，给 H≪ord(ψ)p³。非整点在相应偶赋值条件下也有联合质量限制。
+
+尚有奇商平凡、符号投影不足及单轨有阶障碍的情形。已有方向时仍须处理高度上界以下或真极点平衡的原点。 继续确定奇商变换何时必非零，并压低高度界。
+
 [**R2119-simultaneous-vanishing-on-a-cusp-orbit-and-a-height-bound-by-the-character-period**](results/R2119-simultaneous-vanishing-on-a-cusp-orbit-and-a-height-bound-by-the-character-period.md) 已证明。对任一可用非零分裂方向，令 d 为支撑特征阶的最小公倍数。若对应符号的质量偏差超过 δH，则 H≪δ^{−2}dp³。特别有分裂方向的整点统一有 H≪p⁴，有有界阶方向时 H≪p³。把消失条件分给 s/d 个同符号尖点，在固定半径控制所有系数并只清除二幂分母。
 
 任意增长的 d 仍然允许四次高度，有界 d 的三次上界仍高于线性下界。非整点仍须排除高度在两支均衡的情形。 继续研究同一原点强制重零时的高度代价及未分裂的单轨情形。

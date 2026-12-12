@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b62a4945419f5afafd3fa885588bcd145453c22c。
+最近读过 README 的提交：ff3ef11af6dd02ccd58972b43ee79a902ec93d87。
 
 ## 近期已证明
+
+- [**R2119-split-directions-from-the-first-even-layer-when-the-odd-value-map-vanishes**](results/R2119-split-directions-from-the-first-even-layer-when-the-odd-value-map-vanishes.md) 已证明。对 p≡1 mod 4、实际 a₀ 满足 ψ(a₀)=1 的每个可用非平凡轨道，保留颜色群的一个二次分量后得到 f 维匹配空间，f 为轨道大小。至多损失一个阶条件，故单轨已足以给分裂方向。普通二进情形覆盖此前排除的 ψ(7)=1。整点仅需一侧 Uₒ 变换非零，给 H≪ord(ψ)p³。非整点在相应偶赋值条件下也有联合质量限制。
 
 - [**R2119-simultaneous-vanishing-on-a-cusp-orbit-and-a-height-bound-by-the-character-period**](results/R2119-simultaneous-vanishing-on-a-cusp-orbit-and-a-height-bound-by-the-character-period.md) 已证明。对任一可用非零分裂方向，令 d 为支撑特征阶的最小公倍数。若对应符号的质量偏差超过 δH，则 H≪δ^{−2}dp³。特别有分裂方向的整点统一有 H≪p⁴，有有界阶方向时 H≪p³。把消失条件分给 s/d 个同符号尖点，在固定半径控制所有系数并只清除二幂分母。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-polynomial-runge-bound-independent-of-the-sizes-of-the-detecting-character-orbits**](results/R2119-a-polynomial-runge-bound-independent-of-the-sizes-of-the-detecting-character-orbits.md) 已证明。对 p≡3 mod 4 的奇整点，若有至少两个检测轨道或单轨迹位为零，则 h(J)≪p⁸ log p，绝对有效，不要求 (p−1)/2 有小因子。只在尖点域取一个分裂二次覆盖，以 j,t,Z 显式构造 Runge 函数，包含辅助函数在原点恰好为零的情形。界不含同时覆盖的指数次数。
 
-- [**R2119-splitting-the-cusp-on-simultaneous-lifts-selected-by-the-actual-odd-ordinary-point**](results/R2119-splitting-the-cusp-on-simultaneous-lifts-selected-by-the-actual-odd-ordinary-point.md) 已证明。对 p≡3 mod 4 的奇整点，在符号自相关非零且能检出 7 的特征中任选 l 个 Frobenius 轨道，总大小 f。原点有次数 2^f 的几何连通有理提升，至少有 2^{l−1} 个有理尖点轨道。这样的特征总存在，单轨时给出再分裂的显式迹条件。用实际单位符号与同一尖点的领先系数匹配，其他尖点的阶证明几何独立性。
-
 ## 当前缺口和工作文件
 
-任意增长的 d 仍然允许四次高度，有界 d 的三次上界仍高于线性下界。非整点仍须排除高度在两支均衡的情形。
+尚有奇商平凡、符号投影不足及单轨有阶障碍的情形。已有方向时仍须处理高度上界以下或真极点平衡的原点。
 
-继续研究同一原点强制重零时的高度代价及未分裂的单轨情形。
+继续确定奇商变换何时必非零，并压低高度界。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
