@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-separation-from-all-rational-supersingular-vertices**](results/R2119-simultaneous-separation-from-all-rational-supersingular-vertices.md) 已证明。每个有理超奇异起点 x，固定 ℓ=101 或 103，每个 q 在 cp^{1/8} 到两倍之间，有一个终点在 T_{ℓq}[x] 中系数恰为 w_x，且在任一别的有理起点或别的 1、ℓ、q′、ℓq′ 级均无贡献。将跨起点碰撞同源与 Frobenius 共轭比较，迫使小自同态交换。
+
+把超奇异点同时分离传到原有理点自由 Hecke 轨道，不经 Merel 非平凡假设。 从已发表的极小正则模型直接提取不同普通权分支之间的分量群读数。
+
 [**R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion**](results/R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion.md) 已证明。3 主部指数和循环性也准确落到有理尖点子群，故原 J_ns⁺(p) 的全部奇数阶有理扭点均来自尖点。由权二 Hasse 不变量和相反留数排除最高一层，降一层后在 étale 钻石覆盖上控制指数，并在特征三处理野分歧稳定子。
 
 需控制实际有理点与 CM 迹对应的自由点的局部 Kummer 值及相遇强制的整除性。 在同一射影直线分裂域内比较不同目标的 Kummer 映射及有理扭点消去。

@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-simultaneous-separation-from-all-rational-supersingular-vertices**](results/R2119-simultaneous-separation-from-all-rational-supersingular-vertices.md) 已证明。每个有理超奇异起点 x，固定 ℓ=101 或 103，每个 q 在 cp^{1/8} 到两倍之间，有一个终点在 T_{ℓq}[x] 中系数恰为 w_x，且在任一别的有理起点或别的 1、ℓ、q′、ℓq′ 级均无贡献。将跨起点碰撞同源与 Frobenius 共轭比较，迫使小自同态交换。
+
 - [**R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion**](results/R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion.md) 已证明。3 主部指数和循环性也准确落到有理尖点子群，故原 J_ns⁺(p) 的全部奇数阶有理扭点均来自尖点。由权二 Hasse 不变量和相反留数排除最高一层，降一层后在 étale 钻石覆盖上控制指数，并在特征三处理野分歧稳定子。
 
 - [**R2119-pairing-arbitrary-local-points-on-the-original-normalizer**](results/R2119-pairing-arbitrary-local-points-on-the-original-normalizer.md) 已证明。任意两个 X_ns⁺(p)(Q_p) 点之差的普通 Kummer 配对为 p^{−3log(Φ₁/Φ₂)} 模 m 次幂。无特征零同源和原域好约化要求。利用 p 级惯性排除形变参数赋值小于一，再在闭圆盘上比较。全局有理点对给出所有相遇素数上的幂剩余条件。
