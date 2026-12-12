@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2726：Near-full orders after deleting one fixed rational pair and an exact cancellation with positive root number
-
-给定 $M,\epsilon,\eta$，某固定 $-1$ 子进度与一对固定有理标记，在相对上密度至少 $1-\eta$ 的 $q$ 上，被删一对和其余全部原项的张量阶都至少 $q^{1-\epsilon}$。正号秩四曲线 $234446\mathrm a1$ 在 $q\equiv-1\bmod420$ 上可使两量严格相消。[完整证明](results/R2726-near-full-orders-after-deleting-one-fixed-rational-pair-and-an-exact-cancellation-with-positive-root-number.md)。
-
 ### R2727：One fixed primitive exterior valuation within a power-saving distance of almost every original prime index
 
 长度 $X^{1-\delta}$、$\delta<1/5$ 的短区间内，几乎每行 $q$ 在 $q$ 下方有许多同一非零赋值 $D^*$ 的素方向，对所有 $t\nmid D^*$ 同时给单位三角子式。[完整证明](results/R2727-one-fixed-primitive-exterior-valuation-within-a-power-saving-distance-of-almost-every-original-prime-index.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2728：A single integral torus character and the full Brandt array in global CM point reductions
 
 对每个 $K$ 分裂、固定第二域惰性的充分大 $q$，一枚范数 $\ll q$ 的整环面特征与导子 $\ll q$ 的全局 CM 点在连通约化中给出完整 Brandt 表，无 $q+1+a_q(B)$ 整除条件。[完整证明](results/R2728-a-single-integral-torus-character-and-the-full-brandt-array-in-global-cm-point-reductions.md)。
+
+### R2729：A nonisotropic local line and integral global cofactors at a completely split residual conductor
+
+非 CM 曲线大素数且无局部残余不变量时，在完全分裂驯导子的非平凡角色整商上 Kato 向量可被全局余子式整除。用非迷向局部线和惯性、Frobenius 双参数排除公共高度一因子，不假设普通。[完整证明](results/R2729-a-nonisotropic-local-line-and-integral-global-cofactors-at-a-completely-split-residual-conductor.md)。

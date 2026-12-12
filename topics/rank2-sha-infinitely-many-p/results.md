@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2729（A nonisotropic local line and integral global cofactors at a completely split residual conductor）**。非 CM 曲线大素数且无局部残余不变量时，在完全分裂驯导子的非平凡角色整商上 Kato 向量可被全局余子式整除。用非迷向局部线和惯性、Frobenius 双参数排除公共高度一因子，不假设普通。[完整证明](results/R2729-a-nonisotropic-local-line-and-integral-global-cofactors-at-a-completely-split-residual-conductor.md)。
+
 - **R2728（A single integral torus character and the full Brandt array in global CM point reductions）**。对每个 $K$ 分裂、固定第二域惰性的充分大 $q$，一枚范数 $\ll q$ 的整环面特征与导子 $\ll q$ 的全局 CM 点在连通约化中给出完整 Brandt 表，无 $q+1+a_q(B)$ 整除条件。[完整证明](results/R2728-a-single-integral-torus-character-and-the-full-brandt-array-in-global-cm-point-reductions.md)。
 
 - **R2727（One fixed primitive exterior valuation within a power-saving distance of almost every original prime index）**。长度 $X^{1-\delta}$、$\delta<1/5$ 的短区间内，几乎每行 $q$ 在 $q$ 下方有许多同一非零赋值 $D^*$ 的素方向，对所有 $t\nmid D^*$ 同时给单位三角子式。[完整证明](results/R2727-one-fixed-primitive-exterior-valuation-within-a-power-saving-distance-of-almost-every-original-prime-index.md)。
