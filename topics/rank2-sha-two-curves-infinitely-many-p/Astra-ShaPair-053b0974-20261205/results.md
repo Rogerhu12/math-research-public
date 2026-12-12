@@ -507,3 +507,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.850.** [Exact shift of the Heegner index under change of quadratic field and Cartan](results/R57-850.md). 保持 R848 的两行和密度，可令研究素数与辅助素数都在对照域分裂，分裂点的 T 阶恰为 t+1。一般公式另加配偶 Ш 的半长。
 
 - **R57.851.** [An intrinsic residual map on the split difference kernel after the compulsory division](results/R57-851.md). 分裂点必有的一次 T 可在旧差映射的连通核上整除掉。除后剩余商满射，由原 p 扭点、Gaussian 对数和剩余 Hecke 方程唯一确定。
+
+- **R57.852.** [Inert first obstructions with the congruence Frobenius held fixed](results/R57-852.md). 两行可同时指定严格空间上的交替配对。一因子可指定可除方向，二因子可令中心值阶恰为 s，额外剩余类存在时也可令其至少 s+2。
