@@ -327,3 +327,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.760.** [All denominator layers of the corrected primitive by a vanishing sum over each wild orbit](results/R57-760.md). 按第一次 p 同源分组，每组 p 个留数之和精确为零。利用该消去和不同理想，证明校正后的 CJ 每一层首分母的准确位置和首位，包括任意高的 p 幂共振。
 
 - **R57.761.** [The full inert exponent from one trace of a fixed primitive over the p neighbors](results/R57-761.md). 在所有大惰性 p，固定原函数 J 在偶周期首圈 p+1 个点上的迹的赋值恰为 1+e。给出任意深度的同余和代数对数展开，第 j 层迹赋值至少为 j。若 G1 失败，两条迹在每个充分大的惰性素数处必须精确为零。
+
+- **R57.762.** [A fixed algebraic substitution for infinitely many research primes and a simultaneous denominator saving](results/R57-762.md). 固定十三个高斯旋转，每个大区间 [X,2X] 有至少常数乘 X/log² X 个惰性 p 适用。在这些 p，固定差分解的半径由通常主部有限性精确决定。若 G1 失败，两行对照 N/(p+1) 的分母节省均至少为常数乘 N log log N。
