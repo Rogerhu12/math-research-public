@@ -459,3 +459,5 @@
 - Two physical torus deformations retain the complete 435-interval rolling tube. Harmonic transport with normal motion gives a sampled metric error of .322719. Recombining the period-loaded shapes with an early physical scaling gives .318181, with both signed macros certified. [Physical tori and their separate diameter bounds](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#two-new-rolling-tori-from-harmonic-transport-and-independent-period-loads).
 
 - Real moving outlet assembly: every point of the true twisting spoke now passes both ordered .700 normal tests against the complete screw annulus and the return circle. Eleven and 43 unresolved coarse pitch ranges were fully refined to zero. [Proof, near normalization and coverage](results/R940-all-mixed-feet-of-the-twisting-spoke-against-the-actual-pitched-annulus-and-the-rigid-return-circle.md).
+
+- R940 已证明 [正曲率有限周长区必脐](results/R940-a-finite-perimeter-definite-region-of-the-peak-sphere-is-umbilic-without-any-sign-hypothesis.md) K≥δ>0无需预定符号，借梯度度数把两号分出有限周长。K₊属BV则正值只许k²，迹属BV则整片圆（无间隙假设）。

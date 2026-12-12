@@ -434,3 +434,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - Real moving outlet assembly: every point of the true twisting spoke now passes both ordered .700 normal tests against the complete screw annulus and the return circle. Eleven and 43 unresolved coarse pitch ranges were fully refined to zero. [Proof, near normalization and coverage](results/R940-all-mixed-feet-of-the-twisting-spoke-against-the-actual-pitched-annulus-and-the-rigid-return-circle.md).
 
 - 2026-12-12 18:53:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两中面直接迁移失败](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-physical-continuation-from-seventeen-poses-to-the-five-pose-center-fails-at-all-six-new-labels) 四步真锚位差插值到五姿靶，六张新增姿全焦越界，最佳586 ppm。另走同靶弦中点细化。 在 .github/workflows/arclength-oval-direct-physical-positions.yml 另接首大隙四层真弦与逐中点求解。
+
+- 2026-12-12 19:04:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正曲率有限周长区必脐](results/R940-a-finite-perimeter-definite-region-of-the-peak-sphere-is-umbilic-without-any-sign-hypothesis.md) K≥δ>0无需预定符号，借梯度度数把两号分出有限周长。K₊属BV则正值只许k²，迹属BV则整片圆（无间隙假设）。
