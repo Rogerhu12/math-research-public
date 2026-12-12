@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-fixed-length-products-of-the-oriented-theta-ratios-at-every-integral-height**](results/R2119-fixed-length-products-of-the-oriented-theta-ratios-at-every-integral-height.md) 已证明。若 log⁺|j|≥cp（含所有充分大的整 j），任意 M≥p^ν 个保留极化中，固定 k 阶不同 U₅ 的乘积取值至少 M^k p^{−o(1)} 种。因此所有高度下原虚二次域内的乘法秩与支撑分裂素数个数均趋于无穷。利用椭圆函数最近零极点及正弦子和剔除法处理退化参数。
+
 - [**R2119-three-dual-frequencies-and-an-explicit-saving-for-supersingular-incidences**](results/R2119-three-dual-frequencies-and-an-explicit-saving-for-supersingular-incidences.md) 已证明。1/3≤u<1/2 时，三个对偶频率可确定足够少的二维提升格，乘法高阶矩限制一维方向，超奇异关联数为 O_u(p^{1+u−(1/2−u)/500})。在几乎全高及非全分裂质量界中可取 η=(1/2−u)/1500。
 
 - [**R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half**](results/R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half.md) 已证明。通过投影图的实部把反交换格的差限制在同一个秩一矩阵族，再按齐次短方向控制变模迹同余。超奇异关联的幂节省扩至 1/5≤u<1/2，故任意 1/4<u<1/2 的 p^{u+o(1)} 族均有几乎全高结论，整非整皆可。
