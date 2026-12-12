@@ -267,3 +267,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.730.** [One rational rank-one projector through all ordinary congruence weights](results/R57-730.md). 将完整 theta 迹在取原点前求和，给出显式左右本征向量。所有 L−1 整除 m 的大分裂 L 处，剩余 CM 本征值为单根，投影分母 N_m 是单位，补空间剩余谱仅有 0、±1。
 
 - **R57.731.** [Removing every local unit condition: fixed Gaussian products and a cubic difference at all indices](results/R57-731.md). 两个固定高斯数对序列均无局部整除筛选。三次差分在任意指标为研究位置单位，精确给野主部及全部奇驯阶；跨素数同一个 (U⁴−1)³ 差分在 G1 失败下逐层满足全指标同余，筛后射线上只需取四次幂。
+
+- **R57.732.** [The exact ordinary projection of every mixed monomial on the original two rows](results/R57-732.md). 固定非零有理数列 V_d(D)=h_D T_{d,D}/N_D 无需局部周期。每个普通匹配素数处它精确校准原对数旧分量，并同时给所有非负指数混合单项式的投影，含两端修正。
