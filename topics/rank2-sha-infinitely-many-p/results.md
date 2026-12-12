@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2582（Prescribing all quadratic Monsky nullities and isolating the original usual group over growing tame fields）**。四素数有向图使多二次角色的纯二 Selmer 维数按任意 $f(0)=0$ 取 $2(1-f(x))$。取仅原点为零，得固定无限多二次域 $H_\infty$ 上整点不增，各奇 $p$ 通常主部的可除部分全来自原域。密度一 $p$ 可在共享分歧 $q$ 的整环类塔上消去可增长多二次组合的全部非平凡属主部，仍须界原分量。[完整证明](results/R2582-prescribing-all-quadratic-monsky-nullities-and-isolating-the-original-usual-group-over-growing-tame-fields.md)。
+
 - **R2581（A total bound for the long cyclic factors and divisible parts at all exceptional ray directions）**。沿 R2577 整条射线，例外多项式 $P$ 的根重数逐点限制相对范数核阿贝尔簇通常主 Selmer 对偶的超长 Smith 因子数。长度超过一般最大值者（含全部自由因子）合计至多 $\deg P\le u$。整个合成域相对 $\rho^r,\chi$ 子域的点秩与通常主群可除余秩总增量至多 $2\varphi(r^m)u$，包含所有例外方向。[完整证明](results/R2581-a-total-bound-for-the-long-cyclic-factors-and-divisible-parts-at-all-exceptional-ray-directions.md)。
 
 - **R2580（One fixed semiabelian point reads the two usual Kummer rows by a Frobenius commutator at both study types）**。固定半阿贝尔扩张的真点 $W\mapsto P$、同一 adelic $\sigma$，两型所有大 $p,e$。任意全裂 $q$ 的 $[g,\sigma g\sigma^{-1}]$ 在真实全除域精确给出 $\pm2J^2 e_{p^e}(\kappa_q P,\kappa_q Q)$，读到通常两行的行列式，无两槽 Frobenius 商。待使 R2576 的支撑强制真中心非零。[完整证明](results/R2580-one-fixed-semiabelian-point-reads-the-two-usual-kummer-rows-by-a-frobenius-commutator-at-both-study-types.md)。
