@@ -71,6 +71,23 @@ def run(options, root, out):
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
     joint=options['joint_time_sections']
+    if joint.get('area_control_nodes'):
+        import copy
+        schedule=joint['area_control_nodes']
+        used=[]
+        for index in schedule['knot_indices']:
+            first=min(index,53)
+            selected=copy.deepcopy(options)
+            request=dict(schedule['disk'],family='T18',time_interval=first,time_fraction=[index-first,1])
+            selected['joint_time_sections']['directed_full_disk']=request
+            folder=out/f'physical-chebyshev-angle-{index}';folder.mkdir(exist_ok=True)
+            directed_full_disk(selected,root,folder,copy.deepcopy(cfg),raw)
+            record=json.loads((folder/'directed-area-and-integrated-mean-curvature-of-the-true-calibrated-sphere.json').read_text())
+            assert record['angular_range']==[0,options['quadrant']]
+            used.append(dict(angle_knot=index,area=record['area'],mean=record['integrated_mean_curvature'],leaves=record['leaves']))
+            (out/'directed-selected-angle-areas-of-the-full-t18.json').write_text(json.dumps(used,indent=2)+'\n')
+            print('TRUE T18 AREA FOR WHOLE-TIME BERNSTEIN BOUND',index,record['area'],flush=True)
+        return
     if joint.get('intrinsic_point_witnesses'):
         import r940_certify_the_intrinsic_focal_resultant_on_the_analytic_radial_cells_of_the_actual_time_polynomial_sphere as focal
         import copy
