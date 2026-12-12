@@ -463,3 +463,26 @@ Substitution, with outward rounding and \(J_0=A_0-(M_0,P_x,P_y,P_z)\cdot v\), gi
  1.05301806<v_z<1.05301838 .
 \]
 Thus the hypotheses on the true *initial* invariant and dual vector in the sufficient window above are now certified. These initial data also apply to physical corrections whose actual initial coefficients are exactly zero. The time-dependent residuals and the radius of a changed movie require separate estimates. Native run 48977288399, job 150641577458, artifact 16618209865, SHA-256 `7b6c2d31aeab862cdaa29c25b7fc9e23a3d6a1e7d4f2e1b8838aff778a7f7753`.
+
+### The free initial parallel offset and the best inherited diameter margin
+
+Use \(d_0=1\). Denote the parallel and three width *increments* supplied by the five equations by \(j_t,s_i(t)\), with zero initial values. A constant initial parallel displacement \(z\) and constant initial half-widths \(w_i\) add to these increments. Any \(w_i\ge\sup_t[-s_i(t)]\) gives nonnegative widths. An arbitrarily small strict enlargement supplies positive widths when required.
+
+For a closed embedded surface of reach at least \(r\), its oriented parallel at distance \(z\), \(|z|<r\), has support function precisely \(h(n)+z\) in every unit direction \(n\). A maximizing support point has outer normal \(n\) and gives the lower bound. For \(z\ge0\) the upper bound follows from \(n\cdot N\le1\). For \(z<0\) the ball of radius \(-z\) about \(X+zN\) lies in the enclosed body, giving \(n\cdot (X+zN)-z\le h(n)\). For the mirror insertions the support adds \(\sum_i w_i|n_i|\). Reflect an old support point into the closed orthant of \(n\) and select the outward translated representative at a strip or corner. All inserted points satisfy the reverse bound by folding to an old point. These formulas hold with nonconvex original images. If \(D_w\) is the true initial diameter after these same insertions at \(z=0\), the actual initial diameter with parallel \(z\) is therefore **exactly** \(D_w+2z\).
+
+Write \(r_t\) for any available lower bounds on the actual precursor reaches and set
+\[
+ B=\inf_t(d_t r_t-j_t),\qquad C=\inf_t(d_t r_t+j_t).
+\]
+On the admissible parallel branch the previously proved transfer gives a new all-time reach at least \(\min(B-z,C+z)\). After subtracting one tenth of the actual new diameter this certificate gives
+\[
+ \min(B-1.2z,C+.8z)-D_w/10.
+\]
+Its maximum occurs at \(z=(B-C)/2\) and equals \(.4B+.6C-D_w/10\). The same formula applied to lower bounds for \(B,C\) gives a specified sufficient choice. A positive resulting margin and a positive predicted reach put every parallel on its regular branch. Increasing any of the widths increases \(D_w\) monotonically, so the least allowed widths optimize this particular guaranteed margin. Each later geometrical property, including the terminal marked inequality after moving the initial surface, uses its corresponding corrected body.
+
+There is a cancellation for this actual three-arc initial sphere. Let \(v=(B_{\rm mat}^{-1}a_0)_0\) and \(b=(B_{\rm mat}^{-1})_{00}=(4\pi-3\pi^2/2)^{-1}\), with \(B_{\rm mat}\) the five-quantity matrix above. If the three periods stay fixed, write \(x=A_t-A_0,\ m=M_t-M_0,\ J=J_0+x-2vm-bm^2,\ d=\sqrt{J_0/J}\). The parallel increment is \(j=v(1-d)-dbm\). For either sign \(p\in\{-1,1\}\), put \(w=[\sqrt{J_0}(\sqrt J+\sqrt{J_0})]^{-1}\). Algebra gives
+\[
+ dr+p j-r
+ =d\big[-w(r-pv)x+(2wv(r-pv)-p b)m+w(r-pv)b m^2\big].
+\]
+Use the directed enclosures for \(J_0,v\) above and \(-.446821<b<-.446819\). Under the sufficient true all-time windows \(|x|\le5\,10^{-7},\ |m|\le10^{-5}\) one has \(d<1.0000184,\ 1.582974<w<1.583052\). For \(r=.298721\), the three absolute coefficient bounds inside the brackets are respectively \((.406929,.005502,.181825)\) for the plus sign and \((1.352711,1.056784,.604421)\) for the minus sign. These inequalities follow by multiplying the indicated scalar intervals, with \(r-v<0<r+v\). Thus \(B>.29870975,\ C>.29872074\). The explicit fixed parallel \(z=-.000005495\) guarantees reach \(>.298715245\) and decreases the actual initial diameter by .000010990. It suffices that **\(D_w<2.9871634\)** before this initial parallel shift. The integral windows and the precursor tube remain hypotheses for the changed continuous movie. The coefficients and the diameter improvement use the certified initial sphere, and the time test involves both moments with their signs intact.
