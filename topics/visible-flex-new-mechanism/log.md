@@ -422,3 +422,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 C [逐材主率和正宽指点测球同时守恒](results/R940-one-thick-moving-sphere-keeps-both-pointwise-principal-curvatures-and-all-small-pointed-intrinsic-and-embedded-ball-laws.md)：每个材标两主率、面积元、II−I/r固定，每个d≤.0009的嵌入内蕴测球（含全距离）面积律不变。D₀<2.691122、全管≥.270259、两签>.33562807D₀、去标>.18245055D₀。另一真环钟同球全谱 E<.548783。
 
 - 2026-12-12 16:25:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [峰物正K开片](results/R940-the-gaussian-curvature-of-the-saturated-peak-cannot-stay-in-any-open-positive-subinterval.md) 同峰物任开片K>0 a.e.即每子片ess sup K=R⁻²，故实际K不能连续。未把近靶当同K。须控双号双饱和。
+
+- 2026-12-12 B 实证 [T18全时共同面积及55个有宽度的双矩时窗](results/R940-two-positive-mirror-widths-and-a-degree-45-schlafli-primitive-price-both-moments-on-the-whole-degree-eighteen-sphere.md#a-complete-exactly-equal-area-sphere-with-a-second-exact-moment-on-55-certified-time-neighborhoods)。28个完整时钟给连续面积差∈(−.000156829,.000634128)。新电影的整管>.29901999、初径<2.989938、终双签>.30004D₀、去标距>.000111、静靶误差<.00730。55处|Δφ|≤.00070均再有精确总均曲。八个开面仍须全域1 ppm。
