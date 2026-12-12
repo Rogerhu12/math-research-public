@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3adae5aa82b92f101f400d460eb63389298fff53
+Latest README comparison: bdc3254e3dc896ad8dc78a0793de354e0e921bb6
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/1e81f83064ecae2cdbda11cab4eafd5c23d596a7/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -37,3 +37,5 @@ Latest README comparison: 3adae5aa82b92f101f400d460eb63389298fff53
 [R2822](results/R2822-four-genuine-consecutive-decreases-at-each-interior-peak.md) 固定 B、同一时域和全部材料方向，两个难段各自及并集已从二次到有理插值证明连续四次真下降。
 
 [R2683](results/R2683-original-b-signed-and-positive-homotopy.md) 原 B 在 .972 的正负同伦中，直接拟合十二个实际位置方向的两网峰值降到 .01675 ppb 以下。
+
+[R2826](results/R2826-the-full-curvature-of-the-first-rational-peak-and-its-polynomial-homotopy.md) 第 8 段 [1/3,5/12] 的十六次与有理运动之间整条同伦已证全时 reach 大于 .3307，含两极。

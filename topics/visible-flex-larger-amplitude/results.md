@@ -51,3 +51,5 @@
 - [R2822](results/R2822-four-genuine-consecutive-decreases-at-each-interior-peak.md) 固定 B、同一时域和全部材料方向，两个难段各自及并集已从二次到有理插值证明连续四次真下降。
 
 - [R2683](results/R2683-original-b-signed-and-positive-homotopy.md) 原 B 在 .972 的正负同伦中，直接拟合十二个实际位置方向的两网峰值降到 .01675 ppb 以下。
+
+- [R2826](results/R2826-the-full-curvature-of-the-first-rational-peak-and-its-polynomial-homotopy.md) 第 8 段 [1/3,5/12] 的十六次与有理运动之间整条同伦已证全时 reach 大于 .3307，含两极。
