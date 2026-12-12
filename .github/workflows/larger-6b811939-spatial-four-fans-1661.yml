@@ -7,13 +7,14 @@ permissions:
   contents: read
   actions: read
 jobs:
-  waist:
+  science:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 290
     strategy:
       fail-fast: false
+      max-parallel: 3
       matrix:
-        slab: [0,1,2]
+        part: [0,1]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -33,177 +34,117 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: spline-signed-common
-          run-id: 48887082895
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
           name: twelve-joint-source
           run-id: 48892791780
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/native
-      - name: Bound the actual material Hessian and position on each proposed shoulder prefix
-        run: |
-          set -euo pipefail
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cd "$RUNNER_TEMP/native"
-          cat > shoulder_second.py <<'SECOND'
-          from pathlib import Path
-          import numpy as np,json,sys,hashlib
-          import whole as H
-          def run(t):
-              rr,yy,U,V,wt,seam=H.loadbody();angles=H.angles(12);f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
-              ls=[.6,.8,1.,1.3,1.6,2.,2.4,2.8,3.1];hmax=np.zeros(len(ls));xmax=np.zeros(len(ls))
-              with np.load('correction0.npz',allow_pickle=False) as d:cor=d['bounds'].copy()
-              for j in range(len(rr)-1):
-                  keep=np.array(ls)>rr[j]
-                  if not np.any(keep):continue
-                  a,wr=H.finite_radial(rr,U[t],j,0,V[t],seam);nr=len(wr);z=np.empty((12,4,3))
-                  for k,slot in enumerate((0,3,4,5)):
-                      for axis in range(3):
-                          tab=g if (axis==1)^(slot==4) else f
-                          bits=(a[:,:,slot,axis]@tab.T).reshape(26,nr,12,51)
-                          l=bits.min(axis=(0,1,3))-8.e-8;h=bits.max(axis=(0,1,3))+8.e-8
-                          if k:
-                              l+=cor[0,4*t:4*t+4,j,:,slot-1,axis].min(axis=0)
-                              h+=cor[1,4*t:4*t+4,j,:,slot-1,axis].max(axis=0)
-                          else:l-=.000670496;h+=.000670496
-                          z[:,k,axis]=np.maximum(abs(l),abs(h))*(1+5.e-13)+1.e-13
-                  r=np.linalg.norm(z,axis=-1)*(1+1.e-12)+1.e-12
-                  a,b,c=r[:,1:].T;m=.5*(a+c)+np.hypot((a-c)/2,b)
-                  hmax[keep]=np.maximum(hmax[keep],max(m)*(1+1.e-12)+1.e-12);xmax[keep]=np.maximum(xmax[keep],max(r[:,0]))
-              Path('shoulder-second.json').write_text(json.dumps(dict(L=ls,raw=hmax.tolist(),pos=xmax.tolist())))
-              print('SHOULDER_RAW',t,hmax.tolist(),xmax.tolist(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          SECOND
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u shoulder_second.py ${{ matrix.slab }}
-          cp shoulder-second.json "$RUNNER_TEMP/data/"
-      - name: Enclose the two material speeds and the Gauss curvature of a fixed-metric waist continuation
+          path: ${{ runner.temp }}/data
+      - name: Enclose the true Gaussian curvature sign and position on every material root
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          old=0bcfb25d7ceb140a811cb9ac9b8d0cba7d3f8b5e
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
-          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > waist.yml
-          python - <<'RESTORE'
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > quick_flat.py <<'FLAT'
+          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
           from pathlib import Path
-          s=Path('waist.yml').read_text()
-          for n,tag in [('fixed_local.py','PREVIOUS_FIXED'),('waist.py','WAIST_WORD')]:
-              text=s.split("          cat > "+n+" <<'"+tag+"'\n",1)[1].split('          '+tag+'\n',1)[0]
-              text=''.join(x[10:] if x.startswith(' '*10) else x for x in text.splitlines(keepends=True))
-              if n=='waist.py':
-                  a=text.index('    arr=np.array([[rounded(pc[i,j])')
-                  b=text.index('    return arr,den',a)+len('    return arr,den')
-                  text=text[:a]+'    return pc,dc'+text[b:]
-              Path(n).write_text(text)
-          RESTORE
-          cat > extension.py <<'EXTENSION'
-          """Enclose physical speed, signed turning, and Gauss-imposed transverse curvature on the entire normalized waist."""
-          from pathlib import Path
-          import json,hashlib,sys,math
+          import json,hashlib,sys
           import numpy as np
-          from flint import arb,arb_mat as AM,ctx
-          import waist as W
-          from functools import lru_cache
-          def ct(n):
-              cs=[(arb.pi()*j/n).cos() for j in range(2*n)]
-              return AM([[cs[k*j%(2*n)] for k in range(n+1)] for j in range(n+1)])
-          def dc(n):
-              C=ct(n)
-              return AM([[C[j,k]*2/n/(2 if j in (0,n) else 1)/(2 if k in (0,n) else 1) for j in range(n+1)] for k in range(n+1)])
-          def to_float(a):
-              v=float(a.mid());assert abs(a-W.ax(v))<arb('2e-15')*abs(a)+arb('1e-48')
-              return v
-          def matrix(a):
-              return np.array([[to_float(a[i,j]) for j in range(a.ncols())] for i in range(a.nrows())])
-          def evaluate(s):
-              ctx.prec=320;P,D=W.coefficients(s);M=W.M;d=137;n=2*d;m=57
-              from fixed_local import L0,zinit,d as lowd,k as lowk
-              old=W.old(0)[0];extra=W.projected(L0,zinit[None],lowd,lowk)[0];p0=[W.aq(a+b) for a,b in zip(old,extra)]
-              CT=ct(n);time=AM([[CT[j,k] for k in range(d+1)] for j in range(n+1)])
-              co=[(arb.pi()*j/(2*m)).cos() for j in range(4*m)]
-              si=[(arb.pi()*j/(2*m)).sin() for j in range(4*m)]
-              qmat=[AM([[v[(j*k)%(4*m)] for j in range(m+1)] for k in range(M)]) for v in (co,si)]
-              jets=[];initial=[]
-              for h in range(7):
-                  z=AM([[P[i,h*M+k] for k in range(M)] for i in range(d+1)]);g=qmat[int(W.SIN[h])]
-                  jets.append(time*z*g);initial.append(AM([[p0[h*M+k] for k in range(M)]])*g)
-              dd=time*D;Z=[[] for j in range(4)];I=[[] for j in range(4)];bad=None;maximum=(0.,None)
-              for j in range(m+1):
-                  a,b,c,l,e,g,h=[v[0,j] for v in initial]
-                  for arr,x in zip(I,[a*a,b*b+c*c,c*l-b*e,b*h-c*g]):arr.append(x)
-              for i in range(n+1):
-                  zz=[[] for _ in range(4)]
-                  for j in range(m+1):
-                      a,b,c,l,e,g,h=[v[i,j] for v in jets];aa=a*a;ss=b*b+c*c;N=b*h-c*g
-                      for arr,x in zip(zz,[aa-dd[i,0]**2*I[0][j],ss-dd[i,0]**2*I[1][j],ss,N]):arr.append(x)
-                      if N>0 or N<0:
-                          ratio=abs(I[2][j]*I[3][j])*ss/(I[0][j]*I[1][j]*I[1][j].sqrt()*abs(N))
-                          if float(ratio.mid())>maximum[0]:maximum=float(ratio.mid()),[i,j,str(ratio),str(N)]
-                          if ratio>arb('3.0229') and bad is None:bad=[i,j,str(ratio),str(N)]
-                  for w,a in zip(Z,zz):w.append(a)
-              ht,hq=dc(n),dc(m)
-              J=[matrix(ht*AM(z)*hq.transpose()) for z in Z]
-              I=[matrix(AM([z])*hq.transpose()) for z in I]
-              den=matrix(D).ravel()
-              aw=AM([[D[i,0]*p0[k]-P[i,k] for k in range(M)] for i in range(d+1)])
-              return J,I,den,matrix(aw)
-          @lru_cache(maxsize=80)
-          def cosines(n):
-              # cos(pi*j/(2n)) on exact multiples, used for centers and endpoints.
-              return np.array([W.rounded((arb.pi()*j/(2*n)).cos()) for j in range(4*n)])
-          def field(a,nt,nq,order):
-              # Bounds on a mixed cosine polynomial and its true longitude derivatives of the indicated order.
-              kt=np.arange(a.shape[0]);kq=np.arange(a.shape[1]);ut=np.outer(2*np.arange(nt)+1,kt);uq=np.outer(2*np.arange(nq)+1,kq)
-              ct=cosines(nt);cq=cosines(nq);T=ct[ut%(4*nt)];Td=-ct[(nt-ut)%(4*nt)]*kt
-              Q=cq[(uq+order*nq)%(4*nq)];Qd=-cq[(nq-uq-order*nq)%(4*nq)]*kq
-              b=a*(2.*kq)**order;at=T@b;v=at@Q.T;dt=(Td@b)@Q.T;dq=at@Qd.T
-              ab=np.abs(b);tm=ab.sum(1);qm=ab.sum(0);HT=np.pi/(2*nt);HQ=np.pi/(2*nq)
-              e=HT*abs(dt)+HQ*abs(dq)+.5*HT*HT*((kt*kt)@tm)+HT*HQ*(kt@ab@kq)+.5*HQ*HQ*((kq*kq)@qm)
-              e=e*(1+1.e-10)+1.e-10*(ab.sum()+HT*(kt@tm)+HQ*(kq@qm))+1.e-35
-              return v-e,v+e
-          def amp(ab):return np.maximum(abs(ab[0]),abs(ab[1]))
-          def run(s):
-              J,I,den,aw=evaluate(s);nt=384;nq=192
-              dl,dh=field(den[:,None],nt,1,0);dm=float(dl.min());assert dm>0
-              ah=[];m=np.arange(aw.shape[1])
-              for i in (0,1,2):
-                  # Common denominator has no longitude dependence.
-                  ah.append(float(np.sum(abs(aw)*m**i)*(1+1.e-10)/dm+1.e-34))
-              zlo,zhi=field(J[2],nt,nq,0);sl0=np.sqrt(zlo)/dh;sl1=np.sqrt(zhi)/dl
-              i0,i1=field(I[1],nt,nq,0);u0=np.sqrt(i0);u1=np.sqrt(i1)
-              assert np.min(sl0)>.2 and np.min(u0)>.2
-              stprime=amp(field(J[2],nt,nq,1))/(2*sl0*dl**2);s0prime=amp(field(I[1],nt,nq,1))/(2*u0)
-              H=sl0*(sl0+u0);Hp=stprime*(2*sl1+u1)+sl1*s0prime
-              e=amp(field(J[1],nt,nq,0))/dl**2;ep=amp(field(J[1],nt,nq,1))/dl**2
-              rel=np.minimum(e/H,3.701e-9);relp=ep/H+rel*Hp/H
-              dp=rel*sl1;dd=relp*sl1+rel*(stprime+3.022*sl1**2)
-              # A shortest path from the common basepoint uses at most two mirror quadrants.
-              dmax=np.max((np.pi/nq)*np.sum(dp,axis=1))
-              B=np.array([dmax,np.max(dp),np.max(dd),*ah])*(1+5.e-9)+1.e-26
-              dmax,dp,dd,b,bp,bpp=B
-              body=json.loads(Path('shoulder-second.json').read_text());rec=[]
-              for L,raw,pos in zip(body['L'],body['raw'],body['pos']):
-                  smin=.22777
-                  vx=1.875*dmax/L+2.875*b;vq=dp+L*bp
-                  vxx=6*dmax/L**2+9.75*b/L;vxq=1.875*dp/L+2.875*bp;vqq=dd+L*bpp
-                  op=np.hypot(vx,vq)*(1+1.e-10)+1.e-24
-                  hess=(.5*(vxx+vqq)+np.hypot(.5*(vxx-vqq),vxq))*(1+1.e-10)+1.e-24
-                  dr=op/smin;normal=dr*(1+2*dr*dr+1.e-9)+1.e-24;assert dr<.01
-                  gram=(7.400849e-9+2*np.sqrt(1+7.400849e-9)*dr+dr*dr)*(1+1.e-9)+1.e-21
-                  cur=(3.0229+(hess+normal*raw)/smin**2)/(1-dr)**2*(1+1.e-11)+1.e-12
-                  move=(dmax+L*b)*(1+1.e-9)+1.e-24
-                  support=.11476-move-normal*(pos+2*.3308)-1.e-9
-                  rec.append([L,raw,op,hess,move,gram,cur,support])
-              p=Path('waist-extension-%d.json'%s);p.write_text(json.dumps(dict(s=s,jet=B.tolist(),rows=rec),allow_nan=False))
-              print('WAIST_EXTENSION',s,B.tolist(),rec,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          import whole as H
+          def halve(w,M):
+              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
+              while len(w):
+                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
+                  d=w[1:]+w[:-1]
+                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
+              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
+          def matrices(w,depth):
+              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
+              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
+              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
+              return [m for v,m in ms]
+          def lo(x):return np.nextafter(x,-np.inf)
+          def hi(x):return np.nextafter(x,np.inf)
+          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
+          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
+          def prod(a,b):
+              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
+              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
+          def sq(a):
+              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
+          def dot(a,b):
+              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+          def cross(a,b):
+              l=[];h=[]
+              for i,j in ((1,2),(2,0),(0,1)):
+                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
+                  l.append(v[0]);h.append(v[1])
+              return np.stack(l,-1),np.stack(h,-1)
+          levels=[0.,1./8192,1./2048,1./512,1./256,1./128,1./64,7./256,.027361,1./32,3./64,1./16]
+          def mulc(a,c):return prod(a,(float(c),float(c)))
+          def single(l,h,side,target):
+              jets=[(l[:,j,:],h[:,j,:]) for j in range(6)]
+              d,e,dd,de,ee=jets[1:];n=cross(d,e);A,B,C=[dot(n,v) for v in (dd,de,ee)]
+              E=dot(d,d);F=dot(d,e);G=dot(e,e);delta=sub(sq(B),prod(A,C))
+              ns=sq(n);ar=add(add((ns[0][:,0],ns[1][:,0]),(ns[0][:,1],ns[1][:,1])),(ns[0][:,2],ns[1][:,2]))
+              area=hi(np.sqrt(np.maximum(ar[1],0.)))
+              non=np.zeros(len(l))
+              for u,v in ((1,0),(0,1),(1,1),(1,-1),(2,1),(2,-1),(1,2),(1,-2)):
+                  hv=add(add(mulc(A,u*u),mulc(B,2*u*v)),mulc(C,v*v))
+                  vv=add(add(mulc(E,u*u),mulc(F,2*u*v)),mulc(G,v*v))
+                  lower=np.maximum(0.,np.maximum(hv[0],-hv[1]));den=hi(area*np.maximum(vv[1],1.e-80))
+                  non=np.maximum(non,lo(lower/den))
+              best=np.full(len(l),-1.)
+              if target:
+                  a=(d[0][:,2],d[1][:,2]);b=(e[0][:,2],e[1][:,2])
+                  good=(delta[0]>0)&(np.maximum(C[0],-C[1])>0.)
+                  for c in levels:
+                      U=add(prod(sub(a,mulc(E,c)),C),mulc(prod(G,A),c))
+                      V=add(prod(sub(b,mulc(F,2*c)),C),mulc(prod(G,B),2*c))
+                      T=sub(prod(U,C),prod(V,B))
+                      top=hi(np.maximum(abs(V[0]),abs(V[1]))*hi(np.sqrt(np.maximum(delta[1],0.))))
+                      yes=good&(T[0]>top)
+                      best[yes]=c
+              return np.column_stack((non,best,delta[0],delta[1]))
+          def run(side):
+              xs,ys,U,V,wt,seam=H.loadbody();r,body=(xs,U) if side==0 else (ys,V)
+              aa=H.angles(12);weights=np.array([i[0] for i in aa]);f,g=[np.vstack([v[1][i] for v in aa]) for i in range(2)]
+              with np.load('correction%d.npz'%side,allow_pickle=False) as z:cor=z['bounds'][:,0].copy()
+              ranges=[.05,.02,.005,.001,.0001,0.];reports=[];worst=1e10;bad=[];nbox=0
+              def check(P,wa,wr,cc,q,j,dep,depth=0):
+                  nonlocal nbox,worst
+                  l=np.zeros((1,6,3));h=l.copy()
+                  l[0,1:]=lo(P.min(axis=(0,1)).reshape(5,3)-8.e-8+cc[0])
+                  h[0,1:]=hi(P.max(axis=(0,1)).reshape(5,3)+8.e-8+cc[1])
+                  v=single(l,h,side,False)[0,0];nbox+=1
+                  if v>1.e-5 or depth>=6:
+                      worst=min(worst,v)
+                      if v<=1.e-5:bad.append([int(j),q,dep,depth,v])
+                      return v
+                  ans=[]
+                  if depth%2==0:
+                      for k,(w,M) in enumerate(halve(wa,np.eye(len(wa)))):
+                          ans.append(check(np.einsum('ij,jrs->irs',M,P,optimize=True),w,wr,cc,q,j,2*dep+k,depth+1))
+                  else:
+                      for k,(w,M) in enumerate(halve(wr,np.eye(len(wr)))):
+                          ans.append(check(np.einsum('ij,qjs->qis',M,P,optimize=True),wa,w,cc,q,j,2*dep+k,depth+1))
+                  return min(ans)
+              for j in range(len(r)-1):
+                  a,wr=H.finite_radial(r,body[0],j,side,V[0],seam);nr=len(wr);A=np.empty((12,51,nr,5,3))
+                  for h in range(3):
+                      for k in range(5):
+                          tab=g if (h==1)^(k in (1,3)) else f
+                          A[:,:,:,k,h]=(a[0,:,k+1,h]@tab.T).reshape(nr,12,51).transpose(1,2,0)
+                  assert np.max(abs(A))<100
+                  z=[]
+                  for q in range(12):z.append(check(A[q].reshape(51,nr,15),weights[q],wr,cor[:,j,q],q,j,1))
+                  reports.append(z)
+                  if j%32==0:print('INITIAL_NONFLAT_PROGRESS',side,j,nbox,worst,len(bad),flush=True)
+              p=Path('initial-nonflat-%d.json'%side);p.write_text(json.dumps(dict(chart=side,native=len(reports)*12,boxes=nbox,worst=worst,exceptions=bad,roots=reports),allow_nan=False))
+              print('INITIAL_NONFLAT',side,len(reports)*12,nbox,worst,len(bad),bad[:5],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
-          EXTENSION
+          FLAT
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u extension.py ${{ matrix.slab }}
+          python -u quick_flat.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: waist-extension-${{ matrix.slab }}
-          path: ${{ runner.temp }}/data/waist-extension-*.json
+          name: initial-nonflat-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/initial-nonflat-*.json
