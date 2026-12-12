@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2751：The original coefficient in an integrally split old summand avoiding level raising for every old eigenform
 
 每个充分大 $t$ 和深度 $h$，有正密度强分裂素数 $q$ 同时避开全部旧本征形式升层，且原值 $d_q$ 可指定为 $c(t)$ 模 $t^h$ 的任意倍。原角形式的旧分量在此整直和中精确可读。[完整证明](results/R2751-the-original-coefficient-in-an-integrally-split-old-summand-avoiding-level-raising-for-every-old-eigenform.md)。
+
+### R2752：Simultaneous CM traces at distinct switching primes force nonnormality of the global point lattice
+
+任意 $d$ 枚切换素数上共同 CM 数据生成的真点格，其整闭化商指数至少 $p^h$，长度至少为 $hr^t$ 的固定正倍数。向内收至最大整闭子格所得商有 $(\mathbf Z/p^h)^d$ 子商。[完整证明](results/R2752-simultaneous-cm-traces-at-distinct-switching-primes-force-nonnormality-of-the-global-point-lattice.md)。

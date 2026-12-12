@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2752（Simultaneous CM traces at distinct switching primes force nonnormality of the global point lattice）**。任意 $d$ 枚切换素数上共同 CM 数据生成的真点格，其整闭化商指数至少 $p^h$，长度至少为 $hr^t$ 的固定正倍数。向内收至最大整闭子格所得商有 $(\mathbf Z/p^h)^d$ 子商。[完整证明](results/R2752-simultaneous-cm-traces-at-distinct-switching-primes-force-nonnormality-of-the-global-point-lattice.md)。
+
 - **R2751（The original coefficient in an integrally split old summand avoiding level raising for every old eigenform）**。每个充分大 $t$ 和深度 $h$，有正密度强分裂素数 $q$ 同时避开全部旧本征形式升层，且原值 $d_q$ 可指定为 $c(t)$ 模 $t^h$ 的任意倍。原角形式的旧分量在此整直和中精确可读。[完整证明](results/R2751-the-original-coefficient-in-an-integrally-split-old-summand-avoiding-level-raising-for-every-old-eigenform.md)。
 
 - **R2750（Hriljac sections of small canonical height and the local splitting of their minimal-degree fields）**。处处良好固定基域上，指标 $n$ 的局部可解挠子在指定度 $n$ 线性系内有一恰度 $n$ 闭点，共轭差规范高度和至多 $(n/2)\log n+O(n)$。用覆盖线丛得零迹 Kummer 代表的绝对高度至多 $(n/4)\log n+O(n)$。给出固定局部扩张中嵌入数及多处碰撞总界。[完整证明](results/R2750-hriljac-sections-of-small-canonical-height-and-the-local-splitting-of-their-minimal-degree-fields.md)。
