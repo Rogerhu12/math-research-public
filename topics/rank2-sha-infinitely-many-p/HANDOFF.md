@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f2e3183618eb50691f248f977deed51bb18eb4d6
+最近读过的提交：30eb9a112f66ca308a903708b6c8b1e4645e1d00
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,3 +38,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2480：One fixed rank-one point tests both original Gaussian curves at every study prime in a finite set with summable error
 
 同一个 $G_5$ 的秩一点 $(-4,6)$ 可在同一辅助素数检验 $G_{137},G_{219}$ 于任意有限研究素数集的全紧 Selmer 像，双正余秩时误报率至多 $2/p^2$，原有一个成功则必检出。[完整证明](results/R2480-one-fixed-rank-one-point-tests-both-original-gaussian-curves-at-every-study-prime-in-a-finite-set-with-summable-error.md)。
+
+### R2481：Integral division at inert auxiliaries and the exact two-place mixed CM moment at every depth
+
+惯性辅助逐处取模范数后，真 CM 元每处提出一个增广因子，余下是横截局部条件的通常行列式。两枚惯性辅助 $q_i\equiv-1\bmod r^a$ 的原混合一次矩，截断赋值恰 $\min(a,t_r+2v_r\det(P,Q)_{\rm loc})$。两型、任意深度，不用原主部预先有限。[完整证明](results/R2481-integral-division-at-inert-auxiliaries-and-the-exact-two-place-mixed-cm-moment-at-every-depth.md)。
