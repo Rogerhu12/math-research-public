@@ -2,32 +2,81 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2519,
-      "source": "notes/2026-12-12-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md",
-      "result": "results/R2519-one-regular-auxiliary-prime-realizes-every-compatible-split-cm-bockstein-matrix-simultaneously.md",
-      "title": "One regular auxiliary prime realizes every compatible split CM Bockstein matrix simultaneously",
-      "summary": "分裂研究素数、任多指定严格纤维，置 $D=\\sum W_I\\otimes U_I$ 为双边全局像张量之和。一枚可任意加深的正则单侧辅助素数可同时实现 $D$ 的任意线性泛函，所有严格边界列为零。用同选杯积原像及一个 Frobenius 乘多枚交换子给出实际元组的充要相容条件。"
+      "number": 2523,
+      "source": "notes/2026-12-12-the-exact-skew-hermitian-compatibility-law-for-one-regular-auxiliary-at-an-inert-cm-study-prime.md",
+      "result": "results/R2523-the-exact-skew-hermitian-compatibility-law-for-one-regular-auxiliary-at-an-inert-cm-study-prime.md",
+      "title": "The exact skew-Hermitian compatibility law for one regular auxiliary at an inert CM study prime",
+      "summary": "在惰性 $r$ 的 $k=\\mathbf F_{r^2}$ 上合并原类与共轭对偶类。单枚真实辅助素数可实现所有严格纤维上给定元组，当且仅当 $\\lambda(t)=-\\sigma\\lambda(\\tau t)$ 在 $D\\cap\\tau D$ 成立。必要性用杯积对称部的全局 Kummer 字符，充分性用交换子生成全部反 Hermitian 扰动。"
     },
     {
-      "number": 2520,
-      "source": "notes/2026-12-12-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md",
-      "result": "results/R2520-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md",
-      "title": "One fixed rational point and positive single-place torsor certificates for the third moment at every prime",
-      "summary": "固定一真点的反不变 CM 倍，在仅一处可局部不可解的实际有理扭子上的 Tate 配对最大阶同时读全部研究素数。每个尾部在实际极限分布三阶矩发散等价于固定高斯曲线原目标，给出正向见证。"
+      "number": 2524,
+      "source": "notes/2026-12-12-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md",
+      "result": "results/R2524-one-order-p-antivariant-brauer-lift-density-detects-the-whole-usual-primary-on-a-fixed-family-of-primes.md",
+      "title": "One order-p anti-invariant Brauer lift density detects the whole usual primary on a fixed family of primes",
+      "summary": "一个规范单阶 $p$ 反不变 Brauer 类的实际单处扭子提升密度 $D_1>p^{-4}$ 恰等价原通常主部有限。亦等价于某个有限全局阶上限已过此门槛，且 $D_{j+1}/D_j=p^{-3-\\delta_p}$。"
     },
     {
-      "number": 2521,
-      "source": "notes/2026-12-12-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md",
-      "result": "results/R2521-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md",
-      "title": "Classical homogeneous weights for the full Katz measure by the Tate formal group",
-      "summary": "以 Tate 形式群指数在同权内处理所有除法，固定驯水平的真正单权尖点形式逐项恢复测度。读到指标 $K$ 取 $J=2\\lfloor\\sqrt{pqK/a}\\rfloor$，最大权 $J+2v_p(J!)+6m+5$ 即足够，保模 $p^m$ 全精度。由逆坐标的等距性与有限区间 Vandermonde 行列式为单位消去取整到 $p$ 幂的代价。"
+      "number": 2525,
+      "source": "notes/2026-12-12-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md",
+      "result": "results/R2525-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md",
+      "title": "A power-saving classical weight cutoff for the entire inert Hilbert test by four rational phases",
+      "summary": "$p,q\\equiv11\\bmod120,\\ p\\mid q+1,\\ q\\le p^C$。两个固定平方类的四个 CRT 根至少一个允许短惯素倍增，使完整非零惰性域导数保真降到指标 $O(pq\\,p^{-2\\delta})$。任意 $\\delta<1/24$，固定水平 $16N$、权 $O(pq\\,p^{-\\delta})$ 即检出所有此类模 $p$ 非零，$q\\ge p^2$ 时可取 $\\delta<1/12$。"
     },
     {
-      "number": 2522,
-      "source": "notes/2026-12-12-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md",
-      "result": "results/R2522-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md",
-      "title": "Every complete two-prime Heegner reading in one supersingular Brandt operator after a weight-two Sturm bound",
-      "summary": "对任意 $7$ 分裂极大 Heegner 域，以回返同源、标量深度及 $p$ 切型精确提取完整 Hilbert 两导数的各深度读数，容许 $p$ 整除类数。以余类三元 theta 乘 unary theta 的权二 Sturm 界，把全部合格域检出压到单个公共素数 $L$ 的 Brandt 矩阵和有限个泛函。仍须无穷变 $p$ 非零。"
+      "number": 2526,
+      "source": "notes/2026-12-12-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md",
+      "result": "results/R2526-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md",
+      "title": "The old forward two-isogeny operator and the trace-fifteen shell for every maximal Heegner field",
+      "summary": "以层 $6075$ 上的旧有向二步 $2$-同源段及生成元 $(\\pm15+\\sqrt{-d})/2$，范数 $(d+225)/4$。原处 $p$ 只增至对数精度即可强迫真迹 $\\pm15$，由基本判别式得极大性。一项固定正向 $U_2$ 幂乘良 Hecke 壳精确读出完整 Hilbert 陪集。"
+    },
+    {
+      "number": 2527,
+      "source": "notes/2026-12-12-one-fixed-adelic-commutator-is-visible-on-the-actual-mordell-weil-bocksteins-and-invisible-to-every-ordinary-angular-point.md",
+      "result": "results/R2527-one-fixed-adelic-commutator-is-visible-on-the-actual-mordell-weil-bocksteins-and-invisible-to-every-ordinary-angular-point.md",
+      "title": "One fixed adelic commutator is visible on the actual Mordell–Weil Bocksteins and invisible to every ordinary angular point",
+      "summary": "同一对全局 Galois 元的交换子使所有大研究素数上真点与对偶严格点组合的辅助 Bockstein 非零，可在任意有限组以一枚共同辅助素数实现。但该交换子在全部原普通角一阶点及环面探针上为零。另有单个全局元在所有强分裂处全深读 $D_r$ 与混合高度。"
+    },
+    {
+      "number": 2528,
+      "source": "notes/2026-12-12-one-fixed-compensating-prime-and-a-two-place-torsor-density-equal-to-the-inverse-power-of-the-original-corank.md",
+      "result": "results/R2528-one-fixed-compensating-prime-and-a-two-place-torsor-density-equal-to-the-inverse-power-of-the-original-corank.md",
+      "title": "One fixed compensating prime and a two-place torsor density equal to the inverse power of the original corank",
+      "summary": "一个旧点满秩锚同时覆盖两条原曲线与任意有限研究窗，惰性移动素上局部阶 $p$ 的双支撑真扭子有精确相对密度 $p^{-\\delta}$，可令两处局部阶恰 $p$。"
+    },
+    {
+      "number": 2529,
+      "source": "notes/2026-12-12-one-determinant-with-actual-scalars-for-all-inert-cm-moments-and-one-point-pairing-constant.md",
+      "result": "results/R2529-one-determinant-with-actual-scalars-for-all-inert-cm-moments-and-one-point-pairing-constant.md",
+      "title": "One determinant with actual scalars for all inert CM moments and one point-pairing constant",
+      "summary": "在含横截零核心的全惯性群环中直接以局部二阶投影作矩阵行，先消去删处欧拉因子。全部子集的真 CM 整矩除显式局部比例后，同为一个单位乘同一交替图的主子行列式。任意两处用同一个 $\\Lambda_r$ 乘两真点约化行列式平方，$v_r(\\Lambda_r)=t_r$，无逐对单位及参考条件。"
+    },
+    {
+      "number": 2530,
+      "source": "notes/2026-12-12-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md",
+      "result": "results/R2530-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md",
+      "title": "A spherical Hecke functional for all complete Heegner derivatives and propagation of one nonzero maximal-field reading",
+      "summary": "仅用 $Npqr$ 线性框架得全部良壳的 Hecke 泛函，除 unary theta 后读完整两导数。以二维迹恒等式和 Chebotarev，从一个完整非零域推出某固定 diamond 乘 $T_L$ 正密度非零，密度至少帧点数倒数的四分之一。进而有无穷多个完整非零域，其判别式在种子判别式外两两互素，可逐步匹配种子的不分歧分裂型。"
+    },
+    {
+      "number": 2531,
+      "source": "notes/2026-12-12-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md",
+      "result": "results/R2531-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md",
+      "title": "Two residue maps at one fixed good prime read every original ordinary derivative and its mixed height",
+      "summary": "固定外部有理素数 $q$ 及其在 $F^{ab}$ 上相同的两个绝对处，在 $\\mathbf F_{q^{(r-1)r^{2N}}}$ 取同一除法点的两处约化差，全深读所有大强分裂 $r$ 的原导、混合高度和确切主部归一化商。以局部读器的 pro-$r$ 分量收敛积选择两处，二处相对位置仍承载全局信息。"
+    },
+    {
+      "number": 2532,
+      "source": "notes/2026-12-12-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md",
+      "result": "results/R2532-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md",
+      "title": "Global lifting of locally admissible anti-invariant Brauer classes with one invisible inert compensating prime",
+      "summary": "两条原曲线固定半阿贝尔边界局部整体抬起保预定 WC 值及全局阶，只添一枚在 $\\mathrm{Br}(K)$ 不可见的惰性补偿素。模式族最小补偿素数为配对函数模最小生成元数。"
+    },
+    {
+      "number": 2533,
+      "source": "notes/2026-12-12-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md",
+      "result": "results/R2533-one-split-and-inert-calibration-and-the-factor-three-in-the-actual-toric-pair-up-to-sign.md",
+      "title": "One split and inert calibration and the factor three in the actual toric pair up to sign",
+      "summary": "同一整本征向量、环类取共同单位轨道一次，R2429 的 $\\gamma_r$ 同时校准惰性 Brandt 对。实际二元矩为 $\\pm3\\gamma_r\\rho_i\\rho_j\\det(f_i,f_j)^2\\bmod r^a$。先证真 CM 分裂二次系数用 R2529 的 $\\Lambda_r/(-3)$，再在多角轴未平方恒等式里跟踪单位平方根，保满精度。"
     }
   ],
   "read_results": []
