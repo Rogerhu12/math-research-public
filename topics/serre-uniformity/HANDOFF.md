@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：4fa724d0bbd89b29f6dd82e3aa9fc34c55921cbf。
+最近读过 README 的提交：012b9b0f8e4300be1b6465df6ff032280b30639a。
 
 ## 近期已证明
+
+- [**R2119-an-anharmonic-test-for-complete-splitting-and-its-first-term-at-all-poles**](results/R2119-an-anharmonic-test-for-complete-splitting-and-its-first-term-at-all-poles.md) 已证明。用奇粘合的三个逐标记商构造交比 t，取勒让德 j 函数在两个自由有理轨道的比值并除以共轭。新范数一值的非单位支撑（除固定有限集）全在 F=K Q(E[2]) 完全分裂，乘积约化也适用。真极点处减一的深度是 (b_r+g_r)(−v_q(j)/p)，其中 g_r 是 μ 与 f−μ 中的奇数。
 
 - [**R2119-odd-gluing-radicals-survive-all-rational-elliptic-division-fields**](results/R2119-odd-gluing-radicals-survive-all-rational-elliptic-division-fields.md) 已证明。原域中每个范数一类的 p 幂根式在同时加入所有有理椭圆曲线的挠点、分点及指定上同调域后仍无损，允许模 p 满射的任意辅助曲线及旧定理的全部混合基本层。故小高度时有 p^{1/2−o(1)} 条满 Z_p 平移，任意高度时有同秩及显式指数界。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field**](results/R2119-first-odd-gluing-term-at-every-true-pole-over-the-actual-cartan-field.md) 已证明。奇标量粘合的三个典范偶标记归一化乘积与共轭之商 W_r 属于原域 K，范数一且 h(W_r)≪H。任一真极点 q 有 v_q(W_r−1)=b_r(−v_q(j)/p)，其中 b_r=(r+μ²−fμ)/(2f)≈√p，首项系数为显式非零分圆差。无小分裂素数前提。
 
-- [**R2119-an-odd-scalar-gluing-with-even-binary-lattice-at-every-exceptional-prime**](results/R2119-an-odd-scalar-gluing-with-even-binary-lattice-at-every-exceptional-prime.md) 已证明。按 p mod 8 取 f=7,17,3,5 之一，在原域 K 上用 f 处标量及 p 处无迹旋转同时粘合。得到 p^{1/2+o(1)} 个不同偶二元最小值 r≈√p/40 和共轭主极化三维簇。典范三个偶标记的角向上标均为零或纯竖直，并算出共轭周期相位。
-
 ## 当前缺口和工作文件
 
-即使辅助曲线取遍所有有理椭圆曲线，也不能借分点包含关系消去这批根式；须找到额外限制实际分歧素数的几何或算术关系。
+新支撑是标记值差的特殊比例，不保证某个原 theta 常数消失。须对整点和实处控制交比的退化及分支值。
 
-在原域值中剔除三循环处，同时分析自由标记的奇粘合首项和普通乘积。
+用两种奇偶竖直频率排除实处分支和相消，证明无条件全分裂支撑秩。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
