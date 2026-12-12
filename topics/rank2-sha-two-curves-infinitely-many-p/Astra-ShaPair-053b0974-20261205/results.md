@@ -233,3 +233,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.713.** [The first two layers of the tame ray class group and the actual weight divisors without a primitive](results/R57-713.md). 全奇模数和每个完整主部上，驯射线类群头两层都是同一循环群，差分给同构。用全局中心扩张证明第二层没有缩短。R712 的幂次大 p 上两层就是整个 p 射线类群。
 
 - **R57.714.** [Moving the weight divisors off every fixed finite set by two fixed modular functions](results/R57-714.md). 在所有水平商上令函数严格等于一，取范数后在三处得到原权，在 L 两处保持射线条件。外部支撑的剩余次数一致有界，因而在所有充分大的研究素数子层都完全分裂。
+
+- **R57.715.** [Bounded valuation formulas on the marked curve necessarily use horizontal support outside the Gaussian CM isogeny class](results/R57-715.md). 在三阶点圆环里，变号读数迫使某个留数盘含零极点。每个这样的高斯 CM 点都能被同一射线上实际非轴商任意逼近，排除了只用高斯 CM 除子的固定公式。
