@@ -61,3 +61,5 @@
 - [R2425](results/R2425-a-sharp-curvature-bound-holds-for-arbitrary-two-wave-slope-profiles.md) 任意两波坡形的双向导数预算给出锐 RMS 界，非对称三角坡逼近。联立两支不折叠及曲率约束，得到波长必要下限。
 
 - [R2398](results/R2398-the-least-physical-wavelength-on-an-entire-characteristic.md) 单支波以真实二型的两向余量及剪切原函数 I 定义 L、R。全横段最小波长尺度为 √3(L+R)/π，非对称三角坡逼近，并给出其完整三次余价。
+
+- [R2402](results/R2402-integer-winding-by-angular-redistribution-of-the-material-phase.md) 把周期足点按各横段容许的频率重新参数化。可用绕数由最小波长倒数的环平均控制，给出统一整数的三阶相对代价因子及全时连续构造。
