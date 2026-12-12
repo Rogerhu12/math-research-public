@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b8d180bab9fb4a2503d2ce294bb1610afece865a。
+最近已读公开根与本题 README 的提交：f631fb0aae2f6d515478578af6d55a496c67634a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
 
-[连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。
+[有限实姿一般满射](results/R940-the-simultaneous-free-metric-derivative-is-onto-for-a-generic-finite-tuple-of-immersions.md) 可独立微调的有限整闭面组，四喷脱共根、有限阶Airy多项式排应力。给全局线性解，不控微扰前后或时网常数。
 
 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。
 

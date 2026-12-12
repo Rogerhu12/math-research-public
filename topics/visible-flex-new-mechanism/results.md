@@ -412,3 +412,5 @@
 - R940 [两张精确等距弯盘的双宏和全芯硬足](results/R940-two-completely-isometric-bending-disks-force-both-macro-distances-and-separate-from-the-whole-fixed-Hu-side.md)。同一真实两标迫两签材移>.8956449909，直径差迫去标距离≥.136732217493。全时芯、硬侧域之间全部足均通过，共度量和法管的剩余区域是两张软环。
 
 - R940 已证明 [全局线性解](results/R940-escaping-shared-asymptotic-rays-give-a-global-inverse-modulo-smooth-stresses.md) 任意重共渐近若各自流不能沿共根集停留，则整闭面仅余有限维光滑应力，法向失一阶。实腰对角允许，余判整球和密时常数。
+
+- R940 已证明 [有限实姿一般满射](results/R940-the-simultaneous-free-metric-derivative-is-onto-for-a-generic-finite-tuple-of-immersions.md) 可独立微调的有限整闭面组，四喷脱共根、有限阶Airy多项式排应力。给全局线性解，不控微扰前后或时网常数。
