@@ -29,7 +29,7 @@ def main():
         k=int(float(need)*10**9)+2
         while not A(k)/10**9>need:k+=1
         radii.append('%d.%09d'%divmod(k,10**9))
-    if any(x is not None and not A(x)<A('.298925') for x in radii):raise ArithmeticError('input differs from directed all-time correction')
+    if any(x is not None and not A(x)<A(options.get('radius_sanity_ceiling','.298925')) for x in radii):raise ArithmeticError('input differs from directed all-time correction')
     old['extra_chord_radii']=radii
     old['depth']=options.get('radial_depth',old['depth']);old['max_angle']=options.get('angular_depth',old['max_angle'])
     old['stop_after']=options.get('save_failures',8)
