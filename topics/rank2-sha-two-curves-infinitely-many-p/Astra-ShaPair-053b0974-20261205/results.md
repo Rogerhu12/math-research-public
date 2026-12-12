@@ -109,3 +109,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.906.** [Integral factorization of the ramified Heegner class and the common loss at all classical precisions](results/R57-906.md). 整乘子 F 把全局类分解为 F 乘 Pfaffian 列。F 的本原特化精确给点指数与通常群半长之差，常数项给各深度经典导数最大阶，两列同值。m≥max(r₊,r₋)−1+ord_T F。
 
 - **R57.907.** [A fixed Heegner field and integral divisibility on a single modular disk for varying study primes](results/R57-907.md). 所有同时惰性的大 p 都有完整奇层通常 Kummer 平面。固定 CM 圆盘上的旧类驯迹被 T^(r−1) 整除，无需任何随 p 变化的标量分母。
+
+- **R57.908.** [A simultaneous divisibility law with carries for fixed algebraic CM Taylor coefficients](results/R57-908.md). 在两域同时惰性的复共轭素位，对每个 n≥1，v(c_(p+1)n)≥1−n+(r−1)(1+v(n))。归一余数全部由第一项和二项系数给出，出现进位再多一阶。
