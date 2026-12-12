@@ -45,7 +45,6 @@ def main():
         a=np.array([r[0] for r in rows]);d=np.array([r[1] for r in rows])
         packs[t]=loop.make(model,t,a,d,cfg['loop_angles'],.29)
     R=cfg['radius'];target=positive(model,P[0]);inds=np.array([i for k in cfg['degrees'] for i in range(k*k,(k+1)**2)])
-    checkgeom=lambda c:loop.clock(c)@P
     def audit(Q):
         stages=[];ms=[];es=[];ks=[];hs=[];ls=[]
         for t in tgrid:
@@ -105,6 +104,19 @@ def main():
                 now['focal']<1 and now['support']>R and min(now['signed'])>threshold):
                 P=Q;old=now;accept.append(records[-1]);print('ACCEPTED JOINT PHYSICAL MASS NORMAL AND STRAIN CHANGE',json.dumps(records[-1]),flush=True);break
         else:break
+    # Independent spherical quadrature, rotated material net, and interstitial clocks for both endpoints of the optimization.
+    fine=loop.Sphere(root,cfg['mass_recheck']);fv=joint.sphere(cfg['grid'])[0]@Rotation.from_rotvec([-.096,.042,.037]).as_matrix()
+    W2=np.linalg.inv(np.linalg.cholesky(fine.full(fine.site(0.,fv),P[0])[2]));ind=[]
+    for t in np.linspace(0.,1.,2*cfg['check_times']-1):
+        ss=fine.site(float(t),fv);each=[]
+        for T in (original,P):
+            c=clock(t)@T;X,G,K,H=spatial(fine,ss,c)
+            each.append([positive(fine,c),float(np.max(abs(specs(G,W2)))),float(R*np.max(abs(K))),float(min(H))])
+        ind.append([float(t),*each])
+    tab=np.array(ind[0][1:]);summary=[]
+    for j in (1,2):
+        baseMass=ind[0][j][0];summary.append([max(abs(x[j][0]-baseMass) for x in ind),max(x[j][1] for x in ind),max(x[j][2] for x in ind),min(x[j][3] for x in ind)])
+    print('INDEPENDENT ROTATED FULL MATERIAL AND DOUBLE-TIME PRICE',len(ind),summary,flush=True)
     np.savez_compressed(out/'actual-global-sphere-after-joint-positive-mass-normal-loop-and-marked-constraints.npz',physical=P,original=original,marks=marks,weights=w)
-    (out/'joint-positive-mass-normal-loop-full-initial-metric-and-two-signed-witnesses.json').write_text(json.dumps(dict(accepted=accept,trials=records,final=old,target=target)))
+    (out/'joint-positive-mass-normal-loop-full-initial-metric-and-two-signed-witnesses.json').write_text(json.dumps(dict(accepted=accept,trials=records,final=old,target=target,independent=ind,summary=summary)))
 if __name__=='__main__':main()
