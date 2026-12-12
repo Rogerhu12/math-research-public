@@ -1,5 +1,7 @@
 # results：当前结论与完整历史索引
 
+- [全闭 Hu 双宏环境同伦](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)。两张完整嵌入球均有初径 <2.70259、双签 >.86918、无标 >.231969；新有理子午足分别证法曲率 >2000、>5，外环各须换形。
+
 - [双坡 Hu 的平行腿双芯](results/R940-two-parallel-legged-Hu-cores-unroll-through-complete-isometric-planes-of-uniform-positive-reach-and-force-both-macro-distances.md)在整张材料平面全时同度量且 reach≥.31。提高摆位后两签>.87476、去标>.231969；旧圆芯的初切和低腿的硬圆足分别排共同误差≤.82093、≤.34807，新软环仍待实物全价。
 - [第七个真实局部一喷物](<results/R940-the-quartic-torus-has-an-exact-two-shear-registration-fixing-every-signed-motion-landmark-during-nonconformal-world-changes.md>)的同靶上侧1.91904351→1.91901702，下侧增加，双签>.31958552/.38968676D₀，已有全域管半径.17987525。
 - [三层实体横剪](<results/R940-three-successive-volume-preserving-ambient-shears-lower-both-sides-of-the-same-fixed-metric-error-on-the-returned-torus.md>)把同一固定g两侧降至.31552376/.31588796，两签>.30643877/.57551414D₀，去标差>.18986703；新整管待证。
