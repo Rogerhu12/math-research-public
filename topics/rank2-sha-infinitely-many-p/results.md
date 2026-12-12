@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2557（The two cyclic factors of the integral orbit modulo squared rotations and the exact untwisted remainder）**。用 $8N+1$ 枚整算子给平方旋转商和原截面的整轨道。分裂 $p$ 上该轨道精确分为两循环项，长度 $(e_p(N)-t_p)_+$ 与 $\mathbf1_{p\equiv1\bmod12,\ h_{(p-1)/2}\ {\rm unit}}\sum_{j\ {\rm odd},\,j(p-1)\le2N}(1+v_p j)$。后一项无截断损失，其整体对数至少 $(1/32+o(1))N\log N$。扣去此项恢复全体分裂原群，非循环支撑读同时非零。[完整证明](results/R2557-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md)。
+
 - **R2556（One ideal in a field of degree twice the totient constructs every ordinary two-place singular value）**。普通 $n=p^e$ 的度 $2\varphi(n)$ 一侧除点域中，惰性 $\ell$ 单个二次素理想的 $\bar\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\{p,\ell\}$ 支撑且在 $\ell$ 本原。群阶 $np^{b_n}|\Sha[n]|$，须将增长率压至三以下。[完整证明](results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md)。
 
 - **R2555（Three unweighted level-36 CM points realize every first-digit pair with simultaneous x-height at most one half the prime budget）**。固定非分歧态射到 $X_0(36)$ 的每个裸 CM 点主高度为 $(\log r)/12$。乘法角色和、典范高度核的正 Fourier 系数和 Hecke 迹使任有限组真实双槽首位能以每素数至多三个裸点实现，实际 $x$ 高度至多 $(1/2+o(1))\sum\log r$。[完整证明](results/R2555-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md)。

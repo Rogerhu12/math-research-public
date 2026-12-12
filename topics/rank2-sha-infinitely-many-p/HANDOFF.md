@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1b1d7763e033477b3ac9fcba41985d998aa20605
+最近读过的提交：7fb13a46a845ee9f0dd163e4bf9ee21528185c7d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2554：One tame generator and independent prescribed Heegner derivatives over arbitrarily many quadratic fields at the same conductor
-
-任多负秩一 Heegner 域及同一组已证研究素数，共用一个 $q$ 和一个真生成元，沿同一有理点方向可独立指定各域导数系数（受最小含量限制）。任意深度可同余同一固定点，以同一外处读取。各域旋转特征分属不同反射二次特征，真轨道秩下界相加。[完整证明](results/R2554-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md)。
-
 ### R2555：Three unweighted level-36 CM points realize every first-digit pair with simultaneous x-height at most one half the prime budget
 
 固定非分歧态射到 $X_0(36)$ 的每个裸 CM 点主高度为 $(\log r)/12$。乘法角色和、典范高度核的正 Fourier 系数和 Hecke 迹使任有限组真实双槽首位能以每素数至多三个裸点实现，实际 $x$ 高度至多 $(1/2+o(1))\sum\log r$。[完整证明](results/R2555-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md)。
@@ -41,3 +37,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2556：One ideal in a field of degree twice the totient constructs every ordinary two-place singular value
 
 普通 $n=p^e$ 的度 $2\varphi(n)$ 一侧除点域中，惰性 $\ell$ 单个二次素理想的 $\bar\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\{p,\ell\}$ 支撑且在 $\ell$ 本原。群阶 $np^{b_n}|\Sha[n]|$，须将增长率压至三以下。[完整证明](results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md)。
+
+### R2557：The two cyclic factors of the integral orbit modulo squared rotations and the exact untwisted remainder
+
+用 $8N+1$ 枚整算子给平方旋转商和原截面的整轨道。分裂 $p$ 上该轨道精确分为两循环项，长度 $(e_p(N)-t_p)_+$ 与 $\mathbf1_{p\equiv1\bmod12,\ h_{(p-1)/2}\ {\rm unit}}\sum_{j\ {\rm odd},\,j(p-1)\le2N}(1+v_p j)$。后一项无截断损失，其整体对数至少 $(1/32+o(1))N\log N$。扣去此项恢复全体分裂原群，非循环支撑读同时非零。[完整证明](results/R2557-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md)。
