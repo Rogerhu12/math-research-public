@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2242（The third Smith exponent of one actual semilocal Heegner logarithm, and the spectra of its cyclic projections）**。严格标记注入真实点格的半局部对数商，完整 Smith 剖面有逐层下界。单轨道第三非零 Smith 指数小于目标深度可证有限，但在全谱时该指数自动够大。循环投影可按实际角色层数计价。[完整证明](results/R2242-the-third-smith-exponent-of-one-actual-semilocal-heegner-logarithm-and-the-spectra-of-its-cyclic-projections.md)。
+
 - **R2241（A fixed division-point field bounds the whole usual primary by its virtual units and true capitulation）**。取 $P=(-6,3)$，用其度 $N=p^m$ 的单槽除点域 $J$ 的类群及真主化核上界 $|\Sha[N]|$。用全除点域 $J_0$ 上的严格虚单位给无附加因子的上界。首层 $V_p^0(J)=0$ 或 $\dim V_p^0(J_0)\le1$ 即证整个通常主部为零。[完整证明](results/R2241-a-fixed-division-point-field-bounds-the-whole-usual-primary-by-its-virtual-units-and-true-capitulation.md)。
 
 - **R2240（A positive Hölder quotient of original weights for both usual primary sets and two-weight recovery of the central order）**。用 $m$ 个真实正权比构造 $0<H_m<1$。窗口中的非简单中心满足 $v_p H_m\ge m!$，单位值只出现在简单中心且在那里 $H_m\to 1$。另以两个正权恢复中央阶。若通常有限素数有限，则约分分母的对数至少为 $(1-o(1))Em$，可预先避开任意给定外区间。[完整证明](results/R2240-a-positive-holder-quotient-of-original-weights-for-both-usual-primary-sets-and-two-weight-recovery-of-the-central-order.md)。

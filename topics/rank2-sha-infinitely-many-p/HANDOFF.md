@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：678c6b62b6e321a6781ba8d6ef8ee665c78e4205
+最近读过的提交：58c0351bd56eb0fd09a3fa5ea66afee2a5350807
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2239：Two independent original classes from one abelian point orbit cost the product of their orders
-
-在阿贝尔域中，一条实际点轨道及其饱和若表示两条独立阶 $p^a,p^b$ 的原通常类，则 $p^{a+b}$ 必整除域次数。几何角色重数至多 $k$ 时，任意 $s>k$ 条独立类的长度和至多为群阶赋值的 $s-1$ 倍。循环域中一轨道可表示的全部标记长度至多为群阶赋值。[完整证明](results/R2239-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md)。
-
 ### R2240：A positive Hölder quotient of original weights for both usual primary sets and two-weight recovery of the central order
 
 用 $m$ 个真实正权比构造 $0<H_m<1$。窗口中的非简单中心满足 $v_p H_m\ge m!$，单位值只出现在简单中心且在那里 $H_m\to 1$。另以两个正权恢复中央阶。若通常有限素数有限，则约分分母的对数至少为 $(1-o(1))Em$，可预先避开任意给定外区间。[完整证明](results/R2240-a-positive-holder-quotient-of-original-weights-for-both-usual-primary-sets-and-two-weight-recovery-of-the-central-order.md)。
@@ -42,3 +38,7 @@
 ### R2241：A fixed division-point field bounds the whole usual primary by its virtual units and true capitulation
 
 取 $P=(-6,3)$，用其度 $N=p^m$ 的单槽除点域 $J$ 的类群及真主化核上界 $|\Sha[N]|$。用全除点域 $J_0$ 上的严格虚单位给无附加因子的上界。首层 $V_p^0(J)=0$ 或 $\dim V_p^0(J_0)\le1$ 即证整个通常主部为零。[完整证明](results/R2241-a-fixed-division-point-field-bounds-the-whole-usual-primary-by-its-virtual-units-and-true-capitulation.md)。
+
+### R2242：The third Smith exponent of one actual semilocal Heegner logarithm, and the spectra of its cyclic projections
+
+严格标记注入真实点格的半局部对数商，完整 Smith 剖面有逐层下界。单轨道第三非零 Smith 指数小于目标深度可证有限，但在全谱时该指数自动够大。循环投影可按实际角色层数计价。[完整证明](results/R2242-the-third-smith-exponent-of-one-actual-semilocal-heegner-logarithm-and-the-spectra-of-its-cyclic-projections.md)。
