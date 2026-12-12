@@ -38,19 +38,7 @@
 
 ## C exact jet extension
 
-第五球固定初g，35层+1/16原初改。[完整普通controls](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md) 49008714773/A16637706009四个实际峰.56829228/1.06700333/1.05201422/1.00668177；原坏足加三次邻域场49023655227/J150790954860仍待实际返。
-
-[双弯椭圆闭球](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)真管≥.26890939411、D₀<2.687369、双签>.30161047D₀、去标>.14470429D₀，整谱.1082733157。
-
-[共g连通正宽新物](results/R940-one-connected-positive-width-surface-has-the-exact-common-metric-the-full-normal-ball-window-and-both-macroscopic-marked-motions.md)：三个边界圈、受理全时所有两号有向normal balls .700，自身D₀<6.99、双签>2.37932（>.3403D₀）、去标>.082绝对。5608f0ef整环→刚回圈；72051940整辐/两序；首口真平舌和终共斜柱均已升正宽。闭T²剩余盘和环的同g及全足尚缺。
-
-第五球49023655227/A16641045343实返，累计三次后四峰.56302360/1.06417119/1.04660647/1.00255503。[真数组与后继](results/R940-the-recentered-cubic-contact-fields-again-reduce-four-measured-obstructions-on-the-complete-fifth-sphere.md)。
-
-原回圆姿保持两真足则闭补已排：初异号中心 R上界.626429<D₀/10≥.64。[有向核及新姿条件](results/R940-an-interior-and-an-exterior-rolling-ball-intersect-on-the-connected-screw-and-return-surface-before-any-filling.md)。
-
-Changed the physical screw meridian and shear. The directed initial inward-ball hull fits <9.111183 at r=.92, signed terminal marks >2.86771522/2.92508282 against a 9.2 full diameter budget. [Current changed strip](results/R940-a-changed-screw-meridian-fits-its-initial-inward-rolling-balls-below-the-closed-diameter-budget.md).
-
-The changed strip admits two independent true nonhelical common-g boundary collars on the signed hyperbolic arc [11.15,11.20]. [Certificate and construction](results/R940-two-exact-boundary-collars-of-the-new-screw-meridian-can-leave-its-screw-symmetry.md).
+The changed screw family with initial pitch −.245 and final 1.557 has common metric exactly, actual inward hull <8.654943 for budget 8.7 (r=.87), and two signed endpoint bounds >2.73691813/2.95633733. [Input, source and unresolved completion](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md). The earlier .92 full motion is excluded by [four real opposite centers](https://github.com/Rogerhu12/math-research-public/commit/373e05b5e85f943eb6a790ba934f9be8a81115a4). Independent fifth sphere: restore 49023655227 A16641045343 recentered full-gain NPZ, next true principal-curvature exchange 49030654483; Gram/focal/contact sampled at .563024/1.06418/1.04661/1.00256. [Actual parent and recovery](results/R940-a-full-gain-sparse-world-step-reduces-all-four-checked-obstructions-of-the-five-mode-waist-sphere.md).
 
 ## D cap　Bour 环面的共同度量
 

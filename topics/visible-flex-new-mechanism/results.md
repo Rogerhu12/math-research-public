@@ -479,3 +479,5 @@
 - [Two genuinely nonhelical common-metric collars](results/R940-two-exact-boundary-collars-of-the-new-screw-meridian-can-leave-its-screw-symmetry.md) — All 12288 material-time boxes on the new meridian have negative Gauss curvature and a noncharacteristic boundary. The resulting two exterior collars admit independent changes with no local one-parameter symmetry.
 
 - R940 已证明 [鞍相两号压力全尺度乘积下界](results/R940-the-product-of-the-two-focal-pressures-has-a-lower-bound-at-every-small-scale-on-the-saddle-phase.md) 另选仍双饱和的峰物，在a.e.鞍点对任δ>0，所有小r均有m₊m₋≥r^(6+δ)，各≥r^(4+δ)。长块版另论。
+
+- [A changed initial screw pitch after the four-center obstruction](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md) — Independent rational meridian, signed nonzero starting pitch, directed initial inward hull <8.654943 for budget 8.7 and actual endpoint discrepancies >2.73691813/2.95633733. Complete closure remains open.
