@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2370（Small Weil fibers for every usual class and the minimum degree needed to put several of their points in a solvable extension）**。每个有限通常 Selmer 类有真实小高度 Weil 纤维，点域消去对侧分量。经单位根幂移动可在 $K^{ab}$ 上实现含独立 $\prod A_{n_i}$ 的分解域。使每纤维有点落入最大可解扩张的底域度至少 $\prod n_i$，在标量底上取等。[完整证明](results/R2370-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md)。
+
 - **R2369（One compatible unit disk solution of all two-type rotation equations and the exact cost at every prefix）**。选定每个分裂素的同一取向，单位方向要求一次整差分像，收缩方向要求二次，另一嵌入只要求整系数。对两型同时在单位圆盘有一组逐阶相容、紧子盘绝对收敛的旋转差分解，当且仅当所保留的通常主部全部无限。任一前缀最小倍数恰为惯性阶乘与普通二次逆公分母之积，闭单位盘额外复代价为 $\exp(o(N))$。[完整证明](results/R2369-one-compatible-unit-disk-solution-of-all-two-type-rotation-equations-and-the-exact-cost-at-every-prefix.md)。
 
 - **R2368（One small-height division point marks every study prime and the affine fields have an exact common discriminant）**。全体 $p\mid N$ 一起只需一枚高度 $O(p_{\min}^{-1/2})$ 的真除点作标记。仿射域给处处未分歧的循环 $N$ 次覆盖及相同判别式，$E_{225}$ 同倍区间在全部相关分歧处有同局部代数。若所有原余秩均至少二，同一判别式的域数大于 $N^2$。[完整证明](results/R2368-one-small-height-division-point-marks-every-study-prime-and-the-affine-fields-have-an-exact-common-discriminant.md)。
