@@ -47,3 +47,5 @@
 - [R2441](results/R2441-inserting-an-exactly-isometric-open-disk-at-an-isolated-parabolic-tangency.md) 在任意 C² 接缝或抛物切点，用首喷极分解和对数截断插入真正的开等距盘。转接应变代价趋于中心原价，曲率由有号二型混合给出，且可保持嵌入。
 
 - [R2454](results/R2454-an-entire-isometric-band-with-arbitrarily-flat-curvature-degeneracy.md) 固定原面，任取一段非特征负侧弧，K=−b(n)²a，a 光滑正、b 单调趋零，可任意阶甚至无限阶退化。可在弧内指定小的二型变动并封六个周期，得整圈单侧正宽等距运动。
+
+- [R2443](results/R2443-constructing-one-physical-movie-from-bounded-spacetime-jets.md) 四维有限位置一喷可用精确 Lipschitz 延拓与对称平滑实现，值与梯度归结为至多五活动点加权包围球。给出网格到全时度量估计，以及只需物面上幅度和梯度的厚度界。
