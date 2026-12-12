@@ -71,6 +71,8 @@ def run(options, root, out):
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
     joint=options['joint_time_sections']
+    if joint.get('higher_tube'):
+        return higher_tube_on_certified_movie(root,out,cfg,joint['higher_tube'])
     if joint.get('area_extrema_archive'):
         import copy
         sample=joint['area_extrema_archive']
@@ -541,3 +543,44 @@ def directed_full_disk(options,root,out,cfg,raw):
     constant=A(4**ng)/((2*ng+1)*comb(2*ng,ng)**2)
     print('DIRECTED TRUE FULL-DISK INPUT',request['family'],first,num,den,flush=True)
     integration.integrate_position_panels(request,out,cfg,nt,ng,rule,constant,[scale]*3,first,q,panel)
+
+
+
+def higher_tube_on_certified_movie(root,out,cfg,spec):
+    """Keep the certified world time polynomial; use its proven Gram lower bound at every point."""
+    import subprocess
+    import sys
+
+    # The original R940 whole-movie proof bounds (1-e)W <= G <= (1+e)W with e=.000610.
+    # For any SPD G here, sqrt(det G) G >= (1-e)^2 sqrt(det W) W.
+    assert cfg['limit']==.000610 and cfg['time_count']==48 and cfg['order']%2==1
+    original=(root/'t18-certified-source.py').read_text()
+    start=original.index(' I a[3]={t.g[',original.index('int check(const D& d,const T& t){'))
+    end=original.index(' I B[ncol];',start)
+    assert original[start:end].count('return 1;')==1
+    assert original[start:end].count('return 2;')==1
+    fixed=''' I det=d.w[0]*d.w[2]-d.w[1]*d.w[1];
+ if(det.l<=0)return 2;
+ I lower=I(1.)-d.eps,area=lower*rt(det);
+ I a[3]={lower*d.w[0],lower*d.w[1],lower*d.w[2]};
+'''
+    source=original[:start]+fixed+original[end:]
+    assert source[source.index(' I B[ncol];',start):]==original[end:]
+    cfg['R']=float(spec['radius'])
+    if str(cfg['R'])!=spec['radius']:
+        raise ValueError('store the requested physical radius as the exact decimal read by Arb')
+    if 'time_count' in spec:
+        cfg['time_count']=int(spec['time_count'])
+    guarded=root/'degree-eighteen-with-certified-tensor-lower-bound.py'
+    guarded.write_text(source)
+    controls=root/'stronger-tube-controls.json';controls.write_text(json.dumps(cfg))
+    subprocess.run([sys.executable,'-u',guarded.name,controls.name,str(out.resolve())],
+                   cwd=root,check=True)
+    result=json.loads((out/'disks.json').read_text())
+    assert result['bad']==[] and result['stats']['angles']==cfg['quadrant'],result
+    result.update(radius=spec['radius'],physical_time_slices=cfg['time_count'],
+                  original_whole_metric_error=cfg['limit'],
+                  original_source=hashlib.sha256(original.encode()).hexdigest(),
+                  checked_source=hashlib.sha256(source.encode()).hexdigest())
+    (out/'stronger-full-time-degree-eighteen-tube.json').write_text(json.dumps(result,indent=2)+'\n')
+    print('STRONGER COMPLETE T18 TUBE',json.dumps(result),flush=True)
