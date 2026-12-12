@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2431（The ordinary wild discriminant exactly cancels the Gauss factor in the genuine toric order）**。普通 wild 或混合原始环类周期 $\Theta$ 非零时 $\ell\Sha(A/K)[r^\infty]=2v_\pi\Theta$。恒有 $v_\pi\Theta\ge s$ 且取等恰当原方向障碍可逆。纯本征普通射影的约化 $\bar\lambda\ge s$，取等恰当本征首次障碍可逆。[完整证明](results/R2431-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md)。
+
 - **R2430（The same integral scalar at every ordinary conductor including the anomalous ones）**。大分裂 $r$，任一好分裂 $q$，$a=v_r(q-1)>0$。同一单槽标量 $\gamma_r^\circ$ 在所有异常处仍给 $B_2(q)=\gamma_r^\circ\alpha^{-1}((1-\alpha)D_{\rm mix}/r^e)^2\bmod r^a$。用更深正则辅助先比较两个 Pfaffian 再降精度，不除非单位。全挠深度足够时右侧即两有理点约化行列式的平方乘同一常数。[完整证明](results/R2430-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md)。
 
 - **R2429（One integral point-pairing scalar for every quadratic coefficient of the true quaternionic sums）**。每个充分大 $r$ 和一对固定独立有理点有唯一 $\gamma_r\in\mathbf Z_r$，赋值恰为原通常主部总长度，允许无穷。任意精度和所有正则支撑的归一真环类元二次项精确为 $\gamma_r$ 乘真正点提升泛函的平方。对所有正则 $q$，$B_2(q)/(a_q-2)$ 模 $r^{v_r(q-1)}$ 由同一式给出。[完整证明](results/R2429-one-integral-point-pairing-scalar-for-every-quadratic-coefficient-of-the-true-quaternionic-sums.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4def0a6554a7ce54768353489a10ceefe99ff9e2
+最近读过的提交：2a9343bb8e692c64030482c1696dd3d37e52d85c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,3 +38,7 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 ### R2430：The same integral scalar at every ordinary conductor including the anomalous ones
 
 大分裂 $r$，任一好分裂 $q$，$a=v_r(q-1)>0$。同一单槽标量 $\gamma_r^\circ$ 在所有异常处仍给 $B_2(q)=\gamma_r^\circ\alpha^{-1}((1-\alpha)D_{\rm mix}/r^e)^2\bmod r^a$。用更深正则辅助先比较两个 Pfaffian 再降精度，不除非单位。全挠深度足够时右侧即两有理点约化行列式的平方乘同一常数。[完整证明](results/R2430-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md)。
+
+### R2431：The ordinary wild discriminant exactly cancels the Gauss factor in the genuine toric order
+
+普通 wild 或混合原始环类周期 $\Theta$ 非零时 $\ell\Sha(A/K)[r^\infty]=2v_\pi\Theta$。恒有 $v_\pi\Theta\ge s$ 且取等恰当原方向障碍可逆。纯本征普通射影的约化 $\bar\lambda\ge s$，取等恰当本征首次障碍可逆。[完整证明](results/R2431-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md)。
