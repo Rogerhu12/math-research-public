@@ -277,3 +277,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.735.** [Identification and individual two-sided bounds of the common apolar denominator](results/R57-735.md). 共同有理分母 N_m 恰为 (m+1)!κ^m 乘 ψ^{2m+2} 在 m+2 的 L 值与固定底值之比。逐项正规化值在 log^{−7} 和 log 之间，给出两原有理投影的指数界。
 
 - **R57.736.** [Uniform split units for both original exponent rows, and simultaneous Gram control at every matching weight](results/R57-736.md). 两条实际整数指数行各自的平方和在每个充分大分裂 p 处为单位，两行 Gram 同时在密度一处分裂素数可逆；在短族大研究素数上对角也全为单位。给出匹配权三行矩阵的完整原目标块和分母逐层同余。
+
+- **R57.737.** [A single weight-one Hecke form at a fixed CM point for each original row](results/R57-737.md). 每行的原始截面与匹配参考截面配对后，得到导子为单个高斯素理想的二次特征及显式旧形式组合。它在指定 CM 点恰四阶消失，所有匹配权的展开系数经显式阶乘校正读出通常主部，无进位限制。
