@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2705（Two fixed-level cusp form sequences and a half-range Rankin–Cohen return for the complete ordinary first digit）**。原普通一导首位在强射线上由两列固定级别尖形式的第 $p$ 项读出，权 $p+1$ 的整系数除 $p$ 与权 $2p-2$ 的修正。旧表每个左平移的方向多项式内项都是固定截面互补 Taylor 系数。右单位配对消中项及端项，只留 $1\le t<(p-1)/2$，Rankin–Cohen 括号阶 $t-1$ 的归一分母均为单位，原始输入没有活动素数层或插值表。[完整证明](results/R2705-two-fixed-level-cusp-form-sequences-and-a-half-range-rankin-cohen-return-for-the-complete-ordinary-first-digit.md)。
+
 - **R2704（All integral $q$-level translates give one angular ideal despite uniform primitive values on free tangent frames）**。固定 Brandt 顶点自由选标架，正比例端点令积在 $\mathbf F_q^\times/(\mathbf F_q^\times)^{p^h}$ 均布。固定原三次包后全部 $q$ 主同余深度真整测试向量到 $\Theta_q$ 的像仍为原理想，逐层射影直线增量剩余不可约并在真函数中饱和。[完整证明](results/R2704-all-integral-q-level-translates-give-one-angular-ideal-despite-uniform-primitive-values-on-free-tangent-frames.md)。
 
 - **R2703（One prime Hecke index simultaneously separates any finite set of the actual ordinary projection stages）**。任意预定的强射线素数、深度有限组，在同一正密度射线大多数单个素数 Hecke 指标 $q$ 上实现真 $J_{p,k}(q)$ 的三角独立。每级含 $\gg q/\log^2q$ 个赋值等于固定非零旧权 $72w$ 的外素。同一 $p$ 上全部实际有限层读数在代数数上线性独立，同时保持模 $p^{k+1}$ 对原一导的逼近。[完整证明](results/R2703-one-prime-hecke-index-simultaneously-separates-any-finite-set-of-the-actual-ordinary-projection-stages.md)。
