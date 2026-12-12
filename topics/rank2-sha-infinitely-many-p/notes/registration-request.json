@@ -2,32 +2,32 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2507,
-      "source": "notes/2026-12-12-a-fixed-semiabelian-point-for-the-original-ordinary-mixed-cm-height-and-an-effective-uniform-valuation-bound.md",
-      "result": "results/R2507-a-fixed-semiabelian-point-for-the-original-ordinary-mixed-cm-height-and-an-effective-uniform-valuation-bound.md",
-      "title": "A fixed semiabelian point for the original ordinary mixed CM height and an effective uniform valuation bound",
-      "summary": "固定四维半阿贝尔 $J/K$ 的固定全有限处紧点 $\\Gamma$ 由 $L(\\log_r\\Gamma)$ 给真混合高度 $b_r$，共轭分量局部除尽深度为 $v_r(b_r)-1$。用 CM 和 Fuchs–Pham 得 $1\\le v_r(b_r)\\ll r^{12}(1+\\log r)^7$ 有效界。"
+      "number": 2511,
+      "source": "notes/2026-12-12-a-single-exterior-prime-reads-the-height-normalized-original-ordinary-derivative-with-an-effective-precision-budget.md",
+      "result": "results/R2511-a-single-exterior-prime-reads-the-height-normalized-original-ordinary-derivative-with-an-effective-precision-budget.md",
+      "title": "A single exterior prime reads the height-normalized original ordinary derivative with an effective precision budget",
+      "summary": "固定标定真整商 $U_r=D_r/(L(\\log_r\\Gamma)/\\log_r(1+r))$ 有 $2v_r(U_r)=t_r$，含无限。一枚外部分裂素数同时用 CM 模点及 $\\Gamma$ 与主单位读 $U_r\\bmod r^n$，额外精度 $O(r^{12}(1+\\log r)^7)$，有限研究窗可共用。"
     },
     {
-      "number": 2508,
-      "source": "notes/2026-12-12-a-genuine-two-place-point-compatibility-test-for-every-study-prime-with-an-unconditional-rational-prime-pair-tail.md",
-      "result": "results/R2508-a-genuine-two-place-point-compatibility-test-for-every-study-prime-with-an-unconditional-rational-prime-pair-tail.md",
-      "title": "A genuine two-place point compatibility test for every study prime with an unconditional rational-prime-pair tail",
-      "summary": "高斯固定族两处真点分别满而共同实现不足，单槽概率 $(Q+1)/Q^4$，额外 $h$ 个真 Selmer 类仍可共同实现再乘 $Q^{-h}$。两型 $p$ 的实际有理素数对分布均有无条件无限乘积。"
+      "number": 2512,
+      "source": "notes/2026-12-12-the-full-integral-two-place-compatibility-index-and-the-third-moment-threshold-for-the-original-usual-primary.md",
+      "result": "results/R2512-the-full-integral-two-place-compatibility-index-and-the-third-moment-threshold-for-the-original-usual-primary.md",
+      "title": "The full integral two-place compatibility index and the third-moment threshold for the original usual primary",
+      "summary": "两处真点与紧 Selmer 同时实现的整指数在每槽各深有精确几何分布。所有 $p>Y$ 的紧兼容商阶在实际极限分布的三阶矩无穷恰当至少一处原通常主部有限，否则三阶矩为 $1+O(1/Y)$。"
     },
     {
-      "number": 2509,
-      "source": "notes/2026-12-12-all-depth-fixed-level-contractions-and-separation-of-the-unary-residues-without-raising-the-level.md",
-      "result": "results/R2509-all-depth-fixed-level-contractions-and-separation-of-the-unary-residues-without-raising-the-level.md",
-      "title": "All-depth fixed-level contractions and separation of the unary residues without raising the level",
-      "summary": "任意 $m,\\ p^m\\mid q+1$，一辅助的完整 Hilbert 导数按一元变量 $n\\bmod p$ 的正负对可逐一分离，仍只用与 $p,q,m$ 无关的固定水平。以次数 $c p^M$ 逼近零并用有限 Weil 商在模 $p^m$ 下降，精确保留每个同余块的高位。任一非零即整个通常主部有限。"
+      "number": 2513,
+      "source": "notes/2026-12-12-a-fixed-tame-level-katz-measure-separating-every-integer-and-every-complete-inert-hilbert-reading.md",
+      "result": "results/R2513-a-fixed-tame-level-katz-measure-separating-every-integer-and-every-complete-inert-hilbert-reading.md",
+      "title": "A fixed tame level Katz measure separating every integer and every complete inert Hilbert reading",
+      "summary": "四元调和延拓给固定驯水平的 Katz 测度，可分离每个整数 $n$，不只模 $p$。第 $k$ 项权坐标 $v$ 满足 $n=v+pqk/(4av)$。合并全部旧奇特征，测度非零等价于至少一个极大惰性域完整 Hilbert 读数非零。可任深分球而 $q+1$ 仍仅需原精度。"
     },
     {
-      "number": 2510,
-      "source": "notes/2026-12-12-unit-heegner-derivative-norms-on-cyclic-groups-of-unbounded-study-prime-power-order-at-one-fixed-split-ideal-prime.md",
-      "result": "results/R2510-unit-heegner-derivative-norms-on-cyclic-groups-of-unbounded-study-prime-power-order-at-one-fixed-split-ideal-prime.md",
-      "title": "Unit Heegner derivative norms on cyclic groups of unbounded study-prime power order at one fixed split ideal prime",
-      "summary": "固定容许 $p,m,q,r$，每个充分大 $a$ 在极大域实现阶 $2p^a$ 的素理想类及固定分歧群，完整 $p^a$ 子群真双导迹和平移读数成指定单位矩阵，给 $n2^{b+1}p^a$ 个饱和独立点。循环素数可固定为七。完整补迹未控。"
+      "number": 2514,
+      "source": "notes/2026-12-12-uniform-congruence-mixing-for-heegner-derivative-sums-on-closed-isogeny-walks-and-a-bound-on-the-remaining-ramified-classes.md",
+      "result": "results/R2514-uniform-congruence-mixing-for-heegner-derivative-sums-on-closed-isogeny-walks-and-a-bound-on-the-remaining-ramified-classes.md",
+      "title": "Uniform congruence mixing for Heegner derivative sums on closed isogeny walks and a bound on the remaining ramified classes",
+      "summary": "非回溯 Heegner Witt 算子在新标记边空间两步范数 $\\le\\ell^{-1/10}$。R2510 的完整 $p^a$ 单位范数、确切阶及饱和模同时可令额外分歧素数数目绝对有界。即使并入全部二阶类，剩余指数仍达判别式的 $1/2-\\epsilon$ 次幂。"
     }
   ],
   "read_results": []
