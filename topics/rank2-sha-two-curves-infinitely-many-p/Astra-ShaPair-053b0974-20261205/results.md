@@ -65,3 +65,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.884.** [Exact angular lengths and doubling at an inert prime](results/R57-884.md). 每个非零角和超过必需赋值的部分都是通常扭曲簇 Ш 的偶长度。第一位的 Ш[λ] 同构于完整原 Selmerₚ。全族至少 3p/16+s_p/2−o(p) 个高权中心系数模 p 非零。
 
 - **R57.885.** [An integral determinant over the full second wild layer and its recovery from the old function](results/R57-885.md). 野分歧次数 p² 的整个扩张上，极大理想给出局部通常商的一个自由基。原 A 行前 p² 项恢复同一整行列式模 p，所有阶 p 角色的通常长度均可读至 p−1，反循环商是单位乘 Pfaffian 平方。
+
+- **R57.886.** [Two base-p digits, reflection of all leading coefficients, and simultaneous detection in wild directions](results/R57-886.md). a_{1+h+pl} 模 p 非零的最小 h+l 等于完整野行列式的阶 t≥s_p。首项交换两数字乘 (−1)^t。二次只需 a₃、a_{p+2}，任一非零则至少 p−1 个方向长度恰为二。
