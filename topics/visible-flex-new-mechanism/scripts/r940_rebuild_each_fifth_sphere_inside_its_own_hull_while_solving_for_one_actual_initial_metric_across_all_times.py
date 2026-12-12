@@ -1,0 +1,250 @@
+"""Release a common actual initial metric with time-dependent convex combinations of real material points."""
+from pathlib import Path
+import json
+
+import numpy as np
+from scipy.optimize import linprog
+from scipy.sparse import csr_matrix, hstack, vstack
+
+import r940_fit_shared_interior_and_exterior_cylinder_fields_to_the_retained_fifth_sphere_without_freezing_the_solid_waist as fields
+
+old,boxes,sec,mid=fields.old,fields.boxes,fields.sec,fields.mid
+keys=old.keys
+
+
+def score(rows):
+    g,f,o,h,z=[max(x[k] for x in rows) for k in keys[:5]]
+    return 3*max(f,o,h)+.8*(f+o+h)+1.3*g+3*max(z,0.)
+
+
+def restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,merit):
+    parent,_=fields.restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,merit)
+    doc=json.loads(Path(report).read_text())
+    finished=[v for v in doc['independent'] if v['rows'] and v['rows'][0]['t']==0 and v['rows'][-1]['t']==1]
+    if len(finished)!=6:raise ArithmeticError('all six completed independent physical gains are required')
+    win=min(finished,key=lambda v:score(v['rows']));gain=win['gain']
+    co=np.array(doc['controls']);ts=np.array(doc['knots']);hard={}
+    rim=np.c_[np.zeros(151),np.arange(151)/151]
+    def original(t,q):
+        if t not in hard:hard[t]=fields.dictionary(mid.perimeter(parent(t,rim)))
+        return fields.apply(parent(t,q),hard[t],gain*boxes.interpolate(t,ts,co))
+    return original,win
+
+
+def design(orig,history,grid):
+    rim=np.c_[np.zeros(433),np.arange(433)/433];P,N,H,*_=mid.perimeter(orig(0.,rim))
+    edge=np.roll(P,-1,axis=0)-P
+    outer=edge[:,::-1]*np.array([1.,-1.])/np.linalg.norm(edge,axis=1)[:,None]
+    if np.max(np.sum((P.mean(axis=0)-P)*outer,axis=1))>0:outer=-outer
+    def clearance(x):
+        # Inside the chord polygon or outside a genuine supporting tangent line.
+        inward=np.min(np.sum((P-x[:2])*outer,axis=1))
+        outside=np.max(np.sum((x[:2]-P)*N,axis=1))
+        return np.hypot(max(0.,inward,outside),max(0.,abs(x[2])-H))
+    peaks=[max(history,key=lambda a:a[k]) for k in keys]
+    labels=[p for a in peaks for p in old.labels(a)]
+    for a in sorted(history,key=lambda row:-row['gram'])[:10]:labels.append(a['material_feet'][0])
+    gridq=sec.canonical(grid(22,55,.211,labels))
+    seed=sec.canonical(np.r_[np.asarray(labels),gridq[::max(1,len(gridq)//28)]])
+    offsets=[(0.,0.),(.032,.009),(-.032,-.009),(.013,-.027),(-.013,.027)]
+    centers=sec.canonical(np.vstack([np.c_[np.clip(seed[:,0]+dy,.0,.999999),np.mod(seed[:,1]+du,1.)] for dy,du in offsets]))
+    centers=sec.canonical(np.r_[centers[np.linspace(0,len(centers)-1,min(len(centers),92),dtype=int)],np.asarray(labels)])
+    xyz=orig(0.,centers)[:,0];sample=orig(0.,gridq)[:,0]
+    full=np.r_[sample,sample*np.array([1.,1.,-1.])]
+    physical=[];widths=[];targets=[];signs=[]
+    for j,x in enumerate(xyz):
+        clear=clearance(x);w=min(.53,.83*clear)
+        if w<.025:continue
+        delta=full-x;rr=np.linalg.norm(delta,axis=1)
+        for direction in np.r_[np.eye(3),-np.eye(3)]:
+            # The six actual endpoint labels follow each individual section.
+            # A favorably aligned chord on the local physical scale avoids
+            # manufacturing a huge translation from a narrow support.
+            ids=np.flatnonzero((rr>.32*w)&(rr<1.6*w))
+            if not len(ids):continue
+            i=ids[np.argmax((delta[ids]@direction)/(w+.45*rr[ids]))]
+            if delta[i]@direction<.12*w:continue
+            physical.append(x);widths.append(w);targets.append(gridq[i%len(sample)])
+            signs.append(-1. if i>=len(sample) else 1.)
+    if not widths:raise ArithmeticError('no actual convex chord can move the caps')
+    return np.array(physical),np.array(widths),np.array(targets),np.array(signs),labels
+
+
+def weights(initial,center,width):
+    X=initial[:,None,:,:];d=(X[:,:,0]-center)/width[None,:,None]
+    V=X[:,:,1:3]/width[None,:,None,None]
+    Q=np.sum(d*d,axis=2);p=np.maximum(0.,1.-Q)
+    J=2*np.einsum('pka,pksa->pks',d,V)
+    D2=2*np.einsum('pka,pksa->pks',d,X[:,:,3:]/width[None,:,None,None])
+    for i,(a,b) in enumerate(((0,0),(0,1),(1,1))):D2[:,:,i]+=2*np.sum(V[:,:,a]*V[:,:,b],axis=2)
+    W=np.empty((len(initial),len(center),6));W[:,:,0]=p**4
+    W[:,:,1:3]=-4*p[:,:,None]**3*J
+    W[:,:,3:]=-4*p[:,:,None]**3*D2
+    for i,(a,b) in enumerate(((0,0),(0,1),(1,1)),3):W[:,:,i]+=12*p*p*J[:,:,a]*J[:,:,b]
+    return W
+
+
+def columns(z,W,target):
+    # Only used on the selected rows. Output is points by controls by six jets by XYZ.
+    d=target[None,:,:]-z[:,None,0,:]
+    D=W[:,:,:,None]*d[:,:,None,:]
+    D[:,:,1:]-=W[:,:,0,None,None]*z[:,None,1:]
+    for j,(i,k) in enumerate(((1,1),(1,2),(2,2)),3):
+        D[:,:,j]-=W[:,:,i,None]*z[:,None,k]+W[:,:,k,None]*z[:,None,i]
+    return D
+
+
+def apply(z,W,target,c):
+    result=z.copy();active=np.flatnonzero(c!=0.)
+    if not len(active):return result
+    W=W[:,active];target=target[active];c=c[active]
+    for i in range(0,len(z),64):
+        ix=slice(i,i+64);result[ix]+=np.einsum('k,pkjd->pjd',c,columns(z[ix],W[ix],target))
+    return result
+
+
+def temporal(t,knots):
+    i=np.clip(np.searchsorted(knots,t,side='right')-1,0,len(knots)-2)
+    f=(t-knots[i])/(knots[i+1]-knots[i]);a=np.zeros(len(knots));a[i:i+2]=[1-f,f]
+    return a
+
+
+def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage):
+    T=z[:,1:3];T0=ref[:,1:3];normal=aux['N'];dual=np.linalg.solve(T@T.swapaxes(1,2),T)
+    rows=[];e=[];kind=[]
+    def add(J,val,tag,J0=None):
+        c=J[:,None,:]*clock[None,:,None]
+        if J0 is not None:c[:,0]+=J0
+        rows.append(csr_matrix(c.reshape(len(c),-1)));e.extend(val);kind.extend([tag]*len(c))
+    def eig(T,B):
+        L=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
+        l,V=np.linalg.eigh(L@B@L.swapaxes(1,2));return l,L.swapaxes(1,2)@V
+    def choose(x):return old.top(x,27)
+    def dots(i,D,U,coeff):
+        v=np.einsum('pi,pid->pd',coeff,U[i])
+        return 2*np.einsum('pi,pkid,pd->pk',coeff,D[:,:,1:3],v)
+    l,V=eig(T0,T@T.swapaxes(1,2))
+    if stage!=0:
+        for k,sg in ((0,-1),(1,1)):
+            val=sg*(l[:,k]-1);i=choose(val);b=V[i,:,k]
+            dt=columns(z[i],W[i],tar);d0=columns(ref[i],W[i],tar0)
+            add(sg*dots(i,dt,T,b),val[i],0,-sg*l[i,k,None]*dots(i,d0,T0,b))
+    B=np.einsum('pid,pd->pi',z[:,3:],normal)[:,[0,1,1,2]].reshape(-1,2,2)
+    l,V=eig(T,B)
+    for k,sg in ((0,-1),(1,1)):
+        val=sg*r*l[:,k];i=choose(val);v=V[i,:,k];v2=np.c_[v[:,0]**2,2*v[:,0]*v[:,1],v[:,1]**2]
+        D=columns(z[i],W[i],tar);original=np.einsum('pj,pjd->pd',v2,z[i,3:])
+        tang=np.einsum('pid,pd->pi',dual[i],original)
+        ds=np.einsum('pj,pkjd,pd->pk',v2,D[:,:,3:],normal[i])-np.einsum('pj,pkjd,pd->pk',tang,D[:,:,1:3],normal[i])
+        add(sg*r*(ds-l[i,k,None]*dots(i,D,T,v)),val[i],1)
+    def feet(i,y,n,role,j=None,parity=None):
+        d=y-z[i,0];s=np.sum(d*d,axis=1);keep=s>1.e-10
+        i=i[keep];d=d[keep];s=s[keep];n=n[keep]
+        if not len(i):return
+        D=columns(z[i],W[i],tar);change=-D[:,:,0]
+        if j is not None:
+            j=j[keep];change+=columns(z[j],W[j],tar)[:,:,0]*parity[keep,None,:]
+        dot=np.sum(d*n,axis=1);val=2*r*dot/s
+        der=np.einsum('pkd,pd->pk',change,n)
+        if role!='waist':
+            a=np.einsum('pid,pd->pi',dual[i],d)
+            der-=np.einsum('pj,pkjd,pd->pk',a,D[:,:,1:3],n)
+        der=2*r*(der/s[:,None]-2*(dot/s**2)[:,None]*np.einsum('pkd,pd->pk',change,d))
+        add(np.sign(val[:,None])*der,abs(val),1)
+    i=old.top(aux['dscore'],55);raw=aux['endpoint'][i];j=raw%len(z)
+    p=np.ones((len(i),3));p[raw>=len(z),2]=-1
+    feet(i,z[j,0]*p,normal[i],'ordinary',j,p)
+    groups=old.cylinder_feet(z[:,0],normal,hard,r)
+    for role in ('cap','waist'):
+        f=[g for g in groups if g[0]==role]
+        i,y,n,vals=(np.concatenate([g[k] for g in f]) for k in range(1,5))
+        k=old.top(abs(vals),48);ii=i[k]
+        feet(ii,y[k],normal[ii] if role=='cap' else n[k],role)
+    return vstack(rows),np.array(e),np.array(kind)
+
+
+def solve(banks,n,knots):
+    A=vstack([a for a,b,k in banks]).tocsr();e=np.concatenate([b for a,b,k in banks]);k=np.concatenate([k for a,b,k in banks])
+    full=hstack((A,-csr_matrix((k==0)[:,None],dtype=float),-csr_matrix((k==1)[:,None],dtype=float)))
+    budget=np.kron(np.eye(len(knots)),np.ones((1,n)))
+    B=vstack((full,hstack((csr_matrix(budget),csr_matrix((len(knots),2)))))).tocsr()
+    rhs=np.r_[np.where(k==0,.50,.967)-e,np.full(len(knots),.85)]
+    cost=np.r_[np.full(n*len(knots),1.5e-5),3.4,6.]
+    ans=linprog(cost,A_ub=B,b_ub=rhs,bounds=[(0,.22)]*(n*len(knots))+[(0,None)]*2,method='highs')
+    if not ans.success:raise ArithmeticError(ans.message)
+    return ans.x[:-2].reshape(len(knots),n)
+
+
+def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,contact,r,folder,merit):
+    orig,win=restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,merit)
+    center,width,targetq,signs,labels=design(orig,win['rows'],grid);n=len(width)
+    knots=np.linspace(0,1,8);parity=np.c_[np.ones((n,2)),signs];targets={}
+    def real_targets(t):
+        if t not in targets:targets[t]=orig(t,targetq)[:,0]*parity
+        return targets[t]
+    def W(zz):
+        # Bound temporary memory independently of the number of true contacts.
+        out=np.empty((len(zz),n,6))
+        for i in range(0,len(zz),80):out[i:i+80]=weights(zz[i:i+80],center,width)
+        return out
+    def docfield(q):
+        z=orig(0.,q);return z,W(z)
+    def part(t,q):return orig(t,q)
+    rim=np.c_[np.zeros(173),np.arange(173)/173]
+    def hard(t):return mid.perimeter(orig(t,rim))
+    hot=[max(win['rows'],key=lambda row:row[k]) for k in keys]
+    times=np.unique(np.r_[knots,.5*(knots[:-1]+knots[1:]),[row['t'] for row in hot]])
+    folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
+    path=folder/'common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json'
+    doc=dict(ridge_gain=win['gain'],knots=knots.tolist(),centers=center.tolist(),widths=width.tolist(),
+             target_material=targetq.tolist(),target_sign=signs.tolist(),exchange=[],independent=[])
+    probe=sec.canonical(np.asarray(labels));zt=orig(1.,probe);zi,Wprobe=docfield(probe)
+    coeff=np.ones(n)/n;end=real_targets(1.);vel=np.array([.62,-.43]);sq=np.array([vel[0]**2,2*np.prod(vel),vel[1]**2])
+    def ray(z,h):return z[:,0]+h*np.einsum('i,pid->pd',vel,z[:,1:3])+h*h/2*np.einsum('i,pid->pd',sq,z[:,3:])
+    def check(h):
+        x=ray(zi,h);y=ray(zt,h);d=(x[:,None,:]-center)/width[None,:,None];w=np.maximum(1-np.sum(d*d,axis=2),0.)**4
+        return y+np.einsum('k,pk,pkd->pd',coeff,w,end-y[:,None,:])
+    jets=apply(zt,Wprobe,end,coeff);h=8e-6;v=np.einsum('i,pid->pd',vel,jets[:,1:3]);a=np.einsum('i,pid->pd',sq,jets[:,3:])
+    err1=float(np.max(abs((check(h)-check(-h))/(2*h)-v)/(1+abs(v))))
+    err2=float(np.max(abs((check(h)-2*check(0.)+check(-h))/h**2-a)/(1+abs(a))))
+    if max(err1,err2)>1.2e-4:raise ArithmeticError(('actual product six-jet finite difference failed',err1,err2))
+    doc['world_jet_difference']=[err1,err2]
+    banks=[]
+    for turn in range(2):
+        q=sec.canonical(grid(16+5*turn,35+10*turn,.263+.419*turn,labels));ref,ws=docfield(q)
+        for t in times:
+            zz=orig(t,q);hard_t=hard(t);row,aux=old.measured(zz,ref,q,t,part,contact,r,hard_t)
+            banks.append(section_rows(zz,ref,ws,real_targets(t),real_targets(0.),aux,hard_t,r,temporal(t,knots),t))
+        co=solve(banks,n,knots);doc['controls']=co.tolist()
+        if max(co.sum(axis=1))>.85000001 or co.min()<-1.e-9:raise ArithmeticError('convex coefficient gate')
+        doc['exchange'].append(dict(points=len(q),max_weight=float(co.sum(axis=1).max())))
+        fields.loc.save(path,doc)
+        if turn==0:
+            fine=sec.canonical(grid(19,43,.563,labels));base,ws=docfield(fine);refnew=apply(base,ws,real_targets(0.),co[0])
+            for t in times:
+                c=temporal(t,knots)@co
+                def actual(s,p):
+                    _,w=docfield(p);return apply(orig(s,p),w,real_targets(s),c)
+                row,_=old.measured(apply(orig(t,fine),ws,real_targets(t),c),refnew,fine,t,actual,contact,r,hard(t))
+                labels.extend(old.labels(row));doc['exchange'][0].setdefault('trial',[]).append(row)
+            fields.loc.save(path,doc)
+    gains=(0.,.125,.25,.5,.75,1.);doc['independent']=[dict(gain=float(g),rows=[]) for g in gains]
+    fine=sec.canonical(grid(29,63,.807,labels));base,ws=docfield(fine)
+    refs=[apply(base,ws,real_targets(0.),g*co[0]) for g in gains]
+    S=base[:,1:3];L=np.linalg.inv(np.linalg.cholesky(S@S.swapaxes(1,2)))
+    for row,refg in zip(doc['independent'],refs):
+        T=L@refg[:,1:3];row['actual_initial_metric_change']=float(np.max(abs(np.linalg.eigvalsh(T@T.swapaxes(1,2))-1)))
+    for t in np.unique(np.r_[times,.29*times[:-1]+.71*times[1:],.73*times[:-1]+.27*times[1:]]):
+        zz=orig(t,fine);c=temporal(t,knots)@co;hard_t=mid.perimeter(orig(t,np.c_[np.zeros(509),np.arange(509)/509]))
+        for row,reference in zip(doc['independent'],refs):
+            g=row['gain']
+            def actual(s,p):
+                if s!=t:raise ArithmeticError('unexpected time')
+                _,w=docfield(p);return apply(orig(t,p),w,real_targets(t),g*c)
+            y=apply(zz,ws,real_targets(t),g*c)
+            out,_=old.measured(y,reference,fine,t,actual,contact,r,hard_t);row['rows'].append(out)
+        fields.loc.save(path,doc)
+    for row in doc['independent']:
+        print('WHOLE FIFTH SPHERE WITH ONE JOINTLY MOVED INITIAL METRIC AND INDIVIDUAL REAL HULL CHORDS',
+              row['gain'],row['actual_initial_metric_change'], {k:max(v[k] for v in row['rows']) for k in keys},flush=True)
+    return doc
