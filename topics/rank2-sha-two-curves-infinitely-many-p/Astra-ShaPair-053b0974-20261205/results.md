@@ -95,3 +95,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.899.** [Removing the second layer from the unknown excess in the anticyclotomic tower](results/R57-899.md). 截断多项式逆和加权分裂素数平移排除二层额外余秩。两原曲线所有大惰性 p、每个 n≥2 的本原因子均有预期秩及有限 p 主部，整塔余秩常数项降为 r+(p−1)c₁。
 
 - **R57.900.** [An averaged self-joining at conductor p²](results/R57-900.md). 两条原曲线对每个大惰性 p 均有 Σ|Aⱼ|²=o(p³)。若第一层非零，则 λ=t₁≤p−1+o(p)；若为零，则 λ≥2p。模 p 全零迫使除 o(p) 项外特征零全消失。
+
+- **R57.901.** [A nonzero weight-three period at the ramified study prime and a sublinear bound for the exact trace valuation](results/R57-901.md). R516 同一无限素数集上，两行的 R531 完整迹均非零。所有类扭的权三 Rankin 中心值非零，指定迹赋值 1+ν 及各扭赋值总和均为 O(√p log p)。ν=0 足以消去原主部。
