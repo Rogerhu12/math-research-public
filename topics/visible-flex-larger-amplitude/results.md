@@ -41,3 +41,5 @@
 - [R2591](results/R2591-quantitative-global-characteristic-preparation-by-a-conformal-world-motion.md) 整球共形扰动给出各时段各材料方向真法曲率均方根正下界，但逆的代价尚高。
 
 - [R2595](results/R2595-temporal-right-inverse-for-the-original-signed-metric.md) 改动全时共形系数后，每条材料射线的 340 次时间投影可解，仍会留下投影外的误差。
+
+- [R2264](results/R2264-two-positive-physical-times-force-a-metric-correction-even-with-a-freely-chosen-initial-surface.md) 固定 R2200 两个正时刻，任意共同初度量的谱差都严格超过 .8222747515 ppb，须同时移动正时刻。
