@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-hu-wang-rigidity-for-the-first-lift-systems-on-the-entire-lift-set**](results/R2119-hu-wang-rigidity-for-the-first-lift-systems-on-the-entire-lift-set.md) 已证明。无须仿射假设，权 p−1 扭转系统在全部模 p² 超奇异提升函数中的共同本征空间恰是显式的两个一阶方向，Frobenius 固定仅一条。用标架提升的四元数解释和 Hu–Wang 的分次定理排除混合首项。
+
+实际角边的任一首提升特征系必须满足惰性迹全消失和奇周期障碍，已去掉仿射假设。其他权及首提升迹是否总非零仍待证。 研究其余权的分次首项，并检验首提升的周期障碍能否由模 p 局部性质排除。
+
 [**R2119-simultaneous-rational-drinfeld-projections-and-a-strict-gaussian-height-test**](results/R2119-simultaneous-rational-drinfeld-projections-and-a-strict-gaussian-height-test.md) 已证明。p≡3 mod4 时，CM 迹支撑在二幂惯性部分的 Tate 格同时满射到各有理非 1728 的 Drinfeld 尾格。充分大 p 有一个实际 Heegner 高度方向在全部这些顶点严格小于 1728 的值，故高斯靶为暴露点。
 
 已对所有 p≡3 mod4 分离高斯坏靶，尚需用实际辅助高度判定非 CM 点能否与其同靶，且未分开其余各对。 研究 CM 迹支撑的正交补及角向角色，在实际有限靶上增加相互独立的约束。
