@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2689：Lossless extraction of the ordinary first derivative from a finite square ideal and rigidity of integral spectral roots
-
-只给模 $p^a$、角阶 $p^{a+b}$ 的平方主理想，任一零增广平方根生成元的一次项都精确读 $\min(a,t)$。第一野层非零取 $b=0$，否则 $b=1$。适用于原 Robert 频谱和通常 Selmer 的第零 Fitting 理想。特征零各层实际积分平方根至多差一个总符号，整除一次中心差的障碍不能逐层换号消去。[完整证明](results/R2689-lossless-extraction-of-the-ordinary-first-derivative-from-a-finite-square-ideal-and-rigidity-of-integral-spectral-roots.md)。
-
 ### R2690：A density-one prime conductor supports a growing number of distinct successful study primes
 
 最小控制群在行列式核上完满，仅简单商 $\operatorname{PSL}_2(\mathbf F_p)$，各 $p$ 在有限圆分底上独立。对密度一的 $q\le X$，$\log_3 X\le p\le(\log_2 X)^{1/9}$ 的所有 $p\mid q-1$ 都有点、逆极限旗标和全首型非退化，个数渐近 $\log_4 X$，所有级真实主群结论同时成立。仅取两真点则范围扩大到 $(\log X)^{1/40}$，个数渐近 $\log_3 X$。[完整证明](results/R2690-a-density-one-prime-conductor-supports-a-growing-number-of-distinct-successful-study-primes.md)。
+
+### R2691：A double-logarithmic mean height for the complete angular lift by exact harmonic weight cancellation
+
+原 $Z_q^2$ 和 $E_9$ 完整范一抬升在每个正相对密度回避族有 $\mathbf E h(W_q)\le8\,\mathbf E B_q\log\log X+O(X)$。水平带覆盖去除大筛幂损，伴随因子同 harmonic 权抵消，可用 $O(X)$ 代价回收 $X/\log^8 X$ 以下分裂素。[完整证明](results/R2691-a-double-logarithmic-mean-height-for-the-complete-angular-lift-by-exact-harmonic-weight-cancellation.md)。
