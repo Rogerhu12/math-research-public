@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2567（Uncalibrated division at two distinct fixed supersingular primes recovers the original success set almost surely）**。两个固定不同外惯性素的 Frobenius 唯一除点作差得真全局扭点。对 Haar 几乎每一固定第二标记，同时恢复所有成功素数。$b$ 个独立标记全部源逐项精确概率为成功素数上 $(1-p^{-2b})(1-p^{1-2b})$ 的乘积。未校准点阶联合平均密度 $p^{-j-v_pc(p)}(1-p^{-2})/(1-p^{-3})^2$。[完整证明](results/R2567-uncalibrated-division-at-two-distinct-fixed-supersingular-primes-recovers-the-original-success-set-almost-surely.md)。
+
 - **R2566（Residual primitivity of the complete ordinary Heegner system and the minimum support through a prescribed short conductor）**。$E_{17}$ 在所有充分大且分裂于 $F,\mathbf Q(i)$ 的 $p$，得积分 BDP 主猜想和完整 Heegner Kolyvagin 族模 $p$ 本原性，可预设辅助深度和有限排除。反号扭曲解析秩一时，令 $s=\dim\Sha(\mathbf Q)[p]$，最小残余非零支撑为 $1+s$，相应原导数给有理通常 Selmer 基。可从任一两侧点行本原的短 $q$ 再添 $s$ 处给 $q$ 严格核的基。[完整证明](results/R2566-residual-primitivity-of-the-complete-ordinary-heegner-system-and-the-minimum-support-through-a-prescribed-short-conductor.md)。
 
 - **R2565（Simultaneous nonvanishing at every large composite angular order by oriented products）**。结合 R2104 的乘积定向与 R2442 的短向量平均，除幂次少数分裂 $q\asymp X$，同时对所有 $d\mid(q-1)/6$、$d\ge X^{2/3+\epsilon}$ 的每个 $K$ 上原始轨道得无辅助多项式的真实 Fourier 公式，幂次节省覆盖全部合数阶和短频率，含 R2561 的 $D,2D$。逐特征非零已有 R2104。[完整证明](results/R2565-simultaneous-nonvanishing-at-every-large-composite-angular-order-by-oriented-products.md)。
