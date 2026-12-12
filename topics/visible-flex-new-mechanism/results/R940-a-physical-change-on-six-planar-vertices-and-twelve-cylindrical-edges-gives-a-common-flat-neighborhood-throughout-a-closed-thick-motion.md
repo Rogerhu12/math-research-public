@@ -251,3 +251,45 @@ A positive diagonal world map \(D\) before the mirror expansion supplies three f
 At 119 times on the three-arc-calibrated movie, jointly solving for the log diagonal and positive widths gave maximum absolute residual below \(3.56\,10^{-15}\) in the five finite-quadrature equations. The new perimeter targets were \(9.14859245878,9.14859245878,6.37658941040\); the area and mean-curvature targets were \(23.7103571088,18.1348963725\). The smallest singular value of the two moment rows after eliminating the perimeter constraints exceeded .63052 in the coordinates of the calculation. All three widths exceeded .00001356 on this grid; the initial widths were .00042498607, .00042498607 and .00055281919. The largest absolute log diagonal was .00214639. Its minimum sampled two-sided radius transfer factor was .99707092. The resulting transferred radius estimate .29784597 falls below one tenth of the available initial-diameter upper estimate 2.98884220. There is no uniform five-equation or reach certificate for this changed movie.
 
 The quadrature used the uncut physical positions. To pass to a \(C^2\) movie with inserted strips one must prepare the cylindrical mirror neighborhoods and control the changes of these integrals and the rank on the whole interval. [Run 48972826495](https://github.com/Rogerhu12/math-research-public/actions/runs/48972826495) saved the entire projected response and the solved diagonal and widths in archive 16616507748, SHA-256 b35e8e014af04a5979712de842b8cf4cd7492139b3ceceda41d929c3d0819a4e.
+
+
+## One square root matches all five complete sphere quantities
+
+Let \(X_t\) be a continuous \(C^2\) motion of the prepared three-mirror spheres above, with uniformly positive reach \(r_t\). Use the exterior normal \(N\), the integrated mean curvature \(M=\frac12\int\operatorname{tr}(dN)dA\) and the three complete mirror lengths \(P_i\). At one time first take the parallel image \(dX+zN\), where \(d>0\) and \(|z|<d r_t\), and then insert nonnegative widths \(s_x,s_y,s_z\). Set
+\[
+ a=(M,P_x,P_y,P_z)^T,\quad u=(z,s_x,s_y,s_z)^T,\qquad
+ B=\begin{pmatrix}
+ 4\pi&2\pi&2\pi&2\pi\\2\pi&0&4&4\\2\pi&4&0&4\\2\pi&4&4&0
+ \end{pmatrix}.
+\]
+The four linear quantities and the area of the new image satisfy the **exact finite identities**
+\[
+ a'=d a+B u,\qquad A'=d^2 A+2d\,a^T u+u^TB u.
+\]
+
+Indeed the parallel image is an embedded sphere equivariant under every original reflection. Injectivity identifies its mirror fixed sets with the old fixed sets. On a mirror curve \(T\) is a plane unit tangent and \(N\) is the outward normal of the bounded plane domain. The parallel derivative is \((d+z\kappa)T\), with positive factor by the reach and with total signed curvature \(2\pi\). Hence its length is \(dP_i+2\pi z\). The Steiner identities give parallel area \(d^2A+2dzM+4\pi z^2\) and mean \(dM+4\pi z\). Each subsequent insertion adds a length \(4s_j\) to each mirror \(i\ne j\), and adds \(2\pi s_j\) to \(M\). The two rectangles at each pair of cuts and the three strips give precisely the displayed area. Parallelizing a cylindrical or flat open patch retains a cylindrical or flat open patch.
+
+The parallel *image* of a \(C^2\) sphere admits a continuous \(C^2\) material parametrization. To see this also for a merely \(C^2\) original immersion, choose unit transverse fields \(V_t\) smooth in material coordinates and uniformly \(C^1\)-close to \(N_t\). Finite-group averaging before normalization gives reflection equivariance. In particular \(V_t=N_t\) at the six axis vertices. On the compact range \(|z/d|<r_t\) with a uniform strict margin, solve the signed-distance equation \(\operatorname{dist}_{\rm signed}(X_t(p)+wV_t(p),X_t(S^2))=z/d\) near \(w=z/d\). The signed distance is \(C^2\) in the tube and its transverse derivative stays positive. The resulting map is a small \(C^1\) perturbation of the degree-one normal parallel diffeomorphism onto that same image, giving the required global parametrization with the same axis points. The material stretches for the inserted strips can then be taken in their prepared cylindrical coordinates.
+
+On the two directions of spatial coordinate sum zero the lower \(3\times3\) block of \(B\) has eigenvalue \(-4\), and its remaining eigenvalue is \(8\). The scalar Schur complement is \(4\pi-3\pi^2/2<0\). Define
+\[
+ J(X)=A-a^TB^{-1}a .
+\]
+Cancellation gives \(J(X')=d^2J(X)\). Consequently, whenever \(J_t\) has the same strict sign as \(J_0\), for any chosen initial \(u_0\) and \(d_0=1\) there is exactly one positive scale and one set of the other four real controls that preserves the initial values of **all five quantities**:
+\[
+ d_t=\sqrt{J_0/J_t},\qquad u_t=u_0+B^{-1}(a_0-d_ta_t).
+\]
+These controls depend continuously on the true integrals. They give an actual continuous \(C^2\) motion whenever the resulting three widths are nonnegative and the parallel offsets stay in the old tubes. The zero-invariant case requires the separate compatibility \(J_t=0\) everywhere and does not determine a scale.
+
+For the original calibrated sphere the sampled initial values give \(J_0=0.31585339805\). Write \(b_t=B^{-1}(a_0-d_ta_t)\). Each initial cut width can be taken as \(\max_t(-b_{t,i})_+\), plus any desired positive guard. For a fixed choice of these widths, the required initial diameter for a proposed \(z_0\) equals
+\[
+ D(z_0)=2\max_{p\in S^2}\left\|\,|X_0(p)+z_0N_0(p)|+(s_x(0),s_y(0),s_z(0))\,\right\|_2 .
+\]
+The absolute value inside the norm is coordinatewise. This function is convex in \(z_0\). The required original **two-sided** reach, \(\max_t[D(z_0)/10+|z_0+b_{t,0}|]/d_t\), is convex as well. With separate original inside and outside radii one can test \((D/10-z_t)/d_t\) and \((D/10+z_t)/d_t\) on the corresponding sides. These are sufficient transfer tests. For the two equal long meridians the two width increments agree at each time. Equal initial long widths preserve the quarter-exchange relation, and the parallel offset cancels from the difference of the two initial horizontal intercepts.
+
+The same surface quantities monitor nonconvex shapes. For example, for an additional fixed positive diagonal \(D\), put \(q=N^T D^{-2}N\) and \(h=X\cdot N\). The closed-surface Minkowski formula and the spherical Jacobian of \(N\mapsto D^{-1}N/\sqrt q\) give
+\[
+ M(DX)=(\det D)^{-1}\int hK q^{-2}\,dA,\qquad
+ M(D(X+sN))=M(DX)+sM(D S^2).
+\]
+The coefficient of \(s\) follows from the degree-one Gauss map; the positive parallel branch is required. This extension allows the axis ratios to change in a subsequent physical step. The one-root construction by itself matches the five global quantities; complete local metric control on the eight faces remains an independent requirement.
