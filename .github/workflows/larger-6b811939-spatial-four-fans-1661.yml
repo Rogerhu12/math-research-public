@@ -189,7 +189,7 @@ jobs:
               O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
               return A,predict
           CANONICAL
-      - name: Differentiate closed late-time physical waves relative to two fixed initial surfaces
+      - name: Price curvature and transverse transport on two actual late-time annuli
         env:
           SECTION: ${{ matrix.section }}
         run: |
@@ -501,49 +501,125 @@ jobs:
               i,j=max(pairs,key=lambda v:v[1]-v[0])
               a,b=xs[i+2],xs[j-2];assert b-a>.15
               return float(a),float(b),min(.09,.12*(b-a))
+          """Curvature versus price of attaining and tapering the two real physical amplitudes."""
+          from scipy.integrate import cumulative_trapezoid
+          def to_label(label,q,values):
+              out=[]
+              for j,z in enumerate(label):
+                  knots=np.r_[z,z[0]+2*np.pi]
+                  assert np.diff(knots).min()>0
+                  extended=np.concatenate((values[j],values[j,:1]),axis=0)
+                  # Linear interpolation preserves bounds, positivity and both observations.
+                  xo=z[0]+np.remainder(q-z[0],2*np.pi)
+                  ii=np.clip(np.searchsorted(knots,xo,side='right')-1,0,len(q)-1)
+                  w=(xo-knots[ii])/(knots[ii+1]-knots[ii])
+                  out.append(extended[ii]*(1-w[:,None])+extended[ii+1]*w[:,None])
+              return np.asarray(out)
+          def fourier_index(a):
+              m=np.unravel_index(np.argmax(a),a.shape)
+              return [int(i) for i in m]
+          def flowset(x,q,U):
+              G,N,B=frame(U);ax=B[...,0,0];bx=B[...,0,1];cx=B[...,1,1];pos=bx*bx-ax*cx
+              assert min(float(np.min(pos)),float(np.min(abs(cx))))>0
+              sl=np.stack([(-bx+sg*np.sqrt(pos))/cx for sg in (1.,-1.)],axis=-1)
+              y=np.stack([flows(x,q,sl[...,j]) for j in (0,1)],axis=-1)
+              jets=interp2(x,q,y,x,q);dq=1+jets[:,:,2];assert dq.min()>0
+              L=np.stack((-sl*dq,dq),axis=-1)
+              C=np.linalg.inv(L).swapaxes(-2,-1);off=paired(C,B)[...,0,1]
+              K=pos/np.linalg.det(G)
+              defect=float(np.max(abs(jets[:,:,1]+sl*dq)))
+              return G,B,sl,y,L,C,off,K,defect
+          def prepare(x,q,t,a,b,W):
+              U,P=evaluate_grid(x,q,t);G0=frame(P)[0]
+              G,B,sl,y,L,C,off,Ka,df=flowset(x,q,U)
+              dx=C[...,0];dz=(C@U[...,1:3,2,None])[...,0];E=paired(C,G-G0)
+              rate=np.max(np.diagonal(E,axis1=-1,axis2=-2)/(2*dx*dz),axis=(1,2))
+              gam=positive_envelope(x,rate,True)
+              Uc=U+shorten(x,gam,a,b,W)[:,None]
+              Gc,Bc,sl,y,L,C,off,K,defect=flowset(x,q,Uc)
+              # Compute the target by differencing the physical compression analytically.
+              Gz=paired(C,G0);Gb=paired(C,Gc);Bi=paired(C,Bc);d1=C[...,0]
+              dz=(C@U[...,1:3,2,None])[...,0]
+              tau=flat(x,a,b,W)[:,None];gm=gam(x)[:,None]
+              T=tau**2;B0=paired(C,G-G0)
+              H0=-B0+gm[...,None,None]*(d1[...,None]*dz[...,None,:]+dz[...,None]*d1[...,None,:])-((gm**2)*T)[...,None,None]*(d1[...,None]*d1[...,None,:])
+              H=T[...,None,None]*H0
+              assert np.diagonal(H0,axis1=-1,axis2=-2).min()>0
+              Hc=(1.-T[...,None,None])*paired(C,G-G0)-paired(C,Gc-G0)
+              err=float(np.max(abs(Hc-H)))
+              return U,P,Uc,Gz,Gb,Bi,sl,y,L,C,off,K,H,defect,err
+          def exact_interval_price(s,lo,hi):
+              # Return the exact finite-set interval selection Lipschitz price at every circle label.
+              n,m=lo.shape;best=np.zeros(m);pair=np.zeros((2,m),int)
+              for i in range(n-1):
+                  dist=s[i+1:]-s[i]
+                  assert dist.min()>0
+                  val=np.maximum(lo[i]-hi[i+1:],lo[i+1:]-hi[i])/dist
+                  j=np.argmax(val,axis=0);v=val[j,np.arange(m)];take=v>best
+                  pair[0,take]=i;pair[1,take]=(i+1+j)[take];best[take]=v[take]
+              return best,pair
+          def lower_window(x,q,prep,eps,kbudget,hscale):
+              U,P,Uc,G0,G,B,sl,y,L,C,b,K,H,df,err=prep
+              gamma=np.diagonal(np.linalg.inv(G),axis1=-1,axis2=-2)
+              GD=np.diagonal(G0,axis1=-1,axis2=-2);obs=np.diagonal(H,axis1=-1,axis2=-2)
+              low=np.sqrt(np.maximum(0.,obs-eps*GD));high=np.sqrt(np.maximum(0.,obs+eps*GD))
+              k=kbudget;hmin=low*(gamma+np.sqrt(gamma**2+(k/b[...,None])**2))/(np.sqrt(2.)*k)
+              # Include the two actual carrier curvatures in the tested direction. Normal numerator allowance is in k.
+              iv=np.linalg.inv(G);unit=iv/np.sqrt(gamma)[...,None,:]
+              cur=np.diagonal(np.swapaxes(unit,-1,-2)@B@unit,axis1=-1,axis2=-2)
+              hh=0.*low
+              for sign in (1.,-1.):
+                  # For a positive slope x, the second form decreases: [k+cur]; for a negative slope use [k-cur].
+                  room=k+sign*cur
+                  if room.min()<=0.:
+                      pos=np.unravel_index(np.argmin(room),room.shape)
+                      return dict(epsilon_ppb=float(eps*1e9),kbudget=kbudget,hscale=hscale,carrier_exceeds_budget=True,
+                                  min_room=float(room[pos]),contact=list(map(int,pos)),odd_plus_fifth_ppb=[0.,0.])
+                  hh=np.maximum(hh,np.sqrt(2.)*low*(gamma/room-sign/(2*b[...,None])))
+              hr=float(np.max(np.maximum(hmin,hh)))
+              ha=float(np.max(high.sum(axis=-1)/(np.sqrt(2.)*abs(b))))
+              h=hscale*max(hr,ha);cl=float(np.max(np.sqrt(2.)*high.sum(axis=-1)/(2*h*abs(b))))
+              assert cl<1
+              aa=high/h;M=2*abs(b);dmin=M-np.sqrt(2.)*aa.sum(axis=-1);gn=np.linalg.eigvalsh(G0)[...,-1]
+              area=np.sqrt(2.)*aa.sum(axis=-1)*gn/M*(1+np.sqrt(2.)*np.linalg.norm(aa,axis=-1)/dmin)**2
+              prices=[];wits=[]
+              for axis in (0,1):
+                  j=1-axis;at=GD[...,j]+(1/np.sqrt(1-.5*(aa[...,j]/b)**2)-1)*GD[...,axis]
+                  cost=at+area
+                  # dv/dx on each u-leaf, and conversely on the other line family.
+                  dv=abs(L[...,j,0]+L[...,j,1]*sl[...,axis]);kk=K**.25
+                  # Interpolate the observation T and weight w themselves on the fixed phase label.
+                  vals=np.stack((kk**2*obs[...,axis],kk**2*GD[...,axis],dv*kk/abs(b)*cost),axis=-1)
+                  data=to_label(q[None,:]+y[...,axis],q,vals)
+                  lowr=np.sqrt(np.maximum(0.,data[...,0]-eps*data[...,1]));hir=np.sqrt(np.maximum(0.,data[...,0]+eps*data[...,1]))
+                  s=cumulative_trapezoid(data[...,2],axis=0,x=x,initial=0.)
+                  vel,pr=exact_interval_price(s,lowr,hir);k0=int(np.argmax(vel));i0,i1=pr[:,k0]
+                  prices.append(float(4*np.sqrt(2.)*h*h*vel[k0]*1e9))
+                  wits.append([axis,float(q[k0]),float(x[i0]),float(x[i1]),float(lowr[i0,k0]),float(hir[i0,k0]),float(lowr[i1,k0]),float(hir[i1,k0]),float(s[i1,k0]-s[i0,k0])])
+              return dict(epsilon_ppb=float(eps*1e9),kbudget=kbudget,h_min_curvature=hr,h_guard_for_all_root_choices=ha,h_min_nonfold=float(np.max(low.sum(axis=-1)/(np.sqrt(2.)*abs(b)))),hphase=h,hscale=hscale,
+                          slope_ratio=cl,odd_plus_fifth_ppb=prices,contacts=wits,signed_curvature=[float(cur.min()),float(cur.max())],
+                          curve_contacts=fourier_index(hh),curve_lower_with_zero_base=float(np.max(hmin)))
           def run(case):
               t=(.703125,.31640625)[case%2];level=case//4
-              a,b,W=select_band(t);n,nq=((342,264),(608,440))[level]
-              x=np.linspace(a,b,n+1);q=np.arange(nq)*(2*np.pi/nq)
-              xs=np.unique(np.r_[a,a+W,b-W,b,a+(b-a)*(np.arange(155)+.417)/155])
-              qs=2*np.pi*(np.arange(181)+.361)/181
-              U,R=evaluate_grid(xs,qs,t);g=frame(U)[0];r=frame(R)[0];wr=canonical(r)
-              v0=spec(paired(wr,g-r));plate=(xs>=a+W)&(xs<=b-W);vbase=float(v0[plate].max()*1.e9)
-              hist=[];bank=dict(t=t,tile=tile,level=level,x=x,q=q,a=a,b=b,W=W)
-              for local in (False,True):
-                  K,gam,sg,limit=data(x,q,t,a,b,W,local);tag=str(int(local))
-                  bank['field'+tag]=K;bank['knots'+tag]=gam.t;bank['gamma'+tag]=gam.c;bank['sign'+tag]=sg
-                  Z=interp2(x,q,K,xs,qs);X=np.zeros(Z.shape[:3]+(2,));X[:,:,0,0]=xs[:,None];X[:,:,0,1]=qs;X[:,:,1,0]=1.;X[:,:,2,1]=1.
-                  Z=np.concatenate((X,Z),axis=-1);chg=shorten(xs,gam,a,b,W)
-                  for alpha in (1.,.5):
-                      for factor in (.52,.9,1.55):
-                          m=max(1,int(1./(limit*factor*alpha)));params=np.r_[a,b,W,sg,alpha,1./m]
-                          Y=evaluate(Z.reshape(-1,6,17),params).reshape(U.shape)+alpha**2*chg[:,None]
-                          er=spec(residual(U,R,Y))
-                          target=(1.-alpha**2*flat(xs,a,b,W)**2)[:,None,None,None]*paired(wr,g-r)
-                          rem=spec(residual(U,R,Y)-target);gg,nn,bb=frame(U+Y);cur=spec(paired(canonical(gg),bb))
-                          assert np.isfinite(er).all() and np.isfinite(cur).all()
-                          keys=[]
-                          for val,mask in ((er,plate),(v0,plate),(rem,np.ones_like(plate)),(cur,plate)):
-                              ii,jj=np.unravel_index(np.argmax(np.where(mask[:,None],val,-1.)),val.shape)
-                              if (ii,jj) not in keys:keys.append((ii,jj))
-                          phases=[]
-                          for i,j in keys:
-                              row=phaseprobe(Z[i,j],U[i,j],R[i,j],alpha**2*chg[i],params,64)
-                              phases.append([float(xs[i]),float(qs[j]),*row])
-                          row=dict(tile=tile,level=level,t=t,band=[a,b,W],variable=local,alpha=alpha,factor=factor,frequency=m,base=vbase,
-                                   plateau=float(er[plate].max()*1.e9),whole_ring=float(er.max()*1.e9),rem=float(rem.max()*1.e9),cur=float(cur.max()),
-                                   pos=float(np.linalg.norm(Y[:,:,0],axis=-1).max()),translation=float(alpha**2*abs(chg[-1,0,2])),phases=phases)
-                          hist.append(row);print('LATE_CLOSED_WAVE',json.dumps(row),flush=True)
-              stem='late-closed-%d'%case;np.savez_compressed(stem+'.npz',**bank)
-              p=Path(stem+'.json');p.write_text(json.dumps(dict(runs=hist,sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
-              print('LATE_CLOSED_END',case,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+              a,b,W=select_band(t);n,m=((164,156),(288,264))[level]
+              x=np.unique(np.r_[np.linspace(a,b,n+1),a+W,b-W]);q=np.arange(m)*2*np.pi/m
+              pp=prepare(x,q,t,a,b,W)
+              out=[]
+              for eps in (.001e-9,.010e-9,.10e-9):
+                  for kb in (3.024,3.174):
+                      for hs in (1.025,1.12,1.4,2.,3.,5.):
+                          r=lower_window(x,q,pp,eps,kb,hs)
+                          out.append(r)
+                      z=min(out[-6:],key=lambda v:max(v['odd_plus_fifth_ppb']))
+                      print('PHYSICAL_WINDOW',case,t,level,a,b,eps,kb,json.dumps(z),flush=True)
+              p=Path('window-'+str(case)+'.json')
+              p.write_text(json.dumps(dict(rows=out,case=case,t=t,tile=tile,level=level,band=[a,b,W],slope_defect=pp[-2],compression_reconstruction=pp[-1]),allow_nan=False))
+              print('WINDOW_END',case,t,pp[-2],pp[-1],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(CASE)
-          
           LATE
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 JAX_ENABLE_X64=true
           python -u late.py
       - uses: actions/upload-artifact@v4
         with:
-          name: canonical71-late-closed-${{ matrix.section }}
-          path: ${{ runner.temp }}/data/late-closed-*
+          name: canonical71-phase-window-${{ matrix.section }}
+          path: ${{ runner.temp }}/data/window-*.json
