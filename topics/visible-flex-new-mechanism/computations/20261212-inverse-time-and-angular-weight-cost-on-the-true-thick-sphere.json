@@ -1,0 +1,24 @@
+{
+  "precision": 200,
+  "panels": 96,
+  "degree": 12,
+  "latitude": 0.831,
+  "angular_pi": [
+    7,
+    32
+  ],
+  "uniform_tolerances": [
+    0.01,
+    0.001,
+    0.0001,
+    0.00001,
+    0.000001,
+    1e-7
+  ],
+  "budgets": [
+    10,
+    100,
+    1000,
+    10000
+  ]
+}
