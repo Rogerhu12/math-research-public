@@ -60,3 +60,25 @@ Along this spatial unit curve the acceleration norm is \(|k_g|\). Apply the inte
  b_0(p)=k_g(p)\int_{-L}^0 f(\Phi_up)\chi'(I_u(p))du.
 \]
 Differentiating with respect to the moving upper endpoint shows \(v(h_0)-k_g b_0=f\) exactly. Thus \(V=h_0v+b_0e\) satisfies \(({\cal L}_Vg)(v,v)=2f\). Finite flow time gives smooth estimates when the leaf field is smooth on a neighborhood of the entire flow segment. Patches with shorter characteristics require their genuine boundary values. This acts on one scalar row, with the other metric components free. In the full spherical system those other rows and their derivatives must be solved simultaneously.
+
+
+## Two simultaneous phases and a slow normal displacement
+
+On one relatively compact double asymptotic coordinate patch \((x,y)\), write \(b=B(dx\otimes dy+dy\otimes dx)\). Shrink the patch so \(|B|\ge b_*>0\). Let \(A_1=\delta a_1,\ A_2=\delta a_2,\ d=\delta^2 d_0\), with fixed smooth compactly supported profiles. The actual perturbed immersion realizes
+\[
+ G+\tfrac12 A_1^2 dx^2+\tfrac12 A_2^2dy^2+d(dx\otimes dy+dy\otimes dx)
+\]
+with a uniform smaller-order error and a physical two-derivative change tending to zero. Thus the mixed entry is independently free. An intended target needs nonnegative diagonal increments on the two asymptotic tangent directions, with smooth signed square roots at the chosen scale. Positive semidefiniteness of the whole increment is unnecessary.
+
+Add the two displacements of the single-phase formula to the same \(X\), using \(\phi=x,y\) respectively. Their leading normal derivatives are \(A_1\cos(\lambda x)N\,dx\) and \(A_2\cos(\lambda y)N\,dy\). Their quadratic mixed contribution therefore has coefficient \(A_1 A_2\cos(\lambda x)\cos(\lambda y)\). Add the following *physical* normal displacement to that sum:
+\[
+ wN,\qquad w=\frac{d-A_1 A_2\cos(\lambda x)\cos(\lambda y)}{2B}.
+\]
+Its linear metric contribution against \(X\) is exactly \(2wb\), including when \(dw\) is large relative to \(w\). It supplies \(d\) and cancels the leading mixed coefficient. Each diagonal correction retains its previous bound. To bound all cross terms left in the metric, write each wave differential as its leading \(O(\delta)\) normal carrier plus a normal part \(O(\delta/\lambda)\) and a tangential part \(O(\delta/\lambda+\delta^2)\). Here and below \(0<\delta\le1,\ \lambda\ge1\), and constants depend on the fixed profiles and chart. The two waves' remaining cross terms cost \(O(\delta^2/\lambda+\delta^4)\) by normal/tangent orthogonality. The differential of \(wN\) has norm \(O(\delta^2\lambda)\); its quadratic cross terms with the waves cost \(O(\delta^3\lambda)\) and its square \(O(\delta^4\lambda^2)\). Consequently the actual uniform metric error is bounded by
+\[
+ C\big[\delta/\lambda^2+\delta^2/\lambda+\delta^4+
+       \delta^3\lambda+\delta^4\lambda^2\big].
+\]
+The extra normal displacement costs \(O(\delta^2\lambda^2)\) in \(C^2\). With \(\lambda=\delta^{-2/3}\) the total metric error is \(O(\delta^{7/3})\) and the total physical \(C^2\) displacement is \(O(\delta^{1/3})\). The formulas give an actual smooth perturbation after extension by zero. They also give continuity in time on a fixed compact family of such patches when the maps, selected charts and profiles vary continuously in the required smooth norms and the same lower bound for \(|B|\) holds.
+
+For finitely many uniformly saddle poses close to a fixed comparison tensor, a smooth positive enlargement of that comparison on the patch can put both asymptotic diagonal increments strictly above zero at every pose. In the interior strict region the square roots then vary smoothly. Compact cutoff construction must also preserve the stated smooth square roots on its boundary. A finite numerical cone calculation restricted to the two bare wave squares omits the slow normal component and can overestimate the true one-step defect. Neither calculation by itself supplies a transition at \(K=0\), a numerical error constant for a particular fixed surface, or a convergent iteration on that surface.
