@@ -493,34 +493,17 @@ def one_apply(maps,x,shape):
     return np.asarray([[U@(P@x).reshape(U.shape[1],V.shape[1])@V.T for U,V,P in W] for W in maps])
 
 class Dual:
-    def __init__(self,old,grid,training):
+    def __init__(self,old,grid,training,center=False):
         self.N=N=old.N
         self.X=old.base[0]
         self.target=gram(self.X)
         self.initial=old.base[1:]
         self.sizes=old.sizes
-        self.n=old.dims[1];self.shape=old.geometry
+        self.n=old.dims[int(not center)];self.shape=old.geometry
         self.mult=create(N,self.X)
-        # Radial interpolatory quadrature, composite angular Simpson or 3/8.
-        x=np.array(N.st['off'])
-        g=np.arange(len(x))
-        qw=np.linalg.solve(x[None,:]**g[:,None],1./(g+1))
-        qr=np.outer(np.diff(N.st['sites']),qw).ravel()*(1.-N.v)
-        na=len(N.phi)-1
-        if na%3==0:
-            qa=np.where(np.arange(na+1)%3==0,2.,3.)*3./(8*na)
-            qa[[0,-1]]*=.5
-        else:
-            assert na%2==0
-            qa=np.where(np.arange(na+1)%2==0,2.,4.)/(3*na)
-            qa[[0,-1]]*=.5
-        a,b,c=self.target
-        w=4*np.pi*N.L*N.C*np.outer(qr,qa)*np.sqrt(a*c-b*b)
-        self.initial_area=float(w.sum())
-        self.aw=w/self.initial_area
         if training:
-            old.ids=[0];self.maps=maps=old.basis(grid,True)[0]
-        else:self.maps=old.maps[1]
+            old.ids=[18 if center else 0];self.maps=maps=old.basis(grid,True)[0]
+        else:self.maps=old.maps[int(not center)]
         if not training:return
         R=0.
         for j,w in enumerate([.0003,1.,1.,.000013,.000024,.000013]):
@@ -533,8 +516,6 @@ class Dual:
     def price(self,i,F):
         d=self.N.residual(self.X,F,i==0,False,True)
         d['gap']=float(F[0,0,0,0]-F[0,1,0,-1])
-        u,v=whiten(F,self.mult)
-        d["darea"]=float(np.sum(self.aw*(np.sqrt(dot(u,u)*dot(v,v)-dot(u,v)**2)-1.)))
         return d
     def normal(self,i,Y):
         a,b,c=self.mult
@@ -619,93 +600,98 @@ class Dual:
     def bound(self,i,q):
         return (q['focus'][0]<.99961 and q['height'][0]<-.016 and q['cylinder'][0]<-.036
             and (i or (q["radius"][0]<1.493936 and q["gap"]>.896444)))
-    def run(self,i,st,test):
-        x=np.zeros(self.n)
-        norm=lambda p:p["peak"][0]+3.25*abs(p["darea"])
-        Y=self.initial[i].copy();T=test.initial[i].copy()
-        old=self.price(i,Y);orig=test.price(i,T)
-        assert self.bound(i,old) and self.bound(i,orig)
-        mu=st["mu"]
-        def loss(p,q):return max(norm(p),norm(q))+.13*(norm(p)+norm(q))+.02*(p["rms"]+q["rms"])
-        for step in range(st["steps"]):
-            hi=max(norm(old),norm(orig));goal=st["ratio"]*max(old["peak"][0],orig["peak"][0])
-            H,B,e,W,k0,w=self.normal(i,Y)
-            def apply(z):return np.stack([(P@z).reshape(self.shape) for P in B])
-            def adj(r):return sum(P.T@u.ravel() for P,u in zip(B,r))
-            if step==0:
-                rng=np.random.default_rng(45923)
-                u=rng.normal(size=self.n)*1.e-7
-                V=self.apply(u)
-                a,b=whiten(Y+V,self.mult)
-                dif=float(np.max(abs(err(a,b)-e-apply(u)-quad(*whiten(V,self.mult)))))
-                assert dif<1.e-12
-                log("ADJOINT",id=i,n=self.n,gram=dif,nnz=int(H.nnz),memory=memory())
-            L=factor(H+mu*self.reg+sp.eye(self.n,format="csr")*1.e-16)
-            U,V=whiten(Y,self.mult)
-            q,r,l=1+e[0],e[1],1+e[2]
-            vol=np.sqrt(q*l-.5*r*r)
-            area_grad=adj(np.stack((l,-r,q))*(self.aw*.5/vol))
-            Z=L(area_grad)
-            Z/=area_grad@Z
-            area0=float(np.sum(self.aw*(vol-1.)))
-            Zf=self.apply(Z);Zt=test.apply(Z)
-            z=e.copy()
-            h=k0.copy()
-            guard=w*st["guard"]
-            log("FOCAL_ROWS",id=i,step=step,rows=len(h),peak=np.max(h,initial=0.)/w)
-            cand=[]
-            for j in range(st["dual"]):
-                r=project(z,goal)
-                p=np.minimum(h,guard)
-                d=L(adj(2*r-z-e)+W.T@(2*p-h-k0))
-                d-=Z*(area0+area_grad@d)
-                h+=1.75*(k0+W@d-p)
-                v=e+apply(d)
-                z+=1.75*(v-r)
-                if j+1 in (11,33,st["dual"]//2,st["dual"]):
-                    cand.append((j+1,d))
-            best=loss(old,orig);pick=None
-            for idx,d in cand:
-                D=self.apply(d)
-                a,b=whiten(D,self.mult)
-                d2=L(-adj(quad(a,b)))
-                # True quadratic coefficient in the area of U+s*a,V+s*b.
-                N=cross(U,V)/vol
-                C=cross(a,V)+cross(U,b)
-                Q=dot(N,cross(a,b))+(dot(C,C)-dot(N,C)**2)/(2*vol)
-                a2=float(np.sum(self.aw*Q))
-                d2-=Z*(a2+area_grad@d2)
-                assert abs(area_grad@d+area0)<1.e-10 and abs(area_grad@d2+a2)<1.e-10
-                M=self.apply(d2)
-                fine=None
-                for t in [1.,.72,.45,.27,.14,.071,.033,.015,.006]:
-                    for lift in (1.,0.):
-                        f=t*t*lift
-                        shift=-(1.-t)*area0-(t*t-f)*a2
-                        p=self.price(i,Y+t*D+f*M+shift*Zf)
-                        if not self.bound(i,p) or norm(p)*1.13>=best:continue
-                        if fine is None:fine=(test.apply(d),test.apply(d2))
-                        q=test.price(i,T+t*fine[0]+f*fine[1]+shift*Zt)
-                        cost=loss(p,q)
-                        if cost<best and max(norm(p),norm(q))<hi and test.bound(i,q):
-                            best=cost;pick=(idx,t,lift,t*d+f*d2+shift*Z)
-            del H,B,L,W,U,V,N,C,Q,vol
-            if pick is None:
-                mu*=2.1
-                st={**st,"ratio":min(.967,.5*(1.+st["ratio"]))}
-                log("DUAL_LIMIT",id=i,step=step,mu=mu,peak=hi)
-                if mu>.009:break
-                continue
-            idx,t,lift,update=pick
-            x+=update
-            Y=self.initial[i]+self.apply(x)
-            T=test.initial[i]+test.apply(x)
-            old=self.price(i,Y);orig=test.price(i,T)
-            log("DUAL_STEP",id=i,step=step,mu=mu,iter=idx,alpha=t,lift=lift,train=old,check=orig,
-                memory=memory(),seconds=time.monotonic()-started)
-            if t<.14:mu*=1.55
-            elif t>.7:mu*=.6
-        return x
+def flip_e(E):
+    W=E[:,:,::-1].copy()
+    W[1]*=-1.
+    return W
+def normop(E):
+    a,b,c=E
+    return .5*(abs(a+c)+np.sqrt((a-c)**2+2.*b*b))
+def unified(vals):
+    B=sum(vals[:-1])+.5*vals[-1]
+    return (B+flip_e(B))/(2*len(vals)-1)
+def center_field(vals,n):
+    c=unified(vals)
+    best=c.copy()
+    bound=np.maximum.reduce([normop(w-c) for w in vals])
+    bound=np.maximum(bound,bound[:,::-1])
+    for j in range(n):
+        diff=[w-c for w in vals]
+        v=np.maximum.reduce([normop(q) for q in diff])
+        v=np.maximum(v,v[:,::-1])
+        use=v<bound
+        np.copyto(best,c,where=use)
+        bound=np.minimum(bound,v)
+        threshold=(.74+.235*(1.-.703**j))*v
+        q=[z-project(z,threshold) for z in diff]
+        w=[(normop(d)>threshold).astype(float) for d in diff]
+        d=unified(q)
+        weight=sum(w[:-1])+.5*w[-1]
+        weight=(weight+weight[:,::-1])/(2*len(vals)-1)
+        c+=.92*d/np.maximum(weight,1.e-14)
+    return best
+def evaluate(D,Y,steps=8,log_info=False):
+    old=[D.price(i,v) for i,v in enumerate(Y)]
+    A=[err(*whiten(v,D.mult)) for v in Y]
+    c=center_field(A,steps)
+    def price(c):return max(float(normop(x-c).max()) for x in A)/(1.-float(normop(c).max()))
+    bound=price(c)
+    good=all(D.bound(i,q) for i,q in enumerate(old))
+    if log_info:
+        group=A+[flip_e(x) for x in A[:-1]]
+        lb=0.
+        for j in range(1,len(group)):
+            for i in range(j):
+                ratio=normop(group[i]-group[j])/(2.+normop(group[i]+group[j]))
+                if ratio.max()>lb:
+                    u,v=np.unravel_index(np.argmax(ratio),ratio.shape)
+                    lb=float(ratio[u,v]);pair=[i,j,float(D.N.v[u]),float(D.N.phi[v])]
+        log("CENTER_EVAL",active=pair,lower=lb,old=old,bound=bound,mean=price(unified(A)),center_shift=float(normop(A[-1]).max()),steps=steps,
+            ref=float(normop(c).max()),sites=int(np.prod(c.shape[1:])),good=good,seconds=time.monotonic()-started,memory=memory())
+    return bound if good else np.inf
+
+class Local:
+    def __init__(self,D,i,Y,mu):
+        self.shape=D.shape
+        H,self.B,e,self.W,k,w=D.normal(i,Y)
+        self.work=factor(H+mu*D.reg+sp.eye(D.n,format="csr")*1.e-16)
+        self.e=e
+        self.k=k
+        self.WT=self.W.T.tocsr()
+        self.z=e.copy();self.h=k.copy()
+        self.w=w
+    def adj(self,q):return sum(P.T@a.ravel() for P,a in zip(self.B,q))
+    def step(self,r,g,relax):
+        p=np.minimum(self.h,self.w*g)
+        d=self.work(self.adj(2*r-self.z-self.e)+self.WT@(2*p-self.h-self.k))
+        self.h+=relax*(self.k+self.W@d-p)
+        z=self.e+np.asarray([(P@d).reshape(self.shape) for P in self.B])
+        self.z+=relax*(z-r)
+        self.d=d
+    def lift(self,D):
+        a,b=whiten(D.apply(self.d),D.mult)
+        return self.work(-self.adj(quad(a,b)))
+
+def propose(train,central,Y,mu,goal,cycles,guard):
+    bases=[train]*(len(Y)-1)+[central]
+    rows=[Local(D,i,F,mu) for i,(D,F) in enumerate(zip(bases,Y))]
+    y=unified([r.e for r in rows])
+    vals=[y.copy() for q in rows]
+    gamma=1.62
+    for z in range(cycles):
+        move=[]
+        for j,row in enumerate(rows):
+            d=row.z-vals[j]
+            shift=.5*(d-project(d,goal))
+            move.append(vals[j]+shift)
+            row.step(row.z-shift,guard,gamma)
+        r=[2*a-b for a,b in zip(move,vals)]
+        c=unified(r)
+        for v,m in zip(vals,move):v+=gamma*(c-m)
+        if z in [0,cycles-1]:
+            log("CONSENSUS",at=z,goal=goal,maxdual=max(float(abs(p.z).max()) for p in rows),
+                norm=float(normop(c).max()),memory=memory(),seconds=time.monotonic()-started)
+    return [row.d for row in rows],[row.lift(D) for row,D in zip(rows,bases)]
 
 def main():
     global started
@@ -729,16 +715,43 @@ def main():
         x=np.zeros(fit.count)
         log("PATCH_INPUT",level=j,variables=len(x),train=fit.audit(x),check=test.audit(x),seconds=time.monotonic()-started)
         train=Dual(fit,grid,True);check=Dual(test,grid,False)
-        log("AREA_INPUT",fit=train.initial_area,test=check.initial_area)
-        for i in range(len(cfg["ids"])-1):
-            log("AREA_OLD",id=i,atfit=train.price(i,train.initial[i]),test=check.price(i,check.initial[i]))
-            if cfg['ids'][i+1] in cfg['active']:x[fit.sizes[i+1]:fit.sizes[i+2]]=train.run(i,st,check)
-        log("AREA_VALUES",measured=[check.price(i,p) for i,p in enumerate(test.positions(x)[1:])])
-        assert np.all(x[:fit.sizes[1]]==0.)
+        TC=Dual(fit,grid,True,True);XC=Dual(test,grid,False,True)
+        n=fit.count
+        def position(D,x):
+            C=TC if D is train else XC
+            return [X+D.apply(x[fit.sizes[i+1]:fit.sizes[i+2]]) for i,X in enumerate(D.initial)]+[C.X+C.apply(x[:fit.sizes[1]])]
+        Y=position(train,x);T=position(check,x)
+        hi=evaluate(check,T,8,True)
+        log("CONSENSUS_START",n=n,train=evaluate(train,Y),peak=hi)
+        assert np.isfinite(hi)
+        for cycle,(mu,ratio,nsteps) in enumerate(cfg["schedule"]):
+            a,b=propose(train,TC,Y,mu,ratio*hi,nsteps,st["guard"])
+            push=np.concatenate(a[-1:]+a[:-1]);lift=np.concatenate(b[-1:]+b[:-1])
+            rate=hi;winner=None
+            for r in [1.,.67,.4,.23,.14,.079,.037,.017,.008]:
+                v=x+r*push+r*r*lift
+                cost1=evaluate(train,position(train,v))
+                if not np.isfinite(cost1) or cost1>1.055*rate:continue
+                cost2=evaluate(check,position(check,v))
+                log("CENTER_LINE",cycle=cycle,scale=r,value=cost2,train=cost1)
+                if cost2<rate:
+                    rate=cost2
+                    winner=v,r
+                    if r==1. or rate<hi*.89:break
+                elif winner is not None:break
+            if winner is None:
+                log("CENTER_REJECT",cycle=cycle,peak=hi)
+                continue
+            x,alpha=winner
+            Y=position(train,x);T=position(check,x)
+            hi=evaluate(check,T,8,True)
+            log("CENTER_GO",cycle=cycle,peak=hi,alpha=alpha,seconds=time.monotonic()-started)
+        log('MOVING_CENTER',amount=float(np.linalg.norm(x[:fit.sizes[1]])))
         history.append((grid,x))
         dst=out/f"local-{j}.npz"
         np.savez_compressed(dst,**{f"level{k}":b for k,(g,b) in enumerate(history)})
-        log("PATCH_END",level=j,train=fit.audit(x),check=test.audit(x),sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
+        for q in [0,14,33]:
+            evaluate(check,T,q,True)
+        log("COUPLED_END",level=j,peak=hi,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),
             seconds=time.monotonic()-started,memory=memory())
-        del fit,test
 if __name__=="__main__":main()
