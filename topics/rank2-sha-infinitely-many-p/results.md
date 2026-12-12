@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2624（A pure anticyclotomic fixed quadratic trace and the two copies in the dual Artin product）**。在 R2620 以范数一元素把固定迹限于单一纯反圆分角色轨道，非零有理标量在正密度普通处由 Frobenius 中心实现。对偶二面体乘积两个 CM 补因子非零，但含原 $L(E)$ 两份。保持同一诱导而改用别域去掉一份受行列式阻碍。[完整证明](results/R2624-a-pure-anticyclotomic-fixed-quadratic-trace-and-the-two-copies-in-the-dual-artin-product.md)。
+
 - **R2623（One full-conductor Robert unit for all first wild class lengths and its sharp height exponent）**。固定平滑 $(11)$ 的单枚完整导子 Robert 范数在每个 $\theta\otimes\eta$ 分量的整除深度等于通常类群长度。用两个同源函数范数之商给 $h(u)\ll p\log p$，绝对常数独立于外部 $\ell$。固定 $\ell$ 时由原始 $L'(0)$ 及函数方程得 $h(u),h(u^P)\ge p^{1-o(1)}$。[完整证明](results/R2623-one-full-conductor-robert-unit-for-all-first-wild-class-lengths-and-its-sharp-height-exponent.md)。
 
 - **R2622（The full sextic radical class group and the mixed characters of a rank-two Eisenstein division field）**。密度一素数 $p$ 上，$\mathbf Q(\sqrt{-3},p^{1/6},q^{1/6}:q\le c\log\log p)$ 所有中间域通常 $p$ 类群皆零（$c<1$）。固定 $E_{225}$ 双轴六次商及增长多二次域中每标记至少 $27/35$ 非平凡权为零，整个 $p$ 类群被 $p$ 杀且偶秩每标记至多八。显式射线进展使至少 $23/35$ 权沿全野塔消失，余每权至多一生成元。[完整证明](results/R2622-the-full-sextic-radical-class-group-and-the-mixed-characters-of-a-rank-two-eisenstein-division-field.md)。
