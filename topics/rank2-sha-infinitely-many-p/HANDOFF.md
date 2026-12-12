@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：f981bfeac1ab6661f3bf4b517d932d89f6ae85ed
+最近读过的提交：668b7b8667d4a79df0d2dd6b2815f4eea128e9e2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2583：One quadratically visible half-index reads both principal slopes up to a growing prime bound
-
-以 $p\pm1$ 的小公倍数与 Thorner–Zaman 界选择 $q=\exp(o(Y))$ 二次单位种子。$n=(q-1)/2$ 的同一原整数 $B_n$ 同时精确读全部 $p\le Y$ 两型中心斜率至预算深度，且 $q\nmid B_n$。若通常有限处只有有限枚，额外光滑因子中与小中央值 $b_q$ 互素部分已有 $\exp((1+o(1))Y)$，尚须上界。[完整证明](results/R2583-one-quadratically-visible-half-index-reads-both-principal-slopes-up-to-a-growing-prime-bound.md)。
-
 ### R2584：A genuine two-point split auxiliary determinant for every sufficiently large inert study prime
 
 对一切充分大惰性 $p$ 及任 $e>C_p$，有普通 $q$ 全裂 $E[p^{2e}]$，两个独立真点中一点的整数倍 $[-p]^eP$ 的原生扭约化 $A$ 与另一点通常 Kummer 行 $B$ 满足 $v_p(\det(A,B))+v_p(w_q(P))\le C_p$。原处利用 Lubin–Tate、范数相容单位和迹零投影。[完整证明](results/R2584-a-genuine-two-point-split-auxiliary-determinant-for-every-sufficiently-large-inert-study-prime.md)。
+
+### R2585：Free Selmer torsion and exact division over an arbitrary regular abelian base
+
+正则分裂处分歧的任意有限阿贝尔 $r$ 底域群 $G$ 指数 $r^m$，另加单素最优角度。$s_r\le r-2$ 时从第 $m$ 层起每加 $j$ 层，通常 Selmer 的 $r^j$ 挠为 $(\mathbf Z/r^j)[G]$ 自由模秩 $2s_r$，恰是核限制的核。点格不增，限制像为 $r^j$ 倍，约化主部全部长度显式。所有充分大 $r$ 从第 $m+\lceil\log_r s_r\rceil$ 层起亦成立。[完整证明](results/R2585-free-selmer-torsion-and-exact-division-over-an-arbitrary-regular-abelian-base.md)。

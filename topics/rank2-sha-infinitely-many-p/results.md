@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2585（Free Selmer torsion and exact division over an arbitrary regular abelian base）**。正则分裂处分歧的任意有限阿贝尔 $r$ 底域群 $G$ 指数 $r^m$，另加单素最优角度。$s_r\le r-2$ 时从第 $m$ 层起每加 $j$ 层，通常 Selmer 的 $r^j$ 挠为 $(\mathbf Z/r^j)[G]$ 自由模秩 $2s_r$，恰是核限制的核。点格不增，限制像为 $r^j$ 倍，约化主部全部长度显式。所有充分大 $r$ 从第 $m+\lceil\log_r s_r\rceil$ 层起亦成立。[完整证明](results/R2585-free-selmer-torsion-and-exact-division-over-an-arbitrary-regular-abelian-base.md)。
+
 - **R2584（A genuine two-point split auxiliary determinant for every sufficiently large inert study prime）**。对一切充分大惰性 $p$ 及任 $e>C_p$，有普通 $q$ 全裂 $E[p^{2e}]$，两个独立真点中一点的整数倍 $[-p]^eP$ 的原生扭约化 $A$ 与另一点通常 Kummer 行 $B$ 满足 $v_p(\det(A,B))+v_p(w_q(P))\le C_p$。原处利用 Lubin–Tate、范数相容单位和迹零投影。[完整证明](results/R2584-a-genuine-two-point-split-auxiliary-determinant-for-every-sufficiently-large-inert-study-prime.md)。
 
 - **R2583（One quadratically visible half-index reads both principal slopes up to a growing prime bound）**。以 $p\pm1$ 的小公倍数与 Thorner–Zaman 界选择 $q=\exp(o(Y))$ 二次单位种子。$n=(q-1)/2$ 的同一原整数 $B_n$ 同时精确读全部 $p\le Y$ 两型中心斜率至预算深度，且 $q\nmid B_n$。若通常有限处只有有限枚，额外光滑因子中与小中央值 $b_q$ 互素部分已有 $\exp((1+o(1))Y)$，尚须上界。[完整证明](results/R2583-one-quadratically-visible-half-index-reads-both-principal-slopes-up-to-a-growing-prime-bound.md)。
