@@ -162,3 +162,21 @@ On the nonnegative derivative part of either end function, the mixed derivative 
 At the pole it fixes the original longitude and matches the actual cumulative area along that longitude. To check smoothness, use a true Cartesian coordinate \(x\) around the pole in which the radial half lines have constant longitude. If \(\rho_t(x)\) is the smooth area density there, set \(a_t(x)=\int_0^1 v\rho_t(vx)\,dv\). The map has the form \(x\mapsto b(x)x\) with \(b^2a_t(bx)=a_0(x)\). At the origin \(a_t>0\), and the derivative in \(b\) is nonzero. The positive root is smooth in \(x\) across zero. At initial time the full construction is the identity. Thus both complete physical disks are now given in a single common area registration with all actual displacement marks fixed. Their interior shear remains directly evaluable from \(dX\), the cumulative-area charts, and implicit differentiation of \(r=S_u\); curvature, reach, and unmarked image distances remain those of the physical surfaces.
 
 The number of protected labels can be reduced before computing these disks. For endpoint pairs \((x_i,y_i)\) with normalized positive weights, the weighted mean-square error minimized over all translations and either fixed sign of orthogonal alignment depends only on the averages of \(x_i,y_i,x_i y_i^\top,|x_i|^2+|y_i|^2\). These are sixteen real quantities. Their common weighted vector belongs to the convex hull of the individual vectors and can be represented by at most seventeen original pairs. In particular each of the two signed lower witnesses admits this reduction with its value unchanged. The union needs at most 34 distinct material points. A single set of weights that certifies both signs needs at most 17. Selecting a smaller support by floating point optimization requires rerunning the actual signed endpoint lower bounds for its chosen weights.
+
+
+In fact the collar primitive \(E_2\) can be evaluated without a two-dimensional integral. Write \(d=A_D/(2\pi)\) and \(\epsilon=+1\) on the lower disk, \(-1\) on the upper. Use \(s\) from the common boundary, and let \(u_i(s)=\psi_i(\phi_i(s))\), so \(u_0(s)=u\) at the initial point. The signed collar and disk coordinates satisfy \(w=\epsilon d\,u_0'(s)(r-1)\) and \(W=\epsilon d\,u_t'(U_s)(R-1)\). For \(P=R-1\), \(B=b_0-b_t\), solve the single near-boundary equation
+\[
+ W=\epsilon d\,P\,u_t'\big(s+B(s)W\big),\qquad U_s=s+B(s)W .
+\]
+It has a unique small root on a uniform collar, since the derivative of its left-minus-right side in \(W\) is one at \(P=0\). The required periodic primitive is
+\[
+ E(u,R)=P\big(u_t(U_s)-u\big)-\frac{\epsilon B(s)W^2}{2d}.
+\]
+To check it, add \(uR\) and write the result as \(u+P u_t(U_s)+(\epsilon/d)(J_t(s,W)-U_s W)\). Its derivatives through \(W,U_s\) cancel by their two defining equations. Its \(u\) derivative is \(r\), and its \(R\) derivative is \(u_t(U_s)\). Subtract \(P(f_t(u)-u)\) to obtain the second-order remainder used in the full disk chart.
+
+There is a smooth finite-residual version when the saved curves have slightly different arc lengths. On marked arc \(i\), choose a nonnegative smooth bump \(w_i\) supported away from its ends. With \(\ell_t\) denoting true physical arclength on that arc and \(L_{ti}\) its total length, use the clock
+\[
+ ds=(1+c_iw_i)\,d\ell_t,\qquad
+ c_i=\frac{L_{0i}-L_{ti}}{\int_i w_i\,d\ell_t}.
+\]
+If \(1+c_i w_i>0\), the resulting circle clock is globally smooth and fixes all mark coincidences with the initial arc clock, even when the numerical length proposal is imperfect. Let \(\lambda_i=|\partial_s X_i|\) at a boundary point for each of the initial and current surfaces. With the same area transverse coordinate as above, their metrics there are \((\lambda_i^2,b_i;(b_i),(1+b_i^2)/\lambda_i^2)\) in symmetric matrix notation. Take \(B=b_0/\lambda_0^2-b_t/\lambda_t^2\) in \(J_t\). In tangent and perpendicular orthonormal axes the two singular values at the boundary are then \(\lambda_t/\lambda_0\) and \(\lambda_0/\lambda_t\), with vanishing shear. Thus the remaining boundary error can be computed directly from the individual length residuals and bump integrals. Both complementary physical disks still have their full positive area charts. This smoothing matters at shared marks; independent constant rescalings of adjacent arc clocks can give different tangential derivatives at the same mark.
