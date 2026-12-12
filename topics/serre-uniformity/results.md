@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line**](results/R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line.md) 已证明。整 j 的首个反圆分 p 次域只由 (K,p) 决定，无须 p 不除 h_K。在 K(ζ_p) 上其根式恰为普通单位的 ω ε_K 直线，在 p 处必须非零。因而 h_K=o(p³) 时同一 (K,p) 所有整 j 合计 O(p³)，与 p 类秩无关。
+
 - [**R2119-dyadic-interpolation-at-all-depths-by-ring-class-units**](results/R2119-dyadic-interpolation-at-all-depths-by-ring-class-units.md) 已证明。在二处三阶惯性盘，导子整除 2^m 的 2^m 个 CM 值决定 V(P) 模 2^{k+m}，故给出同一个单位指数的任意高精度余数。用三组二次域类数与单位即能再测第三项，含二阶项为偶的分支。
 
 - [**R2119-the-conductor-four-cm-pair-and-the-second-dyadic-coefficient**](results/R2119-the-conductor-four-cm-pair-and-the-second-dyadic-coefficient.md) 已证明。p≡17 mod24 且 h(−4p) 被八整除时，判别式 −48 的一对 CM 值给出模单位在三阶惯性盘的二阶项奇偶性 ρ=(p−1)/8+[v₂(h(−4p))=3]。ρ 奇则 v₂(b_P)=k+1−v，偶则至少 k+2−v；由此排除部分整点距离并确定相应反射符号。

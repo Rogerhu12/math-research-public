@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line**](results/R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line.md) 已证明。整 j 的首个反圆分 p 次域只由 (K,p) 决定，无须 p 不除 h_K。在 K(ζ_p) 上其根式恰为普通单位的 ω ε_K 直线，在 p 处必须非零。因而 h_K=o(p³) 时同一 (K,p) 所有整 j 合计 O(p³)，与 p 类秩无关。
+
+首个域的选择已消去，真正的排除仍要使唯一单位线与实际迹不相容。高层有可能出现未分歧扭转，非整点还会增加极点处的单位因子。 在全部已达正规化子深度上用 Miller 单位取范数，并比较根式的圆分作用，另检验深极点理想能否主化。
+
 [**R2119-dyadic-interpolation-at-all-depths-by-ring-class-units**](results/R2119-dyadic-interpolation-at-all-depths-by-ring-class-units.md) 已证明。在二处三阶惯性盘，导子整除 2^m 的 2^m 个 CM 值决定 V(P) 模 2^{k+m}，故给出同一个单位指数的任意高精度余数。用三组二次域类数与单位即能再测第三项，含二阶项为偶的分支。
 
 二处插值已给出任意高精度，仍需将同一个指数与各处实际碰撞的余数联立，避免每个地方单独选择。 确定不同反射素数在高次条件下强制的单位余数，并把整点首层野商的单位下降用于全局计数。
