@@ -379,3 +379,5 @@
 - 2026-12-12 06:58:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实球角校正](results/R940-even-angular-recovery-with-a-signed-round-potential-and-a-first-derivative-tube-bound.md) 旧方向图上作带符号积分，容角K尖峰，显式控新实位Gram和管需的一导。31.2 ppm母实物已启动平方径与角标量联解。 共用整球 workflow 改接母五姿实际半径和两级角势，求联解后的真实两签焦。
 
 - 2026-12-12 07:03:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [定径角图唯一](results/R940-the-angular-equation-at-fixed-radii-is-locally-invertible-and-globally-unique-with-three-mirrors.md) 三镜整球正支撑给半径和共形类则角图至多一，角微分与共形乘子标量式均可逆。待在同一整时物把Φ时差降为零。
+
+- 2026-12-12 07:08:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实物平方径折返](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#failure-of-ordinary-radius-at-the-initial-disk) 中盘角K误5e−14，初姿实支撑采到−.167254，普通星形失败。已换椭球等位面与其梯度投影。 共享实球工作流先验普通支撑，再接梯度(X,Y,Z/32)的四段传递检验。
