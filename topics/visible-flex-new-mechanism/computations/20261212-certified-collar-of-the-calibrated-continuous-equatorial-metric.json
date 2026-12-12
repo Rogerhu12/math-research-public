@@ -1,31 +1,13 @@
 {
   "precision": 180,
-  "angular_order": 13,
-  "quadrant": 144,
+  "angular_order": 15,
+  "quadrant": 96,
   "radial_splits": 4,
   "calibration_archive": {
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
-  "diameter_angle": 512,
-  "diameter_radial": 24,
-  "fft_count": 16384,
-  "mirror_moment_archive": {
-    "id": 16615058477,
-    "zip": "a77c013d94dfe77e4a310b81c4a5c774299ac40c6e18edf3667bb1a655e3f7ab"
-  },
-  "single_root_moments": {
-    "width_guards": [
-      0.000001,
-      0.00001,
-      0.00005
-    ],
-    "offset_search": 0.015,
-    "parent": "original",
-    "quadrature": [
-      10,
-      128
-    ],
-    "old_radius": 0.29872495
+  "initial_mirror_sections": {
+    "extra_width": "0.0000001"
   }
 }
