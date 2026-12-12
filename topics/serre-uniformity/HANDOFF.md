@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：97221bbcee5032106dfab3f16eaf627bc870ca0a。
+最近读过 README 的提交：124e78af1f086f1959db813df0d7a7a16fb712a1。
 
 ## 近期已证明
+
+- [**R2119-exact-inert-prime-traces-and-all-principal-dyadic-twist-ranks**](results/R2119-exact-inert-prime-traces-and-all-principal-dyadic-twist-ranks.md) 已证明。p≡1 mod8，原曲线模二 Eisenstein 局部化中每个 2ʲ 阶主系列恰有 2^{j−2}(e−1) 个嵌入。对每个 r≡1 mod4 且为 p 的非平方，v₂(a_r−1−r)=2^{2−j}，含四次型；任意多个这样的素数给出的每个实扭都恰为秩一。利用剩余表示与普通二进格去掉模八限制。
 
 - [**R2119-an-explicit-quartic-unit-obstruction-at-both-true-pole-signs**](results/R2119-an-explicit-quartic-unit-obstruction-at-both-true-pole-signs.md) 已证明。所有 p≡1 mod8 的实际真极点 r，其实四次子域中四个指定圆单位的二次剩余符号不能交替。这个可直接计算的禁式在 r≡±1 mod p 两类中各排掉恰 1/8。记录实际尖点时，由实分支唯一确定必须同号的相邻两项。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-almost-quadratic-hecke-rank-at-every-true-pole-by-diamond-descent**](results/R2119-almost-quadratic-hecke-rank-at-every-true-pole-by-diamond-descent.md) 已证明。对每个充分大 p，实际点在任一真极点的有理自由 Hecke 轨道秩至少为常数乘 pφ(e)/2^{ω(e)}=p^{2−o(1)}，e=(p−1)/2。各偶主系列阶 d 的每型有 ≫d/2^{ω(d)} 个系统。牛顿恒等式找短单位频率，Fricke 乘积把不同精度的主部降到素级双尖点。
 
-- [**R2119-a-kummer-sieve-in-both-pole-classes-at-every-cyclotomic-depth**](results/R2119-a-kummer-sieve-in-both-pole-classes-at-every-cyclotomic-depth.md) 已证明。p≡1 mod8 时在 r≡±1 mod pⁿ 两个方向、任意 n、任意固定在 p 处不分歧的辅助分裂条件下，都有正密度素数不可能是真极点。给定模 2ᵏ 惯性共轭类后，逃过固定 CM 迹 Kummer 检验的相对密度至多 2^{−d(k−O(1))}，d 分别为 2D、2D−e。
-
 ## 当前缺口和工作文件
 
-还需把各极点的角向检验与整点的相遇素数、原点有理性合用。只筛掉部分可能的极点不能推出绝对上界。
+实扭方向同时确定，但任何这类子域本身都不能容纳虚符号特征。须利用真实射影除法域把方向联系起来。
 
-求任意两点的二次 Kummer 相遇条件，特别检查与有理 CM 点相遇时的原曲线限制。
+求非二次旋转表示上的点与 CM 迹之间的局部对数行列式，并检验点在好素数处的相遇。
 
-全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
+全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地执行环境中断，暂以远程方式逐条提交，恢复后接回部分克隆。

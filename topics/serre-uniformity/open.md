@@ -1,72 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-an-explicit-quartic-unit-obstruction-at-both-true-pole-signs**](results/R2119-an-explicit-quartic-unit-obstruction-at-both-true-pole-signs.md) 已证明。所有 p≡1 mod8 的实际真极点 r，其实四次子域中四个指定圆单位的二次剩余符号不能交替。这个可直接计算的禁式在 r≡±1 mod p 两类中各排掉恰 1/8。记录实际尖点时，由实分支唯一确定必须同号的相邻两项。
+[**R2119-exact-inert-prime-traces-and-all-principal-dyadic-twist-ranks**](results/R2119-exact-inert-prime-traces-and-all-principal-dyadic-twist-ranks.md) 已证明。p≡1 mod8，原曲线模二 Eisenstein 局部化中每个 2ʲ 阶主系列恰有 2^{j−2}(e−1) 个嵌入。对每个 r≡1 mod4 且为 p 的非平方，v₂(a_r−1−r)=2^{2−j}，含四次型；任意多个这样的素数给出的每个实扭都恰为秩一。利用剩余表示与普通二进格去掉模八限制。
 
-还需把各极点的角向检验与整点的相遇素数、原点有理性合用。只筛掉部分可能的极点不能推出绝对上界。 求任意两点的二次 Kummer 相遇条件，特别检查与有理 CM 点相遇时的原曲线限制。
-
-[**R2119-twist-ranks-from-a-single-local-valuation-on-every-eisenstein-branch**](results/R2119-twist-ranks-from-a-single-local-valuation-on-every-eisenstein-branch.md) 已证明。对每个 p≡1 mod8 和原曲线上任一模二 Eisenstein 提升 f，任取有限个奇素数 r≠p 满足 v₂(a_r(f)−r−1)≤1，其素判别特征乘积对应的扭曲恰有解析秩为奇偶性所迫的最小值。包含非二次局部型、非整闭 Hecke 环与等号边界。条件可在实际曲线之前检验。
-
-已能逐特征零分支确定整族扭曲的秩；仍须迫使实际点产生落在所证零秩特征上的非零全局类，或利用同一域上秩一方向的比例。 转向实际射影除法域的二面体特征，另从惯性上的 Kummer 类提取固定次数的极点检验。
-
-[**R2119-the-complete-character-rank-table-in-the-nonsquare-multiquadratic-field**](results/R2119-the-complete-character-rank-table-in-the-nonsquare-multiquadratic-field.md) 已证明。p≡9 mod16 时对任意多个互异的 3 mod4 非剩余素数取负平方根并添 √p，素级 Eisenstein 因子恰在 ε_p 乘偶数个负素判别特征上有秩一，其余全零。用原曲线整格和 CM 除子符号分解去掉导子因子个数限制。
-
-所有落入该域的实际虚符号特征均已知秩零。但实际 p 线轨道的非平凡二面体特征仍待约束，整 j 的情形尤其需要处理。 扩充实素判别特征，比较非交换除法域中的实际 p 线轨道和对应环类轨道的同特征投影。
-
-[**R2119-infinite-multiquadratic-rank-zero-for-the-prime-level-companion**](results/R2119-infinite-multiquadratic-rank-zero-for-the-prime-level-companion.md) 已证明。p≡9 mod16 时，由全部 3 mod4 非剩余素数的负平方根生成的无限多二次域上，每个素级二进 Eisenstein 因子只有有限多个点。再添 √p 后所有虚特征方向仍为零秩。一般 p≡1 mod8 时给出满足此结论的分支数下界。四个二次特征的秩表适用于所有奇类数惰性域。
-
-实际旋转域若包含在该无限域中，仍要把非 CM 数据送入已证零秩的方向。p 线的半轨道差本身属于实二次秩一方向。 检验实特征方向的整生成与所有深度的扭导数，同时寻找针对实际除法域的零秩障碍。
-
-[**R2119-one-cm-isogeny-ray-is-transitive-at-every-good-precision**](results/R2119-one-cm-isogeny-ray-is-transitive-at-every-good-precision.md) 已证明。每个有理超奇异好约化的全部有框提升，在每个模 pᴺ 精度恰为同一素数 r 的一条 CM 下降同源射线上以 p^{N−1} 为周期的一整圈。允许改变初始导子时全体顶点可共用同一 CM 域和 r。所有有理轨道迹属于同一循环 Hecke 模。
-
-局部逼近甚至能在同一固定 CM 域和素数上同时实现，必须用全局下降区分实际点与单个射线点。轨道迹不等于单个射线点。 结合有理整格分析域下降与约化，并寻找能产生符号特征方向非挠点的对应。
-
-[**R2119-real-twists-and-the-entire-dyadic-eisenstein-sector-via-genus-divisors**](results/R2119-real-twists-and-the-entire-dyadic-eisenstein-sector-via-genus-divisors.md) 已证明。任意 p≡1 mod8 和不同的 q,r≡3 mod4 非剩余素数，全部二进 Eisenstein 提升扭以实特征 χ_{qr} 后均有单零。更一般地按分歧理想类在二类群中位置的加权和判定，含共导子；p≡9 mod16 时还强制每个素级二次扭再扭以 χ₈ 有单零。
-
-当实际符号域满足所证权界时，相应虚特征方向秩为零。仍须从实际点产生该方向的非挠类，或得到不依赖该权界的限制。 用导子分层迹和 Hecke 格去掉权界，检查实际除法域上的新秩怎样越过这些二次子域。
-
-[**R2119-almost-quadratic-hecke-rank-at-every-true-pole-by-diamond-descent**](results/R2119-almost-quadratic-hecke-rank-at-every-true-pole-by-diamond-descent.md) 已证明。对每个充分大 p，实际点在任一真极点的有理自由 Hecke 轨道秩至少为常数乘 pφ(e)/2^{ω(e)}=p^{2−o(1)}，e=(p−1)/2。各偶主系列阶 d 的每型有 ≫d/2^{ω(d)} 个系统。牛顿恒等式找短单位频率，Fricke 乘积把不同精度的主部降到素级双尖点。
-
-原点非整时轨道规模已达 p^{2−o(1)}，但该下界仍与每个因子秩一相容。需要额外算术条件迫使某个秩一因子中出现两个独立方向。 比较带二次特征的同一组秩一因子，利用已确定的整格检验真极点和非极点上的约化。
-
-[**R2119-a-kummer-sieve-in-both-pole-classes-at-every-cyclotomic-depth**](results/R2119-a-kummer-sieve-in-both-pole-classes-at-every-cyclotomic-depth.md) 已证明。p≡1 mod8 时在 r≡±1 mod pⁿ 两个方向、任意 n、任意固定在 p 处不分歧的辅助分裂条件下，都有正密度素数不可能是真极点。给定模 2ᵏ 惯性共轭类后，逃过固定 CM 迹 Kummer 检验的相对密度至多 2^{−d(k−O(1))}，d 分别为 2D、2D−e。
-
-这个限制集中于指定的有限 Galois 条件，尚不能迫使每一个分母都含被筛掉的素数。整 j 还需另一路线。 利用惯性余不变量和整 Hecke 格直接找低层 Kummer 冲突，并在真极点上改进主系列各阶下界。
-
-[**R2119-the-exact-reduction-image-of-the-rational-module-at-each-pole**](results/R2119-the-exact-reduction-image-of-the-rational-module-at-each-pole.md) 已证明。p≡1 mod8 时在任一真极点 r，整个局部化有理 Mordell–Weil 模约化像恰等于尖点上两个显式算子像所生成的群。不同真极点的完整约化映射经尖点域上的 Galois 平移完全相同。任意好素数处也给出实际约化必须满足的 Hecke 生成检验。
-
-需证明同时满足全部约化检验的实际非 CM 候选不存在。单个极点处的必要条件尚不能控制全部分母。 用 Kummer 理论检验上述条件能在两个剩余类上各排除哪些素数，并研究统一性。
-
-[**R2119-the-full-localized-rational-mordell-weil-module-at-two**](results/R2119-the-full-localized-rational-mordell-weil-module-at-two.md) 已证明。任意 p≡1 mod8，模二 Eisenstein 局部化后所有有理除子减次数倍尖点的自由格由任一实际点或奇类数 CM 迹在整 Hecke 环上自由生成。次数零子格恰为次数理想 I=(A−2,Tℓ−1−ℓ)，含挠的整个有理 Mordell–Weil 模为二生成一关系，确定所有系数模 I 的值。
-
-实际有理点和 CM 迹的比较系数在整个整局部环中是单位，须把这种整性与好素数上的实际标记及真极点约化结合。 对真极点比较整 Hecke 模在极点处的约化，另检查大阶主系列单共轭的行列式界。
-
-[**R2119-all-rational-torsion-is-cuspidal-including-the-dyadic-part**](results/R2119-all-rational-torsion-is-cuspidal-including-the-dyadic-part.md) 已证明。对每个 p>73 证明 J_ns⁺(p)(Q) 的全部有理挠点均来自尖点，包括二主部，且群循环、阶等于 gcd(e/d,dθ′(1))。有理二挠在分量群的 Mazur 生成元核中，尖点余不变量反向控制同一生成元余核。
-
-现在实际点与有理 CM 迹的挠歧义已完全计算。仍须把自由部分的秩一比例转成原曲线的限制。 推导完整局部化 Mordell–Weil 格、次数商和同一模二系统上全体有理点的系数同余。
-
-[**R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source**](results/R2119-no-missing-dyadic-eisenstein-lift-for-any-rational-source.md) 已证明。任意 p≡1 mod8，每个实际有理点和每个奇类数惰性 CM 迹的自由 Hecke 轨道都含全部模二 Eisenstein 提升，二次扭和允许的高次主系列一个不漏。所有这些形式在每一这样的虚二次扭上同时非消失。尖点 Frobenius 恒等式完全去除挠损。
-
-有了所有指定因子的秩一结论，还需在同一整 Hecke 环上比较点的系数并约束实际曲线。 由分量群整长度与秩一结论确定局部化 Mordell–Weil 格和有理点系数的整性。
-
-[**R2119-parity-of-dyadic-lift-multiplicities-and-the-gross-factor**](results/R2119-parity-of-dyadic-lift-multiplicities-and-the-gross-factor.md) 已证明。p≡3 mod8 的素级模二 Hecke 局部几何长度为奇数当且仅当来自导子二类群核上非平凡的二面体特征。每个这样的系统恰有一个四次惯性自扭提升。由 T₂ 特征多项式零根重数给出实际点检测整个 Gross 因子的充分条件。
-
-需把单个点的有理超奇异约化条件与指定特征零因子联系起来，局部几何长度的奇偶尚不排除多对附加提升。 研究固定 CM 域的深层单线与良好提升的局部比较，并推进同一秩一因子的整系数约束。
-
-[**R2119-a-common-rank-one-eisenstein-factor-for-every-rational-source**](results/R2119-a-common-rank-one-eisenstein-factor-for-every-rational-source.md) 已证明。p≡9 mod16 时，每个实际点和所有奇类数惰性 CM 迹在同一预先指定的素级二次扭因子上均非挠，该因子在系数域上秩恰一。每个这样的素级二进 Eisenstein 提升都出现，四次型至多漏一个。一般 p≡1 mod8 至多损失 v₂(p−1)−2 个行列式长度。
-
-有了统一非零系数，可比较同一秩一因子的局部比例。尚须证明非 CM 源与这些比例的整性、专化或高度不相容。 处理 p≡3 mod8 的四次型剩余重数，及任意真极点在全部大阶上的秩损失。
-
-[**R2119-harmonic-truncation-for-every-local-type-at-every-true-pole**](results/R2119-harmonic-truncation-for-every-local-type-at-every-true-pole.md) 已证明。每个真极点 ℓ，无论归一深度 H 大小，原有理点 Hecke 轨道在每一种局部型中至少含 ≫min(p,√(pH)) 个相异本征形式，故有理秩 ≫min(p²,p^{3/2}√H)。用全部尖点的初段独立、两组共轭赋值均值和长度随 Hecke 乘子变化的截断。
-
-大秩在主系列和超尖点各型都成立，但尚缺与其矛盾的有理点或系数约束；所有型各有部分投影不等同于每个指定因子均出现。 对比强制的每型秩与预先指定的有理秩一支撑，考察浅极点的首系数与高阶消失能否同时发生。
-
-[**R2119-large-rational-hecke-rank-at-every-true-pole-of-depth-one-or-more**](results/R2119-large-rational-hecke-rank-at-every-true-pole-of-depth-one-or-more.md) 已证明。无条件覆盖全部非整实际 j。任一真极点即强制原有理 Hecke 秩 ≥ p exp((1/log2−o(1))(loglog p)²)，不要求深度增大；相对密度一的 p 上强制全部 (p−1)/2 阶主系列，秩 ≫ p²/loglog p。可任意指定约 log₂log p 个满素幂同时整除被检测阶。
-
-即使大批指定主系列都在一个有理轨道上，仍需给出与其秩或局部高度冲突的全局条件；整 j 不含此极点输入。 寻找极点强制出现的因子和既有 CM 生成商的重合，量化共同因子上的系数条件。
-
-[**R2119-the-rational-hecke-spectrum-at-a-true-tate-pole**](results/R2119-the-rational-hecke-spectrum-at-a-true-tate-pole.md) 已证明。真极点 ℓ 的归一深度 H=−vℓ(j)/p 若满足 4H≥p−1，原有理点自由 Hecke 轨道已含原 Jacobian 全谱。另有适用任意深度的大阶主系列逐阶单位检验及除法层改进。有限表示投影的角向范数限制尖点首系数，Tate 盘首项检测非挠。
-
-归一深度可为一，角向范数未保证所有型在这一深度都显现。即使有理全谱本身也不能排除每个因子都恰好有秩一。 考察浅极点下被强制主系列的总体规模，结合归一深度、尖点同余及具体秩一因子。
+实扭方向同时确定，但任何这类子域本身都不能容纳虚符号特征。须利用真实射影除法域把方向联系起来。 求非二次旋转表示上的点与 CM 迹之间的局部对数行列式，并检验点在好素数处的相遇。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -189,3 +125,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-every-odd-prime-power-principal-system-in-each-deep-primitiv-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-rational-hecke-spectrum-at-a-true-tate-pole-20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-exact-inert-prime-traces-and-all-principal-dyadic-twist-rank-20261212.md)。
