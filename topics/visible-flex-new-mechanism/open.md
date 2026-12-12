@@ -12,7 +12,7 @@
 
 [此前的实腰与共同球面](notes/R940-earlier-moving-waist-choices-before-the-six-integral-and-nine-position-tests.md)。五个姿态已证116 ppm。整球标量式须以实位验算非径向帽，离散实盘须接整段时间。
 
-正宽回接要同时检查内带谱和外带焦。
+正宽回接要同时检查内带谱和外带焦。 [实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
 
 [前序构造、障碍和各个真实输入](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)。整时直弦、面积族和五姿联解是不同的物形，不拼用证书。
 

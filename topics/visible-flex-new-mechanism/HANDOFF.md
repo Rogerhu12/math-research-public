@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e922780f564b229257cf6b941e0c3acf86c472c0。
+最近已读公开根与本题 README 的提交：8daeb5e26637be0a59b9064fa3b821c54da104a4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [球上硬解转角](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#solving-the-equatorial-period-before-fitting-gauss) 103时周期误9e−15内、末层Gauss峰.09659，面积37.676待限。
 
-[双向实位重建](results/R940-position-reconstruction-from-both-ends-with-integral-gauss-error-and-exact-patches.md) 保真腰与双帽，整球三镜，度量误≤2d+d²+λ(1−λ)B²，可直接用带符号的两重径向积分。管需验实位。
+[实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
 
 [五实盘继续](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#releasing-the-spare-radius-and-turn-bounds-at-the-scaled-five-positions) 余量内独谱.00009976，焦.98458。首姿转速贴.047，双侧试探中止，已分开域界与软惩罚续。
 

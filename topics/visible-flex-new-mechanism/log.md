@@ -359,3 +359,5 @@
 2026-12-12 B 三标两补盘有限七时全谱1.518757，真实内改后1.484220。三对初末有向内距全部交集空，保189/197配对共同度量误差须>.17375640，故放开六个端点，重新对两曲面全图配三角。[实际内距](../visible-flex-new-mechanism/results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#the-three-original-marked-distances-require-a-physical-or-endpoint-change)；[三锚整面积窗](results/R940-three-protected-spherical-marks-give-a-sharp-fourth-point-window-and-bounded-tests-of-the-whole-physical-area.md)。
 
 - 2026-12-12 04:41:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 将逐模矩之前的实腰计算移入独立记录，保留未覆盖区间和实位管检。
+
+- 2026-12-12 04:19:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
