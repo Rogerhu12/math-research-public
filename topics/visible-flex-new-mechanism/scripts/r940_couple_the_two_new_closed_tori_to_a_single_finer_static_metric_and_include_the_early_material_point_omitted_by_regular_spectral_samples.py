@@ -60,8 +60,7 @@ def linear(K,D,den,q,W,U,S,frames,r):
             rows.append(sparse.csr_matrix(np.r_[h,tx,-float(kind=='gram')]))
             right.append(float((0. if kind=='gram' else 1.)-v))
     return sparse.vstack(rows).tocsr(),np.array(right)
-def main():
-    ctx.prec=194;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
+def donor_data(p):
     a=json.loads((p/REPORT).read_text());b=json.loads((p/NEWREPORT).read_text());raw=json.loads((p/law.parent.OUT).read_text())
     if not a['finished'] or not b['finished'] or (a['selected'],b['selected'])!=(0,0):raise ValueError('the two actual selected bodies are required')
     rows=[record['trials'][record['selected']] for record in (a,b)]
@@ -69,9 +68,14 @@ def main():
     with np.load(p/PARAMETERS,allow_pickle=False) as A,np.load(p/NEWPAR,allow_pickle=False) as B:
         for n in ('clock','reference_controls','spatial_denominator','reference_spatial_denominator','log_metric','log_metric_denominator','initial_product'):
             if not np.array_equal(A[n],B[n]):raise ValueError(('conflicting material data',n))
-        K=A['controls'];P=B['controls'];delta=P-K;d=int(A['spatial_denominator']);rd=int(A['reference_spatial_denominator']);ref=A['reference_controls'];f=A['log_metric'];fd=int(A['log_metric_denominator']);prod=tuple(map(int,A['initial_product']));tau=A['clock']
+        K=A['controls'];P=B['controls'];d=int(A['spatial_denominator']);rd=int(A['reference_spatial_denominator']);ref=A['reference_controls'];f=A['log_metric'];fd=int(A['log_metric_denominator']);prod=tuple(map(int,A['initial_product']));tau=A['clock']
         for Z,Y,i in ((A,K,0),(B,P,0)):
             if int(Z['choice'])!=i or hashlib.sha256(Y.tobytes(order='C')).hexdigest()!=str(Z['world_sha256'].item()):raise ValueError('different physical control net')
+    return raw,rows,K,P,d,rd,ref,f,fd,prod,tau
+
+def main():
+    ctx.prec=194;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
+    raw,rows,K,P,d,rd,ref,f,fd,prod,tau=donor_data(p);delta=P-K
     ff,fd=metric.refine(f,fd)
     cap=[F(*rr['endpoint']['D_rational']) for rr in rows];r=float(cap[0]/10)
     law.DEN=d;cert=law.parent.certified;cert.DEN=d;cert.prepare();cover=law.parent.cover;cover.DEN=d
