@@ -416,3 +416,5 @@
 - [两种有完整滚动管的闭环面在首、中、末的刚姿Hausdorff下界](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#exact-enclosed-volumes-separate-the-chart-loaded-and-period-loaded-surfaces-by-a-definite-distance)分别超过.0005159784、.0001766582、.0000379054。两物及新的正椭球均有各自全域三Gram上界。
 
 - [共同滚动半径与固定度量下的连续环面改形](results/R940-a-continuum-of-distinct-rolling-torus-movies-in-one-certified-material-metric-window.md)。在第9结点按实际体积三次多项式区分任意两成员；另有两端逆矩阵与局部二喷实物的恢复精度。
+
+- [A 1.20-long positive-width arm with six terminal pose controls](./results/R940-a-positive-width-material-arm-with-six-terminal-rigid-motion-controls-attaches-to-the-revised-screw.md) attaches to the revised moving screw with arbitrary metric tolerance. All 86 physical pitch leaves pass the cross tests, the complete initial body has diameter <8.655 and the linked air passage exceeds .8718. The six attained isometric endpoint controls have nonzero determinant 38760 modulo 65521. The tip remains separated from the other return sheet.
