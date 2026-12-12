@@ -1,0 +1,400 @@
+name: Certify the entire continuous clock characteristic polynomial and the elliptic complement
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-entire-clock-polynomial-and-three-branch-characteristic-decomposition.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Scan both quadratic forms and certify the strongest shoulder obstructions
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > exact_cone.py <<'EXACTCONE'
+          """All angular generators at one clock, followed by a 320-bit price for fixed material contacts."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def dot(x,y):return np.sum(x*y,axis=-1)
+          def screen(ts):
+              L,curve=C.previous()
+              S.L0=repaired(S.L0,S.d,S.k);S.Lo=repaired(S.Lo,S.Do,S.Ko);L=repaired(L,59,32)
+              x=S.X*(1-np.cos(np.linspace(.001,np.pi-.001,149)))/2
+              q=np.linspace(.0002,np.pi/2-.0002,131)
+              op=S.operators((x,np.array([.64]),q),L,59,32)
+              orient=lambda a:np.stack((a[...,1,1],-a[...,0,1],-a[...,0,1],a[...,0,0]),axis=-1).reshape(a.shape)
+              def calc(t):
+                  j=(op.baseline(t)+op.real(curve(t)))[:-1]
+                  dr=j[:,:,1:3];g=dr@dr.swapaxes(-1,-2);n=np.cross(dr[:,:,0],dr[:,:,1]);n/=np.linalg.norm(n,axis=-1)[...,None]
+                  a,b,c=[dot(n,j[:,:,k]) for k in (3,4,5)]
+                  return g,np.stack((a,b,b,c),axis=-1).reshape(g.shape)
+              g0,b0=calc(0.)
+              W=np.linalg.inv(np.linalg.cholesky(g0))
+              def white(a):return W@a@W.swapaxes(-1,-2)
+              out=[]
+              for it,t in enumerate(ts[1:],1):
+                  gt,bt=calc(t);R=white(gt-g0)*1.e9
+                  forms=[white(b0-bt),white(b0+bt)]
+                  hi=[];lo=[];sign=[]
+                  for Q in forms:
+                      e=np.linalg.eigvalsh(Q);lo.append(e[...,0]);hi.append(e[...,1])
+                      sign.append((e[...,0]>1.e-8).astype(int)-(e[...,1]<-1.e-8).astype(int))
+                  both=sign[0]*sign[1];val=np.zeros(R.shape[:2]);kind=np.full(val.shape,-1)
+                  for j in (0,1):
+                      Y=sign[j][...,None,None]*orient(forms[1-j])
+                      cost=dot(dot(Y,R),np.ones(2))/np.maximum(1.e-14,np.abs(np.linalg.eigvalsh(Y)).sum(axis=-1))
+                      take=cost>val;val[take]=cost[take];kind[take]=j
+                  sr=both[...,None,None]*R;ev,V=np.linalg.eigh(sr);take=(both!=0)&(ev[...,1]>val);val[take]=ev[...,1][take];kind[take]=2
+                  cases=[]
+                  for idx in np.argsort(val.ravel())[::-1]:
+                      i,j=np.unravel_index(idx,val.shape)
+                      if val[i,j]<.00001:break
+                      if any(max(abs(i-a[0]),abs(j-a[1]))<6 for a in cases):continue
+                      cases.append([int(i),int(j),int(kind[i,j]),float(val[i,j]),float(x[i]),float(q[j]),V[i,j,:,1].tolist()])
+                      if len(cases)==3:break
+                  out.append(cases)
+                  print('ONE_CLOCK_SCREEN',t,float(val.max()),int((val>.01).sum()),int((val>.1).sum()),flush=True)
+              return out
+          def old():
+              s=inspect.getsource(E.jet_old)
+              a='total=arb(0)';b='total+=ex(u)*d*ang+ex(v)*p*der';assert s.count(a)==s.count(b)==1
+              s=s.replace(a,'total=[arb(0)]*5')
+              ind=next(l for l in s.splitlines() if b in l).split(b)[0]
+              n=['dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>=2)/(h*h)',
+                 'for n,vv in enumerate((d*ang,p*der,dd*ang,d*der,-m*m*p*ang)):total[n]+=vv']
+              s=s.replace(b,('\n'+ind).join(n))
+              env=E.__dict__.copy();exec(s,env)
+              return env['jet_old']
+          def series(raw,x,q):
+              X=E.ex(S.X);r=2*E.ex(x)/X-1;T=[arb(1),r];D=[arb(0),arb(1)];DD=[arb(0),arb(0)]
+              for k in range(2,75):
+                  DD.append(4*D[-1]+2*r*DD[-1]-DD[-2]);D.append(2*T[-1]+2*r*D[-1]-D[-2]);T.append(2*r*T[-1]-T[-2])
+              out=[]
+              for h,fields in enumerate(raw):
+                  sums=[arb(0)]*5
+                  for m,c in fields.items():
+                      arg=E.ex(q)*m
+                      sn,cs=arg.sin(),arg.cos()
+                      a,b=(sn,m*cs) if h==1 else (cs,-m*sn)
+                      p=E.dot(c,T);d=2/X*E.dot(c,D);dd=4/(X*X)*E.dot(c,DD)
+                      for i,z in enumerate((d*a,p*b,dd*a,d*b,-m*m*p*a)):sums[i]+=z
+                  out.append(sums)
+              return out
+          def sumjets(jet,coeff,x,q,t):
+              a=jet(t,x,q,0.,0.)
+              for row in coeff[:3]:
+                  b=series(row,x,q);a=[[x+y for x,y in zip(i,j)] for i,j in zip(a,b)]
+              u,v,uu,uv,vv=map(list,zip(*a))
+              N=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];l=E.dot(N,N).sqrt();N=[z/l for z in N]
+              return [E.dot(u,u),E.dot(u,v),E.dot(v,v)],[E.dot(N,z) for z in (uu,uv,vv)]
+          def eig(a):
+              p,b,r=a;d=((p-r)**2+4*b*b).sqrt();return [(p+r-d)/2,(p+r+d)/2]
+          def exact_case(t,case,jet,b0,bt):
+              i,j,kind,sample,x,q,wv=case
+              gg,b=sumjets(jet,b0,x,q,0.);g,bb=sumjets(jet,bt,x,q,t)
+              a=1/gg[0].sqrt();c=1/(gg[2]-gg[1]**2/gg[0]).sqrt();u=-gg[1]/gg[0]*c
+              def white(a0):
+                  h,m,l=a0
+                  return [a*a*h,a*(u*h+c*m),u*u*h+2*u*c*m+c*c*l]
+              R=white([i-j for i,j in zip(g,gg)])
+              forms=[white([i+s*j for i,j in zip(b,bb)]) for s in (-1,1)]
+              def sign(z):
+                  e=eig(z)
+                  return 1 if e[0]>0 else (-1 if e[1]<0 else 0)
+              if kind in (0,1):
+                  s=sign(forms[kind]);assert s
+                  d,f,e=forms[1-kind];Y=[s*e,-s*f,s*d];den=sum(abs(v) for v in eig(Y))
+                  val=(Y[0]*R[0]+2*Y[1]*R[1]+Y[2]*R[2])/den
+              else:
+                  s=sign(forms[0])*sign(forms[1]);assert s
+                  u,v=map(E.ex,wv);val=s*(u*u*R[0]+2*u*v*R[1]+v*v*R[2])/(u*u+v*v)
+              bound=val*10**9
+              return dict(t=t,x=x,q=q,kind=kind,lower=float(np.nextafter(float(bound.lower()),-np.inf)),upper=float(np.nextafter(float(bound.upper()),np.inf)),
+                          sample=sample,eig=[[str(e) for e in eig(y)] for y in forms])
+          def main(part):
+              sets=[[0.,.015225383132953851,5/256,6/256,.03125,.0625,.09375],
+                    [0.,.125,.1875,.25,.2730435313490123,.375,.4375],
+                    [0.,.5,.51953125,.625,.75,.7566990905482439,.875,1.]]
+              ts=sets[part];ctx.prec=320
+              # Assemble exact dyadic maps before the floating point routine repairs
+              # its own copy of the maps for candidate selection.
+              cfg,bases,zs=P.model();frozen=E.exact_coefficients(ts,cfg,bases,zs)
+              rows=screen(ts);jet=old();out=[]
+              for i,cases in enumerate(rows,1):
+                  for p in cases:
+                      d=exact_case(ts[i],p,jet,frozen[0],frozen[i]);out.append(d)
+                      assert abs(d['lower']-p[3])<.002
+                      print('ONE_CLOCK_EXACT',part,ts[i],p[4],p[5],d['lower'],d['upper'],p[2],flush=True)
+              path=Path('one-clock-%d.json'%part);path.write_text(json.dumps(dict(times=ts,claims=out),separators=(',',':'))+'\n')
+              print('ONE_CLOCK_DONE',part,hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          EXACTCONE
+      - name: Isolate simple roots and certify their genuine space brackets and transverse Gram
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > triple.py <<'THREEROOTS'
+          """Certify three simple actual characteristic times, their spatial brackets, and a finite transverse chirp Gram."""
+          import hashlib,json,math
+          from fractions import Fraction
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,arb_mat,acb,ctx
+          import exact_cone as X
+          E=X.E;P=X.P;src=E.src
+          order=[(1,0),(0,1),(2,0),(1,1),(0,2),(3,0),(2,1),(1,2),(0,3)]
+          x=.25;q=1.3435397086813399
+          def ex(z):return E.ex(z)
+          def aq(z):return arb(z.numerator)/z.denominator
+          def angular(ax,m,b):
+              arg=ex(q)*m;si,co=arg.sin(),arg.cos()
+              seq=(si,co,-si,-co) if ax==1 else (co,-si,-co,si)
+              return (m**b)*seq[b%4]
+          def base():
+              kn=src.xk;j=int(np.searchsorted(kn,x,side='right')-1)
+              assert kn[j]<x<kn[j+1] and j+1<len(kn)-1,(j,x,kn[j:j+2])
+              h=ex(kn[j+1])-ex(kn[j]);s=(ex(x)-ex(kn[j]))/h
+              out=[]
+              for slab in range(3):
+                  rows=[]
+                  for it in range(26):
+                      row=[]
+                      for ax in range(3):
+                          acc=[arb(0) for _ in order]
+                          for m in range(int(ax!=2),26,2):
+                              a,d,f=map(ex,src.U0[slab,it,j,:,m,ax]);b,e,g=map(ex,src.U0[slab,it,j+1,:,m,ax])
+                              y=h*d;v=h*h*f/2;i=b-a-y-v;k=h*e-y-2*v;l=h*h*g/2-v
+                              co=[a,y,v,10*i-4*k+l,-15*i+7*k-2*l,6*i-3*k+l]
+                              rr=[sum(co[j]*math.factorial(j)*s**(j-n)/math.factorial(j-n) for j in range(n,6))/h**n for n in range(4)]
+                              for ii,(aa,bb) in enumerate(order):acc[ii]+=rr[aa]*angular(ax,m,bb)
+                          row.extend(acc)
+                      rows.append(row)
+                  out.append(arb_mat(rows))
+              return out
+          def corrected():
+              cfg,bases,zs=P.model();out=[];xx=2*ex(x)/ex(src.X)-1;dr=2/ex(src.X)
+              T=[[arb(1),arb(0),arb(0),arb(0)],[xx,dr,arb(0),arb(0)]]
+              for n in range(2,61):
+                  T.append([2*xx*T[-1][k]-T[-2][k]+(2*k*dr*T[-1][k-1] if k else arb(0)) for k in range(4)])
+              for (D,M,K),L,(U,nodes,mode) in zip(cfg,bases,zs):
+                  rows=[[arb(0) for _ in range(27)] for k in range(len(U))];start=0
+                  for ax in range(3):
+                      for m in range(int(ax!=2),M+1,2):
+                          mat=E.repaired(L[m],D,K,m);n=mat.ncols()
+                          weights=arb_mat([[T[j][a]*angular(ax,m,b) for a,b in order] for j in range(D+1)])
+                          raw=E.amat(U[:,start:start+n])*(mat.transpose()*weights);start+=n
+                          for i,row in enumerate(rows):
+                              for j in range(9):row[9*ax+j]+=raw[i,j]
+                  assert start==U.shape[1]
+                  out.append((list(map(ex,nodes)),mode,arb_mat(rows)))
+              return out
+          def product(s,nodes):
+              N=len(nodes);lp=[(arb(1),arb(0))];rp=[(arb(1),arb(0))]
+              for x in nodes:
+                  a,b=lp[-1];lp.append((a*(s-x),b*(s-x)+a))
+              for x in reversed(nodes):
+                  a,b=rp[-1];rp.append((a*(s-x),b*(s-x)+a))
+              return [(lp[j][0]*rp[N-1-j][0],lp[j][1]*rp[N-1-j][0]+lp[j][0]*rp[N-1-j][1]) for j in range(N)]
+          def normalized(vals,der):
+              den=sum(vals);w=[a/den for a in vals];ds=sum(der)
+              return w,[(b-v*ds)/den for v,b in zip(w,der)]
+          def baseweights(t,slab):
+              knots=[arb(0),arb(1)/4,3*arb(1)/4,arb(1)];dt=knots[slab+1]-knots[slab];s=(t-knots[slab])/dt
+              def basis(n):return [math.comb(n,j)*s**j*(1-s)**(n-j) for j in range(n+1)]
+              b=basis(25);a=[arb(0)]+basis(24)+[arb(0)]
+              w=list(map(ex,src.wt[slab]));return normalized([x*y for x,y in zip(w,b)],[25*x*(a[j]-a[j+1])/dt for j,x in enumerate(w)])
+          def ev(t,B,C,need):
+              mid=float(t.mid());sl=0 if mid<=.25 else (1 if mid<=.75 else 2)
+              w,d=baseweights(t,sl);T=arb_mat([w,d] if need else [w])*B[sl]
+              for nodes,mode,mat in C:
+                  terms=product(t,nodes);factor=[arb((-1)**j)/(2 if j in (0,len(nodes)-1) else 1) for j in range(len(nodes))]
+                  w,d=normalized([k*a for k,(a,b) in zip(factor,terms)],[k*b for k,(a,b) in zip(factor,terms)])
+                  select=slice(None,1) if mode=='first' else (slice(1,None) if mode=='later' else slice(None))
+                  T+=arb_mat([w[select],d[select]] if need else [w[select]])*mat
+              return [[np.array([T[i,h*9+j] for h in range(3)],dtype=object) for j in range(9)] for i in range(T.nrows())]
+          def crossing(T):
+              u,v=direction;a,b,aa,ab,bb,*_=T
+              H=aa*(u*u)+ab*(2*u*v)+bb*(v*v)
+              return np.dot(np.cross(a,b),H)
+          def spatial(z,d):
+              u,v=direction;a,b,aa,ab,bb,aaa,aab,abb,bbb=z
+              n=np.cross(a,b);nx=np.cross(aa,b)+np.cross(a,ab);nq=np.cross(ab,b)+np.cross(a,bb)
+              sec=aa*(u*u)+ab*(2*u*v)+bb*(v*v)
+              px=nx@sec+n@(aaa*(u*u)+aab*(2*u*v)+abb*(v*v))
+              pq=nq@sec+n@(aab*(u*u)+abb*(2*u*v)+bbb*(v*v))
+              ta,tb,taa,tab,tbb,*_=d
+              dt=(np.cross(ta,b)+np.cross(a,tb))@sec+n@(taa*(u*u)+tab*(2*u*v)+tbb*(v*v))
+              div=(n@n).sqrt()
+              aa,ab,bb=(n@aa)/div,(n@ab)/div,(n@bb)/div
+              c=2*(u*(ab*u+bb*v)-v*(aa*u+ab*v))
+              # When the normalized symbol vanishes, derivative of 1/|n| drops out exactly.
+              beta=(u*px+v*pq)/(div*c)
+              return c,beta,dt/div
+          def limits(a):
+              return [float(np.nextafter(float(a.lower()),-np.inf)),float(np.nextafter(float(a.upper()),np.inf))]
+          def sign(a):
+              assert a>0 or a<0,str(a);return 1 if a>0 else -1
+          from flint import arb_poly
+          def pack(row):
+              ans=[]
+              for h in range(3):
+                  z=[row[h*9+j] for j in range(9)]
+                  ans.extend([z[0],z[1],direction[0]**2*z[2]+2*direction[0]*direction[1]*z[3]+direction[1]**2*z[4]])
+              return ans
+          def combine(W,rows):
+              d=sum(W,arb_poly([]));scale=d(arb(1)/2);assert scale>0 or scale<0
+              dx=d*(1/scale);ns=[sum((p*r[k] for p,r in zip(W,rows)),arb_poly([]))*(1/scale) for k in range(9)]
+              return dx,ns
+          def bernword(slab,rate,rows):
+              u=arb_poly([0,1]);v=arb_poly([1,-1]);weights=[u**j*v**(25-j)*math.comb(25,j)*ex(m) for j,m in enumerate(rate)]
+              return combine(weights,rows)
+          def lag(x,lo,dt):
+              n=len(x);z=arb_poly([lo,dt]);prod=[arb_poly([1])];tail=[arb_poly([1])]
+              for a in x:prod.append(prod[-1]*(z-arb_poly([a])))
+              for a in reversed(x):tail.append(tail[-1]*(z-arb_poly([a])))
+              return [prod[j]*tail[n-j-1]*(arb((-1)**j)/(2 if j in (0,n-1) else 1)) for j in range(n)]
+          def controls(p):
+              d=p.degree();a=[p[k]/math.comb(d,k) for k in range(d+1)]
+              return [sum((a[j]*math.comb(k,j) for j in range(k+1)),arb(0)) for k in range(d+1)]
+          def split(v):
+              a=list(v);l=[a[0]];r=[a[-1]]
+              for n in range(len(a)-1):
+                  a=[(x+y)/2 for x,y in zip(a,a[1:])];l.append(a[0]);r.append(a[-1])
+              return l,r[::-1]
+          def hull(v):
+              a=min(limits(x)[0] for x in v);b=max(limits(x)[1] for x in v)
+              return arb((ex(a)+ex(b))/2,(ex(b)-ex(a))/2)
+          def walk(v,a,b,roots,stats):
+              stats[0]+=1
+              sg=[1 if q>0 else (-1 if q<0 else 0) for q in v]
+              if all(sg):
+                  changes=sum(x!=y for x,y in zip(sg,sg[1:]))
+                  if changes==0:return
+                  if changes==1 and b-a<=Fraction(1,2048):
+                      roots.append((a,b));return
+              assert b-a>Fraction(1,2**40),(a,b,sg)
+              l,r=split(v);c=(a+b)/2;walk(l,a,c,roots,stats);walk(r,c,b,roots,stats)
+          def dtbounds(v,dt):
+              return hull([(b-a)*(len(v)-1)/dt for a,b in zip(v,v[1:])])
+          def signed_cover(v,a,b,wins,proof,depth=0):
+              c=(a+b)/2;kind=-1;partial=False
+              for j,(m,n) in enumerate(wins):
+                  if a>=m and b<=n:kind=j;break
+                  if max(a,m)<min(b,n):partial=True
+              if not partial:
+                  den,F0,*C0=[hull(z) for z in v];l2=sum((k**2 for k in C0),arb(0))
+                  if den>0 and l2>0:
+                      root=l2.sqrt();price=F0/(den*root)
+                      if kind<0 and (price>0 or price<0):
+                          proof.append([float(a),float(b),-1,limits(abs(price))[0]]);return
+                      if kind>=0:
+                          dt=aq(b-a);d,Q,*H=[dtbounds(z,dt) for z in v]
+                          rate=(Q-F0*(d/den+sum(x*y for x,y in zip(C0,H))/l2))/(den*root)
+                          if rate>0 or rate<0:
+                              proof.append([float(a),float(b),kind,limits(abs(rate))[0],1 if rate>0 else -1]);return
+              assert depth<36,(a,b,kind)
+              lr=[split(z) for z in v]
+              signed_cover([t[0] for t in lr],a,c,wins,proof,depth+1);signed_cover([t[1] for t in lr],c,b,wins,proof,depth+1)
+          def main(slab):
+              global direction
+              ctx.prec=1800;xv,yv=map(ex,(.999997019346734,.0024415768772943483));norm=(xv*xv+yv*yv).sqrt();direction=(xv/norm,yv/norm)
+              BB,C=base(),corrected();bounds=[Fraction(0),Fraction(1,4),Fraction(3,4),Fraction(1)];lo,hi=bounds[slab:slab+2]
+              body=bernword(slab,src.wt[slab],[pack(r) for r in BB[slab].tolist()]);groups={}
+              for nodes,mode,mat in C:
+                  k=len(nodes)
+                  if k not in groups:groups[k]=[nodes,[[arb(0) for _ in range(9)] for i in nodes]]
+                  row=groups[k][1];start=1 if mode=='later' else 0
+                  for i,r in enumerate(mat.tolist()):
+                      z=pack(r);row[start+i]=[a+b for a,b in zip(row[start+i],z)]
+              den,Px=body
+              for key,(nodes,rows) in groups.items():
+                  d,p=combine(lag(nodes,aq(lo),aq(hi-lo)),rows);Px=[a*d+b*den for a,b in zip(Px,p)];den*=d
+              # Indices are (Cartesian component, jet x/q/vv).
+              ux=Px[0::3];vq=Px[1::3];v2=Px[2::3];CROSS=[ux[(i+1)%3]*vq[(i+2)%3]-ux[(i+2)%3]*vq[(i+1)%3] for i in range(3)]
+              f=sum((a*b for a,b in zip(CROSS,v2)),arb_poly([]));vf=controls(f)
+              roots=[];stats=[0];walk(vf,lo,hi,roots,stats);wins=[(max(lo,a-Fraction(1,2048)),min(hi,b+Fraction(1,2048))) for a,b in roots]
+              for a,b in zip(wins,wins[1:]):assert a[1]<=b[0]
+              bundle=[controls(den),vf,*map(controls,CROSS)];proof=[];signed_cover(bundle,lo,hi,wins,proof)
+              rates=[min(r[3] for r in proof if r[2]==j) for j in range(len(wins))]
+              sg=[[r[-1] for r in proof if r[2]==j] for j in range(len(wins))];assert all(len(set(val))==1 for val in sg)
+              floor=min(r[3] for r in proof if r[2]<0);out=dict(slab=slab,count=len(roots),degree=f.degree(),den_degree=den.degree(),geom_box=stats[0],
+                  cover=len(proof),root_cells=[[str(a),str(b)] for a,b in roots],windows=[[str(a),str(b)] for a,b in wins],
+                  derivative_floor=rates,derivative_sign=[r[0] for r in sg],elliptic_floor=floor,all_price_or_derivative=proof)
+              path=Path('whole-clock-%d.json'%slab);path.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('FULL_CLOCK_ROOTS',json.dumps({k:v for k,v in out.items() if k!='all_price_or_derivative'},separators=(',',':')),hashlib.sha256(path.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          THREEROOTS
+          python -u triple.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2511-complete-clock-characteristics-${{ matrix.part }}
+          path: ${{ runner.temp }}/whole-clock-${{ matrix.part }}.json
