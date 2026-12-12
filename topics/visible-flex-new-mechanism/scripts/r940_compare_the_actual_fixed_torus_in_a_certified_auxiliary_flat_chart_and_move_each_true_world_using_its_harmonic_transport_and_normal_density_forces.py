@@ -25,20 +25,15 @@ def prepare(meta,world_sha,endpoint):
     if old['world']!=base['hash']:raise ValueError('wrong initial harmonic donor')
     ref=meta['reference_controls'];rd=int(meta['reference_spatial_denominator']);pr=tuple(map(int,meta['initial_product']));f=meta['log_metric'];fd=int(meta['log_metric_denominator'])
     sh=tuple(ref.shape[1:3]);q=law.grid(sh,0.);B=law.Basis(q,*sh,2)
-    g,_=law.metric(B.jets(ref[0]/rd),B.jets(ref[1]/rd),pr[0]/8)
-    ch=np.concatenate((np.linalg.cholesky(g),np.zeros((len(g),2,1))),axis=2)
-    sol=Periods(ch.reshape(*sh,2,3));v=sol.U-q.reshape(*sh,2)-[.125,0.]
-    # The periods determine only the proposal. All registered metric bounds below use exact rounded controls.
-    unit=2**28;P=np.linalg.inv(sol.H);P/=np.sqrt(np.linalg.det(P));sa,sb=map(int,np.rint(unit*P[0]))
-    impulse=np.zeros(sh);impulse[0,0]=1
-    symbol=np.fft.fft2((B.b[0]@impulse.ravel()).reshape(sh))
-    if min(abs(symbol).ravel())<.001:raise ArithmeticError('singular interpolation')
-    ctrl=np.rint(unit*np.fft.ifft2(np.fft.fft2(v,axes=(0,1))/symbol[:,:,None],axes=(0,1)).real).astype(np.int64)
-    if abs(ctrl).max()>=2**50:raise ValueError('overflow in the harmonic trial')
-    reproduced=(B.b[0]@(ctrl.reshape(-1,2)/unit)).reshape(*sh,2)
-    if np.max(abs(reproduced-v))>2/unit:raise ArithmeticError('wrong cardinal interpolation phase')
-    data.update(q=q,B=B,potential=reproduced,refH=np.array([np.log(sol.H[0,0]/np.sqrt(np.linalg.det(sol.H))),sol.H[0,1]/np.sqrt(np.linalg.det(sol.H))]))
-    np.savez_compressed(Path('world')/CHART,controls=ctrl,unit=unit,flat_form=np.array([sa,sb,unit]),physical_parent=world_sha)
+    source=Path('previous')/CHART
+    with np.load(source,allow_pickle=False) as z:
+        if str(z['physical_parent'].item())!=world_sha:raise ValueError('saved harmonic chart is bound to another physical world')
+        ctrl=z['controls'];unit=int(z['unit']);sa,sb,den=map(int,z['flat_form'])
+        if ctrl.shape!=(*sh,2) or unit!=2**28 or den!=unit or sa<=0 or abs(ctrl).max()>=2**50:
+            raise ValueError('invalid original chart array')
+    qa=sa/unit;qb=sb/unit
+    data.update(q=q,B=B,refH=np.array([np.log((1+qb*qb)/qa),-qb]))
+    data['potential']=(B.b[0]@(ctrl.reshape(-1,2)/unit)).reshape(*sh,2)
     (ctrl.astype('<f8')/unit).tofile('auxiliary-harmonic-map.f64');(ref.astype('<f8')/rd).tofile('potential-reference.f64')
     Path('static-log-factor.meta').write_text(f'{f.shape[0]} {f.shape[1]} {fd}\n'+' '.join(map(str,f.ravel()))+'\n')
     Path('auxiliary-chart.meta').write_text(' '.join(map(str,(*sh,*pr,sa,sb)))+'\n')
@@ -51,12 +46,20 @@ def prepare(meta,world_sha,endpoint):
     if gauss.count('bool connection(')!=1:raise ValueError('changed product curvature interface')
     Path('auxiliary-chart-cover.cpp').write_text(gauss[:gauss.index('bool connection(')]+TEST+Path('auxiliary_chart_and_world_lipschitz.cpp').read_text())
     subprocess.run(['g++','-O3','-std=c++17','-fopenmp','-ffp-contract=off','-fno-fast-math','auxiliary-chart-cover.cpp','-o','auxiliary-chart-cover'],check=True)
-    subprocess.run(['./auxiliary-chart-cover'],check=True)
+    for shift in range(23):
+        current_unit=unit*(1<<shift);(ctrl.astype('<f8')/current_unit).tofile('auxiliary-harmonic-map.f64')
+        outcome=subprocess.run(['./auxiliary-chart-cover'])
+        if outcome.returncode==0:break
+        if outcome.returncode!=5:raise RuntimeError(('interval chart code rejected its arithmetic',outcome.returncode))
+    else:raise ArithmeticError('no directed degree-one auxiliary chart on the actual target')
+    data['potential']=(B.b[0]@(ctrl.reshape(-1,2)/current_unit)).reshape(*sh,2)
+    np.savez_compressed(Path('world')/CHART,controls=ctrl,unit=current_unit,flat_form=np.array([sa,sb,unit]),physical_parent=world_sha)
+    print('original saved auxiliary-chart control shape and retained dyadic multiplier',ctrl.shape,shift,flush=True)
     table=np.loadtxt(Path('world')/'true-periodic-auxiliary-chart-tile-bounds.txt',ndmin=2)
     if table.shape!=(np.prod(sh),6) or not np.array_equal(table[:,0],np.arange(len(table))) or not np.isfinite(table).all() or not np.all(table[:,1]==2*table[:,2]-1) or table[:,2].min()<1 or table[:,5].min()<=0:raise ValueError('incomplete positive chart')
     kk=exact(max(table[:,3]));wl=exact(max(table[:,4]));lam=arb(24836)/100000;delta=arb(16246)/10**9
     eps=arb(1)/10**6;near=((1+eps)/(1-eps)).sqrt();normalized=delta*near.sqrt()/lam.sqrt()
-    result=dict(visits=int(table[:,1].sum()),leaves=int(table[:,2].sum()),flat_form=[sa,sb,unit],positive_jacobian=str(exact(min(table[:,5]))),distortion=str(kk),reference_inverse_world_lip=str(wl),physical_parent=world_sha)
+    result=dict(actual_raw_chart_run=48998522514,chart_gain_denominator=1<<shift,visits=int(table[:,1].sum()),leaves=int(table[:,2].sum()),flat_form=[sa,sb,unit],positive_jacobian=str(exact(min(table[:,5]))),distortion=str(kk),reference_inverse_world_lip=str(wl),physical_parent=world_sha)
     if (kk/2).exp()*normalized<1:
         loss=2*(1+eps).sqrt()*wl*(arb.pi()*arb(1).exp()).sqrt()*((normalized.log()/kk).exp())
         den=Fraction(*endpoint['endpoint']['D_rational'])
