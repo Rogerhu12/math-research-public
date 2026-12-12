@@ -12,9 +12,9 @@ jobs:
     timeout-minutes: 290
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 2
       matrix:
-        part: [0,1]
+        level: [0,1]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,117 +34,125 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: twelve-joint-source
-          run-id: 48892791780
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose the true Gaussian curvature sign and position on every material root
+      - name: Measure pure height bands, parabolic crossings and central projection on the frozen physical sphere
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > quick_flat.py <<'FLAT'
-          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
+          cat > elliptic_root.py <<'ROOT'
+          """Track the real R2151 elliptic components and their time-dependent complex roots in fixed material frames."""
           from pathlib import Path
           import json,hashlib,sys
           import numpy as np
-          import whole as H
-          def halve(w,M):
-              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
-              while len(w):
-                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
-                  d=w[1:]+w[:-1]
-                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
-              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
-          def matrices(w,depth):
-              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
-              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
-              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
-              return [m for v,m in ms]
-          def lo(x):return np.nextafter(x,-np.inf)
-          def hi(x):return np.nextafter(x,np.inf)
-          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
-          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
-          def prod(a,b):
-              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
-              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
-          def sq(a):
-              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
-          def dot(a,b):
-              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
-          def cross(a,b):
-              l=[];h=[]
-              for i,j in ((1,2),(2,0),(0,1)):
-                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
-                  l.append(v[0]);h.append(v[1])
-              return np.stack(l,-1),np.stack(h,-1)
-          levels=[0.,1./8192,1./2048,1./512,1./256,1./128,1./64,7./256,.027361,1./32,3./64,1./16]
-          def mulc(a,c):return prod(a,(float(c),float(c)))
-          def single(l,h,side,target):
-              jets=[(l[:,j,:],h[:,j,:]) for j in range(6)]
-              d,e,dd,de,ee=jets[1:];n=cross(d,e);A,B,C=[dot(n,v) for v in (dd,de,ee)]
-              E=dot(d,d);F=dot(d,e);G=dot(e,e);delta=sub(sq(B),prod(A,C))
-              ns=sq(n);ar=add(add((ns[0][:,0],ns[1][:,0]),(ns[0][:,1],ns[1][:,1])),(ns[0][:,2],ns[1][:,2]))
-              area=hi(np.sqrt(np.maximum(ar[1],0.)))
-              non=np.zeros(len(l))
-              for u,v in ((1,0),(0,1),(1,1),(1,-1),(2,1),(2,-1),(1,2),(1,-2)):
-                  hv=add(add(mulc(A,u*u),mulc(B,2*u*v)),mulc(C,v*v))
-                  vv=add(add(mulc(E,u*u),mulc(F,2*u*v)),mulc(G,v*v))
-                  lower=np.maximum(0.,np.maximum(hv[0],-hv[1]));den=hi(area*np.maximum(vv[1],1.e-80))
-                  non=np.maximum(non,lo(lower/den))
-              best=np.full(len(l),-1.)
-              if target:
-                  a=(d[0][:,2],d[1][:,2]);b=(e[0][:,2],e[1][:,2])
-                  good=(delta[0]>0)&(np.maximum(C[0],-C[1])>0.)
-                  for c in levels:
-                      U=add(prod(sub(a,mulc(E,c)),C),mulc(prod(G,A),c))
-                      V=add(prod(sub(b,mulc(F,2*c)),C),mulc(prod(G,B),2*c))
-                      T=sub(prod(U,C),prod(V,B))
-                      top=hi(np.maximum(abs(V[0]),abs(V[1]))*hi(np.sqrt(np.maximum(delta[1],0.))))
-                      yes=good&(T[0]>top)
-                      best[yes]=c
-              return np.column_stack((non,best,delta[0],delta[1]))
-          def run(side):
-              xs,ys,U,V,wt,seam=H.loadbody();r,body=(xs,U) if side==0 else (ys,V)
-              aa=H.angles(12);weights=np.array([i[0] for i in aa]);f,g=[np.vstack([v[1][i] for v in aa]) for i in range(2)]
-              with np.load('correction%d.npz'%side,allow_pickle=False) as z:cor=z['bounds'][:,0].copy()
-              ranges=[.05,.02,.005,.001,.0001,0.];reports=[];worst=1e10;bad=[];nbox=0
-              def check(P,wa,wr,cc,q,j,dep,depth=0):
-                  nonlocal nbox,worst
-                  l=np.zeros((1,6,3));h=l.copy()
-                  l[0,1:]=lo(P.min(axis=(0,1)).reshape(5,3)-8.e-8+cc[0])
-                  h[0,1:]=hi(P.max(axis=(0,1)).reshape(5,3)+8.e-8+cc[1])
-                  v=single(l,h,side,False)[0,0];nbox+=1
-                  if v>1.e-5 or depth>=6:
-                      worst=min(worst,v)
-                      if v<=1.e-5:bad.append([int(j),q,dep,depth,v])
-                      return v
-                  ans=[]
-                  if depth%2==0:
-                      for k,(w,M) in enumerate(halve(wa,np.eye(len(wa)))):
-                          ans.append(check(np.einsum('ij,jrs->irs',M,P,optimize=True),w,wr,cc,q,j,2*dep+k,depth+1))
-                  else:
-                      for k,(w,M) in enumerate(halve(wr,np.eye(len(wr)))):
-                          ans.append(check(np.einsum('ij,qjs->qis',M,P,optimize=True),wa,w,cc,q,j,2*dep+k,depth+1))
-                  return min(ans)
-              for j in range(len(r)-1):
-                  a,wr=H.finite_radial(r,body[0],j,side,V[0],seam);nr=len(wr);A=np.empty((12,51,nr,5,3))
-                  for h in range(3):
-                      for k in range(5):
-                          tab=g if (h==1)^(k in (1,3)) else f
-                          A[:,:,:,k,h]=(a[0,:,k+1,h]@tab.T).reshape(nr,12,51).transpose(1,2,0)
-                  assert np.max(abs(A))<100
-                  z=[]
-                  for q in range(12):z.append(check(A[q].reshape(51,nr,15),weights[q],wr,cor[:,j,q],q,j,1))
-                  reports.append(z)
-                  if j%32==0:print('INITIAL_NONFLAT_PROGRESS',side,j,nbox,worst,len(bad),flush=True)
-              p=Path('initial-nonflat-%d.json'%side);p.write_text(json.dumps(dict(chart=side,native=len(reports)*12,boxes=nbox,worst=worst,exceptions=bad,roots=reports),allow_nan=False))
-              print('INITIAL_NONFLAT',side,len(reports)*12,nbox,worst,len(bad),bad[:5],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          from scipy.ndimage import label
+          import fixed_local as S
+          import three as T
+          import joined as J
+          def tr(a):return np.swapaxes(a,-1,-2)
+          def dot(a,b):return np.sum(a*b,axis=-1)
+          def forms(j):
+              d=j[:,:,1:3];g=d@tr(d);n=np.cross(d[:,:,0],d[:,:,1]);n/=np.linalg.norm(n,axis=-1,keepdims=True)
+              a,b,c=[dot(j[:,:,k],n) for k in (3,4,5)]
+              return g,np.stack((a,b,b,c),axis=-1).reshape(g.shape)
+          def join(a,b):return np.concatenate((a,b[::-1]),axis=0)
+          def cover(a):
+              a=np.concatenate((a,a[:,-2:0:-1],a,a[:,-2:0:-1]),axis=1)
+              return np.concatenate((a[::-1],a[1:]),axis=0)
+          def labels(mask):
+              a,n=label(mask);parent=list(range(n+1))
+              def root(k):
+                  while parent[k]!=k:parent[k]=parent[parent[k]];k=parent[k]
+                  return k
+              for i,j in zip(a[:,0],a[:,-1]):
+                  if i and j:parent[root(i)]=root(j)
+              return np.array([root(i) for i in range(n+1)])[a]
+          def segments(points,t):
+              a=points[:-1];v=np.diff(points,axis=0);ds=np.linalg.norm(v,axis=-1)
+              hits=[];gap=(float('inf'),0,0)
+              def cross(a,b):return a[0]*b[1]-a[1]*b[0]
+              for i in range(len(v)):
+                  for j in range(i+2,len(v)):
+                      delta=a[j]-a[i];d=cross(v[i],v[j])
+                      if abs(d)>1.e-24:
+                          A=cross(delta,v[j])/d;B=cross(delta,v[i])/d
+                          if 1.e-7<A<1.-1.e-7 and 1.e-7<B<1.-1.e-7:hits.append([i,j,float(t[i]+A*(t[i+1]-t[i])),float(t[j]+B*(t[j+1]-t[j]))])
+                      if t[j]-t[i+1]<.025:continue
+                      for x,b,w,ww in ((a[i],a[j],v[j],ds[j]),(a[i+1],a[j],v[j],ds[j]),(a[j],a[i],v[i],ds[i]),(a[j+1],a[i],v[i],ds[i])):
+                          r=np.clip(((x-b)@w)/max(ww*ww,1.e-30),0.,1.);value=float(np.linalg.norm(x-(b+r*w)))
+                          if value<gap[0]:gap=(value,i,j)
+              return hits[:5],list(gap)
+          def run(lev):
+              L,curve,L4,path=T.geometry();nx,ny,nq=[(95,65,75),(155,105,115)][lev]
+              x,y,q=J.coords(nx,ny,nq,.413);x=np.unique(np.r_[0.,x,S.X]);y=np.unique(np.r_[min(.001*S.geom.R,.4*np.min(y)),y,S.geom.R]);q=np.unique(np.r_[0.,q,np.pi/2])
+              G,O,D=J.grid((x,y,q),L,L4);times=np.unique(np.r_[np.linspace(0,1,73),.5*(1-np.cos(np.pi*np.arange(65)/64)),7/512.,5/256.,.0166015625,.0199404296875,.443359375])
+              times=times[np.r_[True,np.diff(times)>1.e-10]];times[0]=0.;times[-1]=1.
+              UU=[];VV=[];E=[];K=[];sign=None;W=None;nr=len(x)+len(y)
+              for t in times:
+                  j=O.baseline(t)+O.real(curve(t));g,b=forms(j);kk=np.linalg.det(b)/np.linalg.det(g)
+                  if W is None:W=np.linalg.inv(np.linalg.cholesky(g))
+                  B=W@b@tr(W);A=B[:,:,0,0];M=B[:,:,0,1];N=B[:,:,1,1]
+                  disc=np.hypot(.5*(A-N),M);mean=.5*(A+N)
+                  if sign is None:sign=np.where(mean>=0.,1.,-1.)
+                  positive=sign*mean-disc
+                  safe=np.where(abs(N)>1.e-7,N,np.where(N>=0.,1.e-7,-1.e-7))
+                  def flat(z):return join(z[:len(x)],z[len(x):]).ravel()
+                  UU.append(flat(M/safe));VV.append(flat(A/safe));E.append(flat(positive));K.append(flat(kk))
+              U=np.array(UU);V=np.array(VV);el=np.min(E,axis=0);K=np.array(K);ids=np.arange(nr*len(q)).reshape(nr,len(q));world=cover(ids)
+              du=np.diff(U,axis=0);dv=np.diff(V,axis=0);z=np.hypot(du,dv);w=np.maximum(z,1.e-15)
+              arg=np.arctan2(V[-1]-V[0],U[-1]-U[0]);best=np.full(len(el),-2.);theta=np.zeros_like(best)
+              for deg in np.r_[0.,np.arange(-165,181,15)]:
+                  a=arg+np.deg2rad(deg);score=np.min((du*np.cos(a)+dv*np.sin(a))/w,axis=0)
+                  better=score>best;best[better]=score[better];theta[better]=a[better]
+              ranges=np.hypot(np.ptp(U,axis=0),np.ptp(V,axis=0));speed=np.min(z/np.diff(times)[:,None],axis=0)
+              phases=[0.,7/512.,5/256.,.0166015625,.0199404296875,.25,.443359375,.5,.75,1.]
+              docs=[];points={};cache={}
+              def point(k):
+                  k=int(k)
+                  if k not in points:
+                      rr,qq=divmod(k,len(q));side=int(rr>=len(x));r=float(y[-1-(rr-len(x))] if side else x[rr])
+                      zs=np.stack((U[:,k],V[:,k]),axis=1);hits,gap=segments(zs,times)
+                      points[k]=dict(chart=side,r=r,scaled_r=float(r/(S.geom.R if side else S.X)),q=float(q[qq]),positive=float(el[k]),direction=float(theta[k]),monotonic=float(best[k]),
+                                     slope=float(np.min((du[:,k]*np.cos(theta[k])+dv[:,k]*np.sin(theta[k]))/np.diff(times))),speed=float(speed[k]),range=float(ranges[k]),chord_crossings=hits,nonlocal_gap=gap)
+                      cache[k]=zs
+                  return points[k]
+              for t in phases:
+                  i=int(np.argmin(abs(times-t)));assert abs(times[i]-t)<1e-13
+                  for threshold in (0.,.015):
+                      lc=labels(K[i][world]>threshold);records=[]
+                      for ix in np.unique(lc):
+                          if not ix:continue
+                          sel=lc==ix;ks=np.unique(world[sel]);pos=ks[el[ks]>.003]
+                          row=dict(label=int(ix),nodes=int(sel.sum()),distinct=int(len(ks)),max_K=float(np.max(K[i,ks])),usable=int(len(pos)))
+                          cr=ks//len(q)>=len(x);row['cap_material_nodes']=int(np.sum(cr))
+                          cap=pos[pos//len(q)>=len(x)];row['cap_all_time_positive_nodes']=int(len(cap))
+                          def choose(pool):
+                              score=best[pool]*np.minimum(1.,np.maximum(.05,np.sqrt(el[pool])))
+                              good=pool[(best[pool]>.005)&(ranges[pool]>1.e-7)]
+                              if len(good):return good[np.argmax(np.minimum(best[good],.8)*np.minimum(el[good],1.)*np.minimum(ranges[good],1.))]
+                              return pool[int(np.argmax(score))]
+                          if len(pos):
+                              b=choose(pos);row['candidates']=[int(b),int(pos[np.argmax(el[pos])])];row['witness']=point(b)
+                          if len(cap):
+                              ids0=cap//len(q)-len(x);ang=cap%len(q);rrr=y[len(y)-1-ids0]/S.geom.R
+                              core=cap[(rrr>.005)&(rrr<.995)&(q[ang]>.01)&(q[ang]<np.pi/2-.01)]
+                              row['cap_witness']=point(choose(core if len(core) else cap))
+                          records.append(row)
+                      docs.append(dict(t=t,level=threshold,components=sorted(records,key=lambda z:-z['nodes'])))
+                      print('ELLIPTIC_REAL',lev,t,threshold,len(records),[(r['nodes'],r['usable'],r.get('witness',{}).get('monotonic'),r.get('witness',{}).get('chart'),r.get('witness',{}).get('scaled_r'),r.get('witness',{}).get('q')) for r in sorted(records,key=lambda z:-z['nodes'])[:20]],flush=True)
+              np.savez_compressed('elliptic-traces-%d.npz'%lev,t=times,**{'p%d'%k:z for k,z in cache.items()})
+              p=Path('elliptic-components-%d.json'%lev);p.write_text(json.dumps(dict(level=lev,times=len(times),results=docs,points=points),allow_nan=False))
+              print('ELLIPTIC_HASH',lev,hashlib.sha256(p.read_bytes()).hexdigest(),hashlib.sha256(Path('elliptic-traces-%d.npz'%lev).read_bytes()).hexdigest())
           if __name__=='__main__':run(int(sys.argv[1]))
-          FLAT
+          ROOT
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u quick_flat.py ${{ matrix.part }}
+          python -u elliptic_root.py ${{ matrix.level }}
       - uses: actions/upload-artifact@v4
         with:
-          name: initial-nonflat-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/initial-nonflat-*.json
+          name: elliptic-components-${{ matrix.level }}
+          path: |
+            ${{ runner.temp }}/data/elliptic-components-*.json
+            ${{ runner.temp }}/data/elliptic-traces-*.npz
