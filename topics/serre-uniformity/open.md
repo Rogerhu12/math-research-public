@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block**](results/R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block.md) 已证明。在稠密理想表所选每组三行上，构造三条独立整三线性式，系数至多 D^{23/100+o(1)}，求值可除列范数（至多损失次幂可忽略因子），且至少一条在任意稠密子列不恒零。临界列指数 1/4 下，若增强模数指数超过 221/600，则这些式的全部求值总秩至多二次量级。
+
+每个三元组至少一条求值非零。总秩可能小于三次量级，须排除对其他三元组的依赖。即使改进理想表阈值，也要相应控制产生共值理想的迹样本。 在仿射依赖情形分析最高次系数，若角度同时成比例则用各类之间的最小理想距离限制对角曲线的消失格。
+
 [**R2119-angular-rank-and-six-independent-products-for-every-selected-triple-of-ideal-rows**](results/R2119-angular-rank-and-six-independent-products-for-every-selected-triple-of-ideal-rows.md) 已证明。在普通类行与任意固定正指数的短本原理想列上，角度表没有稠密有界秩分解。可取任意固定条行和公共稠密列，任意两行的四个多重线性积独立，每三行的八个积至少六个独立，结论在稠密子列上保持。用列理想强制所有斜率关系同时经过零和无穷。
 
 三行内部已达到短整系数关系所需秩。不同三元组的函数可能相关，要证明其总秩超过二次量级。 用理想积格的余体积和类基底的比值分散，在每个三元组构造小于四分之一次幂的整系数，继而研究跨组关系。
