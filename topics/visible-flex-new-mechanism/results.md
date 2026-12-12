@@ -404,3 +404,5 @@
 - R940 [八组 Hu 芯锚的自由环图排除](results/R940-eight-actual-Hu-core-poses-fail-even-with-every-annular-vertex-free.md)。允许所有过渡顶点自由仍有平方能量比至少1.09872241；前后端已改用一整块真共度量弯盘。
 
 - R940 [第五球的有限局部凸弦与变化的初张量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。实际四分之一步同时降低完整谱和三类几何峰。空间盒给全时凸包控制，有限两侧谱换到同一实际初形。
+
+- R940 已证明 [十七姿跨隙](results/R940-quadratic-and-cubic-position-bridges-for-the-seventeen-real-waists.md) 每隙任单条二次位置桥在原g上均超1 ppm。三次实腰全隙<.01177 ppm，余帽的奇偶矩阵联解。

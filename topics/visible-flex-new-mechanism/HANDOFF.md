@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：53415ad67bd56f60a3873f5b7f13aa6f46153214。
+最近已读公开根与本题 README 的提交：a816b48b5afeb45b2b98d5aebec87e6c08d86eea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [全经线硬闭合](results/R940-one-meridian-coefficient-and-both-end-patches-exact-by-an-interior-direction-flow.md) 保.36整带、变号圈和圆极片，H=2.24、极高1.35；全钟同一径向度量。余两项与整管。
 
-[非径向整球实算](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#turning-the-metric-with-longitude-in-the-full-polynomial-fit) Gauss峰.28006、RMS .026684，腰高频误.000334、末标.8977956。接六分量。
+[十七姿跨隙](results/R940-quadratic-and-cubic-position-bridges-for-the-seventeen-real-waists.md) 每隙任单条二次位置桥在原g上均超1 ppm。三次实腰全隙<.01177 ppm，余帽的奇偶矩阵联解。
 
 [九闭球499 ppm](results/R940-nine-whole-thick-disks-at-499-ppm-and-their-exact-common-waist-motion.md) 5652014叶全清，初径<2.98642、管≥.29867、末标>.89683498471。全钟精确带，需接外盘。
 

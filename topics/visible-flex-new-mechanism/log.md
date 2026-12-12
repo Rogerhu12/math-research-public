@@ -403,3 +403,5 @@
 - 2026-12-12 05:33:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
 
 - 2026-12-12 05:35:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
+
+- 2026-12-12 05:45:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十七姿跨隙](results/R940-quadratic-and-cubic-position-bridges-for-the-seventeen-real-waists.md) 每隙任单条二次位置桥在原g上均超1 ppm。三次实腰全隙<.01177 ppm，余帽的奇偶矩阵联解。
