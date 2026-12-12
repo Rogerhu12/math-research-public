@@ -12,9 +12,9 @@ jobs:
     timeout-minutes: 290
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: 3
       matrix:
-        part: [0,1,2]
+        part: [0,1,2,3,4,5,6,7]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,152 +34,170 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          run-id: 48899753979
+          name: twelve-joint-source
+          run-id: 48892791780
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Measure pure height bands, parabolic crossings and central projection on the frozen physical sphere
+      - name: Enclose the true Gaussian curvature sign and position on every material root
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > topology.py <<'TOPOLOGY'
-          """Material topology, complete saddle heights, and perspective graph tests on the unchanged R2151 physical sphere."""
+          cat > signed_gauss.py <<'GAUSS'
+          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
           from pathlib import Path
           import json,hashlib,sys
           import numpy as np
-          from scipy.ndimage import label
-          from scipy.spatial import ConvexHull,Delaunay
-          from itertools import product
-          import fixed_local as S
-          import joined as J
-          import three as T
-          def tr(x):return np.swapaxes(x,-2,-1)
-          def dot(x,y):return np.sum(x*y,axis=-1)
-          def pack(j):
-              d=j[:,:,1:3,:];g=d@tr(d);w=np.linalg.inv(np.linalg.cholesky(g));n=np.cross(d[:,:,0,:],d[:,:,1,:]);n/=np.linalg.norm(n,axis=2,keepdims=True)
-              rr,rq,qq=[dot(n,j[:,:,k,:]) for k in (3,4,5)]
-              b=np.stack((rr,rq,rq,qq),axis=-1).reshape(g.shape);K=np.linalg.det(w@b@tr(w))
-              return j[:,:,0,:],n,K,b
-          def stitch(a,b):return np.concatenate((a,b[-2::-1]),axis=0)
-          def components(k):
-              a=np.concatenate((k,k[:,-2:0:-1],k,k[:,-2:0:-1]),axis=1);a=np.concatenate((a[::-1],a[1:]),axis=0)
-              out=[]
-              for bound in (-.025,0.,.025):
-                  for sg in (-1,1):
-                      mask=sg*(a-bound)>0;L,n=label(mask);parent=list(range(n+1))
-                      def root(i):
-                          while i!=parent[i]:parent[i]=parent[parent[i]];i=parent[i]
-                          return i
-                      for i,j in zip(L[:,0],L[:,-1]):
-                          if i*j:parent[root(i)]=root(j)
-                      cnt=np.bincount(np.array([root(i) for i in range(n+1)])[L].ravel(),minlength=n+1)[1:]
-                      out.append([bound,sg,int(np.sum(cnt>0)),sorted(map(int,cnt[cnt>0]),reverse=True)[:12]])
-              return out
-          def quads(a):
-              return np.stack((a[:-1,:-1],a[1:,:-1],a[:-1,1:],a[1:,1:]),axis=-1)
-          def merger(pairs,l,u):
-              if not len(pairs):return [(l,u)]
-              pairs=pairs[pairs[:,0].argsort()];end=np.maximum.accumulate(pairs[:,1]);start=np.r_[True,pairs[1:,0]>end[:-1]]
-              blocks=np.column_stack((pairs[start,0],end[np.r_[start[1:],True]]));out=[]
-              for d,e in zip(np.r_[l,blocks[:,1]],np.r_[blocks[:,0],u]):
-                  if e-d>5.e-4:out.append((float(d),float(e)))
-              return out
-          def bands(P,K):
-              dirs=[[0,0,1],[1,0,0],[0,1,0],[1,1,0],[1,0,1],[0,1,1],[1,1,1],[1,2,1],[2,1,1],[1,1,2]]
-              for a in np.linspace(.14,1.48,8):
-                  for b in np.linspace(.07,1.50,6):dirs.append([np.sin(a)*np.cos(b),np.sin(a)*np.sin(b),np.cos(a)])
-              signs=np.array(list(product((-1.,1.),repeat=3)));bad=quads(K).max(axis=-1)>=-.015
-              grid=K<-.03;hit=np.zeros_like(K,dtype=bool);summary=[];zband=[]
-              for ei,e in enumerate(dirs):
-                  e=np.array(e,dtype=float);e/=np.linalg.norm(e);pairs=[];mn=1.e8;mx=-mn
-                  projections=[]
-                  for sg in np.unique(signs*e,axis=0):
-                      h=P@sg;projections.append(h);mn=min(mn,float(h.min()));mx=max(mx,float(h.max()))
-                      Q=quads(h);lo=Q.min(-1);hi=Q.max(-1);pad=.15*(hi-lo)+2.e-5
-                      pairs.append(np.stack((lo[bad]-pad[bad],hi[bad]+pad[bad]),axis=1))
-                  gaps=merger(np.concatenate(pairs),mn,mx)
-                  if ei==0:zband=gaps
-                  if not gaps:continue
-                  for l,u in gaps:
-                      for h in projections:hit|=(h>l)&(h<u)&grid
-                  summary.append([e.tolist(),gaps])
-              return dict(z=zband,directions=len(dirs),with_band=len(summary),best=sorted(summary,key=lambda a:-max(b-c for c,b in a[1]))[:5],sampled_saddle_fraction=float(np.sum(hit)/max(1,np.sum(grid))))
-          def hull_test(P,K,mask,eye):
-              z=P[:,:,2];den=np.ones_like(z) if eye is None else np.maximum(z-eye,1.e-8)
-              proj=P[:,:,:2]/den[:,:,None];good=mask&(K>.025);bad=mask&(K<-.025)
-              if np.sum(good)<5 or not np.any(bad):return None
-              base=proj[good];signs=list(product((-1.,1.),repeat=2));xy=np.concatenate([base*s for s in signs])
-              hull=ConvexHull(xy);poly=xy[hull.vertices];neg=proj[bad];best=(-np.inf,None)
-              for i in range(0,len(neg),512):
-                  d=np.min(-(neg[i:i+512]@hull.equations[:,:2].T+hull.equations[:,2]),axis=1)
-                  k=int(np.argmax(d));v=float(d[k])
-                  if v>best[0]:best=(v,i+k)
-              i=best[1];out=dict(hull=int(len(poly)),margin=best[0],sample=neg[i].tolist(),K=float(K[bad][i]),point=P[bad][i].tolist())
-              if best[0]>1.e-8:
-                  dt=Delaunay(poly);k=int(dt.find_simplex(neg[i]))
-                  if k>=0:
-                      bary=dt.transform[k,:2]@(neg[i]-dt.transform[k,2])
-                      ids=hull.vertices[dt.simplices[k]];out['bary']=np.r_[bary,1-sum(bary)].tolist()
-                      out['vertices']=[[*(P[good][j%len(base)]*np.r_[signs[j//len(base)],1.]),float(K[good][j%len(base)])] for j in ids]
-              return out
-          def perspective(P,N,K,zband):
-              z=P[:,:,2];scale=float(z.max()-z.min());nm=N if np.median(N[-1,:,2])>0 else -N
-              lev=[float(z.min()+u*scale) for u in (.02,.12,.25,.40,.55,.70)]
-              lev+=sorted(set(float((l+u)/2) for l,u in zband if (l+u)/2>=z.min()))
-              result=[]
-              for l in lev:
-                  mask=z>=l
-                  if not np.any(mask):continue
-                  base=float(np.min(nm[:,:,2][mask]));eyes=[]
-                  for depth in (.004,.015,.04,.10,.25,.65,1.5,5.):
-                      eye=l-depth*scale;ray=P-np.array([0.,0.,eye]);v=dot(nm,ray)/np.linalg.norm(ray,axis=-1)
-                      eyes.append((float(np.min(v[mask])),float(eye),float(np.max(v[mask]))))
-                  low,eye,up=max(eyes)
-                  result.append(dict(cut=l,orth=base,best=[low,eye,up],K=[float(K[mask].min()),float(K[mask].max())],
-                                ortho_hull=hull_test(P,K,mask,None),central_hull=hull_test(P,K,mask,eye)))
-              return result
-          def parabolic(x,q,j,K,B):
-              p=j[:,:,0,:];d=j[:,:,1:3,:];a=np.gradient(p,x,axis=0,edge_order=2);b=np.gradient(p,q,axis=1,edge_order=2)
-              deriv=np.stack((a,b),axis=2);g=deriv@tr(deriv);T=deriv@tr(d)@np.linalg.inv(d@tr(d))
-              keep=(np.linalg.det(g)>1.e-15);g[~keep]=np.eye(2);w=np.linalg.inv(np.linalg.cholesky(g))
-              km,V=np.linalg.eigh(w@T@B@tr(T)@tr(w))
-              ix=np.argmin(abs(km),axis=-1);vec=np.take_along_axis(V,ix[...,None,None],axis=-1)[...,0]
-              grad=np.stack((np.gradient(K,x,axis=0,edge_order=2),np.gradient(K,q,axis=1,edge_order=2)),axis=-1)
-              grad=(w@grad[...,None])[...,0];norm=np.linalg.norm(grad,axis=-1)
-              use=(abs(K)<.15)&keep;use[[0,1,-2,-1],:]=False
-              crossings=np.zeros_like(use)
-              for h in (0,1):
-                  s=K*np.roll(K,1,axis=h)<=0;crossings|=s|np.roll(s,-1,axis=h)
-              use&=crossings
-              cos=abs(dot(grad,vec))/np.maximum(norm,1.e-14)
-              if not np.any(use):return []
-              k=np.unravel_index(np.argmin(np.where(use,cos,np.inf)),use.shape)
-              return [int(use.sum()),float(np.min(norm[use])),float(np.min(cos[use])),float(np.quantile(cos[use],.05)),[float(x[k[0]]),float(q[k[1]]),float(K[k])]]
-          def run(part):
-              L,curve,L4,path=T.geometry();times=[0.,.0166015625,.0199404296875,.125,.443359375,.75,1.]
-              report=[]
-              for lev,(nx,ny,nq) in enumerate(((115,77,89),(197,133,151))):
-                  x,y,q=J.coords(nx,ny,nq,.439)
-                  x=np.unique(np.r_[0.,x,S.X]);y=np.unique(np.r_[max(1.e-5*S.geom.R,float(np.min(y))*.4),y,S.geom.R]);q=np.unique(np.r_[0.,q,np.pi/2])
-                  G,O,D=J.grid((x,y,q),L,L4)
-                  for i,t in enumerate(times):
-                      if i%3!=part:continue
-                      j=O.baseline(t)+O.real(curve(t));sx=j[:len(x)];sy=j[len(x):]
-                      px,nx0,kx,bx=pack(sx);py,ny0,ky,by=pack(sy)
-                      P=stitch(px,py);K=stitch(kx,ky);N=stitch(nx0,-ny0)
-                      bd=bands(P,K);tt=components(K);end=perspective(P,N,K,bd['z'])
-                      r=dict(lev=lev,t=t,range=[float(K.min()),float(K.max())],regions=tt,bands=bd,ends=end,para=[parabolic(x,q,sx,kx,bx),parabolic(y,q,sy,ky,by)])
-                      report.append(r)
-                      print('CURVE_TOPOLOGY',lev,t,r['range'],tt,bd,r['para'],flush=True)
-                      print('CAP_PERSPECTIVE',lev,t,[[v['cut'],v['orth'],v['best'],v['central_hull']['margin'] if v['central_hull'] else None] for v in end],flush=True)
-              p=Path('actual-topology-%d.json'%part);p.write_text(json.dumps(report,allow_nan=False))
-              print('TOPOLOGY_DIGEST',part,len(report),hashlib.sha256(p.read_bytes()).hexdigest())
+          import whole as H
+          def halve(w,M):
+              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
+              while len(w):
+                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
+                  d=w[1:]+w[:-1]
+                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
+              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
+          def matrices(w,depth):
+              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
+              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
+              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
+              return [m for v,m in ms]
+          def lo(x):return np.nextafter(x,-np.inf)
+          def hi(x):return np.nextafter(x,np.inf)
+          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
+          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
+          def prod(a,b):
+              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
+              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
+          def sq(a):
+              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
+          def dot(a,b):
+              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+          def cross(a,b):
+              l=[];h=[]
+              for i,j in ((1,2),(2,0),(0,1)):
+                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
+                  l.append(v[0]);h.append(v[1])
+              return np.stack(l,-1),np.stack(h,-1)
+          def price(l,h,chart):
+              # Input N x 6 x 3. The five derivative slots are the native regular frame for each chart.
+              jets=[(l[:,i,:],h[:,i,:]) for i in range(6)]
+              n=cross(jets[1],jets[2]);Hess=[dot(n,a) for a in jets[3:]]
+              det=sub(prod(Hess[0],Hess[2]),sq(Hess[1]))
+              al,au=sq(n);ar=add(add((al[:,0],au[:,0]),(al[:,1],au[:,1])),(al[:,2],au[:,2]))
+              # R2159 gives a strict singular value lower bound .22777 (shoulder) or .86250 (disk).
+              lower=.00269 if not chart else .553
+              floor=np.maximum(ar[0],lower);assert np.all(ar[1]>=floor)
+              den=(lo(floor*floor),hi(ar[1]*ar[1]))
+              K=prod(det,(lo(1./den[1]),hi(1./den[0])))
+              return np.column_stack((K[0],K[1],jets[0][0],jets[0][1],n[0],n[1]))
+          def run(shard):
+              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);wa=np.array([a[0] for a in angles]);f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
+              am=[matrices(v,1) for v in wa];tm=[matrices(v,2) for v in wt];out=[];keys=[]
+              for side,(r,body) in enumerate(((x,U),(y,V))):
+                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:cor=v['bounds'].copy()
+                  for j in range(shard,len(r)-1,8):
+                      for t in range(3):
+                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr);rm=matrices(wr,1);A=np.empty((12,26,51,nr,6,3))
+                          for c in range(3):
+                              for k in range(6):
+                                  tab=g if (c==1)^(k in (2,4)) else f
+                                  A[:,:,:,:,k,c]=(a[:,:,k,c]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
+                          assert np.max(abs(A))<100 and np.min(wt[t])*np.min(wa)*min(wr)>1.e-12
+                          for q in range(12):
+                              ar=A[q].reshape(26,51,nr,18)
+                              for ia,M in enumerate(am[q]):
+                                  B=np.einsum('ij,tjrs->tirs',M,ar,optimize=True)
+                                  for ir,R in enumerate(rm):
+                                      C=np.einsum('ij,tqjs->tqis',R,B,optimize=True)
+                                      l=C.min(axis=(1,2));h=C.max(axis=(1,2))
+                                      raw=[]
+                                      for u,P in enumerate(tm[t]):
+                                          raw.append((4*t+u,u,(P@l).min(axis=0),(P@h).max(axis=0)))
+                                      if t==0:raw.append((-1,0,l[0],h[0]))
+                                      if t==2:raw.append((12,3,l[-1],h[-1]))
+                                      ls=[];hs=[]
+                                      for it,u,ll,hh in raw:
+                                          ll=ll.reshape(6,3).copy();hh=hh.reshape(6,3).copy()
+                                          # R2245 common old Cartesian control allowance is 5.2e-8; enlarge for every positive matrix contraction.
+                                          ll-=8.e-8;hh+=8.e-8
+                                          # R2151 all-time all-material Euclidean displacement from R2118.
+                                          ll[0]-=.000670496;hh[0]+=.000670496
+                                          ll[1:]=lo(ll[1:]+cor[0,4*t+u,j,q]);hh[1:]=hi(hh[1:]+cor[1,4*t+u,j,q])
+                                          ls.append(ll);hs.append(hh);keys.append([side,j,ir,q,ia,it])
+                                      out.extend(price(np.array(ls),np.array(hs),side))
+                      if j%24==shard:print('GAUSS_RADIAL',shard,side,j,len(out),flush=True)
+              K=np.array(keys,dtype=np.int16);v=np.array(out);assert len(K)==len(v) and np.isfinite(v).all()
+              stem='signed-gauss-%02d'%shard;np.savez_compressed(stem+'.npz',key=K,val=v)
+              print('GAUSS_WORD',shard,len(K),np.sum(v[:,1]<0.),np.sum(v[:,0]>0.),hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest())
           if __name__=='__main__':run(int(sys.argv[1]))
-          TOPOLOGY
+          GAUSS
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u topology.py ${{ matrix.part }}
+          python -u signed_gauss.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: actual-topology-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/actual-topology-*
+          name: signed-gauss-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/signed-gauss-*.npz
+  summary:
+    runs-on: ubuntu-latest
+    needs: science
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: signed-gauss-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Find complete certified height bands and native material sign annuli
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'REPORT'
+          from pathlib import Path
+          import hashlib,numpy as np,json
+          ps=sorted(Path('.').glob('signed-gauss-*.npz'));assert len(ps)==8
+          keys=[];vs=[]
+          for p in ps:
+              with np.load(p,allow_pickle=False) as d:keys.append(d['key'].copy());vs.append(d['val'].copy())
+          k=np.concatenate(keys);v=np.concatenate(vs);assert len(np.unique(k,axis=0))==len(k)
+          def gaps(rows):
+              lo=rows[:,4];hi=rows[:,7];p=np.r_[np.column_stack((lo,hi)),np.column_stack((-hi,-lo))];p=p[p[:,0].argsort()]
+              h=np.maximum.accumulate(p[:,1]);edges=np.flatnonzero(p[1:,0]>h[:-1]+1.e-7)
+              return [(float(h[i]),float(p[i+1,0])) for i in edges]
+          report=[]
+          for it in [-2,-1,*range(12),12]:
+              pick=(k[:,5]>=0)&(k[:,5]<12) if it==-2 else k[:,5]==it
+              kk=k[pick];a=v[pick];assert len(kk)>0
+              sign=np.where(a[:,1]<0.,-1,np.where(a[:,0]>0.,1,0))
+              bad=a[sign>=0];bands=gaps(bad)
+              for side in (0,1):
+                 sub=kk[:,0]==side; rr=kk[sub];ss=sign[sub];record=[]
+                 for j in np.unique(rr[:,1]):
+                     for u in (0,1):
+                         part=ss[(rr[:,1]==j)&(rr[:,2]==u)]
+                         if np.all(part<0) or np.all(part>0):record.append([int(j),u,int(part[0])])
+                 both=[np.flatnonzero(sub)[int(np.argmin(a[sub,1]))],np.flatnonzero(sub)[int(np.argmax(a[sub,0]))]]
+                 out=dict(time=it,chart=side,count=int(sub.sum()),negative=int(np.sum(ss<0)),positive=int(np.sum(ss>0)),open=int(np.sum(ss==0)),rings=record,bands=bands,witness=[[kk[i].tolist(),a[i].tolist()] for i in both])
+                 report.append(out)
+                 print('SIGNED_GAUSS',it,side,out['count'],out['negative'],out['positive'],out['open'],len(record),bands,'strict=[',a[both[0],1],a[both[1],0],']')
+          p=Path('all-gauss.json');p.write_text(json.dumps(report,allow_nan=False))
+          print('GAUSS_DIGEST',len(k),hashlib.sha256(b''.join(p.read_bytes() for p in ps)).hexdigest(),hashlib.sha256(p.read_bytes()).hexdigest())
+          REPORT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-signed-gauss
+          path: ${{ runner.temp }}/data/all-gauss.json
