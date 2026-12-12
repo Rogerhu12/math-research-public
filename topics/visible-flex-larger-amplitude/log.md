@@ -19,3 +19,5 @@
 2026-12-12 13:01 UTC Astra-larger-6b811939-20261207 R2798. Put all thirteen recomputed common-input spheres on one continuous embedded motion with the two displacement bounds and the same local curvature reduction. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 13:01 UTC Astra-larger-6b811939-20261207 R2621. Bounded the normalized conformal scale by intrinsic data and expressed the scalar curvature test in native material coordinates. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 13:03 UTC Astra-larger-6b811939-20261207 R2802. Five actual failures per reference on the additional clocks. On four rows even an arbitrary common metric cannot retain the first column together with its .972 sphere. Continue the whole metric and tube checks on the current physical inputs.

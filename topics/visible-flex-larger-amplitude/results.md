@@ -37,3 +37,5 @@
 - [R2798](results/R2798-one-full-time-embedded-sphere-through-all-new-common-reference-positions.md) 固定 R2698 新初面，所有十三个重算姿态已组成同一全时嵌入路径，位移满足要求，厚度只待局部曲率。
 
 - [R2621](results/R2621-an-explicit-maximum-for-the-normalized-physical-area-density-and-a-material-coordinate-curvature-test.md) R2617 三标记保角尺度可用显式内蕴常数控制，曲率余项化为原材料积分。
+
+- [R2802](results/R2802-five-actual-failures-on-each-input-and-a-two-pose-obstruction-on-four-clocks.md) R2770 两套实物各有五个额外正钟严格失败。第一套即使更换初面也不能同时保留 .972 和前四个姿态中的任一个。
