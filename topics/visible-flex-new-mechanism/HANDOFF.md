@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6845cf386afc467442a4d08f2d34b16f288bc09f。
+最近已读公开根与本题 README 的提交：4ca75b0e78f79bb5fca4050cdd431140cadf7ae0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [实带增广解](results/R940-an-actual-full-width-augmented-annulus-and-a-pressure-potential-at-fixed-waist-time.md) 半宽.425全钟解G₀+H+pQ且原腰不动，管≥.29869。两区独立，定腰时势导=−∫A_t。待接真帽并允许边值响应。
 
-[十七姿跨隙](results/R940-quadratic-and-cubic-position-bridges-for-the-seventeen-real-waists.md) 每隙任单条二次位置桥在原g上均超1 ppm。三次实腰全隙<.01177 ppm，余帽的奇偶矩阵联解。
+[十六段实三次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-actual-cubic-bridges-on-all-sixteen-gaps) 端点与g不变，独谱峰.017513→.00093744，焦1.1854；独立八隙仅6至9焦过。接全时焦修正。
 
 [十七闭球696 ppm](results/R940-seventeen-whole-thick-spheres-with-one-metric-at-696-ppm.md) 5507816叶全清，D₀<2.98638、管≥.298648、腰标>.89683046990。整时开腰精确，十六隙补盘中。
 
