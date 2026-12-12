@@ -1,4 +1,4 @@
-name: Bound time and angle jointly on 393-clock corrected physical rings
+name: Certify low local radial degrees for every native shoulder and cap cell of the 393-clock movie
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]
+        part: [0,1]
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env:
@@ -42,162 +42,64 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          name: actual-secant-movie-3
-          run-id: 48946298906
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/seed
-      - uses: actions/download-artifact@v4
-        with:
-          name: canonical-393-physical-position-movie
-          run-id: 48971977412
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/upper
-      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+      - name: Bound exact affine Chebyshev restrictions on the native meridian cells
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
-          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
-          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
-          python - <<'RESTORE'
-          import textwrap
-          from pathlib import Path
-          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
-          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
-          RESTORE
-          cat > rings.py <<'RINGS'
-          from pathlib import Path
-          import hashlib,json,os,math
-          import numpy as np
-          from scipy.fft import dct,dst
-          from scipy.interpolate import BarycentricInterpolator
-          from scipy.optimize import brentq
-          import minimax as M
-          
-          def sha(p):
-              return hashlib.sha256(Path(p).read_bytes()).hexdigest()
-          
-          def interp(t,kn,co):
-              j=int(np.clip(np.searchsorted(kn,t,side='right')-1,0,len(kn)-2))
-              alpha=(t-kn[j])/(kn[j+1]-kn[j])
-              return (1-alpha)*co[j]+alpha*co[j+1]
-          
-          def first(surface,x,q,coeff,spa,F0):
-              b=M.Anchored(F0,surface,spa)
-              a=b.coeff[:129].copy()
-              for k in range(129):
-                  for axis in range(3):
-                      if k%2!=int(axis!=2):a[k,:,axis]=0
-                      elif axis==1:a[k,:,axis]=1j*a[k,:,axis].imag
-                      else:a[k,:,axis]=a[k,:,axis].real
-              a[:,0,2]=0;a[:,1,:2]=0
-              k=np.arange(129);A=np.einsum('qk,kic->qic',WAV,a).real
-              Aq=np.einsum('qk,kic->qic',WAV,a*(1j*k[:,None,None])).real
-              y=M.row_grid(surface,x,q)[:,:,:3].copy()
-              f,fx,_=M.cutoff(M.END-x,.35);af=(spa-1)[None,None,:]
-              y[:,:,1]+=af*(y[:,:,1]*f[:,None,None]-y[:,:,0]*fx[:,None,None])
-              y[:,:,2]+=af*y[:,:,2]*f[:,None,None]
-              u,ux,_=M.cutoff(x,.24)
-              y[:,:,1]+=(u[:,None,None]*A[None,:,1]+ux[:,None,None]*(A[None,:,0]+x[:,None,None]*A[None,:,1]))
-              y[:,:,2]+=u[:,None,None]*(Aq[None,:,0]+x[:,None,None]*Aq[None,:,1])
-              for n,m,C in coeff:
-                  B,Bx=BASE[n];h,(H,Hq)=TRIG[m]
-                  for axis in range(3):
-                      w=h==axis
-                      y[:,:,1,axis]+=(Bx@C[w].T)@H[:,w].T
-                      y[:,:,2,axis]+=(B@C[w].T)@Hq[:,w].T
-              return y[:,:,1:3]
-          
-          def frame(ref,N):
-              g=ref@ref.swapaxes(-1,-2)
-              ev,U=np.linalg.eigh(g)
-              full=(U/np.sqrt(ev)[...,None,:])@U.swapaxes(-1,-2)
-              W=np.zeros_like(full)
-              t=np.arange(N+1)*np.pi/N
-              for i,j in ((0,0),(0,1),(1,1)):
-                  if i==j:
-                      d=dct(full[:,:,i,j],axis=1,type=1)/N;d[:,[0,-1]]*=.5
-                      basis=np.cos(np.arange(25)[:,None]*t)
-                  else:
-                      d=dst(full[:,1:-1,i,j],axis=1,type=1)/N
-                      basis=np.sin(np.arange(1,26)[:,None]*t)
-                  cc=np.rint(d[:,:25]*2**35)/2**35
-                  W[:,:,i,j]=W[:,:,j,i]=cc@basis
-              return W
-          
-          def norm(a,b,c):
-              return np.abs((a+c)/2)+np.hypot((a-c)/2,b)
-          
-          def residual(Y,G):
-              dx,dq=Y[:,:,0,:],Y[:,:,1,:]
-              return norm(np.einsum('...i,...i->...',dx,dx)-G[:,:,0,0],
-                          np.einsum('...i,...i->...',dx,dq)-G[:,:,0,1],
-                          np.einsum('...i,...i->...',dq,dq)-G[:,:,1,1])
-          
-          def main():
-              global WAV,BASE,TRIG
-              part=int(os.environ['SECTION'])
-              p=Path('../upper/canonical-physical-393.npz')
-              assert sha(p)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
-              z=np.load(p);seed=Path('seed/secant-movie-3.npz');s=np.load(seed)
-              old=z['old_knots'];fine=z['fine_knots']
-              assert np.array_equal(old,fine[::2]) and len(fine)==393
-              n=[int(s['n']),165,209];m=[int(s['m']),40,47]
-              fields=[s['feedback'].swapaxes(1,2),z['stage1'],z['stage2']]; del z,s
-              N=448;T=40;q=np.arange(N+1)*np.pi/(2*N);WAV=np.exp(1j*q[:,None]*np.arange(129))
-              radius=M.S.geom.R
-              def inv(r):return brentq(lambda a:M.meridian_radius(a)[0]-r,M.S.X,M.END+1e-8)
-              cap=np.array([inv(float(y)) for y in M.S.yk[:-1] if y>1e-7])
-              knots=np.unique(np.r_[M.S.xk,cap,*[M.knots(h) for h in n],0.,.12,.24,M.S.X,M.END-.35,M.END-.12,M.END])
-              x=np.unique(np.r_[knots[:-1],(knots[:-1]+knots[1:])/2,.31810931798111686,M.END-1.e-5])
-              x=x[x<M.END-1.e-7];scale=np.ones(len(x));disk=x>M.S.X
-              scale[disk]=1/M.meridian_radius(x[disk])[0]
-              BASE={n0:M.basis(x,n0)[:2] for n0 in n}
-              TRIG={}
-              for m0 in m:
-                  h,H=M.harmonic(q,m0);TRIG[m0]=(h,H[:2])
-              L,cv,_,_=M.V.geometry();F0=M.FullSurface(L,cv,0.)
-              R=M.row_grid(F0,x,q)[:,:,1:3].copy();R[:,:,1]*=scale[:,None,None]
-              W=frame(R,N);Z=W@R;G=Z@Z.swapaxes(-1,-2)
-              qfactor=1/np.cos((256+100)*np.pi/(4*N))
-              gfactor=1/np.cos((114+100)*np.pi/(4*N))
-              tfactor=1/np.cos(12*np.pi/(2*T))
-              dev=norm(G[:,:,0,0]-1,G[:,:,0,1],G[:,:,1,1]-1).max(axis=1)*gfactor+2e-12
-              assert (dev<.3).all(),dev.max()
-              node=np.arange(7)/6
-              check=(1-np.cos(np.arange(T+1)*np.pi/T))/2
-              B=BarycentricInterpolator(node,np.eye(7))(check)
-              history=[];last=None
-              for i in np.array_split(np.arange(392),18)[part]:
-                  l,h=map(float,fine[i:i+2]);Y=[]
-                  for j,w in enumerate(node):
-                      if j==0 and last is not None:Y.append(last);continue
-                      t=l if j==0 else h if j==6 else (1-w)*l+w*h
-                      if t==0:Y.append(Z);continue
-                      raw=M.FullSurface(L,cv,t);co=[(nn,mm,interp(t,ax,field)) for nn,mm,ax,field in zip(n,m,(old,old,fine),fields)]
-                      F=first(raw,x,q,co,M.affine(L,cv,t),F0);F[:,:,1]*=scale[:,None,None]
-                      Y.append(W@F)
-                  last=Y[-1];start=Y[0];Delta=np.asarray([y-start for y in Y[1:]])
-                  peaks=np.zeros((T+1,len(x)));pose=[0.,0.,0.]
-                  for j,b in enumerate(B):
-                      V=start+np.tensordot(b[1:],Delta,axes=1)
-                      d=residual(V,G)*1e9
-                      ix,iq=np.unravel_index(np.argmax(d),d.shape)
-                      if float(d[ix,iq])>pose[0]:pose=[float(d[ix,iq]),float(x[ix]),float(q[iq])]
-                      peaks[j]=d.max(axis=1)
-                  byring=peaks.max(axis=0)*qfactor*tfactor/(1-dev)
-                  ix=int(np.argmax(byring))
-                  history.append(dict(i=int(i),a=l,b=h,node=pose,continuous_angle_time_diagnostic=float(byring[ix]),x=float(x[ix]),max_frame=float(dev.max())))
-                  print('FULL_PHASE_393_RING',part,int(i),history[-1],flush=True)
-              f=Path('convex-rings-%d.json'%part);d=dict(shard=part,rings=len(x),angular=N,time=T,latitude_gaps=float(np.diff(x).max()),degree=[12,356],factors=[tfactor,qfactor],physical_sha=sha(p),seed=sha(seed),rows=history)
-              f.write_text(json.dumps(d,separators=(',',':'))+'\n');print('RING_RESULT',part,max(a['continuous_angle_time_diagnostic'] for a in history),sha(f))
-          main()
-          RINGS
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u rings.py &
+          cat > localdegrees.py <<'DEG'
+          from pathlib import Path
+          import os,json,hashlib,math
+          import numpy as np
+          from flint import arb,arb_poly,ctx
+          import fixed_local as S
+          ctx.prec=384
+          def ex(x):
+              a,b=float(x).as_integer_ratio()
+              return arb(a)/b
+          def hashf(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          def upper(v):
+              f=float(v.upper());p=math.nextafter(f,math.inf)
+              assert ex(p)>v or (v==0 and p>0)
+              return p
+          def bound(center,width,N):
+              a=arb_poly([center,width]);p=arb_poly([1]);q=a
+              # If |P|<.01 on [-1,1], each Chebyshev coefficient has size <=.02.
+              # In the affine local variable, truncate the Taylor polynomial separately for each T_n.
+              tail=[arb(0) for i in range(39)]
+              for n in range(2,N+1):
+                  p,q=q,2*a*q-p
+                  v=arb(0)
+                  for k in range(n,0,-1):
+                      v+=abs(q[k])
+                      if k-1<len(tail):tail[k-1]+=v
+              return [upper(a/50) for a in tail]
+          def main():
+              disk=int(os.environ['SECTION'])
+              raw=S.yk if disk else S.xk
+              N=119 if disk else 59
+              rows=[]
+              for j,(a,b) in enumerate(zip(raw,raw[1:])):
+                  L,R=ex(a),ex(b);h=R-L
+                  pieces=1
+                  if disk and j:
+                      while 8*h>L*pieces:pieces+=1
+                  for i in range(pieces):
+                      l=L+h*i/pieces;r=L+h*(i+1)/pieces
+                      if disk:c=(l+r)/(2*ex(raw[-1]));d=(r-l)/(2*ex(raw[-1]))
+                      else:c=(l+r)/ex(raw[-1])-1;d=(r-l)/ex(raw[-1])
+                      v=bound(c,d,N);th=[1e-12,1e-14,1e-16,1e-18]
+                      deg=[next((n for n in range(5,len(v)) if v[n]<a),None) for a in th]
+                      assert all(n is not None for n in deg),(j,i,deg,v[-1])
+                      rows.append(dict(j=j,part=i,pieces=pieces,degrees=deg,errors=v[5:],left=float(l.mid()),right=float(r.mid())))
+                  if not j%64:print('NATIVE_TANGENT_TAIL',disk,j,rows[-1]['degrees'],flush=True)
+              mx=[max(v['degrees'][i] for v in rows) for i in range(4)]
+              med=[float(np.median([v['degrees'][i] for v in rows])) for i in range(4)]
+              p=Path('native-low-degree-%d.json'%disk);p.write_text(json.dumps(dict(disk=disk,source_degree=N,thresholds=th,maximum=mx,median=med,rows=rows),separators=(',',':'))+'\n')
+              print('GLOBAL_NATIVE_LOW_RADIAL_TANGENT',disk,len(rows),mx,med,hashf(p))
+          main()
+          DEG
+          python -u localdegrees.py &
           child=$!
           while kill -0 "$child" 2>/dev/null; do
             for j in $(seq 1 250); do
@@ -216,27 +118,7 @@ jobs:
           wait "$child"
       - uses: actions/upload-artifact@v4
         with:
-          name: convex-393-rings-${{ matrix.part }}
+          name: all-native-low-degrees-${{ matrix.part }}
           path: |
-            ${{ runner.temp }}/data/convex-rings-*.json
-            ${{ runner.temp }}/data/rings.py
-  reduce:
-    needs: polar
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: convex-393-rings-*
-          path: results
-      - run: |
-          python - <<'END'
-          import hashlib,json
-          from pathlib import Path
-          fs=sorted(Path('results').rglob('convex-rings-*.json'));assert len(fs)==18
-          rows=sorted((v for f in fs for v in json.loads(f.read_text())['rows']),key=lambda a:a['i']);assert [v['i'] for v in rows]==list(range(392))
-          d=dict(worst=max(rows,key=lambda a:a['continuous_angle_time_diagnostic']),node=max(r['node'][0] for r in rows),sources=[hashlib.sha256(f.read_bytes()).hexdigest() for f in fs],rows=rows);p=Path('whole-393-rings.json');p.write_text(json.dumps(d,separators=(',',':'))+'\n');print('WHOLE_393_TIME_ANGLE',d['worst'],d['node'],hashlib.sha256(p.read_bytes()).hexdigest())
-          END
-      - uses: actions/upload-artifact@v4
-        with:
-          name: whole-393-rings
-          path: whole-393-rings.json
+            ${{ runner.temp }}/data/native-low-degree-*.json
+            ${{ runner.temp }}/data/localdegrees.py
