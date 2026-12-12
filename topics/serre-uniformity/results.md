@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-simultaneous-residual-sturm-at-all-cusps-of-common-local-type**](results/R2119-simultaneous-residual-sturm-at-all-cusps-of-common-local-type.md) 已证明。对同一组指定素数局部表示相同的权二新形式和其余各处升层的线性组合，给出剩余 Sturm 界。每个公用二次导子素数 q 贡献 q+1 个尖点，恰好把 q(q+1) 缩至 q。系数素数可以整除其余水平，包含全部降层特征和非平凡整系数组合。
+
 - [**R2119-three-distinct-poles-force-the-cyclotomic-tower-in-every-minimal-analytic-base**](results/R2119-three-distinct-poles-force-the-cyclotomic-tower-in-every-minimal-analytic-base.md) 已证明。若有至少三个不同真极点，任何使相对射影塔有无限未分歧且 p 全分裂商的最小三维可解解析底均含圆分 Z_p 塔。其 Lie 导出线按圆分特征乘有限特征作用，阿贝尔化另一方向来自在 p 惰性且复共轭为负的循环域。无圆分时只能有至多两个真极点，由 p 进六指数定理限制。
 
 - [**R2119-the-three-quarter-cubic-conductor-window-over-every-actual-cartan-field**](results/R2119-the-three-quarter-cubic-conductor-window-over-every-actual-cartan-field.md) 已证明。对任意实际 Cartan 二次域，若原 j 在三处是立方而在有理数中不是立方，去 3p 的真实三次环类导子 f≤p^{3/4−ε} 强制原点整。故所有此类有理点均满足 f·|disc K|^{3/4}≥p^{3/4−o(1)}。在近线性导子窗内还得到非整点的支撑量限制。
