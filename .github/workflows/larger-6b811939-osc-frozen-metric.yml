@@ -1,4 +1,4 @@
-name: Enclose complete physical polar disks with exact second jets at the R2200 shoulder
+name: Cancel the actual global Newton work and area through controlled whole-sphere physical positions
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -46,8 +46,8 @@ jobs:
           name: minimax-whole-sphere-${{ matrix.section }}
           run-id: 48925013981
           github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/minstate
-      - name: Recover the original strict polar disk and fourth shoulder definitions
+          path: ${{ runner.temp }}/data
+      - name: Reproduce the original stress test and solve constrained physical shapes
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -61,222 +61,131 @@ jobs:
           s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
           Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
           RESTORE
-          cap=45931f2b2ad2fda92aee04bfc60ac44c14eafd2f
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$cap"
-          git -C "$RUNNER_TEMP/readout-repo" show "$cap:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > cap.yml
-          python - <<'CAPSOURCE'
+          rev=1c22772e489e271715a9144deb78b64ef1e21802
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > pressure.yml
+          python - <<'RESTOREPRESS'
+          from pathlib import Path
           import textwrap
+          s=Path('pressure.yml').read_text()
+          for n,t in [('mirror_lengths','MIRRORS'),('area_movie','FULLAREA'),('area_registration','DENSITY'),('newton_pressure','PRESSURE')]:
+              z=s.split("cat > "+n+".py <<'"+t+"'\n",1)[1].split("\n          "+t+"\n",1)[0]
+              Path(n+'.py').write_text(textwrap.dedent(z)+'\n')
+          RESTOREPRESS
+          cat > cancel_work.py <<'CANCELWORK'
+          """Cancel the centered first Newton stress and area with actual world positions while minimizing the full Gram."""
           from pathlib import Path
-          s=Path('cap.yml').read_text().split("cat > cap_physical.py <<'CAPPHYSICAL'\n",1)[1].split('\n          CAPPHYSICAL\n',1)[0]
-          Path('cap_physical.py').write_text(textwrap.dedent(s)+'\n')
-          CAPSOURCE
-          cat > compile_cap.py <<'POLARCERT'
-          """Compile whole polar disks in their original material radius, with an exact shoulder second-jet connection."""
-          import os,math,json,hashlib
-          from pathlib import Path
-          from functools import lru_cache
+          import json,hashlib,os,itertools
           import numpy as np
-          from scipy.optimize import brentq
-          from flint import arb,ctx
-          import cap_physical as A
-          import minimax as F
-          S=A.S;ex=A.ex;ctx.prec=448
-          NQ=768;NR=384;M=128;H=M+1
-          def fl(z):
-              f=float(z.mid())
-              assert abs(z-ex(f)) < arb('3e-16')*abs(z)+arb('1e-34')
-              return f
-          def pn(x,n):
-              p=[arb(1)]
-              if n:p.append(x)
-              for i in range(2,n+1):p.append(2*x*p[-1]-p[-2])
-              return p
-          def mul(a,b):
-              # Independent absolute error for converting 240-bit entries and a binary64 dot with at most 129 terms.
-              y=a@b;e=6e-14*(abs(a)@abs(b))+1e-29
-              return y,e
-          def sumterms(terms):
-              y=sum(a for a,b in terms);e=sum(b+2e-15*abs(a) for a,b in terms)+1e-29
-              return y,e
-          def trigtables():
-              ang=[arb.pi()*j/(2*NQ) for j in range(4*NQ)]
-              cos=np.array([fl(v.cos()) for v in ang]);sin=np.array([fl(v.sin()) for v in ang]);k=np.arange(H);idx=k[:,None]*np.arange(NQ+1)[None]%(4*NQ)
-              return cos[idx],sin[idx]
-          def sp(a):return abs((a[...,0,0]+a[...,1,1])/2)+np.hypot((a[...,0,0]-a[...,1,1])/2,a[...,0,1])
-          def white(J,Q):
-              mid=J[len(J)//2];G=mid@mid.swapaxes(-1,-2);a,b=np.linalg.eigh(G);Y=(b/np.sqrt(a)[:,None,:])@b.swapaxes(-1,-2)
-              c,s=Q;k=np.arange(0,17,2);ans=np.zeros((len(mid),2,2));mass=0.
-              for i,j in [(0,0),(0,1),(1,1)]:
-                  base=c[k].T if i==j else s[k[1:]].T
-                  coef=np.round(np.linalg.lstsq(base,Y[:,i,j],rcond=None)[0]*2**34)/2**34
-                  ans[:,i,j]=ans[:,j,i]=base@coef;mass+=float(np.sum(abs(coef)))**2*(1 if i==j else 2)
-              return ans,np.sqrt(mass)*(1+1e-12)
-          
-          def p5(a,b,span):
-              f,u,v=a[0],span*a[1],span*span*a[2]/2
-              e=b[0]-f-u-v;k=span*b[1]-u-2*v;l=span*span*b[2]/2-v
-              return [f,u,v,10*e-4*k+l,-15*e+7*k-2*l,6*e-3*k+l]
-          def conv(z):
-              out=[]
-              for k in range(len(z)):
-                  out.append(sum((v*math.comb(2*p,p-k)*(1+(k!=0))/(1<<(2*p)) for p,v in enumerate(z) if p>=k),arb(0)))
-              return out
-          def spectral(raw):
-              d=max(len(z)-1 for z in raw.values());R=ex(S.geom.R)
-              out=np.zeros((d+1,3,3,H))
-              for (a,m),z in raw.items():
-                  r=conv(z);dr=conv([v*k/R for k,v in enumerate(z) if k])
-                  if m:assert z[0]==0
-                  ang=conv([v/R for v in z[1:]]) if m else []
-                  for i,coeff in enumerate((r,dr,ang)):
-                      for k,v in enumerate(coeff):out[k,i,a,m]=fl(v)
-              return out
-          def physical(z,kn):
-              m=int(z['m']);n=int(z['n']);co=np.zeros((n,3,H))
-              j=0
-              for a in range(3):
-                  for k in range(int(a!=2),2*m+1,2):co[:,a,k]=z['c'][j];j+=1
-              assert j==len(z['c'])
-              def end_data():
-                  # Clamped cubic B-spline values and its first two derivatives at the interior shoulder knot.
-                  x=ex(S.X);ks=list(map(ex,kn));ii=int(np.searchsorted(kn,S.X,side='right')-1)
-                  live={ii:(arb(1),arb(0),arb(0))}
-                  for deg in range(1,4):
-                      target={}
-                      for i in range(ii-deg,ii+1):
-                          y,dy,ddy=arb(0),arb(0),arb(0)
-                          for idx,h,l,sgn in ((i,i+deg,i,1),(i+1,i+deg+1,i+1,-1)):
-                              if idx not in live or ks[h]<=ks[l]:continue
-                              v,vx,vxx=live[idx];u=(x-ks[l] if sgn==1 else ks[h]-x)/(ks[h]-ks[l]);du=sgn/(ks[h]-ks[l])
-                              y+=u*v;dy+=du*v+u*vx;ddy+=2*du*vx+u*vxx
-                          target[i]=(y,dy,ddy)
-                      live=target
-                  sr,srr=map(ex,S.seam);ret=np.zeros((3,3,H),dtype=object)
-                  for a in range(3):
-                      for k in range(H):
-                          val=[sum((ex(co[i,a,k])*b[d] for i,b in live.items()),arb(0)) for d in range(3)]
-                          dr=val[1]/sr
-                          ret[:,a,k]=[val[0],dr,(val[2]-srr*dr)/sr**2]
-                  return ret
-              R=float(S.geom.R);end=float(z['end'])
-              # Only interior Hermite data are selected by numerical inversion. The exact body is defined by the frozen output.
-              vals=np.r_[F.meridian_radius(kn[(kn>S.X)&(kn<end)])[0],F.meridian_radius(np.array([end-.12,end-.35]))[0]]
-              u=list(np.asarray(S.yk,dtype=float))
-              for r in np.sort(vals):
-                  if 0<r<R and min(abs(r-v) for v in u)>1e-8*R:u.append(float(r))
-              k=np.array(sorted(u));d=np.zeros((len(k),3,3,H));adv=np.zeros((len(k),3));adv[0,0]=1.
-              r=k[1:-1];x=np.array([brentq(lambda s:F.meridian_radius(s)[0]-y,S.X,end,xtol=4e-15) for y in r]);rx,rxx=F.meridian_radius(x)[1:]
-              for h,B in enumerate(F.basis(x,n)):d[1:-1,h]=(B@co.reshape(n,-1)).reshape(-1,3,H)
-              d[1:-1,1]/=rx[:,None,None];d[1:-1,2]=(d[1:-1,2]-d[1:-1,1]*rxx[:,None,None])/rx[:,None,None]**2
-              f,df,ddf=F.cutoff(end-x,.35);df=-df/rx;adv[1:-1]=np.stack((f,df,(ddf-df*rxx)/rx**2),axis=1)
-              return k,d,adv,end_data()
-          def native(t):
-              bounds=[0.,.25,.75,1.];s=min(np.searchsorted(bounds,t,side='right')-1,2);a,b=map(ex,bounds[s:s+2]);u=(ex(t)-a)/(b-a)
-              p=[ex(w)*math.comb(25,j)*u**j*(1-u)**(25-j) for j,w in enumerate(S.wt[s])];w=[v/sum(p) for v in p];wt=[(i,v) for i,v in enumerate(w) if v!=0]
-              @lru_cache(maxsize=3)
-              def face(j):
-                  A=S.V0[s,:,j]
-                  return {(a,m):[sum(v*ex(A[i,l,m,a]) for i,v in wt) for l in range(3)] for a in range(3) for m in range(int(a!=2),26,2)}
-              @lru_cache(maxsize=3)
-              def part(j):
-                  a,b=face(j),face(j+1);h=ex(S.yk[j+1])-ex(S.yk[j]);out=np.zeros((6,3,3,H))
-                  for key,v in a.items():
-                      ax,m=key;poly=p5(v,b[key],h)
-                      if j==0 and m:assert poly[0]==0
-                      for l,p in enumerate(poly):
-                          out[l,0,ax,m]=fl(p)
-                          if l:out[l-1,1,ax,m]=fl(l*p/h)
-                          if j==0 and l and m:out[l-1,2,ax,m]=fl(p/h)
-                  return out
-              return part
-          def local(k,d,adv,right,j):
-              first=(j==0);h=ex(k[j+1])-ex(k[j]);a=d[j];b=right if j==len(k)-2 else d[j+1]
-              out=np.zeros((6,3,3,H));fac=p5(list(map(ex,adv[j])),list(map(ex,adv[j+1])),h)
-              for i in range(3):
-                  for m in range(H):
-                      p=p5(list(map(ex,a[:,i,m])),list(map(ex,b[:,i,m])),h)
-                      if first:assert all(v==0 for v in p[:3])
-                      for l,v in enumerate(p):
-                          out[l,0,i,m]=fl(v)
-                          if l:out[l-1,1,i,m]=fl(l*v/h)
-                          if first and l and m:out[l-1,2,i,m]=fl(v/h)
-              return out,fac
-          def angular(word,err,trig):
-              c,s=trig;k=np.arange(H);errmax=0;out=[]
-              for i in (1,2):
-                  v=[]
-                  for a in range(3):
-                      tab=(s if a==1 else c) if i==1 else (c if a==1 else -s);w=1 if i==1 else k
-                      co=word[:,i,a];e=err[:,i,a];v.append((co*w)@tab)
-                      errmax=max(errmax,float(np.sum((e+6e-14*abs(co))*w,axis=1).max()))
-                  out.append(np.stack(v,axis=-1))
-              return np.stack(out,axis=2),errmax+1e-26
-          def contract(T,C):
-              v,e=mul(T,C.reshape(len(C),-1));return v.reshape(-1,3,3,H),e.reshape(-1,3,3,H)
-          def plus(v,w):
-              return v[0]+w[0],v[1]+w[1]+2e-15*(abs(v[0])+abs(w[0]))+1e-27
-          def model_bounds(i):
-              t=(.015225383132953851,5/256,.5,1.)[i];z=dict(np.load('minstate/minimax-whole-%d-3.npz'%i));assert t==z['time']
-              rr,L,curve=A.setup_body([0.,t]);G=list(map(spectral,rr));deg=max(len(c) for c in G)-1
-              B=[native(tt) for tt in (0.,t)];kn=F.knots(int(z['n']));k,d,adv,end=physical(z,kn)
-              base=Path('cap-polynomial-definition-%d.npz'%i)
-              np.savez_compressed(base,radial=k,correction=d,scalar=adv,aff=z['aff'],seam_rule=np.array('exact cubic second jets from R2200 archived controls'),time=t)
-              # No nearly coincident model knot is added. The two C2 interpolants are split at their actual knots.
-              cuts=[k[0]]
-              for a,b in zip(k,k[1:]):
-                  count=1 if a==0 else max(1,int(math.ceil(math.log(b/a)/math.log(1.08))))
-                  cuts.extend(np.geomspace(a,b,count+1)[1:-1].tolist() if a and count>1 else []);cuts.append(b)
-              trig=trigtables();cr=[(arb.pi()*j/NR).cos() for j in range(NR+1)];R=ex(S.geom.R)
-              rd=2*(max(5,deg)+5);qd=2*M+32;assert NR>rd
-              norm=fl(1/(arb(rd)*arb.pi()/(2*NR)).cos()/(arb(qd)*arb.pi()/(4*NQ)).cos())*(1+2e-14)
-              rows=[];prev=-1;aff=z['aff'][None,:,None]
-              for ind,(l,r) in enumerate(zip(cuts,cuts[1:])):
-                  mid=(l+r)/2;n=np.searchsorted(S.yk,mid,side='right')-1;j=np.searchsorted(k,mid,side='right')-1
-                  if j!=prev:V,v=local(k,d,adv,end,j);prev=j
-                  # First true native disk cell may be subdivided by an independent fitted radial knot.
-                  first=(l==0);rad=[(ex(l)+ex(r)+(ex(r)-ex(l))*c)/2 for c in cr]
-                  h=ex(k[j+1])-ex(k[j]);u=[(s-ex(k[j]))/h for s in rad]
-                  h0=ex(S.yk[n+1])-ex(S.yk[n]);u0=[(s-ex(S.yk[n]))/h0 for s in rad]
-                  D=np.array([[fl(s**p) for p in range(6)] for s in u]);D0=np.array([[fl(s**p) for p in range(6)] for s in u0]);C=np.array([[fl(c) for c in pn(2*s/R-1,deg)] for s in rad]);P=np.array([fl(sum(vv*s**p for p,vv in enumerate(v))) for s in u])[:,None,None]
-                  Pr=np.array([fl(sum(p*v[p]*s**(p-1) for p in range(1,6))/h) for s in u])[:,None,None]
-                  data=[];den=ex(mid);inv=fl(1/den)
-                  for zc,basefn in zip(G,B):
-                      yy,ee=plus(contract(C[:,:len(zc)],zc),contract(D0,basefn(n)))
-                      if not first:yy[:,2]=yy[:,0]*inv;ee[:,2]=(ee[:,0]+2e-15*abs(yy[:,0]))*abs(inv)+1e-26
-                      data.append((yy,ee))
-                  dd,de=contract(D,V)
-                  if not first:dd[:,2]=dd[:,0]*inv;de[:,2]=(de[:,0]+2e-15*abs(dd[:,0]))*abs(inv)+1e-26
-                  yy,ee=data[1];ad=yy*(P*aff)[:,None,:,:];ae=ee*(abs(P*aff))[:,None,:,:]+5e-15*abs(ad)+1e-27
-                  dy=yy[:,0]*(Pr*aff);ad[:,1]+=dy;ae[:,1]+=ee[:,0]*abs(Pr*aff)+5e-15*(abs(ad[:,1])+abs(dy))+1e-27
-                  data.append(plus(plus((yy,ee),(ad,ae)),(dd,de)))
-                  Js=[angular(*w,trig) for w in data];J0,e0=Js[0];W,mass=white(J0,trig)
-                  jm=max(float(abs(y).max()) for y,e in Js);assert jm<10 and mass<80
-                  def metrics(y,e):
-                      Y=W[None]@y;g=Y@Y.swapaxes(-1,-2);er=mass*(2.46*e+3e-14*(1+jm))+1e-26
-                      err=(2*float(np.linalg.norm(Y,axis=(2,3)).max())+er)*er+3e-14*(1+float((Y*Y).sum((2,3)).max()))
-                      return g,err
-                  gg,eg=metrics(J0,e0);kk=(float(sp(gg-np.eye(2)).max())+eg)*norm*(1+1e-12)+1e-15
-                  assert kk<.77,(l,r,kk,mass)
-                  price=[]
-                  for jj,ee in Js[1:]:
-                      g,e=metrics(jj,ee);node=float(sp(g-gg).max());price.append(1e9*((node+e+eg)*norm+1e-15)/(1-kk))
-                  rows.append(dict(radial=[l,r],frame=kk,original=price[0],compiled=price[1]))
-                  if not ind%40:print('CAP_POLY_PART',i,ind,len(cuts)-1,price,flush=True)
-              f=Path('cap-polynomial-gram-%d.json'%i)
-              worst=max(rows,key=lambda x:x['compiled']);doc=dict(t=t,gram_ppb=max(a['compiled'] for a in rows),original_ppb=max(a['original'] for a in rows),
-                  degree=[rd,qd],norm=norm,nodes=[NR,NQ],worst=worst,cells=rows,definition=hashlib.sha256(base.read_bytes()).hexdigest())
-              f.write_text(json.dumps(doc,separators=(',',':'))+'\n');print('TRUE_CAP_COMPILED_GRAM',i,json.dumps({k:v for k,v in doc.items() if k!='cells'}),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':model_bounds(int(os.environ['SECTION']))
-          POLARCERT
-          python -m py_compile compile_cap.py cap_physical.py minimax.py
+          from scipy.optimize import linprog
+          import minimax as M,mirror_lengths as C,area_registration as R,newton_pressure as P
+          Q=np.pi/2
+          def dot(a,b):return np.einsum('...i,...i->...',a,b)
+          def basis(kind):
+              exps=[(1,1,1),(2,1,1),(1,2,1),(1,1,2),(2,2,1),(1,2,2),(2,1,2)]
+              widths=(.18,.35) if kind==0 else (.13,.23,.38,.61)
+              return [(a,w,e) for w in widths for e in exps for a in range(3)]
+          def read(ref,y,fields):
+              mu,H,T,S,trace,sv,b=P.evaluator(ref,y);p,h=trace+sv,trace-sv
+              x=y[:,:,0];u,v=M.gram(y,ref)[4:6];shape=mu.shape;n=x.shape[0]*x.shape[1];axes=np.array([f[0] for f in fields])
+              xx=x.reshape(n,3);u=u.reshape(n,3);v=v.reshape(n,3);wa=[];wb=[];pos=[];cache={}
+              for a,w,e in fields:
+                  key=(w,e)
+                  if key not in cache:
+                      z=xx*xx;f=z/(z+w*w);df=(2*w*w)*xx/(z+w*w)**2
+                      amp=np.prod(f**np.array(e)[None],axis=1);grad=[]
+                      for j in range(3):
+                          power=np.array(e);power[j]-=1
+                          grad.append(e[j]*df[:,j]*np.prod(f**power[None],axis=1))
+                      g=np.column_stack(grad);cache[key]=(amp,dot(g,u),dot(g,v))
+                  amp,du,dv=cache[key];wa.append(amp*u[:,a]+xx[:,a]*du);wb.append(amp*v[:,a]+xx[:,a]*dv);pos.append(amp*xx[:,a])
+              du,dv,pos=np.stack(wa,1),np.stack(wb,1),np.stack(pos,1)
+              J=np.stack((2*u[:,axes]*du,v[:,axes]*du+u[:,axes]*dv,2*v[:,axes]*dv),axis=1)
+              rr=np.stack((p,b,h),axis=-1).reshape(n,3)*1e9
+              return dict(mu=mu,H=H.ravel(),T=T.ravel(),S=S.ravel(),R=rr,J=J,U=du,V=dv,X=pos,axes=axes)
+          def addphysical(z,c):
+              ax=z['axes'];D=[np.column_stack([z[k][:,ax==a]@c[ax==a] for a in range(3)]) for k in ('U','V','X')];du,dv,dx=D
+              plus=z['R']+np.einsum('ijk,k->ij',z['J'],c)+1e-9*np.stack((dot(du,du),dot(du,dv),dot(dv,dv)),axis=1)
+              norm=.5*(abs(plus[:,0]+plus[:,2])+np.hypot(plus[:,0]-plus[:,2],2*plus[:,1]))
+              return plus,norm,np.linalg.norm(dx,axis=1)
+          def integrals(init,shape,fields,law,cs,deriv=True):
+              x,rw,q,qw=law;n=len(fields);area=0.;hmean=0.;rows=np.zeros((len(cs),3),dtype=np.longdouble);J=np.zeros((3,n),dtype=np.longdouble)
+              for j in range(0,len(x),23):
+                  xx=x[j:j+23];ref=M.row_grid(init,xx,q);y=shape.grid(xx,q);z=read(ref,y,fields)
+                  w=(z['mu']*rw[j:j+len(xx),None]*qw[None]).ravel();area+=np.sum(w);hmean+=np.sum(w*z['H'])
+                  for k,c in enumerate(cs):
+                      f,_,_=addphysical(z,c);pp,bb,hh=f.T;tr=(pp+hh)/2;ss=(pp-hh)/2
+                      de=pp+hh+1e-9*(pp*hh-bb*bb);a=de/(1+np.sqrt(1+1e-9*de))
+                      work=z['H']*tr-z['T']*ss-z['S']*bb
+                      rows[k]+=[w@a,w@work,w@tr]
+                  if deriv:
+                      pp,bb,hh=z['R'].T*1e-9;d=np.sqrt((1+pp)*(1+hh)-bb**2);Ha=z['H'];Ta=z['T'];Sa=z['S'];Ju=z['J']
+                      for i,(aa,bb,dd) in enumerate((((1+hh)/(2*d),-bb/d,(1+pp)/(2*d)),((Ha-Ta)/2,-Sa,(Ha+Ta)/2),(.5,0.,.5))):
+                          J[i]+=(w*aa)@Ju[:,0]+(w*bb)@Ju[:,1]+(w*dd)@Ju[:,2]
+              hm=hmean/area;rows[:,1]-=hm*rows[:,2];J[1]-=hm*J[2]
+              return np.asarray(rows[:,:2]/area,float),np.asarray(J[:2]/area,float)
+          def stack(init,shape,fields,x,q):
+              parts=[]
+              for j in range(0,len(x),23):
+                  xx=x[j:j+23];parts.append(read(M.row_grid(init,xx,q),shape.grid(xx,q),fields))
+              return {k:(parts[0][k] if k=='axes' else np.concatenate([u[k] for u in parts],axis=0)) for k in ('R','J','U','V','X','axes')}
+          def exchange(z,eq,target,limits):
+              f,J=z['R'],z['J'];n=J.shape[-1];c=np.linalg.lstsq(eq,target,rcond=1e-13)[0];best=(np.inf,c.copy());rows=[];rhs=[];history=[]
+              e=np.c_[eq,np.zeros(len(eq))];sc=np.linalg.norm(e,axis=1);assert np.min(sc)>1e-8;e=e/sc[:,None];b=target/sc
+              for it in range(25):
+                  pts=f+np.einsum('ijk,k->ij',J,c);u,s,v=pts.T;w=(u+v)/2;d=(u-v)/2;h=np.hypot(d,s);largest=abs(w)+h
+                  price=float(largest.max())
+                  if price<best[0]:best=(price,c.copy())
+                  ix=np.r_[np.argpartition(largest,-90)[-90:],np.linspace(0,len(largest)-1,57,dtype=int)]
+                  sg=np.where(w[ix]>=0,1.,-1.);co=np.divide(d[ix],h[ix],out=np.ones(len(ix)),where=h[ix]>0);si=np.divide(s[ix],h[ix],out=np.zeros(len(ix)),where=h[ix]>0)
+                  test=np.column_stack(((sg+co)/2,si,(sg-co)/2))
+                  rows.extend(np.einsum('ij,ijk->ik',test,J[ix]));rhs.extend(-np.einsum('ij,ij->i',test,f[ix]))
+                  A=np.c_[np.asarray(rows),-np.ones(len(rows))];sol=linprog(np.r_[np.zeros(n),1.],A_ub=A,b_ub=rhs,A_eq=e,b_eq=b,
+                      bounds=[(-limits,limits)]*n+[(0,None)],method='highs',options={'primal_feasibility_tolerance':1e-9,'dual_feasibility_tolerance':1e-9})
+                  if not sol.success:raise RuntimeError(sol.message)
+                  history.append([it,price,float(sol.fun),float(abs(c).max())]);c=sol.x[:-1]
+                  if price<=sol.fun+1e-5:break
+              return best[1],history
+          def main(part):
+              t=(.015225383132953851,5/256,.5,1.)[part];L,g,_,_=M.V.geometry();init=M.FullSurface(L,g,0.);ft=M.FullSurface(L,g,t)
+              out=[];saved={}
+              for kind in (1,2):
+                  shape=R.Shape(init,ft,kind,part,L,g,t)
+                  for lv in (0,1):
+                      fields=basis(lv);zero=np.zeros(len(fields));base,eq=integrals(init,shape,fields,C.rules(3,73),[zero]);sv=np.linalg.svd(eq,compute_uv=False)
+                      x=M.nodes(143,2,.367,.00023);q=np.r_[0.,(np.arange(83)+.443)*Q/83,Q];z=stack(init,shape,fields,x,q)
+                      cc,h=exchange(z,eq,-base[0],150.);del z
+                      # One actual nonlinear two-scalar correction, with its area and Newton work reevaluated on independent nodes.
+                      val,_=integrals(init,shape,fields,C.rules(5,113),[cc],False)
+                      cc+=np.linalg.lstsq(eq,-val[0],rcond=1e-13)[0]
+                      checks,_=integrals(init,shape,fields,C.rules(7,157),[zero,cc],False)
+                      grids=[]
+                      for n,off,jc in ((197,.713,143),(239,.209,169)):
+                          xx=np.unique(np.r_[M.nodes(n,3,off,.000134),.000025,.000072,1.3969001680482642,2.035668422552843])
+                          qq=np.r_[0.,.0002,(np.arange(jc)+1-off)*Q/jc,Q];peak=[0.,0.];pos=[None,None];move=0.
+                          for j in range(0,len(xx),27):
+                              xx0=xx[j:j+27];z=read(M.row_grid(init,xx0,qq),shape.grid(xx0,qq),fields)
+                              for k,c in enumerate((zero,cc)):
+                                  _,pr,mo=addphysical(z,c);idx=pr.argmax();ii,jj=divmod(idx,len(qq));a=float(pr[idx]);move=max(move,float(mo.max())*1e-9)
+                                  if a>peak[k]:peak[k]=a;pos[k]=[float(xx0[ii]),float(qq[jj])]
+                          grids.append(dict(size=[len(xx),len(qq)],gram_ppb=peak,worst=pos,maximum_added_physical_displacement=move))
+                      rec=dict(t=t,base=kind,level=lv,fields=len(fields),columns=fields,initial_quadrature=base.tolist(),eq_singular=sv.tolist(),
+                          independent_area_and_centered_work_ppb=checks.tolist(),solver=h,physical=grids)
+                      out.append(rec);saved['kind%d-level%d'%(kind,lv)]=cc.copy()
+                      f=Path('physical-newton-cancel-%d.json'%part);f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+                      np.savez_compressed('physical-newton-cancel-%d.npz'%part,**saved)
+                      print('AMBIENT_METRIC_STRESS_RETURN',part,kind,lv,json.dumps({k:v for k,v in rec.items() if k not in ('solver','columns')}),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(os.environ['SECTION']))
+          CANCELWORK
+          python -m py_compile cancel_work.py minimax.py newton_pressure.py
           python -m pip install --quiet --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u compile_cap.py
+          python -u cancel_work.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: compiled-actual-cap-${{ matrix.section }}
+          name: real-newton-area-null-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/cap-polynomial-gram-*.json
-            ${{ runner.temp }}/data/cap-polynomial-definition-*.npz
-            ${{ runner.temp }}/data/compile_cap.py
+            ${{ runner.temp }}/data/physical-newton-cancel-*.json
+            ${{ runner.temp }}/data/physical-newton-cancel-*.npz
+            ${{ runner.temp }}/data/cancel_work.py
           retention-days: 30
