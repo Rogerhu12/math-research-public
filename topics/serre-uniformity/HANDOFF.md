@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：16a2054f9d0d9fd544dd1b521dab2fcfe1325ec2。
+最近读过 README 的提交：0e604552b2448032079d2fe879ce1765e3479d64。
 
 ## 近期已证明
+
+- [**R2119-the-entire-adelic-congruence-subgroup-forced-by-the-gcd-of-true-pole-orders**](results/R2119-the-entire-adelic-congruence-subgroup-forced-by-the-gcd-of-true-pole-orders.md) 已证明。若一枚异常素数充分大且 j 非整，令 d 为全部极点阶的最大公约数。原阿贝尔闭包像包含特殊线性群模 2d 的整个主同余核，二处首层还含全部转向差。若 d 奇且每个素幂都达到非裂层，给出整个原有理 adelic 像及精确指数。
 
 - [**R2119-fixed-small-signs-and-the-shared-ternary-quotient**](results/R2119-fixed-small-signs-and-the-shared-ternary-quotient.md) 已证明。存在一枚充分大异常素数时，二挠域不可能是满三挠射影像的 S₄/V₄ 商。若二挠符号仅在小素数分歧，它与任意小非裂素数 t≡3 mod4 的实二次号乘积均不能满足正中心根数的奇偶条件。允许任意分母。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure**](results/R2119-all-large-division-towers-are-independent-of-the-complete-complement-over-the-abelian-closure.md) 已证明。存在绝对 B。任一非 CM 有理曲线只要有一枚超过 B 的非满素数，其所有大于 37 的完整分点塔在阿贝尔闭包上同时独立，并且独立于全部小素数完整分点塔的合成。无整性或共同域假设。关键是两个固定域支撑上的复合层高度矛盾。
 
-- [**R2119-many-central-values-and-a-large-first-coefficient-at-the-actual-ternary-rotation-cusp**](results/R2119-many-central-values-and-a-large-first-coefficient-at-the-actual-ternary-rotation-cusp.md) 已证明。在 3 处取经 S₄/V₄ 的标准表示，任意多正则主系乘积为奇时至少有 ≫√M/log²M 个不同中心非零系统。实际三次商的两个方向恰有一个在尖点首频存活，能同时选择指定奇偶的局部型使重叠平方至少 M^{−1−o(1)}。
-
 ## 当前缺口和工作文件
 
-小素层之间还要排除二次配对、同一反射号下的多重三次旋转关系和野层商。即使完全独立仍有单个大素数的全局问题。
+此同余界只切去非整分支的额外有限像限制，仍需排除 d 只有一个大素因子、深度一的最小情形，以及完全无极点的整 j。
 
-从真极点提取所有塔中相互独立的同余子群，并处理小素层的共同商。
+将小素层的独立性推进到共同导群商，再用实际分歧号处理单一大素数。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
