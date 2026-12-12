@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2485（Alternating integral transverse complexes and full angular tangents after any even number of inert changes）**。任意偶数个惯性辅助处同时改横截条件，在逐处范数商上得到整交替矩阵。额外正则分裂角轴在整个剩余横截群上张满全部交替切矩阵，允许任高深度，故通用 Pfaffian 初项非零。[完整证明](results/R2485-alternating-integral-transverse-complexes-and-full-angular-tangents-after-any-even-number-of-inert-changes.md)。
+
 - **R2484（Two auxiliary primes test every finite Selmer depth of both original curves without killing any rational points）**。同一对除点全分裂辅助素数可在第一层扩域以整个固定二次点群检验两条高斯曲线全部有限层 Selmer 像，无需消灭旧点。所有深度共用误报界 $2p^{-2}$，不指定嵌入为 $4p^{-2}$。有限深度期望上确界与真成功数误差可求和。[完整证明](results/R2484-two-auxiliary-primes-test-every-finite-selmer-depth-of-both-original-curves-without-killing-any-rational-points.md)。
 
 - **R2483（The original ordinary degree as one upper ramification jump of the unprojected point orbit）**。未投影真点及全部平移的二级分点域，各 tame 指数的惯性分歧跳跃互异。整个域在上编号 $r-1$ 的分级商有阶 $r$ 恰当 $\lambda_r=2$，失败时商为零，无须先投角。[完整证明](results/R2483-the-original-ordinary-degree-as-one-upper-ramification-jump-of-the-unprojected-point-orbit.md)。
