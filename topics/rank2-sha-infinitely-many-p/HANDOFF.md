@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3d70b5c79d856696398f282d930ca04b8e9cdb40
+最近读过的提交：8a8dc9e7748fcbbba8528b9a08fdba0b97fee4d3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2358、R2359、R2363 在密度一处将原 Selmer 群嵌进有限 Sha，须在�
 
 ## 新增数学结论
 
-### R2370：Small Weil fibers for every usual class and the minimum degree needed to put several of their points in a solvable extension
-
-每个有限通常 Selmer 类有真实小高度 Weil 纤维，点域消去对侧分量。经单位根幂移动可在 $K^{ab}$ 上实现含独立 $\prod A_{n_i}$ 的分解域。使每纤维有点落入最大可解扩张的底域度至少 $\prod n_i$，在标量底上取等。[完整证明](results/R2370-small-weil-fibers-for-every-usual-class-and-the-minimum-degree-needed-to-put-several-of-their-points-in-a-solvable-extension.md)。
-
 ### R2371：Free primary Tate–Shafarevich modules and simultaneous corestriction of the original Selmer group in a selected ring class tower
 
 以截断指数和齐次 $H^2$ 障碍选取真无限初等塔。范数核的整个主群及原曲线通常 $\operatorname{Sel}_r$ 分别为底层模张量正则群环，控制所有子域核限制和 $\pi$ 初等因子。反射域 $F^+$ 上两维数为 $\kappa[F^+:\mathbf Q]$ 和 $s_r[F^+:\mathbf Q]$。[完整证明](results/R2371-free-primary-tate-shafarevich-modules-and-simultaneous-corestriction-of-the-original-selmer-group-in-a-selected-ring-class-tower.md)。
+
+### R2372：The minimum-discriminant affine CM field tree has exactly $p$ to the usual corank infinitely prolongable children
+
+固定单侧线性商的满仿射域有精确判别式下界。所有取等者组成域树，旧点父节点的无穷续枝数为 $p^s$，$s$ 为原通常余秩。某一有限深度可续子枝数低于 $p^2$ 即证明主部有限。[完整证明](results/R2372-the-minimum-discriminant-affine-cm-field-tree-has-exactly-p-to-the-usual-corank-infinitely-prolongable-children.md)。
