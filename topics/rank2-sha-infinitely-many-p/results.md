@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2270（Both usual primary groups in the reflection field of an exact cyclic splitting）**。任意指定周期的循环主化域，在每一反射层算出两条曲线的整个通常主部。负扭恰为 $(\mathbf Z/p^m)^{d-2}$，正号有限约化部分由原交替格沿给定类扩大后将各对指数加 $m$ 得到。两群的 $p^m$ 层完全相同。[完整证明](results/R2270-both-usual-primary-groups-in-the-reflection-field-of-an-exact-cyclic-splitting.md)。
+
 - **R2269（A determinant formula for the full reduced primary and its minimal growth over abelian fields）**。在任意全谱驯交换域，以增广理想、同一实际点的 Pfaffian 理想及原有限约化限制核像算出整个通常约化主部长度。循环最小长度逐层显式，双循环最小斜率为 $\delta(\delta+3)$，$\delta$ 是原余秩。[完整证明](results/R2269-a-determinant-formula-for-the-full-reduced-primary-and-its-minimal-growth-over-abelian-fields.md)。
 
 - **R2268（The exact minimum number of split primes in the joint norm conic）**。严格维数三、交替秩二时，联合范数解最少有效完全分裂素位数由同一二次式确定。零式为零，分裂二次式为一，其余为二。有效位为零尚不足以成为全局单位范数。[完整证明](results/R2268-the-exact-minimum-number-of-split-primes-in-the-joint-norm-conic.md)。
