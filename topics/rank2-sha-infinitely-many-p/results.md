@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2662（An elementary cubic extension with unchanged points and a countably divisible whole three-primary Tate–Shafarevich group）**。固定秩二 Fermat 曲线在 $K=\mathbf Q(\omega)$ 的一个初等阿贝尔三次塔中点群不增，各有限层全三主有限、限制单射且进入下一层三倍子群，极限整个通常 $\Sha[3^\infty]$ 精确为 $(\mathbf Q_3/\mathbf Z_3)^{(\aleph_0)}$，实根子塔原曲线与三同源伙伴亦然。每个 $\ell\ne3$ 的最大可除部仅从基域拉回，保留每层 $6\cdot3^t-1$ 个非恒等研究平移的全 $\operatorname{Sel}_{p^\infty}$ 消失。三枚定向符号修正素数容纳任意真检测素数，使下层 $\operatorname{Sel}_3$ 局部化单射、上层范数零。[完整证明](results/R2662-an-elementary-cubic-extension-with-unchanged-points-and-a-countably-divisible-whole-three-primary-tate-shafarevich-group.md)。
+
 - **R2661（Packing short Eisenstein rotations and a lossless quarter-power bound for the first wild layer）**。对模 $p^2$ 任一 Teich 陪集，原始 Eisenstein 角在自然截断的倒高度和一致 $\ll p^{1/4}$，去掉全部次幂损失。若 $m$ 是高至 $p^{1/40}$ 的短真驯角数，还节省 $m^{-1/4+\epsilon}+(\log p)^{-A}$。因此第一野层非零时原 $\lambda_p\le5(p-1)/8+O(p/\log p)$，外素原根判别阈值降为 $C p^{5/4}$，有任意固定非平凡短驯角时再省对数幂。[完整证明](results/R2661-packing-short-eisenstein-rotations-and-a-lossless-quarter-power-bound-for-the-first-wild-layer.md)。
 
 - **R2660（The integral Pfaffian of the two-source point quotient on arbitrary simultaneously regular ring class groups）**。$A,B,C$ 在全部新增分裂处同时正则的有限环类 $p$ 群商上，真实共同靶点格内整双源商生成原 $A$ 的无平方 Pfaffian 理想。用迹因子平方的四分解粘去导子分支，另加深正则轴及 Weierstrass 开平方。最优角轴首阶精确为原剩余维数的一半。[完整证明](results/R2660-the-integral-pfaffian-of-the-two-source-point-quotient-on-arbitrary-simultaneously-regular-ring-class-groups.md)。
