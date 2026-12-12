@@ -114,7 +114,7 @@ def main():
         if pri['peak']>=m['peak']-1.e-8:continue
         cap1=cap if np.array_equal(Y[0],K[0]) else cert.diameter(Y[0]);ep=law.endpoints(Y,raw,cap1);rec['endpoint']=ep;save()
         if not ep['valid']:continue
-        radius=float(cap1)/10;geo=np.zeros(3);bad=False
+        radius=float(cap1)/10;geo=np.zeros(4);bad=False
         for j in pick:
             A=bg.jets(Y[j]/den);foc=old.focus(A,radius)[0].max();g=old.src.pair.geometry(*old.src.pair.surface(A),radius)
             geo=np.maximum(geo,[foc,*g])
@@ -126,8 +126,9 @@ def main():
         if time.time()>stop-12*60:break
         rec=D['proposals'][z];Y=move(plans[rec['plan']],rec['gain']);geom={}
         def update():rec['tube']=geom;save()
-        cover.prove(Y,rec['endpoint'],list(dict.fromkeys(min(len(Y)-2,int(a[0])) for a in rec['independent']['arg'])),stop,geom,update)
-        if len(geom.get('certified_slabs',[]))!=len(K)-1 or geom.get('remaining_box_counts')!=[0,0]:continue
+        from independent_complete_contact_ledger import full_cover
+        ordered=[min(len(Y)-2,int(a[0])) for a in rec['independent']['arg']]
+        if not full_cover(cover,Y,rec['endpoint'],ordered,stop,geom,update,'compact-physical-proposal-'+str(z)):continue
         np.savez_compressed(o/PAR,controls=Y,clock=clock,denominator=den,original_reference=K[[0,-1]],weight_eighths=d['weight_eighths'],
                       scalar_numerator=d['scalar_numerator'],scalar_denominator=d['scalar_denominator'],proposal=z,parent=RUN)
         D['chosen']=z;print('accepted full-tube compact physical peak correction',m['peak'],rec['independent'],rec['endpoint'],flush=True);break

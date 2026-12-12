@@ -171,8 +171,8 @@ def main():
         rec=proposals[i];Y=changed(K,V,rec['bank'],rec['amplitude']);ep=rec['endpoint'];geom={}
         def progress():rec['cover']=geom;save()
         order=[a[0] for a in rec['actual']['arg'] if a[0]<len(Y)-1]
-        cover.prove(Y,ep,list(dict.fromkeys(order)),stop,geom,progress)
-        if len(geom.get('certified_slabs',[]))!=len(Y)-1 or geom.get('remaining_box_counts')!=[0,0]:continue
+        from independent_complete_contact_ledger import full_cover
+        if not full_cover(cover,Y,ep,order,stop,geom,progress,'physical-proposal-'+str(i)):continue
         np.savez_compressed(o/PAR,controls=Y,clock=clock,spatial_denominator=DEN,clock_denominator=parent.TD,
             reference_controls=K[[0,-1]],reference_weight_eighths=w8,reference_scalar_numerator=c20,reference_scalar_denominator=1<<20,
             parent=RUN,artifact_sha256=HASH,bank=rec['bank'],amplitude=rec['amplitude'])
