@@ -10,9 +10,9 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 315
+    timeout-minutes: 350
     env:
-      OPENBLAS_NUM_THREADS: '3'
+      OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -37,13 +37,13 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596520430/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596058097/zip" > parent.zip; then break; fi
           done
-          echo '517f54a40b92b63793b8052d5e5223855a209eefbce64bf132b828c3968bd987  parent.zip' | sha256sum -c -
+          echo '52d875e55159e57754b44209473f0cb531fb7cd2c1c5eed870810efddb5db140  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'accelerated-1.npz' > 'annulus/accelerated-1.npz'
-          echo 'd034b81b0b627541c08c1d15139870517d8e43eab5323d1098b95c0f9f0e972f  annulus/accelerated-1.npz' | sha256sum -c -
-      - name: Cover the whole physical time series against the frozen central disk
+          unzip -p parent.zip 'scalar-2.npz' > 'annulus/scalar-2.npz'
+          echo 'baa4555fa6e24998180dba4da2205914e42b9d21b63a6f65324149aac4fbe90f  annulus/scalar-2.npz' | sha256sum -c -
+      - name: Eliminate the physical equatorial moments in the Codazzi inversion
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
