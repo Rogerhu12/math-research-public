@@ -10,7 +10,7 @@ import registered_world_tangents as tangent
 import attained_both_positive_material_layers as chart
 import combined_positive_material_clock as combined
 from stable_quintic_world_linearisations import LinearizedChords
-from bound_actual_positive_clock_and_physical_world import CHART_RUN,CHART_SHA,CHART_DATA,CHART_MEM
+from bound_actual_positive_clock_and_physical_world import CHART_RUN,CHART_SHA,CHART_DATA,CHART_MEM,CHART_TYPE
 
 OUT='physical_knot_path_with_a_registered_tensor_on_the_second_torus.json'
 NET='retained_registered_physical_torus_from_the_knot_graph.npz'
@@ -124,14 +124,23 @@ def end_record(first,last,den,ep,guards,clock):
 def main():
     p=Path('previous');out=Path('world');out.mkdir(exist_ok=True);core.ctx.prec=180
     K,tk,den,ep,_,_,record=physical.restore(p)
-    incoming=json.loads((p/CHART_DATA).read_text());nodes=np.asarray(incoming['nodes']);guards=incoming['guards']
+    incoming=json.loads((p/CHART_DATA).read_text());patches=[]
+    if CHART_TYPE=='patches':
+        if not incoming['finished'] or incoming['physical']!=chart.ID or incoming['reference']!=record['reference']:
+            raise ValueError('wrong source for the registered disks')
+        patches=incoming['patches']
+        if not patches:raise ValueError('a genuine retained material disk is required')
+        incoming=json.loads((p/'released_terminal_material_labels_on_the_certified_two_end_physical_torus.json').read_text())
+    elif CHART_TYPE!='free':raise ValueError('endpoint-free material chart expected')
+    nodes=np.asarray(incoming['nodes']);guards=incoming['guards']
+    if any(not combined.valid(a,guards) for a in patches):raise ValueError('invalid disk map or changed protected terminal feet')
     with np.load(p/CHART_MEM,allow_pickle=False) as z:
         pieces=list(z['layers'].copy())
         if int(z['world_source'] if 'world_source' in z else z['source'])!=chart.ID or int(z['denominator'])!=chart.DEN or not np.array_equal(z['nodes'],nodes):
             raise ValueError('incompatible material registration')
     if not pieces or len(pieces)!=incoming['retained_layers'] or any(np.any(c[0]) or min(chart.diagonal_bound(c))<=0 for c in pieces):
         raise ValueError('the actual starting chart must be positive and fix the initial registration')
-    clock=combined.Clock(pieces,[]);fields=[];units=[]
+    clock=combined.Clock(pieces,patches);fields=[];units=[]
     for i in range(2):
         with np.load(p/('all_coupled_knot_direction_%d.npz'%i),allow_pickle=False) as z:
             if int(z['source'])!=48916112820 or z['field'].shape!=K.shape or not np.array_equal(z['times'],tk):
@@ -175,7 +184,7 @@ def main():
             if path is not None and max(path)>0 and tuple(path) not in signatures:
                 paths.append(dict(path=path,threshold=w,lower_weight=weight));signatures.add(tuple(path))
     D=dict(physical=physical.RUN,physical_zip=physical.HASH,initial_tensor='pullback of this actual first shape',
-           material=CHART_RUN,material_zip=CHART_SHA,states=states.tolist(),endpoint_states=ends,proposals=paths,
+           material=CHART_RUN,material_zip=CHART_SHA,positive_shear_layers=len(pieces),compact_disks=len(patches),states=states.tolist(),endpoint_states=ends,proposals=paths,
            mesh=dict(slabs=len(tk)-1,metric=len(mat),geometry=len(geo)),choice=None,completed=False)
     save=lambda:(out/OUT).write_text(json.dumps(D));save()
     if not paths:
