@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2262（The entire saturated Kummer lattice on close cyclic directions and unequal orders）**。从一组循环方向逐层分开的数目读其饱和迹零点格中全部原可除 Selmer 标记。约化部分为零时第 $i$ 条的长度恰为 $B-c_i$，$c_i+1$ 是首次能区别 $i$ 条方向的层数。两条不同阶的可除类可用同一轨道同时达到阶数乘积的次数下界。[完整证明](results/R2262-the-entire-saturated-kummer-lattice-on-close-cyclic-directions-and-unequal-orders.md)。
+
 - **R2261（The field of one original mark and the height on the high-conductor characters detected by its binary derivatives）**。单点代表的稳定子受一阶催化矩阵控制，避开有理正规曲线即迫使域次至少 $p^{2b-O_p(1)}$。各阶混合收缩强制真实高层角色同时检测指定惯性，并在这些角色上承载导子高度下界。[完整证明](results/R2261-the-field-of-one-original-mark-and-the-height-on-the-high-conductor-characters-detected-by-its-binary-derivatives.md)。
 
 - **R2260（One plane conic counts cubic class fields and simultaneous elliptic-unit norm failures）**。以三阶提升识别新三次普通类。在严格维数三的临界情形，一条射影二次曲线同时控制所有轴。非零 $\Sha[p]$ 迫使每条线都有新三次类，或同一椭圆单位在至少 $p^2-p$ 个域都不是单位范数。[完整证明](results/R2260-one-plane-conic-counts-cubic-class-fields-and-simultaneous-elliptic-unit-norm-failures.md)。
