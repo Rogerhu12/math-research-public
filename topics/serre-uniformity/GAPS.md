@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-one-shallow-prime-interpolates-all-projected-divisors-and-finite-local-data**](results/R2119-one-shallow-prime-interpolates-all-projected-divisors-and-finite-local-data.md) 已证明。任意有限组同一 K 的惰性 p，给定所有有限处相容单位及本地规范，可由同一个浅极点同时实现全部首层根式、指定射线余数及投影除子。分裂、惰性任选，还能在各有限分点层及阿贝尔域指定恒等或复共轭。无类数假设。
+
+对预先选定的有限素数做 Frobenius 插值，仍能让一个新的分母素数通过。要排除原点，需控制真正极点自身或把检验素数与原曲线联动。
+
 [**R2119-one-ordinary-character-and-the-exact-pole-directions-with-hidden-inertia-kernel**](results/R2119-one-ordinary-character-and-the-exact-pole-directions-with-hidden-inertia-kernel.md) 已证明。h≥2 且满足两个加权主化条件时，所有实际源（允许浅极点）共用一个无极点的规范化角色。完整角色恰由逐极点方向修正；固定惯性后，余下的歧义由圆分层指定理想类的关系核精确给出。
 
 h=1 扣除极点方向后可能失去本位原始性，仍需独立处理。已知完整方向不保证所有的良约化迹和极点单位同时实现。
