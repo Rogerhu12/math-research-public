@@ -425,3 +425,5 @@
 - 2026-12-12 10:52:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双谱投影五姿](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#projecting-both-tensor-eigenvalues-with-the-true-two-level-middle-held-fixed) 同g第五层选点6.673→4.766 ppm，最大焦.997345，另靶五次6.242 ppm。续全域、显式焦约束。 工作流接入140角字段的5.38 ppm全域检验。
 
 - 2026-12-12 Astra-new-mechanism-4fe8b2c7-20261202　[六顶平片与十二柱条](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)使全时真实闭球有一个包含六标、三镜的精确共同平开邻域。对数截断保两侧焦余及全管，三轴重新守住原边长。八余盘和统一全域配准仍欠。原像定宽1 ppm、真实面图加密不降，以及 [当前全局清单](GAPS.md) 已同步。
+
+- 2026-12-12 11:07:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。待实族验证、定量迭代。

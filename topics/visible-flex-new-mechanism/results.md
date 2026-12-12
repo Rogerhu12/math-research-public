@@ -375,3 +375,5 @@
 
 - [六顶平片、十二柱带和精确的共同度量](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)。在实际三镜闭球中任意小地改动位置和一喷，保全部严格几何界及原弧长；包含六顶点和十二边的开集全时精确等距。尚余八面。
 - [半展 Hu 近柱的连续 Codazzi 唯一域与焦障碍](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md)。在第一负坡只知实物为 C²，物质坐标换元后两守恒有空间 Lipschitz 特征；实际侧移 <.33355，小于纵宽 .4，精确同 g 强制焦比 >1.1379，任远面摆位皆不能消除。
+
+- R940 已证明 [零面积峰不能驻留](results/R940-thin-active-sets-cannot-arrest-the-entire-closed-motion-at-a-fixed-metric.md) 固定整g，任最大时两号峰材料集均零面积即有整时真降。两主方向应力在交集无力转移，含非可数曲线情形。待实族验证、定量迭代。
