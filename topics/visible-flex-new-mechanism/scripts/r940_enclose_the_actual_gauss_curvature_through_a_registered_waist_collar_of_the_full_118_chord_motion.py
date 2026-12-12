@@ -397,7 +397,14 @@ def integral_rows(jets,model,gradient=True):
     vals=np.array([np.sum(measure),.5*np.sum(twoH*measure)])
     cf=np.sqrt(np.maximum(0,(twoH/2)**2-K))
     world=np.sqrt(dot(x,x))
-    geom=[float(np.max(abs(twoH/2)+cf)),float(np.max(world)),float(np.min(v[:,:,2]))]
+    support=dot(x[:,:,:2],normal[:,:,:2])-.298721*dot(normal[:,:,:2],normal[:,:,:2])
+    geom=[float(np.max(abs(twoH/2)+cf)),float(np.max(world)),float(np.min(v[:,:,2])),float(np.min(support))]
+    if 'reference_tensor' in model:
+        aa,ab,bb=model['reference_tensor']
+        det=aa*bb-ab*ab;tr=(bb*g+aa*j-2*ab*h)/det
+        delta=tr*tr-4*area**2/det
+        disc=np.sqrt(np.maximum(delta,0))
+        geom.extend([float(np.min((tr-disc)/2)),float(np.max((tr+disc)/2))])
     if not gradient:return vals,None,geom
     F=dot(model['donors'][:,0],normal[None,:,:,:])
     return vals,np.stack([np.sum(F*z[None,:,:],axis=(1,2)) for z in (measure*twoH,measure*K)]),geom
@@ -412,6 +419,12 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
     for iq,(ng,na) in enumerate(cfg0['moment_quadratures']):
         model=sampled_area_model(cfg,V,K,n,scale,shared,cfg0,ng,na)
         T=np.einsum('ij,jab->iab',Q,model['waists'])
+        mu=float(cfg['fraction']);m=(len(V)-1)//2
+        w=np.full(len(V),mu/(2*m));w[[0,-1]]*=.5;w[m]+=1-mu
+        dv=model['data'][:,1];da=model['data'][:,2]
+        model['reference_tensor']=[np.tensordot(w,np.sum(U*W,axis=-1),axes=(0,0))
+                                   for U,W in ((dv,dv),(dv,da),(da,da))]
+        del dv,da
         # Keep the physical nodal tables once; process a continuous chord at a time.
         P=(Q@model['data'].reshape(len(V),-1)).reshape((len(Q),)+model['data'].shape[1:])
         del model['data']
@@ -441,8 +454,11 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
                             v=c+f*dc
                             if np.max(abs(v))>cfg0['maximum_world_coefficient']:continue
                             new=F+np.tensordot(v,model['donors'],axes=(0,0))
-                            vv,_,_=integral_rows(new,model,False)
-                            if np.max(abs((vv-aim)/aim))<oldsize:
+                            vv,_,test_geometry=integral_rows(new,model,False)
+                            if (test_geometry[0]*.298721>=1 or test_geometry[2]<=0 or test_geometry[3]<=0 or
+                                    np.max(abs((vv-aim)/aim))>=oldsize):
+                                continue
+                            if np.all(np.isfinite(vv)):
                                 c=v;vals,J,geometry=integral_rows(new,model);accepted=True;break
                         if not accepted:break
                     if t==len(Q)-2 and kclock==grid:
@@ -464,7 +480,8 @@ def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
             minimum_Jacobian_singular=quant['minimum_Jacobian_singular'],
             maximum_displacement_coefficient=float(np.max(abs(np.array(poses)))),
             old_initial_maximum_radius=float(np.max(np.linalg.norm(first[0],axis=-1))),
-            sampled_shape_bounds=[float(max(z[0] for z in peaks)),float(max(z[1] for z in peaks)),float(min(z[2] for z in peaks))])
+            sampled_shape_bounds=[float(max(z[0] for z in peaks)),float(max(z[1] for z in peaks)),float(min(z[2] for z in peaks)),float(min(z[3] for z in peaks))],
+            fixed_reference_spectrum=[float(min(z[4] for z in peaks)),float(max(z[5] for z in peaks))])
         print('CALIBRATED WHOLE 118-CHORD WORLD AREA AND TOTAL MEAN CURVATURE',json.dumps(summary),flush=True)
         (report/f'actual-moment-covered-clocks-{iq}.json').write_text(json.dumps(dict(summary=summary,full=quant))+'\n')
 
