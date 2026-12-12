@@ -28,7 +28,7 @@ function huCurvedBackWorld(base,balanced,initial,seed,phase,matrix,film,par={ang
  const donor={...seed,options:{...seed.options,pitch:.4,yaw:0,shift:0,shiftSine:0}};
  return film(base,balanced,(b,k,p)=>makeHuAngularGraphBack(b,initial,t,par),initial,donor,old,now,matrix,phase,{cut:.97,nearCompression:.085,farCompression:.025});
 }
-function certifyHuAngularBackAndNear(g,profile,par,nt=70,ns=70){
+function certifyHuAngularBackAndNear(g,profile,par,nt=70,ns=70,settings={}){
  const {I,Q,k,one,zero,pi,add,sub,mul,div,sq,scale,neg,root,expneg}=g,N=4000,sh=Q(par[3],1000);
  const prof=profile(g,N,4,10,97,true),{J,B,du,W,lowAngle,trig}=prof,j0=J[N],x0=div(sub(one,j0),k),step=Q(2,5*ns);
  const a=Q(par[0],1000),bb=Q(par[1],1000),c=Q(par[2],1000),u=Q(589,10000),qp=mul(u,lowAngle(div(add(u,mul(Q(65,1000),mul(Q(4,10),B))),W)));
@@ -38,13 +38,13 @@ function certifyHuAngularBackAndNear(g,profile,par,nt=70,ns=70){
  const crossSectionCurvature=div(mul(I(16384),sq(sq(sq(Q(1,10))))),Q(7,25));
  if(maxK[1]>=10||mul(Q(2,5),I(Math.max(k[1],thetaFirst[1])))[1]>=div(pi,I(2))[0]||crossSectionCurvature[1]>=.001)throw Error('meridian or centerline is outside its certified chart');
  const fmax=mul(Q(31,500),mul(root(div(mul(k,I(6435)),mul(Q(7,25),sq(sq(sq(W)))))),mul(sq(sq(u)),u)));
- const skin=[-qp[1],qp[1]],back=[-maxR[1],maxR[1]],hup=(a,b)=>[Math.min(a[0],b[0]),Math.max(a[1],b[1])],ex=[[],[]];
+ const skin=settings.exactFlatNear?zero:[-qp[1],qp[1]],back=[-maxR[1],maxR[1]],hup=(a,b)=>[Math.min(a[0],b[0]),Math.max(a[1],b[1])],ex=[[],[]];
  for(let sign=0;sign<2;sign++)for(let i=0;i<=ns;i++){const a=expneg(scale(step,6*i));ex[sign].push(sign?a:div(one,a));}
  let closest=1,wit=null;const by=[];
  const absmin=v=>Math.max(0,v[0],-v[1]);const lo=(x,y)=>root(add(sq(I(absmin(x))),sq(I(absmin(y)))))[0];
  for(let it=0;it<=nt;it++){
   const t=it===nt?one:[Q(it,nt)[0],Q(it+1,nt)[1]],ntEnd=it===nt;
-  const nr=[],fr=[],tac=add(k,mul(t,sub(a,k))),tbc=mul(t,bb),tcc=mul(t,c),yc=sub(add(x0,mul(t,sh)),mul(Q(26,100),trig(mul(pi,t),false)));
+  const nr=[],fr=[],tac=add(k,mul(t,sub(a,k))),tbc=mul(t,bb),tcc=mul(t,c),yc=sub(add(x0,mul(t,sh)),mul(settings.transientMagnitude??Q(26,100),trig(mul(pi,t),false)));
   for(let sg=0;sg<2;sg++){let nx=zero,ny=zero,theta=zero,fx=zero,fy=yc;
    for(let i=0;i<ns;i++){const X=[Q(i,ns)[0],Q(i+1,ns)[1]],xx=sq(X),A=mul(mul(Q(2,5),X),add(tac,mul(xx,add(tbc,mul(tcc,xx)))));
     const fx1=add(fx,mul(mul(step,j0),trig(A,true))),fy1=add(fy,mul(mul(step,j0),trig(A,false)));
@@ -53,7 +53,7 @@ function certifyHuAngularBackAndNear(g,profile,par,nt=70,ns=70){
      const x1=add(nx,mul(step,trig(ar,true))),y1=add(ny,mul(step,trig(ar,false)));
      nr.push([add(sg?neg(hup(nx,x1)):hup(nx,x1),skin),add(hup(ny,y1),skin)]);theta=th;nx=x1;ny=y1;}}
   }
-  if(ntEnd)nr.push([I(-.459,.459),[-fmax[1],fmax[1]]]);
+  if(ntEnd&&settings.exactFlatNear)nr.push([I(-.4000000000000001,.4000000000000001),zero]);else if(ntEnd)nr.push([I(-.459,.459),[-fmax[1],fmax[1]]]);
   let d=1;for(const n of nr)for(const f of fr)d=Math.min(d,lo(sub(n[0],f[0]),sub(n[1],f[1])));
   if(d<closest){closest=d;wit=it;}by.push(d);
  }
