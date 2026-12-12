@@ -47,3 +47,5 @@
 - [R2622](results/R2622-full-physical-linear-prices-of-the-common-initial-directions.md) 13 个 B 高档时刻在共同 129 个初面方向上的全空间线性代价已算齐。给出无需假设数值逆精确的联合对偶与差额公式。单时刻最优初面仍须联合选择。
 
 - [R2626](results/R2626-the-same-triple-knot-refinement-passes-two-whole-sphere-clocks.md) 在 $133/256$ 用 R2614 同一精化空间将 B 整球的真实最大误差由大于 .02870299 降到小于 $1/190$ ppb。两钟 $81/256,133/256$ 均已通过同一对精化空间的整球严格比较。
+
+- [R2630](results/R2630-four-strictly-decreasing-whole-sphere-maxima-through-the-solver-threshold.md) 同一 B 度量在 $t=.015225383132953851$ 的四层真实整球最大误差严格满足 $E_1>E_2>E_3>.01>E_4$（ppb）。三次严格下降在共同开时间邻域保持，尚未定量覆盖全时。
