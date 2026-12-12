@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2247（Three conjugate values in one division-point field recover every truncated usual primary group）**。在真正度 $p^m$ 的单点除点域中，以局部共同单位和三个共轭的二阶差分取出整个严格 Selmer 群。奇数 Smith 位恢复通常 $\Sha[p^m]$，相容根理想的普通类在非正规塔中逐层范数相容。[完整证明](results/R2247-three-conjugate-values-in-one-division-point-field-recover-every-truncated-usual-primary-group.md)。
+
 - **R2246（Two genuine local Heegner logarithms and the precision of every strict Newton moment）**。同一实际点的两处半局部对数保留全部严格标记。互素初始式次数为 $e,f$ 且 $e+f-1\le p-1$ 时，双对数商为 $\mathbf Z_p\oplus(\mathbf Z/p^B)^{ef-1}$，并得逐坐标 Newton 矩整除式。[完整证明](results/R2246-two-genuine-local-heegner-logarithms-and-the-precision-of-every-strict-newton-moment.md)。
 
 - **R2245（An exterior-denominator-free logarithmic projector and the projective height cost of multiple native zeros）**。以本原化的正权比和截断对数消去外分母。固定 $19$ 保证非零，余有限处有中心多重零将迫使阶乘窗的本原高度至少 $m^2\log m-O(m^2)$。算出真乘子格行列式及有理旗标代价。[完整证明](results/R2245-an-exterior-denominator-free-logarithmic-projector-and-the-projective-height-cost-of-multiple-native-zeros.md)。
