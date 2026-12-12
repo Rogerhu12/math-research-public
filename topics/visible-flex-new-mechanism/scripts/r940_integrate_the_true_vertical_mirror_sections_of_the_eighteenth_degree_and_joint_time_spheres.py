@@ -98,6 +98,9 @@ def run(options, root, out):
     if joint.get('joint_area_energy'):
         import r940_integrate_all_time_gram_energies_on_the_108_joint_cubic_sphere_spans as energy
         return energy.run(options,root,out)
+    if joint.get('all_time_mirror_perimeters'):
+        import r940_enclose_both_complete_vertical_mirror_perimeters_at_every_time_of_the_degree_eighteen_sphere as mirror
+        return mirror.run(options,root,out,cfg,raw)
     if joint.get('area_control_nodes'):
         import copy
         schedule=joint['area_control_nodes']
