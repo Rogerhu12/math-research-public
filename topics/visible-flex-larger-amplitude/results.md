@@ -19,3 +19,5 @@
 - [R2342](results/R2342-exact-finite-observations-and-uniform-descent-in-a-single-physical-movie.md) 同一原初面上，可将任意有限组独立观测的残差准确乘上同一小步因子，同时严格降低全域谱峰。半径依赖观测和精度。
 
 - [R2383](results/R2383-refining-common-wave-coefficients-with-a-single-physical-initial-surface.md) 固定同一高精初面，窄带慢网加密后 .05 ppb 预期效应的全快相实现余量 .001368 ppb，合并原误差后仍为 3.289 ppb。
+
+- [R2391](results/R2391-common-wave-prices-survive-every-signed-normal-height-at-the-actual-moving-clocks.md) 允许初面和每一正时刻独立有号法高，并允许不限方向数的连续非共振共同波，仍有 >2.39623572 ppb 的一阶价格。
