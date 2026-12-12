@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2298（The negative fixed subgroup of the reduced primary at every cyclic depth and every study prime）**。任意大 $p$、任意次数 $p^m$ 分裂导子循环域，约化主部负号不动群 $J$ 等于原正号紧格上一条混合行的核模紧范数。各本原重数一时 $\delta m\le\ell J\le(\delta+2)m$，次数 $p$ 的最小维数恰 $\delta$，不要求有新点。若新角色全为点，未约化不动群改用有理点格及点范数，并给两群差及全部层间映射。[完整证明](results/R2298-the-negative-fixed-subgroup-of-the-reduced-primary-at-every-cyclic-depth-and-every-study-prime.md)。
+
 - **R2297（Changing the auxiliary pivot gives all quadratic modular-symbol moments one common point-regulator scalar）**。换单位枢轴后所有真矩由同一交替矩阵主 Pfaffian 平方给出。每个二槽 $M(ij)=c_{p,e}\gamma_i\gamma_j\det(U_{ij})^2$，不再限制两实际 Kummer 行的剩余秩，$v_e(c)$ 为原通常长度截到 $e$。任意四槽得整多项式，固定端点在补图唯一单位匹配或唯一最低权低于 $e$ 等情形由高阶强制二槽非零。[完整证明](results/R2297-changing-the-auxiliary-pivot-gives-all-quadratic-modular-symbol-moments-one-common-point-regulator-scalar.md)。
 
 - **R2296（All but one independent bracket of the ordinary square classes survive in an unramified extension）**。对任一 $d\ge3$ 严格子空间的真平方类 $W$，在 $Y$ 上同时给两步未分歧群，$\bigwedge^2 W$ 到四次中心至多损失一维。每个平方循环域 $N_\varphi/Y$ 产生至少 $w-2$ 条独立一次差分四次特征，普通类数比至少 $p^{w-3}$。[完整证明](results/R2296-all-but-one-independent-bracket-of-the-ordinary-square-classes-survive-in-an-unramified-extension.md)。
