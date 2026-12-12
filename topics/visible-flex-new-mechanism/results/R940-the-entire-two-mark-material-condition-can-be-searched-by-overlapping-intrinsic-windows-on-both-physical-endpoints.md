@@ -59,3 +59,36 @@ The same calculation also repriced the *original* seven physical poses on 288 ma
 At \(c=0.07\) the improve-by-one-percent fraction of sampled solid angle was 0.4441052. Of the 288 sites, 186 had a saddle in at least one of the seven poses. These numbers pertain to the bare two-square corrections, and describe additive errors of the fitted matrices. The [mixed normal correction](./R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md) separately frees the cross entry on each nondegenerate saddle patch. No eigenvalue number here is an all-material error certificate.
 
 The input is [the released two-endpoint configuration](../computations/20261212-two-protected-endpoint-chords-and-recomputed-shortcuts-on-the-moving-thick-sphere.json). The [physical perturbation and independent audits](../scripts/r940_change_the_actual_spherical_chord_and_its_competing_intrinsic_shortcuts_by_smooth_ambient_fields.py) preserve both bodies. The changed coefficients, original seven-pose Gram and second-form tables, and independent shortcut coordinates are in artifact 16602685030, ZIP SHA-256 `4bae9c2d0a459f4d0b3a93653189c18bca72c9862db714d8aed220fe198c20ef`.
+
+
+## Releasing all three positional correspondences on the changed sphere
+
+On that same six-update endpoint, keep two admissible endpoint correspondences as anchors and release the third physical point independently on each endpoint. The coarse sweep produced 28 distinct oriented anchor pairs using six allowed distance reserves and both orders of the endpoints. For each anchor, both third vertices range independently over all 2,565 fine positions. All three pairwise intrinsic lower/upper windows must meet the selected reserve in both directions.
+
+For three positive masses \(w_0,w_1,w_2\) with sum one, express each triangle in its two edge vectors from vertex zero. Let \(P,Q\) be their real \(2\times2\) Gram matrices and \(W=\operatorname{diag}(w_1,w_2)-(w_1,w_2)^\top(w_1,w_2)\) in column/row notation. The least weighted squared discrepancy after a translation and either rigid sign is
+\[
+   \operatorname{tr}W(P+Q)-2\sqrt{\operatorname{tr}(WPWQ)
+                  +2\det W\sqrt{\det P\,\det Q}} .
+\]
+Indeed centering supplies \(W\), and the sum of the two singular values of the weighted cross covariance is the displayed square root. Both orthogonal signs give the same minimum since the covariance has rank at most two. For numerical pruning align the two anchor chord midpoints and directions, then rotate about their common line to minimize the third error. If that maximum of the three errors is already no greater than the incumbent, no choice of masses can improve it. The surviving candidates used fifteen positive mass triples; at the recorded extrema an independent spatial singular-value calculation agrees for both signs.
+
+| Required pair-window reserve | Three-label discrepancy for either sign | Smallest observed window margin |
+|---:|---:|---:|
+| 0 | 2.12901446004448 | 0.00204582 |
+| 0.02 | 2.12566739940431 | 0.04186661 |
+| 0.06 | 2.10809181581175 | 0.07445198 |
+| 0.12 | 2.09697520857807 | 0.14175349 |
+
+At zero reserve the actual initial index triple \((1,620,2465)\) is paired with the changed terminal triple \((37,592,1203)\), with masses \((.36,.36,.28)\). Against the certified initial diameter upper bound the sufficient threshold is 2.129929371, so this recorded triple is short by 0.000914911. Allowing reserve 0.02 gives \((1,620,141)\mapsto(592,37,817)\) with the same masses. These finite necessary windows do not assert equality of the intrinsic distances, and other choices of anchors and continuous weights remain open.
+
+On the same changed physical movie, as a separate first-order diagnostic, its seven poses now admit trial coefficients for both the nonnegative asymptotic carrier squares and a free signed normal displacement \(w\) with coefficient \(2wb\). Recomputing the raw ambient derivative, the complete form and the parallel-surface tensor on 288 material sites gives:
+
+| Carrier coefficient bound | Normal displacement bound | Largest verified matrix defect of these finite fits | Weighted mean |
+|---:|---:|---:|---:|
+| 0 | 0 | 0.33530251 | 0.26311940 |
+| 0.07 | 0 | 0.32852387 | 0.24981537 |
+| 0 | 0.04 | 0.31805085 | 0.23092223 |
+| 0.07 | 0.04 | 0.30390728 | 0.21768954 |
+| 0.15 | 0.10 | 0.28012374 | 0.18029827 |
+
+The error is additive in initial material orthonormal coordinates. The fits use 32 scalar rays and check the two eigenvalues of every returned difference matrix directly. Trial slopes are permitted in a pose only when its second-form eigenvalues have opposite signs of magnitude above 0.01 in those coordinates. The time-dependent signed normal term is permitted also on definite sites. Positive definiteness of every fitted static center was separately checked. This is an algebraic response on the fixed chosen sites; constructing actual spatial normal heights and carriers and proving their curvature budget requires the [physical correction](R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md). The independent spatial derivatives and the three-point search are in [the released-label source](../scripts/r940_release_a_third_true_material_point_after_the_physical_chord_and_distance_shortcuts_change.py) with [its fixed input](../computations/20261212-three-released-marks-and-slow-normal-corrections-on-the-changed-world.json). Artifact 16603126598 contains the seven-pose tensors, all fitted parameters and returned actual triangles, ZIP SHA-256 `be5d6132b5e60d034b4e5706d11d3c267e8b8c768fbf9937c1361117c7b679ee`.
