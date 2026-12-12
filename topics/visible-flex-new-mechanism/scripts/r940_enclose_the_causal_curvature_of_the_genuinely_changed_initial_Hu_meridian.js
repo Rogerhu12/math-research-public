@@ -1,5 +1,5 @@
 'use strict';
-function certifyChangedHuRamp(N=3200,deltaNumerator=0){
+function certifyChangedHuRamp(N=3200,deltaNumerator=0,geometryOnly=false){
  const buf=new ArrayBuffer(8),view=new DataView(buf);
  function adjacent(x,up){
   if(!Number.isFinite(x))throw Error('nonfinite interval endpoint');
@@ -64,6 +64,7 @@ function certifyChangedHuRamp(N=3200,deltaNumerator=0){
   const [txS,tz,axS,az,bxS,bz]=out,vp=small?powers(v,9):Array(10).fill(one),tx=mul(vp[9],txS),ax=mul(vp[8],axS),D=add(sq(tx),sq(tz)),K=sub(mul(mul(vp[1],txS),az),mul(tz,axS)),T=sub(mul(mul(vp[2],txS),bz),mul(tz,bxS)),acc=add(mul(tx,ax),mul(tz,az));
   const Jv=neg(mul(k,tx)),H=root(D),jp=div(Jv,H),jpp=mul(vp[8],div(mul(k,mul(tz,K)),sq(D)));
   return {H,jp,jpp,Jv,deriv(J){return add3(mul(mul(add(scale(mul(Jv,tz),3),mul(J,az)),mul(vp[1],K)),D),mul(mul(J,mul(tz,T)),D),neg(scale(mul(mul(J,tz),mul(mul(vp[1],K),acc)),4)));}};}
+ if(geometryOnly)return {I,out,add,sub,mul,div,root,expneg,Q,one,zero,neg,sq,scale,add3,k,R,W,pi,powers,data};
  // Each shifted argument has positive derivative. The original angles stay in [0,pi/2], so J is nondecreasing on every cell.
  const delta=Q(deltaNumerator,10000),lower=sub(h,delta);
  let stateJ=one,travel=zero,up=null,end=null,margin=Infinity;
