@@ -463,3 +463,5 @@
 2026-12-12 07:43:03 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2378。精确阶 $n$ 标记 Weil 函数的几何群恰 $S_n$，两简分歧值在对侧 $p$ 的赋值为 $\pm n v_p(n)$。有限旧底上小纤维点域 $D$ 的实际除点扩张处处未分歧且在所有指定好处完全分裂，群与原通常类生成子群对偶。
 
 2026-12-12 07:43:21 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2379。任给 $m$ 的整提升塔上，每条纯角线真周期满足 $d(w)\ge(r-1)\log_r|\operatorname{Sel}_{r^m}(E/\mathbf Q)|+\operatorname{rank}E(\mathbf Q)$，相邻 $av+w$ 仍恰 $\kappa$。由整联合投影逐项赋值公式给全部真矩与整数余类的整除。
+
+2026-12-12 07:43:24 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R2380。单一全导子 Robert 单位范数的新增 Euler 因子全可逆。混合二次域对至少半数对数权的 $p$ 整个通常 $p$ 类群为零。整 Artin 表示承载所有原 $\psi_p$ 的最低秩为 $\sum\varphi(p-1)$。
