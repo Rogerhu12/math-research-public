@@ -1,4 +1,4 @@
-name: Fit the complete Cartesian shoulder and both moving physical boundary jets
+name: Fit three full-shoulder resolutions with a genuine waist conormal reserve
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -716,17 +716,6 @@ jobs:
           program=src.split("          cat > threshold.py <<'RATES'\n",1)[1].split("          RATES\n",1)[0]
           pathlib.Path('bridge_base.py').write_text(textwrap.dedent(program))
           PY
-          git -C source fetch --quiet --depth=1 --filter=blob:none origin d832b48f9b3410ee83d4fe2a50bec8e2e1f24a57
-          git -C source show d832b48f9b3410ee83d4fe2a50bec8e2e1f24a57:.github/workflows/larger-6b811939-osc-frozen-metric.yml > old-curvature.yml
-          python - <<'PY'
-          import pathlib,textwrap
-          src=pathlib.Path('old-curvature.yml').read_text()
-          for dest,srcname,tag in [('cap_rim','cap_rim','CAPRIM'),('physical_cart','threshold','CARTESIAN'),('physical_reach','threshold','REACH')]:
-              begin='          cat > '+srcname+".py <<'"+tag+"'\n"
-              code=textwrap.dedent(src.split(begin,1)[1].split('          '+tag+'\n',1)[0])
-              if dest=='physical_reach':code=code.replace('import cartesian as cart','import physical_cart as cart').replace('from cartesian import','from physical_cart import')
-              pathlib.Path(dest+'.py').write_text(code)
-          PY
           cat > threshold.py <<'MOVIE'
           """Construct two Darboux comparison heights with the exact repaired rim and measure the weak flux uncertainty."""
           import json,os
@@ -1022,151 +1011,154 @@ jobs:
               X=np.zeros((len(c),len(sel)));X[sel,:]=np.eye(len(sel))
               X[interior,:]=-cho_solve(cho_factor(G+2.e-12*np.diag(np.maximum(np.diag(G),1e-12))),S.T@B)
               return X,np.asarray(sel),np.array([tags[i][0]**2 for i in sel],float)
-          from scipy.integrate import cumulative_simpson
-          from scipy.spatial.transform import Rotation
-          from scipy.sparse import hstack,vstack,csr_matrix,diags
+          from bridge_base import Bridge, rows, dtheta
+          from scipy.sparse import eye, kron, diags, hstack, vstack, csr_matrix, bmat
           from scipy.sparse.linalg import spsolve
-          import physical_cart as cart
-          from physical_reach import Reach
-          from bridge_base import rows
-          cart.INNER=0.;cart.L=OUTER
+          from scipy.interpolate import CubicSpline
+          from types import SimpleNamespace
 
-          class PhysicalCap:
-              def __init__(self,t,degree,modes,c,directions,nr,nq):
-                  self.y=np.linspace(0.,1.,nr+1)
+          class WholeShoulder(Bridge):
+              def __init__(self,P,M,t,dstar,nr,nq,degree,modes):
+                  self.nr,self.nq,self.t=nr,nq,t
+                  self.x=np.linspace(0,OUTER,nr+1)
                   self.q=2*np.pi*np.arange(nq)/nq
-                  spatial=[];tangent=[];geometry=[]
-                  for j in range(0,nr+1,3):
-                      disk=Polar(self.y[j:j+3],self.q,degree,modes)
-                      spatial.append(disk.state(base(disk,t),c))
-                      tangent.append(disk.H@directions)
-                      geometry.append(np.stack([disk.E,disk.F,disk.G,disk.D,disk.KD,disk.ch1[0],disk.ch2[0]]))
-                  self.zero=np.concatenate(spatial,axis=1);self.der=np.concatenate(tangent,axis=1);self.geom=np.concatenate(geometry,axis=1)
-                  p=cap.endpoints(np.array([1.]),self.q)[0];self.speed2=dot(p[1][0],p[3][0])
-                  u=cap.sol.sol(OUTER)[0];v=np.tanh(OUTER);ux=cap.p(v)**2-cap.p1(v)/2-u*u
-                  self.rx=-u*cap.R;self.rxx=(u*u-ux)*cap.R
-              def eval(self,coeff):
-                  z,U,V,hh,mm,nn=self.zero+self.der@coeff
-                  E,F,G,D,KD,ch1,ch2=self.geom
-                  hu=(G*U-F*V)/D;hv=(E*V-F*U)/D
-                  gap=1-hu*U-hv*V;det=hh*nn-mm*mm
-                  if gap.min()<=1e-6 or np.max(hh)>=-1e-6 or det.min()<1.e-7:raise ValueError('outside cap graph')
-                  aa=np.sqrt(E-U*U);bb=(F-U*V)/aa;cc=np.sqrt(G-V*V-bb*bb)
-                  rate=cc/aa*(ch2-hv*hh/gap)
-                  q=self.q;r=cap.R*self.y
-                  angle0=np.arctan2(cc[0,0]*np.sin(q),aa[0,0]*np.cos(q)+bb[0,0]*np.sin(q))
-                  angle=angle0[None]+cumulative_simpson(rate,x=r,axis=0,initial=0.)
-                  dr=np.stack((aa*np.cos(angle),aa*np.sin(angle)),axis=-1)
-                  xy=cumulative_simpson(dr,x=r,axis=0,initial=0.)
-                  zrr=hh[-1]+ch1[-1]*U[-1]+ch2[-1]*V[-1]
-                  arr=(self.speed2-U[-1]*zrr)/aa[-1]
-                  e=np.column_stack((np.cos(angle[-1]),np.sin(angle[-1])))
-                  drr=arr[:,None]*e+(aa[-1]*rate[-1])[:,None]*np.column_stack((-e[:,1],e[:,0]))
-                  Yr=np.column_stack((dr[-1],U[-1]));Yrr=np.column_stack((drr,zrr))
-                  Y=np.column_stack((xy[-1],z[-1]));Y-=Y.mean(0)
-                  jets=np.stack((Y,self.rx*Yr,self.rxx*Yr+self.rx**2*Yrr))
-                  return jets,(det/KD-gap)[::4,::6].ravel(),float(np.max(abs(det/KD-gap)))
-
-          class MovieData(cart.Data):
-              def __init__(self,P,M,t,dstar,a,scl,right,nq):
-                  self.P,self.M,self.t=P,M,t
-                  self.launcher=Cauchy(dstar,nq,65);self.launcher.t=np.array([[t]])
-                  self.q=q=self.launcher.q
-                  self.scl=scl;self.inner=self.waist(a);self.cap=right
-                  self.seedO=np.eye(3);self.seedT=np.zeros(3)
-                  self.reference=np.array([self.seed(x,q)[[0,1,3]] for x in (0.,OUTER)])
-                  self.rotation,self.shift=cart.pose(right[0],right[1],self.reference[1,0],self.reference[1,1])
-              def waist(self,a):
-                  model,P,M,t=self.launcher,self.P,self.M,self.t
-                  dn,dm=spatial_waist(model,P,M,t,a,self.scl)[0]
-                  pose=spatial_waist(model,P,M,t,a,self.scl,True)[0]
-                  ii=rows(P,M,0.,model.q,t);hb,mb,nb,miss=ii[:4];b,aa,v,gamma=ii[10:]
-                  h=hb+(miss+2*mb*dm+dm**2-hb*dn)/(nb+dn)
-                  X,T,V,N=np.moveaxis(pose,1,0);U=b[:,None]*T+aa[:,None]*V
-                  bx,ax=model.geometry(0.)[5:]
-                  XX=(bx-aa*gamma)[:,None]*T+(ax+b*gamma)[:,None]*V+h[:,None]*N
-                  return np.stack((X,U,XX))
+                  self.dx=OUTER/nr
+                  self.mid=np.stack([rows(P,M,x,self.q,t) for x in .5*(self.x[:-1]+self.x[1:])],axis=1)
+                  self.nodes=np.stack([rows(P,M,x,self.q,t) for x in self.x],axis=1)
+                  self.angular=dtheta(nq)
+                  Id=eye(nq,format='csr');S=eye(nr,nr+1,format='csr');T=eye(nr,nr+1,k=1,format='csr')
+                  self.avg=kron((S+T)/2,Id,format='csr');self.dxop=kron((T-S)/self.dx,Id,format='csr')
+                  self.qop=kron(eye(nr,format='csr'),self.angular,format='csr')
+                  L=(nr+1)*nq;self.keep=np.arange(L)
+                  self.ins=np.r_[np.arange(nq,L-nq),L+np.arange(nq,L-nq)]
+                  self.start=np.r_[np.arange(nq),L+np.arange(nq)]
+                  self.end=np.r_[np.arange(L-nq,L),np.arange(2*L-nq,2*L)]
+                  self.launcher=Cauchy(dstar,384,65);self.launcher.t=np.array([[t]])
+                  self.P,self.M=P,M;self.degree,self.modes=degree,modes
+                  self.rim=joint_cap(P,M,t,self,None,degree,modes,np.zeros((2,nq)))
+                  ys=(1+np.polynomial.legendre.leggauss(32)[0])/2
+                  self.disk=Polar(ys,2*np.pi*np.arange(144)/144,degree,modes)
+                  self.origin=base(self.disk,t)
+              def values(self,controls):
+                  return controls.reshape(2,self.nr+1,self.nq)
+              def waist(self,a,scl,pose=False):
+                  raw,diag=spatial_waist(self.launcher,self.P,self.M,self.t,a,scl,pose)
+                  if not pose and diag['normal_branch']<.003:raise DomainExit('launch conormal reserve')
+                  return resample(raw,self.nq,axis=(0 if pose else 1))
+              def right(self,c,jac=False):
+                  edges,A=self.rim.edge(c,jac)
+                  return edges[1]-self.nodes[[2,1],-1],A
+              def extra_curvature(self,u,weight,jac):
+                  dn,dm=self.values(u)
+                  an=self.avg@dn.ravel();am=self.avg@dm.ravel()
+                  hb,mb,nb,miss=self.mid[:4].reshape(4,-1)
+                  b,a,v,_=self.mid[10:].reshape(4,-1);n=nb+an;m=mb+am
+                  h=hb+(miss+2*mb*am+am*am-hb*an)/n
+                  H=(h-2*a*m/v+(a/v)**2*n)/b**2;M=(m/v-a*n/v**2)/b;N=n/v**2
+                  mid=(H+N)/2;half=(H-N)/2;spread=np.hypot(half,M)
+                  high,low=mid+spread,mid-spread
+                  vals=np.r_[np.maximum(high-3.014,0),np.maximum(-3.014-low,0)]*weight
+                  J=None
+                  if jac:
+                      pk=np.divide(half,spread,out=np.zeros_like(half),where=spread>1e-15)
+                      pm=np.divide(M,spread,out=np.zeros_like(M),where=spread>1e-15)
+                      blocks=[]
+                      for highside in (1,-1):
+                          active=(high>3.014) if highside==1 else (low< -3.014)
+                          AH=(1+highside*pk)/2;AN=1-AH;AM=highside*pm
+                          dN=(AH*(-h/n+(a/v)**2)/b**2-AM*a/(b*v*v)+AN/v**2)*weight*active*highside
+                          dM=(AH*(2*m/n-2*a/v)/b**2+AM/(v*b))*weight*active*highside
+                          blocks.append(hstack((diags(dN)@self.avg,diags(dM)@self.avg)))
+                      J=vstack(blocks,format='csr')
+                  return vals,J,float(np.maximum(high,-low).max())
+              def evaluate_all(self,u,weight,jac):
+                  r,J=super().evaluate(u,jac)
+                  extra,JJ,pk=self.extra_curvature(u,weight,jac)
+                  return np.r_[r,extra],vstack((J,JJ),format='csr') if jac else None,pk
 
           def run():
               index=int(os.environ['SECTION']);dstar=float(np.load('previous-1/coupled-cap-shoulder.npz')['balanced'])
               os.environ['BALANCED_D']=str(dstar);P,M=Actual(dstar,0),Actual(dstar,1)
               row=next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==index)
               t=float.fromhex(row['time']);degree=row['degree'];modes=row['modes']
-              c0=np.array(list(map(float.fromhex,row['centre'])))
-              rep=next(r for r in json.loads(Path('physical-waist-repair.json').read_text()) if r.get('nq')==768)
-              a=np.r_[list(map(float.fromhex,rep['waist'])),np.zeros(8)];scl=np.array(list(map(float.fromhex,rep['normalizers'])))
-              q=2*np.pi*np.arange(144)/144
-              disk=Polar((1+np.polynomial.legendre.leggauss(32)[0])/2,q,degree,modes);origin=base(disk,t)
-              c0,_=fit(disk,origin,c0,degree,modes,5)
-              reports=[];old=None;angular_count=384
-              for batch,(controls,radials,trainx,trainq,ncap) in enumerate(((24,6,24,64,64),(24,6,36,96,80))):
-                  X,sel,pen=cap_jacobian(disk,origin,c0,degree,modes)
-                  take=np.arange(len(sel))
-                  X=X[:,take];pen=pen[take];z=np.zeros(len(take))
-                  polar=PhysicalCap(t,degree,modes,c0,X,ncap,angular_count)
-                  edge,rc,pe=polar.eval(z);data=MovieData(P,M,t,dstar,a,scl,edge,angular_count)
-                  model=Reach(data,trainx,trainq,radials,controls)
-                  fine=cart.Outer(data,2*trainx,2*trainq,radials,controls)
-                  if old is None:c=np.zeros(3*model.nc);O,s=data.rotation,data.shift
-                  else:c,O,s=old
-                  capweight=.8*np.sqrt((trainx+1)*trainq/len(rc))
-                  def loss(r):return np.mean(r*r)+.055*np.sqrt(np.mean(r**4))
-                  def trial(c,O,s,a,z,weight,jac=False):
-                      data.inner=data.waist(a);data.cap,capr,peak=polar.eval(z)
-                      r,J,stat=model.system(c,O,s,weight,jac)
-                      r=np.r_[r,capweight*capr]
-                      if jac:
-                          J=vstack((J,csr_matrix((len(capr),J.shape[1]))),format='csr')
-                          D=[];eps=2e-5
-                          inner=data.inner.copy();outer=data.cap.copy()
-                          for k in range(len(a)+len(z)):
-                              vals=[]
-                              for sign in (1.,-1.):
-                                  ds=eps*sign
-                                  if k<len(a):
-                                      ap=a.copy();ap[k]+=ds;data.inner=data.waist(ap);data.cap=outer
-                                      rc=capr
-                                  else:
-                                      zp=z.copy();zp[k-len(a)]+=ds;data.inner=inner;data.cap,rc,_=polar.eval(zp)
-                                  out=model.system(c,O,s,weight)[0]
-                                  vals.append(np.r_[out,capweight*rc])
-                              D.append((vals[0]-vals[1])/(2*eps))
-                          data.inner=inner;data.cap=outer
-                          J=hstack((J,csr_matrix(np.stack(D,axis=1))),format='csr')
-                      return r,J,stat,peak
-                  for strength,rounds in ((.08,7),(.30,8),(1.0,10)):
-                      lm=.001
-                      for it in range(rounds):
-                          r,J,st,caperr=trial(c,O,s,a,z,strength,True)
-                          w=1+.055*r*r/np.sqrt(np.mean(r**4)+1e-30);G=J.T@J.multiply(w[:,None])
-                          step=spsolve((G+lm*diags(np.maximum(G.diagonal(),1e-8))+1e-9*diags(np.ones(G.shape[0]))).tocsc(),-(J.T@(w*r)))
-                          cc=3*model.nc
-                          dcoeff=step[:cc];dt=step[cc:cc+3];do=step[cc+3:cc+6]
-                          da=step[cc+6:cc+6+len(a)];dz=step[cc+6+len(a):]
-                          scale=min(1.,.12/(1e-12+max(abs(da))),.018/(1e-12+max(abs(dz)*np.sqrt(pen))))
-                          accepted=0.
-                          for frac in (1.,.5,.25,.125,.0625,.03125,.015625):
-                              f=frac*scale
-                              candidate=(c+f*dcoeff,O@Rotation.from_rotvec(f*do).as_matrix().T,s+f*dt,a+f*da,z+f*dz)
-                              try:
-                                  rr,_,ck,ce=trial(*candidate,strength)
-                                  if ck[0][2]<.3 or ce>.025 or not np.isfinite(rr).all():continue
-                                  if loss(rr)<loss(r):c,O,s,a,z=candidate;accepted=frac;break
-                              except (DomainExit,ValueError,FloatingPointError,AssertionError):continue
-                          lm=max(1e-8,.65*lm) if accepted>=.25 else min(5.,2.4*lm)
-                      trial(c,O,s,a,z,strength);out=fine.evaluate(c,O,s,readback=True)
-                      report=dict(index=index,batch=batch,strength=strength,cap_darboux=polar.eval(z)[2],**out)
-                      reports.append(report);print('ACTUAL_MOVABLE_WHOLE_SHOULDER',json.dumps(report),flush=True)
-                      Path('whole-cartesian.json').write_text(json.dumps(reports))
-                  old=c,O,s;c0=c0+X@z;c0,_=fit(disk,origin,c0,degree,modes,5)
-                  # The final physical cap uses the refitted interior at the identical Dirichlet trace.
-                  reread=PhysicalCap(t,degree,modes,c0,X,144,angular_count)
-                  data.inner=data.waist(a);data.cap,_,caperr=reread.eval(np.zeros(X.shape[1]))
-                  full=fine.evaluate(c,O,s,readback=True)
-                  reports.append(dict(index=index,batch=batch,refitted_cap=caperr,**full))
-                  print('REFITTED_ACTUAL_MOVABLE_WHOLE_SHOULDER',json.dumps(reports[-1]),flush=True)
-                  Path('whole-cartesian.json').write_text(json.dumps(reports))
-                  np.savez_compressed('whole-cartesian-'+str(batch)+'.npz',a=a,scale=scl,cap_coeff=c0,interior=c,rotation=O,translation=s)
+              c=np.array(list(map(float.fromhex,row['centre'])))
+              repaired=next(r for r in json.loads(Path('physical-waist-repair.json').read_text()) if r.get('nq')==768)
+              a=np.r_[list(map(float.fromhex,repaired['waist'])),np.zeros(8)];scl=np.array(list(map(float.fromhex,repaired['normalizers'])))
+              records=[];prev=None
+              for nr,nq,iters in ((20,64,24),(36,96,31),(48,128,22)):
+                  model=WholeShoulder(P,M,t,dstar,nr,nq,degree,modes)
+                  c,_=fit(model.disk,model.origin,c,degree,modes,4)
+                  l=model.waist(a,scl);right=model.right(c)[0];frac=model.x[:,None]/OUTER
+                  if prev is None:
+                      shape=l[:,None,:]*(1-frac)+right[:,None,:]*frac
+                      n0=model.nodes[2];shape[0]=n0*np.expm1((1-frac)*np.log1p(l[0]/n0[0])+frac*np.log1p(right[0]/n0[-1]))
+                  else:
+                      old,oldx=prev
+                      shape=resample(CubicSpline(oldx,old,axis=1)(model.x),nq,axis=2)
+                  shape[:,0]=l;shape[:,-1]=right
+                  lm=.003
+                  for it in range(iters):
+                      weight=.12 if it<iters//2 else .5
+                      u=shape.ravel();r,J,pk=model.evaluate_all(u,weight,True)
+                      X,sel,pen=cap_jacobian(model.disk,model.origin,c,degree,modes)
+                      A=model.right(c,True)[1]@X
+                      dw=[]
+                      for k in range(len(a)):
+                          off=np.zeros_like(a);off[k]=2e-5
+                          # The actual branch is tested asymmetrically when a centered trial crosses the reserve.
+                          origin_left=shape[:,0]
+                          for shrink in range(12):
+                              plus=minus=None
+                              try:plus=model.waist(a+off,scl)
+                              except DomainExit:pass
+                              try:minus=model.waist(a-off,scl)
+                              except DomainExit:pass
+                              eps=off[k]
+                              if plus is not None and minus is not None:col=(plus-minus)/(2*eps);break
+                              if plus is not None:col=(plus-origin_left)/eps;break
+                              if minus is not None:col=(origin_left-minus)/eps;break
+                              off*=.5
+                          else:col=np.zeros_like(origin_left)
+                          dw.append(col.ravel())
+                      wl=np.stack(dw,axis=1)
+                      S=hstack((J[:,model.ins],csr_matrix(J[:,model.start]@wl),csr_matrix(J[:,model.end]@A.reshape(2*nq,-1))),format='csr')
+                      count=len(model.ins);ww=1+.12*r*r/np.sqrt(np.mean(r**4)+1e-25)
+                      G=S.T@S.multiply(ww[:,None]);diag=np.maximum(G.diagonal(),1e-7)
+                      trust=np.r_[np.zeros(count),np.full(len(a),22.),80.*pen]
+                      step=spsolve((G+diags(lm*diag+trust)+1e-8*eye(G.shape[0])).tocsc(),-(S.T@(ww*r)))
+                      di=step[:count].reshape(2,nr-1,nq);da=step[count:count+len(a)];dc=step[count+len(a):]
+                      # Limit the local response extrapolation before backtracking with the actual geometry.
+                      scale=min(1.,.18/(1.e-14+max(abs(da))),.030/(1.e-14+max(abs(dc)*np.sqrt(pen))))
+                      gain=0
+                      for f0 in (1.,.5,.25,.125,.0625,.03125,.015625):
+                          f=f0*scale
+                          try:
+                              aw=a+f*da;newleft=model.waist(aw,scl)
+                              cc=c+X@(f*dc);cc,_=fit(model.disk,model.origin,cc,degree,modes,3)
+                              newright,_=model.right(cc)
+                              trial=shape.copy();trial[:,0]=newleft;trial[:,-1]=newright;trial[:,1:-1]+=f*di
+                              newr,_,newpk=model.evaluate_all(trial.ravel(),weight,False)
+                              capres,_,signs=model.disk.res(model.disk.state(model.origin,cc),False)
+                              if min(signs)<=1e-6 or abs(capres).max()>.015:continue
+                              if np.mean(newr**2)+.12*np.sqrt(np.mean(newr**4))<np.mean(r**2)+.12*np.sqrt(np.mean(r**4)):
+                                  a,c,shape=aw,cc,trial;gain=f0;break
+                          except (ValueError,AssertionError,DomainExit,FloatingPointError,np.linalg.LinAlgError):continue
+                      lm=max(1.e-8,.6*lm) if gain>=.25 and scale>.05 else min(1.,2.5*lm)
+                      if it%3==0:
+                          print('FULL_SHOULDER_ITERATION',index,nr,nq,it,float(np.max(abs(r[:2*nr*nq]))),pk,gain,scale,flush=True)
+                  prev=shape.copy(),model.x.copy()
+                  fine=WholeShoulder(P,M,t,dstar,2*nr,2*nq,degree,modes)
+                  ff=resample(CubicSpline(model.x,shape,axis=1)(fine.x),2*nq,axis=2)
+                  ff[:,0]=fine.waist(a,scl);ff[:,-1]=fine.right(c)[0]
+                  fine.frame=fine.waist(a,scl,True);rf,_,curv=fine.evaluate_all(ff.ravel(),1,False)
+                  dev,pose=fine.develop(ff.ravel())
+                  z,_,sign=fine.disk.res(fine.disk.state(fine.origin,c),False)
+                  report=dict(index=index,nr=nr,nq=nq,codazzi=float(np.max(abs(rf[:2*2*nr*2*nq]))),
+                              assumed_metric_curvature=curv,physical_gram=dev,cap_residual=float(np.max(abs(z))),
+                              cap_signs=list(map(float,sign)),waist_controls=list(map(float.hex,a)))
+                  records.append(report);print('FULL_SHOULDER_INDEPENDENT',json.dumps(report),flush=True)
+                  Path('full-shoulder.json').write_text(json.dumps(records))
+                  np.savez_compressed('full-shoulder-'+str(nr)+'.npz',increments=shape,radii=model.x,a=a,c=c,terminal_pose=pose)
           if __name__=='__main__':run()
           MOVIE
           python -m py_compile *.py
@@ -1250,9 +1242,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: whole-cartesian-moving-jets-${{ matrix.part }}
+          name: full-shoulder-resolved-waist-${{ matrix.part }}
           path: |
-            whole-cartesian.json
-            whole-cartesian-*.npz
+            full-shoulder.json
+            full-shoulder-*.npz
           retention-days: 30
 
