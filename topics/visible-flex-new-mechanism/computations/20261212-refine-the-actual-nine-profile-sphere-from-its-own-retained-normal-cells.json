@@ -1,9 +1,9 @@
 {
   "pieces": 16,
   "time_depth": 2,
-  "levels": 2,
+  "levels": 3,
   "batch": 10000,
   "moment_grid": 64,
-  "start_member": "nine-profile-physical-time-subdivision.npz",
-  "old_remaining": 281305
+  "start_member": "nine-profile-retained-time-and-normal-cells.npz",
+  "old_remaining": 21829
 }
