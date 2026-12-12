@@ -1,0 +1,640 @@
+name: Refine shared material wave directions on actual three-dimensional controls
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-angular-refinement-of-shared-physical-waves.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2311-shared-world-waves-2
+          run-id: 48917334824
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Restore the R2311 material frame and world-direction fields
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > cone_metric.py <<'CONE'
+          import numpy as np
+          from initial import F
+          
+          def pack(a,b,c):
+              return np.stack([a,F.SQ*b,c],axis=-1)
+          
+          def asymptotic(form,detg):
+              m=np.empty((len(form),2,2));m[:,0,0]=form[:,0];m[:,1,1]=form[:,2]
+              m[:,0,1]=m[:,1,0]=form[:,1]/F.SQ
+              lam,v=np.linalg.eigh(m);a,b=lam.T
+              active=(a*b/detg < -1.e-7)&(a < -1.e-8)&(b > 1.e-8)
+              ua=np.sqrt(np.maximum(0.,-a));ub=np.sqrt(np.maximum(0.,b))
+              den=np.hypot(ua,ub);den[~active]=1.
+              p=ua[:,None]*v[:,:,0]/den[:,None];q=ub[:,None]*v[:,:,1]/den[:,None]
+              def rank(z):return pack(z[:,0]**2,z[:,0]*z[:,1],z[:,1]**2)
+              return active,rank(p+q),rank(p-q)
+          
+          def project(r,cone,subgradient=False):
+              active,P,M=cone
+              # A trace-zero residual is optimal whenever the starting trace is negative.
+              tr=r[:,0]+r[:,2];tau=np.where(active,np.maximum(-tr,0.),0.)
+              D=P-M;norm=np.sum(D*D,axis=1);v=r+tau[:,None]*M
+              a=np.clip(-np.sum(v*D,axis=1)/np.maximum(norm,1.e-300),0.,tau)
+              b=tau-a;out=v+a[:,None]*D
+              size=F.sizes(out)
+              if not subgradient:return out,size,a,b
+              # Positive/negative eigenprojector when the local increments stay zero.
+              delta=r[:,0]-r[:,2];mix=F.SQ*r[:,1];rad=np.hypot(delta,mix)
+              cs=delta/np.maximum(rad,1.e-300);sn=mix/np.maximum(rad,1.e-300)
+              sg=np.where(tr>=0,1.,-1.)
+              Y=pack(.5*(sg+cs),.5*sn,.5*(sg-cs))
+              paid=(tau>0)&(size>0)
+              Z=out[paid]/(2*size[paid,None])
+              C=np.where((a[paid]>=tau[paid])[:,None],P[paid],M[paid])
+              h=np.sum(Z*C,axis=1);Z[:,0]-=h;Z[:,2]-=h
+              Y[paid]=Z;Y[size<1.e-15]=0.
+              return out,size,a,b,Y
+          CONE
+          cat > fitwaves.py <<'WAVES'
+          """Exact local two-ray oracle and a global minimax fit of physical ambient directions."""
+          import ctypes,hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.optimize import linprog
+          from scipy import sparse
+          from initial import H,B,F,J,C,S
+          from normal_schur import CENTER,FI,anchors,jets,linear,bounds
+          from cone_metric import pack,asymptotic,project
+          WIDTH=(.19,.085)
+          TIMES=(5/256,.015225383132953851,6/256,1/8,.2730435313490123,.51953125,.7566990905482439,1.)
+          CAP=np.array([60000.,20000.,800000.])
+          
+          def geom(grids):
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko)
+              L=J.repaired(L,59,32);Q,_=J.spectral()
+              model=[]
+              for dims in grids:
+                  G,op,dp=J.grid(J.coords(*dims),L,Q)
+                  ref=C.tangent(G,op.baseline(0.)+op.real(curve(0.)))
+                  model.append((G,op,ref))
+              def at(t):
+                  out=[]
+                  for G,op,ref in model:
+                      j=op.baseline(t)+op.real(curve(t));w=C.tangent(G,j)
+                      x=j[:,:,0,:].reshape(-1,3)
+                      n=np.cross(w[:,0],w[:,1]);length=np.linalg.norm(n,axis=1);n/=length[:,None]
+                      b=np.einsum('nki,ni->nk',j[:,:,3:6,:].reshape(-1,3,3),n)
+                      f,p,h=G.W
+                      ii=pack(f*f*b[:,0],f*h*(b[:,1]-p*b[:,0]),h*h*(b[:,2]-2*p*b[:,1]+p*p*b[:,0]))
+                      out.append((x,w,n,ii,F.residual(w,ref),asymptotic(ii,length*length)))
+                  return out
+              return at
+          
+          def all_anchors(x,w):
+              normal=anchors(x,w);e=H.frame(w);nr,nd,nq,_=CENTER;rows=[]
+              rings=[(0,nr,f) for f in (.06,.22,.42,.64,.82,.95)]+[(nr,nd,f) for f in (.58,.89)]
+              for off,count,f in rings:
+                  for qf in (.09,.31,.56,.81):
+                      i=(off+round((count-1)*f))*nq+round((nq-1)*qf);a,b=e[i]
+                      for t in (np.outer(a,a),np.outer(b,b),(np.outer(a,b)+np.outer(b,a))/F.SQ):
+                          rows.append(np.r_[x[i],np.zeros(3),t.ravel()])
+              return np.concatenate((normal,rows))
+          
+          def full_curvature(x,w,n,ii,a,c,dx):
+              # Evaluate the exact new second fundamental form (floating-point readback).
+              nw=w+dx/1.e9;N=np.cross(nw[:,0],nw[:,1]);detg=np.sum(N*N,axis=1)
+              N/=np.sqrt(detg)[:,None];normalmap=n.copy();hq=np.zeros((len(x),3,3))
+              from itertools import product
+              for ik,k in enumerate(FI):
+                  j,_=F.WORDS[k];v=x*F.K[k];z=np.cos(v);z[:,j]=np.sin(v[:,j])
+                  b=-np.sin(v)*F.K[k];b[:,j]=np.cos(v[:,j])*F.K[k,j]
+                  gradient=np.stack([b[:,l]*z[:,(l+1)%3]*z[:,(l+2)%3] for l in range(3)],axis=1)
+                  normalmap[:,j]+=c[ik]*np.sum(gradient*n,axis=1)/1.e9
+                  hh=np.empty((len(x),3,3));value=z.prod(1)
+                  for l in range(3):
+                      hh[:,l,l]=-F.K[k,l]**2*value
+                      for o in range(l):hh[:,l,o]=hh[:,o,l]=b[:,l]*b[:,o]*z[:,3-l-o]
+                  for col,(u,vv) in enumerate(((0,0),(0,1),(1,1))):
+                      hq[:,col,j]+=c[ik]*np.einsum('ni,nij,nj->n',w[:,u],hh,w[:,vv])
+              normw=[np.einsum('ni,ni->n',w[:,u],w[:,v]) for u,v in ((0,0),(0,1),(1,1))]
+              nf=len(FI)
+              for i,row in enumerate(a):
+                  for sg in product((-1.,1.),repeat=3):
+                      sgn=np.array(sg);z=x-row[:3]*sgn
+                      h=row[6:].reshape(3,3)*sgn[:,None]*sgn[None,:]
+                      y=row[3:6]*sgn+z@h.T;hw=w@h.T;hn=n@h.T
+                      zn=np.sum(z*n,axis=1);zw=np.einsum('ni,nai->na',z,w);r2=np.sum(z*z,axis=1)
+                      for k,sig in enumerate(WIDTH):
+                          l=1./sig**2;t=c[nf+k*len(a)+i]*np.exp(-.5*r2*l)/8
+                          normalmap+=t[:,None]*(hn-y*(zn*l)[:,None])/1.e9
+                          for o,(u,v) in enumerate(((0,0),(0,1),(1,1))):
+                              fac=zw[:,u]*zw[:,v]*l*l-l*normw[o]
+                              hq[:,o]+=t[:,None]*(fac[:,None]*y-l*(zw[:,u,None]*hw[:,v]+zw[:,v,None]*hw[:,u]))
+              q=np.einsum('ni,nai->na',N,hq)/1.e9;q[:,1]*=F.SQ
+              b=ii*np.sum(N*normalmap,axis=1)[:,None]+q
+              return asymptotic(b,detg)
+          
+          def scores(x,w,n,ii,r,cone,a,c):
+              sizes=[];raw=[];neg=[];am=[];samples=[]
+              for i in range(0,len(x),1200):
+                  sl=slice(i,i+1200);dx=jets(x[sl],w[sl],a,WIDTH)@c
+                  rc=r[sl]+B.lin(w[sl],dx)+F.packed(dx)/1.e9
+                  cc=full_curvature(x[sl],w[sl],n[sl],ii[sl],a,c,dx)
+                  eff,sz,ap,bp=project(rc,cc);jj=int(np.argmax(sz))
+                  sizes.append(float(sz[jj]));raw.append(F.all_size(rc));neg.append(int(cc[0].sum()))
+                  am.append(float(np.max(ap+bp)));samples.append([i+jj,bool(cc[0][jj]),float(ap[jj]),float(bp[jj])])
+              k=int(np.argmax(sizes))
+              return dict(peak_ppb=sizes[k],physical_ppb=max(raw),negative=sum(neg),nodes=len(x),max_added_trace=max(am),worst=samples[k])
+          
+          def fit(x,w,r,cone,a):
+              d=jets(x,w,a,WIDTH);J0=linear(w,d);bd=bounds(a,WIDTH)
+              # Choose coefficient units by an rms physical Gram response.
+              sc=1/np.sqrt(np.mean(J0**2,axis=(0,1))+1.e-8)
+              Bn=bd*sc[None,:];m=len(sc);base=np.zeros(m);hist=[]
+              for outer in range(2):
+                  ux=d@base;res=r+B.lin(w,ux)+F.packed(ux)/1.e9
+                  J=linear(w+ux/1.e9,d)*sc[None,None,:]
+                  now=base/sc;R=res-J@now
+                  cuts=[];rhs=[];z=now.copy();best_z=z.copy();best_linear=np.inf
+                  for it in range(22):
+                      rr=R+J@z;_,val,_,_,dual=project(rr,cone,True)
+                      peak=float(np.max(val))
+                      if peak<best_linear:best_linear=peak;best_z=z.copy()
+                      active=np.argpartition(val,-min(144,len(val)))[-min(144,len(val)):]
+                      if it==0:active=np.unique(np.r_[active,np.arange(0,len(val),9)])
+                      A=np.einsum('ni,nij->nj',dual[active],J[active])
+                      h=-np.einsum('ni,ni->n',dual[active],R[active])
+                      cuts.append(sparse.csr_matrix(A));rhs.append(h)
+                      D=sparse.vstack(cuts,format='csr');q=D.shape[0];I=sparse.eye(m,format='csr');Z=sparse.csr_matrix((m,1))
+                      M=sparse.vstack([sparse.hstack([D,sparse.csr_matrix((q,m)),-np.ones((q,1))]),
+                                        sparse.hstack([I,-I,Z]),sparse.hstack([-I,-I,Z]),
+                                        sparse.hstack([sparse.csr_matrix((3,m)),Bn,sparse.csr_matrix((3,1))])],format='csr')
+                      sol=linprog(np.r_[np.zeros(m),1.e-8*(Bn[1]/100),1.],A_ub=M,b_ub=np.r_[np.concatenate(rhs),np.zeros(2*m),CAP],
+                                  bounds=[(None,None)]*m+[(0,None)]*(m+1),method='highs',
+                                  options=dict(primal_feasibility_tolerance=1.e-8,dual_feasibility_tolerance=1.e-8))
+                      if not sol.success:break
+                      proposal=sol.x[:m]
+                      if np.max(val)<=sol.x[-1]+.0002:break
+                      # Trust the full LP minimizer; retain a separately scored physical line search.
+                      z=proposal
+                  best=base;bestv=max(project(res,cone)[1])
+                  for candidate in (z*sc,best_z*sc):
+                      for amp in (.0625,.125,.25,.5,.75,1.):
+                          c=base+amp*(candidate-base);du=d@c
+                          sz=max(project(r+B.lin(w,du)+F.packed(du)/1.e9,cone)[1])
+                          if sz<bestv:best,bestv=c,sz
+                  base=best.copy();hist.append(float(bestv))
+              return base,hist,bd@abs(base)
+          
+          def run(k):
+              grid=[CENTER,(55,43,53,.293),(149,111,131,.681)]
+              at=geom(grid);t=TIMES[k];cn,tr,te=at(t);a=all_anchors(*cn[:2])
+              c,history,spent=fit(tr[0],tr[1],tr[4],tr[5],a)
+              b0=project(te[4],te[5]);candidate=scores(*te,a,c)
+              before=dict(physical_ppb=F.all_size(te[4]),peak_ppb=float(b0[1].max()),neg=int(te[5][0].sum()))
+              result=dict(t=t,before=before,fit=history,after=candidate,budget=spent.tolist())
+              out=Path('asym-%d.json'%k);out.write_text(json.dumps(result,separators=(',',':'))+'\n')
+              word=Path('asym-%d.npz'%k);np.savez_compressed(word,t=t,c=c,anchors=a)
+              print('ASYM_RESULT',json.dumps(result),hashlib.sha256(out.read_bytes()).hexdigest(),hashlib.sha256(word.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          WAVES
+      - name: Restore joint geometric readback and saved Cartesian controls
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          cat > commonwaves.py <<'SHARED'
+          """Shared reference-wave energies across time with actual three-dimensional ambient updates."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import RegularGridInterpolator
+          from scipy.linalg import cho_factor,cho_solve
+          import fitwaves as W
+          from initial import B,F,J
+          from cone_metric import pack
+          from normal_schur import jets,linear,bounds,CENTER
+          W.WIDTH=(.16,)
+          TRAIN=np.asarray(sorted(W.TIMES))
+          OFF=np.array([.009765625,.03515625,.1875,.4375,.8125])
+          ALL=np.unique(np.r_[TRAIN,OFF]);SEL=np.searchsorted(ALL,TRAIN)
+          TR=(43,31,41,.329);HE=(99,71,89,.714)
+          CONFIG=((12,3000.,False),(24,3000.,False),(24,300000.,False),(24,300000.,True))
+          CAP=np.array([60000.,20000.,800000.])
+          src=inspect.getsource(W.full_curvature)
+          assert src.count('return asymptotic(b,detg)')==1
+          ns=W.__dict__.copy()
+          exec(src.replace('def full_curvature(','def trueform(').replace('return asymptotic(b,detg)','return b'),ns)
+          trueform=ns['trueform']
+          
+          def spec(r):
+              a,b,c=np.moveaxis(r,-1,0)
+              return .5*np.abs(a+c)+np.hypot(.5*(a-c),b/F.SQ)
+          def dirs(d):
+              u=np.arange(d)*np.pi/d;a=np.cos(u);b=np.sin(u)
+              return pack(a*a,a*b,b*b),pack(b*b,-a*b,a*a)
+          def coeff(ii0,iit,V):
+              h0=ii0@V.T;h=iit@V.T
+              safe=np.abs(h)>=.06
+              ratio=np.divide(h0[:,None,:],h,out=np.zeros_like(h),where=safe)
+              valid=(np.abs(h0)>=.06)&np.all(safe&(ratio>=.2)&(ratio<=5.),axis=1)
+              return np.where(valid[:,None,:],ratio*ratio-1.,0.),valid
+          def output(r,A,P,y):
+              return r+np.einsum('ntd,nd,dk->ntk',A,y,P,optimize=True)
+          def simplex(z,budget):
+              z=np.maximum(z,0.);over=z.sum(axis=1)>budget
+              if np.any(over):
+                  u=-np.sort(-z[over],axis=1);h=(np.cumsum(u,axis=1)-budget)/np.arange(1,u.shape[1]+1)
+                  tau=np.max(h,axis=1);z[over]=np.maximum(0.,z[over]-tau[:,None])
+              return z
+          def one(r,A,P,cap):
+              # Each direction is a scalar convex spectral minimax. A feasible minimizer
+              # lies below 2*peak/max_t |A| by the reverse triangle inequality.
+              peak=spec(r).max(axis=1);a=np.zeros_like(A[:,0]);b=np.minimum(cap,2*peak[:,None]/np.maximum(np.max(abs(A),axis=1),1.e-20))
+              phi=(np.sqrt(5.)-1.)/2.
+              def cost(y):
+                  z=r[:,:,None,:]+(A*y[:,None,:])[:,:,:,None]*P[None,None,:,:]
+                  return spec(z).max(axis=1)
+              for it in range(30):
+                  lo=b-phi*(b-a);hi=a+phi*(b-a)
+                  take=cost(lo)<=cost(hi);a=np.where(take,a,lo);b=np.where(take,hi,b)
+              v=(a+b)/2;sc=cost(v);col=sc.argmin(axis=1);idx=np.arange(len(r))
+              y=np.zeros_like(v);y[idx,col]=np.where(sc[idx,col]<peak,v[idx,col],0.)
+              return y
+          def local(r,A,P,cap,single):
+              if len(r)>192:return np.concatenate([local(r[i:i+192],A[i:i+192],P,cap,single) for i in range(0,len(r),192)])
+              best=one(r,A,P,cap)
+              if single:return best
+              mv=np.einsum('ntd,dk->ntkd',A,P);m=mv.reshape(len(r),-1,len(P))
+              score=spec(output(r,A,P,best)).max(axis=1)
+              for power in (0,3,9,20):
+                  sz=spec(output(r,A,P,best));w=.015+(sz/(sz.max(axis=1,keepdims=True)+.002))**power
+                  wt=np.repeat(w,3,axis=1);wm=m*wt[:,:,None]
+                  H=wm.transpose(0,2,1)@m;b=(wm.transpose(0,2,1)@r.reshape(len(r),-1,1))[:,:,0]
+                  lip=np.max(np.sum(abs(H),axis=2),axis=1)[:,None]+1.e-20
+                  x=best.copy();z=x.copy()
+                  for it in range(64):
+                      grad=(H@z[:,:,None])[:,:,0]+b
+                      h=simplex(z-grad/lip,cap)
+                      z=h+it/(it+3.)*(h-x);x=h
+                  for al in (.25,.5,1.):
+                      y=best+al*(x-best);v=spec(output(r,A,P,y)).max(axis=1)
+                      take=v<score;best[take]=y[take];score[take]=v[take]
+              return best
+          def words(z):
+              a=W.all_anchors(*z[:2]);return np.r_[a[:32],a[32::3]]
+          def precalc(state,aa):
+              x,w,n,ii,r,_=state
+              d=jets(x,w,aa,W.WIDTH);return d,bounds(aa,W.WIDTH)
+          def actual(st,aa,c,d=None):
+              x,w,n,ii,r,_=st
+              if not c.any():return r,ii
+              if len(x)>900:
+                  parts=[]
+                  for i in range(0,len(x),900):
+                      sl=slice(i,i+900);sub=(x[sl],w[sl],n[sl],ii[sl],r[sl],None)
+                      parts.append(actual(sub,aa,c,d[sl] if d is not None else None))
+                  return tuple(np.concatenate(v) for v in zip(*parts))
+              if d is None:d=jets(x,w,aa,W.WIDTH)
+              du=d@c
+              return r+B.lin(w,du)+F.packed(du)/1.e9,trueform(x,w,n,ii,aa,c,du)
+          def train(data,anchors,i0,P,V,cap,single):
+              mats=[precalc(s,a) for s,a in zip(data,anchors)]
+              C=np.zeros((len(data),mats[0][0].shape[-1]));best=C.copy();peak=np.inf;history=[]
+              for stage,p in enumerate((2,5,11,21)):
+                  R,I=(np.stack(q,axis=1) for q in zip(*(actual(s,a,c,d[0]) for s,a,c,d in zip(data,anchors,C,mats))))
+                  A,safe=coeff(i0,I,V);y=local(R,A,P,cap,single);eff=output(R,A,P,y);sz=spec(eff)
+                  curr=float(sz.max());history.append([curr,float(spec(R).max()),float(y.sum(axis=1).max())])
+                  if curr<peak:peak=curr;best=C.copy()
+                  print('SHARED_FIT',stage,json.dumps(history[-1]),flush=True)
+                  if stage==3:break
+                  proposals=[]
+                  for k,(st,(d,budget)) in enumerate(zip(data,mats)):
+                      w=st[1]+(d@C[k])/1.e9;j=linear(w,d)
+                      wt=np.sqrt(.004+(sz[:,k]/(sz.max()+.005))**p)
+                      M=(j*wt[:,None,None]).reshape(-1,len(C[k]));b=(eff[:,k]*wt[:,None]).ravel()
+                      s=np.sqrt(np.sum(M*M,axis=0)+1.e-14);M/=s
+                      K=M.T@M;K.flat[::len(s)+1]+=2.e-5
+                      dc=-cho_solve(cho_factor(K,lower=True,check_finite=False),M.T@b,check_finite=False)/s
+                      proposal=C[k]+dc;proposal*=min(1.,np.min(CAP/(budget@abs(proposal)+1.e-20)))*(1.-1.e-12)
+                      proposals.append(proposal-C[k])
+                  step=np.array(proposals);score=lambda s:float(np.mean(s**p)**(1/p)+.04*np.max(s))
+                  vbest=score(sz);chosen=0.
+                  dy=[d[0]@v for d,v in zip(mats,step)]
+                  L=np.stack([B.lin(st[1]+(d[0]@c)/1.e9,u) for st,d,c,u in zip(data,mats,C,dy)],axis=1)
+                  Q=np.stack([F.packed(u)/1.e9 for u in dy],axis=1)
+                  for al in (1/64,1/16,.25,.5,1.):
+                      value=score(spec(eff+al*L+al*al*Q))
+                      if value<vbest:vbest=value;chosen=al
+                  C+=chosen*step
+              return best,history
+          def prolong(y):
+              x,z,q=J.coords(*TR);xx,zz,qq=J.coords(*HE);ls=[]
+              for a,b,off in ((x,xx,0),(z,zz,len(x))):
+                  v=y.reshape(len(x)+len(z),len(q),-1)[off:off+len(a)]
+                  s,t=np.meshgrid(b,qq,indexing='ij')
+                  ls.append(RegularGridInterpolator((a,q),v)(np.stack([s.ravel(),t.ravel()],axis=1)))
+              return np.concatenate(ls)
+          def summary(r):
+              s=spec(r);ij=np.unravel_index(np.argmax(s),s.shape)
+              return dict(peak=float(s[ij]),index=[int(x) for x in ij],times=np.max(s,axis=0).tolist())
+          def run(part):
+              d,cap,single=CONFIG[part];P,V=dirs(d)
+              at=W.geom([CENTER,TR,HE]);z0=at(0.);states=[at(t) for t in ALL]
+              aa=[words(s[0]) for s in states];tr=[states[i][1] for i in SEL];anc=[aa[i] for i in SEL]
+              cc,hist=train(tr,anc,z0[1][3],P,V,cap,single)
+              R,I=(np.stack(v,axis=1) for v in zip(*(actual(s,a,c) for s,a,c in zip(tr,anc,cc))))
+              A,valid=coeff(z0[1][3],I,V);y=local(R,A,P,cap,single)
+              ts=np.r_[0.,TRAIN];word=np.vstack((np.zeros(cc.shape[1]),cc))
+              allc=np.column_stack([np.interp(ALL,ts,col) for col in word.T])
+              res=[];forms=[]
+              for t,s,a,c in zip(ALL,states,aa,allc):
+                  # Convex interpolation of coefficients at moving anchors may enlarge the cost.
+                  # The physical scaling at these clocks enforces the same global budgets.
+                  bd=bounds(a,W.WIDTH);c*=min(1.,np.min(CAP/(bd@abs(c)+1.e-20)))*(1.-1.e-12)
+                  rr,ff=actual(s[2],a,c);res.append(rr);forms.append(ff)
+              R=np.stack(res,axis=1);I=np.stack(forms,axis=1);A,valid=coeff(z0[2][3],I,V)
+              y0=prolong(y);invalid=np.sum(y0*~valid,axis=1);yp=y0*valid
+              # A single shared wave per label stays single under nearest winning-direction
+              # selection; also record the finite-grid convex interpolation diagnostic.
+              if single:
+                  col=np.argmax(yp,axis=1);out=np.zeros_like(yp);idx=np.arange(len(yp));out[idx,col]=yp[idx,col];yp=out
+              yf=local(R,A,P,cap,single)
+              # The same Y produced on the training clocks of each fresh material label is also
+              # evaluated on unseen times, with one shared mask checked at all 13 clocks.
+              yt=local(R[:,SEL],A[:,SEL],P,cap,single)
+              base=np.stack([s[2][4] for s in states],axis=1)
+              report=dict(d=d,cap=cap,single=single,times=ALL.tolist(),training_times=TRAIN.tolist(),history=hist,
+                          physical_before=summary(base),physical_after=summary(R),stored_shared=summary(output(R,A,P,yp)),
+                          label_fit_on_training_times=summary(output(R,A,P,yt)),joint_all_times=summary(output(R,A,P,yf)),
+                          max_invalid_interpolated_energy=float(invalid.max()),max_fixed_initial_trace_ppb=float(yf.sum(axis=1).max()),
+                          chart_nodes=len(R),any_admissible=int(valid.any(axis=1).sum()))
+              out=Path('shared-%d.json'%part);out.write_text(json.dumps(report,separators=(',',':'))+'\n')
+              npz=Path('shared-%d.npz'%part);np.savez_compressed(npz,t=TRAIN,c=cc,y=y,dirs=P,held_refit=yf)
+              print('SHARED_RESULT',json.dumps(report,separators=(',',':')),hashlib.sha256(out.read_bytes()).hexdigest(),hashlib.sha256(npz.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          SHARED
+      - name: Sample the true Gram and curvature on nested times and fixed labels
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          cat > geometry.py <<'GEOMETRY'
+          """Read actual physical R2311 positions and both fundamental forms on a fixed material grid."""
+          import hashlib,json
+          from pathlib import Path
+          import numpy as np
+          import commonwaves as C
+          
+          GRID=(57,39,53,.619)
+          NQ=GRID[2]
+          def main():
+              saved=np.load('shared-2.npz')
+              ts=np.r_[0.,saved['t']]
+              cs=np.vstack((np.zeros(saved['c'].shape[1]),saved['c']))
+              at=C.W.geom([C.CENTER,GRID])
+              def get(t):
+                  center,st=at(t)
+                  aa=C.words(center)
+                  c=np.array([np.interp(t,ts,col) for col in cs.T])
+                  cap=C.bounds(aa,C.W.WIDTH)@abs(c)
+                  return st,aa,c*(min(1.,np.min(C.CAP/(cap+1.e-20)))*(1.-1.e-12))
+              hot=set()
+              for t in np.unique(np.r_[C.ALL,.0078125,.046875,.09375,.34375,.6875,.90625]):
+                  st,aa,c=get(t)
+                  x,w,n,ii,r,_=st
+                  # Only the actual three-component Gram is needed for selecting the sample.
+                  ss=[]
+                  for l in range(0,len(x),500):
+                      z=slice(l,l+500)
+                      du=C.jets(x[z],w[z],aa,C.W.WIDTH)@c
+                      ss.extend(C.spec(r[z]+C.B.lin(w[z],du)+C.F.packed(du)/1.e9))
+                  picked=[]
+                  for k in np.argsort(ss)[::-1]:
+                      if all(max(abs(k//NQ-j//NQ),abs(k%NQ-j%NQ))>2 for j in picked):
+                          picked.append(int(k));hot.add(int(k))
+                          if len(picked)==5:break
+              # A reproducible net includes quieter material labels in both charts.
+              nr=GRID[0]+GRID[1]
+              net={a*NQ+b for a in np.linspace(1,nr-2,15,dtype=int) for b in range(1,NQ-1,7)}
+              ix=np.array(sorted(hot|net))
+              base=np.unique(np.r_[np.arange(65)/64,np.arange(33)/512,C.ALL])
+              audit=np.unique(np.r_[np.arange(193)/192,np.arange(97)/1536,base])
+              train=np.isin(audit,base)
+              rs=[];forms=[]
+              for j,t in enumerate(audit):
+                  st,aa,c=get(t)
+                  sub=tuple(v[ix] for v in st[:5])+(None,)
+                  r,ii=C.actual(sub,aa,c);rs.append(r);forms.append(ii)
+                  if j%40==0:print('MATERIAL_GEOMETRY',j,len(audit),len(ix),flush=True)
+              r=np.stack(rs,axis=1);ii=np.stack(forms,axis=1)
+              name=Path('material-directions.npz')
+              np.savez_compressed(name,t=audit,train=train,r=r,ii=ii,label=ix,hot=np.isin(ix,list(hot)),grid=GRID)
+              print('MATERIAL_GEOMETRY_DONE',len(ix),len(hot),len(audit),int(train.sum()),float(C.spec(r).max()),hashlib.sha256(name.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main()
+          GEOMETRY
+          python -u geometry.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2343-common-material
+          path: ${{ runner.temp }}/material-directions.npz
+  solve:
+    needs: geometry
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2343-common-material
+          path: ${{ runner.temp }}
+      - name: Bound the discrete optimal common energies and test independent times
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3
+          cat > angles.py <<'ANGLES'
+          """Minimax common nonnegative energies using spectral supporting planes and shared time controls."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.optimize import linprog
+          
+          SQ=np.sqrt(2.)
+          CONFIG=[(24,.06,5.,3000.,15.),(96,.006,50.,3000.,15.),(384,.0006,500.,3000.,15.),(768,.0006,500.,3000.,60.)]
+          def size(a):
+              x,b,z=a.T
+              return abs(x+z)*.5+np.hypot((x-z)*.5,b/SQ)
+          def dual(a):
+              x,b,z=a.T;d=np.hypot(x-z,SQ*b)
+              ca=(x-z)/np.maximum(d,1.e-300);si=SQ*b/np.maximum(d,1.e-300)
+              sg=np.where(x+z>=0.,1.,-1.)
+              return np.stack(((sg+ca)*.5,si/SQ,(sg-ca)*.5),axis=-1)
+          def run_label(r,ii,t,train,config,alltime):
+              nd,cut,ratio_bound,cap,effcap=config
+              theta=np.arange(nd)*np.pi/nd
+              a,b=np.cos(theta),np.sin(theta)
+              P=np.stack((a*a,SQ*a*b,b*b),axis=1)
+              V=np.stack((b*b,-SQ*a*b,a*a),axis=1)
+              h=ii@V.T
+              rh=np.divide(h[0],h,out=np.zeros_like(h),where=abs(h)>=cut)
+              safe=np.all((abs(h)>=cut)&(rh>=1/ratio_bound)&(rh<=ratio_bound),axis=0)
+              A=rh*rh-1.
+              scale=abs(A).max(axis=0)
+              safe&=scale>1.e-8
+              idx=np.where(safe)[0]
+              active=np.arange(len(t)) if alltime else np.flatnonzero(train)
+              radii=size(r);sc=float(radii[active].max());y=np.zeros(len(idx));low=0.;iters=0
+              if len(idx):
+                  P=P[idx];U=A[:,idx]/scale[idx]
+                  # The unknown x equals y times max_t |rho_t^2-1|. Both budgets
+                  # act on genuine nonnegative weights; coefficients have comparable scales.
+                  cuts=[np.r_[1/scale[idx],0.],np.r_[np.ones(len(idx)),0.]]
+                  rhs=[cap,effcap]
+                  def add(times,E):
+                      D=dual(E)
+                      H=(D@P.T)*U[times]
+                      cuts.extend(np.column_stack((H,-np.ones(len(H)))))
+                      rhs.extend(-np.sum(D*r[times],axis=1))
+                  start=active[np.argsort(radii[active])[-12:]]
+                  add(start,r[start])
+                  for it in range(48):
+                      obj=np.r_[np.zeros(len(idx)),1.]
+                      sol=linprog(obj,A_ub=np.asarray(cuts),b_ub=np.asarray(rhs),bounds=(0,None),method='highs',
+                                  options=dict(primal_feasibility_tolerance=1.e-9,dual_feasibility_tolerance=1.e-9))
+                      if not sol.success:raise RuntimeError(sol.message)
+                      x=sol.x[:-1];low=float(sol.x[-1]);iters=it+1
+                      e=r+(U*x)@P;v=size(e[active]);val=float(v.max())
+                      if val<sc:
+                          y=x.copy();sc=val
+                      if sc-low<.00015:break
+                      bad=np.where(v>low+.00006)[0];bad=bad[np.argsort(v[bad])[-12:]]
+                      if not len(bad):break
+                      add(active[bad],e[active[bad]])
+                  E=r+(U*y)@P
+                  weight=y/scale[idx];used=weight>1.e-10
+                  eigcost=np.sum(np.sqrt(2*weight)*np.max(abs(rh[:,idx]),axis=0))
+                  hmin=float(np.min(abs(h[:,idx[used]]))) if used.any() else None
+                  support=[[int(d),float(u)] for d,u in zip(idx[used],weight[used])]
+              else:
+                  E=r;hmin=None;eigcost=0.;support=[];low=sc
+              v=size(E);j=int(v.argmax())
+              return dict(admissible=len(idx),value=sc,lower=low,held=float(v[j]),time=float(t[j]),iterations=iters,
+                          reference=sum(a for _,a in support),effect=float(np.sum(y)),curvature_proxy=float(eigcost),
+                          min_transverse=hmin,support=support)
+          def main(part):
+              data=np.load('material-directions.npz');r,ii,t,tr=[data[k] for k in ('r','ii','t','train')]
+              out=[]
+              for i in range(part,len(r),8):
+                  base=size(r[i]);row=dict(label=int(data['label'][i]),hot=bool(data['hot'][i]),raw=float(base.max()),rawtime=float(t[base.argmax()]),costs=[])
+                  for config in CONFIG:
+                      coarse=run_label(r[i],ii[i],t,tr,config,False)
+                      dense=run_label(r[i],ii[i],t,tr,config,True)
+                      row['costs'].append([coarse,dense])
+                  out.append(row)
+                  print('SHARED_ANGLE',part,row['label'],row['raw'],[q[1]['held'] for q in row['costs']],flush=True)
+              p=Path('angles-%d.json'%part)
+              p.write_text(json.dumps(dict(config=CONFIG,times=t.tolist(),grid=data['grid'].tolist(),rows=out),separators=(',',':'))+'\n')
+              # Return exact extrema across the independent eight label lists, including off-training errors.
+              for k,conf in enumerate(CONFIG):
+                  for j in range(2):
+                      rows=[s['costs'][k][j] for s in out]
+                      im=max(range(len(rows)),key=lambda l:rows[l]['held']);v=rows[im]
+                      print('ANGLE_RESULT',part,k,j,json.dumps(dict(peak=v['held'],raw=out[im]['raw'],label=out[im]['label'],time=v['time'],
+                          worst_gap=max(z['value']-z['lower'] for z in rows),max_reference=max(z['reference'] for z in rows),
+                          peak_physical=max(z['raw'] for z in out),max_curvature_proxy=max(z['curvature_proxy'] for z in rows),
+                          max_usable=max(z['admissible'] for z in rows),support=v['support']),separators=(',',':')),flush=True)
+              print('ANGLE_DONE',part,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          ANGLES
+          python -u angles.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2343-time-uniform-angles-${{ matrix.part }}
+          path: ${{ runner.temp }}/angles-${{ matrix.part }}.json
