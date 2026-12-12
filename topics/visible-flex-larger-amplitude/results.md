@@ -83,3 +83,5 @@
 - [R2329](results/R2329-whole-time-exact-material-disks-at-any-finite-set-on-the-thick-sphere.md) 任意有限标点可各得正宽固定材料盘，全时精确同度量。整域 <.39 ppm，reach >.330799。盘外无趋零保证。
 
 - [R2333](results/R2333-three-new-physical-spline-fits-at-ten-times-on-the-fixed-sphere.md) R2301 的十个极值截面加新样条位置方向，三层独立格最坏 1.137824、1.088157、.902025 ppb。
+
+- [R2337](results/R2337-an-explicit-ambient-motion-normalizes-six-material-planes-at-every-time.md) 六个旧接触点全时真实缺陷 <3.829774 ppb，全时两两距离 >.05980471。显式外场同时配准六个完整切平面。
