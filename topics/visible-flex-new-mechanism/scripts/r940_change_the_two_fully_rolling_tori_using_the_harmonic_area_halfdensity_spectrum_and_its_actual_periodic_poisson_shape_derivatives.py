@@ -201,7 +201,7 @@ def main():
     for _,j,x,scale in sorted(pool,key=lambda a:a[0]):
         Y=rotate_clock_loads(K,M,x,d);Y=np.rint(scale*Y).astype(np.int64);row=rows[j];hi=F(*row['endpoint']['D_rational'])
         row['independent_intrinsic']=audit(Y,d,(53,59),.721,ref,rd,w,c,f,fd,independent);save()
-        inherit={k:0 for k in range(435) if hi<=cap[0] and np.array_equal(Y[k:k+2],K[k:k+2])};first=[int(e[0]) for e in row['independent']['arg']];bad=None
+        inherit={k:0 for k in range(435) if hi<=cap[0] and np.array_equal(Y[k:k+2],K[k:k+2])};first=[min(len(Y)-2,int(e[0])) for e in row['independent']['arg']];bad=None
         for k in dict.fromkeys(first+list(range(435))):
             if k in inherit:continue
             for v in (0.,.5,1.):
