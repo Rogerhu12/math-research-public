@@ -7,14 +7,9 @@ permissions:
   contents: read
   actions: read
 jobs:
-  science:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 290
-    strategy:
-      fail-fast: false
-      max-parallel: 2
-      matrix:
-        part: [0,1]
+    timeout-minutes: 20
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -32,60 +27,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-fit-input
-          run-id: 48899753979
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16587483860
-          merge-multiple: true
-          run-id: 48902020911
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/B-tile
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16595668723
-          merge-multiple: true
-          run-id: 48922288809
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/B-stairs
-      - uses: actions/download-artifact@v4
-        with:
-          artifact-ids: 16601326007
-          merge-multiple: true
-          run-id: 48929410407
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/B-adapt
-      - uses: actions/download-artifact@v4
-        if: matrix.part == 0
-        with:
-          artifact-ids: 16604669077
-          merge-multiple: true
-          run-id: 48943802191
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/B-previous
-      - uses: actions/download-artifact@v4
-        if: matrix.part == 0
-        with:
-          artifact-ids: 16610290937
-          merge-multiple: true
-          run-id: 48954924037
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/B-fine
-      - uses: actions/download-artifact@v4
-        if: matrix.part == 1
-        with:
-          artifact-ids: 16609797856
-          merge-multiple: true
-          run-id: 48949350509
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data/B-chrono
       - name: Restore only the exact upstream real-position basis evaluator
         run: |
           set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/data"
           cd "$RUNNER_TEMP/data"
           rev=efb352828529bdd7b284df2c529ab2d27a0fe1b9
           git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
@@ -102,9 +47,7 @@ jobs:
               return '\n'.join(lines[n.lineno-1:next(v.end_lineno for v in n.body if getattr(v,'name','')=='real')])
           Path('bmodel.py').write_text('import numpy as np\nfrom scipy.sparse import csr_matrix\nfrom scipy.interpolate import BSpline\n'+'\n'.join(source(k) for k in ('spline','geom_knots','rawbasis','Band'))+'\n')
           BMODEL
-      - name: Resolve the marked conformal registration and its remaining actual dilation on two B materials
-        env:
-          PART: ${{ matrix.part }}
+      - name: Freeze the marked real-position and material correction sources
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
@@ -121,7 +64,6 @@ jobs:
           assert code.count(old)==1
           Path('projection.py').write_text(textwrap.dedent(code.replace(old,new))+'\n')
           READ_SOURCE
-          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
           cat > conformal.py <<'CONFORMAL'
           """Marked conformal material registration of the two hard B surfaces and validation of its remaining dilation."""
           from pathlib import Path
@@ -344,108 +286,515 @@ jobs:
           if __name__=='__main__':run(int(sys.argv[1]))
           
           CONFORMAL
-          cat > affine.py <<'AFFINE'
-          """Signed physical curvature form from the connection and from independent spatial second jets."""
+          cat > schur.py <<'SCHUR'
+          """Global trace-free Schur complement for actual normal-directed spherical material fields."""
           import json,sys,hashlib
           from pathlib import Path
-          from numpy import pi
           import numpy as np
-          from scipy.interpolate import BSpline
-          from scipy.sparse import csr_matrix
-          from scipy.sparse.linalg import cg,LinearOperator
-          from scipy.linalg import cho_solve,cho_factor
+          from numpy import pi
+          from scipy.sparse import csr_matrix,kron,hstack,vstack,diags
+          from scipy.sparse.linalg import splu
+          from scipy.optimize import linprog
           import conformal as C
           P=C.P
-          eps=1.e-9
-          def plus(a,b):return a[0]+b[0],a[1]+b[1]
-          def neg(a):return -a[0],-a[1]
-          def mul(a,b):return a[0]*b[0],a[0]*b[1]+a[1]*b[0]+eps*a[1]*b[1]
-          def div(a,b):
-              x=a[0]/b[0];return x,(a[1]-x*b[1])/(b[0]+eps*b[1])
-          def root(a):
-              z=np.sqrt(a[0]);return z,a[1]/(z+np.sqrt(a[0]+eps*a[1]))
-          def spin(g,gu,gq,r,ru,rq,c):
-              E,F,G=[(g[...,i,j],r[...,i,j]) for i,j in ((0,0),(0,1),(1,1))];Eu,Fu,Gu=[(gu[...,i,j],ru[...,i,j]) for i,j in ((0,0),(0,1),(1,1))];Eq=(gq[...,0,0],rq[...,0,0])
-              a=root(E);b=div(F,a);cc=root(plus(G,neg(mul(b,b))));au=div(Eu,mul((2.,0.),a));aq=div(Eq,mul((2.,0.),a));bu=div(plus(Fu,neg(mul(b,au))),a)
-              cu=div(plus(Gu,neg(mul((2.,0.),mul(b,bu)))),mul((2.,0.),cc))
-              x=div(plus(aq,neg(plus(bu,mul((c,0.),b)))),cc);y=div(plus(mul(b,x),neg(plus(cu,mul((c,0.),cc)))),a)
-              return x[1],y[1]
-          def curvature(r,h,d,f,Q):
-              hh,p,pp=C.colat(r,d);s=np.sin(hh);c=np.cos(hh);fr=f[:,:,1];fq=f[:,:,2];a=f[:,:,3]/p[:,None,None]**2-fr*(pp/p**3)[:,None,None];ok=s>1.e-8;si=np.where(ok,s,1.)
+          def frame(h,q):
+              sh,ch=np.sin(h),np.cos(h);sq,cq=np.sin(q),np.cos(q)
+              return np.stack((sh*cq,sh*sq,ch),-1),np.stack((ch*cq,ch*sq,-sh),-1),np.stack((-sq,cq,np.zeros_like(sq)),-1)
+          def directions(at,level):
+              sites=[]
+              for nr,nq,width in ((8,6,.165),(14,10,.09),(12,10,.042))[:level+1]:
+                  hh=(np.arange(nr)+.5)/nr*pi/2
+                  if width<.05:
+                      hh=np.sort(np.r_[np.linspace(max(.012,at.seam-.095),min(pi/2-.012,at.seam+.095),8),.12,.55,1.21,1.48])
+                  q=(np.arange(nq)+.5)/nq*pi/2
+                  h,a=np.meshgrid(hh,q,indexing='ij');sites.extend(np.c_[h.ravel(),a.ravel(),np.full(h.size,width)])
+              sites=np.array(sites);x=at.eval(sites[:,0],sites[:,1]);u=x[:,15:21].reshape(-1,2,3);n=np.cross(u[:,0],u[:,1]);n/=np.linalg.norm(n,axis=1)[:,None]
+              e=frame(sites[:,0],sites[:,1])[0];return sites,e,n
+          def fields(h,q,model,co=None,second=False):
+              sites,e,n=model;f,du,dq=frame(h,q);kap=1/sites[:,2]**2;size=(len(h),len(e),3) if co is None else (len(h),3);rows=[np.zeros(size) for i in range(6 if second else 3)]
+              if co is not None and not np.any(co):return rows
+              for sx in (-1.,1.):
+                  for sy in (-1.,1.):
+                      for sz in (-1.,1.):
+                          sign=np.array([sx,sy,sz]);u=e*sign;normal=n*sign
+                          dot=f@u.T;ku=(du@u.T)*kap;kq=(dq@u.T)*kap;w=np.exp((dot-1)*kap)
+                          def put(i,z):
+                              if co is None:rows[i]+=z[:,:,None]*normal[None,:,:]
+                              else:rows[i]+=(z*co)@normal
+                          put(0,w);put(1,w*ku);put(2,w*kq)
+                          if second:
+                              k=dot*kap;put(3,w*(ku*ku-k));put(4,w*(ku*kq));put(5,w*(kq*kq-k))
+              return rows
+          def split(G):return [(G[...,0,0]+G[...,1,1])/2,(G[...,0,0]-G[...,1,1])/2,G[...,0,1]]
+          def tangent(x,h,q,b):
+              g0=C.unpack(x[...,:3]);W=np.linalg.inv(np.linalg.cholesky(g0));R=C.unpack(x[...,9:12]);G=g0+1.e-9*R;Gu=C.unpack(x[...,3:6]);Gq=C.unpack(x[...,6:9]);co=[Gu+2*np.cos(h)[:,None,None,None]*G,Gq]
+              for i,j in ((0,0),(0,1),(1,0),(1,1)):
+                  A=np.zeros((2,2));A[i,j]=1.;Y=A@G;co.append(Y+C.tr(Y))
+              sc=[split(W@f@C.tr(W)) for f in co];T=[]
+              mats=[]
+              for n,((B,D),(H,Hq)) in enumerate(zip(b.rad,b.ang)):
+                  mats.append([kron(a,csr_matrix(z),format='csr') for a,z in ((B,H),(D,H),(B,Hq))])
+              for j in range(3):
+                  blocks=[]
+                  for i in range(2):
+                      v=sum(A.multiply(sc[k][j].ravel()[:,None]) for A,k in zip(mats[i],(i,2+i,4+i)))
+                      blocks.append(v)
+                  p=np.column_stack([sum(s[j]*w[:,:,k] for k,s in enumerate(sc)).ravel() for w in b.P]);T.append(hstack([*blocks,csr_matrix(p)],format='csr'))
+              return np.array(split(W@R@C.tr(W))).reshape(3,-1),T,W
+          def physical_matrix(x,h,q,W,model):
+              f,q0=np.meshgrid(h,q,indexing='ij');X=f.ravel();Q=q0.ravel();U=x[...,15:21].reshape(-1,2,3);W=W.reshape(-1,2,2)
+              out=np.empty((3,len(X),len(model[0])))
+              for k in C.seg(len(X),272):
+                  F,a,b=fields(X[k],Q[k],model);pair=np.stack((a,b),axis=-2)
+                  u=W[k]@U[k];v=W[k,None]@pair;Z=v@C.tr(u[:,None]);G=Z+C.tr(Z);out[:,k]=np.asarray(split(G))
+              return out
+          def lp(raw,S,h,q):
+              nf=len(S[0][0]);z=np.zeros(nf);pc=[];yc=[];best=(np.inf,z.copy());trace=[]
+              # One extra degree is a genuine uniform spatial scale after all shifts.
+              group=np.array_split(np.arange(raw.shape[1]),max(16,len(h)//2))
+              for it in range(30):
+                  Y=raw+np.einsum('aij,j->ai',S,z,optimize=True);tf=np.hypot(Y[1],Y[2]);peak=np.abs(Y[0])+tf
+                  if peak.max()<best[0]:best=(float(peak.max()),z.copy())
+                  for sg in (-1.,1.):
+                      p=sg*Y[0]+tf;idx=np.unique(np.r_[np.argpartition(p,-35)[-35:],*[i[np.argmax(p[i])] for i in group]])
+                      d=np.maximum(tf[idx],1.e-18);u=Y[1,idx]/d;v=Y[2,idx]/d
+                      if not np.all(np.isfinite(u)):raise ArithmeticError('nonfinite eigenvector')
+                      mat=sg*S[0,idx]+u[:,None]*S[1,idx]+v[:,None]*S[2,idx];val=sg*raw[0,idx]+u*raw[1,idx]+v*raw[2,idx]
+                      pc.append(np.c_[mat,-np.ones(len(idx))]);yc.append(-val)
+                  r=linprog(np.r_[np.zeros(nf),1.],A_ub=np.concatenate(pc),b_ub=np.concatenate(yc),bounds=[(-.45,.45)]*(nf-1)+[(-.18,.18),(0,None)],method='highs',options={'primal_feasibility_tolerance':2.e-9,'dual_feasibility_tolerance':2.e-9});assert r.success,r.message
+                  trial=r.x[:-1];Z=raw+np.einsum('aij,j->ai',S,trial,optimize=True)
+                  for f in (.125,.25,.5,.75,1.):
+                      zz=(1-f)*Y+f*Z;v=float(np.max(abs(zz[0])+np.hypot(zz[1],zz[2])))
+                      if v<best[0]:best=(v,(1-f)*z+f*trial)
+                  trace.append([float(peak.max()),float(r.fun),best[0]]);z=trial
+                  if best[0]-r.fun<3.e-6:break
+              return best,trace
+          def train(at,level):
+              nr,fr,nq=( (32,9,51),(51,15,69),(71,21,87))[level];all=np.unique(np.r_[at.p[0],at.p[1],np.linspace(0,pi/2,163)])
+              kn=np.quantile(all,np.linspace(0,1,nr));kn=kn[np.r_[True,np.diff(kn)>1.e-7]];h=np.unique(np.r_[kn,kn[:-1]+.279*np.diff(kn),kn[:-1]+.714*np.diff(kn),all[::max(1,len(all)//nr)]])
+              q=np.linspace(0.,pi/2,nq);X,Q=np.meshgrid(h,q,indexing='ij');x=at.eval(X,Q);b=C.Basis(kn,fr,h,q);raw,T,W=tangent(x,h,q,b);raw[0]+=at.scale;model=directions(at,level);N=physical_matrix(x,h,q,W,model)
+              dh=(np.r_[0.,np.diff(h)]+np.r_[np.diff(h),0.])/2;wt=np.sqrt(dh/np.mean(dh)*(.04+np.sin(h)));wq=np.ones(len(q));wq[[0,-1]]=np.sqrt(.5);weights=(wt[:,None]*wq).ravel()
+              Ts=[A.multiply(b.scale[None,:]).tocsr() for A in T];F=vstack([a.multiply(weights[:,None]) for a in Ts[1:]],format='csr')
+              nrhs=np.vstack([np.c_[r,nn]*weights[:,None] for r,nn in zip(raw[1:],N[1:])]);H=(F.T@F).tocsc();gamma=max(H.diagonal().max(),1.e-10)*3.e-11;H=H+diags(np.full(H.shape[0],gamma),format='csc')
+              lu=splu(H,permc_spec='MMD_AT_PLUS_A');coef=lu.solve(-F.T@nrhs);del nrhs,F,H,lu
+              base=raw+np.stack([(a@coef[:,0]) for a in Ts]);schur=N+np.stack([a@coef[:,1:] for a in Ts]);unit=np.zeros((*base.shape,1));unit[0]=1.;schur=np.concatenate((schur,unit),axis=2)
+              (value,z),trace=lp(base,schur,h,q);co=b.scale*(coef[:,0]+coef[:,1:]@z[:-1]);norm=C.budget(kn,fr,co);fac=min(1.,.2/max(1.e-30,max(max(v[1:]) for v in norm)));assert fac>.99999
+              print('GLOBAL_NORMAL_DILATION_SCHUR',at.part,level,float(np.max(abs(raw[0])+np.hypot(raw[1],raw[2]))),float(np.max(abs(base[0])+np.hypot(base[1],base[2]))),value,trace[-1],float(np.max(abs(co))),flush=True)
+              return (kn,fr,co,model,z[:-1],float(z[-1])),dict(trace=trace,train=value,diffeo=norm,dimension=[len(co),len(z)])
+          def native_curvature(at,h,q,d,f):
+              r=C.invtheta(h,d);hh,p,pp=C.colat(r,d);s=np.sin(hh);co=np.cos(hh);U,G,_,_=C.metric_jets(f,r,d);Pr=f[:,:,1];Pq=f[:,:,2]
+              a=f[:,:,3]/p[:,None,None]**2-Pr*(pp/p**3)[:,None,None];ok=s>1.e-8;si=np.where(ok,s,1.)
               if d:
-                  ratio=np.where(ok,r/si,1/p);k1=np.where(ok,(1/p-r*c/si)/si,0.);k2=np.where(ok,(c/p-r/si)/si,0.)
-                  b=(ratio/p)[:,None,None]*f[:,:,4]+k1[:,None,None]*fq;z=ratio[:,None,None]**2*f[:,:,5]+k2[:,None,None]*fr
-              else:b=(f[:,:,4]/p[:,None,None]-c[:,None,None]*Q[:,:,1])/si[:,None,None];z=f[:,:,5]/si[:,None,None]**2+(c/si)[:,None,None]*Q[:,:,0]
-              n=np.cross(Q[:,:,0],Q[:,:,1]);det=np.sqrt(np.sum(n*n,axis=-1));n/=det[...,None]
-              dot=lambda v:np.sum(v*n,axis=-1)
-              return (dot(a)*dot(z)-dot(b)**2)/det,det
-          def native(part,t,h,q,d):
-              r=C.invtheta(h,d);f,b=P.mixed_geom(r,q,t,bool(d));f=f.astype(np.longdouble);b=b.astype(np.longdouble)
-              u,g,gu,gq=C.metric_jets(f,r,d);v,g0,gu0,gq0=C.metric_jets(b,r,d)
-              rr=(g-g0)/eps;ru=(gu-gu0)/eps;rq=(gq-gq0)/eps;c=np.cos(h)[:,None];s1,s2=spin(g0,gu0,gq0,rr,ru,rq,c)
-              K,J=curvature(r,h,d,f,u);K0,J0=curvature(r,h,d,b,v);sigma=(K-K0)/eps
-              out=np.concatenate((C.pack(g0),C.pack(gu0),C.pack(gq0),C.pack(rr),f[:,:,0],np.stack((s1,s2,sigma,K,K0,J0),axis=-1)),axis=-1)
-              return np.asarray(out,float)
-          class Solver:
-              def __init__(self,at,N,m,U):
-                  self.U=U;self.freq=2*np.arange(m+1);freq=self.freq;a=np.unique(np.r_[-U,0.,self.cyl(at.p[0]),self.cyl(at.p[1])]);a=a[(a>=-U)&(a<=0.)]
-                  mix=np.unique(np.r_[np.linspace(-U,0.,N),np.quantile(a,np.linspace(0.,1.,N))]);self.kn=mix[np.r_[True,np.diff(mix)>1.e-7]];self.kn[-1]=0.;br=np.unique(np.r_[self.kn,a]);br=br[np.r_[True,np.diff(br)>2.e-10]];br[-1]=0.
-                  K=np.r_[[self.kn[0]]*3,self.kn,[0.]*3];n=len(K)-4;A=np.zeros((n,n-2));A[1:-1]=np.eye(n-2);A[-1,-1]=1.;self.S=BSpline(K,A,3)
-                  pts,w=np.polynomial.legendre.leggauss(5);l=br[:-1];span=np.diff(br);u=(l[:,None]+(1+pts)*span[:,None]/2).ravel();dh=(span[:,None]*w/2).ravel()
-                  B,D=[csr_matrix(self.S(u,k)) for k in range(2)];q=np.linspace(0,pi/2,max(115,4*m+1));wq=np.full(len(q),pi/(2*(len(q)-1)));wq[[0,-1]]/=2;wt=dh[:,None]*wq;h=2*np.arctan(np.exp(u));hh,qq=np.meshgrid(h,q,indexing='ij');x=at.eval(hh,qq)
-                  cs=np.cos(q[:,None]*freq);sn=-np.sin(q[:,None]*freq)*freq;g=C.unpack(x[...,:3]);A=np.sqrt(np.linalg.det(g))[...,None,None]*np.linalg.inv(g)
-                  def apply(v):
-                      co=v.reshape(n-2,m+1);du=(D@co)@cs.T;dq=(B@co)@sn.T;fu=A[:,:,0,0]*du+A[:,:,0,1]*dq;fq=A[:,:,0,1]*du+A[:,:,1,1]*dq
-                      return (D.T@((fu*wt)@cs)+B.T@((fq*wt)@sn)).ravel()
-                  wu,wv,sigma,k,k0,J=np.moveaxis(x[...,15:21],-1,0);ss=np.sin(h)[:,None]**2;sw=float(np.sum(wt*J*ss))
-                  lost=float(np.sum(wt*sigma*ss));sigma=sigma-(lost/sw)*J
-                  rhs=[2*(B.T@((wt*wu)@sn)-D.T@((wt*wv)@cs)),2*(B.T@((wt*sigma*ss)@cs))]
-                  St=(D.T@D.multiply(dh[:,None])).toarray();Mass=(B.T@B.multiply(dh[:,None])).toarray()
-                  fac=[cho_factor((St+f*f*Mass)*(pi/(4 if f else 2))) for f in freq]
-                  def pre(z):
-                      z=z.reshape(n-2,m+1);return np.column_stack([cho_solve(ch,z[:,i]) for i,ch in enumerate(fac)]).ravel()
-                  count=(n-2)*(m+1);op=LinearOperator((count,count),matvec=apply,dtype=float);pc=LinearOperator((count,count),matvec=pre,dtype=float)
-                  self.states=[];reports=[]
-                  for R in rhs:
-                      b=R.ravel();steps=[0]
-                      def cb(z):steps[0]+=1
-                      z,info=cg(op,b,M=pc,rtol=9.e-10,atol=1.e-13,maxiter=400,callback=cb);cc=z.reshape(n-2,m+1);p=(B@cc)@cs.T;shift=-np.log1p(np.sum(wt*ss*J*np.expm1(eps*p))/sw)/eps
-                      self.states.append((cc,float(shift)));reports.append([int(info),steps[0],float(np.linalg.norm(op@z-b)/max(1.e-20,np.linalg.norm(b))),float(shift)])
-                  self.rep=dict(solves=reports,curvature_integral_error_ppb=lost,physical_quadrant_area=sw)
-                  print('NATIVE_SIGNED_CURVATURE_POISSON',N,m,U,self.rep,flush=True)
-              @staticmethod
-              def cyl(h):return np.log(np.maximum(np.tan(h/2),1.e-80))
-              def eval(self,h,q):
-                  u=np.clip(self.cyl(h),-self.U,0.);S=self.S(u);cs=np.cos(q[:,None]*self.freq)
-                  return [(S@co)@cs.T+s for co,s in self.states]
+                  ratio=np.where(ok,r/si,1/p);k1=np.where(ok,(1/p-r*co/si)/si,0.);k2=np.where(ok,(co/p-r/si)/si,0.)
+                  b=(ratio/p)[:,None,None]*f[:,:,4]+k1[:,None,None]*Pq;c=ratio[:,None,None]**2*f[:,:,5]+k2[:,None,None]*Pr
+              else:
+                  b=(f[:,:,4]/p[:,None,None]-co[:,None,None]*U[:,:,1])/si[:,None,None];c=f[:,:,5]/si[:,None,None]**2+(co/si)[:,None,None]*U[:,:,0]
+              return U,np.stack((a,b,c),axis=2)
+          def validate(at,states,lv):
+              frac=(.358,.731)[lv];n=(199,271)[lv];q=np.r_[0.,(np.arange(n)+frac)*pi/(2*n),pi/2];stats=[C.stat() for _ in states];checks=np.zeros(len(states));cur=np.zeros(len(states));cost=np.zeros((len(states),3));native_checks=np.zeros(len(states))
+              for d,p in enumerate(at.p):
+                  hh=np.unique(np.r_[p,p[:-1]+frac*np.diff(p)])
+                  for ix in C.seg(len(hh),4):
+                      h=hh[ix];X,Q=np.meshgrid(h,q,indexing='ij');r=C.invtheta(h,d);f,b=P.mixed_geom(r,q,at.t,bool(d));U,H=native_curvature(at,h,q,d,f);source=at.eval(X,Q)
+                      for j,(kn,fr,co,model,z,scale) in enumerate(states):
+                          v=C.Basis(kn,fr,h,q).forward(co,True);a,bb,au,bu,aq,bq=np.moveaxis(v,-1,0);K,Y=C.move(X,Q,a,bb);raw=at.eval(K,Y);shift=raw[...,15:21].reshape(U.shape);W=np.linalg.inv(np.linalg.cholesky(C.unpack(source[...,:3])))
+                          da=a*1.e-9;fac=1/(np.cosh(da)-np.cos(X)*np.sinh(da));J=np.stack((au,bu,aq,bq),-1).reshape(W.shape)*1.e-9+np.eye(2)
+                          _,aa,bb=fields(K.ravel(),Y.ravel(),model,z);V=np.stack((aa,bb),axis=1).reshape(U.shape)
+                          B=W@J*fac[...,None,None];Z=B@V;Bt=B@shift;extra=Z@C.tr(Bt);extra+=C.tr(extra).copy()+1.e-9*Z@C.tr(Z)
+                          gg=C.actual(at,X,Q,v,source)+(1+at.scale*1.e-9)*extra;gg=(1+scale*1.e-9)*gg+scale*np.eye(2);C.add(stats[j],gg,d,h,q)
+                          v0=fields(X.ravel(),Q.ravel(),model,z,True);pos=v0[0].reshape(X.shape+(3,));dv=np.stack(v0[1:3],axis=1).reshape(U.shape);dd=np.stack(v0[3:],axis=1).reshape(H.shape);cost[j]=np.maximum(cost[j],[np.max(np.linalg.norm(t,axis=-1)) for t in (pos,dv,dd)])
+                          UU=U+1.e-9*dv;nn=np.cross(UU[:,:,0],UU[:,:,1]);nn/=np.linalg.norm(nn,axis=-1,keepdims=True);ii=np.einsum('...ka,...a->...k',H+1.e-9*dd,nn);G=UU@C.tr(UU);W1=np.linalg.inv(np.linalg.cholesky(G));cur[j]=max(cur[j],float(np.max(abs(np.linalg.eigvalsh(W1@C.unpack(ii)@C.tr(W1)))))/np.sqrt((1+scale*1.e-9)*(1+at.scale*1.e-9)))
+                          if len(ix) and ix[0]%12==0:
+                              k=np.arange(len(h));l=((k+ix[0])*71+17)%len(q);D=C.direct(at,K[k,l],Y[k,l]);native_checks[j]=max(native_checks[j],float(np.max(abs(D[:,15:21]-raw[k,l,15:21]))))
+                              source2=C.direct(at,X[k,l],Q[k,l]);WW=np.linalg.inv(np.linalg.cholesky(C.unpack(source2[:,:3])));B2=WW@J[k,l]*fac[k,l,None,None];Z2=B2@V[k,l];B2=B2@D[:,15:21].reshape(-1,2,3);G2=Z2@C.tr(B2);G2=G2+C.tr(G2)+1.e-9*Z2@C.tr(Z2);G2=C.actual(at,X[k,l],Q[k,l],v[k,l],source2,True)+(1+at.scale*1.e-9)*G2;G2=(1+scale*1.e-9)*G2+scale*np.eye(2);checks[j]=max(checks[j],float(np.max(abs(G2-gg[k,l]))))
+              for k,ret in enumerate(stats):ret['rms']=np.sqrt(np.asarray(ret.pop('ss'))/ret['n']).tolist();print('TRUE_SPHERE_SCHUR_DILATION',at.part,lv,k,ret['max'],ret['tf'],ret['lambda_lo'],ret['lambda_hi'],ret['rms'],ret['at'],cur[k],cost[k],native_checks[k],flush=True)
+              return dict(actual=stats,curvature_abs=cur.tolist(),world_jet_ppb=cost.tolist(),native_shifted_tangent_check=native_checks.tolist(),native_full_gram_check_ppb=checks.tolist())
           def run(part):
-              C.native=native;ts,inputs=P.load_B(part);at=C.Atlas(part,ts[0]);out=[];data={}
-              for i,(n,m,U) in enumerate(((28,10,9.),(53,22,13.),(92,39,17.))):
-                  model=Solver(at,n,m,U);rr=[]
-                  for lv in (0,1):
-                      frac=(.283,.723)[lv];nq=(217,301)[lv];q=np.r_[0.,(np.arange(nq)+frac)/nq*pi/2,pi/2];lo=np.full(5,1.e7);hi=-lo.copy();pos=[None]*5;err=0.;stats=np.zeros(5);cnt=0;gmax=0.
-                      for d,p in enumerate(at.p):
-                          hh=np.unique(np.r_[p,p[:-1]+frac*np.diff(p)])
-                          for ix in C.seg(len(hh),10):
-                              h=hh[ix];X,Q=np.meshgrid(h,q,indexing='ij');x=at.eval(X,Q);u,v=model.eval(h,q);g=C.unpack(x[...,:3]);r=C.unpack(x[...,9:12]);W=np.linalg.inv(np.linalg.cholesky(g));R=W@r@C.tr(W);e=R[...,0,0]+R[...,1,1]+eps*np.linalg.det(R);J=e/(1+np.sqrt(1+eps*e));J=(1+eps*at.scale)*J+at.scale
-                              L=[u,v,u-v,u-J,J];gmax=max(gmax,float(np.max(np.hypot(.5*(R[...,0,0]-R[...,1,1]),R[...,0,1]))))
-                              for k,z in enumerate(L):
-                                  l,w=np.unravel_index(np.argmax(abs(z)),z.shape)
-                                  if abs(z[l,w])>max(abs(lo[k]),abs(hi[k])) or pos[k] is None:pos[k]=[int(d),float(h[l]),float(q[w]),float(z[l,w])]
-                                  lo[k]=min(lo[k],z.min());hi[k]=max(hi[k],z.max());stats[k]+=(z*z).sum()
-                              cnt+=u.size
-                      print('ACTUAL_SCALAR_PREDICTION',part,i,lv,lo,hi,np.sqrt(stats/cnt),pos,gmax,flush=True);rr.append(dict(lo=lo.tolist(),hi=hi.tolist(),rms=np.sqrt(stats/cnt).tolist(),peaks=pos,raw_deviator_max=gmax,n=cnt))
-                  out.append(dict(size=[n,m,U],linear=model.rep,audit=rr))
-                  for j,(co,shift) in enumerate(model.states):data['co%d_%d'%(i,j)]=co;data['mean%d_%d'%(i,j)]=shift
-                  data['kn%d'%i]=model.kn;data['freq%d'%i]=model.freq
-              p=Path('actual-scalar-curvature-B-%d'%part);np.savez_compressed(p.with_suffix('.npz'),**data);sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest();p.with_suffix('.json').write_text(json.dumps(dict(t=ts[0],inputs=inputs,area_scale_ppb=at.scale,models=out,coeff_sha=sha(p.with_suffix('.npz'))),allow_nan=False)+'\n')
-              print('ACTUAL_CURVATURE_POTENTIAL_SHA',part,sha(p.with_suffix('.json')),sha(p.with_suffix('.npz')),flush=True)
+              ts,inp=P.load_B(part);at=C.Atlas(part,ts[0]);states=[];reps=[];payload={};kind=int(sys.argv[2])
+              for i in (kind,):
+                  st,rec=train(at,i);states.append(st);reps.append(rec);kn,fr,co,(sites,e,n),z,s=st;payload=dict(kn=kn,fr=fr,tangent=co,sites=sites,centers=e,normals=n,weights=z,scale=s)
+              kn,fr,co,model,z,s=states[0];states.insert(0,(kn,fr,0*co,model,0*z,0.));out=[validate(at,states,k) for k in (0,1)]
+              p=Path('true-schur-B-%d-%d'%(part,kind));np.savez_compressed(p.with_suffix('.npz'),**payload);sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+              p.with_suffix('.json').write_text(json.dumps(dict(t=ts[0],inputs=inp,area_scale_ppb=at.scale,training=reps,data=out,coeff_sha=sha(p.with_suffix('.npz'))),allow_nan=False)+'\n')
+              print('TRUE_SCHUR_B_SHA256',part,kind,sha(p.with_suffix('.npz')),sha(p.with_suffix('.json')),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           
-          AFFINE
+          SCHUR
+          cat > bridge.py <<'BRIDGE'
+          """A continuous, endpoint-fixed conformal registration and physical position correction on bridge 36."""
+          import sys,json,hashlib
+          from pathlib import Path
+          from functools import lru_cache
+          import numpy as np
+          from numpy import pi
+          from scipy.interpolate import CubicSpline
+          from scipy.sparse import vstack,diags
+          from scipy.sparse.linalg import splu
+          import conformal as C
+          import schur as H
+          import bmodel as B
+          P=C.P
+          left=.625;right=31/48.
+          def file(name,sha):
+              p=Path(name)/'coupled-state.npz';assert hashlib.sha256(p.read_bytes()).hexdigest()==sha
+              with np.load(p,allow_pickle=False) as f:return {k:f[k] for k in f.files}
+          def lob(n):
+              z=(1-np.cos(np.arange(n+1)*pi/n))/2;z[0]=0.;z[-1]=1.;z[n//2]=.5;return z
+          def card(z,u):
+              j=np.flatnonzero(abs(z-u)<2.e-14)
+              if len(j):return np.eye(len(z))[j[0]]
+              w=(-1.)**np.arange(len(z));w[[0,-1]]/=2.;w/=u-z;return w/w.sum()
+          def setup():
+              global PACK,C8,INPUT,KN
+              _,base=P.load_B(1);a=file('B-left','eb1a9c3fd2b5816a367bcf67289563d3ce83a96df2a60b4a4ed3aa42a75caa51');b=P.BWORDS[3]
+              bridge=file('B-bridge','de3815a4728f7ba8ba6a7802494f3611cc6ef3fcbf0bbf7b366026c75cb20dc2')
+              n=list(bridge['ids']).index(36);assert np.array_equal(bridge['ts'][36:38],[left,right]);C8=bridge['C'][n]
+              assert len(C8)==9 and not np.any(C8[[0,-1]]) and np.array_equal(a['xk'],b['xk']) and np.array_equal(a['yk'],b['yk'])
+              PACK=[];q0=lambda f,t:CubicSpline(np.r_[0.,f['ts']],np.eye(len(f['ts'])+1),axis=0)(t)
+              for f in P.BWORDS[:3]:
+                  l,r=[q0(f,t) for t in [left,right]];peak=float(f['peak'])
+                  if 'ini' in f:PACK.append((f['ini'],peak,f['z0'],l[0]*f['z0'],r[0]*f['z0'],False))
+                  PACK.append((f['cfg'],peak,None,l[1:]@f['Z'],r[1:]@f['Z'],False))
+              zl=a['Z'][list(a['ts']).index(left)];zr=b['Z'][list(b['ts']).index(right)]
+              assert np.array_equal(a['cfg'],b['cfg']) and C8.shape[1:]==zl.shape
+              PACK.append((b['cfg'],-1.,None,zl,zr,True))
+              INPUT=base+['eb1a9c3fd2b5816a367bcf67289563d3ce83a96df2a60b4a4ed3aa42a75caa51','de3815a4728f7ba8ba6a7802494f3611cc6ef3fcbf0bbf7b366026c75cb20dc2']
+              KN=[]
+              for d in (0,1):
+                  span=P.S.geom.R if d else P.S.X;z=[P.S.yk if d else P.S.xk]
+                  for cfg,k,*_ in PACK:
+                      B.peak=k;z.append(B.geom_knots(int(cfg[d]),span))
+                  a0=np.unique(np.r_[*z]);KN.append(np.unique(C.colat(a0,d)[0]))
+              print('TRUE_BRIDGE_36_INPUTS',left,right,INPUT,[len(z) for z in KN],flush=True)
+          @lru_cache(144)
+          def controls(idx,t):
+              cfg,k,ini,l,r,b=PACK[idx]
+              if t==0.:return ini
+              u=(t-left)/(right-left);v=(1-u)*l+u*r
+              if b:v=v+card(lob(8),u)@C8
+              return v
+          def jets(h,q,d,times):
+              r=C.invtheta(h,d);R=P.S.geom.R;X=P.S.X
+              xx=np.unique(np.r_[0.,X] if d else np.r_[0.,r,X]);yy=np.unique(np.r_[0.,r/R,1.] if d else [0.,.85,1.]);grid=(xx,yy,q);ix=len(xx)+np.searchsorted(yy,r/R) if d else np.searchsorted(xx,r)
+              op=P.S.operators(grid,P.L,59,32);allts=[0.]+list(times);ans=[(op.baseline(t)+op.real(P.curve(t)))[ix].copy() for t in allts];del op
+              for j,(cfg,k,*_) in enumerate(PACK):
+                  B.peak=k;Z=B.Band(cfg,grid)
+                  for a,t in zip(ans,allts):
+                      z=controls(j,float(t))
+                      if z is not None:a+=Z.real(z,True)[ix]
+                  del Z
+              return ans
+          def table(h,q,d,times):
+              r=C.invtheta(h,d);out=jets(h,q,d,times);b=out[0];V,g0,gu,gq=C.metric_jets(b,r,d);tab=[]
+              for f in out[1:]:
+                  U,g,_,_=C.metric_jets(f,r,d);dif=(U-V).astype(np.longdouble);ss=(U+V).astype(np.longdouble);R=np.asarray(.5e9*(dif@C.tr(ss)+ss@C.tr(dif)),float)
+                  tab.append(np.concatenate((C.pack(g0),C.pack(gu),C.pack(gq),C.pack(R),f[:,:,0],U.reshape(U.shape[:2]+(6,))),axis=-1))
+              return tab
+          def gridtables(h,q,times):
+              seam=C.colat(np.array([P.S.X]),0)[0][0];T=np.empty((len(times),len(h),len(q),21))
+              for d in (0,1):
+                  ix=np.flatnonzero((h<seam)==d)
+                  for iz in C.seg(len(ix),28):
+                      if len(iz):T[:,ix[iz]]=table(h[ix[iz]],q,d,times)
+              return T
+          def model_at(mid,grade):
+              simple=type('Atlas',(),{})();simple.seam=C.colat(np.array([P.S.X]),0)[0][0]
+              def evoke(a,b):
+                  ix=np.argsort(a);ret=np.empty((len(a),21))
+                  for zz in C.seg(len(a),12):
+                      w=ix[zz];v=gridtables(a[w],b[w],[mid])[0];ret[w]=v[np.arange(len(w)),np.arange(len(w))]
+                  return ret
+              simple.eval=evoke;return H.directions(simple,grade)
+          def train(grade):
+              u=lob((8,16)[grade]);ts=left+(right-left)*u;ts[0]=left;ts[-1]=right
+              nr,fr,nq=((29,8,51),(44,13,67))[grade];knots=np.unique(np.r_[KN[0],KN[1],np.linspace(0,pi/2,166)]);kn=np.quantile(knots,np.linspace(0.,1.,nr));kn=kn[np.r_[True,np.diff(kn)>1.e-7]]
+              h=np.unique(np.r_[kn,kn[:-1]+.31*np.diff(kn),kn[:-1]+.73*np.diff(kn),knots[::max(1,len(knots)//nr)]]);q=np.linspace(0.,pi/2,nq);data=gridtables(h,q,ts)
+              base=data[0].copy();base[:,:,9:12]=0.;b=C.Basis(kn,fr,h,q);_,T,W=H.tangent(base,h,q,b);model=model_at((left+right)/2,grade);nt=len(model[0])
+              dh=(np.r_[0.,np.diff(h)]+np.r_[np.diff(h),0.])/2;wq=np.ones(nq);wq[[0,-1]]=np.sqrt(.5);weights=(np.sqrt(dh/np.mean(dh)*(.05+np.sin(h)))[:,None]*wq).ravel()
+              TT=[v.multiply(b.scale[None,:]).tocsr() for v in T];F=vstack([a.multiply(weights[:,None]) for a in TT[1:]],format='csr');A=(F.T@F).tocsc();reg=max(A.diagonal().max(),1.e-10)*3.e-11;LU=splu(A+diags(np.full(A.shape[0],reg),format='csc'),permc_spec='MMD_AT_PLUS_A')
+              Z=[];trace=[];endcheck=0.
+              # The time pieces use the common physical tangent/normal kernels and a single material basis at every internal clock.
+              for j,(t,x) in enumerate(zip(ts,data)):
+                  raw=np.asarray(H.split(W@C.unpack(x[...,9:12])@C.tr(W))).reshape(3,-1);n=H.physical_matrix(x,h,q,W,model)
+                  rhs=np.vstack([np.c_[r,Y]*weights[:,None] for r,Y in zip(raw[1:],n[1:])]);w=LU.solve(-F.T@rhs);ref=raw+np.stack([L@w[:,0] for L in TT]);res=n+np.stack([L@w[:,1:] for L in TT]);unit=np.zeros((*ref.shape,1));unit[0]=1.;res=np.concatenate((res,unit),axis=2)
+                  amp=max(1.,np.max(abs(raw[0])+np.hypot(raw[1],raw[2]))/.04);(v,co),hist=H.lp(ref/amp,res,h,q);co*=amp
+                  tangent=b.scale*(w[:,0]+w[:,1:]@co[:-1]);v*=amp;row=np.r_[tangent,co]
+                  if j in (0,len(ts)-1):row*=0.
+                  Z.append(row);trace.append([float(t),float(amp),float(v),hist[-1],float(np.max(abs(raw[0])+np.hypot(raw[1],raw[2])))])
+                  print('TRAINED_ENDPOINT_FIXED_BRIDGE_NORMAL',grade,j,trace[-1],flush=True)
+              r=np.array([.0,.341,1.354,2.787]);hh=C.colat(r,0)[0];qq=np.array([0.,.473,1.38]);v=jets(hh,qq,0,[right]);f,g=P.mixed_geom(r,qq,right,False);endcheck=max(np.max(abs(v[1]-f)),np.max(abs(v[0]-g)));assert endcheck<3.e-10,(endcheck,)
+              Z=np.asarray(Z);ntan=Z.shape[1]-nt-1;bd=np.asarray([C.budget(kn,fr,z[:ntan]) for z in Z]);assert np.max(bd[:,:,1:])<.2
+              p=Path('bridge-real-controls-%d'%grade);sites,e,norm=model;np.savez_compressed(p.with_suffix('.npz'),kn=kn,fr=fr,u=u,Z=Z,sites=sites,e=e,norm=norm)
+              sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest();p.with_suffix('.json').write_text(json.dumps(dict(inputs=INPUT,interval=[left,right],endpoint_jet_check=float(endcheck),linear=trace,diffeomorphism=np.max(bd,axis=0).tolist(),coeff_sha=sha(p.with_suffix('.npz'))),allow_nan=False)+'\n')
+              print('TRUE_CONTINUOUS_BRIDGE_CONTROLS',grade,sha(p.with_suffix('.npz')),sha(p.with_suffix('.json')),flush=True)
+          class Patch:
+              def __init__(self,h,q,states,ts,d):
+                  self.scale=0.;self.h=h;self.q=q;self.ts=ts;self.lists=[];self.tables=[];self.z=np.array([0.,.25,.75,1.]);self.w=np.array([-1.,2.,-2.,1.])/3;self.reg=(q[1]-q[0]);self.nq=len(q)-1
+                  self.w=1/np.prod(self.z[:,None]-self.z[None,:]+np.eye(4),axis=1)
+                  reach=np.zeros(len(h));X,Q=np.meshgrid(h,q,indexing='ij')
+                  for vv in states:
+                      for v in vv:
+                          H1,_=C.move(X,Q,v[...,0],v[...,1]);reach=np.maximum(reach,abs(H1-X).max(axis=1))
+                  reach=reach*1.09+2.e-12
+                  knots=np.unique(np.r_[KN[0],KN[1],0.,pi/2]);seam=C.colat(np.array([P.S.X]),0)[0][0];sub=[];nodes=[]
+                  for a,r in zip(h,reach):
+                      l=max(0.,a-r);u=min(pi/2,a+r);b=np.unique(np.r_[l,knots[(knots>l)&(knots<u)],a,u]);b=b[np.r_[True,np.diff(b)>7.e-16]]
+                      if len(b)<2:b=np.array([l,u])
+                      self.lists.append(b);p=(b[:-1,None]+np.diff(b)[:,None]*self.z).ravel();nodes.append(p)
+                  keys=np.unique(np.concatenate(nodes));self.keys=keys
+                  # Evaluate the real source at each radial interpolation site. Signed metric increments and physical tangents are kept separately.
+                  for t in ts:self.tables.append(np.empty((len(keys),len(q),21)))
+                  for side in (0,1):
+                      ids=np.flatnonzero((keys<seam)==side)
+                      for ks in C.seg(len(ids),24):
+                          if not len(ks):continue
+                          ii=ids[ks];D=table(keys[ii],q,side,ts)
+                          for target,values in zip(self.tables,D):target[ii]=values
+                  self.idx=[np.searchsorted(keys,p).reshape(-1,4) for p in nodes];self.it=0
+              def eval(self,h,q):
+                  sh=h.shape;out=np.empty(sh+(21,))
+                  for i in range(len(h)):
+                      b=self.lists[i];j=np.clip(np.searchsorted(b,h[i],side='right')-1,0,len(b)-2);v=(h[i]-b[j])/(b[j+1]-b[j]);R=C.bary(self.z,np.clip(v,0.,1.),self.w)
+                      y=np.clip(q[i]/self.reg,0,self.nq);l=np.clip(y.astype(int)-4,0,self.nq-9);A=C.bary(np.arange(10),y-l,(-1.)**np.arange(10)*[1,9,36,84,126,126,84,36,9,1])
+                      raw=self.tables[self.it][self.idx[i][j,:,None],(l[:,None]+np.arange(10))[:,None,:]];out[i]=np.einsum('ij,ik,ijkv->iv',R,A,raw,optimize=True)
+                  return out
+          def held(grade,part):
+              p=Path('fit')/('bridge-real-controls-%d.npz'%grade)
+              with np.load(p) as f:kn=f['kn'];fr=int(f['fr']);u=f['u'];Z=f['Z'];model=(f['sites'],f['e'],f['norm'])
+              allu=np.unique(np.r_[lob(16),(.017+(np.arange(17)+.319)/17*.965),.61845,.95,.99]);uu=np.array_split(allu,6)[part];ts=left+(right-left)*uu;ts=np.where(uu==0.,left,np.where(uu==1,right,ts));nt=len(model[0]);N=Z.shape[1]-nt-1
+              def interpolate(v,step):
+                  a=u[::step];b=Z[::step];i=np.clip(np.searchsorted(a,v,'right')-1,0,len(a)-2);s=(v-a[i])/(a[i+1]-a[i]);return (1-s)*b[i]+s*b[i+1]
+              coeff=[[np.zeros_like(Z[0]),interpolate(v,2),interpolate(v,1)] for v in uu];allrep=[];pinned=[]
+              for lv,frac in enumerate((.327,.769)):
+                  nq=(187,256)[lv];q=np.linspace(0.,pi/2,nq+1);stats=[[C.stat() for j in range(3)] for t in ts];cur=np.zeros((len(ts),3));budget=np.zeros((len(ts),3,3));cross=np.zeros((len(ts),3))
+                  for d in (0,1):
+                      k=KN[d];idx=np.unique(np.rint(np.linspace(0,len(k)-1,min(len(k),(123,177)[lv]))).astype(int));ix0=idx[idx<len(k)-1];hh=np.unique(np.r_[k[idx],k[ix0]+frac*np.diff(k)[ix0]])
+                      for ib in C.seg(len(hh),5):
+                          h=hh[ib];b=C.Basis(kn,fr,h,q);X,Q=np.meshgrid(h,q,indexing='ij');vv=[[b.forward(z[:N],True) for z in row] for row in coeff];patch=Patch(h,q,vv,ts,d)
+                          raw=jets(h,q,d,ts)
+                          for it,t in enumerate(ts):
+                              patch.it=it;source=patch.eval(X,Q);U,H0=H.native_curvature(patch,h,q,d,raw[it+1])
+                              for j,z in enumerate(coeff[it]):
+                                  v=vv[it][j];co=z[N:-1];s=z[-1];a,bb,au,bu,aq,bq=np.moveaxis(v,-1,0);K,Y=C.move(X,Q,a,bb);ptr=patch.eval(K,Y);shift=ptr[...,15:21].reshape(U.shape);W=np.linalg.inv(np.linalg.cholesky(C.unpack(source[...,:3])));fct=1/(np.cosh(a*1.e-9)-np.cos(X)*np.sinh(a*1.e-9));T=np.stack((au,bu,aq,bq),-1).reshape(W.shape)*1.e-9+np.eye(2)
+                                  _,aa,bb=H.fields(K.ravel(),Y.ravel(),model,co);dv=np.stack((aa,bb),axis=1).reshape(U.shape);L=W@T*fct[...,None,None];D=L@dv;U1=L@shift;add=D@C.tr(U1);add=add+C.tr(add)+1.e-9*D@C.tr(D);G=C.actual(patch,X,Q,v,source)+add;G=(1+s*1.e-9)*G+s*np.eye(2);C.add(stats[it][j],G,d,h,q)
+                                  z0=H.fields(X.ravel(),Q.ravel(),model,co,True);pos=z0[0];dw=np.stack(z0[1:3],axis=1).reshape(U.shape);dd=np.stack(z0[3:],axis=1).reshape(H0.shape);budget[it,j]=np.maximum(budget[it,j],[np.max(np.linalg.norm(f,axis=-1)) for f in (pos,dw,dd)])
+                                  V=U+1.e-9*dw;n=np.cross(V[:,:,0],V[:,:,1]);n/=np.linalg.norm(n,axis=-1,keepdims=True);ii=np.einsum('...ka,...a->...k',H0+1.e-9*dd,n);Wr=np.linalg.inv(np.linalg.cholesky(V@C.tr(V)));cur[it,j]=max(cur[it,j],float(np.max(abs(np.linalg.eigvalsh(Wr@C.unpack(ii)@C.tr(Wr)))))/np.sqrt(1+s*1.e-9))
+                                  if j==2 and ib[0]%(8*len(ib))==0 and it==0:
+                                      i=len(h)//2;l=(103*int(ib[0])+31)%len(q);ha=float(K[i,l]);qa=float(Y[i,l]);ds=int(ha<C.colat(np.array([P.S.X]),0)[0][0]);e=table(np.array([ha]),np.array([qa]),ds,[t])[0][0,0]
+                                      cross[it,j]=max(cross[it,j],float(np.max(abs(ptr[i,l,9:12]-e[9:12]))))
+                  for it,t in enumerate(ts):
+                      for j,st in enumerate(stats[it]):st['rms']=np.sqrt(np.array(st.pop('ss'))/st['n']).tolist()
+                      print('ACTUAL_WHOLE_BRIDGE_REGISTRATION',grade,part,lv,float(uu[it]),float(t),[(z['max'],z['tf'],z['lambda_lo'],z['lambda_hi'],z['at']) for z in stats[it]],cur[it],budget[it].max(),cross[it].max(),flush=True)
+                  allrep.append(dict(rows=stats,curvature=cur.tolist(),native_world_jets_ppb=budget.tolist(),shifted_signed_source_check_ppb=cross.tolist()))
+              p=Path('bridge-conformal-check-%d-%d.json'%(grade,part));p.write_text(json.dumps(dict(inputs=INPUT,u=uu.tolist(),t=ts.tolist(),grade=grade,checks=allrep),allow_nan=False)+'\n');print('ACTUAL_BRIDGE_AUDIT_SHA',grade,part,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':
+              setup()
+              if sys.argv[1]=='train':train(int(sys.argv[2]))
+              else:held(int(sys.argv[2]),int(sys.argv[3]))
+          
+          BRIDGE
+          cat > run-bridge.sh <<'WATCHER'
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
           export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
-          python -u affine.py "$PART"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u bridge.py "$@" &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for ix in $(seq 1 160); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 15
+            done
+            if kill -0 "$pid" 2>/dev/null; then
+              git -C "$RUNNER_TEMP/readout-repo" pull --quiet --rebase origin main
+              git -C "$RUNNER_TEMP/readout-repo" diff 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+              date -u
+            fi
+          done
+          wait "$pid"
+          WATCHER
+          python -m py_compile conformal.py schur.py bridge.py projection.py bmodel.py
       - uses: actions/upload-artifact@v4
         with:
-          name: actual-scalar-curvature-B-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/actual-scalar-curvature-B-*
+          name: marked-bridge-36-frozen-source
+          path: |
+            ${{ runner.temp }}/data/*.py
+            ${{ runner.temp }}/data/run-bridge.sh
+  train:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        grade: [0,1]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16587483860
+          merge-multiple: true
+          run-id: 48902020911
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-tile
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16595668723
+          merge-multiple: true
+          run-id: 48922288809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-stairs
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16601326007
+          merge-multiple: true
+          run-id: 48929410407
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-adapt
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16609797856
+          merge-multiple: true
+          run-id: 48949350509
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-chrono
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16609780297
+          merge-multiple: true
+          run-id: 48949350509
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-left
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16615491506
+          merge-multiple: true
+          run-id: 48966847092
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-bridge
+      - uses: actions/download-artifact@v4
+        with:
+          name: marked-bridge-36-frozen-source
+          path: ${{ runner.temp }}/data
+      - name: Solve an endpoint-fixed same-reference path
+        env:
+          GRADE: ${{ matrix.grade }}
+        run: bash "$RUNNER_TEMP/data/run-bridge.sh" train "$GRADE"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: marked-bridge-36-controls-${{ matrix.grade }}
+          path: ${{ runner.temp }}/data/bridge-real-controls-*
+  audit:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        grade: [0,1]
+        section: [0,1,2,3,4,5]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16587483860
+          merge-multiple: true
+          run-id: 48902020911
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-tile
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16595668723
+          merge-multiple: true
+          run-id: 48922288809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-stairs
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16601326007
+          merge-multiple: true
+          run-id: 48929410407
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-adapt
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16609797856
+          merge-multiple: true
+          run-id: 48949350509
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-chrono
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16609780297
+          merge-multiple: true
+          run-id: 48949350509
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-left
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16615491506
+          merge-multiple: true
+          run-id: 48966847092
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-bridge
+      - uses: actions/download-artifact@v4
+        with:
+          name: marked-bridge-36-frozen-source
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: marked-bridge-36-controls-${{ matrix.grade }}
+          path: ${{ runner.temp }}/data/fit
+      - name: Compare three actual continuous marked registrations on independent material and time labels
+        env:
+          GRADE: ${{ matrix.grade }}
+          SECTION: ${{ matrix.section }}
+        run: bash "$RUNNER_TEMP/data/run-bridge.sh" check "$GRADE" "$SECTION"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: marked-bridge-36-check-${{ matrix.grade }}-${{ matrix.section }}
+          path: ${{ runner.temp }}/data/bridge-conformal-check-*.json
