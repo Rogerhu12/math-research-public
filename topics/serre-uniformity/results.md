@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-an-archimedean-common-bound-from-short-periods-and-integral-projectors**](results/R2119-an-archimedean-common-bound-from-short-periods-and-integral-projectors.md) 已证明。不同行又不同列的两个自由标记在无穷处共同小量的负对数至多 O(p/√r+log p)，r 为二元最小值。在中小椭圆模长下以最短周期限制到 Siegel 边界的距离，若仍同时过小，搬运附近乘积的整投影会给出复 CM 图上不可能的标记对。
+
 - [**R2119-power-saving-in-supersingular-incidences-for-short-binary-minima**](results/R2119-power-saving-in-supersingular-incidences-for-short-binary-minima.md) 已证明。任意固定 1/4<u≤1/3，最小值约 p^u 的极化与超奇异乘积素数 q>7、q≠p 间，存在非零交换赋值或不同行且不同列自由标记共同消失的对数为 O_u(p^{1+u−δ})，δ=δ(u)>0。对每个 p 一致。短根加法能量和多个二维格交的体积迫使大量相交素数的二次型满足共同约束。
 
 - [**R2119-linear-finite-common-mass-including-two-and-the-original-coefficient-prime**](results/R2119-linear-finite-common-mass-including-two-and-the-original-coefficient-prime.md) 已证明。两个自由标记的重复和单独标签分别不同时，在二和 p 处的共同正赋值各自乘 log q 至多 O(log p)，因而全部有限处总量 O(p)，不依赖 H。在带辅助三阶刚性标架的 Siegel 模空间上同时记录投影与原二挠作用，用定幂理想包含处理二进标记退化。

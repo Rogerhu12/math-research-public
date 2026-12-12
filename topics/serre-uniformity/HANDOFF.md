@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：33add9eb6eb80a5aade587f0d3dbfcbd2c1917a4。
+最近读过 README 的提交：1694932c5b0e184a6a2e07ab03c366c79c9a3e91。
 
 ## 近期已证明
+
+- [**R2119-an-archimedean-common-bound-from-short-periods-and-integral-projectors**](results/R2119-an-archimedean-common-bound-from-short-periods-and-integral-projectors.md) 已证明。不同行又不同列的两个自由标记在无穷处共同小量的负对数至多 O(p/√r+log p)，r 为二元最小值。在中小椭圆模长下以最短周期限制到 Siegel 边界的距离，若仍同时过小，搬运附近乘积的整投影会给出复 CM 图上不可能的标记对。
 
 - [**R2119-power-saving-in-supersingular-incidences-for-short-binary-minima**](results/R2119-power-saving-in-supersingular-incidences-for-short-binary-minima.md) 已证明。任意固定 1/4<u≤1/3，最小值约 p^u 的极化与超奇异乘积素数 q>7、q≠p 间，存在非零交换赋值或不同行且不同列自由标记共同消失的对数为 O_u(p^{1+u−δ})，δ=δ(u)>0。对每个 p 一致。短根加法能量和多个二维格交的体积迫使大量相交素数的二次型满足共同约束。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-large-degrees-and-cm-reflections-on-the-actual-horizontal-theta-divisor**](results/R2119-large-degrees-and-cm-reflections-on-the-actual-horizontal-theta-divisor.md) 已证明。二十四个标记的光滑超椭圆水平零点完全无 CM。每个自由光滑目标在正规化子曲线上的剩余域全虚，已经包含全部二挠和定向标记，次数至少常数倍 log p，除 O(p²/log p) 个几何点外至少 p/log²p。所有非 CM 目标只有 O(p log p) 个闭轨道。每个非零最近目标项要求相应全虚域在该素数有一次素位，含二进。
 
-- [**R2119-a-uniform-dyadic-disk-and-local-descent-for-every-deep-free-theta-contribution**](results/R2119-a-uniform-dyadic-disk-and-local-descent-for-every-deep-free-theta-contribution.md) 已证明。在双切域全分裂的二进处，存在绝对固定深度的 Legendre 小圆盘，给出三十六标记的精确水平分解。常数项一致 O(p² log p)。由此每个自由标记的 2H 主质量在所有素数上都来自各处唯一最近且 Legendre 坐标局部有理的光滑超椭圆目标，误差与奇素数定理相同。
-
 ## 当前缺口和工作文件
 
-还未把逐素数以外的节省用于所有成对高度。特殊的方法只约束超奇异乘积。普通乘积的一行或一列可以保留全部公共量。
+需同时控制高度较低时所有地方的共同质量。相同行或列的两个标记有共同水平 CM 除子，不能直接用此方法。
 
-合并超奇异赋值界、普通三因子表示和短最小值族，在密度一的族内压低有限共同质量及非全分裂交换质量。再处理无穷处。
+合并有限处和无穷处界，在短最小值族得到互异行列比值的渐近精确高度。用全族横跨几个标记的等式追踪普通乘积的剩余质量。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
