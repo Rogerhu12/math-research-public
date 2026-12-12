@@ -52,3 +52,18 @@
  \min_{v,w}B(v,w)\ \ge .541022968 > 2(.270259).
 \]
 后半段直接取竖向 \(e\)，即有 \(.7034-r/2>2r\)。初始圆弧芯的双软切障碍以及低腿芯的软硬切障碍均已在这个提高的真实输入上逐项检验。外曲肩其他材料足与软环本身仍要各自检查。[有理硬圈盒与低摆位反例](../scripts/r940_unroll_two_parallel_leg_Hu_cores_through_complete_isometric_ruled_planes_with_a_uniform_normal_tube.py)
+
+### 同一有理下包包含全部圆角硬侧
+
+任真实硬足写为 \(H=C+.29n\)，\(C\) 属于原光滑凸芯，\(|C_h|<1.061,\ |C_z|\le.025\)。上硬圆的竖直法向和凸性给出凸芯上盖含整张半径1.06、高 .025 的平盘。若 \(n_z>0,\ n_h\ne0\)，以同法向比较上盖盘的支持，得 \(C_h\cdot n_h/|n_h|\ge1.06\)。取 \(U=C_h/|C_h|\)，\(W=(1.06U,.315)\)，取此圆足有理盒中使用的单位 \(e\)，令 \(z=-e_z\ge0\)。其水平分量沿 \(1.06U-X^{\rm ref}_h\)。升高时 \(|X^{\rm ref}_h|<.60\)，并且 \(U\cdot n_h/|n_h|\ge1.06/1.061\)。故 \(e_h\cdot n_h\ge0,\ e_h\cdot U\ge0\)，进而 \(e\cdot(C-(1.06U,.025))\ge0\)。以同一软足、同一 \(e\) 比较两条对偶下界，置 \(v=e\cdot n+z\ge0\)，有
+\[
+ [e\cdot(H-X)-\tfrac r2e^\top(P+Q_H)e]-
+ [e\cdot(W-X)-\tfrac r2e^\top(P+Q_W)e]
+ \ge (.29-rz)v+\tfrac r2v^2\ge0 .
+\]
+\(n=e_z\) 时硬足水平半径至少1.06，可直接以同方位硬圆比较。若 \(n_z\le0\)，硬足高度不超过 .025，取 \(e=-e_z^{\rm world}\) 即得升高阶段下包 \(.915-.0316-.025-r>2r\)。展开段对任硬足同取竖直方向，得到
+\[
+ 1.05-.0316-.025-.29 n_z-r+\tfrac r2 n_z^2
+ \ \ge\ 1.05-.0316-.315-r/2>2r ,
+\]
+因 \(r<.29\)。下芯取中心反射。这扩展的是对两条未知延长测地的曲率上包检验；尚未规定软环上那些未知测地的具体位置。[原凸芯与圆角侧界](R940-the-actual-chiral-hu-initial-sphere-cannot-reach-the-material-amplitude-with-its-central-slab-and-registered-exterior-fixed.md#the-initial-diameter-and-material-points-on-the-rounded-side)
