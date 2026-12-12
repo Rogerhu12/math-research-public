@@ -385,3 +385,5 @@
 - 2026-12-12 12:56 UTC C [平终脸的整长精确出生](results/R940-a-terminal-flat-Hu-face-has-an-exact-positive-width-isometric-shoulder-along-its-entire-straight-edge.md) 对八阶负曲率出生换 \(H=v^5f\)，沿有限直缝缩放横向解析坐标接续，给新旧Hu初度量各自正宽的终时精确肩，和硬平面两喷一致。其他时刻、远壳及闭帽尚待连接。
 
 - 2026-12-12 12:45:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十九控改物后真插隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#independent-updates-of-the-actual-polynomial-at-37-times) 固定混合g，37姿独改521→380 ppm但仿射插增量使隙峰2763 ppm、焦1.019。续整时共步及真中点。
+
+- 2026-12-12 12:53:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 [材料位置网接成真路径](results/R940-linking-position-nets-of-thick-spheres-with-only-quadratic-added-metric-error.md) 固定真实中面g，单姿误E、相邻C⁰差≤E²即可接成E+O(E²)，全域管损O(E)、二导统一有界、可定住中面。尚需同输入实链与有效常数。
