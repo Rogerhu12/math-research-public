@@ -1,0 +1,63 @@
+name: Rebuild the 9.6 ppm corrected spheres and shoot their true marked short geodesics
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-shoot-the-three-actual-nine-ppm-spherical-positions-against-the-frozen-middle-cap.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  true_jacobi:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261212-shoot-the-three-actual-nine-ppm-spherical-positions-against-the-frozen-middle-cap.json
+            /topics/visible-flex-new-mechanism/scripts/r940_shoot_actual_shared_material_geodesics_and_price_the_fixed_nine_ppm_middle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r940_the_three_independent_nine_ppm_caps_as_paired_material_two_jets_for_geodesic_shooting.py
+      - name: Install numerical and ball arithmetic
+        run: python -m pip install --quiet numpy scipy numba python-flint
+      - name: Recover the fixed position evaluators and both exact coefficient members
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p frozen/annulus report
+          inroot=topics/visible-flex-new-mechanism/scripts
+          git fetch --no-tags --depth=1 --filter=blob:none origin 94b257511952967a3b31f8741304513d9ef85a49
+          git show "94b257511952967a3b31f8741304513d9ef85a49:topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" > "$inroot/r940_near_five_ball_input.py"
+          git show "94b257511952967a3b31f8741304513d9ef85a49:topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json" > frozen/actual-fixed-nine-ppm-input.json
+          git fetch --no-tags --depth=1 --filter=blob:none origin 2e87b5978440877ddf308441f017a345d802f07d
+          git show "2e87b5978440877ddf308441f017a345d802f07d:topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" > "$inroot/r940_near_five_floating_input.py"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile,subprocess,time
+          root=Path('frozen')
+          for spec in json.loads((root/'actual-fixed-nine-ppm-input.json').read_text())['sources']:
+              archive=Path(str(spec['id'])+'.zip')
+              for hold in (0,75,150,300,600,900,1200,1800):
+                  if hold:time.sleep(hold)
+                  with archive.open('wb') as f:
+                      result=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{spec["id"]}/zip'],stdout=f)
+                  if result.returncode==0:break
+              result.check_returncode()
+              assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
+              with zipfile.ZipFile(archive) as z:
+                  matches=[n for n in z.namelist() if n==spec['input'] or n.endswith('/'+spec['input']) or n==Path(spec['input']).name]
+                  assert len(matches)==1,z.namelist()
+                  raw=z.read(matches[0])
+              assert hashlib.sha256(raw).hexdigest()==spec['sha']
+              (root/spec['input']).write_bytes(raw)
+          PY
+      - name: Price the original and shifted true material fans against the unmodified center
+        run: python -u topics/visible-flex-new-mechanism/scripts/r940_shoot_actual_shared_material_geodesics_and_price_the_fixed_nine_ppm_middle_disk.py topics/visible-flex-new-mechanism/computations/20261212-shoot-the-three-actual-nine-ppm-spherical-positions-against-the-frozen-middle-cap.json frozen report
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: physical-geodesic-shooting-on-the-9-6-ppm-frozen-middle-sphere
+          path: report/
