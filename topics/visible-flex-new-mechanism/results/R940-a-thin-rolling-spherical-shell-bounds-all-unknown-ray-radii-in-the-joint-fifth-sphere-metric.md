@@ -789,3 +789,9 @@ s=(F_{0,z}-H-.002)\bigl(.67+.24\sin(2.7\,e\cdot F_{0,h})\bigr).
  |\int_0^1 T(p+she)e\,ds|^2}.
 \]
 这个式子在材料点极近时仍可直接求值。程序在相同半球的正则材料图内对真实二喷使用两组高斯节点，保存直接减法比值、积分比值、材距、世界弦长及两种求积差。两张不同半球或相隔较远的材料点仍按实际世界弦逐对检验。薄极区若进入该检验需用同一实际笛卡尔极图。有限求积还需连续余项才能作为整域证。[完整的近材积分与远材双足](../scripts/r940_integrate_each_nearby_material_chord_of_the_actual_fifth_sphere_without_subtracting_its_world_positions.py)。
+
+### 释放末竖尺度并检验改变整层姿态的必要条件
+
+两端受保护的短轴反标各在同一水平面，末径的长弦也连接同高两点。因此初形不动、末相水平尺度为一时，任意正的末竖尺度都保留这些弦及原宏观下界。中间各相同时释放水平和竖直平方尺度 \(a,b\)。位置作 \(\operatorname{diag}(\sqrt a,\sqrt a,\sqrt b)\) 的真变换，第一形为 \(aG_{xy}+b\,dz^2\)。旧单位法 \(N\) 的法归一因子为 \(w=[(1-N_z^2)/a+N_z^2/b]^{-1/2}\)。新二形为 \(w\,II\)，任有序材料弦的球比为 \(2r w|N\cdot d|/(a|d_{xy}|^2+b d_z^2)\)。正轴上调和均值与平方根的切线给 \(w\le[1+(1-N_z^2)a+N_z^2 b]/2\)，由此能对两号焦和真足同时设仿射内窗。重价使用真实 \(w\) 及变换后的硬柱。[连续时标的末竖尺度和完整二阶接触](../scripts/r940_release_the_terminal_vertical_scale_of_the_fifth_sphere_and_test_its_full_metric_and_actual_tube.py)。
+
+还可以把每张等高面上的刚动任意释放。令 \(n\) 是未知的层法轴，\(h=n\cdot F\)，任取随 \(h\) 变化的空间刚姿作用在该层上。固定初度量正交标架中，令 \(U\) 的两行是当前两切向，\(J\) 是平面四分之一转，\(v=JUn\)。因 \(dh(v)=0\)，该材向的新长度精确等于旧长度。设 \(V=JU\)，\(B=V^\top V\)，\(L=V^\top(UU^\top-I)V\)。相对谱误差至多 \(\epsilon\) 必须使每个材料站都满足 \(|n^\top L n|\le\epsilon n^\top B n\)。若有限个真实材料站的 \(\sigma_i L_i-\epsilon B_i\) 有正定的非负线性组合，便同时排除全部层轴。证只取保留同一材料标记的叶内刚动，允许每一层在三维空间自由转动和平移。另行改变叶内材料注册需要再次计算。[三维矩阵分离与有理正定复核](../scripts/r940_test_every_spatial_layer_axis_on_the_attained_fifth_sphere_by_the_unchanged_lengths_of_all_level_tangents.py)。
