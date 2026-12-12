@@ -399,3 +399,5 @@
 - 2026-12-12 07:32:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿首轮共形坐标](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-actual-three-level-pole-solve-and-the-tensor-discrepancy) 72波标量21.02 ppm，实对中盘592.5 ppm；共轭角径导须实解。共享配额中断后退避续推。 共享整球工作流接十九控并行梯度。
 
 - 2026-12-12 07:33:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新静混合118弦](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#affine-physical-intervals-selected-for-the-new-positive-mixture) 度18场383时独谱815 ppm，实弦另95340材点峰858 ppm、焦.99153。全域目标914 ppm。
+
+- 2026-12-12 07:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [截断距标签名的整球投影](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)用有限真锚的距离像恢复一个全局材料微分同胚；三条正则距离的eikonal给相对谱显式上界，当前真实物仍需认证整像及切面角。 三层实物1–3反向全域内距迫共同误>.251838。
