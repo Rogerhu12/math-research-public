@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2778（Small symmetric splitting points on every odd elliptic Selmer covering, including multiplicative reduction）**。任一固定 $E/\mathbf Q$ 的充分大奇数阶局部可解覆盖均有恰度 $n$ 的零迹像点，正规群 $S_n$，高度 $O_E(n\log n)$。可实现的固定好处截面同余模 $h$ 只提高至 $O_E(n\log(2nh))$。用全地方 Néron 函数和商曲线高度处理乘法坏处。[完整证明](results/R2778-small-symmetric-splitting-points-on-every-odd-elliptic-selmer-covering-including-multiplicative-reduction.md)。
+
 - **R2777（A sharp height exponent without a normality condition and large relative degrees for every pair of conjugates）**。CM 挠子上度 $n$ 且共轭模挠互异的点，重心化高度无条件至少 $c_\epsilon n^{-1-\epsilon}$。故原 $n$ 覆盖最小代表的高度幂指数恰一。在此小高度尺度且 $n$ 无小于七的素因子时，每对不同共轭即使在最大阿贝尔域上固定第一点，第二点仍有 $n^{1-o(1)}$ 相对次数。[完整证明](results/R2777-a-sharp-height-exponent-without-a-normality-condition-and-large-relative-degrees-for-every-pair-of-conjugates.md)。
 
 - **R2776（The exact rational point line of each deep empty Heegner transfer and a fixed-precision test for the whole primary）**。深切换的两个符号空导子 Heegner 转移在有限情形生成原有理点平面的指定直线乘 $p^{t_p/2}$。无限情形在半精度全零，故某固定精度上任深出现非零恰判整个通常主部有限。[完整证明](results/R2776-the-exact-rational-point-line-of-each-deep-empty-heegner-transfer-and-a-fixed-precision-test-for-the-whole-primary.md)。
