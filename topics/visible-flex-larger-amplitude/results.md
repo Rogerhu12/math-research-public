@@ -31,3 +31,5 @@
 - [R2374](results/R2374-transverse-transport-and-an-energy-preserving-profile-for-the-entire-cubic-obstruction.md) 完整三阶应力价只有两组单变量函数。借单支 Burgers 相位变形，精确保留目标平方能量并消掉额外二次谐波，零振幅过渡也无除零。仍须付横向输运。
 
 - [R2358](results/R2358-nonnegative-asymptotic-loads-and-three-dimensional-positions-in-one-physical-schur-system.md) 冻结 R2246 第 3 组初面。三钟位置与理想双载荷共同拟合，早钟剩 .039466 ppb，去掉载荷实际为 65.933 ppb。
+
+- [R2362](results/R2362-a-constrained-gram-residual-iteration-with-the-band-factor-as-preconditioner.md) 取消线性目标内的阻尼项，以带解为预条件。六组主步仅用到一至三方向，末级仍有 .369299 至 .578382 ppb。
