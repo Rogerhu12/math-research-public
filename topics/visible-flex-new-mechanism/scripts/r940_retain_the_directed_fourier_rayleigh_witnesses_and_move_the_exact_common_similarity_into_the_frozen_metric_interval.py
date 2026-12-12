@@ -53,11 +53,11 @@ def main():
     def at(s,k):
         if s.count(k)!=1:raise ValueError('missing unique actual source '+k)
         return s.index(k)
-    start=at(held,'bool pass(');ref=held[start:];a=at(ref,'    I lo=');b=at(ref,'    for(int z=0;z<2;z++){\n        base[z]=');b1=at(ref,'    for(int k=0;k<3;k++){L[k]=mv[k]-lo*ref[k]');d=at(ref,'    // Contract');e=at(ref,'    for(int k=0;k<3;k++){\n        L[k]=both')
+    start=at(held,'bool pass(');pass_source=held[start:];a=at(pass_source,'    I lo=');b=at(pass_source,'    for(int z=0;z<2;z++){\n        base[z]=');b1=at(pass_source,'    for(int k=0;k<3;k++){L[k]=mv[k]-lo*ref[k]');contract_start=at(pass_source,'    // Contract');e=at(pass_source,'    for(int k=0;k<3;k++){\n        L[k]=both')
     code=held[:start]+'''
 constexpr double requested[3]={VALUES_FOR_THREE_WINDOWS};
 int classify(int i,int j,const Tile&t,int floor,int prior,bool*adverse=nullptr){
-'''+ref[ref.index('    Tang v='):a].replace('return false;','return prior;')+ref[b:b1]+'''
+'''+pass_source[pass_source.index('    Tang v='):a].replace('return false;','return prior;')+pass_source[b:b1]+'''
     I conformal=exp_logjet(logjet(i,j,I(t.x0,t.x1),I(t.y0,t.y1),0,0));
     auto test=[&](int n,bool corrected){
         I lo=(I(1)-I(requested[n]))*I(factor)*conformal,hi=(I(1)+I(requested[n]))*I(factor)*conformal;
@@ -71,7 +71,7 @@ int classify(int i,int j,const Tile&t,int floor,int prior,bool*adverse=nullptr){
     };
     for(int n=floor;n<prior;n++)if(test(n,false)){prior=n;break;}
     if(prior<=floor)return prior;
-'''+ref[d:e]+'''
+'''+pass_source[contract_start:e]+'''
     for(int n=floor;n<prior;n++)if(test(n,true))return n;
     return prior;
 }
@@ -120,6 +120,10 @@ void visit(int i,int j,Tile t,Count&c,int grade=3){
     key='    rest.open("world/continuous-joined-material-boxes-remaining.txt");'
     if code.count(key)!=1:raise ValueError('unknown conformal factor initialization')
     C.write_text(code.replace(key,key+'\n    read_logfactor();'))
+    if not (isinstance(d,int) and d>0 and d&(d-1)==0 and isinstance(ref,np.ndarray) and ref.ndim==4 and ref.shape[0]==2 and ref.shape[1:]==Y.shape[1:]):raise ValueError('invalid physical denominator or frozen reference array at the verifier call')
+    with np.load(p/NEWPAR,allow_pickle=False) as checked:
+        if d!=int(checked['spatial_denominator']) or rd!=int(checked['reference_spatial_denominator']) or not np.array_equal(ref,checked['reference_controls']):raise ValueError('the final input differs from the retained physical movie')
+    print('final dyadic verifier inputs',Y.shape,d,ref.shape,rd,flush=True)
     try:visits,good,left=complete_window(Y,ref,w,c,eps[0],net_den=d,reference_den=rd)
     finally:H.write_text(held);C.write_text(base)
     gg=np.loadtxt(o/'all-final-material-grade-counts.txt',dtype=np.int64,ndmin=2)
