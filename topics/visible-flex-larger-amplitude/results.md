@@ -23,3 +23,5 @@
 - [R2577](results/R2577-exact-mirror-average-of-all-six-latitude-pose-controls.md) 逐圈全部六种刚体速度的四镜平均精确半正定条件，双镜竖移可由标量检验构造。
 
 - [R2615](results/R2615-global-positive-spatial-gain-for-full-time-averaging-on-the-original-sphere.md) 原球 82,944 对时空片的持续特征检查全部闭合，得全域弱时间平均的正空间增益，尚缺位置逆。
+
+- [R2634](results/R2634-tripled-native-knots-through-all-thirteen-fine-positions.md) 固定 B 的十三钟峰值和均方根均下降，十钟的两套错位网格低于 1e−11，剩 .916、.972 和 1。
