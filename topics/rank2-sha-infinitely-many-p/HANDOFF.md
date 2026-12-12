@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：345649f57034f026aded56c3a725ff66493e0dd6
+最近读过的提交：55dbea196a3794a0643547d6b3ac7062e2ae1fdb
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2241：A fixed division-point field bounds the whole usual primary by its virtual units and true capitulation
-
-取 $P=(-6,3)$，用其度 $N=p^m$ 的单槽除点域 $J$ 的类群及真主化核上界 $|\Sha[N]|$。用全除点域 $J_0$ 上的严格虚单位给无附加因子的上界。首层 $V_p^0(J)=0$ 或 $\dim V_p^0(J_0)\le1$ 即证整个通常主部为零。[完整证明](results/R2241-a-fixed-division-point-field-bounds-the-whole-usual-primary-by-its-virtual-units-and-true-capitulation.md)。
-
 ### R2242：The third Smith exponent of one actual semilocal Heegner logarithm, and the spectra of its cyclic projections
 
 严格标记注入真实点格的半局部对数商，完整 Smith 剖面有逐层下界。单轨道第三非零 Smith 指数小于目标深度可证有限，但在全谱时该指数自动够大。循环投影可按实际角色层数计价。[完整证明](results/R2242-the-third-smith-exponent-of-one-actual-semilocal-heegner-logarithm-and-the-spectra-of-its-cyclic-projections.md)。
@@ -42,3 +38,7 @@
 ### R2243：All positive finite marks in one bicyclic Heegner orbit by the Smith filtration
 
 按原 Selmer 提升滤过同时取二元 Veronese 笔。给两个变量半整数之间的正权，逐层分离原有限 Smith 因子，证明一条真实双循环 Heegner 迹的饱和轨道表示整个 $\operatorname{Sel}_{p^b}(E/\mathbf Q)$，包括全部有限约化类。大 $b$ 时各轴深 $b+w+\lfloor\log_p(d-1)\rfloor$，读数为固定总次至多 $d-1$ 的矩除以 $p^w$。[完整证明](results/R2243-all-positive-finite-marks-in-one-bicyclic-heegner-orbit-by-the-smith-filtration.md)。
+
+### R2244：A full bicyclic Heegner spectrum and the triangular growth of the actual point index
+
+同一双循环域中可使 R2243 的点轨道同时有全部非平凡角色。各轴深 $B$ 时，轨道在全部迹零点格中的指数赋值为 $B((\delta+1)(\delta+2)/2-1)+O_p(1)$，该主项也是全谱域的普遍下界。原通常主部有限恰当最小指数赋值有界，正余秩时至少 $5B-O_p(1)$。[完整证明](results/R2244-a-full-bicyclic-heegner-spectrum-and-the-triangular-growth-of-the-actual-point-index.md)。
