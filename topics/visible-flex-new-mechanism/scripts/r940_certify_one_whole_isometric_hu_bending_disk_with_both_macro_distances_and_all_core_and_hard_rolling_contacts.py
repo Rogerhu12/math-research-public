@@ -105,5 +105,22 @@ def simultaneous_clock():
                 tick_denominator=tick, boxes=leaves, deepest=depth)
 
 
+
+def two_extended_initial_geodesics():
+    """Only two endpoint jets and the hypothesized reach of the whole first surface enter."""
+    r=F(27,100);length=F(2,25);p=LAM*A;arg=K*p
+    snlo,snhi=signed_trig(arg,1,10);clo,chi=signed_trig(arg,0,10)
+    a=snlo/K+length*clo;b=snhi/K+length*chi
+    chord=2*max(abs(a),abs(b))+length**2/r
+    cap=F(27,25)
+    assert cap<F(3,2) and chord<2*r*signed_trig(cap,1,8)[0]
+    path=2*length+2*r*cap
+    ratio=(4*p**2-path**2)/(4*p**2+path**2)
+    assert ratio>F(82093,100000)
+    return dict(extended_chord_upper=decimal_bounds(chord)[1],
+                initial_distance_upper=str(path),required_error_strictly_above=str(ratio),
+                forced_terminal_radius_lower=str(sqrt_down(p*p+(Z1-r)**2)+r))
+
+
 if __name__=='__main__':
-    for key,value in {**proof(),**simultaneous_clock()}.items():print(key,value)
+    for key,value in {**proof(),**simultaneous_clock(),**two_extended_initial_geodesics()}.items():print(key,value)
