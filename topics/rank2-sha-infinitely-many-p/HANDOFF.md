@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ace7337ca7b001cb53b9251b75ca41711249633d
+最近读过的提交：6681d0fd5f2486f1e389d6669f0bd1b897e7091b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2227：Two restricted powers force four independent jets and a density bound for complete ordinary measures
-
-同时有两型原曲率的非零六重整扰动 $D(0)=0$ 若阶小于二，则 $z,D,D',D'',D'''$ 代数独立。若对加权素数密度 $\eta$ 的普通处有完整整测度，必有 $\rho(D)(1-\eta)\ge 3/4$。故 R2229 的一阶扰动至多在半数普通处保留完整测度，全普通处时阶至少 $3/2$ 且临界最小型亦不可能。[完整证明](results/R2227-two-restricted-powers-force-four-independent-jets-and-a-density-bound-for-complete-ordinary-measures.md)。
-
 ### R2228：The primitive base denominator reads the strict old-point height to double precision
 
 严格实际点的无标记原始分母商 $d_m$ 满足 $\psi(d_m)\equiv1+p^m u^2 H_p\bmod p^{2m}$，高度消失等价于无界层序列上的双精度同余。高度非零时每层有阶至少 $p^{m-h}$ 的原始标记。首层大分裂处和固定素数无界层均有独立短代表对。[完整证明](results/R2228-the-primitive-base-denominator-reads-the-strict-old-point-height-to-double-precision.md)。
@@ -45,3 +41,7 @@ R2226 的几何稠密性推广到真正普通 $p-1$、惯性 $p+1$。非零多�
 ### R2230：A height bound for marked Kummer subgroups and the cost of generation by abelian CM points
 
 在 $K^{\rm ab}$ 的任意秩 $k$ 点格 $L$，Kummer 标记子群满足 $|A|\le(\gamma_k/c_p)^{k/2}\sqrt{\det L}$，与厚度无关。独立混合阶原类给去迹 regulator 下界。用 Pazuki 同源高度界限制低成本 CM 点可生成的原标记数。[完整证明](results/R2230-a-height-bound-for-marked-kummer-subgroups-and-the-cost-of-generation-by-abelian-cm-points.md)。
+
+### R2231：Full ordinary measures with the original Euler trace at the critical split density
+
+构造非 theta 的整数射流，在相对密度一的普通处由完整有界整加性测度给出，满足原 $C$ 的精确连通迹，各六整除温和分支 $\mu=0$，平凡分支恰二重零。保留 19 的实际单位测度、两型曲率及全体射线指标。扰动满足 $\log M_G(R)=o(R^2)$。[完整证明](results/R2231-full-ordinary-measures-with-the-original-euler-trace-at-the-critical-split-density.md)。
