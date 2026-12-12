@@ -46,4 +46,4 @@ Independent fifth sphere restores 49023655227 A16641045343, attained full-gain s
 
 [8号半密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#the-eighth-half-density-torus-satisfies-the-whole-surface-error-bound-3371024)对同一靶有 .32726264495<E≤337/1024=.3291015625，原形E>.33748661233。37个原余盒全部补闭。
 
-[新整管实物](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#two-new-rolling-tori-from-harmonic-transport-and-independent-period-loads)：谐材图加法向载荷与期/面积节点重接分别全证435段法管，独网误差.322719/.318181。三物投影独网.317527，严格管余>1.49399×10⁻⁹；细化靶2号两处焦余已全补，独网.333865。逆椭球独网.319368。新物对单一靶的连续度量界另核。[旧完整界](open.md)含345/1024、379/1024、49/64。1 ppm与机器精度未达。
+[时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)逐段复验17条、承继418条。两真父第285结点及新物与直接父第9结点的绝对围体积精确不同；新物同靶独网.316943，双签>.30930785/.57783886D₀。整数移位环面全域165/512<E≤171/512。1 ppm与机器精度未达。
