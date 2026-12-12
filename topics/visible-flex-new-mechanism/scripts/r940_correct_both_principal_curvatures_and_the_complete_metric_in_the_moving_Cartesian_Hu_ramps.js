@@ -1,5 +1,6 @@
 // The four full-width transitions are independent spatial patches on the same actual section.
-function correctHuRampNormals(base, balanced, oldFit) {
+function correctHuRampNormals(base, balanced, oldFit, weights={}) {
+  const focalPenalty=weights.focalPenalty??.35, nonlinearPenalty=weights.nonlinearPenalty??.08, focalMerit=weights.focalMerit??.55;
   const rho=.270259, extent=.4, width=balanced.transitions?.width??(.30*base.bend);
   const starts=balanced.transitions?.starts??[base.straight,base.straight+base.bend-width,2*base.straight+base.bend,2*base.straight+2*base.bend-width];
   const old=balanced.make(0,18);
@@ -35,7 +36,7 @@ function correctHuRampNormals(base, balanced, oldFit) {
     const gram=(Math.abs(E+G-2)+Math.hypot(E-G,2*F))/2;
     const rates=[wplus,wminus].map(w=>rho*bil(w,w));
     const focus=Math.max(...rates.map(Math.abs)),rows=[];
-    if(!needRows)return {gram,focus,area};
+    if(!needRows)return {gram,focus,area,rates,E,F,G};
     function addRow(value,weight,spec){
       const m=pt.basis.length, ids=new Int32Array(3*m), grad=new Float64Array(3*m);
       for(let c=0;c<3;c++) for(let j=0;j<m;j++){
@@ -54,15 +55,15 @@ function correctHuRampNormals(base, balanced, oldFit) {
       const tg=[dot(u,qq),dot(v,qq)], h1=(G*tg[0]-F*tg[1])/det,h2=(E*tg[1]-F*tg[0])/det;
       const WW=u.map((x,c)=>a*x+b*v[c]);
       const spec=[normal.map((z,c)=>-rho*h1*z-2*k*a*WW[c]),normal.map((z,c)=>-rho*h2*z-2*k*b*WW[c]),normal.map(z=>rho*a*a*z),normal.map(z=>2*rho*a*b*z),normal.map(z=>rho*b*b*z)];
-      addRow(k-Math.sign(k)*.99,.35*(1+.08*Math.min(h,18)),spec);
+      addRow(k-Math.sign(k)*.99,focalPenalty*(1+nonlinearPenalty*Math.min(h,18)),spec);
     });
-    return {gram,focus,area,rows};
+    return {gram,focus,area,rows,rates,E,F,G};
   }
   function score(mesh,co,n,rows=false){
     const rs=[];let gram=0,focus=0,area=Infinity,l2=0;
     for(const p of mesh){const q=quantities(p,co,n,rows);gram=Math.max(gram,q.gram);focus=Math.max(focus,q.focus);area=Math.min(area,q.area);
       l2+=q.gram*q.gram+.18*Math.max(0,q.focus-.99)**2;if(rows)rs.push(...q.rows);}
-    return {gram,focus,area,merit:gram+.55*Math.max(0,focus-1)+.2*Math.sqrt(l2/mesh.length),rs};
+    return {gram,focus,area,merit:gram+focalMerit*Math.max(0,focus-1)+.2*Math.sqrt(l2/mesh.length),rs};
   }
   function direction(rows,m,steps,reg) {
     const diag=new Float64Array(m),b=new Float64Array(m);
@@ -103,7 +104,7 @@ function correctHuRampNormals(base, balanced, oldFit) {
     }
     return {coef:Array.from({length:3},(_,k)=>Array.from(x.slice(k*n,(k+1)*n))),hist};
   }
-  return {patch, mesh, quantities};
+  return {patch,mesh,quantities,score,direction};
 }
 if(typeof module!=='undefined')module.exports=correctHuRampNormals;
 if(typeof module!=='undefined'&&require.main===module){
