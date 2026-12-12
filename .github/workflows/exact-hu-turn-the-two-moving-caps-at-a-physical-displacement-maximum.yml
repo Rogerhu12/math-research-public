@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: bd64774c83f4e6ce8c96a95f2e1bd832f129e2a5
+          ref: fbd1ffdc997d61a489c021057f17800cee773829
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
@@ -47,6 +47,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_cover_every_material_point_of_a_thick_hu_completion_by_one_antipodal_dyadic_endpoint_mesh_and_a_common_rigid_pose.py
             /topics/visible-flex-new-mechanism/scripts/r940_rebuild_the_two_hu_caps_with_a_moving_rigid_core_subject_to_the_true_opposite_label_chord_and_two_signed_poses.py
             /topics/visible-flex-new-mechanism/scripts/r940_reorient_the_actual_large_hu_cores_by_a_full_rigid_pose_using_opposite_rolling_balls_and_an_independent_annular_displacement.py
+            /topics/visible-flex-new-mechanism/scripts/r940_replace_the_incompatible_initial_and_terminal_hu_cores_by_bending_one_complete_material_disk_with_its_true_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_eliminate_every_free_hu_annular_vertex_by_an_equilibrated_exact_three_coordinate_chord_network.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_actual_hu_latitude_lengths_at_fixed_annular_area_fractions_and_recheck_the_full_world_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_both_material_cap_sheets_using_the_two_directional_short_chord_windows_and_the_active_signed_rigid_witnesses.py
@@ -205,6 +206,9 @@ jobs:
           fetch_zip "repos/${{ github.repository }}/actions/artifacts/16599870667/zip" attained-core-worlds.zip
           echo '544db98f7783d5ab7ce6d36a27f40bd838ed92347a9b05678f392af2dbf5aa89  attained-core-worlds.zip' | sha256sum -c -
           python -m zipfile -e attained-core-worlds.zip actual-pose/attained-moving-large-hu-cores
+          fetch_zip "repos/${{ github.repository }}/actions/artifacts/16601700102/zip" returned-hu-poses.zip
+          echo '9b738428f546983c2c2c66c2929fcf875b049e2c20ae6d9bc5f280f86a25a5a8  returned-hu-poses.zip' | sha256sum -c -
+          python -m zipfile -e returned-hu-poses.zip actual-pose/attained-free-annulus-and-rigid-cores
           mkdir -p data/saved data/net
           python -m zipfile -e net.zip data/net
           python -m zipfile -e layers.zip data/saved
@@ -212,14 +216,14 @@ jobs:
           python -m zipfile -e states.zip data/parent
           python -m zipfile -e radial.zip data/radial
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 clarabel==0.11.1
-      - name: Reconstruct both attained caps and solve the full rigid core, moving annulus and paired rolling balls
+      - name: Fit the new complete bending disk, both physical endpoints, and the true transition annulus
         run: |
           cd topics/visible-flex-new-mechanism/scripts
-          python r940_reorient_the_actual_large_hu_cores_by_a_full_rigid_pose_using_opposite_rolling_balls_and_an_independent_annular_displacement.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results" "$GITHUB_WORKSPACE/actual-pose"
+          python r940_replace_the_incompatible_initial_and_terminal_hu_cores_by_bending_one_complete_material_disk_with_its_true_waist.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results" "$GITHUB_WORKSPACE/actual-pose"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: restored-hu-core-poses-and-equilibrated-free-annuli-${{ github.run_id }}
+          name: two-changed-hu-ends-and-one-whole-isometric-bending-disk-${{ github.run_id }}
           path: results
           if-no-files-found: error
           retention-days: 30
