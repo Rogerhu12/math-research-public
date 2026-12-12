@@ -52,3 +52,26 @@ Output nest-0.npz SHA-256 026f674361cbdf570bea7976a3e0d09ff26fdca5a73947ec9d819e
 ## Turning bounds before the explicit ellipsoid test
 
 **Failed computations.** With the same actual five-position input, [the ordinary support run](https://github.com/Rogerhu12/math-research-public/blob/4ac5851bdfd121b84e8f7227ac97591855c546ba/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4ac5851bdfd121b84e8f7227ac97591855c546ba/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48944991216 at 384 angular panels and [the first ellipsoid run](https://github.com/Rogerhu12/math-research-public/blob/bc8ec6b7895fec4c7519a24581b2918e51db515f/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/bc8ec6b7895fec4c7519a24581b2918e51db515f/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48945243040 at 256 panels both terminated in the reciprocal turn enclosure before a support verdict, without an output file. These failures concern the interval width. The [640-panel computation](../results/R940-the-ordinary-radius-fold-and-one-explicit-ellipsoid-coordinate-on-the-four-full-gaps.md) gives both the true negative ordinary support and all the positive weighted tests.
+
+## Moving all the actual controls against a common positive mixture
+
+**Numerical evidence.** Use [the moving control solver](https://github.com/Rogerhu12/math-research-public/blob/7c7d3c4a3cd5512aca2a5f0708eeb1ea5e9a2685/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7c7d3c4a3cd5512aca2a5f0708eeb1ea5e9a2685/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48933451965, archive 16605520276 SHA-256 61cc56d0a3d5e310147fe5d3c92ef351683bb07794c4a9f2b591ec480200d24c, with annulus/arrow-1.npz SHA-256 4fd589b749721cd9946b02ea73830fa95011a58011364a0a6be2f33c584fe8f4 from [the previous physical control fit](https://github.com/Rogerhu12/math-research-public/blob/85388fdf2d33349af0dad64de1f9f13469abf15e/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/85388fdf2d33349af0dad64de1f9f13469abf15e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48922065840. The control poses are in physical coordinates, from the fitted logarithmic scale, seven shared curvature coefficients, common pole log parameter and ten actual independent disks with eight turn harmonics. Keep the quarter action in material and in space.
+
+For the **current** nineteen controls $X_j$ define the tensor
+$$
+    g=.69G_{X_9}+\frac{.31}{18}\left(\tfrac12G_{X_0}+
+                 \sum_{j=1}^{17}G_{X_j}+\tfrac12G_{X_{18}}\right).
+$$
+This is static in the physical motion and changes with the design variables. The position at $t$ is the actual degree-eighteen interpolant through the controls at $(1-\cos(j\pi/18))/2$. All metric derivatives include the design response of the mixture. The four L-BFGS stages use 244, 309, 255 and 348 steps and powers 3, 5, 3 and 6 respectively. Each of the directional derivative tests admits a step with relative discrepancy below $2.54\cdot10^{-8}$.
+
+On a separate spatial grid with 420 radial samples including the waist and 175 angular sites in the quadrant, check 192 times through the first half and use the symmetry on the other half.
+
+|design|relative spectral peak|focal ratio at .298777|initial radius|marked waist gap|
+|---|---|---|---|---|
+|input|0.0014008332304|0.98632879473|1.4935972278|0.89807877567|
+|first two stages|0.0010101544454|0.99059721626|1.4932313410|0.89704479969|
+|last two stages|0.00081488520753|0.99234030438|1.4932888873|0.89707272449|
+
+The new metric peak is at $(t,v,\phi)=(.04502884,.20085682,0)$ and the focal peak at $(.11463856,.98398923,.79000119)$. The sampled divided vertical derivative is above $.11394$ and the cylinder quantity above $.16770$. The radius penalty target $1.49313$ is exceeded, so use $1.49356$ and a tube target $.298725$ for the separate interval attempt. These still leave $5R>1.49356$ and a positive marked margin at the computed gap. No whole-domain claim follows from this sample. This is a change in physical positions and in the final static comparison. It is not a refinement with frozen data.
+
+Output arrow-0.npz SHA-256 164cf344e3159d651bfb3f297e11ca77c8a6171f6fd9630d81a5515012148baf, arrow-1.npz SHA-256 d42e47d6f1adba6dd8cfc9d06b4b595509417b6bf1fabe0e03ceaf07a2a23544. The next task is to control all intervening times on this input and to lower the residual by further changes of the real fields.
