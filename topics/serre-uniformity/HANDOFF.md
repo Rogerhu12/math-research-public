@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ec528049a4ee87c7c38676f99f4948737b7fc046。
+最近读过 README 的提交：f0ee970c042a15081352defcdde98f2ff3f91357。
 
 ## 近期已证明
+
+- [**R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields**](results/R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields.md) 已证明。对变化的二处不分裂虚二次域，证明全类群分离的绝对多项式界。相同普通类中两个小的平移候选之比落入有界角核，故其分裂赋值差完全一致。每类只须避开一个分裂素数，用四维筛一次选出小范数代表。含任意移动奇导子乘积、模二与模三、单一主系列权重及正规化子。
 
 - [**R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception**](results/R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception.md) 已证明。任取 η<1/8，在每个充分大二倍区间有 ≫X/log²X 个 p≡3 模四的素数层，使固定二处分歧域、二挠符号与旋转在二处相消的实际异常对必须有奇深真极点，且某个此类素数落在相对任意可解 Frobenius 条件密度 ≤exp(−p^η) 的集合。无 q 模 p 同余例外。可预设 p+1 含任意固定二三幂。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-averaging-the-full-radial-character-in-a-truncated-cyclotomic-ring**](results/R2119-averaging-the-full-radial-character-in-a-truncated-cyclotomic-ring.md) 已证明。剩余特征二或三整除 p−1 时，在截断圆分环中保留主系列特征的幂零部分。证明任意秩 r≥p exp(−C L₂ L₃) 的直和项，经径向作用及稠密角集投影后，平均像长度至少为 r 乘环长再除以 O(L₂³)。允许大素幂、重复角标签和稀疏右输入。
 
-- [**R2119-excluding-every-dihedral-residue-in-characteristic-two-by-the-tame-cubic-good-reduction-field**](results/R2119-excluding-every-dihedral-residue-in-characteristic-two-by-the-tame-cubic-good-reduction-field.md) 已证明。p≡3 模四的二挠符号型主系列中，大奇阶惯性的模二不可约表示均为大像。用三次温扩张上的好约化及 Fontaine 上分歧界排除 Q(√±2)，用 p 惰性排除 Q(i)。故奇二次导子必须含小阶同余因子、相对密度 ≤exp(−p^ε) 的因子或 ≥p^{1−2ε} 个不同奇异因子。
-
 ## 当前缺口和工作文件
 
-这些极端集合依赖 p，不能从它们的相对密度推出原曲线没有这样的分母。还须统一处理未筛选的 p、变化域及二进不匹配。
+须把统一的物理矩阵秩下界传到实际导子和原点，在变化二次域中比较同一标号的可约及不可约部分。
 
-把自相关的平移检验推进到任意奇阶标号，并以实际极点处的局部参数检验极端集合是否能在同一原点实现。
+用最高次与低次 Hecke 图分离和单个真极点的联合消失，把固定域、二次导子的删除结论提升到随 p 幂次增长的域及三次导子。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

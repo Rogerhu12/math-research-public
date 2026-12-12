@@ -1,0 +1,55 @@
+# One forbidden split prime per ideal class: uniform separation for moving Cartan fields
+
+**Theorem (proved).** Let $K$ vary over imaginary quadratic fields of absolute discriminant $D$, nonsplit at two, other than $\mathbf Q(\sqrt{-3})$. Let $Q$ be any odd positive integer and $p$ an inert prime not dividing $Q$. In the notation of [the three-index lemma](R2119-three-fixed-hecke-indices-separate-the-whole-ideal-class-sum.md), let $\Theta$ be a ring character at order conductor $p$ with $|\ker\kappa|\le G$ on the local projective torus, for a fixed constant $G$. In case two ramifies require the label of its ideal idèle to be one. Put $X=2DQ$.
+
+There is $C=C(G)$ such that for $p>X^C$ one can take **one** $n\le X^C$, $(n,2pDQ)=1$, with the following property. Use the norm-$nQ$ list
+$$
+              g=b_j y b_i^{-1},\qquad
+              y\in R/\{\pm1\},\qquad \mathrm{Nrd}(y)=nQ ,
+$$
+with the two full labels $c_i\kappa(x),c_j\kappa(gx)$, $c_i=\Theta(t_i)^{-1}$. Also allow at most $Q^3$ lower lists of norms $nQ'$ for proper divisors $Q'\mid Q$, with arbitrary translations of the two labels separately per graph. There is a selected leading graph $\beta$ with at least $p/2$ directions for which all edges matching **both** labels are exactly the stable identities counted in §4 of the three-index lemma. In particular there is no matching lower edge or normalizer edge there. All matches preserve the exact normalized norm ratio. No radial variation is needed.
+
+Thus in either of the following applications the physical matrix on the two labels has rank $\ge p/X^C$, increasing $C$ if needed.
+
+* In characteristic two take two ramified, retain the nontrivial residue character at two and the orbit normalization of [the characteristic-two lemma](R2119-the-two-ramified-ideal-contributions-in-characteristic-two.md).
+* In characteristic three take the residue character at two trivial after reduction, with the coefficient $4/w^2$ of [the full class pairing](R2119-the-irreducible-singular-support-alternative-over-every-fixed-nonsplit-dyadic-cartan-field.md).
+
+Here $w=|\mathcal O_K^\times/\{\pm1\}|$. Use any single radial character as weight on each leading graph, and allow start phases coming from a ring character at order conductor $p$ on the left with its inverse on the right. Explicitly these phases are the ratio of the two uncompressed start labels of that character; its value on a ramified ideal above two need not be one. Lower coefficients can be arbitrary. The matrix is taken with unit orbits combined integrally as in the cited applications; for the characteristic-two assertion only the off-normalizer orbit computation is needed at the selected entries. Normalizer terms may also be dropped.
+
+## 1. A polynomial box with prescribed local conditions
+
+Embed the maximal order of $K$ in the Hurwitz order $R$. The coordinates of an integral generator $\omega$ in $1,\omega$ are $O(\sqrt D)$ by its norm and definiteness. Take integral class representatives of norms $O(\sqrt D)$ by Minkowski, using the unit ideal for the trivial class and the prime over two itself for its class if ramified and nonprincipal. Their number is $\ll D$, for example by summing the divisor bound for the number of ideals of each norm. The quaternion generators $b_i$ have size $O(D^{1/4})$. Use ideal idèles $t_i$ with $p$ component one. All polynomial bounds below have absolute exponents, or exponents depending only on $G$.
+
+First we show that **any** list of at most $h_K$ odd split primes can be avoided by a $\beta$ of size at most $X^{C_1}$, with $C_1$ absolute. Avoidance means that all four entries in the integral diagonalizing basis at such a prime are units. Require primitive $\mathbf F_4^\times$ residue at two. For each odd ramified prime require the ramified line to be moved, with unit determinant unless the prime divides $Q$. At each $q^a\Vert Q$ prescribe determinant valuation exactly $a$. In the split case prescribe the rows $(1,1),(1,1+q^a)$, in the inert case a primitive matrix of that valuation, and in the ramified case the rows $(0,-q^a),(1,0)$ with the ramified line first. These choices modulo $q^{a+1}$ suffice. The conditions at two and the primes of $DQ$ impose a lattice translate of scalar modulus $\ll DQ^2$ by the Chinese remainder theorem. They already avoid every split prime of $Q$. The dyadic residue excludes both normalizer components when two ramifies. When two is inert we explicitly discard both rational planes of the normalizer below.
+
+In this translate vary four integer coordinates in a box of side $Y=X^{C_2}$. For a listed split prime $q\nmid Q$ the excluded proportion is
+$$
+                           g(q)=1-(1-1/q)^4 .
+$$
+Indeed the four entries form invertible affine coordinates modulo $q$. For squarefree products $d'$ of these primes the excluded intersection has density $\prod_{q\mid d'}g(q)$ with error $O(d'Y^3)$ in count for $d'\le Y$, by counting residue classes in the box. Apply the fundamental lemma of sieve theory (Iwaniec–Kowalski, *Analytic Number Theory*, Lemma 6.3, also [the stated sieve lemma here, §6](https://arxiv.org/pdf/1602.03140)) to the listed primes up to $z=X^{10}$. The dimension bound four holds uniformly for every sublist by Mertens, since $1-g(q)=(1-1/q)^4$. Use lower weights of level $z^s$ for a sufficiently large fixed $s$. The main term is $\gg Y^4/(\log X)^4$ and the total error is $O(z^{2s}Y^3)$, negligible for sufficiently large $C_2$.
+
+Each larger listed prime costs $O(Y^4/q+Y^3)$ by solving each of the four nonconstant linear congruences in one coordinate. Their total is negligible since $h_K\ll D$. The two rational planes cost $O(Y^2)$ by projection onto two independent coordinates on each plane. This proves the assertion for large $X$. For bounded $X$ the same conclusion follows by using a sufficiently large fixed cutoff for the primes and a sufficiently large fixed box, or by increasing the initial constant in $z$ and then $C_2$. In particular the size exponent $C_1$ is independent of which primes were listed. Write $\mathrm{Nrd}(\beta)=nQ$. The prescribed valuations give the coprimality, including $p$ by size.
+
+## 2. Predetermine the list, without a class-number exponent
+
+Consider any possible selected $\beta$ in the size bound of §1 and any graph of any of its lists. An identity after shifts must satisfy
+$$
+                                g t=r\beta                         \tag{1}
+$$
+over the quadratic plane modulo $p$, absorbing rational scalars in the shifts. It lifts to a rational equality with nonzero $t,r\in\mathcal O_K$ both of norm $\le X^{C_3}$ for an absolute $C_3$. In fact all four columns of the rational linear system for $t,r$ in the integral quadratic basis have polynomially bounded integral coordinates after clearing denominators: $b_i^{-1}=\bar b_i/\mathrm N\mathfrak a_i$ and every $y$ is bounded by the square root of the leading norm. Outside the normalizer of $K$ for $\beta$, the two planes $gK,K\beta$ have intersection dimension at most one. The determinant vanishes integrally by the bound on its size and divisibility by $p$. A nonzero three-minor remains nonzero modulo $p$. Cofactors give the claimed lift, and neither norm is divisible by $p$. Here $C_3$ can be fixed using the box bound alone, before any list of split primes is chosen.
+
+For each class $i$ consider **all** nonzero $v\in\mathcal O_K$ of norm at most $X^{C_3}$ satisfying $c_i\kappa(v)=1$. Any two such $v,v'$ have $(v/v')^g\in\mathbf Q^\times$ where in this sentence $g=|\ker\kappa|$. Indeed $(v\bar v')^g$ reduces to a rational scalar modulo $p$. Its coefficient of $\omega$ is $O(X^{C_3G})$ by its complex absolute value and $|\operatorname{Im}\omega|\ge\sqrt{3}/2$. This coefficient vanishes integrally for $p>X^C$ with $C$ sufficiently large. Therefore **all** the ideals
+$$
+                               (v)\mathfrak a_i^{-1}
+$$
+for this $i$ have identical valuation differences at every conjugate pair of split primes. If one difference is nonzero, list just one prime witnessing it. There is at most one listed prime per class. This uses a bounded exponent on a ratio of two elements of the same class. In particular no power $h_K$ occurs in the size test.
+
+Choose $\beta$ from §1 for precisely this list. For a leading identity in (1), put $X_1=(r)\mathfrak a_j^{-1}$ and $Y_1=(t)^{-1}\mathfrak a_i$. As in the three-index proof, $\mathrm N(X_1Y_1)=1$ and local generators multiply $\beta$ on the two sides to give an integral quaternion. At every listed prime all four sums of left and right valuations are nonnegative and have total zero. Both valuation differences vanish there. The label conditions for (1) are $c_i\kappa(t)=c_j\kappa(r)=1$, so the preselected witnesses imply stability under conjugation everywhere for both ideals.
+
+## 3. The remaining identities and the rank
+
+At odd ramified primes the moved line excludes odd common valuation exactly as in the three-index proof, including at primes dividing $Q$ because the entry in position $(2,1)$ is a unit. For a lower list the norm product would be $Q'/Q$. At a prime of negative valuation this contradicts local integrality, by the four unit entries in the split case and primitivity in the inert case. In the ramified case the four matrices $\pi^e\beta\pi^f$, $e,f\in\{0,1\}$, are primitive since the two-sided one is nonzero modulo the prime by the moved line. A negative product valuation requires a negative rational scalar power multiplying one of them, impossible. This is the argument of [the leading-degree lemma](R2119-protecting-the-leading-graph-from-every-lower-hecke-degree-at-three.md), applied at any prime of the quotient. No condition on the translated labels was used for these lower identities.
+
+The total number of graphs is polynomial in $X$ by definiteness or the ideal count, including class indices and lower lists. Each pair of labels of a selected edge permits at most $G^2$ shift pairs per graph, and each nonidentity pair costs at most two directions by projectivity. Thus at least $p/2$ directions remain on increasing $C$. For these we have exactly the stable identities. At two inert there is only the unit orbit. At two ramified the second orbit is from conjugation by a generator of the two-sided ideal at two, using its class if nonprincipal. The full labels agree by the hypothesis at two. In the start phases, a ramified prime sign or a principal uniformizer sign occurs equally on both sides and cancels, since the units are killed. All matches have the same norm ratio. Thus in characteristic three the surviving coefficient before radial and common start weight is four or eight after unit cancellation. In characteristic two it is $3(\eta(\beta)+\eta(\beta)^{-1})=-3$ by the primitive residue and Frobenius conjugation, with the possible Gaussian unit orbits first combined over characteristic zero.
+
+There are at least $p/(2G)$ nonzero rows. Each column has at most $G$ times the number of graphs possible rows, since every graph is bijective. A column basis covers the nonzero rows. This proves the asserted polynomial lower bound after one last enlargement of $C$.

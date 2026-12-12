@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields**](results/R2119-one-forbidden-split-prime-per-ideal-class-uniform-separation-for-moving-cartan-fields.md) 已证明。对变化的二处不分裂虚二次域，证明全类群分离的绝对多项式界。相同普通类中两个小的平移候选之比落入有界角核，故其分裂赋值差完全一致。每类只须避开一个分裂素数，用四维筛一次选出小范数代表。含任意移动奇导子乘积、模二与模三、单一主系列权重及正规化子。
+
+须把统一的物理矩阵秩下界传到实际导子和原点，在变化二次域中比较同一标号的可约及不可约部分。 用最高次与低次 Hecke 图分离和单个真极点的联合消失，把固定域、二次导子的删除结论提升到随 p 幂次增长的域及三次导子。
+
 [**R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception**](results/R2119-an-exponentially-rare-true-pole-is-required-at-many-inert-levels-with-no-congruence-exception.md) 已证明。任取 η<1/8，在每个充分大二倍区间有 ≫X/log²X 个 p≡3 模四的素数层，使固定二处分歧域、二挠符号与旋转在二处相消的实际异常对必须有奇深真极点，且某个此类素数落在相对任意可解 Frobenius 条件密度 ≤exp(−p^η) 的集合。无 q 模 p 同余例外。可预设 p+1 含任意固定二三幂。
 
 这些极端集合依赖 p，不能从它们的相对密度推出原曲线没有这样的分母。还须统一处理未筛选的 p、变化域及二进不匹配。 把自相关的平移检验推进到任意奇阶标号，并以实际极点处的局部参数检验极端集合是否能在同一原点实现。
