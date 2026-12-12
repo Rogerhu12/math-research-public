@@ -347,3 +347,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.770.** [A fixed column has unbounded denominator growth and Artin–Schreier boundary degrees](results/R57-770.md). 在任何这样的原多项式分解中，有一列固定的旋转和在无穷多个分裂 q 的半径恰为 q^(−2r−1/(q−1))。边界尾项约化次数正好 q，故该列不能有指数公分母，也不能满足线性微分方程。
 
 - **R57.771.** [Arbitrarily small exponential cost for the simultaneous integral relations](results/R57-771.md). 每组增添 b 个固定旋转的全部子集乘积。两行整关系的舍入成本至多 exp((2δ_b+o(1))n)，其中 δ_b=O(b²/2^b)，保留分裂迹条件且无需扩大有限处的分母。
+
+- **R57.772.** [Open unit disk solutions with Gaussian integer coefficients outside two fixed inputs](results/R57-772.md). 若 G1 失败，原多项式有两套解析分解，除每套第零组两个固定输入外全部为高斯整系数。所有未旋转输入在整个开单位圆盘上正规可和。保留分裂迹与逐组精确旋转零和，至 n 次仅需 O(log³ n) 个标签。
