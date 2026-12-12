@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-the-full-twisted-period-spectrum-on-the-first-supersingular-deformation**](results/R2119-the-full-twisted-period-spectrum-on-the-first-supersingular-deformation.md) 已证明。超奇异点一阶形变上的仿射函数模常数，精确给出权 p+3 的尖点形式，作用为 ℓ⁻¹T_ℓ。二次求导给出权 p−1 尖点形式到此空间的显式同构，扭后的全部周期特征系在这里都出现。还给出原提升行列式下一位的变化量。
+
+权的不相交只适用于特殊纤维。仍须证明某个真正必要的高层条件能读到这一位，或者另寻全局排除。终端又断线，正在使用远程同步。
+
 [**R2119-the-isogeny-identity-and-automatic-vanishing-of-the-entire-shallow-hilbert-test**](results/R2119-the-isogeny-identity-and-automatic-vanishing-of-the-entire-shallow-hilbert-test.md) 已证明。在独立 p 标架处特化 Sharifi–Venkatesh 的 K₂ 余循环，证明平滑后的符号映射与 Hecke 作用相容。由不交定理，全部几何超奇异点上的归一化迹恒零。在每个有理好超奇异提升及其二次扭，首层坐标差比的所有 Hilbert 符号自动平凡。
 
 首层比值配对这一必要条件不能排除任何有理好超奇异盘。高层未取范数的横向平移及全局变化类群仍未解决。
