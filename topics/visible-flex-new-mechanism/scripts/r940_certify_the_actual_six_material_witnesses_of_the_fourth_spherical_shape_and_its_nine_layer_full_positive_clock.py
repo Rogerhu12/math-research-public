@@ -67,27 +67,40 @@ def material_chart(model,i):
 
 def transferred_chart(model,frozen,record):
     raw=model.model.rawfield;mat=model.model.mat;old=frozen['field']
-    if raw.shape!=old.shape or len(mat)!=4:raise ArithmeticError(('stored material controls',raw.shape,old.shape,mat.shape))
-    clock_weights=np.zeros((len(raw),len(mat)),dtype=int)
-    clock_weights[1,0]=1;clock_weights[2,1]=4;clock_weights[2,3]=2
-    clock_weights[3,2]=4;clock_weights[4,3]=-2
-    M=arb(0);D=arb(0);em=arb(0);ed=arb(0)
-    for l,A in enumerate(raw):
-        row=[];diff=[]
-        for j,c in enumerate(A):
-            v=cert.vdy(c)
+    if len(mat) not in (2,4):raise ArithmeticError(('unrecognized polynomial time basis',mat.shape))
+    count=max(5,len(raw),len(old));harm=max(raw.shape[1],mat.shape[1],old.shape[1])
+    clock_weights=np.zeros((count,len(mat)),dtype=int)
+    clock_weights[1,0]=1;clock_weights[2,1]=4
+    if len(mat)==4:
+        clock_weights[2,3]=2;clock_weights[3,2]=4;clock_weights[4,3]=-2
+    actual=[];rounded=np.zeros((count,harm,3));ref=np.zeros_like(rounded);ref[:len(old),:old.shape[1]]=old
+    for l in range(count):
+        row=[]
+        for j in range(harm):
+            v=cert.vdy(raw[l,j]) if l<len(raw) and j<raw.shape[1] else [arb(0) for _ in range(3)]
             if j<mat.shape[1]:
                 for m,w in enumerate(clock_weights[l]):
                     if w:v=cert.plus(v,cert.vdy(mat[m,j]),int(w))
-            o=cert.vdy(old[l,j]);row.append(o);diff.append(cert.plus(v,o,-1))
-        for k in range(int(np.sqrt(len(A)))):
-            ii=slice(k*k,(k+1)**2);t=arb(1) if l<2 else arb(1)/4
-            scale=t*arb(2*k+1).sqrt();dscale=scale*(arb(k*(k+1))/2).sqrt()
-            rv=sum(cert.dot(x,x) for x in row[ii]).sqrt();dv=sum(cert.dot(x,x) for x in diff[ii]).sqrt()
-            M+=scale*rv;D+=dscale*rv;em+=scale*dv;ed+=dscale*dv
-    loss=em*(D+ed)**2+M*ed*(2*D+ed)
-    lower=dy(float(record['chart'][-1][4]))-loss
-    if not lower>0:raise ArithmeticError(('uncertified original material chart',str(lower),str(loss)))
+            row.append(v);rounded[l,j]=[float(x.mid()) for x in v]
+        actual.append(row)
+    def loss_for(other):
+        M=arb(0);D=arb(0);em=arb(0);ed=arb(0)
+        for l,row in enumerate(actual):
+            oldrow=[cert.vdy(v) for v in other[l]];diff=[cert.plus(x,y,-1) for x,y in zip(row,oldrow)]
+            for k in range(int(np.sqrt(harm))):
+                ii=slice(k*k,(k+1)**2);t=arb(1) if l<2 else arb(1)/4
+                scale=t*arb(2*k+1).sqrt();dscale=scale*(arb(k*(k+1))/2).sqrt()
+                rv=sum(cert.dot(x,x) for x in oldrow[ii]).sqrt();dv=sum(cert.dot(x,x) for x in diff[ii]).sqrt()
+                M+=scale*rv;D+=dscale*rv;em+=scale*dv;ed+=dscale*dv
+        return em*(D+ed)**2+M*ed*(2*D+ed)
+    loss=loss_for(ref);lower=dy(float(record['chart'][-1][4]))-loss
+    if not lower>0:
+        chart=cert.certified.parent.chart;L=int(np.sqrt(harm))-1
+        co,ks,delta,ms=chart.all_frequencies(rounded,L);loss=loss_for(rounded)
+        for nt,n in ((64,64),(128,128),(192,256),(256,512)):
+            checked=chart.certify(co,ks,delta,ms,nt,n);lower=dy(float(checked[4]))-loss
+            if lower>0:break
+    if not lower>0:raise ArithmeticError(('original material chart',str(lower),str(loss)))
     return cal.lower(lower),cal.upper(loss)
 
 
