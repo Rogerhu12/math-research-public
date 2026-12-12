@@ -401,3 +401,5 @@
 - 2026-12-12 05:30:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七实姿](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#seventeen-whole-maps-after-the-waist-repair) 末组独谱.00063999、焦.98781。姿间直弦.01715、三次.01181且焦1.177。接全域检。限流时续推。
 
 - 2026-12-12 05:33:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
+
+- 2026-12-12 05:35:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。

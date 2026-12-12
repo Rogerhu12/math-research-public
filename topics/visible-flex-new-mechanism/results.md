@@ -398,3 +398,5 @@
 - R940 已证明 [渐近方向的一次真实C²小变形](results/R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md)。令幅δ，频率δ^(−3/4)，则正度量补量阶δ²，余O(δ^(5/2))，物理C²代价O(δ^(1/4))。原样迭代存在已量化的频率损失。
 
 - R940 已证明 [对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
+
+- R940 已证明 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
