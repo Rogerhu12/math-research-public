@@ -167,3 +167,17 @@ Set \(a=\sum_{w_i>0}w_i y_i^TPy_i>0\). At the central time the new signed sum of
 The nine saved integer-control candidates from the joint Cartesian and static-metric fit gave four candidates to its original geometric screening. Candidate 2 recovered the same initial diameter cap \(129292423/50000000\) and sampled spectral error \(0.333864381855147\) on its own frozen tensor. Its directed static curvature tests passed before the tube computation. The 435 ordinary two-point tests all closed. The focal tests closed on 433 intervals and left exactly 1,516 original addresses on interval 430 and 1,372 on interval 431. The search selected no candidate. This coverage was independently checked against the original job log.
 
 The continuation restores only these 2,888 original focal addresses with their slab ledger. It keeps the recovered body, the original signed endpoint tests, the actual refined tensor, and the 433 previously closed intervals. If the stronger late focal and ordinary two-foot checks succeed at a smaller radius, a positive dilation on intervals 430 and 431 restores the original physical radius. The dilation ramps on 429 and 432 and fixes both endpoints. Its spectral price must be evaluated on the changed world and its own static tensor. The saved input comes from run 48997276046, artifact 16630149374, ZIP SHA-256 `590ccdbe17c6e4444b5de1f8bd38c907d69ce30b47e385ad017b35b258e71299`.
+
+### Correcting all three metric entries in a single rolling section
+
+When the selected time lies inside an interval with a directed affine reach margin \(S>1\), the same material sites admit simultaneous tensor corrections in all directions. Let \(T:\mathbb R^2\to\mathbb R^3\) be the actual unscaled tangent map at one site, \(G=T^TT\), and write
+\[
+ H=T G^{-1}(g/\alpha^2-G)G^{-1}T^T,\qquad B(\tau)=(I+\tau H)^{1/2}.
+\]
+For \(0\le\tau\le1\), the goal is positive definite on the tangent plane, and the identity acts on its normal. In that site's physical ball use the displacement \(\chi(x)(B(\tau)-I)(x-c)\), with the preceding quartic cutoff. At the center the changed metric is exactly \((1-\tau)\alpha^2G+\tau g\). Thus its two signed relative eigenvalue errors each contract by the same factor \(1-\tau\). The separate site maps have disjoint supports.
+
+Choose \(J>0\) to bound every \(\|H\|\) using the two directed \(2\times2\) comparisons \(JG\pm(g/\alpha^2-G)\succ0\). The displacement has derivative at most \(m=\tau J\) and Hessian at most \(72m/h\). It suffices to choose
+\[
+ 0<\tau\le\min\!\left(1,\frac{1-1/S}{(3+72R/h)J}\right).
+\]
+Indeed \((1-m)^2\ge1-2m\ge(1+m)/S+72Rm/h\). This proves the complete rolling bound with the common constant scale \(\alpha\). On the original affine time grid, endpoint lower and upper eigenvalue bounds \(L_j,U_j\) give \(S^2\ge\min_j(2L_j-1)/U_j\) as an available transfer factor. On each edge, \(\lambda_{\min}(P)\) is concave, \(\lambda_{\max}(P)\) is convex, and \(\lambda_{\min}(P)^2\ge2\lambda_{\min}(P)-1\). The implementation also uses the earlier coefficient-sum bound and takes the better lower bound. A time pulse supported inside this interval returns to the original body at its ends. Only the central time asserts the exact factor \(1-\tau\) at the seven chosen sites. Whole-movie spectral prices are recorded separately.

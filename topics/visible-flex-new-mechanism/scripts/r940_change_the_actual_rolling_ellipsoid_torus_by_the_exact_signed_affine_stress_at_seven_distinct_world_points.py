@@ -11,6 +11,7 @@ import numpy as np
 from scipy.optimize import linprog
 from flint import arb,ctx
 import marks
+import simultaneous_site_tangents as full
 import physical_ellipsoid_material_chart as old
 from spatial_patch_blend import law,target
 from actual_two_new_physical_tori import RUN,ZIP,REPORT,PARAMETERS
@@ -192,18 +193,26 @@ def main():
     for j,(t,*_) in enumerate(trials):
         ds=[t,435-t]+[abs(t-r[0])/2 for k,r in enumerate(trials) if k!=j]
         half.append(min(3.,min(ds)*.875))
+    tensor=[]
+    for r,h in zip(report['circuits'],half):
+        q,coeff=full.at_sites(K,d,field,ref,rd,w,c,f,fd,r,h,cap,ALPHA,exact_shape,raw_site,target_at,old,af)
+        r['all_three_gram_entries']=q;tensor.append(coeff)
+        if q['active']:
+            print('whole rolling packet, central full-tensor relative error contraction fraction',r['t'],q['common_metric_fraction'],flush=True)
+    save()
     gains=[F(0),F(1,128),F(1,32),F(1,8),F(1,2),F(1),F(-1,32),F(-1,8)]
+    fullgains=[F(1,4),F(1,2),F(1)]
     # Use the exact median of the two rational bounds as an explicit dyadic physical amplitude.
     # The implicit neutralizing amplitudes remain separately defined by their monotone scalar equations.
-    radii=[float(F(a['h'])) for a in report['circuits']]
     dstar=[sum(map(F,a['neutralizing_amplitude']))/2 for a in report['circuits']]
     q=np.vstack([law.grid((67,71),.347),law.grid((53,59),.719),law.grid((43,47),.113),
         [list(map(float,map(F,pair))) for r in report['circuits'] for pair in r['points']],
         [a[2] for a in fine['arg']]])
     times=np.unique(np.r_[np.arange(0,435.01,.5),.9998779296875,np.asarray([float(a) for a in ti]),
+        [r[0]+x*ef[0] for r,ef in zip(trials,tensor) if ef is not None for x in np.linspace(-1,1,9)],
         [max(0.,min(435.,t+h*x)) for (t,*_),h in zip(trials,half) for x in np.linspace(-1,1,17)]])
     W=target(q,ref,rd,float(w),float(c),f,fd);basis=law.Basis(q,*old.SHAPE,1)
-    values=[dict(lower=2.,upper=0.,arg=[None,None]) for a in gains]
+    values=[dict(lower=2.,upper=0.,arg=[None,None]) for a in gains+fullgains]
     for t in times:
         positions,T,A,S=world_jets(K,d,field,q,basis,W,float(t));world=positions@A;D=T@A
         j=next((i for i,r in enumerate(trials) if abs(t-r[0])<half[i]),None)
@@ -215,21 +224,30 @@ def main():
                 if not inside.any():continue
                 xx=y[inside];v=1-u[inside]
                 B[inside]+=sg*(v[:,None,None]**4*np.eye(3)-8*v[:,None,None]**3*xx[:,:,None]*xx[:,None,:]/h**2)
+        full_hits=None
+        if j is not None and tensor[j] is not None:
+            full_hits=full.tangent_maps(world,trials[j][1],h,tensor[j],abs(t-trials[j][0]))
+        def record(i,V):
+            ev=np.linalg.eigvalsh(V@V.swapaxes(1,2))
+            low=int(ev[:,0].argmin());hi=int(ev[:,1].argmax());r=values[i]
+            if ev[low,0]<r['lower']:r['lower']=float(ev[low,0]);r['arg'][0]=[float(t),q[low].tolist()]
+            if ev[hi,1]>r['upper']:r['upper']=float(ev[hi,1]);r['arg'][1]=[float(t),q[hi].tolist()]
         for i,gain in enumerate(gains):
             dlt=0 if j is None else float(gain*dstar[j])*eta;m=abs(dlt)
             if m>=1:raise ArithmeticError('the explicit ambient packet ceases to be positive')
             scale=max(1.,((1+m)/S+72*float(cap/10)*m/h)/(1-m)**2)
-            V=float(ALPHA)*scale*(D+dlt*(D@B));ev=np.linalg.eigvalsh(V@V.swapaxes(1,2))
-            low=int(ev[:,0].argmin());hi=int(ev[:,1].argmax());r=values[i]
-            if ev[low,0]<r['lower']:r['lower']=float(ev[low,0]);r['arg'][0]=[float(t),q[low].tolist()]
-            if ev[hi,1]>r['upper']:r['upper']=float(ev[hi,1]);r['arg'][1]=[float(t),q[hi].tolist()]
-    for gain,r in zip(gains,values):
+            record(i,float(ALPHA)*scale*(D+dlt*(D@B)))
+        for i,gain in enumerate(fullgains):
+            record(i+len(gains),full.apply(D,float(ALPHA),full_hits,float(gain)))
+    for i,(gain,r) in enumerate(zip(gains+fullgains,values)):
+        r['physical_model']='signed_affine_stress' if i<len(gains) else 'whole_tangent_metric'
         r['peak']=max(1-r['lower'],r['upper']-1);r['gain']=str(gain);report['gains'].append(r)
     report['time_halfwidths']=[str(F(float(a))) for a in half]
-    best=min(range(1,len(gains)),key=lambda i:values[i]['peak'])
-    if values[best]['peak']<values[0]['peak']-1.e-10:
+    best=min(range(1,len(values)),key=lambda i:values[i]['peak'])
+    report['best_sample_candidate']=best
+    if values[best]['peak']<values[0]['peak']:
         report['selected']=best
         (o/PAR).write_text(json.dumps(dict(parent=SELECTED_RUN,archive=SELECTED_ZIP,base_sha=sha,common_scale=str(ALPHA),
-            gain=str(gains[best]),circuits=report['circuits'],halfwidths=report['time_halfwidths'])))
+            gain=values[best]['gain'],physical_model=values[best]['physical_model'],circuits=report['circuits'],halfwidths=report['time_halfwidths'])))
     report['finished']=True;save();print('full rolling local ambient perturbations on the fixed target',values,report['selected'],flush=True)
 if __name__=='__main__':main()
