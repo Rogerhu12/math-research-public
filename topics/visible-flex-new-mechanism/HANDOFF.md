@@ -44,6 +44,8 @@
 
 [共g连通正宽新物](results/R940-one-connected-positive-width-surface-has-the-exact-common-metric-the-full-normal-ball-window-and-both-macroscopic-marked-motions.md)：三个边界圈、受理全时所有两号有向normal balls .700，自身D₀<6.99、双签>2.37932（>.3403D₀）、去标>.082绝对。5608f0ef整环→刚回圈；72051940整辐/两序；首口真平舌和终共斜柱均已升正宽。闭T²剩余盘和环的同g及全足尚缺。
 
+第五球49023655227/A16641045343实返，累计三次后四峰.56302360/1.06417119/1.04660647/1.00255503。[真数组与后继](results/R940-the-recentered-cubic-contact-fields-again-reduce-four-measured-obstructions-on-the-complete-fifth-sphere.md)。
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
