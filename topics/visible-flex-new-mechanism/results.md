@@ -400,3 +400,7 @@
 - R940 已证明 [对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
 
 - R940 已证明 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
+
+- R940 [八组 Hu 芯锚的自由环图排除](results/R940-eight-actual-Hu-core-poses-fail-even-with-every-annular-vertex-free.md)。允许所有过渡顶点自由仍有平方能量比至少1.09872241；前后端已改用一整块真共度量弯盘。
+
+- R940 [第五球的有限局部凸弦与变化的初张量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。实际四分之一步同时降低完整谱和三类几何峰。空间盒给全时凸包控制，有限两侧谱换到同一实际初形。
