@@ -1,0 +1,96 @@
+{
+  "bounds": {
+    "optimalWholeRegisteredError": [
+      0.10827331571548159,
+      0.10827331571548213
+    ],
+    "sectorErrorAfterCompleteWarp": 0.10542266092038123,
+    "unwarpedSectorBound": 0.07955080574508532,
+    "halfClockNormBound": 0.011911749688577103,
+    "chartIncrementBound": 0.02354306033553424,
+    "terminalArmAngle": [
+      1.0554044927536206,
+      1.055404492753626
+    ],
+    "initialDiameterUpper": 2.687368353942812,
+    "reachLower": 0.2689093941187497,
+    "originalUnscaledCapRadius": 0.27025899999999986,
+    "trueEllipseMinimumRadius": 0.2746217249999997,
+    "lateWindowOnset": [
+      1.3433330612244878,
+      1.3433330612244923
+    ],
+    "initialPolarHalfUpper": 0.9220194690333373,
+    "terminalPolarHalfLower": 1.7325579201348829,
+    "twoSignedMaterialLower": 0.3016104769978227,
+    "unmarkedLower": 0.14470429503753526,
+    "middleSquaredMetricErrorUpper": 0.10641834965625177,
+    "deformingArmSquaredMetricErrorUpper": 0.10827331571548213,
+    "middleNormalDiskMargin": 0.7673424662936169,
+    "armNormalDiskMargin": 0.012189873417720263,
+    "rightArmPlaneSeparation": 0.2820718430791577,
+    "nonplanarityDetLower": 0.00014415871066098476,
+    "outgoingArmCurvatureAtTimeOne": [
+      -0.006779450393247709,
+      -0.0067794503932474956
+    ],
+    "armQuadratureCells": 16384
+  },
+  "samples": [
+    {
+      "t": 0,
+      "relativeInitial": 0,
+      "focus": 0.9992861729987345,
+      "ordinary": 0.9994017615037558,
+      "staticMetric": 0.10827331571548464,
+      "endpointHalfChord": 0.9213259790556093,
+      "middleCenterTetrahedronSixVolume": 0,
+      "nonplanarRingSixVolume": 1.478235499575887e-18,
+      "orderedPairs": 8853600
+    },
+    {
+      "t": 0.25,
+      "relativeInitial": 0.052163062499992016,
+      "focus": 0.9992861729987332,
+      "ordinary": 0.9994017615036648,
+      "staticMetric": 0.05193209443153384,
+      "endpointHalfChord": 1.1361872018023302,
+      "middleCenterTetrahedronSixVolume": -3.879268842051103e-12,
+      "nonplanarRingSixVolume": 0.00003750450636001705,
+      "orderedPairs": 8853600
+    },
+    {
+      "t": 0.5,
+      "relativeInitial": 0.10565225000000529,
+      "focus": 0.9992861729987345,
+      "ordinary": 0.9994017615036404,
+      "staticMetric": 0.002939417901511192,
+      "endpointHalfChord": 1.3462997319573222,
+      "middleCenterTetrahedronSixVolume": -3.1024016829964e-11,
+      "nonplanarRingSixVolume": 0.00007403246192375391,
+      "orderedPairs": 8853600
+    },
+    {
+      "t": 0.75,
+      "relativeInitial": 0.1604675625000005,
+      "focus": 0.9992861729987343,
+      "ordinary": 0.9994017615036587,
+      "staticMetric": 0.056341221283947654,
+      "endpointHalfChord": 1.54727890351445,
+      "middleCenterTetrahedronSixVolume": -1.0464907251047635e-10,
+      "nonplanarRingSixVolume": 0.0001095838635822543,
+      "orderedPairs": 8853600
+    },
+    {
+      "t": 1,
+      "relativeInitial": 0.21660899999999855,
+      "focus": 0.9992861729987353,
+      "ordinary": 0.9994017615037477,
+      "staticMetric": 0.1082733157154826,
+      "endpointHalfChord": 1.7348063244062975,
+      "middleCenterTetrahedronSixVolume": -2.4786805155485573e-10,
+      "nonplanarRingSixVolume": 0.00014415871066099422,
+      "orderedPairs": 8853600
+    }
+  ]
+}

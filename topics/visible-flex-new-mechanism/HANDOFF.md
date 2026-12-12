@@ -40,7 +40,7 @@
 
 [第五球固定初度量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保35层及获选1/16，原网谱 .570217、焦1.074450、普通足1.062347、柱足1.011119。补全旧、新两份真实工件及哈希的续点3670c807，稀疏复算49008714773。
 
-[双臂独立速度和转率](results/R940-independent-speed-and-bending-on-both-arms-gives-a-thick-closed-sphere-with-nonplanar-material-rings.md)保全管 .270259、自身两签>.30156962D₀、去标>.14466344D₀，A、V、总平均曲率不变。固定材料纬真非平面，整域 E<.124098。[两段扭率搬移](results/R940-one-thick-moving-sphere-keeps-both-pointwise-principal-curvatures-and-all-small-pointed-intrinsic-and-embedded-ball-laws.md)逐材保两主率、面积及半径≤.0009指点嵌入测球律，两签>.33562807D₀。[整纬任法圆与任意两盖](results/R940-a-closed-tube-with-two-free-caps-cannot-move-macroscopically-at-one-ppm-while-all-its-material-rings-remain-normal-circles.md)对该初物的任何新球排除1ppm与材料宏同时成立。下一步释放整张两维材图和轴上异截形。
+[椭圆截面与Bishop架](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md)全管≥.26890939411，初D₀<2.687369、两签>.30161047D₀、去标>.14470429D₀；A、V、总均曲恒定，整材纬真非平面。所有固定静g的最小整域谱误精确为.10827331571548…。[扭率搬移](results/R940-one-thick-moving-sphere-keeps-both-pointwise-principal-curvatures-and-all-small-pointed-intrinsic-and-embedded-ball-laws.md)另逐材保两主率、面积及半径≤.0009指点嵌入测球律；[任法圆与任意盖](results/R940-a-closed-tube-with-two-free-caps-cannot-move-macroscopically-at-one-ppm-while-all-its-material-rings-remain-normal-circles.md)对该初物排除1ppm同时达材料宏。整张二维注册和实际非圆截形仍可动。
 
 ## D cap　Bour 环面的共同度量
 

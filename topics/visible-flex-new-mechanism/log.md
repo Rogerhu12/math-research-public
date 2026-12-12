@@ -340,3 +340,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - [双肘独立变材料速度与转率，注册纬圈为非平面曲线](results/R940-independent-speed-and-bending-on-both-arms-gives-a-thick-closed-sphere-with-nonplanar-material-rings.md) 同一实际球全时管≥.270259、两签>.30156962D₀、去标>.14466344D₀，保面积/体积/总均曲，完整固定度量误差<.124098。
 
 - 2026-12-12 16:50:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [八层真靶下界](results/R940-two-distinct-obstructions-to-recentering-the-eight-layer-sphere-on-the-given-labels.md) 任靶>2.42942802 ppm。另一脚成对只需1.72213239，四姿真需>1.95811001。续更改真位置。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 核验八层五姿锥。
+
+- [空间纯平行架输运真实椭圆截面；全时最优静靶由一条材向取到](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md) 全管≥.26890939411、两签>.30161047D₀、去标>.14470429D₀、三个物理积分恒定，非平面整材纬的完整固定注册谱误精确为.10827331571548…。
