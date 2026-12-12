@@ -1,0 +1,31 @@
+{
+  "quad": 96,
+  "grid": 4,
+  "centers_level": 2,
+  "times": [
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "radii": [
+    0.09,
+    0.16,
+    0.23
+  ],
+  "kept": 6,
+  "coarse_angles": 36,
+  "fit_angles": 76,
+  "audit_angles": 147,
+  "degrees": [
+    2,
+    3,
+    4
+  ],
+  "steps": 5,
+  "gram_active": 35,
+  "diff": 0.0000012,
+  "trust": 0.00021,
+  "terminal_movement": 0.0035,
+  "radius": 0.709976457
+}
