@@ -416,3 +416,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:21:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同一峰物排单号管带](results/R940-the-saturated-equilibrium-has-no-patch-with-one-fixed-active-sign-and-a-uniform-gap-in-the-other-curvature.md) 同权a.e.焦饱和，不能有开片一主率固定±1/R且另一有统一双号余量，即使仅C¹,¹；所有C²开片必半径R球片。续排混号。
 
 - 2026-12-12 C [逐材两主曲率及面积元固定的空间球](results/R940-a-thick-macroscopic-sphere-preserves-each-material-principal-curvature-and-its-area-element-throughout-a-spatial-motion.md)保全管≥.270259、两签>.31294696D₀、去标>.15118356D₀。全 II−I/r 固定，任正则平行层逐材面积不变；同注册最优 E=.2368903173…，内蕴 Gauss 曲率能末增>133.06659，任精确重标不等距。
+
+- 2026-12-12 16:22:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [活动主线不能Lipschitz](results/R940-no-lipschitz-active-principal-line-even-with-measurable-sign-switching.md) 同饱和峰任开片若另一主率双号有余，则活动主线不能Lipschitz，含可测稠密换号。Codazzi降一维，真焦应力BV迫同号子区。
