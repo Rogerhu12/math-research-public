@@ -2,88 +2,60 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2534,
-      "source": "notes/2026-12-12-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md",
-      "result": "results/R2534-dyadic-ideal-classes-of-a-full-heegner-witness-at-every-prime-splitting-a-fixed-finite-extension.md",
-      "title": "Dyadic ideal classes of a full Heegner witness at every prime splitting a fixed finite extension",
-      "summary": "从一个完整非零种子造固定 $h,K$，种子分歧处不加标架，合并环导子并调节幂次。每个充分大全裂 $L$ 有 $\\Lambda(U_2^hT_L)=2S_{\\rm seed}$，给判别式至多 $4\\cdot2^hL$ 且赋值不增的新完整见证，$L$ 真分裂且 $[\\mathfrak l]=[\\mathfrak p_2]^{-h}$。可使 $L$ 同时惰于已有有限串见证。"
+      "number": 2546,
+      "source": "notes/2026-12-12-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md",
+      "result": "results/R2546-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md",
+      "title": "Square-root many independent complete Heegner witnesses with private ramified primes and all three local splitting types",
+      "summary": "从任一赋值 $v<m$ 的完整非零种子，可保有限旧局部分歧与单位平方类，得到判别式 $\\le X$ 的 $\\gg\\sqrt X/\\log X$ 个线性不交见证，各有私有分歧素 $L\\asymp\\sqrt X$ 且赋值 $\\le v$。由半整权系数下界、导子范数排有限平方类，再用 $U(L)-(a_L-1)V(L)$ 与 Sturm 界。亦有同一无限列上所有有限三值分裂表。"
     },
     {
-      "number": 2535,
-      "source": "notes/2026-12-12-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md",
-      "result": "results/R2535-one-fixed-supersingular-fiber-two-canonical-division-sections-and-the-optimal-residue-degree-for-every-ordinary-tangent.md",
-      "title": "One fixed supersingular fiber, two canonical division sections and the optimal residue degree for every ordinary tangent",
-      "summary": "固定惰性 $q$，所有研究处及层数的准典范点归约在同一有限集。两绝对处给唯一 Frobenius 固定的相容除法截面，其差读真实原导。精度 $r^N$ 所需除法点、原导和混合高度的共同剩余扩张次数精确为 $\\operatorname{ord}_{r^N}((-q)^f)$。"
+      "number": 2547,
+      "source": "notes/2026-12-12-one-unweighted-tame-cm-orbit-realizes-all-genuine-division-digits-with-height-independent-of-the-study-prime-apart-from-its-logarithm.md",
+      "result": "results/R2547-one-unweighted-tame-cm-orbit-realizes-all-genuine-division-digits-with-height-independent-of-the-study-prime-apart-from-its-logarithm.md",
+      "title": "One unweighted tame CM orbit realizes all genuine division digits with height independent of the study prime apart from its logarithm",
+      "summary": "固定非分歧态射的每个原始未加权 CM 点同时给两个单位，tame 共轭读数为 Teich 双曲线。六项覆盖第一位，长度至多九的真群环算子同时给两分量同一一阶进位。任意精度 $N$ 可由高度 $O_f(81^N\\log r)$ 的真实点实现，固定 $q$ 进图与全部 $r$ 进目标有稠密乘积闭包。"
     },
     {
-      "number": 2536,
-      "source": "notes/2026-12-12-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md",
-      "result": "results/R2536-the-study-place-compensates-a-genuine-anti-invariant-brauer-value-with-exact-density-at-both-prime-types.md",
-      "title": "The study place compensates a genuine anti-invariant Brauer value with exact density at both prime types",
-      "summary": "固定两条高斯曲线，以研究 $p$ 的旧点对数原始核逐层标记。支撑限于 $\\{p,\\ell\\}$，在 $p$ 边界为零、在 $\\ell$ 取 $1/p^e$ 的真实有理扭子密度恰 $p^{-e(2+\\delta_p)}$，两型相同。乘积分布二阶矩无穷恰当窗口中某通常主部有限。"
+      "number": 2548,
+      "source": "notes/2026-12-12-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md",
+      "result": "results/R2548-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md",
+      "title": "A fixed-Jacobian local-global theorem for twisted elliptic normal curves with one extra place",
+      "summary": "任意固定 $E/\\mathbf Q$ 含 CM，$n$ 仅含充分大素因子，度 $n$ 的中心单代数中有指定 Jac 的扭椭圆正规曲线当且仅当每处 $\\operatorname{ord}[A]_v\\mid\\exp(E(\\mathbf Q_v)/n)$。给一个共同辅助素的逼近及完整常数核、指数。"
     },
     {
-      "number": 2537,
-      "source": "notes/2026-12-12-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md",
-      "result": "results/R2537-residual-orientations-fix-every-actual-brandt-moment-and-the-split-scalar-at-full-depth.md",
-      "title": "Residual orientations fix every actual Brandt moment and the split scalar at full depth",
-      "summary": "对每个偶子集 $S$，添加足够多的正则分裂角变量。两边各除自身欧拉常数后，模 $r$ 的最低齐次式之比乘 $(-1)^{m_S/2}$ 唯一指定 $C_r$ 的平方根 $\\chi_S$，不依赖辅助组。即使两个原矩均非单位或为零，仍在全深有 $A_S=\\chi_S H_S$ 和 $\\gamma_r=-\\chi_\\varnothing\\Lambda_r/j^2$。用模 $r$ 图行列式及真实整数首项即可定各相对号。"
+      "number": 2549,
+      "source": "notes/2026-12-12-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md",
+      "result": "results/R2549-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md",
+      "title": "Two ordinary Hermite moments force new independent rotation primes and infinitely many natural boundaries",
+      "summary": "在密度 $1/32$ 的正二次扭种子 $p$，真普通二次矩 $Z_p$ 满足 $0\\le v_p Z_p\\le1$。用连通阶 $p$ 扭点的等度传输、共用纤维及全分歧得上界。$s=(p-1)/2$ 时 $(3\\Omega^s h_s-\\Omega^{3s}h_{3s})/2$ 模 $p^2$ 即此非零矩。故前缀至 $3s$ 必有一枚方向在 $p$ 收缩或为非平方。单个相容解的活动角范数平方类秩无穷，并有无限线性独立输入的每个非零有限组合都以单位圆为自然边界。"
     },
     {
-      "number": 2538,
-      "source": "notes/2026-12-12-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md",
-      "result": "results/R2538-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md",
-      "title": "Full Selmer evaluation rows at new ordinary study primes on the same auxiliary primes as complete Heegner witnesses",
-      "summary": "任有限多个新普通 $\\ell_i$ 和深度 $k_i$，正密度同一 $L$ 在旧种子惰，$v_{\\ell_i}(a_L)=v_{\\ell_i}(L+1)=k_i$，同时实现原曲线与种子扭的整个有限层通常 Selmer 群的任意评价行。每个 $L$ 又在有完整旧非零读数的另一域真分裂，有固定二进理想类关系。"
+      "number": 2550,
+      "source": "notes/2026-12-12-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md",
+      "result": "results/R2550-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md",
+      "title": "One integral Heegner derivative realizing every rational point direction at all known ordinary study primes below thirty thousand",
+      "summary": "秩二曲线 $y^2=x^3-17x$ 上，三万以下全部好普通 $p$ 共用一个 $F$、一个真环类导子 $q$ 及生成元。给定深度 $A_p>g_p$ 和本原方向 $u_p$，正密度 $q$ 使 $v_p(q+1)=A_p$ 且完整 $Y_q\\equiv B u_p\\bmod p^{A_p}$，固定 $B=\\prod p^{g_p}$。外处可预选以忠实读取整个正平面，真轨道秩至少 $\\sum(p^{A_p-g_p}-1)$。"
     },
     {
-      "number": 2539,
-      "source": "notes/2026-12-12-one-two-generated-fixed-field-with-zero-whole-weil-chatelet-primary-and-prime-supported-division-differences-of-the-original-points.md",
-      "result": "results/R2539-one-two-generated-fixed-field-with-zero-whole-weil-chatelet-primary-and-prime-supported-division-differences-of-the-original-points.md",
-      "title": "One two-generated fixed field with zero whole Weil–Châtelet primary and prime-supported division differences of the original points",
-      "summary": "在同一固定超奇异纤维的两个 Frobenius 的固定域 $L^*$ 上，全部充分大强分裂 $r$ 同时有完整 Weil–Châtelet 主部为零，$E_1(L^*)/r^N\\simeq(\\mathbf Z/r^N)^2$，可用真实低层点生成。整除截面差像在直和中稠密。原通常 Selmer 在该域的有限系数限制本身为零。"
+      "number": 2551,
+      "source": "notes/2026-12-12-the-sharp-neron-height-exponent-for-all-two-slot-division-targets-in-one-genuine-tame-cm-orbit.md",
+      "result": "results/R2551-the-sharp-neron-height-exponent-for-all-two-slot-division-targets-in-one-genuine-tame-cm-orbit.md",
+      "title": "The sharp Néron height exponent for all two-slot division targets in one genuine tame CM orbit",
+      "summary": "同一低层真实 CM 轨道内，任意双读数模 $r^N$ 所需最大最小典范高度的精度指数恰为 $4\\log r/\\varphi(r-1)$，随 $r$ 趋零。上界用两个分圆素理想的对偶转移与 Fourier 迹，下界用实际点群的忠实因子和统一正高度差。"
     },
     {
-      "number": 2540,
-      "source": "notes/2026-12-12-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md",
-      "result": "results/R2540-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md",
-      "title": "Sharp-period genus-one splitting of an explicit two-place cyclic algebra on every old-point candidate",
-      "summary": "高斯两曲线固定双点及分裂环面扩张，对真点筛出的惰性 $\\ell$，显式循环除代数由亏格一曲线劈开，常数 Brauer 核无多余，period=index 为真点所迫最小值，有同度闭点及正规模型。尚需去掉一个对双点不可见的支撑处。"
+      "number": 2552,
+      "source": "notes/2026-12-12-a-one-branch-rational-torsor-family-of-minimal-degree-and-the-two-equal-prime-support-sieve-weights.md",
+      "result": "results/R2552-a-one-branch-rational-torsor-family-of-minimal-degree-and-the-two-equal-prime-support-sieve-weights.md",
+      "title": "A one-branch rational torsor family of minimal degree and the two equal prime-support sieve weights",
+      "summary": "原曲线作 Jac 的有理单闭分支扭子，分支达到高斯惰性处满阶最小次数；特殊化两型支撑筛权各一半。若 $p$ 反演类群有一次素理想可模 $n$ 主化，可造仅 $\\{p,\\ell\\}$ 有障碍的真曲线。"
     },
     {
-      "number": 2541,
-      "source": "notes/2026-12-12-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md",
-      "result": "results/R2541-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md",
-      "title": "A natural boundary at the critical radius from finite ordinary tests of increasing length",
-      "summary": "在每个分裂 $p$ 仅取一个有限首格检验长度 $J_p$，可预先一次选定。对全局整的 $A=Uf(X)$，若在开单位盘全纯并通过几乎所有这些有限检验，则只要能穿过圆周任何一小段作解析延拓，就必为原 $C$ 的倍数。用增大共形半径、首非零整系数及代数分支有限迹检验，亦适用于有限 $K$ 线性组合。"
-    },
-    {
-      "number": 2542,
-      "source": "notes/2026-12-12-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md",
-      "result": "results/R2542-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md",
-      "title": "The full native ring-class orbit lattice and every primitive study-power character from a complete unit Heegner derivative",
-      "summary": "完整单位读数使含全部 Hilbert $p$ 部分的双惯性范数商饱和嵌入实际 Heegner 点群，两惯性均非平凡的每个 $p$ 幂角色皆有非零点与非零 $L'$。读数赋值 $v<m$ 时，两惯性全部消失的阶数层数之和至多 $v$，共同角色核阶至多 $p^v$；可先取任意与惯性乘积交平凡的子群范数。"
-    },
-    {
-      "number": 2543,
-      "source": "notes/2026-12-12-the-full-ordinary-series-on-one-two-generated-galois-group-and-all-angular-windows-over-the-same-minimal-residue-field.md",
-      "result": "results/R2543-the-full-ordinary-series-on-one-two-generated-galois-group-and-all-angular-windows-over-the-same-minimal-residue-field.md",
-      "title": "The full ordinary series on one two-generated Galois group and all angular windows over the same minimal residue field",
-      "summary": "整个普通 Iwasawa 系数在 R2539 的固定二生成群上消去变量扭曲，$H^1$ 自由秩一，真 $z_C$ 在 $z_V$ 基下的坐标是完整原物理比值。模 $(r^N,X^k)$ 只需环类深度 $N+\\lfloor\\log_r(k-1)\\rfloor+1$，剩余域次数仍为 $\\operatorname{ord}_{r^N}((-q)^f)$。"
-    },
-    {
-      "number": 2544,
-      "source": "notes/2026-12-12-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md",
-      "result": "results/R2544-genuine-two-place-genus-one-splitting-at-the-sharp-period-and-the-exact-price-of-the-index.md",
-      "title": "Genuine two-place genus-one splitting at the sharp period and the exact price of the index",
-      "summary": "每个大 $p$ 每一深度 $e$ 都有正比例仅 $\\{p,\\ell\\}$ 两处无点，Jac 为原曲线、period=index=$p^{e+a}$ 达最佳，常数 Brauer 核为阶 $p^e$ 显式循环代数。给任意指数及最佳指数的精确候选占比，深度之比最终 $p^{-\\delta}$。"
-    },
-    {
-      "number": 2545,
-      "source": "notes/2026-12-12-compatible-critical-disk-rotations-with-arbitrarily-long-first-tests-at-every-ordinary-prime.md",
-      "result": "results/R2545-compatible-critical-disk-rotations-with-arbitrarily-long-first-tests-at-every-ordinary-prime.md",
-      "title": "Compatible critical disk rotations with arbitrarily long first tests at every ordinary prime",
-      "summary": "在每个分裂 $p$ 任定有限但可任意长的首格窗口 $J_p$，把 R2369 改成窗口内先用真单位矩格、窗口外用系数差分。全局仍逐阶延拓、取开单位盘绝对正规收敛，并可仅一枚输入在删处有分母。精确前缀代价在分裂处为 $\\max(e_p(\\min(N,J_p)),d'_p(N))$ 减原赋值取正部。无穷解仍等价于全部保留主部无限。"
+      "number": 2553,
+      "source": "notes/2026-12-12-one-half-index-hermite-unit-is-equivalent-to-the-nonzero-quadratic-twist-central-value.md",
+      "result": "results/R2553-one-half-index-hermite-unit-is-equivalent-to-the-nonzero-quadratic-twist-central-value.md",
+      "title": "One half-index Hermite unit is equivalent to the nonzero quadratic twist central value",
+      "summary": "对所有充分大 $p\\equiv1\\bmod12$，原 $h_{(p-1)/2}(C)$ 模 $p$ 是单位当且仅当 $L(E_{225}^{(p)},1)\\ne0$。Katz 局部二次 Gauss 因子给 $2v_p Z_p=v_p(\\sqrt p\\,L/\\Omega^+)$，右边清固定分母是 $O(p\\log p)$ 的整数，非零时偶性迫使赋值零。于是 R2549 所需的 $3(p-1)/2$ 缩为 $(p-1)/2$，并在前缀该次的实际单个输入上要求单位。"
     }
   ],
   "read_results": []
