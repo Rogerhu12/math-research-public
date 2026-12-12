@@ -26,9 +26,9 @@ function evaluateHuFlatTransition(base,t,old,raw,clock) {
   for(let k=0;k<4;k++){const h=huTransitionWeight(base,v,widths[k]);for(let i=0;i<3;i++)w[i]+=co[side+k]*(h[i]-z[i]);}
   return {...F,at(s){const p=F.at(s),d=D.at(s);if(!d)return p;const x=huCutoffTwoJet(d,w);return p.map((u,i)=>u.map((v,j)=>v+x[i][j]));}};}};
 }
-module.exports={huTransitionWeight,huCutoffTwoJet,fitHuFlatTransition,evaluateHuFlatTransition};
-if(require.main===module){
- const fs=require('fs'),base=require('./r940_bend_a_complete_closed_section_of_the_Hu_groove_through_its_true_material_axial_sliding_and_price_every_spatial_jet.js');
+module.exports={huTransitionWeight,huCutoffTwoJet,fitHuFlatTransition,evaluateHuFlatTransition,loadHuTransitionWorld};
+function loadHuTransitionWorld(){
+ const base=require('./r940_bend_a_complete_closed_section_of_the_Hu_groove_through_its_true_material_axial_sliding_and_price_every_spatial_jet.js');
  const bal=require('./r940_balance_each_Hu_groove_curvature_birth_inside_its_own_ramp_and_keep_two_complete_width_sectors_exact.js')(base);
  const open=require('./r940_continue_the_positive_side_of_the_Hu_elbow_through_two_moving_parabolic_stations_as_an_exact_open_screw_patch.js');
  const J=require('./r940_join_the_two_actual_Hu_elbow_faces_by_full_Cartesian_ramps_and_release_their_common_rigid_pose.js'),S=require('./r940_correct_two_full_time_dependent_world_fields_against_every_metric_principal_rate_and_both_ordered_Hu_ramp_feet.js');
@@ -54,6 +54,11 @@ if(require.main===module){
  const sites2=sites.concat([[.4,2.3736806303080997],[-.34285714285714,.20601428119259346],[.4,2.391896313914112],[.3428571428571429,2.319033579490062]]);
  const frame=t=>evaluateHuPhysicalKnotCorrections(base,t,create(t),previous(t),frames.table,partial,centers,P.huPatchJets);
  const raw=(t,F)=>constructHuFlatFace(base,ruled.clock,t,F,parent,W.huWaistBasis,J.bernsteinJets,.53,1,true);
+ return {base,bal,open,build,seed,reg,initial,J,G,frame,raw,gauge,sites2};
+}
+if(require.main===module){
+ const fs=require('fs');
+ const {base,bal,open,build,seed,reg,initial,J,G,frame,raw,gauge,sites2}=loadHuTransitionWorld();
  const table=process.argv[3]?JSON.parse(fs.readFileSync(process.argv[3],'utf8')).table:Array.from({length:17},(_,k)=>{const t=k/16,o=frame(t);return fitHuFlatTransition(base,t,o,raw(t,o),gauge,sites2,{steps:5});});
  if(table.length!==17||table.some((x,i)=>x.t!==i/16||x.c.length!==8))throw Error('different true transition clock');
  const film=(a,b,c,d,e,t)=>{const o=frame(t);return evaluateHuFlatTransition(base,t,o,raw(t,o),table);};
