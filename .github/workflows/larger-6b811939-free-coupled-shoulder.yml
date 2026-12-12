@@ -1,4 +1,4 @@
-name: Resolve shared physical shape columns from projected residual pressures on a finer control grid
+name: Test multiplicity two and three at the native rim on two frozen physical surfaces
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3]
+        part: [0,1,2,3,4,5,6,7]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -437,6 +437,7 @@ jobs:
           def new_grid(nx,ny,L,p,shift):
               xx=geom_knots(nx,X);yy=geom_knots(ny,geom.R)
               def nodes(x):
+                  if peak<-1:x=np.unique(x)
                   v=(np.arange(p)+shift)/p
                   return np.r_[0.,(x[:-1,None]+np.diff(x)[:,None]*v).ravel(),x[-1]]
               a=L*3+5 if shift==.5 else L*4+9
@@ -689,8 +690,7 @@ jobs:
               x=R[:,0].copy()
               del B,R
               name='tri_%03d.npy'%index
-              if shutil.disk_usage(".").free>L.nbytes+900000000:np.save(name,L)
-              else:name=None
+              np.save(name,L)
               del L,S
               a=V[:,:,:,0].copy()
               ca=A.adj(np.einsum('ijr,ijrhl->ijhl',a,W))
@@ -718,131 +718,104 @@ jobs:
               u=O.a[:,:,None]*field[:,:,1]
               v=O.d[:,:,None]*(field[:,:,2]-O.c[:,:,None]*field[:,:,1])
               return np.stack((dot(u,u),np.sqrt(2.)*dot(u,v),dot(v,v)),axis=-1)
-          def kappa_rows(F,J,Y,target):
-              E,B,G=np.moveaxis(togram(F),-1,0)
-              det=E*G-B*B
-              n=np.cross(F[:,:,1],F[:,:,2])/np.sqrt(det)[:,:,None]
-              a,b,c=[dot(F[:,:,i],n) for i in range(3,6)]
-              h=(a*G+c*E-2*b*B)/(2*det)
-              sig=h+np.where(h<0.,-1.,1.)*np.sqrt(np.maximum(0.,h*h-(a*c-b*b)/det))
-              val=np.abs(sig)
-              top=np.unravel_index(val.argmax(),val.shape)
-              info=(float(val[top]),*map(int,top))
-              # Retain the most violated node in each tile.
-              i,j=np.where(val>target)
-              if not len(i):return info,None,None
-              order=np.argsort(-val[i,j])
-              _,z=np.unique((i[order]//3)*val.shape[1]+j[order]//2,return_index=True)
-              pick=order[np.sort(z)[:220]]
-              ix=i[pick];jq=j[pick]
-              i=(ix,jq);s=sig[i]
-              E,B,G,det,a,b,c,n=E[i],B[i],G[i],det[i],a[i],b[i],c[i],n[i]
-              f=F[i];p=f[:,1];q=f[:,2]
-              a-=E*s;b-=B*s;c-=G*s
-              u,v=np.where(abs(a)>abs(c),b,c),np.where(abs(a)>abs(c),-a,-b)
-              zero=(u==0)&(v==0)
-              u[zero]=1.
-              size=np.sqrt(E*u*u+2*B*u*v+G*v*v)
-              u=u/size;v=v/size
-              T=u[:,None]*p+v[:,None]*q
-              W=np.column_stack([u*u,2*u*v,v*v])
-              D=np.einsum('pi,pij->pj',W,f[:,3:6])
-              e=dot(p,D);g=dot(q,D)
-              gam=np.column_stack([(G*e-B*g)/det,(E*g-B*e)/det])
-              C=np.concatenate([-gam,W],axis=1)[:,:,None]*n[:,None,:]
-              C[:,:2]-=2*s[:,None,None]*np.column_stack([u,v])[:,:,None]*T[:,None,:]
-              C*=np.sign(s)[:,None,None]
-              r=len(s)
-              if isinstance(J,Operator):
-                  R=np.zeros((r,J.N))
-                  for h,d0 in enumerate(J.col):
-                      R[:,d0]=sum((J.B[h][l][:,ix,:]*J.Q[h][l][:,jq,None]).transpose(1,0,2).reshape(r,-1)*C[:,l-1,h,None] for l in range(1,6))
-                  return info,R@Y,abs(s)-target
-              x,y,_=J.grid
-              p=J.raw[0][ix];d=J.raw[1][ix];w=J.raw[2][ix];e=J.D[1][ix].toarray()
-              cap=ix>len(x);pole=ix==len(x)
-              rad=geom.R*y[ix[cap]-len(x),None]
-              u=d.copy();u[cap]=(d[cap]-e[cap])/rad;u[pole]=w[pole]/2
-              # Angular second derivative has two radial coefficients for 1 and m^2.
-              c0=np.zeros_like(p);c2=-p
-              c0[cap]=d[cap]/rad;c2[cap]=-e[cap]/rad
-              c0[pole]=w[pole];c2[pole]=-w[pole]/2
-              R=np.zeros((r,J.N,3,J.L))
-              for h in range(3):
-                  b,c=[u0[:,jq].T for u0 in J.Q[h]]
-                  m=J.mm[h].T
-                  for l,(r0,q0) in enumerate([(d,b),(e,c),(w,b),(u,c),(c0,b),(c2,b*m*m)]):
-                      R[:,:,h]+=r0[:,:,None]*(C[:,min(l,4),h,None]*q0)[:,None,:]
-              Q=csr_matrix(R.reshape(r,-1))
-              Q.data*=J.mult[Q.indices]
-              Q.indices=J.loc[Q.indices]
-              return info,Q@Y,abs(s)-target
-          
-          def limit_kappa(R,v,A,U,T,bases,ts,z0,Z,systems):
-              from scipy.optimize import minimize
-              S=[];G=[];v0=v.copy()
-              for step in range(4):
-                  done=True;report=[]
-                  for j,t in enumerate(np.r_[0.,ts]):
-                      if .12<t<.81:continue
-                      if j==0:
-                          J=U;Y=T;F=bases[0]+J.real(z0+Y@v,True)
-                      else:
-                          off,Y=systems[j-1][:2]
-                          J=A;F=bases[j]+J.real(Z[j-1]+off+Y@v,True)
-                      info,M,c=kappa_rows(F,J,Y,3.0196)
-                      report.append([j,*info])
-                      if M is None:continue
-                      done=False
-                      Q=solve_triangular(R[0],M.T,lower=True,check_finite=False).T
-                      norm=np.linalg.norm(Q,axis=1)
-                      S.append(Q/norm[:,None])
-                      G.append((c+M@(v0-v))/norm)
-                  print("KAPPA",step,max(report,key=lambda z:z[1]),flush=True)
-                  if done:break
-                  M=np.vstack(S);g=np.concatenate(G)
-                  unit=max(np.max(abs(g)),1.e-20);g=g/unit
-                  def dual(a):
-                      w=M.T@a
-                      return .5*(w@w+1.e-6*(a@a))-a@g,M@w+1.e-6*a-g
-                  opt=minimize(dual,np.zeros(len(g)),jac=True,method='L-BFGS-B',bounds=[(0.,None)]*len(g),options={'maxiter':180,'gtol':2.e-6,'ftol':1.e-10})
-                  v=v0-solve_triangular(R[0],M.T@opt.x,lower=True,trans=1,check_finite=False)*unit
-                  print('LIMITED',len(g),opt.nit,unit,flush=True)
-              return v
-          
           def geom_knots(n,R):
               s=np.arange(n+1)/n
+              if peak<-1:
+                  r=xk if R==X else yk
+                  if peak==-2:
+                      m=3;nx=(n+2)//3
+                      assert n==3*nx-2
+                      t=np.linspace(0,1,nx+1)
+                      p=(t-.80*np.sin(2*np.pi*t)/(2*np.pi))*R
+                      p[0]=0.;p[-1]=R
+                      return np.r_[0.,np.repeat(p[1:-1],3),R]
+                  if peak==-3:
+                      # Every other native node, including the native endpoints.
+                      z=r[::2]
+                      assert z[-1]==r[-1] and len(z)*2-3==n
+                      return np.r_[0.,np.repeat(z[1:-1],2),R]
+                  if peak==-4:
+                      # Native full continuity near the join, triple the knots nearest the physical rim.
+                      z=r[::2];k=32
+                      assert abs(z[0])<1.e-24 and len(z)-1+k*2==n
+                      return np.r_[z[:-k-1],np.repeat(z[-k-1:-1],3),z[-1]]
+              if peak<0:
+                  r=xk if R==X else yk
+                  assert len(r)==n+1
+                  return r.copy()
               x=(s-peak*np.sin(2*np.pi*s)/(2*np.pi))*R
               x[[0,-1]]=0.,R
               return x
-          def control_basis(U,ini,F):
-              sx,sy,L=ini
-              def greville(n,r):
-                  f=spline(geom_knots(n,r))
-                  return np.asarray([f.t[j+1:j+6].mean() for j in range(len(f.c))])
-              x,y,q=U.grid
-              xp=greville(sx,X)[:-3]
-              yp=greville(sy,geom.R)[::-1]/geom.R
-              ii=np.r_[np.argmin(abs(xp[:,None]-x),axis=1),len(x)+np.argmin(abs(yp[:,None]-y),axis=1)]
-              n=np.cross(F[ii,:,1],F[ii,:,2])
-              n/=np.linalg.norm(n,axis=2,keepdims=True)
-              n[len(xp):]*=-1.
-              mask=((U.loc==np.arange(U.n))&(U.mult!=0)).reshape(U.N,3*L)
-              b=np.cos(2*np.arange(L-2)*q[:,None])
-              T=np.zeros((U.n,U.N*(L-2)));start=0
-              pinv=[np.linalg.pinv(pair[0].T) for pair in U.Q]
-              for j in range(U.N):
-                  c=np.vstack([pinv[h]@(n[j,:,h,None]*b) for h in range(3)])
-                  c*=mask[j,:,None]
-                  Q,s,_=np.linalg.svd(c,full_matrices=False)
-                  m=np.count_nonzero(s>1.e-4)
-                  T[j*3*L:(j+1)*3*L,start:start+m]=Q[:,:m]
-                  start+=m
-              T=T[:,:start]
-              T=T@null_space((U.b@T)[None,:])
-              assert np.linalg.norm(U.b@T)<1.e-11
-              print("SHAPE_TILE",ini,T.shape,len(ii),flush=True)
-              return T
+          def build_frames(ts,deg=(84,75,43)):
+              D,M,K=deg
+              L=position_space(D,M,K)
+              grid=grids(2*D+5,2*K+M+6,M+12)
+              F=higher(grid,L,D,K)
+              Q=[np.linalg.pinv(z[0].T) for z in F.Q]
+              B=[np.linalg.pinv(z[0]) for z in F.B]
+              a=[]
+              for t in ts:
+                  U=F.baseline(t)
+                  n=np.cross(U[:,:,1],U[:,:,2]);n[len(grid[0]):]*=-1.
+                  n/=np.linalg.norm(n,axis=-1,keepdims=True)
+                  z=np.concatenate([(B[h]@(Q[h]@n[:,:,h].T)[:,:,None]).ravel() for h in range(3)])
+                  a.append(z)
+                  err=np.linalg.norm(F.real(z)[:,:,0]-n,axis=-1)
+                  print("TRANSVERSE",float(t),err.max(),flush=True)
+              return corrected(L,D,K),np.array(a),deg,L
+          def normalize(X):
+              a=X[:,:,0];r=np.linalg.norm(a,axis=-1)
+              assert r.min()>.96
+              Y=X.copy()
+              w=Y[:,:,0]=a/r[:,:,None]
+              d=[np.zeros_like(r)]
+              for j in range(1,3):
+                  d.append(dot(X[:,:,j],w))
+                  Y[:,:,j]=(X[:,:,j]-w*d[j][:,:,None])/r[:,:,None]
+              for l,(i,j) in enumerate([(1,1),(1,2),(2,2)],3):
+                  g=dot(X[:,:,l],w)+r*dot(Y[:,:,i],Y[:,:,j])
+                  Y[:,:,l]=(X[:,:,l]-g[:,:,None]*w-d[i][:,:,None]*Y[:,:,j]-d[j][:,:,None]*Y[:,:,i])/r[:,:,None]
+              return Y
+          def frames(grid,defn):
+              L,a,(D,M,K),_=defn
+              U=Operator(*grid,L,D,K)
+              return [normalize(U.real(z)) for z in a]
+          class Scalar:
+              def __init__(self,grid,ini,build=True):
+                  U=self.U=Band(ini,grid);del U.O
+                  loc=U.loc.reshape(U.N,3,U.L)
+                  mul=U.mult.reshape(U.N,3,U.L)
+                  ix=np.arange(U.n).reshape(U.N,3,U.L)
+                  loc[0,2]=loc[1,2]=ix[1,2]
+                  mul[0:2,2]=1.
+                  choose=np.where((loc[:,2]==ix[:,2])&(mul[:,2]!=0))
+                  I=ix[:,2][choose]
+                  assert I[0]==ix[1,2,0]
+                  self.I=I;self.n=len(I)-1
+                  if not build:return
+                  V=np.zeros((U.n,self.n))
+                  V[I[1:]]=np.eye(self.n)
+                  V[I[0],:U.L-1]=-1.
+                  W=(V[loc[:,2]]*mul[:,2,:,None])
+                  self.D=np.empty((sum(map(len,grid[:2])),len(grid[2]),3,self.n))
+                  for i,(r,q) in enumerate([(csr_matrix(U.raw[0]),U.Q[2][0]),(U.D[0],U.Q[2][0]),(U.D[1],U.Q[2][1])]):
+                      f=(r@W.reshape(U.N,-1)).reshape(-1,U.L,self.n)
+                      for j in range(0,len(f),32):
+                          slab=slice(j,j+32)
+                          self.D[slab,:,i]=q.T@f[slab]
+                  test=np.random.default_rng(921).normal(size=self.n)
+                  err=np.max(abs((self.D@((test)[:,None]))[:,:,:,0]-self.real(test)[:,:,:3]))
+                  assert err<1.e-8 and np.max(abs(self.D[0,0,0]))<1.e-10
+                  print("SCALAR",self.n,err,flush=True)
+              def real(self,z):
+                  v=np.zeros(self.U.n);v[self.I[1:]]=z;v[self.I[0]]=-z[:self.U.L-1].sum()
+                  return self.U.real(v,True)[:,:,:,2].copy()
+          def prod(u,n):
+              X=u[:,:,:1,None]*n
+              X[:,:,1:]+=u[:,:,1:,None]*n[:,:,:1]
+              for l,(i,j) in enumerate([(1,1),(1,2),(2,2)],3):
+                  X[:,:,l]+=u[:,:,i,None]*n[:,:,j]+u[:,:,j,None]*n[:,:,i]
+              return X
           def profile(c):
               family,j,aid,sha,count,inside=c
               raw=get_file(aid,sha).read("coupled-state.npz")
@@ -877,7 +850,13 @@ jobs:
                       alpha=Scalar(grid,ini,False).real(f['z0'])
               peak=pitch
               from scipy.interpolate import CubicSpline
-              ts=f["ts"]
+              choose=np.arange(len(f["ts"]))
+              if pLevel<2:
+                  keep=choose%2==0
+                  if pLevel:keep|=choose%4==1
+                  keep[-1]=True
+                  choose=choose[keep]
+              ts=f["ts"][choose];moving=f["Z"][choose]
               weights=CubicSpline(np.r_[0.,ts],np.eye(len(ts)+1),axis=0)
               def predict(t):
                   w=weights(t)
@@ -885,12 +864,11 @@ jobs:
                       init=prod(alpha,normalize(Eop.real(w@f['a'])))
                   else:
                       init=g*w[0]
-                  return orig(t)+init+P.real(w[1:]@f['Z'],True)
+                  return orig(t)+init+P.real(w[1:]@moving,True)
               O.ref=togram(predict(0.))
               E,F,G=np.moveaxis(O.ref,-1,0)
               O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
               return A,predict
-          inputs=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"],["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"],["Curb",0,16588290079,"a501debab7d03e19ce7742c6497379f8440ea02ebda28f893fdd1921961f0a66",6,"a02582441466f23b9560d0d9d1b6b5b0c27d040e7b501362791da4ed7b33b5d0"],["Tile",5,16588148149,"9927563bd544d72d2959b5a2cc5a1a4c43fe2aabe49f8d26a15c164dc7b4f469",8,"61fb45a4445d11d44e05b5d555b7c67e8b3df84aebc1a51729f80f7bcb5878a1"]]
           def stack(cfg,setup,pitch,p,shift):
               global peak
               initial,second=setup
@@ -915,211 +893,87 @@ jobs:
               E,F,G=np.moveaxis(O.ref,-1,0)
               O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
               return A,predict
-          layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
-          pLevel=2
-          def shape_control(A,U,O,trial,t,bases,z0,Z,mu,prior):
-              from scipy.linalg import qr
-              import scipy.ndimage as nd
-              g0,J0=O.residual(bases[0]+U.real(z0),True)
-              def weighted(H):
-                  return np.einsum("ijr,ijrhl->ijhl",H,J0)
-              n=U.N;ell=U.L
-              T=trial
-              def project(w):return T@(T.T@w)
-              def smooth(w,r,c):
-                  z=w.reshape(n,3,ell)
-                  return project(nd.gaussian_filter(z,(r,0.,c),mode='nearest').ravel())
-              columns=[]
-              for i,b in enumerate(bases[1:]):
-                  r,W=O.residual(b+A.real(Z[i]),True);r-=g0
-                  solve=A.solve(W,max(1.e-14,mu))
-                  P=r
-                  for j in range(3):
-                      P=P+lin(W,A.real(solve(P)))
-                      if j==1:continue
-                      w=project(U.adj(weighted(P)))
-                      if not j:columns.extend([w,smooth(w,2.1,.75)])
-                      else:columns.extend([w,smooth(w,1.,0.),smooth(w,3.4,.42)])
-                  del solve,W
-              f=np.arange(n)
-              # Add smooth low angular functions and independent controls around the shoulder join.
-              for y in np.linspace(0,n-1,12):
-                  rr=np.exp(-.5*((f-y)/2.1)**2)
-                  for m0 in range(3):
-                      v=np.zeros((n,3,ell));v[:,0,m0]=rr
-                      columns.append(project(v.ravel()))
-              for a in range(4):
-                  for m0 in range(4):
-                      v=np.zeros((n,3,ell));v[ini[0]-a+2,2,m0]=1.
-                      columns.append(project(v.ravel()))
-              if prior is not None:
-                  columns.extend(prior.T[:35])
-              P=np.asarray(columns).T
-              nrm=np.linalg.norm(P,axis=0)
-              P=P[:,nrm>1.e-28]/nrm[nrm>1.e-28]
-              Q,R,perm=qr(P,mode='economic',pivoting=True)
-              good=np.abs(R.diagonal())>2.e-7
-              ans=Q[:,good][:,:186]
-              assert np.linalg.norm(ans.T@U.b)<1.e-6
-              ans-=np.outer(U.b,(U.b@ans)/(U.b@U.b))
-              print("ADAPT_CONTROL",T.shape,ans.shape,flush=True)
-              return np.ascontiguousarray(ans)
-          def hybrid(cfg,ini,ts,budget,part):
-              start=time.monotonic()
-              print("AVAILABLE",shutil.disk_usage("."),flush=True)
-              setup=profile(inputs[0]),profile(layers[design])
-              A,predict=stack(cfg,setup,peak,4,.5)
-              grid=A.grid;O=A.O
-              U=Band(ini,grid);del U.O
-              bases=[predict(t) for t in np.r_[0.,ts]]
-              del predict,O.baseline
-              z0=np.zeros(U.n);Z=np.zeros((len(ts),A.n))
-              for i,t in enumerate(ts):
-                  B=bases[i+1]
-                  z=Z[i]
-                  for mu in [8.e-12,1.7e-13]:
-                      r,W=O.residual(B+A.real(z),True)
-                      solve=A.solve(W,mu)
-                      v=solve(r);q=solve(qres(O,A.real(v)))
-                      del solve
-                      before=np.linalg.norm(r)
-                      for a in [1.,.5,.25,.125]:
-                          us=z+a*v+a*a*q
-                          if np.linalg.norm(O.residual(B+A.real(us)))<=before:
-                              z[:]=us;break
-                  print("PREDICT",i,t,stats(O.residual(B+A.real(z))),time.monotonic()-start,flush=True)
-              del B,W
-              trial=control_basis(U,ini,bases[0]);T=None
-              archive={}
-              records=[]
-              print("SHARED_BAND",cfg,ini,ts.tolist(),U.n,A.n,time.monotonic()-start,flush=True)
-              def getDof(z0,Z,weights=None):
-                  base=O.residual(bases[0]+U.real(z0))
-                  res=[];weighted=[]
-                  for i,(b,z) in enumerate(zip(bases[1:],Z)):
-                      q=O.residual(b+A.real(z))-base
-                      res.append(stats(q))
-                      if weights is not None:weighted.append(np.linalg.norm(q*weights[i][:,:,None]))
-                  vals=np.array(res)
-                  return [float(np.linalg.norm(vals[:,1])),float(vals[:,0].max()),res,float(np.linalg.norm(weighted))]
-              previous=getDof(z0,Z)
-              print('START',previous[:2],flush=True)
-              for it in range(budget):
-                  mu=[2.e-13,2.3e-14,8.e-15,5.e-15,4.e-15,4.e-15,4.e-15,7.e-15,1.e-14,2.e-14][it]
-                  floor=[2.e-12,3.e-14,5.e-15,2.e-15,1.e-15,1.e-15,1.e-15,1.e-15,1.e-15,2.e-15][it]
-                  p=[2,2,2,2,2.3,2.7,3.4,4.3,5,6][it]
-                  r0,J0=O.residual(bases[0]+U.real(z0),True)
-                  if it in (0,3,6):T=shape_control(A,U,O,trial,ts,bases,z0,Z,mu,T)
-                  V0=lifted(U,J0,T)
-                  D0=V0.reshape(-1,T.shape[1])
-                  diag=np.einsum('ji,ji->i',D0,D0)
-                  H=np.diag(len(ts)*floor*np.maximum(diag,1.e-5))
-                  scale=(previous[0]**2)/len(ts)
-                  g=np.zeros(len(H));systems=[];independent=[];weights=[]
-                  for idx,(b,z) in enumerate(zip(bases[1:],Z)):
-                      r,W=O.residual(b+A.real(z),True);r-=r0
-                      beta=np.minimum(200.,(1.+dot(r,r)/(scale+1.e-26))**(.25*p-.5))
-                      # Equalize residual energy across material time with a small early emphasis on the interior.
-                      price=(previous[2][idx][1]**2+scale*.12)/(scale*1.12+1.e-27)
-                      beta*=np.clip(price**(min(1.,it/5)*.20),.52,1.9)
-                      weights.append(beta)
-                      W*=beta[:,:,None,None,None];r*=beta[:,:,None]
-                      C,e,x,link,save=assemble(A,V0.copy(),W,r,mu,beta,idx)
-                      H+=C
-                      g+=e
-                      independent.append(stats((r+lin(W,A.real(x)))/beta[:,:,None]))
-                      systems.append((x,link,save,r,W,beta))
-                      print('COMPRESSED',it,idx,independent[-1][:2],time.monotonic()-start,flush=True)
-                  H=(H+H.T)/2
-                  R=cho_factor(H,lower=True,check_finite=False)
-                  def common(rhs):return cho_solve(R,rhs,check_finite=False)
-                  v=limit_kappa(R,common(g),A,U,T,bases,ts,z0,Z,systems)
-                  Y=np.array([row[0]+row[1]@v for row in systems])
-                  # High order defect iterations with the same moving and shape factors.
-                  def project_step(a,Y):
-                      Q0=qres(O,U.real(T@a));small=np.zeros_like(g);E=[]
-                      for k,(_,link,save,r,W,beta) in enumerate(systems):
-                          d=A.real(Y[k]);q=beta[:,:,None]*(qres(O,d)-Q0)
-                          rhs=A.adj(np.einsum('ijr,ijrhl->ijhl',q,W))
-                          name,anchor=save
-                          if name:L=np.load(name,mmap_mode="r")
-                          else:
-                              H1=A.form(W);H1[0]+=mu*np.maximum(H1[0],1.e-6)
-                              L=cholesky_banded(H1,lower=True,overwrite_ab=True,check_finite=False);del H1
-                          t=cho_solve_banded((L,True),-rhs,check_finite=False)
-                          t-=anchor*(A.b@t)
-                          del L
-                          small+=D0.T@(q*beta[:,:,None]).ravel()-link.T@rhs
-                          E.append(t)
-                      w=common(small)
-                      return w,np.array([z+sys0[1]@w for z,sys0 in zip(E,systems)])
-                  tests=[]
-                  before=getDof(z0,Z,weights)
-                  best=before;v0=z0;V2=Z
-                  def offer(h,j,u,B):
-                      nonlocal best,v0,V2
-                      cur=z0+T@u
-                      mov=Z+B
-                      val=getDof(cur,mov,weights)
-                      tests.append([h,j,*val[:2],val[-1]])
-                      if val[-1]<best[-1]:
-                          v0=cur;V2=mov;best=val
-                      return val[-1]
-                  a,E=project_step(v,Y)
-                  for h in (1.,.56,.3,.16,.08,.04,.02):
-                      u=h*v+h*h*a
-                      B=h*Y+h*h*E
-                      last=offer(h,2,u,B)
-                      if last<before[-1]*4.:
-                          for j in range(3,7):
-                              w,F=project_step(u,B)
-                              u=h*v+w
-                              B=h*Y+F
-                              new=offer(h,j,u,B)
-                              if new>last*.998:break
-                              last=new
-                      if best[-1]<before[-1]*.998:break
-                  for row in systems:
-                      if row[2][0]:Path(row[2][0]).unlink()
-                  del row,systems,link,r,W,D0,V0
-                  print("REPROJECTED",it,mu,floor,before[:2],tests,time.monotonic()-start,flush=True)
-                  if best[-1]>=before[-1]:break
-                  z0=v0;Z=V2;previous=best
-                  records.append(dict(independent=independent,tests=tests,actual=best))
-                  np.savez_compressed('coupled-state.npz',cfg=cfg,ini=ini,ts=ts,z0=z0,Z=Z,paid=len(records),peak=peak,part=part,**archive)
-                  Path('coupled-progress.json').write_text(json.dumps(records)+'\n')
-              assert np.max(abs(Z@A.b))<1.e-10 and abs(U.b@z0)<1.e-10
-              del A,O,U,bases
-              A,predict=stack(cfg,setup,peak,7,.173)
-              grid=A.grid;O=A.O
-              U=Band(ini,grid);del U.O
-              O.ref=togram(predict(0.)+U.real(z0,True))
-              E,F,G=np.moveaxis(O.ref,-1,0)
-              O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
+          def fullk(A,B,ref):
+              E,F,G=np.moveaxis(togram(B),-1,0)
+              D=E*G-F**2
+              u=np.cross(B[:,:,1],B[:,:,2])/np.sqrt(D)[:,:,None]
+              l,m,n=[dot(u,B[:,:,i]) for i in (3,4,5)]
+              t=(l*G-2*m*F+n*E)/(2*D)
+              k=abs(t)+np.sqrt(np.maximum(0,t*t-(l*n-m*m)/D))
+              i,j=np.unravel_index(k.argmax(),k.shape)
+              x,y,q=A.grid
+              return [float(k[i,j]),int(i<len(x)),float(np.r_[x,y][i]),float(q[j])]
+          def fit(A,B):
+              z=np.zeros(A.n);O=A.O;hist=[];start=time.monotonic()
+              for i,(p,h,mu) in enumerate([(2,1.,4.e-12),(2,1.,1.4e-13),(2,1.,3.e-14),(2,1.,7.e-15),(2,1.,4.e-15),(2.6,.85,1.e-14),(3.2,.65,2.e-14),(4.2,.48,4.e-14),(6,.38,1.e-13),(9,.22,2.e-13)]):
+                  U=B+A.real(z)
+                  r,J=O.residual(U,True)
+                  w=dot(r,r);s=w.mean()+1.e-26
+                  beta=np.minimum(4.e3,(1.+w/s)**(.25*p-.5))
+                  try:solve=A.solve(J*beta[:,:,None,None,None],mu)
+                  except np.linalg.LinAlgError:solve=A.solve(J*beta[:,:,None,None,None],max(1.8e-14,mu))
+                  y=solve(r*beta[:,:,None])
+                  d=A.real(y)
+                  linear=np.einsum('ijrhl,ijlh->ijr',J,d[:,:,1:3])
+                  u=solve((O.residual(U+d)-r-linear)*beta[:,:,None])
+                  del solve
+                  # The only step selection is a continuous exponential average of signed nonlinear costs.
+                  e=A.real(u)
+                  E=lin(J,e)+qres(O,d)
+                  F=qres(O,d+e)-qres(O,d)-qres(O,e)
+                  G=qres(O,e)
+                  rr=np.stack([r.ravel(),linear.ravel(),E.ravel(),F.ravel(),G.ravel()])*np.tile(beta.ravel(),(3,1)).T.ravel()
+                  cost=rr@rr.T
+                  trial=h*np.r_[2.**(-np.arange(8)),0.]
+                  phi=trial[:,None]**np.arange(5)
+                  val=np.einsum('ki,ij,kj->k',phi,cost,phi)
+                  alpha=np.exp(-(val-val.min())/(.003*(cost[0,0]+1.e-29)))
+                  h=float(alpha@trial/alpha.sum())
+                  z=z+h*y+h*h*u
+                  q=O.residual(B+A.real(z))
+                  hist.append([p,h,mu,stats(r),stats(r+linear),stats(q),float(z@A.b)])
+                  print('FIT',i,hist[-1],time.monotonic()-start,flush=True)
+              return z,hist
+          def check(cfg,peak,design,part):
+              setup=profile(cases[0]),profile(layers[design])
+              ts=times[part]
+              print("WARM",cfg,peak,design,part,ts,flush=True)
+              A,base=stack(cfg,setup,peak,9 if peak<-1 else 5,.5)
+              Z=[];H=[]
+              for t in ts:
+                  z,h=fit(A,base(t))
+                  Z.append(z);H.append(h)
+                  np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,design=design,ts=ts,Z=Z)
+                  Path('coupled-progress.json').write_text(json.dumps(H)+'\n')
+              del A,base
+              T,base=stack(cfg,setup,peak,13 if peak<-1 else 7,.232)
               data=[]
-              for i,t in enumerate(np.r_[0.,ts]):
-                  b=predict(t);Zf=A.real(Z[i-1],True) if i else U.real(z0,True)
-                  note=O.inspect(b+Zf,O.baseline(t))
-                  print("JOINT_PHYSICAL",float(t),json.dumps(note),flush=True)
+              for t,z in zip([0.]+ts,[np.zeros(T.n)]+Z):
+                  b=T.O.baseline(t)
+                  old=base(t);u=old+T.real(z,True)
+                  note=T.O.inspect(u,b)
+                  note.update(t=float(t),anchor=float(z@T.b),start=T.O.inspect(old,b)['peak'],Kpoint=fullk(T,u,b))
+                  s=T.O.residual(u)
+                  z0=note['where'][0]
+                  x,y,q=T.grid
+                  m=togram(u)
+                  rms=np.sqrt(np.mean(dot(s,s),axis=1))
+                  blocks=[(0,len(x)),(len(x),len(m))]+[(int(k),int(l)) for k,l in zip(np.searchsorted(x,[0.,.35,1.,1.54,1.9]),np.searchsorted(x,[.35,1.,1.54,1.9,X]))]
+                  note["bands"]=[[float(z) for z in stats(s[i:j])[:2]] for i,j in blocks if i<j]
+                  print("RELOCKED",json.dumps(note),flush=True)
                   data.append(note)
-              Path('coupled-report.json').write_text(json.dumps(dict(history=records,audit=data))+'\n')
-              np.savez_compressed('coupled-state.npz',cfg=cfg,ini=ini,ts=ts,z0=z0,Z=Z,paid=len(records),peak=peak,part=part,**archive)
-              print('FINISHED_COUPLED',len(records),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
-          
-          
-          
+              Path('coupled-report.json').write_text(json.dumps(dict(history=H,audit=data))+'\n')
+              print('FINISHED_COUPLED',len(Z),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
+          cases=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"]]
+          layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
+          times=[[.015225383132953851,.31640625,.703125,1.]]
+          levels=[[[3*82-2,3*63-2,68],-2.],[[351,223,65],-3.],[[240,176,67],-4.],[[240,176,67],.80]]
           if __name__=="__main__":
-              import shutil
-              part=int(os.environ["SECTION"])
-              ini,freq,L,peak,n,design=[
-                  ((33,23,17),4,54,.647,20,1),
-                  ((37,25,16),4,56,.78,20,0),
-                  ((29,19,21),5,59,.772,21,1),
-                  ((31,23,18),5,60,.60,24,1)][part]
-              cfg=ini[0]*freq,ini[1]*freq,L
-              ts=list(.5*(1.-np.cos(np.pi*np.arange(1,n+1)/n)))
-              ts+=[.015225383132953851,.31640625,.703125,.622,.776,.51953125]
-              hybrid(cfg,ini,np.array(sorted(ts)),8,part)
+              j=int(os.environ["SECTION"])
+              lvl,design=divmod(j,2)
+              pLevel=2
+              cfg,pitch=levels[lvl]
+              check(cfg,pitch,design,0)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
@@ -1139,7 +993,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-adapt-${{ matrix.part }}
+          name: coupled-complete-cap-jetRim-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
