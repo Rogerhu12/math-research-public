@@ -276,3 +276,56 @@ For an arbitrary fixed positive metric and arbitrary material diffeomorphisms, t
 The full oriented total mean curvature also separates. At \(j=8\), \(M\ge18.10745692\); at \(j=40\), \(M\le18.10623544\). Their difference is at least \(0.00122148\). These numbers apply to T18 before mirror insertion, support changes or physical area normalization. The distinct JT54 lower bound above is \(9.09648606\) ppm.
 
 The source commit is [a09ff652](https://github.com/Rogerhu12/math-research-public/commit/a09ff652300b5488b0dfd2dad77467b9824ed2c0). The [completed run](https://github.com/Rogerhu12/math-research-public/actions/runs/48990536191) used job 150683793898. Its archive 16627327698, SHA-256 `43ac69a3c00cc99174c091e8f51fb7129a8b54b7056d34a2d6cbb7ed11d803c7`, contains the 18 individual enclosures and the assembled node list. The missing ten nodes of the previously specified full-time proxy bound are a separate certificate.
+
+## A complete exactly equal-area thick sphere movie from one-sided time interpolation
+
+The degree-eighteen body, prepared at its \(y\) mirror, widened by the fixed physical half-width \(10^{-6}\), and scaled at every time to the *same physical surface area*, satisfies
+\[
+ D_0<2.988243,\qquad \operatorname{reach}Y_t>.2988265>D_0/10
+               \quad (0\le t\le1).
+\]
+At the common terminal time the marked displacement exceeds \(.3002148D_0\), and the unmarked Hausdorff displacement after optimal rigid placement exceeds \(1.86\cdot10^{-7}\) in physical length units. One positive static material metric works over the complete sphere and time interval at relative error below \(0.001220002\). The full 1 ppm estimate and fixed-input refinement remain open. The earlier \(14.5671\) ppm obstruction belongs to the unmodified T18 and is removed as an area obstruction by this physical normalization.
+
+**The sign of the highest harmonic.** In the [exact T18 definition](R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md), the position is a true degree-eighteen polynomial in \(1-2t=\cos\theta\) and the static metric \(W\) is invariant under the material exchange at complementary times. Set
+\[
+ P=\tfrac12\int\operatorname{tr}_W G_t\,dA_W,\quad
+ \varphi=2\theta,\quad x=\cos\varphi .
+\]
+The integral is invariant under \(\theta\mapsto\pi-\theta\); the only cosine modes that survive are the even ones. Thus \(P\) is a polynomial of degree at most 18 in \(x\). Writing \(X=\sum_{j=0}^{18} X_j^\circ\cos(j\theta)\), its top Chebyshev coefficient is the nonnegative number \(a=\frac14\int |dX_{18}^\circ|_W^2\,dA_W\). The only product which can contribute to \(\cos(36\theta)\) is the square of the last cosine. With \(e=.000610\), the two eigenvalues in \([1-e,1+e]\) give at all times
+\[
+ 0\le P-A\le B=\frac{e^2 A_W}{2(1-e)}<.000004387 .
+\]
+Here the integrand gap is \((\sqrt{\lambda_1}-\sqrt{\lambda_2})^2/2\), and \(A_W\) is bounded above by any certified physical area divided by \(1-e\).
+
+**Eighteen nodes suffice for the upper growth.** The 18 certified nodes of the preceding section have \(\varphi_j=\pi j/54,\ j=2,4 \pmod6,\ 0<j<54\). They are precisely the distinct roots of \(T_{18}(x)+1/2\). For any degree-17 trial \(S(x)\) define \(D=P-S-a(T_{18}+1/2)\). This has degree at most 17 and its nodal values are the measured \(P-S\). The Lagrange basis at each root satisfies
+\[
+ |\ell_j(\cos\varphi)|\le
+ \frac{\sin\varphi_j}{\sin((\varphi+\varphi_j)/2)|\sin(18\varphi_j)|}
+ \le\frac{2}{\sin(2\pi/3)}.
+\]
+This follows by the difference-of-cosines identity and \(|\sin(18s)|\le18|\sin s|\); use continuity at the root itself. Consequently \(\|D\|_\infty<42\eta\) for a nodal maximum \(\eta>0\). Since \(T_{18}(1)=1\), the omitted top mode can only *lower* \(P(x)-P(1)\). Hence, at every time including complementary times,
+\[
+ A(t)-A(0)\le\max_{[-1,1]}(S-S(1))+84\eta+B.
+\]
+
+The [integer enclosure](../scripts/r940_bound_area_growth_on_the_real_degree_eighteen_sphere_with_a_positive_highest_energy_coefficient.mjs) freezes the 18 decimal directed intervals from artifact 16627327698 and the 18 rational trial coefficients. The script uses only signed integer arithmetic with outward rounding at \(10^{-28}\), Machin's formula with a signed first omitted term, and a cosine Taylor series on \([0,\pi/2]\). A grid of 4,096 equal angle intervals bounds \(S-S(1)\) between adjacent stations via \(\sum k|S_k|\). It gives
+\[
+ \begin{aligned}
+ A(0)&>23.51986963, & A_W&<23.56295480,\\
+ \eta&<.000002207321, &\max(S-S(1))&<.000619165397,\\
+ \sup_t(A(t)-A(0))&<.000808966840 .
+ \end{aligned}
+\]
+The last line uses the unrounded intermediate integer enclosures. This one-sided estimate does not require an additional time node or an estimate of \(a\).
+
+**The modified physical body.** Before preparation \(P_y(0)<16.898\) and the old \(610\) ppm metric estimate bounds \(P_y(t)-P_y(0)<.01032\). Insertion contributes exactly \(2\cdot10^{-6}P_y(t)\) to area. The mirror preparation can be chosen to keep its additive error in the area *difference* below \(10^{-8}\) uniformly, its pre-scaling radius above \(.29883199\), its initial area above \(23.51\), and the new initial diameter below \(2.988243\), by the strict original bounds and the previously proved preparation and insertion results. The integer check consequently encloses the increased area of this entire prepared strip movie by \(0.000808997480\) above its own initial area. The multiplier \(\sqrt{A'_0/A'_t}\) enforces exact area at every time, is one at the initial time, and transfers the radius using
+\[
+ (.29883199)^2\,23.51 > (.2988265)^2(23.51+.000808997480).
+\]
+The static tensor budget follows from the prepared \(e'=.000610001\) bound and the recentering calculation above.
+
+The two antipodal endpoint pairs before normalization have the previously proved separation margin; with preparation sufficiently small their rigid-alignment lower bound after normalization exceeds \(.8971149>.3002148(2.988243)\). The terminal volume difference exceeds \(4.49\cdot10^{-6}\) by the same fixed-width endpoint calculation above. Both endpoint areas are below 24 (bound \(A_0\) by a certified raw area times \((1+e)/(1-e)\), and add the strip and preparation). If a rigid placement gives Hausdorff distance \(d\le 1.86\cdot10^{-7}\), the signed-distance inclusion of the bounded sides at \(d<r=.2988265\) and the outward offset Jacobian bound give
+\[
+ |\Delta\mathcal V|\le 24(d+d^2/r+d^3/(3r^2))<4.465\cdot10^{-6}.
+\]
+The strict volume margin persists for displacements in a neighborhood of that threshold. Thus the unmarked displacement has the asserted lower bound at the very same terminal time.
