@@ -27,20 +27,45 @@ class Movie:
         self.W=self.d.W
         rec=json.loads((p/model.OUT).read_text())
         if not rec['finished'] or rec['parent']!=ANCESTOR or rec['old_world']!=self.W.hash:raise ValueError('different unnormalized physical base')
-        self.index=rec['selected'];self.bank=model.local.Fields(rec['axes'],rec['offsets_eighths'])
+        self.index=rec['selected'];self.reason='periods, affinity and full tensor'
+        if self.index is None:
+            self.index=rec.get('best_complete_metric')
+            self.reason='full tensor and geometry' if self.index is not None else 'original normalized world'
+        self.material_bases={}
+        self.bank=model.local.Fields(rec['axes'],rec['offsets_eighths'])
         self.C=np.zeros_like(self.d.coeff)
-        if self.index is not None:
+        if rec['selected'] is not None:
             with np.load(p/model.PAR,allow_pickle=False) as z:
                 if int(z['parent'])!=ANCESTOR or not np.array_equal(z['old_fields'],self.d.coeff) or not np.array_equal(self.W.nodes,z['knots']):raise ValueError('unmatched selected normalized field')
                 self.C=z['fields'].copy()
+        elif self.index is not None:
+            trial=rec['trials'][self.index]
+            if not (trial.get('all_metric') and trial.get('all_geometry') and trial['marks']['valid']):
+                raise ValueError('the recorded best complete metric did not pass its actual physical gates')
+            with np.load(p/'actual_unnormalized_increment_bank_before_exact_equiareal_rescaling.npz',allow_pickle=False) as z:
+                hit=np.flatnonzero(z['number']==trial['program'])
+                if len(hit)!=1 or int(z['denominator'])!=model.DEN or not np.array_equal(z['knots'],self.W.nodes) or not np.array_equal(z['axes'],self.bank.axes) or not np.array_equal(z['offsets_eighths'],self.bank.centers):
+                    raise ValueError('wrong attained spatial coefficients')
+                self.C=np.rint(z['fields'][hit[0]]/trial['divisor']).astype(np.int64)
         self.parent_witness=self.d.witness(self.bank,self.C)
+        if not self.parent_witness['valid']:raise ValueError('returned physical endpoints failed their own enclosure')
 
     def state(self,t):
         return self.d.frame(t),model.op.interpolate(t,self.W.nodes,self.C)/model.DEN
 
     def deform(self,F,c):return F+self.bank.features(F)@c
-    def base(self,state,shape):
-        st,c=state;return self.deform(self.d.standard(st,shape),c)
+    def base(self,state,shape,order=1):
+        st,c=state
+        if order==1:
+            physical=self.d.standard(st,shape)
+        else:
+            if shape not in self.material_bases:
+                self.material_bases[shape]=model.reg.Basis(model.fit.points(shape),*model.reg.SH,2)
+            physical=self.d.raw(st,self.material_bases[shape])
+        if order==1:physical=physical[:,:3]
+        if physical.shape[1]!=(3 if order==1 else 6):
+            raise ArithmeticError(('wrong number of original material jets',order,physical.shape))
+        return self.deform(physical,c)
     def registered(self,t,state,ids):
         st,c=state;F,J=self.d.registered(t,st,self.W.q[ids],self.W.W[ids]);return self.deform(F,c),J
 
@@ -86,7 +111,7 @@ def contact_sources(six,scale,r,sa):
     return output
 
 def make_modes(movie,t,r,goal,sh,ids):
-    state=movie.state(t);P=movie.base(state,sh).reshape(*sh,6,3)
+    state=movie.state(t);P=movie.base(state,sh,2).reshape(*sh,6,3)
     X=P[...,0,:];T=P[...,1:3,:];field=rows.PeriodicForms(T)
     scale=movie.d.scale(P.reshape(-1,6,3)[:,1:3])
     F,J=movie.registered(t,state,ids)
@@ -163,7 +188,7 @@ def run():
     m=Movie(p);W=m.W;ts=W.M.ts
     nodes=np.unique(np.r_[np.linspace(0.,1.,23),ts[315],ts[[1,-2]]])
     sh=(25,29);ids=np.arange(len(W.q))[::3];r=float((arb(m.parent_witness['D'])/10).upper())
-    P=m.base(m.state(0.),sh).reshape(*sh,6,3);goal=rows.PeriodicForms(P[...,1:3,:]).rows((1.,0.))[0][1:]
+    P=m.base(m.state(0.),sh,2).reshape(*sh,6,3);goal=rows.PeriodicForms(P[...,1:3,:]).rows((1.,0.))[0][1:]
     settings=[(.0025,.15,False,True),(.006,.45,False,False),(.012,.08,False,False),(.008,.22,True,True),(.008,.22,True,False)]
     fields=[[] for _ in settings];metadata=[];FD=[]
     for j,t in enumerate(nodes):
@@ -174,7 +199,7 @@ def run():
             if key not in proposals:proposals[key]=local_program(info,tr,w,conic)
             c,ok=proposals[key];fields[k].append(np.zeros_like(c,dtype=np.int64) if t==0 and freeze_initial else np.rint(c*DEN).astype(np.int64))
         if j in (0,len(nodes)//2,len(nodes)-1):
-            st=m.state(t);Y=m.base(st,sh).reshape(*sh,6,3);F=Y[...,1:3,:];X=Y[...,0,:]
+            st=m.state(t);Y=m.base(st,sh,2).reshape(*sh,6,3);F=Y[...,1:3,:];X=Y[...,0,:]
             V=info[0][0].reshape(-1,3);delta=volume.Trace(Y.reshape(-1,6,3)).add(Y.reshape(-1,6,3),V)-Y.reshape(-1,6,3)
             dT=delta.reshape(*sh,6,3)[...,1:3,:];test=rows.check_true_direction(F,dT,(1.,0.))
             pr=info[3][:,0];er=float(np.max(abs(pr-np.array(test['derivative'])[1:])))
@@ -191,7 +216,7 @@ def run():
     good=[i for i,d in enumerate(tests) if d.get('valid')]
     np.savez_compressed(o/PAR,controls=fields,knots=nodes,denominator=DEN,prior=m.C,source=ID,settings=settings,
                         trial_keys=np.array([[-1 if j is None else j,v] for j,v,c in trials],int))
-    S=dict(finished=False,source=ID,source_zip=ZIP,inherited_selection=m.index,settings=settings,
+    S=dict(finished=False,source=ID,source_zip=ZIP,inherited_selection=m.index,inherited_criterion=m.reason,settings=settings,
            marks=tests,valid=good,gradient_audit=FD,selection=None,fields=metadata,keys=[(i,j) for i,j,c in trials])
     save=lambda:(o/OUT).write_text(json.dumps(S));save()
     fine=np.unique(np.r_[nodes,ts,(ts[:-1]+ts[1:])/2,W.view['price_times'],(np.arange(145)+.397)/145])
@@ -237,7 +262,9 @@ def run():
     valid=sorted(pool-{0},key=lambda i:max(peaks[i]))
     choice=next((i for i in valid if abs(law[i]['end'][2])<abs(law[0]['end'][2]) and
                  np.linalg.norm(law[i]['section315'][:2],np.inf)<np.linalg.norm(law[0]['section315'][:2],np.inf)),None)
-    S.update(finished=True,selection=choice,best_full_metric=valid[0] if valid else None,all_tensor=sorted(full),
+    joint=choice
+    if choice is None and valid:choice=valid[0]
+    S.update(finished=True,selection=choice,metric_periods_and_affinity=joint,best_full_metric=valid[0] if valid else None,all_tensor=sorted(full),
              physical_full=sorted(pool),geometry=geo.tolist(),intrinsic=law,geometry_times=len(gts),intrinsic_times=len(lt));save()
     print('nonlinear normalized cubic world and harmonic loads',S['grids'],peaks[0].tolist(),geo[0].tolist(),
           law[0],choice,None if choice is None else (peaks[choice],geo[choice],tests[choice],law[choice]),'all physical',valid,flush=True)
