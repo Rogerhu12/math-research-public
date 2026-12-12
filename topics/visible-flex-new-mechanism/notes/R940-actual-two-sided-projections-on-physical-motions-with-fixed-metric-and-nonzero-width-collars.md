@@ -440,3 +440,13 @@ For the linearized step $d$ let $A$ be the vector of signed area residuals and $
 |9|65.55249995|0.015788461|
 
 On the check with 480,168 feet per representative, the final spectra for labels 0,9,14,4,2,6,11,16 in ppm are 63.200590, 55.075155, 54.886870, 62.785872, 65.552500, 59.665389, 57.092071, 51.939153. The initial radial maximum is 1.493363466, the difference of waist intercepts .896209948 and the largest focal ratio .994120498 at radius .29869. The two negative tests for height and cylinder have maxima −.01455659 and −.03172593. The reduction of the area discrepancy after step five costs under 1 ppm against the best sampled spectral step. The full-area residual and the spectral error still need an entire-domain enclosure. archive 16636607032 SHA-256 3f2f6a47eb155cf0334c742cf2ccb61e8f5eefbd419a551a77f4025e52b9951f, local-0.npz SHA-256 26e3edce00de500c7a6c47f5ae05843496fc3d7f45376748a7a4d597f8c9c2c6.
+
+## 让五姿共同度量与两支真实位置同步变动
+
+[五副本投影](https://github.com/Rogerhu12/math-research-public/blob/1b240b95e600f815be707423cee469ab579b47f2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/1b240b95e600f815be707423cee469ab579b47f2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48991056413。接八层 Octave 的原始位置，母控制、前八层、原材料、时间指标 (0,9,18,27,36)/36 均不动。只增加一层 144 角格与参数表的加结点三次场，指标 0、9 各自独立，27、36 按镜像生成，18 的位置完全锁定。令 W 为 18 的 Gram，在 W 正交标架内以 X,Y 表示前两姿减单位阵。翻转 J 是角脚反序且反号交叉分量，五份残差为 X,JX,Y,JY,0。求共同中心 I+C。
+
+1. 对 X,Y 各建独立位置增量的线性化 Gram 和有向焦点半空间，各给中心一份副本。投影到 ‖Z−C‖≤e 时把 Z−C 到谱球的余量各还一半，故 Z,C 同动。物理位置步各用自己的稀疏因子；共识步取反射对称五份平均，中央的副本投到以零为心的球。松弛 1.62。二次 Gram 项用原因子补偿，再用真实新位置复算选步。
+2. 审计中心从五份平均起，迭代 C←平均(Z−Π₁(Z−C))，Π₁ 是半径 1 ppm 的谱球投影。即使没收敛，max‖Z−C‖/(1−max‖C‖) 仍是该离散表的可行上估；任两份之差的范数除以 2 加两份之和的范数是任意共同度量的下估。这里全用双精度，不能取代严格包围。
+3. 原位与新位同一张 971280 脚检表，八轮中心上估从 2.856747103 经六个单位步、0.4 和 0.017 降到 1.841354987 ppm。额外 60 轮定价得新下、上估 1.78034834、1.83269842 ppm，纯平均 2.29001779。原位仅在 (.027065,0) 的 X 与 JX 就给 2.42252035，新位最重抽查对转到 (.110273,.26344076327124444) 的 JX 与 Y。固定旧 W 的检表峰反增至 3.19147353，所以这里不是同一 W 的延续。新位检表 R=.298654 时最大焦比 .99854017，初径半径最大 1.49301604，末腰差 .89645173。尚须全域共同中心、闭合几何和时隙证书，未达 1 ppm。
+
+archive 16627068804 SHA-256 016ff517b8fbc83018be59fed0843201e39ee4baf79c12eaf02208bd3dc05aa5，local-0.npz SHA-256 2bf043888aa427f0384f4d9ec5eede6b925dcb9c1cf73f4b73033d7a5ca0954b。重算由参数内两父输入及其登记链开始。

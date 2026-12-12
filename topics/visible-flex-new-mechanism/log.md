@@ -460,3 +460,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 20:23:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿中面同动兼八面积](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-the-middle-for-seventeen-shapes-under-eight-area-equalities) 真中面作靶，另网峰65.553 ppm，最大面积差.01579，初腰差.89620994。待全域及各跨隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 读取联动五层和面积行。
 
 - [A changed initial screw pitch after the four-center obstruction](results/R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md) — Independent rational meridian, signed nonzero starting pitch, directed initial inward hull <8.654943 for budget 8.7 and actual endpoint discrepancies >2.73691813/2.95633733. Complete closure remains open.
+
+- 2026-12-12 16:48:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真实五姿联调](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md) 第九层与共同靶同步变动，97万脚约1.78035–1.83270 ppm，原八层同脚下估2.42252。待全域与时隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接入八层与实靶联合投影。
