@@ -125,3 +125,40 @@ The numerical input and both sets of tests are in [the actual marked-circle sour
 
 
 A continuation used the saved physical pole and the stored material indices, including their original angular order. Each endpoint window now has its own quadrature in its physical longitude width. The transferred old controls missed their target lengths by up to 6.24930271 on this test. Solving the same 203 length conditions again gave a minimum intersection width of 0.77819694 and total requested length 1001.45725509 at the same seven times, with four waves per marked subarc. The working maximum error was $2.684\times10^{-7}$. The independent angular and spatial rules found a maximum length error of 0.00029134, a maximum relative error of 0.000098968, and a half-area error of 0.000018630. Thus resolving the physical mark windows removed the large numerical bias. The held residual remains above one ppm for some arcs. [Resolved-window source](../scripts/r940_resolve_both_actual_marked_windows_before_correcting_the_physical_subarc_lengths.py). Run `48927717802`, artifact `16596581886`, ZIP SHA-256 `f7b0530aca22d2fa407b3d19d769a7f04b51c7274cee32712193c8d7db0a7bf0`.
+
+
+## One monotone scalar inverse on each complete complementary disk
+
+Suppose each actual marked boundary arc has the same true length at all times, the two complementary areas are constant, and the marked circle is the graph above. The following construction covers both poles, both disk interiors, and a single neighborhood of their common boundary. It requires only one-dimensional inverses and line integrals of the true position. The same smooth physical hypotheses as in the marked-circle construction apply.
+
+Write \(H_t(\phi)\) for the area-coordinate height of the boundary. For the lower disk use \(y=B_t(\phi,z)\), with \(0\le y\le H_t\). For the upper disk take \(y=m_t-B_t\) and replace the boundary column height by \(m_t-H_t\). The two signs of the oriented area coordinate are fixed separately. On a disk of constant area \(A_D\) define
+\[
+ \psi_t(\phi)=\frac{2\pi}{A_D}\int_0^\phi H_t(v)\,dv,\qquad r=y/H_t(\phi).
+\]
+In these coordinates its positive area density is \(A_D\,d\psi\,dr/(2\pi)\). The desired map at the boundary takes the initial angle \(u\) to a strictly increasing lift \(f_t(u)\) determined by true arclength from one protected mark. The map fixing the original physical material longitude near the pole induces a second lift \(F_t=\psi_t\circ\psi_0^{-1}\). Both lifts commute with translation by \(2\pi\).
+
+Here is an explicit chart through the boundary on both disks together. Temporarily use the lower disk's signed \(y\), even above its boundary. Let \(s\) be boundary arclength and let \(\phi_t(s)\) be its longitude. Put
+\[
+ w=\big(y-H_t(\phi_t(s))\big)\phi_t'(s).
+\]
+The physical area is \(ds\,dw\), the centerline has unit physical speed, and its metric at \(w=0\) is \(\bigl(\begin{smallmatrix}1&b_t\\b_t&1+b_t^2\end{smallmatrix}\bigr)\), with \(b_t=\partial_s X_t\cdot\partial_w X_t\). For the initial and current charts, define a map \((s,w)\mapsto(U,W)\) by
+\[
+  J_t(s,W)=sW+\tfrac12 (b_0-b_t)(s)W^2,\qquad w=(J_t)_s,\quad U=(J_t)_W .
+\]
+On a fixed sufficiently thin collar, \((J_t)_{sW}>0\). The mixed generating function gives \(dU\wedge dW=ds\wedge dw\). At zero its tangent derivative is \((1,0)\) and its transverse derivative is \((b_0-b_t,1)\). Pulling back the full physical metric therefore gives the initial metric on the entire curve. This one formula extends across it, so the upper and lower charts share their complete jets. Compactness then gives a positive-width full-metric tolerance band at all times.
+
+Extend this collar separately over each disk. In the equal-area disk coordinates above write \((u,r)\mapsto(U,R)\). Near \(R=1\), the collar satisfies \(r=1,\ U=f_t(u)\) at the boundary and \(R_r=1/f_t'(u)>0\) there. The one-form \((r-R)\,du+(U-u)\,dR\) in the variables \((u,R)\) is closed, by area preservation. Its period vanishes at the boundary and therefore throughout the collar. Choose its periodic primitive \(E\) with \(E(u,1)=0\). It satisfies
+\[
+ E(u,R)=(R-1)(f_t(u)-u)+E_2(u,R),\quad E_2=O((R-1)^2).
+\]
+The bound also holds after differentiating in \(u\), uniformly in physical time; one \(R\) derivative costs one power.
+
+Choose smooth disjoint radial functions \(K_0,K_1\), with \(K_0=R\) near \(0\), \(K_1=R-1\) near \(1\), and zero away from their corresponding ends. Arrange \(K_i'\le1\) and \(K_i'\ge-C\delta\), with \(\delta>0\) arbitrarily small. For instance take \(K_i'=1\) near the endpoint in a band of width at most \(2\delta\), smoothly reduce to zero there, then compensate its integral by a nonpositive smooth function on a fixed interior interval. The two end constructions use disjoint interior intervals. Let \(\chi_\delta=1\) near \(1\), zero outside the collar where \(K_1=R-1\), with \(|\chi_\delta'|\le C/\delta\). Form
+\[
+ S(u,R)=uR+K_0(R)(F_t(u)-u)+K_1(R)(f_t(u)-u)+\chi_\delta(R)E_2(u,R).
+\]
+On the nonnegative derivative part of either end function, the mixed derivative before the last term is bounded below by \(\min(1,\inf F_t',\inf f_t')>0\). The negative derivative portions deduct at most \(C\delta\max(|F_t'-1|,|f_t'-1|)\). The last term changes \(S_{uR}\) by \(O(\delta)\). Hence \(S_{uR}>0\) on the entire compact cylinder for sufficiently small \(\delta\). At fixed \(u\), \(r=S_u\) maps \([0,1]\) increasingly onto \([0,1]\), giving a unique \(R\); then set \(U=S_R\). At fixed \(R\), \(U\) also increases with \(u\) and covers its circle once. This is a global positive diffeomorphism off the pole, exactly area preserving, and agrees with the prescribed physical collar on an open neighborhood of the common boundary.
+
+At the pole it fixes the original longitude and matches the actual cumulative area along that longitude. To check smoothness, use a true Cartesian coordinate \(x\) around the pole in which the radial half lines have constant longitude. If \(\rho_t(x)\) is the smooth area density there, set \(a_t(x)=\int_0^1 v\rho_t(vx)\,dv\). The map has the form \(x\mapsto b(x)x\) with \(b^2a_t(bx)=a_0(x)\). At the origin \(a_t>0\), and the derivative in \(b\) is nonzero. The positive root is smooth in \(x\) across zero. At initial time the full construction is the identity. Thus both complete physical disks are now given in a single common area registration with all actual displacement marks fixed. Their interior shear remains directly evaluable from \(dX\), the cumulative-area charts, and implicit differentiation of \(r=S_u\); curvature, reach, and unmarked image distances remain those of the physical surfaces.
+
+The number of protected labels can be reduced before computing these disks. For endpoint pairs \((x_i,y_i)\) with normalized positive weights, the weighted mean-square error minimized over all translations and either fixed sign of orthogonal alignment depends only on the averages of \(x_i,y_i,x_i y_i^\top,|x_i|^2+|y_i|^2\). These are sixteen real quantities. Their common weighted vector belongs to the convex hull of the individual vectors and can be represented by at most seventeen original pairs. In particular each of the two signed lower witnesses admits this reduction with its value unchanged. The union needs at most 34 distinct material points. A single set of weights that certifies both signs needs at most 17. Selecting a smaller support by floating point optimization requires rerunning the actual signed endpoint lower bounds for its chosen weights.
