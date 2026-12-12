@@ -1,7 +1,6 @@
 {
+  "entry": "r940_remove_the_three_directed_terminal_defects_of_the_accepted_affine_ridge_torus_by_positive_logarithmic_material_disks_and_actual_physical_scales.py",
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts",
-  "entry": "r940_change_the_true_initial_metric_of_the_accepted_terminal_torus_by_odd_gauss_supports_without_changing_its_initial_diameter.py",
-  "subject": "Change the attained true initial surface tensor at exactly the same diameter using odd Gauss supports on a newly certified focal collar",
   "programs": {
     "core.hpp": [
       "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
@@ -111,54 +110,6 @@
       "@/r940_move_the_actual_registered_knot_graph_torus_through_positive_spatial_maps_that_transmit_its_whole_rolling_radius.py",
       "4f8f4d2a045773d22856896f9ca2a51edc7117ce"
     ],
-    "actual_affine_physical_family_before_the_projective_change.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-bind-the-actual-reach-preserving-affine-world-before-changing-its-projective-frame.py",
-      "6b0975e11c8e1ecec2bdc4c41d05453857809356"
-    ],
-    "intrinsic_path_rectangles.py": [
-      "@/r940_eliminate_the_saved_near_double_normal_pairs_of_the_registered_spline_torus_by_certified_true_material_paths.py",
-      "059ba948d3458ecdadd3af3692e600ad81b45f52"
-    ],
-    "spatial_double_pairs.py": [
-      "@/r940_cover_all_spatial_pairs_and_every_time_of_the_complete_spline_torus_by_local_monotonicity_and_actual_double_normal_chords.py",
-      "e336c0da824381ff0c3f7b7db96c24be9ab99b08"
-    ],
-    "complete_static_harmonic_torus_reach.py": [
-      "@/r940_certify_the_complete_initial_surface_of_the_new_jointly_scaled_harmonic_torus_by_actual_bernstein_focal_and_global_double_normal_covers.py",
-      "f3cca74e60ffb3f229db5b21d5404bd297bda937"
-    ],
-    "certify_dynamic_full_step.py": [
-      "@/r940_certify_actual_dynamic_slabs_of_the_full_step_harmonic_torus_using_correlated_covariant_bernstein_focal_matrices_and_global_double_normal_bounds.py",
-      "144b1257608ca59eadeaf87d3903ebafef226051"
-    ],
-    "attained_dyadic_world_continuous_verifier.py": [
-      "@/r940_test_the_moving_focal_and_ordered_chord_extrema_and_cover_the_exact_corrected_second_torus.py",
-      "7fc3e619dfc0f4ee007282964ee5e92d83245f31"
-    ],
-    "selected_registered_world_after_the_material_disks.py": [
-      "topics/visible-flex-new-mechanism/computations/r940-bind-the-ninth-registered-physical-world-before-checking-the-whole-rolling-tube.py",
-      "356898788bc0602b8a6994cc560cc2dbc8821376"
-    ],
-    "actual_registered_ninth_family.py": [
-      "@/r940_verify_the_entire_attained_physical_world_after_coupling_the_seventeen_material_disks_to_every_physical_knot.py",
-      "f39894204c32c580cfc9f488baa9caeec8a877f0"
-    ],
-    "certified_interval_scales.py": [
-      "@/r940_change_the_local_physical_scale_at_the_two_proved_focal_failures_of_the_registered_ninth_torus.py",
-      "4d2e59eb1e8f4aebb53b66ecd9ccb54590cfb03b"
-    ],
-    "repaired_harmonic_world.py": [
-      "@/r940_repair_the_actual_harmonic_improving_torus_on_its_two_true_focal_intervals_while_preserving_every_normalized_harmonic_wave.py",
-      "6b43ec5ece912456a9fdc85edd006906f8871cc7"
-    ],
-    "selective_harmonic_contractions.py": [
-      "@/r940_contract_only_the_actual_harmonic_torus_intervals_that_admit_a_stronger_certified_rolling_radius_on_its_fixed_initial_metric.py",
-      "07ba86bf2b8ceca110b5f6f96b19b7e21c7b110d"
-    ],
-    "attained_terminal_metric_world.py": [
-      "@/r940_contract_the_largest_terminal_tangent_of_the_six_node_torus_with_local_world_fields_and_recertify_every_changed_time_slab.py",
-      "681e1e535eb4766ea1503fa414812baadc908530"
-    ],
     "certified_splice_and_preceding_affine_law.py": [
       "topics/visible-flex-new-mechanism/computations/r940-identify-the-full-tube-splice-and-the-reusable-triangular-spatial-law.py",
       "2fce35b5c044669d00cc18e44c6573f63082c24e"
@@ -167,66 +118,95 @@
       "@/r940_fit_a_single_complete_initial_surface_tensor_and_positive_spatial_world_fields_on_the_proved_temporal_splice.py",
       "8dd543c2793c1a7cc6a107e4ca811bd4ff6f4344"
     ],
-    "certified_affine_ridge.py": [
+    "first_nonlinear_ridge_of_the_certified_affine_splice.py": [
       "@/r940_change_the_certified_spliced_torus_by_a_nonlinear_spatial_ridge_while_retaining_one_static_metric_and_the_whole_rolling_tube.py",
       "11afc94d95d280e6d081c3ed15fd20bb0bd5b15a"
     ],
-    "measured_harmonic_ridge_stresses.py": [
-      "@/r940_change_the_harmonic_improving_torus_by_physical_ridges_chosen_from_the_marked_periods_and_normalized_area_wave_responses.py",
-      "34b7e46efe132292bf673a837f0ece4ace1cf726"
+    "actual_second_ridge.py": [
+      "@/r940_add_a_second_nonlinear_spatial_ridge_at_the_terminal_peaks_of_the_certified_splice_using_full_composite_secants.py",
+      "26b1573a765c3be3cac822f61ec5c6f54ee61319"
     ],
-    "protected_terminal_world.py": [
-      "@/r940_move_the_migrated_terminal_tensor_peak_while_preserving_every_actual_signed_mark_and_diameter_witness_of_the_retained_quintic_torus.py",
-      "dbab5378e23f920a1def668cf2e664031283509f"
+    "rigorous_terminal_ridge_jets.py": [
+      "@/r940_verify_the_terminal_directional_stretches_of_the_actual_registered_two_ridge_torus_with_directed_cardinal_and_trigonometric_jets.py",
+      "abd83ba55e9169f9453264b8372375c33d03446d"
     ],
-    "r940_change_the_true_initial_metric_of_the_accepted_terminal_torus_by_odd_gauss_supports_without_changing_its_initial_diameter.py": [
-      "@/r940_change_the_true_initial_metric_of_the_accepted_terminal_torus_by_odd_gauss_supports_without_changing_its_initial_diameter.py",
-      "562e0c6230691e189f00043f9f869f0328fc7edc"
+    "post_ridge_tensor.py": [
+      "@/r940_fit_the_full_symmetric_spatial_tensor_to_the_two_ridge_world_with_an_exact_interpolated_tube_cone_and_both_terminal_signs.py",
+      "809a93169a35e8a0e14e72d6ecef98cd8cba65b4"
+    ],
+    "r940_remove_the_three_directed_terminal_defects_of_the_accepted_affine_ridge_torus_by_positive_logarithmic_material_disks_and_actual_physical_scales.py": [
+      "@/r940_remove_the_three_directed_terminal_defects_of_the_accepted_affine_ridge_torus_by_positive_logarithmic_material_disks_and_actual_physical_scales.py",
+      "9c5328c250065b13a382daf731818367575963e4"
     ]
   },
   "actual_finished_parent": {
     "workflow_id": 445098604,
-    "run_id": 48930546980,
-    "head_sha": "15190c98d6e7948a5bf14acae127dfd374f8eb91",
-    "artifact_name": "integrated-physical-torus-48930546980"
+    "run_id": 48934138888,
+    "head_sha": "d8f3e6c1700fd5d7bf7e89919000ade48a0f2c01",
+    "artifact_name": "integrated-physical-torus-48934138888"
   },
+  "subject": "Erase the two fixed-target and one marked conformal obstructions at their true sites, then test the whole world and new registration",
   "additional_previous": [
     [
-      16601014404,
-      "2f242796b2cebb76c9f6c2fc825869bb3f02d35754ded5d3dcee04cfc5ad3c0a"
+      16597443258,
+      "ec032df354e541574b327d9067858b56ffdc29f5c8a3275b33d0a989b4b743b6"
     ],
     [
-      16603435636,
-      "dbb6c56f5f1689c610d2e3be277e0e29a0487ebe6be4bb2c9a3269b1a367153e"
+      16596788077,
+      "1f277fc83befb24d66259ae4d28455197e3f7493c4523d1cd5ef04479ab4d100"
     ],
     [
-      16604503656,
-      "37fcf53ecbe98a15f694dc5ee12fa5e8f9c753fb39a858ef0812000b6fce7636"
+      16599173452,
+      "22b2bf96c2696fcbfbd1d500741d9a85f86aeafbc7bd0b6fb73291227c171639"
     ],
     [
-      16605762389,
-      "4882bc26a284c8afe8452a96444a1da3f8d2e42ca391ac749223184017b87e9b"
+      16601895508,
+      "a982291f5d1dafc859bd3ca14e8bacd8ee4bf9927a2bc45e0d5e7d02f40280e9"
+    ],
+    [
+      16603281138,
+      "54be20731351d4eb538acabc6886f03ffa7f47887a9fbce2d77c7c44fa404392"
+    ],
+    [
+      16603862252,
+      "03b88eba0a5943d0e87d9b537e0493655a66f7f73676ff85576fde02fe693d4a"
+    ],
+    [
+      16605351672,
+      "2187912181c0f23cc7872ad15944d5fa5b62b391f4b24cf6ed5e09f1f230f1bb"
     ]
   ],
   "named_previous_members": {
-    "16599945953": {
-      "full_registered_tangent_and_harmonic_area_field_on_the_attained_quintic_torus.json": "full_registered_tangent_and_harmonic_area_field_on_the_attained_quintic_torus.json",
-      "retained_world_lowering_both_the_harmonic_wave_and_own_metric_peak.npz": "retained_world_lowering_both_the_harmonic_wave_and_own_metric_peak.npz"
+    "16597443258": {
+      "actual_periodic_peak_disk_changes_of_the_certified_quintic_registration.json": "actual_periodic_peak_disk_changes_of_the_certified_quintic_registration.json"
     },
-    "16601014404": {
-      "continuous_focal_and_double_normal_check_on_the_selected_endpoint_released_world.json": "continuous_focal_and_double_normal_check_on_the_selected_endpoint_released_world.json"
+    "16596788077": {
+      "released_terminal_material_labels_on_the_certified_two_end_physical_torus.json": "released_terminal_material_labels_on_the_certified_two_end_physical_torus.json",
+      "positive_chart_layers_and_unfrozen_endpoint_witnesses_on_the_second_torus.npz": "positive_chart_layers_and_unfrozen_endpoint_witnesses_on_the_second_torus.npz"
     },
-    "16603435636": {
-      "certified_temporal_scale_changes_of_the_harmonic_improving_world_with_its_normalized_harmonic_measure.json": "certified_temporal_scale_changes_of_the_harmonic_improving_world_with_its_normalized_harmonic_measure.json",
-      "retained_scale_on_each_certified_time_interval_of_the_actual_harmonic_improving_world.npz": "retained_scale_on_each_certified_time_interval_of_the_actual_harmonic_improving_world.npz"
+    "16599173452": {
+      "continuous_affine_changes_of_the_globally_thick_registered_knot_graph_world.json": "continuous_affine_changes_of_the_globally_thick_registered_knot_graph_world.json",
+      "rational_triangular_end_maps_and_all_affine_control_grams_along_the_registered_torus.npz": "rational_triangular_end_maps_and_all_affine_control_grams_along_the_registered_torus.npz"
     },
-    "16604503656": {
-      "selective_interval_contractions_with_a_larger_true_parent_rolling_radius_and_one_frozen_initial_metric.json": "selective_interval_contractions_with_a_larger_true_parent_rolling_radius_and_one_frozen_initial_metric.json",
-      "positive_time_scales_after_certifying_stronger_tubes_on_only_the_high_strain_intervals.npz": "positive_time_scales_after_certifying_stronger_tubes_on_only_the_high_strain_intervals.npz"
+    "16600430409": {
+      "certified_splicing_of_actual_physical_knot_intervals_with_a_common_endpoint_world.json": "certified_splicing_of_actual_physical_knot_intervals_with_a_common_endpoint_world.json",
+      "complete_globally_covered_registered_physical_world_after_temporal_splicing.npz": "complete_globally_covered_registered_physical_world_after_temporal_splicing.npz"
     },
-    "16605762389": {
-      "directional_world_changes_at_the_true_terminal_metric_peak_of_the_contractive_harmonic_torus.json": "directional_world_changes_at_the_true_terminal_metric_peak_of_the_contractive_harmonic_torus.json",
-      "actual_quintic_world_lowering_the_fixed_initial_tensor_after_contracting_the_terminal_peak.npz": "actual_quintic_world_lowering_the_fixed_initial_tensor_after_contracting_the_terminal_peak.npz"
+    "16601895508": {
+      "complete_static_initial_tensor_and_reach_preserving_world_fields_on_the_actually_spliced_torus.json": "complete_static_initial_tensor_and_reach_preserving_world_fields_on_the_actually_spliced_torus.json",
+      "attained_positive_physical_matrices_and_one_complete_static_reference_on_the_certified_splice.npz": "attained_positive_physical_matrices_and_one_complete_static_reference_on_the_certified_splice.npz"
+    },
+    "16603281138": {
+      "nonlinear_one_ridge_spatial_fields_on_the_complete_static_torus_reference.json": "nonlinear_one_ridge_spatial_fields_on_the_complete_static_torus_reference.json",
+      "attained_world_ridge_laws_and_gauge_controls_on_the_certified_temporal_splice.npz": "attained_world_ridge_laws_and_gauge_controls_on_the_certified_temporal_splice.npz"
+    },
+    "16603862252": {
+      "two_nonlinear_ridge_layers_on_the_actual_terminal_peak_of_the_certified_splice.json": "two_nonlinear_ridge_layers_on_the_actual_terminal_peak_of_the_certified_splice.json",
+      "attained_second_spatial_ridge_and_full_tube_scales_at_the_terminal_peak.npz": "attained_second_spatial_ridge_and_full_tube_scales_at_the_terminal_peak.npz"
+    },
+    "16605351672": {
+      "positive_spatial_tensors_and_terminal_harmonic_audit_on_the_certified_two_ridge_torus.json": "positive_spatial_tensors_and_terminal_harmonic_audit_on_the_certified_two_ridge_torus.json",
+      "physical_post_ridge_affine_tensors_and_exact_full_tube_certificates_on_the_frozen_metric.npz": "physical_post_ridge_affine_tensors_and_exact_full_tube_certificates_on_the_frozen_metric.npz"
     }
   }
 }
