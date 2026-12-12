@@ -1,0 +1,59 @@
+{
+  "physical": {
+    "J": 2684,
+    "B": 1441,
+    "width": 90,
+    "h0": 0,
+    "h1": 1555,
+    "C": -79,
+    "C3": 7,
+    "D": 43,
+    "D2": 4,
+    "tilt": 0,
+    "L1": 780,
+    "L7": 699,
+    "LC": 241,
+    "LS": 225,
+    "radiusNumerator": 905,
+    "radiusDenominator": 1000,
+    "focalNumerator": 95,
+    "focalDenominator": 100
+  },
+  "pitchNumerators": [
+    0,
+    1555
+  ],
+  "pitchDenominator": 1000,
+  "coarseTimeParts": 32,
+  "latitudeCounts": [
+    96,
+    192,
+    384,
+    384,
+    768,
+    768,
+    1536
+  ],
+  "integrationCounts": [
+    24,
+    32,
+    48,
+    64,
+    96,
+    112,
+    160,
+    224
+  ],
+  "maximumBisections": 12,
+  "minutes": 280,
+  "parallel": 3,
+  "longitudeBins": [
+    4,
+    4,
+    8,
+    8,
+    16,
+    16,
+    32
+  ]
+}
