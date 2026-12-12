@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-compulsory-and-forbidden-primes-in-the-actual-companion-parameters**](results/R2119-compulsory-and-forbidden-primes-in-the-actual-companion-parameters.md) 已证明。两个有理伴随族每个六次根基都包括原曲线二挠域惯性阶为三的全部 q∤6p。反向地，二挠 Frobenius 为三循环且不分歧于两个符号的 q∤6p 必有 3|v_q(λ)。同时分歧于两符号的对换素数不能由此强迫正号坏约化。
+
 - [**R2119-one-fixed-cubic-extension-in-all-the-rational-minus-companions**](results/R2119-one-fixed-cubic-extension-in-all-the-rational-minus-companions.md) 已证明。原曲线的二挠点三次扩张同时给出所有负号有理伴随点的同一个非平凡三同源下降类。用两个 Lagrange 预解式直接计算，原点与共轭点的下降类互逆，取负号后仍然非零，限制回固定二次域保持不变。
 
 - [**R2119-a-power-bound-for-the-total-ordinary-exception-in-the-odd-free-matching**](results/R2119-a-power-bound-for-the-total-ordinary-exception-in-the-odd-free-matching.md) 已证明。普通非全分裂例外在六标记族上的总赋值质量 ≤p^{5/6+o(1)}。单边两计数式分别得 p^{7/10+o(1)} 与 p^{5/6+o(1)}，后者用固定实二次域的范数分解。去除全部非全分裂普通项后，保留至少 p^{−o(1)}min(√p,H/p^{5/6}) 个匹配，任意高度至少 p^{1/6−o(1)}。

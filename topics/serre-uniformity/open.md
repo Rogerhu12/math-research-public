@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-compulsory-and-forbidden-primes-in-the-actual-companion-parameters**](results/R2119-compulsory-and-forbidden-primes-in-the-actual-companion-parameters.md) 已证明。两个有理伴随族每个六次根基都包括原曲线二挠域惯性阶为三的全部 q∤6p。反向地，二挠 Frobenius 为三循环且不分歧于两个符号的 q∤6p 必有 3|v_q(λ)。同时分歧于两符号的对换素数不能由此强迫正号坏约化。
+
+三循环禁止集之外仍有任意多可变素数。必须把共同的必分歧下界与实际高度或扭类重复数比较。 在每个扭类内使用全局二下降控制秩和饱和指数。
+
 [**R2119-one-fixed-cubic-extension-in-all-the-rational-minus-companions**](results/R2119-one-fixed-cubic-extension-in-all-the-rational-minus-companions.md) 已证明。原曲线的二挠点三次扩张同时给出所有负号有理伴随点的同一个非平凡三同源下降类。用两个 Lagrange 预解式直接计算，原点与共轭点的下降类互逆，取负号后仍然非零，限制回固定二次域保持不变。
 
 已固定三同源下降类和三次扩张，仍须控制所有伴随曲线变化的立方扭参数。共同下降类本身不控制三次分歧的全部支撑。 从该下降类求全部参数共同的必分歧及禁分歧素数，再结合扭曲线上的格指数。
