@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：ad175a467f58a0527dfb89452fd45a26e8a623c3。
+最近读过 README 的提交：2333fe1665f278c0056c813a59e5dfef01f03e30。
 
 ## 近期已证明
+
+- [**R2119-three-binary-rotations-and-a-marked-frobenius-field-criterion-for-infinite-rank**](results/R2119-three-binary-rotations-and-a-marked-frobenius-field-criterion-for-infinite-rank.md) 已证明。二挠像 S3 且二挠符号域等于奇判别式原 K 时，原点有理 CM 函数反向比的无限秩，等价于无穷多个普通约化的 Frobenius 域为 K 且三个典范二挠旋转至少一个反向分开。任意导子深度通过连通子群商和局部整格计数严格归到这三项。有限多个合格素数的估值像余核由一个固定有限生成群的商控制。
 
 - [**R2119-the-remaining-binary-orbits-and-the-unique-possible-cm-field**](results/R2119-the-remaining-binary-orbits-and-the-unique-possible-cm-field.md) 已证明。完整二挠像为 S3、符号域 k 在 p 不分歧时，实偶 k 的全部 CM 及尖点有理闭轨道均反向不变。虚奇 k 只有 CM 域恰为 k 才能例外。该例外域中，导子被一个固定整数整除且 p 处标记与 CM 无迹方向的迹配对非零时，六个二挠标记恰两个反向不变、四个分开。给出其余阶的局部群检验。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-complex-conjugation-and-simultaneous-reversal-on-all-oriented-cm-orbits**](results/R2119-complex-conjugation-and-simultaneous-reversal-on-all-oriented-cm-orbits.md) 已证明。对任意奇合数水平及所有 CM 导子，证明非分裂 Cartan 有向曲线上所有 CM 与尖点的轨道除子，在水平素数处不分歧且复共轭居中的系数域上，复共轭作用等于同时反向。阿贝尔系数域可放宽到惯性阶为奇数。实际符号扭曲后，任一此类闭点的剩余域都不能含在水平处不分歧的 CM 子域。给出 CM 支撑函数取值及 Jacobian 上迹的直接推论。
 
-- [**R2119-a-large-isogeny-on-every-five-cycle-and-the-limiting-law-on-individual-cycles**](results/R2119-a-large-isogeny-on-every-five-cycle-and-the-limiting-law-on-individual-cycles.md) 已证明。固定任一原点 A，记 s(B) 为到 B 的最小底域同源次数的平方根。任一水平 n 上每个 5 同源环都有相邻两点满足 5s(B)s(B')≥n²，且每个长于 2log₅ n+O(1) 的弧段都有这样的边。素水平 p 时，大多数单环上 s/p 分布趋于模曲面标准区域上的 1/y，最大值趋于 2/√3。给出任意固定长度相邻组的联合分布及短同源的精确计数。
-
 ## 当前缺口和工作文件
 
-单一 CM 域中有无限多个分开的闭轨道仍不保证原点的取值非平凡。尤其 k=K 时要限制原曲线的普通 Frobenius 域。
+若要无条件产生无限秩，仍须证明这种带标记的 Frobenius 域素数无穷多，通常的开像只处理有限多项同余。还没有从该判据推出 p 的绝对界。
 
-在 k=K 时比较同一普通圆盘的全部 CM 提升，判定无限秩是否等价于带标记的 Frobenius 域条件。
+转向不同素数同时出现的必要大小和分解条件，以及反向分离所需的导子条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
