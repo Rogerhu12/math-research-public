@@ -57,7 +57,7 @@
     0.958,
     1
   ],
-  "continuation": "Keep the true fixed T18 tensor and all nineteen independently corrected first-half knots. Solve one additional real midpoint field over each linear correction interval, lift it by 4s(1-s), and test the new piecewise quadratic perturbations of T18 at all sampled times.",
+  "continuation": "Follow a single all-time update rule: same signed focal spectral projection and fixed initial ray constraints throughout, cubic time spline of its spatial coefficients, one shared step fraction chosen against full physical movie including all interior time probes. Preserve T18, its center and the original tensor.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -97,12 +97,6 @@
       "input": "annulus/arrow-1.npz",
       "sha": "9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8",
       "zip": "f9c3331cb5892810df7c8d9144b4904f874ade4984d375e2532122bedc94eb9c"
-    },
-    {
-      "id": 16617235713,
-      "input": "annulus/adjust-0.npz",
-      "sha": "c3f31f4b7d27fc2cdec14257aa10511d9375ed68701625557343efbd507d663c",
-      "zip": "6242606d1f421bdbb3b0bf0e2aab167599ddb8ebf6bfcf11e177aa21c01f4504"
     }
   ],
   "gap": 0.89704,
@@ -138,18 +132,16 @@
     "shift": 0.537,
     "off": [
       0,
-      0.00004,
-      0.063,
-      0.17,
-      0.26,
-      0.395,
-      0.512,
-      0.61,
-      0.701,
-      0.789,
-      0.89,
-      0.97,
-      0.9998
+      0.014,
+      0.073,
+      0.159,
+      0.297,
+      0.436,
+      0.556,
+      0.684,
+      0.808,
+      0.92,
+      0.99996
     ]
   },
   "seam_order": 6,
@@ -170,10 +162,10 @@
   "introduce": false,
   "count": 180,
   "ng": 6,
-  "probe": 20,
+  "probe": 4,
   "fraction": 0.31,
-  "nt": 18,
-  "full": 245,
+  "nt": 54,
+  "full": 224,
   "spatial": {
     "angular": 60,
     "az": 180,
@@ -211,30 +203,52 @@
       0.936,
       0.991
     ],
-    "mu": 0.000055,
-    "guard": 0.986,
-    "steps": 13,
-    "ratio": 0.61,
-    "dual": 64
+    "mu": 0.00016,
+    "guard": 0.991,
+    "steps": 10,
+    "ratio": 0.68,
+    "dual": 54
   },
-  "visit": [
-    13,
-    14,
-    10,
-    0,
-    1,
-    12,
-    11,
-    9,
-    8,
-    7,
-    6,
-    5,
-    4,
-    3,
-    2,
-    15,
-    16,
-    17
+  "simultaneous": [
+    [
+      0.015,
+      0.6,
+      27
+    ],
+    [
+      0.008,
+      0.61,
+      36
+    ],
+    [
+      0.003,
+      0.68,
+      38
+    ],
+    [
+      0.0015,
+      0.715,
+      45
+    ],
+    [
+      0.0007,
+      0.742,
+      55
+    ],
+    [
+      0.00034,
+      0.75,
+      68
+    ],
+    [
+      0.00012,
+      0.824,
+      82
+    ],
+    [
+      0.000055,
+      0.877,
+      82
+    ]
   ]
 }
