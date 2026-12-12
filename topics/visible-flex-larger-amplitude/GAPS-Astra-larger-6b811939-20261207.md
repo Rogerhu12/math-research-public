@@ -14,9 +14,9 @@ $$
 
 ## 正在收缩的缺口
 
-1. [R2377](results/R2377-a-common-exact-isometric-collar-on-the-entire-physical-waist-for-the-full-fixed-motion.md) 已给固定 R2151 初面、整周、全时、同一正宽的双侧腰领，精确等距且主曲率有余量。腰领宽度尚无定量下界。R2369 的七时刻发展给出数值截面，还要无缝延伸至同一肩和两端极盘，保持三项度量与法管。
+1. [R2377](results/R2377-a-common-exact-isometric-collar-on-the-entire-physical-waist-for-the-full-fixed-motion.md) 已给固定 R2151 初面、整周、全时、同一正宽的双侧腰领，精确等距且主曲率有余量。腰领宽度尚无定量下界。R2389 已嵌入 61 ppb 的厚整球，R2369 的七时刻发展给出数值截面，还要无缝延伸至同一肩和两端极盘，保持三项度量与法管。
 2. [R2164](results/R2164-embedded-angular-isometry-on-the-entire-physical-sphere-by-a-weighted-flow.md) 与 [R2168](results/R2168-two-scalar-fields-parametrize-nearby-embedded-movies-with-the-prescribed-angular-gram-entry.md) 已把固定角向度量和整体嵌入做到同一实物上。求两个标量场使剩余两项同时达标，并控制真实像的主曲率。
-3. [R2299](results/R2299-a-complete-strictly-contracting-hyperbolic-annulus-at-two-peak-times.md) 的完整横穿鞍环只验了两个时刻。全时求解需要同一材料环、真实波的曲率和余项、以及波外补集。R2294 的最小中心实测 .000496 ppb 并未压住同片峰。R2286 的整时共相位论证需要核验每个正分量与抛物界，且只给变初面的切锥。R2290 的线性稠密性同时移动两个截面。两者都缺定量的固定输入迭代。
+3. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) 已证正负高度带全时横穿，R2339、R2367、R2375 给出真实缩短与两组相位。全时求解需要同一材料环、真实波的曲率和余项、以及波外补集。R2294 的最小中心实测 .000496 ppb 并未压住同片峰。R2359 的理想共同波下界要求同时调整位置。R2310 允许固定初面重复严格下降。R2351 已在真正整时域排除平坦点并证明非负区同号，结合 R2176、R2322 可固定原初面寻找全方向可动的邻近中心。需要定量的可实现步和累积误差。
 
 ## 其他已登记路线与未清事项
 

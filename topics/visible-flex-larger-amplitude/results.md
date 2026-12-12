@@ -77,3 +77,5 @@
 - [R2401](results/R2401-finite-physical-waves-on-six-native-saddle-patches-at-three-sections-of-the-fixed-motion.md) 六个鞍片里五处中心的两独立快相位全环谱峰低于 .01 ppb。离开中心后仍有显著余项。
 
 - [R2192](results/R2192-cartesian-position-corrections-across-the-true-waist-shoulder-seam-and-polar-disk-of-the-fixed-fine-sphere.md) 四时刻真实跨缝闭球五级位置加密，在半时和末时到 .541955、.710881 ppb，两早时末级均回升。
+
+- [R2351](results/R2351-all-nonnegative-curvature-points-of-the-entire-physical-movie-share-one-outward-sign.md) 20,736 根全时覆盖。外法向约定下 K>0 严格负定，K=0 负半定且秩一；不依赖外室曲率积分达标。
