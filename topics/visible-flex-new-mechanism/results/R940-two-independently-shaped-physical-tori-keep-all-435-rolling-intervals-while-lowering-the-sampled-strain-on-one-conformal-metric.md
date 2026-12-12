@@ -122,3 +122,27 @@ is independent of the additive normalization of either harmonic coordinate. Grou
 The normal loads from these four discrepancies are combined with the physical period, area and signed metric loads at 19 actual time knots. The endpoint diameters and signed displacements are evaluated on each candidate's own new Cartesian array. A selected array also requires its complete continuous rolling geometry. The higher-frequency source loads remain finite-band approximation data.
 
 The first attempt to couple these two returned bodies to the refined static target read the second donor’s trial 2 after verifying that its chosen index was 0. It stopped before the physical solve. The continuation now selects the report row by each archive’s stored index and checks both against the saved Cartesian arrays before pricing a new shape.
+
+## Explicit chart displacement and near-linear control of the affine registered metric
+
+The ellipticity of the material conductivity supplies a parallelogram of radius \(R\le 1/\sqrt{2\lambda}\) in the unit-area flat torus. Indeed the marked harmonic energy matrix is the inverse flat Gram matrix. For each marked period vector \(\xi\), its Dirichlet minimum is at least \(\lambda|\xi|^2\) by Jensen's inequality in the unit material square. The centered fundamental parallelogram is the metric image of \([-\tfrac12,\tfrac12]^2\), giving the stated radius.
+
+For any periodic mean-zero \(v\), integration of \(v(x+y)-v(x)\) over that parallelogram and along \(x+ty\) gives
+\[
+ \|v\|_\infty\le R\int_0^1 t^{-2/p}\,dt\,\|Dv\|_{L^p}
+  = {Rp\over p-2}\|Dv\|_{L^p},\qquad p>2 .
+\]
+The dilated parallelogram for \(0<t<1\) embeds up to its measure-zero boundary. In orthonormal flat coordinates \(\|Dv\|_{\rm op}\le|\partial v|+|\bar\partial v|\). The planar complex Beurling multiplier has \(L^p\) norm at most \(1.575(p-1)\) for \(p\ge2\), by Bañuelos and Janakiraman. The same bound holds on each flat lattice on mean-zero inputs. For a finite Fourier sum with nonzero frequencies multiply its lift by a Schwartz cutoff \(\chi(x/N)\) with compact Fourier support. Near each of the finitely many nonzero frequencies the multiplier is smooth, so the multiplier on the cutoff converges after rescaling in \(L^p\) to multiplication by its value at that frequency. Periodic averaging of both norms and density finish the transfer. In particular \(B_4=189/40\) bounds the periodic norm. [Bañuelos and Janakiraman, *Lp-bounds for the Beurling–Ahlfors transform*, Theorem 1.2](https://www.math.purdue.edu/~banuelos/Papers/Beur_Ahl.pdf)
+
+Combining the mean-zero Beltrami bound with \(p=4\) gives a fully explicit displacement when \(2B_4k<1\).
+\[
+ \delta\le {4(B_4+1)k\over \sqrt{2\lambda}(1-2B_4k)\sqrt{1-k^2}} .
+\]
+Together with the material Poisson residual, only the frozen reference data enter the resulting marked world-displacement price for a future one-ppm solution.
+
+Suppose now that both area-one flat conformal factors \(m_i\) have a common upper bound and Lipschitz bound, that the original one has a positive lower bound, and that its flat injectivity radius is bounded below. For small \(k>0\), use \(p=\max(4,\log(1/k))\). The same Beltrami estimate at \(2p\) gives \(\|D\Phi-L\|_{2p}\le Cpk\), since \(2k\|S\|_{2p}\to0\). Retain the fixed-exponent displacement estimate \(\delta\le Ck\). Expand the true pulled-back metric \(m_1(\Phi)^2D\Phi^TD\Phi\) about \(L\). Hölder's inequality bounds the quadratic term by \(C(pk)^2\) in \(L^p\). The linear term costs \(Cpk\), and replacing \(m_1(\Phi)\) by \(m_1(Lx+t)\) costs \(Ck\). Thus
+\[
+ \|m_1(Lx+t)^2L^TL-m_0(x)^2I\|_{L^p}
+ \le C(\epsilon+pk+(pk)^2).
+\]
+The tensor inside this last norm has a uniform Lipschitz bound because it contains the affine registration. Averaging on a flat disk of radius \(\epsilon\) around any point costs at most \(C\epsilon\) in point evaluation and multiplies the \(L^p\) bound by at most \((\pi\epsilon^2)^{-1/p}\). This factor stays bounded as \(k\to0\). Dividing by the original positive lower density gives full relative spectral error \(O(\epsilon\log(1/\epsilon))\) under affine registration. The endpoint position loss stays \(O(\epsilon)\). These uniform hypotheses are needed when applying this asymptotic comparison to a sequence of physical surfaces.
