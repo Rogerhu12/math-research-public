@@ -20,7 +20,7 @@
 
 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。 [全点态可行的腰线钟](results/R940-unconstrained-analytic-coordinates-on-the-whole-pointwise-admissible-section-of-the-five-waists.md) 实速度圆整走.003严过四式，旧32分检却拒；全域解析逆有1-Lipschitz界，梯度可由多项式取余求。
 
-[独读原中心的端点延续](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-direct-reference-read-for-the-enlarged-physical-end-contacts) 253时焦.994615、谱.00250691，终时峰未降。
+[独读原中心的端点延续](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-direct-reference-read-for-the-enlarged-physical-end-contacts) 253时焦.994615、谱.00250691，终时峰未降。 [原度量下十八到二十六次](<notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#raising-the-actual-cartesian-motion-from-degree-eighteen-to-degree-twenty-six>) 365时谱.00191622、焦1.00824；另729时谱.00192165、焦1.010082，需修肩。
 
 [固定两边的二次钟联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-quadratic-spline-through-the-two-fixed-boundary-controls-of-the-walked-disks) 337时谱.066955→.019048、焦1.13048未过。转插新独立盘。
 

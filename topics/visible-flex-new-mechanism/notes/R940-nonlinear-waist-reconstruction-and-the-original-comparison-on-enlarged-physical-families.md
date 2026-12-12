@@ -510,3 +510,26 @@ Keeping degree nine and changing only the evaluation length gives the following.
 |1|2.687003|73.06076|16.32716|99.73118|0.001580441|4.499109|0.002200569|6.547373|
 
 At $w=1/8$ both degree-nine series miss the focal target near $\phi=1.31001959$ despite small tensor errors. Even at $w=1/16$ the degree-nine compact return has a new focal peak. The leading positions of the two raw series at this length differ from their adjusted physical maps by up to 2.249870e-7 and 2.273640e-7, respectively. Thus the small position gap alone does not permit a rapid join. The data neither estimate a tail of the infinite series at $w=1/8$ nor exclude other ways of joining to the caps. The explicit central third and higher jets, the rate of return to the outer disk and the available curvature margins must be coupled.
+
+## Raising the actual Cartesian motion from degree eighteen to degree twenty six
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/22dfdc74a5d30df9e6141deec9f1346b2379ef78/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/22dfdc74a5d30df9e6141deec9f1346b2379ef78/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48912930631. The objects here are the physical positions themselves. Lift the degree-eighteen movie to the 27 Lobatto times by interpolation. Add at each new node the actual changed disk minus its own seed disk, then interpolate these Cartesian differences at degree 26. Store all three parts as coarse, rows and zero. The arclength parameters at seed indices 5, 8 and 11 were pulled toward their neighboring chords to retain positive turn. This cancels from the lifted map at zero increment. It is essential to subtract the actual seed maps, even away from the seam. Interpolation is exact on the starting polynomial by uniqueness. On 301 check times the largest entry of the difference of cardinal matrices was $6.995\cdot10^{-15}$ or smaller. The solve with 23881 variables holds the middle map and its full metric unchanged. Use radius .29887.
+
+Input annulus/half-0.npz SHA-256 cfaec9eb745fab83e8235c5968d469f4013e6a941ac4bf03dbea0b625c0bc89c from archive 16587564723 SHA-256 c4c2c45b0ce1954768a1cfad3ce4f6ac37fec9dbef9da679c8b2bd8142b0ee81. archive 16591734624 SHA-256 9c61ec76342ca7957f948dacd112d1f9f5aab8bb09843216d2f243c60d08191c. half-0.npz SHA-256 c63121cc4e136e86bc6bb492f3319e41cdf096bb1bcb11fd371c2163493d9dd7. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|427|0.00236389795|0.971625386|0.126369970|1.49366653|
+|2|481|0.00202088172|0.974728054|0.120577781|1.49358433|
+|3|397|0.00192112031|0.974942136|0.120066499|1.49353795|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|365|0.00191622192|1.00000000, 0.299143114, 1.45122458|1.00824137|1.49352253|0.898089872|0.877416083|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.0776880273, 0.754610555, 0.579670330)$. The minimum divided vertical speed is 0.0727456671, the minimum divided area is 0.473368428 and the minimum sampled cylinder margin is 0.117552367. 
+The maximum over the local best relative directional differences is 7.30564e-9. The last finite free-comparison window is 0.00180404002 to 0.00180406002, with active pair sampled at 0.000000 and 0.1373626. 
+
+The independent 729-time cosine grid gives peak $.0019216423$ rounded upward at $t=0,v=.301948658,\phi=.120476916$. Its focal ratio reaches $1.01008191$ at $t=.420504358,v=.0778512,\phi=.816265893$. The last optimization grid had focal peak $.97494214$. This missed contact prevents using the degree-26 result as a thick improvement.
