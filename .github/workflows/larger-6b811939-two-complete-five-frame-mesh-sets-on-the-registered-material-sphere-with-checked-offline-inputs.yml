@@ -1,0 +1,439 @@
+name: Export and check two full material mesh sets with the original B and common B inputs
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/larger-6b811939-two-complete-five-frame-mesh-sets-on-the-registered-material-sphere-with-checked-offline-inputs.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+      - name: Prepare the physical solver
+        shell: bash
+        run: |
+          set -eu
+          cat > coupled.py <<'INLINE_PROGRAM'
+          """Export reproducible material meshes on the original B and common-refit B paths."""
+          import numpy as np, os,time,hashlib,json,math,io
+          from pathlib import Path
+          from scipy.special import eval_jacobi
+          from scipy.linalg import cho_factor,cho_solve,solve_triangular,null_space
+          from numpy.polynomial import Chebyshev
+          import zipfile,urllib.request
+          from types import SimpleNamespace
+          from fractions import Fraction
+          import csv,subprocess,shutil
+          import mesh as original
+          SHA=lambda b:hashlib.sha256(b).hexdigest()
+          cache=Path('inputs')
+          cache.mkdir(exist_ok=True)
+          def get_file(which,sha):
+              dest=cache/(str(which)+'.zip')
+              if dest.is_file():
+                  assert SHA(dest.read_bytes())==sha
+                  return zipfile.ZipFile(dest)
+              req=urllib.request.Request("https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/%d/zip"%which,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"]})
+              class RemoveAuth(urllib.request.HTTPRedirectHandler):
+                  def redirect_request(self,*a,**k):
+                      r=super().redirect_request(*a,**k)
+                      if r:r.remove_header("Authorization")
+                      return r
+              with urllib.request.build_opener(RemoveAuth()).open(req,timeout=120) as resp:data=resp.read()
+              assert hashlib.sha256(data).hexdigest()==sha
+              dest.write_bytes(data)
+              return zipfile.ZipFile(dest)
+          
+          def loadbody():
+              z=get_file(16543322183,"ebbae2b69afa2132ad617b2dc6773b6df560281108322727570ef6e013d74f60").read('coupled-state.npz')
+              assert hashlib.sha256(z).hexdigest()=="99623fed03fa4cb0b78a59c644280d4961e297b03cecf613bbe167d6c8cd65e6"
+              with np.load(io.BytesIO(z),allow_pickle=False) as f:
+                  x,y,U,V,wt,seam=tuple(np.ascontiguousarray(f[k]) for k in ["x","y","U","V","wt","seam"])
+              assert np.min(wt)>.8 and np.max(wt)<4
+              assert np.array_equal(U[1:,0],U[:-1,-1]) and np.array_equal(V[1:,0],V[:-1,-1])
+              assert np.all(U[:,:,0,0,::2,:]==0) and np.all(U[:,:,0,1,1::2,:]==0) and np.all(U[:,:,0,2,::2,:]==0)
+              for Q0 in (U,V):
+                  assert np.all(Q0[:,:,:,:,::2,:2]==0) and np.all(Q0[:,:,:,:,1::2,2]==0)
+              return x,y,U,V,wt,seam
+          
+          xk,yk,U0,V0,wt,seam=loadbody()
+          X=xk[-1];geom=SimpleNamespace(R=yk[-1])
+          a,b=seam
+          from flint import arb,arb_mat,ctx
+          ctx.prec=640
+          def q(a):
+              u,v=float(a).as_integer_ratio()
+              return arb(u)/v
+          def middle(a):
+              x=float(a)
+              assert abs(a-q(x))<arb("1e-13")*max(1.,abs(x))
+              return x
+          def profile(c):
+              family,j,aid,sha,count,inside=c
+              raw=get_file(aid,sha).read("coupled-state.npz")
+              assert hashlib.sha256(raw).hexdigest()==inside
+              with np.load(io.BytesIO(raw)) as q:
+                  f={k:q[k].copy() for k in q.files}
+              assert int(f['paid'])==count
+              if family=="Curb":f['peak']=[.38,.60,.7,.58,.54,.65][j]
+              else:assert int(f['part'])==j
+              return family,f
+          cases=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"]]
+          layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
+          
+          def weights(ts):
+              t=[arb(0)]+list(map(q,ts))
+              n=len(t)
+              assert t[-1]==1
+              h=[v-u for u,v in zip(t,t[1:])]
+              assert all(a>0 for a in h)
+              G=arb_mat(n,n);F=arb_mat(n,n)
+              for j in range(1,n-1):
+                  a,b=h[j-1],h[j]
+                  G[j,j-1],G[j,j],G[j,j+1]=a,2*(a+b),b
+                  F[j,j-1],F[j,j],F[j,j+1]=6/a,-6/a-6/b,6/b
+              G[0,0],G[0,1],G[0,2]=-h[1],h[0]+h[1],-h[0]
+              G[n-1,n-3],G[n-1,n-2],G[n-1,n-1]=-h[-1],h[-2]+h[-1],-h[-2]
+              M=G.solve(F)
+              rows=[]
+              for i,d in enumerate(h):
+                  B=[]
+                  for j in range(n):
+                      x,y=int(i==j),int(i+1==j)
+                      a,b=M[i,j],M[i+1,j]
+                      B.append([arb(x),arb(2*x+y)/3-d*d*(2*a+b)/18,arb(x+2*y)/3-d*d*(a+2*b)/18,arb(y)])
+                  rows.extend(zip(*B))
+              return list(map(list,rows))
+          
+          from functools import lru_cache
+          @lru_cache(maxsize=None)
+          def basic(i,k,R,g):
+              if 2*i==k:return q(R)/2
+              return (arb(i)/k-q(g)*(2*arb.pi()*i/k).sin()/(2*arb.pi()))*q(R)
+          def knots(k,R,g):
+              def build(i):
+                  a=math.gcd(i,k)
+                  return basic(i//a,k//a,float(R),float(g))
+              return [arb(0)]+[build(i) for i in range(1,k)]+[q(R)]
+          def export(a):
+              x=middle(a)
+              # The two neighboring dyadic margins are checked by Arb.
+              hi=x+max(1.,abs(x))*2.e-13
+              assert q(hi)>=a
+              return hi
+          def endpoint(r):
+              h=r[-1]-r[-2];u=r[-1]-r[-3]
+              A=5/h;B=20/(h*h);C=20/(h*u)
+              return arb_mat([[0,0,1],[0,-A,A],[C,-B-C,B]])
+          
+          def mulweights(row,M):
+              assert len(row)==len(M)
+              return [sum((w*q(u) for w,u in zip(row,col) if w!=0),arb(0)) for col in M.T]
+          
+          channels=[[16607162579,"15ef88352e371aa7f39e217eb570bbdf5884ecf8c2a9031b5860c0dfd63f7eb1",9,"aafb41cb70780ff627ff2ba46cc116c356dd5c9ace8830090f4048a89874a40e"],[16607611657,"71e10249db89e76a626ec31187091a77956adedef63a8fb0635e9d167549b31c",9,"07863115aa1bd45205c937722a0c1283d5e76ad753e2e24ccaea5b018104aebe"],[16607109089,"3807c3c807d5bcf3bd5c2c859398583d138e5e000d8105ffb3c63f7f160a60a3",8,"b4ace27b1edf7c1b945aa5ba460f0ff95079b66b1e740dbf1301f5212c8b7846"]]
+          late=[[16605196770,"cd50f82ad341f3b03ce32d79e1ef65f747ad30ccf03416486c275dfe38579855",4,"661e3c77a4e71d3f339a7abc0cae2275f75a71cd54c6c7f6209a746f95b4c436"],[16616192273,"679c0d026ee0e1d921aaef241b16d3097a84d3fbeaf5ac183edb55c7dd32573f",2,"e5bb04a188cbf87122e9449d013b2f4de6dfb261a412a36d49d7e8175fb25f8e"]]
+          def cardinal(ts,t):
+              if t==0. or t in ts:return [arb(int(t==s)) for s in np.r_[0.,ts]]
+              j=int(np.searchsorted(ts,t))
+              w=weights(ts)[4*j:4*j+4]
+              p=[0.]+list(ts)
+              a=(q(t)-q(p[j]))/(q(p[j+1])-q(p[j]))
+              return [sum(c*math.comb(3,i)*a**i*(1-a)**(3-i) for i,c in enumerate(col)) for col in zip(*w)]
+          def raw_layers(tstar,common):
+              fields=[profile(c)[1] for c in (cases[0],layers[1],["Adapt",2,16601326007,"3c91f218db437e833283c47211647f54e464b09306bdea3a8a3125fa347f0966",8,"7c3efac5a42d2cdbdf31f1da4183986630d50f303d2e27618cc994958d45d321"])]
+              cols=[[],[]]
+              for f in fields:
+                  w=cardinal(f["ts"],tstar)
+                  if "ini" in f:cols[0].append((f["ini"],f["peak"],list(map(q,f["z0"])),None))
+                  if "ini" in f and w[0]!=0:cols[1].append((f["ini"],f["peak"],[w[0]*q(x) for x in f["z0"]],None))
+                  cols[1].append((f["cfg"],f["peak"],mulweights(w[1:],f["Z"]),None))
+              if not tstar and not common:return cols[0]
+              if tstar and (tstar<1 or not common):
+                  for aid,sha,count,inside in channels:
+                      raw=get_file(aid,sha).read('coupled-state.npz')
+                      assert SHA(raw)==inside
+                      with np.load(io.BytesIO(raw)) as f:
+                          if tstar not in f['ts']:continue
+                          j=list(f['ts']).index(tstar)
+                          assert list(f['cfg'])==[164,107,62] and len(f['ts'])==count
+                          xy=[list(map(q,f[b])) for b in ('xk','yk')]
+                          cols[1].append((f["cfg"],-1,list(map(q,f["Z"][j])),xy))
+                      return cols[1]
+                  raise ValueError("no endpoint")
+              aid,sha,count,inside=[16612365186,"52d12b70220055725d4b5a0c77f7907cc2d721a1a53842fe6447276d948640eb",12,"e0c1f7c98a5651a7549a7e2bef01c3467d6b4e592d4b841cc80f4ef9b0cad8ec"]
+              raw=get_file(aid,sha).read('coupled-state.npz')
+              assert hashlib.sha256(raw).hexdigest()==inside
+              with np.load(io.BytesIO(raw)) as f:
+                  w=f['W'][1].copy()
+                  assert f['meta'][1,2]==1.e-6 and list(f['ini'])==[46,33,27]
+              cols[0].append(([46,33,27],.76,list(map(q,w)),None))
+              if not tstar:return cols[0]
+              for aid,sha,n,inside in late:
+                  data=get_file(aid,sha).read("coupled-state.npz")
+                  assert hashlib.sha256(data).hexdigest()==inside
+                  with np.load(io.BytesIO(data)) as f:
+                      if 'w' in f:assert np.array_equal(f['w'],w)
+                      j=list(f["ts"]).index(tstar)
+                      xy=[list(map(q,f[a if a in f else a+'k'])) for a in ('x','y')]
+                      cols[1].append((f["cfg"],-1,list(map(q,f["Z"][j])),xy))
+              return cols[1]
+          
+          def shape(side,config,pitch,z,reals):
+              nx,ny,L=map(int,config)
+              N=nx+ny+7
+              assert len(z)==3*N*L
+              v=[z[i*3*L:(i+1)*3*L] for i in range(N)]
+              if reals is None:g,r=knots(nx,X,pitch),knots(ny,geom.R,pitch)
+              else:g,r=reals
+              for arr,K in [(g,X),(r,geom.R)]:
+                  assert arr[0]==0 and arr[-1]==q(K)
+                  assert all(x<y or x==y for x,y in zip(arr,arr[1:]))
+                  assert all(x<y for x,y in zip(arr,arr[3:]))
+                  assert arr[0]<arr[1] and arr[-2]<arr[-1]
+              if side:
+                  v[-2][0]=v[-3][0]*r[1]/(r[1]+r[2])
+                  v[-2][L]=v[-3][L]*r[1]/(r[1]+r[2])
+                  v[-1][0]=v[-1][L]=arb(0)
+                  for h in range(2):
+                      for l in range(1,L):
+                          for i in (-1,-2,-3):v[i][h*L+l]=arb(0)
+                  v[-1][2*L]=v[-2][2*L]
+                  for i in (-1,-2,-3):
+                      for l in range(1+(i==-3),L):v[i][2*L+l]=arb(0)
+                  return r,L,v[nx+2:][::-1]
+              v[0][:2*L]=v[1][:2*L];v[0][2*L:]=[arb(0)]*L
+              v[1][2*L:]=[c*g[1]/(g[1]+g[2]) for c in v[2][2*L:]]
+              a,b=map(q,seam)
+              M=endpoint(g).solve(arb_mat([[1,0,0],[0,a,0],[0,b,a*a]])*endpoint(r))
+              first=M*arb_mat(v[nx+2:nx+5][::-1])
+              return g,L,v[:nx+2]+[[first[i,h] for h in range(3*L)] for i in range(3)]
+          
+          def value(K,L,v,s):
+              H=[K[0]]*5+K+[K[-1]]*5
+              result=None
+              for i in range(len(K)-1):
+                  if not K[i]<K[i+1] or s<K[i] or K[i+1]<s:continue
+                  B=[arb(1)]
+                  for k in range(1,6):
+                      C=[arb(0) for l in range(k+1)]
+                      for l,g in enumerate(B):
+                          j=i+5-k+1+l
+                          a=(s-H[j])/(H[j+k]-H[j])
+                          C[l]+=(1-a)*g;C[l+1]+=a*g
+                      B=C
+                  t=(arb_mat([B])*arb_mat(v[i:i+6])).tolist()[0]
+                  result=t if result is None else [a.union(b) for a,b in zip(result,t)]
+              assert result is not None
+              return result
+          def trig(m,j,sine):return original.trig(m,j,sine)
+          def binary_vertices(data):
+              off=data.index(b"end_header\n")+11
+              return np.frombuffer(data,dtype="<f8",count=18306*3,offset=off).reshape(-1,3)
+          
+          
+          
+          def frame(common,rows,old,face,it,OUT):
+              cols=raw_layers(it/4.,common)
+              tables=[[shape(side,*c) for c in cols] for side in [0,1]]
+              @lru_cache(None)
+              def ring(which,numerator,denominator):
+                  s=original.aq(Fraction(numerator,denominator))
+                  modes=[{}, {}, {}]
+                  for K,L,v in tables[int(which=="disk_radius")]:
+                      coeff=value(K,L,v,s)
+                      for h in range(3):
+                          for j in range(L):
+                              m=2*j+int(h!=2)
+                              modes[h][m]=modes[h].get(m,arb(0))+coeff[h*L+j]
+                  quad=np.array([[original.quant(sum((v*trig(m,j,k==1) for m,v in modes[k].items()),arb(0))) for k in range(3)] for j in range(33)],dtype=np.int64)
+                  words=[]
+                  for j in range(128):
+                      b=min(j,128-j); a=min(b,64-b)
+                      words.append(quad[a]*np.array([1 if b<=32 else -1,1 if j<=64 else -1,1],dtype=np.int64))
+                  return np.array(words)
+              old_words=np.rint(old*original.SCALE).astype(np.int64)
+              assert np.array_equal(old,old_words/original.SCALE)
+              diff=np.empty_like(old_words)
+              pole=ring("disk_radius",0,1)
+              assert np.all(pole==pole[:1])
+              diff[0]=pole[0];diff[-1]=pole[0]*[1,1,-1]
+              for row in rows:
+                  i=int(row["first_vertex_zero_based"])
+                  step=Fraction(row["exact_material_coordinate"])
+                  d=ring(row["chart"],step.numerator,step.denominator)
+                  if row["hemisphere"]=="S": d=d*[1,1,-1]
+                  if row["hemisphere"]=="W": assert np.all(d[:,2]==0)
+                  diff[i:i+128]=d
+              p=(old_words+diff)/original.SCALE
+              name=f"material-t-{it:02d}-of-04.ply"
+              fn=OUT/name
+              P,F=original.write_ply(fn,p,face)
+              edge=original.topology(P,F)
+              report=json.loads(subprocess.check_output(["./check_ply",str(fn)],text=True))
+              assert report==dict(closed=True,triangular=True,outward=True,self_intersection=False)
+              assert fn.stat().st_size<5_000_000
+              result=dict(time=str(Fraction(it,4)),file=name,bytes=fn.stat().st_size,sha256=SHA(fn.read_bytes()),
+                          vertices=len(P),faces=len(F),edges=edge,cgal=report)
+              print("MESH_READY",int(common),json.dumps(result,sort_keys=True),flush=True)
+              return result
+          
+          
+          
+          def main():
+              with get_file(16568602711,"111348f53411fe3e1df8c5ef38bc27eb2d4ee771507081eca303b960ae11998a") as archive:
+                  raw=archive.read("r2138-five-fine-material-meshes.zip")
+              assert SHA(raw)=="194210528ca864f41bfd60aad4abf14589bc435fb5a18c8915766fb2ad343e41"
+              with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                  report=json.loads(z.read("validation.json"))
+                  labels=z.read('material-rings.csv')
+                  assert SHA(labels)==report['material_labels_sha256']
+                  rows=list(csv.DictReader(io.StringIO(labels.decode())))
+                  face=original.mesh_faces(len(rows))
+                  assert SHA(face.tobytes())==report['face_sha256']
+                  for common in [False,True]:
+                      title='B-common' if common else 'B-original'
+                      OUT=Path(title)
+                      OUT.mkdir(exist_ok=True)
+                      items=[]
+                      for i,info in enumerate(report['frames']):
+                          data=z.read(info["file"])
+                          assert SHA(data)==info["sha256"] and Fraction(info["time"])==Fraction(i,4)
+                          items.append(frame(common,rows,binary_vertices(data),face,i,OUT))
+                      (OUT/"material-rings.csv").write_bytes(labels)
+                      rec=dict(surface=title,frames=items,vertex_distance_upper=1.51e-13,material_sha=SHA(labels),faces_sha=SHA(face.tobytes()))
+                      (OUT/"validation.json").write_text(json.dumps(rec,indent=2,sort_keys=True)+'\n')
+                      (OUT/"README.txt").write_text(("R2830 common input with the R2818 endpoint changes" if common else "R2742 rational B motion with original B metric")+"\nFive material frames at quarters of the whole unit interval. Use the same vertex index to track a material point. Rings in material-rings.csv have 128 vertices in order of longitude 2*pi*j/128. IDs 0 and 18305 are the poles. The two closed surfaces have different initial metrics.\n")
+                      dest=Path(title+".zip")
+                      original.deterministic_zip(dest,list(OUT.glob("*.ply"))+[OUT/"material-rings.csv",OUT/"validation.json",OUT/"README.txt"])
+                      print("MATERIAL_ZIP",title,dest.stat().st_size,SHA(dest.read_bytes()),flush=True)
+              print('OFFLINE_INPUTS',json.dumps({p.name:SHA(p.read_bytes()) for p in sorted(cache.glob("*.zip"))}),flush=True)
+          if __name__=='__main__':main()
+          INLINE_PROGRAM
+          python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
+      - name: Evaluate all ten physical frames and check the individual polyhedra
+        run: |
+          set -eu
+          python - <<'RESTORE'
+          import hashlib,io,pathlib,zipfile,os,urllib.request
+          exec("def get_file("+pathlib.Path('coupled.py').read_text().split('def get_file(')[1].split('def loadbody(')[0])
+          SHA=lambda b:hashlib.sha256(b).hexdigest()
+          cache=pathlib.Path('.')
+          with get_file(16568862332,"3196f1509e93cd0119778b8ad5117160b32011bba423c0776a8e9b756059d546") as z:
+              for name in ['mesh.py','check_ply.cpp']:
+                  loc,=[x for x in z.namelist() if x.split('/')[-1]==name]
+                  pathlib.Path(name).write_bytes(z.read(loc))
+          RESTORE
+          test "$(git hash-object mesh.py)" = 87fe77557164989a363bba4d7a6d9357823918f4
+          test "$(git hash-object check_ply.cpp)" = b3cd10cf0fa914f49104f860835e52d3abc029f5
+          mkdir empty-sources
+          test -s /etc/apt/sources.list.d/ubuntu.sources
+          apt_args=(-o Acquire::Retries=3 -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources -o "Dir::Etc::sourceparts=$PWD/empty-sources")
+          sudo apt-get "${apt_args[@]}" update -qq
+          sudo apt-get "${apt_args[@]}" install -y -qq libcgal-dev
+          g++ -std=c++17 -O1 -g0 -frounding-math check_ply.cpp -o check_ply -lgmp -lmpfr
+          python -u coupled.py
+          sha256sum coupled.py mesh.py check_ply.cpp inputs/*.zip > SHA256SUMS
+          cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-B-original-five-spheres
+          path: B-original.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-B-common-five-spheres
+          path: B-common.zip
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 90
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offline-rebuild-B-spheres
+          path: |
+            coupled.py
+            mesh.py
+            check_ply.cpp
+            inputs/*.zip
+            SHA256SUMS
+          compression-level: 0
+          retention-days: 90
