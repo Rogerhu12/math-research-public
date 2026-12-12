@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2346（A power saving for the proper tame overlap of the original numerator gcd and a logarithmic gap before its saturated exterior primes）**。两型各有 $\gg P/\log^2P$ 个实际素数使整条主权分子公因子的真部分重合项对数 $\ll P^{1-\delta+o(1)}$。其余外部饱和素数均大于 $cP\log P$，且前 $c_1\log P$ 个主权均在该特征之前。[完整证明](results/R2346-a-power-saving-for-the-proper-tame-overlap-of-the-original-numerator-gcd-and-a-logarithmic-gap-before-its-saturated-exterior-primes.md)。
+
 - **R2345（The least genus of an everywhere locally soluble curve in a product of two usual torsors）**。两条奇阶处处局部可解挠子的乘积中，光滑几何整嵌入曲线的最小亏格在生成群循环时为一，否则恰为一加群阶。要求曲线处处局部可解、两投影非常数不改变答案。通常余秩为偶数时只须在某层对每一对将 $n^2+1$ 降到 $n^2$，并给出达到临界亏格的精确比例。[完整证明](results/R2345-the-least-genus-of-an-everywhere-locally-soluble-curve-in-a-product-of-two-usual-torsors.md)。
 
 - **R2344（Unbounded global period removes every finite Selmer error from the one-place torsor density）**。固定局部周期而放宽全局周期至 $p^{e+c}$，精确障碍改为 $p^c\Sha[p^{e+c}]$，不限时只剩可除部。局部群有唯一长方向或指定本原方向时相对密度恰 $p^{-es}$，$s$ 为通常余秩，单方向首层阈值 $p^{-2}$。[完整证明](results/R2344-unbounded-global-period-removes-every-finite-selmer-error-from-the-one-place-torsor-density.md)。
