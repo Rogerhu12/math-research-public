@@ -93,3 +93,5 @@
 - [R2303](results/R2303-a-common-physical-height-strip-on-eight-complete-sampled-spheres.md) 八个完整离散球面上可取同一高度带 .073<z<.323，实测 K<−.05 且两渐近方向单位竖分量绝对值均大于 .05。
 
 - [R2290](results/R2290-the-two-connection-difference-and-uniform-linear-density-on-a-material-pair.md) 两个可动截面可用同一切向协向量消去导数，在秩三处逐点求解。各胞一处秩三、无共同平点时，线性度量差在全闭面上一致稠密。
+
+- [R2307](results/R2307-curved-waist-translations-on-a-complete-positive-width-annulus.md) 两峰时刻斜边整环 |x−.9−.001cos(2q)|≤.49 上，沿两个单位渐近方向的横穿乘积都严格大于 .01857。
