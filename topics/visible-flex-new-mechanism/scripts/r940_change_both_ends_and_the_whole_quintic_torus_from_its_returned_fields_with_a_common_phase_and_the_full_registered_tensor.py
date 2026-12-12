@@ -106,7 +106,7 @@ def main():
     origin,b,fd,initial_wave=extra_rows(K,tk,den,work,ties,origin,b,A,sh,carried,r)
     # Physical directions use a permanent integer unit, independently of the incoming world's denominator.
     core.DEN=DIRECTION_GRID
-    proposals=core.coupled_dual(K,tk,work,ties,origin,b,mask,(25,27),.0012,True)
+    proposals=core.coupled_dual(K,tk,work,ties,origin,b,mask,(25,27),.0012,True,affine_weight=2.,world_den=den)
     core.DEN=den
     del work,ties,origin,b
     D=dict(source=RUN,source_zip=HASH,world_choice=CHOICE,reference=record['reference'],

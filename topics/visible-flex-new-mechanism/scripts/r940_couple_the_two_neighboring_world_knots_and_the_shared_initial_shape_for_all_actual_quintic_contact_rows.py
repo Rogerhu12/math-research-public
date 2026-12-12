@@ -153,11 +153,31 @@ def covariance(R,S,fine):
     return (coarse@coarse.T+fine*(R@R.T)).tocsr()
 
 
-def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks):
+def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks,affine_weight=0.,world_den=None):
     # Riesz covariance S S^T + fine I has all physical Cartesian coefficient directions.
     spatial=parent.geom.Basis(parent.points(SH),*coarse,0).b[0].tocsr()
     S=kron(eye(3,format='csr'),spatial,format='csr')
     mask=np.tile(endpoint_mask.ravel(),3)
+    def ambient(j):
+        if not affine_weight:return None
+        # A symmetric linear world field is exactly representable on every complete
+        # coefficient net. Centering removes translations and the six columns omit rigid rotations.
+        if world_den is None or world_den<=0:raise ValueError('missing physical coefficient unit')
+        x=K[j].reshape(-1,3).astype(float)/world_den;x-=x.mean(axis=0)
+        modes=[]
+        for a,c in ((0,0),(1,1),(2,2),(0,1),(0,2),(1,2)):
+            v=np.zeros_like(x);v[:,a]=x[:,c]
+            if a!=c:v[:,c]=x[:,a]
+            rms=np.sqrt(np.mean(np.sum(v*v,axis=1)))
+            if rms<=1e-14:raise ArithmeticError('degenerate full spatial affine mode')
+            modes.append((affine_weight/rms)*v.T.ravel())
+        return np.stack(modes,axis=1)
+    def local_cov(j,R):
+        gram=covariance(R,S,fine)
+        A=ambient(j)
+        if A is not None:
+            v=R@A;gram+=csr_matrix(v@v.T)
+        return gram
     def block(j,all_endpoints=False):
         refs=ties[j];ix=np.concatenate([work[i][0] for i,w in refs])
         Ri=vstack([work[i][1]*w for i,w in refs],format='csr')
@@ -170,20 +190,25 @@ def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks):
     if not free_marks:initial=initial.multiply(mask).tocsr()
     initial.eliminate_zeros();co0=(initial@S).tocsr();cold=co0.T.tocsr();iT=initial.T.tocsr()
     for j in range(1,len(tk)):
-        ix,R=block(j);g=covariance(R,S,fine).tocoo();rr.append(ix[g.row]);cc.append(ix[g.col]);vv.append(g.data)
+        ix,R=block(j);g=local_cov(j,R).tocoo();rr.append(ix[g.row]);cc.append(ix[g.col]);vv.append(g.data)
     H=coo_matrix((np.concatenate(vv),(np.concatenate(rr),np.concatenate(cc))),shape=(nr,nr)).tocsr()
     del rr,cc,vv
     h0=np.asarray(co0.multiply(co0).sum(1)+fine*initial.multiply(initial).sum(1)).ravel()
-    def project(v):
-        return S@(S.T@v)+fine*v
+    A0=ambient(0);J0=initial@A0 if A0 is not None else None
+    if J0 is not None:h0+=(J0*J0).sum(axis=1)
+    def project(v,j):
+        u=S@(S.T@v)+fine*v
+        A=ambient(j)
+        if A is not None:u+=A@(A.T@v)
+        return u
     # Check by an explicit recomposition and a separate direct dot product before solving either branch.
     test=np.sin(np.arange(nr)*.71)/np.sqrt(nr);body=H@test;direct=np.zeros(nr)
     for j in range(1,len(tk)):
-        ix,R=block(j);direct[ix]+=R@project(R.T@test[ix])
+        ix,R=block(j);direct[ix]+=R@project(R.T@test[ix],j)
     err=np.max(abs(direct-body))/max(1.,np.max(abs(body)))
     if err>3e-10:raise ArithmeticError(('full band Riesz adjoint',err))
     ie,old_end=block(len(tk)-1);_,new_end=block(len(tk)-1,True)
-    end_delta=covariance(new_end,S,fine)-covariance(old_end,S,fine) if free_marks else None
+    end_delta=local_cov(len(tk)-1,new_end)-local_cov(len(tk)-1,old_end) if free_marks else None
     data=[]
     for release in (False,True):
         entire=bool(release and free_marks)
@@ -194,7 +219,9 @@ def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks):
         scale[diag<1.e-20]=0.
         def action(z):
             u=scale*z;v=H@u
-            if release:v+=co0@(cold@u)+fine*(initial@(iT@u))
+            if release:
+                v+=co0@(cold@u)+fine*(initial@(iT@u))
+                if J0 is not None:v+=J0@(J0.T@u)
             if entire:v[ie]+=end_delta@u[ie]
             return scale*v
         def objective(z):
@@ -206,9 +233,11 @@ def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks):
         field=np.zeros(K.shape,dtype=np.int32)
         maxsize=0.;tmp=np.lib.format.open_memmap('all_knot_local_field.npy',mode='w+',dtype='<f8',shape=K.shape)
         for j in range(len(tk)):
-            if not j:v=-(S@(cold@lag)+fine*(iT@lag)) if release else np.zeros(N)
+            if not j:
+                v=-(S@(cold@lag)+fine*(iT@lag)) if release else np.zeros(N)
+                if release and A0 is not None:v-=A0@(J0.T@lag)
             else:
-                ix,R=block(j,entire);v=-project(R.T@lag[ix])
+                ix,R=block(j,entire);v=-project(R.T@lag[ix],j)
             if j in (0,len(tk)-1) and not entire:v*=mask
             tmp[j]=world(v);maxsize=max(maxsize,float(np.max(np.linalg.norm(tmp[j],axis=2))))
         gain=min(1.,.009/max(maxsize,1e-23))
@@ -220,7 +249,7 @@ def coupled_dual(K,tk,work,ties,origin,b,endpoint_mask,coarse,fine,free_marks):
         data.append((field,dict(released=release,all_endpoint_coordinates=entire,rows=nr,physical_dimension=N*len(tk),coarse=list(coarse),fine=fine,
                          active=int(np.count_nonzero(opt.x>1e-12)),iterations=int(opt.nit),optimizer_status=int(opt.status),
                          projected_gradient=float(np.max(abs(projected))),largest_unscaled=maxsize,gain=gain,
-                         band_adjoint_discrepancy=float(err))))
+                         band_adjoint_discrepancy=float(err),symmetric_world_affine_weight=float(affine_weight))))
     return data
 
 
