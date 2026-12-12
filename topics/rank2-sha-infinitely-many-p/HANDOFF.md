@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d59cacc22c8b4c182b01f406403cf2edc9823efa
+最近读过的提交：690f8557501d09390eb8b7dbe0bffd6b6de8e7e0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2468：One arbitrarily sparsely ramified multiquadratic field realizes all finite original reduction patterns with seven-prime generators
-
-一个固定全实多二次域可用单个二次生成域实现任意奇 $M$ 和充分大各 $\ell$ 的任意有限原曲线、逆曲线局部元组。每个生成域至多七处分歧，彼此支撑不交，总支撑计数可任意稀疏，生成域扭秩及二次 Selmer 维数一致有界。[完整证明](results/R2468-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md)。
-
 ### R2469：An integral global cofactor by moving regular primes with no two-variable mu hypothesis
 
 两型均不用二变量 $\mu$ 假设。在任意有限异常分裂角群逐个取模范数元后，可在任意深正则射线上提升的全局类都是有符号最大子式向量的整倍数。极限矩阵的余子式无高度一公因子。水平特化后仅可能旧 Frobenius 因子，在相应位置改严格并用 R2465 排除。[完整证明](results/R2469-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md)。
+
+### R2470：A power-sized improvement past the middle derivative of the actual prime-order Heegner traces
+
+计数实际环类迹的 Gauss 分点。高度平均与整格精确维数给 $\binom pw/2\le p^{\max(0,(p-1)/2-b-1)}$。真 shifted 两族缺陷 $b\le (p-1)/2-cp^{1/67}/\log p$，幂次多个中位以下导数非零。[完整证明](results/R2470-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md)。

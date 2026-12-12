@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2470（A power-sized improvement past the middle derivative of the actual prime-order Heegner traces）**。计数实际环类迹的 Gauss 分点。高度平均与整格精确维数给 $\binom pw/2\le p^{\max(0,(p-1)/2-b-1)}$。真 shifted 两族缺陷 $b\le (p-1)/2-cp^{1/67}/\log p$，幂次多个中位以下导数非零。[完整证明](results/R2470-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md)。
+
 - **R2469（An integral global cofactor by moving regular primes with no two-variable mu hypothesis）**。两型均不用二变量 $\mu$ 假设。在任意有限异常分裂角群逐个取模范数元后，可在任意深正则射线上提升的全局类都是有符号最大子式向量的整倍数。极限矩阵的余子式无高度一公因子。水平特化后仅可能旧 Frobenius 因子，在相应位置改严格并用 R2465 排除。[完整证明](results/R2469-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md)。
 
 - **R2468（One arbitrarily sparsely ramified multiquadratic field realizes all finite original reduction patterns with seven-prime generators）**。一个固定全实多二次域可用单个二次生成域实现任意奇 $M$ 和充分大各 $\ell$ 的任意有限原曲线、逆曲线局部元组。每个生成域至多七处分歧，彼此支撑不交，总支撑计数可任意稀疏，生成域扭秩及二次 Selmer 维数一致有界。[完整证明](results/R2468-one-arbitrarily-sparsely-ramified-multiquadratic-field-realizes-all-finite-original-reduction-patterns-with-seven-prime-generators.md)。
