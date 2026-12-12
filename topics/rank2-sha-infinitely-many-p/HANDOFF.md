@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2773：One minimal-degree point of logarithmic height in the largest factor for many simultaneous split CM lifts
-
-任意多分裂素幂 $d_i=p_i^{a_i}$ 的单侧 CM 通常 lift，若各挠子阶恰 $d_i$，则同一非挠零迹点在恰 $\prod d_i$ 次域实现全部类，每对共轭差非挠。高度至多 $\frac12\log(\sum d_i^{1/2+1/(p_i-1)})+O_E(1)$，平方自由时和内可用 $\sum\sqrt{p_i}$。[完整证明](results/R2773-one-minimal-degree-point-of-logarithmic-height-in-the-largest-factor-for-many-simultaneous-split-cm-lifts.md)。
-
 ### R2774：A short rational basis of CM covering sections and small symmetric splitting fields with prescribed Frobenius
 
 固定度良约化基变换以迹降回原有理域保留最小点高度首项。普通 CM 素幂的循环核 theta 截面给完整短有理基，指定局部约化仍有 $O(n\log(2nh))$ 高度。三处约化即得原有理域恰度 $n$ 且正规群为 $S_n$ 的小点域。[完整证明](results/R2774-a-short-rational-basis-of-cm-covering-sections-and-small-symmetric-splitting-fields-with-prescribed-frobenius.md)。
+
+### R2775：Independent full-depth CM rotations, a covariance formula for the original diagonals, and a density bound for actual prime coefficients
+
+固定全部正则新谱和旧域标量根式后，各大素数的范数一 CM 四次幂仍可独立开到全深。三次轨道内两行真好素 Fourier 系数的协方差精确为 $2\det(\rho_B(g)) b_{q_i}b_{q_j}$，读回自身旧系数乘积。[完整证明](results/R2775-independent-full-depth-cm-rotations-a-covariance-formula-for-the-original-diagonals-and-a-density-bound-for-actual-prime-coefficients.md)。
