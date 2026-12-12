@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-adjacent-rotation-obstructions-in-two-actual-quadratic-class-groups**](results/R2119-adjacent-rotation-obstructions-in-two-actual-quadratic-class-groups.md) 已证明。相邻退化给出的两列三秩分别下推到 K 和 K_{εδ} 的真极点分裂类群商。仅可能另损失二挠三阶惯性素数个数及绝对常数，第二列仅损失其中 q≡1 mod3 者；p≡1 mod3 时此项全无。
+
+类群下推仍只约束连续两组三次旋转都退化的情形。非退化的三次扩张与正常分点塔未发生必然冲突。 检查固定移位的取根能否由模恒等式强制，利用短二元向量的 Poisson 极限研究其内部单零点。
+
 [**R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field**](results/R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field.md) 已证明。原始 r,z,r³,z³,… 相邻两组三次旋转都退化为单一立方类时，后一组在 L 中三以外全部不分歧。固定长度下所有这样的 z 列、r 列分别独立，二挠符号非平凡时两列直和。扣除三上局部维数后均进入真极点全分裂的无分歧类群商。
 
 类群仍是变化域的类群。需将这一限制下推到实际二次域并控制新增分歧，或排除旋转不退化时的另一支。 下推到 ε、εδ 两个符号的三次扩张，计入二挠惯性三阶素数，比较共同真极点给出的额外关系。
