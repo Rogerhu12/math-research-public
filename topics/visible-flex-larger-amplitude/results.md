@@ -55,3 +55,5 @@
 - [R2522](results/R2522-two-tangent-transport-and-the-physical-gram-on-a-fixed-prefix.md) 切向输运三次回代，x≤1.6 四时刻最细采样均低于 .003640 ppb，推进到 1.7 后期峰上升。
 
 - [R2526](results/R2526-extended-precision-gram-source-on-the-native-moving-shoulder.md) 延长尾数后 x≤1.7 四时刻的三档最坏采样 .552013→.003219→.000618 ppb，x≤1.8 仍超标。
+
+- [R2248](results/R2248-a-uniform-total-mean-curvature-bound-for-the-entire-fixed-physical-motion.md) 有理时间总变差和第一变分把全时总平均曲率改变除以初面积限制在 5.25e−5 内。
