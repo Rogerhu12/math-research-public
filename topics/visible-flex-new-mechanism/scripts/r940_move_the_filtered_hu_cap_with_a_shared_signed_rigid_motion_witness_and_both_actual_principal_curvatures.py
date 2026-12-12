@@ -10,6 +10,8 @@ from scipy.spatial.transform import Rotation
 
 import r940_average_actual_rotated_material_longitudes_of_the_returned_hu_world_with_a_fixed_positive_kernel as angular
 
+import r940_test_all_global_rigid_poses_on_the_returned_hu_cap_by_true_antipodal_mark_quadratics as whole_pose
+
 disks=angular.disks
 shared=disks.shared
 
@@ -234,7 +236,10 @@ def run(settings,parent,make,geom,saved):
     z,r=world(203,192,rt,ft)
     for co in dict.fromkeys(map(tuple,selected)):
         rows=audit(z,r,192,co)
-        payload['independent'].append(dict(coefficients=co,sections=rows));save()
+        end=build(z[1.],r,192,1.,ps,co)
+        xx,yy=shared.marks(z[0.][0],end[0]);rg=[whole_pose.evaluate(xx,yy,sign) for sign in (1,-1)]
+        payload['independent'].append(dict(coefficients=co,sections=rows,rigid_pose_windows=rg));save()
+        print('ALL RIGID POSES OF THE MEASURED HU CAP',[(a['sign'],a['grid_upper'],a['decision'],a['near_optimum']) for a in rg],flush=True)
         print('INDEPENDENT WHOLE HU SIGNED LOAD',sum(co),angular.peaks(rows),rows[0]['positive_area'],rows[-1]['signed'],flush=True)
 
 
