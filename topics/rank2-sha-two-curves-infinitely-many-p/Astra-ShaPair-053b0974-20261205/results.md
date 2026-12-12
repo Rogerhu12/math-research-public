@@ -325,3 +325,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.759.** [Bounded common sampling by a fixed matrix recurrence, with a nonzero split certificate](results/R57-759.md). 只用有界多个共同下标即可同时精确恢复整段惰性素数的原检验，系数向量满足固定的一阶矩阵递推。另一处分裂素数保证原矩阵和两个替换矩阵均有非零子式。
 
 - **R57.760.** [All denominator layers of the corrected primitive by a vanishing sum over each wild orbit](results/R57-760.md). 按第一次 p 同源分组，每组 p 个留数之和精确为零。利用该消去和不同理想，证明校正后的 CJ 每一层首分母的准确位置和首位，包括任意高的 p 幂共振。
+
+- **R57.761.** [The full inert exponent from one trace of a fixed primitive over the p neighbors](results/R57-761.md). 在所有大惰性 p，固定原函数 J 在偶周期首圈 p+1 个点上的迹的赋值恰为 1+e。给出任意深度的同余和代数对数展开，第 j 层迹赋值至少为 j。若 G1 失败，两条迹在每个充分大的惰性素数处必须精确为零。
