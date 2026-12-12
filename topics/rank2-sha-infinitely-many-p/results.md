@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2475（An inert Frobenius test for the original ordinary degree two using the local commutator）**。原 tame 层的局部闭交换子精确检测未除原角的研究处可除深度。由有限 Kummer 域构造二次扩张，惯性定向素理想上的原角模 $r^2$ 非零率为 $1-1/r$ 或零，恰分 $\lambda=2$ 与更高。其他真实角、旧 Selmer 与伴点读数可全消。[完整证明](results/R2475-an-inert-frobenius-test-for-the-original-ordinary-degree-two-using-the-local-commutator.md)。
+
 - **R2474（Primitive first Hecke derivatives and high-order usual Selmer classes over prime-to-study-degree fields）**。固定非 CM 源的 $q$ 邻居真点格在原曲线上 $p$ 饱和。每个大 $p$、$a\le cp^2/\log p$，在素于 $p$ 次数的 Cartan 固定域 $B$ 构造真首导数的通常 Selmer 子群 $(\mathbf Z/p^a)^r$，要么全进 $\Sha(B)$，要么反射负点秩至少 $r$。原基直和项独立。[完整证明](results/R2474-primitive-first-hecke-derivatives-and-high-order-usual-selmer-classes-over-prime-to-study-degree-fields.md)。
 
 - **R2473（Unit cofactors and the full unsieved integer denominator criterion at both types without the strict mu input）**。以 R2469 加一条正则角轴证乘子为单位，去掉 R2426 的二变量 $\mu$ 预印本条件。对两型所有充分大 $r$、任意好分裂 $q$，$v_rB_2(q)\ge\min(v_r(q-1),t_r)$，异常处两点精确式亦无该条件。全分母素支撑恰为成功集，均值对数指数即其势。[完整证明](results/R2473-unit-cofactors-and-the-full-unsieved-integer-denominator-criterion-at-both-types-without-the-strict-mu-input.md)。
