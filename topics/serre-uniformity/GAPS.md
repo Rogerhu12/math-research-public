@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal**](results/R2119-all-rational-torsion-on-the-original-normalizer-away-from-six-p-is-cuspidal.md) 已证明。在原 J_ns⁺(p) 上，素于 6p 的全部有理扭点恰等于有理尖点子群的相应部分，为阶 m 的循环群。以模 s 的 Cartier 不动微分、Steinberg 单子模及双陪集上的二阶差分控制生成元个数。排除 s | p+1 的奇阶超尖表示。
+
+需控制有理尖点生成元在自身 Kummer 配对中的值，以判定同源迹差族经自由商下降的损失。
+
 [**R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes**](results/R2119-full-positive-sign-detection-at-the-prescribed-auxiliary-primes.md) 已证明。实际原直线差在 r 新正号精确 rp² 级也有 Eisenstein 商，阶至少 h/gcd(h,log_a r)，h 是 gcd(e,r+1) 的素于六部分。规定原根同余级同时检测两种符号的全部惯性与旋转配对，两符号总秩至少 ∑(m_s−1)(b_s−1)。用特征 s 的权二障碍去掉正号旧形式。
 
 如何比较两符号的实际独立支撑与强制根数，分离非 CM 原点和普适的有理迹现象。
