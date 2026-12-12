@@ -15,3 +15,39 @@ All reported peaks are on a separate grid of 240 first-half times, 213 angles an
 | arrow-1.npz | 520.3196 | .98963788 | 9f21c3441e6174a1c6d46c9ae5f32be4f1de24abe23c791445a54b2edb08e0b8 |
 
 The last output has sampled initial radius 1.49333605, initial axis gap .89711524 and its worst tensor sample is at the initial time, $v=.20355221$, $\phi=.41685905$. This is a useful new source for comparing a full time polynomial, Hermite segments and physical chords at fixed controls. An all-time and all-material enclosure is needed even for the current error.
+
+## Three short physical branches with the true mark increment imposed
+
+**Numerical evidence.** Use the five-level solution at 5.38 ppm and its unchanged full reference. Use the same free-pole correction space as in the [previous quartic insertion](./R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures), now in increments from one actual existing sphere. For the vector of the signed intercept difference $m$ and regularized positive normal matrix $H$, use
+$$
+          z=H^{-1}m/(m^t H^{-1}m).
+$$
+Predict by the change of the desired difference times $z$, including the quadratic correction with its $z$ component subtracted to keep the mark. Subsequent updates and accelerations use $(I-zm^t)H^{-1}$. Reassemble at the current trial and use the spectral and focal projection search with this constraint. The final scalar difference is tested to within $10^{-10}$ in floating point. There are 15120 new position variables per trial.
+
+See [the constrained branch continuation](https://github.com/Rogerhu12/math-research-public/blob/f829f9e41791980138f86fd96d41631a5e446ab4/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/f829f9e41791980138f86fd96d41631a5e446ab4/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48968201123, archive 16614369731 SHA-256 22e97e58588da94c1fe177604d8ddc172340b80f694c1d3c110faae7540380c3. Identifiers 0, 2, 1 correspond to the initial, middle and quarter positions. Their starting marks are .89645114590345, zero and .53392294713738. Each row gives the independent selection grid's peak and focal value for a physical shape at that mark, with output walk-$i$-$j$.npz. The whole correction relative to the anchor is stored in each file.
+
+| $i$ | $j$ | signed increment | ppm | focus | SHA-256 |
+|--:|--:|--:|--:|--:|:--|
+| 0 | 0 | -0.00075 | 9.3839 | 0.995404 | 2583db8e463797aca49dbe7f800a44c69fc38e180252ff2c63500e4956535368 |
+| 0 | 1 | -0.0025 | 39.4841 | 1.008985 | 908372a3e8f8b04c61d7884a784cf636970bff7d21213aa778e9dc3cdd499929 |
+| 0 | 2 | -0.006 | 82.9210 | 0.999256 | 5f7416596d9838e195c569638895f8df03459c3c77945f963f9f308b804a90b9 |
+| 0 | 3 | -0.012 | 198.2815 | 1.004342 | 8f6fae37ca76122145a0365ea53b807a795c576b1754830cd830fc7067b0248d |
+| 0 | 4 | -0.022 | 1234.2374 | 1.077731 | ca80f7d64667eaee35d591f8b42ca6b5a11fb4a1a64f0cc023614b5089ca9a99 |
+| 2 | 0 | 0.00075 | 5.5313 | 0.993474 | 9f2d4c36134f4987a6f921202251f3718c1fcb30b3f723448a31fd2970a17314 |
+| 2 | 1 | 0.0025 | 22.0274 | 0.993457 | a9375c7c37690a77a4d1bbbbf99059fd72a7458ecbc9e6e0a4a8939567f00987 |
+| 2 | 2 | 0.006 | 39.2612 | 0.996625 | 5ec91acab5b2e29d631925524df95678ad016fa5f0a775b5735893eee488e605 |
+| 2 | 3 | 0.012 | 61.4600 | 0.995103 | ed4434131d9377bf78a9de5b8a2b1bd2bb343f5f93962e73884e4673581c7fbc |
+| 2 | 4 | 0.022 | 105.2557 | 0.999289 | 175911129623bd243132ffab4514f8bb577aaefd733c7601a0d15c5e13f9f302 |
+| 2 | 5 | 0.037 | 147.0579 | 1.007300 | 3a7edd86278f3521b4ce573c46e1c56f223f348d4caf510e7112d288b9ff1564 |
+| 2 | 6 | 0.061 | 204.0567 | 1.026613 | e8238890aa1386fce6a6ca1c05d5f4100dcbd371e24db89cc4107df7aa72562c |
+| 2 | 7 | 0.094 | 316.1571 | 1.021023 | b4551156845d5abdce2d188d38543dd6ce2dc8be35e3ab8f4f12d5e953e4e896 |
+| 1 | 0 | -0.00075 | 4.3571 | 0.994527 | 4c09e6dc119f6cc19bee4f0b2758988c8d05c02c4f8f187f33bcf93617471c98 |
+| 1 | 1 | -0.0025 | 7.2794 | 0.994978 | 2adc751daa0f1c483104be78f56e6d91e8a7650d80d709519809279dea929db4 |
+| 1 | 2 | -0.006 | 16.0467 | 0.994957 | 2917b5177b4d2d2ed1ee8636effefbd479fada1098893568a0e00837012d9e56 |
+| 1 | 3 | -0.012 | 30.5268 | 0.994810 | cedc2394a0eeb16d3041964ba581e247abf4aa6e5a3653b2948241838e561ab8 |
+| 1 | 4 | -0.022 | 55.4727 | 0.996974 | b45c995cfa73eeb1d42365131e41ec9b63ee87f767c0014afdc2ac1599d7fc2f |
+| 1 | 5 | -0.037 | 106.8326 | 0.999428 | 121345041a52064ae52d51ae369e97a0608139f4371043ebf6673cb962369caa |
+| 1 | 6 | -0.061 | 232.8743 | 1.024024 | 3a41ff7aa2dbfb017d07734508aa8630ce5ea7b13a03a3c0553d456520309914 |
+| 1 | 7 | -0.094 | 252.5502 | 1.042541 | e1b8478dfb0f8eb6517f636333a8b78e8dfaf006f697ab20db260d0ada35322f |
+
+The first quarter-branch step reaches a distinct true mark while its sampled error falls from 4.647 to 4.358 ppm. The middle branch gets to +.012 at about 61.5 ppm without a sampled focal excess. The initial branch already fails the focal test at the second station and has a height sign failure near the pole by the fifth. Neither the spacing between consecutive stations nor the entire surface is certified in this calculation. Larger changes need more than the first tangent predictor, particularly for the initial branch.
