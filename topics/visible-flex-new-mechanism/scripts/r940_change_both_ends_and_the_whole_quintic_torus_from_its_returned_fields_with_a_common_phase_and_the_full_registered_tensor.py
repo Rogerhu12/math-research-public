@@ -7,6 +7,7 @@ import numpy as np
 from scipy.sparse import csr_matrix,vstack
 import attained_two_direction_solver as core
 import joint_harmonic_area_rows as wave
+from stable_quintic_world_linearisations import LinearizedChords,stable_prices
 from specified_returned_world_for_its_next_joint_physical_change import RUN,HASH,MEMBER,CHOICE,DATASET,DIRECTION_GRID
 
 OUT='full_registered_tangent_and_harmonic_area_field_on_the_attained_quintic_torus.json'
@@ -132,6 +133,7 @@ def main():
     D.update(keys=keys,preselection=tables);save()
     Bm=basis(union(B.x,point((61,63),.539),point((59,65),.713),point((53,59),.223)),*core.SH,1)
     Bg=basis(union(q,point((61,67),.593),point((59,65),.813),point((53,59),.313)),*core.SH,2)
+    stable=LinearizedChords(Bg.x)
     mt=np.unique(np.r_[tk,(tk[:-1]+tk[1:])/2,(np.arange(103)+.397)/103,(np.arange(97)+.853)/97])
     gt=np.unique(np.r_[tk,(tk[:-1]+tk[1:])/2,(np.arange(109)+.317)/109,(np.arange(101)+.795)/101])
     D['grid']=[len(mt),len(Bm.x),len(gt),len(Bg.x)]
@@ -153,7 +155,7 @@ def main():
         if not end['valid']:
             D['evaluated'].append(j);save();continue
         try:
-            price=core.repair.actual_prices(Y,tk,base,Bm,Bg,mt,gt,end)
+            price=stable_prices(Y,tk,base,Bm,Bg,mt,gt,end,stable,nd)
             extra,fail=core.price_carried_points(Y,tk,carried,end,nd)
         except (ValueError,np.linalg.LinAlgError,FloatingPointError) as err:
             if not j:raise

@@ -10,6 +10,7 @@ from scipy.optimize import minimize
 from scipy.sparse import csr_matrix,coo_matrix,eye,kron,vstack
 from direct_accepted_dyadic_world_and_protected_controls import repair,parent,raw_stresses,previous,load_world,inherited_ends
 from actual_released_quintic_before_coupling_all_knots import ID,ZIP
+from stable_quintic_world_linearisations import LinearizedChords,full_cuts
 import actual_rational_signed_end_witnesses as macros
 import exact_attained_initial_metric_feet as exact_strain
 
@@ -106,11 +107,14 @@ def store_rows(K,tk,B,C,A,qshape,r,eps,carried,guards):
         index=len(work);work.append((ix,rows));origin.append(m);rhs.append(b)
         if w<1:ties[j].append((index,1.-w))
         if w>0:ties[j+1].append((index,w))
+    stable=LinearizedChords(C.x)
     for slot in range(2*len(tk)-1):
         j=min(slot//2,len(tk)-2);w=(slot-2*j)/2.;t=(1-w)*tk[j]+w*tk[j+1]
         j,w=repair.at(t,tk)
         Y=repair.packet(K,t,tk,C,cache);X=repair.packet(K,t,tk,B,cache)
-        M,b,kinds=repair.cuts(Y,C,X,B,wh,r,eps)
+        coeff=((1-w)*K[j]+w*K[j+1])/DEN
+        M,b,kinds=full_cuts(Y,C,X,B,wh,r,eps,stable,coeff)
+        if slot==len(tk)-1:print("stable signed chord field derivative",stable.audit(Y,C,coeff,r),flush=True)
         metric=np.flatnonzero(np.array(kinds)=='spectrum')
         if len(metric)!=20 or np.any(np.diff(metric)!=1):raise ValueError('unexpected spectral rows')
         first=int(metric[0]);last=int(metric[-1])+1
@@ -268,7 +272,7 @@ def gain_windows(K,tk,field,metric,geometry,ep,guards):
         label_sets.append((w,guard['sign'],*trajectories))
     ends=parent.geom.Basis(np.array(ep['terminal_pair']),*SH,0)
     terminal=ends.jets(K[-1].astype(float)/DEN)[:,0];de=ends.jets(field[-1].astype(float)/DEN)[:,0]
-    M=[];F=[];P=[];cache={};field_cache={}
+    M=[];F=[];P=[];cache={};field_cache={};stable=LinearizedChords(geometry)
     from scipy.spatial import cKDTree
     for t in np.unique(np.r_[tk[::3],tk[-1],((tk[1:]+tk[:-1])/2)[::3]]):
         X=repair.packet(K,t,tk,B,cache)[:,1:3]
@@ -281,14 +285,13 @@ def gain_windows(K,tk,field,metric,geometry,ep,guards):
         _,_,normal,k,dirs=repair.focal_state(Z)
         ix=np.r_[repair.top(-k[:,0],6),repair.top(k[:,1],6)]
         F.append(np.stack((Z[ix],dZ[ix])))
-        position=Z[:,0];tree=cKDTree(position);ids=np.arange(len(position))
-        for s in (-1.,1.):
-            y=tree.query(position+s*R*normal,k=2)[1];ii=np.where(y[:,0]==ids,y[:,1],y[:,0])
-            d=position[ii]-position
-            val=2*R*s*(normal*d).sum(1)/np.maximum((d*d).sum(1),1.e-20)
-            ix=repair.top(val,6);P.append((s,Z[ix,1:3],dZ[ix,1:3],d[ix],dZ[ii[ix],0]-dZ[ix,0]))
+        knot,frac=repair.at(t,tk)
+        c=((1-frac)*K[knot]+frac*K[knot+1])/DEN
+        dc=((1-frac)*field[knot]+frac*field[knot+1])/DEN
+        for sign in (-1.,1.):
+            P.append(stable.fixed_line(Z,dZ,c,dc,sign,R,6))
     X,dX,T,dT=np.concatenate(M,axis=1);Z,dZ=np.concatenate(F,axis=1)
-    foot_signs=np.concatenate([np.full(len(v[1]),v[0]) for v in P]);pt,pv,d,dv=[np.concatenate([v[j] for v in P]) for j in range(1,5)]
+    foot_signs=np.concatenate([np.full(len(v[1]),v[0]) for v in P]);pt,pv,d,dv,sec,dsec=[np.concatenate([v[j] for v in P]) for j in range(1,7)]
     wh0=np.linalg.inv(np.linalg.cholesky(T@T.swapaxes(1,2)))
     table=[]
     for num in range(0,321):
@@ -305,8 +308,8 @@ def gain_windows(K,tk,field,metric,geometry,ep,guards):
         n=np.cross((pt+h*pv)[:,0],(pt+h*pv)[:,1]);length=np.linalg.norm(n,axis=1)
         if np.min(length)<=1e-14:
             table.append([num,2.,2.,1e4,None,-1.]);continue
-        n/=length[:,None];ch=d+h*dv
-        foot=2*radius*foot_signs*(n*ch).sum(1)/np.maximum((ch*ch).sum(1),1.e-22)
+        n/=length[:,None];ch=d+h*dv;den_chord=sec+h*dsec
+        foot=2*radius*foot_signs*(n*ch).sum(1)/np.maximum((den_chord*den_chord).sum(1),1.e-290)
         geo=max(radius*abs(e).max(),foot.max())
         mark_ratios=[np.sqrt(max(0.,w@macros.poses(x+h*dx,y+h*dy,w,sign)[2]))/(10*radius) for w,sign,x,y,dx,dy in label_sets]
         ratio=min(mark_ratios,default=float('inf'))
