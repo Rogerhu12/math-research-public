@@ -39,3 +39,5 @@
 - [R2931](results/R2931-all-world-heights-on-two-fixed-initial-metrics.md) A 十钟和 B 两末钟，保持正 reach 并趋于等距时，任意转动后都不能保留一个世界高度。
 
 - [R2982](results/R2982-necessary-change-of-the-normal-field.md) R2151 四钟在原位置 .000137 邻域内要达 .01 ppb，法向值或一阶导数须真正改变，任意切平面内转角也不能避开。
+
+- [R2986](results/R2986-two-more-continuous-b-slabs.md) 固定 B 的 Y_R、Y_16 及其同伦已证 reach >.3307，余 (133/256,.622) 及 (2/3,.703125)。
