@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2277（Every positive layer at exact bicyclic depth with the full restriction kernel and both point norms）**。所有充分大双分裂 $p$ 及每个 $m$，同一个 $C_{p^m}^2$ 全谱域的一条饱和 Heegner 轨道表示整个正号有限层。完整 Weil–Châtelet 限制核恰为原 $\Sha[p^m]$，两符号点范数依次为 $p^m M^+,p^{2m}M^-$。所给 Smith 基逐一在自身阶数的不同混合循环商实现，各层同时成立。[完整证明](results/R2277-every-positive-layer-at-exact-bicyclic-depth-with-the-full-restriction-kernel-and-both-point-norms.md)。
+
 - **R2276（A sharp multiplier-degree transition along prime-power scales of the actual theta ratios）**。固定 $m$、外部普通或惯性 $\ell$、$v_\ell A=1$、$N=N_0\ell^k$。任 $s\le m-2$ 的原正权整数向量高度 $h\le Bk$ 可行的 $k$ 每个二倍区间仅 $O_B(1)$，倒数和收敛。即使任意稀疏也有 $h\ge(t_{m-s}-d)k\log\ell-O(1)$。在次数 $m-1$ 可在整条等差数列实现同一固定正本原向量。[完整证明](results/R2276-a-sharp-multiplier-degree-transition-along-prime-power-scales-of-the-actual-theta-ratios.md)。
 
 - **R2275（Simultaneous free lines and all positive marks in one full bicyclic field without the finite length loss）**。若 $\delta+2\le p+1$，同一全谱双循环域的不同轴可逐一实现任给的整紧基。充分深时，整个正号有限层由同一饱和 Heegner 轨道表示，域次精确为 $p^{2b}$。任意维数改用非分歧系数上的形式方向，也可删除原约化半长 $w$ 的深度损失。[完整证明](results/R2275-simultaneous-free-lines-and-all-positive-marks-in-one-full-bicyclic-field-without-the-finite-length-loss.md)。
