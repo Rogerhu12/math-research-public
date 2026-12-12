@@ -51,8 +51,8 @@ def angle_moments(degree, level, address):
 def build_weights(W, degree, lower, upper, polar):
     # Radial Bernstein coordinates run from 0 to 1; the angular Taylor coordinate runs from -1 to 1.
     weights=[[[[ZERO for _ in range(degree+1)] for _ in range(2)] for _ in row] for row in W]
-    tolerance=A(".034")
     leaves=0
+    spread_integral=ZERO
 
     def bounds(rows, angle):
         answer=[]
@@ -65,7 +65,7 @@ def build_weights(W, degree, lower, upper, polar):
         return answer
 
     def visit(rows,rad_level,rad_address,ang_level,ang_address):
-        nonlocal leaves
+        nonlocal leaves,spread_integral
         left=-ONE+A(2*ang_address)/(2**ang_level)
         right=-ONE+A(2*(ang_address+1))/(2**ang_level)
         center=(left+right)/2
@@ -74,15 +74,26 @@ def build_weights(W, degree, lower, upper, polar):
         if not positive(W0):
             raise ArithmeticError("nonpositive nominal material weight")
 
-        def admitted(box):
-            lo=[b-(1-tolerance)*v for b,v in zip(box,W0)]
-            hi=[(1+tolerance)*v-b for b,v in zip(box,W0)]
-            return positive(lo) and positive(hi)
+        a,b,c=W0
+        det0=a*c-b*b
+        det_root=det0.sqrt()
 
-        if not admitted(bounds(rows,left.union(right))):
-            if rad_level+ang_level>24:
-                raise ArithmeticError("material weight cover failed to contract")
-            if not admitted(bounds(rows,center)):
+        def spectral_spread(box):
+            # B0 = sqrt(det W0) inv(W0). In a Cholesky frame of B0 the
+            # spread of W is hypot(U, 2V), including on a wide interval.
+            dA,dB,dC=[entry-base for entry,base in zip(box,W0)]
+            U=(c*dA-2*b*dB+(b*b-det0)*dC/c)/det_root
+            V=dB-b*dC/c
+            Umax=abs(U).upper()
+            Vmax=abs(V).upper()
+            return (Umax**2+4*Vmax**2).sqrt().upper()
+
+        spread=spectral_spread(bounds(rows,left.union(right)))
+        if not spread<A(".069")*det_root and rad_level+ang_level<11:
+            mid_spread=spectral_spread(bounds(rows,center))
+            split_radial=(rad_level<2 or
+                          (ang_level>=3 and mid_spread>spread*A(".45")))
+            if split_radial:
                 halves=[bisect_bernstein(row) for row in rows]
                 for side in range(2):
                     visit([pair[side] for pair in halves],rad_level+1,2*rad_address+side,ang_level,ang_address)
@@ -91,9 +102,10 @@ def build_weights(W, degree, lower, upper, polar):
                     visit(rows,rad_level,rad_address,ang_level+1,2*ang_address+side)
             return
         leaves+=1
-        a,b,c=W0
-        det_root=(a*c-b*b).sqrt()
-        # Freeze the three coefficients of tr(B0 H), including its factor two at H12.
+        first=A(rad_address)/(2**rad_level)
+        last=A(rad_address+1)/(2**rad_level)
+        density=lower+(upper-lower)*(first+last)/2 if polar else ONE
+        spread_integral+=spread*(last-first)*(right-left)*density
         B=[c/det_root,-2*b/det_root,a/det_root]
         angular=angle_moments(degree,ang_level,ang_address)
         left_half=ang_address<2**(ang_level-1)
@@ -119,7 +131,7 @@ def build_weights(W, degree, lower, upper, polar):
 
     visit(W,0,0,1,0)
     visit(W,0,0,1,1)
-    return [[[Poly(pos[::-1]),Poly(neg[::-1])] for pos,neg in row] for row in weights],leaves
+    return [[[Poly(pos[::-1]),Poly(neg[::-1])] for pos,neg in row] for row in weights],leaves,spread_integral
 
 
 def apply_weights(weights,H,degree):
@@ -146,6 +158,7 @@ def physical_patch(jt,section,destination):
     refw=[fraction*(ONE/2 if i in (0,18) else ONE)/18+(1-fraction if i==9 else ZERO) for i in range(19)]
     sums=[[ZERO]*7 for _ in range(start,end)]
     stats=Counter()
+    spread_total=ZERO
     degree=2*cfg['order']+2
     for j in range(section,cfg['quadrant'],4):
         # Same physical raw positions, angle polynomials, radial basis, and not-a-knot displacement as the JT54 proof.
@@ -157,7 +170,8 @@ def physical_patch(jt,section,destination):
             G=[jt.make_field(M,k,cfg,last)[1] for M in raw]
             block=[[sum(w*g[l][r] for w,g in zip(refw,G)) for r in range(len(G[0][l]))] for l in range(3)]
             W.append(block)
-            kernel,count=build_weights(block,degree,1-mesh[k],1-mesh[k+1],last)
+            kernel,count,spread=build_weights(block,degree,1-mesh[k],1-mesh[k+1],last)
+            spread_total+=(mesh[k+1]-mesh[k])*spread
             kernels.append(kernel)
             stats['weight_subrectangles']+=count
         angular,corrections=jt.layers[0]
@@ -194,6 +208,7 @@ def physical_patch(jt,section,destination):
             print("VERIFIED MATERIAL ENERGY PANEL",section,j,start,end,dict(stats),flush=True)
     dest=destination/f'energy-section-{section}.json'
     dest.write_text(json.dumps(dict(first=start,last=end,angles=stats['angles'],cover=stats['weight_subrectangles'],
+                                    spread_upper=str(spread_total.upper()),
                                     moment=[[str(x) for x in row] for row in sums]),indent=2))
     jt.jobs_out.put((section,stats,[]))
 
@@ -231,6 +246,8 @@ def run(options,root,out):
             physical=4*scale**2*jt.cfg['L']*jt.cfg['C']*jt.cfg['h']
             sections=[json.loads((destination/f'energy-section-{i}.json').read_text()) for i in range(4)]
             assert sum(s['angles'] for s in sections)==cfg['quadrant']
+            spread_bound=(physical*sum(A(s['spread_upper']) for s in sections)).upper()
+            (destination/'scaled-spread-upper.txt').write_text(str(spread_bound))
             result=[[physical*sum(A(s['moment'][j][i]) for s in sections) for i in range(7)]
                     for j in range(last-first)]
             (destination/'scaled-energy-controls.json').write_text(json.dumps([[str(v) for v in row] for row in result],indent=2))
@@ -255,18 +272,19 @@ def run(options,root,out):
     lo=temporal_bounds(rows[0],3)
     for row in rows[1:]:
         lo=lo.union(temporal_bounds(row,3))
-    # sqrt((1+.034)/(1-.034)) bounds the relative anisotropy of the conductivity.
-    eta=A(".035")
-    tol=A(".034")
-    assert (1+eta)**2*(1-tol)>1+tol
+    # Each frozen conductivity can differ on any cell. Charge the actual
+    # entire integral of its spectral spread, once for each of the two times.
+    spread_bound=max(A((out/f'physical-spans-{first}-{last}'/'scaled-spread-upper.txt').read_text()).upper()
+                     for first,last in task['parts'])
     e=A(".000457")
     initial_area=A("[23.548822658 +/- 8.98e-10]")
     AW=initial_area.upper()/(1-e)
     gap=AW*e**2/(2*(1-e))
-    total=lo-initial+A(0,1)*(2*e*eta*AW+gap)
+    total=lo-initial+A(0,1)*(e*spread_bound+gap)
     Araw=initial_area+total
     normalized_min=(initial_area.lower()/Araw.upper()).sqrt()
-    report=dict(all_raw_area=str(Araw),raw_area_change=str(total),static_weight_error=str(2*e*eta*AW),
+    report=dict(all_raw_area=str(Araw),raw_area_change=str(total),static_weight_error=str(e*spread_bound),
+      conductivity_spread_integral_upper=str(spread_bound),
       raw_normalized_tube_lower=str((A(".298832")*normalized_min).lower()),
       physical_input='JT54 full 108-span 457 ppm spatial tensor; 54 forward spans and exact complement symmetry')
     (out/'complete-jt54-area-window.json').write_text(json.dumps(report,indent=2))
