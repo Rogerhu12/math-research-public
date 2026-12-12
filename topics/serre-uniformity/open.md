@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-fixed-power-below-three-eighths-for-every-actual-enhanced-product**](results/R2119-a-fixed-power-below-three-eighths-for-every-actual-enhanced-product.md) 已证明。存在绝对 c>0，对任意非 CM 有理曲线和同一类数大于一的实际 Cartan 域，全部增强层乘积 P≪D^{3/8−c}。整 j 或极点全双深时 P₀≪D^{3/16−c/2}。按任意小幂尺度的理想是否充足分开，用正卷积缩短素数区间，稀少支改用两个尺度逐类相减与标量二次型。
+
+这是对全部实际非主域的统一固定幂节省，仍不能排除 D 超多项式增长。类数一及孤立大素数的绝对排除仍缺。 研究能跨过 D 任大限制的实际导子和极点约束，并检查在几何特化处强迫的原点关系。
+
 [**R2119-scalar-rigidity-for-dense-graphs-of-ideal-products**](results/R2119-scalar-rigidity-for-dense-graphs-of-ideal-products.md) 已证明。任意 0<α≤β<θ、1/2<kβ<2θ 和复合惰性模 P=D^{θ+o(1)}，证明两个满指数理想族的乘法角值取迹后，不可能在稠密边上同时有大小 D^{(α+β)/2+o(1)} 的整数代表。行列格计数强迫秩二，整数二次型再由多重乘积迫使其小判别式与 −D 同平方类。
 
 要把稀少情形中同一批分裂迹平面的公共理想读数转成该标量同余，并同短理想充足情形合并。 给出超过原 3/8 界的固定绝对幂节省，再转向不受判别式上界约束的机制。

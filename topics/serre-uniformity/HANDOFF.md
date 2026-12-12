@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a3db944d0f5118db09ae82fb330ebb6c77a5f02a。
+最近读过 README 的提交：b7b79de2c7d0b428ffd9a48e06cac080ba1788f9。
 
 ## 近期已证明
+
+- [**R2119-a-fixed-power-below-three-eighths-for-every-actual-enhanced-product**](results/R2119-a-fixed-power-below-three-eighths-for-every-actual-enhanced-product.md) 已证明。存在绝对 c>0，对任意非 CM 有理曲线和同一类数大于一的实际 Cartan 域，全部增强层乘积 P≪D^{3/8−c}。整 j 或极点全双深时 P₀≪D^{3/16−c/2}。按任意小幂尺度的理想是否充足分开，用正卷积缩短素数区间，稀少支改用两个尺度逐类相减与标量二次型。
 
 - [**R2119-scalar-rigidity-for-dense-graphs-of-ideal-products**](results/R2119-scalar-rigidity-for-dense-graphs-of-ideal-products.md) 已证明。任意 0<α≤β<θ、1/2<kβ<2θ 和复合惰性模 P=D^{θ+o(1)}，证明两个满指数理想族的乘法角值取迹后，不可能在稠密边上同时有大小 D^{(α+β)/2+o(1)} 的整数代表。行列格计数强迫秩二，整数二次型再由多重乘积迫使其小判别式与 −D 同平方类。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible**](results/R2119-bounded-rank-blocks-on-the-whole-ordinary-class-group-are-impossible.md) 已证明。虚二次域中每类任选一个多项式范数理想，以主理想取生成元的乘法延拓为值。证明其类群乘法表在任何 D^{-o(1)} 密度的边集上都不能满足固定秩分解。用多重 Cauchy 方盒得到交换矩阵和同一有界扩域上的特征值，再由分式理想乘法能量排除，不需要固定阶类群挠的幂节省。
 
-- [**R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate**](results/R2119-the-different-in-the-intersection-of-the-translated-row-space-and-its-conjugate.md) 已证明。对同一非主 Cartan 域的全部增强乘积，证明 P≪_εD^{49/116+ε}，整 j 时原层乘积 P₀≪_εD^{49/232+ε}。行空间与共轭相加时，不同理想在每个新维数上各给一份因子，含二处分歧。
-
 ## 当前缺口和工作文件
 
-要把稀少情形中同一批分裂迹平面的公共理想读数转成该标量同余，并同短理想充足情形合并。
+这是对全部实际非主域的统一固定幂节省，仍不能排除 D 超多项式增长。类数一及孤立大素数的绝对排除仍缺。
 
-给出超过原 3/8 界的固定绝对幂节省，再转向不受判别式上界约束的机制。
+研究能跨过 D 任大限制的实际导子和极点约束，并检查在几何特化处强迫的原点关系。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
