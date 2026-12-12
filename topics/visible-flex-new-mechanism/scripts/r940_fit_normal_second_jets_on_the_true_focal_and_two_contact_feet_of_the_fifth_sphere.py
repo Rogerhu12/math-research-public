@@ -135,9 +135,76 @@ def add_metric_first_jets(design, history):
     return (np.vstack((centers,new_c)), np.vstack((widths,new_size)),
             np.vstack((axes,new_axes)), powers), np.r_[np.zeros(len(centers), dtype=int),mode]
 
+
+def restore_tangent_eighth(parent, directory):
+    members = list(directory.rglob('fifth-sphere-with-full-tangential-metric-jets-after-the-normal-quarter.json'))
+    if len(members) != 1:
+        raise ValueError(('expected the archived tangent movie', members))
+    doc = json.loads(members[0].read_text())
+    design = tuple(np.asarray(doc[key]) for key in
+                   ('centers', 'widths', 'material_axes', 'material_powers'))
+    mode = np.asarray(doc['world_direction_index'])
+    knots = np.asarray(doc['knots'])
+    controls = np.asarray(doc['controls'])
+    winner, = [row for row in doc['independent'] if row['gain'] == .125]
+    peak = [max(row[k] for row in winner['rows']) for k in hull.keys]
+    if (max(abs(peak[i]-expected) for i, expected in enumerate(
+            [.5697690722586182,1.0795856910090686,1.0531951366570158,1.0117570230779078]))>1.e-10
+            or np.any(controls[0] != 0)):
+        raise ValueError(('incorrect fixed-initial tangent movie', peak))
+    points, inverse = np.unique(design[0], axis=0, return_inverse=True)
+    cache = {}
+    def physical(t, q):
+        z = parent(t, q)
+        if t == 0:
+            return z
+        if t not in cache:
+            jets = parent(t, points)
+            unit = jets[:,1] / np.linalg.norm(jets[:,1],axis=1)[:,None]
+            normal = np.cross(jets[:,1],jets[:,2])
+            normal /= np.linalg.norm(normal,axis=1)[:,None]
+            scale = np.min(np.linalg.norm(jets[inverse,1:3],axis=2)*design[1],axis=1)
+            axes = normal[inverse] * scale[:,None]**2
+            for index, tang in enumerate((unit,np.cross(normal,unit)),1):
+                active = mode==index
+                axes[active] = tang[inverse[active]]*scale[active,None]
+            cache[t] = axes
+        return z + .125*np.einsum('pkj,k,ka->pja',patch_basis(q,design),
+                                  hull.temporal(t,knots)@controls,cache[t],optimize=True)
+    print('RESTORED ATTAINED TANGENTIAL EIGHTH ON ITS OWN INITIAL METRIC', peak, flush=True)
+    return physical, winner
+
+
+def release_cylinder_foot_values_and_slopes(design, mode, rows):
+    centers, sizes, axes, powers = [v.tolist() for v in design]
+    modes = mode.tolist()
+    sites=[]
+    for row in sorted(rows,key=lambda item:-item['cylinder']):
+        p=np.asarray(row['material_feet'][5],dtype=float)
+        if p.shape != (2,) or not 1.e-5<p[0]<.99999:
+            continue
+        if all(np.hypot(p[0]-q[0],2*((p[1]-q[1]+.5)%1.-.5))>.016 for q in sites):
+            sites.append(p)
+        if len(sites)>=12:
+            break
+    if not sites:
+        raise ValueError('no movable cap foot of a cylinder contact')
+    # Every chosen cylinder foot gets all three world value components and both
+    # material derivatives in each component. All patches vanish on the rigid rim.
+    for y,u in sites:
+        for angular in (.085,.155):
+            dy=min(1.35*angular,.86*y,.86*(1-y))
+            for axis in range(3):
+                for vector,power in (([0.,0.],0),([1.,0.],1),([0.,1.],1)):
+                    centers.append([y,u]);sizes.append([dy,angular]);axes.append(vector)
+                    powers.append(power);modes.append(3+axis)
+    return tuple(map(np.asarray,(centers,sizes,axes,powers))),np.asarray(modes)
+
+
 def run(orig, winner, grid, contact, r, folder):
     settings=Path(__file__).resolve().parents[1]/'computations'/'2026-12-11-fifth-sphere-actual-axes-and-induced-initial-ball.json'
     advanced=json.loads(settings.read_text()).get('continue_the_attained_normal_quarter_with_full_tangent_first_jets',False)
+    cylinder_release=json.loads(settings.read_text()).get('couple_all_cap_values_and_first_jets_at_the_fifth_sphere_cylinder_feet',False)
     if advanced:
         import os
         archive_root=Path(os.environ['GITHUB_WORKSPACE'])/'auxiliary'
@@ -145,9 +212,13 @@ def run(orig, winner, grid, contact, r, folder):
         if len(members)!=1:
             raise ValueError(('expected one archived focal quarter',members))
         orig,winner=load_actual_quarter(orig,members[0])
+        if cylinder_release:
+            orig,winner=restore_tangent_eighth(orig,archive_root)
     design, labels = basis_for_contacts(orig, winner['rows'])
     if advanced:
         design, mode = add_metric_first_jets(design, winner['rows'])
+        if cylinder_release:
+            design,mode=release_cylinder_foot_values_and_slopes(design,mode,winner['rows'])
     else:
         mode = np.zeros(len(design[0]),dtype=int)
     centers, size, axes, quad = design
@@ -174,6 +245,9 @@ def run(orig, winner, grid, contact, r, folder):
                 for j, basis in enumerate((first,other),1):
                     active = mode == j
                     directions_t[active] = basis[inverse[active]]*scale[active,None]
+                for k in range(3):
+                    active = mode==3+k
+                    directions_t[active] = np.eye(3)[k]*scale[active,None]
             normals[t] = directions_t
         return normals[t]
     def change(t,W,co):
@@ -183,6 +257,8 @@ def run(orig, winner, grid, contact, r, folder):
     path=Path(folder)/'fifth-sphere-free-normal-jets-on-the-actual-ordered-foot-eighth-step.json'
     if advanced:
         path=Path(folder)/'fifth-sphere-with-full-tangential-metric-jets-after-the-normal-quarter.json'
+    if cylinder_release:
+        path=Path(folder)/'fifth-sphere-finite-coupled-cylinder-foot-value-and-derivative-controls.json'
     path.parent.mkdir(parents=True,exist_ok=True)
     doc=dict(parent_gain=winner['gain'],centers=centers.tolist(),widths=size.tolist(),
              material_axes=axes.tolist(),quadratic=quad.tolist(),knots=knots.tolist(),exchange=[])
@@ -203,17 +279,21 @@ def run(orig, winner, grid, contact, r, folder):
     doc['directional_jet_check']=err
     banks=[]
     rim=np.c_[np.zeros(377),np.arange(377)/377]
-    for turn in range(2):
+    center=np.zeros((len(knots),n))
+    for turn in range(3 if cylinder_release else 2):
         q=hull.sec.canonical(grid(17+4*turn,37+8*turn,(.427+.291*turn) if advanced else (.283+.381*turn),labels))
         ref=orig(0.,q)
         W=patch_basis(q,design)
         for t in times:
-            z=orig(t,q);hard=hull.mid.perimeter(orig(t,rim))
-            _,aux=hull.old.measured(z,ref,q,t,orig,contact,r,hard)
+            base=orig(t,q);hard=hull.mid.perimeter(orig(t,rim))
+            z=base+change(t,W,center) if cylinder_release and turn else base
+            evaluate=(lambda ti,p:candidates(ti,p,center,1.)) if cylinder_release and turn else orig
+            _,aux=hull.old.measured(z,ref,q,t,evaluate,contact,r,hard)
             normal=directions(t)
             jets=lambda i:W[i,:,:,None]*normal[None,:,None,:]
-            banks.append(hull.section_rows(z,ref,None,None,None,aux,hard,r,hull.temporal(t,knots),t,
-                                           separate_feet=True,physical_columns=jets))
+            rows,values,kinds=hull.section_rows(z,ref,None,None,None,aux,hard,r,hull.temporal(t,knots),t,
+                                           separate_feet=True,physical_columns=jets)
+            banks.append((rows,values-rows@center.ravel(),kinds))
         A=vstack([v[0] for v in banks],format='csr'); k=np.concatenate([v[2] for v in banks])
         e=np.concatenate([v[1] for v in banks])
         scale=np.array([.015,.018,.016,.012])
@@ -223,24 +303,31 @@ def run(orig, winner, grid, contact, r, folder):
         if advanced:
             limits=np.array([.525,1.043,1.026,1.001])
             scale=np.array([.020,.014,.015,.010])
+        if cylinder_release:
+            limits=np.array([.556,1.062,1.037,1.0015]);scale=np.array([.029,.021,.015,.0038]);cap=.036
         M=hstack([A,-csr_matrix(scale[k,None])],format='csr')
         cost=np.r_[np.zeros(len(knots)*n),1.]
         bounds=[(0.,0.)]*n+[(-cap,cap)]*((len(knots)-1)*n)+[(0.,None)]
         sol=linprog(cost,A_ub=M,b_ub=limits[k]-e,bounds=bounds,method='highs')
         if not sol.success:raise ArithmeticError(sol.message)
         co=sol.x[:-1].reshape(-1,n)
+        if cylinder_release:
+            center=center+.125*(co-center)
         # Literal true trials add addresses to the next full fit; co[0] is exactly zero.
         q2=hull.sec.canonical(grid(21,47,.581,labels));ref2=orig(0.,q2)
         trial=[]
         for t in times:
-            actual=lambda ti,p:candidates(ti,p,co,.25)
+            actual=(lambda ti,p:candidates(ti,p,center,1.)) if cylinder_release else (lambda ti,p:candidates(ti,p,co,.25))
             y=actual(t,q2)
             rr,_=hull.old.measured(y,ref2,q2,t,actual,contact,r,hull.mid.perimeter(orig(t,rim)))
             labels.extend(hull.old.labels(rr));trial.append(rr)
         doc['exchange'].append(dict(peak=[max(a[k] for a in trial) for k in hull.keys],slack=float(sol.fun)))
         doc['controls']=co.tolist()
+        if cylinder_release:
+            doc['actual_centers_after_exchange']=center.tolist()
+            hull.fields.loc.save(path,doc)
         hull.fields.loc.save(path,doc)
-    fine=hull.sec.canonical(grid(31 if advanced else 29,67 if advanced else 63,.471 if advanced else .807,labels))
+    fine=hull.sec.canonical(grid(33 if cylinder_release else 31 if advanced else 29,71 if cylinder_release else 67 if advanced else 63,.719 if cylinder_release else .471 if advanced else .807,labels))
     ref=orig(0.,fine)
     W=patch_basis(fine,design)
     gains=(0.,.0625,.125,.25,.5,1.)
@@ -254,6 +341,6 @@ def run(orig, winner, grid, contact, r, folder):
             row['rows'].append(a)
         hull.fields.loc.save(path,doc)
     for row in doc['independent']:
-        print('FULL TANGENT METRIC JETS AFTER THE ATTAINED NORMAL QUARTER' if advanced else 'ACTUAL FOCAL PATCHES WITH FIXED EIGHTH INITIAL METRIC',row['gain'],
+        print('COUPLED ACTUAL CYLINDER FEET AFTER THE TANGENTIAL EIGHTH' if cylinder_release else 'FULL TANGENT METRIC JETS AFTER THE ATTAINED NORMAL QUARTER' if advanced else 'ACTUAL FOCAL PATCHES WITH FIXED EIGHTH INITIAL METRIC',row['gain'],
               [max(a[k] for a in row['rows']) for k in hull.keys],flush=True)
     return doc
