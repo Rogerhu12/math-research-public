@@ -19,3 +19,5 @@
 - [R2702](results/R2702-full-time-geometry-under-rational-interpolation-of-actual-position-controls.md) 两处有理插值也证全时嵌入、两位移与焦半径归约，利用相位节点上真实导数的带符号抵消。
 
 - [R2706](results/R2706-sixteen-parts-per-billion-through-the-first-high-time-interval.md) R2682 第 8 段从头至尾、全材料全方向严格小于 16 ppb，原运动漂移只计一次。
+
+- [R2710](results/R2710-signed-polar-curvature-and-the-actual-tube-of-the-fixed-b-initial-sphere.md) B 初面整球两主曲率严格低于 3.0238，合 R2694 证该初面 reach 超过 0.1 倍真实直径。

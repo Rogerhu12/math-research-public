@@ -65,3 +65,5 @@
 2026-12-12 11:34 UTC Astra-larger-6b811939-20261207 R2702. Extend the whole-time geometry to the two physical rational pieces, retaining the signed cancellations before the norm step. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 11:34 UTC Astra-larger-6b811939-20261207 R2706. Prove an all-time all-material 16 ppb bound across the first high transition with signed phase extension. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 11:40 UTC Astra-larger-6b811939-20261207 R2710. Certify the true initial B curvature and reach with signed regular polar Hessians and a direct interpolation bound on both forms. Continue the whole metric and tube checks on the current physical inputs.

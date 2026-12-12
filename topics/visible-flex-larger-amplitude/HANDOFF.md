@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 14a1eab923ffb493873700659100c719a351f575
+Latest README comparison: c77e61ba446866430b33886757ca0360e5224c16
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/896c6510f91b308826e0c6a3e9db4c149758880b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -49,3 +49,5 @@ Latest README comparison: 14a1eab923ffb493873700659100c719a351f575
 [R2702](results/R2702-full-time-geometry-under-rational-interpolation-of-actual-position-controls.md) 两处有理插值也证全时嵌入、两位移与焦半径归约，利用相位节点上真实导数的带符号抵消。
 
 [R2706](results/R2706-sixteen-parts-per-billion-through-the-first-high-time-interval.md) R2682 第 8 段从头至尾、全材料全方向严格小于 16 ppb，原运动漂移只计一次。
+
+[R2710](results/R2710-signed-polar-curvature-and-the-actual-tube-of-the-fixed-b-initial-sphere.md) B 初面整球两主曲率严格低于 3.0238，合 R2694 证该初面 reach 超过 0.1 倍真实直径。
