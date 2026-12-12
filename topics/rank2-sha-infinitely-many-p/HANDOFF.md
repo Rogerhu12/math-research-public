@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：90fd1961d47f0af94f95825880b333444021b6c9
+最近读过的提交：74381204a1c483260f22c4de8919f6c72caf2a7c
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@
 
 ## 新增数学结论
 
-### R2234：The sharp factorial scale of a full Amice set by the addition kernel
-
-由 $D(z+w)$ 的双向整坐标变换和惯性曲率，任何非零扰动的导数大小必在无穷多阶达到所保留普通素数的阶乘部分乘固定指数。绝对密度 $\Delta$ 给锐阶 $1/(1-\Delta)$，加权遗漏和有限时排除二阶最小型。放宽惯性至原曲率时，上界与下界仅差指数因子且可保留全部普通处原迹及二重零。[完整证明](results/R2234-the-sharp-factorial-scale-of-a-full-amice-set-by-the-addition-kernel.md)。
-
 ### R2235：Additive-shift independence of the actual theta ratios and many distinct unit tame centers
 
 任意多个不同固定六倍平移的原 theta 比与权在两型素数权进度代数独立。两型密度一的 $p$ 各有 $\gg\sqrt p/\log p$ 个真实两分支皆单位且中心比模 $p$ 互异的非平温和角。内区中心不存在任意固定次数和固定多移位的代数递推。[完整证明](results/R2235-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md)。
@@ -45,3 +41,7 @@
 ### R2237：Three tame generators at bounded extra depth and polynomial multipliers for all original marks
 
 每个大双分裂 $p$ 存在常数 $c,K$，在群 $(\mathbf Z/p^{b+c})^3$ 的驯环类域中，一条实际 Heegner 迹轨道同时表示全部原 $\operatorname{Sel}_{p^b}(E/F)$。乘子系数为总次至多 $Kb$ 的三元二项式多项式，第 $a$ 次系数可除以 $p^{\lfloor(a-1)/K\rfloor}$。用形式群中的逐次超平面截取及带权关系消去，不要求 $p>d$。[完整证明](results/R2237-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md)。
+
+### R2238：Arbitrary simultaneous quadratic blocks and two actual tame generators for the whole divisible group
+
+零首行方向上的二次障碍的每个非零标量投影都有任意大秩。由有限域二次和可同时实现任意多变量二次块，特别在所有剩余维数上实现全正号及可除子空间的同一 Veronese 笔。两生成元驯域上的一条真实 Heegner 迹，恰用 $\delta+1$ 次的二元矩除去固定 $p^w$ 后读整个可除群。所需轴深 $b+w+\lfloor\log_p(\delta+1)\rfloor$。[完整证明](results/R2238-arbitrary-simultaneous-quadratic-blocks-and-two-actual-tame-generators-for-the-whole-divisible-group.md)。
