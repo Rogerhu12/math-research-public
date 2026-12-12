@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2733：The full prime conductor rank bound and an untrimmed integral tensor at every good prime
-
-对非 CM 曲线的非异常大素数含超奇异，在任意好素导子得通常余秩的整增广下界，给出独立证明。一般下界亦由 Bullach–Honnor (1.4) 推出。固定二挠秩二曲线仅有限通过则真整张量阶均值对数有界，某条 $-1$ 进度全部为零。[完整证明](results/R2733-the-full-prime-conductor-rank-bound-and-an-untrimmed-integral-tensor-at-every-good-prime.md)。
-
 ### R2734：A fixed Tate place detects whole principal series and primitive integral moments of elliptic units
 
 秩三曲线在固定分裂 Tate 素数 $11$ 的切线单位有折线赋值。对大 $p\equiv2\bmod3$ 一次单位模为完整主级数。对每个大 $p$，所有偶 $d\le\log p/(8\log\log p)$ 的权 $p-d$ 均完整。范数关系给 $\operatorname{Sym}^{d-1}T_pE(1)$ 原始积分矩，在全除域联合限制满像。[完整证明](results/R2734-a-fixed-tate-place-detects-whole-principal-series-and-primitive-integral-moments-of-elliptic-units.md)。
+
+### R2735：Independent specialization of the original diagonal and all high-rank starred exterior directions at every tame depth
+
+任意 $t^h$ 深度，杀去全部短方向后，可同时任取外部 Kummer 坐标和独立的原对角 $z c(t)$。[完整证明](results/R2735-independent-specialization-of-the-original-diagonal-and-all-high-rank-starred-exterior-directions-at-every-tame-depth.md)。
