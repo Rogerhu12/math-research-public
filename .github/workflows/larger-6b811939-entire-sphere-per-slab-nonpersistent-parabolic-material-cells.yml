@@ -1,0 +1,75 @@
+name: Certify a nonparabolic clock per native slab and material cell on the entire actual sphere
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-entire-sphere-per-slab-nonpersistent-parabolic-material-cells.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  price:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: signed-gauss-*
+          run-id: 48916814913
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Identify a certified nonzero Gaussian curvature clock for every original material cell and time slab
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'CLOCK_K'
+          from pathlib import Path
+          import hashlib,json,numpy as np
+          fs=sorted(Path('.').glob('signed-gauss-*.npz'));assert len(fs)==8
+          h=hashlib.sha256();ks=[];vs=[]
+          for f in fs:
+              h.update(f.read_bytes())
+              with np.load(f,allow_pickle=False) as z:ks.append(z['key']);vs.append(z['val'][:,:2])
+          assert h.hexdigest()=='1ee671a99ab85bc210b6a29c752bf0092ee213515649853886b9a8b7e2314060'
+          key=np.vstack(ks);val=np.vstack(vs);assert len(key)==387072 and len(np.unique(key,axis=0))==len(key)
+          indices=np.lexsort(tuple(key[:,i] for i in range(5,-1,-1)));k=key[indices].reshape(-1,14,6);v=val[indices].reshape(-1,14,2)
+          assert np.all(k[:,:,:5]==k[:,:1,:5]) and np.all(k[:,:,5]==np.arange(-1,13)[None])
+          tag=k[:,0,:5];out=[];reports=[]
+          for s,ts in enumerate(([-1,0,1,2,3],[4,5,6,7],[8,9,10,11,12])):
+              # Positive price at endpoint or anywhere in a certified *whole* time/space box gives an elliptic proper-time witness.
+              # Negative prices exclude a form remaining rank one for every clock on this material cell.
+              words=v[:,np.array(ts)+1,:];ex=words[:,:,0];hy=-words[:,:,1]
+              a=ex.argmax(axis=1);b=hy.argmax(axis=1);ix=np.arange(len(tag));pos=ex[ix,a];neg=hy[ix,b]
+              strict=np.maximum(pos,neg);tpos=np.array(ts)[a];tneg=np.array(ts)[b]
+              out.append(np.stack([tpos,pos,tneg,neg],axis=1))
+              for side in (0,1):
+                  sub=tag[:,0]==side;identified=sub&(strict>0);un=sub&~identified
+                  report=dict(slab=s,chart=side,materials=int(sub.sum()),elliptic=int((sub&(pos>0)).sum()),negative=int((sub&(neg>0)).sum()),either=int(identified.sum()),
+                              unknown=int(un.sum()),margin=float(strict[identified].min()) if identified.any() else None,unknown_radial_cells=sorted(set(map(int,tag[un,1]))))
+                  reports.append(report);print('NONPERSISTENT_PARABOLIC',json.dumps(report,separators=(',',':')),flush=True)
+          packed=Path('material-clock-k.npz');np.savez_compressed(packed,key=tag,endpoint_or_quarter=np.stack(out,axis=1))
+          doc=Path('material-clock-k.json');doc.write_text(json.dumps(reports,separators=(',',':'))+'\n')
+          print('K_AT_SOME_CLOCK',len(tag),hashlib.sha256(packed.read_bytes()).hexdigest(),hashlib.sha256(doc.read_bytes()).hexdigest(),flush=True)
+          CLOCK_K
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2567-material-nonparabolic-clock
+          path: ${{ runner.temp }}/data/material-clock-k.*
