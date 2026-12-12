@@ -397,3 +397,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.795.** [The exact size order of the large split denominator cost in the consecutive angular construction](results/R57-795.md). R792 的具体 G、W 在两条原行上的前 N 阶，仅大于角参数上限的分裂素数所给对数分母就达 Θ(N²)。结论已包含真实 theta 导数、分母和坐标换回的抵消。
 
 - **R57.796.** [A superfactorial cost for arbitrary sparse sums of short angles in the actual primitives](results/R57-796.md). 不要求连续标签或正权，在两种短角集内证明原 G、W 的大分裂分母对数至少为常数乘 N log N loglog N，处理了多个标签在同一素数消去的情形。
+
+- **R57.797.** [Transferring the rotation obstruction to entire theta functions of order at most two](results/R57-797.md). 原多项式的固定旋转解在 theta 框下是阶至多二的整函数，四次商后阶至多二分之一。两行、多方向、所有横向移位与导数仍联合代数独立，证明用有限覆盖上的去极点投影和热核。
