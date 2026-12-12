@@ -272,3 +272,19 @@ Four accepted steps increased the retained contact count from 65 to 175. A secon
 The two signed terminal witnesses in this search exceed \(3R\) by .0032272679 and .4829017154. Each latitude update is an actual diffeomorphism. For level \(l\) and latitude coefficients \(c_{jp}\), its all-time derivative is at least \(1-(2+l(l+1)/2)\sum_j|c_{j0}|\), since the two time profiles have modulus at most one. For the literal output these bounds have minimum above .91300182 and product above .70958538; the fixed angular map is composed separately. The focal search locates off-grid points and provides no interval upper bound for the full curvature field. A certificate for the whole time interval, the two continued terminal witnesses, and the remaining common-metric error are separate questions.
 
 Run 48921731513, artifact 16593878611, ZIP SHA-256 `5664b0448eb1284f63dbd4a5679168b6d9e525b459546afa09440243316c88ab`. The saved position is `actual-repaired-focal-and-material-spherical-contact-position.npz`; `retained-real-spherical-space-time-contacts.npz` records the transferred contact bank.
+
+### Signed material motion and the unmarked gap on the four-step sphere
+
+The terminal radial coefficients include all 117 entries obtained by applying the stored seven-column fold basis to the actual final physical parameters. The true material angles apply all six terminal latitude and longitude changes, followed by the frozen spherical map. Both newly added temporal profiles vanish identically at the initial endpoint. Its existing certified coefficients, Steiner moment intervals, marks and diameter therefore apply literally. The final section uses its own 2,048-node angular integral and the same directed marked-distance calculation on the new terminal coordinates.
+
+\[
+\begin{gathered}
+ 7.10311966416<D_0<7.10337418995,\qquad
+ 7.50184686609<D_1<7.50245871845,\\
+ W_+>2.13495863405,\qquad W_->2.61463232849,\qquad
+ 0.3D_0<2.13101225699,\qquad \delta_E>.19923633807 .
+\end{gathered}
+\]
+The terminal area factor exceeds 1.87596973 and its radial support exceeds .96230451. Its scale lies in [.82936073932,.82936282364] and its normal offset lies in [−.08328151279,−.08327315509]. This endpoint and the independent focal search above use the same arrays. The six new latitude layers have a strictly positive all-time area Jacobian, bounded below by .70958538321 by the product of six exact rational lower bounds. The full physical tube and the common-metric estimate still require verification through intermediate times.
+
+Run 48923046465, artifact 16593398472, ZIP SHA-256 `e45e694e8b6f57d317c61a7b258a4278015ec30a71149431d3e4f1af00d6648c`.
