@@ -1,0 +1,221 @@
+name: Larger native meridian and window calculations
+on:
+  workflow_dispatch:
+  push:
+    branches: [larger-6b811939-native-696]
+    paths: [.github/workflows/larger-6b811939-native-round.yml]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: larger-6b811939-native-696
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GIT_AUTHOR_NAME: Astra larger research
+      GIT_AUTHOR_EMAIL: research@users.noreply.github.com
+      GIT_COMMITTER_NAME: Astra larger research
+      GIT_COMMITTER_EMAIL: research@users.noreply.github.com
+      LARGER_PUSH_TOKEN: ${{ secrets.MR_TOKEN }}
+
+    steps:
+      - name: Compare governing texts and push one result at a time with git
+        shell: bash
+        run: |
+          python3 -u - <<'NATIVE_WORK'
+          import sys, os, subprocess, hashlib, time, re, urllib.request, json, base64, pathlib, datetime
+          P=pathlib.Path
+          topic="topics/visible-flex-larger-amplitude/"
+          base="0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6"
+          root="aaab1fabd751117ca136844e2163e6442ee15917"
+          rules={"README.md":root,topic+"README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          manifest=[]
+          research=[["main",".github/workflows/larger-6b811939-integer-world-derivative-enclosures-of-the-joined-ambient-motion.yml","","f41bcad879606bb363545112c4a51957adbb6178","Certify integer world derivative enclosures on the joined 148-clock ambient motion"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","1429e5ef4ab8ffc11ef0f4ad3323788013728170","03be11a65949f9f7c8c70c0b1b9d9c049c5c4283","Enclose the nonzero slope difference near each of the four isolated characteristic contacts"],["larger-6b811939-spatial-four-fans-1661",".github/workflows/larger-6b811939-spatial-four-fans-1661.yml","03be11a65949f9f7c8c70c0b1b9d9c049c5c4283","3bfe5eea96dca8db01a5143e6605329e2a68d1a1","Correct the true radial metric around the complete polar island attachment"],["larger-6b811939-osc-frozen-word0-metric",".github/workflows/larger-6b811939-osc-frozen-metric.yml","c999d423d0cc794f2302d80e885232be30a42c2f","af2a5ca7925482108fab7cb5cf3a969bc70a028a","Measure the full tangential Stokes price on nested physical cell partitions"]]
+          url="https://github.com/Rogerhu12/math-research-public.git"
+          api="https://api.github.com/repos/Rogerhu12/math-research-public/git/"
+          work=P(os.environ["RUNNER_TEMP"])/"main-work"
+          def git(*args,cwd=work,ok=True,env=None):
+              g=subprocess.run(["git",*args],cwd=cwd,capture_output=True,env=env)
+              if ok and g.returncode:
+                  print("GIT_RETURN",g.returncode,g.stderr.decode()[-950:],flush=True)
+                  raise RuntimeError("git failed at "+args[0])
+              return g.stdout.decode().rstrip("\n") if ok else g
+          def pull(repo=work,branch="main"):
+              while True:
+                  p=git("pull","--rebase","origin",branch,cwd=repo,ok=False)
+                  if p.returncode==0:break
+                  if (repo/".git/rebase-merge").exists() or (repo/".git/rebase-apply").exists():
+                      print("Concurrent material edit in same files")
+                      git("rebase","--abort",cwd=repo)
+                      raise RuntimeError("conflict requires review")
+                  time.sleep(9)
+              if branch!="main":
+                  git("fetch","--quiet","--filter=blob:none","--depth=1","origin","+main:refs/remotes/origin/main",cwd=repo)
+              head=git("rev-parse","origin/main",cwd=repo)
+              print("READ_HEAD",head,flush=True)
+              print("READ_UTC",datetime.datetime.now(datetime.timezone.utc).isoformat(),flush=True)
+              for name in rules:assert int(git("cat-file","-s",head+":"+name,cwd=repo))<100000
+              diff=git("diff",base,head,"--",*rules,cwd=repo)
+              if diff:print(diff,flush=True)
+              for name,wanted in rules.items():assert git("rev-parse",head+":"+name,cwd=repo)==wanted,("RULE_CHANGED",name)
+              return head
+          def clone(repo,branch):
+              if repo.exists():return
+              git("clone","--quiet","--depth=12","--single-branch","--branch",branch,"--sparse","--filter=blob:none",url,str(repo),cwd=repo.parent)
+              git("fetch","--quiet","--depth=1","--filter=blob:none","origin",base,cwd=repo)
+              git("config","user.name","Astra larger research",cwd=repo)
+              git("config","user.email","research@users.noreply.github.com",cwd=repo)
+          def raw(kind,sha):
+              assert re.fullmatch("[0-9a-f]{40}",sha)
+              # Detached objects and the recursive Git object tree have no working ref of their own.
+              addr=api+kind+"/"+sha+("?recursive=1" if kind=="trees" else "")
+              req=urllib.request.Request(addr,headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              for j in range(6):
+                  try:
+                      with urllib.request.urlopen(req,timeout=120) as r:return json.load(r)
+                  except Exception:
+                      if j==5:raise
+                      time.sleep(3*(j+1))
+          local_data={}
+          def blob(sha):
+              if sha in local_data:return local_data[sha]
+              v=raw("blobs",sha)
+              assert v["size"]<100000
+              s=base64.b64decode(v["content"])
+              assert hashlib.sha1(("blob "+str(len(s))+"\0").encode()+s).hexdigest()==sha
+              return s.decode()
+          def rev(path,repo=work):
+              r=git("rev-parse","--verify","-q","HEAD:"+path,cwd=repo,ok=False)
+              return r.stdout.decode().strip() if not r.returncode else ""
+          def read(path,repo=work):
+              assert int(git("cat-file","-s","HEAD:"+path,cwd=repo))<100000
+              return git("show","HEAD:"+path,cwd=repo)+"\n"
+          def stage(path,value,repo=work):
+              b=value.encode()
+              assert len(b)<100000 and ".." not in P(path).parts and not P(path).is_absolute()
+              if path==topic+"HANDOFF.md":assert len(b)<10000
+              dest=repo/path
+              assert dest.resolve().is_relative_to(repo.resolve()) and not dest.is_symlink()
+              dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(b)
+              git("add","--sparse","--",path,cwd=repo)
+          def push(repo,branch):
+              assert git("remote","get-url","--push","origin",cwd=repo)==url
+              assert git("rev-parse","HEAD^",cwd=repo)==git("rev-parse","origin/"+branch,cwd=repo)
+              compare="origin/"+branch+"...HEAD"
+              print("REVIEW",git("diff","--stat",compare,cwd=repo),flush=True)
+              names=git("diff","--name-only",compare,cwd=repo).splitlines()
+              assert names and not git("diff","--name-only","--diff-filter=D",compare,cwd=repo)
+              assert all(s in [topic+k for k in ["log.md","results.md","HANDOFF.md"]] or re.fullmatch(topic+r"results/R[0-9a-zA-Z_.-]+\.md",s) or s in [spec[1] for spec in research if spec[0]==branch] for s in names)
+              assert not git("diff","--name-only",compare,"--",*rules,cwd=repo)
+              env=os.environ.copy()
+              pat=env.pop("LARGER_PUSH_TOKEN","") or env["GH_TOKEN"]
+              env.update(GIT_CONFIG_COUNT="1",GIT_CONFIG_KEY_0="http.https://github.com/.extraheader",GIT_CONFIG_VALUE_0="AUTHORIZATION: basic "+base64.b64encode(("x-access-token:"+pat).encode()).decode())
+              r=git("push","origin","HEAD:refs/heads/"+branch,cwd=repo,env=env,ok=False)
+              if r.returncode:
+                  print("RETRY_PUSH",r.stderr.decode()[-510:],flush=True)
+                  if b"non-fast-forward" not in r.stderr and b"fetch first" not in r.stderr and b"cannot lock ref" not in r.stderr:time.sleep(8)
+                  return False
+              return True
+          def check_size():
+              key=git("rev-parse","origin/main:"+topic[:-1])
+              if key in sizes:t=sizes[key]
+              else:
+                  tr=raw("trees",key)
+                  assert not tr["truncated"]
+                  t=sum(x["size"] for x in tr["tree"] if x["type"]=="blob")
+                  sizes[key]=t
+              for p in git("diff","--name-only","origin/main","HEAD","--",topic).splitlines():
+                  for ref,sign in [("origin/main",-1),("HEAD",1)]:
+                      if not git("cat-file","-e",ref+":"+p,ok=False).returncode:
+                          t+=sign*int(git("cat-file","-s",ref+":"+p))
+              print("TOPIC_BYTES",t,flush=True);assert t<=200000000
+              sizes[git("rev-parse","HEAD:"+topic[:-1])]=t
+          def job(spec):
+              branch,path,previous,sha,msg=spec
+              assert branch=="main" or branch.startswith("larger-6b811939-")
+              assert re.fullmatch(r"\.github/workflows/larger-6b811939-[a-z0-9-]+\.yml",path)
+              repo=work if branch=="main" else work.parent/branch
+              clone(repo,branch);pull(repo,branch)
+              was=rev(path,repo)
+              if was==sha:print("WORKFLOW_PRESENT",path);return
+              later=research[research.index(spec)+1:]
+              if any(obj[1]==path and obj[3]==was for obj in later):print("WORKFLOW_PRESENT",path);return
+              assert was==previous,(path,was,previous)
+              src=blob(sha)
+              assert ("git pull" in src or 'git("pull",' in src or 'git -C ' in src and ' pull ' in src) and 'README.md' in src
+              stage(path,src,repo)
+              git("commit","-m",msg,cwd=repo)
+              while not push(repo,branch):pull(repo,branch)
+              print("TRIGGER",path,git("rev-parse","HEAD",cwd=repo),flush=True)
+          def post(v):
+              n="R"+str(v["num"]);assert re.fullmatch("R[0-9]+",n)
+              print("ARTICLE",n,flush=True)
+              head=pull()
+              hp,rp,lp=(topic+p for p in ["HANDOFF.md","results.md","log.md"])
+              h,rs,lg=map(read,(hp,rp,lp))
+              if len(lg.encode())>12000:
+                  lg="# visible-flex-larger-amplitude research log\n\n[Complete log through the preceding record](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+lp+"). All previous records and their earlier log links are preserved there. See [open problems](open.md) and [global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in lg.splitlines() if s.startswith("2026-")][-6:])+"\n"
+              if len(rs.encode())>11000:
+                  rs="# 结论索引\n\n[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+rp+"). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.\n\n"+"\n\n".join([s for s in rs.splitlines() if s.startswith("- [R")][-8:])+"\n"
+              entry=v["entry"].strip()
+              if "["+n+"](" in rs:
+                  print("ALREADY_LISTED",n);return
+              assert entry and "\n" not in v["log"].strip() and len(entry.encode())<4000
+              if len((h+entry).encode())>9680 or n=="R2378":
+                  h=h.split("Latest README comparison: ")[0]+"Latest README comparison: "+head+"\n\n[Earlier work](https://github.com/Rogerhu12/math-research-public/blob/"+head+"/"+hp+") and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2263 sharpened the fourth convex-family bound to 43.458869 ppb. R2301 measured 1.474880 ppb with twelve directions, but R2317 rules out the required tolerance in that simplex. [R2389](results/R2389-a-complete-thick-physical-sphere-containing-an-exact-fixed-metric-waist-band-for-all-times.md) inserts an exact waist band into a thick closed sphere with a separate 61 ppb bound. R2184 has both rigid polar disks and exactly the angular metric everywhere but lacks the full annular error and curvature estimate. [R2319](results/R2319-a-physical-horizontal-strip-transverse-to-both-asymptotic-lines-for-all-time.md) proves all-time transverse height bands, and R2339 gives actual physical shortening on them. R2322 and R2342 give first-order signed corrections without a finite step size. R2351 controls the nonflat curvature signs, R2338 separates the polar and saddle Gauss images. R2391 excludes common nonresonant waves even with independent normal heights on that reference. R2387 reduces the narrow central peak at .51953125 to .118288 ppb with a real physical wave but the tapers then cost 2.841673 ppb. R2350 and R2374 give the cubic profile correction and its residual, R2378 gives the intrinsic transport law. Fit the carrier and tapered loads together. Separately R2246 Tile 3 peaks near 45/64 even with matched radial knots. R2354 varies a second shared initial field, check also the polar rim at t=1. Do not mix the resulting metrics. Preserve the same metric, physical parameters and whole time interval to about 1e-11. Use the complete eight-block R2162 solve. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).\n\n"+"\n\n".join([s for s in h.splitlines() if s.startswith("[R")][-6:])
+              h=re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h)
+              h=re.sub(r'\n2026-12-12 UTC\. Terminal reconnected[^\n]*', '', h)
+              changes={hp:h.rstrip()+"\n\n"+entry+"\n",rp:rs.rstrip()+"\n\n- "+entry+"\n",lp:lg.rstrip()+"\n\n"+datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")+" Astra-larger-6b811939-20261207 "+n+". "+v["log"].strip()+" "+v.get("next","Continue the whole metric and tube checks on the current physical inputs.")+"\n"}
+              for f in v["files"]:
+                  p=topic+f["path"]
+                  assert f["path"].startswith(("results/","notes/","scripts/","data/","computations/")) and p not in changes
+                  was=rev(p)
+                  assert not was or was==f["sha"],("FILE_CHANGED",p,was)
+                  if not was:changes[p]=blob(f["sha"])
+              for path,value in changes.items():stage(path,value)
+              git("commit","-m",n+" "+v["message"])
+              check_size()
+              while not push(work,"main"):
+                  head=pull()
+                  h=read(hp)
+                  stage(hp,re.sub(r"Latest README comparison: .*","Latest README comparison: "+head,h))
+                  git("commit","--amend","--no-edit");check_size()
+              print("PUBLISHED",n,git("rev-parse","HEAD"),flush=True)
+          sizes={}
+          clone(work,"main")
+          for i in range(55):
+              pull()
+              if rev(topic+'results/R2475-finite-multiple-crossings-and-the-cost-of-a-continuous-common-metric-clock.md'):break
+              time.sleep(43)
+          else: raise RuntimeError('prior record pending')
+          for spec in research:
+              try:job(spec)
+              except Exception as e:
+                  print("SCIENCE_ERROR",spec[1],repr(e),flush=True)
+                  if "RULE_CHANGED" in str(e):raise
+          
+          
+          
+          
+          local_data={}
+          
+          for j in range(49):
+              pull()
+              if "Simplify table delimiters" in read(topic+"log.md"):break
+              time.sleep(38)
+          else: raise RuntimeError("Table comparison not complete")
+          for v in json.loads(r'''[{"num":2458,"message":"A finite physical jet test of the two cell potentials with both parities","entry":"[R2458](results/R2458-a-finite-physical-jet-test-of-the-two-cell-potentials-with-both-parities.md) 两奇偶合算并重建完整有限位置二喷，1/16 的两环六点度量均低于 .01 ppb，但两内点主曲率超过 3.7，尚缺整片拼接。","log":"Use both periods and include the true frame, inverse phase derivatives and the full finite quadratic metric cost at individual slow labels.","files":[{"path":"results/R2458-a-finite-physical-jet-test-of-the-two-cell-potentials-with-both-parities.md","body":"# R2458. A finite physical jet test of the two cell potentials with both parities\n\nUse the two R2410 potentials on the **entire** finite defect at a fixed slow label. Include both sine and cosine modes for every nonzero frequency up to the square cutoff $m=0,2,4,6$, with one of each sign pair. In the program the array named odd now contains both parities and the separate even placeholder is zero. Use both periods of R2346, the pointwise mixed completion of R2406, and the two R2410 grids. This is a trial of actual jets of the position near a label, with no slow interpolation of the solved potentials between labels.\n\n**How to realize the new jet.** Fix the Fourier-interpolated solutions $w,Z_1,Z_2$ on the inverse phase torus. At the chosen slow point freeze the coefficients of the torus change $T$, including its two amplitudes and mixed curvature. In a neighborhood use inverse phases\n$$\n \\chi=T^{-1}((u,v)/h)\n$$\nwith the actual slowly varying characteristic phase functions and arbitrary constant fast offsets. Add the position\n$$\n -10^{-9}\\big(w(\\chi)N+h Z_1(\\chi)X+h Z_2(\\chi)Y\\big)\n$$\nwhere $N,X,Y$ use the slowly varying normal and dual frame of the compressed carrier, as interpolated in the original construction. The original wave in this sum continues to use its full slow data. For the new term compute $R=D\\chi=(DT)^{-1}D(u,v)/h$ and\n$$\n \\chi_{ij}=(DT)^{-1}\\big((u,v)_{ij}/h-D^2T[R_i,R_j]\\big).\n$$\nCombine the Fourier derivatives and all frame terms by the product rule. Use the complete quadratic metric increment and recompute principal curvatures from the new first and second derivatives. Thus the final column pairs below price the nonlinear positions, including the change of normal. Each offset defines a local jet. The table takes maxima over the $123^2$ inverse labels after training the potentials at $41^2$ and uses the full unit correction at degree six.\n\nTake R2399's two annuli, compression and smooth wave limiter. At unit strength, the labels for each annulus are the largest raw R2151 error on its core, the largest on its transition with taper above .15 and a fixed interior probe (zero-based radial index 52 and angular index 26). Entries are **ppb against the full original initial metric / maximum absolute curvature**. The objective of the cell fit itself was against the tapered target. The physical test adds the remaining target difference back.\n\nTime|Wide core|Wide transition|Wide interior|Narrow core|Narrow transition|Narrow interior\n---:|---:|---:|---:|---:|---:|---:\n0.0078125|0.030041/2.5459|2.071853/1.2354|0.020105/3.5491|0.025228/1.8854|5.625594/1.8227|0.032475/3.5175\n0.0625|0.007929/2.3182|0.005991/2.3228|0.003773/3.9669|0.008314/2.3007|0.006313/2.3015|0.004392/3.7886\n0.1875|0.029631/1.4083|0.032609/1.4039|0.005361/3.3977|0.026938/1.4528|1.656452/1.3139|0.007761/3.3395\n0.375|0.033661/1.2928|1.124671/1.2110|0.003378/2.7472|0.007737/2.3311|1.381449/2.0710|0.006951/2.7005\n0.51953125|0.005419/2.4481|0.004397/2.4432|0.010460/2.2119|0.012866/1.4890|0.004537/1.4831|0.009445/2.1523\n0.8125|0.011358/2.2297|0.262960/3.0825|0.002217/2.2448|0.007434/2.9618|0.847720/3.1129|0.012530/2.2259\n1.0|0.062251/3.6141|0.080526/3.6418|0.029715/2.6636|0.248404/3.6786|1.260858/3.6943|0.041404/2.6747\n\nAt $t=1/16$ all six metric tests now fall below .01 ppb. The two interior curvatures exceed 3.7. At .51953125 the wide interior gives .010460 ppb even though both original maxima are reduced below .00542 ppb. The joint curvature and metric target still needs work even at these isolated probes. The reported offsets need no extension across probes for this calculation. For a whole annulus the slow variation and derivatives of the recovered fields have to be paid as well.\n\nUse the [source](https://github.com/Rogerhu12/math-research-public/blob/6deb6f0b23913adb86145492153c594f53e0e230/.github/workflows/larger-6b811939-finite-cell-reconstruction.yml) at [run 48938119437](https://github.com/Rogerhu12/math-research-public/actions/runs/48938119437). The same run also includes the $75^2$ smaller phase grid and strengths .4 and .12. Section, time and SHA-256 of the corresponding finite-wave JSON\n\n~~~text\n0 0.0078125 0189fcbd6c37f9814dac5bc375c9b09837356d98f4342c326e1676dce5541454\n1 0.0625 2fd9baaf797fe5649d56d74a2269e16f4497caed22ce85cc5ef679b212b0fe17\n2 0.1875 a39761a20ee36be0902dc8c4af3abdca8949c90807b406416b3ace5e5db32ef3\n3 0.375 a8aa23c049653cb6452b24b08befa6f4ffd888ac70a8e0d1b9f5e5a82c28b3f4\n4 0.51953125 30113c756b018bf8c455a2b7348e1f64648ced39f65d3c9f3f74f36e0d7a78bf\n5 0.8125 79377ba908ca8abb40e50d948f4e46f897ae7544c9c6f5250febb2eac30dacb5\n6 1.0 1e34178d7119dc0117bfca3b372f8652cac236b38c0a3889891a6cfcab44d0b0\n~~~\n"}]},{"num":2486,"message":"Finer radial and angular tests on the same full normal reference","entry":"[R2486](results/R2486-finer-radial-and-angular-tests-on-the-same-full-normal-reference.md) 固定 R2438 第 1 组初度量十一钟比较，末钟峰 .302914 降至 .088936 ppb，细径向与高角阶两组最高都回到 .972 的肩部。","log":"Freeze the same full normal reference and test radial and angular alternatives on eleven clocks including the extra .972 shoulder contact.","files":[{"path":"results/R2486-finer-radial-and-angular-tests-on-the-same-full-normal-reference.md","body":"# R2486. Finer radial and angular tests on the same full normal reference\n\nUse R2246 section 3, R2354 section 0 and R2438 section 1 including its 1260-column initial shape. These **same three layers** with all cubic predictor nodes and the same initial Gram are held throughout. Each added position is zero initially. Compare three whole-sphere physical discretizations (shoulder cells, disk cells, angular order, radial grading)\n\n- A $(188,136,63,.681)$\n- B $(272,211,68,.764)$\n- C $(253,181,86,.805)$\n\nB and C are alternatives. B has higher radial resolution, C has higher angular order. Use the same ten R2366 steps and audit as R2482 with five and seven radial probes at .5 and .367 respectively and $3L+5$ and $4L+9$ angular probes plus axes. The two numbers in each entry give independent relative spectral peak / RMS Frobenius error in ppb.\n\nTime|A|B|C\n---:|---:|---:|---:\n0.622|0.202774/0.040549|0.058801/0.029616|0.080874/0.031361\n0.735|0.206990/0.036534|0.060731/0.031424|0.077185/0.032263\n0.776|0.221403/0.038568|0.066796/0.033148|0.080795/0.033958\n0.916|0.271601/0.061150|0.105892/0.058108|0.109617/0.058397\n1|0.302914/0.032747|0.088936/0.028597|0.109506/0.023183\n0.015225383132953851|0.039620/0.016016|0.033376/0.013871|0.024818/0.011274\n0.51953125|0.144071/0.026068|0.041486/0.021327|0.057067/0.022008\n0.693|0.192516/0.036395|0.057163/0.026870|0.080090/0.028650\n0.856|0.251281/0.066929|0.106562/0.063405|0.112727/0.063764\n0.8809|0.259107/0.044544|0.076867/0.040696|0.095628/0.040981\n0.972|0.294109/0.084170|0.153208/0.080695|0.150039/0.080140\n\nNine of the A maxima land on a single disk row at normalized radius .99575507. At the final time B reduces the peak from .302914 to .088936. C reaches the smaller final RMS .023183 but still peaks above .1095. The largest test in both B and C is at .972, outside the positive clocks of R2438. Both peaks are back on the shoulder, at $(1.15287,1.54490)$ and $(1.60935,1.54573)$ respectively. The RMS exceeds .080 in both cases. A correction confined to the immediate polar rim would leave those errors. The measured absolute principal curvatures are below 3.01445 including the initial positions. The controls do not establish a uniform estimate over time.\n\nUse the [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/277ffb6d26da237d6fcebedfaf7819138028515b/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48938207708](https://github.com/Rogerhu12/math-research-public/actions/runs/48938207708) after reproducing the indicated R2438 layers. Even sections use the first five times and odd sections the final six. Section, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256\n\n~~~text\n0 f7cc134b720470ab86f8c916255b7200219b8e5c80c4abc48b95e02cf0dd3287 16602043483 41e1ab9649402657cc8912ae304079488f31fe884d07014bbf3f4c48f452e89e\n1 4eef77e9cc3988928938a0b8ed7b4af33e4178c0c0d205348912b76bc8dbe41c 16601992840 003fe3387e0763347aa2ba473f93f1a8b89383aa62e64f45c1b81d498d004770\n2 ee723466904aa7dee48b785824dfd712f508be0cc55a4f8343b4c989c287b031 16603060416 b16f52578ca548cb35a95c324677669be40ac359d650d75464d21910a4f290cb\n3 7a8bced36bb860b51a5194be0c2e2c55d317c05c9758b29ff751a4623e5eaa0d 16601864909 485eb187fb5b016314785bcb9c7e7b689796b0ba80cc03f22ceadd4677459b8b\n4 70210d948d91217cf61298f43cd36ae36e412e0b137a65879c6ae6d924013c19 16602144069 1097e2f25facbdfbd2d162511895bc56aed9b90faee7d9e2c1690b5018a6f86d\n5 19fb4bddf3e7f398459da582b8055f1d57a06cbe4c8039500d9478ebfc3a4a31 16602304268 079c04723e1d3d4033592bbd15e5e94b6a565c10f7756bddcbb613b97af745ba\n~~~\n"}]},{"num":2469,"message":"Two isolated simple cap contacts at two clocks","entry":"[R2469](results/R2469-two-isolated-simple-cap-contacts-at-two-clocks.md) 初时和 5/256 的四个盘内特征相切点均经 320 位区间收缩证为单根，得到非零斜率差导数。","log":"Verify uniqueness and simplicity of both local parabolic contacts at two actual times using the native Hermite cells.","files":[{"path":"results/R2469-two-isolated-simple-cap-contacts-at-two-clocks.md","body":"# R2469. Two strictly isolated simple characteristic contacts on an R2151 cap at two clocks\n\nIn ordinary polar material coordinates let $n=F_r\\times F_q$, $L=n\\cdot F_{rr}$, $M=n\\cdot F_{rq}$, $N=n\\cdot F_{qq}$, $D=LN-M^2$, and $H=(-M,L)\\cdot dD$. Below each indicated center is enclosed by a coordinate box with half-width less than $1.491\\,10^{-8}$, including the rounding of the reported centers. At both clocks each box lies strictly inside a single analytic Hermite cell. The 320-bit Krawczyk contraction gives exactly one zero of $(D,H)$ in each box.\n\n| Clock | Center $r,q$ | $\\det \\partial(D,H)/\\partial(r,q)$ | $\\partial_r K$ |\n|---:|---|---|---|\n| 0 | 1.052107955698, .791864309513 | [−1231.563,−1231.495] | [.801208,.801238] |\n| 0 | .503928859992, .777213327265 | [2.96950,2.96972]$\\,10^{-5}$ | [−.074005,−.074003] |\n| 5/256 | 1.052126756713, .791676890421 | [−1233.270,−1233.203] | [.801215,.801245] |\n| 5/256 | .503922834128, .777904985303 | [2.97312,2.97334]$\\,10^{-5}$ | [−.073779,−.073776] |\n\nAll four $L$ intervals exclude zero. Thus $D=0$ is locally $r=\\gamma(q)$, and the null line has slope $-M/L$. At contact, the derivative in $q$ of $-M/L-\\gamma'$ equals $\\det \\partial(D,H)/(L D_r^2)$. It is nonzero in every row. The material symmetry gives the corresponding two local contacts on each of the eight reflected cap-island copies. The table establishes existence and local uniqueness. It does not count any additional contacts elsewhere or identify the moving branches between the clocks.\n\nPublic run 48935002153, jobs 150506085136 and 150506085422, workflow commit 991b14089d4cf4dae71b1ab0ceea77b92b261602. The two result files have SHA-256 5a5e76fd87999a024a61d6c3b4be5ac59edc34a416b811ece56a3134a4d572a0 and 542cb8bb9f328b6d7c73de3e9afe035472286e9d4c4134623af9323d99cba547. The candidate search only seeds the interval contractions.\n"}]},{"num":2439,"message":"Complete ambient position refinement on the actual closed movie","entry":"[R2439](results/R2439-complete-ambient-position-refinement-on-the-actual-closed-movie.md) 真实整球三维样条在去重 148 钟峰 2.562352、2.472486、2.267588 ppb，24 nm 控制盒保全时几何。","log":"Use one joined set of ambient coefficients at 148 distinct times. Verify the time-continuous geometric budget and compare all three independent grids.","files":[{"path":"results/R2439-complete-ambient-position-refinement-on-the-actual-closed-movie.md","body":"# R2439. 真实闭球上三维世界样条的空间与时间加密\n\n在 R2151 原初面、全部材料坐标及原时段上，令 $Q_t=P_t+10^{-9}Y_t(P_t)$，用三分量独立的三次张量 B 样条拟合世界位移。最细级在 148 个检验时刻、每时刻跨肩与盘的 17,680 个材料位置上的真实相对谱峰为 **2.26758721 ppb**，原面同层检验峰为 2.56441856 ppb。三个级别是实际空间运动，以下加密数值没有控制网格间的余量。\n\n| 每正半轴等距格数 | 每时系数槽数 | 原训练时钟 | 第一时间段峰 | 第二段峰 | 第三段峰 | 第四段峰 |\n|---:|---:|---:|---:|---:|---:|---:|\n|6|1536|13|2.562352|2.355493|1.499398|1.293366|\n|12|8232|25|2.472486|2.358970|1.441914|1.600781|\n|24|52728|49|2.267588|2.240379|1.341437|1.653254|\n\n每层四片按序输出 38、37、38、38 行，共 151 行；三个公共分界各去重一次，留下 148 个不同检验钟。各级总体网格峰都在首片内部，按左片优先去重后总体峰值不变。四段分界是 $0,5/256,1/8,.51953125,1$。细级最大值在 $t=.017378316566476926,\\ x=1.4195486998310323,\\ q=.5372691195347027,\\ z=.3800131894841435$，该时钟的原最大值为 2.50045077。在 $t=.015225383132953851$ 同比由 2.55838047 降至 2.23819298。在末时钟，细级由 1.08244612 上升至 1.11143279。细级最大世界位移观测值为 $0.744\\,10^{-9}$ 以下，白化后的材料导数 Frobenius 范数观测值为 $9.849\\,10^{-9}$ 以下。\n\n**实际位置和同一时间轨道。** 每轴在 $[-2.1,2.1]$ 端点夹持；按世界三个镜面反射，位移作普通向量变换。所有控制绝对值至多 24，奇反射的中线控制为零。样条在整个世界轴上以同一结列求值，零平面仅对应普通单内结，故跨面有连续二阶导数。镜射是控制值上的线性约束。程序以固定初度量白化原切阵 $J$，求出 $V=J(DY)^\\top$（切阵按行），在 ppb 中计算 $10^9(JJ^\\top-I)+JV^\\top+VJ^\\top+10^{-9}VV^\\top$。实际程序对首项先在原材料基相减再白化以减舍入。求解仅在迭代中使用线性近似；上表重新计算完整有限 Gram。每个训练钟作五轮加权最小二乘和有限步长搜索。\n\n取每个已检验时钟在本段实际使用的系数，重复分界取左段；按这 148 个向量分段线性插值，给出明确的一条空间 $C^2$、时间强 $C^2$ 连续的实际运动。即使独立机器在分界有舍入差，这一定义仍复现各唯一检验钟中的所选样本。原表的分段最大值保守地包含了分界两方。初控制为零，保持 $P_0$ 与初度量。\n\n**全时几何预算。** 在立方体内，记 $a=24\\,10^{-9}$，$h=2.1/24$。非负样条基的分割恒等式给出各坐标位移 $\\le a$，一阶偏导 $\\le6a/h$，纯二阶 $\\le24a/h^2$、混合二阶 $\\le36a/h^2$。故欧氏算子界分别 $<5\\,10^{-6},.00059$。R2371 给出 $|P|<1.805447$。由 R2431 的两点估计，整时嵌入且 reach 至少\n$$\n .3308(1-5\\,10^{-6})^2/(1+5\\,10^{-6}+.3308\\times.00059)>.33070>.1D_0 .\n$$\n修正后两实际位移各只损失 $\\sqrt3a$，分别仍 $>.6636544,\\ >.0653544$。这个全时间论证没有用接触点的抽样曲率。将误差压到 $.01$ ppb 仍需新的实际位置与独立连续误差界。\n\n**复算。** 公共 [Actions 48937813675](https://github.com/Rogerhu12/math-research-public/actions/runs/48937813675) 的 12 片均成功。含完整 Python、依赖锁与输入恢复的 [固定工作流](https://github.com/Rogerhu12/math-research-public/blob/ab1613c223c21e398148d334ca87f1936b012d8c/.github/workflows/larger-6b811939-complete-global-ambient-world-field-fits-for-the-true-movie.yml)。分片 $i=4\\,{\\rm level}+{\\rm slab}$，归档名 `r2439-whole-ambient-field-i`。依次为 `ambient-i.npz` 系数与 `ambient-i.json` 全部观测的 SHA-256。\n\n| i | NPZ | JSON |\n|---:|---|---|\n| 0 | `0b28ac4c83c221df5942611c04214d36f1cdc4929f6ea2d99a2c5f77c6f8daca` | `8d166e0f7207c2e3e4f5c2d5e8b9185349d4da2063068ffc1816e1d1b347d02d` |\n| 1 | `7073b5f0f44cd7716831c820adbd3a1d1424b0e05c74042c23a8fb12c0fee4f6` | `295c3ef8e710d13be718ff2ee54adeba4b6e4892966473cd2f64d05a68db4f6c` |\n| 2 | `386f7f639f135e49dae9f14557fa66d495aa66973ee743efe14d7fc6e262124a` | `bb0a5fbea5b8c1b50a149e5ebf75a57cf662f2079b76d66821c507782326bb61` |\n| 3 | `558127c19bb026ae04ed0ad13850fc5e7e3581e0c8231af68ebd986aada85d11` | `b021f3e24cb2bc1f7b3a08d41ce0c6d06fe92cce11e273cf3643cf23a0c455f4` |\n| 4 | `6093c0b97e3bf21b0bc4e75f4a33a7bae2063978a7277894eb6ae32cf9561f81` | `b11909ce1e3e4d08cb7835e995d448d4d51266a6d4a295ddf17768e770d72430` |\n| 5 | `14adf76b5045f09ab83b19e33baec9daee413ed2e1d72b3d151da3ab6a8feff8` | `46f5ef37830922c63ece1bf90eef5f83bb1316fe815b85747b9216de5ef7606d` |\n| 6 | `57ba195a514457d7b09415fce29eabb3890abc96bc8557da94022c0cded04dbb` | `befa529ac37841491f4646082ca90be0023fbf3f145b7e5915fd3d97fca20141` |\n| 7 | `77f4d28c2eb451bf548b0f3f63401161984ee342eefddd73dffbf1f30497bc66` | `b0ca08a9bc81ea98cb404a675f869d588b59b157607168800f327544d2b49a48` |\n| 8 | `e0ba98aeecd9811c4879c674a6e86ad3078b5ae05a513bdcd4736910504ca33a` | `67c28b06c2c6a725ad406428eb71f559e05773c07100065f58616deeae5c1974` |\n| 9 | `ab324000ccd7d273e689d619be665d039693e374fb63497dc046cfdc3973ba27` | `40fbe9bcb5a684b77d453f8def17f2c8509869a7bbd4aeccc6efe76623ce6b10` |\n| 10 | `5e1c7bdde2768043b536ee9442f4b6aa574761b4955e553bd8b96bad9a1e08b9` | `fd2864b6f9039ac638e7bce94a862f09329d074ad7f96b97bd9a159498e992ad` |\n| 11 | `6aeca8a6f0a64aa4feb98b77197ddb347d0924e1e273dfbdfdf88179a5ae4f49` | `39905a495e6d1a9495d8e093bb63a391821b989072f25ebb382201704db9c0ef` |\n"}]}]'''):
+              for file in v['files']:
+                  source=file.pop('body');b=source.encode()
+                  oid=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest();local_data[oid]=source;file['sha']=oid
+                  print('DIRECT_SOURCE',file['path'],len(b),oid)
+              post(v)
+          
+          for pack in manifest:
+              for rec in json.loads(blob(pack)):post(rec)
+          
+          NATIVE_WORK
