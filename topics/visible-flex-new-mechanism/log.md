@@ -465,3 +465,5 @@
 - 2026-12-12 01:56:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。 对比旧腰焦违约，修实际首跨及全帽。
 
 - 2026-12-12 01:57:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[对角镜9135维联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#physical-disks-through-a-moving-diagonal-waist-harmonic) 中盘正弦.032时独谱.00066785、内网焦.99481，腰线本身1.05333越界。把边界代数约束入解。 独立实际二喷查价。
+
+- 2026-12-12 02:01:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。 参考中盘随联解变动。

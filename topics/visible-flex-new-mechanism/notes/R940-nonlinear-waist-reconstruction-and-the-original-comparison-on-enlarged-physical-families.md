@@ -395,3 +395,21 @@ $$
  .29872\cdot1.0477\,|K_0(\phi)|\bigg/\left(1+\sum_{i=1}^8 [w_i\cos(2i\phi)+w_{i+8}\sin(2i\phi)]\right).
 $$
 This is the ratio for transverse normal curvature exactly at the waist. In disk order 18, 0, 9 the floating maxima are 0.67462049, 1.0203323, 1.0185506 for the first solve and 0.80834600, 1.0533228, 1.0215797 for the second. The last initial-disk maximum is at $\phi$ near 1.530584. Thus the interior maximum .994810 on its grid misses the limiting contact at the waist. Include the boundary curvature explicitly in further solves. This is a defect of the saved positions at the specified radius, with no exclusion of the diagonal mechanism.
+
+## Exact insertion into the coupled piecewise affine time correction
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/7e7645113b32a549a22f959003cd96464a3b62c2/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/7e7645113b32a549a22f959003cd96464a3b62c2/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48908658373. Keep the cubic spline of the 37 physical parameter rows. Bisect each half-clock correction interval, recording its old value at each new knot. The parameter function and hence all nonlinear geometric data agree for every time at entry by affine interpolation. The recorded maximum parameter difference in a comparison with seven subintervals on each refined interval is below $4.45\cdot10^{-16}$. The dimension increases from 17,473 to 34,006. After this lift the solve moves the central reference along with the physical positions. The end witness now also tests interior sign orbits.
+
+Input annulus/clock-1.npz SHA-256 1d92a55d17335ca45a70db16b90a79403689793e0096bb0c43972f5614b851fc from archive 16586734547 SHA-256 1fc71bf9702cd303e4cd32a5fad05a9ae911e06121d52261313b41f74bc60e41. Output archive 16591381168 SHA-256 5c03a7d988683c98941fe8e5776a2156fa10893156406975e41e8cb3a0ee33bf. clock-0.npz SHA-256 ceee9ce33257ff1240b9de7544d9f854756302c9deeaabb4e297d2b04eed6b91. clock-1.npz SHA-256 29e1e7c23042cfeb50bad869e6e4cad07d50a0cd5f32d60cda1b9a2f76e06d60.
+
+The solve has 34006 variables. The maximum over the per-block best relative directional errors for the half sum of squares is 2.3538379e-9. The focal column uses radius 0.29866. Radius is tested on the initial pose. The clock count includes the reflected half.
+
+|stage|times|relative tensor|focal ratio|cylindrical margin|vertical ratio|initial radius|marked gap|
+|---|---:|---:|---:|---:|---:|---:|---:|
+|input|397|0.0034192178|1.0569329|0.040617709|0.024826912|1.4945989|0.89709572|
+|training 0|109|0.0048108336|0.99601535|0.17939328|0.084536483|1.4938449|0.89732442|
+|test 0|397|0.0048039051|1.0040720|0.13782922|0.060782173|1.4938997|0.89732444|
+|training 1|145|0.0044040861|0.99637212|0.17788955|0.083668249|1.4939942|0.89724553|
+|test 1|397|0.0044277893|0.99635083|0.16652642|0.073561331|1.4940171|0.89724552|
+
+The last independent tensor maximum sample has $(v,\phi,t)=(0.030576000, 0.0000000, 0.0000000)$ and the focal maximum sample has $(v,\phi,t)=(0.0020276364, 1.1936236, 0.38383838)$. The six common Gauss data at the waist and the common log polar curvature in that order are -0.36700718, 0.33405575, -0.14976204, 0.20808969, -0.065664712, 0.068583838, -2.4146431. On this common independent grid the final improvement in sampled focal ratios costs a higher tensor error at the initial disk. The sampled initial radius is still above the cage $5R=1.49330$. The last interior witness at $v=.00057309$ adds less than $1.3\cdot10^{-8}$ over the waist. Nothing here implies a tube or fixed-input convergence.
