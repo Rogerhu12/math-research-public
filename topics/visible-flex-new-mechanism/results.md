@@ -368,3 +368,5 @@
 - R940 已证明 [五姿真峰严格降](results/R940-strict-reduction-of-the-true-five-sphere-supremum-at-the-same-fixed-central-metric.md) 同g同五时，6.66786<新全域峰<7.48<8.47424<旧峰<9.6 ppm。D₀<2.986228、管≥.298654、末腰差>.89645109378，近末双距。续降峰及补隙。
 
 - R940 已证明 [整时接缝真下降](results/R940-strict-decrease-of-any-small-whole-time-cauchy-mismatch-with-the-exterior-held-fixed.md) 实外环固定，三闭合余为二阶；整边全时小非零法导差都可用单一g内改的精确盘族真降。缺统一步长、真实远端接入。
+
+- [整时三镜十二边的定宽共同邻域](results/R940-three-reflection-mirrors-give-one-marked-neighborhood-of-certified-width-on-an-entire-thick-sphere-movie.md)包含六个真顶点与四个腰标。对自由平靶半宽 .000070 内严低于 .935 ppm，改与本物初度量比较可取半宽 .000050、误低于 .982 ppm。八个余盘面待接。
