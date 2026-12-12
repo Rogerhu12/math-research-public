@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：a52d7c9c662308ffe8b4b4a8d794efe25e901cee。
+最近读过 README 的提交：5e8cd30ec6fc1818b30bbce98eba65dc145d7a48。
 
 ## 近期已证明
+
+- [**R2119-integrality-from-cross-ramification-and-the-remaining-quadratic-conductor**](results/R2119-integrality-from-cross-ramification-and-the-remaining-quadratic-conductor.md) 已证明。若另一原非裂素数 r≥5 在原大素数 p 的 Cartan 域中分歧，且去 r 后的判别式小于 (pr)^{1/2−η}，则 j 必整。更一般地控制多素数的实际外号乘积。无需各二次域相同，也无需实二次关系。
 
 - [**R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol**](results/R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol.md) 已证明。在椭圆曲线平方上，用一张行列式为 p 幂的矩阵推前 Sharifi–Venkatesh 的基本边，得到到任一较低层的整系数转移公式。横向 p 挠偏移的所有平滑符号在任意深度逐值自动为零，不仅其上同调类为零。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-an-absolute-cutoff-for-all-primitive-torsion-transitivity-including-even-levels**](results/R2119-an-absolute-cutoff-for-all-primitive-torsion-transitivity-including-even-levels.md) 已证明。对每条有理非 CM 曲线，任意分母，所有按整除关系极小的本原挠点不传递次数皆有绝对上界，包括偶数和任意重数。给任一已传递的层添入任意个充分大素数及其幂，仍然传递。
 
-- [**R2119-one-steinberg-place-and-every-even-product-of-principal-types**](results/R2119-one-steinberg-place-and-every-even-product-of-principal-types.md) 已证明。任意奇无平方 M>1 的各个指定正则主系，局部符号乘积为正。再指定任意互素素数 s（含 2,3）为乘法约化型。sM 充分大时，精确级 sM² 上必有 W_s=−1 且中心非零的新形式。第二尖的误差为 O_ε((sM)^{−1/2+ε})。
-
 ## 当前缺口和工作文件
 
-平滑后的组合消失尚未给出全部原比值的消失，特别要分离带有形变首位的未平滑分量。
+无交叉分歧或去掉交叉素数后的导子过大时仍须寻找新限制。孤立大素数上的单个外号在自身素数处未分歧。
 
-比较不同循环同源度的平滑算子，检查在首位形变空间中是否仍可出现未被检测的分量。
+把此实际导子条件与全阶传递和完整塔的交域计算结合，寻找变化外号能够强制的分歧。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-integrality-from-cross-ramification-and-the-remaining-quadratic-conductor**](results/R2119-integrality-from-cross-ramification-and-the-remaining-quadratic-conductor.md) 已证明。若另一原非裂素数 r≥5 在原大素数 p 的 Cartan 域中分歧，且去 r 后的判别式小于 (pr)^{1/2−η}，则 j 必整。更一般地控制多素数的实际外号乘积。无需各二次域相同，也无需实二次关系。
+
+无交叉分歧或去掉交叉素数后的导子过大时仍须寻找新限制。孤立大素数上的单个外号在自身素数处未分歧。 把此实际导子条件与全阶传递和完整塔的交域计算结合，寻找变化外号能够强制的分歧。
+
 [**R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol**](results/R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol.md) 已证明。在椭圆曲线平方上，用一张行列式为 p 幂的矩阵推前 Sharifi–Venkatesh 的基本边，得到到任一较低层的整系数转移公式。横向 p 挠偏移的所有平滑符号在任意深度逐值自动为零，不仅其上同调类为零。
 
 平滑后的组合消失尚未给出全部原比值的消失，特别要分离带有形变首位的未平滑分量。 比较不同循环同源度的平滑算子，检查在首位形变空间中是否仍可出现未被检测的分量。
