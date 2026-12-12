@@ -1,0 +1,26 @@
+{
+  "order": 48,
+  "audit_order": 75,
+  "level": 3,
+  "audit_level": 4,
+  "times": 13,
+  "audit_times": 33,
+  "steps": 6,
+  "fd": 0.000001,
+  "initial_diameter_bound": 7.1058,
+  "levels": [
+    2,
+    3,
+    2,
+    3,
+    4,
+    4
+  ],
+  "metric_rows": 56,
+  "focal_rows": 48,
+  "focal_guard": 0.9975,
+  "sign_guard": 0.00025,
+  "mass_weight": 0.35,
+  "physical_trust": 0.0006,
+  "material_trust": 0.004
+}
