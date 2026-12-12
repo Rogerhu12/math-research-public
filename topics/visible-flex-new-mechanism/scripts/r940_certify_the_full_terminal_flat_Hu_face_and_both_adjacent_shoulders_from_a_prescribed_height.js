@@ -145,7 +145,24 @@ function huTerminalHeightSweep(base, initial, options={}) {
  }
  return {shape,scale,width,steps,sides,summary,bands};
 }
-module.exports={certifyHuTerminalHeight,huTerminalHeightSweep};
+function certifyAllOpeningHuStrips(geometry, radialCells=1600, widthMillionths=58500){
+ const {I,Q,one,zero,add,sub,mul,div,root,sq,scale,k,R,data}=geometry;
+ const width=Q(widthMillionths,1000000),dv=div(width,I(radialCells));
+ let J=one,arc=zero,sectionCurvature=0,maxSlope=0,materialError=0;
+ for(let j=0;j<radialCells;j++){
+  const l=mul(I(j),dv),h=mul(I(j+1),dv),v=[Math.max(0,l[0]),h[1]];
+  const d=data(v,h[1]<.007),slope=div(d.jp,k),zp=root(sub(one,sq(slope)));
+  const curvature=div(d.jpp,mul(k,zp)),inside=add(J,mul([0,dv[1]],d.Jv));
+  materialError=Math.max(materialError,sub(one,div(one,sq(inside)))[1]);
+  sectionCurvature=Math.max(sectionCurvature,curvature[1]);
+  maxSlope=Math.max(maxSlope,Math.abs(slope[0]),Math.abs(slope[1]));
+  J=add(J,mul(dv,d.Jv));arc=add(arc,mul(dv,d.H));
+ }
+ const supportRadius=Q(31,100),longitudinalLimit=div(one,k);
+ if(!(supportRadius[1]<longitudinalLimit[0]&&mul(supportRadius,I(sectionCurvature))[1]<1))throw Error('radius exceeds one of the two convex support windows');
+ return {radialCells,widthMillionths,arc,J,materialError,maxSlope,sectionCurvature,commonRollingRadius:supportRadius,focalAndOrderedFootRatio:div(R,supportRadius)[1]};
+}
+module.exports={certifyHuTerminalHeight,huTerminalHeightSweep,certifyAllOpeningHuStrips};
 if(require.main===module){
  const geometry=actualMeridian(3200,0,true);
  const result=certifyHuTerminalHeight(geometry,1800,160,69);
@@ -153,5 +170,7 @@ if(require.main===module){
       result.arcWidth[0]>.0689978 && result.nuLower>.99805))throw Error('terminal strip certificate failed');
  const flatError=geometry.sub(geometry.one,geometry.div(geometry.one,geometry.sq(result.J)));
  if(!(flatError[0]>4.e-6))throw Error('flat comparison unresolved');
- console.log(JSON.stringify(result));
+ const moving=certifyAllOpeningHuStrips(geometry,1800,58900);
+ if(!(moving.materialError<.992e-6 && moving.arc[0]>.0588984 && moving.focalAndOrderedFootRatio<.872))throw Error('all-time opening window failed');
+ console.log(JSON.stringify({terminal:result,allTime:moving}));
 }
