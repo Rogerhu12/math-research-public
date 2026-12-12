@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field**](results/R2119-successive-rotation-coincidences-force-unramified-cubic-rank-in-the-original-field.md) 已证明。原始 r,z,r³,z³,… 相邻两组三次旋转都退化为单一立方类时，后一组在 L 中三以外全部不分歧。固定长度下所有这样的 z 列、r 列分别独立，二挠符号非平凡时两列直和。扣除三上局部维数后均进入真极点全分裂的无分歧类群商。
+
 - [**R2119-a-second-cubic-field-in-each-dimension-of-the-raw-rotation-module**](results/R2119-a-second-cubic-field-in-each-dimension-of-the-raw-rotation-module.md) 已证明。三种旋转模维数全部给出第二个独立三次域，在每个真极点有局部一次因子。维数一和三的二次符号为 εδ，维数二为 ε。维数一时判别式随 p 一致趋于无穷；一和二的新增三次分歧强迫三个比值同时约化为三次单位根。
 
 - [**R2119-one-common-four-point-halving-torsor-for-the-two-rational-companions**](results/R2119-one-common-four-point-halving-torsor-for-the-two-rational-companions.md) 已证明。正号三分点与负号有理点在二挠识别下有同一二分 Kummer 类。四个半点组成相同 Galois 集，恰为显式四次式 W 的四根；两者同时可二分当且仅当 t 落在同一个四次有理映射的像内。
