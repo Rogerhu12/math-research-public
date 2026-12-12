@@ -377,3 +377,5 @@
 - R940 [全域三角网距离与初径](results/R940-projecting-a-winding-triangle-sphere-gives-continuous-intrinsic-distance-calibrations-and-diameter-bounds-after-physical-changes.md)：两层(1.25,.35)物的原三标虽过六个必要窗，若守题管，初1–2内距>6.82589090、终有向短路强制共同误>.00249。另一次第三物形层修焦，真D₀<7.19507350、双签>2.166284728、去标>.16015870；整时线性归一桥只证管>.0429077088，另一瞬时Steiner归一桥29时独焦.98091436。该三层物同三标的六个有向内距已证，1–2边迫误>.00255733709，1–3反向迫误>.25183803075。 [截断距标签名的整球投影](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)用有限真锚的距离像恢复一个全局材料微分同胚；三条正则距离的eikonal给相对谱显式上界，当前真实物仍需认证整像及切面角。
 
 - [两件实环的全时管与同靶下降；末端一材点的非共形严下界](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)。
+
+- R940 已证明 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。

@@ -401,3 +401,5 @@
 - 2026-12-12 07:33:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[新静混合118弦](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#affine-physical-intervals-selected-for-the-new-positive-mixture) 度18场383时独谱815 ppm，实弦另95340材点峰858 ppm、焦.99153。全域目标914 ppm。
 
 - 2026-12-12 07:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [截断距标签名的整球投影](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)用有限真锚的距离像恢复一个全局材料微分同胚；三条正则距离的eikonal给相对谱显式上界，当前真实物仍需认证整像及切面角。 三层实物1–3反向全域内距迫共同误>.251838。
+
+- 2026-12-12 07:40:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。
