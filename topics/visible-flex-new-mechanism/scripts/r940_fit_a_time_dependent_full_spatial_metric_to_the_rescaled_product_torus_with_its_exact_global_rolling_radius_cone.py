@@ -9,7 +9,6 @@ from flint import arb,ctx
 from harm_world import Periods
 import physical_product_coframe_update as law
 from exact_product_metric_window import complete_window
-from actual_continuous_physical_scales import RUN,HASH,REPORT,PARAMETERS
 
 OUT='global_spatial_ellipsoids_of_the_rescaled_product_torus_with_proved_diameter_tube_and_signed_witnesses.json'
 PAR='integer_spatial_matrix_and_inverse_square_scale_on_every_quarter_of_the_closed_product_torus.npz'
@@ -34,13 +33,13 @@ def lohi_int(M):
 def material(t,kn):
     i=min(len(kn)-2,max(0,int(np.searchsorted(kn,t,side='right')-1)))
     return i,(t-kn[i])/(kn[i+1]-kn[i])
-def realized(kn,sol,beta,hd):
+def realized(kn,sol,beta,hd,free_end=False):
     beta_i=int(round(beta*U));D=int(hd[0]);net=[];proof=[]
     for h in range(len(hd)):
         i,z=material(h,kn);v=(1-z)*sol[i]+z*sol[i+1]
         P=np.rint(U*matrix(v)).astype(np.int64)
         delta=int(max(hd[max(0,h-1):min(len(hd),h+2)]))
-        if h in (0,len(hd)-1):P=np.eye(3,dtype=np.int64)*beta_i;l=u=beta_i
+        if h==0 or (h==len(hd)-1 and not free_end):P=np.eye(3,dtype=np.int64)*beta_i;l=u=beta_i
         else:
             l,u=lohi_int(P)
             extra=max(0,(delta*u-2*D*l+D*beta_i+2*D-delta-1)//(2*D-delta),1-l)
@@ -64,15 +63,18 @@ class Rows:
     def add(self,col,val,rhs):
         self.index.extend([len(self.rhs)]*len(col));self.col.extend(col);self.val.extend(val);self.rhs.append(float(rhs))
     def sparse(self):return coo_matrix((self.val,(self.index,self.col)),shape=(len(self.rhs),self.N)).tocsr()
-def fit(kn,hd,unit,samples,hrows,trust,hweight):
+def fit(kn,hd,unit,samples,hrows,trust,hweight,terminal=None):
     n=len(kn);beta=7*n;eps=beta+1;eta=beta+2;N=eta+1
     rows=Rows(N);eye=entries(np.eye(3));mats=np.tile(eye,(n,1));bounds=[]
     for i in range(n):
         bounds.extend([(float(v-trust),float(v+trust)) for v in eye]+[(.58,1.5)])
     bounds.extend([(.82,1.14),(0.,2.),(0.,2.)])
-    for i in (0,n-1):
+    for i in ((0,n-1) if terminal is None else (0,)):
         for k in range(6):
             for sg in (1,-1):rows.add([7*i+k,beta],[sg,-sg*eye[k]],0)
+    if terminal is not None:
+        for val,grad,target in terminal:
+            rows.add([*range(7*(n-1),7*(n-1)+6),beta],[*(-grad),float(grad@eye)],float(val-target))
     cut=[]
     for i in range(n):
         d=max(hd[int(kn[max(0,i-1)]):int(kn[min(n-1,i+1)])+1])/hd[0]
@@ -103,8 +105,9 @@ def fit(kn,hd,unit,samples,hrows,trust,hweight):
         if diff<2.e-7 and niter>=3:break
     if best is None:return None
     return mats,float(best[beta]),history
-def independent(K,hd,unit,all_nets,q,refH,w,c):
-    B=law.Basis(q,*law.SH,1);g,_=law.metric(B.jets(K[0]/law.DEN),B.jets(K[-1]/law.DEN),w);white=np.linalg.inv(np.linalg.cholesky(c*g))
+def independent(K,hd,unit,all_nets,q,refH,w,c,reference=None):
+    ref=K[[0,-1]] if reference is None else reference
+    B=law.Basis(q,*law.SH,1);g,_=law.metric(B.jets(ref[0]/law.DEN),B.jets(ref[1]/law.DEN),w);white=np.linalg.inv(np.linalg.cholesky(c*g))
     hshape=(43,47);bh=law.Basis(law.grid(hshape,.423),*law.SH,1);probe=set(range(0,len(K),13))|{len(K)-1}
     rows=[dict(lower=2.,upper=0.,marked_period=0.,worst=[None,None]) for _ in all_nets]
     def price(t,Z,T0,idx):
@@ -128,6 +131,7 @@ def independent(K,hd,unit,all_nets,q,refH,w,c):
     for rec in rows:rec['peak']=max(1-rec['lower'],rec['upper']-1)
     return rows
 def main():
+    from actual_continuous_physical_scales import RUN,HASH,REPORT,PARAMETERS
     p=Path('previous');o=Path('world');o.mkdir(exist_ok=True);ctx.prec=180
     prev=json.loads((p/REPORT).read_text());world=json.loads((p/law.parent.OUT).read_text());old=json.loads((p/law.OUT).read_text())
     if not prev['finished'] or prev['source']!=48956031723 or prev['zip']!='2ee72bb855324e511714bb9d9aa17bfcaf747291c870e10482cef14b6ba49d34' or not world['entire_tube'] or set(world['certified_slabs'])!=set(range(435)):raise ValueError('different physical scale family')
