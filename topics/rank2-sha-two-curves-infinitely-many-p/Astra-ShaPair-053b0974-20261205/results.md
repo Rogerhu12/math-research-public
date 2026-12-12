@@ -89,3 +89,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.896.** [A translated derivative moment and a simple zero on every even anticyclotomic layer from level four](results/R57-896.md). 选一个不出现在短核里的小分裂素数，平移后相减消掉全部短方向对数项。两原曲线、所有大惰性 p 和全部偶 n≥4 的本原反分圆扭曲恰有一阶零。
 
 - **R57.897.** [Exact coranks above the second layer, including the moving bad prime](results/R57-897.md). 奇层秩零，偶层在系数环上秩一，同一 p 的主部全有限。原 Ш[p] 非零强迫每个偶 n≥4 的有限主部非零。整塔通常余秩的常数项精确为 r+(p−1)c₁+p(p−1)(c₂−1)≤λ。
+
+- **R57.898.** [The critical short directions of the second anticyclotomic layer](results/R57-898.md). 模 p³ 的每个野角陪集，筛去小分裂素数后所有非平凡短方向的倒高度和为 o(1)。允许一个小素数则 O((loglog p)²)，全体为 exp(o(log p/loglog p))。
