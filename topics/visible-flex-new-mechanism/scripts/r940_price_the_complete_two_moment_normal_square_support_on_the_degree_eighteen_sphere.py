@@ -40,21 +40,25 @@ def support_prices(field, reference, area_weight, mesh, options, previous):
         bb = -2*first_A*M*c+first_M**2*U
         cc = first_A*M*M-first_M**2*A
         disc = bb*bb-4*aa*cc
+        unavailable = [first_A, first_M, last] + [np.nan]*11
         if disc <= 0:
-            raise ValueError('two moment support equation has no simple real root')
+            results.append(unavailable)
+            continue
         pivot = -.5*(bb+np.copysign(np.sqrt(disc), bb))
         roots = [pivot/aa, cc/pivot]
         h = min(roots, key=lambda x: abs(x-last))
         scale = first_M/(M-c*h)
         if scale <= 0 or (not previous and abs(h-anchor)>1.e-9):
-            raise ValueError('initial moment branch or positive scale unavailable')
+            results.append(unavailable)
+            continue
         Y = scale*(X-h*W)
         Yu = scale*(Xu-h*Wu)
         Yv = scale*(Xv-h*Wv)
         G0, G1, G2 = dot(Yu, Yu), dot(Yu, Yv), dot(Yv, Yv)
         jacobian = dot(cross(Yv, Yu), N)
         if np.min(jacobian) <= 0:
-            raise ValueError('normal support leaves its regular branch')
+            results.append(unavailable)
+            continue
         L = dot(Yu, Nu)
         mixed1, mixed2 = dot(Yu, Nv), dot(Yv, Nu)
         B = (mixed1+mixed2)/2
@@ -88,13 +92,16 @@ def summarize(clocks, rows, anchors, diameter, out, level):
               'moment_root_slope']
     for i, anchor in enumerate(anchors):
         a = rows[:,i,:]
-        low = a.min(axis=0)
-        high = a.max(axis=0)
+        valid = np.isfinite(a[:,3])
+        low = a[valid].min(axis=0) if np.any(valid) else np.full(a.shape[1],np.nan)
+        high = a[valid].max(axis=0) if np.any(valid) else np.full(a.shape[1],np.nan)
         bounds = {label:[float(low[j+2]),float(high[j+2])]
                   for j,label in enumerate(labels)}
         bounds['initial_diameter_upper'] = diameter+2*abs(anchor)/np.sqrt(3)
         bounds['initial_support'] = anchor
         bounds['half_clocks'] = len(clocks)
+        bounds['regular_root_clocks'] = int(np.count_nonzero(valid))
+        bounds['first_failed_clock'] = None if np.all(valid) else float(clocks[np.flatnonzero(~valid)[0]])
         report.append(bounds)
     np.savez_compressed(out/f't18-normal-square-two-moments-{level}.npz',clocks=clocks,rows=rows)
     return report
