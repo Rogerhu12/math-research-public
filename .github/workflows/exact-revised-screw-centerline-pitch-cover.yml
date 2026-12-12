@@ -1,0 +1,29 @@
+name: Cover all centerline balls through the revised screw motion
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-new-mechanism/computations/20261212-cover-the-nonlocal-ball-centers-through-every-revised-screw-pitch.json'
+permissions:
+  contents: read
+jobs:
+  cover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 325
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_change_the_initial_screw_pitch_and_the_physical_meridian_after_the_four_ball_failure.js
+            /topics/visible-flex-new-mechanism/scripts/r940_check_the_complete_nonlocal_ordinary_and_opposite_rolling_balls_of_the_revised_screw_meridian.js
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_centerline_rolling_balls_over_the_whole_changed_screw_pitch_interval.js
+            /topics/visible-flex-new-mechanism/computations/20261212-cover-the-nonlocal-ball-centers-through-every-revised-screw-pitch.json
+          sparse-checkout-cone-mode: false
+      - name: Check all dyadic pitch intervals against the same closed periodic circles
+        run: node topics/visible-flex-new-mechanism/scripts/r940_cover_the_centerline_rolling_balls_over_the_whole_changed_screw_pitch_interval.js
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: full-pitch-centerline-ball-cover-${{ github.run_id }}
+          path: screw-pitch-coverage/
+          retention-days: 30
