@@ -1,0 +1,41 @@
+{
+  "order": 64,
+  "normalization_order": 59,
+  "inner_window": 0.15,
+  "times": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "audit_times": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    0.875,
+    1
+  ],
+  "grid": 41,
+  "audit_grid": 65,
+  "steps": 8,
+  "audit_steps": 12,
+  "sub": 4,
+  "fields": 8,
+  "rate": 11,
+  "iterations": 2,
+  "contacts": 15,
+  "guard_contacts": 16,
+  "radius": 0.727055,
+  "guard_grid": 17,
+  "audit_guard_grid": 35,
+  "support_floor": 0.075,
+  "difference": 0.00002,
+  "node_trust": 0.012,
+  "shape_trust": 0.004,
+  "coefficient_cap": 0.008
+}
