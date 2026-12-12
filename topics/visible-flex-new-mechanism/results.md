@@ -369,3 +369,5 @@
 - R940 已证明 [任意有限点整时精确共形控制](results/R940-uniform-simultaneous-prescription-of-finitely-many-conformal-factors-throughout-a-moving-sphere.md) 固定管和因子界，三镜轨道任意连续小改δ，环境C²价O(√δ)，零改时定住；不需时间模。待全域同靶下降与几何余。
 
 - R940 已证明 [三镜球只余法管边界](results/R940-only-the-tube-can-stop-uniform-descent-on-a-three-mirror-sphere-at-one-fixed-initial-metric.md) T18光滑化后改用初面g，全时初面六标冻、同刻双宏统一；整面误趋0或最小管→.29883。不假设梯度模。待控管、实算和固定精化。
+
+- R940 已证明 [Hu 螺旋壳的两口捷径](results/R940-an-intrinsic-shortcut-between-the-two-open-mouths-excludes-all-rigid-placements-of-the-Hu-screw-patch.md)。在改初面上绑住两终材点，螺距 .8、裁口 .46B 时所有刚体摆位与所有共同度量均须误差 >.13900，裁口 .58B 仍须 >.00641。续较窄远壳与非刚性外肩。
