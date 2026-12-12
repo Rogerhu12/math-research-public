@@ -65,6 +65,7 @@ jobs:
           restore 16582677104 138f70d7d320ae6776c20a694b5459f54a2b048ac96506e164e666ff3abde61d parent/original-six-step-geometry
           restore 16589516055 2b9a07011ccd83402a7c1836f96d085a04b24a67e5e14df0f5920652d209bc3b parent/changed-normal-world
           restore 16590769419 44e4c9a52434472816acf034c31847598d8b3524373fea564160e4bc4c7ae23a parent/normal-sphere-contact-addresses
+          restore 16591113359 33930f662469e6dcd66331acc0a575367974376b27d52c5eee9cf4ca0fc5f4d2 parent/normal-sphere-retained-subdivision
       - name: Refine the retained physical addresses
         run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_refine_only_the_true_remaining_contacts_of_the_normal_loop_sphere.py topics/visible-flex-new-mechanism/computations/20261212-refine-the-actual-remaining-tube-addresses-of-the-two-step-normal-sphere.json parent report
       - uses: actions/upload-artifact@v4
