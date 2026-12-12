@@ -73,10 +73,10 @@ for every positive $\epsilon$, as well as $\|U\|_2\le C\|PU\|_2$ on the orthogon
 
 Solve $(PT,PU)=(f,U)$ in the graph completion perpendicular to the kernel for $f$ perpendicular to that kernel. This is coercive by the preceding estimate and the identity holds for every $U$ in the graph. We have $\|T\|_2+\|PT\|_2\le C\|f\|_2$. We also consider a kernel element with $f=0$, retaining its $L^2$ norm in the bounds.
 
-Inductively suppose $T\in H^{s-1}$ for an integer $s\ge1$. Take $J_\tau=\Lambda^s(1+\tau\Lambda)^{-m}$ with $m>2s+6$ on both bundles. Treat $P$ as an off-diagonal block to interpret commutators with the two copies of $J=J_\tau$. Expansion gives
-$
+Inductively suppose $T\in H^{s-1}$ for an integer $s\ge1$. Take $J_\tau=\Lambda^s(1+\tau\Lambda)^{-m}$ with integer $m>2s+6$ on both bundles. Treat $P$ as an off-diagonal block to interpret commutators with the two copies of $J=J_\tau$. Expansion gives
+$$
  \|PJT\|_2^2=\operatorname{Re}(J f,JT)+\|[P,J]T\|_2^2-\operatorname{Re}(PT,[[P,J],J]T).
-$
+$$
 The multiplier has sufficient finite smoothing for all pairings, by density. The following factor estimates avoid any assumption on the unsmoothed $H^s$ norm:
 $$
  \|[P,J_\tau]T\|_2\le C_s\|J_\tau T\|_2,\qquad
