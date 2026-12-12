@@ -349,3 +349,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.771.** [Arbitrarily small exponential cost for the simultaneous integral relations](results/R57-771.md). 每组增添 b 个固定旋转的全部子集乘积。两行整关系的舍入成本至多 exp((2δ_b+o(1))n)，其中 δ_b=O(b²/2^b)，保留分裂迹条件且无需扩大有限处的分母。
 
 - **R57.772.** [Open unit disk solutions with Gaussian integer coefficients outside two fixed inputs](results/R57-772.md). 若 G1 失败，原多项式有两套解析分解，除每套第零组两个固定输入外全部为高斯整系数。所有未旋转输入在整个开单位圆盘上正规可和。保留分裂迹与逐组精确旋转零和，至 n 次仅需 O(log³ n) 个标签。
+
+- **R57.773.** [Impossibility of finite cancellation on the unit disk, and of infinite cancellation with one base](results/R57-773.md). 单位盘上的整解析输入在有限个不同旋转下若和为零，则全部为零。先从椭圆逆函数边界得到有理性，再用 theta 平移交换子证明独立。单个基底的全部整数幂也不能相消。
