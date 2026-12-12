@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2366（Small arithmetic representatives for every virtual radical and a quadratic height cost for replacing them by points）**。混合单侧标量域每个 $N$ 次虚单位类有高度 $\ll N\sqrt d\log(2N)$ 的实整代表。归一 Weil 函数在所有扭点给一致高度误差，非零原类的阿贝尔点代表与小算术代表相差的 $N$ 次幂因子高度至少 $\beta(1-1/e)N^2/2-O(\sqrt d\log N)$。[完整证明](results/R2366-small-arithmetic-representatives-for-every-virtual-radical-and-a-quadratic-height-cost-for-replacing-them-by-points.md)。
+
 - **R2365（The exact complex cost of solving the two-type integral rotation equation below the leading coefficient radius）**。在 $R\le\exp(-\sum_{p\notin S,\ {\rm split}}\log p/(p-1)^2)$ 的复圆盘，以多项式大小的旋转、至多对数幂个未知整射流解真截面的旋转方程。最小整倍数恰是两型主分母，最小复范数的对数除以 $N$ 极限精确等于通过素数的正权和。逐阶同时满足所有局部格，且在严格内盘只有对数幂损失。[完整证明](results/R2365-the-exact-complex-cost-of-solving-the-two-type-integral-rotation-equation-below-the-leading-coefficient-radius.md)。
 
 - **R2364（A controlled local period at the study prime removes one moving point mark and the entire ray modulus）**。容许在研究素数处有可控补偿周期，移动旧点标记由 $r$ 个降至 $r-1$ 个，成功密度为 $p^{-e(s+1)+\min(e,(a-u)_+)}$。普通标量理想类最终主化等价于可造只坏两处的真扭子且补偿周期有统一上界。[完整证明](results/R2364-a-controlled-local-period-at-the-study-prime-removes-one-moving-point-mark-and-the-entire-ray-modulus.md)。
