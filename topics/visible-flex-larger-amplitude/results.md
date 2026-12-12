@@ -55,3 +55,5 @@
 - [R2874](results/R2874-five-global-strict-decreases.md) 固定 B 初面、度量、原始全时域上，真实整球谱峰由线性时序到二、四、八、十六次和有理时序严格连续五次下降，最后小于 16.2 ppb，尚未达求解容差。
 
 - [R2878](results/R2878-four-strict-refinements-after-the-common-initial-change.md) R2698 同一初面上八张过关实物连成完整嵌入路径，整域真峰四次下降至 .183 ppm 以下。略去 .951 补丁时首季和最后六分之一已证厚度。
+
+- [R2882](results/R2882-sharp-reach-for-corrections-on-the-normal-sphere.md) 法向球函数修正使 reach 至多损失 $\|\nabla^2 h+hI\|_\infty$，给出 R2151 上含材料重排的逐时凸充分条件及无损拼接。须解出可行场。
