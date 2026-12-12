@@ -10,9 +10,9 @@ permissions:
 jobs:
   rolling_disk:
     runs-on: ubuntu-latest
-    timeout-minutes: 315
+    timeout-minutes: 350
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
       PYTHONUNBUFFERED: '1'
     steps:
@@ -30,8 +30,20 @@ jobs:
         with:
           python-version: '3.12.14'
       - run: |
-          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
-      - name: Solve the physical map and common metric on both caps
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3 python-flint==0.8.0
+      - name: Restore the actual physical control field
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for delay in 0 75 150 300 600 900 1200 1800; do
+            sleep "$delay"
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16596120587/zip" > parent.zip; then break; fi
+          done
+          echo '138e35a1b0a1548a5aac4790e68ff0c4844bc5384325d1a6a51aa47351f7b0c1  parent.zip' | sha256sum -c -
+          mkdir -p annulus
+          unzip -p parent.zip 'half-1.npz' > 'annulus/half-1.npz'
+          echo '4f31c7ca366914fb6c0b71edda684302ec00936b03aee2e17c423fd1d5452e20  annulus/half-1.npz' | sha256sum -c -
+      - name: Cover the whole physical time series against all nineteen weighted metrics
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
