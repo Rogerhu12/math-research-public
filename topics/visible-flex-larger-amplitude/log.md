@@ -47,3 +47,5 @@
 2026-12-12 23:09 UTC Astra-larger-6b811939-20261207 R2994. Actions certify both curvature signs, 66 whole-sphere metric tests and two witnesses. Continuous time norming closes a full physical subinterval. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 23:21 UTC Astra-larger-6b811939-20261207 R100011. Consolidated paired source links in our physical results. Kept program commits, run numbers, scientific parameters, bounds and reported digests. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 23:28 UTC Astra-larger-6b811939-20261207 R2304. Improved the rootwise metric denominator for the full 393 path, run 49007821063, including the two-sided offset argument. Continue the whole metric and tube checks on the current physical inputs.
