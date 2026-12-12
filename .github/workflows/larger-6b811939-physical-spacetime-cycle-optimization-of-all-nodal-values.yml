@@ -1,0 +1,255 @@
+name: Minimize real spacetime Whitney extension cost by optimizing all physical nodal positions and certifying cycles
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-physical-spacetime-cycle-optimization-of-all-nodal-values.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5]
+      max-parallel: 4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Restore the immutable full-body physical jet and power-center computations
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          pinned=0fea36fa37493546ca6ed950998ed2bf30df63ab
+          git -C rules-main fetch --quiet --depth=1 --filter=blob:none origin "$pinned"
+          git -C rules-main show "$pinned:.github/workflows/larger-6b811939-optimal-spacetime-whitney-extension-of-real-physical-isometry-jets.yml" > exact-whitney.yml
+          python - <<'FIXEDSOURCE'
+          from pathlib import Path
+          from textwrap import dedent
+          src=Path('exact-whitney.yml').read_text()
+          for filename,marker in [('exact_cone.py','EXACTCONE'),('separated.py','DIFFEOGRAM'),('whitney.py','WHITNEYMOVIE')]:
+              head="          cat > "+filename+" <<'"+marker+"'\n"
+              assert src.count(head)==1
+              body=src.split(head,1)[1].split("\n          "+marker+"\n",1)[0]
+              Path(filename).write_text(dedent(body)+'\n')
+          FIXEDSOURCE
+      - name: Recover optimized physical values and audit true held material strain
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > cycles.py <<'CYCLEFIT'
+          """Optimize the physical nodal values by the exact cycle criterion under fixed isometric spatial jets."""
+          import ctypes,hashlib,json,sys,subprocess
+          from pathlib import Path
+          import numpy as np
+          from scipy.spatial import cKDTree
+          import whitney as U
+          F=U.F;S=U.S
+          def engine():
+              src=r'''
+              #include <cmath>
+              #include <vector>
+              #include <algorithm>
+              extern "C" int potentials(int n,int m,const int* ij,const double* data,double L,double* val,int* cycle){
+                  std::fill(val,val+n,0.);
+                  std::vector<double> w0(m),w1(m);
+                  for(int k=0;k<m;k++){double h=.25*(L*data[3*k+1]-data[3*k+2]/L);w0[k]=h+data[3*k];w1[k]=h-data[3*k];}
+                  std::vector<int> prev(n,-1);int change=-1;
+                  for(int it=0;it<n;it++){
+                      change=-1;
+                      for(int k=0;k<m;k++){
+                          int u=ij[2*k],v=ij[2*k+1];double x=val[u]+w0[k],y=val[v]+w1[k];
+                          if(val[v]>x+2.e-13){val[v]=x;prev[v]=u;change=v;}
+                          if(val[u]>y+2.e-13){val[u]=y;prev[u]=v;change=u;}
+                      }
+                      if(change<0)return 0;
+                  }
+                  int u=change;
+                  for(int it=0;it<n;it++){u=prev[u];if(u<0)return -1;}
+                  int first=u,k=0;do{cycle[k++]=u;u=prev[u];if(u<0||k>n)return -1;}while(u!=first);
+                  return k;
+              }
+              '''
+              Path('pot.cc').write_text(src);subprocess.run(['c++','-O3','-std=c++17','-shared','-fPIC','-ffp-contract=off','pot.cc','-o','pot.so'],check=True)
+              fn=ctypes.CDLL('./pot.so').potentials;fn.argtypes=[ctypes.c_int,ctypes.c_int]+[ctypes.c_void_p]*2+[ctypes.c_double]+[ctypes.c_void_p]*2
+              fn.restype=ctypes.c_int
+              return fn
+          def records(x,g,pairs):
+              i,j=pairs.T;r=x[j]-x[i];gg=g[j]-g[i]
+              return np.ascontiguousarray(np.stack((.5*np.einsum('ij,ij->i',g[i]+g[j],r),
+                                                    np.sum(r*r,axis=1),np.sum(gg*gg,axis=1)),axis=1))
+          def cyc(x,g,p):
+              v=np.roll(p,-1);r=x[v]-x[p];alpha=abs(.5*np.einsum('ij,ij->',g[v]+g[p],r))
+              B=np.sum(r*r);D=np.sum((g[v]-g[p])**2)
+              return (2*alpha+np.sqrt(4*alpha*alpha+B*D))/B
+          def allpairs(x,g,f,tree,threshold):
+              amax=float(np.ptp(f));gmax=float(np.linalg.norm(g,axis=1).max());rad=(3*gmax+np.sqrt(9*gmax*gmax+4*amax*threshold))/threshold
+              high=0.;todo=[];tail=0.
+              for i in range(len(x)):
+                  vv=np.asarray(tree.query_ball_point(x,rad*(1+1.e-9)),int);j=vv[vv>i]
+                  if not len(j):continue
+                  r=x[j]-x[i];ds=np.sum(r*r,axis=1);a=(2*(f[i]-f[j])+np.einsum('ij,ij->i',g[i]+g[j],r))/ds
+                  b=np.sum((g[i]-g[j])**2,axis=1)/ds
+                  price=abs(a)+np.sqrt(a*a+b);k=int(np.argmax(price));high=max(high,float(price[k]))
+                  if price[k]>threshold*(1+1.e-9):
+                      for q in np.argsort(price)[-3:]:
+                          if price[q]>threshold:todo.append([i,j[q]])
+              # Outside the radius: Gamma <= 4*range(f)/d²+6*gmax/d <=threshold.
+              return max(high,threshold),todo
+          def symmetry(x,tree):
+              ids=[];sg=[]
+              for a in (-1.,1.):
+                  for b in U.signs:
+                      d,i=tree.query(x*np.r_[a,b]);assert d.max()<2e-8
+                      ids.append(i);sg.append(a*b)
+              return np.array(ids),np.array(sg)
+          def fit(x,G,tree,base,fn):
+              count=len(x);nq=min(23,count);_,near=tree.query(x,k=nq)
+              initial=np.unique(np.sort(np.stack((np.repeat(np.arange(count),nq-1),near[:,1:].ravel()),axis=1),axis=1),axis=0)
+              maps,sign=symmetry(x,tree);fs=[];Ls=[];reports=[]
+              for axis in range(3):
+                  g=G[:,axis];edges=initial.copy();upper=float(base[axis]);best=np.zeros(count);lower=0.;witness={};hist=[]
+                  for turn in range(5):
+                      edges=np.ascontiguousarray(edges,dtype=np.int32);data=records(x,g,edges);lo=max(lower,float(np.sqrt(np.max(data[:,2]/data[:,1]))))
+                      # A two-edge cycle is the exact pairwise gradient lower bound.
+                      k=int(np.argmax(data[:,2]/data[:,1]));witness2=edges[k]
+                      if cyc(x,g,witness2)>=lower:witness={'cycle':witness2.tolist(),'price':float(cyc(x,g,witness2))}
+                      lower=lo;hi=upper*(1+1.e-8)+1.e-9;f=np.zeros(count);loop=np.zeros(count+2,dtype=np.int32)
+                      def solve(lam):return fn(count,len(edges),edges.ctypes.data,data.ctypes.data,float(lam),f.ctypes.data,loop.ctypes.data)
+                      assert solve(hi)==0,(axis,hi)
+                      for _ in range(14):
+                          mid=(lo+hi)/2;k=solve(mid)
+                          if k==0:hi=mid
+                          else:
+                              lo=mid
+                              if k>0:
+                                  p=loop[:k].copy();cut=cyc(x,g,p)
+                                  if cut>lower:lower=float(cut);witness={'cycle':p.tolist(),'price':lower}
+                                  lo=max(lo,lower)
+                      assert solve(hi*(1+1.e-9)+1.e-9)==0
+                      v=np.mean(f[maps]*sign[:,axis,None],axis=0)
+                      test,todo=allpairs(x,g,v,tree,max(hi,1.e-10))
+                      if test<upper:upper=test;best=v.copy()
+                      hist.append([len(edges),lower,hi,test,upper,float(np.max(abs(v))),len(todo)])
+                      if not todo or upper<=lower*(1+.0002):break
+                      edges=np.unique(np.concatenate((edges,np.array(todo,int))),axis=0)
+                  fs.append(best);Ls.append(upper*(1+2.e-9)+2.e-9);reports.append(dict(lower=lower,upper=upper,history=hist,witness=witness))
+                  print('CYCLE_BUDGET',axis,float(base[axis]),lower,upper,np.max(abs(best)),flush=True)
+              return np.array(fs).T,np.array(Ls),reports
+          def main(part):
+              # Reuse the three globally nested physical landmark patterns and both time scalings.
+              level,clock=divmod(part,2);scale=(.5,1.5)[clock];cnt=(10,17,24)[level];ng=(7,9,11)[level]
+              ts=np.unique(np.r_[np.linspace(0,1,ng),.0078125,.015225383132953851,5/256,.0625,.51953125])
+              L,curve=F.C.previous();S.L0=F.X.repaired(S.L0,S.d,S.k);S.Lo=F.X.repaired(S.Lo,S.Do,S.Ko);L=F.X.repaired(L,59,32)
+              coords=U.pool(55,31,35);ev,g,W=F.geometry(coords,L,curve);P=ev(0.)[:,0];ids,os=U.landmarks(P,cnt)
+              site,G=U.sitejets(ts,ev,g,W,ids,os,scale);tree=cKDTree(site);base,mx=U.constants(site,G,tree)
+              vals,budget,proof=fit(site,G,tree,base,engine())
+              print('CYCLE_GLOBAL',part,len(site),np.linalg.norm(base),np.linalg.norm(budget),flush=True)
+              held,_=U.landmarks(P,126);held=np.unique(np.r_[held[~np.isin(held,ids)][:55],ids[:3]])
+              xx,yy,qq=coords
+              for chart,u,ang in [('S',1.3541385696887518,.5131268000863328),('D',.8019022051627388,.8063421144213802),('S',2.03566842255,1.18403723097)]:
+                  i=int(np.argmin(abs((xx if chart=='S' else yy)-u)))+(0 if chart=='S' else len(xx));held=np.unique(np.r_[held,i*len(qq)+int(np.argmin(abs(qq-ang)))])
+              times=np.unique(np.r_[np.linspace(0,1,19),.0078125,.01171875,.015225383132953851,5/256,.03125,.0625,.2730435313490123,.51953125,.7566990905482439,ts]);out=[]
+              for t in times:
+                  z=ev(float(t))[held];J,R,_=U.true_jets(z,g[held],W[held]);rows=[]
+                  for i,j in enumerate(held):
+                      p=np.r_[scale*t,z[i,0]];ds,near=tree.query(p,k=min(16,len(site)))
+                      if t==0:a=np.zeros((3,4));y=np.zeros(3);gap=0.
+                      else:a,y,gap=valued(site,G,tree,mx,budget,p,np.asarray(near),vals)
+                      v=J[i]@a[:,1:].T;h=J[i]@v.T;e=F.spec((R[i]+h+h.T+1.e-9*v@v.T)[None])[0];jn=np.linalg.norm(J[i],ord=2)
+                      delta=(2*jn*(jn+1.e-9*np.linalg.norm(v,ord=2))+1.e-9*jn**2*gap)*gap
+                      if j in ids and t in ts:assert e<=delta+.003,(t,j,e,delta)
+                      rows.append([int(j),float(F.spec(R[i,None])[0]),float(e),float(delta),float(np.linalg.norm(y))])
+                  a=np.array(rows);rec=dict(t=float(t),baseline=float(a[:,1].max()),worst=float(a[:,2].max()),lower=float((a[:,2]-a[:,3]).max()),upper=float((a[:,2]+a[:,3]).max()),points=rows)
+                  out.append(rec);print('CYCLE_HELD',part,t,rec['baseline'],rec['worst'],rec['lower'],rec['upper'],flush=True)
+              doc=Path('cycle-%d.json'%part);doc.write_text(json.dumps(dict(scale=scale,base=base.tolist(),proof=proof,rows=out),separators=(',',':'))+'\n')
+              pack=Path('cycle-%d.npz'%part);np.savez_compressed(pack,sites=site,grads=G,values=vals,budget=budget)
+              print('CYCLE_DONE',part,hashlib.sha256(doc.read_bytes()).hexdigest(),hashlib.sha256(pack.read_bytes()).hexdigest(),flush=True)
+          
+          def valued(s,g,tree,gcap,L,x,near,values):
+              A=[];Y=[];unc=[]
+              for axis,lim in enumerate(L):
+                  vals=[]
+                  for f in (1.,-1.):
+                      ids=near
+                      for it in range(3):
+                          r=s[ids]-x;grad=f*g[ids,axis];v=grad-lim*r
+                          d=np.sum(grad*grad+2*lim*grad*r-lim**2*r*r,axis=1)-4*lim*f*values[ids,axis]
+                          w,lb,ub=U.power(v,d)
+                          B=np.linalg.norm(w)+gcap[axis]
+                          radius=(B+np.sqrt(max(0.,2*B**2-4*lim*np.min(f*values[:,axis])-lb)))/lim*(1+1.e-9)
+                          others=np.asarray(tree.query_ball_point(x,radius),int)
+                          if np.all(np.isin(others,ids)):break
+                          ids=np.union1d(ids,others)
+                      # Certify the primal tail even if the last expansion needed more candidates.
+                      # All points within the final computed radius are tested at the returned w. The remaining power distances are <=lb.
+                      ids=np.union1d(ids,others);r=s[ids]-x;grad=f*g[ids,axis]
+                      corr=np.sum((w-grad)**2+2*lim*(w+grad)*r-lim**2*r*r,axis=1)-4*lim*f*values[ids,axis]
+                      ub=max(ub,float(corr.max()),lb);gap=np.sqrt(max(0.,ub-lb)+1.e-13*(1+abs(ub)+abs(lb)))
+                      vals.append((w,(-ub-lb)/(8*lim),gap))
+                  A.append((vals[0][0]-vals[1][0])/2);Y.append((vals[0][1]-vals[1][1])/2)
+                  unc.append((vals[0][2]+vals[1][2])/2)
+              return np.array(A),np.array(Y),np.linalg.norm(unc)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          CYCLEFIT
+          python -u cycles.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2451-cycle-optimal-physical-values-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/cycle-${{ matrix.part }}.npz
+            ${{ runner.temp }}/cycle-${{ matrix.part }}.json
