@@ -421,3 +421,5 @@
 - R940 已证明 [焦压放大](results/R940-the-three-pressure-blowups-and-the-normal-jet-on-their-entire-support-plane.md) 任切测度只可沿受力线平移不变、常面密度或双零线乘积之和。双向载荷处真二喷为谱符号乘k。续定号奇异部分。
 
 - C. [Widened screw crossing and six independent rigid controls in every return gap](results/R940-an-exact-screw-band-can-be-widened-at-its-two-crossing-strands-and-an-oblique-return-ribbon-has-six-independent-rigid-controls-in-each-gap.md) — exact whole-band metric, initial diameter <6.976110, both marked signs >2.37932, and a forbidden old initial return neighborhood. Substantive geometry and source included.
+
+- C. [Two positive-width torus bands remain beyond two rolling radii for the complete motion](results/R940-a-new-return-annulus-stays-beyond-two-rolling-radii-from-the-entire-exact-screw-strip-for-the-whole-motion.md) — all mixed ordered balls, original focal fraction <.907609 throughout, initial D<7.15, unmarked displacement >.30260 in absolute units, and marked signs >.3327D. The two connecting regions remain outstanding.
