@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-disjoint-allocation-of-simple-central-zeros-and-a-common-cm-generated-quotient**](results/R2119-a-disjoint-allocation-of-simple-central-zeros-and-a-common-cm-generated-quotient.md) 已证明。对每个大 p，有效选出 ≫p/log p 个 D≈p/log p 的惰性基本判别式，每个配 ≫log²p/loglog p 个互不复用的简单中心零点且匹配扭值非零。由这些小判别式的有界整数组合生成一个维数 ≫p log p/loglog p 的确切同秩商。
+
+同一商上每个有理点都对应唯一的有理 Hecke 代数系数。尚未迫使原点在指定因子非零，也未限制系数的分母与局部接触。 继续检验真极点处的有界频率命中，研究提升迹与原有理点在共同商上的比较。
+
 [**R2119-nearly-linear-simultaneous-cm-rank-and-a-weighted-inertia-inequality**](results/R2119-nearly-linear-simultaneous-cm-rank-and-a-weighted-inertia-inequality.md) 已证明。有效选取 ≫p/log p 个惰性判别式，各精确惯性标号上的 CM 迹投影秩按不可约多项式在 2 的赋值加权后，平均至少为族大小的 3/4−o(1)。每个标号上有相应数量的互异简单中心零点。所得整行列式损失界也适用于每个子族。
 
 这是有理秩一系统的联合下界，尚不强制给定原曲线的投影与任一指定的 CM 迹成可控的有理比例。 将这种秩估计与真实有理点的特殊化组合，同时推进模 p² 迹函数的 Hecke 分析。
