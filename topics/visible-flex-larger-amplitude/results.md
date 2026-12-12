@@ -57,3 +57,5 @@
 - [R2529](results/R2529-pure-angular-certification-and-radial-costs-for-the-material-speed-repair.md) 纯角小量足以全时解材料角速方程，径向项仅需有界，给出全部二喷代价。
 
 - [R2533](results/R2533-polar-tangent-scaling-and-regular-physical-frenet-repair-at-both-poles.md) 两极共用微小水平缩放后可严格修复极邻角速，位置修正为三阶，保留二喷。
+
+- [R2547](results/R2547-actual-cartesian-poles-stay-elliptic-throughout-the-motion.md) 原面两极全时严格椭圆，高斯曲率大于 .0016596437，故存在共同椭圆邻域。
