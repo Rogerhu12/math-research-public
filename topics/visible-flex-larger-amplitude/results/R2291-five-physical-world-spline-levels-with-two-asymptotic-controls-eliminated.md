@@ -17,7 +17,7 @@ At both $5/256$ and $.015225383132953851$, the $.135$ level puts its peak at the
 
 **Method.** At a material point use the R2287 two-ray spectral oracle. Linearize the physical part about the current position and eliminate the free local wave amplitudes on their current face. On the training grid $(113+83)\times107$, solve weighted Cartesian normal equations with the sparse physical spline derivative, then search on the true quadratic Gram and the two directions from the new second form. Each space uses the five powers $2,5,10,20,36$. The actual ambient coefficients are capped by $(60000,20000,800000)10^{-9}$ in value, derivative and Hessian. Widening the Cartesian space past $.135$ does not improve the eight-time maximum on this independent grid. The stored NPZ contains all five cumulative additions as separate coefficient arrays $c_0,\ldots,c_4$, each evaluated on the original world position before summation.
 
-[Immutable calculation](https://github.com/Rogerhu12/math-research-public/blob/e7420eb13c87f56bdd4f345011b8e09e4cc6aa5a/.github/workflows/larger-6b811939-asymptotic-cone-world-spline-normal-system.yml) · [Run 48914406651](https://github.com/Rogerhu12/math-research-public/actions/runs/48914406651). SHA-256 of the uncompressed JSON and NPZ, respectively:
+[Immutable calculation, run 48914406651](https://github.com/Rogerhu12/math-research-public/commit/e7420eb13c87f56bdd4f345011b8e09e4cc6aa5a). SHA-256 of the uncompressed JSON and NPZ, respectively:
 
 ```
 d82d51448514410b6c31f769516f0f9855d48dffdce263b2bfb7526acaa0bd44 49f39dcd3555200ebfa8e362f7cc78f1b637b9454cb482bda9800dfcecdb8aea

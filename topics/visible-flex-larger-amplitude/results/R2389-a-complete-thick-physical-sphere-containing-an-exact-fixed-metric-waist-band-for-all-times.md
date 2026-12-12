@@ -32,7 +32,7 @@ This equals $Y$ for $|x|\le\alpha e^{-M}$ and $P$ for $|x|\ge\alpha$. On the tra
 
 Since $.3308\cdot3.02295<1$, the weighted-support tube argument of [R2155](R2155-the-full-time-tangent-rank-and-focal-test-on-the-fine-physical-sphere.md) applies to the complete sphere. The positive material and image margins of R2151 and $D_0<3.30655$ of R2194 survive by the position bound and reduction of $\alpha$ as needed. The global error estimate leaves the fixed-input refinement target open.
 
-[Immutable solver](https://github.com/Rogerhu12/math-research-public/blob/26c11e4e3384ef42538cdbb4d5aaafbe816ee839/.github/workflows/larger-6b811939-spatial-four-fans-1661.yml) · [Public run 48919646798](https://github.com/Rogerhu12/math-research-public/actions/runs/48919646798). In time order the JSON SHA-256 digests are
+[Immutable solver, run 48919646798](https://github.com/Rogerhu12/math-research-public/commit/26c11e4e3384ef42538cdbb4d5aaafbe816ee839). In time order the JSON SHA-256 digests are
 ~~~text
 9898f315e9e8d9d884a2a5045b61d537f35c529ac4094a9da6f6931479b4cf1e
 b1f4bd7ab7bc67cbab6ea053d993c90e324081c3674e27223c184cc9e026f188

@@ -16,7 +16,7 @@ $$
 $$
 Derivative controls are consecutive Bernstein differences scaled by degree over the actual subinterval length. The table rounds each certified lower endpoint downward. Compactness, the R2483 simple projective roots, and the uniform complement imply R2519's continuous-time half-order estimate on an open spacetime-material **covector cone about this ray**, including all original clocks. This does not classify the number of roots for the other rays.
 
-[Immutable verifier and data recovery](https://github.com/Rogerhu12/math-research-public/blob/87ba45f6b0c793f7e3a6b0e49309c2e369c8fa34/.github/workflows/larger-6b811939-entire-clock-polynomial-and-three-branch-characteristic-decomposition.yml) · [Three successful public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48946951703). The following SHA-256 digests identify the complete output tables in slab order.
+[Immutable verifier and data recovery, run 48946951703](https://github.com/Rogerhu12/math-research-public/commit/87ba45f6b0c793f7e3a6b0e49309c2e369c8fa34). The following SHA-256 digests identify the complete output tables in slab order.
 
 0. `915833d852165e28beb5de3bbf642fcfbd5454d80e0588720c76881d6b30aebc`
 1. `3486b3af420e6e61d4a2f41233bedf8c3999628c5ceeef5ea33533c2e4a9f47b`

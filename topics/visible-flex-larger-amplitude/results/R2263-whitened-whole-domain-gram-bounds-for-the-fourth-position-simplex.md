@@ -16,7 +16,7 @@ For the frame coefficient mass $b<32$, the sampled whitened tangent errors are b
 
 **Consequence for further physical updates.** The R2195 Fourier update has $\|DU_t\|\le55\cdot10^{-9}$ at all times. Its full relative Gram bound on the same fixed initial sphere is therefore $<153.459$ ppb. For the R2279 architecture the new initial and positive-time ambient derivative caps are $120$ and $210$ ppb. Applying these ratios on top of the Fourier estimate gives $<813.461$ ppb against the actual redesigned initial metric. The R2317 contact lower bound still applies to the unmodified twelve-direction simplex.
 
-[Immutable calculation](https://github.com/Rogerhu12/math-research-public/blob/80a9f92dbe6b7909e0a75e112a75ee722d2c25f8/.github/workflows/larger-6b811939-whitened-whole-fourth-simplex.yml) · [Run 48909234537](https://github.com/Rogerhu12/math-research-public/actions/runs/48909234537) · [R2171 vertex identity, exact tables and ellipse bounds](R2171-a-common-one-ppm-bound-for-all-convex-fourth-level-motions-on-the-fixed-sphere.md). SHA-256 of the uncompressed convex JSONs in section order:
+[Immutable calculation, run 48909234537](https://github.com/Rogerhu12/math-research-public/commit/80a9f92dbe6b7909e0a75e112a75ee722d2c25f8) · [R2171 vertex identity, exact tables and ellipse bounds](R2171-a-common-one-ppm-bound-for-all-convex-fourth-level-motions-on-the-fixed-sphere.md). SHA-256 of the uncompressed convex JSONs in section order:
 
 ```
 3ed7a7e8deecb850bee7104f7b62fbfb30f2779258852e0435eca10ddc576453

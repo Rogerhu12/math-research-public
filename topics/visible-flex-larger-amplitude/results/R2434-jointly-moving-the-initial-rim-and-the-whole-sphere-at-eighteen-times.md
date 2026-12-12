@@ -12,7 +12,7 @@ R2354 section|Shared grid|Moving grid|Grading|Audit peak|Time|At .703125|At 1|Ma
 
 The third row moves the global sampled maximum to the shoulder at $(1.31640971,.36612590)$. From .814 onward all seven maxima are on disk row 1823, including normalized radius .98441966 and angle $\pi/2$ at time 1. Both contacts matter. Its initial displacement from R2151 measures 80.230 microunits. It needs independent geometry checks. These are separate choices of metric, each with eighteen measured times. No continuous-time estimate follows from the table.
 
-The [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/30e77521a885b0ba9808188ded105ba83d45f361/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48932426974](https://github.com/Rogerhu12/math-research-public/actions/runs/48932426974) include the exact clocks, basis choices and initial state identities. SECTION 0 through 2 in order. Regenerate the layers via R2246 and R2354. SHA-256 of coupled-state.npz, artifact ID and ZIP SHA-256 follow.
+The [program and inputs, run 48932426974](https://github.com/Rogerhu12/math-research-public/commit/30e77521a885b0ba9808188ded105ba83d45f361) include the exact clocks, basis choices and initial state identities. SECTION 0 through 2 in order. Regenerate the layers via R2246 and R2354. SHA-256 of coupled-state.npz, artifact ID and ZIP SHA-256 follow.
 
 ~~~text
 709e07a40b072074bce3768f775ac118ed00384f3dc1267b91527b7e46ec0bf6 16601128989 8e8becafc31974785283d3146a07492007db88a81a64ffee4c93646a2a97f166

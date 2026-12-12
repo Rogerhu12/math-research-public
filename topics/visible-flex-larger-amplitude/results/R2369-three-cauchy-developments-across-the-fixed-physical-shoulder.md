@@ -24,7 +24,7 @@ At every listed time the maximum spectral error had already been seen in the fir
 
 ### Reproduction
 
-[Immutable solver and parameters](https://github.com/Rogerhu12/math-research-public/blob/842178e4500da55a20f173740c154087c1a0771b/.github/workflows/larger-6b811939-spatial-four-fans-1661.yml) · [Public run 48912166730](https://github.com/Rogerhu12/math-research-public/actions/runs/48912166730). The three jobs were 150430034491, 150430034715 and 150430034824. The SHA-256 digests of their uncompressed JSON reports are:
+[Immutable solver and parameters, run 48912166730](https://github.com/Rogerhu12/math-research-public/commit/842178e4500da55a20f173740c154087c1a0771b). The three jobs were 150430034491, 150430034715 and 150430034824. The SHA-256 digests of their uncompressed JSON reports are:
 
 ~~~text
 4ac475e4ef68957218ec35034f4f71a32d30316ec37a6611c03868aca6e5a275

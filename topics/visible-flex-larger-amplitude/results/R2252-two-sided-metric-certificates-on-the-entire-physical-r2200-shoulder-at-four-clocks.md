@@ -21,7 +21,7 @@ Write $k$ for the continuous upper bound on $\|K\|$, $v$ for the largest sampled
 
 ## Reproduction
 
-Use the immutable public program below, its supplied four-clock array in order and the exact fourth-level artifacts from run 48925013981. The native JSON reports store both surfaces, each subcell's frame check, the maximum at its sampling nodes, the evaluation allowance and the full angular tail. All four jobs succeeded. [Program, native_fourth.py heredoc](https://github.com/Rogerhu12/math-research-public/blob/8a55ab1bf66227b18c6238426f34c2f05e323e3f/.github/workflows/larger-6b811939-osc-frozen-metric.yml) · [Public run 48948483285](https://github.com/Rogerhu12/math-research-public/actions/runs/48948483285)
+Use the immutable public program below, its supplied four-clock array in order and the exact fourth-level artifacts from run 48925013981. The native JSON reports store both surfaces, each subcell's frame check, the maximum at its sampling nodes, the evaluation allowance and the full angular tail. All four jobs succeeded. [Program, native_fourth.py heredoc, run 48948483285](https://github.com/Rogerhu12/math-research-public/commit/8a55ab1bf66227b18c6238426f34c2f05e323e3f)
 
 | Clock index | Job | Native JSON SHA-256 |
 |---|---:|---|

@@ -32,7 +32,7 @@ Across each entire patch the number of points meeting .01 ppb rose from 7 to 77 
 
 The graph fit is a position consistency criterion and does not constrain the complete metric in the overlap. At the early clock the middle quadratic field reached 67.20345 ppb elsewhere on the sphere. The largest measured absolute principal curvature, through all levels and value choices, was below 3.010089. These are finite readouts. No continuous global thickness or target metric certificate for this family is inferred from the curvature and Gram samples.
 
-[Fixed source, support radii, graph, regularized polar and reflection conventions](https://github.com/Rogerhu12/math-research-public/blob/86f7d4d33c7fd88e09bdbf9d6918e5675a39af4c/.github/workflows/larger-6b811939-real-quadratic-metric-jets-on-neighboring-shoulder-and-polar-material-patches.yml) · [All 12 public shards](https://github.com/Rogerhu12/math-research-public/actions/runs/48941906181). SHA-256 values for `cardinal-i.json` follow.
+[Fixed source, support radii, graph, regularized polar and reflection conventions, run 48941906181](https://github.com/Rogerhu12/math-research-public/commit/86f7d4d33c7fd88e09bdbf9d6918e5675a39af4c). SHA-256 values for `cardinal-i.json` follow.
 
 0. `5817ec51ab27e8912d24dfdae2b05187d5ff17e8b92fe648bf10c527faa448cc`
 1. `fe11a73de64073a992b826513fb8dc03c0f68c9e4cf2a3c5e576bd1454089a04`

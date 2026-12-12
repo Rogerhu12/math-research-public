@@ -22,7 +22,7 @@ Shoulder interval|Native .71|Alternative .38
 [.92,1.63]|2|6
 [1.63,2.48]|1|1
 
-The [pinned complete workflow](https://github.com/Rogerhu12/math-research-public/blob/ac71e057664228b060f9971e1183fe40a405e43a/.github/workflows/larger-6b811939-true-tile3-native-knots-and-repeated-common-characteristic-poses.yml) and [eight successful public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48941897872) include the dyadic weights, full sample enclosures and exact input recovery. Each entry below gives the SHA-256 of `tile-pencil-i.json`, ordered by band and native/alternative basis.
+The [pinned complete workflow, run 48941897872](https://github.com/Rogerhu12/math-research-public/commit/ac71e057664228b060f9971e1183fe40a405e43a) include the dyadic weights, full sample enclosures and exact input recovery. Each entry below gives the SHA-256 of `tile-pencil-i.json`, ordered by band and native/alternative basis.
 
 0. `d659826f368244ba32c41c765000a6168fdac3bfc75355303137fbaf06d9f4fd`
 1. `c68638e2bf76c3372230c22b538634a7bec48e74df069697ca8bf6453f6f7964`

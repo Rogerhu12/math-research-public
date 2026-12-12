@@ -31,7 +31,7 @@ Time|A lower|A higher|B lower|B higher|B RMS
 
 The peak drops in all 13 rows on both references. On B the higher-grid worst value moves to the waist at $x=q=0$ for .622. At .776, .856, .916, .951, .972 and 1 the largest values on this grid are instead on the disk at normalized radii near .74901 or .75769. The old extreme rim contact is no longer dominant. At .735 the physical predictor started at 1.910851 ppm. At .972 even the final RMS exceeds .01 ppb. The measured principal-curvature norm in B higher stays below 3.01971. R2506 separately addresses embedding of the predictors. No uniform time, reach or final convergence claim follows here.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/4d75bb51e222bd17da5daa9794fbdacd0087a2d3/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) · [Public run 48943802191](https://github.com/Rogerhu12/math-research-public/actions/runs/48943802191). Groups of three parts in column order, with the program's three time lists. The columns give part, position NPZ SHA-256, artifact and ZIP SHA-256.
+[Program and inputs, run 48943802191](https://github.com/Rogerhu12/math-research-public/commit/4d75bb51e222bd17da5daa9794fbdacd0087a2d3). Groups of three parts in column order, with the program's three time lists. The columns give part, position NPZ SHA-256, artifact and ZIP SHA-256.
 
 ~~~text
 0 9e0b45b494934a70732d2c8c6cbb0cf7e4494d1ed43f1460f37c973536dac65f 16604528470 b3576e22e4423f559ae148ca8668993174b7d644f060c7d636347ec0286654da

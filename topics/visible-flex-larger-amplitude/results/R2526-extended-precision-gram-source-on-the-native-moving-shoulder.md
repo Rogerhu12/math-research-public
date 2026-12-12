@@ -13,7 +13,7 @@ Time|480 × 6|720 × 12|960 × 18|Fine 1.8|Fine 1.85
 
 On the finest prefix through 1.7 the largest sampled absolute principal curvature is below 3.010145. The largest values at time one for the position change, its two first derivatives and its three second derivatives respectively are below $1.309\,10^{-7},6.437\,10^{-6},3.528\,10^{-4}$. These are norms in the indicated material coordinates. At time one the 1.8 values on the coarser two grids were 6.93978 and 2.82212 ppb. Finer resolution there still misses the target, and at 1.85 the last level deteriorates. This propagation supplies actual position fields for later matching. It gives no all-time or outer-surface bound.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/c9599849343c64bd206081e69ef123b9dc623903/.github/workflows/larger-6b811939-extended-native-residual-transport.yml) · [Public run 48947237964](https://github.com/Rogerhu12/math-research-public/actions/runs/48947237964). Level-major order then time. Part, position NPZ SHA-256, artifact, ZIP SHA-256.
+[Program and inputs, run 48947237964](https://github.com/Rogerhu12/math-research-public/commit/c9599849343c64bd206081e69ef123b9dc623903). Level-major order then time. Part, position NPZ SHA-256, artifact, ZIP SHA-256.
 
 ~~~text
 0 befdc261f02312f55709badc909aa91863d9a4caf4318f8e75a3ee156875d9e1 16604744478 bde495d9be3bf9d799118dbb4e1df7352f3b46d9fa2fc147c5ef398c074abe41

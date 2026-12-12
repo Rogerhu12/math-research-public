@@ -21,7 +21,7 @@ Sections 0–2 are A and 3–5 are B. Within each triple the $(w,n,L)$ are $(.04
 
 All sampled absolute principal curvatures are below 3.01984. Outside the band there are only four large cells on each side. The exterior data there are sparse lower witnesses for the whole-sphere maximum, already above .209 at the end of section 1 on the second grid. These are independent finite probes, with no estimate for other times.
 
-Use the [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/249b8d2ababb6ec944f28abbb48fbca79381a3d1/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48938889707](https://github.com/Rogerhu12/math-research-public/actions/runs/48938889707) and regenerate layers as in R2438 and R2426. In order, section, coupled-state.npz SHA-256, artifact ID, ZIP SHA-256
+Use the [program and inputs, run 48938889707](https://github.com/Rogerhu12/math-research-public/commit/249b8d2ababb6ec944f28abbb48fbca79381a3d1) and regenerate layers as in R2438 and R2426. In order, section, coupled-state.npz SHA-256, artifact ID, ZIP SHA-256
 
 ~~~text
 0 1b942a3abcb250eee2df97ca675c49189ee08b3c3ae062e0cce9ed283c757dab 16603000090 ff47fdd5ce3766771e41a904b0b453949bbf697cae839f114930d02e9abaaab9

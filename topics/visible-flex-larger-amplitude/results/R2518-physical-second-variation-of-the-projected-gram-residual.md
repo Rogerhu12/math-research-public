@@ -24,7 +24,7 @@ Section|Time|Raw|Pressure|Ratio|Before|Raw step|Pressure step
 
 The largest measured cancellation against the penalized positive term is about 4.11 percent at .776 on the first reference. On B at .972 the pressure selects a nonzero second-order retraction at both penalties, but the peak increases above $1.55\,10^{-10}$ on the independent grid. At the earliest B clock the pressure step reduces the independent peak slightly. A negative Ritz quotient alone gives no certificate of improvement, and this search cannot exclude negative directions outside the test spaces.
 
-[Complete solver and input identities](https://github.com/Rogerhu12/math-research-public/blob/e391b4b923c2126756398864ce6496117e7ed6c4/.github/workflows/larger-6b811939-physical-pressure-and-second-variation.yml) · [Public run 48943843940](https://github.com/Rogerhu12/math-research-public/actions/runs/48943843940). Section, positions NPZ SHA-256, artifact and ZIP SHA-256
+[Complete solver and input identities, run 48943843940](https://github.com/Rogerhu12/math-research-public/commit/e391b4b923c2126756398864ce6496117e7ed6c4). Section, positions NPZ SHA-256, artifact and ZIP SHA-256
 
 ~~~text
 0 6d09bdc1b5ce7f8e7c525543726ad6c233273be569674171380f1952c9567872 16603889556 c9223486eac094423241c16e16c072b8ac1f4c8c9defc50d0eb17cb05e603afe

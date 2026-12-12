@@ -21,7 +21,7 @@ Polar disk|2688|2712|0|$.0029804387522037092$
 
 Both chart outputs represent all their material roots. The bounds in the statement round the stored minima downward.
 
-[Immutable endpoint solver](https://github.com/Rogerhu12/math-research-public/blob/99fe0d9c59887a4964169512e256aa8e00c5e57d/.github/workflows/larger-6b811939-spatial-four-fans-1661.yml) · [Public run 48920169694](https://github.com/Rogerhu12/math-research-public/actions/runs/48920169694). The output JSON SHA-256 values, in shoulder/disk order, are
+[Immutable endpoint solver, run 48920169694](https://github.com/Rogerhu12/math-research-public/commit/99fe0d9c59887a4964169512e256aa8e00c5e57d). The output JSON SHA-256 values, in shoulder/disk order, are
 ~~~text
 f98f11c8d368083dc9f70194d48716176253973021bde72380eff569c1cffbe8
 7e2862d9cc0af692ec2f104b9598db99762462c73100ea9c1b60f5efa56ff0f4

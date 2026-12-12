@@ -13,7 +13,7 @@ All tabulated maxima occur at $t=5/256$. The last grid loses a small part of the
 
 **Continuous geometric estimates.** The R2194 initial diameter and R2243 initial displacement bound give $D_*<3.30656$. Apply the ambient reach estimate $r(1-d)^2/(1+d+rh)$ to $r=.330796$, $d=150\cdot10^{-9}$, $h=2500\cdot10^{-9}$. Both variants retain reach $>.33079>D_*/10$ throughout. For the restricted variant the R2171 bound $.869$ ppm, R2195 Fourier derivative bound $55$ ppb, and the R2243 initial derivative bound $4$ ppb give a full-domain relative error below $.999$ ppm. For example, the upper Gram factor is $(1+.869\cdot10^{-6})(1+55\cdot10^{-9})^2(1+5.7\cdot10^{-9})^2/(1-4\cdot10^{-9})^2$; the reciprocal-sign lower estimate gives the same stated allowance.
 
-[Immutable calculation](https://github.com/Rogerhu12/math-research-public/blob/58c1d0f1e94b077d146137581214cc8247ec9332/.github/workflows/larger-6b811939-oblique-cubic-updates-on-redesigned-sphere.yml) · [Public run 48909417232](https://github.com/Rogerhu12/math-research-public/actions/runs/48909417232). Fixed initial NPZ SHA-256 `98f6fe1d4ce1840294f170416443c57e5d495f914e6acf78f20becff0ea682ec`. Uncompressed audit JSON hashes, parts 0 through 9:
+[Immutable calculation, run 48909417232](https://github.com/Rogerhu12/math-research-public/commit/58c1d0f1e94b077d146137581214cc8247ec9332). Fixed initial NPZ SHA-256 `98f6fe1d4ce1840294f170416443c57e5d495f914e6acf78f20becff0ea682ec`. Uncompressed audit JSON hashes, parts 0 through 9:
 
 ```
 f21433fcbf46b294488d08467464d8497fabe34c454a8594296d9867379d9cee

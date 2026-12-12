@@ -18,7 +18,7 @@ Compute Bernstein controls on each native time slab for these forms and their fi
 
 All 607 terminal cells passed with derivatives through order two. The higher-order fallback was used zero times and the unresolved lists are empty. On a smaller closed material neighborhood the continuous function $\max(|N|,|N_t|,|N_{tt}|)$ has positive minimum on each respective compact slab and projective circle. R2523's divided-difference sublevel estimate then gives exponent $1/2$ in time sublevel measure and its variable-coefficient spatial argument gives $1/8$. At a native time seam the estimates apply on the two closed pieces separately.
 
-[Immutable verifier and source recovery](https://github.com/Rogerhu12/math-research-public/blob/ac1b79447fcdb45e5b97bd04ab6f7672e98a48d5/.github/workflows/larger-6b811939-entire-time-and-all-real-directions-uniform-order-of-curvature-roots.yml) · [All six public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48947867113). The following SHA-256 digests identify the complete reports in half-slab order.
+[Immutable verifier and source recovery, run 48947867113](https://github.com/Rogerhu12/math-research-public/commit/ac1b79447fcdb45e5b97bd04ab6f7672e98a48d5). The following SHA-256 digests identify the complete reports in half-slab order.
 
 0. `4db03c0a8dd8efdd48b840e9afb25bb2942c8f380cd076300357f0f384d85a13`
 1. `b998f5b32b8227c79bf98563ec16a1b514676b4f10e1ccb0c72700f926f70203`

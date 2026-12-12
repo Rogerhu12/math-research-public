@@ -15,7 +15,7 @@ Full physical budget|1.56551243|1.41994092|1.38552733|1.38197508
 
 For each additional physical field the global relative Gram estimate is the minimum of its ambient derivative bound and two material-net estimates per chart. For the second-order estimate, parallel transport the unit tangent frame along a segment of length at most the net radius; project the full ambient Hessian in the physical output frame and apply the certified curvature cap and the global third-derivative bound for its variation. The method uses both signs of each oblique input transform but leaves the physical output frame unchanged. Scale the true displacement continuously to the requested Gram budget, including the cross and quadratic terms. R2263 gives $<153.459$ ppb for the R2195 level, and redesigning the initial sphere with derivative $4$ ppb costs less than $8.001$ ppb plus the product of these relative factors. Consequently the $800$ ppb row retains full-space error below $.962$ ppm. The $840$ ppb row exceeds one ppm under this direct estimate.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/3975d26f8927cfe71fb762a40ff3a72fd13363f1/.github/workflows/larger-6b811939-curvature-reserve-large-oblique-fields.yml) · [Run 48910636805](https://github.com/Rogerhu12/math-research-public/actions/runs/48910636805). SHA-256 of the uncompressed JSONs, parts 0 through 9:
+[Immutable program, run 48910636805](https://github.com/Rogerhu12/math-research-public/commit/3975d26f8927cfe71fb762a40ff3a72fd13363f1). SHA-256 of the uncompressed JSONs, parts 0 through 9:
 
 ```
 7b249895384189cc2784bc20ac6de8ae1760066ef85954290202e2a1bbfb48b8

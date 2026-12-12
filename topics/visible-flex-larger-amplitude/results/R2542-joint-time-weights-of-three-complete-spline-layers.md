@@ -13,7 +13,7 @@ Use an independent scalar coefficient for each stored initial correction and eac
 
 The training and auditing grids use $(81,57,23,2,.5)$ and $(152,112,47,4,.372)$ in the program's new_grid convention with grading .65 and .73. Reconstruct positions from scratch for the audit. Time nodes are the union of the 97 Lobatto points, the listed fourteen additional probes in the program and the final layer's saved times. At .703125 even the first row moves from .06678 to .08122 ppb. At .972 the first row's maximum absolute coefficient reaches 10.76. The middle gain does not extend to the late shoulder and cap. This test prices only the actual finite weight changes. It gives no lower bound for other weights or for freely varying spatial positions.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/a667dd186efde57aa7e8a3fdf418ac77e8a36484/.github/workflows/larger-6b811939-joint-time-weights-for-all-three-physical-layers.yml) · [Public run 48943925984](https://github.com/Rogerhu12/math-research-public/actions/runs/48943925984). Three parts per row, every third clock starting at offsets 0, 1 and 2. Part and coupled-state NPZ SHA-256.
+[Program and inputs, run 48943925984](https://github.com/Rogerhu12/math-research-public/commit/a667dd186efde57aa7e8a3fdf418ac77e8a36484). Three parts per row, every third clock starting at offsets 0, 1 and 2. Part and coupled-state NPZ SHA-256.
 
 ```
 0 47521c7ebdb02a9b213b819708dbe80e5169bf7d992de956005677eb691c0652

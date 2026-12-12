@@ -20,7 +20,7 @@ Level|No return|.4 to 1.6|1.2 to 1.6
 
 The narrower return is worse at all three resolutions. The wide return already reaches 5.667477 ppb at .75 on the last level. Thus meeting the tolerance up to a free outgoing circle on the measured time grid does not give a comparable error for the joined surface. These measurements also leave the time gaps open.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/83757edb654d54f664314ea561d17a5b4061aba9/.github/workflows/larger-6b811939-outgoing-physical-cauchy-data-on-three-entire-time-grids.yml) · [Public run 48946067319](https://github.com/Rogerhu12/math-research-public/actions/runs/48946067319). Five parts per level, sorted times assigned cyclically. Each line gives part, NPZ SHA-256 of the trace, artifact, ZIP SHA-256, JSON SHA-256 of the audit.
+[Program and inputs, run 48946067319](https://github.com/Rogerhu12/math-research-public/commit/83757edb654d54f664314ea561d17a5b4061aba9). Five parts per level, sorted times assigned cyclically. Each line gives part, NPZ SHA-256 of the trace, artifact, ZIP SHA-256, JSON SHA-256 of the audit.
 
 ~~~text
 0 e7afe16efbf8103fc006da8bcee28f2832639e8477bae11823ce4b1a9c648ade 16605050743 a2b2af8fcf0d92c5482d510e4dbf9b0c19925e9f193794fde27203345955fa0e 2ba2d639f0b268dc71fe3c9bf126e142862bf11cc07c20835e3c50865b076ee1

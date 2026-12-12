@@ -15,7 +15,7 @@ The 24-direction multiwave solution uses maximum total reference trace $181.638$
 $$R_t(c_t)+\sum_i y_i(r_{it}(c_t)^2-1)C_i,\qquad y_i\ge0,\quad\sum_i y_i\le B.$$
 A scalar convex minimax search solves the one-active-direction case. The multiwave fit starts from this solution and applies four weighted projected least-squares solves with an exact nonnegative simplex projection. Alternate these local solves with bounded three-dimensional Gauss--Newton steps, retaining the complete quadratic physical Gram. The 148 ambient columns at each positive time comprise 84 Fourier fields, 32 normal jets and 32 tangent strains. The new normal and second form include the true ambient Hessian. At additional times interpolate the stored Cartesian coefficients, evaluate on moving anchors and reapply the derivative cap. The 13-clock shared-energy improvement over the physical-only peak is small and the prolonged fields degrade. A physical common wave changes the actual initial surface; here only the Cartesian fields are applied to positions.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/8ce6d59de5f28fb528ab9dc05555ea289d7c6915/.github/workflows/larger-6b811939-shared-wave-energies-and-actual-world-fields.yml) · [Run 48917334824](https://github.com/Rogerhu12/math-research-public/actions/runs/48917334824). Uncompressed JSON and coefficient NPZ SHA-256, in table order:
+[Immutable program, run 48917334824](https://github.com/Rogerhu12/math-research-public/commit/8ce6d59de5f28fb528ab9dc05555ea289d7c6915). Uncompressed JSON and coefficient NPZ SHA-256, in table order:
 
 ```
 0145bdb3ef626256589e8d0ed3454aa2e28204dd0eb26a65c2cfd6a134cc7c36 feceb4579200948de0fd0ad523577be3740178d5f36ad399cdf5e528ded7d4cb

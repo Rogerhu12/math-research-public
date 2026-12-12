@@ -16,7 +16,7 @@ A strictly positive certified $|H|$ implies $u\ne0$. The code pays $6.05$ in thi
 
 For each failing box subtract the *entire* outward absolute-height interval from the candidate window. The first test has zero failing boxes. For the stronger test 739 boxes remain, all outside the open surviving interval from the stored lower endpoint $.135$ to $.25021291648312083$. The theorem's rational endpoints are inside the covered binary64 intervals. The lower hemisphere is included by taking absolute heights before forming the complement.
 
-[Immutable strip program](https://github.com/Rogerhu12/math-research-public/blob/b6d4b9addce7df2b8f5ffb0ebc73f59fa793117b/.github/workflows/larger-6b811939-full-time-true-height-strip.yml) · [Pinned native enclosure](https://github.com/Rogerhu12/math-research-public/blob/7499f2ea52d87020b6098d3a3aebd6cd301761b9/.github/workflows/larger-6b811939-spatial-four-fans-1661.yml) · [Run 48920186894](https://github.com/Rogerhu12/math-research-public/actions/runs/48920186894). Combined JSON SHA-256 `d660bee605ca3b6d86122f6a3ad30534e8bfca6c8fe8cb35e98869eb39c7bedb`. Uncompressed NPZ SHA-256, shards 0 through 7:
+[Immutable strip program](https://github.com/Rogerhu12/math-research-public/blob/b6d4b9addce7df2b8f5ffb0ebc73f59fa793117b/.github/workflows/larger-6b811939-full-time-true-height-strip.yml) · [Pinned native enclosure, run 48920186894](https://github.com/Rogerhu12/math-research-public/commit/7499f2ea52d87020b6098d3a3aebd6cd301761b9). Combined JSON SHA-256 `d660bee605ca3b6d86122f6a3ad30534e8bfca6c8fe8cb35e98869eb39c7bedb`. Uncompressed NPZ SHA-256, shards 0 through 7:
 
 ```
 cd2167a490c58d67ba40c4f9f37ef1659305950bed2241f7514d8796fa33a705

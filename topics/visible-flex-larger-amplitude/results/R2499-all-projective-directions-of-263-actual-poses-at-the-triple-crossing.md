@@ -17,4 +17,4 @@ At 480 bits all 34,450 ordinary pairs (including the three special poses against
 |128|137|9,313|$3.96025\,10^{-16}$|
 |256|263|34,450|$3.96025\,10^{-16}$|
 
-[Immutable program and input recovery](https://github.com/Rogerhu12/math-research-public/blob/dab71285e2218cc7b1852eecc3a27a0b10656de6/.github/workflows/larger-6b811939-all-cotangent-directions-for-actual-joint-poses-at-the-triple-crossing.yml) · [Public run](https://github.com/Rogerhu12/math-research-public/actions/runs/48945113212). The SHA-256 of the complete JSON with all six other-root tests and directed root intervals is `fd5a4c9bab33e2f195bc81e3a22b941b2dd61eacb118d4a2974b1c449f00c9f0`.
+[Immutable program and input recovery, run 48945113212](https://github.com/Rogerhu12/math-research-public/commit/dab71285e2218cc7b1852eecc3a27a0b10656de6). The SHA-256 of the complete JSON with all six other-root tests and directed root intervals is `fd5a4c9bab33e2f195bc81e3a22b941b2dd61eacb118d4a2974b1c449f00c9f0`.

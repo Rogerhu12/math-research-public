@@ -18,7 +18,7 @@ Time|216|324|480|Curvature|Stop
 
 The worst finest-grid peak at the first tested breaks past .2, .4, .8 and 1.2 was respectively .0000181, .000843, .08572 and .45992 ppb rounded up. Thus the whole measured prefix to .4 reaches .01 ppb on these seven phases. Near the waist this preserves the initial control to roundoff. Through 1.6 the finest-grid displacement difference from the native movie is below $4.65\,10^{-8}$ on the independent grid. The stops beyond the prefix also occur for the known initial position, so they do not certify an obstruction. A full-sphere extension and continuous motion check are still needed.
 
-[Program and input retrieval](https://github.com/Rogerhu12/math-research-public/blob/03c08b3066303459c66bf186b0941fe5aa55376e/.github/workflows/larger-6b811939-difference-waist-development.yml) · [Public run 48936998295](https://github.com/Rogerhu12/math-research-public/actions/runs/48936998295). Artifact, report SHA-256 and ZIP SHA-256 by increasing resolution
+[Program and input retrieval, run 48936998295](https://github.com/Rogerhu12/math-research-public/commit/03c08b3066303459c66bf186b0941fe5aa55376e). Artifact, report SHA-256 and ZIP SHA-256 by increasing resolution
 
 ~~~text
 16602352789 f2b31e74121bfdabdaec2aca026a9dd9e29062c01a3caa49838e1e9eae0dd1b2 3799cfc27f707b022ba9c4b9751f0689f1f0ea6b547af61ecc9143ca10b55510

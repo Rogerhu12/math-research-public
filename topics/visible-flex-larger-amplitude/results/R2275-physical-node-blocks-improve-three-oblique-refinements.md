@@ -15,7 +15,7 @@ The baseline peak is $1.56551243$ ppb at $5/256$. The third-level uncut maximum 
 
 **Reproduction.** Use the four R2271 paired oblique Cartesian cardinal spline fields, with the same full value/derivative/Hessian budget $(60000,20000,800000)10^{-9}$. In the restricted weighted physical normal equations, collect the three active world-coordinate columns at each physical node, form their $3\times3$ correlation matrix and scale it to the current weighted diagonal. Invert each regularized block for 160 PCG steps, restarting at 40-step intervals. For a weighted diagonal value $d$, the solve ridge is $10^{-6}+4\cdot10^{-7}d$. Re-evaluate the actual quadratic Gram after every update. The five smaller rows scale the accumulated oblique displacement with the separate shoulder and disk second-order material nets of R2271. The normal-tube inequality for the full ambient caps and the R2194 initial diameter still give reach $>.33068>D_*/10$. The $11.6$ ppb added-Gram guard fits the original R2171/R2195 whole-domain one-ppm budget after paying the R2243 initial derivative.
 
-[Immutable code](https://github.com/Rogerhu12/math-research-public/blob/dc49ced9c921f83ea367d41e2dad693add52cd2a/.github/workflows/larger-6b811939-physical-node-block-preconditioning.yml) · [Run 48910562025](https://github.com/Rogerhu12/math-research-public/actions/runs/48910562025). SHA-256 of the uncompressed JSONs, parts 0 through 9:
+[Immutable code, run 48910562025](https://github.com/Rogerhu12/math-research-public/commit/dc49ced9c921f83ea367d41e2dad693add52cd2a). SHA-256 of the uncompressed JSONs, parts 0 through 9:
 
 ```
 70baec23bee5e53bb60c058afafad64a2ed7dacc6e02fdb6fe6a7628416bcccb

@@ -17,7 +17,7 @@
 $$-2u\,II_t+k\otimes z+z\otimes k=-\tfrac12 r_{1t}r_{2t}(\ell_1\otimes\ell_2+\ell_2\otimes\ell_1).$$
 If the two normal slope amplitudes are $a_1,a_2$ and the common bump is $B$, add $a_1a_2B^2u n_t\cos(\theta_1\pm\theta_2)+ha_1a_2B^2 dP_t(z^\sharp)\sin(\theta_1\pm\theta_2)$ for each sign. Compare with precisely the same physical waves with these two terms removed. The mixed terms decrease the finest-scale remainder but the tested amplitudes produce excessive actual curvature. On the narrow annulus even one ppb per reference phase produces an ideal peak above $525$ ppb. The transverse ratio and the physical curvature must both be paid before using this route in a frozen global refinement.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/fd2d93acb671e4615d21ed18e7105859153d30a1/.github/workflows/larger-6b811939-periodic-mixed-common-waves-on-real-rings.yml) · [Run 48920190559](https://github.com/Rogerhu12/math-research-public/actions/runs/48920190559). SHA-256 of the wide and narrow JSONs:
+[Immutable program, run 48920190559](https://github.com/Rogerhu12/math-research-public/commit/fd2d93acb671e4615d21ed18e7105859153d30a1). SHA-256 of the wide and narrow JSONs:
 
 ```
 282438d105edc9cf6903ab550a916b7e0c4a9765dece673c2ccfc6fa6d250b81

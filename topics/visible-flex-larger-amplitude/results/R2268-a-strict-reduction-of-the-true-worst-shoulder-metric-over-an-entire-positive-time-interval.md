@@ -22,7 +22,7 @@ Use the saved feedback coefficients from run 48946298906. On each successive tim
 
 On each original material spline cell use a time-independent degree-16 symmetric longitude frame $W$ fitted to the original metric. The matrix $W(g-g_*)W$ has degrees at most 118 in radius, 176 in longitude and 12 in the temporal interpolation coordinate. The evaluator carries directed absolute errors from the exact repaired coefficients, trigonometric functions, matrix products, and the seven-point interpolation. Radial polynomial surrogates of degrees 7, 14 and 28 bound the residual with the full-degree cosine norming factor. The remaining angular and time factors are $\sec(176\pi/(4\cdot224))$ and $\sec(12\pi/(2\cdot28))$. A separate bound on $\|Wg_*W-I\|$ converts the two extremal matrix readings back to the fixed physical metric. The code uses 144 radial Lobatto intervals, 224 angular intervals per quadrant and 28 temporal Lobatto intervals. The four levels contain 377, 392, 410 and 434 material radial cells.
 
-[Exact program at 711c9b4](https://github.com/Rogerhu12/math-research-public/blob/711c9b4db2541b3f79e4cdba00cf970598ef310f/.github/workflows/larger-6b811939-osc-frozen-metric.yml) · [Public run 48956906126](https://github.com/Rogerhu12/math-research-public/actions/runs/48956906126) · [Original position controls](https://github.com/Rogerhu12/math-research-public/actions/runs/48946298906)
+[Exact program at 711c9b4, run 48956906126](https://github.com/Rogerhu12/math-research-public/commit/711c9b4db2541b3f79e4cdba00cf970598ef310f) · [Original position controls](https://github.com/Rogerhu12/math-research-public/actions/runs/48946298906)
 
 | Level | Job | SHA-256 of true-early-time-{level}.json |
 |---|---:|---|

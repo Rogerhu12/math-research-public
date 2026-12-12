@@ -26,7 +26,7 @@ Since $|\Phi(Q)-\Phi(P)|\ge(1-d)|Q-P|$, the same tangent-ball test gives transfo
 
 The independent grid uses 241 shoulder radii, 171 disk radii and 173 quadrant angles, offset $.683$. The 257 times $j/256$ and six additional registered phases all use the same corrected initial matrix and geometry. At the peak the selected strict-budget correction has global position, first- and second-derivative bounds below $2.74,9.23,41.67$ times $10^{-9}$. A second continuous choice with the $900\cdot10^{-9}$ derivative budget gives the same independent overall maximum. Individual times may regress on the held grid: at $t=7/256$, for instance, $1.40908405$ becomes $1.45757403$ ppb. The measured refinement of the maximum and the proved all-time $.980$ ppm envelope address different scales. R2265's separate spline family reached $1.560152$ ppb on its own 519-time audit. The finite observations do not prove convergence to an exactly isometric family.
 
-[Workflow and complete source](https://github.com/Rogerhu12/math-research-public/blob/e16a1c0f873d3a21cd4b42745a579ce096ab440d/.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml) · [Run 48892142824 and eight result bundles](https://github.com/Rogerhu12/math-research-public/actions/runs/48892142824). The noncommitted ZIPs contain the per-time readback records and the actual coefficient vectors. ZIP SHA-256 by section 0 through 7:
+[Workflow and complete source, run 48892142824](https://github.com/Rogerhu12/math-research-public/commit/e16a1c0f873d3a21cd4b42745a579ce096ab440d). The noncommitted ZIPs contain the per-time readback records and the actual coefficient vectors. ZIP SHA-256 by section 0 through 7:
 
 ```
 df9e245f1e4d5d7439e7d7d3e46424add0519fe5013806e53b0152715ba6af63

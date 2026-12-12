@@ -24,7 +24,7 @@ Time|A|B|C
 
 Nine of the A maxima land on a single disk row at normalized radius .99575507. At the final time B reduces the peak from .302914 to .088936. C reaches the smaller final RMS .023183 but still peaks above .1095. The largest test in both B and C is at .972, outside the positive clocks of R2438. Both peaks are back on the shoulder, at $(1.15287,1.54490)$ and $(1.60935,1.54573)$ respectively. The RMS exceeds .080 in both cases. A correction confined to the immediate polar rim would leave those errors. The measured absolute principal curvatures are below 3.01445 including the initial positions. The controls do not establish a uniform estimate over time.
 
-Use the [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/277ffb6d26da237d6fcebedfaf7819138028515b/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48938207708](https://github.com/Rogerhu12/math-research-public/actions/runs/48938207708) after reproducing the indicated R2438 layers. Even sections use the first five times and odd sections the final six. Section, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256
+Use the [program and inputs, run 48938207708](https://github.com/Rogerhu12/math-research-public/commit/277ffb6d26da237d6fcebedfaf7819138028515b) after reproducing the indicated R2438 layers. Even sections use the first five times and odd sections the final six. Section, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256
 
 ~~~text
 0 f7cc134b720470ab86f8c916255b7200219b8e5c80c4abc48b95e02cf0dd3287 16602043483 41e1ab9649402657cc8912ae304079488f31fe884d07014bbf3f4c48f452e89e

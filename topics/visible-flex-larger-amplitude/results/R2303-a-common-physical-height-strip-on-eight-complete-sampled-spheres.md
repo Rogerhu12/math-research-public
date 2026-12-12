@@ -15,7 +15,7 @@ Time|Padded height interval ($K<-.05$)|Lowest signed product on $[.262153,1.5482
 
 **What was checked.** Reconstruct the true R2151 fine position and its second fundamental form. On both shoulder and regularized disk charts, diagonalize the second form relative to the fixed reference frame and normalize each resulting null tangent with the actual moving Gram. On $(149+111)\times131$, $(261+193)\times223$, and $(389+279)\times317$ grids mark every cell incident to a vertex failing either curvature or directional threshold. Remove the entire interval spanned by that bad cell's four corner heights, expanded at each end by $30\%$ of its range and $10^{-12}$. Include the reflected lower hemisphere before taking the complementary height intervals. The independent material-ring test keeps rows where every longitude passes the curvature and signed-product thresholds. These finite-grid screens locate possible supports for $P-\chi(z)e_z$ and $P-\chi(x)e_z$. R2299 gives a directed whole-material theorem for the latter at two times.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/e2ef9216645f12cd51000aadb3f8b2b850a90c94/.github/workflows/larger-6b811939-global-height-and-material-ring-gaps.yml) · [Run 48915605174](https://github.com/Rogerhu12/math-research-public/actions/runs/48915605174). SHA-256 of the uncompressed time JSONs in table order:
+[Immutable program, run 48915605174](https://github.com/Rogerhu12/math-research-public/commit/e2ef9216645f12cd51000aadb3f8b2b850a90c94). SHA-256 of the uncompressed time JSONs in table order:
 
 ```
 cb7037e124058b7740145f5e8b46366a2ed7382d407c1732900f5b6dec2001cd

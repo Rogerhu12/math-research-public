@@ -17,7 +17,7 @@ Indeed R2151 gives $dx(v)^2<1/.05187<19.28$. Each outer component undergoes a ri
 
 The program uses 256-bit Arb, the exact rational cardinal times and repaired R2151 bases, quintic Hermite data including the disk-side seam, Chebyshev derivatives and interval trigonometric sums. Both times also share the certified negative-curvature box $[x_{54},x_{163}]\times[19\pi/384,128\pi/384]$ in their large connected verified component, which contains an intrinsic ball of radius $>.10121$. The lower singular-value bound for the material differential also bounds the length of any path reaching this box's boundary.
 
-[Native curvature program](https://github.com/Rogerhu12/math-research-public/blob/d3a41894d0dd6063b23f63cb29c1bc65e5806664/.github/workflows/larger-6b811939-directed-negative-curvature-components.yml) · [Curvature run](https://github.com/Rogerhu12/math-research-public/actions/runs/48914721491) · [Both-root program](https://github.com/Rogerhu12/math-research-public/blob/75debbdf12af43786a7de62c3fe6a2b017812bf8/.github/workflows/larger-6b811939-directed-transversality-of-saddle-rings.yml) · [Ring run](https://github.com/Rogerhu12/math-research-public/actions/runs/48915050765). SHA-256 of the ring JSON and cell mask, respectively:
+[Native curvature program, run 48914721491](https://github.com/Rogerhu12/math-research-public/commit/d3a41894d0dd6063b23f63cb29c1bc65e5806664) · [Both-root program, run 48915050765](https://github.com/Rogerhu12/math-research-public/commit/75debbdf12af43786a7de62c3fe6a2b017812bf8). SHA-256 of the ring JSON and cell mask, respectively:
 
 ```
 5/256       5fc5ccbe381dd875912f2203ff39bdea94aefc082d3a795b0d142c3b37aba5df be2587a2784b092701720c232bdf175fe050341bf38ca0483d7ec0c253117140

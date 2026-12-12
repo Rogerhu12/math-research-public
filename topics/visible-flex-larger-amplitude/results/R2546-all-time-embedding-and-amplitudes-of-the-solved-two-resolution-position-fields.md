@@ -24,7 +24,7 @@ $$
 $$
 Its flow proof gives embedding and the stated equality of truncated radii. For the diameter use the unchanged R2506 initial value. Charge twice .000197 to the two R2151 displacement bounds. Finally $3.0238\cdot.3306938<1$. This proves the reduction to a curvature test without inferring the curvature from sampled values.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/92b50be2ee04a73bea010227a2a530089a0142c8/.github/workflows/larger-6b811939-all-time-position-and-angle-of-the-two-nested-physical-solves.yml) · [Public run 48949728169](https://github.com/Rogerhu12/math-research-public/actions/runs/48949728169). In table order, part, coupled-report JSON SHA-256, artifact and ZIP SHA-256.
+[Program and inputs, run 48949728169](https://github.com/Rogerhu12/math-research-public/commit/92b50be2ee04a73bea010227a2a530089a0142c8). In table order, part, coupled-report JSON SHA-256, artifact and ZIP SHA-256.
 
 ~~~
 0 7f55f59786d6c35fcb3fcf9c469f83361b4c4299745ab39392d7f4ee12c00fa6 16606059263 578395a37612e914c68318e72c1c4c97a00ac91d0f9f301161533a02d541bc9e

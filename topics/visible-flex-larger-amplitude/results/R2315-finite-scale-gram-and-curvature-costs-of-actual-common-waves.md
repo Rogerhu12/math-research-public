@@ -13,7 +13,7 @@ At 1 ppb reference energy and the same scale, the corrected remainders for these
 
 **Reconstruction.** On each material chart, choose a fixed linear phase among 36 directions from the same physical nine-clock second forms; keep only directions whose transverse second form is separated from zero with common time sign. Fit a shared scalar energy, and also test two fixed energies. The normal height, tangential first harmonic, tangential second harmonic and slow compensator are world-vector spline fields on a $39\times37$ independent construction grid. Multiply by a compactly supported sixth-power material bump and its first derivatives so the global new positions, continued by the unmodified sphere, are spatially $C^2$. The slow linear tensor is $-2\operatorname{sym}\langle dP,d_sD\rangle$. Invert it in the moving second form and the noncharacteristic phase, as in R2270. Differentiate the complete new positions twice, compare their true Gram with the true perturbed initial Gram, and form their actual principal curvatures. The sampled peaks and costs describe these particular finite constructions.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/f80271146bb4ca5fdaab5d1175ac7e27a2613cf7/.github/workflows/larger-6b811939-finite-scale-common-wave-physical-positions.yml) · [Run 48918628468](https://github.com/Rogerhu12/math-research-public/actions/runs/48918628468). SHA-256 of the four uncompressed JSON files:
+[Immutable program, run 48918628468](https://github.com/Rogerhu12/math-research-public/commit/f80271146bb4ca5fdaab5d1175ac7e27a2613cf7). SHA-256 of the four uncompressed JSON files:
 
 ```
 bfa234eed77890a90cb89d39deb33149daadc25f4398eb842f9da4c866177ca6

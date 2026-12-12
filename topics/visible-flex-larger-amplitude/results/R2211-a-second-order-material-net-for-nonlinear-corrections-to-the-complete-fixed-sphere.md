@@ -10,7 +10,7 @@ Indeed unit parallel vectors along any unit-speed path have ambient derivative o
 
 Use the smaller of this bound and R2203's first-order bound. If the three base spectral weights sum to $s$, R2171's two signed vertex tests and R2150's zero vertex give the sharper actual base error $[380(1-s)+869s]$ ppb; the upper and lower tests are convex combinations with the original $J$ of weight $1-s$. R2203's continuous segment rule now uses the resulting allowance to $.9979$ ppm. Mix the safe stage positions by weights proportional to $\exp(-(\mathrm{score}-\min\mathrm{score})/.006)$ on the two design grids, with the exponent truncated at $-700$. Each ambient derivative has norm $\le900\cdot10^{-9}$, so the negative Gram variance of the mixture is at most $.00081$ ppb relative to the base. R2195's position and reach transfer applies to all these actual fields.
 
-[Fixed source and parameters](https://github.com/Rogerhu12/math-research-public/blob/bead081e26ee1f37bf3b9eaf579cf17cc35b4818/.github/workflows/larger-6b811939-projected-hessian-material-net.yml) · [Run 48897394018](https://github.com/Rogerhu12/math-research-public/actions/runs/48897394018). The independent grid is $(241,171,173,.683)$. Ordered uncompressed JSON SHA-256.
+[Fixed source and parameters, run 48897394018](https://github.com/Rogerhu12/math-research-public/commit/bead081e26ee1f37bf3b9eaf579cf17cc35b4818). The independent grid is $(241,171,173,.683)$. Ordered uncompressed JSON SHA-256.
 
 ```
 ab3aa1e485a40181192de49ffe3ef754dd5cbc55665e8e844ae3d10c3d986066

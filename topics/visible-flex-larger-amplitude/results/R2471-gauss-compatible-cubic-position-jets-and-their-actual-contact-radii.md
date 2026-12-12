@@ -26,7 +26,7 @@ The determinant identity for $2\times2$ matrices gives $\det b_*=\det b_0$. Use 
 
 All entries are ppb rounded upwards from the measured values. At the early shoulder the required change of the whitened second form is $2.597\,10^{-6}$ or less. Including its taper raises the cubic peak to 11.17276 ppb. Cubic does not uniformly outperform quadratic: at the shoulder, $t=.2730435313490123$, radius .004, they cost .01452217 and .00640546 respectively. The 8 jobs cover both tracks in four time slabs. Each readout evaluated 19,881 shifted material points. The third jets used fourth-order centered stencils on the actual second jets, repeated at half step. Across all cases the maximum coefficient change of the two stencils was below $5.29\,10^{-11}$, and the nine-equation compatibility residual was below $5.34\,10^{-15}$. These are floating checks on these finite physical patches. The intrinsic positive-radius continuous certificate is a separate calculation.
 
-[Immutable program and dataset recovery](https://github.com/Rogerhu12/math-research-public/blob/b04f26396719e35d6372aa299d72192b27a323ff/.github/workflows/larger-6b811939-cubic-physical-metric-jet-after-the-gauss-compatibility-condition.yml) · [Eight successful public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48942070469). SHA-256 of each generated `cubic-i.json` follows.
+[Immutable program and dataset recovery, run 48942070469](https://github.com/Rogerhu12/math-research-public/commit/b04f26396719e35d6372aa299d72192b27a323ff). SHA-256 of each generated `cubic-i.json` follows.
 
 0. `f08820505ad150b017a2f476707e086bbc95d915417f8d23694bffc75b5bf041`
 1. `ca45213da35591f87e9db2c9965fdd4a0e5fc42b103121fe7a26bcec1ad782de`

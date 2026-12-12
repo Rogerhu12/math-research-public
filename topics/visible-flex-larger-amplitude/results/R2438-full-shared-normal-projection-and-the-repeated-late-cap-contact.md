@@ -16,7 +16,7 @@ R2354 section|Shared grid|Moving grid|Grading|Last training peak|Audit peak|Time
 
 Errors in ppb. Training uses the preceding normalization. On row two the audit at .622 peaks on the shoulder at .318668. From .735 on, **all ten peaks** occur at the disk radius .9948619272888929 and $\theta=\pi/2$. They rise from .238520 to .337747. This identifies a common physical location for a fixed-input refinement. There is no bound between samples here. The three rows cannot be used as a single convergence sequence.
 
-Use the [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/fa768b56335440d497fd0d19ec98c27243c91b79/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48934820933](https://github.com/Rogerhu12/math-research-public/actions/runs/48934820933) with SECTION 0 through 2. The two prior coefficient layers regenerate from R2246 and R2354. For each section the coupled-state.npz SHA-256, ZIP ID and SHA-256 are
+Use the [program and inputs, run 48934820933](https://github.com/Rogerhu12/math-research-public/commit/fa768b56335440d497fd0d19ec98c27243c91b79) with SECTION 0 through 2. The two prior coefficient layers regenerate from R2246 and R2354. For each section the coupled-state.npz SHA-256, ZIP ID and SHA-256 are
 
 ~~~text
 2cc5ebd70d3c52c1cafb2f036952f66be43aec217fe78033953740d3d6d3bc0d 16600872440 59e96fd027137ea1c1197239e678cf41de4e891bf57d3e32c8414ecd4cddf784

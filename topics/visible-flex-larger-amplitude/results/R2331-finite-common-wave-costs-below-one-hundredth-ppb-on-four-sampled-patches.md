@@ -15,7 +15,7 @@ More explicitly, in the old initial orthonormal frame bound $\|G(Y_0)-I\|\le e_0
 
 The run scans reference energies $.01,.1,1,30$ ppb and seven scales $.0015/2^j$, $0\le j\le6$. Raising energy can invalidate the local curvature budget even where the metric remainder is small. For example, the positive shoulder has no tested scale at $30$ ppb with a phase-uniform curvature estimate below $3.023$. All tabulated successful choices are finite physical maps with a nonzero energy.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/0624928bd54cb3dc66fae010d5b9d548b62f20d5/.github/workflows/larger-6b811939-phase-uniform-finite-curvature-and-gram-cost.yml) · [Run 48920977542](https://github.com/Rogerhu12/math-research-public/actions/runs/48920977542). SHA-256 of uncompressed JSONs in row order:
+[Immutable program, run 48920977542](https://github.com/Rogerhu12/math-research-public/commit/0624928bd54cb3dc66fae010d5b9d548b62f20d5). SHA-256 of uncompressed JSONs in row order:
 
 ```
 2153e8c4bca3b793a7b0d30f807fbf5f7f44afd7c4bf48f9586232259eac0c07

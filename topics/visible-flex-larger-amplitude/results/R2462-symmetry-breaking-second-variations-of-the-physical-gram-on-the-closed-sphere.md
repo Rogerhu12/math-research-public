@@ -21,7 +21,7 @@ time|A|mask|B|mask|C|mask|C upper
 
 The most favorable direction found at .776 offsets about 12.13 percent of the positive linearized cost. The quartic along every reported ray has its minimum at zero. This does not certify the extremal eigenvalues, a lower bound on the uniform metric error, or stability after reoptimizing the symmetric part.
 
-Use the [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/d01ff99d32eb1260b1adf4ae4f9516009004fb76/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48935080134](https://github.com/Rogerhu12/math-research-public/actions/runs/48935080134) with SECTION 0 through 5 in time order as displayed. The three starting archives are R2386 sections 6,7,8. SHA-256 of coupled-report.json in order
+Use the [program and inputs, run 48935080134](https://github.com/Rogerhu12/math-research-public/commit/d01ff99d32eb1260b1adf4ae4f9516009004fb76) with SECTION 0 through 5 in time order as displayed. The three starting archives are R2386 sections 6,7,8. SHA-256 of coupled-report.json in order
 
 ~~~text
 3b8e02cf519b8c021ca41d46e4be50f2f72ad6e853bfe380452f2a3eb8ba222d

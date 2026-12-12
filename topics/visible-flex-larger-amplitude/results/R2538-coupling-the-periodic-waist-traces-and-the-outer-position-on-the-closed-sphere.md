@@ -21,7 +21,7 @@ Level|Angles × steps for transfer|$s$|Outer cells and $L_q$|7/512|.25|.75|1
 
 These are **whole-surface** relative spectral peaks in ppb. At the finest level the original peaks are 2.61087, 1.09582, .87888 and 1.09885. With $b$ fixed to zero and the exterior fitted, they are 3.49776, 1.44417, 1.67920 and 1.77902. At .75 freeing the waist nearly halves the latter value but the original remains better there. At the early clock even a half step along the jointly fitted increment from the fixed-waist fit gives 2.43317, below the full-step peak. At that clock the full-step maximum is in the transition. Its disk maximum is only .244812. The largest whole-surface peak decreases on these four clocks but stays far from tolerance.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/a58d661162afc14dc24e6bda4e11e37e3e9c401e/.github/workflows/larger-6b811939-couple-periodic-waist-and-polar-response.yml) · [Public run 48947445674](https://github.com/Rogerhu12/math-research-public/actions/runs/48947445674). Level-major then time. Part, solution NPZ SHA-256, artifact and ZIP SHA-256.
+[Program and inputs, run 48947445674](https://github.com/Rogerhu12/math-research-public/commit/a58d661162afc14dc24e6bda4e11e37e3e9c401e). Level-major then time. Part, solution NPZ SHA-256, artifact and ZIP SHA-256.
 
 ~~~text
 0 8cd4083bb7747e03804024f18324bfed5ac3e860cab99794fb42d1b277f84109 16605138438 89468605869f9aed5e762b90d976c7ce8fa07acbc1f42f04b9b3c61f0580033a

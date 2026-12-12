@@ -41,7 +41,7 @@ The weighted-flow proof in R2155 now gives embeddedness of all slices and
 
 ## Reproduction
 
-[Complete workflow, commit 7c36ad69](https://github.com/Rogerhu12/math-research-public/blob/7c36ad69368e77c1db15e8f012b525d28746766f/.github/workflows/larger-6b811939-fine-sphere-singular-value.yml) · [public run 48873000540](https://github.com/Rogerhu12/math-research-public/actions/runs/48873000540)
+[Complete workflow, commit 7c36ad69, run 48873000540](https://github.com/Rogerhu12/math-research-public/commit/7c36ad69368e77c1db15e8f012b525d28746766f)
 
 Section|Job|Artifact|SHA-256 of JSON report
 -|-:|-:|-

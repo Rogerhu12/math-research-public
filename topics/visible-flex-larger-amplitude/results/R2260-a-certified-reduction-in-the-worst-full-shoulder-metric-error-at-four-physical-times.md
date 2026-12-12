@@ -25,7 +25,7 @@ Apply the original absolute waist-tail allowance and divide by $1-\sup\|Wg_0W-I\
 
 ## Reproduction
 
-Use the four immutable R2200 fourth-level control archives in run 48925013981, angular order 128 for the polynomial bulk, the separately bounded untruncated waist Fourier coefficients, and the three radial surrogate degrees above. Each job writes a JSON record covering the original and modified surfaces on every radial subinterval. [Immutable native_fourth.py program](https://github.com/Rogerhu12/math-research-public/blob/8edf0a77a24af6123592e579221d2996f3a8514f/.github/workflows/larger-6b811939-osc-frozen-metric.yml) · [Public run 48949894898](https://github.com/Rogerhu12/math-research-public/actions/runs/48949894898)
+Use the four immutable R2200 fourth-level control archives in run 48925013981, angular order 128 for the polynomial bulk, the separately bounded untruncated waist Fourier coefficients, and the three radial surrogate degrees above. Each job writes a JSON record covering the original and modified surfaces on every radial subinterval. [Immutable native_fourth.py program, run 48949894898](https://github.com/Rogerhu12/math-research-public/commit/8edf0a77a24af6123592e579221d2996f3a8514f)
 
 | Clock index | Job | Native JSON SHA-256 |
 |---|---:|---|

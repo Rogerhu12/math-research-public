@@ -12,7 +12,7 @@ with $A$ the corresponding displayed constant and $M=1.554^2,3.084^2$. Indeed th
 
 On the same 48 times and independent $(241,171,173,.683)$ material grid, the initial $1.635641229$ ppb peak at $5/256$ becomes $1.633156613$ for the coarse arclength rule and $1.635617648$ for the coarse three-row rule. Both finer rules retain the original overall peak. At $15/32$ the fine arclength rule lowers $1.091111857$ to $1.011882907$ ppb. These tested markings do not give convergence to $.01$ ppb.
 
-[Arclength source](https://github.com/Rogerhu12/math-research-public/blob/f9aa264d99db808c33cb30e5098826fa94b6238f/.github/workflows/larger-6b811939-continuous-latitude-registration.yml) · [Run 48899775559](https://github.com/Rogerhu12/math-research-public/actions/runs/48899775559) · [Three-row fit and exact static certificate](https://github.com/Rogerhu12/math-research-public/blob/1d5ff993787a061f94c6e0dbdb7b243ee446a5a7/.github/workflows/larger-6b811939-angular-metric-and-full-registration.yml) · [Run 48900371259](https://github.com/Rogerhu12/math-research-public/actions/runs/48900371259). JSON SHA-256 by section, arclength then three-row.
+[Arclength source, run 48899775559](https://github.com/Rogerhu12/math-research-public/commit/f9aa264d99db808c33cb30e5098826fa94b6238f) · [Three-row fit and exact static certificate, run 48900371259](https://github.com/Rogerhu12/math-research-public/commit/1d5ff993787a061f94c6e0dbdb7b243ee446a5a7). JSON SHA-256 by section, arclength then three-row.
 
 ```
 8ac7bf712267875d787873331abc1c1cdfab2965b3fb1cd2db24bcba5d759547 eeca6e795962732f523537529ba80f0a2ac6fb35484b7a9ce3909232a9b66ad0

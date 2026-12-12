@@ -18,7 +18,7 @@ For each fixed material Rayleigh quotient, write $f(\theta)$ for its original si
 
 The position law is continuous in the $C^2$ topology and satisfies $1-\epsilon\le c\le1+\epsilon$. Euclidean similarity gives the stated reach from the .3308 original tube bound. The initial and terminal maps are fixed. The early slab and the two-sign portions of the middle slab still require a strict descent or exclusion.
 
-[Full signed-box program](https://github.com/Rogerhu12/math-research-public/blob/fb01e44df06afcce4629745f67ff0d4740027184/.github/workflows/larger-6b811939-osc-frozen-metric.yml) · [Public run 48965908886](https://github.com/Rogerhu12/math-research-public/actions/runs/48965908886) · [Time-cover reduction, job 150624035265](https://github.com/Rogerhu12/math-research-public/actions/runs/48965908886/job/150624035265)
+[Full signed-box program, run 48965908886](https://github.com/Rogerhu12/math-research-public/commit/fb01e44df06afcce4629745f67ff0d4740027184) · [Time-cover reduction, job 150624035265](https://github.com/Rogerhu12/math-research-public/actions/runs/48965908886/job/150624035265)
 
 | Output | SHA-256 |
 |---|---|

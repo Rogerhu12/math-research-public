@@ -37,7 +37,7 @@ On the same 18 tests A now has peak .248030 instead of .257695. The additional .
 
 B at .776 goes from .379026 to .467910, higher despite the final low .012751 RMS. Its peak is at $(3.15153793,0)$, whereas the entire shoulder band from .35 to 1.9 measures below .033. These are very different residual distributions. The maximum absolute sampled curvatures including the initial sections are below 3.01402 and 3.01969 respectively. None of these data certify the intervening times or the target .01 ppb.
 
-Use the [program and inputs](https://github.com/Rogerhu12/math-research-public/blob/6693d70ba70cd703ef706b56b0b2493016b64012/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) and [run 48936138652](https://github.com/Rogerhu12/math-research-public/actions/runs/48936138652). Regenerate prior layers as in R2386 and R2426. Section, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256 follow.
+Use the [program and inputs, run 48936138652](https://github.com/Rogerhu12/math-research-public/commit/6693d70ba70cd703ef706b56b0b2493016b64012). Regenerate prior layers as in R2386 and R2426. Section, coupled-state.npz SHA-256, artifact ID and ZIP SHA-256 follow.
 
 ~~~text
 0 0c0a23d476ff33409eec82a71922498f685c15c4b084ebb4b02d7b674137548b 16602037395 f7f55626e2dae2f476330d008c48cfc4f533a8aa5ad28753ac90b32f0bd4d9ed

@@ -15,7 +15,7 @@ In the R2467 actual cardinal field keep the polar first derivative and connectio
 
 At the first clock, the level-one free fit lowers the global cardinal peak from 67.20345 to 29.81417 ppb, but only 66 held shoulder sites in the dense patch attain .01 ppb compared with 77 prior to the fit. In the complete sampled radius .001 the peak remains .000696 ppb. Fitting outer transition values alone does not extend these accurate cores to a sphere-wide target. The relation to R2495's rigorous neighborhood concerns a different third-order construction.
 
-[Immutable program and recovery](https://github.com/Rogerhu12/math-research-public/blob/d9412136d1ebcc343b2041162dbba219bef62d7b/.github/workflows/larger-6b811939-physical-nodal-values-fitted-across-entire-overlapping-metric-patches.yml) · [Eight public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48945203663). Each pair gives the SHA-256 of the measurements and coefficient arrays in shard order.
+[Immutable program and recovery, run 48945203663](https://github.com/Rogerhu12/math-research-public/commit/d9412136d1ebcc343b2041162dbba219bef62d7b). Each pair gives the SHA-256 of the measurements and coefficient arrays in shard order.
 
 0. `1609973da8f4c7bc4ed40acda085de99300b63f787f9ceee34a5cf12208169db` · `8923ff2306b35480e6c2e0707c7e14b2ce9a8a51fafbf57bbb3ee488eb9e0aaf`
 1. `c5ecfeb325362eaddfdd1fb66cd5328af1c76a66e807ac500d3ea0e246464dbd` · `7c4b71cfa265db2c54a6a4c3c53ce85299ef1e47035a87cf93045731e0831b25`

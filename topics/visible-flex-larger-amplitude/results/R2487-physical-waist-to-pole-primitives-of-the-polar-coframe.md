@@ -15,7 +15,7 @@ The three transition intervals in disk radius $r/R$ were $[.08,.64],[.27,.88],[.
 
 There were 19,17,17 clock observations per level, 51 distinct clocks. At the finer level the middle slab improves, while the first slab still peaks at .015225383132953851. The full-sphere worst sampled spectral error does not improve. The numerical columns assess the candidates on each slab as fitted, with no additional boundary coefficient reconciliation or continuous upper bound.
 
-[Immutable program and recovery](https://github.com/Rogerhu12/math-research-public/blob/8c005d0d0628b2180722d19cbc6a854b7881e3dc/.github/workflows/larger-6b811939-closed-sphere-from-waist-and-pole-primitives-of-the-actual-isometric-coframe.yml) · [Six public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48945165587). The six SHA-256 digests below identify the JSON files for the coefficients and measurements in shard order.
+[Immutable program and recovery, run 48945165587](https://github.com/Rogerhu12/math-research-public/commit/8c005d0d0628b2180722d19cbc6a854b7881e3dc). The six SHA-256 digests below identify the JSON files for the coefficients and measurements in shard order.
 
 0. `d8ddd927345a40ec46fb93d57f9de7129c3e4b26a8e7a1f122fd073540314035`
 1. `3711da40fc5c2d97e7eff03a552d63f7735fef9f78b4d67cd598be5641ce883b`

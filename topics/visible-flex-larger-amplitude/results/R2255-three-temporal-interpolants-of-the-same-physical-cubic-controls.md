@@ -11,7 +11,7 @@ Before temporal correction|1.640136943|.0196533203125
 
 **Reproduction.** Every entry uses the same R2167 fourth layer and R2195 Fourier rule. Clip the summed three physical cubic fields to the R2251 ambient budget, with a zero initial displacement, then apply the derivative/net bound to the actual summed position. On the two selection grids $(127+97)\times111$ and $(173+131)\times151$ choose the continuous nonnegative gain from trial fractions $1/4,1/2,3/4,1$. Re-evaluate the complete quadratic physical Gram on the independent grid. The guard caps the full-space relative error below $.998$ ppm throughout. The 33-node grid differs from the two uniform grids by retaining additional positive times near the early peak. The audit includes all baseline times and additional near-peak spacings $1/1024$ and $1/8192$. A reduction at the third temporal resolution is established on the measured nodes; further temporal convergence remains open.
 
-[Immutable calculation](https://github.com/Rogerhu12/math-research-public/blob/5beb512b0e5bdb222b379822fe696883a1f1ed9d/.github/workflows/larger-6b811939-time-interpolated-projected-planes.yml) · [Run 48912186652](https://github.com/Rogerhu12/math-research-public/actions/runs/48912186652). SHA-256 of the twelve uncompressed time-audit JSONs:
+[Immutable calculation, run 48912186652](https://github.com/Rogerhu12/math-research-public/commit/5beb512b0e5bdb222b379822fe696883a1f1ed9d). SHA-256 of the twelve uncompressed time-audit JSONs:
 
 ```
 72534d6518903dea7720b1e9349c83c24a9d5672dd7fec41aaca9d714c67b590

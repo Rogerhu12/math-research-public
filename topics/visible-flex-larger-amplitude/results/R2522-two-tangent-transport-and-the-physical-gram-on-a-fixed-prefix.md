@@ -17,7 +17,7 @@ Time|336 × 4|600 × 8|864 × 14
 
 The finest maximum over four times through 1.6 is below .003640 ppb, but the first two times regress on that grid. At time one the peak through 1.7 increases by more than a factor of three from the medium to the fine grid. Neither the complementary surface nor all intervening clocks are included.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/08f3fb4af3daf6b68c6933d178f781e555230046/.github/workflows/larger-6b811939-initial-tangential-data-through-the-whole-saddle.yml) · [Public run 48945265220](https://github.com/Rogerhu12/math-research-public/actions/runs/48945265220). Each level has four parts in table row order. The fields are part, position NPZ SHA-256, artifact and ZIP SHA-256.
+[Program and inputs, run 48945265220](https://github.com/Rogerhu12/math-research-public/commit/08f3fb4af3daf6b68c6933d178f781e555230046). Each level has four parts in table row order. The fields are part, position NPZ SHA-256, artifact and ZIP SHA-256.
 
 ~~~text
 0 8bd4a929bcc78f9b87d5e814a73555f663477079e69da3a90522620d80daa4f1 16605095279 0753b80155c6c3766d081a82cb21164c52a604f462d93f87d45ec4b1bb890daf

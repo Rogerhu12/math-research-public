@@ -4,7 +4,7 @@
 
 At each of the 32 moving centers choose a physical orthonormal tangent pair $e_1,e_2$. The three affine jets have zero central value and derivatives $e_1e_1^T$, $e_2e_2^T$, $(e_1e_2^T+e_2e_1^T)/\sqrt2$. Multiply by the radial Gaussian and average over the eight mirrors. Fit the complete existing 180 Fourier/near-normal coefficients jointly with successive groups of 96 such new strains on two fitting grids. Cap the moving value, derivative and Hessian as in R2279, then apply the same initial fade. This retains the R2279 all-time reach and R2263's strengthened full-space one-ppm bound. All 468 real moving coefficients of the last stage are saved at each audit time. The data hence permit independent temporal reconstructions even though the spatial enlargement plateaus on these inputs.
 
-[Immutable program](https://github.com/Rogerhu12/math-research-public/blob/5b58eceae20c4f931748030348cc946ecc8cdfab/.github/workflows/larger-6b811939-local-tangent-jets-on-schur-sphere.yml) · [Run 48912483406](https://github.com/Rogerhu12/math-research-public/actions/runs/48912483406). SHA-256 of the uncompressed JSON and the saved physical coefficient NPZ, in shard order:
+[Immutable program, run 48912483406](https://github.com/Rogerhu12/math-research-public/commit/5b58eceae20c4f931748030348cc946ecc8cdfab). SHA-256 of the uncompressed JSON and the saved physical coefficient NPZ, in shard order:
 
 ```
 a00686d2328e0ba8883cc237d9de60c8547e07329b6efc6e2b2b648c183e59a1 e1047fa37067ee006f96e7ce0c4d792be7da3cd7ee94baa091a48e9f4f181ccd

@@ -6,7 +6,7 @@
 
 **Positive surfaces.** The frozen initial displacement is faded by $\rho(t)=(1-256t)_+^2$. The moving field gets the complementary factor and uses the same Fourier dictionary and the successive normal widths $.22,.125,.07$. Three reweighted physical solves at each width retain the true quadratic Gram and cap the moving field by $(5000,210,100000)10^{-9}$. Apply the R2195 reach estimate with $r=.330796$, $d=210\cdot10^{-9}$, $h=10^{-4}$ and use the R2194 diameter. This gives reach $>.33078>D_*/10$ for the actual family. The normal fields improve the separate sample test at the first width. Further widths and a new initial metric by themselves do not produce convergence to $.01$ ppb.
 
-[Immutable calculation](https://github.com/Rogerhu12/math-research-public/blob/91f5e002a9176c29b8dc2bc958e0507d80752311/.github/workflows/larger-6b811939-world-normal-schur-reference.yml) · [Run 48911111472](https://github.com/Rogerhu12/math-research-public/actions/runs/48911111472). Uncompressed audit JSON SHA-256 values, parts 0 through 9:
+[Immutable calculation, run 48911111472](https://github.com/Rogerhu12/math-research-public/commit/91f5e002a9176c29b8dc2bc958e0507d80752311). Uncompressed audit JSON SHA-256 values, parts 0 through 9:
 
 ```
 fc6de0dfb30d43d95b45eb7e5dc1e554700b6e46c2373b2df4b4cc60a3a7e534

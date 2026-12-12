@@ -26,7 +26,7 @@ Time|Full step|.45 step
 
 The endpoint is the worst measured peak in both columns, with respective measured principal-curvature norms 3.097558 and 3.042392. Both steps regress against R2386. The decrease in the projected quadratic objective fails to predict the actual nonlinear replay. This tests a specific solve, without excluding other shared displacements.
 
-[Program and inputs](https://github.com/Rogerhu12/math-research-public/blob/89ea05ce84bcad1e9b00c9c363a161e7cacd3617/.github/workflows/larger-6b811939-free-coupled-shoulder.yml) · [Public run 48939041747](https://github.com/Rogerhu12/math-research-public/actions/runs/48939041747). The following rows give response (p) or replay (r) part, artifact, ZIP SHA-256 and inner NPZ SHA-256.
+[Program and inputs, run 48939041747](https://github.com/Rogerhu12/math-research-public/commit/89ea05ce84bcad1e9b00c9c363a161e7cacd3617). The following rows give response (p) or replay (r) part, artifact, ZIP SHA-256 and inner NPZ SHA-256.
 
 ~~~text
 p0 16603021834 5379faea1a8123bdd31a8134934a6c86b02c25fabc918c79416489ca7fe1356f 6eab6c1995ac0ef629976a11d25c75aaffad4c5816a085993229f184f13e82fc

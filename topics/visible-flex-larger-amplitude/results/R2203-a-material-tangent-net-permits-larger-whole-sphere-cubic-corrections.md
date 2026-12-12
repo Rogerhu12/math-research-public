@@ -8,7 +8,7 @@ of such a node. The deltas are the largest coordinate gaps and $y=r/R$ on the di
 
 Let $V$ be the R2195 safe field, $g_0=2d_V+d_V^2$, $D\ge\|D(U-V)\|$ and $b=128\cdot10^{-9}$. Use $V+\alpha(U-V)$ with $\alpha=(b-g_0)/\max(b-g_0,g_1+D^2-g_0)$. Its squared metric is the weighted average of the two metrics minus their nonnegative tangent variance, bounded by $\alpha(1-\alpha)D^2$ relative to the base. This proves an increment at most $b$ in either sign. Combine with R2171's $.869$ ppm. All operations are continuous in time. The full-field budgets are $10^{-6},900\cdot10^{-9},2\cdot10^{-5}$ in derivative orders zero through two, so R2195 transfers the claimed geometry; the initial change is zero.
 
-[Exact source, parameters and independent grid](https://github.com/Rogerhu12/math-research-public/blob/76d78e14b1ba2f3b7e634f3fc36f0eda2cf719e8/.github/workflows/larger-6b811939-tangent-net-and-guarded-cubic-fields.yml) · [Run 48894394185](https://github.com/Rogerhu12/math-research-public/actions/runs/48894394185). Uncompressed JSON SHA-256 in section order 0–7:
+[Exact source, parameters and independent grid, run 48894394185](https://github.com/Rogerhu12/math-research-public/commit/76d78e14b1ba2f3b7e634f3fc36f0eda2cf719e8). Uncompressed JSON SHA-256 in section order 0–7:
 
 ```
 a5d9eaa219308c190c3b640c2355328f63a69899822d0f47db8d97ddcd9a5506
