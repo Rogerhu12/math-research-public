@@ -475,3 +475,38 @@ For all three regularization choices the first-order peak occurs at $(v,\phi)=(.
 |2|2e-12|0.02717992|b91b0abedc55f7f3a6196ee9e20262070f0b192e45e4243718fa73b9a85fd956 ca5832fe96f97d48735629eb3da816ddf88c3083dde679f22879b80184338d16|
 
 Files are series-i.npz and prices-i.json, with i the block number. The coefficient peaks are sampled residuals from a finite, regularized system. They do not prove an obstruction to an infinitesimal bending. This result motivates varying the center jointly with a normalized velocity, while retaining the actual distant poses and a positive finite excursion in the objective.
+
+## The actual first-span Cauchy recurrence on the two noncentral disks
+
+**Numerical evidence on the physical data.** Use the adjusted quintic prescription of [the exact strip calculation](../results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md). Set $u=v/.008$ on this first span and $\ell=.008 L$. Write $X=\sum_j u^j X_j(\phi)$ and use $Y$ for the adjusted central map, always keeping $Y^*e$ fixed. Start with the first three position coefficients of the actual noncentral map, which match the required boundary jets. There is a direct triangular calculation in the $u$ powers.
+
+At order $j\ge3$ take the defect $Y^*e-X_{<j}^*e$ and extract its $uu,u\phi,\phi\phi$ coefficients at orders $j-1,j-1,j$, respectively. Call them $a,b,c$. Then
+$$
+ X_j=\frac{a}{2j\ell}e_z+P T+Q n,\qquad
+ P=\frac{b}{j C},\qquad Q=\frac{c/(2C)-P_\phi}{q}.
+$$
+Indeed the missing terms in the three equations are $2j\ell X_j\cdot e_z,jC X_j\cdot T,2C\,T\cdot\partial_\phi X_j$ and $T_\phi=-qn$. These determine the same series as the analytic continuation. They can be evaluated with derivatives in angle at each actual test site without any spatial differencing.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/a14ab8a21d3d0229805939fda2bd4740452b0d6a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a14ab8a21d3d0229805939fda2bd4740452b0d6a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48916527829. Input annulus/pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee from archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. Output archive 16592380511 SHA-256 e896264e1931bef6b4ddd304a5cafbaa992b33784ea0eeb941bd7937c0fb4b08, front.json SHA-256 b55a161f7ecd9e942b402ca0c84a4ec76e6346b61eb38b95a66da5d413a28847. Use 256 angular centers per quadrant and 121 equally spaced values on each selected interval, including zero and the right edge. Angular jets are calculated using Arb at 210 bits and order 25 before extracting the Cartesian coefficients and their first and second derivatives. The later evaluation and extrema are floating point. The two noncentral positions are indexed 0 and 1 in the output, corresponding to actual slots 0 and 9.
+
+For the **series alone** at maximum $u=1/16$ the following columns list the peak relative full Gram error and peak focal ratio for radius .29869. Both are measured against the original full first span of the adjusted central disk.
+
+|degree|slot 0 Gram|slot 0 focal|slot 9 Gram|slot 9 focal|
+|---:|---:|---:|---:|---:|
+|3|0.0006999458|0.9750275|0.0006989652|0.9754015|
+|4|0.00001369322|0.9750275|0.00001369322|0.9754015|
+|5|6.293940e-8|0.9750275|5.286238e-8|0.9754015|
+|7|8.910462e-10|0.9750275|1.617485e-9|0.9754015|
+|9|6.815522e-12|0.9750275|1.549906e-11|0.9754015|
+
+Keeping degree nine and changing only the evaluation length gives the following. The last four columns concern a different map, a **compact correction** of the actual closed disks. Through the indicated order match the new series at zero by adding $c_i u^i(1-u/w)^3$ in increasing order starting at three, with $c_i$ the new coefficient minus the current coefficient. Keep the old map for $u\ge w$. This preserves two derivatives at the join. It includes the old contact at $w$.
+
+|$w$|series 0 Gram|series 0 focal|series 9 Gram|series 9 focal|compact 0 Gram|compact 0 focal|compact 9 Gram|compact 9 focal|
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|0.0625|6.815522e-12|0.9750275|1.549906e-11|0.9754015|0.000007434333|1.257706|0.00001521406|1.355855|
+|0.125|3.212765e-9|1.097561|7.320600e-9|1.028483|0.00002675861|1.654545|0.00005076692|1.739477|
+|0.25|0.000001460725|1.354544|0.000003274578|1.285484|0.00008977237|2.406930|0.0001326974|2.372130|
+|0.5|0.0006539277|2.726956|0.001316647|2.482181|0.0003445429|3.681982|0.0004319333|3.777593|
+|1|2.687003|73.06076|16.32716|99.73118|0.001580441|4.499109|0.002200569|6.547373|
+
+At $w=1/8$ both degree-nine series miss the focal target near $\phi=1.31001959$ despite small tensor errors. Even at $w=1/16$ the degree-nine compact return has a new focal peak. The leading positions of the two raw series at this length differ from their adjusted physical maps by up to 2.249870e-7 and 2.273640e-7, respectively. Thus the small position gap alone does not permit a rapid join. The data neither estimate a tail of the infinite series at $w=1/8$ nor exclude other ways of joining to the caps. The explicit central third and higher jets, the rate of return to the outer disk and the available curvature margins must be coupled.

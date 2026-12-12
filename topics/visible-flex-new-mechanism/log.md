@@ -479,3 +479,5 @@
 - 2026-12-12 02:18:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。 19阶重包，不能包含者全径时重验，面积全积分。新紧数替代旧末位。 同步调整 .github/workflows/actual-dual-partial-pull-continuation.yml 和分支 actual-visible-material-result.yml 的规则检查。
 
 - 2026-12-12 02:26:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[调整中盘的时间六阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#infinitesimal-and-higher-order-metric-equations-on-the-adjusted-middle-disk) 一阶谱残差.02718，w₁=.003六阶真盘焦1.05657。联改中盘、奇速度及实步。 三组正则，首阶峰基本不动。
+
+- 2026-12-12 02:26:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定同一中盘的真实径向九阶](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-actual-first-span-cauchy-recurrence-on-the-two-noncentral-disks) 首跨1/16谱≤1.55e−11，1/8焦1.09756，紧支回接过焦。改中盘高阶喷。 较长带的真曲率或紧支回接均越界，放开中心高阶喷。
