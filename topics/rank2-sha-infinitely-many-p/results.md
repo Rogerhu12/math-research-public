@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2748（Exponential joint length of the normalization quotient of global points and their Hecke differentials on components）**。高相对导子真点格整闭化商与分量群中 Hecke 差可见像的指数对数和至少 $h-b$，长度和至少为 $(h-b)_+r^t$ 的固定正倍数，$b$ 为给定连通点的读数赋值。[完整证明](results/R2748-exponential-joint-length-of-the-normalization-quotient-of-global-points-and-their-hecke-differentials-on-components.md)。
+
 - **R2747（The two old traces of the actual tame logarithmic form and the original diagonal as its entire old trace）**。真单点去因子权二形式两条旧迹精确为 $\operatorname{Tr}F=0$、$\operatorname{Tr}WF=d_q f^*$。同时落入两迹核当且仅当 $d_q=0$。[完整证明](results/R2747-the-two-old-traces-of-the-actual-tame-logarithmic-form-and-the-original-diagonal-as-its-entire-old-trace.md)。
 
 - **R2746（A uniform quadratic height gap for every nonzero usual Sha class on one fixed totally split field）**。任意固定 $E$ 及一个良处 $\ell$，在同一 $\ell$ 全裂域中，每个通常非零 $\Sha[p^m]$ 类都有次数恰为其阶 $t$ 的点代表。避开 $\ell N_\ell$ 后任一代表离共轭重心的规范高度至少 $c_{E,\ell}(1-1/t)p^{2m}/2$。[完整证明](results/R2746-a-uniform-quadratic-height-gap-for-every-nonzero-usual-sha-class-on-one-fixed-totally-split-field.md)。
