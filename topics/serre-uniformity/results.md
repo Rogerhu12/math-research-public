@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-large-degrees-and-cm-reflections-on-the-actual-horizontal-theta-divisor**](results/R2119-large-degrees-and-cm-reflections-on-the-actual-horizontal-theta-divisor.md) 已证明。二十四个标记的光滑超椭圆水平零点完全无 CM。每个自由光滑目标在正规化子曲线上的剩余域全虚，已经包含全部二挠和定向标记，次数至少常数倍 log p，除 O(p²/log p) 个几何点外至少 p/log²p。所有非 CM 目标只有 O(p log p) 个闭轨道。每个非零最近目标项要求相应全虚域在该素数有一次素位，含二进。
+
 - [**R2119-a-uniform-dyadic-disk-and-local-descent-for-every-deep-free-theta-contribution**](results/R2119-a-uniform-dyadic-disk-and-local-descent-for-every-deep-free-theta-contribution.md) 已证明。在双切域全分裂的二进处，存在绝对固定深度的 Legendre 小圆盘，给出三十六标记的精确水平分解。常数项一致 O(p² log p)。由此每个自由标记的 2H 主质量在所有素数上都来自各处唯一最近且 Legendre 坐标局部有理的光滑超椭圆目标，误差与奇素数定理相同。
 
 - [**R2119-two-complementary-ramification-sets-from-the-actual-ternary-division-polynomial**](results/R2119-two-complementary-ramification-sets-from-the-actual-ternary-division-polynomial.md) 已证明。在实际 p≡1 mod4、p=D^{θ+o(1)}、θ>1/4 且 j=t³ 的单素数分支，三挠分割符号 R=[t²+12t+144] 与 U=εR 在 2、3 外将判别式素因子分成两个不交支集。除 R 平凡或 U=[−3] 外，两边各自的大素因子指数极限之和至少 4θ−1。每一对数尺度上 R,U 各仅有有界多种可能。给出两例外分支的精确限制。
