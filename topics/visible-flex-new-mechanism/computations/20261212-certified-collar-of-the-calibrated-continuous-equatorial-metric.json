@@ -1,7 +1,7 @@
 {
-  "precision": 184,
+  "precision": 192,
   "angular_order": 17,
-  "quadrant": 240,
+  "quadrant": 192,
   "joint_time_sections": {
     "radial_add": [
       0.004,
@@ -35,25 +35,20 @@
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "directed_full_disk": {
-      "family": "JT54",
-      "time_interval": 0,
-      "time_fraction": [
-        0,
-        1
+    "physical_integrals": {
+      "temporal_subdivisions": 6,
+      "spatial": [
+        [
+          4,
+          120
+        ],
+        [
+          7,
+          240
+        ]
       ],
-      "gauss_order": 6,
-      "max_depth": [
-        10,
-        8
-      ],
-      "density_tolerance": "2e-7"
-    },
-    "area_extrema_archive": {
-      "id": 16620757427,
-      "zip": "83bf1a74bcda3b858c572d53b4334ac548dbd7c7133f1a327c5cc7664666bd18",
-      "member": "JT54-1-true-moment-and-metric-prices.npz",
-      "temporal_subdivisions": 6
+      "gauge_radius": ".298832",
+      "physical_chord_prices": true
     }
   }
 }
