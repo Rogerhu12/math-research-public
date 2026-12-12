@@ -1,0 +1,297 @@
+name: Refine the early closed-sphere motion in its smooth physical normal and two tangent fields across the waist
+on:
+  push:
+    branches: [larger-6b811939-physical-958]
+    paths: ['.github/workflows/larger-6b811939-osc-frozen-metric.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      SECTION: '${{ matrix.part }}'
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-frozen-metric.yml
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          cat > compact393.py <<'CONSTRUCT'
+          from pathlib import Path
+          from functools import lru_cache
+          import hashlib,json,os
+          import numpy as np
+          import minimax as M
+          Q=np.pi/2
+          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+          def blend(t,d,a):
+              j=min(len(d)-2,max(0,int(np.searchsorted(d,t,side='right')-1)))
+              w=(t-d[j])/(d[j+1]-d[j])
+              return (1-w)*a[j]+w*a[j+1]
+          def basis(x,spec):
+              lo,hi,n,m=spec;h=(hi-lo)/n;z=(x[:,None]-lo)/h-np.arange(2,n-1);a=abs(z);v=np.maximum(0.,2-a)
+              return [np.where(a<1,2./3-z*z+.5*a**3,v**3/6),np.where(a<1,-2*z+1.5*z*a,-.5*np.sign(z)*v**2)/h,np.where(a<1,-2+3*a,v)/h**2]
+          def waves(q,m):
+              kk=np.arange(m+1);ph=q[:,None]*(2*kk)[None,:];c=np.cos(ph);s=np.sin(ph);v=2*kk
+              group=np.repeat([0,1,2],[m+1,m+1,m])
+              H=(np.concatenate((c,c,s[:,1:]),axis=1),np.concatenate((-s*v,-s*v,(c*v)[:,1:]),axis=1),np.concatenate((-c*v*v,-c*v*v,(-s*v*v)[:,1:]),axis=1))
+              return group,H
+          
+          class PhysicalFrame:
+              def __init__(self,physical,t):
+                  from scipy.interpolate import make_interp_spline,BSpline
+                  pos=np.r_[np.linspace(0,.25,65),np.linspace(.25,1.5,101)[1:],np.linspace(1.5,3.1875,113)[1:]]
+                  x=np.r_[-pos[1:][::-1],pos];N=288;q=np.arange(N)*2*np.pi/N
+                  samples=[];self.m=np.arange(49)
+                  for i in range(0,len(x),12):
+                      y=physical(t,x[i:i+12],q);fx=y[:,:,1];fq=y[:,:,2]
+                      normal=np.cross(fx,fq);normal/=np.linalg.norm(normal,axis=-1,keepdims=True)
+                      az=fq/np.linalg.norm(fq,axis=-1,keepdims=True);mer=np.cross(az,normal)
+                      values=np.stack((normal,mer,az),axis=2)
+                      c=np.fft.rfft(values,axis=1)[:,self.m]/N;c[:,1:]*=2
+                      samples.append(c)
+                  vals=np.concatenate(samples,axis=0)
+                  # Sum of mirror pairs fixes the represented fields exactly in the common spline/Fourier basis.
+                  for h in range(3):
+                      for j in range(3):
+                          a=vals[:,:,j,h];a[:,self.m%2!=int(h!=2)]=0.
+                          a[:]=a.real if ((j==2)==(h==1)) else 1j*a.imag
+                  cs=make_interp_spline(x,vals,k=3,axis=0)
+                  cc=cs.c.copy()
+                  for j in range(3):
+                      for h in range(3):
+                          sign=(-1 if j==1 else 1)*(-1 if h==2 else 1)
+                          a=cc[:,:,j,h];a[:]=.5*(a+sign*a[::-1])
+                  assert np.array_equal(cs.t,-cs.t[::-1]);self.coef=cc;self.knots=cs.t
+                  self.spline=BSpline(cs.t,cc,3,axis=0)
+              def jets(self,x,q,need2=True):
+                  inside=np.clip(x,self.knots[3],self.knots[-4])
+                  phi=np.exp(1j*self.m[:,None]*q[None,:]);out=[]
+                  for a,b in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))[:6 if need2 else 3]:
+                      z=self.spline(inside,nu=a)
+                      wave=phi*(1j*self.m[:,None])**b
+                      comp=(z.transpose(0,2,3,1).reshape(-1,len(self.m))@wave).real
+                      out.append(comp.reshape(len(x),3,3,len(q)).transpose(0,3,1,2))
+                  return out
+          
+          def matrices(y,ref,x,q,m):
+              _,p,b,h,U,A,c,d,v=M.gram(y,ref);z,zx,zq=_FRAME.jets(x,q,False)
+              group,H=waves(q,m)
+              def products(V):
+                  dot=lambda f:np.einsum('xqh,xqjh->xqj',V,f,optimize=True)[...,group]
+                  V0=dot(z)*H[0];Vq=dot(zq)*H[0]+dot(z)*H[1]
+                  return Vq/v[...,None],(dot(zx)*H[0]-c[...,None]*Vq)/d[...,None],V0/d[...,None]
+              uq,ux,ur=products(U);aq,ax,ar=products(A)
+              s=np.sqrt(2.);J=np.stack((2*uq,s*(ux+aq),2*ax),axis=2)
+              Jr=np.stack((np.zeros_like(ur),s*ur,2*ar),axis=2)
+              return J,Jr,np.stack((p,s*b,h),axis=2)*1e9
+          
+          def local(x,q,C,spec):
+              B=basis(x,spec);ax,H=waves(q,spec[3]);F,Fx,Fq,Fxx,Fxq,Fqq=_FRAME.jets(x,q)
+              out=np.zeros((len(x),len(q),6,3))
+              for a in range(3):
+                  sel=ax==a;co=C[sel]
+                  def s(i,j):return ((B[i]@co.T)@H[j][:,sel].T)[...,None]
+                  v=s(0,0);vx=s(1,0);vq=s(0,1);f=F[:,:,a];fx=Fx[:,:,a];fq=Fq[:,:,a]
+                  out[:,:,0]+=v*f
+                  out[:,:,1]+=vx*f+v*fx
+                  out[:,:,2]+=vq*f+v*fq
+                  out[:,:,3]+=s(2,0)*f+2*vx*fx+v*Fxx[:,:,a]
+                  out[:,:,4]+=s(1,1)*f+vx*fq+vq*fx+v*Fxq[:,:,a]
+                  out[:,:,5]+=s(0,2)*f+2*vq*fq+v*Fqq[:,:,a]
+              return out
+          def compactgrid(spec,split,shift):
+              a,b,n,m=spec
+              k=np.arange(n+1);return np.unique(np.r_[a+(b-a)*k/n,(a+(b-a)*(k[:-1,None]+(np.arange(split)+shift)/split)/n).ravel()])
+          def run(part):
+              sf=Path('seed/secant-movie-3.npz');zf=Path('../upper/canonical-physical-393.npz');assert sha(zf)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+              s=np.load(sf);z=np.load(zf);k0=s['knots'];k=z['fine_knots'];assert np.array_equal(k0,k[::2])
+              n=[int(s['n']),165,209];m=[int(s['m']),40,47];fields=[s['feedback'].swapaxes(1,2),z['stage1'],z['stage2']]
+              expanded=[]
+              for f in fields:
+                  if len(f)==len(k):v=f.copy()
+                  else:
+                      v=np.empty((len(k),)+f.shape[1:]);v[::2]=f
+                      frac=((k[1::2]-k0[:-1])/(k0[1:]-k0[:-1]))[:,None,None]
+                      v[1::2]=(1-frac)*f[:-1]+frac*f[1:]
+                  v[0]=0.;expanded.append(v)
+              fields=expanded
+              L,cv,_,_=M.V.geometry();initial=M.FullSurface(L,cv,0.)
+              @lru_cache(maxsize=48)
+              def surface(t):return M.FullSurface(L,cv,t)
+              @lru_cache(maxsize=48)
+              def anchor(t):
+                  if not t:return np.zeros((129,2,3),complex)
+                  v=M.Anchored(initial,surface(t),np.ones(3)).coeff[:129].copy()
+                  for j,row in enumerate(v):
+                      for axis in range(3):
+                          if j%2!=int(axis!=2):row[:,axis]=0
+                          elif axis==1:row[:,axis]=1j*row[:,axis].imag
+                          else:row[:,axis]=row[:,axis].real
+                  v[:,0,2]=0;v[:,1,:2]=0;return v
+              def shoulder(t,x,q):
+                  assert np.min(x)>=0 and np.max(x)<=M.S.X
+                  y=M.row_grid(surface(t),x,q);j=min(len(k)-2,max(0,int(np.searchsorted(k,t,side='right')-1)))
+                  if x.min()<.24:
+                      p=(t-k[j])/(k[j+1]-k[j]);C=(1-p)*anchor(float(k[j]))+p*anchor(float(k[j+1]));modes=np.arange(129);wave=np.exp(1j*q[:,None]*modes)
+                      v=[np.einsum('qk,kih->qih',wave,C*(1j*modes[:,None,None])**d).real for d in range(3)]
+                      x0=x[:,None,None];a,b=v[0][:,0],v[0][:,1];ap,bp=v[1][:,0],v[1][:,1];app,bpp=v[2][:,0],v[2][:,1]
+                      T=np.zeros_like(y);T[:,:,0]=a+x0*b;T[:,:,1]=b;T[:,:,2]=ap+x0*bp;T[:,:,4]=bp;T[:,:,5]=app+x0*bpp
+                      y+=M.product(T,*M.cutoff(x,.24))
+                  for ni,mi,d,f in zip(n,m,(k,k,k),fields):
+                      y+=M.displacement(x,q,blend(t,d,f),ni,mi)
+                  return y
+              idx=[19][part];assert 2<=idx<len(k)-2
+              seedtime=k[idx-2:idx+3].copy();tt=seedtime[1:-1].tolist();center=tt[1]
+              controls=[];history=[];specs=[]
+              def physical(t,x,q):
+                  u=np.abs(x);y=shoulder(float(t),u,q) if t else M.row_grid(initial,u,q)
+                  neg=x<0;y[neg,:,:,2]*=-1;y[neg,:,1]*=-1;y[neg,:,4]*=-1
+                  return y
+              def project(C,mm):
+                  axis,_=waves(np.array([0.]),mm);parity=np.where(axis==1,-1.,1.)
+                  return (C+C[:,::-1]*parity[:,None])*.5
+              def temporal(x,q,t):
+                  Y=physical(t,x,q)
+                  for spec,cs in zip(specs,controls):Y+=local(x,q,blend(t,seedtime,cs),spec)
+                  return Y
+              def audit(rs,qs,shift,times,sigma=1):
+                  xx=np.unique(np.r_[0.,M.S.X,M.S.xk,(np.arange(rs)+shift)*M.S.X/rs,(np.arange(rs//3)+.5)*.16/(rs//3)])
+                  qq=np.r_[0.,(np.arange(qs)+1-shift)*Q/qs,Q];records=[]
+                  for t in times:
+                      out=np.zeros((len(controls)+1,4));kap=np.zeros(len(out))
+                      for a in range(0,len(xx),24):
+                          u=xx[a:a+24];ref=physical(0,u,qq);y=physical(float(t),u,qq)
+                          for lev in range(len(out)):
+                              if lev:y+=local(u,qq,blend(t,seedtime,controls[lev-1]),specs[lev-1])
+                              g=M.gram(y,ref)[0]*1e9;r,c=np.unravel_index(g.argmax(),g.shape)
+                              if g[r,c]>out[lev,0]:out[lev]=[g[r,c],u[r],qq[c],lev]
+                              if sigma:kap[lev]=max(kap[lev],float(M.stats(y,ref)['curvature']))
+                      records.append(dict(t=float(t),mesh=[rs,qs,shift],levels=out.tolist(),curvature=kap.tolist()))
+                  return records
+              global _FRAME
+              _FRAME=PhysicalFrame(physical,float(center))
+              probe=np.unique(np.r_[np.linspace(-3.175,3.175,97),0.]);pq=np.linspace(0,Q,71)
+              dirs=_FRAME.jets(probe,pq,False)[0];F=physical(center,probe,pq)
+              norm=np.cross(F[:,:,1],F[:,:,2]);norm/=np.linalg.norm(norm,axis=-1,keepdims=True)
+              normal_gap=float(np.linalg.norm(norm-dirs[:,:,0],axis=-1).max())
+              print('TRUE_NORMAL_APPROXIMATION_ON_HELD_POINTS',normal_gap,flush=True)
+              assert np.isfinite(normal_gap)
+              previous=audit(521,223,.513,tt,sigma=0);print('ACTUAL_WAIST_PEAKS',part,[v['levels'][-1] for v in previous],flush=True)
+              for level in range(2):
+                  peakx=[v['levels'][-1][1] for v in previous]
+                  if level==0:hi=3.125;nr=192;mm=36
+                  elif level==1:hi=min(3.175,max(.22,max(peakx)+max(.13,.27*max(peakx))));nr=145;mm=48
+                  else:hi=min(3.175,max(.095,max(peakx)+max(.06,.21*max(peakx))));nr=108;mm=54
+                  spec=(-hi,hi,nr,mm);xx0=compactgrid(spec,2,.417)
+                  # Include each row and its exact reflection so symmetry reduction preserves the fitted equations.
+                  positive=np.unique(np.r_[xx0[xx0>=0],0.,np.asarray(peakx)]);xx=np.r_[-positive[positive>0][::-1],positive]
+                  qq=np.unique(np.r_[0.,(np.arange(2*mm+37)+.367)*Q/(2*mm+37),Q,[v['levels'][-1][2] for v in previous]])
+                  P,Pr,_=basis(xx,spec);candidates=[];stories=[]
+                  for t in tt:
+                      J=np.empty((len(xx),len(qq),3,3*mm+2),dtype='f4');Jr=np.empty_like(J);R=np.empty(J.shape[:3])
+                      for ix in range(0,len(xx),23):
+                          u=xx[ix:ix+23];ref=physical(0,u,qq);y=temporal(u,qq,t)
+                          a,b,e=matrices(y,ref,u,qq,mm);J[ix:ix+len(u)]=a;Jr[ix:ix+len(u)]=b;R[ix:ix+len(u)]=e
+                      C,story=M.fit(J,Jr,R,P,Pr);del J,Jr,R
+                      candidates.append(project(C,mm));stories.append(story)
+                  xs=np.unique(np.r_[M.S.xk,np.linspace(0.,M.S.X,497),np.linspace(0.,.16,179),compactgrid(spec,3,.719)])
+                  xs=xs[(xs>=0)&(xs<=M.S.X)]
+                  qs=np.unique(np.r_[0.,(np.arange(253)+.457)*Q/253,Q,[v['levels'][-1][2] for v in previous]])
+                  samples=[0.,.001,.005,.02,.06,.13,.25,.4,.55,.72,.88,1.,1.16];cost=np.zeros((3,len(samples)))
+                  for ix in range(0,len(xs),21):
+                      u=xs[ix:ix+21];ref=physical(0,u,qs)
+                      for ti,t in enumerate(tt):
+                          y=temporal(u,qs,t);d=local(u,qs,candidates[ti],spec)
+                          for h,s0 in enumerate(samples):cost[ti,h]=max(cost[ti,h],float(M.gram(y+s0*d,ref)[0].max())*1e9)
+                  steps=[samples[j] for j in cost.argmin(axis=1)];new=np.zeros((5,)+candidates[0].shape)
+                  for m0 in range(3):new[1+m0]=steps[m0]*candidates[m0]
+                  # All even horizontal and odd vertical jets match at x=0; the cubic extension vanishes through order two at the outer edge.
+                  for C in new:assert np.max(abs(C-project(C,mm)))<1e-22
+                  specs.append(spec);controls.append(new);previous=audit(493,197,.613,tt,sigma=0)
+                  item=dict(level=level,spec=spec,steps=steps,ls=cost.tolist(),story=stories,peaks=[r['levels'][-1] for r in previous]);history.append(item)
+                  print('FITTED_REFLECTED_WAIST_TIME',part,level,steps,item['peaks'],flush=True)
+              checks=np.unique(np.r_[tt,seedtime[[0,4]],[tt[0]+v*(tt[1]-tt[0]) for v in (.271,.819)],[tt[1]+v*(tt[2]-tt[1]) for v in (.293,.637)],(seedtime[0]+tt[0])/2,(tt[-1]+seedtime[4])/2])
+              rows=audit(863,319,.723,checks)+audit(1097,427,.169,checks)
+              f=Path('frame-393-%d.npz'%part);np.savez_compressed(f,index=idx,clock=seedtime,spec=np.asarray(specs),frame_knots=_FRAME.knots,frame_coef=_FRAME.coef,**{'C%d'%j:v for j,v in enumerate(controls)})
+              out=dict(part=part,index=idx,range=seedtime.tolist(),rows=rows,history=history,canonical=sha(zf),seed=sha(sf),normal_probe_gap=normal_gap,field=sha(f),material_rule='normal and longitudinal angular coefficients even across waist, meridional coefficients odd; compact quintuple of clock controls and genuine C2 spline-Fourier vector fields')
+              f=Path('frame-393-%d.json'%part);f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+              print('PHYSICAL_FRAME_FULL_SHOULDER_CLOCKS',part,[max(r['levels'][j][0] for r in rows if tt[0]<=r['t']<=tt[-1]) for j in range(len(controls)+1)],[(r['t'],r['levels'][-1][:3]) for r in rows],sha(f),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          CONSTRUCT
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python -u compact393.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-393-closed-physical-frame-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/data/frame-393-*
+            ${{ runner.temp }}/data/compact393.py
