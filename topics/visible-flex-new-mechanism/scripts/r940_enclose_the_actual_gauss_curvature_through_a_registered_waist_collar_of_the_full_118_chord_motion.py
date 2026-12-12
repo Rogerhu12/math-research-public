@@ -226,7 +226,22 @@ def cylinder_certificate(cfg0,root,out,cfg,V,K,n,scale,old):
                         cover(t,m,b,depth+1)
                     else:
                         stats['failures']+=1
-                        if len(failed)<20:failed.append([j,t,k,str(a),str(b),failure])
+                        if len(failed)<20:
+                            am=(a+b)/2;vr=intervals[k][0].mid()
+                            fact=radial_factors(vr,span,small,large,intervals[k][1])
+                            a0=world_box(angular_box(rows[t],am,cfg['h']),fact)
+                            b0=world_box(angular_box(rows[t+1],am,cfg['h']),fact)
+                            sample=[[(v+w)/2 for v,w in zip(Aa,Bb)] for Aa,Bb in zip(a0,b0)]
+                            point_verdict=checked_patch(sample,required,eps)
+                            x,v,Aa,pp,qq,dd,dv,da=sample
+                            nn=src.cross(Aa,v);area2=src.dot(nn,nn)
+                            G=[src.dot(v,v),src.dot(v,Aa),src.dot(Aa,Aa)]
+                            B=[-src.dot(nn,f)/area2.sqrt() for f in (pp,qq,dd)]
+                            tr=(G[0]*B[2]+G[2]*B[0]-2*G[1]*B[1])/area2
+                            det=(B[0]*B[2]-B[1]**2)/area2
+                            discr=tr**2-4*det
+                            peak=((abs(tr)+discr.sqrt())/2*required if discr>0 else A(0))
+                            failed.append([j,t,k,str(a),str(b),failure,point_verdict,str(peak)])
                     return
             z=min(world_box(left,height_factor)[0][2].lower(),world_box(right,height_factor)[0][2].lower())/f
             minimum_height=z if minimum_height is None else min(z,minimum_height)
