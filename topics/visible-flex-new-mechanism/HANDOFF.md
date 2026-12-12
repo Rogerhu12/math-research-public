@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：2923d7c4965e4799727b328d3e34cfff10a31550。
+最近已读公开根与本题 README 的提交：0f53986457a02a9393b5baec9c1df7f399ee60b2。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 [118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。
 
-[全时十六隙764 ppm](results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md) 整段三次共实际中面，1256107747叶无余。D₀<2.986404、管≥.298648、末邻域双宏。与914 ppm不同g；待真网、同靶1 ppm及精化。
+[764整时五网和同一时刻](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) 十六段共中面，管≥.298648、D₀<2.986404，0<18(1−t)≤.012316同刻双宏，右端去标>.0000520705D₀，五网各4464229字节。待同靶1 ppm及精化。
 
 [新混合固定时隙](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#holding-the-reoptimized-tensor-fixed-across-actual-temporal-interpolants) 独网Hermite半程9→24隙2234→521 ppm，71直隙561 ppm；初端误差不因加时消失。续原十八次全域与固定靶空间改形。
 

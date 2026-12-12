@@ -401,3 +401,5 @@
 - R940 已证明 [两余环无时紧性检验](results/R940-a-positive-error-plateau-needs-area-concentration-or-unbounded-metric-gradients-with-no-time-compactness-assumption.md) 保精确腰带双极盘和固定g。有限空间方向与连续时权若正误停滞，必失几何余、诱导g梯度无界或单姿近峰面积不消。余控三者与精化。
 
 - R940 已证明 [正面积空内点仍真降](results/R940-an-open-region-of-exact-spectral-saturation-is-necessary-to-prevent-fixed-metric-descent.md) 固定g，C²整时驻留强迫单姿开片两征值恒1±E或一征值恒峰且其简单特征线映成直母线。保两环几何余及单姿C²紧性时正平台同需此二择。待排开片或控退化。
+
+- R940 已证明 [764整时五网和同一时刻](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) 十六段共中面，管≥.298648、D₀<2.986404，0<18(1−t)≤.012316同刻双宏，右端去标>.0000520705D₀，五网各4464229字节。待同靶1 ppm及精化。
