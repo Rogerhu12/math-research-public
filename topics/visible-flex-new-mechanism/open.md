@@ -10,6 +10,8 @@
 
 ## A root　同一真实闭球上的两向度量
 
+[三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。
+
 [联动钟原样细分](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#exact-insertion-into-the-coupled-piecewise-affine-time-correction) 九段到十八段，397时谱.003419→.004428、内焦.99636，初径球笼仍过。
 
 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。

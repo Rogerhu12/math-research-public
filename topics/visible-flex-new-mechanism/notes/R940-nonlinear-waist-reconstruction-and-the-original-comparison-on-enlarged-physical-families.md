@@ -413,3 +413,24 @@ The solve has 34006 variables. The maximum over the per-block best relative dire
 |test 1|397|0.0044277893|0.99635083|0.16652642|0.073561331|1.4940171|0.89724552|
 
 The last independent tensor maximum sample has $(v,\phi,t)=(0.030576000, 0.0000000, 0.0000000)$ and the focal maximum sample has $(v,\phi,t)=(0.0020276364, 1.1936236, 0.38383838)$. The six common Gauss data at the waist and the common log polar curvature in that order are -0.36700718, 0.33405575, -0.14976204, 0.20808969, -0.065664712, 0.068583838, -2.4146431. On this common independent grid the final improvement in sampled focal ratios costs a higher tensor error at the initial disk. The sampled initial radius is still above the cage $5R=1.49330$. The last interior witness at $v=.00057309$ adds less than $1.3\cdot10^{-8}$ over the waist. Nothing here implies a tube or fixed-input convergence.
+
+## Correcting the interior polar contact of the thirty seven position cubic
+
+**Numerical evidence.** [script](https://github.com/Rogerhu12/math-research-public/blob/4be2c9b814e9095d31f12202dee79c36d2f15506/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4be2c9b814e9095d31f12202dee79c36d2f15506/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48908396098. Return to the enlarged half-clock of 19 independent positions and their reflected mates, keeping the central position and its full tensor. Use a not-a-knot cubic on each half in physical Cartesian space. Up to distance $1/8192$ from a terminal time use the actual first chord, blending back to the cubic linearly by $2/8192$. Add the polar neighborhood missed by the earlier check near $t=4/9$ to the training set. The initial sampled training tensor and focal maxima are .002605545 and 1.047618. The reported middle transfer discrepancy and the final stored central row drift are both zero.
+
+Input annulus/half-1.npz SHA-256 d3eb5860dd365c37dc1109d9188331468558312692a7e84051080e01b142ab30 from archive 16586083922 SHA-256 f38cb6d92d10c54a04cec325542ab980c29f69d29235fea40a78e55551eb2c10. archive 16591026880 SHA-256 804f158a037691f0eb2f05ee88a73b106cabcb85884899b6c7d21bbbc61b182e. half-0.npz SHA-256 1285e733f33755c10c741cdf4b02f41cb68c1f57b97fb674d337570c56344279. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|340|0.00382851366|0.961554817|0.154154915|1.49302917|
+|2|426|0.00251786884|0.967453237|0.154172483|1.49274774|
+|3|355|0.00220870996|0.972455168|0.154181513|1.49261053|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|217|0.00223999685|1.00000000, 0.314492000, 1.54461990|1.00751276|1.49262078|0.898172263|0.889116897|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.189366400, 0.0581616331, 0.115740741)$. The minimum divided vertical speed is 0.0937985465, the minimum divided area is 0.426093933 and the minimum sampled cylinder margin is 0.147374455. 
+The maximum over the local best relative directional differences is 3.78831e-9. The last finite free-comparison window is 0.00201994491 to 0.00201996491, with active pair sampled at 0.000000 and 1.000000. Both the tensor and focal peak samples fall on the independent check compared with the previous .00260517 and 1.04614. The focal peak moves off the polar region to an intermediate radius, with ratio above one. This remains a failed curvature check even at the improved tensor peak.
