@@ -408,3 +408,5 @@
 - [Hu 沟整圈的轴向滑动门](results/R940-the-full-turn-of-a-closed-section-rules-out-small-axial-motion-in-a-thick-Hu-elbow-even-with-arbitrary-terminal-section-shapes.md)与[真实正宽同度量领](results/R940-a-complete-Hu-groove-section-bends-through-all-angles-with-exact-longitudinal-length-and-a-common-positive-width-metric-collar.md)。旧轴材标迫共同误>.0002014；新出生率在整中央截面全相守三Gram，正宽全管。四阶修正在截面 .004 的独谱为 .66432 ppm，真弧材图在 .4 仍有谱 .907772、焦8.52943。
 
 - R940 已证明 [78整弦1970 ppm](results/R940-a-whole-thick-motion-on-78-intervals-and-the-fixed-nineteen-position-average.md) 27685695叶全过，初径<2.9876、管≥.29879，末1/2000腰标>.89636。另条118弦谱更低，保留本支的较大末差。
+
+- R940 已证明 [真极帽边值解](results/R940-actual-isometric-polar-disks-with-a-prescribed-boundary-curve-of-the-Gauss-image.md) 小任意镜对称等面积法边界给整张正帽，含极点。逆经度势P在正支有全幅比较，P_v唯一。余接腰的材料边界响应。
