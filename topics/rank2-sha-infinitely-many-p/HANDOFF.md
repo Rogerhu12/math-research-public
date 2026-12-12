@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：27aa10a347d5dcef5a7d0adc1b334301bc2e67f7
+最近读过的提交：7067c1cdcc9223c4a7e46a01ba734547ec2b1268
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2195：Visibility of the original CM curve in variable abelian varieties and its sharp prime-degree threshold
-
-大分裂 $p$，任意有理椭圆积的全部原 $p$ 主可见核为零。几何 $E_{225}^g$ 且 $g\le p-1$ 时核被 $p$ 杀，所有此类可见 $p$ 挠总共至多一线。反槽驯扭号负，真秩一。余秩正时除至多一线外每个非零阶 $p$ 类的最小几何幂可见维数精确为 $p$。[完整证明](results/R2195-visibility-of-the-original-cm-curve-in-variable-abelian-varieties-and-its-sharp-prime-degree-threshold.md)。
-
 ### R2197：Orbit polytopes and the exponential dimension cost of visibility in geometric powers
 
 有限 $p$ 群作用下，轨道凸包的 Ehrhart 多项式给不变投影最佳分母界。几何 $E_{225}^g$ 中消去阶 $p^m$ 类必须有 $p^m\ll g^2\log\log p$，任意极化和扭均可。分裂且中心 CM 在 Tate 格上整时，每个通常类最小可见维数精确为 $p^m$，由闭点的 Weil 限制达到。[完整证明](results/R2197-orbit-polytopes-and-the-exponential-dimension-cost-of-visibility-in-geometric-powers.md)。
+
+### R2198：Saturating genuine Euler point lattices and reading a tame crossing at one fixed Frobenius for every study prime
+
+一个分裂 Kummer 检验素证明真点模 $p$、$z^k$ 的全球可除与整格饱和。固定旧素 11 的算术 Frobenius 跨所有 $p,m$ 及轴读取形式分支与真全局商的挠差。交叉值的单槽阶 $p^a$ 对应分支域 $D(E[\pi^a])$，11 的残余度为 $\operatorname{ord}_{p^a}(-11)$。[完整证明](results/R2198-saturating-genuine-euler-point-lattices-and-reading-a-tame-crossing-at-one-fixed-frobenius.md)。
