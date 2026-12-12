@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-strict-second-and-eighth-powers-for-the-entire-eisenstein-product**](results/R2119-strict-second-and-eighth-powers-for-the-entire-eisenstein-product.md) 已证明。对全部商域为 Q(√−3) 的实际正规化深度积 P，无共同 CM 比较假设。非立方 J 满足 AB≫P^{2+c}，立方 J 满足 B≫D_F≫P^{8+c}，绝对有效。A 是去六非三倍赋值根，B 是 J−1728 去六正奇赋值根，F 是三线旋转域。用短段十二次迹和长段四循环同时比较。
+
+已把非立方严格二次及立方严格八次幂推进至整个爱森斯坦商域积。A、B 仍可变化，非爱森斯坦商域仍需额外机制。
+
 [**R2119-common-principal-support-on-a-class-number-one-component-and-two-fixed-partners**](results/R2119-common-principal-support-on-a-class-number-one-component-and-two-fixed-partners.md) 已证明。同一类数一 CM 分量上，每个奇素幂主系惯性标号至少有 ≫√p/log p 个共同单零系统。p≡3 mod4 所有来源可统一配固定高斯点，p≡5 mod8 全部配 8000 点，各得至少 p^{1/2−o(1)} 个共同系统。
 
 两组剩余类已有与 p 无关的单个 CM 伙伴。p≡1 mod8 可取随 p 变化的奇类数域，但仍需把共同支撑转成对非 CM 点的限制。
