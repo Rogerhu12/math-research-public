@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2693：Every split angular product from periodic directions of norm at most the square root of three halves times the prime
-
-全部分裂 $q$ 的真 $Z_q$ 由固定有理方向 $b/a$、模 $(720m)$ 周期的整数表恢复，$m=N(a)+N(b)\le\sqrt{3q/2}$。半径 $\sqrt q$ 内无碰撞，恰给比例 $\pi^2/(9\zeta_K(2))+o(1)$，余项用最短代表唯一选取。全乘积有仅含范数至多 $\sqrt{3q/2}$ 素理想的全局提升。[完整证明](results/R2693-every-split-angular-product-from-periodic-directions-of-norm-at-most-the-square-root-of-three-halves-times-the-prime.md)。
-
 ### R2694：One integral Poincaré point reads the entire prime-power tame point pairing and its regulator
 
 固定 $389$ 曲线静默 $q$，$m=p^a\mid q-1$ 与局部无挠的大 $p$，Poincaré 整提升 $U$ 的真有限域值 $u_q=[\#E(\mathbf F_q)]U(q)$ 给 $B_{q,m}(P,Q)=\#E(\mathbf F_q)^{-1}\operatorname{ind}_{q,m}(u_q)$。有限平坦纤维积和 $I_1$ 整点可除消去旧修正。两点表对称等分布。张量行列式在密度一导子有渐近 $\log_3 X$ 个增长素数达到整个 $p^{v_p(q-1)}$ 阶。[完整证明](results/R2694-one-integral-poincare-point-reads-the-entire-prime-power-tame-point-pairing-and-its-regulator.md)。
+
+### R2695：The large exterior prime in the full angular lift kills every conjugation-invariant small-cofactor character
+
+外 $\ell>X/\log^8X$ 的真赋值来自两条素生成元 $\rho,\bar\rho$ 的差，令该坐标为 $\rho t$，$Nt\ll\log^8X$，按旧模数展开后所有 $\chi=\chi^c$ 项逐个为零。其余字符的调和绝对预算指数 $\gamma_d=(2d)^{-1}\sum|1+\zeta_d^j|\le2/3$，联合筛 $\ell$ 及 $(\ell m+NB)/c$ 两素数得实际 $K^1$ 抬升平均高度 $\ll X(\log\log X)^{2/3}$，固定回避族保留。[完整证明](results/R2695-the-large-exterior-prime-in-the-full-angular-lift-kills-every-conjugation-invariant-small-cofactor-character.md)。
