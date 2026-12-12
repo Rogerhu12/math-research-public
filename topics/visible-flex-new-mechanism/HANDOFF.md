@@ -56,6 +56,6 @@
 
 ## D cap　Bour 环面的共同度量
 
-[第二环的实物及全时证书](results/R940-a-time-dependent-combination-of-three-physical-fields-restores-the-focal-window-and-lowers-the-held-tensor-peak-on-the-second-torus.md)：59结点拼接物已证381段法管及自身初靶全材全时15/16双谱窗。逐时正仿射物以真实初截面给出 $g_S$，全域 $g_S/4\preceq G_t\preceq7g_S/4$，细网峰.53891361。[两层波脊后再实改形](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)的同靶1351时新物峰.52889730→.52846671，管≥.258859401，双签>.32825490/.59786882D₀；旧端材图任共形>.24673630。独立射影物的局部法足半径界使同靶1090时峰.55066243→.54814585，端双签>.33778833/.61154971D₀、去标≥.3332848057515。另一381段新物管≥.259866897，实初面全域(7/32)g₀≤Gₜ≤(57/32)g₀；后继整物同一初靶的全域误差严降：新≤49/64<.7662597039937≤旧。再真改形保此全域窗及381段管、双签>.30029896/.57025532D₀、去标>.15688785；同网标记H .10127357→.10126490。非线性分支40波降至.05985247。
+[381段初面靶](results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md)已严证三Gram误差由旧物≥.7662597039937降到新物≤49/64。再改物保此全域窗，双签>.30029896/.57025532D₀、去标>.15688785、管≥.259866897。最新保标应力步自证全管，同靶独网峰.75679722→.75658558，标记H、40波及(1,−1)差同降。
 
-[三轴1/16及相关分支](open.md)已证332段全管与双宏，同伦误差>.04590682。行134真实Cholesky(P)物任配准>.01128783、同伦>.05161976814；等面积36向父任配准>.01157721、同伦>.05091470。另件六喷五次环对两端截面冻结g已严封全域g/2≤Gₜ≤3g/2。其后第3个应力半步有自己的435段全管≥.258686377，双签>.30893776/.57705222D₀、去标>.18924530；同靶独网峰.43878743→.37055084。75段两层三次场管>.13642154；其新598时场/64仍有焦1.00047552。
+[435段五次环](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)冻结原两端截面和的度量，原物全域 $g/2\preceq G_t\preceq3g/2$。两件真实后继各自全管≥.258686377：整体应力半步双签>.30893776/.57705222D₀、去标>.18924530，同靶独网峰.43878743→.37055084；局部直角坐标满步峰.38466841。完整同一度量到1ppm仍欠。[其余实物与任注册下界](open.md)。
