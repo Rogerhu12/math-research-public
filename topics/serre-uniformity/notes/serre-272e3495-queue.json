@@ -1,0 +1,23 @@
+[
+ {
+  "slug": "R2119-a-simultaneous-first-moment-with-the-full-binary-artin-representation",
+  "summary": "用整个 S3 标准表示作 Rankin 扭曲。二次子域为虚、二在二挠域不分歧且在符号域惰性，或二处惯性二阶时，对 C≤p^{1/4} 的标准表示导子，偶主系中未检出中心非零的角角色至多 Oε(C^{2+ε}p^ε)。保留二旧修正、真实局部符号和所有公因子。有效版本把 C 指数改为 5/2。",
+  "gap": "这一步是中心值估计，仍须把标准表示的非零投影接到同一原点的有理秩和分母首项。",
+  "more": "以反圆分三次角色的 Selmer 消失和二挠标记层实际整格处理原点，在有利二进型给原三次域的判别式下界。",
+  "msg": "average exact Rankin central values over principal angles with the full binary Artin twist"
+ },
+ {
+  "slug": "R2119-an-original-cubic-discriminant-bound-from-the-binary-standard-representation",
+  "summary": "对原二挠域为 S3、二次子域虚，且二不分歧并在二次域惰性或二处惯性二阶的所有曲线，证明一个非零二挠点所生三次域的判别式 C≥p^{1/6−o(1)}，有效指数 2/15。密度一时为 1/2 和 2/5。用标准表示对应的三次反圆分角色消去同一原点的投影，真极点的整首项和整点的 S 单位界分别完成两支。",
+  "gap": "覆盖包括原二次符号首行不可用的一类虚奇符号。实二次子域、相反二进型和任意大的实际三次域判别式仍待处理。",
+  "more": "以任意尖点的权一展开和对偶大筛改进标准表示角均值，并继续提升固定剩余尖点的支撑指数。",
+  "msg": "bound the original two-torsion cubic discriminant on the inert unramified and quadratic-inertia rows"
+ },
+ {
+  "slug": "R2119-a-dual-large-sieve-for-the-binary-rankin-moment-and-a-near-linear-density-one-bound",
+  "summary": "按原二挠权一形式的真实尖宽分组，倒换尖点后用分数间距和大筛，将标准表示消失角数压至 C p^{o(1)}/L(1,χ)²。上一条两类有理原点的三次域判别式下界提高至 p^{1/3−ε}，密度一时为 p^{1−ε}。整点不需符号条件，只要二挠像为 S3 即有有效近线性下界。",
+  "gap": "角平均依赖三次域判别式的大小，不能直接处理无界变化的域。实二次子域时还缺从标准扭中心非零到有理秩的通道。",
+  "more": "继续处理二进型及非整分母的联动，并研究原射影分点塔在最小反圆分底上的精确未分歧商。",
+  "msg": "apply a dual cusp large sieve to the binary Rankin family and strengthen cubic discriminant bounds"
+ }
+]
