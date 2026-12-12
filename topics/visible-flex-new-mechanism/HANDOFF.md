@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：abe91a5b146f1e10b47b35c0d9f30b165a1985f2。
+最近已读公开根与本题 README 的提交：54c72bab493b417949149bd9469a4b639d6a03c9。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [整时全边界变化](results/R940-continuous-time-boundary-control-by-actual-changes-of-one-metric-on-a-small-interior-patch.md) 真正盘一小片上复根随时为单弧，则任满足三个平面闭合线性式的全时边法导方向均可用单一内部g改动的真实整时解以任意相对精度实现。缺统一步长与实外环。
 
-[整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
+[整时接缝真下降](results/R940-strict-decrease-of-any-small-whole-time-cauchy-mismatch-with-the-exterior-held-fixed.md) 实外环固定，三闭合余为二阶；整边全时小非零法导差都可用单一g内改的精确盘族真降。缺统一步长、真实远端接入。
 
 [118弦914 ppm及三网](results/R940-the-full-cubic-volume-and-three-synchronized-meshes-for-the-118-interval-motion.md) 初径<2.98712、全管≥.298725、末0<1−t≤.0911/180双签，左端两距>.30000027/.00006652 D₀。缺1 ppm与固定精化。
 
