@@ -32,10 +32,12 @@ def speed(e,center,half):
     D=sum((v*v for v in e),Poly([zero]))
     window=center+sym*half;mid=D(center)
     if not mid>0:raise ArithmeticError('vanishing central speed')
-    z=(D-Poly([mid]))/mid
+    mid=source.exact(float(mid))
+    z=(D-Poly([mid]))*(one/mid)
     # Shift the independent variable before evaluating the bound, avoiding cancellation in an absolute power basis.
-    offset=z(Poly([center,half]))
-    rho=sum(abs(c).upper() for c in offset.coeffs()).upper()
+    linear=Poly([center,half]);offset=Poly([])
+    for coefficient in reversed(z.coeffs()):offset=offset*linear+coefficient
+    rho=sum((abs(c).upper() for c in offset.coeffs()),zero).upper()
     if not rho<A('.42'):
         return speed(e,center-half/2,half/2)+speed(e,center+half/2,half/2)
     factor=one;power=Poly([one]);answer=2*one;den=one-rho
@@ -75,7 +77,8 @@ def boundary_vector(w,shared,dx,dy,C,n,side):
 
 
 def spline4(x):
-    return [(1-x)**3/6,(3*x**3-6*x*x+4)/6,(-3*x**3+3*x*x+3*x+1)/6,x**3/6]
+    s=one/6
+    return [s*(1-x)**3,s*(3*x**3-6*x*x+4),s*(-3*x**3+3*x*x+3*x+1),s*x**3]
 
 
 def actual_lengths(cfg,V,shared,K,n,scale,layers,id,panels,degree):
@@ -103,7 +106,7 @@ def actual_lengths(cfg,V,shared,K,n,scale,layers,id,panels,degree):
             for a in range(2):
                 # Control table is in the unscaled frame. Divide the polynomial derivative by the angular half-width.
                 correction=sum((weights[b]*mats[id][cell][6*a,b] for b in range(4)),Poly([zero]))
-                vec[a]+=scale*correction.derivative()/h
+                vec[a]+=(scale/h)*correction.derivative()
         err=scale*cfg['C']*(tail[0]+tail[1])
         length+=h*(speed(vec,zero,one)+2*sym*err)
     return arcs+[length]
