@@ -38,11 +38,9 @@
 
 ## C exact jet extension
 
-[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。近腰及近极实弦3/4末物的初g变化≤2e−15，谱.57097860、焦1.05980968、普通1.04885710、硬1.01223400、整圈亏.00219010。后时两号弦从此实物接。
+[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。真实材料弦 .75 层续带号 .25 层，初g改变 .00024372，谱 .57064220、焦 1.05772961、普通法弦 1.04885710、硬柱 1.01249722。普通峰对六个增益不动，续取该足两端并给每类几何独立余量。
 
-[双坡 Hu 的三标](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)迫远侧直面与初圆各自任取刚姿仍有共谱误>.0428。[新不对称闭截](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)只展开保护面，以唯一连续补角闭合全截，中央全时正宽1 ppm领；外侧39.1015%整纵宽精确，余两宽坡要匹配。
-
-[变螺距开壳的整法管](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)跨两抛物纬，|p|≤.8。[实际双过渡与两足](results/R940-moving-the-two-Hu-rigid-faces-together-resolves-a-cross-face-contact-before-refitting-the-complete-transverse-section.md)已完成，但 p=.55、偏航−.3 两硬面即使任移也被[材料短测地 30 ppm 门](results/R940-a-short-geodesic-in-the-actual-Hu-elbow-rules-out-the-two-terminal-face-poses-even-at-thirty-ppm.md)排除；正接另一真实姿。
+[双坡 Hu 三标](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)排同展两面。[变螺距开壳](results/R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md)跨两抛物纬，全管到 |p|=.8。[30 ppm 内距门](results/R940-a-short-geodesic-in-the-actual-Hu-elbow-rules-out-the-two-terminal-face-poses-even-at-thirty-ppm.md)排 p=.55、偏航−.3、任平移。新零偏航 p=.8 的[真实双坡系数](computations/20261212-hu-zero-yaw-physical-time-ramp-fields.json)在13时、77682540有序对得谱 .33549、焦1.17697、足1.18284；全横弧长归一从这个场接。
 
 ## D cap　Bour 环面的共同度量
 
