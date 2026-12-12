@@ -83,3 +83,5 @@
 - [R2338](results/R2338-all-fixed-initial-metric-directions-near-the-actual-thick-movie.md) 上、中、下各室有半径 .06 的漏向帽。原初面固定，任意邻近可取一个物理中心实现全时所有连续应变的一阶增量，厚度和两位移有余量。
 
 - [R2371](results/R2371-unweighted-height-and-euclidean-radius-of-the-entire-physical-fine-movie.md) 20,736 个实物原根的普通高度小于 1.479151，真实欧氏半径小于 1.805447。亦满足 R2330 的独立几何条件。
+
+- [R2346](results/R2346-the-next-order-double-wave-cell-range-and-the-two-fast-periods.md) 双振幅均非零时，下一阶的全部周期障碍恰为一个标量的两组线平均。两条纯模能精确补掉两个周期，常值张量不再额外受限。
