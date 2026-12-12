@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-corrected-shallow-symbol-on-the-original-nonsplit-normalizer-curve**](results/R2119-a-corrected-shallow-symbol-on-the-original-nonsplit-normalizer-curve.md) 已证明。将零数字行列式的一级正号抛物类显式单射到原非裂正规化子曲线的负号抛物类。给出 Dickson 项的三分之一校正，且好素数 Hecke 特征值恰多乘该素数。
+
+这实现了一个有限域上同调子空间，尚未给出哪些特殊纤维的实际类非零。 将此映射同特殊纤维的同源迹及实算零集比较，分辨形式空间与实际像。
+
 [**R2119-the-exact-parabolic-symbol-of-the-shallow-hilbert-determinants**](results/R2119-the-exact-parabolic-symbol-of-the-shallow-hilbert-determinants.md) 已证明。将原局部配对多项式明确变为权 p−1 的一级限制偶周期多项式，Dickson 误差随变换消去。形式解空间恰是抛物上同调正部分，维数 ⌊p/12⌋。另证同权尖点形式可在超奇异特殊纤维上插值。
 
 维数相同不保证某一特殊纤维的实际向量非零。还需确定其配对、Hecke 作用或统一的消失原因。 从 S₃ 共同域的低层单位与 p 层相位比较着手，在等待有限试验时继续全局排除。
