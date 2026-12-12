@@ -8,12 +8,27 @@ def contract(v,T):
     return np.einsum('ni,...nic->...nc',v,T)
 
 
+class Scale:
+    """Quadratic relative signed area and its two finite, first-order-tight bounds."""
+    def __init__(self,row,B=None):
+        self.row=row
+        self.B=np.zeros((len(row),len(row))) if B is None else (B+B.T)/2
+        ev,Q=np.linalg.eigh(self.B)
+        self.up=(Q*np.maximum(ev,0))@Q.T
+        self.neg=(Q*np.maximum(-ev,0))@Q.T
+    def offsets(self,x):
+        u=self.up@x;v=self.neg@x
+        return x@u,x@v,2*u,2*v
+    def value(self,x):
+        return 1+self.row@x+x@self.B@x
+
+
 class Geometry:
     def __init__(self,X,T,n,dn,U,V,r,area,top=20):
         G=T@T.swapaxes(1,2);w=np.linalg.inv(np.linalg.cholesky(G))
         b=-T@dn.swapaxes(1,2)
         e,q=np.linalg.eigh(w@((b+b.swapaxes(1,2))/2)@w.swapaxes(1,2))
-        self.area=area;self.tests=[]
+        self.scale=area if isinstance(area,Scale) else Scale(area);self.area=self.scale.row;self.tests=[]
         def add(z,u,a,du,gamma):
             zz=np.einsum('ic,ic->i',z,z)
             if np.any(zz<=0):raise ArithmeticError('degenerate original tangent or chord')
@@ -44,17 +59,17 @@ class Geometry:
                 add(d[ix],u,a[ix],np.einsum('ic,kic->ik',n[ix],u),2*r)
 
     def value_rows(self,x):
-        c=1+self.area@x;all_v=[];all_j=[]
+        up,_,duq,_=self.scale.offsets(x);c=1+self.area@x+up;dc=self.area+duq;all_v=[];all_j=[]
         for a,du,eta,g,v in self.tests:
             h=a+du@x
             all_v.append(g*.5*(h*h/eta+eta*c)-1-v@x)
-            all_j.append(g[:,None]*((h/eta)[:,None]*du+.5*eta[:,None]*self.area)-v)
+            all_j.append(g[:,None]*((h/eta)[:,None]*du+.5*eta[:,None]*dc)-v)
         return np.concatenate(all_v),np.vstack(all_j)
 
 
 class Metric:
     def __init__(self,T,V,w,area):
-        self.T=w@T;self.V=w[None]@V;self.area=area
+        self.T=w@T;self.V=w[None]@V;self.scale=area if isinstance(area,Scale) else Scale(area);self.area=self.scale.row
         self.G=self.T@self.T.swapaxes(1,2)
         self.cross=np.einsum('nic,knjc->knij',self.T,self.V)
         self.cross+=self.cross.swapaxes(2,3).copy()
@@ -64,10 +79,10 @@ class Metric:
         Y=self.T+jump;G=Y@Y.swapaxes(1,2)
         upper,v=np.linalg.eigh(G);v=v[:,:,-1]
         low,vv=np.linalg.eigh(self.G+np.einsum('k,knij->nij',x,self.cross));vv=vv[:,:,0]
-        c=1+self.area@x
-        j=2*np.einsum('ic,kic->ik',contract(v,Y),contract(v,self.V))-(1+eps)*self.area
-        jj=(1-eps)*self.area-np.einsum('ni,knij,nj->nk',vv,self.cross,vv)
-        return np.r_[upper[:,-1]-(1+eps)*c,(1-eps)*c-low[:,0]],np.vstack((j,jj))
+        c=1+self.area@x;up,neg,dup,dneg=self.scale.offsets(x)
+        j=2*np.einsum('ic,kic->ik',contract(v,Y),contract(v,self.V))-(1+eps)*(self.area-dneg)
+        jj=(1-eps)*(self.area+dup)-np.einsum('ni,knij,nj->nk',vv,self.cross,vv)
+        return np.r_[upper[:,-1]-(1+eps)*(c-neg),(1-eps)*(c+up)-low[:,0],.5-c+neg],np.vstack((j,jj,-self.area+dneg))
 
     def initial_error(self):
         e=np.linalg.eigvalsh(self.G)

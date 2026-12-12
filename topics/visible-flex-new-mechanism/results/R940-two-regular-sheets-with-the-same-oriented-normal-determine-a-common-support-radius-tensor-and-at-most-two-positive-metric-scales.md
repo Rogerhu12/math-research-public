@@ -64,3 +64,24 @@ $$
 \frac{\gamma}{2}\left(\frac{(a+b)^2}{\eta}+\eta(1+c)\right)\le |z|^2+2z\cdot u.
 $$
 Young's inequality bounds its left-hand target and $|u|^2\ge0$ bounds its right-hand target. At a foot with $a\ne0$ the choice $\eta=|a|$ makes both sides of this sufficient test agree in value and differential with the corresponding exact sides at zero coefficients. When $a=0$ and $z\ne0$, choose a positive $\eta$ within the strict origin slack. These implications apply in the whole spatial domain when quantified over it. The implemented finite exchange checks its selected material tests, then recomputes the complete tensors and contacts on independent time and material grids. It still needs a continuous certificate for the resulting field.
+
+## Independent support tensors on the two material regions
+
+Take two separate spherical fields $h,k$ vanishing near $N(\Gamma)$ and put $Y=X+W_h+\sigma W_k$. At a normal with both material signs present the two tangent-support tensors are $C_h+C_k$ and $C_h-C_k$. Their values at one regular normal can be prescribed independently by prescribing the two spherical Hessians there. This does not prescribe them independently over arbitrary open regions: each is still a spherical Hessian plus its scalar multiple of the identity.
+
+In a fixed finite basis with coefficient vector $x$, write $u_i=\partial_i(Y-X)$, $D(x)=A_Y/A$, on the positive orientation branch. Then
+$$
+ D(x)=1+a^T x+x^T Bx,\qquad
+ x^T Bx=A^{-1}\int N\cdot(u_1\times u_2)\,dq^1dq^2.
+$$
+The pure $h$ and pure $k$ diagonal blocks of $B$ vanish by the torus degree calculation above. Their mixed term is $A^{-1}\int \sigma K\,\operatorname{cof}(C_h):C_k\,dA$ and can be nonzero. In particular one can use both material fields without requiring their pure signed areas to cancel each other. Set $B=B_+-B_-$ by spectral decomposition into two positive semidefinite matrices. Then
+$$
+ D_-(x)=1+a^Tx-x^TB_-x\le D(x)\le 1+a^Tx+x^TB_+x=D_+(x).
+$$
+The two bounds are tight to first order at zero. For the normalized field $s_0Y/\sqrt{D(x)}$, use $D_-$ on the right of the upper Gram constraint, $D_+$ on the right of the lower affine Gram constraint, and $D_+$ in the Young bound for each focal or chord test. Require $D_->0$. For $0\le\epsilon<1$ these are finite convex sufficient constraints at fixed tolerance. The source also compares the single-field restriction, where the quadratic term vanishes identically, and recomputes each selected candidate's metrics, geometric tests and physical-area quadrature. At the endpoints the two-field freedom can be shut off continuously, leaving the terminal signed linear area kernel and its protected witnesses. These are construction variables on the actual torus.
+
+For a direct check of the cross term, use the circular torus of major and minor radii $2.3,.7$, $\sigma=\operatorname{sign}(\cos v)$ and the two supports $h=x(1-n_z^2)^3$, $k=y(1-n_z^2)^3$. The scalar support vanishes to sixth order in transverse distance at the polar cuts. Its spherical-gradient field vanishes to fifth order there, so the signed example gives a $C^2$ material map. Writing $z=\sin v$, $p=(1-z^2)^3$, $L=p-zp'$, $M=L+(1-z^2)p''$, the signed area divided by $4\pi^2$ is the angular average of
+$$
+ [2.3+.7\cos v+(x+\sigma y)L\cos v][.7+(x+\sigma y)M].
+$$
+At $x=.007,\ y=-.024$ its 8192-node value was $1.60528924015$. The pure quadratic coefficient vanished at roundoff and the off-diagonal coefficient was $-.10854123325$. This tests the algebra. The Bour coefficients and geometric prices come from their own saved world.
