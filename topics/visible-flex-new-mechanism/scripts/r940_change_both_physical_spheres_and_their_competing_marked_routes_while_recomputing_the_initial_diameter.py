@@ -247,6 +247,21 @@ def main():
     budget=frozen_wavelengths(root,cfg)
     np.savez_compressed(out/'actual-asymmetric-focal-periods-on-the-previous-changed-sphere.npz',**{'fit_'+str(i):v for i,v in zip(cfg['wavelength_fit_rows'],budget)})
     prior=np.load(next(root.rglob('physical-shortcut-and-chord-correction.npz')))
+    from fractions import Fraction
+    coeffdata=prior['coeff'];sigma=Fraction.from_float(float(prior['width']))
+    # Each Euclidean row norm is bounded above by exact integer square-root arithmetic.
+    from math import isqrt
+    units=1<<48
+    def upper_norm(row):
+        sq=sum(Fraction.from_float(float(x))**2 for x in row)*units**2
+        return Fraction(isqrt(sq.numerator//sq.denominator)+1,units)
+    mass=sum(upper_norm(row) for row in coeffdata)
+    lip=Fraction(607,1000)*mass/sigma
+    second=mass/sigma**2
+    oldreach=Fraction(70997645,100000000)
+    if lip>=1:raise ValueError('the simple global Lipschitz audit requires a sharper vector norm')
+    rawreach=(1-lip)**2/((1+lip)/oldreach+second)
+    print('EXACT GLOBAL SUFFICIENT RADIUS AFTER RAW GAUSSIAN POSITIONS',float(mass),float(lip),float(second),float(rawreach),str(rawreach),flush=True)
     cloud=np.load(next(root.rglob('exhaustive-newly-matched-physical-sphere-chords.npz')))
     third=list(root.rglob('actual-three-independent-physical-labels-after-the-rerouted-chord.npz'))
     fine=cloud['fine']
