@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set**](results/R2119-square-root-many-independent-rational-hecke-traces-at-a-bounded-set.md) 已证明。固定 k 个不同超奇异约化的有理点，同时独立的有理 Hecke 迹素数个数提高到 ≫_k √p/log²p，且包含 k−1 个点差；Hom 四元格最短二平面内用二次型表示数，平面外用三阶 Gram 行列式整除 p。
+
 - [**R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer**](results/R2119-realizing-the-entire-component-hecke-algebra-in-every-deep-division-layer.md) 已证明。实际非 CM 点的每个满辅助 r≥5 的深层循环除法靶点差，自由 Hecke 作用整满射到全分量商作用，含全部剩余素级次数系统以外的系统。每层在一条 rⁿ 线定义域中贡献秩至少 g(X₀(p))，r=13 对所有充分大实际 p 可用。
 
 - [**R2119-the-integral-good-hecke-image-on-the-full-component-quotient**](results/R2119-the-integral-good-hecke-image-on-the-full-component-quotient.md) 已证明。记 g₀=g(X₀(p))。全分量商 C_p 的好 Hecke 像作为加法群恰为 (Z/(p−1))^{g₀−1} 加 Z/gcd(12,p−1)，模 2 维数为 g₀。用满 p 基上展开的横截变换排除只支持 p 倍数的剩余尖点形式，含特征 2、3。
