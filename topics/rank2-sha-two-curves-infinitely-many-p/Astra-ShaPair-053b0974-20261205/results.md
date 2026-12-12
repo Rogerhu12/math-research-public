@@ -431,3 +431,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.812.** [Two positive theta variables with one congruence level and only six short unitary substitutions](results/R57-812.md). 在混合矩阵非对角项加入共同整数 L 后，两行真实同指标 theta 乘积在二次差分格的阶只含 L 的素因子。若 p 在 L 中的指数为 j，则精确保留惰性 j 位和分裂 2j−1 位，给出同一矩阵族、有限截断和非辅助素数的证明。
 
 - **R57.813.** [Integral determinant contractions for two elliptic columns with a single algebraic input and unrestricted mixing](results/R57-813.md). 首列取原正指标，次列取零指标和固定代数因子。在全部阶上，乘以 n! 的分裂部分后除以 n! 的行列式微分对整个普通整格保整。六个有理代换在同一截断上同时检验两行，只有不超过截断加一且原通常主部有限的素数能出现，每个这样的成功素数最终达到任意深度。
+
+- **R57.814.** [Near-factorial height on long intervals at every second center of a whole-plane lift](results/R57-814.md). 对任意满足 R802 的整函数解，三条强制序列各自的指数生成函数在任意非零复中心，即使删去有限项且整体缩放，若导数列落在固定数域，在任意大的若干段 [M,δM log M] 上其高度乘相对次数均超过 cN log N，任取 c<1。高斯有理时适用于公分母。
