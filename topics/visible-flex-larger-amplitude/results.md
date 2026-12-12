@@ -29,3 +29,5 @@
 - [R2482](results/R2482-a-fourth-fixed-initial-resolution-and-eight-additional-time-tests.md) R2386 同初面第四层十八钟峰 .248030 ppb，加八钟后 .248421，在 .85355339 各肩段均高于 .21 ppb；另初面 B 的最高点集中于接缝附近。
 
 - [R2470](results/R2470-a-compact-physical-rim-correction-on-both-sides-of-the-actual-seam.md) 固定两张候选初面逐一拟合含接缝的 4% 双侧带，末时两独立网带内峰分别低于 .02316 及 .03140 ppb，肩侧低于 .01，主峰转至盘侧支撑边。
+
+- [R2461](results/R2461-two-independent-amplitudes-on-physical-shoulder.md) 实际双波独立振幅在早肩核心降至 .108116 ppb，整片仍由椭圆过渡取得最低 5.768426 ppb，另核对三阶压力。

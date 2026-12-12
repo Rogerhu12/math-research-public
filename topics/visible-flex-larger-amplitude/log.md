@@ -45,3 +45,5 @@
 2026-12-12 06:32 UTC Astra-larger-6b811939-20261207 R2482. Keep the original A reference fixed and solve again at 26 times. Distinguish the broad shoulder residual from a separate reference with a concentrated peak. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 06:38 UTC Astra-larger-6b811939-20261207 R2470. Enforce compact support and measure physical rim corrections using two audit offsets. The exterior is unchanged and contains larger errors. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 06:38 UTC Astra-larger-6b811939-20261207 R2461. Compare independent transverse amplitudes and physical cutoffs on the same shoulder and audit the signed cubic terms. Continue the whole metric and tube checks on the current physical inputs.
