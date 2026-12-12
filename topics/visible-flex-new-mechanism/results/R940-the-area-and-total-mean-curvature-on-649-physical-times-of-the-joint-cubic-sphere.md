@@ -218,3 +218,14 @@ with \(A_m\) the area for \(s=0\) and \(b_i=2\int_X Hq_i(N)\,dA+2m_tQ(p,q_i)\), 
              s_t=-\frac{\sqrt{\beta^2+4\delta}-\beta}{2}\,v
 \]
 achieves both scalar equalities and satisfies \(|s_t|\le\eta+\sqrt{\max\delta}\). If \(|b|\ge c>0\) one can take \(v=b/|b|\), giving the sharper \(|s_t|\le \max\delta/c\). For a quarter-turn, time-reflected input, construct on the half interval and reflect, since all three supports commute with that rotation. Every waist position is unaltered throughout. These corrections produce embedded regular images when their size fits the original geometric margin. The common metric and the margin at the original normalized radius have to be priced on the changed movies.
+
+
+To retain the initial body exactly, set \(A_*=A_0,\ M_*=M_0\). Use three orthonormal zero-average modes if desired, adding \(z^8-z^2/3\) before orthogonalization. On the compact time interval it is sufficient that \(|b|>0\) and \(|b|^2+4\delta>0\), including times with \(\delta<0\). The continuous root
+\[
+       s=-\frac{2\delta}{1+\sqrt{1+4\delta/|b|^2}}\,\frac{b}{|b|^2}
+\]
+is zero at the initial time and at a congruent quarter-turned terminal time. This root alone has congruent endpoints. To obtain distinct terminal images while retaining both integrals, use the true sphere of solutions
+\[
+         |s-b/2|=\tfrac12\sqrt{|b|^2+4\delta}.
+\]
+At the terminal time write \(V_i=\int_X q_i(N)\,dA\). The directional derivative of enclosed volume in the support coefficients equals \(V\), since the normal velocity is the actual sphere function. If \(P_{b^\perp}V\ne0\), moving from zero along this sphere in the projected direction has nonzero first variation of volume. A sufficiently small turn supported on the final half of the movie preserves regularity and all **strict** pre-existing geometric margins. It leaves all four waist marks and their world positions exactly as before, while the changed endpoint is distinguished by its volume. If derivatives of a chosen unit direction are inconvenient, rotate \(b/|b|\) toward the unnormalized \(P_{b^\perp}V\) through angle proportional to its norm. The expression \(\sin(x)/x\) makes this choice continuous through its zeros. For an actual finite turn the new volume is evaluated by \(\tfrac13\int (X\cdot N+h)\det(I+C_h S)\,dA\). The inequalities on \(b,\delta\), the volume response, the registered strain and the signed tube each have to be evaluated on the same physical sphere family.
