@@ -30,9 +30,11 @@
 
 ## B global　完整闭球的材料与补面
 
-[十八次球的定宽改形与指定末态](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-specified-terminal-volume-witness-on-the-whole-610-ppm-motion)仅沿y镜插入半宽.00003，保整时全材<610.001 ppm、初径<2.988301、全管≥.2988315。末时材料幅>.3002091D₀、去标绝对差>.0000033028。实初两竖截面积差>2.256920966711，另件JT54的真截差>2.254933682209。另一118段三弧球的指定宽.0002给同末时去标差>.000021787，整时<1622.160 ppm。五量正根、真实初积分与初偏移的最优管预算同文。
+[定宽末态和三弧校准](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)：十八次实球沿y镜插.00003，全时全材<610.001 ppm、初径<2.988301、全管≥.2988315，末时材料幅>.3002091D₀、去标>1.1052 ppm D₀。另件三弧118段母全时管≥.298750，沿y插.000349后同末时去标>12.7258 ppm D₀，静靶<1622.160 ppm。四腰标在单段三次上强制误差>2.44 ppm。
 
-[四个腰标的时间阶要求](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)在同一T18标位和初始弧长下，单段三次误差须>2.44 ppm，二进制64舍入至少六次。固定有限段数及固定次数不能保宏并任意精化。[全局清单](GAPS.md)与两卷历史分列3.65 ppm五姿、整时球和独立实物。
+[两实物的全表](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：649时两网面积价T18约16.06 ppm、JT54约9.10 ppm；JT54初面积有向23.548822658±8.98e−10。整体平行与相似校正两矩后，JT54同靶样点误差升到7834 ppm。T18可把全时间面积与总平均曲率分别逼近到3.49e−12与2.98e−10，尚需计算有限系数。
+
+[平片扰动](results/R940-one-sided-variations-on-a-planar-disk-keep-the-full-original-reach-and-diameter-of-a-closed-sphere.md)严格保单体原管和直径。[紧参考集的材料光顺与细链](results/R940-a-material-smoothing-of-movies-near-a-compact-family-of-thick-embedded-spheres-loses-vanishing-reach.md)可得整管损失趋零的完整真电影。跨时精确运动、固定输入精化与最新独立物见[全局清单](GAPS.md)。
 
 ## C exact jet extension
 
