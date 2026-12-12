@@ -34,7 +34,7 @@
 
 [全物两矩](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md)：JT54两完整面积严分，任何配准或静靶误差>9.09648606 ppm。T18面积价约16.06 ppm；单镜半宽10⁻⁶、逐时正相似后面积精确恒定，同末体积差>4.49×10⁻⁶，整时法管待核。双镜交换可联解两矩。
 
-[临界球的焦曲率与普通接触](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md)：有中央内球且r<H<5r时，几乎处处饱和须有正立体角的暴露焦足。解析空间胞可按二次、三次齐次结式定位。整球光顺、平片保管、各支实物和精化缺口见[全局清单](GAPS.md)。
+[绝对焦饱和](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)的C²闭球若K可微必为圆球；[三镜C¹,¹反例](results/R940-a-three-mirror-sphere-with-dense-changes-of-meridian-curvature-has-a-complete-normal-tube-and-no-smooth-patch.md)可有整管和a.e.饱和且无任何C²开片。正则性与饱和须在同一峰上获得。精确逐材面积、三足定价、三镜图及实算见[全局清单](GAPS.md)。
 
 ## C exact jet extension
 
