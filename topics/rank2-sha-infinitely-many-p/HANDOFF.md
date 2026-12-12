@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：983eb51867597cc4846f4b4c292d2cab78a92cbf
+最近读过的提交：2e5e35773d805f964b50feea7ef33c8204dc5db2
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2587：A centered residue of one original Hermite square recovers the exact quadratic central value
-
-各大 $q\equiv1\bmod12$，真实二次扭中央数 $|b_q|$ 恰为 $k(\mathrm{Frob}_q\lambda/\lambda)u_{(q-1)/2}(C)^2$ 模 $q$ 的居中剩余绝对值。Hasse 与单位根抵消，破凸给 $|b_q|<q/2$。任意深度 $h$ 用至多 $(2h-1)(q-1)/2$ 权的实际导数消普通周期，深度二无需破凸。[完整证明](results/R2587-a-centered-residue-of-one-original-hermite-square-recovers-the-exact-quadratic-central-value.md)。
-
 ### R2588：Two fixed tests attain the exact common local divisibility loss for two rational points
 
 两枚特征零选定的椭圆函数伸缩，在所有大惰性 $p$ 使同处双点混合行列式损失至多 $a_p=\min(w_p(P),w_p(Q))-1$，原处总和最小赋值恰等于此，同一函数对每个 $e>a_p$ 有效。普通正密度单槽同样成立。横向界分别 $O(p^2/\log p)$、$O(p/\log p)$。[完整证明](results/R2588-two-fixed-tests-attain-the-exact-common-local-divisibility-loss-for-two-rational-points.md)。
+
+### R2589：At most the original Selmer dimension many exceptional twists in a full prime power ray family
+
+固定任意正则 $r^m$ 阶射线 $\rho$，同阶最优角 $\chi$。遍历全部 $r^m$ 个不同域 $\rho\chi^a$，范数核通常 Selmer 对偶长于 $sr^{m-1}$ 的 Smith 因子（含自由）总数至多原剩余维数 $s$，每条残余方向由初始矩阵束根重数分别限制。$s\le r-2$ 时至多 $s$ 个域除外，末步整主部精确增长，允许行列式总长超过分歧指数。[完整证明](results/R2589-at-most-the-original-selmer-dimension-many-exceptional-twists-in-a-full-prime-power-ray-family.md)。
