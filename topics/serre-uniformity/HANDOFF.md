@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：d01ff99d32eb1260b1adf4ae4f9516009004fb76。
+最近读过 README 的提交：82a74ea4406222a1cc4d05103353f15622dbf6f2。
 
 ## 近期已证明
+
+- [**R2119-many-nonzero-periods-in-every-regular-principal-series-at-the-ramified-prime**](results/R2119-many-nonzero-periods-in-every-regular-principal-series-at-the-ramified-prime.md) 已证明。K 在 2、p 惰性，三次环类字符原始导子 pc，(c,2p)=1。M=Dc²。在每个正则主系列 α、每个二处符号中，中心值非零的准确层 2p² 复系统数在 (p/M)^{1/4}/√log(2M) 趋于无穷时至少为其绝对常数倍。二处分歧四元数全 p 标记上，四次多项式模的 Weil 界给任意两条不同取向环面投影的相关界。
 
 - [**R2119-rank-zero-with-common-ramification-in-the-actual-cubic-principal-series**](results/R2119-rank-zero-with-common-ramification-in-the-actual-cubic-principal-series.md) 已证明。对 2p² 层 p 处正则主系列和在 p 分歧的实际三次环类特征，逐项核对已发表的秩零定理。一次中心值非零即消去整个简单商上两个三次特征的有理点分量。允许二处 Steinberg，且共同分歧 p 无需互素推论。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once**](results/R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once.md) 已证明。在严格小惯性分支，M 为实际三次 Artin 导子，R=floor(sqrt((p−1)/M))≥1，则 log den(j)^{1/p}≤(p−1) log((p−2)(2p+2)/(9(p−1)))/(2R(R+1))≤M log p。全部真极点同时计入。类数一原非整点因此必须有 M≥(1/d−o(1)) log p/log log p，真实 CM 比较时可取 d=1。
 
-- [**R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period**](results/R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period.md) 已证明。小惯性三次商的实际 Artin 导子 M<p 时，所有对应秩零系统张成的空间中，前 R=floor(sqrt((p−1)/M)) 个 Fourier 系数可同时任意指定为整数，所得形式及 Fricke 变换在 p 外整。使用每个导子 fn 的主类作为第 n 个坐标，允许 n 含 2、3、导子素数及重复素因子。
-
 ## 当前缺口和工作文件
 
-必须对同一三次特征在每个指定主系列中取得足够多个非零中心值，并将普通模曲线上的有理点比较转回原尖。
+这是特征零的谱数，尚须在有理原点处提取整性及高度。不可以把定四元数模里的向量独立直接当成尖点系数模任意素数独立。
 
-在二处分歧的定四元数代数上计算带 p 标记的环类和及各主系列中的投影秩。
+对每个 α 使用二线及有序 p 线对在 X₀(2p²) 上的轨道除子，以全体 α 反演同一尖的首项。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
