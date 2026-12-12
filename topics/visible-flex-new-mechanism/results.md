@@ -434,3 +434,5 @@
 - [Hu 弯肘两组任意刚姿的三材路下界](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md#对面直段与平台不能各自只改刚姿)迫共同谱误 >.0428。改由[独立远侧纵曲率和单参数整周闭合](results/R940-an-asymmetric-closed-Hu-section-keeps-its-opposite-longitudinal-face-curved-while-the-protected-face-opens.md)保留保护芯展开、同一初度量及整宽外部真圆面；两条过渡宽 .80425。
 
 - [固定中姿的三整弧与三镜网](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)同时解两经线和四分之一腰线的三个正世界尺度；反射交点的相容二喷产生固定六标的全局正材图，在整镜网上精确匹配三个度量分量。五姿9.6 ppm原物的640扇独算，单靠移材顶点未改善盘内峰；各八分球内仍须修正。
+
+- [连续正帽的波包与旋转椭圆轴](results/R940-continuous-positive-cap-symbols-have-no-separating-measure-while-an-exact-moving-elliptic-kernel-cannot-be-compactly-supported.md)在一条无自交形状弧上给一致稠密的正二次符号，以及由拟合多项式直接求出的正波重、总量与全钟误差。共同椭圆荷的真紧支精确核在连续参数下消失；变系数紧支近核的一阶漏量可压到指定阶。实际全帽的非线性与空间局部化仍欠。
