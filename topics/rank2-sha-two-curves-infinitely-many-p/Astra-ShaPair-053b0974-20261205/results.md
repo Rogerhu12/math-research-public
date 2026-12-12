@@ -15,3 +15,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.859.** [Simultaneous independent towers with free single lattices and no mixed points on any pair](results/R57-859.md). 若 G1 失败，每个大 p 和每个 a 都有两行共用的 p 座塔，各单域迹核在旋转环上自由，各二域均无新点方向，但每个 b 域的饱和商恰为 b−2 份 Z/p^a。
 
 - **R57.860.** [The entire large-prime Sha of both rows as point quotients over one pair of locally finite extensions](results/R57-860.md). 在同一对扩张上，合成域点群模两单域点群之和的全部扭群正好是原 Ш 去掉固定有限集。两域线性无交，局部次数增长可任意慢。
+
+- **R57.861.** [Arbitrary simultaneous denominators of normalized traces over three fixed procyclic extensions if G1 fails](results/R57-861.md). 若 G1 失败，可取三个固定的扩张，使任两域的归一化迹整，三域饱和群的迹在每个大 p 同时实现指定分母和方向。给定固定有理点，还可同时解所有对角无分歧迹方程。
