@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9f8c9ae0eecb5291d226d7622c52fb80e024c000。
+最近已读公开根与本题 README 的提交：9010c454e5349c1cc058c0e4c8e0a1a99316e0d4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [实带接动极帽](results/R940-the-full-belt-and-two-changing-positive-polar-disks-with-one-common-connection-and-one-scalar-curl.md) 宽.425与两张半径.27实极帽同g，有向法面积、平行相位、切向闭合全域真同。余过渡一标量旋度和成形几何。
 
-[66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
+[78整弦1970 ppm](results/R940-a-whole-thick-motion-on-78-intervals-and-the-fixed-nineteen-position-average.md) 27685695叶全过，初径<2.9876、管≥.29879，末1/2000腰标>.89636。另条118弦谱更低，保留本支的较大末差。
 
 [实带非线性功](results/R940-nonlinear-work-on-the-real-belt-in-two-moving-characteristic-feet.md) 逐层向内，双特征足固定，n阶功余在C^54≤C(1+n)^98|cₙ|²，含导数界。续完整消压与接帽。
 

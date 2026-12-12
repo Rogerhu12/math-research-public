@@ -1,0 +1,40 @@
+# A full sphere on 78 affine time intervals at 1970 ppm
+
+**Proved.** With $B_0=1.4938$ and $R=0.29879$, the following continuous closed-sphere motion has
+$$
+ D_0<2B_0<10R,\qquad \operatorname{reach}(F_t)\ge R,\qquad
+ (1-\epsilon)g<F_t^*e<(1+\epsilon)g,\qquad \epsilon=0.00197 .
+$$
+The material and unmarked thresholds hold simultaneously for some late time, with either alignment sign allowed. These are whole-domain statements. The common-metric tolerance is still above one ppm, and this object by itself supplies no refinement sequence to zero.
+
+## Frozen controls, actual motion and metric
+
+Use [the nineteen-control generator](https://github.com/Rogerhu12/math-research-public/blob/8476e7f24e96aa84e99c369c94c4b52d523ab498/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/8476e7f24e96aa84e99c369c94c4b52d523ab498/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48920809610. The control file annulus/half-1.npz has SHA-256 4f31c7ca366914fb6c0b71edda684302ec00936b03aee2e17c423fd1d5452e20, archive 16596120587 SHA-256 138e35a1b0a1548a5aac4790e68ff0c4844bc5384325d1a6a51aa47351f7b0c1. The exact controls are binary64 dyadics. Use the [material formula](./R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md#one-surface-and-a-fixed-comparison-form) and the knots and nominal decimal constants in the checker linked below. Take the first ten rows through the symmetric middle. For the latter enforce the logarithmic pole eigenvalue $\log K/2$ exactly using the stored determinant $K$. The vanishing symmetry slots and equalities in the body are checked. For the remaining nine use the material shift and spatial quarter-turn, replacing the logarithmic eigenvalue $u$ by $\log K-u$. In particular the set of nineteen **positions** $X_j$ is reflection-symmetric in time after the quarter action.
+
+Let $L_j$ be the cardinal polynomials at $\cos(j\pi/18)$ for $0\le j\le18$. Use the positions
+$$
+         Z_i=\sum_j L_j(1-2t_i)X_j .
+$$
+The parameters $t_i$ for the first half are $(0,18,73,165,240,315,380,424,461,509,565,624,681,738,792,846,899,946,995,1043,1087,1135,1183,1233,1284,1335,1384,1434,1486,1538,1589,1641,1693,1746,1800,1856,1918,1992,2074,2160)$ divided by 4320. Reflect the schedule across one half. Join consecutive $Z_i$ affinely in physical space. This interpolation applies to the entire map after computing the nonlinear waist, body and pole. The exact sums of the interpolation weights are one. All maps therefore have the common regular first polar derivatives and compatible Cartesian second jets since those compatibility conditions are linear in the map. Equator reflection gives the other disk. This is continuous in time in spatial $C^2$. The metric used for every time is $g=.7G_9+.3\sum_j d_j G_j/18$ where $G_j=X_j^*e$, $d_0=d_{18}=1/2$ and the other weights are one. These weights attach to the original nineteen positions, independently of the schedule.
+
+## Whole-cell proof
+
+Use [the interval solver](https://github.com/Rogerhu12/math-research-public/blob/c33e41b5bc2987a790727fbe2858753d5295aeb7/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c33e41b5bc2987a790727fbe2858753d5295aeb7/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48927292842. The output archive 16607557817 SHA-256 abc6cbb4c30b21dfce104819cce1d6d80dbe0ba11ec62fe9167f09e03a95ba99 contains line.json SHA-256 f4ceaf8b2a28d0a6037e3d85dc36694e25287122c77b33ff9cbbda57ba3cd803. The dependency is checked against its digest by the script. The angle primitive uses order 13, an odd order covered by the [half-turn rule](./R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md). The values $C=1.0477$, $L=2.285732426255858$ give the normalization of radial and angular derivatives, with removable factors at the pole divided out as in the linked material formula. Use 384 equal panels per quadrant and the full quintic radial spans. Evaluate the angular Taylor and radial Bernstein arrays of all $X_j$ before taking the linear combinations. Form the reference Gram array $W$ in exactly the same divided frame.
+
+For the two endpoint Gram arrays $G_i,G_{i+1}$ of a chord, use the Gram $D$ of the derivative difference in this frame. At fractional time $s$ the relative difference before conjugation is
+$$
+  (1-s)(G_i-W)+s(G_{i+1}-W)-s(1-s)D .
+$$
+The checker forms these differences before taking interval hulls. It verifies positivity of both endpoint matrices $\epsilon W\pm(G_i-W)$ and likewise at the other end. Convexity gives the upper bound. For the lower bound, on each of five equal subdivisions of the unit interval with ends $a,b$, it also verifies positivity with added difference
+$$
+ (1-(a+b)/2)(G_i-W)+((a+b)/2)(G_{i+1}-W)-((a+b)/2-ab)D .
+$$
+These are the middle Bernstein coefficients. Every interior subdivision endpoint is the average of the neighboring middle coefficients since the open quadratic pieces have matching first derivatives and equal lengths. Thus all coefficients are positive definite.
+
+The radial and angular subdivisions and [full physical geometry tests](./R940-a-single-fixed-full-tensor-on-an-entire-thick-motion-by-physical-chords.md#whole-cells-in-material-space-and-time) gave 27685695 accepted leaves, maximum radial depth 10 and extra angular depth 6, covering all original panels and all first-half chords with zero unresolved cases. These tests include the initial radius, upward derivative, nondegenerate area, both principal curvatures and the cylinder inequality including the divided end limits. The pole heights are greater than $R$ at the nodes and throughout the affine segments. The [tube criterion](./R940-a-cylindrical-radial-test-for-the-full-normal-tube-without-horizontal-convexity-or-a-bound-on-K-over-c.md) gives embedding and the asserted reach. The exact quarter action preserves $W$ and gives the same conclusions on the second half.
+
+## Simultaneous displacement
+
+At the two equatorial axis labels the first position gives the two half-chords $[1.40509479136094345139403344321 +/- 7.19e-30]$ and $[0.50700359401470053586689726823 +/- 7.46e-30]$. The terminal position interchanges them, so the opposite material pair forces a marked discrepancy of at least $[0.89809119734624291552713617497 +/- 6.91e-30]$ for either sign, strictly exceeding $.6B_0$. At the next schedule point these two signed coordinates are $[1.39308826748151656843031753376 +/- 4.19e-30]$ and $[0.52136535696599409651567775927 +/- 5.54e-30]$. At least one changes strictly on the first affine segment, hence also on the reflected last segment. By the two mirrors, embedding and strict vertical derivative, these are the positive axis intercepts of the equatorial section, which is the whole zero-height section. Indeed any other fixed point of the corresponding spatial mirror would have a second preimage unless fixed under the material mirror too. Thus the last segment has distinct images. The [finite-placement lemma](./R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md#finitely-many-placements-within-an-unmarked-congruence-class) excludes congruence with the initial image except at finitely many of its times. The strict marked bound persists by continuity. This proves the simultaneous assertion.
+
+In fact on $0\le 1-t\le 1/2000$ the marked bound still exceeds $.89809119-.014362\cdot240/2000>.89636$ by affine interpolation. Thus simultaneous displacement holds throughout this interval except for a finite set. This is a different initial waist and a different fixed metric from the [118-interval family](./R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md).

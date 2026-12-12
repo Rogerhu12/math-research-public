@@ -429,3 +429,5 @@
 - 2026-12-12 08:28:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118弦全域914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md) 24996542叶全过，D₀<2.98712、全管≥.298725、末1/2250腰标>.89624，除有限时去标正。续三次体积和固定g整钟。 共用物形工作流转到118弦的三次体积与同材网格。
 
 - 2026-12-12 08:29:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
+
+- 2026-12-12 08:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [78整弦1970 ppm](results/R940-a-whole-thick-motion-on-78-intervals-and-the-fixed-nineteen-position-average.md) 27685695叶全过，初径<2.9876、管≥.29879，末1/2000腰标>.89636。另条118弦谱更低，保留本支的较大末差。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 接入锁定中央度量的局部三次位置修正。
