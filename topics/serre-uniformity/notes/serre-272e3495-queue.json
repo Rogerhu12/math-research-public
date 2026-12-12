@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-the-class-exponent-cost-of-the-initial-unramified-layers-and-exact-derived-groups",
+  "summary": "取 k=min(2a,t)−1。若反圆分塔起始未分歧长度 s_K>0，符号域的类群有 p^{s_K+k} 阶循环商。起始全分歧时有 p^{k−h} 阶循环商。计入真极点的射线类群有更强的 p^{s_K+2a−1−h} 阶循环商。给出各层未分歧、p 全分裂商的阿贝尔化与全部导出群。",
+  "gap": "即使类群在 p 处为零，仍可能有 h=2a−1。须限制在剩余旋转域之上的平面分量或更深导出群。",
+  "more": "接入原 j 的根式塔，处理所有非整极点的惯性，同时保持局部与全局射影像的交。",
+  "msg": "prove the initial anticyclotomic class exponent cost and all derived groups"
+ }
+]
