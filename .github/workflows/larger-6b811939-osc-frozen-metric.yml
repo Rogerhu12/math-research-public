@@ -1,4 +1,4 @@
-name: Minimize the true fixed metric over twelve C2 cap-to-waist position directions at all phases
+name: Price full spatially localized co-moving second and fourth temporal differences on the four exact closed spheres
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        section: [0,1,2,3,4,5]
+        section: [0,1,2,3]
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
@@ -85,7 +85,7 @@ jobs:
           s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
           Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
           RESTORE
-          cat > closed_oracle.py <<'ADAPT'
+          cat > patch_rigid.py <<'PATCHES'
           from pathlib import Path
           import os,json,hashlib
           import numpy as np
@@ -135,25 +135,6 @@ jobs:
               v=np.linalg.norm(a-u[:,None]*b,axis=-1)
               w=np.zeros((len(v),2,2));w[:,0,1]=1/np.sqrt(d);w[:,1,0]=1/v;w[:,1,1]=-u/v
               return w
-          class Sample:
-              def __init__(self,n,nq,shift,L,curve,models,zz,cap):
-                  x=np.unique(np.r_[M.nodes(n,2,shift,.00012),np.geomspace(.00004,.12,35),S.X,1.3969001680482642])
-                  q=np.unique(np.r_[0.,.0002,(np.arange(nq)+shift)*Q/nq,Q]);self.x,self.q=x,q
-                  self.L,self.curve=L,curve;self.pole=S.operators((np.array([0.]),np.array([0.]),q),L,59,32)
-                  shadow=[];ini=self.base(models[0],0.);self.W=whit(ini);self.T0=self.W@ini
-                  for j,t in enumerate(HARD):
-                      z=zz[j];js=native_field(x,q,z,models[t],cap[j]);far=self.end(t)
-                      for h,jets in enumerate(js):
-                          pole=far*z['aff'] if h==2 else np.zeros_like(far)
-                          shadow.append(self.W@np.r_[jets.reshape(-1,2,3),pole])
-                  self.D=np.stack(shadow,axis=1)
-              def end(self,t):
-                  a=(self.pole.baseline(t)+self.pole.real(self.curve(t)))[-1:,:,1:3]
-                  return a.reshape(-1,2,3)
-              def base(self,mod,t):
-                  return np.r_[M.row_grid(mod,self.x,self.q)[:,:,1:3].reshape(-1,2,3),self.end(t)]
-              def clock(self,mod,t):
-                  T=self.W@self.base(mod,t);return T
           def mat(T,ref):
               return (T@T.swapaxes(-1,-2)-ref@ref.swapaxes(-1,-2))*1e9
           def op(A):
@@ -183,73 +164,111 @@ jobs:
                   best,amount,c=min(tries,key=lambda x:x[0]);hist.append([float(val0),best,amount,step])
                   if amount==0:break
               return c,hist
-          def main(part):
-              L,curve,_,_=M.V.geometry();models={t:M.FullSurface(L,curve,t) for t in [0.]+HARD}
-              zz=[dict(np.load('hard-%d/minimax-whole-%d-3.npz'%(i,i))) for i in range(4)]
-              cap=[capdata(i,z) for i,z in enumerate(zz)]
-              A=Sample(104,81,.37,L,curve,models,zz,cap);V=Sample(189,131,.698,L,curve,models,zz,cap)
-              k=np.unique(np.r_[0.,HARD,.0078125,.02734,.0625,.125,.25,.75,*[(a+b)/2-(b-a)*np.cos(np.pi*np.arange(11)/10)/2 for a,b in ((0.,.25),(.25,.75),(.75,1.))]])
-              idx=np.array_split(np.arange(len(k)-1),6)[part];C=[];rows=[]
-              def check(t,c):
-                  Y=models[t] if t in models else M.FullSurface(L,curve,t);T=V.clock(Y,t)
-                  p,v=price(T,V.D,V.T0,c);orig=op(mat(T,V.T0))
-                  q=float(np.max(np.linalg.norm(v,axis=(1,2))**2))*1e9
-                  zero=float(orig.max());one=float(p.max());a=float(np.clip((zero-one-q)/.04,0,1))
-                  final=price(T,V.D,V.T0,a*c)[0]
-                  return dict(t=float(t),original=zero,candidate=one,quadratic=q,safe_factor=a,screened=float(final.max()),arg=int(final.argmax()))
-              for j in range(idx[0],idx[-1]+2):
-                  t=k[j];Y=models[t] if t in models else M.FullSurface(L,curve,t)
-                  w,h=solve(A.clock(Y,t),A.D,A.T0);C.append(w);rows.append(dict(knot=True,record=check(t,w),history=h))
-                  if len(C)>1:
-                      for a in (.2113248654051871,.5,.7886751345948129):
-                          u=a**3*(10+a*(-15+6*a));t=k[j-1]+a*(k[j]-k[j-1]);c=(1-u)*C[-2]+u*C[-1]
-                          rows.append(dict(knot=False,record=check(t,c)))
-                  print('ORACLE_TRUE_CLOSED',part,int(j),rows[-1],flush=True)
-              f=Path('closed-signed-oracle-%d.npz'%part);np.savez_compressed(f,clock=k[idx[0]:idx[-1]+2],c=C)
-              out=dict(part=part,rows=rows,source_sha256=hashlib.sha256(f.read_bytes()).hexdigest(),train=[104,81],held=[189,131])
-              p=Path('closed-signed-oracle-%d.json'%part);p.write_text(json.dumps(out,separators=(',',':'))+'\n')
-              print('CLOSED_ORACLE_RESULT',part,[(v,min(x['record'][v] for x in rows),max(x['record'][v] for x in rows)) for v in ('original','candidate','screened','safe_factor')],sum(x['record']['safe_factor']>0 for x in rows),len(rows),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':main(int(os.environ['SECTION']))
-          ADAPT
+          from itertools import product
+          from scipy.spatial import cKDTree
+          G=np.array(list(product([-1.,1.],repeat=3)))
+          class Grid:
+              def __init__(self,n,m,sh,L,curve,models,idx,z,cap):
+                  self.x=x=np.unique(np.r_[M.nodes(n,2,sh,.00013),np.geomspace(.00007,.088,32),1.3969001680482642,S.X])
+                  self.q=q=np.unique(np.r_[0.,.0002,(np.arange(m)+sh)*Q/m,Q])
+                  pole=S.operators((np.array([0.]),np.array([0.]),q),L,59,32)
+                  self.F={}
+                  for t,model in models.items():
+                      a=M.row_grid(model,x,q)[:,:,:3].reshape(-1,3,3);p=(pole.baseline(t)+pole.real(curve(t)))[-1:,:,:3].reshape(-1,3,3)
+                      self.F[t]=np.r_[a,p]
+                  t=HARD[idx];self.O=self.F[0.];self.W=whit(self.O[:,1:]);self.ini=self.W@self.O[:,1:]
+                  data=native_field(x,q,z,models[t],cap);c=sum(data).reshape(-1,2,3)
+                  D=np.r_[c,self.F[t][-len(q):,1:]*z['aff']]
+                  self.cur=self.W@(self.F[t][:,1:]+D);self.tree=cKDTree(self.O[:,0])
+          def schedule(t):
+              def word(order,h):
+                  start=max(0.,min(t-order*h/2,1-order*h));ts=np.array([start+k*h for k in range(order+1)])
+                  w=np.array([1.,-2.,1.] if order==2 else [1.,-4.,6.,-4.,1.])
+                  return ts,w
+              return [word(2,1/64),word(2,1/16),word(4,1/32)]
+          def centers(base,lvl):
+              nx,nq,h=[(5,3,.69),(8,4,.43),(11,5,.29)][lvl]
+              xs=np.linspace(0.,M.END,nx+2)[1:-1];q=(np.arange(nq)+.43)*Q/nq
+              pts=M.row_grid(base,xs,q)[:,:,0].reshape(-1,3)
+              ends=M.row_grid(base,np.array([0.,M.END-.025]),np.array([0.,Q/2,Q]))[:,:,0].reshape(-1,3)
+              return np.concatenate((pts,ends)),h
+          def fit_rigid(grid,t,d,center,h):
+              # Each targeted cap or shoulder patch uses the same reference-material support before all rotations.
+              weights=[];target=[];shapes=[[] for s in d]
+              for sign in G:
+                  ids=grid.tree.query_ball_point(center*sign,h);p=grid.O[ids,0]*sign
+                  u=np.linalg.norm(p-center,axis=1)/h;w=(1-u)**4*(4*u+1)
+                  weights.extend(w.tolist());target.extend(grid.F[t][ids,0]*sign)
+                  for l,s in enumerate(d):shapes[l].extend(grid.F[s][ids,0]*sign)
+              w=np.array(weights);w/=w.sum();target=np.array(target);mu=w@target;q=target-mu
+              out=[]
+              for z in shapes:
+                  p=np.array(z);mean=w@p;A=(p-mean).T@(w[:,None]*q);u,ss,v=np.linalg.svd(A)
+                  u[:,-1]*=1. if np.linalg.det(u@v)>0 else -1.;R=u@v;out.append((R,mu-mean@R))
+              return np.asarray([r for r,b in out]),np.asarray([b for r,b in out])
+          def field(grid,times,weight,center,h,R,b):
+              out=np.zeros_like(grid.ini);pos=np.zeros_like(grid.O[:,0])
+              for g in G:
+                  ids=np.asarray(grid.tree.query_ball_point(center*g,h),dtype=int)
+                  if len(ids)==0:continue
+                  O=grid.O[ids];v=O[:,0]*g-center;u=np.linalg.norm(v,axis=1)/h;f=(1-u)**4*(4*u+1)
+                  df=(-20*(1-u)**3/h**2)[:,None]*np.einsum('nk,njk->nj',v,O[:,1:]*g)
+                  y=np.zeros((len(ids),3));j=np.zeros((len(ids),2,3))
+                  # Translate the polynomial word before summing to avoid subtracting large floating positions.
+                  for tm,ww,r,bb in zip(times,weight,R,b):
+                      F=grid.F[tm][ids];y+=ww*((F[:,0]*g)@r+bb-center);j+=ww*((F[:,1:]*g)@r)
+                  out[ids]+=grid.W[ids]@((df[:,:,None]*y[:,None,:]+f[:,None,None]*j)*g);pos[ids]+=f[:,None]*y*g
+              return out,pos
+          def report(g,z):
+              a=op(mat(z,g.ini));ix=int(a.argmax());j,k=divmod(ix,len(g.q));x=g.x[j] if j<len(g.x) else M.END
+              return [float(a.max()),float(x),float(g.q[k]),float(np.percentile(a,99.5))]
+          def run(part):
+              t=HARD[part];sche=schedule(t);tt=sorted(set([0.,t]+[float(v) for d,_ in sche for v in d]))
+              L,cv,_,_=M.V.geometry();models={s:M.FullSurface(L,cv,float(s)) for s in tt}
+              z=dict(np.load('hard-%d/minimax-whole-%d-3.npz'%(part,part)));cap=capdata(part,z)
+              train=Grid(119,82,.317,L,cv,models,part,z,cap);held=Grid(174,119,.689,L,cv,models,part,z,cap)
+              stats=[];words={};moved=np.zeros_like(held.O[:,0])
+              for lvl in range(3):
+                  pts,h=centers(models[0.],lvl);D=[];defs=[];old=report(held,held.cur)
+                  for center in pts:
+                      for times,w in sche:
+                          R,b=fit_rigid(train,t,times,center,h);v,_=field(train,times,w,center,h,R,b)
+                          tangent=train.cur@v.swapaxes(-1,-2);nn=float(op(tangent+tangent.swapaxes(-1,-2)).max())*1e9
+                          if nn<1.e-7:continue
+                          D.append(v/nn);defs.append([center,h,times,w,R,b,nn])
+                  D=np.stack(D,axis=1);c,log=solve(train.cur,D,train.ini)
+                  add=np.einsum('nkij,k->nij',D,c);del D
+                  # Use a fixed validation material mesh to select damping, record a further untouched final holdout.
+                  V=np.zeros_like(held.cur);P=np.zeros_like(held.O[:,0])
+                  for coef,(center,h,times,w,R,b,norm) in zip(c,defs):
+                      if coef==0.:continue
+                      v,p=field(held,times,w,center,h,R,b);V+=v*(coef/norm);P+=p*(coef/norm)
+                  choices=[(report(held,held.cur+a*V)[0],a) for a in (0.,.125,.25,.5,.75,1.)]
+                  val,a=min(choices);train.cur+=a*add;held.cur+=a*V;moved+=a*P
+                  for j,(cf,item) in enumerate(zip(c,defs)):
+                      center,h,times,w,R,b,norm=item;prefix='%d_%d_'%(lvl,j)
+                      for k,v in dict(center=center,h=h,times=times,w=w,R=R,b=b,coeff=a*cf/norm).items():words[prefix+k]=v
+                  stat=dict(level=lvl,radius=h,dimensions=len(c),before=old,after=report(held,held.cur),train=report(train,train.cur),amplitude=a,history=log,
+                            quadratic_step_ppb=float(np.linalg.norm(a*V,axis=(1,2)).max()**2*1e9),position=float(np.linalg.norm(moved,axis=1).max()))
+                  stats.append(stat);print('PATCH_RIGID_TEMPORAL_DIFFERENCE',part,stat,flush=True)
+              test=Grid(265,167,.221,L,cv,models,part,z,cap);checks=[report(test,test.cur)]
+              for lvl,row in enumerate(stats):
+                  for j in range(row['dimensions']):
+                      pref='%d_%d_'%(lvl,j)
+                      cc=words[pref+'coeff']
+                      if cc:
+                          v,p=field(test,*[words[pref+k] for k in ('times','w','center','h','R','b')]);test.cur+=cc*v
+                  checks.append(report(test,test.cur))
+              dest=Path('rigid-time-differences-%d.npz'%part);np.savez_compressed(dest,**words)
+              p=Path('rigid-time-differences-%d.json'%part);p.write_text(json.dumps(dict(t=t,stats=stats,independent=checks,source_sha256=hashlib.sha256(dest.read_bytes()).hexdigest()),separators=(',',':'))+'\n')
+              print('TRUE_PATCHED_TIME_DIFFERENCES',part,checks,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(os.environ['SECTION']))
+          PATCHES
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u closed_oracle.py
+          python -u patch_rigid.py
       - uses: actions/upload-artifact@v4
         with:
-          name: closed-signed-positions-${{ matrix.section }}
+          name: patched-acceleration-fields-${{ matrix.section }}
           path: |
-            ${{ runner.temp }}/data/closed-signed-oracle-*
-            ${{ runner.temp }}/data/closed_oracle.py
-  merge:
-    needs: polar
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: closed-signed-positions-*
-          path: results
-      - name: Freeze one coefficient law across every time interface
-        run: |
-          python -m pip install --quiet numpy==2.2.6
-          python - <<'MERGE'
-          import hashlib,json
-          from pathlib import Path
-          import numpy as np
-          p=sorted(Path('results').rglob('closed-signed-oracle-*.npz'));assert len(p)==6
-          times=[];coeff=[];seams=[];reports=[]
-          for j,f in enumerate(p):
-              z=np.load(f);t=z['clock'];c=z['c'];h=json.loads(f.with_suffix('.json').read_text())
-              assert hashlib.sha256(f.read_bytes()).hexdigest()==h['source_sha256']
-              if times:
-                  assert times[-1]==t[0];seams.append(float(abs(coeff[-1]-c[0]).max()));times.pop();coeff.pop()
-              times.extend(t.tolist());coeff.extend(c.tolist());reports.extend(h['rows'])
-          assert times[0]==0 and times[-1]==1 and np.all(np.diff(times)>0)
-          f=Path('canonical-closed-position-film.npz');np.savez_compressed(f,clock=times,c=coeff)
-          doc=dict(time=times,seam_coefficient_differences=seams,observations=len(reports),positive=sum(r['record']['safe_factor']>0 for r in reports),data_sha256=hashlib.sha256(f.read_bytes()).hexdigest(),
-                   held_max={m:max(r['record'][m] for r in reports) for m in ('original','candidate','screened')},early=[r['record'] for r in reports if r['record']['t']<=.02734])
-          q=Path('canonical-closed-position-film.json');q.write_text(json.dumps(doc,separators=(',',':'))+'\n')
-          print('COMPLETE_SOURCE_COEFFICIENTS',len(times),seams,doc['positive'],doc['observations'],doc['held_max'],doc['data_sha256'],hashlib.sha256(q.read_bytes()).hexdigest())
-          MERGE
-      - uses: actions/upload-artifact@v4
-        with:
-          name: canonical-closed-position-film
-          path: canonical-closed-position-film.*
+            ${{ runner.temp }}/data/rigid-time-differences-*
+            ${{ runner.temp }}/data/patch_rigid.py
