@@ -73,3 +73,5 @@
 - [R2542](results/R2542-joint-time-weights-of-three-complete-spline-layers.md) 三层联合调权在中点附近可到 .0971 ppb，但四个输入在 .972 均超过 20 ppb。
 
 - [R2509](results/R2509-integrated-gram-corrections-on-eighty-overlapping-real-polar-patches.md) 真极盘重叠修正在两个早时刻的双网峰值至 .3061 与 .2614 ppb。
+
+- [R2555](results/R2555-continuous-time-estimates-across-native-joins-and-cartesian-poles.md) 原生拼缝、极点的 Lipschitz 二型足以延续时间平均增益，仍须核对特征假设。
