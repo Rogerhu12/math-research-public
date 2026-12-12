@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：328e975ba6e2da3b266cc225b3fddd15a01edeb4。
+最近读过 README 的提交：850917406e1f2677d336b9f7aea7f78c9f7b2853。
 
 ## 近期已证明
+
+- [**R2119-many-small-dual-ideals-sharing-one-enhanced-artin-value**](results/R2119-many-small-dual-ideals-sharing-one-enhanced-artin-value.md) 已证明。若同一变化实际域的增强乘积 P≥D^{2/5}，则至少 D^{1/2−o(1)} 个不同普通理想类各有范数 ≤D^{1+o(1)} 的整理想，其增强 Artin 读数与范数同余由同一小整数确定。保留分母，不要求其与 P 互素。用 Burgess 把实际分裂迹样本压到 D^{0.79} 以内。
 
 - [**R2119-a-conic-count-for-dual-norms-in-two-different-trace-planes**](results/R2119-a-conic-count-for-dual-norms-in-two-different-trace-planes.md) 已证明。比较两个迹平面的对偶理想范数。固定本原连接理想 J 和生成元模 P 的读数后，用 J 的整除性和配重有理逼近把候选数压到 D^{o(1)}(1+√(DL)/P)(1+D/(P^{3/2}L^{1/4}))，L=NJ≤O(√D) 非平方。允许复合 P、迹分母与 P 不互素。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient**](results/R2119-every-matched-wild-type-detects-a-true-pole-on-the-original-rational-quotient.md) 已证明。在任意实际 Cartan 深度 n，原点一旦有真极点，每个 p 处匹配的野超尖点新形式在指定联合嵌入的实际角特征中都有非零 Mordell–Weil 分量。适用 p^{4n} 及 4p^{4n} 二挠符号型，不限判别式、极点素数和分母深度。靠有限型互异、最优商饱和与分点域无挠处理 q=2p^n+1 的边界。
 
-- [**R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field**](results/R2119-no-true-pole-torsion-in-a-wild-supercuspidal-quotient-over-the-original-marking-field.md) 已证明。对任意实际 Cartan 深度 n、任意真极点 q，原 2p^{2n} 分点域不含 q 次单位根域。由 p 处野超尖点惯性在模 q 下保持绝对不可约，所有匹配深度新形式的有理商在该分点域上均无 q 阶挠。包括 q=2p^n+1 且极点深度恰为 p^n 的边界。
-
 ## 当前缺口和工作文件
 
-需证明有足够多原迹平面，且同一差类与相同分母的连接生成元只有次幂多种剩余读数。
+要把同一读数的全体小理想按类差配对，控制生成元剩余数并代入连接理想二次曲线。
 
-用短区间中的分裂素数供给和原增强特征构造跨类连接，改进非主实际域的判别式指数。
+利用本原非平方范数差类和理想分解，突破原增强乘积的平方根判别式上界。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
