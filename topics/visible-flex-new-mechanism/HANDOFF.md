@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f983cebe3377d3af29fe1a28bdeb3bafd4a1c4c5。
+最近已读公开根与本题 README 的提交：46b051a76c187a0e5b222faf2d738268bfa16ea5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
 
-五腰联动回接5/64焦.98987，未封域。
+[同一十三阶腰带](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#radial-extension-through-twenty-nine-clocks-of-the-scaled-physical-family) 29钟同一带靶，宽3/16五阶7.47→十三阶.278 ppm、焦.98143。要接外帽。
 
 [整时焦区间及自动闭极](results/R940-a-common-curvature-interval-for-the-entire-motion-and-automatic-closure-of-the-cartesian-pole-jet.md) 两个材函数驱动连续时间族。正横曲率下全时焦检为一个开区间；终端K正常数及标量正则限、竖速正等推出单绕与笛卡尔二喷。求贯通的控制。
 
