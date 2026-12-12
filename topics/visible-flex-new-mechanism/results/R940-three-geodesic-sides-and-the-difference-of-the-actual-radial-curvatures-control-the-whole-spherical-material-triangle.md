@@ -153,3 +153,26 @@ These charges can be measured by Gauss-image boundary data on any normal patch a
  C(s)=\omega_s(1,s)-\int\omega_s dz-\partial_s\int z\omega_z dz.
 \]
 The integrals are at fixed \(s\); the kernel is split at \(x=z\). Normal patches may be subdivided and their boundary contributions retained. These identities concern one actual matched fan. Three side lengths and an unregistered total Gaussian mass alone do not determine a material metric.
+
+## Physical columns for all the curvature tests using first derivatives of the load
+
+Assume smooth physical data and a fan away from conjugate points. Write \(S=dN,\ b=g(S\cdot,\cdot)\). Take a normal motion \(fN\) with independently moving geometric triangle vertices. In a material gauge following the normal motion, the metric variation is \(h=2fb\). On each true geodesic parametrized by its travel fraction \(z\), let \(T=\gamma_z/L\), \(E=JT\) be an oriented parallel frame, and \(V=vT+wE\) the tangential variation of the points of the geodesic in this material gauge. Its endpoint values are the actual tangential endpoint velocities. The variation of length is
+\[
+ \dot L=\langle V(1),T(1)\rangle-\langle V(0),T(0)\rangle+
+                  L\int_0^1 f b(T,T)\,dz .
+\]
+The variation of the Levi-Civita connection gives the forced Jacobi equations
+\[
+ v''=-L\,\partial_z(f b_{TT}),\qquad
+ w''+L^2Kw=-L\,\partial_z(f b_{TE})
+                  -L^2[b_{TE}T(f)-b_{TT}E(f)] .
+\]
+To verify the transverse forcing use
+\(\langle\dot\nabla_T T,E\rangle=(\nabla_T h)(T,E)-\tfrac12(\nabla_E h)(T,T)\) and the Codazzi identity. Longitudinal forcing follows from \(\langle\dot\nabla_TT,T\rangle=\tfrac12(\nabla_T h)(T,T)\). A Green kernel with the two endpoint values integrates the displayed \(z\)-derivatives by parts. This procedure needs the shape operator and one derivative of \(f\), without differentiating the shape operator. The normal motion of the opposite side is handled first by this same boundary value problem; at \(e(s)\) its computed tangential velocity then supplies the endpoint value for the radial problem. An ambient velocity with a tangential component is put in this gauge by adding that component at the moving vertices.
+
+On the true swept fan the normal varies as \(\dot N=-\nabla f+S V\) at a point moving with tangential velocity \(V\). Let \(\xi_j=N\cdot[\dot N\times\partial_j N]\), for \(j=x,s\). The basis columns needed to evaluate \(dN\) are \(X_x=\ell T\) and \(X_s=x\ell'T+w_e E\) with the signed orientation fixed as before, \(w_e=\sqrt{\det G}/\ell>0\). Differentiating the pullback of spherical area gives \(\dot\mu\,dx\wedge ds=d\xi\). For any fixed smooth test \(P(x,s)\),
+\[
+ {d\over dt}\int P\mu\,dx\,ds
+      =\oint P\xi-\int dP\wedge\xi .
+\]
+Both Jacobi boundary problems and this single flux integral are linear in all normal loads and all vertex velocities. They price actual physical columns even where \(K\) changes sign. Across a shared edge the boundary contributions cancel when the test traces agree and both sides use the actual same moving arclength correspondence. The formula prices weak residuals; promoting finitely many of these tests to the uniform radial and angular bounds above requires a separate enclosure of the unresolved test functions. A geodesic crossing of the cut locus likewise requires a new patch or branch check.
