@@ -43,3 +43,5 @@
 - [R2595](results/R2595-temporal-right-inverse-for-the-original-signed-metric.md) 改动全时共形系数后，每条材料射线的 340 次时间投影可解，仍会留下投影外的误差。
 
 - [R2264](results/R2264-two-positive-physical-times-force-a-metric-correction-even-with-a-freely-chosen-initial-surface.md) 固定 R2200 两个正时刻，任意共同初度量的谱差都严格超过 .8222747515 ppb，须同时移动正时刻。
+
+- [R2590](results/R2590-exact-tangency-and-finite-enrichment-for-one-common-initial-metric.md) 共同初面线性化的投影下界在原点一阶准确，增加实际候选的一列即可沿整条直线准确。
