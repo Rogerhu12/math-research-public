@@ -247,3 +247,17 @@ A coefficient \(a\) contributes at most \(|a||k|\) to the derivative norm and \(
  \operatorname{reach}(d_tY_t)>.2992464>D_0/10 .
 \]
 The unchanged initial diameter is \(D_0<2.98824\). The single original static metric has error below .004628 everywhere on this full geometric budget. Near terminal time the physical intercept ratio is still the original nonconstant ratio, and the terminal two marked displacements retain their strict margin. The finite-placement argument gives one time with both marked witnesses and positive unmarked discrepancy. Positive similarity leaves the normalized canonical loads invariant. The purpose of the finite ambient class is to place a derivative-based candidate on a real thick motion and reevaluate its actual nonlinear loads. The continuous first-order matrix above also permits speeds outside this finite class.
+
+### Measured prices of the signed-cap preparation at thirteen actual times
+
+The run used the original T18 position, first derivatives and second derivatives at 13 clocks, starting with its unaltered initial shape. At each quadrature node the two corner weights were $p_\pm=(1+K/c^2\pm2H/c)/4$. The physical $H,K,dA$ and the trial harmonic-square modes therefore come from the actual world. For each sign the program removed its own weighted mean from all nonconstant mode values; their combined weighted Gram gives the optimal first variation in the **signed-cap preparation**. The requested right side at each time was the initial measured canonical-load vector minus the current one.
+
+| Radial and angular cells | Smallest Gram eigenvalue through degree 12, minimum across clocks | Largest RMS normal speed for the degree-12 load | Largest sampled absolute speed |
+|---|---:|---:|---:|
+| 26 by 20 | .00201417 | .0000735624 | .0004869993 |
+| 40 by 30 | .00176012 | .0000759759 | .0005323467 |
+| 54 by 42 | .00139723 | .0000767915 | .0006020094 |
+
+On the finest grid the largest RMS speeds through degrees 3, 5 and 8 were respectively $.0000366534$, $.0000479849$ and $.0000650840$. Through degree 12 the largest input Euclidean norm was $.0001321095$ and the maximum component error after applying the finite linear response was below $2.85\,10^{-19}$. Both scalar mean constraints were below $1.05\,10^{-19}$. The decrease of the minimum Gram eigenvalue with refinement matters for full-field recovery. The two conforming mixed-harmonic trial energies on that mesh reach about $1.0103943$ compared with the exact energy one. This result prices a first variation for a prepared microgeometry; it neither realizes a nonlinear deformation with these loads nor bounds the full true chart error at one ppm.
+
+Run **49024714237**, job **150794414473**, artifact **16641252228**. [Native report and archive](https://github.com/Rogerhu12/math-research-public/actions/runs/49024714237)
