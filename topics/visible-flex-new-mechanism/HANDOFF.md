@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：81f28ba32f709edc14a3ade6823149cb7f792871。
+最近已读公开根与本题 README 的提交：13251aa0ff571d8e79db5ff04fafc8021e5184f3。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[五闭球7.48 ppm](results/R940-five-whole-spheres-at-7-48-ppm-retaining-the-entire-previous-central-metric.md) 保9.6 ppm原中物及整g，4664980叶全过，D₀<2.986228、管≥.298654、腰差>.89645109378，近末双距。续真峰下降、加密及补隙。
+[五姿真峰严格降](results/R940-strict-reduction-of-the-true-five-sphere-supremum-at-the-same-fixed-central-metric.md) 同g同五时，6.66786<新全域峰<7.48<8.47424<旧峰<9.6 ppm。D₀<2.986228、管≥.298654、末腰差>.89645109378，近末双距。续降峰及补隙。
 
 [非圆单物自由径规](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-radial-metric-solve-on-the-nonround-member-of-the-five-control-disks) 双速度和两极曲率皆放开，独谱1.370→.0471，焦1.050，腰差.88784不足。需加物理约束及独立动片。
 
