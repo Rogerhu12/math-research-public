@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4182cebbc205d5385f4c97e99ee7d39e3569e10f
+最近读过的提交：8d74fe5f5ade5dcbf26046ab18c35d79d94460e3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2396：An unconditional Linnik bound at the optimal support and an exact minimum abelian base for the strict CM tests
-
-最少检测素数及最小点数成本下，无条件有 $\log\ell_j\ll_E n_j\sum_p(a_{jp}m_p+2)\log p$。$n_j=\prod(p-1)^{a_{jp}}$ 是目标 Frobenius 类相交的交换子群最低指数，未知严格类只加未分歧字符。[完整证明](results/R2396-an-unconditional-linnik-bound-at-the-optimal-support-and-an-exact-minimum-abelian-base-for-the-strict-cm-tests.md)。
-
 ### R2397：Sharp Pfaffian rigidity for functions supported on the singular alternating locus
 
 在 $\mathbf F_r$ 的 $2k$ 阶交替矩阵上，支撑于奇异集的非零函数最低约化总次数恰为 $k(r-1)$，临界次只有奇异集示性函数的倍数，允许额外自由变量。由此当 $2k<r$ 时，每个与 Pfaffian 非零集相同的 $2k$ 次齐次式必为行列式的固定倍数。[完整证明](results/R2397-sharp-pfaffian-rigidity-for-functions-supported-on-the-singular-alternating-locus.md)。
@@ -42,3 +38,7 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 ### R2398：Sharp cubic inertia at five for small point fields on the actual Selmer coverings
 
 覆盖点度 $d$ 的三类小点域均须 $v_5\mathrm{Disc}\ge2d/3-O(\sqrt{d\log d})$。在原底强制 $(1)(3)^{(d-1)/3}$ 并保持小高度、满 $S_d$，可达 $2(d-1)/3$，联合线性无交列表的惯性仍恰三阶。[完整证明](results/R2398-sharp-cubic-inertia-at-five-for-small-point-fields-on-the-actual-selmer-coverings.md)。
+
+### R2399：What the cyclic subfields see inside the composite of independent optimal tame extensions
+
+全部非零线均最优的 $b$ 维合成域，原曲线离散 Selmer 相对长度恰为 $s(r^b-1)/(r-1)-bc$，循环子域像为 $\operatorname{span}(\ell\otimes U^{\perp D_\ell})$。$k=s/2$ 维有限域迹铅笔可达可见维数 $ks-c$（$s>c$）或零（$s=c$）。[完整证明](results/R2399-what-the-cyclic-subfields-see-inside-the-composite-of-independent-optimal-tame-extensions.md)。
