@@ -389,13 +389,13 @@
 
 - R940 已证明 [三维经速投影](results/R940-an-exact-radial-metric-projection-for-the-cartesian-disks-preserving-both-jets.md) 保真盘两端二喷，全钟原地解径向系数。余|A|+B²/ε≤ε与整管，已接实控联解。
 
-- R940 [两端物理弦及内距窗的全查](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)。3288330对/端细网最大2.02790088（门2.12992937），24改物粗格最高2.12407369且焦1.17135。
+- R940 [两端物理弦及内距窗的全查](results/R940-the-entire-two-mark-material-condition-can-be-searched-by-overlapping-intrinsic-windows-on-both-physical-endpoints.md)。3288330对/端细网最大2.02790088（门2.12992937），24改物粗格最高2.12407369且焦1.17135。另六步真物半差2.07206245，10242点再缩端路至7.02219270，窗尚差.02545568。
 
 - R940 [两姿球面应力、共渐近方向与时间重根](results/R940-simultaneous-asymptotic-directions-locate-the-loss-of-ellipticity-for-a-common-spherical-metric.md)。无共同渐近给两姿全局满射；精确同g混号球每对必有共渐近，每个光滑时刻至少一个方向兼零法率时间导。
 
 - R940 [保同一极开片跨有限阶负曲率的唯一性](results/R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md)。完整纬圈法率不零、阶p≤2(j−2)时Cʲ等距解不能在过渡后分离。
 
-- R940 已证明 [渐近方向的一次真实C²小变形](results/R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md)。令幅δ，频率δ^(−3/4)，则正度量补量阶δ²，余O(δ^(5/2))，物理C²代价O(δ^(1/4))。原样迭代存在已量化的频率损失。
+- R940 已证明 [渐近方向的一次真实C²小变形](results/R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md)。令幅δ，频率δ^(−3/4)，则正度量补量阶δ²，余O(δ^(5/2))，物理C²代价O(δ^(1/4))。两相位再加一真实慢法高可消混项，修两对角及任意混项时余O(δ^(7/3))。原样迭代存在已量化的频率损失。
 
 - R940 已证明 [对角共同渐近的局部右逆](results/R940-a-local-half-derivative-right-inverse-at-the-actual-crossing-waist-directions.md) 五／九／十七姿精确腰胚同特征有非零Poisson括号，联解线性式失半阶。余整球、时间与非线性。
 
