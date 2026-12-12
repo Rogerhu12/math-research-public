@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-successive-negative-weights-force-rank-at-least-five-at-the-quadratic-transition**](results/R2119-successive-negative-weights-force-rank-at-least-five-at-the-quadratic-transition.md) 已证明。用 ker χ_M 的逐次最小负权基与对偶子空间的导子和，证明非立方近二次时正权实际二次域至少有五个线性无关
+
 - [**R2119-supersingular-dyadic-contacts-with-five-canonical-rational-sections**](results/R2119-supersingular-dyadic-contacts-with-five-canonical-rational-sections.md) 已证明。正二进赋值中除至少十五的三倍数外，实际标记点模四必与五个指定 CM 截面之一重合，含野稳定子及赋值十二情形
 
 - [**R2119-a-sixth-of-the-ternary-log-conductor-below-the-four-largest-fields**](results/R2119-a-sixth-of-the-ternary-log-conductor-below-the-four-largest-fields.md) 已证明。近二次时四个最大商域以外的层积≥T^(1/6+a)≥P^(1/48+a/8)，至少五个域各承担固定正权。用两组三字符导子预算与补符号切断四域集中。
