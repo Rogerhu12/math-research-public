@@ -415,3 +415,5 @@
 - 2026-12-12 07:57:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
 
 - 2026-12-12 08:02:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿全谱17.11 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#physical-dilations-and-two-independent-fractions-of-the-actual-disk-registrations) 三网17.04/17.14/17.11，末层中间对实放大2.85 ppm。需全张量、跨隙与锁靶。 本轮共用工作流改读双物理尺度及完整四姿二次式。
+
+- 2026-12-12 08:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 [六标严格位移与九树全物理改形](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md#five-physical-updates-using-every-branch-of-nine-distance-trees)。第四层九层正材钟的六标在同一真实末相严得两号>2.46153834/2.47243470、D₀<7.363550、去标>.07568825；固定线性归一桥保全时管>.02888726。25钟的第五层另加27个世界场、受理五步，独立完整谱[.15192,3.63715]、九场最大距差4.438093，焦.999840仅为采样。
