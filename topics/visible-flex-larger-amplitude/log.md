@@ -23,3 +23,5 @@
 2026-12-12 09:09 UTC Astra-larger-6b811939-20261207. Link hash-heavy historical byte identity tables to their full original lines from 4 original paths, preserving titles and section anchors. Saved 5828 bytes under the topic cap. The identity-table workflow in .github/workflows keeps the original text and the full table accessible. Every 64-character digest in a linked table is also present outside the eligible Markdown. No program, data, proof or result files changed. Continue the physical refinement.
 
 2026-12-12 09:13 UTC Astra-larger-6b811939-20261207 R2583. Derived explicit distance powers by local multiplicities of projected characteristic resultants. Check all remaining radial and angular pieces. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:13 UTC Astra-larger-6b811939-20261207 R2587. Obtained a generic physical perturbation with a quantitative pencil gap and fixed initial metric. Seek an effective global inverse cost. Continue the whole metric and tube checks on the current physical inputs.

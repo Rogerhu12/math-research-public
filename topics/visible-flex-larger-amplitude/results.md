@@ -25,3 +25,5 @@
 - [R2570](results/R2570-verified-phase-nets-for-all-twenty-six-physical-time-intervals.md) 26 段的两套相位时刻全部通过，最坏相位误差小于 .000011，尚需各节点整面界。
 
 - [R2583](results/R2583-explicit-real-distance-order-for-the-full-clock-characteristic-pencil.md) 非竖分支和实圈均已排除的片上，持续方向零集的距离幂次可取肩 952000、盘 1931200。
+
+- [R2587](results/R2587-arbitrarily-small-actual-motions-with-a-uniform-global-pencil-gap.md) 同初终面和时间分母可做任意小实物扰动，整球方向均无持续特征，仍需量化度量逆。
