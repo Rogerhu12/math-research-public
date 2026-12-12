@@ -1,0 +1,4 @@
+NEWRUN=48973209671
+NEWZIP='d86f9bedd39dab4c7abd6692c589a728aae04f4717e22773d6e5fb3323b8b0db'
+NEWREPORT='physical_eigenvector_patches_on_the_crossover_against_its_single_fixed_log_metric.json'
+NEWPAR='accepted_cartesian_control_patches_on_the_true_conformal_crossover.npz'
