@@ -471,3 +471,5 @@
 - A specific old-annulus foot and a rigid return foot force any closed completion of the connected three-boundary example to have initial reach below .627, while its initial diameter is at least 6.4. The actual positive-width normal-ball statements on the open surface still hold. [Directed opposite-side obstruction and new-pose constraints](results/R940-an-interior-and-an-exterior-rolling-ball-intersect-on-the-connected-screw-and-return-surface-before-any-filling.md).
 
 - R940 已证明 [同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
+
+- R940 [两侧滚球心的梯度延拓与闭补的多足方差门](results/R940-the-two-signed-center-sets-have-an-optimal-gradient-extension-and-their-second-moments-constrain-every-closed-tube.md)给不同重心的两组原足新增必要约束，原螺带同法弦迫闭补初径至少8。
