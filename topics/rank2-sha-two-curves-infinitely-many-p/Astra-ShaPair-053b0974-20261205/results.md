@@ -511,3 +511,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.852.** [Inert first obstructions with the congruence Frobenius held fixed](results/R57-852.md). 两行可同时指定严格空间上的交替配对。一因子可指定可除方向，二因子可令中心值阶恰为 s，额外剩余类存在时也可令其至少 s+2。
 
 - **R57.853.** [A prescribed integral Selmer direction through a horizontal tower](results/R57-853.md). 任意精度的原可除方向落入辅助总范数核的可除部。每个原始层的系数环余秩一，原方向在 p 有非零定位时，至多 2f+h 层失去定位。
+
+- **R57.854.** [Nonzero localization gives actual Mordell–Weil rank on the primitive horizontal layers](results/R57-854.md). 已刊两变量 CM 行列式、Kato 的类比较和 BDV 定理给出所有非零定位层的系数域秩一及通常主部恰为 s−2 维剩余空间。
