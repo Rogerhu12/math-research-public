@@ -126,3 +126,31 @@ since each Gaussian lies in \([0,1]\) and the norm attains its maximum over the 
  s_1\Delta-\tfrac12|s_1-1|D_0-s_1(m+|q_1|).
 \]
 This uses the original diameter difference; it requires no bound on the distance of the terminal shape from the coordinate origin. The [two-endpoint source](../scripts/r940_change_both_physical_spheres_and_their_competing_marked_routes_while_recomputing_the_initial_diameter.py) evaluates both formulas by rounding each Euclidean coefficient norm upwards using integer square roots, and uses the exact stored binary scale and offset. This calculation applies first to the six-update Gaussian object; additional physical changes must be accounted for separately.
+
+
+### A verified bridge to the saved six-step endpoint
+
+With outward integer-square-root estimates for the actual stored seven vectors the preceding raw radius exceeds \(0.39743530047760\). The coefficient-norm sum is bounded by \(0.27973014717646\); the sign-vertex translation radius is below \(0.09483953094226\). Using the binary endpoint values \(s_1=0.9964563263725867,\ q_1=0.011090587583745176\) gives the following two exact rational lower bounds, respectively for the unmarked endpoint distance and the all-time reach of the *linearly normalized* bridge:
+\[
+ \frac{6134719838535064053069442144276502057}{63382530011411470074835160268800000000}>0.09678881290208,\quad
+ \frac{758428436411516252003433985965239280093481478183219990625147749840271}{1970068676460412985452182157829969212491379096486464515038542561280000}>0.38497563332369 .
+\]
+This certifies a positive tube, smaller than the requested one tenth of the initial diameter. The continuously Steiner-normalized bridge and linear bridge share both endpoint shapes. Only the latter's intermediate normalization enters this reach calculation.
+
+### Moving both endpoint surfaces makes the three marked displacements compatible with all six sampled distance inequalities
+
+The continuous-weight minimax and independent rigid placements on the existing endpoints bracketed the four triangle values by gaps below \(7.46\,10^{-8}\). Their weighted lower values were \(2.13578333256,2.12823384128,2.11234988856,2.10209735902\). The corresponding smallest remaining window after the separate 10,242-direction shortest-path computation was \(-0.06127864,-0.02332107,+0.04696789,+0.09092786\). The first triangle crossed the material-amplitude threshold but its initial lower bound exceeded the available terminal upper distance for one side. We used the third triangle, \((1,620,141)\mapsto(37,592,1413)\), with weights \((.39238877,.34157454,.26603669)\), to change the actual initial and terminal surfaces. The physical fields enter the movie with independent coefficients proportional to \(1-t\) and \(t\). The two Steiner equations are solved on the actual changed shape at each sampled time.
+
+After nine accepted steps the independent initial diameter on the sampled points was \(7.09605264644\). Both rigid signs gave weighted displacement \(2.19057519\), an excess of \(0.0617594\) above \(0.3\) times this sampled diameter. The three initial lower/upper distance pairs and their terminal counterparts are:
+
+| marked edge | initial lower | initial upper | terminal lower | terminal upper |
+|---|---:|---:|---:|---:|
+| 1–2 | 6.77371351 | 7.03253448 | 2.91417656 | 6.83999825 |
+| 1–3 | 3.31122617 | 3.41119438 | 3.25141117 | 4.54532057 |
+| 2–3 | 3.45516593 | 3.63329443 | 3.52126283 | 3.64589026 |
+
+All six cross-time inequalities have positive slack (smallest \(0.06629158\)) on that graph. They are numerical diagnostics conditional on attaining the tested reach. Both ends now differ from the certified parent. The independent 13-time focal ratio reached \(1.0029847052\), exceeding one although the working grid passed. Radial support stayed above the tested radius by \(0.08306135\) on the audit. The explicit Möbius path obtained from the unique ordered three-point map and its polar decomposition transports all three actual labels on a regular material sphere. Its sampled full relative metric eigenvalues ranged from \(0.07986467\) to \(10.62777500\). Thus the initial diameter, full normal tube and common metric of this new physical path still require work.
+
+For the six-step endpoint, the same execution measured the unequal curvature-window costs of the two local asymptotic waves from the preceding cone fit. At carrier/height caps \(0.07/0.04\) the 675 positive carrier coefficients required periods with minimum, median, 90th percentile and maximum \(0.04882,1.40223,1.85299,3.43385\), using \(T_{\min}=\sqrt{12D_\parallel}(1/a+1/b)\). For caps \(0.15/0.10\) the 761 values gave \(0.05979,1.86346,2.53130,12.91021\). Respectively \(81.97\%\) and \(85.32\%\) of the carrier mass needed period greater than one. This prices a local frozen curvature window and a specified slope variance. It does not bound all physical corrections of the sphere.
+
+[Controls](../computations/20261212-both-changed-physical-spheres-with-their-true-triangle-weights-and-new-initial-diameter.json) and [physical solver](../scripts/r940_change_both_physical_spheres_and_their_competing_marked_routes_while_recomputing_the_initial_diameter.py). The saved physical endpoint coefficients, weights, registered metrics and diagnostics are in native run 48942514389, artifact 16603263671, ZIP SHA-256 049d0141a519cf1cd045f1f5492b5eca6989c8efd2a986933f953f429dfbb46b, member `physical-corrections-of-both-ends-and-recomputed-initial-diameter.npz`.
