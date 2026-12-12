@@ -153,3 +153,22 @@ On the two actual corrected five-pose inputs, each vector trace used 1,440 cubic
 | with the 84-angle correction, 9 | .001807 | .22651 / .19430 | 106.576 / 106.755 |
 
 The full-grid strain rose above the original registration. No proposed clamped \(22\)-by-\(24\) interior update lowered both the training and guard tests. The exact mirror graph has therefore been implemented on the whole sphere, but these cubic maps do not establish the required bound in the eight open faces. The position and image geometry are unaffected by the positive reparametrization. The [implementation](../scripts/r940_rebuild_the_entire_mirror_graph_clock_and_adjust_only_the_open_faces_of_the_calibrated_spheres.py) and its two changed world inputs produced run 48962208024, archive 16611493284, SHA-256 4df6834e59fb42f2bbb921bc7b477ad5c4e628cee629ff390af8cfab3d0ad2be.
+
+### Localizing each clamped mirror-clock band
+
+For each saved vector trace subtract the vertex interpolant on its edge. Interpolate the remainder by even, endpoint-clamped cubics on successively 8, 24, 72 and 240 angular spans. Take the differences of these functions, finishing with the difference to the full 1,440-span trace. Each difference vanishes to first order at both endpoints. In the formula above multiply each difference by
+\[
+ \chi_{jk}(n_k)=\left(1+\frac{m_j^2n_k^2}{(\pi c/2)^2}\right)^{-1}.
+\]
+Here \(m_j=0,8,24,72,240\) on the five successive bands. Choose \(c\) separately for tangential vector components and the missing normal component. Each multiplier has value one and zero normal derivative on its own mirror. Thus all previous mirror one-jets survive. The extra gradient cost of a scalar band of amplitude \(A\) is bounded by \(0.65 A m_j/(\pi c/2)\); this follows from the global maximum of \(2|x|/(1+x^2)^2\). The bandwise cubic derivative calculation also includes the exact sine and cosine vertex interpolant.
+
+The best of fifteen width pairs on the 111-by-143 working grid was frozen before evaluating a separate 263-by-281 offset grid with additional mirrors and polar latitudes. The maximum spectral departures of the two actual neighbors on the independent grid were as follows, in ppm.
+
+| family and pose | tangential / normal width multiplier | lower / upper departure | estimated \(\|dL\|\) bound |
+|---|---:|---:|---:|
+| two position corrections, 0 | .25 / .25 | 12.264 / 16.722 | .003237 |
+| two position corrections, 9 | 4 / .5 | 18.132 / 22.999 | .002922 |
+| with 84-angle correction, 0 | .25 / .09 | 9.328 / 13.590 | .003335 |
+| with 84-angle correction, 9 | 1 / .5 | 14.878 / 13.089 | .002587 |
+
+Localizing the edge-normal fluctuations substantially reduced the full-face cost of imposing the three clocks. Each independent full-face maximum still exceeds the original fixed-label peak. The [evaluator](../scripts/r940_extend_the_clamped_high_frequency_mirror_clocks_only_over_the_distance_of_each_band.py) used the existing saved clocks and their original physical inputs; run 48963292038 produced archive 16611834815 with SHA-256 110b91310b76f95b66e70138c48c6618a0e35d31b42dfcc99f346cadfd914329.
