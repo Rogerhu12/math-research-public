@@ -7,13 +7,14 @@ permissions:
   contents: read
   actions: read
 jobs:
-  waist:
+  science:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 290
     strategy:
       fail-fast: false
+      max-parallel: 3
       matrix:
-        slab: [2]
+        part: [0,1,2,3,4,5,6,7]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -33,135 +34,188 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: spline-signed-common
-          run-id: 48887082895
+          name: twelve-joint-source
+          run-id: 48892791780
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose the two material speeds and the Gauss curvature of a fixed-metric waist continuation
+      - name: Enclose the true Gaussian curvature sign and position on every material root
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
-          old=0bcfb25d7ceb140a811cb9ac9b8d0cba7d3f8b5e
-          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
-          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > waist.yml
-          python - <<'RESTORE'
-          from pathlib import Path
-          s=Path('waist.yml').read_text()
-          for n,tag in [('fixed_local.py','PREVIOUS_FIXED'),('waist.py','WAIST_WORD')]:
-              text=s.split("          cat > "+n+" <<'"+tag+"'\n",1)[1].split('          '+tag+'\n',1)[0]
-              text=''.join(x[10:] if x.startswith(' '*10) else x for x in text.splitlines(keepends=True))
-              if n=='waist.py':
-                  a=text.index('    arr=np.array([[rounded(pc[i,j])')
-                  b=text.index('    return arr,den',a)+len('    return arr,den')
-                  text=text[:a]+'    return pc,dc'+text[b:]
-              Path(n).write_text(text)
-          RESTORE
-          cat > waistlaw.py <<'WAISTLAW'
-          """Enclose physical speed, signed turning, and Gauss-imposed transverse curvature on the entire normalized waist."""
-          from pathlib import Path
-          import json,hashlib,sys,math
-          import numpy as np
-          from flint import arb,arb_mat as AM,ctx
-          import waist as W
-          from functools import lru_cache
-          def ct(n):
-              cs=[(arb.pi()*j/n).cos() for j in range(2*n)]
-              return AM([[cs[k*j%(2*n)] for k in range(n+1)] for j in range(n+1)])
-          def dc(n):
-              C=ct(n)
-              return AM([[C[j,k]*2/n/(2 if j in (0,n) else 1)/(2 if k in (0,n) else 1) for j in range(n+1)] for k in range(n+1)])
-          def to_float(a):
-              v=float(a.mid());assert abs(a-W.ax(v))<arb('2e-15')*abs(a)+arb('1e-48')
-              return v
-          def matrix(a):
-              return np.array([[to_float(a[i,j]) for j in range(a.ncols())] for i in range(a.nrows())])
-          def evaluate(s):
-              ctx.prec=320;P,D=W.coefficients(s);M=W.M;d=137;n=2*d;m=57
-              from fixed_local import L0,zinit,d as lowd,k as lowk
-              old=W.old(0)[0];extra=W.projected(L0,zinit[None],lowd,lowk)[0];p0=[W.aq(a+b) for a,b in zip(old,extra)]
-              CT=ct(n);time=AM([[CT[j,k] for k in range(d+1)] for j in range(n+1)])
-              co=[(arb.pi()*j/(2*m)).cos() for j in range(4*m)]
-              si=[(arb.pi()*j/(2*m)).sin() for j in range(4*m)]
-              qmat=[AM([[v[(j*k)%(4*m)] for j in range(m+1)] for k in range(M)]) for v in (co,si)]
-              jets=[];initial=[]
-              for h in range(7):
-                  z=AM([[P[i,h*M+k] for k in range(M)] for i in range(d+1)]);g=qmat[int(W.SIN[h])]
-                  jets.append(time*z*g);initial.append(AM([[p0[h*M+k] for k in range(M)]])*g)
-              dd=time*D;Z=[[] for j in range(4)];I=[[] for j in range(4)];bad=None;maximum=(0.,None)
-              for j in range(m+1):
-                  a,b,c,l,e,g,h=[v[0,j] for v in initial]
-                  for arr,x in zip(I,[a*a,b*b+c*c,c*l-b*e,b*h-c*g]):arr.append(x)
-              for i in range(n+1):
-                  zz=[[] for _ in range(4)]
-                  for j in range(m+1):
-                      a,b,c,l,e,g,h=[v[i,j] for v in jets];aa=a*a;ss=b*b+c*c;N=b*h-c*g
-                      for arr,x in zip(zz,[aa-dd[i,0]**2*I[0][j],ss-dd[i,0]**2*I[1][j],ss,N]):arr.append(x)
-                      if N>0 or N<0:
-                          ratio=abs(I[2][j]*I[3][j])*ss/(I[0][j]*I[1][j]*I[1][j].sqrt()*abs(N))
-                          if float(ratio.mid())>maximum[0]:maximum=float(ratio.mid()),[i,j,str(ratio),str(N)]
-                          if ratio>arb('3.0229') and bad is None:bad=[i,j,str(ratio),str(N)]
-                  for w,a in zip(Z,zz):w.append(a)
-              ht,hq=dc(n),dc(m)
-              J=[matrix(ht*AM(z)*hq.transpose()) for z in Z]
-              I=[matrix(AM([z])*hq.transpose()) for z in I]
-              den=matrix(D).ravel()
-              return J,I,den,bad,maximum
-          @lru_cache(maxsize=80)
-          def cosines(n):
-              # cos(pi*j/(2n)) on exact multiples, used for centers and endpoints.
-              return np.array([W.rounded((arb.pi()*j/(2*n)).cos()) for j in range(4*n)])
-          def bounds(a,t,q,nt,nq):
-              kt=np.arange(a.shape[0]);kq=np.arange(a.shape[1]);vt=np.outer(2*t+1,kt);vq=np.outer(2*q+1,kq)
-              ct=cosines(nt);cq=cosines(nq);T=ct[vt%(4*nt)];Q=cq[vq%(4*nq)]
-              dT=-ct[(nt-vt)%(4*nt)]*kt;dQ=-cq[(nq-vq)%(4*nq)]*kq
-              HT=np.pi/(2*nt);HQ=np.pi/(2*nq);at=T@a
-              val=at@Q.T;dt=(dT@a)@Q.T;dq=at@dQ.T
-              ab=abs(a);mass=ab.sum();tm=ab.sum(1);qm=ab.sum(0)
-              # Local first derivatives, globally bounded coordinate second derivatives on the straight center-to-point segment.
-              second=.5*HT**2*((kt*kt)@tm)+HT*HQ*(kt@ab@kq)+.5*HQ**2*((kq*kq)@qm)
-              e=(HT*abs(dt)+HQ*abs(dq)+second)*(1+1.e-10)+1.e-10*(mass+HT*(kt@tm)+HQ*(kq@qm))+1.e-40
-              return val-e,val+e
-          def scan(J,I,bad):
-              nt=64;nq=32;todo=np.array([(i,j) for i in range(nt) for j in range(nq)],dtype=np.int64)
-              seen=0;minN=1e100;maxK=0.;logs=[]
-              for depth in range(13):
-                  later=[]
-                  # Batch by time rows to avoid materializing a fine full rectangle for sparse descendants.
-                  for i in np.unique(todo[:,0]):
-                      q=todo[todo[:,0]==i,1]
-                      def bb(a):return [w.ravel() for w in bounds(a,np.array([i]),q,nt,nq)]
-                      sl,sh=bb(J[2]);nl,nh=bb(J[3]);al,ah=bb(I[0]);bl,bh=bb(I[1]);xl,xh=bb(I[2]);yl,yh=bb(I[3])
-                      mag=np.maximum(nl,-nh);pos=(mag>1.e-12)&(al>1.e-12)&(bl>1.e-12)
-                      with np.errstate(divide='ignore',invalid='ignore'):
-                          k=np.maximum(abs(xl),abs(xh))*np.maximum(abs(yl),abs(yh))*sh/(al*bl*np.sqrt(np.maximum(0.,bl))*mag)*(1+1e-10)+1e-10
-                      # If the strict inherited gate already has a point counterexample, still certify nonzero turning everywhere.
-                      ok=pos if bad is not None else pos&(k<3.0229)
-                      if np.any(ok):minN=min(minN,float(np.min(mag[ok])));maxK=max(maxK,float(np.max(k[ok])))
-                      for h in q[~ok]:later.extend([(2*i+a,2*h+b) for a in (0,1) for b in (0,1)])
-                      seen+=len(q)
-                  logs.append([depth,seen,len(later)//4,minN,maxK]);print('CURVE_BOX',logs[-1],flush=True)
-                  if not later or len(later)>1600000 or depth==12:break
-                  todo=np.array(later,dtype=np.int64);nt*=2;nq*=2
-              return logs
-          def run(s):
-              J,I,den,bad,worst=evaluate(s);n=8192;k=np.arange(len(den));co=cosines(n)
-              dm=float(np.min(co[np.outer(2*np.arange(n)+1,k)%(4*n)]@den))
-              dm-=float(np.dot(k,abs(den)))*np.pi/(2*n)*(1+1e-10)+1e-10*abs(den).sum()+1e-43
-              assert dm>0.
-              costs=[]
-              for v in J[:2]:
-                  hh=np.arange(v.shape[1])
-                  costs.append([float((np.sum(abs(v)*(2*hh)**j)*(1+1e-10)+1e-38)/dm**2)*(1+1e-10)+1e-36 for j in range(3)])
-              logs=scan(J,I,bad)
-              data=dict(slab=s,cost=costs,den=dm,bad=bad,worst=worst,boxes=logs)
-              p=Path('waist-second-%d.json'%s);p.write_text(json.dumps(data,allow_nan=False))
-              print('WAIST_LAW',s,costs,bad,worst,logs[-1],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(int(sys.argv[1]))
-          WAISTLAW
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
-          python -u waistlaw.py ${{ matrix.slab }}
+          cat > signed_gauss.py <<'GAUSS'
+          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
+          from pathlib import Path
+          import json,hashlib,sys
+          import numpy as np
+          import whole as H
+          def halve(w,M):
+              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
+              while len(w):
+                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
+                  d=w[1:]+w[:-1]
+                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
+              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
+          def matrices(w,depth):
+              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
+              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
+              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
+              return [m for v,m in ms]
+          def lo(x):return np.nextafter(x,-np.inf)
+          def hi(x):return np.nextafter(x,np.inf)
+          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
+          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
+          def prod(a,b):
+              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
+              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
+          def sq(a):
+              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
+          def dot(a,b):
+              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+          def cross(a,b):
+              l=[];h=[]
+              for i,j in ((1,2),(2,0),(0,1)):
+                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
+                  l.append(v[0]);h.append(v[1])
+              return np.stack(l,-1),np.stack(h,-1)
+          levels=[0.,1./8192,1./2048,1./512,1./256,1./128,1./64,7./256,.027361,1./32,3./64,1./16]
+          def mulc(a,c):return prod(a,(float(c),float(c)))
+          def single(l,h,side,target):
+              jets=[(l[:,j,:],h[:,j,:]) for j in range(6)]
+              d,e,dd,de,ee=jets[1:];n=cross(d,e);A,B,C=[dot(n,v) for v in (dd,de,ee)]
+              E=dot(d,d);F=dot(d,e);G=dot(e,e);delta=sub(sq(B),prod(A,C))
+              ns=sq(n);ar=add(add((ns[0][:,0],ns[1][:,0]),(ns[0][:,1],ns[1][:,1])),(ns[0][:,2],ns[1][:,2]))
+              area=hi(np.sqrt(np.maximum(ar[1],0.)))
+              non=np.zeros(len(l))
+              for u,v in ((1,0),(0,1),(1,1),(1,-1),(2,1),(2,-1),(1,2),(1,-2)):
+                  hv=add(add(mulc(A,u*u),mulc(B,2*u*v)),mulc(C,v*v))
+                  vv=add(add(mulc(E,u*u),mulc(F,2*u*v)),mulc(G,v*v))
+                  lower=np.maximum(0.,np.maximum(hv[0],-hv[1]));den=hi(area*np.maximum(vv[1],1.e-80))
+                  non=np.maximum(non,lo(lower/den))
+              best=np.full(len(l),-1.)
+              if target:
+                  a=(d[0][:,2],d[1][:,2]);b=(e[0][:,2],e[1][:,2])
+                  good=(delta[0]>0)&(np.maximum(C[0],-C[1])>0.)
+                  for c in levels:
+                      U=add(prod(sub(a,mulc(E,c)),C),mulc(prod(G,A),c))
+                      V=add(prod(sub(b,mulc(F,2*c)),C),mulc(prod(G,B),2*c))
+                      T=sub(prod(U,C),prod(V,B))
+                      top=hi(np.maximum(abs(V[0]),abs(V[1]))*hi(np.sqrt(np.maximum(delta[1],0.))))
+                      yes=good&(T[0]>top)
+                      best[yes]=c
+              return np.column_stack((non,best,delta[0],delta[1]))
+          def run(shard):
+              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);wa=np.array([a[0] for a in angles]);f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
+              am=[[matrices(v,d) for v in wa] for d in (1,2)];tm=[matrices(v,3) for v in wt];out=[];keys=[]
+              for side,(r,body) in enumerate(((x,U),(y,V))):
+                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:cor=v['bounds'].copy()
+                  for j in range(shard,len(r)-1,8):
+                      for t in range(3):
+                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr);rm=matrices(wr,1);A=np.empty((12,26,51,nr,6,3))
+                          for c in range(3):
+                              for k in range(6):
+                                  tab=g if (c==1)^(k in (2,4)) else f
+                                  A[:,:,:,:,k,c]=(a[:,:,k,c]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
+                          assert np.max(abs(A))<100 and np.min(wt[t])*np.min(wa)*min(wr)>1.e-12
+                          for q in range(12):
+                              ar=A[q].reshape(26,51,nr,18)
+                              target=(side==0 and 40<=j<=205)
+                              for ia,M in enumerate(am[int(target)][q]):
+                                  B=np.einsum('ij,tjrs->tirs',M,ar,optimize=True)
+                                  for ir,R in enumerate(rm):
+                                      C=np.einsum('ij,tqjs->tqis',R,B,optimize=True)
+                                      l=C.min(axis=(1,2));h=C.max(axis=(1,2))
+                                      raw=[]
+                                      for u,P in enumerate(tm[t]):
+                                          raw.append((8*t+u,u//2,(P@l).min(axis=0),(P@h).max(axis=0)))
+                                      if t==0:raw.append((-1,0,l[0],h[0]))
+                                      if t==2:raw.append((24,3,l[-1],h[-1]))
+                                      ls=[];hs=[]
+                                      for it,u,ll,hh in raw:
+                                          ll=ll.reshape(6,3).copy();hh=hh.reshape(6,3).copy()
+                                          # R2245 common old Cartesian control allowance is 5.2e-8; enlarge for every positive matrix contraction.
+                                          ll-=8.e-8;hh+=8.e-8
+                                          # R2151 all-time all-material Euclidean displacement from R2118.
+                                          ll[0]-=.000670496;hh[0]+=.000670496
+                                          ll[1:]=lo(ll[1:]+cor[0,4*t+u,j,q]);hh[1:]=hi(hh[1:]+cor[1,4*t+u,j,q])
+                                          ls.append(ll);hs.append(hh);keys.append([side,j,ir,q,ia,it])
+                                      out.extend(single(np.array(ls),np.array(hs),side,target))
+                      if j%24==shard:print('GAUSS_RADIAL',shard,side,j,len(out),flush=True)
+              K=np.array(keys,dtype=np.int16);v=np.array(out);assert len(K)==len(v) and np.isfinite(v).all()
+              stem='physical-crossing-%02d'%shard;np.savez_compressed(stem+'.npz',key=K,val=v,rx=x,levels=np.array(levels))
+              print('GAUSS_WORD',shard,len(K),np.min(v[:,0]),np.sum(v[:,0]<=0.),np.sum(v[:,1]>=0.),hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest())
+          if __name__=='__main__':run(int(sys.argv[1]))
+          GAUSS
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
+          python -u signed_gauss.py ${{ matrix.part }}
       - uses: actions/upload-artifact@v4
         with:
-          name: waist-second-${{ matrix.slab }}
-          path: ${{ runner.temp }}/data/waist-second-*.json
+          name: physical-crossing-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/physical-crossing-*.npz
+  summary:
+    runs-on: ubuntu-latest
+    needs: science
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-crossing-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Find complete certified height bands and native material sign annuli
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'REPORT'
+          from pathlib import Path
+          import hashlib,json,numpy as np
+          ps=sorted(Path('.').glob('physical-crossing-*.npz'));assert len(ps)==8
+          K=[];V=[]
+          for p in ps:
+              with np.load(p,allow_pickle=False) as a:K.append(a['key'].copy());V.append(a['val'].copy());x=a['rx'].copy();levels=a['levels'].copy()
+          k=np.concatenate(K);v=np.concatenate(V);assert len(k)==len(np.unique(k,axis=0)) and (v[:,0]>=0.).all()
+          report=[]
+          def intervals(mask):
+              z=np.r_[False,mask,False];return [(int(a),int(b)) for a,b in zip(np.flatnonzero(z[1:]&~z[:-1]),np.flatnonzero(z[:-1]&~z[1:]))]
+          out=[]
+          for sel in [-2,-1,*range(24),24]:
+              pick=(k[:,5]>=0)&(k[:,5]<24) if sel==-2 else k[:,5]==sel
+              kk=k[pick];vv=v[pick]
+              side_stats=[]
+              for side in (0,1):
+                  a=kk[:,0]==side;w=vv[a,0];ix=np.argsort(w)[:5];side_stats.append([len(w),float(w.min()),int((w<=0).sum()),kk[a][ix].tolist()])
+              radial=np.full(2*(len(x)-1),-1.)
+              relevant=(kk[:,0]==0)&(kk[:,1]>=40)&(kk[:,1]<=205)
+              ss=2*kk[relevant,1]+kk[relevant,2];u=vv[relevant,1]
+              for i in np.unique(ss):radial[i]=np.min(u[ss==i])
+              # Integer doubled index 2j and 2j+1 mean the two physical halves of the original material interval.
+              rn=np.empty(2*len(x)-1);rn[::2]=x;rn[1::2]=.5*(x[:-1]+x[1:])
+              bs=[]
+              for c in levels:
+                  a=intervals(radial>=c);bs.append([float(c),[[i,j,float(rn[i]),float(rn[j])] for i,j in a]])
+              whole=float(np.min(radial[120:334]))
+              out.append(dict(t=sel,nonflat=side_stats,common=whole,rings=bs))
+              print('ACTUAL_NONFLAT',sel,side_stats,flush=True)
+              print('ACTUAL_CROSSING',sel,whole,[[c,max(rs,key=lambda r:r[3]-r[2]) if rs else []] for c,rs in bs],flush=True)
+          p=Path('physical-crossing-report.json');p.write_text(json.dumps(out,allow_nan=False))
+          print('CROSSING_SHA',len(k),hashlib.sha256(b''.join(p.read_bytes() for p in ps)).hexdigest(),hashlib.sha256(p.read_bytes()).hexdigest())
+          REPORT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-physical-crossing
+          path: ${{ runner.temp }}/data/physical-crossing-report.json
