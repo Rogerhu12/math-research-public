@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-exact-supersingular-mass-of-the-isogeny-translations**](results/R2119-the-exact-supersingular-mass-of-the-isogeny-translations.md) 已证明。超奇异点上一阶同源平移项的范数加权总和恰为 −(ℓ−1)q_p(ℓ)/24，其中 q_p 是 Fermat 商。用 p 同源曲线两支的交点和判别式模单位算出所有 ℓ≠p 的公式。总有一个 ℓ<p 使它非零。
+
 - [**R2119-integrality-from-cross-ramification-and-the-remaining-quadratic-conductor**](results/R2119-integrality-from-cross-ramification-and-the-remaining-quadratic-conductor.md) 已证明。若另一原非裂素数 r≥5 在原大素数 p 的 Cartan 域中分歧，且去 r 后的判别式小于 (pr)^{1/2−η}，则 j 必整。更一般地控制多素数的实际外号乘积。无需各二次域相同，也无需实二次关系。
 
 - [**R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol**](results/R2119-a-single-matrix-transfer-for-the-entire-transverse-smoothed-symbol.md) 已证明。在椭圆曲线平方上，用一张行列式为 p 幂的矩阵推前 Sharifi–Venkatesh 的基本边，得到到任一较低层的整系数转移公式。横向 p 挠偏移的所有平滑符号在任意深度逐值自动为零，不仅其上同调类为零。
