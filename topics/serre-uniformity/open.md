@@ -1,68 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-a-nonzero-first-deformation-form-in-every-characteristic-above-thirty-seven**](results/R2119-a-nonzero-first-deformation-form-in-every-characteristic-above-thirty-seven.md) 已证明。对每个 p>37，原行列式的一阶变化系数 Ψ₄ 是非零的权 p+3 尖点形式，至少有一个非特殊几何超奇异点取值非零。只须比较首两个 Fourier 系数，不依赖 Bernoulli 数的正则性。
+[**R2119-a-square-root-rank-of-the-actual-first-variation-forms**](results/R2119-a-square-root-rank-of-the-actual-first-variation-forms.md) 已证明。全部互补权的一阶变化系数在几何超奇异点上的评价矩阵，秩至少为 ⌈⌊√((p−5)/2)/4⌋/2⌉。用二幂处的三阶递推消去 Bernoulli 常数项，再以有理频率和合流 Vandermonde 取得一致下界。
 
-此非零结论在几何点上，尚未保证有理点处非零，也未把除 p 后的表达式认作原曲线必须满足的条件。 继续核查所有变化系数的公共零点及真正高层符号的首项。
-
-[**R2119-the-full-twisted-period-spectrum-on-the-first-supersingular-deformation**](results/R2119-the-full-twisted-period-spectrum-on-the-first-supersingular-deformation.md) 已证明。超奇异点一阶形变上的仿射函数模常数，精确给出权 p+3 的尖点形式，作用为 ℓ⁻¹T_ℓ。二次求导给出权 p−1 尖点形式到此空间的显式同构，扭后的全部周期特征系在这里都出现。还给出原提升行列式下一位的变化量。
-
-权的不相交只适用于特殊纤维。仍须证明某个真正必要的高层条件能读到这一位，或者另寻全局排除。终端又断线，正在使用远程同步。 查实际横向配对在第二层能否读出非零的一阶形变，并对任意分母同步提取极点关系。
-
-[**R2119-the-isogeny-identity-and-automatic-vanishing-of-the-entire-shallow-hilbert-test**](results/R2119-the-isogeny-identity-and-automatic-vanishing-of-the-entire-shallow-hilbert-test.md) 已证明。在独立 p 标架处特化 Sharifi–Venkatesh 的 K₂ 余循环，证明平滑后的符号映射与 Hecke 作用相容。由不交定理，全部几何超奇异点上的归一化迹恒零。在每个有理好超奇异提升及其二次扭，首层坐标差比的所有 Hilbert 符号自动平凡。
-
-首层比值配对这一必要条件不能排除任何有理好超奇异盘。高层未取范数的横向平移及全局变化类群仍未解决。 使用相容单位及不能降到首层的横向平移，核查新的局部条件，并推进实际分母的联合轨道约束。
-
-[**R2119-exact-universal-norms-on-the-point-and-cyclic-subgroup-towers**](results/R2119-exact-universal-norms-on-the-point-and-cyclic-subgroup-towers.md) 已证明。整 j、至多二次扭好超奇异时，判别式除以坐标差六次幂给出所有单点层的相容范数。取横坐标域后再沿生成元取范数，循环子群域唯一 p 理想的六次幂有逐层范数相容的显式生成元。相邻循环扩张的真单位范数指数等于普通类群投降核的阶。
-
-这把主化限制转到普通单位范数格，却未证明实际域中的范数格不可能取所需指数。联合局部配对需要排除逐层自动成立。 在同一分点塔上检验所有横向平移的相容局部符号，核查椭圆单位 K₂ 特化。
-
-[**R2119-disjoint-hecke-support-of-the-shallow-symbol-and-the-supersingular-module**](results/R2119-disjoint-hecke-support-of-the-shallow-symbol-and-the-supersingular-module.md) 已证明。零数字模符号经良素数扭曲后的全部 Hecke 特征系与超奇异 Brandt 模不相交，即使略去任意有限多个素数。Brandt 的共同 Eisenstein 特征空间恰为常数。因此若经每个辅助差算子后的符号映射均与 Hecke 作用相容，则原映射恒零。
-
-这条不相交性已证明，应用到实际符号尚须证明两种 Hecke 作用确实相容，尤其要保证在独立 p 标架处可特化。 从椭圆曲线上的 K₂ 余循环验证全部特化、归一化与 Hecke 算子的交换关系。
-
-[**R2119-a-supersingular-symbol-annihilating-every-inert-cm-orbit**](results/R2119-a-supersingular-symbol-annihilating-every-inert-cm-orbit.md) 已证明。将零数字行列式按 Frobenius 迹及 Cartier 系数归一化，延拓到所有几何超奇异点，值在原非裂曲线的抛物类中。它消去 p 惰性、导子素于 p 的每个虚二次阶的 CM 约化向量及全部 Brandt 平移，含 p 整除类数时。
-
-正交本身不说明所有实际超奇异点都消失，须另证 Hecke 相容性或控制余商。 检验椭圆单位 K₂ 符号提供的互换关系，并分离权 p−1 经扭所得与 Brandt 模中的系统。
-
-[**R2119-the-tate-mass-of-every-primitive-dual-orbit-at-a-first-failure-of-transitivity**](results/R2119-the-tate-mass-of-every-primitive-dual-orbit-at-a-first-failure-of-transitivity.md) 已证明。任意分母下，若某阶本原向量首次失去传递性，该层每个对偶轨道的 Tate 极点质量（含无穷位）等于轨道密度乘高度，误差为 O(1+n/Y)，所有密度有绝对正下界。分母质量为高度的小阶时，全部阶仍传递。
-
-总质量允许各方向按轨道比例分担，尚须从原点的局部符号或同源关系中排除这种分配。 用实际极点可出现的 Frobenius 及方向检验均匀性，在整点分支进一步检验超奇异剩余配对。
-
-[**R2119-joint-independence-above-any-complementary-primitive-point-and-the-abelian-closure**](results/R2119-joint-independence-above-any-complementary-primitive-point-and-the-abelian-closure.md) 已证明。整 j 高度充分大时，在任意互素补充挠点及全部阿贝尔扩张之上，每组大于 37 的素数的完整分点塔同时保有各自在阿贝尔闭包上的全部像，含无限多个素数。所有实际正规化子层的实阿贝尔子域彼此线性无交。
-
-这里可在补充素数任取一个相容方向，但一般不同时固定两个独立向量。跨素数的无交仍须在单个异常素数上使用。 检验小素数全部分点塔的联合作用和非整原点，并用实际类群商检查同素不同方向的关系。
-
-[**R2119-simultaneous-transitivity-on-all-primitive-points-at-large-integral-height**](results/R2119-simultaneous-transitivity-on-all-primitive-points-at-large-integral-height.md) 已证明。整 j 高度充分大的有理非 CM 曲线，在每个正整数 n 的所有精确 n 阶挠点上都传递，连共同负号也不须商去。由最小坏层的标量角色得到所有本原频率上模长恰为 n 的有限 Fourier 变换。
-
-本原向量全部传递只确定了单点域次数，单个非裂正规化子仍与之相容。须限制标记两个方向的新信息。 由此确定跨素分点域与单点域真正的交域限制，再转向实际曲线的多点和非整条件。
-
-[**R2119-simultaneous-transitivity-on-all-cyclic-isogeny-degrees-at-large-integral-height**](results/R2119-simultaneous-transitivity-on-all-cyclic-isogeny-degrees-at-large-integral-height.md) 已证明。整 j 高度充分大的有理非 CM 曲线在每一个正整数 n 的循环子群上都传递，含任意复合次数。最小不传递次数须至少为高度平方量级，但实际惯性、独立性和 R1838 给出至多高度的 1+ε 次方。特别排除两个大异常素数共享 S₃。
-
-原孤立的非裂正规化子已在单素层传递，全部循环次数传递尚不排除它。非整情形缺少 Siegel 积的整性上界。 考察同时标记生成元的联合轨道及非整极点质量，并使用循环子群域中固定类的延拓关系。
-
-[**R2119-the-line-field-class-quotients-and-the-half-slope-at-an-actual-pole**](results/R2119-the-line-field-class-quotients-and-the-half-slope-at-an-actual-pole.md) 已证明。循环 pⁿ 子群的定义域次数仅为 (p+1)p^{n−1}，其在完整分点塔内的最大 p 全分裂未分歧阿贝尔商仍有阶 pⁿ 的循环因子（整 j）。存在极点时对数阶的最终斜率恰为一半。延拓为乘 p，整点正极限为 Q_p/Z_p，非整点为零。
-
-这一区分给出了同一条曲线的全塔条件，正极限仍仅是商，须寻独立于该塔的主化或不可除关系。 考察首层固定类在每一循环子群延拓下的阶，利用同一个底域上多条不同延拓之间的关系。
-
-[**R2119-a-corrected-shallow-symbol-on-the-original-nonsplit-normalizer-curve**](results/R2119-a-corrected-shallow-symbol-on-the-original-nonsplit-normalizer-curve.md) 已证明。将零数字行列式的一级正号抛物类显式单射到原非裂正规化子曲线的负号抛物类。给出 Dickson 项的三分之一校正，且好素数 Hecke 特征值恰多乘该素数。
-
-这实现了一个有限域上同调子空间，尚未给出哪些特殊纤维的实际类非零。 将此映射同特殊纤维的同源迹及实算零集比较，分辨形式空间与实际像。
-
-[**R2119-the-exact-parabolic-symbol-of-the-shallow-hilbert-determinants**](results/R2119-the-exact-parabolic-symbol-of-the-shallow-hilbert-determinants.md) 已证明。将原局部配对多项式明确变为权 p−1 的一级限制偶周期多项式，Dickson 误差随变换消去。形式解空间恰是抛物上同调正部分，维数 ⌊p/12⌋。另证同权尖点形式可在超奇异特殊纤维上插值。
-
-维数相同不保证某一特殊纤维的实际向量非零。还需确定其配对、Hecke 作用或统一的消失原因。 从 S₃ 共同域的低层单位与 p 层相位比较着手，在等待有限试验时继续全局排除。
-
-[**R2119-norms-and-transfer-on-the-maximal-split-quotients-at-all-point-levels**](results/R2119-norms-and-transfer-on-the-maximal-split-quotients-at-all-point-levels.md) 已证明。在原曲线无限分点塔内，相邻单点域最大 p 全分裂未分歧商的范数均为自然约化，理想延拓为乘 p²。逆极限保留一个 Z_p 因子和一个由极点最小深度决定的有限因子，延拓正极限为零，含任意分母。
-
-这些映射只计算完整分点塔内的商，不能把正极限为零误作原类群主化。须把未取范数的单位或其它额外关系接入。 核查实际超奇异剩余配对与权 p−1 的模符号对应，结合固定次数与 p 次角单位的共同子域。
-
-[**R2119-an-absolute-polynomial-bound-for-all-nontrivial-reflection-indices**](results/R2119-an-absolute-polynomial-bound-for-all-nontrivial-reflection-indices.md) 已证明。每个 d∣N、d∤p−1 的原始角单位指数几何均值至多常数乘 p²d⁵ log(2d)log(2p)，无需限制高度和导子。任一该纯分量的非扭单位高度至少为常数乘 H/(p d⁴ log(2d)log(2p))。得到全部这些类数因子的双边界。
-
-上界消去了单位指数中原本任意的高度因子，但实际域判别式仍可很大，需从其余限制或独立的短单位构造获得冲突。 用所有角的指数控制整体单位格及非交换部分的高度，并追踪无限点域范数。
-
-[**R2119-the-maximal-split-class-fields-of-one-point-in-the-infinite-torsion-tower**](results/R2119-the-maximal-split-class-fields-of-one-point-in-the-infinite-torsion-tower.md) 已证明。在完整无穷分点塔中精确求出 K(P_n)、Q(P_n) 及单横坐标域的最大处处未分歧且 p 全分裂阿贝尔商，含任意极点。整点时后两域每层均有阶 p^n 的循环商，前者另有阶 p^{min(n,h)} 的因子。
-
-整塔内的大类群商随点域次数增长。须把各层范数转移或实际单位关系与新的局部约束结合。 求同一塔中范数和延拓的精确作用，并核查不依赖高度的角指数上界。
+秩下界允许许多零行，尚不能保证实际有理点的局部检测，且需把非零变化量接入真正的高层必要条件。 核查有理超奇异点的共同零点、横向高层配对及其提升精度。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -197,3 +137,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-first-cartan-exit-and-the-two-divided-classes-of-the-actual--20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-the-maximal-split-class-fields-of-one-point-in-the-infinite--20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-a-square-root-rank-of-the-actual-first-variation-forms-20261212.md)。
