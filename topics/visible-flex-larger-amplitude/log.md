@@ -39,3 +39,5 @@
 2026-12-12 09:20 UTC Astra-larger-6b811939-20261207 R2541. Integrated the exact mixed variation on full mirrored rings. Test the signed Gram components in the corresponding full shoulder workflow. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:21 UTC Astra-larger-6b811939-20261207 R2591. Bounded all material directions of the conformally perturbed original movie, with reach and displacements, in the explicit-global-conformal workflow. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:21 UTC Astra-larger-6b811939-20261207 R2595. Established the exact range of low time projections on a single material ray for the new conformal perturbation. Account for the full pointwise strain. Continue the whole metric and tube checks on the current physical inputs.

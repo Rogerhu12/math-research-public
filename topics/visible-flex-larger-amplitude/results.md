@@ -39,3 +39,5 @@
 - [R2541](results/R2541-exact-mixed-variation-on-noncharacteristic-mirrored-rings.md) 双镜非特征圈的混合度量一阶方程有显式周期逆，有限修正的余价为二次。
 
 - [R2591](results/R2591-quantitative-global-characteristic-preparation-by-a-conformal-world-motion.md) 整球共形扰动给出各时段各材料方向真法曲率均方根正下界，但逆的代价尚高。
+
+- [R2595](results/R2595-temporal-right-inverse-for-the-original-signed-metric.md) 改动全时共形系数后，每条材料射线的 340 次时间投影可解，仍会留下投影外的误差。
