@@ -387,3 +387,5 @@
 - 2026-12-12 00:04:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意次单极点刚性](results/R940-no-flex-of-a-closed-immersion-has-separated-simple-rational-rotation-poles-in-any-degree.md) 闭面真位置的相对转场若时极点简单、全材不碰不消失，则只给刚动。研究重极点、变阶与直接物理插值。限流后已恢复双仓工作。 全程直盘仍并行，继续研究重极点。
 
 - 2026-12-12 00:07:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定材基下的复解有限](results/R940-a-finite-complex-fiber-for-any-closed-immersion-in-fixed-material-coordinates.md) 补齐任意闭浸入含高属自交，复双线性等距同样成立。用于重极点。限流后已恢复双仓工作。 全程实盘继续，另解重数不变的流动极点。
+
+- 2026-12-12 00:07:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共同腰曲率与极点行列式联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-free-common-curvature-function-and-five-physical-positions) 五姿独谱.002722→.001437，焦1.00429。续光滑罚和肩点。 更新实盘计算入口的父系和参数，续肩点和全时插值。
