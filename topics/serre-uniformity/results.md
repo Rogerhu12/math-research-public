@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-many-even-minima-and-long-free-theta-depths-in-the-actual-negative-genus**](results/R2119-many-even-minima-and-long-free-theta-depths-in-the-actual-negative-genus.md) 已证明。固定 1/4<u<1/2，实际原三维簇有 p^{u+o(1)} 个不同主极化，二元最小值为 2m、p^u<m≤2p^u，并且原自由比值在共同位置的首项深度 A 与 p^{1−u} 同阶。以 Burgess 和固定模八特征的卷积在指定的负属中数原始理想，无小分裂素数假设。
+
 - [**R2119-a-uniform-logarithmic-mass-bound-for-all-nonsplit-product-primes**](results/R2119-a-uniform-logarithmic-mass-bound-for-all-nonsplit-product-primes.md) 已证明。每个原自由交换比值在 q>7、q≠p 的超奇异可分解处满足 |v_q(R)| log q≤32 log(p/2)，且 q³>p/2 时只有 0、±16、±32。连同普通结果，全部非全分裂处的绝对对数赋值总量为 O(p)，不依赖原高度。
 
 - [**R2119-boundedly-many-actual-fields-per-logarithmic-scale-above-the-quarter-power**](results/R2119-boundedly-many-actual-fields-per-logarithmic-scale-above-the-quarter-power.md) 已证明。对每个固定 ξ,c>0，在 X^c≤D≤X 上至多 O_{ξ,c}(1) 个实际虚二次判别式可有增强乘积 ≥D^{1/4+ξ}，截至 X 总数 O_ξ(1+log log X)。用长区间素数上的 Selberg 权正交与理想卷积的整函数极限证明任意固定对数区间上大二次素数偏差的有界例外数。
