@@ -481,3 +481,5 @@
 - R940 已证明 [掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。
 
 - [Shared and oppositely signed support changes on Gauss sheets of a torus](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md). The full tensor difference restricts the common metric scale to at most two candidates on a regular pair with invertible Sylvester operator. A signed change across protected material cuts keeps the area condition linear.
+
+[六步物理与材料联解球的完整法管](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#full-requested-tube-for-the-six-step-physical-sphere)。同一实物全时嵌入及 reach≥D₀/10，同末双签>2.13450544/2.61264970、去标>.21624，65钟张量谱.25864015，固定共同g的精化待解。
