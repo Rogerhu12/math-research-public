@@ -12,7 +12,7 @@ jobs:
     timeout-minutes: 290
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 2
       matrix:
         section: [1,2,6]
 
@@ -211,19 +211,6 @@ jobs:
                   new=project(r+times(lam,B),D0,np.zeros(len(r)))
                   load=np.where((abs(uncon)>limit)[:,None,None],new,load)
               return load+times(lam,B)
-          def fitdirection(G,f,r,D,floor,target,weight):
-              H,_=G.normal(f,weight)
-              sol=inverse(H+4.e-12*sp.diags(np.maximum(H.diagonal(),1.e-9)));del H
-              mark=C.fixed_mark(G);v=sol(mark);den=mark@v;assert den>0.
-              wave=frobenius(r,D);aux=C.clip(r+wave,target);dual=np.zeros_like(r)
-              for i in range(52):
-                  z=sol(adj(G,f,weight[:,None,None]*(aux-dual-r-wave)));z-=v*((mark@z)/den)
-                  h=r+C.linear(f,G,z);wave=frobenius(h+dual-aux,D)
-                  aux=C.clip(h+wave+dual,target);dual+=h+wave-aux
-              del sol;gc.collect()
-              return 1.e-6*z
-          
-          
           def unit(J0):
               F=J0.reshape(-1,6,3);P=F[:,0];d=np.linalg.norm(P,axis=1);assert min(d)>.15
               n=P/d[:,None];res=np.zeros_like(F);res[:,0]=n
@@ -260,60 +247,123 @@ jobs:
               for h,l,k in ((1,1,3),(1,2,4),(2,2,5)):
                   v[...,k,:]+=n[...,0,:]*f[...,k,None]+n[...,h,:]*f[...,l,None]+n[...,l,:]*f[...,h,None]
               return v
+          def smoothloads(r,D,floor,wall,eps):
+              lo,hi,aa,bb,k,on,L,U=D
+              v=np.maximum(0.,-L*U)
+              g=np.clip((v-wall)/wall,0.,1.)
+              g=g**3*(10.+g*(-15.+6.*g))*on
+              base=floor*g*g
+              rr=r+base[:,None,None]*(aa+bb)
+              x=-np.trace(rr,axis1=1,axis2=2)
+              s=.5*(x+np.hypot(x,eps))
+              raw=-dot(lo,(rr@hi[:,:,None])[:,:,0])/np.maximum(k,1.e-16)
+              # Rationalized difference gives a smooth odd allocation, with |delta| <= s.
+              norm=np.hypot(raw+s,eps)+np.hypot(raw-s,eps)
+              d=s*(2.*raw/np.maximum(norm,1.e-200))
+              a2=base+.5*(s+d)*g*g;b2=base+.5*(s-d)*g*g
+              return r+a2[:,None,None]*aa+b2[:,None,None]*bb
+          
+          
+          def actual(sh,G,z):
+              x,y,q=G.coords;nx,ny,nq=sh;row=0;K=np.zeros((len(x)+len(y),len(q),6,3))
+              for h in range(3):
+                  R,pol=C.pj.radial(nx,ny,h,x,y);A=C.pj.angular(nq,q,h)
+                  nr=R[0][0].shape[1];na=A[0].shape[1];Z=z[row:row+nr*na].reshape(nr,na);row+=nr*na
+                  u=z[row:row+len(pol)];row+=len(pol)
+                  def one(d,e):
+                      rr,p=R[d];v=C.pj.harmonic(q,np.array([m for g,m in pol]),h,e)
+                      return (rr@Z)@A[e].T+(p*u)@v.T
+                  tab=[one(d,e) for d,e in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
+                  if y[0]==0.:
+                      k=len(x);tab[2][k]=tab[4][k];tab[4][k]=.5*one(2,1)[k];tab[5][k]=tab[3][k]+.5*one(2,2)[k]
+                  K[:,:,:,h]=np.stack(tab,axis=-1)
+              assert row==len(z)
+              rows=K[len(x):];keep=y>0;r=y[keep,None,None];d=rows[keep].copy()
+              rows[keep,:,2]=d[:,:,2]/r;rows[keep,:,4]=d[:,:,4]/r-d[:,:,2]/(r*r);rows[keep,:,5]=d[:,:,5]/(r*r)+d[:,:,1]/r
+              return K
+          def scalar_basis(G,P,centres,R):
+              pos=P[:,:,0].reshape(-1,3);f0=C.tangent(G,P);sh=(len(pos),len(centres));M=[sp.csr_matrix(sh) for i in range(3)]
+              for s,I,J,rv in geometry(pos,centres,R):
+                  dx=pos[I]-s*centres[J];e=dot(dx,f0[I,0]);d=dot(dx,f0[I,1]);v=(-56./3)*(5*rv+1)*(1-rv)**5/(R*R)
+                  for j,y in enumerate((value(rv),v*e,v*d)):M[j]+=sp.coo_matrix((y,(I,J)),shape=sh).tocsr()
+              return M
+          def scale(u,x):return u.multiply(x[:,None]).tocsr()
+          def njac(G,f,gn,mats):
+              P=gn[:,:,0].reshape(-1,3);N=C.tangent(G,gn);u,v=dot(f[:,0],P),dot(f[:,1],P)
+              a,b,c=mats
+              return [scale(a,2*dot(f[:,0],N[:,0]))+scale(b,2*u),
+                      scale(a,dot(f[:,0],N[:,1])+dot(f[:,1],N[:,0]))+scale(b,v)+scale(c,u),
+                      scale(a,2*dot(f[:,1],N[:,1]))+scale(c,2*v)]
+          def wmap(NJ,z):
+              x,y,h=[v@z for v in NJ]
+              return np.stack((x,y,y,h),axis=1).reshape(-1,2,2)
+          def rhs(G,f,NJ,Y):
+              b=NJ[0].T@Y[:,0,0]+2.*(NJ[1].T@Y[:,0,1])+NJ[2].T@Y[:,1,1]
+              return np.r_[adj(G,f,Y),b]
+          def normal(G,f,NJ,weight):
+              H=None
+              for l in range(0,len(f),1400):
+                  z=slice(l,min(l+1400,len(f)));w=np.sqrt(weight[z]);group=[]
+                  for h,(dx,dq) in enumerate(zip(G.dr,G.dq)):
+                      r=f[z,0,h];q=f[z,1,h];A=dx[z];T=dq[z]
+                      group.append(sp.vstack((scale(A,2*r*w),scale(A,2**.5*q*w)+scale(T,2**.5*r*w),scale(T,2*q*w)),format='csr'))
+                  group.append(sp.vstack((scale(NJ[0][z],w),scale(NJ[1][z],2**.5*w),scale(NJ[2][z],w)),format='csr'))
+                  J0=sp.hstack(group,format='csr');local=J0.T@J0
+                  H=local if H is None else H+local
+              return H.tocsc()
+          def fitphysical(G,f,D,r,gn,basis,target,weight):
+              NJ=njac(G,f,gn,basis);H=normal(G,f,NJ,weight)
+              mark=np.r_[C.fixed_mark(G),gn[0,0,0,0]*basis[0].getrow(0).toarray().ravel()]
+              inv=inverse(H+3.e-11*sp.diags(np.maximum(H.diagonal(),1.e-8)));del H;v=inv(mark);den=mark@v;assert den>0
+              floor=np.zeros(len(f));wave=project(r,D,floor);aux=C.clip(r+wave,target);dual=np.zeros_like(r)
+              for k in range(65):
+                  z=inv(rhs(G,f,NJ,weight[:,None,None]*(aux-dual-r-wave)));z-=v*((mark@z)/den)
+                  lin=C.linear(f,G,z[:G.n])+wmap(NJ,z[G.n:]);h=r+lin
+                  wave=project(h+dual-aux,D,floor);aux=C.clip(h+wave+dual,target);dual+=h+wave-aux
+              return 1.e-6*z[:G.n],1.e-6*z[G.n:],lin
           def stats(G,F):
-              v,D=shape(G,F);r=C.residual(v);s=radius(r);wv=radius(exact(r,D,np.zeros(len(r)))[0]);jv,lam=jointideal(r,D)
-              return [float(1000*max(s)),float(1000*max(wv)),float(1000*max(radius(jv))),float(C.curvature(F)),float(np.max(abs(lam)))]
+              f,D=shape(G,F);r=C.residual(f);z=np.zeros(len(r));v=radius(exact(r,D,z)[0])
+              return [float(1000*np.max(radius(r))),float(1000*np.max(v)),float(1000*np.max(radius(smoothloads(r,D,0.,.0001,.00000005)))),float(C.curvature(F))]
           def run(section):
               with np.load(next(Path('fresh').glob('new-field-2-*.npz')),allow_pickle=False) as d:
                   sh=tuple(d['shape']);kn=[d[k].copy() for k in ('x','y','q')];prior=d['coeff'].copy();t=float(d['time']);b=d['b'].copy()
               L,curve,L4,path=T.geometry();A.install(sh,kn)
               G=C.ap.Atlas(sh,3,.416);OG=C.set_reference(G,L);x,y,q=G.coords;DG=S.Operator(x,y/S.geom.R,q,L4,74,40)
               B,OB,DB=J.grid(J.coords(313,209,223,.939),L,L4)
-              g=U.baseline(G,OG,DG,L,curve,L4,path,t,b);j=U.baseline(B,OB,DB,L,curve,L4,path,t,b)
-              A.install(sh,kn);g+=C.physical(sh,G,0.,prior);j+=C.physical(sh,B,0.,prior)
-              P=OG.baseline(0.)+OG.real(curve(0.));Q=OB.baseline(0.)+OB.real(curve(0.));gref=g.copy();jref=j.copy()
-              zs=np.zeros_like(prior);hist=[];bank={};best=np.inf;bestz=zs.copy()
-              for step in range(6):
-                  f,D=shape(G,g);r=C.residual(f);jr,l=jointideal(r,D);energy=radius(jr)
-                  att=stats(B,j);hist.append(att)
-                  print('JOINT_SIGNED',section,step,t,att,flush=True)
-                  if att[2]<best:best=att[2];bestz=zs.copy()
-                  if step==5:break
-                  weight=np.ones(len(r)) if step<2 else .08+.92*(energy/max(max(energy),1.e-16))**min(2*step,8)
-                  dz=fitdirection(G,f,r,D,None,.33*max(energy),weight)
-                  inc=C.physical(sh,G,0.,dz);df=C.tangent(G,inc);scores=[]
-                  for a in (0.,.0625,.125,.25,.5,.75,1.,1.25):
-                      if C.curvature(g+a*inc)<3.018:scores.append((max(radius(jointideal(C.residual(f+a*df),D)[0])),-a))
-                  cost,neg=min(scores);a=-neg;zs+=a*dz;g+=a*inc;j+=a*C.physical(sh,B,0.,dz)
-              g=gref+C.physical(sh,G,0.,bestz);j=jref+C.physical(sh,B,0.,bestz)
-              orientG,normal=orient(g);orientB,nB=orient(j);coords=P[:,:,0,:].reshape(-1,3)
-              R=.075;cn=cloud(P,R);nz=coefficients(coords,cn,R,orientG[:,None]*normal)
-              gn=unit(evaluate(P,cn,nz,R));hn=unit(evaluate(Q,cn,nz,R))
-              nv=hn[:,:,0,:].reshape(-1,3);error=float(np.max(np.linalg.norm(nv-orientB[:,None]*nB,axis=1)))
-              print('SMOOTH_TRANSVERSE',section,len(cn),error,flush=True)
-              bank=dict(centres_normal=cn,z_normal=nz,r_normal=R,z=bestz,prior=prior)
-              caps=[]
-              for i,R in enumerate((.16,.084,.047)):
-                  f,D=shape(G,g);r=C.residual(f);model,lam=jointideal(r,D);chosen=-.5e-6*orientG*lam
-                  cc=cloud(P,R);cz=scalarfit(coords,cc,R,chosen)
-                  d=applyload(gn,scalarjet(P,cc,cz,R));e=applyload(hn,scalarjet(Q,cc,cz,R))
-                  scores=[]
-                  for a in (0.,.0625,.125,.25,.5,.75,1.):
-                      v=stats(G,g+a*d)
-                      if v[3]<3.021:scores.append((v[1],-a))
-                  a=-min(scores)[1];g+=a*d;j+=a*e
-                  direct=stats(B,j+(1-a)*e);actual=stats(B,j);caps.append([R,len(cc),a,actual,direct])
-                  bank['c%d'%i]=cc;bank['v%d'%i]=a*cz
-                  print('PHYSICAL_SIGNED_GRAPH',section,i,t,R,len(cc),a,actual,direct,flush=True)
-              stem='joint-signed-%02d'%section;np.savez_compressed(stem+'.npz',**bank)
-              report=dict(section=section,t=t,hist=hist,graphs=caps,unit_normal_error=error,sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest())
-              zz=Path(stem+'.json');zz.write_text(json.dumps(report,allow_nan=False))
-              print('JOINT_SIGNED_END',section,t,hist[-1],caps[-1],hashlib.sha256(zz.read_bytes()).hexdigest(),flush=True)
+              F=U.baseline(G,OG,DG,L,curve,L4,path,t,b);J0=U.baseline(B,OB,DB,L,curve,L4,path,t,b)
+              A.install(sh,kn);g=F+actual(sh,G,prior);j=J0+actual(sh,B,prior)
+              P=OG.baseline(0.)+OG.real(curve(0.));Q=OB.baseline(0.)+OB.real(curve(0.))
+              orientG,n=orient(g);orientB,nB=orient(j);coords=P[:,:,0,:].reshape(-1,3)
+              R0=.075;cn=cloud(P,R0);nz=coefficients(coords,cn,R0,orientG[:,None]*n)
+              gn=unit(evaluate(P,cn,nz,R0));hn=unit(evaluate(Q,cn,nz,R0))
+              print('TRANSVERSE_FIELD',section,len(cn),float(np.max(np.linalg.norm(hn[:,:,0,:].reshape(-1,3)-orientB[:,None]*nB,axis=1))),flush=True)
+              bank=dict(normal_centres=cn,normal_z=nz,normal_r=R0,prior=prior,t=t);zs=np.zeros_like(prior);hist=[stats(B,j)]
+              for stage,R in enumerate((.13,.074,.049)):
+                  cc=cloud(P,R);basis=scalar_basis(G,P,cc,R);ws=np.zeros(len(cc))
+                  for it in range(2):
+                      f,D=shape(G,g);r=C.residual(f);energy=radius(exact(r,D,np.zeros(len(r)))[0]);i=2*stage+it
+                      w=np.ones(len(f)) if i<2 else .07+.93*(energy/max(max(energy),1.e-18))**min(i+1,6)
+                      dz,dw,linear=fitphysical(G,f,D,r,gn,basis,.36*max(energy),w)
+                      d=actual(sh,G,dz)+applyload(gn,scalarjet(P,cc,dw,R))
+                      e=actual(sh,B,dz)+applyload(hn,scalarjet(Q,cc,dw,R))
+                      df=C.tangent(G,d);xy=f@np.swapaxes(df,1,2);xy=1.e6*(xy+np.swapaxes(xy,1,2))
+                      scores=[]
+                      for amount in (0.,.0625,.125,.25,.5,.75,1.,1.25):
+                          if C.curvature(g+amount*d)<3.021:
+                              alt=radius(smoothloads(C.residual(f+amount*df),D,0.,.0001,.00000005))
+                              scores.append((float(max(alt)),-amount))
+                      val,neg=min(scores);amount=-neg;g+=amount*d;j+=amount*e;zs+=amount*dz;ws+=amount*dw
+                      audit=stats(B,j);hist.append(audit)
+                      print('PHYSICAL_BLOCK',section,stage,it,t,R,len(cc),amount,float(np.max(abs(xy-linear))),audit,flush=True)
+                  bank['centres%d'%stage]=cc;bank['v%d'%stage]=ws
+              bank['z']=zs;stem='joint-physical-%d'%section;np.savez_compressed(stem+'.npz',**bank)
+              p=Path(stem+'.json');p.write_text(json.dumps(dict(section=section,t=t,hist=hist,sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
+              print('JOINT_PHYSICAL_END',section,t,hist,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':run(int(sys.argv[1]))
           TWOWAVE
           export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
           python -u twowave.py ${{ matrix.section }}
       - uses: actions/upload-artifact@v4
         with:
-          name: joint-signed-${{ matrix.section }}
-          path: ${{ runner.temp }}/data/joint-signed-*
+          name: joint-physical-${{ matrix.section }}
+          path: ${{ runner.temp }}/data/joint-physical-*
