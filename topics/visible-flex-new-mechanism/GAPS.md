@@ -8,6 +8,7 @@
 
 | 实际输入 | 已证范围 | 剩余工作 |
 |---|---|---|
+| JT54 的108段物理三次闭球运动（[前25个半程时段](https://github.com/Rogerhu12/math-research-public/actions/runs/48980295368)、[后29个半程时段](https://github.com/Rogerhu12/math-research-public/actions/runs/48980372333)） | 全时全材457 ppm，466,026,750个正叶、零余；初径<2.98818，整时法管≥.298832，同一时刻两项宏均成立。 | 原位置的两张完整面积已将任何重标的误差严限为>9.09648606 ppm。达到1 ppm须改变物形；当前以保六轴真标的法支撑同时校准真面积、总均曲和三个镜周。 |
 | [单一十八次时间多项式的整时厚球](results/R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) | 全时全材610 ppm，539,939,637个正叶、零余；初径<2.98824、整管≥.298832。真腰两轴之差>.897115241073，[六个同钟真网格](results/R940-six-synchronized-meshes-and-two-simultaneous-witnesses-on-the-degree-eighteen-sphere-motion.md)在t=.99962092同刻给材距>.3000075180D₀、去标>.00004500522D₀，中时去标>.01458523D₀。 | 该固定靶的1 ppm与固定输入加密。用这四个端标、任刚姿对齐时，[单段三次时间多项式的误差必超过2.44 ppm](results/R940-the-four-actual-equator-marks-require-at-least-four-polynomial-time-degrees-at-one-ppm.md)。 |
 | [十八次实球的指定定宽末态](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-specified-terminal-volume-witness-on-the-whole-610-ppm-motion) | 真实初两竖截面积差>2.256920966711。沿单镜固定半宽.00003后，整时全材静靶<610.001 ppm、初径<2.988301、全管≥.2988315；末时材料幅>.3002091D₀、去标距>1.1052×10⁻⁶D₀。 | 该完整电影的全域1 ppm与固定输入精化。 |
 | [十六段三次实闭球与五张同步网格](results/R940-a-whole-late-interval-and-five-synchronized-meshes-for-the-sixteen-cubic-time-spans.md) | 全时全材764 ppm，初径<2.986404，全管≥.298648。在 0<18(1−t)≤.012316 的整个晚区间同刻双宏，右端去标距>.0000520705 D₀。 | 同一固定靶、同一输入把完整路径精化到1 ppm及更高精度。 |
