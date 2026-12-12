@@ -1,6 +1,7 @@
 """Release a common actual initial metric with time-dependent convex combinations of real material points."""
 from pathlib import Path
 import json
+import sys
 
 import numpy as np
 from scipy.optimize import linprog
@@ -235,7 +236,7 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,
     return fit_sections(orig,win,grid,contact,r,folder)
 
 
-def fit_sections(orig,win,grid,contact,r,folder,spatial=None):
+def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None):
     center,width,targetq,signs,labels=design(orig,win['rows'],grid)
     tilt=None
     if spatial is not None:
@@ -259,6 +260,8 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None):
     times=np.unique(np.r_[knots,.5*(knots[:-1]+knots[1:]),[row['t'] for row in hot]])
     folder=Path(folder);folder.mkdir(parents=True,exist_ok=True)
     path=folder/('common-variable-initial-fifth-sphere-from-convex-combinations-of-real-material-chords.json' if spatial is None else 'new-fifth-sphere-with-spatially-local-joint-convex-chord-budgets.json')
+    if polar is not None:
+        path=folder/'fully-separated-paired-variable-fifth-sphere-metric-frames.json'
     doc=dict(ridge_gain=win['gain'],knots=knots.tolist(),centers=center.tolist(),widths=width.tolist(),
              target_material=targetq.tolist(),target_sign=signs.tolist(),exchange=[],independent=[])
     if tilt is not None:doc['weight_linear_axes']=tilt.tolist()
@@ -274,10 +277,12 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None):
     err2=float(np.max(abs((check(h)-2*check(0.)+check(-h))/h**2-a)/(1+abs(a))))
     if max(err1,err2)>1.2e-4:raise ArithmeticError(('actual product six-jet finite difference failed',err1,err2))
     doc['world_jet_difference']=[err1,err2]
+    if polar is not None:
+        doc['unit_circle_oracle_audit']=list(polar.audit())
     rounded=spatial.octant_rows(center,width) if spatial is not None else None
     budget=spatial.temporal_budget(rounded,knots) if spatial is not None else None
     cap=None if spatial is None else .24
-    finite=None if spatial is None else (cap,.50)
+    finite=None if spatial is None or polar is not None else (cap,.50)
     banks=[]
     for turn in range(2):
         q=sec.canonical(grid(16+5*turn,35+10*turn,.263+.419*turn,labels));ref,ws=docfield(q)
@@ -290,9 +295,17 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None):
                 prior=np.maximum(co,0.);price=[]
                 for t in times[times>0]:
                     h=temporal(t,knots);zz=orig(t,q)
-                    addition,mx=finite_exchange(zz,ref,ws,real_targets(t),real_targets(0.),h,prior,cap,.50)
+                    if polar is None:
+                        addition,mx=finite_exchange(zz,ref,ws,real_targets(t),real_targets(0.),h,prior,cap,.50)
+                    else:
+                        addition,stats=polar.cut_bank(sys.modules[__name__],zz,ref,ws,real_targets(t),real_targets(0.),h,prior,.50)
+                        mx=[entry['violation_upper'] for entry in stats]
+                        gap=max(entry['largest_primal_dual_gap'] for entry in stats)
+                        if gap>1.e-8:
+                            raise ArithmeticError(('incomplete full-circle separation',gap))
                     banks.append(addition);price.append(mx)
-                doc.setdefault('complete_two_sided_affine_pencil_exchange',[]).append(dict(round=turn,phase=phase,largest=list(np.max(price,axis=0))))
+                name='complete_two_sided_affine_pencil_exchange' if polar is None else 'complete_paired_speed_window_exchange'
+                doc.setdefault(name,[]).append(dict(round=turn,phase=phase,largest=list(np.max(price,axis=0))))
                 co=solve(banks,n,knots,budget,limit=cap-.001)
             co=np.maximum(co,0.)
         doc['controls']=co.tolist()
