@@ -12,12 +12,12 @@ actual 50 的完整矩阵误差比较及工作精度见 [实际候选记录](202
 
 下表文件均放在本课题 `computations/`。本地只做 AST、Node 语法和纯源码字符串反向恢复；没有运行 constructor、RHS、J、RK 或求解。
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_native_rawcell0_direct_ld_capture.py`|24,018|`a63ffda643044787cb0ad5fb0d7c2aa4e4b34090fefa4b9053f4f2550bf85dbf`|
-|`geometry_20261114_native_rawcell0_direct_ld_capture_hook.mjs`|50,976|`3499f7abb96a4f25c4c3a986d97dc8aea3b21742770aabe7abe2822ad8b3caf4`|
-|`geometry_20261114_native_rawcell0_direct_ld_window.mjs`|8,451|`1ba3f30702b26aa78b4aceb0b2d3d5d71ea8fa858b114d982ead185330faa5d9`|
-|`geometry_20261114_rawcell0_direct_ld_worker.py`|11,428|`87ab92d9234d6e58103d44d125ce5510f9cde34ac37df251b7e63dcb6747a9c8`|
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_native_rawcell0_direct_ld_capture.py`|24,018|`a63ffda643044787cb0ad5fb0d7c2aa4e4b34090fefa4b9053f4f2550bf85dbf`
+`geometry_20261114_native_rawcell0_direct_ld_capture_hook.mjs`|50,976|`3499f7abb96a4f25c4c3a986d97dc8aea3b21742770aabe7abe2822ad8b3caf4`
+`geometry_20261114_native_rawcell0_direct_ld_window.mjs`|8,451|`1ba3f30702b26aa78b4aceb0b2d3d5d71ea8fa858b114d982ead185330faa5d9`
+`geometry_20261114_rawcell0_direct_ld_worker.py`|11,428|`87ab92d9234d6e58103d44d125ce5510f9cde34ac37df251b7e63dcb6747a9c8`
 
 算术 worker 还严格绑定已经执行过的 `geometry_20261114_saved_stage_rk_covariance.py`，SHA256 `01ec3476ce8d2331b49122ce3d001908eb427d52ea52d367a978cd6de9dde548`。它直接调用其中未修改的 `direct_rk`，没有另抄一份数学实现。传入的 `OmittedWorkingFiles` 仅替代该函数的调试文件写入观察器，不修改数组或算术表达式；该函数的全部有限值检查保留。
 
@@ -47,10 +47,10 @@ python "$C/geometry_20261114_native_rawcell0_direct_ld_capture.py" \
 
 固定实际输入：
 
-|对象|result SHA256|
-|---|---|
-|actual 28 完整原 576 段 capture|`ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7`|
-|actual 41 完整原 RK 步 capture|`6e9485dcc8bc512481d714d794f87e76f785b577fd6f714ae12fd9d8e9468adf`|
+对象|result SHA256
+-|-
+actual 28 完整原 576 段 capture|`ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7`
+actual 41 完整原 RK 步 capture|`6e9485dcc8bc512481d714d794f87e76f785b577fd6f714ae12fd9d8e9468adf`
 
 不需要重新下载 47/50 的科学大包，也不重新计算 28 的整段 J、41 的旧 binary64 短 J 或 zero 解。
 
@@ -82,15 +82,15 @@ summary schema 为 `native-rawcell0-saved-step-direct-longdouble-summary-v1`。m
 
 每个 stage report 的 schema 为 `native-rawcell0-direct-longdouble-stage-report-v1`，主要字段如下：
 
-|字段|含义|
-|---|---|
-|`stage` / `original_stage`、`step_count`|原 stage 与真实 L|
-|`arrays.shape_jacobians`|manifest name；`[L,224,224]`，inner→outer|
-|`arrays.mean_jacobians`|manifest name；`[L,2,224]`，相同顺序|
-|`actual41_full_states_raw_sha256`|原完整 `[L+1,226]` 输入/输出字节身份|
-|`actual41_shape_outputs_raw_sha256`|原 `[L,224]` post-port shape 字节身份|
-|`schedule`、`profile_schedules`|原 41 字典逐项原样保留|
-|`direct_ld_step_reports`|完整新逐步证据 gzip 描述器|
+字段|含义
+-|-
+`stage` / `original_stage`、`step_count`|原 stage 与真实 L
+`arrays.shape_jacobians`|manifest name；`[L,224,224]`，inner→outer
+`arrays.mean_jacobians`|manifest name；`[L,2,224]`，相同顺序
+`actual41_full_states_raw_sha256`|原完整 `[L+1,226]` 输入/输出字节身份
+`actual41_shape_outputs_raw_sha256`|原 `[L,224]` post-port shape 字节身份
+`schedule`、`profile_schedules`|原 41 字典逐项原样保留
+`direct_ld_step_reports`|完整新逐步证据 gzip 描述器
 
 原 schedule 内的 `shape_J_statistics` 属于原 41，report 明确标识其原件身份；不能当作新目标的统计。新逐步 packet schema 是 `native-rawcell0-direct-longdouble-step-evidence-v1`，包含 `steps` 与 `fields`。每个 step 有原 stage/step、完整 schedule、五个来源身份布尔项、四 A 的 hash 列表、四级原/新状态与几何 hash 对照、worker 的完整结果收据。每个 field 去掉新 `local_A` 描述器后与原 41 field 记录相同。
 

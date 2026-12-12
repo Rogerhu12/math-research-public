@@ -23,10 +23,10 @@ uses two actual material observations of that field, not a pair fabricated from 
 
 The unchanged production kernels are:
 
-| Complete source | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| run138_continuous_ray.py | 6606 | 60fb3b109394d7ca407a2bc4147660fa3807513a | 80e5a1e2394f89f7ebf5a2dcce2143997718d29e7712c9e3cdeb32960e1c4171 |
-| run138_spectral_exchange.py | 8381 | dbd5e55479a51d2b673631ef15a8b3dcfc56c5ce | 34345f0b67e52bb68d8cab62662b90a658e2e241a1a933837b3e5d0895c13793 |
+Complete source|Bytes|Git blob|SHA-256
+-|-:|-|-
+run138_continuous_ray.py|6606|60fb3b109394d7ca407a2bc4147660fa3807513a|80e5a1e2394f89f7ebf5a2dcce2143997718d29e7712c9e3cdeb32960e1c4171
+run138_spectral_exchange.py|8381|dbd5e55479a51d2b673631ef15a8b3dcfc56c5ce|34345f0b67e52bb68d8cab62662b90a658e2e241a1a933837b3e5d0895c13793
 
 Their original publication is source
 984eff5e0a4812fd23eb23845e96b55032a305db. Run139's exact-parent production source is

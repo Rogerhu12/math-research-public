@@ -25,11 +25,11 @@ For unequal $h_i$ solve the convex minimax problem on a grid by exchange. At eac
 
 Use one midpoint of each R2118 radial cell, 62 midpoint angles per quadrant, both chart endpoints and both angular endpoints to fit. Test at all $j/256$ on two subcells per radial cell and 97 angular subcells with offset .423, also including both endpoints. The maximum absolute eigenvalue in ppm, time and material location of each independent-grid peak are
 
-| Film | Peak | $t$ | Band $x$ | $q$ |
-|---|---:|---:|---:|---:|
-| Unchanged | .802365 | .9765625 | 1.50974 | 1.30235 |
-| Scalar | .784138 | .72265625 | 1.29691 | 1.46429 |
-| Diagonal | .781534 | .9765625 | 1.59586 | 1.43190 |
+Film|Peak|$t$|Band $x$|$q$
+-|-:|-:|-:|-:
+Unchanged|.802365|.9765625|1.50974|1.30235
+Scalar|.784138|.72265625|1.29691|1.46429
+Diagonal|.781534|.9765625|1.59586|1.43190
 
 At the old peak time the original signed extrema $P,N$ on the test set are .758458 and .802365. The diagonal trial gives .781534 and .776720. At the intermediate $t=.40625$ the diagonal trial reduces the peak from .721830 to .680545. A uniform decrease over all labels and times for these particular controls still requires enclosure. Neither the linear programs nor these samples constitute that proof.
 

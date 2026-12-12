@@ -82,24 +82,24 @@ The monotonicity proof in the stated \(s,\lambda\) rectangle identifies its exac
 
 The root executed the unchanged full \(\mathtt{run()}\) from the original pure source pack \(\mathtt{44fab49abd66fa23d0f6d10e3f752ded3bd8f103}\), not a reduced substitute. All three spatial/time grids, all five two-sign 160-interval/50-bisection contact searches and all eleven original density samples returned. The source is [sonic_helical_chord_receiver.js](../computations/reverse_6b811939/sonic_helical_chord_receiver.js), 3516 UTF-8 bytes. The following compact receipt accounts for every original search/grid; all numerical columns are diagnostics, while the inequalities above are analytic.
 
-|radial subdivisions|angular subdivisions|time samples|Gram max|norm-law max|shape determinant max|support max|fold max|curvature max|independent finite differences|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|32|64|9|4.440892098500626e-16|4.440892098500626e-16|3.3306690738754696e-16|2.220446049250313e-16|1.1102230246251565e-16|2.644380531573179|4.122921115623512e-9|
-|64|128|9|4.440892098500626e-16|4.440892098500626e-16|4.440892098500626e-16|2.220446049250313e-16|1.1102230246251565e-16|2.644380531573179|4.122921115623512e-9|
-|96|192|9|5.551115123125783e-16|6.661338147750939e-16|3.3306690738754696e-16|3.3306690738754696e-16|1.1102230246251565e-16|2.644380531573179|4.122921115623512e-9|
+radial subdivisions|angular subdivisions|time samples|Gram max|norm-law max|shape determinant max|support max|fold max|curvature max|independent finite differences
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+32|64|9|4.440892098500626e-16|4.440892098500626e-16|3.3306690738754696e-16|2.220446049250313e-16|1.1102230246251565e-16|2.644380531573179|4.122921115623512e-9
+64|128|9|4.440892098500626e-16|4.440892098500626e-16|4.440892098500626e-16|2.220446049250313e-16|1.1102230246251565e-16|2.644380531573179|4.122921115623512e-9
+96|192|9|5.551115123125783e-16|6.661338147750939e-16|3.3306690738754696e-16|3.3306690738754696e-16|1.1102230246251565e-16|2.644380531573179|4.122921115623512e-9
 
-|fixed a|perpendicular sign|returned roots|maximum absolute contact residual|
-|---:|:---:|---:|---:|
-|0|plus|4|1.1657341758564144e-15|
-|0|minus|4|6.661338147750939e-16|
-|0.005|plus|4|1.0842021724855044e-15|
-|0.005|minus|4|1.078998002057574e-15|
-|0.02|plus|4|7.28583859910259e-16|
-|0.02|minus|4|1.394717674685353e-15|
-|0.05|plus|4|1.0685896612017132e-15|
-|0.05|minus|4|1.1379786002407855e-15|
-|0.1|plus|4|6.38378239159465e-16|
-|0.1|minus|4|1.0824674490095276e-15|
+fixed a|perpendicular sign|returned roots|maximum absolute contact residual
+-:|:-:|-:|-:
+0|plus|4|1.1657341758564144e-15
+0|minus|4|6.661338147750939e-16
+0.005|plus|4|1.0842021724855044e-15
+0.005|minus|4|1.078998002057574e-15
+0.02|plus|4|7.28583859910259e-16
+0.02|minus|4|1.394717674685353e-15
+0.05|plus|4|1.0685896612017132e-15
+0.05|minus|4|1.1379786002407855e-15
+0.1|plus|4|6.38378239159465e-16
+0.1|minus|4|1.0824674490095276e-15
 
 All eleven original density values matched the previously reported diagnostics. The largest contact residual over the full forty returned roots was \(1.394717674685353\times10^{-15}\). This was an ordinary V8 execution of the actual source, not a native-run assertion. A numerical contact root still supplies no open attachment. Global common-g closure, a continuous initial diameter upper bound, all-time reach, material displacement and image noncongruence for one closed family remain unpaid.
 

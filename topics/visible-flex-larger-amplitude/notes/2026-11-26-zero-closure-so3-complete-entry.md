@@ -202,12 +202,12 @@ R695 的 uniform root 条件、角连续性、正 $\rho$、完整积分及符号
 
 ## 完整执行源与参数
 
-|完整文件|字节|SHA256|
-|---|---:|---|
-|`so3_zero_closure_endpoint_operator.py`|49540|`5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46`|
-|`so3_zero_closure_geometry.py`|45504|`7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385`|
-|`fullclosed_zero_closure_so3_qp.py`|53929|`b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b`|
-|`launch_zero_closure_so3_actions.py`|11595|`27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166`|
-|`read_zero_closure_so3_report.py`|26123|`b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857`|
+完整文件|字节|SHA256
+-|-:|-
+`so3_zero_closure_endpoint_operator.py`|49540|`5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46`
+`so3_zero_closure_geometry.py`|45504|`7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385`
+`fullclosed_zero_closure_so3_qp.py`|53929|`b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b`
+`launch_zero_closure_so3_actions.py`|11595|`27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166`
+`read_zero_closure_so3_report.py`|26123|`b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857`
 
 完整首次参数实际刊于 `computations/resume-20261126-zero-closure-so3-first-steps.json`，排在同一03运行的实际v2参考准备之后。纯读出沿已实存reference作为控制器输入身份，只有报告真实complete时才校验final；初场失败可如实读回。控制器摘要只取实际scalar叶子，保留完整reader JSON的方向/trial记录在runner，不更改科学argv、源或预算。

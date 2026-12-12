@@ -82,12 +82,12 @@ R689严格连续Gram核与同场完整first/K/far/marker/reach仍需实际执行
 
 ## 6. 完整源与静态验证
 
-| 源 | Bytes | SHA256 |
-|---|---:|---|
-| fullclosed_frozen_metric_amplitude_qp.py | 73253 | 859ceb836378c3140a0d27877987f3d06546aae2baee0ef316403d3f332d911b |
-| launch_frozen_metric_amplitude_actions.py | 19620 | d73ec177827fd420153dd95ceafbc3601eeb0af6e3b0c89b7b2d372c021e41e1 |
-| refine_frozen_metric_amplitude_actions.py | 16270 | f5d2caaab5b73483c2f09cda8321854f9f39d06c7e28bcf4670f589438751fee |
-| read_frozen_amplitude_report.py | 10920 | f119d9960a0e6de381b6a7ab93581a1dd785db258a6b7cd2a72546ea62c979af |
+源|Bytes|SHA256
+-|-:|-
+fullclosed_frozen_metric_amplitude_qp.py|73253|859ceb836378c3140a0d27877987f3d06546aae2baee0ef316403d3f332d911b
+launch_frozen_metric_amplitude_actions.py|19620|d73ec177827fd420153dd95ceafbc3601eeb0af6e3b0c89b7b2d372c021e41e1
+refine_frozen_metric_amplitude_actions.py|16270|f5d2caaab5b73483c2f09cda8321854f9f39d06c7e28bcf4670f589438751fee
+read_frozen_amplitude_report.py|10920|f119d9960a0e6de381b6a7ab93581a1dd785db258a6b7cd2a72546ea62c979af
 
 冻结 wrapper 与 fixed moments 身份不改；幅度 helper/screen 使用修复重复 `sign` 关键字的独立 v2 文件（旧 v1 保留）：frozen wrapper `9d6440ab9f86cfe5312b78643e704a3ec861f2c5b6fd45047461af92eca81d28`，fixed moments `a531818d75040ff571ad1249eecb3c18f7341284d1cdd86d2032b0f8f4ef9f63`，amplitude rows `d494f92a3d212c40c8b602588c8cfe74f01ff332f116992ffca6469b3978ad8e`，amplitude screen `e6be35e97702e4185f29fb8f9b7c326fd62083cb4027880956aacdf8b0ba296f`。
 

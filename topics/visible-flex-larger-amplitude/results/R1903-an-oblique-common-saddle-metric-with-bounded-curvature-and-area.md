@@ -52,9 +52,9 @@ The Volterra initial weights are now $r_0^2b_{\rm out}$ and $r_0c_{\rm out}$. Th
 
 Original run 48748194223 completed both words. At levels $4\times16\times17$ and $5\times24\times25$ there were two passes of 12 and 16 damped steps respectively. Each final audit used $9\times48\times49$ nodes independently from the fitting grid. The width jet error was below $7.2\cdot10^{-14}$ and the exact hard position errors were zero.
 
-| Word | Computed intrinsic area | Sampled maximum $\lvert K\rvert$ of the metric | Initial radius | Largest actual row error | Whole-time ordered tube ratio |
-|---|---:|---:|---:|---:|---:|
-| arc | 345.933 | .485 | 7.653 | 1078.8 | 1375.4 |
-| long | 345.913 | .485 | 7.589 | 1027.6 | 417.8 |
+Word|Computed intrinsic area|Sampled maximum $\lvert K\rvert$ of the metric|Initial radius|Largest actual row error|Whole-time ordered tube ratio
+-|-:|-:|-:|-:|-:
+arc|345.933|.485|7.653|1078.8|1375.4
+long|345.913|.485|7.589|1027.6|417.8
 
 The maximum Gauss residuals on the independent fine mesh were above $9.5\cdot10^7$ and $1.0\cdot10^7$ respectively. The two prescribed developments disagreed over their central overlaps by more than ten in the combined position and frame diagnostic. The fitted second forms were highly unstable under refinement. The accessible intrinsic metric and genuine hard initial data remain available; the recovered free shape does not establish an isometric immersion or the required thickness.

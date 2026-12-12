@@ -13,10 +13,10 @@ Then $c(t_i)=a_i$, $c(t_{i+1})=b$, $c(t_{i+2})=a_{i+2}$. Every derivative of the
 
 **Independent assays.** At each of the 65 original times the verifier evaluates the normalized Darboux residual on the two limiting radii and 45 independent Gauss radii, with 240 angles. At each of the 16 elementary intervals in the changed window it also checks three new times. The table gives rounded-up maxima over these finite grids. The last two columns are the relative Gram spectral errors of the actual Cartesian ray development on 96 radial intervals and 320 angles, using a Fourier derivative and a separate fourth-order angular difference, respectively.
 
-| Time set | Darboux peak | Largest spatial RMS | Fourier Gram peak | Fourth-order Gram peak |
-| --- | ---: | ---: | ---: | ---: |
-| 65 Cauchy times | .000042444 | .000005079 | .000150282 | .000150280 |
-| 48 interior test times | .000355292 | .000125894 | .000048751 | .000048775 |
+Time set|Darboux peak|Largest spatial RMS|Fourier Gram peak|Fourth-order Gram peak
+-|-:|-:|-:|-:
+65 Cauchy times|.000042444|.000005079|.000150282|.000150280
+48 interior test times|.000355292|.000125894|.000048751|.000048775
 
 The mixed signed capacity test uses the actual incoming trace at the 65 clocks on the $49\times288$ flux discretization. Its highest measured ratio is .978209749 near $t=.52453384$. The interior-time Darboux peak occurs near $t=.43881310$. The 48 intermediate times carry only the disk and Cartesian diagnostics because the incoming traces were sampled at the 65 original times. The outer mixed annulus and an exact disk with its rim data remain open. This family does not supply the fixed-input refinements in item 5 of the topic README.
 

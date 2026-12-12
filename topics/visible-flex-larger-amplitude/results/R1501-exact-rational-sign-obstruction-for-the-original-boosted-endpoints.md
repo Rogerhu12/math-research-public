@@ -19,12 +19,12 @@ The reader determines every sign before any square root or rounding. Displayed K
 
 Both points have q=pi. Put p=(-33/545,544/545) and q0=(-20/29,21/29), listing (w,c). The following strict bounds are rounded outwards from the actual integer receipts:
 
-| Original word | Material point | Both Gaussian curvatures exceed | First H | Second H |
-|---|---|---:|---:|---:|
-|0|p|.18517|>2.2322|<-1.8386|
-|0|q0|7.6713|>2.9159|>3.3841|
-|1|p|.67087|>2.4174|<-1.8967|
-|1|q0|7.7329|>2.8953|>3.3563|
+Original word|Material point|Both Gaussian curvatures exceed|First H|Second H
+-|-|-:|-:|-:
+0|p|.18517|>2.2322|<-1.8386
+0|q0|7.6713|>2.9159|>3.3841
+1|p|.67087|>2.4174|<-1.8967
+1|q0|7.7329|>2.8953|>3.3563
 
 Root reviewed the full exact reader and independently checked these inequalities against all four directed integer witness objects using BigInt cross multiplication. This is an independent check of the received enclosures and their interpretation; the native reader performed the actual rational jet evaluations.
 

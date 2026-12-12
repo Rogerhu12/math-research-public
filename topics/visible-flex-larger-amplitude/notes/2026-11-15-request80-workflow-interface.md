@@ -6,10 +6,10 @@
 
 基线是第78轮实际提交 `11b5d25c436d84d734a73d4609092bde749daea5` 的两个原件；制作草稿时，当前公开工作树的对应 Git 对象与它们逐字相同。
 
-| 原件 | 字节 | SHA256 |
-| --- | ---: | --- |
-| `visible-larger-public-small-core-resonance.yml` | 12424 | `1fd040e6e308d48fee5f8fb69067661f7538968723017ef144598c17c8f2c00b` |
-| `public-small-core-resonance-request.json` | 13899 | `30c288e9fe929eb9220240d982b6121645519f49bfdae7d143a4725b25e2be82` |
+原件|字节|SHA256
+-|-:|-
+`visible-larger-public-small-core-resonance.yml`|12424|`1fd040e6e308d48fee5f8fb69067661f7538968723017ef144598c17c8f2c00b`
+`public-small-core-resonance-request.json`|13899|`30c288e9fe929eb9220240d982b6121645519f49bfdae7d143a4725b25e2be82`
 
 第78轮原诊断的八次候选均在 $2^{-17}$ 接受，原三个方程仍有大残差。第80轮把候选方向改成已独立冻结的列尺度正阻尼最小二乘方向；它继续消费同一原模型、完整原零尾 Jacobian、原最终 FD／Arb／圆参考函数。这里没有把新入口标为旧 Newton 源未改变，也没有预先声明候选通过。
 

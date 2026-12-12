@@ -8,18 +8,18 @@ In the patch use the explicit R2238 coupled cell, freezing the mixed coefficient
 
 The actual target throughout the table is the unchanged initial Gram. The remainder measures the new Gram minus the incoming Gram and the ideal addition $w^2 L^T\operatorname{diag}(a^2,d^2)L$. Use the initial Gram to measure all six errors in ppb. The last column is the largest absolute principal curvature from the same position. The independent $159\times175$ audit includes the center. Use $h=\max(10^{-5},\sqrt2(a+d)/(.85|b|))$.
 
-|Time|Site|$10^6 h$|Center in|Center out|Center remainder|Patch in|Patch out|Patch remainder|Curvature|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|5/256|0|110.5592|2.341476|0.027333|0.002279|2.343175|5.405449|5.340124|1.42000|
-|5/256|1|129.1748|1.301614|0.044260|0.002296|1.622112|4.410776|3.510211|1.92012|
-|.015225383132953851|0|113.5044|2.495977|0.075516|0.002431|2.497743|3.208741|3.113854|1.36586|
-|.015225383132953851|1|125.1635|1.290936|0.022926|0.002082|1.651032|4.112890|3.186160|1.92449|
-|.31640625|0|83.6251|0.676427|0.004684|0.000810|0.677851|2.545243|2.303305|1.42950|
-|.31640625|1|83.5394|0.719015|0.175826|0.001880|0.745630|1.909947|1.707631|1.61865|
-|.703125|0|51.4604|0.559563|0.032351|0.000154|0.565217|0.626555|0.546412|1.36914|
-|.703125|1|104.0829|0.384703|0.000496|0.000211|0.438988|0.836535|0.646000|0.91595|
-|1|0|59.6410|0.814888|0.384176|0.000262|0.826658|0.826658|0.376990|1.78666|
-|1|1|109.9922|0.420521|0.005572|0.001622|0.421347|2.426945|2.297114|0.94376|
+Time|Site|$10^6 h$|Center in|Center out|Center remainder|Patch in|Patch out|Patch remainder|Curvature
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+5/256|0|110.5592|2.341476|0.027333|0.002279|2.343175|5.405449|5.340124|1.42000
+5/256|1|129.1748|1.301614|0.044260|0.002296|1.622112|4.410776|3.510211|1.92012
+.015225383132953851|0|113.5044|2.495977|0.075516|0.002431|2.497743|3.208741|3.113854|1.36586
+.015225383132953851|1|125.1635|1.290936|0.022926|0.002082|1.651032|4.112890|3.186160|1.92449
+.31640625|0|83.6251|0.676427|0.004684|0.000810|0.677851|2.545243|2.303305|1.42950
+.31640625|1|83.5394|0.719015|0.175826|0.001880|0.745630|1.909947|1.707631|1.61865
+.703125|0|51.4604|0.559563|0.032351|0.000154|0.565217|0.626555|0.546412|1.36914
+.703125|1|104.0829|0.384703|0.000496|0.000211|0.438988|0.836535|0.646000|0.91595
+1|0|59.6410|0.814888|0.384176|0.000262|0.826658|0.826658|0.376990|1.78666
+1|1|109.9922|0.420521|0.005572|0.001622|0.421347|2.426945|2.297114|0.94376
 
 The full run also tests twice and four times this wavelength parameter, and five smaller power fractions with the corresponding square-root scaling down to the same floor. A large patch remainder includes errors from the varying second form as well as cutoff derivatives. The calculation does not isolate these two contributions. The samples resolve neither all fast angles nor the continuous movie.
 

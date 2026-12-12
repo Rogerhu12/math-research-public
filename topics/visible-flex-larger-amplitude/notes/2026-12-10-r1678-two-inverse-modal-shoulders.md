@@ -48,14 +48,14 @@ For any interpolation $U=U_0+vU_1$ with the prescribed endpoint two-jets this is
 
 The [first source](../scripts/r1678/plateau_inverse.py) is 9452 bytes, Git blob 595293ddda07a88731f16302e1f2993a9e649fd0. [Original workflow and parameters](https://github.com/Rogerhu12/math-research-public/blob/4d835c2e0745877c16e8996247f419f367f18db2/.github/workflows/larger-6b811939-two-exact-fields-through-a-preserved-waist.yml). [Run 48664370219](https://github.com/Rogerhu12/math-research-public/actions/runs/48664370219) contains two complete 54-profile words. For each accepted profile the tests use six fixed axial scales and three fixed net amplitudes, and independently refine its two best parameter choices. In the core word, 18 positive-mode entrance profiles passed the prescribed node and end-slope guards; all 324 of their initial parameter triples were tested. The shoulder word had zero accepted profiles under the same positive entrance or outgoing guards. An already crossed node is outside this first interpolation and gives no general exclusion. The best independent core audit had $(c,d,k,j,\ell)=(.68,.30,1,1.75,2.10)$, $L=.365$, $A=.355$, $D=4.96767$, material lower bound $.142924D$, $1/(CD)=.073922$, and weighted support quotient $.129839D$. The two endpoint Grams differed by $1.12\,10^{-15}$ on this grid.
 
-| job | dual_profile.json SHA-256 | dual_meridians.npz SHA-256 |
-|---|---|---|
-|149573418424|eba71e4021cc9cd805a3f8972e03f47a7177d7e76314f57b4614f7e068964c77|d29f1fa9ea912172bfba5a1e3b8b142e37993c41d244b4a5330a5d60c13c1f51|
-|149573418832|0a2f528f0bd019870050b6c096cfdea7562394da84cc73884516c8ed6fa33e04|8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85|
+job|dual_profile.json SHA-256|dual_meridians.npz SHA-256
+-|-|-
+149573418424|eba71e4021cc9cd805a3f8972e03f47a7177d7e76314f57b4614f7e068964c77|d29f1fa9ea912172bfba5a1e3b8b142e37993c41d244b4a5330a5d60c13c1f51
+149573418832|0a2f528f0bd019870050b6c096cfdea7562394da84cc73884516c8ed6fa33e04|8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85
 
 The [natural attachment source](../scripts/r1678/natural_node_inverse.py) is 10099 bytes, Git blob b162e3cc279639468fc429b5dce64bccf4ad1a0a. [Original workflow and parameters](https://github.com/Rogerhu12/math-research-public/blob/d92b96e414a8f8957a37383398f0dff6e9babec5/.github/workflows/larger-6b811939-inverse-square-root-shoulders-on-the-natural-core.yml). [Run 48665163099](https://github.com/Rogerhu12/math-research-public/actions/runs/48665163099) used both signs of the inherited sixth-mode coefficient. Each word tested 245 different shoulder quadratics, including both real positive roots when both passed the guards. The inner word completed 124 accepted root profiles and had 172 guarded input or root records. The outer word completed 353 root profiles and had 26 guarded records. Each accepted root was tested at five axial scales, three amplitudes and two unequal ratios, followed by an independent fine audit of the two best triples. Both words returned all records. In the inner word the best joint ratio for material, focal and support constraints had $a=1.47,d=1.50$, skew $-.08$, $B_e=.5704$, $L=.37$, $A=.32$, $c_6/A=-.0035$. It gave $D=3.51759$, material lower bound $.181943D$, $1/(CD)=.072320$, and weighted support quotient $.193314D$. The sampled worst absolute principal curvature $3.93092$ occurred at $x=2.22,q=\pi/2$. The best outer word had material lower bound $.175576D$, $1/(CD)=.065234$, and weighted support $.186549D$. These are observed joint optima within the returned table and finite grids. The numerical words do not produce a certified low-mode macro movie.
 
-| job | natural_dual.json SHA-256 | natural_dual.npz SHA-256 |
-|---|---|---|
-|149576244997|e593825f300bcd7f5b2c947fda2e8fbb428ecf9883712fa2203b524191575a04|e32ab4930ce343c369036a4d2ad40b2d3dd8f5786408cccf7916dfa4aded18ca|
-|149576240578|7b80d3354b915d42c77d9483c63b99a49b20556eb186d2e38826baf5ac5bcf57|a0f3b1ccac4d2d6e6b6ea1652e2d88a0dae2b71fc61f7e9b1a773434391669b5|
+job|natural_dual.json SHA-256|natural_dual.npz SHA-256
+-|-|-
+149576244997|e593825f300bcd7f5b2c947fda2e8fbb428ecf9883712fa2203b524191575a04|e32ab4930ce343c369036a4d2ad40b2d3dd8f5786408cccf7916dfa4aded18ca
+149576240578|7b80d3354b915d42c77d9483c63b99a49b20556eb186d2e38826baf5ac5bcf57|a0f3b1ccac4d2d6e6b6ea1652e2d88a0dae2b71fc61f7e9b1a773434391669b5

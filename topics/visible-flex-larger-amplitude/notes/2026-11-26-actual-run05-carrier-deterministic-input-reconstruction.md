@@ -35,16 +35,16 @@
 
 新源严格核下列原完整源，没有修改这些文件或放宽原读取器：
 
-| 作用 | 原完整源 SHA256 |
-|---|---|
-| 4e reference producer/context | `4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3` |
-| 26f observation plan | `26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d` |
-| e091 accurate deep tail | `e091f67566ef6a380758a3aac5d79d9b41e4bffcc9a9860e66eaaa9b314257c2` |
-| bee5 complete warm/node recipe | `bee5ae587bd519189b0b27c249987d80d82ab66822cd4f1ea4746a769f7fb3c3` |
-| FullHold scalar | `a1ed8fa5d2186f400ea50a1d609574ec6996e59317a57638a6820a59cf0e7670` |
-| integer scalar oracle | `babd589d07c91d8067f9ef2011ae53712aaf6dbdbe22bed25c29116771b237a0` |
-| original Hold provenance | `ed6ea7d6590775767be9944d9aa305e93e8f054297648757b70e5aef962295a1` |
-| original history source, preserved dependency | `4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60` |
+作用|原完整源 SHA256
+-|-
+4e reference producer/context|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
+26f observation plan|`26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d`
+e091 accurate deep tail|`e091f67566ef6a380758a3aac5d79d9b41e4bffcc9a9860e66eaaa9b314257c2`
+bee5 complete warm/node recipe|`bee5ae587bd519189b0b27c249987d80d82ab66822cd4f1ea4746a769f7fb3c3`
+FullHold scalar|`a1ed8fa5d2186f400ea50a1d609574ec6996e59317a57638a6820a59cf0e7670`
+integer scalar oracle|`babd589d07c91d8067f9ef2011ae53712aaf6dbdbe22bed25c29116771b237a0`
+original Hold provenance|`ed6ea7d6590775767be9944d9aa305e93e8f054297648757b70e5aef962295a1`
+original history source, preserved dependency|`4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`
 
 4e的 `np.savez_compressed(observations.npz,...)` 完整成员只包括：
 

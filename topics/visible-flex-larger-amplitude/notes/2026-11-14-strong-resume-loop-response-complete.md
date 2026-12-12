@@ -13,12 +13,12 @@ foreground supervisor 记录退出码 0，总时长 1505.47 秒、峰值 RSS
 真实 infinite-tail cut 的其它全部键和物理参数保持相同。实际复算
 了前三原控制及 frontload 列作同一完整线性系统内的交换。
 
-| 控制 | 全步/半步响应相对差 | 方程相对后向误差 |
-| --- | ---: | ---: |
-| loop curvature | $7.5991\times10^{-9}$ | $1.0907\times10^{-15}$ |
-| loop radius | $6.9300\times10^{-9}$ | $1.1920\times10^{-15}$ |
-| loop speed | $9.4177\times10^{-7}$ | $8.1447\times10^{-16}$ |
-| terminal peak fraction | $1.53035\times10^{-4}$ | $2.3518\times10^{-16}$ |
+控制|全步/半步响应相对差|方程相对后向误差
+-|-:|-:
+loop curvature|$7.5991\times10^{-9}$|$1.0907\times10^{-15}$
+loop radius|$6.9300\times10^{-9}$|$1.1920\times10^{-15}$
+loop speed|$9.4177\times10^{-7}$|$8.1447\times10^{-16}$
+terminal peak fraction|$1.53035\times10^{-4}$|$2.3518\times10^{-16}$
 
 最后一列接近原有 $2\times10^{-4}$ 门，但实际通过；不能把它描述为
 与前三列一样稳定。所有原全半步及完整矩阵残差门均保留。这些浮点

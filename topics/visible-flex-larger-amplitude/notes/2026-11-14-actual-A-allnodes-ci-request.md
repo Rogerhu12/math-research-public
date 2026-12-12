@@ -36,14 +36,14 @@ node --expose-gc --max-old-space-size=192
 
 ## 源与请求身份
 
-| 文件 | SHA256 |
-|---|---|
-| root_actual_A_tail_allnodes_firstjet_readout.mjs | 32ffba06fd84d325afa1d9eda7c5391057733f281ba12036c80d54f4661ee1db |
-| root_actual_A_tail_readout_owned.py | 2652689a93a67f03c258121fe58e9d621a5dbda742682b4984d93c646e1166b5 |
-| ci_actual_A_tail_nodes.py | 9e2a50f812f8d4f60b0ee541fc132d2f5abcbaefe6a5887e1d1211169837664b |
-| ci_actual_A_tail_node_stage.py | c9bff677df043d5de0c38ef6ecd27a45e607ebf981b92213d48d95559e9dc828 |
-| ci-actual-a-tail-nodes-request.json | 4411650664f16e69d71ba891cab89b428cf8c457e6ed153a8e5f0f3246b7a2ad |
-| .github/workflows/visible-larger-actual-a-tail-nodes.yml | f1bffc21e4b62f986bab44d7da18907c984036309b2e502440a0cf484e535e55 |
+文件|SHA256
+-|-
+root_actual_A_tail_allnodes_firstjet_readout.mjs|32ffba06fd84d325afa1d9eda7c5391057733f281ba12036c80d54f4661ee1db
+root_actual_A_tail_readout_owned.py|2652689a93a67f03c258121fe58e9d621a5dbda742682b4984d93c646e1166b5
+ci_actual_A_tail_nodes.py|9e2a50f812f8d4f60b0ee541fc132d2f5abcbaefe6a5887e1d1211169837664b
+ci_actual_A_tail_node_stage.py|c9bff677df043d5de0c38ef6ecd27a45e607ebf981b92213d48d95559e9dc828
+ci-actual-a-tail-nodes-request.json|4411650664f16e69d71ba891cab89b428cf8c457e6ed153a8e5f0f3246b7a2ad
+.github/workflows/visible-larger-actual-a-tail-nodes.yml|f1bffc21e4b62f986bab44d7da18907c984036309b2e502440a0cf484e535e55
 
 Node读出源的前版本仅在V8做过语法解析。当前23765B版本只把含混的“无Newton/J”标签改成准确的“无新shooting/BVP Newton或变分flow”，数学算法和原数值门不变；尚无此次新读出的终端/CI成功声明。
 

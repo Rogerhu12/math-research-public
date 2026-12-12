@@ -24,11 +24,11 @@ node sine_squared_receiver.js 4096 1536
 node sine_squared_receiver.js 8192 3072
 ```
 
-| Input | Q / radial RK4 steps | Terminal Cartesian Gram maximum | Terminal sampled maximum curvature | Sampled positive shifts | Failed order / spin tests |
-|---|---|---:|---:|---:|---:|
-| Soft |4096 / 1536|4.578811007904804e-6|2.5250436818972215|1024|213 / 236|
-| Advanced E |4096 / 1536|4.024180720652026e-6|2.554584858320875|1024|0 / 0|
-| Same advanced E |8192 / 3072|4.4550839906065676e-8|2.554584858536481|2048|0 / 0|
+Input|Q / radial RK4 steps|Terminal Cartesian Gram maximum|Terminal sampled maximum curvature|Sampled positive shifts|Failed order / spin tests
+-|-|-:|-:|-:|-:
+Soft|4096 / 1536|4.578811007904804e-6|2.5250436818972215|1024|213 / 236
+Advanced E|4096 / 1536|4.024180720652026e-6|2.554584858320875|1024|0 / 0
+Same advanced E|8192 / 3072|4.4550839906065676e-8|2.554584858536481|2048|0 / 0
 
 The minimum sampled order difference divided by sin(h) is -.61306001536 on the soft input; it is .015029927983 and .015048303397 on the two advanced-E budgets. The latter minimum spin norms are 3.9372010320e-6 and 1.6883007102e-6. At Q8192 the sampled winding regions have successive values 6,2,6,2. Their transition gaps still need continuous-shift treatment.
 
@@ -36,10 +36,10 @@ At Q8192 the independent conformal Codazzi residuals are .000126745714326 and .0
 
 The following hashes cover the **actual V8 returns after projection** to `JSON.stringify({world:r.world,tests:r.tests})+"\n"`, with the optional rim omitted. They are not hashes of the new driver's larger default stdout. The equivalent density and arithmetic were used in those runs; the largest run yielded between computation chunks without changing its arithmetic.
 
-| Input/budget | UTF-8 bytes including LF | SHA-256 |
-|---|---:|---|
-|Soft4096/1536|9244|79a63787ceec460114e9308ab6c6aac33b7f21e2e7e7d3db26b5aabf1db3dc3c|
-|Advanced4096/1536|9280|bb0f9270b8956b9bc8982dfb5efcc92dd4dee4c25e096be09b7f175a216cd71a|
-|Advanced8192/3072|9165|8004f5cbbc1be8ba46a5347616ad1f67d877df83f4d66890a784932b4ba4f85d|
+Input/budget|UTF-8 bytes including LF|SHA-256
+-|-:|-
+Soft4096/1536|9244|79a63787ceec460114e9308ab6c6aac33b7f21e2e7e7d3db26b5aabf1db3dc3c
+Advanced4096/1536|9280|bb0f9270b8956b9bc8982dfb5efcc92dd4dee4c25e096be09b7f175a216cd71a
+Advanced8192/3072|9165|8004f5cbbc1be8ba46a5347616ad1f67d877df83f4d66890a784932b4ba4f85d
 
 No runtime grids or output arrays are repository inputs. The analytic driver plus the common pure sources and these budgets reconstruct them. The whole positive disk, full boundary second form and Cartesian pose, a same-g closed body, global reach and image-changing family remain to be constructed.

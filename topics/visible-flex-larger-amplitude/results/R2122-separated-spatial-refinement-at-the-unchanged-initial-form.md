@@ -27,14 +27,14 @@ Apply it first to the negative weighted gradient, obtaining $d$. Since the resid
 
 Use [the program](../scripts/r2122/fixed.py) directly as coupled.py, Python 3.12, NumPy 2.2.6 and SciPy 1.15.3, three BLAS threads. Run 48837383121 at 3c077dc51fe97032aab6940dcc219992e8895da9, SECTION 0 through 5 in table order. Each level starts with zero correction. The $(D,M,K)$ triples are $(31,29,16)$, $(43,41,22)$, $(56,55,31)$. The shoulder, disk and quadrant sample counts are respectively $(70,47,49)$, $(98,66,67)$, $(124,89,89)$ with endpoint aggregation by the cosine map in both radial coordinates. Check each result independently on $(259,162,166)$ including the two axes, waist, rim and pole. Report the true relative operator maximum in ppm on this grid, followed by final-grid root mean square of $|r|$ in ppm and the largest absolute principal curvature at the finest level.
 
-|Time|Level 1|Level 2|Level 3|RMS|Curvature|
-|---|---|---|---|---|---|
-|0.125|0.187327|0.071526|0.055384|0.028617|2.968517|
-|0.25|0.303785|0.115756|0.094617|0.033934|2.923640|
-|0.40625|0.357834|0.136326|0.103170|0.035896|2.869591|
-|0.75|0.288239|0.073777|0.040880|0.012940|2.913726|
-|0.975|0.388542|0.085122|0.019378|0.006865|2.995286|
-|1|0.427084|0.086891|0.022462|0.012241|3.012489|
+Time|Level 1|Level 2|Level 3|RMS|Curvature
+-|-|-|-|-|-
+0.125|0.187327|0.071526|0.055384|0.028617|2.968517
+0.25|0.303785|0.115756|0.094617|0.033934|2.923640
+0.40625|0.357834|0.136326|0.103170|0.035896|2.869591
+0.75|0.288239|0.073777|0.040880|0.012940|2.913726
+0.975|0.388542|0.085122|0.019378|0.006865|2.995286
+1|0.427084|0.086891|0.022462|0.012241|3.012489
 
 All six peaks fall twice. On level 3 the peak has moved into the disk near relative radius .819 to .835 at every time in this test. Maximum measured position changes are below .000021, while at time .40625 the first radial derivative changes by over .00059. Resolving the positions alone therefore says little about the remaining strain. These finite grids give no new all-time or reach bound. Time interpolation must be checked separately and the finest error is still much larger than $10^{-11}$.
 

@@ -14,21 +14,21 @@ node c3_zero_cubic_case.js 256 128
 
 New Git blobs are `18d8337e88f3c003e1a115c9165d1f6699148a6b` (`c3_reference_family.js`) and `1a0fcf7de5633ac6a485853844b659edee712ca0` (`c3_zero_cubic_case.js`). The first module compiles isolated versions of the public parent sources with the specified north reference and meridian function, so each call to the modal and actual Cartesian auditors uses the same parameters. Its optional search CLI accepts a count and an integer seed. The cold case always starts from the analytic references and the two stated brackets.
 
-|Radial resolution|Solved $b_1$|South angle|First regular-line determinant|Uncorrected cubic return|Frequency-6 determinant|
-|---:|---:|---:|---:|---:|---:|
-|48|-.16933209212031217|2.372432497337|−1.01e−7|−6.78e−9|−.162566625|
-|128|-.16930017365841193|2.372450535407|−7.23e−10|−1.15e−8|−.162391350|
-|256|-.16929954782128330|2.372450889100|−6.63e−11|7.91e−10|−.162387924|
+Radial resolution|Solved $b_1$|South angle|First regular-line determinant|Uncorrected cubic return|Frequency-6 determinant
+-:|-:|-:|-:|-:|-:
+48|-.16933209212031217|2.372432497337|−1.01e−7|−6.78e−9|−.162566625
+128|-.16930017365841193|2.372450535407|−7.23e−10|−1.15e−8|−.162391350
+256|-.16929954782128330|2.372450889100|−6.63e−11|7.91e−10|−.162387924
 
 At resolution 256, freezing the resolution-128 $b_1$ gives an unadjusted cubic return of $-.0008478913$. Refining $b_1$ changes it by $6.26\times10^{-7}$. At the refined reference the frequency-6 northern and southern coefficients are $-11.8117401$ and $1.07943481$, and the frequency-9 determinant is $-237.289151$. The southern cut and scale are recomputed at each resolution. Freezing only $b_1$ therefore does not freeze the entire metric. These are different discrete reference designs, not the required fixed-whole-metric refinement. This demonstrates simultaneous cancellation at the stated discretizations. An interval existence proof for the continuum parameter has not been obtained.
 
 The independently evaluated third-order Cartesian world still develops large interior angular derivatives. The following values use radial resolution 256 and 128 angular points per threefold sector. The registered Gram defect includes the radial derivative of the actual angular arclength coordinate. $D$ is the diameter of a finite sample and $C$ the maximum actual principal curvature on the chosen grid.
 
-|Amplitude|Gram defect|Registered defect|$C$|$D$|$CD$|Seven-mark ratio|
-|---:|---:|---:|---:|---:|---:|---:|
-|.002|6.82871e−7|4.98432e−7|1.56636|6.18141|9.68230|.00177888|
-|.03|.0413759|.0459699|3.77978|6.18141|23.3644|.0255280|
-|.23|4.72333|84.4019|179644.6|29.96323|5382732|.110314|
+Amplitude|Gram defect|Registered defect|$C$|$D$|$CD$|Seven-mark ratio
+-:|-:|-:|-:|-:|-:|-:
+.002|6.82871e−7|4.98432e−7|1.56636|6.18141|9.68230|.00177888
+.03|.0413759|.0459699|3.77978|6.18141|23.3644|.0255280
+.23|4.72333|84.4019|179644.6|29.96323|5382732|.110314
 
 At strong amplitude the curvature and diameter fail the thickness condition. At weak amplitude the seven marked points give a small material bound. These parameter values do not establish a whole-surface ppm isometry, a positive image distance, or a thick moving closed example.
 

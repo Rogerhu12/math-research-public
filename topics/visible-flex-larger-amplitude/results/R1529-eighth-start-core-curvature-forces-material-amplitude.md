@@ -111,11 +111,11 @@ A changed cut may inherit a particular witness only after verifying that the sam
 The retained packages and administrative restorer are in
 [the source directory](../scripts/r1529/README.md). The restorer assembles the literal two directed certificate entry points and their R1524 dependency; publication does not execute them.
 
-| Original calculation | Source blob and bytes | Run / job |
-|---|---|---|
-| New initial orbit, rectangle and cut shift | 5540163c4bd3af79d42ad8c06460b4aba4cce0c0; 7614 bytes | 48424841727 / 148735544285 |
-| Lower focal witness and uniform oblique-core curvature | a62250c952ebc4316b803f7e66b2f28aa8dd2022; 5078 bytes | 48429857798 / 148753228932 |
-| Already proved whole root and flow error | 3cfc8486532e14e269a2ab4260d34d2a52c8ef6a; 9551 bytes | R1524 original execution |
+Original calculation|Source blob and bytes|Run / job
+-|-|-
+New initial orbit, rectangle and cut shift|5540163c4bd3af79d42ad8c06460b4aba4cce0c0; 7614 bytes|48424841727 / 148735544285
+Lower focal witness and uniform oblique-core curvature|a62250c952ebc4316b803f7e66b2f28aa8dd2022; 5078 bytes|48429857798 / 148753228932
+Already proved whole root and flow error|3cfc8486532e14e269a2ab4260d34d2a52c8ef6a; 9551 bytes|R1524 original execution
 
 The first original rule read was 2026-12-09T22:52:57.463265414Z at
 a7fe52225eb6d0c116b947080abb626f7a9dc736; the second was

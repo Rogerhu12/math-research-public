@@ -8,10 +8,10 @@
 [共享 B 闭几何 wrapper](2026-11-14-shared-background-closed-wrapper-interface.md)。
 两个独立新入口为：
 
-| 入口 | SHA-256 |
-|---|---|
-| `geometry_20261114_shared_background_continuous_cover.py` | `fc5bbb6762cf589a8ab6096c066bdd1bbad17c516954a43c4a40496445e9a5fb` |
-| `geometry_20261114_shared_background_held_hausdorff.py` | `f9c6466c1a9b8eccde3a5cf83159d2f30f2b2a00b0ab51bf49b83c9b1e698b90` |
+入口|SHA-256
+-|-
+`geometry_20261114_shared_background_continuous_cover.py`|`fc5bbb6762cf589a8ab6096c066bdd1bbad17c516954a43c4a40496445e9a5fb`
+`geometry_20261114_shared_background_held_hausdorff.py`|`f9c6466c1a9b8eccde3a5cf83159d2f30f2b2a00b0ab51bf49b83c9b1e698b90`
 
 两者都锁定几何 wrapper SHA
 `ac635c11aa31925a4175876ffa2c8b959766629aebf9e3abaf97a68ca0e096cb`。

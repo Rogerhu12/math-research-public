@@ -10,10 +10,10 @@
 2026-11-26 直接读取 GitHub 的 run、job、check-run annotations 和实际 job
 日志，得到以下终态：
 
-| 运行 | job | 真实终态 | 终止时间 UTC | 科学范围 |
-| --- | --- | --- | --- | --- |
-| [44772201880/1](https://github.com/Rogerhu12/math-research-public/actions/runs/44772201880) | 136412503714 | completed / cancelled | 2026-11-20 22:09:40 | 公开记录只到阶段30；完整K的阶段31未返回 |
-| [44758209061/1](https://github.com/Rogerhu12/math-research-public/actions/runs/44758209061) | 136363458452 | completed / success | 2026-11-20 20:29:57 | 42个阶段已发布；controller以 budget_checkpoint 正常退出 |
+运行|job|真实终态|终止时间 UTC|科学范围
+-|-|-|-|-
+[44772201880/1](https://github.com/Rogerhu12/math-research-public/actions/runs/44772201880)|136412503714|completed / cancelled|2026-11-20 22:09:40|公开记录只到阶段30；完整K的阶段31未返回
+[44758209061/1](https://github.com/Rogerhu12/math-research-public/actions/runs/44758209061)|136363458452|completed / success|2026-11-20 20:29:57|42个阶段已发布；controller以 budget_checkpoint 正常退出
 
 几何 job 的 check-run annotation 明确给出原因：
 `The job has exceeded the maximum execution time of 5h50m0s`。

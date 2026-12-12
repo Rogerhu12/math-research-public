@@ -20,11 +20,11 @@ $$I(s)=\int_s^S\cos\alpha(v)\,dv.$$
 
 依赖分为三层：
 
-| 层 | 可保存的严格对象 | 数学输入 |
-|---|---|---|
-| 锚 | $a(c),I(c)$ 的向外盒 | 原标量定义、准确符号点 c |
-| 共用 Taylor jet | A/J 的 0、1、2 阶 Bernstein 多项式与各阶余项 | 上一层、准确 piece、实际解析段、degree、向外核 |
-| 仿射 profile | f/h/k/z 的 0、1、2 阶控制点及余项 | 上一层、lambda、准确 eta 两端、chi 宽度、S/R；z 还依赖准确 H |
+层|可保存的严格对象|数学输入
+-|-|-
+锚|$a(c),I(c)$ 的向外盒|原标量定义、准确符号点 c
+共用 Taylor jet|A/J 的 0、1、2 阶 Bernstein 多项式与各阶余项|上一层、准确 piece、实际解析段、degree、向外核
+仿射 profile|f/h/k/z 的 0、1、2 阶控制点及余项|上一层、lambda、准确 eta 两端、chi 宽度、S/R；z 还依赖准确 H
 
 第一、二层与 q、core 角函数、H、M、lambda 和 eta 无关。
 第三层 f/h/k 与 q、core、M 无关；但 z 必须包含当前准确 H，因为

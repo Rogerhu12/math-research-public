@@ -24,13 +24,13 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261126/measure_r
 
 ## 原文件完整身份
 
-|路径|完整字节|SHA256|Git blob|
-|---|---:|---|---|
-|topics/visible-flex-larger-amplitude/results/R751-moving-curvature-mixed-section-and-exact-roll-into-both-physical-caps.md|17143|04e1643c2de80ac6265b2ad3f71d4967747f79441cfe0e1572683f1c6249d175|cb3984c0965c5c684843a2cc783933b8ab96fbd1|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261126/r751_curvature_mixed_closed_two_jets.py|13877|08416719155ce0d4a689410cf7ac5e9995f606358c5730298cb723d4eeb53e07|53f39fc18e4595102a7277a3008c2ad07325da88|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261126/measure_r751_closed_mixed_atlas.py|6096|846f9f94ca2f7480331eb59b482457ee7ecfd37ba24f58a01af8be0516f9f46e|642aafe09274a350bb080cbacf36ca2e83b8f8a9|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r751_mixed_atlas.py|5983|1da329125a780f78e3acab2c3669bf3364295412679930eb2995069bb1d124a0|27c3b87dc7edc328809d4a9eb0c2ffb5fe38b56a|
-|.github/workflows/visible-larger-r751-curvature-mixed-atlas.yml|3388|0c803a5982cbdc0ce1aa8a600a5da1866f6be2b7580041341de8a00e066750a6|b5756a37c0113ebeb7354da2c3e0dcc3fcfbf2d0|
+路径|完整字节|SHA256|Git blob
+-|-:|-|-
+topics/visible-flex-larger-amplitude/results/R751-moving-curvature-mixed-section-and-exact-roll-into-both-physical-caps.md|17143|04e1643c2de80ac6265b2ad3f71d4967747f79441cfe0e1572683f1c6249d175|cb3984c0965c5c684843a2cc783933b8ab96fbd1
+topics/visible-flex-larger-amplitude/scripts/resume_20261126/r751_curvature_mixed_closed_two_jets.py|13877|08416719155ce0d4a689410cf7ac5e9995f606358c5730298cb723d4eeb53e07|53f39fc18e4595102a7277a3008c2ad07325da88
+topics/visible-flex-larger-amplitude/scripts/resume_20261126/measure_r751_closed_mixed_atlas.py|6096|846f9f94ca2f7480331eb59b482457ee7ecfd37ba24f58a01af8be0516f9f46e|642aafe09274a350bb080cbacf36ca2e83b8f8a9
+topics/visible-flex-larger-amplitude/scripts/resume_20261126/publish_r751_mixed_atlas.py|5983|1da329125a780f78e3acab2c3669bf3364295412679930eb2995069bb1d124a0|27c3b87dc7edc328809d4a9eb0c2ffb5fe38b56a
+.github/workflows/visible-larger-r751-curvature-mixed-atlas.yml|3388|0c803a5982cbdc0ce1aa8a600a5da1866f6be2b7580041341de8a00e066750a6|b5756a37c0113ebeb7354da2c3e0dcc3fcfbf2d0
 
 五个完整文件与本登记同一次普通提交入main；workflow只由原测量源/本workflow变化触发。原依赖 R740/R742/R744/R746/R747 与 publish_r734_exact_conclusion 保持main完整原文件；不借旧不同输入数值。课题未完成，后续继续真实全闭同g构造和全相位细化。
 
@@ -46,10 +46,10 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261126/measure_r
 
 ## 同场帽曲率冲突的实际追加任务
 
-|完整新源|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261126/forensic_r751_original_caps.py|6411|6ae2a752dc2cbae64a1520803d2d5fe0f9590f31f1204db7eee3ef08d05f99fc|1ec218cb0be0ec3cbd6cb9d105e6e9dd9544b18b|
-|.github/workflows/visible-larger-r751-cap-forensics.yml|3429|2661a33e3f8c6b77cd802033230311e63fc877e041942283f0ec658d7822299e|3c5fcc0d8c075133d3af759b45318614c228826f|
+完整新源|bytes|SHA256|Git blob
+-|-:|-|-
+topics/visible-flex-larger-amplitude/scripts/resume_20261126/forensic_r751_original_caps.py|6411|6ae2a752dc2cbae64a1520803d2d5fe0f9590f31f1204db7eee3ef08d05f99fc|1ec218cb0be0ec3cbd6cb9d105e6e9dd9544b18b
+.github/workflows/visible-larger-r751-cap-forensics.yml|3429|2661a33e3f8c6b77cd802033230311e63fc877e041942283f0ec658d7822299e|3c5fcc0d8c075133d3af759b45318614c228826f
 
 ```sh
 python -u topics/visible-flex-larger-amplitude/scripts/resume_20261126/forensic_r751_original_caps.py --report "$RUNNER_TEMP/r751-actual-report.json"

@@ -18,13 +18,13 @@ b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390
 
 解压后输入目录为 `native-correction-capture`。必须保留其完整内容，尤其 `large-arrays/`；这些大阵在原 artifact 中，Git 中的 publication manifest 不能替代原数组。
 
-| 身份 | 固定 SHA256 |
-| --- | --- |
-| `result.json` | `ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7` |
-| `capture-summary.json` | `48d8c012aa0e266bd9c39d1ce6342a97ef54c7d01a6dcfb37997da6ede4b22c1` |
-| `capture-manifest.json` | `3ed8c1bf3458f2f5852c5e74ebaec77292233a6b940b494c73e4289bbdf95ae3` |
-| 全部原 J 的串联 Float64LE 字节 | `394ca2cc7c28ead3ffb963502ad24df86126c32f6e4eef10079495a753320a19` |
-| 原 delta 的完整 Float64LE 字节 | `d3734cf4587acbddbc32c80e49223fc6db4e8077190c8c875c22f218219031f2` |
+身份|固定 SHA256
+-|-
+`result.json`|`ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7`
+`capture-summary.json`|`48d8c012aa0e266bd9c39d1ce6342a97ef54c7d01a6dcfb37997da6ede4b22c1`
+`capture-manifest.json`|`3ed8c1bf3458f2f5852c5e74ebaec77292233a6b940b494c73e4289bbdf95ae3`
+全部原 J 的串联 Float64LE 字节|`394ca2cc7c28ead3ffb963502ad24df86126c32f6e4eef10079495a753320a19`
+原 delta 的完整 Float64LE 字节|`d3734cf4587acbddbc32c80e49223fc6db4e8077190c8c875c22f218219031f2`
 
 源同时绑定 capture launcher/hook、原 diagonal-far core、原 seed/H/scales/far 的既有 SHA。运行前逐件核 result 的 22 件小输出、29 个完整数组、所有 116 个 chunks 的大小/行段/字节 SHA 和各完整数组串联 SHA，并核完整 chunk ledger。每次读 J chunk 时再核该块 SHA。不会将重新生成或近似的 J 混入这个系统。
 

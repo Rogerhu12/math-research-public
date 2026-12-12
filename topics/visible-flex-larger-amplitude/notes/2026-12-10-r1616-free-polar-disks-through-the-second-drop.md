@@ -26,11 +26,11 @@ The last formula follows by integrating $(rnJ)_r=nJu^2$ along that ruling. A tri
 
 The six terminal fits each consumed fourteen function evaluations. Each of three pairs was run at degrees 24/40, 12/20 angular modes, 56/88 angular points and 3/5 times for the independent physical development. All twelve zero-time half developments reached $r_W=5.71714837$. On the finer grid their registered waist positions differed by at most $4.45\,10^{-9}$, their conormals by $2.93\,10^{-7}$ and their pole-distance difference by $6.4\,10^{-14}$. All 36 positive-time half developments met their stated guard. The table gives **terminal** values on the finer grid, in lower/upper order.
 
-| Finite axis ratios | Final material radii reached | Peak normalized Cartesian Gram errors | Sampled peak Cartesian curvature | First sampled radii with fitted principal curvature above $10/11.386$ |
-|---|---:|---:|---:|---:|
-| $1.20,\ 1/1.17$ | 1.36170 / 1.60919 | .0001854 / .0002890 | 1.86575 / 1.42868 | 1.123 / 1.164 |
-| $1.115,\ 1/1.085$ | 3.49239 / 4.71073 | .0002231 / .0001264 | 1.00335 / 2.79825 | 1.205 / 4.52886 |
-| $1.065,\ 1/1.052$ | 4.96761 / 4.92282 | .0003396 / .0002968 | 2.80027 / 2.79993 | 4.81394 / 4.82051 |
+Finite axis ratios|Final material radii reached|Peak normalized Cartesian Gram errors|Sampled peak Cartesian curvature|First sampled radii with fitted principal curvature above $10/11.386$
+-|-:|-:|-:|-:
+$1.20,\ 1/1.17$|1.36170 / 1.60919|.0001854 / .0002890|1.86575 / 1.42868|1.123 / 1.164
+$1.115,\ 1/1.085$|3.49239 / 4.71073|.0002231 / .0001264|1.00335 / 2.79825|1.205 / 4.52886
+$1.065,\ 1/1.052$|4.96761 / 4.92282|.0003396 / .0002968|2.80027 / 2.79993|4.81394 / 4.82051
 
 On the last pair both independently developed halves traversed both slope drops and both cones. Their obstruction in this search occurs on the final turn, still short of the material waist. Finite truncation and physical integration errors apply to these development diagnostics. The hard-cap bounds and the material and image witnesses for a possible completion follow from the convergent analytic construction. The full six control vectors, their independent cone-transfer audits, station fields and all 48 half developments remain in the [original source run and result archive](https://github.com/Rogerhu12/math-research-public/actions/runs/48595988625/artifacts/16429046819).
 

@@ -6,11 +6,11 @@ Each uses the true R1421 a4,R3/16,sigma2048/741 cap two-jet and a true arclength
 
 At each fixed material(s,q), the reference g is the mean of the five exact-map Gram tensors at time anchors0,pi/8,pi/4,3pi/8,pi/2. This definition fixes one entire metric. All three normalized entries and their symmetric operator norm are measured against that fixed g. Every valid case uses13 radial stations,24 angles offset by .173 cells,and all5 times:1560 actual points. Reported C is computed from the actual first/second fundamental forms, including the analytic cap bound. Sampled enclosing radius is never a lower bound on diameter.
 
-| Original finite input | Natural terminal return |
-|---|---|
-|216: tilt30/45, beta .70/.85, azimuth45/67.5, waist height .14/.28/.4, p2=-.35/0/.35, L=.8/1.1/1.4; cap middle a1; waist azimuth unrotated |All216 valid,336960 points. Best Gram1.9976188014 (its C2528.7788); best C283.3279649 (its Gram2.55201998).|
-|216: same counts but beta1/1.15, waist rotated by cap azimuth, cap a(t)=4exp(-.045sin²2t)|All216 valid,336960 points. Best Gram2.5829155132 (C367.38476); best C38.38829147 (Gram2.98301618).|
-|108: poses(theta,beta,azimuth)=(0,.75,0),(30,.75,45),(30,.9,45),(45,.85,67.5); waist height g0cos2t with g0=-.2/-.35/-.5, p2=-.6/-.8/-.95, L=.8/1.1/1.4; cap middle a1|All108 terminal:12 prescribed nonreal waist-field rejections,96 valid/149760 points. Best Gram1.407014415 (C319.93310); best C68.55411362 (Gram1.75670457).|
+Original finite input|Natural terminal return
+-|-
+216: tilt30/45, beta .70/.85, azimuth45/67.5, waist height .14/.28/.4, p2=-.35/0/.35, L=.8/1.1/1.4; cap middle a1; waist azimuth unrotated|All216 valid,336960 points. Best Gram1.9976188014 (its C2528.7788); best C283.3279649 (its Gram2.55201998).
+216: same counts but beta1/1.15, waist rotated by cap azimuth, cap a(t)=4exp(-.045sin²2t)|All216 valid,336960 points. Best Gram2.5829155132 (C367.38476); best C38.38829147 (Gram2.98301618).
+108: poses(theta,beta,azimuth)=(0,.75,0),(30,.75,45),(30,.9,45),(45,.85,67.5); waist height g0cos2t with g0=-.2/-.35/-.5, p2=-.6/-.8/-.95, L=.8/1.1/1.4; cap middle a1|All108 terminal:12 prescribed nonreal waist-field rejections,96 valid/149760 points. Best Gram1.407014415 (C319.93310); best C68.55411362 (Gram1.75670457).
 
 The complete self-contained pure-source packages, including every independent input loop and the unchanged exact-port dependency, are respectively Git blobs5dfc769b292d6935ad5cd4bcad117be989283db0,94b489d901566f09153c74066d325a8453157df4,8e0b28b94345172c05e310bbf9884dc48c7a9f4c. The full terminal JSON SHA256s are respectively cace9b62e653cdf08b32fe21b9cdf1b667cda5920c1a1cadf649c98a68195181,fc9c5302d9db0c67244ff7f838ca24de40fe4724fec705e54398cac3b34e42eb,3370189a4716cd73a88e16c56afcb3d9965b8c61f8c55afdf926e7c93ce3ec68. Runtime numerical arrays are not archived in Git. These are different physical inputs; no failed earlier word is silently replaced.
 

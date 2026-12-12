@@ -16,11 +16,11 @@ Short Euclidean chords at different times give another necessary test without ch
 
 The next three initial reference metrics came from physical three-dimensional smooth quadratic center envelopes. A finite fixed lattice of inward centers and additional center rays inside their convex hull was used at each time. The additional ray stops before approaching any sampled exterior center. An entropy-regularized minimization gives a smooth defining function. Its field value, gradient and Hessian come from the same positive-definite three-dimensional proximal solve. The actual saddle and hard-belt two-jets then fix both radial boundaries, with relative corrections. All free spatial material coefficients and the common initial position coefficients enter one five-time three-Gram fit. The same physical lattice and coefficients are evaluated on its independent grid.
 
-| Long radius | Minimum raw initial gradient radius | Corrected initial curvature peak | Terminal Gram operator error |
-|---:|---:|---:|---:|
-| $.40$ | $.12571$ | $2643.7$ | $3775.8$ |
-| $.30$ | $.14562$ | $20439.4$ | $4508.7$ |
-| $.27$ | $.14620$ | $163430.7$ | $8307.6$ |
+Long radius|Minimum raw initial gradient radius|Corrected initial curvature peak|Terminal Gram operator error
+-:|-:|-:|-:
+$.40$|$.12571$|$2643.7$|$3775.8$
+$.30$|$.14562$|$20439.4$|$4508.7$
+$.27$|$.14620$|$163430.7$|$8307.6$
 
 For the first word the radial value and first derivative corrections at the initial hard rim were $.02330$ and $.16718$ on the independent grid, and its second derivative correction reached $31.52$. The restored fields lost positive support. The positive-definite proximal residual on this first physical input stayed below $2.0\times10^{-9}$ at the sampled initial rays. The spatial fitting and the restoration of the true boundary curvatures account for the failed whole-body checks. The qualitative R1595 relative smoothing and the explicit finite fitted fields have different initial free annuli.
 

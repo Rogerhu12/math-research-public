@@ -168,11 +168,11 @@ the nested compact warm provenance.
 The initial frozen source identities, statically parsed without local
 scientific execution, are:
 
-| Source | Bytes | SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_full_angle_domain_operator.py` | 38,319 | `af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7` |
-| `geometry_20261114_full_angle_projection_warm.py` | 36,439 | `7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152` |
-| `geometry_20261114_full_angle_projection_response.py` | 2,451 | `90e7addef0e03375b40968f54fb55ce85dc02c3f5cb123f895f100af663f2e92` |
+Source|Bytes|SHA256
+-|-:|-
+`geometry_20261114_full_angle_domain_operator.py`|38,319|`af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7`
+`geometry_20261114_full_angle_projection_warm.py`|36,439|`7d75a44a2e5a736c68e440ffc1a55533f9ea7aa6bbed4430980dc0ad974b0152`
+`geometry_20261114_full_angle_projection_response.py`|2,451|`90e7addef0e03375b40968f54fb55ce85dc02c3f5cb123f895f100af663f2e92`
 
 The four original input hashes remain the pinned accepted96,
 prepared699, actual completed T112 zero-J response and T112 configuration

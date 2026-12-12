@@ -8,11 +8,11 @@
 
 当前三源：
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `geometry_20261114_twenty_query_lambda27_condensed_warm.py` | 14,779 | `7de5e7d01efa9464e9c0d671c94d3b70a6e093dc1b3fd844944456ebb46fbbb5` |
-| `geometry_20261114_twenty_query_lambda27_condensed_response.py` | 2,624 | `8416bcb6ed57f1c2042032e22d1e637ed40fac0fbf0d676a6009b91f5535d9d9` |
-| `geometry_20261114_twenty_query_lambda27_collocation_observer_warm.py` | 16,748 | `e75ba9319b72af4b3f329d870e3c4e7defa09ab165b7949f7974660db7891504` |
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_twenty_query_lambda27_condensed_warm.py`|14,779|`7de5e7d01efa9464e9c0d671c94d3b70a6e093dc1b3fd844944456ebb46fbbb5`
+`geometry_20261114_twenty_query_lambda27_condensed_response.py`|2,624|`8416bcb6ed57f1c2042032e22d1e637ed40fac0fbf0d676a6009b91f5535d9d9`
+`geometry_20261114_twenty_query_lambda27_collocation_observer_warm.py`|16,748|`e75ba9319b72af4b3f329d870e3c4e7defa09ab165b7949f7974660db7891504`
 
 warm wrapper 不再提前建立或写入 `out`。原私有完整 `main` 返回后，wrapper 才写同一份 `single-damping-source-binding.json`，再返回原状态码；原 `finally` 仍恢复 `engine.main`。如果原主程序抛出异常，wrapper 不另行写这份绑定文件。这样保留原程序对空目录的检查，也不向既有非空目录追加新元数据。
 

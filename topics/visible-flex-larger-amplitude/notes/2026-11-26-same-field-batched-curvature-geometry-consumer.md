@@ -132,11 +132,11 @@ $$
 
 ## 5. 源码、summary 与验证范围
 
-| 文件 | SHA256 |
-|---|---|
-| `batched_curvature_geometry_combine.py` | `bbcd337e4d4c486a2413b422da8b000264c6c960913b4778103a349ccd477b21` |
-| `launch_curvature_from_actual_first.py` | `818eb6119d70d9aff66d0b5b199dd80670622b0fdf79e9d40eb1ff6c89af0897` |
-| [resume-20261126-same-field-geometry-summary-fields.json](../computations/resume-20261126-same-field-geometry-summary-fields.json) | `0cf1037f0087e420e67d4177ebb00ba22ba07cdbb1239bc4a1b755eff8230ae5` |
+文件|SHA256
+-|-
+`batched_curvature_geometry_combine.py`|`bbcd337e4d4c486a2413b422da8b000264c6c960913b4778103a349ccd477b21`
+`launch_curvature_from_actual_first.py`|`818eb6119d70d9aff66d0b5b199dd80670622b0fdf79e9d40eb1ff6c89af0897`
+[resume-20261126-same-field-geometry-summary-fields.json](../computations/resume-20261126-same-field-geometry-summary-fields.json)|`0cf1037f0087e420e67d4177ebb00ba22ba07cdbb1239bc4a1b755eff8230ae5`
 
 两小源已作 AST 解析，summary JSON 已作语法检查。没有本地科学运行，没有新 first/K/合并数值返回。
 

@@ -16,23 +16,23 @@ Actual127 run `43700393105`、source `47bda30230e7aea8a85b5ecd039832c023249f87`�
 
 原顺序保持 `[p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3]`。完整九系数均保留，没有新加或删除控制。它们只是新的明确初猜，不是非零完整场、接受native父或同g全族；设计搜索本来就在改变g的参数。
 
-|原来源|字节数|SHA256|
-|---|---:|---|
-|第8批原status|1812905|1c4e24d005620ec08e87bf4450cd69e8d5d2f1203922a73cf122b1c9c859ab74|
-|第8批primary|62531|bc100938dfdc657560e84d52b49f5432cfb94c7b4e2d251bd1147ced09033bd5|
-|第8批完整scalar view|117124|14c627634a1196c3ae144e17c6d2751caf3714cc7fcad1fcaae4e3751e1bca3b|
-|原compact chain summary，无LF|20101|9bd4bd9fea56f3d415fa274fc729a01392d655d9717665fe229502206ee79344|
-|原第8批compact restart recipe|1841|b77d5182cff03b6b34a6429668037788991a9b1fbe5b9f47bcf82324a0242d79|
+原来源|字节数|SHA256
+-|-:|-
+第8批原status|1812905|1c4e24d005620ec08e87bf4450cd69e8d5d2f1203922a73cf122b1c9c859ab74
+第8批primary|62531|bc100938dfdc657560e84d52b49f5432cfb94c7b4e2d251bd1147ced09033bd5
+第8批完整scalar view|117124|14c627634a1196c3ae144e17c6d2751caf3714cc7fcad1fcaae4e3751e1bca3b
+原compact chain summary，无LF|20101|9bd4bd9fea56f3d415fa274fc729a01392d655d9717665fe229502206ee79344
+原第8批compact restart recipe|1841|b77d5182cff03b6b34a6429668037788991a9b1fbe5b9f47bcf82324a0242d79
 
 大status和内层raw已由原编排消费后清理；其SHA仅为来源，129不声称重新读取这些已删文件。root从真实完整日志选取参数，科学child仍按原配方协议明示只转录参数，不复用原J、状态、FD、merit、域证书或信赖半径。
 
 ## 2. 本次准确文件身份
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|actual127-final-batch-nine-control-parameter-recipe.json|2288|3971018d8c164fbbbc90ab385ea7f26bbfc935f47ef066897eb7841fa583859a|
-|public-nine-control-batch-request.json|41954|45f221e1d2ab5fef7febabec96df75d8d9e4fb902e3e3e7a301fc4eaabfa216b|
-|visible-larger-public-nine-control-batches.yml|18134|7f33349eefdd08a33c38bf9853668a257938787b95dcbe5607c443e4c576dc0d|
+文件|字节数|SHA256
+-|-:|-
+actual127-final-batch-nine-control-parameter-recipe.json|2288|3971018d8c164fbbbc90ab385ea7f26bbfc935f47ef066897eb7841fa583859a
+public-nine-control-batch-request.json|41954|45f221e1d2ab5fef7febabec96df75d8d9e4fb902e3e3e7a301fc4eaabfa216b
+visible-larger-public-nine-control-batches.yml|18134|7f33349eefdd08a33c38bf9853668a257938787b95dcbe5607c443e4c576dc0d
 
 新2288字节pretty recipe与原1841字节compact recipe不是同一字节文件；来源和九个值相同的声明不冒原SHA相同。请求明确为129；128是另一个独立正lambda完整112场实验，不改本请求的科学语义。
 
@@ -40,12 +40,12 @@ Actual127 run `43700393105`、source `47bda30230e7aea8a85b5ecd039832c023249f87`�
 
 ## 3. 冻结的科学过程
 
-|组件|SHA256|
-|---|---|
-|原九族 geometry_20261115_small_core_nine_control_family.py|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629|
-|原九搜索 geometry_20261115_small_core_nine_control_curved_recipe.py|824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf|
-|原批次外壳 geometry_20261115_nine_control_temporary_batches.py|b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb|
-|原分段reader root_20261115_small_core_nine_control_curved_scalar_readout.py|f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d|
+组件|SHA256
+-|-
+原九族 geometry_20261115_small_core_nine_control_family.py|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629
+原九搜索 geometry_20261115_small_core_nine_control_curved_recipe.py|824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf
+原批次外壳 geometry_20261115_nine_control_temporary_batches.py|b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb
+原分段reader root_20261115_small_core_nine_control_curved_scalar_readout.py|f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d
 
 84项source与两项workflow support、实际26项own producer闭包全部保持。四数学输入仍从历史公开commit `8bd267107cc8710d371f3b62c02986655ac965b0` 原字节恢复：accepted `b4d2b98a…`、prepared `0f94dd88…`、zero anchor `e788a28d…`、T112 config `01930f3b…`；完整SHA和路径保存在request。原78来源恢复器、原数值依赖和公开仓库限制不变。
 

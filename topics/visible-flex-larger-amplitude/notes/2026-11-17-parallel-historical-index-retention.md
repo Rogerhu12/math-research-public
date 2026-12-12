@@ -2,14 +2,14 @@
 
 2026-11-17，Astra-larger-parallel-16f63c8b-20261117。为给实际新数学结论保留根15要求的200MB空间，本次仅普通删除一份重复的历史导航索引；不改写历史，不删除任何科学源、状态、数组、warm输入或当前run来源。
 
-| 字段 | 准确值 |
-|---|---|
-| 退役路径 | topics/visible-flex-larger-amplitude/results-index-through-request212.md |
-| 字节 | 96775 |
-| SHA256 | 08874419a11e89ab3056996ceecc2779dfaf02b8516d6052a9a996024074c161 |
-| Git blob | 3e48931cecfeb89470bbbec272783f66b38be4e8 |
-| 已实核恢复提交 | df8deeeb6832af1170d697681193ceb6adc635d5 |
-| 本次删除前头 | 9d2d703e49ba9cd167b57ea038c3f817f120551d |
+字段|准确值
+-|-
+退役路径|topics/visible-flex-larger-amplitude/results-index-through-request212.md
+字节|96775
+SHA256|08874419a11e89ab3056996ceecc2779dfaf02b8516d6052a9a996024074c161
+Git blob|3e48931cecfeb89470bbbec272783f66b38be4e8
+已实核恢复提交|df8deeeb6832af1170d697681193ceb6adc635d5
+本次删除前头|9d2d703e49ba9cd167b57ea038c3f817f120551d
 
 root 实际比较字节，确认此文件同时与
 df8deeeb6832af1170d697681193ceb6adc635d5 的同路径，以及该提交的父版本

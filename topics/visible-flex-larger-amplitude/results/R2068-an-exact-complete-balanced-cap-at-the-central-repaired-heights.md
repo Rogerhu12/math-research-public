@@ -10,12 +10,12 @@ $$
  1-|dZ_b|_g^2,\qquad -H_{11},\qquad \det(H),\qquad K .
 $$
 
-|ODE step-index range ($x=i/640$)|Accepted leaves|Darboux margin|Slope gap|$-H_{11}$|$\det H$|$K$|
-|---|---:|---:|---:|---:|---:|---:|
-|2048–2496|164248|$>1.1257\cdot10^{-7}$|$>.02537$|$>1.4839$|$>.7052$|$>.6715$|
-|2496–3200|46484|$>7.5087\cdot10^{-8}$|$>.4992$|$>.6437$|$>.3112$|$>.2860$|
-|3200–4480|19805|$>3.2735\cdot10^{-6}$|$>.8699$|$>.4618$|$>.2102$|$>.1917$|
-|4480–10240 and the polar tail|23604|$>6.0040\cdot10^{-5}$|$>.9841$|$>.4430$|$>.2003$|$>.1810$|
+ODE step-index range ($x=i/640$)|Accepted leaves|Darboux margin|Slope gap|$-H_{11}$|$\det H$|$K$
+-|-:|-:|-:|-:|-:|-:
+2048–2496|164248|$>1.1257\cdot10^{-7}$|$>.02537$|$>1.4839$|$>.7052$|$>.6715$
+2496–3200|46484|$>7.5087\cdot10^{-8}$|$>.4992$|$>.6437$|$>.3112$|$>.2860$
+3200–4480|19805|$>3.2735\cdot10^{-6}$|$>.8699$|$>.4618$|$>.2102$|$>.1917$
+4480–10240 and the polar tail|23604|$>6.0040\cdot10^{-5}$|$>.9841$|$>.4430$|$>.2003$|$>.1810$
 
 The verifier expands the sorted polynomial coefficients as rational numbers, using exactly the binary values in the table. The normalized radial and transverse first derivatives of $y^n\cos m\theta$ (or its sine companion) use factors $n,m$ and power $y^{n-1}/R$. The Euclidean Hessian uses $n(n-1),m(n-1),n-m^2$ and power $y^{n-2}/R^2$ with the angular derivative's proper sign. Terms with zero multipliers are omitted before evaluating at the pole. Subtract the fixed metric connection applied to the correction gradient to obtain its covariant Hessian. For each endpoint height the verifier obtains its covariant Hessian directly from the physical normal times the physical second fundamental form. Add the time blend and use the actual first metric to compute all five inequalities. Trigonometric factors, ODE jets, time and the monotone step are enclosed on closed boxes. The R1878 endpoint-ray enclosure covers $x\ge16$ through $r=0$. The four reports have empty unresolved lists. Thus $v$ is uniformly strictly convex, has a strict spacelike margin and has Darboux residual strictly positive over the complete disk and time slab.
 

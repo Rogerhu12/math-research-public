@@ -8,12 +8,12 @@ R540七件正式发布于 e5af240e3f596c8b26201950e0c66141b73977fe；source comm
 
 官方实际head是 **99f4ee650e031448e9fcb33ead672e48a8babd3d**，它是发布head的直接子提交，message为原current576规则同步。两头根Git树与课题Git树逐项对照：
 
-| 范围 | 两头实际身份 |
-|---|---|
-| 整个computations树 | a86dfc032fa1b529648ae56cce53e7bd672b8a56 |
-| 整个.github树 | dcd301be4e003bea03d320a0826f2a50627da6ed |
-| 根README | 21bd547f56590b7f2dd279d0297efb289a9b2783 |
-| 本题README | bff8aea253a9e6a7a4fac28d810ac454c5499fec |
+范围|两头实际身份
+-|-
+整个computations树|a86dfc032fa1b529648ae56cce53e7bd672b8a56
+整个.github树|dcd301be4e003bea03d320a0826f2a50627da6ed
+根README|21bd547f56590b7f2dd279d0297efb289a9b2783
+本题README|bff8aea253a9e6a7a4fac28d810ac454c5499fec
 
 本题唯一差异为HANDOFF.md：9863 B / blob516321c45ff6d94d7dfe6975f29fe0dcf3b7d988 改为9816 B / blobad41f9f4e83e4132ad6cc2088df3cf294f904ec9。两份完整文本文行数相同，唯一差异为第7行规则同步记录，更新成11:32:10真实pull已读e5af240e3f596c8b26201950e0c66141b73977fe；其它所有文本逐行相同。原topic整树因此不同，不误称整个topic同字；实际执行源、请求、recipe、plan、工作流及双规则均同字。
 

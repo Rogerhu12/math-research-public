@@ -111,14 +111,14 @@ $$
 
 完整候选源均不运行外部片段注入：
 
-| 完整文件 | 字节 | SHA256 |
-|---|---:|---|
-| so3_zero_moment_continuation_operator.py | 75387 | 3f37789f1624b97cb7f83b1795ac5fe96be3b3026d4078115078f12e8fd4e34a |
-| so3_zero_moment_continuation_geometry.py | 46500 | 613d33aff305a41a6d2857406309add0bb5d3c787be5b8f31ad4c7768446fb20 |
-| fullclosed_zero_moment_continuation_so3_qp.py | 59525 | 9649ed99b614c468258646145948d7c06feb356c72806c73727728ea498ed88e |
-| launch_zero_moment_continuation_so3_actions.py | 13641 | e57eb3d7f85a0abb44fb75ea56e918a9cd254025a718936bc163b82131f774d9 |
-| read_zero_moment_continuation_so3_report.py | 31611 | a0c927aa9d7608a16ad7c051861903ebb533be3602325c2aada60ed6b1ccae61 |
-| derive_zero_moment_continuation_entry.py | 38959 | cc2836a7d04d8df88fdb5e969d9502df953f99f15c03af54efdc380bc51b0200 |
+完整文件|字节|SHA256
+-|-:|-
+so3_zero_moment_continuation_operator.py|75387|3f37789f1624b97cb7f83b1795ac5fe96be3b3026d4078115078f12e8fd4e34a
+so3_zero_moment_continuation_geometry.py|46500|613d33aff305a41a6d2857406309add0bb5d3c787be5b8f31ad4c7768446fb20
+fullclosed_zero_moment_continuation_so3_qp.py|59525|9649ed99b614c468258646145948d7c06feb356c72806c73727728ea498ed88e
+launch_zero_moment_continuation_so3_actions.py|13641|e57eb3d7f85a0abb44fb75ea56e918a9cd254025a718936bc163b82131f774d9
+read_zero_moment_continuation_so3_report.py|31611|a0c927aa9d7608a16ad7c051861903ebb533be3602325c2aada60ed6b1ccae61
+derive_zero_moment_continuation_entry.py|38959|cc2836a7d04d8df88fdb5e969d9502df953f99f15c03af54efdc380bc51b0200
 
 可移植deriver包含新增政策和所有新方法的完整正文，输入五份完整旧源并核其SHA，生成五份完整新源；没有依赖未提交的片段文件。已实际用纯标准库运行它并核五份输出逐字相同，完成AST/compile/重复字面dict键检查，以及原物理/隐式方法和完整driver科学主循环比对。没有本地导入科学库或执行任何F/J/根/矩计算。
 

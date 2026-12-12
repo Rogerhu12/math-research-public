@@ -123,9 +123,9 @@ the native calls were
     node computations/south_6b811939/signed_smyth.js 4 1.1357441081785002 -.45842567013277175 -.9087666768710696 360
     node computations/south_6b811939/signed_smyth.js 4 1.1357441081785002 -.45842567013277175 -.9087666768710696 520
 
-| Radial refinement N | mu | c | c J_R | Physical meridian length |
-|---|---:|---:|---:|---:|
-| 360 | .002842949683453855 | .6817163133375205 | 1.1719657882129375 | 3.3504565776144073 |
-| 520 | .002842949683144623 | .6817163133331299 | 1.1719657882103824 | 3.350456577659653 |
+Radial refinement N|mu|c|c J_R|Physical meridian length
+-|-:|-:|-:|-:
+360|.002842949683453855|.6817163133375205|1.1719657882129375|3.3504565776144073
+520|.002842949683144623|.6817163133331299|1.1719657882103824|3.350456577659653
 
 The corresponding E_R values were -1.1722314765203024 and -1.1722314765202992. These are floating shooting observations, not interval certificates, and the two numerical levels are not a full closed-family refinement. No runtime coordinate array is an independent input or a tracked deliverable. The mathematical existence above is proved separately by the complete parameter argument.

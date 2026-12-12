@@ -2,11 +2,11 @@
 
 **Computer-assisted theorem.** For the R2151 fine physical movie with its actual initial metric $g_0$ and its entire original interval $0\leq t\leq1$, every relative eigenvalue of $g_t-g_0$ has absolute value below 7.400849 ppb. The separate shoulder and disk bounds in the three time slabs are:
 
-| Physical time | Shoulder (ppb) | Disk (ppb) |
-|---|---:|---:|
-| $[0,1/4]$ | 7.400849 | 3.267596 |
-| $[1/4,3/4]$ | 4.484277 | 4.285651 |
-| $[3/4,1]$ | 3.682560 | 3.943056 |
+Physical time|Shoulder (ppb)|Disk (ppb)
+-|-:|-:
+$[0,1/4]$|7.400849|3.267596
+$[1/4,3/4]$|4.484277|4.285651
+$[3/4,1]$|3.682560|3.943056
 
 **Native frame.** On each R2150 radial test subcell let $G(q)$ be the initial Gram at its midpoint. Fit the entries of $G(q)^{-1/2}$ on the longitude grid, using the harmonics $0,2,\ldots,16$ of cosine for the diagonal and $2,4,\ldots,16$ of sine for the off-diagonal. Round the coefficients to multiples of $2^{-34}$; this defines a symmetric matrix $W(q)$ independently of fit accuracy. One family of node evaluations bounds
 $$H=W^T(g_t-g_0)W,\qquad K=W^T g_0 W-I.$$

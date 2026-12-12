@@ -213,13 +213,13 @@ The four families are standard-forward, standard-reverse, enriched-forward and e
 
 The final scientific sources in \(\texttt{scripts/resume_20261126/}\) are as follows. The full SHA-256 identities also appear in the independent run delivery.
 
-| Source | Bytes | Git blob |
-|---|---:|---|
-| r1034_cartesian_torus.py | 9934 | de170815d135ff33ac05640276a02cc181057bf1 |
-| r1034_closed_field_space.py | 7750 | 122f0661883e7f26f37ca652afa926cb5fb6709a |
-| r1034_physical_step.py | 6425 | f6bf0ec65361a72c2fd4e367dab597d8d5d179ca |
-| r1034_whole_diagnostics.py | 7476 | 76d8b2615885de84d6466da99a583d5bfefc6b6a |
-| r1034_whole_solver.py | 5883 | 091d7f2e55ebad5bd30fe8e640614448c5fbaa9f |
+Source|Bytes|Git blob
+-|-:|-
+r1034_cartesian_torus.py|9934|de170815d135ff33ac05640276a02cc181057bf1
+r1034_closed_field_space.py|7750|122f0661883e7f26f37ca652afa926cb5fb6709a
+r1034_physical_step.py|6425|f6bf0ec65361a72c2fd4e367dab597d8d5d179ca
+r1034_whole_diagnostics.py|7476|76d8b2615885de84d6466da99a583d5bfefc6b6a
+r1034_whole_solver.py|5883|091d7f2e55ebad5bd30fe8e640614448c5fbaa9f
 
 The two existing measurement sources under \(\texttt{scripts/resume_20261128/}\) are closed_body_mesh_geometry.py (8315 bytes, Git 23ce25eeb6c3ca89667537152fe59c59a5c2d1a1) and closed_body_mesh_terminal.py (16874 bytes, Git e86f09bfd360b67abfe8075f0a1b6bf0dace7279). The separate compact return reader is r1034_closed_family_observer.py (6267 bytes, Git f653f8f3a4919b013c6638331475ac93ebf1641a). The reader leaves the scientific budgets and physical source untouched.
 

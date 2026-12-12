@@ -96,10 +96,10 @@ original native/physical/RMS/boundary/final-audit gates.
 The entries have been statically parsed without importing or running the
 scientific modules locally:
 
-| New source | Bytes | SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_seven_query_projection_warm.py` | 7,431 | `f6598a5e4738f6c2c310eccc9fd791b68c3731ad3fc3adfd83414450d95c8394` |
-| `geometry_20261114_seven_query_projection_response.py` | 2,575 | `d05df1fd00eab33774ad34ff15a0988250fc49c6aca474656add0cc716d48c6e` |
+New source|Bytes|SHA256
+-|-:|-
+`geometry_20261114_seven_query_projection_warm.py`|7,431|`f6598a5e4738f6c2c310eccc9fd791b68c3731ad3fc3adfd83414450d95c8394`
+`geometry_20261114_seven_query_projection_response.py`|2,575|`d05df1fd00eab33774ad34ff15a0988250fc49c6aca474656add0cc716d48c6e`
 
 The original operator and all original mathematical sources stay frozen.
 Run only in this public repository's GitHub Actions:

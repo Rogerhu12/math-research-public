@@ -2,11 +2,11 @@
 
 **Reproducible numerical result.** The normalized R2151 waist data of [R2365](R2365-an-exact-circular-waist-collar-through-three-quarters-of-the-fixed-motion.md) were developed towards the rim of the actual shoulder at $t=0,7/512,5/256,1/4,1/2,3/4,1$. All three angular and radial resolutions reached $x=1.6$ from the reflecting waist. The worst independently sampled spectral Gram errors on the entire developed prefix decreased as follows. The metric and motion data were identical in all these tests.
 
-| Angular nodes | Uniform steps over $[0,3.2]$ | Peak through $x=1.6$ over all seven phases |
-|---:|---:|---:|
-| 192 | 480 | $2.709726\cdot 10^{-6}$ |
-| 288 | 800 | $3.628352\cdot 10^{-7}$ |
-| 384 | 1,280 | $5.579523\cdot 10^{-8}$ |
+Angular nodes|Uniform steps over $[0,3.2]$|Peak through $x=1.6$ over all seven phases
+-:|-:|-:
+192|480|$2.709726\cdot 10^{-6}$
+288|800|$3.628352\cdot 10^{-7}$
+384|1,280|$5.579523\cdot 10^{-8}$
 
 At the finest resolution the seven independent curvature maxima on that prefix, in the same time order, were $3.008695,2.985086,2.974749,2.506715,1.894618,2.442240,3.010142$ (rounded up). On that resolution the march stopped at $x=2.2600,2.1650,2.1575,2.1450,2.0500,1.9875,1.9375$ respectively. The angular second form of the current numerical position no longer passed the noncharacteristic check. This did not establish an analytic obstruction to continuation. The data also do not enclose all spatial points or intermediate times.
 

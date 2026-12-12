@@ -212,13 +212,13 @@ The maximum discrepancy with the literal independent periodic lift is below 8.89
 
 The audit also differentiates the literal position function independently at four step sizes. At step 1.25e-5, the absolute discrepancies over all twelve rows are bounded by the following rounded-up values.
 
-| Component | Maximum discrepancy |
-|---|---|
-| F_y | 1.48e-9 |
-| F_q | 5.19e-10 |
-| F_yy | 5.75e-4 |
-| F_yq | 2.75e-5 |
-| F_qq | 7.66e-5 |
+Component|Maximum discrepancy
+-|-
+F_y|1.48e-9
+F_q|5.19e-10
+F_yy|5.75e-4
+F_yq|2.75e-5
+F_qq|7.66e-5
 
 These checks exhibit the expected sensitivity to crossing an angular transition and to subtraction error in second differences. At t=1 and u=.31 the independent mixed-derivative discrepancy decreases from .613689 at step .0002 to .102471 at .00005 and .00002398 at .0000125. It increases again to .00032150 at .000003125. The analytic expression itself contains no finite-difference step.
 

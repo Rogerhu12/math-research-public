@@ -16,14 +16,14 @@ actual198 的原 run 为 `43773780174`，source `4b6eea36a8bd7f4aa1b7f2ce09779d3
 
 下表为六个运行／参数正文的最终字节身份；本文是第七件文档。临时工作目录的 `publication-files.json` 列七件路径、字节与SHA，清单不提交为科学输出。
 
-|仓库相对路径|UTF-8 字节|SHA256|
-|---|---:|---|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual198_ten_predictor_normal_resume.py`|54384|`2911f896d2366b0cc4cf4095e7f260a412dada90cbd790936751810d036f4da1`|
-|`topics/visible-flex-larger-amplitude/computations/root_20261116_actual198_ten_predictor_normal_resume_readout.py`|49199|`cb724a6e5c3c7f79a9381b53d6e77e13edc5bd4323e08dfb826a438143b02df9`|
-|`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual198_ten_predictor_normal_resume_temporary.py`|22890|`809cf513f25dbed1ff937e28d5a7b949c93d49f8fe20e55338d35e28539eed43`|
-|`topics/visible-flex-larger-amplitude/computations/actual198-returned-ten-predictor-normal-parameters.json`|21198|`119d751645425d343f38720a4145bf50831551756a431b5dda53e90df18d7712`|
-|`topics/visible-flex-larger-amplitude/computations/public-actual198-ten-predictor-normal-resume-request.json`|77482|`9c30ac0d61c7cb3672c3dbc1f2f5fab47cd3b65b879226ce1357f9a7344ae981`|
-|`.github/workflows/visible-larger-public-actual198-ten-predictor-normal-resume.yml`|33137|`5b836f552375445d2d36e476cf07bf954aff87b8331ca7e415c389adbc948f9b`|
+仓库相对路径|UTF-8 字节|SHA256
+-|-:|-
+`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual198_ten_predictor_normal_resume.py`|54384|`2911f896d2366b0cc4cf4095e7f260a412dada90cbd790936751810d036f4da1`
+`topics/visible-flex-larger-amplitude/computations/root_20261116_actual198_ten_predictor_normal_resume_readout.py`|49199|`cb724a6e5c3c7f79a9381b53d6e77e13edc5bd4323e08dfb826a438143b02df9`
+`topics/visible-flex-larger-amplitude/computations/geometry_20261116_actual198_ten_predictor_normal_resume_temporary.py`|22890|`809cf513f25dbed1ff937e28d5a7b949c93d49f8fe20e55338d35e28539eed43`
+`topics/visible-flex-larger-amplitude/computations/actual198-returned-ten-predictor-normal-parameters.json`|21198|`119d751645425d343f38720a4145bf50831551756a431b5dda53e90df18d7712`
+`topics/visible-flex-larger-amplitude/computations/public-actual198-ten-predictor-normal-resume-request.json`|77482|`9c30ac0d61c7cb3672c3dbc1f2f5fab47cd3b65b879226ce1357f9a7344ae981`
+`.github/workflows/visible-larger-public-actual198-ten-predictor-normal-resume.yml`|33137|`5b836f552375445d2d36e476cf07bf954aff87b8331ca7e415c389adbc948f9b`
 
 新源使用明确独立身份：
 
@@ -50,22 +50,22 @@ request 的 `source_sha256` 为122项：原198全部121项逐值保留，加本 
 
 `source_closure.origin_producer` 为原198的51项，`current_producer` 为52项。原157的41源祖先与全部旧十族来源保留，再加本次入口。旧178/183/185/189/194/198 producer作为准确hash绑定的历史；其旧main均不执行，原157多项式优化main也不执行。实际复用数学子程序如下：
 
-|数学角色|原冻结源 SHA256|
-|---|---|
-|固定 support1/power4 十族|`09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016`|
-|完整十列 Decimal50 模型|`8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7`|
-|原完整十维 QR/clip/Cauchy|`6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861`|
-|全三分量 predictor-normal|`3bec3b7b07c0cb45bef27067c9b00f69e8930b296e1fa7006f716d3a7e6e4066`|
-|本次历史198 producer|`364ac3448aa1a4b077725f38647a665ea24bbcdf4db82f99e6b4bcfe06df26cc`|
+数学角色|原冻结源 SHA256
+-|-
+固定 support1/power4 十族|`09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016`
+完整十列 Decimal50 模型|`8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7`
+原完整十维 QR/clip/Cauchy|`6b55a6d223f0103bb0396a578d89cfd06c6b4888d38dbb4d518eaa3ecb6f2861`
+全三分量 predictor-normal|`3bec3b7b07c0cb45bef27067c9b00f69e8930b296e1fa7006f716d3a7e6e4066`
+本次历史198 producer|`364ac3448aa1a4b077725f38647a665ea24bbcdf4db82f99e6b4bcfe06df26cc`
 
 四个原输入仍按原公开历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 临时恢复并核字节：
 
-|输入|字节|SHA256|
-|---|---:|---|
-|accepted|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|tail anchor|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|tail config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+输入|字节|SHA256
+-|-:|-
+accepted|2614352|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+prepared|4220043|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+tail anchor|6815|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+tail config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 原78源恢复、四输入来源与旧十个字面数组身份保留；原九模型 binding `cc10a080eafa19e282ca22cefa62af57dadaf0ab19e54b0a4e6f7e7188ec32d3`，十族 binding `065b11752c4b72422df2d9564748f2418f0a277401877c00c359d72171eefcbd` 不伪改。本次重新建表并比较完整 canonical 编码；这核验同一输入来源，不能被称为已证准确连续目标。
 

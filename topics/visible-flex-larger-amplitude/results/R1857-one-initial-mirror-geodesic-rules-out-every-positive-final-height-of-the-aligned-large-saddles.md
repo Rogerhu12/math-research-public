@@ -79,13 +79,13 @@ In particular, possible long portions with arbitrarily small angular speed are i
 
 The following table gives upper bounds rounded outwards from the degree \((6,10)\) certificate. The last column is in physical length units.
 
-| r interval | upper bound on \(L-1.51r\) |
-|---|---:|
-| [.903,.925] | 5.930254 |
-| [.925,.95] | 6.043368 |
-| [.95,.975] | 6.185185 |
-| [.975,.99] | 6.268045 |
-| [.99,1] | 6.332118 |
+r interval|upper bound on \(L-1.51r\)
+-|-:
+[.903,.925]|5.930254
+[.925,.95]|6.043368
+[.95,.975]|6.185185
+[.975,.99]|6.268045
+[.99,1]|6.332118
 
 Here are the exact data for independent verification. Take \(A=370633007/40000000\). In the tensor Bernstein basis of degree 6 in y and 10 in t, the rows below give the coefficients of B multiplied by \(10^9\), indexed first by y and then by t, both starting at zero.
 

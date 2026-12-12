@@ -15,11 +15,11 @@
 
 恢复来自完整文本和真实 hash，未凭 hash 猜写旧源码。现在独立提供：
 
-|新源|字节|SHA-256|
-|---|---:|---|
-|geometry_20261115_continuous_nine_scalar_factory_v3.py|42270|`0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e`|
-|geometry_20261115_continuous_nine_scalar_numeric_v3.py|22469|`7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60`|
-|geometry_20261115_continuous_nine_augmented_v3.py|6138|`d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b`|
+新源|字节|SHA-256
+-|-:|-
+geometry_20261115_continuous_nine_scalar_factory_v3.py|42270|`0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e`
+geometry_20261115_continuous_nine_scalar_numeric_v3.py|22469|`7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60`
+geometry_20261115_continuous_nine_augmented_v3.py|6138|`d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b`
 
 当前三源没有覆盖旧 v2 文件，也没有修改原 stored geometry、v3 E producer、原物理 flow 或 BVP 接受条件。
 
@@ -33,12 +33,12 @@
 
 新三个关键 schema：
 
-|层|Schema|
-|---|---|
-|factory result|`R300-continuous-nine-scalar-v3-cut-exact-expression-construction-v1`|
-|准确 model definition|`R300-new-continuous-nine-target-family-v3-cut-v1`|
-|数值 profile|`R300-numerical-nine-profile-with-v3-cut-and-accurate-public-u-target-v1`|
-|数值物理流 wrapper|`R300-current-continuous-nine-profile-v3-cut-original-physical-flow-v1`|
+层|Schema
+-|-
+factory result|`R300-continuous-nine-scalar-v3-cut-exact-expression-construction-v1`
+准确 model definition|`R300-new-continuous-nine-target-family-v3-cut-v1`
+数值 profile|`R300-numerical-nine-profile-with-v3-cut-and-accurate-public-u-target-v1`
+数值物理流 wrapper|`R300-current-continuous-nine-profile-v3-cut-original-physical-flow-v1`
 
 这些格式身份明确 v3 cut 来源。它们没有定义另一套不同的 C 公式；R300 表达树、R286 约定 C、原冻常数和全九控制数学保持。也不能反向推称旧 v2 结果就是新 v3 结果，或将旧 finite-Gauss/mask 标量称为此新连续目标。
 
@@ -84,14 +84,14 @@ Factory 只接受明确的第一项 `original-binary-config-cut-point`，点端�
 
 此消费层的必要实际文件是：
 
-|文件|用途|
-|---|---|
-|v3 result.json|真实总结果及所有小文件/大流身份|
-|input-binding.json|原完整参数、source、query 身份|
-|query-plan.json|原两个 query 和点次序|
-|query-results.json|原实际点/whole 结果与后缀|
-|cut-twojet-readout.json|真实完整点 $E,E_r,E_{rr}$ hull 和完整流身份|
-|core 输入与 R300 model recipe|当前真实 core 和明确新模型参数|
+文件|用途
+-|-
+v3 result.json|真实总结果及所有小文件/大流身份
+input-binding.json|原完整参数、source、query 身份
+query-plan.json|原两个 query 和点次序
+query-results.json|原实际点/whole 结果与后缀
+cut-twojet-readout.json|真实完整点 $E,E_r,E_{rr}$ hull 和完整流身份
+core 输入与 R300 model recipe|当前真实 core 和明确新模型参数
 
 这不意味着大叶原件已由 factory 再次独立证明。输出明确 `complete_original_leaf_arithmetic_repeated_by_this_factory=False`、`complete_original_leaf_payload_not_required_again=True`；原读回的实际 source/run/完整流身份一并保留。
 

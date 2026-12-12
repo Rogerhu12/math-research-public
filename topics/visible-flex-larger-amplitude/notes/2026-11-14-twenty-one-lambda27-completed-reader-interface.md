@@ -17,12 +17,12 @@ readback schema、源pins与说明改变；所有35个函数/类AST逐项相同�
 没有放宽原21reader以同时接受多个不确定schema，也没有通过旧source
 标签替换来把阻尼27产物写成原270。
 
-| 必须存在的当前源 | SHA256 |
-|---|---|
-| 原21domain `geometry_20261114_twenty_one_query_domain_operator.py` | `0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65` |
-| `geometry_20261114_twenty_one_query_lambda27_condensed_warm.py` | `a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c` |
-| `geometry_20261114_twenty_one_query_lambda27_condensed_response.py` | `270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0` |
-| `geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py` | `12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881` |
+必须存在的当前源|SHA256
+-|-
+原21domain `geometry_20261114_twenty_one_query_domain_operator.py`|`0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`
+`geometry_20261114_twenty_one_query_lambda27_condensed_warm.py`|`a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c`
+`geometry_20261114_twenty_one_query_lambda27_condensed_response.py`|`270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0`
+`geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py`|`12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881`
 
 完整transport仍为冻结
 `exact_20261114_fetch_pinned_public_artifact.py`，SHA

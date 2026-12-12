@@ -10,30 +10,30 @@
 
 关键原文件 SHA-256：
 
-|文件|SHA-256|
-|---|---|
-|`result.json`|`7548f90cf7a8da13e88a292cafbc22dd25613b934b4d03bb6597f2b16d6e35a1`|
-|`tail_0001.json.gz`|`08d1e4865cb00d7d48ab169ce387a60119f304bc4dc4953eb8fd029fdbff1160`|
-|`tail_ready.json.gz`|`c6b6e53b276ae9fde93c5d149cbd80cf2f2ea0e680cc08d0977c619eb14b1905`|
-|`tail_intent.json`|`7f939b098dfbca2ed0e67474e50ab7e501cc0f60f58d469171263a49850e6be8`|
-|`config.json`|`456d55c7f4a6cf3df8788c465a67b0774e53fa2fdc26f0d385b0556666cd6f53`|
+文件|SHA-256
+-|-
+`result.json`|`7548f90cf7a8da13e88a292cafbc22dd25613b934b4d03bb6597f2b16d6e35a1`
+`tail_0001.json.gz`|`08d1e4865cb00d7d48ab169ce387a60119f304bc4dc4953eb8fd029fdbff1160`
+`tail_ready.json.gz`|`c6b6e53b276ae9fde93c5d149cbd80cf2f2ea0e680cc08d0977c619eb14b1905`
+`tail_intent.json`|`7f939b098dfbca2ed0e67474e50ab7e501cc0f60f58d469171263a49850e6be8`
+`config.json`|`456d55c7f4a6cf3df8788c465a67b0774e53fa2fdc26f0d385b0556666cd6f53`
 
 ## 2. 实际结果与完整审计
 
 原 worker 正常退出 0，总用时 `805.484174514 s`，实际请求到响应为 `783.520987888 s`。即使初始状态恰为零，原程序仍先做完整 variational shooting pass，再报告第 0 轮 `norm=0`，随后执行完整 audit、J 和 tangent predictor；没有用零解的形式代数代替这条实际执行链。
 
-|原始记录字段|实际值|
-|---|---:|
-|非线性 normalized residual|0|
-|audit `fullD` / `normalizedFullDefect`|0 / 0|
-|audit `minLeading` / `minD`|1 / 1|
-|audit `actualMetric`|`9.992007221626409e-16`|
-|audit `holonomy`|0|
-|audit `formalCurvature`|`7.994254693518797`|
-|cut radius|`0.30000000000000004`|
-|cut background slope|`0.08000000000000027`|
-|cut background second|`-1.866666666666673`|
-|cut E / E′|`1.0064` / `-0.2986666666666687`|
+原始记录字段|实际值
+-|-:
+非线性 normalized residual|0
+audit `fullD` / `normalizedFullDefect`|0 / 0
+audit `minLeading` / `minD`|1 / 1
+audit `actualMetric`|`9.992007221626409e-16`
+audit `holonomy`|0
+audit `formalCurvature`|`7.994254693518797`
+cut radius|`0.30000000000000004`
+cut background slope|`0.08000000000000027`
+cut background second|`-1.866666666666673`
+cut E / E′|`1.0064` / `-0.2986666666666687`
 
 非均值 height、slope、second 均为零；mean slope/second 等于背景，两个 mean correction 为零。保存了完整 `577×192` shooting state、与其一致的 raw-node 副本，以及 `(3T+2)×T=290×96` 的全部 `27840` 个有限 J 条目。J 的 slope 和 mean-slope 行来自实际 shooting tangent 加准确 cut 链式法则；second、mean-second 和 height 行保留原源码的对称差分。没有以 ready 中的线性参考图替代实际 J。
 

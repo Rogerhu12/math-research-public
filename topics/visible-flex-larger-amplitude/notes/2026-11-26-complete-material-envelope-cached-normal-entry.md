@@ -20,14 +20,14 @@
 
 ## 3. 完整入口和依赖 API
 
-|层|完整文件|实际职责|
-|---|---|---|
-|永久记忆|`complete_material_envelope_memory.py`|严格来源闭包、实际历史地址绑定、显式点和隐式包络、append-only typed 分离状态|
-|行选择|`complete_material_envelope_rows.py`|保原完整前缀，追加新包络政策选择的完整物理行|
-|真筛|`so3_reference_centred_c1_material_envelope_geometry.py`|当前全网格、必要的旧径向额外网格、全部显式点及两个主曲率/两支距离真读|
-|科学入口|`fullclosed_reference_centred_c1_material_envelope_so3_qp.py`|原完整 metric/Phase I/回溯循环，只接新记忆和筛选 API|
-|Actions launcher|`launch_reference_centred_c1_material_envelope_so3_actions.py`|完整来源绑定，明确透传全部参数，保公开 Actions 执行限制|
-|纯读数器|`read_reference_centred_c1_material_envelope_so3_report.py`|完整 source/model/预算/每次扫描/三类行及实际归因，不计算 F/J/根/积分|
+层|完整文件|实际职责
+-|-|-
+永久记忆|`complete_material_envelope_memory.py`|严格来源闭包、实际历史地址绑定、显式点和隐式包络、append-only typed 分离状态
+行选择|`complete_material_envelope_rows.py`|保原完整前缀，追加新包络政策选择的完整物理行
+真筛|`so3_reference_centred_c1_material_envelope_geometry.py`|当前全网格、必要的旧径向额外网格、全部显式点及两个主曲率/两支距离真读
+科学入口|`fullclosed_reference_centred_c1_material_envelope_so3_qp.py`|原完整 metric/Phase I/回溯循环，只接新记忆和筛选 API
+Actions launcher|`launch_reference_centred_c1_material_envelope_so3_actions.py`|完整来源绑定，明确透传全部参数，保公开 Actions 执行限制
+纯读数器|`read_reference_centred_c1_material_envelope_so3_report.py`|完整 source/model/预算/每次扫描/三类行及实际归因，不计算 F/J/根/积分
 
 consumer 的真实入口为：
 
@@ -96,11 +96,11 @@ reader 新增一个完整 `material_envelope_binding`：完整核 driver pin、�
 
 run07 的必要输入再生已由独立公开步骤完成，记录见[整个旧载体恢复与径向地址逐字核同](2026-11-26-run07-actual-restored-old-carrier-and-radial-word-identity.md)。执行源为 `ef67425800ae9de626a7f8f48fd89deb125fbf0e4d6af72cf79741d1e254664e`；该步骤仅再生输入，不执行 surface F/J/root，也不是本新入口的科学返回。
 
-|实际输入证据|字节|SHA256|
-|---|---:|---|
-|`run05-actual-observation-carrier-restored/report.json`|19691|`926db461a4efce0fa40ab539b9df28143f8664cca25ec96e95ebe1d7aa83dcdf`|
-|`run05-observations-restored.npz`|227202|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`|
-|`material-envelope-carrier-binding.json`|1537|`aaa65a5ecac807e97cf771a08dd57d2ac26b48adf6acc9592025c0c706581c8e`|
+实际输入证据|字节|SHA256
+-|-:|-
+`run05-actual-observation-carrier-restored/report.json`|19691|`926db461a4efce0fa40ab539b9df28143f8664cca25ec96e95ebe1d7aa83dcdf`
+`run05-observations-restored.npz`|227202|`dc5ffc55ecc4478d265bbad6e8f2abcf672709d99365e14ead01478a4042e7d0`
+`material-envelope-carrier-binding.json`|1537|`aaa65a5ecac807e97cf771a08dd57d2ac26b48adf6acc9592025c0c706581c8e`
 
 本次实际新旧 cells、u 和六 Gauss 字逐字相同。整个当前 carrier 的 SHA 与旧 carrier 不同，所以 ready 显式提供 binding 文件，consumer 仍要重新 hash 并完整读取两个实际 NPZ；不会因上表或 producer 的 `true` 而跳过读取。旧字的真实恢复也没有恢复或伪造 seed19 的旧 protected 升级顺序。
 
@@ -118,16 +118,16 @@ run07 的必要输入再生已由独立公开步骤完成，记录见[整个旧�
 
 ## 11. 完整锁定来源及复现
 
-|完整文件|字节|SHA256|
-|---|---:|---|
-|`complete_material_envelope_memory.py`|40091|`c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152`|
-|`complete_material_envelope_rows.py`|13744|`729910dc27b0dc4fb5b1b019635f8dc606dcb2965fcbd3c47dc380b7a028c8d7`|
-|`so3_reference_centred_c1_material_envelope_geometry.py`|65678|`bd1a2d439e2d83326dc59aa8dd9cdb28dccdbc453ab6f980f281475d44e0471f`|
-|`fullclosed_reference_centred_c1_material_envelope_so3_qp.py`|68070|`cc0a07369a2d9ea5e22d261441420acb4e486a8c0d43f29f57e03378e82627b5`|
-|`launch_reference_centred_c1_material_envelope_so3_actions.py`|17931|`b93af9809adaf42a3eee9328c6ca857156c38609f40db975a92c3bea5f5af991`|
-|`read_reference_centred_c1_material_envelope_so3_report.py`|86230|`104e014062f29969c0c94884bf810b6f9b23999ad8cc902238f981a9b0ad35f7`|
-|`derive_reference_centred_material_envelope_entry.py`|38063|`56d5b7d9b58902cfb413ba1d2c306d7f54a52e401ac27bdf1f0e3547fe120263`|
-|`reference-centred-c1-material-envelope-normal-run07-ready.json`|47633|`a948584e5cf21be77c4a1334a4af29dddc436cbad3b9249dd8abf0af88ac111f`|
+完整文件|字节|SHA256
+-|-:|-
+`complete_material_envelope_memory.py`|40091|`c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152`
+`complete_material_envelope_rows.py`|13744|`729910dc27b0dc4fb5b1b019635f8dc606dcb2965fcbd3c47dc380b7a028c8d7`
+`so3_reference_centred_c1_material_envelope_geometry.py`|65678|`bd1a2d439e2d83326dc59aa8dd9cdb28dccdbc453ab6f980f281475d44e0471f`
+`fullclosed_reference_centred_c1_material_envelope_so3_qp.py`|68070|`cc0a07369a2d9ea5e22d261441420acb4e486a8c0d43f29f57e03378e82627b5`
+`launch_reference_centred_c1_material_envelope_so3_actions.py`|17931|`b93af9809adaf42a3eee9328c6ca857156c38609f40db975a92c3bea5f5af991`
+`read_reference_centred_c1_material_envelope_so3_report.py`|86230|`104e014062f29969c0c94884bf810b6f9b23999ad8cc902238f981a9b0ad35f7`
+`derive_reference_centred_material_envelope_entry.py`|38063|`56d5b7d9b58902cfb413ba1d2c306d7f54a52e401ac27bdf1f0e3547fe120263`
+`reference-centred-c1-material-envelope-normal-run07-ready.json`|47633|`a948584e5cf21be77c4a1334a4af29dddc436cbad3b9249dd8abf0af88ac111f`
 
 新科学 entry 的完整 source role 表和 ready 的完整 source map 还保所有其余实际依赖，包含原 192 selector、旧 point/cotangent、完整谱损失和 Hessian、原全部 H² 范数、QP v3、真实 history walker、完整 fixed seed/base/normal/calibration/C1 来源。完整派生器直接重建三份正文并核上表的预期 SHA，不靠小补丁冒完整体。
 

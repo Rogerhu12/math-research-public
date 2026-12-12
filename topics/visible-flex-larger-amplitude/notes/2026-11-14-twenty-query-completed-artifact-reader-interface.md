@@ -56,12 +56,12 @@ The reader requires
 `exact-constraint-twenty-query-condensed-complete-H-warm-v1` and output
 directory `twenty-condensed-warm`. Its four current producer pins are:
 
-| Source | SHA256 |
-|---|---|
-| geometry_20261114_twenty_query_domain_operator.py | 16157412cbb4af0d01ade0cb3e373413fda175059186ccf17ef3b1d727d27ce1 |
-| geometry_20261114_twenty_query_condensed_warm.py | 9d750fcba45624f23dbae19ca44fded0437f1f5dc15943879cbf046064fe22ee |
-| geometry_20261114_twenty_query_condensed_response.py | 6890d58c28ea697bf025de85f0d276e351041ea8928afdb325d1162dadcece17 |
-| geometry_20261114_twenty_query_collocation_observer_warm.py | 4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05 |
+Source|SHA256
+-|-
+geometry_20261114_twenty_query_domain_operator.py|16157412cbb4af0d01ade0cb3e373413fda175059186ccf17ef3b1d727d27ce1
+geometry_20261114_twenty_query_condensed_warm.py|9d750fcba45624f23dbae19ca44fded0437f1f5dc15943879cbf046064fe22ee
+geometry_20261114_twenty_query_condensed_response.py|6890d58c28ea697bf025de85f0d276e351041ea8928afdb325d1162dadcece17
+geometry_20261114_twenty_query_collocation_observer_warm.py|4b2c875a58c9dfb43581922bfec983188c763b2014fc438cc918b178a50d6a05
 
 The original thirteen left-RMS blocks have intervals
 467,468,469,470,471,472,473,475,477,479,480,481,482, each with its original

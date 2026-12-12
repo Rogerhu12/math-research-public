@@ -22,11 +22,11 @@ R409、R441、R442 的 shared producer 建立真实当前有限场及完整七�
 
 允许的三个明确来源族如下。
 
-| 当前族 | 准确 cut 源 SHA256 | 同源帽 SHA256 | 实际 shared 家族 |
-|---|---|---|---|
-| `current112` | `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` | `0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae` | R409 |
-| `resolution112` | `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52` | `ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364` | R441；含 R456 的真实当前来源 |
-| `completeM` | `747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492` | `21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a` | R442/R451；含 R457 的真实来源注册 |
+当前族|准确 cut 源 SHA256|同源帽 SHA256|实际 shared 家族
+-|-|-|-
+`current112`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b`|`0ff1fa60a619a7df8e58e72e240dc42e99850eacd05b6426cc70e9083f76afae`|R409
+`resolution112`|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52`|`ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364`|R441；含 R456 的真实当前来源
+`completeM`|`747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492`|`21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a`|R442/R451；含 R457 的真实来源注册
 
 所有族继续使用完整 `675ab8df…` 六 jet 解释器。新源自己不重构 Fourier FFT、不重新取 BVP 解，不用给定 SHA 冒已删除的 raw。原 shared loader 真实消费自己的 checkpoint、radial、plan、assembly、target 与 background；准确 cut loader 保完整目标及 C 源；帽 binder 保真实 cuff、全 marker 及实际 Python 模块所有者。现有同源检查全部保留，显示不新增科学阈值。
 

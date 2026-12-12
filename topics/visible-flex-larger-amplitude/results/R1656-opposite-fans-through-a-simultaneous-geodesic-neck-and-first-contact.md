@@ -32,10 +32,10 @@ Indeed with $y=\sin^2 t$ the exact integrand has the extra numerator $\sqrt{1+\d
 
 At $\delta=0$ the enclosures are
 
-| $b$ | $X_s^0$ | second integral |
-|---|---|---|
-| $3.265$ | $(1.15695,1.15698)$ | $(.41412,.41416)$ |
-| $3.27$ | $(1.15749,1.15753)$ | $(.41220,.41225)$ |
+$b$|$X_s^0$|second integral
+-|-|-
+$3.265$|$(1.15695,1.15698)$|$(.41412,.41416)$
+$3.27$|$(1.15749,1.15753)$|$(.41220,.41225)$
 
 To check these inequalities put $L=\pi/6$ or $L=-\tau_s$ respectively and $s_2=\sin^2 L$, equal to $1/4$ or $p_s^2/q^2$. Use the moments
 $$

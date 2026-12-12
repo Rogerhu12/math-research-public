@@ -16,23 +16,23 @@
 
 所有五件均小于100KB。前三件及request目标目录是topics/visible-flex-larger-amplitude/computations；workflow目标目录是.github/workflows。
 
-|文件|字节|SHA-256|
-|---|---:|---|
-|`geometry_20261115_R334_thirty_seven_bound_return_capture.py`|20842|`e32e941648cc35aef45f4f19ef050f90798e2ca0759b887afc2fff5b782a962b`|
-|`exact_20261115_R334_thirty_seven_bound_candidate_diagnostic.py`|54892|`6171fbbbbb79457751b7ba8a26c47c111ba5b1f4f91db8170689441df865eb00`|
-|`geometry_20261115_R334_thirty_seven_bound_same_job.py`|23365|`0979811b4d2a3bf60cd2e4ac6fbc24ee89327c7eb3cc65934567eea28e566778`|
-|`public-thirty-seven-R334-bound-diagnostic-request.json`|26229|`34d8773014637fb30f0dc3dfaf6ef5ef8ff66927901a134c638e42f88a04928c`|
-|`visible-larger-public-thirty-seven-R334-bound-diagnostic.yml`|9738|`c3a4b0d86cc6a58f365e5c71daab259e03434a7c0bce2dcca2eb94a3d0330512`|
+文件|字节|SHA-256
+-|-:|-
+`geometry_20261115_R334_thirty_seven_bound_return_capture.py`|20842|`e32e941648cc35aef45f4f19ef050f90798e2ca0759b887afc2fff5b782a962b`
+`exact_20261115_R334_thirty_seven_bound_candidate_diagnostic.py`|54892|`6171fbbbbb79457751b7ba8a26c47c111ba5b1f4f91db8170689441df865eb00`
+`geometry_20261115_R334_thirty_seven_bound_same_job.py`|23365|`0979811b4d2a3bf60cd2e4ac6fbc24ee89327c7eb3cc65934567eea28e566778`
+`public-thirty-seven-R334-bound-diagnostic-request.json`|26229|`34d8773014637fb30f0dc3dfaf6ef5ef8ff66927901a134c638e42f88a04928c`
+`visible-larger-public-thirty-seven-R334-bound-diagnostic.yml`|9738|`c3a4b0d86cc6a58f365e5c71daab259e03434a7c0bce2dcca2eb94a3d0330512`
 
 精确基线是actual158 source commit `de638f2ab272db4dbe0a695394c126b72a56fa42` 中下列原件：
 
-|新件|原件及原SHA-256|
-|---|---|
-|bound_return_capture|geometry_20261115_R334_thirty_seven_return_capture.py；01a2638409893b60711c3af0ab4d14c6f9bc4272058f2e7577dd41b2db33c59d|
-|bound_candidate_diagnostic|exact_20261115_R334_thirty_seven_candidate_diagnostic.py；3ed6fbc5bed4023197afd8441287fe6ae5655c769e3cb8f2b417fbf1a02d8047|
-|bound_same_job|geometry_20261115_R334_thirty_seven_same_job.py；92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392|
-|bound request|public-thirty-seven-R334-diagnostic-request.json；2d678acda0e17dcd716c5d42574496e586046a7add0802729aaf95ed4d677428|
-|bound workflow|visible-larger-public-thirty-seven-R334-diagnostic.yml；110ba1af40a834e1c0d6236ceeec3fb4df30edd41c199c996e28f18f92a13b4d|
+新件|原件及原SHA-256
+-|-
+bound_return_capture|geometry_20261115_R334_thirty_seven_return_capture.py；01a2638409893b60711c3af0ab4d14c6f9bc4272058f2e7577dd41b2db33c59d
+bound_candidate_diagnostic|exact_20261115_R334_thirty_seven_candidate_diagnostic.py；3ed6fbc5bed4023197afd8441287fe6ae5655c769e3cb8f2b417fbf1a02d8047
+bound_same_job|geometry_20261115_R334_thirty_seven_same_job.py；92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392
+bound request|public-thirty-seven-R334-diagnostic-request.json；2d678acda0e17dcd716c5d42574496e586046a7add0802729aaf95ed4d677428
+bound workflow|visible-larger-public-thirty-seven-R334-diagnostic.yml；110ba1af40a834e1c0d6236ceeec3fb4df30edd41c199c996e28f18f92a13b4d
 
 原158三个诊断源码仍在来源闭包中，只作为来源，不执行。原94 pins逐项保留，新增上述三个独立源码，总97 pins。原155 recipe的90源码、原batch worker一件以及原三参数文件不变；三个新源码各用新basename和v2 schema，不覆盖旧158。完整request列出全部97项，不依赖此表省略的短名。
 

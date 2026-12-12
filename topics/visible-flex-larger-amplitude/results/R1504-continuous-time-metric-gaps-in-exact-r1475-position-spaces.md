@@ -4,11 +4,11 @@ Fix any shooting root of R1475 in $[1317272177890,1317272177905]/10^{13}$, and a
 
 For any positive common metric $g$, at some time and material point the largest absolute metric-difference entry in a $g$-orthonormal basis exceeds the threshold in the last column. Each row also gives the stronger operator bounds.
 
-| $d$ | Independent scalar functions modulo constants | Relative to $I_+$, operator ppm | Relative to an arbitrary common $g$, operator ppm | Largest of the three $g$-orthonormal entries, ppm |
-|---:|---:|---:|---:|---:|
-| 2 | 13 | 444.4009 | 222.1511 | 111.07556 |
-| 3 | 20 | 183.7923 | 91.88772 | 45.94386 |
-| 4 | 29 | 122.8581 | 61.42529 | 30.71264 |
+$d$|Independent scalar functions modulo constants|Relative to $I_+$, operator ppm|Relative to an arbitrary common $g$, operator ppm|Largest of the three $g$-orthonormal entries, ppm
+-:|-:|-:|-:|-:
+2|13|444.4009|222.1511|111.07556
+3|20|183.7923|91.88772|45.94386
+4|29|122.8581|61.42529|30.71264
 
 **Material-coordinate argument.** Use the six endpoint functions and monomials $x^iy^jz^k$, $k\in\{0,1\}$, $i+j+k\le d$. Omit constants and $z$, since the sum of the two third endpoint coordinates is $2Hz$. The span is independent of $m$. Indeed the six coordinates are obtained from the six functions in $X,Y$ by a constant invertible matrix for every $m>0$. Take a basis row vector $\psi$ whose first three entries are exactly the coordinates of $F_+(m)$. The remaining columns are dyadic real combinations of the basis at a fixed reference $m$. The derivative bound below certifies independence modulo constants. Any scalar dependence $k$ would give a nonzero matrix $kv^T$ in the nullspace of the derivative in the symmetric slice. Choose $v$ to be the first three entries of $k$, or any nonzero vector when those entries vanish.
 

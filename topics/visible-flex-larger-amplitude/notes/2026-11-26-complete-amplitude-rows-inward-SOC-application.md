@@ -98,13 +98,13 @@ s_z=v^TAz,\qquad \Delta\Phi_{{\rm model},z}=2s_z+\|Az\|^2.
 
 全部源位于 `scripts/resume_20261126/`；下表身份为作者端静态构造完成时的完整字节 SHA256。
 
-| 文件 | SHA256 |
-|---|---|
-| `complete_amplitude_rows_soc.py` | `734c1fcc80006e7da52ea7aa8cda4dea02e75714b4b550c20f64dae9cfe67061` |
-| `derive_mean_amplitude_complete_soc.py` | `e731954fa5e62ec7b6bb7098f993fcc00ba03e9e924e15f7ea1d64472419d0a4` |
-| `fullclosed_mean_amplitude_complete_soc.py` | `3adccbbef31545df8c33bc5144da6db4adb34549300c60da4de6789602b38a11` |
-| `launch_mean_amplitude_complete_soc.py` | `954e9c94edac24a984c99a2439608b490b8327a669cbf94394de88208060f494` |
-| `read_mean_amplitude_complete_soc_report.py` | `9cd0e0f06fb7cb5b5cb97352c17595b6a80f5f681b220d3b90955955b3a202fb` |
+文件|SHA256
+-|-
+`complete_amplitude_rows_soc.py`|`734c1fcc80006e7da52ea7aa8cda4dea02e75714b4b550c20f64dae9cfe67061`
+`derive_mean_amplitude_complete_soc.py`|`e731954fa5e62ec7b6bb7098f993fcc00ba03e9e924e15f7ea1d64472419d0a4`
+`fullclosed_mean_amplitude_complete_soc.py`|`3adccbbef31545df8c33bc5144da6db4adb34549300c60da4de6789602b38a11`
+`launch_mean_amplitude_complete_soc.py`|`954e9c94edac24a984c99a2439608b490b8327a669cbf94394de88208060f494`
+`read_mean_amplitude_complete_soc_report.py`|`9cd0e0f06fb7cb5b5cb97352c17595b6a80f5f681b220d3b90955955b3a202fb`
 
 完整新 driver 由真实修复后的 amplitude v2 全体 `970f03ad...` 派生，而非旧失败的 `ae6fbf5e...`。其 source deriver 逐锚点验证原完整 bytes，再绑定完整生成体；报告使用独立新 schema。下游不得把该报告 relabel 成旧 R683/R688 构造来源，也不得从未验证的嵌套 provenance 顶层猜一个物理 source SHA。
 

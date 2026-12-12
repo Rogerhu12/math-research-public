@@ -51,17 +51,17 @@ The complete interval report and input receipts are retained as the public Actio
 
 Published source commit `529bb1ceec76abb89316f7c65d3ffd545fe83960`; [run 47438129889](https://github.com/Rogerhu12/math-research-public/actions/runs/47438129889), job `145408466296`, artifact `15895464283`. The root read the entire 24576-character official log. All 384 angular cells and 672 radial cells passed. The strictly positive reported lower bounds were:
 
-| Quantity | Returned lower bound |
-|---|---:|
-| U | .4261227432508582 |
-| J | .5534531979363538 |
-| D = y²+z² | .35282281619940903 |
-| P at lambda=0 | .1365684348358189 |
-| P at lambda=.113 | .05113090234612776 |
-| Outer oriented volume | .1498862543443568 |
-| Original multiplier | .9650791664031719 |
-| Outer face x | .8495181446039581 |
-| True rolled-cap support | 1.043 |
+Quantity|Returned lower bound
+-|-:
+U|.4261227432508582
+J|.5534531979363538
+D = y²+z²|.35282281619940903
+P at lambda=0|.1365684348358189
+P at lambda=.113|.05113090234612776
+Outer oriented volume|.1498862543443568
+Original multiplier|.9650791664031719
+Outer face x|.8495181446039581
+True rolled-cap support|1.043
 
 The native core face x is enclosed in [.06505944800457207,.06605317902053298], giving the certified full mobile cylindrical halfwidth above .0512. The actual axis-box radial difference obeys Delta>-.0009143678787439714. The serialized mobile8 state has multiplier above .9432695914330852 and waist coefficient l1 below .025542268916748583; its actual axes lie in the specified exact rational boxes.
 

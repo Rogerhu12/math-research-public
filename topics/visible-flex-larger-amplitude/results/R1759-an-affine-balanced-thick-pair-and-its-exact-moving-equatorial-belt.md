@@ -58,7 +58,7 @@ The analytic Gauss–Codazzi equations in $(m,b)$ solve for the two $y$ derivati
 
 Reproduce with [affine_phase_tube.py](../scripts/r1759/affine_phase_tube.py). Original run 48707418475. Both AFFINE_PHASE_TUBE words returned the complete compact and infinite-tail certificate; uniform weights $1/4,3/8,1/2$ all passed.
 
-| Word | Job | Accepted compact slabs | Maximum subdivision | SHA-256 of phase_family_tube.json |
-|---|---:|---:|---:|---|
-| one_thousandth | 149722005796 | 3677 | 5 | cb0c0134d9ab32c4e7d82c7ad2e694f5ee7fceba4a622b91cceeeb71ca1d7722 |
-| one_four_thousandth | 149722006042 | 3611 | 4 | fd7a8cd229a666b5002f9b155a1d1c0aa8cf47ae819655d55ee4af68619f0f7c |
+Word|Job|Accepted compact slabs|Maximum subdivision|SHA-256 of phase_family_tube.json
+-|-:|-:|-:|-
+one_thousandth|149722005796|3677|5|cb0c0134d9ab32c4e7d82c7ad2e694f5ee7fceba4a622b91cceeeb71ca1d7722
+one_four_thousandth|149722006042|3611|4|fd7a8cd229a666b5002f9b155a1d1c0aa8cf47ae819655d55ee4af68619f0f7c

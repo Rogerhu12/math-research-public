@@ -15,14 +15,14 @@
 
 ## 2. 已有可执行链及真实对象
 
-|阶段|直接调用的冻结入口|对象与输出|
-|---|---|---|
-|原 accepted 有限场的材料读出|`geometry_20261114_lifted_modes_after_accept.py`|原完整 physical state、共同材料角、z0 和材料 mean；`physical-material-prefix.json`、`material-cut-packet`、原有限闭包及自身尾 `complete-4.json`|
-|入口有限 C² 规范形|`geometry_20261114_inlet_parity_normal_form.py audit/readout/closed`|R249 首 Hermite 单元的共享节点规范形；新前缀实际读出、同场 normalized closed；原 checkpoint 不改写，也不重新宣称 BVP 接受|
-|共享位置背景|`geometry_20261114_shared_background_normal_form.py`|从上一闭包同一背景表的实际 0/1/2 jet 构造一份精确共享节点实 quintic B；descriptor 为 gzip|
-|共享 B 完整闭场|`geometry_20261114_shared_background_closed_assembly.py render`|同一 R249 前缀、同一 actual tail、同一固定帽/mean/SE2；在自己的 B 上重新形成完整角函数的 cut correction|
-|全空间覆盖及完整位置包|`geometry_20261114_shared_background_continuous_cover.py`|使用 `load_shared_bundle` 重构同一新对象；保原 R241 空间门及所有活动块/两完整帽的 position packet|
-|真实整像幅度及固定 H|`geometry_20261114_shared_background_held_hausdorff.py`|完整位置包与两整个带弱标记帽；整面 D 上界、真实 δhold 下界、`diam(H)/D` 下界|
+阶段|直接调用的冻结入口|对象与输出
+-|-|-
+原 accepted 有限场的材料读出|`geometry_20261114_lifted_modes_after_accept.py`|原完整 physical state、共同材料角、z0 和材料 mean；`physical-material-prefix.json`、`material-cut-packet`、原有限闭包及自身尾 `complete-4.json`
+入口有限 C² 规范形|`geometry_20261114_inlet_parity_normal_form.py audit/readout/closed`|R249 首 Hermite 单元的共享节点规范形；新前缀实际读出、同场 normalized closed；原 checkpoint 不改写，也不重新宣称 BVP 接受
+共享位置背景|`geometry_20261114_shared_background_normal_form.py`|从上一闭包同一背景表的实际 0/1/2 jet 构造一份精确共享节点实 quintic B；descriptor 为 gzip
+共享 B 完整闭场|`geometry_20261114_shared_background_closed_assembly.py render`|同一 R249 前缀、同一 actual tail、同一固定帽/mean/SE2；在自己的 B 上重新形成完整角函数的 cut correction
+全空间覆盖及完整位置包|`geometry_20261114_shared_background_continuous_cover.py`|使用 `load_shared_bundle` 重构同一新对象；保原 R241 空间门及所有活动块/两完整帽的 position packet
+真实整像幅度及固定 H|`geometry_20261114_shared_background_held_hausdorff.py`|完整位置包与两整个带弱标记帽；整面 D 上界、真实 δhold 下界、`diam(H)/D` 下界
 
 原 `after_accept` 自带的 `finite-closed` 并不是下面共享 B 对象的替代物。它也是保存原 finite field、独立 height/w/wr renderer 与后处理代价的必要来源。新入口保留原记录，再单独保存两次后处理的身份。
 
@@ -103,18 +103,18 @@ python computations/geometry_20261114_full_dn_closed_followup.py build \
 
 主要最终路径：
 
-|相对 build 输出目录|内容|
-|---|---|
-|`result.json`|本次组合真实完成状态、输入/源/子输出 receipt，未付项|
-|`input-binding.json.gz`|原实际输入、完整冻结 scalar/actual-tail 来源，非重解|
-|`normalized/inlet-parity-audit.json`|R249 同场首单元代价与明确范围|
-|`normalized/physical-material-prefix.json`|规范化后整个材料前缀自己的读出|
-|`normalized/closed/surface-*`|R249 后、原独立背景 renderer 的来源闭包|
-|`shared/background-normal-form.json.gz`|精确共享 B descriptor|
-|`shared/closed/surface-*`|同一新的完整共享 B 闭包及 phase meshes、normal samples|
-|`finite-construction.json.gz`|实际两帽、mean、SE2、cut、B 和 limitations 的原报告值|
-|`existing-observations.json.gz`|仅复制原消费者实际样点统计，不制造连续界|
-|`output-inventory.json.gz`|新输出树所有文件字节/SHA；大 payload 仍完整 artifact|
+相对 build 输出目录|内容
+-|-
+`result.json`|本次组合真实完成状态、输入/源/子输出 receipt，未付项
+`input-binding.json.gz`|原实际输入、完整冻结 scalar/actual-tail 来源，非重解
+`normalized/inlet-parity-audit.json`|R249 同场首单元代价与明确范围
+`normalized/physical-material-prefix.json`|规范化后整个材料前缀自己的读出
+`normalized/closed/surface-*`|R249 后、原独立背景 renderer 的来源闭包
+`shared/background-normal-form.json.gz`|精确共享 B descriptor
+`shared/closed/surface-*`|同一新的完整共享 B 闭包及 phase meshes、normal samples
+`finite-construction.json.gz`|实际两帽、mean、SE2、cut、B 和 limitations 的原报告值
+`existing-observations.json.gz`|仅复制原消费者实际样点统计，不制造连续界
+`output-inventory.json.gz`|新输出树所有文件字节/SHA；大 payload 仍完整 artifact
 
 任何子程序非零返回时停止后续依赖步骤，保原日志/已完成子结果/`failure.json`。这是实际失败保全，不增加新的数学验收。
 

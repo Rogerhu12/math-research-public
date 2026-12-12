@@ -39,16 +39,16 @@ ROOT完整读取[初几何固定观察](https://github.com/Rogerhu12/math-resear
 
 17:56:52.447061Z初完整几何实际返回，真点`7e06e86e65d3edffa946bacbfc47a8e3f09ba95bfe5ff5d2ee53816b1c68ac47`，Phi681.6517423825408、relative Gram.4061652531176999、initial_geometry_complete=true、最大正物理g=.5305849371949052。ROOT与[原33原报告](2026-11-28-run33-section16-retry.md)核同的是这个完整点及这些已返回标量，不宣称两完整数据逐bit一致或整个算法等价。
 
-|初完整几何项|真实数值|
-|---|---:|
-|reach g|.5305849371949052|
-|body diameter g|−.03813552733778258|
-|distance plus g|.11391238912344381|
-|distance minus g|−3.0936337267043594|
-|cap diameter g|−.06715131487906445|
-|height floor g|−1.0411715967426867|
-|maximum absolute principal|12.32709940409259|
-|body diameter point lower|4.117175466515689|
+初完整几何项|真实数值
+-|-:
+reach g|.5305849371949052
+body diameter g|−.03813552733778258
+distance plus g|.11391238912344381
+distance minus g|−3.0936337267043594
+cap diameter g|−.06715131487906445
+height floor g|−1.0411715967426867
+maximum absolute principal|12.32709940409259
+body diameter point lower|4.117175466515689
 
 实际最坏K地址cell885/u.8306046932331322/phiπ/2/branch1/s2.1573631007205925。首restoration α1真trial`291f3943db2d5de24f7911923412fb8013b0d3cc739c09a0b5f6038a183151ad`，18:13:22.525168Z统计返回Phi731.1417800730309/Gram.4097559009463338；截至18:48:56Z其完整几何与trial_accepted仍未返回、accepted_directions=0、complete_report=false。原33已拒绝这个旧run的同名trial、后已接受另一半步的结论，不能借来填新47的尚未返回字段。
 

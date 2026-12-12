@@ -6,10 +6,10 @@
 
 对应的两个独立源是：
 
-| 源文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| [geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs) | 23039 | 5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568 |
-| [geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py) | 48583 | 6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3 |
+源文件|字节数|SHA-256
+-|-:|-
+[geometry_20261115_current_C_ten450_radial_readout.mjs](../computations/geometry_20261115_current_C_ten450_radial_readout.mjs)|23039|5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568
+[geometry_20261115_current_C_ten450_shared_field.py](../computations/geometry_20261115_current_C_ten450_shared_field.py)|48583|6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3
 
 源码未执行本地科学计算；本文的恒等式为解析论证。所有实际 root、RK、FFT、DDY、精确有理 Hermite 及区间计算均只能在本仓公开 Actions 中发生。未来运行必须自行给出真实输入、资源和结果身份，本文不选择未来场、阈值、帽参数或成功结论。
 

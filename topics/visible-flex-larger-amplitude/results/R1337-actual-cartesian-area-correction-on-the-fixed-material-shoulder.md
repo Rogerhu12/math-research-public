@@ -16,11 +16,11 @@ Area quadrature uses seven Gauss points on every union cell of the physical part
 
 ## Returned physical steps
 
-| Actual state | Original-grid Gram peak | Offset-grid Gram peak | Shoulder area | Excess over target |
-|---|---:|---:|---:|---:|
-| Parent | .004088124741 | not used as a new bound | 8.590336140217289 | 87.243599 ppm |
-| First accepted half step | .003745236360 | .003745685006 | 8.589985074616342 | 46.372529 ppm |
-| Second accepted half step | .003691709272 | .003693522851 | 8.589790513006065 | 23.721659 ppm |
+Actual state|Original-grid Gram peak|Offset-grid Gram peak|Shoulder area|Excess over target
+-|-:|-:|-:|-:
+Parent|.004088124741|not used as a new bound|8.590336140217289|87.243599 ppm
+First accepted half step|.003745236360|.003745685006|8.589985074616342|46.372529 ppm
+Second accepted half step|.003691709272|.003693522851|8.589790513006065|23.721659 ppm
 
 The first saved state has SHA-256 `f245a58d74022747cb479faa09158478a1adc09f1882bb077d7b38cbd98a4df6`. Its offset-grid curvature/radius are $3.891957713618/1.284619070635$. The second is `035a832a43c4f548971a8cf17dc2d3e44844f153de73b4ac8e057519fb3ae09f`, with $3.892016026791/1.284620138661$. These checks do not establish global reach. In particular the old da28 tube cannot be assigned to either successor.
 

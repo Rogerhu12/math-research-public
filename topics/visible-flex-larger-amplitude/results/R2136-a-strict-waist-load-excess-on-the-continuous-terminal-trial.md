@@ -12,10 +12,10 @@ $$
 $$
 The norm bounds use sums of the real harmonic amplitudes and the differentiated amplitudes. The directed discrete Fourier transform includes the single Nyquist cosine. The area factor is evaluated from the original material endpoint jets after 1080 radial steps of width $1/640$. On 65,536 closed angular cells its minimum exceeds .41769. Dividing each cell numerator bound by its own area lower bound gives the following outward estimates.
 
-| Clock | Angular component error | Mixed component error | Load loss upper bound |
-| --- | ---: | ---: | ---: |
-| 30 | .000770 | .000290 | .00266 |
-| 32 | .000640 | .000255 | .00244 |
+Clock|Angular component error|Mixed component error|Load loss upper bound
+-|-:|-:|-:
+30|.000770|.000290|.00266
+32|.000640|.000255|.00244
 
 Indeed, the [R2108 weight bounds](R2108-a-physical-diameter-chord-and-curvature-thresholds-for-the-frozen-waist.md) give $1.822778(.000770)+4.313759(.000290)<.00266$ and $1.945793(.000640)+4.650188(.000255)<.00244$. Subtraction from the [R2116 strict excesses](R2116-a-certified-waist-only-obstruction-independent-of-every-polar-trace.md) .05835 and .07518 gives the stated bounds. Thus any exact shoulder at these clocks also has to move the incoming trace away from this particular continuous terminal trial in the indicated load direction.
 

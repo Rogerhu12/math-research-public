@@ -28,19 +28,19 @@ For the meridian perturbation $Ae_r+We_z$ the unnormalized pairing is $\int F(A-
 
 Each entry uses the full polynomial Cartesian world. The columns give its peak relative Gram defect in the original chart, the peak after per-latitude angular arclength registration including its radial derivative, actual peak principal curvature, maximum distance among the 20,354 diameter samples, their product and the seven-mark lower bound divided by that sampled diameter. Pole-to-pole closure, curvature, diameter, support and metric accuracy at finite sampling do not certify continuum bounds.
 
-|Order|Amplitude|Gram|Registered Gram|Curvature|Sampled diameter|Product|Mark ratio|
-|---:|---:|---:|---:|---:|---:|---:|---:|
-|3|0.001|3.324198e-8|1.348766e-8|2.0941544|3.98007393|8.3348892|0.001728407|
-|3|0.002|5.323234e-7|2.235980e-7|2.0969032|3.98016164|8.3460135|0.003454789|
-|3|0.004|0.000008545639|0.000004212290|2.1023346|3.98033496|8.3679961|0.006893724|
-|3|0.008|0.0001384631|0.00009145948|2.1127443|3.98066473|8.4101268|0.01366283|
-|3|0.015|0.001771057|0.001634254|2.1283940|3.98113701|8.4734280|0.02485326|
-|3|0.15|4.691246|9.036927|19702.648|13.8256117|272401.15|0.4443314|
-|4|0.001|1.748705e-9|1.697437e-9|2.0941544|3.98007393|8.3348892|0.001728407|
-|4|0.002|5.646986e-8|5.449207e-8|2.0969032|3.98016164|8.3460136|0.003454789|
-|4|0.004|0.000001835860|0.000001753177|2.1023350|3.98033496|8.3679976|0.006893724|
-|4|0.008|0.00006012294|0.00005695687|2.1127506|3.98066472|8.4101518|0.01366283|
-|4|0.015|0.001419386|0.001383308|2.1284709|3.98113688|8.4737340|0.02485326|
-|4|0.15|3.933310|280.3286|687666.77|30.4344852|20928784|0.1794830|
+Order|Amplitude|Gram|Registered Gram|Curvature|Sampled diameter|Product|Mark ratio
+-:|-:|-:|-:|-:|-:|-:|-:
+3|0.001|3.324198e-8|1.348766e-8|2.0941544|3.98007393|8.3348892|0.001728407
+3|0.002|5.323234e-7|2.235980e-7|2.0969032|3.98016164|8.3460135|0.003454789
+3|0.004|0.000008545639|0.000004212290|2.1023346|3.98033496|8.3679961|0.006893724
+3|0.008|0.0001384631|0.00009145948|2.1127443|3.98066473|8.4101268|0.01366283
+3|0.015|0.001771057|0.001634254|2.1283940|3.98113701|8.4734280|0.02485326
+3|0.15|4.691246|9.036927|19702.648|13.8256117|272401.15|0.4443314
+4|0.001|1.748705e-9|1.697437e-9|2.0941544|3.98007393|8.3348892|0.001728407
+4|0.002|5.646986e-8|5.449207e-8|2.0969032|3.98016164|8.3460136|0.003454789
+4|0.004|0.000001835860|0.000001753177|2.1023350|3.98033496|8.3679976|0.006893724
+4|0.008|0.00006012294|0.00005695687|2.1127506|3.98066472|8.4101518|0.01366283
+4|0.015|0.001419386|0.001383308|2.1284709|3.98113688|8.4737340|0.02485326
+4|0.15|3.933310|280.3286|687666.77|30.4344852|20928784|0.1794830
 
 Doubling the three smallest amplitudes multiplies the cubic-world Gram defect by about 16 and the quartic-world defect by about 32. At $.002$ both sampled peak errors are below one part per million and the measured seven-mark ratio is $.003455$. At $.15$ the third-order world has sampled support $-2.3060$ and the fourth-order world $-3.0353$. The respective curvature–diameter products exceed $2.7\times10^5$ and $2.09\times10^7$. Thus the strong input does not satisfy the thickness condition. The return computation uses finite polar expansions, without an all-orders convergence estimate or a whole-surface fixed-metric refinement. A bare material phase preserves its image. An image-changing grip remains an additional condition on any eventual closed isometric solution.

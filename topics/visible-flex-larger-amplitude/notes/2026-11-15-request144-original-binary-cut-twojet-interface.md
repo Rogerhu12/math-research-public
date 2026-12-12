@@ -17,12 +17,12 @@ Request 139 已实际完成原 160×9 个有限头 piece、全部六 primitive �
 
 ## 2. 文件与身份
 
-|文件|字节|SHA-256|
-|---|---:|---|
-|geometry_20261115_stored_C_v3_cut_twojet_readout.py|19023|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`|
-|original-stored-continuous-E144-queries.json|1303|`4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59`|
-|public-original-stored-continuous-E-request.json|11288|`dcd4a892c8b38bf5f3f1923ea530a58095e76fd52ccdfeed4962370f5ff21e1f`|
-|visible-larger-public-stored-continuous-E.yml|27336|`209794c4601c6bcc4ef04a9d0491b3d3c8c84c6d7a2f2f49b0d8ec99c14464c0`|
+文件|字节|SHA-256
+-|-:|-
+geometry_20261115_stored_C_v3_cut_twojet_readout.py|19023|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`
+original-stored-continuous-E144-queries.json|1303|`4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59`
+public-original-stored-continuous-E-request.json|11288|`dcd4a892c8b38bf5f3f1923ea530a58095e76fd52ccdfeed4962370f5ff21e1f`
+visible-larger-public-stored-continuous-E.yml|27336|`209794c4601c6bcc4ef04a9d0491b3d3c8c84c6d7a2f2f49b0d8ec99c14464c0`
 
 前三件位于 `topics/visible-flex-larger-amplitude/computations/`，workflow 位于 `.github/workflows/`。原 shared request 的路径保持
 `computations/public-original-stored-continuous-E-request.json`；只有这个原 push trigger 触发本次计算，不增加并行重复 lane。
@@ -63,11 +63,11 @@ Request 139 已实际完成原 160×9 个有限头 piece、全部六 primitive �
 `8bd267107cc8710d371f3b62c02986655ac965b0`
 在 Actions 内逐 byte 恢复；输入不重序列化。
 
-|输入|原字节|SHA-256|
-|---|---:|---|
-|T112-config.json|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
-|原 calibration ledger ready|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
-|原 stored-reference ready|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
+输入|原字节|SHA-256
+-|-:|-
+T112-config.json|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
+原 calibration ledger ready|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
+原 stored-reference ready|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
 
 原路径分别沿 request139。第一件公开 Git blob 为 `543d8364593985305438dda6a0c89b4b1a9c7ec5`，后二件为 `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`、`b6c44fe237750f13c8b10366f15525b481a74e09`。
 
@@ -172,19 +172,19 @@ $$
 
 临时 `cut-twojet-readout.json` 的核心字段如下：
 
-|字段|精确含义|
-|---|---|
-|`actual_source_result`|同次原 v3 result 完整 bytes/SHA|
-|`actual_original_config` / `actual_original_query_recipe`|两原输入及 decoded 身份|
-|`actual_input_binding` / `actual_query_results`|原文件完整描述器|
-|`complete_original_query_leaf_stream`|原全叶流 file/bytes/rows/SHA|
-|`original_binary_cut`|原 key、little-endian word、精确有理数、未重归一标志|
-|`actual_point_query`|原 query 小记录完整复制|
-|`point_twojet_enclosure_complete`|上述完整源与点域责任|
-|`same_point_E_Er_Err_enclosures`|三个精确 hull 及各 exact_full_width，或 null|
-|`selected_leaf_span` / `selected_original_leaf_count` / `selected_leaf_kind_counts`|原点叶跨度、数量及类型计数|
-|`original_natural_outer_radius` 及差值记录|原真实自然半径，非 cut 重标|
-|`original_all_query_*` / `original_error` / `original_unvisited_query_suffix`|全请求责任保留|
+字段|精确含义
+-|-
+`actual_source_result`|同次原 v3 result 完整 bytes/SHA
+`actual_original_config` / `actual_original_query_recipe`|两原输入及 decoded 身份
+`actual_input_binding` / `actual_query_results`|原文件完整描述器
+`complete_original_query_leaf_stream`|原全叶流 file/bytes/rows/SHA
+`original_binary_cut`|原 key、little-endian word、精确有理数、未重归一标志
+`actual_point_query`|原 query 小记录完整复制
+`point_twojet_enclosure_complete`|上述完整源与点域责任
+`same_point_E_Er_Err_enclosures`|三个精确 hull 及各 exact_full_width，或 null
+`selected_leaf_span` / `selected_original_leaf_count` / `selected_leaf_kind_counts`|原点叶跨度、数量及类型计数
+`original_natural_outer_radius` 及差值记录|原真实自然半径，非 cut 重标
+`original_all_query_*` / `original_error` / `original_unvisited_query_suffix`|全请求责任保留
 
 报告还明确旧 finite selector/旧点导数未认证、没有 accepted field、没有相对 metric 阈值、没有 cut DN 或有限头线性 transfer、原根族未选择。输出 schema 不自动支付这些责任。
 

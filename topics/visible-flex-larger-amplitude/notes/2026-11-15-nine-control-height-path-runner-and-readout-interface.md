@@ -8,10 +8,10 @@
 
 主适配器及其数学／生命周期接口见[九控制同worker高度路径接口](2026-11-15-nine-control-same-worker-height-path-full112-interface.md)。新增两份独立小源为：
 
-| 文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| root_20261115_nine_control_height_path_run.py | 9687 | d075af46b0dc57aafa4b484eee292e309fcd83adcd95e7c0a30a2a534e770d5e |
-| root_20261115_nine_control_height_path_scalar_readout.py | 26840 | c756ede79cba7a4490f97801e8afe31e51e373a5e0946df89c7ab0f489ec2427 |
+文件|字节数|SHA-256
+-|-:|-
+root_20261115_nine_control_height_path_run.py|9687|d075af46b0dc57aafa4b484eee292e309fcd83adcd95e7c0a30a2a534e770d5e
+root_20261115_nine_control_height_path_scalar_readout.py|26840|c756ede79cba7a4490f97801e8afe31e51e373a5e0946df89c7ab0f489ec2427
 
 外壳直接基线是 `root_20261115_six_control_height_path_run.py`，9677B／`0836ed339974d5f21cdbd110f1a78ba5fb9232f5ee4f22c74849b2ee16d133dc`；reader基线是 `root_20261115_six_control_height_path_scalar_readout.py`，26540B／`4a0ab4a7ad8fbd62dd5fced0f15431498934d000af2681e137dc237b8ebaf5be`。旧文件完全不动。
 

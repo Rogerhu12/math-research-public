@@ -4,11 +4,11 @@ Start each row at R2246 Tile 3 plus R2354 section 1. Use the two entire cubic pr
 
 **Select the shared columns from the physical errors.** At updates 0,3,6 let $J_i$ be the moving Gram derivative with the scalar waist constraint and $S_i$ its damped least-squares inverse. For the current residual $R_i$ pull $(I-J_i S_i)^jR_i$ back by the initial derivative adjoint for $j=1,3$. Project to the initial normal tile space. Include smoothed versions in radial and angular control indices and add low angular rows at twelve radial centers and seam controls. Retain up to 35 earlier columns. Use pivoted QR with relative column normalization, diagonal cutoff $2\cdot10^{-7}$ and at most 186 columns. The three actual dimensions are tabulated. Eliminate the moving fields with the eight-block normal equations and perform up to six quadratic re-projections in each trial. Each reported section accepted eight updates. Re-evaluate on seven probes per cell at shift .173 and $4L+9$ interior angles and the axes, versus four at .5 and $3L+5$ interior angles for training.
 
-|Section|Initial grid|Moving grid|Grading|Shared dimensions|Positive times|Peak|Time of peak|At .703125|At 1|Max RMS|Max absolute curvature|
-|---:|---|---|---:|---|---:|---:|---:|---:|---:|---:|---:|
-|0|33,23,17|132,92,54|.647|163,166,170|26|.604417|.14644661|.375448|.592357|.144856|3.019707|
-|2|29,19,21|145,95,59|.772|169,172,174|27|.266915|1|.183147|.266915|.023150|3.019725|
-|3|31,23,18|155,115,60|.60|180,182,185|30|.370819|.43473690|.207467|.247776|.021772|3.017690|
+Section|Initial grid|Moving grid|Grading|Shared dimensions|Positive times|Peak|Time of peak|At .703125|At 1|Max RMS|Max absolute curvature
+-:|-|-|-:|-|-:|-:|-:|-:|-:|-:|-:
+0|33,23,17|132,92,54|.647|163,166,170|26|.604417|.14644661|.375448|.592357|.144856|3.019707
+2|29,19,21|145,95,59|.772|169,172,174|27|.266915|1|.183147|.266915|.023150|3.019725
+3|31,23,18|155,115,60|.60|180,182,185|30|.370819|.43473690|.207467|.247776|.021772|3.017690
 
 Relative errors in ppb. At section 2 the last nine peaks are at the same disk radial index. At time 1 the normalized radius is .9937791385033883 and angle $\pi/2$. Section 3 has a smaller maximum RMS but its worst contact is much nearer the waist at shoulder coordinate .050493672. The three initial changes from R2151 measure 80.852, 78.318 and 78.716 microunits. These varying designs and discrete checks do not establish all-time convergence.
 

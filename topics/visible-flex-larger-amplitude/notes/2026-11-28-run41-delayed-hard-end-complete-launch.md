@@ -219,14 +219,14 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard
 
 ## 新刊六件与冻结原来源
 
-|新文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard_end_phase.py|14837|0dc5bab5445f2a0eb0cfe1387c2accd42bdf5a9d99396f4b6421384cf786ab97|1b8d69a94c80aac6a989f942b755e6370aa4d1a2|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard_end_fields.py|10678|af0422bc6ed3e8823594b955550ef980c665d1b24e5330a46a595c19c5b333ba|125e94b27ac85f964318e0280a84f4d1fd428514|
-|topics/visible-flex-larger-amplitude/computations/bent-hard-end-phase-design-v1.json|4685|836cb24a757f7d4b494dd65f9358b916713da3e30c9efbc394d9e96f504a8aac|c4e067979b28a6bbbbfec52f38260b3e83fe6c06|
-|.github/workflows/visible-larger-run41-bent-end-fan.yml|3871|e2acde78f982b781544dfd0627a9f17cbd7d0ff36f9721598b16ead41ed2573d|230b11ab47d4bb29af13e1ca00fbe66b7b2606bc|
-|topics/visible-flex-larger-amplitude/computations/run41-bent-end-fan-request.json|18364|d57b3512f7ac2d6c58a49409e702ef1fc53eb2e46afb1bc2304697bc996d6549|0012caaefde888f2ce874cc180042f5090cbe792|
-|topics/visible-flex-larger-amplitude/computations/run41-complete-bent-end-fan-source-and-launch-delivery.json|23064|5f6cf90c2844c36ad4055c50586dd02a5a2d350eedf708d5d4f7c555b45e7281|6bcecea3b894a0c9c2190210d8867e28c202d924|
+新文件|bytes|SHA256|Git blob
+-|-:|-|-
+topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard_end_phase.py|14837|0dc5bab5445f2a0eb0cfe1387c2accd42bdf5a9d99396f4b6421384cf786ab97|1b8d69a94c80aac6a989f942b755e6370aa4d1a2
+topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard_end_fields.py|10678|af0422bc6ed3e8823594b955550ef980c665d1b24e5330a46a595c19c5b333ba|125e94b27ac85f964318e0280a84f4d1fd428514
+topics/visible-flex-larger-amplitude/computations/bent-hard-end-phase-design-v1.json|4685|836cb24a757f7d4b494dd65f9358b916713da3e30c9efbc394d9e96f504a8aac|c4e067979b28a6bbbbfec52f38260b3e83fe6c06
+.github/workflows/visible-larger-run41-bent-end-fan.yml|3871|e2acde78f982b781544dfd0627a9f17cbd7d0ff36f9721598b16ead41ed2573d|230b11ab47d4bb29af13e1ca00fbe66b7b2606bc
+topics/visible-flex-larger-amplitude/computations/run41-bent-end-fan-request.json|18364|d57b3512f7ac2d6c58a49409e702ef1fc53eb2e46afb1bc2304697bc996d6549|0012caaefde888f2ce874cc180042f5090cbe792
+topics/visible-flex-larger-amplitude/computations/run41-complete-bent-end-fan-source-and-launch-delivery.json|23064|5f6cf90c2844c36ad4055c50586dd02a5a2d350eedf708d5d4f7c555b45e7281|6bcecea3b894a0c9c2190210d8867e28c202d924
 
 14科学输入的完整身份均在[request](../computations/run41-bent-end-fan-request.json)及[delivery](../computations/run41-complete-bent-end-fan-source-and-launch-delivery.json)，其中新三件和11个完整parent；科学程序核对12 import实际字节SHA。原控制observer14863B/c47dde7a91a32216afdb5f41ef2952fa3cb4b22c、run36控制18649B/67d3e096ab4a6417860d8aa1a413984002bc4523不变。
 
@@ -240,13 +240,13 @@ python -u topics/visible-flex-larger-amplitude/scripts/resume_20261128/bent_hard
 
 根完整读取 [固定原实际记录](https://github.com/Rogerhu12/math-research-public/blob/a5a8e03bc5e4ec769716356854d5cbe67f2255a2/topics/visible-flex-larger-amplitude/notes/run41-bent-end-fan-46151180968-1.json)，62801B/SHA256 `e77ee2cf7fb8b9d2694e355d7d8d3bc173a1a5e13361714b639dd7350aa45a6c`/Git `22b5cc0d33f911a16422ebae51f012d4d220a0a0`。其中原完整summary25226B/SHA256166c615a6e9c35674d6b9b5f8da5522e231264a1ad589bd2a4277eee4a073672。此时为五个粗分支返回、后续三精化在跑，非科学最终返回。
 
-|阶段/原设计|完整实际合点|独立时空Gram峰|K峰|最小support|原score|
-|---|---|---:|---:|---:|---:|
-|0 / legacy-free-pose|b6c5ae4b076b0c4716b7e706e01638b2ba045ec6677ce4c00d789a588d562dc5|0.5359637311880721|281.71387511686964|0.02624885269566457|20.824081655396736|
-|1 / omega-free-pose|f4ec51354bd19a062fca64baf902bf92bcc9141b028cb9bccac551581a8bb8c9|0.5376073551549275|282.859182672427|0.02672967933657716|20.90867388248192|
-|2 / plateau-free-pose|781d1029243bd923b120d0d55823f7359ecbb4b0836379b77d921628e37a6812|0.42564767589672875|348.52835724298143|0.0233101030900085|25.64575421610954|
-|3 / omega-shortened-cap|15537e0fcb7969d4f4a48f81f0dccb3958bc8d14ef9a0a48d92f15504791bf7a|0.5255541408830331|266.9027055347551|0.029269422273374007|19.713261018729078|
-|4 / plateau-shortened-cap|333220e4f96cb1dde37e121bf0a1e3b97b121f6db022eabb081b2433afdc5e1b|0.38983100248880337|362.9413119802532|0.031248648895983444|26.648129096451086|
+阶段/原设计|完整实际合点|独立时空Gram峰|K峰|最小support|原score
+-|-|-:|-:|-:|-:
+0 / legacy-free-pose|b6c5ae4b076b0c4716b7e706e01638b2ba045ec6677ce4c00d789a588d562dc5|0.5359637311880721|281.71387511686964|0.02624885269566457|20.824081655396736
+1 / omega-free-pose|f4ec51354bd19a062fca64baf902bf92bcc9141b028cb9bccac551581a8bb8c9|0.5376073551549275|282.859182672427|0.02672967933657716|20.90867388248192
+2 / plateau-free-pose|781d1029243bd923b120d0d55823f7359ecbb4b0836379b77d921628e37a6812|0.42564767589672875|348.52835724298143|0.0233101030900085|25.64575421610954
+3 / omega-shortened-cap|15537e0fcb7969d4f4a48f81f0dccb3958bc8d14ef9a0a48d92f15504791bf7a|0.5255541408830331|266.9027055347551|0.029269422273374007|19.713261018729078
+4 / plateau-shortened-cap|333220e4f96cb1dde37e121bf0a1e3b97b121f6db022eabb081b2433afdc5e1b|0.38983100248880337|362.9413119802532|0.031248648895983444|26.648129096451086
 
 原评分选择 `omega-shortened-cap`（合点15537e0f，score19.713261018729078），随后仍对同一R752初g按原4/8/16时间区间完整细化，严格继承整个原字典。不能把其他输入或阶段的较小单项费用换入此点。
 

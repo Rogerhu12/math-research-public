@@ -41,21 +41,21 @@ For each material angle solve the linear integral collocation system of order $3
 
 Run 48776447142 at 44ece357d2d1d0b362110999e357558eec97bf31. Use [the source expansion](../scripts/r1990/source.py) as in R1978, with SECTION zero through three in order. Each section loads the corresponding R1978 archive and checks the old accepted count. All new steps returned. At centered spacing $10^{-7}$ the two scaled directional checks of gradient and quadratic form were below $10^{-9}$.
 
-|Section|$t$|$d,M$|$n,n_q$|$b$|Accepted|
-|---|---|---|---|---|---|
-|0|1/2|14,11|41,60|.15|42|
-|1|1/8|15,12|43,64|.15|38|
-|2|1/24|15,12|43,64|.15|38|
-|3|1/2|21,16|54,80|.55|48|
+Section|$t$|$d,M$|$n,n_q$|$b$|Accepted
+-|-|-|-|-|-
+0|1/2|14,11|41,60|.15|42
+1|1/8|15,12|43,64|.15|38
+2|1/24|15,12|43,64|.15|38
+3|1/2|21,16|54,80|.55|48
 
 Redevelop each final field independently at $121$ by $192$. Differentiate the computed **positions** in both variables, without using the exact radial equation as a substitute. Normalize the mixed error by $sv$ and the diagonal errors by the corresponding reference entries. The last column uses the two principal curvatures of these positions.
 
-|Section|Radial|Mixed|Angular|Waist position parity error|Peak absolute curvature|
-|---|---|---|---|---|---|
-|0|$4.58\,10^{-11}$|.00114315|.02319242|.00142884|3.27354|
-|1|$4.92\,10^{-11}$|.00067187|.01726594|.00417278|3.22226|
-|2|$4.78\,10^{-11}$|.00016701|.00697758|.00198381|3.11865|
-|3|$4.27\,10^{-11}$|.00074562|.02106667|.00090076|3.46954|
+Section|Radial|Mixed|Angular|Waist position parity error|Peak absolute curvature
+-|-|-|-|-|-
+0|$4.58\,10^{-11}$|.00114315|.02319242|.00142884|3.27354
+1|$4.92\,10^{-11}$|.00067187|.01726594|.00417278|3.22226
+2|$4.78\,10^{-11}$|.00016701|.00697758|.00198381|3.11865
+3|$4.27\,10^{-11}$|.00074562|.02106667|.00090076|3.46954
 
 The radial column is rounded up. The waist is centered by subtracting the mean. The corresponding second angular waist discrepancies were .12182, .06798, .04106 and .07261. The cap two-jet discrepancies stayed below $1.02\,10^{-8}$ in this check. These fields fail the other two metric tests and the waist join. The exact implication above cannot promote any of them to a solution.
 

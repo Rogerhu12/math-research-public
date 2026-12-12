@@ -2,11 +2,11 @@
 
 The R2333 mode-2 physical spline data at $t=.0166015625,.0199404296875,.443359375$ give the following independently sampled results when each section receives its own physical position update. The same original R2151 initial geometry is used to construct the material positions. The loaded columns add the two regularized, nonnegative asymptotic rank-one forms of each new physical position. The last column measures the curvature of the actual position before those ideal metric loads.
 
-| $t$ | Starting physical Gram, ppb | Smallest smooth loaded radius seen on the independent grid, ppb | Bare position radius at that iterate, ppb | Maximum absolute principal curvature at that iterate |
-|---:|---:|---:|---:|---:|
-| .0166015625 | .905222 | .147253246 | 7.100295 | 2.999681 |
-| .0199404296875 | .726265 | .214116675 | 4.758534 | 2.997784 |
-| .443359375 | .893982 | .702039096 | 12.994249 | 2.845849 |
+$t$|Starting physical Gram, ppb|Smallest smooth loaded radius seen on the independent grid, ppb|Bare position radius at that iterate, ppb|Maximum absolute principal curvature at that iterate
+-:|-:|-:|-:|-:
+.0166015625|.905222|.147253246|7.100295|2.999681
+.0199404296875|.726265|.214116675|4.758534|2.997784
+.443359375|.893982|.702039096|12.994249|2.845849
 
 **How the positions are defined.** Start with $\texttt{U.baseline}+\texttt{actual(prior)}$ for the stored R2333 field on that grid. Add a new vector from the original seam-matched Cartesian spline space and an independent scalar field along a smoothed normal, computed in the initial material coordinates. The angular and radial derivatives through order two come from these position fields. The scalar basis has compact radial supports $.13,.074,.049$, with two nonlinear iterations per support. The normal approximation uses a separate support of .075. Each fit uses both asymptotic rays on the saddle set and tests the change on the original training atlas. The audit recomputes the real principal forms, both rays, and the smooth load on $\texttt{J.coords(313,209,223,.939)}$.
 

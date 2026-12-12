@@ -16,14 +16,14 @@
 
 ## 2. 六运行件和精确身份
 
-|路径（相对topic；workflow相对repo）|B|SHA-256|Git blob|
-|---|---:|---|---|
-|computations/geometry_20261115_completed_ten_predictor_normal_resume.py|47259|295c375b016a16bbdd7bffe68db7ffcdd3f715c33eee7a20147e9b5c379d0f8a|7632e130d97091a8ecff4537967d22585713224c|
-|computations/root_20261115_completed_ten_predictor_normal_resume_readout.py|46481|cfebee555d55d6937541b360c189d0f6e0e89219f045e0f53d3d929a88287b1f|ab24e03c5eefc8cbadaee71b9cbc392403e265ba|
-|computations/geometry_20261115_completed_ten_predictor_normal_resume_temporary.py|22789|527926ca8b51d1196d4762dc46602574962725c0cfc87a58cdeb285c3293d831|d32d142f26f35cb764365774dc0cc743c9968010|
-|computations/completed-ten-predictor-normal-resume-actual185-parameters.json|14570|e3c28f12454c654a828ad35c2c118eba2f63db98904e2341f502b7cf62f7902e|3474e5b5591ea181c6a6adcd5470f0ac674819b9|
-|computations/public-completed-ten-predictor-normal-resume-request.json|62318|252dfa6c4cf60a17377ab24ec9c1be67a91851b2baf94638a3b826b64e913a19|f9059ea3c1c71d33d9c97323dfd5ad9a1f7cb81b|
-|.github/workflows/visible-larger-public-completed-ten-predictor-normal-resume.yml|31215|2c2ef4d4fc143b636d248e8e54853c4f9983e9390f4e292b47254dfe8fbf7a38|1496a2890180b60fc146b9292b88b59c3190df2e|
+路径（相对topic；workflow相对repo）|B|SHA-256|Git blob
+-|-:|-|-
+computations/geometry_20261115_completed_ten_predictor_normal_resume.py|47259|295c375b016a16bbdd7bffe68db7ffcdd3f715c33eee7a20147e9b5c379d0f8a|7632e130d97091a8ecff4537967d22585713224c
+computations/root_20261115_completed_ten_predictor_normal_resume_readout.py|46481|cfebee555d55d6937541b360c189d0f6e0e89219f045e0f53d3d929a88287b1f|ab24e03c5eefc8cbadaee71b9cbc392403e265ba
+computations/geometry_20261115_completed_ten_predictor_normal_resume_temporary.py|22789|527926ca8b51d1196d4762dc46602574962725c0cfc87a58cdeb285c3293d831|d32d142f26f35cb764365774dc0cc743c9968010
+computations/completed-ten-predictor-normal-resume-actual185-parameters.json|14570|e3c28f12454c654a828ad35c2c118eba2f63db98904e2341f502b7cf62f7902e|3474e5b5591ea181c6a6adcd5470f0ac674819b9
+computations/public-completed-ten-predictor-normal-resume-request.json|62318|252dfa6c4cf60a17377ab24ec9c1be67a91851b2baf94638a3b826b64e913a19|f9059ea3c1c71d33d9c97323dfd5ad9a1f7cb81b
+.github/workflows/visible-larger-public-completed-ten-predictor-normal-resume.yml|31215|2c2ef4d4fc143b636d248e8e54853c4f9983e9390f4e292b47254dfe8fbf7a38|1496a2890180b60fc146b9292b88b59c3190df2e
 
 本完整接口最终作为 `notes/2026-11-15-request189-persistent-ten-full3-normal-continuation-interface.md` 保存。与185各对应件的完整unified diff、最后reader去重差异和源文本回执只放共享临时目录 `/tmp/visible-ten-normal-resume189/`，不提交可重算static/diff数据。
 
@@ -87,12 +87,12 @@ source request保全部185原117源pin，增加本producer与新metadata wrapper
 
 四数学输入保持：
 
-|key|SHA-256|
-|---|---|
-|accepted|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
-|tail_anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
-|tail_config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+key|SHA-256
+-|-
+accepted|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
+tail_anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
+tail_config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
 
 输入文件原路径和原长度逐项复制185 request；从历史commit8bd267107cc8710d371f3b62c02986655ac965b0的原Git对象恢复到本run临时目录，核原bytes/SHA。原78公共源码恢复一次。没有读取已清除的185raw来制造新父status。
 
@@ -134,16 +134,16 @@ normal产生的数值方向和FD一致性不是实导数、严格rank、非共�
 
 资源保持：
 
-|层|明确预算|
-|---|---:|
-|producer / whole child|2400 s|
-|producer终止grace|90 s|
-|每次必要metadata reader|300 s|
-|reader终止grace|30 s|
-|science step|50 min|
-|compute job|65 min|
-|report job|10 min|
-|原规则同步周期|2700 s|
+层|明确预算
+-|-:
+producer / whole child|2400 s
+producer终止grace|90 s
+每次必要metadata reader|300 s
+reader终止grace|30 s
+science step|50 min
+compute job|65 min
+report job|10 min
+原规则同步周期|2700 s
 
 producer计时起点置于 `main` 首句，覆盖其自身source binding和模型setup；完整clock不在block间重置。wrapper从科学child spawn持续计时，2400秒到达先向同owner child发SIGTERM，90秒grace后才强制停止。原rules runner与科学child无额外detached group，保原停止传播。
 

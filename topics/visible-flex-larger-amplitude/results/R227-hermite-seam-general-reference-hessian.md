@@ -235,12 +235,12 @@ README第5项仍是同一个固定 $g$、参数与时间范围上的加密，等
 ## 7. 原文身份和未发生的计算
 
 geometry代理在提交 c2efbb20c47a84adbc76fdca62b250c178d0d7fe 实际读取的Git blob：
-| 原文 | Git blob |
-| --- | --- |
-| 本题R10 | 21786d7e28aa67f679f08fa9c79595757ece847c |
-| 本题R11 | 5b25690540ac498eb0eae32da36984f44d3904f6 |
-| 本题R16 | 285ca7731ac1af3ee669e40b75cd8e28e576b6c3 |
-| 本题R24 | 1d343352ab6118424b87437f874c1606f1f76372 |
-| smooth-unrippled-twist-flex 的R6 | 31caaf21744a201889dd289d07ae8ac83253c330 |
+原文|Git blob
+-|-
+本题R10|21786d7e28aa67f679f08fa9c79595757ece847c
+本题R11|5b25690540ac498eb0eae32da36984f44d3904f6
+本题R16|285ca7731ac1af3ee669e40b75cd8e28e576b6c3
+本题R24|1d343352ab6118424b87437f874c1606f1f76372
+smooth-unrippled-twist-flex 的R6|31caaf21744a201889dd289d07ae8ac83253c330
 
 本条没有新节点求解、RK、Fourier根、区间消费或CI计算。全部新常数为上述纯分析界，已有数据及成功/失败身份均不改变。

@@ -44,12 +44,12 @@ and $(Y,Z)=(M_0Y_0,M_0Z_0)$ by exact trigonometric multiplication. This uses the
 
 Both $S$ and $P$ are cosine polynomials in even frequencies. Set $x=\cos(2u)$ and express them in the Chebyshev basis. Products use $T_iT_j=(T_{i+j}+T_{|i-j|})/2$. On $-1\le x\le1$, exact conversion to the Bernstein basis on $t=(x+1)/2$ and dyadic subdivision proves the following strict signs:
 
-| Polynomial | Tested nodes | Maximum depth |
-|---|---:|---:|
-| $S$ | 3 | 1 |
-| $P$ | 7 | 3 |
-| $P^2-.009644^2 S^3$ | 23 | 11 |
-| $3.88730^2 S^3-P^2$ | 13 | 6 |
+Polynomial|Tested nodes|Maximum depth
+-|-:|-:
+$S$|3|1
+$P$|7|3
+$P^2-.009644^2 S^3$|23|11
+$3.88730^2 S^3-P^2$|13|6
 
 Each terminal Bernstein row has all coefficients strictly positive; every coefficient is an integer after multiplication by a positive common denominator. The convex-hull property proves the sign on each whole closed cell, and the dyadic cells cover the original interval. There is no sampling inference. Exact point evaluation also proves
 \[

@@ -8,10 +8,10 @@ Complete generating requests [Run99](../computations/run99-safe-five-arc-physica
 
 ## Complete manifests and recovery
 
-| Run | Whole bytes | Git blob | SHA256 |
-| --- | ---: | --- | --- |
-| [99](https://github.com/Rogerhu12/math-research-public/blob/e188aafc5ba4172b610206bc54404683226ae5f7/topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json) | 5858 | 5590139e672146e1376ec9f08d4c87f68c64e486 | 181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6 |
-| [128](https://github.com/Rogerhu12/math-research-public/blob/e188aafc5ba4172b610206bc54404683226ae5f7/topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json) | 8458 | 143fa0642c319142e748ee3b67ea8264ed78e1a0 | 345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436 |
+Run|Whole bytes|Git blob|SHA256
+-|-:|-|-
+[99](https://github.com/Rogerhu12/math-research-public/blob/e188aafc5ba4172b610206bc54404683226ae5f7/topics/visible-flex-larger-amplitude/notes/2026-12-01-run99-completed-reports-manifest.json)|5858|5590139e672146e1376ec9f08d4c87f68c64e486|181577e52d821a58c65f82e7a5de589dad00f8dd383bbd5ec44d31c3a94544b6
+[128](https://github.com/Rogerhu12/math-research-public/blob/e188aafc5ba4172b610206bc54404683226ae5f7/topics/visible-flex-larger-amplitude/notes/2026-12-01-run128-completed-reports-manifest.json)|8458|143fa0642c319142e748ee3b67ea8264ed78e1a0|345c6b446d3f2919cf1552e24ca118e20454009293aa7328fda1170881d97436
 
 All complete manifests were read and matched the unchanged [reader](../scripts/restore_run99_run128_completed_reports.py)'s embedded full hashes before their earlier retirement. Each binds every whole original/current output, complete source/input and original command/environment.
 

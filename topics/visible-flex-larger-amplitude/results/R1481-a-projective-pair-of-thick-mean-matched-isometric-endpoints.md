@@ -30,12 +30,12 @@ At the two antipodal y-axis waist labels d=1. E and O each reverse sign, so the 
 
 The mean integrals use the regular variable k=sqrt(1-|x|), all337 radial cells, the full four quarter-turn charts and both hemispheres. Each order-eight Gauss node is enclosed by exact dyadic integer signs of6435z^8−12012z^6+6930z^4−1260z²+35. Its weight is enclosed using1/[(1-z²)P8'(z)²] after mapping to[0,1]. The one-variable analytic disks extend by one complete cell width beyond the real integration interval. If their density bounds are mr,ma, the outward average-error allowance is(mr+ma)/(17*12870²), where12870=binomial(16,8). This follows from the Gauss remainder and the Cauchy bound on the sixteenth derivative. Refine until this allowance is<=1e-7; depth14 is the original limit. Every contribution, interpolation remainder of the order38 regular mode, and arithmetic enclosure remains in the accumulated result. All original groups returned with zero failed cells.
 
-| Mean radial cells | visited | accepted | lower-m integral enclosure | upper-m integral enclosure |
-|---|---:|---:|---|---|
-|0..84|5568|5504|[.00005987277123367044,.00005987359508130385]|[.000005101885273135855,.000005102710421688328]|
-|85..168|5376|5376|[.0002175824780183939,.00021759511153712543]|[.00000026945801886849516,.00000028211562507678613]|
-|169..252|10308|7842|[−.00001201187563119041,−.000011983837353942725]|[−.00006944586357312204,−.0000694176071609418]|
-|253..336|12112|8744|[−.00028240464755585056,−.0002823746615606818]|[.00007065519339439923,.00007068525948397511]|
+Mean radial cells|visited|accepted|lower-m integral enclosure|upper-m integral enclosure
+-|-:|-:|-|-
+0..84|5568|5504|[.00005987277123367044,.00005987359508130385]|[.000005101885273135855,.000005102710421688328]
+85..168|5376|5376|[.0002175824780183939,.00021759511153712543]|[.00000026945801886849516,.00000028211562507678613]
+169..252|10308|7842|[−.00001201187563119041,−.000011983837353942725]|[−.00006944586357312204,−.0000694176071609418]
+253..336|12112|8744|[−.00028240464755585056,−.0002823746615606818]|[.00007065519339439923,.00007068525948397511]
 
 The deliberately widened sums in section3 preserve strict opposite signs. The exact meridian root is the same throughout; only m changes for the intermediate-value theorem.
 
@@ -69,11 +69,11 @@ These inner primes are in x,NOT the Bernstein variable x². The identity also ho
 
 The new pure kernel r1475_true_waist_root_bending_profile_derivatives.js in84b73fa678a354536ce3f5984d700186b1749295 uses the original162-bit337-cell regular-mode enclosure for ALL a1∈[1317272000,1317272450]/10^10. It encloses U,Dj and their first two derivatives by Bernstein/Taylor intervals and multiplies each integrand range by its exact dyadic width. All three original full budgets naturally returned:
 
-| subdivisions per original cell | full cells | enclosure of ∂D/∂a1 |
-|---:|---:|---|
-|1|337|[.3752105717758275,1.5222972400587116]|
-|8|2696|[.8821253074888130,1.0238792442489668]|
-|64|21568|[.9442182914188744,.9619182300169161]|
+subdivisions per original cell|full cells|enclosure of ∂D/∂a1
+-:|-:|-
+1|337|[.3752105717758275,1.5222972400587116]
+8|2696|[.8821253074888130,1.0238792442489668]
+64|21568|[.9442182914188744,.9619182300169161]
 
 On the last cover,the seven remaining derivatives lie respectively in[1.6599674018,1.6674906813],[1.0510130518,1.0541679994],[.5398817517,.5413964762],[.2639983613,.2647580789],[.1293214968,.1297085417],[.0612971150,.0614890197],[.0227497274,.0228371866],each widened outward from the complete returns. All preceding coarser intervals and all compensation ratios are retained literally in the same source/receipt packet. Root reviewed the full kernel and independently checked the Wronskian sign,the nonsingular integrand and normalization.
 

@@ -4,12 +4,12 @@
 
 ## 完整执行来源
 
-| 文件 | bytes | SHA256 |
-|---|---:|---|
-| [public_actions_controller_parallel05_compact_metadata.py](../scripts/resume_20261126/public_actions_controller_parallel05_compact_metadata.py) | 19006 | `9aa095731c7f0c199bbd65fd209be5f0ad2136ce7f36e95b333d4bbb3f966c06` |
-| [resume-20261126-actions-request-05.json](../computations/resume-20261126-actions-request-05.json) | 2200 | `36f0a7ca29642e7fa18654f6d2f44612e4cac52e7ee0cec56577afe137a51102` |
-| [resume-20261126-followups-05.json](../computations/resume-20261126-followups-05.json) | 5288 | `ca954c24ac353b84e665b2dbe3146e8912f2fe0a32a97c80619539d1af21bc83` |
-| [visible-larger-gamma-kkt-20261126.yml](../../../.github/workflows/visible-larger-gamma-kkt-20261126.yml) | 2210 | `7991b10eb518a4d388020ea4dec6ecdb404a6ea9c1e5588d6dc4cbbd14e4a180` |
+文件|bytes|SHA256
+-|-:|-
+[public_actions_controller_parallel05_compact_metadata.py](../scripts/resume_20261126/public_actions_controller_parallel05_compact_metadata.py)|19006|`9aa095731c7f0c199bbd65fd209be5f0ad2136ce7f36e95b333d4bbb3f966c06`
+[resume-20261126-actions-request-05.json](../computations/resume-20261126-actions-request-05.json)|2200|`36f0a7ca29642e7fa18654f6d2f44612e4cac52e7ee0cec56577afe137a51102`
+[resume-20261126-followups-05.json](../computations/resume-20261126-followups-05.json)|5288|`ca954c24ac353b84e665b2dbe3146e8912f2fe0a32a97c80619539d1af21bc83`
+[visible-larger-gamma-kkt-20261126.yml](../../../.github/workflows/visible-larger-gamma-kkt-20261126.yml)|2210|`7991b10eb518a4d388020ea4dec6ecdb404a6ea9c1e5588d6dc4cbbd14e4a180`
 
 控制器完整源是实际68a3版本的05槽派生：只改两个marker和两个人类可读标签，逆替换逐字恢复完整旧源。完整3cb1 followup实现、58KB单记录/60KB分卷/95KB索引/10KB交接/200MB课题守卫、隔离固定source worktree、每3000秒真实pull并核双README、NFF立即rebase重试、所有raw只RUNNER_TEMP均保留。源派生元数据见[完整记录](../computations/resume-20261126-run05-bootstrap-source-derivation.json)。
 

@@ -207,13 +207,13 @@ these often loose finite inequalities.
 
 ## 7. Frozen source identities and current starting field
 
-| Item | SHA-256 |
-|---|---|
-| v6 solver, 48,485 bytes | 1872298863d3d0309c74a35f4f93bdf1373528c5e28d3cfd0e6c4545f3be0ea0 |
-| Spectral block module | e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91 |
-| History-location generator, 5,459 bytes | f2d7cda73b0b5634a869cb0971c811b24af00e540eff8e62ca6741aba762866f |
-| Actual 0241 input bundle | 0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023 |
-| Immutable 0241 history manifest | b00981e15137d35846a1c7c71acc58d533478ef51ca531b810853efc44fe3698 |
+Item|SHA-256
+-|-
+v6 solver, 48,485 bytes|1872298863d3d0309c74a35f4f93bdf1373528c5e28d3cfd0e6c4545f3be0ea0
+Spectral block module|e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91
+History-location generator, 5,459 bytes|f2d7cda73b0b5634a869cb0971c811b24af00e540eff8e62ca6741aba762866f
+Actual 0241 input bundle|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023
+Immutable 0241 history manifest|b00981e15137d35846a1c7c71acc58d533478ef51ca531b810853efc44fe3698
 
 The starting Phi is 2.0068202402652498e-6, old Jw is
 0.13368399851982452, and sampled max Gram is 0.024013578471355768.

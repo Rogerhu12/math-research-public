@@ -20,11 +20,11 @@ This identity does not supply a common metric on the free annuli. It supplies an
 
 The independent workflow uses the same actual position function for its radial differences and its angular differences. Its initial test returned
 
-| Quantity | Returned value |
-|---|---:|
-| Maximum position discrepancy | 9.237055564881302e-14 |
-| Minimum angular-lift derivative | 0.0033551142950074553 |
-| Maximum component discrepancy between the two tested normals | 1.0001672347875454 |
+Quantity|Returned value
+-|-:
+Maximum position discrepancy|9.237055564881302e-14
+Minimum angular-lift derivative|0.0033551142950074553
+Maximum component discrepancy between the two tested normals|1.0001672347875454
 
 The normal comparator evaluated the original material chart with a fixed difference step 1.4e-5. The large discrepancy caused the preflight to stop. Neither of the reserved 45-iteration and 65-iteration optimization stages started.
 
@@ -86,10 +86,10 @@ The clock derivative returned
 
 The two finest world steps return
 
-| World step | World normal |
-|---|---|
-| 5e-6 | (-.242610343639, -.000169722658, .970123802591) |
-| 1.25e-6 | (-.242610343636, -.000169722709, .970123802592) |
+World step|World normal
+-|-
+5e-6|(-.242610343639, -.000169722658, .970123802591)
+1.25e-6|(-.242610343636, -.000169722709, .970123802592)
 
 The returned world position is identical to the queried position at the printed precision. The finest support is 1.247619309757463. Its two reported principal curvatures are approximately -.152736 and -.029264. The coarse world steps also cross the transition and give incompatible near-horizontal normals.
 

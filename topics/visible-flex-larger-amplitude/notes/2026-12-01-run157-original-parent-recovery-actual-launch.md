@@ -37,14 +37,14 @@ root于05:26:45 UTC之前完成上述实际ref操作。公共bootstrap [run46583
 
 ## 七件完整行政文件
 
-| 文件 | 字节 | 完整Git blob |
-|---|---:|---|
-| run157_admin.py |19520|9773c6551faeda08e01cdcd43ff244aa21985881|
-| run157_after_upload.py |17692|61c6cfb413aa3bfbdc211e33395cf86208a90f79|
-| run157_recover_original_uploads.py |22574|82d8a3ed19837ccee4bc9d90250de844fa60121e|
-| visible-larger-run157-recover-original-uploads.yml |6842|ab8dd71b114f62a013f039619da714ac910ff471|
-| visible-larger-run157-repair-bootstrap.yml |9215|b5b32031d83f999ea796e2d4d601087ef74b2adb|
-| run157-repair-launch.json（A2的INACTIVE版）|459|241527a78cc2887631b0289c01bd119ef49f234a|
-| run157-admin-config.json |1994|bd6aacac61fe015081e536a4d202237299726030|
+文件|字节|完整Git blob
+-|-:|-
+run157_admin.py|19520|9773c6551faeda08e01cdcd43ff244aa21985881
+run157_after_upload.py|17692|61c6cfb413aa3bfbdc211e33395cf86208a90f79
+run157_recover_original_uploads.py|22574|82d8a3ed19837ccee4bc9d90250de844fa60121e
+visible-larger-run157-recover-original-uploads.yml|6842|ab8dd71b114f62a013f039619da714ac910ff471
+visible-larger-run157-repair-bootstrap.yml|9215|b5b32031d83f999ea796e2d4d601087ef74b2adb
+run157-repair-launch.json（A2的INACTIVE版）|459|241527a78cc2887631b0289c01bd119ef49f234a
+run157-admin-config.json|1994|bd6aacac61fe015081e536a4d202237299726030
 
 Python和JSON均位于.github/administrative/visible-larger-run157；两个workflow在.github/workflows。新config只更新当前根规则pin和实际已读第17条说明。严格actual admin HEAD=输入A2=GITHUB_WORKFLOW_SHA绑定保持。恢复入口、bootstrap和config的新增用途均是实际原父与当前规则的行政连接，不搬科学输出到题目外规避容量。

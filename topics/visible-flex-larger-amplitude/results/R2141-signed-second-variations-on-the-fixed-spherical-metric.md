@@ -22,12 +22,12 @@ Find candidate real roots of the derivative of the squared norm polynomial on $[
 
 Here the level refers to R2133. The first column of numbers is the lowest Ritz value for $S=R$. The next column uses the same vector on the five-subcell grid with the true undamped quotient. The last two columns are the independent peak errors in ppm at the selected curved steps for the raw and linearly corrected stress, respectively.
 
-| Level | $t$ | Ritz | Independent quotient | Raw peak | Corrected peak |
-|---:|---:|---:|---:|---:|---:|
-|3|1|−.00875|−.00880|.055028|.055034|
-|3|.40625|−.17397|−.10190|.117172|.117140|
-|5|1|−.02135|−.02142|.025690|.025692|
-|5|.40625|−.17377|−.17452|.070413|.069807|
+Level|$t$|Ritz|Independent quotient|Raw peak|Corrected peak
+-:|-:|-:|-:|-:|-:
+3|1|−.00875|−.00880|.055028|.055034
+3|.40625|−.17397|−.10190|.117172|.117140
+5|1|−.02135|−.02142|.025690|.025692
+5|.40625|−.17377|−.17452|.070413|.069807
 
 None of the eight selected vectors reaches the negative full-Hessian threshold. The fine-grid corrected-stress trial at the intermediate phase lowers the old peak .070086 ppm slightly but raises the independent RMS from .01928831 to .01928897 ppm. The largest sampled principal curvature over these trials is below 3.010. The level 3 raw intermediate trial moves the marked waist from the uncorrected 1.09916 to 1.09930, outside the R2121 displacement budget. The absence of a useful direction here is not a bound on the full spectrum.
 

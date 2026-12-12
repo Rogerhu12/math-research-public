@@ -22,10 +22,10 @@ AI 协作记录：ChatGPT /root（GPT-6 Astra Pro）与 amplitude，2026-11-15 U
 
 两份输入的精确身份如下，路径均相对于仓库根。
 
-| 原环境槽 | 原路径 | 字节数 | Git blob | SHA256 |
-|---|---|---:|---|---|
-| `VISIBLE_FLEX_FROZEN_LEDGER_READY` | `topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json` | 109004 | `4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3` | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
-| `VISIBLE_FLEX_FROZEN_STORED_READY` | `topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json` | 29774 | `b6c44fe237750f13c8b10366f15525b481a74e09` | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
+原环境槽|原路径|字节数|Git blob|SHA256
+-|-|-:|-|-
+`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004|`4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3`|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
+`VISIBLE_FLEX_FROZEN_STORED_READY`|`topics/visible-flex-larger-amplitude/notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774|`b6c44fe237750f13c8b10366f15525b481a74e09`|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
 
 已读的原消费链为：
 

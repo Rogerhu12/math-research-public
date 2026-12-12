@@ -4,17 +4,17 @@
 
 For the new field use radial knot fraction $s-c\sin(2\pi s)/(2\pi)$ at equal fractions $s$. The two settings $(n_x,n_y,L,c)$ are $(163,111,60,.42)$ and $(223,155,73,.78)$. Training takes five probes per cell, audit seven with offset .183, retaining both end lines. The angular counts in the open quadrant are $3L+5$ and $4L+9$ respectively. Each column gives the independent relative spectral maximum, in units of $10^{-12}$. A, B and the endpoint belong to both design sets. All six decimal times below are separate.
 
-|Clock|2 first|2 second|3 first|3 second|
-|---|---:|---:|---:|---:|
-|A|111.789|46.094|101.015|54.106|
-|.106|1947.186|1928.00|151.995|142.461|
-|.247|659.831|639.587|132.851|57.995|
-|B|231.162|86.124|206.377|89.930|
-|.421|750.852|739.262|183.330|110.724|
-|.644|246.674|126.285|247.513|125.446|
-|1|420.407|207.602|399.148|203.643|
-|.3164|1666.798|630.084|523.625|314.842|
-|.926|383.262|186.198|342.064|191.301|
+Clock|2 first|2 second|3 first|3 second
+-|-:|-:|-:|-:
+A|111.789|46.094|101.015|54.106
+.106|1947.186|1928.00|151.995|142.461
+.247|659.831|639.587|132.851|57.995
+B|231.162|86.124|206.377|89.930
+.421|750.852|739.262|183.330|110.724
+.644|246.674|126.285|247.513|125.446
+1|420.407|207.602|399.148|203.643
+.3164|1666.798|630.084|523.625|314.842
+.926|383.262|186.198|342.064|191.301
 
 Here $A=.015225383132953851$ and $B=.51953125$. The measured maximum falls in all eighteen fixed-time comparisons. A limited gain remains at .106 in both designs. The best observed value, at A on the first design, is still above $4.6\cdot10^{-11}$. On the second design the better-resolved endpoint curvature modulus reaches 3.0297894, above the R2245 sufficient ceiling. Hence that second row of design choices also needs a new thickness argument or a changed design. These finite sections give no full-time claim about the open intervals.
 

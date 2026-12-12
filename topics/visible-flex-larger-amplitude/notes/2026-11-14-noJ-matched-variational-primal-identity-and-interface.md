@@ -14,12 +14,12 @@
 
 冻结依赖：
 
-| 源 | SHA-256 |
-| --- | --- |
-| 原 Fourier root momentum | `cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88` |
-| 原 Fourier root split engine | `a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372` |
-| 原 product Jacobian | `205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25` |
-| 原 local cusp helper | `b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f` |
+源|SHA-256
+-|-
+原 Fourier root momentum|`cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88`
+原 Fourier root split engine|`a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372`
+原 product Jacobian|`205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25`
+原 local cusp helper|`b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`
 
 原 `product-J` 与 cusp helper 从已恢复的同一公开 78-source 中导入，不复制成另一套数学公式。
 

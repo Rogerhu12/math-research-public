@@ -10,11 +10,11 @@
 
 基线全部来自实际已发表159提交4241fb33b951ee3b0bad9b1579ec7efb7e0de62e。读回器包含主控已经修正的 incomplete→exit2，launcher包含已经发表的外部SIGTERM/SIGINT归属修正。
 
-|新源，位于computations|Bytes|SHA256|
-|---|---:|---|
-|geometry_20261115_current_C_projective_full453_physical_dn.py|62843|c35806666d9f0d7912ed6496e51d520421bf0d24db22972fc43d4e6e0b5d1c9b|
-|geometry_20261115_current_C_projective_full453_launch.py|19213|9a7602ada770fcdc2bcc1b81456459afb2448eff414453b5529c62d4df80df63|
-|root_20261115_current_C_projective_full453_scalar_readout.py|18339|a4b8f1f4a1cc3a0703c94f345b2b90e41525b54a031d3d47ca68fb58a3eeaea2|
+新源，位于computations|Bytes|SHA256
+-|-:|-
+geometry_20261115_current_C_projective_full453_physical_dn.py|62843|c35806666d9f0d7912ed6496e51d520421bf0d24db22972fc43d4e6e0b5d1c9b
+geometry_20261115_current_C_projective_full453_launch.py|19213|9a7602ada770fcdc2bcc1b81456459afb2448eff414453b5529c62d4df80df63
+root_20261115_current_C_projective_full453_scalar_readout.py|18339|a4b8f1f4a1cc3a0703c94f345b2b90e41525b54a031d3d47ca68fb58a3eeaea2
 
 原159三源的逐字身份分别为：
 
@@ -42,13 +42,13 @@ reader的main及所有实际读取/省略/错误逻辑逐字保留；native_read
 
 ## 3. 168依赖的准确身份
 
-|职责|文件|SHA256|
-|---|---|---|
-|全C采样与有向单位far行|geometry_20261115_current_C_projective_radial_sampling.py|b290dd6030224efc36bfeb30a53e00d76c43c924ae67a0c068e0d23d4d82d8c4|
-|同一完整native worker|geometry_20261115_current_C_projective_native_worker.mjs|c3d5c745f34621fc4817d77377895d3534ad37967da89b2c17ee3faabd6862ed|
-|同一个live TailClient|geometry_20261115_current_C_projective_tail_client.py|23824ecbe00d997a0268d0a1438d460f45fa4c4a9de2f05ff6467f0e6f6b5654|
-|显式112-H入口来源|geometry_20261115_current_C_projective_native_launch.py|ae54abbb383269cbd2fd111c08a103b7eb8a14b15db01d09c2fcc8227488bf9d|
-|完整sampler/native语义读取|root_20261115_current_C_projective_native_scalar_readout.py|8a3ddc5d59244b245292bd5a0e3fb33768527017148cc4e697d2f2cf771989e7|
+职责|文件|SHA256
+-|-|-
+全C采样与有向单位far行|geometry_20261115_current_C_projective_radial_sampling.py|b290dd6030224efc36bfeb30a53e00d76c43c924ae67a0c068e0d23d4d82d8c4
+同一完整native worker|geometry_20261115_current_C_projective_native_worker.mjs|c3d5c745f34621fc4817d77377895d3534ad37967da89b2c17ee3faabd6862ed
+同一个live TailClient|geometry_20261115_current_C_projective_tail_client.py|23824ecbe00d997a0268d0a1438d460f45fa4c4a9de2f05ff6467f0e6f6b5654
+显式112-H入口来源|geometry_20261115_current_C_projective_native_launch.py|ae54abbb383269cbd2fd111c08a103b7eb8a14b15db01d09c2fcc8227488bf9d
+完整sampler/native语义读取|root_20261115_current_C_projective_native_scalar_readout.py|8a3ddc5d59244b245292bd5a0e3fb33768527017148cc4e697d2f2cf771989e7
 
 R347proof29f79e1f与R357proof286f17ee由实际168sampler分别核全文。R357已发布提交ca4194951a04879d154f3eee47e4b45fa6e42d55；它不依赖本次输出先通过。
 
@@ -173,11 +173,11 @@ R357改变的是数值far行表示。准确齐次边界在正比例下相同，�
 
 ## 10. 最终三运行件与完整临时生命周期
 
-|路径|Bytes|SHA256|
-|---|---:|---|
-|computations/current-C-projective-full453-physical-DN169-recipe.json|9940|f8f6b353458f04052940a05bbe28d28c48b0050f631f76f813267924a31d4765|
-|computations/public-current-C-projective-full453-physical-DN-request.json|37078|41ccd38061cbf561cc6751cc220a272c9dc24723f088b2826e046ff62d740ff3|
-|.github/workflows/visible-larger-public-current-C-projective-full453-physical-DN.yml|86335|887dc763df1d0d8f6f69a5eaea03f2b1b7c643e4e21fba03b707c07ce0902115|
+路径|Bytes|SHA256
+-|-:|-
+computations/current-C-projective-full453-physical-DN169-recipe.json|9940|f8f6b353458f04052940a05bbe28d28c48b0050f631f76f813267924a31d4765
+computations/public-current-C-projective-full453-physical-DN-request.json|37078|41ccd38061cbf561cc6751cc220a272c9dc24723f088b2826e046ff62d740ff3
+.github/workflows/visible-larger-public-current-C-projective-full453-physical-DN.yml|86335|887dc763df1d0d8f6f69a5eaea03f2b1b7c643e4e21fba03b707c07ce0902115
 
 源闭包为58个直接pins。相对已发表159，只替换168五源和本169三源的basename/完整SHA，再加入原R347射影源；51个driver PINS和25个NATIVE_PINS均与实际冻结源码逐键相符。原科学参数、原三C输入、两闭query、R312深端、两份构造/453初猜来源、原147 atomic construction字典和R300/R323公式均逐JSON值保持。完整unified diffs是临时可重算审读材料，不作为新增raw入库。
 

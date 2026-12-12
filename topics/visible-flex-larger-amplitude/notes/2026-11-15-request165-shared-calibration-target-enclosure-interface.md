@@ -12,11 +12,11 @@
 
 ## 2. 冻结文件、身份与直接基线
 
-|目标文件|字节|SHA-256|
-|---|---:|---|
-|computations/root_20261115_continuous_nine_shared_target_enclosures.py|94125|61b98b3e853b31535ac31b66d4cf4513f1271d9852acfb09b948990a30acb205|
-|computations/public-continuous-nine-shared-target-enclosures-request.json|16401|6beff06bb6ffdd9604b936016635b3cf47adbf45181b266f7b0a85743a60f7c3|
-|.github/workflows/visible-larger-public-continuous-nine-shared-target-enclosures.yml|53762|10b6e44a44ba019a930acf6321f54dd17e3e2861727434cee9ea6dc36e4ac915|
+目标文件|字节|SHA-256
+-|-:|-
+computations/root_20261115_continuous_nine_shared_target_enclosures.py|94125|61b98b3e853b31535ac31b66d4cf4513f1271d9852acfb09b948990a30acb205
+computations/public-continuous-nine-shared-target-enclosures-request.json|16401|6beff06bb6ffdd9604b936016635b3cf47adbf45181b266f7b0a85743a60f7c3
+.github/workflows/visible-larger-public-continuous-nine-shared-target-enclosures.yml|53762|10b6e44a44ba019a930acf6321f54dd17e3e2861727434cee9ea6dc36e4ac915
 
 computations与本note均在topics/visible-flex-larger-amplitude之下。每个新文本都小于100KB。
 

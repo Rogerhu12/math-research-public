@@ -40,14 +40,14 @@
 
 ## 3. 真实来源与运行依赖
 
-|项目|Bytes|SHA256|
-|---|---:|---|
-|新v3源|89307|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
-|原v2源|77697|`004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea`|
-|原初始producer|66415|`9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed`|
-|R286原模型证明|37491|`81d061a6db372a531a119d54298a68d1b9804a7e08fea0fd33bc5fe75a809efb`|
-|R297单位面板证明|15793|`3505389d22bc63f6d7b5c7cde62e36e856d94993841fc7eb3cdd034ff92a10e0`|
-|R306端点与余责证明|13875|`6f3593306fa66098c73f2aaa12ca21788263c24eac6f31c881bb52308b601ea1`|
+项目|Bytes|SHA256
+-|-:|-
+新v3源|89307|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+原v2源|77697|`004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea`
+原初始producer|66415|`9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed`
+R286原模型证明|37491|`81d061a6db372a531a119d54298a68d1b9804a7e08fea0fd33bc5fe75a809efb`
+R297单位面板证明|15793|`3505389d22bc63f6d7b5c7cde62e36e856d94993841fc7eb3cdd034ff92a10e0`
+R306端点与余责证明|13875|`6f3593306fa66098c73f2aaa12ca21788263c24eac6f31c881bb52308b601ea1`
 
 Python为3.12.14，python-flint固定0.9.0。没有导入新版数学源去本地尝试运行。实球 `atan` 的存在及语义已据 [官方0.9.0文档](https://python-flint.readthedocs.io/en/stable/arb.html)只读确认；callback的受支持异常集合据该tag原 `acb.pyx` 只读确认。
 
@@ -66,12 +66,12 @@ Workflow source pins共10个，原9个不删不换，只增加新v3。这10个�
 
 仍从历史公开提交 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复原字节，不新归档raw：
 
-|输入|Bytes|SHA256|
-|---|---:|---|
-|T112 config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
-|calibration ready|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
-|stored ready|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
-|原132闭query recipe|782|`4fa2baa15518ee5045d4a21305ff3f727ef594f966e8a95f9bc6f89eaac3b979`|
+输入|Bytes|SHA256
+-|-:|-
+T112 config|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
+calibration ready|109004|`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
+stored ready|29774|`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
+原132闭query recipe|782|`4fa2baa15518ee5045d4a21305ff3f727ef594f966e8a95f9bc6f89eaac3b979`
 
 原完整查询仍是从真实cuff至由全部primitive确定的自然 $R_{\rm out}$。没有名义cut补平，没有把前缀半径标成自然外半径。全部160×9有限pieces与所有 $n\ge160$ 的准确根族责任保留，根值未被虚构或数值选出。
 
@@ -198,14 +198,14 @@ complete_finite_head_or_natural_Rout_not_claimed = true
 
 交付草稿全部在 `/tmp/continuous-E-endpoints139/`：
 
-|文件|Bytes|SHA256|
-|---|---:|---|
-|v3 source|89307|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`|
-|相对0040完整source diff|24739|`a0ca998d1d58756fa028c20019a5dcdcdffec0d656067fa84bcbccb740741508`|
-|原request路径的新139内容|9854|`3c210929e574d912014ed47f5ca7b09e14139f920d3fe7f8e1747d5e8fde9257`|
-|原workflow路径的新139内容|21202|`1e93333abb1979a063cdc1d88159333b3f36a9169aa6161416b2a4c47f3bdf3d`|
-|request完整diff|5747|`ea2f2aa39471fe9e1d2f704965a8ae93e82ac3eaf0371930264b2848b17e9765`|
-|workflow完整diff|13979|`91f3c2920e55f6423045aa6fe16cc92c601c390b30bfac892fccb1a9561464ca`|
-|request139-static-check.json|2282|`69b50345ae11c130cf13f4577f60ed684c19466c6e483cf298333331bbb942e3`|
+文件|Bytes|SHA256
+-|-:|-
+v3 source|89307|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+相对0040完整source diff|24739|`a0ca998d1d58756fa028c20019a5dcdcdffec0d656067fa84bcbccb740741508`
+原request路径的新139内容|9854|`3c210929e574d912014ed47f5ca7b09e14139f920d3fe7f8e1747d5e8fde9257`
+原workflow路径的新139内容|21202|`1e93333abb1979a063cdc1d88159333b3f36a9169aa6161416b2a4c47f3bdf3d`
+request完整diff|5747|`ea2f2aa39471fe9e1d2f704965a8ae93e82ac3eaf0371930264b2848b17e9765`
+workflow完整diff|13979|`91f3c2920e55f6423045aa6fe16cc92c601c390b30bfac892fccb1a9561464ca`
+request139-static-check.json|2282|`69b50345ae11c130cf13f4577f60ed684c19466c6e483cf298333331bbb942e3`
 
 临时build／check脚本只用于生成和解析源码，不是科学入口。主控统一实际发布与dispatch；本交付不包含任何API/Git修改，也不预选未来field或阈值结果。

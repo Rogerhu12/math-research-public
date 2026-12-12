@@ -4,26 +4,26 @@ Keep **one** initial material embedding throughout the first three columns. Use 
 
 The following are independently sampled physical relative spectral errors in ppb, including the entire shoulder, two chart endpoints and mirrors. Compare the same eighteen positive times at all three resolutions. The maximum falls from 1.961798 at .951 to .575235 at .622 and then .257695 at .856. This movement matters. The formerly bad .703125 is far below the remaining .776, .856 and .916 errors. At .856 even the RMS residual is .160188 ppb in column three. Increasing resolution only in a tiny neighborhood of the old maximum misses this broad residual.
 
-|Time|1 coarse|1 medium|1 fine|0 fine|
-|---:|---:|---:|---:|---:|
-|0.015225383132953851|0.090405|0.035551|0.021450|0.044867|
-|0.11|0.221860|0.038895|0.025497|0.073395|
-|0.31640625|0.913656|0.072889|0.030549|0.039058|
-|0.51953125|0.127939|0.106960|0.040571|0.049151|
-|0.573|0.403045|0.297980|0.068348|0.065043|
-|0.622|0.576005|0.575235|0.061644|0.070569|
-|0.697|0.187227|0.154036|0.067581|0.076661|
-|0.703125|0.190710|0.155775|0.066846|0.076069|
-|0.735|0.364569|0.165715|0.108218|0.060275|
-|0.776|0.476396|0.236426|0.214040|0.130919|
-|0.814|0.230700|0.231791|0.067990|0.072510|
-|0.856|0.750869|0.270632|0.257695|0.172054|
-|0.8809|0.362029|0.206273|0.120539|0.131957|
-|0.916|1.031026|0.238762|0.228694|0.123132|
-|0.951|1.961798|0.349287|0.081097|0.080332|
-|0.989|0.296200|0.227783|0.084644|0.083940|
-|0.995|0.300944|0.258420|0.085442|0.084653|
-|1|0.301021|0.286196|0.085838|0.085141|
+Time|1 coarse|1 medium|1 fine|0 fine
+-:|-:|-:|-:|-:
+0.015225383132953851|0.090405|0.035551|0.021450|0.044867
+0.11|0.221860|0.038895|0.025497|0.073395
+0.31640625|0.913656|0.072889|0.030549|0.039058
+0.51953125|0.127939|0.106960|0.040571|0.049151
+0.573|0.403045|0.297980|0.068348|0.065043
+0.622|0.576005|0.575235|0.061644|0.070569
+0.697|0.187227|0.154036|0.067581|0.076661
+0.703125|0.190710|0.155775|0.066846|0.076069
+0.735|0.364569|0.165715|0.108218|0.060275
+0.776|0.476396|0.236426|0.214040|0.130919
+0.814|0.230700|0.231791|0.067990|0.072510
+0.856|0.750869|0.270632|0.257695|0.172054
+0.8809|0.362029|0.206273|0.120539|0.131957
+0.916|1.031026|0.238762|0.228694|0.123132
+0.951|1.961798|0.349287|0.081097|0.080332
+0.989|0.296200|0.227783|0.084644|0.083940
+0.995|0.300944|0.258420|0.085442|0.084653
+1|0.301021|0.286196|0.085838|0.085141
 
 The radial cell counts in the two coordinate patches, angular order and radial knot parameter are $(165,114,54,.605)$, $(211,147,66,.713)$, $(252,189,79,.831)$. For **each** of the two prior layers, use a cubic spline in time with the initial displacement at zero, and positive-time fields in saved array order with zero-based indices even, then all except residue three modulo four, then all. Always include the last index. Only the predictors use these subsamples. Evaluate the true original baseline at the requested time. Then run the ten nonlinear R2366 steps at that time, from zero extra correction. Train at five radial probes per cell with shift .5 and $3L+5$ interior angular probes. Re-evaluate the entire physical map against the initial embedding at seven with shift .232 and $4L+9$ angles, including endpoints in both grids. The largest measured absolute principal curvature in the positive tests is below 3.0141. The same construction defines a solve at other times. There is no bound here on unsampled times, and these numbers do not reach .01 ppb or establish uniform convergence.
 

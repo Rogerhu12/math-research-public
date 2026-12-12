@@ -10,14 +10,14 @@ Negative quadratic cost requires the ratio $2\langle r,Q(v)\rangle/\|Jv\|^2$ to 
 
 Search by 40 steps of orthogonalized Krylov iteration in the Cholesky coordinates of the normal matrix (diagonal penalty $2\cdot10^{-14}$ times its diagonal floored at $10^{-6}$). Reproject the gauge. Re-evaluate both extreme Ritz directions by position gradients with **no** penalty in the reported ratio. Each of A,B,C gives the lowest ratio found over seven characters and its mask. The final column is the largest C ratio. A and B use 4 probes per radial cell at shift .394, C uses 5 at .5. The three spaces have counts $(115,78,37),(169,117,56),(214,153,66)$.
 
-|time|A|mask|B|mask|C|mask|C upper|
-|---:|---:|---:|---:|---:|---:|---:|---:|
-|0.703125|-0.00004030|4|-0.00035750|2|-0.00063367|2|0.07871013|
-|0.776|-0.01575853|7|-0.10677447|6|-0.12127707|6|0.01169792|
-|0.856|-0.00035948|7|-0.00127419|6|-0.00344902|1|0.02859618|
-|0.916|-0.00182370|3|-0.00954561|6|-0.02961522|6|0.00373988|
-|1|-0.00004845|4|-0.00014200|4|-0.00030589|4|0.13147426|
-|0.015225383132953851|-0.00005350|4|-0.00066741|3|-0.00165250|3|0.00023500|
+time|A|mask|B|mask|C|mask|C upper
+-:|-:|-:|-:|-:|-:|-:|-:
+0.703125|-0.00004030|4|-0.00035750|2|-0.00063367|2|0.07871013
+0.776|-0.01575853|7|-0.10677447|6|-0.12127707|6|0.01169792
+0.856|-0.00035948|7|-0.00127419|6|-0.00344902|1|0.02859618
+0.916|-0.00182370|3|-0.00954561|6|-0.02961522|6|0.00373988
+1|-0.00004845|4|-0.00014200|4|-0.00030589|4|0.13147426
+0.015225383132953851|-0.00005350|4|-0.00066741|3|-0.00165250|3|0.00023500
 
 The most favorable direction found at .776 offsets about 12.13 percent of the positive linearized cost. The quartic along every reported ray has its minimum at zero. This does not certify the extremal eigenvalues, a lower bound on the uniform metric error, or stability after reoptimizing the symmetric part.
 

@@ -6,10 +6,10 @@
 
 执行环境在最后一次 AST/hash 读取时断连。按根 README 第 8 条的 GitHub 小文本后备方式，从已经公开的冻结 generic 两源和本轮实际写入的完整差异恢复以下文件，仅生成 Git blob，没有更新分支。
 
-| 文件 | 字节数 | SHA256 | Git blob |
-|---|---:|---|---|
-| [geometry_20261114_native_rawcell0_step_trial_replay.py](../computations/geometry_20261114_native_rawcell0_step_trial_replay.py) | 27617 | f944c877a47013621a9753f2769e3687f6d6a4b2daf5d91fd6dd1021b102fa1e | 720325951efd8f5a7abec485158ab655e70fcf64 |
-| [geometry_20261114_native_rawcell0_step_trial_replay_hook.mjs](../computations/geometry_20261114_native_rawcell0_step_trial_replay_hook.mjs) | 55163 | 347ce7ed21382655cc1c68c58fa6a6f7a8c75f83b5b8120b7dcaa3da6d8f8da4 | e1525599207874e89b70a42e1fc3f789a4d475aa |
+文件|字节数|SHA256|Git blob
+-|-:|-|-
+[geometry_20261114_native_rawcell0_step_trial_replay.py](../computations/geometry_20261114_native_rawcell0_step_trial_replay.py)|27617|f944c877a47013621a9753f2769e3687f6d6a4b2daf5d91fd6dd1021b102fa1e|720325951efd8f5a7abec485158ab655e70fcf64
+[geometry_20261114_native_rawcell0_step_trial_replay_hook.mjs](../computations/geometry_20261114_native_rawcell0_step_trial_replay_hook.mjs)|55163|347ce7ed21382655cc1c68c58fa6a6f7a8c75f83b5b8120b7dcaa3da6d8f8da4|e1525599207874e89b70a42e1fc3f789a4d475aa
 
 hook 恢复后的 SHA256 与断连前最后一次成功 Node 语法检查、纯源码变换检查所读的完整本地字节完全相同，因此不是另造一个近似版本。Python 最终本地 SHA 尚未读到；以上是可靠重建所得实际新 blob 的身份，不声称已经证明它与不可访问的最后本地文件逐字相同，也不标记断连后已跑最终 Python AST。
 

@@ -32,11 +32,11 @@ new_corrections = 0
 
 缓存绑定来自 capture 的真实完整结果：
 
-| 文件 | SHA256 |
-|---|---|
-| `result.json` | `ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7` |
-| `capture-summary.json` | `48d8c012aa0e266bd9c39d1ce6342a97ef54c7d01a6dcfb37997da6ede4b22c1` |
-| `capture-manifest.json` | `3ed8c1bf3458f2f5852c5e74ebaec77292233a6b940b494c73e4289bbdf95ae3` |
+文件|SHA256
+-|-
+`result.json`|`ff53d954de378571eac8d4b22e55c1b0a4595c0a0ab567d0760e1f3d427fded7`
+`capture-summary.json`|`48d8c012aa0e266bd9c39d1ce6342a97ef54c7d01a6dcfb37997da6ede4b22c1`
+`capture-manifest.json`|`3ed8c1bf3458f2f5852c5e74ebaec77292233a6b940b494c73e4289bbdf95ae3`
 
 另保 `capture-begin.json`、`capture-spec.json`、`core-instrumentation.json`、`seed-binding.json`、`original-live-identity-before-seed.json`；它们都按上述固定 result 的完整清单逐字节核 SHA/大小。这里只需这 8 件有界 metadata，**不需要再次下载/载入 231 MB 完整 J**。
 

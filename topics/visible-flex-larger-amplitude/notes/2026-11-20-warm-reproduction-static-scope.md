@@ -39,17 +39,17 @@
 
 **未发现所查 `np.empty` 在使用前留下未赋值槽。** 具体覆盖关系为：
 
-| 数组 | 源码中的完整赋值责任 |
-| --- | --- |
-| `projector.rows` | 遍历全部 `q.n` 列，每列赋全部投影行 |
-| continuation 初值 `y` | `inside` 与 `~inside` 两个互补列集分别赋值 |
-| continuation `fun` 输出 | 遍历全部 `s` 列；域异常时该列显式写 NaN |
-| continuation `jac` 输出 | 遍历全部 `s`，逐个赋完整 Jacobian 平面 |
-| Frenet `Ad/Ae` | 遍历三个分量，完整填满最后一维 |
-| QR `U/transport` | 初始 `U[0]` 加顺序 `append(j)`；`finish` 要求实际收到全部 `m-1` 段 |
-| QR `p/offset/answer` | 初值加完整前向循环、末值加完整反向循环 |
-| QR 验证 `residual` | 全部 collocation 段，加两个完整边界区间 |
-| Hold `stage_times` | 偶数槽为全部节点，奇数槽为全部中点 |
+数组|源码中的完整赋值责任
+-|-
+`projector.rows`|遍历全部 `q.n` 列，每列赋全部投影行
+continuation 初值 `y`|`inside` 与 `~inside` 两个互补列集分别赋值
+continuation `fun` 输出|遍历全部 `s` 列；域异常时该列显式写 NaN
+continuation `jac` 输出|遍历全部 `s`，逐个赋完整 Jacobian 平面
+Frenet `Ad/Ae`|遍历三个分量，完整填满最后一维
+QR `U/transport`|初始 `U[0]` 加顺序 `append(j)`；`finish` 要求实际收到全部 `m-1` 段
+QR `p/offset/answer`|初值加完整前向循环、末值加完整反向循环
+QR 验证 `residual`|全部 collocation 段，加两个完整边界区间
+Hold `stage_times`|偶数槽为全部节点，奇数槽为全部中点
 
 没有发现 warm 的数学停止条件读取墙钟。BVP 使用声明的 tolerance、节点
 上限、Newton/Armijo 次数和残差比较；pulse 的 DOP853 按状态、端点和误差

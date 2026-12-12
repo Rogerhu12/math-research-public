@@ -6,12 +6,12 @@
 
 源目录为 `scripts/resume_20261126/`。本文所述版本如下：
 
-| 完整文件 | bytes | SHA256 |
-|---|---:|---|
-| `complete_material_envelope_memory.py` | 40091 | `c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152` |
-| `complete_material_envelope_rows.py` | 13744 | `729910dc27b0dc4fb5b1b019635f8dc606dcb2965fcbd3c47dc380b7a028c8d7` |
-| `so3_reference_centred_c1_material_envelope_geometry.py` | 65678 | `bd1a2d439e2d83326dc59aa8dd9cdb28dccdbc453ab6f980f281475d44e0471f` |
-| `derive_complete_material_envelope_geometry.py` | 22407 | `929ac2189cfe168d5beb9e0f3f09ee91ad69142973f057fdab7495f83718485e` |
+完整文件|bytes|SHA256
+-|-:|-
+`complete_material_envelope_memory.py`|40091|`c79c7f7ec1febf0ab6dca30d28a91b1566745972342c7336a3a9a106f56b3152`
+`complete_material_envelope_rows.py`|13744|`729910dc27b0dc4fb5b1b019635f8dc606dcb2965fcbd3c47dc380b7a028c8d7`
+`so3_reference_centred_c1_material_envelope_geometry.py`|65678|`bd1a2d439e2d83326dc59aa8dd9cdb28dccdbc453ab6f980f281475d44e0471f`
+`derive_complete_material_envelope_geometry.py`|22407|`929ac2189cfe168d5beb9e0f3f09ee91ad69142973f057fdab7495f83718485e`
 
 完整 geometry 由实际 C1 父体 `353196a4faadc7537d04d6be139c9d9d8f47ee7e25e1f007e33588ac48cfa0ff` 派生；纯标准库 deriver 重新生成整份新体并逐字比较。原父的源守卫、reference-centering、C1、固定 seed、全 free-core/rotation/H 以及六 jet 原参数 pullback 全保留。新的 driver/launcher/reader 单独绑定这些真实新源码；旧锁定代码不被覆盖为另一个身份。
 

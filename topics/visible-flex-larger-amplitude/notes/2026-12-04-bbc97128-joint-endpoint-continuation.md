@@ -6,11 +6,11 @@ Session Astra-larger-bbc97128-20261204. The first complete runs used source `6bd
 
 [Actions47192585365](https://github.com/Rogerhu12/math-research-public/actions/runs/47192585365) produced a manifest and five material PLY files for each arm. Each PLY is about423KB, and all data remain in Actions artifacts.
 
-|Arm and job|Final actual spectral Gram error|Side curvature peak|Finite full-E3 material lower bound|Sample diameter|Sample reach upper|
-|---|---:|---:|---:|---:|---:|
-|free /144561827021|.339354485266|19.09723947|.223552661207|2.267641424|.000309384024|
-|bent /144561826407|3.41240921078|316388.6270|.234001505925|2.475982632|.000416640139|
-|matched /144561827013|1.33761440904|8282.234881|.439019472584|2.232042633|.002107182696|
+Arm and job|Final actual spectral Gram error|Side curvature peak|Finite full-E3 material lower bound|Sample diameter|Sample reach upper
+-|-:|-:|-:|-:|-:
+free /144561827021|.339354485266|19.09723947|.223552661207|2.267641424|.000309384024
+bent /144561826407|3.41240921078|316388.6270|.234001505925|2.475982632|.000416640139
+matched /144561827013|1.33761440904|8282.234881|.439019472584|2.232042633|.002107182696
 
 The free input's sigma0 baseline has measured error1.06764198565e-7, not numerical zero. At sigma.04 its independent error is.00356039332625; this actual whole-surface checkpoint is reused. The subsequent .10/.22/.40/.65/1 stages gave .0147191/.0512606/.0908714/.2517696/.3393545. These are input-changing design stages. They do not prove a residual floor for an arbitrary surface.
 
@@ -18,11 +18,11 @@ The bent and matched arms were already poor at their initial sigma0: respective 
 
 ## Immutable actual inputs
 
-|Arm|Artifact|ZIP bytes|ZIP SHA256|
-|---|---:|---:|---|
-|free|15766784632|789852|078ef596a05af95ce394cede41518d31f1e91e0e39c4909995607978e595e512|
-|bent|15768329042|786798|9764d987080f9e6244dd5395932775aab34b75a4e775d0b7b627293d56dc28f1|
-|matched|15768593147|794305|02d2af1fb6332704d0400ffe4bebd06251a3c4ba2e3224db9d1f9ff7a6bc2328|
+Arm|Artifact|ZIP bytes|ZIP SHA256
+-|-:|-:|-
+free|15766784632|789852|078ef596a05af95ce394cede41518d31f1e91e0e39c4909995607978e595e512
+bent|15768329042|786798|9764d987080f9e6244dd5395932775aab34b75a4e775d0b7b627293d56dc28f1
+matched|15768593147|794305|02d2af1fb6332704d0400ffe4bebd06251a3c4ba2e3224db9d1f9ff7a6bc2328
 
 The three `solve/audit.jsonl` SHA256 values are respectively
 `4e0ed4482f5f0751a3d8c75f7d4edf1964d84131c713bcdd2c84442abfa55da8`,

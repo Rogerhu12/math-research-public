@@ -7,11 +7,11 @@
 新源为 `scripts/resume_20261126/actions_batched_closed_curvature.py`。
 它支持原多项式 lift 和 R671 canonical reference-tail bundle，复用：
 
-| 角色 | 实际数学源 SHA256 |
-| --- | --- |
-| R670 完整场/角界 | `eaa9a579eea227cbf348138295534144c39d07b669ea1c9ff494f22baa4ae599` |
-| R672 完整曲率形算子 | `8ca81feefda43fd4423bee1877c8e9198c7774afae0cf8cc2227424765dac385` |
-| R674 准确参考尾连续六jet | `f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225` |
+角色|实际数学源 SHA256
+-|-
+R670 完整场/角界|`eaa9a579eea227cbf348138295534144c39d07b669ea1c9ff494f22baa4ae599`
+R672 完整曲率形算子|`8ca81feefda43fd4423bee1877c8e9198c7774afae0cf8cc2227424765dac385`
+R674 准确参考尾连续六jet|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`
 
 不改这三个已刊源，不把新的 producer SHA 冒充为其中任何一个。
 科学工作只在 `Rogerhu12/math-research-public` 的真实 Actions 执行。

@@ -28,11 +28,11 @@ Constraint residual4.147698851042492e-11, maximum dimensionless control386877708
 
 All six original side jobs naturally returned errors; none was cancelled or shortened:
 
-|fraction|shoulder job|cap job|
-|---|---:|---:|
-|.10|148225639587|148225639658|
-|.35|148225639780|148225639664|
-|.75|148225639625|148225639601|
+fraction|shoulder job|cap job
+-|-:|-:
+.10|148225639587|148225639658
+.35|148225639780|148225639664
+.75|148225639625|148225639601
 
 Every shoulder raises "cone lost positive branch" at initial Q>0,J>0; every cap raises "Initial Frenet discriminant" at initial Q>0. No nonlinear solution, valid boundary jets, or verified cap field exists for any fraction. All scheduled side attempts are thus complete failures, not completed Newton trajectories.
 

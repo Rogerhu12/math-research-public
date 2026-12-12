@@ -15,9 +15,9 @@ $$
 $$
 The corresponding unit normal is $N=(v\cos(\phi/b),v\sin(\phi/b),-b\cos s)$. Apply to both fields the orthogonal map $(x,y,z)\mapsto(bz_0x+v_0z,y,v_0x-bz_0z)$, then send $(x,z)$ to $(x\cos\theta-z\sin\theta,x\sin\theta+z\cos\theta)$. Add $(d_x,0,H)$ to the position only. The exact placement and backing inputs are the binary64 numbers read from the following literals.
 
-| $R_c$ | $b_s$ | $b_l$ | $H$ | $d_x$ | $\theta$ | $\Delta$ | $\psi$ |
-|---|---|---|---|---|---|---|---|
-| .84 | .4178943293233041 | .46654675858358885 | 2.25 | .005641713809299188 | .7633844628698925 | .037206188721582295 | .72 |
+$R_c$|$b_s$|$b_l$|$H$|$d_x$|$\theta$|$\Delta$|$\psi$
+-|-|-|-|-|-|-|-
+.84|.4178943293233041|.46654675858358885|2.25|.005641713809299188|.7633844628698925|.037206188721582295|.72
 
 The same convention applies to $D_*$ and the two weights below. Differentiation gives $I=d^2(ds^2+\sin^2s\,d\phi^2)=d^2(d\ell^2+\sin^2\ell\,dq^2)$. In particular the rim radius and its proper outward derivative are exactly $1$ and $4/5$. The principal curvature magnitudes are
 $$

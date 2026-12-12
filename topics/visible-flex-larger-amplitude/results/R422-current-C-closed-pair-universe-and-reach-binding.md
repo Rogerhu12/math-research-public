@@ -12,14 +12,14 @@
 
 实际源码分工如下。
 
-| 既有源与函数 | 已有作用 | 不能直接重标为当前结果的部分 |
-|---|---|---|
-| 675 `certify_cell`、`cell_specs` | 完整闭活动块的位置球、单位法向球、R279 与两反射片格点集合 | 原 CLI 的 ac635/e70d 场加载器；本次不调用它 |
-| R417 `CurrentTenFixedCaps.cell` | 当前全部 marker 的 Cartesian 图六 jet、球、曲率与闭盘交 | 不能用旧 a3 binder 的 marker/schema 代替当前完整绑定 |
-| 0b52 `CuffOwner` | 同一 collar 完整系数、共同材料角及逐叶局部 membership | 其常数通过不支付整 rank；其参数不能换成旧场 |
-| 4e31 `CompleteCombiner` | 完整 active×cap 的空间×两 RP1 责任 | 结果明确未付 active–active、cap–cap 和全局曲率；其旧绑定不是 R416 |
-| b1c2 `ImageBounds` | 已覆盖位置域的整个 $F_0$ 直径上界，及可选全相位共同上界 | 其旧完整入口锁定旧 cover、旧 $K,\tau$ 和 schema；其位置盒本身不证明 reach |
-| 原 v3/fc5 静态/R24 路径 | 旧具体场、原完整点对算法和给定连续误差包络下的条件覆盖 | 旧数值中心、旧 renderer、旧目标和旧包络不属于新 R416 场 |
+既有源与函数|已有作用|不能直接重标为当前结果的部分
+-|-|-
+675 `certify_cell`、`cell_specs`|完整闭活动块的位置球、单位法向球、R279 与两反射片格点集合|原 CLI 的 ac635/e70d 场加载器；本次不调用它
+R417 `CurrentTenFixedCaps.cell`|当前全部 marker 的 Cartesian 图六 jet、球、曲率与闭盘交|不能用旧 a3 binder 的 marker/schema 代替当前完整绑定
+0b52 `CuffOwner`|同一 collar 完整系数、共同材料角及逐叶局部 membership|其常数通过不支付整 rank；其参数不能换成旧场
+4e31 `CompleteCombiner`|完整 active×cap 的空间×两 RP1 责任|结果明确未付 active–active、cap–cap 和全局曲率；其旧绑定不是 R416
+b1c2 `ImageBounds`|已覆盖位置域的整个 $F_0$ 直径上界，及可选全相位共同上界|其旧完整入口锁定旧 cover、旧 $K,\tau$ 和 schema；其位置盒本身不证明 reach
+原 v3/fc5 静态/R24 路径|旧具体场、原完整点对算法和给定连续误差包络下的条件覆盖|旧数值中心、旧 renderer、旧目标和旧包络不属于新 R416 场
 
 原 v3 的 `worst` 长度上限只是显示见证的截断；不能拿它作新 pair universe。原失败 prefix 的少量 children 也不是当前所有 piece、两反射片和两帽的完整覆盖。R422 因此保留旧源与旧结果不动，独立枚举当前场的完整集合，而不是替换字符串后沿用旧通过标志。
 

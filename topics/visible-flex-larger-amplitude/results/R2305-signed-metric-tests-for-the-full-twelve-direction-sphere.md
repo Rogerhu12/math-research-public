@@ -2,10 +2,10 @@
 
 **Computer-assisted proof.** In the R2297 position simplex retain the three spectral vertices at full strength and replace each of the nine spline displacements by $V_i/16$. Every convex choice in this simplex (including zero) meets the one-ppm relative spectral metric requirement throughout the full material sphere and time interval. The full R2297 normal tube and macroscopic displacement bounds apply without further loss. At full strength of all twelve directions the same metric test already passes on 13,604 of 20,736 native space-time roots. No failure of the true inequality is inferred on the remaining 7,132 roots.
 
-| Chart | Native roots | Passed at full strength | Largest current upper bound, ppm |
-|---|---:|---:|---:|
-| Shoulder | 12,672 | 7,274 | 4.257530 |
-| Disk | 8,064 | 6,330 | 13.337640 |
+Chart|Native roots|Passed at full strength|Largest current upper bound, ppm
+-|-:|-:|-:
+Shoulder|12,672|7,274|4.257530
+Disk|8,064|6,330|13.337640
 
 **Proof.** Write $A=dF_t$ for the exact R2151 base, $J=A^TA-g_*$, $B_i=dV_i$, $L_i=A^TB_i+B_i^TA$, $Q_i=B_i^TB_i$. Use R2171's convex vertex test. The lower side is controlled by $J+L_i$ and the upper by $J+L_i+Q_i$. R2171 already bounds the corresponding signed inequalities for the three spectral vertices. For a new vertex scaled by $\beta$, estimate $J$, $\beta L_i$ and $\beta^2Q_i$ in the initial reference norm. R2150 bounds the first term by $.38$ ppm on the shoulder and $.03$ ppm on the disk.
 

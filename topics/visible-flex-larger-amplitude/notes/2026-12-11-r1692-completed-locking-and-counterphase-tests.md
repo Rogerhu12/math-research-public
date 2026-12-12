@@ -2,16 +2,16 @@
 
 The order-$19$ calculation uses the actual order-$2,38$ reference computed from the three frozen control values. Its whole-line zero tests are resolved numerically at the stated cutoffs. Numerical residuals establish neither an exact zero mode on the numerical parameter nor a sign change of the projected nonlinear coefficient.
 
-|Method|Physical word|Run / job|Final diagnostics|Output SHA-256|
-|---|---|---|---|---|
-|cumulative Simpson|minus|48682771951 / 149637662941|320: −, 3.0683 / 640: −, 1.8884 / 1024: −, 1.0506|first_lock.json `15a0acf6e7343db707bea3fdd88d98cd23ce57cdddc567e411dcdc23d5b73eee`|
-|cumulative Simpson|plus|48682771951 / 149637663170|320: +, 3.7547 / 640: +, 2.5417 / 1024: +, 1.7278|first_lock.json `90086449527f294a2c5f5957bc11b5f33e7c80c07142034832740672ab4f202c`|
-|cumulative Simpson|original|48682771951 / 149637663236|320: −, 3.3543 / 640: −, 2.1497 / 1024: −, 1.3341|first_lock.json `a28f27f9709318e171ca92d5df6832d06981c452cfbc8c614ebab9ac42c2c899`|
-|spectral panels|original|48683567102 / 149640418334|8: −, -0.8817 / 12: +, -2.8675 / 16: +, -3.5379 / 20: +, -3.0959|spectral_lock.json `20f00ffe1ed660b5732cfa45035baf51d61a53a682f34f54d49abc794febeeee`|
-|spectral panels|plus|48683567102 / 149640418699|8: −, -0.9502 / 12: +, -2.7690 / 16: −, -4.6445 / 20: −, -3.7739|spectral_lock.json `89255fe3ef0ed547ff5c521ff89cf00d209d2bb5373950cd27040b569c397416`|
-|spectral panels|minus|48683567102 / 149640418744|8: −, -0.8581 / 12: −, -2.6262 / 16: +, -3.5915 / 20: +, -4.2622|spectral_lock.json `7d51125dfb4f93149f3a4010197fcbe946ac918ab3cf675c130d7ea72978f72e`|
-|finite phase|short|48682765990 / 149637640774|At $e=.332$ sampled Gram 0.064755, all-time Fourier bound on this space grid 0.095782, focal margin -0.23784.|counterphase_loop.json `a9c055d939c44194657aaf16b44630d9d0d2c4ab35c353e8d77ac289bc1be444`<br>counterphase_loop.npz `a24ca6bcef71e3353f51381aa00653c8d9fc64d1d661cb4a868fd435d93ef606`|
-|finite phase|wide|48682765990 / 149637641246|At $e=.332$ sampled Gram 0.044095, all-time Fourier bound on this space grid 0.076855, focal margin -0.16814.|counterphase_loop.json `583ba1d9d9a20005fb9ba065c7094bed1f79904d78bfa85711971c01704971c6`<br>counterphase_loop.npz `468e6919b3729c14d3614830b302fdbe4f3bfba384fd5820b593d178b1071f1f`|
+Method|Physical word|Run / job|Final diagnostics|Output SHA-256
+-|-|-|-|-
+cumulative Simpson|minus|48682771951 / 149637662941|320: −, 3.0683 / 640: −, 1.8884 / 1024: −, 1.0506|first_lock.json `15a0acf6e7343db707bea3fdd88d98cd23ce57cdddc567e411dcdc23d5b73eee`
+cumulative Simpson|plus|48682771951 / 149637663170|320: +, 3.7547 / 640: +, 2.5417 / 1024: +, 1.7278|first_lock.json `90086449527f294a2c5f5957bc11b5f33e7c80c07142034832740672ab4f202c`
+cumulative Simpson|original|48682771951 / 149637663236|320: −, 3.3543 / 640: −, 2.1497 / 1024: −, 1.3341|first_lock.json `a28f27f9709318e171ca92d5df6832d06981c452cfbc8c614ebab9ac42c2c899`
+spectral panels|original|48683567102 / 149640418334|8: −, -0.8817 / 12: +, -2.8675 / 16: +, -3.5379 / 20: +, -3.0959|spectral_lock.json `20f00ffe1ed660b5732cfa45035baf51d61a53a682f34f54d49abc794febeeee`
+spectral panels|plus|48683567102 / 149640418699|8: −, -0.9502 / 12: +, -2.7690 / 16: −, -4.6445 / 20: −, -3.7739|spectral_lock.json `89255fe3ef0ed547ff5c521ff89cf00d209d2bb5373950cd27040b569c397416`
+spectral panels|minus|48683567102 / 149640418744|8: −, -0.8581 / 12: −, -2.6262 / 16: +, -3.5915 / 20: +, -4.2622|spectral_lock.json `7d51125dfb4f93149f3a4010197fcbe946ac918ab3cf675c130d7ea72978f72e`
+finite phase|short|48682765990 / 149637640774|At $e=.332$ sampled Gram 0.064755, all-time Fourier bound on this space grid 0.095782, focal margin -0.23784.|counterphase_loop.json `a9c055d939c44194657aaf16b44630d9d0d2c4ab35c353e8d77ac289bc1be444`<br>counterphase_loop.npz `a24ca6bcef71e3353f51381aa00653c8d9fc64d1d661cb4a868fd435d93ef606`
+finite phase|wide|48682765990 / 149637641246|At $e=.332$ sampled Gram 0.044095, all-time Fourier bound on this space grid 0.076855, focal margin -0.16814.|counterphase_loop.json `583ba1d9d9a20005fb9ba065c7094bed1f79904d78bfa85711971c01704971c6`<br>counterphase_loop.npz `468e6919b3729c14d3614830b302fdbe4f3bfba384fd5820b593d178b1071f1f`
 
 For each meridional row the diagnostics give the spatial resolution, sign, and base-10 logarithm of the absolute projected coefficient after reinserting the physical primary amplitude. Normalizing every homogeneous solve does not preserve the absolute physical coefficient unless its accumulated scale is restored. The initial uniform-panel readings drift with the fourth power of grid spacing. The independent Chebyshev panel integrals split at both nonanalytic joins and raise the order from 8 through 20. The spectral returns still show cancellation and a control-dependent sign change between refinements. They establish no zero of the true integral. The size of the eighteenth-order term on the original input at $e=.332$ does not justify finite-amplitude use of the single Taylor series.
 

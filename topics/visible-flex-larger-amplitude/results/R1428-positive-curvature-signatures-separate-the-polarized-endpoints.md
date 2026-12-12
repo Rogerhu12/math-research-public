@@ -35,10 +35,10 @@ $$
 $$
 It captures the specified cell without terminating the remainder of the shooting budget. It proves the following outward enclosures throughout that cell.
 
-| Endpoint coefficient | Gaussian curvature $K$ | Oriented mean curvature $H$ |
-| --- | --- | --- |
-| $+b\mu$ | $[2.2651,2.5340]$ | $[-1.6971,-1.5632]$ |
-| $-b\mu$ | $[2.2221,2.5803]$ | $[1.6568,1.8061]$ |
+Endpoint coefficient|Gaussian curvature $K$|Oriented mean curvature $H$
+-|-|-
+$+b\mu$|$[2.2651,2.5340]$|$[-1.6971,-1.5632]$
+$-b\mu$|$[2.2221,2.5803]$|$[1.6568,1.8061]$
 
 The intervals for the same intrinsic $K$ need not coincide: they are independently propagated enclosing intervals for two algebraically isometric immersions. Both strict signs are certified with integer endpoints.
 

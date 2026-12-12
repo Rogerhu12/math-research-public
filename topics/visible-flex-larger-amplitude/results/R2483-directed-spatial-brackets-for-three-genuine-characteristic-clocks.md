@@ -2,11 +2,11 @@
 
 On the actual R2151 sphere take $x=.25,\ q=1.3435397086813399$ and normalize the R2459 dyadic vector $(.999997019346734,.0024415768772943483)$ to a Euclidean coordinate unit vector $v$. At this fixed point and direction, the three exact rational brackets displayed below in rounded form each contain a unique simple zero of $B_t(v,v)$. No assertion of absence of other zeros elsewhere in time is needed.
 
-| Root | Directed time enclosure | Time derivative sign and absolute lower bound | Normalized transverse slope |
-|---:|---|---|---|
-|1|[.07050112985249478,.07050112985249483]|negative, $>.00013603018$|[-37.133428753780,-37.133428753779]|
-|2|[.9288468826073164,.9288468826073168]|positive, $>.00003664175$|[10.1945328397801,10.1945328397802]|
-|3|[.9857955337261092,.9857955337261096]|negative, $>.00004820384$|[9.9305071309422,9.9305071309423]|
+Root|Directed time enclosure|Time derivative sign and absolute lower bound|Normalized transverse slope
+-:|-|-|-
+1|[.07050112985249478,.07050112985249483]|negative, $>.00013603018$|[-37.133428753780,-37.133428753779]
+2|[.9288468826073164,.9288468826073168]|positive, $>.00003664175$|[10.1945328397801,10.1945328397802]
+3|[.9857955337261092,.9857955337261096]|negative, $>.00004820384$|[9.9305071309422,9.9305071309423]
 
 For $p_t=|\xi|B_t(J\xi/|\xi|,J\xi/|\xi|)$, write $c_t$ for the scalar with $\partial_\xi p_t=c_tv$ on a root at $|\xi|=1$, and $b_t=v\cdot\partial_xp_t/c_t$. Here $c_1>.01129244,\ c_2<-.01129141,\ c_3<-.01129324$. The three spatial Poisson brackets in the ordering (2,1), (3,1), (3,2) are positive, respectively $>.00603467868786,\ >.00600198372823,\ >.0000336676905599$. In particular all three pairs meet transversely, including the two late clocks. The smallest normalized slope separation exceeds .26402570. On $0\le X\le1/8$, the mean Hermitian Gram of the functions $e^{-ib_iX^2/2}$ has determinant $>1.01017891760\,10^{-11}$ and least eigenvalue $>4.48968407826\,10^{-12}$.
 

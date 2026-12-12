@@ -60,14 +60,14 @@ python "$TOPIC/scripts/resume_20261126/deep_valley_reference_factory.py" \
 
 输出在新目录：
 
-| 文件 | 含义 |
-|---|---|
-| `seed.npz` | 同 q/core/H、明确新模型的 seed |
-| `observations.npz` | 同 observation plan 的新 $a_n,R_n$ carrier 与误差 |
-| `nodes.json` | 同 $\alpha S+\beta$ 的新 scalar/model/node 定义 |
-| `reference-profiles.npz/json` | 全部需要的 $(a_n,a_{n,s},a_{n,ss},I_n,I_{n,s},I_{n,ss})$ 及误差 |
-| `locations.json` | 旧/新 carrier 都声明的完整位置转移 |
-| `report.json` | 身份、实际尺寸、计数、迁移性质和未完成标志 |
+文件|含义
+-|-
+`seed.npz`|同 q/core/H、明确新模型的 seed
+`observations.npz`|同 observation plan 的新 $a_n,R_n$ carrier 与误差
+`nodes.json`|同 $\alpha S+\beta$ 的新 scalar/model/node 定义
+`reference-profiles.npz/json`|全部需要的 $(a_n,a_{n,s},a_{n,ss},I_n,I_{n,s},I_{n,ss})$ 及误差
+`locations.json`|旧/新 carrier 都声明的完整位置转移
+`report.json`|身份、实际尺寸、计数、迁移性质和未完成标志
 
 新 location schema 为 `deep-valley-same-symbolic-location-transfer-v1`。每个 cell、binary64 $u,\phi$ 和 protection 位完整保留；新 solver 消费新 carrier 的 manifest，而非把原 carrier 与新 field 混交旧 collector。
 

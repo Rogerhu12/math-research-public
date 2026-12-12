@@ -8,14 +8,14 @@ The quintic bases retain the two material joins, reflection symmetries and regul
 
 Restore [the four source fragments](../notes/r2225-187.json) and R2217's pinned body and basis archives by the workflow. Run adaptive.py with level and slot each equal to 0, 1, or 2. In Actions run 48875200826 the following nine archives carry the spatial knots, time labels, actual fit coefficients and JSON traces. Uncorrected numerical peaks at the same early time ranged from $.0025928866$ to $.0025929145$ ppm across runners. The table reports archive-specific coefficient words; it does not identify floating evaluator results from different CPUs bit for bit.
 
-|Level|Slot|Artifact|Coefficient NPZ SHA-256|
-|---|---|---|---|
-|0|0|16567809624|9074aaf75ea0edcb6dc69f5d246382764e666534c6c5df1763d8dc54c014331b|
-|0|1|16569632062|eb2ded354492e54f115eff768e539789fc3b9bf23f28eab6737783892d4b527b|
-|0|2|16568498227|5462dc7824661cb7259f87974ff0c7d8c5a15a02e6b390b9eb2ee4f1566d5993|
-|1|0|16568638285|721ac138a9ee684c126f454a75fe05fe3b884dddbf018b2ba249403b6c8ab620|
-|1|1|16570170431|5c24a319527cc8f68b06b5eac7d9f2ffc86b5719ebe0ebf78e59a3aa7ab629a1|
-|1|2|16569483990|ecd63bbe111fa12145e3284a108445469be15846bfde8a5a80f33f78eabdc5c2|
-|2|0|16568488684|54311297904c1b30af5d4abd5e0f785e52b7f51fad92b5ee01044145abec95b9|
-|2|1|16569174802|c925b841a70a68025273d63545789c65f3bda4d36d3dfa364f6126983796c975|
-|2|2|16569557632|2fef53458b138c36dca0d749848d5dc34c0c4993d6296c3efd451d6e835321e4|
+Level|Slot|Artifact|Coefficient NPZ SHA-256
+-|-|-|-
+0|0|16567809624|9074aaf75ea0edcb6dc69f5d246382764e666534c6c5df1763d8dc54c014331b
+0|1|16569632062|eb2ded354492e54f115eff768e539789fc3b9bf23f28eab6737783892d4b527b
+0|2|16568498227|5462dc7824661cb7259f87974ff0c7d8c5a15a02e6b390b9eb2ee4f1566d5993
+1|0|16568638285|721ac138a9ee684c126f454a75fe05fe3b884dddbf018b2ba249403b6c8ab620
+1|1|16570170431|5c24a319527cc8f68b06b5eac7d9f2ffc86b5719ebe0ebf78e59a3aa7ab629a1
+1|2|16569483990|ecd63bbe111fa12145e3284a108445469be15846bfde8a5a80f33f78eabdc5c2
+2|0|16568488684|54311297904c1b30af5d4abd5e0f785e52b7f51fad92b5ee01044145abec95b9
+2|1|16569174802|c925b841a70a68025273d63545789c65f3bda4d36d3dfa364f6126983796c975
+2|2|16569557632|2fef53458b138c36dca0d749848d5dc34c0c4993d6296c3efd451d6e835321e4

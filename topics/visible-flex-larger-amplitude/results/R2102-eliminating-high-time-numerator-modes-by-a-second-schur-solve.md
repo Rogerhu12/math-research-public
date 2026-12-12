@@ -22,19 +22,19 @@ This follows by direct substitution. The first two terms on the left are the Sch
 
 For $n$ cosine times, form the normalized type-I cosine coefficient map (divide by $n-1$ and halve the end coefficients), scale its columns by the actual positive denominator at the time nodes, and take its rows in descending degree, with the row weights below multiplied by $\sqrt n$. Keep the original nodal horizontal waist coordinates as the mark targets. Compare physical forms as in [R2098](R2098-varying-the-positive-time-denominator-under-a-shared-gram-fit.md). The smooth curvature threshold is 2.971 and the initial radius threshold 1.6525.
 
-|Section|$(D,M,K)$|Training grid|$n$|$10^6s$|Weights|Saved updates|
-|---:|---|---|---:|---:|---|---:|
-|0|27,23,13|59,39,39|22|.9|.28,.09,.022,.004|95|
-|1|30,25,15|64,42,42|19|.7|.20,.04,.01|87|
-|2|27,25,14|60,40,40|28|.6|.35,.085,.025,.007|66|
+Section|$(D,M,K)$|Training grid|$n$|$10^6s$|Weights|Saved updates
+-:|-|-|-:|-:|-|-:
+0|27,23,13|59,39,39|22|.9|.28,.09,.022,.004|95
+1|30,25,15|64,42,42|19|.7|.20,.04,.01|87
+2|27,25,14|60,40,40|28|.6|.35,.085,.025,.007|66
 
 The direct uniform checks use $(151,73,312)$. The independent cosine-time evaluation on these same spatial probes uses the R2098 convention. Errors are in ppm. The component estimate is numerical. The table does not infer a uniform spectral, curvature or tube bound.
 
-|Section|Uniform times|Uniform spectral|Cosine spectral|Peak time|Component estimate|Curvature|Initial diameter|Half-chord change|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|127|1.6650067|1.6704302|0.7835883|1.6771123|2.9785651|3.3049122|0.66499999|
-|1|109|0.7544060|0.7547373|0.8043807|0.7627945|3.0029776|3.3044968|0.66500000|
-|2|163|0.9550374|0.9550374|1.0000000|0.9550578|2.9876349|3.3045893|0.66500000|
+Section|Uniform times|Uniform spectral|Cosine spectral|Peak time|Component estimate|Curvature|Initial diameter|Half-chord change
+-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|127|1.6650067|1.6704302|0.7835883|1.6771123|2.9785651|3.3049122|0.66499999
+1|109|0.7544060|0.7547373|0.8043807|0.7627945|3.0029776|3.3044968|0.66500000
+2|163|0.9550374|0.9550374|1.0000000|0.9550578|2.9876349|3.3045893|0.66500000
 
 ## Reproduction and interrupted states
 

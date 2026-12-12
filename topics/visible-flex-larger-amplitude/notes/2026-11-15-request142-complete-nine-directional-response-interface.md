@@ -51,14 +51,14 @@ actual138 原32批均完成，256方向均各有一次原外接受，但原 meri
 
 六运行文件都小于100KB。Git blob 仅保全独立小文本对象，没有更新 ref、分支、PR 或 dispatch。
 
-|角色|文件|UTF-8 B|SHA256|Git blob|
-|---|---|---:|---|---|
-|producer|`geometry_20261115_small_core_nine_control_directional_response_recipe.py`|50186|`5acf5b029a756a356a3de3d598211eaa89df4a7670fc703f2d3567488e09bae4`|`23fded0d61e03a1a149b3de677495b8c9ebd4139`|
-|reader|`root_20261115_small_core_nine_control_directional_response_scalar_readout.py`|33152|`f3a236a3b1a18ad8eacaafe32e166cb8c5d7c96d1cd9a7a6573f0105156073f6`|`eb8581b23dbf960d5149106c892d4d70f51163e3`|
-|wrapper|`geometry_20261115_nine_control_directional_response_temporary_batch.py`|57190|`5c482ac3504686b32c945d6ec0b589e5f986f07accce158e6a61712b37f77f4d`|`43702c507d2a87fde442a675c5de674dd023b17c`|
-|recipe|`actual138-final-nine-control-directional-response-recipe.json`|2449|`29bf38f8a91063cbe0a6982bc015684e512fbdbbb65ac97dcb8703f9ce5ea1ac`|`6d15db3678f84426a6f6ae20c0ed0a43d8e59686`|
-|request|`public-nine-control-directional-response-request.json`|53230|`84f03b2e8e9a19b8be1141d5903aef095a3aeb9a7535b577190777cd02d3d394`|`2f5c7327464a0083f2c29ffe1bcdf4e862e2762f`|
-|workflow|`visible-larger-public-nine-control-directional-response.yml`|22475|`f6a49341e26bc97f9cb7f76fece6c564982d4ed39b94a7c03a02bcab19e7db94`|`4d51bb322d92ea88fe27acd5272a55b1ec1c78ee`|
+角色|文件|UTF-8 B|SHA256|Git blob
+-|-|-:|-|-
+producer|`geometry_20261115_small_core_nine_control_directional_response_recipe.py`|50186|`5acf5b029a756a356a3de3d598211eaa89df4a7670fc703f2d3567488e09bae4`|`23fded0d61e03a1a149b3de677495b8c9ebd4139`
+reader|`root_20261115_small_core_nine_control_directional_response_scalar_readout.py`|33152|`f3a236a3b1a18ad8eacaafe32e166cb8c5d7c96d1cd9a7a6573f0105156073f6`|`eb8581b23dbf960d5149106c892d4d70f51163e3`
+wrapper|`geometry_20261115_nine_control_directional_response_temporary_batch.py`|57190|`5c482ac3504686b32c945d6ec0b589e5f986f07accce158e6a61712b37f77f4d`|`43702c507d2a87fde442a675c5de674dd023b17c`
+recipe|`actual138-final-nine-control-directional-response-recipe.json`|2449|`29bf38f8a91063cbe0a6982bc015684e512fbdbbb65ac97dcb8703f9ce5ea1ac`|`6d15db3678f84426a6f6ae20c0ed0a43d8e59686`
+request|`public-nine-control-directional-response-request.json`|53230|`84f03b2e8e9a19b8be1141d5903aef095a3aeb9a7535b577190777cd02d3d394`|`2f5c7327464a0083f2c29ffe1bcdf4e862e2762f`
+workflow|`visible-larger-public-nine-control-directional-response.yml`|22475|`f6a49341e26bc97f9cb7f76fece6c564982d4ed39b94a7c03a02bcab19e7db94`|`4d51bb322d92ea88fe27acd5272a55b1ec1c78ee`
 
 发布位置：
 
@@ -179,12 +179,12 @@ wrapper 按原 `science_argv` 传四真实数学输入、完整短 recipe/SHA �
 
 四原输入仍从真实公开历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 临时恢复并核原bytes/SHA；原78公开数值 source 使用已有 `prepare_public_source` 恢复。input hashes：
 
-|输入|SHA256|
-|---|---|
-|accepted|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|prepared|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|tail anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|tail config|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+输入|SHA256
+-|-
+accepted|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+prepared|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+tail anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+tail config|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 原 job90min / scientific step75min 保留，CHAIN 的3600s只在完整批之间检查；现在最多一批，不在八方向之间引入新截断。没有 child timeout 或新 process session。超时/规则中断如实partial，不称科学全拒或无根。
 

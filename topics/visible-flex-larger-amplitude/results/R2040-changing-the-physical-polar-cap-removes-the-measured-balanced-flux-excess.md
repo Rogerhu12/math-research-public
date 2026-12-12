@@ -4,15 +4,15 @@ Keep the complete original R2016 incoming tensor at $x=27/16$, the whole R1808 m
 
 [Run 48876613396](https://github.com/Rogerhu12/math-research-public/actions/runs/48876613396) used cap radial/interior degrees 5 or 8 and angular frequencies through 7 or 10. The constant radial function in each angular mode permits its actual Dirichlet trace to change; the interior Jacobi functions vanish on the rim. The original cap was retained at nodes with no required correction. Where the selected signed capacity ratio exceeded .985, the two grids allowed 18 or 24 joint iterations. Each fit minimized the disk Monge–Ampère residual and retained witness violations above .975. Further directions were selected from the quadratic problem during the fit. The ratio was then independently recomputed on 49 radial quadrature nodes and 288 angles from the actual new cap rim Hessian and positive vertical normal, both with new directions and with each retained old one.
 
-|Phase|Original selected ratio|New selected ratio, degree 8|Largest retained ratio|Independent disk equation maximum|
-|---:|---:|---:|---:|---:|
-|.35485766|1.019736|.972589|.974632|.000258|
-|.40245484|1.039091|.973139|.974712|.000441|
-|.45099143|1.040467|.971917|.974705|.000727|
-|.50000000|1.039104|.974838|.974506|.000592|
-|.54900857|1.040618|.975392|.974599|.000598|
-|.59754516|1.039372|.974276|.974891|.000398|
-|.64514234|1.020085|.972036|.974940|.000265|
+Phase|Original selected ratio|New selected ratio, degree 8|Largest retained ratio|Independent disk equation maximum
+-:|-:|-:|-:|-:
+.35485766|1.019736|.972589|.974632|.000258
+.40245484|1.039091|.973139|.974712|.000441
+.45099143|1.040467|.971917|.974705|.000727
+.50000000|1.039104|.974838|.974506|.000592
+.54900857|1.040618|.975392|.974599|.000598
+.59754516|1.039372|.974276|.974891|.000398
+.64514234|1.020085|.972036|.974940|.000265
 
 At half time the smaller degree-5 fit gave an independently measured signed ratio .975026 and a disk equation residual .003504. The finer half-time fit kept the sampled graph quantity $1-|dZ|_g^2$ above .15458, $-(\nabla^2Z)_{rr}$ above .43636 and the sampled Hessian determinant above .19060. All seven finer changed sections kept these disk inequalities positive in their independent tests. The fitted cap normal curvatures truly change with the height, so this repairs the identified boundary test without changing the prescribed inner Cauchy solution.
 

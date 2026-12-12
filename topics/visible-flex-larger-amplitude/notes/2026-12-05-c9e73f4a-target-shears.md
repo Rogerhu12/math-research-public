@@ -32,10 +32,10 @@ $$
 
 ## 完整源码与归档
 
-|源码|B|SHA-256|
-|---|---:|---|
-|c9e73f4a_target_shears.py|3554|c42e4aed8c4ad37901a438c98c341d0aff36bb2dbfd3b63571d7b036fd796533|
-|c9e73f4a_postcompose.py|12316|fffd86267260f16977d2e2872e9980e66c8d2256c4b1b5500ad1da2408b5172d|
-|visible-larger-c9e73f4a-target-shears.yml|10648|85650d142a06acda1317c6fcacd38c4f46a86b8af348fbc0402abc19eed22a32|
+源码|B|SHA-256
+-|-:|-
+c9e73f4a_target_shears.py|3554|c42e4aed8c4ad37901a438c98c341d0aff36bb2dbfd3b63571d7b036fd796533
+c9e73f4a_postcompose.py|12316|fffd86267260f16977d2e2872e9980e66c8d2256c4b1b5500ad1da2408b5172d
+visible-larger-c9e73f4a-target-shears.yml|10648|85650d142a06acda1317c6fcacd38c4f46a86b8af348fbc0402abc19eed22a32
 
 依赖固定为Python3.12、NumPy2.3.5、SciPy1.17.0、OSQP1.1.3、Clarabel.11.1、mpmath1.3.0。完整全部原run/job/artifact/ZIP及成员SHA、参数与再生命令均在workflow中。物理包显写underlying_axial_map、complete_registered_state_sha256、fixed_shoulder、fixed_cap_profile，以免把新注册P误标为旧3675。所有生成数组、每状态数值结果、几何证和manifest仅存Actions工件，实际回执返回后再追加。

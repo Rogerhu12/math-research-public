@@ -223,13 +223,13 @@ $$
 
 `geometry_20261114_full_dn_boundary.py` 的全部非均值 DN 行可以据本引理设计 square BVP，但实际验收仍必须保留并检查 native 响应的 `meanSlope`、`meanSecond`、完整 Cartesian 六 jet、固定 $g$ 与连续/加密残差。实际 native `heightJetJacobian` 的 row-major 布局是
 
-| 行编号（零起） | 输出 |
-| --- | --- |
-| $0,\ldots,T-1$ | 非均值 slope |
-| $T,\ldots,2T-1$ | 非均值 second |
-| $2T$ | meanSlopeCorrection |
-| $2T+1$ | meanSecondCorrection |
-| $2T+2,\ldots,3T+1$ | height |
+行编号（零起）|输出
+-|-
+$0,\ldots,T-1$|非均值 slope
+$T,\ldots,2T-1$|非均值 second
+$2T$|meanSlopeCorrection
+$2T+1$|meanSecondCorrection
+$2T+2,\ldots,3T+1$|height
 
 固定 $g$ 下 `meanSlope = backgroundSlope + meanSlopeCorrection`，背景对高度列为常数，因此第 $2T$ 行也是完整 meanSlope 对 $T$ 个高度列的导数。`numerical-tail-slope-jacobian.mjs` 已把 slope 和这一均值一阶行换为实际 shooting tangent 的解析导数；该事实不把其余 finite-difference 二阶行升级成精确极限。
 

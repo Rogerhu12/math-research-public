@@ -34,12 +34,12 @@ $$
 
 ## 完整源身份
 
-|源码|B|SHA-256|
-|---|---:|---|
-|c9e73f4a_global_gram_packet.py|8995|f65003ec0b3451fcae1da11731ce011cdc832e9b46dd24dcc9d79674ffad132b|
-|c9e73f4a_global_gram_bound.cpp|9906|817f1283d6cc69701fbe068de4478925fe7b9eaa33b73195f3cee6a3d332b9d5|
-|c9e73f4a_waist_arc_table.py|4395|c20621039816cc5a2f907de9ed05c07ce59a082ec9e340a17fa1a27fceef422e|
-|c9e73f4a_cartesian_bound.cpp|8727|d3deefe0cd1318dcf20130f98d5e6a1e53b3dce9b130cccca717b23c75c3d8b8|
+源码|B|SHA-256
+-|-:|-
+c9e73f4a_global_gram_packet.py|8995|f65003ec0b3451fcae1da11731ce011cdc832e9b46dd24dcc9d79674ffad132b
+c9e73f4a_global_gram_bound.cpp|9906|817f1283d6cc69701fbe068de4478925fe7b9eaa33b73195f3cee6a3d332b9d5
+c9e73f4a_waist_arc_table.py|4395|c20621039816cc5a2f907de9ed05c07ce59a082ec9e340a17fa1a27fceef422e
+c9e73f4a_cartesian_bound.cpp|8727|d3deefe0cd1318dcf20130f98d5e6a1e53b3dce9b130cccca717b23c75c3d8b8
 
 ## 首次公开准备阶段的实际返回
 
@@ -49,16 +49,16 @@ $$
 
 artifact 15915093238，ZIP18,029,796B，SHA-256 f1b9e9355294d67df473afa9ac878b9ad1d5957beabcbcf5eab859ffde621829。全部实际成员：
 
-|成员|SHA-256|
-|---|---|
-|material.packet|1c45d319ed9dd35dd2b999c14698557f0f06a096163a08a5ebd419b0fea3a667|
-|model.jsonl|31bbe4be9501e72e41df525b336b2cae6575f4d887de2f1173e5b0a39d83df51|
-|probes.json|46fa2018d3813d73172e379e19ddade796d99df9cf41f366b000e469cb66eb57|
-|inputs.json|75e335c29abe9b3bf0fc61effda254a55f2dc63a727d45b3b0671c68c40e572a|
-|points.jsonl|92fb47e11e453d617f03048665de3c212a2dfcee4ae2c6128aef852de3c420a0|
-|physical.packet|b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8|
-|waist-arc.json|d984cbcb973b02a0102c082aede6c586bf49bbc55fc533eef2fcbdbaaceea4a3|
-|arc.jsonl|f6c23ae672db9c5baeae516e4ea8c11ce485c908928f220649f58f0c97d09359|
+成员|SHA-256
+-|-
+material.packet|1c45d319ed9dd35dd2b999c14698557f0f06a096163a08a5ebd419b0fea3a667
+model.jsonl|31bbe4be9501e72e41df525b336b2cae6575f4d887de2f1173e5b0a39d83df51
+probes.json|46fa2018d3813d73172e379e19ddade796d99df9cf41f366b000e469cb66eb57
+inputs.json|75e335c29abe9b3bf0fc61effda254a55f2dc63a727d45b3b0671c68c40e572a
+points.jsonl|92fb47e11e453d617f03048665de3c212a2dfcee4ae2c6128aef852de3c420a0
+physical.packet|b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8
+waist-arc.json|d984cbcb973b02a0102c082aede6c586bf49bbc55fc533eef2fcbdbaaceea4a3
+arc.jsonl|f6c23ae672db9c5baeae516e4ea8c11ce485c908928f220649f58f0c97d09359
 
 八个bound任务已经真实建立；尚无全部闭合结果。这个身份正确的完整packet不替代它们的连续证明。
 

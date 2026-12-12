@@ -66,12 +66,12 @@ explicit-nine-control-height-path-nonzero112-recipe-v1
 
 原四输入的固定SHA仍是：
 
-| 输入 | SHA-256 |
-|---|---|
-| accepted | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| prepared | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| tail_anchor | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| tail_config | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+输入|SHA-256
+-|-
+accepted|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
+tail_anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
+tail_config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
 
 新增必填的 `height_continuation` 是原e830完整POLICY，不能只给几个省略字段或隐式默认：
 
@@ -101,10 +101,10 @@ explicit-nine-control-height-path-nonzero112-recipe-v1
 
 本路径直接复用原client `exact_20261114_true_tail_client.py`，SHA `1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`；原worker／core分别为：
 
-| 原组件 | SHA-256 |
-|---|---|
-| 78718-prefix-tail-tangent-fourier-worker.mjs | 36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a |
-| 78718-tail-tangent-core.mjs | ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3 |
+原组件|SHA-256
+-|-
+78718-prefix-tail-tangent-fourier-worker.mjs|36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a
+78718-tail-tangent-core.mjs|ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3
 
 必须恢复原78来源文件和113已实际使用的两个原历史ready环境槽 `VISIBLE_FLEX_FROZEN_LEDGER_READY`／`VISIBLE_FLEX_FROZEN_STORED_READY`；不能让原client在清理后的main路径取空文件，也不能换成失败checkpoint。已读真实历史来自 `8bd267107cc8710d371f3b62c02986655ac965b0`，对应ready SHA分别为 `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` 和 `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`。
 

@@ -36,11 +36,11 @@ The longitude reflections preserve the frame norm. On a local radial ellipse of 
 
 The exact time tables and modal coefficients are computed with 320-bit Arb and rounded for the three matrix contractions. The first-pass program tests coefficient conversion against $2^{-52}|c|+2^{-142}$, table conversion against $2^{-52}$, and the absolute row masses of the cardinal tables. The fourth radial coefficient mass is below .001 per time column. The dot-product bound of R2150, applied to at most 150 radial, 129 time and 72 angular terms, and the six exact endpoint corrections give $5\cdot10^{-12}$ per Cartesian component of $B_i$; R2150 gives $7\cdot10^{-12}$ for $A,A_0$. With $\|A\|_{\rm op}<3.084$, errors in $L_i$ and $L_i+Q_i$ are covered by $3\cdot10^{-10}$ in Frobenius norm including the short dot products. For $J$ use $4\cdot10^{-10}$ from R2150. The direct matrix test rounds these joint allowances up to $7.5\cdot10^{-10}\|S\|_{\rm op}^2$ before applying the continuous norming factors.
 
-| Physical time | Shoulder upper (ppm) | Disk upper (ppm) | Shoulder subcells tested directly |
-|---|---:|---:|---:|
-| $[0,1/4]$ | .867778 | .016873 | 37 |
-| $[1/4,3/4]$ | .864212 | .025108 | 60 |
-| $[3/4,1]$ | .868855 | .026323 | 44 |
+Physical time|Shoulder upper (ppm)|Disk upper (ppm)|Shoulder subcells tested directly
+-|-:|-:|-:
+$[0,1/4]$|.867778|.016873|37
+$[1/4,3/4]$|.864212|.025108|60
+$[3/4,1]$|.868855|.026323|44
 
 Each time slab covers 352 native shoulder cells and 244 disk subcells. The final twelve reports cover all 1,788 cell–slab pairs with zero failures. The published conservative uniform bound and the separate finite-grid refinement peak $1.681571\cdot10^{-9}$ answer different questions. The three-contact lower bound at $t=5/256$ applies to every convex motion above, so higher accuracy on the whole material sphere requires leaving this convex family. [Certified contact tests](R2179-three-certified-material-contacts-bound-every-convex-fourth-level-correction-from-below.md)
 

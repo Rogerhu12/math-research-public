@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/24d15ac84a05a31258cb1f80e5804d70ce1041b0/topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-domain-manifests-retention.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 13037 | 0a5e59de2656a33c21cc5de668f5cf88dde4e1e3 | 60ab0000161e36ebeb6ee1ead080f84e00ad038abe3bed752159b105445e88e1 |
+Original bytes|Git blob|SHA256
+-|-|-
+13037|0a5e59de2656a33c21cc5de668f5cf88dde4e1e3|60ab0000161e36ebeb6ee1ead080f84e00ad038abe3bed752159b105445e88e1
 
 To recover the complete original locally, use a separate output file.
 

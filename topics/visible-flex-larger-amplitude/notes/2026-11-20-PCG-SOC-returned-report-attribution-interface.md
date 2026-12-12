@@ -14,11 +14,11 @@
 
 设主 QP 返回原 augmented 步 $d$。原射线为 $x+\alpha T d$。SOC 如有可用修正，则另读 $x+T(d+e)$。
 
-| 对象 | 模型来源 | 实际读出来源 | 不可继承的量 |
-| --- | --- | --- | --- |
-| 原主 QP 点 $d$ | 原 QP 的 $A,v,C,b,\mu$ | `record.qp` | 不把这些 Pg、乘子、活动面或 status 搬到 $d+e$ |
-| 原射线 $\alpha d$ | SOC 已接受时用 `uncorrected_direction_model`；否则用 record 原字段 | `record.trials` | 不使用已被 SOC 替换的 slope、norm 或 prediction |
-| SOC 修正步 $d+e$ | `record.soc.trial` 中已实际重付的 $A(d+e)$、slope、energy、prediction | `record.soc.trial.statistics` 和完整 geometry/filter | 未执行 corrected QP，故 corrected Pg/status 明确为空 |
+对象|模型来源|实际读出来源|不可继承的量
+-|-|-|-
+原主 QP 点 $d$|原 QP 的 $A,v,C,b,\mu$|`record.qp`|不把这些 Pg、乘子、活动面或 status 搬到 $d+e$
+原射线 $\alpha d$|SOC 已接受时用 `uncorrected_direction_model`；否则用 record 原字段|`record.trials`|不使用已被 SOC 替换的 slope、norm 或 prediction
+SOC 修正步 $d+e$|`record.soc.trial` 中已实际重付的 $A(d+e)$、slope、energy、prediction|`record.soc.trial.statistics` 和完整 geometry/filter|未执行 corrected QP，故 corrected Pg/status 明确为空
 
 SOC 接受后的下一方向，父统计取自其真实 `soc.trial.statistics`。原射线接受才从对应 alpha 的原 trial 取统计。消费者只在内存里构造明确标注的“原射线分析视图”来调用冻结标量公式；不重写原报告，不伪造 saved ray 或新方向文件。
 

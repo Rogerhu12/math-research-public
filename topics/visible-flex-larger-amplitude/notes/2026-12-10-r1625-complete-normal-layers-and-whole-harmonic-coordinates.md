@@ -23,11 +23,11 @@ In particular matching the modulus alone leaves the full positive density to be 
 
 The [original Hodge producer](../scripts/r1625/marked-harmonic-torus-and-physical-shape.json) had the derivative and spatial axes interchanged in one tensor contraction. All three original executions in 48610179204 returned that error before fitting. [The exact layout restorer](../scripts/r1625/restore-harmonic-source.py) writes the corrected source package, Git object `f5b2c16f7f210d90ce57e02bf0a861411691f8cc`, to its sole output argument after checking the exact byte count and object identity. All three corrected original physical words in 48611081390 ran to completion. The training grids were $36\times40$ at six times, with the modulus and density calculated in the finite harmonic basis. The independent evaluations used $76\times80$ at thirteen times and a larger harmonic basis. Inversion at the sampled terminal states reached an absolute material-coordinate residual below $6\times10^{-13}$ on all three words.
 
-| Word | Terminal whitened Gram operator | Independent maximum over thirteen times | Terminal four-mark ratio | Terminal sampled curvature |
-| --- | ---: | ---: | ---: | ---: |
-| 0 | .933 | .933 | .14513 | 32.97 |
-| 1 | 3.469 | 4.145 | .17160 | 473.86 |
-| 2 | 26.363 | 29.291 | .16783 | 3706.95 |
+Word|Terminal whitened Gram operator|Independent maximum over thirteen times|Terminal four-mark ratio|Terminal sampled curvature
+-|-:|-:|-:|-:
+0|.933|.933|.14513|32.97
+1|3.469|4.145|.17160|473.86
+2|26.363|29.291|.16783|3706.95
 
 All three initial self-comparisons agree to $7\times10^{-14}$. An additional known nonlinear reparametrization of the actual initial metric has harmonic-coordinate discrepancies $.0000243,.001007,.001278$ in word order, with corresponding energy-matrix discrepancies $2.02\times10^{-7},3.73\times10^{-5},7.99\times10^{-4}$. The density objective falls substantially, but these finite shape changes fail the full material, tube and metric requirements.
 

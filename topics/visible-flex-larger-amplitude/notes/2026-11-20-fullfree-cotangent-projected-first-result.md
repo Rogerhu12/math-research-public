@@ -42,11 +42,11 @@ Only this update lies in the selected current geometric tangent slice. The origi
 
 The complete executed driver is `scripts/resume_20261120/fullclosed_integrated_h2_projected_lm.py`, SHA256 `2a3e29101ad0fbbb1c8be50895a7bf6f4bfa62d8dab532bb22a57e5489764cac`. One BLAS thread, max256 LSMR iterations, mu=.0025, atol=btol=1e-6; the original equal-stage Frobenius objective and exact weighted quarter orbits. The inner solve reaches stop7.
 
-| Trial alpha | Complete SSE | Max relative Gram | K point maximum | Necessary point product | Result |
-|---:|---:|---:|---:|---:|---|
-| 1 | 179.36742214919116 | .12323092459237595 | 8.637650983034316 | 1.0589709852801035 | rejected by geometry |
-| 1/2 | 241.1378176057063 | .15149588667312863 | 8.094320335213641 | .9918591469606762 | rejected by geometry |
-| 1/4 | 297.50544441172883 | .1657653454419341 | 7.980230345145044 | .9776324439475 | accepted on original grid |
+Trial alpha|Complete SSE|Max relative Gram|K point maximum|Necessary point product|Result
+-:|-:|-:|-:|-:|-
+1|179.36742214919116|.12323092459237595|8.637650983034316|1.0589709852801035|rejected by geometry
+1/2|241.1378176057063|.15149588667312863|8.094320335213641|.9918591469606762|rejected by geometry
+1/4|297.50544441172883|.1657653454419341|7.980230345145044|.9776324439475|accepted on original grid
 
 All three are actual nonlinear residual and full original point-geometry evaluations. The two rejected trials create new curvature maxima in the cap transition at stages1799 and1803, phi=pi/2, rather than the parent's principal active point. They are not accepted or silently discarded. The quarter-step maximum returns to stage1675, s=1.187503891218339, phi=.1349903093339364.
 

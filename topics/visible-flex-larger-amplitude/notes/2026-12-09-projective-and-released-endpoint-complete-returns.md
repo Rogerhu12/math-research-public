@@ -6,10 +6,10 @@ The48/72 actual endpoint/target-g release budgets both completed on native482765
 
 Native48280563734/job148221695971 naturally completed both new actual projective full-position originals and the separate SP104-direction original:
 
-| Actual input and complete budget | independent grid | full Gram maximum | sampled curvature | coordinate-origin diameter bound sample |
-|---|---|---:|---:|---:|
-|a_z=.025,72 XYZ variables,11 inner times,7 iterations|49x85x25|.019358966655132925|6.372918441028583|1.5347303857869128|
-|a_z=.045,120 XYZ variables,15 inner times,10 iterations|59x103x33|.01927383945900301|6.495328527061785|1.5492575327509772|
+Actual input and complete budget|independent grid|full Gram maximum|sampled curvature|coordinate-origin diameter bound sample
+-|-|-:|-:|-:
+a_z=.025,72 XYZ variables,11 inner times,7 iterations|49x85x25|.019358966655132925|6.372918441028583|1.5347303857869128
+a_z=.045,120 XYZ variables,15 inner times,10 iterations|59x103x33|.01927383945900301|6.495328527061785|1.5492575327509772
 
 All requested iterations completed,with38/77 accepted time-slice corrections. Polar Gram maxima8.885137857945393e-16/6.665772767608119e-16 do not control the full sphere. Largest area drift.016974142050458774/.010187475940139024;mean drift.010930681875313653/.004452449097094302. The diameter samples above use2max|X| about the coordinate origin;they do not contradict R1481's strict translated-center D0<1.529 for its different exact-root input.
 

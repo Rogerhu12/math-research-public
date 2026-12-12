@@ -10,14 +10,14 @@
 
 固定输入 SHA256：
 
-| 输入 | SHA256 |
-|---|---|
-| 原前缀 `parallel-continue0995-m112.json.gz` | `d6441e642b0bb0903915d42e0d4dd9fd564a2e0378e32070110fe6cc7922403f` |
-| 真界面 `parallel-negative-hold-type-interface.json.gz` | `a425e38ed4caeebf4d1f96629721c2ba1f54d72eef863ac278e7fb64f0327ba8` |
-| HoldProfile 源 | `ed6ea7d6590775767be9944d9aa305e93e8f054297648757b70e5aef962295a1` |
-| 原完整 prepare 源 | `fe6bbefb8cc0411ab6018376b6fde6c957acbe4f57bb24c4a10ce7acecdc9104` |
-| 新精确替换生成器 | `b796d6ce10f547eee361714dba4d210925e16bfff92c5e1b33bcec2320f117b5` |
-| 实际生成的 prepare 源 | `30a899fd199092197f5cd7dd7c2c1f0f09652e13e267016554a14907d6b55c92` |
+输入|SHA256
+-|-
+原前缀 `parallel-continue0995-m112.json.gz`|`d6441e642b0bb0903915d42e0d4dd9fd564a2e0378e32070110fe6cc7922403f`
+真界面 `parallel-negative-hold-type-interface.json.gz`|`a425e38ed4caeebf4d1f96629721c2ba1f54d72eef863ac278e7fb64f0327ba8`
+HoldProfile 源|`ed6ea7d6590775767be9944d9aa305e93e8f054297648757b70e5aef962295a1`
+原完整 prepare 源|`fe6bbefb8cc0411ab6018376b6fde6c957acbe4f57bb24c4a10ce7acecdc9104`
+新精确替换生成器|`b796d6ce10f547eee361714dba4d210925e16bfff92c5e1b33bcec2320f117b5`
+实际生成的 prepare 源|`30a899fd199092197f5cd7dd7c2c1f0f09652e13e267016554a14907d6b55c92`
 
 生成器逐字断言每处替换唯一；除新末端、超过末端的旧断点与原评价点覆盖外，保持冻结完整准备算法。
 

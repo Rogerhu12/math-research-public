@@ -4,10 +4,10 @@ The inner data are the 768-angle R2016 tensor and Euclidean frame on $x=27/16$ o
 
 [Run 48871142776](https://github.com/Rogerhu12/math-research-public/actions/runs/48871142776) fixed both angular and mixed rows at both latitudes. The radial component is the exact algebraic Gauss value of the other two rows for the prescribed $g$. Its midpoint conservative equations use both Codazzi residuals. The original 14 radial intervals × 96 angles and 24 × 192 grids took 12 and 16 nonlinear steps at each interior time. Four time sections cover 9 or 17 distinct cosine phases. The position and orthonormal frame are developed from the stored inner frame on an independent grid with twice the radial and angular resolution. That grid uses the original boundary data at its own material points.
 
-| Fitting grid | Half-time independent Codazzi maximum | Half-time outer Gram, Fourier | Half-time outer Gram, fourth-order | Largest sampled Fourier Gram across phases |
-|---|---:|---:|---:|---:|
-| 14 × 96 | 1.26063 | .402452 | .402584 | 9.17247 |
-| 24 × 192 | 1.27558 | .402171 | .402175 | 12.16973 |
+Fitting grid|Half-time independent Codazzi maximum|Half-time outer Gram, Fourier|Half-time outer Gram, fourth-order|Largest sampled Fourier Gram across phases
+-|-:|-:|-:|-:
+14 × 96|1.26063|.402452|.402584|9.17247
+24 × 192|1.27558|.402171|.402175|12.16973
 
 The larger peaks occur near $t=.96193977$. On the finer endpoint fits the independent Codazzi difference residuals are identically zero by the exact endpoint subtraction, and the physical Fourier Gram peaks are below $5.46\,10^{-9}$; the fourth-order peaks are below $6.33\,10^{-8}$. The same cap and inner row conditions are thus met in representation at both endpoints. In the interior, fitting the two fixed boundary traces and Gauss does not produce a sufficiently isometric development. The actual physical Gram is the decisive check. These two discretized attempts do not rule out another realization of the same boundary values, or a full motion with a different cap trace.
 

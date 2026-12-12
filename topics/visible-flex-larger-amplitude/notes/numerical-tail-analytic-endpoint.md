@@ -88,16 +88,16 @@ coefficient present. See
 `numerical-m2-smallcut30-q02-lambda05625-dn-jacobian.json` for complete
 matrices, physical vector, sources, and response hash.
 
-| Quantity | Value |
-|---|---:|
-| Actual shooting residual | \(2.906\times10^{-10}\) |
-| Algebraic first-slope identity error | \(8.47\times10^{-22}\) |
-| Mean-slope identity error | \(1.69\times10^{-21}\) |
-| Maximum source first-slope Jacobian entry | \(1003.06049\) |
-| Analytic minus source, source step \(10^{-4}\) | \(3.087\times10^{-6}\) |
-| Same difference relative to maximum Jacobian entry | \(3.08\times10^{-9}\) |
-| Analytic minus source, source step \(2\times10^{-5}\) | \(1.235\times10^{-7}\) |
-| Mean derivative difference at step \(10^{-4}\) | \(6.43\times10^{-12}\) |
+Quantity|Value
+-|-:
+Actual shooting residual|\(2.906\times10^{-10}\)
+Algebraic first-slope identity error|\(8.47\times10^{-22}\)
+Mean-slope identity error|\(1.69\times10^{-21}\)
+Maximum source first-slope Jacobian entry|\(1003.06049\)
+Analytic minus source, source step \(10^{-4}\)|\(3.087\times10^{-6}\)
+Same difference relative to maximum Jacobian entry|\(3.08\times10^{-9}\)
+Analytic minus source, source step \(2\times10^{-5}\)|\(1.235\times10^{-7}\)
+Mean derivative difference at step \(10^{-4}\)|\(6.43\times10^{-12}\)
 
 The first-slope discrepancy falls by approximately 25 when the symmetric
 difference step falls by five, as expected for its quadratic truncation

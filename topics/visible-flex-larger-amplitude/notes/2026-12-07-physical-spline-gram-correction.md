@@ -30,10 +30,10 @@ The step uses colored complex derivatives, an exchange of actual inequality rows
 
 The entire generator and both solves actually ran from the independent parameters. After the host reset, the complete cold run was repeated and reproduced the final displayed values.
 
-| Actual evaluated design | Material lower bound / centered diameter | Curvature product | Relative Gram |
-|---|---:|---:|---:|
-| Three modes, original radius held fixed | .20201436410784587 | 9.99842126390243 | .023340212787728465 |
-| Five modes, newly selected radius | .20305220127589427 | 9.952650732690792 | .010775625331749694 |
+Actual evaluated design|Material lower bound / centered diameter|Curvature product|Relative Gram
+-|-:|-:|-:
+Three modes, original radius held fixed|.20201436410784587|9.99842126390243|.023340212787728465
+Five modes, newly selected radius|.20305220127589427|9.952650732690792|.010775625331749694
 
 The second map has sampled centered diameter2.327750155453706, minimum normalized area .9950233936210205, and waist odd second-jet discrepancy about $2.27\,10^{-13}$. The material witness uses the original whole mirrored labels and all ambient orthogonal motions, including reflections. The geometric values remain sampled; the complete corrected body's nonlocal reach has not been proved. Pure material phase shift of this static image still has $\delta_E=0$.
 

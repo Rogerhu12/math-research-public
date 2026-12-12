@@ -3,11 +3,11 @@ The initial northern inputs are C=-0.66, maximum polar distance 2.36, and b(0)=0
  
 Place the following sources alongside the existing c3_reference_family, c3_transfer, c3_oblate_world, threefold_receiver_north, r389_receiver_core and c3_active_cold dependency tree. Run `node c3_real_pair_case.js 2` or `node c3_real_pair_case.js 3`. The starting word and all optimization parameters are in that driver. Stages 1/2/3 accepted 12/12/15 steps, respectively. The first optimizer uses Q32/R16/44 cap steps, the second Q64/R20/64, the third Q64/R26/70. Here R is the radial count for each half collar. The family constructs a numerical radial reference using its given N at each evaluation, so the resulting southern cut and scale can change slightly under changes of N. Specify N or freeze those reference constants to compare the same entire metric.
  
-| Frozen optimization controls and diagnostic grid | Arc-coordinate Gram defect | Actual max curvature | Sampled diameter | Product | Seven-mark lower bound divided by sampled diameter |
-|---|---:|---:|---:|---:|---:|
-| 11 controls, Q128/R65, 170 polar steps | .19708120 | 2.018673 | 4.939418 | 9.971068 | .202923 |
-| 31 controls, Q256/R113, 265 polar steps | .11192923 | 2.034912 | 4.882209 | 9.934866 | .203628 |
-| 59 controls, independent diagnostic | .11067494 | 2.031280 | 4.881148 | 9.914979 | .203520 |
+Frozen optimization controls and diagnostic grid|Arc-coordinate Gram defect|Actual max curvature|Sampled diameter|Product|Seven-mark lower bound divided by sampled diameter
+-|-:|-:|-:|-:|-:
+11 controls, Q128/R65, 170 polar steps|.19708120|2.018673|4.939418|9.971068|.202923
+31 controls, Q256/R113, 265 polar steps|.11192923|2.034912|4.882209|9.934866|.203628
+59 controls, independent diagnostic|.11067494|2.031280|4.881148|9.914979|.203520
  
 The independently rerun 31-control cold default Q128/R88/210 gave .11192910 and sampled D=4.88105925. In a separate 16-coefficient material latitude design, 31 controls gave .10717476, with global polynomial derivative lower bound .98162482. The 59 controls gave .10511392 and derivative lower bound .97243829. The latter bound establishes that the material change is globally invertible with the true end circles protected. It does not establish the requested small metric error. The recomputed same-latitude absolute seven-mark value for that last material map was .99370099. At 59 controls the measured difference of the actual Gaussian curvature and the fitted radial target reached 1.40190, with values -1.01760 and +.38430. The point-cloud support ranged above 1.02060 at the fitted axial center. A full closed-surface reach or a noncongruent image path has yet to be established for these controls.
  

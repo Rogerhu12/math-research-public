@@ -57,16 +57,16 @@ are certified positive definite by positive diagonal and determinant lower bound
 
 The corrected complete adaptive run starts from zero with angle256, radial8 on each of19 radial knot segments, fine integral table131072, and original maximum level8. It terminates naturally at level7 with no unresolved cells. No earlier result from an older trigonometric kernel is used.
 
-| Angle cells | Radial subdivisions per knot | Accepted cells at this level | Cells requiring refinement |
-|---:|---:|---:|---:|
-|256|8|32094|6818|
-|512|16|8898|18374|
-|1024|32|41746|31750|
-|2048|64|92263|34737|
-|4096|128|78422|60526|
-|8192|256|138974|103130|
-|16384|512|405952|6568|
-|32768|1024|26272|0|
+Angle cells|Radial subdivisions per knot|Accepted cells at this level|Cells requiring refinement
+-:|-:|-:|-:
+256|8|32094|6818
+512|16|8898|18374
+1024|32|41746|31750
+2048|64|92263|34737
+4096|128|78422|60526
+8192|256|138974|103130
+16384|512|405952|6568
+32768|1024|26272|0
 
 The final cover has824621 accepted leaves. The smallest downward bound among all accepted tests is greater than6.1349e−9>0. A negative lower endpoint at an earlier unresolved cell is only an interval overestimate and is never labelled an actual curvature violation. Each unresolved box is replaced by all four angular/radial children; already accepted boxes remain in the cover.
 

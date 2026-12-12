@@ -62,10 +62,10 @@ After root review, overlay the three complete corrected modules in3884a4bd96c10f
 
 The corrected native run48316496658, commit718803d982b4599d577c20b3c1aeddb37a0509e8, jobs148347202758 and148347203489, naturally completed. Complete original scalar returns and the strict refined-height reader are3c6188e117e4c3cae41b28fb558a71950fb936b3 (3983B). Both cover all337 cells. Their total remainder bounds are.00025334578181606803 (52/16) and.0000027988139288011385 (64/28). For the physical rows U(f+Ug), their determinant enclosures at H=3.70 and4.01 are respectively:
 
-| budget | H=3.70 | H=4.01 |
-| --- | --- | --- |
-|52/16|[-.0013169387181908808,-.0013061874204689354]|[.0012550791061383799,.0012628779534036108]|
-|64/28|[-.001314946354494961,-.0013081797418996917]|[.0012565160459977235,.0012614410440551943]|
+budget|H=3.70|H=4.01
+-|-|-
+52/16|[-.0013169387181908808,-.0013061874204689354]|[.0012550791061383799,.0012628779534036108]
+64/28|[-.001314946354494961,-.0013081797418996917]|[.0012565160459977235,.0012614410440551943]
 
 The tighter height bracket in the proof divides out the positive U^2 determinant factor. Root independently reran the strict height reader on the NEW full64/28 f,g intervals and reproduced every interval exactly; all outward-coarsened proof bounds remain valid. Root also checked the Newton-Cotes moments by exact integers: for d=0,...,7, (d+1) sum_j w_j j^d =17280*7^d. These science jobs download immutable sources and the original artifact; they perform no git checkout/pull, and no additional main pull is claimed for them.
 

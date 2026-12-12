@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/24d15ac84a05a31258cb1f80e5804d70ce1041b0/topics/visible-flex-larger-amplitude/notes/2026-11-28-legacy-generated-adapters-retention-65.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 14552 | 0605304652fd72de2e6501c3d43f94c8a1d2df8e | 37fcab379d27b9a2a9c9371bc601949f56703094a3ccd713fd6da4cbd25471eb |
+Original bytes|Git blob|SHA256
+-|-|-
+14552|0605304652fd72de2e6501c3d43f94c8a1d2df8e|37fcab379d27b9a2a9c9371bc601949f56703094a3ccd713fd6da4cbd25471eb
 
 To recover the complete original locally, use a separate output file.
 

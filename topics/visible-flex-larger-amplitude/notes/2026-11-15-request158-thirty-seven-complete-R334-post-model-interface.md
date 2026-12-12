@@ -8,13 +8,13 @@
 
 三个Python文件与request放在本课题computations，workflow在根.github/workflows，本接口在notes。三源都是独立新文件，新增全文即完整差异；原155运行源码保持原字节。
 
-| 文件 | UTF8字节 | SHA256 |
-|---|---:|---|
-| `geometry_20261115_R334_thirty_seven_return_capture.py` | 19914 | `01a2638409893b60711c3af0ab4d14c6f9bc4272058f2e7577dd41b2db33c59d` |
-| `exact_20261115_R334_thirty_seven_candidate_diagnostic.py` | 51043 | `3ed6fbc5bed4023197afd8441287fe6ae5655c769e3cb8f2b417fbf1a02d8047` |
-| `geometry_20261115_R334_thirty_seven_same_job.py` | 22608 | `92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392` |
-| `public-thirty-seven-R334-diagnostic-request.json` | 23824 | `2d678acda0e17dcd716c5d42574496e586046a7add0802729aaf95ed4d677428` |
-| `visible-larger-public-thirty-seven-R334-diagnostic.yml` | 9652 | `110ba1af40a834e1c0d6236ceeec3fb4df30edd41c199c996e28f18f92a13b4d` |
+文件|UTF8字节|SHA256
+-|-:|-
+`geometry_20261115_R334_thirty_seven_return_capture.py`|19914|`01a2638409893b60711c3af0ab4d14c6f9bc4272058f2e7577dd41b2db33c59d`
+`exact_20261115_R334_thirty_seven_candidate_diagnostic.py`|51043|`3ed6fbc5bed4023197afd8441287fe6ae5655c769e3cb8f2b417fbf1a02d8047`
+`geometry_20261115_R334_thirty_seven_same_job.py`|22608|`92d1adb0e5a43f132356d0dba2310545bd01cd85235011a759f01362c7edf392`
+`public-thirty-seven-R334-diagnostic-request.json`|23824|`2d678acda0e17dcd716c5d42574496e586046a7add0802729aaf95ed4d677428`
+`visible-larger-public-thirty-seven-R334-diagnostic.yml`|9652|`110ba1af40a834e1c0d6236ceeec3fb4df30edd41c199c996e28f18f92a13b4d`
 
 数学/编排基线为main提交 `0aa9dca2d8029721cd1e820948699206a7da4388`。原37 recipe全部90个source pins保留，加原batch worker一件、本次三源，合计94件。参数三件是原source-dependencies.json、原35 recipe、原37 recipe；旧35 recipe是来源，绝非当前warm。实际78脚本仍由冻结public_resume和原清单恢复。
 

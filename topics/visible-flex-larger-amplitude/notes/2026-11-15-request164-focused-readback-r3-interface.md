@@ -35,12 +35,12 @@ request engineering_revision改3，previous_actual_failure改真实r2 tuple及�
 
 路径除workflow外相对topics/visible-flex-larger-amplitude。
 
-| 文件 | 字节 | SHA256 | Git blob |
-|---|---:|---|---|
-| computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py | 30711 | 0fed29ad22913b7c0cf041de5023d9191bcfc46c3674cafb09e77ed37143c47c | 5614f203c2babd4e20ae976de3acf35c38386fd9 |
-| computations/geometry_20261115_adjoint_selected_ten_control_temporary.py | 19031 | 263aaa24b3cf78d194058490a0547ffd66471de09f52a540ac6137c17d6c1df8 | 3f90953a7c6c645319346d395d1323c197d61e02 |
-| computations/public-adjoint-selected-ten-control-request.json | 43058 | e14936fe4838edce66175e060be6bd804ca6ddb10c66489a0cd44419e3fa7cba | ecc211c46799b98326ea02fb1f98688f336a8642 |
-| .github/workflows/visible-larger-public-adjoint-selected-ten-control.yml | 20767 | 7ea5a78dfa1e670cea3b5e4f84a7dd46e880ea451ee61e6282c86fb27447de64 | 31b16c80e9f99a34b7e2084628fef4e6d6b038b1 |
+文件|字节|SHA256|Git blob
+-|-:|-|-
+computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py|30711|0fed29ad22913b7c0cf041de5023d9191bcfc46c3674cafb09e77ed37143c47c|5614f203c2babd4e20ae976de3acf35c38386fd9
+computations/geometry_20261115_adjoint_selected_ten_control_temporary.py|19031|263aaa24b3cf78d194058490a0547ffd66471de09f52a540ac6137c17d6c1df8|3f90953a7c6c645319346d395d1323c197d61e02
+computations/public-adjoint-selected-ten-control-request.json|43058|e14936fe4838edce66175e060be6bd804ca6ddb10c66489a0cd44419e3fa7cba|ecc211c46799b98326ea02fb1f98688f336a8642
+.github/workflows/visible-larger-public-adjoint-selected-ten-control.yml|20767|7ea5a78dfa1e670cea3b5e4f84a7dd46e880ea451ee61e6282c86fb27447de64|31b16c80e9f99a34b7e2084628fef4e6d6b038b1
 
 相对已发表r2的完整四件diff：23191B / ae57af644e1b731281163a4eaf768b7ecf408cd5a1ddbb02449b25648b769c3a，blob c1a4faf945063dd56e7e4538229d240fa1b0fb6e。
 

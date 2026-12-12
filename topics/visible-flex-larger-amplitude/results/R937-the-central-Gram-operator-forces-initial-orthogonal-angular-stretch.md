@@ -40,12 +40,12 @@ At a perturbed radial ratio, replace \(\lambda\) in the last square-root lower b
 
 The public 09:23:03 UTC receipt for 2026-11-29 describes attempt 1 of Actions run 46245274968, job 141290903397, child PID 2755, source commit \(\texttt{264769deeb537a5c2f77418d6025caf72567c2d7}\). Its subsection \(\texttt{current_five_sections_cauchy_development_and_positive_packet}\) has columns \(\texttt{five_section_actual_Gram_by_lip}[0,2]\) and \([1,2]\) for the outer and inner open physical central connectors. The source mask places these points strictly between the two matching shoulders with its \(10^{-12}\) endpoint tolerance. The following values are the necessary representative observations. The final column is the independently published whole-field peak phase, not a reconstructed material address.
 
-|Stage and family|Outer central operator|Inner central operator|Phase of whole-field maximum|
-|---|---:|---:|---:|
-|00 short-gc|3.052976796522294|5.346768089935411|0.875|
-|08 long-gc|3.1525203399103643|5.85562368240436|0.875|
-|09 short-gc|2.952876041414494|4.798467252250206|0.9375|
-|10 middle-gc|3.0371640410958407|5.208113471712414|0.875|
+Stage and family|Outer central operator|Inner central operator|Phase of whole-field maximum
+-|-:|-:|-:
+00 short-gc|3.052976796522294|5.346768089935411|0.875
+08 long-gc|3.1525203399103643|5.85562368240436|0.875
+09 short-gc|2.952876041414494|4.798467252250206|0.9375
+10 middle-gc|3.0371640410958407|5.208113471712414|0.875
 
 Across all eleven published stages the inner central maximum exceeds the outer one. At stage 08 the whole-field finite maximum is \(5.855623682404358\) at phase \(0.875\), within rounding distance of the reported inner central value. The reported minimum relative area across its sampled field is \(0.7336423607114252\). The receipt does not preserve \(x,q,f/w\), the sign of \(m\), or a validated numerical error enclosure at the maximizing address.
 

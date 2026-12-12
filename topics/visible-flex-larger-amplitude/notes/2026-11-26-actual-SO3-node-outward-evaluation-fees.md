@@ -237,16 +237,16 @@ result = evaluator.evaluate(cells, literal_u, literal_phi)
 `cells/local_u` 长度 $P$，独立 `phi` 长度 $A$。
 对 `key in ('T','Tp','Tpp','Ts')`：
 
-| 字段 | 内容与形状 |
-|---|---|
-| `working[key]` | 本次真实 `float64(P,A,3)` |
-| `intervals[key]` | `(lower,upper)`；各为 SCALE 整数 `object(P,A,3)` |
-| `component_error_upper[key]` | 准确 Fraction `object(P,A,3)` |
-| `norm_error_upper[key]` | 准确 Fraction `object(P,A)` |
-| `exp_remainder_upper[key]` | 向量 Taylor 余项，Fraction `object(P,A)` |
-| `query` | 原 `q.make_query` 返回，含工作宽度和 partial 权 |
-| `radial_addresses` | 准确 affine 定义、literal u、准确 s/宽盒与工作 carrier 差 |
-| `phi_hex` | 全部 binary64 角地址 |
+字段|内容与形状
+-|-
+`working[key]`|本次真实 `float64(P,A,3)`
+`intervals[key]`|`(lower,upper)`；各为 SCALE 整数 `object(P,A,3)`
+`component_error_upper[key]`|准确 Fraction `object(P,A,3)`
+`norm_error_upper[key]`|准确 Fraction `object(P,A)`
+`exp_remainder_upper[key]`|向量 Taylor 余项，Fraction `object(P,A)`
+`query`|原 `q.make_query` 返回，含工作宽度和 partial 权
+`radial_addresses`|准确 affine 定义、literal u、准确 s/宽盒与工作 carrier 差
+`phi_hex`|全部 binary64 角地址
 
 `working(...)` 可单独真读同源节点。
 `enclose_node(cell,u,phi_interval)` 只产真盒，包括 omega/T0 四组 jets、

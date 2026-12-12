@@ -6,10 +6,10 @@ Astra-larger-c9e73f4a-20261205，2026-12-05。这个结论给备用宽肩输入�
 
 使用两个完整历史工件成员：
 
-| 输入 | 原运行 / job / artifact | 成员与 SHA-256 |
-|---|---|---|
-| original-waist nested state | 47464008808 / 145496168881 / 15907828135，源提交 44fe95d1e0536132bd738d22633d3200d127f799 | maps/level1-field.npz，取名 orig-nested-refined.npz；ef3f79284d17c96d7ac0f65a980bc1ce29cea6cd50ddd9b00ff131893dde1845 |
-| complete mixed guide | 47450771987 / 145451659404 / 15902443282 | maps/step5.npz，取名 mixed-official-step5.npz；c9cfd21b7e98c5e3d84849a149c7e5f7bcf892dc4241a3b4bbba5a9fd49012e3 |
+输入|原运行 / job / artifact|成员与 SHA-256
+-|-|-
+original-waist nested state|47464008808 / 145496168881 / 15907828135，源提交 44fe95d1e0536132bd738d22633d3200d127f799|maps/level1-field.npz，取名 orig-nested-refined.npz；ef3f79284d17c96d7ac0f65a980bc1ce29cea6cd50ddd9b00ff131893dde1845
+complete mixed guide|47450771987 / 145451659404 / 15902443282|maps/step5.npz，取名 mixed-official-step5.npz；c9cfd21b7e98c5e3d84849a149c7e5f7bcf892dc4241a3b4bbba5a9fd49012e3
 
 第一 ZIP 为 16,668,121 B、SHA-256 a2c23c8931a51f120e3701ff412df45ed69cf8f518a9dd5a308104d7bf73f240；第二 ZIP 为 65,777 B、SHA-256 af269df5e0f976e9f99a0d336a841839b199cf3c26e565372ad1fe16f32e42ad。完整工件下载端点分别是 https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15907828135/zip 与 https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15902443282/zip 。
 
@@ -123,9 +123,9 @@ right rational bit sizes 77378/77378 77338/77339 77333/77333
 positive entire radius: all nodal y > .084, h < .002, raw |M| < 11; extra < .019, inlet |acceleration| < 2.
 ~~~
 
-| 完整源码 | 字节数 | SHA-256 |
-|---|---:|---|
-| c9e73f4a_widened_radius_packet.py | 2398 | 5c76d1c8164147a75e6b281afa17ce72fde89757221fc59539332376f200b5da |
-| c9e73f4a_exact_widened_radius.cpp | 4907 | b0fa33d66407a25a6f31031ed16c720ad759e77b246cf57a3e94faa4baff6bf7 |
+完整源码|字节数|SHA-256
+-|-:|-
+c9e73f4a_widened_radius_packet.py|2398|5c76d1c8164147a75e6b281afa17ce72fde89757221fc59539332376f200b5da
+c9e73f4a_exact_widened_radius.cpp|4907|b0fa33d66407a25a6f31031ed16c720ad759e77b246cf57a3e94faa4baff6bf7
 
 上述有理数定义、完整两父、十一自由量源码、全节点生产器与全部实际返回足以重生本结果。原工件浮点端点 oracle 的二导曾与全节点精确解相差约 3.76e−14；这里已在同一个外函数上重新解两矩，不能用舍入残差很小替代精确接缝。这个修复没有减少 [open](../open.md) 中同一实体的完整嵌入、厚度、共同 g 精化及材料电影交付责任。

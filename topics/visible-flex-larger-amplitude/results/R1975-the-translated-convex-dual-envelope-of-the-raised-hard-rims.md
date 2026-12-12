@@ -44,10 +44,10 @@ For a translated origin, positive support relative to the original common origin
 
 Both numerical words use the same $4.30$-high folded-disk input, $\tau=.986$, the true narrow turn transitions and the signed belt widths through $1.043$. For each tested origin the denominator on the right of (1) is computed from the actual source normal and the two world positions. Only the two cross-piece orders need to be enumerated. The support test remained stricter than needed at the five tested origin heights, including an independently optimized vertical translation chosen using a coarser point set in each word.
 
-| Word | Actual belt centers | Disk centers | Required $\beta$ at $O=0$ | Best tested height of $O$ | Required $\beta$ there |
-|---|---:|---:|---:|---:|---:|
-| wide | 1188 | 869 | .97954434 | $-1.0494061$ | .64871156 |
-| refined | 3451 | 2295 | .97954434 | $-1.0368279$ | .64858698 |
+Word|Actual belt centers|Disk centers|Required $\beta$ at $O=0$|Best tested height of $O$|Required $\beta$ there
+-|-:|-:|-:|-:|-:
+wide|1188|869|.97954434|$-1.0494061$|.64871156
+refined|3451|2295|.97954434|$-1.0368279$|.64858698
 
 At the favored refined translation the limiting displayed order goes from the upper high panel at belt width $1.043$, material angle $0$, to the disk point $(x,v)=(0,-2)$. Its numerator is $1.69079651$, its denominator $2.60689245$. The reverse-order maximum on that same sample is $.12766062$. Thus (1) fails at the sampled points for the desired $\beta<1/1.971$ even though the real underlying unshifted hard unit balls were compatible. These floating-point witnesses cover the stated sample and origins; they give no assertion for all choices of origin or all admissible one-sided-curvature centers.
 

@@ -22,12 +22,12 @@ For endpoint tensors labelled $0,1$, put $f_i=-m_i/n_i$ and take
 $$f=(1-\lambda)f_0+\lambda f_1,\qquad \lambda={t(n_1/n_0)^\rho\over 1-t+t(n_1/n_0)^\rho}.$$
 Both tensor coefficients are strictly negative by R1972. At $\rho=1$ this is exactly the direction of the affine interpolation of the two angular rows, evaluated at the current material position. The imposed waist heading speed is the affine endpoint value at every phase. The run used $c=3.014$, integrated both complete radial endpoint shoulders via their central symmetry, and screened the pulled-back interval at 120/240 radial steps, 256/512 material angles and 25/49 cosine phases. The following fine-grid minima are in units of waist heading speed after the half-turn intersection and waist cut.
 
-| $\rho$ | Upper minus lower | Prescribed minus lower | Upper minus prescribed |
-|---:|---:|---:|---:|
-| 0 | .00693094 | −.29449109 | −.75032689 |
-| .5 | .00693094 | −.04664195 | −.07801305 |
-| 1 | .00693094 | .00018145 | .00674949 |
-| 2 | .00693094 | −.32216553 | .00674949 |
+$\rho$|Upper minus lower|Prescribed minus lower|Upper minus prescribed
+-:|-:|-:|-:
+0|.00693094|−.29449109|−.75032689
+.5|.00693094|−.04664195|−.07801305
+1|.00693094|.00018145|.00674949
+2|.00693094|−.32216553|.00674949
 
 The $\rho=1$ direction preserves the sampled curvature interval **with the actual waist** on both grids. Its coarse lower and upper margins were .00018144 and .00674949. The minimum discriminant was .03742918, and the least sampled angular flow derivative was .00286630. The endpoint squared-curvature transport discrepancies, scaled by $10^{-5}+n_i^2$, were at most $2.90\,10^{-7}$ and $8.60\,10^{-7}$ on the fine grid. The run did not enclose the continuous extrema or separately certify $|K|\le c^2$ throughout; the table concerns its measured interval tests. Positive width alone says nothing about the prescribed waist. No tube bound for a developed physical intermediate surface follows from these tests.
 

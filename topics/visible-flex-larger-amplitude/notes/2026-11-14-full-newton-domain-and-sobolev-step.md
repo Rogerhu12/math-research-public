@@ -14,14 +14,14 @@
 
 本次通过 GitHub 小文本接口只读了以下具体实现；列出的是 Git blob 身份：
 
-| 源 | Git blob SHA | 本文使用的事实 |
-|---|---|---|
-| geometry_20261114_full_dn_augmented.py | 05608a21d822a3150d0ac4fba656909f85c33b6d | scalar_jets 对每个节点的全部 controls 仿射；物理 RHS 不显含附加 core；c、p 行导数为零 |
-| geometry_20261114_r225_free_core_bvp.py | 64ad4f0b9ca6b1edb4a46d27ff5f6b87154e3a95 | BatchedFFTFlow 的完整角一、二导、Frenet frame 和原投影 |
-| geometry_20261114_projected_core_bvp.py | 2d3e7a072a94855cb92ba458b4d9e779a5fe1946 | released_newton 的 17 次试探、原 factor merit 和最终检查 |
-| geometry_20261114_lifted_modes_prepare.py | a587f1f2d6578a676ee96360e06a0e99fef97e90 | domain_minimum、真实 cubic-Hermite RMS/Lobatto 检查 |
-| geometry_20261114_actual_direction_probe.py | 5d09c812bdf2d535e05879809756328138220244 | 原完整 collocation_fun 合成、实际方向的独立 Jd 检查、真实试探 midpoint |
-| geometry_20261114_full_dn_solve.py | 2a988fa4767c63dea0caca5ab3032e10d64d4388 | endpoint rho guard、原 complete solve 与 RMS/BC 门 |
+源|Git blob SHA|本文使用的事实
+-|-|-
+geometry_20261114_full_dn_augmented.py|05608a21d822a3150d0ac4fba656909f85c33b6d|scalar_jets 对每个节点的全部 controls 仿射；物理 RHS 不显含附加 core；c、p 行导数为零
+geometry_20261114_r225_free_core_bvp.py|64ad4f0b9ca6b1edb4a46d27ff5f6b87154e3a95|BatchedFFTFlow 的完整角一、二导、Frenet frame 和原投影
+geometry_20261114_projected_core_bvp.py|2d3e7a072a94855cb92ba458b4d9e779a5fe1946|released_newton 的 17 次试探、原 factor merit 和最终检查
+geometry_20261114_lifted_modes_prepare.py|a587f1f2d6578a676ee96360e06a0e99fef97e90|domain_minimum、真实 cubic-Hermite RMS/Lobatto 检查
+geometry_20261114_actual_direction_probe.py|5d09c812bdf2d535e05879809756328138220244|原完整 collocation_fun 合成、实际方向的独立 Jd 检查、真实试探 midpoint
+geometry_20261114_full_dn_solve.py|2a988fa4767c63dea0caca5ab3032e10d64d4388|endpoint rho guard、原 complete solve 与 RMS/BC 门
 
 本文的链接对象是 computations 中这些原源。终端 Rphi 修补改变的边界行应使用其本身的当前实现；本文不把上表旧材料测试入口冒充已修补的实际边界。下列物理域和中点推导只依赖仍在使用的 AugmentedFlow 与原 collocation 定义。
 

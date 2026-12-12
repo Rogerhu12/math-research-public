@@ -12,17 +12,17 @@
 
 新workflow为 `.github/workflows/visible-larger-public-complete576-parallel-cellflow-full112.yml`，官方workflow id **420058779**。行政job等待main真实注册后，使用API version2026-03-10，向main只做一次POST；11:42:45 UTC返回HTTP200及明确run id **43860144962**，没有自动重试。
 
-| 官方字段 | 实际值 |
-|---|---|
-| repository | Rogerhu12/math-research-public |
-| request / actual result | 227 / R539 |
-| run / attempt | 43860144962 / 1 |
-| actual head_sha | 5b5dd03b0d69c8a059282b963b7192679fd43f67 |
-| compute job | 133274517805 |
-| created_at | 2026-11-16T11:42:44Z |
-| 11:43:09 UTC运行状态 | in_progress；conclusion=null |
-| 当时步骤 | 1–3成功；4 setup-python进行中；科学步骤12尚未开始 |
-| 唯一科学终态日志读者 | amplitude |
+官方字段|实际值
+-|-
+repository|Rogerhu12/math-research-public
+request / actual result|227 / R539
+run / attempt|43860144962 / 1
+actual head_sha|5b5dd03b0d69c8a059282b963b7192679fd43f67
+compute job|133274517805
+created_at|2026-11-16T11:42:44Z
+11:43:09 UTC运行状态|in_progress；conclusion=null
+当时步骤|1–3成功；4 setup-python进行中；科学步骤12尚未开始
+唯一科学终态日志读者|amplitude
 
 官方 [run](https://github.com/Rogerhu12/math-research-public/actions/runs/43860144962) 的actual head与发布head**完全相同**，所以本次不需要用相近时刻或目录近似推断来源。新request为19994B/56c985a5513e9c403fb9a31f03e1a5982267684293e4b925c181d1f8d5246504，workflow53746B/3305b7ec7fb77437e16d9bfb5d5993afaaa7eb6ad32370bb372fbeb6df822609，R538完整证明接口20363B/46ae48a08a4dd6226746ae661b839d9ef11a5618ee6882c3cb4ec1446fa5f6a7。
 

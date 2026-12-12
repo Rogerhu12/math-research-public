@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/fb48d23911d99bb2d19f20aeacf564b52cb9cad2/topics/visible-flex-larger-amplitude/notes/2026-11-17-parallel-duplicate-plan-retention.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 32502 | aa1ace6ec06dfb2daea11d59e6b65a91675f1670 | 9ea965da38327ec1086fde085e9f07b121650bc0ae7b3b67697d19abaf0573f9 |
+Original bytes|Git blob|SHA256
+-|-|-
+32502|aa1ace6ec06dfb2daea11d59e6b65a91675f1670|9ea965da38327ec1086fde085e9f07b121650bc0ae7b3b67697d19abaf0573f9
 
 To recover the complete original locally, use a separate output file.
 

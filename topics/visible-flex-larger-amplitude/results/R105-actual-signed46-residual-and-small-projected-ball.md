@@ -185,11 +185,11 @@ C_\beta=H_*B_*=3.680014922430503\ldots\times10^{-17}.
 
 三个完整阶段均有实际退出记录：
 
-| 阶段 | formal exit | wall秒 | 峰值KiB |
-|---|---:|---:|---:|
-| signed geometry v3 | 0 | 1047.293958 | 35416 |
-| complete signed source v3 | 0 | 243.394014 | 38704 |
-| ordered signed46 v2 | 0 | 2598.482297 | 34672 |
+阶段|formal exit|wall秒|峰值KiB
+-|-:|-:|-:
+signed geometry v3|0|1047.293958|35416
+complete signed source v3|0|243.394014|38704
+ordered signed46 v2|0|2598.482297|34672
 
 几何和源的原主包/资源及554个生成件hash已在`2026-11-13-root-signed46-producers-manifest.json`。本次有序主包为`notes/2026-11-13-root-signed46-ordered-v2-summary.json`，250557B，SHA256 `e30a95b57dc4ba7b64af5f6e95ea30b233611c3703b5f5111793482b368a8ca3`。同前缀resource保全argv、正式退出和wait4数据；manifest保存350个完整响应工作块的字节数及SHA。183744978B可再生块保留原源、参数、输入与hash，不再增加仓库大数据副本。
 

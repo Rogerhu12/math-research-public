@@ -12,12 +12,12 @@
 
 ## 2. 冻结文件与原依赖
 
-|新文件（均在 `computations/`）|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_sixteen_query_domain_operator.py`|28955|`a92efa1735832d144cb65d617beb2d9018d7822f5cc7d3846d00757abfb2db2a`|
-|`geometry_20261114_sixteen_query_condensed_warm.py`|39265|`b5bfc20259b2d182ac881cf9dab7062912578fb489ef17940c259082bf184815`|
-|`geometry_20261114_sixteen_query_condensed_response.py`|2610|`9f0717bde76c7c29d86f05d3d9710bf7f1668e538ee32f99bc4167e5b731c025`|
-|`geometry_20261114_sixteen_query_collocation_observer_warm.py`|16716|`3f9df52b6d7dc2b721c91f7c97e28421283043b35f833d1151ef408e2ce9d05e`|
+新文件（均在 `computations/`）|字节数|SHA256
+-|-:|-
+`geometry_20261114_sixteen_query_domain_operator.py`|28955|`a92efa1735832d144cb65d617beb2d9018d7822f5cc7d3846d00757abfb2db2a`
+`geometry_20261114_sixteen_query_condensed_warm.py`|39265|`b5bfc20259b2d182ac881cf9dab7062912578fb489ef17940c259082bf184815`
+`geometry_20261114_sixteen_query_condensed_response.py`|2610|`9f0717bde76c7c29d86f05d3d9710bf7f1668e538ee32f99bc4167e5b731c025`
+`geometry_20261114_sixteen_query_collocation_observer_warm.py`|16716|`3f9df52b6d7dc2b721c91f7c97e28421283043b35f833d1151ef408e2ce9d05e`
 
 实际 warm CLI 使用最后的 observer 包装；它只读包住第二项的原调用，完整数值 producer 仍由第二项给出。schema 为：
 
@@ -33,13 +33,13 @@
 
 同样保留原 full-angle B、fixed-support C、完整QR、R270库和局部QP：
 
-|原组件|SHA256|
-|---|---|
-|原 full-angle B|`af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7`|
-|原 fixed-support C|`0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68`|
-|原 complete regularized QR|`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`|
-|原 R270 condensation|`84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`|
-|原 local inequality QP|`ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`|
+原组件|SHA256
+-|-
+原 full-angle B|`af7966fa1417d9cae3481238397314037c656492ff8005cfc6ba2b4cdb3082f7`
+原 fixed-support C|`0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68`
+原 complete regularized QR|`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`
+原 R270 condensation|`84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b`
+原 local inequality QP|`ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173`
 
 新入口的 `evidence`、`compact_metadata`、`project`、`choose` 函数AST与原十五入口一致。差异在新 schema/来源/父pair/typed-query 接线，不是另换优化方程。
 
@@ -107,12 +107,12 @@ $$
 
 原科学输入继续：
 
-|输入|SHA256|
-|---|---|
-|accepted96|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|prepared699|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|完成的真zero112 anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|原tail config112|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+输入|SHA256
+-|-
+accepted96|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+prepared699|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+完成的真zero112 anchor|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+原tail config112|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 当前native $H$ 与zero锚可不同；这里仍是明示affine的warm与FD，不声称求过新非零native尾。
 

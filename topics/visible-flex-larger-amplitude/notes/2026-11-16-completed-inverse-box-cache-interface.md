@@ -6,12 +6,12 @@
 
 下列均是源或纸证，不是Actions生成payload、数值证书或保存的raw。独立main完整视图只在Actions由计划生成，不重复刊入Git。
 
-|课题相对路径|字节|SHA256|
-|---|---:|---|
-|computations/geometry_20261116_completed_inverse_box_cache.py|10239|cf517af64d024de25f3f4083d77847dddc792ce569a369d323dc31b347a96edd|
-|computations/root_20261116_completed_inverse_box_cache_source_views.py|6299|0d7853eaec96518f56329f0f97836ba58be9ff3764287e03d0440746134b1e55|
-|computations/r497-completed-inverse-box-cache-source-plan.json|3050|ddefa7df8cc49678ae8d0c44ab91d1196634895e073758b0d17745636304c545|
-|results/R497-completed-inverse-box-cache-and-preserved-original-work.md|12955|f1017fce688e37398b8e8be7016fb70d54fd8544feb674605a3ad5ad148ec972|
+课题相对路径|字节|SHA256
+-|-:|-
+computations/geometry_20261116_completed_inverse_box_cache.py|10239|cf517af64d024de25f3f4083d77847dddc792ce569a369d323dc31b347a96edd
+computations/root_20261116_completed_inverse_box_cache_source_views.py|6299|0d7853eaec96518f56329f0f97836ba58be9ff3764287e03d0440746134b1e55
+computations/r497-completed-inverse-box-cache-source-plan.json|3050|ddefa7df8cc49678ae8d0c44ab91d1196634895e073758b0d17745636304c545
+results/R497-completed-inverse-box-cache-and-preserved-original-work.md|12955|f1017fce688e37398b8e8be7016fb70d54fd8544feb674605a3ad5ad148ec972
 
 完整原源为computations/geometry_20261115_current_C_pruefer_joint_radial_sampling.py，69702 B，SHA256 32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4，Git blob decad25aac951886e0544e35de66f42f0e49ffa9。生成源为geometry_20261116_current_C_cached_inverse_joint_radial_sampling.py，70299 B，SHA256 ae9dde7a93cd0477d7d8669593459bedf75fdc58083625beee40dd047eab5594，Git blob 814b2c6578a05f0b774198ec08d8cb7555e8c7ba（仅完整文字/字节计算，非实际执行receipt）。
 
@@ -58,17 +58,17 @@ helper仅在单sampler的固定head/panel/geometry、F/B、精度/线程和base_
 
 新main最终result中completed_inverse_box_cache为未构造sampler时的null，否则是实际readback。新必要reader须真正选择此字段并保下列完整语义；只写helper源或source graph而不接reader，不能声称缓存统计已读回。
 
-|字段组|保留意义|
-|---|---|
-|source_binding|实际helper/class owner、原32b0祖先、原F/B完整来源、repository/run/source、新旧schema分列|
-|capacity_records/current_records|实际容量和当前缓存条目数，无cached balls|
-|calls_started/calls_completed|全部complete_box调用进入数与正常返回数，不把异常算完成|
-|cache_lookup_hits/cache_hits_returned|查到完整旧记录与新调用真正返回的不同计数|
-|original_evaluations_started/completed|miss进入原运算与其真正返回的不同计数|
-|completed_entries_inserted/evictions|完整条目插入与LRU淘汰；不是采样叶完成数|
-|disabled_calls/context_change_bypasses|容量0走原方法或计算中上下文变更未保存|
-|last_operation|真实panel行/piece、准确闭区间、实际精度、分支、complete_return和已观察收费状态|
-|actual_original_point_count/range_count/budget_attempts|原sampler/budget真实计数，保持原含义|
+字段组|保留意义
+-|-
+source_binding|实际helper/class owner、原32b0祖先、原F/B完整来源、repository/run/source、新旧schema分列
+capacity_records/current_records|实际容量和当前缓存条目数，无cached balls
+calls_started/calls_completed|全部complete_box调用进入数与正常返回数，不把异常算完成
+cache_lookup_hits/cache_hits_returned|查到完整旧记录与新调用真正返回的不同计数
+original_evaluations_started/completed|miss进入原运算与其真正返回的不同计数
+completed_entries_inserted/evictions|完整条目插入与LRU淘汰；不是采样叶完成数
+disabled_calls/context_change_bypasses|容量0走原方法或计算中上下文变更未保存
+last_operation|真实panel行/piece、准确闭区间、实际精度、分支、complete_return和已观察收费状态
+actual_original_point_count/range_count/budget_attempts|原sampler/budget真实计数，保持原含义
 
 若原球已返回而后续cache分配失败，原计算完成与新调用完成必须分列；原pending恢复仍有效。若attempt先停止，lookup已命中不等于原工作已成功收费或响应已返回。last_operation的收费说明只记录实际可观察的分支，不推断原函数内部未观察位置。
 

@@ -41,17 +41,17 @@ The published
 [complete readback receipt](public-actions-43647823666-1-receipts/request63-readback/completed-prefix-readback.json)
 contains the following actual completed counts:
 
-| Original exported material | Completed byte-audit scope |
-|---|---:|
-| Domain NPZ files | 163 |
-| Domain NPY arrays | 1052 |
-| Condensed NPZ files | 93 |
-| Reassembled complete condensed arrays | 38 |
-| Condensed array references | 42 |
-| Stored local-root and associated raw files | 14 |
-| Stored raw bytes | 276059680 |
-| Source-file SHA values verified | 53 |
-| Claimed source files absent from the receipt checkout | 0 |
+Original exported material|Completed byte-audit scope
+-|-:
+Domain NPZ files|163
+Domain NPY arrays|1052
+Condensed NPZ files|93
+Reassembled complete condensed arrays|38
+Condensed array references|42
+Stored local-root and associated raw files|14
+Stored raw bytes|276059680
+Source-file SHA values verified|53
+Claimed source files absent from the receipt checkout|0
 
 The byte reader checked the original file and array descriptors,
 complete B/Gamma/Pi block identities and concatenation order, original

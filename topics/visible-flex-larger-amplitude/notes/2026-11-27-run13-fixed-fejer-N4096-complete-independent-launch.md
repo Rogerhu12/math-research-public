@@ -37,12 +37,12 @@ N4096 完整来源与全部参数已刊在 `192027c4499a8ab28f1d646c75870d070161
 
 ## 5. 完整执行文件身份
 
-| 文件 | 字节 | SHA256 | Git blob |
-|---|---:|---|---|
-| `topics/visible-flex-larger-amplitude/scripts/resume_20261126/public_actions_controller_parallel13_compact_metadata.py` | 19984 | `ea299c7f2dec030e48b2a60b61d2851ccd75cbdd123520df92a216b5d269a7f0` | `925bfb4d9dc57dcd8c22464d84b2d169aa0fb3a1` |
-| `.github/workflows/visible-larger-20261127-parallel13.yml` | 2213 | `d6e335f4a98938fcc793318b29dee1a1090fe609f49d7f7f9a3a0d621522e79e` | `279a2395c8e9cff273b12029745ba5cf2eabf496` |
-| `topics/visible-flex-larger-amplitude/computations/resume-20261127-actions-request-13.json` | 6788 | `f84feccccc2133790262056a5d59c231c5a745e8b47ea7df3ab8fcb57d06ad43` | `b0413a6b1190f96fff2d25ab15fd1b27dc8f739d` |
-| `topics/visible-flex-larger-amplitude/computations/resume-20261127-followups-13.json` | 6692 | `1a01aac2aa4560d830211dcc620914e2e3a0c69c714737c07611bad63333b0d8` | `fe8b2fc3226ee761e9035f7661181e31b58d719e` |
+文件|字节|SHA256|Git blob
+-|-:|-|-
+`topics/visible-flex-larger-amplitude/scripts/resume_20261126/public_actions_controller_parallel13_compact_metadata.py`|19984|`ea299c7f2dec030e48b2a60b61d2851ccd75cbdd123520df92a216b5d269a7f0`|`925bfb4d9dc57dcd8c22464d84b2d169aa0fb3a1`
+`.github/workflows/visible-larger-20261127-parallel13.yml`|2213|`d6e335f4a98938fcc793318b29dee1a1090fe609f49d7f7f9a3a0d621522e79e`|`279a2395c8e9cff273b12029745ba5cf2eabf496`
+`topics/visible-flex-larger-amplitude/computations/resume-20261127-actions-request-13.json`|6788|`f84feccccc2133790262056a5d59c231c5a745e8b47ea7df3ab8fcb57d06ad43`|`b0413a6b1190f96fff2d25ab15fd1b27dc8f739d`
+`topics/visible-flex-larger-amplitude/computations/resume-20261127-followups-13.json`|6692|`1a01aac2aa4560d830211dcc620914e2e3a0c69c714737c07611bad63333b0d8`|`fe8b2fc3226ee761e9035f7661181e31b58d719e`
 
 控制器由原已实际运行的12控制器全19984字节派生，只改HANDOFF独立slot和显示编号；原全实现、每次真实pull后的双README diff、非快进rebase/重推、分卷输出、35秒队列轮询、300秒只读进度及3000秒最迟规则维护、完整来源、原20000秒admission合同和自然child return保留。工作流仍350分钟，原Python/NumPy/SciPy/Torch依赖和环境完整保留。这里没有AST/fixture或额外求解准入门。
 

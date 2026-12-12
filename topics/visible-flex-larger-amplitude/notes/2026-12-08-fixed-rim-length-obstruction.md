@@ -45,10 +45,10 @@ The source uses the existing R1439 directed kernel:8192 angle boxes for the true
 
 The true cap endpoint and its radial jets come from the same explicit positive-disk formula as the initial map. For x=.019, the elementary inequalities 1+x≤exp(x)≤1/(1−x), and their negative counterparts, enclose the required changed anisotropy. The initial shoulder itself still uses a0=.91. All fixed coefficients come from the unchanged original24-attempt reconstruction; the cold entry checks their whole SHA before computing either gate.
 
-| Phase h | Exact material-ray length enclosure | Hard-end chord enclosure | Relative error lower bound for fixed I0 | Relative error lower bound for a metric near both states |
-|---|---:|---:|---:|---:|
-| -0.5 | [0.5854246691611237, 0.58731935360072] | [0.6009176931460379, 0.6013075983153061] | >.04684253 | >.02288526 |
-| 0.5 | [0.5849624506062793, 0.5869113099699068] | [0.5946671936905831, 0.5950683676868022] | >.02660412 | >.01312743 |
+Phase h|Exact material-ray length enclosure|Hard-end chord enclosure|Relative error lower bound for fixed I0|Relative error lower bound for a metric near both states
+-|-:|-:|-:|-:
+-0.5|[0.5854246691611237, 0.58731935360072]|[0.6009176931460379, 0.6013075983153061]|>.04684253|>.02288526
+0.5|[0.5849624506062793, 0.5869113099699068]|[0.5946671936905831, 0.5950683676868022]|>.02660412|>.01312743
 
 The final common-metric lower bounds were evaluated again with directed operations on the monotone function e/(2+e), where e is the certified fixed-I0 lower bound. Both alternatives are far above the required one-part-per-million gate.
 

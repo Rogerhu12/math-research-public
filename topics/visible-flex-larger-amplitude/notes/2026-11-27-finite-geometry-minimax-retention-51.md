@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/1913ddfe58d2af7c634a3e8811d353dda9edcd18/topics/visible-flex-larger-amplitude/notes/2026-11-27-finite-geometry-minimax-retention-51.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 15172 | 6fa4029838db516ef6e70d7d5ea8dd13c746b874 | 535b0876cbc36d96dccffcdafeca1a2d149cc24d0ada5f22b8fffa167d0cabf0 |
+Original bytes|Git blob|SHA256
+-|-|-
+15172|6fa4029838db516ef6e70d7d5ea8dd13c746b874|535b0876cbc36d96dccffcdafeca1a2d149cc24d0ada5f22b8fffa167d0cabf0
 
 To recover the complete original locally, use a separate output file.
 

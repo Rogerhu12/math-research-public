@@ -19,10 +19,10 @@ This follows by eliminating gqq between u/(1+epsilon)<=gqq<=v/(1-epsilon). It al
 
 The complete92-bit native intervals yield:
 
-| actual input | upper v*2^92 | lower u*2^92 | lower epsilon*2^92 |
-|---|---|---|---|
-|original word|1320949319283910105211101188|1321005182956951098344106593|104704115896524077533418|
-|allowed +/-2^-32 coefficient box|1320949593726549680077372489|1321004661007607665272532826|103211423920052312309960|
+actual input|upper v*2^92|lower u*2^92|lower epsilon*2^92
+-|-|-|-
+original word|1320949319283910105211101188|1321005182956951098344106593|104704115896524077533418
+allowed +/-2^-32 coefficient box|1320949593726549680077372489|1321004661007607665272532826|103211423920052312309960
 
 Thus the original needs >21.1448278ppm and the whole box needs >20.8433810ppm for any common metric. Relative to its initial metric these bounds exceed42.2905498ppm and41.6876475ppm. Even the unnormalized difference u-v is >.00001111 throughout the box. All statements concern the actual north waist. A full perturbation box need not preserve the separate closed C2 welding conditions of R1482.
 

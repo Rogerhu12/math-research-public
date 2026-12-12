@@ -40,14 +40,14 @@ A native directional derivative check on the smaller diagnostic truncation gave 
 
 At meridional order 48, three angular indices and μ=.005, the actual exactly periodic seed has:
 
-| Independent sampled diagnostic | Value |
-|---|---:|
-| Relative Gram | 1.347669521e−4 |
-| Maximum principal-curvature magnitude | 3.441327460 |
-| Centered diameter upper diagnostic | 2.751841624 |
-| Product of these last two | 9.469988149 |
-| Minimum sampled normal-chord radius | .2899398280 |
-| Four-label material lower witness | .00759686449 |
+Independent sampled diagnostic|Value
+-|-:
+Relative Gram|1.347669521e−4
+Maximum principal-curvature magnitude|3.441327460
+Centered diameter upper diagnostic|2.751841624
+Product of these last two|9.469988149
+Minimum sampled normal-chord radius|.2899398280
+Four-label material lower witness|.00759686449
 
 The small witness is intentional at the start of nonlinear continuation; it is far below D/5. The initial q-invariance defect is mainly quadratic in the Jacobi amplitude plus its representation error. A native nonlinear run was killed with exit137 before its first reported iteration; only the initial diagnostic above is claimed from that run.
 

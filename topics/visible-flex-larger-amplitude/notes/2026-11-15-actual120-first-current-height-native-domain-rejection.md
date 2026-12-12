@@ -23,12 +23,12 @@ root读原已完成日志、全部阶段、完整首次H和原trace；本地仅�
 
 完整前缀RMS域预检 iteration0通过、没有加节点，两组各698点、invalid_count均0。节点和中点也有原实际最小值：
 
-|原查询|原 minimum_beta_squared|原最小值位置s|
-|---|---:|---:|
-|nodes|0.0022538385815712436|2.262368580603409|
-|midpoint0.5|0.002267325049764346|2.2641940822709667|
-|RMS0.17267316464601146|0.002245239130645116|2.2629990109034166|
-|RMS0.8273268353539885|0.002259211840830444|2.2621383298889284|
+原查询|原 minimum_beta_squared|原最小值位置s
+-|-:|-:
+nodes|0.0022538385815712436|2.262368580603409
+midpoint0.5|0.002267325049764346|2.2641940822709667
+RMS0.17267316464601146|0.002245239130645116|2.2629990109034166
+RMS0.8273268353539885|0.002259211840830444|2.2621383298889284
 
 这四项原最小值的 $\phi$ 均为0；它们是该次离散query的域结果，不是连续全域metric、C²或reach证书。预检通过没有覆盖后续原尾求解的D/S/A条件。
 
@@ -59,15 +59,15 @@ wrapper原 `elapsed_seconds=87.784149554`，科学child与wrapper均exit1，`bud
 
 ## 5. 保留的关键原文件身份
 
-|原临时文件|bytes|SHA256|
-|---|---:|---|
-|process-status.json|2769|`866b4d9b22c3ae7ae3a79ac2aaeeb632c4a4e1c12b927b8d0dca5f219d9bfc3d`|
-|science/adapter-status.json|11721|`eb2357d5f68e34e4cce7c7cbe5a5114e47934b1ecc8d026d07bbed2c96f4dead`|
-|initial-guess/prepared.json.gz|2474073|`06015e1820f521bab293f52f5d755f7e00f95bc05cdcae156595981fc82dde95`|
-|RMS-domain-preflight.json|1521|`92e8cbe3fac75a115b25e9fdc458600f42401f267e5b299476224e0fc2068ccf`|
-|true-tail_0001.json.gz|7734|`9e966d0364a10e6d64b8d9908e78632945e493636b23aad7754786c2e9fc1107`|
-|true-tail_ready.json.gz|6859|`72233811ae2b5221a9f27122d68e40b55e43d53dd07c722dc6224ba5330189ac`|
-|true-tail_trace.jsonl|3257|`d9c7eeafc1b0dd5bc49f2baf660b00d355c041bb56933f6e96e05e9c57891bd8`|
+原临时文件|bytes|SHA256
+-|-:|-
+process-status.json|2769|`866b4d9b22c3ae7ae3a79ac2aaeeb632c4a4e1c12b927b8d0dca5f219d9bfc3d`
+science/adapter-status.json|11721|`eb2357d5f68e34e4cce7c7cbe5a5114e47934b1ecc8d026d07bbed2c96f4dead`
+initial-guess/prepared.json.gz|2474073|`06015e1820f521bab293f52f5d755f7e00f95bc05cdcae156595981fc82dde95`
+RMS-domain-preflight.json|1521|`92e8cbe3fac75a115b25e9fdc458600f42401f267e5b299476224e0fc2068ccf`
+true-tail_0001.json.gz|7734|`9e966d0364a10e6d64b8d9908e78632945e493636b23aad7754786c2e9fc1107`
+true-tail_ready.json.gz|6859|`72233811ae2b5221a9f27122d68e40b55e43d53dd07c722dc6224ba5330189ac`
+true-tail_trace.jsonl|3257|`d9c7eeafc1b0dd5bc49f2baf660b00d355c041bb56933f6e96e05e9c57891bd8`
 
 原初猜解码7877601 bytes / `449a04059301a506a8812033c82e10351a0d7b3aeaa3b7531dd7bbc0651e70dd`；原失败response解码20807 bytes / `491e3aeba44c65f005090f582918c0496a2170d00774440e1faf9ed305911eac`。这些身份供真实重建辨认，不声称已删除payload能由hash恢复。
 

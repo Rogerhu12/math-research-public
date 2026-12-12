@@ -30,23 +30,23 @@ Use [the direct source](../scripts/r2002/whole.py) as coupled.py with the fixed_
 
 Use row residuals $b\sqrt{1+(b/\eta)^2}$ for $b=u-1,f,v-1$ with the three stage parameters below. Add the measured quarter-turn waist half-chord difference $P_1(0,0)-P_2(0,\pi/2)$ minus its target, with weight .15. The guard residuals include curvature above 2.965, radius above 1.648, weighted support for .332, and departures of the two local diagonal entries from the interval [.58,1.65] times their projected initial ring mean. Section numbers 0,2 use $(D,M,K)=(24,23,8)$ on $(59,22,51)$ shoulder, disk and quarter-angle samples. Sections 1,3 use $(32,29,10)$ on $(73,27,62)$. The scaled centered derivative checks for the gradient and quadratic form at $10^{-8}$ were below $1.14\,10^{-6}$ over the twelve stage starts.
 
-| Section | Targets | $\eta$ | Accepted |
-|---|---|---|---|
-|0|.525, .606, .667|.012, .002, .0006|36,45,95|
-|1|.589, .667, .667|.009, .002, .0004|54,64,84|
-|2|.667, .667, .667|.15, .008, .0005|52,72,85|
-|3|.582, .667, .667|.075, .003, .00045|43,75,91|
+Section|Targets|$\eta$|Accepted
+-|-|-|-
+0|.525, .606, .667|.012, .002, .0006|36,45,95
+1|.589, .667, .667|.009, .002, .0004|54,64,84
+2|.667, .667, .667|.15, .008, .0005|52,72,85
+3|.582, .667, .667|.075, .003, .00045|43,75,91
 
 ## Actual final fields
 
 The final check uses 361 shoulder by 768 full-angle samples and 191 disk radii at the same angles. Report the absolute principal curvature maximum, the peak spectral Gram discrepancy and the quarter-turn witness divided by the sampled diameter. The ratio is a diagnostic of a particular chord comparison, not an upper bound for the Euclidean quotient.
 
-|Section|Diameter|Half-chord difference|Ratio|Curvature|Spectral discrepancy|Disk discrepancy|
-|---|---|---|---|---|---|---|
-|0|3.30512|.6396371|.193529|3.18867|.00479364|.00237553|
-|1|3.30638|.6398676|.193525|3.17936|.00486843|.00175897|
-|2|3.33379|.6401725|.192026|3.19969|.00759701|.00413700|
-|3|3.32227|.6317880|.190168|3.27042|.00624087|.00325175|
+Section|Diameter|Half-chord difference|Ratio|Curvature|Spectral discrepancy|Disk discrepancy
+-|-|-|-|-|-|-
+0|3.30512|.6396371|.193529|3.18867|.00479364|.00237553
+1|3.30638|.6398676|.193525|3.17936|.00486843|.00175897
+2|3.33379|.6401725|.192026|3.19969|.00759701|.00413700
+3|3.32227|.6317880|.190168|3.27042|.00624087|.00325175
 
 Every section fails already on the measured Gram values. All four final peak curvature times sampled diameter also exceed ten. Each had a weighted support margin above .080 at the check points and waist and seam discrepancies below $3\cdot10^{-10}$. The second stage of section 2 reached a sampled chord ratio .200680, but its spectral discrepancy was .01179 and its peak curvature was 3.11939. The first stage of section 0 reached .159921 with error .00066625 and peak curvature 2.98807. No stage is used as a substitute for a single full solution. The four returned positions and the sharply different error patterns of the two starts remain available to continue.
 

@@ -14,10 +14,10 @@ the absolute normal curvature is $|H(v,v)|/(|n|G(v,v))$. If the interval for $H(
 
 Use the first time control of the *actual initial* R2118 native position and the signed R2151 increment bounds of R2237 on the first time quarter-cell. Every longitude sector and every native radial interval is retained. For the base native derivative tensor the rational angular and radial Bernstein denominators are positive. Bound the complete initial control hull after the finite angular transform, enlarge every Cartesian coordinate interval by $8\cdot10^{-8}$ (the R2245 inherited control allowance is below $5.2\cdot10^{-8}$), and add the directed first-quarter physical correction. Using a correction enclosure valid for the full quarter-cell is valid at its initial endpoint. All products and determinant contractions have outward endpoint rounding. When a box does not establish a lower bound above $10^{-5}$, subdivide the positive-weight Bernstein controls by de Casteljau, alternating longitude and radius, and repeat. Reflection supplies the other material quadrants and hemisphere.
 
-| Chart | Native radial and angular roots | Boxes tested | Open leaves | Smallest accepted lower bound |
-|---|---:|---:|---:|---:|
-| Shoulder | 4224 | 4224 | 0 | $.13444826870365337$ |
-| Polar disk | 2688 | 2712 | 0 | $.0029804387522037092$ |
+Chart|Native radial and angular roots|Boxes tested|Open leaves|Smallest accepted lower bound
+-|-:|-:|-:|-:
+Shoulder|4224|4224|0|$.13444826870365337$
+Polar disk|2688|2712|0|$.0029804387522037092$
 
 Both chart outputs represent all their material roots. The bounds in the statement round the stored minima downward.
 

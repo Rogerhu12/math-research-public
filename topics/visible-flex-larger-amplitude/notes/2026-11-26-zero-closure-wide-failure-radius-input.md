@@ -6,22 +6,22 @@
 
 完整实际来源是 [公开 Actions 45820592817/1 的 part002](2026-11-26-public-actions-45820592817-1-part-002.md) 的阶段 8、9。阶段 8 的步骤标识为 `complete-independent-zero-closure-SO3-wide-support-first-20261126-recover03b`。
 
-|项目|实际返回|
-|---|---|
-|状态、退出码|`failed`、`1`|
-|阶段实际秒数|`11.012000173999922`|
-|完整失败报告 SHA256|`e21cc593c2a71f0922920f8f4782ba03d3f731b7b5e932ee7bc45e653864ab60`|
-|报告字节数|`81691`|
-|实际源码提交|`eb2ab98a943667c0d4a7097c8e8ade371a9b0c2a`|
-|宽支撑表示身份|`0595aab48af53b68cf5be53e2663580d7c14258169a613ea3884424f9d005717`|
-|固定参考 bundle|`0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1`|
-|固定准确 scalar 目标|`6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb`|
-|原自由坐标点身份|`cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3`|
-|首批实际逆图角数|`8`|
-|未通过本轮求根的角索引|`[6]`|
-|失败时批内最大实际端点残差|`0.03491092443943436`|
-|失败时批内最大实际修正范数|`0.49996846575301557`|
-|实际异常|`No actual endpoint-root backtrack decreased the same complete equation`|
+项目|实际返回
+-|-
+状态、退出码|`failed`、`1`
+阶段实际秒数|`11.012000173999922`
+完整失败报告 SHA256|`e21cc593c2a71f0922920f8f4782ba03d3f731b7b5e932ee7bc45e653864ab60`
+报告字节数|`81691`
+实际源码提交|`eb2ab98a943667c0d4a7097c8e8ade371a9b0c2a`
+宽支撑表示身份|`0595aab48af53b68cf5be53e2663580d7c14258169a613ea3884424f9d005717`
+固定参考 bundle|`0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1`
+固定准确 scalar 目标|`6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb`
+原自由坐标点身份|`cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3`
+首批实际逆图角数|`8`
+未通过本轮求根的角索引|`[6]`
+失败时批内最大实际端点残差|`0.03491092443943436`
+失败时批内最大实际修正范数|`0.49996846575301557`
+实际异常|`No actual endpoint-root backtrack decreased the same complete equation`
 
 阶段 9 的相同 `b25e5a5f…` 纯 reader 于 `6.006831188999968` 秒正常返回。其紧凑 readout SHA256 为 `c612ec9e4f31d683f983296d41b5db1c6106ad9166defa6580529ba06969975d`、`20830` 字节；它再次确认 `complete=false`、初场与末场均为 `null`、真实 `J/Jtranspose` 调用均为 `0`。这些返回不含一个可接受零闭合场，不存在从这次失败场继承几何或度量结果的步骤。
 
@@ -64,13 +64,13 @@ $$
 - 同一数值积分阶、全角/径向观测、永久位置及其地址语义；不转移旧场连续证书。
 - 五个完整科学/reader 源字节。
 
-|文件|未改变的 SHA256|
-|---|---|
-|`so3_zero_closure_endpoint_operator.py`|`5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46`|
-|`so3_zero_closure_geometry.py`|`7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385`|
-|`fullclosed_zero_closure_so3_qp.py`|`b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b`|
-|`launch_zero_closure_so3_actions.py`|`27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166`|
-|`read_zero_closure_so3_report.py`|`b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857`|
+文件|未改变的 SHA256
+-|-
+`so3_zero_closure_endpoint_operator.py`|`5b4c3921a0f56a9ac3acc12c03e788b3b648b15817b2e89e155a18feb2b24c46`
+`so3_zero_closure_geometry.py`|`7698fd89e1b739391e2139c6c88dacd0c3b3d8be614fd65e435508420326b385`
+`fullclosed_zero_closure_so3_qp.py`|`b4d71ade8082d99dfef6eefc0e26aed83eeda507aa2e9656864bf2c596977d4b`
+`launch_zero_closure_so3_actions.py`|`27414140270a0fb1a9533a21a0bd28a46988c55aecd9952c38e7c05512b64166`
+`read_zero_closure_so3_report.py`|`b25e5a5f370e69fe8164d835a608b1845db926d2488939dc9bafaa3bba0a6857`
 
 ## 4. 完整可执行两阶段参数与边界
 

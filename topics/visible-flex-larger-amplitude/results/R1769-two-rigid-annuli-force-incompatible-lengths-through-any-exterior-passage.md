@@ -43,13 +43,13 @@ It is important to maximize the **sum** over the sixteen choices of the four rad
 
 The next table gives upper bounds in physical units. The three single-length columns are the maxima for the first, second and third chords, the last two being covered by reflection. All chords satisfy $D<2b$.
 
-|$b$|$B$|First|Second|Third|Sum of five|
-|---|---|---|---|---|---|
-|.260|.270|.375|.427|.497|2.007|
-|.270|.275|.432|.455|.511|2.146|
-|.275|.278|.470|.475|.523|2.243|
-|.278|.279|.482|.481|.525|2.270|
-|.279|.280|.496|.489|.530|2.308|
+$b$|$B$|First|Second|Third|Sum of five
+-|-|-|-|-|-
+.260|.270|.375|.427|.497|2.007
+.270|.275|.432|.455|.511|2.146
+.275|.278|.470|.475|.523|2.243
+.278|.279|.482|.481|.525|2.270
+.279|.280|.496|.489|.530|2.308
 
 For an elementary check, the extremal sum in each row occurs for the endpoint choices high, high, low, high, or their reverse. For example in the last row the two intervals in order are enclosed by $[1.214009,1.396280]$ and $[1.251395,1.473884]$. All entries follow by (1) and $L_b$ at the indicated sixteen corners. The [complete check](../scripts/r1769-five-chords.cpp) uses an additional $10^{-7}$ on the bounds in (1) and on $D$. Each square root is checked by squaring with absolute residual under $10^{-13}$ on strictly positive radicands. Arcsines in the upper bounds are checked by a sine lower comparison with slack $10^{-12}$, using the Taylor polynomial through degree $23$ at arguments below $1.57$. Its next absolute term is below $10^{-19}$. With at least 64 significand bits the term sum of absolute values below $5$ and fewer than 70 arithmetic operations per term give rounding error below $10^{-15}$. These checks have ample room within the stated padding and table rounding. The [native run 48709757538, job 149729797213](https://github.com/Rogerhu12/math-research-public/actions/runs/48709757538/job/149729797213) used `g++ -std=c++17 -O3 -o four four.cpp` on Ubuntu and `./four | tee four.txt`. Its output SHA-256 was `7c1175ca8d5d690efd0c9bdb9fd0a259ba5373007acdd69f5975cf3a1cf25115`.
 

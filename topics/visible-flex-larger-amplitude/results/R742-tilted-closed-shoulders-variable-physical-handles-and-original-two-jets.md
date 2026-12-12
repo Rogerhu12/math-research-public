@@ -8,10 +8,10 @@ The [complete two-jet generator](../scripts/resume_20261126/r742_tilted_disk_two
 
 Keep \(h=.30,b=.26,e=1/8\), the actual smooth turning law \(\beta\), and its arc \(u_0(x),v_0(x)\) from R740. Keep the same turning segment A with \(R_b\in[1.09,1.091],\,t_b\in[.09,.091]\). Take the following physical parameters, with \(j=1.01,\ z_e=L=.006\) in both rows.
 
-| Design | tilt \(\gamma\) | upper disk height \(H\) | ellipse shift \(c\) |
-|---|---:|---:|---:|
-| TILT32 | .32 | .32 | .16 |
-| TILT44 | .44 | .37 | .19 |
+Design|tilt \(\gamma\)|upper disk height \(H\)|ellipse shift \(c\)
+-|-:|-:|-:
+TILT32|.32|.32|.16
+TILT44|.44|.37|.19
 
 The physical mirror is \(z=x_{\rm phys}\tan\gamma\). Use an orthonormal frame with planar coordinates \(X=x_{\rm phys}\cos\gamma+z\sin\gamma,\ Z=-x_{\rm phys}\sin\gamma+z\cos\gamma\), preserving \(Y=y\). The mirror is \(Z=0\). The arc in this frame is \(C(x)=(U,V)\), the transform of \((u_0(x),H+v_0(x))\). Write \(d=\beta(x)-\gamma\), \(T=(\cos d,\sin d)\), \(N=(\sin d,-\cos d)\). On A take \(x=R(s)\cos\theta,\ y=R(s)\sin\theta\), and planar point \(C(x)+t(s)N(x)\). This is exactly R740 A expressed around a shifted height and in a rotated frame. The physical disk is the actual unchanged cylindrical deformation \((u_0(x),y,H+v_0(x))\).
 

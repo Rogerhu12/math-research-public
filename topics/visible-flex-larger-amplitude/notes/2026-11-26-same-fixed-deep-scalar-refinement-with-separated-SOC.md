@@ -117,14 +117,14 @@ literal ray 版本，新层明确记录此处新增 SOC，不能声称父已使�
 
 以下完整源码位于课题 `scripts/resume_20261126/`。
 
-| 文件 | 字节 | SHA-256 |
-|---|---:|---|
-| `fixed_deep_soc_refinement_parent_binding.py` | 4787 | `1761a0735489fbf08ed69bbd86cf076cf97825df60a139eac1ce26da32b93f9a` |
-| `derive_refined_deep_amplitude_separation_soc.py` | 35960 | `06670b9f8d605e960c396d1595f09fba9b20559bd74729bf6a627985975165c6` |
-| `fullclosed_refined_deep_amplitude_separation_soc.py` | 98607 | `d146b82aa978d7b9ddf4f642e6e9859bd4a79e328448f15fbeac9f581fc0a8a8` |
-| `launch_refined_deep_amplitude_separation_soc.py` | 28946 | `8d97223fbf5acd268f199a61e6f513a83232bb390209a0735dbcca845986bc5a` |
-| `refine_deep_amplitude_separation_soc.py` | 20035 | `8ce3b51b61ac48a252f0930a3696ef3c4078830bc3cc34b89fc55db90180ecff` |
-| `read_refined_deep_amplitude_separation_soc_report.py` | 37311 | `9c83044c6ba2c98f9789329c9482f9d8e2fcb7f76b8d626dd983b1b7290f800a` |
+文件|字节|SHA-256
+-|-:|-
+`fixed_deep_soc_refinement_parent_binding.py`|4787|`1761a0735489fbf08ed69bbd86cf076cf97825df60a139eac1ce26da32b93f9a`
+`derive_refined_deep_amplitude_separation_soc.py`|35960|`06670b9f8d605e960c396d1595f09fba9b20559bd74729bf6a627985975165c6`
+`fullclosed_refined_deep_amplitude_separation_soc.py`|98607|`d146b82aa978d7b9ddf4f642e6e9859bd4a79e328448f15fbeac9f581fc0a8a8`
+`launch_refined_deep_amplitude_separation_soc.py`|28946|`8d97223fbf5acd268f199a61e6f513a83232bb390209a0735dbcca845986bc5a`
+`refine_deep_amplitude_separation_soc.py`|20035|`8ce3b51b61ac48a252f0930a3696ef3c4078830bc3cc34b89fc55db90180ecff`
+`read_refined_deep_amplitude_separation_soc_report.py`|37311|`9c83044c6ba2c98f9789329c9482f9d8e2fcb7f76b8d626dd983b1b7290f800a`
 
 仍需保留完整派生基体 a616（77131 B）及其来源；本次不修改该基体。
 f247 typed helper、a2c6 projection、dcfa fixed scalar moments、R685 v5 和所有

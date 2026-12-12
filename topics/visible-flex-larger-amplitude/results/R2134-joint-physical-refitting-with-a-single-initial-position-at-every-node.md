@@ -26,19 +26,19 @@ An inexpensive second solve with these same factors replaces $b_i$ by the differ
 
 Each run starts at zero. The initial and later triples give shoulder degree, maximum frequency and disk Jacobi count. The grid triple counts shoulder, disk and angular nodes. The time nodes are the $n+1$ cosine nodes on the entire interval.
 
-|Section|Initial|Others|Grid|n|Accepted|
-|---:|---|---|---|---:|---:|
-|0|18,17,9|35,33,18|78,56,57|11|14|
-|1|21,19,11|42,39,21|94,68,68|14|13|
-|2|25,23,13|46,45,25|105,74,75|16|11|
+Section|Initial|Others|Grid|n|Accepted
+-:|-|-|-|-:|-:
+0|18,17,9|35,33,18|78,56,57|11|14
+1|21,19,11|42,39,21|94,68,68|14|13
+2|25,23,13|46,45,25|105,74,75|16|11
 
 Use the independent $(213,137,157)$ grid and recompute the physical metric of the resulting first position. At every point compare the Gram with this actual reference in relative operator norm. The diameter readings are twice the maximal sampled norm, using the opposite-point symmetries. The mark reports the difference of the two half chords. The last column gives the largest norm change among three second-derivative rows. The curvatures use the actual first and second forms.
 
-|Section|n|Peak ppm|Peak time|Initial curvature|Peak curvature|Initial diameter|Final diameter|Mark|Second derivative change|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|11|0.18411982|0.571157|3.170286|3.941848|3.304955|3.573667|0.6650000|3.776395|
-|1|14|0.04287515|1.000000|3.241945|3.882272|3.305170|3.573541|0.6650000|2.062399|
-|2|16|0.01876987|0.009607|3.041951|3.726632|3.305162|3.573297|0.6650000|0.623380|
+Section|n|Peak ppm|Peak time|Initial curvature|Peak curvature|Initial diameter|Final diameter|Mark|Second derivative change
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|11|0.18411982|0.571157|3.170286|3.941848|3.304955|3.573667|0.6650000|3.776395
+1|14|0.04287515|1.000000|3.241945|3.882272|3.305170|3.573541|0.6650000|2.062399
+2|16|0.01876987|0.009607|3.041951|3.726632|3.305162|3.573297|0.6650000|0.623380
 
 Already the initial readings exceed the curvature budgets suggested by $10/D_0$. There is no interval enclosure here. Even the independent samples flag loss of the tube margin. The very first positive time is the worst on the finest design. This makes full time reconstruction and actual curvature constraints necessary before selecting a new first metric.
 

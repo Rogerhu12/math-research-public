@@ -4,14 +4,14 @@
 
 本批完整读了六份旧 followups、六份原 workflow、六份 controller、六份原 request 和六份已刊终态说明。只改19、20、21、24四个 followups 文件的字符串外 ASCII 空白，毛减少34,119字节；22、23本已紧凑，保持原字。没有删文件、步骤、命令参数、selector、budget、历史源、失败或未知字段，没有构造新科学结果。
 
-| 编号 | 实际run/attempt | 已刊官方状态 | 证据中的完成时间 |
-|---|---|---|---|
-|19|46076669320/1|completed/success|run updated 2026-11-28T04:00:47Z|
-|20|46079535427/1|completed/cancelled|run updated 2026-11-28T04:46:09Z|
-|21|46084442413/1|completed/cancelled|run updated 2026-11-28T05:37:58Z|
-|22|46090913581/1|job completed/cancelled|job completed 2026-11-28T06:51:08Z|
-|23|46094430214/1|job completed/cancelled|job completed 2026-11-28T07:32:27Z|
-|24|46096380016/1|job completed/cancelled|job completed 2026-11-28T07:56:19Z|
+编号|实际run/attempt|已刊官方状态|证据中的完成时间
+-|-|-|-
+19|46076669320/1|completed/success|run updated 2026-11-28T04:00:47Z
+20|46079535427/1|completed/cancelled|run updated 2026-11-28T04:46:09Z
+21|46084442413/1|completed/cancelled|run updated 2026-11-28T05:37:58Z
+22|46090913581/1|job completed/cancelled|job completed 2026-11-28T06:51:08Z
+23|46094430214/1|job completed/cancelled|job completed 2026-11-28T07:32:27Z
+24|46096380016/1|job completed/cancelled|job completed 2026-11-28T07:56:19Z
 
 以上来自本题完整已刊终态笔记，不以墙钟推定。19的官方success不改写其已知准确normal费用失败或课题未完成；20–24原因未知、完整科学自然返回/final/typed等原未知仍按各笔记保留。本批不补这些值，也不改六份终态证据。
 

@@ -35,12 +35,12 @@
 
 原source/触发30fa2dccd9e30806d4f4b13347dc64aefad2ca02，job141070479804，2026-11-28 18:13:10Z启动、18:13:59Z官方failure。四子进程监督步骤成功结束，而最终发布步骤在完整记录两非零exit后如实返回failure。ROOT已核官方run/job、21份实际冻结源身份，以及固定1362734f69f11a8eade488e47de0006fe8763823的全部四个完整报告/规则账。
 
-|完整文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|notes/r774-shared-pose-whole-46174642286-1-index.json|3481|39d3f7888a15930ddf1183ebf0a6b48495e8ce6cc7590335555b36a0f72997f5|e5d4dcee7fb3de4b28c54c1d438259923615f31c|
-|notes/r774-shared-pose-whole-46174642286-1-fold.json|45418|2c9f81f91553755efa7b5f67a0ad879ba440c454757aad6f384041c8fc10df23|5ca1fe833f8a157d75148e2b56c0164bb120f657|
-|notes/r774-shared-pose-whole-46174642286-1-interval.json|22171|b4ac296b6e1d62e94d52a747050721dd0877b34815de40cf7abbe96010129979|649c1e1310568bc4ddceb5d4678e4a6061eb9103|
-|notes/r774-shared-pose-whole-46174642286-1-reads.json|694|4323dfa1b4f58fbc520a50348eff1cdbcca32636123a1f175390639ddb6a3a42|17daceead4b588396d82e3a63f10114b70783dbd|
+完整文件|bytes|SHA256|Git blob
+-|-:|-|-
+notes/r774-shared-pose-whole-46174642286-1-index.json|3481|39d3f7888a15930ddf1183ebf0a6b48495e8ce6cc7590335555b36a0f72997f5|e5d4dcee7fb3de4b28c54c1d438259923615f31c
+notes/r774-shared-pose-whole-46174642286-1-fold.json|45418|2c9f81f91553755efa7b5f67a0ad879ba440c454757aad6f384041c8fc10df23|5ca1fe833f8a157d75148e2b56c0164bb120f657
+notes/r774-shared-pose-whole-46174642286-1-interval.json|22171|b4ac296b6e1d62e94d52a747050721dd0877b34815de40cf7abbe96010129979|649c1e1310568bc4ddceb5d4678e4a6061eb9103
+notes/r774-shared-pose-whole-46174642286-1-reads.json|694|4323dfa1b4f58fbc520a50348eff1cdbcca32636123a1f175390639ddb6a3a42|17daceead4b588396d82e3a63f10114b70783dbd
 
 两整球left/common实际exit=1，均无完整geometry或拟合level，不能当数学失败或原预算已执行。已执行的定版geom.state明确只返回grid/Q/gamma/shift/info五项，而原prices用六变量解包；ROOT直接比对新的9046B完整solver与原9052B全文，唯一科学改动为该行改取state(...)[-1]。此处源码确定错误与已观察非零exit分开；未取回的原stderr不伪造。新公开入口仅恢复这两支原完整预算，不重复下面两项已完成的工作。
 
@@ -56,11 +56,11 @@
 
 原三次已实际pull/读双README：18:13:15.063407Z至30fa2dccd9e30806d4f4b13347dc64aefad2ca02，18:13:24.364439Z至9b8dcc4753228a54a897301f76ee727a34cb294f，18:13:57.306841Z至4f16bee240fab6f1afb6b565b009f6a9a72c66ae，完整账如上。
 
-|新增完整源|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r774_shared_pose_complete_spheres_retry.py|9046|21efc4866186759ce98b77841c916af52213a085efdb82cd34b4df3aab955306|e65ff1fb5f2b793ba91e3f72435bd41cb2ecdcb1|
-|topics/visible-flex-larger-amplitude/scripts/resume_20261126/run_r774_two_failed_shared_pose_studies.py|15093|5ca7af086b9452838c429018ca816bca223ed961343dbe933760294f45d3efe1|a0d5fcbf62a9be255e4c5bdc2d0cfb85942cf696|
-|.github/workflows/visible-larger-r774-two-original-complete-fit-recovery.yml|4660|b67eeb39e1e9ce5fbae4fddfff56abdd46ff9c44742e2711c0942e740d060bc9|935b093bbdf1e191edb7c0e4d71b7dc6e9399796|
+新增完整源|bytes|SHA256|Git blob
+-|-:|-|-
+topics/visible-flex-larger-amplitude/scripts/resume_20261126/solve_r774_shared_pose_complete_spheres_retry.py|9046|21efc4866186759ce98b77841c916af52213a085efdb82cd34b4df3aab955306|e65ff1fb5f2b793ba91e3f72435bd41cb2ecdcb1
+topics/visible-flex-larger-amplitude/scripts/resume_20261126/run_r774_two_failed_shared_pose_studies.py|15093|5ca7af086b9452838c429018ca816bca223ed961343dbe933760294f45d3efe1|a0d5fcbf62a9be255e4c5bdc2d0cfb85942cf696
+.github/workflows/visible-larger-r774-two-original-complete-fit-recovery.yml|4660|b67eeb39e1e9ce5fbae4fddfff56abdd46ff9c44742e2711c0942e740d060bc9|935b093bbdf1e191edb7c0e4d71b7dc6e9399796
 
 新控制冻结18份完整源；原通用14父、真实完整中心/帽和publish父保持原身份。每支仍执行原三层全部7拟合+6中相、整指南与十一图全三向拟合/独立复读、原12/20/30 nfev和12/16/20 LSMR上限、原355分钟job和每2700秒真规则账。两原exit1、两成功独立报告身份固定嵌入新index；成功折片/区间不重算。新run/PID/科学结果待实际自然返回，不写预计值。
 

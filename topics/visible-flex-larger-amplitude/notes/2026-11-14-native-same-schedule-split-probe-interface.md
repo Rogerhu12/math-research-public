@@ -82,11 +82,11 @@ python "$C/geometry_20261114_native_same_schedule_split_probe.py" \
 
 依赖固定源除原25历史外，还包括：
 
-| 功能 | 源 SHA256 |
-|---|---|
-| actual28 metadata纯绑定，`geometry_20261114_native_band_trial_replay.py` | `e357426aa6e81cbab526ea74f7f9fd3e1fd69d917000dd7f9847972745823b80` |
-| 完整 capture数组绑定，`geometry_20261114_native_captured_band_correction.py` | `b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390` |
-| 窗口模块，`geometry_20261114_native_same_schedule_windows.mjs` | `2973c14460de920ba2cc873ef9bcc137bdd264b70799ba9734122f3c610b946f` |
+功能|源 SHA256
+-|-
+actual28 metadata纯绑定，`geometry_20261114_native_band_trial_replay.py`|`e357426aa6e81cbab526ea74f7f9fd3e1fd69d917000dd7f9847972745823b80`
+完整 capture数组绑定，`geometry_20261114_native_captured_band_correction.py`|`b39e9dd9068970436467ce026d38b8e12e65722376a75a49cad4bb1ab1ec8390`
+窗口模块，`geometry_20261114_native_same_schedule_windows.mjs`|`2973c14460de920ba2cc873ef9bcc137bdd264b70799ba9734122f3c610b946f`
 
 第一个 helper 不调用其trial主程序，也不需要band方向；第二个不调用其band主程序；仅调用已冻结的原输入绑定。原数学源继续由原TailClient窄恢复。
 

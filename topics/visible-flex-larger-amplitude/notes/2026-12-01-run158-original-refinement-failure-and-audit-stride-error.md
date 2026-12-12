@@ -14,11 +14,11 @@
 
 十二个原 D3 分支中，通过原声明数值条件的数量为零。原预定排序选 seed 5，selection score 为 175.36189598063572；原记录明确标为 BEST_ATTEMPT_HAS_FAILED_GATES_CONTINUING_FULL_REFINEMENT。没有换度量后把不同输入拼作细化。
 
-| 原阶段 | 同一冻结度量下的原独立 holdout max Gram |
-|---|---:|
-| F1 | 0.5617630077607281 |
-| F2 | 0.5617615545927508 |
-| F3 | 0.5617568647688169 |
+原阶段|同一冻结度量下的原独立 holdout max Gram
+-|-:
+F1|0.5617630077607281
+F2|0.5617615545927508
+F3|0.5617568647688169
 
 三次误差严格下降，但远没有到达目标或原 solver/机器容差。原报告的 machine_floor_established 为 false；全部三个阶段的原 sampled inequalities 均未通过。core 的三个 Gram 分量在约 $10^{-15}$，高残差出现在肩部。F3 的原最大 operator curvature 样本为 5.5490070356019885，最小 normalized area 样本为 0.18035458469275945；这些仅是原有限观测，不作为连续 reach、嵌入或整曲面上界。原始结论为 NUMERICAL_GATES_FAILED。
 

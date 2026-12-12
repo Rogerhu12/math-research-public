@@ -15,13 +15,13 @@
 
 ## 五个独立新源
 
-| 文件（`computations/`） | 作用 |
-|---|---|
-| `geometry_20261114_lifted_modes_saved_prefix.py` | 将真正接受的 v3 完整场接到原 LargeCoreSavedPrefix；保留原物理 quintic、全 $z_0$、材料角逆映射、六 jet 与九 jet |
-| `geometry_20261114_lifted_modes_readout.py` | 在同一物理场上作 2048/4096 材料角与径向 2/4 网格读出，同时计算分量和真实相对算子度量误差、曲率、最差点 |
-| `geometry_20261114_lifted_modes_material_tail_packet.py` | 复用原完整角投影、六 jet 和 core-map 导数算法，改用完整冻结 scalar 身份；诊断实际尾模数及较高预算的截断误差 |
-| `geometry_20261114_lifted_modes_closed_assembly.py` | 对本次实际尾作原径向读出，使用一次 proper SE(2)、本场自己的材料均值、完整角向九 jet 的 outer correction，组装闭面 |
-| `geometry_20261114_lifted_modes_after_accept.py` | 顺序执行前述读出与闭面，并汇总整个闭面的已检查样本误差与曲率；不重解 BVP 或 DN |
+文件（`computations/`）|作用
+-|-
+`geometry_20261114_lifted_modes_saved_prefix.py`|将真正接受的 v3 完整场接到原 LargeCoreSavedPrefix；保留原物理 quintic、全 $z_0$、材料角逆映射、六 jet 与九 jet
+`geometry_20261114_lifted_modes_readout.py`|在同一物理场上作 2048/4096 材料角与径向 2/4 网格读出，同时计算分量和真实相对算子度量误差、曲率、最差点
+`geometry_20261114_lifted_modes_material_tail_packet.py`|复用原完整角投影、六 jet 和 core-map 导数算法，改用完整冻结 scalar 身份；诊断实际尾模数及较高预算的截断误差
+`geometry_20261114_lifted_modes_closed_assembly.py`|对本次实际尾作原径向读出，使用一次 proper SE(2)、本场自己的材料均值、完整角向九 jet 的 outer correction，组装闭面
+`geometry_20261114_lifted_modes_after_accept.py`|顺序执行前述读出与闭面，并汇总整个闭面的已检查样本误差与曲率；不重解 BVP 或 DN
 
 原源码和旧报告的 hash 不变。静态验证包括五文件的 Python AST 解析、未解析全局名检查、维数/字段路径核对，以及原闭面和 packet 的算子范数公式检查。没有用伪造的成功 checkpoint 作数值“测试”。
 

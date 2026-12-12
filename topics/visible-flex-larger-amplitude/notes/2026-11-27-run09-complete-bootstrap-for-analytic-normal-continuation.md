@@ -6,13 +6,13 @@
 
 完整请求为 [resume-20261127-actions-request-09.json](../computations/resume-20261127-actions-request-09.json)，2817 bytes，SHA256 `852e8e0e73f8ad5ec91f4c26f57003b34c54a2a9c96bb3fe7857a72e68e111d5`。完整初始队列为 [resume-20261127-followups-09.json](../computations/resume-20261127-followups-09.json)，5817 bytes，SHA256 `e1b532445c4fe0e2657e10a24059ec9ed90a80dacf12931bd293f774cf2734ed`；只有原完整 reference 生产步骤，`finish_when_done=false`。新科学入口和纯读尚待完整 source/argv 与真实输入绑定，不能把准备请求算作已经准入完整新求解。
 
-| 完整来源 | SHA256 |
-|---|---|
-| `public_actions_controller_parallel09_compact_metadata.py` | `e386755a591d9a519f16b674b69c4241246df5dad68ed2eab15da3a9bf29f130` |
-| `public_actions_followups_compact_metadata.py` | `3cb1e706ab43dac6e952ce00b41e83055112d2ee65edb37682d1f05e94f2ee3f` |
-| `rebuild_axisymmetric_so3_warm.py` | `561308ca74186ac8eeb302dc786b633f2f643a1f98896d0685691d06eec556a4` |
-| `so3_axisymmetric_reference.py` | `4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3` |
-| `.github/workflows/visible-larger-analytic-normal-20261127-09.yml` | `fa977985f600e6cb9bde664dcf14d7b0aebd5385fb73cd7dcdecab14881e26a0` |
+完整来源|SHA256
+-|-
+`public_actions_controller_parallel09_compact_metadata.py`|`e386755a591d9a519f16b674b69c4241246df5dad68ed2eab15da3a9bf29f130`
+`public_actions_followups_compact_metadata.py`|`3cb1e706ab43dac6e952ce00b41e83055112d2ee65edb37682d1f05e94f2ee3f`
+`rebuild_axisymmetric_so3_warm.py`|`561308ca74186ac8eeb302dc786b633f2f643a1f98896d0685691d06eec556a4`
+`so3_axisymmetric_reference.py`|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
+`.github/workflows/visible-larger-analytic-normal-20261127-09.yml`|`fa977985f600e6cb9bde664dcf14d7b0aebd5385fb73cd7dcdecab14881e26a0`
 
 09控制器19006 bytes，从已实际运行的08完整控制器仅改变自己的 HANDOFF 标记和显示编号；逆向替换逐字还原原体。科学命令生成、完整小卷、真实pull/README检查、非快进rebase重试、raw只留runner及完整队列消费函数不改。新控制器已作stdlib AST parse/compile；本机没有import任何科学模块。
 

@@ -139,9 +139,9 @@ The starting term is zero by actual orthogonality irrespective of the starting \
 
 The resulting closed strongly \(C^2\)-continuous small-phase surface has a signed normal product through .222 by compact stability from the initial bound .2222 in R1124, with \(D_0<7.384\). This stability uses all of the sphere for the fixed choices in (5) and a possibly shorter *common* phase interval. The lower fixed open rectangle retains diameter \(>1.99\). The already determined nonrigid upper \(J_1\) is untouched and retains its marked nonrigidity. The geometry on this one family can be listed by actual region:
 
-| Material piece | Full metric information in the assembled field |
-| --- | --- |
-| Original upper \(J_1\), its entire contiguous negative sleeve through \(u_3\), the shared flat wall, and lower pre-\(J_1\) negative region | All three rows exactly as before, with the same spatial fields and wall output |
+Material piece|Full metric information in the assembled field
+-|-
+Original upper \(J_1\), its entire contiguous negative sleeve through \(u_3\), the shared flat wall, and lower pre-\(J_1\) negative region|All three rows exactly as before, with the same spatial fields and wall output
 | Upper \(J_2\), lower \(J_1,J_2\) | In each, all rows exact on the complement of a fixed entrance sewing collar; on that collar the whole relative Gram operator is bounded by \(\epsilon|\tau|+C_\epsilon\tau^2\) |
 | Lower entire intervening negative zone including the \(\alpha=.5\) trough; upper and lower pulses' outgoing negative intervals through \(\alpha=.80\) | Exact in all three rows, with actual outgoing frame supplied by that preceding solved ring, no independent re-marking |
 | Both late annuli from \(u_c\) to the two actual disk cuts | The unit radial and mixed entries exactly match in the true reference ray charts. Both true hit functions are exact. The total area of each complete protector including its true upstream portion matches. The angular coefficient on these late annuli remains to be solved pointwise |

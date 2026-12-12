@@ -6,11 +6,11 @@ The [literal source](../scripts/20261210-gqrz-periodic/gqr_determinant.py) has 7
 
 On each line the offset and tangent come from the other linear period equation. The normalized line parameter covers $[-.975,.975]$ of the positivity half-chord at 81 cosine-spaced stations. Independent grids of 2048, 4096 and 8192 evaluated every bracket; candidate roots from the last grid were checked at 16384. Positive row and column scalings preserve determinant signs. At each numerical zero, the last right singular vector was unscaled before extracting $m$ and $\sigma$. The code also computes all quartic roots and the homogeneous-scaled residual at each stationary point. This is a floating-point diagnostic with finite bracketing.
 
-| Modes | Job | Artifact | JSON bytes | SHA-256 |
-|---|---|---|---:|---|
-| 4–6 | 148864300311 | 16361499083 | 14498 | 0a456247c013ed01a80e941823cb18773d80a684415d0f8e5f9225072f5d2445 |
-| 7–9 | 148864300808 | 16361437015 | 15941 | 7dce7ac35882e926e6492978f6e53c84db3d3dcb6ee86e554e03233167de174e |
-| 10–12 | 148864300827 | 16361601835 | 11433 | 7b6ec16e4d84f06d3d61f26c9a00844db8fd4060629996eaba538790614de629 |
+Modes|Job|Artifact|JSON bytes|SHA-256
+-|-|-|-:|-
+4–6|148864300311|16361499083|14498|0a456247c013ed01a80e941823cb18773d80a684415d0f8e5f9225072f5d2445
+7–9|148864300808|16361437015|15941|7dce7ac35882e926e6492978f6e53c84db3d3dcb6ee86e554e03233167de174e
+10–12|148864300827|16361601835|11433|7b6ec16e4d84f06d3d61f26c9a00844db8fd4060629996eaba538790614de629
 
 Each grid gave the same candidate counts $3,3,3,3,4,3,3,1,3$ for $n=4,\dots,12$, totaling 26. Eighteen returned negative $\sigma$. The remaining eight, indexed from zero within each mode, were $(4,1),(6,1),(7,1),(9,0),(9,1),(10,1),(12,0),(12,1)$.
 

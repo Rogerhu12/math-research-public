@@ -4,15 +4,15 @@
 
 In native meridian and longitude coordinates write the scalar second form as $(L,M,N)$ in the convention $L+2Mz+Nz^2$. Put $u=L/N$ and $v=M/N$. In each row the form is definite and the listed scalar function is strictly **increasing** with positive one-sided time derivatives on every time slab. A list of radii means one label per radius. Use the binary64 parameters of the code, with the disk radius obtained by multiplying the listed fraction by the physical chart radius. The disk derivatives are with respect to physical radius, including its scale.
 
-|Longitude|Chart|Radii|Increasing function|
-|---:|---|---|---|
-|.16|Shoulder|$.92 X,.99 X$|$u$|
-|.16|Disk|$.05,.30,.60,.92$|$u$|
-|.77|Shoulder|$.92 X,.99 X$|$v$|
-|.77|Disk|$.05,.30,.92$|$-v$|
-|1.32|Shoulder|$.92 X,.99 X$|$v$|
-|1.32|Shoulder|$.20$|$v-u$|
-|1.32|Disk|$.05,.30,.60,.92$|$-u$|
+Longitude|Chart|Radii|Increasing function
+-:|-|-|-
+.16|Shoulder|$.92 X,.99 X$|$u$
+.16|Disk|$.05,.30,.60,.92$|$u$
+.77|Shoulder|$.92 X,.99 X$|$v$
+.77|Disk|$.05,.30,.92$|$-v$
+1.32|Shoulder|$.92 X,.99 X$|$v$
+1.32|Shoulder|$.20$|$v-u$
+1.32|Disk|$.05,.30,.60,.92$|$-u$
 
 Indeed for the upper root $\zeta=-v+i\sqrt{u-v^2}$, these coordinates are $|\zeta|^2$ and $-\operatorname{Re}\zeta$. Strict increase rules out a repeated value, including visits on different time slabs. Continuity and piecewise analyticity give rectifiability. At the finitely many radial seams the two second jets agree throughout each clock segment, including their time derivatives. Strict inequalities on the compact slabs persist on small fixed material neighborhoods by continuity. One may shrink and move into an adjacent open cell to have arbitrary spatial smoothness as required for the waves.
 

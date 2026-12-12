@@ -10,10 +10,10 @@ This is the triangle inequality on the two physical material meridians. For a R1
 
 The directed integral uses R1836's actual meridian field and the entire $d\in[1.76,6.68]10^{-6}$ at boost $.004$. The $x$ step is $1/640$, with 4,096 angular intervals for the marked arc. The waist-to-oval excess over both available lengths has these strict lower bounds.
 
-| Pair | First endpoint | Last endpoint |
-|---|---:|---:|
-| $0,\pi$ | .033325 | .311676 |
-| $\pi/2,3\pi/2$ | .311553 | .033118 |
+Pair|First endpoint|Last endpoint
+-|-:|-:
+$0,\pi$|.033325|.311676
+$\pi/2,3\pi/2$|.311553|.033118
 
 For the full strip write $a_h,b_h$ for the first and second marked chord at time $h$. Both connector lengths increase with $x$, so their upper bounds at $.8$, namely $.413836$ and $.414019$, work throughout. The first waist chord is above $2.664023$ initially and below $1.336153$ finally. The second changes from $1.336$ to $2.664$. Thus $a_0-a_1>.5001$, $b_1-b_0>.49995$, $a_0/b_0>1.285$, and $a_1/b_1<.778$ whenever the quotients are defined. In an embedded ring the labeled pairs are distinct. Comparing these ratios, any affine map of the initial marked ring onto the final one must have singular-value ratio greater than $1.65$ on its span. The same bound holds for the upper divided by the lower chord dilation of any labeled bi-Lipschitz correspondence. Opposite chord changes follow without imposing any initial planar shape, choice of pose, or symmetry on the receivers.
 

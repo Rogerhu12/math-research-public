@@ -13,11 +13,11 @@ The derivative has zero integral over the circle: opposite waist points have opp
 
 Here are the full-time bounds produced by the same calculation. Each column is a uniform angular bound on the indicated scalar, in actual material coordinates.
 
-| Time | $\lvert A_t^2-A_0^2\rvert$ | $\lvert s_t^2-s_0^2\rvert$ | $\lvert \partial_q(s_t^2-s_0^2)\rvert$ | $\lvert \partial_q^2(s_t^2-s_0^2)\rvert$ |
-|---|---:|---:|---:|---:|
-| $[0,1/4]$ | $6.482\,10^{-11}$ | $1.091\,10^{-8}$ | $4.282\,10^{-7}$ | $1.914\,10^{-5}$ |
-| $[1/4,3/4]$ | $7.849\,10^{-11}$ | $3.932\,10^{-8}$ | $1.334\,10^{-6}$ | $5.178\,10^{-5}$ |
-| $[3/4,1]$ | $5.765\,10^{-11}$ | $1.839\,10^{-8}$ | $6.145\,10^{-7}$ | $2.384\,10^{-5}$ |
+Time|$\lvert A_t^2-A_0^2\rvert$|$\lvert s_t^2-s_0^2\rvert$|$\lvert \partial_q(s_t^2-s_0^2)\rvert$|$\lvert \partial_q^2(s_t^2-s_0^2)\rvert$
+-|-:|-:|-:|-:
+$[0,1/4]$|$6.482\,10^{-11}$|$1.091\,10^{-8}$|$4.282\,10^{-7}$|$1.914\,10^{-5}$
+$[1/4,3/4]$|$7.849\,10^{-11}$|$3.932\,10^{-8}$|$1.334\,10^{-6}$|$5.178\,10^{-5}$
+$[3/4,1]$|$5.765\,10^{-11}$|$1.839\,10^{-8}$|$6.145\,10^{-7}$|$2.384\,10^{-5}$
 
 [R2159](R2159-chartwise-coercivity-and-an-embedding-budget-for-refinements-of-the-fixed-fine-sphere.md) gives $s_t,s_0>.22777$. Hence $|s_t-s_0|<3.932\,10^{-8}/.45554$. Integrating the speed difference from the common base point along the shorter of the two angular arcs gives the position bound. Also $\kappa_\beta=\kappa_\gamma s_t/s_0$ in absolute value; R2217 gives $|\kappa_\beta|<3.022002$.
 

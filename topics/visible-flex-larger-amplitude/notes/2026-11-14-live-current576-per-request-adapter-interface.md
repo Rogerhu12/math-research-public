@@ -6,10 +6,10 @@
 
 ## 1. 两个新源
 
-| 文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| `computations/exact_20261114_live_current576_damped_system.py` | 28963 | `9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a` |
-| `computations/exact_20261114_live_current576_damped_chain_qr.py` | 21688 | `ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f` |
+文件|字节数|SHA-256
+-|-:|-
+`computations/exact_20261114_live_current576_damped_system.py`|28963|`9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a`
+`computations/exact_20261114_live_current576_damped_chain_qr.py`|21688|`ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f`
 
 前者公开 `LiveCurrent576System(snapshot_directory, expected_result_sha256, B=None)` 和 `LiveCurrent576ExactContext(system, kernel)`；后者是同步子程序。它们沿用第 61 轮 `695c2a56…` / `ac04842b…` 的全部科学路径，仅把固定 call1/旧 H/selected59 身份改为本次真实 protocol call 的身份。
 
@@ -62,12 +62,12 @@ python exact_20261114_live_current576_damped_chain_qr.py \
 
 四个新输出 schema 是：
 
-| 对象 | schema |
-|---|---|
-| result | `complete-native-live-current576-damped-square-root-direction-v1` |
-| input binding | `live-current-native576-complete-linear-system-binding-v1` |
-| 完整 direction checkpoint | `complete-native-live-current576-damped-direction-v1` |
-| array manifest | `complete-native-live-current576-damped-direction-arrays-v1` |
+对象|schema
+-|-
+result|`complete-native-live-current576-damped-square-root-direction-v1`
+input binding|`live-current-native576-complete-linear-system-binding-v1`
+完整 direction checkpoint|`complete-native-live-current576-damped-direction-v1`
+array manifest|`complete-native-live-current576-damped-direction-arrays-v1`
 
 原 `native_delta/native_direction_checkpoint/input_binding/array_manifest` 等 descriptor 字段和完整577方向仍保留。binding 明确含 `parent_anchor/current_request` 两字典、真实 snapshot result/context/manifest SHA、current state SHA、raw-array SHA、call/it/sequence、request H SHA。matrix identity definition 也包含本次 request/call，不把另一 call 的来源改标签复用。
 

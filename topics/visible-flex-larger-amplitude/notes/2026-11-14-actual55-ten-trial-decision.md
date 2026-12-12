@@ -8,18 +8,18 @@
 
 ## 实际试步
 
-|原alpha|原stage|rawCell/rawSegment|原退出类别|
-|---|---:|---|---|
-|1|14|0/7|momentum-guard-rejection|
-|1/2|14|0/7|momentum-guard-rejection|
-|1/4|16|0/6|momentum-guard-rejection|
-|1/8|19|0/6|momentum-guard-rejection|
-|1/16|23|0/6|momentum-root-solver-rejection|
-|1/32|28|0/5|momentum-guard-rejection|
-|1/64|28|0/5|momentum-guard-rejection|
-|1/128|28|0/5|momentum-guard-rejection|
-|1/256|28|0/5|momentum-guard-rejection|
-|1/512|28|0/5|momentum-guard-rejection|
+原alpha|原stage|rawCell/rawSegment|原退出类别
+-|-:|-|-
+1|14|0/7|momentum-guard-rejection
+1/2|14|0/7|momentum-guard-rejection
+1/4|16|0/6|momentum-guard-rejection
+1/8|19|0/6|momentum-guard-rejection
+1/16|23|0/6|momentum-root-solver-rejection
+1/32|28|0/5|momentum-guard-rejection
+1/64|28|0/5|momentum-guard-rejection
+1/128|28|0/5|momentum-guard-rejection
+1/256|28|0/5|momentum-guard-rejection
+1/512|28|0/5|momentum-guard-rejection
 
 九次为`momentum branch D/S/A rejected`，一次为`momentum Newton line search failed`。全部都在完整trial norm返回前退出；不能说已得到十个完整范数且均不下降。原循环最后保留`multiple-shooting line search failed at 0.04177307820740199`。
 

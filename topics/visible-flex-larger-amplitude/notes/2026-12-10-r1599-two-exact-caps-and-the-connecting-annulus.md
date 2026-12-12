@@ -12,9 +12,9 @@ The [joint space/time continuation](../scripts/r1511-explicit-outer/finite_rotat
 
 The [positive-stroke program](../scripts/r1511-explicit-outer/parabolic_caps_stroke.py) changes the physical cap data. It uses the two analytic disk isometries with independent phases, translates the upper pole by $4.71t$ and releases its three rotation variables. A quintic taper that vanishes through two derivatives preserves the real cap formulas. Corrections across the open annulus join both full material boundary circles. Relative integration preserves the initial position to roundoff. Both input spaces keep the real two- and three-mode fields, full spatial controls, and independent inclination corrections. The four frozen times are $.15,.40,.70,1$. Norms and curvatures below are sampled on independent grids, including the transition checks between these times.
 
-| Controls | Radial/angular training and audit grids per meridian piece | Steps at every time | Four terminal Gram defects | Final maximum curvature | Final minimum area ratio |
-|---:|---|---:|---|---:|---:|
-| 88 | $6\!\times\!16$, $22\!\times\!32$ | 9 | .053705, .185443, .381944, .604415 | .808434 | .637512 |
-| 166 | $8\!\times\!16$, $26\!\times\!32$ | 13 | .049872, .174327, .362919, .589109 | .973592 | .649784 |
+Controls|Radial/angular training and audit grids per meridian piece|Steps at every time|Four terminal Gram defects|Final maximum curvature|Final minimum area ratio
+-:|-|-:|-|-:|-:
+88|$6\!\times\!16$, $22\!\times\!32$|9|.053705, .185443, .381944, .604415|.808434|.637512
+166|$8\!\times\!16$, $26\!\times\!32$|13|.049872, .174327, .362919, .589109|.973592|.649784
 
 Every scheduled update was accepted. Both final pole chords equal $10.2021925010$, from $5.4921925010$ initially. The final absolute residuals in the radial, mixed and angular entries were $(.0239903,.0462297,.6010135)$ and $(.0257637,.0364251,.5872417)$. Across the four finite states, the cap Gram audits reached at most $1.73\,10^{-14}$. The displaced caps have the signed tube proved in R1599; these annulus positions still miss the common metric by a large margin. [Native coefficient archive and full grids](https://github.com/Rogerhu12/math-research-public/actions/runs/48565999048), SHA-256 <code>3a058087a7997a00eb9ff9940159f82fb20e3c2af867d31bf462f87c39eadd7e</code>.

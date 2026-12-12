@@ -12,18 +12,18 @@
 
 以下 SHA256 均由源码字节读取，未 import 科学模块。
 
-|源|SHA256|
-|---|---|
-|`exact_reference_tail_metric_adaptive.py`|`5d04728c4fe4059948e07feb63d1281846bde37300dc57ac34589466d2172759`|
-|`exact_reference_tail_relative_gram_interval.py`|`fd4cd58045e16a969c8c1be48468ab4c1a7be929ef9b95e2a9a24ca546176b2d`|
-|`exact_reference_tail_interval.py`|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`|
-|`fullclosed_relative_gram_interval.py`|`5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13`|
-|`gauss_observed_closed_gram.py`|`26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d`|
-|`exact_reference_tail_lift.py`|`2e0219c50543d859a9c649553bc4dde863df24daab26ffa75e5112baa4a90216`|
-|`positive_spectral_gram_weights.py`|`e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91`|
-|`positive_spectral_gram_hessian.py`|`29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4`|
-|`fullclosed_gauss_exact_tail_inequality_qp.py`|`b1b0725acffde7958d9a4ad245057ea243d4319bde15bd9a7778ade3b0f844e8`|
-|`fullclosed_point_cotangent_memory.py`|`029f581c74082e36fd37663192a0bb42a20ef595c324c1d4e1e8f85e1657c26e`|
+源|SHA256
+-|-
+`exact_reference_tail_metric_adaptive.py`|`5d04728c4fe4059948e07feb63d1281846bde37300dc57ac34589466d2172759`
+`exact_reference_tail_relative_gram_interval.py`|`fd4cd58045e16a969c8c1be48468ab4c1a7be929ef9b95e2a9a24ca546176b2d`
+`exact_reference_tail_interval.py`|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`
+`fullclosed_relative_gram_interval.py`|`5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13`
+`gauss_observed_closed_gram.py`|`26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d`
+`exact_reference_tail_lift.py`|`2e0219c50543d859a9c649553bc4dde863df24daab26ffa75e5112baa4a90216`
+`positive_spectral_gram_weights.py`|`e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91`
+`positive_spectral_gram_hessian.py`|`29e2cf8cf7e558168bec6cc90df662638d69da188770c17862a511352a0fb8b4`
+`fullclosed_gauss_exact_tail_inequality_qp.py`|`b1b0725acffde7958d9a4ad245057ea243d4319bde15bd9a7778ade3b0f844e8`
+`fullclosed_point_cotangent_memory.py`|`029f581c74082e36fd37663192a0bb42a20ef595c324c1d4e1e8f85e1657c26e`
 
 基本度量与谱目标分别沿用 [R657](R657-complete-closed-relative-Gram-and-same-scalar-enclosure.md)、[R660](R660-positive-spectral-Gram-blocks-and-maximum-control.md)、[R664](R664-positive-spectral-residual-Hessian-and-true-gradient-pullback.md)。新参考尾沿用 [R671](R671-exact-reference-tail-affine-lift.md)、[R674](R674-reference-tail-continuous-profile-and-same-angle-remainders.md)。本说明没有重证 [R655](R655-node-midpoint-blind-space-and-Gauss-control.md) 的欠观察核，也没有重做 [R676](R676-fixed-metric-refinement-and-complete-observation-transfer.md) 的精化转移。
 
@@ -299,13 +299,13 @@ role: metric_point
 
 最小独立适配器只需承担以下五项明确责任：
 
-|接口|准确输入与输出|不变条件|
-|---|---|---|
-|`locate_symbolic_point`|$(\alpha,\beta)$、原 cell hint → cell、准确宽度和 $u$ 分子/分母/盒|不用浮点近邻、clamp 或猜测代替符号位置|
-|`scalar_exact_point`|同 FullHold 点 → $a$ 及 $h,h',h'',f,f',f'',k,k',k''$ 九列、载体误差|九列独立于当前自由 $H$；原 scalar 不换|
-|`hermite_point_tables`|同一符号点 → 三阶输出乘六个端 jet 的权表|原 shared quintic 不重新拟合；旧观察权不改|
-|`angle_point_tables`|准确 $\phi/\pi$ → 全部角基底载体、误差与身份|不强制投到旧角 grid，不丢准确相位|
-|`RaggedMetricPoints`|固定点表 → `residual/jvp/vjp`|每次当前 core/$\rho$/转角/$H$ 重读；不隐含赋目标质量|
+接口|准确输入与输出|不变条件
+-|-|-
+`locate_symbolic_point`|$(\alpha,\beta)$、原 cell hint → cell、准确宽度和 $u$ 分子/分母/盒|不用浮点近邻、clamp 或猜测代替符号位置
+`scalar_exact_point`|同 FullHold 点 → $a$ 及 $h,h',h'',f,f',f'',k,k',k''$ 九列、载体误差|九列独立于当前自由 $H$；原 scalar 不换
+`hermite_point_tables`|同一符号点 → 三阶输出乘六个端 jet 的权表|原 shared quintic 不重新拟合；旧观察权不改
+`angle_point_tables`|准确 $\phi/\pi$ → 全部角基底载体、误差与身份|不强制投到旧角 grid，不丢准确相位
+`RaggedMetricPoints`|固定点表 → `residual/jvp/vjp`|每次当前 core/$\rho$/转角/$H$ 重读；不隐含赋目标质量
 
 构造位置时先在符号系数上相减，再求盒：
 

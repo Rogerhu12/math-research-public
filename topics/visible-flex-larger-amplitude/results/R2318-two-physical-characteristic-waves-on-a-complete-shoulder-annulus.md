@@ -17,14 +17,14 @@ For amplitude multiplier $\alpha$ and inverse integer winding $h$, use the trans
 
 Use the two times $a=5/256$, $b=.015225383132953851$. Designs I and II cover $[.306,1.461]$ with $d=.087$ and $(648,400),(1040,608)$ radial intervals and angular labels. III uses $[.74,1.451]$, $d=.061$, and $(760,544)$. The independent check uses 357 shifted radii with both ends added and 337 shifted longitudes around the full circle. The core omits both tapers. Errors are relative spectral maxima in ppb, curvature is the largest absolute principal value on the sampled annulus. The first correction in each row uses $\alpha=.5$. The last two columns show the core and full maxima at $\alpha=1$.
 
-|Design and time|Original core|Winding|Core|Full|Curvature|Full-strength core|Full-strength full|
-|---|---:|---:|---:|---:|---:|---:|---:|
-|I a|2.46258|2090|1.93721|10.72135|3.88034|7.77731|81.90517|
-|I b|2.61658|2085|1.99355|10.84739|3.88527|8.52318|81.63444|
-|II a|2.46258|2076|1.86462|11.11230|3.87976|8.30423|85.44276|
-|II b|2.61658|2050|1.99949|11.26797|3.88558|8.35806|89.23944|
-|III a|2.46267|2669|1.85674|10.74323|4.01476|5.51939|79.25605|
-|III b|2.61657|2649|1.96994|11.21278|4.03388|6.15520|84.23146|
+Design and time|Original core|Winding|Core|Full|Curvature|Full-strength core|Full-strength full
+-|-:|-:|-:|-:|-:|-:|-:
+I a|2.46258|2090|1.93721|10.72135|3.88034|7.77731|81.90517
+I b|2.61658|2085|1.99355|10.84739|3.88527|8.52318|81.63444
+II a|2.46258|2076|1.86462|11.11230|3.87976|8.30423|85.44276
+II b|2.61658|2050|1.99949|11.26797|3.88558|8.35806|89.23944
+III a|2.46267|2669|1.85674|10.74323|4.01476|5.51939|79.25605
+III b|2.61657|2649|1.96994|11.21278|4.03388|6.15520|84.23146
 
 The uncorrected whole maximum equals the original core value to the precision shown. Winding is the positive integer part of $1/(1.08\alpha L)$ with $L$ the largest nodal $\sqrt{2w}(C_1+C_2)/|\beta|$. The run also checks replacement factors $2,.54,.28$ and $\alpha=.2$. None of these comparisons is an interval enclosure over unresolved phases.
 

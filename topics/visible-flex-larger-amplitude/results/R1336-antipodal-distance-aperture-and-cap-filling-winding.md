@@ -14,10 +14,10 @@ In particular the entire first band has $\rho\ge.256926$ whenever the candidate 
 
 **Intrinsic lower bounds.** On an auxiliary annulus $a\le v\le b$ let $v$ range over $x\le v\le y$. Set $L_-=\int_a^x A$, $L_+=\int_y^b A$, and choose $r_{\min}$ below the minimum parallel radius in the auxiliary annulus. A curve joining $(v,q)$ to $(v,q+\pi)$ inside the annulus has total angular variation at least $\pi$. Any curve leaving the annulus uses at least $\min(L_-,L_+)$ before its first exit and the same lower bound after its last return; the two boundaries can differ. The annulus extends to the regular waist in the first row below. Consequently the full surface distance is at least $\min(2L_-,2L_+,\pi r_{\min})$.
 
-| Auxiliary annulus | Candidate latitude | Exact polynomial cells | Lower $L_-$ | Lower $L_+$ | Lower $r_{\min}$ | Certified distance exceeds |
-|---|---|---:|---:|---:|---:|---:|
-| $[0,.80]$ | $[.22369,.441]$ | 105 | .4036120049 | .6626208931 | .44431864 | .80722400 |
-| $[.025,.65]$ | $.3$ | 81 | .4982248847 | .6486540807 | .71002034 | .9964497 |
+Auxiliary annulus|Candidate latitude|Exact polynomial cells|Lower $L_-$|Lower $L_+$|Lower $r_{\min}$|Certified distance exceeds
+-|-|-:|-:|-:|-:|-:
+$[0,.80]$|$[.22369,.441]$|105|.4036120049|.6626208931|.44431864|.80722400
+$[.025,.65]$|$.3$|81|.4982248847|.6486540807|.71002034|.9964497
 
 Throughout the auxiliary annuli the R1324 profile equals its frozen shoulder ancestor. The verifier restores it and intersects the two endpoints and candidate latitudes with all radial spline and gate breaks. On a cell $[u,w]$, express $A=\sum a_j t^j,\ r=\sum b_jt^j$, $t=(v-u)/(w-u)$. Its exact meridian integral is $(w-u)\sum a_j/(j+1)$ and a valid radius lower bound is $b_0-\sum_{j\ge1}|b_j|$. The calculation uses exact rational arithmetic and even replaces $\pi$ by $3$ in the intrinsic distance estimate.
 

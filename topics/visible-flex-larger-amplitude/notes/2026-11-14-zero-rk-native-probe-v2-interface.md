@@ -16,11 +16,11 @@ v2 仅移除“有限 rounded determinant 等于零就终止”的新增 veto，
 
 ## 三个独立源
 
-| 文件 | SHA256 |
-| --- | --- |
-| `geometry_20261114_zero_rk_stage_initializer_v2.mjs` | `c6146b9566031ec636949f94bcbbe4b6fd051002bdb5949a6c70821e0d0c1879` |
-| `geometry_20261114_zero_rk_native_probe_v2.py` | `f30fa10b8b5d2261163bc74bacd7f2cc8354efb73b9f68680f3db50457662f09` |
-| `geometry_20261114_zero_rk_native_probe_v2_hook.mjs` | `612a6e995214e192f8eea2522eab12576a95e482f0efcef85c17685439b23cbd` |
+文件|SHA256
+-|-
+`geometry_20261114_zero_rk_stage_initializer_v2.mjs`|`c6146b9566031ec636949f94bcbbe4b6fd051002bdb5949a6c70821e0d0c1879`
+`geometry_20261114_zero_rk_native_probe_v2.py`|`f30fa10b8b5d2261163bc74bacd7f2cc8354efb73b9f68680f3db50457662f09`
+`geometry_20261114_zero_rk_native_probe_v2_hook.mjs`|`612a6e995214e192f8eea2522eab12576a95e482f0efcef85c17685439b23cbd`
 
 独立 initializer 仍导出 `createZeroRKStageInitializer(dn, options)`。新增可选 `options.onConstructionEvent`，仅传出诊断副本，不向原 `dn` 或私有构造数组写回。成功返回时，原 `stageBlock` / `predict` API 保留；身份另列有限零 determinant 的总数、首例和最小尺度化消去量。
 

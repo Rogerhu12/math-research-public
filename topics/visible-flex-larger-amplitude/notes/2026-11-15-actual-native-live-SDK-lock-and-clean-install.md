@@ -33,16 +33,16 @@
 
 原 `runtime-versions.json` 记录：
 
-|字段|实际值|
-|---|---|
-|Node|`v24.22.1`|
-|npm|`11.19.1`|
-|platform / architecture|`linux` / `x64`|
-|runner OS / architecture|`Linux` / `X64`|
-|runner image|`ubuntu26`|
-|runner image version|`20261111.196.1`|
-|V8|`13.6.233.17-node.58`|
-|OpenSSL|`3.5.9`|
+字段|实际值
+-|-
+Node|`v24.22.1`
+npm|`11.19.1`
+platform / architecture|`linux` / `x64`
+runner OS / architecture|`Linux` / `X64`
+runner image|`ubuntu26`
+runner image version|`20261111.196.1`
+V8|`13.6.233.17-node.58`
+OpenSSL|`3.5.9`
 
 完整 `process.versions` 已原样收入 literal readout；此处只列识别本次环境需要的项目。`runtime-versions.json` 为 **909 B**，SHA256 `4869327a0f2e373273968cff22fef7bb9d964f60bdf796255711057a0aa46500`。没有在本地另运行 Node/npm 去替换这些原值，也没有安装另一版本 npm。
 
@@ -50,11 +50,11 @@
 
 新 package 的唯一直接依赖为精确 `@actions/artifact: "2.3.2"`，`engines.node` 是精确 `24.22.1`，private 为 true。
 
-|原件|字节数|SHA256|
-|---|---:|---|
-|`package.json`|197|`3876fc4e5627d91624338ee976b4d101d40a58df58a6809b45912a9cd5fa001c`|
-|`package-lock.json`|128,535|`9451fd2e058f7c0334b233bfc3ffa7a11d81c812cd26f8d4d245eb9ca5a0a4e7`|
-|`lock-verification.json`|627|`bd74148e959361f22aae68f26715a7882275a2f07af23950d905d340c7705fef`|
+原件|字节数|SHA256
+-|-:|-
+`package.json`|197|`3876fc4e5627d91624338ee976b4d101d40a58df58a6809b45912a9cd5fa001c`
+`package-lock.json`|128,535|`9451fd2e058f7c0334b233bfc3ffa7a11d81c812cd26f8d4d245eb9ca5a0a4e7`
+`lock-verification.json`|627|`bd74148e959361f22aae68f26715a7882275a2f07af23950d905d340c7705fef`
 
 原 lock 的 `lockfileVersion` 为 **3**，除根包外有 **266** 个 `packages` 条目。完整解析全部条目后，version / 非空 integrity / `https://registry.npmjs.org/` resolved 字段缺项列表为空；这与原 producer 的 `entries_missing_required_registry_integrity: []` 一致。`packages_declaring_install_scripts` 原记录和完整 lock 中的 `hasInstallScript === true` 清单均为空。
 
@@ -89,10 +89,10 @@ npm ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.o
 
 实际安装包 metadata 为 `@actions/artifact` / `2.3.2`。producer 保留了该安装包的 package 和真实解析出的入口文件副本：
 
-|原安装对象的保存副本|字节数|SHA256|
-|---|---:|---|
-|`installed-sdk-package.json`|1,782|`0452d4f819353b9b92bcdac189fc3221d5c16ddf4bacba2ad8e4c23d238212b7`|
-|`installed-sdk-entrypoint.js`（原入口 basename `artifact.js`）|1,096|`1badcb30279b273f258ea73fabf9805d886225b0e74b62caa8cbec923890d271`|
+原安装对象的保存副本|字节数|SHA256
+-|-:|-
+`installed-sdk-package.json`|1,782|`0452d4f819353b9b92bcdac189fc3221d5c16ddf4bacba2ad8e4c23d238212b7`
+`installed-sdk-entrypoint.js`（原入口 basename `artifact.js`）|1,096|`1badcb30279b273f258ea73fabf9805d886225b0e74b62caa8cbec923890d271`
 
 真实模块导出包括 `DefaultArtifactClient`；它的类型为 function，`new sdk.DefaultArtifactClient()` 和对应 `instanceof` 检查成功。原 `constructor-check.json` 为 **1,008 B**，SHA256 `781991e893e2835aa19d93e41bc7daa1277c8580821d5d80be835f872ea7e1b8`。
 
@@ -108,10 +108,10 @@ npm ci --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.o
 
 主要原结果：
 
-|原件|字节数|SHA256|
-|---|---:|---|
-|`build-result.json`|4,948|`f75b426f0b8929a21c953b28c09b6f9182845ee8b355f67991c36ce0a7ad8465`|
-|`build-output-manifest.json`|3,409|`5c9e69d1bd7994d450501c5dfe9883a310bc4e33890f11cfdec45b206aac1bf9`|
+原件|字节数|SHA256
+-|-:|-
+`build-result.json`|4,948|`f75b426f0b8929a21c953b28c09b6f9182845ee8b355f67991c36ce0a7ad8465`
+`build-output-manifest.json`|3,409|`5c9e69d1bd7994d450501c5dfe9883a310bc4e33890f11cfdec45b206aac1bf9`
 
 伴随交付：
 

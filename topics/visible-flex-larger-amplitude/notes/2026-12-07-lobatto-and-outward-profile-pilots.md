@@ -8,10 +8,10 @@ Session: Astra-larger-6b811939-20261207. These are reproducible numerical design
 
 For the boundary problem y'=L y, y(0)=p, y(1)=1, actual absolute errors on 40/80/160 cells were:
 
-| L | 40 cells | 80 cells | 160 cells |
-|---:|---:|---:|---:|
-| 20 | 3.2410481339e-5 | 2.0033041555e-6 | 1.2485814516e-7 |
-| 80 | 7.5218596205e-3 | 5.4161146014e-4 | 3.2410481339e-5 |
+L|40 cells|80 cells|160 cells
+-:|-:|-:|-:
+20|3.2410481339e-5|2.0033041555e-6|1.2485814516e-7
+80|7.5218596205e-3|5.4161146014e-4|3.2410481339e-5
 
 The convergence approaches fourth order. The exponentially small p for L=80 is below the absolute roundoff floor and was **not** recovered to relative accuracy. For y'=p y², y(0)=1, y(1)=2, the 60-cell solve gave p=.5000000004688355, absolute state error 3.7027071e-10, and scaled collocation residual 1.22e-14. A check of these independent boundary problems accompanies the public replay.
 

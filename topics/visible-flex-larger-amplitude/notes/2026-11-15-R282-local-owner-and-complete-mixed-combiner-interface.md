@@ -6,10 +6,10 @@
 
 ## 1. 两源与依赖边界
 
-| 新源 | 职责 |
-|---|---|
-| geometry_20261115_local_cuff_cross_gram_owner.py | 从同一 ExactFiniteField 的完整 collar、共享 B 和原 marker 定义形成有理常数；对真实空间—相位闭叶验证共同材料图 |
-| geometry_20261115_local_mixed_phase_cover.py | 继承原 mixed 输入 binding 和完整 rank；两 RP1 根域与全部空间闭区间 DFS；保原 R281 OR，完整记录未决叶与未访问 rank |
+新源|职责
+-|-
+geometry_20261115_local_cuff_cross_gram_owner.py|从同一 ExactFiniteField 的完整 collar、共享 B 和原 marker 定义形成有理常数；对真实空间—相位闭叶验证共同材料图
+geometry_20261115_local_mixed_phase_cover.py|继承原 mixed 输入 binding 和完整 rank；两 RP1 根域与全部空间闭区间 DFS；保原 R281 OR，完整记录未决叶与未访问 rank
 
 两个入口实际计算的入口均要求 GITHUB_ACTIONS=true 且 GITHUB_REPOSITORY=Rogerhu12/math-research-public。科学依赖在这一条件之后才加载。本次没有 import 两新源或其科学依赖来执行任何函数。
 
@@ -127,12 +127,12 @@ code-directory 默认新入口所在 computations 目录，也可显式给出该
 
 入口输出 result.json、input-binding.json；完整可重算数据统一置于 large-arrays/：
 
-| 文件 | 内容 |
-|---|---|
-| complete-collar-coefficients.json.gz | 同场完整实/虚/Cartesian/power 系数、准确 B、原 inner FFT 身份 |
-| local-cuff-constants.json.gz | 全频率上界、两侧全部常数尝试和实际严格余量 |
-| complete-space-phase-responsibility.jsonl.gz | 全部 rank 根域、真实空间球/原相位目录、每次 split、所有终端叶和 pair-end |
-| actual-used-FFT-node-identities.json | 本次实际懒读节点对原准确场的逐项身份结果 |
+文件|内容
+-|-
+complete-collar-coefficients.json.gz|同场完整实/虚/Cartesian/power 系数、准确 B、原 inner FFT 身份
+local-cuff-constants.json.gz|全频率上界、两侧全部常数尝试和实际严格余量
+complete-space-phase-responsibility.jsonl.gz|全部 rank 根域、真实空间球/原相位目录、每次 split、所有终端叶和 pair-end
+actual-used-FFT-node-identities.json|本次实际懒读节点对原准确场的逐项身份结果
 
 catalog 的空间 key 包含准确空间范围、实际区间精度和平方根精度。计数器区分原整 cell 复用、真正新子 cell 求值与空间—相位节点数。预算停止的未决 stack 与未访问 suffix 都保，不从少量例子推完整性。
 

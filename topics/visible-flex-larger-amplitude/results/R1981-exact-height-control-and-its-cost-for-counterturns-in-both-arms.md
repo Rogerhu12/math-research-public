@@ -67,23 +67,23 @@ $$
 $$
 by squaring and testing a quadratic on the positive quadrant. The numerical filter uses a tolerance of $10^{-7}$ at the samples. It does not test the other normal cones.
 
-| q | Geometric screen | Also local filter | Smallest area | Smallest area with $m>.15$ |
-|---:|---:|---:|---:|---:|
-|.06|5218|2930|201.159|205.615|
-|.11|7462|4432|203.361|207.171|
-|.16|13140|9131|204.563|208.464|
-|.21|24865|18480|205.708|210.224|
-|.26|27749|18110|207.889|211.528|
-|.31|28328|15159|208.904|212.682|
-|.36|28461|11988|210.416|213.933|
-|.41|28005|9626|211.169|214.561|
-|.46|26947|7800|211.721|214.750|
-|.51|25509|5837|211.804|214.769|
-|.56|22776|3738|211.233|214.733|
-|.61|16439|1539|210.959|214.856|
-|.64|10770|442|211.193|214.816|
-|.655|6033|93|210.890|214.558|
-|.665|2107|3|211.085|none|
+q|Geometric screen|Also local filter|Smallest area|Smallest area with $m>.15$
+-:|-:|-:|-:|-:
+.06|5218|2930|201.159|205.615
+.11|7462|4432|203.361|207.171
+.16|13140|9131|204.563|208.464
+.21|24865|18480|205.708|210.224
+.26|27749|18110|207.889|211.528
+.31|28328|15159|208.904|212.682
+.36|28461|11988|210.416|213.933
+.41|28005|9626|211.169|214.561
+.46|26947|7800|211.721|214.750
+.51|25509|5837|211.804|214.769
+.56|22776|3738|211.233|214.733
+.61|16439|1539|210.959|214.856
+.64|10770|442|211.193|214.816
+.655|6033|93|210.890|214.558
+.665|2107|3|211.085|none
 
 The closest sampled unrestricted pair to $(204.93092,114.20490)$ at $.06$, weighting the curvature error by three before taking the Euclidean norm, was approximately $(205.13991,114.20973)$. At $.46$ this rose to $(212.25217,115.01124)$. These pairs have long flats .10830 and .00604 to five places. At $.665$ the closest surviving pair used reverse angle .00732. No continuous search or lower bound over the parameter ranges follows from the samples.
 

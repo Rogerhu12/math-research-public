@@ -21,14 +21,14 @@ B及14个 root 输出。两份回执在 B 上有重叠，本附记只计一次�
 
 ## 2. 已核范围
 
-| 原件类别 | 本次已保存的字节核范围 |
-|---|---|
-| domain operator | 181个 NPZ、1168个 NPY 数组；压缩文件、成员dtype/shape及原数组字节SHA均匹配 |
-| 完整20组 B/Gamma/Pi | 所有分块按原顺序重组后的完整数组 SHA 匹配；完整原 beta、scale、base及端点捕获身份保留 |
-| condensed QP arrays | 103个 NPZ、103个 NPY；42个完整引用对应38个不同完整数组，所有分块齐全并重组核SHA |
-| collocation observer | 14份原报告，原 finite、residual bytes、collocation bytes 的 unchanged 标志全部为真 |
-| midpoint observer | 12个原 NPZ、36个 NPY；全部在原模型中有描述器，文件SHA及原数组身份绑定，保留NaN原bits |
-| root / affine / recovery | 14个原 raw文件、共377613808 B，原shape/dtype/size/rawSHA全部匹配producer描述器 |
+原件类别|本次已保存的字节核范围
+-|-
+domain operator|181个 NPZ、1168个 NPY 数组；压缩文件、成员dtype/shape及原数组字节SHA均匹配
+完整20组 B/Gamma/Pi|所有分块按原顺序重组后的完整数组 SHA 匹配；完整原 beta、scale、base及端点捕获身份保留
+condensed QP arrays|103个 NPZ、103个 NPY；42个完整引用对应38个不同完整数组，所有分块齐全并重组核SHA
+collocation observer|14份原报告，原 finite、residual bytes、collocation bytes 的 unchanged 标志全部为真
+midpoint observer|12个原 NPZ、36个 NPY；全部在原模型中有描述器，文件SHA及原数组身份绑定，保留NaN原bits
+root / affine / recovery|14个原 raw文件、共377613808 B，原shape/dtype/size/rawSHA全部匹配producer描述器
 
 domain与两份基线报告共同钉住 B 模型
 `e6928853c2a125212dc4909a3b2fefada07e7320d23ee0d4817634afec89d511`。

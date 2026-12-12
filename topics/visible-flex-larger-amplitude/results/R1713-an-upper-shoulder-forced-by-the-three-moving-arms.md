@@ -145,11 +145,11 @@ Here are error allowances for reproducing that first bound. Use binary64 with ro
 
 All three runs used the native Ubuntu runner with source named `four.cpp` and `g++ -std=c++17 -O3 -o four four.cpp`, followed by `./four | tee four.txt`. Each source includes all parameters, subsidiary mesh sweeps and diagnostic extremizers. The output fingerprints here identify the small native raw streams before any rounding.
 
-| Calculation | Native run / job | SHA-256 of four.txt |
-|---|---|---|
-| [Triples of radii](../scripts/r1713-radius-triples.cpp) | [48691140159 / 149666533713](https://github.com/Rogerhu12/math-research-public/actions/runs/48691140159/job/149666533713) | `e9bc9dc09b590f52377ce86bfee077565ebfecc5e70f11c8bb72fd8099565a85` |
-| [Coupled normals](../scripts/r1713-adjacent-normals.cpp) | [48692208614 / 149670213935](https://github.com/Rogerhu12/math-research-public/actions/runs/48692208614/job/149670213935) | `1db2912ce59a7ea74ce96e8b1987f3b06ed7f8824e128435c959f5e7c0968397` |
-| [Ruling contact](../scripts/r1713-ruling-contact.cpp) | [48692823294 / 149672319421](https://github.com/Rogerhu12/math-research-public/actions/runs/48692823294/job/149672319421) | `7cd620cf52c63077e916f5e19dfccefd36dd064df24d947e6361cc2573418253` |
+Calculation|Native run / job|SHA-256 of four.txt
+-|-|-
+[Triples of radii](../scripts/r1713-radius-triples.cpp)|[48691140159 / 149666533713](https://github.com/Rogerhu12/math-research-public/actions/runs/48691140159/job/149666533713)|`e9bc9dc09b590f52377ce86bfee077565ebfecc5e70f11c8bb72fd8099565a85`
+[Coupled normals](../scripts/r1713-adjacent-normals.cpp)|[48692208614 / 149670213935](https://github.com/Rogerhu12/math-research-public/actions/runs/48692208614/job/149670213935)|`1db2912ce59a7ea74ce96e8b1987f3b06ed7f8824e128435c959f5e7c0968397`
+[Ruling contact](../scripts/r1713-ruling-contact.cpp)|[48692823294 / 149672319421](https://github.com/Rogerhu12/math-research-public/actions/runs/48692823294/job/149672319421)|`7cd620cf52c63077e916f5e19dfccefd36dd064df24d947e6361cc2573418253`
 
 The first exploration kept two consecutive radius bins, tested a triple against tangent planes at the middle sample and allowed saving length by skipping a point on alternating subchains. At $D=2.85,n=28$ with width $.0018$ the full shoulder estimate was still $3.7209219457217$ at $\lambda=1.65$. The rows labelled by a zero shoulder switch are separate level-only diagnostics. The second exploration incorporated (3) but only fixed one interior point per end. At $D=2.85,n=26$ and widths $.0016,.032$ it still gave $3.4281257614168$ at $\lambda=.85$. Neither exploratory estimate is used for the proof. In the final bound the extra straight ruling inside the given arms controls the adjacent turn.
 

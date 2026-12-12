@@ -18,12 +18,12 @@ on the shoulders and agrees with the original metric on the marked caps. The two
 
 For each angular frequency, the driver fits both chart displacements against all three linearized tensor entries. It then fits localized amplitudes and the two radial metric profiles by active cuts and compares the complete nonlinear matrices. Inverse chart points on three grids come from the authenticated signed packet evaluator. A separate final audit samples irregular material positions by starting at native Cartesian parameters, pushing them through the actual R1330 chart and reevaluating $A,R_*$ at the new material radius directly from the packet. The starting chart and metric controls are all zero. No state or sampled grid is stored in Git.
 
-| Sample | Zero controls | Fitted chart and metric |
-|---|---:|---:|
-| Training $195\times97$ | .0038187755144 | .0037569943593 |
-| Training $251\times145$ | .0038211559352 | .0037569943593 |
-| Independent $297\times193$ | .0038159092603 | .0038034797504 |
-| Independent native 137475 points | .0038188840884 | .0037996544498 |
+Sample|Zero controls|Fitted chart and metric
+-|-:|-:
+Training $195\times97$|.0038187755144|.0037569943593
+Training $251\times145$|.0038211559352|.0037569943593
+Independent $297\times193$|.0038159092603|.0038034797504
+Independent native 137475 points|.0038188840884|.0037996544498
 
 For the measured state the numerical payload hash (names and little-endian C-order words of `p,ac,bc,modes`) is `fcd10e4ba9b5a833e5be0ecb7550d67eab7116ddbb3c4a84d7362f0c9800ade1`. This excludes run-specific file paths in the local archive. The final full-circle chart check treats every saved binary64 coefficient as an exact dyadic number. The mathematical chart uses the exact products of the radial spline and band coefficients; the target multipliers likewise use the exact dyadic scaling represented by binary64 .0038. Floating-point point evaluations approximate those functions. On each common radial knot interval it bounds each spline and its derivative by the supporting control points, applies the product rule to each angular amplitude, and sums absolute Fourier coefficients. It gives
 \[

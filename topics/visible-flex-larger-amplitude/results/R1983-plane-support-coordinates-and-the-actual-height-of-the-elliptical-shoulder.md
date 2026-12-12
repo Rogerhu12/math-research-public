@@ -19,18 +19,18 @@ Let $v=|F_\theta|$, $r=\int v\,d\theta/(2\pi)$ and $Q=r^{-1}\int_0^\theta v\,d\t
 
 Both budgets used the actual Cartesian position, full two-jet, curvatures and an independent inverse arc register on a refined grid. The last differentiated-position errors are listed in meridian, mixed and angular order. The allowed maximum iterations were $75+75$ and $85+85$; each stage ran to its recorded optimizer termination.
 
-|Word|Iterations taken|Refined three metric errors|Largest refined absolute curvature|Worst radius minus target distance to pole|
-|---|---:|---|---:|---:|
-|mirror|57 + 53|1.42355, .87116, .04562|24.98603|.48405|
-|free|22 + 1|1.71085, .97030, .05569|5.31891|.54770|
+Word|Iterations taken|Refined three metric errors|Largest refined absolute curvature|Worst radius minus target distance to pole
+-|-:|-|-:|-:
+mirror|57 + 53|1.42355, .87116, .04562|24.98603|.48405
+free|22 + 1|1.71085, .97030, .05569|5.31891|.54770
 
 The upper-chart height in the literal producer was $z=.12+\mathrm{up}(s-.90)$, where $\mathrm{up}(x)=x$ at $x\le0$. Thus its first rim is at $-.78$ and the corrected height is $z+.90$. All functions of $F_s,F_\theta,F_{ss},F_{s\theta},F_{\theta\theta}$ and the angular re-registration are exactly preserved by this translation. In particular both curvature failures and all three local metric failures also apply to the intended corrected placements of the same controls. The original support, radius and height terms in the fitting objective used the displaced geometry. Their numbers cannot be credited to the intended whole shell, and the minimizers remain those of the recorded objective. The corrected input reuses the exact returned coefficient arrays.
 
 Run 48784240651 completed mirror job 149980321657 and free job 149980322170. At its recorded head, `.github/workflows/larger-6b811939-long-ellipse-complete-shoulder.yml` contains the entire `ELLIPSE_GENUINE` source, the version pins and the two parameter words.
 
-|Word|Output|Bytes|SHA-256|
-|---|---|---:|---|
-|mirror|ellipse-shoulder.json|2923|25d6530340cc35f305aa65636581d605c51f137e7ee81a303f673a7046dec9e8|
-|mirror|ellipse-shoulder.npz|1374|d4fcd5ef304553d9ff244b0fbea535865d18ab52d35d7827f0333dff48b31494|
-|free|ellipse-shoulder.json|2925|3120901cf8edee4c0410cbbbfddedbe602623ca42486124c8ec6ebe13e055493|
-|free|ellipse-shoulder.npz|2676|ecc78c3aebfb1950e834907b520c904efc480f1b2ef29b9e3980605934044d84|
+Word|Output|Bytes|SHA-256
+-|-|-:|-
+mirror|ellipse-shoulder.json|2923|25d6530340cc35f305aa65636581d605c51f137e7ee81a303f673a7046dec9e8
+mirror|ellipse-shoulder.npz|1374|d4fcd5ef304553d9ff244b0fbea535865d18ab52d35d7827f0333dff48b31494
+free|ellipse-shoulder.json|2925|3120901cf8edee4c0410cbbbfddedbe602623ca42486124c8ec6ebe13e055493
+free|ellipse-shoulder.npz|2676|ecc78c3aebfb1950e834907b520c904efc480f1b2ef29b9e3980605934044d84

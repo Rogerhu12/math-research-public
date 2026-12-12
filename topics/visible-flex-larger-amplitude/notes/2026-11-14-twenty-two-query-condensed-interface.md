@@ -25,12 +25,12 @@ control、原权重定义、原实际merit、全部域检查、17档回溯和原
 
 ## 2. 新源及冻结身份
 
-|新独立文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_twenty_two_query_domain_operator.py`|32106|`083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0`|
-|`geometry_20261114_twenty_two_query_condensed_warm.py`|42120|`2b01d4384f312a435b4e00feb9296c93a15aebe063a29fe9c588ac230aaf867a`|
-|`geometry_20261114_twenty_two_query_condensed_response.py`|2619|`08f8343b56b1f000ec2439b3d3d949260b26a3da5ad1dc6820788a1fd45be481`|
-|`geometry_20261114_twenty_two_query_collocation_observer_warm.py`|16728|`240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa`|
+新独立文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_twenty_two_query_domain_operator.py`|32106|`083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0`
+`geometry_20261114_twenty_two_query_condensed_warm.py`|42120|`2b01d4384f312a435b4e00feb9296c93a15aebe063a29fe9c588ac230aaf867a`
+`geometry_20261114_twenty_two_query_condensed_response.py`|2619|`08f8343b56b1f000ec2439b3d3d949260b26a3da5ad1dc6820788a1fd45be481`
+`geometry_20261114_twenty_two_query_collocation_observer_warm.py`|16728|`240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa`
 
 冻结21-query四源一字不改。新domain绑定原21domain
 `0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`；
@@ -62,16 +62,16 @@ left分数仍为`0.17267316464601146`，midpoint分数为0.5。
 新增left484使原mid查询的typed索引整体后移一位；所有索引从当前
 `QUERY_SPECS`重建，不沿用旧21行号。
 
-|对象|新22-query身份|
-|---|---|
-|完整未知量|原236036个缩放坐标|
-|不等式模型行数|`22×2048 = 45056`|
-|唯一捕获cell|16个；原唯一完整A/J构造中的只读捕获|
-|实际查询端点|nodes466–486，共21节点|
-|实际B列并集|21个338维物理节点及3个control，共7101列|
-|R270声明连续局部布局|同nodes466–486及3个control，共7101列|
-|当前零布局列|无；`zero_layout_indices`为空int64数组|
-|原C可修正支持|nodes471–482及3个control，共4059列|
+对象|新22-query身份
+-|-
+完整未知量|原236036个缩放坐标
+不等式模型行数|`22×2048 = 45056`
+唯一捕获cell|16个；原唯一完整A/J构造中的只读捕获
+实际查询端点|nodes466–486，共21节点
+实际B列并集|21个338维物理节点及3个control，共7101列
+R270声明连续局部布局|同nodes466–486及3个control，共7101列
+当前零布局列|无；`zero_layout_indices`为空int64数组
+原C可修正支持|nodes471–482及3个control，共4059列
 
 原21模型为保持R270连续布局而保留了node484的338个零B列。新增
 left484使用真实端点484、485，原J/P捕获现在包含node484，因此它的B
@@ -140,13 +140,13 @@ outside等于原raw方向。
 
 首次父场严格为实际68原warm/status：
 
-|字段|原身份|
-|---|---|
-|science run/source|`43653811809` / `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14`|
-|parent schema|`exact-constraint-twenty-one-query-condensed-complete-H-warm-v1`|
-|原压缩warm|4827392B，`3f45b939752cbe338ab5037a481ee2639b40783950ca4664d23c8ff168f4d535`|
-|原JSON status|2007513B，`f4de267f1630201fb077b9d6245016760868f9a20a5b4624db08e780ce2f90e9`|
-|公开status gzip|242383B，`4ce10967f799b887540049617bfa16b59d171dd0019396906d6dde628450365c`|
+字段|原身份
+-|-
+science run/source|`43653811809` / `9ad4c5d56a85ba952d6e9a538c49fbd3aae4fa14`
+parent schema|`exact-constraint-twenty-one-query-condensed-complete-H-warm-v1`
+原压缩warm|4827392B，`3f45b939752cbe338ab5037a481ee2639b40783950ca4664d23c8ff168f4d535`
+原JSON status|2007513B，`f4de267f1630201fb077b9d6245016760868f9a20a5b4624db08e780ce2f90e9`
+公开status gzip|242383B，`4ce10967f799b887540049617bfa16b59d171dd0019396906d6dde628450365c`
 
 公开路径为
 `notes/public-actions-43653811809-1-condensedqp/twenty-one-condensed-warm/`。

@@ -20,10 +20,10 @@ The Gram kernel checks the actual polar and waist Fourier coefficient conditions
 
 The unchanged directed kernels of R1361 checked this archive under its own SHA. The shoulder metric is intersected with every Cartesian cell. The disk uses exact division of the polar derivatives at the first cell. The two positive semidefinite inequalities test the relative Gram operator on all radial Bernstein controls at 4096 angular nodes. Each polarized quadratic trigonometric polynomial has degree at most 256. The R1360 angular extremum factor and outward arithmetic allowance used in R1361 apply at this same degree and grid. The reported peaks are diagnostics of those tests. The certified threshold is $10^{-6}$.
 
-| Chart | Physical intervals | Gram tests across intersections | Peak Gram diagnostic | Passing normal-tube leaves |
-|---|---:|---:|---:|---:|
-| Shoulder | 1520 | 1559 | $5.981437802933184\times10^{-7}$ | 1520 |
-| Disk | 280 | 280 | $8.354596745321907\times10^{-12}$ | 289 |
+Chart|Physical intervals|Gram tests across intersections|Peak Gram diagnostic|Passing normal-tube leaves
+-|-:|-:|-:|-:
+Shoulder|1520|1559|$5.981437802933184\times10^{-7}$|1520
+Disk|280|280|$8.354596745321907\times10^{-12}$|289
 
 Every list of unresolved cells was empty. The four local full-log SHA-256 values, in the order shoulder Gram, disk Gram, shoulder geometry and disk geometry, are `0e277580b2bb94d724c7697e2079653a83106c4f498748a9bf71740a80079d8b`, `e48deb8a866385c15504e913cd5166092c292c74bf556294e10b148a36dcab5a`, `23bc450f2ba414028f3a42ac63d4eecfb85a8b063762747c4afb695ac249f40f`, and `3e44f0c3719169234a667cc6cd2db798becec0bedf8015a8e18ef62a6c060fb5`. These are the actual local complete-range executions on 2026-12-07 (Asia/Taipei). The [public replay workflow](../../../.github/workflows/visible-larger-6b811939-closed36.yml) regenerates the inputs and checks the archive it creates under its own SHA; the actual public replay is recorded below.
 

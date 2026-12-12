@@ -22,12 +22,12 @@
 
 ## 完整文件身份
 
-| 原路径（相对课题） | bytes | SHA256 | Git blob |
-|---|---:|---|---|
-| results/R767-preloaded-negative-tracks-and-rigid-cap-meridian-bridge.md | 22170 | 72e8b2bd9232ca0ccb9d2ecfd23ac128a1fe6627eba817e2bec66fb87a1b9553 | 5b5c2218af255e976fdf6480ab020683a40622dd |
-| scripts/resume_20261126/r767_negative_track_profile.py | 4051 | c990caa58fd70ab2c533d512ef9f96d4de7c5e6a200f3b1eb0d471267472256f | b907e29524214c2ff6e952691225905b8de034b0 |
-| scripts/resume_20261126/r767_preloaded_cap_atlas.py | 4615 | 2e108b7e533875da65e01abfc670c0e354801985c249646f33b3d2df2fcd80fe | 0864bee97ae9bcaeab5215ab4f1a8a67ac47b1d5 |
-| scripts/resume_20261126/r767_closed_meridian_bridge.py | 8071 | 3870aa6ad9a1e0f56052a9f783a178742894bf8629153794433fb6fbc7a489e3 | 8e706b78e4a09946767577441daf0c0c8c33d2c9 |
-| results/R768-non-even-closed-meridian-moment-polarizations.md | 9389 | 109bf8f82c934028eb68020e4a95bda627643baf0e3a7ae9e953d21a09fd7851 | 0e120530752988052ab993c360fc2baebeaae63f |
+原路径（相对课题）|bytes|SHA256|Git blob
+-|-:|-|-
+results/R767-preloaded-negative-tracks-and-rigid-cap-meridian-bridge.md|22170|72e8b2bd9232ca0ccb9d2ecfd23ac128a1fe6627eba817e2bec66fb87a1b9553|5b5c2218af255e976fdf6480ab020683a40622dd
+scripts/resume_20261126/r767_negative_track_profile.py|4051|c990caa58fd70ab2c533d512ef9f96d4de7c5e6a200f3b1eb0d471267472256f|b907e29524214c2ff6e952691225905b8de034b0
+scripts/resume_20261126/r767_preloaded_cap_atlas.py|4615|2e108b7e533875da65e01abfc670c0e354801985c249646f33b3d2df2fcd80fe|0864bee97ae9bcaeab5215ab4f1a8a67ac47b1d5
+scripts/resume_20261126/r767_closed_meridian_bridge.py|8071|3870aa6ad9a1e0f56052a9f783a178742894bf8629153794433fb6fbc7a489e3|8e706b78e4a09946767577441daf0c0c8c33d2c9
+results/R768-non-even-closed-meridian-moment-polarizations.md|9389|109bf8f82c934028eb68020e4a95bda627643baf0e3a7ae9e953d21a09fd7851|0e120530752988052ab993c360fc2baebeaae63f
 
 三源的父r740_rolled_disk_seed.py和r742_tilted_disk_two_jets.py按原已发布完整件保留。全部公式/原材料区间/初参数/限制见以上完整文件；未用摘要代替原源，也未为本解析结果进行本地科学计算。新46尚无触发/run/PID/实际读数，相关身份须由之后真实返回再登记。

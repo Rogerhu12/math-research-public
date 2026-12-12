@@ -10,11 +10,11 @@
 加8MID的typed行序、49152行维数及新增left-RMS485的范围说明。
 运输、原报告摘录、父场绑定、错误保全及其他33个函数的AST均相同。
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `root_20261114_read_completed_twenty_four_prefix.py` | 50285 | `1aa4da4e721aa12a9f4d6257e3a6b6a7b328059de217ba42268d73a018e9828c` |
-| `root_20261114_read_completed_twenty_four_prefix.py.diff` | 8166 | `999fb3421dc2c5889a95cd68ddcfb44951dcb09f1dfb7b2d5f553b408afd6672` |
-| `twenty-four-completed-reader-static-check.json` | 3151 | `b7a2f0d2c6b298d5fed982c5aff15dc11785218aec5d913dc233758f0dfd1c1b` |
+文件|字节数|SHA256
+-|-:|-
+`root_20261114_read_completed_twenty_four_prefix.py`|50285|`1aa4da4e721aa12a9f4d6257e3a6b6a7b328059de217ba42268d73a018e9828c`
+`root_20261114_read_completed_twenty_four_prefix.py.diff`|8166|`999fb3421dc2c5889a95cd68ddcfb44951dcb09f1dfb7b2d5f553b408afd6672`
+`twenty-four-completed-reader-static-check.json`|3151|`b7a2f0d2c6b298d5fed982c5aff15dc11785218aec5d913dc233758f0dfd1c1b`
 
 交付目录为`/tmp/visible-larger-twenty-four-readback/`。完整diff相对
 冻结`root_20261114_read_completed_twenty_three_prefix.py`，50265B，SHA
@@ -52,10 +52,10 @@ dtype/shape、原字节序列化和SHA核验；不执行RHS、J、ODE、边界�
 
 首次24计算的父场是实际74：
 
-| 父原件 | 原字节SHA256 |
-|---|---|
-| `warm-001.json.gz` | `204b208393218923f8abf9a36b6f03d29306409155447f561b2c2f4c373001a3` |
-| 解码后原`driver-status.json` | `09d944723fb6be152e90ba283fc44d33d455f1a52bc73787a329fcdc7d97ea73` |
+父原件|原字节SHA256
+-|-
+`warm-001.json.gz`|`204b208393218923f8abf9a36b6f03d29306409155447f561b2c2f4c373001a3`
+解码后原`driver-status.json`|`09d944723fb6be152e90ba283fc44d33d455f1a52bc73787a329fcdc7d97ea73`
 
 原status透明gzip恢复后按原字节核验，不能重序列化JSON来替代原SHA。
 后续own24完成场仍须实际显式新父pair，读者不放宽原producer验证。

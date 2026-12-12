@@ -248,10 +248,10 @@ For two compact surfaces, zero Hausdorff quotient under $E(3)$ implies a congrue
 
 The two original directed calculations were completed once:
 
-| Calculation | Original run / job | Actual pull UTC and head |
-|---|---|---|
-| Full-time root and endpoint material marks | 48418946479 / 148714624311 | 2026-12-09T22:19:34.412550369Z, 0b9645544d82ae6f936b701650a59710c0c5f857 |
-| Full-time curvature and initial diameter | 48422317205 / 148726600265 | 2026-12-09T22:38:19.318632163Z, a6a05d53d3ee33773a0e0811eb579a9560d05ffd |
+Calculation|Original run / job|Actual pull UTC and head
+-|-|-
+Full-time root and endpoint material marks|48418946479 / 148714624311|2026-12-09T22:19:34.412550369Z, 0b9645544d82ae6f936b701650a59710c0c5f857
+Full-time curvature and initial diameter|48422317205 / 148726600265|2026-12-09T22:38:19.318632163Z, a6a05d53d3ee33773a0e0811eb579a9560d05ffd
 
 All three README comparisons matched the guarded baseline. The literal source packages are 3cfc8486532e14e269a2ab4260d34d2a52c8ef6a (9551 bytes) and fc7b3d0f7876ae421e7a877f8fd93d9c47646a58 (5966 bytes), retained under scripts/r1524. Python 3.12, NumPy 2.2.6, SciPy 1.15.3 and python-flint 0.8.0 were used. The second Python module imports only the first project module. The independent image criterion is the retained literal integer JavaScript source.
 

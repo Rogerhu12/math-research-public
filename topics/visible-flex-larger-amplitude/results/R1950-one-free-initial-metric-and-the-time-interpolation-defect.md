@@ -19,21 +19,21 @@ Use run 48769030121, WORD=0, PART=waist, SECTION 0–3. Generate the program wit
 
 For optimization measure the Gram differences to the actual unknown first state in the fixed diagonal units of the R1942 metric, with the mixed scale the geometric mean. Use $e\sqrt{1+(e/.00085)^2}$ per difference. In the normal equations the first-state columns therefore occur with a minus sign in all noninitial blocks. Add soft upper penalties on both signed extremes of curvature at 2.925, the initial position norm at 1.654, the absolute componentwise deviation from the old reference at .21, and a lower penalty on $(W(X-.333N))\cdot N$ at .02 with $W=\operatorname{diag}(1,1,.12)$. Use residual $.64(m-(1-t)1.3335-t\cdot .6665)$ for the half-distance of the actual waist marks $0,\pi$. The extra fit terms constrain the geometry only at the fitted times. The last directional check at step $10^{-8}$ on the objective gradient and normal matrix had scaled discrepancies below $7.4\cdot10^{-8}$ for all sections.
 
-| Section | $D,M,k$ | Two radial counts and half-angle count | $n$ | Accepted | Sampled $2\max\Vert X(0)\Vert$ |
-|---|---|---|---|---|---|
-|0|14,11,5|31,17,39|3|58|3.23069|
-|1|18,15,6|39,21,49|3|52|3.30324|
-|2|14,11,5|31,17,39|5|72|3.30556|
-|3|22,18,7|47,24,61|3|50|3.29572|
+Section|$D,M,k$|Two radial counts and half-angle count|$n$|Accepted|Sampled $2\max\Vert X(0)\Vert$
+-|-|-|-|-|-
+0|14,11,5|31,17,39|3|58|3.23069
+1|18,15,6|39,21,49|3|52|3.30324
+2|14,11,5|31,17,39|5|72|3.30556
+3|22,18,7|47,24,61|3|50|3.29572
 
 All updates were accepted. Validate with 103 shoulder radii, 56 disk radii, 236 angles around the full circle and $4n-3$ equally spaced times. Here the normalization uses the diagonal entries of the **new initial Gram**, not the optimizer units. The table gives sampled maxima, with one explicit offending time between nodes in each section. The last column uses the full temporal test set.
 
-|Section|Largest node error|Last node error|Between time|Angular error there|Max absolute curvature|
-|---|---|---|---|---|---|
-|0|.00054513|.00029620|.75|.0900130|2.93613|
-|1|.00038525|.00022800|.75|.1085655|2.95763|
-|2|.00075525|.00067661|.9375|.0174388|2.96042|
-|3|.00025146|.00012540|.75|.1196005|3.13818|
+Section|Largest node error|Last node error|Between time|Angular error there|Max absolute curvature
+-|-|-|-|-|-
+0|.00054513|.00029620|.75|.0900130|2.93613
+1|.00038525|.00022800|.75|.1085655|2.95763
+2|.00075525|.00067661|.9375|.0174388|2.96042
+3|.00025146|.00012540|.75|.1196005|3.13818
 
 The half-distances at the two ends are within $.000002$ of the two targets. These are sample diagnostics. In particular section 3 has the lowest node errors but the largest indicated off-node error, even with quite accurate seam matching. Section 2 has a smaller intervening error and a substantially different terminal geometry. Its full time polynomial supplies an initial condition for fitting the Gram at twice the degree of the position, with no need to repeat its accepted updates. None of the four films has been shown to satisfy the metric, embedding or reach requirements.
 

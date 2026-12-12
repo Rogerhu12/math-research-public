@@ -2,13 +2,13 @@
 
 **The five sampled meshes of the R2151/R2155 sphere are available.** They use the same ordered material vertices at $t=0,1/4,1/2,3/4,1$. Each binary PLY is 915,479 bytes, with 18,306 vertices, 54,912 edges and 36,608 outward triangles. The distance from each distributed vertex to the corresponding point of the locked, exactly seam-repaired smooth surface is less than $10^{-13}$. CGAL checked every distributed polyhedron for closedness, consistent outward orientation and self-intersection. [Download all five meshes and the validation](https://github.com/Rogerhu12/math-research-public/actions/runs/48875212129/artifacts/16568602711) · [Download the offline inputs and regeneration program](https://github.com/Rogerhu12/math-research-public/actions/runs/48875212129/artifacts/16568862332)
 
-| Time | Binary PLY | SHA-256 |
-|---:|---|---|
-| 0 | `fine-sphere-t-00-of-04.ply` | `f88bce84fef4bbf8317857ae9d05cef2a1be7b6e3b355b4fa729a3c27cc91936` |
-| 1/4 | `fine-sphere-t-01-of-04.ply` | `336833b36672d6ba0cf4ded680d11d437cdcda93a4e5faa17cedc39425360c26` |
-| 1/2 | `fine-sphere-t-02-of-04.ply` | `4ac9cccb148f2a654c6e48a30fb96cb066faf944ad85575c3ef615cede1a77e4` |
-| 3/4 | `fine-sphere-t-03-of-04.ply` | `079d9b79a27b7ded7050de586f6e9a4fb78cf0ab98382f335ebbfd3bbdcec22e` |
-| 1 | `fine-sphere-t-04-of-04.ply` | `f1a2775f6c01bfd00b5ad5a1c341758a3d0227aaf50f50f51a77cfe3f3043d15` |
+Time|Binary PLY|SHA-256
+-:|-|-
+0|`fine-sphere-t-00-of-04.ply`|`f88bce84fef4bbf8317857ae9d05cef2a1be7b6e3b355b4fa729a3c27cc91936`
+1/4|`fine-sphere-t-01-of-04.ply`|`336833b36672d6ba0cf4ded680d11d437cdcda93a4e5faa17cedc39425360c26`
+1/2|`fine-sphere-t-02-of-04.ply`|`4ac9cccb148f2a654c6e48a30fb96cb066faf944ad85575c3ef615cede1a77e4`
+3/4|`fine-sphere-t-03-of-04.ply`|`079d9b79a27b7ded7050de586f6e9a4fb78cf0ab98382f335ebbfd3bbdcec22e`
+1|`fine-sphere-t-04-of-04.ply`|`f1a2775f6c01bfd00b5ad5a1c341758a3d0227aaf50f50f51a77cfe3f3043d15`
 
 Unpack the Actions download, then open the inner file `r2138-five-fine-material-meshes.zip`. It contains the five PLYs, the exact material coordinates of each ring, and `validation.json`. The vertex at longitude $2\pi j/128$ has index equal to the start index in the ring table plus $j$, for $0\le j<128$. Vertices 0 and 18305 are the north and south poles. Corresponding IDs can be compared directly across the five frames. The inner ZIP has 4,589,740 bytes and SHA-256 `194210528ca864f41bfd60aad4abf14589bc435fb5a18c8915766fb2ad343e41`.
 

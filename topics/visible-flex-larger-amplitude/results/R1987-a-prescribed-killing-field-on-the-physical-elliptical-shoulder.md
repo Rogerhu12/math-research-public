@@ -26,20 +26,20 @@ For fixed $X$ the three entries are affine in the coefficients of the two interp
 
 The two words restored both original coefficient arrays from run 48784240651 with the R1983 checksums. Each read the four true shapes with original coefficient multipliers $0,.20,.50,1$. For mirror the refined maximum strain norms were $9.5121,10.8952,13.7727,20.8526$. For free they were $9.5121,10.6745,11.8688,15.0728$. The recorded initialization criterion selected zero in both cases. Each subsequent stage completed its full 45 or 50 optimization steps. The scalar field fit used a $43\times54$ shape grid and a $91\times114$ independent check. The physical flow check integrated both the material coordinates and their $2\times2$ Jacobian with 72 Runge–Kutta steps on a separate $27\times50$ grid, differentiated the actual displaced Cartesian positions, and whitened all three Gram entries by their own initial local Gram matrix.
 
-|Word|Stage|Maximum strain norm, refined|Maximum absolute principal curvature, refined|Largest true Gram error at one quarter, one half, three quarters and the end of the prescribed turn|
-|---|---:|---:|---:|---|
-|mirror|45|7.64156|2.51529|10.8444, 56.2206, 105.296, 139.699|
-|mirror|50|6.82785|2.35667|6.90842, 35.5773, 72.4414, 82.4492|
-|free|45|7.55061|2.36308|10.1361, 53.8395, 112.106, 164.355|
-|free|50|7.26164|2.11319|6.51999, 35.4733, 82.7875, 93.7469|
+Word|Stage|Maximum strain norm, refined|Maximum absolute principal curvature, refined|Largest true Gram error at one quarter, one half, three quarters and the end of the prescribed turn
+-|-:|-:|-:|-
+mirror|45|7.64156|2.51529|10.8444, 56.2206, 105.296, 139.699
+mirror|50|6.82785|2.35667|6.90842, 35.5773, 72.4414, 82.4492
+free|45|7.55061|2.36308|10.1361, 53.8395, 112.106, 164.355
+free|50|7.26164|2.11319|6.51999, 35.4733, 82.7875, 93.7469
 
 Final end-time relative entries were $(16.0826,11.2169,82.4492)$ and $(18.4018,13.7821,93.7469)$. Across both words and mouths the maximum error among positions and their full two-jets was below $9\times10^{-16}$. Final refined minimum supports were $1.3389,1.3459$, maximum radii $2.7683,2.7684$, and inward sampled radius-$.555$ ball penetrations $.01136,.00585$. The four-phase numbers are independent discretized samples. They rule out crediting either returned field with the requested motion.
 
 Run 48786303607 completed mirror job 149987457698 and free job 149987457100. At its recorded revision, `.github/workflows/larger-6b811939-elliptical-shoulder-killing-elimination.yml` contains the complete `ELLIPSE_KILLING` producer, the original script restoration, checksum guards, both parameter words, and all environment pins.
 
-|Word|Output|Bytes|SHA-256|
-|---|---|---:|---|
-|mirror|ellipse-killing.json|6410|9879d3a26e89d4e24c63fac0addca91d7e9311bedfd8d984e77076d4fd51daec|
-|mirror|ellipse-killing.npz|2308|26d6ee226e366778a1d9359148e404bfab70666fd265e606d30d1d6fb894f0a4|
-|free|ellipse-killing.json|6399|766500876169b59b1d7f32051dacda8a172474fb1aeebfe61c0a1f5c311d062c|
-|free|ellipse-killing.npz|3570|4024a87bcbd8bfa1cff3e069d9107b453dd4ef7c175f51069b7a2647250addb6|
+Word|Output|Bytes|SHA-256
+-|-|-:|-
+mirror|ellipse-killing.json|6410|9879d3a26e89d4e24c63fac0addca91d7e9311bedfd8d984e77076d4fd51daec
+mirror|ellipse-killing.npz|2308|26d6ee226e366778a1d9359148e404bfab70666fd265e606d30d1d6fb894f0a4
+free|ellipse-killing.json|6399|766500876169b59b1d7f32051dacda8a172474fb1aeebfe61c0a1f5c311d062c
+free|ellipse-killing.npz|3570|4024a87bcbd8bfa1cff3e069d9107b453dd4ef7c175f51069b7a2647250addb6

@@ -69,10 +69,10 @@ python -u geometry_20261115_small_core_damped_resume.py
 
 拟放入仓库的两件仅是：
 
-| 草稿basename | 唯一既有仓库目标 | 字节 / SHA256 |
-|---|---|---|
-| `visible-larger-public-small-core-resonance.yml` | `.github/workflows/visible-larger-public-small-core-resonance.yml` | 15230 / `d5c4481b2ff1a36167834d7f91fccb6ae70bc860f156a7968e6d4bb634432664` |
-| `public-small-core-resonance-request.json` | `topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json` | 18263 / `0add5cb89b786fc3d83a05f49ef5e2f15dfdb5887bc760262d09852e4a901247` |
+草稿basename|唯一既有仓库目标|字节 / SHA256
+-|-|-
+`visible-larger-public-small-core-resonance.yml`|`.github/workflows/visible-larger-public-small-core-resonance.yml`|15230 / `d5c4481b2ff1a36167834d7f91fccb6ae70bc860f156a7968e6d4bb634432664`
+`public-small-core-resonance-request.json`|`topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json`|18263 / `0add5cb89b786fc3d83a05f49ef5e2f15dfdb5887bc760262d09852e4a901247`
 
 **保留原computations request路径触发；没有另建第二工作流、第二request或附加dispatch。** job concurrency、预算60分钟、scientific step45分钟、权限、运行时、BLAS单线程、action pins、public源恢复与publication均保留。
 

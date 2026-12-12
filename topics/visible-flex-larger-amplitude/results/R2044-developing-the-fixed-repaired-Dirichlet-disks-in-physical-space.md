@@ -6,15 +6,15 @@ The fixed-Dirichlet disk unknown is the vertical Cartesian height $Z$. Write $A=
 
 The first stage fitted at 25 radial quadrature rows and 144 angles, and the second at 35 and 192. Disk residuals and curvature tractions were reread on independent grids. The last two columns measure the spectral norm of the full Gram error in a $g$-orthonormal frame of the realized disk, in parts per million, on a separate uniform polar grid with 96 radial panels and 320 angles. The two observations use Fourier and fourth-order periodic angular differentiation.
 
-|Physical time|Disk equation maximum at degree 14|Selected capacity ratio|Largest retained ratio|Fourier Gram ppm|Fourth-order Gram ppm|
-|---:|---:|---:|---:|---:|---:|
-|.3548576614|1.214e−5|.972577|.974624|27.370|27.389|
-|.4024548390|2.016e−5|.973117|.974695|29.510|29.530|
-|.4509914298|3.525e−5|.971816|.974611|30.541|30.576|
-|.5000000000|2.821e−5|.974850|.974509|14.672|14.684|
-|.5490085702|2.720e−5|.975374|.974582|29.355|29.371|
-|.5975451610|1.937e−5|.974254|.974872|27.122|27.140|
-|.6451423386|1.223e−5|.972023|.974931|27.117|27.140|
+Physical time|Disk equation maximum at degree 14|Selected capacity ratio|Largest retained ratio|Fourier Gram ppm|Fourth-order Gram ppm
+-:|-:|-:|-:|-:|-:
+.3548576614|1.214e−5|.972577|.974624|27.370|27.389
+.4024548390|2.016e−5|.973117|.974695|29.510|29.530
+.4509914298|3.525e−5|.971816|.974611|30.541|30.576
+.5000000000|2.821e−5|.974850|.974509|14.672|14.684
+.5490085702|2.720e−5|.975374|.974582|29.355|29.371
+.5975451610|1.937e−5|.974254|.974872|27.122|27.140
+.6451423386|1.223e−5|.972023|.974931|27.117|27.140
 
 The midpoint disk residual was $5.92\cdot10^{-4}$ in R2040 and $2.14\cdot10^{-4}$ at degree 10 here. At degree 14 the midpoint independently sampled gradient gap, negative radial Hessian and covariant Hessian determinant exceed .1540, .4363 and .1906 respectively. The coarser 48-panel, 160-angle physical readback gave 109.80 ppm at midpoint and about 199 to 222 ppm at the six other nodes. This readback is sensitive to radial integration resolution. Degree 14 improves the disk PDE at every node; at a fixed physical readback resolution the Gram error can slightly rise or fall. The largest of the selected and retained capacity ratios in the table is .975375 rounded upward. No bound on all possible traction fields follows.
 

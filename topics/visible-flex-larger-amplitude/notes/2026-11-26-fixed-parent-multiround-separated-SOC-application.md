@@ -70,13 +70,13 @@ $$
 
 新程序以已刊完整幅度 v2 driver `970f03adc4b11a85f13de9e9d13dcbcb7fef0dce4ab79c0d17b62bd0ed34c775` 为严格全体源。R688 当前均值粗 Gram、R685 活动切空间 PCG、原 $A,C$、完整变量、母范数、阻尼与真实过滤器保持。新 deriver 必须逐字重建完整 body；新归因 reader 只绑定新 schema，不冒用旧 R684/R688/SOC 的 report 身份。
 
-| 源文件 | 字节 | SHA-256 |
-|---|---:|---|
-| `complete_amplitude_rows_separation_soc.py` | 40805 | `9f18cdae275cf58c6327fbfb396db8a6949630c37f50ecb50dd887c96992ba95` |
-| `derive_mean_amplitude_separation_soc.py` | 29945 | `effdc5c86903442c95ff481bf92aa88eddf6fbc28adbbc04558aaebe97cf0a87` |
-| `fullclosed_mean_amplitude_separation_soc.py` | 90728 | `1c87c624f29dd73c34998e2c87d8c0ce74c7b50ba7178aa3d04b29f112c2785a` |
-| `launch_mean_amplitude_separation_soc.py` | 17421 | `9c51346f9b2a7b5e473c4226cd76a5410f6171feb70c1d1125a32cc5a7215689` |
-| `read_mean_amplitude_separation_soc_report.py` | 24409 | `c74e66265fc9b231ff32c2873c21a9ef27c8735af84a736b31671ffa25363f7d` |
+源文件|字节|SHA-256
+-|-:|-
+`complete_amplitude_rows_separation_soc.py`|40805|`9f18cdae275cf58c6327fbfb396db8a6949630c37f50ecb50dd887c96992ba95`
+`derive_mean_amplitude_separation_soc.py`|29945|`effdc5c86903442c95ff481bf92aa88eddf6fbc28adbbc04558aaebe97cf0a87`
+`fullclosed_mean_amplitude_separation_soc.py`|90728|`1c87c624f29dd73c34998e2c87d8c0ce74c7b50ba7178aa3d04b29f112c2785a`
+`launch_mean_amplitude_separation_soc.py`|17421|`9c51346f9b2a7b5e473c4226cd76a5410f6171feb70c1d1125a32cc5a7215689`
+`read_mean_amplitude_separation_soc_report.py`|24409|`c74e66265fc9b231ff32c2873c21a9ef27c8735af84a736b31671ffa25363f7d`
 
 完整首轮请求在 `computations/resume-20261126-amplitude-fixed-parent-separated-SOC-first-steps.json`。它从上述实际 `2d3e` 父运行 **1 个原 QP 方向、256 次最大内迭代、最多 8 次分离修正**。原 64 次的 `iteration_limit` 和 $P g$/容差约 572816.5 不被称作收敛；新的 256 也是明确预算，不预先称作达到驻点。
 

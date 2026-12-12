@@ -34,11 +34,11 @@ The native consumer [48295132980](https://github.com/Rogerhu12/math-research-pub
 
 All three original quadrature budgets finished naturally. Each uses the original 337-cell, 162-bit interval Taylor enclosure of degree 48; the derivative remainder is explicitly enclosed. The nonresonant checks use degree 72. Their complete scalar results are:
 
-| Subintervals per original cell | Enclosure of a | Enclosure of b | Enclosure of -a/b | Meaning |
-|---|---|---|---|---|
-| 8 | [-0.04003014182577207,0.036860918427469684] | [-0.11245710872881115,0.07863376665376622] | undefined | b may vanish; no cancellation certified |
-| 64 | [-0.006380572401091806,0.00307762970873499] | [-0.028552443162774475,-0.0052042915575553446] | [-1.2260213192377407,0.5913638147860969] | b nonzero, but a sign unresolved |
-| 256 | [-0.0028326609258299286,-0.0004721655202451536] | [-0.019797574028529115,-0.013958783799761272] | [-0.2029303531356642,-0.023849665598660787] | both signs resolved; the sixth component is nonzero |
+Subintervals per original cell|Enclosure of a|Enclosure of b|Enclosure of -a/b|Meaning
+-|-|-|-|-
+8|[-0.04003014182577207,0.036860918427469684]|[-0.11245710872881115,0.07863376665376622]|undefined|b may vanish; no cancellation certified
+64|[-0.006380572401091806,0.00307762970873499]|[-0.028552443162774475,-0.0052042915575553446]|[-1.2260213192377407,0.5913638147860969]|b nonzero, but a sign unresolved
+256|[-0.0028326609258299286,-0.0004721655202451536]|[-0.019797574028529115,-0.013958783799761272]|[-0.2029303531356642,-0.023849665598660787]|both signs resolved; the sixth component is nonzero
 
 The same whole cube gives B_8'(0) in [35.854495256011184,35.85458939135484] and B_12'(0) in [-88.04416074243377,-88.02807849019005]. Both exclude zero; these checks were completed in all three returns. Coarse undecided intervals were retained, not reclassified by the finer result.
 

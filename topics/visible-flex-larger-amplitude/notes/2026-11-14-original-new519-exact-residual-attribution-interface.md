@@ -37,10 +37,10 @@
 （SHA256 `6498c160514520a3fbc64856d365e42af05a9ad51d88e6a46c149538d693699e`）
 从同一已钉 actual43 ZIP 再保留：
 
-| result 中的描述器 | 原相对路径 | 形状 | 字节 |
-|---|---|---|---:|
-| `original_bound_system_arrays['stage-residuals']` | `large-arrays/step-system-stage-residuals.f64le` | 1372×224 | 2,458,624 |
-| `original_bound_system_arrays['original-scales']` | `large-arrays/step-system-original-scales.f64le` | 1×1373 | 10,984 |
+result 中的描述器|原相对路径|形状|字节
+-|-|-|-:
+`original_bound_system_arrays['stage-residuals']`|`large-arrays/step-system-stage-residuals.f64le`|1372×224|2,458,624
+`original_bound_system_arrays['original-scales']`|`large-arrays/step-system-original-scales.f64le`|1×1373|10,984
 
 两件均核完整描述器 SHA/bytes，并与 checkpoint 的原矩阵 `raw_array_sha256` 交叉。没有新增28/41大阵下载，没有取 G、LU 或全行 ledger。
 

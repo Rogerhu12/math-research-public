@@ -17,16 +17,16 @@ The target error to absorb is $T=R'-(1-w)R$. The **full** quadratic term is incl
 
 Use $a=5/256$ and $b=.015225383132953851$. Columns are the maximum of $(1-w)R$ before solving, the actual maximum of $R$ after solving, the price, the maximum of $R'$ in the open taper support, the maximum of the remaining $(1-w)R$, and the maximum on the waist after solving. All use the relative operator norm for the stated initial map, scaled by $10^9$ with the price in the same scaling. Values rounded.
 
-|Input, time|Before|Actual|Price|Translated|Remaining|Waist|
-|---|---:|---:|---:|---:|---:|---:|
-|I a|2.3422|6.5348|7.14408|62.6144|.305277|.010663|
-|I b|2.4986|6.1045|7.11110|62.3340|.245423|.011593|
-|II a|2.3429|2.1919|2.24849|20.1882|.244394|.000133|
-|II b|2.4984|2.3745|2.68600|24.0508|.196183|.000097|
-|III a|.16722|4.9228|7.95323|69.7479|.036972|.000072|
-|III b|.16596|5.8822|7.85275|68.8676|.036065|.000085|
-|IV a|.12612|1.4005|2.14942|18.8765|.015324|.000205|
-|IV b|.11831|1.2777|2.18036|19.1421|.012262|.000090|
+Input, time|Before|Actual|Price|Translated|Remaining|Waist
+-|-:|-:|-:|-:|-:|-:
+I a|2.3422|6.5348|7.14408|62.6144|.305277|.010663
+I b|2.4986|6.1045|7.11110|62.3340|.245423|.011593
+II a|2.3429|2.1919|2.24849|20.1882|.244394|.000133
+II b|2.4984|2.3745|2.68600|24.0508|.196183|.000097
+III a|.16722|4.9228|7.95323|69.7479|.036972|.000072
+III b|.16596|5.8822|7.85275|68.8676|.036065|.000085
+IV a|.12612|1.4005|2.14942|18.8765|.015324|.000205
+IV b|.11831|1.2777|2.18036|19.1421|.012262|.000090
 
 Inputs I and II use R2151, with $(n_x,n_y,L,c)=(135,94,49,.48)$ and $(262,181,78,.787)$. III uses R2230 section 0 and $(249,173,78,.75)$. IV uses R2246 section 3 and $(251,177,76,.74)$. The last two restore the R2266 cubic predictor from the corresponding archive. Use five radial probes in each fitting span and check with seven shifted probes at offset $.229$, with $4L+9$ shifted longitudes plus the axes. The small remaining errors come with a much larger local strain to realize. In particular reducing the price has a direct role in controlling the finite waves.
 

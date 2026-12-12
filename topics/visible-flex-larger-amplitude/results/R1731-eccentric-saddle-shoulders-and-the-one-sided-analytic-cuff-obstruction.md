@@ -48,16 +48,16 @@ In particular the analytic shoulders of R1727 cannot solve their static metric e
 
 Run 48699597165, scientific trigger 8ff26497fe35894c79af504ce33a640407c9777a, uses the [eccentric producer](../scripts/r1731/eccentric_saddle.py) and unchanged [R1727 geometry module](../scripts/r1727/static_saddle.py). All words use $R=.26$. The three fitting stages have shape orders $(4,3),(7,5),(9,7)$, harmonic orders $(5,4),(7,6),(9,8)$, and iteration limits 160, 250 and 340. The final validation uses $113\times192$ points and harmonic orders $(12,11)$.
 
-|word $(H,B,T,v_{\rm in},v_{\rm out})$|job|actual iterations|two-label displacement|final harmonic log-density residual|maximal boundary flux defect|17-phase Gram defect|sampled principal curvature|centered diameter diagnostic|
-|---|---:|---|---:|---:|---:|---:|---:|---:|
-|near $(.47,.55,.50,.50,.53)$|149695539259|45,194,340|.404766|1.026|.1643|3.529|11.541|2.105|
-|middle $(.53,.59,.57,.53,.56)$|149695539817|40,153,340|.447705|1.442|.3065|4.480|10.933|2.326|
-|far $(.58,.62,.59,.56,.59)$|149695539698|39,187,340|.455578|1.516|.2911|4.209|10.800|2.370|
+word $(H,B,T,v_{\rm in},v_{\rm out})$|job|actual iterations|two-label displacement|final harmonic log-density residual|maximal boundary flux defect|17-phase Gram defect|sampled principal curvature|centered diameter diagnostic
+-|-:|-|-:|-:|-:|-:|-:|-:
+near $(.47,.55,.50,.50,.53)$|149695539259|45,194,340|.404766|1.026|.1643|3.529|11.541|2.105
+middle $(.53,.59,.57,.53,.56)$|149695539817|40,153,340|.447705|1.442|.3065|4.480|10.933|2.326
+far $(.58,.62,.59,.56,.59)$|149695539698|39,187,340|.455578|1.516|.2911|4.209|10.800|2.370
 
 All nine stages returned normally. The first two stages of each word converged under the prescribed objective stopping rule; all final stages used the full iteration budgets. None reached the whole metric or curvature target. The radial diagnostics are finite samples and do not certify the actual diameter.
 
-|word|JSON SHA-256|NPZ SHA-256|
-|---|---|---|
-|near|6e75b3d0c76c075d8326d225a9004c0813521096a1472bc029d400e10767b32b|e74eab9f07ff3c4bb660e3f3d91b811cf1185644af10036ee4f96e705e6bf040|
-|middle|954dc46694ba7271f0c9f504a398e1379ca09df60811e10fc4207dc29cb45d0e|b057a8b623bc234c7324fb2bb23414c2c6bc23be207fe714d2138b95d60fe16b|
-|far|6ab5bbc3b1dc4758342cdf25c7044b78031f323a2a208588d79696df4ab4220d|8ccbf2302ac36f8ccd46b1ac5c9dc0828229b0b332d7553df7fc419a66d47674|
+word|JSON SHA-256|NPZ SHA-256
+-|-|-
+near|6e75b3d0c76c075d8326d225a9004c0813521096a1472bc029d400e10767b32b|e74eab9f07ff3c4bb660e3f3d91b811cf1185644af10036ee4f96e705e6bf040
+middle|954dc46694ba7271f0c9f504a398e1379ca09df60811e10fc4207dc29cb45d0e|b057a8b623bc234c7324fb2bb23414c2c6bc23be207fe714d2138b95d60fe16b
+far|6ab5bbc3b1dc4758342cdf25c7044b78031f323a2a208588d79696df4ab4220d|8ccbf2302ac36f8ccd46b1ac5c9dc0828229b0b332d7553df7fc419a66d47674

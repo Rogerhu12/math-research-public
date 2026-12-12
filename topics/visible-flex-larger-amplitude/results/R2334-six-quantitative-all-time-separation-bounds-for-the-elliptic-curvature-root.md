@@ -7,14 +7,14 @@ $$
 $$
 All six rows have positive $J$ and strict separation in a scalar coordinate. Derivatives refer to physical time $t$, including both one-sided derivatives at the two interior slab boundaries.
 
-|Chart and radius|Longitude|Lower bound for $J$|Strictly increasing scalar|Derivative lower bound|
-|---|---:|---:|---|---:|
-|Disk $.522R$|.45|4.9777|$U$|7.3502|
-|Disk $.515R$|.44|4.5104|$U$|6.9407|
-|Disk $.530R$|.465|5.7601|$U$|7.1017|
-|Shoulder .154|1.49|.0010623|$V$|.0020315|
-|Shoulder .151|1.473|.0010913|$V$|.0018095|
-|Shoulder .157|1.50|.0010413|$V$|.0020236|
+Chart and radius|Longitude|Lower bound for $J$|Strictly increasing scalar|Derivative lower bound
+-|-:|-:|-|-:
+Disk $.522R$|.45|4.9777|$U$|7.3502
+Disk $.515R$|.44|4.5104|$U$|6.9407
+Disk $.530R$|.465|5.7601|$U$|7.1017
+Shoulder .154|1.49|.0010623|$V$|.0020315
+Shoulder .151|1.473|.0010913|$V$|.0018095
+Shoulder .157|1.50|.0010413|$V$|.0020236
 
 For every $s<t$ the difference in that scalar is strictly greater than the last column times $t-s$. By compactness these rounded bounds also hold on some open neighborhood of each label, without an effective bound on neighborhood size. This gives rigorous tests associated with the two small sampled windows of R2323. The six points alone do not certify their full rectangular hulls or coverage of all elliptic components.
 

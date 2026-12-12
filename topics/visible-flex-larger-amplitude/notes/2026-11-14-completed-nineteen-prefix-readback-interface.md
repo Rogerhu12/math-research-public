@@ -59,12 +59,12 @@ paired parent mesh/states/RHS are compared with the B base bytes.
 
 The reader pins these four current numerical sources:
 
-| Source basename | SHA256 |
-|---|---|
-| geometry_20261114_nineteen_query_domain_operator.py | 945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e |
-| geometry_20261114_nineteen_query_condensed_warm.py | 63ec6bd0da782933ad01628c686499d6325fa10df2c624f97c6f131a233e8d39 |
-| geometry_20261114_nineteen_query_condensed_response.py | 6b497ddec4dbf9a307f5501b352fc520d115f08a9eb7d5e8b6cb8dd03cf965bb |
-| geometry_20261114_nineteen_query_collocation_observer_warm.py | 7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282 |
+Source basename|SHA256
+-|-
+geometry_20261114_nineteen_query_domain_operator.py|945114799a2cf564c59b463e1429b55119d4ad421bc5f3414c7143333e43d35e
+geometry_20261114_nineteen_query_condensed_warm.py|63ec6bd0da782933ad01628c686499d6325fa10df2c624f97c6f131a233e8d39
+geometry_20261114_nineteen_query_condensed_response.py|6b497ddec4dbf9a307f5501b352fc520d115f08a9eb7d5e8b6cb8dd03cf965bb
+geometry_20261114_nineteen_query_collocation_observer_warm.py|7fee2874557ca6681743bc5607a2ea59a72c2b3f474bc9fc701898569bb62282
 
 The complete source ledger in the original current status/FD and the
 preserved historical producer chain is checked too. Historical

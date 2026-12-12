@@ -11,11 +11,11 @@ Use the squared norm divided by its mean plus $10^{-21}$ in forming the weights,
 
 The test of R2142 on $(185,125,133)$ uses the degree 306 nominal numerator for the first oversampled column, with the same time formula. The last grid is $(257,169,191)$ at 83 uniform times plus the three times identified in the first computation. It evaluates the actual nonlinear Gram discrepancy directly. As in R2142 the nominal column uses polynomial interpolation at ideal cosine nodes. It gives no interval guarantee on the saved binary nodes.
 
-|Level|Steps|First ppm|Time formula ppm|Independent peak time|Independent ppm|Curvature sample|Largest second change|
-|---:|---:|---:|---:|---:|---:|---:|---:|
-|4|1|0.004356478|0.004437255|0.5429907|0.004381933|3.010137|0.000961|
-|4|2|0.012960952|0.013177622|0.5915059|0.012967490|3.010136|0.001058|
-|4|4|0.010967584|0.011220696|0.4692779|0.011039860|3.010139|0.002127|
+Level|Steps|First ppm|Time formula ppm|Independent peak time|Independent ppm|Curvature sample|Largest second change
+-:|-:|-:|-:|-:|-:|-:|-:
+4|1|0.004356478|0.004437255|0.5429907|0.004381933|3.010137|0.000961
+4|2|0.012960952|0.013177622|0.5915059|0.012967490|3.010136|0.001058
+4|4|0.010967584|0.011220696|0.4692779|0.011039860|3.010139|0.002127
 
 For instance, at the last update the large independent value occurs at a shoulder coordinate near .00770444. It exceeds the previous independent peak by a factor exceeding four. A smooth parametrization of the saved coefficient vectors between the nodes needs separate control even when the computed normal updates are small. No convergence is inferred from these training values. This calculation neither invalidates the previous three levels nor establishes a lower bound for corrections in the new space.
 

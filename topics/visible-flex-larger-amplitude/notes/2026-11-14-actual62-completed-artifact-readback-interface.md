@@ -20,15 +20,15 @@ Git blob 0804383e39551aca868cf2204dfbf35c66a4b32d.
 The fixed original metadata, independently read from GitHub's Actions
 artifact endpoint, is:
 
-| Field | Original value |
-|---|---|
-| Repository | Rogerhu12/math-research-public |
-| Run | 43642866864 |
-| Source | cc813fa7521098fdeba86b8bf8c0fe7d8c96bba0 |
-| Artifact | 14132473712 |
-| Name | visible-followup-condensedqp-43642866864-1 |
-| ZIP bytes | 492837872 |
-| ZIP SHA-256 | 220ad8c51a147942b663cd9196f009ecc976d1ff270b0348e494e08cf5e90730 |
+Field|Original value
+-|-
+Repository|Rogerhu12/math-research-public
+Run|43642866864
+Source|cc813fa7521098fdeba86b8bf8c0fe7d8c96bba0
+Artifact|14132473712
+Name|visible-followup-condensedqp-43642866864-1
+ZIP bytes|492837872
+ZIP SHA-256|220ad8c51a147942b663cd9196f009ecc976d1ff270b0348e494e08cf5e90730
 
 The unchanged transport source is
 [exact_20261114_fetch_pinned_public_artifact.py](../computations/exact_20261114_fetch_pinned_public_artifact.py),

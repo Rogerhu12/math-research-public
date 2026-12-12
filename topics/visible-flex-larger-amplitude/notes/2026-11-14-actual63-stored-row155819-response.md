@@ -14,11 +14,11 @@
 
 ## 2. 三个已经保存的行值
 
-| 原保存对象 | row155819 原值 | 原 float64 little-endian 字节 |
-|---|---:|---|
-| `original_b` | `-1.4151317154400291` | `8e8e552761a4f6bf` |
-| `recovered_full_model_evidence.action` | `0.00025747182097217506` | `0dcbfb0ca9df303f` |
-| `final_selected_evidence.action` | `0.0002574718209640469` | `5b81f90ca9df303f` |
+原保存对象|row155819 原值|原 float64 little-endian 字节
+-|-:|-
+`original_b`|`-1.4151317154400291`|`8e8e552761a4f6bf`
+`recovered_full_model_evidence.action`|`0.00025747182097217506`|`0dcbfb0ca9df303f`
+`final_selected_evidence.action`|`0.0002574718209640469`|`5b81f90ca9df303f`
 
 第二项是原 local QP 候选经完整 $H=A^TA+\lambda^2I$ 条件恢复后的实际 $Az$；第三项是随后原全向量可行性修复和同模型选择后的实际 $Az$。二者都直接来自原 `condensed-QP-result.json.gz` 所指的数组，没有使用原方向重新乘 $A$。
 

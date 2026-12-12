@@ -21,11 +21,11 @@ python computations/r1330_whole_chart_bound.py work/chart-small.npz
 
 The frozen native accepted state has SHA-256 a072ec18d773031b7256904cae7b24683710f6b75d8b73a32fda868b323a96eb. Its profile-interpolation file has SHA-256 450c9b8b16f818d801edfc6d62f43130b351bc3f50606577508e31e6e15f0b2f. That interpolation only accelerates the optimization. The independent audit reloads the original continuous parent functions at every changed material latitude and reports:
 
-| Grid | Original relative Gram | Corrected relative Gram | Corrected sampled $CD$ |
-|---|---:|---:|---:|
-| $215\times56$ | .0038101479458603205 | .003806235162074012 | 9.999092280153336 |
-| $345\times79$ | .003813209778814941 | .003801178119123505 | 9.998522876307401 |
-| Independent $420\times101$ | .003810782329544349 | .0038071020624884655 | 9.997870888625418 |
+Grid|Original relative Gram|Corrected relative Gram|Corrected sampled $CD$
+-|-:|-:|-:
+$215\times56$|.0038101479458603205|.003806235162074012|9.999092280153336
+$345\times79$|.003813209778814941|.003801178119123505|9.998522876307401
+Independent $420\times101$|.003810782329544349|.0038071020624884655|9.997870888625418
 
 The root independently reran the complete direct-profile comparison on the first two grids to exit0 and obtained the same values. The third grid was not used in the solve. The maximum over these three actual grids decreases from .003813209778814941 to .0038071020624884655. This is small sampled metric progress. Its full geometric certificate is proved separately in R1377. A continuous Gram bound, one-part-per-million accuracy and fixed-$g$ refinement remain unfinished.
 

@@ -17,11 +17,11 @@ Run 48682660575 gave standard output SHA-256 `1670a64203e43e7647090ea8a42ad48ea5
 
 For each mesh use $k=N/2$ steps between the two successive mirrors at $-\pi/4,\pi/4$. Reflect to the full circle. The sign reversal on the reflected transverse tangent is immaterial since it only enters squared. The first two columns after $N$ give the shortest sampled sweep for which $W$ reaches the indicated value. Each remaining pair is the tested half-width $\chi$ and the largest gap $g$ between good middle phases, in radians.
 
-| $N$ | $W\ge2$ | $W\ge2.01$ | $\chi$, $L=2.56$ | $g$, $L=2.56$ | $\chi$, $L=2.60$ | $g$, $L=2.60$ |
-|---|---|---|---|---|---|---|
-|1152|.89994|.90539|.42269|.72813|.41451|.76086|
-|2304|.89994|.90539|.42269|.72404|.41587|.75813|
-|4608|.89857|.90539|.42337|.72200|.41656|.75609|
+$N$|$W\ge2$|$W\ge2.01$|$\chi$, $L=2.56$|$g$, $L=2.56$|$\chi$, $L=2.60$|$g$, $L=2.60$
+-|-|-|-|-|-|-
+1152|.89994|.90539|.42269|.72813|.41451|.76086
+2304|.89994|.90539|.42269|.72404|.41587|.75813
+4608|.89857|.90539|.42337|.72200|.41656|.75609
 
 The half-widths round down and gaps round up. The worst separation was at $\delta=0$ in all six cases. At $\tau=\pi/4$ the finest $W$ was only $1.83796$ rounded. At $\tau=\pi/3$ it was $2.17202$. These values alone do not certify a displacement, since the moment and fixed-chord conditions must also hold.
 

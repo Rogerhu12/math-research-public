@@ -79,14 +79,14 @@ For $F=(F_2,F_4)$ the interval Jacobian has determinant bounded away from zero b
 
 In each finite polynomial piece subdivide into 512 closed intervals and evaluate by interval Horner, adding the indicated tails. The script checks $g>1/4$, $h_2>0$ on this part, and $g_e+d_e/B>1/8$. The integral of $L/g^2$ over each whole subcell is enclosed by its width times the range. Its cumulative upper endpoint bounds the height on that subcell by monotonicity. The last chart uses 512 closed $w$ intervals with the explicit formulas above. The following are strict upper integers, all to be divided by 10000, including the column for the **square** of the diameter. Each floating choice of an upper integer is checked by a strict Arb comparison. $C$ is the largest absolute principal curvature. The angular-response columns are bounds on absolute value.
 
-|word|N|controls|$D^2$|$C$|$P_2$|$P_4$|$Y_2$|$Y_4$|
-|---|---|---|---|---|---|---|---|---|
-|0|8|4,8|112963|25922|10134|10281|10290|12508|
-|1|10|3,6|106446|28010|10158|10002|12058|13078|
-|2|12|3,7|107165|27398|10260|10002|11514|13633|
-|3|14|3,8|108054|28776|10090|10002|12323|11194|
-|4|14|3,8|104155|28560|10255|10002|13054|13706|
-|5|16|3,10|108506|29147|10078|10002|12959|11081|
+word|N|controls|$D^2$|$C$|$P_2$|$P_4$|$Y_2$|$Y_4$
+-|-|-|-|-|-|-|-|-
+0|8|4,8|112963|25922|10134|10281|10290|12508
+1|10|3,6|106446|28010|10158|10002|12058|13078
+2|12|3,7|107165|27398|10260|10002|11514|13633
+3|14|3,8|108054|28776|10090|10002|12323|11194
+4|14|3,8|104155|28560|10255|10002|13054|13706
+5|16|3,10|108506|29147|10078|10002|12959|11081
 
 Reflection and the half-turn give central symmetry. Thus $D^2=4\max(r^2+z^2)$ exactly. The table yields $D^2 C^2<100$ separately in each row. For the right generating curve in arclength let its unit tangent be $(p,v)$, $v>0$ away from the poles. At distance $\tau$ along the outer normal it becomes $(r+\tau v,z-\tau p)$. For $|\tau|<1/C$ its derivative is a positive multiple of $(p,v)$ and its radius stays positive in the interior since $v/r=\chi$. At fixed regular height the derivative of its radius in $\tau$ is $1/v>0$. The polar heights move strictly apart with increasing $\tau$. The parallels are therefore embedded and mutually disjoint, proving reach $\ge1/C$ by nearest-point normality.
 

@@ -24,12 +24,12 @@ At the right use $1-u$ and negate the first-derivative weight. Differentiating t
 
 The least-squares search varies all three spline coordinates and all six rigid-pose coordinates together. It evaluates all three Gram rows directly from the resulting Cartesian position. No curvature tensor integration enters the strip. The fitted grids $(31,48),(47,72),(63,96)$ have radial/angular spline sizes $(8,16),(14,26),(21,38)$ and 16, 22, 26 damped iterations. Each stage is checked at twice the angular count with doubled radial intervals.
 
-|Word|$t$|Largest whole-strip component at the three stages|Final $yy,yq,qq$ maxima|Final minimum area ratio|
-|---|---:|---|---|---:|
-|linear middle|.5|.04606, .04041, .06347|.06347, .02649, .03466|.96924|
-|rotating middle|.5|41.723, 39.199, 23.165|1.71416, 1.41315, 23.16496|.02915|
-|rotating quarter|.25|26.590, 15.449, 13.345|.87620, .96730, 13.34460|.02432|
-|rotating late|.75|25.915, 16.192, 13.569|.90347, 1.08944, 13.56843|.02106|
+Word|$t$|Largest whole-strip component at the three stages|Final $yy,yq,qq$ maxima|Final minimum area ratio
+-|-:|-|-|-:
+linear middle|.5|.04606, .04041, .06347|.06347, .02649, .03466|.96924
+rotating middle|.5|41.723, 39.199, 23.165|1.71416, 1.41315, 23.16496|.02915
+rotating quarter|.25|26.590, 15.449, 13.345|.87620, .96730, 13.34460|.02432
+rotating late|.75|25.915, 16.192, 13.569|.90347, 1.08944, 13.56843|.02106
 
 The rows use $E,\sqrt{EG},G$ as denominators. At the final grid the linear middle waist has a maximum error below $4.63\,10^{-11}$. Its polar trace has a maximum error of $4.730\,10^{-6}$. The two off-middle polar traces reach $8.846\,10^{-6}$. Even the best interior trial exceeds these measured boundary errors by orders of magnitude. The endpoint theorem from R1759 concerns the two original endpoint bodies. The trial here gives neither an all-time tube nor an isometric closed movie. Changing freely moving fitted rigid poses at three discrete times also does not supply the missing time path.
 
@@ -37,9 +37,9 @@ The rows use $E,\sqrt{EG},G$ as denominators. At the final grid the linear middl
 
 [The original producer](../scripts/r1775/join_real_polar_artifact.py) reads the original polar artifact and uses the existing `r1739/deformed_two_eight_geometry.py`, `r1747/broken_mirror_chords.py` and `r1763/balanced_nonplanar_waist.py`. Use Python 3.12, NumPy 2.2.6 and SciPy 1.15.3. Set `CAP_ARCHIVE` to the extracted parent artifact and set `POLAR_JOIN` to the listed word. Run 48711357924 completed all four original jobs. Every `polar_join.npz` has 39154 bytes and preserves the spline and proper pose from each stage. The JSON contains the iteration histories.
 
-|Word|Job|JSON bytes|JSON SHA-256|NPZ SHA-256|
-|---|---:|---:|---|---|
-|rotating_middle|149735179374|5035|`33dddf5b82e1b8708e6db1bac6735b4eb4809f054733882d6d6a245610640bc7`|`97d827fae7c197ea37179faac7d7ca33f4beadb93119a3db937f52d167255633`|
-|rotating_late|149735179753|5018|`acc13b2919ef053393a271626e628452555187169289c3ced5f716af1a43d338`|`07f2b9adcf01782e0b9c62a2c632adb63255fcd8f2f5ac838533a12326a7dc26`|
-|rotating_quarter|149735179776|4876|`c52a257fcf21be96fb416d7a0cbf04ce23865ba60ca82c1c2a6680898b2e6213`|`bbc672503c5392f648274cf7f4cc6240fe2dd266c7f28e1ada340f3cb7a5c942`|
-|linear_middle|149735179846|5919|`69cab96b4c4b23f4223547cb2a75b79aa1c840224cba65c709bf6225bef89fa9`|`d9155d32bdc74c1a905bfedda1787bcb29a2e12f7a3ca0febdd45b7d323393ba`|
+Word|Job|JSON bytes|JSON SHA-256|NPZ SHA-256
+-|-:|-:|-|-
+rotating_middle|149735179374|5035|`33dddf5b82e1b8708e6db1bac6735b4eb4809f054733882d6d6a245610640bc7`|`97d827fae7c197ea37179faac7d7ca33f4beadb93119a3db937f52d167255633`
+rotating_late|149735179753|5018|`acc13b2919ef053393a271626e628452555187169289c3ced5f716af1a43d338`|`07f2b9adcf01782e0b9c62a2c632adb63255fcd8f2f5ac838533a12326a7dc26`
+rotating_quarter|149735179776|4876|`c52a257fcf21be96fb416d7a0cbf04ce23865ba60ca82c1c2a6680898b2e6213`|`bbc672503c5392f648274cf7f4cc6240fe2dd266c7f28e1ada340f3cb7a5c942`
+linear_middle|149735179846|5919|`69cab96b4c4b23f4223547cb2a75b79aa1c840224cba65c709bf6225bef89fa9`|`d9155d32bdc74c1a905bfedda1787bcb29a2e12f7a3ca0febdd45b7d323393ba`

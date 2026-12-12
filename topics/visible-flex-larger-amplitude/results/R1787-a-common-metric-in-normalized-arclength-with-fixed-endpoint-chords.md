@@ -37,12 +37,12 @@ The pole-facing rim uses all nine measured Cartesian two-jets at $y=2$ from run 
 
 The first joint fit sampled five times on $17\times32$ spatial points for 11 iterations. The second sampled nine times on $25\times48$ for 16 iterations. Each uses three angular frequencies, seven radial subdivisions and a matrix-free derivative with the pointwise centering applied in both the forward and transpose products. Independent checks use nine and seventeen times, with doubled angular counts and radial intervals. They integrate the proper poses and differentiate reconstructed positions in both material variables.
 
-|Word|Final $yy$ against initial $g$|Final $yu$ against initial $g$|Final $uu$ against initial $g$|Largest sampled band curvature|
-|---|---:|---:|---:|---:|
-|Linear, fixed $H$|.53576|.21720|$1.34\,10^{-12}$|3.08545|
-|Linear, free $H$|.53859|.21765|$1.32\,10^{-12}$|3.05650|
-|Rotating, fixed $H$|.40570|.12548|$1.01\,10^{-12}$|3.09100|
-|Rotating, free $H$|.40631|.12582|$1.02\,10^{-12}$|3.09409|
+Word|Final $yy$ against initial $g$|Final $yu$ against initial $g$|Final $uu$ against initial $g$|Largest sampled band curvature
+-|-:|-:|-:|-:
+Linear, fixed $H$|.53576|.21720|$1.34\,10^{-12}$|3.08545
+Linear, free $H$|.53859|.21765|$1.32\,10^{-12}$|3.05650
+Rotating, fixed $H$|.40570|.12548|$1.01\,10^{-12}$|3.09100
+Rotating, free $H$|.40631|.12582|$1.02\,10^{-12}$|3.09409
 
 All four fine grids give endpoint marked chord lengths $2.6466766291$ and $1.3553220153$. Half their difference is $.6456773069$, giving the usual lower bound on material displacement modulo the full Euclidean group for these two marked positions. The greatest sampled radius of the **initial band** ranges from $1.58684$ to $1.58763$. This is not a certified diameter of a completed closed surface. The largest central-inversion position discrepancy is below $1.91\,10^{-15}$. Against the best sampled time mean, the rotating fixed-$H$ word gives radial and mixed errors .26968 and .10307. Its two endpoint metrics alone differ by .001815 and .002472 in those rows. The identity of the angular row and the retained marked displacement do not repair those differences. The sampled curvature does not establish a global normal tube.
 
@@ -50,9 +50,9 @@ All four fine grids give endpoint marked chord lengths $2.6466766291$ and $1.355
 
 Run [common_arclength_movie.py](../scripts/r1787/common_arclength_movie.py) with `COMMON_ARC` set to the word below and `WORLD_CAP` set to the completed case 2 Cartesian polar archive. The original 511950-byte `world-tilted-disk.npz` has SHA-256 `e1936364fef869a0ed52d713ff0c8ef7510d3520f6bf4e5828d51e4988c983ee`. The producer imports the R1739, R1747, R1763, R1775, R1779 and R1783 scripts. Use Python 3.12, NumPy 2.2.6, SciPy 1.15.3 and single-thread BLAS. Run 48714314491 completed all four words. The coefficient arrays and spatial boundary data are retained at both levels.
 
-|Word|Job|JSON bytes|JSON SHA-256|NPZ bytes|NPZ SHA-256|
-|---|---:|---:|---|---:|---|
-|linear_fixedH|149744969436|6017|`49aa61af45a86528b580496a7689652818bc92fe764cfafa7f9570097ff5cc39`|104592|`eb0433cd31c53641548e521c119d17445d8d41666ad965c832ecb19941de796b`|
-|rotating_freeH|149744969779|6156|`59065df52c23a5cdecfbb50d426b4d88866f98daa1f3177fcaff16f6f47cfe07`|104271|`709a65701da34e154f2eae008f3a392d05e086b380f8b2fb9cddd447f865e47f`|
-|rotating_fixedH|149744969822|6035|`282df52656b26d726e391e971fffe5a5bdf4d4234e168eceb42aa70a4c44a631`|104253|`410b49369d008b7ebdb2e234a5c27b676b7d3688ac0fed585721e66d289bad38`|
-|linear_freeH|149744969823|6157|`f8591e6495f2d1883e0c94456199e59cf57f2f614afcb19cfa85e4a0e5f57e74`|104602|`167bdbd81a6c884f623b850bd411e93a8d879376969b038268c6cf9c7c32f98a`|
+Word|Job|JSON bytes|JSON SHA-256|NPZ bytes|NPZ SHA-256
+-|-:|-:|-|-:|-
+linear_fixedH|149744969436|6017|`49aa61af45a86528b580496a7689652818bc92fe764cfafa7f9570097ff5cc39`|104592|`eb0433cd31c53641548e521c119d17445d8d41666ad965c832ecb19941de796b`
+rotating_freeH|149744969779|6156|`59065df52c23a5cdecfbb50d426b4d88866f98daa1f3177fcaff16f6f47cfe07`|104271|`709a65701da34e154f2eae008f3a392d05e086b380f8b2fb9cddd447f865e47f`
+rotating_fixedH|149744969822|6035|`282df52656b26d726e391e971fffe5a5bdf4d4234e168eceb42aa70a4c44a631`|104253|`410b49369d008b7ebdb2e234a5c27b676b7d3688ac0fed585721e66d289bad38`
+linear_freeH|149744969823|6157|`f8591e6495f2d1883e0c94456199e59cf57f2f614afcb19cfa85e4a0e5f57e74`|104602|`167bdbd81a6c884f623b850bd411e93a8d879376969b038268c6cf9c7c32f98a`

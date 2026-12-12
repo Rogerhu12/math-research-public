@@ -125,11 +125,11 @@ RMS 和后续真实闭包也全部保留。第一份因子完成后在同一 run
 
 ## 5. 本轮实现身份
 
-| 文件 | SHA256 |
-| --- | --- |
-| geometry_20261114_banded_collocation.py | 0780dcc4e331f6cde64141b0fa9ebdd1325eec2af87d94fc455e72405a0524f1 |
-| geometry_20261114_lifted_modes_banded_full_dn.py | 390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4 |
-| 被复用的原 M112 full-DN 入口 | d885ebc8de5ebd02f006c4104d8b67e856047b4e58f0e125651b38187fb251a5 |
+文件|SHA256
+-|-
+geometry_20261114_banded_collocation.py|0780dcc4e331f6cde64141b0fa9ebdd1325eec2af87d94fc455e72405a0524f1
+geometry_20261114_lifted_modes_banded_full_dn.py|390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4
+被复用的原 M112 full-DN 入口|d885ebc8de5ebd02f006c4104d8b67e856047b4e58f0e125651b38187fb251a5
 
 已经完成 Python AST 与源接口检查；本轮没有在本地运行矩阵因子化、SVD、PDE 或
 新的尾计算。实际准确度、耗时和内存由下一次公开 Actions 的原件给出。

@@ -6,11 +6,11 @@ The angular Fourier order is six. Each of the eight smooth radial intervals uses
 
 The actual cold sequence returned the following independent finite diagnostics. Each row re-solves two meridian lengths and therefore has its own complete g; these are continuation designs, not a fixed-g refinement.
 
-| Waist n2 / n4 | Actual full-world Gram max | Full sampled Gauss defect | Sampled C D | Formal full-latitude quarter/D | Waist height spread / tangent tilt |
-|---|---:|---:|---:|---:|---|
-|.012 / .0072|3.7283944104e-7|2.3417859207e-8|8.02426784369|.00404894699984|9.60272e-8 / 1.84324e-7|
-|.025 / .015|9.5373905595e-7|2.1508075179e-6|8.08565503466|.00844084163017|1.95114e-7 / 3.84574e-7|
-|.045 / .027|1.5759053427e-5|1.2697745719e-4|8.35438688166|.0152087615077|3.76558e-7 / 1.06510e-6|
+Waist n2 / n4|Actual full-world Gram max|Full sampled Gauss defect|Sampled C D|Formal full-latitude quarter/D|Waist height spread / tangent tilt
+-|-:|-:|-:|-:|-
+.012 / .0072|3.7283944104e-7|2.3417859207e-8|8.02426784369|.00404894699984|9.60272e-8 / 1.84324e-7
+.025 / .015|9.5373905595e-7|2.1508075179e-6|8.08565503466|.00844084163017|1.95114e-7 / 3.84574e-7
+.045 / .027|1.5759053427e-5|1.2697745719e-4|8.35438688166|.0152087615077|3.76558e-7 / 1.06510e-6
 
 The finite bordered residuals are4.90406e-15,1.39510e-11,5.15506e-15. Their smallness does not bound omitted Gauss modes or the actual reflected seam. The smallest input has actual cap Gram4.07299e-10, and the largest4.36882e-10; the shoulder's physical error remains dominant. The largest design's two length changes are .0016913639756465444 and .0004126978686203963. Its full sampled waist mixed trace is1.61559e-27, yet its nonzero height/tilt defects still prevent claiming a literal C² reflection closure.
 

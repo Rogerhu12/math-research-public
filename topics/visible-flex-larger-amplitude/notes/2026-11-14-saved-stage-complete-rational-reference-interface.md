@@ -75,15 +75,15 @@ rational_to_binary64_word 对每个精确元素直接输出IEEE754 word，不通
 
 每个完整矩阵在 large-arrays/ 保存为一个文件，形状始终是 [226,224]，没有因API大小而拆成不完整子矩阵。完整有理文件是gzip JSON，schema为 complete-rational-matrix-hex-v1，含shape、order=C和226行，每行224个 reduced numerator_hex/positive denominator_hex。
 
-| 文件 | 对象 |
-|---|---|
-| complete-exact-reference.json.gz | 全部精确有理RK4元素 |
-| complete-reference-RN.f64le | 全部一次正确舍入的binary64原words |
-| correct-RN-reference-minus-exact.json.gz | RN表示误差，全部有限时形成 |
-| original41-minus-exact.json.gz | 原actual41矩阵的完整差 |
-| same-call-observed-minus-exact.json.gz | 同调用浮点复现的完整差 |
-| 两个candidate名加 -minus-exact.json.gz | 两个新候选各自的完整差 |
-| direction-00/01/02-comparison.json.gz | 三个实际输入的完整226输出与差 |
+文件|对象
+-|-
+complete-exact-reference.json.gz|全部精确有理RK4元素
+complete-reference-RN.f64le|全部一次正确舍入的binary64原words
+correct-RN-reference-minus-exact.json.gz|RN表示误差，全部有限时形成
+original41-minus-exact.json.gz|原actual41矩阵的完整差
+same-call-observed-minus-exact.json.gz|同调用浮点复现的完整差
+两个candidate名加 -minus-exact.json.gz|两个新候选各自的完整差
+direction-00/01/02-comparison.json.gz|三个实际输入的完整226输出与差
 
 旧/observed和候选的完整原坐标raw也保留于该目录。每个map比较均针对同一个exact参考，记录最大逐元素差的坐标与符号、精确Frobenius平方、Q/Pi/means分块平方、完整/shape/mean输出行的诱导无穷范数。另列与RN原word不同的元素数，包括符号零差异。逐元素有理差全部保留；summary不内联51k个长有理数。
 

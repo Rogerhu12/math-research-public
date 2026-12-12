@@ -2,12 +2,12 @@
 
 **Four new initial maps, kept separate.** Use the complete R2246 physical position solver on top of an earlier full set of coefficients. Interpolate the preceding corrections by the R2266 not-a-knot cubic in time, evaluating the initial and moving corrections in their own spaces. Include two individual moving prediction solves with dampings $8\cdot10^{-12}$ and $1.7\cdot10^{-13}$. Now solve for a further shared physical initial displacement in the indicated normal tile space and independent full moving positions. Use the full eight block diagonals, one waist constraint, quadratic reprojections and R2230 curvature rows. The last three shared step exponents are $2.4,2.8,3.3$. Audit against the actual **twice adjusted initial embedding**, with 7 interior probes per cell at shift .173 and $4L+9$ interior angular probes plus axes.
 
-|Preceding section|New initial space|Moving space|Knot factor|Positive clocks|Peak ppb|Peak at .703125|Max RMS ppb|Max curvature|Max shift from R2151 in microunits|
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-|R2246-3|20,14,12|140,98,56|.61|22|.339485|.236004|.045098|3.014068|74.091|
-|R2246-3|18,12,13|162,108,60|.83|21|.248671|.229624|.026514|3.014022|80.270|
-|R2230-0|22,14,13|154,98,57|.65|21|.342506|.213369|.029878|3.014019|47.847|
-|R2246-5|19,13,11|152,104,58|.70|25|.274597|.198275|.052103|3.014182|72.770|
+Preceding section|New initial space|Moving space|Knot factor|Positive clocks|Peak ppb|Peak at .703125|Max RMS ppb|Max curvature|Max shift from R2151 in microunits
+-|-|-|-:|-:|-:|-:|-:|-:|-:
+R2246-3|20,14,12|140,98,56|.61|22|.339485|.236004|.045098|3.014068|74.091
+R2246-3|18,12,13|162,108,60|.83|21|.248671|.229624|.026514|3.014022|80.270
+R2230-0|22,14,13|154,98,57|.65|21|.342506|.213369|.029878|3.014019|47.847
+R2246-5|19,13,11|152,104,58|.70|25|.274597|.198275|.052103|3.014182|72.770
 
 Peaks are rounded measurements. For $n$ positive clocks use the eight fixed times $.015225383132953851,5/256,.51953125,1,.31640625,.703125,.814,.99475$ and the $n-8$ interior cosine nodes of order $n-7$. Each group peaks at time 1 on the polar disk on the same mirror $\pi/2$, at normalized radii .996684, .996857, .997534 and .997595 respectively. The second map goes slightly past the .000080 position screen in R2194. All four still require whole-time refinement and their own global geometric transfer. In particular changing the initial map cannot count as a level of R2298.
 

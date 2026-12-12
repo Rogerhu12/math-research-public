@@ -13,14 +13,14 @@ $$
 $$
 These are null for $B$. For $v=(u,v')$ put $w=((gv)_2,-(gv)_1)$, so the covector $g w$ annihilates $v$. Compute $R_t(w,w)/g(w,w)$. Each listed integer $m$ means the ratio lies strictly between $(m-1)10^{-16}$ and $(m+1)10^{-16}$. The bound on the right is for the maximum absolute principal curvature at this same point.
 
-|Time|Trial, contact|$m_-$|$m_+$|Curvature below|
-|---|---|---:|---:|---:|
-|$5/256$|1,1|−15229654|5226666|1.042820|
-|.015225383132953851|1,1|−14438348|4969424|1.046076|
-|1|2,0|−707604|−3789208|1.207800|
-|.5|0,1|−2513314|2209235|1.170713|
-|.25|1,1|−6534554|4830463|.873127|
-|.75|2,0|−184040|−3527153|.908566|
+Time|Trial, contact|$m_-$|$m_+$|Curvature below
+-|-|-:|-:|-:
+$5/256$|1,1|−15229654|5226666|1.042820
+.015225383132953851|1,1|−14438348|4969424|1.046076
+1|2,0|−707604|−3789208|1.207800
+.5|0,1|−2513314|2209235|1.170713
+.25|1,1|−6534554|4830463|.873127
+.75|2,0|−184040|−3527153|.908566
 
 The non-dyadic printed time denotes the stored binary64. The [directed calculation](../scripts/r2274/charge.py) uses the 320-bit Arb evaluation of [R2210](R2210-one-contact-eliminates-every-common-normal-height-on-the-locked-movie.md) including the six endpoint repairs, positive initial directional denominator and the exact two-by-two curvature formula. All six contact points and six times are evaluated. [Run 48911724269](https://github.com/Rogerhu12/math-research-public/actions/runs/48911724269), ZIP 16591017383, SHA-256 `50c57fd1898ba3c647be26f0aa9e0f0ca7f8093166ec61506e0efc034979cf3d`.
 

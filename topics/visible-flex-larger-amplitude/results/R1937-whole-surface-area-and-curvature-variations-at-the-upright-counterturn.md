@@ -64,13 +64,13 @@ $$
 
 For $H_K$ the Euclidean Schläfli identity cancels all angle variations weighted by lengths. This is applied on either fixed combinatorial side up to the limit at the unsplit vertex. Equivalently, connect the plane data to their limits by linear interpolation of kink heights, widths there and top data, keeping the order of heights fixed. The vanishing edge has bounded angle derivative on either side. The following are the length increments per upper quadrant and their limiting angles.
 
-| Edge | Length increment | Exterior angle |
-| --- | --- | --- |
-| Low corner through the earlier kink | $\delta-j$ | $\pi/2$ |
-| Between kinks | $2j\sec\theta$ | $\pi/2$ |
-| Two horizontal kinks together | $-2j\tan\theta$ | $\theta$ |
-| Two top edges together | $\sigma$ | $\pi/2-\theta$ |
-| Upper corner | $-[b\delta+(b+d_*)\sigma/2]/D-jD/g$ | $E$ |
+Edge|Length increment|Exterior angle
+-|-|-
+Low corner through the earlier kink|$\delta-j$|$\pi/2$
+Between kinks|$2j\sec\theta$|$\pi/2$
+Two horizontal kinks together|$-2j\tan\theta$|$\theta$
+Two top edges together|$\sigma$|$\pi/2-\theta$
+Upper corner|$-[b\delta+(b+d_*)\sigma/2]/D-jD/g$|$E$
 
 For the last row the vertical span changes by $\Delta H-\delta-j$ and the sum of the two horizontal spans by $-\sigma-2j\tan\theta$. Differentiate the norm of $(d_*,d_*,g)$ using these increments. Horizontal cuts through $z=0$ are only bookkeeping and contribute no dihedral angle. Summing gives
 $$

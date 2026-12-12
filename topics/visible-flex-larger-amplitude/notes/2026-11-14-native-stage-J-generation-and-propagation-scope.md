@@ -20,18 +20,18 @@ actual28 的 576 个 $224\times224$ stage Jacobian 来自**解析隐式根导数
 
 下表的 SHA 都是实际输入账中的完整源码 SHA，不用历史注释或当前同名文件猜测后台。`scripts/` 指公开 `topics/visible-flexible-closed-surface/scripts/`；`repro/` 指同课题公开 `repro/source-root/topics/large-amplitude-twist-flex/scripts/`。
 
-|层|冻结文件及关键入口|SHA256|
-|---|---|---|
-|worker 选择与活对象替换|`scripts/78718-prefix-tail-tangent-fourier-worker.mjs`，`Object.assign(cell.engine,updated)`|`36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a`|
-|shooting / 原 stage 保存|`scripts/78718-tail-tangent-core.mjs`，`cellFlow/evaluate/correction`|`ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3`|
-|split factory|`scripts/78718-tail-tangent-split.mjs`|`bacb4f2d57d75fa648ae880ef029152263052d6a15030154082732b8a89e1089`|
-|实际完整 root/split/variational engine|`scripts/78718-tail-fourier-root-split-engine.mjs`|`a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372`|
-|隐式根、Gram、分支|`scripts/78718-tail-fourier-root-momentum.mjs`，`evaluateL/root`|`cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88`|
-|实际 split RHS|`repro/f6tail_momentum_split_flux.mjs`，`rhs`|`5d77ca058adb634547c91998002eeffb9de5395a9e1e130f7edd4fa65014f578`|
-|局部解析导数|`scripts/78718-tail-fourier-product-jacobian.mjs`，`rhsWithJacobian`|`205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25`|
-|原 RK4 状态和变分|`scripts/78718-tail-fourier-product-flow.mjs`，`flowStateWithJacobian`|`717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f`|
-|物理段到 shooting 段|`scripts/950f-tail-subdivision.mjs`，`subdividePhysical`|`e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6`|
-|cusp 原网格|`repro/f6tail_cusp_grid.mjs`，`integrationGrid/withCuspAwareRK`|`b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`|
+层|冻结文件及关键入口|SHA256
+-|-|-
+worker 选择与活对象替换|`scripts/78718-prefix-tail-tangent-fourier-worker.mjs`，`Object.assign(cell.engine,updated)`|`36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a`
+shooting / 原 stage 保存|`scripts/78718-tail-tangent-core.mjs`，`cellFlow/evaluate/correction`|`ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3`
+split factory|`scripts/78718-tail-tangent-split.mjs`|`bacb4f2d57d75fa648ae880ef029152263052d6a15030154082732b8a89e1089`
+实际完整 root/split/variational engine|`scripts/78718-tail-fourier-root-split-engine.mjs`|`a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372`
+隐式根、Gram、分支|`scripts/78718-tail-fourier-root-momentum.mjs`，`evaluateL/root`|`cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88`
+实际 split RHS|`repro/f6tail_momentum_split_flux.mjs`，`rhs`|`5d77ca058adb634547c91998002eeffb9de5395a9e1e130f7edd4fa65014f578`
+局部解析导数|`scripts/78718-tail-fourier-product-jacobian.mjs`，`rhsWithJacobian`|`205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25`
+原 RK4 状态和变分|`scripts/78718-tail-fourier-product-flow.mjs`，`flowStateWithJacobian`|`717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f`
+物理段到 shooting 段|`scripts/950f-tail-subdivision.mjs`，`subdividePhysical`|`e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6`
+cusp 原网格|`repro/f6tail_cusp_grid.mjs`，`integrationGrid/withCuspAwareRK`|`b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`
 
 本课题的 [tail_resumable_engine](../computations/tail_resumable_engine.mjs)（`1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8`）只把原 stable graph factory 接到已冻结共同图，并在已接受 trial 后增加恢复记录。[tail_frozen_worker](../computations/tail_frozen_worker.mjs)（`3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054`）保留原物理数据与上述后台，另在成功返回后替换指定端点导数行。
 
@@ -123,10 +123,10 @@ $$
 
 [原 live layout](public-actions-43611175099-1-nativecorrection/native-correction-capture/original-live-identity-before-seed.json) SHA `de9bbf01981f1605c0342817ea520005bf2d0a05f5a755986d50b718b16089a7`，给出 raw-node 索引 `0,72,144,216,288,360,432,504,576`。每个物理 cell 有9个原 profile，每个 profile 分8份。`subdividePhysical` 在 cell 内按原 segment 和 part 的**逆序**登记 shooting 节点，但每个 stage 自身从其局部 $x=0$ 向 $x=1$ 积分。
 
-|实际索引|原物理位置|part 与原 profile 参数|原 withJac 子步|端口|
-|---|---|---|---|---|
-|stage43|rawCell0 / rawSegment3|part4，原参数 $[4/8,5/8]$|12个 RK4 步、48次局部根／J 点；无附加 cusp 点|`portRatio=1`|
-|stage58|rawCell0 / rawSegment1|part5，原参数 $[5/8,6/8]$|12个 RK4 步、48次局部根／J 点；无附加 cusp 点|`portRatio=1`|
+实际索引|原物理位置|part 与原 profile 参数|原 withJac 子步|端口
+-|-|-|-|-
+stage43|rawCell0 / rawSegment3|part4，原参数 $[4/8,5/8]$|12个 RK4 步、48次局部根／J 点；无附加 cusp 点|`portRatio=1`
+stage58|rawCell0 / rawSegment1|part5，原参数 $[5/8,6/8]$|12个 RK4 步、48次局部根／J 点；无附加 cusp 点|`portRatio=1`
 
 两者实际 `mu=1.0048110027994864e-11`，live `profiles=[[]]`。这表示各有一个子 profile，且其 `integrationBreakpoints` 为空，不表示没有 profile 或没有积分步。
 

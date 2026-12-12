@@ -141,15 +141,15 @@ $$
 
 构造 `CoreCapOutward(actual, node_evaluator)`，先 `certify_charts()`，再 `evaluate(phi)`。主要返回值如下。
 
-| 字段 | 完整语义 |
-|---|---|
-| `working` | 六键 `Gamma`, `Gammaphi`, `Gammaphiphi`, `P`, `Pphi`, `Pphiphi`，每个为 actual float64 $(A,3)$ |
-| `intervals` | 同六键，每个为 `(lower, upper)` 两个 SCALE 整数 object 数组，形状 $(A,3)$ |
-| `component_error_upper` | 同六键，每个为 exact Fraction $(A,3)$ |
-| `norm_error_upper` | 同六键，每个为 exact Fraction $(A,)$ |
-| `fixed_chart.rho0` | 真 $\rho_0$ 的 `(lower, upper)` 整数数组，形状 $(A,)$；另有 `theta0`、`rho0_phi` |
-| `inverse_certificates` | 每个 literal $\phi$ 的同一全实唯一根盒、真残差、Newton 历史和 tolerance 状态 |
-| 两份 whole-circle certificate | 当前 core 与固定图各自完整覆盖/严格正性/准确 lower、upper 及全部分区 |
+字段|完整语义
+-|-
+`working`|六键 `Gamma`, `Gammaphi`, `Gammaphiphi`, `P`, `Pphi`, `Pphiphi`，每个为 actual float64 $(A,3)$
+`intervals`|同六键，每个为 `(lower, upper)` 两个 SCALE 整数 object 数组，形状 $(A,3)$
+`component_error_upper`|同六键，每个为 exact Fraction $(A,3)$
+`norm_error_upper`|同六键，每个为 exact Fraction $(A,)$
+`fixed_chart.rho0`|真 $\rho_0$ 的 `(lower, upper)` 整数数组，形状 $(A,)$；另有 `theta0`、`rho0_phi`
+`inverse_certificates`|每个 literal $\phi$ 的同一全实唯一根盒、真残差、Newton 历史和 tolerance 状态
+两份 whole-circle certificate|当前 core 与固定图各自完整覆盖/严格正性/准确 lower、upper 及全部分区
 
 命令行默认完整消费原实际工作角数组；显式请求只能按 canonical binary64 hex 给出，并不冒称覆盖原全角节点。完整原始费用、根盒和区间留在 runner 的逐块 journal；自然预算返回只把已处理节点的 maxima 当作局部 maxima。
 

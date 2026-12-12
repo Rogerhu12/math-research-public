@@ -10,14 +10,14 @@ Project the consistently oriented unit normal into the $(84,75,43)$ two-chart po
 
 The new material check uses seven radial probes at offset .213 in each moving interval, the ends, the longitude mirrors and $4L+9$ shifted angular probes. Times follow the R2246 prescription with the counts below including zero. The last two columns are the maximum absolute principal curvature and position change from $P$ in millionths of a length unit, respectively, with the latter scaling applied only to position.
 
-|Section|Scalar grid|Subdivision|Moving $L$|Knot fraction|Times|Peak ppb|Curvature|Position × $10^6$|
-|---:|---|---:|---:|---:|---:|---:|---:|---:|
-|0|16,10,12|7|43|.53|18|.416843|3.118277|135.738|
-|1|20,14,14|6|47|.61|20|.477825|3.045998|112.441|
-|2|24,16,15|5|48|.60|22|.531561|3.019292|80.540|
-|3|20,14,16|7|54|.68|21|.423697|3.013496|75.539|
-|4|16,11,19|8|51|.64|24|.377702|3.014683|97.625|
-|5|29,18,13|5|52|.69|19|.408544|3.053048|108.906|
+Section|Scalar grid|Subdivision|Moving $L$|Knot fraction|Times|Peak ppb|Curvature|Position × $10^6$
+-:|-|-:|-:|-:|-:|-:|-:|-:
+0|16,10,12|7|43|.53|18|.416843|3.118277|135.738
+1|20,14,14|6|47|.61|20|.477825|3.045998|112.441
+2|24,16,15|5|48|.60|22|.531561|3.019292|80.540
+3|20,14,16|7|54|.68|21|.423697|3.013496|75.539
+4|16,11,19|8|51|.64|24|.377702|3.014683|97.625
+5|29,18,13|5|52|.69|19|.408544|3.053048|108.906
 
 The relative metric peaks all occur at the terminal time. The curvature peaks occur at zero for sections 3 and 4 and at one for the others. Only section 3 passes both the position and curvature cuts of R2194 on these samples. Section 4 has the lowest measured error here but exceeds the sufficient position allowance. No length, tube, or full-interval claim is made from these readings.
 

@@ -12,12 +12,12 @@
 
 ## 2. 新完整四源和精确派生
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| `fullclosed_axisymmetric_so3_backtracked_soc.py` | 71419 | `450a4341ba425544ccb641094e242bb332563835c567af4062a62e278a6647a6` |
-| `launch_axisymmetric_so3_backtracked_soc.py` | 9972 | `b550dcffdaffd993f89ee493c82bcc96b9e680428262230ddb546cf688eb1c20` |
-| `derive_axisymmetric_so3_backtracked_soc.py` | 14384 | `72079e54639a6fd38f64eb42065eb461f326756a05b497fc29b14ba84bf23e5a` |
-| `read_axisymmetric_so3_backtracked_soc_report.py` | 49044 | `b706d6193f95b61b6282a57719401e379545649656fbe6ddf9560c938a4edf31` |
+文件|字节|SHA256
+-|-:|-
+`fullclosed_axisymmetric_so3_backtracked_soc.py`|71419|`450a4341ba425544ccb641094e242bb332563835c567af4062a62e278a6647a6`
+`launch_axisymmetric_so3_backtracked_soc.py`|9972|`b550dcffdaffd993f89ee493c82bcc96b9e680428262230ddb546cf688eb1c20`
+`derive_axisymmetric_so3_backtracked_soc.py`|14384|`72079e54639a6fd38f64eb42065eb461f326756a05b497fc29b14ba84bf23e5a`
+`read_axisymmetric_so3_backtracked_soc_report.py`|49044|`b706d6193f95b61b6282a57719401e379545649656fbe6ddf9560c938a4edf31`
 
 均在`scripts/resume_20261126/`。driver schema为`complete-independent-axisymmetric-fixed-deep-so3-backtracked-separation-SOC-v1`，pure schema为`actual-complete-independent-axisymmetric-SO3-backtracked-SOC-scalar-readout-v1`。
 

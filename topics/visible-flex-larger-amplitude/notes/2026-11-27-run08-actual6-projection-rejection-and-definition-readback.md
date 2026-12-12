@@ -34,12 +34,12 @@
 
 第9步已实际完成并返回0，控制器seconds为6.154771044999961，读取内部0.0009769970001798356。完整实际输出为8083字节/SHA256 `4c3bbbff7f13ec801d8300c58c2d45c6feb8fc786d9a2cb3de9f752a395c61ec`。完整preparation与失败report的原wholeSHA和model SHA均重新通过。
 
-| 实际定义字段 | 当前实际值 | 历史要求 | 比较 |
-|---|---|---|---|
-| 全mesh SHA256 | `eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262` | 同左 | 相同 |
-| 全固定chart core SHA256 | `7c4c9b736c0c8081e9f00a131db5fb63af224aa64fb476c07c78c09b5288bb48` | `90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e` | 不同 |
-| 实际完整reference model | `492456a67601cac752dc8e5cb79c14eaccc7339b2d3206f0d570bb60b02c5c5e` | 不冒旧model同一 | 原样保 |
-| 实际whole warm | `4c34e0889a40e67a3a0a38abce030bb0358f74333fc1d8c95f669d5beefd9a0f` | 不冒旧whole warm | 原样保 |
+实际定义字段|当前实际值|历史要求|比较
+-|-|-|-
+全mesh SHA256|`eff967897039ec740c9aca49620253f27fb46d93cd8c59f4ed4759781ef88262`|同左|相同
+全固定chart core SHA256|`7c4c9b736c0c8081e9f00a131db5fb63af224aa64fb476c07c78c09b5288bb48`|`90e6cf8a5794bf6d61c2180c6e0549df74ac883457228af1e6ccfd34544f082e`|不同
+实际完整reference model|`492456a67601cac752dc8e5cb79c14eaccc7339b2d3206f0d570bb60b02c5c5e`|不冒旧model同一|原样保
+实际whole warm|`4c34e0889a40e67a3a0a38abce030bb0358f74333fc1d8c95f669d5beefd9a0f`|不冒旧whole warm|原样保
 
 这次真实读回将第6步的联合拒绝具体定位到模型记录中的固定chart字节身份不同，mesh身份并未改变。不能从“参数/源同”或差异可能很小推断同一个固定材料度量，也未取得旧chart全部系数逐字对照。原6cc的严格拒绝保留，不把expected摘要换成7c就宣称原90的历史责任已付。
 

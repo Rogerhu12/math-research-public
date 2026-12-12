@@ -99,8 +99,8 @@ $$
 
 将三个分子写成 R657 的完整形式 $P+C_0\cos\delta+S_0\sin\delta$，当前场的表为：
 
-| 分子 | $P$ | $C_0$ | $S_0$ |
-|---|---|---|---|
+分子|$P$|$C_0$|$S_0$
+-|-|-|-
 | $E-E_*$ | $|U|^2+d^2+2dU_z-\langle A_*\rangle_*$ | $2cU_R$ | $2cU_T$ |
 | $F_s\cdot F_\phi$ | $U\cdot T+dT_z$ | $cT_R+f\rho U_T$ | $cT_T-f\rho U_R$ |
 | $|F_\phi|^2-\rho^2 C_*$ | $|T|^2-\rho^2\langle D_*\rangle_*$ | $2f\rho T_T$ | $-2f\rho T_R$ |

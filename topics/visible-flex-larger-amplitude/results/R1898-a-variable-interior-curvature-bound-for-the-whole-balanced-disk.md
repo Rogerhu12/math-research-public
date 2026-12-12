@@ -80,14 +80,14 @@ The scalar interval march for $(G,G',\int r^2)$ is that of R1736 with step $1/64
 
 On $x\ge16$, $u$ remains in $[.5703,.5705]$ by the inward Riccati inequalities. Hence $RT_R/T\ge\gamma>.75$. Thus $T(R)\le T(R_0)(R/R_0)^\gamma$ for $R\le R_0=r(16)^2$. Integrating $|Rv_R|$ bounds the variation in $v$ by $T(R_0)\sup |(V-B^2)/(1-\tanh x)|/\gamma$. The logarithmic derivative in $R$ bounds $k$ by exponentiation over length $R_0$. This is the entire ray. Reflection supplies the other angular half. All tests use Arb at 128 bits on closed boxes, subdividing angles or radial slabs on failure. The following entries are lower bounds rounded down, with tensor determinants in the actual chart of each row.
 
-|Meridian indices in units of 1/640|Chart|Accepted boxes|$K$|$L^2-K$|$\det \mathcal T(1/L)$|
-|---|---|---:|---:|---:|---:|
-|2048–2080|$x,q$|1599|1.365|6.79|9664|
-|2080–2176|$x,q$|17024|1.225|7.54|.000704|
-|2176–2432|$x,q$|12049|.756|7.71|.00157|
-|2432–3072|Cartesian|13093|.292|8.23|.02936|
-|3072–4096|Cartesian|1176|.162|8.70|.00591|
-|4096–pole|Cartesian|775|.150|8.81|.02352|
+Meridian indices in units of 1/640|Chart|Accepted boxes|$K$|$L^2-K$|$\det \mathcal T(1/L)$
+-|-|-:|-:|-:|-:
+2048–2080|$x,q$|1599|1.365|6.79|9664
+2080–2176|$x,q$|17024|1.225|7.54|.000704
+2176–2432|$x,q$|12049|.756|7.71|.00157
+2432–3072|Cartesian|13093|.292|8.23|.02936
+3072–4096|Cartesian|1176|.162|8.70|.00591
+4096–pole|Cartesian|775|.150|8.81|.02352
 
 On the first band the first entry and reduced determinant of $\Omega/80$ exceed $.999$ and $1.148$. Its trace after multiplication by 80 exceeds 489. The determinant at $y=0$ exceeds $.05355$. Both endpoint matrices have strictly positive first entry. The right-hand test at the join is included in the next band.
 

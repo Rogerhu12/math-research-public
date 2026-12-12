@@ -4,11 +4,11 @@ Use the frozen inputs of [R1643](R1643-the-deep-polar-caps-constrain-the-diamete
 
 For each word the [pointwise enclosures](../notes/2026-12-10-r1654-fixed-point-tests-on-the-three-remaining-spline-bands.md) use a label $(i/512,j\pi/1024)$. Let $C$ denote the maximum absolute principal curvature at that point and $R_b$ its distance from the origin. Write $R_c$ for the earlier cap half-chord lower bound. Products in the last two columns use unrounded directed lower bounds.
 
-|Word|$i$|$j$|$C>$|$R_b>$|$R_c$|$CR_b>$|$C\max(R_b,R_c)>$|
-|---|---|---|---|---|---|---|---|
-|0|995|137|7.12075|1.47701|1.73175|10.51746|12.33137|
-|1|995|348|6.73926|1.23623|1.71441|8.33134|11.55386|
-|6|0|102|3.68163|1.27411|1.65583|4.69084|6.09616|
+Word|$i$|$j$|$C>$|$R_b>$|$R_c$|$CR_b>$|$C\max(R_b,R_c)>$
+-|-|-|-|-|-|-|-
+0|995|137|7.12075|1.47701|1.73175|10.51746|12.33137
+1|995|348|6.73926|1.23623|1.71441|8.33134|11.55386
+6|0|102|3.68163|1.27411|1.65583|4.69084|6.09616
 
 The opposite point lies in the same two-sided physical band by the equatorial and half-turn symmetries. Thus $D_0\ge2R_b$ regardless of cap replacement. With the original caps $D_0\ge2\max(R_b,R_c)$ as well. The curvature bound from a radius-$.1D_0$ tube requires $CD_0/2\le5$. For the original initial shapes the ratio of reach to diameter is less than $.04055,.04328,.08202$, respectively. For the first two even the band-only products exceed five.
 

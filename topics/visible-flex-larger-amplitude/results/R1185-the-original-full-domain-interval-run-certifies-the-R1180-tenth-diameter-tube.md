@@ -39,14 +39,14 @@ It is accepted only if the lower bounds of both leading minors and both determin
 \]
 The returned least positive values below are interval bounds for these algebraic tests. They are not mislabeled as curvature eigenvalue margins.
 
-|Radius and goal|Strictly positive terminal leaves|Strictly negative leaves|Unresolved boxes|Least returned positive bound|
-|---|---:|---:|---:|---:|
-|.917 curvature|88505|0|0|1.6819269849088767e-7|
-|.917 support|6892|0|0|.004918774589961926|
-|.877 curvature|45557|0|0|7.2131185502311e-7|
-|.877 support|6881|0|0|.011477358086361187|
-|.930 curvature|802452|11556|1192863|7.584918804148798e-12|
-|.930 support|6898|0|0|.0041341883764396395|
+Radius and goal|Strictly positive terminal leaves|Strictly negative leaves|Unresolved boxes|Least returned positive bound
+-|-:|-:|-:|-:
+.917 curvature|88505|0|0|1.6819269849088767e-7
+.917 support|6892|0|0|.004918774589961926
+.877 curvature|45557|0|0|7.2131185502311e-7
+.877 support|6881|0|0|.011477358086361187
+.930 curvature|802452|11556|1192863|7.584918804148798e-12
+.930 support|6898|0|0|.0041341883764396395
 
 The first four goals already had no unresolved domain at the end of the second original stage. The third stage nevertheless completed its full original budget on the inherited FIFO. Goal masks ensure that later unresolved .930 boxes do not reopen or replace the previously certified .917 and .877 covers.
 

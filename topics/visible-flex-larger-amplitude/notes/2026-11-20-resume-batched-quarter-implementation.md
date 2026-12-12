@@ -18,15 +18,15 @@
 
 新实现以明确小输入作一次检查：M4/N64、9个非均匀节点、306自由变量、block3、固定seed20261120；节点在复算源码中完整给出。这不是闭面候选，不能移作科学误差或收敛证据。
 
-|比较|相对差|
-|---|---:|
-|原逐点算子 vs batch 残差|1.14e−16|
-|原逐点算子 vs batch Jv|2.13e−15|
-|原逐点算子 vs batch 转置|3.32e−15|
-|quarter complex-step Jv|2.90e−16|
-|quarter 伴随内积|1.56e−16|
-|full/quarter 梯度|1.93e−17|
-|full/quarter 正常矩阵作用|5.39e−17|
+比较|相对差
+-|-:
+原逐点算子 vs batch 残差|1.14e−16
+原逐点算子 vs batch Jv|2.13e−15
+原逐点算子 vs batch 转置|3.32e−15
+quarter complex-step Jv|2.90e−16
+quarter 伴随内积|1.56e−16
+full/quarter 梯度|1.93e−17
+full/quarter 正常矩阵作用|5.39e−17
 
 两种完整平方和在此次浮点评价中相同；这不提升为逐位等价定理。缓存/无缓存对照相同，准确 affine 端口全部满足。原小报告 SHA256 `0970670eb9fd171747c477054e37bbea9d70dac4623bf47e86ac9c49b41796d8`，仅留 scratch，不保存可再生输出。
 

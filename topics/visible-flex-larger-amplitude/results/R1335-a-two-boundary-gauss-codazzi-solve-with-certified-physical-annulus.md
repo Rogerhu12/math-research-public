@@ -25,12 +25,12 @@ The 61-component collocation solve used 192 angular sampling nodes. It included 
 
 The reconstruction integrates the meridian frame on the first mirror and the angular frame on each quadrant. It obtains $X,X_v=-AB,X_{vv}=-A_vB+A^2\ell N$ on 137 radial knots. After centering the symmetry planes it projects the endpoint values to their mirror planes, reflects, Fourier transforms and retains the same 32-mode parity projection and quintic Hermite interpolation as R1331. The shared radial jets and angular mirror parity define an exact $C^2$ map. The solver tolerance does not enter the following certificates.
 
-| Object | SHA-256 |
-|---|---|
-| Two-boundary field | `a557bb1da2a8ba164013f7fb6f73c28ac8b86e2c83ecf7ef43ba41ec3993d770` |
-| Exact Hermite/Fourier source | `267e1fae63ed4bde062dc3575e6f8a858386e7ebb46259858e37098ae0c81bb1` |
-| Material clock | `8d3603ec82eab15a3b48c23076a20e91daab9f7b1d3ae71fe1a81612622318b5` |
-| Geometry packet | `993780118e869c3d91577199b1495ee9518c0f5845a29ca86f6ee4689f7b43df` |
+Object|SHA-256
+-|-
+Two-boundary field|`a557bb1da2a8ba164013f7fb6f73c28ac8b86e2c83ecf7ef43ba41ec3993d770`
+Exact Hermite/Fourier source|`267e1fae63ed4bde062dc3575e6f8a858386e7ebb46259858e37098ae0c81bb1`
+Material clock|`8d3603ec82eab15a3b48c23076a20e91daab9f7b1d3ae71fe1a81612622318b5`
+Geometry packet|`993780118e869c3d91577199b1495ee9518c0f5845a29ca86f6ee4689f7b43df`
 
 The R1331 rational Gram calculation on 139 joint radial cells yields the upward-rounded bound $5.298472001815021\cdot10^{-7}$. The R1331 directed geometry kernel passed 139264 boxes. Its lower margins on the angular azimuth derivative, the axial–azimuth Jacobian and the immersion area exceed $.8600755,.9330858,1.8155029$ respectively. The quadrant sign margins exceed $.7670049,.9574560$. The degree-one angular projection and strict monotonic axial coordinate at fixed azimuth give injectivity by the R1331 argument. The geometry log has SHA-256 `9551ef340141d9d0804f9fe363d23a3a0ca2d4c9214d30c494a7b88f0d343b7d`.
 

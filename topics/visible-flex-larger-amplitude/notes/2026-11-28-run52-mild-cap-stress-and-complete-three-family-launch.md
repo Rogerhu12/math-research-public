@@ -44,16 +44,16 @@ hard_heads的自由列在这个整领内恒为零。这个正数随空间、频�
 
 ROOT逐字读过新物理三源、完整参数、观察主管与workflow，并独立重算下面八件的UTF-8长度、SHA-256和Git blob身份；请求24科学输入与交付manifest逐一一致，20个完整科学父和4个共用控制源与主线tree身份相同。完整角色/参数/父源和四个共用主管的三身份见[启动请求](../computations/run52-mild-cap-stress-request.json)与[完整交付](../computations/run52-complete-mild-cap-stress-source-and-launch-delivery.json)。完整参数在请求和manifest中也逐字一致。
 
-|文件|字节|SHA-256|Git blob|
-|---|---:|---|---|
-|`scripts/resume_20261128/bent_mild_cap_stress_phase.py`|15618|`f8e24b72c67a766fe9e3d38bcaa9ab945ffc7db45bc438ac1d6e39e2626a83ae`|`a4c66a5fa7dcba1284bde2319fe9ed4521de9bc2`|
-|`scripts/resume_20261128/bent_mild_cap_pullback_fields.py`|4906|`9e56b842ba3483f8e3bb829e76bb6ff3cda90d4a707c8c90080710e6ad1b4943`|`bbd83abce4f885a06eded9edb91e4262e1e9b635`|
-|`scripts/resume_20261128/bent_mild_cap_stress_system.py`|6191|`51e2852875151d47b73a23e71f6507f05090b63b447db6f499c3e766066af78c`|`dd454d591f1e50370090936079446958292962d9`|
-|`computations/bent-mild-cap-stress-phase-design-v1.json`|7878|`6ca805a1145a45a072685915e796858501b68a1aa709ab0b9dca90315a23248c`|`f49679bba4d280a12f630ee86797fd4dbf3b7586`|
-|`scripts/resume_20261128/observe_bent_mild_cap_stress_search.py`|1488|`db61650e112b96270fe6778574daf961ec21bf4f32a02d15be50441bf6a3e58e`|`676b30711d0aa38ee1e8b499894427dc6254f0ea`|
-|`.github/workflows/visible-larger-run52-mild-cap-stress.yml`|5126|`3dc2b70aee06721d4554a40dffbb7b1315e3edf2ee59df7e4cf9a86c343d8a7a`|`52f426ab0a3e47cc140e1c5ec1ff1f766070a6c1`|
-|`computations/run52-mild-cap-stress-request.json`|29810|`68235f0f3af6ecfbc19ca7c48206634671e00f27448374d1ad52623609dd357b`|`886c69e73edd700a6c70b6fc6ffdbf72e7439262`|
-|`computations/run52-complete-mild-cap-stress-source-and-launch-delivery.json`|40456|`a6b1d5b36eac66c96d632a6758bc884b53ef75a8f9c6cb0c37ad18de85b959ff`|`0f32295b46dc52308de482e989dc90adec305687`|
+文件|字节|SHA-256|Git blob
+-|-:|-|-
+`scripts/resume_20261128/bent_mild_cap_stress_phase.py`|15618|`f8e24b72c67a766fe9e3d38bcaa9ab945ffc7db45bc438ac1d6e39e2626a83ae`|`a4c66a5fa7dcba1284bde2319fe9ed4521de9bc2`
+`scripts/resume_20261128/bent_mild_cap_pullback_fields.py`|4906|`9e56b842ba3483f8e3bb829e76bb6ff3cda90d4a707c8c90080710e6ad1b4943`|`bbd83abce4f885a06eded9edb91e4262e1e9b635`
+`scripts/resume_20261128/bent_mild_cap_stress_system.py`|6191|`51e2852875151d47b73a23e71f6507f05090b63b447db6f499c3e766066af78c`|`dd454d591f1e50370090936079446958292962d9`
+`computations/bent-mild-cap-stress-phase-design-v1.json`|7878|`6ca805a1145a45a072685915e796858501b68a1aa709ab0b9dca90315a23248c`|`f49679bba4d280a12f630ee86797fd4dbf3b7586`
+`scripts/resume_20261128/observe_bent_mild_cap_stress_search.py`|1488|`db61650e112b96270fe6778574daf961ec21bf4f32a02d15be50441bf6a3e58e`|`676b30711d0aa38ee1e8b499894427dc6254f0ea`
+`.github/workflows/visible-larger-run52-mild-cap-stress.yml`|5126|`3dc2b70aee06721d4554a40dffbb7b1315e3edf2ee59df7e4cf9a86c343d8a7a`|`52f426ab0a3e47cc140e1c5ec1ff1f766070a6c1`
+`computations/run52-mild-cap-stress-request.json`|29810|`68235f0f3af6ecfbc19ca7c48206634671e00f27448374d1ad52623609dd357b`|`886c69e73edd700a6c70b6fc6ffdbf72e7439262`
+`computations/run52-complete-mild-cap-stress-source-and-launch-delivery.json`|40456|`a6b1d5b36eac66c96d632a6758bc884b53ef75a8f9c6cb0c37ad18de85b959ff`|`0f32295b46dc52308de482e989dc90adec305687`
 
 原README、所有证明、源参及原预算继续有效。该启动不填未返数值，也不因R785/R786参考场的厚度与宏观位移已证就把拟合结果当作同一场。ROOT的这次小文本发布使用根README授权的云端fallback；不是本地git pull。
 
@@ -67,13 +67,13 @@ ROOT已全文读修正两源并核逐行差异：positive**4仅改为squared=pos
 
 参数文件唯一变化为R784源SHA；所有24新actual输入、请求的direct_input_lineage以及manifest的mathematics列表一致，全部引用已逐项核同。original_failed_attempt专段保最初两源、参数、请求、manifest、run/job/PID/exit与原报告完整身份。主管和workflow不变，正常原入口重新执行九个粗起点和三族各4/8/16、共18阶段及三次全部原末验证；不以修复为由缩减工作，也不新增fixture/准入运行。新run与实际结果仍待自然返回。
 
-|完整替换件|字节|SHA256|Git blob|
-|---|---:|---|---|
-|scripts/resume_20261128/bent_mild_cap_pullback_fields.py|4948|b9efe959aa574cb77c3f2cdd3748cbd28dfe544fc5c0e83350c2285f14944cf5|cbc8cd6f96e07cdb8a34b5a802f5fb23ad2df349|
-|scripts/resume_20261126/r784_first_nonlinear_cap_continuation.py|2235|50613a463ed2a1389de44b8259eb20a76ae3848013f5a20549cf63651e923c7a|3078f1b5e5947ef445a219a75254a226fe21e687|
-|computations/bent-mild-cap-stress-phase-design-v1.json|7878|dc4160e8ea069181d877387374b5ba2d1d574283b9b1390f74d15d42f78d6b4f|4dfd1983b099a883a23095ae820e50712ae7eb08|
-|computations/run52-mild-cap-stress-request.json|33441|2b2efd29dde800fe4403429b2e7095d75a4c4e460a0697bd6c66ca46850dd6f7|4320d4b44f890b52ff9279c92163df72753bab04|
-|computations/run52-complete-mild-cap-stress-source-and-launch-delivery.json|45323|b5d841e0ea226d7144c1c03a7550f304cef948687ab2830f23785606e614be8a|0a610d900a56ebc1567fc4a2e3e3893a3c8234e5|
+完整替换件|字节|SHA256|Git blob
+-|-:|-|-
+scripts/resume_20261128/bent_mild_cap_pullback_fields.py|4948|b9efe959aa574cb77c3f2cdd3748cbd28dfe544fc5c0e83350c2285f14944cf5|cbc8cd6f96e07cdb8a34b5a802f5fb23ad2df349
+scripts/resume_20261126/r784_first_nonlinear_cap_continuation.py|2235|50613a463ed2a1389de44b8259eb20a76ae3848013f5a20549cf63651e923c7a|3078f1b5e5947ef445a219a75254a226fe21e687
+computations/bent-mild-cap-stress-phase-design-v1.json|7878|dc4160e8ea069181d877387374b5ba2d1d574283b9b1390f74d15d42f78d6b4f|4dfd1983b099a883a23095ae820e50712ae7eb08
+computations/run52-mild-cap-stress-request.json|33441|2b2efd29dde800fe4403429b2e7095d75a4c4e460a0697bd6c66ca46850dd6f7|4320d4b44f890b52ff9279c92163df72753bab04
+computations/run52-complete-mild-cap-stress-source-and-launch-delivery.json|45323|b5d841e0ea226d7144c1c03a7550f304cef948687ab2830f23785606e614be8a|0a610d900a56ebc1567fc4a2e3e3893a3c8234e5
 
 原首次真实pull为19:39:12Z至7b44f696b781703d813d8fc0b999580bd2a278f4，双README核同；root本次云读非pull。前述硬固定领的严格正误差对照范围继续有效。
 

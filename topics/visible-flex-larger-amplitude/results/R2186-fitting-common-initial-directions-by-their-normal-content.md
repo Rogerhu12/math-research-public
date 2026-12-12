@@ -6,14 +6,14 @@ For each initial Chebyshev–Jacobi space $(D,M,K)$, let $U$ evaluate its positi
 
 Six nonlinear steps use the moving diagonal factors $(10^{-11},5\cdot10^{-13},4\cdot10^{-14},2\cdot10^{-14},2\cdot10^{-14},6\cdot10^{-14})$ and the initial factors $(5\cdot10^{-10},10^{-11},10^{-13},10^{-14},10^{-14},10^{-14})$. Use powers $p=2,2,2,2.8,3.5,4.5$, weighting each vector $r$ by $\min(200,(1+\|r\|^2/(s+10^{-26}))^{p/4-1/2})$, with $s$ the mean squared norm over all positive times and training points. Use the same weight on its two Jacobians. Recheck after a line search using the actual nonlinear residuals. Positive clocks, independent grids and the frozen-matrix repair follow R2166.
 
-|Section|Moving|Initial|Retained / original|Positive times|Last training peak, ppb|Held peak, ppb|Held max curvature modulus|
-|---:|---|---|---:|---:|---:|---:|---:|
-|0|112,72,44|21,19,11|289 / 860|8|.570244|.597825|3.014534|
-|1|140,95,52|24,23,14|419 / 1248|10|.184333|.490998|3.012971|
-|2|171,115,61|22,19,12|309 / 920|10|.226707|.425866|3.014754|
-|3|125,84,48|23,23,14|407 / 1212|18|.395333|.430981|3.029769|
-|4|151,99,54|27,25,15|506 / 1508|14|.411040|.411073|3.012640|
-|5|173,115,63|26,23,14|443 / 1320|12|.154345|.434625|3.011124|
+Section|Moving|Initial|Retained / original|Positive times|Last training peak, ppb|Held peak, ppb|Held max curvature modulus
+-:|-|-|-:|-:|-:|-:|-:
+0|112,72,44|21,19,11|289 / 860|8|.570244|.597825|3.014534
+1|140,95,52|24,23,14|419 / 1248|10|.184333|.490998|3.012971
+2|171,115,61|22,19,12|309 / 920|10|.226707|.425866|3.014754
+3|125,84,48|23,23,14|407 / 1212|18|.395333|.430981|3.029769
+4|151,99,54|27,25,15|506 / 1508|14|.411040|.411073|3.012640
+5|173,115,63|26,23,14|443 / 1320|12|.154345|.434625|3.011124
 
 Every held maximum is at $t=1$. Training entries refer to differences in the original whitening frame. Held values always use the actual new initial metric. In section 2 the last maximum is on the physical disk at normalized radius .99844593, longitude $\pi/2$. The independent reading of section 5 is over 2.8 times its training value. Section 3 has the most clocks, but its last curvature also exceeds the old sufficient ceiling 3.0229. These are six distinct reference choices and none inherits the R2151 certificate.
 

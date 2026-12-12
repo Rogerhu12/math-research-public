@@ -4,11 +4,11 @@
 
 The preceding log segment is also available at its [original November 13 entry](2026-11-13-root-log-history-through-8ed411c73e21.md).
 
-| Original file identity | Value |
-| --- | --- |
-| Bytes | 92292 |
-| Git blob | `6157d33b309552a9833475acfef430945a45d4ad` |
-| SHA-256 | `f8682b8542a58d136e70bb6969092922a22fa8e648564c43512a9b0130d531d3` |
+Original file identity|Value
+-|-
+Bytes|92292
+Git blob|`6157d33b309552a9833475acfef430945a45d4ad`
+SHA-256|`f8682b8542a58d136e70bb6969092922a22fa8e648564c43512a9b0130d531d3`
 
 To recover the exact original bytes from a repository containing the public revision, run
 

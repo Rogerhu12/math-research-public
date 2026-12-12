@@ -21,14 +21,14 @@
 
 ## 已完成的字节范围
 
-| 原件范围 | 完成的 Actions 读回 |
-|---|---:|
-| domain NPZ / 内含NPY数组 | 207 / 1340 |
-| condensed NPZ / 原数组引用 / 唯一完整数组 | 108 / 42 / 38 |
-| 凝聚与恢复raw文件 | 14 / 415120992 B |
-| 实际源码SHA对照 | 68，缺失声明0 |
-| 原collocation observer报告 | 19 |
-| 原midpoint observer NPZ | 10，全部有匹配原descriptor |
+原件范围|完成的 Actions 读回
+-|-:
+domain NPZ / 内含NPY数组|207 / 1340
+condensed NPZ / 原数组引用 / 唯一完整数组|108 / 42 / 38
+凝聚与恢复raw文件|14 / 415120992 B
+实际源码SHA对照|68，缺失声明0
+原collocation observer报告|19
+原midpoint observer NPZ|10，全部有匹配原descriptor
 
 domain检查包含完整B/Gamma/Pi分块及其拼接身份、原beta、mesh、y/RHS、尺度、原中点输入和原捕获端点J/P。condensed检查保留所有完整数组组成部分，没有截断basis或省略引用。14个raw包括原g、局部索引、完整仿射列及误差、7101维局部平方根/仿射项/梯度/中心，以及实际恢复向量、请求右端、局部不匹配和原H残差。上述是原保存字节的核验，没有重新形成A/B/H或求解。
 

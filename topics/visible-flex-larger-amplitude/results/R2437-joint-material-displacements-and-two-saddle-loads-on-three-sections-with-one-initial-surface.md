@@ -2,11 +2,11 @@
 
 The three R2333 sections at $t=.0166015625,.0199404296875,.443359375$ start with sampled relative Gram spectral radii $0.858913,0.712039,0.916277$ ppb, respectively. Fitting all three real positions together while keeping their common initial surface fixed gives $0.759489,0.657275,0.786902$ ppb after adding the two nonnegative metric loads on the corresponding deformed saddle regions. All three positions are evaluated on a separate offset grid. The two loads are an ideal metric correction, and the bare position metrics have larger residuals.
 
-| Physical time | Starting surface, ppb | Fixed initial surface, position alone, ppb | With both smooth loads, ppb | Sampled maximum absolute principal curvature of that position |
-|---:|---:|---:|---:|---:|
-| .0166015625 | .858913 | 2.789006 | .759489 | 2.999759 |
-| .0199404296875 | .712039 | 6.831220 | .657275 | 2.997869 |
-| .443359375 | .916277 | 9.392244 | .786902 | 2.845795 |
+Physical time|Starting surface, ppb|Fixed initial surface, position alone, ppb|With both smooth loads, ppb|Sampled maximum absolute principal curvature of that position
+-:|-:|-:|-:|-:
+.0166015625|.858913|2.789006|.759489|2.999759
+.0199404296875|.712039|6.831220|.657275|2.997869
+.443359375|.916277|9.392244|.786902|2.845795
 
 **Material fields and common metric.** The common initial position is the original physical position `O.baseline(0.)+O.real(curve(0.))`. On each subsequent section the four independent scalar fields multiply the three Cartesian unit vectors and a smoothed unit normal. Their basis functions are compactly supported radial functions of the initial material position with the reflection parities of that coordinate. For overlapping supports of radii $.24,.155,.10$, the fit used 520, 1193 and 2663 symmetry-reduced centers. The optional common initial displacement has one scalar field multiplying its own smoothed unit normal. Its linearized Gram enters all three section equations with a minus sign. Each section uses its own two asymptotic covectors wherever its second form is indefinite. The angular directions and positive weights are recomputed after the accepted physical change and on the independent grid. The smooth load uses the quintic gate from $-\det B=.0001$ to .0002 in the implementation's reference frame and the regularization parameter $5\,10^{-8}$ in the ppm-scaled residual. Its displayed maximum agrees with the unrestricted two-ray optimum to the precision in the table.
 

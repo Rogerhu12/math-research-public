@@ -61,9 +61,9 @@ M320 pure 的 controller parent 是已存在的参考 bundle，允许真正首�
 
 ## 6. 本次完整交付与发布边界
 
-| 完整文件 | bytes | SHA256 | 远端未引用 Git blob |
-|---|---:|---|---|
-| resume-20261126-followups-07-returned-stages2-3-complete-parameters.json | 21409 | `1e8809cfef81fa48fc1755b8c91743f907e52fda9e833e9dfb64db9d93ac9e7d` | `f111a54cf2ff61be537ce85b55ea569ebf3bbf8c` |
-| resume-20261126-followups-07.json | 86173 | `ac39413d179e75079dae0391c99f73cc40970b0d9ef4401afeb18117db985b6d` | `140064a25b7b7172faeea8a9e0e227d9d0493eb5` |
+完整文件|bytes|SHA256|远端未引用 Git blob
+-|-:|-|-
+resume-20261126-followups-07-returned-stages2-3-complete-parameters.json|21409|`1e8809cfef81fa48fc1755b8c91743f907e52fda9e833e9dfb64db9d93ac9e7d`|`f111a54cf2ff61be537ce85b55ea569ebf3bbf8c`
+resume-20261126-followups-07.json|86173|`ac39413d179e75079dae0391c99f73cc40970b0d9ef4401afeb18117db985b6d`|`140064a25b7b7172faeea8a9e0e227d9d0493eb5`
 
 root 发布前应以原 queue whole SHA / 四个 pending 完整对象核对当前分支，保其他同时到来的新步骤；本草案未更新 ref。以上四 pending 已逐对象保持，真实 2/3 全对象已完整归档。源码/参数处理没有运行科学或引入新 fixture，也没有将排队当作已执行、已接受或连续几何完成。

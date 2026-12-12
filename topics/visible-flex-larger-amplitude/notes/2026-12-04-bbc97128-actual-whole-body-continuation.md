@@ -6,22 +6,22 @@ Session: Astra-larger-bbc97128-20261204. Source commit: `6bda2ef9e816917a9b0bb14
 
 Public [Actions 47192585677](https://github.com/Rogerhu12/math-research-public/actions/runs/47192585677), job144561826241, completed with Python3.12.16, NumPy2.5.5 and SciPy1.18.1. The actual artifact15768404408 is41927B, ZIP SHA256 `3ff52ad8dbbe3f053554b61aa21071989e5560c2eda5daca858b54d16dfafe7c`. Its checkpoint files are the warm starts of the next computations; they are not copied into git.
 
-|Actual checkpoint|Material lower bound|Independent angular-clock spectral error|Sample diameter|Status|
-|---|---:|---:|---:|---|
-|baseline|.2549059341|.00372074738|2.53274528|new cap and fitted whole body|
-|amplitude.42|.4200000000|.00662839724|2.56203273|changing-metric design|
-|amplitude.512, denser audit|.5120000000|.0130038741122|2.56471183238|fails ppm, thickness and this material/D witness|
+Actual checkpoint|Material lower bound|Independent angular-clock spectral error|Sample diameter|Status
+-|-:|-:|-:|-
+baseline|.2549059341|.00372074738|2.53274528|new cap and fitted whole body
+amplitude.42|.4200000000|.00662839724|2.56203273|changing-metric design
+amplitude.512, denser audit|.5120000000|.0130038741122|2.56471183238|fails ppm, thickness and this material/D witness
 
 The final denser evaluation gives material/Dsample=.19963256438, sample principal curvature4.75258775 and its product with Dsample12.18901804. The sampled ordered-normal-chord radius .2163887348704 gives only an upper bound for reach; divided by Dsample this is about.08437. The measured support .2530752352 is not by itself a reach certificate. All six true cap/shoulder2jet residuals are at most2.83e-13; continuity of the seam did not solve the global metric error.
 
 Reproducible manifest SHA256 values:
 
-|File within artifact|Bytes|SHA256|
-|---|---:|---|
-|00-baseline.json|19563|e4440268d574e6a9ddc3f5d38249b2079a4cbf0d5e6ecd1db5d58f1f17db8253|
-|amplitude.42.json|21135|7956481be6ed02fde0082cd871d63ad214f7a1b94ba11570ebc1428ef7ca14da|
-|amplitude.512.json|21290|91f2f5cd0fa6aa62b59f9d8be2e05dd4e45f1d44f28a09a5da2ae80a0c9d3c64|
-|final-audit.json|742|4281dcfa9da6daab8511af8e4ea3bf8292fa251bc1d062df08d967e2f99739de|
+File within artifact|Bytes|SHA256
+-|-:|-
+00-baseline.json|19563|e4440268d574e6a9ddc3f5d38249b2079a4cbf0d5e6ecd1db5d58f1f17db8253
+amplitude.42.json|21135|7956481be6ed02fde0082cd871d63ad214f7a1b94ba11570ebc1428ef7ca14da
+amplitude.512.json|21290|91f2f5cd0fa6aa62b59f9d8be2e05dd4e45f1d44f28a09a5da2ae80a0c9d3c64
+final-audit.json|742|4281dcfa9da6daab8511af8e4ea3bf8292fa251bc1d062df08d967e2f99739de
 
 The near-constant curvature peak across the six amplitude stages suggests a collar contribution. The old logs did not contain its location, so no location is asserted from them. The new audit adds49 independent stations inside the actual lifting collar and prints both the maximum's material position and the maximum outside the collar. The continued source uses a wider collarW=.38 and a radius continuation which stays unchanged near the actual rim, then saturates with scale.08. Its function and first two derivatives agree at the start of saturation, preserving the actual C²2jet. These are changes to the full surface input, not precision refinement of the old map.
 

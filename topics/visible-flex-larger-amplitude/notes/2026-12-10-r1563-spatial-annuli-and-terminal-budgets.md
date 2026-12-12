@@ -2,11 +2,11 @@
 
 [R1563](../results/R1563-a-smooth-flat-end-supports-every-finite-Cartesian-isometric-jet.md) proves a frequency-by-frequency, all-orders statement on one terminal annulus. The following finite physical tests preserve their different hard geometries and numeric inputs. In particular, the depth-48 terminal condition is an approximation to the infinite natural line. All three new jobs checked the three repository instructions and found no changes.
 
-| Physical source | Native run / job | Actual main pull on 2026-12-10 UTC | Complete scalar receipt (Git blob) |
-|---|---|---|---|
-| Eight arclength-clocked spatial annuli | 48493075045 / 148968518298 | 07:08:25.253893671 at b83df6132a67f4f911e0da7c2736959ec8ca149c | a13c178b2ff0d7e83eda7831458df4028aee017a |
-| Four capacitary-coordinate and normal-shape fits | 48494466687 / 148973184317 | 07:18:12.396916500 at ab4fbaa586db81249bf3d2e4dbc802efab2fc54a | 8894a15a6735663ff475d23bec63d6e77c254239 |
-| Four physical alternating right ends | 48497033521 / 148981750206 | 07:36:13.111020090 at c4885ce8279436e00f8febb57706baee636eb44e | a0aaa79d2a2a255b28eac62001607b35dbacc9d8 |
+Physical source|Native run / job|Actual main pull on 2026-12-10 UTC|Complete scalar receipt (Git blob)
+-|-|-|-
+Eight arclength-clocked spatial annuli|48493075045 / 148968518298|07:08:25.253893671 at b83df6132a67f4f911e0da7c2736959ec8ca149c|a13c178b2ff0d7e83eda7831458df4028aee017a
+Four capacitary-coordinate and normal-shape fits|48494466687 / 148973184317|07:18:12.396916500 at ab4fbaa586db81249bf3d2e4dbc802efab2fc54a|8894a15a6735663ff475d23bec63d6e77c254239
+Four physical alternating right ends|48497033521 / 148981750206|07:36:13.111020090 at c4885ce8279436e00f8febb57706baee636eb44e|a0aaa79d2a2a255b28eac62001607b35dbacc9d8
 
 The two spatial annulus suites use the actual 84-control words in artifact 16366965655, SHA256 b767b7523454f418a4c5daf01967e88543e8a36b4edc405c2323b5b8a48d4a9f. The independent training and held-out grids are part of the literal sources. R1551 supplies the coaxial hardware. The 42- and 99-direction annulus fits at all four radii used 16 and 22 function evaluations as their respective budgets. Independent 83 by 96 curvature/Gram sampling retained the original complete hard germs. The initial four maximum Gram discrepancies were 1.171, .9234, .7986 and .7205. Every revised candidate was worse there, with discrepancy 1.733 to 3.253 and sampled principal curvature above 420. The two radii 1.35 and 1.48 then received the full two-dimensional harmonic chart with independent radial metric, followed by 27 true normal shape directions. All four 14/26-evaluation budgets ended. The final shape-and-chart held-out discrepancies were 39.4385 and 41.6667. The corresponding sampled curvatures were 11504.7 and 2738.12. No completed metric shoulder resulted.
 

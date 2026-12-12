@@ -26,14 +26,14 @@ $$
 
 当前 R400 与动态 $M$ profile 都实际复用以下原源：
 
-| 来源 | 本文实际使用的函数或责任 |
-|---|---|
-| geometry_20261114_r225_free_core_bvp.py / a1e5486a | BatchedFFTFlow.synth_real、project_real、__call__：irfft → 全 d/dd → normal/binormal → rfft |
-| geometry_20261114_full_dn_augmented.py / f76b9c37 | AugmentedFlow.physical、__call__：完整物理行、逐节点 active controls、恒等零的常数行 |
-| geometry_20261115_continuous_ten_fixed_power_augmented_v3.py / a248e957 | 仅替 scalar_jets，逐节点读取当前 raw_jet；原物理主体继承不变 |
-| geometry_20261114_full_dn_solve.py / c6a1f4d8 | frozen_physical_residual、最终 actual.json.gz：固定末端 controls 的物理 RHS 与逐节点增广 RHS 分别保存 |
-| 原 43f217d1、bf7dedd2 与当前动态 $M$ CP | 完整 mesh、physical、physical_rhs、augmented、augmented_rhs、core 的实际数组身份 |
-| geometry_20261115_shared_active_interval_balls.py / 675ab8df | ExactFiniteField.prefix_coefficients：实际节点定义的全部 $3M+2$ 个六项 Hermite 多项式 |
+来源|本文实际使用的函数或责任
+-|-
+geometry_20261114_r225_free_core_bvp.py / a1e5486a|BatchedFFTFlow.synth_real、project_real、__call__：irfft → 全 d/dd → normal/binormal → rfft
+geometry_20261114_full_dn_augmented.py / f76b9c37|AugmentedFlow.physical、__call__：完整物理行、逐节点 active controls、恒等零的常数行
+geometry_20261115_continuous_ten_fixed_power_augmented_v3.py / a248e957|仅替 scalar_jets，逐节点读取当前 raw_jet；原物理主体继承不变
+geometry_20261114_full_dn_solve.py / c6a1f4d8|frozen_physical_residual、最终 actual.json.gz：固定末端 controls 的物理 RHS 与逐节点增广 RHS 分别保存
+原 43f217d1、bf7dedd2 与当前动态 $M$ CP|完整 mesh、physical、physical_rhs、augmented、augmented_rhs、core 的实际数组身份
+geometry_20261115_shared_active_interval_balls.py / 675ab8df|ExactFiniteField.prefix_coefficients：实际节点定义的全部 $3M+2$ 个六项 Hermite 多项式
 
 新库逐字核四个物理源的完整 SHA，并核它们在实际 CP runtime closure 中的来源。真实加载的 R575 对象又带着实际 R553 类、R521 函数与 675 系数方法的来源绑定。新库不凭 family 标签或 class 名字相同作来源替代；类身份使用实际对象的 type.__module__、实际 __file__、源码 SHA 和对应 module 中的确切 class。
 

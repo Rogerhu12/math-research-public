@@ -8,11 +8,11 @@ This small revision repairs [actual request52's pre-worker transport failure](20
 
 The existing independent direct-LD source basenames are retained, with new source identities; request52's prior versions remain in Git history.
 
-| File in computations | New bytes | New SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_native_rawcell0_direct_ld_capture.py` |24018| `a63ffda643044787cb0ad5fb0d7c2aa4e4b34090fefa4b9053f4f2550bf85dbf` |
-| `geometry_20261114_native_rawcell0_direct_ld_capture_hook.mjs` |50976| `3499f7abb96a4f25c4c3a986d97dc8aea3b21742770aabe7abe2822ad8b3caf4` |
-| `geometry_20261114_rawcell0_direct_ld_worker.py` |11428| `87ab92d9234d6e58103d44d125ce5510f9cde34ac37df251b7e63dcb6747a9c8` |
+File in computations|New bytes|New SHA256
+-|-:|-
+`geometry_20261114_native_rawcell0_direct_ld_capture.py`|24018|`a63ffda643044787cb0ad5fb0d7c2aa4e4b34090fefa4b9053f4f2550bf85dbf`
+`geometry_20261114_native_rawcell0_direct_ld_capture_hook.mjs`|50976|`3499f7abb96a4f25c4c3a986d97dc8aea3b21742770aabe7abe2822ad8b3caf4`
+`geometry_20261114_rawcell0_direct_ld_worker.py`|11428|`87ab92d9234d6e58103d44d125ce5510f9cde34ac37df251b7e63dcb6747a9c8`
 
 The selected-step source `geometry_20261114_native_rawcell0_direct_ld_window.mjs` remains SHA256 `1ba3f30702b26aa78b4aceb0b2d3d5d71ea8fa858b114d982ead185330faa5d9`. The actual50 arithmetic helper remains `01ec3476ce8d2331b49122ce3d001908eb427d52ea52d367a978cd6de9dde548`.
 

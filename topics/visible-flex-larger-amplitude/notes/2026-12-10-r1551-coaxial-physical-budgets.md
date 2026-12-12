@@ -2,13 +2,13 @@
 
 Use Python 3.12, NumPy 2.2.6 and SciPy 1.15.3. From the topic directory set `PYTHONPATH=scripts/r1542:scripts/r1549:scripts/r1551` and use one BLAS thread. The five literal entry points below contain independent physical inputs; the pre-existing r1542/r1549 directories provide their original imported primitives. Running the two strict checkers does not rerun any placement or shoulder optimizer.
 
-| Entry in scripts/r1551 | Full original execution | Stored original scalar receipt |
-|---|---|---|
-|low_tilt_strong_spindle_words.py|48470103754 / 148891883680|24ebbdcc4fc855bf98a33393a229221fcf622c9b|
-|directed_coaxial_axis.py|48470680692 / 148893805088|24ebbdcc4fc855bf98a33393a229221fcf622c9b|
-|coaxial_real_shoulder.py|48471089588 / 148895187479|9bbddfe442f413dabe17f180959eefdc13376d8d|
-|coaxial_world_geodesics.py|48471592532 / 148896892578|5ba496d33767f400fc78d818c8e1f2695f55632b|
-|strong_spindle_geodesic_arc_gate.py|48471717156 / 148897320824|5ba496d33767f400fc78d818c8e1f2695f55632b|
+Entry in scripts/r1551|Full original execution|Stored original scalar receipt
+-|-|-
+low_tilt_strong_spindle_words.py|48470103754 / 148891883680|24ebbdcc4fc855bf98a33393a229221fcf622c9b
+directed_coaxial_axis.py|48470680692 / 148893805088|24ebbdcc4fc855bf98a33393a229221fcf622c9b
+coaxial_real_shoulder.py|48471089588 / 148895187479|9bbddfe442f413dabe17f180959eefdc13376d8d
+coaxial_world_geodesics.py|48471592532 / 148896892578|5ba496d33767f400fc78d818c8e1f2695f55632b
+strong_spindle_geodesic_arc_gate.py|48471717156 / 148897320824|5ba496d33767f400fc78d818c8e1f2695f55632b
 
 The small-tilt hardware selector performed all 16384 trials. 15993 passed its longitude/domain checks and 459 gave positive preliminary slacks. The 36 finer screens, six bounded placements (42 iteration cap) and three independent 30-by-96 disk / 48-direction-grid audits completed. The best three final marked lower diagnostics were .86489324, .87532997 and .87183273, at distinct nonzero physical tilts. Its actual pull was 04:11:52.166071400 UTC at 85f9377e52e2dfa934cda0ef6d50504cc2dc0e3c; all three rule files matched. The four exactly centered and untilted R1551 words differ from these selected poses. Their material constants, actual hardware, directed arithmetic and the narrower fourth allocation all appear in [R1551](../results/R1551-five-labels-on-a-coaxial-nonumbilic-spindle-with-a-stationary-backing.md).
 

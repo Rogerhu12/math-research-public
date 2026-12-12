@@ -106,25 +106,25 @@ The order-four test of a pure second harmonic vanishes for every phase when $\ma
 
 All computations in this section are covered by [the numerical inputs and outputs](../notes/2026-12-10-r1589-coupled-physical-budgets.md). On the **unchanged** original six R1585 control boxes, the lower and upper integers for $10^4\mathcal J$ are:
 
-|R1585 word|lower|upper|
-|---|---|---|
-|0|332|336|
-|1|309|313|
-|2|304|308|
-|3|340|344|
-|4|285|289|
-|5|320|324|
+R1585 word|lower|upper
+-|-|-
+0|332|336
+1|309|313
+2|304|308
+3|340|344
+4|285|289
+5|320|324
 
 The sign result is independent of any new fit. For the **new** inputs select exactly the three control indices and the corrected potential center of the three-control verifier. It reads the original physical output of run 48539829364 and uses each selected coefficient rounded to denominator $10^{14}$. The scalar $L$ and the tail parameter are entries 0 and 1. The other entries are the initial knots as in R1585 with the same continuous cubic interpolation and appended negative tail value. Allow the three displayed zero-based controls to vary by $10^{-9}$ apiece. No one of the old control boxes is used as a proved bound on these new shapes.
 
-|word|seed|N|controls|$D^2$|$C$|$P_2$|$P_4$|$Y_2$|$Y_4$|
-|---|---|---|---|---|---|---|---|---|---|
-|0|2|16|4,7,14|193947|21962|10141|27612|8866|26491|
-|1|1|14|3,4,13|136405|26387|10604|40482|11585|37560|
-|2|2|16|3,4,14|197619|22067|10132|31724|8953|29034|
-|3|3|20|5,8,19|229323|20388|10039|34307|8624|27846|
-|4|2|18|5,7,15|193669|21952|10165|24035|9461|23939|
-|5|1|18|3,5,16|133305|26322|10673|37098|11835|35491|
+word|seed|N|controls|$D^2$|$C$|$P_2$|$P_4$|$Y_2$|$Y_4$
+-|-|-|-|-|-|-|-|-|-
+0|2|16|4,7,14|193947|21962|10141|27612|8866|26491
+1|1|14|3,4,13|136405|26387|10604|40482|11585|37560
+2|2|16|3,4,14|197619|22067|10132|31724|8953|29034
+3|3|20|5,8,19|229323|20388|10039|34307|8624|27846
+4|2|18|5,7,15|193669|21952|10165|24035|9461|23939
+5|1|18|3,5,16|133305|26322|10673|37098|11835|35491
 
 Divide each of the last six columns by 10000 to get strict upper bounds. $P_j,Y_j$ use R1585 unit waist normalization in this table only. The maximum curvature $C$ satisfies $C^2D^2<100$ separately in each row. As in R1585, the 1024 closed subcells on each polynomial piece and 1024 on the last exponential chart cover $g>0$, positive growth coefficient, the whole physical diameter and the curvatures. Nested normal parallels give reach $\ge 1/C$ for each of these closed initial surfaces.
 

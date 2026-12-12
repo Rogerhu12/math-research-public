@@ -44,10 +44,10 @@ ac>(v f_0+d_f)^2 .
 $$
 These inequalities prove both $vg+D>0$ and $vg-D>0$ on the entire cell, hence the stated relative operator bound. The cells cover the radial circle and the estimate already includes every pair $(\theta,u)$. Since $g$ is positive definite and the bound is less than one, the true induced metric is positive definite everywhere.
 
-| Complete radial covering | Strict all-point, all-time relative bound |
-|---|---:|
-| 2,048 cells | $832110\times10^{-12}$ |
-| 4,096 cells | $756243\times10^{-12}$ |
+Complete radial covering|Strict all-point, all-time relative bound
+-|-:
+2,048 cells|$832110\times10^{-12}$
+4,096 cells|$756243\times10^{-12}$
 
 ## Replay
 
@@ -100,10 +100,10 @@ The dependent job [146360873526 in run 47737425084](https://github.com/Rogerhu12
 
 The material coordinates and time law remain $\theta=q+\tau,\ u=4\tau$. The initial checkpoint has 1,925 signed spatial frequency rows. Both complete pin_frequency and pin_coefficient arrays remain exactly equal through the two solves, with metric-content SHA-256 3980db349b7c94946c6481aba2daeabad42a319b830f8834b22eb42c1fdfc474. Thus these are actual refinements of the same entire $g$.
 
-| Actual physical basis | Independent fine-grid relative Gram | Checkpoint SHA-256 |
-|---|---:|---|
-| $96\times4\times1$, two passes of 40 evaluations, LSMR limit 650 | $3.2551919675951746\,10^{-7}$ | 12948aabdfb6450663224751f55be5baf0f7f7a727520501a5a02e8443383c3d |
-| $128\times6\times3$, two passes of 40 evaluations, LSMR limit 800 | $2.260608801710166\,10^{-9}$ | 17a6fd2a9cdbf943c17a508a62db6453c0c6b18adb7f782c59d0ffdd7e810d7e |
+Actual physical basis|Independent fine-grid relative Gram|Checkpoint SHA-256
+-|-:|-
+$96\times4\times1$, two passes of 40 evaluations, LSMR limit 650|$3.2551919675951746\,10^{-7}$|12948aabdfb6450663224751f55be5baf0f7f7a727520501a5a02e8443383c3d
+$128\times6\times3$, two passes of 40 evaluations, LSMR limit 800|$2.260608801710166\,10^{-9}$|17a6fd2a9cdbf943c17a508a62db6453c0c6b18adb7f782c59d0ffdd7e810d7e
 
 The final nonlinear objective is $3.0538206355703626\,10^{-14}$, with optimality $1.305687490119864\,10^{-7}$ and status0 at the specified budget. Its complete exact Laurent and continuous-cell certificate uses the unchanged canonical word 9ece4b3a46aab2af4c5550c34d7d217fbb74041518a7ef7fc7c358fee3323129. On all 4,096 radial cells, all angular phases and all times it proves
 $$

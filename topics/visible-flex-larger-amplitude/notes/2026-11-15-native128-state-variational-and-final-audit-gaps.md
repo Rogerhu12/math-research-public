@@ -90,13 +90,13 @@ $$
 
 现113 packet只导出残差用的 `r,drdx,w,w2,E` 及实际no-J/cusp步表。它尚未提供物理二阶jet需要的 `dlogwdx`，也没有导出原完整audit自己使用的所有查询/推进记录。保持原方程和最终门的后续实现必须补齐这些实际输入与消费者，不能只给root/RHS换精度。
 
-| 现有消费者 | 可复用的公式/结构 | 真正128链仍须完成 |
-|---|---|---|
-| `cutJets`、`f6tail_momentum_physical_jets.mjs` | 原cut momentum乘ratio；隐式root的径向导数；slope/second/mean | 同一128状态、root、RHS和完整几何jet；不先投影到64 |
-| `tangentGraphAtCut` | 原576段及完整far graph边界 | 在实际新状态形成的匹配变分；旧图病态不能仅凭更高精度宣称解决 |
-| `actualSlopeJacobian` | 原物理height换算、第一斜率及mean-slope解析链 | 使用实际新graph/J与cut root，完整112列；原R273正阻尼逆不能冒充无阻尼物理解导数 |
-| `heightJetJacobian` | 原沿实际graph的对称差分；原第二jet/mean-second行 | 所有扰动、cut评价和差分在128 owner内；若改为解析导数，须作为独立实际实现说明 |
-| `audit` 与 `f6tail_actual_metric.mjs` | 原每stage/每profile物理jet、Darboux、metric、holonomy、曲率等 | 原查询范围与推进、完整128物理/角向消费者；只返回前几stage改善不够 |
+现有消费者|可复用的公式/结构|真正128链仍须完成
+-|-|-
+`cutJets`、`f6tail_momentum_physical_jets.mjs`|原cut momentum乘ratio；隐式root的径向导数；slope/second/mean|同一128状态、root、RHS和完整几何jet；不先投影到64
+`tangentGraphAtCut`|原576段及完整far graph边界|在实际新状态形成的匹配变分；旧图病态不能仅凭更高精度宣称解决
+`actualSlopeJacobian`|原物理height换算、第一斜率及mean-slope解析链|使用实际新graph/J与cut root，完整112列；原R273正阻尼逆不能冒充无阻尼物理解导数
+`heightJetJacobian`|原沿实际graph的对称差分；原第二jet/mean-second行|所有扰动、cut评价和差分在128 owner内；若改为解析导数，须作为独立实际实现说明
+`audit` 与 `f6tail_actual_metric.mjs`|原每stage/每profile物理jet、Darboux、metric、holonomy、曲率等|原查询范围与推进、完整128物理/角向消费者；只返回前几stage改善不够
 
 `numerical-tail-slope-jacobian.mjs` 当前只替换第一斜率和mean-slope行。第二jet、mean-second仍沿原对称差分；它不是现成的完整解析高精度DN导数。对应原完整height边界变分可写成对同一完整全行J的112个物理输入右端求解，再经cut jet链求导；若借正阻尼因子加速，仍需区分预条件器与真正无阻尼线性问题。
 

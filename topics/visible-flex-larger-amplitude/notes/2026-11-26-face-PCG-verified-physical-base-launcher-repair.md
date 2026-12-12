@@ -62,10 +62,10 @@ if original_base != DRIVER_SHA:
 
 ## 6. 完整文件
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| `face_pcg_verified_parent_source.py` | 12013 | `8c3d11bb55c029ffcae23b126d566108947e9a92523574a53bfda7a4556f487f` |
-| `launch_full_phi_face_pcg_verified_base.py` | 9781 | `618e5a988b733430dfe706897f4f695702b743e7f4a9953b651b5955ac89f36d` |
+文件|字节|SHA256
+-|-:|-
+`face_pcg_verified_parent_source.py`|12013|`8c3d11bb55c029ffcae23b126d566108947e9a92523574a53bfda7a4556f487f`
+`launch_full_phi_face_pcg_verified_base.py`|9781|`618e5a988b733430dfe706897f4f695702b743e7f4a9953b651b5955ac89f36d`
 
 两源刊于 `scripts/resume_20261126/` 后，launcher 保持原 face CLI，并额外支持 `--verified-parent-adapter` 与纯源 `--prepare-source-only`。实际新 step 见对应小 JSON；该 step 不重跑 old chain 来重做旧结论，只从已经存在的完整实际父继续一次原 256 budget。
 

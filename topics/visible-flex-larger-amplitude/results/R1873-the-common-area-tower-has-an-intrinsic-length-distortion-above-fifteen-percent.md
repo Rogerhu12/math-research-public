@@ -84,11 +84,11 @@ while \(d(F/2)/ds\ge .5\).
 
 The following upper bounds consequently follow by substitution at the right endpoints. In the two slope columns the entries bound \(\psi(P(r)+F/2)\), using the upper radius bound just stated for the outer arc. The final column bounds the drop of \(\sqrt{1-s^2}\) over the interval. Each entry follows from rational squaring of positive numbers.
 
-| s interval | inner | outer | drop |
-|---|---:|---:|---:|
-| [0,.4] | .29 | .49 | .084 |
-| [.4,.6] | .47 | .55 | .117 |
-| [.6,.787] | .66 | .66 | .184 |
+s interval|inner|outer|drop
+-|-:|-:|-:
+[0,.4]|.29|.49|.084
+[.4,.6]|.47|.55|.117
+[.6,.787]|.66|.66|.184
 
 The integral of \(F\,|dr|\) on either arc equals its radius of curvature times the drop in the last column. Truncated intervals only reduce the bounds. The half-length increase is therefore below
 \[

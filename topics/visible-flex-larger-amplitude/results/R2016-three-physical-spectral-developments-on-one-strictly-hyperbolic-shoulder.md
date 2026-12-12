@@ -4,11 +4,11 @@ Fix the numerical balancing parameter of R2004 section 1 throughout. On this **o
 
 The conservative increment derivative uses Fourier modes up to one third of the angular grid size with a smooth twelfth-power high-frequency dissipation. Four overlapping time sections together cover all the stated cosine phases, including both endpoints. The table reports **attained sampled maxima on the last latitude** in ppm of relative Gram operator, computed from derivatives of the developed positions. A centered fourth-order angular derivative gives an independent comparison to the unrestricted Fourier derivative.
 
-| Angular points | Time phases | Fourier, all phases | Fourth order, all phases | Fourier, middle two phase sections |
-|---:|---:|---:|---:|---:|
-| 192 | 17 | 328.368 | 412.899 | 29.370 |
-| 384 | 33 | 27.745 | 113.298 | 1.075 |
-| 768 | 65 | 3.590 | 22.779 | .008551 |
+Angular points|Time phases|Fourier, all phases|Fourth order, all phases|Fourier, middle two phase sections
+-:|-:|-:|-:|-:
+192|17|328.368|412.899|29.370
+384|33|27.745|113.298|1.075
+768|65|3.590|22.779|.008551
 
 Here the middle two sections cover $t\in[(1-\cos(\pi/4))/2,(1+\cos(\pi/4))/2]$. At 768 angular points their largest fourth-order Gram error on the last latitude was 4.198 ppm. Thus the two derivative checks have substantially different finite-grid errors. None of the all-phase levels proves the one-ppm maximum, uniform convergence or existence of a solution on the entire strip. The decreasing sampled maxima apply to this open shoulder with unchanged inputs.
 

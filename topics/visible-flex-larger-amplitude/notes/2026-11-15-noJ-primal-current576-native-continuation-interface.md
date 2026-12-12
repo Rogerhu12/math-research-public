@@ -12,13 +12,13 @@
 
 ## 2. 冻结源
 
-|文件|字节|SHA256|
-|---|---:|---|
-|`geometry_20261114_noj_primal_current576_damped_solve.py`|20279|`938fbec22f0733fff6ceb22e6e9b7a9e12942c12d1eae31c608d8f517702df8c`|
-|`geometry_20261114_noj_primal_current576_damped_solve_hook.mjs`|53665|`099798e9c57f09b82f7532ea184d124446aeeb2cdbafe452390cb794b8db405d`|
-|`geometry_20261114_noj_matched_variational_engine.mjs`|8624|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`|
-|`exact_20261114_noj_primal_current576_damped_system.py`|27150|`48297483617c56179fdd4d6b80e9aeeb1151bf89c90fd816ca41d2e3ccc0bcb3`|
-|`exact_20261114_noj_primal_current576_damped_chain_qr.py`|27750|`70bc10dfb31717b662265485d10a15028365dbba5db85ccf9c8f592226e33955`|
+文件|字节|SHA256
+-|-:|-
+`geometry_20261114_noj_primal_current576_damped_solve.py`|20279|`938fbec22f0733fff6ceb22e6e9b7a9e12942c12d1eae31c608d8f517702df8c`
+`geometry_20261114_noj_primal_current576_damped_solve_hook.mjs`|53665|`099798e9c57f09b82f7532ea184d124446aeeb2cdbafe452390cb794b8db405d`
+`geometry_20261114_noj_matched_variational_engine.mjs`|8624|`f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9`
+`exact_20261114_noj_primal_current576_damped_system.py`|27150|`48297483617c56179fdd4d6b80e9aeeb1151bf89c90fd816ca41d2e3ccc0bcb3`
+`exact_20261114_noj_primal_current576_damped_chain_qr.py`|27750|`70bc10dfb31717b662265485d10a15028365dbba5db85ccf9c8f592226e33955`
 
 后两源的逐字段及 exact 读回合同见 [新 adapter/QR 接口](2026-11-15-noJ-primal-current576-adapter-and-QR-interface.md)。它们实际调用原 `9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33` QR 类、原 `0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f` 整数核，来源分别保留。
 
@@ -48,17 +48,17 @@ python topics/visible-flex-larger-amplitude/computations/geometry_20261114_noj_p
 
 父 iteration003 snapshot 需要 5 件 metadata：`result.json`、`array-manifest.json`、`context.json.gz`、`core-instrumentation.json`、`flow-return-metadata.json.gz`。另外按 manifest 完整取入 9 阵的所有 raw chunks：
 
-|原阵|形状|用途|
-|---|---|---|
-|`base-states`|577×224|唯一初猜，完整原字节恢复|
-|`physical-height`|1×112|本次真实同 H 请求|
-|`cut-target`|1×112|原 target 身份|
-|`original-scales`|1×577|原 σ 身份|
-|`original-far-graph`|1×112|原远端 Robin 身份|
-|`stage-residuals`|576×224|父现场完整来源；不作新基态|
-|`stage-out`|576×224|父现场完整来源；不作新输出|
-|`cut-residual`|1×112|父现场来源；不清零|
-|`end-residual`|1×112|父现场来源；不清零|
+原阵|形状|用途
+-|-|-
+`base-states`|577×224|唯一初猜，完整原字节恢复
+`physical-height`|1×112|本次真实同 H 请求
+`cut-target`|1×112|原 target 身份
+`original-scales`|1×577|原 σ 身份
+`original-far-graph`|1×112|原远端 Robin 身份
+`stage-residuals`|576×224|父现场完整来源；不作新基态
+`stage-out`|576×224|父现场完整来源；不作新输出
+`cut-residual`|1×112|父现场来源；不清零
+`end-residual`|1×112|父现场来源；不清零
 
 父 `stage-jacobians` 仅保 manifest 描述身份，不读取其 payload；父 QR/factor 不需取入。没有 actual28/41/54/59 数值输入，也没有把它们改标签为本次基态。
 

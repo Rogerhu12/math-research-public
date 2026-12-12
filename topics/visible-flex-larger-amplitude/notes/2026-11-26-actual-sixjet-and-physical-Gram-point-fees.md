@@ -8,13 +8,13 @@
 
 所有组件使用同一个 `ActualInput`、同一个 `NodeOutwardEvaluator` 和同一个完整 `7f26` 算子对象；禁止将另一场、另一 profile、另一固定材料图的盒或工作值混入。源码逐文件严格绑定：
 
-| 完整组件 | SHA256 |
-|---|---|
-| 实际节点及 SO3 四 jet | `1371e4936af27d2122a84bb720e8c67db5d0db712df42eec12a4579f91943f89` |
-| 全圆正性、core 真逆与 cap | `69c5aae0dea9c15645a4484b3e4bfe9d6809f2a922763ca91c623774fd1e4bb2` |
-| 同场完整带符号积分 | `1a46002ad6b1763479340b4f16472983c88d4f11c6530ce5465f78bfc64c3c4b` |
-| 完整 hDelta 物理场 | `7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf` |
-| R694 准确误差代数 | `30ae7dc70ea836ab6f30e34b9b886f968c6e61c6646c807cd96a8611029c2636` |
+完整组件|SHA256
+-|-
+实际节点及 SO3 四 jet|`1371e4936af27d2122a84bb720e8c67db5d0db712df42eec12a4579f91943f89`
+全圆正性、core 真逆与 cap|`69c5aae0dea9c15645a4484b3e4bfe9d6809f2a922763ca91c623774fd1e4bb2`
+同场完整带符号积分|`1a46002ad6b1763479340b4f16472983c88d4f11c6530ce5465f78bfc64c3c4b`
+完整 hDelta 物理场|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`
+R694 准确误差代数|`30ae7dc70ea836ab6f30e34b9b886f968c6e61c6646c807cd96a8611029c2636`
 
 实际参考、carrier、scalar输入、原节点、preparation/report/checkpoint及完整canonical模型也全部经原组件绑定。固定 target 为
 

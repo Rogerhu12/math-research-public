@@ -28,12 +28,12 @@
 
 本入口硬锁新的4个科学源：
 
-| 文件 | SHA256 |
-|---|---|
-| `geometry_20261114_twenty_one_query_domain_operator.py` | `0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65` |
-| `geometry_20261114_twenty_one_query_condensed_warm.py` | `b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2` |
-| `geometry_20261114_twenty_one_query_condensed_response.py` | `d1da3a179bc05d346406961b81fc233e6edd098810bd6834537bc50d33901301` |
-| `geometry_20261114_twenty_one_query_collocation_observer_warm.py` | `b99c6e4d40abaf426c189b241b718b8847562e92a7cdb90b6fdb31d6505587de` |
+文件|SHA256
+-|-
+`geometry_20261114_twenty_one_query_domain_operator.py`|`0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`
+`geometry_20261114_twenty_one_query_condensed_warm.py`|`b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2`
+`geometry_20261114_twenty_one_query_condensed_response.py`|`d1da3a179bc05d346406961b81fc233e6edd098810bd6834537bc50d33901301`
+`geometry_20261114_twenty_one_query_collocation_observer_warm.py`|`b99c6e4d40abaf426c189b241b718b8847562e92a7cdb90b6fdb31d6505587de`
 
 科学输出目录为 `twenty-one-condensed-warm`，producer schema为
 `exact-constraint-twenty-one-query-condensed-complete-H-warm-v1`。

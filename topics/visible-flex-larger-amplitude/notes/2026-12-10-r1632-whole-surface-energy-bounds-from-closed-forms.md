@@ -6,16 +6,16 @@ All scripts use Python 3.12, OPENBLAS_NUM_THREADS=2, OMP_NUM_THREADS=4. The geom
 
 Use [forms.py](../scripts/r1632/forms.py), NumPy 2.2.6 and SciPy 1.15.3. Set DUAL_FORM to each selector from 0 through 7. On a $96\times128$ angular and meridian grid with 18 frame substeps, form the physical energy matrix on the indicated one-form and gradients of periodic functions. Solve the finite quadratic problem with leading coefficient fixed at one. Round all other coefficients to multiples of $2^{-26}$. Evaluate again on $180\times256$ with 32 frame substeps. The following four columns are sampled energies in order $dy,dx$ on the initial and then the terminal surfaces, with their own rounded corrections. The proof uses only word 2.
 
-|word|K|J|initial y|initial x|terminal y|terminal x|
-|---|---|---|---|---|---|---|
-|0|1|1|3.71341784|0.27712562|3.47169559|0.30495147|
-|1|2|1|3.68309340|0.27617449|3.45268670|0.30401636|
-|2|2|2|3.66760816|0.27340562|3.44481433|0.29316766|
-|3|3|2|3.66705997|0.27334168|3.44439153|0.29307096|
-|4|3|3|3.66063408|0.27326018|3.41501731|0.29302954|
-|5|4|4|3.66025446|0.27321652|3.41398421|0.29294618|
-|6|6|5|3.66018583|0.27321607|3.41391794|0.29292937|
-|7|8|6|3.66015117|0.27321519|3.41385342|0.29292715|
+word|K|J|initial y|initial x|terminal y|terminal x
+-|-|-|-|-|-|-
+0|1|1|3.71341784|0.27712562|3.47169559|0.30495147
+1|2|1|3.68309340|0.27617449|3.45268670|0.30401636
+2|2|2|3.66760816|0.27340562|3.44481433|0.29316766
+3|3|2|3.66705997|0.27334168|3.44439153|0.29307096
+4|3|3|3.66063408|0.27326018|3.41501731|0.29302954
+5|4|4|3.66025446|0.27321652|3.41398421|0.29294618
+6|6|5|3.66018583|0.27321607|3.41391794|0.29292937
+7|8|6|3.66015117|0.27321519|3.41385342|0.29292715
 
 The trigonometric functions in the order of the integer coefficients in trial.json are
 $$

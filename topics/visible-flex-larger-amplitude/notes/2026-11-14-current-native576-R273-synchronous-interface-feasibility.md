@@ -30,19 +30,19 @@ opts.progress?.({...history.at(-1),phase:'correction'});
 
 当前原 native 布局仍是 `M=112,K=224,depth=576`；全部577节点、129248个方向未知量都保留。新的输入应来自**同一次**完整 with-J evaluate，具体为：
 
-|保存对象|原来源|shape 或范围|
-|---|---|---|
-|原完整 shape J|`ev.flows[n].J`，已含原 port 转换|`[576,224,224]`|
-|原段残差|`ev.residuals[n]`|`[576,224]`|
-|原段输出|`ev.flows[n].out`|`[576,224]`|
-|本轮状态|`states`|`[577,224]`|
-|当前 cut residual|按原顺序 `states[0][j]-target[j]`|`[112]`|
-|当前 far residual|`ev.end`|`[112]`|
-|原 target|本次 solve 的 `target`|`[112]`|
-|原尺度|当前 solve 的 `scales`|`[577]`|
-|原 far graph|原 `graphs[depth]`|`[112]`|
-|物理 H|本次真实 request.height|`[112]`|
-|已算 guard/mean|每段 `minA,minD,meanHeight`|`[576,3]`|
+保存对象|原来源|shape 或范围
+-|-|-
+原完整 shape J|`ev.flows[n].J`，已含原 port 转换|`[576,224,224]`
+原段残差|`ev.residuals[n]`|`[576,224]`
+原段输出|`ev.flows[n].out`|`[576,224]`
+本轮状态|`states`|`[577,224]`
+当前 cut residual|按原顺序 `states[0][j]-target[j]`|`[112]`
+当前 far residual|`ev.end`|`[112]`
+原 target|本次 solve 的 `target`|`[112]`
+原尺度|当前 solve 的 `scales`|`[577]`
+原 far graph|原 `graphs[depth]`|`[112]`
+物理 H|本次真实 request.height|`[112]`
+已算 guard/mean|每段 `minA,minD,meanHeight`|`[576,3]`
 
 每项保留原 binary64 字节及负零；不重新求 residual 来替代已有原数组，不从旧28复制某段 J，也不按旧坐标插值当前状态。cut residual 可按原 subtraction 顺序额外保存，不能假定为零。每段的 shape J 为原实际 floating with-J 数组，不宣称是真实连续映射精确导数。
 
@@ -58,17 +58,17 @@ opts.progress?.({...history.at(-1),phase:'correction'});
 
 可复用的 system API 如下。
 
-|接口|新576对象应提供的内容|
-|---|---|
-|`B`|既有数组、描述器、f64 bytes和元数据 helper|
-|`M,K,depth`|本次原 native 的112、224、576|
-|`binding`|新当前状态/本轮矩阵的独立身份，不能用旧 `e929…` 或 actual54 ID|
-|`arrays['original-scales']['raw_sha256']`|当前原 sigma 的真实字节身份|
-|`all(name)` / `raw(name)`|本次 stage r、cut r、far r、sigma、far G 等完整原数组|
-|`stages()`|顺序输出全部576个真实 J；不得删行或截模|
-|`J_rows[n]['raw_sha256']`|本次对应原 J 完整块的字节身份|
-|`stage_bytes()` / `stage_raw(n)`|同一原 J 的精确读回；不重新形成它|
-|`cells`|当前原 stage/rawCell/rawSegment 来源映射|
+接口|新576对象应提供的内容
+-|-
+`B`|既有数组、描述器、f64 bytes和元数据 helper
+`M,K,depth`|本次原 native 的112、224、576
+`binding`|新当前状态/本轮矩阵的独立身份，不能用旧 `e929…` 或 actual54 ID
+`arrays['original-scales']['raw_sha256']`|当前原 sigma 的真实字节身份
+`all(name)` / `raw(name)`|本次 stage r、cut r、far r、sigma、far G 等完整原数组
+`stages()`|顺序输出全部576个真实 J；不得删行或截模
+`J_rows[n]['raw_sha256']`|本次对应原 J 完整块的字节身份
+`stage_bytes()` / `stage_raw(n)`|同一原 J 的精确读回；不重新形成它
+`cells`|当前原 stage/rawCell/rawSegment 来源映射
 
 不过，冻结文件的 **main、SYSTEM_NAME、外部 schema 与 exact-readback context** 是 actual54的1372目标。不能直接运行该 main，再把其标签改为576。需要新独立薄入口使用上述当前对象，显式给新 source/schema/result 身份。
 

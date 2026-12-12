@@ -6,15 +6,15 @@ Use centered $\cos(jx+ky)$ with $|j|,|k|\le m$, once per sign pair, for each pot
 
 Full strength, finer pair of grids, ppb. Each block is raw odd peak, mixed completion at degrees 0,6,9, then degree 9 with the **unmodified** even part added back. All maxima are over the three labels and the phase grid.
 
-|time|narrow raw|0|6|9|both|wide raw|0|6|9|both|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0.0078125|5.463364|4.013294|3.792635|3.793280|3.808727|1.377394|0.619439|0.608265|0.609287|0.610889|
-|0.0625|0.021654|0.009019|0.008304|0.008286|0.011383|0.021560|0.008697|0.007917|0.007894|0.016228|
-|0.1875|1.050181|0.699719|0.687475|0.688835|0.689593|0.052660|0.035065|0.032401|0.032385|0.057405|
-|0.375|1.495623|0.571011|0.524933|0.524706|0.525182|0.555187|0.378037|0.356114|0.356807|0.357767|
-|0.51953125|0.024833|0.016460|0.012797|0.012744|0.028306|0.024472|0.014833|0.010439|0.010409|0.042699|
-|0.8125|1.160674|0.478253|0.407439|0.406705|0.406843|0.352290|0.221996|0.099311|0.098270|0.102922|
-|1|2.846745|0.828549|0.398832|0.396257|0.405061|0.811081|0.225927|0.070808|0.070009|0.080027|
+time|narrow raw|0|6|9|both|wide raw|0|6|9|both
+-|-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0.0078125|5.463364|4.013294|3.792635|3.793280|3.808727|1.377394|0.619439|0.608265|0.609287|0.610889
+0.0625|0.021654|0.009019|0.008304|0.008286|0.011383|0.021560|0.008697|0.007917|0.007894|0.016228
+0.1875|1.050181|0.699719|0.687475|0.688835|0.689593|0.052660|0.035065|0.032401|0.032385|0.057405
+0.375|1.495623|0.571011|0.524933|0.524706|0.525182|0.555187|0.378037|0.356114|0.356807|0.357767
+0.51953125|0.024833|0.016460|0.012797|0.012744|0.028306|0.024472|0.014833|0.010439|0.010409|0.042699
+0.8125|1.160674|0.478253|0.407439|0.406705|0.406843|0.352290|0.221996|0.099311|0.098270|0.102922
+1|2.846745|0.828549|0.398832|0.396257|0.405061|0.811081|0.225927|0.070808|0.070009|0.080027
 
 At .375 the narrow odd price compares with the .4593 dual reading in R2399. At .0625 both odd peaks clear .01 ppb but neither combined reading does. The largest back substitution error in the finer phase grids, including the separate .12 strength runs, is below $1.23\cdot10^{-13}$ ppb. The physical normal corrector reaches $4.72\cdot10^{-9}$ in position units. This check substitutes into the frozen linear operator. The finite gradient square, derivatives of the slow frame and simultaneous selection across the annulus remain to be included. The price here is measured relative to R2399's tapered target. The target itself still has an error against the fixed metric.
 

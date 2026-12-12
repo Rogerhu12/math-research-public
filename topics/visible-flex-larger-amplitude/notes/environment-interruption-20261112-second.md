@@ -14,14 +14,14 @@
 
 目标始终为 `q=.105, q4=-.006655700963004517, c6=-.0004116733380408847`；gauge `.09`。M24/N768、prefix tol `1e-7`、maxnodes2400、完整27参数/100BC；原真实尾 M24/depth8/steps12/parts8/N512/quadrature512/tol `2e-9`，physical BC `1e-10`。heap384/cache8/radial16/block12，BLAS 单线程。未改数学门槛。
 
-| 会话 | 正式观测 | 发布与恢复状态 |
-|---|---|---|
-| 30348 / r1 | exit1；尾残差先到 `5.56049728e-11`，完整Jac复核前worker −9，原因未知；无prefix Newton | 完整恢复包已经在7246发布，可作为重算暖点 |
-| 51033 / r2 | exit1；同24H/577×48状态守卫通过，首完整Jac返回前worker −9；264.972秒，345696KiB | 未推文件丢失；不把退出原因猜成OOM或超时 |
-| 66750 / standalone audit-r1 | exit1、worker正常0；错误比较了旧M20配置与当前M24，差异仅modes | 已定位为本地守卫错误；修正为与接受的q095 M24 ready全配置比较 |
-| 29674 / standalone audit-r2 | exit0、worker0；完整Jac及audit，重映射后的残差 `3.78100738755e-7 → 3.2267755969289545e-10`；456.5526793秒，436104KiB | 真响应未推、丢失，必须重算；不是重新沿用旧 `5.56e-11` |
-| 7181 / lazy protocol | exit0；10项轻量协议检查，无Node/BVP；4.926秒，36428KiB | 完整检查源码可精确恢复；数值响应需先重算 |
-| 98619 / r3 | 已准备并保存初始完整H已审计响应；未观测接受Newton步；终态未知 | 不记新prefix或成功解 |
+会话|正式观测|发布与恢复状态
+-|-|-
+30348 / r1|exit1；尾残差先到 `5.56049728e-11`，完整Jac复核前worker −9，原因未知；无prefix Newton|完整恢复包已经在7246发布，可作为重算暖点
+51033 / r2|exit1；同24H/577×48状态守卫通过，首完整Jac返回前worker −9；264.972秒，345696KiB|未推文件丢失；不把退出原因猜成OOM或超时
+66750 / standalone audit-r1|exit1、worker正常0；错误比较了旧M20配置与当前M24，差异仅modes|已定位为本地守卫错误；修正为与接受的q095 M24 ready全配置比较
+29674 / standalone audit-r2|exit0、worker0；完整Jac及audit，重映射后的残差 `3.78100738755e-7 → 3.2267755969289545e-10`；456.5526793秒，436104KiB|真响应未推、丢失，必须重算；不是重新沿用旧 `5.56e-11`
+7181 / lazy protocol|exit0；10项轻量协议检查，无Node/BVP；4.926秒，36428KiB|完整检查源码可精确恢复；数值响应需先重算
+98619 / r3|已准备并保存初始完整H已审计响应；未观测接受Newton步；终态未知|不记新prefix或成功解
 
 r1 恢复包 `2026-11-12-strong-actual-q105-freeq4-m24-tol7-r1-tail-iteration.json.gz` 的 SHA 为 `9bfe41493d962208f9ede593f95b64a3393dc8c39afb76616640e877b92b7346`。它保存完整577×48状态、9 raw node/raw states；physicalDepth8与内部subsegments576不同，不能误读为新深度。
 

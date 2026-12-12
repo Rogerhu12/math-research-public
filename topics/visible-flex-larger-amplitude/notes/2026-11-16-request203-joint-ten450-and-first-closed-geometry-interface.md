@@ -14,13 +14,13 @@
 
 下表的路径以课题根为基准；这些是源代码/请求/接口的UTF-8字节身份，不是可重算输出或证书。
 
-|角色|路径|字节|SHA256|
-|---|---|---:|---|
-|请求|computations/public-current-C-ten450-joint-closed-geometry-request.json|88624|84af713a600d514c0ce1a83965a5ef8155783cea0ecddae86980bf6d2e19dee1|
-|工作流|../../.github/workflows/visible-larger-public-current-C-ten450-joint-closed-geometry.yml|92589|c67f3beff252fb4ac3a23cb9db1bf562f36cd3cf06219638c2449eef14684a55|
-|七角色owner|computations/geometry_20261116_current_C_joint_closed_owned_process.py|14345|58302e119057a9703d4b4714de2c3afa4c1c0ebcc6de0b89d6ddb30ea3fa2ebe|
-|闭面编排/必要读取|computations/geometry_20261116_request203_current_C_closed_postsolve.py|47013|4094224ec470e7690899bc5b4cc67790796a75c962337654ca6e5f6fbe2bca6b|
-|闭面helper接口|notes/2026-11-16-request203-first-current-C-closed-postsolve-orchestration-interface.md|21373|d3d4d5ec66bce41f9c3d8d5e1d1a9ea32914a1a5157dc0f7f9a616954e54e2ae|
+角色|路径|字节|SHA256
+-|-|-:|-
+请求|computations/public-current-C-ten450-joint-closed-geometry-request.json|88624|84af713a600d514c0ce1a83965a5ef8155783cea0ecddae86980bf6d2e19dee1
+工作流|../../.github/workflows/visible-larger-public-current-C-ten450-joint-closed-geometry.yml|92589|c67f3beff252fb4ac3a23cb9db1bf562f36cd3cf06219638c2449eef14684a55
+七角色owner|computations/geometry_20261116_current_C_joint_closed_owned_process.py|14345|58302e119057a9703d4b4714de2c3afa4c1c0ebcc6de0b89d6ddb30ea3fa2ebe
+闭面编排/必要读取|computations/geometry_20261116_request203_current_C_closed_postsolve.py|47013|4094224ec470e7690899bc5b4cc67790796a75c962337654ca6e5f6fbe2bca6b
+闭面helper接口|notes/2026-11-16-request203-first-current-C-closed-postsolve-orchestration-interface.md|21373|d3d4d5ec66bce41f9c3d8d5e1d1a9ea32914a1a5157dc0f7f9a616954e54e2ae
 
 请求 schema 为 `public-current-C-ten450-joint-closed-geometry-request-v1`，namespace 为 `visible-current-C-ten450-joint-closed-geometry203`，deadline schema 为 `request203-owned-job-science-deadline-v1`。新工作流只由新请求路径的 main push 触发，concurrency cancel-in-progress=false；没有修改旧193/197工作流或其结果。
 

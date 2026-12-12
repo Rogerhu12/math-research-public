@@ -13,14 +13,14 @@ R500已经给出真实API：先按原field完整绑定旧C四件，再按R489/R4
 
 真实范围是：
 
-| 角色 | 原有查询能力 | 新实际路径 |
-|---|---|---|
-| fixed_original112 | 只消费已返回的固定闭查询 | 新固定薄接口：原旧完整query与R489实际query合并；不启动live |
-| live_original112 | 一个R426 live oracle | R500唯一原live，源为实际R489完整头部 |
-| live_resolution112 | 一个R441族live oracle | 同上，原真实分辨率场loader保持 |
-| live_completeM | 一个完整M族live oracle | 同上，原真实M场/全部节点与材料保持 |
-| live_incrementalM | 一个R464族live oracle | 同上，原union CP/实际field来源保持 |
-| evidence | 原来已有live/refine、全t查询及误差比较 | R500唯一原live，完整norm/coverage/t/compare仍原算法 |
+角色|原有查询能力|新实际路径
+-|-|-
+fixed_original112|只消费已返回的固定闭查询|新固定薄接口：原旧完整query与R489实际query合并；不启动live
+live_original112|一个R426 live oracle|R500唯一原live，源为实际R489完整头部
+live_resolution112|一个R441族live oracle|同上，原真实分辨率场loader保持
+live_completeM|一个完整M族live oracle|同上，原真实M场/全部节点与材料保持
+live_incrementalM|一个R464族live oracle|同上，原union CP/实际field来源保持
+evidence|原来已有live/refine、全t查询及误差比较|R500唯一原live，完整norm/coverage/t/compare仍原算法
 
 evidence原本就有LiveQueryTarget及实际refine调用；本结论没有把它降成fixed，也没有声称它是新增的oracle。固定metric原本没有11个query工作参数，本结论也不为它假添这组参数或新预算。
 

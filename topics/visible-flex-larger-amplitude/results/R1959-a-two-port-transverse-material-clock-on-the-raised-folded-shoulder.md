@@ -61,16 +61,16 @@ Run 48775442193 used the [two-port transverse solver](../../../.github/workflows
 
 For each radial step, the angular derivative used in the variational flow is the derivative of the same periodic cubic velocity interpolant. Each RK stage transports both the position and this derivative. At arrival the folded disk clock is independently reconstructed from the actual horizontal azimuth property of its boundary. The separate Cartesian derivative check interpolates the physical position in the registered angle and differentiates in both material coordinates. Its sampling error is visible when compared with the transported formula, particularly in the thin angular layers. The displayed sampled curvature and directed ratio do not certify continuous upper bounds.
 
-|Word and job|Iterations|Final minimum transport/registration derivatives|Fine maximum of the three formula defects|Final independent Cartesian defects|Final maximum curvature / ordered ratio at $.985$|
-|---|---|---|---|---|---|
-|balanced, 149950008257|40 and 40|$.3001,\ .3177$|$3.2205,\ .4654,\ 1.4968$|$3.4066,\ .4319,\ .8070$|$6.4060,\ 4.0693$|
-|curvature, 149950008603|48 and 48|$.2192,\ .2192$|$3.2125,\ .4869,\ 2.2298$|$3.4070,\ .4669,\ 1.0566$|$5.7970,\ 3.8706$|
+Word and job|Iterations|Final minimum transport/registration derivatives|Fine maximum of the three formula defects|Final independent Cartesian defects|Final maximum curvature / ordered ratio at $.985$
+-|-|-|-|-|-
+balanced, 149950008257|40 and 40|$.3001,\ .3177$|$3.2205,\ .4654,\ 1.4968$|$3.4066,\ .4319,\ .8070$|$6.4060,\ 4.0693$
+curvature, 149950008603|48 and 48|$.2192,\ .2192$|$3.2125,\ .4869,\ 2.2298$|$3.4070,\ .4669,\ 1.0566$|$5.7970,\ 3.8706$
 
 Neither word met the target. Final sampled support stayed positive at $1.0613$ and $1.4678$ respectively, and the sampled maximum radii were $4.9103$ and $4.9200$. Final centered arrival shifts had suprema $.17494$ and $.23350$ radians. Both first stages also finished; their independent maximum physical defects were $3.4067$ and $3.4071$. The weak variation of the meridional maximum under these controls motivates testing the freedom to change the radial material coordinate on the same actual geometry.
 
-|Job|Output|Bytes|SHA-256|
-|---|---|---:|---|
-|149950008257|ortho.json|2359|d3d812494dc74583d0cbeca6398eb0b58952d798008de2011a583a0f7d243b07|
-|149950008257|ortho.npz|949|ca8dd5c86465a36ac15eea7528b0d8777b5c4d0010c347d445f1256d6b2f9e7a|
-|149950008603|ortho.json|2365|76e7694e69766650fe39b77468f21aa196923f7e825448b0308ba66fb13d2ab4|
-|149950008603|ortho.npz|1359|532bcef23780ccdc7a44d4e74e908301bf8bbba40e96097d985543af635b8d52|
+Job|Output|Bytes|SHA-256
+-|-|-:|-
+149950008257|ortho.json|2359|d3d812494dc74583d0cbeca6398eb0b58952d798008de2011a583a0f7d243b07
+149950008257|ortho.npz|949|ca8dd5c86465a36ac15eea7528b0d8777b5c4d0010c347d445f1256d6b2f9e7a
+149950008603|ortho.json|2365|76e7694e69766650fe39b77468f21aa196923f7e825448b0308ba66fb13d2ab4
+149950008603|ortho.npz|1359|532bcef23780ccdc7a44d4e74e908301bf8bbba40e96097d985543af635b8d52

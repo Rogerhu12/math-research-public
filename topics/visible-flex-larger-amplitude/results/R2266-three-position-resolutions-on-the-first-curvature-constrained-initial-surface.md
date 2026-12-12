@@ -9,11 +9,11 @@ $$
 $$
 The metric columns below are worst relative spectral errors in ppb.
 
-|Shoulder, disk, $L$|Knot fraction|Maximum|At .703125|At .995|At 1|Maximum curvature|
-|---|---:|---:|---:|---:|---:|---:|
-|148,103,53|.42|.659757|.394123|.440760|.442318|3.014068|
-|202,140,68|.66|.467831|.388763|.314038|.316591|3.014073|
-|268,179,80|.82|.410801|.376453|.100054|.099680|3.014067|
+Shoulder, disk, $L$|Knot fraction|Maximum|At .703125|At .995|At 1|Maximum curvature
+-|-:|-:|-:|-:|-:|-:
+148,103,53|.42|.659757|.394123|.440760|.442318|3.014068
+202,140,68|.66|.467831|.388763|.314038|.316591|3.014073
+268,179,80|.82|.410801|.376453|.100054|.099680|3.014067
 
 The position change from R2151 stays below $.000035074$ on all three audit grids. The three maxima are all at $.31640625$. At that time the finest measured maximum is on the shoulder at $(1.2776886371,.6264803648)$, with RMS Frobenius error $.223947$ ppb. At time one the finest measured maximum is on the disk at normalized radius $.9842810135$ on the $\pi/2$ mirror. These are separate spatial tests. The table does not compare the intervening times, give continuum curvature bounds, or reach the $.01$ ppb tolerance.
 

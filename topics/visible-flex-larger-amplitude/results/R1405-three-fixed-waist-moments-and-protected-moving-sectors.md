@@ -98,13 +98,13 @@ Run the independent [input reader](../computations/reverse_6b811939/d2_sg_three_
 
 The reader is a standalone Node module exporting the default `density`, `quadrant`, `waist`, and `report` functions, as well as `createFamily(width)`. The main path uses width $.05$ by default. Its parameterized source is 5,120 UTF-8 bytes, Git blob `0c53322254ded79ffa1c0e8447c5d7676c533ee9`. It extends the reviewed original 4,624-byte source, Git blob `7b60278122239d43baff2fdc76857cd85a4f0d12`, SHA-256 `16bd46a00d78c059a52f7f34f2b66ebc2a08b1a72fe35a7b42fd9cbaa8185f5c`, by encapsulating the width and reporting the corresponding window. The producer completed a native Node run of that original source at amplitude `.02` with exit 0. The reviewing process separately loaded the original and then the complete parameterized module in V8. All six calls to the latter, at widths $.05,.09$ and amplitudes $-.02,0,.02$, returned normally.
 
-| Quantity | Width $.05$ | Width $.09$ |
-|---|---:|---:|
-| exact material radius supplied to the solver | 2.75 | 2.75 |
-| numerical long semiaxis | 3.678010074835972 | 3.6762768770343346 |
-| numerical short semiaxis, amplitude 0 | 1.5347117571592077 | 1.5388960667981963 |
-| numerical mark gap, amplitude 0 | 2.1432983176767646 | 2.137380810236138 |
-| circular material window width | 1.9938855662471224 | 1.7611582935198498 |
-| numerical quarter arclength | 4.319689898685965 | 4.319689898685965 |
+Quantity|Width $.05$|Width $.09$
+-|-:|-:
+exact material radius supplied to the solver|2.75|2.75
+numerical long semiaxis|3.678010074835972|3.6762768770343346
+numerical short semiaxis, amplitude 0|1.5347117571592077|1.5388960667981963
+numerical mark gap, amplitude 0|2.1432983176767646|2.137380810236138
+circular material window width|1.9938855662471224|1.7611582935198498
+numerical quarter arclength|4.319689898685965|4.319689898685965
 
 Across the six inputs the semiaxes at a fixed width varied by at most $4\times10^{-16}$ in the printed binary64 values. The exact three-moment identities in the proof refer to the stated real centers $.24+j(.19)$, real trigonometric coefficients and continuous integrals. Binary64 evaluations and adaptive Simpson quadrature in the reader are numerical approximations of those inputs. Agreement of its printed axes is an input check, and is not used as the proof of the moment identities or as a whole-surface Gram certificate. No complete closed Cartesian solve, whole normal-neighborhood certificate or mesh is claimed by this result.

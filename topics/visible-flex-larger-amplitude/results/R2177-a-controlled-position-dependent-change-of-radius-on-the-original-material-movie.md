@@ -28,11 +28,11 @@ The lower Lipschitz constant $1-L$ and the derivative bound give embedded immers
 
 Whiten both tangent vectors using the unchanged initial form $g$. For one spatial feature the displacement derivative in the tangent direction $X$ is $\psi_\nu(F)\,dF(X)+d\psi_\nu(dF(X))\,F$. The fitter computes the linearized two-by-two Gram errors and adds supporting-plane cuts for their signed spectral norm. It starts with a common scale and retains improving steps between the best fit and the LP proposal. Audits include the exact quadratic contribution of the normalized derivatives.
 
-| Maximum frequency sum | Temporal intervals | Training interior radial samples per original cell | Training interior angles per quadrant | Independent fitted peaks in ppm |
-|---:|---:|---:|---:|---|
-| 2 | 32 | 1 | 36 | .803292, .798542, .793887, .789579, .794214 |
-| 3 | 64 | 1 | 48 | .803292, .796936, .790583, .784232, .785516 |
-| 4 | 128 | 2 | 60 | .803292, .793499, .783928, .774687, .776198 |
+Maximum frequency sum|Temporal intervals|Training interior radial samples per original cell|Training interior angles per quadrant|Independent fitted peaks in ppm
+-:|-:|-:|-:|-
+2|32|1|36|.803292, .798542, .793887, .789579, .794214
+3|64|1|48|.803292, .796936, .790583, .784232, .785516
+4|128|2|60|.803292, .793499, .783928, .774687, .776198
 
 All three levels use the same independent grid with three shifted interior radii per original cell, 107 shifted interior angles per quadrant, spatial boundaries, and the 513 phases $\{j/256\}_{j=0}^{256}\cup\{(j+.3643)/256\}_{j=0}^{255}$. Columns within each result report fractions $\gamma=0,.25,.5,.75,1$ of the fitted field. The time interval, amplitudes and initial metric remain fixed. Continuous metric enclosure and a sequence converging to solver tolerance remain open.
 

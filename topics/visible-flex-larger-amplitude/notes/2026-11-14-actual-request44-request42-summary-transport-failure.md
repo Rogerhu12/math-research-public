@@ -12,10 +12,10 @@ The numerical request42 computation was not rerun. This reader performed file ha
 
 The publisher actually preserved both of these original files:
 
-|File|Bytes|SHA256|
-|---|---:|---|
-|[request42-reader.log](public-actions-43627297724-1-receipts/request42-reader.log)|287|`6cb896bc82cf705cee31d05aeee64dd21abea44a9201dfecbc8604872c9643c3`|
-|[request42-receipt-summary-v2.json](public-actions-43627297724-1-receipts/request42-receipt-summary-v2.json)|9528|`e2581a010ed8792626d0949777d63af71c7be99315f15265995fea207433361d`|
+File|Bytes|SHA256
+-|-:|-
+[request42-reader.log](public-actions-43627297724-1-receipts/request42-reader.log)|287|`6cb896bc82cf705cee31d05aeee64dd21abea44a9201dfecbc8604872c9643c3`
+[request42-receipt-summary-v2.json](public-actions-43627297724-1-receipts/request42-receipt-summary-v2.json)|9528|`e2581a010ed8792626d0949777d63af71c7be99315f15265995fea207433361d`
 
 These text bytes were independently hashed after retrieval and agree with the actual [publication ledger](public-actions-43627297724-1-receipts/publication.json). The ledger was recorded at 18:34:22.428368 UTC. This is a small-text identity check, not an independent audit of the original request42 ZIP or its large arrays.
 
@@ -29,15 +29,15 @@ The actual v2 failure receipt gives:
 
 All seven pinned original files existed and passed their full SHA256 checks in the public Actions reader:
 
-|Original request42 file|Original bytes|SHA256|
-|---|---:|---|
-|`twelve-query-qr-warm/full-H-result.json.gz`|1328308|`0e57a7c02c2f1ceb85538ae5e0b33db532ac2139b17caf730ed90c1926a29884`|
-|`twelve-query-qr-warm/full-H-versus-C-comparison.json`|13430|`5fc48cd7068d8b0b6f2f5e61bf673131ed6ed50195cac12cc7c957433db2a008`|
-|`twelve-query-qr-warm/full-H-final-selected-evidence.json`|13013|`aa8f3da16825c34c3ae1492f6e890bad0bd593b427784e247c122dc7a427d79b`|
-|`twelve-query-qr-warm/model-000.json`|246935|`fe7523e69982312d339d0bf0b99626cb266ff6cb5b1b7dae648a2c1afdb47f17`|
-|`twelve-query-qr-warm/driver-status.json`|528261|`26272c6ca8e1a5ba1db2bb96cc749dca74cddc025bcd1a5a9864f149d4a16d04`|
-|`twelve-query-qr-warm/warm-001.json.gz`|4740550|`3dd623e90edb97ff113bebddd09445d64b916626a8fb1821fd35e69beabdc317`|
-|`physical-response/response-check.json`|321173|`346a4f6a193b682f747c96dfb4408c62c17d4c4db850e8700717475d10db22d4`|
+Original request42 file|Original bytes|SHA256
+-|-:|-
+`twelve-query-qr-warm/full-H-result.json.gz`|1328308|`0e57a7c02c2f1ceb85538ae5e0b33db532ac2139b17caf730ed90c1926a29884`
+`twelve-query-qr-warm/full-H-versus-C-comparison.json`|13430|`5fc48cd7068d8b0b6f2f5e61bf673131ed6ed50195cac12cc7c957433db2a008`
+`twelve-query-qr-warm/full-H-final-selected-evidence.json`|13013|`aa8f3da16825c34c3ae1492f6e890bad0bd593b427784e247c122dc7a427d79b`
+`twelve-query-qr-warm/model-000.json`|246935|`fe7523e69982312d339d0bf0b99626cb266ff6cb5b1b7dae648a2c1afdb47f17`
+`twelve-query-qr-warm/driver-status.json`|528261|`26272c6ca8e1a5ba1db2bb96cc749dca74cddc025bcd1a5a9864f149d4a16d04`
+`twelve-query-qr-warm/warm-001.json.gz`|4740550|`3dd623e90edb97ff113bebddd09445d64b916626a8fb1821fd35e69beabdc317`
+`physical-response/response-check.json`|321173|`346a4f6a193b682f747c96dfb4408c62c17d4c4db850e8700717475d10db22d4`
 
 ## What failed and what remains unreported
 

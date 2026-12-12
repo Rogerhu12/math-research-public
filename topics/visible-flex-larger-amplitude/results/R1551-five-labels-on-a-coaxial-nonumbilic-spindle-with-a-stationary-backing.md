@@ -27,12 +27,12 @@ The upper labels are the four rim points at successive quarter turns. At the ini
 
 Put $\tau_*=D_*/10$. The initial hard widths $W$ include every prescribed interior rolling ball. The last two columns are strict slack above $\tau_*$ in the minimum hard principal radius and above $2\tau_*$ in the vertical separation of the hard surfaces.
 
-| $R_c$ | $D_*$ | $W$ less than | radius slack greater than | separation slack greater than |
-|---:|---:|---:|---:|---:|
-|1.00|3.78|3.53186468|.04571464|.13063277|
-|1.20|3.89|3.69035635|.03471464|.10863277|
-|1.35|4.02|3.81457192|.02171464|.08263277|
-|1.48|4.14|3.94077755|.00971464|.05863277|
+$R_c$|$D_*$|$W$ less than|radius slack greater than|separation slack greater than
+-:|-:|-:|-:|-:
+1.00|3.78|3.53186468|.04571464|.13063277
+1.20|3.89|3.69035635|.03471464|.10863277
+1.35|4.02|3.81457192|.02171464|.08263277
+1.48|4.14|3.94077755|.00971464|.05863277
 
 The directed calculation is R1549's 112-bit integer enclosure with the displayed inputs and new analytic five-point certificate. It bounds the whole $|y|\le3/5$ disk. On the material disk $|\phi|\le e<\pi b$, so each physical azimuth occurs just once even though $b<1/2$. At a fixed physical azimuth, the axial height of every signed spindle parallel is strictly monotone in meridional position because $1+t k_1>0$; its horizontal distance from the spindle axis increases with $t$ at fixed spindle-axis height by $1/v$. Its cylindrical radius is positive because $1+t k_2>0$. Endpoint heights on the bounding strip are affine in $t$, as in R1549. This proves injectivity of each hard signed normal tube. The convex support construction gives the lower receiver tube; vertical separation greater than $2\tau_*$ handles every cross pair at every phase. The checker retained 11400 latitude/longitude boxes and excluded 22312 per word, then used both supports in 4706 integer directions, with the same $1-14^{-2}$ covering cosine as R1549. The positive bounds are for the actual hard sets and do not impose a diameter on an unbuilt shoulder.
 

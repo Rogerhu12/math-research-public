@@ -12,11 +12,11 @@
 
 以下三份原生产/生命周期源保持原字节：
 
-| 作用 | 真实源码 | SHA256 |
-|---|---|---|
-| 全1440片与六 primitive、原查询 | `geometry_20261115_stored_continuous_E_cover_v3.py` | `f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df` |
-| 原点 query 全部叶的 E/E_r/E_rr hull | `geometry_20261115_stored_C_v3_cut_twojet_readout.py` | `1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed` |
-| 自有子进程组与真实 quiet | `geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py` | `5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95` |
+作用|真实源码|SHA256
+-|-|-
+全1440片与六 primitive、原查询|`geometry_20261115_stored_continuous_E_cover_v3.py`|`f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df`
+原点 query 全部叶的 E/E_r/E_rr hull|`geometry_20261115_stored_C_v3_cut_twojet_readout.py`|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`
+自有子进程组与真实 quiet|`geometry_20261116_current_C_ten450_original_or_refined_block_postsolve.py`|`5bb2ee1d9526a10ec707d1106763e4ebe94599d7e5152f726864a6812ba8af95`
 
 原 f12f 自己继续核9aa0/0040祖先、原公式源码、R286证明、三原输入及 query recipe。本文不把三个直接文件说成全部递归依赖。
 

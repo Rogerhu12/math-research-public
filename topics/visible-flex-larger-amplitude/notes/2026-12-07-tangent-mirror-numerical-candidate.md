@@ -22,11 +22,11 @@ The original cold reconstruction has a finite collocation residual about $8.62\t
 
 The precise continuous definition and the numerical errors still needing enclosures are in [the accompanying construction note](2026-12-07-tangent-mirror-continuous-map.md). In particular, the exact center is an integral of one whole-circle mean, and the exact cap frame is a continuous ODE solution. The code evaluates them by a trapezoidal rule and RK4. Angular primitives use finite quadrature and the reported center acceleration uses a finite difference. Therefore the simultaneously printed sampled positions and derivative fields are approximations to that continuous definition, not exact derivatives of a fixed finite position interpolant. The construction also still needs uniform positive denominators and immersion verification.
 
-| Evaluation | Material witness / centered diameter | Sample curvature product | Sample relative Gram |
-|---|---:|---:|---:|
-|64 angles,219 rings|.2022815369532|9.985214941193|.050191477490|
-|80 angles,303 rings|.20228091|9.98524615|.05019621|
-|96 angles,387 rings|.20227985|9.98529844|.05019145|
+Evaluation|Material witness / centered diameter|Sample curvature product|Sample relative Gram
+-|-:|-:|-:
+64 angles,219 rings|.2022815369532|9.985214941193|.050191477490
+80 angles,303 rings|.20228091|9.98524615|.05019621
+96 angles,387 rings|.20227985|9.98529844|.05019145
 
 The finest quoted6434-point tangent-point screen gives .10014723 after division by the centered diameter; it does not prove a continuum reach lower bound. The two geometric thresholds are close and require a genuine uniform audit on any corrected candidate. Pure material phase shift of either static image has $\delta_E=0$.
 

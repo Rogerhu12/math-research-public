@@ -113,13 +113,13 @@ python "$FLEX_REPO/topics/visible-flex-larger-amplitude/scripts/resume_20261126/
 
 ## 5. 完整源身份和回读字段
 
-| 源 | Bytes | SHA256 |
-|---|---:|---|
-| held_amplitude_inequalities.py（solver） | 28793 | d06920f34b566cf6ccc4ebd0dace1a08463bee8b3f95f8b1933cdf22c15fa154 |
-| held_amplitude_screen.py | 10310 | d9cd7ef55a92526a7cf7d9ed4a90a964fb0915713562f550cfcbe3970125d64f |
-| fullclosed_mean_metric_amplitude_qp.py | 68753 | ae6fbf5e1b1ff1b4ceb9bb1fd97d4ea6933e115946a2bc37b1b0578b9bba1db0 |
-| launch_mean_metric_amplitude_actions.py | 12618 | dfc3e593f893f0bb7dc46db71338b7518b7960ca3ee2969e5cf23a81988eb27e |
-| read_amplitude_design_report.py | 10195 | 4cf90def9421393a1d318c09e285e32ca918091fc942ed6e5f093eae486c7669 |
+源|Bytes|SHA256
+-|-:|-
+held_amplitude_inequalities.py（solver）|28793|d06920f34b566cf6ccc4ebd0dace1a08463bee8b3f95f8b1933cdf22c15fa154
+held_amplitude_screen.py|10310|d9cd7ef55a92526a7cf7d9ed4a90a964fb0915713562f550cfcbe3970125d64f
+fullclosed_mean_metric_amplitude_qp.py|68753|ae6fbf5e1b1ff1b4ceb9bb1fd97d4ea6933e115946a2bc37b1b0578b9bba1db0
+launch_mean_metric_amplitude_actions.py|12618|dfc3e593f893f0bb7dc46db71338b7518b7960ca3ee2969e5cf23a81988eb27e
+read_amplitude_design_report.py|10195|4cf90def9421393a1d318c09e285e32ca918091fc942ed6e5f093eae486c7669
 
 全部新源逐行无尾空白、AST/compile通过。纯 `--print-command` 得151个argv项、74个flags，逐一与完整新driver argparse匹配；没有科学raw读取或数值fixture。solver核完整prefix/typed linear值/真trial分支和永久点，geometry核quarter±p/全grid/expected任意点集合及D/L充分预算；这仍是静态审查，不称数值验证。
 

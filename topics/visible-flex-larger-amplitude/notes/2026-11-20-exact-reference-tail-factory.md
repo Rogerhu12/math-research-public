@@ -72,15 +72,15 @@ $$
 
 新 mixin 完整覆盖以下入口：
 
-| 入口 | 新行为 |
-|---|---|
-| `_first_batch_uncached`、`set_base` 的实际缓存 | 使用新 $h_s,f_s$，再加入 $k_s e_z$ |
-| `_first` | 从同一个新批量速度入口读取，避免缓存与单点公式分叉 |
-| `six_jets` | 全部位置、径向二导、混合导、角二导使用同一新 profile |
-| `physical_jet_batch`、`physical_fields_batch` | 返回完整六 jet，位置含 $k$，$F_{ss}$ 含 $k_{ss}$ |
-| `_lift_scalar(s)` | 返回新前六列，已有节点从共同表读取；使原 coarse 高度补偿准确改用 $h_\lambda$ |
-| `lift_at(cell,u)` | 用原符号位置返回新九列，供任意点真读和 cotangent 使用 |
-| `affine_diagnostics` | 帽端明确读 legacy 前缀的 `2*(J-1)` 行；不把最后新增 Gauss 行冒充帽节点 |
+入口|新行为
+-|-
+`_first_batch_uncached`、`set_base` 的实际缓存|使用新 $h_s,f_s$，再加入 $k_s e_z$
+`_first`|从同一个新批量速度入口读取，避免缓存与单点公式分叉
+`six_jets`|全部位置、径向二导、混合导、角二导使用同一新 profile
+`physical_jet_batch`、`physical_fields_batch`|返回完整六 jet，位置含 $k$，$F_{ss}$ 含 $k_{ss}$
+`_lift_scalar(s)`|返回新前六列，已有节点从共同表读取；使原 coarse 高度补偿准确改用 $h_\lambda$
+`lift_at(cell,u)`|用原符号位置返回新九列，供任意点真读和 cotangent 使用
+`affine_diagnostics`|帽端明确读 legacy 前缀的 `2*(J-1)` 行；不把最后新增 Gauss 行冒充帽节点
 
 原 batched 完整 `jvp/vjp` 的公式在新前六列与新基场下仍准确：固定 $k$ 不产生未知量方向，但新基场必须含 $k_s$，因为 Gram 对基场的微分随之变化。高度列用 $h_s$，core 列用 $f,f_s$；所有原相对 metric 分母导数保持。
 

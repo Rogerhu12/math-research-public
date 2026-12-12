@@ -16,17 +16,17 @@ Retain odd harmonics in both horizontal coordinates and even harmonics in height
 
 Input is R2018 section 0, including its final 88th update. Use [the expansion](../scripts/r2042/source.py), its R2018 dependencies and the same endpoint-difference residual. In the soft guards use curvature threshold 2.988 with sharpness 2200, radius 1.653 with sharpness 4200, and the same support threshold with sharpness 500. Use the actual initial diagonal normalization including its derivatives. Native run 48784541143 at ea432185032430e98d36dc81fdeebe395e6caa34, WORD 0, PART waist.
 
-|Section|$D,M,K$|Shoulder, disk, angle counts|$n,k$|$\eta$|Accepted|
-|---|---|---|---|---|---|
-|0|20,18,10|45,27,29|8,6|.000019|153|
-|3|21,19,10|46,29,29|12,6|.000010|118|
+Section|$D,M,K$|Shoulder, disk, angle counts|$n,k$|$\eta$|Accepted
+-|-|-|-|-|-
+0|20,18,10|45,27,29|8,6|.000019|153
+3|21,19,10|46,29,29|12,6|.000010|118
 
 Both budgets returned in full. At the centered step $10^{-7}$ the scaled directional gradient and quadratic-form errors were below $5.37\cdot10^{-8}$. Use the independent 119 shoulder, 62 disk and 288 full-circle samples with $32n+1$ time angles for the R1998 check. The last column includes the scalar time extension penalty. Values in the middle four error columns are in ppm.
 
-|Section|Radial|Mixed|Angular|Maximum time estimate|Sampled initial diameter|
-|---|---|---|---|---|---|
-|0|36.902|30.413|41.148|47.803|3.305739|
-|3|12.258|8.611|10.797|60.685|3.305242|
+Section|Radial|Mixed|Angular|Maximum time estimate|Sampled initial diameter
+-|-|-|-|-|-
+0|36.902|30.413|41.148|47.803|3.305739
+3|12.258|8.611|10.797|60.685|3.305242
 
 Section 0 peaks on the shoulder at $(t,x,q)=(.45710,.93886,3.46884)$. Its half-chords are 1.38844649 and .72344661. Section 3 peaks on the disk at $(t,y,q)=(.40647,.97632,1.43990)$ and has half-chords 1.36999267 and .70499267. Its signed volumes at times $0,.5,1$ by the R2018 quadrature are 12.35861, 13.01088 and 12.08413. The respective sampled peak absolute curvatures are 3.01021, 2.94223 and 3.01439.
 

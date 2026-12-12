@@ -21,16 +21,16 @@ R402的准确实等价对象限定为这些记录系数与名义因子的线性�
 
 以下六源码、request、workflow保持给出的完整字节；完整源码文本均小于100KB。接口自身另给最终身份。
 
-|文件|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|geometry_20261115_native_preassembled_operator_trace128.hpp|24706|b16fac2b38cc873da63a759f505fde7ccf5b3b6fd9bd0f709647b65be78a7dc8|f23f8978622a0fae4391777e0e766de8345a1297|
-|geometry_20261115_native_preassembled_operator_stage128.cpp|11481|1742969b92a4141e216c61e2dae0a3a627e6c88d5810f8c5fdb00b125bc0d480|2d34f8253a71a74222211bfd5bdd55585b28aede|
-|geometry_20261115_native_preassembled_operator_final128.py|28086|9d8a6cb469f9b7c91e5562b658ea384ebf753adc59a112e4993d628d3823771d|338ec5b079cf9d78b153910aa1fed5bb261983b7|
-|geometry_20261115_native_preassembled_operator_final128_same_job.py|38364|df6763a5b701467b5dbc7d8856d9df2c6fdf7ea2156c9121ecfc3e362c48656f|e1ff8f2fed90014dec6ababd117c36545a9d1e59|
-|geometry_20261115_native_preassembled_operator_final128_bridge.mjs|15781|e10ff24462d71709a700b320a2ee93bb4f77f4e8a221a46c1028c505939cb342|8053ce280f666c5f5254476c4a989c01fd08767a|
-|root_20261115_native_preassembled128_necessary.py|36489|a21a16d68b5c84db47e1dd014877a381ff3c6d9e94567f9ddc7d8c5272f2f4d9|63953e6ec7b2409feb47629681a64096a1777c94|
-|public-native-preassembled-final128-request.json|48335|a7dfae0668d992f89131b993b1e40915fe977f38191acc26129b319ab18a96cf|089fa2f5b0900f253b218a3b1fb1ed23f16b5a80|
-|visible-larger-public-native-preassembled-final128.yml|29040|b92e1ddc4f8fa13714a7db287175db2e4f761ffef74611c29c03f9a8a8d82329|717c6f67c56d548c3b8cc4736fc20130b0419a4d|
+文件|bytes|SHA256|Git blob
+-|-:|-|-
+geometry_20261115_native_preassembled_operator_trace128.hpp|24706|b16fac2b38cc873da63a759f505fde7ccf5b3b6fd9bd0f709647b65be78a7dc8|f23f8978622a0fae4391777e0e766de8345a1297
+geometry_20261115_native_preassembled_operator_stage128.cpp|11481|1742969b92a4141e216c61e2dae0a3a627e6c88d5810f8c5fdb00b125bc0d480|2d34f8253a71a74222211bfd5bdd55585b28aede
+geometry_20261115_native_preassembled_operator_final128.py|28086|9d8a6cb469f9b7c91e5562b658ea384ebf753adc59a112e4993d628d3823771d|338ec5b079cf9d78b153910aa1fed5bb261983b7
+geometry_20261115_native_preassembled_operator_final128_same_job.py|38364|df6763a5b701467b5dbc7d8856d9df2c6fdf7ea2156c9121ecfc3e362c48656f|e1ff8f2fed90014dec6ababd117c36545a9d1e59
+geometry_20261115_native_preassembled_operator_final128_bridge.mjs|15781|e10ff24462d71709a700b320a2ee93bb4f77f4e8a221a46c1028c505939cb342|8053ce280f666c5f5254476c4a989c01fd08767a
+root_20261115_native_preassembled128_necessary.py|36489|a21a16d68b5c84db47e1dd014877a381ff3c6d9e94567f9ddc7d8c5272f2f4d9|63953e6ec7b2409feb47629681a64096a1777c94
+public-native-preassembled-final128-request.json|48335|a7dfae0668d992f89131b993b1e40915fe977f38191acc26129b319ab18a96cf|089fa2f5b0900f253b218a3b1fb1ed23f16b5a80
+visible-larger-public-native-preassembled-final128.yml|29040|b92e1ddc4f8fa13714a7db287175db2e4f761ffef74611c29c03f9a8a8d82329|717c6f67c56d548c3b8cc4736fc20130b0419a4d
 
 六运行源码与request入 topics/visible-flex-larger-amplitude/computations；workflow入根 .github/workflows。发布说明入topic notes。原64 source pins逐项不变，再加入实际6个独立源，共70。旧186 header是实际被include的共享primal/PointOperator程序；旧186其余stage、launcher、helper、bridge、reader仅作为完整来源基线，不被新入口误执行。
 
@@ -120,21 +120,21 @@ boundary/endpoint缺真实完整前件即记录未开始，不能用旧结果补
 
 request的wall_clock_envelope和原186对象逐字段相同；原inputs、frozen_geometry_inputs、compiler对象也逐JSON同。具体原合同如下。
 
-|项目|保留值|
-|---|---:|
-|whole science绝对时限|19200秒|
-|末必要读回/清理预留|120秒|
-|owner最大总额|6000秒|
-|owner内fresh replay预留|1200秒|
-|stages科学上限|8000秒|
-|boundary科学上限|600秒|
-|endpoint科学上限|600秒|
-|audit科学上限|1800秒|
-|stages/boundary/endpoint/audit外壳额|345/720/345/345秒|
-|stage线程|4|
-|原规则真实pull周期|2700秒|
-|science step / job|330 / 350分钟|
-|必要reader step / report job|2 / 5分钟|
+项目|保留值
+-|-:
+whole science绝对时限|19200秒
+末必要读回/清理预留|120秒
+owner最大总额|6000秒
+owner内fresh replay预留|1200秒
+stages科学上限|8000秒
+boundary科学上限|600秒
+endpoint科学上限|600秒
+audit科学上限|1800秒
+stages/boundary/endpoint/audit外壳额|345/720/345/345秒
+stage线程|4
+原规则真实pull周期|2700秒
+science step / job|330 / 350分钟
+必要reader step / report job|2 / 5分钟
 
 原科学setup、fresh64/J/R273、packet导出、编译、各component及其内部readback均计入同一已声明绝对时限，不通过每阶段重置全局clock掩盖成本。stage的8000不包括可无限增大的装配外壳：装配就是该科学过程本身的时间。20-bit方案未实现，不为它另加预算。
 

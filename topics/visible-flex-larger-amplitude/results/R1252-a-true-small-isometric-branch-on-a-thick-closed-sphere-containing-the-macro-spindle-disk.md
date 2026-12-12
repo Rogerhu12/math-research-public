@@ -315,13 +315,13 @@ Similarly, [R1250](R1250-a-real-embedded-rim-pays-the-complete-order-four-euclid
 
 The complete repository texts used above were read as whole small files at main snapshot $\texttt{c97dbdc52301ed7e16c4cac7212f2136cf35951a}$. The references are to their full arguments, not to titles alone.
 
-| Result | Bytes | Git blob |
-|---|---:|---|
-| R1021 | 29988 | $\texttt{67e399d64a36fc510da32eb0441ddb80e00d6405}$ |
-| R1025 | 39115 | $\texttt{05b9ee6e3b65c6f1bd3fa4c07a8de9fc36631ac6}$ |
-| R1235 | 31002 | $\texttt{16007abdf44cbc63daf2446c73b81a2e13782c9f}$ |
-| R1236 | 26063 | $\texttt{a0997a0af7206a7c4c326eb694832d933169ca38}$ |
-| R1243 | 21370 | $\texttt{7716e0c308beab3cb3b97b9f2ef9a519f835ebac}$ |
-| R1250 | 8037 | $\texttt{2f007bb354bd1ced3c5ff27c4409ebd3acf593e7}$ |
+Result|Bytes|Git blob
+-|-:|-
+R1021|29988|$\texttt{67e399d64a36fc510da32eb0441ddb80e00d6405}$
+R1025|39115|$\texttt{05b9ee6e3b65c6f1bd3fa4c07a8de9fc36631ac6}$
+R1235|31002|$\texttt{16007abdf44cbc63daf2446c73b81a2e13782c9f}$
+R1236|26063|$\texttt{a0997a0af7206a7c4c326eb694832d933169ca38}$
+R1243|21370|$\texttt{7716e0c308beab3cb3b97b9f2ef9a519f835ebac}$
+R1250|8037|$\texttt{2f007bb354bd1ced3c5ff27c4409ebd3acf593e7}$
 
 The primary citation numbers in §1 were checked against the complete original source files $\texttt{02-geometry.tex}$, $\texttt{10-endpoint-and-sphere.tex}$, and the common theorem counter in $\texttt{preamble.tex}$, using the publisher's file inventory first. No large PDF, image, or scientific output was read or executed for this result.

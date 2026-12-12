@@ -2,11 +2,11 @@
 
 [R1555](../results/R1555-regular-polar-caps-with-prescribed-finite-angular-data.md) realizes finitely many true first variations on a reference cap, without an estimate on the normalized interior mode derivatives. The three independent original jobs below priced that gap on specific physical inputs. All returned. They used the actual analytic core at $x=-23/20$, $r_L=0.32287151838953926$, and $w_L=.12$. Terminal values and radial derivatives refer to the same complete core solutions.
 
-| Original native run and job | Actual read, UTC on December 10 | Actions artifact |
-|---|---|---|
-| [48478081897 / 148918502240](https://github.com/Rogerhu12/math-research-public/actions/runs/48478081897) | 05:15:11.981549164 at b5a60b5a89787b97a507aa2841cad5a16695c2d4 | 16368452517 |
-| [48479070076 / 148921802376](https://github.com/Rogerhu12/math-research-public/actions/runs/48479070076) | 05:22:52.246592150 at 6c99c67a6b87f6bdb5558a78968387e3a1d18dff | 16369114964 |
-| [48480662685 / 148927159108](https://github.com/Rogerhu12/math-research-public/actions/runs/48480662685) | 05:35:15.787356913 at 16d409deefa26e7e59f0691c8099b798b15619aa | 16370830842 |
+Original native run and job|Actual read, UTC on December 10|Actions artifact
+-|-|-
+[48478081897 / 148918502240](https://github.com/Rogerhu12/math-research-public/actions/runs/48478081897)|05:15:11.981549164 at b5a60b5a89787b97a507aa2841cad5a16695c2d4|16368452517
+[48479070076 / 148921802376](https://github.com/Rogerhu12/math-research-public/actions/runs/48479070076)|05:22:52.246592150 at 6c99c67a6b87f6bdb5558a78968387e3a1d18dff|16369114964
+[48480662685 / 148927159108](https://github.com/Rogerhu12/math-research-public/actions/runs/48480662685)|05:35:15.787356913 at 16d409deefa26e7e59f0691c8099b798b15619aa|16370830842
 
 All three runs checked the root, larger-topic and sister-topic README diffs. They used one BLAS thread, Python 3.12, NumPy 2.2.6 and SciPy 1.15.3. The complete three original scalar receipts are also attached to this publication. Each original artifact retains its actual outputs.
 

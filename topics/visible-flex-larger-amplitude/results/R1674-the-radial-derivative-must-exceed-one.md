@@ -12,10 +12,10 @@ $$
 $$
 All integrals are over one full circle. These variables at $t=0$ are $X_0/\rho,-Y_0/\rho,A_0/\rho$ from R1669. Suppose $|C_0|\le .10$ and use either row of initial bounds.
 
-| input | $R_0$ | $p_0$ | $D_0$ at least | $B_0$ at least |
-|---|---|---|---|---|
-| longer | $[2.99,3.02]$ | $[.633,.634]$ | $23.0$ | $27.4$ |
-| shorter | $[3.15,3.159]$ | $[.594,.596]$ | $24.0$ | $29.30$ |
+input|$R_0$|$p_0$|$D_0$ at least|$B_0$ at least
+-|-|-|-|-
+longer|$[2.99,3.02]$|$[.633,.634]$|$23.0$|$27.4$
+shorter|$[3.15,3.159]$|$[.594,.596]$|$24.0$|$29.30$
 
 Here $D$ denotes only the moment. Suppose towards a contradiction that $p\le1$ through $T_*=.15R_0$ or to the pole if it occurs earlier. Up to the first positive curvature, $p'\ge0$, and $R_0\le R(t)\le R_0+t$. Thus the pole cannot precede positive curvature. There is no positive curvature through $T_*$ since otherwise (5) of R1669, at the infimum of the positive latitudes, would give
 $$

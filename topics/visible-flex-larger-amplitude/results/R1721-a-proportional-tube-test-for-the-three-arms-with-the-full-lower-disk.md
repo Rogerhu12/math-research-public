@@ -86,15 +86,15 @@ Lower evaluations may use $f(l,a)\ge l+a^2/(2l)+a^4/(24l^3)$, by integrating the
 
 The first [source](../scripts/r1721-proportional-reach.cpp) uses the full gap procedure of R1713 with the improved interval propagation. It tests all seven rows with radial step at most $.0015$ before padding, ratio step $.03$ and $\lambda$ in $\{0,.2,.4,.65,.9\}$. For the last four rows the first upper bounds still exceed $3.43$, so we use the [six-support source](../scripts/r1721-six-supports.cpp) there, with radial step at most $.00135$ before padding, ratio step $.026$ and $\lambda=.05k,\ 0\le k\le40$.
 
-| Ball radius $R$ | Upper $D$ | Method | Multiplier | Average upper | Longest link upper |
-|---:|---:|:---|---:|---:|---:|
-|.27499|2.796|full gap|0|3.227|.170|
-|.2796|2.830|full gap|0|3.326|.178|
-|.2830|2.856|full gap|0|3.402|.186|
-|.2856|2.870|six supports|1.20|3.348|.186|
-|.2870|2.883|six supports|1.20|3.379|.191|
-|.2883|2.893|six supports|1.25|3.398|.194|
-|.2893|2.89856|six supports|1.25|3.406|.195|
+Ball radius $R$|Upper $D$|Method|Multiplier|Average upper|Longest link upper
+-:|-:|:-|-:|-:|-:
+.27499|2.796|full gap|0|3.227|.170
+.2796|2.830|full gap|0|3.326|.178
+.2830|2.856|full gap|0|3.402|.186
+.2856|2.870|six supports|1.20|3.348|.186
+.2870|2.883|six supports|1.20|3.379|.191
+.2883|2.893|six supports|1.25|3.398|.194
+.2893|2.89856|six supports|1.25|3.406|.195
 
 The smallest radius already gives $c>.500$ by the alternating sine series through degree seven. Using just $a=.4999,b=.456$ in the lower estimate gives more than $3.414$. This contradicts the table in every interval.
 
@@ -106,9 +106,9 @@ The binary64 precautions in R1713 apply with the following details.
 
 Both native runs used the Ubuntu runner and the same compilation and output commands as R1713. The full inputs and all parameter sweeps are in the two sources. The raw output fingerprints are below.
 
-|Source|Run and job|SHA-256 of four.txt|
-|---|---|---|
-| Proportional reach | [48693752526 / 149675506863](https://github.com/Rogerhu12/math-research-public/actions/runs/48693752526/job/149675506863) | `3bb1db58ec1dc3f121cefba2ff3bfd2cfea790ad12a5f509224aabad0739151a` |
-| Six supports | [48694403818 / 149677740162](https://github.com/Rogerhu12/math-research-public/actions/runs/48694403818/job/149677740162) | `701b06c73062ab616b500336ac1a93a762d66b50ec2a8832c5224bbebd448086` |
+Source|Run and job|SHA-256 of four.txt
+-|-|-
+Proportional reach|[48693752526 / 149675506863](https://github.com/Rogerhu12/math-research-public/actions/runs/48693752526/job/149675506863)|`3bb1db58ec1dc3f121cefba2ff3bfd2cfea790ad12a5f509224aabad0739151a`
+Six supports|[48694403818 / 149677740162](https://github.com/Rogerhu12/math-research-public/actions/runs/48694403818/job/149677740162)|`701b06c73062ab616b500336ac1a93a762d66b50ec2a8832c5224bbebd448086`
 
 This closes the diameter and reach question for the specific original arms. The proof uses the full lower disk at the two core-extension marks and at all support angles. The smaller domain of [R1717](R1717-three-full-transverse-cuts-on-the-moving-polar-disk-with-room-between-the-arms.md) does not contain those data.

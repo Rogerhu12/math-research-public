@@ -39,12 +39,12 @@ Use the original four proven cuts. Retain $c_-=-.439$ and take $c_+=.542,.341,.2
 
 The [directed verifier](../scripts/r1606/physical_rims.py) encloses the R1600 profile at each cut with the original Taylor march. It splits $[0,\pi/2]$ into 1,024 angle cells and $[0,.332]$ into 128 closed parameter cells; the exact endpoints are also evaluated separately. In each cell multiply the enclosed rate by $ds/dq$ before integrating. If $J_i$ encloses this positive derivative on cell $i$, the forward interval at node $j$ is $\pi/2+\sum_{i<j}J_i\Delta q$ and the backward interval is $\pi-\sum_{i\ge j}J_i\Delta q$. The true angle belongs to their intersection. Between two successive nodes its value lies between the endpoint bounds by strict monotonicity. Integrate the horizontal velocities on those full cell intervals. Their signs also give full-cell position enclosures from the adjacent nodes. Arbitrary subdivisions of the final cell give the same procedure at an individually specified material label.
 
-| Cut $X$ | Maximum tangent-angle width at nodes | Maximum $P_x$ width at nodes | Maximum $P_y$ width at nodes |
-|---:|---:|---:|---:|
-| 3 | .412681 | .275622 | .291687 |
-| 3.25 | .094803 | .069557 | .071518 |
-| 3.5 | .036289 | .026964 | .027606 |
-| 4 | .008987 | .006833 | .006955 |
+Cut $X$|Maximum tangent-angle width at nodes|Maximum $P_x$ width at nodes|Maximum $P_y$ width at nodes
+-:|-:|-:|-:
+3|.412681|.275622|.291687
+3.25|.094803|.069557|.071518
+3.5|.036289|.026964|.027606
+4|.008987|.006833|.006955
 
 The stated upper bounds apply to every parameter, including all intermediate amplitudes. The Cartesian height is explicit at each node or point. At the terminal parameter the height is constant, hence the projected curve itself is traversed at material arclength. Its plane curvature is $\theta_s$. If it were circular its radius would be
 $$

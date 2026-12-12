@@ -10,17 +10,17 @@
 
 两份新源码拟保存于本课题 `computations/`：
 
-| 文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| `geometry_20261115_nine_control_same_metric_saved_prefix.py` | 16901 | `e8deb4136dbaf021d2648e02a2cdb774db4ebe1836b239b609472c596fc70404` |
-| `geometry_20261115_nine_control_shared_closed_dispatch.py` | 20022 | `69bbba2647b2356f2c4023c74a938e29d1b93effcb1c99385fdaa73b78b9d17d` |
+文件|字节数|SHA-256
+-|-:|-
+`geometry_20261115_nine_control_same_metric_saved_prefix.py`|16901|`e8deb4136dbaf021d2648e02a2cdb774db4ebe1836b239b609472c596fc70404`
+`geometry_20261115_nine_control_shared_closed_dispatch.py`|20022|`69bbba2647b2356f2c4023c74a938e29d1b93effcb1c99385fdaa73b78b9d17d`
 
 它们消费已经发布于 `6c1f44aaf2bfa662374a36bdfde7ddc774ebe910` 的两个 v2 来源，不修改该两源：
 
-| 上游 | SHA-256 |
-|---|---|
-| `geometry_20261115_nine_control_same_metric_profile_v2.py` | `5e95afdb82f83a276003e6a4846e20893b7eb7f2b44b309d56950f11dbfaa0d3` |
-| `geometry_20261115_nine_control_same_metric_full112_v2.py` | `92cfb0701824df770dfcd009a623e84695e72fe9c489d70537d8983415adc7e8` |
+上游|SHA-256
+-|-
+`geometry_20261115_nine_control_same_metric_profile_v2.py`|`5e95afdb82f83a276003e6a4846e20893b7eb7f2b44b309d56950f11dbfaa0d3`
+`geometry_20261115_nine_control_same_metric_full112_v2.py`|`92cfb0701824df770dfcd009a623e84695e72fe9c489d70537d8983415adc7e8`
 
 上游 v2 已显式区分原 `00e4d2c3…` 九设计生产器与 `0433e101…` 九 H(s) 生产器；后者已发布于 `e14844ea847664e8f155b00034d412a902e31d31`。本消费者只接两种来源经真实 v2 求解后产生的 accepted450。它不会直接把任一种 accepted453 变为 accepted450，也不会重放祖先 H(s) 路径。
 

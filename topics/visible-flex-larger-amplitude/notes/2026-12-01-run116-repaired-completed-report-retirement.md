@@ -8,9 +8,9 @@ The [complete original request](../computations/run116-signed-area-normal-sphere
 
 ## Complete manifests and recovery
 
-| Run | Whole bytes | Git blob | SHA256 |
-| --- | ---: | --- | --- |
-| [116](https://github.com/Rogerhu12/math-research-public/blob/22f392c6e4de87db596f8e09644a37ed92f8c047/topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-manifest.json) | 7957 | c3504faef4fecae471292d3c626ace3d7fc8b05d | 8961ad517ddcc1d6a170f507b9d5750fa11e1aae10836961d8a49f3d175ef501 |
+Run|Whole bytes|Git blob|SHA256
+-|-:|-|-
+[116](https://github.com/Rogerhu12/math-research-public/blob/22f392c6e4de87db596f8e09644a37ed92f8c047/topics/visible-flex-larger-amplitude/notes/2026-12-01-run116-repaired-completed-report-manifest.json)|7957|c3504faef4fecae471292d3c626ace3d7fc8b05d|8961ad517ddcc1d6a170f507b9d5750fa11e1aae10836961d8a49f3d175ef501
 
 All complete manifests were read and matched the unchanged [reader](../scripts/restore_run116_repaired_completed_report.py)'s embedded full hashes before their earlier retirement. Each binds every whole original/current output, complete source/input and original command/environment.
 

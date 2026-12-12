@@ -22,11 +22,11 @@
 
 下一公开工作直接运行未改动 measure_r751_closed_mixed_atlas.py，保留全部原图、三层、七相位及原调用顺序；对其原始 raw 按 13 个图块的原顺序完整逐字节遍历，要求遍历总字节等于全文件，比较全 raw SHA-256。对每个真实帽块在磁盘值上计算原 Boolean 展平表达式及未展平表达式，保两种峰的地址、原报告值、全帽 raw 身份和再次直接生成身份；在实际原峰处计算物理 graph，最细终相两帽再交 SVD 和全部六jet。原程序、原值、原记录均不变。新的 run/job/自然返回尚未知，触发不作成功。
 
-|文件|bytes|SHA-256|Git blob|
-|---|---:|---|---|
-|scripts/resume_20261126/r751_curvature_mixed_closed_two_jets.py|13877|08416719155ce0d4a689410cf7ac5e9995f606358c5730298cb723d4eeb53e07|53f39fc18e4595102a7277a3008c2ad07325da88|
-|scripts/resume_20261126/replay_r751_whole_raw_cap_costs.py|6699|c5748ee700687c833ce4c443d212303c3417d5d49b2d72b7153133ecb09ba460|1db5d3c639e4bc444b48cf1d548b65c741bf767a|
-|.github/workflows/visible-larger-r751-raw-cap-replay.yml|3524|20a8fc3655e315a36b91e868169231b512c936e696f4d082eb58fdf6fcf0cc85|84a55fcf95836e430dc9dcbaf89171365ee48367|
+文件|bytes|SHA-256|Git blob
+-|-:|-|-
+scripts/resume_20261126/r751_curvature_mixed_closed_two_jets.py|13877|08416719155ce0d4a689410cf7ac5e9995f606358c5730298cb723d4eeb53e07|53f39fc18e4595102a7277a3008c2ad07325da88
+scripts/resume_20261126/replay_r751_whole_raw_cap_costs.py|6699|c5748ee700687c833ce4c443d212303c3417d5d49b2d72b7153133ecb09ba460|1db5d3c639e4bc444b48cf1d548b65c741bf767a
+.github/workflows/visible-larger-r751-raw-cap-replay.yml|3524|20a8fc3655e315a36b91e868169231b512c936e696f4d082eb58fdf6fcf0cc85|84a55fcf95836e430dc9dcbaf89171365ee48367
 
 公开 workflow 使用 numpy 2.2.6、原60分钟上限，无人为缩小原科学域；输入复用首次完整测量和 forensic 两原脚本及其提交的父源。结论仅根据真正返回填写。改 .github/workflows/visible-larger-r751-raw-cap-replay.yml 是为本课题追查真实矛盾。
 
@@ -60,10 +60,10 @@ trace源 scripts/resume_20261126/trace_r751_original_cap_operator.py 7091B / SHA
 
 新公开源只生成同一真实末相fine上帽及其初基，沿原顺序取10922、10923和完整11271行；在原两次op入口读取g/change的is、shares_memory、与独立真实Gram及显式np.subtract(...,out=)的逐字比较。原曲面、参数、原measure不改，不复跑整个3×7×9矩阵，不新增科学准入门。
 
-|文件|bytes|SHA-256|Git blob|
-|---|---:|---|---|
-|scripts/resume_20261126/trace_r751_real_cap_gram_identity.py|3745|a9fab7682776192cdecc8cb4b1ab1269553c93d5a8437a10bf26a5fb47d8931f|86f0ba81550c531017940421fe166c00c6bad660|
-|.github/workflows/visible-larger-r751-real-cap-gram-identity.yml|3571|f49677973c5d24b6abf215b6964d3c2d10bb79d06040b48e75c06e1a193be78c|af1cfe97cbfb05a247945dc94c2eb317b37ed616|
+文件|bytes|SHA-256|Git blob
+-|-:|-|-
+scripts/resume_20261126/trace_r751_real_cap_gram_identity.py|3745|a9fab7682776192cdecc8cb4b1ab1269553c93d5a8437a10bf26a5fb47d8931f|86f0ba81550c531017940421fe166c00c6bad660
+.github/workflows/visible-larger-r751-real-cap-gram-identity.yml|3571|f49677973c5d24b6abf215b6964d3c2d10bb79d06040b48e75c06e1a193be78c|af1cfe97cbfb05a247945dc94c2eb317b37ed616
 
 这次实际run/job/结果待原进程自然返回。修改上述课题外workflow仅用于真实矩阵改写定位；60分钟原上限不把时间上限作研究终点。
 
@@ -71,11 +71,11 @@ trace源 scripts/resume_20261126/trace_r751_original_cap_operator.py 7091B / SHA
 
 run46156319188/1、job141013652727官方success。trigger 1cc5d412cd77239178e31344c0fbd943eb9ab99d，真实README pull 6ed0207852d58ce12676ad9de4b7b7b569f18ff7，Python3.14.4/NumPy2.2.6。完整[三原子域实际返回](https://github.com/Rogerhu12/math-research-public/blob/6e9d6b2091da3fa880866b1f4097dc0359bfd723/topics/visible-flex-larger-amplitude/notes/r751-actual-curvature-mixed-atlas-46156319188-1.json) 5937B / SHA-256 5344b9a401a52e341b1b07a4f69d947d3366ecc78409abfb08e84db919d85208 / Git 2dcaa0473033d89389b6ae56860f6ff4af2c9d14。同一个原fine末相上帽的原顺序连续行，不改原曲面/初基/measure。
 
-|原行数|被筛选Gram字节|g is change / shares_memory|原g逐字等真实Gram|原g逐字等显式g−g0|普通和trace原主曲率返回|
-|---:|---:|---|---|---|---:|
-|10922|262128|false / false|true|false|3.9124247373725742|
-|10923|262152|true / true|false|true|370.7885676392032|
-|11271|270504|true / true|false|true|370.7885676392032|
+原行数|被筛选Gram字节|g is change / shares_memory|原g逐字等真实Gram|原g逐字等显式g−g0|普通和trace原主曲率返回
+-:|-:|-|-|-|-:
+10922|262128|false / false|true|false|3.9124247373725742
+10923|262152|true / true|false|true|370.7885676392032
+11271|270504|true / true|false|true|370.7885676392032
 
 三项g0均逐字保持，change均逐字等独立np.subtract(...,out=)；每次第二op的mat就是同一个outer.g。完整11271行错误g的SHA-256为3dfbc5b17db7aa4be520f5e38f5a6b4241a9eb94cd7974a1e6ac7e5159bab6fc，逐字匹配前一完整trace的原真实mat。因此已直接证实change=g−g0在该运行时把g自身原地改成差值，并把差值传给后续曲率运算。
 

@@ -12,10 +12,10 @@
 
 固定父文件：
 
-| 角色 | SHA256 |
-|---|---|
-| actual64 warm | `3b25ea84dfababece99e1dc098d56cdcebd94737e428e509140e818d48e8eb1e` |
-| actual64 status | `037fb9eeaeb196f74976188efb9515736396f2c86a44fde4e93251e92ca01466` |
+角色|SHA256
+-|-
+actual64 warm|`3b25ea84dfababece99e1dc098d56cdcebd94737e428e509140e818d48e8eb1e`
+actual64 status|`037fb9eeaeb196f74976188efb9515736396f2c86a44fde4e93251e92ca01466`
 
 新 warm schema 为 `exact-constraint-twenty-query-lambda27-condensed-complete-H-warm-v1`。当前入口仅允许这个固定父 pair；没有默许未来 own-schema 续接或使用第 66 轮输出的分支。
 
@@ -23,11 +23,11 @@
 
 全部文件在本题 `computations/`：
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `geometry_20261114_twenty_query_lambda27_condensed_warm.py` | 14,799 | `c425a9576b49e6d97325769470e5fbd1c635248024372fe0c5aac3a9befd3ef5` |
-| `geometry_20261114_twenty_query_lambda27_condensed_response.py` | 2,624 | `8416bcb6ed57f1c2042032e22d1e637ed40fac0fbf0d676a6009b91f5535d9d9` |
-| `geometry_20261114_twenty_query_lambda27_collocation_observer_warm.py` | 16,748 | `798fafd5fe2163151674a500719d10c5574b9d0c8948701d79a45145faab22ea` |
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_twenty_query_lambda27_condensed_warm.py`|14,799|`c425a9576b49e6d97325769470e5fbd1c635248024372fe0c5aac3a9befd3ef5`
+`geometry_20261114_twenty_query_lambda27_condensed_response.py`|2,624|`8416bcb6ed57f1c2042032e22d1e637ed40fac0fbf0d676a6009b91f5535d9d9`
+`geometry_20261114_twenty_query_lambda27_collocation_observer_warm.py`|16,748|`798fafd5fe2163151674a500719d10c5574b9d0c8948701d79a45145faab22ea`
 
 原二十查询 warm 文件不改，其 SHA 是
 `9d750fcba45624f23dbae19ca44fded0437f1f5dc15943879cbf046064fe22ee`。

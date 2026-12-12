@@ -10,16 +10,16 @@
 
 恢复job整份日志46993B，whole SHA256 d4daefd6451f8068170d28a845d978fb388b97dd92de22d6e9ab16615fcd0766，已经metadata后全文读过。它显示实际上传1367个文件；同一完整恢复控制artifact：
 
-| 实际项 | 值 |
-|---|---|
-| ID |15455324443|
-| name |run157-control-46570754223-46583030452-1|
-| ZIP字节 |21287100|
-| 完整SHA256 |7693f3b927ea6299504868a63bf98327df9e030fbb411286a6e7bebdb7834041|
-| 创建 |2026-12-01T05:27:36Z|
-| 原恢复run/attempt |46583030452 / 1|
-| 当次API状态 |expired=false|
-| 原head_sha |cd1b1887d5e92a1456d057ee5c436e380615740d|
+实际项|值
+-|-
+ID|15455324443
+name|run157-control-46570754223-46583030452-1
+ZIP字节|21287100
+完整SHA256|7693f3b927ea6299504868a63bf98327df9e030fbb411286a6e7bebdb7834041
+创建|2026-12-01T05:27:36Z
+原恢复run/attempt|46583030452 / 1
+当次API状态|expired=false
+原head_sha|cd1b1887d5e92a1456d057ee5c436e380615740d
 
 上述1367为上传动作实际全文件计数，不冒称root在chat解码了全部binary。完整ZIP仅在公共runner恢复/校验；旧来源run/A1与新行政run/A2分别保存。
 

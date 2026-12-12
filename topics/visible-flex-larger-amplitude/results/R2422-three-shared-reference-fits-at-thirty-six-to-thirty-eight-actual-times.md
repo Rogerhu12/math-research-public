@@ -2,11 +2,11 @@
 
 Start with the R2246 Tile 3 physical embedding and add a shared normal-tile adjustment at zero. Add simultaneously independent moving XYZ fields with the waist constraint. This experiment uses a wider set of times than R2354. Each of the three rows defines its own new first form by the actual adjusted initial position. Compare every other position of that row only to that form. The rows are **separate designs**.
 
-|Shared counts|Moving counts|Knot grading|Positive times|Peak ppb|Where in time|At .703125|At .776|Maximum RMS ppb|Maximum absolute principal curvature|
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-|21,14,12|126,84,49|.71|38|.658076|.05903937|.595476|.427979|.150619|3.019940|
-|18,12,13|126,84,50|.605|36|.554595|.70336832|.554425|.335187|.089451|3.018897|
-|25,17,11|125,85,49|.829|37|.691168|.06282669|.643216|.478447|.146333|3.015081|
+Shared counts|Moving counts|Knot grading|Positive times|Peak ppb|Where in time|At .703125|At .776|Maximum RMS ppb|Maximum absolute principal curvature
+-|-|-:|-:|-:|-:|-:|-:|-:|-:
+21,14,12|126,84,49|.71|38|.658076|.05903937|.595476|.427979|.150619|3.019940
+18,12,13|126,84,50|.605|36|.554595|.70336832|.554425|.335187|.089451|3.018897
+25,17,11|125,85,49|.829|37|.691168|.06282669|.643216|.478447|.146333|3.015081
 
 Each time list contains $(1-\cos(\pi i/n))/2$ for $i=1,\ldots,n$ and six additional exact inputs $.015225383132953851,.31640625,.703125,.622,.776,.51953125$. Use $n=32,30,31$ in order. The second row places a cosine time very close to $45/64$. Both times retain a broad-scale discrepancy. The maximum of each other row has moved into the early motion. Initial position shifts from R2151 measure 81.082, 69.385, 73.290 microunits respectively. For the second row the largest measured shift across all phases is 76.432 microunits.
 

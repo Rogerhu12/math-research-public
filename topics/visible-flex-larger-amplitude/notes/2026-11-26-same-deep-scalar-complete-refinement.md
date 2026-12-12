@@ -85,13 +85,13 @@ d_p=r^2d_f+(r-1)(r+1).
 
 ## 6. 源码和执行路径
 
-| 完整源码 | Bytes | SHA256 |
-|---|---:|---|
-| `refine_fixed_deep_scalar.py` | 24172 | `5f1b285fd021971cdbeb6680d28b8ef0c5ec24cdea5f9a0f830b3e87aebc06df` |
-| `fullclosed_refined_deep_scalar_amplitude_qp.py` | 76811 | `1745cfae02b7ad0335577a340cfee52f179e1f27508c8d20ef1487abec00f154` |
-| `launch_refined_deep_scalar_actions.py` | 24503 | `6b06187c0bd5957ff0c1658f6da7a4c7077a6b9c59ed948a5a23881b1379cd75` |
-| `refine_deep_scalar_actions.py` | 17264 | `991d824531f596e82306db2bd00442e52d454e397c74941809cb4513602fbf10` |
-| `read_refined_deep_scalar_report.py` | 15906 | `c0e3f6569e8a26668ea10183e2b8cb6873210c732f2f57905bb13d05dbf2b583` |
+完整源码|Bytes|SHA256
+-|-:|-
+`refine_fixed_deep_scalar.py`|24172|`5f1b285fd021971cdbeb6680d28b8ef0c5ec24cdea5f9a0f830b3e87aebc06df`
+`fullclosed_refined_deep_scalar_amplitude_qp.py`|76811|`1745cfae02b7ad0335577a340cfee52f179e1f27508c8d20ef1487abec00f154`
+`launch_refined_deep_scalar_actions.py`|24503|`6b06187c0bd5957ff0c1658f6da7a4c7077a6b9c59ed948a5a23881b1379cd75`
+`refine_deep_scalar_actions.py`|17264|`991d824531f596e82306db2bd00442e52d454e397c74941809cb4513602fbf10`
+`read_refined_deep_scalar_report.py`|15906|`c0e3f6569e8a26668ea10183e2b8cb6873210c732f2f57905bb13d05dbf2b583`
 
 全部源码 AST/compile 检查和尾空白检查通过。pure `--print-command` 构造得到 163 个 argv、80 个唯一 flags，与完整 fine driver 的 argparse 静态比对无未知或重复 flag；该检查不读场、不运行数值 solver。R676 kernel、new 4ae/e091 factory/profile 和所有依赖逐字绑定。
 

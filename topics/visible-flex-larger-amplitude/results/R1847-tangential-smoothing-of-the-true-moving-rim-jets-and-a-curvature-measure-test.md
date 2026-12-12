@@ -21,12 +21,12 @@ The source uses the belt and saddle of R1839, the support variable $\arcsin(.997
 
 The fit solved the two discrete harmonic coordinate problems from R1839, differentiated those solves, and used the oriented solid angles of the three actual normals of each physical triangle. The discrete measure was tested against the cosine products in the harmonic rectangle. The boundary term of R1843 used the actual saddle arclength, and the inner circumference fixed the constant of the truncated conformal-factor series. The fit also used area moments, capacity, real port clocks, curvature, support, initial radius and harmonic orientation. The four original words retained their prescribed two levels. Each final audit had 13 times, a $45\times57$ physical grid, and nonconstant mode indices through 16. Additional checks followed the transition angles at nine transverse depths and two independent position-difference steps.
 
-|Word|Relative capacity spread|Largest nonconstant log-scale discrepancy|Three inverse-chart Gram discrepancies|Nonpositive triangles|Principal-curvature range|Minimum support|
-|---|---:|---:|---|---:|---|---:|
-|narrow|.1355|.1998|50.54, 14.79, 19.57|3|$[-325.12,170.62]$|.0986|
-|broad|.0768|.1831|36.77, 13.37, 16.88|32|$[-227.28,197.71]$|.0428|
-|curvature|.0761|.1358|64.12, 59.17, 65.61|24|$[-391.07,326.70]$|.1276|
-|tube|.0934|.2586|15.84, 6.98, 23.71|37|$[-444.64,381.31]$|.1180|
+Word|Relative capacity spread|Largest nonconstant log-scale discrepancy|Three inverse-chart Gram discrepancies|Nonpositive triangles|Principal-curvature range|Minimum support
+-|-:|-:|-|-:|-|-:
+narrow|.1355|.1998|50.54, 14.79, 19.57|3|$[-325.12,170.62]$|.0986
+broad|.0768|.1831|36.77, 13.37, 16.88|32|$[-227.28,197.71]$|.0428
+curvature|.0761|.1358|64.12, 59.17, 65.61|24|$[-391.07,326.70]$|.1276
+tube|.0934|.2586|15.84, 6.98, 23.71|37|$[-444.64,381.31]$|.1180
 
 The constant curvature mass across these final returns lay between 1.60318336 and 1.60318532, compared with $\pi/(2\sqrt{.96})=1.60318729$ to eight decimal places. This checks a total mass; it leaves the observed angular and radial variation. The best of the final transition checks for the positive-curvature maximum was the broad word at about 29.42 using the smaller step. The physical triangular inverse used selected preimages where the finite harmonic determinant changed sign. Its reported errors do not certify a global coordinate inverse. None of the four finite words supplies a whole common metric or the tube. Their failure does not exclude (1) with other free data.
 

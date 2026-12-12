@@ -52,12 +52,12 @@ Use WORD=0 and the R1808 interval of shears with $b=.004$, $1.76\cdot10^{-6}\le 
 
 Here are the directed lower bounds on unnormalized quantities. The meridian index is $640x$.
 
-| Range | Accepted angular boxes | $-P_{qq}\cdot N$ | $P\cdot N$ |
-|---|---:|---:|---:|
-| 0–512 | 6681 | $3.44\cdot10^{-8}$ | .1509 |
-| 512–1024 | 2848 | $7.51\cdot10^{-6}$ | .0471 |
-| 1024–1536 | 1392 | $2.10\cdot10^{-5}$ | .0455 |
-| 1536–2048 | 512 | .1842 | .2068 |
+Range|Accepted angular boxes|$-P_{qq}\cdot N$|$P\cdot N$
+-|-:|-:|-:
+0–512|6681|$3.44\cdot10^{-8}$|.1509
+512–1024|2848|$7.51\cdot10^{-6}$|.0471
+1024–1536|1392|$2.10\cdot10^{-5}$|.0455
+1536–2048|512|.1842|.2068
 
 Run 48761417132 with [the direct sign test](../scripts/r1914/shoulder.py) uses WORD=0, PART=waist, SECTION=0 through 3 and the pinned R1736 and R1600 dependencies supplied by its workflow. Use the original 128-bit Arb march in the physical coordinate with step $1/640$. The polynomial profile, its perturbation and its height integral are evaluated on every slab. For each physical derivative take the average vector $X$ and difference $Y$ of the R1898 formulas and apply the R1836 linear alignment to $X+Y,X-Y$ in their common moving axes. This is done separately for the position and five derivatives, with no differencing. Split $q\in[0,\pi]$ recursively, bisecting a meridian interval if needed. Reflection covers the other half. Every accepted box used the first attempted test, the angular sign. Neither fallback was used. The columns are minima over accepted intervals, including any accepted subintervals of a subsequently refined slab.
 

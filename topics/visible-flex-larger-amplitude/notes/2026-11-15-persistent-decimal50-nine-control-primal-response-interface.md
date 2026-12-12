@@ -6,16 +6,16 @@
 
 ## 1. 文件、身份与唯一触发
 
-|文件|UTF-8 bytes|SHA256|
-|---|---:|---|
-|geometry_20261115_nine_control_decimal_literal_model.py|23719|2422be0c2e30d10c38b56ff7b68412c5397d37ed36451676bb16acbdc142ef75|
-|geometry_20261115_nine_control_decimal_curved_search.py|29697|433d5ddd2587efa581fb28ea151ddf3cec5b6a63eb5017340375d1f19b6d98d0|
-|geometry_20261115_small_core_nine_control_decimal_recipe.py|24656|66906f121c52f6dc57894efa368299990eea45f2f1d4fc5e6ce4af2fc5b9536e|
-|root_20261115_nine_control_decimal_scalar_readout.py|17169|18583ca2f78b19976ce2d68b999556ff1139f07e0d842a575d1c9188bbd8b5dc|
-|geometry_20261115_nine_control_decimal_temporary_batch.py|20767|4f5ca501a1253cf3cbfe6fd0b4543e550ad312850bac334b99b2f2503de50943|
-|public-nine-control-decimal-parameter-recipe.json|2452|c9f5908efe8254d785ac56a77e664522e3b36ffdedb3e40c3a744745846a0123|
-|public-nine-control-decimal-request.json|37538|9d42de67627f5d51228b653e9e1bf4bc8f190a6295cd832c0cead1b0c9c568ea|
-|visible-larger-public-nine-control-decimal.yml|19650|dc5a32467afa016fddc2adc669852c7c43ad2d26812ab3d4e2535e1ddd600599|
+文件|UTF-8 bytes|SHA256
+-|-:|-
+geometry_20261115_nine_control_decimal_literal_model.py|23719|2422be0c2e30d10c38b56ff7b68412c5397d37ed36451676bb16acbdc142ef75
+geometry_20261115_nine_control_decimal_curved_search.py|29697|433d5ddd2587efa581fb28ea151ddf3cec5b6a63eb5017340375d1f19b6d98d0
+geometry_20261115_small_core_nine_control_decimal_recipe.py|24656|66906f121c52f6dc57894efa368299990eea45f2f1d4fc5e6ce4af2fc5b9536e
+root_20261115_nine_control_decimal_scalar_readout.py|17169|18583ca2f78b19976ce2d68b999556ff1139f07e0d842a575d1c9188bbd8b5dc
+geometry_20261115_nine_control_decimal_temporary_batch.py|20767|4f5ca501a1253cf3cbfe6fd0b4543e550ad312850bac334b99b2f2503de50943
+public-nine-control-decimal-parameter-recipe.json|2452|c9f5908efe8254d785ac56a77e664522e3b36ffdedb3e40c3a744745846a0123
+public-nine-control-decimal-request.json|37538|9d42de67627f5d51228b653e9e1bf4bc8f190a6295cd832c0cead1b0c9c568ea
+visible-larger-public-nine-control-decimal.yml|19650|dc5a32467afa016fddc2adc669852c7c43ad2d26812ab3d4e2535e1ddd600599
 
 前七项位于题目 computations/，工作流位于仓库 .github/workflows/。只有 computations/public-nine-control-decimal-request.json 的main push触发。没有预填未来149 run、artifact或接受结果；只允许一个原8方向child。
 
@@ -52,12 +52,12 @@
 
 ## 3. 四原输入与完整112范围
 
-|原输入|bytes|SHA256|
-|---|---:|---|
-|accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|prepared|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
-|tail anchor|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
-|T112 config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+原输入|bytes|SHA256
+-|-:|-
+accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+prepared|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714
+tail anchor|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
+T112 config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5
 
 沿已付路径从公开历史8bd267107cc8710d371f3b62c02986655ac965b0恢复到本请求RUNNER_TEMP，完整size/SHA核对。原78数值源仍由冻结prepare_public_source恢复。Python3.12.14、numpy2.3.5、scipy1.17.0、python-flint0.9.0与单线程配置保留；高精度内核只用标准库Decimal，没有新数学依赖。
 

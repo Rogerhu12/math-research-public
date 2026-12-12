@@ -22,12 +22,12 @@ The complete [new source, proof and all4+4 original returns](../scripts/r1507/ar
 
 The fixed positive matrix is Q=diag(1,1,.6). Write W for the outward unnormalized normal, I for the actual first form and IIraw for its unnormalized second form. The four independent tests and their complete returns are:
 
-| Test | Original visits | Accepted radial leaves | Unclassified | Smallest positive margin |
-|---|---:|---:|---:|---:|
-|Initial F+ radius bound|56738|2696|0|.000009575046939325137|
-|Both Q-support bounds|64122|2696|0|.000005590278155054267|
-|Same definite branch at K>0|43136|2696|0|.2588660662509706|
-|Both focal operator bounds|1316746|5647|0|7.526894974067779e-7|
+Test|Original visits|Accepted radial leaves|Unclassified|Smallest positive margin
+-|-:|-:|-:|-:
+Initial F+ radius bound|56738|2696|0|.000009575046939325137
+Both Q-support bounds|64122|2696|0|.000005590278155054267
+Same definite branch at K>0|43136|2696|0|.2588660662509706
+Both focal operator bounds|1316746|5647|0|7.526894974067779e-7
 
 All four use order52 and8 initial subdivisions per each of337 real meridian cells. The last budget used8598 visited radial cells, maximum radial depth5 and angular depth8. Its conditions are mu |W| I ± IIraw positive definite. The sign test either establishes negative curvature or proves a positive paired diagonal/trace product; it imposes no artificial sign on the negative-curvature region.
 
@@ -78,12 +78,12 @@ Choose j=floor((2Q-16)/12), so multiplying the reciprocal approximant by n leave
 
 All four original integral budgets, including the unresolved coarse ones, are preserved:
 
-| m value | Order / radial subdivisions / Q | Actual radial cells | Enclosure of M(m) |
-|---|---|---:|---|
-|1|52 /16 /128|5392|[-.000025142647434285072,.00009059991771270512]|
-|1.000174 enclosed outward|52 /16 /128|5392|[-.00006404825334581288,.000051700632304589855]|
-|1|64 /64 /256|21568|[.00003154777674249959,.00003360219435268461]|
-|1.000174 enclosed outward|64 /64 /256|21568|[-.000007354647689257939,-.000005300113669783519]|
+m value|Order / radial subdivisions / Q|Actual radial cells|Enclosure of M(m)
+-|-|-:|-
+1|52 /16 /128|5392|[-.000025142647434285072,.00009059991771270512]
+1.000174 enclosed outward|52 /16 /128|5392|[-.00006404825334581288,.000051700632304589855]
+1|64 /64 /256|21568|[.00003154777674249959,.00003360219435268461]
+1.000174 enclosed outward|64 /64 /256|21568|[-.000007354647689257939,-.000005300113669783519]
 
 Thus M(1)>0 and M(1000174/10^6)<0. Continuity yields an exact mH∈(1,1000174/10^6), strictly below mV. Choose any such root; the entire geometry, material and volume certificates hold for it, and its two total mean curvatures are exactly equal. No uniqueness claim or identification with the finite sampled root1.0001456903293726 is needed.
 

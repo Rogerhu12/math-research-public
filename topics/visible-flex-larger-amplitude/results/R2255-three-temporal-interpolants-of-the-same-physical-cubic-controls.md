@@ -2,12 +2,12 @@
 
 **Independent numerical result.** Keep all three R2251 spatial control lattices ($h=.14,.07,.035$), the R2151 initial sphere, its pullback metric and the entire time interval. Linearly interpolate the actual saved world coefficients in time on 9 uniform nodes, 17 uniform nodes, and all 33 stored nodes. Each movie passes the same continuous physical guard. At 342 time checks, the largest relative spectral errors on the independent $(241+171)\times173$ material grid are
 
-| Moving correction | Independent peak (ppb) | Attaining time |
-|---|---:|---:|
-| Before temporal correction | 1.640136943 | .0196533203125 |
-| 9 coefficients in time per spatial entry | 1.640136943 | .0196533203125 |
-| 17 coefficients | 1.640136943 | .0196533203125 |
-| 33 coefficients | 1.549295063 | .013671875 |
+Moving correction|Independent peak (ppb)|Attaining time
+-|-:|-:
+Before temporal correction|1.640136943|.0196533203125
+9 coefficients in time per spatial entry|1.640136943|.0196533203125
+17 coefficients|1.640136943|.0196533203125
+33 coefficients|1.549295063|.013671875
 
 **Reproduction.** Every entry uses the same R2167 fourth layer and R2195 Fourier rule. Clip the summed three physical cubic fields to the R2251 ambient budget, with a zero initial displacement, then apply the derivative/net bound to the actual summed position. On the two selection grids $(127+97)\times111$ and $(173+131)\times151$ choose the continuous nonnegative gain from trial fractions $1/4,1/2,3/4,1$. Re-evaluate the complete quadratic physical Gram on the independent grid. The guard caps the full-space relative error below $.998$ ppm throughout. The 33-node grid differs from the two uniform grids by retaining additional positive times near the early peak. The audit includes all baseline times and additional near-peak spacings $1/1024$ and $1/8192$. A reduction at the third temporal resolution is established on the measured nodes; further temporal convergence remains open.
 

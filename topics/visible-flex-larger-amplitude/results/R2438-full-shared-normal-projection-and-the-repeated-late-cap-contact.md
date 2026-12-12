@@ -8,11 +8,11 @@ Use the two R2354 references based on R2246 section 3. Lift at **every radial co
 
 Use 14,22,36,36,28,24,20 conjugate gradient steps at most, respectively, over seven updates with exponents $2,2,2,2.35,2.75,3.3,4.1$. Include the quadratic difference of initial and moving gradients in a second moving solve before the nonlinear trial. Train with four probes per cell at shift .5, audit with seven at .173 and $4L+9$ interior angles and axes. The audit recomputes each row's **own new initial metric** from the returned physical position.
 
-|R2354 section|Shared grid|Moving grid|Grading|Last training peak|Audit peak|Time|Max RMS|Max curvature|Initial shift from R2151 in microunits|
-|---|---|---|---:|---:|---:|---:|---:|---:|---:|
-|0|32,22,14|126,88,48|.699|1.770336|1.771130|.8809|.374576|3.014811|74.09004|
-|0|42,29,19|144,105,53|.764|.283578|.337747|1|.0687795|3.014399|74.05316|
-|1|42,29,19|144,105,53|.764|.840291|.910955|.916|.146172|3.014661|80.27904|
+R2354 section|Shared grid|Moving grid|Grading|Last training peak|Audit peak|Time|Max RMS|Max curvature|Initial shift from R2151 in microunits
+-|-|-|-:|-:|-:|-:|-:|-:|-:
+0|32,22,14|126,88,48|.699|1.770336|1.771130|.8809|.374576|3.014811|74.09004
+0|42,29,19|144,105,53|.764|.283578|.337747|1|.0687795|3.014399|74.05316
+1|42,29,19|144,105,53|.764|.840291|.910955|.916|.146172|3.014661|80.27904
 
 Errors in ppb. Training uses the preceding normalization. On row two the audit at .622 peaks on the shoulder at .318668. From .735 on, **all ten peaks** occur at the disk radius .9948619272888929 and $\theta=\pi/2$. They rise from .238520 to .337747. This identifies a common physical location for a fixed-input refinement. There is no bound between samples here. The three rows cannot be used as a single convergence sequence.
 

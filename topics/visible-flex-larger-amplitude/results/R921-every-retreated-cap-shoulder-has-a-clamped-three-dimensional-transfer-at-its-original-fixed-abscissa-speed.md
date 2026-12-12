@@ -81,14 +81,14 @@ For reproducibility, the following are outward upper bounds on these elementary 
 \]
 For a purely rational enclosure of each sine or cosine use its series at 0 through degree 12 and error \(1.565^{13}/13!<6\cdot10^{-8}\); the displayed upper rounding includes this error.
 
-| \(r\) | \(H_1\) upper | \(H_2\) upper |
-|---|---:|---:|
-| 0 to 1 | .812 | 0 |
-| 1 to 2 | -1.60 | -2.15 |
-| 2 to 3 | -5.99 | -5.11 |
-| 3 to 4 | -7.28 | -5.55 |
-| 4 to 5 | -3.72 | -2.61 |
-| 5 to 6 | -3.23 | -1.39 |
+\(r\)|\(H_1\) upper|\(H_2\) upper
+-|-:|-:
+0 to 1|.812|0
+1 to 2|-1.60|-2.15
+2 to 3|-5.99|-5.11
+3 to 4|-7.28|-5.55
+4 to 5|-3.72|-2.61
+5 to 6|-3.23|-1.39
 
 Thus (1) is at most .812 for all actual labels, sides and times. Combining (2) gives \(\ell-|D|>(2.02-.812)/(2\cdot12.51)>.048\) uniformly. The axial target satisfies \(D_y=p-G>4.606\) in each outward signed system. Both bounds use the real two distinct endpoint maps.
 

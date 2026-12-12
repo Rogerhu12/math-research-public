@@ -4,12 +4,12 @@ The disk preparation, what was held fixed, and the continuous turning identity a
 
 ## Native original inputs
 
-| Input | Original run and job | Pure source (Git blob) | Complete scalar return (Git blob) |
-|---|---|---|---|
-| Two guarded left modes at the actual Hermite seam | 48481808046, 148930975699 | 8723fc17becb048934d7123aa2813d188e4ce9a2 | a9bcf90ab22fe676606a68ed106aa6dfd759e6c9 |
-| Complete turning-developed polar bodies and curvature/metric tests | 48483377145, 148936199395 | b4fb8e659f1337c6dce9655450c3017057b12b4e | 2a8b22474cba3f1190b09f01d232ff59cb7b551f |
-| Rigid-pose and outgoing radial integral calibration on frozen controls | 48484077883, 148938511517 | ccea51c76a5b196a1b185d3b215f0eca626b558a | c81fa76aaf0b596798cffb7dbf3aab23bd5ad60a |
-| New Hermite intervals, outlet radial derivatives and full-position fits | 48485588126, 148943524744 | e47a6e70edc88b4d4ffe3a8a91aaf77596ced1d5 | 59cb6445949a2bd4e16d274fff0df15bb1b024ff |
+Input|Original run and job|Pure source (Git blob)|Complete scalar return (Git blob)
+-|-|-|-
+Two guarded left modes at the actual Hermite seam|48481808046, 148930975699|8723fc17becb048934d7123aa2813d188e4ce9a2|a9bcf90ab22fe676606a68ed106aa6dfd759e6c9
+Complete turning-developed polar bodies and curvature/metric tests|48483377145, 148936199395|b4fb8e659f1337c6dce9655450c3017057b12b4e|2a8b22474cba3f1190b09f01d232ff59cb7b551f
+Rigid-pose and outgoing radial integral calibration on frozen controls|48484077883, 148938511517|ccea51c76a5b196a1b185d3b215f0eca626b558a|c81fa76aaf0b596798cffb7dbf3aab23bd5ad60a
+New Hermite intervals, outlet radial derivatives and full-position fits|48485588126, 148943524744|e47a6e70edc88b4d4ffe3a8a91aaf77596ced1d5|59cb6445949a2bd4e16d274fff0df15bb1b024ff
 
 The parent source closure starts with the literal 14032-byte actual_r1511_outer.py at 0a70e12a293c8ae62aef4a8cd343c671a1e160f9, followed by the Python file mappings 80dd0aa803984a7b3d0f669afd6a7345d750e1c9, 0fcab34c60fdd03e385f8d741c0cb87ae3da5085 and 8723fc17becb048934d7123aa2813d188e4ce9a2. The two-disk, calibration and changed-core drivers add their specified source mappings to that closure. Python 3.12, NumPy 2.2.6 and SciPy 1.15.3 were used with one BLAS thread. The original checkout, actual main pull, immutable source validation, exact requirements, full command and runtime artifact destination are preserved at the workflow commits in the scalar receipts.
 

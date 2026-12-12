@@ -2,11 +2,11 @@
 
 **Numerical experiment with the fixed R2151 initial map and its induced metric.** Use the same material, waist marker and three time slabs as the physical input. In layer $k=0,1,2$, insert the Lobatto clocks of degrees $(16,24,16)2^k$ on these slabs, with each joint used once. At zero keep the initial map. At every other node independently solve for a physical R2162 field, starting from zero. Use the band normal matrix with the full rim coupling and six weighted steps $p=2,2,3,4,6,9$, each with its quadratic defect correction. The same separate spatial grid (168,112,64,6,.311) reads the following nodal results.
 
-|Shoulder, disk, angular counts|Clocks|Nodal peak ppb|Time of peak|
-|---|---:|---:|---:|
-|88,58,34|57|.930290|.02106630|
-|124,79,46|113|.851672|.45122742|
-|164,106,58|225|1.085746|.41193749|
+Shoulder, disk, angular counts|Clocks|Nodal peak ppb|Time of peak
+-|-:|-:|-:
+88,58,34|57|.930290|.02106630
+124,79,46|113|.851672|.45122742
+164,106,58|225|1.085746|.41193749
 
 **Between clocks.** Each choice below determines one continuous family of position corrections with the same initial value. First use barycentric polynomial interpolation on each slab. Second, use a global not-a-knot cubic spline $C(t)$. Third, let $x(t)$ be the continuous piecewise linear time-to-node-index function. Starting at $C$, use the local position directions
 $$
@@ -16,11 +16,11 @@ Perform four positive-ridge solves on the moving design grid (111,71,40,3,.39) u
 
 Check all three prescriptions on the same 745 times (513 equidistant, 224 cosine gap points and eight more test phases) and a second material grid (176,127,66,5,.213), with both chart axes and seam rows. The incoming sphere has measured peak 2.611273 ppb. Results in ppb follow.
 
-|Clocks|Slab polynomial|Global cubic|Moving fit|Time of moving-fit peak|
-|---:|---:|---:|---:|---:|
-|57|56.965055|79.001257|9.005414|.544921875|
-|113|1193.154128|1076.928916|11.931995|.6484375|
-|225|920.349080|670.556118|6.526991|.648924826|
+Clocks|Slab polynomial|Global cubic|Moving fit|Time of moving-fit peak
+-:|-:|-:|-:|-:
+57|56.965055|79.001257|9.005414|.544921875
+113|1193.154128|1076.928916|11.931995|.6484375
+225|920.349080|670.556118|6.526991|.648924826
 
 In particular, the middle polynomial and cubic fail even the one-ppm numerical test. In all nine audits the largest sampled curvature is below 3.010143. The finest moving fit changes position by at most .00001523 at the probes, yet its linearized Gram term peaks at 125.831209 ppb. These are diagnostics on actual positions, without a certified supremum or evidence of convergence to $.01$ ppb. Solving at the requested time itself avoids the amplified interpolation of the independent fields.
 

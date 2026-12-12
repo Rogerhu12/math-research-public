@@ -308,10 +308,10 @@ $$
 
 实际局部 session78423 自然返回0，单胞总耗时4.84秒；session19024 对881/895自然返回0，总耗时9.90秒。每胞核心时间约4.0–4.6秒是本机这次读数，不能冒称全922胞总成本或其他并行环境的时限。没有再读后继父来替换任何2038结果。
 
-| scratch 证据 | SHA-256 |
-|---|---|
-| `continuous-2038-cell821-q8192-r16.json` | `7e97770e949aef8da6bef301c2aff63c127cde236599ad9da46e3d8ca9f1eaf0` |
-| `continuous-2038-cells881-895-q8192-r16.json` | `8a67ebde02ad43c220a59c4bf9af108ada897a5bc8fa356e0ec2c2430ddcac08` |
+scratch 证据|SHA-256
+-|-
+`continuous-2038-cell821-q8192-r16.json`|`7e97770e949aef8da6bef301c2aff63c127cde236599ad9da46e3d8ca9f1eaf0`
+`continuous-2038-cells881-895-q8192-r16.json`|`8a67ebde02ad43c220a59c4bf9af108ada897a5bc8fa356e0ec2c2430ddcac08`
 
 完整 source 和参数保留；可重生 raw 不入库。实际 CLI 在工作根 `/workspace/scratch/24b2ab87057a` 为：
 

@@ -6,23 +6,23 @@ The directed initial-endpoint ODE starts at $(G,G',I)=(1,0,0)$ with step $1/640$
 
 **Proved sensitivity of the waist load.** Let $J=\int |W|_g\,ds$. For any two incoming Newton traction vectors measured on this fixed material rim, their signed weak loads differ by at most $J$ times their uniform material norm difference. Alternatively, if their covariant angular and mixed shape components differ by at most $\epsilon_{qq},\epsilon_{xq}$ pointwise, the load error is at most $J_{qq}\epsilon_{qq}+J_{xq}\epsilon_{xq}$. The following are outward upper bounds at $x=27/16$.
 
-| Clock | Field | $J$ | $J_{qq}$ | $J_{xq}$ |
-|---|---|---:|---:|---:|
-|30|R2092 two-boundary|2.377640|1.601586|1.727365|
-|32|R2092 two-boundary|2.473950|1.850348|1.195095|
-|30|R2100 polar-zero|3.315067|1.822778|4.313759|
-|32|R2100 polar-zero|3.552747|1.945793|4.650188|
+Clock|Field|$J$|$J_{qq}$|$J_{xq}$
+-|-|-:|-:|-:
+30|R2092 two-boundary|2.377640|1.601586|1.727365
+32|R2092 two-boundary|2.473950|1.850348|1.195095
+30|R2100 polar-zero|3.315067|1.822778|4.313759
+32|R2100 polar-zero|3.552747|1.945793|4.650188
 
 For the metric coefficients $E,F,G$, put $A=\sqrt{EG-F^2}$ and $v=\sqrt G$. With orthonormal components $w_n,w_T$ as in R2076, the two coordinate weights per unit angle are $-v(w_n/G+Fw_T/(GA))$ and $vw_T/A$. Integrating their absolute values gives $J_{qq}$ and $J_{xq}$. The program encloses the actual endpoint differential, material test field and weights on 65,536 closed angular intervals. Both polar-zero fields are reconstructed exactly in the $P_j-1$ basis.
 
 **Numerical evidence for the explicit R2016 waist trace.** For each fixed field invert the monotone R2032 support in the common curvature ceiling $c$. For a two-boundary field the two roots use the centre load minus and plus the sampled R2076 polar conormal allowance. The polar-zero field has zero allowance. The table shows the conservative root at all three independent quadratures and the second root on the finest one.
 
-|Clock|Field|49 × 288|65 × 512|89 × 768|Finest upper root|
-|---|---|---:|---:|---:|---:|
-|30|two-boundary|4.614188|4.604329|4.604434|4.754506|
-|32|two-boundary|4.440079|4.427977|4.429109|4.550667|
-|30|polar-zero|3.309639|3.303595|3.304240|3.304240|
-|32|polar-zero|3.306276|3.299712|3.300317|3.300317|
+Clock|Field|49 × 288|65 × 512|89 × 768|Finest upper root
+-|-|-:|-:|-:|-:
+30|two-boundary|4.614188|4.604329|4.604434|4.754506
+32|two-boundary|4.440079|4.427977|4.429109|4.550667
+30|polar-zero|3.309639|3.303595|3.304240|3.304240
+32|polar-zero|3.306276|3.299712|3.300317|3.300317
 
 These are attained necessary thresholds from individual fields at the stated quadratures. A proof of overload at a specified $c$ also needs a directed integral at that $c$. Relating a result for the explicit R2016 768-point boundary to a hypothetical exact propagated shoulder requires a bound on their actual difference. The table of rigorous weights gives that bound's relevant physical units.
 

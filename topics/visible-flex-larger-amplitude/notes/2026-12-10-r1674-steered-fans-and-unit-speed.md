@@ -13,11 +13,11 @@ sha256sum four.txt
 
 The independent runs used the following seeds and standard output hashes. All parameters, including the graded meshes and fixed initial inputs, are in the selected source.
 
-| trial | native run | seed | SHA-256 of four.txt |
-|---|---|---|---|
-| 1 | 48664042883 | 13992179 | `527e1fa10817189418dbc792d5e0b0e4b73e418f18a2212bfcb2de0a23951cae` |
-| 2 | 48664276050 | 7749912511 | `27a38a80ccca38ae8885978ae18ccb1c6f91effe9be806ac6be533d267db3c5c` |
-| 3 | 48665273683 | 10608743 | `fab4f52d7e3cbae852983b3190c9c8a614a09da36543df7a9e7206fae3567883` |
+trial|native run|seed|SHA-256 of four.txt
+-|-|-|-
+1|48664042883|13992179|`527e1fa10817189418dbc792d5e0b0e4b73e418f18a2212bfcb2de0a23951cae`
+2|48664276050|7749912511|`27a38a80ccca38ae8885978ae18ccb1c6f91effe9be806ac6be533d267db3c5c`
+3|48665273683|10608743|`fab4f52d7e3cbae852983b3190c9c8a614a09da36543df7a9e7206fae3567883`
 
 ## Steering
 

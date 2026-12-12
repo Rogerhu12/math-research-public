@@ -91,10 +91,10 @@ for all p,q, also when the segment crosses a reflection axis, by splitting it th
 The full material outside this new outgoing circle, its embedded closure including the other pole, the actual whole initial diameter and full-time reach remain unconstructed. Reflected sector outputs and small-field sample diameter brackets refer only to the measured disk/strips. The small-width computational .824 input and its FD checks are retained separately from the strict rational identity of the north markers.
 ## Complete sources and verification
 
-| Pure source/proof package | Git blob / bytes |
-|---|---|
-| Bounded Lorentz system, actual Euclidean development, both mirrors and all original budgets | 6c2e326203e1b2515d72436cebe847e920240564 / 60130 |
-| Whole-boundary programs, full argument and every original return | c4e1b82c2fc6901d80bb71092408f0f274564dd3 / 46858 |
-| Complete revised proof with C² atlas, normal signs and disk embedding | 52a2a01d5eb465ff5945d08c5780123c8f059e2e / 21421 |
+Pure source/proof package|Git blob / bytes
+-|-
+Bounded Lorentz system, actual Euclidean development, both mirrors and all original budgets|6c2e326203e1b2515d72436cebe847e920240564 / 60130
+Whole-boundary programs, full argument and every original return|c4e1b82c2fc6901d80bb71092408f0f274564dd3 / 46858
+Complete revised proof with C² atlas, normal signs and disk embedding|52a2a01d5eb465ff5945d08c5780123c8f059e2e / 21421
 
 Root read the full argument and critical kernels, then independently completed every original74-bit interval budget:512/2048 edge cells,4096 rim cells and both curvature covers at maximum depth33. They returned41/92 accepted boxes, actual depths17/29 and margins.02556043511197842/.0050388063865227616 for C=6/146/25; no unresolved boxes. The full rim lower bound was.05730136588125842. All results agreed with their original executions. The complete programs and all other original diagnostics are in the tabled sources; no scientific budget was shortened or replaced.

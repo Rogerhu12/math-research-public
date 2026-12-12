@@ -4,10 +4,10 @@ Run 48873057180 at 0a57c64141bab6ffd18520513e5f547e7b530578 freed the disk heigh
 
 The original doubled-grid readback omitted the fitted change in the outgoing polar rim row when prolonging the residual field across its last radial cell. Its independent residuals are superseded here. [Run 48875235295](https://github.com/Rogerhu12/math-research-public/actions/runs/48875235295), at a7388797a1577f5c6bcbd834632ca21f46f32028, restored all saved fits without new optimization. It retained the full rim change relative to the original lift in the cubic radial interpolation, evaluated the actual cap boundary afresh, and compared the two- and four-times denser material grids.
 
-| Half-time fit | Fitted Codazzi maximum | Fourfold Codazzi maximum | Fourfold disk equation maximum | Twofold outer Fourier Gram peak | Fourfold outer Fourier / fourth-order Gram |
-|---|---:|---:|---:|---:|---:|
-| 14 × 96 | .898224 | .944382 | .477693 | .432805 | .432805 / .432799 |
-| 24 × 192 | .893505 | .917074 | .487975 | .437896 | .437896 / .437896 |
+Half-time fit|Fitted Codazzi maximum|Fourfold Codazzi maximum|Fourfold disk equation maximum|Twofold outer Fourier Gram peak|Fourfold outer Fourier / fourth-order Gram
+-|-:|-:|-:|-:|-:
+14 × 96|.898224|.944382|.477693|.432805|.432805 / .432799
+24 × 192|.893505|.917074|.487975|.437896|.437896 / .437896
 
 At half time the fine bank's fourfold restriction to coarse material nodes differed in tensor increment by about $1.01\,10^{-8}$; the coarse bank's difference was $5.63\,10^{-5}$. Elsewhere the independently resampled inner Cauchy trace and baseline lifts have substantial angular aliasing, reaching a coarse-node difference above .30 near $t=.9157$ on the fine fit. These are comparisons with the true boundary re-evaluated at the finer resolutions. At $t=.96194$ the fine fourfold Fourier Gram error reached 21.41. At either exact endpoint the same fourfold fine evaluation gave a Fourier Gram peak below $3.39\,10^{-10}$ and a fourth-order peak below $3.96\,10^{-9}$. Freeing the cap in this weighted joint fit lowered its training Codazzi norm at half time, but its cap equation and physical shoulder metric both fail.
 

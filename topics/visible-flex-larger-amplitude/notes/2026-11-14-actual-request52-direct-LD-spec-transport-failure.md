@@ -22,12 +22,12 @@ The frozen helper constructs the complete UTF-8 JSON payload and rejects it when
 
 Fixed actual28 and actual41 artifact fetches completed, as did restoration of the original public native sources. The artifact preserves the72 original input/output/guard-mean packets copied from actual28 and the complete consumed-reference records for actual41. Copying and hashing these old records does not create a new evaluation.
 
-| Preserved file | Bytes | SHA256 |
-| --- | ---: | --- |
-| `rawcell0-direct-ld-capture.log` |995| `cce44b13afa4272f972c1e4bc5d2125e2d258cad9aa974cb4441374b456b5400` |
-| `native-rawcell0-direct-ld/original-reference-packets.json` |131287| `9b3fe243bef0ac6106e7ae59780c6d6fdb8cc786cd593345412ac72d7a0cb8c6` |
-| `native-rawcell0-direct-ld/actual41-consumed-reference-packets.json` |832038| `b5467b04e10679250c39d346e91dc61c2d28a2a92bc71ccdedfdbd774c4e507c` |
-| `native-rawcell0-direct-ld/direct-ld-input-config.json` |2161| `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
+Preserved file|Bytes|SHA256
+-|-:|-
+`rawcell0-direct-ld-capture.log`|995|`cce44b13afa4272f972c1e4bc5d2125e2d258cad9aa974cb4441374b456b5400`
+`native-rawcell0-direct-ld/original-reference-packets.json`|131287|`9b3fe243bef0ac6106e7ae59780c6d6fdb8cc786cd593345412ac72d7a0cb8c6`
+`native-rawcell0-direct-ld/actual41-consumed-reference-packets.json`|832038|`b5467b04e10679250c39d346e91dc61c2d28a2a92bc71ccdedfdbd774c4e507c`
+`native-rawcell0-direct-ld/direct-ld-input-config.json`|2161|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 The complete uploaded artifact is `visible-mainline-directld-43634201913-1`, artifact ID `14129895088`, ZIP697565bytes, SHA256 `f5351cb68add465edeb99eb521f1a14942f8e8047c4741f0a9c30640980cead9`. The repository coordinator downloaded this artifact once; the diagnosis reads that extraction and the official job log.
 

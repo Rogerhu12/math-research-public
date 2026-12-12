@@ -21,15 +21,15 @@ The original source git blobs are respectively `fd09fa1dd0100a65a3278324a5c90ae3
 
 The intrinsic paraboloid parameter k=.4, meridian apex 2.45740312, all piece formulas, and the remaining metric numbers are held unchanged. Every regular cap height is an unknown of the boundary problem. Refinement changes angular order, radial cap order and meridional resolution, not the prescribed apex.
 
-|Angular order|Cells per meridional piece|Cap radial terms|Sampled physical shoulder Gram error|
-|---:|---:|---:|---:|
-|5|20|5|6.514e-5|
-|6|28|6|1.694e-5|
-|7|36|6|5.047e-6|
-|8|48|6|1.415e-6|
-|9|60|7|4.140e-7|
-|10|72|7|1.147e-7|
-|11|88|8|3.526882354e-8|
+Angular order|Cells per meridional piece|Cap radial terms|Sampled physical shoulder Gram error
+-:|-:|-:|-:
+5|20|5|6.514e-5
+6|28|6|1.694e-5
+7|36|6|5.047e-6
+8|48|6|1.415e-6
+9|60|7|4.140e-7
+10|72|7|1.147e-7
+11|88|8|3.526882354e-8
 
 The restored native Node.js cold replay at order 11 returned leading height .0004001559180074752, retained equation residual below 5.3e-15, physical disk Gram error 6.16237e-11, raw S4 position mismatch 1.42239743e-9 and frame mismatch 1.31463116e-8. Its modeled curvature diagnostic is about 2.11165, twice the sampled centered radius is 4.54808, and the sampled quarter-phase ring gap is only .0156338104. These last quantities do not pay the macro target. Nor does the small raw seam constitute an explicit C² weld or a whole-domain certificate.
 
@@ -51,10 +51,10 @@ The public replay workflow is `.github/workflows/visible-larger-6b811939-s4-prob
 
 The push of 48c9cc1d1b647cafc5d89518bb904f8ff8bd95e4 triggered run **47707783638**. All three complete job logs were read. The actual outputs agree with the preceding native figures; this is a numerical replay, not a stronger mathematical certification.
 
-|Branch|Job|Artifact|ZIP bytes|ZIP SHA256|
-|---|---:|---:|---:|---|
-|Over-equator fixed|146266196937|16011966886|2565|133d58df206aa31c5be1d9634a221c993bccb2e408448a5ab4decd03fb7d296c|
-|Independent Cauchy|146266197151|16011288985|1315|27da103c658822a18ad1cbdc36c9c9329a1bdd31127ef0f1fb8926a7f809973f|
-|Balanced fixed|146266197261|16012116105|2535|c755fd9b6c335426c98487db91674790b0c00d1c9b33e9bab6ddceaa1c593547|
+Branch|Job|Artifact|ZIP bytes|ZIP SHA256
+-|-:|-:|-:|-
+Over-equator fixed|146266196937|16011966886|2565|133d58df206aa31c5be1d9634a221c993bccb2e408448a5ab4decd03fb7d296c
+Independent Cauchy|146266197151|16011288985|1315|27da103c658822a18ad1cbdc36c9c9329a1bdd31127ef0f1fb8926a7f809973f
+Balanced fixed|146266197261|16012116105|2535|c755fd9b6c335426c98487db91674790b0c00d1c9b33e9bab6ddceaa1c593547
 
 The over-equator run gave retained residual 5.27499e−15, cap Gram 6.162372675e−11, shoulder Gram 3.5268823541938935e−8, raw position seam 1.422397428e−9 and frame mismatch 1.314631158e−8. The balanced run gave retained residual 1.79363e−16, cap Gram 4.465754535e−12, shoulder Gram 7.653078119732033e−8, position seam 3.312403326600848e−8 and frame mismatch 2.644874604632301e−9. Derived stdout is retained only as an Actions runtime artifact.

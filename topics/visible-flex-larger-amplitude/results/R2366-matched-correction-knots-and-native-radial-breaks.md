@@ -6,12 +6,12 @@ For each positive time start the new unknown at zero and perform ten reweighted 
 
 Independent spectral peaks in ppb, in time order $.015225383132953851,.26,.519,.622,.703125,.735,.776,1$. At time zero the new correction is identically zero.
 
-|Counts|Early|.26|.519|.622|.703125|.735|.776|1|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-|210,140,65|.060005|.076177|.134756|.192517|.362366|.213021|.281331|.294683|
-|294,196,79|.046605|.047772|.087393|.170657|.325405|.154949|.252890|.211507|
-|294,196,94|.043319|.047730|.087344|.170367|.325221|.155854|.252414|.213344|
-|352,224,72|.070956|.069757|.122940|.169890|.325294|.198706|.252975|.265615|
+Counts|Early|.26|.519|.622|.703125|.735|.776|1
+-|-:|-:|-:|-:|-:|-:|-:|-:
+210,140,65|.060005|.076177|.134756|.192517|.362366|.213021|.281331|.294683
+294,196,79|.046605|.047772|.087393|.170657|.325405|.154949|.252890|.211507
+294,196,94|.043319|.047730|.087344|.170367|.325221|.155854|.252414|.213344
+352,224,72|.070956|.069757|.122940|.169890|.325294|.198706|.252975|.265615
 
 The largest of these eight peaks is always at $45/64$. Its corresponding RMS values are $.229926,.229092,.229109,.233922$ ppb. In particular the difference between the two matched-break peaks there is less than $.000184$ ppb, while the RMS remains above $.229$ ppb. Matching knots and increasing angular resolution do not give a new full digit at this time. This is a section test, neither a lower bound on other physical corrections nor a time-uniform estimate. On these grids the sampled absolute principal curvatures stay below $3.014027$ and the position changes against the inherited physical baseline below $.000064$.
 

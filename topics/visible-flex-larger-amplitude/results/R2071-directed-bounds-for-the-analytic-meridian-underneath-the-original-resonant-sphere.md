@@ -26,8 +26,8 @@ Beyond $x=64$, $|1-\tanh x|\le2e^{-2x}$ controls the forcing by the derivatives 
 
 ## Original numerical budgets
 
-| Domain and quantity | Directed bound |
-|---|---:|
+Domain and quantity|Directed bound
+-|-:
 | Shoulder, 81 intervals ending beyond $3.2$, $\max(|\Delta G|,|\Delta G'|)$ | $<2.985\,10^{-10}$ |
 | Shoulder, $|\Delta\log h|$ and lower bound for $G$ | $<8.182\,10^{-12}$ and $G>0.81595$ |
 | Cap, 816 intervals, state errors $(u,\ell,z,k)$ | $<(2.411\,10^{-10},1.519\,10^{-8},1.608\,10^{-9},3.037\,10^{-8})$ componentwise |

@@ -29,14 +29,14 @@ GITHUB_REPOSITORY=Rogerhu12/math-research-public 时科学执行。
 
 ## 2. 唯一实际原件和外部小输入
 
-|项目|实际身份|
-|---|---|
-|run|43646179305|
-|source commit|db6d728f30ee2d0c9ea62c96c622d8d85d2354b2|
-|artifact ID|14134662698|
-|artifact name|visible-followup-condensedqp-43646179305-1|
-|完整 ZIP 字节|494657224|
-|完整 ZIP SHA256|c90869cdcc317eef9b23a8a17755a7679ea5ce6dc41c2c143216524b481c6653|
+项目|实际身份
+-|-
+run|43646179305
+source commit|db6d728f30ee2d0c9ea62c96c622d8d85d2354b2
+artifact ID|14134662698
+artifact name|visible-followup-condensedqp-43646179305-1
+完整 ZIP 字节|494657224
+完整 ZIP SHA256|c90869cdcc317eef9b23a8a17755a7679ea5ce6dc41c2c143216524b481c6653
 
 直接使用原已运行 transport：
 
@@ -52,10 +52,10 @@ GITHUB_TOKEN；不在 analyze 步传令牌。
 
 外部科学输入只有：
 
-|输入|公开仓库相对路径|SHA256|
-|---|---|---|
-|accepted96|topics/visible-flex-larger-amplitude/notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
-|完整真实 T112 zero/J|topics/visible-flex-larger-amplitude/notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+输入|公开仓库相对路径|SHA256
+-|-|-
+accepted96|topics/visible-flex-larger-amplitude/notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff
+完整真实 T112 zero/J|topics/visible-flex-larger-amplitude/notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51
 
 以下全部直接取该 ZIP 内原件：
 
@@ -90,12 +90,12 @@ optimization-intent.json.source_sha256、condensed producer 的
 frozen_dependencies、observer 原 source ledger 和原 full-DN
 FROZEN_SOURCES 都逐一核对。实际执行的数学核心为：
 
-|核心|冻结 SHA256|
-|---|---|
-|geometry_20261114_constrained_trust_warm.py|5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2|
-|geometry_20261114_constrained_collocation.py|70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8|
-|exact_20261114_regularized_block_qr.py|596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722|
-|保存的 R270 root/恢复定义|84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b|
+核心|冻结 SHA256
+-|-
+geometry_20261114_constrained_trust_warm.py|5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2
+geometry_20261114_constrained_collocation.py|70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8
+exact_20261114_regularized_block_qr.py|596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722
+保存的 R270 root/恢复定义|84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b
 
 示例：
 

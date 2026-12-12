@@ -13,11 +13,11 @@
 
 它消费 `geometry_20261114_native_stage43_local_j_probe.py` 的真实结果。捕获源三项固定为：
 
-| 文件 | SHA256 |
-|---|---|
-| `geometry_20261114_native_stage43_local_j_probe.py` | `1185bbda5390c7ef3a9043ac59139b9359fececc802146f4be64aa7639730b21` |
-| `geometry_20261114_native_stage43_local_j_probe_hook.mjs` | `8992f3920729b0f6eabf7a1e15520290fc47942c72c0c4d6433d8ac6cb291059` |
-| `geometry_20261114_native_stage43_local_j_window.mjs` | `966ddc4946cc63f69260dd1871c2ac31ad0383eb5593f6c3a0b45b0cfcdef5ec` |
+文件|SHA256
+-|-
+`geometry_20261114_native_stage43_local_j_probe.py`|`1185bbda5390c7ef3a9043ac59139b9359fececc802146f4be64aa7639730b21`
+`geometry_20261114_native_stage43_local_j_probe_hook.mjs`|`8992f3920729b0f6eabf7a1e15520290fc47942c72c0c4d6433d8ac6cb291059`
+`geometry_20261114_native_stage43_local_j_window.mjs`|`966ddc4946cc63f69260dd1871c2ac31ad0383eb5593f6c3a0b45b0cfcdef5ec`
 
 原完整 RK4 算术源为公开的
 `topics/visible-flexible-closed-surface/scripts/78718-tail-fourier-product-flow.mjs`，

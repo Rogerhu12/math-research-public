@@ -25,15 +25,15 @@ left-RMS顺序为466、467、468、469、470、471、472、473、475、477、479
 
 ## 已完成的字节范围
 
-| 原件范围 | 完成的Actions读回 |
-|---|---:|
-| domain NPZ / 内含NPY | 215 / 1396 |
-| 完整B、Gamma、Pi拼接 / 全typed beta拼接 | 72 / 1 |
-| condensed NPZ / 原数组引用 / 唯一完整数组 | 108 / 42 / 38 |
-| 凝聚与恢复raw文件 | 14 / 415120992 B |
-| 完整读者实际源码SHA | 71，缺失声明0 |
-| 原collocation observer报告 | 11 |
-| 原midpoint observer载荷 | 8，均有匹配原descriptor |
+原件范围|完成的Actions读回
+-|-:
+domain NPZ / 内含NPY|215 / 1396
+完整B、Gamma、Pi拼接 / 全typed beta拼接|72 / 1
+condensed NPZ / 原数组引用 / 唯一完整数组|108 / 42 / 38
+凝聚与恢复raw文件|14 / 415120992 B
+完整读者实际源码SHA|71，缺失声明0
+原collocation observer报告|11
+原midpoint observer载荷|8，均有匹配原descriptor
 
 domain范围含完整B/Gamma/Pi分块和拼接、beta、mesh、原y/RHS、尺度、中点输入及捕获端点J/P。condensed全部组成部分和引用保留，没有截断basis。14个raw覆盖原g、局部索引、原仿射列及其误差、7101维局部平方根/仿射项/梯度/中心，以及实际恢复向量、恢复右端、局部不匹配和原H残差。
 

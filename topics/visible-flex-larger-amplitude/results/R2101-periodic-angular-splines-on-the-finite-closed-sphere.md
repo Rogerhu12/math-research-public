@@ -23,11 +23,11 @@ Run 48831337284, job 150146284317. Restore [angular_panels.py](../notes/r2101-15
 
 All twelve solves completed. Values below are sampled on the independent test grids. Displacement is in the original length units, before rigid alignment.
 
-| Band, cap, angular cells | Unknowns | Original RMS ppm | Final RMS ppm | Original max ppm | Final max ppm | Largest displacement |
-|---|---:|---:|---:|---:|---:|---:|
-|24, 14, 12|1509|.20984|.20009|.72301|.80264|.0000152|
-|40, 22, 19|3755|.21040|.12769|.76236|.80670|.0002785|
-|56, 32, 26|7167|.21102|.07700|.75704|.82149|.0000418|
+Band, cap, angular cells|Unknowns|Original RMS ppm|Final RMS ppm|Original max ppm|Final max ppm|Largest displacement
+-|-:|-:|-:|-:|-:|-:
+24, 14, 12|1509|.20984|.20009|.72301|.80264|.0000152
+40, 22, 19|3755|.21040|.12769|.76236|.80670|.0002785
+56, 32, 26|7167|.21102|.07700|.75704|.82149|.0000418
 
 On the finest grid the maximum moved from the cap to the band at $x=3.18913$, $q=1.18171$, close to the seam at 3.2. The finest training maximum was .59240 ppm before the last weighted solve, then .82976 ppm. Thus endpoint RMS improves substantially with refinement, while even the sampled peak fails to improve. The changed embeddings have no inherited tube certificate.
 

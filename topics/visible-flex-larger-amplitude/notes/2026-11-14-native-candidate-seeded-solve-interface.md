@@ -6,10 +6,10 @@
 
 ## 1. 新文件与唯一行为变化
 
-| 独立源 | SHA256 |
-| --- | --- |
-| `computations/geometry_20261114_native_candidate_seeded_solve.py` | `afa2588db686ba54b3e434e0ddf40503a74061ecd5fa389dbb41ced7a0b085c7` |
-| `computations/geometry_20261114_native_candidate_seeded_solve_hook.mjs` | `22fa88aaaf2385a34dc3a373138f1b7fec08c903fd7151717b1f3dfb4d707e8d` |
+独立源|SHA256
+-|-
+`computations/geometry_20261114_native_candidate_seeded_solve.py`|`afa2588db686ba54b3e434e0ddf40503a74061ecd5fa389dbb41ced7a0b085c7`
+`computations/geometry_20261114_native_candidate_seeded_solve_hook.mjs`|`22fa88aaaf2385a34dc3a373138f1b7fec08c903fd7151717b1f3dfb4d707e8d`
 
 入口直接创建原 `exact_20261114_true_tail_client.py::TailClient`。新的 hook 在原 frozen worker 完成其既有源变换后，只在请求循环唯一的 `let initial,predicted=false;` 后插入一块首次请求代码：
 

@@ -4,10 +4,10 @@ Root README section 15 permits retirement of reproducible derived data while ret
 
 ## Exact old outputs
 
-|Run|Original topic-relative path|Bytes|Git blob|Whole SHA-256|
-|---|---|---:|---|---|
-|145|`notes/2026-11-30-run145-three-original-corrected-parallel-terminal-returns.json`|64099|`529864a6becdae1009cc6898e62417ab7bc4d588`|`ee9b971e9cc28e69a3a83ccbe272a6fbbb6bcf69fa499a19f5b8172be9a0b45e`|
-|146|`notes/2026-11-30-run146-three-original-r1155-neutral-rail-physical-family-returns.json`|67288|`5e98a2d0dc722ebe9af89da1649cec7dedaeab25`|`f4ffbb4c8a3c30e878b511dda96a6539015ca596f7b56cb0df293bfd6cf77103`|
+Run|Original topic-relative path|Bytes|Git blob|Whole SHA-256
+-|-|-:|-|-
+145|`notes/2026-11-30-run145-three-original-corrected-parallel-terminal-returns.json`|64099|`529864a6becdae1009cc6898e62417ab7bc4d588`|`ee9b971e9cc28e69a3a83ccbe272a6fbbb6bcf69fa499a19f5b8172be9a0b45e`
+146|`notes/2026-11-30-run146-three-original-r1155-neutral-rail-physical-family-returns.json`|67288|`5e98a2d0dc722ebe9af89da1649cec7dedaeab25`|`f4ffbb4c8a3c30e878b511dda96a6539015ca596f7b56cb0df293bfd6cf77103`
 
 Both complete old outputs exist at fixed public commit `0d1715391ba0feb91dcd769cd4b500b96e178828`. Their independent first-hand inputs existed before these summaries. The complete old outputs can also be restored with `git show COMMIT:PATH` if a historical consumer requires the original pathname.
 
@@ -28,18 +28,18 @@ This is a newly written exact projection. The old unpublished summary-building s
 
 The first three input rows of each run are complete original public notes retained unchanged at the same current topic paths. The request is also unchanged. Their full SHA-256 values and fixed Git paths are enforced by the recovery source and recorded in the complete qualification specification.
 
-|Run|Complete topic-relative input|Bytes|Git blob|
-|---|---|---:|---|
-|145|`notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json`|59103|`5bf2063a09f57bc4c0b2598e266942d6862c916c`|
-|145|`notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json`|61016|`56f62176b0a3fa6e92bba3d9998731bbe2f2dfae`|
-|145|`notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json`|59248|`c19d0d85fa2e5db19d0245968eaa9f1373525a90`|
-|145|`computations/run145-r1152-moving-parallel-callback-repair-request.json`|21123|`b6a70a00b2520bacf345bddaa3ffe49f47173cc3`|
-|145|`computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json`|12902|`36bdbdfd9b8c3c1de8378ee20856e1f5d4cfc143`|
-|146|`notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json`|60214|`87092df65a83687f69472bf8ff4576003e8caec4`|
-|146|`notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json`|59849|`4b406c6edf243156cf0af103ae061ab7fdd0c77e`|
-|146|`notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json`|61163|`3b5e0ed23ec93f1e93900b199b7861f6f2a8cb45`|
-|146|`computations/run146-r1155-neutral-rail-request.json`|18298|`be6a88fc9e9707a0aa5be804104a1eb06e298969`|
-|146|`computations/run146-r1155-neutral-rail-complete-delivery.json`|14612|`955c12e1cc9ad1e759a6ceafc9dc47ef4353d116`|
+Run|Complete topic-relative input|Bytes|Git blob
+-|-|-:|-
+145|`notes/run145-r1152-moving-parallel-callback-repair-cap-and-rim-46402887409-1.json`|59103|`5bf2063a09f57bc4c0b2598e266942d6862c916c`
+145|`notes/run145-r1152-moving-parallel-callback-repair-joint-cartesian-46402887409-1.json`|61016|`56f62176b0a3fa6e92bba3d9998731bbe2f2dfae`
+145|`notes/run145-r1152-moving-parallel-callback-repair-signed-sheets-46402887409-1.json`|59248|`c19d0d85fa2e5db19d0245968eaa9f1373525a90`
+145|`computations/run145-r1152-moving-parallel-callback-repair-request.json`|21123|`b6a70a00b2520bacf345bddaa3ffe49f47173cc3`
+145|`computations/run145-r1152-moving-parallel-callback-repair-complete-delivery.json`|12902|`36bdbdfd9b8c3c1de8378ee20856e1f5d4cfc143`
+146|`notes/run146-r1155-neutral-rail-cap-and-rim-46414563513-1.json`|60214|`87092df65a83687f69472bf8ff4576003e8caec4`
+146|`notes/run146-r1155-neutral-rail-joint-cartesian-46414563513-1.json`|59849|`4b406c6edf243156cf0af103ae061ab7fdd0c77e`
+146|`notes/run146-r1155-neutral-rail-signed-sheets-46414563513-1.json`|61163|`3b5e0ed23ec93f1e93900b199b7861f6f2a8cb45`
+146|`computations/run146-r1155-neutral-rail-request.json`|18298|`be6a88fc9e9707a0aa5be804104a1eb06e298969`
+146|`computations/run146-r1155-neutral-rail-complete-delivery.json`|14612|`955c12e1cc9ad1e759a6ceafc9dc47ef4353d116`
 
 Run145 notes use commit `cc4d8851b3651e8abdbebd80bd87cf81fe53103a`; its request and original complete-delivery catalog use scientific source commit `4a6b902be0435d828ebd3b4034ddeda1a48f6693`. Run146 notes use `2656ef760641c74bcc82de5edc3f4a4523816462`; its request and original catalog use source commit `10ecbad76a9e29bce0039d08d772eb194cc70ed8`.
 

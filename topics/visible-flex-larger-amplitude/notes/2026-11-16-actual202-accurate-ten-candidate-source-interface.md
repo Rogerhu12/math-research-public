@@ -6,12 +6,12 @@
 
 公开路径均相对 `topics/visible-flex-larger-amplitude/`；接口自身以本次公开 Git 文件为准。暂存 `publication-files.json` 仅是代理交给 root 的文件身份清单，不另入库，不是运行回执；本表所列源、参数和证明身份可直接从对应公开文件核取。以下 SHA256 针对文件完整 UTF-8 字节（保留末 LF）。
 
-|公开路径|字节|SHA256|Git blob|
-|---|---:|---|---|
-|`computations/geometry_20261116_actual202_accurate_ten_candidate.py`|31509|`ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38`|`0cea9b9d2d881cb7a48e34305926f1351ab80323`|
-|`computations/geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|`1f9d88ab146ec64ef9dabd0028f170db3f477fa0`|
-|`notes/actual202-accurate-ten-candidate-input.json`|2165|`c980e9d4c6e15455459dc91a890b4fd9d8b02bced26eecd5d632ff9d250dbd4d`|`50a6d95fcd9ac61dfd722e912fa71c1b868b921d`|
-|`results/R449-actual202-to-accurate-continuous-ten-fresh-candidate.md`|20530|`c084f7b1f56da6a7f4e9e92b890d8a8e87c9d0b29c9043defb5a33b7002e17e1`|`f87940d5a101e55b7758ffe6f8c453133d1461e6`|
+公开路径|字节|SHA256|Git blob
+-|-:|-|-
+`computations/geometry_20261116_actual202_accurate_ten_candidate.py`|31509|`ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38`|`0cea9b9d2d881cb7a48e34305926f1351ab80323`
+`computations/geometry_20261116_actual202_accurate_ten_full453_frozen450.py`|34835|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|`1f9d88ab146ec64ef9dabd0028f170db3f477fa0`
+`notes/actual202-accurate-ten-candidate-input.json`|2165|`c980e9d4c6e15455459dc91a890b4fd9d8b02bced26eecd5d632ff9d250dbd4d`|`50a6d95fcd9ac61dfd722e912fa71c1b868b921d`
+`results/R449-actual202-to-accurate-continuous-ten-fresh-candidate.md`|20530|`c084f7b1f56da6a7f4e9e92b890d8a8e87c9d0b29c9043defb5a33b7002e17e1`|`f87940d5a101e55b7758ffe6f8c453133d1461e6`
 
 本地文本交付目录为 `/workspace/visible-larger-working/actual202-accurate-ten-R449/`。`candidate-driver.complete.diff` 是已发表 `5400aa4a…` driver 到当前独立 driver 的全部文本差异；8120 字节，SHA256 `d35c8ab8a36407ab8a9703a5a2cbfacb4b72a7f3d444a5b59c7cdbc37320ac0a`，blob `54fbfd8e7eee4e273180fdb7147a5edd9b919022`。`explicit-resource-reserve-only.diff` 是 root 已读初稿到本次显式预留修订的完整小差异；5747 字节，SHA256 `043979b6a09ed135957bdb692f8128587b168691f76d6b96257b9e9d665a0564`，blob `9053ee004ba8e1ff3b3114257d9b8c8668a73345`。这些差异和清单是源码复核材料，不是科学求值回执。
 
@@ -42,11 +42,11 @@ python computations/geometry_20261116_actual202_accurate_ten_candidate.py prepar
 
 实际生成三件仅驻留本 job 临时目录：
 
-|文件|用途|
-|---|---|
-|`candidate-ten-parameters.json`|十个原词、投影和新准确 dyadic 的完整逐项声明|
-|`actual202-projected-accurate-ten-model-recipe.json`|原72c factory真正消费的新连续十族配方|
-|`adapter-result.json`|当前 source/run/commit、两个输出 receipt、原输入/模板身份及 `phase="candidate-prepared"`|
+文件|用途
+-|-
+`candidate-ten-parameters.json`|十个原词、投影和新准确 dyadic 的完整逐项声明
+`actual202-projected-accurate-ten-model-recipe.json`|原72c factory真正消费的新连续十族配方
+`adapter-result.json`|当前 source/run/commit、两个输出 receipt、原输入/模板身份及 `phase="candidate-prepared"`
 
 `prepare` 不调用 C、factory、native 或 BVP；`actual_design453_accepted` 与 `actual_frozen450_accepted` 为 false。其新模型 schema 是 `R300-new-continuous-ten-fixed-support1-power4-model-recipe-v1`，十项逐项给出 `(parameter_index,support_index,power)`。shape 是原准确 $w^2,64x^3(1-x)^3(2x-1)^k$，第十项 `support_index=1,power=4`；无重选候选或暗置 `xi=0`。
 
@@ -54,16 +54,16 @@ python computations/geometry_20261116_actual202_accurate_ten_candidate.py prepar
 
 外部 pipeline 须在同一个真实 job 中重建原准确 C、cut 读回、72c 连续十 factory、112 joint native geometry/config，才可进入 `bind`。此接口不允许给 JSON 贴旧 result schema 代替 producer。
 
-|责任|实际原 source SHA256 / 合同|
-|---|---|
-|完整准确 C|`f12f747041783b…f424df7df`；完整值在 helper `C_SHA`，result schema `R286-original-stored-convention-C-continuous-E-cover-v3`，模型 schema `R286-original-stored-continuous-model-convention-C-v1`|
-|完整 cut twojet 读回|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`|
-|准确十族 factory|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`，真实 `result.json` 与 `model_definition`|
-|明确 finite numeric 编译|`7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd`|
-|当前 joint sampler|`32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`|
-|当前 joint worker|`d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a`|
-|当前 joint client|`02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`|
-|当前 joint representative|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`|
+责任|实际原 source SHA256 / 合同
+-|-
+完整准确 C|`f12f747041783b…f424df7df`；完整值在 helper `C_SHA`，result schema `R286-original-stored-convention-C-continuous-E-cover-v3`，模型 schema `R286-original-stored-continuous-model-convention-C-v1`
+完整 cut twojet 读回|`1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed`
+准确十族 factory|`72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682`，真实 `result.json` 与 `model_definition`
+明确 finite numeric 编译|`7dedb7134cd2efc43f136c4a87795f06c6f3824c12a25261b6886c624f6e4ddd`
+当前 joint sampler|`32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4`
+当前 joint worker|`d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a`
+当前 joint client|`02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1`
+当前 joint representative|`24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6a16e97`
 
 factory 的 `exact_model_definition_created`、原结构严格条件、十准确参数及同 job 完整 C/cut 输入必须真实吻合。原 `base_domain` 与 `requested_parameter_domain` 的 complete/未解/未访、最小半径、最大速度和原 ledger 身份如实回读；这些区间 sufficient 证书没有变成 BVP 新门。原 current-C 入口自己的完整30 native pin、所有原政策值、geometry readiness 和 C 语义对应仍由未改的 c71d driver 执行。
 

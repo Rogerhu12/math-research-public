@@ -23,19 +23,19 @@ Apply this per residual group. The initial block is present for the Gram differe
 
 Run 48770354305, WORD=0, PART=waist, SECTION 0–2. Use `python scripts/r1962/source.py > coupled.py` in the topic with [the edit](../scripts/r1962/source.py) to the R1950 source and the same dependencies. All sections start at its returned section 2 after 72 accepted updates. Interpolate its full position polynomial at the new nodes. For section 2 here, first recover the unconditioned shoulder and disk coefficients by harmonic, pad the two coefficient vectors separately, and solve for the new null-space coordinates. The maximum coefficient reconstruction discrepancy had to be below $5\cdot10^{-10}$. No previously paid iterations are repeated.
 
-| Section | $D,M_{\rm angular},k$ | Shoulder, disk, half-circle | $n$ | Unknowns | Accepted steps |
-|---|---|---|---|---|---|
-|0|14,11,5|31,17,39|6|3801|36|
-|1|14,11,5|31,17,39|9|5430|40|
-|2|17,14,6|37,19,45|6|5999|36|
+Section|$D,M_{\rm angular},k$|Shoulder, disk, half-circle|$n$|Unknowns|Accepted steps
+-|-|-|-|-|-
+0|14,11,5|31,17,39|6|3801|36
+1|14,11,5|31,17,39|9|5430|40
+2|17,14,6|37,19,45|6|5999|36
 
 All three completed the prescribed budgets. The final scaled directional errors at difference step $10^{-8}$ were below $5\cdot10^{-9}$ for both gradient and quadratic form. Independent validation uses 103 shoulder radii, 56 disk radii and 236 angles on the full circle at $4n+1$ equally spaced times. The entries below are **individual measured errors** in units of the new initial metric. They already witness failure. They need no inference about which point attains the continuous maximum.
 
-| Section | Sampled initial $2\max\Vert P\Vert$ | Time | Radial error there | Last time maximum across Gram entries | Last time curvature sample maximum |
-|---|---|---|---|---|---|
-|0|3.30703|11/24|.00075483|.00061427|2.92056|
-|1|3.30810|4/9|.00075280|.00063481|2.91546|
-|2|3.30680|15/24|.00046554|.00047339|3.00183|
+Section|Sampled initial $2\max\Vert P\Vert$|Time|Radial error there|Last time maximum across Gram entries|Last time curvature sample maximum
+-|-|-|-|-|-
+0|3.30703|11/24|.00075483|.00061427|2.92056
+1|3.30810|4/9|.00075280|.00063481|2.91546
+2|3.30680|15/24|.00046554|.00047339|3.00183
 
 The last time half-chords are $.66649753,.66650434,.66649739$, respectively. In section 2 the initial value is $1.33349301$. Fitting the entire degree of the time residual removes the old interpolation discrepancy as a separate missing equation. Increasing only the time degree on the lower spatial space still leaves radial errors of order $.00075$. The third section changes the initial metric too. The comparison is not a fixed-metric refinement and does not prove a lower bound for other spaces. The table is sampled and does not use the extension inequality for a certificate.
 

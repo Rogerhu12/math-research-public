@@ -34,11 +34,11 @@ $$
 
 [完整workflow](../../../.github/workflows/visible-larger-c9e73f4a-native-normal.yml)认证全部历史ZIP和物理/材料成员，调用已提交源码。主父为0280b060a24e08457ed1b9dcb129e7791fa39b459c2550345577cced77e84c0a；空间cd517016b12b48997ade7f3e7f61c99afb2f023669c59b82f5ce536b509a43a3；材料36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4。固定肩58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686；帽49b7f20feb2d6590a7084072ea05f770ce52e5bab3240f3195099c52e906dbb9在启动及归档都严格核对。
 
-|完整源|B|SHA-256|
-|---|---:|---|
-|c9e73f4a_normal_schur.py|5671|244a36e2ef9e7d75b5fb877bad410b74f3f84ff328b07154a82b68de10e1e9cf|
-|c9e73f4a_normal_fit.py|13189|5648da21da237ae183383dd96bda94522b68706f8c83ce38039c713c3978fb99|
-|visible-larger-c9e73f4a-native-normal.yml|6524|a134da4b7becce997bc71183f59fe6bd72d6ab870475271e9e4792db1c5312cb|
+完整源|B|SHA-256
+-|-:|-
+c9e73f4a_normal_schur.py|5671|244a36e2ef9e7d75b5fb877bad410b74f3f84ff328b07154a82b68de10e1e9cf
+c9e73f4a_normal_fit.py|13189|5648da21da237ae183383dd96bda94522b68706f8c83ce38039c713c3978fb99
+visible-larger-c9e73f4a-native-normal.yml|6524|a134da4b7becce997bc71183f59fe6bd72d6ab870475271e9e4792db1c5312cb
 
 固定版本同R1320：Python3.12、NumPy2.3.5、SciPy1.17.0、OSQP1.1.3、Clarabel.11.1、mpmath1.3.0。全部实际日志、完整方向系数及源身份只存Actions工件。
 

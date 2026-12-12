@@ -32,10 +32,10 @@ $$
 
 十个径站、五个角站重建两个候选各自全部六jet，与SciPy样条独立乘积求导的绝对差分别小于 $1.73\,10^{-16}$、$1.67\,10^{-16}$。每个包统一了真实空间的老物理泡、载体、标量结点和新空间结点。可用 `--partition` 导出准确有理世界径向分片，供后续整域Gram材料包共同细分。
 
-|几何对象|片数|完整几何包 SHA-256|准确世界分片 SHA-256|
-|---|---:|---|---|
-|$X_*$|284|`0f4698cbc0d94ef228b0154bc4384506cb4cabfecb9152e3d06ec47a01c9e3b0`|`fe265b0ff698f839e8eaacc7fd9f101bd1a95be574a9f7c4807058900cc9673d`|
-|$X_*+$ 七模 `5a0b`|308|`27cfa6bcaf699c346d92301e2087f732b7ccf837b3ec391c0167c8d56c9b51cc`|`9adea0f6157ff2e446adeb092e6f0174787b30125fa9b6d0b81f2c5fc4d74995`|
+几何对象|片数|完整几何包 SHA-256|准确世界分片 SHA-256
+-|-:|-|-
+$X_*$|284|`0f4698cbc0d94ef228b0154bc4384506cb4cabfecb9152e3d06ec47a01c9e3b0`|`fe265b0ff698f839e8eaacc7fd9f101bd1a95be574a9f7c4807058900cc9673d`
+$X_*+$ 七模 `5a0b`|308|`27cfa6bcaf699c346d92301e2087f732b7ccf837b3ec391c0167c8d56c9b51cc`|`9adea0f6157ff2e446adeb092e6f0174787b30125fa9b6d0b81f2c5fc4d74995`
 
 输入目录中放原workflow逐项认证的13个文件，并将真工件 `model/direction.npz` 放在 `normal/model/direction.npz`。以下命令在computations目录运行。工作网接受会立即存候选，独立网核对也可用 `--verify OUT/state-1.npz` 单独执行。
 

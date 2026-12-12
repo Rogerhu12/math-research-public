@@ -6,14 +6,14 @@ In the initial orthonormal frame write the current second form $(L,M,H)$ and $\D
 
 With generators $D$ frozen for a single update, minimize the squared weighted norm of $R+Jv+De$ with damped movement $v$, a diagonal energy penalty, and $e\ge0$. Eliminate the entire position block by the R2162 band factorization and solve the reduced positive quadratic by nonnegative least squares on its Cholesky factor. Use cost-decreasing trials with up to five quadratic metric defect corrections to the position and interpolate the nonnegative energies. Refresh the generators after each accepted update. The energy fee decreases from .025 to .000001 over eight systems. Use five interior radial probes and a shifted independent seven-probe grid with offset .273. The latter **recomputes** both the second form and the loads.
 
-|Moving counts|Time|Bare peak|With ideal loads|Ideal RMS|Peak load trace|Positive entries|Bare curvature|
-|---|---:|---:|---:|---:|---:|---:|---:|
-|138,96,49|0.01953125|102.104562|0.084851|0.016510|110.224622|32|2.996145|
-|138,96,49|0.31640625|20.509792|0.107922|0.021011|26.578258|33|2.877331|
-|138,96,49|0.703125|17.883178|0.575791|0.107473|32.699845|19|2.877190|
-|163,108,56|0.01953125|65.933249|0.039466|0.004008|76.149919|68|2.996168|
-|163,108,56|0.31640625|134.903770|0.104556|0.011402|174.937446|85|2.877415|
-|163,108,56|0.703125|61.979559|0.251737|0.022251|75.576167|49|2.877195|
+Moving counts|Time|Bare peak|With ideal loads|Ideal RMS|Peak load trace|Positive entries|Bare curvature
+-|-:|-:|-:|-:|-:|-:|-:
+138,96,49|0.01953125|102.104562|0.084851|0.016510|110.224622|32|2.996145
+138,96,49|0.31640625|20.509792|0.107922|0.021011|26.578258|33|2.877331
+138,96,49|0.703125|17.883178|0.575791|0.107473|32.699845|19|2.877190
+163,108,56|0.01953125|65.933249|0.039466|0.004008|76.149919|68|2.996168
+163,108,56|0.31640625|134.903770|0.104556|0.011402|174.937446|85|2.877415
+163,108,56|0.703125|61.979559|0.251737|0.022251|75.576167|49|2.877195
 
 All four metric and load columns are ppb. In particular the $.703125$ loaded RMS decreased sharply at the finer resolution while its peak is still above $.25$ ppb. The relatively large requested trace is important for curvature at finite wavelength. This experiment alone does not solve the physical transition problem.
 

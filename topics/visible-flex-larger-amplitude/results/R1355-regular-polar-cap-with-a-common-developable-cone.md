@@ -2,10 +2,10 @@
 
 The public R1350 field a3fb3ac7 gives an embedded Cartesian chart from the marked pole through the whole material interval \(0\le r\le R+1\), with relative spectral Gram defect at most \(5.71925449688\,10^{-7}\). Here \(R\) is the binary number stored in the original raw data, approximately .295. The metric through \(R\) is the same marked radial metric as in R1350. Beyond \(R\) it is \(S^2dr^2+r^2d\theta^2\), where \(S=\sqrt{1+W^2}\) uses the same stored \(W\). The continuation is an exact isometry for \(r\ge R+1/8192\). Its ruling stays embedded for arbitrarily large \(r\). A compact shoulder closing this body and the requested material displacement and reach are still open.
 
-| Field | Switched polar disk Gram | Joined cone Gram | Whole projection \(DP-I\) | \(J\) on width 1 | \(J\), all outward radii | Pure cone curvature bound |
-|---|---:|---:|---:|---:|---:|---:|
-| Public a3fb3ac7 | \(3.70745445454\,10^{-7}\) | \(5.71925449688\,10^{-7}\) | <.097564 | >.595412 | >.476059 | <.366573 |
-| Local 9e4fd8b8 | \(4.71640317519\,10^{-7}\) | \(4.31758522629\,10^{-7}\) | <.091182 | >.732944 | >.654162 | <.323662 |
+Field|Switched polar disk Gram|Joined cone Gram|Whole projection \(DP-I\)|\(J\) on width 1|\(J\), all outward radii|Pure cone curvature bound
+-|-:|-:|-:|-:|-:|-:
+Public a3fb3ac7|\(3.70745445454\,10^{-7}\)|\(5.71925449688\,10^{-7}\)|<.097564|>.595412|>.476059|<.366573
+Local 9e4fd8b8|\(4.71640317519\,10^{-7}\)|\(4.31758522629\,10^{-7}\)|<.091182|>.732944|>.654162|<.323662
 
 ## A common physical circle
 

@@ -8,11 +8,11 @@ run2 已经启动的求解任务不改、不取消；root 在本次普通提交�
 
 ## 1. 三个完整文件
 
-| 草稿 | 建议仓库目标 | 字节 | SHA256 |
-|---|---|---:|---|
-| `visible-larger-resume-20261120-geometry03.yml` | `.github/workflows/visible-larger-resume-20261120-geometry03.yml` | 1746 | `04fee548978d072a320980dc222f1b6e61511a9d8dac3abe45742098e8a733ba` |
-| `resume-20261120-actions-request-03.json` | `topics/visible-flex-larger-amplitude/computations/resume-20261120-actions-request-03.json` | 1139 | `1cdb803324c5cefb9aa50a74340afddcda996c12709901de22c673f6b4853c53` |
-| `resume-20261120-followups-03.json` | `topics/visible-flex-larger-amplitude/computations/resume-20261120-followups-03.json` | 10284 | `ad8c7f476e31bf00ec55986517392067ef7770bef9945d599f3412c79a768455` |
+草稿|建议仓库目标|字节|SHA256
+-|-|-:|-
+`visible-larger-resume-20261120-geometry03.yml`|`.github/workflows/visible-larger-resume-20261120-geometry03.yml`|1746|`04fee548978d072a320980dc222f1b6e61511a9d8dac3abe45742098e8a733ba`
+`resume-20261120-actions-request-03.json`|`topics/visible-flex-larger-amplitude/computations/resume-20261120-actions-request-03.json`|1139|`1cdb803324c5cefb9aa50a74340afddcda996c12709901de22c673f6b4853c53`
+`resume-20261120-followups-03.json`|`topics/visible-flex-larger-amplitude/computations/resume-20261120-followups-03.json`|10284|`ad8c7f476e31bf00ec55986517392067ef7770bef9945d599f3412c79a768455`
 
 草稿读取的实际本地 main 为 `ff06cce6391db39bb38274f08df9d2afc0cf09df`。
 源 `visible-larger-resume-20261120-next.yml` SHA 为

@@ -38,10 +38,10 @@ They evaluate the actual final binary64 coefficients as exact dyadics, with all1
 
 The principal read all152 diameter and all152 tube returns. Every index0 through151 occurred once in each test, and every accepted leaf had a strictly positive directed bound:
 
-|test|tested boxes|accepted leaves|max depth|minimum printed bound|
-|---|---:|---:|---:|---:|
-|diameter|40778|39845|7|5.540957886206285e−8|
-|curvature and full normal tube|350542|194727|13|9.737484087297242e−79|
+test|tested boxes|accepted leaves|max depth|minimum printed bound
+-|-:|-:|-:|-:
+diameter|40778|39845|7|5.540957886206285e−8
+curvature and full normal tube|350542|194727|13|9.737484087297242e−79
 
 The lower-diameter witness is at exact decimal t=.375418427508, angular cell12.02, with squared-radius margin greater than2.4338624285524798e−5. These are enclosure calculations over complete cells, not samples.
 
@@ -68,13 +68,13 @@ The unchanged fixed material bumps give $\delta_E>0$ by the same curvature-regul
 
 ## Complete local receipt and reproduction
 
-|output|bytes|SHA256|
-|---|---:|---|
-|physical.packet|6229688|817f1cd29e94b039b89dab6336a86fde504ffad37d05dd46ea4117ae88c86b4d|
-|packet.json|660|f44be85d7a5e90f6284ebb8779bf77333563eba3d4434fab8153006329aa6f4d|
-|diameter.log|13254|9ef8c2cf0a95bfd07c2b2c7517aec8c9f5a1029813550a94d171ae1dcda71ff4|
-|tube.log|13137|95c439de63fefc636bb4f8ac9369f0ab3088cf2b8ec6d8b31a65e7efd705fb44|
-|chart-2396.jsonl|1296|37039aabd4ddd47a5e50aa0098bc30fae6748c8e7957dfbacaae6d9f4de9a88e|
+output|bytes|SHA256
+-|-:|-
+physical.packet|6229688|817f1cd29e94b039b89dab6336a86fde504ffad37d05dd46ea4117ae88c86b4d
+packet.json|660|f44be85d7a5e90f6284ebb8779bf77333563eba3d4434fab8153006329aa6f4d
+diameter.log|13254|9ef8c2cf0a95bfd07c2b2c7517aec8c9f5a1029813550a94d171ae1dcda71ff4
+tube.log|13137|95c439de63fefc636bb4f8ac9369f0ab3088cf2b8ec6d8b31a65e7efd705fb44
+chart-2396.jsonl|1296|37039aabd4ddd47a5e50aa0098bc30fae6748c8e7957dfbacaae6d9f4de9a88e
 
 Recover the ten authenticated parents by the complete R1315 workflow, and the final state by the run/artifact above. From the repository root, with the same pinned numerical dependencies, run:
 

@@ -6,11 +6,11 @@ Proved for these exact finite words: every movie retaining their material endpoi
 
 All constants and runtime coefficients are their exact binary64 dyadics. The first word uses R1486's coefficient lists. The other two are separate changed endpoint pairs.
 
-| Word | Bytes / SHA256 | Initial diameter | Material displacement / initial diameter |
-|---|---|---|---|
-| Original |1233 / fe58b1b77514c736cabbbd4cace7b9359511b049a69da7d3b7018e660663dcb4|<1.54|>.20057635945|
-| Five marked updates |3166 / 9f9e43d41bf4bf7084fd06704fe7156f488aea4e023bfe23f10a21f04eb967dd|<1.544|>.20005673158|
-| Subsequent mean-H adjustment |3159 / 74652ff363f56d61cacad2b3afe47a727ed876e8fc5a5884c944b6260a897b74|<1.544|>.20005673158|
+Word|Bytes / SHA256|Initial diameter|Material displacement / initial diameter
+-|-|-|-
+Original|1233 / fe58b1b77514c736cabbbd4cace7b9359511b049a69da7d3b7018e660663dcb4|<1.54|>.20057635945
+Five marked updates|3166 / 9f9e43d41bf4bf7084fd06704fe7156f488aea4e023bfe23f10a21f04eb967dd|<1.544|>.20005673158
+Subsequent mean-H adjustment|3159 / 74652ff363f56d61cacad2b3afe47a727ed876e8fc5a5884c944b6260a897b74|<1.544|>.20005673158
 
 The original certificate bounds both endpoint diameters; the other certificates bound their own initial diameter.
 
@@ -62,10 +62,10 @@ A useful exact source transformation is the neutral boost of two endpoint positi
 
 The native run48322536883, job148368705043, used the independently reconstructed joint mother, four actual boosts, all16 admissible stabilizing directions, five coarse plus three fine mean-curvature updates, and all original selected intermediate-position steps. Root read its complete14831B source7533a9394ad266a38b1983fe53cdcafbaa4bd4c2 and6311B receipt39ab56d4598f98999f4d043ee125848acfe55644. Each selected word received its OWN full112bit initial-sphere diameter cover and material chord interval, with no unresolved boxes:
 
-|Actual finite word SHA256|Bytes|t|Strict initial diameter upper bound|Whole boxes/nodes|Strict material ratio lower bound|
-|---|---:|---:|---:|---:|---:|
-|02cb03d5f0dd543ef103a92a3c1177d85fc0f719e4035ab71b150ab835b2a13a|3399|-.01|1.5075|142964/108892|.20903996482|
-|ada057adca52cc8e51e56d94afb217b094853338022dde5e79f6bf43833b20c4|3373|-.025|1.4867|157688/120052|.21842199702|
+Actual finite word SHA256|Bytes|t|Strict initial diameter upper bound|Whole boxes/nodes|Strict material ratio lower bound
+-|-:|-:|-:|-:|-:
+02cb03d5f0dd543ef103a92a3c1177d85fc0f719e4035ab71b150ab835b2a13a|3399|-.01|1.5075|142964/108892|.20903996482
+ada057adca52cc8e51e56d94afb217b094853338022dde5e79f6bf43833b20c4|3373|-.025|1.4867|157688/120052|.21842199702
 
 The ratio interval lower numerators at denominator2^112 are1085397552647495679951567974504993 and1134111848982575569841719476299329. Exact integer rounding down gives the displayed decimal bounds. The generated finite words remain in artifact16294118990, ZIP13621B SHA256 f8f7a72472a398aec2595111f53e56da1a0ed7a2521f35a4be5ce5dd24c1cd1d. This artifact and both raw receipt intervals are retained in [the full physical-return ledger](../notes/2026-12-09-native-registered-endpoint-transport.md).
 

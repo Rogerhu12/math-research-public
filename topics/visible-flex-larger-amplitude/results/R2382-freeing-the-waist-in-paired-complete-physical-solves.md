@@ -4,11 +4,11 @@
 
 Paired relative spectral peaks in ppb (held / free) in the independent audit
 
-|Counts and grading|.015225383132953851|.31640625|.703125|.776|1|
-|---|---:|---:|---:|---:|---:|
-|152,98,51, .71|.094245/.094244|.117888/.117888|.387022/.387028|.317277/.317248|.365986/.365999|
-|210,140,67, .71|.057999/.057994|.081832/.081832|.361795/.361799|.285524/.285501|.264982/.264982|
-|252,168,73, .798|.051022/.051024|.044637/.044637|.343440/.343430|.267568/.267567|.143666/.143665|
+Counts and grading|.015225383132953851|.31640625|.703125|.776|1
+-|-:|-:|-:|-:|-:
+152,98,51, .71|.094245/.094244|.117888/.117888|.387022/.387028|.317277/.317248|.365986/.365999
+210,140,67, .71|.057999/.057994|.081832/.081832|.361795/.361799|.285524/.285501|.264982/.264982
+252,168,73, .798|.051022/.051024|.044637/.044637|.343440/.343430|.267568/.267567|.143666/.143665
 
 The largest absolute change in any of the 15 pairs is below $.000029$ ppb. At $45/64$ the three free corrections of the marked coordinate are $-1.600208,-1.599586,-1.599784$ in units of $10^{-6}$. The corresponding RMS values are $.233260,.229942,.226240$ ppb. Thus the row does move the material point, yet its release in these solves leaves essentially the same distributed error. This comparison is confined to the given subspaces and five clocks. It gives no obstruction for other moving directions or for jointly changing the initial surface.
 

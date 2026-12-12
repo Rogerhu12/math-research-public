@@ -68,13 +68,13 @@ Let
 The circle distance triangle inequality and (3) give source distance at most
 \(\delta+.15\). Consequently the following continuous bounds hold:
 
-| Actual longitude distance \(\delta\) | Upper bound on the source latitude |
-|---|---:|
-| \(0\le\delta\le .25\) | \(.10\) |
-| \(.25\le\delta\le .40\) | \(<.145\) |
-| \(.40\le\delta\le .50\) | \(<.217\) |
-| \(.50\le\delta\le .60\) | \(<.311\) |
-| \(.60\le\delta\le .63\) | \(<.341\) |
+Actual longitude distance \(\delta\)|Upper bound on the source latitude
+-|-:
+\(0\le\delta\le .25\)|\(.10\)
+\(.25\le\delta\le .40\)|\(<.145\)
+\(.40\le\delta\le .50\)|\(<.217\)
+\(.50\le\delta\le .60\)|\(<.311\)
+\(.60\le\delta\le .63\)|\(<.341\)
 
 The successive maximal \(x\) in (6) are .15, .25, .35, .38. These numerical inequalities are elementary rational bounds, not a fit or a scientific grid evaluation. For clarity they can be verified without floating-point sampling using \(\pi<22/7\) and
 \[

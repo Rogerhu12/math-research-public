@@ -28,11 +28,11 @@ eta的三次B样条真实导数控制系数用八次范数缩放，保证全宽1
 
 四原独立进程：signed-rolls-gram、signed-rolls-shape、open-whole-gram、open-whole-shape。signed保实际闭合中央、整帽/末领/四平板，仅在两完整曲肩三方向修复；open还释放非握中央、两全帽和共同入/出口的三物理分量。所有自由帽使用最终R787真实polar inverse二jet，共用物理系数。各有Gram主目标及增加曲率/支撑/面积/分离代价的原shape目标。
 
-|层|原中央cells|独立cells|每侧kappa/eta各自由词|每侧原max_nfev|原whole fit角/径|原whole nfev/LSMR|独立角/径|
-|---:|---:|---:|---:|---:|---|---|---|
-|0|160+全部真knots|320+全部真knots|9|70|24/6|12/12|64/12|
-|1|320+全部真knots|640+全部真knots|15|110|40/9|20/16|96/18|
-|2|640+全部真knots|1280+全部真knots|23|160|64/12|30/20|144/26|
+层|原中央cells|独立cells|每侧kappa/eta各自由词|每侧原max_nfev|原whole fit角/径|原whole nfev/LSMR|独立角/径
+-:|-:|-:|-:|-:|-|-|-
+0|160+全部真knots|320+全部真knots|9|70|24/6|12/12|64/12
+1|320+全部真knots|640+全部真knots|15|110|40/9|20/16|96/18
+2|640+全部真knots|1280+全部真knots|23|160|64/12|30/20|144/26
 
 原积分16/24/32阶、角/径物理基6/3、12/6、24/12，七原拟合相0,.15,...,.90与六实际中相不减。每分支每层各有一完整双侧13相shoot、一完整13相guide、一完整13相独立whole fit，共36完整逻辑报告；全部13图、两真端、所有三Gram/全operator、曲率/支撑/面积、带号体积、真实六jet接缝和held样本。保原R787七chart全球路径图及首末21类不同内部对，原控制字留runner并公布完整长度/SHA。
 
@@ -40,14 +40,14 @@ eta的三次B样条真实导数控制系数用八次范数缩放，保证全宽1
 
 ## 完整发布件身份
 
-|完整路径|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|results/R792-full-width-rectifying-centers-and-complete-shoulder-boundaries.md|29974|526f289da3dac462a480dab95eeb36c35da62a0e5637a51922483a630d221eee|0d4b242837928280c848cd2bc54322fb76ac92da|
-|computations/R792-run55-full-width-centers-and-complete-shoulders-launch.json|14883|75474b30f80ccc5c5b097937472fb70d7fb131e25f97ef65100b93c3639c9a20|0e5f363f971b23ae2dcc2344005784552dca4d0c|
-|scripts/resume_20261126/r792_full_width_rectifying_center_shooting.py|8568|0743cecbf2d9042b86315a59daeac4203d690d84b3cc2f132ad24bb90dfb6adc|759580efc2a72a8ce29b0483c3c3ec6515a38f43|
-|scripts/resume_20261126/r792_rectifying_central_cylinder_and_complete_closed_shoulders.py|5395|3508ca268173e5ac7099f48d09b4be8090cc4b8ce6f728b944113984f52f8f36|acce4f81b67ccec0f56524ef46acc08e176711df|
-|scripts/resume_20261126/solve_r792_full_width_centers_with_complete_shoulders.py|8189|179abd288f627911679adabfc6abc3bae5f477a4803215a958df9aacff51d80d|da369367a225a4accfd5ce3d901ce548b986c6c6|
-|scripts/resume_20261126/run_r792_rectifying_central_cylinder_complete_families.py|14907|c7e7281c88b6a9b416b682a107a958195efa04461e3f7272a75e89cf435240a6|362a8e9429e7f9052c3656b906ecdf87a683938a|
-|.github/workflows/visible-larger-r792-run55-entire-rectifying-spheres.yml|6523|00ec3f4a21e1fe7f54a5661f8bf3d1ec1bbb71025c8ac1ae08db7cee2ac37f4d|052656eca97ffb63129cc8353e41d890fdbc4fde|
+完整路径|bytes|SHA256|Git blob
+-|-:|-|-
+results/R792-full-width-rectifying-centers-and-complete-shoulder-boundaries.md|29974|526f289da3dac462a480dab95eeb36c35da62a0e5637a51922483a630d221eee|0d4b242837928280c848cd2bc54322fb76ac92da
+computations/R792-run55-full-width-centers-and-complete-shoulders-launch.json|14883|75474b30f80ccc5c5b097937472fb70d7fb131e25f97ef65100b93c3639c9a20|0e5f363f971b23ae2dcc2344005784552dca4d0c
+scripts/resume_20261126/r792_full_width_rectifying_center_shooting.py|8568|0743cecbf2d9042b86315a59daeac4203d690d84b3cc2f132ad24bb90dfb6adc|759580efc2a72a8ce29b0483c3c3ec6515a38f43
+scripts/resume_20261126/r792_rectifying_central_cylinder_and_complete_closed_shoulders.py|5395|3508ca268173e5ac7099f48d09b4be8090cc4b8ce6f728b944113984f52f8f36|acce4f81b67ccec0f56524ef46acc08e176711df
+scripts/resume_20261126/solve_r792_full_width_centers_with_complete_shoulders.py|8189|179abd288f627911679adabfc6abc3bae5f477a4803215a958df9aacff51d80d|da369367a225a4accfd5ce3d901ce548b986c6c6
+scripts/resume_20261126/run_r792_rectifying_central_cylinder_complete_families.py|14907|c7e7281c88b6a9b416b682a107a958195efa04461e3f7272a75e89cf435240a6|362a8e9429e7f9052c3656b906ecdf87a683938a
+.github/workflows/visible-larger-r792-run55-entire-rectifying-spheres.yml|6523|00ec3f4a21e1fe7f54a5661f8bf3d1ec1bbb71025c8ac1ae08db7cee2ac37f4d|052656eca97ffb63129cc8353e41d890fdbc4fde
 
 原28个完整父的长度/SHA/Git与全部实参在完整交付，含最终R787六个实际源及原控制器。全宏观区间两端射击、两整肩同g、全部时刻全局reach/嵌入、held与商距仍待同一最后解支付；固定输入精化至机器/原容差及完整mesh责任继续。root此次为云读发布，非git pull。

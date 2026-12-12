@@ -40,13 +40,13 @@ same_SOC_globalization_refinement_claimed = false
 
 ## 五个锁定文件
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| fixed_deep_refinement_parent_binding.py | 4069 | b3e391847c6e1367ca43b3bc83f4f570aafd48e87eafe93f4d049d85b288cdbf |
-| fullclosed_refined_deep_scalar_amplitude_qp_soc_parent.py | 77131 | a616e88c1f1bd256d298f167f05f0030488a7842ca4af42d53ba3f41d70dff85 |
-| launch_refined_deep_scalar_actions_soc_parent.py | 25012 | d87826c2618d90cc0322f2fc89f04a518b1675ee3843f154655494b3d1fad643 |
-| refine_deep_scalar_actions_soc_parent.py | 17574 | 58e426b0519253db8336bfdf07827dd482a4bd41285f0ba78ed5da50f816c665 |
-| read_refined_deep_scalar_report_soc_parent.py | 16700 | 6777d58f8791968f6ee4fa5dd9b5f4aee9dcdcd90ae5cb72f89035f366c781cd |
+文件|字节|SHA256
+-|-:|-
+fixed_deep_refinement_parent_binding.py|4069|b3e391847c6e1367ca43b3bc83f4f570aafd48e87eafe93f4d049d85b288cdbf
+fullclosed_refined_deep_scalar_amplitude_qp_soc_parent.py|77131|a616e88c1f1bd256d298f167f05f0030488a7842ca4af42d53ba3f41d70dff85
+launch_refined_deep_scalar_actions_soc_parent.py|25012|d87826c2618d90cc0322f2fc89f04a518b1675ee3843f154655494b3d1fad643
+refine_deep_scalar_actions_soc_parent.py|17574|58e426b0519253db8336bfdf07827dd482a4bd41285f0ba78ed5da50f816c665
+read_refined_deep_scalar_report_soc_parent.py|16700|6777d58f8791968f6ee4fa5dd9b5f4aee9dcdcd90ae5cb72f89035f366c781cd
 
 新 fine schema 是
 `complete-refined-fixed-deep-scalar-with-held-amplitude-budgets-soc-parent-v1`。

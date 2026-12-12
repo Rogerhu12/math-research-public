@@ -2,10 +2,10 @@
 
 **Status: proved for the signed endpoint volumes, initial diameters and four marked points.** For every original angular mode-two sphere below and every real $3\times3$ boost matrix $S$, the entire signed-volume change reduces to one constant matrix coefficient times a strictly positive meridian integral. This includes the two actual Gaussian-bump mothers and the full matrices used in the numerical angular fits of R1824. Each has strictly different signed endpoint volumes, with the second larger, and material change modulo the full Euclidean group exceeding $.2$ times its own initial diameter.
 
-| Actual R1824 word | Strict lower bound on the full Euclidean material change | Strict upper bound on $D_0$ | Strict lower bound after division by $D_0$ |
-|---|---:|---:|---:|
-| 0 | .66294752982893 | 3.312801232989 | .20011690506130 |
-| 2 | .66331266463009 | 3.315060515057 | .20009066549988 |
+Actual R1824 word|Strict lower bound on the full Euclidean material change|Strict upper bound on $D_0$|Strict lower bound after division by $D_0$
+-|-:|-:|-:
+0|.66294752982893|3.312801232989|.20011690506130
+2|.66331266463009|3.315060515057|.20009066549988
 
 These are the two original fitted Gaussian-bump inputs with a $(1,3)$ entry approximately $.0004$. R1808 instead concerns the polynomial mother at $.004$ and a different exact finite matrix. The inequalities in this result were computed on the two fitted inputs themselves.
 

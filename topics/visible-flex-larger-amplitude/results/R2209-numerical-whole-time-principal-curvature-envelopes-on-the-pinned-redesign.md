@@ -2,11 +2,11 @@
 
 On the reconstructed R2142 motion, a rational-in-time curvature estimate gives the following numerical upper values on the common spatial grid of 151 shoulder radii, 101 disk radii and 103 quadrant angles. The table covers the full time continuum in its analytic interpolation formula. The bulk geometry and cosine transforms in its numerical evaluation use binary64. A verified continuous-space bound requires additional work.
 
-| Time slab | Relative metric envelope | Absolute curvature envelope | Label realizing the latter |
-|---|---:|---:|---|
-| $[0,1/4]$ | $2.614809\times10^{-9}$ | 3.008669994 | shoulder $x=.8000000000$, $q=\pi/2$ |
-| $[1/4,3/4]$ | $1.430689\times10^{-9}$ | 2.900109461 | disk normalized radius $.9801468428$, $q=1.0933974432$ |
-| $[3/4,1]$ | $1.103453\times10^{-9}$ | 3.010145752 | shoulder $x=.8885837133$, $q=0$ |
+Time slab|Relative metric envelope|Absolute curvature envelope|Label realizing the latter
+-|-:|-:|-
+$[0,1/4]$|$2.614809\times10^{-9}$|3.008669994|shoulder $x=.8000000000$, $q=\pi/2$
+$[1/4,3/4]$|$1.430689\times10^{-9}$|2.900109461|disk normalized radius $.9801468428$, $q=1.0933974432$
+$[3/4,1]$|$1.103453\times10^{-9}$|3.010145752|shoulder $x=.8885837133$, $q=0$
 
 The displayed per-slab maxima of the metric and curvature may occur at different labels. All jobs use the archived initial, old moving and fine spectral matrices of the exact R2151 interpretation. Reconstruct the shoulder coefficient correction by high-precision arithmetic on the six endpoint jets and convert the resulting low Chebyshev terms for evaluation. The initial form is consequently reconstructed before whitening any later position.
 

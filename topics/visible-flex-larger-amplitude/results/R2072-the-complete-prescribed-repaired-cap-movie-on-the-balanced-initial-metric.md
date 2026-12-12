@@ -8,16 +8,16 @@
 
 **Entire interior verification.** Extend the even controls into the disk by the degree-3, 10-mode polynomial of R2068 and use the same flat step between them. Each job checks all angles on one time slab and one of the four radial regions of R2068, including the polar tail in the last region. All five positivity inequalities use the actual covariant height Hessian and metric. The verifier records an unresolved radial index on any failure; every one of the 32 final reports has an empty unresolved list and its passed flag set to true. The following counts are accepted-leaf counts reported by the verifier. In its adaptive algorithm some accepted cells can be visited before it retries a radial parent box with a finer split. The positivity proof uses the final covers and is independent of this count.
     
-|Stored time indices|Accepted leaves|Strict normalized Darboux margin|Strict squared slope gap|
-|---|---:|---:|---:|
-|24–26|758241|$>2.64\cdot10^{-8}$|$>.04324$|
-|26–28|848214|$>8.32\cdot10^{-9}$|$>.04161$|
-|28–30|783546|$>8.09\cdot10^{-9}$|$>.02770$|
-|30–32|254141|$>7.50\cdot10^{-8}$|$>.02537$|
-|32–34|969111|$>7.21\cdot10^{-9}$|$>.03506$|
-|34–36|1431423|$>3.41\cdot10^{-8}$|$>.04321$|
-|36–38|1526958|$>1.28\cdot10^{-9}$|$>.04251$|
-|38–40|1695911|$>5.23\cdot10^{-10}$|$>.04149$|
+Stored time indices|Accepted leaves|Strict normalized Darboux margin|Strict squared slope gap
+-|-:|-:|-:
+24–26|758241|$>2.64\cdot10^{-8}$|$>.04324$
+26–28|848214|$>8.32\cdot10^{-9}$|$>.04161$
+28–30|783546|$>8.09\cdot10^{-9}$|$>.02770$
+30–32|254141|$>7.50\cdot10^{-8}$|$>.02537$
+32–34|969111|$>7.21\cdot10^{-9}$|$>.03506$
+34–36|1431423|$>3.41\cdot10^{-8}$|$>.04321$
+36–38|1526958|$>1.28\cdot10^{-9}$|$>.04251$
+38–40|1695911|$>5.23\cdot10^{-10}$|$>.04149$
 
 Over all eight time slabs the covariant Hessian of the downward barrier is positive definite, and the curvature and spacelike margins are strictly positive. All rows use a single physical initial metric. R2068 proves existence and uniqueness on exactly these hypotheses, including its finite-regularity passage at the material pole. R2060 supplies the strict projected turning on every slab. By uniqueness the solutions from adjacent slabs agree at the shared clock. The boundary-height function is smooth in time there: the two neighboring corrections have the same value and vanish to all positive differential orders relative to their common constant correction. A single local Dirichlet implicit solution operator applies on both sides. It gives smooth time dependence into a fixed spatial $C^{2,\alpha}$ space for the height. Integrating the flat metric's normalized parallel coframe gives strong $C^2$ continuity of the actual spatial embeddings.
 

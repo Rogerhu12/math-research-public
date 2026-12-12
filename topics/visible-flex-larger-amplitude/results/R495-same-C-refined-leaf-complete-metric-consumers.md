@@ -8,12 +8,12 @@
 
 设一次实际公开 job 中已经存在完整、真实、通过其原加载条件的冻结场。它必须来自下列明确登记的一个家族；登记家族名不替代加载器对完整父、原配置、全部数组、末端记录和 source closure 的实际检查。
 
-| 家族 | 实际准确 cut 加载器 | 原 target 实现 |
-|---|---|---|
-| original112 | R416，`geometry_20261115_current_C_accurate_cut_patch.py`，28417b93 | R400，`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`，011ca7db |
-| resolution112 | R441，`geometry_20261116_current_C_resolution_accurate_cut_patch.py`，8811f89c | 同一 R400 target |
-| completeM | R451，`geometry_20261116_current_C_M_accurate_cut_patch.py`，747b9d1f | `geometry_20261116_continuous_ten_M_prefix_metric.py`，56a3a9fe |
-| incrementalM | R464 实际生成视图，`geometry_20261116_current_C_incremental_M_accurate_cut_patch.py`，8105c814 | R464 实际生成的 `geometry_20261116_continuous_ten_incremental_M_prefix_metric.py`，fd74b6ad |
+家族|实际准确 cut 加载器|原 target 实现
+-|-|-
+original112|R416，`geometry_20261115_current_C_accurate_cut_patch.py`，28417b93|R400，`geometry_20261115_continuous_ten_frozen450_prefix_metric.py`，011ca7db
+resolution112|R441，`geometry_20261116_current_C_resolution_accurate_cut_patch.py`，8811f89c|同一 R400 target
+completeM|R451，`geometry_20261116_current_C_M_accurate_cut_patch.py`，747b9d1f|`geometry_20261116_continuous_ten_M_prefix_metric.py`，56a3a9fe
+incrementalM|R464 实际生成视图，`geometry_20261116_current_C_incremental_M_accurate_cut_patch.py`，8105c814|R464 实际生成的 `geometry_20261116_continuous_ten_incremental_M_prefix_metric.py`，fd74b6ad
 
 另须有同 job 的真实 R489 result、原/新完整 C 与 cut 文件、实际完整输入绑定，以及 R492 所要求的原 clock/launcher/源身份。R495 调用 R492 `RefinedLeafProvider` 重新读取这些原件；不只信 result 中的一组布尔值。它保留 R489 当前实际支持的 `actual202205` 来源合同，不能因为上表出现四个场家族，就把尚未登记的历史 launcher 伪装成 R489 已支持的来源。
 

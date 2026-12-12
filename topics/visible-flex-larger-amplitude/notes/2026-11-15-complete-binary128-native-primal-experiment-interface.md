@@ -12,11 +12,11 @@
 
 ## 2. 冻结源码及责任
 
-|新文件|字节数|SHA256|责任|
-|---|---:|---|---|
-|geometry_20261115_native_primal128.cpp|23890|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d|全部 root、split RHS、226态 RK4、129248原残差行的 binary128 实验|
-|geometry_20261115_native_primal128_bridge.mjs|12045|3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8|从实际原实例导出输入、调独立可执行文件、流式输出和临时文件回收|
-|geometry_20261115_native_primal128_probe.py|10291|ba3564ca6ef5329326861a66a948292280e2ab9e311eb8912c11d4e24d7d8409|从冻结103源按明确文本位置生成113运行时身份与观察调用，保留原 native 流程|
+新文件|字节数|SHA256|责任
+-|-:|-|-
+geometry_20261115_native_primal128.cpp|23890|1b59cd1059c147f3fedf28a663fed25049c80a42d782838506aba4a7b7df591d|全部 root、split RHS、226态 RK4、129248原残差行的 binary128 实验
+geometry_20261115_native_primal128_bridge.mjs|12045|3655c81a5771deaa26a0d22b8fc4bbbead0302cd06983ddd4f5d12eded44ebe8|从实际原实例导出输入、调独立可执行文件、流式输出和临时文件回收
+geometry_20261115_native_primal128_probe.py|10291|ba3564ca6ef5329326861a66a948292280e2ab9e311eb8912c11d4e24d7d8409|从冻结103源按明确文本位置生成113运行时身份与观察调用，保留原 native 流程
 
 接线文件为独立 workflow visible-larger-public-native-primal128.yml 和 computations/public-native-primal128-request.json；后者是唯一 push 触发路径。原103及95科学源不改。新请求完整保留原103的25项源 pin，再加这3项，共28项。原 R273 factor 源仍为9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33；原全行精确核仍为0bc8f9782077bbae2fd4f10c4f085c00356caf5005d331b18fc4f4d949da378f。
 
@@ -48,10 +48,10 @@ split RHS保原解析线性Fourier项和非线性角积分项，完整Q、Pi及�
 
 ## 5. 两个root停止配置必须区分
 
-|配置|普通停止|原回溯不接受时的fallback|内部上限|
-|---|---|---|---|
-|binary128-e-original-inner-stop|原binary64字面8e-14准确提升|原binary64字面5e-12准确提升|原30次Newton、每次20档|
-|binary128-e-refined-inner-stop|binary128十进制1e-28|binary128十进制5e-27|同30×20|
+配置|普通停止|原回溯不接受时的fallback|内部上限
+-|-|-|-
+binary128-e-original-inner-stop|原binary64字面8e-14准确提升|原binary64字面5e-12准确提升|原30次Newton、每次20档
+binary128-e-refined-inner-stop|binary128十进制1e-28|binary128十进制5e-27|同30×20
 
 scale保原target幅度、当前quad幅度及原1e-300底数。两套都遵守真实D/S/A域与原内部严格下降或达到对应stop的回溯。后者是明确另列的严格root精化算法配置，不能把其结果改名为前者原映射。
 
@@ -69,16 +69,16 @@ packet形成后，额外调用一次原args.evaluate(states,target,false,scales)
 
 ## 7. 超时链与成本范围
 
-|层级|本次实际设置/源码行为|范围|
-|---|---|---|
-|C++128子进程|7200秒，原root/角循环定期检查|从子进程内deadline建立开始，包含packet读取及两配置评价|
-|JS对C++的硬超时|7200+120秒|额外120秒只容纳协作退出/工程异常，不增加数值评价次数|
-|packet导出、额外64base|子进程7200之外的额外实验墙钟|不从原native32×10次数扣除；纳入外层step/job总时间|
-|原Python TailClient|ready和response为阻塞stdout.readline|没有另一个短in-flight请求deadline|
-|原client.close|wait15秒，必要时terminate/kill|只在返回/错误后的退出清理，不是运行中native超时|
-|原R273 child|原spawnSync，无新短timeout|方向数学及其原预算未改|
-|原rules runner|每2700秒同步规则|无固定science lifetime；真实README变化仍按原责任终止进程组|
-|Actions科学step / job|320分钟 / 350分钟|统筹初freshJ/R273、导出、额外64base、128实验、原后续trial及清理|
+层级|本次实际设置/源码行为|范围
+-|-|-
+C++128子进程|7200秒，原root/角循环定期检查|从子进程内deadline建立开始，包含packet读取及两配置评价
+JS对C++的硬超时|7200+120秒|额外120秒只容纳协作退出/工程异常，不增加数值评价次数
+packet导出、额外64base|子进程7200之外的额外实验墙钟|不从原native32×10次数扣除；纳入外层step/job总时间
+原Python TailClient|ready和response为阻塞stdout.readline|没有另一个短in-flight请求deadline
+原client.close|wait15秒，必要时terminate/kill|只在返回/错误后的退出清理，不是运行中native超时
+原R273 child|原spawnSync，无新短timeout|方向数学及其原预算未改
+原rules runner|每2700秒同步规则|无固定science lifetime；真实README变化仍按原责任终止进程组
+Actions科学step / job|320分钟 / 350分钟|统筹初freshJ/R273、导出、额外64base、128实验、原后续trial及清理
 
 7200秒不是整个请求的唯一墙钟。任何有限Actions时限都不保证原最大32×10一定能跑完；全局超时或规则变更停机只可记为未完成，不可冒成原科学门拒绝。子进程自身到期会打印实际完成的行/阶段、已完成评价和budget标志，原64控制仍恢复执行。CPP异常或硬终止也不替换原delta；外壳先记录错误，再沿原流程继续。没有为了这次实验缩小原十档或原迭代上限。
 

@@ -41,11 +41,11 @@ The calculation uses each actual roll's interval tilt with $|\sin\theta|\le|\the
 
 The 308-piece exact Cartesian packet of $X_c$ has SHA-256 `d84ba30358da84240c11ca7b5afc31a6d7479325e881fde3dbe5f46a7e8747a1`. Its partition is byte-identical to R1327, with SHA-256 `9adea0f6157ff2e446adeb092e6f0174787b30125fa9b6d0b81f2c5fc4d74995`. Thus the complete 1072-piece material-and-reference packet `03eed60fe7cdffa2c74337872e568d25c65c1749c585430724dadceba470c07e` applies directly. The lower diameter witness remains at native $t=.375418427508$, angle-cell coordinate $12.02$. Its squared-radius margin is $3.2419830835683776\,10^{-5}$.
 
-|Geometry covered|Test boxes|Leaves|Max depth|Least positive lower row|Stdout SHA-256|
-|---|---:|---:|---:|---:|---|
-|Complete $X_c$ diameter, 308 pieces|79728|79288|6|$2.437401732584363\,10^{-8}$|`edb77586b2e43a3ce1de663225bb738260a5212912004a5d71f9d04c3b278517`|
-|Complete $X_c$ tube, 308 pieces|285402|182125|12|$7.049805136837792\,10^{-79}$|`8fa47e21dc5b6c9401b1a0f38eb8389a670e84cf0e4592d510f09b8c22c1958e`|
-|Earlier physical development, 10 joint pieces|9324|5942|7|$5.5598623652904308\,10^{-18}$|`9cc0344fd96d207c89381fe8e3bb2542d874b4879a232e760e2bbda11760cbd5`|
+Geometry covered|Test boxes|Leaves|Max depth|Least positive lower row|Stdout SHA-256
+-|-:|-:|-:|-:|-
+Complete $X_c$ diameter, 308 pieces|79728|79288|6|$2.437401732584363\,10^{-8}$|`edb77586b2e43a3ce1de663225bb738260a5212912004a5d71f9d04c3b278517`
+Complete $X_c$ tube, 308 pieces|285402|182125|12|$7.049805136837792\,10^{-79}$|`8fa47e21dc5b6c9401b1a0f38eb8389a670e84cf0e4592d510f09b8c22c1958e`
+Earlier physical development, 10 joint pieces|9324|5942|7|$5.5598623652904308\,10^{-18}$|`9cc0344fd96d207c89381fe8e3bb2542d874b4879a232e760e2bbda11760cbd5`
 
 Indeed $t<.992$ implies $v<1-.671(.008)<.995$ by the R1318 global chart lower bound. The earlier-development kernel checks all remaining joint radial pieces 1062 through 1071, each on all 256 closed angular cells. It recomputes the complete physical blend and the six diameter, curvature and oriented support inequalities where $H_p$ can be positive. The roll threshold uses the **metric** edge $499/500$, evaluated before setting the **physical** gate endpoints. At $H_p=0$ the independent complete $X_c$ kernel supplies the bound. Thus the R1315 normal-offset argument gives the stated reach. The waist labels, the primary polar discriminator and all three unequal marks of R1324 persist, giving the two macroscopic displacement claims.
 

@@ -38,10 +38,10 @@ $$
 
 Use the actual initial R2118 metric. On one radial point per original cell, the radial endpoints and 52 angular interior points plus the boundaries of the reflection quadrant, use a cutting-plane linear program on the signed spectral supports. Fit independently at the 128 noninitial times and interpolate the coefficient vectors. The independent audit doubles the interior radial samples, uses 95 shifted interior angles plus the two boundaries, and evaluates the full quadratic metric at all $a/256$. The audit reported the following largest absolute generalized Gram errors in ppm.
 
-| Fraction of fitted displacement | 0 | .25 | .5 | .75 | 1 |
-|---|---:|---:|---:|---:|---:|
-| Frequency sum at most 5 | .803683 | .788892 | .774124 | .760792 | .796522 |
-| Frequency sum at most 11 | .803683 | .803683 | .803683 | .803683 | .803683 |
+Fraction of fitted displacement|0|.25|.5|.75|1
+-|-:|-:|-:|-:|-:
+Frequency sum at most 5|.803683|.788892|.774124|.760792|.796522
+Frequency sum at most 11|.803683|.803683|.803683|.803683|.803683
 
 The $.75$ peak is on the shoulder, at time $184/256$, meridian $1.2678205$ and angle $1.3600285$. The uncorrected peak occurs at $250/256$. The fixed iteration budget in the larger space did not improve this audit. The all-time geometry estimates above apply independently of the finite spatial and temporal measurement.
 

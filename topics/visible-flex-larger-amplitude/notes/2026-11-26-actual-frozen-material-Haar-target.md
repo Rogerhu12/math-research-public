@@ -6,20 +6,20 @@
 
 完整 `frozen_material_haar_metric.py` 在真实 7ebb bundle、该场完整报告与完整 moments 上自然返回，returncode=0，阶段耗时 6.227917259999231 秒；`summary_errors=[]`、`missing_outputs=[]`。新文件为 `haar-7ebb-fixed-target/frozen-target.json`，19744 B，SHA `4db6a26e5fa330e00ad5e25976731b5134e39f1d15639c7ca1338e76ee39fc99`。它是固定目标 manifest，**不是方向报告，也不是近等距解**。
 
-|身份|实际值|
-|---|---|
-|schema|R691-frozen-true-material-Haar-metric-v1|
-|新 target identity|e35ce2d39863848238d08d2cc783292ed39929239ec6cae036deab88c9d73123|
-|frozen physical bundle|7ebb5f42b29e0979f7a84a93fb8decb0b45ae8ec2f8c713bed820a8adb33d37b|
-|frozen canonical physical model|4c8e450615a63136013110568207903624d070aa77b5c0b791a079fcbee54b82|
-|angular identity|0f21f1e2f6ec76b2df2ef50e2f255d1516cbb0bef404ffeb83b25215a00b213d|
-|nodes|06e56f248db23c20a7f91c32861cd64daf51706ce06bf74aeeb5ee6070ef3734|
-|observations|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112|
-|profile carrier|3d5063c868245c155b6258f47d0ed5059ee48ae98da520f930a7e08153332cc8|
-|完整 evaluator source|c5a717dbca55311060207672c703293403c16c6e5142b84cc522e660afc67a64|
-|完整 moment source|1d12d238cd1a034cc1261ea7f23b7c223693a3cbdd769d66c376e796b0770010|
-|working moments|027c36ae6f55a204a9636eabf2eda841609a784b823c76435d74bddce7f0c16f|
-|actual source commit|dc7b8bccee2fa89e39879b0083808679becb88ec|
+身份|实际值
+-|-
+schema|R691-frozen-true-material-Haar-metric-v1
+新 target identity|e35ce2d39863848238d08d2cc783292ed39929239ec6cae036deab88c9d73123
+frozen physical bundle|7ebb5f42b29e0979f7a84a93fb8decb0b45ae8ec2f8c713bed820a8adb33d37b
+frozen canonical physical model|4c8e450615a63136013110568207903624d070aa77b5c0b791a079fcbee54b82
+angular identity|0f21f1e2f6ec76b2df2ef50e2f255d1516cbb0bef404ffeb83b25215a00b213d
+nodes|06e56f248db23c20a7f91c32861cd64daf51706ce06bf74aeeb5ee6070ef3734
+observations|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112
+profile carrier|3d5063c868245c155b6258f47d0ed5059ee48ae98da520f930a7e08153332cc8
+完整 evaluator source|c5a717dbca55311060207672c703293403c16c6e5142b84cc522e660afc67a64
+完整 moment source|1d12d238cd1a034cc1261ea7f23b7c223693a3cbdd769d66c376e796b0770010
+working moments|027c36ae6f55a204a9636eabf2eda841609a784b823c76435d74bddce7f0c16f
+actual source commit|dc7b8bccee2fa89e39879b0083808679becb88ec
 
 冻结输入报告和 bundle 都来自 `mean-metric-design-amplitude-separated-SOC-v2-first/{report.json,final.npz}`。这是原 λ=1 / R671 物理场的 7ebb 分支；不能把它改标签为 fixed-deep 的 9b937e 场，也不能将两者的 profile、reference、D/L 或 Phi 混合。
 
@@ -43,18 +43,18 @@ $$
 
 ## 3. 显式未通过、未执行与误差责任
 
-|实际字段|值／解释|
-|---|---|
-|target_certified|false|
-|metric_certified|false|
-|geometry_certified|false|
-|refinement|false|
-|topic_complete|false|
-|第 71 阶段 accuracy_reached|false|
-|优化方向数|本步骤没有求方向|
-|新 baseline Phi / max|本步骤没有读优化基线，不用旧 mean Phi 填补|
-|全域 metric / reach / marked certificate|本步骤没有给出|
-|异常与缺项|returncode=0；summary_errors=[]；missing_outputs=[]|
+实际字段|值／解释
+-|-
+target_certified|false
+metric_certified|false
+geometry_certified|false
+refinement|false
+topic_complete|false
+第 71 阶段 accuracy_reached|false
+优化方向数|本步骤没有求方向
+新 baseline Phi / max|本步骤没有读优化基线，不用旧 mean Phi 填补
+全域 metric / reach / marked certificate|本步骤没有给出
+异常与缺项|returncode=0；summary_errors=[]；missing_outputs=[]
 
 准确积分目标的数学身份与数值求值精度是不同责任。这里没有把 7ebb 旧报告的移动均值 objective 复制为固定 Haar objective，没有把 old mean 的 accepted/iteration_limit 复制为新分支结果，也没有宣称已完成固定 g 精化。连续目标值区间、scalar carrier 误差、当前场的全域 metric 以及新场的完整几何仍需实际消费和记录。已准备的准确 Haar 连续消费源只提供可执行方法；未运行的源不能升级这些字段。
 

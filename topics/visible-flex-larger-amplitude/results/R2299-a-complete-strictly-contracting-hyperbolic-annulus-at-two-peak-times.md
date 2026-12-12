@@ -4,10 +4,10 @@
 $$K<-.03,\qquad dx(v)\,dz(v)>.02736$$
 for either asymptotic tangent of physical unit length. The closed interval has endpoints $x_{60}=0.2861955669272921$ and $x_{167}=1.4709311296944048$ (displayed as binary64 round trips). Rows $59\le j<168$, from $0.2796727744335041$ to $1.485234123137752$, give $K<-.006$ and the common gap $.02626$.
 
-| Physical time | Strong-ring lower bound | Wider-ring lower bound | Cells proved $K<-.03$ of 67,584 |
-|---|---:|---:|---:|
-| $5/256$ | .02793452 | .02682196 | 29,119 |
-| .015225383132953851 | .02736927 | .02626171 | 29,093 |
+Physical time|Strong-ring lower bound|Wider-ring lower bound|Cells proved $K<-.03$ of 67,584
+-|-:|-:|-:
+$5/256$|.02793452|.02682196|29,119
+.015225383132953851|.02736927|.02626171|29,093
 
 **Exact finite displacement.** Let $\chi$ be constant on each side of the strong annulus with $0\le\chi'\le.001$ supported in its interior. For the actual new position $P-\chi(x)e_z$ the change of both squared unit asymptotic lengths is
 $$-2\chi' dx(v)dz(v)+(\chi')^2dx(v)^2\le-.0354\chi'.$$

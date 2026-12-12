@@ -26,9 +26,9 @@ Starting from the actual frozen input of [the two radius and direction fits](R19
 
 Each independent readback rebuilt the Dirichlet and dual flux problems on a doubled grid. The conjugate correction to $q$ was reconstructed by a periodic least-squares gradient solve. A radial cubic spline and angular Fourier interpolation were multiplied by true hard-collar cutoffs on their nonconstant angular parts. Thus the trial $U$ and $V-q$ become functions of the radial material coordinate alone near each mouth. At positive-Jacobian samples the actual spatial Gram matrix was transformed by the inverse Jacobian and compared to the trial radial diagonal tensor. This explicit readback detected loss of orientation in *both* registrations. Counts and Gram maxima in the table reflect the positive-Jacobian subset; the nonpositive samples already prevent these maps from registering a closed movie.
 
-| Word | Steps | Positive / all samples | Minimum determinant | Three actual relative Gram maxima | Maximum curvature / ordered ratio at $.992$ |
-|---|---:|---:|---:|---|---|
-| broad | 60+60 | 47288 / 47656 | $-.013728$ | 81345, 201.24, 1.996 | 57.89 / 35.20 |
-| resolved | 75+75 | 78120 / 78616 | $-.013120$ | 24741, 114.39, 1.216 | 70629 / 28822 |
+Word|Steps|Positive / all samples|Minimum determinant|Three actual relative Gram maxima|Maximum curvature / ordered ratio at $.992$
+-|-:|-:|-:|-|-
+broad|60+60|47288 / 47656|$-.013728$|81345, 201.24, 1.996|57.89 / 35.20
+resolved|75+75|78120 / 78616|$-.013120$|24741, 114.39, 1.216|70629 / 28822
 
 The fitted physical positions remained positive-star at the sampled points and had sampled maximum radii below 4.416 and 4.358. Neither the physical rolling tests nor the registered full metric passed. These approximate material coordinate failures do not contradict positivity of the exact harmonic-measure chart in the theorem. Both original spaces, all intermediate returns and checksum identities belong to run 48768247288 and are recoverable from its [source and output ledger](../notes/r1943-harmonic-registration-restoration.json).

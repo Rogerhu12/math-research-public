@@ -4,14 +4,14 @@ These computations use the one fully specified R1425 endpoint word in c3_polariz
 
 From computations/reverse_6b811939 run node c3_polarized_higher_case.js high, rotated, linear, arc or protected as separate commands. The earlier four-node and 17-phase run is node c3_polarized_movie_case.js. The six new pure modules and their Git blob identities are listed below. The additional parent c3_polarized_pair.js is a0af91383b8f7479ae70ad83d1bcf9d66c33d1ea. The other existing parents and their imports are resolved from the same source directory. No saved optimizer weights enter the cold commands.
 
-| Pure source | Blob |
-| --- | --- |
-| c3_polarized_movie_six.js | cbe2abbb7b95a261fb494b9f7fad9223b2138924 |
-| c3_polarized_midpoint.js | f6dd7c37467c4a4cf2217cbd01541b60e17ce26d |
-| c3_polarized_movie_case.js | 6f6d684853c1acd287b77dbfca1cbe6389b674cc |
-| c3_polarized_higher_fit.js | fd70c3cca5d1cd0258b7b058cacb2805742a5488 |
-| c3_polarized_higher_geometry.js | 1354d34e7994bc17d91c5afed66fbeea3ee40530 |
-| c3_polarized_higher_case.js | 758fe63ed4fac32d012d21b568e1816f0e5edfa4 |
+Pure source|Blob
+-|-
+c3_polarized_movie_six.js|cbe2abbb7b95a261fb494b9f7fad9223b2138924
+c3_polarized_midpoint.js|f6dd7c37467c4a4cf2217cbd01541b60e17ce26d
+c3_polarized_movie_case.js|6f6d684853c1acd287b77dbfca1cbe6389b674cc
+c3_polarized_higher_fit.js|fd70c3cca5d1cd0258b7b058cacb2805742a5488
+c3_polarized_higher_geometry.js|1354d34e7994bc17d91c5afed66fbeea3ee40530
+c3_polarized_higher_case.js|758fe63ed4fac32d012d21b568e1816f0e5edfa4
 
 The 14-interval seed used an 88-variable sixfold midpoint and three 154-variable threefold interior solves, with 10 and 11 Newton iterations respectively as upper bounds. The 17-phase test gave a largest relative Gram deviation of about 0.2451 and a largest sampled curvature times initial diameter of 10.4433.
 

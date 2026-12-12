@@ -25,11 +25,11 @@ On a search grid within the shoulder, try 32 directions in the whitened tangent 
 
 Independently reconstruct the original material tangent from the original rational Bernstein clock and the true Hermite shoulder positions, using the disk data for the original terminal shoulder jet. For the three design and refinement groups of R2151 and the three candidate displacements, multiply the archived dyadic matrices and state arrays in Arb at 320 bits. Use the full six exact shoulder constraints, exact rational time weights at the stored binary nodes, and the analytic derivative of the Chebyshev series with the physical shoulder scale. The trigonometric material longitude values are enclosed in Arb. The complete initial tangent is evaluated by the same procedure at time zero. Form and enclose all four rationally weighted contact sums and check each directed lower endpoint above the reported threshold. The JSON contains the contacts and rational multipliers, the four enclosed vertex sums and the numerical search diagnostics.
 
-| Fixed time | Retained signed contacts | Certified common lower bound |
-|---:|---:|---:|
-| $5/256$ | 3 | $1.4720634\cdot10^{-9}$ |
-| .015225383132953851 (stored binary64) | 2 | $1.0431597\cdot10^{-9}$ |
-| $1$ | 1 | $5.0323928\cdot10^{-10}$ |
+Fixed time|Retained signed contacts|Certified common lower bound
+-:|-:|-:
+$5/256$|3|$1.4720634\cdot10^{-9}$
+.015225383132953851 (stored binary64)|2|$1.0431597\cdot10^{-9}$
+$1$|1|$5.0323928\cdot10^{-10}$
 
 At $5/256$ the proposed contact-search weights on the reference and steps 1, 2 and 4 were about $(.18547,.19623,0,.61830)$. The lower bound applies to the *whole* simplex. For comparison the best independent R2167 time audit measured a maximum $1.681570657\cdot10^{-9}$ at that same time. A new candidate vertex can be screened at the three published contacts: if its weighted affine value also exceeds the existing threshold, adding it as a convex option preserves that threshold for the expanded hull. A successful refinement to the target tolerance must leave the current convex hull. Signed extrapolation and genuinely additional physical directions require their own geometric and metric checks.
 

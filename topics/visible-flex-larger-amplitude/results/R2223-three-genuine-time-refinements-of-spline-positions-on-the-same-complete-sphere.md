@@ -2,12 +2,12 @@
 
 On the fixed R2151 metric and physical interval $[0,1]$, retain spatial meshes $.26,.14,.085$ throughout. Three actual continuous movies linearly interpolate spatial coefficient vectors from 9, 17 or 34 time nodes, followed by the same continuous spatial acceptance rule. All have complete Gram error $<.998$ ppm, reach $>.330796$, $\delta_{\rm mat}>.6633335$ and $\delta_E>.0650335$. The 9 and 17 controls are subsets of the same 34 fitted controls.
 
-| Physical movie | Maximum on 342 independent-grid time probes, ppb | Time |
-|---|---:|---:|
-| R2195 Fourier input | 1.640157976 | .0196533203125 |
-| 9-node interpolation | 1.640157976 | .0196533203125 |
-| 17-node interpolation | 1.640157976 | .0196533203125 |
-| 34-node interpolation | 1.539964880 | .013671875 |
+Physical movie|Maximum on 342 independent-grid time probes, ppb|Time
+-|-:|-:
+R2195 Fourier input|1.640157976|.0196533203125
+9-node interpolation|1.640157976|.0196533203125
+17-node interpolation|1.640157976|.0196533203125
+34-node interpolation|1.539964880|.013671875
 
 The last maximum is between fit nodes. The 34-node rule improves on the input at 269 times, ties 60 and regresses at 13. At the extra phase $.0199404296875$ its independent score falls from $1.632487758$ to $1.515007352$ ppb. The plateau at the coarser clocks and the remaining gap above $.01$ ppb preclude a tolerance claim.
 

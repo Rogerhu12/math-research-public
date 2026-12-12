@@ -10,14 +10,14 @@ At each of twelve steps freeze the multiplier and further weight by $(1+cr^2/(\m
 
 The first four error columns show the largest relative spectral error on the **complement** of the released region, at the start and after 3, 7 and 12 steps, respectively. The last two error columns give the final largest spectral error and largest signed extension on either unit asymptotic direction **inside** the release. These errors are in ppb. Classification is recomputed at the section being reported.
 
-|Space|Time|Start|3|7|12|Inside|Extension|Max absolute curvature|
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-|Coarse|5/256|1.809840|.343555|.343551|.311590|2.489373|1.205583|2.998021|
-|Coarse|.51953125|.891252|.923648|.923692|.794432|2.571402|2.030672|2.850642|
-|Coarse|1|1.079587|1.115998|1.116035|1.055976|20.702155|15.011143|3.039084|
-|Fine|5/256|1.810445|.261351|.261364|.236034|1.341247|.620516|2.998070|
-|Fine|.51953125|.894159|.715652|.715696|.665033|1.943103|1.531742|2.850716|
-|Fine|1|1.083844|.955789|.955760|.859833|5.479217|3.020332|3.021751|
+Space|Time|Start|3|7|12|Inside|Extension|Max absolute curvature
+-|-:|-:|-:|-:|-:|-:|-:|-:
+Coarse|5/256|1.809840|.343555|.343551|.311590|2.489373|1.205583|2.998021
+Coarse|.51953125|.891252|.923648|.923692|.794432|2.571402|2.030672|2.850642
+Coarse|1|1.079587|1.115998|1.116035|1.055976|20.702155|15.011143|3.039084
+Fine|5/256|1.810445|.261351|.261364|.236034|1.341247|.620516|2.998070
+Fine|.51953125|.894159|.715652|.715696|.665033|1.943103|1.531742|2.850716
+Fine|1|1.083844|.955789|.955760|.859833|5.479217|3.020332|3.021751
 
 By R2381 the positive extensions are also lower bounds after allowing unrestricted pointwise normal heights and nonnegative asymptotic loads on these fixed positions at first order. In particular making the saddle terms cheap in the fit does not make them correctable by just those loads. The R2250 signed correction needs a compatible physical shortening. The table tests three independent sections, with no time interpolation or continuous upper bound.
 

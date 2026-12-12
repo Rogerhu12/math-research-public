@@ -63,14 +63,14 @@ The exact fine state has spatial/time settings $(59,57,32,133,94,98,96)$. The re
 
 The following numbers are outward-rounded upper bounds on the six shoulder coordinate-jet changes due solely to the exact Hermite amendment. The disk is never changed.
 
-|Scope and world coordinate|Position|$x$|$q$|$xx$|$xq$|$qq$|
-|---|---:|---:|---:|---:|---:|---:|
-|All times, Cartesian $x$|$2.659\,10^{-13}$|$4.152\,10^{-13}$|$2.149\,10^{-12}$|$1.033\,10^{-12}$|$3.368\,10^{-12}$|$3.197\,10^{-11}$|
-|All times, Cartesian $y$|$3.941\,10^{-13}$|$6.202\,10^{-13}$|$2.435\,10^{-12}$|$1.544\,10^{-12}$|$3.818\,10^{-12}$|$2.930\,10^{-11}$|
-|All times, Cartesian $z$|$2.519\,10^{-13}$|$4.149\,10^{-13}$|$1.296\,10^{-12}$|$8.922\,10^{-13}$|$2.177\,10^{-12}$|$1.518\,10^{-11}$|
-|Initial Cartesian $x$|$6.555\,10^{-16}$|$1.039\,10^{-15}$|$8.823\,10^{-15}$|$2.554\,10^{-15}$|$1.394\,10^{-14}$|$1.504\,10^{-13}$|
-|Initial Cartesian $y$|$1.576\,10^{-15}$|$2.490\,10^{-15}$|$8.940\,10^{-15}$|$6.178\,10^{-15}$|$1.414\,10^{-14}$|$1.062\,10^{-13}$|
-|Initial Cartesian $z$|$1.385\,10^{-15}$|$2.249\,10^{-15}$|$8.190\,10^{-15}$|$4.763\,10^{-15}$|$1.397\,10^{-14}$|$9.190\,10^{-14}$|
+Scope and world coordinate|Position|$x$|$q$|$xx$|$xq$|$qq$
+-|-:|-:|-:|-:|-:|-:
+All times, Cartesian $x$|$2.659\,10^{-13}$|$4.152\,10^{-13}$|$2.149\,10^{-12}$|$1.033\,10^{-12}$|$3.368\,10^{-12}$|$3.197\,10^{-11}$
+All times, Cartesian $y$|$3.941\,10^{-13}$|$6.202\,10^{-13}$|$2.435\,10^{-12}$|$1.544\,10^{-12}$|$3.818\,10^{-12}$|$2.930\,10^{-11}$
+All times, Cartesian $z$|$2.519\,10^{-13}$|$4.149\,10^{-13}$|$1.296\,10^{-12}$|$8.922\,10^{-13}$|$2.177\,10^{-12}$|$1.518\,10^{-11}$
+Initial Cartesian $x$|$6.555\,10^{-16}$|$1.039\,10^{-15}$|$8.823\,10^{-15}$|$2.554\,10^{-15}$|$1.394\,10^{-14}$|$1.504\,10^{-13}$
+Initial Cartesian $y$|$1.576\,10^{-15}$|$2.490\,10^{-15}$|$8.940\,10^{-15}$|$6.178\,10^{-15}$|$1.414\,10^{-14}$|$1.062\,10^{-13}$
+Initial Cartesian $z$|$1.385\,10^{-15}$|$2.249\,10^{-15}$|$8.190\,10^{-15}$|$4.763\,10^{-15}$|$1.397\,10^{-14}$|$9.190\,10^{-14}$
 
 Thus $D'_0<3.30795$, and the two terminal displacement witnesses satisfy $\delta_{\rm mat}>.6636545>.2D'_0$ and $\delta_E>.0653545$. The old radius $.3308$ exceeds $.1D'_0$ even after the allowed increase in the initial diameter. At $\rho=.3308$, any prospective new actual principal-curvature bound below $1/.3308$ implies $2Ld<.0082$ and $v<.091$ by the signed-distance estimate; for the latter numerical comparison one can substitute $d=.000670495$ explicitly, which gives $2Ld<.00812$. The global extrema $c,C_W$ alone are too coarse to establish the resulting weighted support throughout the whole normal cone.
 
@@ -93,12 +93,12 @@ It uses $e\cdot n_*=-|e|^2/2$ for the actual unit normal in the enlarged cone. L
 
 All 20,736 joint space-time roots passed already at depth zero, covering both spatial charts, all three time slabs, the symmetry sectors and their axes. Minimum certified support remaining after allowing the entire cone and position error follows.
 
-|Section|Roots|Unresolved|Lower support|
-|---:|---:|---:|---:|
-|0|5184|0|.11485134|
-|1|5184|0|.11478561|
-|2|5184|0|.11476145|
-|3|5184|0|.11478467|
+Section|Roots|Unresolved|Lower support
+-:|-:|-:|-:
+0|5184|0|.11485134
+1|5184|0|.11478561
+2|5184|0|.11476145
+3|5184|0|.11478467
 
 Consequently, a uniform **actual** principal-curvature bound $k<1/.3308$ on the regular exact repaired sphere suffices for embedding and reach at least $.3308>.1D'_0$ throughout its physical movie. The farther-point interaction and global tube ordering are paid by this cone certificate. This result does not assert that curvature on the fine redesigned sphere has already passed between every space-time sample. The old bound $3.022$ was on the unrefitted R2118 sphere, and the curvature rows measured on the redesigned movie remain discrete until a separate continuous proof is given. The exact endpoint displacements and upper diameter bound above do not depend on this remaining condition.
 

@@ -2,13 +2,13 @@
 
 **Certified continuous geometry and one-ppm metric, with independent numerical refinement.** Let $P_t$ be the entire R2195 movie. On its initial sphere fit a single ambient displacement $U_*$ and fix $F_0=(I+U_*)P_0$ and $g_*=F_0^*e$. On the complete original interval $[0,1]$ three spatial resolutions of the moving correction give the following independent material-grid maxima over 88 times. Every maximum occurs at $5/256$.
 
-| Movie and its reference | Relative spectral maximum (ppb) |
-|---|---:|
-| R2195 with its original metric | 1.635641229 |
-| Redesigned sphere with the initial displacement faded in time | 1.572617528 |
-| Add spacing .21 on the new metric | 1.571575453 |
-| Add .105 | 1.567866320 |
-| Add .0525 | 1.565512427 |
+Movie and its reference|Relative spectral maximum (ppb)
+-|-:
+R2195 with its original metric|1.635641229
+Redesigned sphere with the initial displacement faded in time|1.572617528
+Add spacing .21 on the new metric|1.571575453
+Add .105|1.567866320
+Add .0525|1.565512427
 
 **Construction.** At 32 positive design times and twelve material directions on the $(111,79,89,.413)$ grid, find the directional maxima and minima of the original Gram increments. Fit the Gram increment of one physical initial displacement to this interval, including the quadratic term. The three compact Cartesian cardinal cubic grids have spacings $.20,.10,.05$. Freeze their summed field $U_*$. Its position, differential and Hessian bounds are respectively $.275,4.00001,82.899$ in units of $10^{-9}$, with the prescribed exact caps $(40,4,1500)10^{-9}$ enforced by normalization. For $\rho(t)=\max(1-256t,0)^2$ set
 $$

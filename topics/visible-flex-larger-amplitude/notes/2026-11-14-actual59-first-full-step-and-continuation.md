@@ -18,11 +18,11 @@ The actual input observer reports118878 changed words. The accepted maximum is s
 
 Files below are in [the public original trial directory](public-actions-43640772654-1-original576damped/native-original576-damped-chain-original-trial/).
 
-| File | Bytes | SHA256 |
-|---|---:|---|
-| `result.json` |10047|`c0a9b191e843e9036e84707ffa1855d5881dce13e4b71bf94812e9526b59d00e`|
-| `selected-state-checkpoint.json.gz` |1255992|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`|
-| `selected-state.f64le.gz` |954571|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`|
+File|Bytes|SHA256
+-|-:|-
+`result.json`|10047|`c0a9b191e843e9036e84707ffa1855d5881dce13e4b71bf94812e9526b59d00e`
+`selected-state-checkpoint.json.gz`|1255992|`7659016c0218b8c2e9ba220ca81a0b410b7e38005ea609e417b9b534d76c3556`
+`selected-state.f64le.gz`|954571|`8ade070f746caed9a45c582c7485a060e55ee589858f5f88255d8ffd0d9112cb`
 
 The raw selected state is1033984bytes, shape[577,224], SHA `384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03`. Preserve those bytes and signed zeros; do not reconstruct base+delta or project the soft cut/far entries.
 

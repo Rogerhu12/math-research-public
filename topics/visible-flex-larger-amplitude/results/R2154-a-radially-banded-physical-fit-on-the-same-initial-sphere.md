@@ -29,16 +29,16 @@ $$
 
 Use four midpoint-offset probes per radial cell and $3L+5$ midpoint probes in the longitude quadrant, with all chart ends and angular axes added. The held-out test uses six radial probes per cell and $4L+9$ angular probes with offset .237 and both ends. It reconstructs the full two-jet and compares against the initial physical metric. Errors below are maximum relative operator readings in units of $10^{-12}$. Time A is .015225383132953851, the R2142 early peak. Time B is .51953125.
 
-|Time|$n_x,n_y,L$|Baseline|Step 1|Step 3|Step 6|Last peak curvature|
-|---|---|---:|---:|---:|---:|---:|
-|A|90,62,35|2612.105|2298.025|1354.312|934.235|3.00031823|
-|A|140,96,51|2616.833|1351.989|795.641|537.720|3.00045704|
-|A|214,144,70|2615.140|915.758|582.593|425.157|3.00050743|
-|A|276,180,88|2616.488|873.830|546.563|404.471|3.00053318|
-|B|90,62,35|929.276|1070.186|743.644|550.939|2.85073388|
-|B|140,96,51|933.260|888.020|737.861|514.083|2.85066328|
-|B|214,144,70|935.591|1177.739|864.026|546.031|2.85066925|
-|B|276,180,88|933.696|1410.694|916.519|553.609|2.85071538|
+Time|$n_x,n_y,L$|Baseline|Step 1|Step 3|Step 6|Last peak curvature
+-|-|-:|-:|-:|-:|-:
+A|90,62,35|2612.105|2298.025|1354.312|934.235|3.00031823
+A|140,96,51|2616.833|1351.989|795.641|537.720|3.00045704
+A|214,144,70|2615.140|915.758|582.593|425.157|3.00050743
+A|276,180,88|2616.488|873.830|546.563|404.471|3.00053318
+B|90,62,35|929.276|1070.186|743.644|550.939|2.85073388
+B|140,96,51|933.260|888.020|737.861|514.083|2.85066328
+B|214,144,70|935.591|1177.739|864.026|546.031|2.85066925
+B|276,180,88|933.696|1410.694|916.519|553.609|2.85071538
 
 The early residual decreases by a factor exceeding six from the finest baseline. The final-time-B discrepancy is concentrated on the waist at zero angle in the three larger spaces. Its maximum is slightly worse in the last two than in the second. The finest two first-step RMS errors on the training grids also change little in each test. These observations motivate a test of the shared reference-design variables or of new deformation directions. The full angular and time gaps and the solver tolerance remain open here.
 

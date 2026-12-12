@@ -13,11 +13,11 @@
 
 纯字节提取器 `computations/geometry_20261114_cardinal_tail_packet.py` 逐个检查原压缩和解压 SHA256，只复制每个原 512×12 节点数组中角索引 $0,128,256,384$ 的四行，未作 FFT、有限差分、ODE 或新的非平面性判断。数据保存在 `notes/2026-11-14-public-RK48-cardinal-tail-packet/`：
 
-| 文件 | 字节数 | 内容 |
-|---|---:|---|
-| `cardinal-node-rows.f64le.gz` | 2446961 | 9245×4×12 原始 binary64 数据的原字节 |
-| `source-node-index.json.gz` | 1294672 | 每原节点的压缩/原始/四角字节哈希及精确二进半径 |
-| `manifest.json` | 见文件 | 旧 complete、plan、profile、输入哈希和精确端点参数 |
+文件|字节数|内容
+-|-:|-
+`cardinal-node-rows.f64le.gz`|2446961|9245×4×12 原始 binary64 数据的原字节
+`source-node-index.json.gz`|1294672|每原节点的压缩/原始/四角字节哈希及精确二进半径
+`manifest.json`|见文件|旧 complete、plan、profile、输入哈希和精确端点参数
 
 全部原始 9245 个节点均通过字节校验。每文件均小于 5MB。旧目录保持只读。
 

@@ -49,12 +49,12 @@ $$
 $$
 in absolute value. These derivatives were evaluated from the stored three-dimensional position using its Chebyshev and Fourier differentiation matrices. At the pole, $F_q/r$ is obtained from $\partial_qF_r$. The extra times use the single polynomial in time determined by the complete nodal positions. Each such time was also developed independently from the height controls.
 
-| Actual finite input | Radial | Mixed | Angular |
-|---|---:|---:|---:|
-| 13 nodal phases | $7.69\,10^{-12}$ | $5.52\,10^{-12}$ | $1.134\,10^{-9}$ |
-| 12 additional phases | $4.20\,10^{-11}$ | $6.85\,10^{-12}$ | $1.142\,10^{-9}$ |
-| 25 nodal phases | $2.28\,10^{-11}$ | $9.23\,10^{-12}$ | $1.145\,10^{-9}$ |
-| 24 additional phases | $2.38\,10^{-11}$ | $1.01\,10^{-11}$ | $1.145\,10^{-9}$ |
+Actual finite input|Radial|Mixed|Angular
+-|-:|-:|-:
+13 nodal phases|$7.69\,10^{-12}$|$5.52\,10^{-12}$|$1.134\,10^{-9}$
+12 additional phases|$4.20\,10^{-11}$|$6.85\,10^{-12}$|$1.142\,10^{-9}$
+25 nodal phases|$2.28\,10^{-11}$|$9.23\,10^{-12}$|$1.145\,10^{-9}$
+24 additional phases|$2.38\,10^{-11}$|$1.01\,10^{-11}$|$1.145\,10^{-9}$
 
 At half time the high discretization gives a scalar Darboux residual $1.1364\,10^{-6}$ and an actual angular Gram error $1.1380\,10^{-9}$. The signed radial integral explains why the curvature residual and position error have different magnitudes. At both marked ends the reconstructed positions agree with the physical end cap after horizontal pole centering within $1.78\,10^{-15}$ in Euclidean distance. The two normalized derivatives from the radial and angular reconstruction formulas agree with their original end data within $4.22\,10^{-15}$ componentwise.
 

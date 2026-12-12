@@ -15,13 +15,13 @@ $$
 $$
 Then $r_*=\exp(\lim y_n)$ is finite. Choose one fixed smooth step $\chi:[0,1]\to[0,1]$ flat to all orders at its endpoints and strictly between zero and one in its interior. In cell $[y_n,y_{n+1}]$ let $w=c_n W$. In physical order use the following five pieces:
 
-| Width in $y$ | $W$ |
-|---|---|
-| $\eta h_n$ | log-interpolate $1$ to $h_n/a$ |
-| $h_n$ | $h_n/a$ |
-| $\eta h_n$ | log-interpolate $h_n/a$ to $b/h_n$ |
-| $h_n$ | $b/h_n$ |
-| $\eta h_n$ | log-interpolate $b/h_n$ to $1/2$ |
+Width in $y$|$W$
+-|-
+$\eta h_n$|log-interpolate $1$ to $h_n/a$
+$h_n$|$h_n/a$
+$\eta h_n$|log-interpolate $h_n/a$ to $b/h_n$
+$h_n$|$b/h_n$
+$\eta h_n$|log-interpolate $b/h_n$ to $1/2$
 
 A log-interpolation from $u$ to $v$ is $u^{1-\chi(t)}v^{\chi(t)}$ in normalized piece coordinate $t$. End values and all jets agree at each junction. On each cell,
 $$

@@ -31,16 +31,16 @@ $$
 
 以下冻结源逐字不改：
 
-|来源|SHA-256|
-|---|---|
-|`exact_20261114_regularized_block_qr.py`|`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`|
-|`geometry_20261114_full_metric_inequality_correction.py`|`d5e9432e979859ed7d5277452ac058eb93e99da1cae7f96f700f15d7359d919c`|
-|`geometry_20261114_full_metric_projection_warm.py`|`8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0`|
-|`geometry_20261114_twelve_query_projection_warm.py`|`10ed25405930f3775d8fb88f007aa50be4a53f4b3421904be959f1890ed67477`|
-|`geometry_20261114_twelve_query_domain_operator.py`|`6a428d2f8412659cbd318321aa992c3b4565ff41177131a9cc9d268c6fbb7b1f`|
-|`geometry_20261114_fixed_support_halfspaces.py`|`0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68`|
-|`geometry_20261114_constrained_collocation.py`|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`|
-|原完整 FD 消费者 `geometry_20261114_constrained_trust_response.py`|`7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78`|
+来源|SHA-256
+-|-
+`exact_20261114_regularized_block_qr.py`|`596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722`
+`geometry_20261114_full_metric_inequality_correction.py`|`d5e9432e979859ed7d5277452ac058eb93e99da1cae7f96f700f15d7359d919c`
+`geometry_20261114_full_metric_projection_warm.py`|`8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0`
+`geometry_20261114_twelve_query_projection_warm.py`|`10ed25405930f3775d8fb88f007aa50be4a53f4b3421904be959f1890ed67477`
+`geometry_20261114_twelve_query_domain_operator.py`|`6a428d2f8412659cbd318321aa992c3b4565ff41177131a9cc9d268c6fbb7b1f`
+`geometry_20261114_fixed_support_halfspaces.py`|`0c5573ea26d2c69c1a22595e00de9e41b38981793b88f4f52086d7713d111f68`
+`geometry_20261114_constrained_collocation.py`|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`
+原完整 FD 消费者 `geometry_20261114_constrained_trust_response.py`|`7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78`
 
 新入口在导入冻结选择函数之前保存原函数引用，避免包装后的递归。它从已核 SHA 的 `full_metric_projection_warm.main.choose` 抽取**完整原函数正文**，核对包括内部函数在内的 AST 与冻结源逐项相同，再只绑定新的闭包环境。记录正文 SHA 和 AST SHA；不执行旧 producer 的 `main()`，不重新实现或删除其中的 C/H 比较、R265/R267 后验、最终原 $A/B$ 回读和数组保全。
 
@@ -70,17 +70,17 @@ $$
 
 冻结 helper 对 center 的初值恰为原 $z_0$；`started=False` 不把它添加成新的中心基。对活动行的初值为零，冻结 helper 在 `active.append` 和 `basis.add` **之前**检查 `started` 并结束本次增基。因此零初值不会被误当成已求得的行逆。原 C 候选及已经真实得到的有限基保留。失败也不触发第二次 factor 或大预算 PCG 重试。
 
-|选项|默认值及含义|
-|---|---|
-|`--full-h-budget-seconds`|必填，有限正数；完整 H 备选的独立可选工作时间|
-|`--full-h-trial-reserve-seconds`|必填，有限非负数；从原总预算中预留给原回溯及保全|
-|`--full-h-max-active`|32，允许 0–32；活动约束上限|
-|`--full-h-max-products`|1200，保留 helper 的完整 H action 上限；不把 QR 因子运算冒算成这些 action|
-|`--full-h-inner-iterations`|64，保留原 helper 接口范围；QR 实现明确不使用 PCG 迭代次数|
-|`--full-h-inner-relative-tolerance`|$10^{-8}$，原残差的内部诊断标签|
-|`--full-h-dual-sweeps`|200，有限子空间 dual 扫描预算|
-|`--qr-column-preconditioner`|`none`；另可显式选 `original-C`|
-|`--qr-store-factors`|默认关闭；开启才把完整因子保存在独立 artifact 子目录|
+选项|默认值及含义
+-|-
+`--full-h-budget-seconds`|必填，有限正数；完整 H 备选的独立可选工作时间
+`--full-h-trial-reserve-seconds`|必填，有限非负数；从原总预算中预留给原回溯及保全
+`--full-h-max-active`|32，允许 0–32；活动约束上限
+`--full-h-max-products`|1200，保留 helper 的完整 H action 上限；不把 QR 因子运算冒算成这些 action
+`--full-h-inner-iterations`|64，保留原 helper 接口范围；QR 实现明确不使用 PCG 迭代次数
+`--full-h-inner-relative-tolerance`|$10^{-8}$，原残差的内部诊断标签
+`--full-h-dual-sweeps`|200，有限子空间 dual 扫描预算
+`--qr-column-preconditioner`|`none`；另可显式选 `original-C`
+`--qr-store-factors`|默认关闭；开启才把完整因子保存在独立 artifact 子目录
 
 有效 H 截止时间仍使用冻结选择器的
 

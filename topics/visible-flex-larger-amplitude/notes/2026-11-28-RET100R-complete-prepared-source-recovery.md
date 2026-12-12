@@ -28,10 +28,10 @@ node computations/reproduce_ret100r_prepared_sources.mjs TOPIC_DIR OUTPUT_TOPIC_
 
 较早注册表只出现以下两个**必须保留的历史 JSON 编辑文本**：
 
-| 文件 | 允许的字面值所在字段 |
-|---|---|
-| `ret100h-run09-whole-branch-parameter-edits.json`，Git `fbe6bb145911f1aacf7ee6f6c95f8f9da625d3ee` | `/rows/0/2/1/runtime_source_roles/1/{analytic_J3_binding,envelope_transfer,geometry,independent_envelope_memory,root_packets}/1/0` 五项；`/rows/0/2/1/steps/1/1/2/1/script/1` 一项 |
-| `ret100h-run10-whole-branch-parameter-edits.json`，Git `8877fa8e147e0648482618fc7dd0b689cbf45b5c` | `/rows/{0,3}/2/1/steps/1/1/2/1/script/1` 两项 |
+文件|允许的字面值所在字段
+-|-
+`ret100h-run09-whole-branch-parameter-edits.json`，Git `fbe6bb145911f1aacf7ee6f6c95f8f9da625d3ee`|`/rows/0/2/1/runtime_source_roles/1/{analytic_J3_binding,envelope_transfer,geometry,independent_envelope_memory,root_packets}/1/0` 五项；`/rows/0/2/1/steps/1/1/2/1/script/1` 一项
+`ret100h-run10-whole-branch-parameter-edits.json`，Git `8877fa8e147e0648482618fc7dd0b689cbf45b5c`|`/rows/{0,3}/2/1/steps/1/1/2/1/script/1` 两项
 
 这些是原参数值本身，不是 RET100H 参数恢复器的文件读取依赖。原参数恢复器仍读取其未变的完整 JSON 父和完整编辑文件；要运行对应的已准备 Python 变体时，先按上面的普通 RET100R 入口恢复完整 Python 文件。没有删除活输入、恢复父或唯一检查点。
 

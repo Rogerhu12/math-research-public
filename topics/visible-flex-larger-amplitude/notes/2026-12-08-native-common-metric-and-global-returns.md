@@ -10,16 +10,16 @@ The full cold chain ran13 receiver stages,10 gauss,10 weak,304-control12 collar 
 
 The new A/B training loss changed .003069171783315186 to .0026997508670759543. Its independent world, relative to its own true initial metric, has:
 
-|Quantity|Actual returned value|
-|---|---:|
-|Initial diameter \(D_0\)|4.9247879412143964|
-|Worst relative Gram, phase5/16|.07411253049601631|
-|Worst Gauss comparison|2.343316232000801|
-|Largest actual \(C(t)D_0\), phase1|10.218734583904789|
-|Initial metric-speed maximum|.4965066937830101|
-|Final relative area change|−.049348843024862823|
-|Final relative signed-volume change|−.0535990819520098|
-|Minimum sampled world Gram determinant|1.2891838097649437|
+Quantity|Actual returned value
+-|-:
+Initial diameter \(D_0\)|4.9247879412143964
+Worst relative Gram, phase5/16|.07411253049601631
+Worst Gauss comparison|2.343316232000801
+Largest actual \(C(t)D_0\), phase1|10.218734583904789
+Initial metric-speed maximum|.4965066937830101
+Final relative area change|−.049348843024862823
+Final relative signed-volume change|−.0535990819520098
+Minimum sampled world Gram determinant|1.2891838097649437
 
 The sampled area determinants are positive; this is not a global embedding/reach proof. The world fails both common-metric and curvature requirements. Its optimizer loss is not a theorem about the exact equation.
 
@@ -37,12 +37,12 @@ For the smooth-clock total-H necessary condition, the two full cap phase-\(\pi/3
 
 The first/second annulus solve fitted at40×32 and independently evaluated at72×64. Its conformal frontend is not yet accurate:
 
-|Frontend quantity|40×32|72×64|
-|---|---:|---:|
-|Relative orthogonality error|.034639670794846596|.04375485282972552|
-|Relative conformal diagonal error|.014724658545507257|.0063135013545801985|
-|Baseline Hopf-mode difference|.08993774281102854|.02851750079508665|
-|Baseline cap mismatch|.03033832233406987|.003751834305474988|
+Frontend quantity|40×32|72×64
+-|-:|-:
+Relative orthogonality error|.034639670794846596|.04375485282972552
+Relative conformal diagonal error|.014724658545507257|.0063135013545801985
+Baseline Hopf-mode difference|.08993774281102854|.02851750079508665
+Baseline cap mismatch|.03033832233406987|.003751834305474988
 
 The actual input is nonradial. A small linear-system solve residual does not make this reconstructed chart conformal. In particular the orthogonality error increases here. These residuals cannot establish any geometric nonexistence theorem.
 

@@ -8,11 +8,11 @@
 
 新源为 [so3_integral_qr_coordinates.py](../scripts/resume_20261126/so3_integral_qr_coordinates.py)，24980 B，完整 SHA256 为 49a1701f0ee63cc0d0c539b1f438f964e0ff564e61a0718c8bbdf703b9839594。它只接受以下两个完整、未换标签的物理 operator：
 
-| 实际物理源 | 完整 SHA256 |
-| --- | --- |
-| so3_closed_meridian_operator.py | 234ac8db3ebc34fc1c146c56bec810f1c777cf6e2689858c7234124eece7ea42 |
-| so3_axisymmetric_meridian_operator.py | 7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf |
-| 原完整 Hermite 核 gauss_observed_closed_gram.py | 26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d |
+实际物理源|完整 SHA256
+-|-
+so3_closed_meridian_operator.py|234ac8db3ebc34fc1c146c56bec810f1c777cf6e2689858c7234124eece7ea42
+so3_axisymmetric_meridian_operator.py|7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf
+原完整 Hermite 核 gauss_observed_closed_gram.py|26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d
 
 两个 operator 的原 RotationH2Coordinates 整个类 AST 相同。新类不会实例化旧因子，也不改写旧物理类、_parent、场、J/J* 或缓存；它核实际类所属模块的完整字节、该模块原坐标类的三方法代码来源、q.model 的 schema/source/canonical identity 和真实 Hermite 函数身份。
 

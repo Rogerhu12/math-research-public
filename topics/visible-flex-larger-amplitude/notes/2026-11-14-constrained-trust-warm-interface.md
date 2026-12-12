@@ -66,11 +66,11 @@ python geometry_20261114_constrained_trust_response.py \
 
 ## 本次源与执行绑定
 
-| 新源 | SHA256 |
-|---|---|
-| constrained_collocation | `70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8` |
-| constrained_trust_warm | `5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2` |
-| constrained_trust_response | `7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78` |
+新源|SHA256
+-|-
+constrained_collocation|`70ad9123d414d2e46851812105759ff26f62946bf7c865b17b3386915c3a86f8`
+constrained_trust_warm|`5378b7d732dc768f154849a1138ea59a2571f1128cc507932d38d4f8bfb115f2`
+constrained_trust_response|`7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78`
 
 完整有限代数的证明见 [R256](../results/R256-exact-constraint-collocation-and-damped-descent.md)。共享workflow从真实状态文件读取最新warm并核SHA，再接真实FD/原fullDN/after_accept/R249。publisher的非快进去掉旧30次截断，按用户要求立即pull/rebase/普通push至成功；其他Git错误或README变化明确报告并保全原件，不强推。
 

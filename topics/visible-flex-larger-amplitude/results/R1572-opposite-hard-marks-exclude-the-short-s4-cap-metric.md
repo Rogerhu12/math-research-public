@@ -43,11 +43,11 @@ These coordinates use the frozen parent axes. The original frozen graph has $g_x
 
 For the stated material angle the parent arc upper bound is $.561556$. The replacement adds at most $.005168$. Using the unrounded intermediate bounds gives the true limiting mixed route length $<.566723$. The three true final radii, obtained from separate enclosed endpoint roots, give the following margins. Each is the radius less this same initial upper length.
 
-| Hard time | Horizontal radius lower bound | Excess per path lower bound |
-|---|---:|---:|
-| $3/8$ | $.6637249$ | $.09700$ |
-| $5/8$ | $.7526780$ | $.18595$ |
-| $7/8$ | $.7976816$ | $.23095$ |
+Hard time|Horizontal radius lower bound|Excess per path lower bound
+-|-:|-:
+$3/8$|$.6637249$|$.09700$
+$5/8$|$.7526780$|$.18595$
+$7/8$|$.7976816$|$.23095$
 
 The coarser original word independently gives a positive sign at all three times. The complete two-word receipt covers seven angular marks at each of the three times, all with a strict positive sign. One opposite pair suffices here.
 

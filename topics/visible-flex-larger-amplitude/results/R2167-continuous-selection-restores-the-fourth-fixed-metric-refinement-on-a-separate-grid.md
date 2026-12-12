@@ -24,11 +24,11 @@ All scores, gains and weights in the exact mathematical definition are continuou
 
 The probe grid uses 99 shoulder, 67 disk and 73 quarter-longitude coordinates. The separate grid uses 203, 141 and 157; its interior nodes have offset .341 instead of the probe offset .5. Both include the chart ends, poles, waist and quarter-angle axes. The common time list contains the 257 phases $j/256$, the three R2142 slab peak times, and the three R2146 between-node peaks. At each held-out phase the probe grid determines the weights, then the held-out material grid evaluates the actual nonlinear discrepancy. Curvature was measured on that same held-out grid.
 
-| Movie or gain exponent | Largest measured relative spectral error | Time of peak | Largest measured absolute principal curvature |
-|---|---:|---:|---:|
-| Uncorrected R2151 fine movie | $2.609589667\cdot10^{-9}$ | .015225383132953851 | 3.009987955 |
-| $h=2$ | $1.723998042\cdot10^{-9}$ | .01953125 | 3.009982595 |
-| $h=6$ | $1.681570657\cdot10^{-9}$ | .01953125 | 3.009982443 |
+Movie or gain exponent|Largest measured relative spectral error|Time of peak|Largest measured absolute principal curvature
+-|-:|-:|-:
+Uncorrected R2151 fine movie|$2.609589667\cdot10^{-9}$|.015225383132953851|3.009987955
+$h=2$|$1.723998042\cdot10^{-9}$|.01953125|3.009982595
+$h=6$|$1.681570657\cdot10^{-9}$|.01953125|3.009982443
 
 The $h=6$ peak is on the shoulder near $x=1.24879906833,\ q=0$. On the audit grid the $h=6$ maximum position correction from the third-level film was $3.561\cdot10^{-7}$; the maxima of the changes of its two physical tangent rows were $3.516\cdot10^{-6}$ and $1.120\cdot10^{-5}$. These are sample measurements. They do not enclose the spatial gaps or prove the all-time curvature bound.
 

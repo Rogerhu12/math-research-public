@@ -4,10 +4,10 @@
 
 ## 1. 独立文件与冻结身份
 
-| 文件 | 字节数 | SHA256 |
-| --- | ---: | --- |
-| `computations/geometry_20261114_native_correction_capture.py` | 16,326 | `0b49f14218e4d62f0b18d77dd3fa8aee1cb6225f84d92bb81dace173cf74dcc0` |
-| `computations/geometry_20261114_native_correction_capture_hook.mjs` | 45,141 | `b20aee4da9b9dd927a2d78c6691739508798c81e73501b31e14a43ad55b64d30` |
+文件|字节数|SHA256
+-|-:|-
+`computations/geometry_20261114_native_correction_capture.py`|16,326|`0b49f14218e4d62f0b18d77dd3fa8aee1cb6225f84d92bb81dace173cf74dcc0`
+`computations/geometry_20261114_native_correction_capture_hook.mjs`|45,141|`b20aee4da9b9dd927a2d78c6691739508798c81e73501b31e14a43ad55b64d30`
 
 不修改 actual25 的 launcher/hook、v3 initializer/probe、原 TailClient、原 frozen worker、原 engine/core 或任何数学输入。新 Python 复用原 25 launcher 已冻结的纯身份验证函数，并逐字检查其 SHA `afa2588db686ba54b3e434e0ddf40503a74061ecd5fa389dbb41ced7a0b085c7`。
 

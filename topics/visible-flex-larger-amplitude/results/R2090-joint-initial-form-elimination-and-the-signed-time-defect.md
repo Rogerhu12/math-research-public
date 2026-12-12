@@ -22,19 +22,19 @@ This follows by substitution in each noninitial block. It computes the damped jo
 
 Run 48804447363 at 37c21075bcd6eec9c24edff10051a6b1c772b0ee. Use [the producer](../scripts/r2090/source.py) with the same inputs and environment as R2054 except for its section 0 archive and three BLAS threads, WORD 0 and PART waist.
 
-| Section | $D,M,K$ | Shoulder, disk, quarter | $n$ | $\eta$ ppm | Accepted |
-|---|---|---|---|---|---|
-|0|23,21,11|49,32,33|14|2|122|
-|1|24,21,13|52,35,34|21|1|85|
-|2|28,25,14|59,39,39|15|1.5|76|
+Section|$D,M,K$|Shoulder, disk, quarter|$n$|$\eta$ ppm|Accepted
+-|-|-|-|-|-
+0|23,21,11|49,32,33|14|2|122
+1|24,21,13|52,35,34|21|1|85
+2|28,25,14|59,39,39|15|1.5|76
 
 Use 121 shoulder and 63 disk radii, 288 full angles, $32n+1$ cosine times and $6n+1$ equally spaced times. The second time grid supplies curvature, chords and initial diameters in the table. In section 0 the exact middle time is a solve node. Its measured operator error is 3.1284 ppm and the last time gives 4.3334 ppm. The peak on the cosine test at time .444018, near the waist at $x=.019699$, gives 69.0793 ppm. For section 2 the last time gives only 1.0644 ppm but the peak near time .29663 is ten ppm. Section 1 gives the best whole-path sample and still fails. All stated times are rounded. These comparisons motivate controlling the high time coefficients of the physical trajectory.
 
-|Section|Operator ppm, cosine grid|Operator ppm, uniform grid|Initial diameter|First and last half-chord|Largest curvature|
-|---|---|---|---|---|---|
-|0|69.07932|68.80104|3.3055859|1.37513238, 0.71013242|3.002183|
-|1|7.42278|7.35542|3.3054151|1.37513237, 0.71013244|2.995609|
-|2|10.07360|10.00730|3.3050629|1.37513239, 0.71013241|3.013450|
+Section|Operator ppm, cosine grid|Operator ppm, uniform grid|Initial diameter|First and last half-chord|Largest curvature
+-|-|-|-|-|-
+0|69.07932|68.80104|3.3055859|1.37513238, 0.71013242|3.002183
+1|7.42278|7.35542|3.3054151|1.37513237, 0.71013244|2.995609
+2|10.07360|10.00730|3.3050629|1.37513239, 0.71013241|3.013450
 
 Uncommitted output archives in table order. Each line gives the Actions artifact, accepted updates and ZIP SHA256.
 

@@ -5,11 +5,11 @@
 
 ## 1. 文件与不变的有限问题
 
-| 新源 | SHA-256 |
-|---|---|
-| `computations/geometry_20261114_same_metric_physical_response.py` | `ddefb80f40e1014bda90def8715138c0e3e21030bfed38691395aaa074017229` |
-| `computations/geometry_20261114_same_metric_physical_full_dn.py` | `ea8c95192d3271175d9faeb16081cc535974d3a6b76e1ac41e1354c0a61e4f6e` |
-| `computations/geometry_20261114_same_metric_physical_after_accept.py` | `62002f64530a4d1ef81ef24fe0f4b485e02909b2de868529d96d3d7c80fa9e09` |
+新源|SHA-256
+-|-
+`computations/geometry_20261114_same_metric_physical_response.py`|`ddefb80f40e1014bda90def8715138c0e3e21030bfed38691395aaa074017229`
+`computations/geometry_20261114_same_metric_physical_full_dn.py`|`ea8c95192d3271175d9faeb16081cc535974d3a6b76e1ac41e1354c0a61e4f6e`
+`computations/geometry_20261114_same_metric_physical_after_accept.py`|`62002f64530a4d1ef81ef24fe0f4b485e02909b2de868529d96d3d7c80fa9e09`
 
 入口调用原 `same_metric_prepare.validate_parent`，要求 parent 的真实 success/status、完整 RMS/BC、physical frozen RMS、对应完整最终 tail audit 与原 input-config SHA。另要求 parent 明确属于 `physical-phi-complete-DN-v1`，不把旧 Rθ 接受改称 Rφ 接受。prepared 的全状态、parent binding、完整标量规范、原 accepted96 来源和原 port 全部绑定。
 

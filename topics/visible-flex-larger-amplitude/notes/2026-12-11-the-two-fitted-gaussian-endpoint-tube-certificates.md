@@ -43,15 +43,15 @@ Native run 48747013696. Trigger `045b2ae655ac952bf9b83b424b30ef0a39e9c724`. Prod
 
 The original run stopped at the first polar station, where a literal integer entered the inherited directed geometry finite check. It left no persisted compact state and no artifact. Reconstruct its entire original source package from `scripts/r1840/gaussian-endpoint-transfer-source.json` by deleting the four successive source lines beginning `# The original polar angular basis` through `old.finite=lambda`, inclusive, and replacing `checks.append([low,high,num,leaves,nr,dep]);print("COMPLETED_TUBE_REGION",word,checks[-1],flush=True)` by `checks.append([low,high,num,leaves,nr,dep])`. Encode the original single-member JSON object in UTF-8 with compact separators and no final newline. Its Git blob is `9d08b251f7edd441010cd46f20cf00ada43ac377` (5225 bytes). The replacement run uses its complete corrected source (5580 bytes). It reached both polar ranges and the limiting interval. In its original compact test the stronger sufficient pair of unboosted inequalities left 271 and 187 meridian cells unresolved. The output retained the first 50 examples per word and the total counts. The new full-matrix calculation evaluates the actual two boosted shape tensors on the compact interval only, with independent decisions for central star projection, both signed offsets and focal radius. No polar region was recomputed by this last budget.
 
-|Word|Compact range|Number of accepted positive-projection tests|Number of accepted offset tests|Number of accepted focal tests|Unresolved|
-|---:|---|---:|---:|---:|---:|
-|0|0 to 1|8192|11240|39054|0|
-|0|1 to 2|8192|29052|55992|0|
-|0|2 to 3|8192|10200|42254|0|
-|0|3 to 4|8192|8192|27464|0|
-|2|0 to 1|8192|11080|38578|0|
-|2|1 to 2|8192|28718|54934|0|
-|2|2 to 3|8192|10136|41266|0|
-|2|3 to 4|8192|8192|27024|0|
+Word|Compact range|Number of accepted positive-projection tests|Number of accepted offset tests|Number of accepted focal tests|Unresolved
+-:|-|-:|-:|-:|-:
+0|0 to 1|8192|11240|39054|0
+0|1 to 2|8192|29052|55992|0
+0|2 to 3|8192|10200|42254|0
+0|3 to 4|8192|8192|27464|0
+2|0 to 1|8192|11080|38578|0
+2|1 to 2|8192|28718|54934|0
+2|2 to 3|8192|10136|41266|0
+2|3 to 4|8192|8192|27024|0
 
 All finite tests used Arb point endpoints and closed ranges, with the actual binary64 matrix enclosed entry by entry. Native package pins and the immutable scalar outputs contain the complete tail and per-side diagnostics.

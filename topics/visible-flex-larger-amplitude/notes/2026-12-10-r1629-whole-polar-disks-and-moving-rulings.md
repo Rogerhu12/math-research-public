@@ -13,13 +13,13 @@ The integral around one period $2\pi p$ vanishes: the vertical component is odd 
 
 Two more polar disks use this actual nonradial rim, with developed inner half-widths $.055,.145$. The complete oblique field is used in a clamped-radius lift whose first two derivatives at the rim are $1,0$. This preserves the full physical two-jet while freeing all the interior disk coefficients. The five independent terminal values are:
 
-|Actual polar disk|Radial orders, maximal angular order|Steps at each of four nonzero phases|Maximum Gram entry|Maximum absolute principal curvature|
-|---|---:|---:|---:|---:|
-|Broad window, light curvature weight|5,7|17|.045015|1.59706|
-|Broad, intermediate|7,9|23|.044439|1.15127|
-|Broad, stronger|8,11|29|.058800|1.04349|
-|Oblique, inner $.055$|7,9|23|.285956|7.28599|
-|Oblique, inner $.145$|8,11|29|.270233|.95274|
+Actual polar disk|Radial orders, maximal angular order|Steps at each of four nonzero phases|Maximum Gram entry|Maximum absolute principal curvature
+-|-:|-:|-:|-:
+Broad window, light curvature weight|5,7|17|.045015|1.59706
+Broad, intermediate|7,9|23|.044439|1.15127
+Broad, stronger|8,11|29|.058800|1.04349
+Oblique, inner $.055$|7,9|23|.285956|7.28599
+Oblique, inner $.145$|8,11|29|.270233|.95274
 
 All $25$ independent phase scores and the finite coefficient arrays are in the [five solver jobs of the original run](https://github.com/Rogerhu12/math-research-public/actions/runs/48617647947). The three broad-window terminal shapes also face the separate exact regularity constraint in R1629. Neither a nondegenerate sampled metric nor a small local curvature alone supplies the actual common metric.
 

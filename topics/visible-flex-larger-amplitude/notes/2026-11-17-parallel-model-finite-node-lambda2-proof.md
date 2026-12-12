@@ -24,10 +24,10 @@ $$D=G-A^2\rho^2,\quad R=AG_s-2A'G,\quad S=AR_s-3A'R.$$
 
 对每个构造节点，$D/\rho,R/\rho,S/\rho$ 都是径向多项式。先对这三者逐系数作有限有向平均，再取 Bernstein 凸包，得到 $m_D,m_R,m_S$；另外对 $D/\rho^2,R/\rho,S/\rho$ 逐节点取 Bernstein 凸包得到 $D_*,R_*,S_*$。相应的径向最高次数为：
 
-| 标量段 | $D$ | $R$ | $S$ |
-|---|---:|---:|---:|
-| 旧精确五次 | 10 | 14 | 18 |
-| pulse 三次 Taylor | 10 | 12 | 14 |
+标量段|$D$|$R$|$S$
+-|-:|-:|-:
+旧精确五次|10|14|18
+pulse 三次 Taylor|10|12|14
 
 因这些量仅用于有限平均，每个节点上统一的
 $U=D_*/A_-^2<1$ 已足够。令
@@ -72,11 +72,11 @@ $\Lambda=1/h$ 和 $\beta=a/A$ 的全部乘积项、$a-A$ 的 0/1/2 阶 Taylor �
 
 新源 SHA256：`e6ddb8c54093b27b03984dac56f86c2864dac0d167c74f133600d50533427927`。
 
-| 仓库外报告 | SHA256 |
-|---|---|
-| `parallel-model-pulse-lambda2-nodes-cell458.json` | `dcee02943ade86bfd901a683d770624175479f676e440a2e6bd8c942ec9af44d` |
-| `parallel-model-pulse-lambda2-nodes-cell817-before.json` | `c032f182eda7a59d597d6850df684dad417a1cf7f2b1a3b8b76e5753c1c98372` |
-| `parallel-model-pulse-lambda2-nodes-cell817-after.json` | `c2cc44297a9af8b2e700b2b774a40969ccb5c5189e335bca9689cbac42f31453` |
+仓库外报告|SHA256
+-|-
+`parallel-model-pulse-lambda2-nodes-cell458.json`|`dcee02943ade86bfd901a683d770624175479f676e440a2e6bd8c942ec9af44d`
+`parallel-model-pulse-lambda2-nodes-cell817-before.json`|`c032f182eda7a59d597d6850df684dad417a1cf7f2b1a3b8b76e5753c1c98372`
+`parallel-model-pulse-lambda2-nodes-cell817-after.json`|`c2cc44297a9af8b2e700b2b774a40969ccb5c5189e335bca9689cbac42f31453`
 
 从仓库根执行，`WORK` 为仓库外工作目录。复用 R637/R641 的完整固定基场重现配方。旧比较报告可由 R643 §6 的冻结伴随源再生；省略 `--reference` 只去掉比较元数据，不改变新界的计算。
 

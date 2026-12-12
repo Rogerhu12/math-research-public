@@ -2,10 +2,10 @@
 
 **Computer-assisted proof.** For each of the nine R2261 fields (three nonuniform spatial spaces and three temporal interpolants per space), the signed Cartesian derivatives and second derivatives are enclosed on the entire material sphere and time interval. On the shoulder use its flat material coordinates; on the disk use an orthonormal flat polar frame including its directional limits at the pole. The table rounds upward over all nine fields. The differential column bounds its Frobenius norm. The second-derivative columns give the maximum absolute individual Cartesian component.
 
-| Chart | Differential | $rr$ | $rq$ | $qq$ |
-|---|---:|---:|---:|---:|
-| Shoulder | .000001274 | .000007969 | .000009203 | .000034524 |
-| Disk | .000007740 | .000928682 | .000139291 | .001415510 |
+Chart|Differential|$rr$|$rq$|$qq$
+-|-:|-:|-:|-:
+Shoulder|.000001274|.000007969|.000009203|.000034524
+Disk|.000007740|.000928682|.000139291|.001415510
 
 The material derivative bounds give $|V|<.000061920$ for each of the nine actual positions relative to the uncorrected position. At the waist the vertical component vanishes and opposite longitudes have opposite horizontal vectors. Integrating the angular derivative over a half circle bounds the waist norm by $\pi/2$ times the differential bound. Continuing at fixed longitude along the material meridian costs at most $X+R<6$ further units of the derivative bound, as in R2175.
 

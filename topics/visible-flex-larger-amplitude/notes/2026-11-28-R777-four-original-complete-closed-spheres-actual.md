@@ -4,12 +4,12 @@ Public Actions run [46179547740/1, job 141085767161](https://github.com/Rogerhu1
 
 The twelve whole reports each contain seven fitted phases, their six material-time interpolants, the real independent chart rereads, coefficient identities and both end results. The twelve independent physical guide reports and the six additional independent cap-restoration reports each contain 13 phases. At the finest physical level and true phase .90 the four whole solutions gave the following values.
 
-|Family|Maximum relative Gram|Maximum absolute principal curvature|Minimum support|Pre-roll chord minus original path|Sampled held distance|
-|---|---:|---:|---:|---:|---:|
-|balanced-restored|19.852382287757784|364227.18636703544|-2.5429396617860847|+0.8507279523071425|1.1411842997635946|
-|balanced-retained|2.73357695961167|675204.1155553507|-2.4953927962909295|+0.17322227566818643|1.518826482806015|
-|pair-restored|20.58844350581844|46421.130151687525|-2.5195987962275064|+0.8676785239266998|1.1411844064036358|
-|pair-retained|2.7812563208427394|210173.94255313842|-2.4511725616607136|+0.17076512556607853|1.5317467171688515|
+Family|Maximum relative Gram|Maximum absolute principal curvature|Minimum support|Pre-roll chord minus original path|Sampled held distance
+-|-:|-:|-:|-:|-:
+balanced-restored|19.852382287757784|364227.18636703544|-2.5429396617860847|+0.8507279523071425|1.1411842997635946
+balanced-retained|2.73357695961167|675204.1155553507|-2.4953927962909295|+0.17322227566818643|1.518826482806015
+pair-restored|20.58844350581844|46421.130151687525|-2.5195987962275064|+0.8676785239266998|1.1411844064036358
+pair-retained|2.7812563208427394|210173.94255313842|-2.4511725616607136|+0.17076512556607853|1.5317467171688515
 
 The finest largest relative Gram occurred on the negative pre-roll for both restored families and on the primary cylinder for both retained families. The curvature peak was on the positive pre-roll in balanced-restored, cylinder in balanced-retained, negative pre-roll in pair-restored and positive round band in pair-retained. The restored balanced level sequence for the final Gram was 19.85242724, 19.85242382, 19.85238229; the corresponding pair sequence was 20.58850248, 20.58850278, 20.58844351. The retained sequences were 10.28149377, 14.54632563, 2.73357696 and 10.45899148, 11.68375434, 2.78125632 respectively. These complete fixed candidates fail the stated whole metric tolerance and the independent endpoint chord condition. Their large actual curvature prices preclude interpreting them as successful global thickness certificates.
 

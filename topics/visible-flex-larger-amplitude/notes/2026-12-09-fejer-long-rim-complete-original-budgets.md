@@ -4,11 +4,11 @@
 
 The full source is [fejer_complete_rim_diagnostic.js](../scripts/fejer_complete_rim_diagnostic.js), SHA256604248ee5b088d967e1b4c855be95f7c8a88bf3630d4c390b1d04f2422ec998f. Its generate body is the original pure module ff38927358dc82548989fb941a88929533cf6a21; the added CLI reproduces all three declared new budgets. It fixes c=.658,r0=1 and the same complete Fejér tangent angle, integrates all14 Gauss/Codazzi and Cartesian fields with RK4, and forms the final-circle Cartesian angular derivatives with its recorded eighth-order stencil. It does not consume a saved field or fitted output.
 
-| Q | RK4 steps | s | Final relative Gram | Final Cartesian curvature diagnostic | Final support | Final maximum norm |
-|---:|---:|---:|---:|---:|---:|---:|
-|192|600|.95|3.843382456736322e−8|1.8809473003425001|.1005195105680804|1.6854982850092928|
-|384|1200|.95|1.6944561813358642e−10|1.8809473046896263|.10051951101008372|1.685498284965078|
-|768|2400|.95|1.56164956421849e−12|1.88094730490695|.10051951101211642|1.6854982849649134|
+Q|RK4 steps|s|Final relative Gram|Final Cartesian curvature diagnostic|Final support|Final maximum norm
+-:|-:|-:|-:|-:|-:|-:
+192|600|.95|3.843382456736322e−8|1.8809473003425001|.1005195105680804|1.6854982850092928
+384|1200|.95|1.6944561813358642e−10|1.8809473046896263|.10051951101008372|1.685498284965078
+768|2400|.95|1.56164956421849e−12|1.88094730490695|.10051951101211642|1.6854982849649134
 
 All three original budgets completed in full. No earlier R1457 or agent budget was rerun or substituted. The values describe their last material circle, not maxima over intermediate radii.
 

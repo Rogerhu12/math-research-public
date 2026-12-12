@@ -62,12 +62,12 @@ checkpoint 恢复。它们没有可恢复的实际证据，不能填成零，也
 终点与半径载体，以及原符号标量身份。完整 field binding 还包含四个实际
 数学依赖的 SHA256：
 
-| 角色 | 源文件 |
-| --- | --- |
-| 原完整几何 | `scripts/resume_20261120/fullclosed_geometry_interval.py` |
-| 向外 IEEE 运算 | `scripts/parallel_20261117_arclength_interval_positive.py` |
-| 同一准确径向场 | `scripts/resume_20261120/fullclosed_C0_difference_interval.py` |
-| 完整 Laurent 角核 | `scripts/resume_20261120/fullclosed_C1_support_transfer.py` |
+角色|源文件
+-|-
+原完整几何|`scripts/resume_20261120/fullclosed_geometry_interval.py`
+向外 IEEE 运算|`scripts/parallel_20261117_arclength_interval_positive.py`
+同一准确径向场|`scripts/resume_20261120/fullclosed_C0_difference_interval.py`
+完整 Laurent 角核|`scripts/resume_20261120/fullclosed_C1_support_transfer.py`
 
 这些依赖由冻结 R670 上下文按其既有固定源 SHA 检查。可选 first geometry
 必须是同一实际 bundle/node、全部原胞完整覆盖的 eaa 报告；它的实际文件

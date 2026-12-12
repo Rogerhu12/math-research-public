@@ -4,14 +4,14 @@ The two-wave positions in R2238 and R2242 have been evaluated on six patches of 
 
 All numbers below refer to the same original time-zero metric. The first column of errors is for the compressed position before inserting the waves. The next column uses the entire fast phase torus at the centre. The last error uses five material locations on the constant-amplitude plateau, including its centre, and the entire fast torus at each location. Gram errors are in ppb ($1\ \mathrm{ppb}=10^{-9}$).
 
-| Time | Material centre $(x,q)$ | $h$ | Before, centre | Centre, all phases | Maximum $\lvert\kappa\rvert$, centre | Five locations, all phases |
-|---|---|---:|---:|---:|---:|---:|
-|.0166015625|(1.421003,.050546)|.000100|.894825|.005851|2.529|.533113|
-|.0166015625|(1.317888,.050546)|.000075|.884391|.003491|2.702|.571326|
-|.0199404296875|(1.476850,.050546)|.000100|.667842|.005039|2.493|.344026|
-|.0199404296875|(1.411887,.246066)|.000050|.661993|.001055|2.386|.236414|
-|.443359375|(.106340,.828061)|.000160|1.046482|.010551|1.792|.433973|
-|.443359375|(.575445,.639026)|.000050|.626027|.002170|2.853|.254876|
+Time|Material centre $(x,q)$|$h$|Before, centre|Centre, all phases|Maximum $\lvert\kappa\rvert$, centre|Five locations, all phases
+-|-|-:|-:|-:|-:|-:
+.0166015625|(1.421003,.050546)|.000100|.894825|.005851|2.529|.533113
+.0166015625|(1.317888,.050546)|.000075|.884391|.003491|2.702|.571326
+.0199404296875|(1.476850,.050546)|.000100|.667842|.005039|2.493|.344026
+.0199404296875|(1.411887,.246066)|.000050|.661993|.001055|2.386|.236414
+.443359375|(.106340,.828061)|.000160|1.046482|.010551|1.792|.433973
+.443359375|(.575445,.639026)|.000050|.626027|.002170|2.853|.254876
 
 For each patch choose $F=(1-\eta)F_t$, with $\eta=\max(0,\lambda_{\max}(g_t-g_0;g_0)/2)+.025\,10^{-9}$ at its centre. Diagonalize the true second form relative to $g_F$, use the two asymptotic coordinates frozen at this point, and solve for one normal offset and two strictly positive squared amplitudes. The physical update is $f\chi^2 n+h^2Wn+h^3Z^iF_i$, with the mixed-wave correction $Z$ in R2238. The child material rectangle lies inside one original polynomial piece. The cutoff $\chi$ is a smooth compactly supported function in the rectangle. Thus for each section these are genuine maps on the original closed material sphere.
 

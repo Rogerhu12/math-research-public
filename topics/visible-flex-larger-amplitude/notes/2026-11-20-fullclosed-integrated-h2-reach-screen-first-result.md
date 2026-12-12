@@ -26,14 +26,14 @@ One BLAS thread, one declared direction, up to256 LSMR iterations, mu=.005, atol
 
 The 256-iteration LSMR solve returns stop7 (the declared inner budget). Its full nonlinear alpha=1 trial passes all declared numerical conditions on the first attempt.
 
-| Quantity | Actual parent | Actual accepted full step |
-|---|---:|---:|
-| Complete Frobenius SSE | 6430.55548312496 | 1277.0304067322386 |
-| Maximum relative Gram | .586426369922 | .33329462549082134 |
-| Maximum sampled absolute principal curvature | 7.211250722623923 | 7.958664294054591 |
-| Reflected-body diameter point lower bound | 4.0693862363269195 | 4.065057941959583 |
-| Necessary reach product .03 D_lb K | .8803609331204504 | .9705729448781031 |
-| H | 1.9392157715615652 | 1.939617501351516 |
+Quantity|Actual parent|Actual accepted full step
+-|-:|-:
+Complete Frobenius SSE|6430.55548312496|1277.0304067322386
+Maximum relative Gram|.586426369922|.33329462549082134
+Maximum sampled absolute principal curvature|7.211250722623923|7.958664294054591
+Reflected-body diameter point lower bound|4.0693862363269195|4.065057941959583
+Necessary reach product .03 D_lb K|.8803609331204504|.9705729448781031
+H|1.9392157715615652|1.939617501351516
 
 The accepted dynamic numerical curvature cap is8.03596581723495. The minimum relative metric determinant is .8076489645333614, relative E minimum .8107419620205435, rho minimum .1659647847694956, and the existing simple angular Lipschitz rho lower estimate .1381315578040358.
 

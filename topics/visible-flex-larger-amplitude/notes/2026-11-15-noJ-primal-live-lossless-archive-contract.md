@@ -18,14 +18,14 @@
 
 核对对象为 `geometry_20261114_noj_primal_live_tail_client_hook.mjs` 的 `currentCorrection`、`checkedCurrentDirection`、`finishRequestContext`、`finishAll`；我们的 live QR CLI；冻结 R273 类 `NativeDampedChainQR`；以及 live Python client 的 `solve/close`。
 
-| 对象 | 当前求解最后读取位置 | 后续保留用途 |
-|---|---|---|
-| 本轮完整 snapshot/J | QR `factorize`、`exact_current_readback`、`model_readback`；都在同步子进程内 | 来源与完整字节审计 |
-| 全 577 因子及纯常数 | `solve`、`model_readback`；随后进程退出 | 能量账、因子与常数完整性 |
-| 完整 delta/raw/checkpoint/binding/manifest | JS `checkedCurrentDirection`，恢复为独立完整 `Float64Array` 行 | 原十试探使用内存 delta；文件供回溯 |
-| 精确行账与最坏见证 | 子进程写完并退出；bridge 不以其数值门控 | 原矩阵精确缺陷诊断 |
-| 迭代记录、call summary | 元数据读取/写出；不重读旧 J/因子 | 请求/迭代索引与来源 |
-| 当前 worker states、cache、predictor | 原 worker 内存和后续原协议 | 后续实际 native 请求，不能用归档替换 |
+对象|当前求解最后读取位置|后续保留用途
+-|-|-
+本轮完整 snapshot/J|QR `factorize`、`exact_current_readback`、`model_readback`；都在同步子进程内|来源与完整字节审计
+全 577 因子及纯常数|`solve`、`model_readback`；随后进程退出|能量账、因子与常数完整性
+完整 delta/raw/checkpoint/binding/manifest|JS `checkedCurrentDirection`，恢复为独立完整 `Float64Array` 行|原十试探使用内存 delta；文件供回溯
+精确行账与最坏见证|子进程写完并退出；bridge 不以其数值门控|原矩阵精确缺陷诊断
+迭代记录、call summary|元数据读取/写出；不重读旧 J/因子|请求/迭代索引与来源
+当前 worker states、cache、predictor|原 worker 内存和后续原协议|后续实际 native 请求，不能用归档替换
 
 `currentCorrection` 的成功次序是：snapshot → `spawnSync` → 子进程状态检查 → `checkedCurrentDirection` → 当前 state/target/scales 与原几何不变核 → `returned-correction.json` → 将完整记录追加到 `current-corrections.jsonl` → 返回内存 delta。后两步之前只观察到文件名存在，不足以宣称迭代目录已封闭。
 

@@ -22,12 +22,12 @@ left-RMS466 失效，最小 $\beta^2=-0.6545364759053149$、物理角0。
 
 ## 2. 新文件及被冻结的父源
 
-|新独立文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_twenty_one_query_domain_operator.py`|32226|`0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`|
-|`geometry_20261114_twenty_one_query_condensed_warm.py`|41712|`b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2`|
-|`geometry_20261114_twenty_one_query_condensed_response.py`|2619|`d1da3a179bc05d346406961b81fc233e6edd098810bd6834537bc50d33901301`|
-|`geometry_20261114_twenty_one_query_collocation_observer_warm.py`|16728|`b99c6e4d40abaf426c189b241b718b8847562e92a7cdb90b6fdb31d6505587de`|
+新独立文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_twenty_one_query_domain_operator.py`|32226|`0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`
+`geometry_20261114_twenty_one_query_condensed_warm.py`|41712|`b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2`
+`geometry_20261114_twenty_one_query_condensed_response.py`|2619|`d1da3a179bc05d346406961b81fc233e6edd098810bd6834537bc50d33901301`
+`geometry_20261114_twenty_one_query_collocation_observer_warm.py`|16728|`b99c6e4d40abaf426c189b241b718b8847562e92a7cdb90b6fdb31d6505587de`
 
 原20-query四源一字不改。新 domain 明确绑定父 domain
 `16157412cbb4af0d01ade0cb3e373413fda175059186ccf17ef3b1d727d27ce1`；
@@ -56,16 +56,16 @@ left 分数固定 `0.17267316464601146`；midpoint 分数为0.5。
 重复 interval 的左右类型各自有 `kind/query_index/fraction`，不能因同一
 interval 而合并两组模型行。
 
-|对象|本独立入口|
-|---|---|
-|完整未知量|原236036个缩放坐标|
-|完整不等式行数|`21×2048 = 43008`|
-|唯一捕获 cell|15个；只在原唯一完整 A/J 构造中截取|
-|实际 query 端点|nodes466–483、485、486，共20节点|
-|实际 B block column 并集|20个338维物理节点加3个 control，共6763列|
-|R270 声明的连续局部布局|nodes466–486加3个 control，共7101列|
-|显式零 B 列|node484的338列|
-|原 C 候选可修正支持|nodes471–482加3个 control，共4059列|
+对象|本独立入口
+-|-
+完整未知量|原236036个缩放坐标
+完整不等式行数|`21×2048 = 43008`
+唯一捕获 cell|15个；只在原唯一完整 A/J 构造中截取
+实际 query 端点|nodes466–483、485、486，共20节点
+实际 B block column 并集|20个338维物理节点加3个 control，共6763列
+R270 声明的连续局部布局|nodes466–486加3个 control，共7101列
+显式零 B 列|node484的338列
+原 C 候选可修正支持|nodes471–482加3个 control，共4059列
 
 新 left466 使用原 endpoint466 和467，因此捕获和局部支持确实向左扩展一
 节点，不能声称支持未变。原 node484 仍只是连续布局所需的零 B 列；没有
@@ -127,12 +127,12 @@ outside部分，因此没有“最终外部 raw 不变”的身份声称。普�
 
 首次父 pair 明确是实际66：
 
-|字段|值|
-|---|---|
-|原 science run/source|`43651436427` / `cf3a8ff94fae3f7009f85047c69db3aeb8eb320a`|
-|parent schema|`exact-constraint-twenty-query-condensed-complete-H-warm-v1`|
-|原 compressed warm|4817773 B，`80b4590f476cf782d63cbc1680a4c205713bf6a533e544472219b6fef85a3cf6`|
-|原 JSON status|1955482 B，`04ace7953961b3905d2b72639976025dc9c4efd0bef7b932585cf21f8249bcd4`|
+字段|值
+-|-
+原 science run/source|`43651436427` / `cf3a8ff94fae3f7009f85047c69db3aeb8eb320a`
+parent schema|`exact-constraint-twenty-query-condensed-complete-H-warm-v1`
+原 compressed warm|4817773 B，`80b4590f476cf782d63cbc1680a4c205713bf6a533e544472219b6fef85a3cf6`
+原 JSON status|1955482 B，`04ace7953961b3905d2b72639976025dc9c4efd0bef7b932585cf21f8249bcd4`
 
 公开 status 可以是 `.json.gz`，恢复时透明解压并核原 JSON 字节 SHA，
 不重新序列化。压缩 warm 的原字节直接复制。旧父 status 绑定的完整

@@ -36,12 +36,12 @@ $$
 $$
 Both components lie strictly inside the radius-$2^{-21}$ interval. The mapping $x\mapsto x-Y(\nabla f(x)-P)$ therefore takes the closed box into its interior; Brouwer's theorem gives an actual root for the exact $P$. The enclosed Hessian determinant excludes zero everywhere in that box. The accepted centers are pairwise separated by more than $10^{-5}$ in Euclidean norm, with the same separation from $x_*$. This is greater than twice the box circumradius. The strict positive lower bounds below concern the actual determinant of the three rows $(f_{xx},f_{xy},f_{yy})$ for one triple containing the inner point. Regularity and the implicit function theorem also give three branches on a neighborhood of that normal, shrinking it if necessary to preserve the nonzero minor.
 
-| Exact inner material | Additional disjoint roots | Strict absolute determinant lower bound |
-|---|---:|---:|
-| $(3/250,21/500)$ | 11 | $4.46$ |
-| $(11/500,7/100)$ | 11 | $17.25$ |
-| $(1/125,1/50)$ | 11 | $2.50$ |
-| $(9/500,1/20)$ | 11 | $5.88$ |
+Exact inner material|Additional disjoint roots|Strict absolute determinant lower bound
+-|-:|-:
+$(3/250,21/500)$|11|$4.46$
+$(11/500,7/100)$|11|$17.25$
+$(1/125,1/50)$|11|$2.50$
+$(9/500,1/20)$|11|$5.88$
 
 For the first input the target slope is within $10^{-9}$ of $(.0206531275,-.0181407251)$. The three directed Hessian rows in its selected triple are within $.002$ entrywise of
 $$

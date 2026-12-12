@@ -18,19 +18,19 @@
 
 实际15 returned failed/1，控制器20.795726030999504秒。16返回completed/0，5.798183805000008秒：
 
-|项|实际值|
-|---|---|
-|stop|actual_initial_zero_closure_field_read_failed|
-|failure reason|A declared fixed normal plane did not return every original stage equation|
-|failure_stage / completed_stages|27 / 26|
-|requested angular order|1|
-|same_branch_upgrade|false|
-|final_original_endpoint_reread|false|
-|final_original_endpoint_passed|null|
-|current root count|0|
-|current grid roots / second jets|false / false|
-|metric/restoration/各accepted|全0|
-|root failures / jet upgrades|1 / 0|
+项|实际值
+-|-
+stop|actual_initial_zero_closure_field_read_failed
+failure reason|A declared fixed normal plane did not return every original stage equation
+failure_stage / completed_stages|27 / 26
+requested angular order|1
+same_branch_upgrade|false
+final_original_endpoint_reread|false
+final_original_endpoint_passed|null
+current root count|0
+current grid roots / second jets|false / false
+metric/restoration/各accepted|全0
+root failures / jet upgrades|1 / 0
 
 当前原endpoint residual、controls、physical-z norm、gamma norm、初/末Phi、maxmetric、g、末mu及初/末bundle均未产生。不能将第27阶段的失败夸成共同分割模型不存在，也不能在未读最终原endpoint的情况下称零闭合实现成功。
 
@@ -42,17 +42,17 @@
 
 ## 4. 完整来源与保存输出
 
-|角色|完整身份|
-|---|---|
-|实际15 source commit|`e5ed0423fd4baac96013d00d1e4ce20a3a596a61`|
-|launcher|`c5f139bac6ecb50aa4b31de0aa8f5da4f2feafc2b26bc821826fc31a0c6f5c46`|
-|driver|`68a6e483a4916d72411d08647622a1e539b26f9eca3c1449b4e7399bec17dd38`|
-|endpoint|`42ea8ec5920e3815b99c83c41448efb38ee37860f4d9362ddea6bce2418d39fe`|
-|geometry|`255760e188d13f22ffef86c029f35f5d1629384411d2e32f03f75df60f4ab71c`|
-|new input binder|`ea94cff11a975b44a6f91d46d3d08423ce386225b6eb8154bfb3f834706c9e39`|
-|base|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`|
-|实际16 source commit|`4f0f91f87ae5cb2e9bb8c67095aa3c4ee339299d`|
-|完整reader|`8381cd9e034fda5917cae5f221f0c3f5420953cab6ca8dd809c82f3de0f7e1e8`|
+角色|完整身份
+-|-
+实际15 source commit|`e5ed0423fd4baac96013d00d1e4ce20a3a596a61`
+launcher|`c5f139bac6ecb50aa4b31de0aa8f5da4f2feafc2b26bc821826fc31a0c6f5c46`
+driver|`68a6e483a4916d72411d08647622a1e539b26f9eca3c1449b4e7399bec17dd38`
+endpoint|`42ea8ec5920e3815b99c83c41448efb38ee37860f4d9362ddea6bce2418d39fe`
+geometry|`255760e188d13f22ffef86c029f35f5d1629384411d2e32f03f75df60f4ab71c`
+new input binder|`ea94cff11a975b44a6f91d46d3d08423ce386225b6eb8154bfb3f834706c9e39`
+base|`7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf`
+实际16 source commit|`4f0f91f87ae5cb2e9bb8c67095aa3c4ee339299d`
+完整reader|`8381cd9e034fda5917cae5f221f0c3f5420953cab6ca8dd809c82f3de0f7e1e8`
 
 目录`zero-closure-fixed-normal-lift-first`：report `6080d2e2953fef432658b7be26ba2e6dd466816327a80df4f2d662172ba24cbc`，494,948字节；command `28c1ad8a4542deb012bd9843abd636687db22b7cbdd7dac258b7da66e2a1a911`，16,636字节。pure16输出`26fd4f8e80d62210a443ae9974ede0a4577b3bd02b25630c057e5266f91fa393`，413,185字节，仍只runner消费。driver total15.665222816000096秒、峰RSS1,087,636KiB。
 

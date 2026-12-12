@@ -10,11 +10,11 @@ sha256sum four.txt
 
 Native Actions run 48663669111, output SHA-256 `d864b6267b856637e0c8fe611c2dc47b1a9514d2c6b86dd0802fc2d1d61c655d`. The radial input and coordinates in the first three cases are exactly those in the [last R1661 trial](2026-12-10-r1661-four-saddle-sectors.md). The script integrates $r^2 n\sin(2u)$ and $r^2 m\cos(2u)$ on $[0,\pi/4]$ by the trapezoidal rule, using the same angular mesh as the frame integration, and multiplies both by eight by symmetry. In order, the results are
 
-| $N$ | $X_0$ | $Y_0$ |
-|---|---|---|
-| 960 | 5.993920 | -7.161562 |
-| 1664 | 5.993902 | -7.161565 |
-| 2944 | 5.993674 | -7.161626 |
+$N$|$X_0$|$Y_0$
+-|-|-
+960|5.993920|-7.161562
+1664|5.993902|-7.161565
+2944|5.993674|-7.161626
 
 The inequalities on the moments have appreciable margins here but have not been certified between mesh points.
 

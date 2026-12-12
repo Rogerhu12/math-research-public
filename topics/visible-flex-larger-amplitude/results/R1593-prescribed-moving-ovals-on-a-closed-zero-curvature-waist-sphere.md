@@ -35,11 +35,11 @@ $
 $
 For each terminal curve the verifier evaluates the integrated finite trigonometric formula for $\theta_1$ at the midpoint of each of 8192 quadrantal cells. The already proved angular Lipschitz constant $C$ enlarges it by $C$ times the half-cell width before integrating the outward intervals for sine and cosine. The lower ratios in the table use the same complete metric arclength bound. The last column is an upper bound for the maximal possible waist curvature times the entire intrinsic diameter.
 
-| $C$ | $b$ | $M$ | Lower bound for $\Delta_1/(2L)$ | Upper bound for $2LC$ |
-|---:|---:|---:|---:|---:|
-| $23/10$ | $1/100$ | 48 | .20502 | 9.742 |
-| $7/3$ | $1/100$ | 64 | .20815 | 9.883 |
-| $47/20$ | $1/50$ | 64 | .20827 | 9.954 |
+$C$|$b$|$M$|Lower bound for $\Delta_1/(2L)$|Upper bound for $2LC$
+-:|-:|-:|-:|-:
+$23/10$|$1/100$|48|.20502|9.742
+$7/3$|$1/100$|64|.20815|9.883
+$47/20$|$1/50$|64|.20827|9.954
 
 Thus any one of these three **individually fixed clocks** clears the material margin on its own nonaxisymmetric initial realization whenever the fixed-metric path exists, and its prescribed planar waist curvature fits the tenth-reach curvature ceiling even at diameter $2L$. The annular normal pairs and both caps still require all-time reach on the realized surface. The first complete central-stage trial below used the distinct sixth-degree clock.
 

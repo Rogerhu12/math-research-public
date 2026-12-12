@@ -20,13 +20,13 @@ Actual153 的完整 C/deep 来源已经产出，但其物理 far 传播在频率
 
 所有运行文件均置于 computations/，正式完整 SHA 如下。
 
-|文件|Bytes|SHA256|
-|---|---:|---|
-|geometry_20261115_current_C_projective_radial_sampling.py|60118|b290dd6030224efc36bfeb30a53e00d76c43c924ae67a0c068e0d23d4d82d8c4|
-|geometry_20261115_current_C_projective_native_worker.mjs|18206|c3d5c745f34621fc4817d77377895d3534ad37967da89b2c17ee3faabd6862ed|
-|geometry_20261115_current_C_projective_tail_client.py|23090|23824ecbe00d997a0268d0a1438d460f45fa4c4a9de2f05ff6467f0e6f6b5654|
-|geometry_20261115_current_C_projective_native_launch.py|18218|ae54abbb383269cbd2fd111c08a103b7eb8a14b15db01d09c2fcc8227488bf9d|
-|root_20261115_current_C_projective_native_scalar_readout.py|33600|8a3ddc5d59244b245292bd5a0e3fb33768527017148cc4e697d2f2cf771989e7|
+文件|Bytes|SHA256
+-|-:|-
+geometry_20261115_current_C_projective_radial_sampling.py|60118|b290dd6030224efc36bfeb30a53e00d76c43c924ae67a0c068e0d23d4d82d8c4
+geometry_20261115_current_C_projective_native_worker.mjs|18206|c3d5c745f34621fc4817d77377895d3534ad37967da89b2c17ee3faabd6862ed
+geometry_20261115_current_C_projective_tail_client.py|23090|23824ecbe00d997a0268d0a1438d460f45fa4c4a9de2f05ff6467f0e6f6b5654
+geometry_20261115_current_C_projective_native_launch.py|18218|ae54abbb383269cbd2fd111c08a103b7eb8a14b15db01d09c2fcc8227488bf9d
+root_20261115_current_C_projective_native_scalar_readout.py|33600|8a3ddc5d59244b245292bd5a0e3fb33768527017148cc4e697d2f2cf771989e7
 
 直接复用原实际完整数学源：
 
@@ -122,17 +122,17 @@ far 的数值 $\mu$ 现在在传播前用完全相同的原表达
 
 详细 ledgers 都在独占 out/large-arrays/，原 descriptor 带完整 file/bytes/SHA/rows：
 
-|Ledger|实际范围|
-|---|---|
-|coefficient-boxes|原完整区间系数和每个原 source panel 来源|
-|sample-inverse-leaves|全部被实际物理采样使用的闭逆像叶|
-|complete-unpaid-scope|当前完整栈、所有后缀、表示条件未付|
-|far-accepted-panels|prepared 的完整输入、矩阵/误差、pivot/factor及拟输出|
-|far-complete-tubes|每个原逆像候选的完整tube/符号/行范数/单位行|
-|far-panel-commits|哪些 prepared panel/tube span 已成为已付前缀|
-|far-inverse-leaf-coverage|每个mode、每个原闭叶的实际完整覆盖与行条件|
-|far-all-mode-rows|每个实际模式的完整状态/计数/last-paid/未付|
-|numeric-point-values-and-errors|原所有实际stage field的数值字词、准确区间与误差|
+Ledger|实际范围
+-|-
+coefficient-boxes|原完整区间系数和每个原 source panel 来源
+sample-inverse-leaves|全部被实际物理采样使用的闭逆像叶
+complete-unpaid-scope|当前完整栈、所有后缀、表示条件未付
+far-accepted-panels|prepared 的完整输入、矩阵/误差、pivot/factor及拟输出
+far-complete-tubes|每个原逆像候选的完整tube/符号/行范数/单位行
+far-panel-commits|哪些 prepared panel/tube span 已成为已付前缀
+far-inverse-leaf-coverage|每个mode、每个原闭叶的实际完整覆盖与行条件
+far-all-mode-rows|每个实际模式的完整状态/计数/last-paid/未付
+numeric-point-values-and-errors|原所有实际stage field的数值字词、准确区间与误差
 
 far-accepted-panels 名称沿原路径但其行 schema 明确 prepared，不能仅按其行数冒已接受前缀。只有 far-panel-commits 指出的 span 才已付。
 
@@ -243,11 +243,11 @@ reader输出 schema 为 current-C-projective-native-complete-scalar-readback-v1�
 
 下列三件构成此次明确的168运行请求。原153的原始输入、C3600秒、1440片及六primitive、两个闭查询、全112深端频率均保持；新增的是已声明的射影传播及单位取向行，而不是仅改资源后重标旧数值轨迹。
 
-|路径|bytes|SHA256|
-|---|---:|---|
-|computations/current-C-projective-native-zero112-recipe.json|7250|1e185c333e1345bf977001c4ff363022417d0a43b90ca014b0d0c8050e6627a9|
-|computations/public-current-C-projective-full112-native-request.json|26217|d6b87eb9b3d2207171aeb5a11eb5e32c7a422a27030949458a33549ee9583aaa|
-|.github/workflows/visible-larger-public-current-C-projective-full112-native.yml|79848|c88fed7dfc6827d0c98d965ec41a3aff8c079dae0ada92135cd8d96c6ccaea7a|
+路径|bytes|SHA256
+-|-:|-
+computations/current-C-projective-native-zero112-recipe.json|7250|1e185c333e1345bf977001c4ff363022417d0a43b90ca014b0d0c8050e6627a9
+computations/public-current-C-projective-full112-native-request.json|26217|d6b87eb9b3d2207171aeb5a11eb5e32c7a422a27030949458a33549ee9583aaa
+.github/workflows/visible-larger-public-current-C-projective-full112-native.yml|79848|c88fed7dfc6827d0c98d965ec41a3aff8c079dae0ada92135cd8d96c6ccaea7a
 
 工作流的最后一处修正是报告器 NATIVE_SUMMARY 的允许schema改为 current-C-projective-native-complete-scalar-readback-v1，与新reader实际输出一致。五件科学/读取源与recipe/request身份没有随该修正改变。
 

@@ -19,17 +19,17 @@ For the correction write $v=\tanh(.5704x/2)$, $\ell,m,n$ for the meridional, mix
 
 For each symmetry use the lowest sampled generalized eigenvectors of squared Codazzi error against a squared component norm, retaining the number in the take column. The nonlinear fit weights both Codazzi rows and the full determinant, with an additional penalty on sampled curvature above 3.036. The table is from the separate staggered spatial check on 33 phases $c=0,1/32,\ldots,1$. $G$ is maximum absolute Gauss error, $D$ maximum Codazzi norm, $C$ maximum curvature magnitude. The last three entries give one location of the largest combined norm; these independent maxima need not coincide.
 
-|word|radial|$J$|$k$|take|weight|$G$|$D$|$C$|$c$|$x$|$q$|
-|---|---|---|---|---|---|---|---|---|---|---|---|
-|0|17|4|3|31|1|0.396745|0.000999499|2.91575|0.218750|0.855674|-0.0000951998|
-|0|26|6|5|72|1|0.177139|0.000206544|3.02545|0.0312500|1.33922|-0.768015|
-|0|37|8|7|143|1|0.157604|0.0000123725|3.05030|0.0312500|1.56853|0.771564|
-|1|19|5|3|41|0.21|0.393938|0.000251285|2.90988|0.156250|0.525372|0.0401963|
-|1|27|7|5|103|0.4|0.191830|0.0000833292|3.03893|0.0312500|1.56565|-0.770060|
-|1|38|9|7|171|0.57|0.145650|0.00000678665|3.10551|0.0937500|1.65742|-0.723115|
-|2|18|4|4|50|2.8|0.300521|0.0204187|2.92852|0.281250|0.573303|-0.0000951998|
-|2|25|6|6|120|2.15|0.150103|0.00739493|2.93716|0.156250|1.65870|0.698062|
-|2|34|8|8|190|1.5|0.140546|0.000818485|2.97311|0.312500|1.37191|-0.275633|
+word|radial|$J$|$k$|take|weight|$G$|$D$|$C$|$c$|$x$|$q$
+-|-|-|-|-|-|-|-|-|-|-|-
+0|17|4|3|31|1|0.396745|0.000999499|2.91575|0.218750|0.855674|-0.0000951998
+0|26|6|5|72|1|0.177139|0.000206544|3.02545|0.0312500|1.33922|-0.768015
+0|37|8|7|143|1|0.157604|0.0000123725|3.05030|0.0312500|1.56853|0.771564
+1|19|5|3|41|0.21|0.393938|0.000251285|2.90988|0.156250|0.525372|0.0401963
+1|27|7|5|103|0.4|0.191830|0.0000833292|3.03893|0.0312500|1.56565|-0.770060
+1|38|9|7|171|0.57|0.145650|0.00000678665|3.10551|0.0937500|1.65742|-0.723115
+2|18|4|4|50|2.8|0.300521|0.0204187|2.92852|0.281250|0.573303|-0.0000951998
+2|25|6|6|120|2.15|0.150103|0.00739493|2.93716|0.156250|1.65870|0.698062
+2|34|8|8|190|1.5|0.140546|0.000818485|2.97311|0.312500|1.37191|-0.275633
 
 The small first-order errors coexist with large Gauss defects. The worst combined discrepancies of the last allocations fall in the intervening rings, not at a pole. None of these trials meets R1601. They are not an exclusion at unbounded degree.
 

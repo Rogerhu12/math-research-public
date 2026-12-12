@@ -4,11 +4,11 @@
 
 Use one actual R2179 shoulder point $(x,q)=(1.4348079551843502,.05354101898385395)$. Interpret both decimals and the first time as their nearest binary64 values.
 
-|Time|Tangent in shoulder coordinates|
-|---|---|
-|.015225383132953851|$(1,0)$|
-|1|$(1,-1/4)$|
-|1|$(1,0)$|
+Time|Tangent in shoulder coordinates
+-|-
+.015225383132953851|$(1,0)$
+1|$(1,-1/4)$
+1|$(1,0)$
 
 For each row compute the first and second forms $a,b$ with normal parallel to $P_x\times P_q$, and $c=ba^{-1}b$. Contract $a_t-a_0,-2(b_t-b_0),c_t-c_0$ with the tangent twice and divide by the initial squared tangent length. Write $r,l,q'$ for the resulting columns and $w=l\times q'$. Exact elimination of both powers of $f$ as in [R2206](R2206-common-normal-heights-and-the-curvature-cost-of-smoothing.md) gives
 $$

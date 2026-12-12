@@ -261,10 +261,10 @@ $$
 - 当前Y不是已证第一兼容残差为零的R44高度候选，故两源始终保留。真实高频P入口不随低频高度绑定而消失。
 
 exact代理通过只读仓库接口完整读取提交 e3b7f8f48244870fd7b902fc28168cfc7dcf937c：
-| 原文件 | Git blob |
-| --- | --- |
-| results/R44-compatible-outer-height-and-continuous-defect.md | 50be0cc3a7449de26c92d0c597e9bd4b562b56d4 |
-| results/R142-full-mean-height-and-nested-annulus-bridge.md | a69bf66102886c8070d46acf040f0e9003fe0be0 |
+原文件|Git blob
+-|-
+results/R44-compatible-outer-height-and-continuous-defect.md|50be0cc3a7449de26c92d0c597e9bd4b562b56d4
+results/R142-full-mean-height-and-nested-annulus-bridge.md|a69bf66102886c8070d46acf040f0e9003fe0be0
 
 这是已读文本身份，不是数值主件SHA256。本条纯分析，没有新ODE、均值求积或数值成功声明。
 

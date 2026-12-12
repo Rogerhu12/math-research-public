@@ -17,11 +17,11 @@
 
 第二个输入是 [四短块探针](2026-11-14-native-same-schedule-split-probe-interface.md) 实际完成后的整个输出目录，以及显式 `--split-result-sha256`。本接口不预填尚未取得的 result SHA。消费者要求同一冻结 producer：
 
-| 源 | SHA256 |
-|---|---|
-| split probe Python | `911b8d8a872ec5ba2d1ae45cb83011e4d7b2d1302c1693bded34fc0a8f6c09ae` |
-| split probe hook | `34d1bb4f31514425e123e978ccffbc5e2d36bf314a98f53505353743a01c8898` |
-| same-schedule window module | `2973c14460de920ba2cc873ef9bcc137bdd264b70799ba9734122f3c610b946f` |
+源|SHA256
+-|-
+split probe Python|`911b8d8a872ec5ba2d1ae45cb83011e4d7b2d1302c1693bded34fc0a8f6c09ae`
+split probe hook|`34d1bb4f31514425e123e978ccffbc5e2d36bf314a98f53505353743a01c8898`
+same-schedule window module|`2973c14460de920ba2cc873ef9bcc137bdd264b70799ba9734122f3c610b946f`
 
 它核结果的 scoped completion、4 个短 J、4 个独立 no-J 窗、两段、完整原输入、计划 STOP、1 次协议请求、worker 正常退出，以及所有列出的实际文件 SHA。原请求 flags 并不被解释为完成了全 J 或 audit。所有短块数组都要有完整 shape/dtype/raw SHA，非有限数组会作为无法组装有限线性系统的实际失败报告，不能被丢弃或截断。
 

@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/fb48d23911d99bb2d19f20aeacf564b52cb9cad2/topics/visible-flex-larger-amplitude/notes/2026-12-08-ended-inventory-restoration.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 45753 | 81e29214bc133a2600ca1094584ac4f2d5af0097 | 1f7f3c63881d6af0667ecafc79305a719807e729c087a545f44abc76a3b289ee |
+Original bytes|Git blob|SHA256
+-|-|-
+45753|81e29214bc133a2600ca1094584ac4f2d5af0097|1f7f3c63881d6af0667ecafc79305a719807e729c087a545f44abc76a3b289ee
 
 To recover the complete original locally, use a separate output file.
 

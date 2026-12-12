@@ -30,14 +30,14 @@ and Path(module.__file__).resolve().parent == comp
 
 下表是本结论使用的六份实际运行文件。路径相对于主题；工作流路径相对于仓库。每件小于100000B。本文与配套接口另列为两份文稿；本表的执行文件不会因为文稿补充而改变。
 
-|角色|实际路径|字节|SHA256|
-|---|---|---:|---|
-|generator|computations/root_20261116_current_C_actual_engine_source_views.py|16553|e094576644fc7a048de8f47af02b49aab776162a66de538e21b044326df936dc|
-|composer|computations/root_20261116_request235_sampling_refinement_composition.py|74598|090f33c586fd3667c2cb630ad364d83c8b1a52cb2298a43813db3fbfc209b5c7|
-|entry|computations/root_20261116_request235_actual_source_entry.py|35660|fafe3ec5306b252e9189a39f8a5f82491c1bb54cc868e7304fb39222d2683fe8|
-|metadataPlan|notes/request235-complete-generation-metadata-source-plan.json|90706|a13eca1ca47d21ba5f5afc42fecd4a6e9d0d9794f21bf961cd570edc7db93913|
-|outer|notes/current-C-complete-generation-refinement235-request.json|40569|35c1e4230d5ae9b48157d280028cc5f364113a00b2df1041b2193087fe6d4378|
-|workflow|.github/workflows/visible-current-C-generation-complete-refinement235.yml|91176|a65d73cbb8f974c8d7a3e9e6e6a29d846877a84999c516b506019865674ab5d6|
+角色|实际路径|字节|SHA256
+-|-|-:|-
+generator|computations/root_20261116_current_C_actual_engine_source_views.py|16553|e094576644fc7a048de8f47af02b49aab776162a66de538e21b044326df936dc
+composer|computations/root_20261116_request235_sampling_refinement_composition.py|74598|090f33c586fd3667c2cb630ad364d83c8b1a52cb2298a43813db3fbfc209b5c7
+entry|computations/root_20261116_request235_actual_source_entry.py|35660|fafe3ec5306b252e9189a39f8a5f82491c1bb54cc868e7304fb39222d2683fe8
+metadataPlan|notes/request235-complete-generation-metadata-source-plan.json|90706|a13eca1ca47d21ba5f5afc42fecd4a6e9d0d9794f21bf961cd570edc7db93913
+outer|notes/current-C-complete-generation-refinement235-request.json|40569|35c1e4230d5ae9b48157d280028cc5f364113a00b2df1041b2193087fe6d4378
+workflow|.github/workflows/visible-current-C-generation-complete-refinement235.yml|91176|a65d73cbb8f974c8d7a3e9e6e6a29d846877a84999c516b506019865674ab5d6
 
 [完整当前请求](../notes/current-C-complete-generation-refinement235-request.json) 与 [六元数据调用者计划](../notes/request235-complete-generation-metadata-source-plan.json) 给出可执行来源，不预置实际 run、当前 inner JSON 的未来散列、科学结果或接受父。
 
@@ -73,17 +73,17 @@ $$
 
 新 [composer](../computations/root_20261116_request235_sampling_refinement_composition.py) 仅重绑明确声明的来源/元数据字段。其余原执行参数、输入、精化工作与数学条款按完整对象保持。它不允许 source map 同名冲突，也不以简称替换 bytes/SHA。当前 public map 保留全部旧293项并加4项；实际生成包含以下九层：
 
-|索引|完整来源层|本层输出数|实际 receipt 目录|
-|---:|---|---:|---|
-|0|R464 原完整 union 来源|15|source-views|
-|1|R483 原完整 coast range 来源|5|source-views-coast483|
-|2|R487 原完整三级消费来源|13|source-views-coast216|
-|3|R496 原 zero-linear native 来源|49|source-views-native496|
-|4|R498 完整 stored/decoded gzip 来源|51|source-views-gzip218|
-|5|原 R503 coast-base 政策来源，保持222分类修正|46|source-views-coast-base220|
-|6|R559 真引擎入口，历史217八件加当前R544四十九件|57|source-views-binding235|
-|7|原230六个 metadata 调用者，作为确切祖先|6|source-views-metadata230|
-|8|本次235六个 metadata 调用者|6|source-views-metadata235|
+索引|完整来源层|本层输出数|实际 receipt 目录
+-:|-|-:|-
+0|R464 原完整 union 来源|15|source-views
+1|R483 原完整 coast range 来源|5|source-views-coast483
+2|R487 原完整三级消费来源|13|source-views-coast216
+3|R496 原 zero-linear native 来源|49|source-views-native496
+4|R498 完整 stored/decoded gzip 来源|51|source-views-gzip218
+5|原 R503 coast-base 政策来源，保持222分类修正|46|source-views-coast-base220
+6|R559 真引擎入口，历史217八件加当前R544四十九件|57|source-views-binding235
+7|原230六个 metadata 调用者，作为确切祖先|6|source-views-metadata230
+8|本次235六个 metadata 调用者|6|source-views-metadata235
 
 原179件、历史8件、当前49件、原230六件及本次六件合为248；不同层独立目录和输出名字不能重合。旧 R544 生成器仍是公开祖先 pin，本次索引6调用的是新 R559 生成器。旧230六件实际生成以支付其来源闭包，当前运行指向六份235 metadata 文件；不是生成后仍调用旧 handler。
 

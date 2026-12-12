@@ -96,13 +96,13 @@ posterior, but this producer did not evaluate that new two-point ratio.
 
 The unchanged original backtracking produced:
 
-|Alpha|Node failures|Midpoint failures|Original seven-query angular readout|Outcome|
-|---|---:|---:|---|---|
-|`1`|0|6|Several modeled queries also invalid|Rejected|
-|`1/2`|0|2|Several modeled queries also invalid|Rejected|
-|`1/4`|0|3|All original angles at all seven queries positive|Rejected at original midpoint domain|
-|`1/8`|0|1|All original angles at all seven queries positive|Rejected at original midpoint domain|
-|`1/16`|0|0|All seven query grids positive|Full original left/right RMS checks pass; accepted warm step|
+Alpha|Node failures|Midpoint failures|Original seven-query angular readout|Outcome
+-|-:|-:|-|-
+`1`|0|6|Several modeled queries also invalid|Rejected
+`1/2`|0|2|Several modeled queries also invalid|Rejected
+`1/4`|0|3|All original angles at all seven queries positive|Rejected at original midpoint domain
+`1/8`|0|1|All original angles at all seven queries positive|Rejected at original midpoint domain
+`1/16`|0|0|All seven query grids positive|Full original left/right RMS checks pass; accepted warm step
 
 The records preserve the actual midpoint **counts**, not the complete
 bad-midpoint indices or angles. In particular, the nearest rejected
@@ -114,15 +114,15 @@ that would justify adding an eighth such constraint by assumption.
 At the accepted `1/16` step, both original RMS sets have zero failures.
 The actual seven modeled minima are:
 
-|Interval|Minimum actual beta squared|Angle index|
-|---|---:|---:|
-|472|`0.20990492975603814`|0|
-|473|`0.0028689551401551716`|0|
-|475|`0.5774031471672008`|0|
-|477|`0.5090915734341173`|0|
-|479|`0.5400729789850396`|0|
-|480|`0.005829670900736383`|0|
-|481|`0.093433826211479`|0|
+Interval|Minimum actual beta squared|Angle index
+-|-:|-:
+472|`0.20990492975603814`|0
+473|`0.0028689551401551716`|0
+475|`0.5774031471672008`|0
+477|`0.5090915734341173`|0
+479|`0.5400729789850396`|0
+480|`0.005829670900736383`|0
+481|`0.093433826211479`|0
 
 Within this one fixed-weight model the actual merit decreases from
 `44.43133020235467` to `44.380293912301596`, a real decrease of
@@ -164,15 +164,15 @@ response explicitly declares no nonlinear native solve at the current H.
 
 ## Principal artifacts and immediate continuation
 
-|File relative to the artifact root|SHA256|
-|---|---|
-|`seven-angle-warm/model-000.json`|`d2489e0499489da552ba10bbe7cb34b7284ea7e10a24c4496a32e9f8efc36442`|
-|`seven-angle-warm/driver-status.json`|`e8ca7cfde2e1bc247b29b595ade3ab26c1599f62784aad223db65ba3d650a765`|
-|`seven-angle-warm/optimization-intent.json`|`10a7662bbf50673ae938c49a40621d91c7b87651698d912bf7c5c272024e23a8`|
-|`seven-angle-warm/direction-00.json.gz`|`6b87b272375e08f7cc597cf23f9ae60de11443dbb327766c8747ee0c5243550e`|
-|`seven-angle-warm/all-angle-linear-margins.json.gz`|`e2ccee7768043b9ab11fd5fb53a152168473533835f726019ebdacde4e662507`|
-|`seven-angle-warm/domain-operator/manifest.json`|`5a431c41bc6508a2556321682e3157bbff59dff6d85122c10285d12536d8ed0c`|
-|`physical-response/response-check.json`|`cccf0e163ed0febeae7862c9668652746966bf108fcf1b3fa41d4990f947dd9c`|
+File relative to the artifact root|SHA256
+-|-
+`seven-angle-warm/model-000.json`|`d2489e0499489da552ba10bbe7cb34b7284ea7e10a24c4496a32e9f8efc36442`
+`seven-angle-warm/driver-status.json`|`e8ca7cfde2e1bc247b29b595ade3ab26c1599f62784aad223db65ba3d650a765`
+`seven-angle-warm/optimization-intent.json`|`10a7662bbf50673ae938c49a40621d91c7b87651698d912bf7c5c272024e23a8`
+`seven-angle-warm/direction-00.json.gz`|`6b87b272375e08f7cc597cf23f9ae60de11443dbb327766c8747ee0c5243550e`
+`seven-angle-warm/all-angle-linear-margins.json.gz`|`e2ccee7768043b9ab11fd5fb53a152168473533835f726019ebdacde4e662507`
+`seven-angle-warm/domain-operator/manifest.json`|`5a431c41bc6508a2556321682e3157bbff59dff6d85122c10285d12536d8ed0c`
+`physical-response/response-check.json`|`cccf0e163ed0febeae7862c9668652746966bf108fcf1b3fa41d4990f947dd9c`
 
 The direct next step is continuation from this actual warm with the same
 seven-query algorithm. A read-only observer of the original returned

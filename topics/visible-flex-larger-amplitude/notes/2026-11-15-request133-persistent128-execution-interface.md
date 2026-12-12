@@ -6,14 +6,14 @@
 
 ## 1. 实际接线文件
 
-| 文件 | bytes | SHA-256 |
-|---|---:|---|
-| `public-native-persistent128-request.json` | 15507 | `fff427808de30da8054ba19f3edd6123f7cac7e0a999c2eb5ff1b5730260cc50` |
-| `.github/workflows/visible-larger-public-native-persistent128.yml` | 21177 | `be43ebdfc0d4cde5a6386481126c5ead25e1e8c77b18f70d217254ac4bbf22df` |
-| `geometry_20261115_native_persistent128.cpp` | 22364 | `7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd` |
-| `geometry_20261115_native_persistent128.py` | 43371 | `767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322` |
-| `geometry_20261115_native_persistent128_bridge.mjs` | 7672 | `2657ddeece61edcf608d8ff3a14e941acabd7eead86b17d2fdb666d6c4c76111` |
-| `geometry_20261115_native_persistent128_probe.py` | 17879 | `2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107` |
+文件|bytes|SHA-256
+-|-:|-
+`public-native-persistent128-request.json`|15507|`fff427808de30da8054ba19f3edd6123f7cac7e0a999c2eb5ff1b5730260cc50`
+`.github/workflows/visible-larger-public-native-persistent128.yml`|21177|`be43ebdfc0d4cde5a6386481126c5ead25e1e8c77b18f70d217254ac4bbf22df`
+`geometry_20261115_native_persistent128.cpp`|22364|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
+`geometry_20261115_native_persistent128.py`|43371|`767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322`
+`geometry_20261115_native_persistent128_bridge.mjs`|7672|`2657ddeece61edcf608d8ff3a14e941acabd7eead86b17d2fdb666d6c4c76111`
+`geometry_20261115_native_persistent128_probe.py`|17879|`2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107`
 
 请求schema是 `public-native-persistent128-original-stop-chord-request-v1`，lane为 `nativepersistent128`。仅main上本独立request路径变更触发，新concurrency组不取消122等已有实验。原122的33项source pin全部原值保留，再增4项，总37项；旧122 coordinator只保来源身份，不执行其双policy主流程。
 

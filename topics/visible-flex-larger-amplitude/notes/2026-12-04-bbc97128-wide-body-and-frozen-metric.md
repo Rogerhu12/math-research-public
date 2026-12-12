@@ -4,17 +4,17 @@ Source17433408780b6658ec8d7ff84840a8995c28c0d7, [Actions47194161338](https://git
 
 The denser output is:
 
-|Actual whole-surface quantity|Measured value|
-|---|---:|
-|material eight-label lower bound|.5200000000000102|
-|sample full diameter|2.550022015675687|
-|material lower bound / sample diameter|.203919808065745|
-|independent arclength-clock spectral error|.01415743508899836|
-|sample maximum absolute principal curvature|3.892405591510347|
-|curvature times sample diameter|9.92571995229053|
-|sample minimum support|.250149295760743|
-|sample ordered-normal-chord reach upper bound|.256990202096474|
-|maximum true end2jet residual|2.83e-13|
+Actual whole-surface quantity|Measured value
+-|-:
+material eight-label lower bound|.5200000000000102
+sample full diameter|2.550022015675687
+material lower bound / sample diameter|.203919808065745
+independent arclength-clock spectral error|.01415743508899836
+sample maximum absolute principal curvature|3.892405591510347
+curvature times sample diameter|9.92571995229053
+sample minimum support|.250149295760743
+sample ordered-normal-chord reach upper bound|.256990202096474
+maximum true end2jet residual|2.83e-13
 
 The old input was reevaluated with49 collar stations. Its actual curvature peak4.75509441 occurs at physical distance.0425 from the cap and angle0, inside the old short lifting collar. With width.38 and saturating extension scale.08, the peak moves to the waist-side shoulder, at material t=.0708333, distance1.66773043 and angle4.77783883. The output's worst Gram point is at t=1/24,angle0. This actual result supports changing the collar; the remaining metric error is not a claim about seam discontinuity.
 

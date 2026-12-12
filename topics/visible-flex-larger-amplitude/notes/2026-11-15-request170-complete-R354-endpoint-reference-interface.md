@@ -22,13 +22,13 @@
 
 五件运行/参数文件如下。前三件和request位于`topics/visible-flex-larger-amplitude/computations/`，workflow位于`.github/workflows/`。完整blob仅保存小源码/参数文本，不含原数组或新科学结果。
 
-|文件|字节|SHA256|Git blob|
-|---|---:|---|---|
-|geometry_20261115_R354_thirty_seven_literal_endpoint_capture.py|24543|74fc383db1b00c564ccab9709b1de5f500674914a5efef83997960c867950c4c|6490fab8afd4d903b9e678d0ca4d2e1544f2206d|
-|exact_20261115_R354_thirty_seven_endpoint_remainder.py|75046|84af1e250b8a52d9b1691dd5dbeea4ff674ee79949fd72737e16c3f1b2fa018a|4b1a7507b591ebd6fe378b8e3b64f3302051d48c|
-|geometry_20261115_R354_thirty_seven_same_job.py|23697|46f85ccec569533d8d7652d94b059dc9c8d49e926408f68dd131002ef5c71cbd|ae85013ee007cda390c04ad2ad5b9b20831cc625|
-|public-thirty-seven-R354-reference-diagnostic-request.json|30406|4206610b365bd01e1ce2833c3cc78f3c4dd7ad15725b45db1486dc6c4d81f8cd|56061593310ab3f05d298501523c4e603c59f682|
-|visible-larger-public-thirty-seven-R354-reference.yml|9856|2334bce68a2f0e926e57eb86c6a1bd123bd2ce0e9b0d9a82bf196f314408c521|135fa63d812b9f22c2b7e0c05a79145a464f3c9d|
+文件|字节|SHA256|Git blob
+-|-:|-|-
+geometry_20261115_R354_thirty_seven_literal_endpoint_capture.py|24543|74fc383db1b00c564ccab9709b1de5f500674914a5efef83997960c867950c4c|6490fab8afd4d903b9e678d0ca4d2e1544f2206d
+exact_20261115_R354_thirty_seven_endpoint_remainder.py|75046|84af1e250b8a52d9b1691dd5dbeea4ff674ee79949fd72737e16c3f1b2fa018a|4b1a7507b591ebd6fe378b8e3b64f3302051d48c
+geometry_20261115_R354_thirty_seven_same_job.py|23697|46f85ccec569533d8d7652d94b059dc9c8d49e926408f68dd131002ef5c71cbd|ae85013ee007cda390c04ad2ad5b9b20831cc625
+public-thirty-seven-R354-reference-diagnostic-request.json|30406|4206610b365bd01e1ce2833c3cc78f3c4dd7ad15725b45db1486dc6c4d81f8cd|56061593310ab3f05d298501523c4e603c59f682
+visible-larger-public-thirty-seven-R354-reference.yml|9856|2334bce68a2f0e926e57eb86c6a1bd123bd2ce0e9b0d9a82bf196f314408c521|135fa63d812b9f22c2b7e0c05a79145a464f3c9d
 
 本接口目标路径为`notes/2026-11-15-request170-complete-R354-endpoint-reference-interface.md`。源文件、参数和接口是可复现定义；完整diff只供对已发表166的源码差异读回，不另作为科学门。
 
@@ -45,10 +45,10 @@
 
 本次明确从actual98原父另起。原artifact run43677587785、ID14147700690、名称`visible-followup-condensedqp-43677587785-1`，完整ZIP809042943 B / `9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a`。原source为`918fdb11dbb7a424b6149b405e2c7fab3cc0c737`。原完整ZIP先核真实size/SHA，按既有运输器提取以下原pair：
 
-|原件|字节|SHA256|
-|---|---:|---|
-|warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67|
-|driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff|
+原件|字节|SHA256
+-|-:|-
+warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67
+driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff
 
 原status保压缩/JSON原bytes，不以新序列化代替父原件。没有actual155/166新warm被当成本次父件。若历史运输或来源绑定失败，原样报告工程/来源失败，不从SHA制造数组。
 
@@ -248,13 +248,13 @@ python -u exact_20261115_R354_thirty_seven_endpoint_remainder.py \
 
 相对公开166提交`c3a7531db21286c7b4dec98904f8ac4a020dafa4`完整五diff如下：
 
-|新文件对应差异|diff字节|diff SHA256|临时源码diff blob|
-|---|---:|---|---|
-|geometry_20261115_R354_thirty_seven_literal_endpoint_capture.py|10405|1dbbda1b07b81e7b54b61f738a056a283a0cc65de310b02fd1bffa3572c0299a|60375c555e6f9b7a7d031d502494417b67582b8f|
-|exact_20261115_R354_thirty_seven_endpoint_remainder.py|91573|ec542e6c55d5b41f5dda5559458c0c5fc2efc00ae60b109c1b03b82e7e331543|1011b556fb1ab4503f6295e74d7802d4aed8bd8f|
-|geometry_20261115_R354_thirty_seven_same_job.py|18094|e6d2a9b9c697e9ee97e2eb241420afe593fffde804020d10bd0f2890f04e9838|49bdbecdfadc6186edf0c0d67003e803a2bf3e3c|
-|public-thirty-seven-R354-reference-diagnostic-request.json|14774|cd48662ff6d63d5f86f40bc565fa50559b3d0f4c26e571602f1209e64a260f64|efc46589b150b1584019def6d5c46fc213e09b2f|
-|visible-larger-public-thirty-seven-R354-reference.yml|10719|d750b19440306593e433e7336e2d71eb5c595f3a46b54c95ee410db9663b9243|b9a2c2af09996d76b3fc390dbd39a53945f52dd4|
+新文件对应差异|diff字节|diff SHA256|临时源码diff blob
+-|-:|-|-
+geometry_20261115_R354_thirty_seven_literal_endpoint_capture.py|10405|1dbbda1b07b81e7b54b61f738a056a283a0cc65de310b02fd1bffa3572c0299a|60375c555e6f9b7a7d031d502494417b67582b8f
+exact_20261115_R354_thirty_seven_endpoint_remainder.py|91573|ec542e6c55d5b41f5dda5559458c0c5fc2efc00ae60b109c1b03b82e7e331543|1011b556fb1ab4503f6295e74d7802d4aed8bd8f
+geometry_20261115_R354_thirty_seven_same_job.py|18094|e6d2a9b9c697e9ee97e2eb241420afe593fffde804020d10bd0f2890f04e9838|49bdbecdfadc6186edf0c0d67003e803a2bf3e3c
+public-thirty-seven-R354-reference-diagnostic-request.json|14774|cd48662ff6d63d5f86f40bc565fa50559b3d0f4c26e571602f1209e64a260f64|efc46589b150b1584019def6d5c46fc213e09b2f
+visible-larger-public-thirty-seven-R354-reference.yml|10719|d750b19440306593e433e7336e2d71eb5c595f3a46b54c95ee410db9663b9243|b9a2c2af09996d76b3fc390dbd39a53945f52dd4
 
 新consumer保原Packets/raw身份、全部query controls配对、完整原trial绑定的实际逻辑；新准确算术独立有新schema。完整capture和coordinator继承166运行/错误/元数据协议，仅新增本次缓存来源、R354入口/参数、预算及读回字段。旧37数学四源和原FD门完全未改。
 

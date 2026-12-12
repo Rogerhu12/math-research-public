@@ -64,15 +64,15 @@ R249 选择及已有 SE2 全部不变。导出后另核实际 marker centers、m
 
 新导出绑定以下身份：
 
-| 内容 | 绑定方式 |
-|---|---|
-| 新 wrapper | 自身文件 SHA |
-| 原背景准备器与几何源码 | 8 项冻结源 SHA |
-| descriptor / exact B | 文件 SHA / exact payload SHA |
-| 原完整场与闭来源包 | 原 complete-field binding / 五件 closed bundle hashes |
-| 原 prefix 定义 | 原字典完整保留及 canonical SHA |
-| 原 FFT、帽/marker、SE2、R249 | 各自完整来源或 canonical SHA |
-| 新 mesh 与 normal packet | 新 assembly 中的实际文件 SHA |
+内容|绑定方式
+-|-
+新 wrapper|自身文件 SHA
+原背景准备器与几何源码|8 项冻结源 SHA
+descriptor / exact B|文件 SHA / exact payload SHA
+原完整场与闭来源包|原 complete-field binding / 五件 closed bundle hashes
+原 prefix 定义|原字典完整保留及 canonical SHA
+原 FFT、帽/marker、SE2、R249|各自完整来源或 canonical SHA
+新 mesh 与 normal packet|新 assembly 中的实际文件 SHA
 
 这里只给 (B) 一个明确连续 C² 定义。旧 FFT 径向舍入系数、三角求值、
 完整 patch 的浮点计算仍有原来的表示误差责任；所记 Fraction-to-float

@@ -136,11 +136,11 @@ All authenticated parent ZIPs and individual members passed their full SHA-256 c
 
 The full matrix-free forward, transpose and diagonal comparisons were $3.24\,10^{-16}$, $8.17\,10^{-16}$ and $2.34\,10^{-15}$. With protected metric joins, the profiled directional errors were $6.32\,10^{-11}$, $2.12\,10^{-10}$ and $6.52\,10^{-10}$; the adjoint error was $3.34\,10^{-16}$. The exact full-domain initial target lower bound exceeded .99526646389372. The independent curvature-change directional errors were at most $2.63\,10^{-9}$, with adjoint error $8.89\,10^{-16}$. The protected waist and cap rational proofs returned the same exact values as above.
 
-| Completed stage | Accepted steps | Sampled peak relative Gram | Initial centered diameter | Maximum sampled curvature | Sampled $CD_0$ |
-|---|---:|---:|---:|---:|---:|
-| Compact, $J=4$, 7 phases | 8 | .006097358203997831 | 2.565054503795177 | 4.499999993421024 | 11.542745250202866 |
-| Expanded, $J=6$, 11 phases | 6 | .010876171326139838 | 2.548748268917178 | 4.237437436087432 | 10.800161329872687 |
-| Geometry return, same enlarged basis | 6 | .012477674174219612 | 2.546585267237053 | 4.02911466750868 | 10.260484052286321 |
+Completed stage|Accepted steps|Sampled peak relative Gram|Initial centered diameter|Maximum sampled curvature|Sampled $CD_0$
+-|-:|-:|-:|-:|-:
+Compact, $J=4$, 7 phases|8|.006097358203997831|2.565054503795177|4.499999993421024|11.542745250202866
+Expanded, $J=6$, 11 phases|6|.010876171326139838|2.548748268917178|4.237437436087432|10.800161329872687
+Geometry return, same enlarged basis|6|.012477674174219612|2.546585267237053|4.02911466750868|10.260484052286321
 
 The last-stage objective decreased from .8787488828507789 to .3589990069380349. The larger metric peak and still excessive curvature product show that this least-squares/compactness objective did not produce a qualifying candidate. The temporary design guards permit these infeasible iterates and are not final completion gates. A successful process exit certifies that the replay and its checks ran; it does not certify macroscopic isometry or thickness.
 

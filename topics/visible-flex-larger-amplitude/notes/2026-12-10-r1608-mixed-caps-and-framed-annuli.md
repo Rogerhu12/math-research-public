@@ -37,9 +37,9 @@ This enforces $\det S=K$ without dividing by the evolving circumferential curvat
 
 The pole-stroke input uses triples $0,1$, and $66$ variables with nine updates at each of four positive times. The eight-mark input uses triples $2,4$, with a free upper pole height, $112$ variables and twelve updates at each positive time. The two weighted angular modes of the actual cap give the respective numerical initial pole coefficients $-.004629815,-.01222047$. For the prescribed pole stroke the coefficient fixes the quadratic launch and a cubic term reaches $4.71$ at the terminal time. Each word uses its own fixed control nodes at $0,.25,.50,.75,1$; three additional interior times per interval were audited on the finer spatial grids. All updates were accepted.
 
-| Input | Spectral Gram errors at $.25,.50,.75,1$ | Terminal meridian, shear and angular errors | Terminal maximum sampled curvature | Pole chord | Pre-blend waist position gap |
-|---|---|---|---:|---:|---:|
-| Prescribed pole stroke | $.03492,.16917,1.34755,5.20663$ | $5.16555,1.19687,.76873$ | $2.19401$ | $10.20219$ | $5.17063$ |
-| Free pole and eight marks | $.51799,.81234,1.10856,2.10122$ | $2.07182,.90883,.75866$ | $1.76500$ | $10.00011$ | $3.04075$ |
+Input|Spectral Gram errors at $.25,.50,.75,1$|Terminal meridian, shear and angular errors|Terminal maximum sampled curvature|Pole chord|Pre-blend waist position gap
+-|-|-|-:|-:|-:
+Prescribed pole stroke|$.03492,.16917,1.34755,5.20663$|$5.16555,1.19687,.76873$|$2.19401$|$10.20219$|$5.17063$
+Free pole and eight marks|$.51799,.81234,1.10856,2.10122$|$2.07182,.90883,.75866$|$1.76500$|$10.00011$|$3.04075$
 
 The zero-time Gram errors were below $2.79\cdot10^{-14}$. The two terminal Gauss determinant errors for the control tensors were below $1.4\cdot10^{-16}$, while the corresponding maxima of the two Codazzi errors were $(2.7705,5.0505)$ and $(1.3371,3.8784)$. Eight actual material positions gave terminal full-Euclidean RMS lower bounds $2.36414$ and $2.25849$. Both full annuli miss the common-metric requirement. Their sampled areas and curvatures do not certify a signed tube. [Source](../scripts/r1511-explicit-outer/sl2_two_polar_annulus.py) and [original fitted control arrays, independent times and full scalar results](https://github.com/Rogerhu12/math-research-public/actions/runs/48580393721).

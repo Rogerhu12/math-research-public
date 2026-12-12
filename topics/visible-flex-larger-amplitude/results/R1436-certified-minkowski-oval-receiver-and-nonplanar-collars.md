@@ -96,16 +96,16 @@ $
 $
 All remaining operations are rational arithmetic and integer square-root enclosures. The even q reflection, the two angular reflections, and interchange of the two axes extend the proof to every q, theta and t. The flat central part has $\rho\ge2.04$, $\sigma=p\ge2.18625$, and only the curvature $1/\rho$, so it needs no box subdivision.
 
-| Full original return | Value |
-|---|---:|
-| Visited boxes | 135587 |
-| Accepted boxes covering the entire domain | 67794 |
-| Maximum depth | 29 |
-| Lower bound for scaled $\det(I+S)$ | $1.7664030774\,10^{-8}$ |
-| Lower bound for scaled $\det(I-S)$ | .0004038667459 |
-| Lower bound for $p-q p_q-w$ | .3946440825 |
-| Lower bound for $\rho$ in these interval evaluations | 1.7889328036 |
-| Lower bound for $\rho w-1$ | .7889328036 |
+Full original return|Value
+-|-:
+Visited boxes|135587
+Accepted boxes covering the entire domain|67794
+Maximum depth|29
+Lower bound for scaled $\det(I+S)$|$1.7664030774\,10^{-8}$
+Lower bound for scaled $\det(I-S)$|.0004038667459
+Lower bound for $p-q p_q-w$|.3946440825
+Lower bound for $\rho$ in these interval evaluations|1.7889328036
+Lower bound for $\rho w-1$|.7889328036
 
 All comparisons are integer inequalities; the decimals report conservative bounds. Closed boxes cover every boundary and the whole domain.
 

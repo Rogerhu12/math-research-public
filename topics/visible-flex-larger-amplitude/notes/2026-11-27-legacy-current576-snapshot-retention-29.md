@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/1913ddfe58d2af7c634a3e8811d353dda9edcd18/topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-current576-snapshot-retention-29.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 6524 | 2255a9a5a4de16eb9ed57c011d9e0ad1402f4f70 | 57dd09b48b772e3885e6515de2e7a86a3dc5fceea5d5f172e04387d3382d56f7 |
+Original bytes|Git blob|SHA256
+-|-|-
+6524|2255a9a5a4de16eb9ed57c011d9e0ad1402f4f70|57dd09b48b772e3885e6515de2e7a86a3dc5fceea5d5f172e04387d3382d56f7
 
 To recover the complete original locally, use a separate output file.
 

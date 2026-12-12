@@ -12,19 +12,19 @@ for Q in 4096 8192 16384; do
 done
 ```
 
-|Metric run|SHA-256|
-|---|---|
-|signed four-step original|3dc7b78c5ee4f17bee00d29df7c038ff9bffd7eeaacbf3688b8876eb92d1f6a7|
-|soft three-step new metric|3902c3eb84315bbb17a60316e9b20a3f57928a3bdb901b757490a79df08d510a|
+Metric run|SHA-256
+-|-
+signed four-step original|3dc7b78c5ee4f17bee00d29df7c038ff9bffd7eeaacbf3688b8876eb92d1f6a7
+soft three-step new metric|3902c3eb84315bbb17a60316e9b20a3f57928a3bdb901b757490a79df08d510a
 
-|Full angular $Q$|Radial RK4 steps|Waist amplitude|Relative rim Gram maximum|SHA-256|
-|---:|---:|---:|---:|---|
-|4096|1536|.00048|1.78094763e-5|7b9b71fbdc85f557273f2f0f9a695656053c9f9beb6f580e4b1f14c5d37164bd|
-|8192|3072|.00048|2.69500757e-7|c1591671a55ec080dbc9e94c86414d68b26f988487675ea85694cddcbff85527|
-|16384|6144|.00048|2.17860552e-9|2d7f53bd28545257bcffc35d1f4b3075d9ba5ef5a44fcbb9f094c9ed63bae961|
-|4096|1536|0|1.79366997e-5|b6f16e6a59ee05e5cd5c163fdba38ed37ac8c37711d9dc593ebddc098dc20b09|
-|8192|3072|0|2.71431191e-7|10cb5363e5b7eb19196b5a2f8948aebd5cbc3fb3c90f4892b9f268c413acb4a3|
-|16384|6144|0|2.16730478e-9|04d11fcf313279269b266a0f3686bf5e59d4d8aefc483a2bd0275dd1d2fe823e|
+Full angular $Q$|Radial RK4 steps|Waist amplitude|Relative rim Gram maximum|SHA-256
+-:|-:|-:|-:|-
+4096|1536|.00048|1.78094763e-5|7b9b71fbdc85f557273f2f0f9a695656053c9f9beb6f580e4b1f14c5d37164bd
+8192|3072|.00048|2.69500757e-7|c1591671a55ec080dbc9e94c86414d68b26f988487675ea85694cddcbff85527
+16384|6144|.00048|2.17860552e-9|2d7f53bd28545257bcffc35d1f4b3075d9ba5ef5a44fcbb9f094c9ed63bae961
+4096|1536|0|1.79366997e-5|b6f16e6a59ee05e5cd5c163fdba38ed37ac8c37711d9dc593ebddc098dc20b09
+8192|3072|0|2.71431191e-7|10cb5363e5b7eb19196b5a2f8948aebd5cbc3fb3c90f4892b9f268c413acb4a3
+16384|6144|0|2.16730478e-9|04d11fcf313279269b266a0f3686bf5e59d4d8aefc483a2bd0275dd1d2fe823e
 
 For the three-step word the first curvature zero is at conformal time about .45170250443. All six runs end at the fixed strict-positive circle .4518025044302676, with radius .93510396753 and curvature .001123230697. The regular round tail has curvature .97708372976. The rotational reference has centered diameter upper proxy 2.88370378 and peak curvature 1.62175555. Those values belong to the reference. The original four-step metric is a separate comparison.
 

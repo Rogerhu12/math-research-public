@@ -107,15 +107,15 @@ $$ {\delta_{\rm hold}^{\rm marked}\over D_{\rm marked}}
 
 ## 5. 完整来源与执行命令
 
-| 对象 | SHA256 |
-|---|---|
-| 同一6077 bundle | `607732377449f07611553ebc1ad1e7f2aa20e835d3f613a3018ae56957dd6941` |
-| 原同Hold节点报告 | `fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692` |
-| 新完整见证距离源 | `2fe486093e3fc41fb87e4f8fc54304f489695449324d84fca1cb7fd9a1520072` |
-| 复用R658位置源 | `9085e6713faa1aba1dcc99a0e30ed038f33ca6ec24a2c187e9668a9c4fe26623` |
-| 复用R656完整几何源 | `2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377` |
-| 原严格FFT/区间核 | `f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d` |
-| 本次全922胞见证报告 | `dd58605a12214a97b386693dd018f6bd8ee65c596c463495210f5e4a56f1db97` |
+对象|SHA256
+-|-
+同一6077 bundle|`607732377449f07611553ebc1ad1e7f2aa20e835d3f613a3018ae56957dd6941`
+原同Hold节点报告|`fc52830031f1fa6ba7e00788d164cefdb88188fc35a56f8dcbab1b1b94012692`
+新完整见证距离源|`2fe486093e3fc41fb87e4f8fc54304f489695449324d84fca1cb7fd9a1520072`
+复用R658位置源|`9085e6713faa1aba1dcc99a0e30ed038f33ca6ec24a2c187e9668a9c4fe26623`
+复用R656完整几何源|`2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377`
+原严格FFT/区间核|`f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d`
+本次全922胞见证报告|`dd58605a12214a97b386693dd018f6bd8ee65c596c463495210f5e4a56f1db97`
 
 新的小源为 `scripts/resume_20261120/fullclosed_witness_interval.py`。
 环境沿R658：Python3.12.14、NumPy2.3.5、单BLAS，IEEE非FTZ向外模型沿R656。

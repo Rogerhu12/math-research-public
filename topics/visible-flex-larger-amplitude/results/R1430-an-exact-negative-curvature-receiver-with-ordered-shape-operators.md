@@ -61,14 +61,14 @@ The file `explicit_negative_flexible_cap.js` returns $F,N,dF,d^2F,dN,S$, the ful
 
 Root independently verified the differential identity, the simultaneous-congruence order proof, determinant derivative, rational geometry bounds and the short-geodesic two-ball argument. Root also executed every original quadrature at32/64/128 with both the extreme and the nearby parameter pair, together with full64×128 Cartesian/second-form scans at b=100/289,1,289/100, using K0=49/25. The source `explicit_negative_receiver_comparison.js` contains this complete cold budget and imports only this negative cap and the unchanged R1421 `explicit_flexible_cap.js`.
 
-|Polar quadrature in each quadrant|Northern parameters|North charge|South charge|Positive/negative ratio|
-|---:|---|---:|---:|---:|
-|32×32|10/17 →17/10|−5.052406443753593|2.561405954887305|.5069675180337144|
-|64×64|10/17 →17/10|−5.055533707911022|2.561335691783913|.5066400185950443|
-|128×128|10/17 →17/10|−5.056317296349427|2.561318125684051|.5065580294047761|
-|32×32|1 →1.02|−.0014913282200849619|.0006497100282997434|.43565864277866945|
-|64×64|1 →1.02|−.0014919829940288868|.0006497041204976672|.43546348926084877|
-|128×128|1 →1.02|−.001492146826310583|.000649702643563547|.43541468715245224|
+Polar quadrature in each quadrant|Northern parameters|North charge|South charge|Positive/negative ratio
+-:|-|-:|-:|-:
+32×32|10/17 →17/10|−5.052406443753593|2.561405954887305|.5069675180337144
+64×64|10/17 →17/10|−5.055533707911022|2.561335691783913|.5066400185950443
+128×128|10/17 →17/10|−5.056317296349427|2.561318125684051|.5065580294047761
+32×32|1 →1.02|−.0014913282200849619|.0006497100282997434|.43565864277866945
+64×64|1 →1.02|−.0014919829940288868|.0006497041204976672|.43546348926084877
+128×128|1 →1.02|−.001492146826310583|.000649702643563547|.43541468715245224
 
 The two reciprocal extreme scans gave sampled C4.2692246789234085, Gram discrepancy≤6.661338147750939e−16, Gauss discrepancy≤1.7763568394002505e−15 and actual-second-form discrepancy≤2.6645352591003757e−15. At b=1 these were C1.4,6.661338147750939e−16,1.9984014443252818e−15 and6.661338147750939e−16. The first scan's signed reciprocal-pair eigenvalue is negative because b<1; the theorem orders the parameters before taking S_b−S_a. This is not an exception to the positive-order result.
 

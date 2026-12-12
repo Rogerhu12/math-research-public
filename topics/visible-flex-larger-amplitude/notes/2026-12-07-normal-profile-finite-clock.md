@@ -53,16 +53,16 @@ $$3.5971\,10^{-14},\quad-2.5774\,10^{-13},\quad-1.1080\,10^{-10},\quad2.1972\,10
 
 The direct cross-Gram coefficient check has maximum absolute discrepancy $1.0408340855860843\,10^{-17}$. For amplitude .01, the full96×4×1 position basis has3,087 coefficients on the386×32×6 physical grid. Its complete directional errors at steps $10^{-7},10^{-8}$ are $5.35981\,10^{-11}$ and $5.37479\,10^{-10}$; its full adjoint relative error is $5.30200\,10^{-16}$. The off-transport target coefficient is $1.78688\,10^{-16}$.
 
-|Whole initial movie diagnostic|Actual sampled value|
-|---|---:|
-| Relative Gram | $5.810687596643483\,10^{-7}$ |
-|Maximum principal curvature magnitude|3.5870112651850894|
-|Initial centered diameter proxy|2.7499624798077424|
-|Curvature times initial proxy|9.864146393906696|
-|Minimum target determinant|.044502739323357556|
-|Four-label material lower bound|.01586960174671302|
-|Material lower bound / initial proxy|.005770843007218959|
-|Sampled normal-chord radius|.27887244480355017|
+Whole initial movie diagnostic|Actual sampled value
+-|-:
+Relative Gram|$5.810687596643483\,10^{-7}$
+Maximum principal curvature magnitude|3.5870112651850894
+Initial centered diameter proxy|2.7499624798077424
+Curvature times initial proxy|9.864146393906696
+Minimum target determinant|.044502739323357556
+Four-label material lower bound|.01586960174671302
+Material lower bound / initial proxy|.005770843007218959
+Sampled normal-chord radius|.27887244480355017
 
 The true material temporal differential contains index6 with L2 amplitude $5.82262\,10^{-6}$, as well as indices0,2,4. The existing two-harmonic rigidity theorem therefore does not apply to this complete initial field. Its small co-moving position variation is not a distance modulo all ambient motions. None of these samples establishes the requested amplitude, continuous reach or positive image displacement.
 
@@ -84,17 +84,17 @@ The full 96×4×1 world used two 35-evaluation stages. Its independent fine test
 
 The actual zero-extended 128×5×2 world then used two more 35-evaluation stages with a 650-iteration LSMR cap. Its independent fine test gave:
 
-|Complete physical quantity|Actual returned value|
-|---|---:|
-|Relative Gram|1.6497166653859426e-8|
-|Maximum principal curvature magnitude|3.5850916909921375|
-|Initial centered diameter proxy|2.749945437454844|
-|Curvature times initial proxy|9.858806538501101|
-|Four-label material lower bound|.015867914900526556|
-|Material lower bound / initial proxy|.005770265360323942|
-|Sampled normal-chord radius|.2789181180208775|
-|Final least-squares cost|1.7146467789765871e-12|
-|Reported first-order optimality|2.3204389183616006e-8|
+Complete physical quantity|Actual returned value
+-|-:
+Relative Gram|1.6497166653859426e-8
+Maximum principal curvature magnitude|3.5850916909921375
+Initial centered diameter proxy|2.749945437454844
+Curvature times initial proxy|9.858806538501101
+Four-label material lower bound|.015867914900526556
+Material lower bound / initial proxy|.005770265360323942
+Sampled normal-chord radius|.2789181180208775
+Final least-squares cost|1.7146467789765871e-12
+Reported first-order optimality|2.3204389183616006e-8
 
 The nonlinear solves ended at their stated evaluation budgets. Both complete physical directional and adjoint checks passed, and the actual material differential has nonzero higher time indices through 16. These are finite returned sample diagnostics, not all-time geometry certificates.
 

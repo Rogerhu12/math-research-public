@@ -15,16 +15,16 @@ Thus even the damped quadratic coefficient is negative. In the column below repo
 
 Use the R2266 construction with three preliminary unweighted steps. For each of $\mu=2\cdot10^{-13},2\cdot10^{-14},4\cdot10^{-15}$ test up to three promising directions by quartic line proposals including the linear projection of $Q(v)$, nonlinear retractions, and two additional Gauss–Newton attempts. Check the initial and final real positions on the independent seven-probe grid at offset .215. Both metric columns are in ppb, with RMS taken on the full whitened matrix and peak in the spectral norm.
 
-|Section|Time|First Ritz|RMS before → after|Peak before → after|
-|---|---:|---:|---:|---:|
-|0|.31640625|−.019006|.241758 → .240806|1.691081 → 1.706628|
-|1|.703125|−.004215|.236963 → .236963|.665131 → .665130|
-|2|.814|−.001901|.130158 → .130158|.412746 → .412746|
-|3|.51953125|−.002911|.242251 → .242251|.891661 → .891661|
-|4|.31640625|−1.076740|.200569 → .197674|1.291956 → 1.284302|
-|5|.703125|−.011198|.227997 → .227997|.664106 → .664185|
-|6|.814|−.003641|.124717 → .124717|.420672 → .420672|
-|7|.51953125|−.009112|.231633 → .231633|.849750 → .849749|
+Section|Time|First Ritz|RMS before → after|Peak before → after
+-|-:|-:|-:|-:
+0|.31640625|−.019006|.241758 → .240806|1.691081 → 1.706628
+1|.703125|−.004215|.236963 → .236963|.665131 → .665130
+2|.814|−.001901|.130158 → .130158|.412746 → .412746
+3|.51953125|−.002911|.242251 → .242251|.891661 → .891661
+4|.31640625|−1.076740|.200569 → .197674|1.291956 → 1.284302
+5|.703125|−.011198|.227997 → .227997|.664106 → .664185
+6|.814|−.003641|.124717 → .124717|.420672 → .420672
+7|.51953125|−.009112|.231633 → .231633|.849750 → .849749
 
 Sections 0–3 use $(149,99,54)$ and knot fraction $.46$. Sections 4–7 use $(198,131,62)$ and $.61$. Sections 3 and 7 alone use the original R2151 metric, the others the same frozen R2230 section 0. The energy decrease in section 4 survives on the independent probes. At the coarser resolution the RMS improves but the peak increases. These local updates do not reach the lower peaks from the reweighted spectral fits of R2266.
 

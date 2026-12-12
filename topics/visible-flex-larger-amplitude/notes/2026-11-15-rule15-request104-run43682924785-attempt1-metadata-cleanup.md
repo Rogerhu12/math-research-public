@@ -19,11 +19,11 @@ and every unclassified JSON. Only the pinned tree's exact path + mode + blob OID
 matches are removed from the current index. A changed or newly introduced file
 is not inferred to be deletable from its name.
 
-| Scope at the planning HEAD | Files | Bytes |
-|---|---:|---:|
-| Complete topic before this deletion | 16254 | 2810721669 |
-| Exact current matches selected for deletion | 8184 | 2641928364 |
-| Projected topic before adding this small note | 8070 | 168793305 |
+Scope at the planning HEAD|Files|Bytes
+-|-:|-:
+Complete topic before this deletion|16254|2810721669
+Exact current matches selected for deletion|8184|2641928364
+Projected topic before adding this small note|8070|168793305
 
 - Already absent candidates: 0.
 - Changed candidates retained: 0.

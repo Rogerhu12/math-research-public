@@ -38,12 +38,12 @@ $$d_j=\frac{\ell_jv_n^{(j)}}{\prod_i\det R_i^{(j)}}.$$
 
 实际父运行 `43662193286`，source `11b5d25c436d84d734a73d4609092bde749daea5`。下列 SHA 是原件字节读取，不是新数学计算：
 
-|父件|字节数|SHA256|
-|---|---:|---|
-|`request78-input-and-source-identity.json`|28,516|`57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58`|
-|`resonance/resonance-status.json`|50,438|`09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40`|
-|`resonance/circle-reference.json.gz`|139,996|`6c56f190c6e07538582bc6271caa6abe9d8eb5c59362579b8f87ee6d13f8afb1`|
-|`resonance/complete-scalar-domain.json.gz`|79,207|`8efa0be35549651bf8f8369cf7587c0b7cda240cebad67569686a9be9242be71`|
+父件|字节数|SHA256
+-|-:|-
+`request78-input-and-source-identity.json`|28,516|`57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58`
+`resonance/resonance-status.json`|50,438|`09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40`
+`resonance/circle-reference.json.gz`|139,996|`6c56f190c6e07538582bc6271caa6abe9d8eb5c59362579b8f87ee6d13f8afb1`
+`resonance/complete-scalar-domain.json.gz`|79,207|`8efa0be35549651bf8f8369cf7587c0b7cda240cebad67569686a9be9242be71`
 
 78 原保存最终参数为
 
@@ -57,12 +57,12 @@ $$d_j=\frac{\ell_jv_n^{(j)}}{\prod_i\det R_i^{(j)}}.$$
 
 四个原数学输入仍是：
 
-|CLI|原相对路径|SHA256|
-|---|---|---|
-|`--accepted`|`notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz`|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|`--prepared`|`notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz`|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|`--tail-anchor`|`notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz`|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|`--tail-config`|`notes/public-actions-43588155190-1-prepare112/T112-config.json`|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+CLI|原相对路径|SHA256
+-|-|-
+`--accepted`|`notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz`|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+`--prepared`|`notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz`|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+`--tail-anchor`|`notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz`|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+`--tail-config`|`notes/public-actions-43588155190-1-prepare112/T112-config.json`|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 这些路径相对于 `topics/visible-flex-larger-amplitude`。父件可由已公开同目录的小原件或完整原 artifact 的已核提取提供；本消费者不联网、不使用 token、不自行下载。run/source 由上游真实 artifact 绑定，消费者另保存该绑定范围，不冒独立 API 核验。
 
@@ -133,14 +133,14 @@ python computations/exact_20261115_r259_high_core_two_end.py \
 
 小输出为 `summary.json`、`input-binding.json`、`finite-model.json`、`array-manifest.json`。完整状态是 gzip 的 `result.json.gz`。所有原矩阵、整数见证、完整 Schur 表和 Arb 包络放在 `large-arrays/`，按当前 publisher 规则仅在 artifact 保存，不塞进 Git。
 
-|文件|内容|
-|---|---|
-|`large-arrays/*-all112.f64.gz`|完整 B/Bmid/L/R 原字节，含 112 个模式|
-|其他 `*.f64.gz`|全 J、mesh、h、mid、原半径/均值高度及 scalar/q/W 数据|
-|`exact-mode-001.json.gz` … `112`|每模完整精确有限系数行列式见证|
-|`finite-full-mode-schur.json.gz`|全 112 模单位 map、全部高 109 core 及零交叉耦合的范围|
-|`arb-circle-BITS.json.gz`|每层真实数离散圆完整包络|
-|`arb-mode-JJJ-bits-BITS.json.gz`|每层每模包络、排零和 chart 状态|
+文件|内容
+-|-
+`large-arrays/*-all112.f64.gz`|完整 B/Bmid/L/R 原字节，含 112 个模式
+其他 `*.f64.gz`|全 J、mesh、h、mid、原半径/均值高度及 scalar/q/W 数据
+`exact-mode-001.json.gz` … `112`|每模完整精确有限系数行列式见证
+`finite-full-mode-schur.json.gz`|全 112 模单位 map、全部高 109 core 及零交叉耦合的范围
+`arb-circle-BITS.json.gz`|每层真实数离散圆完整包络
+`arb-mode-JJJ-bits-BITS.json.gz`|每层每模包络、排零和 chart 状态
 
 每个已经完成的 mode 都先写完整文件并记录 SHA；精确阶段的已完成收据列表、Arb 阶段的已完成精度/模式收据和 latest 字段保存在 result 中。触发计算预算时，输出 `resource-budget-exhausted-with-partial-evidence`；没有完成的模态不取得非奇异资格。有限精度到上限仍未排零时，输出明确的 unresolved 高模列表。I/O、身份不符或实际程序异常保存 traceback 并非零退出。
 

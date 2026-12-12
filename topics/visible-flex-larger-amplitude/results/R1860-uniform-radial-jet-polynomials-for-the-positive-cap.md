@@ -56,11 +56,11 @@ $$
 $$
 The tail enclosure takes all $0\le r\le r(T)$ and $T\le x\le\infty$ with these bounds, including $r=0$.
 
-| True spatial range | Maximum of the fourteen certified uniform errors |
-| --- | ---: |
-| $[3.2,4]$ | $1.6860\,10^{-10}$ |
-| $[4,6.4]$ | $7.890\,10^{-14}$ |
-| $[6.4,12.8]$ | $1.626\,10^{-14}$ |
-| $[12.8,\infty]$ | $6.581\,10^{-10}$ |
+True spatial range|Maximum of the fourteen certified uniform errors
+-|-:
+$[3.2,4]$|$1.6860\,10^{-10}$
+$[4,6.4]$|$7.890\,10^{-14}$
+$[6.4,12.8]$|$1.626\,10^{-14}$
+$[12.8,\infty]$|$6.581\,10^{-10}$
 
 The four covering ranges overlap at their endpoints. The scalar polynomials and their errors are reproducible from the associated frozen source. In a polynomial identity with angular or temporal differentiation one may temporarily regard each amplitude error as an independent constant in its full directed interval. An identity checked for every such constant and every radius then holds for the original radius-dependent errors. Any radial differentiation of those errors would require derivative enclosures in its own right.

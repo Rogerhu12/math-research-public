@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/1913ddfe58d2af7c634a3e8811d353dda9edcd18/topics/visible-flex-larger-amplitude/notes/2026-11-27-thirteen-condensed-gzip-intents-retention-41.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 32838 | 81ee49faa099b8a3e5dfbfa3fba17ebbdc513d1d | d9db999559286e0dff2c2a5147a3d41acf597f00353bb820271e401993ce91a8 |
+Original bytes|Git blob|SHA256
+-|-|-
+32838|81ee49faa099b8a3e5dfbfa3fba17ebbdc513d1d|d9db999559286e0dff2c2a5147a3d41acf597f00353bb820271e401993ce91a8
 
 To recover the complete original locally, use a separate output file.
 

@@ -12,21 +12,21 @@
 
 只允许 `GITHUB_ACTIONS=true` 且 `GITHUB_REPOSITORY=Rogerhu12/math-research-public`。完整 ZIP 由已经在 actual62 读回中执行成功的原 transport 源处理：
 
-| 仅导入的标准库模块 | 固定 SHA-256 |
-|---|---|
-| `exact_20261114_fetch_pinned_public_artifact.py` | `51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859` |
-| `exact_20261114_audit_damped_chain_bytes.py` | `5618d29c41d95d668c959b05cee8295ce4285b2a50961277f557f8cfb717b440` |
+仅导入的标准库模块|固定 SHA-256
+-|-
+`exact_20261114_fetch_pinned_public_artifact.py`|`51224788078acff0a522b4850c8d971a29cbc6d3cecd1c7cd1a724aaa24aa859`
+`exact_20261114_audit_damped_chain_bytes.py`|`5618d29c41d95d668c959b05cee8295ce4285b2a50961277f557f8cfb717b440`
 
 读取器只在内存中替换 transport 的明确输入 PIN、读回 schema 和附加来源说明，并对 GitHub metadata 的 `workflow_run.head_sha` 另核原 commit。HTTPS、跨 origin 去 Authorization、流式完整 ZIP 大小和 SHA、ZIP 路径与特殊文件拒绝、全成员 CRC、安全新目录发布和临时 ZIP 清理均调用原 transport。`GITHUB_TOKEN` 仅通过环境传给该 fetch 步骤，不放在 CLI、源码或回执里。
 
 四个第 61 轮实际数学/桥接源只读 SHA，不导入：
 
-| 源 | SHA-256 |
-|---|---|
-| `exact_20261114_current576_damped_system.py` | `695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90` |
-| `exact_20261114_current576_damped_chain_qr.py` | `ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f` |
-| `geometry_20261114_native_current576_damped_solve.py` | `06b8c44c115fcf754e963aeeb3adc04a26500cade3817018bae50e2e50aebc3b` |
-| `geometry_20261114_native_current576_damped_solve_hook.mjs` | `0933ee819ce56be648f17e2e876372e943059f19c79fed701bda60ec11cf66dc` |
+源|SHA-256
+-|-
+`exact_20261114_current576_damped_system.py`|`695c2a564ada2bfc3cac251dfb5bd46bf99f6d16b696c64b75d9f90703a6ed90`
+`exact_20261114_current576_damped_chain_qr.py`|`ac04842bb9c42b9f29c8209d0d5f523c83744aa548e5615267521d8bf2c3141f`
+`geometry_20261114_native_current576_damped_solve.py`|`06b8c44c115fcf754e963aeeb3adc04a26500cade3817018bae50e2e50aebc3b`
+`geometry_20261114_native_current576_damped_solve_hook.mjs`|`0933ee819ce56be648f17e2e876372e943059f19c79fed701bda60ec11cf66dc`
 
 原 QR 类 `9b951f95…`、精确行核 `0bc8f978…`、字节 helper `b39e9dd9…` 和 spec 记录的原 client/worker/engine 文件同样只核字节。读回 workflow 的 checkout 应保留完整 computations，以便核这些固定 basename；不会执行其中的 RHS、Jacobian、ODE、求解或终态审计。
 

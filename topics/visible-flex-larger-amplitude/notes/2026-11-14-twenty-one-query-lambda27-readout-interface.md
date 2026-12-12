@@ -14,11 +14,11 @@ The new producer schema is `exact-constraint-twenty-one-query-lambda27-condensed
 
 ## Frozen files
 
-| File | Bytes | SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_twenty_one_query_lambda27_condensed_response.py` | 2636 | `270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0` |
-| `geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py` | 16764 | `12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881` |
-| The imported `geometry_20261114_twenty_one_query_lambda27_condensed_warm.py` | 15297 | `a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c` |
+File|Bytes|SHA256
+-|-:|-
+`geometry_20261114_twenty_one_query_lambda27_condensed_response.py`|2636|`270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0`
+`geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py`|16764|`12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881`
+The imported `geometry_20261114_twenty_one_query_lambda27_condensed_warm.py`|15297|`a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c`
 
 The observer pins the exact independent producer bytes in this table. The two thin sources and their documented parent sources passed source-only parsing and exact reverse-adaptation checks.
 

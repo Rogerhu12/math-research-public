@@ -10,11 +10,11 @@ active 最后停在方向8的 LSMR：Jv/Jᵀv 各432次，当前调用已见178.
 
 中断输入已另名原字节保存，均只在scratch：
 
-|文件|SHA256|
-|---|---|
-|parallel-implicit-integrated-budget-interruption1.checkpoint.json|927aecbf4c171a6038c737bec13590e34f1ae49238d8c8330e409520282adbbd|
-|parallel-implicit-integrated-budget-interruption1.active.json|a33f8f1b1fcf0d12b0208f44129c8272faf2cab86005d961d3f8ed12d87762dd|
-|parallel-implicit-integrated-budget-once.log|79c6ee307132d9e8bd57461034458e01b7968a37f59290f32d656c0a50adcc7d|
-|parallel-implicit-integrated-budget-work/accepted-008.npz|648fdbf2a28ed25e8c7cfba70fc3d8440b3a733805ce4c66d12fffc69e13c002|
+文件|SHA256
+-|-
+parallel-implicit-integrated-budget-interruption1.checkpoint.json|927aecbf4c171a6038c737bec13590e34f1ae49238d8c8330e409520282adbbd
+parallel-implicit-integrated-budget-interruption1.active.json|a33f8f1b1fcf0d12b0208f44129c8272faf2cab86005d961d3f8ed12d87762dd
+parallel-implicit-integrated-budget-once.log|79c6ee307132d9e8bd57461034458e01b7968a37f59290f32d656c0a50adcc7d
+parallel-implicit-integrated-budget-work/accepted-008.npz|648fdbf2a28ed25e8c7cfba70fc3d8440b3a733805ce4c66d12fffc69e13c002
 
 新Gram–T `efe92…` 预算另用session1878及独立work/out；它从513缓存方向0出发，与本续接互不共享状态或目标。此记录只说明既定预算的恢复事实，最终数值结论另报。

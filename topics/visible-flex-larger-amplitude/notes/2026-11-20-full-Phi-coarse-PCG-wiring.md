@@ -34,12 +34,12 @@ derived_text, metadata = augmenter.augment_driver_text(validated_text)
 
 启用开关缺省为 false。启用时必须显式提供两个组件源，目标必须为原完整 spectral Phi；现有 `--qp-source` 必须选择下表 v4。v4 同目录的冻结 v3 也会在求解前核实，并通过 `v3_source` 显式传入。没有新 beta 调参选项，也没有新方向、迭代或时间预算。
 
-| 角色 | 完整文件名 | SHA256 |
-|---|---|---|
-| 粗坐标框架与 FixedSPD | `full_phi_coarse_frame.py` | `324513a115a61800e105f340bd070eb50931bbe16dd66d3a8643bfe11298f2da` |
-| 当前完整 Phi 粗 Gram | `full_phi_coarse_moments.py` | `da083ae9b20674a29121c25d5b57ef867fba442559a50791b7fc0b43d4db5719` |
-| 可选固定预条件 PCG | `fullspace_feasible_active_pcg_v4.py` | `dd59510599334843cf79159cafe5d2548818ab8b7fdf6813f164ee811247ad3b` |
-| 无预条件直接委派对象 | `fullspace_feasible_active_cg_v3.py` | `fb4ec6b81bcabfd1760178f3cad5f5eea7f7b0708c4c5cf11147ca0d52cc4bb4` |
+角色|完整文件名|SHA256
+-|-|-
+粗坐标框架与 FixedSPD|`full_phi_coarse_frame.py`|`324513a115a61800e105f340bd070eb50931bbe16dd66d3a8643bfe11298f2da`
+当前完整 Phi 粗 Gram|`full_phi_coarse_moments.py`|`da083ae9b20674a29121c25d5b57ef867fba442559a50791b7fc0b43d4db5719`
+可选固定预条件 PCG|`fullspace_feasible_active_pcg_v4.py`|`dd59510599334843cf79159cafe5d2548818ab8b7fdf6813f164ee811247ad3b`
+无预条件直接委派对象|`fullspace_feasible_active_cg_v3.py`|`fb4ec6b81bcabfd1760178f3cad5f5eea7f7b0708c4c5cf11147ca0d52cc4bb4`
 
 这些实际路径和 SHA 写入总报告的 `source_paths`、`source_sha256_by_role` 与 `coarse_preconditioner_setup`。关闭时不加载两粗空间组件，向原 `qp_module.solve` 传入空增量关键字，保留原 QP 调用；若调用方选择 v4，v4 的 None 路径直接委派冻结 v3。
 

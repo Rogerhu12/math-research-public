@@ -6,10 +6,10 @@
 
 ## 1. 冻结文件与科学范围
 
-| 文件 | bytes | SHA256 |
-|---|---:|---|
-| `results/R447-accurate-common-material-phase-and-strong-C2-continuity.md` | 18846 | `e24b6c26d9bae2effa18c54f4ba7e683ad428694df50300648a609679b717ae2` |
-| `computations/geometry_20261116_current_C_common_material_phase.py` | 31871 | `305eaf50958788caa2a7d0174f361cb08d3cf47e08fd3a7c3f9b9c44292a4ab8` |
+文件|bytes|SHA256
+-|-:|-
+`results/R447-accurate-common-material-phase-and-strong-C2-continuity.md`|18846|`e24b6c26d9bae2effa18c54f4ba7e683ad428694df50300648a609679b717ae2`
+`computations/geometry_20261116_current_C_common_material_phase.py`|31871|`305eaf50958788caa2a7d0174f361cb08d3cf47e08fd3a7c3f9b9c44292a4ab8`
 
 对应证明：[R447](../results/R447-accurate-common-material-phase-and-strong-C2-continuity.md)。前提和相位来源：[R443](../results/R443-common-material-angle-pullback-and-fixed-closed-target.md)。源码的完整数学正文在本新文件，未用修改旧模块的视图或隐式 monkey patch。
 
@@ -19,10 +19,10 @@
 
 当前 loader 已真实产生一个准确 bundle 后，helper 直接消费该实际对象，不再造 accepted checkpoint 或重复求 BVP。
 
-| family | 实际 accurate bundle schema | cut / saved-prefix / shared 源 SHA256 |
-|---|---|---|
-| `R416-original-resolution` | `R416-current-C-ten450-accurate-cut-atlas-field-v1` | `28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` / `1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520` / `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3` |
-| `R441-current-resolution` | `R441-current-C-resolution450-accurate-cut-atlas-field-v1` | `8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52` / `fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb` / `1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935` |
+family|实际 accurate bundle schema|cut / saved-prefix / shared 源 SHA256
+-|-|-
+`R416-original-resolution`|`R416-current-C-ten450-accurate-cut-atlas-field-v1`|`28417b93fc4fa7780e049ab7d8c4d98e4f51412afd1ced5fc36558ae1e0d837b` / `1c7a2e1c39b0066ae7149ef2e35ff6936a70601f0545369848f04716ad8b4520` / `6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3`
+`R441-current-resolution`|`R441-current-C-resolution450-accurate-cut-atlas-field-v1`|`8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52` / `fb6e181cd0ddfb34cc70c874c119ceb149850ce8756d1f2f0dd775175e99cffb` / `1ceda9d32cfcf50e28e737cd0aee981cb8dc2329027aa2967d08532a1ea6e935`
 
 两族分别有自己的来源，不能沿旧名替换新 pin。实际共享的完整六 jet 解释器为 `geometry_20261115_shared_active_interval_balls.py`，SHA256 `675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b`。helper 从真实对象的 `type(instance).__module__` 取得实际模块，再核真实 `__file__` 和 SHA；不会遍历 `sys.modules` 取同路径的第一个模块，从而混入不同类对象。
 

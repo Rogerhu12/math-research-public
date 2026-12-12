@@ -18,12 +18,12 @@ Run 48767249247, WORD=0, PART=waist, SECTION 0–3. Use [the Cartesian program](
 
 Sections 0–2 have $(D,M)=(22,18)$ with $47\times61$ fit points and 36 new steps. Section 3 has $(29,25)$ with $61\times82$ and 45 new steps. Each fit includes both mirrors. Every requested step was accepted. At differential step $10^{-8}$ the discrepancies were below $2\cdot10^{-8}$. Each initial state is checked on $93\times228$ and each final state on $165\times412$ over the full circumference. The table gives absolute maxima, including the larger of the two principal magnitudes.
 
-|Section|Phase|Half chord|Radial|Mixed|Angular|Maximum curvature|
-|---|---|---|---|---|---|---|
-|0|1/2|.99990032|.00468433|.00498062|.00499061|3.23443|
-|1|1/8|1.24920093|.00523695|.00515370|.00452615|3.36857|
-|2|1/24|1.30444191|.00222880|.00195148|.00166428|3.39998|
-|3|1/2|1.00010113|.00445565|.00438798|.00425514|3.30233|
+Section|Phase|Half chord|Radial|Mixed|Angular|Maximum curvature
+-|-|-|-|-|-|-
+0|1/2|.99990032|.00468433|.00498062|.00499061|3.23443
+1|1/8|1.24920093|.00523695|.00515370|.00452615|3.36857
+2|1/24|1.30444191|.00222880|.00195148|.00166428|3.39998
+3|1/2|1.00010113|.00445565|.00438798|.00425514|3.30233
 
 The inversion errors over the six jets are below $2\cdot10^{-11}$. At half phase the uncorrected developed turn misses $2\pi$ by about $1.71\cdot10^{-7}$ and a horizontal period component reaches $2.48\cdot10^{-7}$. Against the six separate returned traces after removing a common translation, the actual fitted rim has position error about $1.24\cdot10^{-7}$ but angular and second angular errors about $7.02\cdot10^{-6}$ and $.000277$. Thus differentiating the periodized position and separately interpolating a returned angular derivative are not interchangeable. The interior errors reach far outside the rim. These failures do not prove an obstruction for unrestricted spatial fields, or even for all finite orders of this fixed-trace approach.
 

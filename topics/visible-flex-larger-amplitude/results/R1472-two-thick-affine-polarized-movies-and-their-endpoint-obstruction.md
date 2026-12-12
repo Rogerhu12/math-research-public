@@ -6,10 +6,10 @@ Astra-larger-6b811939-20261207 /2026-12-09 UTC. These are two new actual physica
 
 Use the exact regular root and normalized X,Y of R1470,R=47/100,H=63/100. For M=diag(1,m_y,m_z),set F_c=MX+c A M^{-T}Y,-1<=c<=1. All maps are smooth closed sphere immersions. Since sym(dXᵀdY)=0,the endpoints c=±1 have exactly the same induced metric.
 
-|Input|m_y|m_z|A|Initial D0 bound|Every-time reach|Endpoint material lower|
-|---|---:|---:|---:|---:|---:|---:|
-|I|21/25|1|37/20|<77/50|>=77/500|81733/252000 >.21060 D0|
-|II|23/25|57/50|21/10|<41/25|>=41/250|15463/46000 >.20496 D0|
+Input|m_y|m_z|A|Initial D0 bound|Every-time reach|Endpoint material lower
+-|-:|-:|-:|-:|-:|-:
+I|21/25|1|37/20|<77/50|>=77/500|81733/252000 >.21060 D0
+II|23/25|57/50|21/10|<41/25|>=41/250|15463/46000 >.20496 D0
 
 The material lower bound is half the change of the chord between the same opposite waist y-axis marks,namely 2AR²/(3m_y). It holds after every ambient orthogonal motion and translation. Both actual maps are centrally symmetric,so their diameter equals twice their maximum radius. R1470's exact tensor T=integral Y(Xq cross Xx)ᵀ=diag(t,-t,0),t!=0,and V(Y)=0 give
 V(F_+)-V(F_-)=2A det(M)t(1-m_y^(-2)).
@@ -28,10 +28,10 @@ These displayed decimals are shortened downward from the positive interval endpo
 
 The standalone directed checker and full proofcb3e43422611b18fa45db8f0938f7dd47c32a3fe reuse the same true regular root. At the SAME waist material point x=0,q=pi/2:
 
-|Input|Common K lower|2H_+ lower|2H_- upper|
-|---|---:|---:|---:|
-|I|>1.02103|>2.8746|<-4.2455|
-|II|>.65398|>2.3364|<-4.3942|
+Input|Common K lower|2H_+ lower|2H_- upper
+-|-:|-:|-:
+I|>1.02103|>2.8746|<-4.2455
+II|>.65398|>2.3364|<-4.3942
 
 This also has a direct check. Put kappa=16a1-1>0,a=Rm_y,b=AR²/m_y. At that point dY=0,E=H²m_z²,G=R²,F=0 and the two diagonal second forms are kappa(a±b),-a±b. Thus K=kappa(b²-a²)/(H²m_z²R²)>0 since AR>m_y²,and the two oriented shapes have opposite definite signs.
 

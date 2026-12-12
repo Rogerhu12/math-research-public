@@ -22,11 +22,11 @@ The full pure-source JSON49c95534152225b65f4366efe5d3d360430a9be5 contains this 
 
 Run `node c2_equal_axis_tube_interval.js`. The complete original receipt is:
 
-| Part | Original budget | Actual return |
-|---|---|---|
-| Turn |2048 integral cells|H∈[1.2854297440663074,1.2857227130661868],rFlat∈[.6117772869315669,.6120702559359393],max radius²≤2.1955566284248422|
-| Polar disks/collars |18×18×2 initial boxes,depth10|6712 tests,3680 strict leaves,0 unknown,min margin.002213318205288965|
-| Broad shoulders |32×48 initial boxes,depth12|5580 tests,3558 strict leaves,0 unknown,min margin.00006188603630574542|
+Part|Original budget|Actual return
+-|-|-
+Turn|2048 integral cells|H∈[1.2854297440663074,1.2857227130661868],rFlat∈[.6117772869315669,.6120702559359393],max radius²≤2.1955566284248422
+Polar disks/collars|18×18×2 initial boxes,depth10|6712 tests,3680 strict leaves,0 unknown,min margin.002213318205288965
+Broad shoulders|32×48 initial boxes,depth12|5580 tests,3558 strict leaves,0 unknown,min margin.00006188603630574542
 
 The position evaluator is `c2_equal_axis_turn.js` with `{turn:.60,flare:.88,ramp:.08,cyl:.03,K:.16,amp:.035}`. Its unspecialized defaults describe another body. The 98×56 check uses H4, hence five times including both ends. All nine original turn/flare combinations (.53,.60,.66)×(.80,.88,.96) completed; this is the (.60,.88) case. Complete original receipts are in pure source0589029d5e97f7eac18ac41da4eaaa1917f063e8, files/physical-rings-episode.md.
 

@@ -126,13 +126,13 @@ python geometry_20261115_small_core_recipe_batches.py
 
 以下路径除workflow外均相对本课题根：
 
-| 路径 | UTF-8 bytes | SHA-256 |
-|---|---:|---|
-| `computations/geometry_20261115_small_core_recipe_batches.py` | 15998 | `0805b44dfc6210fe370e055e5696e8c5444a2855071385cc8e9f5e5dc2d0329f` |
-| `computations/actual105-explicit-parameter-recipe.json` | 1260 | `eafa6814cf2ad6d5da28905c4b78cafcc88c7e1b22b592a5909093d54dd49558` |
-| `computations/root_20261115_small_core_batch_scalar_readout.py` | 9739 | `c5ce576626326a30015cc20ee2b2c4b22cab97070b14561aac96f0c9b1cfcd3f` |
-| `.github/workflows/visible-larger-public-small-core-recipe-batches.yml` | 13202 | `f9494887d2e167104604c09f9777c6ca0c3514c2114ec519e3079b40278f8839` |
-| `computations/public-small-core-recipe-batches-request.json` | 22175 | `540a17f5581d0a7da073c0391e03b09829a91d8e759d27ea1e8e5ac95d391d17` |
+路径|UTF-8 bytes|SHA-256
+-|-:|-
+`computations/geometry_20261115_small_core_recipe_batches.py`|15998|`0805b44dfc6210fe370e055e5696e8c5444a2855071385cc8e9f5e5dc2d0329f`
+`computations/actual105-explicit-parameter-recipe.json`|1260|`eafa6814cf2ad6d5da28905c4b78cafcc88c7e1b22b592a5909093d54dd49558`
+`computations/root_20261115_small_core_batch_scalar_readout.py`|9739|`c5ce576626326a30015cc20ee2b2c4b22cab97070b14561aac96f0c9b1cfcd3f`
+`.github/workflows/visible-larger-public-small-core-recipe-batches.yml`|13202|`f9494887d2e167104604c09f9777c6ca0c3514c2114ec519e3079b40278f8839`
+`computations/public-small-core-recipe-batches-request.json`|22175|`540a17f5581d0a7da073c0391e03b09829a91d8e759d27ea1e8e5ac95d391d17`
 
 准备时只进行了公开小源码读取、JSON解析、字符串构造、身份计数和UTF-8/SHA工作；
 因本地环境不可用，没有声称本地Python AST/import、bash-n、任何科学数值或运行成功。

@@ -8,20 +8,20 @@ Here $B$ is the complete R2162 radial spline space with the marked waist constra
 
 Both designs include the four calibration times A, B, C and D of [R2170](R2170-an-unconstrained-waist-marker-on-the-same-four-physical-sections.md). None of the other eight times tested here entered either design. For the two moving resolutions $(118,79,44)$ and $(180,120,64)$ use the same shifted audit construction as R2166. The table gives held physical peak relative error in ppb. A row is an independent solve at the indicated time.
 
-|Time|2 coarse|2 fine|4 coarse|4 fine|
-|---|---:|---:|---:|---:|
-|A|.138124|.084829|.169986|.110701|
-|C|.142669|.105224|.179580|.107784|
-|.047|1.169561|1.131811|.726466|.669994|
-|.106|11.889930|11.883955|.813379|.751337|
-|.247|34.036641|34.005407|.587543|.477833|
-|.3164|31.102358|31.543808|.814408|.729399|
-|.421|15.744179|15.634879|.322541|.274971|
-|B|.312857|.282670|.297240|.286904|
-|.644|6.389159|6.365268|1.033645|.950285|
-|.791|2.899749|2.871919|.482891|.440677|
-|.926|3.169659|3.049195|.428286|.434686|
-|D|1.035153|.487291|.456813|.483525|
+Time|2 coarse|2 fine|4 coarse|4 fine
+-|-:|-:|-:|-:
+A|.138124|.084829|.169986|.110701
+C|.142669|.105224|.179580|.107784
+.047|1.169561|1.131811|.726466|.669994
+.106|11.889930|11.883955|.813379|.751337
+.247|34.036641|34.005407|.587543|.477833
+.3164|31.102358|31.543808|.814408|.729399
+.421|15.744179|15.634879|.322541|.274971
+B|.312857|.282670|.297240|.286904
+.644|6.389159|6.365268|1.033645|.950285
+.791|2.899749|2.871919|.482891|.440677
+.926|3.169659|3.049195|.428286|.434686
+D|1.035153|.487291|.456813|.483525
 
 The four-time design gives a particularly small result on A while leaving a measured error over 34 ppb at .247 even on the finer space. For the second design the maximum over these twelve times drops below .951 ppb. Both worst times were unseen. The results support including intermediate clocks in the joint initial-shape equations. They do not give a time interpolant or convergence to .01 ppb on either reference.
 

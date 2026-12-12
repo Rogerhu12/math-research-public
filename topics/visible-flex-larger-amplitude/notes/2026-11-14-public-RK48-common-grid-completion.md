@@ -10,10 +10,10 @@
 
 以下是同 $r,\theta$ 网格和同均值锚下的完整表示域有限样本。保留所有 source knots，角数为 1024；第一项覆盖 4638 个共同径向区间、78846 个径向样本，第二项覆盖 9244 个区间、157148 个径向样本。
 
-| 比较 | position 最大差 | radial first 最大差 | radial second 最大差 | metric 标量差 | curvature 标量差 |
-| --- | --- | --- | --- | --- | --- |
-| 新 RK24 → 新 RK48，同 f8 读出 | $9.30524\cdot10^{-15}$ | $2.42553\cdot10^{-11}$ | $7.02742\cdot10^{-6}$ | $4.78926\cdot10^{-11}$ | $1.85198\cdot10^{-6}$ |
-| 同新 RK48，f8 → f16 读出 | $2.66413\cdot10^{-13}$ | $1.12479\cdot10^{-8}$ | $.0029137968004$ | $2.16149\cdot10^{-8}$ | $.0007092930646$ |
+比较|position 最大差|radial first 最大差|radial second 最大差|metric 标量差|curvature 标量差
+-|-|-|-|-|-
+新 RK24 → 新 RK48，同 f8 读出|$9.30524\cdot10^{-15}$|$2.42553\cdot10^{-11}$|$7.02742\cdot10^{-6}$|$4.78926\cdot10^{-11}$|$1.85198\cdot10^{-6}$
+同新 RK48，f8 → f16 读出|$2.66413\cdot10^{-13}$|$1.12479\cdot10^{-8}$|$.0029137968004$|$2.16149\cdot10^{-8}$|$.0007092930646$
 
 两个报告分别是 [common-RK24-to48-eight.json](public-actions-43579782197-1-rk48/reports/common-RK24-to48-eight.json) 和 [common-RK48-eight-to-sixteen.json](public-actions-43579782197-1-rk48/reports/common-RK48-eight-to-sixteen.json)。其 SHA-256 依次为 `0b054f17d58a6992cc60bd539125cb877385ebd432fd41770613ee105e9aee0a`、`a72d76296ef0e8e99b1bc22634a137c366717d973127ed98ac3d38288d8ebef0`。
 

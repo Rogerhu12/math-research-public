@@ -2,10 +2,10 @@
 
 **Independent-grid numerical result.** Retain the physical initial sphere and all three previous updates of R2243. At 88 times, on the separate $(241+171)\times173$ material grid, the largest relative spectral errors in ppb are
 
-| Cumulative spatial updates | R2243 | $h=.075$ | $h=.045$ | $h=.029$ |
-|---|---:|---:|---:|---:|
-| Expanded derivative allowance | 1.565512427 | 1.432177531 | 1.405799387 | 1.409895273 |
-| Derivative capped at $5.7$ ppb | 1.565512427 | 1.558823900 | 1.558315509 | 1.558728150 |
+Cumulative spatial updates|R2243|$h=.075$|$h=.045$|$h=.029$
+-|-:|-:|-:|-:
+Expanded derivative allowance|1.565512427|1.432177531|1.405799387|1.409895273
+Derivative capped at $5.7$ ppb|1.565512427|1.558823900|1.558315509|1.558728150
 
 All tabulated maxima occur at $t=5/256$. The last grid loses a small part of the gain. The lowest measured error is above the target $0.01$ ppb.
 

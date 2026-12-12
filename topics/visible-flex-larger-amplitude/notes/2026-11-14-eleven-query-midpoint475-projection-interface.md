@@ -17,11 +17,11 @@ the original ten-query source.
 
 All paths below are relative to this topic.
 
-|File|Bytes|SHA256|
-|---|---|---|
-|`computations/geometry_20261114_eleven_query_domain_operator.py`|27,346|`55358acb92bac869ba2ca1daf2da7772d57be31ccd1fcfd9f7324af80f8ea20b`|
-|`computations/geometry_20261114_eleven_query_projection_warm.py`|13,402|`6aed0dda5515945c73413884fb98d1719eb23fc40ff6b7388805f6108816c298`|
-|`computations/geometry_20261114_eleven_query_projection_response.py`|3,128|`85d0bb81ee969d621c1e2d52a314ad4674caccf1585aa1a079bd453aaa8de3c1`|
+File|Bytes|SHA256
+-|-|-
+`computations/geometry_20261114_eleven_query_domain_operator.py`|27,346|`55358acb92bac869ba2ca1daf2da7772d57be31ccd1fcfd9f7324af80f8ea20b`
+`computations/geometry_20261114_eleven_query_projection_warm.py`|13,402|`6aed0dda5515945c73413884fb98d1719eb23fc40ff6b7388805f6108816c298`
+`computations/geometry_20261114_eleven_query_projection_response.py`|3,128|`85d0bb81ee969d621c1e2d52a314ad4674caccf1585aa1a079bd453aaa8de3c1`
 
 The operator is an independently named copy of the ten-query
 implementation with an explicit three-midpoint list and new schema,
@@ -46,14 +46,14 @@ backtracking and boundary functions remain frozen.
 
 The first eleven-query call requires this actual pair:
 
-|Input|SHA256|
-|---|---|
-|Actual35 `ten-query-warm/warm-001.json.gz`|`24ca673e64fb60d1d5206ec742ce08c653b390bafd5ecd3ffbe54f0b1c1cd25a`|
-|Actual35 `ten-query-warm/driver-status.json`|`214d4eed229c8b63af29bda765dca4506de1646a3addcbd02d0b626068ebf1ff`|
-|Original accepted96 source|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`|
-|Original complete prepared699 input|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`|
-|Completed real zero-H T112 response/J|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`|
-|Original T112 configuration|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`|
+Input|SHA256
+-|-
+Actual35 `ten-query-warm/warm-001.json.gz`|`24ca673e64fb60d1d5206ec742ce08c653b390bafd5ecd3ffbe54f0b1c1cd25a`
+Actual35 `ten-query-warm/driver-status.json`|`214d4eed229c8b63af29bda765dca4506de1646a3addcbd02d0b626068ebf1ff`
+Original accepted96 source|`b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff`
+Original complete prepared699 input|`0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714`
+Completed real zero-H T112 response/J|`e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51`
+Original T112 configuration|`01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5`
 
 The actual35 pair is from public run43616658549. The entry reads and
 checks the caller-declared SHA for both files, then checks the above
@@ -78,19 +78,19 @@ thresholded to zero or replaced by the original preparation.
 
 ## 3. Typed query set and reuse of the original factors
 
-|Group|Kind|Interval|Fraction|
-|---|---|---|---|
-|`0`|Left RMS|`471`|`0.17267316464601146`|
-|`1`|Left RMS|`472`|Same left RMS fraction|
-|`2`|Left RMS|`473`|Same left RMS fraction|
-|`3`|Left RMS|`475`|Same left RMS fraction|
-|`4`|Left RMS|`477`|Same left RMS fraction|
-|`5`|Left RMS|`479`|Same left RMS fraction|
-|`6`|Left RMS|`480`|Same left RMS fraction|
-|`7`|Left RMS|`481`|Same left RMS fraction|
-|`8`|Original collocation midpoint|`473`|`0.5`|
-|`9`|Original collocation midpoint|`475`|`0.5`|
-|`10`|Original collocation midpoint|`477`|`0.5`|
+Group|Kind|Interval|Fraction
+-|-|-|-
+`0`|Left RMS|`471`|`0.17267316464601146`
+`1`|Left RMS|`472`|Same left RMS fraction
+`2`|Left RMS|`473`|Same left RMS fraction
+`3`|Left RMS|`475`|Same left RMS fraction
+`4`|Left RMS|`477`|Same left RMS fraction
+`5`|Left RMS|`479`|Same left RMS fraction
+`6`|Left RMS|`480`|Same left RMS fraction
+`7`|Left RMS|`481`|Same left RMS fraction
+`8`|Original collocation midpoint|`473`|`0.5`
+`9`|Original collocation midpoint|`475`|`0.5`
+`10`|Original collocation midpoint|`477`|`0.5`
 
 Every group contains all 2048 original physical-phi grid points.
 Consequently B has an expected 22,528 rows, not ten rows or eleven

@@ -25,12 +25,12 @@ $\alpha=1/32$接受。该模型固定权重merit由`43.57627837509625`变为
 
 ## 2. 四个独立冻结源
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_twenty_five_query_domain_operator.py`|32768|`55fe72b1bad9cf3ee26b1d29a1a6cefb7f0f62f2570d7703bb8f3dfcd01b2260`|
-|`geometry_20261114_twenty_five_query_condensed_warm.py`|43409|`5dbd5948f815a1fcf4eaf2a08f7d130407ce52c96b25240738d26c6476b48b0c`|
-|`geometry_20261114_twenty_five_query_condensed_response.py`|2622|`8d55ce7f29520318db39de5dcdb0790cdce43452dc29085ec26cbfe042dfa75d`|
-|`geometry_20261114_twenty_five_query_collocation_observer_warm.py`|16732|`be6815071387c34fb25b4f064508af2ab65691bba4ff512d1fa999236a1f4d55`|
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_twenty_five_query_domain_operator.py`|32768|`55fe72b1bad9cf3ee26b1d29a1a6cefb7f0f62f2570d7703bb8f3dfcd01b2260`
+`geometry_20261114_twenty_five_query_condensed_warm.py`|43409|`5dbd5948f815a1fcf4eaf2a08f7d130407ce52c96b25240738d26c6476b48b0c`
+`geometry_20261114_twenty_five_query_condensed_response.py`|2622|`8d55ce7f29520318db39de5dcdb0790cdce43452dc29085ec26cbfe042dfa75d`
+`geometry_20261114_twenty_five_query_collocation_observer_warm.py`|16732|`be6815071387c34fb25b4f064508af2ab65691bba4ff512d1fa999236a1f4d55`
 
 交付目录`/tmp/visible-larger-twenty-five-source/`，各`.py.diff`为相对冻结
 24源的完整差异。旧24源不修改。新domain钉原24domain
@@ -69,16 +69,16 @@ index0至2047排列。left分数保持`0.17267316464601146`，mid分数保持
 2047；原所有left索引后移1；mid473从query17开始，mid485为query24。
 不能用旧24的索引解释当前行段，历史父24记录保持原样。
 
-|对象|当前25-query身份|
-|---|---|
-|完整缩放未知量|原236036|
-|完整B行数|`25×2048 = 51200`|
-|唯一捕获cell|17个，即上述LEFT集合；MID均已在其中|
-|实际查询端点|nodes465至486，共22节点|
-|实际B列并集|`22×338+3 = 7439`|
-|R270声明连续局部布局|同nodes465至486加3个全局control|
-|zero-layout|空int64数组；全部声明列有实际查询块|
-|原C可修正支持|nodes471至482加3个control，共4059列|
+对象|当前25-query身份
+-|-
+完整缩放未知量|原236036
+完整B行数|`25×2048 = 51200`
+唯一捕获cell|17个，即上述LEFT集合；MID均已在其中
+实际查询端点|nodes465至486，共22节点
+实际B列并集|`22×338+3 = 7439`
+R270声明连续局部布局|同nodes465至486加3个全局control
+zero-layout|空int64数组；全部声明列有实际查询块
+原C可修正支持|nodes471至482加3个control，共4059列
 
 相比父24捕获，新增cell465和端点465；端点466已存在。两端原J/P
 来自同一次原完整A/J构造中的捕获，不能声称捕获集合没变，也没有
@@ -150,13 +150,13 @@ payload保全不增加新的BVP验收门。
 
 首次输入严格绑定实际79：
 
-|字段|真实原身份|
-|---|---|
-|run/source|`43663293492` / `31d2ad909638aa3eb3211a9ea0feed632c0e9a2b`|
-|父schema|`exact-constraint-twenty-four-query-condensed-complete-H-warm-v1`|
-|原压缩warm|4868398B，`565e2487317ffbc85560dd01efa2cfb4e479447d51a17216deb4ef61f55b4504`|
-|原JSON status|2683314B，`e790e998ed6eebdc084546131e206dd4e5d723aebf7f92830b3153f82a25a8c0`|
-|公开status gzip|312135B，`aea13404a1cd1109f207cbb2a6f3c46fb885518ab7e29c480ba332ea21d756b6`|
+字段|真实原身份
+-|-
+run/source|`43663293492` / `31d2ad909638aa3eb3211a9ea0feed632c0e9a2b`
+父schema|`exact-constraint-twenty-four-query-condensed-complete-H-warm-v1`
+原压缩warm|4868398B，`565e2487317ffbc85560dd01efa2cfb4e479447d51a17216deb4ef61f55b4504`
+原JSON status|2683314B，`e790e998ed6eebdc084546131e206dd4e5d723aebf7f92830b3153f82a25a8c0`
+公开status gzip|312135B，`aea13404a1cd1109f207cbb2a6f3c46fb885518ab7e29c480ba332ea21d756b6`
 
 公开目录为
 `notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/`。

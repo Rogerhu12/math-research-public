@@ -4,17 +4,17 @@
 
 Restore the 88th state of R2018 section 0, archive 16522367202, ZIP SHA256 d8797fe1576b7f2ce6295b57dc593e584dcfb170ce6a85eb4f746adcd15232b3. Use [the source expansion](../scripts/r2058/source.py), the same dependencies, WORD 0, PART waist. Run 48786595441 at ed3d2aba7a3ae25b41cd9fc77c10ccd5caac4b0d. Run 48786488015 stopped before updates on an obsolete variable reference. The two resolutions have the same denominator degree 6. Use curvature transition 2.990, initial radius 1.653 and support margin .02 with respective sharpness 2100, 4600 and 520.
 
-|Section|$D,M,K$|Shoulder, disk, half-circle|$n$|$\eta$ in ppm|Accepted|
-|---|---|---|---|---|---|
-|0|18,15,10|40,28,46|8|30|144|
-|1|21,16,11|45,30,48|9|18|134|
+Section|$D,M,K$|Shoulder, disk, half-circle|$n$|$\eta$ in ppm|Accepted
+-|-|-|-|-|-
+0|18,15,10|40,28,46|8|30|144
+1|21,16,11|45,30,48|9|18|134
 
 Both original limits were reached. Centered directional tests at $10^{-9}$ gave scaled errors below $1.30\cdot10^{-8}$. The R2054 validation sizes apply here with the displayed values of $n$. Both cosine-grid maxima occur on the shoulder at $(t,x,q)$ near $(.941,1.3455,2.4435)$ and $(.09042,.3683,3.0107)$ respectively. The individual radial, mixed and angular maxima in ppm were $(60.597,51.613,58.282)$ and $(39.721,28.152,46.767)$. Both finite films retain large errors. These measurements do not isolate the effect of symmetry because the inputs, resolutions and costs also differ from R2054.
 
-|Section|Operator ppm, cosine grid|Operator ppm, uniform grid|Initial diameter|First and last half-chord|Largest curvature|
-|---|---|---|---|---|---|
-|0|65.33843|65.09719|3.3061093|1.39089835, 0.72589880|3.017410|
-|1|46.85546|46.30271|3.3062922|1.37024039, 0.70524067|3.008109|
+Section|Operator ppm, cosine grid|Operator ppm, uniform grid|Initial diameter|First and last half-chord|Largest curvature
+-|-|-|-|-|-
+0|65.33843|65.09719|3.3061093|1.39089835, 0.72589880|3.017410
+1|46.85546|46.30271|3.3062922|1.37024039, 0.70524067|3.008109
 
 Uncommitted output archives in table order. Each line gives the Actions artifact, accepted updates and ZIP SHA256.
 

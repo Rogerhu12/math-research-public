@@ -42,13 +42,13 @@ For the skew frame generator \(A\) one can take \((\|A\|,\|A'\|,\|A''\|)\le(6,30
 
 After each step, the code charges the full row rounding radius and recenters. Rotation preserves the previous Euclidean orientation error; \(7/4>\sqrt3\) converts its componentwise rounding radii. For position one additionally charges \((\pi/2)\) times the accumulated orientation error. Every bound includes the whole indicated parameter interval. The wedge, support and cylindrical quantities between nodes lose at most \(11d/2,20d/2,25d/2\) respectively: differentiate the displayed formulas using \(|P|\le\pi,\ |T'|<3,\ |B'|<4.3,\ |\nu'|<6\). The receipt returned the following outward bounds, scaled by \(10^{12}\).
 
-| Quantity | Certified integer bound |
-|---|---:|
-| \(n(e)\cdot e_x\) at \(k=2.838\) | \([-71447681,-39105543]\) |
-| \(n(e)\cdot e_x\) at \(k=2.842\) | \([52269853,84611991]\) |
-| diagonal height \(H\), whole parameter bracket | \([-403810407198,-380078528165]\) |
-| wedge, signed support, cylindrical lower bounds | \(586337623497,\ 565883749477,\ 184996600010\) |
-| endpoint positive coordinate lower bounds | \(854401621190,\ 849759270519\) |
-| absolute principal curvature upper bound | \(2899412208357\) |
+Quantity|Certified integer bound
+-|-:
+\(n(e)\cdot e_x\) at \(k=2.838\)|\([-71447681,-39105543]\)
+\(n(e)\cdot e_x\) at \(k=2.842\)|\([52269853,84611991]\)
+diagonal height \(H\), whole parameter bracket|\([-403810407198,-380078528165]\)
+wedge, signed support, cylindrical lower bounds|\(586337623497,\ 565883749477,\ 184996600010\)
+endpoint positive coordinate lower bounds|\(854401621190,\ 849759270519\)
+absolute principal curvature upper bound|\(2899412208357\)
 
 The source SHA-256 is `f8ba6186f0358dd3d1730ccda1b436887a19c3998b7e45ef53c5eb2e22a3cd55`, guard `e60cab5f5e3a8995c33c3976748f6da9b5c5e630c85d6c80294c70c2b480b48a`, and the newline-terminated local receipt `6843537e713c25f156f80803c5ed13b315ced4721b20c515208177b1e874b0aa`.

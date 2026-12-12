@@ -10,10 +10,10 @@
 
 新消费者绑定：
 
-| 角色 | 源 | SHA-256 |
-|---|---|---|
-| R674 新解析 profile 与实际模型身份 | `exact_reference_tail_interval.py` | `f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225` |
-| R657 分子、多项式乘积和闭角弧公式 | `fullclosed_relative_gram_interval.py` | `5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13` |
+角色|源|SHA-256
+-|-|-
+R674 新解析 profile 与实际模型身份|`exact_reference_tail_interval.py`|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`
+R657 分子、多项式乘积和闭角弧公式|`fullclosed_relative_gram_interval.py`|`5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13`
 
 上述源及其全部小源码依赖均在本课题 `scripts/resume_20261120/` 和原 `notes/`、`scripts/` 中，均由实际 checkout 读取。输入必须是 R671 factory 生成的 canonical bundle、同一 node report、原 scalar 输入；可选同 field 的 reference carrier。新 profile reader 逐项确认实际 $\lambda$、准确符号 $\eta$、mesh、$M$、原 scalar 与 dense/batch/observed 源身份。
 

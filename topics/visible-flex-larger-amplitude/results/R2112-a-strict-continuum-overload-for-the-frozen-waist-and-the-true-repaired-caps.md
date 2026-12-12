@@ -6,10 +6,10 @@ The waist data here are a precisely defined numerical boundary function. Take th
 
 Use the R2092 field trained on $49\times288$ at each clock. For $P=(\operatorname{tr}B)I-B$ and $E(W)=\operatorname{sym}\nabla W$, Codazzi requires the uncentered total boundary load to equal $\int P:E(W)\,dA$. The pointwise support $H_c(K,E)$ from R2032 bounds the integrand from above. The identity also holds for a $C^2$ immersion. Its second fundamental form is continuous and Codazzi holds distributionally by differentiating the Gauss formula and commuting the ambient derivatives. Testing against smooth boundary cutoffs and sending the cutoff width to zero yields the two continuous boundary tractions.
 
-|Clock|Incoming load enclosure|True polar load enclosure|Total load lower|Integrated support upper|Strict excess lower|
-|---|---|---|---:|---:|---:|
-|30|$[1.8143077,1.8199303]$|$[-1.529670,-1.5158770]$|.2846|.171|.1136|
-|32|$[2.4769381,2.4826839]$|$[-2.093766,-2.0816743]$|.3831|.256|.1271|
+Clock|Incoming load enclosure|True polar load enclosure|Total load lower|Integrated support upper|Strict excess lower
+-|-|-|-:|-:|-:
+30|$[1.8143077,1.8199303]$|$[-1.529670,-1.5158770]$|.2846|.171|.1136
+32|$[2.4769381,2.4826839]$|$[-2.093766,-2.0816743]$|.3831|.256|.1271
 
 **Waist and polar boundary integrations.** Directed arithmetic reconstructs the full real discrete Fourier transform from exact samples and interval sine/cosine values at all grid angles. Keep the first 96 modes explicitly. The sum of the absolute coefficient bounds on higher modes is below $2.05\cdot10^{-8}$ for each component and both phases. On each of 65,536 closed angle intervals, evaluate the low modes at its midpoint and add the derivative-sum bound times half the interval width, plus the high tail. Enclose the original endpoint shape components and the same test weights on that interval, then sum with its angular measure.
 
@@ -21,10 +21,10 @@ The code intersects the enclosures at zero and one fixed binary-rational multipl
 
 **Continuous support bound.** Restore the original ODE for the metric and the exact dyadic material field coefficients. On closed radial–angular boxes form the metric, its first derivatives, the Gaussian curvature from the endpoint immersion, and the two eigenvalues $\alpha\ge\beta$ of $E(W)$ in a material orthonormal frame. For $K<0$ test the two admissible endpoint spectra, and for $K>0$ also include the possible stationary maximum $-2\sqrt{K\alpha\beta}$ when both strain eigenvalues are positive and the critical point can lie in its allowed interval. Boxes meeting zero include both curvature branches. Multiply the signed upper support by the positive area factor, with outward arithmetic also when that upper value is negative. The following bounds cover all four consecutive radial ranges, with dividing indices $1080,1322,1564,1806,2048$ in units of $1/640$.
 
-|Clock|First range|Second range|Third range|Fourth range|
-|---|---:|---:|---:|---:|
-|30|.031136|−.106871|−.011249|.257015|
-|32|.041210|−.150971|.017079|.348530|
+Clock|First range|Second range|Third range|Fourth range
+-|-:|-:|-:|-:
+30|.031136|−.106871|−.011249|.257015
+32|.041210|−.150971|.017079|.348530
 
 At clock 30 all four use 4096 angular intervals and radial width $1/5120$. At clock 32 the first, second and fourth use that same refinement. The already directed $1024$-angle, $1/1280$-radial third-range bound suffices. Adding the four upper bounds proves the first table. The R2108 material weights are below 2.48 for both fields, so changing the waist traction by at most .04 alters either load by less than .10. This supplies the stated robustness. The stronger ceiling required to settle the exact $0.1D_0$ reach scale and certification of the actual Cauchy propagation remain separate.
 

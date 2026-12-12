@@ -10,19 +10,19 @@
 
 ## 2. 精确来源
 
-|来源|SHA256|
-|---|---|
-|完整 seed19 driver `fullclosed_supported_unit_normal_lift_so3_qp.py`|`e482428ee68aefa23da5b3b5c0a6b3363f047b0457f67a9193044ef151caec35`|
-|完整 world geometry `so3_supported_unit_normal_lift_geometry.py`|`d84b540d21622d4d609efa5ea85fef432a2dcebb51bea0f3c7c24376294918f4`|
-|原完整192选择器 `fullclosed_point_inequalities_v2.py`|`e783c8a3929a7a31946e8f9ceba86e504a1c4f2139c62c0e7d5eb0c21417abb8`|
-|原曲率与 `pick_extremes`|`a2a5d27edddc6fc20f88fde62677d904bb52db5fa9af37ca82d95272cb21a854`|
-|原完整报告地点 walker `launch_refinement_from_full_report.py`|`4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`|
-|完整 normal operator|`5297192216356970140585eb9e56c521d9f35453211fb5a76086b713350eaa67`|
-|完整 supported-unit base|`e1bb7303540b1e807176ca5e71dcb2798b3f1e4e34909cd207cea300a9d4ebc0`|
-|完整固定 seed provider|`30ea80ec0673f3bdff3e59b97dfb5f7166a296aeb4b989fbca18b2feb5e9544c`|
-|完整固定 seed mean kernel|`bd9c0761e101679b10ff52d50f27a3dfb964687130c59878d756389b304ee771`|
-|完整 reference producer/context|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`|
-|原 observation-plan source|`26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d`|
+来源|SHA256
+-|-
+完整 seed19 driver `fullclosed_supported_unit_normal_lift_so3_qp.py`|`e482428ee68aefa23da5b3b5c0a6b3363f047b0457f67a9193044ef151caec35`
+完整 world geometry `so3_supported_unit_normal_lift_geometry.py`|`d84b540d21622d4d609efa5ea85fef432a2dcebb51bea0f3c7c24376294918f4`
+原完整192选择器 `fullclosed_point_inequalities_v2.py`|`e783c8a3929a7a31946e8f9ceba86e504a1c4f2139c62c0e7d5eb0c21417abb8`
+原曲率与 `pick_extremes`|`a2a5d27edddc6fc20f88fde62677d904bb52db5fa9af37ca82d95272cb21a854`
+原完整报告地点 walker `launch_refinement_from_full_report.py`|`4d9dd319052d4e503e881c1a9f404501c0bb2f26dfb859cd836210f2a624bf60`
+完整 normal operator|`5297192216356970140585eb9e56c521d9f35453211fb5a76086b713350eaa67`
+完整 supported-unit base|`e1bb7303540b1e807176ca5e71dcb2798b3f1e4e34909cd207cea300a9d4ebc0`
+完整固定 seed provider|`30ea80ec0673f3bdff3e59b97dfb5f7166a296aeb4b989fbca18b2feb5e9544c`
+完整固定 seed mean kernel|`bd9c0761e101679b10ff52d50f27a3dfb964687130c59878d756389b304ee771`
+完整 reference producer/context|`4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3`
+原 observation-plan source|`26f61a83505938d409ad97fdfd2b3a96d77dd0233810980aa8cd19faa9920d0d`
 
 上述小源码均逐个小于100KB。检查使用完整来源文字、指定函数和纯 AST；没有读取未知大型 runner 报告。
 
@@ -146,16 +146,16 @@ $$
 
 07真实 Actions run `45909290354/1` 已返回 warm 与独立4e reference两步，均 returncode=0。完整紧凑卷 `2026-11-26-public-actions-45909290354-1-part-001.md` 为22619B，SHA256 `94ba3a5dac8397466e6b328683bb7739754e25c4c70347aef2502e99adcdab15`；reference实际来源commit `d2fa260c0adde7c89e94a96cafc8be03ced3a091`，29792B report SHA256 `78411d9a91633816fd514b927d288ad17922b67eca0f5bd4fd400ec3a06b1821`。这些是实际返回，不是本文推算的数组。
 
-|实际07对象|完整SHA256|
-|---|---|
-|warm NPZ（与05相同）|`3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c`|
-|完整scalar数学参数（与05相同）|`e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa`|
-|node report（与05不同）|`1820f7c37d54e615c678c688da44c2f5aa0c1d7f4b0ebc00d3bad681dab59aa0`|
-|scalar原始文件（与05不同）|`931565a140891ecd6dedf579b778f3c95ab5172b1deeeddc892c1f1552c7d159`|
-|reference NPZ（与05不同）|`e435343954ed3c9fd2617e36185a1e0a71213cc6b432eb94578066954930c5db`|
-|observation carrier NPZ（与05不同）|`7c8b3cbffd66a360b01341db8e1179f211da3c264de85812020a5e48ad5637c3`|
-|reference model（与05不同）|`d10049842d5a4d661f7c458066771cfd6a52642c2730fc1bce46a2566a9a8722`|
-|实际旧payload完整provenance|`2a536f54bf3e41d10797f8706837f813871cd8c7cc755421a6bb1dd7936cc983`|
+实际07对象|完整SHA256
+-|-
+warm NPZ（与05相同）|`3df37dd362a1c700eaa86eece3d0b9a17524068c2a78fe0bebb1e96f1d09518c`
+完整scalar数学参数（与05相同）|`e640aec831df350fa69740650b723a7d2d55676ca64ffb5ddabbacb3ab7d6dfa`
+node report（与05不同）|`1820f7c37d54e615c678c688da44c2f5aa0c1d7f4b0ebc00d3bad681dab59aa0`
+scalar原始文件（与05不同）|`931565a140891ecd6dedf579b778f3c95ab5172b1deeeddc892c1f1552c7d159`
+reference NPZ（与05不同）|`e435343954ed3c9fd2617e36185a1e0a71213cc6b432eb94578066954930c5db`
+observation carrier NPZ（与05不同）|`7c8b3cbffd66a360b01341db8e1179f211da3c264de85812020a5e48ad5637c3`
+reference model（与05不同）|`d10049842d5a4d661f7c458066771cfd6a52642c2730fc1bce46a2566a9a8722`
+实际旧payload完整provenance|`2a536f54bf3e41d10797f8706837f813871cd8c7cc755421a6bb1dd7936cc983`
 
 这些实际事实只允许 R706 已证明的同准确scalar参数关系；不允许把旧工作场、旧数组字节、旧误差或地点全集自动迁证到07。07在300秒scalar预算下实际1872叶、scalar_tolerance_reached=false；05对应真实2397叶。这提供一条必要输入再生途径：用原精确整数/Fraction优先细分顺序、完整原参数、真实记录的2397叶重新生成旧载体候选，并仅在整个 NPZ 摘要真正等于原 dc5 时允许读取其旧地址。旧node/scalar文件不能用当前文件冒名；完整来源区别、确定性证明、原profile定义标签和最终整SHA门槛必须由新重建源保存。该必要消费者在本次登记时尚未执行，旧G跨run字节责任仍未支付。
 

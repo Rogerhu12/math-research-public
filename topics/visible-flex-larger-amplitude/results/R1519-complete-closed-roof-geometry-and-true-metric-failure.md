@@ -2,14 +2,14 @@
 
 **A fully specified changing-metric closed movie, not a completed README solution.** The complete proof below applies to one physical family, including its true pole charts and both whole exterior caps. Its initial diameter is the actual initial closed image diameter.
 
-| Requirement | Established value for this one family |
-| --- | --- |
-| Connected closed C² embedded surface; strong spatial-C² continuity | Explicit band, side, rounded rims and two planar material disks |
-| Full E(3) material quotient | Greater than .57, hence greater than .2D0 |
-| Initial diameter | D0<2.83 |
-| Reach at every time | At least .285, hence greater than .1D0 |
-| Genuine Euclidean image quotient | Positive, by a strict decrease in whole enclosed volume greater than .13 |
-| One common metric at the stated material registration | Impossible at relative angular-row error less than .64 |
+Requirement|Established value for this one family
+-|-
+Connected closed C² embedded surface; strong spatial-C² continuity|Explicit band, side, rounded rims and two planar material disks
+Full E(3) material quotient|Greater than .57, hence greater than .2D0
+Initial diameter|D0<2.83
+Reach at every time|At least .285, hence greater than .1D0
+Genuine Euclidean image quotient|Positive, by a strict decrease in whole enclosed volume greater than .13
+One common metric at the stated material registration|Impossible at relative angular-row error less than .64
 
 The full original packages are preserved unchanged in scripts/r1519/. The source-only assembler extracts eight literal files, checks syntax and their actual local imports, and executes no scientific producer. The band certificate is explicitly the separately completed cold reconstruction in its original receipt; it is not relabeled as recovery of the lost earlier source. Original and reconstructed scalar returns remain distinct.
 

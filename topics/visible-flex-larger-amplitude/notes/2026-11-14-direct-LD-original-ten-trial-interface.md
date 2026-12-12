@@ -4,10 +4,10 @@
 
 本入口直接衔接 [868块形成](2026-11-14-rawcell0-direct-longdouble-capture-interface.md) 与 [完整1372系统](2026-11-14-direct-LD-complete1372-system-interface.md)。唯一方向来源是实际54新矩阵的一致重解，不使用旧41或43方向冒充。全部科学运行仅在公开仓库 Actions。
 
-| 新源 | SHA256 |
-| --- | --- |
-| `geometry_20261114_native_direct_ld_trial_replay.py` | `41976f4298d361ad06d0753698eebcd5149d3ce56410904768d6426610c2984e` |
-| `geometry_20261114_native_direct_ld_trial_replay_hook.mjs` | `373c82c75152a800246e84618fb2ba72fc0b3960e3b3e4eff9b7590724bad4ce` |
+新源|SHA256
+-|-
+`geometry_20261114_native_direct_ld_trial_replay.py`|`41976f4298d361ad06d0753698eebcd5149d3ce56410904768d6426610c2984e`
+`geometry_20261114_native_direct_ld_trial_replay_hook.mjs`|`373c82c75152a800246e84618fb2ba72fc0b3960e3b3e4eff9b7590724bad4ce`
 
 两个文件薄改原 rawcell0-step replay。Python增加新的capture目录、实际result SHA、source与独立矩阵身份；Node只改绑定和schema。原核心的十个alpha、无J `evaluate`、全部guard和严格 `test.norm < ev.norm` 接受分支保持原表达式；源码插入继续逐字反向恢复到原核心，未加入线性残差门、删模或改变原容差。
 

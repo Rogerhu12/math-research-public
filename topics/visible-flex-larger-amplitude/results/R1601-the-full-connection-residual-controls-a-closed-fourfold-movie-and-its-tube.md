@@ -101,14 +101,14 @@ Take the componentwise maxima of the three multipliers in (3) and add $2\gamma(d
 
 Here are upper bounds from the directed calculation including the factor of three for the mixed derivative in $H_0$; $k_c=8c$. The [calculation and inputs](../notes/2026-12-10-r1601-whole-dihedral-metric-and-trace.md) include the infinite cap and all angles.
 
-|$k_c$|$d_F$|$d_X$|$b_*$|$H_0$|$H_1$|$H_2$|
-|---|---|---|---|---|---|---|
-|4|8|11|79|4461|4|8|
-|6|8|12|56|2475|4|8|
-|8|8|12|45|1707|4|9|
-|10|8|12|38|1314|4|9|
-|12|8|13|34|1092|4|10|
-|16|8|14|29|849|4|11|
+$k_c$|$d_F$|$d_X$|$b_*$|$H_0$|$H_1$|$H_2$
+-|-|-|-|-|-|-
+4|8|11|79|4461|4|8
+6|8|12|56|2475|4|8
+8|8|12|45|1707|4|9
+10|8|12|38|1314|4|9
+12|8|13|34|1092|4|10
+16|8|14|29|849|4|11
 
 Use the last row. This proves (1); the curvature estimate is
 $$

@@ -63,20 +63,20 @@ The connection difference is obtained by the same tangential projection as above
 
 Each of the three designs has three prescribed allocations with four nonzero phases at each allocation. The first two start at the receiver, the third starts near the initial end. Word 0 does not penalize the shape norm, the other two do. The held check is on a separate denser radial and shifted angular grid. Below are its last-allocation maximum absolute Gauss errors, complex first-order equation errors (in the displayed base scaling, **not** the invariant connection norm of R1601) and maximum absolute physical principal curvatures. These are finite samples only.
 
-|word|radial degree|$J$|$\phi$|Gauss|Codazzi|curvature|
-|---|---|---|---|---|---|---|
-|0|36|8|4 pi/8|0.0756489|0.00804173|2.53288|
-|0|36|8|3 pi/8|0.0812615|0.220867|2.54513|
-|0|36|8|2 pi/8|0.0489858|0.379014|2.92387|
-|0|36|8|1 pi/8|0.0140959|0.103410|2.91965|
-|1|40|9|4 pi/8|0.0773432|0.00715168|2.53206|
-|1|40|9|3 pi/8|0.0802788|0.206091|2.59964|
-|1|40|9|2 pi/8|0.0427944|0.430323|2.90084|
-|1|40|9|1 pi/8|0.0128165|0.119387|2.90306|
-|2|42|10|1 pi/8|0.0118343|0.136018|2.91044|
-|2|42|10|2 pi/8|0.0382222|0.471656|2.91170|
-|2|42|10|3 pi/8|0.0726313|0.483124|3.19556|
-|2|42|10|4 pi/8|0.0770601|0.0161314|2.63046|
+word|radial degree|$J$|$\phi$|Gauss|Codazzi|curvature
+-|-|-|-|-|-|-
+0|36|8|4 pi/8|0.0756489|0.00804173|2.53288
+0|36|8|3 pi/8|0.0812615|0.220867|2.54513
+0|36|8|2 pi/8|0.0489858|0.379014|2.92387
+0|36|8|1 pi/8|0.0140959|0.103410|2.91965
+1|40|9|4 pi/8|0.0773432|0.00715168|2.53206
+1|40|9|3 pi/8|0.0802788|0.206091|2.59964
+1|40|9|2 pi/8|0.0427944|0.430323|2.90084
+1|40|9|1 pi/8|0.0128165|0.119387|2.90306
+2|42|10|1 pi/8|0.0118343|0.136018|2.91044
+2|42|10|2 pi/8|0.0382222|0.471656|2.91170
+2|42|10|3 pi/8|0.0726313|0.483124|3.19556
+2|42|10|4 pi/8|0.0770601|0.0161314|2.63046
 
 No allocation gives a usable movie. In particular on the outgoing word the pi/4 Gauss error falls from .0704 to .0382 while the separate first-order defect rises from .216 to .472. This is not evidence of uniform convergence or a proof of nonexistence. The original word 2 stopped at the first derivative preflight because the seed had only the 109 even coordinates instead of the required 197. In the original source the first two lines under the branch testing whether prev is None in Cell.init were replaced by the single return of the even starter times sin(phase). The linked source appends zeros for the missing sector; the two completed words start with only the even sector and used those same initial values. The corrected run covered word 2 only.
 

@@ -17,11 +17,11 @@
 `computations/geometry_20261114_quintic_metric_interval.py` 当前字节与旧
 执行冻结源码一致：
 
-| 对象 | SHA256 |
-| --- | --- |
-| interval 源码，18183 字节 | `f19995bfd92bfdabd43fbf2f0fa6956788e74d18e68ceda77fb8405b17299a4a` |
-| 旧 `.984` 接受输入，2613662 字节 | `3ac8c8efa20670342021487a197443f6e1b2ad60f35c7bf2864f355a06424b69` |
-| 旧冻结二阶节点 jets，1195888 字节 | `ea653c839655b88cb0fabf50566f8cece44057c2bf81a4cc06fffdb5d380c9f9` |
+对象|SHA256
+-|-
+interval 源码，18183 字节|`f19995bfd92bfdabd43fbf2f0fa6956788e74d18e68ceda77fb8405b17299a4a`
+旧 `.984` 接受输入，2613662 字节|`3ac8c8efa20670342021487a197443f6e1b2ad60f35c7bf2864f355a06424b69`
+旧冻结二阶节点 jets，1195888 字节|`ea653c839655b88cb0fabf50566f8cece44057c2bf81a4cc06fffdb5d380c9f9`
 
 保存的旧报告确为 `415/415` 区间全部执行，最小正余量
 `1.8962168920738398e-08`，完整材料密度下界

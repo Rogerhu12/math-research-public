@@ -59,12 +59,12 @@ which is a rigorous lower bound for the metric distance needed to reach $v=V$. A
 
 With denominator $D=18446744073709551616$, the complete original return is:
 
-| Quantity | Directed integer enclosure |
-|---|---|
-| $L$ | $[37328721048299198693,37357745564305730988]/D$ |
-| Uniform lower angle | $12054280243717227422/D$ |
-| Boundary-distance lower bound | $17663623586286454163/D>.9575469533108985$ |
-| Negative principal-curvature upper bound | $35818134516016079696/D<1.941705$ |
+Quantity|Directed integer enclosure
+-|-
+$L$|$[37328721048299198693,37357745564305730988]/D$
+Uniform lower angle|$12054280243717227422/D$
+Boundary-distance lower bound|$17663623586286454163/D>.9575469533108985$
+Negative principal-curvature upper bound|$35818134516016079696/D<1.941705$
 
 The smallest certified cell is $(i,j)=(84,269)$. Its location is diagnostic; coverage is the full grid. The original run completed with $(N_q,N_y,N_v,V)=(2048,512,270,27/20)$. The prior R1457 budgets were not rerun or replaced.
 

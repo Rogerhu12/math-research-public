@@ -21,12 +21,12 @@ The ratio is globally defined because both coefficients acquire the same phase u
 
 Use the physical functions in [R1739](R1739-preserving-two-low-modes-while-changing-the-closed-reference.md), with $L=.78,\ e_8=.000035$, the two values of $s$, two values of $e_2$ and setting 43. Put $P_\pm=X\pm Y$, $S_0,S_1$ their outward shape operators. Write $\widehat B$ for the potential in that result. The [new calculation](../scripts/r1790-split-the-gauss-fields.py) gives the following inequalities. In the notation of the directed [R1751 module](../scripts/r1751/endpoint_normal_tubes.py), $\mathcal B=n\,\mathrm{II}/r^2$ where $n=|P_q\times P_y|/r^2$. Columns give strict lower bounds on $-\mathcal B_{qq}$ for $0\le y\le c$, lower bounds on $\det\mathcal B$ at $y=c$, and upper bounds on $\widehat B$ on $[c,8]$. The first two hold for both signs on the entire circle.
 
-|case|$s$|$e_2$|$512c$|angular|determinant|potential|slabs|depth|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|.12|.323|902|.000488|.732|−1.99|155|2|
-|1|.12|.330|903|.000128|.734|−1.99|230|4|
-|2|.32|.323|901|.000276|.459|−1.50|143|2|
-|3|.32|.330|902|.000410|.460|−1.50|180|3|
+case|$s$|$e_2$|$512c$|angular|determinant|potential|slabs|depth
+-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|.12|.323|902|.000488|.732|−1.99|155|2
+1|.12|.330|903|.000128|.734|−1.99|230|4
+2|.32|.323|901|.000276|.459|−1.50|143|2
+3|.32|.330|902|.000410|.460|−1.50|180|3
 
 First the [R1739 position routines](../scripts/r1739/deformed_two_eight_geometry.py) suggest a cut on 4097 radial nodes restricted to $y<3$ and 320 angles. Only the directed test is used in the proof. It integrates from zero with the order-ten Taylor enclosure of R1751, initial slabs of at most $1/64$, with adaptive halving and outward angular intervals on 96, 384, 1024 or 2048 cells per quadrant. It uses the enclosed endpoint values at the cut and checks the potential separately on intervals of length $1/512$. Symmetry supplies the remaining quadrants and the southern half.
 
@@ -83,9 +83,9 @@ for each of the two mirrors, allowing different witnessing labels. The inequalit
 
 Run the linked script with HIGHER_POWER equal to the case number, the two linked Python modules in the working directory, Python 3.12, python-flint 0.8.0, NumPy 2.2.6 and SciPy 1.15.3, single-threaded BLAS. Each [original job](https://github.com/Rogerhu12/math-research-public/actions/runs/48707194342) accepted its first proposed cut. The untracked gauss-homotopy.json stores the sampled regions, attempts and directed bounds with endpoint state.
 
-|case|job|bytes|SHA-256|
-|---:|---:|---:|---|
-|0|149721240306|591|927ccd306153673fe6ec8c2d51e9b45e6a1930381b6f44a85a7fbb86b466f6f6|
-|1|149721240654|592|b59aa0c48496217a5612450638befcb822924c1d33cb2e82e637d316fe3e623e|
-|2|149721240214|591|3da6524bc5f4f9766d2c6a3461f9621358d87a2c18f630c564a8d61aa0792461|
-|3|149721240282|594|85c5a66a8d0e0b51de17be8227f62bbff47349d33bc2fcd9ed7c587542e7f064|
+case|job|bytes|SHA-256
+-:|-:|-:|-
+0|149721240306|591|927ccd306153673fe6ec8c2d51e9b45e6a1930381b6f44a85a7fbb86b466f6f6
+1|149721240654|592|b59aa0c48496217a5612450638befcb822924c1d33cb2e82e637d316fe3e623e
+2|149721240214|591|3da6524bc5f4f9766d2c6a3461f9621358d87a2c18f630c564a8d61aa0792461
+3|149721240282|594|85c5a66a8d0e0b51de17be8227f62bbff47349d33bc2fcd9ed7c587542e7f064

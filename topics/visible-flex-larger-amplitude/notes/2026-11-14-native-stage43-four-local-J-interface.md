@@ -14,22 +14,22 @@ d7d00de365b2118e1346e8f8630d5bad408957da91fdf51f38496f73b0e0c5f2
 
 该文件只复制原件，没有新算 gamma、xi、谱、范数或任何根/RHS/J。其四级原记录如下；第二、三级的 geometry 相同但完整状态 SHA 不同，不能合并两个局部矩阵。
 
-|级索引|原 x|原 r|原 w|原 dlogwdx|
-|---:|---:|---:|---:|---:|
-|0|0.9166666666666666|0.23103771501074039|0.028151989854083202|-1.4777906263761906|
-|1|0.9583333333333333|0.23125319169184086|0.02647874198852758|-1.4632935958199547|
-|2|0.9583333333333333|0.23125319169184086|0.02647874198852758|-1.4632935958199547|
-|3|1|0.23145444223065165|0.024920457919589727|-1.447920384241892|
+级索引|原 x|原 r|原 w|原 dlogwdx
+-:|-:|-:|-:|-:
+0|0.9166666666666666|0.23103771501074039|0.028151989854083202|-1.4777906263761906
+1|0.9583333333333333|0.23125319169184086|0.02647874198852758|-1.4632935958199547
+2|0.9583333333333333|0.23125319169184086|0.02647874198852758|-1.4632935958199547
+3|1|0.23145444223065165|0.024920457919589727|-1.447920384241892
 
 原 h 的 bits 是555555555555b53f；原 port 为1；原 sigma 的 bits 是27c23cdad1aab53c。原 w 明确变化，因此 R269 的常 w 特例不适用于这一步。这里没有另外计算这些数的比值、变化幅度或稳定参数。关于需要区分的误差层，见 [R271](../results/R271-discrete-RK-stage-gauge-covariance.md) 与 [R272](../results/R272-native-RK-reference-and-propagation-error-split.md)。
 
 ## 2. 冻结源码
 
-|文件|字节数|SHA256|Git blob|
-|---|---:|---|---|
-|[geometry_20261114_native_stage43_local_j_probe.py](../computations/geometry_20261114_native_stage43_local_j_probe.py)|21416|1185bbda5390c7ef3a9043ac59139b9359fececc802146f4be64aa7639730b21|d650412aafb0b26ce850435ff3fbcb72b7d4ba81|
-|[geometry_20261114_native_stage43_local_j_probe_hook.mjs](../computations/geometry_20261114_native_stage43_local_j_probe_hook.mjs)|38399|8992f3920729b0f6eabf7a1e15520290fc47942c72c0c4d6433d8ac6cb291059|859cee4670526ad54fa79832e1c248a3b6da321f|
-|[geometry_20261114_native_stage43_local_j_window.mjs](../computations/geometry_20261114_native_stage43_local_j_window.mjs)|6224|966ddc4946cc63f69260dd1871c2ac31ad0383eb5593f6c3a0b45b0cfcdef5ec|11072380370530c282be3b755ed8825675a12b2f|
+文件|字节数|SHA256|Git blob
+-|-:|-|-
+[geometry_20261114_native_stage43_local_j_probe.py](../computations/geometry_20261114_native_stage43_local_j_probe.py)|21416|1185bbda5390c7ef3a9043ac59139b9359fececc802146f4be64aa7639730b21|d650412aafb0b26ce850435ff3fbcb72b7d4ba81
+[geometry_20261114_native_stage43_local_j_probe_hook.mjs](../computations/geometry_20261114_native_stage43_local_j_probe_hook.mjs)|38399|8992f3920729b0f6eabf7a1e15520290fc47942c72c0c4d6433d8ac6cb291059|859cee4670526ad54fa79832e1c248a3b6da321f
+[geometry_20261114_native_stage43_local_j_window.mjs](../computations/geometry_20261114_native_stage43_local_j_window.mjs)|6224|966ddc4946cc63f69260dd1871c2ac31ad0383eb5593f6c3a0b45b0cfcdef5ec|11072380370530c282be3b755ed8825675a12b2f
 
 文件均小于100KB，通过 GitHub 小文本接口保存；root负责分支与发布。三个文件独立于所有已冻结 native/41/43 源。当前新终端只用于纯源码 AST/语法和字符串往返验证，未导入数学模块或运行任何科学数值。
 

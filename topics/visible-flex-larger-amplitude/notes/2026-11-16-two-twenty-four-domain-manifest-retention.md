@@ -12,10 +12,10 @@
 
 固定恢复提交439d4f63a4e60e831f4655c27704fca081db2e09，以下相对路径均在topics/visible-flex-larger-amplitude/下。
 
-| 原路径 | 字节 | Git blob | SHA-256 |
-|---|---:|---|---|
-| notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json | 650502 | 264be53d2b49692ae38e7bcf653ad5b57be60ec3 | 5c20a6fdd0d0450c248107c90a5bb2e754a05d76d0e102a421f127233b135839 |
-| notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json | 650500 | 8a75bd0bdcb69b0c62e0069674f4d7694b3b53d5 | d08e1ba67554e7aad58368820997186c4a0364e77aa28b8831986d3ffeb70676 |
+原路径|字节|Git blob|SHA-256
+-|-:|-|-
+notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json|650502|264be53d2b49692ae38e7bcf653ad5b57be60ec3|5c20a6fdd0d0450c248107c90a5bb2e754a05d76d0e102a421f127233b135839
+notes/public-actions-43663293492-1-condensedqp/twenty-four-condensed-warm/domain-operator/manifest.json|650500|8a75bd0bdcb69b0c62e0069674f4d7694b3b53d5|d08e1ba67554e7aad58368820997186c4a0364e77aa28b8831986d3ffeb70676
 
 原两文件各列215项导出记录；原审计只判读当时固定树的引用及恢复关系，不证明任何动态程序从不依赖它们。producer写新manifest；完整artifact reader从固定ZIP读清单及NPZ；后续warm/status来自各自真实父输入。这些范围和17组94行引用的逐条原判读均在完整原说明中。
 

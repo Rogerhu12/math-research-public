@@ -22,13 +22,13 @@
 
 ## 2. 三个新运行源及完整冻结清单
 
-| 文件 | UTF-8字节数 | SHA256 | 小文本blob |
-|---|---:|---|---|
-| geometry_20261115_R354_thirty_seven_query_scalar_capture.py | 26648 | `0a8f4920d5f4c080c64f5e9ea6aedd203c90a475d99c4e73d5ddce6e7a9d5a90` | `6e00e8acb38f2cdaa71598ab912a12be1ebf34fb` |
-| exact_20261115_R354_thirty_seven_closed_query_domain.py | 36928 | `cf4fa7b33bfcc13cd68193c3abc9b2da8edae4b90e64c16bcfbcce863a095d89` | `d207ec0f4586cf3ec4984a6f4071a933901b1976` |
-| geometry_20261115_R354_thirty_seven_closed_query_same_job.py | 36809 | `825caec6efc3fa7fca5daf9d70a9bed907bb0fe91b3fb39858b9d0da3a66d516` | `9ef807e550b65fb6cd31fef03863eeba37b661e4` |
-| public-thirty-seven-R354-closed-query-domain-request.json | 35920 | `a6b9cf0aadb43d89ac072cb2c650a8b125005aabf99322434c108a6983b85419` | `13e627966ee5ac3deee9d65ec0314a77cec0e1b3` |
-| visible-larger-public-thirty-seven-R354-closed-query-domain.yml | 10463 | `0fb881b1e2f753c788d2a7854361ccba183b1fbc4b53b9ecc48dd8a9828dd265` | `28720faad25b98db7cce5fc3ecf902dca4addcc7` |
+文件|UTF-8字节数|SHA256|小文本blob
+-|-:|-|-
+geometry_20261115_R354_thirty_seven_query_scalar_capture.py|26648|`0a8f4920d5f4c080c64f5e9ea6aedd203c90a475d99c4e73d5ddce6e7a9d5a90`|`6e00e8acb38f2cdaa71598ab912a12be1ebf34fb`
+exact_20261115_R354_thirty_seven_closed_query_domain.py|36928|`cf4fa7b33bfcc13cd68193c3abc9b2da8edae4b90e64c16bcfbcce863a095d89`|`d207ec0f4586cf3ec4984a6f4071a933901b1976`
+geometry_20261115_R354_thirty_seven_closed_query_same_job.py|36809|`825caec6efc3fa7fca5daf9d70a9bed907bb0fe91b3fb39858b9d0da3a66d516`|`9ef807e550b65fb6cd31fef03863eeba37b661e4`
+public-thirty-seven-R354-closed-query-domain-request.json|35920|`a6b9cf0aadb43d89ac072cb2c650a8b125005aabf99322434c108a6983b85419`|`13e627966ee5ac3deee9d65ec0314a77cec0e1b3`
+visible-larger-public-thirty-seven-R354-closed-query-domain.yml|10463|`0fb881b1e2f753c788d2a7854361ccba183b1fbc4b53b9ecc48dd8a9828dd265`|`28720faad25b98db7cce5fc3ecf902dca4addcc7`
 
 本接口文件独立提供最终身份。表内源字节均保留在小文本对象中；root独占公开分支发布。原科学构造差异可从前后源重建：最初三源/生成模块完整差异blob4696c0532767610093abaa9eeb685841e53580b8仅作为已读版本的来源。此次随后仅改samejob元数据选择/单份读回及依赖pins；capture0a8f4920、consumercf4fa7b3和私有84af生成模块逐字不变。最终完整纯传输diff另交root，无需把可重建diff当新科学数据入仓。
 

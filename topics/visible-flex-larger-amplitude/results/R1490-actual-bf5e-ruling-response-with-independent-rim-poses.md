@@ -170,11 +170,11 @@ If the first \(m\) radial moments vanish, the binomial expansion of (1), with co
 \]
 Any four independent compact radial bump functions have a nonzero combination annihilating the first three moments. For \(m=3\), the upward rounded response factors are:
 
-| Inner cut \(r_i\) | \(\eta^3/(1-\eta)\) upper bound |
-|---:|---:|
-| .50 | \(9.85896\cdot10^{-7}\) |
-| .42 | \(2.818219\cdot10^{-6}\) |
-| .34 | \(1.0089419\cdot10^{-5}\) |
+Inner cut \(r_i\)|\(\eta^3/(1-\eta)\) upper bound
+-:|-:
+.50|\(9.85896\cdot10^{-7}\)
+.42|\(2.818219\cdot10^{-6}\)
+.34|\(1.0089419\cdot10^{-5}\)
 
 These bound only the scalar observation, not the other Cartesian components, six joining jets or waist-moment operator. Injectivity is unchanged.
 

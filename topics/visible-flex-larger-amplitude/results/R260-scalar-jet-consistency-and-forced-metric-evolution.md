@@ -347,14 +347,14 @@ $$
 
 这里只核原源码，不给尚未完成的新场填写数值误差。三组实际冻结设计控制由 v3 PrefixControlsProfile 定义；v4 冻结同一份完整 v3 scalar spec，不把 active 参数向量为空误认为三个原 bump 消失。
 
-|段|半径的同源定义|返回 $\nu,\eta$ 与真实导数的关系|
-|---|---|---|
-|原 .99 prefix|保存节点 jet 的五次 Hermite；有 bump 的共同细分上次数至多六|对同一个实多项式，解析导数一致；精确共享节点系数、舍入系数及浮点求值仍须按其真实身份区分|
-|三个冻结控制|$p_i w_i^2\,64x^3(1-x)^3$，端点零、一次、二次 jet 为零|同一多项式定义中的控制列为真实一二导，因此不会凭空修复或增加基函数的 $\varepsilon_0,\varepsilon_1$；舍入另计|
-|AngleConnector|固定 48 点、三 panel 的部分积分有限和|返回 $\nu=\sin\varphi$、$\eta=-k\cos\varphi$；相位满足 $\varphi_s=-k$ 的实公式中有 $\eta=\nu'$，但一般没有 $a_{48}'=\nu$|
-|connector 后的显式 coast|$a_T-.985(s-T)$|在同一实仿射定义中 $\nu=-.985=a'$、$\eta=0$|
-|terminal bridge 的 flat turn / brake|原固定 64 点有限和|$\nu=\sin p$；半径导数要微分该有限和，不能用 $\sin p$ 直接替代|
-|terminal bridge 内部 coast|原 64 点常相位有限和，仍为仿射|字面斜率是 $\sin p_0$ 乘原归一化权重总和；不应在位值证明里未经说明把该和设为一|
+段|半径的同源定义|返回 $\nu,\eta$ 与真实导数的关系
+-|-|-
+原 .99 prefix|保存节点 jet 的五次 Hermite；有 bump 的共同细分上次数至多六|对同一个实多项式，解析导数一致；精确共享节点系数、舍入系数及浮点求值仍须按其真实身份区分
+三个冻结控制|$p_i w_i^2\,64x^3(1-x)^3$，端点零、一次、二次 jet 为零|同一多项式定义中的控制列为真实一二导，因此不会凭空修复或增加基函数的 $\varepsilon_0,\varepsilon_1$；舍入另计
+AngleConnector|固定 48 点、三 panel 的部分积分有限和|返回 $\nu=\sin\varphi$、$\eta=-k\cos\varphi$；相位满足 $\varphi_s=-k$ 的实公式中有 $\eta=\nu'$，但一般没有 $a_{48}'=\nu$
+connector 后的显式 coast|$a_T-.985(s-T)$|在同一实仿射定义中 $\nu=-.985=a'$、$\eta=0$
+terminal bridge 的 flat turn / brake|原固定 64 点有限和|$\nu=\sin p$；半径导数要微分该有限和，不能用 $\sin p$ 直接替代
+terminal bridge 内部 coast|原 64 点常相位有限和，仍为仿射|字面斜率是 $\sin p_0$ 乘原归一化权重总和；不应在位值证明里未经说明把该和设为一
 
 源码依据：
 
@@ -562,18 +562,18 @@ $$
 
 下列 SHA256 仅是本次读取文件的身份记录，不是一次数值运行的回执：
 
-|源文件（均在 computations/）|SHA256|
-|---|---|
-|geometry_20261114_full_scalar_profile.py|8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b|
-|geometry_20261114_prefix_controls_profile.py|f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24|
-|geometry_20261114_r225_fixed_profile.py|478d0bf603ea05a9f20228ff2fd591e2f767e6ab0686a6129b1114aa831b0c6c|
-|strong_20261114_scaled_core_tail_connector.py|661d5d84dc0dd3da46f4936c2c3ad28f80df3475f421c56d770a2afa6402ac08|
-|alternative-neck-provider.py|84ed048425c8b0f4deeec8af37828e318150cde5d59995da77f64d923591b9c2|
-|alternative-neck-flatturn.py|c0578ed401a2433c72ec99702c9c32a8412c66264a7fb81a8b8c74ba054fbbdd|
-|alternative-neck-excursion.py|f70571b8356e33cb89eabae2dba4e173e6612dac4d65d5df74f5ec14c34ad53c|
-|alternative-outward-probe.py|cf163a5c42cff95137a78eefda058b6a18f5f226b4261b686a42e645f4002fcb|
-|geometry_20261114_fft_frenet.py|973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401|
-|geometry_20261114_large_core_saved_prefix.py|51eab8cdc878e22ad2c57bab129b1ef31463799596fcc40399fd8b0714ccbea0|
+源文件（均在 computations/）|SHA256
+-|-
+geometry_20261114_full_scalar_profile.py|8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b
+geometry_20261114_prefix_controls_profile.py|f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24
+geometry_20261114_r225_fixed_profile.py|478d0bf603ea05a9f20228ff2fd591e2f767e6ab0686a6129b1114aa831b0c6c
+strong_20261114_scaled_core_tail_connector.py|661d5d84dc0dd3da46f4936c2c3ad28f80df3475f421c56d770a2afa6402ac08
+alternative-neck-provider.py|84ed048425c8b0f4deeec8af37828e318150cde5d59995da77f64d923591b9c2
+alternative-neck-flatturn.py|c0578ed401a2433c72ec99702c9c32a8412c66264a7fb81a8b8c74ba054fbbdd
+alternative-neck-excursion.py|f70571b8356e33cb89eabae2dba4e173e6612dac4d65d5df74f5ec14c34ad53c
+alternative-outward-probe.py|cf163a5c42cff95137a78eefda058b6a18f5f226b4261b686a42e645f4002fcb
+geometry_20261114_fft_frenet.py|973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401
+geometry_20261114_large_core_saved_prefix.py|51eab8cdc878e22ad2c57bab129b1ef31463799596fcc40399fd8b0714ccbea0
 
 本文的新增结论是同源一致性条件、强迫误差恒等式、二阶替代项偏差及固定有限求积的严格记账办法。没有调用原数值构造器，没有生成候选新解，没有改动任何既有求解源码或保存输入。
 

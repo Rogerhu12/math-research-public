@@ -8,13 +8,13 @@
 
 现有入口如下，均位于 computations/。
 
-| 环节 | 既有入口 | 实际作用 |
-|---|---|---|
-| 完整原 scalar 冻结 | `geometry_20261114_same_metric_profile.py` | 将已接受 v3 的完整设计说明及三个 p* 逐字嵌入 v4，建立 canonical scalar SHA；后续 v4 再精化展平到同一 v3 说明，不把空 active p[] 当成原 p* |
-| 全场初猜与网格精化 | `geometry_20261114_same_metric_prepare.py` | 真正接受父场与其 own final-audit response/config 先绑定；用完整物理 y、保存 RHS、既有二阶规则构成原 PhysicalQuintic，保 z0，保原全部节点，并执行原域 preflight |
-| 真正当前 H/J 与原 FD | `geometry_20261114_same_metric_physical_response.py::run_response` | 为 prepared 的真实末端算 H，实际求当前尾与完整 J；只在这个实际局部 affine 图上运行原三扰动、Richardson 和 5e-5 FD 门，可保留同一个 live client |
-| 同 g 完整非线性求解 | `geometry_20261114_same_metric_physical_full_dn.py::solve_session` | 通过 `existing_client` 一次移交同一个 live worker；原 v4 full solver、物理 phi 测试、原 Newton/回溯/全域 RMS/终审保留 |
-| 成功后的物理读出 | `geometry_20261114_same_metric_physical_after_accept.py` | 同一个真正接受 v4、own final audited tail、完整 cut 报告、原 scalar sidecar 经既有 v4 SavedPrefix/材料角/尾/闭包读出；不继承父场 reach、幅度或 R249 修补 |
+环节|既有入口|实际作用
+-|-|-
+完整原 scalar 冻结|`geometry_20261114_same_metric_profile.py`|将已接受 v3 的完整设计说明及三个 p* 逐字嵌入 v4，建立 canonical scalar SHA；后续 v4 再精化展平到同一 v3 说明，不把空 active p[] 当成原 p*
+全场初猜与网格精化|`geometry_20261114_same_metric_prepare.py`|真正接受父场与其 own final-audit response/config 先绑定；用完整物理 y、保存 RHS、既有二阶规则构成原 PhysicalQuintic，保 z0，保原全部节点，并执行原域 preflight
+真正当前 H/J 与原 FD|`geometry_20261114_same_metric_physical_response.py::run_response`|为 prepared 的真实末端算 H，实际求当前尾与完整 J；只在这个实际局部 affine 图上运行原三扰动、Richardson 和 5e-5 FD 门，可保留同一个 live client
+同 g 完整非线性求解|`geometry_20261114_same_metric_physical_full_dn.py::solve_session`|通过 `existing_client` 一次移交同一个 live worker；原 v4 full solver、物理 phi 测试、原 Newton/回溯/全域 RMS/终审保留
+成功后的物理读出|`geometry_20261114_same_metric_physical_after_accept.py`|同一个真正接受 v4、own final audited tail、完整 cut 报告、原 scalar sidecar 经既有 v4 SavedPrefix/材料角/尾/闭包读出；不继承父场 reach、幅度或 R249 修补
 
 首个 v4 在固定完整 p* 之后释放所有 core：`fixed_core_modes=0`、`active_scalar_parameters=0`，M 个 core 系数全部自由。物理维数为 `3M+2`，常 core 为 M，完整 BVP 状态 `4M+2`；左边界 `3M+2` 行，右边界 M 行，`T=M`。不存在继续固定原 32 core 模式或保留三个活动控制变量的精化捷径。
 

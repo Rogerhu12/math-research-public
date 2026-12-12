@@ -8,20 +8,20 @@ The fixed ellipse has semiaxes 1.11260912664531 and .59420442193033, with arclen
 
 The periodic sine-Gordon construction starts at this full curve, has c=.18 and the fixed metric ds²+r0²cosh²(.18s)dq². The parameter s is the true normal-geodesic meridian distance. The second-form convention is the outward one. The independent Gram check differentiates the developed position and meridian tangent in the material angle. All three principal-curvature components are computed against the normal of that actual position. The end of the strip is s=.65.
 
-|SG angular cells, quarter Fermi-angle cells, radial steps|Maximum Gram|Maximum actual curvature|
-|---|---:|---:|
-|4096, 96, 130|5.1626481e-11|3.15116293346|
-|8192, 192, 260|8.3887571e-12|3.15116293347|
+SG angular cells, quarter Fermi-angle cells, radial steps|Maximum Gram|Maximum actual curvature
+-|-:|-:
+4096, 96, 130|5.1626481e-11|3.15116293346
+8192, 192, 260|8.3887571e-12|3.15116293347
 
 At s=.325 the finer calculation finds n between −3.1342516932 and −.4852397168, and max|m|=.0209277315. At s=.65 it finds n between −3.0842365701 and −.5008164098 and max|m|=.0406394765. Testing the pointwise second-form bound C=3.85 gives min_q [C|n|−Cm²/(C−|n|)]=1.9281431779 there. The long ring also fails the opposing interior-ball diameter check at the mark-based diameter ceiling. The sampled quantity 2+2 max |10X/D_max−N| is 10.29890605 on that ring. The first closed calculation therefore retains the shorter .12 collar.
 
 The sources below are committed together in `computations/reverse_6b811939/ellipse_lp11/`. Run every command in that directory. These original source words are
 
-|File|Git blob|
-|---|---|
-|d2_sg_lightcone.js|864494f26aafd380ef98d6faf0d648e88aedb7e8|
-|ellipse_closed_xyz.js|cd41876feeb79e858e6ded1a6828164465317d45|
-|d2_sg_closed.js|94034fa42472f65611f544943618a1139fa1fcb5|
+File|Git blob
+-|-
+d2_sg_lightcone.js|864494f26aafd380ef98d6faf0d648e88aedb7e8
+ellipse_closed_xyz.js|cd41876feeb79e858e6ded1a6828164465317d45
+d2_sg_closed.js|94034fa42472f65611f544943618a1139fa1fcb5
 
 These are standalone Node modules. Run
 
@@ -57,12 +57,12 @@ node d2_sg_inner_support.js '{"N":195,"Q":44,"rad":10,"J":5,"height":1.10,"amp":
 
 All seven source files are self-contained apart from Node built-ins and Python NumPy/SciPy. The following SHA-256 values hash the exact UTF-8 source words; they are distinct from historical numerical-output receipts.
 
-|Source|Bytes|SHA-256|
-|---|---:|---|
-|d2_sg_lightcone.js|7789|d52adca6f882114ed3cc713b51ac6489c6eae68c6100e8a6d593ce4c3e6a3864|
-|ellipse_closed_xyz.js|10025|1782280c6a2ab70f004398d701a56d6df76df0ff16c4efb288e706a947132ee9|
-|d2_sg_closed.js|2964|d4f9b0773ff826a5a4640e60890045faf0076ca62642d8165609105e1dcedcd3|
-|d2_sg_export.js|593|276e6c3ab93de0fa9ce701ae2ed718005ae0637565ea492856a925f7066caa42|
-|d2_sg_minimax.py|6004|cc7d81fb0e312f095da8b8a0e934275f275655693cebf6c2987918d30aef1ca9|
-|d2_sg_verify.js|365|00d786af8d722535954b6a6a2a3863295e01c31497543d31e163f768ccbd181c|
-|d2_sg_inner_support.js|1944|277931228f04b11d121767f760989180657e25957d0518aea53a391e1564b074|
+Source|Bytes|SHA-256
+-|-:|-
+d2_sg_lightcone.js|7789|d52adca6f882114ed3cc713b51ac6489c6eae68c6100e8a6d593ce4c3e6a3864
+ellipse_closed_xyz.js|10025|1782280c6a2ab70f004398d701a56d6df76df0ff16c4efb288e706a947132ee9
+d2_sg_closed.js|2964|d4f9b0773ff826a5a4640e60890045faf0076ca62642d8165609105e1dcedcd3
+d2_sg_export.js|593|276e6c3ab93de0fa9ce701ae2ed718005ae0637565ea492856a925f7066caa42
+d2_sg_minimax.py|6004|cc7d81fb0e312f095da8b8a0e934275f275655693cebf6c2987918d30aef1ca9
+d2_sg_verify.js|365|00d786af8d722535954b6a6a2a3863295e01c31497543d31e163f768ccbd181c
+d2_sg_inner_support.js|1944|277931228f04b11d121767f760989180657e25957d0518aea53a391e1564b074

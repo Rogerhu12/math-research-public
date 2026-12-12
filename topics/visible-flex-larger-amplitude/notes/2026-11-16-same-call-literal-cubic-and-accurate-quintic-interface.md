@@ -25,14 +25,14 @@
 
 ## 3. 实际依赖
 
-|依赖|精确SHA256|使用|
-|---|---|---|
-|geometry_20261116_actual_prefix_coefficient_tube_majorants.py|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|准确Bernstein、完整角d/e、实际module绑定|
-|geometry_20261116_finite_frenet_tube_residual_majorants.py|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|通过原R553 loader加载，原四块公式不复制|
-|geometry_20261115_shared_active_interval_balls.py|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|当前真实prefix_coefficients defining method|
-|geometry_20261114_full_dn_solve.py|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|真正core.solve_bvp调用者|
-|实际SciPy callable文件|运行时记录完整file/bytes/SHA|真实原求解对象来源；不把纸面v1.17.0名称当运行回执|
-|当前checkpoint/driver/field/source closure|实际已加载对象和完整原文件身份|不造新的CP，不降任何原finite接受门|
+依赖|精确SHA256|使用
+-|-|-
+geometry_20261116_actual_prefix_coefficient_tube_majorants.py|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|准确Bernstein、完整角d/e、实际module绑定
+geometry_20261116_finite_frenet_tube_residual_majorants.py|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|通过原R553 loader加载，原四块公式不复制
+geometry_20261115_shared_active_interval_balls.py|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|当前真实prefix_coefficients defining method
+geometry_20261114_full_dn_solve.py|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|真正core.solve_bvp调用者
+实际SciPy callable文件|运行时记录完整file/bytes/SHA|真实原求解对象来源；不把纸面v1.17.0名称当运行回执
+当前checkpoint/driver/field/source closure|实际已加载对象和完整原文件身份|不造新的CP，不降任何原finite接受门
 
 新库和R553/R521应在真实computations同目录；原R553 actual_module按方法真正__func__.__module__找675，不选择sys.modules中第一个同路径对象。当前R416及其真实来源派生若仍继承这个675方法，可以由实际对象绑定；仅文件名相似不能通过。
 
@@ -92,17 +92,17 @@ result.json保存实际run四键、source、actual original core/solver/driver/c
 
 每个member是原字的完整f64le文件，不压缩成摘要、不上传Git：
 
-|member|实际shape|
-|---|---|
-|mesh|[nodes]|
-|augmented_states|[nodes, actual_augmented_dimension]|
-|original_spline_rhs|[nodes, actual_augmented_dimension]|
-|ppoly_coefficients|[4, intervals, actual_augmented_dimension]|
-|original_rms_residuals|[intervals]|
-|solver_parameters|[actual_parameter_count]|
-|physical_states|[nodes, 3*M+2]|
-|frozen_physical_rhs|[nodes, 3*M+2]|
-|recomputed_augmented_rhs|[nodes, actual_augmented_dimension]|
+member|实际shape
+-|-
+mesh|[nodes]
+augmented_states|[nodes, actual_augmented_dimension]
+original_spline_rhs|[nodes, actual_augmented_dimension]
+ppoly_coefficients|[4, intervals, actual_augmented_dimension]
+original_rms_residuals|[intervals]
+solver_parameters|[actual_parameter_count]
+physical_states|[nodes, 3*M+2]
+frozen_physical_rhs|[nodes, 3*M+2]
+recomputed_augmented_rhs|[nodes, actual_augmented_dimension]
 
 PPoly.c的轴解释是descending_power、interval、全部augmented_columns；后续真实物理列取前3*M+2，但原全部其余列仍完整留存。
 

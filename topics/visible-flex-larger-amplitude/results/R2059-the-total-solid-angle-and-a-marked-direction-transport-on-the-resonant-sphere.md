@@ -18,10 +18,10 @@ fixes both ends. Next choose $q'$ at radius $u'$ by integrating $J_0(u',\cdot)$ 
 
 **Numerical result on the fixed R2082 initial metric and R2043 moving sphere.** Use the near-pole limiting row, piecewise dense radial sampling, periodic quintic interpolation, analytic derivatives of both cumulative transports, and reconstruct the Cartesian first fundamental form. The angle checks have 139 radii and 184 angles, omitting the pole itself and reflecting across the waist. The second case fits three iterations in 15 area-preserving angle controls generated in canonical height/longitude coordinates. With time coefficients interpolated by a natural cubic spline, independent results are
 
-| Radius subdivisions per chart and interpolation angles | Input knots / readback times | Incoming whole peak, ppm | Output whole peak, ppm | Output direction-Jacobian peak, ppm |
-|---|---:|---:|---:|---:|
-| 53, 96 | 9 / 17 | 12.429 | 230.084 | 116.531 |
-| 83, 152 | 17 / 33 | 25.178 | 41.238 | 20.432 |
+Radius subdivisions per chart and interpolation angles|Input knots / readback times|Incoming whole peak, ppm|Output whole peak, ppm|Output direction-Jacobian peak, ppm
+-|-:|-:|-:|-:
+53, 96|9 / 17|12.429|230.084|116.531
+83, 152|17 / 33|25.178|41.238|20.432
 
 The global scalar bracket closed throughout. The finer calibrated logarithmic radii changed by at most $9.30\cdot10^{-8}$ and marked point departures stayed below $2.5\cdot10^{-15}$. The finer interpolation already returned $39.083$ ppm at the reference time while its position difference was below $4\cdot10^{-13}$. This exposes a directional derivative inconsistency in the mixed interpolants used for the antiderivatives, densities and position increments. The numerical results do not verify the exact transport at 1 ppm or an exact isometric motion. The theoretical transport uses derivatives of the same functions that enter both cumulative equations.
 

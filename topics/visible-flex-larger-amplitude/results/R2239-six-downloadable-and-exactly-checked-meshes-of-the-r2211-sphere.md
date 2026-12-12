@@ -2,14 +2,14 @@
 
 The fixed object is R2211's **continuous mixture** on the R2167 sphere, with R2151's initial metric and physical interval $[0,1]$. Each binary little-endian PLY has 14,498 vertices, 28,992 triangles and 725,066 bytes. Vertex indices correspond to the same material points across all six times. Each download contains the stated PLY and a short JSON manifest.
 
-| Physical time | Download | SHA-256 of the uncompressed PLY |
-|---|---|---|
-| 0 | [R2211-t0-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584543198) | `2e50ad9a43c0cd44f1f4e970ee7a6e9e66a5cdc33805cd03f5bb49aa4aa0236f` |
-| 5/256 | [R2211-t5-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16585135391) | `ed3905740115691e18ef8dd0ad21f0b50e2faa826573bdad7a3f67d7a593742f` |
-| 1/4 | [R2211-t64-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584987383) | `b7679a46eeaf6f480a702e457e731b515e463d3284dc5d8a7675e548d5338515` |
-| 1/2 | [R2211-t128-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16583074787) | `f3ed3bcd20ed8bba824ba7b716ab1134e44ab9567c18644cecaf6ba0681665b3` |
-| 3/4 | [R2211-t192-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584078350) | `2f7f5aa39687fca0b137f823e3ac6cdcedf46020da29a10cbfc5c1dccf9055d6` |
-| 1 | [R2211-t256-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584393229) | `19faa3a1a2bcbac2cb315f358948e8620f7d35e5dd70d51fc3c03fc56659a9a6` |
+Physical time|Download|SHA-256 of the uncompressed PLY
+-|-|-
+0|[R2211-t0-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584543198)|`2e50ad9a43c0cd44f1f4e970ee7a6e9e66a5cdc33805cd03f5bb49aa4aa0236f`
+5/256|[R2211-t5-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16585135391)|`ed3905740115691e18ef8dd0ad21f0b50e2faa826573bdad7a3f67d7a593742f`
+1/4|[R2211-t64-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584987383)|`b7679a46eeaf6f480a702e457e731b515e463d3284dc5d8a7675e548d5338515`
+1/2|[R2211-t128-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16583074787)|`f3ed3bcd20ed8bba824ba7b716ab1134e44ab9567c18644cecaf6ba0681665b3`
+3/4|[R2211-t192-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584078350)|`2f7f5aa39687fca0b137f823e3ac6cdcedf46020da29a10cbfc5c1dccf9055d6`
+1|[R2211-t256-of-256.ply](https://github.com/Rogerhu12/math-research-public/actions/runs/48902705795/artifacts/16584393229)|`19faa3a1a2bcbac2cb315f358948e8620f7d35e5dd70d51fc3c03fc56659a9a6`
 
 The exporter evaluates the actual R2195 Fourier positions and four R2211 cardinal-cubic displacement levels. For mixture weights $w_k$ and accepted total-correction amplitudes $\alpha_k$, the $j$th cubic enters with coefficient $\sum_{k\ge j}w_k\alpha_k$. It evaluates 45 shoulder and 33 disk radii and all 96 longitudes. It welds the coincident shoulder/disk ring, collapses the pole and reflects across the waist. The script verifies all seam and pole discrepancies below $2\cdot10^{-10}$ before welding. Each emitted mesh has one connected component, two oppositely directed incident faces per edge and Euler characteristic two.
 

@@ -87,11 +87,11 @@ The complete public run [47774036825](https://github.com/Rogerhu12/math-research
 
 Artifact 16038963885 is 1723900 bytes, with ZIP SHA-256 76c6bf90521de619aa1f20ac1dde5eca779ba4796f533e33df8af2b56d483296. Its complete scientific log and upload receipt were read. A separate native download verified the archive and all three mesh hashes:
 
-| Mesh | Bytes | SHA-256 |
-|---|---:|---|
-| annulus-t0.obj | 2460187 | 8370282ed7289ba8a9db131f3c0ae32cadc9b00195f97283a63aece812897623 |
-| annulus-tmid.obj | 2459948 | 500eeb875bb4b286757ec2977aa7faac661e190c42328a3f03fddc556ced3523 |
-| annulus-t1.obj | 2460184 | 6abf99054623f9dc09497cfeba764b0ccde06f64eb32a1c7f48191a354bbeecf |
+Mesh|Bytes|SHA-256
+-|-:|-
+annulus-t0.obj|2460187|8370282ed7289ba8a9db131f3c0ae32cadc9b00195f97283a63aece812897623
+annulus-tmid.obj|2459948|500eeb875bb4b286757ec2977aa7faac661e190c42328a3f03fddc556ced3523
+annulus-t1.obj|2460184|6abf99054623f9dc09497cfeba764b0ccde06f64eb32a1c7f48191a354bbeecf
 
 The verifier compared every face index across these files. Each has 24960 vertices, 49152 triangles, Euler characteristic zero, and 768 boundary edges; every other edge has multiplicity two. The cold generator uses identical material s/q indices, with (lambda,phase) equal to (0,0), (1,pi/4), and (0,pi/2). These are the three open annulus samples of the specified movie. Their actual boundaries are retained. They do not supply either missing cap or any closed-surface certificate. All checks printed successfully; only a later attempt to save an additional scratch receipt met a full volume. The verified identities and counts are recorded here from the actual output, and all generated meshes remain runtime artifacts.
 

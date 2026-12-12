@@ -20,13 +20,13 @@
 [0.3069245569754433,0.20997429334070009,0.3763614846399783,-0.07501018427785207,-0.016829208312822436,0.9027966332362258,1.0753767742983957,0.6637557879927983,0.6316543431777241]
 ```
 
-|原件|字节数|SHA256|
-|---|---:|---|
-|第8批status|1683889|f6a2076aee4227fe371c334abc341f8e326873fcfb479d1aa8657efb97939316|
-|第8批primary|62547|c07e387c0cc5a6bb2ad84bd9b326f10a9bd4437d09d859b8bb271c350f985f9a|
-|第8批完整scalar view|121112|234a134d7fcb9ea79dd158152769af86f291f427e454feb0c9ad1bc7c09526d5|
-|原chain summary，无LF|20087|d2a6453113ce91436c9266da8f4e7bdd5a51eb83aa1651229c0f6debaecd9b6e|
-|原第8批compact restart recipe|1839|1be8d732f119ef79a952e9d57d32228cd8560b4bcab6dfcece5e1ffcb6f1f609|
+原件|字节数|SHA256
+-|-:|-
+第8批status|1683889|f6a2076aee4227fe371c334abc341f8e326873fcfb479d1aa8657efb97939316
+第8批primary|62547|c07e387c0cc5a6bb2ad84bd9b326f10a9bd4437d09d859b8bb271c350f985f9a
+第8批完整scalar view|121112|234a134d7fcb9ea79dd158152769af86f291f427e454feb0c9ad1bc7c09526d5
+原chain summary，无LF|20087|d2a6453113ce91436c9266da8f4e7bdd5a51eb83aa1651229c0f6debaecd9b6e
+原第8批compact restart recipe|1839|1be8d732f119ef79a952e9d57d32228cd8560b4bcab6dfcece5e1ffcb6f1f609
 
 原八primary、64完整方向组、八完整scalar view与各自stdout的身份已经按原数字文字重建核同，没有moved或omission。大status和内层raw仍已按原编排清理；其SHA只是来源，不能称本请求重新读了已删除的现场。
 
@@ -34,20 +34,20 @@
 
 ## 2. 本次文件和不变的科学来源
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|actual129-final-batch-nine-control-parameter-recipe.json|2286|28acc474c6b5ccd6abaf6d6ebb16e9676e0e20820ef364ee53e6c894866065d4|
-|public-nine-control-batch-request.json|41663|98d97b5aa564f3d96790c675a4ff298f174782ab1dcb82f07c360a165bfb9508|
-|visible-larger-public-nine-control-batches.yml|18132|86551b1352a53b0360fbb5122482dadcd25d502d2f8c8e4562c6d087a65eb974|
+文件|字节数|SHA256
+-|-:|-
+actual129-final-batch-nine-control-parameter-recipe.json|2286|28acc474c6b5ccd6abaf6d6ebb16e9676e0e20820ef364ee53e6c894866065d4
+public-nine-control-batch-request.json|41663|98d97b5aa564f3d96790c675a4ff298f174782ab1dcb82f07c360a165bfb9508
+visible-larger-public-nine-control-batches.yml|18132|86551b1352a53b0360fbb5122482dadcd25d502d2f8c8e4562c6d087a65eb974
 
 新pretty参数文件与原compact restart recipe的字节和SHA不同；只声称其来源和九个值对应。request只更换131身份、真实129来源和这些参数，完整输入、source table、runtime、direction model、batch contract及所有科学条件逐值保持。
 
-|冻结组件|SHA256|
-|---|---|
-|原九family|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629|
-|原九搜索producer|824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf|
-|原八批wrapper|b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb|
-|原完整分段reader|f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d|
+冻结组件|SHA256
+-|-
+原九family|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629
+原九搜索producer|824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf
+原八批wrapper|b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb
+原完整分段reader|f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d
 
 原84项source加2项workflow support及实际26项producer closure保持。四数学输入仍从公开历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复：accepted b4d2b98a、prepared0f94dd88、zero anchor e788a28d、T112-config01930f3b。完整SHA/路径原样保在request；原78源恢复、Python3.12.14、numpy2.3.5、scipy1.17.0、python-flint0.9.0和单线程设置保持。
 

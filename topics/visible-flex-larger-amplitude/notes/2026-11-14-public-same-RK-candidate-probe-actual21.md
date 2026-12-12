@@ -12,11 +12,11 @@ Zero-RK initializer: nonfinite or numerically singular stage block 12 mode 92
 
 stage/mode 为零基索引，即 stage 12 的第 93 模、频率 186。保留的原布局给出 rawCell 0、rawSegment 7、portRatio 1、`mu=1.0048110027994864e-11`；该 stage 的 profile 没有内部 cusp breakpoint。原图/增益在相关节点的实值如下，它们未被候选初猜器修改：
 
-| node | 第 93 模原 graph | 第 93 模到下一节点的原 gain | 原 residual scale |
-| ---: | ---: | ---: | ---: |
-| 11 | -20254577475.479458 | 267.3321824945263 | 5.176434974219545e-15 |
-| 12 | -16657060066.252146 | 3701438.602783984 | 5.183636132881912e-15 |
-| 13 | -9311950268.915258 | 1698983.018349616 | 5.196732721955486e-15 |
+node|第 93 模原 graph|第 93 模到下一节点的原 gain|原 residual scale
+-:|-:|-:|-:
+11|-20254577475.479458|267.3321824945263|5.176434974219545e-15
+12|-16657060066.252146|3701438.602783984|5.183636132881912e-15
+13|-9311950268.915258|1698983.018349616|5.196732721955486e-15
 
 `factory_constructed=false`、`candidate_constructed=false`、`evaluate_calls=0`，原 native solve calls 也为零。工厂尚未返回，故没有产生 factory identity、完整候选状态、零态线性残差或新原生非线性残差。不是已经观察到的传播下溢，也不是原 native branch guard 拒绝。原数值方法、graphs、gains、far boundary、stage layout 的结束后哈希比较为 unchanged。
 

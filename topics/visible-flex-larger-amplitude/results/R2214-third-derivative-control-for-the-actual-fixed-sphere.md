@@ -12,12 +12,12 @@ Take every original R2118 positive-weight time control separately. Scale knots, 
 
 The four shoulder derivatives in order $xxx,xxq,xqq,qqq$ have vector norm at most $195,23,11,26$ by including the angular frequency powers. Thus the flat third tensor norm is at most $323$ by the triangle inequality, counting multiplicities. For the disk let $M_m(r)$ sum absolute third radial derivatives of the three physical Fourier coefficients at order $m$, in physical radius. The following sums are bounded at every regular radius.
 
-|Weight multiplying $M_m$|Upper bound after summation|
-|---|---:|
-|$1$|8034|
-|$m/3$|17827|
-|$(m^2+3)/6$|98469|
-|$m(m^2+11)/6$|1298835|
+Weight multiplying $M_m$|Upper bound after summation
+-|-:
+$1$|8034
+$m/3$|17827
+$(m^2+3)/6$|98469
+$m(m^2+11)/6$|1298835
 
 Use the flat radial and unit angular frame. For a complex mode $f(r)e^{imq}$ the last three third derivatives in that frame, suppressing the angular exponential, are
 $$

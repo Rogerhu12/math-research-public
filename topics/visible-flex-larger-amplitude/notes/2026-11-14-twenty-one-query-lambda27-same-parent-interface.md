@@ -10,10 +10,10 @@ This independent entry runs one model at $lambda=27$ from the exact actual66 par
 
 The hard-bound parent files are:
 
-| Original actual66 object | SHA256 |
-|---|---|
-| `warm-001.json.gz` | `80b4590f476cf782d63cbc1680a4c205713bf6a533e544472219b6fef85a3cf6` |
-| Original decoded `driver-status.json` bytes | `04ace7953961b3905d2b72639976025dc9c4efd0bef7b932585cf21f8249bcd4` |
+Original actual66 object|SHA256
+-|-
+`warm-001.json.gz`|`80b4590f476cf782d63cbc1680a4c205713bf6a533e544472219b6fef85a3cf6`
+Original decoded `driver-status.json` bytes|`04ace7953961b3905d2b72639976025dc9c4efd0bef7b932585cf21f8249bcd4`
 
 Their public directory is `notes/public-actions-43651436427-1-condensedqp/twenty-condensed-warm/`. The workflow accepts the public status's plain or gzip transport while checking the original decoded bytes without reserialization. The parent schema remains `exact-constraint-twenty-query-condensed-complete-H-warm-v1`.
 
@@ -21,11 +21,11 @@ This one-off wrapper accepts only those two files and that parent schema. It exp
 
 ## 2. Three independent frozen sources
 
-| File in `computations/` | Bytes | SHA256 |
-|---|---:|---|
-| `geometry_20261114_twenty_one_query_lambda27_condensed_warm.py` | 15297 | `a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c` |
-| `geometry_20261114_twenty_one_query_lambda27_condensed_response.py` | 2636 | `270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0` |
-| `geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py` | 16764 | `12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881` |
+File in `computations/`|Bytes|SHA256
+-|-:|-
+`geometry_20261114_twenty_one_query_lambda27_condensed_warm.py`|15297|`a8dd293b4b10ab45a2e69dd1e3e37a2032e4af3eb4d5f21eefa556277cb0d64c`
+`geometry_20261114_twenty_one_query_lambda27_condensed_response.py`|2636|`270797569ecff1e3b895d8bb5482c6c9f3c2a4e11d29ebc980c3cfd8bcd88bb0`
+`geometry_20261114_twenty_one_query_lambda27_collocation_observer_warm.py`|16764|`12437f6887b7fb6a7d5ea91214b95227056238054cd73e6db8c123f2aa49e881`
 
 The mathematical warm source imports and binds the unchanged request68 warm implementation `geometry_20261114_twenty_one_query_condensed_warm.py`, SHA256 `b7956525ce484c4ed17724c2d84c04b6080688e2d0afc8367c5ba46cbf8626f2`. Its unchanged typed operator is `geometry_20261114_twenty_one_query_domain_operator.py`, SHA256 `0007a3dd345cb60172c75ef6490fa3f0bbcfdc178be90e532120302fc6c15a65`.
 

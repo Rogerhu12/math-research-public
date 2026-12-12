@@ -25,8 +25,8 @@ Each meridian piece has a degree-four derivative in its local normalized radial 
 
 These moments give all homogeneous Bernstein product coefficients of the six entries. Each has time degree 50 in the numerator and the same positive squared degree-25 time denominator on each of the three R2118 slabs. Form the three row-sum residual numerators before taking any time interval hulls, and subdivide the complete homogeneous array seven times per slab. Positivity of the denominator weights encloses each rational control combination by the hull of the ratios of its controls. Cramer's rule on each resulting box encloses $d$, the log scales and the inverse. The original actual length ratios are also enclosed by applying the same square-root bound with $r=\eta$, retaining the signed linear row-sum term.
 
-| All-time quantity | Upper bound |
-|---|---:|
+All-time quantity|Upper bound
+-|-:
 | Original $|X_t/X_0-1|$ | $3.96\,10^{-8}$ |
 | Original $|Y_t/Y_0-1|$ | $6.14\,10^{-8}$ |
 | Original $|L_t/L_0-1|$ | $6.11\,10^{-9}$ |

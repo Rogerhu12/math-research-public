@@ -73,10 +73,10 @@ The recovered completed R104 packet uses its unchanged producer SHA `3bbbecae0b3
 
 The relevant column sums, shown only for readability, are:
 
-| Mode | $L_{m,P}$ | $L_{m,K}$ | Strip-paid balanced column norm |
-| --- | ---: | ---: | ---: |
-| 94 | $6.414901361564491\cdot10^{52}$ | $1.0817869960365772\cdot10^{48}$ | $1.0393986693285772\cdot10^{50}$ |
-| 96 | $8.543498316596777\cdot10^{52}$ | $1.4713926616090655\cdot10^{48}$ | $1.3830865374559294\cdot10^{50}$ |
+Mode|$L_{m,P}$|$L_{m,K}$|Strip-paid balanced column norm
+-|-:|-:|-:
+94|$6.414901361564491\cdot10^{52}$|$1.0817869960365772\cdot10^{48}$|$1.0393986693285772\cdot10^{50}$
+96|$8.543498316596777\cdot10^{52}$|$1.4713926616090655\cdot10^{48}$|$1.3830865374559294\cdot10^{50}$
 
 The same R78 near-band mass is approximately $2.0345509353021388\cdot10^{-51}$. Applying (4) first without strip improvement and then with (5) gives valid bounds with displays
 

@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/24d15ac84a05a31258cb1f80e5804d70ce1041b0/topics/visible-flex-larger-amplitude/notes/2026-11-27-standalone-optimization-intents-retention39.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 14528 | 2aa2f2c4b205b59c8cd274d334769107278ffadd | 3c08c5696bea3c5eda899e4fc464926648ce7810012e95c6b297346793c7d099 |
+Original bytes|Git blob|SHA256
+-|-|-
+14528|2aa2f2c4b205b59c8cd274d334769107278ffadd|3c08c5696bea3c5eda899e4fc464926648ce7810012e95c6b297346793c7d099
 
 To recover the complete original locally, use a separate output file.
 

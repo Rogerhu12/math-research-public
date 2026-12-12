@@ -2,14 +2,14 @@
 
 Only eight administrative source-identity members in six ended terminal ledgers are shared with their independently retained complete original requests. All scientific scalars, failures, terminal conclusions, output identities, dependency qualifications, history and every other existing member remain literal in the same current topic files. No ledger, first-hand note, source, parameter or recovery parent is retired.
 
-|Run|Shared member(s)|Old bytes|New bytes|Saved bytes|
-|---|---|---:|---:|---:|
-|50|`complete_original_inputs`, `actual_frozen_inputs`|22930|9562|13368|
-|51|`complete_original_inputs`, `actual_frozen_inputs`|22584|9775|12809|
-|52|`sources`|27756|21147|6609|
-|53|`sources`|24349|15458|8891|
-|54|`sources`|37970|33930|4040|
-|56|`original_scientific_inputs`|33981|28264|5717|
+Run|Shared member(s)|Old bytes|New bytes|Saved bytes
+-|-|-:|-:|-:
+50|`complete_original_inputs`, `actual_frozen_inputs`|22930|9562|13368
+51|`complete_original_inputs`, `actual_frozen_inputs`|22584|9775|12809
+52|`sources`|27756|21147|6609
+53|`sources`|24349|15458|8891
+54|`sources`|37970|33930|4040
+56|`original_scientific_inputs`|33981|28264|5717
 
 The source identity dictionaries/arrays equal the exact `scientific_inputs` members of the original full requests, including ordered keys and values. Run50/51's observed identities also preserve the original worktree prefix and column order already recorded by their complete native notes. The six requests were checked at the original scientific commits and against the unchanged current whole files. No new source, parameter, scientific value or execution result is inferred.
 

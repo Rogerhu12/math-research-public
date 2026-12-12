@@ -21,10 +21,10 @@ consumer、数学核、几何扫描、fixture 或 Git 操作，没有修改运�
 
 本源接受以下两种曲率输入：
 
-| 完整曲率 producer | SHA256 | 新消费者分支 |
-| --- | --- | --- |
-| 原 `actions_closed_curvature.py` | `8ca81feefda43fd4423bee1877c8e9198c7774afae0cf8cc2227424765dac385` | 保留原 f613 的兼容行为 |
-| 新 `actions_resume_closed_curvature.py` | `f47610f9c43e7c2016fe9d2f93e7e86172da9f7994f8ee901f74a495665f33cd` | 同场原子续接完整报告，数学 kernel 必须仍为 8ca |
+完整曲率 producer|SHA256|新消费者分支
+-|-|-
+原 `actions_closed_curvature.py`|`8ca81feefda43fd4423bee1877c8e9198c7774afae0cf8cc2227424765dac385`|保留原 f613 的兼容行为
+新 `actions_resume_closed_curvature.py`|`f47610f9c43e7c2016fe9d2f93e7e86172da9f7994f8ee901f74a495665f33cd`|同场原子续接完整报告，数学 kernel 必须仍为 8ca
 
 新 schema 为 `same-fullclosed-R670-R672-exact-R650-combination-actions-v2`。
 报告写实际新 `source_sha256`、`base_consumer_source_sha256=f613...` 和

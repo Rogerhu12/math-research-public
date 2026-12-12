@@ -72,11 +72,11 @@ $$
 
 $\gamma_0(\rho)=1$、$\gamma_k(\rho)=(1-(2k)^2)c_k^{\rm core}/2$ 对 $1\le k\le M$ 准确成立，其他非零频率为零。数值包围只需：
 
-| 向量 | 指标范围 | 用途 |
-|---|---|---|
-| $\gamma_k(1/\rho)$ | $0\le k\le2M$ | 全部 $Q$ |
-| $\gamma_k(1/\rho^2)$ | $0\le k\le3M$ | 全部 core 方向的 $\delta Q$ |
-| $c_k,s_k$ | $0\le k\le2M$ | $\ell$ 及全部 core 方向的 $\delta\ell$ |
+向量|指标范围|用途
+-|-|-
+$\gamma_k(1/\rho)$|$0\le k\le2M$|全部 $Q$
+$\gamma_k(1/\rho^2)$|$0\le k\le3M$|全部 core 方向的 $\delta Q$
+$c_k,s_k$|$0\le k\le2M$|$\ell$ 及全部 core 方向的 $\delta\ell$
 
 记
 

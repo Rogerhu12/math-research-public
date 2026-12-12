@@ -12,10 +12,10 @@ The original artifact is `14130714261` from run `43638348140`, source `ba8bc4f4a
 
 Within `seventeen-condensed-warm/`, the original `condensed-QP-result.json.gz` has SHA `cc316175c891dfb78bcab2d4b9814d54c27754362f92cd481841e9e35ef35adc`. It preserves both the original weighted residual and the final selected complete-H direction's already computed original action:
 
-| Result field | Original NPZ under `condensed-arrays/` | Stored row 155819 value | Original little-endian bytes |
-|---|---|---:|---|
-| `original_b` | `array-0001-part-0000.npz` | `-1.4154122374775011` | `522f654d87a5f6bf` |
-| `final_selected_evidence.action` | `array-0033-part-0000.npz` | `0.00026246452261009833` | `060d7d8a6c33313f` |
+Result field|Original NPZ under `condensed-arrays/`|Stored row 155819 value|Original little-endian bytes
+-|-|-:|-
+`original_b`|`array-0001-part-0000.npz`|`-1.4154122374775011`|`522f654d87a5f6bf`
+`final_selected_evidence.action`|`array-0033-part-0000.npz`|`0.00026246452261009833`|`060d7d8a6c33313f`
 
 Each NPZ contains `actual.npy`, C-order `<f8`, shape `[236036]`. The original NPZ SHA values are respectively `719fcf5fcf8338881bc4267896342bc1fc3097768e9557ea3544d81585ef79ea` and `6a7129cd472f197d78d3c0321dd403c12a5db206c00c238ff05f0e01b1e24385`. Their complete saved array identities are `31ea0218a53a759b1b052aeb1eb84b3fa5abe9e47d0bf81b72a87779f9fa9e1b` and `fd7bb6ff4ebfa75a82ecaa966564df008722f621a3058afd278e2dd3ed148b03`.
 

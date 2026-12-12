@@ -8,16 +8,16 @@ by $x$ for both right hand sides at every step. The discarded vector is along a 
 
 Use A and B of R2162, C at $5/256$ and D at $1$. The first and second settings are $(140,96,51)$ and $(214,144,70)$. Reuse the stored constrained solutions in A and B and fit both variants in C and D. Both columns are step-six independent relative spectral maxima in units of $10^{-12}$. The last column is the physical change in the free marker in units of $10^{-9}$.
 
-|Section|Clock|Setting|Constrained|Free|Marker shift|
-|---:|---|---:|---:|---:|---:|
-|0|A|1|376.919737|376.919732|79.10|
-|1|A|2|363.100878|363.101958|90.33|
-|2|B|1|432.396124|432.394182|266.36|
-|3|B|2|387.374815|387.371809|252.44|
-|4|C|1|350.730591|350.731720|79.51|
-|5|C|2|315.224710|315.226590|88.88|
-|6|D|1|493.036804|493.070922|100.23|
-|7|D|2|423.027663|423.069164|102.67|
+Section|Clock|Setting|Constrained|Free|Marker shift
+-:|-|-:|-:|-:|-:
+0|A|1|376.919737|376.919732|79.10
+1|A|2|363.100878|363.101958|90.33
+2|B|1|432.396124|432.394182|266.36
+3|B|2|387.374815|387.371809|252.44
+4|C|1|350.730591|350.731720|79.51
+5|C|2|315.224710|315.226590|88.88
+6|D|1|493.036804|493.070922|100.23
+7|D|2|423.027663|423.069164|102.67
 
 The measured changes in the largest residual are below $4.2\cdot10^{-14}$ in absolute magnitude. No tested release removes a significant part of the error. This is evidence about the stated sequence of damped updates at these times. It does not rule out a different solution branch with another marker schedule.
 

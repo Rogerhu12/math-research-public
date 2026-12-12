@@ -4,12 +4,12 @@ The four original physical words used the actual numerical two-mode branch of R1
 
 All original producers were run through the native workflow at trigger `3669c85bd9ca3984495eee14f9a586250d0ee12f`, native run 48682946254. The workflow source is `95c5ea13e501e6aeb875a6be0d7f9158e7dcab04` (4917 bytes). The original 24852-byte two-script UTF-8 source package is filed alongside this note. The physical mother and frame routines are exactly `scripts/r1680/coupled_physical.py`, Git object `f512d32a202f6f4c9c7cc9402fe22cbe48bebf21` at main `069dad6f71022e154bc474848ec05d7ccb2aa761`. The run covered nine physical times for each word. The first two words use independent ambient Möbius and material sphere gauges; word one imposes Hersch centering. The final two also vary seven real normal graph controls, including the initial reference realization. The field arrays are native artifacts. The four original words all completed.
 
-|Word|Native job|Native artifact|Original ZIP SHA256|Nine-frame maximum three-Gram error|Terminal three-Gram error|Sampled minimum joint tube divided by initial diameter|
-|---|---:|---:|---|---:|---:|---:|
-|0|149638257161|16473380899|`3c6cf83cb10661f3a6bb4b72187c765ff4d2eb18ee8f47459c2a05a58cde1b2f`|.129286|.003363|.108592|
-|1|149638257115|16473850603|`2649fc04043e976f1b52d705db35bd1c37d2cd73ed2a2eec18ab6de058a2b415`|.116545|.001042|.090423|
-|2|149638256690|16473431671|`a2db2d46c993a57e6a5d99d3ec4cfdb7b48860351d1c3742a8f0051a396b3ab1`|.117848|.021545|.097451|
-|3|149638257381|16471613935|`1ca09ad7ff729e92ceffd69c4c1f8ae3e4e4d276e983dc2b4cc9eea731a09e25`|.117204|.013250|.081505|
+Word|Native job|Native artifact|Original ZIP SHA256|Nine-frame maximum three-Gram error|Terminal three-Gram error|Sampled minimum joint tube divided by initial diameter
+-|-:|-:|-|-:|-:|-:
+0|149638257161|16473380899|`3c6cf83cb10661f3a6bb4b72187c765ff4d2eb18ee8f47459c2a05a58cde1b2f`|.129286|.003363|.108592
+1|149638257115|16473850603|`2649fc04043e976f1b52d705db35bd1c37d2cd73ed2a2eec18ab6de058a2b415`|.116545|.001042|.090423
+2|149638256690|16473431671|`a2db2d46c993a57e6a5d99d3ec4cfdb7b48860351d1c3742a8f0051a396b3ab1`|.117848|.021545|.097451
+3|149638257381|16471613935|`1ca09ad7ff729e92ceffd69c4c1f8ae3e4e4d276e983dc2b4cc9eea731a09e25`|.117204|.013250|.081505
 
 The sampled physical initial diameters in word order were 3.223502, 3.225568, 3.236540 and 3.238231. No word passed the whole three-Gram target. The sphere-coordinate flux discrepancies were of order $.0062$ and $.0032$ on the two grids. The finite mesh does not certify reach, exact global spherical development, or exact matching at the numerical high-mode shooting join. The full-orthogonal Procrustes root-mean-square lower bounds were about $.103$ of initial diameter and by themselves do not decide the supremum material threshold.
 
@@ -17,12 +17,12 @@ The independent five-word native consumer at trigger `d037b682683c7af1441c2bf464
 
 All five original consumers completed under native run 48684560507.
 
-|Word|Job|Artifact|ZIP SHA256|Terminal chord lower bound divided by sampled initial diameter|Midstroke fourth-order fraction of measured angular power|
-|---|---:|---:|---|---:|---:|
-|0|149643810695|16473663799|`bd42c4c0e6f2b55369a6d800fbece94b5460bce5a9ef5e64d71a3cdd57c3e36b`|0.20594376|0.99645027|
-|1|149643810775|16472718248|`d28ef0808a263929f1af61fa8d7b04ba157fe575391a4a70bceb894616704a2d`|0.20581827|0.99650722|
-|2|149643810585|16473663851|`0313130c17f35b563f4b9fa411c8ed14f03b15bf8532a02cb9a80193bef5eb92`|0.20535437|0.97830646|
-|3|149643810580|16474175920|`6e82d5593333ee057c639d1cf96416bd1facf08715b74de6cb85059cc908d7cb`|0.20515624|0.98728479|
-|4|149643810230|16473482684|`b31267f82d5452811a914f561266c1512419d61a87717bd8f2b24c609d0dbfdb`|exact phase word|exact rational polynomials|
+Word|Job|Artifact|ZIP SHA256|Terminal chord lower bound divided by sampled initial diameter|Midstroke fourth-order fraction of measured angular power
+-|-:|-:|-|-:|-:
+0|149643810695|16473663799|`bd42c4c0e6f2b55369a6d800fbece94b5460bce5a9ef5e64d71a3cdd57c3e36b`|0.20594376|0.99645027
+1|149643810775|16472718248|`d28ef0808a263929f1af61fa8d7b04ba157fe575391a4a70bceb894616704a2d`|0.20581827|0.99650722
+2|149643810585|16473663851|`0313130c17f35b563f4b9fa411c8ed14f03b15bf8532a02cb9a80193bef5eb92`|0.20535437|0.97830646
+3|149643810580|16474175920|`6e82d5593333ee057c639d1cf96416bd1facf08715b74de6cb85059cc908d7cb`|0.20515624|0.98728479
+4|149643810230|16473482684|`b31267f82d5452811a914f561266c1512419d61a87717bd8f2b24c609d0dbfdb`|exact phase word|exact rational polynomials
 
 The chord half-difference is invariant under every ambient orthogonal map and translation. These four quoted ratios use sampled initial diameters. The exact marked-displacement proof for the true spectral family is R1678. The angular fourth order carries the stated fraction of the normalized error power in the diagnostic latitude/time observation recorded in the original return; the return contains the actual row and material location. The separate rational meridian word had four leaves certifying positive phase polynomial and one certifying negative potential, zero unresolved.

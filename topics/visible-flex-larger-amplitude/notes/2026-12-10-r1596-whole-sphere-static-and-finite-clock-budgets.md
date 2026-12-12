@@ -14,10 +14,10 @@ The [two full static branches](https://github.com/Rogerhu12/math-research-public
 
 For the $B=.4$ input at .005 and .02, the largest held normalized Gram errors in the fixed-metric stage were $8.114\,10^{-8}$ and $3.562\,10^{-7}$. At .06 the largest exceeds five ppm. At .45 the independent four-axis phase mark was .9282 (rounded) but the largest Gram error was .03873, reaching .09521 at .60. The analytic-pole input gave a largest held error over $10^{-5}$ at .005 and .07616 at .60. These tests do not establish a nonaxisymmetric exact static surface, a finite isometric movie, or refined thickness for a modified metric.
 
-| Input | Output static.json SHA-256 |
-|---|---|
-| uniform | 1536d0188452b95b87c38480576b10abb7cf5c31ce80201d92758c0aaf24db6f |
-| analytic | cccade73631e15f789593a4cff1f895a5d5e9d1d916e0795408df4bf5596afa7 |
+Input|Output static.json SHA-256
+-|-
+uniform|1536d0188452b95b87c38480576b10abb7cf5c31ce80201d92758c0aaf24db6f
+analytic|cccade73631e15f789593a4cff1f895a5d5e9d1d916e0795408df4bf5596afa7
 
 ## Exact unit tangent along every material latitude
 
@@ -27,7 +27,7 @@ The [finite closed-latitude trial](https://github.com/Rogerhu12/math-research-pu
 
 The [two continuous-width clocks](https://github.com/Rogerhu12/math-research-public/actions/runs/48550790414) use [film.py](../scripts/r1596/film.py) with tangent.py in the same folder. Restore the preceding tangent.json to parent/tangent.json and select SCIENCE_INPUT=broad for the interval [.83,.93] or narrow for [.83,.855]. All three training stages finish for each clock. The material sphere uses the same physical radius function throughout each clock. The longitudinal reference is the single full angular mean of its initial meridian energy. The degree-8 fixed-metric stage retains the degree-7 complete scalar function and all physical controls, with thirteen independent intermediate times. Degree-2 exact first-mode radial functions augment the spatial basis without changing the finite target. In this complete test the actual predicted dimensions increase substantially. The broad/narrow diameters are over 13 in the finest designs, and the highest physical Gram errors at the fixed metric are 1.95733 and 1.64745, respectively. There is no refinement result for either clock.
 
-| Input | Output film.json SHA-256 |
-|---|---|
-| broad | ffec7262c93cf1ffe6228ffb6291b1d96e8ef0ef9fd9e58f77bb02144ac87220 |
-| narrow | 885c039700c239c86a224b1844d273ce450587d4bda784328ef6b9607b70cace |
+Input|Output film.json SHA-256
+-|-
+broad|ffec7262c93cf1ffe6228ffb6291b1d96e8ef0ef9fd9e58f77bb02144ac87220
+narrow|885c039700c239c86a224b1844d273ce450587d4bda784328ef6b9607b70cace

@@ -29,9 +29,9 @@ This receiver pays the specified **endpoint scalar**. For any two times in the f
 
 Root independently ran all original declared checks, including the **entire**720×864 northern closed-box integral,4096-bin southern directed lower sum, and both complete finite cases (64,320) and(160,800). The full execution naturally returned in67.517seconds; no domain, time, endpoint or iteration budget was shortened. The exact north numerators were91892199579497483795 and94682757000779837239; the exact southern lower numerator was94824453469375275248, all over2^64. These prove the strict ordering used for k*<4.43.
 
-|Finite case (north radial/angular; south quadrature)|Northern scalar / normal z|Approximate k*|Southern scalar / normal z|Minimum sampled support|Maximum sampled radius|Cartesian / boundary Gram discrepancy|
-|---|---|---|---|---|---|---|
-|(64,320)|5.055533707911022 / −3.0277982726905046|4.382629898865179|5.055533707911022 / −3.829949778720471|.1867608881075735|.8366882109698431|2.220446049250313e−16 /3.3306690738754696e−16|
-|(160,800)|5.056411375019728 / −3.027639749614787|4.383107118327272|5.056411375019729 / −3.830614678045249|.18668137251928554|.8366958117953719|2.220446049250313e−16 /4.440892098500626e−16|
+Finite case (north radial/angular; south quadrature)|Northern scalar / normal z|Approximate k*|Southern scalar / normal z|Minimum sampled support|Maximum sampled radius|Cartesian / boundary Gram discrepancy
+-|-|-|-|-|-|-
+(64,320)|5.055533707911022 / −3.0277982726905046|4.382629898865179|5.055533707911022 / −3.829949778720471|.1867608881075735|.8366882109698431|2.220446049250313e−16 /3.3306690738754696e−16
+(160,800)|5.056411375019728 / −3.027639749614787|4.383107118327272|5.056411375019729 / −3.830614678045249|.18668137251928554|.8366958117953719|2.220446049250313e−16 /4.440892098500626e−16
 
 The two finite B(5) values were6.166580923047391 and6.166593586259067. Each finite case retains all21 times,128 complete rim angles, nine radial fractions and the actual rim metric comparison. These floating numbers are diagnostics for the same real-integral root, not separate physical definitions. Cold sources are `computations/reverse_6b811939/circle_front/flexible_cap_south_receiver.js` and `flexible_cap_south_charge_bound.js`; the first imports the unchanged R1421 `explicit_flexible_cap.js`. The strict northern kernel is the unchanged R1427 `flexible_cap_endpoint_charge.js`, invoked at(720,864). No runtime arrays enter the source closure.

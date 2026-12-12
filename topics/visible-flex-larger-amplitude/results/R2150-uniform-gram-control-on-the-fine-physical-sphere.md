@@ -31,11 +31,11 @@ Differentiate powers or multiply by $m/y$, in both cases dividing by the physica
 
 At each radial angle grid build the 27 original columns (26 local Bernstein rows and the original first row of slab zero) and the $1+16+97$ correction columns. The time evaluation uses normalized positive Bernstein weights, then the two real cardinal quotients of R2151 via prefix and suffix products, including at coincident nodes. The reference row picks indices 26, 27, 44 in zero-based indexing. Apply the angular trigonometric functions with the indicated sine signs. The independent indices of the resulting array run through radius and angle inside each time. The C kernel subtracts the corresponding reference Gram using these same two indices.
 
-| Physical time | Shoulder grid upper | Disk grid upper |
-|---|---:|---:|
-| $[0,1/4]$ | $4.051\cdot10^{-9}$ | $1.333\cdot10^{-9}$ |
-| $[1/4,3/4]$ | $1.898\cdot10^{-9}$ | $2.711\cdot10^{-9}$ |
-| $[3/4,1]$ | $1.571\cdot10^{-9}$ | $3.379\cdot10^{-9}$ |
+Physical time|Shoulder grid upper|Disk grid upper
+-|-:|-:
+$[0,1/4]$|$4.051\cdot10^{-9}$|$1.333\cdot10^{-9}$
+$[1/4,3/4]$|$1.898\cdot10^{-9}$|$2.711\cdot10^{-9}$
+$[3/4,1]$|$1.571\cdot10^{-9}$|$3.379\cdot10^{-9}$
 
 These are rounded up from the 12 observed maxima before the following allowances.
 

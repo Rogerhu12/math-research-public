@@ -12,11 +12,11 @@
 
 run45820592817/1 的实际 stage21 完整 R696 报告已经返回如下字：
 
-| 量 | 原报告中的 binary64 hex |
-| --- | --- |
-| 原 4e reference 的 H | 0x1.f27228dabd944p+0 |
-| R696 的 working Istar | 0x1.f27228dabd93ep+0 |
-| R696 的 working Jstar | 0x1.ec0bc59b655d2p+0 |
+量|原报告中的 binary64 hex
+-|-
+原 4e reference 的 H|0x1.f27228dabd944p+0
+R696 的 working Istar|0x1.f27228dabd93ep+0
+R696 的 working Jstar|0x1.ec0bc59b655d2p+0
 
 实际来源为 [21/22/25 的完整归因](../notes/2026-11-26-actual-R696-angular-unit-direction-21-22-25.md) 与 [公开 part005](../notes/2026-11-26-public-actions-45820592817-1-part-005.md)。runner 路径 angular-unit-complete-first/report.json，21086484 B，SHA256 为 399ae8196032bb96a5a3f5f90c565582f8bd222fe838301fee6f8139f379dde9；本次不转存该 raw。该次 source commit 是 4aaa7c1bd5d1f0538aa2a09b6265523354a82f2d，driver 为 7b7cc0c9b27a0339debab0319c6854323dfc6c21f3e92c64946cbffc70824c7d，operator 为 d2f8a93c3356fc172e5c6ac365b0bff65660fea2bb3bf8350ab124537a0f4a14。
 
@@ -156,11 +156,11 @@ R696 已证明当 H 大于 $\varepsilon$ 时该零旋转 seed 的竖直导数保
 
 本次完整源码全部已刊：
 
-| 角色 | SHA256 |
-| --- | --- |
-| launch_zero_moment_height_so3_actions.py | c1d3e0e5da47d3edef42124a8020cba705e99ac4b522c758ee195e8d575a58bd |
-| fullclosed_zero_moment_height_so3_qp.py | 34c9273aad6ccc3299c8b64ac250a37b3ae758eec34945ef00a4b14a3acaf1b3 |
-| read_zero_moment_height_so3_report.py | 2e5b340d622993af55060f22d1dc26bd1cc451218feb27f8b8ce7b1366de1fe9 |
+角色|SHA256
+-|-
+launch_zero_moment_height_so3_actions.py|c1d3e0e5da47d3edef42124a8020cba705e99ac4b522c758ee195e8d575a58bd
+fullclosed_zero_moment_height_so3_qp.py|34c9273aad6ccc3299c8b64ac250a37b3ae758eec34945ef00a4b14a3acaf1b3
+read_zero_moment_height_so3_report.py|2e5b340d622993af55060f22d1dc26bd1cc451218feb27f8b8ce7b1366de1fe9
 
 逐段源码读取确认以下真实顺序：
 

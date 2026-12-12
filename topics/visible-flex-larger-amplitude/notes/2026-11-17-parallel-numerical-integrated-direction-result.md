@@ -20,12 +20,12 @@ LSMR 返回 `istop=7`，达到 128 次预算，并未线性收敛。真实 cubic
 
 ## 数值结果
 
-|量|本次 T 方向|
-|---|---:|
-|LSMR 返回/迭代数|7 / 128|
-|线性模型 SSE|3.4812035135010523e-6|
-|真实 alpha=1 SSE|3.481273683531508e-6|
-|实际/预测下降率|0.999999531353289|
+量|本次 T 方向
+-|-:
+LSMR 返回/迭代数|7 / 128
+线性模型 SSE|3.4812035135010523e-6
+真实 alpha=1 SSE|3.481273683531508e-6
+实际/预测下降率|0.999999531353289
 |正则项 \(\|z\|^2\)|9.613035963816497e-6|
 |显式坐标 normal 残差 L2|6.706689429747385e-5|
 |相对初始坐标梯度|0.0010337694100163487|
@@ -70,12 +70,12 @@ python parallel-implicit-integrated-direction.py \
 
 所有原始输出仅存 scratch：
 
-|文件|SHA256|
-|---|---|
-|parallel-implicit-integrated-direction-once.json|de935a244029c3e183f5663225db555168764bb7d5c894b197df914d4b69b3df|
-|parallel-implicit-integrated-direction-once.preparation.json|0d50a85ebd158d928093b92d5fb7de0963f7ba37da31fb04bf3ccdef189531c5|
-|parallel-implicit-integrated-direction-once.direction.npz|eb3e5ea4393111a20b9d5582594e05f3dc13a16a7c00d6d0df74e244cb6db340|
-|parallel-implicit-integrated-direction-once.ray.json|eca3589c64d46bc39ec85fc3af962d76bba4960699c1f9c227ace229b4959e66|
-|parallel-implicit-integrated-direction-once.log|228bd5e31b69d1338cd73a1a0141ed4812d15ef0a6837bd19fdd99ddd2df0fd7|
+文件|SHA256
+-|-
+parallel-implicit-integrated-direction-once.json|de935a244029c3e183f5663225db555168764bb7d5c894b197df914d4b69b3df
+parallel-implicit-integrated-direction-once.preparation.json|0d50a85ebd158d928093b92d5fb7de0963f7ba37da31fb04bf3ccdef189531c5
+parallel-implicit-integrated-direction-once.direction.npz|eb3e5ea4393111a20b9d5582594e05f3dc13a16a7c00d6d0df74e244cb6db340
+parallel-implicit-integrated-direction-once.ray.json|eca3589c64d46bc39ec85fc3af962d76bba4960699c1f9c227ace229b4959e66
+parallel-implicit-integrated-direction-once.log|228bd5e31b69d1338cd73a1a0141ed4812d15ef0a6837bd19fdd99ddd2df0fd7
 
 方向 NPZ 保存原 Y/U、真实 dY/dU 与 z；候选 Y/U 二进制 SHA 为 `15ae6199a873b00a29dd22356db11cb5c5dd1296d660f34254079878f8056f4d`。单次 LSMR 用时 73.156s，整次含既定核对 87.802s，最大 RSS 381244 KiB；复用了列尺度，未重算 moments。普通浮点证据不冒作区间证书。

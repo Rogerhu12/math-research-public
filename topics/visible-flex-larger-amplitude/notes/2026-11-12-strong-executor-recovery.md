@@ -11,12 +11,12 @@ Git/HANDOFF 更新由 root 管理。
 
 以下源代码由会话中保留的完整原文恢复，并实际比对了原先记录的 SHA256：
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| strong_checkpointed_tangent_bvp.py | 16183 | f75bbcd1b67c05335761966973acb7407ad0bf4f5422f5708639467c1a2afb05 |
-| strong_small_batch 的首次严格检查版本 | 8866 | ac121bbdc82a7e153ff8225282bd43f58ce3ee077540f25bca856654ee342c0a |
-| strong_frozen_calibration_factory.mjs | 14557 | 77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247 |
-| strong_frozen_calibration_check.mjs | 4874 | 711bd993db037c5b4f58020b31b021c89a93a8ded9bcee0595aeb7ccb5cc1780 |
+文件|字节数|SHA256
+-|-:|-
+strong_checkpointed_tangent_bvp.py|16183|f75bbcd1b67c05335761966973acb7407ad0bf4f5422f5708639467c1a2afb05
+strong_small_batch 的首次严格检查版本|8866|ac121bbdc82a7e153ff8225282bd43f58ce3ee077540f25bca856654ee342c0a
+strong_frozen_calibration_factory.mjs|14557|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247
+strong_frozen_calibration_check.mjs|4874|711bd993db037c5b4f58020b31b021c89a93a8ded9bcee0595aeb7ccb5cc1780
 
 small_batch 的首次版本保存在 `strong-small-batch-before-fd-check.py.gz`。
 现行源码是在精确恢复的该版本上重放原会话 FD 操作数诊断补丁，SHA 为

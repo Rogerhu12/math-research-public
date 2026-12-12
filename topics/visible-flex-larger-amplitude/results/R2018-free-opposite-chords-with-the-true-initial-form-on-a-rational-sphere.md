@@ -32,21 +32,21 @@ Native run 48781000402, commit c8003f33cc679fe92064d375751ac3c1d2f37b6d, SECTION
 
 Use 119 shoulder, 62 disk and 288 full-circle nodes for independent checks. The three measured time-grid peaks and their scalar R1998 time extension estimates on these **spatial samples** are
 
-|Entry|Peak in ppm|Time estimate in ppm|Disk time estimate in ppm|
-|---|---|---|---|
-|Radial|90.58|93.93|30.17|
-|Mixed|91.62|95.14|20.55|
-|Angular|96.18|98.16|24.74|
+Entry|Peak in ppm|Time estimate in ppm|Disk time estimate in ppm
+-|-|-|-
+Radial|90.58|93.93|30.17
+Mixed|91.62|95.14|20.55
+Angular|96.18|98.16|24.74
 
 The largest entry occurs at $t=.117416$, shoulder $x=.290716$, $q=2.988876$. For this particular pair of angular entries, even a common reference chosen after the solve leaves at least 48 ppm by the R1966 two-value inequality. The mixed row and the full operator still need to be tested independently on a successful design.
 
 For the independent geometry quadrature use the 65 equally spaced times. Integrate the actual area density against $1$, the signed mean of the two principal curvatures in the outward-positive convention, and $P\cdot N/3$. Use Clenshaw–Curtis weights in both radii with the extra physical radius in the rotating polar frame. Multiply the angular means by $4\pi$ for a complete circle and central inversion.
 
-|Time|Half-chord|Sampled diameter|Area|Total mean curvature|Signed volume|Peak absolute curvature|
-|---|---|---|---|---|---|---|
-|0|1.36711697|3.304919|29.76779688|20.59418232|12.41556567|2.98452|
-|.5|1.01574866|3.509166|29.76778129|20.59417776|13.05070340|2.78585|
-|1|.70211755|3.605499|29.76781966|20.59416971|12.13278890|2.97913|
+Time|Half-chord|Sampled diameter|Area|Total mean curvature|Signed volume|Peak absolute curvature
+-|-|-|-|-|-|-
+0|1.36711697|3.304919|29.76779688|20.59418232|12.41556567|2.98452
+.5|1.01574866|3.509166|29.76778129|20.59417776|13.05070340|2.78585
+1|.70211755|3.605499|29.76781966|20.59416971|12.13278890|2.97913
 
 These are rounded numerical measurements. The curvature and support checks are sampled, the reference changes in this design, and the volume and diameter diagnostics have no rigorous error bound here. A difference of true diameters would give an image-distance lower bound of half that difference. The actual finite field is an input to a separate piecewise polynomial construction and to a half-turn projection solve. The other larger spatial sections of the workflow are independent designs.
 

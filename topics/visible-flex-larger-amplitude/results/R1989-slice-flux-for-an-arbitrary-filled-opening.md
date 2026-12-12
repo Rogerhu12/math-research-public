@@ -33,12 +33,12 @@ In projected heights before normalizing n, the midpoint fractions for crossing e
 
 Run 48794019517, job 150014281019, used the same n for four q values. Each entry is a strict lower bound on the whole area if $\mathcal H\ge114.204861$.
 
-| q | $N=128$ | $N=256$ |
-| ---: | ---: | ---: |
-| .31 | 204.9222 | 204.9493 |
-| .32 | 204.9434 | 204.9706 |
-| .33 | 204.9448 | 204.9719 |
-| .34 | 204.9262 | 204.9533 |
+q|$N=128$|$N=256$
+-:|-:|-:
+.31|204.9222|204.9493
+.32|204.9434|204.9706
+.33|204.9448|204.9719
+.34|204.9262|204.9533
 
 All four final bounds exceed the R1949 upper target $204.930984$. Thus **no filling at all** of this fixed network meets both terminal targets there at the required reach. This leaves open other arm schedules or different terminal values. The gap persists for sufficiently close R1929 smoothings. Their offset boundaries converge uniformly with bounded length by the uniform reach and the bounded lengths of the original arms. Apply the ribbon comparison again. As in R1969, the integrated curvature constraint is appropriate for smooth isometric motion or when explicitly imposed as a second scalar goal.
 

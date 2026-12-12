@@ -23,11 +23,11 @@ catalogue.build()
 
 它消费的不是一个只有数值类似的矩阵包，而是实际已完整完成的冻结R351对象与原九族profile：
 
-| 输入源 | 精确固定 SHA256 |
-|---|---|
-| geometry_20261115_literal_seven_state_adjoint.py，35419 B | 12a95d40929cc7799761e56c33eadc9e5fbe16fa3eacf0d0be94c56ea3452b0f |
-| geometry_20261115_small_core_nine_control_family.py | 086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629 |
-| geometry_20261115_nine_control_decimal_literal_model.py | 2422be0c2e30d10c38b56ff7b68412c5397d37ed36451676bb16acbdc142ef75 |
+输入源|精确固定 SHA256
+-|-
+geometry_20261115_literal_seven_state_adjoint.py，35419 B|12a95d40929cc7799761e56c33eadc9e5fbe16fa3eacf0d0be94c56ea3452b0f
+geometry_20261115_small_core_nine_control_family.py|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629
+geometry_20261115_nine_control_decimal_literal_model.py|2422be0c2e30d10c38b56ff7b68412c5397d37ed36451676bb16acbdc142ef75
 
 构造器核实际class文件、source bytes/hash、R351 complete/failure、698个reverse cell、原九族source和parameter_count=9。它不接受把一个新十坐标state删掉最后一维后重标为原九点。以后若要从真正十族继续，需要另有显式支持该族的trace source/schema。
 

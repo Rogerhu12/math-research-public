@@ -75,10 +75,10 @@ The [literal producer](../scripts/r1723/staggered_saddle.py) preserves the above
 
 All nine optimization stages hit their prescribed iteration limits and returned. The final relative Gram defects exceed one in all three words, and the curvature and support diagnostics also miss their targets. The positive minimum sampled areas are consistent with the independent embedding proof. A radius evaluated on this grid does not bound continuous whole diameter from above. The computed coefficients and full stage records are reproducible from run 48694866376, scientific trigger eb586f5f12ec0bb1cfb2d33d49ac35b31c020a11.
 
-| word | SHA-256 of JSON | SHA-256 of NPZ |
-|---|---|---|
-| short | 6246fca3a032a7bd1d3883de22bd17e391597dd9f29c7a58a1d79346fc9bf3c7 | ec37c52402892bebc01ec04d071f4df0ae4dea0c9d10405bae8c0bd0a05186f7 |
-| deep | 69f9599a5d226b415c8e717da448e4b47878ac605c061de736d560cad30ca03b | d0f328786fe17d7ecc1a71769bf419dc404399da90f2fa9d23e10a785731e34e |
-| round | 34da4e204e021cd30a0dc26d85e144123dbe9ab9e35c75c6ba2c2641aed0eae4 | 5bb44425fa07445b044c861af739a796ca815e68a44e707d453d8fceb3b81ecb |
+word|SHA-256 of JSON|SHA-256 of NPZ
+-|-|-
+short|6246fca3a032a7bd1d3883de22bd17e391597dd9f29c7a58a1d79346fc9bf3c7|ec37c52402892bebc01ec04d071f4df0ae4dea0c9d10405bae8c0bd0a05186f7
+deep|69f9599a5d226b415c8e717da448e4b47878ac605c061de736d560cad30ca03b|d0f328786fe17d7ecc1a71769bf419dc404399da90f2fa9d23e10a785731e34e
+round|34da4e204e021cd30a0dc26d85e144123dbe9ab9e35c75c6ba2c2641aed0eae4|5bb44425fa07445b044c861af739a796ca815e68a44e707d453d8fceb3b81ecb
 
 The common shoulder metric, quantitative reach and the fixed-data refinement remain open.

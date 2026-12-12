@@ -12,8 +12,8 @@
 
 原清单恢复提交为71bdd520ca5427e2b619020d94560f6534f5fcfc。以下保留原完整仓库路径及原字节身份：
 
-| 键 | 完整路径 | 字节 | Git blob | SHA-256 |
-|---|---|---:|---|---|
+键|完整路径|字节|Git blob|SHA-256
+-|-|-:|-|-
 | c25a | `topics/visible-flex-larger-amplitude/notes/public-actions-43668743515-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json` | 677716 | `5e54f7f937457cd9af5c2688f0d52fa2a09b8083` | `1dd5816e8a5cbfc7246f74762a55ba66f3d9272fd3827e7f25b8ddc2b4ec7325`
 | c25b | `topics/visible-flex-larger-amplitude/notes/public-actions-43666177645-1-condensedqp/twenty-five-condensed-warm/domain-operator/manifest.json` | 677709 | `cd24190405993fe0e56d8ad646a3fb950a2a9146` | `8aad16ba1743195c8b299f9dba8891e3c5af370a8d38022aea2d9792d4786f74`
 

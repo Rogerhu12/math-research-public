@@ -6,10 +6,10 @@ All finite computations used Python 3.12, NumPy 2.2.6 and SciPy 1.15.3 on native
 
 Source **mirror.py**, 7153 bytes, Git ad975a9be449981728bc1f78643f14ba497b07b8, SHA256 848c4353d902343e37f80604614ec99ac7231fcac6376a03103b8f3c45e915ec. Workflow larger-6b811939-free-mirror-neumann.yml at trigger 7d2ec06d1d51fbe80487642aba9da4a0b15cfe53, run 48518739262. Each SCIENCE_INPUT coarse/resolved tested 13 axial heights from .7 through 3.5, screened the cubic projection, selected one physical input and froze that metric for eight amplitude values .001, .01, .04, .10, .22, .40, .65, .90, with 32 function evaluations per stage. The independent resolutions used maximum angular frequencies 6 and 8, radial degrees 9 and 15, a training grid and two held grids per word.
 
-|Input / job|Artifact / ZIP bytes|Original JSON bytes / SHA256|ZIP SHA256|
-|---|---|---|---|
-|coarse / 149055587534|16391242513 / 19193|15357 / 9446d5929a94b356d1d281e4596439c959d2c4e7f284e4794665d48af63b2455|2ecd324212b6fce1952a740ff087103bdc02a232f938059af9e83559bd5e351b|
-|resolved / 149055587412|16391597481 / 22639|23112 / 5fd1aff17550a137aae515ad7d1918c12d74f9aceb18cb439b4d9bb04354e3a2|fa3d73919cf141df14bad9481cf0e072758c1580e954603c42700c685aeeaad2|
+Input / job|Artifact / ZIP bytes|Original JSON bytes / SHA256|ZIP SHA256
+-|-|-|-
+coarse / 149055587534|16391242513 / 19193|15357 / 9446d5929a94b356d1d281e4596439c959d2c4e7f284e4794665d48af63b2455|2ecd324212b6fce1952a740ff087103bdc02a232f938059af9e83559bd5e351b
+resolved / 149055587412|16391597481 / 22639|23112 / 5fd1aff17550a137aae515ad7d1918c12d74f9aceb18cb439b4d9bb04354e3a2|fa3d73919cf141df14bad9481cf0e072758c1580e954603c42700c685aeeaad2
 
 The two actual pulls were 09:50:45Z and 09:50:46Z on 2026-12-10 at the trigger head; the three README comparisons were unchanged. Each screen found a projected cubic zero, near .88394 and .88273, on geometries with sampled curvature-diameter product above 45. The final selection in both cases was $H=7/2$. At the finer resolution, respective maximum held normalized scalar residuals at .001, .01 and .40 were 1.74e-11, 2.86e-9 and .03174. Positive support failed at .65 and .90. These are residuals of equation (5) of R1574. They do not reconstruct or certify the three world Gram entries.
 
@@ -23,10 +23,10 @@ The first wrapper trigger 242c15177689cf4f21138f3d8bf2d891cf6ec828 changed the e
 
 Each tested nine stretches .55 through 1.65, used the entire two-mode cubic projection, and froze one stretch for the six phase parameters .0001, .001, .01, .03, .07, .12 times the selected sampled diameter squared. The angular truncations were 7 and 10 and the radial degrees 8 and 13; each phase retained its full 24-evaluation budget. Both meshes selected stretch 1.65 with no determinant sign bracket. The two normalized first-row scalar residuals were .00525 and 12.66 or smaller. The finest maximum held scalar residual already exceeded 2.37e6 at the first amplitude with negative computed support squared; all twelve phases failed. This result does not exclude the unrescaled original analytic polar fields or other whole-sphere solutions.
 
-|Input / job|Artifact / ZIP bytes|Original JSON bytes / SHA256|ZIP SHA256|
-|---|---|---|---|
-|mixed-coarse / 149058603346|16389509185 / 35561|17043 / 50c11c6d8e692a9d6edececd76efc6b1182fc4686671589107fdc73bf5e0cd00|db8816d461bfb5d7189a72ea8f29a64f6d00d0de00a0d460b3e690895e1329c9|
-|mixed-resolved / 149058604073|16391990220 / 40781|27643 / bd3cf6ab48cb249aaae137d05cf97ce6b4301e10c089a01837a4192cfa37d2de|34275306c915509fc32528a61a864fb4f81117198f4ca8448f8504f14234790d|
+Input / job|Artifact / ZIP bytes|Original JSON bytes / SHA256|ZIP SHA256
+-|-|-|-
+mixed-coarse / 149058603346|16389509185 / 35561|17043 / 50c11c6d8e692a9d6edececd76efc6b1182fc4686671589107fdc73bf5e0cd00|db8816d461bfb5d7189a72ea8f29a64f6d00d0de00a0d460b3e690895e1329c9
+mixed-resolved / 149058604073|16391990220 / 40781|27643 / bd3cf6ab48cb249aaae137d05cf97ce6b4301e10c089a01837a4192cfa37d2de|34275306c915509fc32528a61a864fb4f81117198f4ca8448f8504f14234790d
 
 ## New physical control words
 
@@ -34,9 +34,9 @@ Source **changed.py**, 5224 bytes, Git a960e9a67c559b771527e7241b47a5b30c06c7cd,
 
 Seed 17 (job 149062920841, 10:02:55Z) reached the 12001-point positive-square-root guard after its original search. The guard raised ValueError before writing a fit result; artifact 16392106776 retains the 23072-byte source/bytecode ZIP, SHA256 04b7e08ba3516e1cf680669f33095c4ff4ba451684154f7b79e4efdc740c9cee. Its geometric positivity failure remains part of the budget, with no rerun. Seed 41 (job 149062920497, 10:02:54Z) and 73 (job 149062921096, 10:02:55Z) each completed all seven stages. The two pre-adjustment geometries had sampled curvature-diameter products below 4.963 and 5.103, respectively. On the two frozen selections the worst held scalar errors at .04 were 7.61e-7 and 6.22e-7; at .10 both exceeded 1.1e-4 and at .65 each had negative support squared. No macroscopic closed common-metric movie or refining physical Gram certificate resulted.
 
-|Seed|Artifact / ZIP bytes|Original JSON bytes / SHA256|ZIP SHA256|
-|---|---|---|---|
-|41|16392810236 / 31993|21723 / f2b8f1ae3b8bf6ad928b4c3d0209f262ff382773a5ae835259dbac694723278c|2ca14fe35fe1c5f4a04bd4ddaadf4328471b942242d25de4cec2738d709cad70|
-|73|16391820809 / 31885|21688 / c96fafcd55f4143919d8e612fb0414d6ede7b79966d31af3b68ae894969e212a|580f9bdcd0d3174fc7f34169838b7f683ab929c6c09af7bc0a33dab8f8a62ce2|
+Seed|Artifact / ZIP bytes|Original JSON bytes / SHA256|ZIP SHA256
+-|-|-|-
+41|16392810236 / 31993|21723 / f2b8f1ae3b8bf6ad928b4c3d0209f262ff382773a5ae835259dbac694723278c|2ca14fe35fe1c5f4a04bd4ddaadf4328471b942242d25de4cec2738d709cad70
+73|16391820809 / 31885|21688 / c96fafcd55f4143919d8e612fb0414d6ede7b79966d31af3b68ae894969e212a|580f9bdcd0d3174fc7f34169838b7f683ab929c6c09af7bc0a33dab8f8a62ce2
 
 Source **selected.py**, 3178 bytes, Git a22e44129230acc5799178ecb62530c9b93708f2, SHA256 9e674ddcee06ac234a35df53d6d28f3402ec363c2374dcf069b72fabb07930f5, imports directed.py. It verifies the original 41/73 ZIP digests and reads both selected physical vectors as exact dyadic rationals. Trigger 366456976edb70f9148dd6e572131eeb338ce231, native 48521462668/job 149064979530, actual pull 10:06:19Z@47e86cb2dccd491d2818de387d027f4cfc100076, three rule comparisons unchanged. Both independent 1024/4096-cell checks completed on both words. Original selected.json 1921 bytes SHA256 614daebfe35eb40904357beec73fffedd69611c461679d1b1bcb074b56607931; artifact 16391922808, 2629 bytes, SHA256 7e371b41e266736019e7065d1c27c0365ca8fbfddf2b8e13ef006e47e75b5b0f. The proved initial normal-tube bounds and their scopes are in the theorem.

@@ -27,12 +27,12 @@ warm/FD和完整producer，再核原source、NPZ、raw字节。不会重跑科�
 
 ## 2. 当前22-query专有身份
 
-| 当前科学源 | SHA256 |
-|---|---|
-| `geometry_20261114_twenty_two_query_domain_operator.py` | `083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0` |
-| `geometry_20261114_twenty_two_query_condensed_warm.py` | `2b01d4384f312a435b4e00feb9296c93a15aebe063a29fe9c588ac230aaf867a` |
-| `geometry_20261114_twenty_two_query_condensed_response.py` | `08f8343b56b1f000ec2439b3d3d949260b26a3da5ad1dc6820788a1fd45be481` |
-| `geometry_20261114_twenty_two_query_collocation_observer_warm.py` | `240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa` |
+当前科学源|SHA256
+-|-
+`geometry_20261114_twenty_two_query_domain_operator.py`|`083abbf5e7f6dfede4f717d059192011e2ca4f895ff2f57e2d3760f49d06feb0`
+`geometry_20261114_twenty_two_query_condensed_warm.py`|`2b01d4384f312a435b4e00feb9296c93a15aebe063a29fe9c588ac230aaf867a`
+`geometry_20261114_twenty_two_query_condensed_response.py`|`08f8343b56b1f000ec2439b3d3d949260b26a3da5ad1dc6820788a1fd45be481`
+`geometry_20261114_twenty_two_query_collocation_observer_warm.py`|`240837606d8b98214d25a6c0fe8b5546ce5b4994349bea39af32e96e22241ffa`
 
 原科学输出目录必须为`twenty-two-condensed-warm`，producer schema为
 `exact-constraint-twenty-two-query-condensed-complete-H-warm-v1`。

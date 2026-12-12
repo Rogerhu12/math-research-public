@@ -140,10 +140,10 @@ fresh final-audit gates.
 The new sources have been AST-parsed and statically read without locally
 importing or running the scientific modules:
 
-| New source | Bytes | SHA256 |
-| --- | ---: | --- |
-| `geometry_20261114_observed_seven_projection_warm.py` | 13,822 | `94395d54fcf58941180de23731fc2b5bb41fed8608dbda4c17903fffc862e228` |
-| `geometry_20261114_observed_seven_projection_response.py` | 2,729 | `211e7c7037871fab5ca9fc87d21462544fbc2d7c17d05922db65d7897beac3d5` |
+New source|Bytes|SHA256
+-|-:|-
+`geometry_20261114_observed_seven_projection_warm.py`|13,822|`94395d54fcf58941180de23731fc2b5bb41fed8608dbda4c17903fffc862e228`
+`geometry_20261114_observed_seven_projection_response.py`|2,729|`211e7c7037871fab5ca9fc87d21462544fbc2d7c17d05922db65d7897beac3d5`
 
 Run only in this public repository's own GitHub Actions, with the same
 original input files already used in request27:

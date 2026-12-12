@@ -6,11 +6,11 @@ For a material test field write $\alpha\ge\beta$ for the eigenvalues of $\vareps
 
 [Run 48874200698](https://github.com/Rogerhu12/math-research-public/actions/runs/48874200698) used the two coordinate directions times four radial Legendre functions and the real angular modes 0 through 6, a space of 104 fields. It selected a field from the R2028 quadratic Gram problem and then evaluated that particular field against the sharper exact spectral support. Optimizing the quadratic surrogate does not maximize the final signed ratio.
 
-| Material phase | Coarse selected field, 27 × 144 | Same field, 49 × 288 | Fine selected field, 49 × 288 |
-|---|---:|---:|---:|
-| 0 | .482548 | .482596 | .482515 |
-| .5 | 1.039738 | 1.039143 | 1.039104 |
-| 1 | .482574 | .482623 | .482543 |
+Material phase|Coarse selected field, 27 × 144|Same field, 49 × 288|Fine selected field, 49 × 288
+-|-:|-:|-:
+0|.482548|.482596|.482515
+.5|1.039738|1.039143|1.039104
+1|.482574|.482623|.482543
 
 At half time the fine selected field gave centered load 1.1753880 versus integrated capacity 1.1311548. On the 65 sampled phases the largest fine selected ratio was 1.041125 at $t=.57336524$. The interval of consecutive tested phases with ratios above one ran from $t=.35485766$ through $.64514234$. The quadratic norm comparison alone gave only .52138 at half time. The sign-restricted pointwise comparison detects the excess. The numerical test does not cover alternate true boundary curvatures or rule out a filling satisfying a weaker curvature bound. To turn this into an obstruction for a specified exact waist/cap pair requires rigorous error control on its two tensor traces and a directed integral bound for at least one fixed test field.
 

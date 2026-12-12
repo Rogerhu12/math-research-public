@@ -25,9 +25,9 @@ If fixed unit $e_i$, $m_i\ge0$, and $d_{ij}\ge0$ are specified, impose $e_i\cdot
 
 The two words used R1919's actual four-turn belt, radius-$1.2$ saddle disks at height $4.795$, and the physical direction charts of R1923. Only the initial shape was being determined. The unknown inverse radius used clamped radial splines with extra near-seam degrees of freedom and periodic cubic angular splines. Corrections and their first two jets vanished on the hard interfaces. The LP included the real initial-radius ceiling and inequalities preventing short cuts on the selected rays. It used the frozen-weight test rather than the stronger guarded inner approximation. Each candidate step was compared in its actual updated geometry, and both complete independent audits added angular directions at the true turn transitions.
 
-| Word | Accepted trial weights | Independent radius | Independent maximum absolute curvature | Ordered ratio at $.997$ | Slab samples, whole / upper |
-|---|---|---:|---:|---:|---:|
-| coarse | 1, 1, .25, .55, .1, .25, .25 | 4.9902 | 2418.46 | 6775.07 | 3.4706 / 3.8538 |
-| fine | 1, .55, .25, .55, .25, .25, .25 | 5.0007 | 6446.36 | 12389.18 | 3.4643 / 3.8979 |
+Word|Accepted trial weights|Independent radius|Independent maximum absolute curvature|Ordered ratio at $.997$|Slab samples, whole / upper
+-|-|-:|-:|-:|-:
+coarse|1, 1, .25, .55, .1, .25, .25|4.9902|2418.46|6775.07|3.4706 / 3.8538
+fine|1, .55, .25, .55, .25, .25, .25|5.0007|6446.36|12389.18|3.4643 / 3.8979
 
 The first coarse fit brought the sampled curvature from $19.21$ to $4.34$ and the ordered ratio from $55.89$ to $12.15$. The finer physical evaluations invalidate the apparent gain as a global tube certificate. In particular the initial material marks alone have diameter above $8.5$, forcing absolute curvature below $1.18$ at any admissible initial state with this hardware. Finite slab samples alone also do not establish a lower bound on the complete intrinsic distance of either optimized surface. Run 48761465120 completed both original jobs. Reproduction uses the original fixed sources, settings and output checksums in the [restoration ledger](../notes/r1927-inverse-radius-initial-restoration.json).

@@ -193,18 +193,18 @@ using the formulas of §2. The pure 96-bit outward integer interval checker, inc
  I=[170494/100000,\ 170495/100000].
 \]
 
-|Quantity|Certified comparison|
-|---|---:|
-|f at the left endpoint|upper < -2.8e-7|
-|f at the right endpoint|lower > 2.6e-7|
-|f' on all I|> .054|
-|G'(Y-rG') on all I|> .32|
-|r²-eta-L on all I|> 5.3|
-|a_N|.6659 < a_N < .6660|
-|support endpoints|S < -.43; T > 1.27|
-|northern two diagonal prices|k1 > .9201; k2 > .1192|
-|three direction-interpolation Bernstein coefficients|> .9117, .8678, .8283|
-|b wedge p|< -1|
+Quantity|Certified comparison
+-|-:
+f at the left endpoint|upper < -2.8e-7
+f at the right endpoint|lower > 2.6e-7
+f' on all I|> .054
+G'(Y-rG') on all I|> .32
+r²-eta-L on all I|> 5.3
+a_N|.6659 < a_N < .6660
+support endpoints|S < -.43; T > 1.27
+northern two diagonal prices|k1 > .9201; k2 > .1192
+three direction-interpolation Bernstein coefficients|> .9117, .8678, .8283
+b wedge p|< -1
 
 Also R_*>0, Z_*<0 and P>0 are checked before using them. Their display approximations are .4439461421 and -1.5204357746 for R_*,Z_*. Thus f has a unique simple root in I on the selected branch. The opposite sign of the native a is harmless: a local O(1,1) chart isometry matches the two timelike vectors p, whose Lorentz norms agree. Their two stabilizer choices reverse the component perpendicular to p. Equality of b.p and b.b, and b wedge p nonzero, selects the choice that also makes b equal. Set the two flat chart origins equal. The entire four-state datum (b_X,b_Q,e,z) then agrees.
 
@@ -267,10 +267,10 @@ Pure source pack b976fb9aa225554b7a12c4179b9aa195db69c955 contains the receiver 
 
 Root independently ran both original frame budgets (12,24,5) and (32,64,9), using S=(1-sqrt5)/2, T=(1+sqrt5)/2, eta=(3-sqrt5)/2, r in[1.85,2.35], |a|<=.22. Every original grid point and finite-difference check ran. The frame identities and the derivatives of the actual Cartesian map are separate checks:
 
-|nr/nq/nt|unit-frame Gram error|squared-radius error|support error|shape determinant error|Cartesian derivative error|
-|---|---:|---:|---:|---:|---:|
-|12/24/5|8.8818e-16|5.3291e-15|9.9920e-16|2.3593e-16|8.3303e-8|
-|32/64/9|9.9921e-16|7.5496e-15|8.6043e-16|1.3878e-16|8.3255e-8|
+nr/nq/nt|unit-frame Gram error|squared-radius error|support error|shape determinant error|Cartesian derivative error
+-|-:|-:|-:|-:|-:
+12/24/5|8.8818e-16|5.3291e-15|9.9920e-16|2.3593e-16|8.3303e-8
+32/64/9|9.9921e-16|7.5496e-15|8.6043e-16|1.3878e-16|8.3255e-8
 
 The corresponding |dz|² identity errors were3.8858e-16/4.5797e-16; actual normal derivative errors7.5053e-8/7.5052e-8. Both sampled C maxima were1.3028996696284616, min K=-.12440719531419586 and radial density .09635605020479751. These are finite diagnostics of this separate frame-test domain. They do not bound the full bridged body.
 

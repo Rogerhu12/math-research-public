@@ -10,11 +10,11 @@ root已完整读取四源相对24的全部差异、源接口、工作流/请求�
 `topics/visible-flex-larger-amplitude/computations/public-condensed-qp-request.json`。
 不创建第二workflow或手动触发。
 
-| 草稿 | 字节数 | SHA256 |
-|---|---:|---|
-| `visible-larger-public-condensed-qp.yml` | 25503 | `f0641240038cc5755014052779d52622ddc62edd37de57e119a75e31f3b1f4dd` |
-| `public-condensed-qp-request.json` | 16885 | `5511eeb774bedd5acbd32e58b496d942c0e67335fb1ebbce95dfcf2e4450013a` |
-| `request84-static-check.json` | 15344 | `b176c2dde535c95a39f6d1d72be2524425d03b3100402523b4cdda4a3ed9376f` |
+草稿|字节数|SHA256
+-|-:|-
+`visible-larger-public-condensed-qp.yml`|25503|`f0641240038cc5755014052779d52622ddc62edd37de57e119a75e31f3b1f4dd`
+`public-condensed-qp-request.json`|16885|`5511eeb774bedd5acbd32e58b496d942c0e67335fb1ebbce95dfcf2e4450013a`
+`request84-static-check.json`|15344|`b176c2dde535c95a39f6d1d72be2524425d03b3100402523b4cdda4a3ed9376f`
 
 基线为已提交actual79/source`31d2ad909638aa3eb3211a9ea0feed632c0e9a2b`
 使用的既有79草稿原字节，保存在`actual79-baseline/`：workflow24808B/

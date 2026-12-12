@@ -10,26 +10,26 @@ $$
 $$
 The update rule is continuous through cost ties. The positive diagonal damping and single nonzero linear waist constraint give a continuous solve. In exact arithmetic at zero time the residual and both step vectors are zero. Thus the rule specifies a continuous position path, with spatial two-jets continuous in time. The audit covers only the table times.
 
-|Time|11 moving knots|16 moving knots|21 moving knots|
-|---:|---:|---:|---:|
-|0.015225383132953851|0.078367|0.050336|0.027491|
-|0.051|0.160757|0.111621|0.096268|
-|0.109375|0.110479|0.079766|0.068227|
-|0.202|0.245339|0.151093|0.135788|
-|0.26|0.330444|0.070970|0.041688|
-|0.31640625|0.109431|0.087782|0.044870|
-|0.421|0.140618|0.138909|0.046984|
-|0.519|0.158455|0.131315|0.049803|
-|0.622|0.289807|0.220653|0.279075|
-|0.703125|0.357454|0.383351|0.346222|
-|0.776|0.291888|0.304006|0.268980|
-|0.814|0.231588|0.225738|0.206636|
-|0.8809|0.267972|0.223719|0.198626|
-|0.926|0.277939|0.231159|0.167904|
-|0.9703|0.299926|0.243260|0.109196|
-|0.989|0.303376|0.248632|0.097192|
-|0.995|0.304226|0.250628|0.098326|
-|1|0.308104|0.252027|0.098265|
+Time|11 moving knots|16 moving knots|21 moving knots
+-:|-:|-:|-:
+0.015225383132953851|0.078367|0.050336|0.027491
+0.051|0.160757|0.111621|0.096268
+0.109375|0.110479|0.079766|0.068227
+0.202|0.245339|0.151093|0.135788
+0.26|0.330444|0.070970|0.041688
+0.31640625|0.109431|0.087782|0.044870
+0.421|0.140618|0.138909|0.046984
+0.519|0.158455|0.131315|0.049803
+0.622|0.289807|0.220653|0.279075
+0.703125|0.357454|0.383351|0.346222
+0.776|0.291888|0.304006|0.268980
+0.814|0.231588|0.225738|0.206636
+0.8809|0.267972|0.223719|0.198626
+0.926|0.277939|0.231159|0.167904
+0.9703|0.299926|0.243260|0.109196
+0.989|0.303376|0.248632|0.097192
+0.995|0.304226|0.250628|0.098326
+1|0.308104|0.252027|0.098265
 
 All errors in the table are relative spectral peaks in ppb. The three largest observed absolute principal curvatures including the initial time are below $3.014001$, $3.014010$ and $3.014013$, respectively. At the finest level the RMS Frobenius error is $.221491$ ppb at the worst time. Merely clipping a narrow peak would leave a substantial residual. A curvature and reach certificate on the continuum is still needed for this distinct frozen input.
 

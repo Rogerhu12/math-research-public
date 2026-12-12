@@ -2,11 +2,11 @@
 
 Both absolute principal curvatures of the fixed R2142 physical sphere are strictly below 3.0229 at every time, at every material angle, and throughout each of these three entire native radial cells. Cell labels use the unchanged binary native knots of R2118. Regions 0 and 2 lie on the shoulder, with reflected partners on the opposite half. Region 1 lies on the disk, with its reflected partner.
 
-|Region|Native cell|Lower endpoint (approximately)|Upper endpoint (approximately)|
-|---|---:|---:|---:|
-|0, shoulder|116|.7952864760182011|.8069455017062315|
-|1, disk|213|1.15900333277686|1.1613553480370455|
-|2, shoulder|123|.8785866924239722|.8907995897611163|
+Region|Native cell|Lower endpoint (approximately)|Upper endpoint (approximately)
+-|-:|-:|-:
+0, shoulder|116|.7952864760182011|.8069455017062315
+1, disk|213|1.15900333277686|1.1613553480370455
+2, shoulder|123|.8785866924239722|.8907995897611163
 
 These annuli contain the spatial labels of the largest R2209 measurements on its three different time slabs. The current calculation covers the Cartesian product of the three bands with all three time slabs, as well as all radial and angular labels between their endpoints. The remaining radial cells still require a global curvature argument.
 
@@ -20,14 +20,14 @@ The two symmetric forms $3.02279\sqrt d\,g\pm D H$ use the Gram matrix $g$ of th
 
 Restore [the two source fragments](../notes/r2229-188.json), R2221's three programs and its coefficient archives. Run fast.py with each time slab and region below. The public run is 48875956029.
 
-|Time slab|Region|Boxes tested|Artifact|Report SHA-256|
-|---|---|---:|---:|---|
-|0|0|355716|16568348933|4b56635579e62b15b0ed5476d19e494c1782e036f816cbaddc5930daa10bbdb0|
-|0|1|85292|16569638201|b9a8698a4645ce0b3af47d143fe7bd8132311482816b17965feeea502e78e69e|
-|0|2|31988|16570275673|2e1f3b4abff129c6a66c7ee0005d8db28ad693560975b4010120e53051048599|
-|1|0|20128|16568773449|42f376b6b455c6d01a9617cd8cd5a7c43faeb7dd07d784fade6ddc4ad83988be|
-|1|1|136072|16568857979|ad041ad2be97ec7b8f8e0511605116b2e5fc1ce8843db59d9f6b27834eb627be|
-|1|2|19332|16570190812|ff975d35463ceb065f716a089e28b1f17b23b7facaf8f0a4e6b7ad4883c8f639|
-|2|0|349636|16569153212|d83ac1561e26ccf494d8578fd8be5325a6c84bce66190e4f706a697a3de4fbef|
-|2|1|21052|16568339730|b3d0844fc89ea3f70019c683319bd3bcb235871456c5db2c3835a20b4835b280|
-|2|2|488084|16570135700|3bc0b23ebd3c18e206c392c61c5242ea41123f9173d2b00f75319ccbf1217a87|
+Time slab|Region|Boxes tested|Artifact|Report SHA-256
+-|-|-:|-:|-
+0|0|355716|16568348933|4b56635579e62b15b0ed5476d19e494c1782e036f816cbaddc5930daa10bbdb0
+0|1|85292|16569638201|b9a8698a4645ce0b3af47d143fe7bd8132311482816b17965feeea502e78e69e
+0|2|31988|16570275673|2e1f3b4abff129c6a66c7ee0005d8db28ad693560975b4010120e53051048599
+1|0|20128|16568773449|42f376b6b455c6d01a9617cd8cd5a7c43faeb7dd07d784fade6ddc4ad83988be
+1|1|136072|16568857979|ad041ad2be97ec7b8f8e0511605116b2e5fc1ce8843db59d9f6b27834eb627be
+1|2|19332|16570190812|ff975d35463ceb065f716a089e28b1f17b23b7facaf8f0a4e6b7ad4883c8f639
+2|0|349636|16569153212|d83ac1561e26ccf494d8578fd8be5325a6c84bce66190e4f706a697a3de4fbef
+2|1|21052|16568339730|b3d0844fc89ea3f70019c683319bd3bcb235871456c5db2c3835a20b4835b280
+2|2|488084|16570135700|3bc0b23ebd3c18e206c392c61c5242ea41123f9173d2b00f75319ccbf1217a87

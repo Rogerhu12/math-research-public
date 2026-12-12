@@ -70,20 +70,20 @@ Suppose a continuous path $F_t$ of embeddings is isometric for this exact metric
 
 The three new pure sources are `computations/reverse_6b811939/c3_polarized_transfer_certificate.js`, `c3_polarized_geometry_certificate.js` and `c3_polarized_finite_isometries.js`. The first two import only the existing112-bit arithmetic parent `threefold_interval_v2.js`, Git9f409436dfe0d2a4c5811dccacdc8b356e6a86c7; the finite-group reader is standalone. After reading every line and verifying the true Cartesian curvature expressions, Picard enclosure, symmetry coverage and lattice comparisons, root independently executed the entire unshortened `geometry_certificate.run()` budget in16.763seconds. Its separate finite-field reader was also independently run. No saved fitted array, numerical mesh, prior search return or unreturned process supplies an input.
 
-|Complete test|Actual root return|
-|---|---|
-|Arithmetic / Taylor order|112 fractional bits / order6|
-|Broad radial sign / each end determinant test|48 /120 steps on each of6 pieces|
-|Root-profile enclosure|100 steps on each piece|
-|Complete radial atlas|220 northern+220 southern+6×140 shoulder cells =1280|
-|Curvature and support coverage|128 cos(3q) intervals ×1280;163840 accepted,0 rejected|
-|Least curvature principal-minor test margin|.04143512317471413|
-|Least support numerator margin for support>.40|.22504049579349314|
-|Certified seven-mark lower bound|>.78909875; raw enclosed lower .7890987597265541|
-|Diameter angular coverage / integer scale|64 cells per sector,6 symmetries /4096|
-|Merged spatial boxes / node-pair checks|136350 /808478|
-|Unresolved diameter leaf pairs|0|
-|Largest accepted squared lattice distance|242262990; compare25×this≤361×4096²|
-|Finite-field invariant Jacobian|36089 mod65521, nonzero|
+Complete test|Actual root return
+-|-
+Arithmetic / Taylor order|112 fractional bits / order6
+Broad radial sign / each end determinant test|48 /120 steps on each of6 pieces
+Root-profile enclosure|100 steps on each piece
+Complete radial atlas|220 northern+220 southern+6×140 shoulder cells =1280
+Curvature and support coverage|128 cos(3q) intervals ×1280;163840 accepted,0 rejected
+Least curvature principal-minor test margin|.04143512317471413
+Least support numerator margin for support>.40|.22504049579349314
+Certified seven-mark lower bound|>.78909875; raw enclosed lower .7890987597265541
+Diameter angular coverage / integer scale|64 cells per sector,6 symmetries /4096
+Merged spatial boxes / node-pair checks|136350 /808478
+Unresolved diameter leaf pairs|0
+Largest accepted squared lattice distance|242262990; compare25×this≤361×4096²
+Finite-field invariant Jacobian|36089 mod65521, nonzero
 
 The displayed μ interval was rounded outward to[.7072186,.7073660]; the exact root execution enclosed[.7072186381856458,.7073659424749108]. Each geometric conclusion belongs to these same two endpoint maps. This result supplies no intermediate isometric map, continuous path, whole-time thickness bound, or completed README§5 refinement. The finite-group argument is conditional; R1428 proves that these endpoints cannot be joined in the exact fixed-g strong-C² immersion space. Other complete mother surfaces remain under investigation.

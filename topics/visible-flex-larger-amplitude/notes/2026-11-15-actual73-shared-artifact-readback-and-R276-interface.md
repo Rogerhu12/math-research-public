@@ -66,12 +66,12 @@
 
 ## 6. 冻结文件与静态核对
 
-| 文件 | 字节数 | SHA-256 |
-| --- | ---: | --- |
-| `exact_20261115_actual73_readback_packets.py` | 11509 | `d97eb11b51ff621f10d31a4da5aa942bca405ec36a64dd298e551eddc1d0e9d7` |
-| `public-completed-readback-request.json` | 3184 | `60097d6734c8847436454b4248056a983ea668e98b9f3443f598a249cfc9284d` |
-| `visible-larger-public-completed-readback.yml` | 20586 | `3cd2eba49eb7ec1b9407447322c5793a8488e93cade643a99bd078539ea2c74b` |
-| `2026-11-15-actual73-readback-route-static-check.json` | 6891 | `b2a1d4e75035567c71ea05812d24e88b3445b3b20fb30c94a519a414ae7d473c` |
+文件|字节数|SHA-256
+-|-:|-
+`exact_20261115_actual73_readback_packets.py`|11509|`d97eb11b51ff621f10d31a4da5aa942bca405ec36a64dd298e551eddc1d0e9d7`
+`public-completed-readback-request.json`|3184|`60097d6734c8847436454b4248056a983ea668e98b9f3443f598a249cfc9284d`
+`visible-larger-public-completed-readback.yml`|20586|`3cd2eba49eb7ec1b9407447322c5793a8488e93cade643a99bd078539ea2c74b`
+`2026-11-15-actual73-readback-route-static-check.json`|6891|`b2a1d4e75035567c71ea05812d24e88b3445b3b20fb30c94a519a414ae7d473c`
 
 实际官方 artifact tuple 与本请求逐字段一致；6 个入口 source pins、冻结 reader 的另 10 项原来源 SHA 均已本地哈希核对。新源只标准库；唯一 fetch、原件导出、原 byte audit 的源码顺序已核。8 段 shell 经 `bash -n`，5 段内嵌 Python 和全部入口源码经 AST。原科学代码均未 import、执行或改变；没有下载1.75GB原包到本地、重算任何范数/有理账或启动 Actions。
 

@@ -25,11 +25,11 @@ $$
 
 定义 $\mathcal A\delta+r$ 的行序和含义如下。
 
-| 行块 | 方向项 | 已存残差 | 原分母 |
-|---|---|---|---|
-| cut，$M$ 行 | $[I_M\ \ 0]\delta_0$ | $r_c$ | $\sigma_0$ |
-| stage $n$，$K$ 行 | $J_n\delta_{n+1}-\delta_n$ | $r_n$ | $\sigma_n$ |
-| far，$M$ 行 | $[-G\ \ I_M]\delta_D$ | $r_f$ | $\sigma_D$ |
+行块|方向项|已存残差|原分母
+-|-|-|-
+cut，$M$ 行|$[I_M\ \ 0]\delta_0$|$r_c$|$\sigma_0$
+stage $n$，$K$ 行|$J_n\delta_{n+1}-\delta_n$|$r_n$|$\sigma_n$
+far，$M$ 行|$[-G\ \ I_M]\delta_D$|$r_f$|$\sigma_D$
 
 全部 $\sigma_n$ 都是原定义给定的正有限实数。原 576 段实现中它们由 `scaleFor` 的实际字节给出；扩展系统在新增节点复用原 parent stage 的 sigma，并在原 577 节点保持原字节。不得把一个模态的 gain 换成另一模态，也不得把原端口已经付过的 Pi 除法再施一次。
 

@@ -9,10 +9,10 @@
 
 新独立源：
 
-| 文件 | SHA256 | bytes |
-|---|---|---:|
-| `geometry_20261114_protected_tangent_warm.py` | `b126ba6a203cbf97c4c9658abe70e9bf38ad259b2eab89bfed4c6e03f4d97fad` | 23355 |
-| `geometry_20261114_protected_tangent_response.py` | `91a77def3f72a588d044e6b52c7254e541384df47e42ede638bec8f6a782f5c0` | 2307 |
+文件|SHA256|bytes
+-|-|-:
+`geometry_20261114_protected_tangent_warm.py`|`b126ba6a203cbf97c4c9658abe70e9bf38ad259b2eab89bfed4c6e03f4d97fad`|23355
+`geometry_20261114_protected_tangent_response.py`|`91a77def3f72a588d044e6b52c7254e541384df47e42ede638bec8f6a782f5c0`|2307
 
 只有 AST 静态检查，尚无这两个新源的科学数值回执。原完整边界 FD 的源体
 仍逐字锁定 SHA `7eafda68979356aa0d39ed8110c47077ccbde23a3caa0c58f8b3fddf94bc9f78`；

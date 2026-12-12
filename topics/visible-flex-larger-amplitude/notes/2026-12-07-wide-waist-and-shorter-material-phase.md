@@ -25,11 +25,11 @@ The first published complete Python source is 2,429 bytes, Git blob `99f7b169d7d
 
 A separate [complete JavaScript implementation](../computations/6b811939_wide_waist_independent.js) uses scale `10^24`, 1,024 cells, a separately directed Machin series for pi, signed floor/ceiling arithmetic, Taylor remainders and integer square roots. Root executed it both in the independent V8 runtime and through the native Node command, with identical complete output. Its first published source is 3,016 bytes, Git `da871b500faadd863f708dfa501e09f290e52563`, SHA-256 `28a7f12c9594824254c626df1e8c69484d3bc70f28700d48ed54bf6720650b3e`.
 
-| B | Independent gap lower integer at scale 10^24 | Window half-clearance lower integer |
-|---|---:|---:|
-| .90 | 661248675684658092707153 | 15398163397448309615586 |
-| .96 | 624484353282523283363691 | 15398163397448309615586 |
-| 1.02 | 582793951050061216239648 | 10398163397448309615586 |
+B|Independent gap lower integer at scale 10^24|Window half-clearance lower integer
+-|-:|-:
+.90|661248675684658092707153|15398163397448309615586
+.96|624484353282523283363691|15398163397448309615586
+1.02|582793951050061216239648|10398163397448309615586
 
 Both complete programs run without generated seeds:
 ```bash

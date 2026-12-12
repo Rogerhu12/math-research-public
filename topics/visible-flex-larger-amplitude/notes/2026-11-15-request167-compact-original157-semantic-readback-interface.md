@@ -62,11 +62,11 @@ schema仍为existing163157-single-scientific-readback-v2。complete=true仅表�
 
 题目录前缀topics/visible-flex-larger-amplitude；工作流在仓库根。
 
-| 文件 | 字节 | SHA256 |
-|---|---:|---|
-| computations/root_20261115_existing163_157_compact_semantic_readback.py | 56110 | c01e5469f5be18a64d070665c9e5f357dad7470511ce55dc3ce832e0f7680b41 |
-| computations/public-existing163-157-compact-semantic-request.json | 17610 | eee0607fb0adddcd7a4c3ab49b87c22998f97e59bf9cdaa56e8a0c01927d1443 |
-| .github/workflows/visible-larger-public-existing163-157-compact-semantic-readback.yml | 7859 | 4fcc32c89dd0d21f7676d32568c901ee0b9ddeae7ccbb6612572141ea1c682c3 |
+文件|字节|SHA256
+-|-:|-
+computations/root_20261115_existing163_157_compact_semantic_readback.py|56110|c01e5469f5be18a64d070665c9e5f357dad7470511ce55dc3ce832e0f7680b41
+computations/public-existing163-157-compact-semantic-request.json|17610|eee0607fb0adddcd7a4c3ab49b87c22998f97e59bf9cdaa56e8a0c01927d1443
+.github/workflows/visible-larger-public-existing163-157-compact-semantic-readback.yml|7859|4fcc32c89dd0d21f7676d32568c901ee0b9ddeae7ccbb6612572141ea1c682c3
 
 原metadata helper77301 B/ecb77c7e4aae0b7888c58c753ca74d49f0528db3f743443582c3bc4503853250不改。新源只导入该元数据helper，不导入科学源。
 

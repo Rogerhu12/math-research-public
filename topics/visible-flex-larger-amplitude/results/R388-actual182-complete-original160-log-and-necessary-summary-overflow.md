@@ -4,21 +4,21 @@
 
 ## 1. 实际运行与原件身份
 
-|项目|实际记录|
-|---|---|
-|公开仓库|Rogerhu12/math-research-public|
-|请求182 run|43754644599|
-|本次 source commit|ee516d474479dbd07be374175dd36fb7bae53224|
-|唯一 job|132935956609，completed / failure|
-|运行时段|2026-11-15 19:50:21 至 19:50:39 UTC|
-|本次源码|root_20261115_read_actual160_native128_necessary.py，72899B / d9d694e20026b67e7e22bfa14f3a332820f7621db8619dc4d12d4ba5fcd448ed|
-|本次请求|8755B / 16d9acae6d67e67af2839f2691a77e1fff60de830fd04754cf3dae97dfd3505b|
-|本次工作流|8336B / d5986eb3d58228489f7d1c78cb4727bb53b8d8918e542be63a0b9d04bf179aa5|
-|原160 run / source|43729874541 / b34692d09c8d5ecdd7b859e43489da4413f1468e|
-|原160 compute job|132859748674|
-|原日志实际完整身份|3234095B / 27c888838abc2cabbe0dd14886ffdcffa76e4d35f21048b30367799d04363149，3513物理行|
-|182 job 原读回日志|31065B / c9b84cdd6880f4547f2a2e4afeaa1c11ab18156d0b9fa21d7834b6c6f97f074c|
-|实际返回的小摘要|3277B / a8b480198d60d011d69b61d5c2335e43a40736c81220c6ce74abf4a00e48ed60，SHA包含最终LF|
+项目|实际记录
+-|-
+公开仓库|Rogerhu12/math-research-public
+请求182 run|43754644599
+本次 source commit|ee516d474479dbd07be374175dd36fb7bae53224
+唯一 job|132935956609，completed / failure
+运行时段|2026-11-15 19:50:21 至 19:50:39 UTC
+本次源码|root_20261115_read_actual160_native128_necessary.py，72899B / d9d694e20026b67e7e22bfa14f3a332820f7621db8619dc4d12d4ba5fcd448ed
+本次请求|8755B / 16d9acae6d67e67af2839f2691a77e1fff60de830fd04754cf3dae97dfd3505b
+本次工作流|8336B / d5986eb3d58228489f7d1c78cb4727bb53b8d8918e542be63a0b9d04bf179aa5
+原160 run / source|43729874541 / b34692d09c8d5ecdd7b859e43489da4413f1468e
+原160 compute job|132859748674
+原日志实际完整身份|3234095B / 27c888838abc2cabbe0dd14886ffdcffa76e4d35f21048b30367799d04363149，3513物理行
+182 job 原读回日志|31065B / c9b84cdd6880f4547f2a2e4afeaa1c11ab18156d0b9fa21d7834b6c6f97f074c
+实际返回的小摘要|3277B / a8b480198d60d011d69b61d5c2335e43a40736c81220c6ce74abf4a00e48ed60，SHA包含最终LF
 
 本次唯一终态读回负责人为root。这里只下载182的小日志；原160日志由182在公开仓库自己的Actions中一次官方流式读取，不保存原raw，不在本地重新计算。上表是实际运行记录，不根据预设超限、资源或科学结果填值。
 

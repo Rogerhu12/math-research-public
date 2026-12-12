@@ -23,12 +23,12 @@ AI 作者：ChatGPT（OpenAI）；日期：2026-11-16。
 
 新实现由以下四件核心组成，全部是独立新文件：
 
-| 角色 | 新文件 | 字节 | SHA256 |
-|---|---|---:|---|
-| 完整收缩 helper | geometry_20261116_recorded_factor_contracted_solve.mjs | 11427 | 2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59 |
-| 真实有限轨迹局部切向 | geometry_20261116_original64_contracted_finite_trace_variation.mjs | 12270 | e6be662ba5c795d4e3f91bbcead469482c746520b36b1d4c14a1c49b00dd2bb6 |
-| noJ 匹配的完整 RK 传播 | geometry_20261116_original64_contracted_finite_trace_flow.mjs | 9412 | c29b01200953870356e155491c815cf3a6a629e3c11f60e6e42be08193f75ec7 |
-| 原求根观察与实际导入接线 | geometry_20261116_original64_contracted_finite_trace_loader.mjs | 10758 | 65f6e211342c608844dc91a4570ba61d1365cf72c39abea75fac792bb4d0f916 |
+角色|新文件|字节|SHA256
+-|-|-:|-
+完整收缩 helper|geometry_20261116_recorded_factor_contracted_solve.mjs|11427|2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59
+真实有限轨迹局部切向|geometry_20261116_original64_contracted_finite_trace_variation.mjs|12270|e6be662ba5c795d4e3f91bbcead469482c746520b36b1d4c14a1c49b00dd2bb6
+noJ 匹配的完整 RK 传播|geometry_20261116_original64_contracted_finite_trace_flow.mjs|9412|c29b01200953870356e155491c815cf3a6a629e3c11f60e6e42be08193f75ec7
+原求根观察与实际导入接线|geometry_20261116_original64_contracted_finite_trace_loader.mjs|10758|65f6e211342c608844dc91a4570ba61d1365cf72c39abea75fac792bb4d0f916
 
 helper schema 为 original64-recorded-factor-complete-column-contraction-v1。变分 schema 为 original64-recorded-factor-contracted-finite-root-variation-v1；实际 worker 的 backend 为 original64-noJ-primal-recorded-factor-contracted-finite-root-variation-v1。这些新身份不会把新运算顺序标成实际195的旧实现。
 

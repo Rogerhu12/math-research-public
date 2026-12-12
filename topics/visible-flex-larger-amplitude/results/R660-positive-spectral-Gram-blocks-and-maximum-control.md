@@ -247,15 +247,15 @@ e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91。
 
 它提供以下接口，全部保原行／列：
 
-| 接口 | 数学含义 |
-|---|---|
-| Parameters(p,epsilon,scale) | 固定 (1) 的三个参数 |
-| Blocks(raw_residual,params) | 从原三项 E 基点形成准确式 (6)–(7) 的数值载体 |
-| apply(r)／apply_columns(J) | K r／K J，无径向权或重复 Frobenius 因子 |
-| normal_and_gradient(J,r,weights) | 流式精确代数 $J^\top\operatorname{diag}(\mathrm{weights})KJ$、$J^\top\operatorname{diag}(\mathrm{weights})Kr$ |
-| whiten(r)／whiten(r,transpose=True) | (15) 的 $L^\top r$／$Lr$ |
-| NativeLinearization(o,x,stage_weights,params) | 原完整 operator 的 (14)，供现有完整空间预条件／粗列映射包裹 |
-| actual_trial(candidate) | 真实 $\Phi$、p/epsilon/c、$\nu_{\min}$、旧 $J_w$ 和直接 maxGram |
+接口|数学含义
+-|-
+Parameters(p,epsilon,scale)|固定 (1) 的三个参数
+Blocks(raw_residual,params)|从原三项 E 基点形成准确式 (6)–(7) 的数值载体
+apply(r)／apply_columns(J)|K r／K J，无径向权或重复 Frobenius 因子
+normal_and_gradient(J,r,weights)|流式精确代数 $J^\top\operatorname{diag}(\mathrm{weights})KJ$、$J^\top\operatorname{diag}(\mathrm{weights})Kr$
+whiten(r)／whiten(r,transpose=True)|(15) 的 $L^\top r$／$Lr$
+NativeLinearization(o,x,stage_weights,params)|原完整 operator 的 (14)，供现有完整空间预条件／粗列映射包裹
+actual_trial(candidate)|真实 $\Phi$、p/epsilon/c、$\nu_{\min}$、旧 $J_w$ 和直接 maxGram
 
 NativeLinearization.operator 的 shape 为
 $(o.P\,o.N\,3,\ o.free\_size)$；本 Gauss 模型为 $7377\times513\times3=11\,353\,203$ 个 native 行。residual 为相同长度；gradient 为原完整自由变量长度。true_gradient_factor 精确对应 (13)。模型、原仿射端口及同 g 输入均由原 operator 保持。

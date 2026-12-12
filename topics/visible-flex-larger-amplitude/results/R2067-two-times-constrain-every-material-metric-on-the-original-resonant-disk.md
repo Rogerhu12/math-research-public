@@ -12,10 +12,10 @@ Indeed $A(v,v),B(v,v)$ lie in $[(1-\epsilon)g(v,v),(1+\epsilon)g(v,v)]$. Maximiz
 
 The input is the section-two analytic sphere of R2106 with $(D,M,K)=(28,25,14)$, 22 interpolation nodes, ten denominator parameters and eleven completed iterations. The supplier archive is 16539471788, SHA-256 `3b557c5ad81404635f5dda00b078f72cef66bd8ea7a102839497063e0d167053`. The search contracts the original Cartesian first jets, using the same material tangent at both times. It interpolates the degree-42 numerator of the Gram tensor after multiplication by the square of the time denominator. The largest difference of independently evaluated original Cartesian first jets in the checks was $1.34\,10^{-15}$.
 
-| Radial base, quarter-angle, time, tangent directions | Starts per chart | Shoulder maximum found, ppm | Disk maximum found, ppm |
-|---|---:|---:|---:|
-| 111, 89, 253, 12 | 16 | 0.932090828 | 1.008128279 |
-| 205, 133, 421, 20 | 24 | 0.932091655 | 1.008128812 |
+Radial base, quarter-angle, time, tangent directions|Starts per chart|Shoulder maximum found, ppm|Disk maximum found, ppm
+-|-:|-:|-:
+111, 89, 253, 12|16|0.932090828|1.008128279
+205, 133, 421, 20|24|0.932091655|1.008128812
 
 Each search added nodes in the outer disk collar before continuous local refinement of the radius, material angle and two times. At $y=0.9970976158864073$, $q=1.2975969668230585$, the fine search compared $t=1$ and $t=0.40415133797722336$. In the same radial and angular frame as the source's disk derivatives, the common test tangent was $(-0.32310659543855413,-0.5459600362765308)$. The two initial-metric-whitened deviations, in ppm and in $E,F,G$ order, were $(-0.7869269904,-0.3307163046,-0.6752330447)$ and $(0.7837123761,0.2485572467,0.5880078911)$. The quotient above is evaluated with $A+B$ in its denominator. These data locate a conflict for this physical trajectory. They give no obstruction to changing its shapes or their material registration. The finite R2118 sphere has a different defining state.
 

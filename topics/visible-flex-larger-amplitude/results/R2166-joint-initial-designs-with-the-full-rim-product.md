@@ -19,14 +19,14 @@ This follows by the exact positive identity of [R2158](R2158-rim-support-in-the-
 
 The four common times are $.015225383132953851,5/256,.51953125,1$. Add $(1-\cos(j\pi/(n-3)))/2$ for $1\le j\le n-4$. Use the R2162 training grid. For the final check take six shifted probes per radial cell at $(j+.271)/6$ and $4L+9$ angular probes with the same fractional shift in the quadrant, retaining the boundary lines. Reconstruct the frozen initial basis with the R2151 six-jet repair, form the **new** initial Gram and measure the relative spectral peak against it. RMS here is the surface-grid root mean square of the Frobenius norm at the time of the largest spectral reading. Both metric columns have units $10^{-12}$.
 
-|Section|Moving|Initial|$n$|Initial variables|Moving slots per time|Peak|Time|RMS|Sampled max $\lvert\kappa\rvert$|
-|---:|---|---|---:|---:|---:|---:|---:|---:|---:|
-|0|82,51,34|10,9,6|4|190|14280|1156.752|.01953125|89.60|3.010190|
-|1|126,80,48|13,11,7|4|300|30672|435.739|1|45.02|3.009769|
-|2|170,114,60|16,15,9|4|520|52380|450.537|1|27.70|3.014867|
-|3|101,67,42|15,13,8|10|413|22050|1076.840|.81174490|90.64|3.013611|
-|4|122,84,48|19,17,10|14|693|30672|817.041|.07937323|55.74|3.011724|
-|5|149,96,55|14,13,8|14|392|41580|978.848|.82743037|61.67|3.014357|
+Section|Moving|Initial|$n$|Initial variables|Moving slots per time|Peak|Time|RMS|Sampled max $\lvert\kappa\rvert$
+-:|-|-|-:|-:|-:|-:|-:|-:|-:
+0|82,51,34|10,9,6|4|190|14280|1156.752|.01953125|89.60|3.010190
+1|126,80,48|13,11,7|4|300|30672|435.739|1|45.02|3.009769
+2|170,114,60|16,15,9|4|520|52380|450.537|1|27.70|3.014867
+3|101,67,42|15,13,8|10|413|22050|1076.840|.81174490|90.64|3.013611
+4|122,84,48|19,17,10|14|693|30672|817.041|.07937323|55.74|3.011724
+5|149,96,55|14,13,8|14|392|41580|978.848|.82743037|61.67|3.014357
 
 In section 2 the largest training-grid reading after the fourth step is $2.984\cdot10^{-10}$ to four significant figures. The independent maximum is on the disk at normalized radius .99752558 and longitude $\pi/2$. In sections 3 through 5 the largest readings all occur at times absent from the first three designs. This motivates freezing designs 2 and 4 and solving afresh on unseen times before any attempt at whole-interval refinement. A small residual of the projected linear system alone cannot stand in for the physical spectral test.
 

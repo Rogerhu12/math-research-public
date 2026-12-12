@@ -18,34 +18,34 @@
 
 第8批的原身份为：
 
-|原对象|字节数|SHA-256|
-|---|---:|---|
-|原status|1512486|0b18be04bcd7331138c326d78a4975fdfb11fbc9a5b1b60418c0159812c8848b|
-|原primary，不含日志分隔LF|62555|c3126e3d46b1be0e3880e8f096db9b79172ef7649484e4ac4d94f9630ffa0613|
-|原完整scalar view|113376|b5e1f7ad8ea1e99603fab3d3f98b0feb15c5ccf83caebbda5f3c312156bce2bf|
-|原整个八批链摘要，不含LF|20119|e7d726ca58b4fdefbd68b26fe3e61848cd65286d12e17a0843da047b7b508aa8|
-|真正原第8末compact restart recipe|1841|2153c417344eabf53ff915b2469c6fcd781d219d4f2654686424bb94b8c806f4|
+原对象|字节数|SHA-256
+-|-:|-
+原status|1512486|0b18be04bcd7331138c326d78a4975fdfb11fbc9a5b1b60418c0159812c8848b
+原primary，不含日志分隔LF|62555|c3126e3d46b1be0e3880e8f096db9b79172ef7649484e4ac4d94f9630ffa0613
+原完整scalar view|113376|b5e1f7ad8ea1e99603fab3d3f98b0feb15c5ccf83caebbda5f3c312156bce2bf
+原整个八批链摘要，不含LF|20119|e7d726ca58b4fdefbd68b26fe3e61848cd65286d12e17a0843da047b7b508aa8
+真正原第8末compact restart recipe|1841|2153c417344eabf53ff915b2469c6fcd781d219d4f2654686424bb94b8c806f4
 
 本次新参数文件采用明确的缩进JSON编码，因此2288B/e667ca5f的新配方不冒称与原1841B/2153c417临时配方字节相同。原status/大数组已按第15条消费后清理；短配方中的原SHA只是来源身份，消费者不会假称已重新下载原status或由SHA恢复场。
 
 ## 2. 三个更新文件与全部未改来源
 
-|文件|字节数|SHA-256|
-|---|---:|---|
-|computations/actual126-final-batch-nine-control-parameter-recipe.json|2288|e667ca5fcd73821b1394e09459022cd0b4c1f2310cb31deab2e036c75ef1adc0|
-|computations/public-nine-control-batch-request.json|41500|d75c1478315e46e818745fa2c50681eea78d828a9d30c9ca16c6fb9a3f5c2fc3|
-|.github/workflows/visible-larger-public-nine-control-batches.yml|18134|fa921b4ed3e48abba58a7223f8db525e89996dea0d5268e1b7b54ff54308b8ff|
+文件|字节数|SHA-256
+-|-:|-
+computations/actual126-final-batch-nine-control-parameter-recipe.json|2288|e667ca5fcd73821b1394e09459022cd0b4c1f2310cb31deab2e036c75ef1adc0
+computations/public-nine-control-batch-request.json|41500|d75c1478315e46e818745fa2c50681eea78d828a9d30c9ca16c6fb9a3f5c2fc3
+.github/workflows/visible-larger-public-nine-control-batches.yml|18134|fa921b4ed3e48abba58a7223f8db525e89996dea0d5268e1b7b54ff54308b8ff
 
 workflow仍为本公开库同一独立九控制批次入口，由 public-nine-control-batch-request.json 的push触发；当前请求号改为127，report框名和元数据event相应改为VISIBLE127/request127。原126已经终态，不取消运行中的科学。
 
 以下四项逐字不改，整个request的84项source_sha256及两项workflow_support_source_sha256映射也逐项不改：
 
-|原源码|SHA-256|
-|---|---|
-|geometry_20261115_nine_control_temporary_batches.py|b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb|
-|geometry_20261115_small_core_nine_control_family.py|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629|
-|geometry_20261115_small_core_nine_control_curved_recipe.py|824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf|
-|root_20261115_small_core_nine_control_curved_scalar_readout.py|f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d|
+原源码|SHA-256
+-|-
+geometry_20261115_nine_control_temporary_batches.py|b15a6571a1ebc5dc72f1037212fd86a10d7a5848957c2faca4ae9e7fd69f21bb
+geometry_20261115_small_core_nine_control_family.py|086572f9a9fc172d671f050e9b343b66c4a57c5c88867537a1e8a3daa5ab9629
+geometry_20261115_small_core_nine_control_curved_recipe.py|824c0967e5de5cc9079a80018b66b1232c78ce406a6de4e0d7ab4cdee876bdaf
+root_20261115_small_core_nine_control_curved_scalar_readout.py|f57a7dfae95f3e629aa412003e10ea4e32a9821b754c3d575318f97b09b7317d
 
 科学子入口仍读取自己的26项源定义，父与当前26项闭包相同；它们的完整canonical来源映射为3068B/183c35516a15f8447500d796eebf7f7a26ce7f4005f484e160a7886a9ad9a9db。完整固定来源、wrapper协议和清理顺序见[126完整接口](2026-11-15-actual125-nine-control-temporary-batches126-interface.md)，本请求不新增数学或读回门。
 

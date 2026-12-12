@@ -25,11 +25,11 @@ The finite input serialization has 9569 ASCII bytes and SHA256 `9afcdeed78455064
 
 Let S=2^112. In all three budgets the chord is enclosed between 874369201314439160072005953666109/S and 874369201314439160072005953666868/S. The exact path upper bound and resulting common-metric operator floor are:
 
-| Cells | L upper numerator, denominator S | ε lower numerator, denominator S |
-|---|---|---|
-| 128 | 840812578307739201262639436905997 | 203091338510643937849151017810160 |
-| 512 | 838710177850328927397663821101636 | 216069432539213544044686220273940 |
-| 1024 | 838360135031396490753748574753574 | 218233142962893001885749699742206 |
+Cells|L upper numerator, denominator S|ε lower numerator, denominator S
+-|-|-
+128|840812578307739201262639436905997|203091338510643937849151017810160
+512|838710177850328927397663821101636|216069432539213544044686220273940
+1024|838360135031396490753748574753574|218233142962893001885749699742206
 
 The finest gap lower numerator is 36009066283042669318257378912535. Root checked by exact integer cross multiplication that the printed bounds D>.1683973827261429, L<.1614622888237494, common-g ε>.04203017 and fixed-I0 ε>.08774843 are all strictly justified. It also checked the Taylor remainder inequality 3^65/65!<2^-112 and the adjacent Bernstein-coefficient ratios used for exact binary64 differentiation. Each independent original budget is retained; no process was shortened.
 

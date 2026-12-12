@@ -62,8 +62,8 @@ $$
 
 设 $e_{f,r}$、$e_{Z,r}$ 为新径向标量误差，$\varepsilon_r,\varepsilon_\rho,\varepsilon_B$ 为三个完整角乘子误差。六 jet 的额外水平误差为
 
-| jet | 水平误差 | 竖直误差 |
-|---|---|---|
+jet|水平误差|竖直误差
+-|-|-
 | $X$ | $|\widehat f|\varepsilon_r+e_{f,0}$ | $e_{Z,0}$ |
 | $V$ | $|\widehat f_s|\varepsilon_r+e_{f,1}$ | $e_{Z,1}$ |
 | $T$ | $|\widehat f|\varepsilon_\rho+e_{f,0}R_\rho$ | $0$ |

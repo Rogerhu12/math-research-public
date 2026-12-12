@@ -10,10 +10,10 @@ Direction zero used 30 radial intervals, 47 angles, 9 times, three time function
 
 Direction one was configured for 38 radial intervals, 59 angles, 11 times and a $9$-by-$7$ interior basis for 30 steps. Before any step its nonnested least-squares transfer gave negative minimum projection gap $-.0280971$. The code stopped at the original branch check in job 149977708892. There was no scientific archive for this failed preflight. Run 48784654602 held the identical physical meridian, time interval, cap and waist targets and the whole unspent 30-step budget. It installed the previous radial polynomial as a fixed exact summand, with the new zero-jet splines added separately. Direction zero was used only as a previously archived diagnostic and underwent no additional optimization. All 30 original direction-one steps completed. Its final independent grid was 100 radial intervals, 135 angles and 28 times.
 
-|Original direction|Max relative $E,f,G$|Max cap-rim position|Max normalized meridian first derivative|Max normalized angular first derivative|Max normalized meridian second derivative|Min positive gap|
-|---:|---|---:|---:|---:|---:|---:|
-|0|$6.10\,10^{-15},.008139,.091994$|.003362|.004972|.047110|.001983|.047149|
-|1, exact transfer|$6.31\,10^{-15},.008607,.063998$|.003062|.004979|.032539|.001773|.027003|
+Original direction|Max relative $E,f,G$|Max cap-rim position|Max normalized meridian first derivative|Max normalized angular first derivative|Max normalized meridian second derivative|Min positive gap
+-:|-|-:|-:|-:|-:|-:
+0|$6.10\,10^{-15},.008139,.091994$|.003362|.004972|.047110|.001983|.047149
+1, exact transfer|$6.31\,10^{-15},.008607,.063998$|.003062|.004979|.032539|.001773|.027003
 
 ## Reciprocal-curvature waist
 
@@ -26,11 +26,11 @@ All 36 steps ran. The final angular normalization had $|\lambda|<1.457$ and nume
 Use the source restorer in `scripts/r1892` (the executable is `restore.py`) on the same repository with an empty output directory. It writes the three original workflow files and their exact Python producers. The first original workflow contains its producer literally. The next two apply their own original differences to that same first source. Each workflow also fixes the complete imported scripts, dependencies, physical archive members, optimizer parameters and independent grids. These programs used Python 3.12, NumPy 2.2.6, SciPy 1.15.3 and CPU JAX 0.4.38. The original scalar reports and controls for the successful inputs are listed below.
 
 
-|Native computation|Original run|Output artifact|Bytes|External SHA256|
-|---|---:|---:|---:|---|
-|Direct moving-rim controls, first meridian|48783491403|16522118990|8762|`28c1dd2fed8f1b115b5219e74f8661220266d5a0ad684b7e8d788a2dc59a2043`|
-|Exact positive transfer, second meridian|48784654602|16523015471|10932|`8da7929f059891fa6b805679765d904496b7efa2b000491ec9c043339077db3a`|
-|Reciprocal-curvature waist, 36-step whole annulus|48785442703|16523961111|14804|`974b28da90bd79b375f1e8bf9ca1a6e510230d88108e9791012848b9c00af5de`|
-|Cap position certificate|48787274117|16523976731|421|`ea532fb00534d5ac493ba180a427ff6f608d26251ad401e568d0218d795f89c7`|
+Native computation|Original run|Output artifact|Bytes|External SHA256
+-|-:|-:|-:|-
+Direct moving-rim controls, first meridian|48783491403|16522118990|8762|`28c1dd2fed8f1b115b5219e74f8661220266d5a0ad684b7e8d788a2dc59a2043`
+Exact positive transfer, second meridian|48784654602|16523015471|10932|`8da7929f059891fa6b805679765d904496b7efa2b000491ec9c043339077db3a`
+Reciprocal-curvature waist, 36-step whole annulus|48785442703|16523961111|14804|`974b28da90bd79b375f1e8bf9ca1a6e510230d88108e9791012848b9c00af5de`
+Cap position certificate|48787274117|16523976731|421|`ea532fb00534d5ac493ba180a427ff6f608d26251ad401e568d0218d795f89c7`
 
 The cap position producer `scripts/r1892/cap_position.py` uses the original R1872 `source-data/whole-radial-cartesian-cap.npz` (archive 16517151383, 14971763 bytes, SHA256 `edab86d22980b5a903b1f6930933881c67b07801a3db8b3f1e3ac862da5e70ff`) and R1884 `coeff/enclosed-cap-jets.npz` (archive 16520421285, 16404510 bytes, SHA256 `d3499f04e5a7e7b5b1f08f7ffd016d0d284294f4205eb185e9199bb02b77c874`). It uses 180-bit Arb for DCT anchor coefficients and trigonometric tables, the complete retained radial and angular orders, and 768 radial Chebyshev intervals, 1536 periodic angles, and 192 time Chebyshev intervals. It gives the initial ambient-radius upper bound $1.6458980200861293$ and the all-time rim-height lower bound $.9222607138043225$. The source argument and rounding/interpolation estimates are in the result. The shape certificate used here is that of the existing explicit finite-position disk. The true elliptic disks at the exact balanced boost are treated separately in R1958.

@@ -35,10 +35,10 @@ Indeed $\|d''\|_\infty\le B(\|p\|_\infty+\|d\|_\infty)+\|p_{vv}\|_\infty$. The r
 
 For reproducible rational bounds let $J^+=(22/7)^2/(8m^2)>J_m$. Each expression is increasing in $J,B$ in the specified positive range. In the following table all decimal endpoints denote exact rationals. The direct arithmetic uses $a^+=J^+(1.401 B^++ .401)/(1-J^+B^+)+.957\cdot10^{-8}$.
 
-| $r$ | $N$ | $B^+$ | $a^+$ below | $2a^+/.5999+(a^+/.5999)^2$ below |
-|---|---:|---:|---:|---:|
-| $.317$ | 3350 | $1.593$ | $2.991\cdot10^{-7}$ | $9.98\cdot10^{-7}$ |
-| $.2801$ | 3750 | $(4000/2801)^2$ | $2.956\cdot10^{-7}$ | $9.86\cdot10^{-7}$ |
+$r$|$N$|$B^+$|$a^+$ below|$2a^+/.5999+(a^+/.5999)^2$ below
+-|-:|-:|-:|-:
+$.317$|3350|$1.593$|$2.991\cdot10^{-7}$|$9.98\cdot10^{-7}$
+$.2801$|3750|$(4000/2801)^2$|$2.956\cdot10^{-7}$|$9.86\cdot10^{-7}$
 
 In both rows $J^+B^+<10^{-6}$. These rational inequalities can be checked without trigonometric evaluation or floating output, for example by the following literal Python fragment.
 

@@ -5,11 +5,11 @@
 
 ## 1. 冻结源及与24读者的差异
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `root_20261114_read_completed_twenty_five_prefix.py` | 50404 | `9239b31016fde72f55961bc33e36dd014d8cf051df8aaca1fb3f475f8494e8cb` |
-| 同名`.py.diff` | 9818 | `cd6dcf9fea9bdf17256588085c898d8f9c9aa0ebf75301f7d10a21c9b4d0cde1` |
-| `twenty-five-completed-reader-static-check.json` | 3246 | `70c12b5f30b1b23f434e5b2b4b6b80d78efd389e3fdd0bbd14ef70692130341a` |
+文件|字节数|SHA256
+-|-:|-
+`root_20261114_read_completed_twenty_five_prefix.py`|50404|`9239b31016fde72f55961bc33e36dd014d8cf051df8aaca1fb3f475f8494e8cb`
+同名`.py.diff`|9818|`cd6dcf9fea9bdf17256588085c898d8f9c9aa0ebf75301f7d10a21c9b4d0cde1`
+`twenty-five-completed-reader-static-check.json`|3246|`70c12b5f30b1b23f434e5b2b4b6b80d78efd389e3fdd0bbd14ef70692130341a`
 
 目录`/tmp/visible-larger-twenty-five-readback/`。冻结24读者
 `1aa4da4e721aa12a9f4d6257e3a6b6a7b328059de217ba42268d73a018e9828c`

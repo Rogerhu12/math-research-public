@@ -10,10 +10,10 @@ $$
 
 The certified witnesses are on the shoulder and have the same angular coordinate $u=\tan(q/2)=1$. The table gives the physical material coordinate in the radial chart and its zero-based native cell index.
 
-| Cutoff | Radial cell | Exact radial coordinate | Lower bound for $h$ in ppm |
-|---:|---:|---|---:|
-| 19 | 87 | $4519896835999175/9007199254740992$ | 2.378 |
-| 25 | 156 | $5965705651210667/4503599627370496$ | 3.205 |
+Cutoff|Radial cell|Exact radial coordinate|Lower bound for $h$ in ppm
+-:|-:|-|-:
+19|87|$4519896835999175/9007199254740992$|2.378
+25|156|$5965705651210667/4503599627370496$|3.205
 
 Evaluate the original and terminal native Hermite quintics from the exact dyadic values of their saved nodal jets. Multiply the archived terminal coefficients by the archived angular projection and radial jets in rational arithmetic, including the separate low polar modes. From rational $u$, the trigonometric recurrence with $\cos q=(1-u^2)/(1+u^2)$, $\sin q=2u/(1+u^2)$ is exact at all retained angular orders. Angular differentiation supplies the integer frequency multiplier for each term. These computations give exact rational vectors $a,b,c$. The two witnesses lie strictly inside ordinary shoulder cells, so neither a pole limit nor a physically reconstructed seam appears.
 

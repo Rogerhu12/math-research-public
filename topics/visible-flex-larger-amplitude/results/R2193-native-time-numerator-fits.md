@@ -15,17 +15,17 @@ $$
 
 The endpoint fields $Z_a,Z_b$ are the source fields at the recorded partition boundaries. Fit $N(v)$ to $W(t)Z(t)$ at the interior recorded phases by least squares with diagonal penalty $10^{-6}(1+j)^2$ on $C_j$. Divide by $W(t)$ during evaluation. All fits share the same start and finish. Evaluate the full quadratic metric of the damped map on the R2189 independent spatial grid at all $k/256$ and $(k+0.4381)/256$ in the time interval. The complete output contains one measurement for each of five damping fractions at each of 513 phases.
 
-|Time slabs|Degree|1/8|1/4|1/2|3/4|1|
-|---:|---:|---:|---:|---:|---:|---:|
-|3|5|8.084970|15.799866|31.229568|46.659152|62.088616|
-|3|9|9.759915|19.220359|38.141113|57.061689|75.982085|
-|3|13|9.787249|19.275026|38.250447|57.225687|76.200748|
-|6|5|9.694998|19.118137|37.964281|56.810247|75.656035|
-|6|9|9.768057|19.236644|38.173683|57.110542|76.047223|
-|6|13|9.733330|19.167190|38.034776|56.902184|75.769413|
-|12|5|9.768071|19.236671|38.173737|57.110624|76.047331|
-|12|9|9.764637|19.229804|38.160003|57.090022|76.019863|
-|12|13|10.892830|22.025254|44.292671|66.560336|88.828248|
+Time slabs|Degree|1/8|1/4|1/2|3/4|1
+-:|-:|-:|-:|-:|-:|-:
+3|5|8.084970|15.799866|31.229568|46.659152|62.088616
+3|9|9.759915|19.220359|38.141113|57.061689|75.982085
+3|13|9.787249|19.275026|38.250447|57.225687|76.200748
+6|5|9.694998|19.118137|37.964281|56.810247|75.656035
+6|9|9.768057|19.236644|38.173683|57.110542|76.047223
+6|13|9.733330|19.167190|38.034776|56.902184|75.769413
+12|5|9.768071|19.236671|38.173737|57.110624|76.047331
+12|9|9.764637|19.229804|38.160003|57.090022|76.019863
+12|13|10.892830|22.025254|44.292671|66.560336|88.828248
 
 Values are sampled peak metric strains in ppm relative to the same material $g_0$. With full damping the common terminal field itself attains 25.1012437875 ppm on this grid, independent of the chosen time degree and partition. This identifies a spatial error that any time fit preserving these terminal data necessarily retains at full damping. The continuous R2161 angular spline field, angular representations obtained by solving the metric problem directly in the native basis, and strictly smaller damping fractions require separate assessment.
 

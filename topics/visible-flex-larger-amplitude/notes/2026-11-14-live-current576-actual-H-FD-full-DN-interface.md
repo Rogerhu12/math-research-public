@@ -10,12 +10,12 @@
 
 它使用以下四个已冻结 live 组件：
 
-| 文件 | SHA256 |
-|---|---|
-| `geometry_20261114_current576_live_tail_client.py` | `c9f3377748480d4905a32f7f858e2b9a5bcb8a697b7b7806ffc409e635ed1189` |
-| `geometry_20261114_current576_live_tail_client_hook.mjs` | `7e83b398fe0f8a8801700d50c640b1e97bc185ec07627468f94fc54de61a58f5` |
-| `exact_20261114_live_current576_damped_system.py` | `9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a` |
-| `exact_20261114_live_current576_damped_chain_qr.py` | `ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f` |
+文件|SHA256
+-|-
+`geometry_20261114_current576_live_tail_client.py`|`c9f3377748480d4905a32f7f858e2b9a5bcb8a697b7b7806ffc409e635ed1189`
+`geometry_20261114_current576_live_tail_client_hook.mjs`|`7e83b398fe0f8a8801700d50c640b1e97bc185ec07627468f94fc54de61a58f5`
+`exact_20261114_live_current576_damped_system.py`|`9346c0a7e7c7f562d20b02126b82c8819c687a7575aea38258e9796cabb8db4a`
+`exact_20261114_live_current576_damped_chain_qr.py`|`ee174e8283f3b5454a8b3dbe751dbd4f41f4f0dba1bd9d240b627bd2748f889f`
 
 多请求的 native 范围、bootstrap、每个 call 的 H/target/σ/J/状态身份、原 ten-trial 与最终敏感性范围，沿用 [live 客户端总接口](2026-11-14-current576-live-client-multirequest-extension-contract.md) 和 [逐请求 adapter 接口](2026-11-14-live-current576-per-request-adapter-interface.md)。本入口不改这四源。
 

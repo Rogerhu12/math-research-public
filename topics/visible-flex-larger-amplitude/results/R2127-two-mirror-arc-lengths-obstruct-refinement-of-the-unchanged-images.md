@@ -20,12 +20,12 @@ one obtains $\varepsilon\ge b_t$. If the initial and later metrics both have err
 
 The signed defect columns are $(L_0X_t/(L_tX_0))^2-1$ and $(L_0Y_t/(L_tY_0))^2-1$. Values shown are rounded centers; the computed radii for these defects and $b_t$ were below $10^{-27}$. All entries are dimensionless.
 
-| $t$ | Fixed-waist $x$ defect | Fixed-waist $y$ defect | Scale-independent $b_t$ |
-|---:|---:|---:|---:|
-| $1/4$ | $+1.709611070\cdot10^{-8}$ | $+1.395849882\cdot10^{-8}$ | $1.568805914\cdot10^{-9}$ |
-| $3/4$ | $-6.055385822\cdot10^{-9}$ | $+1.039376755\cdot10^{-8}$ | $8.224576671\cdot10^{-9}$ |
-| $1$ | $+1.619348442\cdot10^{-8}$ | $+8.400616451\cdot10^{-8}$ | $3.390633834\cdot10^{-8}$ |
-| $13/32$ | $+1.373100653\cdot10^{-8}$ | $-6.601463146\cdot10^{-9}$ | $1.016623480\cdot10^{-8}$ |
+$t$|Fixed-waist $x$ defect|Fixed-waist $y$ defect|Scale-independent $b_t$
+-:|-:|-:|-:
+$1/4$|$+1.709611070\cdot10^{-8}$|$+1.395849882\cdot10^{-8}$|$1.568805914\cdot10^{-9}$
+$3/4$|$-6.055385822\cdot10^{-9}$|$+1.039376755\cdot10^{-8}$|$8.224576671\cdot10^{-9}$
+$1$|$+1.619348442\cdot10^{-8}$|$+8.400616451\cdot10^{-8}$|$3.390633834\cdot10^{-8}$
+$13/32$|$+1.373100653\cdot10^{-8}$|$-6.601463146\cdot10^{-9}$|$1.016623480\cdot10^{-8}$
 
 Each tested time suffices separately to exclude the target in this class. Physical shape corrections remain admissible. For unrestricted markings a separate qualitative argument is given below. The area drift in [R2115](R2115-global-area-and-mean-curvature-on-the-certified-sphere.md) is a distinct, numerical test.
 

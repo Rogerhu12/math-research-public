@@ -6,15 +6,15 @@ R554完整五件247832B/topic224801B经本公开仓库Actions **43872085350 / jo
 
 唯一POST的行政过程起点 **2026-11-16T13:03:06.544586+00:00**，workflow **visible-larger-public-live128-declared-model-request-original-fullDN.yml**、workflow_id **420133768**、ref=main、API version2026-03-10。13:03:12.1631927Z实际dispatch begin，13:03:13.6901906Z返回HTTP200及官方run **43872121853**；没有第二次派发或自动重试。
 
-| 官方GET字段 | 实际值 |
-|---|---|
-| public repository | Rogerhu12/math-research-public |
-| run | [43872121853](https://github.com/Rogerhu12/math-research-public/actions/runs/43872121853) |
-| event / attempt | workflow_dispatch / 1 |
-| actual head | cec9d8c877fa92bd5edf70f950ff7e0dcd77e2c3 |
-| created | 2026-11-16T13:03:13Z |
-| compute | 133315726141 |
-| workflow path | .github/workflows/visible-larger-public-live128-declared-model-request-original-fullDN.yml |
+官方GET字段|实际值
+-|-
+public repository|Rogerhu12/math-research-public
+run|[43872121853](https://github.com/Rogerhu12/math-research-public/actions/runs/43872121853)
+event / attempt|workflow_dispatch / 1
+actual head|cec9d8c877fa92bd5edf70f950ff7e0dcd77e2c3
+created|2026-11-16T13:03:13Z
+compute|133315726141
+workflow path|.github/workflows/visible-larger-public-live128-declared-model-request-original-fullDN.yml
 
 root在13:03 UTC官方GET/jobs核实以上身份；当时steps1–4 success、step5 setup-node in_progress。未读取running科学日志，没有从设置步骤补造来源/编译/owner/replay/model/FD/fullDN通过。几何代理收到实际绑定后继续承担唯一终态读取。
 

@@ -89,14 +89,14 @@ There are six signs up to cyclic shift, allowing a simultaneous reversal in heig
 
 Here are strict upper bounds on the right of (3) over the larger $\theta$ interval $[.75,.85]$. The [integer verification](../scripts/r1675/corners.py) uses selector 3. The [reproduction note](../notes/2026-12-10-r1675-steered-sections-and-oriented-normal-tests.md) includes all selectors and the additional tests on this same geometry.
 
-|signs of the four dot products|upper bound|
-|---|---|
-|$----$|1.921|
-|$+---$|1.971|
-|$++--$|1.976|
-|$+-+-$|2.030|
-|$+++-$|1.926|
-|$++++$|1.805|
+signs of the four dot products|upper bound
+-|-
+$----$|1.921
+$+---$|1.971
+$++--$|1.976
+$+-+-$|2.030
+$+++-$|1.926
+$++++$|1.805
 
 Here is the certificate for a corner. For integer-grid trial vectors $z_i$ and weights $w_i\ge\kappa+.05$, subtract $\sum_i w_i(|h_i|^2-1)$ from the sum inside (3). Its quadratic part in the deviations from $z$ is at most $-.05\sum_i|h_i-z_i|^2$ by the two-neighbor inequality. The value is thus bounded by its value at $z$ plus
 $$
@@ -188,15 +188,15 @@ $$
 $$
 Use the smaller of the two upper bounds (6), relaxing $2.296$ to $2.30$. On each side of $n=.08/2.30$ the expression after substitution is convex in $(m,n)$. Subject to (7), $0\le m\le.2$, $0\le n\le.178$, the vertices and rational upper bounds are as follows.
 
-|$m$|$n$|upper bound|
-|---|---|---|
-|$.086$|$0$|$4.335$|
-|$.2$|$0$|$4.289$|
-|$.046$|$.08/2.30$|$4.307$|
-|$.2$|$.08/2.30$|$4.272$|
-|$0$|$.086/1.15$|$4.270$|
-|$0$|$.178$|$4.048$|
-|$.2$|$.178$|$4.064$|
+$m$|$n$|upper bound
+-|-|-
+$.086$|$0$|$4.335$
+$.2$|$0$|$4.289$
+$.046$|$.08/2.30$|$4.307$
+$.2$|$.08/2.30$|$4.272$
+$0$|$.086/1.15$|$4.270$
+$0$|$.178$|$4.048$
+$.2$|$.178$|$4.064$
 
 For $m\ge.2$ the vector of the four signed displacements lies in the box $[-B_*,B_*]^4$ truncated by $|\bar b|\le.294$. The convex quadratic
 $$

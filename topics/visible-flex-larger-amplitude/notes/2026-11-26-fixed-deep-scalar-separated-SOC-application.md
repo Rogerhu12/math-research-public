@@ -6,13 +6,13 @@
 
 公开 run [45762076394](https://github.com/Rogerhu12/math-research-public/actions/runs/45762076394) 的阶段 59–60 已返回实际完整固定深谷方向；逐字参数、源和数值见 [第 6 卷](2026-11-26-public-actions-45762076394-1-part-006.md)。本后继使用：
 
-|对象|实际 SHA-256|
-|---|---|
-|父 `deep-fixed-scalar-amplitude-first/final.npz`|`b788c32879aa5ff5ff3d5f2ed81b92205b54fc0da61a1a2b84ace8345a3f22eb`|
-|父完整 report|`eddd8331a5164ff99443a3044e736497a9dae447e9514ad8f9c2f26f12e2e9a8`|
-|固定准确 scalar profile|`383168fbd269d52a16586fca626632c28243bf230df62a5882e7ed2048625d7d`|
-|当前 observation carrier|`bdd9eb854432680009e2f1b4b6a03983d6ef01df46f93ff7a128d74a8af4124c`|
-|当前 symbolic nodes|`4786632e4269d484811c27a6fa05374387b18bb190d831d6957e64392f4bd535`|
+对象|实际 SHA-256
+-|-
+父 `deep-fixed-scalar-amplitude-first/final.npz`|`b788c32879aa5ff5ff3d5f2ed81b92205b54fc0da61a1a2b84ace8345a3f22eb`
+父完整 report|`eddd8331a5164ff99443a3044e736497a9dae447e9514ad8f9c2f26f12e2e9a8`
+固定准确 scalar profile|`383168fbd269d52a16586fca626632c28243bf230df62a5882e7ed2048625d7d`
+当前 observation carrier|`bdd9eb854432680009e2f1b4b6a03983d6ef01df46f93ff7a128d74a8af4124c`
+当前 symbolic nodes|`4786632e4269d484811c27a6fa05374387b18bb190d831d6957e64392f4bd535`
 
 原完整 driver 为 `d3c35492a9cef5b4b005829f0ce502d8a377195541b64893f4ab063f0676ba95`。它对同一提前固定的 $g_n=ds^2+a_{\rm new}(s)^2d\theta^2$ 运行两次 64 预算方向，每次真实接受原半步，$\mu=0.01$；最大相对 Gram 从 $0.016536480593973855$ 降到 $0.01426432970666691$，Phi 从 $0.0008446466076168624$ 降到 $0.00032735551888962906$。最终有限曲率必要乘积 $0.9919954367406946$，幅度最大 $g=-0.04784623969218671$，全已知曲率/半径地址数为 2737/2731。两个内 QP 均未驻点。
 
@@ -22,12 +22,12 @@
 
 新 helper 并非修改旧 R671 guard 后冒称旧模型。它独立绑定真实组合：
 
-|责任|实际代码|
-|---|---|
-|新 context 的 `definition` 与 `geometry.fields_block` wrapper|`deep_valley_reference_factory.py`，`4ae012fbc0ccd58ae093069e0229ee8b72db9ef8d7d153565ef4507dc67db2d1`|
-|解析固定标量 `DeepValleyTail`|`deep_valley_tail_input.py`，`e091f67566ef6a380758a3aac5d79d9b41e4bffcc9a9860e66eaaa9b314257c2`|
-|`point.fields_at` 与基础完整 six-jet/J 代码|`exact_reference_tail_lift.py`，`2e0219c50543d859a9c649553bc4dde863df24daab26ffa75e5112baa4a90216`|
-|完整点 cotangent 模块本体|原 `fe8e926c3239d707d6af48efbc48c1755bbac84c3d5722bdbf40f7be7bb53cad`|
+责任|实际代码
+-|-
+新 context 的 `definition` 与 `geometry.fields_block` wrapper|`deep_valley_reference_factory.py`，`4ae012fbc0ccd58ae093069e0229ee8b72db9ef8d7d153565ef4507dc67db2d1`
+解析固定标量 `DeepValleyTail`|`deep_valley_tail_input.py`，`e091f67566ef6a380758a3aac5d79d9b41e4bffcc9a9860e66eaaa9b314257c2`
+`point.fields_at` 与基础完整 six-jet/J 代码|`exact_reference_tail_lift.py`，`2e0219c50543d859a9c649553bc4dde863df24daab26ffa75e5112baa4a90216`
+完整点 cotangent 模块本体|原 `fe8e926c3239d707d6af48efbc48c1755bbac84c3d5722bdbf40f7be7bb53cad`
 
 4ae 的 `fields_block_observed` 是真实新 wrapper；其 code file 不是基础 2e。4ae 的 `point_adapter` 则调用基础实现，所以返回的 `fields_at` code file 确为 2e。二者在代码里分开核。模型定义必须与当前 context 全体相等，固定 profile 定义与 identity 重新一致，$\lambda=1$、`fixed_new_scalar_metric=true`、`target_is_a_moving_angular_mean=false`；当前 carrier 和 $M$ 也同一。
 
@@ -55,13 +55,13 @@ $$
 
 ## 4. 完整源及实际运行入口
 
-|文件|字节|SHA-256|
-|---|---:|---|
-|`complete_deep_amplitude_rows_separation_soc.py`|42740|`f24765215124ce2615edd70fe15c9560000281938b254171a32dceb398e0e8ce`|
-|`derive_deep_amplitude_separation_soc.py`|32902|`d80f9af278b89796d64cebf708080499cd44e3a8cde089be1009b7c26e2105ec`|
-|`fullclosed_deep_amplitude_separation_soc.py`|90181|`329ebd1828e12d18fcf89137ee0370b7ebafbb61644bbf7bc97cb0b26b284f90`|
-|`launch_deep_amplitude_separation_soc.py`|25289|`ca4048343c7ddccfd1662e7c3099d699a4715fe5c101c9cde3be024d0a76c7cc`|
-|`read_deep_amplitude_separation_soc_report.py`|27733|`eb0c1f2e36d4fad37bc712bb72e26b7ca91ca6f1c7a10e9b648903df3d6b428d`|
+文件|字节|SHA-256
+-|-:|-
+`complete_deep_amplitude_rows_separation_soc.py`|42740|`f24765215124ce2615edd70fe15c9560000281938b254171a32dceb398e0e8ce`
+`derive_deep_amplitude_separation_soc.py`|32902|`d80f9af278b89796d64cebf708080499cd44e3a8cde089be1009b7c26e2105ec`
+`fullclosed_deep_amplitude_separation_soc.py`|90181|`329ebd1828e12d18fcf89137ee0370b7ebafbb61644bbf7bc97cb0b26b284f90`
+`launch_deep_amplitude_separation_soc.py`|25289|`ca4048343c7ddccfd1662e7c3099d699a4715fe5c101c9cde3be024d0a76c7cc`
+`read_deep_amplitude_separation_soc_report.py`|27733|`eb0c1f2e36d4fad37bc712bb72e26b7ca91ca6f1c7a10e9b648903df3d6b428d`
 
 新 deriver 逐字重建整个 d3c3 衍生 body；完整 report 的 schema、实际 body、runtime roles、固定 target 全程身份分别绑定。launcher 接受已刊 d3c3 父或自身完整已绑定的新 SOC 父，绝不重写原 `declared_derivation` 或 canonical model。父历史提取仍读完整当前 report 的所有 trial/working/final 地址，加入当前 carrier 的旧清单，并用原 exact location union 解析 grid 地址。
 

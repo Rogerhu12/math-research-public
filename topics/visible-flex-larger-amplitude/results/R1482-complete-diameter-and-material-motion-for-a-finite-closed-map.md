@@ -59,12 +59,12 @@ The kernel uses BigInt intervals in units 2^-92 with outward signed floor/ceil. 
 
 Each full run covers all 77 rows, 83 cells, 498 control curves, 512 angular nodes and the entire polar and torus pieces. The second run expands every permitted Fourier scalar, INCLUDING permitted zero entries, and each positive knot, pole, tip, torus shape/frame/centre datum by ±2^-32. It retains exact frequency parity, the zero waist knot, support widths and phase.
 
-| Exact input and complete cover | D·2^92 upper | mark·2^92 lower |
-|---|---:|---:|
-| Original V8 word | 7081133789757306892422456202 | 1444989990937446815722063766 |
-| Original V8 word's full box | 7081133832342651907490433562 | 1444989954488928623081771110 |
-| Independent native word | 7081133789757307159150547112 | 1444989990937446952175597186 |
-| Independent native word's full box | 7081133832342652174218524510 | 1444989954488928759535303881 |
+Exact input and complete cover|D·2^92 upper|mark·2^92 lower
+-|-:|-:
+Original V8 word|7081133789757306892422456202|1444989990937446815722063766
+Original V8 word's full box|7081133832342651907490433562|1444989954488928623081771110
+Independent native word|7081133789757307159150547112|1444989990937446952175597186
+Independent native word's full box|7081133832342652174218524510|1444989954488928759535303881
 
 Integer comparisons give D<1.430024 and mark>.2918134 on each exact word, and mark>.29181339 and mark>.20406194D on each full box. 
 

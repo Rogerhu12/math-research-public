@@ -20,14 +20,14 @@ projected operator 源
 
 ## 1. 实际数字与精确定义
 
-| 已保存诊断 | 数值 |
-|---|---:|
-| 正阻尼 $\lambda$ | 270 |
-| LSMR `istop` / iterations | 2 / 80 |
-| LSMR 内部 `normar` | 2.6137178788426586e−5 |
-| 另行实际算的 preconditioned normal norm | 2.613717878864138e−5 |
-| projected KKT norm | 344.9209993189766 |
-| full unprojected gradient norm | 344.96458987991326 |
+已保存诊断|数值
+-|-:
+正阻尼 $\lambda$|270
+LSMR `istop` / iterations|2 / 80
+LSMR 内部 `normar`|2.6137178788426586e−5
+另行实际算的 preconditioned normal norm|2.613717878864138e−5
+projected KKT norm|344.9209993189766
+full unprojected gradient norm|344.96458987991326
 | 实际 $\|z\|_2$ | 0.0029047519879436046 |
 | 实际 $b^TAz$ | −1.071287283217619 |
 | 实际 $\|Az\|_2^2$ | 0.45618734910041925 |

@@ -6,10 +6,10 @@
 
 [完整事实JSON](../computations/run13-run14-official-terminal-complete-observations.json)保全部官方run/jobs原对象、最后完整小索引身份、完整只读normal观察、全部已返回stage行及分卷身份。JSON 58682B，SHA256 `8b710ff99a342d04fe82f0840ed9b92e926999f214a97cfb21d6ab083cb6e161`，Git blob `a3b54ff5b4645758df87b8d2dd840f1d4e8cdf71`。官方查询及各观察实际时刻均在其中，读取远端HEAD不冒本地pull。两run均attempt1，配置350分钟；这些官方响应没有给出取消原因，不以经过时长推定timeout就是原因。
 
-| run | 官方终态 | 最后科学观察 | 已自然返回阶段 |
-|---|---|---|---|
-| [13 / 46028002241](https://github.com/Rogerhu12/math-research-public/actions/runs/46028002241) | completed / cancelled；run updated 21:37:47Z，job140604269042 completed 21:37:46Z | 21:36:20Z，source e8cd0e5fc5a86c946dc41a53f3ff5e878dbbb6fc，launcher8d76bc9bf5dddee1f423e73f5e2c5e84b2b13cc507f5c84fa85a4626df16a27a，PID5232 | 原1–6：两input0、原science1/pure1、两个完整异常reader0；base-schema修后N4096 science未自然返 |
-| [14 / 46028184571](https://github.com/Rogerhu12/math-research-public/actions/runs/46028184571) | completed / cancelled；run/job140604893652 21:39:01Z | 21:35:45Z，normal21:35:42Z，source a9ab24c38efa6a56c17f5285fc8c8f7a5f886709，launcher596e137f6e381a2fdbc882a559a30b664c6e985095867535f3b32d7fa61c417c，PID4009 | 仅两input0；M320完整science未自然返 |
+run|官方终态|最后科学观察|已自然返回阶段
+-|-|-|-
+[13 / 46028002241](https://github.com/Rogerhu12/math-research-public/actions/runs/46028002241)|completed / cancelled；run updated 21:37:47Z，job140604269042 completed 21:37:46Z|21:36:20Z，source e8cd0e5fc5a86c946dc41a53f3ff5e878dbbb6fc，launcher8d76bc9bf5dddee1f423e73f5e2c5e84b2b13cc507f5c84fa85a4626df16a27a，PID5232|原1–6：两input0、原science1/pure1、两个完整异常reader0；base-schema修后N4096 science未自然返
+[14 / 46028184571](https://github.com/Rogerhu12/math-research-public/actions/runs/46028184571)|completed / cancelled；run/job140604893652 21:39:01Z|21:35:45Z，normal21:35:42Z，source a9ab24c38efa6a56c17f5285fc8c8f7a5f886709，launcher596e137f6e381a2fdbc882a559a30b664c6e985095867535f3b32d7fa61c417c，PID4009|仅两input0；M320完整science未自然返
 
 最后13索引11961B/SHA256 `911eff4e4849f8e3deb4a1ec9dbf29dd3198a27f1c46fc919cb60230dab6a7ae`/blob `a64ffbda6f7ed40a3ccd961c7215dddc9bb27175`；14索引11545B/`53f9656ab63fbca952dcf1957f5c979fe2c5894277d8ddf5f3a120df2fa5293e`/blob `a2fa08a4a0314e2b8268f16bdd37072403a83c8a`。完整原索引与分卷继续保[13](2026-11-27-public-actions-46028002241-1.md)、[14](2026-11-27-public-actions-46028184571-1.md)，未删源码、全部原参数、实际输入身份、修复前失败、未付费用或原恢复配方。
 

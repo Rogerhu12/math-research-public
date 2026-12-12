@@ -40,11 +40,11 @@ $$
 $$
 Both decrease for $b\ge3.825$ and are below $.35$ for $L\le.40$. The majorant $(1+.29x)/\cosh(x/4)$ for the radius decreases on $x\ge12$ and starts below $.447$. This covers the complete exterior and both poles. The following are strict, rounded outwards.
 
-| $L$ | Whole diameter upper | Curvature upper | Upper for $CD$ |
-|---:|---:|---:|---:|
-| $.35$ | $3.28851$ | $2.94057$ | $9.67004$ |
-| $.38$ | $3.44410$ | $2.65690$ | $9.15055$ |
-| $.40$ | $3.55487$ | $2.50290$ | $8.89744$ |
+$L$|Whole diameter upper|Curvature upper|Upper for $CD$
+-:|-:|-:|-:
+$.35$|$3.28851$|$2.94057$|$9.67004$
+$.38$|$3.44410$|$2.65690$|$9.15055$
+$.40$|$3.55487$|$2.50290$|$8.89744$
 
 The [nine-scale computation](https://github.com/Rogerhu12/math-research-public/actions/runs/48542561751) produced sphere.json with SHA-256 76d08d2821324fc8bc8c0ae6a8d3d02ecb47be757b88c7dd90a5982da620cc3c. The remaining tested scales $.23,.25,.27,.29,.31,.33$ returned upper products $15.220,13.638,12.420,11.471,10.725,10.136$, respectively. These upper bounds do not decide tenth reach for those six scales.
 

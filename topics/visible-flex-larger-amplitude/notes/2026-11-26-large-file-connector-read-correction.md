@@ -6,12 +6,12 @@
 
 为准备第21次容量维护，root在终端不可用时通过GitHub集成fetch_file整读了下列四件已有旧JSON，而根README第8条明确要求不要整篇打开超过100KB的文件。虽然对话中只打印了抽出的元数据，完整文件已经由工具传入V8内存；不能把“没有打印数组”说成符合该条。
 
-| 已整读的原路径（均在notes/） | 字节 |
-|---|---:|
-| alternative-late-boost-025to065-m96.json | 411843 |
-| alternative-late-boost-025to065-m64.json | 293556 |
-| alternative-late-boost-resonant-m96.json | 274498 |
-| alternative-hermite-k045-v025-s065-m64.json | 290388 |
+已整读的原路径（均在notes/）|字节
+-|-:
+alternative-late-boost-025to065-m96.json|411843
+alternative-late-boost-025to065-m64.json|293556
+alternative-late-boost-resonant-m96.json|274498
+alternative-hermite-k045-v025-s065-m64.json|290388
 
 这是四次实际已有文件读取，不是新增科学计算；没有运行轨道、导入科学源、积分、求根或计算场。没有把完整轨道重新提交、分块、编码或上传到Release/artifact，也没有使用用户令牌调用集成。上述事实不抵销整读本身的违规。
 

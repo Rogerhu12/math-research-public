@@ -62,11 +62,11 @@ The pure integer kernel [bf5e_infinite_cone_check.js](../scripts/bf5e_infinite_c
 
 The following strict upper bounds, in millionths, are certified:
 
-| Component | Order 0 | Order 1 | Order 2 |
-|---|---:|---:|---:|
-| $x$ remainder | 101 | 152 | 304 |
-| $y$ remainder | 157 | 237 | 482 |
-| $z$ oscillation | 2474 | 4981 | 10116 |
+Component|Order 0|Order 1|Order 2
+-|-:|-:|-:
+$x$ remainder|101|152|304
+$y$ remainder|157|237|482
+$z$ oscillation|2474|4981|10116
 
 The constant vertical placement is separate from the oscillation. For the raw curve $\gamma$, the horizontal first and second derivative errors are therefore below $.000290$ and $.000580$. The complete sums imply
 $$.294710<|\gamma'|<.295340,\quad

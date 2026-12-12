@@ -6,10 +6,10 @@ Write K for Gaussian curvature, g for the induced metric of the unmarked carrier
 
 The two s walls of the band [1.18,1.34] bracket K=1 at every tested angle. At 241 radial points and 256 equispaced angles, K was at least 1.476064 on the first wall and at most 0.442461 on the last. The maximum sampled K_s in the band was −0.892407. At each q the zero of K−1 was found by a radial cubic spline. The resulting full-period branch had s between 1.25258748 and 1.26994159. Its half-turn return error was below 3.1×10⁻¹¹ in s.
 
-| Radial × angular sampling | Range of squared gradient norm | Range of ΔK |
-|---|---:|---:|
-| 121 × 128 | 49.0069 to 159.4807 | −38.8241 to 23.9692 |
-| 241 × 256 | 48.2851 to 159.4807 | −38.8141 to 23.9700 |
+Radial × angular sampling|Range of squared gradient norm|Range of ΔK
+-|-:|-:
+121 × 128|49.0069 to 159.4807|−38.8241 to 23.9692
+241 × 256|48.2851 to 159.4807|−38.8141 to 23.9700
 
 For each sampling, the computation obtains X_s, X_q and X_qq from the frozen Cartesian field. It obtains X_ss by differentiating X_s in s and X_sq by Fourier differentiation of X_s around the full circle. It forms K by the Gauss equation, differentiates in the induced metric and evaluates both invariants around the level. On the finer grid the recomputed K differed from the separate stored meridian-frame derivative calculation by at most 1.35×10⁻⁸ away from the first and last two grid rows. These are sampled physical values, not interval enclosures. They apply only to the frozen comparison. They provide no obstruction to a different normal graph, a new cap, or the larger-amplitude problem.
 

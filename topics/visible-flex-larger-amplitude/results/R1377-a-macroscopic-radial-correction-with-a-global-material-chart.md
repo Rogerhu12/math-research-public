@@ -35,8 +35,8 @@ Both the original and derivative B-splines are nonnegative and form a partition 
 
 For the displayed literal state the exact rational checker gives the following outward decimal bounds:
 
-| Whole-domain quantity | Bound |
-|---|---:|
+Whole-domain quantity|Bound
+-|-:
 | $|\eta_v|$ | $\le .000096766933545$ |
 | $|\eta_q|$ | $\le .000036221840773$ |
 | $|\zeta_v|$ | $\le .000076741158110$ |

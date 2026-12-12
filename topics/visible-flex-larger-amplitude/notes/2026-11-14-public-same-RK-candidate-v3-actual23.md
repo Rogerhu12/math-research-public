@@ -6,15 +6,15 @@
 
 v3 完成577节点、每节点224分量的完整候选。一次原 `evaluate(candidate,target,false,originalScales)` 遍历全部576个 stage，所有原无 J flow guards 均通过，原 methods/graphs/gains/far/layout 结束身份保持。
 
-| 量 | 实际值与范围 |
-| --- | --- |
-| request19 原冷初猜 no-J norm | `13414069.968482966` |
-| request23 候选原 no-J norm | `0.04177307820740199` |
-| 新/旧 no-J norm 比 | `3.114124073122471e-9` |
-| 原 solve tolerance | `2e-9`，本次候选未达到 |
-| 零态线性块残差最大值 | `1.6749038195331316e-5`，只属候选线性计算 |
-| 原 evaluate 次数 | 1 |
-| 原 native solve 次数 | 0 |
+量|实际值与范围
+-|-
+request19 原冷初猜 no-J norm|`13414069.968482966`
+request23 候选原 no-J norm|`0.04177307820740199`
+新/旧 no-J norm 比|`3.114124073122471e-9`
+原 solve tolerance|`2e-9`，本次候选未达到
+零态线性块残差最大值|`1.6749038195331316e-5`，只属候选线性计算
+原 evaluate 次数|1
+原 native solve 次数|0
 
 原非线性最大项位于 stage10、rawCell0、rawSegment7、Pi 第95模（column206）：实际残差 `-2.1596910229217223e-16`，除以原 scale `5.170054771158893e-15` 后为 `0.04177307820740199`。原 scale 继续由完整 H/r⁴ 和原 gains 第零模定义，没有用候选分母替代，也没有重定标使残差变小。
 

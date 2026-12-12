@@ -48,12 +48,12 @@ $$
 
 外部常延拓为0和1。四个 API 的职责如下。
 
-| API | 实际职责 |
-|---|---|
-| _flat_cutoff_polynomial_jets(t,epsilon) | 一个完整三片代数体，使用整数常数；Fraction 输入得到精确 Fraction，float 输入进行工作浮点运算 |
-| boundary_cutoff_exact_jets(t) | 只接受 canonical rational string 或 Fraction；epsilon 固定1/8；返回值及归一化坐标前三导数 |
-| boundary_cutoff_working_jets(t) | 对完整 finite t∈[0,1] 求同一三片的四个工作值，保有限性/范围检查 |
-| boundary_cutoff_definition(support,central) | 重建全部准确系数、0/epsilon/1-epsilon/1端点jets、四层方向、12物理boundary片和8个新内cut |
+API|实际职责
+-|-
+_flat_cutoff_polynomial_jets(t,epsilon)|一个完整三片代数体，使用整数常数；Fraction 输入得到精确 Fraction，float 输入进行工作浮点运算
+boundary_cutoff_exact_jets(t)|只接受 canonical rational string 或 Fraction；epsilon 固定1/8；返回值及归一化坐标前三导数
+boundary_cutoff_working_jets(t)|对完整 finite t∈[0,1] 求同一三片的四个工作值，保有限性/范围检查
+boundary_cutoff_definition(support,central)|重建全部准确系数、0/epsilon/1-epsilon/1端点jets、四层方向、12物理boundary片和8个新内cut
 
 R725 中的准确函数系数是有理数；除法中的 $8/7$ 等不因工作 float 求值而成为新的 dyadic 准确定义。工作舍入仍明确未包围。分支点本身两侧值和前三导数一致；新代码以中片处理两个内部等号，端点常延拓处理0、1。
 

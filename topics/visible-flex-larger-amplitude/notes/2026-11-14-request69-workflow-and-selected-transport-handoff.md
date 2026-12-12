@@ -4,11 +4,11 @@
 
 主诊断的两份冻结源码与完整接口见 [same-state no-J 接口](2026-11-14-current576-same-state-noJ-probe-interface.md)。这里补充根会话刚要求的可执行工作流草稿及其必要的选择性 transport。所有草稿位于 `/tmp/current576-noj69/`；分支、工作流最终版本和提交仍由根会话拥有。
 
-| 文件 | 字节 | SHA-256 |
-| --- | ---: | --- |
-| `geometry_20261114_fetch_actual61_noj_selected.py` | 14,501 | `4853becf379f5db5594b62b2ec6b4266fd6853694fb19b19f56f11330db9f208` |
-| `public-current576-noj-probe-request.json` | 2,667 | `c0dcd04ec91df9ba8147a591602eb0f0b56707825f36fbcd6986276329ec280f` |
-| `visible-larger-public-current576-noj-probe.yml` | 9,683 | `271ca00ff2759be4cc6ea964e6fd00d42ccc667c4a0a37597ca26795e6cd55b6` |
+文件|字节|SHA-256
+-|-:|-
+`geometry_20261114_fetch_actual61_noj_selected.py`|14,501|`4853becf379f5db5594b62b2ec6b4266fd6853694fb19b19f56f11330db9f208`
+`public-current576-noj-probe-request.json`|2,667|`c0dcd04ec91df9ba8147a591602eb0f0b56707825f36fbcd6986276329ec280f`
+`visible-larger-public-current576-noj-probe.yml`|9,683|`271ca00ff2759be4cc6ea964e6fd00d42ccc667c4a0a37597ca26795e6cd55b6`
 
 ## 选择性 transport
 

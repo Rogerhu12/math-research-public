@@ -22,15 +22,15 @@
 
 每件都是一个正常UTF-8小文本；没有数据分片、base64载荷、raw上传、tree/commit/ref修改。下表Gitblob仅用于主控集中发布。
 
-|文件|Bytes|SHA256|Gitblob|
-|---|---:|---|---|
-|`geometry_20261115_original_tail_height_path.py`|23078|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`|`2af3d9c7bc801a1c2d0371e082005bc4504d16bf`|
-|`geometry_20261115_six_control_height_continuation_full112.py`|45097|`557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21`|`63daafb270571dae55e1020cd7d06cc87675f71c`|
-|`root_20261115_six_control_height_path_run.py`|9677|`0836ed339974d5f21cdbd110f1a78ba5fb9232f5ee4f22c74849b2ee16d133dc`|`18c8ed5d1029916fde5c5063ca5f564f12e1f442`|
-|`root_20261115_six_control_height_path_scalar_readout.py`|26540|`4a0ab4a7ad8fbd62dd5fced0f15431498934d000af2681e137dc237b8ebaf5be`|`4618ee385777f1afef2fc6c1bc5552c81ac47407`|
-|`actual119-batch3-height-path124-lambda0p001-recipe.json`|4057|`b590eb0c33d55ff13a1b6ec3722d5dfe9f316a774207a1b8dda7925e6f159416`|`876cd8ff6f75805b31fbb0bedf8156bc5ade9572`|
-|`public-six-control-height-path-request.json`|22159|`b76f94ada5b146f79c868af219662fdb39b98c9cd9b00b9d8667f34e7f337ab1`|`a00ee387df4ed121078d74af8e6855a11060d32b`|
-|`visible-larger-public-six-control-height-path.yml`|16958|`7a4b1c05a60ac11ad7a4da639e829f72eba5825e96181fb4893da2bba79e309a`|`8f8ff42fb8e5c55da058d683682254004de332da`|
+文件|Bytes|SHA256|Gitblob
+-|-:|-|-
+`geometry_20261115_original_tail_height_path.py`|23078|`e830a1679908cdc0cdd8c1ecd5663bbf6b82b24a3d52e44cf678aedc227eee48`|`2af3d9c7bc801a1c2d0371e082005bc4504d16bf`
+`geometry_20261115_six_control_height_continuation_full112.py`|45097|`557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21`|`63daafb270571dae55e1020cd7d06cc87675f71c`
+`root_20261115_six_control_height_path_run.py`|9677|`0836ed339974d5f21cdbd110f1a78ba5fb9232f5ee4f22c74849b2ee16d133dc`|`18c8ed5d1029916fde5c5063ca5f564f12e1f442`
+`root_20261115_six_control_height_path_scalar_readout.py`|26540|`4a0ab4a7ad8fbd62dd5fced0f15431498934d000af2681e137dc237b8ebaf5be`|`4618ee385777f1afef2fc6c1bc5552c81ac47407`
+`actual119-batch3-height-path124-lambda0p001-recipe.json`|4057|`b590eb0c33d55ff13a1b6ec3722d5dfe9f316a774207a1b8dda7925e6f159416`|`876cd8ff6f75805b31fbb0bedf8156bc5ade9572`
+`public-six-control-height-path-request.json`|22159|`b76f94ada5b146f79c868af219662fdb39b98c9cd9b00b9d8667f34e7f337ab1`|`a00ee387df4ed121078d74af8e6855a11060d32b`
+`visible-larger-public-six-control-height-path.yml`|16958|`7a4b1c05a60ac11ad7a4da639e829f72eba5825e96181fb4893da2bba79e309a`|`8f8ff42fb8e5c55da058d683682254004de332da`
 
 数学基线是actual120发布的 geometry_20261115_six_control_full112.py：42683B/SHA807f6a35e0d66aee7a2f324e4573bd2b9e9be8feab1972e4b073aa8ee91ed7a2/Gitblob32b8dbb61153a97bb937f2868578373148b2b57d。
 
@@ -46,17 +46,17 @@ $$H(s)=sH_*,\qquad 0\le s\le1.$$
 
 每次都保全部112个坐标，不删高模、不对小量阈值化、不把物理H当作raw Q或另做端口换算。中间数组为逐坐标binary64乘法；最终$s=1$直接复制原始H星号数组的词，不再次乘1，也不从前一成功点或报告插值。
 
-|项|本次明确值与语义|
-|---|---|
-|初始请求|真正原worker、112个正零、jacobian:false、audit:false|
-|首个正增量|$1/64$|
-|原响应成功后|用实际本次$\Delta s$乘2，上限$1/4$|
-|已绑定的原数学拒绝后|同一上一成功点不动，实际本次$\Delta s$除2|
-|最小拟议增量|$2^{-20}$；再缩小则资源partial|
-|最大bootstrap请求数|64，包含零请求、失败请求和末端完整J请求|
-|末端请求|原H星号完整数组、jacobian:true、audit:false|
-|总科学墙钟|18000秒，覆盖新预检、bootstrap、原FD/fullDN，不是每请求重新计时|
-|原后续预算|native32次Newton/每次10档，fullDN8个outer/原17试步；全部照原配置|
+项|本次明确值与语义
+-|-
+初始请求|真正原worker、112个正零、jacobian:false、audit:false
+首个正增量|$1/64$
+原响应成功后|用实际本次$\Delta s$乘2，上限$1/4$
+已绑定的原数学拒绝后|同一上一成功点不动，实际本次$\Delta s$除2
+最小拟议增量|$2^{-20}$；再缩小则资源partial
+最大bootstrap请求数|64，包含零请求、失败请求和末端完整J请求
+末端请求|原H星号完整数组、jacobian:true、audit:false
+总科学墙钟|18000秒，覆盖新预检、bootstrap、原FD/fullDN，不是每请求重新计时
+原后续预算|native32次Newton/每次10档，fullDN8个outer/原17试步；全部照原配置
 
 本次按主控明确选择，在**第一次到达$s=1$的请求里直接要求完整J**，不额外先做同H的无返回J请求。这样没有把一个先前无J响应冒成末端成功；末端这一次完整原请求本身可能失败。
 
@@ -86,13 +86,13 @@ helper借用由新adapter创建的唯一SharedNativeClient，不创建第二work
 
 下列是实际读取的原文件位置，不是124新增root观察器。
 
-|来源|位置与范围|
-|---|---|
-|78718-tail-fourier-root-momentum.mjs，13809B，SHA cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88|evaluateL第45行，唯一同文throw：$D>floor,S>floor,A>floor$的联合否定；没有r/角/三个值|
-|repro/source-root/.../general_root_tail_momentum.mjs，13095B，SHA182847f2ff1b27ff211364729c2969e4b417973efe0bba5977b2ef26e500528c|原通用evaluateL第38行，同文throw；仍是依赖/原初始化factory的一部分|
-|78718-tail-tangent-core.mjs，17250B，SHA ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|initial第68–74行只graphs/gains线性填态，无root或DSA throw；evaluate第94–99行给异常附stage/rawCell/rawSegment|
-|同core原trial循环第145–153行|若试步evaluate失败，既有trialDiagnostic可保stage/rawCell/rawSegment；不保r/角/DSA值|
-|78718-prefix-tail-tangent-fourier-worker.mjs，12294B，SHA36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a|外catch只String(e)、lastIteration/checkpoint，不输出附着的stage属性|
+来源|位置与范围
+-|-
+78718-tail-fourier-root-momentum.mjs，13809B，SHA cbf753894f32e3460e646725757cbaed1f227b166f9693dda54829ee46ecfc88|evaluateL第45行，唯一同文throw：$D>floor,S>floor,A>floor$的联合否定；没有r/角/三个值
+repro/source-root/.../general_root_tail_momentum.mjs，13095B，SHA182847f2ff1b27ff211364729c2969e4b417973efe0bba5977b2ef26e500528c|原通用evaluateL第38行，同文throw；仍是依赖/原初始化factory的一部分
+78718-tail-tangent-core.mjs，17250B，SHA ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|initial第68–74行只graphs/gains线性填态，无root或DSA throw；evaluate第94–99行给异常附stage/rawCell/rawSegment
+同core原trial循环第145–153行|若试步evaluate失败，既有trialDiagnostic可保stage/rawCell/rawSegment；不保r/角/DSA值
+78718-prefix-tail-tangent-fourier-worker.mjs，12294B，SHA36cf8235d42dfdb2477e6e709dfb721633ac39259b45aeadff2e13491e64864a|外catch只String(e)、lastIteration/checkpoint，不输出附着的stage属性
 
 120/124 ready后的fourier-root backend走product-flow/rhsWithJacobian/Fourier root，split RHS接已经得到的knownRoot。原通用split内部root没有被当作同一次额外真实root调用。原root对内部trial的DSA异常有既有catch；外部同文异常不告诉读者这是哪一次RK/root或哪个角。
 

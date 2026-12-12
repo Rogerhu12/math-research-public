@@ -10,12 +10,12 @@ R727 可以为当前 R726 Slerp 均值提供局部准确正根和完整三维逆
 
 本次实际全文读取并核对的来源如下，路径均相对本 topic。
 
-| 完整文件 | 字节 | SHA256 | Git blob |
-| --- | ---: | --- | --- |
-| results/R727-symmetric-spherical-boundary-posterior-root-without-acute-cap.md | 20494 | cee8be0bc6084ed4091cdc68b368311c58715560ddc87086c514e52d7acf1d0f | dd61ad82ca2e982845214686f827035e3cee4dcd |
-| results/R726-spherical-boundary-strong-monotonicity-and-positive-mean-root.md | 27362 | faa3e44cf1392e6f7e1fb4e04adb039afc54ac881ef3f99b0b4ca9810d9e226b | 1397c01f1155ebda224441039a3950ce03c2417a |
-| scripts/resume_20261126/fixed_fejer_R726_spherical_seed_mean_jets.py | 48226 | 2513e4b0b8e6f895e4b9a53da2d938bb109937a3ab577e09c67558e37d128d23 | 9f7ea1805326a317a281e8c3f6c7cb6ef9709890 |
-| scripts/resume_20261126/fixed_fejer_R726_spherical_halfwave_meridian_reference.py | 52457 | 176484582f7bdd83d0efe300d4ce7efe868df9d50a29310d7fb3aedce9d0f20a | 231bad2fba5f80ade672703114fe5bd776512baf |
+完整文件|字节|SHA256|Git blob
+-|-:|-|-
+results/R727-symmetric-spherical-boundary-posterior-root-without-acute-cap.md|20494|cee8be0bc6084ed4091cdc68b368311c58715560ddc87086c514e52d7acf1d0f|dd61ad82ca2e982845214686f827035e3cee4dcd
+results/R726-spherical-boundary-strong-monotonicity-and-positive-mean-root.md|27362|faa3e44cf1392e6f7e1fb4e04adb039afc54ac881ef3f99b0b4ca9810d9e226b|1397c01f1155ebda224441039a3950ce03c2417a
+scripts/resume_20261126/fixed_fejer_R726_spherical_seed_mean_jets.py|48226|2513e4b0b8e6f895e4b9a53da2d938bb109937a3ab577e09c67558e37d128d23|9f7ea1805326a317a281e8c3f6c7cb6ef9709890
+scripts/resume_20261126/fixed_fejer_R726_spherical_halfwave_meridian_reference.py|52457|176484582f7bdd83d0efe300d4ce7efe868df9d50a29310d7fb3aedce9d0f20a|231bad2fba5f80ade672703114fe5bd776512baf
 
 R726 当前整族登记在 computations/fixed-fejer-r726-current-complete-runtime-binding.json，55517 字节，SHA256 6e5480838f54ecb50ce8baa085ebabed37504a3ba759d1ed958ec28c6d9df059，Git blob 159d8c56b1b966cf5de5d19bceec68db3630144b。它有 137 个完整当前 source roles、23 个当前运行体，已由 7acb89983fe616fbba85cef74811625b357942e4 发表。本说明没有改变其中任一字节。
 

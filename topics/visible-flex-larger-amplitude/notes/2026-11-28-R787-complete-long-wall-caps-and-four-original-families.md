@@ -26,11 +26,11 @@ panels-gram、panels-shape、open-gram、open-shape四独立进程。前两固�
 
 三层完整参数逐字为：
 
-|fit角|fit径|物理积分阶|角基|径基|nonlinear nfev|LSMR|独立角|独立径|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|24|6|16|6|3|12|12|64|12|
-|40|9|24|12|6|20|16|96|18|
-|64|12|32|24|12|30|20|144|26|
+fit角|fit径|物理积分阶|角基|径基|nonlinear nfev|LSMR|独立角|独立径
+-:|-:|-:|-:|-:|-:|-:|-:|-:
+24|6|16|6|3|12|12|64|12
+40|9|24|12|6|20|16|96|18
+64|12|32|24|12|30|20|144|26
 
 每层七个真实拟合相位0,.15,.30,.45,.60,.75,.90，加六个实际相邻系数平均的中相；完整13材料图含两岛，两端真接缝，全部operator及三Gram分量、面积/奇异值、II/支撑、带号通量及held采样，首末相21个不同chart内部对。每族每层原guide与独立拟合各一完整逻辑报告，共24份；所有实际系数原字留runner并报长度/SHA。
 
@@ -40,16 +40,16 @@ panels-gram、panels-shape、open-gram、open-shape四独立进程。前两固�
 
 ## 全文身份
 
-|完整路径|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|results/R787-preloaded-long-wall-two-complete-caps-and-four-exact-returning-panels.md|35564|40e35918e6911ab8bf57e6f8f7439a991b51f3cecbcc76d351bae556ce304478|90b010a63030dfb1b373707ba3675a7c82b82079|
-|computations/r787-long-wall-complete-caps-full-physical-launch.json|11682|5c21c072365eacdda01b2c6316f050900e196094a01a6ac33c0a4666a6d0d73b|231d67df5876b669f436206fe2fefe482de742a1|
-|scripts/resume_20261126/r787_long_left_wall_and_complete_initial_disks.py|3174|5c42b69b926fb255562523656171fa7737b3a61e0e23fd34195ba36de5e0c65a|31bc27581944bb3af7e3663f04e27002b1e1537a|
-|scripts/resume_20261126/r787_preloaded_two_complete_caps_and_four_returning_meridians.py|6878|77ecaaefeadb6b4799024cf25092eb58152483c40f9b784356e59753f282eef6|234280d9bee57ed5dfcea7c0f45b5b7828e30855|
-|scripts/resume_20261126/r787_complete_material_graph_paths.py|4645|e5febed22b557160af3edb1f3c5a028a2580afab5cd7e8acf710856a98f03818|2d94c1515355481c12c6609f3dc0d1194249e1e3|
-|scripts/resume_20261126/r787_complete_cartesian_cap_basis_pullback.py|6831|510b81aec3487393b9f8b9d6fb82139f00738e333dcfcd904077ff7e36abc97f|294f7c830d8d9d3250f01fa1c7a1da5e2e25dbeb|
-|scripts/resume_20261126/solve_r787_preloaded_long_wall_full_physical_families.py|9776|86ad2bcd05d3b652e443b05555399b97c642b7b5956084e73d09ed5bce98b636|bfabb7ed4ac854e5c51fbcffddf05e26b4efd4c7|
-|scripts/resume_20261126/run_r787_preloaded_long_wall_whole_fits.py|14173|463c1d3c283c61c6746d2df5447c7529b6ee8d95f76de7f4bf06c476c299279b|697708d6aee33b28afc0f50837ed3d834c356636|
-|.github/workflows/visible-larger-r787-preloaded-long-wall-whole-fits.yml|5950|343a29a34282e2c38085b37b8c2b32578cf5079ec32b0312909a03017cd30927|e8a1a081651cdb090b699108748e4094f519ee64|
+完整路径|bytes|SHA256|Git blob
+-|-:|-|-
+results/R787-preloaded-long-wall-two-complete-caps-and-four-exact-returning-panels.md|35564|40e35918e6911ab8bf57e6f8f7439a991b51f3cecbcc76d351bae556ce304478|90b010a63030dfb1b373707ba3675a7c82b82079
+computations/r787-long-wall-complete-caps-full-physical-launch.json|11682|5c21c072365eacdda01b2c6316f050900e196094a01a6ac33c0a4666a6d0d73b|231d67df5876b669f436206fe2fefe482de742a1
+scripts/resume_20261126/r787_long_left_wall_and_complete_initial_disks.py|3174|5c42b69b926fb255562523656171fa7737b3a61e0e23fd34195ba36de5e0c65a|31bc27581944bb3af7e3663f04e27002b1e1537a
+scripts/resume_20261126/r787_preloaded_two_complete_caps_and_four_returning_meridians.py|6878|77ecaaefeadb6b4799024cf25092eb58152483c40f9b784356e59753f282eef6|234280d9bee57ed5dfcea7c0f45b5b7828e30855
+scripts/resume_20261126/r787_complete_material_graph_paths.py|4645|e5febed22b557160af3edb1f3c5a028a2580afab5cd7e8acf710856a98f03818|2d94c1515355481c12c6609f3dc0d1194249e1e3
+scripts/resume_20261126/r787_complete_cartesian_cap_basis_pullback.py|6831|510b81aec3487393b9f8b9d6fb82139f00738e333dcfcd904077ff7e36abc97f|294f7c830d8d9d3250f01fa1c7a1da5e2e25dbeb
+scripts/resume_20261126/solve_r787_preloaded_long_wall_full_physical_families.py|9776|86ad2bcd05d3b652e443b05555399b97c642b7b5956084e73d09ed5bce98b636|bfabb7ed4ac854e5c51fbcffddf05e26b4efd4c7
+scripts/resume_20261126/run_r787_preloaded_long_wall_whole_fits.py|14173|463c1d3c283c61c6746d2df5447c7529b6ee8d95f76de7f4bf06c476c299279b|697708d6aee33b28afc0f50837ed3d834c356636
+.github/workflows/visible-larger-r787-preloaded-long-wall-whole-fits.yml|5950|343a29a34282e2c38085b37b8c2b32578cf5079ec32b0312909a03017cd30927|e8a1a081651cdb090b699108748e4094f519ee64
 
 22个完整父的原路径/bytes/SHA256/Git与28源清单都在原交付，未用hash代源。本次云小文本发布不是git pull；全部README完成标准与原解算责任继续。

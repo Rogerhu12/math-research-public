@@ -105,11 +105,11 @@ $$
 
 它只调用已冻结 R641 代表胞源 `d0661f3d...` 一次。Python return observer 在该函数执行完毕后保留已算好的区间多项式局部变量；不改原算术、输入、原报告或正在运行的全域批处理。随后独立形成 (1) 的 $S$ 和 (4)–(7)。原完整 Gram 报告也作为仓库外附属文件保存，伴随报告记录其 SHA；无需另存任何数组或另跑求解器。
 
-| 计算 | 仓库外报告 | SHA256 |
-|---|---|---|
-| 458 / all | `parallel-model-pulse-lambda2-cell458.json` | `b4fd72a568ab3a7f9dea492ed9fed98b42e30a69b284433ac9f102acbb6a9ec6` |
-| 817 / before | `parallel-model-pulse-lambda2-cell817-before.json` | `231a4d44e61601470aad865756450900b0276fa197644b3560b2c5fe80dacd38` |
-| 817 / after | `parallel-model-pulse-lambda2-cell817-after.json` | `fa45627eea2d3bbf908b6a60a78406c360ada3c72a66fb75caf76979d717214e` |
+计算|仓库外报告|SHA256
+-|-|-
+458 / all|`parallel-model-pulse-lambda2-cell458.json`|`b4fd72a568ab3a7f9dea492ed9fed98b42e30a69b284433ac9f102acbb6a9ec6`
+817 / before|`parallel-model-pulse-lambda2-cell817-before.json`|`231a4d44e61601470aad865756450900b0276fa197644b3560b2c5fe80dacd38`
+817 / after|`parallel-model-pulse-lambda2-cell817-after.json`|`fa45627eea2d3bbf908b6a60a78406c360ada3c72a66fb75caf76979d717214e`
 
 读取字段名分别是 `lambda_minus_one_bound`、`lambda_s_bound`、`lambda_ss_bound`。after 片三界为 `1.6732386559085348e−12 / 8.942475274951117e−11 / 3.934682800953897e−7`；before 为 `1.670206238711441e−12 / 1.7896051171227986e−10 / 3.454575557585751e−5`，逐项取最大即为整胞 817 表值。
 

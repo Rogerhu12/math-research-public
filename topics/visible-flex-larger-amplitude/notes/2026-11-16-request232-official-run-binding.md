@@ -10,15 +10,15 @@ R551完整五件经公开仓库自身 Actions run43870855171/job133311337383 真
 
 ## 官方GET核实
 
-| 字段 | 实际值 |
-|---|---|
-| public repository | Rogerhu12/math-research-public |
-| actual run | [43870893094](https://github.com/Rogerhu12/math-research-public/actions/runs/43870893094) |
-| event / attempt | workflow_dispatch / 1 |
-| source head | 42492b0c728e260b3b1de8be79b4ab962259ad3e |
-| created / started | 2026-11-16T12:55:05Z |
-| workflow path | .github/workflows/visible-larger-public-live128-root-reused-projected-model-original-fullDN.yml |
-| compute job | 133311483693 |
+字段|实际值
+-|-
+public repository|Rogerhu12/math-research-public
+actual run|[43870893094](https://github.com/Rogerhu12/math-research-public/actions/runs/43870893094)
+event / attempt|workflow_dispatch / 1
+source head|42492b0c728e260b3b1de8be79b4ab962259ad3e
+created / started|2026-11-16T12:55:05Z
+workflow path|.github/workflows/visible-larger-public-live128-root-reused-projected-model-original-fullDN.yml
+compute job|133311483693
 
 root在12:55:49 UTC官方GET/jobs核实以上身份；当时step1–9 success、step10恢复原输入 in_progress，科学step11尚pending。amplitude随后13:00前后官方metadata见step1–10 success、step11原科学 in_progress；没有读取running科学日志，不能从step7/8成功补source必要正文或g++/owner/FD成功。
 

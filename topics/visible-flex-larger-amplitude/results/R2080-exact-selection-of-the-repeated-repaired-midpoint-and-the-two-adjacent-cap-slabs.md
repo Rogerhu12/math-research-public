@@ -6,10 +6,10 @@ The comparison restores both complete degree-14 R2052 control archives by SHA-25
 
 For each changed row replace just the $j=-1$ entry in its 21 radial groups by the exact R2052 dyadic value. Keep every radial vanishing-on-the-rim coefficient of the comparison function fixed. A change at clock 32 affects precisely the closed slabs [30,32] and [32,34]. On the two new full space-time slabs repeat the actual strict turning test of R2060 and the four physical disk region tests of R2068. The latter cover the four adjacent radial ranges including the infinite polar tail. Where both defining rows were identical no re-run of the unchanged inequalities was needed. The corrected jobs are configured to fail if an interior box remains open.
 
-| Corrected clock interval | Accepted disk leaves | Normalized Darboux margin | Squared slope gap | Projected turning margin |
-| --- | ---: | ---: | ---: | ---: |
-| 30–32 | 254141 | $>7.50\cdot10^{-8}$ | $>.02537$ | $>.19173$ |
-| 32–34 | 969111 | $>7.21\cdot10^{-9}$ | $>.03506$ | $>.21279$ |
+Corrected clock interval|Accepted disk leaves|Normalized Darboux margin|Squared slope gap|Projected turning margin
+-|-:|-:|-:|-:
+30–32|254141|$>7.50\cdot10^{-8}$|$>.02537$|$>.19173$
+32–34|969111|$>7.21\cdot10^{-9}$|$>.03506$|$>.21279$
 
 Both rim runs accepted all 2,048 time-angle boxes; every one of the eight corrected disk-region reports returned an empty unresolved list. This proves the exact global strict barriers and projected turning for the physical selection in both slabs. Applying the finite-regularity elliptic proof of R2068 and the unique solution gluing of R2072 gives the entire true R2052 Dirichlet disk trajectory. R2064 needed no new argument: its two neighborhoods start at clocks 24 and 40 and can be chosen within the two outermost slabs, where all defining rows agree. R2076 also uses section 1's actual values at clocks 30 and 32.
 

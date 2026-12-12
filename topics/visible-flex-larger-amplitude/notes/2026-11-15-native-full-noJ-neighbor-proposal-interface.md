@@ -12,10 +12,10 @@
 
 新增两个拟提交源，旧95四源不改：
 
-| 新源 | 字节数 | SHA-256 |
-|---|---:|---|
-| geometry_20261115_native_noj_neighbor_proposal.mjs | 8128 | 436cfde61ed98720f0e0802978dc4874c42eb42a0193e426b5c5e9e3e0261037 |
-| geometry_20261115_native_noj_neighbor_current576_solve.py | 22724 | c8c072e0d65567ba86e9fb72d3708ef5771c8b4ee475e9fcec611371cd447c79 |
+新源|字节数|SHA-256
+-|-:|-
+geometry_20261115_native_noj_neighbor_proposal.mjs|8128|436cfde61ed98720f0e0802978dc4874c42eb42a0193e426b5c5e9e3e0261037
+geometry_20261115_native_noj_neighbor_current576_solve.py|22724|c8c072e0d65567ba86e9fb72d3708ef5771c8b4ee475e9fcec611371cd447c79
 
 公开Actions中的命令：
 

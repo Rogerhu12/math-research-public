@@ -17,13 +17,13 @@ $$
 $$
 Choose the entries independently.
 
-| upper bound for $\lvert c_j\rvert$ | $G_j$ |
-|---|---|
-| $.16$ | $.352$ |
-| $.20$ | $.315$ |
-| $.25$ | $.268$ |
-| $.28$ | $.268$ |
-| $.31$ | $.208$ |
+upper bound for $\lvert c_j\rvert$|$G_j$
+-|-
+$.16$|$.352$
+$.20$|$.315$
+$.25$|$.268$
+$.28$|$.268$
+$.31$|$.208$
 
 In particular $|c_j|\le.28$ and $A\ge2.717$ give distance greater than $4.53$. Already $A\ge2.65$ suffices for $4.47$ at that tilt. At $|c_j|\le.16$, $A\ge2.74$ gives distance greater than $4.719$. With four alternating marks the bounds apply simultaneously to all adjacent pairs. If the corresponding near configuration is isometric, the intrinsic distances are preserved. Under a length comparison factor $B\ge1$ in both directions divide these lower bounds by $B$ for the same material endpoints.
 

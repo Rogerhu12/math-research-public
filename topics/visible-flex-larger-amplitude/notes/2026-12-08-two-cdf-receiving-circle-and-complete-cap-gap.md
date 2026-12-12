@@ -8,10 +8,10 @@ Append $-.4 S_{.405,.428}+.4 S_{.52,.65}$ to the soft metric. All controls, the 
 
 Run `node two_cdf_receiver.js 8192 3072` and `node two_cdf_receiver.js 16384 6144`. The file reads the analytic waist directly. With the optional final argument `rim`, the output includes the full circle of independent Cauchy/Cartesian data. The digests here omit that optional argument. They cover the V8 binary64 return serialized as `JSON.stringify(result)+"\n"`.
 
-| Full angular samples / radial RK4 steps | Terminal relative Cartesian Gram maximum | Maximum sampled Cartesian curvature | Minimum sampled R423 difference divided by $\sin h$ | Conformal Codazzi residuals | SHA-256 of stdout |
-|---|---:|---:|---:|---|---|
-|8192 / 3072|2.40456152989e-7|2.69886363789|.01523985237|3.2666e-4 / 2.0990e-4|865f2efd0995e553f1a0b8765e2e9839854efee68294dd28cf00ff30e7cd2a63|
-|16384 / 6144|2.36732689007e-9|2.69886364226|.01523669798|7.2559e-6 / 1.0879e-6|5c7570a12a0f25e97e9fb54b94c94ff1727e1b007cf89068b040b3bea6a9e248|
+Full angular samples / radial RK4 steps|Terminal relative Cartesian Gram maximum|Maximum sampled Cartesian curvature|Minimum sampled R423 difference divided by $\sin h$|Conformal Codazzi residuals|SHA-256 of stdout
+-|-:|-:|-:|-|-
+8192 / 3072|2.40456152989e-7|2.69886363789|.01523985237|3.2666e-4 / 2.0990e-4|865f2efd0995e553f1a0b8765e2e9839854efee68294dd28cf00ff30e7cd2a63
+16384 / 6144|2.36732689007e-9|2.69886364226|.01523669798|7.2559e-6 / 1.0879e-6|5c7570a12a0f25e97e9fb54b94c94ff1727e1b007cf89068b040b3bea6a9e248
 
 The shifts cover every integer angular increment through $\pi/2$, totaling 2048 and 4096 positive shifts. Each has spin winding 2 or 6. The minimum sampled spin-difference norm is 6.8451e-6 and 3.6754e-6 respectively. The maximum high-frequency angular-curvature coefficient in the last 20% of frequencies falls from 6.41e-9 to 5.58e-12. At 2048 midpoint panels the short-sector optical length is .89523697778, compared with its initial half-width .82843959.
 

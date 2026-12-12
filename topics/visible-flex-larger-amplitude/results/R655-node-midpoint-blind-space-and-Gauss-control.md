@@ -182,13 +182,13 @@ $\chi=0$ 于 $s\le S-\ell$，在末段为五次 smoothstep，并在 S 取 1；$\
 
 对每个不穿 piece 界的子区间、每个固定角度，有以下准确次数：
 
-| 对象 | 径向次数上界 | 平方积分所需 Gauss 点数 |
-|---|---:|---:|
-| quintic 残差 $q'$ | 4 | 5 |
-| 纯竖直扰动 $z'+\chi'\delta H$ | 4 | 5 |
-| 完整 $F_s=q_s+f'e_r+\chi'H e_z$ | 5 | 6 |
-| 完整 $F_\phi=q_\phi+f\rho e_\theta$ | 6 | 7 |
-| 完整 $F_{ss}$ | 4 | 5 |
+对象|径向次数上界|平方积分所需 Gauss 点数
+-|-:|-:
+quintic 残差 $q'$|4|5
+纯竖直扰动 $z'+\chi'\delta H$|4|5
+完整 $F_s=q_s+f'e_r+\chi'H e_z$|5|6
+完整 $F_\phi=q_\phi+f\rho e_\theta$|6|7
+完整 $F_{ss}$|4|5
 
 这些次数也适用于固定基点的完整参数方向导数：core 的 $\delta\rho,\delta\Theta$ 只是 s 无关的角系数，不能截去它们，但不会升高径向次数。于是 **默认每个 lift piece 用六点**，足以对完整 $F_s$ 和 $\delta F_s$ 使用 (9)，积分准确、上确界平方常数 36。$\chi=0$ 的片可节省为五点；统一六点是更简单的完整实现。
 

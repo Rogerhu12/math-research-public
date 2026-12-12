@@ -47,11 +47,11 @@ At quarter phase the two original opposite waist pairs are interchanged, giving 
 
 The reproducible candidate uses $H=1/256$ and $w=1/4194304$. The two authenticated originals are exactly those of R1311: step3 SHA256 `2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d` and shape4 SHA256 `2228f6f49b0cd472b9d6dd6f30416b88d619de726d5a3694a0df3b78708da11b`; the workflow independently verifies both original ZIPs and members.
 
-|Complete source|Bytes|SHA256|
-|---|---:|---|
-|computations/c9e73f4a_native_collar.py|6598|104df2e43a5ac817951d035e64e4e263fdd9a91500fcdf4754b320676fe4a3c9|
-|computations/c9e73f4a_native_collar_bound.py|6907|2713a673a7c470963dd0c5be45d6129db9207dc89ec9fcb1973b58382c68fe27|
-|.github/workflows/visible-larger-c9e73f4a-true-collar.yml|3911|9ee5c2f6cb3f7e6a79b73e3a82fe44d871bff7dd22b333ad04c306f9778621f1|
+Complete source|Bytes|SHA256
+-|-:|-
+computations/c9e73f4a_native_collar.py|6598|104df2e43a5ac817951d035e64e4e263fdd9a91500fcdf4754b320676fe4a3c9
+computations/c9e73f4a_native_collar_bound.py|6907|2713a673a7c470963dd0c5be45d6129db9207dc89ec9fcb1973b58382c68fe27
+.github/workflows/visible-larger-c9e73f4a-true-collar.yml|3911|9ee5c2f6cb3f7e6a79b73e3a82fe44d871bff7dd22b333ad04c306f9778621f1
 
 The entry is `python computations/c9e73f4a_native_collar_bound.py step3.json shape4.json out/geometry`. It generates seven complete exact rational polynomial/Fourier pieces, canonical 724701B SHA256 `10f7c47a9aa767fee2e32ff3d6d15bbb9ca6daa513f2af03a38dff38cdfc136f`. This generated array belongs in the Actions artifact. It is not another approximate inverse of the old curve. The two moment identities and literal cylinder are checked as exact coefficient identities.
 
@@ -59,12 +59,12 @@ The root read the full local enclosure and reviewed both sources. The completed 
 
 Let $n=X_u\times X_t$, and let $E,F,G=C|n|(\langle X_t,X_t\rangle,\langle X_t,X_u\rangle,\langle X_u,X_u\rangle)$ and $e,f,g=(\langle n,X_{tt}\rangle,\langle n,X_{tu}\rangle,\langle n,X_{uu}\rangle)$. On every replacement piece the outward certificate gives:
 
-|Exact inequality audited|Conservative strict lower bound|
-|---|---:|
-|$E+e$|17.69464|
-|$(E+e)(G+g)-(F+f)^2$|.0002270334|
-|$E-e$|.00001102799|
-|$(E-e)(G-g)-(F-f)^2$|.00006711846|
+Exact inequality audited|Conservative strict lower bound
+-|-:
+$E+e$|17.69464
+$(E+e)(G+g)-(F+f)^2$|.0002270334
+$E-e$|.00001102799
+$(E-e)(G-g)-(F-f)^2$|.00006711846
 |$(2.566299/2)^2-|X|^2$|.4085635|
 |$|n|\langle A_0X,n\rangle-R\langle A_0n,n\rangle-.0023|n|^2$|1.5879166|
 |$x_t$|2.65433425|

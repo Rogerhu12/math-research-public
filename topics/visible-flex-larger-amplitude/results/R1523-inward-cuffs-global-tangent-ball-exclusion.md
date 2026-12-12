@@ -94,12 +94,12 @@ Since $7389>(171/2)^2$, the last quantity is less than $21/213<0.099$. The proof
 
 The original producer is cf0e4564038d8aca7f9e19e842645450b558be25. Its full return is 2ce96cd26c852d184e2f05b1d79fdb8203fa6f6c. The four selected inputs have cuff sign $-1$. The following rational bounds follow directly from their literal parameter values; the gap is much larger than their printed last digit.
 
-| Input order | $1000r_c>$ | $1000b<$ | $1000(4r_c-15b)>$ |
-|---|---:|---:|---:|
-| 1 | 1458 | 383 | 87 |
-| 2 | 1395 | 356 | 240 |
-| 3 | 1416 | 360 | 264 |
-| 4 | 1436 | 368 | 224 |
+Input order|$1000r_c>$|$1000b<$|$1000(4r_c-15b)>$
+-|-:|-:|-:
+1|1458|383|87
+2|1395|356|240
+3|1416|360|264
+4|1436|368|224
 
 Thus all four have $r_c/b>15/4$. No numerical integration or additional scientific run is used in (1). The follow-on shoulder producer d20b982f456b6bb77cc561102bb81e53eccc702e was prepared but never started; no unfinished scientific budget is reclassified as a completed failure.
 

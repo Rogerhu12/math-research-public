@@ -64,12 +64,12 @@ $$
 $$
 The four tangent centres for radius $R$ are enclosed as follows.
 
-| Centre | First coordinate | Second coordinate | Height |
-|---|---:|---:|---:|
-| $U_P$ | $[.8657,.8659]$ | $[-.8340,-.8337]$ | $[.2937,.2948]$ |
-| $V_P$ | $[.8657,.8659]$ | $[-.8340,-.8337]$ | $[.8657,.8668]$ |
-| $U_Q$ | $[-.2521,-.2517]$ | $[-1.0125,-1.0121]$ | $[.2929,.2933]$ |
-| $V_Q$ | $[-.412,-.410]$ | $[-1.290,-1.287]$ | $[.767,.770]$ |
+Centre|First coordinate|Second coordinate|Height
+-|-:|-:|-:
+$U_P$|$[.8657,.8659]$|$[-.8340,-.8337]$|$[.2937,.2948]$
+$V_P$|$[.8657,.8659]$|$[-.8340,-.8337]$|$[.8657,.8668]$
+$U_Q$|$[-.2521,-.2517]$|$[-1.0125,-1.0121]$|$[.2929,.2933]$
+$V_Q$|$[-.412,-.410]$|$[-1.290,-1.287]$|$[.767,.770]$
 
 Here are details for checking the intervals. Use $2/3.45\le Z_*\le2/3.45+.001$. At $Q$ the bend angle is $\beta=3.45(.74-.0005)$ by the symmetric ramp. In the local frame of the preceding arm the first coordinate and height of $U_Q$ are
 $$

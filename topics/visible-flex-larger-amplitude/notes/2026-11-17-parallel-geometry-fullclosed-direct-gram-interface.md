@@ -27,17 +27,17 @@ L Y(1.03)=L y_{\rm ref}(1.03).\tag{1}
 
 依赖身份如下；报告／warm 中还保存完整标量定义和原输入身份。
 
-| 对象 | SHA256 |
-|---|---|
-| `scripts/parallel_20261117_implicit_frenet_newton.py` | `5b965b9c4f9979a5b8dcc38661de027570d04d55aceb86de0dc7b1217fb03aac` |
-| 实际 scratch `parallel-hold-short-bvp-prepared-source.py` | `30a899fd199092197f5cd7dd7c2c1f0f09652e13e267016554a14907d6b55c92` |
-| `scripts/parallel_20261117_hold_short_bvp_generate.py` | `b796d6ce10f547eee361714dba4d210925e16bfff92c5e1b33bcec2320f117b5` |
-| 其冻结 base prepare | `fe6bbefb8cc0411ab6018376b6fde6c957acbe4f57bb24c4a10ce7acecdc9104` |
-| `parallel-hold-m160-short-bvp-warm.json.gz` | `1662ee34a820776570c7535ee5735812d7e7a27822901849c211a89992629057` |
-| `parallel-hold-m160-short-bvp-prepare.json` | `88766cbbd645253bbcf5df490ed307fc2060698b2f8e1fbebb1fd43ad4433ef1` |
-| 真界面输入 | `a425e38ed4caeebf4d1f96629721c2ba1f54d72eef863ac278e7fb64f0327ba8` |
-| Hold 源 `scripts/parallel_20261117_negative_hold_profile_ivp.py` | `ed6ea7d6590775767be9944d9aa305e93e8f054297648757b70e5aef962295a1` |
-| 移动 Schur helper | `426635e625e3f80b2b7eea238df1a7f9ac9285fafa5f87a79fd0e2c3d645cd6b` |
+对象|SHA256
+-|-
+`scripts/parallel_20261117_implicit_frenet_newton.py`|`5b965b9c4f9979a5b8dcc38661de027570d04d55aceb86de0dc7b1217fb03aac`
+实际 scratch `parallel-hold-short-bvp-prepared-source.py`|`30a899fd199092197f5cd7dd7c2c1f0f09652e13e267016554a14907d6b55c92`
+`scripts/parallel_20261117_hold_short_bvp_generate.py`|`b796d6ce10f547eee361714dba4d210925e16bfff92c5e1b33bcec2320f117b5`
+其冻结 base prepare|`fe6bbefb8cc0411ab6018376b6fde6c957acbe4f57bb24c4a10ce7acecdc9104`
+`parallel-hold-m160-short-bvp-warm.json.gz`|`1662ee34a820776570c7535ee5735812d7e7a27822901849c211a89992629057`
+`parallel-hold-m160-short-bvp-prepare.json`|`88766cbbd645253bbcf5df490ed307fc2060698b2f8e1fbebb1fd43ad4433ef1`
+真界面输入|`a425e38ed4caeebf4d1f96629721c2ba1f54d72eef863ac278e7fb64f0327ba8`
+Hold 源 `scripts/parallel_20261117_negative_hold_profile_ivp.py`|`ed6ea7d6590775767be9944d9aa305e93e8f054297648757b70e5aef962295a1`
+移动 Schur helper|`426635e625e3f80b2b7eea238df1a7f9ac9285fafa5f87a79fd0e2c3d645cd6b`
 
 ## 2. 消费已有结论与同一个固定 g
 

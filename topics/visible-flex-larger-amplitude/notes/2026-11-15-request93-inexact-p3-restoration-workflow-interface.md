@@ -4,11 +4,11 @@
 
 ## 1. 源、请求及唯一触发
 
-| 仓库目标 | bytes | SHA256 |
-|---|---:|---|
-| `computations/geometry_20261115_small_core_inexact_p3_restoration.py` | 45133 | `ce93a364f8423c89e9e696e1e2c96662b61c6daaf225bd51c44fcd572e05654e` |
-| `.github/workflows/visible-larger-public-small-core-resonance.yml` | 20198 | `6872ff02d77a40478057989f72549ce7fff4ec4ae14ed9f4fc3f9a3309a350f4` |
-| `computations/public-small-core-resonance-request.json` | 19846 | `9a5f4f3fb275bc4ce9440a0d48fd962e75a275ed3e3508c5805d97b64e57b6d4` |
+仓库目标|bytes|SHA256
+-|-:|-
+`computations/geometry_20261115_small_core_inexact_p3_restoration.py`|45133|`ce93a364f8423c89e9e696e1e2c96662b61c6daaf225bd51c44fcd572e05654e`
+`.github/workflows/visible-larger-public-small-core-resonance.yml`|20198|`6872ff02d77a40478057989f72549ce7fff4ec4ae14ed9f4fc3f9a3309a350f4`
+`computations/public-small-core-resonance-request.json`|19846|`9a5f4f3fb275bc4ce9440a0d48fd962e75a275ed3e3508c5805d97b64e57b6d4`
 
 唯一push触发仍是main上的 `topics/visible-flex-larger-amplitude/computations/public-small-core-resonance-request.json`；沿用smallcoreresonance job/concurrency且cancel-in-progress=false。不另dispatch、不加平行数值lane、不改别的课题。原71个source pin逐字节保留，仅添本独立新源，合计72；源自身直接校验十二个既有文件并连自身记录十三个身份。
 

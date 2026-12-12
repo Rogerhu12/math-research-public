@@ -29,13 +29,13 @@ The common endpoint metric g is P-invariant. The endpoint images are congruent u
 
 All four original radial pieces finished, with no shortened budget or unresolved box. The[complete proof and original returns](../notes/2026-12-09-mirror-pair-complete-four-part-geometry.json) contains their full terminal scalars, source identities, actual pull and instruction comparisons.
 
-|Taylor-cell range|Visited boxes|Accepted leaves|Unknown|Greatest extra depth|
-|---|---:|---:|---:|---:|
-|0–85|32640|32640|0|0|
-|85–169|78080|55168|0|7|
-|169–253|561192|296724|0|12|
-|253–337|604520|318388|0|16|
-|Total|1276432|702920|0||
+Taylor-cell range|Visited boxes|Accepted leaves|Unknown|Greatest extra depth
+-|-:|-:|-:|-:
+0–85|32640|32640|0|0
+85–169|78080|55168|0|7
+169–253|561192|296724|0|12
+253–337|604520|318388|0|16
+Total|1276432|702920|0|
 
 These use all337 original regular-mode Taylor cells, Q=12, four initial time cells and permitted extra depth24. All six final lower margins in every piece are strictly positive. The kernel verifies the actual full-sphere and all-time position bound |F_t|<1.53/2, focal positivity at both offsets±.153, and weighted outward support with the full rotated physical normal. Its positive diagonal Q interpolates from(.54,1.95,.51) to the first-two-coordinate interchange.
 
@@ -85,12 +85,12 @@ In northern material coordinates y=1-w and u=tan((q-j*pi/2)/2), take four disjoi
 y in[3/4,7/8],u in[11/64,11/16],j=0,1,2,3.
 Their interior points (13/16,13/32) have the following strict upper bounds for K+7; their entire boundaries have the indicated strict positive lower bounds. These are directed enclosures, not a grid test.
 
-|Disk|Center upper bound|Whole boundary lower bound|Visits/leaves|Unknown|
-|---|---:|---:|---:|---:|
-|0|-.5127742727036154|.013283768873673161|206/136|0|
-|1|-.4769306251520142|.003323060074186347|200/133|0|
-|2|-.1622108286006684|.01505857738305282|182/124|0|
-|3|-.47888328424690224|.020191576806244553|202/134|0|
+Disk|Center upper bound|Whole boundary lower bound|Visits/leaves|Unknown
+-|-:|-:|-:|-:
+0|-.5127742727036154|.013283768873673161|206/136|0
+1|-.4769306251520142|.003323060074186347|200/133|0
+2|-.1622108286006684|.01505857738305282|182/124|0
+3|-.47888328424690224|.020191576806244553|202/134|0
 
 The original complete budget used790 visits,527 leaves,maximum depth6,zero unknown. The regular-frame formula is K=(l*n-m*m)/D^2 with D=|F_1 cross F_2|^2 and l,m,n contracted against the unnormalized normal. The parent already encloses D>0. Tangential connection terms have zero normal contraction.
 

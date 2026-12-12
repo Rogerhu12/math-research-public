@@ -8,14 +8,14 @@
 
 The selected native physical word is15304B, SHA-256 `660754e290ff179d0b94af1a72a3883b8070160703d791aa8a10007b01f8cc18`. It is distinct from the earlier15305B V8 word. No coefficients, initial metric or qualification are transferred between them. All derived arrays stayed in the job's temporary directory; none is added to Git here.
 
-|Cold stage|UTC return|stdout bytes|stdout SHA-256|
-|---|---|---:|---|
-|receiver|10:30:36|1333|171b053ba2cfa4e3efae3f4e9c5d1bb53605c12611aa15fd48a0188864290a2c|
-|gauss|10:30:41|485|3397734e1162e998012bc5f4cf32e6c73a28d223b237cf0c402a9105baa7144c|
-|weak|10:30:51|330|e95a0867ea8389cf293152f00f6eebc386b69d3082d22326f4b9d9f1f4b256b0|
-|two_collars|10:31:06|9568|cd1c832afe5deb8bf9cba1d6fe63db985ddef73851cf3d285910773bf191d116|
-|material_chart|10:31:11|4881|bf3cfbcf86897754021bca3dead4135d67ac7656c5fe433baebd1ceabe20ee01|
-|selected|10:31:26|5276|01c3c8f1416b3a39be0a44c4c05792af022170706e0f6c169c14e86b2d534826|
+Cold stage|UTC return|stdout bytes|stdout SHA-256
+-|-|-:|-
+receiver|10:30:36|1333|171b053ba2cfa4e3efae3f4e9c5d1bb53605c12611aa15fd48a0188864290a2c
+gauss|10:30:41|485|3397734e1162e998012bc5f4cf32e6c73a28d223b237cf0c402a9105baa7144c
+weak|10:30:51|330|e95a0867ea8389cf293152f00f6eebc386b69d3082d22326f4b9d9f1f4b256b0
+two_collars|10:31:06|9568|cd1c832afe5deb8bf9cba1d6fe63db985ddef73851cf3d285910773bf191d116
+material_chart|10:31:11|4881|bf3cfbcf86897754021bca3dead4135d67ac7656c5fe433baebd1ceabe20ee01
+selected|10:31:26|5276|01c3c8f1416b3a39be0a44c4c05792af022170706e0f6c169c14e86b2d534826
 
 The original material-chart10 iterations ended at maximum.0423872572. The selected12 iterations ended at sampledCD9.9368081883 and maximum Gram.04457579236. These stages are prerequisites, not successful final films.
 
@@ -23,15 +23,15 @@ The original material-chart10 iterations ended at maximum.0423872572. The select
 
 The entry `c3_guarded_mother_recovery.js` under `computations/reverse_6b811939/` first runs the unchanged8-step mother design at N44/Q32/arc80 and its five specified support sites. All eight accepted steps were returned. The dense seven-ray audit then uses all amplitudes0,.15,.30,.45,.60,.80,1; Q48, every original knot and midpoint,120 diameter rows and arc96. It evaluates930 radial stations and36224 diameter-cloud points per amplitude.
 
-|Amplitude|Sampled CD|Sampled material ratio|Shoulder support|
-|---:|---:|---:|---:|
-|0|9.88101136066|.202159459997|.591125370909|
-|.15|9.92711121327|.202240876273|.613957230312|
-|.30|9.97555632439|.202275049253|.636877330243|
-|.45|10.0248572355|.202300291766|.637971539012|
-|.60|10.0757724266|.202320789880|.624042823592|
-|.80|10.1434084702|.202341900331|.601201526353|
-|1|10.2107510359|.202355789328|.575236530461|
+Amplitude|Sampled CD|Sampled material ratio|Shoulder support
+-:|-:|-:|-:
+0|9.88101136066|.202159459997|.591125370909
+.15|9.92711121327|.202240876273|.613957230312
+.30|9.97555632439|.202275049253|.636877330243
+.45|10.0248572355|.202300291766|.637971539012
+.60|10.0757724266|.202320789880|.624042823592
+.80|10.1434084702|.202341900331|.601201526353
+1|10.2107510359|.202355789328|.575236530461
 
 The strongest original designed word therefore fails the denser curvature screen. It was not silently used as a parent.
 

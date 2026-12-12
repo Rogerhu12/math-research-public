@@ -17,8 +17,8 @@ The two time denominators and the independent three-variable norming argument ar
 
 On the Cartesian difference of the two regular derivatives evaluate the $2\times3$ operator norm as the square root of the larger eigenvalue of the $2\times2$ Gram matrix. For norming apply the scalar trigonometric inequality to every fixed pair of unit source and target test vectors and then maximize. The pretabulated radial derivatives use 320-bit Arb, rounded only after a check of absolute error $<10^{-13}(1+|\text{entry}|)$. For the angular factors the allowance remains $2\cdot10^{-15}$. The full Euclidean matrix comparison uses the nodal absolute-product bounds, maximum checked table magnitude, fewer than 256 terms per contraction, and the explicit $10^{-10}(1+\text{maximum basis})(1+\text{nodal absolute mass})$ grid enlargement. The R2151 shoulder seam first-derivative allowance is added after norming. The independent grid operator maxima before enlargement were $.00207197317$ and $.00744285653$ respectively.
 
-| Whole-time operator | Strict upper bound |
-|---|---:|
+Whole-time operator|Strict upper bound
+-|-:
 | $\|D(F-P)\|_{\rm op}$ in shoulder coordinates | .002372073 |
 | $\|D(F-P)\|_{\rm op}$ in flat polar coordinates | .008519443 |
 

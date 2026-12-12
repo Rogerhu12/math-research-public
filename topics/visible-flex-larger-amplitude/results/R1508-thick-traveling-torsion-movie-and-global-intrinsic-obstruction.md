@@ -40,11 +40,11 @@ The fixed-point certificate treats both end times with N=65536,80-bit arithmetic
 
 The original integer return, with quantum Q=2^80, gives
 
-| Quantity | Exact returned integer divided by Q | Strict decimal consequence |
-|---|---|---|
-|Initial diameter upper bound|11540663168651738226079194/Q|D0<9.547|
-|Final physical tip-chord lower bound|14859596860174275512751220/Q|L1>12.291|
-|Half the increase in the labeled tip chord|2553676478267534728503821/Q|delta_material>2.112|
+Quantity|Exact returned integer divided by Q|Strict decimal consequence
+-|-|-
+Initial diameter upper bound|11540663168651738226079194/Q|D0<9.547
+Final physical tip-chord lower bound|14859596860174275512751220/Q|L1>12.291
+Half the increase in the labeled tip chord|2553676478267534728503821/Q|delta_material>2.112
 
 All intermediate frame, position and raw-chord integers are retained in the full receipt. The [small exact consequence checker](../scripts/r1508/check-original-scalar-consequences.js) only cross-multiplies those original integers; it does not repeat the original spatial calculation.
 

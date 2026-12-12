@@ -22,13 +22,13 @@ TypeError: dict() got multiple values for keyword argument 'sign'
 
 旧 helper d069、screen d9cd、完整 driver ae6、launcher 与 reader 全部保留。新 mean 路径使用独立 `_v2.py` 文件和独立 report/command/summary schema，严格 reader 绑定完整新 body，不能把旧 binder 头当作新实现的归因。
 
-|完整源|Bytes|SHA256|
-|---|---:|---|
-|held_amplitude_inequalities_v2.py|28895|d494f92a3d212c40c8b602588c8cfe74f01ff332f116992ffca6469b3978ad8e|
-|held_amplitude_screen_v2.py|10310|e6be35e97702e4185f29fb8f9b7c326fd62083cb4027880956aacdf8b0ba296f|
-|fullclosed_mean_metric_amplitude_qp_v2.py|68941|970f03adc4b11a85f13de9e9d13dcbcb7fef0dce4ab79c0d17b62bd0ed34c775|
-|launch_mean_metric_amplitude_actions_v2.py|12627|010aeb981fe1c4f17f31d6bb6af831cd1879ca696d79c2cb9e87a6883d8ecd25|
-|read_amplitude_design_report_v2.py|10204|b5b757f23fb82608ffcd9d6b379bee6547c689d5465e5cc4f79af7f0b5ff43ff|
+完整源|Bytes|SHA256
+-|-:|-
+held_amplitude_inequalities_v2.py|28895|d494f92a3d212c40c8b602588c8cfe74f01ff332f116992ffca6469b3978ad8e
+held_amplitude_screen_v2.py|10310|e6be35e97702e4185f29fb8f9b7c326fd62083cb4027880956aacdf8b0ba296f
+fullclosed_mean_metric_amplitude_qp_v2.py|68941|970f03adc4b11a85f13de9e9d13dcbcb7fef0dce4ab79c0d17b62bd0ed34c775
+launch_mean_metric_amplitude_actions_v2.py|12627|010aeb981fe1c4f17f31d6bb6af831cd1879ca696d79c2cb9e87a6883d8ecd25
+read_amplitude_design_report_v2.py|10204|b5b757f23fb82608ffcd9d6b379bee6547c689d5465e5cc4f79af7f0b5ff43ff
 
 新完整 driver 的科学主体仍是原 R688 full mean PCG 与完整幅度约束；变化仅为新 helper/screen 的 source 绑定、独立报告版本及明确修复说明。R688 coarse J/J*、全部原变量、H² 母范数、正权观测、原 C prefix、全部永久位置和真实 trial 筛选均保持原定义。screen 的变化只在绑定 v2 helper 及身份版本；没有添加自动 fixture 或额外验收门。
 
@@ -48,12 +48,12 @@ TypeError: dict() got multiple values for keyword argument 'sign'
 
 尚未刊的四个 fixed-amplitude 文件同步改为 v2 helper/screen 默认路径及字节身份；完整 frozen target、fixed K00 coarse Gram、全部均值行、同父测度精化比较与实际当前 core 的 p 依赖不变。
 
-|完整源|Bytes|SHA256|
-|---|---:|---|
-|fullclosed_frozen_metric_amplitude_qp.py|73253|859ceb836378c3140a0d27877987f3d06546aae2baee0ef316403d3f332d911b|
-|launch_frozen_metric_amplitude_actions.py|19620|d73ec177827fd420153dd95ceafbc3601eeb0af6e3b0c89b7b2d372c021e41e1|
-|refine_frozen_metric_amplitude_actions.py|16270|f5d2caaab5b73483c2f09cda8321854f9f39d06c7e28bcf4670f589438751fee|
-|read_frozen_amplitude_report.py|10920|f119d9960a0e6de381b6a7ab93581a1dd785db258a6b7cd2a72546ea62c979af|
+完整源|Bytes|SHA256
+-|-:|-
+fullclosed_frozen_metric_amplitude_qp.py|73253|859ceb836378c3140a0d27877987f3d06546aae2baee0ef316403d3f332d911b
+launch_frozen_metric_amplitude_actions.py|19620|d73ec177827fd420153dd95ceafbc3601eeb0af6e3b0c89b7b2d372c021e41e1
+refine_frozen_metric_amplitude_actions.py|16270|f5d2caaab5b73483c2f09cda8321854f9f39d06c7e28bcf4670f589438751fee
+read_frozen_amplitude_report.py|10920|f119d9960a0e6de381b6a7ab93581a1dd785db258a6b7cd2a72546ea62c979af
 
 这不是对任何已刊 fixed-amplitude 身份的改写；当前没有该固定目标分支的科学运行。原 frozen wrapper `9d6440ab…`、fixed coarse helper `a531818d…` 与原基准 fixed driver均不受此记录接口修复影响。
 

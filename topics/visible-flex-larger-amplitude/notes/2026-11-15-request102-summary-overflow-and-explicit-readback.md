@@ -4,13 +4,13 @@
 
 首读回 [run43680444618](https://github.com/Rogerhu12/math-research-public/actions/runs/43680444618)，source854add3304e88b9d9262a15d9df72de8cd849b9b、job132709690650。原809042943B ZIP的size/SHA通过，五主要文件全部完整读取并按各成员CRC/原SHA记录。随后摘要474627B超90000B限制，SHA4a8049875734771ada1771ac0ca349cd62b7df03edbab8ad311883406d0d2a9c；未输出这份大摘要，未截去trial，未重算科学。
 
-| 原文件 | 原字节数 | SHA256 |
-|---|---:|---|
-| model-000.json | 736781 | e2957f2d413653ea08c7f893f7cc3584c05450ff2ccb8c761d8109cfef1dfa6a |
-| driver-status.json | 3379453 | b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff |
-| condensed-QP-summary.json | 121691 | a898e81af8f915b55c2db1607a775c28a89eaae1e782735fb133183c8963ec07 |
-| response-check.json | 2648609 | b41e3f6d66f7d7a5bb0b4e6a6e0de56a1fc07c7c648044a86e5d012ea8b99385 |
-| warm-001.json.gz | 4927052 | b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67 |
+原文件|原字节数|SHA256
+-|-:|-
+model-000.json|736781|e2957f2d413653ea08c7f893f7cc3584c05450ff2ccb8c761d8109cfef1dfa6a
+driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff
+condensed-QP-summary.json|121691|a898e81af8f915b55c2db1607a775c28a89eaae1e782735fb133183c8963ec07
+response-check.json|2648609|b41e3f6d66f7d7a5bb0b4e6a6e0de56a1fc07c7c648044a86e5d012ea8b99385
+warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67
 
 warm解码后14864483B，SHAa09ebdf16eae595e16694fe2b3443d0364f5319bb3a5e1a711ed123ace0bff30。上述是reader实际原日志，不冒其他ZIP数组载荷已审。完整原科学身份/参数与第一次读取接口见[102原接口](2026-11-15-request102-existing98-scalar-readback.md)。
 

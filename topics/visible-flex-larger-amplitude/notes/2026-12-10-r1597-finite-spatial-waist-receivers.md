@@ -19,12 +19,12 @@ where $Z$ is downward distance. The diagnostic $\Delta$ is the absolute differen
 
 Python 3.12, numpy 2.2.6, scipy 1.15.3. [Initial designs](../scripts/r1597/inputs.py), SPATIAL_COST 0–5, five seeds each with three successive allocations (90 returns), prepare the odd mode-two shooting branch. [Nonlinear problem](../scripts/r1597/receiver.py), ROTATORY_DISK 0–5, takes the corresponding parent archive as parent.zip, in order seeds 2,0,3,3,3,2 at allocation 11. To use locally regenerated archives, replace the transport byte counts and ZIP checksums in the receiver. Both the full angular equations and the physical meridians enter the design. The direct attempts start at $W=.021$. Words 2 and 5 failed that first Newton correction. The others advanced through $J=8,12,16$; the last saved designs and their separate finer radial and angular checks follow. The error column is the larger pointwise defect of the two first order mass equations, not a Gram error.
 
-|word|$W$|$\Delta$|$D_a$|$\Delta/D_a$|radius mismatch|angle mismatch|held error|held min p|held max curvature magnitude|
-|---|---|---|---|---|---|---|---|---|---|
-|0|0.686119|0.241193|2.63396|0.0915705|0.000287919|-0.000839372|1.74044|0.150250|8.41505|
-|1|0.707385|0.246196|2.66605|0.0923446|-0.00305677|0.00588871|11.7689|-0.0922552|472.695|
-|3|0.737203|0.263164|2.75531|0.0955116|0.00362653|-0.00238951|11.4049|-0.162266|10945.9|
-|4|0.739808|0.261681|2.72880|0.0958959|-0.00231477|0.00177792|9.14674|0.0256240|45.2873|
+word|$W$|$\Delta$|$D_a$|$\Delta/D_a$|radius mismatch|angle mismatch|held error|held min p|held max curvature magnitude
+-|-|-|-|-|-|-|-|-|-
+0|0.686119|0.241193|2.63396|0.0915705|0.000287919|-0.000839372|1.74044|0.150250|8.41505
+1|0.707385|0.246196|2.66605|0.0923446|-0.00305677|0.00588871|11.7689|-0.0922552|472.695
+3|0.737203|0.263164|2.75531|0.0955116|0.00362653|-0.00238951|11.4049|-0.162266|10945.9
+4|0.739808|0.261681|2.72880|0.0958959|-0.00231477|0.00177792|9.14674|0.0256240|45.2873
 
 Two held grids already see negative inverse curvature. Even word 0 with positive sampled inverse curvature has large equation defect, poor height gain and excessive curvature cost. None gives a valid closed receiver. Failure of this allocation is not a general bound on other nonplanar solutions.
 

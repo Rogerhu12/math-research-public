@@ -6,13 +6,13 @@
 
 以下已读源码已逐项用公开提交 `763f5d841ac86548aca689fd0154ce31875b5dd9` 的 Git tree blob OID 核对，全部与本地已读原字节及下列 SHA256 一致。此次只读 tree metadata，未取科学 payload。旧源全部保持不变。
 
-|实际层|入口及源 SHA256|实际职责|
-|---|---|---|
-|闭场编排|`geometry_20261114_full_dn_closed_followup.py`，`54079bcdd1d8ddc2b9321d940b9b43f3448f3a5cab11444df649bf16d2365634`|`build` 消费自己的真实 full-DN/尾输入；`measure` 把显式同场 envelope 传给原 cover，再独立运行 held。|
-|共享 B 加载|`geometry_20261114_shared_background_continuous_cover.py`，`fc5bbb6762cf589a8ab6096c066bdd1bbad17c516954a43c4a40496445e9a5fb`|通过 `load_shared_bundle` 绑定新几何；没有改变原空间门。|
-|完整场中心/法向|`geometry_20261114_full_state_continuous_cover.py`，`c39012655f36f652bacdbc39087c6934f03e6fde721830785fb0636930ceabe6`|用完整 SavedPrefix、材料角、实际尾、原 mean/SE2 重读中心与法向。连续误差预算仍是输入。|
-|实际 R241 budget|`geometry_20261114_continuous_cover_budget_v3.py`，`3362fc35c09b98a8feb10706f2b126c9bc45e7d45a4294c928b4b72e59d2c7a1`|对**去掉固定 marker 的静态闭面**验证空间块，再用 R24 支付 marker 扰动。|
-|整像位置包|`geometry_20261114_held_hausdorff_cover.py`，`3ba8a0d02266d2b057862c0741dc0a6f65c1276514adab8e403852d69a55809c`|保存全部活动位置块和两个完整固定帽的 disk/height 包围，供真正整像 held 下界。|
+实际层|入口及源 SHA256|实际职责
+-|-|-
+闭场编排|`geometry_20261114_full_dn_closed_followup.py`，`54079bcdd1d8ddc2b9321d940b9b43f3448f3a5cab11444df649bf16d2365634`|`build` 消费自己的真实 full-DN/尾输入；`measure` 把显式同场 envelope 传给原 cover，再独立运行 held。
+共享 B 加载|`geometry_20261114_shared_background_continuous_cover.py`，`fc5bbb6762cf589a8ab6096c066bdd1bbad17c516954a43c4a40496445e9a5fb`|通过 `load_shared_bundle` 绑定新几何；没有改变原空间门。
+完整场中心/法向|`geometry_20261114_full_state_continuous_cover.py`，`c39012655f36f652bacdbc39087c6934f03e6fde721830785fb0636930ceabe6`|用完整 SavedPrefix、材料角、实际尾、原 mean/SE2 重读中心与法向。连续误差预算仍是输入。
+实际 R241 budget|`geometry_20261114_continuous_cover_budget_v3.py`，`3362fc35c09b98a8feb10706f2b126c9bc45e7d45a4294c928b4b72e59d2c7a1`|对**去掉固定 marker 的静态闭面**验证空间块，再用 R24 支付 marker 扰动。
+整像位置包|`geometry_20261114_held_hausdorff_cover.py`，`3ba8a0d02266d2b057862c0741dc0a6f65c1276514adab8e403852d69a55809c`|保存全部活动位置块和两个完整固定帽的 disk/height 包围，供真正整像 held 下界。
 
 v3 的 `main` 先计算 `target_tau=.03*marked_D_upper`，再从 R24 的 height/gradient/Hessian/support-separation 预算计算 `base_tau`。随后其全部 spatial pairs 都是 **static base** 的点对，最后报告 `entire_phase_circle_reduced_to_static_base=True`。这两个 tau 有不同职责，不能把其中一个替成另一个，或为了让 R281 通过而改变它们。
 
@@ -24,14 +24,14 @@ v3 的 `main` 先计算 `target_tau=.03*marked_D_upper`，再从 R24 的 height/
 
 `write_position_cover` 导出 `finite-closed-active-position-cover-v1`。其 NPZ 只有 `centers`、`enclosures`、`source_vertex_indices`；另有共同 axis、全部活动覆盖声明、完整两帽的平面 disk 与 marker-height 包围、同场 bundle SHA。
 
-|R281/完整 mixed 责任所需|当前实际已给|当前确切未给|
-|---|---|---|
-|同一几何身份|plan/assembly/shared-B/mean/SE2/原 target metric 绑定|没有实际 accepted full-native/full-DN 场，不能用失败状态补造。|
-|活动位置球|全部活动中心、数值 enclosure、来源索引|其连续有效性及求值/舍入上界没有由当前源码导出为严格证书。|
-|活动单位法向球|运行时有中心 normal 和 projector-cone 数值|位置包不保存 normal、正常量球 radius 或完整选向依据；projector 的 sine 不能不加说明地改标 Euclidean normal radius。|
-|固定 marked-cap 球|整帽 disk 与高度上界|没有分块的实际 bumped-cap 位置/单位法向球。静态 cover 中使用的是 unmarked 平帽。|
-|完整待付 pair 责任|总计数与全活动 position cover|`worst` 受 `witness_limit` 截短，单失败父对只列至多 4 个失败 child。它不是完整 mixed pair 清单。|
-|固定轴与配准|canonical cap frame 的轴 `(0,0)`，唯一原 SE2 被 shared loader 保留|不可对不同坐标系的球重新拟合；未来 pair 包必须继续绑定同一个 frame。|
+R281/完整 mixed 责任所需|当前实际已给|当前确切未给
+-|-|-
+同一几何身份|plan/assembly/shared-B/mean/SE2/原 target metric 绑定|没有实际 accepted full-native/full-DN 场，不能用失败状态补造。
+活动位置球|全部活动中心、数值 enclosure、来源索引|其连续有效性及求值/舍入上界没有由当前源码导出为严格证书。
+活动单位法向球|运行时有中心 normal 和 projector-cone 数值|位置包不保存 normal、正常量球 radius 或完整选向依据；projector 的 sine 不能不加说明地改标 Euclidean normal radius。
+固定 marked-cap 球|整帽 disk 与高度上界|没有分块的实际 bumped-cap 位置/单位法向球。静态 cover 中使用的是 unmarked 平帽。
+完整待付 pair 责任|总计数与全活动 position cover|`worst` 受 `witness_limit` 截短，单失败父对只列至多 4 个失败 child。它不是完整 mixed pair 清单。
+固定轴与配准|canonical cap frame 的轴 `(0,0)`，唯一原 SE2 被 shared loader 保留|不可对不同坐标系的球重新拟合；未来 pair 包必须继续绑定同一个 frame。
 
 旧精确有理入口 `root_bottleneck_distance_cover.py`（`6efed6468e5e1cc07150d3add8c7dfa86e20a166ac4b199686bb5c1953c78788`）也不是漏接的实际闭场 exporter：它检查**外部给定** rational pair 条件，且对 `motion='rotating-fixed'` 的 normal-ball 行明确要求另外的全相位界。它不构造连续球、完整空间 cover 或实际场。
 

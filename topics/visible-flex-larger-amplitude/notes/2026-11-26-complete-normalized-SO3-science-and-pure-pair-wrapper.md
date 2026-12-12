@@ -10,11 +10,11 @@ run04 的控制器对每个队列step单独作预算准入。一个已经准入�
 
 完整新源为 `scripts/resume_20261126/run_normalized_so3_complete_pair.py`。其只接受以下已锁完整来源：
 
-| 角色 | SHA256 |
-|---|---|
-| 原科学launcher | `6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e` |
-| 原完整科学driver | `892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8` |
-| 原完整pure reader | `009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6` |
+角色|SHA256
+-|-
+原科学launcher|`6c594f20adba3fa519a10c68669a42e099fd6d1d24f2e5f4fa49ff583b4b038e`
+原完整科学driver|`892f349b140f9a77fde37fc490d7cbb078cfdb21f8b31b7743e50ec6cf5712a8`
+原完整pure reader|`009e1e1d54ccd41e8ac2b4e6efe43541ebc327b7a6f3d4fa743e145517c897e6`
 
 包装逐一核实际checkout中的完整文件字节。科学launcher及reader内部原有全部来源、父、模型、范数、全body和cache验证继续执行，不修改其声明，不伪造兼容标签。
 

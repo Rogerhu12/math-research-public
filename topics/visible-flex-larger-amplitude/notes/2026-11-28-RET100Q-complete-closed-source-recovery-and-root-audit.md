@@ -36,10 +36,10 @@ node topics/visible-flex-larger-amplitude/computations/reproduce_ret100q_closed_
 
 关键完整身份：
 
-|对象|bytes|SHA256|Git blob|
-|---|---:|---|---|
-|恢复清单|56974|1deaafcd3f30900f99d2603f1b507efc35df42286cdbfb8b8be484878b243409|df5eb02884f5d8d02889b7c2340b407e88571a2b|
-|普通入口|4224|4666c90e0dfc639a529c681ff910a73de2572849002d2d87d6b74cd267fe9acb|f446b91788bd14deb4b21afe137633e339f26072|
-|原官方绑定|26301|2d544fabab09bd5388628103d1997a27e54c1bffda174f802d764fadcc7fdadd|eeb1812a1944892ad12426e677dee2a43205d2cb|
+对象|bytes|SHA256|Git blob
+-|-:|-|-
+恢复清单|56974|1deaafcd3f30900f99d2603f1b507efc35df42286cdbfb8b8be484878b243409|df5eb02884f5d8d02889b7c2340b407e88571a2b
+普通入口|4224|4666c90e0dfc639a529c681ff910a73de2572849002d2d87d6b74cd267fe9acb|f446b91788bd14deb4b21afe137633e339f26072
+原官方绑定|26301|2d544fabab09bd5388628103d1997a27e54c1bffda174f802d764fadcc7fdadd|eeb1812a1944892ad12426e677dee2a43205d2cb
 
 此项退的是经完整重建等同证明的平铺副本；任何后续需要原文件时由上面普通入口恢复完整原字。数学完成标准完全不变，继续当前原全场求解和open下一问题。

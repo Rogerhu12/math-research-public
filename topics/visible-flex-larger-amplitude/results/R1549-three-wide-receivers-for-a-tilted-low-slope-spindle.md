@@ -21,11 +21,11 @@ The backing and the rounded side are the exact R1525/R1547 bodies. The side scal
 
 Let $D_*$ be the explicit diameter allocation and $\tau_*=D_*/10$. For each word $W$ is an upper bound for the initial diameter of the union of the hard pieces and all their required inward rolling balls; $L$ is a lower bound on the material displacement at phase $\pi$, minimized over all orthogonal maps and translations. All inequalities below are conservative outward roundings.
 
-| $R_c$ | $D_*$ | $L$ greater than | $W$ less than | minimum principal radius minus $\tau_*$ greater than | vertical gap minus $2\tau_*$ greater than |
-|---:|---:|---:|---:|---:|---:|
-|1.75|5.9|1.34560355|5.56350975|.08608382|.17029313|
-|1.98|6.05|1.34581227|5.70268463|.07108382|.14029313|
-|2.18|6.24|1.34598883|5.83343505|.05208382|.10229313|
+$R_c$|$D_*$|$L$ greater than|$W$ less than|minimum principal radius minus $\tau_*$ greater than|vertical gap minus $2\tau_*$ greater than
+-:|-:|-:|-:|-:|-:
+1.75|5.9|1.34560355|5.56350975|.08608382|.17029313
+1.98|6.05|1.34581227|5.70268463|.07108382|.14029313
+2.18|6.24|1.34598883|5.83343505|.05208382|.10229313
 
 The $17$ marks consist of the eight equal-angle material points on the upper rim, the eight equal-angle side-equator points, and the center of the lower flat disk. Allocate weight $a=.9323046203335812$ equally over the upper eight, $(1-a)(1-t)$ equally over the side eight, and $(1-a)t$ to the bottom center, where $t=.9057951928940765$. At phase $\pi$ the upper material indices shift by four and their world positions rotate by $\pi$. For the two centered point sets $P_i,Q_i$ and weights $w_i$, the square of the optimal weighted RMS distance is
 

@@ -4,11 +4,11 @@
 
 ## 1. 原件与范围
 
-| 文件 | Git blob | SHA256 |
-|---|---|---|
-| [单 cell 原语](../computations/geometry_20261114_direct_operator_cell.py) | `4b3731027eb3b23c2c89fb8e4d52ac6b0522033c` | `1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce` |
-| [完整 prefix 与 scalar exporter](../computations/geometry_20261114_full_prefix_operator.py) | `84200aeb18a507b5b7482b966a80c61d989992f3` | `a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703` |
-| [三个解析场接口核验](../computations/geometry_20261114_operator_interface_check.py) | `231a4e9473039016772e5f48b9f9002922b2cde7` | `ae58f455992523327991a784bb935012121be3850bc0da33bb40f46c197f389f` |
+文件|Git blob|SHA256
+-|-|-
+[单 cell 原语](../computations/geometry_20261114_direct_operator_cell.py)|`4b3731027eb3b23c2c89fb8e4d52ac6b0522033c`|`1774f8da00ccd8ced6199e85d1fda6f455a224eed7d20d1a92ac04df3801e2ce`
+[完整 prefix 与 scalar exporter](../computations/geometry_20261114_full_prefix_operator.py)|`84200aeb18a507b5b7482b966a80c61d989992f3`|`a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703`
+[三个解析场接口核验](../computations/geometry_20261114_operator_interface_check.py)|`231a4e9473039016772e5f48b9f9002922b2cde7`|`ae58f455992523327991a784bb935012121be3850bc0da33bb40f46c197f389f`
 
 文件大小依次为 20,431、40,466、11,341 bytes。单 cell 文件是故障后重新构建的 v2 身份，不能冒作故障前未推送的 `60600e...` 文件。
 

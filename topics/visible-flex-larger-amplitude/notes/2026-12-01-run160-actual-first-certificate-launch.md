@@ -10,11 +10,11 @@ Run160 科学 S 与行政 A 均为 `ab0349d391b7007facf9c58a3c7d96ca6a8e3343`，
 
 首启的三个完整行政文件：
 
-| 完整路径（仓库根相对） | bytes | Git blob | SHA256 |
-| --- | ---: | --- | --- |
-| .github/administrative/visible-larger-run160/run160_first_launch.py | 20396 | 952afb05dc0c43967d524356dac90b6a778c89e3 | acfd88b0241e0032776b4873b27372160933e146b4757b0e292251d4c0ef6295 |
-| .github/workflows/visible-larger-run160-first-launch.yml | 3559 | 4d245d4f7ee3f97c9922aa829301fde14c63d9ef | 20439ee309b90dc71e116a3413211783a1688ff8655b861af36745acb6be5a00 |
-| .github/administrative/visible-larger-run160/run160-first-launch-request.json | 2735 | 6c395df27655ef85ccb8c9b489858c1a63df9d6b | b40b6d354c0a3b691e27277ecd695ec6ef6e9254b3fa69160982e9acf575d36a |
+完整路径（仓库根相对）|bytes|Git blob|SHA256
+-|-:|-|-
+.github/administrative/visible-larger-run160/run160_first_launch.py|20396|952afb05dc0c43967d524356dac90b6a778c89e3|acfd88b0241e0032776b4873b27372160933e146b4757b0e292251d4c0ef6295
+.github/workflows/visible-larger-run160-first-launch.yml|3559|4d245d4f7ee3f97c9922aa829301fde14c63d9ef|20439ee309b90dc71e116a3413211783a1688ff8655b861af36745acb6be5a00
+.github/administrative/visible-larger-run160/run160-first-launch-request.json|2735|6c395df27655ef85ccb8c9b489858c1a63df9d6b|b40b6d354c0a3b691e27277ecd695ec6ef6e9254b3fa69160982e9acf575d36a
 
 这些文件只作实际源身份、真实父与单次 CLI dispatch；未执行数值预试验。它们位于该不可变 C，可整件恢复；全部六科学和十行政正件已在 main 发布。完整源、参数、每256完整盒的账本续算及全原预算见[科学合同](../computations/run158-continuous-certificate-contract.md)与[行政合同](../../../.github/administrative/visible-larger-run160/run160-administration.md)。
 

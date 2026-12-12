@@ -8,19 +8,19 @@ $$
 $$
 An initial degree increase uses the Bernstein degree-elevation identity. Embed the previous physical coefficients using the projection and lift in seed. Fit at $2n-1$ cosine times, using the induced metric of the actual initial position. If $W_{aj}$ is a cardinal entry multiplied by $d(t_j)/d(t_a)$, its derivative in $p_i$ is exactly $W_{aj}$ times the difference of the two logarithmic derivatives at $t_j$ and $t_a$. Apply this to the position controls and accumulate the transpose against all physical residual gradients. A single end-to-end half-chord penalty has coefficient .52 and target .665. The curvature soft threshold is 2.978 and the initial radius threshold 1.6524. For the whitened Gram difference $r$ (off-diagonal scaled by $\sqrt2$) use $r\sqrt{1+|r|^2/s^2}$ with $s$ in the table. The diagonal-damped factorizations permit up to nine accepted position updates each, including residual corrections evaluated by the frozen adjoint.
 
-|Section|$(D,M,K)$|Training grid|$n$|$l$|$10^6s$|Cycle limit|Saved updates at interruption|Final saved updates|
-|---:|---|---|---:|---:|---:|---:|---:|---:|
-|0|28,23,14|64,40,46|14|11|1.6|70|120|157|
-|1|31,25,15|67,41,45|13|10|1.2|59|207|208|
-|2|26,23,12|60,41,43|17|14|.9|64|126|172|
+Section|$(D,M,K)$|Training grid|$n$|$l$|$10^6s$|Cycle limit|Saved updates at interruption|Final saved updates
+-:|-|-|-:|-:|-:|-:|-:|-:
+0|28,23,14|64,40,46|14|11|1.6|70|120|157
+1|31,25,15|67,41,45|13|10|1.2|59|207|208
+2|26,23,12|60,41,43|17|14|.9|64|126|172
 
 On $(161,79,360)$ compare the physical first fundamental forms to the initial one at uniform diagnostic times. In a second check form the three normalized Gram components multiplied by $d^2$. Their degree is at most $d_*=2(n-1)$, since the original baseline is affine in time and $l+1\le n-1$. Use a cosine transform and evaluate at $16d_*+1$ cosine times, dividing back to compute the relative operator norm. The component estimate uses the absolute coefficient second-derivative sum for numerator and squared weight at the nearest angular grid point, as implemented in check_time. It is a floating estimate on these material probes. The curvature values are also only samples. Errors in the table are in ppm.
 
-|Section|Uniform times|Uniform spectral|Cosine spectral|Peak time|Component estimate|Curvature|Initial diameter|Half-chord change|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|105|1.8978396|1.8993315|0.9701326|2.3880190|2.9940291|3.3048209|0.66500000|
-|1|97|1.8831860|1.8944513|0.6607197|1.8037432|2.9894461|3.3045110|0.66500000|
-|2|129|3.6253091|3.6253091|1.0000000|3.7717962|2.9955017|3.3046662|0.66500000|
+Section|Uniform times|Uniform spectral|Cosine spectral|Peak time|Component estimate|Curvature|Initial diameter|Half-chord change
+-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|105|1.8978396|1.8993315|0.9701326|2.3880190|2.9940291|3.3048209|0.66500000
+1|97|1.8831860|1.8944513|0.6607197|1.8037432|2.9894461|3.3045110|0.66500000
+2|129|3.6253091|3.6253091|1.0000000|3.7717962|2.9955017|3.3046662|0.66500000
 
 ## Reproduction
 

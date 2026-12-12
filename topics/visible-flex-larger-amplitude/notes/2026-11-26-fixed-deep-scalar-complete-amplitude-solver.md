@@ -124,13 +124,13 @@ C_0=N_{\rm full}\sum_s w_s.
 
 ## 7. 完整源与核验范围
 
-| 完整源 | Bytes | SHA256 |
-|---|---:|---|
-| deep_scalar_coarse_moments.py | 28784 | dcfa30b688104b27efeddfbe6921af25ba33ba6202be43f815d5b8d8bfc69395 |
-| fullclosed_deep_scalar_amplitude_qp.py | 67914 | d3c35492a9cef5b4b005829f0ce502d8a377195541b64893f4ab063f0676ba95 |
-| prepare_deep_scalar_actions.py | 6808 | 5e3abe9c683731ff8c7d6ac71ec4fefff8fa6d21aafc355642f51e1c98fe953c |
-| launch_deep_scalar_amplitude_actions.py | 20077 | b458ee7656bd44b82ffa996b9be4d32ecf71d1ad6fa75e181e1c4dc4bc4a0d88 |
-| read_deep_scalar_amplitude_report.py | 11703 | 02c2a75204054065552ae751f1951af054d8a2af7830cfcc857e10e7f533f84c |
+完整源|Bytes|SHA256
+-|-:|-
+deep_scalar_coarse_moments.py|28784|dcfa30b688104b27efeddfbe6921af25ba33ba6202be43f815d5b8d8bfc69395
+fullclosed_deep_scalar_amplitude_qp.py|67914|d3c35492a9cef5b4b005829f0ce502d8a377195541b64893f4ab063f0676ba95
+prepare_deep_scalar_actions.py|6808|5e3abe9c683731ff8c7d6ac71ec4fefff8fa6d21aafc355642f51e1c98fe953c
+launch_deep_scalar_amplitude_actions.py|20077|b458ee7656bd44b82ffa996b9be4d32ecf71d1ad6fa75e181e1c4dc4bc4a0d88
+read_deep_scalar_amplitude_report.py|11703|02c2a75204054065552ae751f1951af054d8a2af7830cfcc857e10e7f533f84c
 
 新 factory 绑定 `4ae012fbc0ccd58ae093069e0229ee8b72db9ef8d7d153565ef4507dc67db2d1`，新 scalar 绑定 `e091f67566ef6a380758a3aac5d79d9b41e4bffcc9a9860e66eaaa9b314257c2`；共用幅度 helper v2 为 d494、screen v2 为 e6be，原 physical factory 为 2e0219、R685 v5 为 76b275。全 SHA 在各完整小源中逐项保存。
 

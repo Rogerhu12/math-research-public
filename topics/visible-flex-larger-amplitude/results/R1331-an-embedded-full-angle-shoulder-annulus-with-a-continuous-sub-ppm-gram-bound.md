@@ -28,11 +28,11 @@ q(p)=p+2\sum_{k=1}^{24}(w_k/k)\sin(kp).
 $$
 The program emits the 25 dyadic clock coefficients, with $w_0=1$. The elementary bound $q'(p)\ge1-2\sum_{k=1}^{24}|w_k|>.99213529$ gives a degree-one circle coordinate. The specified input hashes are
 
-| Object | SHA-256 |
-|---|---|
-| 137-node six-jet source, `strip.npz` | `9644cc5786551dfcf6d70affcf0d24b27eaef4df0c541fa57fdd3f03c39dea58` |
-| Clock | `8d3603ec82eab15a3b48c23076a20e91daab9f7b1d3ae71fe1a81612622318b5` |
-| Geometry packet | `2b0f9c4d22c79e48bbcc3b59463210c7226ed3afb9b47d5dffad18aaaf579168` |
+Object|SHA-256
+-|-
+137-node six-jet source, `strip.npz`|`9644cc5786551dfcf6d70affcf0d24b27eaef4df0c541fa57fdd3f03c39dea58`
+Clock|`8d3603ec82eab15a3b48c23076a20e91daab9f7b1d3ae71fe1a81612622318b5`
+Geometry packet|`2b0f9c4d22c79e48bbcc3b59463210c7226ed3afb9b47d5dffad18aaaf579168`
 
 ## Continuous checks
 

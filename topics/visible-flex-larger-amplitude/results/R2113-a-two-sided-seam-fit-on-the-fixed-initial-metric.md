@@ -17,14 +17,14 @@ by the actual $L^p$ mean of the Frobenius errors. Report final relative spectral
 
 Run 48834995160, job 150159243081. Restore [seam_sweep.py](../notes/r2113-154.json) and [angular_panels.py](../notes/r2101-151.json) with the R1839 loader. Run seam_sweep.py with R2101 input and software. All 36 steps returned.
 
-| $t$ | Band, cap, quadrant cells | Original peak | Final peak | Final RMS | Largest displacement |
-|---:|---|---:|---:|---:|---:|
-|1|36, 23, 18|.76851|.31608|.13044|.00024274|
-|1|60, 38, 27|.77643|.12154|.03229|.00007543|
-|1|84, 54, 37|.77811|.05503|.01326|.00001254|
-|.40625|36, 23, 18|.71119|.31709|.09726|.00015764|
-|.40625|60, 38, 27|.72097|.15023|.03916|.00001826|
-|.40625|84, 54, 37|.72186|.11666|.02471|.00002113|
+$t$|Band, cap, quadrant cells|Original peak|Final peak|Final RMS|Largest displacement
+-:|-|-:|-:|-:|-:
+1|36, 23, 18|.76851|.31608|.13044|.00024274
+1|60, 38, 27|.77643|.12154|.03229|.00007543
+1|84, 54, 37|.77811|.05503|.01326|.00001254
+.40625|36, 23, 18|.71119|.31709|.09726|.00015764
+.40625|60, 38, 27|.72097|.15023|.03916|.00001826
+.40625|84, 54, 37|.72186|.11666|.02471|.00002113
 
 These are independent-grid measurements. Displacements are in physical units. In the final 15759-dimensional space both first steps use the full quadratic correction. The endpoint training peak then drops from .76855 to .06866 ppm, and the intermediate peak from .71642 to .21055 ppm. The last independent peaks are on the cap near $(y,q)=(1.17050,.05279)$ and $(.98145,.79149)$ respectively.
 

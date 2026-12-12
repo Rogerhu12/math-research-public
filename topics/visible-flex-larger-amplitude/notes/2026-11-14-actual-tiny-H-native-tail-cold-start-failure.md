@@ -8,25 +8,25 @@
 
 Run [43598917532](https://github.com/Rogerhu12/math-research-public/actions/runs/43598917532)，artifact `14116526155`，下载包 `visible-mainline-coupling112trust-43598917532-1`。数值环境来源记录的公开提交为 `4b8b2bfdd417f76574dcc2a8e2353c4c2dce3e21`。原 `full-DN112-tail-diagnostics.json.gz` 是只读汇总；完整 `true-tail_0001.json.gz` 和 `true-tail_iteration.json.gz` 均保留失败状态。
 
-|原字段|实际值|
-|---|---|
-|首请求时间|`2026-11-14T13:28:33.638Z`|
-|worker call|`1`|
-|请求|`jacobian=true, audit=false`|
-|H 第一项|`4.1760413061806626e-17`|
-|H 第二项|`2.6552455799552836e-17`|
-|H 第三项|`1.5532555306562415e-17`|
-|第一次完整 stage pass|`13:43:22.412Z`，iteration `0`|
-|原 normalized norm|`13414069.96827908`|
-|minA / minD|`0.999999999975931 / 0.9999999999999858`|
-|correction chartCondition|`1.3312263223101865e+60`|
-|失败时间|`13:44:50.600Z`|
-|原 request 耗时|`977.033129609 s`|
-|原完整 shooting 状态|`577 × 224`|
-|actual shooting depth / physical depth|`576 / 8`|
-|modes / quadrature / spacing|`112 / 2048 / 2`|
-|steps / auditSteps / shootingParts|`12 / 12 / 8`|
-|原 solveTolerance|`2e-9`|
+原字段|实际值
+-|-
+首请求时间|`2026-11-14T13:28:33.638Z`
+worker call|`1`
+请求|`jacobian=true, audit=false`
+H 第一项|`4.1760413061806626e-17`
+H 第二项|`2.6552455799552836e-17`
+H 第三项|`1.5532555306562415e-17`
+第一次完整 stage pass|`13:43:22.412Z`，iteration `0`
+原 normalized norm|`13414069.96827908`
+minA / minD|`0.999999999975931 / 0.9999999999999858`
+correction chartCondition|`1.3312263223101865e+60`
+失败时间|`13:44:50.600Z`
+原 request 耗时|`977.033129609 s`
+原完整 shooting 状态|`577 × 224`
+actual shooting depth / physical depth|`576 / 8`
+modes / quadrature / spacing|`112 / 2048 / 2`
+steps / auditSteps / shootingParts|`12 / 12 / 8`
+原 solveTolerance|`2e-9`
 
 回溯步长为 `1, 1/2, …, 1/512`。前 5 次在 stage `13`，后 5 次在 stage `14` 被 `momentum branch D/S/A rejected` 拒绝；它们的原定位均为 `rawCell=0, rawSegment=7`。最终错误为
 
@@ -38,13 +38,13 @@ multiple-shooting line search failed at 13414069.96827908
 
 原文件字节身份：
 
-|文件|SHA256|
-|---|---|
-|`full-DN112/true-tail_0001.json.gz`|`ebe8932a7ba1a995f49b365344e795714bc0fdfccc606765cc69944b56a6b7a0`|
-|`full-DN112/true-tail_trace.jsonl`|`62122d42b45a2f386a2c514e6434b317a144f06ebc402dc0b31c2d2367fd3d3e`|
-|`full-DN112/true-tail_trials.jsonl`|`64a3fa166cb9baf4b948a784c49ed241f9afc73f1823dd6cb38f29551cd10533`|
-|`full-DN112/true-tail_imported-zero.json`|`75c410e42eb7527686537cf4e15b69e26c4924e05d272fb3f8fd1b839afacb15`|
-|`full-DN112/driver-status.json`|`2f951f3072922876281236fab6a003a51722a49789fdaa6f889f3fd7dc37d594`|
+文件|SHA256
+-|-
+`full-DN112/true-tail_0001.json.gz`|`ebe8932a7ba1a995f49b365344e795714bc0fdfccc606765cc69944b56a6b7a0`
+`full-DN112/true-tail_trace.jsonl`|`62122d42b45a2f386a2c514e6434b317a144f06ebc402dc0b31c2d2367fd3d3e`
+`full-DN112/true-tail_trials.jsonl`|`64a3fa166cb9baf4b948a784c49ed241f9afc73f1823dd6cb38f29551cd10533`
+`full-DN112/true-tail_imported-zero.json`|`75c410e42eb7527686537cf4e15b69e26c4924e05d272fb3f8fd1b839afacb15`
+`full-DN112/driver-status.json`|`2f951f3072922876281236fab6a003a51722a49789fdaa6f889f3fd7dc37d594`
 
 ## 2. 这次没有复用首零响应，也没有恢复服务器 predictor
 

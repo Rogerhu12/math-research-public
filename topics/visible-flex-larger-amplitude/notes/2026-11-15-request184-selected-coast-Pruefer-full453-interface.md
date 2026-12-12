@@ -151,16 +151,16 @@ reader只换schema/pins/marker与angle_lift_splits键，保原必要范围及≤
 
 ## 8. 资源与规则
 
-|阶段|显式资源及范围|
-|---|---|
-|原180报告/原165恢复|180秒 / 原helper600秒父660秒；完整原流SHA|
-|selected确定性重建|原helper300秒、父330秒；selection step25分钟|
-|fresh C|工作3600秒、step75分钟；全部1440×6/两查询|
-|cut/deep|cut读回step10分钟；deep全部112、port159、step5分钟|
-|fresh0d/e5ab|两域各300秒、factory父900秒、adapter父120秒；step20分钟|
-|far/point|linear14400、point1800名义秒；25M/depth32/Taylor24/cache65536/free2GiB；point1M/depth24/valuebits32/steps12|
-|full453|名义7200秒，实际min(7200,namespace剩余)；step135分钟|
-|job/readback|compute360分钟；namespace计划18900秒、readback reserve2700秒；report5分钟|
+阶段|显式资源及范围
+-|-
+原180报告/原165恢复|180秒 / 原helper600秒父660秒；完整原流SHA
+selected确定性重建|原helper300秒、父330秒；selection step25分钟
+fresh C|工作3600秒、step75分钟；全部1440×6/两查询
+cut/deep|cut读回step10分钟；deep全部112、port159、step5分钟
+fresh0d/e5ab|两域各300秒、factory父900秒、adapter父120秒；step20分钟
+far/point|linear14400、point1800名义秒；25M/depth32/Taylor24/cache65536/free2GiB；point1M/depth24/valuebits32/steps12
+full453|名义7200秒，实际min(7200,namespace剩余)；step135分钟
+job/readback|compute360分钟；namespace计划18900秒、readback reserve2700秒；report5分钟
 
 namespace在恢复/freshC之前建立，安装、字节恢复、factory/C真实消耗都计其实际elapsed。sampling启动才扣原BVP7200秒保留额，对14400/1800用同一比例clip；原/有效argv全记。point phase排除已记linear耗时，binding/runtime仍另占namespace实际时间，不假设0成本。
 
@@ -216,18 +216,18 @@ full453 launcher传pruefer-BVP-input中真实recipe/SHA、本次factory/current-
 
 source/JSON在topic computations，workflow在repo.github/workflows。只给root小blob对象，本代理未移动ref。
 
-|文件|Bytes|SHA256|Blob|
-|---|---:|---|---|
-|`geometry_20261115_current_C_pruefer_radial_sampling.py`|63337|`2edb99a3fd67c085a88f5bc3201e6e6e210da9b029ce97d3eab91b246cc215f5`|`6ed067c79c3414fe4e808aef14425bbf8d8dda36`|
-|`geometry_20261115_current_C_pruefer_native_worker.mjs`|18264|`c96136d4065dbc1750c0fa03a3d0777498a75d76bb3011e95faff0b26aeb759d`|`346997d0e150d69f8f3e21ae59bf4f9d18275620`|
-|`geometry_20261115_current_C_pruefer_tail_client.py`|23082|`4d50ba081b1fe01ced22fd7d815957e49f35faa01d28d65e608419742bedf135`|`b68287d141b661813c70bcc48a2fe8c5f52c76c9`|
-|`geometry_20261115_current_C_pruefer_full453_physical_dn.py`|63307|`0adff5e96cbd773dc78cf22252705f850a49240a88eb4a3df7b6bcb4bb264875`|`7dd8d0ac20a9d3dd5ba736d78be215aa1038fe36`|
-|`geometry_20261115_current_C_pruefer_full453_launch.py`|19209|`3bb5924faf68a7593e27e55ae18b5ae8859dfd58ca6a50b0873af3b39b444719`|`d6e69d7e34280c2d1a67c18e9d27b68c7dbd19aa`|
-|`root_20261115_current_C_pruefer_full453_necessary_readout.py`|50754|`4cefd4a8860b75f30ac590a38ff12fb06c0afd64f49586465cc8a31617b7d4e1`|`fd491d7619a34df5deea9db4dea379b40f51ef78`|
-|`geometry_20261115_selected_coast_owned_process.py`|13995|`23447456013c7ed3b832ffd2feb44406e3af8f96b76e38606b18f6ea6c6a546b`|`0e4c8905d7b78ea24496cfff23f6c890271fbd7a`|
-|`geometry_20261115_selected_coast_current_C_pipeline.py`|41412|`9feed8bac1dea852d3f41e379367f2221c90640d09832754ea7b110a49f27fe9`|`e0eb56f75b09037e85397a6a6753f110a2555d17`|
-|`public-selected-coast-current-C-pruefer-full453-request.json`|59665|`867fbe70943feb4fb6208849abe2ca84d4f8e88baa45c28f14ee27c0ee9ae17f`|`4057b5339a660b4003c289c4c7ec9f82a87da077`|
-|`visible-larger-public-selected-coast-current-C-full453.yml`|80512|`60ef4ae049c70ad8c84f92d33bd8d3ade1aecdd83bc5ebc4714e26e8619ebddf`|`f3585b15b2a28cc4c75f2ab6dc4aa79f9cfdf418`|
+文件|Bytes|SHA256|Blob
+-|-:|-|-
+`geometry_20261115_current_C_pruefer_radial_sampling.py`|63337|`2edb99a3fd67c085a88f5bc3201e6e6e210da9b029ce97d3eab91b246cc215f5`|`6ed067c79c3414fe4e808aef14425bbf8d8dda36`
+`geometry_20261115_current_C_pruefer_native_worker.mjs`|18264|`c96136d4065dbc1750c0fa03a3d0777498a75d76bb3011e95faff0b26aeb759d`|`346997d0e150d69f8f3e21ae59bf4f9d18275620`
+`geometry_20261115_current_C_pruefer_tail_client.py`|23082|`4d50ba081b1fe01ced22fd7d815957e49f35faa01d28d65e608419742bedf135`|`b68287d141b661813c70bcc48a2fe8c5f52c76c9`
+`geometry_20261115_current_C_pruefer_full453_physical_dn.py`|63307|`0adff5e96cbd773dc78cf22252705f850a49240a88eb4a3df7b6bcb4bb264875`|`7dd8d0ac20a9d3dd5ba736d78be215aa1038fe36`
+`geometry_20261115_current_C_pruefer_full453_launch.py`|19209|`3bb5924faf68a7593e27e55ae18b5ae8859dfd58ca6a50b0873af3b39b444719`|`d6e69d7e34280c2d1a67c18e9d27b68c7dbd19aa`
+`root_20261115_current_C_pruefer_full453_necessary_readout.py`|50754|`4cefd4a8860b75f30ac590a38ff12fb06c0afd64f49586465cc8a31617b7d4e1`|`fd491d7619a34df5deea9db4dea379b40f51ef78`
+`geometry_20261115_selected_coast_owned_process.py`|13995|`23447456013c7ed3b832ffd2feb44406e3af8f96b76e38606b18f6ea6c6a546b`|`0e4c8905d7b78ea24496cfff23f6c890271fbd7a`
+`geometry_20261115_selected_coast_current_C_pipeline.py`|41412|`9feed8bac1dea852d3f41e379367f2221c90640d09832754ea7b110a49f27fe9`|`e0eb56f75b09037e85397a6a6753f110a2555d17`
+`public-selected-coast-current-C-pruefer-full453-request.json`|59665|`867fbe70943feb4fb6208849abe2ca84d4f8e88baa45c28f14ee27c0ee9ae17f`|`4057b5339a660b4003c289c4c7ec9f82a87da077`
+`visible-larger-public-selected-coast-current-C-full453.yml`|80512|`60ef4ae049c70ad8c84f92d33bd8d3ade1aecdd83bc5ebc4714e26e8619ebddf`|`f3585b15b2a28cc4c75f2ab6dc4aa79f9cfdf418`
 
 固定既有：181核93880/250474d748842d9b5423be2123460308ab16419d4b5dac1d8c9967fc208c0122；e5ab34871/e5ab2a8cd5e6f787b9ef37121b1adfba9ea3236ee227b93f31f1f78577b494f2；ba8fb16759/ba8fb7f317550018511d60b8103a1ddef030573876e9da2fa45d2f8830db9162。三者原字节不改。
 

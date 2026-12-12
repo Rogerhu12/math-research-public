@@ -41,11 +41,11 @@ For a closed sphere inside the initial $R_0=4.981$ ball and of reach at least $r
 
 Each original R1855 artifact was downloaded and verified by SHA-256. Its final physical radial coefficients were retained. The previously inflated common conformal profile was reset to the explicit edge-clock and Robin interpolant and its initial capacity clipped to $[.67,1.22]$. Every interior common Laplace value on the full rectangle was free. A discrete sine transform in the Dirichlet direction and a cosine transform in the even mirror direction inverted the discrete Poisson equation with the two actual Dirichlet traces. Damped Picard steps tried the true pointwise right side $\Lambda$, with separate area and positivity safeguards. The joint fit then varied the common source, capacity and physical heights. Boundary normal data, both parts of (2), positivity, area, curvature and developed return contributed independently. The full numerical parameters are in the [reproduction record](../notes/2026-12-11-r1863-all-node-elliptic-shoulder.json), with the original [literal source restorer](../scripts/r1839/restore_workflow_sources.py).
 
-|Word|Accepted Picard steps, coarse then fine|Final quarter area|Final minimum $p^2$|Largest final radial defect|All-ray admissible times|
-|---|---|---:|---:|---:|---:|
-|even|$0+0,\ 0+0$|170.30|-76.30|$1.602\cdot10^8$|0/13|
-|spread|$19+20,\ 0+0$|498.32|-41.97|$8.115\cdot10^7$|0/13|
-|reverse|$20+0,\ 0+0$|302.56|-152.74|$5.817\cdot10^8$|0/13|
-|tube|$20+20,\ 0+1$|198.16|-16.47|$5.646\cdot10^7$|1/13|
+Word|Accepted Picard steps, coarse then fine|Final quarter area|Final minimum $p^2$|Largest final radial defect|All-ray admissible times
+-|-|-:|-:|-:|-:
+even|$0+0,\ 0+0$|170.30|-76.30|$1.602\cdot10^8$|0/13
+spread|$19+20,\ 0+0$|498.32|-41.97|$8.115\cdot10^7$|0/13
+reverse|$20+0,\ 0+0$|302.56|-152.74|$5.817\cdot10^8$|0/13
+tube|$20+20,\ 0+1$|198.16|-16.47|$5.646\cdot10^7$|1/13
 
 The final table uses $49\times65$ space nodes and 13 times. On the sole fully admissible tube phase the actual developed Cartesian Gram errors were $.03054,11.25,691.6$ and the inner rim position error was $5.37$. The relative square identity (2) on the two independent levels was verified to $3.6\cdot10^{-15}$ or better. Agreement of the orthogonal identity did not cure the large temporal, boundary, area and support errors. All four retained their original iteration budgets under run 48735705097. The reduced elliptic equations remain applicable to different hard placements.

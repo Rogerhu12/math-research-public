@@ -25,11 +25,11 @@ SHA256：
 
 接受的三个报告生产源是：
 
-| 输入 | 完整生产源 | 固定 SHA256 |
-|---|---|---|
-| first geometry | `exact_reference_tail_interval.py --mode first` | `f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225` |
-| curvature | `exact_reference_tail_interval.py --mode curvature` | 同一 `f1220a2e…` |
-| 活动区无平面开片 | `exact_reference_tail_nonplanarity.py` | `b36d387fed072235e1aec8e77da130c9c9be095aed64be46485fc0890b21c09d` |
+输入|完整生产源|固定 SHA256
+-|-|-
+first geometry|`exact_reference_tail_interval.py --mode first`|`f1220a2e83578bb186ec1043c5dc5fd70dd988f1a108897537117344590de225`
+curvature|`exact_reference_tail_interval.py --mode curvature`|同一 `f1220a2e…`
+活动区无平面开片|`exact_reference_tail_nonplanarity.py`|`b36d387fed072235e1aec8e77da130c9c9be095aed64be46485fc0890b21c09d`
 
 新 lift 的 canonical factory 源仍为
 `exact_reference_tail_lift.py`，SHA256

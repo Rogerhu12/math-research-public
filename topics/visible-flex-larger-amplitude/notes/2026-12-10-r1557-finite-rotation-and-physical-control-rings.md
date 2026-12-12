@@ -10,19 +10,19 @@ Run 48484642991 used source 181b98199abeed92e6a2987b6f1cd96408a1efa1 (3201 B), t
 
 Source bfa68bf53f6d09644c2c4127f748c1c92bb9b673 (9789 B) is already in scripts/r1553/initial-control-rings.json. Run 48483392738, trigger dcadc5d233ea84f3ad3896868951e3aaf4595068 and workflow e440fbd0e10b45ce4e4c97979cce2a24b71d17b4. Four clamped quintic radial control-ring inputs kept the hard reciprocal-radius two-jet and the negative-curvature pole. Each fit had its own independent curvature/support/hull evaluation. The last column is the positive maximum of the polytope radial-gauge constraint defect; all four miss the claimed diameter containment screen. The sampled shape norm also misses the local curvature target in each case.
 
-|Native job|Rings|Fourier degree|Pole radius|Absolute curvature|Minimum support|Hull defect|
-|---|---:|---:|---:|---:|---:|---:|
-|148936252174|15|17|0.045|42.0386362|0.2564691|0.08596961|
-|148936252558|15|17|0.085|56.6874009|0.2469761|0.11442230|
-|148936252573|12|12|0.045|10.1007456|0.4279031|0.00418448|
-|148936252592|12|12|0.085|12.5705994|0.4073962|0.00483026|
+Native job|Rings|Fourier degree|Pole radius|Absolute curvature|Minimum support|Hull defect
+-|-:|-:|-:|-:|-:|-:
+148936252174|15|17|0.045|42.0386362|0.2564691|0.08596961
+148936252558|15|17|0.085|56.6874009|0.2469761|0.11442230
+148936252573|12|12|0.045|10.1007456|0.4279031|0.00418448
+148936252592|12|12|0.085|12.5705994|0.4073962|0.00483026
 
-|Native artifact|ZIP bytes|SHA-256|
-|---|---:|---|
-|16373185104|41370|ecc3769be243e3b51bd45a258ac4d394c806cf5c774b66e3e8eb4a34c189ab46|
-|16371488423|40036|7326d2e64efc8a27fae3d15c74f52f7e410c123dd58397ef5687e665b275a406|
-|16371323707|40060|ef46e8ae748c6ed7dbba8793bbb90075facee8c03e307539e36ae357e4ce84e5|
-|16371178649|41364|fa12e299620ab560e96dba6aea51775be2e43a5d52493e77e23d974689165dd5|
+Native artifact|ZIP bytes|SHA-256
+-|-:|-
+16373185104|41370|ecc3769be243e3b51bd45a258ac4d394c806cf5c774b66e3e8eb4a34c189ab46
+16371488423|40036|7326d2e64efc8a27fae3d15c74f52f7e410c123dd58397ef5687e665b275a406
+16371323707|40060|ef46e8ae748c6ed7dbba8793bbb90075facee8c03e307539e36ae357e4ce84e5
+16371178649|41364|fa12e299620ab560e96dba6aea51775be2e43a5d52493e77e23d974689165dd5
 
 The complete original numeric returns and their read paths are in 60d0e13ff8feb1e03c89a93604bee3aeedf32959 (28111 B). The scientific samples and actual physical coefficients are retained by the four original native artifacts. The first 12-ring, radius-.045 body has its curvature hotspot at normalized radial fraction .969 and azimuth 1.6380118. The other words peak at fractions .12514, .15216 and .31432. The pole itself retains the requested eigenvalues to the reported finite evaluation error. Rim derivative calibration and inner transition geometry must therefore be addressed independently in future physical inputs.
 

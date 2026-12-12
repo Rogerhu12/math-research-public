@@ -2,14 +2,14 @@
 
 All movies use the same R2167 initial sphere, material metric and physical interval $[0,1]$. They have complete relative Gram error $<.998$ ppm, reach $>.330796$, $\delta_{\rm mat}>.6633335$ and $\delta_E>.0650335$. The table gives maxima on 28 actual times and one common independent material grid $(241,171,173,.683)$. All maxima occur at $5/256$.
 
-| Physical correction | R2215, ppb | R2231, ppb |
-|---|---:|---:|
-| Same-run Fourier input | 1.635641229 | 1.635578407 |
-| Cubic spacing .22 | 1.480228214 | 1.479989472 |
-| Add .11 | 1.448044063 | 1.412003888 |
-| Add .055 | 1.474453744 | 1.375630096 |
-| Add .033 | 1.503232724 | 1.438763365 |
-| Continuous mixture | 1.447699564 | 1.437292077 |
+Physical correction|R2215, ppb|R2231, ppb
+-|-:|-:
+Same-run Fourier input|1.635641229|1.635578407
+Cubic spacing .22|1.480228214|1.479989472
+Add .11|1.448044063|1.412003888
+Add .055|1.474453744|1.375630096
+Add .033|1.503232724|1.438763365
+Continuous mixture|1.447699564|1.437292077
 
 The third R2231 spacing improves 23 phases over the second, regresses at three and ties at two. Its fourth improves five, regresses at twenty and ties at three. Both mixtures improve 27 phases over their own input and tie at zero. The two fixed runners have slightly different floating-point baselines. The true-time readbacks remain above the $.01$ ppb objective.
 

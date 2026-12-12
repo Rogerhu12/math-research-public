@@ -112,14 +112,14 @@ cleanup必须source和science两scope完整，且真正同request/source/run/nam
 
 下列命令只作为本公开Actions真实调用合同；没有在本地执行。设COMP为实际GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computations，BASE为RUNNER_TEMP/visible-live128-named-necessary246。所有CLI继承同一实际环境，不手填未来run/source/head。
 
-|作用|原完整命令结构|
-|---|---|
-|来源prepare|python -u COMP/root_20261116_live128_named_necessary_source_views.py prepare --plan 当前plan绝对路径 --plan-sha256 当前plan完整SHA --computations COMP --out RUNNER_TEMP/request246-source-preparation|
-|来源readback|同一generator readback，完全同plan/SHA/COMP/out|
-|原输入prepare|PYTHONPATH=COMP python -u COMP/geometry_20261116_live128_named_necessary_owned_run.py prepare --request 当前request路径 --request-sha256 当前request完整SHA --namespace BASE|
-|原完整science|同一runner run，同request/SHA/namespace；仍由原R573 fullDN实际执行|
-|原quiet＋science readback|PYTHONPATH=COMP python -u COMP/root_20261116_live128_named_necessary.py --request 当前request路径 --request-sha256 当前request完整SHA --namespace BASE --out RUNNER_TEMP/visible-live128-named-necessary246-necessary.json|
-|原cleanup|同一runner cleanup，同request/SHA/namespace，另--summary上行必要文件；仅原双scope/quiet合同允许时执行|
+作用|原完整命令结构
+-|-
+来源prepare|python -u COMP/root_20261116_live128_named_necessary_source_views.py prepare --plan 当前plan绝对路径 --plan-sha256 当前plan完整SHA --computations COMP --out RUNNER_TEMP/request246-source-preparation
+来源readback|同一generator readback，完全同plan/SHA/COMP/out
+原输入prepare|PYTHONPATH=COMP python -u COMP/geometry_20261116_live128_named_necessary_owned_run.py prepare --request 当前request路径 --request-sha256 当前request完整SHA --namespace BASE
+原完整science|同一runner run，同request/SHA/namespace；仍由原R573 fullDN实际执行
+原quiet＋science readback|PYTHONPATH=COMP python -u COMP/root_20261116_live128_named_necessary.py --request 当前request路径 --request-sha256 当前request完整SHA --namespace BASE --out RUNNER_TEMP/visible-live128-named-necessary246-necessary.json
+原cleanup|同一runner cleanup，同request/SHA/namespace，另--summary上行必要文件；仅原双scope/quiet合同允许时执行
 
 当前request位于computations/public-live128-named-necessary-original-full112-FD-fullDN-request.json；当前plan位于notes/r589-live128-named-necessary-complete-source-plan.json。祖先240 request/generator仍在COMP原名字；祖先plan原路径仍在稀疏checkout中，不能只保当前plan。
 
@@ -147,19 +147,19 @@ science仍原BASE内全部实际owner/native/factor/replay/model/FD/fullDN/rules
 
 ## 589.12 文件身份及作者工作范围
 
-|文件|bytes|SHA256|
-|---|---:|---|
-|root_20261116_live128_named_necessary_source_views.py|26794|80e74595d24b0aa8d1de2a95ec77cfe0d37e25288d36f277718c66149edbed0a|
-|notes/r589-live128-named-necessary-complete-source-plan.json|20112|e615b290d30f00867cb106906548491b84b7a02e7ba3f260a96cc261b9e352a9|
-|public-live128-named-necessary-original-full112-FD-fullDN-request.json|98952|5c48bf2add2def97a6f1d86dc85d6159822e035ce50d61ca42e2179dc3a924b0|
-|visible-larger-public-live128-named-necessary-original-fullDN.yml|23840|3cc524d6b1c53c2d5a21c9647c2f7aeefc35818aea5f8842807007bc8153022f|
+文件|bytes|SHA256
+-|-:|-
+root_20261116_live128_named_necessary_source_views.py|26794|80e74595d24b0aa8d1de2a95ec77cfe0d37e25288d36f277718c66149edbed0a
+notes/r589-live128-named-necessary-complete-source-plan.json|20112|e615b290d30f00867cb106906548491b84b7a02e7ba3f260a96cc261b9e352a9
+public-live128-named-necessary-original-full112-FD-fullDN-request.json|98952|5c48bf2add2def97a6f1d86dc85d6159822e035ce50d61ca42e2179dc3a924b0
+visible-larger-public-live128-named-necessary-original-fullDN.yml|23840|3cc524d6b1c53c2d5a21c9647c2f7aeefc35818aea5f8842807007bc8153022f
 
 两个运行生成caller不提交展开副本，完整字面计划中已有其全部来源与变换：
 
-|role|basename|bytes|SHA256|
-|---|---|---:|---|
-|runner|geometry_20261116_live128_named_necessary_owned_run.py|39330|457a1ca8f575f2192664b0e5583b0bb3672d3b4dce4c6d56ec0e17844dc6b3a6|
-|reader|root_20261116_live128_named_necessary.py|65528|e210adeaa8925ffa3daa5e2287808098f6be3ad553c398914341fc96714357eb|
+role|basename|bytes|SHA256
+-|-|-:|-
+runner|geometry_20261116_live128_named_necessary_owned_run.py|39330|457a1ca8f575f2192664b0e5583b0bb3672d3b4dce4c6d56ec0e17844dc6b3a6
+reader|root_20261116_live128_named_necessary.py|65528|e210adeaa8925ffa3daa5e2287808098f6be3ad553c398914341fc96714357eb
 
 已发表R588 helper为root_20261116_complete_named_source_and_root_statistics_relations.py，19120 bytes，SHA2566f7cb8049e8b77b26964deb675e5868d6b374ac2e07c49b6517c8e51d7db0dad；本结论直接引用并实际核它，不重复更改该文件。其完整证明在R588，原科学入口在R573，源算术条件在R535/R550/R561/R564/R572。所有来源关系可由上述完整文本和固定祖先重建，后继不能仅凭本表替代完整计划。
 

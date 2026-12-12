@@ -14,10 +14,10 @@ The continuous normalized extension at \(h=0,\pi\) has the same bound. The diffe
 
 The two new pure-source files are at commit `b0a37e5f113260068e9ed885753b0d255638b2ee`:
 
-| File in computations/reverse_6b811939 | UTF-8 bytes | SHA-256 |
-|---|---:|---|
-| all_shift_certificate.js | 7075 | `2d0c1f5a357905c7a3f4d227e00172c69270c2e0ae76029569765176dee7acd0` |
-| north_all_shift_case.js | 2158 | `b08c04261afdcabcfaf0a77da454e8eddc87949da5999a75987487d770e09f7c` |
+File in computations/reverse_6b811939|UTF-8 bytes|SHA-256
+-|-:|-
+all_shift_certificate.js|7075|`2d0c1f5a357905c7a3f4d227e00172c69270c2e0ae76029569765176dee7acd0`
+north_all_shift_case.js|2158|`b08c04261afdcabcfaf0a77da454e8eddc87949da5999a75987487d770e09f7c`
 
 The case imports the twelve-source closure, with its complete manifest and fixed source commit `828add2004e9f609ac119ee948ee6a9c6eae304b`, in [the two-cap source note](2026-12-07-two-cap-full-angular-tail-and-cartesian-audit.md). Copy those twelve sources from that commit and the two files above into one directory; run, using a standard binary64 Node.js runtime:
 ```sh

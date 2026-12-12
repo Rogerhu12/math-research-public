@@ -62,11 +62,11 @@ The actual saddle disks of R1799 each already have closed-subset reach greater t
 
 Native run 48742530358 retained four fixed sampling words. Each formed the smallest and largest physical separation of each *same material pair* over the selected times, tested $r=.9,.94,.97,.997$, and retained all original local six-variable refinements. Counts below split out the class with its shortest flat material length at least $\pi r$. At $r=.997$, the smallest sampled chords in this class were:
 
-| Sampling word | Longitudinal by transverse labels | Minimum over the sampled long class | Short pairs in that class |
-| --- | ---: | ---: | ---: |
-| whole | $240\times9$ | 2.01260 | 0 |
-| early | $280\times9$ | 2.01518 | 0 |
-| late | $320\times11$ | 2.01103 | 0 |
-| edges | $384\times9$ | 2.01199 | 0 |
+Sampling word|Longitudinal by transverse labels|Minimum over the sampled long class|Short pairs in that class
+-|-:|-:|-:
+whole|$240\times9$|2.01260|0
+early|$280\times9$|2.01518|0
+late|$320\times11$|2.01103|0
+edges|$384\times9$|2.01199|0
 
 At all four test radii there were zero strict grid violations for every word. An unconstrained local refinement in the late word at $r=.9$ produced a margin of $7.1\cdot10^{-17}$ or less, within floating-point roundoff. The analytic result above covers every point and every intermediate time independently of the grids and the polishing procedure. The [full original reproduction record](../notes/2026-12-11-r1891-four-turn-cross-time-hard-chords.json) gives each job, original literal program, parameter and digest.

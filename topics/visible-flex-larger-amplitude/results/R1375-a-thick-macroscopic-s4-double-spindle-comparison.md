@@ -36,8 +36,8 @@ For the cap use $u=\arcsin(\sin(s)\sin(q))$, longitude $\phi=\operatorname{atan2
 
 The adaptive run used 10 initial radial subdivisions on each knot span, 64 initial angular subdivisions, the full $a$ interval without splitting, and up to five simultaneous bisections in the two spatial coordinates. Every accepted box proves all the shoulder inequalities above. The complete partition had 1,258,167 accepted boxes among 1,675,636 visited nodes. The smaller audited bounds, rounded outwards for display, are
 
-| Region | Upper centered diameter bound | Lower outward support | Further bounds |
-| --- | ---: | ---: | --- |
+Region|Upper centered diameter bound|Lower outward support|Further bounds
+-|-:|-:|-
 | Two caps | 2.703642 | 0.599668 | $\max|\kappa|<2.856630$ |
 | Two shoulders | 2.728951 | 0.329615 | $\max|\kappa|<3.62$ and $|Z|>0.550247$ |
 

@@ -21,10 +21,10 @@ Indeed $v(1-v)B_{i,n}'=(i-nv)B_{i,n}$. Here the prime differentiates the restric
 
 Use one common grid of two shifted interior radii per original radial cell plus endpoints, 91 shifted interior angles plus quadrant endpoints, and 513 phases $j/256$ and $(j+.4381)/256$. At a label whiten derivatives by the original exact first map evaluated numerically. Include the complete linear and quadratic metric change of the realized coordinate field.
 
-| Source spline intervals and angular cutoff | 32 time intervals | 64 time intervals | 128 time intervals |
-|---|---:|---:|---:|
-| $(48,32,23)$, order 19 | 2.769981 / 22.405703 | 3.207072 / 25.341327 | 3.207072 / 25.341327 |
-| $(66,44,31)$, order 25 | 8.262420 / 63.591592 | 9.546022 / 74.732058 | 9.659671 / 74.827474 |
+Source spline intervals and angular cutoff|32 time intervals|64 time intervals|128 time intervals
+-|-:|-:|-:
+$(48,32,23)$, order 19|2.769981 / 22.405703|3.207072 / 25.341327|3.207072 / 25.341327
+$(66,44,31)$, order 25|8.262420 / 63.591592|9.546022 / 74.732058|9.659671 / 74.827474
 
 Each pair is the peak in ppm at fractions one eighth and one. The raw peak on this same grid is .802689 ppm. The coarse order-13 branch stopped before its audit because a stored floating-point blend weight violated its nonnegativity assertion. Its result is excluded from the table; the other two branches wrote their complete traces before the combined job exited. The reader also records the other tested fractions $.125,.25,.5,.75,1$ for all levels and all registered phases. The two cutoff fields exceed the one-ppm criterion already on the registered grid. Keeping the full angular resolution in a piecewise rational representation is a different route to a continuous certificate.
 

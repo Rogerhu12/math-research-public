@@ -22,12 +22,12 @@ Differentiate the complete operations on both fields and all three derivatives w
 
 Run 48762209601 with WORD=0 and PART=waist. From the topic directory, `python scripts/r1922/source.py > coupled.py` generates the full program from [the source edit](../scripts/r1922/source.py) and [R1910](../scripts/r1910/material.py). Use the imports and dependency setup of R1910, SECTION 0 through 3 and the four R1910 archive hashes and counts embedded in the program. No parent updates are included in the new budgets. Fit grids in sections 0–2 use $40\times60$ for the shoulder and $24\times60$ for the disk, and section 3 uses $52\times76$ and $30\times76$. The independent field checks use $51\times81$ and $29\times81$, respectively $65\times97$ and $37\times97$. The check on positions instead redevelops the waist and integrates the meridian on $121\times352$ (section 3 on $137\times416$), differentiating the result in the full circle coordinate. All requested updates were accepted. Both normalized differential discrepancies at $2\cdot10^{-7}$ are below $10^{-10}$ in each section.
 
-| Section | Phase | Regularization | Updates | Actual half chord | Mixed error | Angular error | Peak magnitude | Peak $(x,q)$ |
-|---|---|---|---|---|---|---|---|---|
-|0|1/2|.03|21|1.00001911|.00111618|.00088432|3.08295|.43940, 3.14159|
-|1|1/8|.018|21|1.24901425|.00091224|.00046291|3.02084|.43940, 4.56959|
-|2|1/24|.01|21|1.30434663|.00047906|.00021446|2.95438|.46863, 4.71239|
-|3|1/2|.004|25|1.00001893|.00064955|.00049753|3.05779|.25947, 4.77280|
+Section|Phase|Regularization|Updates|Actual half chord|Mixed error|Angular error|Peak magnitude|Peak $(x,q)$
+-|-|-|-|-|-|-|-|-
+0|1/2|.03|21|1.00001911|.00111618|.00088432|3.08295|.43940, 3.14159
+1|1/8|.018|21|1.24901425|.00091224|.00046291|3.02084|.43940, 4.56959
+2|1/24|.01|21|1.30434663|.00047906|.00021446|2.95438|.46863, 4.71239
+3|1/2|.004|25|1.00001893|.00064955|.00049753|3.05779|.25947, 4.77280
 
 The two intermediate Gram maxima decrease in every section compared with the parent. Both halfway surfaces and the one-eighth surface still violate 3.014 on this independent development. In particular the section 0 curvature maximum occurs on the mirror at $\pi$, omitted by the half-shift samples. In section 3 the mixed, angular and curvature maxima are at three distinct positions, respectively near $(.82143,5.90559)$, $(1.19780,0)$ and $(.25947,4.77280)$. The independent disk equation error there reaches .18512 in magnitude. None of the four sections passes a complete metric check. These are separate intermediate returns with a representative material half chord, without a uniform time claim.
 

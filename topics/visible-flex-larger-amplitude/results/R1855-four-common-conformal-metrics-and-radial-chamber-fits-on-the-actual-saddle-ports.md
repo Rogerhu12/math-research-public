@@ -18,12 +18,12 @@ The optimization included penalties for this equation, failed positivity, excess
 
 The coarse and fine iteration ceilings were 60 and 90. The fine reverse fit stopped at its native convergence condition after 67 iterations. The other three reached 90. The final independent grid used $47\times65$ material points and 13 times, with derivative step $.000025$. The original fine-node values are:
 
-|Word|Common $C$|Minimum $p^2$|All-ray admissible phases|Largest radial equation defect|Worst developed Gram discrepancies on those phases|
-|---|---:|---:|---:|---:|---|
-|even|1.62406|-86.137|10/13|$6.294\,10^8$|1.000, 274.9, 154901|
-|spread|2.06698|-9.5171|11/13|$2.992\,10^7$|1.019, 243.2, 89040|
-|reverse|1.79279|-74.671|2/13|$1.832\,10^9$|1.299, 174.9, 31486|
-|tube|1.91934|.031949|13/13|$2.136\,10^7$|1.000, 88.78, 9760|
+Word|Common $C$|Minimum $p^2$|All-ray admissible phases|Largest radial equation defect|Worst developed Gram discrepancies on those phases
+-|-:|-:|-:|-:|-
+even|1.62406|-86.137|10/13|$6.294\,10^8$|1.000, 274.9, 154901
+spread|2.06698|-9.5171|11/13|$2.992\,10^7$|1.019, 243.2, 89040
+reverse|1.79279|-74.671|2/13|$1.832\,10^9$|1.299, 174.9, 31486
+tube|1.91934|.031949|13/13|$2.136\,10^7$|1.000, 88.78, 9760
 
 For the tube word even the zeroth phase had developed inner-rim position error $5.53$ and the phase $t=1/3$ had error $6.21$. The inferential shape-operator formula from a formal radial solution did not give the curvature of an exact realization of these data. The common conformal factor ranged up to $7.88$ in this word, making a coarse transverse spherical development particularly inaccurate. The selected material clocks, finite unconstrained interior conformal modes, direct scalar residual and soft penalties therefore did not realize the two physical ends simultaneously. Positive $p^2$ alone is insufficient for the full geometry. The actual smooth boundary-value problem and other common metrics remain open.
 

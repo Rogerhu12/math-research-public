@@ -75,9 +75,9 @@ python -u "$COMP/geometry_20261114_full_state_held_hausdorff.py" \
 
 ## 冻结数学源
 
-| 来源 | SHA256 |
-|---|---|
-| 原 whole-image held 消费者 | `3ba8a0d02266d2b057862c0741dc0a6f65c1276514adab8e403852d69a55809c` |
-| 新完整场 position producer | `c39012655f36f652bacdbc39087c6934f03e6fde721830785fb0636930ceabe6` |
+来源|SHA256
+-|-
+原 whole-image held 消费者|`3ba8a0d02266d2b057862c0741dc0a6f65c1276514adab8e403852d69a55809c`
+新完整场 position producer|`c39012655f36f652bacdbc39087c6934f03e6fde721830785fb0636930ceabe6`
 
 本次验证只做静态 AST 和接口/字段检查。该接口等待实际新闭面及对应 position packet，不为旧 A 再开一次计算。

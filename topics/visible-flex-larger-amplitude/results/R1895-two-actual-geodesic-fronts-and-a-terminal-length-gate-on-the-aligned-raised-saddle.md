@@ -30,12 +30,12 @@ In the normal-coordinate class $|L'|<R\psi'$ also requires $L(0)>9.06-1.2\pi/2$.
 
 Every word read its original R1887 final Cartesian control by SHA-256. The physical two-front fields varied the true common $L(q)$ and a real acceleration spline independently in both halves. Two words also projected the discrete tangent to its prescribed mixed incidence. The recovered closed maps were checked through both shoulders, both saddle disks, all belt portions and the poles. The radius in the all-point normal-chord ratio was $.997$.
 
-| Word | Final $L$ range | Maximum incidence magnitude | Minimum sampled front width | Maximum overlap position error | Maximum three whitened Gram entries on the closed blend | Maximum chord ratio |
-|---|---|---:|---:|---:|---|---:|
-|arc|6.519, 7.423|.552|.00156|7.412|3.133, 2.427, 5.001|1755|
-|fair|6.703, 7.913|.784|.00212|8.861|3.488, 2.782, 4.318|3117|
-|dense|7.046, 8.021|.632|.02067|7.485|3.398, 1.970, 5.503|848|
-|long|6.608, 7.969|.839|.00752|6.688|2.922, 1.597, 5.490|653|
+Word|Final $L$ range|Maximum incidence magnitude|Minimum sampled front width|Maximum overlap position error|Maximum three whitened Gram entries on the closed blend|Maximum chord ratio
+-|-|-:|-:|-:|-|-:
+arc|6.519, 7.423|.552|.00156|7.412|3.133, 2.427, 5.001|1755
+fair|6.703, 7.913|.784|.00212|8.861|3.488, 2.782, 4.318|3117
+dense|7.046, 8.021|.632|.02067|7.485|3.398, 1.970, 5.503|848
+long|6.608, 7.969|.839|.00752|6.688|2.922, 1.597, 5.490|653
 
 The position discrepancies at the two imposed hard ports were zero. At the internal overlap the largest forward-versus-backward tangent discrepancy was at least $1.9998$ in each word. The two discrete incidence projections reduced their mixed front drift to $.0543$ and $.179$; the two unprojected words reached $16.48$ and $16.36$. All four independent fine-grid audits used 13 times, 64 whole-circle angles and 65 normalized arclength nodes. Every chosen final maximum $L$ fails the preceding necessary $9.06$ lower bound. None supplied an isometric, quantitative-tube completion.
 

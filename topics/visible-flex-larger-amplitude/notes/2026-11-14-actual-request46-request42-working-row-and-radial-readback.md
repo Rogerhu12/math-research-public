@@ -14,17 +14,17 @@ This note fills the explicitly missing internal helper facts in the [actual requ
 
 The saved original helper report gives:
 
-|Original report field|Saved value|
-|---|---|
-| `active_stop_reason` | `maximum-32-or-requested-working-row-budget` |
-|Maximum and actual working rows|32|
-|Actual basis columns|34|
-|Saved active stages|33|
-|Helper elapsed seconds|123.91190181600001|
-|Complete original H calls|33|
-|Original A / AT / B / BT calls|212 / 105 / 181 / 102|
-|Declared total H budget|1200|
-|Full QP optimality claimed|false|
+Original report field|Saved value
+-|-
+`active_stop_reason`|`maximum-32-or-requested-working-row-budget`
+Maximum and actual working rows|32
+Actual basis columns|34
+Saved active stages|33
+Helper elapsed seconds|123.91190181600001
+Complete original H calls|33
+Original A / AT / B / BT calls|212 / 105 / 181 / 102
+Declared total H budget|1200
+Full QP optimality claimed|false
 
 This is an observed working-row stop, not a deadline or H-action-budget stop. The full computation still used 236,036 coordinates and all 24,576 supplied inequality rows for the actual feasibility checks.
 
@@ -36,16 +36,16 @@ The actual original A action differed from its basis combination by at most `2.2
 
 The original stage32 evidence contains:
 
-|Quantity|Unrepaired stage32 point|
-|---|---:|
-|Same damped-model objective|43.73844101866751|
-|Model directional derivative|-1.0930539818129938|
-|Model decrease|0.5467774931602041|
-|Complete original stationarity L2 with the saved dual|1.1108597040659078e-8|
-|Complete original stationarity Linf|5.0501827299248e-9|
-|Minimum original slack|-30.72964417841071|
-|Maximum relative primal violation|125.72232273744466|
-|Negative original slack entries|1668 of 24576|
+Quantity|Unrepaired stage32 point
+-|-:
+Same damped-model objective|43.73844101866751
+Model directional derivative|-1.0930539818129938
+Model decrease|0.5467774931602041
+Complete original stationarity L2 with the saved dual|1.1108597040659078e-8
+Complete original stationarity Linf|5.0501827299248e-9
+Minimum original slack|-30.72964417841071
+Maximum relative primal violation|125.72232273744466
+Negative original slack entries|1668 of 24576
 
 The negative-entry count is copied from the original radial-repair attempt's saved full-slack summary; it was not recomputed from an array here. The original full slack is identified by SHA256 `1380cd5020a645b29e0bba66198736e5bb3060879ae67eaf6898d8966f108c46`. This reader does not identify new worst-row labels or angles.
 

@@ -31,12 +31,12 @@ left466、left484、mid485。因此不能把全部回溯限制归因于同一个
 
 ## 2. 四份独立源码及冻结身份
 
-|新独立文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261114_twenty_three_query_domain_operator.py`|32291|`755d9bf2a01c5c417b28bfd265ee76712bba54a9fdeddf34ea56c4668abefe98`|
-|`geometry_20261114_twenty_three_query_condensed_warm.py`|42436|`1fe5b698e452112583ee82a81ab7890095c7f3f31de05cdfb60c79e35039721c`|
-|`geometry_20261114_twenty_three_query_condensed_response.py`|2625|`1eb07544b30abdce43599d3297c5f7732c3d19f4c74bf5aedd15ae008fa87e8a`|
-|`geometry_20261114_twenty_three_query_collocation_observer_warm.py`|16736|`06ed3a98c48cbb2feffbc319f08c6509012f5ab9f7a460a5af3d6f74e73fc697`|
+新独立文件|字节数|SHA256
+-|-:|-
+`geometry_20261114_twenty_three_query_domain_operator.py`|32291|`755d9bf2a01c5c417b28bfd265ee76712bba54a9fdeddf34ea56c4668abefe98`
+`geometry_20261114_twenty_three_query_condensed_warm.py`|42436|`1fe5b698e452112583ee82a81ab7890095c7f3f31de05cdfb60c79e35039721c`
+`geometry_20261114_twenty_three_query_condensed_response.py`|2625|`1eb07544b30abdce43599d3297c5f7732c3d19f4c74bf5aedd15ae008fa87e8a`
+`geometry_20261114_twenty_three_query_collocation_observer_warm.py`|16736|`06ed3a98c48cbb2feffbc319f08c6509012f5ab9f7a460a5af3d6f74e73fc697`
 
 四源位于`/tmp/visible-larger-twenty-three-source/`，每个文件旁的
 `.py.diff`保留相对冻结22源的完整差异。冻结22四源没有修改。
@@ -78,16 +78,16 @@ left分数仍为`0.17267316464601146`；原中点分数为0.5。查询身份保�
 原22模型中这两个行段的语义不能直接套用。当前`row_order`说明字符串、
 `QUERY_SPECS`、实际行块、导出和试步读数均包含mid484。
 
-|对象|新23-query身份|
-|---|---|
-|完整未知量|原236036个缩放坐标|
-|完整B行数|`23×2048 = 47104`|
-|唯一捕获cell|16个，与22相同|
-|实际查询端点|nodes466至486，共21节点，与22相同|
-|实际B列并集|21个338维物理节点及3个control，共7101列|
-|R270声明连续局部布局|同nodes466至486及3个control，共7101列|
-|当前零布局列|无；显式空int64数组|
-|原C可修正支持|nodes471至482及3个control，共4059列|
+对象|新23-query身份
+-|-
+完整未知量|原236036个缩放坐标
+完整B行数|`23×2048 = 47104`
+唯一捕获cell|16个，与22相同
+实际查询端点|nodes466至486，共21节点，与22相同
+实际B列并集|21个338维物理节点及3个control，共7101列
+R270声明连续局部布局|同nodes466至486及3个control，共7101列
+当前零布局列|无；显式空int64数组
+原C可修正支持|nodes471至482及3个control，共4059列
 
 实际22已经通过left484将node484纳入真实B列与原J/P捕获。新增mid484
 使用已存在的端点484、485，因此本次没有新增捕获节点，没有扩大实际
@@ -169,13 +169,13 @@ slack和R267浮点后验。后验读数不替代原实际域或BVP验收，也�
 
 首次父场严格为实际72新warm/status：
 
-|字段|原身份|
-|---|---|
-|science run/source|`43656584956` / `eff90c141df410e83e273d568e4b707903bf8df2`|
-|parent schema|`exact-constraint-twenty-two-query-condensed-complete-H-warm-v1`|
-|原压缩warm|4837630B，`f59e8c64399a9fed392a8f8c3976209aaa3fa662c5c6ea65d864342cca697213`|
-|原JSON status|2213797B，`73a0c0148f6166608ce47ecd4831b6e09a013e50907bfe7aae7468b687ce857f`|
-|公开status gzip|265087B，`ca0d071817362575517592e703b15e37f7394e2a40876d5ccbe273bea946ede7`|
+字段|原身份
+-|-
+science run/source|`43656584956` / `eff90c141df410e83e273d568e4b707903bf8df2`
+parent schema|`exact-constraint-twenty-two-query-condensed-complete-H-warm-v1`
+原压缩warm|4837630B，`f59e8c64399a9fed392a8f8c3976209aaa3fa662c5c6ea65d864342cca697213`
+原JSON status|2213797B，`73a0c0148f6166608ce47ecd4831b6e09a013e50907bfe7aae7468b687ce857f`
+公开status gzip|265087B，`ca0d071817362575517592e703b15e37f7394e2a40876d5ccbe273bea946ede7`
 
 公开目录为
 `notes/public-actions-43656584956-1-condensedqp/twenty-two-condensed-warm/`。

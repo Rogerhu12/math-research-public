@@ -6,11 +6,11 @@ Status: numerical tests complete. [R1562](../results/R1562-balanced-mean-curvatu
 
 The outer backing is fixed, the full inner core has unit vertical velocity, and the intermediate material circle moves freely. Corrections vanish to all orders at the inner and outer rims. One independent direction combines the two analytic midpoint infinitesimal fields. The Cartesian and vertical corrections use radial degrees 6,10,13,13, angular indices up to 2,4,6,6 in units of mode two, and envelope parameters .045,.045,.045,.016. Every calibration of both analytic fields on all three grids of the midpoint body returned zero for every measured linear strain. None of the three displaced physical words produced a verified nonrigid kernel. Each represented class and resolution is finite. A nonzero residual in it gives no theorem excluding a full function-space kernel.
 
-| Word and native job | Original UTC rule read | Artifact | Output bytes and SHA256 |
-|---|---|---|---|
-| small / 148981572462 | 07:35:51Z / ac511a3a9e279ec6024a7306a5529ccc78ef65a9 | [16378175574](https://github.com/Rogerhu12/math-research-public/actions/runs/48496981344/artifacts/16378175574) | 21064 / 8caf1181957a1890c3ec4cb57dc702035d58d21f68a0ffbe6f0b357944f936b7 |
-| middle / 148981572180 | 07:35:52Z / ac511a3a9e279ec6024a7306a5529ccc78ef65a9 | [16376944397](https://github.com/Rogerhu12/math-research-public/actions/runs/48496981344/artifacts/16376944397) | 20671 / 8d2e892e421ba92cb72f433306cbb388fdf5b2f4c2d7bfd5684507d9baa0cfa5 |
-| broad / 148981572637 | 07:35:55Z / ac511a3a9e279ec6024a7306a5529ccc78ef65a9 | [16376859723](https://github.com/Rogerhu12/math-research-public/actions/runs/48496981344/artifacts/16376859723) | 20258 / 1af3e67282f2acbf90fa998aece5f57441a6f3ebe27a34926d5bddcfd695c9b9 |
+Word and native job|Original UTC rule read|Artifact|Output bytes and SHA256
+-|-|-|-
+small / 148981572462|07:35:51Z / ac511a3a9e279ec6024a7306a5529ccc78ef65a9|[16378175574](https://github.com/Rogerhu12/math-research-public/actions/runs/48496981344/artifacts/16378175574)|21064 / 8caf1181957a1890c3ec4cb57dc702035d58d21f68a0ffbe6f0b357944f936b7
+middle / 148981572180|07:35:52Z / ac511a3a9e279ec6024a7306a5529ccc78ef65a9|[16376944397](https://github.com/Rogerhu12/math-research-public/actions/runs/48496981344/artifacts/16376944397)|20671 / 8d2e892e421ba92cb72f433306cbb388fdf5b2f4c2d7bfd5684507d9baa0cfa5
+broad / 148981572637|07:35:55Z / ac511a3a9e279ec6024a7306a5529ccc78ef65a9|[16376859723](https://github.com/Rogerhu12/math-research-public/actions/runs/48496981344/artifacts/16376859723)|20258 / 1af3e67282f2acbf90fa998aece5f57441a6f3ebe27a34926d5bddcfd695c9b9
 
 All three actual partial clone/pull checks compared the same three README files against 399122ec09e684825d76d850988b2650ded6e9c2, with empty differences. Each native output carries the actual controls, brackets, calibration, original fitted vectors, rank and both held grids. The following original scalars give for every row the grid order, active column rank, training maximum and the three normalized errors on each independent material grid.
 

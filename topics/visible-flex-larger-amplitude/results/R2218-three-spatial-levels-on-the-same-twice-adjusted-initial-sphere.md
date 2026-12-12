@@ -8,11 +8,11 @@ $$
  .622,\ .703125,\ .814,\ .8809,\ .926,\ .99475,\ .995,\ 1 .
 $$
 
-|Shoulder, disk, frequencies|Knot fraction|Peak ppb|At .247|At .995|At 1|Largest absolute curvature|
-|---|---:|---:|---:|---:|---:|---:|
-|170,118,59|.63|.399770|.135537|.257895|.255752|3.029734|
-|233,161,76|.79|.395541|.056788|.171382|.171247|3.029765|
-|310,205,80|.918|.382754|.030036|.134865|.077776|3.029772|
+Shoulder, disk, frequencies|Knot fraction|Peak ppb|At .247|At .995|At 1|Largest absolute curvature
+-|-:|-:|-:|-:|-:|-:
+170,118,59|.63|.399770|.135537|.257895|.255752|3.029734
+233,161,76|.79|.395541|.056788|.171382|.171247|3.029765
+310,205,80|.918|.382754|.030036|.134865|.077776|3.029772
 
 The three metric peaks all occur at $.703125$. The curvature peaks all occur at $1$ on the shoulder, near the waist and angular coordinate zero. At $.995$ the finest curvature reading is only $3.011439$ but this is a different time. The reported sequence retains the endpoint. Neither the $.01$ ppb target nor the R2194 sufficient curvature test is attained. The sixteen sections do not control the intervening times.
 

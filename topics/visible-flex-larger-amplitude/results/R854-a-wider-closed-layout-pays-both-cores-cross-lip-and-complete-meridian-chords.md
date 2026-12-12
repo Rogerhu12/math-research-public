@@ -65,12 +65,12 @@ An outer lip point and a point of either core with \(s\le1.43\) therefore cost m
 
 For additional pairs denote the shorter *source* longitude difference by \(\Delta\). The actual longitude of a lip relative to its own skew primitive differs from that source by at most .15, and on a core the difference is zero. After removing the respective primitives the horizontal radii are at least .489 on the inner lip, \( (2-.47\sin(.60))\cos(.60)>1.43\) on the outer lip, and .825 on either core. For two planar projections with radii \(r_1,r_2\) and real angle difference \(d\), their distance is at least \(2\sqrt{r_1r_2}\sin(d/2)\). Reinstate the two primitives with cost at most \(2\pi m_P\). It follows that each pair listed here has actual distance exceeding .2844:
 
-| Pair | Sufficient lower bound on \(\Delta\) |
-| --- | ---: |
-| Two outer lip points | .51 |
-| Two inner lip points | .90 |
-| Outer lip and either core | .42 |
-| Inner lip and either core | .61 |
+Pair|Sufficient lower bound on \(\Delta\)
+-|-:
+Two outer lip points|.51
+Two inner lip points|.90
+Outer lip and either core|.42
+Inner lip and either core|.61
 
 For instance the closer margins in the two inner cases are \(2(.489)\sin(.30)-2\pi m_P>.288\) and \(2\sqrt{.489(.825)}\sin(.23)-2\pi m_P>.289\). These are full all-angle exclusions above the stated thresholds. They do not rely on nearest sampled vertices or on the candidate being embedded.
 

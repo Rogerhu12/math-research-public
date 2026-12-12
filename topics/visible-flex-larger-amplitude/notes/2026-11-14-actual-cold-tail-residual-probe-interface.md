@@ -4,10 +4,10 @@
 
 ## 冻结入口
 
-| 文件 | SHA256 |
-|---|---|
-| `computations/exact_20261114_tail_cold_residual_probe.py` | `5baf4b5505da6e124420253996630f6ebe6ecbc019f26938fa5747b147598515` |
-| `computations/exact_20261114_tail_cold_residual_probe_hook.mjs` | `ad64dbc9ac33bcb51d693445649bf15164df7742587087a50dfe4ddb5dc117bd` |
+文件|SHA256
+-|-
+`computations/exact_20261114_tail_cold_residual_probe.py`|`5baf4b5505da6e124420253996630f6ebe6ecbc019f26938fa5747b147598515`
+`computations/exact_20261114_tail_cold_residual_probe_hook.mjs`|`ad64dbc9ac33bcb51d693445649bf15164df7742587087a50dfe4ddb5dc117bd`
 
 在本公开仓库自己的 Actions、仓库根目录运行：
 

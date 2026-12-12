@@ -151,10 +151,10 @@ The twelvefold rotation cancels the horizontal part of $\oint vT\,ds$. The verti
 
 The original [source](../scripts/20261210-gqrz-periodic/gqr_periodic.py) has 4518 bytes, Git blob e335f47a4a933f56db37008551bba11256e6428d, SHA-256 8a3b266429deafdd1c1caace95f691aaf3b0741ab08348a5d8cf20d42a8609c9. Native run 48458194021 used Python 3.12, NumPy 2.2.6 and SciPy 1.15.3, with TEST_MODE low and high, GLOBAL_RETURN set to the matching mode-return.json. The two jobs actually pulled 02:39:17Z and 02:39:18Z on 2026-12-10 at 3fa666fdba2ee7024eef871c6a87ce4e0fd8e7b7 with three governing README comparisons unchanged. They sampled 129 locations along each positivity chord at grids 4096 and 8192, then audited the candidates selected on the finer grid independently at 16384. The per-job original records are:
 
-| Modes | Job | Artifact | Complete return bytes | SHA-256 |
-|---|---|---|---:|---|
-| 1–6 | 148851578139 | 16360750287 | 82028 | cf84ee59fd332510b37525533ce79456bf54c4916401e3b17746b16e698acb47 |
-| 7–12 | 148851578563 | 16360337639 | 147078 | c20507c9f23350ebc77ef67ee370c33cc970b50ac57bcda0fd29d558a4545c33 |
+Modes|Job|Artifact|Complete return bytes|SHA-256
+-|-|-|-:|-
+1–6|148851578139|16360750287|82028|cf84ee59fd332510b37525533ce79456bf54c4916401e3b17746b16e698acb47
+7–12|148851578563|16360337639|147078|c20507c9f23350ebc77ef67ee370c33cc970b50ac57bcda0fd29d558a4545c33
 
 The candidate counts for $n=1,\ldots,12$ were $0,0,0,24,38,31,39,28,29,24,19,28$. For $n\ge4$ the sign brackets in the frozen code select sample locations according to floating-point quadrature of the identically zero vertical integral. They have no interpretation as isolated roots or an exhaustive sampling of the positive line segment. The original $260$ selected matrices had lowest singular values from $.0041475840$ to $.738648203$ after the program's row and column normalizations. The determinants had both signs for each $4\le n\le12$. These are numerical diagnostics of the matrix on selected speed inputs. They supply no directed nonvanishing certificate, no compatible profile and no common-metric second-order path. The scalar called sampled center diameter is a quadrature observation only. An exact movie whose first field or unbent leaf collars differ from these hypotheses remains open. Whole closed embedding bounds, all-time reach and macroscopic motion for the changed input remain open.
 

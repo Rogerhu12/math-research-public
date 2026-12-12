@@ -18,16 +18,16 @@
 
 ## 3. 实际起点与目标
 
-| 项目 | 精确值 |
-|---|---|
-| run/attempt | 45904402595/1 |
-| actual40 report | e62c283ee56a36e82e626762f002c484a5bd5209ad576813983784a64d6f3d84 |
-| actual40 whole checkpoint | 75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3 |
-| original40 driver | 0f542de9ab1f91f5ca27a0efe315b0ee96beddd3e3972ba12fbc5140221623a6 |
-| full unchanged model | b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086 |
-| fixed scalar profile | 364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853 |
-| complete jet-sum norm | c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa |
-| original fixed reference parent | d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04 |
+项目|精确值
+-|-
+run/attempt|45904402595/1
+actual40 report|e62c283ee56a36e82e626762f002c484a5bd5209ad576813983784a64d6f3d84
+actual40 whole checkpoint|75f0fd9fab2b2c542fdaf3da6fef970332e252d6da364e35a19219420c46bdd3
+original40 driver|0f542de9ab1f91f5ca27a0efe315b0ee96beddd3e3972ba12fbc5140221623a6
+full unchanged model|b28b7f76ea615cb317b4ca98f0d4b75a67c1e2792abc47e6f86c91266773d086
+fixed scalar profile|364e73ce2ed258b923c0dff10a1c4dfdc846e143930d4c56b55944d0d2c18853
+complete jet-sum norm|c4b2b25d8e8964139c82103b748a8573409cf9c996ebceb3c687596eabeba0fa
+original fixed reference parent|d466ef7605281dcb951f821fe2de08953c53eb3a021a08a436f9529c6af4de04
 
 原物理空间为M160/J923/N2048、完整1,333,370自由量，包含全部原均值/ω、自由core和H；完整逻辑残差行数45,324,288。原实际40末位置计数2813/2780仅作为实际证据，**不能替代位置集合本身**。
 

@@ -10,14 +10,14 @@ For t=s−.995 and clamped quintic S(u)=10u³−15u⁴+6u⁵, add A[S(t/w)−S(t
 
 DOP853, rtol1e−13, atol1e−16, explicit max/first step .000015625, target1.0; RHS endpoint Gram uses independent8192 angles. No failed state is a new parent.
 
-|w|A|last accepted s|reached1.0|nodes / RHS|endpoint relative Gram|
-|---|---:|---:|---|---:|---:|
-|.001|−.5|.9977273981296616|no|185 /2328|—|
-|.001|.5|.9975190130657777|no|172 /2159|—|
-|.001|1|.9974251746769252|no|164 /2027|—|
-|.005|−1.5|.9977884566824422|no|189 /2387|—|
-|.005|−3|1.0|yes|322 /3853|2.4393092161721222e−6|
-|.005|−5|1.0|yes|322 /3853|8.173149194819798e−7|
+w|A|last accepted s|reached1.0|nodes / RHS|endpoint relative Gram
+-|-:|-:|-|-:|-:
+.001|−.5|.9977273981296616|no|185 /2328|—
+.001|.5|.9975190130657777|no|172 /2159|—
+.001|1|.9974251746769252|no|164 /2027|—
+.005|−1.5|.9977884566824422|no|189 /2387|—
+.005|−3|1.0|yes|322 /3853|2.4393092161721222e−6
+.005|−5|1.0|yes|322 /3853|8.173149194819798e−7
 
 All four failures are Q/W/H domain evaluations, not proofs of nonextendability. The −5 case has sampled endpoint Hmin .0002095000964062078; the −3 case has3.539112573027612e−6. New ideal reference R/L are .5352963422811989/1.2997166467351668 for −3 and .5376528172492877/1.3063833134018337 for −5. These floating reference values are not interval bounds. Reaching1.0 and an endpoint Gram below1e−6 do not certify the whole common-jet quintic, the old/new C² join, or any closed-tail condition. The −5 whole segment and explicit jet bridge are the next necessary read.
 

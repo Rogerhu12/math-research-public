@@ -8,10 +8,10 @@ Original whole sources remain fixed at1f76f9b90902814d6884d57f986b56df4156e08a a
 
 ## Complete manifests and recovery
 
-| Run | Whole bytes | Git blob | SHA256 |
-| --- | ---: | --- | --- |
-| [68](https://github.com/Rogerhu12/math-research-public/blob/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json) | 10107 | 61d2d23237c59989b9aebebe040c0d65311e4d47 | 44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598 |
-| [82](https://github.com/Rogerhu12/math-research-public/blob/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json) | 8541 | 3d02c6c440f1137a7ef1ebee12e1f7330a7310b6 | c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2 |
+Run|Whole bytes|Git blob|SHA256
+-|-:|-|-
+[68](https://github.com/Rogerhu12/math-research-public/blob/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes/2026-12-01-run68-completed-report-manifest.json)|10107|61d2d23237c59989b9aebebe040c0d65311e4d47|44fffe0f7037b3888c670dc845a65214a6dfce53019e974492da766143398598
+[82](https://github.com/Rogerhu12/math-research-public/blob/c5de76a9d7b09a24b68f50106fd976c1d3708573/topics/visible-flex-larger-amplitude/notes/2026-12-01-run82-completed-report-manifest.json)|8541|3d02c6c440f1137a7ef1ebee12e1f7330a7310b6|c0112f8538224296eb2146e3114a088a7ce4ceac4f326aa7e5cbf37c2cdf49f2
 
 All complete manifests were read and matched the unchanged [reader](../scripts/restore_run68_run82_completed_reports.py)'s embedded full hashes before their earlier retirement. Each binds every whole original/current output, complete source/input and original command/environment.
 

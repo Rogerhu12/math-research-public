@@ -30,12 +30,12 @@ The logarithmic radius has independent cubic radial and angular controls, vanish
 
 There were five natural cubic time controls. The first $11\times24\times5$ ordinary spatial/time grid had up to 42 limited-memory quasi-Newton iterations. The second $17\times40\times7$ grid had up to 68. Both also used separate radial probes near the hard boundaries. The final independent ordinary grid was $33\times80\times13$ with additional probes at $.006,.033,.095$ from each end. The optimizer used the three entries relative to the current mean metric and the sampled two-sided rolling and curvature losses on the reflected closed cloud. Curvatures were penalized above $1/.997$ and rolling spheres had radius $.997$. The fitted world three-row errors below are relative to the actual first frame.
 
-|Word|$L$|Final relative $ss,sq,qq$ errors|Peak sampled curvature magnitude|Maximum rolling debt|Initial sampled radius|
-|---|---:|---|---:|---:|---:|
-|low short|4.6|2.95996, 1.29209, .91719|181.13|.98189|4.62372|
-|low middle|5.2|2.97717, 1.29306, .90766|182.18|.98068|4.62372|
-|low metric|5.2|2.92860, 1.29297, 1.54438|183.29|.98754|4.62373|
-|high|5.2|7.51646, 1.53255, .55872|165.06|.86626|4.67138|
+Word|$L$|Final relative $ss,sq,qq$ errors|Peak sampled curvature magnitude|Maximum rolling debt|Initial sampled radius
+-|-:|-|-:|-:|-:
+low short|4.6|2.95996, 1.29209, .91719|181.13|.98189|4.62372
+low middle|5.2|2.97717, 1.29306, .90766|182.18|.98068|4.62372
+low metric|5.2|2.92860, 1.29297, 1.54438|183.29|.98754|4.62373
+high|5.2|7.51646, 1.53255, .55872|165.06|.86626|4.67138
 
 The low metric word used curvature/rolling weights $.015/.24$ versus $.08/.60$ in the other words. The final minimum sampled positive star supports were $.30894,.31182,.10488,1.00003$ in table order. Every mesh found large violations away from the true hard data. The world derivative stencil straddled the sharply varying $.002$ carrier near each collar; finite-grid boundary row differences reached about $5.82\cdot10^{-5}$ and cannot be substituted for the exact trace or a continuous global bound. The analytic initial radius ceiling is $4.981$, independently of the sampled maxima shown. These tests retain actual embeddedness but do not pass the common-metric or reach requirements.
 

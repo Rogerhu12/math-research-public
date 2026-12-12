@@ -16,10 +16,10 @@ a_h(q)=\sqrt{|X_h(q)|^2-r^2}.
 $$
 The other rim is a quarter image. Orthogonality preserves the scalar values and chord lengths, with the actual quarter relabeling at both times. The following upper bounds apply uniformly for every $h\in[h_0,h_1]$.
  
-| Quantity | Certified bound |
-|---|---:|
-| Pointwise range of $a_h$ | $.6635438<a_h<1.048367$ |
-| Oscillation within any one time | $<.271714$ |
+Quantity|Certified bound
+-|-:
+Pointwise range of $a_h$|$.6635438<a_h<1.048367$
+Oscillation within any one time|$<.271714$
 | Angular derivative on the rim | $|\partial_q a_h|<.499740$ |
 | Full two-dimensional hard material gradient | $|da_h|_g<.963572$ |
 | Ratio $|a_h(q)-a_h(q')|/|X_0(q)-X_0(q')|$ over all distinct points of one rim | $<.758003$ |

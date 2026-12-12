@@ -8,15 +8,15 @@
 
 ## 独立文件及固定身份
 
-| 文件 | SHA256 |
-| --- | --- |
-| `geometry_20261114_zero_rk_native_probe.py` | `c5b14f0a760ec36c47206e1024e7c53b0217488b13dcbf0a7a7040ef2db0521d` |
-| `geometry_20261114_zero_rk_native_probe_hook.mjs` | `7273f97922059d7673f4354a972ffe20ca97fdccff9fb916d62d48d4f6b21ff2` |
-| 原初猜器 `geometry_20261114_zero_rk_stage_initializer.mjs` | `aad7ca6ebddf91dee6b38a454543bc16a5308f5474428fb1add09763c0c56288` |
-| 原 `f6tail_cusp_grid.mjs` | `b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f` |
-| 原 `tail_frozen_worker.mjs` | `3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054` |
-| 原 `exact_20261114_true_tail_client.py` | `1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09` |
-| 实际 request19 `summary.json` | `5c9203ce46b44de31d187c3dce43f94f30524cb25c9beaf31b9d893f05d640b1` |
+文件|SHA256
+-|-
+`geometry_20261114_zero_rk_native_probe.py`|`c5b14f0a760ec36c47206e1024e7c53b0217488b13dcbf0a7a7040ef2db0521d`
+`geometry_20261114_zero_rk_native_probe_hook.mjs`|`7273f97922059d7673f4354a972ffe20ca97fdccff9fb916d62d48d4f6b21ff2`
+原初猜器 `geometry_20261114_zero_rk_stage_initializer.mjs`|`aad7ca6ebddf91dee6b38a454543bc16a5308f5474428fb1add09763c0c56288`
+原 `f6tail_cusp_grid.mjs`|`b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f`
+原 `tail_frozen_worker.mjs`|`3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054`
+原 `exact_20261114_true_tail_client.py`|`1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`
+实际 request19 `summary.json`|`5c9203ce46b44de31d187c3dce43f94f30524cb25c9beaf31b9d893f05d640b1`
 
 新 Python 还固定核对 request17 的失败 response、iteration0 recovery、ready、intent、capacity、runtime-config 和 request19 原冻结探针源。它剥离的配置项只有既有 I/O 路径；全部数学配置及容差逐项保持。原 seeded-zero helper 仅提供身份比较函数；实例化的是原 `TailClient`，不调用其 `solve`，不复用零响应冒充新 $H$。
 

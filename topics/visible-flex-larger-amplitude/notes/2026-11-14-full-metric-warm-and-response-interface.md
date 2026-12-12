@@ -6,10 +6,10 @@
 
 ## 源与真实输入身份
 
-| 文件 | 字节数 | SHA-256 |
-| --- | ---: | --- |
-| computations/geometry_20261114_full_metric_projection_warm.py | 30,576 | 8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0 |
-| computations/geometry_20261114_full_metric_projection_response.py | 2,518 | a24f2e528e35ff7944b56c8fc5a3a1c99ffc7bf2cb5a886cc82990aa85e02117 |
+文件|字节数|SHA-256
+-|-:|-
+computations/geometry_20261114_full_metric_projection_warm.py|30,576|8fb6411e7b876713725a80c2dbe9e322cc277001b0692ccc59e0edd59ec4e8b0
+computations/geometry_20261114_full_metric_projection_response.py|2,518|a24f2e528e35ff7944b56c8fc5a3a1c99ffc7bf2cb5a886cc82990aa85e02117
 
 本入口固定消费已推送的完整 H helper：
 

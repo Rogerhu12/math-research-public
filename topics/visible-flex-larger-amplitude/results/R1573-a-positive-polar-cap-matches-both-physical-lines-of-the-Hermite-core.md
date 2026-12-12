@@ -33,15 +33,15 @@ The ratio increases strictly from $32/25$ to $8/5$ in the open interval. Indeed 
 
 The cut is deliberately to the left of the turning point $-\sqrt A$. The [rational enclosure](../scripts/r1511-explicit-outer/finite_core_positive_pole.py) gives the following intervals; multiply endpoints by $10^{-12}$.
  
-| Quantity at $X_b$ | Integer endpoints |
-|---|---|
-| $r_X/r$ | 1058599988439, 1058599988440 |
-| $k_2=(a+8/5)/(r_X/r)$ | 2163296414464, 2163296414465 |
-| $k_5=(a+4-5/4)/(r_X/r)$ | 3249636875978, 3249636875979 |
-| $J_5/J_2$ | 1287369539207, 1287369539208 |
-| $\theta$ | 42106372863, 42106372864 |
-| $\rho$ | 722166958708, 722166958709 |
-| $\kappa=(X_b^2-A)/(r_X/r)^2$ | 18696900288, 18696900289 |
+Quantity at $X_b$|Integer endpoints
+-|-
+$r_X/r$|1058599988439, 1058599988440
+$k_2=(a+8/5)/(r_X/r)$|2163296414464, 2163296414465
+$k_5=(a+4-5/4)/(r_X/r)$|3249636875978, 3249636875979
+$J_5/J_2$|1287369539207, 1287369539208
+$\theta$|42106372863, 42106372864
+$\rho$|722166958708, 722166958709
+$\kappa=(X_b^2-A)/(r_X/r)^2$|18696900288, 18696900289
 
 The proof of the enclosure sets $t=-X$ and expands $v(t)=r(-t)$ with $v(0)=1,v'(0)=-1$. The coefficients satisfy $(k+1)(k+2)v_{k+2}=v_{k-2}-A v_k-2a(k+1)v_{k+1}$ with missing negative terms zero. On $|t|\le2$ the max-norm first-order system is bounded by $7$ and $|v|\le e^{14}<2^{21}$. Cauchy's coefficient estimate therefore bounds both value and derivative tails by explicit geometric series at $t=4/5$. Positive-radius interval evaluation on eight subintervals verifies $r,r_X>0$ throughout the new continuation. Rational bisection of the strictly increasing ratio gives the remaining intervals. Three original budgets at degrees 48, 64 and 80 and square-root precisions 96, 128 and 160 bits completed; the displayed intervals are shared by the latter two. Native 48508408992/job 149020116175 read all three unchanged rules after its actual 2026-12-10T08:50:18.054086314Z pull of 399cae3b995dbc91b60a03034f514fdf14f8833c. Original artifact 16384272825, 462 B, SHA256 42d88fdf5e444be4e142c672c5b11264cac5f4b13b16164eb31eb97550121aae, holds all three interval returns.
 

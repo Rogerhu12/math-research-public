@@ -8,11 +8,11 @@ Complete sources and full original inputs remain bound by the unchanged requests
 
 ## Complete manifests and recovery
 
-| Run | Whole bytes | Git blob | SHA256 |
-| --- | ---: | --- | --- |
-| [84](https://github.com/Rogerhu12/math-research-public/blob/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-reports-manifest.json) | 7611 | 10ff12115dac3c6bbb41c9e0477f71c0e824b818 | e18d7fe1cc589aca4565444e425bae1766b97ea729cdb2179b05e6d1c67723c2 |
-| [94](https://github.com/Rogerhu12/math-research-public/blob/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json) | 8756 | f585555179ba5653c41cb2b4255d9ba739f57d68 | aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008 |
-| [142](https://github.com/Rogerhu12/math-research-public/blob/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json) | 12753 | d940656d4606652626b8039aa59f71d828a205a7 | 49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831 |
+Run|Whole bytes|Git blob|SHA256
+-|-:|-|-
+[84](https://github.com/Rogerhu12/math-research-public/blob/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes/2026-12-01-run84-completed-reports-manifest.json)|7611|10ff12115dac3c6bbb41c9e0477f71c0e824b818|e18d7fe1cc589aca4565444e425bae1766b97ea729cdb2179b05e6d1c67723c2
+[94](https://github.com/Rogerhu12/math-research-public/blob/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes/2026-12-01-run94-completed-reports-manifest.json)|8756|f585555179ba5653c41cb2b4255d9ba739f57d68|aef14fd7e57d90cb6d0b2675d393168e5c4a60d165596e39c42d536d332c4008
+[142](https://github.com/Rogerhu12/math-research-public/blob/ff8f8f1dc557feb744a40661279a4203058f4be6/topics/visible-flex-larger-amplitude/notes/2026-12-01-run142-completed-reports-manifest.json)|12753|d940656d4606652626b8039aa59f71d828a205a7|49dc9ff13c16547f25180d505caf243cbd6cd51356e2af43ad90e246e9c44831
 
 All complete manifests were read and matched the unchanged [reader](../scripts/restore_run84_run94_run142_completed_reports.py)'s embedded full hashes before their earlier retirement. Each binds every whole original/current output, complete source/input and original command/environment.
 

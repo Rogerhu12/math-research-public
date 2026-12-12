@@ -13,10 +13,10 @@
 
 这里的 source commit 是各 child 真正使用的固定来源工作树，不以队列提交代替：
 
-| actual stage | step | 完整脚本 | 实际 source commit | source SHA256 | seconds | exit |
-|---|---|---|---|---|---:|---:|
-|4|complete-run09-public-reference-analytic-frame-J3-packets-first-20261127|launch_run09_public_reference_analytic_frame_actions.py|3f8725447ecab9fad13525ef233852c0df18d5df|84d453f5dbade82fd10fcbf390d49eb190c063c89cd174dc599c6004f9b46ccd|10.754519880999396|1|
-|5|actual-run09-public-reference-analytic-frame-J3-packets-first-20261127|read_run09_public_reference_analytic_frame_so3_report.py|226f6bef7990aa028d43713fa2ab1de6e71abb58|47409b634fe48ffd79738d2456494fdf97db50b1ce00b3553b72f164f263b5aa|5.7503399750003155|1|
+actual stage|step|完整脚本|实际 source commit|source SHA256|seconds|exit
+-|-|-|-|-|-:|-:
+4|complete-run09-public-reference-analytic-frame-J3-packets-first-20261127|launch_run09_public_reference_analytic_frame_actions.py|3f8725447ecab9fad13525ef233852c0df18d5df|84d453f5dbade82fd10fcbf390d49eb190c063c89cd174dc599c6004f9b46ccd|10.754519880999396|1
+5|actual-run09-public-reference-analytic-frame-J3-packets-first-20261127|read_run09_public_reference_analytic_frame_so3_report.py|226f6bef7990aa028d43713fa2ab1de6e71abb58|47409b634fe48ffd79738d2456494fdf97db50b1ce00b3553b72f164f263b5aa|5.7503399750003155|1
 
 ## 2. Actual4 的确切输出及未返回范围
 

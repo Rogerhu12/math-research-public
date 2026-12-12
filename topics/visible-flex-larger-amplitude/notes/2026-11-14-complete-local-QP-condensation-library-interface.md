@@ -22,14 +22,14 @@ model = CondensedModel(
 
 公共属性：
 
-| 名称 | 定义 |
-|---|---|
-| local_indices | 原坐标中的完整局部索引，readonly |
-| local_gradient | 从完整原g导出的局部仿射梯度，readonly |
-| local_center | 保存的局部平方根模型中心，readonly；不冒原H精确中心 |
-| report | JSON安全的来源、过程、字节与资源记录 |
-| last_local_solve | 最近一次局部逆的有限模型残差诊断 |
-| last_recovery | 最近一次实际完整恢复的原H残差、局部偏差和外部梯度记录 |
+名称|定义
+-|-
+local_indices|原坐标中的完整局部索引，readonly
+local_gradient|从完整原g导出的局部仿射梯度，readonly
+local_center|保存的局部平方根模型中心，readonly；不冒原H精确中心
+report|JSON安全的来源、过程、字节与资源记录
+last_local_solve|最近一次局部逆的有限模型残差诊断
+last_recovery|最近一次实际完整恢复的原H残差、局部偏差和外部梯度记录
 
 公共运算：
 

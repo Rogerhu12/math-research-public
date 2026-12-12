@@ -46,13 +46,13 @@ $$\|g^{-1/2}(\widehat F^*e-g)g^{-1/2}\|_{\rm op}\le \varepsilon_i.$$
 
 本次唯一恢复 session 为57122，于19:13 UTC实际 exit0。终态计数为819已完成、0剩余、0失败、0异常、`fatal=null`；其中710份原样复用、109次新调用，覆盖818个不同原胞。恢复用时1360.232457秒，峰值RSS244888KiB；这不是宣称单次从空目录计算全部819片的耗时。
 
-| 本次实际证据 | SHA256 |
-|---|---|
-| 完整恢复终态 `parallel-pulse-gram-fixed-recovery/result.json` | `df41433b71147ac11d3f0193be31323d7e23a879cb2b05231d3a3e166b0d88fb` |
-| 简短终态摘要 `parallel-model-pulse-full-gram-terminal-summary.json` | `5e8faeb264315283ff0b749c38e9b75ace5bd0dfd146fb79f2013779691ab308` |
-| 胞817 before | `b42fc9355cc1634ab5841ea185936091516e313eb1ce7f4dd724a3a14619d52f` |
-| 胞817 after | `f137ec00250568821427e3bbcf134ddda8ab119bf5f091ddd4b94e81d53a7b37` |
-| 完整逐call日志 | `0d030d92831e8d81bafbdb5857bacc10c2e7cb6a8f6139e23b91b676c37ad102` |
+本次实际证据|SHA256
+-|-
+完整恢复终态 `parallel-pulse-gram-fixed-recovery/result.json`|`df41433b71147ac11d3f0193be31323d7e23a879cb2b05231d3a3e166b0d88fb`
+简短终态摘要 `parallel-model-pulse-full-gram-terminal-summary.json`|`5e8faeb264315283ff0b749c38e9b75ace5bd0dfd146fb79f2013779691ab308`
+胞817 before|`b42fc9355cc1634ab5841ea185936091516e313eb1ce7f4dd724a3a14619d52f`
+胞817 after|`f137ec00250568821427e3bbcf134ddda8ab119bf5f091ddd4b94e81d53a7b37`
+完整逐call日志|`0d030d92831e8d81bafbdb5857bacc10c2e7cb6a8f6139e23b91b676c37ad102`
 
 从空目录完整复现时，先按[实际完整pulse候选](../notes/2026-11-17-parallel-numerical-pulse-arclength-prefix.md)的配方重建相同输入，再用已刊[固定全批源](../notes/2026-11-17-parallel-model-pulse-gram-fixed-full-batch.py)。T为题目录，WORK为仓库外目录：
 

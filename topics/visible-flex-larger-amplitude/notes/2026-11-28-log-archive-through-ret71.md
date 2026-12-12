@@ -4,14 +4,14 @@
 
 此路径继续保留原有导航入口。原正文与上面的 main 历史版本是同一个 Git blob；正文、其中的结论、错误更正、失败记录和历史链接均未改写。查看完整历史页面可沿原提交中的相对链接继续阅读。
 
-| 原件身份 | 值 |
-| --- | --- |
-| 原入口 | `2026-11-28-log-archive-through-ret71.md` |
-| 完整原件所在提交 | `fdbe7d39759eda842eb6b7f5ceebea234067a268` |
-| 提交内原路径 | `topics/visible-flex-larger-amplitude/log.md` |
-| 原文字节数 | 95481 |
-| Git blob | `16886cc06e2e1d60afcbd17eb5206a4325756d2b` |
-| SHA256 | `d7d4e24c279cdba6d3c1fc6929402323dc53711423a25560f322e730046c6c49` |
+原件身份|值
+-|-
+原入口|`2026-11-28-log-archive-through-ret71.md`
+完整原件所在提交|`fdbe7d39759eda842eb6b7f5ceebea234067a268`
+提交内原路径|`topics/visible-flex-larger-amplitude/log.md`
+原文字节数|95481
+Git blob|`16886cc06e2e1d60afcbd17eb5206a4325756d2b`
+SHA256|`d7d4e24c279cdba6d3c1fc6929402323dc53711423a25560f322e730046c6c49`
 
 完整原文可直接从上述提交读取：
 

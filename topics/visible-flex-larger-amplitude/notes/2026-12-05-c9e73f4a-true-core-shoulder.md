@@ -38,15 +38,15 @@ $$
 
 [47457643972](https://github.com/Rogerhu12/math-research-public/actions/runs/47457643972)/job145475038683/art15906213433成功，提交5a26b09f623a7edab9a8cf17a55f7d87365646d2。根完整取得71418字符日志，逐条检查全部31条科学输出及manifest；完整状态只在工件。ZIP580866B、SHA256 **7f90f683191b496537bdc3c4b8e43f1821acd84336a45d8a611fc47cee314ba0**。
 
-|实际阶段|接受倍数|全张量峰|
-|---|---:|---:|
-|原mixed初图|—|.008204150034078666|
-|design1|.38|.006706655765234922|
-|design2|.65|.0054491478985740005|
-|design3|.65|.004846503357391123|
-|design4，随后固定全部g|.38|.004696653533826953|
-|refined1，同一g|.65|.004458882603464951|
-|refined2，同一g|.65|.004399128086142384|
+实际阶段|接受倍数|全张量峰
+-|-:|-:
+原mixed初图|—|.008204150034078666
+design1|.38|.006706655765234922
+design2|.65|.0054491478985740005
+design3|.65|.004846503357391123
+design4，随后固定全部g|.38|.004696653533826953
+refined1，同一g|.65|.004458882603464951
+refined2，同一g|.65|.004399128086142384
 
 四设计步的采样κD分别9.9835819597、9.9853359925、9.9851352271、9.9846719232。六个锥模型均给AlmostSolved且跑满20次交换；部分模型末轮仍有几何行，接受依据是重建后的实际非线性检查，不能用锥状态替代几何通过。
 
@@ -63,18 +63,18 @@ $$
 
 以下均为SHA256；states/是工件内路径，生成数据不写Git。
 
-|成员|SHA256|
-|---|---|
-|inputs.json|270c19f607e5ee54a900ad339f18c2cb0d948cd16726262f3968def9511671d8|
-|shoulder.jsonl|ad8c4fa92f0d7199ed92237a71f49c31442ac2f791dea5fc1f1a613ec43a8bdd|
-|states/selected-start.json|e95b6943d81b21744cd1b1dc729cf4a0abfa9553cede1f57ab01271a197749da|
-|states/design1.json|7e826660a786517e46297c65e4b20ba6cb8a08abbb41e574247a1a5328142121|
-|states/design2.json|5c99345914fe3691d4c12adc175788ab7e8c3a0bf20d57704552debc5949844f|
-|states/design3.json|fc496a4e9fcbc321291e10531308bb53271d750b8cfc98f3b2ed49a0d7e797a4|
-|states/design4.json = frozen-reference.json|58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686|
-|states/refined1.json|fc155f6fe3dcd9fba77ee9c96144ccce2cfc0b03249d979b346dbba220097b5e|
-|states/refined2.json = refined-final.json|7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243|
-|states/mixed-guide.json|79edbbb4a39de7a1e30e97d2848c128320d2c204fd62a207ee672eefd12bb532|
+成员|SHA256
+-|-
+inputs.json|270c19f607e5ee54a900ad339f18c2cb0d948cd16726262f3968def9511671d8
+shoulder.jsonl|ad8c4fa92f0d7199ed92237a71f49c31442ac2f791dea5fc1f1a613ec43a8bdd
+states/selected-start.json|e95b6943d81b21744cd1b1dc729cf4a0abfa9553cede1f57ab01271a197749da
+states/design1.json|7e826660a786517e46297c65e4b20ba6cb8a08abbb41e574247a1a5328142121
+states/design2.json|5c99345914fe3691d4c12adc175788ab7e8c3a0bf20d57704552debc5949844f
+states/design3.json|fc496a4e9fcbc321291e10531308bb53271d750b8cfc98f3b2ed49a0d7e797a4
+states/design4.json = frozen-reference.json|58e84798d9deebccd08a8730ee0c3e7e1c1ef11b10f4c0dfc09f98e5519ec686
+states/refined1.json|fc155f6fe3dcd9fba77ee9c96144ccce2cfc0b03249d979b346dbba220097b5e
+states/refined2.json = refined-final.json|7addae3eecd1a0d6fa033758b23a2681160986cc4c9f67b028336207b2468243
+states/mixed-guide.json|79edbbb4a39de7a1e30e97d2848c128320d2c204fd62a207ee672eefd12bb532
 
 继续只接7add…末世界及58e…全g；旧本地5da…较差末态不再用作后继。下一轮引入固定C²材料切向伴随场以改善形变列的条件，并逐步继续真实固定g精化；另独立重证新世界连续几何。约.00440距离1e−6仍约4400倍，整域谱、固定输入到容差、全图微分同胚、新全时reach与最终多相位网格都未完成。
 

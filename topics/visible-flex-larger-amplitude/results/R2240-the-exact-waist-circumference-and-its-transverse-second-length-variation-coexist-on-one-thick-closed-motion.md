@@ -34,8 +34,8 @@ The horizontal scale differs from one by less than $4\,10^{-9}$ by R2259. Both w
 
 The [immutable generator](https://github.com/Rogerhu12/math-research-public/blob/1aa257de1ace41b545b9acd9ead8dc50adcbbdce/.github/workflows/larger-6b811939-osc-frozen-metric.yml) restores the original 320-bit Arb waist coefficients and contains the complete $\mathtt{index\_native.py}$. [Actions run 48937763903](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903) used 3,072 time and 6,144 longitude subdivisions in each slab, positive denominator enclosures, and the endpoint symmetries. The reported radii refer to the original material diameter bound in R2194.
 
-| Slab, job, artifact | JSON SHA-256 | ZIP SHA-256 |
-|---|---|---|
-| 0, 150515123273, [16602938844](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903/artifacts/16602938844) | a2a5606cc9ae42754049f0a4623361277375f53d1e0c70c429d301ad5d738e1e | 49eb2fe4811623693d4418cc7f0b3ad50f3764fa24548deab9d8e60095821f87 |
-| 1, 150515123293, [16603436506](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903/artifacts/16603436506) | 94859d91619993dc79c5b53760398b0a3c08220a69a4a91a7744f9aabeff055d | ee0ae6d51d2170ea07d0f2b98c25dc979df630e2e18daaba81099f8fa4b65ff5 |
-| 2, 150515122961, [16602509499](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903/artifacts/16602509499) | 90911c5df5fa68207815563656c762e8aacb92e40d1f32c2aed4d6ad613b2cb1 | ccd092e4597970384fc7080fb09033aea153c84b5e697ea6b699f6d4c514f1a6 |
+Slab, job, artifact|JSON SHA-256|ZIP SHA-256
+-|-|-
+0, 150515123273, [16602938844](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903/artifacts/16602938844)|a2a5606cc9ae42754049f0a4623361277375f53d1e0c70c429d301ad5d738e1e|49eb2fe4811623693d4418cc7f0b3ad50f3764fa24548deab9d8e60095821f87
+1, 150515123293, [16603436506](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903/artifacts/16603436506)|94859d91619993dc79c5b53760398b0a3c08220a69a4a91a7744f9aabeff055d|ee0ae6d51d2170ea07d0f2b98c25dc979df630e2e18daaba81099f8fa4b65ff5
+2, 150515122961, [16602509499](https://github.com/Rogerhu12/math-research-public/actions/runs/48937763903/artifacts/16602509499)|90911c5df5fa68207815563656c762e8aacb92e40d1f32c2aed4d6ad613b2cb1|ccd092e4597970384fc7080fb09033aea153c84b5e697ea6b699f6d4c514f1a6

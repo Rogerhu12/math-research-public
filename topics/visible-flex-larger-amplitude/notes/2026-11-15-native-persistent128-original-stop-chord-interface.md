@@ -16,12 +16,12 @@
 
 安装至本课题 `computations/`，旧源码保持原字节：
 
-|文件|字节数|SHA256|
-|---|---:|---|
-|`geometry_20261115_native_persistent128.cpp`|22364|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`|
-|`geometry_20261115_native_persistent128.py`|43371|`767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322`|
-|`geometry_20261115_native_persistent128_bridge.mjs`|7672|`2657ddeece61edcf608d8ff3a14e941acabd7eead86b17d2fdb666d6c4c76111`|
-|`geometry_20261115_native_persistent128_probe.py`|17879|`2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107`|
+文件|字节数|SHA256
+-|-:|-
+`geometry_20261115_native_persistent128.cpp`|22364|`7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd`
+`geometry_20261115_native_persistent128.py`|43371|`767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322`
+`geometry_20261115_native_persistent128_bridge.mjs`|7672|`2657ddeece61edcf608d8ff3a14e941acabd7eead86b17d2fdb666d6c4c76111`
+`geometry_20261115_native_persistent128_probe.py`|17879|`2683e8e13a8d73d6c08500e9d3716d5bac5dc2e66648a17c8e1d75d246c62107`
 
 `public-native-persistent128-request.json` 列原 122 的 33 个来源 pin 加这 4 个新 pin，共 37 项。原 122 coordinator 保留为来源身份，不在此入口执行两 policy 实验。真实运行闭包包括原 78 源恢复、原 95/103/113/122 的可逆源码构造、packet writer、R273 和字节 I/O；不能只复制这四件后漏掉其原依赖。
 
@@ -35,10 +35,10 @@
 
 两份历史 ready 仅供原几何构造器使用，从 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复到原环境槽：
 
-|环境槽|原文件|字节与 SHA256|
-|---|---|---|
-|`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004；`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`|
-|`VISIBLE_FLEX_FROZEN_STORED_READY`|`notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774；`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`|
+环境槽|原文件|字节与 SHA256
+-|-|-
+`VISIBLE_FLEX_FROZEN_LEDGER_READY`|`notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json`|109004；`563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6`
+`VISIBLE_FLEX_FROZEN_STORED_READY`|`notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json`|29774；`c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d`
 
 原 78 源按已锁定恢复器取回。本实验不消费 small-core 的四数学输入，也不为无关 provenance 多造输入门。
 
@@ -50,15 +50,15 @@ probe 先生成独立命名的原始 driver/hook/system/QR 视图，逐字记录
 
 所有计算保留以下范围：
 
-|对象|完整范围|
-|---|---|
-|状态|577 节点，每节点 Q112、Π112，共 129248 个状态词|
-|单段 primal|完整 226 维：224 shape 加两 mean 积分量|
-|段映射|576 段，输入 node n+1，输出与 node n 比较|
-|原 schedule|6943 个原子 RK 步，20829 个原几何位置记录|
-|角表|原 N=2048；cos、sin、Gram 均保原独立字面表|
-|完整方程|cut112 + stage576×224 + far112 = 129248 行|
-|原方向限制|最多 32 个方向；每方向依次 1、1/2、…、1/512 共 10 档|
+对象|完整范围
+-|-
+状态|577 节点，每节点 Q112、Π112，共 129248 个状态词
+单段 primal|完整 226 维：224 shape 加两 mean 积分量
+段映射|576 段，输入 node n+1，输出与 node n 比较
+原 schedule|6943 个原子 RK 步，20829 个原几何位置记录
+角表|原 N=2048；cos、sin、Gram 均保原独立字面表
+完整方程|cut112 + stage576×224 + far112 = 129248 行
+原方向限制|最多 32 个方向；每方向依次 1、1/2、…、1/512 共 10 档
 
 packet 的所有 binary64 输入逐字提升到 binary128。原 `w`、`w2`、E、几何数值和 Gram/傅里叶表保持相互独立的原字面值；不以重新计算 `w*w` 替原 `w2`，不以另一解析 profile 或更高精度几何值替换输入。
 
@@ -138,12 +138,12 @@ Rule15下最终128 raw删除后，SHA不能还原状态。若后续要继续该�
 
 四层schema为：
 
-|层|schema|
-|---|---|
-|C++ owner|`native-persistent128-original-stop-chord-state-v1`|
-|launcher|`native-persistent128-chord-launch-summary-v1`|
-|bridge|`native-persistent128-independent-owner-return-v1`|
-|probe|`native-persistent128-fresh-source-procedure-summary-v1`|
+层|schema
+-|-
+C++ owner|`native-persistent128-original-stop-chord-state-v1`
+launcher|`native-persistent128-chord-launch-summary-v1`
+bridge|`native-persistent128-independent-owner-return-v1`
+probe|`native-persistent128-fresh-source-procedure-summary-v1`
 
 临时文件保存完整current128/r128/full226、全R273因子/常数、所有实际trial数组，实际读取并生成完整路径/大小/SHA清单。公开事件只保清单本身的计数/总bytes/SHA、输入与输出身份、原标量和参数；不上传可重算raw到artifact/Release/Git。每次ACK后删除已封闭trial/iteration目录；不在子进程尚未关闭时清除其现场。guard完成回执缺失则记录cleanup deferred。
 

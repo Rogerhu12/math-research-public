@@ -56,10 +56,10 @@ python "$C/geometry_20261114_full_state_planar_germ.py" \
 
 新源 AST 已通过，三个冻结依赖 pin 与当前原字节逐一一致：
 
-| 依赖 | SHA256 |
-|---|---|
-| `geometry_20261114_full_state_continuous_cover.py` | `c39012655f36f652bacdbc39087c6934f03e6fde721830785fb0636930ceabe6` |
-| `geometry_20261114_large_core_closed_assembly.py` | `e70d27a92bf153e49e50016706db854b339d96d3414d7f4c00a5993e1f7609c0` |
-| `exact_20261114_refined_tail_adapter.py` | `6b06db6c7c96078b9fabe403a0b3ade14f8b30b07a78b565ed299c77f840d937` |
+依赖|SHA256
+-|-
+`geometry_20261114_full_state_continuous_cover.py`|`c39012655f36f652bacdbc39087c6934f03e6fde721830785fb0636930ceabe6`
+`geometry_20261114_large_core_closed_assembly.py`|`e70d27a92bf153e49e50016706db854b339d96d3414d7f4c00a5993e1f7609c0`
+`exact_20261114_refined_tail_adapter.py`|`6b06db6c7c96078b9fabe403a0b3ade14f8b30b07a78b565ed299c77f840d937`
 
 未在本地 import 数值模块或运行数学计算；尚未把未执行源码当作实际候选证书。

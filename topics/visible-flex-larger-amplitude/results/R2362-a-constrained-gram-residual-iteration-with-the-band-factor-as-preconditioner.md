@@ -4,14 +4,14 @@
 
 Let $B$ be the weighted physical derivative and $S$ the constrained inverse of its damped normal matrix using all eight block diagonals and the single waist constraint. For the current remaining right side $q$, take $v=-SB^Tq$, subtract projections onto previous vectors in the inner product of their images under $B$, and normalize by $\|Bv\|$. Then subtract the signed projection of $q$ on $Bv$ and accumulate its coefficient on $v$ in the position correction. Check the residual against direct reapplication. Stop on a projection smaller than $10^{-4}$ times the starting residual norm or on the prescribed limit. Use curvature-independent search steps with exact quadratic defect reprojection. After eight Frobenius steps increase the weighting exponents to $2.4,2.9,3.5,4.3,5.1$.
 
-|Moving counts|Time|Peak after 3|After 8|After 13|Final RMS|Max dimension|Final curvature|
-|---|---:|---:|---:|---:|---:|---:|---:|
-|155,107,56|0.31640625|1.632411|1.632101|0.738471|0.256794|3|2.877129|
-|155,107,56|0.703125|0.662306|0.662306|0.432411|0.251091|2|2.877130|
-|155,107,56|0.01953125|0.634103|0.634101|0.374077|0.183674|2|2.998050|
-|219,148,69|0.31640625|1.133257|1.081805|0.578382|0.195951|3|2.877130|
-|219,148,69|0.703125|0.667228|0.667228|0.432444|0.243094|2|2.877127|
-|219,148,69|0.01953125|0.670527|0.670540|0.369299|0.175218|2|2.998111|
+Moving counts|Time|Peak after 3|After 8|After 13|Final RMS|Max dimension|Final curvature
+-|-:|-:|-:|-:|-:|-:|-:
+155,107,56|0.31640625|1.632411|1.632101|0.738471|0.256794|3|2.877129
+155,107,56|0.703125|0.662306|0.662306|0.432411|0.251091|2|2.877130
+155,107,56|0.01953125|0.634103|0.634101|0.374077|0.183674|2|2.998050
+219,148,69|0.31640625|1.133257|1.081805|0.578382|0.195951|3|2.877130
+219,148,69|0.703125|0.667228|0.667228|0.432444|0.243094|2|2.877127
+219,148,69|0.01953125|0.670527|0.670540|0.369299|0.175218|2|2.998111
 
 Metric columns are ppb on independent seven-probe grids with shift .177. The dimension refers to the primary linear solves. The cap reaches 26 but at this stopping criterion no primary step used more than three directions. The second resolution still leaves $.432444$ ppb at $.703125$ on the R2230 input. Hence merely dropping damping from this sampled objective gives no observed approach to $.01$ ppb at the tested dimensions. There is no lower bound here for longer iterations or different spaces.
 

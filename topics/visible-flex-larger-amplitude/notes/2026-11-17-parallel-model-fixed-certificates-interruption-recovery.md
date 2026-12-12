@@ -23,10 +23,10 @@
 
 两份冻结清单：
 
-| 文件 | SHA256 |
-|---|---|
-| `parallel-pulse-gram-fixed-recovery.manifest.json` | `b7f56ca5c0a47dde3ff2b7b4e695b7721aa20db2420ab2a4dbce4aa8708971cb` |
-| `parallel-pulse-curvature-fixed-recovery.manifest.json` | `f0e8b5859ff67d3af3220e0cda98163136188093929d3eb6879cae22ad24bac7` |
+文件|SHA256
+-|-
+`parallel-pulse-gram-fixed-recovery.manifest.json`|`b7f56ca5c0a47dde3ff2b7b4e695b7721aa20db2420ab2a4dbce4aa8708971cb`
+`parallel-pulse-curvature-fixed-recovery.manifest.json`|`f0e8b5859ff67d3af3220e0cda98163136188093929d3eb6879cae22ad24bac7`
 
 ## 3. 准确入口
 

@@ -20,11 +20,11 @@ The parent is run `43661532089`, source `1377826d89317b491f75036cafd63c3ea5bea5f
 notes/public-actions-43661532089-1-condensedqp/twenty-four-condensed-warm
 ```
 
-|Parent object|Bytes|SHA-256|
-|---|---:|---|
-|`warm-001.json.gz`|4858829|`bba24c1f882d14751c4272148ee0cd6271c584485c6d0d3efaafa1a081a2a97f`|
-|Original `driver-status.json`|2331066|`a1a67b9a1e0e97aa23404a8fa6c5936805de34f763f0076516c4f736aedc4cb5`|
-|Published `driver-status.json.gz`|276520|`d8e9133a002280ff7f116738a53203ff273681414ec8aae2405ced1ee5726c8d`|
+Parent object|Bytes|SHA-256
+-|-:|-
+`warm-001.json.gz`|4858829|`bba24c1f882d14751c4272148ee0cd6271c584485c6d0d3efaafa1a081a2a97f`
+Original `driver-status.json`|2331066|`a1a67b9a1e0e97aa23404a8fa6c5936805de34f763f0076516c4f736aedc4cb5`
+Published `driver-status.json.gz`|276520|`d8e9133a002280ff7f116738a53203ff273681414ec8aae2405ced1ee5726c8d`
 
 The workflow accepts the original status or its existing transparent gzip alias. It checks the original JSON size/SHA in either case, and also checks the exact compressed size/SHA whenever the gzip alias is used. If both aliases exist they must decode to identical original bytes. It writes the recovered JSON bytes directly; it does not reserialize them. The compressed warm bytes are copied unchanged.
 
@@ -34,12 +34,12 @@ The parent schema is already `exact-constraint-twenty-four-query-condensed-compl
 
 All 51 workflow source pins are byte-for-byte identical to actual76, including publisher `22e640bb764936215e0bf0d2a4cefcb69808e27b2c81cf0c6b94a751a1e5b9ca`. The four current scientific sources remain:
 
-|Source basename|SHA-256|
-|---|---|
-|`geometry_20261114_twenty_four_query_domain_operator.py`|`06933e9341664d63b5a9eaeb00998daa1be7b1c1d143a60f1ae2ef05efa9db36`|
-|`geometry_20261114_twenty_four_query_condensed_warm.py`|`b453b53d4ae759e0bc50d5d789beb04e53c18903adaf427c2a28c0382827d452`|
-|`geometry_20261114_twenty_four_query_condensed_response.py`|`87261854684d5844c97d59b328db2aa070b015b565baf46dfb7e811808b3bb87`|
-|`geometry_20261114_twenty_four_query_collocation_observer_warm.py`|`f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35`|
+Source basename|SHA-256
+-|-
+`geometry_20261114_twenty_four_query_domain_operator.py`|`06933e9341664d63b5a9eaeb00998daa1be7b1c1d143a60f1ae2ef05efa9db36`
+`geometry_20261114_twenty_four_query_condensed_warm.py`|`b453b53d4ae759e0bc50d5d789beb04e53c18903adaf427c2a28c0382827d452`
+`geometry_20261114_twenty_four_query_condensed_response.py`|`87261854684d5844c97d59b328db2aa070b015b565baf46dfb7e811808b3bb87`
+`geometry_20261114_twenty_four_query_collocation_observer_warm.py`|`f6639751ea97bd857ad05ad0a36d38d11024dac25f6ecc0610fef2d9fe90cf35`
 
 The independent completed-artifact reader remains `root_20261114_read_completed_twenty_four_prefix.py`, SHA `1aa4da4e721aa12a9f4d6257e3a6b6a7b328059de217ba42268d73a018e9828c`; this request does not change or rerun it as an acceptance gate.
 
@@ -49,17 +49,17 @@ The runtime, source restoration, original M112 preparation, complete real T112 z
 
 ## 4. Budgets and invocation
 
-|Existing setting|Request79 value|
-|---|---:|
-|Complete model calls|1|
-|Damping|270|
-|LSMR iterations / C projection sweeps|200 / 200|
-|Original line-search trials|17|
-|Overall budget|1200 seconds|
-|Condensed candidate budget|600 seconds|
-|Trial reserve / full recovery reserve|90 / 30 seconds|
-|Maximum working rows / dual sweeps|512 / 200|
-|Material/boundary angle count / Jacobian workers|4096 / 2|
+Existing setting|Request79 value
+-|-:
+Complete model calls|1
+Damping|270
+LSMR iterations / C projection sweeps|200 / 200
+Original line-search trials|17
+Overall budget|1200 seconds
+Condensed candidate budget|600 seconds
+Trial reserve / full recovery reserve|90 / 30 seconds
+Maximum working rows / dual sweeps|512 / 200
+Material/boundary angle count / Jacobian workers|4096 / 2
 
 The scientific warm invocation is exactly the actual76 invocation after replacing only the parent path variable and its two expected hashes:
 

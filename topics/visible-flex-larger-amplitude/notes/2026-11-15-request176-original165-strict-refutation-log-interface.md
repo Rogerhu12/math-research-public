@@ -12,11 +12,11 @@
 
 ## 2. 冻结四件
 
-| 文件 | UTF-8字节数 | SHA256 | 小文本blob |
-|---|---:|---|---|
-| root_20261115_read_actual165_strict_refutations.py | 32670 | `2e5717de6c1d00059e995f398384bd5758f9e2c8f2657484bd651d66cf950371` | `fc17fe82d7e24365c31898f29bac37abc711cfc6` |
-| public-actual165-strict-refutations-readback-request.json | 7083 | `3ba3e2a207476c7596a06f42df8e46dd11255d13ba5140a72780bbe4605a2b7b` | `9d87a6b05e902ccea0f7d4586e76c152caada03e` |
-| visible-larger-public-actual165-strict-refutations-readback.yml | 6477 | `41fe2cdf8bce4dbcd2577c2a2566fb14a4538ff0a6f710caad99fe50321140f6` | `b75fe165e07ed6e92d337ce46434fa006a3b3585` |
+文件|UTF-8字节数|SHA256|小文本blob
+-|-:|-|-
+root_20261115_read_actual165_strict_refutations.py|32670|`2e5717de6c1d00059e995f398384bd5758f9e2c8f2657484bd651d66cf950371`|`fc17fe82d7e24365c31898f29bac37abc711cfc6`
+public-actual165-strict-refutations-readback-request.json|7083|`3ba3e2a207476c7596a06f42df8e46dd11255d13ba5140a72780bbe4605a2b7b`|`9d87a6b05e902ccea0f7d4586e76c152caada03e`
+visible-larger-public-actual165-strict-refutations-readback.yml|6477|`41fe2cdf8bce4dbcd2577c2a2566fb14a4538ff0a6f710caad99fe50321140f6`|`b75fe165e07ed6e92d337ce46434fa006a3b3585`
 
 接口另给自身最终身份。只有新reader和原165 emitter源码参与源码字节核；旧94125B源码仅read_bytes/hash，绝不import。其余C/数学闭包不被重新执行，也不把旧科学source hash冒成本次科学计算。
 

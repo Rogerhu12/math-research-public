@@ -4,10 +4,10 @@
 
 ## 1. 文件与实际来源
 
-|文件|字节|SHA256|
-|---|---:|---|
-|computations/root_20261116_complete_rule_resource_readback.py|17117|b42e80ebe4a97e5e739a086b944d18106efa8fd9397167a24866134ecf62d103|
-|results/R499-complete-rule-resource-semantic-tables-and-single-readback.md|10761|aba63ec30d455bd62889757583a91f57f8dbfaf03ada8f7471914dfe9c95ae2a|
+文件|字节|SHA256
+-|-:|-
+computations/root_20261116_complete_rule_resource_readback.py|17117|b42e80ebe4a97e5e739a086b944d18106efa8fd9397167a24866134ecf62d103
+results/R499-complete-rule-resource-semantic-tables-and-single-readback.md|10761|aba63ec30d455bd62889757583a91f57f8dbfaf03ada8f7471914dfe9c95ae2a
 
 实际祖先选择块6000B/600b0723b03546f416daffa40a9d9e55b3cb9c7a54dc93ee5f70184d0174b6c5，在原212工作流9a9dbfa8/d1022e74与正式216/634c4c85/bcb85d73中逐字相同。新文件只复制这段metadata选择代码，没有复制任何数值数学核。
 
@@ -43,13 +43,13 @@ body schema为R499-complete-original-rule-resource-tabular-readback-v1。原顶�
 
 每行第一项是明确kind。representation.file_columns和resource_columns列出余下各项的完整字段名，identity_columns固定为file、bytes、sha256。所有正常原identity三值逐项完整给出，不由outer路径推断basename。
 
-|kind|行内实际原字段|表头共享的True字段|
-|---|---|---|
-|json|file、identity、necessary_original_metadata|full_member_tree_not_exported|
-|json_readme|file、identity、README_blobs_set、其余完整metadata|full_member_tree_not_exported|
-|text|file、identity、lines、selected_error_text|complete_original_text_not_exported|
-|resource|file、identity、necessary_original_values|complete_original_parameter_source_tree_not_exported|
-|literal|整个原已选行|无|
+kind|行内实际原字段|表头共享的True字段
+-|-|-
+json|file、identity、necessary_original_metadata|full_member_tree_not_exported
+json_readme|file、identity、README_blobs_set、其余完整metadata|full_member_tree_not_exported
+text|file、identity、lines、selected_error_text|complete_original_text_not_exported
+resource|file、identity、necessary_original_values|complete_original_parameter_source_tree_not_exported
+literal|整个原已选行|无
 
 不符合正常行精确键集/原类型/True条件的记录整行保留为literal；不把它丢掉或重标成功。JSON行中只有原明确attempt/completed两个schema和恰好完整两键README_blobs，才共享其准确版本对；任一版本不同就另列。failed/未知scope和其余metadata原样保存。
 
@@ -73,12 +73,12 @@ representation还包含实际新reader身份、6000B祖先块、51108B原metadat
 
 ## 6. 状态、marker与清理
 
-|实际情况|返回/输出责任|
-|---|---|
-|packed超过90000B|原70，完整body不输出，marker不写，原raw保留|
-|packed未超限但原complete_necessary_scope=false|先完整单份输出，再原2，marker不写|
-|packed未超限且原scope完整|完整输出及identity后写原marker，正常返回|
-|原环境/源/owner或文件读取异常|沿真实错误位置返回，不补任何完成状态|
+实际情况|返回/输出责任
+-|-
+packed超过90000B|原70，完整body不输出，marker不写，原raw保留
+packed未超限但原complete_necessary_scope=false|先完整单份输出，再原2，marker不写
+packed未超限且原scope完整|完整输出及identity后写原marker，正常返回
+原环境/源/owner或文件读取异常|沿真实错误位置返回，不补任何完成状态
 
 marker路径仍为VISIBLE_BASE/rule-readback-complete.json，schema仍为request205-complete-rule-resource-readback-v1。原repository/run/source、complete、quiescent与large_text_omission_scope_explicit含义不变；necessary_summary指新body真实bytes/SHA。它没有声称新body是旧物理布局，实际body的新schema/source清楚分列。
 

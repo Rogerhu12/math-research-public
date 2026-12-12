@@ -9,10 +9,10 @@ Here $c=(y,z)$ is the initial auxiliary meridian from top to bottom at one side,
 
 **Theorem.** If the lengths of all material paths in this strip compare between the two poses within a factor $K$ in both directions, the following alternatives are impossible.
 
-| lower bound for $D$ | upper bound for $K$ |
-|---|---|
-| $8.7998$ | $1.000100$ |
-| $8.7990$ | $1.000003$ |
+lower bound for $D$|upper bound for $K$
+-|-
+$8.7998$|$1.000100$
+$8.7990$|$1.000003$
 
 In particular both the fully straight midpoint and the curved midpoint of R1638 have the first forbidden separation. Even the latter, with its arbitrarily reshaped intermediate side, requires a change of the initial metric or the end motion. The estimate persists for all sufficiently thin saddle modifications of the initial side in that result. This goes beyond the straight-line equality and the obstruction requiring a definite collar in R1638.
 

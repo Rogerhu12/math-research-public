@@ -10,10 +10,10 @@
 
 新消费者接受以下两种准确 schema/source 配对，分别读取实际报告，不改写报告身份或证明标志：
 
-| 分支 | 实际生产者 | SHA256 | 付费条件 |
-|---|---|---|---|
-| v1 | `exact_reference_tail_nonplanarity.py` | `b36d387fed072235e1aec8e77da130c9c9be095aed64be46485fc0890b21c09d` | 每个原胞都有准确非零高 Z Hermite 见证 |
-| v2 | `exact_reference_tail_nonplanarity_v2.py` | `df8f3f1e876d3bc7f970de1748aa3e9f46a5b9d71193d0ea94d69aa1672036ea` | 每个原胞由准确高 Z 见证或已刊非零解析尾命题支付，两个集合互斥 |
+分支|实际生产者|SHA256|付费条件
+-|-|-|-
+v1|`exact_reference_tail_nonplanarity.py`|`b36d387fed072235e1aec8e77da130c9c9be095aed64be46485fc0890b21c09d`|每个原胞都有准确非零高 Z Hermite 见证
+v2|`exact_reference_tail_nonplanarity_v2.py`|`df8f3f1e876d3bc7f970de1748aa3e9f46a5b9d71193d0ea94d69aa1672036ea`|每个原胞由准确高 Z 见证或已刊非零解析尾命题支付，两个集合互斥
 
 两分支均保留原合并器的同场身份要求：实际 bundle SHA、准确节点报告 SHA、canonical model 身份与 lambda，以及非平面报告所使用的 **embedding-report SHA 必须等于本次实际 first 报告 SHA**。first/curvature 仍只接受冻结 f122 新尾区间核，全部 canonical 依赖和实际 scalar 身份保持原检查。没有借用旧 lift 的证书，也没有把 v2 伪装成 b36 生成的 v1。
 

@@ -4,11 +4,11 @@
 
 按根README第15条，普通移出三个可由原完整源码与参数再生的轨道输出；源、所有配置、祖先输入、原失败与历史保留。没有重写历史、强推、把轨道改名参数、拆块、编码或上传Release/artifact。
 
-| 当前树移出文件（notes/） | 原bytes | 原SHA-256 |
-|---|---:|---|
-| alternative-late-boost-025to065-m96.json | 411843 | `3d8ebf127aa956aaeee9b304aea842e1982940157a3a824366e6832d5f461ceb` |
-| alternative-late-boost-025to065-m64.json | 293556 | `9f6ecdf2d44c5796db17fe4b8618770e7e3bfefdac3b928d739b29c1548fec30` |
-| alternative-late-boost-resonant-m96.json | 274498 | `b0ae7c6d8c1f59154b3a80708946389ff64b2c77173267f227df53fb01842cce` |
+当前树移出文件（notes/）|原bytes|原SHA-256
+-|-:|-
+alternative-late-boost-025to065-m96.json|411843|`3d8ebf127aa956aaeee9b304aea842e1982940157a3a824366e6832d5f461ceb`
+alternative-late-boost-025to065-m64.json|293556|`9f6ecdf2d44c5796db17fe4b8618770e7e3bfefdac3b928d739b29c1548fec30`
+alternative-late-boost-resonant-m96.json|274498|`b0ae7c6d8c1f59154b3a80708946389ff64b2c77173267f227df53fb01842cce`
 
 [完整小元数据及重生参数](../computations/resume-20261126-legacy-three-late-boost-retention.json)逐项保原全部非轨道字段、首末标量诊断、数组数量、Git blob、原source/config/input SHA和全部相关argv；argv根据原完整源与config重建，不冒充未记录的原命令行。完整源 controlled 0af61a3b与probe cf163a5c仍在原路径，且在本次普通提交前按当前Git blob核对；祖先 `alternative-hermite-k045-v025-s065-m64.json`（290388B，SHA `6d3ef805cb86aa901e51dc936af3027f4cdb89866caae7bcfc23239361443be6`）继续留当前树。
 

@@ -64,11 +64,11 @@ G 使用 `root.g.r`，不使用同记录的历史 `oldR`。w 使用已保存 `ro
 
 `fields[n][k,f]` 表示第 n 段 field packet 中 global_step=k、field_index=f。每份原 packet 的压缩和解压 SHA 先绑定；window identity 给 μ 及原 port。
 
-| 节点 | 唯一 anchor | Pi 坐标约定 |
-|---|---|---|
-| cut0 | stage0 最后步 field3 的几何 | μ0；Pi-to-engine factor=原 port0 |
-| $t_n+L_n-k$, $0\le k<L_n$, $0\le n<72$ | 同 n、k 的 field0 | 该段 μ；factor=1 |
-| 869至1372 | identity 类型 | 不伪造 r/w/μ |
+节点|唯一 anchor|Pi 坐标约定
+-|-|-
+cut0|stage0 最后步 field3 的几何|μ0；Pi-to-engine factor=原 port0
+$t_n+L_n-k$, $0\le k<L_n$, $0\le n<72$|同 n、k 的 field0|该段 μ；factor=1
+869至1372|identity 类型|不伪造 r/w/μ
 
 第二行一次覆盖节点1至868，包括全部插入点。旧共享 node n（1至72）统一取外侧 stage n−1 的输入端。禁止在相邻两段中给同一节点分配两套 G。
 

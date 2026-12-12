@@ -4,10 +4,10 @@ Under root README section 15, only the two completed derived terminal summaries 
 
 ## Complete old output identities
 
-| Run | Topic-relative original path | Bytes | Git blob | SHA-256 |
-| --- | --- | ---: | --- | --- |
-| 144 | `notes/2026-11-30-run144-three-original-thick-dwell-terminal-returns.json` | 36864 | `61a582e1a17e628b2489df0b490ac187a5ca334b` | `936211c8ca099c4443eea6f1b821249f0e64e1425ff1ec689a89aca2ce10c58d` |
-| 147 | `notes/2026-11-30-run147-three-original-finite-geometry-terminal-results.json` | 19887 | `8b7bd636852a4140fccb8dcefff8ef9a7055810c` | `4fe6cdf78370b9d317d38f4fc9cb3de553b5b66739b2f5ff94be0eeeecba5dec` |
+Run|Topic-relative original path|Bytes|Git blob|SHA-256
+-|-|-:|-|-
+144|`notes/2026-11-30-run144-three-original-thick-dwell-terminal-returns.json`|36864|`61a582e1a17e628b2489df0b490ac187a5ca334b`|`936211c8ca099c4443eea6f1b821249f0e64e1425ff1ec689a89aca2ce10c58d`
+147|`notes/2026-11-30-run147-three-original-finite-geometry-terminal-results.json`|19887|`8b7bd636852a4140fccb8dcefff8ef9a7055810c`|`4fe6cdf78370b9d317d38f4fc9cb3de553b5b66739b2f5ff94be0eeeecba5dec`
 
 Both complete originals are fixed at public commit `0d1715391ba0feb91dcd769cd4b500b96e178828`. Recovering a historical pathname is always possible with `git show COMMIT:PATH`. Ordinary publication deletes neither first-hand return nor scientific input.
 

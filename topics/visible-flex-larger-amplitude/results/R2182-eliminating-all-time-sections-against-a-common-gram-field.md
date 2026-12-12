@@ -14,14 +14,14 @@ The left side is positive definite since $\langle v,P_iv\rangle$ is the minimum 
 
 Use five relinearizations, moving diagonal factors $(6\cdot10^{-12},4\cdot10^{-13},5\cdot10^{-14},2\cdot10^{-14},4\cdot10^{-14})$. With $d$ the pointwise weighted variance and $\bar d$ its spatial mean, multiply residuals by $\min(500,(1+d/(\bar d+10^{-27}))^{p/4-1/2})$ using $p=2,2,2,2.6,3.2$. Use R2166's positive times and shifted independent audit. The last CG column gives the ratio of final to right-hand-side Euclidean norm for the reduced residual in the fifth first-order solve.
 
-|Section|$n_x,n_y,L$|Positive times|$k$|CG ratio|Held peak, ppb|Worst time|Sampled max curvature modulus|
-|---:|---|---:|---:|---:|---:|---:|---:|
-|0|86,55,35|10|16|.03177|.949780|.811745|3.010124|
-|1|112,72,43|14|25|.08304|.856957|.172570|3.010109|
-|2|139,91,51|12|22|.02582|.839289|.116978|3.010145|
-|3|154,100,55|14|20|.11353|.808680|.172570|3.010155|
-|4|120,80,46|20|20|.06470|1.216964|.453866|3.010107|
-|5|174,117,61|10|20|.03350|.670315|.188255|3.010136|
+Section|$n_x,n_y,L$|Positive times|$k$|CG ratio|Held peak, ppb|Worst time|Sampled max curvature modulus
+-:|-|-:|-:|-:|-:|-:|-:
+0|86,55,35|10|16|.03177|.949780|.811745|3.010124
+1|112,72,43|14|25|.08304|.856957|.172570|3.010109
+2|139,91,51|12|22|.02582|.839289|.116978|3.010145
+3|154,100,55|14|20|.11353|.808680|.172570|3.010155
+4|120,80,46|20|20|.06470|1.216964|.453866|3.010107
+5|174,117,61|10|20|.03350|.670315|.188255|3.010136
 
 The unconverged reduced residual is measurable. Sections 0 and 5 actually end their last first-order iteration with ratios .03177 and .03350, respectively. Section 0 started that iteration at .03004. A smaller quadratic objective need not mean a smaller Euclidean residual of the reduced system. All worst times differ from the four original R2166 clocks. No row is a refinement of another because their **initial maps change**.
 

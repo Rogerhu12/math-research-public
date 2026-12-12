@@ -14,12 +14,12 @@ This pointwise test also gives a global existence criterion with a strict margin
 
 Run 48821861620 consumes the R2106 analytic state in artifact 16539471788, SHA-256 `3b557c5ad81404635f5dda00b078f72cef66bd8ea7a102839497063e0d167053`, with $(D,M,K)=(28,25,14)$, degree-21 rational time interpolation, ten denominator parameters and eleven paid iterations. The fine calculation used 241 shoulder radii, 115 polar radii, 125 angles per quarter and 1345 times. It evaluated all three Cartesian Gram components. It searched for an independent metric at each sampled material point.
 
-| Center | Maximum sampled error, ppm | Temporal interpolation estimate on the same spatial nodes, ppm |
-|---|---:|---:|
-| Actual initial metric | 1.063537138 | 1.063544771 |
-| Mean over 85 time samples | 1.249400816 | 1.249409231 |
-| Half the shift toward the mean | 1.156405968 | 1.156413992 |
-| Pointwise directional optimization | 1.005015371 | 1.005108333 |
+Center|Maximum sampled error, ppm|Temporal interpolation estimate on the same spatial nodes, ppm
+-|-:|-:
+Actual initial metric|1.063537138|1.063544771
+Mean over 85 time samples|1.249400816|1.249409231
+Half the shift toward the mean|1.156405968|1.156413992
+Pointwise directional optimization|1.005015371|1.005108333
 
 The temporal estimate uses the degree-42 cosine numerator of each Gram entry multiplied by the squared denominator. On a cosine-angle interval of width $h$, the interpolation error of a matrix trigonometric polynomial with coefficients $T_j$ is bounded in spectral norm by $h^2\sum j^2\|T_j\|/8$. The code applies the same estimate to the positive squared denominator and uses the nodal endpoint errors. The evaluated coefficient arithmetic is floating-point. Those estimates give neither an interval certificate for the coefficients nor a spatial continuum upper bound.
 

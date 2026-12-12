@@ -2,12 +2,12 @@
 
 At a common set of 519 physical times, the worst held relative metric discrepancy of the R2167 position is 1.679155 parts per billion. Adding the nine R2261 spline paths and allowing two successive continuous convex updates reduces this number to 1.560152 parts per billion. Both peaks occur at $t=5/256$. Each position uses the same initial body, metric and material labeling as R2142, R2167 and R2261.
 
-| Physical position | Worst relative metric discrepancy on the common audit, ppb |
-|---|---:|
-| R2142 before the fourth correction | 2.609147 |
-| R2167 original continuous selector | 1.679155 |
-| One position update with the expanded library | 1.608150 |
-| Two position updates with the expanded library | 1.560152 |
+Physical position|Worst relative metric discrepancy on the common audit, ppb
+-|-:
+R2142 before the fourth correction|2.609147
+R2167 original continuous selector|1.679155
+One position update with the expanded library|1.608150
+Two position updates with the expanded library|1.560152
 
 The uncorrected peak occurs at $7/512$. The final sampled absolute principal curvature stays below 3.010120 and reaches its largest reading at the endpoint. The largest total spline share on the sampled times exceeds .9604 near $t=.980469$. At the active metric peak the spline share after the second update is only $6.825\cdot10^{-8}$. This motivates an independent comparison in the original three spectral directions. The data here establish a lower measured maximum on a separate material grid. Whether the extra spatial directions are needed to achieve this value is open.
 

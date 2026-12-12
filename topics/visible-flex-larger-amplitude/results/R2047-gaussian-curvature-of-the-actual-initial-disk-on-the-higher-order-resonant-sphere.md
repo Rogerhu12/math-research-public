@@ -28,10 +28,10 @@ Indeed $\nabla^2_{g_0}h=(N_F\cdot e_z)\,\mathrm{II}_F$, and the squared horizont
 
 Each angular grid is uniform. Radial nodes are the mapped interior Gauss–Legendre nodes. The intended correction vanishes at time zero. Both jobs evaluated the entire disk grid at that time before any height fit.
 
-|Radial × angular nodes|Minimum $K$|Minimum $n_z$|Minimum $D$|Scheduled time knots|Height profiles solved|
-|---|---:|---:|---:|---:|---:|
-|$27\times74$|$-.03548264686268$|$.44496192662966$|$.88084967703233$|9|0|
-|$40\times110$|$-.03528297969233$|$.43746934782408$|$.88083078225070$|17|0|
+Radial × angular nodes|Minimum $K$|Minimum $n_z$|Minimum $D$|Scheduled time knots|Height profiles solved
+-|-:|-:|-:|-:|-:
+$27\times74$|$-.03548264686268$|$.44496192662966$|$.88084967703233$|9|0
+$40\times110$|$-.03528297969233$|$.43746934782408$|$.88083078225070$|17|0
 
 The planned profile sizes were $(j,m)=(8,14)$ and $(13,20)$. The guard required $K\det g_0>0$ and $n_z>0$ at every node. On both grids the curvature condition stopped the calculation. The output arrays contain zero fitted time rows. The planned later Cartesian reconstruction, interpolation, and full-sphere error reads therefore remain unevaluated in this run. The previously constructed positive-curvature polar disks on other material metrics retain their original scope.
 
@@ -41,14 +41,14 @@ For this input the undivided determinant equation remains well defined right thr
 
 Run 48815371236 produced the following archives. The producer `recover_cap.py` is the 9017-byte literal named `CAP_SOURCE` in the [tracked workflow](https://github.com/Rogerhu12/math-research-public/blob/e7cddd9995fba3ddbdb0754e9592b5654e09ecd7/.github/workflows/larger-6b811939-dirichlet-recovery-on-the-woven-cap.yml). Its SHA-256 is `2e5a43c627f1bf25e0207525e9a30828af170440c7a80dcb31adee1442d292ea`. That workflow restores the exact selected reference and earlier producers, verifies input digests, and pins the dependencies. Each archive contains the producer, its guard report and the state recording the empty fit.
 
-|Level|Job|Archive ID|Archive bytes|SHA-256|
-|---|---:|---:|---:|---|
-|0|150089512989|16540335001|4830|`23991d400dfaefce0ad6dda6498b838219707cb298b5043e9d5a5941aa7d1ac8`|
-|1|150089513438|16538542261|4858|`e2fad75ad80f81d91723c48c9f344630e5ee2ba695db3ddc02b93dbcb44bb21d`|
+Level|Job|Archive ID|Archive bytes|SHA-256
+-|-:|-:|-:|-
+0|150089512989|16540335001|4830|`23991d400dfaefce0ad6dda6498b838219707cb298b5043e9d5a5941aa7d1ac8`
+1|150089513438|16538542261|4858|`e2fad75ad80f81d91723c48c9f344630e5ee2ba695db3ddc02b93dbcb44bb21d`
 
-|Level|File|Bytes|SHA-256|
-|---|---|---:|---|
-|0|`polar-recovery.json`|304|`6f1de6f0e1415b369a14465ba436e01001da2ae5fbda7e5fbc02ad992ad15893`|
-|0|`polar-heights.npz`|770|`7e7a59ad6229cbfb7f6789228f57de57be2eb65ca30980dd3c8465c46b6c6dd6`|
-|1|`polar-recovery.json`|305|`cb3391001fa2b99d32298d9983c58fbf203bf2267ca0ec8bdbbfd56b9ec33049`|
-|1|`polar-heights.npz`|794|`89db85c71945b7feccb6d3b229b906eb046f82dd76ebf1b3e897b13774c20f01`|
+Level|File|Bytes|SHA-256
+-|-|-:|-
+0|`polar-recovery.json`|304|`6f1de6f0e1415b369a14465ba436e01001da2ae5fbda7e5fbc02ad992ad15893`
+0|`polar-heights.npz`|770|`7e7a59ad6229cbfb7f6789228f57de57be2eb65ca30980dd3c8465c46b6c6dd6`
+1|`polar-recovery.json`|305|`cb3391001fa2b99d32298d9983c58fbf203bf2267ca0ec8bdbbfd56b9ec33049`
+1|`polar-heights.npz`|794|`89db85c71945b7feccb6d3b229b906eb046f82dd76ebf1b3e897b13774c20f01`

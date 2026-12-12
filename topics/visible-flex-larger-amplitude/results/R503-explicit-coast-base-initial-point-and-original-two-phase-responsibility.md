@@ -88,11 +88,11 @@ $$
 
 本次交付可复现source-plan与只处理源文本的generator。三个展开文件只在Actions实际生成，不重复提交展开源码。
 
-| 角色 | 原完整bytes / SHA256 | 新展开bytes / SHA256 |
-|---|---|---|
-| candidate | 31509 / ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38 | 33550 / 5c62dd98ae8bf2e861248ccb0eabbacc86aceaa5f13cbc195cc6e42b511eae5c |
-| 两阶段driver | 34835 / 56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615 | 34418 / 02ca1f2476f74cf3a5d83a044f689449fd785e4bc1018a039b5709340a211890 |
-| owned launcher | 20657 / 227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7 | 20494 / d2a3107b5f3a556828a8031180fdf9b52ab8d2725061a1f68077a241cdf8b18b |
+角色|原完整bytes / SHA256|新展开bytes / SHA256
+-|-|-
+candidate|31509 / ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38|33550 / 5c62dd98ae8bf2e861248ccb0eabbacc86aceaa5f13cbc195cc6e42b511eae5c
+两阶段driver|34835 / 56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615|34418 / 02ca1f2476f74cf3a5d83a044f689449fd785e4bc1018a039b5709340a211890
+owned launcher|20657 / 227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7|20494 / d2a3107b5f3a556828a8031180fdf9b52ab8d2725061a1f68077a241cdf8b18b
 
 candidate有18个完整before/after合同、40次实际literal替换；driver为5/5，launcher为6/6。plan为18919B/2f6113ce7b1928d2954d8768d2117db4452abf89cbb7f2f8b1a57719228e9dd3，generator为6663B/0c19c91b5b5a02eb68582427b91674b681a5eeebde5d731ad2ab91f3cb167e2e。所有身份由文本/字节工作形成，没有运行这些源。
 

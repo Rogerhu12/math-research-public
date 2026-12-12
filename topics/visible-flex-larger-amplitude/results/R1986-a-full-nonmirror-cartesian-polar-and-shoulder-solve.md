@@ -24,12 +24,12 @@ The two terms equal the two position norms in the centered gauge by the exact in
 
 Run 48775643643, WORD=0, PART=waist, SECTION 0–3. Generate `python scripts/r1986/source.py > coupled.py` from [the edit](../scripts/r1986/source.py) to the R1942 source, using its dependencies. Use the final R1942 sections 0, 1, 2, 0 respectively, at 48 accepted updates. All use $D=22,M=18,k=7$, a 45 plus 22 radial fit grid with 84 full-circle angles, scale .00075 and the original physical half-distance penalty. Every new update was accepted. At $10^{-8}$ the scaled directional checks were below $1.36\cdot10^{-7}$. Validate the initial states on 93 plus 52 radii and 232 angles and final states on 155 plus 85 radii and 384 angles.
 
-| Section | Time | $A$ | Updates | $d$ before | $d$ after | Shoulder Gram peak | Disk Gram peak | Absolute curvature peak |
-|---|---|---|---|---|---|---|---|---|
-|0|1/2|1|70|.663970|.00017367|.00148939|.00053188|3.19894|
-|1|1/8|.7|65|.304901|.00050822|.00415905|.00164825|3.18403|
-|2|1/24|.4|60|.104920|−.00000054|.00193024|.00080555|3.15058|
-|3|1/2|.12|70|.079677|.00026811|.00148266|.00053050|3.12941|
+Section|Time|$A$|Updates|$d$ before|$d$ after|Shoulder Gram peak|Disk Gram peak|Absolute curvature peak
+-|-|-|-|-|-|-|-|-
+0|1/2|1|70|.663970|.00017367|.00148939|.00053188|3.19894
+1|1/8|.7|65|.304901|.00050822|.00415905|.00164825|3.18403
+2|1/24|.4|60|.104920|−.00000054|.00193024|.00080555|3.15058
+3|1/2|.12|70|.079677|.00026811|.00148266|.00053050|3.12941
 
 Both widely different half-time starts approach similar measured shoulder errors. In all four cases the large directional difference of the two oblique diameters has mostly disappeared, even though the complementary coefficients were free throughout. The test says nothing about all other choices of symmetry breaking. These are separated phase solves, with neither a demonstrated path nor a proof that a path has to respect the old mirror.
 

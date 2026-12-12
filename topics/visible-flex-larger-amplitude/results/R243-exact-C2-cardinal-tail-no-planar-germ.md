@@ -201,29 +201,29 @@ t\in\{0,1,\tfrac12,\tfrac1{15},\tfrac2{15},\ldots,\tfrac{14}{15}\}.
 `14109383592`，名称 `visible-mainline-cardinal-43584222071-1`。
 计算与 publisher 均成功；实际计算用时 `9.842972846999999 s`。
 
-|已执行项目|结果|
-|---|---|
-|原节点和字节索引绑定|`9245` 个节点全部验证|
-|原 tail 区间|`9244`|
-|含 collar 与 correction 分界的小段|`9246`|
-|非零有理行列式见证|`9246`|
-|`uncovered`|`[]`|
-|共享节点四角径向 C²|由精确 (2) 成立|
-|外端四角 2-jet|等于提供的 target|
-|cuff 四角差分 2-jet|等于平圆的差分 2-jet|
+已执行项目|结果
+-|-
+原节点和字节索引绑定|`9245` 个节点全部验证
+原 tail 区间|`9244`
+含 collar 与 correction 分界的小段|`9246`
+非零有理行列式见证|`9246`
+`uncovered`|`[]`
+共享节点四角径向 C²|由精确 (2) 成立
+外端四角 2-jet|等于提供的 target
+cuff 四角差分 2-jet|等于平圆的差分 2-jet
 
 绑定散列如下，每个均为 SHA256。
 
-|对象|SHA256|
-|---|---|
-|检查器 `geometry_20261114_cardinal_tail_exact_check.py`|`1d33b952d539ae9fbbff6807f8b61c73fc65c1b85bb9514fe3d29fc0f507af8e`|
-|四角小包 manifest|`29c7799e77147a763903d66dfbb9848f336058247fb0646207b7f8378e5c9660`|
-|原完整 readout manifest|`2f27e53cc6880cade99ebd52eb137d1d3fd6e901c4faa2e04c2571f3ad73f118`|
-|原闭组装 plan|`f8f508ab1c6de0463663b3124494a3350435e9e844851a09e585e90e40350c2e`|
-|原 A checkpoint|`917d859e8a73fa663db1839e354909ae4f174bad1895f8717c20705cdd702aaf`|
-|原 port|`7d3f77821453ccd81ca8eaba9634c899127455b76ec1b95ba27fb130503d4100`|
-|本次压缩见证 JSON|`9029fc8dd1961e1b02a781af05a86d2d8c215adf3c013792f97ef1d8ca840433`|
-|本次解压见证 JSON|`47f4c595d7c394b92cd9e1b1d1ea84a015efc7e2cce073af704fd90b9f24a64f`|
+对象|SHA256
+-|-
+检查器 `geometry_20261114_cardinal_tail_exact_check.py`|`1d33b952d539ae9fbbff6807f8b61c73fc65c1b85bb9514fe3d29fc0f507af8e`
+四角小包 manifest|`29c7799e77147a763903d66dfbb9848f336058247fb0646207b7f8378e5c9660`
+原完整 readout manifest|`2f27e53cc6880cade99ebd52eb137d1d3fd6e901c4faa2e04c2571f3ad73f118`
+原闭组装 plan|`f8f508ab1c6de0463663b3124494a3350435e9e844851a09e585e90e40350c2e`
+原 A checkpoint|`917d859e8a73fa663db1839e354909ae4f174bad1895f8717c20705cdd702aaf`
+原 port|`7d3f77821453ccd81ca8eaba9634c899127455b76ec1b95ba27fb130503d4100`
+本次压缩见证 JSON|`9029fc8dd1961e1b02a781af05a86d2d8c215adf3c013792f97ef1d8ca840433`
+本次解压见证 JSON|`47f4c595d7c394b92cd9e1b1d1ea84a015efc7e2cce073af704fd90b9f24a64f`
 
 源目录恢复和输入路径采用该 run 的 `public-source-preparation.json`，
 具体小包来源与命令接口见

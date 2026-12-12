@@ -40,21 +40,21 @@ More generally any $C^2$ convex height attaining zero intrinsic Gaussian curvatu
 
 The four sources in the following table are in `computations/south_6b811939/` at fixed commit `9d6392bec87735237c8c72f2d1642ba21c6639ed`. None is a saved Newton state or a generated observation.
 
-|File|UTF-8 bytes|SHA-256|
-|---|---:|---|
-|`four_real_ports.js`|2056|`18cd8293933f8464ce8ef338eb4e9256907671d21d81a1f853564ec0e1fcdedd`|
-|`r1390_actual_port.js`|3476|`f51ebfc265610f3f2ccdbc7b98141aa7d3bc389dcd5a8bc413fe9eb61fbda8ca`|
-|`signed_flat_core_budget.js`|1856|`d1579114f29a1936cdfe2f2e4b754093aeaf91ecf70084e93abcac9e59247611`|
-|`free_flat_core.js`|3211|`2acfa6d970ec921391e1c75a14d9a1b2ab44af78f52ee258fbf08d9535c86648`|
+File|UTF-8 bytes|SHA-256
+-|-:|-
+`four_real_ports.js`|2056|`18cd8293933f8464ce8ef338eb4e9256907671d21d81a1f853564ec0e1fcdedd`
+`r1390_actual_port.js`|3476|`f51ebfc265610f3f2ccdbc7b98141aa7d3bc389dcd5a8bc413fe9eb61fbda8ca`
+`signed_flat_core_budget.js`|1856|`d1579114f29a1936cdfe2f2e4b754093aeaf91ecf70084e93abcac9e59247611`
+`free_flat_core.js`|3211|`2acfa6d970ec921391e1c75a14d9a1b2ab44af78f52ee258fbf08d9535c86648`
 
 The same pinned folder contains the independent positive-metric builder, cap solver/auditor and scalar pole solver:
 
-|File|UTF-8 bytes|SHA-256|
-|---|---:|---|
-|`south_two_peak.js`|5387|`572e7d6646dc94a58b7ada071bfffe76138aef7634c7aa46c3616894951f7573`|
-|`south_cap_probe.js`|5587|`bbb047424d6ae65400402addfc06bce5d93fcbbc3aeeb672a27d8e814efa68e2`|
-|`south_cap_dense.js`|3307|`de1fc077d5220f9dabd0f755eb9a08563db63a0cf031f4afb17bb0976a5b230a`|
-|`south_pole_port.js`|1040|`a1a5426ef5ef5ab18d47b743faeaf1a6cf8080a7f54a464313aa0c22be90b6ad`|
+File|UTF-8 bytes|SHA-256
+-|-:|-
+`south_two_peak.js`|5387|`572e7d6646dc94a58b7ada071bfffe76138aef7634c7aa46c3616894951f7573`
+`south_cap_probe.js`|5587|`bbb047424d6ae65400402addfc06bce5d93fcbbc3aeeb672a27d8e814efa68e2`
+`south_cap_dense.js`|3307|`de1fc077d5220f9dabd0f755eb9a08563db63a0cf031f4afb17bb0976a5b230a`
+`south_pole_port.js`|1040|`a1a5426ef5ef5ab18d47b743faeaf1a6cf8080a7f54a464313aa0c22be90b6ad`
 
 The sibling `reverse_6b811939/r389_inner_m_disk.js` is the complete original 7613-byte spin implementation, Git blob `cdd5f724fcc4c70c582a230671eb93135f4df83e`, SHA-256 `106ef8eaf9167d4173ec3ae31c107cdc6590d9c27ccf071db5f218411eae7842`. Its recursively imported receiver, safe Lobatto and conformal-overhang sources are already present at the same pin; their identities also appear in the [complete two-cap source manifest](../notes/2026-12-07-two-cap-full-angular-tail-and-cartesian-audit.md). No package installation is required beyond Node.js. Root executed the same sources through the available JavaScript V8 runtime during the terminal outage.
 
@@ -76,12 +76,12 @@ node computations/south_6b811939/signed_flat_core_budget.js /tmp/near-n.json /tm
 
 These JSON files are runtime observations and must not be committed. No historical generated word is required to run these commands. In the actual cold reproduction the ordinary height arrays were bit-identical to the corresponding old recorded words. Near-umbilic complete six-jet arrays differed by at most $2.37\cdot10^{-15}$ and $3.03\cdot10^{-16}$; the height entries differed by less than $9\cdot10^{-19}$. The new words themselves were passed through the integer kernel. This comparison is not an assertion of binary identity for all floating-point solver paths.
 
-|Actual cold word|Full-circle points|Signed first-sector minimum|Signed first-sector maximum|
-|---|---:|---:|---:|
-|near, normal chart|256|$-5.977298512486323\cdot10^{-8}$|$5.976541983879202\cdot10^{-8}$|
-|near, mixed chart|256|$-2.769576540329055\cdot10^{-8}$|$2.769605869125391\cdot10^{-8}$|
-|ordinary, normal chart|512|$-.0006349793640030863$|$1.734723475976807\cdot10^{-18}$|
-|ordinary, mixed chart|512|$-.00019901015044828784$|$0$|
+Actual cold word|Full-circle points|Signed first-sector minimum|Signed first-sector maximum
+-|-:|-:|-:
+near, normal chart|256|$-5.977298512486323\cdot10^{-8}$|$5.976541983879202\cdot10^{-8}$
+near, mixed chart|256|$-2.769576540329055\cdot10^{-8}$|$2.769605869125391\cdot10^{-8}$
+ordinary, normal chart|512|$-.0006349793640030863$|$1.734723475976807\cdot10^{-18}$
+ordinary, mixed chart|512|$-.00019901015044828784$|$0$
 
 All four actual calls returned the strict checks: sampled outer upper bound $10^{-7}$, interpolation allowance $2.9\cdot10^{-5}$, per-mark tolerance $8\cdot10^{-6}$, total outer upper bound $4.6\cdot10^{-5}$, and inner lower bound $5\cdot10^{-5}$. Every sampled binary64 height is interpreted as its exact dyadic value. The kernel checks its exponent range and converts it to an integer in units $2^{-61}$; all differences and final strict comparisons use BigInt. The interpolation estimate uses the rational upper bound $\pi<22/7$. It does not turn the approximate polar cap into a validated exact solution. The theorem instead applies to any exact candidate whose designated physical heights obey the explicit tolerance.
 

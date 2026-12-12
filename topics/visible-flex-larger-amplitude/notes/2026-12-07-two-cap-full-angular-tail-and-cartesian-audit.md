@@ -16,20 +16,20 @@ L_q=(2PP_q-LQ_q)/Q.
 
 以下十二文件构成独立源闭包，均在 [computations/reverse_6b811939](../computations/reverse_6b811939/)；最后一源提交 `828add2004e9f609ac119ee948ee6a9c6eae304b`。原解析北帽参数、完整肩控制、南帽密度权、所有同伦偏置、求解/审计预算全部逐字写在 cold 入口和返回中，不借用未公开的状态数组。
 
-|文件|B|SHA256|
-|---|---:|---|
-|`r389_receiver_core.js`|2742|`d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523`|
-|`r389_safe_lobatto.js`|7393|`da5754c107790ada1f7f3ac67175e2c42ce1a1bbcfd1cd81d0b1759608397921`|
-|`r389_conformal_overhang_cap.js`|3447|`2cb9ca49af15860f67f298043a229206056c6771fa4a6c2835ddb8c0e3fec3b4`|
-|`r389_north_direction_disk.js`|794|`50b55ca8febc811afcb359d794c4ba58ad1ff2f2051eb7107d6ad792abdffacc`|
-|`r389_general_angular_shoulder.js`|3563|`c65a066367bc5622e3f174d7279c0722288e12a4bf08aeae7fdc3c5c30e0c101`|
-|`r389_cap_tangent.js`|9311|`3eec46397046d2aa1884321380493f193d57107eb6895e89567ae74742bcb039`|
-|`r389_paired_world.js`|3518|`43f760ec48d00aa43e478a80bc894543782b68fa376c438eaff2b79d99b7368e`|
-|`r389_independent_south_world.js`|1693|`a32f814ae8f1d824ebc3ae15d6a9eda86310a0ff04ff66f0af1cb6efebfdc8b9`|
-|`r389_tail_two_cap_bvp.js`|9103|`2bb868180dae8ade5a11d58a2c39153c99f9a8880143cfe56d73b889b89fc46f`|
-|`r389_full_angular_tail.js`|1654|`e3b1f3ccde5d35db6ee1455650f73ea926ec70821a8621be10144b1a74e9d797`|
-|`r389_collocated_world.js`|2659|`d4fdd2ce79121de2f363b79cc516fdbb5fdee852409ebec2722ff62060a47043`|
-|`r389_two_cap_tail_cold.js`|2656|`a741b08497aa454e537b5109b915b3a0e724c6efc642af9cd8d7e5bed0ea3901`|
+文件|B|SHA256
+-|-:|-
+`r389_receiver_core.js`|2742|`d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523`
+`r389_safe_lobatto.js`|7393|`da5754c107790ada1f7f3ac67175e2c42ce1a1bbcfd1cd81d0b1759608397921`
+`r389_conformal_overhang_cap.js`|3447|`2cb9ca49af15860f67f298043a229206056c6771fa4a6c2835ddb8c0e3fec3b4`
+`r389_north_direction_disk.js`|794|`50b55ca8febc811afcb359d794c4ba58ad1ff2f2051eb7107d6ad792abdffacc`
+`r389_general_angular_shoulder.js`|3563|`c65a066367bc5622e3f174d7279c0722288e12a4bf08aeae7fdc3c5c30e0c101`
+`r389_cap_tangent.js`|9311|`3eec46397046d2aa1884321380493f193d57107eb6895e89567ae74742bcb039`
+`r389_paired_world.js`|3518|`43f760ec48d00aa43e478a80bc894543782b68fa376c438eaff2b79d99b7368e`
+`r389_independent_south_world.js`|1693|`a32f814ae8f1d824ebc3ae15d6a9eda86310a0ff04ff66f0af1cb6efebfdc8b9`
+`r389_tail_two_cap_bvp.js`|9103|`2bb868180dae8ade5a11d58a2c39153c99f9a8880143cfe56d73b889b89fc46f`
+`r389_full_angular_tail.js`|1654|`e3b1f3ccde5d35db6ee1455650f73ea926ec70821a8621be10144b1a74e9d797`
+`r389_collocated_world.js`|2659|`d4fdd2ce79121de2f363b79cc516fdbb5fdee852409ebec2722ff62060a47043`
+`r389_two_cap_tail_cold.js`|2656|`a741b08497aa454e537b5109b915b3a0e724c6efc642af9cd8d7e5bed0ea3901`
 
 在 Node 22 下，从该目录运行：
 ```sh

@@ -21,10 +21,10 @@
 
 复用原51224788 transport下载并核完整 ZIP，沿 v3 reader 的原安全目录检查，仅读取以下两件，逐件 CRC/长度/SHA校验并保持原字节，随后在科学计算之前删除 ZIP。其他大矩阵不解压、不另审计。
 
-| 文件 | B | SHA256 |
-|---|---:|---|
-| 原 `warm-001.json.gz` | 4927052 | `b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67` |
-| 原 `driver-status.json` | 3379453 | `b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff` |
+文件|B|SHA256
+-|-:|-
+原 `warm-001.json.gz`|4927052|`b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67`
+原 `driver-status.json`|3379453|`b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff`
 
 确认父31 schema、真实1次warm进步和该压缩warm identity；`success=false`、`new_coupled_finite_acceptance=false`保留。没有取父FD当新FD。
 

@@ -15,11 +15,11 @@ v3 保留 v2 的全部块、determinant 和私有图记录。只把私有预测�
 
 ## 三个新源
 
-| 文件 | SHA256 |
-| --- | --- |
-| `geometry_20261114_zero_rk_stage_initializer_v3.mjs` | `8c86a77b7f27228901c2f5f41fa22cb8fbc16feceec3f38896a495365bef5dc9` |
-| `geometry_20261114_zero_rk_native_probe_v3.py` | `e7cff12390e943615f4f2624c5c52644b9f40a46d588ec7ae8bc35dbb542641a` |
-| `geometry_20261114_zero_rk_native_probe_v3_hook.mjs` | `0c18213bc39568de35f1ff80c86d1f7f902f02073da4e1073daeab613df9151d` |
+文件|SHA256
+-|-
+`geometry_20261114_zero_rk_stage_initializer_v3.mjs`|`8c86a77b7f27228901c2f5f41fa22cb8fbc16feceec3f38896a495365bef5dc9`
+`geometry_20261114_zero_rk_native_probe_v3.py`|`e7cff12390e943615f4f2624c5c52644b9f40a46d588ec7ae8bc35dbb542641a`
+`geometry_20261114_zero_rk_native_probe_v3_hook.mjs`|`0c18213bc39568de35f1ff80c86d1f7f902f02073da4e1073daeab613df9151d`
 
 initializer 仍导出 `createZeroRKStageInitializer`。v3 的 `options.originalResidualScales` 必须由调用者提供原 `scaleFor` 数组；本探针传入稍后原 `evaluate` 使用的同一数组，并在 `predict` 内用未经改动的 target 和原 gains 逐 binary64 复核。它只用于身份和误差记录，不进入候选预测公式。
 

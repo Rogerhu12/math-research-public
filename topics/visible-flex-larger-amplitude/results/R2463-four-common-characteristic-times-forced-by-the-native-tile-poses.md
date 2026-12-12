@@ -4,10 +4,10 @@ Two distinct shoulder labels of the archived R2246 section 3 impose four separat
 
 At $x=1.3933333333333333,\ q=.42074568714530575$, take the tangent direction $(.9949645973486487,.10022699248626198)$. At $x=1.7109523809523808,\ q=1.4105166941154068$, take $(-.9924162165169542,.12292295633515296)$. Inputs are the round-tripping binary64 values. With the radial-by-angular unit normal the 320-bit enclosures have the following signs and safe magnitudes.
 
-| Label | Pose times in order | Signs of $II(v,v)$ | Minimum certified absolute value |
-|---|---|---|---:|
-| First | $0,.644,.6545084971874737,.7499999999999999,1$ | $-,+,-,+,-$ | $>.0000190943$ |
-| Second | $0,.5522642316338267,.644,.6545084971874737,1$ | $-,+,-,+,-$ | $>.0000127012$ |
+Label|Pose times in order|Signs of $II(v,v)$|Minimum certified absolute value
+-|-|-|-:
+First|$0,.644,.6545084971874737,.7499999999999999,1$|$-,+,-,+,-$|$>.0000190943$
+Second|$0,.5522642316338267,.644,.6545084971874737,1$|$-,+,-,+,-$|$>.0000127012$
 
 The intermediate value theorem on each of the four disjoint open time intervals proves the claim. The rows hold on neighborhoods of their respective material point and direction because the five signs have strict margins. Existing raw finite poses alone do not certify a thickness-controlled interpolation or space brackets for the four unknown zero times.
 
@@ -15,12 +15,12 @@ The intermediate value theorem on each of the four disjoint open time intervals 
 
 For parameter auditing the same controls were also interpreted using the alternative .38 basis. The full scans returned the following counts with at least four sampled sign changes. Zeros here are only observations of the specified finite scan.
 
-| Shoulder interval | Native .71 | Alternative .38 |
-|---|---:|---:|
-| [.055,.33] | 0 | 2 |
-| [.33,.92] | 0 | 0 |
-| [.92,1.63] | 2 | 6 |
-| [1.63,2.48] | 1 | 1 |
+Shoulder interval|Native .71|Alternative .38
+-|-:|-:
+[.055,.33]|0|2
+[.33,.92]|0|0
+[.92,1.63]|2|6
+[1.63,2.48]|1|1
 
 The [pinned complete workflow](https://github.com/Rogerhu12/math-research-public/blob/ac71e057664228b060f9971e1183fe40a405e43a/.github/workflows/larger-6b811939-true-tile3-native-knots-and-repeated-common-characteristic-poses.yml) and [eight successful public jobs](https://github.com/Rogerhu12/math-research-public/actions/runs/48941897872) include the dyadic weights, full sample enclosures and exact input recovery. Each entry below gives the SHA-256 of `tile-pencil-i.json`, ordered by band and native/alternative basis.
 

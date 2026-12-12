@@ -6,17 +6,17 @@ Run55/57/58 contain 107 source-file identity rows covering 43 distinct full orig
 
 The nine ledgers also share the literal repeated prefix of 276 output paths or filenames. Their remaining suffixes, byte counts, SHA values, original scientific contents and ordering stay unchanged. The two-stage inverse first reconstructs the preceding representation and then the entire original ledger. Both complete inverses and every nonselected token were checked for all nine files.
 
-|Run|Required current bytes|New bytes|Additional saved bytes|
-|---|---:|---:|---:|
-|50|9562|8614|948|
-|51|9775|8659|1116|
-|52|21147|20414|733|
-|53|15458|15229|229|
-|54|33930|32920|1010|
-|55|22341|13461|8880|
-|56|28264|25850|2414|
-|57|31761|22147|9614|
-|58|24781|13844|10937|
+Run|Required current bytes|New bytes|Additional saved bytes
+-|-:|-:|-:
+50|9562|8614|948
+51|9775|8659|1116
+52|21147|20414|733
+53|15458|15229|229
+54|33930|32920|1010
+55|22341|13461|8880
+56|28264|25850|2414
+57|31761|22147|9614
+58|24781|13844|10937
 
 These are incremental figures after the previous six-ledger package. The nine changes save 35881 bytes. The reader grows from 5364 to 6438 bytes, so the exact remaining saving before this note is 34807 bytes. Previous savings are not counted again.
 

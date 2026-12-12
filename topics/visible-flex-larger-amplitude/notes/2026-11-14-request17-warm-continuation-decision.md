@@ -19,11 +19,11 @@ scalar 控制。左端约束及跨节点常数条件由坐标恒等满足；699 
 每个模型的行权重固定于其自身线性化与所有 trial，下一模型会重新取权重。
 因此只能在同一行中比较 before/after，不将跨行 before 的差当作同一目标函数的下降。
 
-|模型|接受方向的 damping|实际 alpha|同模型 merit before|同模型 merit after|实际下降|实际/预测下降|
-|---|---:|---:|---:|---:|---:|---:|
-|0|10|`2^-14`|44.44787720229487|44.44721499298322|0.0006622093116490646|1.0000162700833308|
-|1|30|`2^-15`|44.44736933003768|44.44719408791289|0.00017524212479003154|1.0000371333209068|
-|2|90|`2^-15`|44.44724777852967|44.44715711179736|0.00009066673231217237|1.0000347877000708|
+模型|接受方向的 damping|实际 alpha|同模型 merit before|同模型 merit after|实际下降|实际/预测下降
+-|-:|-:|-:|-:|-:|-:
+0|10|`2^-14`|44.44787720229487|44.44721499298322|0.0006622093116490646|1.0000162700833308
+1|30|`2^-15`|44.44736933003768|44.44719408791289|0.00017524212479003154|1.0000371333209068
+2|90|`2^-15`|44.44724777852967|44.44715711179736|0.00009066673231217237|1.0000347877000708
 
 模型 0 的第一方向 damping=1，17 个原 backtrack 未通过完整域检查，随后
 damping=10 才取得上表下降。四次 LSMR 都在 80 次迭代以 `istop=7` 停止。
@@ -78,15 +78,15 @@ complex-step 检查为 `8.673617379884035e-19`；其范围不冒称覆盖所有�
 `9.51710770488038e-10`，通过原 `5e-5` 实现门。此报告明确使用真实零 H 的
 完整 J 作为 affine map，没有宣称新 H 的 native 解已完成。
 
-|文件|SHA256|
-|---|---|
-|`constrained-warm/optimization-intent.json`|`3ccf461af1d3f6d928837f52e0b6b830ff3737c43863eed0cf919c470102d347`|
-|`constrained-warm/model-000.json`|`79e8d64eacd1992138b328fd62e9046362f690fd9b8e2221f06f757017fdfd07`|
-|`constrained-warm/model-001.json`|`f33f2a9c5b45b27f81cbbccaeea552d6472c4fb67423927293d902e56e410a23`|
-|`constrained-warm/model-002.json`|`1a6b9946512b95b2bb1ae1b92b28ff864472927899ca2b7a85311b9bb4e02e79`|
-|`constrained-warm/warm-003.json.gz`|`5d1c452291099ad18b1a619ba3794614b04a0c620b8ed0f28887a84731ef7886`|
-|`physical-response/response-check.json`|`2cd0dc68993ee5b4391fc18d96729ea7a2aaacbf9764923853844035d0866bbb`|
-|`full-DN112/RMS-domain-preflight.json`|`853521aa164f99e6601ad0033fe62221330f3371766150a47bb142be5d8267cf`|
+文件|SHA256
+-|-
+`constrained-warm/optimization-intent.json`|`3ccf461af1d3f6d928837f52e0b6b830ff3737c43863eed0cf919c470102d347`
+`constrained-warm/model-000.json`|`79e8d64eacd1992138b328fd62e9046362f690fd9b8e2221f06f757017fdfd07`
+`constrained-warm/model-001.json`|`f33f2a9c5b45b27f81cbbccaeea552d6472c4fb67423927293d902e56e410a23`
+`constrained-warm/model-002.json`|`1a6b9946512b95b2bb1ae1b92b28ff864472927899ca2b7a85311b9bb4e02e79`
+`constrained-warm/warm-003.json.gz`|`5d1c452291099ad18b1a619ba3794614b04a0c620b8ed0f28887a84731ef7886`
+`physical-response/response-check.json`|`2cd0dc68993ee5b4391fc18d96729ea7a2aaacbf9764923853844035d0866bbb`
+`full-DN112/RMS-domain-preflight.json`|`853521aa164f99e6601ad0033fe62221330f3371766150a47bb142be5d8267cf`
 
 `warm-003.json.gz` 为 4,702,259 bytes，完整保留。其 scalar 参数为
 `[-8.110228194716162e-20, 2.246526817231686e-20, -7.837363822225848e-20]`。

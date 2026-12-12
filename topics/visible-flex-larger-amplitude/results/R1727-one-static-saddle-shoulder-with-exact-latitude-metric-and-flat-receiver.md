@@ -65,10 +65,10 @@ Run 48697898327 used trigger cd1f8cdad9f995a084506ff728c9b5eb5285e99d. The three
 | short $(.63,.48,.64,.73)$ | 149689728610 | .622949 | 9.83030 | 2.08865 |
 | wide $(.70,.51,.72,.76)$ | 149689728734 | .529974 | 9.69274 | 2.09346 |
 
-| word | JSON SHA-256 | NPZ SHA-256 |
-|---|---|---|
-| low | 986f5737c3c9f804142c22bb4bc12ff49b345fc1a252e0203e7ed49d2c85dde3 | e0f4224f75aa30f1ad332be0c5c0a8664dbdc06d9916e4995ce62aca21564498 |
-| short | ce6157c346b1804aa5a5f35b1901521cbef14aa558ab089937fb156c80455557 | 854aca95a47b4a670432b9c5c7010daba4eaab6ecab42ef5115627624b02ca5f |
-| wide | d36cfc399bcc3a5e83ee370c5c801acf8dd0ba963318a20f9b8bdedff0905649 | 2d001902913be874474e06ac7b2de3300cf14067f4ec1457d1999fdc537c8e92 |
+word|JSON SHA-256|NPZ SHA-256
+-|-|-
+low|986f5737c3c9f804142c22bb4bc12ff49b345fc1a252e0203e7ed49d2c85dde3|e0f4224f75aa30f1ad332be0c5c0a8664dbdc06d9916e4995ce62aca21564498
+short|ce6157c346b1804aa5a5f35b1901521cbef14aa558ab089937fb156c80455557|854aca95a47b4a670432b9c5c7010daba4eaab6ecab42ef5115627624b02ca5f
+wide|d36cfc399bcc3a5e83ee370c5c801acf8dd0ba963318a20f9b8bdedff0905649|2d001902913be874474e06ac7b2de3300cf14067f4ec1457d1999fdc537c8e92
 
 The fits miss the required metric accuracy. Their sampled centered radii also exceed the target radius budget and their sampled curvatures miss the guard. A centered-radius diagnostic alone does not determine the true diameter. The lower-face marker is an independent analytic modification on the otherwise stationary plane and plays no role in these calculations.

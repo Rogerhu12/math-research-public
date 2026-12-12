@@ -39,10 +39,10 @@ This uses the two actual hard tangents, as in R1862. In particular $1.256<\beta_
 
 On each end of the initial geodesic continue backwards a length $h$ into its true hard patch, and use the forward length $b$ of the table. Both continuations are geodesic. The first is a straight line in the planar plate and the second is the radial symmetry line of the initial disk. The marked hard intervals at the end still have unit speed, with curvature bounded by $c/r$. The two forward intervals are disjoint since $KL\ge d>6.22$.
 
-| Start | $h/r$ | $b/r$ | $c$ | $e/r$ upper bound | angle loss $\epsilon$ |
-|---|---:|---:|---:|---:|---:|
-| belt | .040 | 2.2 | 0 | .000056 | .058 |
-| disk | .025 | 1.9 | 1 | .000038 | .065 |
+Start|$h/r$|$b/r$|$c$|$e/r$ upper bound|angle loss $\epsilon$
+-|-:|-:|-:|-:|-:
+belt|.040|2.2|0|.000056|.058
+disk|.025|1.9|1|.000038|.065
 
 For clarity, apply the short-arc energy estimate of [R1862](R1862-short-geodesic-energy-excludes-near-isometry-on-the-aligned-raised-shoulder.md) on $[-h,b]$ with length $l=h+b$. The initial unit geodesic is minimizing since $l<\pi r$. If $Z$ is its terminal image and $\gamma$ the terminal minimizer with the same ends and constant speed $v$, then $K^{-1}\le v\le K$ and
 $$

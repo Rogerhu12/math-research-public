@@ -22,10 +22,10 @@ The source independently integrates the actual position and orthonormal frame fr
 
 Both originals finished. Neither obtains the scalar tolerance. The axial calibration at zero has a one-sided numerical pole spread below $.0000043$ at this development resolution. Rounded numbers in the table do not certify the direction of a continuous extremum. The original noncommitted codazzi.json output digests, indexed by input, are
 
-| Input | SHA-256 |
-|---|---|
-| terminal | 43c8769ae01b4ef1383790a108d3875681422b07b12ea38a4e21045ad4cfc5d5 |
-| shorter | c79e16c5b817b26ff07ad40014eb5b380ba451bf194e22bfe383bbc045212126 |
+Input|SHA-256
+-|-
+terminal|43c8769ae01b4ef1383790a108d3875681422b07b12ea38a4e21045ad4cfc5d5
+shorter|c79e16c5b817b26ff07ad40014eb5b380ba451bf194e22bfe383bbc045212126
 
 
 ## Directed physical dimensions and the three strong clocks

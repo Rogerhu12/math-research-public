@@ -18,16 +18,16 @@ $$H(s)=sH_*,\qquad 0\leq s\leq1.$$
 
 ## 2. 已核源码入口
 
-| 文件 | SHA256 |
-|---|---|
-| `geometry_20261115_six_control_full112.py` | `807f6a35e0d66aee7a2f324e4573bd2b9e9be8feab1972e4b073aa8ee91ed7a2` |
-| `exact_20261114_true_tail_client.py` | `1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09` |
-| `tail_frozen_worker.mjs` | `3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054` |
-| `tail_resumable_engine.mjs` | `1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8` |
-| `tail_frozen_geometry.mjs` | `db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3` |
-| `closure_linear_stage_graphs.mjs` | `be119b692fa20ea4cc646ff6c0e109fe473076974689558b4551c46e00359fdd` |
-| `numerical-tail-slope-jacobian.mjs` | `206d82d3b41e6b9ce24b26447a2026c19c1c7126765107c23d58e55da25639e2` |
-| 原 `78718-tail-tangent-core.mjs` | `ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3` |
+文件|SHA256
+-|-
+`geometry_20261115_six_control_full112.py`|`807f6a35e0d66aee7a2f324e4573bd2b9e9be8feab1972e4b073aa8ee91ed7a2`
+`exact_20261114_true_tail_client.py`|`1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09`
+`tail_frozen_worker.mjs`|`3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054`
+`tail_resumable_engine.mjs`|`1a39c6a074a957b4044c78befcaaf97fa4c4fabb351c59e7db1b602f0d683de8`
+`tail_frozen_geometry.mjs`|`db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3`
+`closure_linear_stage_graphs.mjs`|`be119b692fa20ea4cc646ff6c0e109fe473076974689558b4551c46e00359fdd`
+`numerical-tail-slope-jacobian.mjs`|`206d82d3b41e6b9ce24b26447a2026c19c1c7126765107c23d58e55da25639e2`
+原 `78718-tail-tangent-core.mjs`|`ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3`
 
 当前120的完整99来源闭包及78原公开源恢复仍是全部来源责任；表中只是本文直接涉及的入口，并非缩小依赖集合。原T112配置2161B、SHA `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` 没有 `initialCheckpoint`。两个ready仍按120/113的历史原字节恢复到既有env槽。未把91/95/103失败状态装成成功输入。
 

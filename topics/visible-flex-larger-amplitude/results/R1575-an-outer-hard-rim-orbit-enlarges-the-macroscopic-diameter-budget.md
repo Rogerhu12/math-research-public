@@ -4,10 +4,10 @@
 
 Take R1524's actual quarter-screw material film with the oblique R1530 cut, initially at $h_0=3/16$. Keep the four fixed material labels generated from $q_*=39\pi/128$ on the upper edge $s=\ell(q_*)+.08=.08$. For the registered material displacement, allowing every translation and every orthogonal map of space, these four labels alone give the following strict lower bounds.
 
-| Final $h$ | Material displacement | Sufficient upper bound on the actual initial whole diameter for $\delta_{\rm mat}>.2$ |
-|---|---:|---:|
-| $7/8$ | $>.3943089192703077$ | $D_0\le1.97154459635153$ |
-| $57/64$ | $>.4009943884383227$ | $D_0\le2.00497194219161$ |
+Final $h$|Material displacement|Sufficient upper bound on the actual initial whole diameter for $\delta_{\rm mat}>.2$
+-|-:|-:
+$7/8$|$>.3943089192703077$|$D_0\le1.97154459635153$
+$57/64$|$>.4009943884383227$|$D_0\le2.00497194219161$
 
 The last column uses the unrounded lower bounds multiplied by five. It applies to every completion that retains these hard labels in their prescribed positions. Establishing a completion with a particular $D_0$, a global common metric, image change and the required reach are separate obligations.
 

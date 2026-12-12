@@ -22,14 +22,14 @@
 
 ## 完成的字节范围
 
-| 原件范围 | 已完成 Actions 读回 |
-|---|---:|
-| domain NPZ 文件 / 内含 NPY 数组 | 199 / 1284 |
-| condensed NPZ 文件 / 原数组引用 / 唯一完整数组 | 108 / 42 / 38 |
-| 凝聚与恢复 raw 文件 | 14 / 415120992 B |
-| 实际源文件 SHA 对照 | 65，缺失来源声明 0 |
-| 原 collocation observer 报告 | 13 |
-| 原 midpoint observer NPZ | 13，全部有匹配原 descriptor |
+原件范围|已完成 Actions 读回
+-|-:
+domain NPZ 文件 / 内含 NPY 数组|199 / 1284
+condensed NPZ 文件 / 原数组引用 / 唯一完整数组|108 / 42 / 38
+凝聚与恢复 raw 文件|14 / 415120992 B
+实际源文件 SHA 对照|65，缺失来源声明 0
+原 collocation observer 报告|13
+原 midpoint observer NPZ|13，全部有匹配原 descriptor
 
 14 个 raw 文件包括完整原 $g$、局部索引、完整仿射列及其线性项误差、$7101\times7101$ 局部平方根、局部仿射项/梯度/中心，以及实际恢复方向、请求右端、局部不匹配和原 $H$ 残差等。审计读取保存数组的全部组成部分和实际字节，没有在读回中重新求逆或做 $A/B/H$ 作用。
 

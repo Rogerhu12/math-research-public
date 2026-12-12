@@ -30,7 +30,7 @@ K的worst、最大半径见证、原body工作候选和原双符号distance工�
 
 完整源静态文字读审，geometry代理独立对照原2240 scan核了家族和地址语义，并指出最大半径见证与活跃直径支路的区别，已在最终源落实。环境仍不可用，未执行AST/compile或科学，不声称已通过执行验证。不另设fixture或阻挡主求解链。
 
-| 文件 | 字节数 | SHA-256 |
-|---|---:|---|
-| read_axisymmetric_so3_trial_families.py | 17466 | 625317b44fd3610903b395d6e8fd5374a4764d6930ef08fb92c33f45e15c7cd3 |
-| resume-20261126-run05-second-integral-all-trial-families-ready.json | 3999 | 743c85452c8b32b7f23cf7f732b09f11acc983471500b0bf860e000d01ea366d |
+文件|字节数|SHA-256
+-|-:|-
+read_axisymmetric_so3_trial_families.py|17466|625317b44fd3610903b395d6e8fd5374a4764d6930ef08fb92c33f45e15c7cd3
+resume-20261126-run05-second-integral-all-trial-families-ready.json|3999|743c85452c8b32b7f23cf7f732b09f11acc983471500b0bf860e000d01ea366d

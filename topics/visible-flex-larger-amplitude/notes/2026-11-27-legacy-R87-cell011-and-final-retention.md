@@ -2,9 +2,9 @@
 
 [Full administrative record at the immutable original path](https://github.com/Rogerhu12/math-research-public/blob/24d15ac84a05a31258cb1f80e5804d70ce1041b0/topics/visible-flex-larger-amplitude/notes/2026-11-27-legacy-R87-cell011-and-final-retention.md). The entire original record, including every earlier recovery instruction, byte identity, historical link, outstanding obligation and failed check, is retained together. This index changes only how this earlier record is reached. All scientific sources, separate inputs, results and recovery programs are unchanged.
 
-| Original bytes | Git blob | SHA256 |
-|---|---|---|
-| 14464 | f0887085ba5f6da08f43ef4bc5ec9baa84969d52 | dd73e1d508ffa1a7fc7e02409f6aa7b4258d1b574e90b607c5634fa7c12616c8 |
+Original bytes|Git blob|SHA256
+-|-|-
+14464|f0887085ba5f6da08f43ef4bc5ec9baa84969d52|dd73e1d508ffa1a7fc7e02409f6aa7b4258d1b574e90b607c5634fa7c12616c8
 
 To recover the complete original locally, use a separate output file.
 

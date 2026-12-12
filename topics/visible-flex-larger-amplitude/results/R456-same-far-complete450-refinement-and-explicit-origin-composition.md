@@ -20,11 +20,11 @@
 
 新的原始调用来源只有以下三个实际元组；源码按完整 SHA 和 schema 匹配，不从目录名或 `completed` 标签猜来源。
 
-| 来源 | 实际 full453→frozen450 驱动 | 实际 launcher | 原绝对时钟 schema |
-|---|---|---|---|
-| original193 | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` | `request193-owned-job-science-deadline-v1` |
-| joint203 | `5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592` | `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7` | `request203-owned-job-science-deadline-v1` |
-| actual202205 | `56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615` | `227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7` | `request205-owned-job-science-deadline-v1` |
+来源|实际 full453→frozen450 驱动|实际 launcher|原绝对时钟 schema
+-|-|-|-
+original193|`11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8`|`6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66`|`request193-owned-job-science-deadline-v1`
+joint203|`5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592`|`cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7`|`request203-owned-job-science-deadline-v1`
+actual202205|`56cbf3b23d80600121adc2bbeb368e3930d4e5cffe6a2e2a0ab4919cc1018615`|`227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7`|`request205-owned-job-science-deadline-v1`
 
 actual202205 是 R449 的准确十族实验来源，不是把 joint203 的执行标签改名。此处采用含准确模板 `cut_radius` 的最终 R449/205 身份。旧 `6bb491…` 驱动和 `47f9e161…` launcher 不在新分支中。
 

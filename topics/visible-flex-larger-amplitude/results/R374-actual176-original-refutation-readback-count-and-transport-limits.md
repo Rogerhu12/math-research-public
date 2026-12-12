@@ -10,17 +10,17 @@ actual176 是对 actual165 已保存日志的纯 JSON / 字节 / 元数据读回
 
 ## 374.2 实际来源
 
-|项目|原身份|
-|---|---|
-|新 run / attempt|43746302206 / 1|
-|source commit|97a99672e779d4b1f4aadcdb6adb6c7198187378|
-|job|132910242777，original165-refutations，failure|
-|新 reader|root_20261115_read_actual165_strict_refutations.py，28097 B|
-|reader SHA256|07d3b2608bf4f9614ed74465ddb40f068f130f69f1e5208912bfc3ab6bddb631|
-|request SHA256|c0e938965b9f4824e58d7d302d7d66bd65e88c38cb055a5b73aa289ed81529ec|
-|workflow SHA256|3919128037850ae017676bb7e35f008aefec9e1bc44f51969fe8212a09ee23ad|
-|新 job 原日志|27353 B / 870588b883b3aaaae5d2e4b4bb9c02ef6a1ec29ece3f06ff2bb83e46911b7b46|
-|唯一必要摘要，含末 LF|2388 B / b222781546adbd8f7bfe477241aa1147d424dbae8dd94bf157673aab60b4d94f|
+项目|原身份
+-|-
+新 run / attempt|43746302206 / 1
+source commit|97a99672e779d4b1f4aadcdb6adb6c7198187378
+job|132910242777，original165-refutations，failure
+新 reader|root_20261115_read_actual165_strict_refutations.py，28097 B
+reader SHA256|07d3b2608bf4f9614ed74465ddb40f068f130f69f1e5208912bfc3ab6bddb631
+request SHA256|c0e938965b9f4824e58d7d302d7d66bd65e88c38cb055a5b73aa289ed81529ec
+workflow SHA256|3919128037850ae017676bb7e35f008aefec9e1bc44f51969fe8212a09ee23ad
+新 job 原日志|27353 B / 870588b883b3aaaae5d2e4b4bb9c02ef6a1ec29ece3f06ff2bb83e46911b7b46
+唯一必要摘要，含末 LF|2388 B / b222781546adbd8f7bfe477241aa1147d424dbae8dd94bf157673aab60b4d94f
 
 原被读对象仍是 actual165 run43736208020 / job132879253906 / source1f2ec637430e5c6b27b1a93720e106539281a156。其原 source 为 94125 B / 61b98b3e853b31535ac31b66d4cf4513f1271d9852acfb09b948990a30acb205。
 
@@ -38,12 +38,12 @@ actual176 是对 actual165 已保存日志的纯 JSON / 字节 / 元数据读回
 
 新 reader 观察到的原计数如下。右列是其绑定的原 result / R356 计数，不能反向替代左列：
 
-|字段|本次实际扫描|原目标计数|
-|---|---:|---:|
-|original_final_cover_events|32667|32977|
-|original_pending_or_refuted_events|32480|32526|
-|original_unresolved_events|32442|32488|
-|original_unique_refutations|38|38|
+字段|本次实际扫描|原目标计数
+-|-:|-:
+original_final_cover_events|32667|32977
+original_pending_or_refuted_events|32480|32526
+original_unresolved_events|32442|32488
+original_unique_refutations|38|38
 
 38 个节点的发现与全 cover / pending 统计完成是两个不同事实。代码对已找到的反证节点在内部执行原 pending.enclosure 与 final-cover 原字节联结；但当前小摘要没有返回这些 38 行本身，所以本结论只保其实际计数，不声称亲读其具体位置或 bound。
 

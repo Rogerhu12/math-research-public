@@ -4,12 +4,12 @@ The original two-layer fixture ended in session 32433 on 2026-11-12. Its four ch
 
 The retired ordinary file is `notes/2026-11-12-strong-physical-merit-first-request-r1-tail-fixture_0001.json.gz`, 302113 bytes, Git `f9bc0a3018af9fc091fb1749741560bc880e47a9`, SHA-256 `ac10e7b56340d2e918721a8590851b0a97c3bca597e57d21bb5aedbc71397c0d`. Its complete numerical response came from a separate 301861-byte packet. The recovery program verifies the original writer, fixture, configuration and that primary. It reproduces the original ordered JSON, newline and gzip envelope and requires the complete target SHA-256. [Recovery program](../scripts/restore_first_request_fixture.py)
 
-| Input in historical commit `8ef38046e8b04adc6da1093c0730e1fc8747c2c9` | Bytes | Git blob | SHA-256 |
-|---|---:|---|---|
-| `computations/strong_actual_recorded_tail_port.py` | 14744 | `75b78c6bac685ea22126d48af20c6aacf813d449` | `7fc687bd4608f5656140dc19abebccfb66074684c46651513efe68818ec311f0` |
-| `computations/strong_physical_merit_first_request_check.py` | 9751 | `1bfaede4c9227e31b436d991fc0c8a486b79d061` | `1edd731cfb9aec8a9320bb3eabe81d9c66c416f598cdaf4dab9ea2fd9daf5147` |
-| `notes/2026-11-12-strong-actual-q105-freeq4-m24-tol7-disk-r2-config.json` | 2960 | `f07129ee6c5b954298dd9b9e4fd2d44329de327a` | `b91d89d6197f8c7fb586738db272f2395186be52829a121b6f2d4c0aab4ecc03` |
-| `notes/2026-11-12-strong-actual-q105-sameH-tail-audit-exactraw-r1-response_0001.json.gz` | 301861 | `bde1f04fd182e4e0ebe2fc4687d266786d672ed5` | `92989c9bbeb8514c4dd3e395a6b0527c850028727d8f9e9d17090914f2b6a186` |
+Input in historical commit `8ef38046e8b04adc6da1093c0730e1fc8747c2c9`|Bytes|Git blob|SHA-256
+-|-:|-|-
+`computations/strong_actual_recorded_tail_port.py`|14744|`75b78c6bac685ea22126d48af20c6aacf813d449`|`7fc687bd4608f5656140dc19abebccfb66074684c46651513efe68818ec311f0`
+`computations/strong_physical_merit_first_request_check.py`|9751|`1bfaede4c9227e31b436d991fc0c8a486b79d061`|`1edd731cfb9aec8a9320bb3eabe81d9c66c416f598cdaf4dab9ea2fd9daf5147`
+`notes/2026-11-12-strong-actual-q105-freeq4-m24-tol7-disk-r2-config.json`|2960|`f07129ee6c5b954298dd9b9e4fd2d44329de327a`|`b91d89d6197f8c7fb586738db272f2395186be52829a121b6f2d4c0aab4ecc03`
+`notes/2026-11-12-strong-actual-q105-sameH-tail-audit-exactraw-r1-response_0001.json.gz`|301861|`bde1f04fd182e4e0ebe2fc4687d266786d672ed5`|`92989c9bbeb8514c4dd3e395a6b0527c850028727d8f9e9d17090914f2b6a186`
 
 From a repository checkout, fetch the historical commit if absent, then restore to a disposable directory. An existing destination must match exactly.
 

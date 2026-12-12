@@ -191,11 +191,11 @@ $B_s$ 在此仅指 stage 的原径向系数选择/组合，不是另一个物理
 
 三个新小源放在 `scripts/resume_20261126/`：
 
-| 文件 | SHA-256 |
-|---|---|
-| `mean_metric_coarse_moments.py` | `9e7ca6ba0cf3821ab8498226354d8422c2cfacee1ef07dafb8fc5868968fb9e3` |
-| `derive_mean_metric_face_pcg.py` | `b57ab303682f708c6d205cf0d527df2ec16aa2cfa1762a59070599abcade6d75` |
-| `launch_mean_metric_face_pcg.py` | `5d0801c363def30b1a65c331363e5fc6a28a7de87e4354341e8d0566424640f4` |
+文件|SHA-256
+-|-
+`mean_metric_coarse_moments.py`|`9e7ca6ba0cf3821ab8498226354d8422c2cfacee1ef07dafb8fc5868968fb9e3`
+`derive_mean_metric_face_pcg.py`|`b57ab303682f708c6d205cf0d527df2ec16aa2cfa1762a59070599abcade6d75`
+`launch_mean_metric_face_pcg.py`|`5d0801c363def30b1a65c331363e5fc6a28a7de87e4354341e8d0566424640f4`
 
 完整派生保留 R684 已排 v3/exact-position 驱动 SHA `2d44a097e614f917fa133b1042e0fc7c6cdcb32a10b72d1bc2ac6362d54a94c3` 的全 body，只改7个明确位置：新增参数、当前源加载、报告、方向记录、QP调用、可选统计及目标字段选择。原 launcher SHA `e88c426370fd4fafa9ac6aba445a5a4483fbf2321258cffb68fc5f17e7220cd4` 继续提供完整物理 argv 和父 report/历史 manifest 的精确地点 union。父报告必须自然完成，其 final bundle 与 carrier SHA 必须吻合；pending grid 在实际 carrier 坐标中解析，不合并相近地点。
 

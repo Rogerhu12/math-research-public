@@ -2,11 +2,11 @@
 
 **Computer-assisted theorem.** Let $P$ be the R2151 fine sphere and $V_1,V_2,V_3$ the repaired R2167 physical directions. For every time and material label and all material-constant convex weights $w_0,\ldots,w_3$, the induced metric of $P_t+\sum_{i=1}^3 w_i V_i$ differs from $g_0=P_0^*e$ in relative operator norm by at most 43.458869 ppb. The all-domain estimates by chart are:
 
-| Physical time | Shoulder (ppb) | Disk (ppb) |
-|---|---:|---:|
-| $[0,.25]$ | 32.824941 | 6.090077 |
-| $[.25,.75]$ | 43.458869 | 8.319947 |
-| $[.75,1]$ | 37.458619 | 7.092765 |
+Physical time|Shoulder (ppb)|Disk (ppb)
+-|-:|-:
+$[0,.25]$|32.824941|6.090077
+$[.25,.75]$|43.458869|8.319947
+$[.75,1]$|37.458619|7.092765
 
 **Position convexity.** In the R2259 dyadic trigonometric frame $W$ of each native subcell, write $A=DP_tW$, $A_0=DP_0W$, $B_i=DV_iW$, $B_0=0$. Denote $J=A^TA-A_0^TA_0$, $L_i=A^TB_i+B_i^TA$, and $Q_i=B_i^TB_i$. The tensor for the mixed positions lies in quadratic-form order between $\sum w_i(J+L_i)$ and $\sum w_i(J+L_i+Q_i)$, since the omitted quadratic is positive and its difference from the averaged quadratics is negative semidefinite. Thus it suffices to bound $J$ and both signed endpoints at all vertices in operator norm, and to divide by $1-k$, where $k$ bounds $\|W^T g_0W-I\|$. The largest certified $k$ is $<.083544$. This covers the actual R2167 selection without assuming its weights are polynomial.
 

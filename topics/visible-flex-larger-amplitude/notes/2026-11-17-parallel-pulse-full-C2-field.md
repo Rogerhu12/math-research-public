@@ -10,17 +10,17 @@ The [new wrapper](2026-11-17-parallel-pulse-common-jet-field.py) explicitly supp
 
 All320 cells,8192 angles and4 subdivisions per cell give13,107,200 samples:
 
-| quantity | actual sampled value |
-|---|---:|
-| max relative Gram operator | **1.3124250390406716e−6** |
-| location | s=.998871093749991, phi=.43104860139586515, cell247,u=.75 |
-| rr / mixed / angular there | −4.7548836868e−8 /3.3837176792e−8 /−1.3115198481e−6 |
-| max absolute principal curvature |6.982223448658665, at s=1.0 |
-| minimum Q / W / H |.0376247802247 /7.5131293407e−5 /6.9633904356e−5 |
-| minimum actual Gram determinant |.037624781524398285 |
-| max sampled position norm |1.756365780756234 |
-| minimum sampled old-core witness distance |.9623137591415504 |
-| old-cut first / second jump |0 /0 |
+quantity|actual sampled value
+-|-:
+max relative Gram operator|**1.3124250390406716e−6**
+location|s=.998871093749991, phi=.43104860139586515, cell247,u=.75
+rr / mixed / angular there|−4.7548836868e−8 /3.3837176792e−8 /−1.3115198481e−6
+max absolute principal curvature|6.982223448658665, at s=1.0
+minimum Q / W / H|.0376247802247 /7.5131293407e−5 /6.9633904356e−5
+minimum actual Gram determinant|.037624781524398285
+max sampled position norm|1.756365780756234
+minimum sampled old-core witness distance|.9623137591415504
+old-cut first / second jump|0 /0
 
 Thus endpoint Gram8.173e−7 does **not** establish the whole-segment1e−6 gate: the actual interior exceeds it. The old prefix remains unchanged; its previously sampled4.001e−7 is not a new uniform common-grid read. No continuous angular/radial bound, all-t family, closed tail, diameter, held set or reach follows.
 

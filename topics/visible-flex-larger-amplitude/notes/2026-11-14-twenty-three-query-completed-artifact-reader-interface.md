@@ -11,11 +11,11 @@
 逐文件/数组字节核验，仅严格适配当前23-schema、四源pin、typed行序、
 47104行维数和新增原collocation midpoint484的说明。原22读取器不改。
 
-| 文件 | 字节数 | SHA256 |
-|---|---:|---|
-| `root_20261114_read_completed_twenty_three_prefix.py` | 50265 | `528e5024d875a476fb5761db9d4adb6991d6e252d010117e273c1f35b93eba60` |
-| `root_20261114_read_completed_twenty_three_prefix.py.diff` | 7862 | `21945be1e4fa3f347cd703bc72ee6b8c69bade349f99ebd1da537707474dc037` |
-| `twenty-three-completed-reader-static-check.json` | 3146 | `03beb3808d3d571cd768ffc9b1904c6e23cf2fa050f963b592f911050681be5f` |
+文件|字节数|SHA256
+-|-:|-
+`root_20261114_read_completed_twenty_three_prefix.py`|50265|`528e5024d875a476fb5761db9d4adb6991d6e252d010117e273c1f35b93eba60`
+`root_20261114_read_completed_twenty_three_prefix.py.diff`|7862|`21945be1e4fa3f347cd703bc72ee6b8c69bade349f99ebd1da537707474dc037`
+`twenty-three-completed-reader-static-check.json`|3146|`03beb3808d3d571cd768ffc9b1904c6e23cf2fa050f963b592f911050681be5f`
 
 文件目录为`/tmp/visible-larger-twenty-three-readback/`。完整diff相对
 `root_20261114_read_completed_twenty_two_prefix.py`，后者49975B、SHA

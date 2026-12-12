@@ -8,13 +8,13 @@
 
 只读摘要第102轮v3：[43682529851](https://github.com/Rogerhu12/math-research-public/actions/runs/43682529851)，job132716027313，source4bb0bb4a4ff43a4a9df1fabd2629dcddfea37552；reader28252B/SHA256 `e2e8ec32c30bbc9ff0e77709524ff09f100f0ff5f4decd23c43b6445562b7484`。实际完整摘要83396B，包含末尾LF，SHA256 `5fb8012ed36e10864a61bd08ce26563122b8eea170a73f08f9da2cba8cb6a42e`。root通过终端读回日志并核此身份；只复制原标量，无新数学计算。原ZIP和五件均通过原size/SHA核对；不再次保存可重算数据或摘要文件到仓库/Release。
 
-|原件|字节|SHA256|
-|---|---:|---|
-|model-000.json|736781|e2957f2d413653ea08c7f893f7cc3584c05450ff2ccb8c761d8109cfef1dfa6a|
-|driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff|
-|condensed-QP-summary.json|121691|a898e81af8f915b55c2db1607a775c28a89eaae1e782735fb133183c8963ec07|
-|response-check.json|2648609|b41e3f6d66f7d7a5bb0b4e6a6e0de56a1fc07c7c648044a86e5d012ea8b99385|
-|warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67|
+原件|字节|SHA256
+-|-:|-
+model-000.json|736781|e2957f2d413653ea08c7f893f7cc3584c05450ff2ccb8c761d8109cfef1dfa6a
+driver-status.json|3379453|b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff
+condensed-QP-summary.json|121691|a898e81af8f915b55c2db1607a775c28a89eaae1e782735fb133183c8963ec07
+response-check.json|2648609|b41e3f6d66f7d7a5bb0b4e6a6e0de56a1fc07c7c648044a86e5d012ea8b99385
+warm-001.json.gz|4927052|b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67
 
 原warm解压后14864483B/SHA256 `a09ebdf16eae595e16694fe2b3443d0364f5319bb3a5e1a711ed123ace0bff30`。第102轮v1/v2只因摘要分别474627B/216637B超过90000B失败；v3已经在此限内。v3 job最终exit2来自“status embeds exact original model object”检查为false，其余六项身份检查为true；此对象范围差异须如实解释，不能把job说成全部成功，也不改变已核原件中的科学值或增加新的科学接受门。
 
@@ -22,11 +22,11 @@
 
 原31点为20个left-RMS和11个collocation-midpoint；完整B/H局部维8453、C4059、63488角约束行，完整236036自由坐标。完整outside重建，core/control保持原算法约束；λ270、working512、sweeps200和原17档预算未改。原同权目标基值43.42621386634224，实际方向斜率−0.24800196273797923。
 
-|α|原同权目标|原接受|完整域检查|
-|---:|---:|---|---|
-|1|未报告有限目标|否|node0坏、midpoint8坏|
-|1/2|43.31301254907233|否|node/midpoint均0坏，但完整left-RMS有2坏|
-|1/4|43.36604610143146|是|node/midpoint及左右RMS均0坏|
+α|原同权目标|原接受|完整域检查
+-:|-:|-|-
+1|未报告有限目标|否|node0坏、midpoint8坏
+1/2|43.31301254907233|否|node/midpoint均0坏，但完整left-RMS有2坏
+1/4|43.36604610143146|是|node/midpoint及左右RMS均0坏
 
 半步实际目标下降0.11320131726990468，实际/预测比0.9762704788037863；拒绝不是“没有下降”，而是原RMS门：
 

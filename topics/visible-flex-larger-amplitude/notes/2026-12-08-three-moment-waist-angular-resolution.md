@@ -16,15 +16,15 @@ node computations/reverse_6b811939/three_moment_waist_spectrum.js 5.5 .09 256 51
 
 Every row below was actually returned by the same standalone numerical function in V8; the native execution host was unavailable. The Nyquist column uses |FFT[N/2]|/N. The last-fifth column is the largest 2|FFT[k]|/N for .8*(N/2)<=k<=N/2. These are finite Fourier coefficients, not continuous omitted-tail certificates.
 
-|Full-circle N|Curvature mean|Nyquist|Maximum in last fifth|Maximizing mode|
-|---:|---:|---:|---:|---:|
-|256|1.1390895302264832|0.007812045421534908|0.017348077693306638|102|
-|512|1.136752798774748|0.0023367314517351856|0.0051126013051023995|210|
-|1024|1.136359237465658|0.0003935613090901846|0.0010322384954969542|412|
-|2048|1.1363639131033696|0.000004675637711670788|0.0000846153504959991|824|
-|4096|1.1363636369488137|2.76154555889363e-7|0.0000017923899520005124|1638|
-|8192|1.1363636363640692|5.847443640405459e-10|7.91085077455375e-9|3282|
-|16384|1.1363636363636362|4.3298697960381105e-13|7.02092154682473e-12|6566|
+Full-circle N|Curvature mean|Nyquist|Maximum in last fifth|Maximizing mode
+-:|-:|-:|-:|-:
+256|1.1390895302264832|0.007812045421534908|0.017348077693306638|102
+512|1.136752798774748|0.0023367314517351856|0.0051126013051023995|210
+1024|1.136359237465658|0.0003935613090901846|0.0010322384954969542|412
+2048|1.1363639131033696|0.000004675637711670788|0.0000846153504959991|824
+4096|1.1363636369488137|2.76154555889363e-7|0.0000017923899520005124|1638
+8192|1.1363636363640692|5.847443640405459e-10|7.91085077455375e-9|3282
+16384|1.1363636363636362|4.3298697960381105e-13|7.02092154682473e-12|6566
 
 At N=512 and 1024 the angular data themselves are unresolved: their means differ visibly from 1/.88, and the highest modes are substantial. At N=16384 the sampled mean differs by about 2.2e−16 and the largest sampled last-fifth coefficient is about 7.0e−12. This identifies the needed angular scale for the separate negative-curvature Cauchy calculation. The independent derivative of developed Cartesian position must still be checked there; these initial-data numbers do not supply its Gram bound or the topic's whole-time accuracy.
 

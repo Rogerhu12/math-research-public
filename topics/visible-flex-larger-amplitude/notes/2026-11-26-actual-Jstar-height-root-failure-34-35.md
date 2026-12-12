@@ -17,12 +17,12 @@
 
 旧 H 字 `0x1.f27228dabd944p+0` 改为完整请求值 `0x1.ec0bc59b655d2p+0`；后者准确二进制有理数为 4328082246413033/2251799813685248。实际报告确认 nonheight_identical=true、height_target_changed=false、model_changed=false：
 
-| 项目 | 实际身份 |
-|---|---|
-| 改 H 前完整自由点 | `cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3` |
-| 改 H 后完整自由点 | `efe12015c07babb2ebe02ca2f9689faa2433e37485249610ee7126a07ba8bd93` |
-| 固定 moment-Q 模型 | `d03587cb5195b02157222edf13e32c8e84c2681672362fefefc6dbbf45442707` |
-| source_mode | `explicit-height-new-reference-seed` |
+项目|实际身份
+-|-
+改 H 前完整自由点|`cd530c070cfa54f122f19fe16e9b312e360f93e072496e445d1cc6c36973c0b3`
+改 H 后完整自由点|`efe12015c07babb2ebe02ca2f9689faa2433e37485249610ee7126a07ba8bd93`
+固定 moment-Q 模型|`d03587cb5195b02157222edf13e32c8e84c2681672362fefefc6dbbf45442707`
+source_mode|`explicit-height-new-reference-seed`
 
 这次实际采用 H 新字，不是仅在说明中建议；它仍是一个自由初值，未称准确连续 Jstar 积分。所有 1,333,370 个自由量与 45,324,288 个完整 metric 行保留。首读取使用原宽支持、.75 控制球、tolerance=2e−12、Newton 24、backtrack 18、Armijo=1e−4；没有借用旧球的 IFT 证书。
 

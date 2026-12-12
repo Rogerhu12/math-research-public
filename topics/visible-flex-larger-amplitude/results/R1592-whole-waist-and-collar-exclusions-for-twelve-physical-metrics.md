@@ -98,20 +98,20 @@ The same chord becomes $2\sqrt{w^2+L_*^2 P_y(w)^2}/P_g(w)$, including $w=0$ by c
 
 Here are strict lower bounds in units of $10^{-4}$. The index denotes cell $i$ and local coordinate $(2j+1)/6$ when it equals $3i+j$ with $0\le j<3,\ i<N$; $3N+j$ for $0\le j<96$ denotes the last chart at $w=(2j+1)/192$, and $3N+96$ is the pole.
 
-|family|word|N|index|$10^4 D_0$ lower|$10^4 \lvert K_*\rvert$ lower|
-|---|---|---|---|---|---|
-|1585|0|8|58|33547|25160|
-|1585|1|10|66|32559|27607|
-|1585|2|12|71|32669|26842|
-|1585|3|14|78|32803|28511|
-|1585|4|14|78|32204|28185|
-|1585|5|16|83|32874|28820|
-|1589|0|16|144|44037|21731|
-|1589|1|14|138|36930|21426|
-|1589|2|16|144|44452|20344|
-|1589|3|20|156|47886|19466|
-|1589|4|18|150|44006|19362|
-|1589|5|18|150|36506|23015|
+family|word|N|index|$10^4 D_0$ lower|$10^4 \lvert K_*\rvert$ lower
+-|-|-|-|-|-
+1585|0|8|58|33547|25160
+1585|1|10|66|32559|27607
+1585|2|12|71|32669|26842
+1585|3|14|78|32803|28511
+1585|4|14|78|32204|28185
+1585|5|16|83|32874|28820
+1589|0|16|144|44037|21731
+1589|1|14|138|36930|21426
+1589|2|16|144|44452|20344
+1589|3|20|156|47886|19466
+1589|4|18|150|44006|19362
+1589|5|18|150|36506|23015
 
 The [companion computation](../scripts/r1592/companion.py) uses ball arithmetic at 192 bits on the original boxes. For clarity, the majorant used for both columns in local coordinate $x$ is $2^j|c_j|<10^8$. The degree-three polynomial has coefficients $Q_i$ in $x$. Coefficients through 100 are checked directly; the recurrence for $c_{j+2}$ divides the negative convolution by $N^2(j+1)(j+2)$. The test $4\sum 2^i|Q_i|<N^2\cdot100\cdot101$ propagates the bound. On $[0,1]$ discard the tail after 100 with value error at most $10^8/2^{100}$ and local derivative error at most 102 times this. At each joint multiply the local derivative by $N$ before using it as a $t$ derivative. The existence and regularity of the physical roots come from the earlier articles; the new estimate is on actual chords throughout those boxes.
 

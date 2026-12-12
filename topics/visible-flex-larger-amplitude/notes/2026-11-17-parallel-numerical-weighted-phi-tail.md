@@ -38,16 +38,16 @@ K=c_\varphi+\sum k_j\cos(2j\varphi).
 
 背景仍是 [前份真实 cut 设计](2026-11-17-parallel-numerical-prefix-scale-tail.md) 的四 cell、`.05` bridge、orientation −1、clamp6 固定 Hermite metric，SHA `362509077ff7b1ce5011c838b73b5de056ced76257295be5ca53d5e6ddb357ce`。取物理 M8/N512、`lambda=1e-7`，完整 17 维 BVP 在 7 轮、3890 节点上接受，耗时 `121.38992132199974 s`。
 
-| 项目 | 值 |
-|---|---:|
-| 数值 source-index 坐标 RMS | 9.970629017589853e-7 |
-| BC 最大值 | 4.336808689942018e-19 |
-| sampled weighted mean 漂移 | 4.312487154623521e-11 |
-| sampled max abs P | .005698874864799446 |
-| sampled max abs K | .2944976405110431 |
-| sampled min L | .6837838621822763 |
-| sampled min D | .9999995754970664 |
-| sampled min (1+K) | .7055023594889569 |
+项目|值
+-|-:
+数值 source-index 坐标 RMS|9.970629017589853e-7
+BC 最大值|4.336808689942018e-19
+sampled weighted mean 漂移|4.312487154623521e-11
+sampled max abs P|.005698874864799446
+sampled max abs K|.2944976405110431
+sampled min L|.6837838621822763
+sampled min D|.9999995754970664
+sampled min (1+K)|.7055023594889569
 
 这里只接受了该有限 BVP。四分点真实插值导数除回物理 r 后，完整 K 方程余项最大约 `1088.001245835277`，coefficient-wise 相对物理 ODE 余项 `2.3264903864704385e-4`；既有窄 pulse 的物理导数放大，也有 M8 保留空间以外的实际 K 方程内容。后续必须使用完整 geometry Gram 读出与谱/径向加密，不能用小 weighted mean 或 solver success 遮盖它。
 

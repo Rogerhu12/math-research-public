@@ -18,21 +18,21 @@ Its norm is the relative Frobenius norm in an orthonormal frame of the initial m
 
 Use [first.py](../scripts/r2082/first.py) and [higher.py](../scripts/r2082/higher.py), each of which emits the source for the R2042 environment. Sections 0 through 3 in time order, WORD 0 and PART waist. The original state is archive 16522564566 of R2042 at update 118. Run 48792675490 at fccce0fbe696e8677c3e32fc922fc68302ac556c failed on the initial scalar coordinate readback before any step. Run 48794001692 at 61bd84385542ad805b8e1080ad97692d6fd05e5d corrected the index and performed the first two levels. Run 48794850909 at 503685ac36c2a28da3ea042b17500335c4ac86e2 lifted each saved second-level state and performed levels three and four. The scalar coordinate differed by less than $10^{-14}$ from the original in all final checks.
 
-| $D,M,K$ | Fitted counts | $\eta$ in ppm | Update limit | Independent counts |
-|---|---|---|---|---|
-|26,23,12|55,36,37|2|44|192,94,384|
-|33,31,16|70,42,47|.4|32|192,94,384|
-|41,39,21|87,55,61|.2|33|206,111,448|
-|49,49,25|101,65,75|.1|28|206,111,448|
+$D,M,K$|Fitted counts|$\eta$ in ppm|Update limit|Independent counts
+-|-|-|-|-
+26,23,12|55,36,37|2|44|192,94,384
+33,31,16|70,42,47|.4|32|192,94,384
+41,39,21|87,55,61|.2|33|206,111,448
+49,49,25|101,65,75|.1|28|206,111,448
 
 The first level at $.75$ stopped after 31 accepted steps on failure to decrease. All other levels used their full limits. All measured maxima below are in ppm except the first two columns and the final curvature.
 
-|Time|Mark|Original|23|31|39|49|Final absolute curvature|
-|---|---|---|---|---|---|---|---|
-|.25|1.205323|18.605|5.926|3.817|3.269|2.893|2.9655|
-|.50|1.036016|21.612|6.394|2.849|2.393|2.273|2.9372|
-|.75|.864998|11.980|4.511|1.493|.664|.540|2.9499|
-|1|.704993|17.267|7.628|2.024|1.383|1.035|3.0148|
+Time|Mark|Original|23|31|39|49|Final absolute curvature
+-|-|-|-|-|-|-|-
+.25|1.205323|18.605|5.926|3.817|3.269|2.893|2.9655
+.50|1.036016|21.612|6.394|2.849|2.393|2.273|2.9372
+.75|.864998|11.980|4.511|1.493|.664|.540|2.9499
+1|.704993|17.267|7.628|2.024|1.383|1.035|3.0148
 
 At order 49 the worst point in each section lies on the disk. The respective normalized radii are .83205, .80605, .79252 and .73523. At time one the three individual normalized peaks are .62521, .50298 and .98543 ppm while the full operator exceeds one ppm. At $.75$ the individual peaks are .26040, .19530 and .49335 ppm. Separate section fits do not produce a continuous solution, and neither level-to-level decreases nor the single low peak establish convergence to the solver tolerance.
 

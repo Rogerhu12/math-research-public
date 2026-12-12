@@ -38,8 +38,8 @@ The corresponding two fine values for $s=.66$ have curvature-diameter products $
 
 Reproduce with [deformed_two_eight_geometry.py](../scripts/r1739/deformed_two_eight_geometry.py), exact blob a66dba68079642fb23714e393a607973ec2f4ad4. The workflow trigger was d1be657deb8423e2e385e3a57891f3e7f156b63a, run 48704336087. Each job naturally completed and wrote jacobi_shape.json with settings, stopped radial words, all tested tuples and all fine verifications.
 
-| JACOBI_SHAPE | Job | SHA-256 of jacobi_shape.json |
-|---|---:|---|
-| narrow | 149711567137 | e79c7e8e18443240d07e646ea4eec8767c72d93435ea17ad34ec4b69a8fd0d14 |
-| middle | 149711567778 | fb20aa42829dae9aea401c37ac216a898381f08f2c01402c201ddff56d7913eb |
-| wide | 149711567482 | e67e4fd1d3f8fa1a7c824406f7d96b5d85bdd107ea5e099055c412f938dac4ec |
+JACOBI_SHAPE|Job|SHA-256 of jacobi_shape.json
+-|-:|-
+narrow|149711567137|e79c7e8e18443240d07e646ea4eec8767c72d93435ea17ad34ec4b69a8fd0d14
+middle|149711567778|fb20aa42829dae9aea401c37ac216a898381f08f2c01402c201ddff56d7913eb
+wide|149711567482|e67e4fd1d3f8fa1a7c824406f7d96b5d85bdd107ea5e099055c412f938dac4ec

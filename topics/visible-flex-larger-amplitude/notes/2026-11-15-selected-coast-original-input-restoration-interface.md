@@ -15,14 +15,14 @@
 
 ## 2. 所需真实输入
 
-| 输入 | 责任 |
-|---|---|
-| 原180完整必要摘要及其真实SHA | 真实run/source、完整419片域断言、所选候选、准确九词、投影和两文件身份；实际未选不能预填 |
-| 原180 request及其真实SHA | 已发23源与原参数合同；不借更晚改动冒旧请求 |
-| 原165三个完整小成员 | 用180恢复器从固定官方旧日志流取input/target/construction，核原bytes/SHA |
-| 原历史accepted core/config | 与180相同的两完整原件；仅在Actions临时恢复 |
-| 已绑定源码目录 | 595bf恢复构造路径、0d893准确factory与其原21源身份 |
-| 新临时输出目录 | 当次RUNNER_TEMP内独占新目录，不拥有输入 |
+输入|责任
+-|-
+原180完整必要摘要及其真实SHA|真实run/source、完整419片域断言、所选候选、准确九词、投影和两文件身份；实际未选不能预填
+原180 request及其真实SHA|已发23源与原参数合同；不借更晚改动冒旧请求
+原165三个完整小成员|用180恢复器从固定官方旧日志流取input/target/construction，核原bytes/SHA
+原历史accepted core/config|与180相同的两完整原件；仅在Actions临时恢复
+已绑定源码目录|595bf恢复构造路径、0d893准确factory与其原21源身份
+新临时输出目录|当次RUNNER_TEMP内独占新目录，不拥有输入
 
 原165具体run、源、三成员与两历史输入完整身份见
 [180接口](2026-11-15-request180-accurate-coast-three-coefficient-repair-interface.md)。

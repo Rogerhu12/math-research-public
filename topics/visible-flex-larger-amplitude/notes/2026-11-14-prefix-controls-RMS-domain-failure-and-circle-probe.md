@@ -13,11 +13,11 @@ field nor tested the rank of the three new prefix controls.
 The actual off-midpoint RMS fractions were
 `0.17267316464601146` and `0.8273268353539885`.  The returned report gives:
 
-|Mesh|Nodes|Bad lower-fraction queries|Bad upper-fraction queries|Total|
-|---|---:|---:|---:|---:|
-|Original saved warm|690|171|160|331|
-|New prefix-control support joins included|696|171|160|331|
-|Those 331 bad positions inserted|1027|444|402|846|
+Mesh|Nodes|Bad lower-fraction queries|Bad upper-fraction queries|Total
+-|-:|-:|-:|-:
+Original saved warm|690|171|160|331
+New prefix-control support joins included|696|171|160|331
+Those 331 bad positions inserted|1027|444|402|846
 
 The next insertion would exceed the declared 1200-node budget.  The driver
 returned `phase="exception"` after `5.316184611000011` seconds with the
@@ -44,13 +44,13 @@ previous midpoint preflight did not protect the actual RMS queries.
 
 Relevant actual file digests are:
 
-|File in the artifact|SHA-256|
-|---|---|
-|`preparation/prepared.json.gz`|`c7641c5f72b4afaddc259fc2cca36b0d554b6d62372d22f3334dd375308145a0`|
-|`full-DN/RMS-domain-preflight.json`|`f27d52100b0e71de9f5539bedb6ef6394e056d4e78361a3b1c8eeeabd3b8611f`|
-|`full-DN/driver-status.json`|`d0e4fa228b36aad5690ba012cdc575334908ab7cc5c699b3e7dd99c2fa5ed0dc`|
-|`scalar-RHS-response.json`|`31ca6f8640e2fc65438a71a9cd065ac315fddfde54d817d36a7b8a9fd4df0322`|
-|`boundary-response/response-check.json`|`6355f32dfe993577efaefb6a3833c6c1108a45eae51c1397018df3c9493c6dc4`|
+File in the artifact|SHA-256
+-|-
+`preparation/prepared.json.gz`|`c7641c5f72b4afaddc259fc2cca36b0d554b6d62372d22f3334dd375308145a0`
+`full-DN/RMS-domain-preflight.json`|`f27d52100b0e71de9f5539bedb6ef6394e056d4e78361a3b1c8eeeabd3b8611f`
+`full-DN/driver-status.json`|`d0e4fa228b36aad5690ba012cdc575334908ab7cc5c699b3e7dd99c2fa5ed0dc`
+`scalar-RHS-response.json`|`31ca6f8640e2fc65438a71a9cd065ac315fddfde54d817d36a7b8a9fd4df0322`
+`boundary-response/response-check.json`|`6355f32dfe993577efaefb6a3833c6c1108a45eae51c1397018df3c9493c6dc4`
 
 ## An exact interpolation identity explaining what must be checked
 

@@ -17,10 +17,10 @@
 
 首次source的FILE_PINS漏一个字母a而仅63个hex字符；完整原ZIP及文件本身未变。本次只补该一字节。
 
-| 源版本 | 字节 | SHA256 |
-|---|---:|---|
-| 首次实际运行源 | 57165 | `10aeaa14b20651d87cecca67db6acb6bb3fd78663aa6dfe07897aa9c04ca1e6a` |
-| 本次修复源 | 57166 | `5033b8866dcc1fd158a7affda7305e1af90ece588ab1eca7d56dba4612ecb742` |
+源版本|字节|SHA256
+-|-:|-
+首次实际运行源|57165|`10aeaa14b20651d87cecca67db6acb6bb3fd78663aa6dfe07897aa9c04ca1e6a`
+本次修复源|57166|`5033b8866dcc1fd158a7affda7305e1af90ece588ab1eca7d56dba4612ecb742`
 
 root逐字确认旧全文替换该唯一常量后恰等新全文；AST通过。纯AST读取12个FILE_PINS，对已下载原actual63文件完整SHA逐项核，12项均一致。这只读原字节，没有本地数学计算。
 

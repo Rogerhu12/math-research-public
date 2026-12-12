@@ -16,17 +16,17 @@
 
 本次 request17 的真实配置保留：
 
-| 项目 | 原配置值及其作用 |
-|---|---|
-| modes / quadrature / spacing | 112 / 2048 / 2，全部保留 |
-| physical depth / shootingParts | 8 / 8，实际 576 个 stage、577 个 shooting 节点 |
-| linearFar | 48，决定原 deep linear boundary 的构造终点 |
-| linearSteps | 2048；deep 未细分物理 cell 的每个 profile 用 2048 步 |
-| 有限 stages 的线性图步数 | max(8,ceil(linearSteps/shootingParts))=256，每个 stage profile |
-| steps | 12，实际有限非线性 cellFlow 每个 stage profile 的 RK4 步数 |
-| auditSteps | 12，只供原实际 audit 使用，不能代替求解步数 |
-| solveTolerance / maxIterations | 2e-9 / 32，初猜器不改动 |
-| cuspAwareFlow | true；实际 profile 的 integrationBreakpoints 仍参加原 RK 网格 |
+项目|原配置值及其作用
+-|-
+modes / quadrature / spacing|112 / 2048 / 2，全部保留
+physical depth / shootingParts|8 / 8，实际 576 个 stage、577 个 shooting 节点
+linearFar|48，决定原 deep linear boundary 的构造终点
+linearSteps|2048；deep 未细分物理 cell 的每个 profile 用 2048 步
+有限 stages 的线性图步数|max(8,ceil(linearSteps/shootingParts))=256，每个 stage profile
+steps|12，实际有限非线性 cellFlow 每个 stage profile 的 RK4 步数
+auditSteps|12，只供原实际 audit 使用，不能代替求解步数
+solveTolerance / maxIterations|2e-9 / 32，初猜器不改动
+cuspAwareFlow|true；实际 profile 的 integrationBreakpoints 仍参加原 RK 网格
 
 subdividePhysical 依次遍历物理 cell；每个原 profile 按逆 segment 顺序及逆 part 顺序生成 stage。stage 的局部坐标增加方向是原 cellFlow 从深侧 shooting 状态到浅侧输出的方向。通常每 stage 只有一个重新参数化的 profile；模块仍完整遍历 live stage.profiles。
 

@@ -12,9 +12,9 @@
 
 原清单恢复提交为570970ec37b734179216dbc688018bbe2252bb49。以下保留原完整仓库路径及原字节身份：
 
-| 键 | 完整路径 | 字节 | Git blob | SHA-256 |
-|---|---|---:|---|---|
-| c21 | topics/visible-flex-larger-amplitude/notes/public-actions-43653811809-1-condensedqp/twenty-one-condensed-warm/domain-operator/manifest.json | 575317 | 410eea80a032cac0eb1361470902be4fcb2fe521 | b4127e34e3f309d7ed6d96136849d7e224bd1bd30d4fcb37bbd3e26fa94dec20 |
-| c21lambda27 | topics/visible-flex-larger-amplitude/notes/public-actions-43656059206-1-condensedqp/twenty-one-lambda27-condensed-warm/domain-operator/manifest.json | 575317 | af4498dda1ca039f2f0aa519730019283405f807 | 7a5464f7f94849f370c0cc7b3caaf2d45dc7f818dc95367950a23bc209db9be6 |
+键|完整路径|字节|Git blob|SHA-256
+-|-|-:|-|-
+c21|topics/visible-flex-larger-amplitude/notes/public-actions-43653811809-1-condensedqp/twenty-one-condensed-warm/domain-operator/manifest.json|575317|410eea80a032cac0eb1361470902be4fcb2fe521|b4127e34e3f309d7ed6d96136849d7e224bd1bd30d4fcb37bbd3e26fa94dec20
+c21lambda27|topics/visible-flex-larger-amplitude/notes/public-actions-43656059206-1-condensedqp/twenty-one-lambda27-condensed-warm/domain-operator/manifest.json|575317|af4498dda1ca039f2f0aa519730019283405f807|7a5464f7f94849f370c0cc7b3caaf2d45dc7f818dc95367950a23bc209db9be6
 
 原审计限于当时明确的固定树、扫描范围及逐调用关系，不声称任意未来动态程序均无依赖。producer、原ZIP读取者、真实父warm/status及兄弟数组清单的区别见完整原稿。本次没有再次操作旧清单，没有重跑已登记科学计算，也没有把历史topic字节数冒作当前容量。

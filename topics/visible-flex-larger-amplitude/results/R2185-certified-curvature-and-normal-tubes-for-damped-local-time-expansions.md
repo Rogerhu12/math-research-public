@@ -45,11 +45,11 @@ $$
 $$
 The geometric column uses the largest tested dyadic fraction with $\gamma P<.00008999$, $d<.004999$, and $k_\gamma<3.0238999$. R2121's intrinsic short- and long-chord argument then gives reach at least $.33069$, global embedding and both original displacement thresholds. For the metric column, R2118 gives the signed relative bound $\varepsilon=.99999\cdot10^{-6}$ against the original fixed target. In absolute relative norm the new error is at most $\varepsilon+(1+\varepsilon)(2d+d^2)$. The reported fractions pass the stricter numerical test $.99999999\cdot10^{-6}$. Directed slack in the thresholds exceeds their last scalar evaluation roundoff.
 
-| Level | Chart Hessian upper bound | Geometric fraction | Curvature upper bound | Uniform one-ppm fraction |
-|---|---:|---:|---:|---:|
-| Coarse | 1.247478 | $2^{-18}$ | 3.023511 | $2^{-34}$ |
-| Middle | .530079 | $2^{-16}$ | 3.023593 | $2^{-32}$ |
-| Fine | .166835 | $2^{-14}$ | 3.023812 | $2^{-30}$ |
+Level|Chart Hessian upper bound|Geometric fraction|Curvature upper bound|Uniform one-ppm fraction
+-|-:|-:|-:|-:
+Coarse|1.247478|$2^{-18}$|3.023511|$2^{-34}$
+Middle|.530079|$2^{-16}$|3.023593|$2^{-32}$
+Fine|.166835|$2^{-14}$|3.023812|$2^{-30}$
 
 The global bounds on the second derivatives of the *corrections* decrease by more than a factor seven from coarse to fine. Each thickness fraction is four times the preceding level, and the finest remains less than $.000062$ of the fitted displacement. These are sufficient fractions obtained from whole-domain enclosures. Stronger bounds on the original chart connection or localized curvature comparisons could admit larger fractions.
 

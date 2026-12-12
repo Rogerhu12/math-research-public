@@ -22,10 +22,10 @@ Artifact15768909356 ZIP SHA `173d8777e812a81eb7d96c96eb588cd66c337c06d4ca6a96140
 
 Actions47198806249, source9c424da6754f8d4df96ba71b1feedc7aea206b47:
 
-|Arm /job|Scalar MA maximum|Spherical curvature defect|Actual world Gram|Actual cap position seam|
-|---|---:|---:|---:|---:|
-|fixed /144584341373|.2288721624|3.324020680|6.498063711|.02775163693|
-|design /144584341903|.05274035724|4.427764446|1.554669716|.03978411896|
+Arm /job|Scalar MA maximum|Spherical curvature defect|Actual world Gram|Actual cap position seam
+-|-:|-:|-:|-:
+fixed /144584341373|.2288721624|3.324020680|6.498063711|.02775163693
+design /144584341903|.05274035724|4.427764446|1.554669716|.03978411896
 
 The measured equation derivatives pass relative checks5.08e-7/4.84e-7. The sampled material/diameter readouts drop to.18804/.17981, and local curvature/diameter rises to13.8174/14.4848. None is a solution. The actual world coordinate error is materially larger than the scalar residual, exactly as the independent development was intended to detect.
 

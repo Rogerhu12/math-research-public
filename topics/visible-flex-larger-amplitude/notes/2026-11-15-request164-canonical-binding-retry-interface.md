@@ -35,13 +35,13 @@ workflow 只更新这三个pin及可见名称中的r2说明。触发路径仍是
 
 除工作流外，路径相对topics/visible-flex-larger-amplitude。
 
-| 文件 | 字节 | SHA256 | Git blob |
-|---|---:|---|---|
-| computations/geometry_20261115_adjoint_selected_ten_control_recipe.py | 35491 | 1998fa8062ca91d798fe13ef60e2dc4ee08e5709c871d88346e81692852cad2b | 0694e7928b944e083a34ebb3b91561eaf36b76ad |
-| computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py | 28130 | 54d38cc81927e0aae686613ab8384b1591402c71fd3488f4b66e4844e1f1562e | 056e6054e1f62316c63ee38b4b038766c27b1f90 |
-| computations/geometry_20261115_adjoint_selected_ten_control_temporary.py | 19031 | d9b969a948e7afb661d4f1d9aa81371000692f234de5da7beef91670b4a8d289 | bbefc90cf0a9cd315c716827829f30042e5542af |
-| computations/public-adjoint-selected-ten-control-request.json | 41858 | 089b73a13e86293b02410f06b9815bc283e842f2d794aeeda4ea7f033645920d | 9828f25d874295019297f95e80bb1b94945d8ad5 |
-| .github/workflows/visible-larger-public-adjoint-selected-ten-control.yml | 20759 | cd4150ef19744324c08442fe5d5fbd619718207059b9dc0b394df245f9e4cfe1 | 6427365ca9d140e777be95ef641391ac1e88e68f |
+文件|字节|SHA256|Git blob
+-|-:|-|-
+computations/geometry_20261115_adjoint_selected_ten_control_recipe.py|35491|1998fa8062ca91d798fe13ef60e2dc4ee08e5709c871d88346e81692852cad2b|0694e7928b944e083a34ebb3b91561eaf36b76ad
+computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py|28130|54d38cc81927e0aae686613ab8384b1591402c71fd3488f4b66e4844e1f1562e|056e6054e1f62316c63ee38b4b038766c27b1f90
+computations/geometry_20261115_adjoint_selected_ten_control_temporary.py|19031|d9b969a948e7afb661d4f1d9aa81371000692f234de5da7beef91670b4a8d289|bbefc90cf0a9cd315c716827829f30042e5542af
+computations/public-adjoint-selected-ten-control-request.json|41858|089b73a13e86293b02410f06b9815bc283e842f2d794aeeda4ea7f033645920d|9828f25d874295019297f95e80bb1b94945d8ad5
+.github/workflows/visible-larger-public-adjoint-selected-ten-control.yml|20759|cd4150ef19744324c08442fe5d5fbd619718207059b9dc0b394df245f9e4cfe1|6427365ca9d140e777be95ef641391ac1e88e68f
 
 完整五件差异为9273B / e522cdf1d05e9af2cb701a272648f30ebda552cd63197c4bdb8757797ec7639f，blob4295f5c6efe0270827bc31243ea25bafaea36509。差异基线为已发表首跑164八件，而非旧157原型。原request164接口保留为首跑历史说明，本页覆盖本次工程修订的身份与原因。
 

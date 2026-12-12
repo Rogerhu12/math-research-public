@@ -28,12 +28,12 @@ The original cancelled run07/08/09 final fields and typed histories remain unkno
 
 ## Complete controller, workflow and queue
 
-| Complete file | Bytes | SHA256 |
-| --- | ---: | --- |
-| `scripts/resume_20261126/public_actions_controller_parallel11_compact_metadata.py` | 19587 | `4b080e95edde613e0ad5639562c73063bac9d78045608c222a234190b28f3a30` |
-| `computations/resume-20261127-actions-request-11.json` | 4180 | `93770273d736c91ac1c464d780a8ba487149e9dd78ebc98c7487aa87106f2f91` |
-| `computations/resume-20261127-followups-11.json` (initial empty queue) | 408 | `ed99050ecd714f8398a0a13f7bd0287dfa2abe114c563b7fc7b041337754e771` |
-| `.github/workflows/visible-larger-20261127-parallel11.yml` (repository root) | 2234 | `5265043a9f7ef51750c05a195ac8c37f9b2ab5233999c950ed734440305bfe5f` |
+Complete file|Bytes|SHA256
+-|-:|-
+`scripts/resume_20261126/public_actions_controller_parallel11_compact_metadata.py`|19587|`4b080e95edde613e0ad5639562c73063bac9d78045608c222a234190b28f3a30`
+`computations/resume-20261127-actions-request-11.json`|4180|`93770273d736c91ac1c464d780a8ba487149e9dd78ebc98c7487aa87106f2f91`
+`computations/resume-20261127-followups-11.json` (initial empty queue)|408|`ed99050ecd714f8398a0a13f7bd0287dfa2abe114c563b7fc7b041337754e771`
+`.github/workflows/visible-larger-20261127-parallel11.yml` (repository root)|2234|`5265043a9f7ef51750c05a195ac8c37f9b2ab5233999c950ed734440305bfe5f`
 
 The new full controller is derived from the full 19,587-byte run10 controller, SHA256 `071eb470042a1de469bdef4b7bb651791a19bb2f47565bb5245633dd08cbecf9`. Only four namespace occurrences change: the two HANDOFF start/end identifiers `parallel-10` become `parallel-11`, and the two human-readable labels Actions10 and the run10 rule-check label become 11. Scientific invocation, environment, input selection, full result collection, real pull/rule checks, bounded publication and push/rebase behavior are unchanged.
 

@@ -2,10 +2,10 @@
 
 原件统一从 60321451c058c6a51da58c37ae5ec6f2d1145f74 取，当前比对点为 86772071d5a84aae70b57cd5b04b8e6c1ed30106。文件名均在本题 notes。
 
-|原件|原/当前字节|当前 Git blob|原/当前 SHA256|
-|---|---:|---|---|
-|2026-11-12-strong-pulse-disk-control-response-source-r1.json|9034/8154|bdaa46200387dbecc43d79e02622981f1d446277|e3d61a34c44fb50e7d3085e5427117d42d8aaea1445b161ec611b2ad3cfa703b / 52a64791156b03ba1a3e736c50df325a69db95c8cfa56549492e878966c8374c|
-|2026-11-13-strong-m40-initial-laws-sameg-source-prepare-r1.json|12304/12304|25adea04cbbb7937b12fa65b40038d5c307bfe5e|df2876cc5ef2229b2f19f7c84426b46413510c23654f13107042ef75fd91a847 / 相同|
+原件|原/当前字节|当前 Git blob|原/当前 SHA256
+-|-:|-|-
+2026-11-12-strong-pulse-disk-control-response-source-r1.json|9034/8154|bdaa46200387dbecc43d79e02622981f1d446277|e3d61a34c44fb50e7d3085e5427117d42d8aaea1445b161ec611b2ad3cfa703b / 52a64791156b03ba1a3e736c50df325a69db95c8cfa56549492e878966c8374c
+2026-11-13-strong-m40-initial-laws-sameg-source-prepare-r1.json|12304/12304|25adea04cbbb7937b12fa65b40038d5c307bfe5e|df2876cc5ef2229b2f19f7c84426b46413510c23654f13107042ef75fd91a847 / 相同
 
 两份保留的同名 `-resource.json` 均记录原始 wait4 成功及可重跑的完整 argv。第一条以 `strong_pulse_disk_control_response.py --prepare-source-record` 消费 6 份原源码，实际变换出 25,619B，SHA256 b887beebabcfb5a6c2c4bddce71fcb6f64153f4503319d22c6cc46975d135ce4。原绝对 checkout 为 `/workspace/scratch/c0de65fac774/math-research-recovered`。现行 8154B 版本只去除了 JSON 字符串外空白并保留末尾换行。第二条以 `strong_sameg_m40_initial_laws_fullflow_refinement.py --spectral-source-record` 消费原 11 个独立源码（含内层 M32 EXTRA 五件），变换 SHA256 7d0c453b21d2fbcd2c41d1e2c0d95062f4363be949d73015b0616033f9fa106f，原格式逐字保留。二者都只准备源码；没有运行数值响应、ODE 或 Newton。
 

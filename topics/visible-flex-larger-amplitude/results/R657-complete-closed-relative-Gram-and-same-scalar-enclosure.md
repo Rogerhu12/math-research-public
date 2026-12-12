@@ -91,11 +91,11 @@ $$N=P+C\cos\delta+S_1\sin\delta \tag{4}$$
 
 的准确形式，其有限角部分如下：
 
-|分子|P|C|$S_1$|
-|---|---|---|---|
-|$N_E$|$\lVert U\rVert^2-1+c^2+d^2+2dU_z$|$2cU_R$|$2cU_T$|
-|$N_M$|$U\cdot T+dT_z$|$cT_R+f\rho U_T$|$cT_T-f\rho U_R$|
-|$N_G$|$\lVert T\rVert^2+(f^2-A^2)\rho^2$|$2f\rho T_T$|$-2f\rho T_R$|
+分子|P|C|$S_1$
+-|-|-|-
+$N_E$|$\lVert U\rVert^2-1+c^2+d^2+2dU_z$|$2cU_R$|$2cU_T$
+$N_M$|$U\cdot T+dT_z$|$cT_R+f\rho U_T$|$cT_T-f\rho U_R$
+$N_G$|$\lVert T\rVert^2+(f^2-A^2)\rho^2$|$2f\rho T_T$|$-2f\rho T_R$
 
 表中 T 的下标 R/T/z 表示旋转架分量，$S_1$ 是正弦项系数而非径向端点 S。所有 P/C/$S_1$ 的普通角频率至多 $m=4M$；$\delta$ 的频率至多 $2M$。**(4) 本身在活动 lift 上不是有限带宽函数。**
 
@@ -341,17 +341,17 @@ $$
 
 完整程序的向外预算为：
 
-|项|实际向外上／下端读数|
-|---|---:|
-|最大 anchor 距离上界|0.010033592747889356|
-|$\lvert a^{(6)}\rvert$ 的向外实现上界|7.593750000000017|
-|a 的 Taylor 截断上界|$1.0761247403328082\times10^{-14}$|
-|(14) 相对误差上界|$1.7437718862308933\times10^{-14}$|
-|连续 a 下界|1.234429157722385|
-|全角 $\rho$ 下界|0.16594914855625276|
-|完整分子系数区间最大宽度|$2.3316126807060303\times10^{-11}$|
-|全胞角 padding 矩阵范数上界的最大值|0.00041163922014042173|
-|非带限四阶角余项|0（本胞 $\chi=0$）|
+项|实际向外上／下端读数
+-|-:
+最大 anchor 距离上界|0.010033592747889356
+$\lvert a^{(6)}\rvert$ 的向外实现上界|7.593750000000017
+a 的 Taylor 截断上界|$1.0761247403328082\times10^{-14}$
+(14) 相对误差上界|$1.7437718862308933\times10^{-14}$
+连续 a 下界|1.234429157722385
+全角 $\rho$ 下界|0.16594914855625276
+完整分子系数区间最大宽度|$2.3316126807060303\times10^{-11}$
+全胞角 padding 矩阵范数上界的最大值|0.00041163922014042173
+非带限四阶角余项|0（本胞 $\chi=0$）
 
 表内展示的是 binary interval 端点的往返十进制记录；正文 (1) 及以下明确放宽的十进制数作为准确有理界使用。系数宽度包括 S、原 a 盒和逐操作区间宽度，不能冒称纯浮点舍入误差。角 padding 的最大值一般不与真实误差最大位置重合，不能把它与 (1) 上下界差简单等同。
 
@@ -399,10 +399,10 @@ $$
 
 完整新源码：
 
-|文件|SHA-256|
-|---|---|
-|[fullclosed_relative_gram_interval.py](../scripts/resume_20261120/fullclosed_relative_gram_interval.py)|5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13|
-|[fullclosed_gram_scalar.py](../scripts/resume_20261120/fullclosed_gram_scalar.py)|f572c39c7c54f78c360194fd86a1eeba62335ca23f41062f6a7892653ef9a68e|
+文件|SHA-256
+-|-
+[fullclosed_relative_gram_interval.py](../scripts/resume_20261120/fullclosed_relative_gram_interval.py)|5bbf821f45fec3a8ecd29ebd64dce8058bb302f7d53416b50158cca743065a13
+[fullclosed_gram_scalar.py](../scripts/resume_20261120/fullclosed_gram_scalar.py)|f572c39c7c54f78c360194fd86a1eeba62335ca23f41062f6a7892653ef9a68e
 
 消费 R656 的几何定义源 SHA 2a8d09fd1c85e96a9167b705c0fe77a9107bfe935928ceb914c271ffc5c17377 和 f512 向外核 SHA f512c96cbc1fb3896fc144c5e9d8d29aaa80e321d08d9cdbf1745beb54a5c57d。
 

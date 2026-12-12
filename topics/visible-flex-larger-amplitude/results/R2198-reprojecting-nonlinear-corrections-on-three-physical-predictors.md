@@ -8,14 +8,14 @@ $$
 $$
 This uses one common initial correction in every evaluation of $Q$. Use up to six terms before refactoring, with actual residual checks, damping and step selection as in the script. No smallness assumption on $DQ$ enters the acceptance test. All sections paid six factorizations. Evaluate the induced metric of the new initial map after the matrix repair on a separate grid (seven probes per new cell, offset .169, plus end lines). The table gives the largest relative operator error in parts per billion over all calibration times on that grid, and the largest absolute principal curvature.
 
-|Section|Predictor|New moving space|New initial space|$c$|$n$|Peak|Time at peak|Curvature|
-|---:|---:|---|---|---:|---:|---:|---:|---:|
-|0|3|109,76,44|17,15,9|.67|17|.766971|.0793732|3.073293|
-|1|4|131,88,48|21,19,11|.66|16|.957536|.106|3.083527|
-|2|5|140,94,51|20,17,11|.68|16|19.299630|.7938926|3.034023|
-|3|3|144,99,53|21,19,12|.73|18|.308245|1|3.029768|
-|4|4|138,92,50|18,17,10|.61|22|.494744|.106|3.255327|
-|5|5|152,106,54|22,21,12|.74|16|3.820147|.7938926|3.059388|
+Section|Predictor|New moving space|New initial space|$c$|$n$|Peak|Time at peak|Curvature
+-:|-:|-|-|-:|-:|-:|-:|-:
+0|3|109,76,44|17,15,9|.67|17|.766971|.0793732|3.073293
+1|4|131,88,48|21,19,11|.66|16|.957536|.106|3.083527
+2|5|140,94,51|20,17,11|.68|16|19.299630|.7938926|3.034023
+3|3|144,99,53|21,19,12|.73|18|.308245|1|3.029768
+4|4|138,92,50|18,17,10|.61|22|.494744|.106|3.255327
+5|5|152,106,54|22,21,12|.74|16|3.820147|.7938926|3.059388
 
 Every curvature maximum occurs at $t=1$. Even the smallest exceeds the 3.0234 sufficient ceiling in R2194. This fails that transfer test without excluding a different proof. In particular a well fitted position at a clock in the interior does not address the endpoint. The six new initial metrics make these separate experiments. No interpolation or refinement on a fixed new metric is claimed here.
 

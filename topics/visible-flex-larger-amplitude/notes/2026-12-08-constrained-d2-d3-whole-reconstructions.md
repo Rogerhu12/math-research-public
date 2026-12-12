@@ -8,17 +8,17 @@ In a fundamental sector the angular Gauss–Weingarten equations reconstruct a u
 
 The early quintic position splice at the poles had actual whole Gram defect 11.3487 and curvature 11953.5. On the new construction the information for both caps enters before integrating any angular frame. The north uses a round radius-one cap and the south a Euclidean planar disk. The two positive-width cores have meridian width .13. The transition ends at meridian distance .86 in the north and .88 in the south. The clamped polynomial is 126t^5−420t^6+540t^7−315t^8+70t^9. No world-space position blend is applied afterwards. The exploratory degree-five fit used five nonzero modes, twelve base angles per 60-degree sector, twenty-three requested radial knots plus the explicit interior transition knots in the source, and twenty-eight actual updates. The final audit used 610 meridian samples plus the witness and cap checks, thirty-two angles per sector, and four Runge–Kutta substeps per angular cell.
 
-|Actual observation|Value|
-|---|---:|
-|Normalized whole Gram defect|.1064949816|
-|Absolute Cartesian principal curvature|3.43572849|
-|Sampled diameter|3.98689856|
-|Curvature times sampled diameter|13.69790098|
-|Material-mark distance|.75377394|
-|Mark divided by sampled diameter|.18906273|
-|Minimum material area ratio|.94967986|
-|Largest sampled angular-closure error|9.89e−14|
-|North / south core Gram error|8.01e−13 / 8.00e−13|
+Actual observation|Value
+-|-:
+Normalized whole Gram defect|.1064949816
+Absolute Cartesian principal curvature|3.43572849
+Sampled diameter|3.98689856
+Curvature times sampled diameter|13.69790098
+Material-mark distance|.75377394
+Mark divided by sampled diameter|.18906273
+Minimum material area ratio|.94967986
+Largest sampled angular-closure error|9.89e−14
+North / south core Gram error|8.01e−13 / 8.00e−13
 
 The two core curvatures are 1 and 0 analytically. An artificial square-root floor in the diagnostic returns 1e−8 on the flat core. The common metric is selected during this fit, and no frozen-metric convergence was established.
 
@@ -28,14 +28,14 @@ The authenticated R1377 archive from run 47752715523, artifact 16030906875, has 
 
 For a half-sphere native material point X(v,q), write L=|X_q|, T=X_q/L and average over angle. The new radius is the average of L, and the square of meridian speed A is the L-weighted mean of E−F²/G. The arclength angle is the integral of L/R in q, held fixed when recomputing physical Gram. With radial derivatives taken in v, integration by parts yields R'' equal to the average of (|X_vq|²−L_v²)/L−T_q·X_vv. This uses only genuine second jets. Integration by parts has vanishing boundary terms on each pair of actual mirror lines. Their sampled absolute maximum was 6.92e−13.
 
-|Input or observation|Archived radial metric|Angular arclength design|
-|---|---:|---:|
-|Normalized Gram defect of original physical surface|.00382056|.01598424|
-|K at v=.025|+10.49206569|−2.77920847|
-|Full Gauss maximum after two-pole Codazzi projection at J=24|15.92691|7.55587|
-|Same area-weighted RMS|1.65703|.58538|
-|Projected waist R times mean n|−1.00401467|−1.00139593|
-|Half-sphere integral of r p times the mean of m²−l_perp n_perp|−.00216907|−.00192712|
+Input or observation|Archived radial metric|Angular arclength design
+-|-:|-:
+Normalized Gram defect of original physical surface|.00382056|.01598424
+K at v=.025|+10.49206569|−2.77920847
+Full Gauss maximum after two-pole Codazzi projection at J=24|15.92691|7.55587
+Same area-weighted RMS|1.65703|.58538
+Projected waist R times mean n|−1.00401467|−1.00139593
+Half-sphere integral of r p times the mean of m²−l_perp n_perp|−.00216907|−.00192712
 
 The new metric had sampled K between −3.09040 and 3.31916 and largest absolute radius derivative 1.00000946. A radial metric restricted to radius speed at most one would miss this input. The original waist has axis radii 1.11260912664531 and .59420442193033. Independent one- and two-ended shape developments are still needed after changing the second form.
 

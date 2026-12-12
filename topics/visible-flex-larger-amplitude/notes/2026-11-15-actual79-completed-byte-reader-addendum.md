@@ -25,15 +25,15 @@ root唯一下载本次956856 B小 artifact14141838540并核size/SHA/CRC；本地
 
 ## 完整Actions读回范围
 
-| 原件范围 | 实际核验数量 |
-|---|---:|
-| domain NPZ / 内含NPY | 215 / 1396 |
-| 全B、Gamma、Pi拼接 / 全typed beta拼接 | 72 / 1 |
-| condensed NPZ / 数组引用 / 唯一完整数组 | 108 / 42 / 38 |
-| 凝聚与恢复raw文件 | 14 / 415120992 B |
-| 完整读者实际源码SHA | 71，缺失声明0 |
-| collocation observer原报告 | 17 |
-| midpoint observer原载荷 | 6，全部有原descriptor |
+原件范围|实际核验数量
+-|-:
+domain NPZ / 内含NPY|215 / 1396
+全B、Gamma、Pi拼接 / 全typed beta拼接|72 / 1
+condensed NPZ / 数组引用 / 唯一完整数组|108 / 42 / 38
+凝聚与恢复raw文件|14 / 415120992 B
+完整读者实际源码SHA|71，缺失声明0
+collocation observer原报告|17
+midpoint observer原载荷|6，全部有原descriptor
 
 domain覆盖所有B/Gamma/Pi分块和拼接、beta、mesh、原state/RHS、尺度、中点和捕获端点J/P。condensed的完整组成部分与引用均保留，无basis截断。14raw覆盖原g、局部索引、原仿射及其误差、7101维局部平方根/仿射/梯度/中心，以及原恢复向量、右端、局部不匹配和原H残差。
 

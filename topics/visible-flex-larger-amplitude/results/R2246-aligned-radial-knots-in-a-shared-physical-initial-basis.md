@@ -7,14 +7,14 @@ At each radial Greville site sample the initial normal at the nearest fitting ro
 
 Audit each metric against its actual changed initial position on a shifted grid with seven radial probes per moving cell at offset $.213$ and $4L+9$ shifted longitude probes plus the axes. The table includes time zero in the count. Positive times use the R2198 prescription.
 
-|Section|Initial counts|Subdivision|Moving longitude count $L$|$c$|Times|Peak ppb|Time|Max curvature|Max shift in $10^{-6}$|
-|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|18,12,13|6|42|.46|18|.333632|.51953125|3.014089|116.62|
-|1|20,14,15|6|47|.58|20|.481018|.985471|3.013971|85.56|
-|2|25,16,15|5|48|.58|21|.566812|1|3.014083|80.38|
-|3|21,14,14|7|54|.71|22|.305644|1|3.014007|64.00|
-|4|16,11,19|8|50|.64|22|.385782|1|3.010964|45.37|
-|5|26,17,14|5|51|.67|25|.353851|.992404|3.014005|64.50|
+Section|Initial counts|Subdivision|Moving longitude count $L$|$c$|Times|Peak ppb|Time|Max curvature|Max shift in $10^{-6}$
+-:|-|-:|-:|-:|-:|-:|-:|-:|-:
+0|18,12,13|6|42|.46|18|.333632|.51953125|3.014089|116.62
+1|20,14,15|6|47|.58|20|.481018|.985471|3.013971|85.56
+2|25,16,15|5|48|.58|21|.566812|1|3.014083|80.38
+3|21,14,14|7|54|.71|22|.305644|1|3.014007|64.00
+4|16,11,19|8|50|.64|22|.385782|1|3.010964|45.37
+5|26,17,14|5|51|.67|25|.353851|.992404|3.014005|64.50
 
 Every peak is on the disk within .0051 of its outer normalized radius. Five are on the longitude mirror $\pi/2$. In section 3 the worst time is the terminal one, at normalized radius .9949884562596618. The sampled position cap in R2194 is missed by sections 0, 1 and 2. Sections 3–5 meet that sampled test as well as its sampled principal curvature condition. These measurements leave the length and continuum tests open. For section 3 the initial position and all 21 moving coefficient arrays are retained for independent time and material refinement.
 

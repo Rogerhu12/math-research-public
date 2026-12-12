@@ -12,16 +12,16 @@ $$
 $$
 Verify $T[v,v]\le0$ including the quadratic contribution. Thus the two positive characteristic energies and a free signed multiple of the bare second form can pay $-T$ at each test point. Indeed in a null basis the two diagonal entries determine the energies and the free multiple pays the mixed entry. This is an ideal pointwise test. Changing the second form through shortening and correcting the metric by an actual oscillating position both remain to be paid.
 
-|Run section|Time|Bare peak|$c_*$|Shortened support peak|Peak of $(1-w)R$|Bare disk peak|
-|---|---:|---:|---:|---:|---:|---:|
-|0|.01953125|28.004|15.201|133.288|.0148835|.0071754|
-|1|.015225383132953851|22.362|12.974|113.744|.0123461|.0057778|
-|2|.31640625|88.464|43.683|383.304|.0806617|.0806617|
-|3|.703125|97.647|130.192|1140.083|.1703131|.1703131|
-|4|.8809|55.651|84.144|738.230|.2590967|.2590967|
-|5|1|58.251|258.015|2263.962|.3075449|.3075449|
-|6|.01953125|8.293|15.986|140.129|.0150056|.0069030|
-|7|.015225383132953851|8.691|17.165|150.442|.0123588|.0055508|
+Run section|Time|Bare peak|$c_*$|Shortened support peak|Peak of $(1-w)R$|Bare disk peak
+-|-:|-:|-:|-:|-:|-:
+0|.01953125|28.004|15.201|133.288|.0148835|.0071754
+1|.015225383132953851|22.362|12.974|113.744|.0123461|.0057778
+2|.31640625|88.464|43.683|383.304|.0806617|.0806617
+3|.703125|97.647|130.192|1140.083|.1703131|.1703131
+4|.8809|55.651|84.144|738.230|.2590967|.2590967
+5|1|58.251|258.015|2263.962|.3075449|.3075449
+6|.01953125|8.293|15.986|140.129|.0150056|.0069030
+7|.015225383132953851|8.691|17.165|150.442|.0123588|.0055508
 
 All five right columns use $10^{-9}$ units and are rounded. The remaining peak in every row occurs with $w=0$. In sections 2–5 it is on the disk at normalized radius $.9950132454$, on angle zero for section 2 and $\pi/2$ for 3–5. The other four peak by $x=1.70$. In section 1 the penultimate retained check already leaves $.0125212$ ppb outside, at a price of only $2.736$ in the same units. The last small exterior improvement incurs a much larger interior cost. This shows where additional physical degrees of freedom are needed even before paying finite wavelength.
 

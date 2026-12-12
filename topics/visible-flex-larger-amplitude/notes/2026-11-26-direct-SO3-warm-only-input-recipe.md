@@ -32,14 +32,14 @@ CLI 为 --repo REPO --work WORK --stop-after warm，另可传 --status STATUS（
 
 以下相对 WORK：
 
-| 角色 | 路径 |
-|---|---|
-| 原 complete Hold warm bundle | fullclosed_solver/data/fullclosed-hold-warm.npz |
-| 该 bundle 的真实 producer/节点报告 | fullclosed_solver/data/fullclosed-hold-warm.json |
-| 同一真实 assembled pulse/scalar | fullclosed_solver/data/pulse-a5-complete-base.json.gz |
-| 原 prefix journal | fullclosed_solver/rebuild-prefix-manifest.json |
-| 原完整 warm journal | fullclosed_solver/rebuild-closed-warm-manifest.json |
-| 完整原 mode-damped 输出，保留但非新准备主输入 | fullclosed_solver/data/fullclosed-mode-damped-warm.npz |
+角色|路径
+-|-
+原 complete Hold warm bundle|fullclosed_solver/data/fullclosed-hold-warm.npz
+该 bundle 的真实 producer/节点报告|fullclosed_solver/data/fullclosed-hold-warm.json
+同一真实 assembled pulse/scalar|fullclosed_solver/data/pulse-a5-complete-base.json.gz
+原 prefix journal|fullclosed_solver/rebuild-prefix-manifest.json
+原完整 warm journal|fullclosed_solver/rebuild-closed-warm-manifest.json
+完整原 mode-damped 输出，保留但非新准备主输入|fullclosed_solver/data/fullclosed-mode-damped-warm.npz
 
 历史 mode warm 的79c161...仅为历史比较字段；不要求新运行命中它，不把新 Hold warm 身份改成它。所有新文件 SHA 等本次 producer 自然返回后记录。
 

@@ -2,11 +2,11 @@
 
 **Finite-grid numerical evidence on a certified physical family.** Keep the exact R2151 initial map and fixed metric and the three repaired R2146 displacements $V_i$. Refit their coefficients on the simplex $w_i\ge0,\ \sum w_i\le1$ at 583 times. Round each fitted vector to dyadics with denominator $2^{40}$ inside the simplex and join consecutive vectors linearly. This gives a spatially constant continuous choice of coefficients and therefore an actual continuous spatial $C^2$ motion. R2171, R2175 and R2257 apply to all times and materials of this same motion: the relative spectral error is below $.869$ ppm, reach is at least $.3308$, $\delta_{\rm mat}>.2D_0$ and $\delta_E>0$. The initial correction vanishes.
 
-| Physical motion on the common audit | Largest measured relative error, ppb | Time |
-|---|---:|---:|
-| Fine sphere before fourth correction | 2.612687 | .0146484375 |
-| Original continuous R2167 selector | 1.679155 | .01953125 |
-| Three refitted spectral coefficients | 1.785153 | .3920107421875 |
+Physical motion on the common audit|Largest measured relative error, ppb|Time
+-|-:|-:
+Fine sphere before fourth correction|2.612687|.0146484375
+Original continuous R2167 selector|1.679155|.01953125
+Three refitted spectral coefficients|1.785153|.3920107421875
 
 At the R2179 contact time $5/256$ the refitted orbit reduces the held error from $1.679155$ to $1.496764$ ppb. Its weights there are approximately $(.2003147332,0,.6209200458)$. Across the first eighth of the full interval its largest reading is $1.548570$ ppb at $t=.0166015625$. The global sampled peak shifts into the interval $(.25,.5)$, where the previous selector had a held maximum of $1.411652$ ppb. Hence new spatial fields were unnecessary for the reduction at this single contact phase. Independent optimization at the knots followed by ordinary linear interpolation raised the measured whole-time maximum. The R2179 exact lower bound above $1.4720634$ ppb still applies to the entire original convex family.
 

@@ -10,10 +10,10 @@
 
 修正后三文件：
 
-| 文件 | 字节 | SHA256 |
-| --- | ---: | --- |
-| root_20261115_rule15_prune_notes_metadata.py | 31008 | 2465b3dd0e50acfc63b026e7fd73cd15d0c58e401fb925b9d47974b2e31d014c |
-| public-rule15-notes-cleanup-request.json | 2387 | 078a1297f8d4c1c259c0f89f1c55e6af419200ca4319951532d25708a94fba03 |
-| visible-larger-public-rule15-notes-cleanup.yml | 3329 | 55e1104fe18b6ccd609bced2cc7aa6b30e2995fcca81028dc065c90cb211b1b7 |
+文件|字节|SHA256
+-|-:|-
+root_20261115_rule15_prune_notes_metadata.py|31008|2465b3dd0e50acfc63b026e7fd73cd15d0c58e401fb925b9d47974b2e31d014c
+public-rule15-notes-cleanup-request.json|2387|078a1297f8d4c1c259c0f89f1c55e6af419200ca4319951532d25708a94fba03
+visible-larger-public-rule15-notes-cleanup.yml|3329|55e1104fe18b6ccd609bced2cc7aa6b30e2995fcca81028dc065c90cb211b1b7
 
 这只是针对真实失败位置的窄修正；下一Actions的实际结果仍须读取。它不运行科学、不放松数学验收、不新增审核门，也不改变正在执行的第103/106轮。

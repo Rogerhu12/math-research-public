@@ -8,14 +8,14 @@ The [literal source](../scripts/r1667/area_coordinates.py) has Git blob c5c2f3c7
 
 The material phases are $\alpha_j=.332\cos(j\pi/8)$ for $0\le j\le4$. The first word has grids $65\times64$, two radial orders, two angular orders, $12\times24$ training points and at most 14 least-squares evaluations per moving phase. The second uses $97\times96$, three radial and three angular orders, $17\times34$ training points and at most 18 evaluations. Both use 12 Hamiltonian controls. Only the second word adds soft weighted-support and curvature terms. Both evaluate the finer physical shell on twice the angular grid and $2n_\theta-1$ meridional points and separately test $33\times72$ material points with central differences of the actual Cartesian positions.
 
-| job | independent Cartesian relative Gram norm, phases 0 to 4 | terminal mean half-trace excess | terminal squared area-ratio error from Cartesian positions |
-|---|---|---:|---:|
-| 149572425110 | $2.23\,10^{-16}$, .012782, .044526, .077896, .092384 | .00025799 | .086574 |
-| 149572425430 | $2.23\,10^{-16}$, .009626, .032327, .057810, .065066 | .00022816 | .024753 |
+job|independent Cartesian relative Gram norm, phases 0 to 4|terminal mean half-trace excess|terminal squared area-ratio error from Cartesian positions
+-|-|-:|-:
+149572425110|$2.23\,10^{-16}$, .012782, .044526, .077896, .092384|.00025799|.086574
+149572425430|$2.23\,10^{-16}$, .009626, .032327, .057810, .065066|.00022816|.024753
 
 At the terminal phase the tensor-coordinate squared area-ratio errors were .000719 and .000551 respectively. Independently differentiated positions give the larger discrepancies in the table. The second word's terminal sampled maximum absolute curvature was 2.49917 and its sampled .328 weighted-offset margin was .13716. These are finite observations. Neither word produces a global ppm isometric path, a proof of uniform curvature, nor a convergence rate for the unrestricted minimax.
 
-| job | equal_area.json SHA-256 | equal_area.npz SHA-256 |
-|---|---|---|
-|149572425110|f58c5e4ca0e34ab04df330d2cdfa0d1092cb8b6a61dd224ac7b2c9bc96db9118|7fa0c282c71250d2b5e4a0e4b783db57af7b33bf745bf82aa4508af8ff171ae8|
-|149572425430|f5fb43cdc86e862153d0b87870a79ab5a6be3694d3efff31d9b6e624b9088b65|9504d16c703316a47ec67b1f162621d1715552b3b9eccdde87b64ce7d2d0feae|
+job|equal_area.json SHA-256|equal_area.npz SHA-256
+-|-|-
+149572425110|f58c5e4ca0e34ab04df330d2cdfa0d1092cb8b6a61dd224ac7b2c9bc96db9118|7fa0c282c71250d2b5e4a0e4b783db57af7b33bf745bf82aa4508af8ff171ae8
+149572425430|f5fb43cdc86e862153d0b87870a79ab5a6be3694d3efff31d9b6e624b9088b65|9504d16c703316a47ec67b1f162621d1715552b3b9eccdde87b64ce7d2d0feae

@@ -18,8 +18,8 @@ Write $e=7.400849\,10^{-9}$. If $L,A$ bound the physical (dimensionless) derivat
 
 [Fixed code and exact input hashes](https://github.com/Rogerhu12/math-research-public/blob/627fbc16fd0c4a7f090bcd218ec7b454b64c5c52/.github/workflows/larger-6b811939-integer-world-derivative-enclosures-of-the-joined-ambient-motion.yml) · [Public run 48943533294 with the joined coefficient packets and full per-knot reports](https://github.com/Rogerhu12/math-research-public/actions/runs/48943533294). SHA-256 values of the generated NPZ and JSON follow.
 
-| Level | NPZ | JSON |
-|---:|---|---|
-|0|`ed8f437f4795f7943c25d204028e2f9ba4459c9496b0d46352e0a953801fafe4`|`5a4d5a40de6aedd2b8646b5802f7038aa317208b4959ef96b95f7d35e666f567`|
-|1|`cf6bb45615245877a7e230ec1a9aa442624dd9526c31af766ec36f59c7b44eac`|`79e836c25c14d3a2f029e6f97716c6ad537a6b9475c01af7f7da3100df2cbdf5`|
-|2|`4de381c5e7345f67f6e321aa1353ae5efee80b37c982956ed61e93fe754457ba`|`4c65ef2a8bee0bdcc9a70ae46b540bc5310cc8817d13d8172f054502c2c9d022`|
+Level|NPZ|JSON
+-:|-|-
+0|`ed8f437f4795f7943c25d204028e2f9ba4459c9496b0d46352e0a953801fafe4`|`5a4d5a40de6aedd2b8646b5802f7038aa317208b4959ef96b95f7d35e666f567`
+1|`cf6bb45615245877a7e230ec1a9aa442624dd9526c31af766ec36f59c7b44eac`|`79e836c25c14d3a2f029e6f97716c6ad537a6b9475c01af7f7da3100df2cbdf5`
+2|`4de381c5e7345f67f6e321aa1353ae5efee80b37c982956ed61e93fe754457ba`|`4c65ef2a8bee0bdcc9a70ae46b540bc5310cc8817d13d8172f054502c2c9d022`

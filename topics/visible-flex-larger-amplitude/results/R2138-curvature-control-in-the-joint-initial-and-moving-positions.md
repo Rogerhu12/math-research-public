@@ -20,19 +20,19 @@ Add a pointwise residual $p(\max|\kappa|-c)_+$, whose active derivative is $p\,\
 
 Take the section 2 output of R2134, including its eleven accepted changes. Keep its $(25,23,13)$ initial and $(46,45,25)$ later spaces, waist marks, 17 cosine times, and training and independent grids. Multiply **only the previous fitted corrections to R2118**, for all positions including the initial map, by the starting factor shown. Neither the original macroscopic motion nor the time interval is reduced. Each case carries the earlier eleven updates forward in its saved count.
 
-|Section|Starting factor|c|p|Starting damping|New updates|Total saved|
-|---:|---:|---:|---:|---:|---:|---:|
-|0|1|3.008|$2\cdot10^{-6}$|$4\cdot10^{-11}$|16|27|
-|1|.15|3.012|$10^{-5}$|$10^{-10}$|17|28|
-|2|.035|3.014|$7\cdot10^{-5}$|$8\cdot10^{-10}$|15|26|
+Section|Starting factor|c|p|Starting damping|New updates|Total saved
+-:|-:|-:|-:|-:|-:|-:
+0|1|3.008|$2\cdot10^{-6}$|$4\cdot10^{-11}$|16|27
+1|.15|3.012|$10^{-5}$|$10^{-10}$|17|28
+2|.035|3.014|$7\cdot10^{-5}$|$8\cdot10^{-10}$|15|26
 
 The three independent grids are identical. Compare each position to its own case's actual first position on $(213,137,157)$ nodes. The following readings have the conventions of R2134.
 
-|Section|n|Peak ppm|Peak time|Initial curvature|Peak curvature|Initial diameter|Final diameter|Mark|Second derivative change|
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-|0|16|0.00908025|0.009607|3.009113|3.010088|3.305160|3.573146|0.6650000|1.580032|
-|1|16|0.00968360|0.009607|3.012713|3.012954|3.305159|3.573157|0.6650000|1.526468|
-|2|16|0.02223921|0.009607|3.014088|3.015369|3.305160|3.573338|0.6650000|0.504133|
+Section|n|Peak ppm|Peak time|Initial curvature|Peak curvature|Initial diameter|Final diameter|Mark|Second derivative change
+-:|-:|-:|-:|-:|-:|-:|-:|-:|-:
+0|16|0.00908025|0.009607|3.009113|3.010088|3.305160|3.573146|0.6650000|1.580032
+1|16|0.00968360|0.009607|3.012713|3.012954|3.305159|3.573157|0.6650000|1.526468
+2|16|0.02223921|0.009607|3.014088|3.015369|3.305160|3.573338|0.6650000|0.504133
 
 In particular the peak in the first case is at the very first positive node, near shoulder coordinate $1.38724$ and angle $.51353$. Its change in a second derivative reaches 1.58 on the independent grid. One cannot use the small-perturbation tube bound merely because the two sampled principal curvatures have stayed within budget. Use section 0 as a single fixed reference in the next all-time test.
 

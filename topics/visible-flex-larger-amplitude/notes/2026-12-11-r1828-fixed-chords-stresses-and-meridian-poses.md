@@ -23,10 +23,10 @@ Use the [finite meridian development producer](../scripts/r1828/meridian-develop
 
 On each material meridian, six compact cubic splines in each of two tangent axes affect the forward angular rate. Their common window vanishes to second order at both ends. One word fits six true frame and position matching conditions; the other also fits the mixed and angular Gram rows in the remaining control directions. The fit sizes are 11/15 time sections and 61/81 periodic angles, with the analytic endpoint controls fixed to zero. Independent validation uses 17/21 times, 123/163 angles with an offset, and refined meridian steps. For a body-rate variation $\delta A$ the spatial angular sensitivity is $\int Q\delta A$, and the position sensitivity is $\int (Q\delta A)\times(F_{\rm end}-F)$. The script checks both against finite variations in actual solved frame and position at two step sizes. Their refined-grid maximum absolute differences were below $1.03\,10^{-6}$, with the largest true angular responses above .13 and largest true positional responses above .046. The periodic tangential correction operator also has a direct dot-product transpose check. At the end times the full validation position differs from its actual end surface by less than $1.301\,10^{-8}$.
 
-| Input | Max position mismatch at the joining meridian station | Max frame angle mismatch | Max normalized $E,f,G$ entries | Peak sampled curvature |
-|---|---:|---:|---|---:|
-| Two-sided pose | .085336 | .069369 | .489535, .374844, .346966 | 22.879 |
-| Pose plus angular residual | .083280 | .067698 | .480780, .367002, .337551 | 22.184 |
+Input|Max position mismatch at the joining meridian station|Max frame angle mismatch|Max normalized $E,f,G$ entries|Peak sampled curvature
+-|-:|-:|-|-:
+Two-sided pose|.085336|.069369|.489535, .374844, .346966|22.879
+Pose plus angular residual|.083280|.067698|.480780, .367002, .337551|22.184
 
 The large curvatures arise on the blended fields. No quantitative reach conclusion follows from the positive sampled weighted support. The measured polar tail was much smaller, with largest relative angular entry below $2.702\,10^{-7}$ there. The two native runs preserve the complete histories of all meridian fits and every tested time and half. The limited two-way fit is independent of the arbitrary unit-direction adjustment in the exact longitudinal-row theorem.
 

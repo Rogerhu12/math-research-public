@@ -16,16 +16,16 @@ The state had 290 physical components, 96 constant core components and 3 constan
 
 At the first factorization:
 
-| Quantity | Returned value |
-| --- | ---: |
-| Mesh nodes | 690 |
-| Reduced terminal matrix size | 96 by 96 |
-| Reduced condition estimate | 7.152884712357285e17 |
-| Maximum linear RHS component | 0.00711059469197025 |
-| Maximum actual linear residual | 0.004099778897826766 |
-| Relative actual linear residual | 0.5765732790896527 |
-| Maximum computed correction component | 7952.048727741045 |
-| Initial nonmean boundary residual | 0.0019641614811819466 |
+Quantity|Returned value
+-|-:
+Mesh nodes|690
+Reduced terminal matrix size|96 by 96
+Reduced condition estimate|7.152884712357285e17
+Maximum linear RHS component|0.00711059469197025
+Maximum actual linear residual|0.004099778897826766
+Relative actual linear residual|0.5765732790896527
+Maximum computed correction component|7952.048727741045
+Initial nonmean boundary residual|0.0019641614811819466
 
 The initial factorization took about 89.1 seconds. Its first linear correction did not solve the finite linear system accurately. The original line search then rejected every trial at Newton iteration zero. **No Newton update was accepted.** The log's eventual generic “singular Jacobian” status must not conceal this more specific measured failure.
 

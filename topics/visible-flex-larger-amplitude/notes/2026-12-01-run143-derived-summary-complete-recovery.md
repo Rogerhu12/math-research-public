@@ -12,12 +12,12 @@ Original public [run 46397440638](https://github.com/Rogerhu12/math-research-pub
 
 Paths are relative to `topics/visible-flex-larger-amplitude/`. The first three are fixed at `86a481b48ff38bbe41966498f8adf1ba4fdb80d8`; the request is fixed at the original source commit.
 
-| Complete input | Bytes | Git blob |
-| --- | ---: | --- |
-| notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json | 70536 | 83b819031cfaa7ca2e285e5d75b6b1dbeebb04ba |
-| notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json | 71748 | 15c0ee88f78d27cb98875db5fb0868dc1aa24f27 |
-| notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json | 75155 | 83ccd88473cfae1d20e2e6a1643d2b435e000c67 |
-| computations/run143-r1152-moving-parallel-thick-spheres-request.json | 19808 | 3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a |
+Complete input|Bytes|Git blob
+-|-:|-
+notes/run143-r1152-moving-parallel-thick-spheres-cap-and-rim-46397440638-1.json|70536|83b819031cfaa7ca2e285e5d75b6b1dbeebb04ba
+notes/run143-r1152-moving-parallel-thick-spheres-joint-cartesian-46397440638-1.json|71748|15c0ee88f78d27cb98875db5fb0868dc1aa24f27
+notes/run143-r1152-moving-parallel-thick-spheres-signed-sheets-46397440638-1.json|75155|83ccd88473cfae1d20e2e6a1643d2b435e000c67
+computations/run143-r1152-moving-parallel-thick-spheres-request.json|19808|3ca7e3d2283de5541cbd9e66d2d6b1b8a9289c5a
 
 The complete SHA-256 of every input is bound in the recovery source below. All four original byte strings were fully read and verified. The request preserves every original argument, budget and all eleven scientific source/parameter identities; those eleven complete files were also read and matched (112458 bytes). The numerical entry consumes its declared parameters and its own generated field.
 

@@ -201,8 +201,8 @@ $$
 
 令 $R_\rho\ge\|\rho\|_\infty$，$R_B\ge\sqrt{\|\rho\|_\infty^4+\|\rho_\phi\|_\infty^2}$。对当前径向子片，完整新水平误差为：
 
-| jet | 多项式有限部分之外的水平向量误差 | 竖直误差 |
-|---|---|---|
+jet|多项式有限部分之外的水平向量误差|竖直误差
+-|-|-
 | $X$ | $\|\widehat f\|\varepsilon_r+e_{f,0}$ | $e_{Z,0}$ |
 | $V$ | $\|\widehat f_s\|\varepsilon_r+e_{f,1}$ | $e_{Z,1}$ |
 | $T$ | $\|\widehat f\|\varepsilon_\rho+e_{f,0}R_\rho$ | 0 |

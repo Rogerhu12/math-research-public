@@ -62,12 +62,12 @@ $$
 $$
 Indeed the explicit $1/W$ factor gives $-B(p,q)$. For the $\dot f$ term integrate its derivative once by parts, yielding $B(3-q,q)\int e^{(q-3)x}\dot f$. Integrate (3) twice by parts against that exponential. Both endpoint terms vanish by (4) and its entrance and exit interpretation. The remaining integral of $h'$ equals $-z\int e^{zx}h$. Interchanging the two slots with the corresponding coefficients gives the other summand in (6). None of its four possible denominators vanishes.
 
-| $p$ | $q$ | $z$ | $D(p,q)$ |
-|---:|---:|---:|---:|
-| $2$ | $3$ | $2$ | $0$ |
-| $2$ | $-3$ | $-4$ | $36$ |
-| $-2$ | $3$ | $-2$ | $-12$ |
-| $-2$ | $-3$ | $-8$ | $-120$ |
+$p$|$q$|$z$|$D(p,q)$
+-:|-:|-:|-:
+$2$|$3$|$2$|$0$
+$2$|$-3$|$-4$|$36$
+$-2$|$3$|$-2$|$-12$
+$-2$|$-3$|$-8$|$-120$
 
 The $z=-4$ term is killed by (4). The remaining density on the space (4) is
 $$

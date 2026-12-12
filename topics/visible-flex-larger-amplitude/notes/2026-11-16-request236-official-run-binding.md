@@ -10,15 +10,15 @@ R562五件完整入口经本公开仓库Actions **43873355276 / job133319958508*
 
 ## 官方GET确定的实际tuple
 
-| 字段 | 值 |
-|---|---|
-| public repository | Rogerhu12/math-research-public |
-| run | [43873389241](https://github.com/Rogerhu12/math-research-public/actions/runs/43873389241) |
-| event / attempt | workflow_dispatch / 1 |
-| actual source head | e6d389dfe1f79669f5b616497dc91bf92a70637d |
-| created | 2026-11-16T13:11:18Z |
-| compute | 133320084785 |
-| workflow path | .github/workflows/visible-larger-public-live128-root-dyadic-projected-model-original-fullDN.yml |
+字段|值
+-|-
+public repository|Rogerhu12/math-research-public
+run|[43873389241](https://github.com/Rogerhu12/math-research-public/actions/runs/43873389241)
+event / attempt|workflow_dispatch / 1
+actual source head|e6d389dfe1f79669f5b616497dc91bf92a70637d
+created|2026-11-16T13:11:18Z
+compute|133320084785
+workflow path|.github/workflows/visible-larger-public-live128-root-dyadic-projected-model-original-fullDN.yml
 
 root在本页形成前已用官方run GET与jobs核上表；当时1–10全部success，11原dyadic-owner128/same-DN model/FD/fullDN/final audit科学步骤in_progress。未读取running科学日志，没有从源准备/语法/输入恢复步骤补造g++、owner接受、完整统计、replay、FD/fullDN或清理结果。
 

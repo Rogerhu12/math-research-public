@@ -2,10 +2,10 @@
 
 **Proved.** On the same material metric and elliptic orientation as R2116, the entire convex interpolation of the explicit R2016 waist traces from stored clock 28 through clock 35 fails a necessary condition for $\max|\kappa_i|\le3.014$. This holds independently of the polar boundary. The statement applies to the piecewise linear interpolation of the full prescribed tensors and, on each covered interval, to any other convex weighting of its two full traces. The nonlinear propagation from the actual waist at intervening times is a separate problem.
 
-| Fixed polar-zero field | Strictly excluded stored clocks | Consecutive intervals excluded by that one field | Continuous support upper bound |
-| --- | --- | --- | ---: |
-| R2100 field selected at clock 30 | 28, 29, 30, 31, 32, 33 | 28–33 | .52805 |
-| R2100 field selected at clock 32 | 29, 30, 31, 32, 33, 34, 35 | 29–35 | .57562 |
+Fixed polar-zero field|Strictly excluded stored clocks|Consecutive intervals excluded by that one field|Continuous support upper bound
+-|-|-|-:
+R2100 field selected at clock 30|28, 29, 30, 31, 32, 33|28–33|.52805
+R2100 field selected at clock 32|29, 30, 31, 32, 33, 34, 35|29–35|.57562
 
 For example, the first field's certified excess is greater than .01844 at clock 28 and the second field's is greater than .04290 at clock 34. Each field and its R2116 support integral are independent of time. Its waist load is linear in the two full boundary shape components. Hence if it exceeds the same support upper bound at two consecutive clocks, it also exceeds the bound on their whole joining segment. The two interval ranges overlap.
 

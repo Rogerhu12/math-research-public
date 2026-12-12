@@ -29,10 +29,10 @@ The actual Cartesian packet gives the position \(X(x,u)\) and its partial deriva
 \]
 The kernel verifies \(|Y'|^2>0\) and encloses \(\kappa_Y^2=|Y'\times Y''|^2/|Y'|^6\).
 
-| Material latitude | Native angle | Material / body piece | Native \(t\) interval | Upper bound on \(\kappa_Y^2\) |
-|---|---|---|---|---|
-| \(28/125\) | \(54\pi/512\) | 304 / 122 | \((.2017335351997820,.2017335351997878)\) | .225007441231204 |
-| \(11/25\) | \(9\pi/512\) | 524 / 183 | \((.4225048114535016,.4225048114535483)\) | .208959141941199 |
+Material latitude|Native angle|Material / body piece|Native \(t\) interval|Upper bound on \(\kappa_Y^2\)
+-|-|-|-|-
+\(28/125\)|\(54\pi/512\)|304 / 122|\((.2017335351997820,.2017335351997878)\)|.225007441231204
+\(11/25\)|\(9\pi/512\)|524 / 183|\((.4225048114535016,.4225048114535483)\)|.208959141941199
 
 Thus at the first witness \(\kappa_Y<.475<.488\), and at the second \(\kappa_Y<.458<.516\). Even keeping just the unparametrized space-curve image gives a contradiction at each interface. Neither argument needs the older whole-surface area bounds or a choice of sign of the second form.
 
