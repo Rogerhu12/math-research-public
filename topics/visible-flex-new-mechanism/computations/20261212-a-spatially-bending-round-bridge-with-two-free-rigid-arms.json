@@ -1,0 +1,71 @@
+{
+  "directed": {
+    "initialDiameterUpper": 2.687368353942812,
+    "uniformReachLower": 0.27025899999999986,
+    "markedTwoSignsLower": 0.3073243792973414,
+    "unmarkedLower": 0.15041819733705394,
+    "finiteStaticMetricUpper": 0.5289052798960733,
+    "spatialMiddleCurvatureUpper": 0.3068181818181823,
+    "middleNormalDiskInjectivityMargin": 0.8124643846594211,
+    "openArmNormalJacobianMargin": 0.012189873417720263,
+    "rollingRightArmXAxisSeparationLower": 0.2986915763296184,
+    "firstHalfChordUpper": 0.9220194690333373,
+    "lastHalfChordLower": 1.7479132803521304,
+    "arbitraryCircularBridgeAtOnePpm": {
+      "maxRadiusSlopeSquared": 0.000004084986685789243,
+      "minCenterSpeed": 0.9999969575030281,
+      "maxBishopAngularSpeed": 0.0000036232030552904955,
+      "maxMaterialAngularSpeed": 0.0000072463913098000306,
+      "maxRelativeCapCenterPosition": 0.000003073402093375632,
+      "maxTerminalRotationRadians": 0.000007717411999214282,
+      "maxWholeWorldDisplacement": 0.000026225638091018483
+    }
+  },
+  "finitePhysicalSections": [
+    {
+      "t": 0,
+      "relativeInitial": 0,
+      "focus": 0.9994785502958713,
+      "ordinary": 0.9994785502958747,
+      "endpointHalfChord": 0.9213259790556094,
+      "middleCenterTetrahedronSixVolume": 0,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 0.25,
+      "relativeInitial": 0.22938078328658948,
+      "focus": 0.9994785502958773,
+      "ordinary": 0.9994785502958783,
+      "endpointHalfChord": 1.0481515309465745,
+      "middleCenterTetrahedronSixVolume": -9.39770678555811e-11,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 0.5,
+      "relativeInitial": 0.5031349839307491,
+      "focus": 0.9994785502958716,
+      "ordinary": 0.9994785502958796,
+      "endpointHalfChord": 1.2802470217568651,
+      "middleCenterTetrahedronSixVolume": -7.516659437527893e-10,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 0.75,
+      "relativeInitial": 0.8258067295404465,
+      "focus": 0.9994785502958776,
+      "ordinary": 0.9994785502958821,
+      "endpointHalfChord": 1.5322780319174572,
+      "middleCenterTetrahedronSixVolume": -2.5360256180495436e-9,
+      "orderedPairs": 3332450
+    },
+    {
+      "t": 1,
+      "relativeInitial": 1.2018018308274652,
+      "focus": 0.9994785502958713,
+      "ordinary": 0.9994785502958901,
+      "endpointHalfChord": 1.7496944239196002,
+      "middleCenterTetrahedronSixVolume": -6.008510275150937e-9,
+      "orderedPairs": 3332450
+    }
+  ]
+}
