@@ -417,3 +417,5 @@
 
 - R940 已证明 [五闭球9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md) 两层实三次全材2552256叶全过，初径<2.98625、管≥.298654、腰标>.89643599829，末小段双距。续冻结中姿精化、补隙。
 - [Hu弯肘整宽的两精确扇、两直面与三路宽度下界](results/R940-two-full-width-sectors-of-the-Hu-elbow-bend-with-exactly-the-initial-metric-and-the-transition-has-a-certified-minimum-width.md)。全截42.90768%的材料周长在全部时间和全纵宽字面同度量；任刚复制初圆的三站至末直芯的横过渡必须宽于.13482。
+
+- R940 已证明 [两实靶精确极盘](results/R940-exact-isometries-at-both-poles-for-the-actual-metrics-of-the-118-interval-path-and-five-cubic-spheres.md) 118弦整时保原g与914 ppm、管≥.29872、双宏，极盘全时零误；五姿保原中物及9.6 ppm、极盘同样贯通。盘宽仅存在，续接外环。
