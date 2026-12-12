@@ -41,3 +41,36 @@ The stages below use one reference disk each. The reference and its tensor can m
 Maximum of the best relative directional gradient discrepancies 8.446273e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.357296772,-0.530891646,0.411549619,0.166644779,-0.151706375,0.0276197068,0.351906300)$. The smallest sampled divided area is 0.31884932. Finite stages give neither an all-time path nor a reach bound.
 
 On the final audit the minimum divided vertical speed is above .08173, the minimum cylindrical margin above .17372, the focal maximum below .989 and the ratio of the sampled half-chord change to twice the initial sampled radius above .3006. The first step here is still missing a focal check between sites, with an independent peak over one. The second has no such sampled excess. The initial maximum of distance to the origin lies near $(.412626,.659415)$, while the worst tensor site for position 9 is close to the seam at $(.029258,.190132)$. The largest error on the five disks is about 581 ppm. This is a different comparison tensor from the 37-disk chord test. For a continuum one must price the true maps between the poses. For spatial resolution insert interior knots with the physical spline unchanged and enlarge the angle spaces as well.
+
+## Holding the degree eighteen center and training at the interior peak times
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/5ceb26437a83a1e0fd92ef140e90c8512365be63/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5ceb26437a83a1e0fd92ef140e90c8512365be63/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48899468674. Keep the central controls and the full comparison tensor reached by [the free angle degree eighteen path](./R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#a-degree-eighteen-physical-path-with-no-prescribed-angle-law). Add the nine interior time sites in the parameter file including $.29166666666$ and $.2930946377474305$ to the training set. The same degree eighteen interpolation of the actual positions is used for every check. Focal tests use .29885.
+
+Input annulus/half-1.npz SHA-256 a86880ecc855d9a032487f72357a33100614f5ef10fef9b11861ad9ca0062d2d from archive 16581607448 SHA-256 1a2efe54f220b65601d49be38cf92ee745a04ad85f8239076d11271f0f9f15d5. archive 16585313106 SHA-256 bf0813f665e4d74e4439cbac96be123d7178a9f51e805f2df076095b995e497c. half-0.npz SHA-256 dc6ad07b9a48451d4f3923ba12dfe0569e757722b62a33497d9fa3ad63f0f273. 
+
+The following are finite samples. Here a block is the work between two penalty changes. The radius column is at the initial time only.
+
+|block|steps|peak|focal ratio|cylindrical margin|initial radius|
+|---:|---:|---:|---:|---:|---:|
+|1|391|0.00324845298|0.979632440|0.143777470|1.49365276|
+|2|535|0.00236519315|0.975795897|0.119321159|1.49363563|
+|3|612|0.00214522708|0.978753112|0.120017741|1.49359221|
+
+|saved stage|independent clocks|relative tensor peak|$(t,v,\phi)$|focal ratio|initial radius|end half-chord difference|penultimate difference|
+|---:|---:|---:|---|---:|---:|---:|---:|
+|0|289|0.00216484834|0.819444444, 0.128072800, 1.45122458|0.999776181|1.49370095|0.898102279|0.885673160|
+
+On the last independent grid the maximum focal sample occurs at $(v,\phi,t)=(0.208864567, 0.918519737, 0.663194444)$. The minimum divided vertical speed is 0.0759873978, the minimum divided area is 0.473386519 and the minimum sampled cylinder margin is 0.120960473. 
+The maximum over the local best relative directional differences is 6.92409e-9. The last finite free-comparison window is 0.00204794085 to 0.00204796085, with active pair sampled at 0.8159722 and 1.000000. 
+
+On 55900 independent spatial sites we also take 649 equally spaced angles in the time variable $t=(1-\cos\theta)/2$. At each spatial site the full tensor error relative to the final central tensor is a symmetric matrix trigonometric polynomial of degree at most $2d$. By the degree bound stated [here](../results/R940-sharp-temporal-cost-of-the-actual-marked-waist-and-a-cubic-position-remedy.md) the sampled peak 0.0021592105 gives the uniform-time estimate 0.0021674583. The maximum sampled focal ratio 0.99789233 occurs at $(t,v,\phi)=$0.61294786, 0.0058960000, 0.067765629.
+
+On those same sites use $q=\det G$ and $W$ the matrix of the unnormalized cross product contracted with the spatial second derivatives and multiplied by the proposed radius. The squared focal test is
+$$
+ q^2G-W\operatorname{adj}(G)W\succ0 .
+$$
+The other three tests in order are the divided vertical derivative, the divided dot of the horizontal cross and position, and the squared cylinder margin. The trigonometric degrees are at most $10d,d,3d,10d$. Recover the cosine coefficients $a_k$ by a type-I cosine transform, then first derivatives by the corresponding sine transform. On an angle interval of width $h$ take cubic Hermite controls of the entries and subtract an entrywise remainder $h^4\sum k^4 |a_k|/384$. For the two by two matrix subtract the maximum absolute row sum of this remainder from the least control eigenvalue. There is no positive conclusion if this lower estimate is negative. All transforms and these bounds are evaluated in floating point. No enclosures between spatial sites are assumed.
+
+Sampled minima 0.00036715656, 0.075322245, 0.13017341, 0.0037574899. Lower estimates including time interiors 0.00036533641, 0.075282724, 0.13017341, 0.0037574898.
+
+The worst focal sample on the first independent grid lies very close to one. Its time .6631944444 and normalized radial variable .20886457 are both interior. The other grid, despite its finer time sampling, misses this spatial peak. In a further test both variables and the longitude must be varied continuously near the observed sites. The active two-time lower estimate on the finite grid already exceeds .00204, so reducing the error on this branch requires changing the actual positions.

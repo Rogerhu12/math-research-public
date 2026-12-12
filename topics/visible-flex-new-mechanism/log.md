@@ -397,3 +397,5 @@
 - 2026-12-12 00:12:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 [肩峰修复后的整时球](results/R940-the-repaired-shoulder-gives-an-all-time-thick-sphere-at-4540-ppm.md) 同一固定g全域谱<.00454，2594094叶0余，D₀<2.98524、整时管≥.29855、临末同刻双签。继续新中心及加密。 直弦实盘的验证入口使用新系数和五等分的下控。
 
 - 2026-12-12 00:17:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿光滑罚](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-smooth-activation-on-the-five-shared-disks) 独网谱.00058105，焦.98881，半径1.493082，腰差.897795。加十二径结点、四腰谐并另接真连续插值。 改实盘入口的父系及参数，接原样升基和整时联解。
+
+- 2026-12-12 00:20:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次固定中心加真峰时点](<notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#holding-the-degree-eighteen-center-and-training-at-the-interior-peak-times>) 289时独谱.00216485、焦.999777；另55900材点整时估.00216746。最紧两时价.00204794，续改实际物形。 继续联合找真实焦峰和物形修复。
