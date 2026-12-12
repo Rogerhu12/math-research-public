@@ -37,6 +37,8 @@
 
 [真实偏极二型与连续时间荷](results/R940-continuous-positive-cap-symbols-have-no-separating-measure-while-an-exact-moving-elliptic-kernel-cannot-be-compactly-supported.md)在118段实物同一材料足证明形状根为正则简单弧，逆钟下界 |Δz|>.0043198655|Δt|；三轴标定不改此弧。角点对归一角荷的1 ppm拟合要求总变差>55015。解析平滑保物理余量，并对同一解析邻域内的有界时间荷给有限代价。一处符号稠密仍须接实际八盘整体边界与非线性余。全钟必要荷及其静边际见[闭球三阶变分和测度应力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)。
 
+在同一固定靶上，若临界闭球本身为C²、内蕴K可微、几乎每点至少一条主率的绝对值为1/R，则[整球必圆](results/R940-a-closed-sphere-with-one-curvature-saturated-in-absolute-value-almost-everywhere-is-round-under-differentiable-gaussian-curvature.md)。不同权的正则性和饱和性仍不能合用。已在十八次物自身G₀与全时固定W上[分别评价正负Gauss质量及30个解析片的结式](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md#three-physical-grids-on-the-eighteenth-degree-sphere)，网格质量未过原双负质量门。有常总面积和三个镜周的C²,α实际球，则可[精确拉齐全球面积并令十二镜弧全部三Gram相同](results/R940-three-equal-area-material-forms-give-the-exact-static-metric-error-for-all-times.md#exact-registrations-at-the-regularity-of-a-piecewise-smooth-polar-sphere)，八面内的剪切须另证。
+
 ## 独立运动与已知硬限制
 
 * [三积分等面积闭球](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#the-complete-marked-equiareal-three-integral-sphere-attains-the-required-normal-radius)已有全时管≥.815286、同相两宏和逐材等面积。另一个42步双积分球的[任意无标配准误差>.0037](results/R940-a-convex-bound-on-the-reciprocal-radius-gives-a-complete-normal-tube-throughout-a-spherical-movie.md#every-unmarked-registration-of-the-complete-two-integral-sphere-has-error-greater-than-00037)，该母需要改变物形。不同实体间的几何和能量界分见两卷。
@@ -44,4 +46,4 @@
 * 环面支有多条同时满足全时嵌入、整管及两宏的真运动。独立435段真五次物已用38208286个正叶证明同一静张量的全域半倍至一点五倍窗，[法向支撑和实际共同张量](results/R940-two-regular-sheets-with-the-same-oriented-normal-determine-a-common-support-radius-tensor-and-at-most-two-positive-metric-scales.md)。另一75段等周期物的[任连续配准下限](results/R940-the-actual-isoperiodic-thick-quartic-torus-images-exclude-any-common-metric-within-forty-six-ppm-under-continuous-material-registration.md)超过46 ppm。已受此类有向检验排除的实体需要换形；亲子世界、固定张量、同伦与任意配准的区别保存在两卷。
 * 原固定卷盘、圆座、Beta正帽、射线图、极点与六标配置的各项定量排除都以具体初物、终物、法向、注册或补域假设为条件。变换输入后应重新证明初径、同相两宏、全管及全张量。破除某一旧排除只给新入口。
 
-数学推进优先在十八次610 ppm厚球、三弧118段厚球和同靶3.65 ppm五姿上，同时处理正帽接缝、八面内的真实位置与材料误差；独立闭球与环面分支继续用各自有向的全域检验辨认必须改变的物形。完整历史的第一卷从闭球压力至反向卷盘，第二卷从半转卷盘、双帽和Bour环面至正肩的最后补域限制。
+数学推进优先在JT54的457 ppm整时厚球、十八次610 ppm厚球和最新同靶五姿上，同时处理正帽接缝、八面内的真实位置与材料误差；独立闭球与环面分支继续用各自有向的全域检验辨认必须改变的物形。完整历史的第一卷从闭球压力至反向卷盘，第二卷从半转卷盘、双帽和Bour环面至正肩的最后补域限制。
