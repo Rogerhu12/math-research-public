@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1bcb82b05fac8b15c38ee72197454747b463ec48
+最近读过的提交：90b7b5c5bc61c6584c03f7f829ce5d09c22b4671
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,3 +36,7 @@
 ### R2202：One explicit gluing represents all small geometric-power visibility
 
 分裂 $p$ 的所有几何幂在维数 $g\le p-1$ 的可见核皆零或等于唯一显式 $J=(E\times B_p)/E[p]$ 的核，其由真 Kummer 线判别。有例外时最小维数恰 $1+\varphi(p-1)/2$。充分大惰性 $p$ 无例外，任一非零阶 $p$ 通常类的最小几何幂维数恰为 $p$。[完整证明](results/R2202-one-explicit-gluing-represents-all-small-geometric-power-visibility.md)。
+
+### R2204：Linear-in-the-period visibility bounds from the angular signs and mixed orbit polytopes
+
+任意几何 $E_{225}^g$ 中消去阶 $p^m$ 原类，分裂处必有 $g\ge p^{m-3}$，惰性处 $g\ge p^{m-1}$。先剔除已知秩零的角扭，在有限投影商上用混合多面体界计入每个高阶因子，再由角变量的幂零长度同时支付两种损失。无需中心 CM 整性。[完整证明](results/R2204-linear-in-the-period-visibility-bounds-from-the-angular-signs-and-mixed-orbit-polytopes.md)。
