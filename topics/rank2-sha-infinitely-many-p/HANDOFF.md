@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2738：Two independent integral elliptic-unit moments and their exact tame residues on one fixed curve
-
-固定秩三曲线阶六和阶三标记在两处分裂乘法素数处绝对 Kummer 赋值独立，窗口内各奇权均有两条原始积分矩，联合 Galois 像满双份直和。整批单三挠切线根域与全部通常模 $p$ Selmer 类的域相对除域严格线性不交。[完整证明](results/R2738-two-independent-integral-elliptic-unit-moments-and-their-exact-tame-residues-on-one-fixed-curve.md)。
-
 ### R2739：One nonreal cubic auxiliary turns the original self-pairings into fully ramified quadratic angular moments
 
 一枚固定非实三次辅助角色将原自配对化为全分歧二次角矩，得六矩反演与可移除的欧拉因子。[完整证明](results/R2739-one-nonreal-cubic-auxiliary-turns-the-original-self-pairings-into-fully-ramified-quadratic-angular-moments.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2740：High relative-conductor nontorsion CM differences on classical factors congruent to the old companion
 
 在正密度切换素数上，固定外环类塔的高相对导子 CM 差在与旧伴随曲线同余的特征零新因子上非挠，至少一个这样的系统支持无界外导子。仍须控制旧曲线通常群。[完整证明](results/R2740-high-relative-conductor-nontorsion-cm-differences-on-classical-factors-congruent-to-the-old-companion.md)。
+
+### R2741：The same rank-two scalar at every good prime conductor with the exact reduction index
+
+$389\mathrm a1$ 的全部好素导子，在普通非异常大素数处真张量 $T_q=-2D_E\gamma_p R_q$。严格侧取同时约化核，以另一枚高精度静默素数消去约化指数，不损失任何原深度，包括完全分裂。[完整证明](results/R2741-the-same-rank-two-scalar-at-every-good-prime-conductor-with-the-exact-reduction-index.md)。
