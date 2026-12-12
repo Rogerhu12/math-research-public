@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-fixed-cubic-extension-in-all-the-rational-minus-companions**](results/R2119-one-fixed-cubic-extension-in-all-the-rational-minus-companions.md) 已证明。原曲线的二挠点三次扩张同时给出所有负号有理伴随点的同一个非平凡三同源下降类。用两个 Lagrange 预解式直接计算，原点与共轭点的下降类互逆，取负号后仍然非零，限制回固定二次域保持不变。
+
 - [**R2119-a-power-bound-for-the-total-ordinary-exception-in-the-odd-free-matching**](results/R2119-a-power-bound-for-the-total-ordinary-exception-in-the-odd-free-matching.md) 已证明。普通非全分裂例外在六标记族上的总赋值质量 ≤p^{5/6+o(1)}。单边两计数式分别得 p^{7/10+o(1)} 与 p^{5/6+o(1)}，后者用固定实二次域的范数分解。去除全部非全分裂普通项后，保留至少 p^{−o(1)}min(√p,H/p^{5/6}) 个匹配，任意高度至少 p^{1/6−o(1)}。
 
 - [**R2119-the-one-edge-ordinary-products-and-two-variable-binary-forms**](results/R2119-the-one-edge-ordinary-products-and-two-variable-binary-forms.md) 已证明。非全分裂普通三椭圆积去掉连通情形后，无边时赋值为零；单边时由可逆理想上的整自伴随算子得到两个计数式。算子平方为平方数时是 Cp=Arx²+Bsy²+Ersz²，否则是 Cp=A(rx²+2bxy+cry²)+B(cr²−b²)z²，系数有界且有界重数。
