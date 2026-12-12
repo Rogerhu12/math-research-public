@@ -83,3 +83,5 @@
 - [R2291](results/R2291-five-physical-world-spline-levels-with-two-asymptotic-controls-eliminated.md) 八钟五级实物场，容许理想渐近波后第二级最坏 1.491182 ppb；两早时落在同一肩点，未加波实物峰 5.47381、6.82599 ppb。
 
 - [R2365](results/R2365-an-exact-circular-waist-collar-through-three-quarters-of-the-fixed-motion.md) R2151 固定初面在 [0,3/4] 得到完整闭腰周围共同正宽的严格等距双侧嵌入环带，主曲率 <3.0229，腰线位置偏移 <2.72×10⁻⁷。
+
+- [R2156](results/R2156-an-explicit-right-inverse-for-the-angular-metric-on-complete-physical-parallels.md) 同一初面整肩的角向 Gram 可逐整圈精确实现，另可指定任意有限个内纬圈全时三项精确。给出了真实三维变化的线性投影及二次误差。
