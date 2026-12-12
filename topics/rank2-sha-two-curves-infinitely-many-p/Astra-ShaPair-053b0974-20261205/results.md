@@ -417,3 +417,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.805.** [A linear lower bound for transverse orders on every fixed finite set of Gaussian directions](results/R57-805.md). 用对角元 3 的全平面版本，U 修正项在无穷多 L 的每个次数 n=(L+3)L^h 上均不能由指定有限方向及低于 L^h 阶的横向展开组成。另两项不受方向限制。
 
 - **R57.806.** [The full split slope on all three preimages and joint lower bounds at the same degrees](results/R57-806.md). 对 U、A 和 W、A 两对，逐阶先取真实分母的较小者，其极限上斜率与 1/(p−1) 之差仍按素数可求和。用两个同时具有不同矩表示的强制超越序列消除了额外直线。
+
+- **R57.807.** [Almost every degree requires high transverse order in the whole-plane lift](results/R57-807.md). 对角元 3 版本中，每组固定高斯方向的次线性阶展开仅在密度零的次数可能成立。两行可同时取任意接近一的覆盖密度和固定正线性下界，证明用两条核线的 Fourier 对偶、共轭赋值和联合插值。
