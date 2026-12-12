@@ -42,9 +42,11 @@
 
 ## B global　完整闭球的材料与补面
 
-[双积分球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md)七、十、八步各已封管与两签。[六步球](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md)65钟网谱.258640、离网初/末达.261525，全时reach≥D₀/10。[双藏片实改](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)重证全时管、两签及去标。[原六步球的整圈法喷](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md)严迫保持终材法图时误≥.01514134。两步球全时管已封，双签>2.13421/2.61282、去标>.21568。联合末环严绕−1，1ppm须改法喷>.02657或材剪>.08009；显式材剪<.19860可消此检验。[十阶四步球](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#signed-material-motion-and-the-unmarked-gap-on-the-four-step-sphere)两签>2.13495/2.61463、去标>.19923。独谱.52580、焦.99361；全时管待封。[九剖面球](results/R940-changing-both-ends-and-the-interior-of-a-direct-spherical-movie-reduces-the-complete-registered-metric-error.md#complete-normal-tube-of-the-nine-profile-hersch-sphere)两签、去标与全时管已过。
+[两步闭球及后继实形](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)。两步球全时reach≥D₀/10，双签>2.134216/2.612822、去标>.215687。四步十阶球D₀<7.103375，双签>2.134958/2.614632、去标>.199236；Steiner双量全时已封，整域平行矩阵尚余1835129地址。再三次物形/材图步将独立正Gauss质量差降至.357838，初对数谱升至.538021。
 
-[全局缺口与旧物](GAPS.md)。[之前的B摘要](https://github.com/Rogerhu12/math-research-public/blob/8807ff44/topics/visible-flex-new-mechanism/HANDOFF.md)保卷盘、三积分球、任注册限与奇支持等入口。
+[穿所有宏标的共同材料圆与整球登记](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md)可同时保全时逐材面积和任意指定精度的正宽环；两个补盘仍需控剪切。203标圈按真角窗复价后的独立单弧相对误9.897e−5。新[仿射正质量门](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md)对两步物保初形时迫半时条件数>1.31523；1/64步几何仅有限检。原六步球保持末法图严迫误≥.01514134。
+
+[全局缺口与其它已证闭球](GAPS.md)；[此前B摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
