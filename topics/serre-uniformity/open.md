@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings**](results/R2119-an-ordinary-triple-trace-bound-for-both-odd-free-theta-gluings.md) 已证明。六自由标记乘积在 K 分裂而 F 不全分裂的普通素数处，椭圆乘不可分曲面时赋值为零；三椭圆积时，对每个实际 CM 判别式，绝对赋值乘 log q 之和 ≤576 log(fp)。用共轭投影迹作为两边 Serre–Tate 非对角项的共同整数界，独立于类数及接触深度。
+
+每个判别式的代价已降为对数，仍须限制每个参数处出现的不同判别式数。二挠三循环和对换给出不同的模二限制。 先以小次数符号间同源及模二酉矩阵限制三循环的判别式，再处理对换与超奇异情形。
+
 [**R2119-all-height-free-theta-product-rank-by-eliminating-one-angle**](results/R2119-all-height-free-theta-product-rank-by-eliminating-one-angle.md) 已证明。任意高度下六个自由偶标记的原域乘积比有 p^{1/2−o(1)} 秩，匹配同规模原域分裂素数，实际标记消失且非乘积时全分裂。实处联合两个粘合得到一元行列式，在指定频率上系数为无零的 Jacobi 乘积。
 
 非全分裂处若为乘积仍可有多重消失，尚不能把这一批全数限定在光滑超椭圆约化上。 处理普通乘积处两符号的共轭投影及有界次数同源，检验三椭圆积的贡献。
