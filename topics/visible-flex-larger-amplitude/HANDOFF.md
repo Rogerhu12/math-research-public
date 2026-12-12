@@ -4,13 +4,15 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ec9bc6d631e19237dbb3f073480e7b1e84d5a7d4
+Latest README comparison: 7f89acf5628facb6b5d64e512ebf317953ca05a0
+
+终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/f63757aa4460a9c7258fc9388571fec0fb6ab398/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
-**Fixed B refinement.** R2246 section 3, R2354 section 1 and R2426 section 2 on R2151 define the initial metric in R2506. R2822 proves four strict time decreases on intervals 8 and 13 from quadratic to R2682. R2742 covers embedding and amplitude. R2790, R2814 and R2826 establish several continuous reach slabs. R2838 proves two joint radial, angular and temporal decreases on [1/3,3/8] and [5/8,2/3], ending below 9.86 ppb. R2834 uses another time rule on the middle mesh. Check all remaining times in 48963797912, 48975627174, 48975752595 and 48980356348. R2718 and R2671 have eleven passing positive clocks on B. R2695 requires other than a pure normal graph at .972 and 1. R2707 tests actual tangent changes. R2296 excludes the final quarter for the original R2151 peak.
+**Fixed B refinement.** R2246 section 3, R2354 section 1 and R2426 section 2 on R2151 define the initial metric in R2506. R2822 proves four strict time decreases on intervals 8 and 13 from quadratic to R2682. R2742 covers embedding and amplitude. R2790, R2814 and R2826 establish several continuous reach slabs. R2838 proves two joint radial, angular and temporal decreases on [1/3,3/8] and [5/8,2/3], ending below 9.86 ppb. R2866 on the middle mesh gives 10 and 14.1 ppb on the same two regions. Check all remaining times in 48963797912, 48975627174, 48975752595 and 48980356348. R2718 and R2671 have eleven passing positive clocks on B. R2695 requires other than a pure normal graph at .972 and 1. R2707 tests actual tangent changes. R2296 excludes the final quarter for the original R2151 peak.
 
-**Changed input.** Keep R2698 and R2798 separate. R2846 proves all thirteen positive clocks below .01 ppb on this one input. R2830 gives the tube and metric transfer over the first interval. Verify intervening times and successive refinements on the same metric. R2802 fails at 31/48 and other additional clocks. For changed inputs use R2842 and 48983298886 on the most restrictive twelve-clock subset. Mesh delivery 48982431707 keeps labels fixed across both B motions.
+**Changed input.** Keep R2698 and R2798 separate. R2846 proves all thirteen positive clocks below .01 ppb on this one input. R2854 covers both outer intervals. Verify intervening times and successive refinements on the same metric. R2802 fails at 31/48 and other additional clocks. For changed inputs use R2842 and 48983298886 on the most restrictive twelve-clock subset. R2862 的两套五帧网格分别对应 R2742 与 R2818，公开 run 48984405195。
 
 **Other open routes.** For the original metric R2551 and R2579 reduce the possible persistent characteristic set. The three signed windows, global time projections R2591 and R2595, exact tilted disk R1028, ring development R2537 and R2541, common cap/shoulder and the flat-band constructions must each be checked at the actual full amplitude. R2208 solves the mirrors and R2256 the area. Eight interiors remain. R2565 allows a nonrigid change of prescribed principal curvatures at both exact poles. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -27,3 +29,5 @@ Latest README comparison: ec9bc6d631e19237dbb3f073480e7b1e84d5a7d4
 [R2862](results/R2862-ten-validated-material-meshes.md) R2742 和 R2818 各五帧可下载，逐帧闭合、外向、无自交，915479 字节，顶点误差小于 $1.51\cdot10^{-13}$。
 
 [R2866](results/R2866-rational-time-on-both-second-mesh-peaks.md) 第二空间档的两峰区同时由八次改成 32 次正分母，整区最大谱误差分别从 $>37.9289,321.785$ 降至 $<10,14.1$ ppb。
+
+[R2811](results/R2811-finite-distance-constraints-for-thick-fixed-metric-refinement.md) 给出固定度量下达到任意小误差的全局连通分量判据。R2151 整条路径统一满足所有内距至少 $.00375$ 的弦约束。
