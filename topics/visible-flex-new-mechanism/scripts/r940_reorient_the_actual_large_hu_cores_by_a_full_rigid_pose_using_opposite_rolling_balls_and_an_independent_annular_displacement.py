@@ -107,7 +107,7 @@ def run(c,parent,make,geometry,saved):
     path=c['out']/'full-rigid-hu-core-and-independent-annular-displacement-after-the-two-real-opposite-feet.json'
     tube=c['tube'];flag=c['flag'];S=int(abs(orb[0]))
     witness=raw['witness'];branches=(3,1)
-    knots=np.array([0.,.25,.5,.75,1.]);result=dict(parent_choices=list(branches),knots=knots.tolist(),fits=[],independent=[])
+    knots=np.unique(np.rint(S*np.linspace(0,1,5)).astype(int))/S;result=dict(parent_choices=list(branches),knots=knots.tolist(),fits=[],independent=[])
     def radius_grid(k):
         joins=np.asarray([raw['choices'][j]['radii'] for j in branches]).ravel()
         # Every restored ancestor reads some of its true stored radii directly.
@@ -117,14 +117,28 @@ def run(c,parent,make,geometry,saved):
         return r[(r>.001)&(r<1.0599)]
     def frame(data,choice,r,m,t):
         z,ref=data;return broad.transport(z,ref,r,m,t,choice)
+    angular=192
+    master=np.unique(np.concatenate([radius_grid(k) for k in (18,26,33,81)]));master_ref=actual(master,angular,179,0.)
+    master_cache={0.:master_ref}
+    def real(t):
+        tt=float(t)
+        if tt not in master_cache:master_cache[tt]=actual(master,angular,179,tt)
+        return master_cache[tt]
     for j in branches:
         choice=raw['choices'][j];rad=choice['radii'];p=np.zeros((len(knots),9));report=[]
-        for k in (4,3,2,1):
+        for k in range(len(knots)-1,0,-1):
             t=knots[k]
-            if k<4:p[k]=t/knots[k+1]*p[k+1]
+            if k+1<len(knots):p[k]=t/knots[k+1]*p[k+1]
             first=p[k].copy()
-            for rcount,m in ((18,28),(26,39),(33,48)):
-                r=radius_grid(rcount);ref=actual(r,m,119,0.);z=frame((actual(r,m,119,t),ref),choice,r,m,t)
+            # Evaluate all ancestor frames on the same fixed 192-angle lattice.
+            # Subsample only after the full inherited physical jets are built.
+            original=frame((real(t),master_ref),choice,master,angular,t)
+            for rcount,m,phase in ((18,24,0),(26,32,1),(33,48,2)):
+                r=np.unique(np.r_[np.linspace(.012,1.056,rcount),witness['radii'],rad])
+                ri=np.searchsorted(master,r);ai=(phase+np.arange(m)*(angular//m))%angular
+                ids=(ri[:,None]*angular+ai[None,:]).ravel()
+                if np.max(abs(master[ri]-r))>1.e-12:raise ArithmeticError('a retained material radius was lost')
+                ref=master_ref[:,ids];z=original[:,ids]
                 f=selected(p[k],ref,z,r,m,rad,tube,flag,.817*t*t*(3-2*t))
                 lo=np.r_[[-1.05]*3,[-.55]*3,[-.22]*3];hi=-lo
                 sol=least_squares(f,p[k],bounds=(lo,hi),max_nfev=14,x_scale=np.r_[[.43]*3,[.21]*3,[.085]*3],ftol=2.e-6,xtol=2.e-6)
@@ -138,10 +152,9 @@ def run(c,parent,make,geometry,saved):
     for j in branches:
         for gain in (0.,.35,.70,1.):
             result['independent'].append(dict(choice=j,gain=gain,sections=[]))
-    m=192;r=np.unique(np.r_[radius_grid(81),np.array(c['Plate'].SPANS).ravel(),saved,core.reg.rad])
-    r=r[(r>.001)&(r<1.0599)];ref=actual(r,m,179,0.)
-    for t in np.unique(np.r_[np.linspace(0,1,17),knots]):
-        z=ref if not t else actual(r,m,179,float(t))
+    m=angular;r=master;ref=master_ref
+    for t in np.unique(np.rint(3*S*np.r_[np.linspace(0,1,17),knots]).astype(int))/(3*S):
+        z=real(t)
         for out in result['independent']:
             j=out['choice'];choice=raw['choices'][j];p=np.array(result['fits'][branches.index(j)]['coefficients'])
             base=frame((z,ref),choice,r,m,t);y=apply(base,r,m,choice['radii'],out['gain']*clock(t,p))
