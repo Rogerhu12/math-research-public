@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-tame-hecke-insertions-in-the-ordinary-cm-moment-trace**](results/R2119-tame-hecke-insertions-in-the-ordinary-cm-moment-trace.md) 已证明。对任意 n 素于 p、Q=p^a 及偶 k≥4，Tr(U_Q(f·)T_n|S_k)=−(1/2)∑_{p∤s}s^(k−2)t_{4nQ−s²}(f/H)。普通迹全零则权乘后 U_p 对包括 T_p 的整个 Hecke 代数迹正交。
+
 - [**R2119-ordinary-class-sums-as-traces-of-a-fourier-coefficient-operator**](results/R2119-ordinary-class-sums-as-traces-of-a-fourier-coefficient-operator.md) 已证明。所有 Q=p^a、偶 d≥2，S_{d+2} 上 g↦U_Q(fg) 的迹恰为 −(1/2)∑s^d t_{4Q−s²}(f/H)，亦为 fH^{d(Q−1)/(p−1)−1} 的显式系数和。
 
 - [**R2119-ordinary-cm-traces-from-the-inert-first-lift-kernel**](results/R2119-ordinary-cm-traces-from-the-inert-first-lift-kernel.md) 已证明。若 U_f 的惰性 CM 迹全零，则 R=f/H 的普通 CM 迹在全部 D<p 的分裂判别式均为零。用两对权的投影、同源对应留数和互逆不动点抵消，所有好 Hecke 平移同样成立。
