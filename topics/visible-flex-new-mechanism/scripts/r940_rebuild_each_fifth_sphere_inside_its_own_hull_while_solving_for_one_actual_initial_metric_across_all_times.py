@@ -121,8 +121,10 @@ def temporal(t,knots):
     return a
 
 
-def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None,separate_feet=False):
+def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None,separate_feet=False,physical_columns=None):
     T=z[:,1:3];T0=ref[:,1:3];normal=aux['N'];dual=np.linalg.solve(T@T.swapaxes(1,2),T)
+    def bound_columns(i):
+        return physical_columns(i) if physical_columns is not None else columns(z[i],W[i],tar)
     rows=[];e=[];kind=[]
     def add(J,val,tag,J0=None):
         c=J[:,None,:]*clock[None,:,None]
@@ -139,7 +141,7 @@ def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None,sepa
     if stage!=0:
         for k,sg in ((0,-1),(1,1)):
             val=sg*(l[:,k]-1);i=choose(val);b=V[i,:,k]
-            dt=columns(z[i],W[i],tar);d0=columns(ref[i],W[i],tar0)
+            dt=bound_columns(i);d0=np.zeros_like(dt) if physical_columns is not None else columns(ref[i],W[i],tar0)
             if budget_target is None:
                 add(sg*dots(i,dt,T,b),val[i],0,-sg*l[i,k,None]*dots(i,d0,T0,b))
             else:
@@ -159,7 +161,7 @@ def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None,sepa
     l,V=eig(T,B)
     for k,sg in ((0,-1),(1,1)):
         val=sg*r*l[:,k];i=choose(val);v=V[i,:,k];v2=np.c_[v[:,0]**2,2*v[:,0]*v[:,1],v[:,1]**2]
-        D=columns(z[i],W[i],tar);original=np.einsum('pj,pjd->pd',v2,z[i,3:])
+        D=bound_columns(i);original=np.einsum('pj,pjd->pd',v2,z[i,3:])
         tang=np.einsum('pid,pd->pi',dual[i],original)
         ds=np.einsum('pj,pkjd,pd->pk',v2,D[:,:,3:],normal[i])-np.einsum('pj,pkjd,pd->pk',tang,D[:,:,1:3],normal[i])
         add(sg*r*(ds-l[i,k,None]*dots(i,D,T,v)),val[i],1)
@@ -167,9 +169,9 @@ def section_rows(z,ref,W,tar,tar0,aux,hard,r,clock,stage,budget_target=None,sepa
         d=y-z[i,0];s=np.sum(d*d,axis=1);keep=s>1.e-10
         i=i[keep];d=d[keep];s=s[keep];n=n[keep]
         if not len(i):return
-        D=columns(z[i],W[i],tar);change=-D[:,:,0]
+        D=bound_columns(i);change=-D[:,:,0]
         if j is not None:
-            j=j[keep];change+=columns(z[j],W[j],tar)[:,:,0]*parity[keep,None,:]
+            j=j[keep];change+=bound_columns(j)[:,:,0]*parity[keep,None,:]
         dot=np.sum(d*n,axis=1);val=2*r*dot/s
         der=np.einsum('pkd,pd->pk',change,n)
         if role!='waist':
