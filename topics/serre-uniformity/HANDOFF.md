@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：fe88c3d8848eec54136de22e947ca793f91eff3f。
+最近读过 README 的提交：ff968f710c8c3a638850283aac1da2b9c23f33de。
 
 ## 近期已证明
+
+- [**R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines**](results/R2119-merel-lifting-and-exact-kummer-valuations-on-the-original-thirteen-lines.md) 已证明。若 Merel 数不是模 p 的 ℓ 次幂，ℓ≥5 整除 e，则有理尖点扭点升到 13 新对偶商。在原直线差上普通 Kummer 类于 13 的赋值等于判别式单位赋值，在 p 的赋值由其角分量和 Merel 对数显式给出，别处赋值全零模 e 的 ℓ 主部。得到实际直线域的理想类关系。
 
 - [**R2119-averaging-two-relations-for-a-simultaneous-square-root-bound**](results/R2119-averaging-two-relations-for-a-simultaneous-square-root-bound.md) 已证明。两个随机短关系给出全体迹零曲线的加权和 ∑_{N≤T^d/2}log p/N² ≪r⁷log r T²，d=⌊cr/log r⌋。密度一的 p 上，C log p loglog p 到两倍的每个 r 对全部原点都有精确级自由商 n_r≥p^{1/2−o(1)}。无辅助满像条件。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen**](results/R2119-a-uniform-small-order-count-for-every-supersingular-fibre-at-thirteen.md) 已证明。在 (X,2X] 中存在任一超奇异曲线使十四条直线轨道乘积的联合阶 ≤B 的素数只有 O(B³/log X) 个。每个阶 m 对应一个对数大小 O(m²) 的非零整数。故密度一的 p 上实际 13 新负号自由模数 ≥p^{1/3−o(1)}。
 
-- [**R2119-rational-cuspidal-torsion-on-the-thirteen-new-quotient**](results/R2119-rational-cuspidal-torsion-on-the-thirteen-new-quotient.md) 已证明。13 新商有阶为 p(p−1)/2 的素于六部分的有理循环扭点群，由尖点差的像生成。其提升在 13 处分支群上恰好同构到该部分。好 Hecke 按次数作用，w₁₃ 为负。用两个退化拉回之差及严格半稳定模型计算。
-
 ## 当前缺口和工作文件
 
-密度估计保留全部 p 的加权和，但尚不能排除稀薄的异常素列。
+须同时处理 Merel 对数为非单位的主部，并把理想类约束转成对原点的排除。
 
-比较两个不同辅助素数同时新时的实际支撑和单辅助级的尖点 Kummer 赋值。
+用除法函数的轨道乘积和循环下降，直接处理非单位主部及真极点。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
