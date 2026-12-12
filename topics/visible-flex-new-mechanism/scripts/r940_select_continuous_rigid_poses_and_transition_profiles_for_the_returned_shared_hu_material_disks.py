@@ -181,18 +181,28 @@ def run(c,parent,make,geometry,rs):
     ft=np.unique(np.r_[index,knot,.57*knot[:-1]+.43*knot[1:]])
     rr=np.unique(np.r_[rs,centers,extra,np.linspace(.00107,1.059,111)])
     z,rr=world(203,192,rr,ft);_,templates=disks.install({1.:z[1.]},rr,192,tags,cap)
-    for gain in (0.,.5,1.):
-        ref=new_world(z[0.],templates,hist,gain,0.);row=[]
-        core=np.any(np.array([(w[0]==1.)&np.all(w[1:]==0.,axis=0) for _,w,*_ in templates]),axis=0)
+    residual={t:new_world(z[t],templates,hist,1.,t)-z[t] for t in ft}
+    largest=0.
+    for t in ft:
+        tangents=z[t][1:3].transpose(1,0,2);d=residual[t][1:3].transpose(1,0,2)
+        W=np.linalg.inv(np.linalg.cholesky(tangents@tangents.swapaxes(1,2)));d=W@d
+        largest=max(largest,float(np.sqrt(np.linalg.eigvalsh(d@d.swapaxes(1,2))[:,-1]).max()))
+    hist['measured_relative_tangent_change']=largest;save()
+    tests=[(0.,1.),(1.,1.)]+[(1.,min(1.,b/max(1.e-15,largest))) for b in (.16,.44,.78)]
+    core=np.any(np.array([(w[0]==1.)&np.all(w[1:]==0.,axis=0) for _,w,*_ in templates]),axis=0)
+    for gain,strength in tests:
+        def apply(t):
+            if gain==1.:return z[t]+strength*residual[t]
+            return new_world(z[t],templates,hist,gain,t)
+        ref=apply(0.);row=[]
         T=ref[1:3,core].transpose(1,0,2);G=T@T.swapaxes(1,2)
         for t in ft:
-            Y=new_world(z[t],templates,hist,gain,t)
-            A=Y[1:3,core].transpose(1,0,2)
+            Y=apply(t);A=Y[1:3,core].transpose(1,0,2)
             err=float(np.max(abs(A@A.swapaxes(1,2)-G)))
-            if err>5.e-9:raise ArithmeticError(('shared disk Gram changed',float(t),gain,err))
-            m=disks.measures(Y,ref,rr,192,rad,flag,t==1.);m.update(t=float(t),core_gram=err);row.append(m)
-        hist['independent'].append(dict(gain=gain,sections=row));save()
-        print('INDEPENDENT HU CAP WITH TRUE ROTATING PATCHES AND A RECORDED INITIAL GRAM',gain,{k:max(q[k] for q in row) for k in ('gram','focal','ordinary','opposite','rim','forced','core_gram')},row[0]['positive_area'],row[-1]['signed'],flush=True)
+            if strength==1. and err>5.e-9:raise ArithmeticError(('shared disk Gram changed',float(t),gain,err))
+            m=disks.measures(Y,ref,rr,192,rad,flag,t==1.);m.update(t=float(t),core_absolute_gram=err);row.append(m)
+        hist['independent'].append(dict(gain=gain,strength=strength,sections=row));save()
+        print('INDEPENDENT HU CAP WITH TRUE ROTATING PATCHES AND A RECORDED INITIAL GRAM',gain,strength,{k:max(q[k] for q in row) for k in ('gram','focal','ordinary','opposite','rim','forced','core_absolute_gram')},row[0]['positive_area'],row[-1]['signed'],flush=True)
 
     sample=np.unique(np.r_[rs,centers,extra,np.concatenate([p[0]+p[2]*np.linspace(-.35,.35,11) for p in tags])])
     data,rr=world(197,192,sample,[0.,1.])
