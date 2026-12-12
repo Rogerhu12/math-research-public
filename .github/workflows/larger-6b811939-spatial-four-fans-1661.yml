@@ -32,180 +32,102 @@ jobs:
           path: ${{ runner.temp }}/data
       - uses: actions/download-artifact@v4
         with:
-          pattern: direct-check-*
-          run-id: 48893427623
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
           github-token: ${{ github.token }}
           merge-multiple: true
-          path: ${{ runner.temp }}/data/nodes
-      - name: Define new spatial solves on the original geometry
-        run: |
-          cd "$RUNNER_TEMP/data"
-          cat > field.py <<'FIELD'
-          """Resolve independent full spatial spline coefficients from the current continuous twelve-direction motion."""
-          import gc,json,hashlib,sys
-          from pathlib import Path
-          import numpy as np
-          import scipy.sparse as sp
-          import joined as J
-          import fixed_local as S
-          import curved as C
-          import adaptive as A
-          import continuous as T
-          import three as V
-          from implicit_lib import inverse,adj
-          
-          def new_knots(level):
-              shape,kn,_,_,_=T.states(min(level+1,2))
-              if level<2:return shape,kn
-              out=[]
-              for e,n in zip(kn,(112,76,56)):
-                  e=e.copy();order=np.argsort(-np.diff(e),kind='stable')[:n+1-len(e)]
-                  e=np.sort(np.r_[e,.5*(e[order]+e[order+1])]);assert len(e)==n+1 and np.all(np.diff(e)>0)
-                  out.append(e)
-              return tuple(len(e)-1 for e in out),out
-          
-          def chosen():
-              docs=sorted(Path('nodes').glob('direct-*.json'));assert len(docs)==32
-              pool=sorted(r for p in docs for r in json.loads(p.read_text()))
-              edges=[0.,.01,.018,.023,.05,.125,.25,.5,.75,.95,1.]
-              return [max([r for r in pool if (a<=r[1]<b or r[1]==1.==b)],key=lambda r:r[4]) for a,b in zip(edges,edges[1:])]
-          
-          def baseline(G,O,D,L,curve,L4,path,t,b):
-              co=[p(t) for p in path]
-              f=O.baseline(t)+O.real(curve(t))+sum(v*D.real(z) for v,z in zip(b[:3],co))
-              for l in range(3):
-                  sh,kn,times,Z,sha=T.states(l);A.install(sh,kn)
-                  atlas=C.ap.Atlas(sh,1,.37);mk=C.fixed_mark(atlas);pivot=int(np.argmax(abs(mk)))
-                  for z in Z:z[pivot]-=(mk@z)/mk[pivot]
-                  w=T.interpolants(times)(t)
-                  z=(b[3+3*l:6+3*l]@w)@Z
-                  f+=C.physical(sh,G,0.,z)
-              return f
-          
-          def reweighted(A,F,power,mu):
-              r=C.residual(F)
-              en=np.max(abs(np.linalg.eigvalsh(r)),axis=1)
-              weights=.003+.997*(en/max(en.max(),1.e-20))**power
-              K,_=A.normal(F,weights)
-              solve=inverse(K+mu*sp.diags(np.maximum(K.diagonal(),1.e-9)))
-              rhs=adj(A,F,-weights[:,None,None]*r);z=solve(rhs)
-              mark=C.fixed_mark(A);v=solve(mark);z-=v*(mark@z)/(mark@v)
-              del solve,K;gc.collect()
-              return z*1.e-6
-          
-          def run(level,section):
-              row=chosen()[section];idx,t=row[:2];b=np.array(row[-1])
-              L,curve,L4,path=V.geometry()
-              sh,kn=new_knots(level);A.install(sh,kn)
-              tr=C.ap.Atlas(sh,3,.371);O=C.set_reference(tr,L);x,y,q=tr.coords
-              D=S.Operator(x,y/S.geom.R,q,L4,74,40)
-              B,OB,DB=J.grid(J.coords(289,193,211,.127),L,L4)
-              F=baseline(tr,O,D,L,curve,L4,path,t,b);G=baseline(B,OB,DB,L,curve,L4,path,t,b)
-              A.install(sh,kn)
-              f=C.tangent(tr,F);g=C.tangent(B,G);z=np.zeros(tr.n);rec=[]
-              def held(z):
-                  v=C.physical(sh,B,t,z);return [float(1000*C.size(C.residual(g+C.tangent(B,v)))),float(C.curvature(G+v))]
-              initial=held(z)
-              for step in range(5):
-                  current=f+tr.transform(z)
-                  dz=C.update(tr,current,(3.e-10,1.e-11)[step])[0] if step<2 else reweighted(tr,current,[3,7,14][step-2],1.e-11)
-                  d=C.physical(sh,tr,t,dz);base=F+C.physical(sh,tr,t,z)
-                  assert np.max(abs(C.tangent(tr,d)-tr.transform(dz)))<3.e-11
-                  v=tr.transform(dz);kept=[(C.size(C.residual(current)),0.,C.curvature(base))]
-                  for a in (1.,.75,.5,.25,.125,.0625):
-                      k=C.curvature(base+a*d)
-                      if k<3.015:kept.append((C.size(C.residual(current+a*v)),-a,k))
-                  val,neg,k=min(kept);z-=neg*dz
-                  report=held(z);rec.append([step,float(val*1000),-float(neg),float(k),*report])
-                  print('NEW_FIELD',level,section,t,*rec[-1],flush=True)
-              assert np.max(abs(C.fixed_mark(tr)@z))<5.e-10
-              stem='new-field-%d-%02d'%(level,section)
-              np.savez_compressed(stem+'.npz',coeff=z,shape=sh,x=kn[0],y=kn[1],q=kn[2],time=t,b=b,index=idx)
-              p=Path(stem+'.json');p.write_text(json.dumps(dict(level=level,section=section,shape=sh,t=t,base=initial,steps=rec,unknowns=int(tr.n),source_sha=hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest()),allow_nan=False))
-              print('NEW_FIELD_DONE',level,section,t,initial,rec[-1],hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
-          if __name__=='__main__':run(*map(int,sys.argv[1:]))
-          FIELD
-          python -m py_compile field.py
-          sha256sum field.py
-      - uses: actions/upload-artifact@v4
+          path: ${{ runner.temp }}/data/rootgeom
+      - uses: actions/download-artifact@v4
         with:
-          name: new-fit-input
-          path: ${{ runner.temp }}/data/
-  science:
-    needs: prepare
-    runs-on: ubuntu-latest
-    timeout-minutes: 240
-    strategy:
-      fail-fast: false
-      matrix:
-        level: [0,1,2]
-        part: [0,1,2,3,4,5,6,7,8,9]
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/data/witness
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-fit-input
-          path: ${{ runner.temp }}/data
-      - name: Fit all spatial coefficients from the current curved physical position
+      - name: Bound the material linear normalizations at all three registered contact systems
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
+          old=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$old"
+          git -C "$RUNNER_TEMP/readout-repo" show "$old":.github/workflows/larger-6b811939-spatial-four-fans-1661.yml > source.yml
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib
+          s=Path('source.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              a=s.split("          cat > "+n+" <<'"+t+"'\n",1)[1].split("          "+t+"\n",1)[0]
+              Path(n).write_text(''.join(l[10:] if l.startswith(' '*10) else l for l in a.splitlines(keepends=True)))
+          assert hashlib.sha256(Path('witness/convex-hull-witness.json').read_bytes()).hexdigest()=='1eff74d4032a5a4ff01607ac57fc690a09096da64dedd9fc5f7a37e6ffc54ba6'
+          PY
+          cat > register.py <<'REGISTER'
+          """Exactly metric-normalize each complete tangent plane at the registered finite contact systems."""
+          from pathlib import Path
+          import hashlib,json
+          from flint import arb,ctx
+          import price as P
+          import contactbase as E
+          import fixed_local as S
+          
+          def label(t,p,sets,base):
+              x,q,u,v,sign=p
+              def axes(t,z):
+                  out=[]
+                  for U,V in [(1.,0.),(0.,1.)]:
+                      v=E.jet_old(t,x,q,U,V)
+                      out.append([sum(r) for r in zip(v,*[E.jet_series(h,x,q,U,V) for h in z[:3]])])
+                  return out
+              def gram(a):return [E.dot(a[0],a[0]),E.dot(a[0],a[1]),E.dot(a[1],a[1])]
+              e,f,g=gram(axes(0.,base));a,b,c=gram(axes(t,sets));d=g-f*f/e;assert e>0 and d>0
+              h=a-e;j=b-f;k=c-g;p=f/e
+              h,j,k=h/e,(j-p*h)/(e*d).sqrt(),(k-2*p*j+p*p*h)/d
+              tr=(h+k)/2;sp=(((h-k)/2)**2+j*j).sqrt()
+              lo=tr-sp;hi=tr+sp
+              dev=abs(tr)+sp
+              change=1/(1-dev).sqrt()-1
+              assert change.rad()<arb('1e-22') and dev.rad()<arb('1e-22')
+              print('FRAME_AT',t,x,q,u,v,sign,str(lo),str(hi),str(change),flush=True)
+              return [x,q,str(lo),str(hi),str(change),float(change.upper())+1e-22]
+          def main():
+              ctx.prec=320
+              doc=json.loads(Path('witness/convex-hull-witness.json').read_text())
+              ts=[0.]+[c['time'] for c in doc]
+              cfg,bases,zs=P.model();exact=E.exact_coefficients(ts,cfg,bases,zs)
+              rows=[];radius=1.
+              for i,case in enumerate(doc,1):
+                  contacts=case['contacts']
+                  labels=sorted(set(tuple(c[:2]) for c in contacts));assert len(labels)>0
+                  loc=[label(ts[i],p,exact[i],exact[0]) for p in contacts]
+                  rows.append(dict(time=ts[i],labels=loc))
+                  # The whole restored sphere has a signed shoulder meridian across the equator and periodic longitude.
+                  for x,q in labels:
+                      assert 0.<=x<=S.X
+                      if x<S.X:radius=min(radius,(S.X-x)/12.)
+                      if x>0:radius=min(radius,x/12.)
+                      for y,h in labels:
+                          if (x,q)!=(y,h):radius=min(radius,max(abs(x-y),abs(q-h))/12.)
+                      for y,h in [(0.,0.),(0.,3.141592653589793)]:
+                          if (x,q)!=(y,h):radius=min(radius,max(abs(x-y),abs(q-h))/12.)
+              old=[r for p in Path('rootgeom').glob('fourthreach*.json') for r in json.loads(p.read_text())['roots']]
+              assert len(old)==20736
+              K=max(row[13] for row in old if row[0]==0)*(1+2e-12)+1e-10
+              radius=min(radius,1./(40000*(1+K)));r=1.
+              while r>radius:r/=2.
+              allr=[u for a in rows for u in a['labels']]
+              print('PATCH_RADII',S.X,K,r,all(v[0]<S.X for v in allr),flush=True)
+              m=max(v[-1] for v in allr)
+              print('REG_CONTACTS',len(doc),len(allr),m,(.869+5.e6*m*(1+.869e-6))*(1+1e-11)+1e-10,flush=True)
+              p=Path('exact-register.json');p.write_text(json.dumps(dict(records=rows,K=K,radius=r),allow_nan=False))
+              print('REG_SHA',hashlib.sha256(p.read_bytes()).hexdigest())
+          if __name__=='__main__':main()
+          REGISTER
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3 PYTHONFAULTHANDLER=1
-          python -u field.py ${{ matrix.level }} ${{ matrix.part }}
+          export OPENBLAS_NUM_THREADS=3 OMP_NUM_THREADS=3
+          python -u register.py
       - uses: actions/upload-artifact@v4
         with:
-          name: new-shape-${{ matrix.level }}-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/new-field-*
-  summary:
-    needs: science
-    runs-on: ubuntu-latest
-    steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: new-shape-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/data
-      - name: Compare every position at the new held spatial resolution
-        run: |
-          cd "$RUNNER_TEMP/data"
-          python - <<'PY'
-          import hashlib,json
-          from pathlib import Path
-          paths=sorted(Path('.').glob('new-field-*.json'));assert len(paths)==30
-          rows=[json.loads(p.read_text()) for p in paths]
-          for k in range(3):
-              r=sorted((q for q in rows if q['level']==k),key=lambda a:a['section'])
-              assert [a['section'] for a in r]==list(range(10))
-              print('FRESH_LEVEL',k,r[0]['shape'],r[0]['unknowns'],max(a['base'][0] for a in r),max(a['steps'][-1][4] for a in r),max(a['steps'][-1][5] for a in r))
-              for a in r:print('FRESH_PHASE',k,a['section'],a['t'],a['base'][0],a['steps'][-1][4])
-          print('REPORT_HASH',hashlib.sha256(b''.join(p.read_bytes() for p in paths)).hexdigest())
-          PY
+          name: exact-full-contact-planes
+          path: ${{ runner.temp }}/data/exact-register.json
