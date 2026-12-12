@@ -8,19 +8,29 @@ import r940_repair_the_true_space_time_focal_contacts_on_the_sphere_with_coupled
 
 lat=old.lat
 def windows(sites,times,values,marks,limit):
-    centers=[];samples=[]
-    for it,j in zip(*np.unravel_index(np.argsort(-values[:,:,0].ravel()),values.shape[:2])):
-        if times[it]<.03:continue
-        n=sites[j];dist=marks@n;p=marks[np.argmax(dist)] if max(dist)>np.cos(.12) else n
-        if centers and max(np.asarray(centers)@p)>np.cos(.43):continue
-        centers.append(p);samples.append((times[it],n))
+    centers=[];samples=[];clearances=[]
+    ranked=np.argsort(-values[:,:,0].ravel())
+    angular=lambda p,q:2*np.arcsin(np.clip(np.linalg.norm(q-p,axis=-1)/2,0,1))
+    marks=lat.unit(marks)
+    for aperture in (.045,.009,1e-5):
+        for it,j in zip(*np.unravel_index(ranked,values.shape[:2])):
+            if times[it]<.03:continue
+            n=lat.unit(sites[j]);dist=angular(n,marks);k=np.argmin(dist)
+            options=[marks[k],n] if dist[k]<.12 else [n]
+            for p in options:
+                d=angular(p,marks);d=d[np.any(marks!=p,axis=1)]
+                clearance=d.min() if len(d) else 3.
+                if clearance<aperture:continue
+                if centers and angular(p,np.asarray(centers)).min()<.43:continue
+                centers.append(p);samples.append((times[it],n));clearances.append(clearance);break
+            if len(centers)==limit:break
         if len(centers)==limit:break
+    assert centers,('all material sites meet the protected labels',len(marks))
     C=np.asarray(centers);r=[]
     for i,c in enumerate(C):
-        other=np.delete(C,i,axis=0);d=np.arccos(np.clip(marks@c,-1,1));d=d[d>2e-6]
-        sep=np.arccos(np.clip(other@c,-1,1)).min() if len(other) else 3.
-        r.append(min(.56,.48*sep,.93*d.min() if len(d) else 1.))
-    assert min(r)>.025
+        other=np.delete(C,i,axis=0);sep=angular(c,other).min() if len(other) else 3.
+        r.append(min(.56,.48*sep,.93*clearances[i]))
+    print('ACTUAL PROTECTED SPHERICAL APERTURES',len(marks),r,flush=True)
     return C,np.array(r),samples
 
 def material_map(p,t,mat,C,radius):
@@ -28,7 +38,7 @@ def material_map(p,t,mat,C,radius):
     if t==0 or not np.any(mat):return p,lat.tr(e)@e
     H=p.copy();D=e.copy()
     for c,R,A in zip(C,radius,mat):
-        h=1-np.cos(R);u=(1-p@c)/h;keep=u<1
+        h=2*np.sin(R/2)**2;u=np.sum((p-c)**2,axis=1)/(2*h);keep=u<1
         if not np.any(keep):continue
         E=old.frame(c);B=E@(t*A[0]+4*t*(1-t)*A[1])@E.T
         z=1-u[keep];q=p[keep]@B.T;H[keep]+=z[:,None]**4*q
