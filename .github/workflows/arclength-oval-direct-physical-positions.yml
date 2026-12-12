@@ -37,35 +37,21 @@ jobs:
         run: |
           for delay in 0 75 150 300 600 900 1200 1800; do
             sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16600086573/zip" > parent.zip; then break; fi
+            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/16602995023/zip" > parent.zip; then break; fi
           done
-          echo 'fad7e5d01e0619bb986432f6276e5362b39d607fcd2115370d8d4a848a382ea7  parent.zip' | sha256sum -c -
+          echo '9c3c7c1691024be582eb9a39143ac84eeab883ac36e9ce1fde05c12c5165da55  parent.zip' | sha256sum -c -
           mkdir -p annulus
-          unzip -p parent.zip 'pivot-3.npz' > 'annulus/pivot-3.npz'
-          echo '3ad625aa350f0408b60da92c38245fff10f91a4bc0d835a37107c69ffc2c0f6a  annulus/pivot-3.npz' | sha256sum -c -
-          id=16609485263
+          unzip -p parent.zip 'pivot-1.npz' > 'annulus/pivot-1.npz'
+          echo '5942790f92722618220befc2fcbd3d9fac09b523be2e8bd3d369476e1827768a  annulus/pivot-1.npz' | sha256sum -c -
+          id=16613791629
           for delay in 0 60 180 420 960 1800; do
             sleep "$delay"
             if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > previous.zip; then break; fi
           done
-          echo 'cd98991594eeb0597c9bf93d48eae07b8e82724702c4b29f35e30a19f49c7f57  previous.zip' | sha256sum -c -
-          unzip -p previous.zip 'local-1.npz' > 'annulus/local-1.npz'
-          printf '%s  %s\n' '9e97df2535f6577bbedd729837e633694c552fa68d3fa6bb88d858153ae5dbb1' 'annulus/local-1.npz' | sha256sum -c -
-          ports_id=16611555276
-          for delay in 0 75 180 450 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$ports_id/zip" > bridges.zip; then break; fi
-          done
-          echo '5d7100df2503b853b3180d8feacbe20504fc678f218cc7e4b1054c09da853fb6  bridges.zip' | sha256sum -c -
-          unzip bridges.zip 'port-*.npz'
-          bump_id=16614155630
-          for delay in 0 90 180 420 960 1800; do
-            sleep "$delay"
-            if gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/$bump_id/zip" > bump.zip; then break; fi
-          done
-          echo '194a2927801cd26961f8057e30ca3755fa0249b51087666005b93cc3a66a9ddc  bump.zip' | sha256sum -c -
-          unzip bump.zip 'bump-*.npz'
-      - name: Resample the actual curvature extrema in time for every quintic bridge
+          echo 'd2151ff42f094d37068e43cbae3f5c242b8b4c414d05e2a55e63a63da1b38639  previous.zip' | sha256sum -c -
+          unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
+          printf '%s  %s\n' 'c6b31afcca687604b5dda68769ffd0e876d3db96f408309398e4b6fbcaf6683a' 'annulus/local-0.npz' | sha256sum -c -
+      - name: Fit local physical cubics at the real equator and both disks
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
