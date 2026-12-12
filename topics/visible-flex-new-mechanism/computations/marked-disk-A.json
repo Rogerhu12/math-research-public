@@ -1,27 +1,27 @@
 {
- "title": "原五姿固定g两处插时失败，记录自由极点和焦超限",
+ "title": "径向共同度量试验保住实际两轴差，焦检仍失败",
  "edits": [
   {
    "path": "notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md",
-   "text": "## Inserting two times in the frozen five-pose problem with free pole curvatures\n\n**Numerical evidence of a failed insertion.** Interpolate the five actual positions through the first five correction levels by the unique quartic at times $j/4$. The exchange used for the other two independent positions also reverses the sign of each odd angular derivative when evaluated in reverse order. Keep the comparison metric and all five original positions exactly fixed. At each new time add a fresh tensor cubic with 72 angular spans and three further vertical columns supported on $v\\ge.75$. Writing $d=1-v$ these columns are\n$$\n          e(4d),\\quad d^2(1-4d)^3,\\quad d^2(1-4d)^3\\cos(2\\phi)\n$$\nwith $e(u)=1-10u^3+15u^4-6u^5$. This permits direct changes of the pole height and two diagonal curvatures. Use the spectral and signed focal projections with a merit cost also pricing the height and cylinder maxima. See [the two independent solves](https://github.com/Rogerhu12/math-research-public/blob/0b9882138f89387c92856b6a5fa6f86b2f5c043a/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0b9882138f89387c92856b6a5fa6f86b2f5c043a/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48966198218, archive 16613965599 SHA-256 8ddb0331a7b9dc2132271ea1942a8e35615c899562eac4a7c3cec776a37e392a.\n\n| time | initial error | new error | focal | file and SHA-256 |\n|:--|--:|--:|--:|:--|\n| 0.375 | 0.117689 | 0.00252976 | 1.027639 | middle-0.npz 5245d443860015d6814df71538ed7af32930d9fa9f8e8589e72acedb59c836e1 |\n| 0.125 | 0.227860 | 0.00290282 | 1.126297 | middle-1.npz c6ad6bf1e16124920b36d72bbdc394111ea4275f30cfec04d6d545c00e2fcf1b |\n\nThese values are on the second grid, which participates in selection. At $t=1/8$ even the height and inner-cylinder signs fail near $v=.9844$, despite the much smaller error. Thus direct global quartic prediction of the large gaps is poor. A short predictor from a single endpoint can retain the focal margins and will require a progress condition on an actual axis or another material observable to keep the fit from returning to its parent.",
+   "text": "## A nonround position with the actual axis gap constrained throughout\n\n**Numerical evidence including failure of the focal test.** Take the previous two-level nonround radial fit, impose the new target gap .8969 at the start and impose zero increment in the gap in both the linear and the quadratic-correction solves. The radial comparison profile is still free, as are the polar corrections. See [the constrained calculation](https://github.com/Rogerhu12/math-research-public/blob/3521bf51da6747fb251bfd058b5a467f88c891ee/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/3521bf51da6747fb251bfd058b5a467f88c891ee/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48962828033, archive 16613433880 SHA-256 4fdf9a0fa2188f81a582734581a6838a4812d78fcb3503775d5f706b9eedc67f, local-0.npz SHA-256 50427110998375bb2584337586d34c62f669aedab7fe31d950d4a7f47d5e18cf. The denser grid with 490960 points per octant gives\n$$\n \\begin{array}{c|cc}\n  &\\text{after gap insertion}&\\text{after fit}\\\\\\hline\n  \\text{spectral peak}&.04850405&.04149524\\\\\n  \\text{RMS}&.01042973&.01095965\\\\\n  \\text{focal ratio}&2.829604&1.104593\\\\\n  \\text{radius}&1.49432072&1.49321896\n \\end{array}\n$$\nrounded up. The final two waist marks are 1.31772083 and .42082083. The gap is maintained to numerical tolerance, but the geometric margin is missing at $v=.380188572$, $\\phi=.041445813$. The fitting grid itself already shows a violation at a different station. This remains an unsuccessful single-position test of the proposed metric with a circle action.",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。",
+   "text": "[非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。",
    "op": "replace",
-   "old": "[整时全边界变化](results/R940-continuous-time-boundary-control-by-actual-changes-of-one-metric-on-a-small-interior-patch.md) 真正盘一小片上复根随时为单弧，则任满足三个平面闭合线性式的全时边法导方向均可用单一内部g改动的真实整时解以任意相对精度实现。缺统一步长与实外环。"
+   "old": "[非圆单物自由径规](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-radial-metric-solve-on-the-nonround-member-of-the-five-control-disks) 双速度和两极曲率皆放开，独谱1.370→.0471，焦1.050，腰差.88784不足。需加物理约束及独立动片。"
   },
   {
    "path": "open.md",
-   "text": "正宽回接要同时检查内带谱和外带焦。 [五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。",
    "op": "replace",
    "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-12 11:18:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿同g插时](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#inserting-two-times-in-the-frozen-five-pose-problem-with-free-pole-curvatures) 四次预测后两隙独网误.00253/.00291，焦和极端高度失守。改从邻姿短预测且锁实际进度。 ",
+   "text": "- 2026-12-12 11:18:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。 ",
    "op": "append",
    "old": null
   }
