@@ -53,7 +53,9 @@ I exponential(double d){
 }
 I ex(I x){return I(exponential(x.l).l,exponential(std::min(x.h,0.)).h);}
 
-#ifdef R940_CENTERED_SECOND_JET
+#if defined(R940_RAY_TIME_JET)
+#include "r940_spherical_time_slopes_and_their_two_angular_derivatives.hpp"
+#elif defined(R940_CENTERED_SECOND_JET)
 #include "r940_centered_angular_second_derivatives_for_the_geometric_ray_cover.hpp"
 #else
 struct J {
