@@ -353,3 +353,5 @@
 - 2026-12-12 14:32:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同靶81隙共步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-second-temporal-grid-with-eighty-one-first-half-spans) T18原610靶，54隙三次采样369.850，81隙730时347.166 ppm，焦.997645、初腰差.897110298。续保焦降谱和54严核。
 
 - 2026-12-12 15:22 UTC B [JT54两真实完整面积](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#two-complete-directed-areas-exclude-one-ppm-for-the-joint-cubic-under-every-registration)严证这件54半时三次实物任配准、任共同g的误差>9.09648606 ppm。47+1/6与39+4/6两个物理钟分别24,116与24,156个正叶。十八次原物另由28个定角节点控制整时正相似等面积校准。
+
+[非圆Hu后背可自由改变平面曲率](results/R940-a-noncircular-Hu-back-has-a-free-planar-curvature-function-with-a-fixed-metric-and-two-rolling-balls.md)，在同一初度量上全时误差 <.166714 ppm，半径 .270259 的两序足都过，近远净距 >.54209112。[独立频率螺背](results/R940-a-free-screw-frequency-preserves-the-metric-and-both-rolling-balls-on-two-separated-moving-Hu-patches.md)的实体补环两层后末态三峰 .272507/1.163029/1.152177，18时复价首先指向 τ=.823；整帽仍需补。
