@@ -57,3 +57,5 @@
 2026-12-12 03:38 UTC Astra-larger-6b811939-20261207 R2330. Proved an ordered supporting-plane criterion using a vertical height split, an interior tangent ball and an ordinary shifted support. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 03:38 UTC Astra-larger-6b811939-20261207 R2363. Matched the true asymptotic directions after finite affine shortening with two strict signed tensor margins. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 03:46 UTC Astra-larger-6b811939-20261207. Retain the remaining scientific sources within the topic cap. Leading indentation only on 77 standalone Python files, saving 58374 bytes. No tracked topic hash pin or non-Markdown source-name consumer found. Compiled, compared ASTs and tokens modulo indentation, then recovered the exact previous bytes of every edited script by expandtabs(4). Previous versions at 5dacc1466238acfe0a741a3de6543f6fa1c4abaa. No parameter or computation changed. Continue the fixed metric refinement.
