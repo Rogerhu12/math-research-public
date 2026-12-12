@@ -281,15 +281,27 @@ jobs:
                   if d>0:
                       x,y,kx,ky=[z/d for z in values]
                       if (x>0 or x<0) and (y>0 or y<0) and (kx>0 or kx<0) and (ky>0 or ky<0):
-                          orient=1 if x*y>0 else -1
-                          pa,pb=orient*kx/x**2,orient*ky/y**2
-                          out.append([str(l),str(h),limits(x),limits(y),limits(pa),limits(pb),limits(pa*pb)]);return
+                          orient=1 if (x>0)==(y>0) else -1
+                          def endpoints(z):
+                              assert z.is_finite()
+                              return [z.lower(),z.upper()]
+                          def signed_ratio(k,v):
+                              vals=[orient*o/(i*i) for o in endpoints(k) for i in endpoints(v)]
+                              assert all(z.is_finite() for z in vals)
+                              return [min(limits(z)[0] for z in vals),max(limits(z)[1] for z in vals)]
+                          pa,pb=signed_ratio(kx,x),signed_ratio(ky,y)
+                          kg=[ex(i)*ex(j) for i in pa for j in pb]
+                          K=[min(limits(z)[0] for z in kg),max(limits(z)[1] for z in kg)]
+                          allvals=[limits(x),limits(y),pa,pb,K]
+                          if all(math.isfinite(i) for r in allvals for i in r) and K[0]>0:
+                              out.append([str(l),str(h),*allvals]);return
                   if dep>=22:bad.append([str(l),str(h)]);return
                   kids=[split(z) for z in v];mid=(l+h)/2
                   for i,(u,w) in enumerate(((l,mid),(mid,h))):walk([k[i] for k in kids],u,w,dep+1)
               walk([controls(den),*map(controls,nums)],a,b,0);assert sum(Fraction(v[1])-Fraction(v[0]) for v in out+bad)==b-a
               summary=dict(pieces=len(out),unresolved=bad,bounds=[[min(r[k][0] for r in out),max(r[k][1] for r in out)] for k in range(2,7)] if out else [])
               dest=Path('pole-price-%d.json'%slab);dest.write_text(json.dumps(dict(slab=slab,summary=summary,rows=out),separators=(',',':'))+'\n')
+              assert not bad and all(math.isfinite(i) for bounds in summary['bounds'] for i in bounds)
               print('POLAR_TIME_PROOF',slab,json.dumps(summary,separators=(',',':')),hashlib.sha256(dest.read_bytes()).hexdigest(),flush=True)
           if __name__=='__main__':main(int(sys.argv[1]))
           THREEROOTS
