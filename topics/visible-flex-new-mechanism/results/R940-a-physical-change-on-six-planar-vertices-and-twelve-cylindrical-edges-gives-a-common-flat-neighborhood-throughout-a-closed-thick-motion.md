@@ -503,3 +503,23 @@ For the **same three specified initial widths**, a directed enclosure of the com
 This meets the preceding strict diameter threshold **2.9871634**. The margin in the diameter remains positive under sufficiently small mirror preparation. Applying the five corrections throughout this particular movie still requires a uniform tube for the actual 54-field precursor and outward-rounded bounds on its two moment changes for all times and all material points. The tabulated peak .99747541 for radius times curvature checks only the sampled local focal forms.
 
 Native run 48978377859, job 150645058214, artifact 16618789416, SHA-256 `5199a836754183e735fa25b1e4134c9dc3fe78ae3f11c9eae984406d5a257769`.
+
+### One specified terminal-volume witness on the whole 610 ppm motion
+
+The [eighteenth-degree physical sphere](./R940-one-polynomial-thick-sphere-motion-with-the-whole-material-and-time-error-below-610-ppm.md) satisfies the three mirror hypotheses throughout time, with initial diameter \(<2.98824\), reach \(\ge .298832\), and terminal exchange of the horizontal axes. On its unmodified initial body the areas of the two enclosed vertical sections satisfy
+\[
+  A_y=6.58291584862790493\ \mathbin{\pm}\ 10^{-16},\qquad
+  A_x=4.32599488191678951\ \mathbin{\pm}\ 10^{-16},
+ \qquad A_y-A_x>2.2569209667111 .
+\]
+Use the same arbitrarily small mirror-equivariant planar and cylindrical preparation on the two exchanged endpoint shapes before inserting any widths. Choose it sufficiently small to retain \(A_y-A_x>2.2569199\), tube .2988315, and the strict diameter allowance below. Insert the single fixed half-width \(w=(0,.00003,0)\) throughout time. The real initial diameter increases by at most .00006 besides the arbitrarily small preparation cost, giving \(D_0<2.988301\) and \(\operatorname{reach}\ge .2988315>D_0/10\). Central representatives of the two opposite \(x\)-axis labels retain their unexpanded \(x\) coordinates. The two actual endpoint intercepts differ by \(>.8971152410730\). Hence the complete corrected movie has at the terminal time
+\[
+ \delta_{\rm marked}>.3002091D_0,\qquad
+ |V_1-V_0|>.00013541519,\qquad
+ \delta_E>.0000033028>.0000011052D_0 .
+\]
+Indeed the volume difference is \(2w_y(A_y-A_x)\) in absolute value. Each endpoint, including its reflected preparation and the single insertion, lies in the ball of radius \(2.988301/2\): the initial and terminal **unexpanded** diameters agree, and the same insertion bound applies to both. The two-sided tube formula bounds each endpoint area by 40.025. For any rigid alignment with Hausdorff error at most .0001 the one-sided parallel-volume formula thus gives \(|V_1-V_0|<41\delta\). Larger errors already exceed the asserted lower bound. The positive-width registration and the regularization proved above give one smooth static glued reference with full-time, whole-surface relative spectral error below **610.001 ppm**. The initial tensor of the original unexpanded sphere and the reference of this single-width candidate are separate.
+
+The same physical computation evaluated the changed initial member of the [54-interval correction](https://github.com/Rogerhu12/math-research-public/commit/a9b28aad71be0e52e2cc4b5683ed147c899a9b34). Its true physical control increment is added after scaling the unperturbed position. The initial intercepts are \(1.35870360325031705\) and \(.46159106293042471\), each within \(10^{-16}\). Here \(A_y=6.58288875985738695\pm10^{-16}\), \(A_x=4.32795507764825392\pm10^{-16}\), and \(A_y-A_x>2.2549336822091\). Its own terminal exchange would give a single-width volume gain above .00013529602 before preparation. Full-motion tube and spectral estimates for the 610 ppm parent do not certify the changed trajectories.
+
+The calculation recovers the two true cubic angular endpoint coefficients from the pinned sparse physical packing, includes every old and new radial knot, evaluates the degree-five positions on each of the 53 resulting intervals by directed Bernstein interpolation, and integrates the degree-at-most-nine product \(4x\,z'\) exactly in that representation. Native run 48979816522, job 150649785419, artifact 16620096832, SHA-256 `a8a6318a8642f35ac92451c015fb0a59a23c1299110c767b4db613d63dfcdfa3`.
