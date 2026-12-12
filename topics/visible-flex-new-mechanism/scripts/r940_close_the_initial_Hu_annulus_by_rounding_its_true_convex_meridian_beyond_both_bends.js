@@ -95,6 +95,34 @@ function certifyLongHuLegs(g,profile,length,centerY,grid=4000){
  const terminalChord=scale(add(add(half,a),mul(rh,sn)),2),haus=div(sub(terminalChord,diameter),I(2));
  return {terminalChordLower:terminalChord[0],unmarkedHausdorffLower:haus[0],unmarkedNormalizedLower:div(haus,diameter)[0],length:length/1000,centerY:centerY/1000,diameterUpper:diameter[1],maximumCell:ws,markedHalfChordIncreaseLower:gain[0],normalizedMarkedLower:div(gain,diameter)[0],reachRelativeLower:div(R,diameter)[0],thetaEnd:t1};
 }
+function makeFullyRollingHuMovie(base,initial,ref,u,options={}){
+ const uniform=options.uniform??true,globalScale=options.similarity??false,M=2.827,c=1-u,k=base.elbow,e=ref.ext;
+ if(!(u>=0&&u<=1)||globalScale&&!uniform)throw Error('unsupported centerline or scaling clock');
+ const sigma=globalScale?Math.sqrt(M/(1+c*(M-1))):1;
+ const nodes=[.1834346424956498,.525532409916329,.7966664774136267,.9602898564975363],wt=[.362683783378362,.3137066458778873,.2223810344533745,.1012285362903763];
+ const integrate=(f,a,b)=>{let v=0;const m=(a+b)/2,h=(b-a)/2;for(let i=0;i<4;i++)v+=wt[i]*(f(m+h*nodes[i])+f(m-h*nodes[i]));return h*v;},sum=(x,y)=>x.map((a,i)=>a+y[i]),mul=(x,s)=>x.map(a=>a*s);
+ const rawCurv=s=>uniform?k*c:k*c/(1+u*Math.expm1(6*s)),rawSlope=s=>uniform?0:-6*rawCurv(s)*(1-rawCurv(s)/k);
+ const clock=s=>uniform?k*c*s:k*(s-Math.log1p(u*Math.expm1(6*s))/6);
+ const cache=new Map();
+ function curve(s){if(cache.has(s))return cache.get(s);const sg=Math.sign(s)||1,abs=Math.abs(s),d=Math.max(0,Math.min(1,(abs-.4)/e)),lo=Math.min(.4,abs)*sg,w=1-3*d*d+2*d*d*d,kw=x=>rawCurv(sg*(.4+x*e))*(1-3*x*x+2*x**3),ang=x=>clock(lo)+sg*e*integrate(kw,0,x);
+ const a=ang(d),T=[Math.cos(a),Math.sin(a),0],n=[-Math.sin(a),Math.cos(a),0];let X=[0,0,0];for(let i=0;i<4;i++){X[0]+=integrate(x=>Math.cos(clock(x)),lo*i/4,lo*(i+1)/4);X[1]+=integrate(x=>Math.sin(clock(x)),lo*i/4,lo*(i+1)/4);}X[0]+=sg*e*integrate(x=>Math.cos(ang(x)),0,d);X[1]+=sg*e*integrate(x=>Math.sin(ang(x)),0,d);
+ const s1=sg*Math.min(abs,.4+e),K=rawCurv(s1)*w,K1=rawSlope(s1)*w+rawCurv(s1)*sg*(-6*d+6*d*d)/e;
+ const data={X,T,n,K,K1,a};cache.set(s,data);return data;}
+ function tube(s,p,sg){const o=curve(s),hv=(x,z)=>[o.n[0]*x,o.n[1]*x,z],J=1-o.K*p.x;
+ return [sum(o.X,hv(p.x,p.z)),mul(o.T,sg*J),hv(p.x1,p.z1),sum(mul(o.T,-o.K1*p.x),mul(o.n,o.K*J)),mul(o.T,-sg*o.K*p.x1),hv(p.x2,p.z2)].map(x=>mul(x,sigma));}
+ const open={at(v){const m=initial(v);return {at(s){return tube(s,m,1);}};}};
+ const caps=[-1,1].map(side=>{const end=curve(side*(.4+e)),old=ref.frame(side,e),angle=end.a-Math.atan2(old.T[1],old.T[0]),co=Math.cos(angle),si=Math.sin(angle),R=x=>[co*x[0]-si*x[1],si*x[0]+co*x[1],x[2]],point=x=>mul(sum(end.X,R(x.map((v,k)=>v-old.X[k]))),sigma);
+ return {side,axis:end.T.map(x=>x*side),disk(f,v){return point(ref.disk(side,f,v));},
+  at(v){const p=initial(v);return {at(q){if(q<=e)return tube(side*(.4+q),p,side);
+    return ref.cap(side,q,v).map((j,i)=>i?mul(R(j),sigma):point(j));}};}};
+ });
+ return {open,caps,curve,sigma,ref};}
+function certifyWholeRollingMotion(){
+ const g=geometry(100,0,true),initial=parent.certify(),tube=certifyHuClosedInitialCaps(g,profile,initial),macros=certifyLongHuLegs(g,profile,940,690,4000),p=profile(g,4000,4,10,97,true),M=g.Q(2827,1000);
+ if(p.J[p.J.length-1][1]>=M[0])throw Error('the initial longitudinal length exceeds the metric envelope');
+ const error=g.div(g.sub(M,g.one),g.add(M,g.one)),factor=g.root(M),chord=g.mul(factor,g.I(macros.terminalChordLower)),haus=g.div(g.sub(chord,g.I(macros.diameterUpper)),g.I(2));
+ return {tube,macros,maximumLongitudinalFactor:p.J[p.J.length-1][1],scaleSquaredAtTerminal:M,spectralUpper:error[1],scaledTerminalChordLower:chord[0],scaledHausdorffNormalizedLower:g.div(haus,g.I(macros.diameterUpper))[0],scaledMaterialNormalizedLower:g.div(g.add(g.I(macros.markedHalfChordIncreaseLower),g.div(g.mul(g.sub(factor,g.one),g.I(macros.terminalChordLower)),g.I(2))),g.I(macros.diameterUpper))[0]};
+}
 function proveClosedInitial(){return certifyHuClosedInitialCaps(geometry(100,0,true),profile,parent.certify());}
 module.exports={certifyHuClosedInitialCaps,proveClosedInitial,makeClosedHuReference,transportClosedHuEnds,priceHuCompleteClosedSkin};
 function actualClosed(t,data,capSettings){
@@ -108,9 +136,12 @@ function actualClosed(t,data,capSettings){
  const initialCaps=transportClosedHuEnds(P.base,ref,old,old,capSettings),movingCaps=transportClosedHuEnds(Q.base,ref,old,now,{...capSettings,opening:Math.min(1,t/.8)});
  return {ref,old,now,initialCaps,movingCaps,base:P.base};
 }
-module.exports.actualClosed=actualClosed;
+module.exports.actualClosed=actualClosed;module.exports.makeFullyRollingHuMovie=makeFullyRollingHuMovie;module.exports.certifyWholeRollingMotion=certifyWholeRollingMotion;
 if(require.main===module){
- if(process.argv[2]==='--long-legs'){const g=geometry(100,0,true);console.log(JSON.stringify(certifyLongHuLegs(g,profile,940,690,4000)));}
+ if(process.argv[2]==='--complete-proof')console.log(JSON.stringify(certifyWholeRollingMotion()));
+ else if(process.argv[2]==='--complete-world'){
+ const base=parent.actual(0),ref=makeClosedHuReference(base.base,base.clipped,768,.94),u=Number(process.argv[3]??1),a=makeFullyRollingHuMovie(base.base,base.clipped,ref,0),b=makeFullyRollingHuMovie(base.base,base.clipped,ref,u,{uniform:true,similarity:process.argv[4]!=='unscaled'});console.log(JSON.stringify(priceHuCompleteClosedSkin(base.base,a.open,b.open,a.caps,b.caps,{end:ref.end,radial:71,longitudinal:11,capRings:26,capAngles:43})));
+ }else if(process.argv[2]==='--long-legs'){const g=geometry(100,0,true);console.log(JSON.stringify(certifyLongHuLegs(g,profile,940,690,4000)));}
  else if(process.argv[2]==='--world'||process.argv[2]==='--long-world'){
   const data=require('../computations/20261212-the-repositioned-Hu-shoulders-and-both-rounded-polar-disks.json'),t=Number(process.argv[3]??.8),settings=process.argv[2]==='--long-world'?{reflectionWidth:Number(process.argv[4]??.039),cut:.42,leg:.94,followNear:true}:{reflectionWidth:Number(process.argv[4]??.145),cut:.42};
   const s=actualClosed(t,data,settings);console.log(JSON.stringify(priceHuCompleteClosedSkin(s.base,s.old,s.now,s.initialCaps,s.movingCaps,{end:s.ref.end,radial:71,longitudinal:11,capRings:settings.leg?26:14,capAngles:43})));
