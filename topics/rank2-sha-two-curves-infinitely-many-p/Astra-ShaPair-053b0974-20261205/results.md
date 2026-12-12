@@ -205,3 +205,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.699.** [One split torus coordinate compares with the complete quaternion product, including singular Frobenius](results/R57-699.md). 去掉R697对局部扭点的排除。四元数乘积的阶在各大研究素数处等于高斯 Frobenius 差的正环面坐标阶扣去通常主部半长后截断，原始矩对应两坐标阶的最小公倍数。
 
 - **R57.700.** [The order law without any local sieve on the split ray](results/R57-700.md). 在整条分裂射线上，用两个互斥的标量同余深度和独立的二阶行列式给出两行各素数的联合阶分布。给定通常主部半长后，完整乘积阶指数仍有显式几何尾。
+
+- **R57.701.** [A single profinite exponent on the fixed split torus point, with equality of values](results/R57-701.md). 固定每行一个指数，集外每个分量的赋值等于原通常主部半长。全射线四元数乘积在有限域中等于固定半阿贝尔点正坐标的该次幂，精确到值，无随辅助素数而变的单位或正负号。
