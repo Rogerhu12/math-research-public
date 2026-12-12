@@ -297,3 +297,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.745.** [The full pole fields of the period equations and a one-orbit trace at the research prime](results/R57-745.md). 两条原方程的公共极点各圈只有一个全分歧轨道，已算清不同理想及两类幂迹误差。大惰性 p 的原首项只需第一圈 p(p+1) 次域的一个整迹，二次长度前缀只需头两圈。
 
 - **R57.746.** [The pole orbits are cyclic CM quotients and give commuting Hecke traces with jets](results/R57-746.md). 第 h 圈极点恰为循环 p^(2h) 阶同源商，标记正规化后前 h 圈的两种迹就是同一权一 Hecke 和的点值与一阶导数。给出全部阶的误差及无碰撞范围 p>4Q² 内的跨素数交换同余。
+
+- **R57.747.** [The denominator of all minors of the two period equations](results/R57-747.md). 对全部阶数的子式给出统一分母估计。两行合用时全部子式的最小公分母对数为 N²/3+o(N²)，主项和单行一样，大分裂处还能精确算出首系数的最小赋值。
