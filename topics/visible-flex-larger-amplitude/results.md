@@ -49,3 +49,5 @@
 - [R2490](results/R2490-projected-shared-shape-cost-and-finite-nonlinear-replay.md) 共享投影估计 .128612→.070324 ppb，但两档实际末时峰升到 3.328040 和 .707508 ppb。
 
 - [R2523](results/R2523-positive-spatial-gain-for-continuous-time-and-every-material-covector.md) 三段端点的全方向分离和时间 408 次上界给出空间 1/1632 阶、整段时间和整射影圈的局部估计。
+
+- [R2530](results/R2530-two-synchronous-radial-and-angular-refinements-of-the-complete-physical-spheres.md) R2426 第 2 组同一初面 13 个整面峰全部下降，最坏从 .2568 降至 .079495 ppb，.622 腰部和后期盘内仍需改善。
