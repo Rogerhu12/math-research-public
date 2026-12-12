@@ -372,3 +372,5 @@
 - [整时三镜十二边的定宽共同邻域](results/R940-three-reflection-mirrors-give-one-marked-neighborhood-of-certified-width-on-an-entire-thick-sphere-movie.md)包含六个真顶点与四个腰标。对自由平靶半宽 .000070 内严低于 .935 ppm，改与本物初度量比较可取半宽 .000050、误低于 .982 ppm。八个余盘面待接。
 
 - R940 已证明 [118真极盘整时控制](results/R940-exact-finite-boundary-observations-on-the-two-actual-isometric-caps-of-the-118-interval-motion.md) 原混合靶上取严格单调极两喷；两极盘同g精确，改任意小内片共同g可同时指定任意有限边点及时刻的小法导。整球914 ppm、管≥.29872、双宏保留。待外环精确及统一步长。
+
+- [六顶平片、十二柱带和精确的共同度量](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md)。在实际三镜闭球中任意小地改动位置和一喷，保全部严格几何界及原弧长；包含六顶点和十二边的开集全时精确等距。尚余八面。
