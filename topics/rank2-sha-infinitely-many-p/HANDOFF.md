@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：ac782f4456356c02d960b2cd1802ab002ff2398f
+最近读过的提交：b7a58fee8dd948c83a59962350b9eb6fe23d959d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2548：A fixed-Jacobian local-global theorem for twisted elliptic normal curves with one extra place
-
-任意固定 $E/\mathbf Q$ 含 CM，$n$ 仅含充分大素因子，度 $n$ 的中心单代数中有指定 Jac 的扭椭圆正规曲线当且仅当每处 $\operatorname{ord}[A]_v\mid\exp(E(\mathbf Q_v)/n)$。给一个共同辅助素的逼近及完整常数核、指数。[完整证明](results/R2548-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md)。
-
 ### R2549：Two ordinary Hermite moments force new independent rotation primes and infinitely many natural boundaries
 
 在密度 $1/32$ 的正二次扭种子 $p$，真普通二次矩 $Z_p$ 满足 $0\le v_p Z_p\le1$。用连通阶 $p$ 扭点的等度传输、共用纤维及全分歧得上界。$s=(p-1)/2$ 时 $(3\Omega^s h_s-\Omega^{3s}h_{3s})/2$ 模 $p^2$ 即此非零矩。故前缀至 $3s$ 必有一枚方向在 $p$ 收缩或为非平方。单个相容解的活动角范数平方类秩无穷，并有无限线性独立输入的每个非零有限组合都以单位圆为自然边界。[完整证明](results/R2549-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md)。
+
+### R2550：One integral Heegner derivative realizing every rational point direction at all known ordinary study primes below thirty thousand
+
+秩二曲线 $y^2=x^3-17x$ 上，三万以下全部好普通 $p$ 共用一个 $F$、一个真环类导子 $q$ 及生成元。给定深度 $A_p>g_p$ 和本原方向 $u_p$，正密度 $q$ 使 $v_p(q+1)=A_p$ 且完整 $Y_q\equiv B u_p\bmod p^{A_p}$，固定 $B=\prod p^{g_p}$。外处可预选以忠实读取整个正平面，真轨道秩至少 $\sum(p^{A_p-g_p}-1)$。[完整证明](results/R2550-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md)。

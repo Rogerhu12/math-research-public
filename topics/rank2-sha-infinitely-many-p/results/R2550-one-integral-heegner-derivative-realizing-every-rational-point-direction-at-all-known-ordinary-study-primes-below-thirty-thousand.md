@@ -1,0 +1,102 @@
+# R2550 — One integral Heegner derivative realizing every rational point direction at all known ordinary study primes below thirty thousand
+
+**状态：已证明（本文明确陈述的中间结论）；主目标尚未完成。**
+
+完整原稿见 [来源笔记](../notes/2026-12-12-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md)。以下保留全部证明正文。
+
+# One integral Heegner derivative realizing every rational point direction at all known ordinary study primes below thirty thousand
+
+Let $E:y^2=x^3-17x$, $K=\mathbf Q(i)$, and let $\mathcal P$ consist of all primes $p<30000$ with $p\equiv1\bmod4$ and $p\ne17$. These primes can be used **all at once**. Write $M$ for the free abelian group $E(\mathbf Q)/E(\mathbf Q)_{\rm tors}$ of rank two. Fix a modular parametrization sending infinity to zero and compatible Heegner points for this parametrization.
+
+There is one imaginary quadratic field $F$, and there are fixed integers $g_p\ge0$ and $B=\prod_{p\in\mathcal P}p^{g_p}$, with the following property. Give each $p$ an arbitrarily large precision $A_p>g_p$ and a vector $u_p\in M/p^{A_p}$ primitive modulo $p$. Put $m=\prod_pp^{A_p}$. A positive density of rational primes $q$ are inert in both $K,F$ and have $v_p(q+1)=A_p$ for every $p$. For each of these $q$ one can mark a **single** generator $\sigma$ of $\mathrm{Gal}(F[q]/F[1])$ so that its complete integral derivative
+$$
+ Y_q(\sigma)=\sum_{\tau\in\mathrm{Cl}(\mathcal O_F)}
+         \widetilde\tau\sum_{j=0}^{q} j\sigma^jP[q]\ \in E(F[q])
+$$
+satisfies, at every $p$ simultaneously,
+$$
+                 Y_q(\sigma)\equiv B u_p\pmod {p^{A_p}E(F[q])}.                  \tag{1}
+$$
+The torsion in defining the rational lifts of the $u_p$ is prime to $m$. In particular, for **any fixed primitive rational point** $U$ modulo torsion, the same point $BU$ works at every choice of the depths:
+$$
+                        Y_q(\sigma)-BU\in mE(F[q]).                              \tag{2}
+$$
+The depths, directions and good primes to avoid are independent input parameters. The density assertion is for each fixed finite input, with no uniform lower density in those parameters.
+
+For any prior choice of fixed $J_p\ge g_p+1$, there is also one fixed good rational prime $\lambda$ inert in $F$ and split in $K$ such that simultaneous reduction induces isomorphisms
+$$
+       M/p^{J_p} \ \xrightarrow{\ \sim\ }\ E(\mathbf F_{\lambda^2})/
+                         p^{J_p}E(\mathbf F_{\lambda^2}),\qquad p\in\mathcal P. \tag{3}
+$$
+It can be chosen before all the $q$, directions and $A_p\ge J_p$. Every prime of $F[q]$ over $\lambda$ has this same residue field. Thus (3) reads the reductions of the actual points in (1), including their directions to precision $J_p-g_p$.
+
+Finally the characteristic-zero rank of the rational span of the $\mathrm{Gal}(F[q]/F)$-orbit of **the one point** $P[q]$ is at least
+$$
+                         \sum_{p\in\mathcal P}(p^{A_p-g_p}-1).                   \tag{4}
+$$
+For each $p$ at most $g_p$ relative inertia orders $p^j$, $1\le j\le A_p$, can be absent among the pure $p$-power characters with nonzero Heegner projection. Each such supported character of nontrivial inertia has exact conductor $q$ and nonzero central derivative $L'(E/F,\chi,1)$.
+
+## Fixed quadratic input and the least divisibility of a genuine single derivative
+
+Coates, Liang and Sujatha, [The Tate-Shafarevich group for elliptic curves with complex multiplication II, Theorem 1.3](https://arxiv.org/pdf/1005.4206), prove $\Sha(E/\mathbf Q)[p^\infty]=0$ throughout the displayed finite set. Their curve is $E_2$, with no exception among its good split primes in that range. Use [Bump, Friedberg and Hoffstein, introduction, main theorem (i)](https://wstein.org/papers/bib/bump-friedberg-hoffstein-nonvanishing.pdf) with the finite list containing all of $\mathcal P$ and $2,17$. As in [the original one-prime criterion](../notes/2026-11-12-one-prime-heegner-class-and-explicit-points.md), the root number of $E$ is positive. We obtain an imaginary quadratic $F$ split at all these primes with $L'(E^F,1)\ne0$. Its discriminant is odd, different from $-3,-4$, and it differs from $K$. The negative part of $E(F)$ has rank one and its usual primary groups are finite by Gross–Zagier and Kolyvagin. Fix a generator $R$ modulo torsion on the twist and view it as an anti-invariant point in $E(F)$. The image is primitive at every odd $p$ since quadratic descent is an isomorphism away from two.
+
+For $d$ a Kolyvagin prime for $p$ inert in $F$, use $M_p(d)=\min(v_p(d+1),v_p(a_d(E)))$, with $v_p(0)=+\infty$. Write $x_{d,p}$ for the **raw** Kummer descent of the complete derivative over $F[d]$ at this depth. The signed usual Selmer coranks over $F$ are $(2,1)$. [Burungale, Castella, Grossi and Skinner, Theorem A and Corollary A](https://web.math.ucsb.edu/~castella/Kolyvagin.pdf) give least nonzero Kolyvagin support one, for each $p$. The two CM lines at $p$ carry different inertia characters, and complex conjugation switches them, giving residual irreducibility over $\mathbf Q$. The original one-prime criterion explains the invertible raw-to-normalized comparison and the positive sign of $x_{d,p}$. The base trace from $F[1]$ is torsion by Gross–Zagier, since $L'(E/F,1)=0$. Its $p$-Kummer class vanishes. The finite–transverse relation at $d$ makes the raw single-conductor class **strict at $d$**, and it is usual elsewhere. This holds at full depth. The local relation below is also valid for products rather than just single conductors. Indeed $F[n]/\mathbf Q$ is unramified at $p$ and at $2$ for the odd conductors used here. The inertia action at $p$ fixes only one CM line and $K$ is ramified at two, so $G_{F[n]}$ still exchanges the CM lines. Consequently $E(F[n])[p]=0$, as needed for unique descent. The auxiliary primes of a single-prime seed cannot equal two since $p\ge5$.
+
+Since $\Sha(E/\mathbf Q)[p^\infty]=0$, every $x_{d,p}$ is represented by an element of $M/p^{M_p(d)}$, via its positive descent. Choose $g_p$ to be the **least content valuation of any nonzero such vector**, over true single-prime seeds. This exists by the preceding nonvanishing, and measuring it is independent of the cyclic generator: replacement by the $w$th power multiplies the derivative modulo $p^{M_p(d)}$ by $w^{-1}$. Choose a seed $d_p$ attaining it, and henceforth retain the reduction to $k_p=g_p+1$. Its content is exactly $g_p$. Reduction in depth commutes with the raw descent by Kummer functoriality. The seeds $d_p$ need not coincide. The numbers $g_p$ are defined intrinsically and the proof does not compute them or assume that they vanish.
+
+## Simultaneously prescribing the positive and negative point rows
+
+Put $C=KF$ and let $c$ be actual complex conjugation. Over $C$, the $p^h$ representation splits into its two CM characters and its image is the full diagonal Cartan. At the two primes of $K$ above $p$ the ordinary inertia images contain respectively $(\mathbf Z/p^h)^\times$ on the first and second axis, trivially on the other axis. Here $p$ splits completely in $C$. On inertia the formal CM character is cyclotomic, since the other character is unramified and their product is cyclotomic. Use a $\mathbf Z$-basis $P_1,P_2$ of $M$, with arbitrary rational representatives, and the point $R$ above. Their span $W$ in $E(F)$ modulo torsion is of index prime to every $p\in\mathcal P$ by the two idempotents for $F/\mathbf Q$.
+
+At each $p$, fix any $h\ge a\ge1$, and adjoin $E[p^h]$ and the $p^a$-divisors of all three points to $C$. Over $C(E[p^h])$ the translation image is the whole
+$$
+                      \mathrm{Hom}(W/p^a,E[p^a]).                                \tag{5}
+$$
+Indeed restriction of $W/p^a$ to the Kummer cohomology over $C$ is injective by the prime-to-$p$ quadratic degree and Kummer. Restriction onward to the torsion field stays injective by inflation–restriction and the central scalar $-1$ in the Cartan (Sah's lemma). Projecting this last restriction to either one CM line is still injective on $W/p^a$: an element fixing $F$ and exchanging the CM lines fixes each of the three point classes and preserves the torsion field over $C$. Thus vanishing in one projected cohomology implies vanishing in both. The annihilator of the image of each projected row in $W/p^a$ is zero, so finite perfect duality makes the row image the full dual. A Cartan element acting by $(2,1)$ separates the two coordinates in the translation subgroup. This proves (5).
+
+The extensions just used for the different $p$ are jointly linearly disjoint over $C$. For one $p$ the normal subgroup generated by all inertia at $p$ surjects onto the whole Cartan by the two local axes. Its commutators with the translation subgroup then contain both translation coordinates, using lifts of the two Cartan elements scaling one axis by two. It is therefore the entire Galois group. All the other extensions are unramified at $p$, since their coefficients have good reduction there and division of integral points by integers prime to $p$ is étale. The same holds for the compositum of any selection of the others. This proves joint disjointness by induction. Each extension is normal over $\mathbf Q$ since the torsion data and the three point classes are stable (the negative point changes sign). This is the point-row specialization of [the simultaneous full Selmer evaluation argument](../notes/2026-12-12-full-selmer-evaluation-rows-at-new-ordinary-study-primes-on-the-same-auxiliary-primes-as-complete-heegner-witnesses.md).
+
+Prescribe any positive row $M/p^{A_p}\to\mathbf Z/p^{A_p}$ and the value of a negative row on $R$ at each $p$. There are a positive density of $q$ inert in $K,F$, with $v_p(q+1)=A_p$, realizing all the rows up to choices of place and generators of the two local lines. Use $a=A_p$, $h=A_p+1$ in (5). In the coset of $c$ prescribe $(1,1-p^{A_p})c$ on the two $p^h$ torsion coordinates. This is $c$ at depth $A_p$ and has determinant $-1+p^{A_p}$ at the next depth. The simultaneous lift exists by the full Cartans and joint disjointness. For a lift $g$, the finite evaluation of an $\epsilon$-signed point at the inert prime over $q$ is read at $g^2$ and belongs to the $\epsilon$-eigenline of $c$ at depth $a$. On changing $g$ to $t g$ by a translation, its change is
+$$
+                               (1+\epsilon c)t(P).
+$$
+This follows by multiplying $tg\,tg=t(gtg^{-1})g^2$ where evaluations are taken on the torsion kernel. That the initial evaluation already belongs to the indicated eigenline follows by conjugating $g^2$ by $g$, or directly from signed Kummer covariance; at this depth $g^2$ is trivial on the coefficients. Since $2$ is invertible, (5) reaches every desired row. Chebotarev proves the assertion, after removing any finite exceptional set; conjugating a Frobenius representative merely changes the simultaneous choice of local identifications. In particular $a_q(E)=0$ by inertia of $q$ in the CM field, so the Kolyvagin depth at $q$ is exactly $A_p$.
+
+For the probe in (3) take an element above the automorphism of $C$ fixing $K$ and acting nontrivially on $F$, and prescribe **identity** on each $E[p^{J_p}]$. This is compatible: start with any lift of that automorphism and correct its two diagonal entries by the full Cartan over $C$, independently for each $p$. On the two rational points the change in finite evaluation at its square is now $2t(P_i)$ in the entire $E[p^{J_p}]$. Choose the resulting two vectors to be a basis at every $p$. Good reduction away from $p$ identifies finite point cohomology with the reduced group modulo $p^{J_p}$, and evaluation at squared Frobenius identifies it with $E[p^{J_p}]$. This proves (3) by Chebotarev. For any $q\ne\lambda$, the inert prime $(\lambda)$ is principal with rational integer generator, hence splits completely in $F[q]/F$ by the ring class reciprocity law. This proves the claimed uniform residue field.
+
+## Two moves of the conductor and the common integral marking
+
+We use the following consequence of global reciprocity. Fix one $p$, and work at a depth $k\le M_p(d),M_p(q)$ for distinct Kolyvagin primes $d,q$. Suppose the finite evaluation at $q$ of $x_{d,p}$ is nonzero, that $q$ has the Frobenius of the preceding prescription modulo $p^k$, and that the negative point $R$ has primitive finite evaluation there. Then
+$$
+                            x_{q,p}\bmod p^k\ne0.                                  \tag{6}
+$$
+Indeed apply the global Tate sum to the raw two-conductor class $x_{dq,p}$ at depth $k$ and to the ordinary Kummer class of $R$. Away from $d,q$ both classes are in the usual self-orthogonal local point condition; at bad primes the curve has only additive reduction at $2,17$, whose local component orders are prime to $p\ge5$, and $F$ is split there. At $q$ the two-conductor class is transverse. By [Howard, Proposition 1.7.4 and Lemma 1.7.3](https://arxiv.org/pdf/1202.6340), its value on a tame generator is an invertible linear transformation of the finite evaluation of $x_{d,p}$. This transformation commutes with rational Frobenius, by its construction from reduction, projection to $p$-power torsion and $p^{-M_p(q)}(a_q-(q+1)\mathrm{Fr}_q)$. The finite Kummer identification through squared Frobenius also commutes with rational Frobenius. These maps at full depth descend to the smaller $k$. Thus the transverse value lies on the positive torsion line and is nonzero. The finite value of $R$ lies on the opposite torsion line and generates it. The finite–singular Tate pairing on these two lines is perfect: under Frobenius and a tame-generator evaluation it is the Weil pairing up to the unit from the choice of generators. Indeed the two lines are a basis of the two-dimensional torsion module, and the finite and singular components pair perfectly. The contribution at $q$ is therefore nonzero even when the first value is nonprimitive. If $x_{q,p}$ reduced to zero at depth $k$, the transverse–finite relation at $d$ would make the transverse localization of $x_{dq,p}$ there zero, contradicting the global sum. This proves (6). The sign convention for the singular *class* includes the action on tame inertia; here the comparison uses its actual torsion value. This also explains the pairing with a negative finite point. The [one-study-prime transport argument](../notes/2026-12-07-from-an-original-second-heegner-value-to-a-positive-density-of-first-derivatives.md) uses the same reciprocity principle.
+
+At each $p$ select an intermediate line modulo $p$ different from both the primitive direction of $p^{-g_p}x_{d_p,p}\bmod p$ and the reduction of the target line generated by $u_p$. The two excluded lines leave a choice. At depths $k_p$ choose a common auxiliary prime $q_1$ with a surjective positive row whose kernel lifts this intermediate line and with primitive negative evaluation. Exclude every $d_p$. The finite evaluation of $x_{d_p,p}$ is nonzero at $q_1$ by the choice of row. By (6), $x_{q_1,p}\bmod p^{k_p}$ is nonzero. Strictness at $q_1$ puts this rational vector in the prescribed kernel, and minimality of $g_p$ gives its content $g_p$. Its primitive direction therefore reduces to the chosen intermediate line.
+
+Now use depths $A_p$ and choose a common new $q$ with positive row surjective, with exact kernel $(\mathbf Z/p^{A_p})u_p$, and with negative evaluation primitive at every $p$. A positive density of $q$ meet these conditions. Reduction of this row to $k_p$ detects $x_{q_1,p}$ by the two distinct lines. A second application of (6), to $q_1,q$, keeps $x_{q,p}$ nonzero at depth $k_p$. Strictness at $q$ at its full depth $A_p$ then implies
+$$
+                      x_{q,p}= b_p u_p,\qquad v_p(b_p)=g_p.                      \tag{7}
+$$
+Here the lower bound for the valuation again uses minimality over all the original single-prime seeds. This step uses the vanishing of the **whole usual** $\Sha(E/\mathbf Q)[p^\infty]$ from Coates–Liang–Sujatha to place the full-depth class in $M/p^{A_p}$. Merely knowing the signed coranks would not justify that inference.
+
+Start with any one generator of the cyclic relative group of order $q+1$. If $w$ is prime to $q+1$, reindexing the coefficients gives
+$$
+               D(\sigma^w)\equiv w^{-1}D(\sigma)
+                          \pmod{(q+1)\mathbf Z[\langle\sigma\rangle]}.
+$$
+Choose $w$ modulo each $p^{A_p-g_p}$ to make $w^{-1}b_p=B\bmod p^{A_p}$; equivalently use the quotient of the units $b_p/p^{g_p}$ and $B/p^{g_p}$. These residues are units, and one can also take $w\equiv1$ at all other prime divisors of $q+1$. The Chinese remainder theorem produces a single integer prime to $q+1$. This one marking makes (7) equal $Bu_p$ at every $p$. Restricting to $F[q]$ and using Kummer injectivity gives (1). The result modulo each $p^{A_p}$ is independent of the chosen Hilbert coset lifts by $(\sigma-1)D=(q+1)-N$ and the norm relation $NP[q]=a_qP[1]=0$. Finally the intersection of the coprime multiple subgroups of an abelian group is their product multiple subgroup. This gives (2).
+
+## Character support of the single orbit
+
+Here are the single-inertia details behind (4), for comparison with [the two-inertia orbit theorem](../notes/2026-12-12-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md). Fix $p$ and write the full abelian ring class group as $H\times C'$, with $H$ its $p$-Sylow subgroup. In the $p$-adically completed torsion-free point lattice let $P_0=e_{C'}P[q]$ with $e_{C'}$ the averaging idempotent. Let $I=\langle s\rangle\subset H$ be the projection of the relative inertia, $s$ the projection of the chosen generator, and $n=|I|=p^{A_p}$. The full norm of $P[q]$ vanishes. The prime-to-$p$ inertia order is a unit, hence $N_IP_0=0$.
+
+Modulo $p^{k_p}$ the full $Y_q$ is invariant under the full ring class group, by its construction and the norm identity. Therefore averaging it over $C'$ does not change its class. On collecting exponents modulo $n$, the relative derivative applied to $P_0$ becomes exactly $((q+1)/n)D_n(s)P_0$, where $D_n(s)=\sum_{i=0}^{n-1}is^i$; the extra constant multiple of $N_I$ kills $P_0$. The remaining Hilbert translations are integral group-ring operators. In particular if $D_n(s)P_0$ is in $p^{k_p}$ times the completed point lattice, then $Y_q$ is zero in that lattice modulo $p^{k_p}$. This is impossible by (1) and its nonzero descended Kummer class, as restriction to $F[q]$ is injective by $E(F[q])[p]=0$.
+
+On the rational cyclic orbit $\mathbf Q_p[H]P_0$ there is no trivial inertia component. Let $S\subset\{1,\dots,A_p\}$ be the actual inertia order exponents of the surviving characters. Put $f(X)=\prod_{j\in S}\Phi_{p^j}(X)$ and $h(X)=(f(X)-f(1))/(X-1)$. We have $f(s)=0$, $f(1)=p^{|S|}$, and $(s-1)D_n(s)=n$ on this orbit. Since $s-1$ is invertible there,
+$$
+                  D_n(s)P_0=-p^{A_p-|S|}h(s)P_0 .
+$$
+Thus $A_p-|S|<k_p$, as asserted. A character for each different $j\in S$ gives, under rational conjugation, at least $\varphi(p^j)$ different characters, all with that inertia order. Indeed its full character field contains a primitive $p^j$th root of unity. The lower bound for this $p$ is minimized by the smallest $A_p-g_p$ exponents and is $p^{A_p-g_p}-1$. Different primes here use pure prime-power characters extended trivially across $C'$, so their nontrivial orbits are disjoint even in the same characteristic-zero representation. This gives (4). The character Gross–Zagier formula applies at exact conductor $q$, prime to the discriminant and the split parametrization level; see [Cai, Shu and Tian, Theorem 1.1](https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf).
+
+[Earlier work on several prime divisors of one Heegner denominator](../notes/2026-12-10-independent-prime-divisors-of-the-same-integral-heegner-orbit-denominator.md) treats a different curve, split auxiliary conductors, and an alternating scalar whose nonzero prime support is an input to the distribution law. The present statement starts with the unconditional finite ordinary range on the minus-seventeen curve, moves the exact local kernels twice while keeping the same conductor across study primes, and obtains the actual global point congruences (1)–(2) in every direction. The finite set of distinct study primes in the theorem is the one supplied by the Coates–Liang–Sujatha result. Arbitrarily high powers of those primes and arbitrarily many conductor primes $q$ have not enlarged that finite set.
