@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters**](results/R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters.md) 已证明。所有实际 λ_r 同时由两个固定的可分二元三次型表示，一个可约，另一个不可约且分裂域恰为原二挠域。等式定义同一光滑三次曲面，系数高度 ≪1+log N_E，曲面有有理 Eckardt 点，其切平面截出三条共轭直线。
+
 - [**R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks**](results/R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks.md) 已证明。每个全异标记的两图比值在 K 分裂而二挠为对换时都是单位，普通及超奇异均成立。用固定椭圆投影与其共轭的提升深度相等，并用特征向量排除交换两平面上同时奇。加权族全高度的半次幂秩只余 F 全分裂和负号对换两类。
 
 - [**R2119-all-distinct-mark-rank-in-the-binary-standard-representation**](results/R2119-all-distinct-mark-rank-in-the-binary-standard-representation.md) 已证明。用全异标记中指定二挠标签所在的坐标赋权 (1,2,−3)。在 F 的赋值向量上任意高度保留 M p^{−o(1)} 的秩，完全排除含三循环的分解群。有限处只须固定一个覆盖至少三分之一质量的环面标签；无穷处原行列式只乘非零整数。

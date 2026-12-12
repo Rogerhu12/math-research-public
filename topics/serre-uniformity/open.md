@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters**](results/R2119-one-cubic-surface-of-small-height-for-both-actual-mordell-twist-parameters.md) 已证明。所有实际 λ_r 同时由两个固定的可分二元三次型表示，一个可约，另一个不可约且分裂域恰为原二挠域。等式定义同一光滑三次曲面，系数高度 ≪1+log N_E，曲面有有理 Eckardt 点，其切平面截出三条共轭直线。
+
+同一三次曲面仍有二维变化空间。需利用模来源约束其中的特定有理点，不可由光滑或系数小直接推断有限性。 比较三次曲面的有理投影、伴随点的二覆盖与原始 theta 商所给的固定高次幂。
+
 [**R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks**](results/R2119-excluding-every-positive-sign-transposition-for-individual-odd-all-distinct-marks.md) 已证明。每个全异标记的两图比值在 K 分裂而二挠为对换时都是单位，普通及超奇异均成立。用固定椭圆投影与其共轭的提升深度相等，并用特征向量排除交换两平面上同时奇。加权族全高度的半次幂秩只余 F 全分裂和负号对换两类。
 
 负号对换仍可能是光滑超椭圆点，不能只靠控制乘积约化删去。两种分解群都要求实际标记消失。 分类负号对换的惯性和 Frobenius，考察多标记关系能否把消失限制到全分裂处。
