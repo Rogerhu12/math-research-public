@@ -687,8 +687,10 @@ def joint_contact_step(jets,model,errors,jac,c,options):
         deriv=2*dot(direction[ix,iy],donors[:,1,ix,iy]*f[None,:,None]+donors[:,2,ix,iy]*t[None,:,None])
         rows.extend(sign*size*deriv.T/tol[0]);rhs.extend(-violation[ix,iy]/tol[0])
     constraints(cs,sn,1);constraints(-sn,cs,-1)
-    for s in (-1,1):
-        rows.extend(s*size*jac/np.asarray(tol[1:])[:,None]);rhs.extend(-s*errors/np.asarray(tol[1:]))
+    fixed=options.get('constrained_moment_archive')
+    if not fixed:
+        for s in (-1,1):
+            rows.extend(s*size*jac/np.asarray(tol[1:])[:,None]);rhs.extend(-s*errors/np.asarray(tol[1:]))
     rows=np.asarray(rows);n=len(c);m=len(rows)
     # The last variable penalizes a large change in one coefficient.
     lp=np.zeros((m+2*n,n+2));lp[:m,:n]=rows;lp[:m,n]=-1
@@ -696,12 +698,13 @@ def joint_contact_step(jets,model,errors,jac,c,options):
     maximum=options['maximum_world_coefficient'];limits=options['trust_units']
     bounds=[(max(-limits,(-maximum-x)/size),min(limits,(maximum-x)/size)) for x in c]+[(0,None),(0,None)]
     z=linprog(np.r_[np.zeros(n),1,.012],A_ub=lp,b_ub=np.r_[rhs,np.zeros(2*n)],
-              bounds=bounds,method='highs')
+              A_eq=np.pad(jac*size/1e-5,((0,0),(0,2))) if fixed else None,
+              b_eq=-errors/1e-5 if fixed else None,bounds=bounds,method='highs')
     if not z.success:return np.zeros(n)
     return size*z.x[:n]
 
 
-def joint_movie(options,cfg,V,K,n,scale,report,weights,shared):
+def joint_movie(options,cfg,V,K,n,scale,report,weights,shared,parent=None):
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
        top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
     Q=np.asarray(weights.tolist(),dtype=float)
@@ -722,15 +725,45 @@ def joint_movie(options,cfg,V,K,n,scale,report,weights,shared):
         first=at(0,0);target=integral_rows(first[:6],model,False)[0];before=[];after=[]
         time=[];accepted=[];chosen=[];half=len(Q)-1;depth=options['moment_steps_per_chord']*(2 if level else 1)
         peak=lambda V,G:max(max(1-G[4],G[5]-1)/unit[0],*list(abs(V/target-1)/unit[1:]))
+        original_controls=[];constrained=parent is not None
+        if constrained:
+            # Use the physical mean and area as equality constraints on the working grid.
+            peak=lambda values,geometry:max(1-geometry[4],geometry[5]-1)/unit[0]
         checkdiff=None
         for i in range(half):
             for k in range(depth+int(i==half-1)):
                 h=k/depth;stamp=i+h;J=at(i,h)
                 model['donors'],model['meta']=mixed_shape_controls(J,model);F=J[:6]
-                v,_,g=integral_rows(F,model,False);before.append([*v,*g]);steps=0
-                if level:c=np.array([np.interp(stamp,saved_times,z) for z in np.asarray(coeffs).T])
+                initial=np.zeros(len(model['donors']))
+                if constrained:
+                    initial[::3]=chord_interpolant(parent[0],parent[1],i,h)
+                def project_moments(z):
+                    Y=F+np.tensordot(z,model['donors'],axes=(0,0))
+                    val,_,geom=integral_rows(Y,model,False)
+                    if not constrained:return z,val,geom
+                    normal=model['donors'][::3]
+                    for attempt in range(4):
+                        residual=val/target-1
+                        if max(abs(residual))<=8e-12:break
+                        rows=mixed_diagonal_changes(Y,dict(model,donors=normal))/target[:,None]
+                        if stamp==half:
+                            rows=rows.reshape(2,6,3)
+                            rows=((rows+rows[:,:,[1,0,2]])/2).reshape(2,18)
+                        correction=rows.T@np.linalg.solve(rows@rows.T,-residual)
+                        z=z.copy()
+                        z[::3]+=correction
+                        Y=Y+np.tensordot(correction,normal,axes=(0,0))
+                        val,_,geom=integral_rows(Y,model,False)
+                    if max(abs(val/target-1))>1e-9:
+                        raise ArithmeticError(('physical moment retraction',stamp,(val/target-1).tolist()))
+                    return z,val,geom
+                c=initial.copy()
+                if constrained and not level:c,v,g=project_moments(c)
+                else:v,_,g=integral_rows(F+np.tensordot(c,model['donors'],axes=(0,0)),model,False)
+                before.append([*v,*g]);steps=0;original_controls.append(initial.tolist())
+                if level:
+                    c+=chord_interpolant(np.array(saved_times),np.array(coeffs),i,h) if constrained else np.array([np.interp(stamp,saved_times,z) for z in np.asarray(coeffs).T])
                 else:
-                    c=np.zeros(len(model['donors']))
                     for it in range(options['physical_steps'] if stamp else 0):
                         Y=F+np.tensordot(c,model['donors'],axes=(0,0));jac=mixed_diagonal_changes(Y,model)
                         if checkdiff is None:
@@ -744,15 +777,16 @@ def joint_movie(options,cfg,V,K,n,scale,report,weights,shared):
                             z=c+frac*dc
                             if stamp==half:
                                 z=z.reshape(6,3,3);z=((z+z[:,[1,0,2]]*np.array([1,1,-1]))/2).ravel()
-                            candidate=F+np.tensordot(z,model['donors'],axes=(0,0))
-                            nw,_,gg=integral_rows(candidate,model,False)
-                            if (.298721*gg[0]<1 and min(gg[2:4])>0 and peak(nw,gg)<best-1e-9):
+                            z,nw,gg=project_moments(z)
+                            if (.298721*gg[0]<1 and min(gg[2:4])>0 and peak(nw,gg)<best-1e-9
+                                and (not constrained or gg[4]>=g[4]-1e-9 and gg[5]<=g[5]+1e-9)):
                                 c=z;v=nw;g=gg;steps+=1;break
                         else:break
                 changed=F+np.tensordot(c,model['donors'],axes=(0,0))
                 v,_,g=integral_rows(changed,model,False)
                 after.append([*v,*g]);time.append(stamp);chosen.append(c.tolist());accepted.append(steps)
-        if not level:saved_times=time;coeffs=chosen
+        if not level:
+            saved_times=time;coeffs=(np.array(chosen)-np.array(original_controls)).tolist()
         def prices(rows):
             a=np.asarray(rows)
             return dict(moment=np.max(abs(a[:,:2]/target-1),axis=0).tolist(),
@@ -1283,6 +1317,12 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('constrained_moment_archive'):
+        with np.load(root/'continued-true-normal-moment-correction-1.npz',allow_pickle=False) as saved:
+            parent=(saved['times'].copy(),saved['independent'].copy())
+        if parent[1].shape!=(473,18) or not np.array_equal(8*parent[0],np.arange(473)):
+            raise ValueError('incorrect physical two-moment parent')
+        return joint_movie(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float),parent)
     if cfg0.get('expanded_initial'):
         return enclose_expanded_initial(cfg0,root,out,cfg,V,K,n,scale,old)
     if cfg0.get('coupled_quadrature'):
