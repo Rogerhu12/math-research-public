@@ -1,0 +1,211 @@
+name: Integrate the exact polar material coframe from both ends into one Cartesian sphere movie
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-closed-sphere-from-waist-and-pole-primitives-of-the-actual-isometric-coframe.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  update:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0,1,2,3,4,5]
+      max-parallel: 4
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    env:
+      OPENBLAS_NUM_THREADS: "2"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16571119148
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - name: Restore the immutable full-body physical jet and power-center computations
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          pinned=0fea36fa37493546ca6ed950998ed2bf30df63ab
+          git -C rules-main fetch --quiet --depth=1 --filter=blob:none origin "$pinned"
+          git -C rules-main show "$pinned:.github/workflows/larger-6b811939-optimal-spacetime-whitney-extension-of-real-physical-isometry-jets.yml" > exact-whitney.yml
+          python - <<'FIXEDSOURCE'
+          from pathlib import Path
+          from textwrap import dedent
+          src=Path('exact-whitney.yml').read_text()
+          for filename,marker in [('exact_cone.py','EXACTCONE'),('separated.py','DIFFEOGRAM'),('whitney.py','WHITNEYMOVIE')]:
+              head="          cat > "+filename+" <<'"+marker+"'\n"
+              assert src.count(head)==1
+              body=src.split(head,1)[1].split("\n          "+marker+"\n",1)[0]
+              Path(filename).write_text(dedent(body)+'\n')
+          FIXEDSOURCE
+      - name: Reconstruct the double-ended material primitive and measure the true global Gram
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cat > coframe.py <<'CLOSEDCOFRAME'
+          """Integrate the actually orthonormalized material coframe from both ends of the sphere into one physical position."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import CubicSpline
+          from scipy.optimize import linprog
+          import whitney as U
+          F=U.F;S=U.S
+          def spectra(a,degree,angular=False):
+              n=a.shape[1]-1;N=4*n;full=np.empty((len(a),N,3))
+              for k in range(N):
+                  if k<=n:j=k;sg=(1,1,1);ori=1
+                  elif k<=2*n:j=2*n-k;sg=(-1,1,1);ori=-1
+                  elif k<=3*n:j=k-2*n;sg=(-1,-1,1);ori=1
+                  else:j=4*n-k;sg=(1,-1,1);ori=-1
+                  full[:,k]=a[:,j]*sg*(ori if angular else 1)
+              out=np.fft.rfft(full,axis=1)[:,:degree+1]/N
+              m=np.arange(degree+1)
+              for d in range(3):
+                  take=m%2==int(d!=2);out[:,~take,d]=0.
+                  sine=(d==1)^angular;out[:,:,d]=1j*out[:,:,d].imag if sine else out[:,:,d].real
+              return out
+          def create(level,L,curve):
+              X=S.X;R=S.geom.R;nd=(101,197)[level];nq=(44,76)[level];degree=(26,46)[level]
+              xs=np.unique(np.r_[S.xk,np.linspace(0.,X,nd)]);ds=np.unique(np.r_[S.yk,np.linspace(0.,R,nd)])
+              # Use exactly coincident canonical endpoints when material knot arrays came from stored dyadic data.
+              assert xs[0]==0 and xs[-1]==X and ds[0]==0 and abs(ds[-1]-R)<1.e-12
+              qq=np.linspace(0,np.pi/2,nq+1);gr=(xs,ds/R,qq);ev,g,W=F.geometry(gr,L,curve);m=np.arange(degree+1)
+              def build(t):
+                  z=ev(t);_,_,A=U.true_jets(z,g,W);eta=(z[:,1:3]@A.swapaxes(-1,-2)).reshape(len(xs)+len(ds),nq+1,2,3)
+                  if t==0.:eta[:]=0.
+                  sx=spectra(eta[:len(xs),:,0],degree);dr=spectra(eta[len(xs):,:,0],degree)
+                  wa=spectra(eta[:1,:,1],degree,True)[0];w=wa.copy();w[0]=0.;w[1:]/=(1j*m[1:,None]);w[:,2]=0.
+                  dr[0,m!=1,:]=0.;dp=CubicSpline(ds,dr,axis=0);p=dp(ds[0],1);p[(m!=0)&(m!=2)]=0.
+                  dp=CubicSpline(ds,dr,axis=0,bc_type=((1,p),(1,dp(ds[-1],1))))
+                  rx,rxx=map(float,S.seam);sx[0,:,:2]=0.;sx[-1]=rx*dr[-1]
+                  sp=CubicSpline(xs,sx,axis=0);f=sp(0.,1);f[:,2]=0.
+                  sp=CubicSpline(xs,sx,axis=0,bc_type=((1,f),(1,rx**2*dp(R,1)+rxx*dr[-1])))
+                  si=sp.antiderivative();di=dp.antiderivative();s0=si(0.);d0=di(0.)
+                  diff=w+si(X)-s0-di(R)+d0;pole=np.zeros_like(w);pole[0,2]=diff[0,2];diff-=pole
+                  sh=((.08,.64),(.27,.88),(.52,.96))
+                  def read(grid):
+                      xx,yy,q=grid;r=yy*R;m0=len(m);wq=np.exp(1j*q[:,None]*m[None]);wq[:,1:]*=2
+                      def ang(a,k):
+                          z=a*(1j*m[:,None])**k
+                          return np.einsum('qm,rmd->rqd',wq,z,optimize=True).real
+                      def jetrad(val,rad,rr,is_disk):
+                          a=[ang(val,0),ang(rad,0),ang(val,1),ang(rr,0),ang(rad,1),ang(val,2)]
+                          if is_disk:
+                              ix=r>0
+                              a[2][ix]/=r[ix,None,None];a[4][ix]=(a[4][ix]-a[2][ix])/r[ix,None,None]
+                              a[5][ix]=a[5][ix]/r[ix,None,None]**2+a[1][ix]/r[ix,None,None]
+                              if (~ix).any():
+                                  a[2][~ix]=ang(rad[~ix],1);a[4][~ix]=ang(rr[~ix],1)/2
+                                  a[5][~ix]=ang(rr[~ix],0)+ang(rr[~ix],2)/2
+                          return np.stack(a,axis=2)
+                      shoulder=jetrad(w+si(xx)-s0,sp(xx),sp(xx,1),False)
+                      disk0=pole+di(r)-d0;disk1=dp(r);disk2=dp(r,1);modes=[]
+                      for a,b in sh:
+                          width=R*(b-a);u=np.clip((r-R*a)/width,0.,1.)
+                          w0=u**3*(10.-15.*u+6.*u*u);w1=30*u*u*(1-u)**2/width;w2=60*u*(1-u)*(1-2*u)/width**2
+                          disk=jetrad(disk0+w0[:,None,None]*diff,disk1+w1[:,None,None]*diff,disk2+w2[:,None,None]*diff,True)
+                          modes.append(np.concatenate((shoulder,disk),axis=0).reshape(-1,6,3))
+                      return np.array(modes)
+                  return read,float(np.abs(diff).sum(axis=0).max())
+              return build
+          def data(grid,L,curve):
+              ev,g,W=F.geometry(grid,L,curve)
+              def calc(t,D):
+                  z=ev(t);J=W@z[:,1:3];V=W[None]@D[:,:,1:3,:];r=F.cong(W,F.gram(z)-g)*1.e9;h=J[None]@V.swapaxes(-1,-2);T=h+h.swapaxes(-1,-2)
+                  return z,r,V,T
+              return calc
+          def price(r,V,T,c):
+              d=np.einsum('i,inab->nab',c,V,optimize=True)
+              return r+np.einsum('i,inab->nab',c,T,optimize=True)+1.e-9*d@d.swapaxes(-1,-2)
+          def fit(r,V,T):
+              c=np.zeros(3);best=c.copy();high=F.spec(r).max();rows=[];rhs=[]
+              for it in range(18):
+                  A=price(r,V,T,c);val,vec=np.linalg.eigh(A);sg=np.argmax(abs(val),axis=1);ix=np.arange(len(A))
+                  vv=vec[ix,:,sg];ee=val[ix,sg];ids=np.argsort(abs(ee))[-40:];d=vv[ids];ss=np.sign(ee[ids]);e=r[ids]
+                  G=np.einsum('na,inab,nb->ni',d,T[:,ids],d,optimize=True)
+                  rows.extend(np.c_[ss[:,None]*G,-np.ones(len(ss))]);rhs.extend(-ss*np.einsum('na,nab,nb->n',d,e,d))
+                  ans=linprog([0.,0.,0.,1.],A_ub=np.array(rows),b_ub=rhs,bounds=[(-2.,2.)]*3+[(0.,None)],method='highs')
+                  if not ans.success:break
+                  c=ans.x[:3];v=F.spec(price(r,V,T,c)).max()
+                  if v<high:best=c.copy();high=v
+                  if v<=ans.x[-1]+.00003:break
+              return best
+          def main(part):
+              level,slab=divmod(part,3);L,curve=F.C.previous();S.L0=F.X.repaired(S.L0,S.d,S.k);S.Lo=F.X.repaired(S.Lo,S.Do,S.Ko);L=F.X.repaired(L,59,32)
+              build=create(level,L,curve);tr=F.coords(49,37,43,False);te=F.coords(108,71,79,True);aa=data(tr,L,curve);bb=data(te,L,curve)
+              lo,hi=[0.,.125,.55,1.][slab:slab+2];special=[.0078125,.015225383132953851,5/256,.2730435313490123,.51953125,.703125,.7566990905482439]
+              ts=np.unique(np.r_[np.linspace(lo,hi,7),[v for v in special if lo<=v<=hi]]);us=np.unique(np.r_[ts,(ts[1:]+ts[:-1])/2])
+              cc=[];rows=[]
+              for t in ts:
+                  read,d=build(t);_,r,V,T=aa(t,read(tr));c=fit(r,V,T) if t else np.zeros(3);cc.append(c)
+              cc=np.array(cc)
+              for t in us:
+                  read,d=build(t);D=read(te);z,r,V,T=bb(t,D);i=min(np.searchsorted(ts,t,side='right')-1,len(ts)-2)
+                  f=(t-ts[i])/(ts[i+1]-ts[i]);c=(1-f)*cc[i]+f*cc[i+1]
+                  allc=[np.zeros(3),*np.eye(3),c];out=[]
+                  for word in allc:
+                      e=F.spec(price(r,V,T,word));dd=np.einsum('i,inkj->nkj',word,D,optimize=True)
+                      jj=int(np.argmax(e));ii,j=divmod(jj,len(te[2]));body=z+1.e-9*dd
+                      nS=len(te[0])*len(te[2]);out.append(dict(price=float(e[jj]),shoulder=float(e[:nS].max()),disk=float(e[nS:].max()),
+                        waist=float(e[:len(te[2])].max()),pole=float(e[nS:nS+len(te[2])].max()),kappa=float(F.curvature(body).max()),
+                        shift_nm=float(np.linalg.norm(dd[:,0,:],axis=-1).max()),where=[int(ii),int(j)]))
+                  rec=dict(t=float(t),jumps_nm=d,word=c.tolist(),costs=out);rows.append(rec);print('COFRAME_HELD',part,json.dumps(rec,separators=(',',':')),flush=True)
+              file=Path('coframe-%d.json'%part);file.write_text(json.dumps(dict(level=level,slab=slab,t=ts.tolist(),c=cc.tolist(),rows=rows),separators=(',',':'))+'\n')
+              print('COFRAME_DONE',part,len(ts),len(us),hashlib.sha256(file.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          CLOSEDCOFRAME
+          python -u coframe.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2487-real-closed-integrated-coframe-${{ matrix.part }}
+          path: ${{ runner.temp }}/coframe-${{ matrix.part }}.json
