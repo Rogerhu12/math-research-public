@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：54b8c9dcb8eb116f091739d5878e3721f1346e91。
+最近读过 README 的提交：95964eb3c307371f1df0fe17c72532b3eb695ea8。
 
 ## 近期已证明
+
+- [**R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator**](results/R2119-an-angular-second-moment-and-the-nine-fourths-conductor-window-for-every-actual-denominator.md) 已证明。对 R1923 两条可用二次符号行，把原有理非整点的去 p 导子下界由二次除对数提高到 p^{9/4−ε}，含偶导与 p 分歧。完成 Petersson 和后，随角特征变化的矩阵二范数至多 √2，消失角色数至多 p^ε(1+D/p²)。与每个实际分母尖点至少常数倍 p^{1/4} 个失败角色矛盾。
 
 - [**R2119-a-uniform-fourth-root-of-surviving-cusp-types-by-two-representations-of-a-phase**](results/R2119-a-uniform-fourth-root-of-surviving-cusp-types-by-two-representations-of-a-phase.md) 已证明。对两种奇偶性都把逐尖逐素的首项非零角色数下界提高到 p 的四次根。用两个不同分解表示同一相位并相减，直接得到纯加性相位和纯倒数相位的差。偶支再作一次消元，奇支把两个奇偶的 Gauss 和关系送入二次倍乘公式。所有论证在固定剩余域进行。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field**](results/R2119-saturated-norm-one-values-on-the-original-pair-alone-in-every-allowed-quadratic-field.md) 已证明。完全去掉一次比较除子。对每个可行二次域 R，在原有向曲线上取系数域为 RK 的第三个二次域的函数，除子只含单边 CM 轨道，原点和反向点的比值直接落在 R 并有范数一，分裂位估值矩阵为整单位阵。包括模二在内全部幂次同时独立。只需两个固定虚二次系数域之一即可无条件得到实二次取值。
 
-- [**R2119-exact-quadratic-dichotomy-and-split-integral-evaluation-of-cm-divisors**](results/R2119-exact-quadratic-dichotomy-and-split-integral-evaluation-of-cm-divisors.md) 已证明。在原点的同时反向扭曲上，完全判定任意二次系数域的反不变 CM 取值。虚且在级别处全部不分歧时恒为一。其余各域都有一个固定的有理一次比较除子，使原点的范数一取值包含可由分裂素点估值整分裂的无穷秩自由群。以普通约化的导子乘 q 提升得到精确交数一，用 Hilbert 不可约与独立 Frobenius 保证比较除子不相交。
-
 ## 当前缺口和工作文件
 
-这使原非整点至少强迫常数倍 p 的四次根个角特征具有整块消失，尚须把这个下界与变化导子的中心值上界结合。
+这是原有理点的严格超二次导子窗口。尚未在全部二次符号行给出矛盾，也没有处理所有大导子或排除相应整点。
 
-对完成和作角特征均方控制，争取在去 p 导子低于 p 的 9/4 次幂的范围内排除非整点。
+比较整点的相同实际主系首项，尝试把角均方用于其高度上界，并继续改善正特征中的首项支撑。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
