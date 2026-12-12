@@ -11,117 +11,20 @@
       "zip": "73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1",
       "sha": "90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef"
     },
-    "diagnostic_cases": [
-      {
-        "name": "five_geometric_quantities",
-        "tasks": {
-          "physical_integrals": {
-            "spatial": [
-              [
-                4,
-                120
-              ],
-              [
-                7,
-                240
-              ]
-            ],
-            "temporal_subdivisions": 3,
-            "gauge_radius": ".298832",
-            "three_mirror_support": {
-              "terminal_angle": 0.0002
-            }
-          }
-        }
-      },
-      {
-        "name": "area_registered_triples",
-        "tasks": {
-          "physical_integrals": {
-            "spatial": [
-              [
-                4,
-                120
-              ],
-              [
-                9,
-                300
-              ]
-            ],
-            "temporal_subdivisions": 9,
-            "gauge_radius": ".298832",
-            "area_registered_triples": {
-              "half_intervals": 18,
-              "material_grid": [
-                [
-                  37,
-                  39
-                ],
-                [
-                  67,
-                  75
-                ]
-              ]
-            }
-          }
-        }
-      },
-      {
-        "name": "axisymmetric_moments",
-        "tasks": {
-          "physical_integrals": {
-            "spatial": [
-              [
-                4,
-                120
-              ],
-              [
-                9,
-                300
-              ]
-            ],
-            "temporal_subdivisions": 9,
-            "gauge_radius": ".298832",
-            "normal_square_support": {
-              "initial_supports": [
-                0,
-                0
-              ],
-              "initial_diameter_upper": 2.98824,
-              "free_axis_modes": true,
-              "terminal_angle": 0.0002
-            }
-          }
-        }
-      },
-      {
-        "name": "quadratic_normal_support",
-        "tasks": {
-          "physical_integrals": {
-            "spatial": [
-              [
-                4,
-                120
-              ],
-              [
-                9,
-                300
-              ]
-            ],
-            "temporal_subdivisions": 9,
-            "gauge_radius": ".298832",
-            "normal_square_support": {
-              "initial_supports": [
-                0,
-                0.002,
-                0.004,
-                -0.002
-              ],
-              "initial_diameter_upper": 2.98824
-            }
-          }
-        }
-      }
-    ]
+    "physical_integrals": {
+      "spatial": [
+        [
+          5,
+          120
+        ],
+        [
+          9,
+          240
+        ]
+      ],
+      "temporal_subdivisions": 3,
+      "gauge_radius": ".298832",
+      "bending_energy": true
+    }
   }
 }
