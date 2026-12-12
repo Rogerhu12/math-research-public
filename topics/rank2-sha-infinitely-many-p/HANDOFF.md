@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：513c0eeae8241f3260aa3f5beb2818121c23b5b0
+最近读过的提交：99dfba9cf06a5d90ef44ec03d077835bce3122b0
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2484：Two auxiliary primes test every finite Selmer depth of both original curves without killing any rational points
-
-同一对除点全分裂辅助素数可在第一层扩域以整个固定二次点群检验两条高斯曲线全部有限层 Selmer 像，无需消灭旧点。所有深度共用误报界 $2p^{-2}$，不指定嵌入为 $4p^{-2}$。有限深度期望上确界与真成功数误差可求和。[完整证明](results/R2484-two-auxiliary-primes-test-every-finite-selmer-depth-of-both-original-curves-without-killing-any-rational-points.md)。
-
 ### R2485：Alternating integral transverse complexes and full angular tangents after any even number of inert changes
 
 任意偶数个惯性辅助处同时改横截条件，在逐处范数商上得到整交替矩阵。额外正则分裂角轴在整个剩余横截群上张满全部交替切矩阵，允许任高深度，故通用 Pfaffian 初项非零。[完整证明](results/R2485-alternating-integral-transverse-complexes-and-full-angular-tangents-after-any-even-number-of-inert-changes.md)。
@@ -42,3 +38,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2486：Prescribed Frobenius-subgroup traces of genuine Hilbert-class Heegner derivatives for maximal CM orders
 
 每个充分大分裂 $p$ 和任意多预定惯性辅助，同一极大 CM 域内 $p$ 上 Frobenius 群整轨道的真实一阶导数可逐一指定。可强制任意充分大可用轨道长 $d$，$Q=p^d$ 时不同域 $\gg\sqrt Q/\log Q$。余下 Hilbert 商总迹未控。[完整证明](results/R2486-prescribed-frobenius-subgroup-traces-of-genuine-hilbert-class-heegner-derivatives-for-maximal-cm-orders.md)。
+
+### R2487：A quadratic point of logarithmic height isolates the original ordinary place in the global root discriminant
+
+同一 $E_1$ 上高度 $\le(9/2)\log r+O_F(1)$ 的二次点吸收所有非目标嵌入真角分歧，保原分点阶。全局 $\log(\mathrm{rd}(T_rM_r)/\mathrm{rd}(T_r))$ 为零或 $\log r/(r[F:\mathbf Q])$，后者等价 $\lambda_r=2$。[完整证明](results/R2487-a-quadratic-point-of-logarithmic-height-isolates-the-original-ordinary-place-in-the-global-root-discriminant.md)。

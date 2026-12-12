@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2487（A quadratic point of logarithmic height isolates the original ordinary place in the global root discriminant）**。同一 $E_1$ 上高度 $\le(9/2)\log r+O_F(1)$ 的二次点吸收所有非目标嵌入真角分歧，保原分点阶。全局 $\log(\mathrm{rd}(T_rM_r)/\mathrm{rd}(T_r))$ 为零或 $\log r/(r[F:\mathbf Q])$，后者等价 $\lambda_r=2$。[完整证明](results/R2487-a-quadratic-point-of-logarithmic-height-isolates-the-original-ordinary-place-in-the-global-root-discriminant.md)。
+
 - **R2486（Prescribed Frobenius-subgroup traces of genuine Hilbert-class Heegner derivatives for maximal CM orders）**。每个充分大分裂 $p$ 和任意多预定惯性辅助，同一极大 CM 域内 $p$ 上 Frobenius 群整轨道的真实一阶导数可逐一指定。可强制任意充分大可用轨道长 $d$，$Q=p^d$ 时不同域 $\gg\sqrt Q/\log Q$。余下 Hilbert 商总迹未控。[完整证明](results/R2486-prescribed-frobenius-subgroup-traces-of-genuine-hilbert-class-heegner-derivatives-for-maximal-cm-orders.md)。
 
 - **R2485（Alternating integral transverse complexes and full angular tangents after any even number of inert changes）**。任意偶数个惯性辅助处同时改横截条件，在逐处范数商上得到整交替矩阵。额外正则分裂角轴在整个剩余横截群上张满全部交替切矩阵，允许任高深度，故通用 Pfaffian 初项非零。[完整证明](results/R2485-alternating-integral-transverse-complexes-and-full-angular-tangents-after-any-even-number-of-inert-changes.md)。
