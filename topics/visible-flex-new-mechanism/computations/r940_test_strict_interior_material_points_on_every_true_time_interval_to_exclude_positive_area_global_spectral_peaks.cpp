@@ -7,10 +7,69 @@
 #include <iostream>
 #include <stdexcept>
 #include <vector>
-#include <boost/multiprecision/cpp_int.hpp>
+#include <iomanip>
+#include <sstream>
+#include <string>
 using std::array;
 using std::vector;
-using Z=boost::multiprecision::int512_t;
+struct Z{
+    array<uint64_t,8> limb{};int n=0;bool minus=false;
+    Z(int64_t x=0){if(x){minus=x<0;limb[0]=minus?uint64_t(0)-uint64_t(x):uint64_t(x);n=1;}}
+    void trim(){while(n&&!limb[n-1])--n;if(!n)minus=false;}
+    static int magnitude(const Z&a,const Z&b){
+        if(a.n!=b.n)return a.n>b.n?1:-1;
+        for(int i=a.n-1;i>=0;i--)if(a.limb[i]!=b.limb[i])return a.limb[i]>b.limb[i]?1:-1;
+        return 0;
+    }
+    friend Z operator-(Z x){if(x.n)x.minus=!x.minus;return x;}
+    friend Z operator+(const Z&a,const Z&b){
+        Z c;
+        if(a.minus==b.minus){
+            c.n=std::max(a.n,b.n);c.minus=a.minus;unsigned __int128 carry=0;
+            for(int i=0;i<c.n;i++){carry+=(unsigned __int128)a.limb[i]+b.limb[i];c.limb[i]=uint64_t(carry);carry>>=64;}
+            if(carry){if(c.n==8)throw std::overflow_error("fixed integer sum");c.limb[c.n++]=uint64_t(carry);}
+        }else{
+            int order=magnitude(a,b);if(!order)return c;
+            const Z&x=order>0?a:b;const Z&y=order>0?b:a;c.n=x.n;c.minus=x.minus;uint64_t borrow=0;
+            for(int i=0;i<c.n;i++){
+                unsigned __int128 sub=(unsigned __int128)y.limb[i]+borrow;
+                borrow=(unsigned __int128)x.limb[i]<sub;c.limb[i]=uint64_t((unsigned __int128)x.limb[i]-sub);
+            }
+            c.trim();
+        }
+        return c;
+    }
+    friend Z operator-(const Z&a,const Z&b){return a+(-b);}
+    friend Z operator*(const Z&a,const Z&b){
+        Z c;if(!a.n||!b.n)return c;c.minus=a.minus!=b.minus;c.n=std::min(8,a.n+b.n);
+        for(int i=0;i<a.n;i++){
+            unsigned __int128 carry=0;
+            for(int j=0;j<b.n;j++){
+                int k=i+j;unsigned __int128 prod=(unsigned __int128)a.limb[i]*b.limb[j];
+                if(k>=8){if(prod||carry)throw std::overflow_error("fixed integer product");continue;}
+                unsigned __int128 value=prod+c.limb[k]+carry;
+                c.limb[k]=uint64_t(value);carry=value>>64;
+            }
+            if(carry){int k=i+b.n;if(k>=8)throw std::overflow_error("fixed integer carry");c.limb[k]=uint64_t(carry);}
+        }
+        c.trim();return c;
+    }
+    Z& operator+=(const Z&b){*this=*this+b;return *this;}
+    friend bool operator>(const Z&a,const Z&b){
+        if(a.minus!=b.minus)return b.minus;int k=magnitude(a,b);return a.minus?k<0:k>0;
+    }
+    std::string hexadecimal()const{
+        if(!n)return "0";std::ostringstream o;if(minus)o<<"-";o<<std::hex<<limb[n-1];
+        for(int i=n-2;i>=0;i--)o<<std::setw(16)<<std::setfill('0')<<limb[i];return o.str();
+    }
+};
+int test_integers(){
+    int64_t a,b,c,d;while(std::cin>>a>>b>>c>>d){
+        Z h=Z(a)*b-Z(c)*d,k=Z(a)*c+Z(b)*d,v=(h*h-k*k)*(h*k);
+        std::cout<<v.hexadecimal()<<" "<<(h>k)<<" "<<(k>h)<<"\n";
+    }
+    return std::cin.eof()?0:2;
+}
 constexpr int nx=97, ny=101, sz=nx*ny, ns=436;
 using Raw=array<int32_t,3>;
 using D=array<array<int64_t,3>,2>;
@@ -75,7 +134,8 @@ void split(const vector<Laws>&sites,int lo,int hi,int d,int depth,Count&c){
     if(depth>=9){c.unresolved++;return;}
     split(sites,2*lo,lo+hi,d*2,depth+1,c);split(sites,lo+hi,2*hi,d*2,depth+1,c);
 }
-int main(){
+int main(int argc,char**argv){
+    if(argc==2&&std::string(argv[1])=="--verify-arithmetic")return test_integers();
     std::ifstream f("null-peak-worlds.i32",std::ios::binary);
     auto read=[&](vector<Raw>&v){f.read(reinterpret_cast<char*>(v.data()),sz*sizeof(Raw));if(!f)throw std::runtime_error("truncated physical net");};
     static_assert(sizeof(Raw)==12);

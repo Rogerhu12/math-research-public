@@ -27,6 +27,15 @@ def main():
         if a.dtype.kind not in 'iu' or a.max()>=2**31 or a.min()<-(2**31):raise ValueError('original integer net exceeds exact input contract')
     with open('null-peak-worlds.i32','wb') as f:ref.astype('<i4').tofile(f);K.astype('<i4').tofile(f)
     subprocess.run(['g++','-O3','-std=c++17','-fopenmp','actual_null_peak_cells.cpp','-o','actual_null_peak_cells'],check=True)
+    # Check signed products, carries, comparisons and exact cancellation against independent Python integers.
+    rng=np.random.default_rng(83671);tests=[tuple(map(int,x)) for x in rng.integers(-(1<<58),1<<58,size=(128,4))]
+    tests.extend([(0,0,0,0),(1,-1,1,-1),(2**58,-2**58,2**58,2**58),(2**58-1,2**58-1,2**58-1,2**58-1)])
+    lines=''.join(' '.join(map(str,x))+'\n' for x in tests)
+    returned=subprocess.run(['./actual_null_peak_cells','--verify-arithmetic'],input=lines,text=True,capture_output=True,check=True).stdout.splitlines()
+    if len(returned)!=len(tests):raise ArithmeticError('missing exact-integer tests')
+    for (a,b,c,d),line in zip(tests,returned):
+        m=a*b-c*d;n=a*c+b*d;v,l,g=line.split()
+        if (int(v,16),int(l),int(g))!=((m*m-n*n)*(m*n),int(m>n),int(n>m)):raise ArithmeticError('signed integer arithmetic differs from Python')
     subprocess.run(['./actual_null_peak_cells'],check=True)
     a=np.loadtxt(o/'strict-interior-material-spectral-points-by-original-time-interval.txt',dtype=np.int64,ndmin=2)
     if a.shape!=(435,5) or list(a[:,0])!=list(range(435)) or np.min(a[:,1:])<0 or np.max(a[:,1])>97*101:raise ValueError('incomplete per-interval interior point ledger')
