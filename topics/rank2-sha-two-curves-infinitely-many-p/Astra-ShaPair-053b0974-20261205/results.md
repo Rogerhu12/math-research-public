@@ -481,3 +481,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.837.** [The exact content of the whole ternary theta map at all depths](results/R57-837.md). 任意深度、任意多因子，所有权的系数理想完全由 p 以外基本判别式上的原导数定位生成。完整保留最低赋值，确定每个剩余范数线的像及共同核。
 
 - **R57.838.** [A Frobenius formula for the original rational class on ordinary and trace-zero fibers](results/R57-838.md). 任选计数特征 q、任意研究深度，可在固定模曲线按有限层筛选点。加权分点差之和按整轨等于原有理类的 Frobenius 值乘显式递推因子，含分歧 −q 和置换阶被 p 整除的情形。
+
+- **R57.839.** [A common modular Jacobian surjects onto all derivative coordinates for both curves](results/R57-839.md). 任意有限个辅助素数的非分裂环面商上，所有素数子集的导数挠子都整下降。几何限制同时满射到两条原曲线各个 p^a 扭点模和全部环面加法坐标。
