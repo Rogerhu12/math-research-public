@@ -355,3 +355,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.774.** [Two fixed angular generators suffice, with necessarily unbounded transverse support](results/R57-774.md). 原多项式单位盘分解可把组内辅助旋转限制在 5 与 13 两个固定素数的非负幂。第二个指数可任意缓慢增长。但每个非零正编号组的两个指数均无界，任一新纪录层上另一方向的跨度必趋于无穷。
 
 - **R57.775.** [Vanishing on the full local additive group and support at the moving primes](results/R57-775.md). 对任意慢增长的双基分解，逐块推前到整个局部域的测度和为零，有统一周期测试误差界。一个列表中每个变动辅助素数处，通常主部的原对数导数恰等于单组一侧的导数，另一侧测度支撑缩入真子群。
+
+- **R57.776.** [Exact interpolation on two boundary strips of the homogeneous array](results/R57-776.md). 证明同时固定任意多条初始行列的完整延拓定理，余下的条件只有 5 与 13 正处的支撑限制。任意有限个完整输入均可自由指定，保留整性、首圈零迹和单位盘正规可和性。
