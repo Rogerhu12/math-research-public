@@ -1,0 +1,26 @@
+{
+  "quad": 96,
+  "material_level": 4,
+  "inverse_level": 4,
+  "times": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    0.9375,
+    1
+  ],
+  "extrema_checked": 240,
+  "active_disks": 2,
+  "normal_halfwidths": [
+    0.026,
+    0.014,
+    0.007
+  ],
+  "radial": 3,
+  "azimuth": 12,
+  "audit_radial": 5,
+  "audit_azimuth": 20,
+  "trust": 0.016,
+  "required_radius": 0.709976457
+}
