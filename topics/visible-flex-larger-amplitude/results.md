@@ -71,3 +71,5 @@
 - [R2325](results/R2325-one-ppm-on-the-full-twelve-direction-motion-of-the-fixed-sphere.md) proves the complete one-ppm bound on the full convex hull of twelve position fields, including the R2301 selections. R2317 still excludes solver tolerance in this hull.
 
 - [R2210](results/R2210-one-contact-eliminates-every-common-normal-height-on-the-locked-movie.md) excludes all common normal heights within .00008 on R2151 with thick initial image. Three exact rows at one point force an error above 2.066 ppb.
+
+- [R2214](results/R2214-third-derivative-control-for-the-actual-fixed-sphere.md) bounds the instantaneous covariant shape derivative by 3.1 million on R2151 and supplies a quantitative curvature budget for R2206.
