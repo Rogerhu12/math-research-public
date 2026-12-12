@@ -1,5 +1,5 @@
-ID=48916112820
-ZIP="600c4f986a1fcb1cde40eee1541de9991d8948a7c643cbc566a38fe4bc8bd568"
-PARENT=48911034280
-REPORT="two_free_endpoint_shapes_and_an_interior_field_on_the_explicit_focal_repair_torus.json"
-CHOICES=[["selected","the_selected_biquintic_world_after_releasing_its_initial_and_final_shapes.npz"]]
+ID=48926527880
+ZIP="ef779e137bbe7325d7a0c0c5dbc7998a5ff72c0d14a83e5b96155627ee90ecaf"
+PARENT=48916112820
+REPORT="joint_all_knot_physical_riesz_directions_on_the_released_quintic_torus.json"
+CHOICES=[["selected_own","retained_all_knot_integer_physical_torus_with_its_two_protected_end_landmark_sets.npz"]]
