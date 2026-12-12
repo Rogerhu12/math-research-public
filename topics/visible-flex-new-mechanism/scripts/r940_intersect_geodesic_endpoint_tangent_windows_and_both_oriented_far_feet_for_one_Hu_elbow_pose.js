@@ -53,12 +53,52 @@ function findHuRigidFaceShiftWindows(base,balanced,screw,t,pitches,yaws,cuts,ns=
  }
  return rows;
 }
+function certifyThePreviousRigidFacePair(){
+  const unit=1n<<64n;
+  const fl=(a,b)=>{if(b<0n){a=-a;b=-b;}const q=a/b;return a<0n&&a%b!==0n?q-1n:q;};
+  const ce=(a,b)=>-fl(-a,b),rat=(a,b=1)=>[fl(BigInt(a)*unit,BigInt(b)),ce(BigInt(a)*unit,BigInt(b))];
+  const add=(x,y)=>[x[0]+y[0],x[1]+y[1]],sub=(x,y)=>[x[0]-y[1],x[1]-y[0]];
+  const mul=(x,y)=>{const q=[x[0]*y[0],x[1]*y[0],x[0]*y[1],x[1]*y[1]],lo=q.reduce((a,b)=>a<b?a:b),hi=q.reduce((a,b)=>a>b?a:b);return [fl(lo,unit),ce(hi,unit)];};
+  const div=(x,y)=>{if(y[0]<=0n&&y[1]>=0n)throw Error('unseparated division');return mul(x,[fl(unit*unit,y[1]),ce(unit*unit,y[0])]);};
+  const square=x=>{const a=x[0]*x[0],b=x[1]*x[1];return [x[0]<=0n&&x[1]>=0n?0n:fl(a<b?a:b,unit),ce(a>b?a:b,unit)];};
+  function isqrt(q){if(q<0n)throw Error('negative radicand');if(q===0n)return 0n;let x=1n<<BigInt((q.toString(2).length+1)>>1);for(;;){const y=(x+q/x)>>1n;if(y>=x)return x;x=y;}}
+  const root=x=>[isqrt(x[0]*unit),isqrt(x[1]*unit)+1n],ab=x=>x[1]>-x[0]?x[1]:-x[0];
+  function split(lo,hi,count){return Array.from({length:count},(_,i)=>[lo[0]+fl((hi[1]-lo[0])*BigInt(i),BigInt(count)),lo[0]+ce((hi[1]-lo[0])*BigInt(i+1),BigInt(count))]);}
+  const ONE=rat(1),TWO=rat(2),ZERO=rat(0),k=rat(997,310),d=mul(k,rat(28,100)),rad=rat(270259,1000000),Kmax=rat(100,28);
+
+  const p=rat(12,100),ss=rat(-4,15),sn=rat(-2,5),zz=rat(32,1000),angle=p;
+  const C=[rat(1901,1000)[0],rat(1923,1000)[1]],end=rat(2,1000),j=sub(C,mul(d,end));
+  if(sub(mul(end,mul(j,sub(square(j),square(p)))),mul(d,mul(square(p),sub(ONE,square(end)))))[0]<=0n)throw Error('root interval');
+  const z=[0n,end[1]],D=add(ONE,sub(div(mul(C,z),d),mul(TWO,square(z)))),w=mul(k,root(D));
+  const neg=x=>sub(ZERO,x);
+  function trig(x,parity){
+    if(ab(x)>unit)throw Error('trigonometric argument');
+    let term=ONE,value=parity===0?ONE:ZERO;
+    for(let j=1;j<=18;j++){term=div(mul(term,x),rat(j));if(j%2===parity)value=(j%4<2?add:sub)(value,term);}
+    const remainder=rat(1n,121645100408832000n); // 19!, for |x| <= 1
+    return [value[0]-remainder[1],value[1]+remainder[1]];
+  }
+  const si=trig(mul(w,ss),1),co=trig(mul(w,ss),0),sf=trig(angle,1),cf=trig(angle,0),ps=mul(p,ss);
+  const N=[neg(mul(cf,si)),co,mul(sf,si)],Jrange=split(rat(260,100),rat(2842,1000),80);
+  let best=rat(10)[0];
+  for(const J of Jrange){
+   const r=div(root(sub(square(J),square(p))),w);
+   const v=[sub(add(mul(cf,mul(r,si)),mul(sf,ps)),sn),sub(div(ONE,k),mul(r,co)),sub(add(neg(mul(sf,mul(r,si))),mul(cf,ps)),zz)];
+   const signed=v.reduce((a,x,i)=>add(a,mul(x,N[i])),ZERO);
+   if(signed[1]>=0n)throw Error('foot orientation');
+   const contact=div(mul(mul(TWO,rad),neg(signed)),v.reduce((a,q)=>add(a,square(q)),ZERO));
+   if(contact[0]<best)best=contact[0];
+  }
+  if(best<=rat(137,100)[1])throw Error('ordinary contact lower bound');
+  return {fixedFaceRatioLower:Number(best)/Number(unit),farHelixStation:-4/15,nearStraightStation:-2/5,boxes:80};
+}
 module.exports=findHuRigidFaceShiftWindows;
+module.exports.certifyThePreviousRigidFacePair=certifyThePreviousRigidFacePair;
 if(require.main===module){
  const base=require('./r940_bend_a_complete_closed_section_of_the_Hu_groove_through_its_true_material_axial_sliding_and_price_every_spatial_jet.js');
  const balanced=require('./r940_balance_each_Hu_groove_curvature_birth_inside_its_own_ramp_and_keep_two_complete_width_sectors_exact.js')(base);
  const screw=require('./r940_continue_the_positive_side_of_the_Hu_elbow_through_two_moving_parabolic_stations_as_an_exact_open_screw_patch.js');
  const oldSweep=findHuRigidFaceShiftWindows(base,balanced,screw,1,[0,.12,.3,.55,.8],[-.7,-.3,0,.12,.3,.7],[.7,.8,.91,1],7,62,8);
  const newMotion=[0,.25,.5,.75,1].map(t=>findHuRigidFaceShiftWindows(base,balanced,screw,t,[.55*t],[-.3*t],[.95,.97,.985,1],13,196,15));
- console.log(JSON.stringify({oldSweep,newMotion}));
+ console.log(JSON.stringify({oldSweep,newMotion,fixedFaces:certifyThePreviousRigidFacePair()}));
 }
