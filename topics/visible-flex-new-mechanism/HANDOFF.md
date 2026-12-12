@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b2420f1b7052bd7649bc2435b78c5ff2f941fc2a。
+最近已读公开根与本题 README 的提交：8cba4ee503c320c885a2a80d6aa1904dee54a717。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [全张量四姿定价](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md) 同g最优谱只查两两序及异号两对的二阶行列式，消去全部方向和参照张量。接五实球和完整新钟。
 
-[实带增广解](results/R940-an-actual-full-width-augmented-annulus-and-a-pressure-potential-at-fixed-waist-time.md) 半宽.425全钟解G₀+H+pQ且原腰不动，管≥.29869。两区独立，定腰时势导=−∫A_t。待接真帽并允许边值响应。
+[整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
 
 [十六段实三次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#the-actual-cubic-bridges-on-all-sixteen-gaps) 端点与g不变，独谱峰.017513→.00093744，焦1.1854；独立八隙仅6至9焦过。接全时焦修正。
 

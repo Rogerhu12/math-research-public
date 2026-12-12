@@ -427,3 +427,5 @@
 - 2026-12-12 08:23:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实带接动极帽](results/R940-the-full-belt-and-two-changing-positive-polar-disks-with-one-common-connection-and-one-scalar-curl.md) 宽.425与两张半径.27实极帽同g，有向法面积、平行相位、切向闭合全域真同。余过渡一标量旋度和成形几何。
 
 - 2026-12-12 08:28:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118弦全域914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md) 24996542叶全过，D₀<2.98712、全管≥.298725、末1/2250腰标>.89624，除有限时去标正。续三次体积和固定g整钟。 共用物形工作流转到118弦的三次体积与同材网格。
+
+- 2026-12-12 08:29:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。

@@ -400,3 +400,5 @@
 - R940 已证明 [118弦全域914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md) 24996542叶全过，D₀<2.98712、全管≥.298725、末1/2250腰标>.89624，除有限时去标正。续三次体积和固定g整钟。
 
 - [同一全管环面的末端物理改形降低固定初靶两侧误差，另件法帽初形保持全部宽度](<results/R940-changing-the-terminal-quintic-and-the-complete-affine-tensor-of-two-certified-tori-lowers-their-fixed-metric-peaks.md>)。
+
+- R940 已证明 [整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
