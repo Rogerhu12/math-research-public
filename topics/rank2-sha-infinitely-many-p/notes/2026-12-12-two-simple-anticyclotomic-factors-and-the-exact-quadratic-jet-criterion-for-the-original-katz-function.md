@@ -61,6 +61,10 @@ The same matrix argument applies on a one-parameter line in an arbitrary directi
 
 Thus the known points account for exactly two units of order that can always be removed in the anticyclotomic germ. The remaining order is the length of an actual localized arithmetic module. Showing that this module vanishes at infinitely many distinct $p$, or equivalently that the original Katz series has a nonzero quadratic jet for infinitely many $p$, remains the global step.
 
+## Relation to the earlier E225 results
+
+The [earlier mixed-height and Hamilton note](2026-12-09-the-mixed-height-of-two-rational-points-and-the-ordinary-hamilton-derivative-of-the-coefficient-225-curve.md) establishes the ordinary first-moment equivalence on the domain of its Hamilton comparison. The [earlier ordinary-height rank theorem](2026-12-10-the-ordinary-height-rank-counts-the-simple-growing-pairs-in-the-full-higher-weight-groups.md) proves for this same E225 that the number of length-one elementary divisors is the full anticyclotomic height rank and is at least two, irrespective of the usual corank. It also identifies the residual compact Selmer directions with the rational Tate module of the primary group. Formula (2) agrees with that stronger counting result. Here (3) records the entire original two-variable quadratic term, the argument uses the full two-variable Theorem 17, and the comparison in §11.3 of Nekovář gives an alternative proof of the one-variable elementary-divisor statement.
+
 ## Sources
 
 * B. Perrin-Riou, *Arithmétique des courbes elliptiques et théorie d'Iwasawa*, Mémoires de la SMF, série 2, no. 17 (1984), ch. III and ch. V, especially Theorem 17, (18)–(19), and the ensuing rank-two discriminant calculation. [Original memoir](https://www.numdam.org/article/MSMF_1984_2_17__1_0.pdf).
