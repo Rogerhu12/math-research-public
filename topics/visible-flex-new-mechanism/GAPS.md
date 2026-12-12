@@ -15,9 +15,9 @@
 
 对同一实体同时修位置和材料图时，可用[四姿实Gram的精确共同靶判据](results/R940-exact-whole-tensor-pricing-by-a-single-quadratic-for-each-four-physical-forms.md)消去静张量。需要覆盖整连续时间和全部材料足。五姿三镜图上的新增九步材修正虽使留存网误降到6–11 ppm，另独立细网峰达29–40 ppm；已保留四个真实材料场，后续须对连续峰而非工作网作价。
 
-[曲面面积与总均曲率的两个真实修正方向](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#two-real-shape-changes-control-total-area-and-integrated-mean-curvature-off-the-protected-neighborhood)可在保持三镜核心时精确实现足够小的整时双目标，导数来自真腰柱总转角与整球高斯–博内。另一件未插柱的真实118段三轴物，十二面荷细格把面积和总均曲率相对它自己初值的差收至约6.92/3.23 ppm，细格焦率3.36033已超目标半径的允许值，固定W两谱 .97872–1.03190。在新18条真实法向位移的237钟独网上，两积分误变为6.942/4.423 ppm，全谱 .99705087–1.00243951、归一焦峰 .99467937；全时管与完整共同谱待证。
+[曲面面积与总均曲率的两个真实修正方向](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#two-real-shape-changes-control-total-area-and-integrated-mean-curvature-off-the-protected-neighborhood)可在保持三镜核心时精确实现足够小的整时双目标，导数来自真腰柱总转角与整球高斯–博内。另一件未插柱的真实118段三轴物，十二面荷细格把面积和总均曲率相对它自己初值的差收至约6.92/3.23 ppm，细格焦率3.36033已超目标半径的允许值，固定W两谱 .97872–1.03190。18个法向场分别作原弦内四次时间插值后，473钟独立重价的面积和总均曲误差为 .000091/.661 ppm，全谱 .99703949–1.00245764、归一焦峰 .993564。另54个法切场的加权更新未降独网全谱。全时管与完整共同谱待证。
 
-[沿三个镜面伸长](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#positive-separation-of-the-mirror-halves-preserves-the-entire-normal-tube)给可直接算的有限修正。每个非负半宽在镜处增加整柱/交点矩形，任意新增宽度都保全旧双侧法管。面积是三宽的二次式，总均曲率增量为各宽之和乘2π。对真实三弧周长可用单调二次根精确配两积分。修正后的初径、同相标距和较长镜弧的整图应变仍须在同一新物支付。
+[沿三个镜面伸长](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#positive-separation-of-the-mirror-halves-preserves-the-entire-normal-tube)给可直接算的有限修正。每个非负半宽在镜处增加整柱/交点矩形，任意新增宽度都保全旧双侧法管。面积是三宽的二次式，总均曲率增量为各宽之和乘2π。对真实三弧周长可用单调二次根精确配两积分。237钟的正宽试验同时留下两个面积窗各约 .000010 的余量，实测初径2.98743474，同相标余约.0000954，要求的法管比原严界大 .00002252。精确两积分仍须整个时段的有向包络，初径上界、加厚法管和伸长镜弧的全张量须在同一新物支付。
 
 ## 正帽与跨型带如何接成整球
 
