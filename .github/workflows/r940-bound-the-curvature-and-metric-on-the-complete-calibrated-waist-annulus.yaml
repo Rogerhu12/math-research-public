@@ -23,6 +23,10 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_enclose_the_actual_gauss_curvature_through_a_registered_waist_collar_of_the_full_118_chord_motion.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_area_and_total_mean_curvature_of_the_actual_calibrated_sphere_with_directed_gauss_remainders.py
             /topics/visible-flex-new-mechanism/scripts/r940_integrate_the_true_vertical_mirror_sections_of_the_eighteenth_degree_and_joint_time_spheres.py
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_intrinsic_focal_resultant_on_the_analytic_radial_cells_of_the_actual_time_polynomial_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_register_the_true_degree_eighteen_spheres_by_area_and_price_all_equal_density_triples.py
+            /topics/visible-flex-new-mechanism/scripts/r940_price_the_complete_two_moment_normal_square_support_on_the_degree_eighteen_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r940_fit_three_mirror_lengths_area_and_integrated_mean_curvature_on_each_physical_sphere.py
             /topics/visible-flex-new-mechanism/scripts/r940_bound_the_actual_normal_and_two_tangential_fields_on_the_calibrated_quartic_time_sphere.py
       - name: Install numerical and ball arithmetic
         run: python -m pip install --quiet numpy scipy python-flint
@@ -42,7 +46,7 @@ jobs:
           options=json.loads(Path('topics/visible-flex-new-mechanism/computations/20261212-certified-collar-of-the-calibrated-continuous-equatorial-metric.json').read_text())
           joint=options.get('joint_time_sections',{})
           if options.get('constrained_focal_boxes') or any(joint.get(key) for key in
-                 ('directed_full_disk','whole_time_moments','intrinsic_point_witnesses','intrinsic_negative_mass')):
+                 ('directed_full_disk','whole_time_moments','intrinsic_point_witnesses','intrinsic_negative_mass','area_control_nodes','diagnostic_cases')):
               revision='a9b28aad71be0e52e2cc4b5683ed147c899a9b34'
               relative='topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py'
               subprocess.run(['git','fetch','--no-tags','--depth=1','--filter=blob:none','origin',revision],check=True)
