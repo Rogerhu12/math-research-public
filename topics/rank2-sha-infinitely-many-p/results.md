@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2471（Inert auxiliaries prescribe the original ordinary angular row and detect the complete cubic derivatives）**。强分裂研究素数，在惯性辅助可逐一指定全部 $\varphi(r-1)/2$ 条定向忠实行至任给精度。与旧 Selmer 及秩一伴点至多一条剩余关系，能择两枚辅助隔离原单位并给独立旧点行。真实一导二导目标奇异值非零恰等价原 $\Sha[r]=0$。[完整证明](results/R2471-inert-auxiliaries-prescribe-the-original-ordinary-angular-row-and-detect-the-complete-cubic-derivatives.md)。
+
 - **R2470（A power-sized improvement past the middle derivative of the actual prime-order Heegner traces）**。计数实际环类迹的 Gauss 分点。高度平均与整格精确维数给 $\binom pw/2\le p^{\max(0,(p-1)/2-b-1)}$。真 shifted 两族缺陷 $b\le (p-1)/2-cp^{1/67}/\log p$，幂次多个中位以下导数非零。[完整证明](results/R2470-a-power-sized-improvement-past-the-middle-derivative-of-the-actual-prime-order-heegner-traces.md)。
 
 - **R2469（An integral global cofactor by moving regular primes with no two-variable mu hypothesis）**。两型均不用二变量 $\mu$ 假设。在任意有限异常分裂角群逐个取模范数元后，可在任意深正则射线上提升的全局类都是有符号最大子式向量的整倍数。极限矩阵的余子式无高度一公因子。水平特化后仅可能旧 Frobenius 因子，在相应位置改严格并用 R2465 排除。[完整证明](results/R2469-an-integral-global-cofactor-by-moving-regular-primes-with-no-two-variable-mu-hypothesis.md)。
