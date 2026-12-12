@@ -7,16 +7,17 @@
     "id": 16610932007,
     "zip": "71094b26325a609919714232f1d32dcf5f6258e6e84222b7c1aef5b44143c41b"
   },
-  "literal_cylinder": true,
-  "cylinder_core": ".00000390625",
-  "cylinder_outer": ".001",
-  "logarithmic_slices": 40,
-  "angle_depth": 4,
-  "stop_after": 4,
-  "local_original_radius": ".29905",
-  "local_relative_metric": ".0002",
-  "initial_diameter_budget": "2.987208792",
-  "time_depth": 4,
-  "local_radial_depth": 3,
-  "actual_per_chord": true
+  "parallel_moments": true,
+  "fft_count": 8192,
+  "moment_quadratures": [
+    [
+      4,
+      64
+    ],
+    [
+      8,
+      128
+    ]
+  ],
+  "moment_steps_per_chord": 2
 }
