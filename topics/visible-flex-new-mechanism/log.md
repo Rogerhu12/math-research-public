@@ -373,3 +373,5 @@
 - 2026-12-12 12:32 UTC C [凸合新初肩的特征曲率界](results/R940-the-half-opened-Hu-cylinder-forces-a-curvature-excess-on-a-causal-sector-for-every-C2-exact-isometric-ramp.md#the-changed-initial-shoulder-with-its-original-exponential-face) 在真实指数近脸的一个中时强迫 \(R|\mathrm{II}_{\rho\rho}|>1.00873976\)；全区间有向证验证了单侧比较所需的单调性。已经释放近脸的实坡仍可改形。
 
 - 2026-12-12 12:28:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [物理面上双侧热重标](results/R940-a-two-sided-parabolic-relabeling-of-thick-spheres-with-error-loss-linear-in-heat-time.md) 光滑任意厚球，正向上墙和逆向上墙同受控。真谱只增Cs，C只需两侧曲率，像与厚度不动，标位移O(√s)。续统一寿命、正热时紧性及控累计损。
+
+- 2026-12-12 12:52 UTC C [异向直母的整块平近脸](results/R940-a-developable-Hu-near-face-with-varying-rulings-preserves-its-whole-material-metric-and-supplies-both-shoulder-jets.md) 在凸合初肩上各相精确保 \(ds^2+dz^2\)，允许 \(\mathrm{II}_{sz}\) 随腰位变化。原近脸误 .06358，实际整肩17时仍有焦比 1.19286243、足比 1.16311602，缺口落在过渡环。
