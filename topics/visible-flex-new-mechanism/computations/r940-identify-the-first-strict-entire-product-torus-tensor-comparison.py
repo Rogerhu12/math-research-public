@@ -1,0 +1,3 @@
+PROOF_RUN=48963399765
+PROOF_HASH='570e554eec3a19307e06f116e93159c8e7c204858a0421a9bf8620fa0e7791fa'
+RECEIPT='directed_point_comparison_and_complete_relative_metric_of_the_genuine_product_reference_physical_update.json'
