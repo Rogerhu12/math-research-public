@@ -371,3 +371,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.782.** [A common denominator lower bound for compressed sums of finitely many integral rotations](results/R57-782.md). 对一侧仅有限个内旋转的有效组，另一侧允许无穷和。本侧高斯共同分母的模至少为辅助高斯整数模的固定正比例，常数由复均匀化确定，不依赖系数大小或项数。
 
 - **R57.783.** [No compression of any finite sum on the full disk at a split prime away from the denominators](results/R57-783.md). 通过保支撑微分算子、同时消去各项低阶系数及子空间定理，去掉 R782 的分母大小限制。每个有效正组的两侧都必须无穷，任何非空正组的最低行及最低列也都必须无穷。
+
+- **R57.784.** [A common analytic bound for the two actual consecutive ratios, without reference sections](results/R57-784.md). 以不含供体、符号选择和素数参数的同一组有理权重，构造两行系数三角表。所有 (p−χ₋₄(p))/4 整除 M 的大素数同时适用，惰性去掉主指数后的系数代价降至每 p²−1 阶至多两个 p 因子。
