@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth**](results/R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth.md) 已证明。若整点实际达到正规化子深度 h，则前 h 个反圆分 p 主层逐层只由 (K,p) 决定。各层 K(μ_{p^n}) 的指定单位格在圆分群环上自由秩一，与本地单位格同构。证明在范数前先在子群上精确除以 p^{n−1}，再算整格行列式。
+
+实际对角给到 2h−1 层，余下至多 h−1 层仍可能相差未分歧角色。还要处理全部真极点的赋值贡献。 利用已证的整格局部同构检验余层主化障碍，另把真极点阶引入单位格。
+
 [**R2119-exact-dyadic-logarithms-at-every-gaussian-reflection**](results/R2119-exact-dyadic-logarithms-at-every-gaussian-reflection.md) 已证明。固定 H′ 及任意阿贝尔条件，r≡−1 mod 2^t 的任一反射定向给同一个单位指数的余数精确均匀分布；已有二次符号后每多一位仍均分。固定二进盘给出的指数时，分裂型的全部 i 稳定标记也至多有 (p−1)/2^{t+1} 比例通过。
 
 单个反射的精确密度仍允许全体实际素因子落在通过集合。需把指数的大小或素因子的整体乘积与这些余数联立。 继续分析二阶项与基本单位二进对数的直接联系；主线检验高层普通单位的唯一性。

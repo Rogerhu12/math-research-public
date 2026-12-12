@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth**](results/R2119-the-ordinary-unit-line-through-the-entire-attained-cartan-depth.md) 已证明。若整点实际达到正规化子深度 h，则前 h 个反圆分 p 主层逐层只由 (K,p) 决定。各层 K(μ_{p^n}) 的指定单位格在圆分群环上自由秩一，与本地单位格同构。证明在范数前先在子群上精确除以 p^{n−1}，再算整格行列式。
+
 - [**R2119-exact-dyadic-logarithms-at-every-gaussian-reflection**](results/R2119-exact-dyadic-logarithms-at-every-gaussian-reflection.md) 已证明。固定 H′ 及任意阿贝尔条件，r≡−1 mod 2^t 的任一反射定向给同一个单位指数的余数精确均匀分布；已有二次符号后每多一位仍均分。固定二进盘给出的指数时，分裂型的全部 i 稳定标记也至多有 (p−1)/2^{t+1} 比例通过。
 
 - [**R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line**](results/R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line.md) 已证明。整 j 的首个反圆分 p 次域只由 (K,p) 决定，无须 p 不除 h_K。在 K(ζ_p) 上其根式恰为普通单位的 ω ε_K 直线，在 p 处必须非零。因而 h_K=o(p³) 时同一 (K,p) 所有整 j 合计 O(p³)，与 p 类秩无关。
