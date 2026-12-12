@@ -123,3 +123,5 @@
 - [R2283](results/R2283-three-widths-of-world-tangent-strain-on-one-frozen-initial-sphere.md) 固定 R2279 初面，三种宽度 468 个系数的附加切向应变均未改善 88 钟 1.618405267 ppb 的峰。
 
 - [R2311](results/R2311-shared-wave-energies-coupled-to-physical-fields-across-time.md) 共同初能量及实物场在 13 钟联合逐点拟合为 2.476944 ppb，八钟训练后外推为 2.934376 ppb。
+
+- [R2315](results/R2315-finite-scale-gram-and-curvature-costs-of-actual-common-waves.md) 测得四片同相位实物，慢导校正在正曲率片令 30 ppb 初能余差降至 14.310 ppb，曲率仍达 3.06368。
