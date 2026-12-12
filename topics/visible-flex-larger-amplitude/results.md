@@ -51,3 +51,5 @@
 - [R2545](results/R2545-physical-parabolic-two-gram-development-and-the-single-radial-curvature-price.md) 定高水平投影满足正性条件时可在整环带精确实现角、混两项，径向度量价由一个曲率源控制。
 
 - [R2549](results/R2549-common-native-polar-start-for-prescribed-height-development.md) 保持实际高度的双分量解在两个原材料极点唯一正规起步，有统一正半径。
+
+- [R2586](results/R2586-fixed-endpoint-position-corrections-over-all-twenty-six-time-intervals.md) 同一 B 初面保留 26 个正时刻，段内位置修正到八次后 650 次抽查最大 .56645 ppm，24 段低于 1.886 ppb。
