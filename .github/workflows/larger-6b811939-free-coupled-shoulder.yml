@@ -1,4 +1,4 @@
-name: Test all seven broken mirror characters in the physical Gram Hessian of the fixed refined motion
+name: Continue all eighteen original clocks with finer positions and eight held clocks on two separate frozen references
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4,5]
+        part: [0,1,2,3,4,5,6,7]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -873,223 +873,120 @@ jobs:
               E,F,G=np.moveaxis(O.ref,-1,0)
               O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
               return A,predict
+          def fullk(A,B,ref):
+              E,F,G=np.moveaxis(togram(B),-1,0)
+              D=E*G-F**2
+              u=np.cross(B[:,:,1],B[:,:,2])/np.sqrt(D)[:,:,None]
+              l,m,n=[dot(u,B[:,:,i]) for i in (3,4,5)]
+              t=(l*G-2*m*F+n*E)/(2*D)
+              k=abs(t)+np.sqrt(np.maximum(0,t*t-(l*n-m*m)/D))
+              i,j=np.unravel_index(k.argmax(),k.shape)
+              x,y,q=A.grid
+              return [float(k[i,j]),int(i<len(x)),float(np.r_[x,y][i]),float(q[j])]
+          def fit(A,B):
+              z=np.zeros(A.n);O=A.O;hist=[];start=time.monotonic()
+              for i,(p,h,mu) in enumerate([(2,1.,4.e-12),(2,1.,1.4e-13),(2,1.,3.e-14),(2,1.,7.e-15),(2,1.,4.e-15),(2.6,.85,1.e-14),(3.2,.65,2.e-14),(4.2,.48,4.e-14),(6,.38,1.e-13),(9,.22,2.e-13)]):
+                  U=B+A.real(z)
+                  r,J=O.residual(U,True)
+                  w=dot(r,r);s=w.mean()+1.e-26
+                  beta=np.minimum(4.e3,(1.+w/s)**(.25*p-.5))
+                  try:solve=A.solve(J*beta[:,:,None,None,None],mu)
+                  except np.linalg.LinAlgError:solve=A.solve(J*beta[:,:,None,None,None],max(1.8e-14,mu))
+                  y=solve(r*beta[:,:,None])
+                  d=A.real(y)
+                  linear=np.einsum('ijrhl,ijlh->ijr',J,d[:,:,1:3])
+                  u=solve((O.residual(U+d)-r-linear)*beta[:,:,None])
+                  del solve
+                  # The only step selection is a continuous exponential average of signed nonlinear costs.
+                  e=A.real(u)
+                  E=lin(J,e)+qres(O,d)
+                  F=qres(O,d+e)-qres(O,d)-qres(O,e)
+                  G=qres(O,e)
+                  rr=np.stack([r.ravel(),linear.ravel(),E.ravel(),F.ravel(),G.ravel()])*np.tile(beta.ravel(),(3,1)).T.ravel()
+                  cost=rr@rr.T
+                  trial=h*np.r_[2.**(-np.arange(8)),0.]
+                  phi=trial[:,None]**np.arange(5)
+                  val=np.einsum('ki,ij,kj->k',phi,cost,phi)
+                  alpha=np.exp(-(val-val.min())/(.003*(cost[0,0]+1.e-29)))
+                  h=float(alpha@trial/alpha.sum())
+                  z=z+h*y+h*h*u
+                  q=O.residual(B+A.real(z))
+                  hist.append([p,h,mu,stats(r),stats(r+linear),stats(q),float(z@A.b)])
+                  print('FIT',i,hist[-1],time.monotonic()-start,flush=True)
+              return z,hist
+          fixed=[[16599790198,"1e780437eb62039d907ea6edf42ba8e5fec71539238e14c76dc741dee7598859",6,"6844290e8c3ab56c7bc19e536a4f1a56eef733575d7d2868138467ada317e0c0"],[16598574258,"6a4a844232d5d2acd4fb82a0ff4a570fc565cc4aabec4064a74de3170e88b6ea",6,"4eb137a8dab68e67e31685cdefed5abfcafde01bf932bb8d4700281c5fbed8e6"],[16598672418,"45deedb29b2106ed8cd8d00962bf49f9f21996b08cca765d212d5ca9882cc48b",6,"35809e3c1879082978467420b074a11518d6eeb29f39b54ce01325a034d46918"]]
+          adapt=["Adapt",0,16600865074,"fe54bc25d6afe811321f51dedc0dcb5926210fbffefd6a9d8cdfdfe268b762d4",8,"32c8eed1c5cd2e4c3ca76769f1afaf2084d7e83c147e359782be156bfbc54ad5"]
+          def previous(variant):
+              if variant:return profile(adapt)[1]
+              z=[];ts=[]
+              for aid,sha,count,inner in fixed:
+                  raw=get_file(aid,sha).read("coupled-state.npz")
+                  assert hashlib.sha256(raw).hexdigest()==inner
+                  with np.load(io.BytesIO(raw)) as f:
+                      cfg=f["cfg"].tolist();k=float(f["peak"])
+                      assert cfg==[252,189,79] and k==.831
+                      ts.extend(f["ts"].tolist());z.append(f["Z"].copy())
+              return dict(cfg=cfg,peak=k,ts=np.array(ts),Z=np.vstack(z))
+          def third(cfg,setup,pitch,p,shift):
+              global peak
+              A,before=stack(cfg,setup[:2],pitch,p,shift);O=A.O
+              f=setup[2]
+              peak=float(f["peak"])
+              U=Band(f["cfg"],A.grid);del U.O
+              if "ini" in f:
+                  V=Band(f["ini"],A.grid)
+                  tx=V.real(f["z0"],True);del V
+              else:tx=0.
+              from scipy.interpolate import CubicSpline
+              w=CubicSpline(np.r_[0.,f["ts"]],np.eye(len(f["ts"])+1),axis=0)
+              peak=pitch
+              def compose(t):
+                  a=w(t)
+                  return before(t)+tx*a[0]+U.real(a[1:]@f["Z"],True)
+              O.ref=togram(compose(0.))
+              E,F,G=np.moveaxis(O.ref,-1,0)
+              O.c=F/E;O.a=1/np.sqrt(E);O.d=1/np.sqrt(G-F*O.c)
+              return A,compose
+          def check(cfg,peak,design,part):
+              setup=profile(cases[0]),profile(layers[1]),previous(design)
+              ts=times[part]
+              print("WARM",cfg,peak,design,part,ts,flush=True)
+              A,base=third(cfg,setup,peak,5,.5)
+              Z=[];H=[]
+              for t in ts:
+                  z,h=fit(A,base(t))
+                  Z.append(z);H.append(h)
+                  np.savez_compressed('coupled-state.npz',cfg=cfg,peak=peak,design=design,ts=ts,Z=Z)
+                  Path('coupled-progress.json').write_text(json.dumps(H)+'\n')
+              del A,base
+              T,base=third(cfg,setup,peak,7,.367)
+              data=[]
+              for t,z in zip([0.]+ts,[np.zeros(T.n)]+Z):
+                  b=T.O.baseline(t)
+                  old=base(t);u=old+T.real(z,True)
+                  note=T.O.inspect(u,b)
+                  note.update(t=float(t),anchor=float(z@T.b),start=T.O.inspect(old,b)['peak'],Kpoint=fullk(T,u,b))
+                  s=T.O.residual(u)
+                  z0=note['where'][0]
+                  x,y,q=T.grid
+                  m=togram(u)
+                  rms=np.sqrt(np.mean(dot(s,s),axis=1))
+                  blocks=[(0,len(x)),(len(x),len(m))]+[(int(k),int(l)) for k,l in zip(np.searchsorted(x,[0.,.35,1.,1.54,1.9]),np.searchsorted(x,[.35,1.,1.54,1.9,X]))]
+                  note["bands"]=[[float(z) for z in stats(s[i:j])[:2]] for i,j in blocks if i<j]
+                  print("RELOCKED",json.dumps(note),flush=True)
+                  data.append(note)
+              Path('coupled-report.json').write_text(json.dumps(dict(history=H,audit=data))+'\n')
+              print('FINISHED_COUPLED',len(Z),hashlib.sha256(Path('coupled-state.npz').read_bytes()).hexdigest(),flush=True)
           cases=[["Tile",3,16587483860,"4853291a58d2857793a65d10c609cb7e33f385aa0a736aeffdd17fba72ee40a7",8,"8f0eab75b8df97c87651d8598174ea452b25ffbe88698ddf347588cfa2e829ff"]]
           layers=[["Stairs",0,16596258362,"511f1671e696dadb086076fabf7340c50719f41026eef353586e3719dbbf9728",7,"0a1673516b7dd53dcf1576b18dd6eef30fe0460f82e9b526e44ad7abf47e09c4"],["Stairs",1,16595668723,"56b3f093e0e7d024e52e212daeaad8ad88ae87441b6cc2a8565c525842e668bf",7,"9f68bcc8612991f53bab1d1adffd795cd9498b78d2237dbb0fb22d3242d1a8aa"]]
-          def extra_basis(nx,ny,L,grid):
-              x,y,q=grid;R=geom.R
-              ex=geom_knots(nx,X);ey=geom_knots(ny,R)
-              S=spline(ex);D=spline(ey)
-              def J(F,t):return np.stack([F(t,nu=u) for u in range(3)])
-              a,b=seam
-              A=np.array([[1,0,0],[0,a,0],[0,b,a*a]])
-              J1=J(S,X)[:,-3:];J2=J(D,R)[:,::-1][:,:3]
-              M=np.linalg.solve(J1,A@J2)
-              N=nx+ny+7
-              I=np.arange(N*3*L,dtype=np.int32).reshape(N,3,L)
-              loc=I.copy();mult=np.ones_like(I,dtype=float)
-              # Collapse the two endpoint jets towards the interior of the band.
-              for h in range(3):
-                  if (h==2)^bool(cz):
-                      mult[0,h]=0.;loc[1,h]=I[2,h];mult[1,h]=ex[1]/(ex[1]+ex[2])
-                  else:loc[0,h]=I[1,h]
-                  mult[-3:,h]=0.
-                  if (h!=2)^bool(cx)^bool(cy):
-                      mult[-3,h,0]=1.;mult[-2,h,0]=ey[1]/(ey[1]+ey[2])
-                      loc[-2,h,0]=I[-3,h,0]
-                  else:
-                      mult[-1,h,0]=mult[-2,h,0]=mult[-3,h,0]=mult[-3,h,1]=1.
-                      loc[-1,h,0]=I[-2,h,0]
-                      if (h==1)^bool(cy):mult[:,h,0]=0.
-              funcs=[]
-              for h in range(3):
-                  t=S(x,nu=h);out=np.zeros((len(x)+len(y),N))
-                  out[:len(x),:nx+2]=t[:,:-3]
-                  out[:len(x),nx+2:nx+5]=t[:,-3:]@M
-                  out[len(x):,nx+2:]=D(y*R,nu=h)[:,::-1]
-                  funcs.append(out)
-              return funcs,loc.ravel(),mult.ravel()
-          class Mirror:
-              def __init__(self,cfg,grid):
-                  self.grid=grid
-                  nx,ny,L=cfg
-                  self.L=L
-                  U,self.loc,self.mult=extra_basis(nx,ny,L,grid)
-                  x,y,q=grid
-                  self.N=U[0].shape[1];self.n=self.N*3*L
-                  self.raw=U
-                  s=len(x)
-                  V=U[0].copy()
-                  V[s+1:]/=(y[1:,None]*geom.R)
-                  V[s]=U[1][s]
-                  self.D=[csr_matrix(e) for e in [U[1],V]]
-                  self.Q=[];self.mm=[]
-                  for h in range(3):
-                      m=np.arange(int((h!=2)^bool(cx)^bool(cy)),2*L,2)[:,None];w=m*q
-                      self.Q.append([np.sin(w) if (h==1)^bool(cy) else np.cos(w),m*np.cos(w) if (h==1)^bool(cy) else -m*np.sin(w)])
-                      self.mm.append(m)
-                  self.b=np.zeros(self.n)
-                  if cx+cy+cz<3:
-                      # One translation or rotation character. Use the value at a marked waist vertex.
-                      hh=(0 if cx else 1) if not cz else 2
-                      if cx*cy:hh=1
-                      at=-1 if cy and not cx else 0
-                      g=np.zeros((self.N,3,L));g[:,hh]=U[0][0,:,None]*self.Q[hh][0][:,at]
-                      self.b=self.reduce(g.ravel())
-                      assert np.linalg.norm(self.b)>.8
-              def reduce(self,g):
-                  return np.bincount(self.loc,weights=self.mult*g,minlength=self.n)
-              def real(self,z,full=False):
-                  x,y,q=self.grid
-                  Z=(z[self.loc]*self.mult).reshape(self.N,3,self.L)
-                  out=np.zeros((len(x)+len(y),len(q),6,3))
-                  for h in range(3):
-                      b,c=self.Q[h]
-                      m=self.mm[h].T
-                      d,e=[T@Z[:,h] for T in self.D]
-                      out[:,:,1,h]=d@b;out[:,:,2,h]=e@c
-                      if full:
-                          U,_,W=self.raw
-                          p=U@Z[:,h];v=W@Z[:,h]
-                          s=len(x);u=d.copy();w=-p*m*m
-                          r=y[1:,None]*geom.R
-                          u[s+1:]=(d[s+1:]-e[s+1:])/r
-                          w[s+1:]=(d[s+1:]-m*m*e[s+1:])/r
-                          u[s]=v[s]/2;w[s]=(1.-m*m/2)*v[s]
-                          out[:,:,0,h]=p@b;out[:,:,3,h]=v@b
-                          out[:,:,4,h]=u@c;out[:,:,5,h]=w@b
-                  return out
-              def adj(self,V):
-                  rhs=np.zeros((self.N,3,self.L))
-                  for h in range(3):
-                      for l in range(2):
-                          rhs[:,h]+=self.D[l].T@(V[:,:,h,l]@self.Q[h][l].T)
-                  return self.reduce(rhs.ravel())
-              def blocks(self):
-                  # Four radial products per entry on each of the eight block diagonals including rim fill.
-                  I=np.arange(self.N)[:,None]+np.arange(8)[None,:]
-                  bases=[]
-                  for a in self.D:
-                      for b in self.D:
-                          left=a[:,np.minimum(I.ravel(),self.N-1)]
-                          right=b[:,np.repeat(np.arange(self.N),8)]
-                          bases.append(left.multiply(right).T)
-                  return hstack(bases,format='csr')
-              def form(self,V):
-                  W=self.blocks()
-                  L=self.L
-                  ab=np.zeros((self.n,24*L))
-                  for f in range(3):
-                      for g in range(3):
-                          n=V.shape[0];mom=np.empty((4,n,L,L))
-                          for u in range(2):
-                              for v in range(2):
-                                  k=np.einsum("ijr,ijr->ij",V[:,:,:,f,u],V[:,:,:,g,v])
-                                  for j in range(0,n,96):
-                                      h=k[j:j+96,None,:]
-                                      mom[2*u+v,j:j+96]=(self.Q[f][u]*h)@self.Q[g][v].T
-                          R=np.ascontiguousarray(W@mom.reshape(4*n,-1))
-                          scatter(self.N,L,f,g,ab.ctypes.data,R.ctypes.data,self.loc.ctypes.data,self.mult.ctypes.data)
-                          del R,mom
-                  return ab.T
-              def pressure(self,V):
-                  W=self.blocks()
-                  L=self.L
-                  ab=np.zeros((self.n,24*L))
-                  for f in range(3):
-                      for g in (f,):
-                          n=V.shape[0];mom=np.empty((4,n,L,L))
-                          for u in range(2):
-                              for v in range(2):
-                                  k=V[:,:,u,v]
-                                  for j in range(0,n,96):
-                                      h=k[j:j+96,None,:]
-                                      mom[2*u+v,j:j+96]=(self.Q[f][u]*h)@self.Q[g][v].T
-                          R=np.ascontiguousarray(W@mom.reshape(4*n,-1))
-                          scatter(self.N,L,f,g,ab.ctypes.data,R.ctypes.data,self.loc.ctypes.data,self.mult.ctypes.data)
-                          del R,mom
-                  return ab.T
-          from scipy.linalg.blas import dtbsv,dsbmv
-          def examine(B,U,O,z,mu,seed):
-              r,J=O.residual(U,True)
-              H=B.form(J)
-              d=np.maximum(H[0],1.e-6)
-              H[0]+=mu*d
-              L=cholesky_banded(H,lower=True,overwrite_ab=True,check_finite=False)
-              del H
-              a,c,b=O.a,O.c,O.d
-              x,y,w=np.moveaxis(r,-1,0)
-              V=np.empty(r.shape[:2]+(2,2))
-              V[:,:,0,0]=a*a*x-np.sqrt(2)*a*b*c*y+b*b*c*c*w
-              V[:,:,0,1]=V[:,:,1,0]=a*b*y/np.sqrt(2)-b*b*c*w
-              V[:,:,1,1]=b*b*w
-              K=B.pressure(2.*V);del V
-              hh=L.shape[0]-1
-              def tr(v,flag=0):
-                  return dtbsv(hh,L,v,lower=1,trans=flag)
-              b=tr(B.b);b/=max(np.linalg.norm(b),1.e-40)
-              def proj(v):return v-b*(b@v)
-              def mv(v):
-                  t=tr(proj(v),1)
-                  return proj(tr(dsbmv(hh,1.,K,t,lower=1)))
-              G=np.random.default_rng(seed)
-              v=proj(G.standard_normal(B.n))
-              X=[];Y=[]
-              for it in range(40):
-                  v/=np.linalg.norm(v)
-                  y=mv(v)
-                  X.append(v);Y.append(y)
-                  P=np.stack(X)
-                  v=y.copy()
-                  for _ in range(2):v-=P.T@(P@v)
-                  if np.linalg.norm(v)<1.e-22:break
-              E=P@np.stack(Y).T
-              l,V=np.linalg.eigh(.5*(E+E.T))
-              vals=[]
-              for j in [0,-1]:
-                  y=tr(proj(V[:,j]@P),1)
-                  f=B.real(y);g=lin(J,f);q=qres(O,f)
-                  den=float((g*g).sum())
-                  en=float(2.*(r*q).sum())
-                  high=float((q*q).sum())
-                  opt=max(0.,-(den+en)/(2*high))
-                  cost0=(r*r).sum()
-                  change=(opt*(den+en)+opt**2*high)/cost0
-                  vals.append([l[j],den,mu*d@(y*y),en,en/den,opt,change,np.linalg.norm(E@V[:,j]-l[j]*V[:,j]),float(B.b@y)])
-              return vals,float(np.max(abs(E-E.T)))
-          arch=[[16599790198,"1e780437eb62039d907ea6edf42ba8e5fec71539238e14c76dc741dee7598859",6,"6844290e8c3ab56c7bc19e536a4f1a56eef733575d7d2868138467ada317e0c0"],[16598574258,"6a4a844232d5d2acd4fb82a0ff4a570fc565cc4aabec4064a74de3170e88b6ea",6,"4eb137a8dab68e67e31685cdefed5abfcafde01bf932bb8d4700281c5fbed8e6"],[16598672418,"45deedb29b2106ed8cd8d00962bf49f9f21996b08cca765d212d5ca9882cc48b",6,"35809e3c1879082978467420b074a11518d6eeb29f39b54ce01325a034d46918"]]
+          times=[[.015225383132953851,.11,.31640625,.51953125, .573, .622],[.697,.703125,.735,.776,.814,.856],[.8809,.916,.951,.989,.995,1.]]
+          times.append([.029,.1464466094067262,.211,.505,.747,.7938926261462365,.8535533905932737,.934])
           if __name__=="__main__":
               j=int(os.environ["SECTION"])
-              family,ix=[(1,1),(1,3),(1,5),(2,1),(2,5),(0,0)][j]
-              aid,sha,count,inner=arch[family]
-              raw=get_file(aid,sha).read("coupled-state.npz")
-              assert hashlib.sha256(raw).hexdigest()==inner
-              with np.load(io.BytesIO(raw)) as f:
-                  z=f["Z"][ix].copy();t=float(f["ts"][ix])
-                  cfg=f["cfg"].tolist();peak=float(f["peak"])
               pLevel=2
-              setup=profile(cases[0]),profile(layers[1])
-              result=[]
-              for step,(p,offset,sizes) in enumerate([(4,.394,[(115,78,37),(169,117,56)]),(5,.5,[(214,153,66)])]):
-                  A,base=stack(cfg,setup,peak,p,offset)
-                  U=base(t)+A.real(z)
-                  O=A.O;grid=A.grid;del base,A
-                  r=O.residual(U)
-                  print("EVEN_RMS",t,step,stats(r),flush=True)
-                  for counts in sizes:
-                      for m in range(1,8):
-                          cx,cy,cz=m&1,(m>>1)&1,m>>2
-                          B=Mirror(counts,grid)
-                          mu=2.e-14
-                          try:test=examine(B,U,O,z,mu,m*46+j)
-                          except np.linalg.LinAlgError:
-                              mu=2.e-13;test=examine(B,U,O,z,mu,m*46+j)
-                          report=[t,counts,m,mu,*test]
-                          print("MIRROR_HESSIAN",json.dumps(report),flush=True)
-                          result.append(report)
-                          Path("coupled-report.json").write_text(json.dumps(result)+"\n")
-                          del B
-                  del U,O
-              print("MIRROR_RETURN",len(result),hashlib.sha256(Path("coupled-report.json").read_bytes()).hexdigest(),flush=True)
+              design,part=divmod(j,4)
+              cfg,peak=[([324,216,87],.83),([264,184,80],.647)][design]
+              check(cfg,peak,design,part)
           INLINE_PROGRAM
           python -m py_compile coupled.py directed_geometry.py actual_endpoints.py
           pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 jax[cpu]==0.4.38
@@ -1109,7 +1006,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-seven-${{ matrix.part }}
+          name: coupled-complete-cap-fourth-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
