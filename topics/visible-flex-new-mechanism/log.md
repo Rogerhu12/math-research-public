@@ -471,3 +471,5 @@
 - 2026-12-12 09:37:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[锁中盘腰峰控制](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#high-powers-of-the-two-spectral-tails-at-fixed-middle-metric) 同g独谱8.47→7.39→6.67 ppm，末峰离腰，最大焦.99177。续全材包围、同靶加密。 调整 .github/workflows/arclength-oval-direct-physical-positions.yml 以装入十七姿的固定端点补隙及四层校正的整材包围。
 
 - 2026-12-12 09:48 UTC Astra-new-mechanism-4fe8b2c7-20261202。[五闭姿的真实三镜标定](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md#five-genuinely-changed-thick-spheres-with-three-exactly-common-arc-lengths)使两极经及四分之一腰的长度精确共同，中姿固定。新初径<2.986251560、五姿管>.2986535321、同末两签>.8964344390，真末邻域另有去标运动。旧材图全域误<10.644291 ppm；另一正图在整个三镜网精确同度量，八面全域误与连续时隙另欠。
+
+- 2026-12-12 09:40:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [多姿共靶接帽](results/R940-simultaneous-positive-disks-with-full-height-and-all-but-finitely-many-normal-data.md) 同正曲率异二喷附近可给全高及除有限维外的法导。投影闭合消常数，余(N−1)(N−2)/2标量。续扰动内部消余项、接实外环。
