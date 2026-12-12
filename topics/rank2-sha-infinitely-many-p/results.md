@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2673（The bare rank-two Robert spectrum and one common denominator in every entry of a rational circulant）**。只用 $A=E_{225}$ 的真 Robert 系数。第 $i$ 野层把两逆角乘积除 $p^{i+1}$ 和正谱差的平方，用 Frobenius 迹 $a_{p^{2(n-i)}}$ 加权。所得有理对称循环矩阵所有元素之差都是整数，每项精确分母都是 $p^{(n-4v_p U'_p(0))_+}$。还可按整数矩阵修正为半正定，精确得到积分增广格及其有限判据。[完整证明](results/R2673-the-bare-rank-two-robert-spectrum-and-one-common-denominator-in-every-entry-of-a-rational-circulant.md)。
+
 - **R2672（The unsquared Pfaffian in the two unmodified point reductions and a necessary exceptional denominator）**。两源未修正点在两个半纤维的约化行列式给无平方旧 Pfaffian，余核 $R_h/(\Theta)$，最优旧角轴剩余余维 $d/2$。原分子对交换点轨道的商满射旧 $\Theta$ 理想，任意预设 $h$ 逼整关系分母至少 $p^h$。每个活动旧角色在同一深 $q$ 上都有新非平凡角色使 $A,C$ 中心值及 $B$ 首导同时非零。[完整证明](results/R2672-the-unsquared-pfaffian-in-the-two-unmodified-point-reductions-and-a-necessary-exceptional-denominator.md)。
 
 - **R2671（A denominator-free rational integer from the unsquared theta sections recovers the full first-derivative valuation）**。同一原分点群上目标与参考的 sigma 值乘法交叉群环经固定整化下降至 $\mathcal O_K$。取其线性矩 $m_n$ 及单位根 $\gamma$，有理整数 $\operatorname{Tr}(\gamma^n m_n)$ 在模 $p^n$ 精确读 $t=v_p U'(0)$，分离共轭处的单标量高度 $p^{n/2}$ 最优。[完整证明](results/R2671-a-denominator-free-rational-integer-from-the-unsquared-theta-sections-recovers-the-full-first-derivative-valuation.md)。
