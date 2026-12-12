@@ -1,6 +1,7 @@
 """Analytic enclosure of both physical Steiner moments on every time of the degree-ten sphere."""
 from fractions import Fraction as F
 from math import comb
+from functools import lru_cache
 from pathlib import Path
 import json,sys
 import numpy as np
@@ -8,6 +9,8 @@ from flint import arb,ctx
 import r940_certify_both_actual_diameters_and_marked_positions_of_the_sphere_after_releasing_its_initial_tenth_degree_profile as end
 
 dy=end.dy
+end.kernel=lru_cache(maxsize=32)(end.kernel)
+end.fejer_average=lru_cache(maxsize=16)(end.fejer_average)
 def frac(x):return arb(x.numerator)/x.denominator
 
 def weights(t,block):
@@ -57,15 +60,24 @@ def norms(F,n=64):
     return dy(l)-arb('2e-9'),dy(w)+arb('2e-9'),dy(h)+arb('2e-9')
 
 def analytic_bounds(B,cfg):
-    mid=split(B)[0][-1];l,W,H=norms(mid)
-    vals=[norms(row-mid) for row in B];d=max(v[1] for v in vals);q=max(v[2] for v in vals)
+    jets=[norms(v) for v in B];l=min(j[0] for j in jets);W=max(j[1] for j in jets);H=max(j[2] for j in jets)
+    # Taylor-expand about the nearest real time. Bernstein differences
+    # bound every derivative there. The ellipse semiminor bounds distance
+    # to the whole real segment, including points past its endpoints.
+    diffs=[];tmp=B.copy()
+    for k in range(1,6):
+        tmp=tmp[1:]-tmp[:-1]
+        vals=[norms(v) for v in tmp]
+        diffs.append((max(v[1] for v in vals),max(v[2] for v in vals)))
     opts=[]
     for ratio in cfg['ellipse_radii']:
-        R=dy(float(ratio));S=((R+1/R)/2)**5;delta=S*d
+        R=dy(float(ratio));d=(R-1/R)/4
+        delta=sum(comb(5,k)*d**k*v[0] for k,v in enumerate(diffs,1))
+        hdelta=sum(comb(5,k)*d**k*v[1] for k,v in enumerate(diffs,1))
         if not delta<l/3:continue
         u=l-delta;s=l*l-2*l*delta-delta*delta
         U=W+delta;A=4*arb.pi()*U/u**3
-        M=4*arb.pi()*(H+q*S)*(2+U**2/s)/(2*u**2)
+        M=4*arb.pi()*(H+hdelta)*(2+U**2/s)/(2*u**2)
         E=M*M+4*arb.pi()*A
         for degree in range(cfg['min_degree'],cfg['max_degree']+1,2):
             re=4*max(M,E)/(R**degree*(R-1))
@@ -83,7 +95,7 @@ def time_sample(B,x):
     v=interpolate_fields(B,x)
     _,_,lo,W,H=end.geomlimits(v,96)
     # All original Fourier nodes have 4.6e-16 enclosure and |B_i|<4.
-    # At most five dyadic de Casteljau splits, followed by six nonnegative
+    # At most ten dyadic de Casteljau splits, followed by six nonnegative
     # Bernstein weights and two angular interpolation rows of norm <4.
     # The extra 1e-11 per evaluated spatial component bounds every rounding above.
     lo-=6e-11;W+=6e-11;H+=6e-11
@@ -109,13 +121,25 @@ def main():
     bal=get('actual-balanced-three-integral-sphere-with-new-positive-registration.npz');frozen=get('frozen-full-tensor-parallel-physical-and-material-movie.npz')
     S=end.mass.build_samples(seed['axes'],raw['coeff'][[0]])[:,:,0];(a0,m0),_,_=end.price.true_moments(S)
     ref=m0*m0-4*arb.pi()*a0;base=dy(float(bal['offset']))+dy(float(frozen['offset']))+m0/(4*arb.pi())
-    fields=control_nets(world,seed,old);np.savez_compressed(out/'degree-five-Bernstein-time-controls-of-the-returned-physical-sphere.npz',fields=fields)
+    previous=root/'prior-certified-prefix'
     rec=dict(reference=bounds(ref),base=bounds(base),ranges=[])
+    if previous.is_dir():
+        rec=json.loads(next(previous.rglob('complete-time-Chebyshev-enclosures-of-the-two-physical-Steiner-invariants.json')).read_text())
+        fields=np.load(next(previous.rglob('degree-five-Bernstein-time-controls-of-the-returned-physical-sphere.npz')))['fields']
+        assert fields.shape==(8,6,32,32,6) and rec['ranges'][0]['left']==0
+        assert all(a['right']==b['left'] for a,b in zip(rec['ranges'],rec['ranges'][1:]))
+    else:fields=control_nets(world,seed,old)
+    np.savez_compressed(out/'degree-five-Bernstein-time-controls-of-the-returned-physical-sphere.npz',fields=fields)
+    completed=rec['ranges'][-1]['right'] if rec['ranges'] else 0.
+    print('START AFTER ALL PREVIOUSLY CERTIFIED TIME',completed,len(rec['ranges']),flush=True)
     def save():(out/'complete-time-Chebyshev-enclosures-of-the-two-physical-Steiner-invariants.json').write_text(json.dumps(rec))
     def work(B,l,h,depth):
+        if h<=completed:return
+        if l<completed<h:
+            u,v=split(B);m=(l+h)/2;work(u,l,m,depth+1);work(v,m,h,depth+1);return
         opts=analytic_bounds(B,cfg)
         if opts is None:
-            assert depth<5,('time polynomial did not have sufficient complex aperture',l,h)
+            assert depth<cfg.get('max_depth',9),('time polynomial did not have sufficient complex aperture',l,h)
             u,v=split(B);m=(l+h)/2;work(u,l,m,depth+1);work(v,m,h,depth+1);return
         n,minus,tail,M,E=opts;R=dy(-minus)
         xs=[(1+(arb.pi()*i/n).cos())/2 for i in range(n+1)]
