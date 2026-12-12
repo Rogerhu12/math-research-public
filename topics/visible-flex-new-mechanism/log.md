@@ -379,3 +379,5 @@
 - 2026-12-12 12:31:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双侧热至1800 ppm统一寿命](results/R940-positive-heat-time-compactness-and-uniform-lifespan-for-both-sides-of-the-real-metric.md) 光滑物理厚球，正热时C¹,¹⁄³²界独立于原应变导和物理二型连续模，像不动、谱损Cs。续C²原物与固定g累计。
 
 - 2026-12-12 12:36:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原十六段热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md) 不换真实C²中面g和所有物理像，六轴标全冻，谱上界.000764+69s≤.0018。每个正热时有跨输入统一空间C¹,¹⁄³²界，累积谱损仍需消去。 双仓部分拉取任务中断且日志不可取，已恢复触发；三份规则无变化。
+
+- 2026-12-12 12:38:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿换中面和密时复试](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#changing-the-middle-or-increasing-the-phase-grid-does-not-by-itself-keep-the-tube) 换中面186 ppm焦1.00055，原中面五次首隙密训焦仍1.03615。保留固定中面三层，补隙需双号焦。
