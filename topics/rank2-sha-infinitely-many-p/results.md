@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2601（The exact index of the original inert trace and the whole primary of the real norm kernel）**。任一惯性 $q$ 检测 $B$ 的固定 $Q$，令 $V$ 为实 $p$ 次反射域上 $E_{225}$ 的范数核。原单迹 $T_A$ 非挠当且仅当 $V$ 的通常主 Selmer 余秩为 $p-1$。此时点秩 $p-1$，整个通常 $\Sha(V/\mathbf Q)[p^\infty]$ 有限，长度精确为 $2\nu_A$，$\nu_A$ 是原迹在饱和格的旋转整除次数，不截断。若 $q$ 又检测正点，$\dim\Sha(E_{225}/\mathbf Q)[p]\le2\nu_A$。[完整证明](results/R2601-the-exact-index-of-the-original-inert-trace-and-the-whole-primary-of-the-real-norm-kernel.md)。
+
 - **R2600（The full two-dimensional lattice of balanced Frobenius readings at both study types）**。两种研究型均由实际支撑的至多两个辅助素数生成含 $p^{w_p(S)-1}$ 的完整二维格。取 $S=R$ 后可控制迹与反实投影，特别 $0\le v_p(q-1)-2e=v_p(a_q-2)-2e\le w_p(R)-1-v_p(w_q(R))$。[完整证明](results/R2600-the-full-two-dimensional-lattice-of-balanced-frobenius-readings-at-both-study-types.md)。
 
 - **R2599（Nonvanishing at conductor p cubed on the original pure wild orbit by sieving the critical angular shell）**。所有充分大普通 $p$，导子 $p^3$ 任意合格驯部分正号自对偶 Hecke 族，所有恰阶 $p^2$ 野角色中心非零。原 $E_{225}$ 平凡驯支 $\lambda_p\le(1/2+o(1))p(p-1)$。双截断角逆后，临界壳用格线 Bonferroni 筛、初等短除数上界和四次矩。[完整证明](results/R2599-nonvanishing-at-conductor-p-cubed-on-the-original-pure-wild-orbit-by-sieving-the-critical-angular-shell.md)。
