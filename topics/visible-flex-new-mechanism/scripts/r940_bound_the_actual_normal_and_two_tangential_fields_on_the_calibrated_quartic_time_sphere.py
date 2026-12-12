@@ -145,7 +145,13 @@ def run(options,root,out,cfg,V,K,n,scale,shared,old):
     slopes=[(x.union(src.exact(float(y))),dec(z)) for x,y,z in
             ((src.pi/8,np.pi/8,.295),(3*src.pi/8,3*np.pi/8,.295),(src.pi/4,np.pi/4,.73))]
     coeff=[src.bernstein(cfg,v[n:],K) for v in V]
-    angles=[src.angles(A(0),v[:n],cfg['top'],2*nt,degree,cfg['C'])[1] for v in V]
+    # The joint-time evaluator bounds the *sum* of turning harmonics by its local
+    # Taylor expansion; componentwise interval cosine bounds can include zero.
+    import importlib.util
+    module=importlib.util.spec_from_file_location('stable_angular_model',root/'joint-time-certified-source.py')
+    stable=importlib.util.module_from_spec(module);module.loader.exec_module(stable)
+    stable.waist_k=shared
+    angles=[stable.angles(A(0),v[:n],cfg['top'],2*nt,degree,cfg['C'])[1] for v in V]
     records=json.loads((root/'actual-continuous-mirror-calibrations.json').read_text())
     good=0;bad=[];visits=0;maxdepth=[0,0,0]
     def visit(B,D,rad,angle,clock,diagonal,address,depth):
