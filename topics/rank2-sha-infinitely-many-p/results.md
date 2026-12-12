@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2452（The full inert period exponent up to a fixed additive constant for reductions over arbitrary point fields）**。惰性射影域 $T_t$ 原标记不可检测核 $\ell_O\le t-1+C_p$。任意非正规点域 $L$ 中模拟通常阶 $p^a$ 必有 $v_p([L:K])\ge a-C_p$，而实际分裂上界为 $a$，故最小次数指数的渐近斜率恰为一。常数依赖固定 $p$。[完整证明](results/R2452-the-full-inert-period-exponent-up-to-a-fixed-additive-constant-for-reductions-over-arbitrary-point-fields.md)。
+
 - **R2451（An integral CM Fourier reader of controlled canonical height and at most two global divisions）**。在固定 CM 椭圆幂上以 $O(\sqrt r)$ 锯齿整系数取真点读原普通二次项，Fourier 乘子 $O(r\log r)$，典范高度 $O(r^2\log^3r)$。强分裂射线上除每二倍区间 $O(\log\log x)$ 个可能例外，此点非挠且在整个 $F^{\rm ab}$ 不被所选素元三次整除。[完整证明](results/R2451-an-integral-cm-fourier-reader-of-controlled-canonical-height-and-at-most-two-global-divisions.md)。
 
 - **R2450（A logarithmically sharpened three-quarter bound for the entire auxiliary primary on a positive proportion of split conductors）**。正比例分裂辅助 $q$，$r=P^+(q-1)>q^\beta$，$2/3<\beta<0.6759$。真辅助 $\Sha(B/\mathbf Q)[r^\infty]$ 初等维数 $w$ 满足 $s_r\le w\le(r-1)(\log q-\log\log q+O(1))/(2\log r)<0.74(r-1)$（取 $\beta=0.6758$）。可令每个保留研究素数同时有幂次多个不同辅助。[完整证明](results/R2450-a-logarithmically-sharpened-three-quarter-bound-for-the-entire-auxiliary-primary-on-a-positive-proportion-of-split-conductors.md)。
