@@ -123,7 +123,7 @@
       ]
     }
   ],
-  "continuation": "Calculate the actual inverse autocorrelation tests at five resolutions and two radial and angular grids on the degree-eighteen physical motion. Compare the modified matrices to the ordinary grid at the same times.",
+  "continuation": "Choose the physical time chords from the corrected degree-eighteen interpolant by the mixed Bernstein coefficients of the lower tensor bound. Validate all selected chords on a second material grid with the original signed shape constraints.",
   "perimeter_scale": 1.0477,
   "arclength_modes": [
     1.2862,
@@ -578,5 +578,39 @@
         0.975
       ]
     }
-  ]
+  ],
+  "search": {
+    "az": 52,
+    "off": [
+      0.064,
+      0.314,
+      0.651,
+      0.882
+    ],
+    "shift": 0.44
+  },
+  "validation": {
+    "az": 136,
+    "off": [
+      0.10475,
+      0.22975,
+      0.35475,
+      0.47975,
+      0.60475,
+      0.72975,
+      0.85475,
+      0.97975
+    ],
+    "shift": 0.869
+  },
+  "budgets": [
+    0.002045,
+    0.0022,
+    0.00235
+  ],
+  "den": 2160,
+  "probe": 6,
+  "trial_jump": 32,
+  "safety": 0.946,
+  "ng": 5
 }
