@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2522（Every complete two-prime Heegner reading in one supersingular Brandt operator after a weight-two Sturm bound）**。对任意 $7$ 分裂极大 Heegner 域，以回返同源、标量深度及 $p$ 切型精确提取完整 Hilbert 两导数的各深度读数，容许 $p$ 整除类数。以余类三元 theta 乘 unary theta 的权二 Sturm 界，把全部合格域检出压到单个公共素数 $L$ 的 Brandt 矩阵和有限个泛函。仍须无穷变 $p$ 非零。[完整证明](results/R2522-every-complete-two-prime-heegner-reading-in-one-supersingular-brandt-operator-after-a-weight-two-sturm-bound.md)。
+
 - **R2521（Classical homogeneous weights for the full Katz measure by the Tate formal group）**。以 Tate 形式群指数在同权内处理所有除法，固定驯水平的真正单权尖点形式逐项恢复测度。读到指标 $K$ 取 $J=2\lfloor\sqrt{pqK/a}\rfloor$，最大权 $J+2v_p(J!)+6m+5$ 即足够，保模 $p^m$ 全精度。由逆坐标的等距性与有限区间 Vandermonde 行列式为单位消去取整到 $p$ 幂的代价。[完整证明](results/R2521-classical-homogeneous-weights-for-the-full-katz-measure-by-the-tate-formal-group.md)。
 
 - **R2520（One fixed rational point and positive single-place torsor certificates for the third moment at every prime）**。固定一真点的反不变 CM 倍，在仅一处可局部不可解的实际有理扭子上的 Tate 配对最大阶同时读全部研究素数。每个尾部在实际极限分布三阶矩发散等价于固定高斯曲线原目标，给出正向见证。[完整证明](results/R2520-one-fixed-rational-point-and-positive-single-place-torsor-certificates-for-the-third-moment-at-every-prime.md)。
