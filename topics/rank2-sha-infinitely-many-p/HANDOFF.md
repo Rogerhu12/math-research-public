@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b37a26a3adca5021696a991eb381017cb05fce34
+最近读过的提交：cb5a2f5eebeadea1f4301a531228a8caf6fe3a0b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2608：Arbitrary abelian markings and disjoint supporting prime sets for genuine two-source centers
-
-给有限阿贝尔 $M/K$ 及固定 $s$，两型大 $p$ 的每个 $e>d$ 有 $s$ 对互不交支撑素数集，均在 $M,E[p^{2e}]$ 全裂，真实带权中心阶至少 $p^{e-d}$。另有单一 adelic 对在 $G_{K^{ab}}$ 的中心交换子同时给各 $d_p$，所有经阿贝尔塔作用的原一阶上同调类及 Taylor 系数皆消于此中心。[完整证明](results/R2608-arbitrary-abelian-markings-and-disjoint-supporting-prime-sets-for-genuine-two-source-centers.md)。
-
 ### R2609：The exact minimum and the law of the first nonzero single inert trace on the original curve
 
 各充分大 $p$，$s_p=2k$。任意单惯性 $q\equiv-1\bmod120p$ 的真实 $E_{225}$ 迹旋转含量至少 $k-1$，达到下界的精确比例 $(1-p^{-1})(1-p^{-2k})\prod_{i=1}^{k-1}(1-p^{-2i-1})$，有限多 $p$ 独立。取等时实范数核主部恰 $(\mathbf Z/p)^{s_p-2}$，真实迹饱和首线在整个原 Selmer 射影空间均匀。若 $k<p$，原 $k$ 次二项式导数本身给该线，低次全零。[完整证明](results/R2609-the-exact-minimum-and-the-law-of-the-first-nonzero-single-inert-trace-on-the-original-curve.md)。
+
+### R2610：Simultaneous nonvanishing of two moving Euler or Bernoulli residues and the full quartic cyclotomic class group
+
+任意固定多二次 $H$，正密度 $p\equiv1\bmod16$，$H$ 与第 $p$ 圆分域的四次子域之合成全 $p$ 类群为零，$E_{(p-1)/4},E_{3(p-1)/4}$ 同时模 $p$ 非零。另有正密度 $p\equiv5\bmod8$ 使 $B_{(p+3)/4},B_{(3p+1)/4}$ 同时非零。真高斯双轴四次底只可能为零或混合共轭 $(\mathbf Z/p)^2$。[完整证明](results/R2610-simultaneous-nonvanishing-of-two-moving-euler-or-bernoulli-residues-and-the-full-quartic-cyclotomic-class-group.md)。
