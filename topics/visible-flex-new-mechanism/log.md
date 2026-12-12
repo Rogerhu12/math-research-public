@@ -362,3 +362,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 17:18:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿另联面积](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#area-constraints-on-a-new-fourth-physical-field-for-seventeen-poses) 同中靶新第四层，检表面积差1.60083→.39318 ppm，谱115.20→101.67，焦.99579。待全域。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 加入真实面积行。
 
 - 2026-12-12 17:20:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零K无开片](results/R940-zero-Gaussian-curvature-has-no-interior-and-nonnegative-open-sets-have-dense-round-pieces.md) 非负K开区每子盘曲率积分正，半径R球片稠密，余处K=0 a.e.；正K a.e.连通开区已是整球片。
+
+- 2026-12-12 17:21:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非负K满支撑的斜率纤维](results/R940-in-a-nonnegative-graph-with-full-curvature-support-each-slope-is-isolated-convex-or-continues-in-a-fiber.md) 非局部凸凹点同梯度同切面要有非平凡连通集，两非共线同梯度线段不能分叉。续球片边界。

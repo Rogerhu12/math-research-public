@@ -399,3 +399,5 @@
 - R940 已证明 [零K无开片](results/R940-zero-Gaussian-curvature-has-no-interior-and-nonnegative-open-sets-have-dense-round-pieces.md) 非负K开区每子盘曲率积分正，半径R球片稠密，余处K=0 a.e.；正K a.e.连通开区已是整球片。
 
 - R940 [435 段真环面的显式非恒椭球族](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#an-explicit-family-with-a-continuous-whole-surface-spectral-bound) 在同一静靶的全域误差均小于 .334842687，仍低于直接形父的下界。已证真管余使零面积峰下降定理可用于每个新物。
+
+- R940 已证明 [非负K满支撑的斜率纤维](results/R940-in-a-nonnegative-graph-with-full-curvature-support-each-slope-is-isolated-convex-or-continues-in-a-fiber.md) 非局部凸凹点同梯度同切面要有非平凡连通集，两非共线同梯度线段不能分叉。续球片边界。
