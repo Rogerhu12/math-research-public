@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：efb8029234f9b49620237c68ab11b1df31b4462e。
+最近读过 README 的提交：a31fcec1af6fa270f4a84f17b71ce5b503cd0957。
 
 ## 近期已证明
+
+- [**R2119-the-auxiliary-cubic-cover-at-five-and-all-small-primes-inert-in-the-real-field**](results/R2119-the-auxiliary-cubic-cover-at-five-and-all-small-primes-inert-in-the-real-field.md) 已证明。扭五号给出不可约三次式 Y³+15Y−5(13v−14u)/(u+v)，其分裂域为射影五等分的 S₃ 商，三次环类导子恰由 u+v 中指数非三倍的 r>5 组成。对每个 q<P₀²/4 且 (5/q)=−1 均有局部根，在辅助号域分裂时完全分裂，并给出相应实二次根式的局部立方条件。
 
 - [**R2119-the-twisted-level-five-parameter-and-the-actual-two-division-sign**](results/R2119-the-twisted-level-five-parameter-and-the-actual-two-division-sign.md) 已证明。辅助五号 L=ελ₅ 且原素 p_*≡1 mod4 时，参数满足 Q=5C^{P₀}，分母为 |C|^{5P₀}，每个分母素数 r≡ε(r) mod 5P₀；二挠号 δ=ε[−C]。整 j 时不假设立方已强制 C=−1、δ=ε，参数为相邻 Lucas 数且指标是非零的十二倍数。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-power-saving-in-supersingular-incidences-for-short-binary-minima**](results/R2119-power-saving-in-supersingular-incidences-for-short-binary-minima.md) 已证明。任意固定 1/4<u≤1/3，最小值约 p^u 的极化与超奇异乘积素数 q>7、q≠p 间，存在非零交换赋值或不同行且不同列自由标记共同消失的对数为 O_u(p^{1+u−δ})，δ=δ(u)>0。对每个 p 一致。短根加法能量和多个二维格交的体积迫使大量相交素数的二次型满足共同约束。
 
-- [**R2119-linear-finite-common-mass-including-two-and-the-original-coefficient-prime**](results/R2119-linear-finite-common-mass-including-two-and-the-original-coefficient-prime.md) 已证明。两个自由标记的重复和单独标签分别不同时，在二和 p 处的共同正赋值各自乘 log q 至多 O(log p)，因而全部有限处总量 O(p)，不依赖 H。在带辅助三阶刚性标架的 Siegel 模空间上同时记录投影与原二挠作用，用定幂理想包含处理二进标记退化。
-
 ## 当前缺口和工作文件
 
-扭五号的整点迫使二挠号等于原号，但指标仍可无界；还需把在小素数上的强迫旋转值用于整条序列。
+三次特征在所有小的五非剩余素数上受控，但其导子随原参数变化，仍需不依赖这一导子的全局检测。
 
-识别五等分射影商中的三次覆盖并同时控制它在全部小素数上的分解。
+比较二挠和辅助五挠的三次特征，同时扩大能给出超奇异关联幂节省的极化范围。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
