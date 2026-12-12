@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：070e33b7380a1f2e6920314b6e53a7a159e31874。
+最近读过 README 的提交：eab5e1ac74fbc4cab78a9ea9f931a9ce084cd413。
 
 ## 近期已证明
+
+- [**R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions**](results/R2119-regular-angular-tests-and-the-derivative-cost-of-two-centre-height-collisions.md) 已证明。p≡1 mod4 时全部有理超奇异点的实际坏靶仿射秩缺 k，迫使每个本原惯性标号至少 k/2 个导数消失，所有正规奇标号合计至少 (p−1)k/8 个。全谱仅本原标号加主系补迹即仿射独立。
 
 - [**R2119-drinfeld-angular-traces-and-the-derivative-cost-of-compact-height-collisions**](results/R2119-drinfeld-angular-traces-and-the-derivative-cost-of-compact-height-collisions.md) 已证明。p≡3 mod4 时 Drinfeld 部分迹等于按除环剩余角加权的自同源和。非特殊有理分量相对高斯靶的秩缺 k，强迫每个本原惯性标号至少 k/2 个导数消失，共至少 (p+1)k/8 个。任意碰撞使每个本原标号和至少半数奇标号有三阶以上中心零。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-the-integral-hecke-action-on-the-two-centre-graph-by-moving-target-divisors**](results/R2119-the-integral-hecke-action-on-the-two-centre-graph-by-moving-target-divisors.md) 已证明。对所有 p≡1 mod4，在两中心半稳定图上用 Weil 配对和普通 étale 商定向，沿超奇异路径移动整条 Hecke 除子，得到图循环格上的整数等式 T_l=(l/p)B_l，确定全部符号和单条路径坐标。
 
-- [**R2119-rank-zero-for-joint-dihedral-markings-by-real-quadratic-base-change**](results/R2119-rank-zero-for-joint-dihedral-markings-by-real-quadratic-base-change.md) 已证明。对两个不同虚二次域的实际二面体标记，用实二次基变换及 Nekovář 定理证明四维张量的中心非零推出相应 Mordell–Weil 重数为零，允许共同分歧和非平凡中心。两个权一 theta 形式的乘积给充分检验。
-
 ## 当前缺口和工作文件
 
-实际坏靶未分离将迫使在整批惯性标号上有高阶中心零；尚无能排除这种同时消失的上界。全谱的分离并不保证 Heegner 商分离。
+两种半稳定图都已把高度秩缺转为逐惯性标号上的高阶零点下界；未证明这些缺失量足够小。两中心情形另有独立二面体环面限制。
 
-核对有图环路时的 Drinfeld 对角，再将每个惯性标号的遗漏量同环面同余联立。
+检验角标号的等式能否借其他合同素数转移到任一给定的单零系统。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。各素数塔在阿贝尔闭包上已完全分离，指数已归为实际非裂深度乘积的欧拉函数公式。须排除该乘积无界，尤其是单个大素数的情形。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。最近一次断线时仿射提升分裂与迹秩定理已远程快进提交，部分克隆恢复后已同步。
