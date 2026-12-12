@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-a-faithful-character-and-a-fourth-power-bound-in-the-odd-ordinary-progressions**](results/R2119-a-faithful-character-and-a-fourth-power-bound-in-the-odd-ordinary-progressions.md) 已证明。对 p≡3 mod 4、v₂(J)=0、B 平方，若无分裂方向则唯一有效特征轨道必忠实且自逆，实际 a₀²=7 或 1/7，ord_s(2)≫(log p)²/loglog p，s=(p−1)/2 无满足 p>(4k)^{2k} 的非平凡因子 k。因此充分大 p≡7 mod 12 的全部奇整点均有 H≪p⁴。另给 p≡1 mod 4 小二部时单轨的忠实性和阶下界。
+
 - [**R2119-inactive-signed-colors-split-the-real-cusp-on-the-actual-oriented-twist**](results/R2119-inactive-signed-colors-split-the-real-cusp-on-the-actual-oriented-twist.md) 已证明。对 p≡3 mod 4、B 平方、U 变换非零且 ψ(a₀)=1 的轨道，若实际 Cartan 判别式的素因子没有在 ψ 子域全分裂者，则实际定向扭曲上整个 f 维轨道给出分裂方向，无阶损失，整点有 H≪p⁴。只取两实轴都不出现的带符号颜色，尖点领先项为一，原点值通过实际二次扩张上的平方范数下降。
 
 - [**R2119-a-fourth-power-bound-for-all-integral-points-in-explicit-prime-progressions**](results/R2119-a-fourth-power-bound-for-all-integral-points-in-explicit-prime-progressions.md) 已证明。写 (p−1)/2=Nm，N 为二部且 N≥2。若 m 有因子 k>1 满足 p>(2Nk)^{Nk}，则不论实标记和二进约化，所有整点都有 H≪p⁴，包括充分大的 p≡13 mod 24 及每个固定 N、固定 k 的相应素数。平方分母有至少 b(k)−1 个同时分裂方向和质量限制，b(k) 是 k 阶循环群的全部二进特征轨道数。由加法 Fourier 变换与同时缩小频率证明小支撑平移独立。
