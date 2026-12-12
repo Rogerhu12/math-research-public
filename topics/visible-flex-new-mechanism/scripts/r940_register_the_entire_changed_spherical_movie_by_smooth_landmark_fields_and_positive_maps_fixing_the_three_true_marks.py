@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.linalg import expm, logm
-from scipy.optimize import linprog
+from scipy.optimize import linprog, minimize
 from scipy.sparse.csgraph import dijkstra
 from scipy.spatial import cKDTree
 
@@ -217,6 +217,38 @@ def step(world,clock,p,frame,g,fields,s0,cfg):
     return best
 
 
+def weighted_witness(X,Y):
+    def align(weights,a,b):
+        xx=a-weights@a;yy=b-weights@b
+        U,S,V=np.linalg.svd((weights[:,None]*yy).T@xx)
+        R=U@V
+        residual=yy-xx@R.T
+        return weights@np.sum(residual**2,axis=1),R,weights@b-R@(weights@a),np.sum(residual**2,axis=1)
+    _,R,c,_=align(np.ones(len(X))/len(X),X,Y)
+    indices=list(np.argsort(-np.linalg.norm(Y-X@R.T-c,axis=1))[:5]);w=np.r_[1.,np.zeros(4)]
+    for k in range(45):
+        A=X[indices];B=Y[indices]
+        def obj(w):
+            val,R,c,res=align(w,A,B)
+            return -val,-res
+        res=minimize(obj,w,jac=True,method='SLSQP',bounds=[(0,1)]*len(w),
+                 constraints=[{'type':'eq','fun':lambda z:z.sum()-1,'jac':lambda z:np.ones(len(z))}],
+                 options={'maxiter':180,'ftol':1e-11})
+        w=np.maximum(res.x,0);w/=w.sum()
+        val,R,c,_=align(w,A,B);scores=np.sum((Y-X@R.T-c)**2,axis=1)
+        i=int(np.argmax(scores))
+        if scores[i]<val+1e-7 or i in indices:break
+        indices.append(i);w=np.r_[w,0.]
+    keep=w>1e-8;ids=np.asarray(indices)[keep];w=w[keep];w/=w.sum()
+    AA=X[ids];BB=Y[ids];xx=AA-w@AA;yy=BB-w@BB
+    u,s,v=np.linalg.svd((w[:,None]*yy).T@xx);sign=np.linalg.det(u@v)
+    values=[]
+    for target in (1,-1):
+        R=u@np.diag([1.,1.,target*sign])@v
+        values.append(np.sqrt(w@np.sum((yy-xx@R.T)**2,axis=1)))
+    return ids,w,values
+
+
 def main():
     cfg=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(exist_ok=True,parents=True)
     last=np.load(next(root.rglob('actual-reselected-three-intrinsic-sides-and-both-changed-fourth-layer-spherical-sections.npz')))
@@ -259,8 +291,12 @@ def main():
     print('INDEPENDENT FULL MOVIE AND SINGLE ENDPOINT-AVERAGED TARGET',info,'endpoint signature sup',abs(s1-s0).max(),
           'best of regular triplets, bound on inverse Gram error',np.min(eik,axis=0).max(),
           'maximum exact mark drift',np.max(abs(clock(1.,marks[0])-marks[1])),flush=True)
+    hard0=world(0.,p);hard1=world(1.,q);ids,ww,amps=weighted_witness(hard0,hard1)
+    print('REPRICED MARKED AMPLITUDES ON THE WHOLE REGISTERED MOVIE',len(ids),amps,ww,
+          'initial sampled diameter',float(last['initial_diameter']),flush=True)
     np.savez_compressed(out/'genuine-positive-registration-of-the-entire-landmark-matched-spherical-movie.npz',
                 initial_marks=marks[0],terminal_marks=marks[1],matrix=clock.M,logarithm=clock.log,
                 sites=kernel.c,rate=kernel.k,controls=np.asarray(clock.steps),history=history,
+                witness_initial=p[ids],witness_terminal=q[ids],witness_weights=ww,witness_amplitudes=amps,
                 true_landmarks=anchors,time_metrics=info,signature_difference=s1-s0,triplet_bound=np.min(eik,axis=0))
 if __name__=='__main__':main()
