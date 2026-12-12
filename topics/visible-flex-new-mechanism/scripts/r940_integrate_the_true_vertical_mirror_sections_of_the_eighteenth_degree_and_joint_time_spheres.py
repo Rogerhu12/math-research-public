@@ -433,13 +433,21 @@ def sampled_integrals(options, root, out, cfg, raw):
         # Uniform angle grid contains all correction knots and uses composite Simpson weights.
         assert az%2==0 and az%grid['angular']==0
         q,w=np.polynomial.legendre.leggauss(order)
-        off=np.r_[0.,(q+1)/2]
+        off=(q+1)/2 if spec.get('intrinsic_focal_mass') else np.r_[0.,(q+1)/2]
         radial_weight=(np.diff(radial)[:,None]*np.r_[0.,w/2]).ravel()
         angular_weight=np.ones(az+1);angular_weight[1:-1:2]=4;angular_weight[2:-1:2]=2
         angular_weight*=np.pi/(6*az)
         fit=env['Sheet'](cfg,raw,grid,dict(sites=radial,off=off,az=az))
         N=fit.N
-        area_weight=radial_weight[:,None]*angular_weight[None,:]*(N.L*N.C*(1-N.v[:,None]))
+        if not spec.get('intrinsic_focal_mass'):
+            area_weight=radial_weight[:,None]*angular_weight[None,:]*(N.L*N.C*(1-N.v[:,None]))
+        if spec.get('intrinsic_focal_mass'):
+            exact_weights=(np.diff(radial)[:,None]*(w/2)).ravel()
+            intrinsic_focal_prices(fit,N,order,np.array(radial),exact_weights,angular_weight,
+                                   spec['intrinsic_focal_mass'],out,str(level))
+            del fit,N
+            gc.collect()
+            continue
         rows=[[],[]]
         previous=[None,None];links=[[],[]]
         active=-1
@@ -624,6 +632,114 @@ def enclose_mirror_perimeters(panel, nt, cells, scale, out):
             total+=length_box(curve,5)
         result[name]=str(4*total)
     (out/'two-true-meridian-perimeters.json').write_text(json.dumps(result,indent=2)+'\n')
+
+
+
+def intrinsic_focal_prices(fit,mesh,order,radial,weight,angular_weight,radius,out,tag):
+    """Gauss equation for the true frozen metric embedded diagonally in the 19 ambient factors."""
+    nodes=mesh.v
+    cosine=mesh.C*(1-nodes[:,None])
+    L=mesh.L
+    raw=fit.X
+    weights=np.full(19,mesh.cfg['fraction']/18.)
+    weights[[0,-1]]*=.5
+    weights[9]+=1-mesh.cfg['fraction']
+    def fields(i):
+        if i<=9:
+            y=raw[i]
+        else:
+            y=raw[18-i][:,[1,0,2],:,::-1].copy()
+            y[[2,4]]*=-1
+        _,v,a,vv,va,aa=y
+        return (L*v,cosine*a,L*L*vv,L*cosine*va,cosine**2*aa)
+    def angular_diff(f,n,parity=1):
+        full=np.concatenate([f,parity*f[:,-2:0:-1]],axis=1)
+        freq=2*np.arange(full.shape[1]//2+1)
+        mult=(1j*freq)**n
+        if n%2:mult[-1]=0
+        return np.fft.irfft(np.fft.rfft(full,axis=1)*mult,n=full.shape[1],axis=1)[:,:f.shape[1]]
+    sample,ww=np.polynomial.legendre.leggauss(order)
+    bary=np.sqrt((1-sample**2)*ww)*(-1.)**np.arange(order)
+    dif=sample[:,None]-sample[None,:]
+    np.fill_diagonal(dif,1.)
+    D=bary[None,:]/bary[:,None]/dif
+    np.fill_diagonal(D,0.);np.fill_diagonal(D,-D.sum(axis=1))
+    def radial_diff(f,n):
+        x=f.reshape((len(radial)-1,order,f.shape[1]))
+        deriv=np.einsum('ij,kjl->kil',D if n==1 else D@D,x)
+        deriv*=((2/np.diff(radial))**n)[:,None,None]
+        return deriv.reshape(f.shape)
+    def prod(v,w):return np.einsum('ivw,ivw->vw',v,w)
+    for name,coeff in [('degree-eighteen-frozen-W',weights),('degree-eighteen-physical-initial',np.eye(1,19,0)[0])]:
+        metric=np.zeros((3,)+fit.geometry);c1=np.zeros((3,2)+fit.geometry)
+        for i,w in enumerate(coeff):
+            if w==0:continue
+            y=fields(i)
+            metric+=w*np.stack([prod(y[0],y[0]),prod(y[0],y[1]),prod(y[1],y[1])])
+            c1+=w*np.stack([[prod(y[j],y[k]) for k in (0,1)] for j in (2,3,4)])
+        A,B,C=metric;det=A*C-B*B
+        if np.min(det)<=0:raise ValueError('degenerate actual metric')
+        gammav=(C*c1[:,0]-B*c1[:,1])/det
+        gammaa=(A*c1[:,1]-B*c1[:,0])/det
+        gauss=np.zeros_like(A)
+        for i,w in enumerate(coeff):
+            if w==0:continue
+            y=fields(i)
+            normal=[y[2+j]-gammav[j]*y[0]-gammaa[j]*y[1] for j in range(3)]
+            gauss+=w*(prod(normal[0],normal[2])-prod(normal[1],normal[1]))
+        K=gauss/det
+        kv=radial_diff(K,1);ka=angular_diff(K,1)
+        second=np.stack([radial_diff(K,2),radial_diff(ka,1),angular_diff(K,2)])
+        hc=second-gammav*kv-gammaa*ka
+        density=np.sqrt(det)*weight[:,None]*angular_weight[None,:]*8.
+        neg=float(np.sum(np.maximum(-K,0)*density))
+        positive=float(np.sum(np.maximum(K,0)*density))
+        result={}
+        for r in radius:
+            t=r*r;f=1-t*K
+            h=t*f*hc+2*t*t*np.stack([kv**2,kv*ka,ka**2])+K*f*f*metric
+            e=h[0]/A;g=(A*h[2]-2*B*h[1]+B*B/A*h[0])/det
+            cross=(A*h[1]-B*h[0])/(A*np.sqrt(det))
+            low=.5*(e+g)-np.hypot(.5*(e-g),cross)
+            high=.5*(e+g)+np.hypot(.5*(e-g),cross)
+            visible=(K>0)&(f>0)&((low>0)|(high<0))
+            dv=np.stack([radial_diff(v,1) for v in h])
+            da=np.stack([angular_diff(h[0],1),angular_diff(h[1],1,-1),angular_diff(h[2],1)])
+            third=np.stack([
+                dv[0]-2*(gammav[0]*h[0]+gammaa[0]*h[1]),
+                da[0]+2*dv[1]-2*(2*gammav[1]*h[0]+2*gammaa[1]*h[1]+gammav[0]*h[1]+gammaa[0]*h[2]),
+                2*da[1]+dv[2]-2*(gammav[2]*h[0]+gammaa[2]*h[1]+2*gammav[1]*h[1]+2*gammaa[1]*h[2]),
+                da[2]-2*(gammav[2]*h[1]+gammaa[2]*h[2])])
+            chord=1-nodes[:,None]
+            hh=np.stack([h[0],2*h[1]/chord,h[2]/chord**2])
+            cc=third/np.stack([chord**k for k in range(4)])
+            hh/=np.maximum(1e-180,np.max(abs(hh),axis=0))
+            cc/=np.maximum(1e-180,np.max(abs(cc),axis=0))
+            sylvester=np.zeros((*K.shape,5,5))
+            for row in range(3):sylvester[:,:,row,row:row+3]=np.moveaxis(hh,0,-1)
+            for row in range(2):sylvester[:,:,row+3,row:row+4]=np.moveaxis(cc,0,-1)
+            resultant=np.linalg.det(sylvester)
+            witnesses=[]
+            interior=(np.abs(sample)<.75)[:,None] & ((mesh.phi>.12)&(mesh.phi<1.45))[None,:]
+            for cell in range(len(radial)-1):
+                kr=slice(cell*order,(cell+1)*order)
+                pick=np.where(interior,np.abs(resultant[kr]),-1.)
+                ir,ia=np.unravel_index(np.argmax(pick),pick.shape)
+                ii=cell*order+ir
+                witnesses.append([cell,float(nodes[ii]),float(mesh.phi[ia]),float(resultant[ii,ia])])
+            mass=float(np.sum(K*visible*density))
+            safe=(K>.01)&(f>.01)&((low>.02)|(high<-.02))
+            safe_mass=float(np.sum(K*safe*density))
+            result[str(r)]=dict(definite_gauss=mass,safe_positive_gauss=safe_mass,excess_over_double_negative=mass-2*neg,
+                 safe_excess=safe_mass-2*neg,minimum_per_cell_witness=min(abs(x[-1]) for x in witnesses),
+                 witnesses=witnesses,max_radius_squared_positive_K=float(t*np.max(K)))
+        report=dict(shape=tag,negative_gauss=neg,positive_gauss=positive,gauss_bonnet=positive-neg,
+                    gaussian_range=[float(K.min()),float(K.max())],radii=result,sampled=True)
+        print('INTRINSIC CONTACT AND FOCAL GAUSS MASS',name,json.dumps(report),flush=True)
+        np.savez_compressed(out/(name+'-'+tag+'-intrinsic-focal-and-contact-prices.npz'),
+             K=K,weights=density,coordinates=mesh.v,christoffel_v=gammav,christoffel_phi=gammaa,
+             Kvv=hc[0],Kva=hc[1],Kaa=hc[2],Kv=kv,Ka=ka)
+        (out/(name+'-'+tag+'-intrinsic-focal-mass.json')).write_text(json.dumps(report,indent=2)+'\n')
 
 
 def directed_full_disk(options,root,out,cfg,raw):
