@@ -104,7 +104,7 @@ def returned(orig,report):
     return actual,best
 
 
-def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None,signed_report=None,signed_parent_gain=None,ordinary_report=None):
+def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report,grid,contact,r,folder,merit,local_report=None,paired_report=None,signed_report=None,signed_parent_gain=None,ordinary_report=None,focal_parent=None):
     orig,_=hull.restore(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,merit)
     shape,win=returned(orig,report)
     polar=None
@@ -134,6 +134,15 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,ridge,report
         worst = max(win['rows'], key=lambda row: row['ordinary'])
         print('RESTORED SIGNED QUARTER STEP AND ITS TWO ORDINARY FEET',
               win['gain'], worst, flush=True)
+    if focal_parent is not None:
+        if ordinary_report is None:
+            raise ValueError('missing signed quarter parent')
+        shape,win=returned(shape,focal_parent)
+        if win['gain'] != .125:
+            raise ValueError('the independently selected eighth step was not recovered')
+        print('RESTORED ACTUAL FOCAL EIGHTH-STEP WORLD',win['gain'],max(x['focal'] for x in win['rows']),flush=True)
+        import r940_fit_normal_second_jets_on_the_true_focal_and_two_contact_feet_of_the_fifth_sphere as physical_focal
+        return physical_focal.run(shape,win,grid,contact,r,folder)
     return hull.fit_sections(shape,win,grid,contact,r,folder,spatial=sys.modules[__name__],
                              polar=polar,material=material,signed_later=signed_later,
                              separate_feet=ordinary_report is not None)
