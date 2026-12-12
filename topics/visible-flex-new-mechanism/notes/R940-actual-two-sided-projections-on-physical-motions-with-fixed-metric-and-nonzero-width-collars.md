@@ -171,3 +171,35 @@ The same updates are used on all independent positions. Approximate both signed 
 On the 217-time first-half grid with 131175 material sites per time, the peak in ppm is 521.3908, 515.0808, 488.2053, 442.2933, 411.2724, 393.2515, 382.8636, 369.8605, 369.8369. Step fractions were 0.083, 0.28, 0.46, 0.46, 0.28, 0.153, 0.28, 1. Reprice the final spline on 649 times. The largest sampled error is $369.882$ ppm near $t=.0376452832$, radial coordinate $.433316$ and angle $1.04486006$. Largest signed focal ratio $.992011$ for $R=.298772$, vertical margin $.129709$, cylinder margin $.162796$, sampled initial radius $1.493389$ and intercept difference $.89711254$. The earlier changes at the nodes had lost the tube between them. Here the recorded joint checks pass. Full intervals remain to be checked. A separate candidate obtained by four-point interpolation of the whole physical position on each span is a **different** curve and must be checked as such.
 
 [Joint solve](https://github.com/Rogerhu12/math-research-public/blob/353c95ca5396aaf113f796516dc1baaa2c1b7ca3/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/353c95ca5396aaf113f796516dc1baaa2c1b7ca3/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48975664975. Output `tangent-0.npz` SHA-256 90a4a9579dbff823814138fed2141abf775858b41328a910ca4a2da1c47032ef, archive 16619300918 SHA-256 73169a0869d3c8b98e3771e91173f4b835d9a3672795b30a060a23adea910fb1.
+
+## Sixty-five sampled whole positions with the seventeen-position metric
+
+**Numerical evidence.** Here the comparison surface is the [fixed corrected actual center](../results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) of the [sixteen-gap motion](../results/R940-one-thick-closed-sphere-motion-on-sixteen-cubic-time-intervals-at-764-ppm.md). Use the eight new independent noncentral positions in [the third projection](#a-third-projection-at-seventeen-times-on-the-fixed-sixteen-gap-reference). Keep the two older bridge vectors $A,B$ in each gap as starting data. Thus for new endpoints $X,Y$ we begin with
+$$
+        P(s)=(1-s)X+sY+4s(1-s)(A+(2s-1)B).
+$$
+At $s=1/4,1/2,3/4$ independently solve for new spatial offsets, with 16548 unknowns each and both focal signs, using the 80-panel correction space. Use the signed reflection to restore the other half. The 24 fitted positions on the first half have check peaks at most 128.458 ppm and focal ratios below .995230 over 269360 sites. The earlier seventeen positions are retained. Re-evaluating between these new positions matters. In the next table, interpolate **offsets** with zero endpoint values by straight lines or natural cubic splines on this single gap and add to $P(s)$. Re-evaluate $s=j/40$, including all five knot positions of each gap. Error units are ppm and all numbers are rounded.
+
+|Pair|Fitted interior peak|Starting curve peak|Linear peak|Linear focal|Spline peak|Spline focal|
+|---|---:|---:|---:|---:|---:|---:|
+|0–2|128.458|2800.307|781.908|0.997441|1018.045|1.070242|
+|2–4|77.290|1453.263|451.263|1.000232|415.032|1.061321|
+|11–14|52.072|1574.480|408.881|1.003231|334.105|1.014265|
+|9–11|66.289|3249.098|433.463|1.022014|359.288|1.012982|
+|4–6|63.208|1132.721|147.722|0.996106|108.599|0.996583|
+|16–18|33.122|610.653|726.494|0.991513|648.687|0.996185|
+|14–16|40.903|1682.884|344.350|0.993188|237.877|0.996955|
+|6–9|56.781|979.746|112.892|0.993891|90.702|0.993891|
+
+The two gaps 4–6 and 6–9 pass the sampled geometric checks for both interpolations with peaks below 148 ppm. In contrast neither interpolation of the offsets preserves the full set of gaps. Rebuild from the actual short chords of consecutive corrected positions.
+
+[Interior solves and interpolation](https://github.com/Rogerhu12/math-research-public/blob/5079614698746a160f311087319fc7c87175b8f6/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/5079614698746a160f311087319fc7c87175b8f6/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48974729167, archive 16619333440 SHA-256 3333b3aa54d91bd271804064e4bac09fb368306274a1f5eb7440bd337c95a633. The parent port vectors are taken from the eight files in the sixteen-gap proof, in the order recorded in the input. SHA-256 values in output order for quarters-0.npz through quarters-7.npz follow.
+
+- 0 (0–2) a54c2818b11197238313824407440bedd3324844db1cda410ea3cfc391859df0
+- 1 (2–4) 12b21254c8e24654426e112e8e432bd7f4bb55a8b0890a9feb71767adf87bd12
+- 2 (11–14) 53cdef1c9cb86579a165a4f637aba967335670c15157bbb46408b9c08e068556
+- 3 (9–11) 7db425c1f8625efb19758da6abbe609a5282a9750c0175d9f19d2dc5fdca6639
+- 4 (4–6) af36922be839e3a5dcad12b6ef3b5406bcb390d22fed90d3aa7305670fb492e6
+- 5 (16–18) a9588453e3ec2da0505ba3c407edb54dabf1945bfa513d3b74fe408fcffa4a3a
+- 6 (14–16) 3e42d13ba465d005be5b801ee274235c549ed76c6976a87135a104274cba566e
+- 7 (6–9) b267f2f710553a2118739bcce065a6173c1775d01611a84f36763178bfb938b4

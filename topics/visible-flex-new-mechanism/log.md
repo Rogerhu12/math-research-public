@@ -311,3 +311,5 @@
 - 2026-12-12 13:36:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确C²路径的有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md) 固定g和R，稀网链各级通过⇔C¹,¹精确连通集；加空间二阶系数振幅及各尺度遍历块数⇔C²真运动。等号可留，待实链。
 
 - 2026-12-12 13:58 UTC C [第五球固定初面的法向修正](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)在同一独网将焦比 1.086779 降至 1.070812，三Gram谱 .572430 未降。下一物从真实四分步联合两材向和两切向。另证[厚 Hu 中间相的闭截面限制](results/R940-planar-closed-geodesic-sections-of-a-warped-Hu-annulus-force-a-cylinder-or-a-surface-of-revolution.md)，精确圆柱或旋转轨道及有管序列的正误差/离平面间隙。
+
+- 2026-12-12 13:39:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同靶六十五实姿](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#sixty-five-sampled-whole-positions-with-the-seventeen-position-metric) 新24内姿选网峰≤128.458 ppm，4–6、6–9两隙三次<109 ppm焦<.997，余隙仍有失败。续真实短弦。 arclength-oval-direct-physical-positions.yml 拼接四分点输入供短弦实算。
