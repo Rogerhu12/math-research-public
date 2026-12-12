@@ -322,7 +322,23 @@ function selectHuOpeningCoefficients(world, options){
  return stage;
 }
 
-module.exports={selectHuOpeningCoefficients,priceHuSectionAt,evaluateHuWholeProtectedOpening,makeHuExplicitTerminalChart,buildHuTerminalChange,buildHuCompressedTerminalChange,prependHuTerminalChange,computeHuTransitionFieldBasis,fitHuTransitionWorld,applyHuTransitionWorld,fitHuTransitionMinmax};
+function buildHuWholeClockCorrection(world, archive, clock) {
+ const {base,seed,initial,frame,gauge,J}=world, t=Math.min(1,clock/.8);
+ const root=evaluateHuWholeProtectedOpening(base,initial,frame,gauge,clock,{outer:.44,compression:.085});
+ const axes=(s,v)=>gauge(s,v,t),b=J.bernsteinJets;
+ const blend=u=>{u=Math.max(0,Math.min(1,u));return u*u*u*(10-15*u+6*u*u);};
+ const rows=archive.moving,idx=rows.findIndex(x=>x.clock>=clock);
+ if(idx<0||clock<0)throw Error('outside the opening time interval');
+ const A=rows[Math.max(0,idx-1)],B=rows[idx],h=A===B?0:blend((clock-A.clock)/(B.clock-A.clock));
+ const gain=(1-h)*A.selected.gain+h*B.selected.gain;
+ const amplitudes=[gain,clock<=.5?blend((clock-.12)/.38):blend((.8-clock)/.3),blend((clock-.65)/.35)];
+ const groups=[{options:{ns:3,nv:10,extent:.62},result:archive.minmax},archive.midPhysical,archive.wider];
+ let F=root;
+ for(let i=0;i<3;i++)if(amplitudes[i])F=applyHuTransitionWorld(base,F,axes,b,groups[i].options,groups[i].result.c.map(x=>x*amplitudes[i]));
+ return {at:F.at,physicalTime:t,amplitudes};
+}
+
+module.exports={huMovingSectionChart,buildHuWholeClockCorrection,selectHuOpeningCoefficients,priceHuSectionAt,evaluateHuWholeProtectedOpening,makeHuExplicitTerminalChart,buildHuTerminalChange,buildHuCompressedTerminalChange,prependHuTerminalChange,computeHuTransitionFieldBasis,fitHuTransitionWorld,applyHuTransitionWorld,fitHuTransitionMinmax};
 if(require.main===module){
  const fs=require('fs');
  const nominal=require('./r940_fit_both_transition_profiles_around_the_complete_exact_ruled_Hu_face.js').loadHuTransitionWorld();
@@ -332,7 +348,7 @@ if(require.main===module){
  const adjust=buildHuCompressedTerminalChange(base,initial,ref,fixed,.44,.085),end=prependHuTerminalChange(1,ref,adjust);
  const sites=[[0,2.486329903120339],[-.06666666666666665,.3351891226370916],[0,2.513559533253038],[-.06666666666665,.1718113418408956],[.34285714285714286,1.5966787236869082]];
  const options={ns:3,nv:10,extent:.62,steps:20,radial:97,longitude:13};
- const saved=process.argv[3]?JSON.parse(fs.readFileSync(process.argv[3],'utf8')):null;
+ const saved=process.argv[3]&&process.argv[3]!=='--clock'?JSON.parse(fs.readFileSync(process.argv[3],'utf8')):null;
  const first=saved?saved.leastSquares:fitHuTransitionWorld(base,end,fixed,J.bernsteinJets,generic,sites,options);
  const second=saved&&saved.minmax?saved.minmax:fitHuTransitionWorld(base,end,fixed,J.bernsteinJets,fitHuTransitionMinmax,sites,{...options,steps:19,parent:first.c,mu:18});
  if(first.c.length!==120||second.c.length!==120)throw Error('wrong transition control dimension');
@@ -346,7 +362,9 @@ if(require.main===module){
  const widerIndependent=priceHuSectionAt(base,seed,widened,gauge,1);
  const result={leastSquares:first,minmax:second,independent,wider,widerIndependent};
  if(process.argv.includes('--clock')){
-  result.moving=selectHuOpeningCoefficients(nominal,{endControls:second.c,radial:71,longitude:9});
+  result.moving=saved?.moving??selectHuOpeningCoefficients(nominal,{endControls:second.c,radial:71,longitude:9});
+  if(saved?.midPhysical){result.midPhysical=saved.midPhysical;const physical=buildHuWholeClockCorrection(nominal,result,.5);
+   result.midIndependent=priceHuSectionAt(base,seed,physical,gauge,physical.physicalTime,173,19);}
  }
  if(process.argv[2])fs.writeFileSync(process.argv[2],JSON.stringify(result));
  console.log(JSON.stringify({leastSquares:first.last,minmax:second.last}));
