@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：622747c0f4d2a5114a55d1d10e752338bd2e6ecb。
+最近已读公开根与本题 README 的提交：3e2662e4dd345352edbc7be937fd0437e11bd0f8。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [实峰下降](results/R940-physical-descent-at-the-active-time-pairs-of-a-closed-conformal-motion.md) 同共形类全时峰集局部含于法曲率非零弧即有真正下降，保严格几何。需控制步长与稠密峰。
 
-[五姿实样条8.40 ppm](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#local-physical-cubics-at-all-five-spheres) 腰和帽同改，独谱26.44→16.65→8.4011，焦.98764内，腰标.896436。中盘同动，续加密、锁靶及过隙。
+[锁中盘局部加密](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#holding-the-middle-of-the-96-ppm-solution-fixed-while-changing-all-four-neighbors) 413角峰8.474→7.387→8.335 ppm，初物降至6.722，中间姿腰口反升。续从首层独控腰峰。
 
 [两实靶精确极盘](results/R940-exact-isometries-at-both-poles-for-the-actual-metrics-of-the-118-interval-path-and-five-cubic-spheres.md) 118弦整时保原g与914 ppm、管≥.29872、双宏，极盘全时零误；五姿保原中物及9.6 ppm、极盘同样贯通。盘宽仅存在，续接外环。
 
