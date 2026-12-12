@@ -319,3 +319,13 @@ With \(\beta=1-K_0^{-2}\), the integrand factor is bounded by \(\min\{\beta,LC(v
   \exp(\beta/\alpha)\max\{1,LC/\beta\}^{\beta/\alpha}.
 \]
 For \(L=0\) the integral vanishes. A conformal map between unit-area flat tori is a flat isometry when \(K_0=1\). For a weak solution the bound holds at almost every differentiability point and gives a Lipschitz representative. Multiplication by the independently certified Lipschitz constant from the trial chart back to the physical metric gives a linear bound on the physical loss of a marked displacement. The new chart and its geometric constants must be checked on the chosen torus. An independent calculation checked the differential inequality and both constants in the exponent.
+
+## Matrix coefficients for the changed Cartesian chords
+
+On the selected smaller-diameter movie, each of six whole-grid translates can contribute a separate real \(3\times3\) matrix applied to its physical Cartesian chord. This releases all input and output coordinate directions. The spatial denominator remains the selected movie's exact denominator \(d\). After a node's integer coefficients are applied, its three new controls are rounded to the nearest integers. The cardinal basis is a partition of unity, so the difference of the two position rounding errors along any material chord has norm at most \(2/d\).
+
+At the initial node write the new position as \((1-s)X+\sum_j B_j D_j+E\), with \(D_j(p)=X(p+s_j)-X(p)\). Let \(D\) denote the old diameter cap and \(V_{jb}\) the span of coordinate \(b\) of the chord control net. A sufficient upper cap is
+\[
+ (1-s)D+\sum_{j,a,b}|(B_j)_{ab}|V_{jb}+2/d.
+\]
+The code rounds the small initial contraction upwards only as far as needed to retain \(D\). It recomputes both signed endpoint witnesses on the resulting world. For the metric proposal, if \(T\) is the original whitened tangent and \(Z\) the changed tangent, \(TZ^\top+ZT^\top-TT^\top\) is a lower bound on \(ZZ^\top\). The upper squared lengths give convex quadratic inequalities. Their supporting planes at accepted or adverse finite proposals supply further directions for the same optimization. New sample extrema contribute their actual material points and times. Every changed time interval of a retained world requires its own complete focal and two-point tests.
