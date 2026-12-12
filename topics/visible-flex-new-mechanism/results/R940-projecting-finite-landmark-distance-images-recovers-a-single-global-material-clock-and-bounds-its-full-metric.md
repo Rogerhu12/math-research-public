@@ -89,3 +89,20 @@ For the four physical layers, take the 17 saved normalization pairs and interpol
 The six material positions were passed through the two full harmonic endpoint charts, the true base scales and offsets, and all four ambient changes. A positive quaternion-matrix upper bound for each rigid optimization gives lower marked amplitudes **\(2.4615383483\)** and **\(2.4724347055\)**. Propagating the 5,120 initial spherical triangles gave **\(D_0<7.363549352\)**. The two margins over \(0.3D_0\) exceed \(0.2524735427\) and \(0.2633698999\). A terminal chord longer than \(7.5149258673\) also gives **\(\delta_E>0.07568825772\)** by the diameter difference. The ambient derivative and parallel estimates through the complete moving bridge give reach greater than **\(0.02888726673\)**. This lower bound is well below the required tenth of the initial diameter. The positive endpoint witnesses and full-space-time material metric measurements therefore leave both the desired sharp reach and the common one-ppm metric as separate obligations. The instantaneous Steiner curves used for the finite Gram measurements agree with the stored layer normalizations at the chosen nodes up to their numerical quadrature; the stated continuous reach uses the explicit piecewise-linear normalization.
 
 [Directed inputs](../computations/20261212-directed-six-real-registered-marks-and-four-physical-spherical-layers.json) and [binary-to-real evaluation](../scripts/r940_certify_the_actual_six_material_witnesses_of_the_fourth_spherical_shape_and_its_nine_layer_full_positive_clock.py). Native run 48949963973, artifact 16606013692, ZIP SHA-256 6c841eddba86b3c20181f98f87ef0d4115947fcd3a645e58ab003b7bc4f76e2b.
+
+
+## The physical normal response of a regular landmark distance
+
+For the same moving embedded surface write \(\partial_t X=dX(U)+fN\) and use \(b=-N\cdot D^2X\). On an active smooth short-distance annulus let \(\gamma_j\) be the unique unit-speed geodesic from material mark \(a_j(t)\) to the argument \(p\). Denote its initial and final unit tangents by \(T_0,T_1\). At fixed \(p\) the first variation of length gives
+\[
+ \partial_t d_j(p)=\langle U(p),T_1\rangle
+  -\langle U(a_j)+\dot a_j,T_0\rangle
+  +\int_{\gamma_j} f\,b(T,T)\,ds .
+\]
+Indeed the material metric variation is \(2\operatorname{sym}\nabla U+2fb\). Its tangential integral on a unit-speed geodesic is the difference of the two indicated endpoint terms involving \(U\), and motion of its starting mark contributes the term involving \(\dot a_j\). For a smooth cutoff multiply this row by \(\chi'(d_j)\). The vector of terms at \(p\) equals \(D\Psi(U(p))\) and vanishes under the normal projection defining \(\nu\). Thus one can price the remaining signature velocity using physical normal velocities integrated against normal curvature and the actual marked endpoint velocities. At the cut locus a selected shortest path need not give a two-sided derivative. Using fixed cutoffs supported before the cut, or repricing all competing paths, avoids differentiating across an unexamined switch.
+
+For a fixed finite graph with the short-chord upper price \(2r\arcsin(c/(2r))\), set \(u=c/(2r)\). The exact differential of an edge length is
+\[
+  dc/\sqrt{1-u^2}+2\{\arcsin u-u/\sqrt{1-u^2}\}\,dr .
+\]
+On a shortest-path tree with unique paths the derivatives accumulate along its predecessor edges in increasing distance order, at once for all vertices and world controls. Every trial shape can then be checked by finding new shortest paths. The finite graph differentiates its own computed price; the geodesic integral above describes true regular distances on the smooth surface.
