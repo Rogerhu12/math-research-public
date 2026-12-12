@@ -39,3 +39,5 @@
 - [R2450](results/R2450-exact-isometry-on-the-entire-saddle-side-of-a-closed-parabolic-collar.md) 在 R2446 的解析整圈上若 K 横穿零，取 τ=√n、w=√(−K)/E 得对称双曲系统，唯一奇项耗散。正宽负曲率一侧沿整圈精确等距，含全部相切点及接缝。另侧仍有指数小楔。
 
 - [R2435](results/R2435-complete-ambient-position-fields-and-convex-certificates-for-the-actual-global-Gram.md) 在同一固定球上用带旋度的三维世界场可全时 C² 逼近任意位置校正。给出真实有限 Gram 的凸充分条件、全局厚度预算和 10⁻¹¹ 所需的显式小量条件，系数存在性仍待求。
+
+- [R2415](results/R2415-burgers-characteristic-waveforms-on-the-real-height-rings.md) 两种真实环四时刻实测，在曲率小于 3.02 的候选中，Burgers 波形在 .375 宽环从 1.087582990 降至 1.087582436 ppb，.51953125 窄环和 .8125 宽环未改善。
