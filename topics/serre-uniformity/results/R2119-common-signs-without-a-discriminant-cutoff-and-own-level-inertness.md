@@ -1,0 +1,19 @@
+# The auxiliary signs at their own primes and at all inertia groups
+
+Use the setup of [the auxiliary rotation theorem](R2119-the-only-possible-auxiliary-twist-is-at-five-and-the-common-rotation-class-test.md). Let $p_*>37$, $p_*\equiv1\bmod4$, be an actual nonsplit-normalizer prime with sign $\varepsilon$ and field $K$. Let $\ell$ be any odd auxiliary prime with a nonsplit Cartan normalizer and sign $L$. These conclusions apply without a bound on the relative sizes of the levels and the discriminant.
+
+**Theorem (proved).** If $\ell\equiv1\bmod4$, then $L=\varepsilon$ unless $\ell=5$ and $L=\varepsilon(\cdot/5)$. Every auxiliary $\ell\ge11$ is unramified inert in its own quotient field. If $L=\varepsilon$, every $\ell\ge5$ is inert in $K$. In particular all actual nonsplit-normalizer primes $>37$ congruent to one modulo four share their quotient field.
+
+## 1. Comparison of the two signs
+
+At any $r\ne\ell,p_*$ the two signs are trivial on potentially multiplicative inertia. On potentially good inertia the sign at a coefficient prime $1\bmod4$ is negative precisely on elements of order four in the good geometric inertia. Indeed an outer matrix of determinant one has trace zero and square $-1$, and an order-four good automorphism has polynomial $X^2+1$ with distinct rational roots at this coefficient prime. The good inertia action on odd torsion prime to the residue characteristic is faithful. Indeed it acts faithfully on the corresponding Tate module by rigidity of endomorphisms, and the principal congruence kernel modulo an odd prime is torsion-free. The argument applies pointwise even in residue characteristics two and three. At $p_*\ne\ell$, by [R15](R15-ramification-splitting-and-cube-numerator.md) and its coefficient-prime inputs, the original sign is unramified and the potentially supersingular fibre cannot have $j=1728$, so the auxiliary sign is unramified there too.
+
+Thus for $\ell\equiv1\bmod4$, $L\varepsilon$ is unramified at every finite prime except possibly $\ell$. The only possibilities are the trivial character and $(\cdot/\ell)$. The second forces $\ell=5$ by §3 of the auxiliary rotation theorem. If $\ell=p_*$ the projective rotation subgroup has order $>2$ by that theorem, so the Cartan and its sign are unique.
+
+## 2. The auxiliary coefficient prime
+
+Suppose $\ell\ge5$ ramifies in its own sign. As in §3 of the auxiliary rotation theorem, the inertia generator is outer with nonsquare determinant and projective order two. Potentially multiplicative reduction is impossible since the projective inertia ratio would have order $\ell-1$. Let $e\in\{1,2,3,4,6\}$ be the good ramification index. For $\ell\equiv1\bmod4$ the generator is irreducible, so the reduction is potentially supersingular. The formal valuation sum gives $\ell+1\le2e$, leaving only five, and the same proof gives $3\mid e$. For $\ell\equiv3\bmod4$ the generator is split, so inertia has order dividing $\ell-1$. The supersingular case would require $\ell+1\le e$ by the valuation sum. In the ordinary case one has $\ell-1\mid 2e$ by restricting the two inertia characters to the good extension. This leaves only seven with $e=3$ or $6$.
+
+In either of these two cases the good inertia order at the original level is divisible by three and divides six. Thus $\varepsilon$ is unramified, $p_*\equiv5\bmod12$, and $\varepsilon(\ell)$ equals $-1$ for five and $+1$ for seven. Indeed the original order-three element is a nonscalar rotation and Frobenius acts on it by raising to $\ell$. In particular neither ramified coefficient-prime case can have $L=\varepsilon$.
+
+Finally, if $L$ is unramified at $\ell$, the auxiliary inertia lies in its nonsplit Cartan and contains a generator of nonsquare determinant by the cyclotomic character. It is nonscalar and the inertia is cyclic tame. Frobenius conjugates the generator to its $\ell$-th power, a different element since it is nonscalar. Hence Frobenius is outer, proving inertness.

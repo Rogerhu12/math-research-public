@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：9ea8a2a96f863419d221cc9054ea62e86701dd4c。
+最近读过 README 的提交：1b0a6b5f7dffbd99f3737a2d1d69c08741a017d2。
 
 ## 近期已证明
+
+- [**R2119-common-signs-without-a-discriminant-cutoff-and-own-level-inertness**](results/R2119-common-signs-without-a-discriminant-cutoff-and-own-level-inertness.md) 已证明。若有一个异常素数 p_*≡1 mod4，则任何辅助非分裂正规化子 ℓ≡1 mod4 自动同号，仅可能在 ℓ=5 相差五次分圆二次号，无判别式门槛。所有同号辅助 ℓ≥5 都在 K 惰性。辅助 ℓ≥11 必在自身商域惰性。
 
 - [**R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime**](results/R2119-half-power-rank-in-the-actual-cartan-field-at-every-height-and-every-prime.md) 已证明。对每个充分大实际异常 p、任意整或非整 j，通过奇标量粘合在原虚二次域 K 内得到 p^{1/2+o(1)} 个范数一值，乘法秩 p^{1/2+o(1)}，并匹配同规模 K 分裂素数。实处完整竖直级数中一个独占频率保证至多常数个参数例外。无高度、极点数量或小分裂素数假设。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-three-dual-frequencies-and-an-explicit-saving-for-supersingular-incidences**](results/R2119-three-dual-frequencies-and-an-explicit-saving-for-supersingular-incidences.md) 已证明。1/3≤u<1/2 时，三个对偶频率可确定足够少的二维提升格，乘法高阶矩限制一维方向，超奇异关联数为 O_u(p^{1+u−(1/2−u)/500})。在几乎全高及非全分裂质量界中可取 η=(1/2−u)/1500。
 
-- [**R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half**](results/R2119-a-rank-one-pencil-and-supersingular-incidences-up-to-every-fixed-exponent-below-one-half.md) 已证明。通过投影图的实部把反交换格的差限制在同一个秩一矩阵族，再按齐次短方向控制变模迹同余。超奇异关联的幂节省扩至 1/5≤u<1/2，故任意 1/4<u<1/2 的 p^{u+o(1)} 族均有几乎全高结论，整非整皆可。
-
 ## 当前缺口和工作文件
 
-已无条件把半次幂秩降至原 K，但匹配素数可以来自好约化处的水平相交，尚无与该秩矛盾的支撑上界。
+ℓ≡3 mod4 时还可能在原分歧理想上改变符号；同号时可把所有分歧 Frobenius 值与局部角向惯性共同提升至二幂类群。
 
-研究新共轭商在乘积分解、CM 反射及低阶分解群上的限制，并比较原二挠域的赋值。
+显式求出同号分支的二幂 Kummer 扩张和唯一强迫的 Frobenius 提升，同时改进原域匹配的分裂条件。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
