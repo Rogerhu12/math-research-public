@@ -1,0 +1,241 @@
+name: Integrate positive Gauss curvature and certify elliptic signs in actual height chambers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-chamberwise-total-positive-curvature-and-oriented-elliptic-sign.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7]
+    steps:
+      - name: Read public rules and restore the pinned global curvature enclosure
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules"
+          cd "$RUNNER_TEMP/rules"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=7499f2ea52d87020b6098d3a3aebd6cd301761b9
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry"
+          git diff "$baseline" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md
+          git show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > "$RUNNER_TEMP/source.yml"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: twelve-joint-source
+          run-id: 48892791780
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/payload
+      - name: Enclose actual horizontal sections, both material charts and both hemispheres
+        shell: bash
+        env:
+          OPENBLAS_NUM_THREADS: '2'
+          OMP_NUM_THREADS: '1'
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'RESTORE'
+          from pathlib import Path
+          import textwrap
+          src=Path('source.yml').read_text().split("cat > signed_gauss.py <<'GAUSS'\n",1)[1].split('\n          GAUSS',1)[0]
+          out=next(Path('payload').rglob('whole.py')).parent
+          (out/'signed_gauss.py').write_text(textwrap.dedent(src)+'\n')
+          Path('where.txt').write_text(str(out.resolve()))
+          RESTORE
+          cd "$(cat "$RUNNER_TEMP/where.txt")"
+          cat > chambers.py <<'CHAMBERS'
+          """Area formula for the true Gauss map in the three chambers cut by z=+-1/5."""
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import signed_gauss as G
+          ctx.prec=160
+          def down(x):return np.nextafter(x,-np.inf)
+          def up(x):return np.nextafter(x,np.inf)
+          def bounds(x):
+              l=down(float(x.lower()));h=up(float(x.upper()));assert arb(l)<x<arb(h);return l,h
+          def density(l,h,chart):
+              z=[(l[:,i],h[:,i]) for i in range(6)]
+              n=G.cross(z[1],z[2]);d=G.dot(n,n);A,B,C=[G.dot(n,dd) for dd in z[3:]]
+              det=G.sub(G.prod(A,C),G.sq(B))
+              lo=np.maximum(d[0],.553 if chart else .00269);hi=d[1]
+              assert np.all(hi>=lo)
+              dlo=np.maximum(0.,down(np.maximum(0.,det[0])/up(hi*up(np.sqrt(hi)))))
+              dhi=np.minimum(up(np.maximum(0.,det[1])/down(lo*down(np.sqrt(lo)))),up(9.145*up(np.sqrt(hi))))
+              # Choose consistent signs across the glued rim; the total signed volume
+              # chooses between the two possible global orientations.
+              vol=G.dot(z[0],n)
+              if not chart:A=(-A[1],-A[0]);C=(-C[1],-C[0]);vol=(-vol[1],-vol[0])
+              return np.column_stack((l[:,0,2],h[:,0,2],dlo,dhi,A[0],A[1],C[0],C[1],vol[0],vol[1],det[0],det[1]))
+          G.price=density
+          def gridweights(axes,depth):
+              weights=[];n=2**depth
+              widths={(q,ia): 2*((arb(q*n+ia+1)/(12*n)).atan()-(arb(q*n+ia)/(12*n)).atan()) for q in range(12) for ia in range(n)}
+              for side,grid in enumerate(axes):
+                  weight=np.zeros((len(grid)-1,n,12,n,2))
+                  for j in range(len(grid)-1):
+                      x=arb(float(grid[j]));dx=arb(float(grid[j+1]))-x
+                      for ir in range(n):
+                          u=x+dx*ir/n;v=x+dx*(ir+1)/n
+                          radial=(v*v-u*u)/2 if side else (v-u)
+                          for q in range(12):
+                              for ia in range(n):
+                                  measure=4*radial*widths[q,ia]
+                                  weight[j,ir,q,ia]=bounds(measure)
+                  weights.append(weight)
+              return weights
+          def price_file(k,v,weights,times,out):
+              # A closed root's latitude arcs mirror to four longitudes. Each z-reflected
+              # hemisphere is assigned separately to the upper or central chamber.
+              upper=up(.2);lower=down(.2)
+              for side in (0,1):
+                  m=(k[:,0]==side)&(k[:,5]>=0)&(k[:,5]<times)
+                  kk=k[m];w=weights[side][tuple(kk[:,j] for j in (1,2,3,4))]
+                  a=v[m];lo,hi,dl,dh=a[:,:4].T
+                  ext_lo=(lo>upper).astype(int)+(hi< -upper).astype(int)
+                  ext_hi=(hi>=lower).astype(int)+(lo<= -lower).astype(int)
+                  center_lo=2*((lo> -lower)&(hi<lower)).astype(int)
+                  center_hi=2*((hi>= -upper)&(lo<=upper)).astype(int)
+                  vl,vh=G.prod((a[:,8],a[:,9]),(w[:,0],w[:,1]))
+                  for it in range(times):
+                      p=kk[:,5]==it;o=out[it];o['count']+=int(p.sum())
+                      # The accumulation error for bounded terms over fewer than 1e7
+                      # boxes is enclosed independently below by exact sums of binary64.
+                      for j,(s,e) in enumerate(((ext_lo,ext_hi),(center_lo,center_hi))):
+                          low=down(down(w[:,0]*dl)*s);high=up(up(w[:,1]*dh)*e)
+                          from math import fsum
+                          o['mass'][j][0]=down(o['mass'][j][0]+down(fsum(low[p])))
+                          o['mass'][j][1]=up(o['mass'][j][1]+up(fsum(high[p])))
+                          pos=(p&(e>0)&(a[:,11]>0))
+                          # If det>0 the signs of the two diagonal entries agree.
+                          minus=(a[:,5]<0)|(a[:,7]<0);plus=(a[:,4]>0)|(a[:,6]>0)
+                          o['possible_wrong'][j][0]+=int(np.sum(pos&~minus))
+                          o['possible_wrong'][j][1]+=int(np.sum(pos&~plus))
+                          real=p&(s>0)&(a[:,10]>0.)
+                          for sign,b in enumerate((minus,plus)):
+                              loc=np.flatnonzero(real&b)
+                              if len(loc) and not o['witness'][j][sign]:
+                                  i=loc[np.argmax(a[loc,10])]
+                                  o['witness'][j][sign]=[kk[i].tolist(),a[i,:8].tolist(),float(a[i,10])]
+                      o['signed_volume'][0]=down(o['signed_volume'][0]+down(fsum(vl[p])))
+                      o['signed_volume'][1]=up(o['signed_volume'][1]+up(fsum(vh[p])))
+          def run(part):
+              orig=G.H.loadbody
+              fixed=orig()
+              G.H.loadbody=lambda:fixed
+              G.run(part)
+              p=Path('signed-gauss-%02d.npz'%part)
+              with np.load(p) as z:k=z['key'];v=z['val']
+              isrow=(k[:,5]>=0)&(k[:,5]<12)
+              k=k[isrow];v=v[isrow]
+              def roots(k,nt):return np.stack((k[:,0],k[:,1],k[:,5]//nt,k[:,3]),axis=1)
+              r=roots(k,4)
+              selected=set(map(tuple,r[v[:,11]>0]))
+              mask=np.array([tuple(q) in selected for q in r]);extra=0
+              groups=[(k[~mask],v[~mask],1,12)]
+              if selected:
+                  src=inspect.getsource(G.run)
+                  for a,b in [('matrices(v,1) for v in wa','matrices(v,2) for v in wa'),('matrices(v,2) for v in wt','matrices(v,3) for v in wt'),
+                             ('matrices(wr,1)','matrices(wr,2)'),('(4*t+u,u,(P@l).min(axis=0),(P@h).max(axis=0))','(8*t+u,u//2,(P@l).min(axis=0),(P@h).max(axis=0))'),
+                             ('raw.append((12,3,l[-1],h[-1]))','raw.append((24,3,l[-1],h[-1]))')]:
+                      assert src.count(a)==1,a
+                      src=src.replace(a,b)
+                  line=next(s for s in src.splitlines() if 'for ia,M in enumerate(am[q]):' in s)
+                  space=line[:len(line)-len(line.lstrip())]
+                  src=src.replace(line,space+'if (side,j,t,q) not in selected:continue\n'+line)
+                  env=G.__dict__.copy();env['selected']=selected;exec(src,env);env['run'](part)
+                  with np.load(p) as z:k2=z['key'];v2=z['val']
+                  hit=(k2[:,5]>=0)&(k2[:,5]<24);k2=k2[hit];v2=v2[hit]
+                  assert set(map(tuple,roots(k2,8)))==selected and len(k2)==8*int(mask.sum())
+                  groups.append((k2,v2,2,24));extra=len(k2)
+              def blank():return dict(count=0,mass=[[0.,0.],[0.,0.]],possible_wrong=[[0,0],[0,0]],witness=[[[],[]],[[],[]]],signed_volume=[0.,0.])
+              bins=[blank() for i in range(24)]
+              for keys,val,depth,times in groups:
+                  ww=gridweights(fixed[:2],depth)
+                  partial=[blank() for i in range(times)];price_file(keys,val,ww,times,partial)
+                  # Use ordered exact fsum before each one-ulp directed expansion.
+                  for j,b in enumerate(bins):
+                      a=partial[j*times//24];b['count']+=a['count']
+                      for i in range(2):
+                          b['signed_volume'][i]=(down if i==0 else up)(b['signed_volume'][i]+a['signed_volume'][i])
+                          for o in range(2):
+                              b['mass'][o][i]=(down if i==0 else up)(b['mass'][o][i]+a['mass'][o][i])
+                              b['possible_wrong'][o][i]+=a['possible_wrong'][o][i]
+                              if not b['witness'][o][i]:b['witness'][o][i]=a['witness'][o][i]
+              out=Path('chamber-%02d.json'%part);out.write_text(json.dumps(dict(shard=part,coarse=len(k),fine=extra,bins=bins),separators=(',',':'))+'\n')
+              print('CHAMBER_SHARD',part,len(k),extra,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          def collect():
+              files=sorted(Path('.').rglob('chamber-??.json'));assert len(files)==8
+              table=[json.loads(p.read_text()) for p in files]
+              from math import fsum
+              allrows=[];examples=[[[],[]],[[],[]]]
+              for t in range(24):
+                  bins=[w['bins'][t] for w in table]
+                  vol=[op(fsum(z['signed_volume'][i] for z in bins)) for i,op in enumerate((down,up))]
+                  rows=[]
+                  for j in range(2):
+                      mass=[op(fsum(z['mass'][j][i] for z in bins)) for i,op in enumerate((down,up))]
+                      count=[sum(z['possible_wrong'][j][i] for z in bins) for i in range(2)]
+                      for i in range(2):
+                          for z in bins:
+                              e=z['witness'][j][i]
+                              if e and not examples[j][i]:examples[j][i]=e
+                      rows.append([mass,count])
+                  allrows.append(dict(t=t,volume=vol,chambers=rows))
+              report=dict(total_coarse=sum(z['coarse'] for z in table),total_fine=sum(z['fine'] for z in table),
+                          mass=[ [float(min(row['chambers'][j][0][0] for row in allrows)),float(max(row['chambers'][j][0][1] for row in allrows))] for j in range(2)],
+                          min_signed_volume=float(min(z['volume'][0] for z in allrows)),max_signed_volume=float(max(z['volume'][1] for z in allrows)),
+                          unresolved=[[sum(row['chambers'][j][1][i] for row in allrows) for i in range(2)] for j in range(2)],witness=examples,bins=allrows)
+              f=Path('gauss-chambers.json');f.write_text(json.dumps(report,separators=(',',':'))+'\n')
+              summary={k:v for k,v in report.items() if k!='bins'}
+              print('CHAMBER_RESULT',json.dumps(summary,separators=(',',':')),hashlib.sha256(f.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':
+              if sys.argv[1]=='collect':collect()
+              else:run(int(sys.argv[1]))
+          CHAMBERS
+          python -u chambers.py ${{ matrix.part }}
+          cp chamber-??.json chambers.py "$RUNNER_TEMP/"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2351-positive-curvature-${{ matrix.part }}
+          path: |
+            ${{ runner.temp }}/chamber-??.json
+            ${{ runner.temp }}/chambers.py
+  combine:
+    needs: audit
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2351-positive-curvature-*
+          merge-multiple: true
+      - name: Compute rigorous hemisphere and central chamber maxima across all times
+        run: |
+          python -m pip install --disable-pip-version-check numpy==2.2.6 python-flint==0.8.0
+          python - <<'REPORT'
+          import sys,types
+          sys.modules['signed_gauss']=types.ModuleType('signed_gauss')
+          import chambers
+          chambers.collect()
+          REPORT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2351-gauss-map-height-chambers
+          path: gauss-chambers.json
