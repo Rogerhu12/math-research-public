@@ -1,0 +1,72 @@
+name: Prove the additional whole-time normal radii required after all three mirror arcs are physically changed
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-complete-the-new-tube-after-calibrating-three-arcs-of-all-118-affine-chords.json
+permissions:
+  actions: read
+  contents: read
+jobs:
+  complete_calibrated_geometry:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        piece: [0, 1]
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/20261212-complete-the-new-tube-after-calibrating-three-arcs-of-all-118-affine-chords.json
+            /topics/visible-flex-new-mechanism/scripts/r940_cover_the_additional_original_normal_radius_needed_by_each_exactly_calibrated_true_time_segment.py
+      - name: Install numerical and ball arithmetic
+        run: python -m pip install --quiet numpy scipy python-flint
+      - name: Recover the fixed position evaluators and the complete original position data
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p frozen/annulus report
+          inroot=topics/visible-flex-new-mechanism/scripts
+          git fetch --no-tags --depth=1 --filter=blob:none origin 74ff9e0b4d2cf1e3dfc8c1fc5b0b1cad4ff56379
+          git show "74ff9e0b4d2cf1e3dfc8c1fc5b0b1cad4ff56379:topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py" > "$inroot/r940_118_physical_source.py"
+          git show "74ff9e0b4d2cf1e3dfc8c1fc5b0b1cad4ff56379:topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json" > frozen/controls.json
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,zipfile,subprocess,time
+          root=Path('frozen')
+          corr=json.loads(Path('topics/visible-flex-new-mechanism/computations/20261212-complete-the-new-tube-after-calibrating-three-arcs-of-all-118-affine-chords.json').read_text())['calibration_archive']
+          for spec in json.loads((root/'controls.json').read_text())['sources']+[corr]:
+              archive=Path(str(spec['id'])+'.zip')
+              for hold in (0,75,150,300,600,900,1200,1800):
+                  if hold:time.sleep(hold)
+                  with archive.open('wb') as f:
+                      result=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{spec["id"]}/zip'],stdout=f)
+                  if result.returncode==0:break
+              result.check_returncode()
+              assert hashlib.sha256(archive.read_bytes()).hexdigest()==spec['zip']
+              with zipfile.ZipFile(archive) as z:
+                  if spec is corr:
+                      for name in ('actual-continuous-mirror-calibrations.json','certified-118-interval-three-arc-correction.json'):
+                          matches=[n for n in z.namelist() if Path(n).name==name]
+                          assert len(matches)==1
+                          (root/name).write_bytes(z.read(matches[0]))
+                      continue
+                  matches=[n for n in z.namelist() if n==spec['input'] or n.endswith('/'+spec['input']) or Path(n).name==Path(spec['input']).name]
+                  assert len(matches)==1,z.namelist()
+                  raw=z.read(matches[0])
+              assert hashlib.sha256(raw).hexdigest()==spec['sha']
+              (root/spec['input']).write_bytes(raw)
+          PY
+      - name: Enclose all actual time intervals with a fixed marked arc target and their enlarged normal radii
+        run: python -u topics/visible-flex-new-mechanism/scripts/r940_cover_the_additional_original_normal_radius_needed_by_each_exactly_calibrated_true_time_segment.py topics/visible-flex-new-mechanism/computations/20261212-complete-the-new-tube-after-calibrating-three-arcs-of-all-118-affine-chords.json frozen report ${{ matrix.piece }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: required-extra-normal-radius-of-the-calibrated-118-chord-sphere-part-${{ matrix.piece }}
+          path: report/
