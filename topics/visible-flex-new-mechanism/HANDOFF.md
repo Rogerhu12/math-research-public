@@ -50,7 +50,7 @@
 
 [第五球全仿射末态与共形余量](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#完整仿射补帽的实际末态与逐材共形余量) 两腰弦释放真实余量后，整谱 .607771→.595460，焦1.08257、普通1.06124。逐材正共形因子及两端独立GL的有理输入箱界 .005900985。三维软帽接同一实物，释放不扩初径的F₀重新定义共同g。
 
-[双坡Hu 47标的严格冲突](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#47个大振幅标记不能同时留在任何合格补面上) 两刚签均>.3D₀，一对跖标已迫初弦>2.04161、末内距<.472355，至少一端标须动>.0523409。单端允许的reach上界为.233383、.031292，所需.27。缓物13曲率盘谱2.847466，独立正径与经度从已保存盘心接。
+[双坡Hu 47标的严格冲突](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#47个大振幅标记不能同时留在任何合格补面上) 两刚签均>.3D₀，一对跖标已迫初弦>2.04161、末内距<.472355，至少一端标须动>.0523409。单端允许的reach上界为.233383、.031292，所需.27。[缓物全径与经度](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#完整正径与经度重标的独立复价) 将独谱2.54931降至2.48952，焦3.27932、正刚签.73281；接同一.4材图的真实物形。
 
 ## D cap　Bour 环面的共同度量
 
