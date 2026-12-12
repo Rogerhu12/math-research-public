@@ -35,3 +35,5 @@
 - [R2635](results/R2635-directed-whole-time-cauchy-circle-gram-derivatives.md) 全时整圈 x=1/4 三分量 Gram 的 36 个带符号导数包络。
 
 - [R2639](results/R2639-periodic-primitive-and-radial-price-on-the-physical-patches.md) 真位置角原函数和径向平移六钟仍高于原肩带峰值。
+
+- [R2647](results/R2647-tangent-normal-and-curvature-at-physical-interfaces.md) 三类界面能量同时拟合在 .972 降逾十倍，整肩峰值仍升。
