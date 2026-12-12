@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs**](results/R2119-all-distinct-theta-marks-and-exact-head-cancellation-with-five-scalar-signs.md) 已证明。六个三坐标全异的偶标记能同时消去三个最短向量的全部竖直和。在固定五素数乘积的标量图上用四个符号乘积，得到任一真极点处精确首阶 b_s d，b_s 为互异的正整数且与 √p 同阶。
+
+整源尚需同时消除无穷处两个角的影响，并在全异轨道中处理剩余二挠作用。 利用第四个符号方向隔离四阶行列式的一组频率，再在非平凡二挠表示内消掉三循环。
+
 [**R2119-global-two-descent-and-the-original-mordell-rank-up-to-quadratic-height**](results/R2119-global-two-descent-and-the-original-mordell-rank-up-to-quadratic-height.md) 已证明。原始正号三分点在 H≤p^{2−ε} 时无条件保留模 p 秩 p^{1/2−o(1)}。二下降给出每个扭类有理秩 ≪1+六次根基的对数，从饱和指数中完全约去扭类大小。在更大高度可用共同的必分歧素数。
 
 高度更大时原始三分点仍可能损失秩。要么证明出现足够多的必分歧，要么建立不经逐扭格指数的下界。 研究六个全异标记的极点展开，去掉普通二挠对换障碍，并尝试把两个符号在同一固定模型上分离。
