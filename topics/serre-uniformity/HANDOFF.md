@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：b3e74dea937b2de1c2138498a0f9604bd599e911。
+最近读过 README 的提交：8e00c616efe79a7632aac38fe37b677166329f58。
 
 ## 近期已证明
+
+- [**R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six**](results/R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six.md) 已证明。整个单线 Jacobian 的正号有理挠在 6 外恰为 D₊ 生成的循环群。两处满基上的变换与尖点首项比较给出 Borel 空间维数上界，无需预设 U_r 本征值。
 
 - [**R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p**](results/R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p.md) 已证明。任意辅助 r≥5、r≠p，正号 r-new 的 r 与 rp² 权二新形式均无剩余特征 p 的次数系统。由中间尖点严格分母界和 Hasse 除法推得；从而对偶新核正号在 6 外全部有理挠阶恰为 gcd(e,r+1)′。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-pairing-arbitrary-local-points-on-the-original-normalizer**](results/R2119-pairing-arbitrary-local-points-on-the-original-normalizer.md) 已证明。任意两个 X_ns⁺(p)(Q_p) 点之差的普通 Kummer 配对为 p^{−3log(Φ₁/Φ₂)} 模 m 次幂。无特征零同源和原域好约化要求。利用 p 级惯性排除形变参数赋值小于一，再在闭圆盘上比较。全局有理点对给出所有相遇素数上的幂剩余条件。
 
-- [**R2119-the-rational-cusp-invariants-including-two-and-three**](results/R2119-the-rational-cusp-invariants-including-two-and-three.md) 已证明。计入 2、3 后原曲线的几何尖点子群有理不动部分仍为循环群，精确阶 gcd(e/d,dθ′(1))，d=12/gcd(12,p+1)，θ 为 Carlucci 元。由主除子模的余不变量及分母精确阶得到。
-
 ## 当前缺口和工作文件
 
-含 r-old 的正号整体还需控制可能的非循环扩张，不能直接把新旧两部阶相乘。
+负号还要处理来自 X₀(r) 的挠以及 r、p 处的坏约化。正号挠本身不控制正号有理自由秩。
 
-在两个满射影基上联用横截变换，省去 U_r 本征假设。
+比较负号除去 X₀(r) 后的代表与其在满射影基上的差，并把短同源分离用于实际除法塔。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

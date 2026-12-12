@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six**](results/R2119-all-positive-rational-torsion-on-the-one-line-curve-away-from-six.md) 已证明。整个单线 Jacobian 的正号有理挠在 6 外恰为 D₊ 生成的循环群。两处满基上的变换与尖点首项比较给出 Borel 空间维数上界，无需预设 U_r 本征值。
+
+负号还要处理来自 X₀(r) 的挠以及 r、p 处的坏约化。正号挠本身不控制正号有理自由秩。 比较负号除去 X₀(r) 后的代表与其在满射影基上的差，并把短同源分离用于实际除法塔。
+
 [**R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p**](results/R2119-excluding-positive-r-new-eisenstein-systems-in-characteristic-p.md) 已证明。任意辅助 r≥5、r≠p，正号 r-new 的 r 与 rp² 权二新形式均无剩余特征 p 的次数系统。由中间尖点严格分母界和 Hasse 除法推得；从而对偶新核正号在 6 外全部有理挠阶恰为 gcd(e,r+1)′。
 
 含 r-old 的正号整体还需控制可能的非循环扩张，不能直接把新旧两部阶相乘。 在两个满射影基上联用横截变换，省去 U_r 本征假设。
