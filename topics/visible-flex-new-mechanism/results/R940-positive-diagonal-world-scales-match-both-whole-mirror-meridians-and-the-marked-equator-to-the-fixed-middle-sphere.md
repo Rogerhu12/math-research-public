@@ -109,7 +109,7 @@ The four work fits took 9, 6, 7 and 4 accepted steps. Only the three-level pose 
  D_0<2.987208792,\quad \operatorname{reach}F_t>.2985234614,\quad
  d_{\pm}>.8970482977>.3D_0 .
 \]
-A late time has the two marked bounds and positive unmarked Hausdorff separation simultaneously. The complete mirror graph has exactly the fixed metric \(W\) in the equivariant material registration constructed above, uniformly through all times. In the original registration, after the physical corrections, the whole-sphere, all-time error is less than \(1622.158\) ppm. The exact graph registration has a separate price in the eight open material faces. The present uniform tube bound falls short of \(D_0/10\). The directed calculation gives \(.298922551\) as a sufficient tube radius on the original movie to obtain the required tube on every corrected time. Chord-dependent sufficient radii can be smaller.
+A late time has the two marked bounds and positive unmarked Hausdorff separation simultaneously. The complete mirror graph has exactly the fixed metric \(W\) in the equivariant material registration constructed above, uniformly through all times. In the original registration, after the physical corrections, the whole-sphere, all-time error is less than \(1622.158\) ppm. The exact graph registration has a separate price in the eight open material faces. This first uniform estimate was subsequently sharpened to the required radius in the [complete two-part calculation](#full-normal-tube-of-the-calibrated-motion). The directed calculation gives \(.298922551\) as a sufficient tube radius on the original movie to obtain the required tube on every corrected time. Chord-dependent sufficient radii can be smaller.
 
 ### Enclosing the two-parameter computation
 
@@ -185,3 +185,18 @@ The next material layer has cubic zero traces along every mirror, preserves the 
 | center-locked update, 9 | 14.878 / 13.696 | 19.006 / 39.161 |
 
 The largest retained-grid peaks for the new maps were 10.048, 9.507, 9.650 and 10.388 ppm, respectively. All four new maps remain orientation preserving by their clamped coefficients and global derivative bounds (the added spherical derivative is below .002026). These finite prices show why retaining previously known peaks failed to establish a whole-face improvement. The physical images and exact mirror clocks were unchanged. The [source](../scripts/r940_refit_both_open_face_coordinates_with_clamped_nonuniform_knots_and_permanent_real_contacts.py) and run 48964208023 archive 16612891860, SHA-256 4f79e8faa25a0a29d4142805adbac1830979c127636f4aabec3f2e3691fcc9a1, retain all four complete maps and their accepted steps.
+
+
+## Full normal tube of the calibrated motion
+
+**Proved.** On the physical movie with the positive diagonal correction giving all three exact lengths, every time has
+\[
+\operatorname{reach}(F_t)\geq .298721,\qquad
+D_0\leq2.987208791422,\qquad
+.298721-D_0/10>1.20857\cdot10^{-7}.
+\]
+This gives the required normal tube on the same family that has the late marked displacement above .8970482977 and strictly positive unmarked displacement. In the original material coordinates its uniform error against \(W\) remains below 1622.158 ppm. The mirror-graph registration gives an exact metric on the graph.
+
+For each of the 59 independent time chords, let \(m\) and \(M\) denote the smallest and largest singular values of the actual diagonal correction at a time on that chord. The verified three-arc bounds enclose \(M/m^2\) over the entire chord. Federer’s two-foot inequality transports an original tube of radius \(R\) to a tube of radius at least \(Rm^2/M\). Round each chord’s required original radius \(.298721\sup M/m^2\) strictly upwards to a multiple of \(10^{-9}\). All 59 such radii are below .298925. For each one, enclose the original physical first and second jets, both focal signs and the global flow criteria from the original 118-chord certificate. The reflected second half exchanges the two horizontal scales and preserves the bounds.
+
+The two angular parts of [run 48961483681](https://github.com/Rogerhu12/math-research-public/actions/runs/48961483681) cover the same 59 independent chords. They discharged 12,596,913 and 12,768,476 positive terminal boxes over 192 initial angular panels each, with zero remaining boxes in either part. The archived outputs are 16612837699, SHA-256 ae7fba826a43e3836d6af9e15e6a4c85494a35046602556cdf76baf4450be7fa, and 16615185343, SHA-256 379fdf55210cb6e99caf533c9dacfaf67c8dc9bd8167500e937ada0450595544. The [source](../scripts/r940_cover_the_additional_original_normal_radius_needed_by_each_exactly_calibrated_true_time_segment.py) checks the input and each angular count before accepting a part.
