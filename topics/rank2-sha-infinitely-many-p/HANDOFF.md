@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：0624928bd54cb3dc66fae010d5b9d548b62f20d5
+最近读过的提交：860f797a360c0ea0d4d498b73200393f6f3cbc7e
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2248：Simultaneous optimal cyclic point norms and a permutation of all divisible directions
-
-同一双循环域的所有循环子域同时达到真实 Heegner 轨道最小指数和原通常主化最大值。原余秩正时每条 $p^n$ 轴的点范数恰是 $p^n M_F$，原余秩为二时可使循环方向与原可除群的满阶循环子群在每层一一对应，原有限约化部分仅损失固定 $w$ 层。[完整证明](results/R2248-simultaneous-optimal-cyclic-point-norms-and-a-permutation-of-all-divisible-directions.md)。
-
 ### R2249：A single wild character and the square-character class groups of unramified strict lines
 
 单除点域上一条严格线的全分裂未分歧循环域中，平方特征二次平移差为零的普通类群角色由紧支撑交替形式的正交补及至多一个野特征控制。首层维数恰是 $d-1$ 或 $d-2$，跳跃方向就是根。[完整证明](results/R2249-a-single-wild-character-and-the-square-character-class-groups-of-unramified-strict-lines.md)。
@@ -42,3 +38,7 @@
 ### R2250：Prime rescaling of the actual windows and a critical height upper bound for mass-one tests
 
 正比例素数重标同时控制整个窗口到真实零点的距离。以总质量一的有理权把本原高度压至阶乘窗 $m^2\log m+O(m^2)$、最小公倍数窗 $(2+o(1))m^2$，保留 $19$ 的真读数。仍缺主常数的严格节省。[完整证明](results/R2250-prime-rescaling-of-the-actual-windows-and-a-critical-height-upper-bound-for-mass-one-tests.md)。
+
+### R2251：One actual orbit at several study primes, and the height carried by genuinely mixed characters
+
+共同导子的一个真实 Heegner 轨道装入多个研究素数的全部正号标记。完整迹之和可删除所有混合角色，但同一代表点高度为 $O(M^2)$ 时必有角色同时涉及正比例的研究素数，这里 $M$ 是各阶数模的积。[完整证明](results/R2251-one-actual-orbit-at-several-study-primes-and-the-height-carried-by-genuinely-mixed-characters.md)。
