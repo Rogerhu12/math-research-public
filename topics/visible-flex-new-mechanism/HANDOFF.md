@@ -42,9 +42,9 @@
 
 ## B global　完整闭球的材料与补面
 
-[两步闭球及后继实形](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)。两步球全时reach≥D₀/10，双签>2.134216/2.612822、去标>.215687。四步十阶球D₀<7.103375，双签>2.134958/2.614632、去标>.199236；Steiner双量全时已封，整域平行矩阵尚余1835129地址。再三次物形/材图步将独立正Gauss质量差降至.357838，初对数谱升至.538021。
+[两步闭球及后继实形](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md)。两步球全时reach≥D₀/10，双签>2.134216/2.612822、去标>.215687。四步十阶球D₀<7.103375，双签>2.134958/2.614632、去标>.199236；原1835129地址再付7826190检全清，整时reach≥.710338>D₀/10。再三次物形/材图步将独立正Gauss质量差降至.357838，初对数谱升至.538021。
 
-[穿所有宏标的共同材料圆与整球登记](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md)可同时保全时逐材面积和任意指定精度的正宽环；两个补盘仍需控剪切。203标圈按真角窗复价后的独立单弧相对误9.897e−5。新[仿射正质量门](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md)对两步物保初形时迫半时条件数>1.31523；1/64步几何仅有限检。原六步球保持末法图严迫误≥.01514134。
+[穿所有宏标的共同材料圆与整球登记](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md)可同时保全时逐材面积和任意指定精度的正宽环；两个补盘仍需控剪切。两步球的203标严缩至同三点3、189、197及同权，两签均>2.13519359。新[仿射正质量门](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md)对两步物保初形时迫半时条件数>1.31523；1/64步几何仅有限检。原六步球保持末法图严迫误≥.01514134。
 
 [全局缺口与其它已证闭球](GAPS.md)；[此前B摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
