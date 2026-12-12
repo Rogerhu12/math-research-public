@@ -1078,7 +1078,7 @@ jobs:
                   I=f(0.);line=chord(A,f,Z,a,b);base=[]
                   for u in uv:
                       V=line(u)[0]+A.real(D(u)@C8,True);base.append(V)
-                  peak=.76;U=Band(ini,A.grid);peak=-1.;A.O.baseline.cache_clear()
+                  peak=.76;U=Band(ini,A.grid);peak=-1.
                   return A,U,I,base
               A,U,I,base=get(5,.5)
               r0,J0=A.O.residual(I,True);del I,A.raw,U.raw
