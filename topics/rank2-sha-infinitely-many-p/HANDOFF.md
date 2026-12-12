@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：3ef22ed2924c0f96616b177a0f82af4d97f41a03
+最近读过的提交：d6b236a1770414336ec5488d0bc504ba85f76d94
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -29,10 +29,6 @@
 
 ## 新增数学结论
 
-### R2201：Optimal capitulation for paired mixed elementary divisors by frozen tame axes
-
-固定曲线的独立通常类每阶成对时，在一个双生成元、$p$ 处分裂的反圆分驯分歧平面中达到最低新增秩 $\sum_i(p^{m_i}-1)$。所有共同截断及各条真循环轴的整个限制核恰是指定截断，旧点与各轴真迹整格直和。涵盖完整 $\Sha[p^M]$。[完整证明](results/R2201-optimal-capitulation-for-paired-mixed-elementary-divisors-by-frozen-tame-axes.md)。
-
 ### R2206：The full local balls of actual reference changes with the target fixed and their global rational realization
 
 固定 $C$ 和原始中心，实有理 CM 多项式参考变化在每处恰取 $Z(1)+p^{B_p(s)+\mu_p}\mathbf Z_p$。用 Hensel 和弱逼近同时实现全部准许有理数。只需改动任意指定的 $\max d_p$ 个正权比率且不能更少。惯性与 19 均有 $\mu_p=0$。未校准读数最简分母完整留在校正差内。[完整证明](results/R2206-the-full-local-balls-of-actual-reference-changes-with-the-target-fixed-and-their-global-rational-realization.md)。
@@ -40,3 +36,7 @@
 ### R2207：Full-depth torsion witnesses and primitive new points in minimal splitting towers
 
 独立原类阶 $p^{n_j}$ 用有理挠点见证时须 $g\ge\max p^{n_j}$、$2(g-1)\ge\sum_j(p^{n_j}-1)$。对角 Weil 限制的最小次数为 $p^{2\sum_j n_j}$。逐次 $p$ 次扩域保留原有限系数限制的单射，单条可除线有嵌套最小分裂塔，每层有本原迹零新点。[完整证明](results/R2207-full-depth-torsion-witnesses-and-primitive-new-points-in-minimal-splitting-towers.md)。
+
+### R2208：Rigidity at the sharp capitulation rank and all cyclic intermediate fields
+
+任意群达到 R2200 下界时，原包穷尽 Sylow 上整个限制核。旧点与迹零点格整直和，任意代表的余循环值在 $p$ 处生成全部迹零点格。循环 Sylow 时给出唯一的增广理想分解，所有中间层的秩、全核与迹同时确定。原反射域两型均适用。[完整证明](results/R2208-rigidity-at-the-sharp-capitulation-rank-and-all-cyclic-intermediate-fields.md)。
