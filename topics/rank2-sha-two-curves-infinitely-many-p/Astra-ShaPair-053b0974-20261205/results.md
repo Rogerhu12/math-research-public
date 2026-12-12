@@ -477,3 +477,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.835.** [The nonsplit derivative line has a cuspidal lift, with exact torus trace loss](results/R57-835.md). 每个导数向量可提升为有限尖点表示中的本原环面不变泛函。完整环面迹恰多出 (1−ζ)(1−ζ⁻¹)，多素数时逐项相乘，直接约化完整迹会丢掉导数。
 
 - **R57.836.** [All stable submodules of the ternary derivative tests, including at higher depth](results/R57-836.md). 分裂与非分裂两个部分分别附一个理想，后者包含在前者内。多素数时理想按分裂位置集合单调，实际水平对应使含分裂位置的整部分消失。
+
+- **R57.837.** [The exact content of the whole ternary theta map at all depths](results/R57-837.md). 任意深度、任意多因子，所有权的系数理想完全由 p 以外基本判别式上的原导数定位生成。完整保留最低赋值，确定每个剩余范数线的像及共同核。
