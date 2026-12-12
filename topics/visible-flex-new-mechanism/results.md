@@ -329,3 +329,5 @@
 [两步法向球的全时管与双宏](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#the-complete-normal-tube-of-the-two-step-normal-field-sphere)已在自身 D₀/10 半径清空519末余；[另一联合终球的有向法环](results/R940-the-oriented-tangent-differential-of-a-prescribed-material-normal-has-a-regular-reconstruction-and-a-finite-winding-test-across-parabolic-folds.md#a-strict-winding-of-minus-one-across-a-whole-annulus-of-the-joint-physical-world)严绕−1，一ppm要求贯环的法喷变化>.02657418或保法时有真实材图剪切。[新的物形与纬密度联修](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#a-sphere-registration-with-an-independently-changeable-area-density)保全时正图，独焦1.01730，须修物。
 
 - R940 已证明 [五姿607 ppm与子午线见证](results/R940-five-thick-positions-and-a-full-meridian-witness-at-607-ppm.md) 均已证，D₀<2.98682、管≥.298685，末标>.89782970144；可同g接入整时精确腰带且各姿有短时闭族。缺时隙和1 ppm。
+
+- R940 已证明 [五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
