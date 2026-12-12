@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：84e633f495f0fc6e5e888389615d2161ea02bd90
+最近读过的提交：25fbeb3aae870e0bda2711f2553eb7ceca13440f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2332：One genus-one cover identifies independent usual classes with all everywhere locally zero Brauer constants
-
-通常群中自由 $d$ 槽可用一条周期和指标均 $n$ 的属一 $n$-cover 忠实辨认成全部处处局部为零的常数 Brauer 类，恰有 $d+1$ 个移动处局部不解，达下界。要检测 $d$ 个独立模 $p$ 类必有至少 $d+1$ 个全周期处。[完整证明](results/R2332-one-genus-one-cover-identifies-independent-usual-classes-with-all-everywhere-locally-zero-brauer-constants.md)。
-
 ### R2333：A birational hyperelliptic pencil with exact visible kernel and no index drop for any higher root
 
 秩一极部加一个固定数域给 $n-1$ 参数超椭圆族，总函数域正是 Abel 泛纤维的分裂函数域。常数 WC 的奇主核恰为指定循环子群。高一层根剩周期 $p$ 而指标仍为 $pn$。同时对通常群整层取积，每个新增槽均有这个精确周期指标差。[完整证明](results/R2333-a-birational-hyperelliptic-pencil-with-exact-visible-kernel-and-no-index-drop-for-any-higher-root.md)。
@@ -42,3 +38,7 @@
 ### R2334：One of two specified genuine Selmer ray classes survives full-order marking at every split study prime
 
 严格旧方向和固定点的两条反向射线在满阶标记塔由整除字符保留评价。两个 Bockstein 读出的单素分量之差处处非零，故每个研究素数有一型保留 $p^{m-O_p(1)}$ 阶的真实 Selmer 点射线，同型在无穷多处成立。[完整证明](results/R2334-one-of-two-specified-genuine-selmer-ray-classes-survives-full-order-marking-at-every-split-study-prime.md)。
+
+### R2335：The physical split-prime eigencharacters and two-sided growth of the original rational weight quotient on each fixed native row
+
+实际 $C,V$ 的分裂本征值是 $1/\phi_c((\pi))$。真有理比每个固定六倍进度和有限赋值单元、每个大二进窗均有大于 $\log^A X$ 和小于 $\log^{-A}X$ 的绝对值，混合矩 $\ll(\log X)^{-s(1-s)}$。[完整证明](results/R2335-the-physical-split-prime-eigencharacters-and-two-sided-growth-of-the-original-rational-weight-quotient-on-each-fixed-native-row.md)。
