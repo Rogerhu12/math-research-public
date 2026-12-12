@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-steinberg-place-and-every-even-product-of-principal-types**](results/R2119-one-steinberg-place-and-every-even-product-of-principal-types.md) 已证明。任意奇无平方 M>1 的各个指定正则主系，局部符号乘积为正。再指定任意互素素数 s（含 2,3）为乘法约化型。sM 充分大时，精确级 sM² 上必有 W_s=−1 且中心非零的新形式。第二尖的误差为 O_ε((sM)^{−1/2+ε})。
+
+仍须在原标记取得此处的非零不变微分。单个非裂正规化子未提供额外 Steinberg 不变向量。 用任一固定辅助阶上不传递的循环子群轨道在相应 Steinberg 与未分歧旧向量中的投影，排除大异常素数。
+
 [**R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared**](results/R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared.md) 已证明。好超奇异短式上，p² 阶点加任意 p 挠偏移的所有坐标差比值及相容判别式函数的 p-Hilbert 符号，仅依赖方程模 p²。关键残数由两次 Cartier 化为全级一权二形式，故为零。
 
 这把可能的检测降到提升首位，仍未证明有一个实际符号读得出首位。多素数的不传递结果也允许单个大素数。 把两次 Cartier 的计算推到带非本原倍数的更高层，确定首位在真实必需条件中的作用。

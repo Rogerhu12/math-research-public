@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-one-steinberg-place-and-every-even-product-of-principal-types**](results/R2119-one-steinberg-place-and-every-even-product-of-principal-types.md) 已证明。任意奇无平方 M>1 的各个指定正则主系，局部符号乘积为正。再指定任意互素素数 s（含 2,3）为乘法约化型。sM 充分大时，精确级 sM² 上必有 W_s=−1 且中心非零的新形式。第二尖的误差为 O_ε((sM)^{−1/2+ε})。
+
 - [**R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared**](results/R2119-precision-two-for-all-transverse-hilbert-symbols-at-level-p-squared.md) 已证明。好超奇异短式上，p² 阶点加任意 p 挠偏移的所有坐标差比值及相容判别式函数的 p-Hilbert 符号，仅依赖方程模 p²。关键残数由两次 Cartier 化为全级一权二形式，故为零。
 
 - [**R2119-an-absolute-bound-for-every-minimal-odd-primitive-failure**](results/R2119-an-absolute-bound-for-every-minimal-odd-primitive-failure.md) 已证明。任意分母的有理非 CM 曲线，每一个按整除关系极小的奇数阶本原点不传递次数都有绝对上界。包括多个大素数与全部奇数辅助层的混合。对三次商另处理了 9 和 11 的射影四次对称群及二层。
