@@ -218,17 +218,27 @@ def finite_exchange(z,ref,weights,targets,target0,time_weight,coeff,budget,eps):
         A.append(csr_matrix(rows.reshape(len(ix),-1)));vals.extend(sg*(nt-n0));extrema.append(float(np.max(eig[:,1])))
     return (vstack(A),np.array(vals),np.zeros(len(vals),dtype=int)),extrema
 
-def solve(banks,n,knots,budget=None,limit=None):
+def solve(banks,n,knots,budget=None,limit=None,signed_later=False):
     A=vstack([a for a,b,k in banks]).tocsr();e=np.concatenate([b for a,b,k in banks]);k=np.concatenate([k for a,b,k in banks])
-    full=hstack((A,-csr_matrix((k==0)[:,None],dtype=float),-csr_matrix((k==1)[:,None],dtype=float)))
     limit=.85 if limit is None else limit
     if budget is None:budget=csr_matrix(np.kron(np.eye(len(knots)),np.ones((1,n))))
+    count=n*len(knots)
+    bounds=[(0.,.22)]*count
+    if signed_later:
+        # Only the initial body needs the old convex hull to bound its diameter.
+        # The overlap budget measures the sum of both polarities at every knot.
+        A=hstack((A,-A),format='csr')
+        budget=hstack((budget,budget),format='csr')
+        bounds.extend([(0.,0.)]*n+[(0.,.22)]*(count-n))
+    full=hstack((A,-csr_matrix((k==0)[:,None],dtype=float),-csr_matrix((k==1)[:,None],dtype=float)))
     B=vstack((full,hstack((budget,csr_matrix((budget.shape[0],2)))))).tocsr()
     rhs=np.r_[np.where(k==0,.50,.967)-e,np.full(budget.shape[0],limit)]
-    cost=np.r_[np.full(n*len(knots),1.5e-5),3.4,6.]
-    ans=linprog(cost,A_ub=B,b_ub=rhs,bounds=[(0,.22)]*(n*len(knots))+[(0,None)]*2,method='highs')
+    cost=np.r_[np.full(len(bounds),1.5e-5),3.4,6.]
+    ans=linprog(cost,A_ub=B,b_ub=rhs,bounds=bounds+[(0,None)]*2,method='highs')
     if not ans.success:raise ArithmeticError(ans.message)
-    return ans.x[:-2].reshape(len(knots),n)
+    controls=ans.x[:count]
+    if signed_later:controls=controls-ans.x[count:2*count]
+    return controls.reshape(len(knots),n)
 
 
 def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,contact,r,folder,merit):
@@ -236,7 +246,9 @@ def run(world,first,middle,axis,affine,nonlinear,initial,last,saved,report,grid,
     return fit_sections(orig,win,grid,contact,r,folder)
 
 
-def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material=None):
+def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material=None,signed_later=False):
+    if signed_later and (material is None or spatial is None or polar is None):
+        raise ValueError('signed later chords require the material cover and the complete paired-frame oracle')
     if material is None:
         center,width,targetq,signs,labels=design(orig,win['rows'],grid)
     else:
@@ -267,10 +279,12 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material
         path=folder/'fully-separated-paired-variable-fifth-sphere-metric-frames.json'
     if material is not None:
         path=folder/'fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'
+    if signed_later:path=folder/'fifth-sphere-signed-later-material-chords-with-a-convex-initial-body.json'
     doc=dict(ridge_gain=win['gain'],knots=knots.tolist(),centers=center.tolist(),widths=width.tolist(),
              target_material=targetq.tolist(),target_sign=signs.tolist(),exchange=[],independent=[])
     if tilt is not None:doc['weight_linear_axes']=tilt.tolist()
     if material is not None:doc['material_circle_weights']=True
+    if signed_later:doc['signed_material_chords_after_initial_time']=True
     probe=sec.canonical(np.asarray(labels));zt=orig(1.,probe);zi,Wprobe=docfield(probe)
     coeff=np.ones(n)/n;end=real_targets(1.);vel=np.array([.62,-.43]);sq=np.array([vel[0]**2,2*np.prod(vel),vel[1]**2])
     def ray(z,h):return z[:,0]+h*np.einsum('i,pid->pd',vel,z[:,1:3])+h*h/2*np.einsum('i,pid->pd',sq,z[:,3:])
@@ -300,10 +314,11 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material
         for t in times:
             zz=orig(t,q);hard_t=hard(t);row,aux=old.measured(zz,ref,q,t,part,contact,r,hard_t)
             banks.append(section_rows(zz,ref,ws,real_targets(t),real_targets(0.),aux,hard_t,r,temporal(t,knots),t,finite))
-        co=solve(banks,n,knots,budget,limit=None if cap is None else cap-.001)
+        co=solve(banks,n,knots,budget,limit=None if cap is None else cap-.001,signed_later=signed_later)
         if spatial is not None:
             for phase in range(2):
-                prior=np.maximum(co,0.);price=[]
+                prior=co if signed_later else np.maximum(co,0.)
+                price=[]
                 for t in times[times>0]:
                     h=temporal(t,knots);zz=orig(t,q)
                     if polar is None:
@@ -317,13 +332,17 @@ def fit_sections(orig,win,grid,contact,r,folder,spatial=None,polar=None,material
                     banks.append(addition);price.append(mx)
                 name='complete_two_sided_affine_pencil_exchange' if polar is None else 'complete_paired_speed_window_exchange'
                 doc.setdefault(name,[]).append(dict(round=turn,phase=phase,largest=list(np.max(price,axis=0))))
-                co=solve(banks,n,knots,budget,limit=cap-.001)
-            co=np.maximum(co,0.)
+                co=solve(banks,n,knots,budget,limit=cap-.001,signed_later=signed_later)
+            if signed_later:
+                co[0]=np.maximum(co[0],0.)
+                doc['negative_later_coefficients']=int(np.count_nonzero(co[1:]<0))
+            else:
+                co=np.maximum(co,0.)
         doc['controls']=co.tolist()
         if spatial is None:
             if max(co.sum(axis=1))>.85000001 or co.min()<-1.e-9:raise ArithmeticError('global coefficient budget')
         else:
-            value,ok=spatial.certify(rounded,co,spatial.Fraction(6,25))
+            value,ok=spatial.certify(rounded,np.abs(co) if signed_later else co,spatial.Fraction(6,25))
             if not ok:raise ArithmeticError(('local all-space convex cover failed',str(value)))
             doc['whole_initial_space_weight_bound']=[value.numerator,value.denominator]
             doc['cover_rows']=len(rounded)
