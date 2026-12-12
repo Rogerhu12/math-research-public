@@ -71,15 +71,25 @@ class Window:
         self.cache[t]=(mean,mean**2-4*arb.pi()*area)
         return self.cache[t]
 
-    def export(self,l,h,r,cell_grid):
-        n=len(self.P);clock=moments.fractions_controls(n,l,h)[0]
+    def export(self,l,h,r,cell_grid,with_rates=False):
+        n=len(self.P)
+        if h<l or (with_rates and h==l):raise ValueError('invalid time interval for temporal data')
+        wp=moments.fractions_controls(n,l,h) if l<h else [[weights(l,n)]]
+        clock=wp[0]
         C=[united(sum(aq(w)*row[i] for w,row in zip(ws,self.coefficients)) for ws in clock)
            for i in range(len(self.coefficients[0]))]
-        (m2,e2),_=moments.real_bounds(self.F,float(l),float(h),cell_grid)
+        (m2,e2),_=moments.real_bounds(self.F,float(l),float(h),cell_grid) if l<h else ((arb(0),arb(0)),None)
         ml,el=self.exact_moments(l);mr,er=self.exact_moments(h);dt=aq(h-l)
         M=ml.union(mr)+arb(0,1)*m2*dt**2/8;E=el.union(er)+arb(0,1)*e2*dt**2/8
         if not E>0:raise ArithmeticError('base moment discriminant')
         s=(self.Eref/E).sqrt();q=self.offset+(self.Mref-s*M)/(4*arb.pi())
+        if with_rates:
+            Cm=[united(sum(aq(w)*row[i] for w,row in zip(ws,self.coefficients)) for ws in wp[1])
+                for i in range(len(self.coefficients[0]))]
+            # A derivative differs from its interval average by at most M''(h-l)/2.
+            md=(mr-ml)/dt+arb(0,1)*m2*dt/2
+            ed=(er-el)/dt+arb(0,1)*e2*dt/2
+            sd=-s*ed/(2*E);qd=-(s*md+sd*M)/(4*arb.pi())
         T=aq(l).union(aq(h));one,two,pk,fo=self.one,self.two,self.peak,self.four
         cuts=(len(one['coeff']),int(two['split']),len(pk['scalars']),int(fo['split']))
         split=cuts[1];amp=np.asarray(two['coeff'])*np.r_[np.full(split,pk['field_scales'][0]),np.full(len(two['coeff'])-split,pk['field_scales'][1])][:,None]
@@ -91,7 +101,10 @@ class Window:
                 i=min(len(profile)-2,int(t*(len(profile)-1)));v=aq(t*(len(profile)-1)-i)
                 vals.append((1-v)*dy(profile[i,col])+v*dy(profile[i+1,col]))
             return united(vals)
-        fields=[]
+        def norm_rate(col):
+            return united((len(profile)-1)*(dy(profile[i+1,col])-dy(profile[i,col]))
+                          for i in range(len(profile)-1) if l<Q(i+1,len(profile)-1) and Q(i,len(profile)-1)<h)
+        fields=[];rates=[]
         for j,(z,col) in enumerate(((one,6),(two,8),(pk,10),(fo,4))):
             vectors=[]
             if j==0:vectors=[exact.cert.scaled(exact.cert.vdy(a),T) for a in z['coeff']]
@@ -104,6 +117,27 @@ class Window:
                 vectors=[exact.cert.scaled(exact.cert.vdy(a),dy(k)*((1-T) if i<cuts[3] else T))
                          for i,(a,k) in enumerate(zip(z['directions'],z['scalars']))]
             fields.append((z,vectors,norm(col),norm(col+1)))
+            if with_rates:
+                if j==0: dv=[exact.cert.vdy(a) for a in z['coeff']]
+                elif j==1:dv=[exact.cert.scaled(exact.cert.vdy(a),arb(-1 if i<split else 1)) for i,a in enumerate(amp)]
+                elif j==2:
+                    dv=[exact.cert.scaled(v,-(T-dy(t))/dy(float(z['time_width']))**2) for v,t in zip(vectors,z['time_centers'])]
+                else:
+                    dv=[exact.cert.scaled(exact.cert.vdy(a),dy(k)*(-1 if i<cuts[3] else 1))
+                        for i,(a,k) in enumerate(zip(z['directions'],z['scalars']))]
+                rates.append((dv,norm_rate(col),norm_rate(col+1)))
+        if with_rates:
+            result=[interval(r),interval(s),interval(sd),interval(q),interval(qd),str(len(C))]
+            for i,(v,dv,axis) in enumerate(zip(C,Cm,self.axes)):
+                result.extend([str(int(i**.5)),interval(v),interval(dv),*(interval(a) for a in axis)])
+            result.append(str(len(fields)))
+            for (z,v,sc,off),(dv,dsc,doff) in zip(fields,rates):
+                result.extend([interval(sc),interval(dsc),interval(off),interval(doff),
+                               interval(dy(float(z['width']))**2),str(len(v))])
+                for center,vec,der in zip(z['centers'],v,dv):
+                    result.extend(interval(a) for a in exact.cert.vdy(center))
+                    for a,b in zip(vec,der):result.extend([interval(a),interval(b)])
+            return '\n'.join(result)+'\n',[str(a) for a in (M,E,md,ed,s,q,sd,qd)]
         result=[interval(r),interval(s),interval(q),str(len(C))]
         for i,(v,a) in enumerate(zip(C,self.axes)):
             result.extend([str(int(i**.5)),interval(v),*(interval(z) for z in a)])
