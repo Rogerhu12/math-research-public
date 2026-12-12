@@ -459,3 +459,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.826.** [A three-quarter factorial bound in every direction and simultaneous half-degree bounds in all rational directions](results/R57-826.md). 若一原行在集外通常主部全无限，则同一个相容整解每个次数 r 的代价可降至 (r!)^{3/4} 乘指数，全部固定有理方向同时保留半次数阶乘界。矩阵指数生成函数为至多四阶整函数。
 
 - **R57.827.** [Optimal simultaneous top lattice growth, with a smaller exponent at the elliptic edge](results/R57-827.md). 设 b=(r−n)/2，单个标记顶格最优张成向量的对数长度为 (3r/4−n²/(4r))(log(r+1)+log(b+1))/2+O(r)，端点 n=r 仅四分之一阶乘。相容整解达到此上界并保留 R820 变宽方向界。
+
+- **R57.828.** [Convergent ordinary integral elliptic series for the full two-mark system, with exact inversion at every good prime](results/R57-828.md). 两范数的二项式基逐阶取整同时消除两个阶乘。若 G1 失败，所有权给同一组收敛三元整级数，整行方向的右端均为多项式，基本方向就是原 f。三方向各取其一及全部整值插入可恢复原整格。
