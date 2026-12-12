@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-the-rotation-norm-of-the-three-raw-radicals-is-the-trace-third-descent**](results/R2119-the-rotation-norm-of-the-three-raw-radicals-is-the-trace-third-descent.md) 已证明。原始三分点的三同源下降类正是三个非立方元旋转范数的逆。该类非零时在负号固定扩域上仍非零，三类独立并给出 81 阶的 C₃≀C₃ 扩张。范数为零时仍有一维或二维，所有真极点在相对根式扩张中分裂。
+
 - [**R2119-a-fixed-genus-fifteen-obstruction-to-cubic-radicals-over-the-actual-label-fields**](results/R2119-a-fixed-genus-fifteen-obstruction-to-cubic-radicals-over-the-actual-label-fields.md) 已证明。任意固定数域 M 上，当 p 充分大，三个原始 w_i=ω²(r_i−ω)/(r_i−ω²) 在 M K Q(E[2],ω) 中都不是立方。否则给出同一条亏格 15 三角曲线的有界次数点；由 Faltings 和二倍闭点除子的极点次数排除所有不在同一纤维的三次点。
 
 - [**R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values**](results/R2119-equivariant-sixteenth-roots-of-the-raw-theta-quotients-give-large-cubic-values.md) 已证明。原三个 theta 比值的所有两两商有相容的十六次根，恰按原二挠标签置换和 Cartan 符号取逆。根加倒数在遗漏标签的三次子域内生成该域，且高度一致 ≫H/√p。两个图上相同的八级标记消去全部 theta 乘子。
