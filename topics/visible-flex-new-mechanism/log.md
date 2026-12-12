@@ -329,3 +329,5 @@
 - 2026-12-12 14:30:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明[转轴 Hu 双片的全时交足](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md)。以真实回转半径差覆盖所有跨片足，转位/开合最小弦均大于二倍 .270259。完整过渡现按同一真实初形重构。
 
 - 2026-12-12 14:07:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。 已接 arclength-oval-direct-physical-positions.yml 的全域有向计算。
+
+- 2026-12-12 14:07:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿同中面四层](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-projection-at-seventeen-times-on-the-unaltered-center) 同网115.236→96.157 ppm，焦<.99639，腰差.8964855613。查108全域及补隙。 已接 arclength-oval-direct-physical-positions.yml 的全域有向计算。

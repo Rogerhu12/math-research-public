@@ -216,3 +216,22 @@ The two gaps 4–6 and 6–9 pass the sampled geometric checks for both interpol
 The new initial radius on that set is 1.4930162534, the physical intercept difference is 0.89645169897 and the focal test uses radius 0.298654. A new spatial enclosure is needed to compare actual suprema. No whole-time conclusion is inferred.
 
 [Signed solve and re-evaluation](https://github.com/Rogerhu12/math-research-public/blob/c977ab6b1d4ccb50dd817b038ad6e6723e362575/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c977ab6b1d4ccb50dd817b038ad6e6723e362575/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48972927722, archive 16620390349 SHA-256 9560631988b61bbb7722407ebdf0d03299f2236c56da1a2d3c03b4080dcc57fe. Output local-0.npz SHA-256 1306aa3907310397c06a07b867117e7776503081f247afc8b3c9072ac833b948.
+
+## Fourth projection at seventeen times on the unaltered center
+
+**Numerical evidence.** Keep the exact center of [the seventeen-pose two-level proof](../results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) and continue from the third correction. Use the same two signed focal tests in the split projection on a new radial and angular tensor correction, now with 120 angular spans per quadrant, 60 additional radial knots relative to the original data and 308940 entries in the new packed vector, including the frozen block. On the selection grid of 588744 sites per pose, reprice the parent and the update at precisely the same sites. The following results are rounded. Center and reflected copies follow by construction.
+
+|Independent pose|Parent peak ppm|New peak ppm|New focal ratio|
+|---:|---:|---:|---:|
+|0|115.235223|96.156446|0.9947771|
+|9|50.660931|37.184376|0.9934681|
+|14|53.432582|31.762748|0.9963719|
+|4|64.628568|47.261555|0.9947372|
+|2|80.341806|76.463025|0.9943320|
+|6|52.149984|25.029855|0.9963847|
+|11|47.078807|32.000109|0.9949085|
+|16|37.391528|20.599278|0.9933370|
+
+The new initial radius on that set is 1.4932138535, the physical intercept difference is 0.89648556132 and the focal test uses radius 0.2988. A new spatial enclosure is needed to compare actual suprema. No whole-time conclusion is inferred.
+
+[Signed solve and re-evaluation](https://github.com/Rogerhu12/math-research-public/blob/d88367f4327c20419b80f250f57f275729ad25db/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/d88367f4327c20419b80f250f57f275729ad25db/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48976809621, archive 16620128550 SHA-256 132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d. Output local-0.npz SHA-256 9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77.
