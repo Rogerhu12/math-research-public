@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2513（A fixed tame level Katz measure separating every integer and every complete inert Hilbert reading）**。四元调和延拓给固定驯水平的 Katz 测度，可分离每个整数 $n$，不只模 $p$。第 $k$ 项权坐标 $v$ 满足 $n=v+pqk/(4av)$。合并全部旧奇特征，测度非零等价于至少一个极大惰性域完整 Hilbert 读数非零。可任深分球而 $q+1$ 仍仅需原精度。[完整证明](results/R2513-a-fixed-tame-level-katz-measure-separating-every-integer-and-every-complete-inert-hilbert-reading.md)。
+
 - **R2512（The full integral two-place compatibility index and the third-moment threshold for the original usual primary）**。两处真点与紧 Selmer 同时实现的整指数在每槽各深有精确几何分布。所有 $p>Y$ 的紧兼容商阶在实际极限分布的三阶矩无穷恰当至少一处原通常主部有限，否则三阶矩为 $1+O(1/Y)$。[完整证明](results/R2512-the-full-integral-two-place-compatibility-index-and-the-third-moment-threshold-for-the-original-usual-primary.md)。
 
 - **R2511（A single exterior prime reads the height-normalized original ordinary derivative with an effective precision budget）**。固定标定真整商 $U_r=D_r/(L(\log_r\Gamma)/\log_r(1+r))$ 有 $2v_r(U_r)=t_r$，含无限。一枚外部分裂素数同时用 CM 模点及 $\Gamma$ 与主单位读 $U_r\bmod r^n$，额外精度 $O(r^{12}(1+\log r)^7)$，有限研究窗可共用。[完整证明](results/R2511-a-single-exterior-prime-reads-the-height-normalized-original-ordinary-derivative-with-an-effective-precision-budget.md)。
