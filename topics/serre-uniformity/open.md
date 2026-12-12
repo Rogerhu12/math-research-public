@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-simultaneous-transitivity-on-all-cyclic-isogeny-degrees-at-large-integral-height**](results/R2119-simultaneous-transitivity-on-all-cyclic-isogeny-degrees-at-large-integral-height.md) 已证明。整 j 高度充分大的有理非 CM 曲线在每一个正整数 n 的循环子群上都传递，含任意复合次数。最小不传递次数须至少为高度平方量级，但实际惯性、独立性和 R1838 给出至多高度的 1+ε 次方。特别排除两个大异常素数共享 S₃。
+
+原孤立的非裂正规化子已在单素层传递，全部循环次数传递尚不排除它。非整情形缺少 Siegel 积的整性上界。 考察同时标记生成元的联合轨道及非整极点质量，并使用循环子群域中固定类的延拓关系。
+
 [**R2119-the-line-field-class-quotients-and-the-half-slope-at-an-actual-pole**](results/R2119-the-line-field-class-quotients-and-the-half-slope-at-an-actual-pole.md) 已证明。循环 pⁿ 子群的定义域次数仅为 (p+1)p^{n−1}，其在完整分点塔内的最大 p 全分裂未分歧阿贝尔商仍有阶 pⁿ 的循环因子（整 j）。存在极点时对数阶的最终斜率恰为一半。延拓为乘 p，整点正极限为 Q_p/Z_p，非整点为零。
 
 这一区分给出了同一条曲线的全塔条件，正极限仍仅是商，须寻独立于该塔的主化或不可除关系。 考察首层固定类在每一循环子群延拓下的阶，利用同一个底域上多条不同延拓之间的关系。
