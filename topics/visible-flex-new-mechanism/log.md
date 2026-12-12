@@ -419,3 +419,5 @@
 - 2026-12-12 06:15:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全局线性解](results/R940-escaping-shared-asymptotic-rays-give-a-global-inverse-modulo-smooth-stresses.md) 任意重共渐近若各自流不能沿共根集停留，则整闭面仅余有限维光滑应力，法向失一阶。实腰对角允许，余判整球和密时常数。
 
 - 2026-12-12 06:17:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [有限实姿一般满射](results/R940-the-simultaneous-free-metric-derivative-is-onto-for-a-generic-finite-tuple-of-immersions.md) 可独立微调的有限整闭面组，四喷脱共根、有限阶Airy多项式排应力。给全局线性解，不控微扰前后或时网常数。
+
+- 2026-12-12 06:21:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非线性局部开](results/R940-nonlinear-local-solvability-for-simultaneous-metric-errors-at-finitely-many-immersions.md) 逃逸且无应力的光滑有限组可严格解附近误差，给H¹⁴初误、H¹¹⁴上界的截断迭代。余实物半径与跨钟同g。

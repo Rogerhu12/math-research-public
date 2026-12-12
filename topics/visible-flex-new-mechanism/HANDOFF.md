@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：f631fb0aae2f6d515478578af6d55a496c67634a。
+最近已读公开根与本题 README 的提交：96086d291b29c10b41bfcbfc51a1adfa0eedc370。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [九闭球499 ppm](results/R940-nine-whole-thick-disks-at-499-ppm-and-their-exact-common-waist-motion.md) 5652014叶全清，初径<2.98642、管≥.29867、末标>.89683498471。全钟精确带，需接外盘。
 
-[一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。
+[非线性局部开](results/R940-nonlinear-local-solvability-for-simultaneous-metric-errors-at-finitely-many-immersions.md) 逃逸且无应力的光滑有限组可严格解附近误差，给H¹⁴初误、H¹¹⁴上界的截断迭代。余实物半径与跨钟同g。
 
 [固定g五姿加密](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#nested-spatial-correction-with-the-entire-middle-disk-frozen) 三层独谱43.19→35.11→28.02→27.22 ppm，9号焦.99675；未至容差，续二阶回代。
 
