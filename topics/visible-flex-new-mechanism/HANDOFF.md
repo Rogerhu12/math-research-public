@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：894fbe44688505bd4d9386e16e8ee29ba0e9bf53。
+最近已读公开根与本题 README 的提交：b0416aea3a9bbf5af098c54b804985b27e8af65a。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [五闭球116 ppm](results/R940-five-scaled-closed-spheres-with-a-single-full-metric-at-116-ppm.md) 全域严证，D₀<2.98626、管≥.298665，末材>.89779994003。全钟精确腰带且各姿短时闭族，缺跨隙与1 ppm。
 
-[五盘共同定解析度量](results/R940-the-five-physical-disks-determine-one-analytic-metric-by-minimizing-every-successive-position-coefficient.md) 每阶位置改动最小的递推收敛，整时精确厚环，五姿C²回接量O(w)。需跨到正帽。
+[精确实带与可动正帽](results/R940-two-moments-join-the-exact-moving-belt-to-moving-positive-pole-disks-with-codazzi-exact-everywhere.md) 整时两矩投影对任意过渡a严接两端，Codazzi全球成立，仅余过渡区标量Gauss式及实位管检。
 
 [同一十三阶腰带](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#radial-extension-through-twenty-nine-clocks-of-the-scaled-physical-family) 29钟同一带靶，宽3/16五阶7.47→十三阶.278 ppm、焦.98143。要接外帽。
 

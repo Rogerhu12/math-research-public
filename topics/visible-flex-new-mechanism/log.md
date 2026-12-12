@@ -333,3 +333,5 @@
 - 2026-12-12 03:41:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[同一十三阶腰带](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#radial-extension-through-twenty-nine-clocks-of-the-scaled-physical-family) 29钟同一带靶，宽3/16五阶7.47→十三阶.278 ppm、焦.98143。要接外帽。
 
 - 2026-12-12 03:41:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[增十五结保两端基](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#adding-fifteen-knots-without-changing-either-boundary-basis) 独谱.00193263，首段v=.001236焦1.04323。
+
+- 2026-12-12 03:49:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确实带与可动正帽](results/R940-two-moments-join-the-exact-moving-belt-to-moving-positive-pole-disks-with-codazzi-exact-everywhere.md) 整时两矩投影对任意过渡a严接两端，Codazzi全球成立，仅余过渡区标量Gauss式及实位管检。
