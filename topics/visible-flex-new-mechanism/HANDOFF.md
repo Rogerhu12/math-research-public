@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3e2662e4dd345352edbc7be937fd0437e11bd0f8。
+最近已读公开根与本题 README 的提交：00f96d600b5a01514c4e90804096937acb1b69a5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -38,7 +38,7 @@
 
 [118弦914 ppm及三网](results/R940-the-full-cubic-volume-and-three-synchronized-meshes-for-the-118-interval-motion.md) 初径<2.98712、全管≥.298725、末0<1−t≤.0911/180双签，左端两距>.30000027/.00006652 D₀。缺1 ppm与固定精化。
 
-[冻结中央g整时再改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#returning-to-the-unmodified-middle-sphere-with-smaller-position-steps) 289时峰1351→1322→1272 ppm、焦.99527，弦功减十三倍，余功仍326 ppm。应改初物与整段共靶。
+[冻结混合整时加密](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-fixed-positive-mixture-through-three-successive-space-and-time-degrees) 367时峰815→718→756→677 ppm，度26/36实腰焦1.0042/1.0136，拟合网漏峰。续末层加独立整腰时钟。
 
 ## B global　完整闭球的材料与补面
 
