@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：dcb1de38b1507cbd4ad41d1a256756fce51bb6aa。
+最近已读公开根与本题 README 的提交：60ef6f07415cff582a380321f0c5575e1b3d569f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [无平面镜的空间腰](results/R940-an-antipodal-spatial-geodesic-and-its-exact-common-hyperbolic-collar.md) 固定负曲率带上真等距，双向法管.300；任D₀≤3闭延拓临末除至多可数时刻同得两签。仍须同g全帽和整管。
 
-[任意次单极点刚性](results/R940-no-flex-of-a-closed-immersion-has-separated-simple-rational-rotation-poles-in-any-degree.md) 闭面真位置的相对转场若时极点简单、全材不碰不消失，则只给刚动。研究重极点、变阶与直接物理插值。限流后已恢复双仓工作。
+[固定材基下的复解有限](results/R940-a-finite-complex-fiber-for-any-closed-immersion-in-fixed-material-coordinates.md) 补齐任意闭浸入含高属自交，复双线性等距同样成立。用于重极点。限流后已恢复双仓工作。
 
 ## B global　完整闭球的材料与补面
 

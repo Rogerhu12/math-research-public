@@ -462,3 +462,5 @@
 - R940 已证明 [任意次单极点刚性](results/R940-no-flex-of-a-closed-immersion-has-separated-simple-rational-rotation-poles-in-any-degree.md) 闭面真位置的相对转场若时极点简单、全材不碰不消失，则只给刚动。研究重极点、变阶与直接物理插值。限流后已恢复双仓工作。
 
 - [36向环面的严格同面积物理归一](results/R940-bounded-rational-world-directions-lower-the-frozen-tensor-and-the-intrinsic-affinity-errors-on-the-physical-quarter-torus.md#the-exact-common-area-physical-family)给两签>.30624382/.57383977D₀、去标差>.18366834；同靶1731时误差.31767064，任配准仍须误差>.01157721。
+
+- R940 已证明 [固定材基下的复解有限](results/R940-a-finite-complex-fiber-for-any-closed-immersion-in-fixed-material-coordinates.md) 补齐任意闭浸入含高属自交，复双线性等距同样成立。用于重极点。限流后已恢复双仓工作。
