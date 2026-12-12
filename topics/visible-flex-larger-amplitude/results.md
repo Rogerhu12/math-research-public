@@ -83,3 +83,5 @@
 - [R2503](results/R2503-a-local-joint-metric-right-inverse-at-a-finite-multiple-characteristic-crossing.md) 有限多个简单特征两两 Poisson 括号非零时，任意重数仍有局部半阶右逆，含 R2483 真实三重射线。
 
 - [R2244](results/R2244-exact-area-at-every-material-point-with-a-quadratic-bound-on-the-mean-metric-excess.md) 保持六个标记和全时厚度，逐点精确面积配准后，球均半迹超额受原谱误差平方控制。
+
+- [R2471](results/R2471-gauss-compatible-cubic-position-jets-and-their-actual-contact-radii.md) 三阶实物喷在最坏初期肩点半径 .004 内测到 .002003 ppb，末时盘 .005066 ppb，带截断拼接后回升。
