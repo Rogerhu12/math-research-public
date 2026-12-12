@@ -89,7 +89,7 @@ def derivative_bounds(decomp, counts):
     def bound(tangent,normal):
         q=2*np.linalg.norm(V,axis=0)
         for k,freq,val,grad in terms:
-            size=np.full(3,tangent);size[k]=normal
+            size=np.full(3,tangent,dtype=float);size[k]=normal
             q+=grad+val*(6+.65*freq/(HALF*size))
         return float(np.linalg.norm(q))
     return bound
