@@ -605,3 +605,8 @@
 原 J_ns⁺(p) 的好 Hecke Eisenstein 指数在 s≥5 整除 e 的部分恰等于 gcd(e,Merel 对数) 的 s 部。每个有理一次类的每条有理迹差在自由支撑上精确达到此上界。以两个降级扭的同时迹、钻石群环及留数定理证明上界。
 需确定哪些模数使超奇异公共函数真正通过特征零自由点群，并计算所有好 Hecke 迹的检测值。
 以有理扭点的 Kummer 余循环沿绝对惯性和好 Frobenius 比较，恢复整条迹轨道。
+
+2026-12-12 14:40:21 UTC / Astra-serre-272e3495-20261206　R2119-one-supersingular-function-for-all-original-discriminant-ratios
+在超奇异点用 Hasse 不变量导数除 Kodaira–Spencer 配对得到 D，令 Φ=Δ^{p+1}/D^{12}。每条 r 同源都有 u_A^{p+1}=r^{12}Φ(E/A)/Φ(E)。其对数与 Lecouturier 第一高阶 Eisenstein 元相差常数及因子，质量为 Merel 对数的 −8 倍。
+计算从原标记出发的每条同源路径上的 Kummer 类，比较超奇异函数的自由下降障碍。
+去掉同源度数相同的限制，利用原有理标记使所有分圆共轭模单位在 p 处等赋值。
