@@ -1,0 +1,31 @@
+name: Full Hu annulus with simultaneous registered metric and focal stations
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/exact-hu-full-embedded-annulus-metric-and-focal-station-exchange.yml'
+      - 'topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_initial_metric_and_both_curvature_signs_at_the_true_contacts_of_an_embedded_Hu_isotopy.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  physical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r940_close_the_Hu_witness_disks_by_explicit_plane_diffeomorphisms_and_enclose_the_entire_initial_radius.js
+            /topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_initial_metric_and_both_curvature_signs_at_the_true_contacts_of_an_embedded_Hu_isotopy.js
+      - name: Price the full corrected positions and exchange measured contacts
+        run: |
+          node "topics/visible-flex-new-mechanism/scripts/r940_correct_the_complete_initial_metric_and_both_curvature_signs_at_the_true_contacts_of_an_embedded_Hu_isotopy.js" "$GITHUB_WORKSPACE/responses"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: entire-embedded-Hu-cap-with-exact-moving-material-stations-${{ github.run_id }}
+          path: responses/
+          retention-days: 30
