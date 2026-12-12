@@ -136,7 +136,7 @@ function buildHuSeparatedCoreFilm(base,balanced,open,initial,seed,oldPoses,newPo
  const ll=base.straight,B=base.bend,P=base.period,k=base.elbow;
  const sync=cfg.synchronizedKnots?huInterpolateOpeningAxis(cfg.synchronizedKnots,phase,k):null;
  const turn=sync??(cfg.turningAxis?huScrewAxisSchedule(phase,k):null);
- const t=turn?turn.opening:Math.min(1,phase/.8),amp=turn?turn.amplitude:Math.max(0,(phase-.8)/.2), edge=(cfg.cut??.86)*B, near=.0589;
+ const t=turn?turn.opening:Math.min(1,phase/.8),amp=turn?turn.amplitude:Math.max(0,(phase-.8)/.2), edge=(cfg.cut??.86)*B, near=cfg.nearWidth??.0589;
  const leftLimit=cfg.nearCompression??.09,rightLimit=cfg.farCompression??.19;
  if(leftLimit<=0||rightLimit<=0||rightLimit>=edge-.46*B)throw Error('invalid extension span');
  const sweep=huMovingSectionChart(base,initial,t),nchart=t===1&&!cfg.ruledNearAtTerminal?makeHuExplicitTerminalChart(base,initial,{amplitude:amp,width:near+leftLimit+.005,steps:100}):sweep.chart;
