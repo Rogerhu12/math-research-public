@@ -29,3 +29,5 @@
 - [R2695](results/R2695-positive-asymptotic-stretch-excludes-every-normal-graph-of-the-two-late-b-spheres.md) R2663 原 B 的 .972、1 有真实正渐近应变，任何纯法图误差都分别大于 .01797305、.01490450 ppb。
 
 - [R2675](results/R2675-physical-projection-onto-spectral-balls-reduces-both-late-peaks-of-the-original-b-sphere.md) 原 B 允许切向的谱球投影使两套持出网都低于 R2695 法图下界，尚未降至目标。
+
+- [R2790](results/R2790-reach-over-the-first-two-closed-time-intervals-of-the-continuous-b-homotopy.md) R2742 各条实物路径在整个 [0,.015225383132953851] 均已严格通过厚度，比初时单球结论扩展到两个连续闭时间段。

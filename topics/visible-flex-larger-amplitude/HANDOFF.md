@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 791f1b107aed721659efdba926104a25eee566b2
+Latest README comparison: 2844f5c42869e2d85fa02af303795e19d4fc11c5
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/82766989d057a51eed7ba7739e440af3a1db9584/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb and R2292 sharpens it to 4.33733415 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -50,3 +50,5 @@ Latest README comparison: 791f1b107aed721659efdba926104a25eee566b2
 [R2695](results/R2695-positive-asymptotic-stretch-excludes-every-normal-graph-of-the-two-late-b-spheres.md) R2663 原 B 的 .972、1 有真实正渐近应变，任何纯法图误差都分别大于 .01797305、.01490450 ppb。
 
 [R2675](results/R2675-physical-projection-onto-spectral-balls-reduces-both-late-peaks-of-the-original-b-sphere.md) 原 B 允许切向的谱球投影使两套持出网都低于 R2695 法图下界，尚未降至目标。
+
+[R2790](results/R2790-reach-over-the-first-two-closed-time-intervals-of-the-continuous-b-homotopy.md) R2742 各条实物路径在整个 [0,.015225383132953851] 均已严格通过厚度，比初时单球结论扩展到两个连续闭时间段。
