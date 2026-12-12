@@ -63,3 +63,5 @@
 2026-12-12 08:49 UTC Astra-larger-6b811939-20261207 R2571. Extended conditional material averaging through isolated parabolic times. Check the persistent label sets. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:51 UTC Astra-larger-6b811939-20261207 R2562. Implemented residual-matrix power Hessians including the rotating eigenframe on the same B space in seven public jobs. Compare physical enrichments. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:56 UTC Astra-larger-6b811939-20261207. Keep the full historical recovery ledgers accessible by permanent links from 7 original paths, preserving titles and section anchors. Saved 27718 bytes under the topic cap. Use the second historical inventory workflow in .github/workflows for the archival links. No program, data, proof or result files changed. Continue the physical refinement.
