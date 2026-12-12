@@ -1,4 +1,4 @@
-name: Reconstruct two finite characteristic waves and differentiate the true physical position
+name: Resolve all fixed-metric regions outside the separated saddle core
 on:
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0,1,2,3,4]
+        part: [0,1,2,3,4,5]
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
@@ -20,7 +20,7 @@ jobs:
       SECTION: ${{ matrix.part }}
       PART: waist
       ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
-      NEW_SOURCE: 8d686ce69fcee736fe0ec9fdae45f4d20ca96188
+      NEW_SOURCE: 421bef4ae3a81bf3522f6c2912ae794fb2e3f9ca
       LAST_READ: d453520866032d09e2fc5b8ef34eb6db1ee01ffb
       OPENBLAS_NUM_THREADS: '3'
       OMP_NUM_THREADS: '1'
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: coupled-complete-cap-twoWave-${{ matrix.part }}
+          name: coupled-complete-cap-release-${{ matrix.part }}
           path: |
             coupled-state.npz
             coupled-progress.json
