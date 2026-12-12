@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2532（Global lifting of locally admissible anti-invariant Brauer classes with one invisible inert compensating prime）**。两条原曲线固定半阿贝尔边界局部整体抬起保预定 WC 值及全局阶，只添一枚在 $\mathrm{Br}(K)$ 不可见的惰性补偿素。模式族最小补偿素数为配对函数模最小生成元数。[完整证明](results/R2532-global-lifting-of-locally-admissible-anti-invariant-brauer-classes-with-one-invisible-inert-compensating-prime.md)。
+
 - **R2531（Two residue maps at one fixed good prime read every original ordinary derivative and its mixed height）**。固定外部有理素数 $q$ 及其在 $F^{ab}$ 上相同的两个绝对处，在 $\mathbf F_{q^{(r-1)r^{2N}}}$ 取同一除法点的两处约化差，全深读所有大强分裂 $r$ 的原导、混合高度和确切主部归一化商。以局部读器的 pro-$r$ 分量收敛积选择两处，二处相对位置仍承载全局信息。[完整证明](results/R2531-two-residue-maps-at-one-fixed-good-prime-read-every-original-ordinary-derivative-and-its-mixed-height.md)。
 
 - **R2530（A spherical Hecke functional for all complete Heegner derivatives and propagation of one nonzero maximal-field reading）**。仅用 $Npqr$ 线性框架得全部良壳的 Hecke 泛函，除 unary theta 后读完整两导数。以二维迹恒等式和 Chebotarev，从一个完整非零域推出某固定 diamond 乘 $T_L$ 正密度非零，密度至少帧点数倒数的四分之一。进而有无穷多个完整非零域，其判别式在种子判别式外两两互素，可逐步匹配种子的不分歧分裂型。[完整证明](results/R2530-a-spherical-hecke-functional-for-all-complete-heegner-derivatives-and-propagation-of-one-nonzero-maximal-field-reading.md)。
