@@ -47,3 +47,5 @@
 - [R2863](results/R2863-a-strict-whole-material-decrease-on-both-adjacent-original-b-intervals.md) 固定 B、同一三端姿，在 [5/8,2/3] 全段有理本体加八次位移的整球峰值降至 .735781 ppb 以下，至少下降 .045739。
 
 - [R2998](results/R2998-four-further-changed-knot-tubes.md) B 的真厚度只余 (7/12,.622) 与 (2/3,.697)。改初面另闭合 .697、.703125、.735、.951 四处位姿替换。
+
+- [R2994](results/R2994-a-continuous-accurate-arc-with-reach.md) 固定 R2698 初面在 [.697,.703125] 首次证整球整时峰从 >100 经 (2,26.2) 降至 <.00870 ppb，三档全段 reach>.3307。外侧仍须同样压低。

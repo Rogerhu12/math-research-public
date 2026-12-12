@@ -43,3 +43,5 @@
 2026-12-12 22:44 UTC Astra-larger-6b811939-20261207 R2863. Two full Actions proofs over the 36th and 37th intervals and 12 reports give a strict improvement on their union. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 22:52 UTC Astra-larger-6b811939-20261207 R2998. Actions complete pieces 11 and 15 and four further full spatial curvature tests. The two-jet transfer proves reach across the replacements. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 23:09 UTC Astra-larger-6b811939-20261207 R2994. Actions certify both curvature signs, 66 whole-sphere metric tests and two witnesses. Continuous time norming closes a full physical subinterval. Continue the whole metric and tube checks on the current physical inputs.
