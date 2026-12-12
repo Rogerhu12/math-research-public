@@ -39,5 +39,6 @@
   "centers": 6,
   "physical_extra": 5,
   "physical_gradient_step": 0.0000012,
-  "focal_guard": 0.995
+  "focal_guard": 0.995,
+  "cap_selection": "actual chordal separation from every distinct witness"
 }
