@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2690（A density-one prime conductor supports a growing number of distinct successful study primes）**。最小控制群在行列式核上完满，仅简单商 $\operatorname{PSL}_2(\mathbf F_p)$，各 $p$ 在有限圆分底上独立。对密度一的 $q\le X$，$\log_3 X\le p\le(\log_2 X)^{1/9}$ 的所有 $p\mid q-1$ 都有点、逆极限旗标和全首型非退化，个数渐近 $\log_4 X$，所有级真实主群结论同时成立。仅取两真点则范围扩大到 $(\log X)^{1/40}$，个数渐近 $\log_3 X$。[完整证明](results/R2690-a-density-one-prime-conductor-supports-a-growing-number-of-distinct-successful-study-primes.md)。
+
 - **R2689（Lossless extraction of the ordinary first derivative from a finite square ideal and rigidity of integral spectral roots）**。只给模 $p^a$、角阶 $p^{a+b}$ 的平方主理想，任一零增广平方根生成元的一次项都精确读 $\min(a,t)$。第一野层非零取 $b=0$，否则 $b=1$。适用于原 Robert 频谱和通常 Selmer 的第零 Fitting 理想。特征零各层实际积分平方根至多差一个总符号，整除一次中心差的障碍不能逐层换号消去。[完整证明](results/R2689-lossless-extraction-of-the-ordinary-first-derivative-from-a-finite-square-ideal-and-rigidity-of-integral-spectral-roots.md)。
 
 - **R2688（The untrimmed angular product on a simultaneously cyclic positive-density family and the order-two test in every avoidance progression）**。两条固定 CM 曲线 $A,C$ 在同一分裂 $q$ 对所有大素数的循环约化筛与真实二阶治理条件相容。每个成功 $p$ 的任高深精确阶在全正则族仍具正密度。无穷命题等价于每个避开有限研究窗的相应进展中有该族 $q$ 使未截取的 $M(q)^2\ne1$。[完整证明](results/R2688-the-untrimmed-angular-product-on-a-simultaneously-cyclic-positive-density-family-and-the-order-two-test-in-every-avoidance-progression.md)。
