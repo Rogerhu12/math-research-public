@@ -56,3 +56,19 @@ The next field keeps the new placement and adds two independent world displaceme
 In computing `Dn_p·d`, take the material coefficients of the tangential projection of `d` and contract the corresponding first derivatives of the displacement with the negative of the true normal. Both positions contribute, including when one foot lies on the other side of the periodic join. Central spatial-control perturbations at the active simple eigenvalues and ordered contacts gave relative derivative discrepancies below 6×10⁻¹¹ for each of the three types (Gram, focal and ordinary).
 
 The endpoint predictor had degree eight by fifteen. Twelve accepted simultaneous updates at training and offset time stations were followed by a separate 13-time check with 145 meridian stations, 15 longitudinal positions, and 61,469,850 actual ordered pairs. This gave full spectral error .53723925, focal ratio 1.43880393 and ordinary ratio 1.42743058; the smallest observed relative area was .68626730. The ordinary peak occurred at the midpoint of the motion between meridian coordinates 1.62864 and 1.60784, and the focal peak at the terminal time. This improvement in the two contact errors costs metric accuracy. [Physical time update with the two-foot derivative and full check](../scripts/r940_correct_two_full_time_dependent_world_fields_against_every_metric_principal_rate_and_both_ordered_Hu_ramp_feet.js)
+
+### A directed obstruction on the two unchanged faces
+
+For the first terminal pose with pitch and yaw both .12 and zero shift, take the **midpoint of the far straight meridian face** at longitudinal material station `s=−4/15`. Take the near straight point `(−2/5,0,.032)`. At the far midpoint the two integrated meridian primitives are exactly zero by their normalization. Write `S=sin(ωs)`, `C=cos(ωs)`, `c=cos(.12)`, `b=sin(.12)`. The far position and a true unit far normal are
+
+\[
+ P=(crS+bps,\ 1/k-rC,\ -brS+cps),\qquad N=(-cS,\ C,\ bS).
+\]
+
+Here `r=√(J_F²−p²)/ω`. The established far-face bound gives `2.60<J_F<2.842`. Substitution in the stationary equation at .002 gives a positive left-minus-right value throughout the established parameter range `1.901<C_0<1.923`, so the root is in `[0,.002]`. The companion program uses outward binary intervals, Taylor degree 18 with the uniform nineteenth-order remainder, and eighty subintervals for `J_F`. It gives
+
+\[
+    2R|N\cdot(P-(-2/5,0,.032))|/|P-(-2/5,0,.032)|^2>1.3990 .
+\]
+
+Consequently any completed closed extension retaining these two physical points and the far tangent plane violates reach `R`, independently of how the transition, longitudinal ends and outer caps are filled. The 1.4559 value above uses a different sampled far point. This enclosure concerns the preceding fixed pose; the moving placement has different points.
