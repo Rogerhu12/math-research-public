@@ -14,7 +14,7 @@ jobs:
       fail-fast: false
       max-parallel: 2
       matrix:
-        part: [0,1,2,3,4,5,6,7]
+        part: [0,1,2,3]
     steps:
       - name: Pull main and read the governing README differences
         shell: bash
@@ -34,189 +34,277 @@ jobs:
           python-version: '3.12'
       - uses: actions/download-artifact@v4
         with:
-          name: twelve-joint-source
-          run-id: 48892791780
+          name: new-fit-input
+          run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - name: Enclose the full-time endpoint-pressure operator on the true R2151 material sphere
+      - uses: actions/download-artifact@v4
+        if: matrix.part >= 2
+        with:
+          artifact-ids: 16587483860
+          merge-multiple: true
+          run-id: 48902020911
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-tile
+      - uses: actions/download-artifact@v4
+        if: matrix.part >= 2
+        with:
+          artifact-ids: 16595668723
+          merge-multiple: true
+          run-id: 48922288809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-stairs
+      - uses: actions/download-artifact@v4
+        if: matrix.part >= 2
+        with:
+          artifact-ids: 16601326007
+          merge-multiple: true
+          run-id: 48929410407
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-adapt
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 2
+        with:
+          artifact-ids: 16604669077
+          merge-multiple: true
+          run-id: 48943802191
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-previous
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 2
+        with:
+          artifact-ids: 16610290937
+          merge-multiple: true
+          run-id: 48954924037
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-fine
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 3
+        with:
+          artifact-ids: 16609797856
+          merge-multiple: true
+          run-id: 48949350509
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-chrono
+      - name: Restore only the exact upstream real-position basis evaluator
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          rev=efb352828529bdd7b284df2c529ab2d27a0fe1b9
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-streamed-native-hermite-and-exact-quadratic-restoration.yml" > source.yml
+          python - <<'BMODEL'
+          from pathlib import Path
+          import ast,textwrap
+          body=textwrap.dedent(Path('source.yml').read_text().split("cat > coupled.py <<'INLINE_PROGRAM'\n")[1].split('\n          INLINE_PROGRAM\n')[0])
+          tree=ast.parse(body);lines=body.splitlines()
+          lookup={v.name:v for v in tree.body if hasattr(v,'name')}
+          def source(name):
+              n=lookup[name]
+              if name!='Band':return '\n'.join(lines[n.lineno-1:n.end_lineno])
+              return '\n'.join(lines[n.lineno-1:next(v.end_lineno for v in n.body if getattr(v,'name','')=='real')])
+          Path('bmodel.py').write_text('import numpy as np\nfrom scipy.sparse import csr_matrix\nfrom scipy.interpolate import BSpline\n'+'\n'.join(source(k) for k in ('spline','geom_knots','rawbasis','Band'))+'\n')
+          BMODEL
+      - name: Test physical horizontal dilation and actual arclength registration on four full spheres
         env:
           PART: ${{ matrix.part }}
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
+          rev=39d42e8f158826e14f1a44ccbd19cde0a4f7294d
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > xyz-workflow.yml
+          python - <<'READ_SOURCE'
+          from pathlib import Path
+          import textwrap
+          w=Path('xyz-workflow.yml').read_text()
+          code=w.split("cat > actual_cauchy.py <<'COMPARE'\n",1)[1].split('\n          COMPARE\n',1)[0]
+          old="paths=['tile','stairs','adapt','previous','fine'] if part==0 else ['tile','stairs','adapt','chrono']"
+          new="paths=['B-tile','B-stairs','B-adapt','B-previous','B-fine'] if part==0 else ['B-tile','B-stairs','B-adapt','B-chrono']"
+          assert code.count(old)==1
+          Path('projection.py').write_text(textwrap.dedent(code.replace(old,new))+'\n')
+          READ_SOURCE
           python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > signed_gauss.py <<'GAUSS'
-          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
+          cat > affine.py <<'AFFINE'
+          """Complete physical meridian primitive and signed transverse audit on two original and two B clocks."""
           from pathlib import Path
-          import json,hashlib,sys
+          import hashlib,json,sys
           import numpy as np
-          import whole as H
-          def halve(w,M):
-              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
-              while len(w):
-                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
-                  d=w[1:]+w[:-1]
-                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
-              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
-          def matrices(w,depth):
-              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
-              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
-              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
-              return [m for v,m in ms]
-          def lo(x):return np.nextafter(x,-np.inf)
-          def hi(x):return np.nextafter(x,np.inf)
-          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
-          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
-          def prod(a,b):
-              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
-              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
-          def sq(a):
-              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
-          def dot(a,b):
-              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
-          def cross(a,b):
-              l=[];h=[]
-              for i,j in ((1,2),(2,0),(0,1)):
-                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
-                  l.append(v[0]);h.append(v[1])
-              return np.stack(l,-1),np.stack(h,-1)
-          def price(l,h,chart):
-              # Input N x 6 x 3. The five derivative slots are the native regular frame for each chart.
-              jets=[(l[:,i,:],h[:,i,:]) for i in range(6)]
-              n=cross(jets[1],jets[2]);Hess=[dot(n,a) for a in jets[3:]]
-              det=sub(prod(Hess[0],Hess[2]),sq(Hess[1]))
-              al,au=sq(n);ar=add(add((al[:,0],au[:,0]),(al[:,1],au[:,1])),(al[:,2],au[:,2]))
-              # R2159 gives a strict singular value lower bound .22777 (shoulder) or .86250 (disk).
-              lower=.00269 if not chart else .553
-              floor=np.maximum(ar[0],lower);assert np.all(ar[1]>=floor)
-              den=(lo(floor*floor),hi(ar[1]*ar[1]))
-              K=prod(det,(lo(1./den[1]),hi(1./den[0])))
-              return np.column_stack((K[0],K[1],jets[0][0],jets[0][1],n[0],n[1]))
-          def run(shard):
-              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);wa=np.array([a[0] for a in angles]);f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
-              am=[matrices(v,1) for v in wa];tm=[matrices(v,2) for v in wt];out=[];keys=[]
-              for side,(r,body) in enumerate(((x,U),(y,V))):
-                  with np.load('correction%d.npz'%side,allow_pickle=False) as v:cor=v['bounds'].copy()
-                  for j in range(shard,len(r)-1,8):
-                      for t in range(3):
-                          a,wr=H.finite_radial(r,body[t],j,side,V[t],seam);nr=len(wr);rm=matrices(wr,1);A=np.empty((12,26,51,nr,6,3))
-                          for c in range(3):
-                              for k in range(6):
-                                  tab=g if (c==1)^(k in (2,4)) else f
-                                  A[:,:,:,:,k,c]=(a[:,:,k,c]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
-                          assert np.max(abs(A))<100 and np.min(wt[t])*np.min(wa)*min(wr)>1.e-12
-                          for q in range(12):
-                              ar=A[q].reshape(26,51,nr,18)
-                              for ia,M in enumerate(am[q]):
-                                  B=np.einsum('ij,tjrs->tirs',M,ar,optimize=True)
-                                  for ir,R in enumerate(rm):
-                                      C=np.einsum('ij,tqjs->tqis',R,B,optimize=True)
-                                      l=C.min(axis=(1,2));h=C.max(axis=(1,2))
-                                      raw=[]
-                                      for u,P in enumerate(tm[t]):
-                                          raw.append((4*t+u,u,(P@l).min(axis=0),(P@h).max(axis=0)))
-                                      if t==0:raw.append((-1,0,l[0],h[0]))
-                                      if t==2:raw.append((12,3,l[-1],h[-1]))
-                                      ls=[];hs=[]
-                                      for it,u,ll,hh in raw:
-                                          ll=ll.reshape(6,3).copy();hh=hh.reshape(6,3).copy()
-                                          # R2245 common old Cartesian control allowance is 5.2e-8; enlarge for every positive matrix contraction.
-                                          ll-=8.e-8;hh+=8.e-8
-                                          # R2151 all-time all-material Euclidean displacement from R2118.
-                                          ll[0]-=.000670496;hh[0]+=.000670496
-                                          ll[1:]=lo(ll[1:]+cor[0,4*t+u,j,q]);hh[1:]=hi(hh[1:]+cor[1,4*t+u,j,q])
-                                          ls.append(ll);hs.append(hh);keys.append([side,j,ir,q,ia,it])
-                                      out.extend(price(np.array(ls),np.array(hs),side))
-                      if j%24==shard:print('GAUSS_RADIAL',shard,side,j,len(out),flush=True)
-              K=np.array(keys,dtype=np.int16);v=np.array(out);assert len(K)==len(v) and np.isfinite(v).all()
-              stem='signed-gauss-%02d'%shard;np.savez_compressed(stem+'.npz',key=K,val=v)
-              print('GAUSS_WORD',shard,len(K),np.sum(v[:,1]<0.),np.sum(v[:,0]>0.),hashlib.sha256(Path(stem+'.npz').read_bytes()).hexdigest())
-          if __name__=='__main__':run(int(sys.argv[1]))
-          GAUSS
-          cat > matrix.py <<'NINE'
-          """Integrate rigorously enclosed native horizontal radial kinetic density on every time/longitude word."""
-          from pathlib import Path
-          import numpy as np
-          import json,hashlib,sys
-          import whole as H
-          import signed_gauss as G
+          from numpy.polynomial import Polynomial
+          from numpy.lib.format import open_memmap
+          import projection as P
           
-          def run(part):
-              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);wa=[a[0] for a in angles];f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
-              mats=[G.matrices(v,1) for v in wa];tm=[G.matrices(v,2) for v in wt];records=[]
-              for sd,(rad,body) in enumerate(((x,U),(y,V))):
-                  with np.load('correction%d.npz'%sd,allow_pickle=False) as ff:cor=ff['bounds'].copy()
-                  for j in range(part,len(rad)-1,8):
-                      span=float(rad[j+1]-rad[j]);wlo=0. if sd and rad[j]<.00025 else 1.;whi=0. if sd and rad[j+1]<=.000125 else 1.
-                      z=np.empty((12,24,2));min_speed=(.22777,.86250)[sd]
-                      for t in range(3):
-                          a,wr=H.finite_radial(rad,body[t],j,sd,V[t],seam);nr=len(wr);arr=np.empty((12,26,51,nr,3))
-                          for c in range(3):
-                              tab=g if c==1 else f
-                              arr[...,c]=(a[:,:,1,c]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
-                          assert np.max(abs(arr))<100 and np.min(wt[t])*min(x.min() for x in wa)*min(wr)>1.e-12
-                          for q in range(12):
-                              for ia,M in enumerate(mats[q]):
-                                  B=np.einsum('ij,tjrc->tirc',M,arr[q],optimize=True);l=B.min(axis=(1,2));h=B.max(axis=(1,2))
-                                  for v,T in enumerate(tm[t]):
-                                      ti=4*t+v;l0=np.nextafter((T@l).min(axis=0)-8.e-8+cor[0,ti,j,q,0],-np.inf);h0=np.nextafter((T@h).max(axis=0)+8.e-8+cor[1,ti,j,q,0],np.inf)
-                                      low,high=G.sq((l0,h0));sqmax=high.sum()*(1+1.e-13)+1.e-100;sqmin=max(min_speed*min_speed*(1-1.e-13),low.sum()*(1-1.e-13)-1.e-100)
-                                      nlo=max(0.,(low[0]+low[1])*(1-1.e-13)-1.e-100);nhi=(high[0]+high[1])*(1+1.e-13)+1.e-100
-                                      # R2259 gives the speed conversion; R2160 changes the two horizontal amplitudes by under 1e-8.
-                                      zl=wlo*span*nlo/np.sqrt(sqmax)*(1-4.e-8)-1.e-95;zh=whi*span*nhi/np.sqrt(sqmin)*(1+4.e-8)+1.e-95
-                                      z[ti,2*q+ia]=[max(0.,zl),zh]
-                      records.append([sd,j,z.tolist()])
-                  vals=[v for d,j,v in records if d==sd]
-                  print('DIRECTED_MERIDIAN_PRESSURE_PORTION',part,sd,len(vals),float(np.min(np.sum(vals,axis=0)[:,:,0])),float(np.max(np.sum(vals,axis=0)[:,:,1])),flush=True)
-              p=Path('meridian-matrix-%d.json'%part);p.write_text(json.dumps(dict(part=part,shape=[len(x)-1,len(y)-1],records=records),allow_nan=False)+'\n');print('MERIDIAN_MATRIX_PART_SHA256',part,hashlib.sha256(p.read_bytes()).hexdigest())
-          if __name__=='__main__':run(int(sys.argv[1]))
-          NINE
-          export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONFAULTHANDLER=1
-          python -u matrix.py "$PART"
+          def dot(a,b):return np.einsum('...i,...i->...',a,b)
+          def tr(A):return A.swapaxes(-1,-2)
+          def norm(v):return np.sqrt(dot(v,v))
+          def profile(p,u):
+              h=np.linalg.norm(p[...,:2],axis=-1);z=np.clip((h-.025)/.025,0.,1.)
+              w=z**3*(10-15*z+6*z*z);dr=dot(p[...,:2],u[...,:2])/np.maximum(h,1.e-190)
+              return w,30*z*z*(1-z)**2*dr/.025
+          def modes(v,qshift,order):
+              n=v.shape[1];m=np.rint(np.fft.fftfreq(n,1/n));s=np.exp(1j*m*(2*np.pi*qshift/n))*(1j*m)**order
+              if n%2==0 and order%2:s[n//2]=0.
+              return np.fft.ifft(np.fft.fft(v,axis=1)*s.reshape((1,n)+(1,)*(v.ndim-2)),axis=1).real
+          def difference(u,z):
+              # Signed squared norm difference before rounding the small quotient.
+              a=(z-u).astype(np.longdouble);b=(z+u).astype(np.longdouble)
+              return np.asarray(np.sum(a*b,axis=-1),float)
+          def material(part,d):
+              k='yk' if d else 'xk';base=P.S.yk if d else P.S.xk
+              if part<2:return np.asarray(base)
+              src=P.BWORDS;return np.unique(np.r_[base,src[3][k],src[4]['y' if d else 'x'] if part==2 else []])
+          def linsteps(x,block):return np.array_split(np.arange(len(x)),max(1,(len(x)+block-1)//block))
+          def align(geom,t):
+              q=np.array([0.,np.pi/2]);f,b=geom(np.array([0.]),q,t,True)
+              v=np.array([f[0,0,1,0],f[0,1,1,1]]);z=np.array([b[0,0,1,0],b[0,1,1,1]])
+              return np.r_[(z-v)/v,0.]
+          def jets(geom,s,q,t,d,L):
+              f,b=geom(s,q,t,bool(d));z=f+f*L
+              return z,b,f
+          def metric(base,f,v):
+              r=base[:,:,1:3];u=f[:,:,1:3];j=v[:,:,1:3];G=r@tr(r);e,h,g=G[:,:,0,0],G[:,:,0,1],G[:,:,1,1];c=g-h*h/e
+              W=np.zeros_like(G);W[:,:,0,0]=1/np.sqrt(e);W[:,:,1,0]=-h/e/np.sqrt(c);W[:,:,1,1]=1/np.sqrt(c)
+              a=(u-r).astype(np.longdouble);b=(u+r).astype(np.longdouble)
+              res=np.asarray(.5*(a@tr(b)+b@tr(a)),float)+u@tr(j)+j@tr(u)+j@tr(j)
+              gram=1.e9*(W@res@tr(W));eig=np.linalg.eigvalsh(gram)
+              uf=u+j;nn=np.cross(uf[:,:,0],uf[:,:,1]);nn/=norm(nn)[...,None];K=np.linalg.inv(np.linalg.cholesky(uf@tr(uf)))
+              H=np.einsum('...ki,...i->...k',f[:,:,3:]+v[:,:,3:],nn)[:,:,[0,1,1,2]].reshape(W.shape)
+              cur=np.max(abs(np.linalg.eigvalsh(K@H@tr(K))),axis=-1)
+              return gram,eig,cur
+          def start():
+              return dict(n=0,rms=0.,peak=0.,at=None,entries=[0.,0.,0.],lo=[1.e6]*3,hi=[-1.e6]*3,K=0.,whereK=None,change=0.,jet=[0.]*6)
+          def report(stats,d,rr,q,f,b,v):
+              G,e,K=metric(b,f,v);m=np.max(abs(e),axis=-1);idx=np.unravel_index(m.argmax(),m.shape)
+              if m[idx]>stats['peak']:stats['peak']=float(m[idx]);stats['at']=[d,float(rr[idx[0]]),float(q[idx[1]]),float(e[idx][0]),float(e[idx][1])]
+              for i,(h,l) in enumerate(((0,0),(0,1),(1,1))):
+                  z=G[:,:,h,l];stats['entries'][i]=max(stats['entries'][i],float(abs(z).max()));stats['lo'][i]=min(stats['lo'][i],float(z.min()));stats['hi'][i]=max(stats['hi'][i],float(z.max()))
+              i,j=np.unravel_index(K.argmax(),K.shape)
+              if K[i,j]>stats['K']:stats['K']=float(K[i,j]);stats['whereK']=[d,float(rr[i]),float(q[j])]
+              stats['n']+=int(m.size);stats['rms']+=float(np.sum(G*G));stats['change']=max(stats['change'],float(norm(v[:,:,0]).max()))
+              stats['jet']=np.maximum(stats['jet'],np.max(norm(v),axis=(0,1))).tolist()
+          
+          from numpy.polynomial.legendre import leggauss,legint,legval,legvander
+          def coords(z):
+              p,u,v=z[...,0,:],z[...,1,:],z[...,3,:]
+              p=p.copy();u=u.copy();v=v.copy();p[...,2]=0.;u[...,2]=0.;v[...,2]=0.
+              a=.08;b=.20;h=norm(p);s=np.clip((h-a)/(b-a),0.,1.);hp=dot(p,u)/np.maximum(h,a)
+              hpp=(dot(u,u)+dot(p,v)-hp**2)/np.maximum(h,a)
+              w=s**3*(10-15*s+6*s**2);wp=30*s**2*(1-s)**2/(b-a);wpp=60*s*(1-s)*(1-2*s)/(b-a)**2
+              wr=wp*hp;wrr=wpp*hp**2+wp*hpp
+              return [w[...,None]*p,w[...,None]*u+wr[...,None]*p,w[...,None]*v+2*wr[...,None]*u+wrr[...,None]*p]
+          def fixed(part,geo,t,q,L,nodes):
+              AA=[];left=[];right=[];side=[]
+              for d in (1,0):
+                  k=material(part,d);k=k if d else k[::-1];start,end=k[:-1],k[1:];n=len(start);A=np.empty((n,len(nodes),len(q),4))
+                  for ix in linsteps(start,max(1,24//len(nodes))):
+                      r=(start[ix,None]+(end[ix]-start[ix])[:,None]*nodes).ravel();Z,B,F=jets(geo,r,q,t,d,L)
+                      u,v=Z[:,:,1],B[:,:,1];D=coords(Z)[1];w=np.stack((norm(v),-difference(u,v),dot(u,D),dot(D,D)),axis=-1)
+                      A[ix]=w.reshape(len(ix),len(nodes),len(q),4)
+                  AA.append(A);left.extend(start);right.extend(end);side.extend([d]*n)
+              return np.concatenate(AA),np.array(left),np.array(right),np.asarray(side)
+          def moment(A,dr,weights,S):
+              v0,delta,z,c=np.moveaxis(A,-1,0);delta=delta+2*S*z+S*S*c;u=np.sqrt(v0**2+delta);h=delta/(u+v0)
+              w=dr[:,None]*weights;err=np.einsum('rh,rhq->q',w,h);gain=np.einsum('rh,rhq->q',w,(z+S*c)/u)
+              return err,gain,h
+          def coeff(v,nodes):
+              # All material integrals use local Legendre expansions on their actual native intervals.
+              V=legvander(2*nodes-1,len(nodes)-1);A=np.einsum('ij,rjq->irq',np.linalg.inv(V),v)
+              b=legint(A,axis=0)*.5;b[0]-=legval(-1.,b);return b
+          def val(c,u):
+              return legval(2*u-1,c,tensor=False)
+          def roots(A,lo,hi,sd,weights,nodes,frac):
+              n,ng,nq,_=A.shape;dr=abs(hi-lo);sigma=np.zeros(nq);res0,m0,_=moment(A,dr,weights,sigma)
+              for it in range(4):
+                  err,m,d=moment(A,dr,weights,sigma);assert m.min()>.001;sigma-=err/m
+              err,m,d=moment(A,dr,weights,sigma);assert np.max(abs(err))<1.e-14 and np.max(abs(sigma))<1.e-3
+              v=A[...,0];target=coeff(v,nodes);shifted=coeff(v+d,nodes)
+              w=dr[:,None]*weights;du=np.einsum('rh,rhq->rq',w,d);du=np.vstack((np.zeros(nq),np.cumsum(du,axis=0,dtype=np.longdouble)))
+              L=np.einsum('rh,rhq->rq',w,v);L=np.vstack((np.zeros(nq),np.cumsum(L,axis=0,dtype=np.longdouble)))
+              H=L+du;ans={};diag=[]
+              for side in (0,1):
+                  sel=np.flatnonzero(sd==side);j=np.r_[sel,sel,sel[-1]];u=np.r_[np.zeros(len(sel)),np.full(len(sel),frac),1.]
+                  r=lo[j]+(hi[j]-lo[j])*u;dist=L[j]+dr[j,None]*val(target[:,j],u[:,None]);ix=np.argsort(r);r,j,u,dist=r[ix],j[ix],u[ix],dist[ix]
+                  j2=np.empty((len(j),nq),int);u2=np.empty((len(j),nq))
+                  for qi in range(nq):
+                      i=np.clip(np.searchsorted(H[:,qi],dist[:,qi],side='right')-1,0,n-1)
+                      # Length comparisons stay in extended precision across nearly coincident native knots.
+                      y=np.asarray((dist[:,qi]-H[i,qi])/dr[i],float);pol=shifted[:,i,qi];full=val(pol,1.);p=np.clip(y/full,0.,1.)
+                      dp=2*np.polynomial.legendre.legder(pol,axis=0)
+                      for it in range(5):p=np.clip(p-(val(pol,p)-y)/val(dp,p),0.,1.)
+                      if sd[j[0]]==1 and r[0]==0.:i[0]=0;p[0]=0.
+                      if side==0 and r[0]==0.:i[0]=n-1;p[0]=1.
+                      j2[:,qi]=i;u2[:,qi]=p
+                  same=j2==j[:,None];s=np.where(same,r[:,None]+(hi[j]-lo[j])[:,None]*(u2-u[:,None]),lo[j2]+(hi[j2]-lo[j2])*u2)
+                  s=np.maximum(np.minimum(s,np.maximum(lo[j2],hi[j2])),np.minimum(lo[j2],hi[j2]))
+                  ans[side]=r,s,sd[j2];diag.append([side,int((~same).sum()),int(np.sum(sd[j2]!=side)),float(np.max(abs(du)))])
+              return sigma,ans,dict(source=float(np.max(abs(res0))),closure=float(np.max(abs(err))),initial_slope=[float(m0.min()),float(m0.max())],slope=[float(m.min()),float(m.max())],sigma=[float(sigma.min()),float(sigma.max())],crossings=diag)
+          def one_angle(part,rad,angle,t,d):
+              q=np.array([angle]);rows=[]
+              for ix in linsteps(rad,165):
+                  r=rad[ix];s=P.S
+                  if d:xx=np.array([0.,s.X]);yy=np.unique(np.r_[0.,r/s.geom.R,1.]);src=np.searchsorted(yy,r/s.geom.R)+2
+                  else:xx=np.unique(np.r_[0.,r,s.X]);yy=np.array([0.,.85,1.]);src=np.searchsorted(xx,r)
+                  op=s.operators((xx,yy,q),P.L,59,32);f=(op.baseline(t)+op.real(P.curve(t)))[src,0].copy()
+                  if part>=2:f+=P.b_layers(r,q,t,bool(d))[:,0]
+                  rows.append(f)
+              return np.concatenate(rows)
+          def full(z):
+              nq=z.shape[1]-1;j=np.arange(4*nq);k=abs((j+nq)%(2*nq)-nq);v=z[:,k].copy()
+              v[:,(j>nq)&(j<3*nq),...,0]*=-1;v[:,j>2*nq,...,1]*=-1;return v
+          def angular(delta,base,rad,d):
+              # delta contains physical position, radial tangent and second radial tangent increments on one quadrant.
+              nq=delta.shape[1];v=full(delta);q0=modes(v[:,:,0],0.,1)[:,:nq];q1=modes(v[:,:,1],0.,1)[:,:nq];q2=modes(v[:,:,0],0.,2)[:,:nq]
+              a,b,c=np.moveaxis(delta,2,0);w=np.stack((a,b,q0,c,q1,q2),axis=2)
+              if d:
+                  ok=rad>0;r=rad[ok,None,None];w[ok,:,2]=q0[ok]/r;w[ok,:,4]=(q1[ok]-w[ok,:,2])/r;w[ok,:,5]=q2[ok]/r**2+b[ok]/r
+                  w[~ok]=base[~ok]
+              return w
+          def level(part,lv,t,geo):
+              n=(68,104)[lv] if part<2 else (96,140)[lv];q=np.linspace(0.,np.pi/2,n+1);L=align(geo,t);nodes,rule=leggauss((5,8)[lv]);nodes=(nodes+1)/2;rule*=.5
+              A,lo,hi,sd=fixed(part,geo,t,q,L,nodes);sigma,grid,root=roots(A,lo,hi,sd,rule,nodes,(.327,.713)[lv]);del A
+              print('HORIZONTAL_LENGTH_EXACT_ENDPOINT',part,lv,root,flush=True);stats={key:{h:start() for h in ('all','shoulder','disk','central')} for key in ('input','aligned','physical_image','registered')};joints={}
+              save={}
+              for d in (0,1):
+                  r,pulled,pd=grid[d];F=np.empty((len(r),len(q),6,3));B=np.empty_like(F);im=np.empty((len(r),len(q),3,3))
+                  for ix in linsteps(r,14):
+                      z,b,f=jets(geo,r[ix],q,t,d,L);F[ix]=f;B[ix]=b;C=coords(z);im[ix]=f[:,:,[0,1,3]]*L+np.stack(C,axis=2)*sigma[None,:,None,None]
+                  reg=np.empty_like(im)
+                  for qi,qq in enumerate(q):
+                      for old in (0,1):
+                          sel=np.flatnonzero(pd[:,qi]==old)
+                          if not len(sel):continue
+                          rj=pulled[sel,qi];src=one_angle(part,rj,qq,t,old);z=src+src*L;cp,cu,cv=coords(z)
+                          im0=z[:,0]+sigma[qi]*cp;im1=z[:,1]+sigma[qi]*cu;im2=z[:,3]+sigma[qi]*cv
+                          u0=B[sel,qi,1];u1=B[sel,qi,3];sp=norm(im1);s0=norm(u0);sgn=1 if d==old else -1
+                          rr=sgn*s0/sp;ss=sgn*dot(u0,u1)/(s0*sp)-dot(im1,im2)/sp**2*rr**2
+                          reg[sel,qi,0]=(src[:,0]-F[sel,qi,0])+src[:,0]*L+sigma[qi]*cp
+                          reg[sel,qi,1]=(im1-F[sel,qi,1])*rr[:,None]+F[sel,qi,1]*(rr-1)[:,None]
+                          reg[sel,qi,2]=im2*rr[:,None]**2+im1*ss[:,None]-F[sel,qi,3]
+                      if qi%25==0:print('TRUE_LONGITUDE_ARCLENGTH_INVERSE',part,lv,d,qi,flush=True)
+                  cand={'input':np.zeros_like(F),'aligned':F*L,'physical_image':angular(im,F*L,r,d),'registered':angular(reg,F*L,r,d)}
+                  for k,j in cand.items():
+                      for ix in linsteps(r,20):
+                          for zone in ('all','disk' if d else 'shoulder'):report(stats[k][zone],d,r[ix],q,F[ix],B[ix],j[ix])
+                          if d:
+                              good=ix[r[ix]<P.S.geom.R/12]
+                              if len(good):report(stats[k]['central'],d,r[good],q,F[good],B[good],j[good])
+                      joints['%s-%d'%(k,d)]=[np.max(norm(j[jj]),axis=0).tolist() for jj in (0,-1)]
+                  sample=np.unique(np.rint(np.linspace(0,len(r)-1,min(len(r),65))).astype(int));save['r%d'%d]=r[sample];save['registered%d'%d]=(F+cand['registered'])[sample,::max(1,n//24)]
+              for k,regions in stats.items():
+                  for z,o in regions.items():
+                      o['rms']=float(np.sqrt(o['rms']/o['n']));print('IMAGE_VERSUS_CARTESIAN_REGISTRATION',part,lv,k,z,o['peak'],o['entries'],o['rms'],o['K'],o['at'],flush=True)
+              p=Path('physical-meridian-length-%d-%d.npz'%(part,lv));np.savez_compressed(p,sigma=sigma,q=q,L=L,**save)
+              return dict(nodes=n,root=root,stats=stats,joints=joints,sha=hashlib.sha256(p.read_bytes()).hexdigest())
+          def main(part):
+              if part<2:t=(5/256,.703125)[part];geo=P.native_geom;src=['48899753979 original R2151']
+              else:ts,src=P.load_B(part-2);t=ts[0];geo=P.mixed_geom
+              rows=[level(part,k,t,geo) for k in (0,1)];p=Path('physical-meridian-length-%d.json'%part);p.write_text(json.dumps(dict(t=t,input=src,rows=rows),allow_nan=False)+'\n');print('TRUE_HORIZONTAL_MERIDIAN_HASH',part,t,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':main(int(sys.argv[1]))
+          
+          AFFINE
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
+          python -u affine.py "$PART"
       - uses: actions/upload-artifact@v4
         with:
-          name: meridian-matrix-${{ matrix.part }}
-          path: ${{ runner.temp }}/data/meridian-matrix-*.json
-  collect:
-    needs: science
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: meridian-matrix-*
-          merge-multiple: true
-      - name: Combine full directed radial integrals at every angular and time subcell
-        run: |
-          python -m pip install --disable-pip-version-check numpy==2.2.6
-          python - <<'MERIDIAN'
-          from pathlib import Path
-          from math import ceil,log,sqrt
-          import json,hashlib
-          import numpy as np
-          files=sorted(Path('.').glob('meridian-matrix-*.json'));assert len(files)==8;records={};hashes=[]
-          for f in files:
-              z=json.loads(f.read_text());shape=z['shape'];hashes.append([f.name,hashlib.sha256(f.read_bytes()).hexdigest()])
-              for side,j,arr in z['records']:
-                  assert (side,j) not in records;records[side,j]=np.asarray(arr)
-          assert set(records)=={(s,j) for s in (0,1) for j in range(shape[s])}
-          v=np.sum(list(records.values()),axis=0);lv=np.maximum(.0227,v[:,:,0]*(1-1.e-11)-1.e-11);uv=np.minimum(8.67,v[:,:,1]*(1+1.e-11)+1.e-11)
-          out=[]
-          for step,cost in enumerate((0.,.000052)):
-              # The first position step changes its normalized radial velocity by <2.85e-6.
-              l=np.maximum(.0227,lv-cost);u=np.minimum(8.67,uv+cost);assert np.all(l<u)
-              a=float(l.min());b=float(u.max());k=b/a*(1+3.e-15)
-              rho=(sqrt(k)-1)/(sqrt(k)+1)+3.e-15;degree=ceil(log(5.e-13)/log(rho))+1
-              ratio=u/l*(1+2.e-14);eta=float(ratio.max()-1.)+1.e-13
-              count=ceil(log(1.e-12)/log(eta))+1 if 0<eta<1 else None
-              worst=np.unravel_index(ratio.argmax(),ratio.shape)
-              ans=dict(step=step,minimum=a,maximum=b,global_chebyshev_order=degree,interpolation_relative=eta,neumann_count=count,where=list(map(int,worst)),cells=np.stack((l,u),axis=-1).tolist());out.append(ans)
-              print('GLOBAL_MERIDIAN_INTERPOLANT_CERTIFICATE',step,a,b,degree,eta,count,worst,flush=True)
-          p=Path('whole-meridian-matrices.json');p.write_text(json.dumps(dict(shape=shape,input_sha256=hashes,steps=out),allow_nan=False)+'\n');print('REAL_MERIDIAN_MATRIX_SHA256',hashlib.sha256(p.read_bytes()).hexdigest())
-          MERIDIAN
-      - uses: actions/upload-artifact@v4
-        with:
-          name: whole-meridian-matrices
-          path: whole-meridian-matrices.json
+          name: physical-meridian-length-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/physical-meridian-length-*
