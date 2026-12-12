@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：3193fb2b587167bd9c96e0c60366907d9f0a3194。
+最近读过 README 的提交：ce1158ead9f3c16878b91917cf4e6a0ad3682a51。
 
 ## 近期已证明
+
+- [**R2119-uniform-old-system-loss-for-the-actual-moving-auxiliary-prime**](results/R2119-uniform-old-system-loss-for-the-actual-moving-auxiliary-prime.md) 已证明。原 r≥13 射影满时，以几何好约化上所有直线 Frobenius 轨道乘积生成群的阶 N 为输入，实际自由负号的精确 rp² 级支撑有 Eisenstein 商 Z/n，n|(p−1)/2 且 N|48 num((r−1)/12) n。用 Mazur 素级指数及同步 Frobenius 近似去掉 p 旧分量。
 
 - [**R2119-squared-logarithmic-norm-order-at-the-single-original-level-thirteen**](results/R2119-squared-logarithmic-norm-order-at-the-single-original-level-thirteen.md) 已证明。固定 13 级的自由负号范数商 n≫(log p)²，适用于所有原点。任一特征零曲线上，七对或六对加两个单点的所有轨道乘积模根单位秩至少二。有限及无穷对数向量没有相反射线，乘积公式排除秩一。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-growing-integral-eisenstein-quotient-on-the-level-thirteen-free-standard-part**](results/R2119-a-growing-integral-eisenstein-quotient-on-the-level-thirteen-free-standard-part.md) 已证明。固定 r=13 时充分大实际 p 的射影群必满。原直线差的自由 Hecke 子模非零，纯为十三维标准表示，其整 Hecke 像有 T_q↦q+1 的 Z/n 商，n|(p−1)/2 且 n≫√log p。特殊剩余 j 上 n≫log p。X₀(13) 亏格零排除该级自身的来源。
 
-- [**R2119-no-torsion-loss-at-any-prime-of-the-cuspidal-norm-character**](results/R2119-no-torsion-loss-at-any-prime-of-the-cuspidal-norm-character.md) 已证明。每个局部尖点范数特征在 PSL₂(r) 增广理想乘全部 M 上扭点时严格为零。对任一主分量以阶互素的群元作好 Frobenius，Eichler–Shimura 使二阶差分为零，周期性消去一阶。所有原直线差的自由部分保留全部增长阶，包括整除群阶的素数。
-
 ## 当前缺口和工作文件
 
-平方对数仍小于可用主系列深度，需让轨道值的秩随辅助级上升。
+须同时让 N 快于 r 增长并在实际曲线上选择满射影像的 r。整源及极点很深时尚需统一的选择方式。
 
-一般大素数级用对数向量最大负项与最大正项之比，估计每个特征零提升上同时能成立的独立关系数。
+先在任意充分大的固定 r 放大轨道乘积的特征零秩，再处理常数对 r 的有效依赖。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

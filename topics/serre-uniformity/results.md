@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-uniform-old-system-loss-for-the-actual-moving-auxiliary-prime**](results/R2119-uniform-old-system-loss-for-the-actual-moving-auxiliary-prime.md) 已证明。原 r≥13 射影满时，以几何好约化上所有直线 Frobenius 轨道乘积生成群的阶 N 为输入，实际自由负号的精确 rp² 级支撑有 Eisenstein 商 Z/n，n|(p−1)/2 且 N|48 num((r−1)/12) n。用 Mazur 素级指数及同步 Frobenius 近似去掉 p 旧分量。
+
 - [**R2119-squared-logarithmic-norm-order-at-the-single-original-level-thirteen**](results/R2119-squared-logarithmic-norm-order-at-the-single-original-level-thirteen.md) 已证明。固定 13 级的自由负号范数商 n≫(log p)²，适用于所有原点。任一特征零曲线上，七对或六对加两个单点的所有轨道乘积模根单位秩至少二。有限及无穷对数向量没有相反射线，乘积公式排除秩一。
 
 - [**R2119-the-ambient-thirteen-new-space-has-every-required-odd-inertia-order**](results/R2119-the-ambient-thirteen-new-space-has-every-required-odd-inertia-order.md) 已证明。整个 13 新负号 Hecke 代数总有 T_q↦q+1 的模 p(p−1)/2 商。用判别式 13 的单类 Brandt 集及对合不动点构造。每个 s|(p−1) 的奇主部所有允许的 s 幂阶都出现在该 Eisenstein 局部化，不能以全空间缺少某阶排除原点。
