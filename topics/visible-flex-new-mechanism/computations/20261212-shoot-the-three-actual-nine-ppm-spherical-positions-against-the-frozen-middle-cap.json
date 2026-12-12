@@ -33,5 +33,9 @@
       64
     ]
   ],
-  "max_vertex_change": 6e-7
+  "max_vertex_change": 6e-7,
+  "complete_mirror_arc_orders": [
+    12,
+    24
+  ]
 }
