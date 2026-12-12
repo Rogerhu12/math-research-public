@@ -41,3 +41,5 @@
 - [R2288](results/R2288-a-strict-full-sphere-metric-improvement-at-every-clock-of-an-early-physical-interval.md) 原初面七姿态六次运动在 .01522538 至 5/256 的每个时刻，整球误差均从高于 2.41775 降至低于 2.38010 ppb。
 
 - [R2601](results/R2601-two-fixed-reference-meridian-steps-give-full-time-radial-gram-error-below-double-precision.md) 原整球同初面两次三维位置积分，全时径向相对误差低于 2.5e−18，另两项有有限时间检验法。
+
+- [R2734](results/R2734-the-terminal-fine-sphere-and-a-physical-neighborhood-with-the-full-tube.md) R2634 固定 B 末态已证厚度。给出可供继续降误差时使用的三维位置和两阶导数扰动余量，仍保嵌入、末态厚度及位移。

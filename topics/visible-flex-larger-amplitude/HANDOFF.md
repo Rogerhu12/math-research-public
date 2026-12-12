@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 893fd24e29b6746326b958b7c38b0f66171a0982
+Latest README comparison: beb6f5b43212af42341c4152d5838ded066c9986
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/47c2b732dc7cefb16339d546f24c0694153ffa42/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -29,3 +29,5 @@ Latest README comparison: 893fd24e29b6746326b958b7c38b0f66171a0982
 [R2288](results/R2288-a-strict-full-sphere-metric-improvement-at-every-clock-of-an-early-physical-interval.md) 原初面七姿态六次运动在 .01522538 至 5/256 的每个时刻，整球误差均从高于 2.41775 降至低于 2.38010 ppb。
 
 [R2601](results/R2601-two-fixed-reference-meridian-steps-give-full-time-radial-gram-error-below-double-precision.md) 原整球同初面两次三维位置积分，全时径向相对误差低于 2.5e−18，另两项有有限时间检验法。
+
+[R2734](results/R2734-the-terminal-fine-sphere-and-a-physical-neighborhood-with-the-full-tube.md) R2634 固定 B 末态已证厚度。给出可供继续降误差时使用的三维位置和两阶导数扰动余量，仍保嵌入、末态厚度及位移。
