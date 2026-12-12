@@ -1,0 +1,53 @@
+# Integral reflection on the mixed tower and two specializations on the cyclotomic tower
+
+Keep $L,F_h,F_1,D,G,R,c$ and all the hypotheses of [the localization theorem](R2119-the-global-to-local-unit-quotient-is-free-on-the-entire-mixed-tower.md). Put
+$$
+           C=(\operatorname{Cl}(L)\otimes\mathbf Z_p)^\omega,\qquad
+           Z=\big(\operatorname{Cl}(L^D)/\langle[\mathfrak p_D]\rangle\big)\otimes\mathbf Z_p .
+$$
+Here $\mathfrak p_D$ is the unique prime of $L^D$ over $p$. Let $B=\langle\sigma\rangle=\operatorname{Gal}(L/F_h)$, $\Gamma=\operatorname{Gal}(F_h/F_1)$, $\gamma\in\Gamma$ with cyclotomic value $a=1+p\bmod p^h$. The reflection $c$ is chosen to fix $\mu_{p^h}$.
+
+**Theorem (proved).** For $1\le j\le h$ there is an exact sequence, with no surjectivity asserted at the right,
+$$
+  0\longrightarrow \operatorname{Hom}(Z/p^j Z,\mu_{p^j})
+    \longrightarrow C[p^j]\ \xrightarrow{\ \partial_j\ }\
+         (\sigma-1)(R/p^j R).                                      \tag{1}
+$$
+Here the action on the dual includes the action on the roots of unity, and $c$ acts on the target by inverting $\sigma$ and fixing $\gamma$. In particular for $m=p^{h-1}$ the difference of the base-$p$ logarithms of the orders of $C[p^j]$ and $Z/p^j Z$ is between zero and $jm(m-1)$.
+
+On the pure cyclotomic side put $K_h=F_h^D$, $W=(\operatorname{Cl}(K_h)\otimes\mathbf Z_p)^-$ where minus is for $c$, and
+$$
+            V_i=(\operatorname{Cl}(F_i)\otimes\mathbf Z_p)^{\omega\epsilon_K}
+                   \qquad (i=1,h).
+$$
+There is a $\Gamma$-equivariant perfect pairing
+$$
+                          V_h[p^j]\times (W/p^jW)\longrightarrow\mu_{p^j}.       \tag{2}
+$$
+In particular the following specializations of the same module recover the two bottom class groups to the stated precisions:
+$$
+ \begin{aligned}
+             W/(\gamma-1)W &\simeq\operatorname{Cl}(K)\otimes\mathbf Z_p,\\
+             V_1[p^j]&\simeq
+               \operatorname{Hom}\big(W/(p^j,\gamma-a)W,\mu_{p^j}\big).
+ \end{aligned}                                                        \tag{3}
+$$
+In the second line one takes the ordinary group of homomorphisms on the indicated quotient. For $j=1$ these specializations coincide modulo $p$; higher powers retain the difference of the two operators.
+
+## 1. Virtual units and the local quotient
+
+Take a class in $C[p^j]$ and choose a tame $\omega$-projected virtual unit representing it. Explicitly, for $\mathfrak a^{p^j}=(x)$ use $x$ modulo $p^j$th powers and then apply the idempotent. The divisor exact sequence gives every class, with ambiguity precisely the projected ordinary units modulo powers. Its local image has zero valuation modulo $p^j$, so the free quotient of the localization theorem gives a well-defined $\partial_j$ with values initially in $R/p^jR$. The construction is equivariant.
+
+For a class in the kernel one can adjust by a unique global unit class so that the result is a local $p^j$th power. Existence follows from the quotient definition and uniqueness from the split injection on units. Such radicals give unramified characters: all valuations are divisible by $p^j$, and adjoining roots of units away from $p$ is unramified. Conversely an unramified character trivial at the unique $p$-prime gives a virtual radical with this local property. Kummer equivariance changes the tame $\omega$ of the radical to the trivial character on the Galois side. The $D$-trivial class component with the prime killed is identified by norm and extension with $Z$ since $|D|$ is prime to $p$. This proves exactness with target $R/p^j R$. Killing the prime here is deliberate: its class need not be assumed trivial in the mixed extension. Its $p$-part has order dividing $m$ because the prime below in $F_h$ is principal and $L/F_h$ has ramification index $m$.
+
+## 2. Restricting the image
+
+We claim that the tame $\omega$ class group of $F_h$ has zero $c$-plus part. At $F_1$ this is the $\omega$-component for $\mathbf Q(\mu_p)$ by prime-to-$p$ descent. An unramified degree-$p$ quotient of that component would have a Kummer radical fixed by the full cyclotomic group, hence represented by a rational number by coprime norm. Unramifiedness requires all its valuations upstairs to be divisible by $p$, forcing the same downstairs since the degree is prime to $p$. Such a rational number is a $p$th power. This proves vanishing at $F_1$. The same follows at $F_h$ by the class coinvariant theorem of [the mixed class calculation](R2119-the-entire-mixed-class-module-and-its-mandatory-growth.md) and Nakayama, since $c$ commutes with $\Gamma$.
+
+For $z\in C[p^j]$, the sum $\mathcal N_B z$ over $B$ is in the image from $F_h$ by class descent and therefore $c$-minus. Its image under $\partial_j$ is $B$-invariant and $c$-minus. But the $B$-invariants of $R/p^jR$ are sums over $B$-cosets and $c$ fixes each sum. Hence $\mathcal N_B\partial_j(z)=0$. The kernel of this norm operator on the regular module is the ideal generated by $\sigma-1$, of rank $m(m-1)$ over $\mathbf Z/p^j$. This proves (1) and the bound.
+
+## 3. Pure cyclotomic specialization
+
+Apply the same virtual-unit argument directly over $F_h$. The quotient now is the regular $\Gamma$ module on which $c$ acts trivially. The class component is entirely minus by §2, so the obstruction map is zero. The prime over $p$ is principal here. On the Galois side we obtain the classes over $K_h$ by $D$-descent. Their plus part vanishes because its dual would be plus with $c$ fixing the roots of unity. This proves (2), including the claimed pairing on the truncated groups.
+
+Taking $\Gamma$-invariants on the left side of (2) gives $V_1[p^j]$ by class descent. Invariant homomorphisms on the other side are exactly those with $f(\gamma z)=a f(z)$, in additive notation, giving the second line of (3). For the first line, the ordinary $p$-completed units of $K_h$ have zero minus part: this field is CM over its real subfield and contains no $p$th roots of unity. The ideal descent argument of the mixed class calculation therefore applies in the minus component to $K_h/K$, since the sole ramified prime is fixed by $c$. It identifies invariants with the base class group (entirely minus) and norms are onto by total ramification. The finite cyclic Herbrand quotient gives the asserted identification on coinvariants.
