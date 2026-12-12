@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-scalar-rigidity-for-dense-graphs-of-ideal-products**](results/R2119-scalar-rigidity-for-dense-graphs-of-ideal-products.md) 已证明。任意 0<α≤β<θ、1/2<kβ<2θ 和复合惰性模 P=D^{θ+o(1)}，证明两个满指数理想族的乘法角值取迹后，不可能在稠密边上同时有大小 D^{(α+β)/2+o(1)} 的整数代表。行列格计数强迫秩二，整数二次型再由多重乘积迫使其小判别式与 −D 同平方类。
+
 - [**R2119-matching-prime-rich-classes-to-two-short-factors-in-the-scarce-ideal-case**](results/R2119-matching-prime-rich-classes-to-two-short-factors-in-the-scarce-ideal-case.md) 已证明。若 0 与 0.24 之间任一固定正指数的小理想都不足满指数，则同时得到稠密的两个短理想乘积和同类平移后的分裂素数。范数指数 α+γ=0.505，0.239≤α≤0.252，每个相关类有 D^{0.001−o(1)} 个分裂素数，允许预删幂节省个素数。两种尺度逐类比较后，共同素因子质量精确相消。
 
 - [**R2119-a-strictly-shorter-interval-of-split-primes-from-positive-logarithmic-convolution**](results/R2119-a-strictly-shorter-interval-of-split-primes-from-positive-logarithmic-convolution.md) 已证明。对每个固定 b>1，存在 δ>0，对所有充分大的负基本判别式 −D，在 D^{(b+δ)/4} 至 D^{(b+1−δ)/4} 之间某个二倍区间有 T D^{-o(1)} 个分裂素数。正测度对数卷积在临界长度的两个端点不能同时跳跃。单独处理归一化理想质量无界的序列。
