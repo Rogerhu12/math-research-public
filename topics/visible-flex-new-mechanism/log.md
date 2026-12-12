@@ -381,3 +381,5 @@
 - 2026-12-12 12:36:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原十六段热重标](results/R940-the-real-sixteen-gap-motion-retains-its-images-center-and-all-six-marks-under-uniform-gradient-regularization.md) 不换真实C²中面g和所有物理像，六轴标全冻，谱上界.000764+69s≤.0018。每个正热时有跨输入统一空间C¹,¹⁄³²界，累积谱损仍需消去。 双仓部分拉取任务中断且日志不可取，已恢复触发；三份规则无变化。
 
 - 2026-12-12 12:38:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿换中面和密时复试](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#changing-the-middle-or-increasing-the-phase-grid-does-not-by-itself-keep-the-tube) 换中面186 ppm焦1.00055，原中面五次首隙密训焦仍1.03615。保留固定中面三层，补隙需双号焦。
+
+- 2026-12-12 12:56 UTC C [平终脸的整长精确出生](results/R940-a-terminal-flat-Hu-face-has-an-exact-positive-width-isometric-shoulder-along-its-entire-straight-edge.md) 对八阶负曲率出生换 \(H=v^5f\)，沿有限直缝缩放横向解析坐标接续，给新旧Hu初度量各自正宽的终时精确肩，和硬平面两喷一致。其他时刻、远壳及闭帽尚待连接。
