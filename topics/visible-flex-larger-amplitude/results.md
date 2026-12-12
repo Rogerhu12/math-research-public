@@ -25,3 +25,5 @@
 - [R2894](results/R2894-static-convex-jet-problems-with-independent-choices-at-dense-times.md) 给连续法向场后，只对稠密时刻各自解有限凸一喷条件。共用一个空间 Lipschitz 界就可取极限、拼接、光滑化，保整时容差、.33066 厚度与位移；可行性待解。
 
 - [R2898](results/R2898-ten-changed-positions-and-both-longer-outer-tubes.md) 改后初面五条运动通过十个达标整球，保住四次真峰下降。两外侧厚度扩至 [0,81/256]、[.776,1]，后者除 .951 附近。
+
+- [R2633](results/R2633-two-or-four-signed-contacts-determine-the-optimal-common-metric-at-a-material-point.md) 最优公共度量的相对谱峰由同向两接触或交替四接触定值，四条有时必需。
