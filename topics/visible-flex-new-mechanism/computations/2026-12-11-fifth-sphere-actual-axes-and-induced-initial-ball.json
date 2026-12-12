@@ -125,6 +125,10 @@
     {
       "id": 16587566837,
       "sha256": "0762ddfa9a7e6827d9c89a6a7c062a7b703d2d930e95b09c5c99927dd3861fc9"
+    },
+    {
+      "id": 16589623750,
+      "sha256": "92677d409b81b2109f90b7b2c23173af2a7506dfd40580581d6759500d9db50c"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -217,6 +221,10 @@
     {
       "id": 16587566837,
       "sha256": "0762ddfa9a7e6827d9c89a6a7c062a7b703d2d930e95b09c5c99927dd3861fc9"
+    },
+    {
+      "id": 16589623750,
+      "sha256": "92677d409b81b2109f90b7b2c23173af2a7506dfd40580581d6759500d9db50c"
     }
   ],
   "restored_environment_layers": 28,
@@ -229,5 +237,6 @@
   "bend_two_material_coordinates_after_the_mirror_bands": true,
   "continue_both_actual_two_coordinate_fields_with_a_regular_cone": true,
   "join_true_initial_jets_through_a_positive_metric_and_shape_transition": true,
-  "fit_physical_middle_scales_after_the_initial_germ_fields": true
+  "fit_physical_middle_scales_after_the_initial_germ_fields": true,
+  "release_terminal_vertical_scale_after_the_true_middle_scale": true
 }
