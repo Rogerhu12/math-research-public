@@ -1,4 +1,4 @@
-name: Certify one global physical position step for the four closed hard-clock fields on the entire original movie
+name: Enclose the true whole-sphere time interpolation error on all three native slabs and the early maximum band
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -8,9 +8,14 @@ permissions:
   actions: read
 jobs:
   polar:
+    strategy:
+      fail-fast: false
+      matrix:
+        slab: [0,1,2]
     runs-on: ubuntu-latest
     timeout-minutes: 345
     env:
+      SLAB: ${{ matrix.slab }}
       OPENBLAS_CORETYPE: 'Haswell'
       OPENBLAS_NUM_THREADS: '2'
       OMP_NUM_THREADS: '2'
@@ -37,91 +42,99 @@ jobs:
           run-id: 48899753979
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/data
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: curvature-of-closed-correction-*
-          run-id: 48952751997
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/fields
-      - name: Enclose the original connection on both regular material charts and transport the four actual Hessians
+      - name: Bound the real radial and Fourier time weights before any spatial sampling
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          cat > allclock_geometry.py <<'GEOMETRY'
+          cat > native_clocks.py <<'CLOCKS'
+          from functools import lru_cache
           from pathlib import Path
-          from math import comb
-          import hashlib,json,numpy as np
-          from flint import arb,ctx
+          import hashlib,json,math,os
+          import numpy as np
+          from flint import arb,arb_mat,ctx
           import fixed_local as S
-          ctx.prec=256;Z=arb(0)
+          ctx.prec=384
+          N=256
           def ex(x):
-              n,d=float(x).as_integer_ratio();return arb(n)/d
-          def hi(x):return float(np.nextafter(float(x.upper()),np.inf))
-          def lo(x):return float(np.nextafter(float(x.lower()),-np.inf))
-          def pol(p,P,h):
-              f,u,v=p[0],h*p[1],h*h*p[2]/2;d=P[0]-f-u-v;e=h*P[1]-u-2*v;l=h*h*P[2]/2-v
-              return [f,u,v,10*d-4*e+l,-15*d+7*e-2*l,6*d-3*e+l]
-          def upper(p):
-              n=len(p)-1;return max(hi(abs(sum((p[j]*comb(k,j)/comb(n,j) for j in range(k+1)),Z))) for k in range(n+1))
-          def cellmax(disk,j,sl,left,h):
-              a=S.V0 if disk else S.U0;out=0.;R,S2=map(ex,S.seam)
-              for it in range(26):
-                  tot=[[0.]*3 for i in range(3)]
-                  for axis in range(3):
-                      for m in range(int(axis!=2),26,2):
-                          u=list(map(ex,a[sl,it,j,:,m,axis]))
-                          if not disk and j+2==len(S.xk):
-                              v=list(map(ex,S.V0[sl,it,-1,:,m,axis]));v=[v[0],R*v[1],R*R*v[2]+S2*v[1]]
-                          else:v=list(map(ex,a[sl,it,j+1,:,m,axis]))
-                          p=pol(u,v,h);d=[i*p[i] for i in range(1,6)];d2=[i*d[i]/(h*h) for i in range(1,5)];rr=upper(d2)
-                          if disk:
-                              rp=[(left*d[i]/h if i<5 else Z)+(d[i-1] if i else Z) for i in range(6)]
-                              v1=[m*(x-y) for x,y in zip(rp,p)];v2=[x-m*m*y for x,y in zip(rp,p)]
-                              if not j:
-                                  assert all(xx==0 for xx in v1[:2]+v2[:2]);v1=v1[2:];v2=v2[2:];den=h*h
-                              else:den=left*left
-                              rq=hi(ex(upper(v1))/den);qq=hi(ex(upper(v2))/den)
-                          else:rq=hi(ex(upper(d))*m/h);qq=hi(ex(upper(p))*m*m)
-                          for l,x in enumerate((rr,rq,qq)):tot[l][axis]+=x
-                  F=sum((ex(x)**2*(2 if k==1 else 1) for k,v in enumerate(tot) for x in v),Z).sqrt()
-                  out=max(out,hi(F)*(1+1e-12)+1e-13)
-              return out
+              a,b=float(x).as_integer_ratio();return arb(a)/b
+          def up(x):return float(np.nextafter(float(x.upper()),np.inf))
+          def down(x):return float(np.nextafter(float(x.lower()),-np.inf))
+          def co(i,n):return (arb.pi()*i/n).cos()
+          def cas(t,X):
+              n=len(X)-1;p=[arb(1)]
+              for x in X:p.append(p[-1]*(t-x))
+              z=arb(1)
+              for j in range(n,-1,-1):
+                  p[j]*=z*((-1)**j)/(2 if j in (0,n) else 1);z*=t-X[j]
+              return p[:-1]
+          def radial(t,w,a,b):
+              z=(t-a)/(b-a)
+              return [v*math.comb(25,j)*z**j*(1-z)**(25-j) for j,v in enumerate(w)]
+          def cat(s,t,w,X,a,b):
+              return [radial(t,w,a,b),cas(t,X[0]),cas(t,X[1])]
+          def norms(d,n):
+              return 1/co(d,2*n)
+          @lru_cache(None)
+          def interp(d):
+              # Rows of this exact interval matrix take Lobatto values to degree-d interpolation at the 257 verification angles.
+              c=arb_mat([[co(i*k,d)*(1 if i in (0,d) else 2)*(1 if k in (0,d) else 2)/(2*d) for i in range(d+1)] for k in range(d+1)])
+              v=arb_mat([[co(j*k,N) for k in range(d+1)] for j in range(N+1)])
+              return v*c
+          def measure(s,l,r,w,X,a,b):
+              def weighted(t):
+                  groups=cat(s,t,w,X,a,b);return ([sum(g) for g in groups],groups)
+              mid=(ex(l)+ex(r))/2;half=(ex(r)-ex(l))/2
+              center=weighted(mid)[0]
+              nums=[[],[],[]];den=[[],[],[]];sizes=[25,len(X[0])-1,len(X[1])-1]
+              for j in range(N+1):
+                  z=mid+half*co(j,N);dv,rows=weighted(z)
+                  for k in range(3):
+                      nums[k].append([q/center[k] for q in rows[k]]);den[k].append(dv[k]/center[k])
+              dl=[1-norms(n,N)*max(abs(q-1).upper() for q in de) for n,de in zip(sizes,den)]
+              assert all(z>0 for z in dl),(s,l,r,dl)
+              res=[]
+              for degree in (6,10,14,18,24,32,40,48):
+                  nodes=[r if j==0 else (l if j==degree else float((mid+half*co(j,degree)).mid())) for j in range(degree+1)]
+                  dat=[[],[],[]]
+                  for t in nodes:
+                      dv,rows=weighted(ex(t))
+                      for k in range(3):dat[k].append([q/dv[k] for q in rows[k]])
+                  mat=interp(degree);ee=[]
+                  for k in range(3):
+                      trial=(mat*arb_mat(dat[k])).tolist()
+                      dif=max(sum(abs(x-y*z).upper() for x,y in zip(row,coefs)) for row,coefs,z in zip(nums[k],trial,den[k]))
+                      ee.append(norms(sizes[k]+degree,N)*dif/dl[k])
+                  # The 120 native basis mass and 3 fine mass bound are component sums over radius and angle of each time control, not sums over time. The signed cardinal error above is bounded in l1.
+                  ej=arb('120')*ee[0]+3*(ee[1]+ee[2]);op=arb(6).sqrt()*ej/arb('.22777')
+                  # For a common added position D with ||dD||_g0 <= .01:
+                  ge=op*(2*(arb('1.000000004')+arb('.01'))+op)
+                  res.append(dict(degree=degree,clock_nodes=nodes,groups=[up(z) for z in ee],component_error=up(ej),relative_differential=up(op),gram_with_added_field=up(ge)))
+                  if ge<arb('1e-15'):break
+              return dict(interval=[l,r],denominator_lower=[down(z) for z in dl],prices=res)
           def main():
-              R=ex(S.geom.R);e=arb('.008519443');d=arb(119);q=arb(58)
-              cap=max(hi((d**4+(2*q)**2).sqrt()*e/R),hi(2*d*(1+q*q).sqrt()/arb(3).sqrt()*e/R))
-              sh=hi(((2*arb(59)**2/ex(S.X))**2+arb(57)**2).sqrt()*arb('.002372073'))
-              radial=[];worst=[]
-              for disk,kn in enumerate((S.xk,S.yk)):
-                  side=[]
-                  for j in range(len(kn)-1):
-                      a,b=map(ex,kn[j:j+2]);side.append(max(cellmax(disk,j,sl,a,b-a) for sl in range(3)))
-                      if j%60==0:print('GLOBAL_MATERIAL_CONNECTION',disk,j,max(side),flush=True)
-                  radial.append([(xx+(cap if disk else sh))*(1+2e-12)+1e-13 for xx in side]);worst.append(max(radial[-1]))
-              r=arb('7.400849e-9');rho=((1+r)/(1-r)).sqrt();k=arb('3.0229');K=arb('3.02424');budgets=[]
-              for path in sorted(Path('../fields').rglob('closed-correction-budget-*.json')):
-                  doc=json.loads(path.read_text());rec=[]
-                  for v in doc['rows']:
-                      side=v['side'];edges=(S.xk,S.yk)[side];j=int(np.searchsorted(edges,sum(v['range'])/2,side='right')-1)
-                      B=ex(radial[side][j]);sig=arb('.86250' if side else '.22777');c=ex(v['first']);d=ex(v['covariant_second'])
-                      e1=hi(rho*c);e2=hi(rho**2*d+(1+rho)*c*B/sig**2)
-                      rec.append([e1,e2,side,j])
-                  budgets.append(dict(t=doc['t'],first=max(u[0] for u in rec),second=max(u[1] for u in rec),max_cell=max(rec,key=lambda u:u[1]),source_sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
-              assert len(budgets)==4;c=ex(max(z['first'] for z in budgets));h=ex(max(z['second'] for z in budgets))
-              best=0
-              for m in range(1,4097):
-                  v=arb(m)/4096
-                  if v*c<1 and k+v*h<K*(1-v*c)**2:best=m
-                  else:break
-              assert best>0
-              v=arb(best)/4096;out=dict(base_flat_hessian=worst,correction_flat_hessian=[sh,cap],fields=budgets,step_numerator=best,step_denominator=4096,principal_curvature_upper=hi((k+v*h)/(1-v*c)**2),reach_lower=.330655,universal_field_l1=float(v),native_cells=radial)
-              p=Path('whole-time-true-field-step.json');p.write_text(json.dumps(out,separators=(',',':'))+'\n');print('CLOSED_SPHERE_UNIFORM_REAL_STEP',json.dumps({k:v for k,v in out.items() if k!='native_cells'}),hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+              s=int(os.environ['SLAB']);bounds=[0.,.25,.75,1.];left,right=bounds[s:s+2];a,b=map(ex,(left,right))
+              w=list(map(ex,S.wt[s]));fine=Path('fine/coupled-state.npz');raw=fine.read_bytes()
+              assert hashlib.sha256(raw).hexdigest()=='49345ebbbfde43787fb829a5b826d60bd598e0c3d6b17297b9d8c816c88a93a4'
+              with np.load(fine) as z:X=[list(map(ex,S.told)),list(map(ex,z['t']))]
+              assert list(map(len,X))==[17,97]
+              n=(12,18,12)[s];span=[left]+[float(((a+b)/2-(b-a)*co(i,n)/2).mid()) for i in range(1,n)]+[right]
+              if not s:span.extend([.0078125,.0107421875,.0126953125,.01416015625,.015225383132953851,.0166015625,.01806640625,.01953125,.0234375])
+              span=sorted(set(span))
+              pairs=list(zip(span,span[1:]));exs=[] if s else [(.015225383132953851,.01953125)]
+              out=[]
+              for l,r in pairs+exs:
+                  v=measure(s,l,r,w,X,a,b);out.append(v);d=v['prices'][-1]
+                  print('GENUINE_NATIVE_CLOCK',s,l,r,d['degree'],d['gram_with_added_field'],flush=True)
+              p=Path('native-true-time-%d.json'%s)
+              p.write_text(json.dumps(dict(slab=s,norming=N,rows=out),separators=(',',':'))+'\n')
+              print('NATIVE_MOVIE_TIME_SHA',s,hashlib.sha256(p.read_bytes()).hexdigest())
           main()
-          GEOMETRY
-          python -u allclock_geometry.py
+          CLOCKS
+          python -u native_clocks.py
       - uses: actions/upload-artifact@v4
         with:
-          name: all-time-geometric-step-for-four-real-fields
+          name: true-whole-sphere-time-interpolation-${{ matrix.slab }}
           path: |
-            ${{ runner.temp }}/data/whole-time-true-field-step.json
-            ${{ runner.temp }}/data/allclock_geometry.py
+            ${{ runner.temp }}/data/native-true-time-*.json
+            ${{ runner.temp }}/data/native_clocks.py
