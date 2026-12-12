@@ -1,0 +1,66 @@
+# The half-opened Hu cylinder fixes a causal sector of its negative-curvature ramp even for a C² immersion
+
+**Result.** Take the actual balanced Hu initial metric and the near straight face with the homogeneous circular centerline specified at time $t=1/2$. Every spatially $C^2$ exact isometric continuation to the whole ramp has a principal curvature greater in magnitude than $1.1379/R$ somewhere on its interior, where $R=.270259$. Consequently these fixed data cannot be part of an exact closed motion with reach at least $R$. The assertion is independent of the pitch, yaw, translation, or shape chosen on the far side. The proof gives no numerical lower bound on a finite uniform first-form error.
+
+## Continuous Codazzi data in a material coordinate with Lipschitz characteristics
+
+Write $v$ for meridian distance from the near seam and $s$ for longitudinal arclength. The fixed metric is $dv^2+J(v)^2ds^2$. Set $\tau=\int_0^v J(u)^{-1}\,du$, $a=J'(v)$, and $c=\sqrt{-K(v)}$ on the negative ramp. In the orthonormal frame $(\partial_v,J^{-1}\partial_s)$ let the second form have entries $l,m,n$. Where $n>0$, Gauss gives $l=(m^2-c^2)/n$. Codazzi in divergence form reads
+\[
+ n_\tau-m_s=a(l-n),\qquad m_\tau-l_s=-2am.
+\]
+For a $C^2$ immersion the coefficients $l,m,n$ are continuous. These two identities hold weakly by commuting the position derivatives in distributions and differentiating the $C^1$ normal and tangent frame. They require no third derivative of position.
+
+On a small simply connected rectangle with $n>0$, take $Z(s,\tau)=a(\tau)\int_{s_*}^s(l-n)(b,\tau)\,db$. There is a $C^1$ coordinate $y$ satisfying $y_s=n,\ y_\tau=m+Z$ because this continuous one-form is weakly closed. The inverse is $s=s(y,\tau)$. Use the same letters for pulled-back scalars and write $q=s_y=1/n,\ w=m/n$. Then $s_\tau=-w-Zq$. Differentiating this position identity weakly gives the first of
+\[
+ q_\tau+\partial_y(w+Zq)=0,\qquad
+ w_\tau+\partial_y(c^2 q+Zw)=-2aw,\qquad
+ Z_y=a(w^2-c^2q^2-1).
+\]
+For the second equation, the flux form $m\,ds+l\,d\tau$ becomes $w\,dy-(c^2q+Zw)d\tau$. The Jacobian $q$ converts the source $-2am$ into $-2aw$. A $C^1$ change of variables is valid in this weak first-order identity by approximation of the pulled-back test functions. The last identity follows from $Z_s=a(l-n)$.
+
+For $r_\pm=w\pm cq$, the transport speeds in $y$ are $Z\pm c$. Their spatial derivatives are the continuous function $Z_y$. On every compact rectangle separated from $v=0$ the ODE flow is therefore unique, continuously differentiable in its initial spatial label, and invertible. The weak transport equations for the continuous $r_\pm$ yield along their characteristics
+\[
+ {d r_\pm\over d\tau}=-2aw-Z_y r_\pm\ \pm c_\tau q.
+\]
+One may verify this by pulling the conservative equation through the flow, whose label Jacobian solves $P_\tau=Z_y P$. Both sides of the resulting integral identity are continuous. In particular it holds on each characteristic. This argument uses the spatial regularity of $Z$ even when the original second form is only continuous.
+
+## Uniqueness from a homogeneous cylindrical side
+
+Suppose the reference solution $\bar n,\bar m,\bar l$ depends only on $v$, has $\bar n(0)>0$, and the two immersions have the same second-form trace on the seam. Assume near the seam $c=Cv^4(1+O(v))$ with a smooth positive factor, as occurs below. Restrict to a slightly smaller longitudinal interval. By continuity the two $n$ stay positive there. In the original $s$ coordinate the actual characteristic speeds per unit $\tau$ are $-w\pm cq$, hence they are bounded near the seam. Use intervals narrowing faster than this bound so every backward characteristic stays in the earlier interval.
+
+Subtract the reference equations from the true equations along the true characteristics. The reference $r_\pm$ are independent of the spatial coordinate. Moreover $Z_y=a(w^2-c^2q^2-1)=a(r_+r_--1)$, so the regular terms in the difference are bounded by $C_1 M$, where $M$ is the supremum of the two absolute differences on the current interval. The remaining term is exactly $\pm c_\tau(q-\bar q)$. By continuity and coincidence at the seam, $q-\bar q$ tends uniformly to zero on this compact neighborhood. The two differences $r_\pm-\bar r_\pm$ also have zero trace. Integrating from positive $\epsilon$ and taking $\epsilon\downarrow0$ gives
+\[
+ M(\tau)\le C_1\int_0^\tau M(\sigma)\,d\sigma+
+ \sup_{0\le\sigma\le\tau}|q-\bar q|\int_0^\tau |c_\sigma|\,d\sigma .
+\]
+Here $c$ is increasing initially. Gronwall gives $M(\tau)=o(c(\tau))$. Now bound the *same* singular difference term by $|c_\tau|M/c$, using $2c(q-\bar q)=\delta r_+-\delta r_-$. A second application on $[\epsilon,\tau]$ gives
+\[
+ M(\tau)\le M(\epsilon)e^{C_1(\tau-\epsilon)}c(\tau)/c(\epsilon).
+\]
+The right side tends to zero. Thus the solutions agree on a positive-width interior sector. This makes the [finite-order birth transport estimate](./R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md) applicable to this homogeneous reference with only $C^2$ position regularity across and on the negative side.
+
+In the ordinary negative region $c>0$, the latter estimate has bounded coefficients on compact substrips. To continue along an interior wedge, narrow its sides at the reference characteristic speed plus a fixed positive allowance. Wherever the solutions already agree on a closed transverse interval, continuity makes the actual speeds on the next short strip smaller than this wedge speed. Its true backward characteristics remain in the previously covered interval, and the bounded-coefficient estimate continues equality. A first stopping-time argument gives the full wedge while its width and the reference $n$ are positive. The initial local proof can start on a slightly larger interval to absorb its initial coarse speed allowance.
+
+## The actual sector
+
+At half time let $\kappa_0=k/2$, $k=.997/.31$. The near surface is a circular cylinder with material arclength $s\in[-.4,.4]$. Choose the normal making $n(0)=\kappa_0$. On the seam $J(0)=1,\ J'(0)=0,\ m(0)=l(0)=0$. The longitudinally invariant solution of the same Gauss–Codazzi equations is
+\[
+ n={\sqrt{\kappa_0^2-(J')^2}\over J},\qquad m=0,\qquad
+ l=-{J''\over\sqrt{\kappa_0^2-(J')^2}} .
+\]
+It has the given trace and is smooth from the positive $v$ side while $|J'|<\kappa_0$. For example, $(Jn)^2+(J')^2=\kappa_0^2$ directly differentiates to the first Codazzi equation. Its material characteristic speed per unit $v$ has magnitude
+\[
+ C(v)={\sqrt{J''/J}\over\sqrt{\kappa_0^2-(J')^2}}.
+\]
+
+For the [balanced curvature birth](../scripts/r940_balance_each_Hu_groove_curvature_birth_inside_its_own_ramp_and_keep_two_complete_width_sectors_exact.js) the first ramp has length $L=3\pi/25$. Put $b=.28$ and $B(x)=\sum_{j=8}^{15}\binom{15}{j}x^j(1-x)^{15-j}$. Up to the station $v_*=.53L$, the initial meridian turns through $\theta(v)=\int_0^v B(u/L)\,du/b$. In particular $J\ge1$, $J'=k\sin\theta$, $J''=(k/b)B(v/L)\cos\theta$, and $c=v^4$ times a smooth positive function on the right of zero. The following enclosure uses monotonicity of $B$ (its derivative is a positive constant times $x^7(1-x)^7$). Eight upper rectangles for $\theta$, with $\pi<355/113$, give $\theta(v_*)<.11618$. The same bounds give
+\[
+ R|l(v_*)|\ge 2R B(.53)(1-\theta(v_*)^2/2)/b>1.1379,
+\qquad
+ \int_0^{v_*} C(v)\,dv
+ \le {v_*\sqrt{k B(.53)/b}\over k\sqrt{1/4-\theta(v_*)^2}}
+ < .33355 .
+\]
+The nonzero denominator holds throughout the interval. Starting the continuation wedge inside $|s|\le .39$ leaves room for a strictly positive speed allowance and an interior terminal point. All displayed inequalities are checked with rational arithmetic after squaring positive quantities. [Exact sector and focal bounds](../scripts/r940_bound_the_actual_causal_width_and_forced_principal_curvature_born_from_the_half_opened_Hu_cylinder.js)
+
+A two-sided reach of at least $R$ requires $R|\kappa_i|\le1$ at each point. It therefore fails at the indicated half-time station for every exact completion preserving these near-face data. One possible new input is a unit-speed planar directrix with curvature depending on $s$ during opening. Its extrusion is still exactly flat and keeps the near metric, while the intermediate homogeneous Cauchy data used here change.
