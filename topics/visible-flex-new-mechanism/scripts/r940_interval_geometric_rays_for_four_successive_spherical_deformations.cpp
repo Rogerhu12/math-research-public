@@ -83,7 +83,7 @@ struct Layer{J s,q,invvar;vector<G> fields;};
 struct Data{J s,q;I r;vector<Basis> terms;vector<Layer> layers;};
 struct Box{int face,level,u,v;};
 
-array<I,6> evaluate(const Data& d,const Box& box,bool point=false){
+std::pair<V<J>,V<J>> position_normal(const Data& d,const Box& box,bool point){
     int m=1<<box.level;double a=2.*box.u/m-1,b=2.*box.v/m-1,h=2./m;
     I U=point?I(a+h/2):I(a,a+h),V0=point?I(b+h/2):I(b,b+h);
     int perm=box.face/2,sg=box.face%2?1:-1;
@@ -122,6 +122,11 @@ array<I,6> evaluate(const Data& d,const Box& box,bool point=false){
         N=times(plus(N,z),inverse(square_root(J(1)+J(2)*dot(N,z)+norm2(z))));
         X=times(plus(Y,times(N,L.q)),L.s);
     }
+    return {X,N};
+}
+array<I,6> evaluate(const Data& d,const Box& box,bool point=false){
+    int sg=box.face%2?1:-1;
+    auto [X,N]=position_normal(d,box,point);
     V<I> x=components(X,0),nn=components(N,0),du=components(X,1),dv=components(X,2),nu=components(N,1),nv=components(N,2);
     array<I,6> hbox;hbox[0]=dot(x,nn)-d.r;hbox[5]=I(sg)*dot(nn,cross(du,dv));
     for(int j=0;j<2;++j){
@@ -133,6 +138,7 @@ array<I,6> evaluate(const Data& d,const Box& box,bool point=false){
 }
 I readi(std::istream& in){double a,b;in>>a>>b;if(!in || a>b)throw std::runtime_error("invalid interval");return I(a,b);}
 V<J> readv(std::istream& in){return {J(readi(in)),J(readi(in)),J(readi(in))};}
+#ifndef R940_RAY_NO_MAIN
 int main(int argc,char** argv){
     if(argc!=5 || !std::numeric_limits<double>::is_iec559 || std::fegetround()!=FE_TONEAREST)return 2;
     std::ifstream in(argv[1]);std::ofstream out(argv[2]);int start=std::stoi(argv[3]),depth=std::stoi(argv[4]);
@@ -174,3 +180,4 @@ int main(int argc,char** argv){
     }
     std::cout<<"DIRECTED CHECKED CELLS "<<seen<<" CERTIFIED LEAVES "<<passed<<std::endl;
 }
+#endif
