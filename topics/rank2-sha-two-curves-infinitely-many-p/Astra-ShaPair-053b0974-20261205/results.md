@@ -83,3 +83,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.893.** [Uniform nonvanishing on every primitive anticyclotomic orbit of odd level at least three](results/R57-893.md). 用短平方自由方向的差分乘积精确消去小范数项。两原曲线每个充分大惰性 p、每个奇 n≥3、每个阶 pⁿ 反分圆 χ 都有 L(ψχ,1) 非零。
 
 - **R57.894.** [Exact wild lengths, uniform finiteness from odd level three and the two possible values of the common power of p](results/R57-894.md). 两原曲线所有大惰性 p 的奇数层 n≥3 本原通常 Selmer 都有限。局部迹判别式给精确长度。反分圆行列式 μ 只能为 0 或 2，后者迫使第一层余秩至少二、e₁≥r+4。
+
+- **R57.895.** [Vanishing of the common power on both original anticyclotomic determinants and the exact residual order at every odd level](results/R57-895.md). 固定定四元数代数的整函数同时约化，推出 μ=0。每个奇 n 的投影和模 p 的阶为 min(pⁿ,d_n+λ)，λ 是最终通常维数的额外常数。
