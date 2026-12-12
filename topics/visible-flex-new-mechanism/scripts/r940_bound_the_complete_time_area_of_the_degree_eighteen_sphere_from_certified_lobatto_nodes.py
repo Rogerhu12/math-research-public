@@ -22,7 +22,7 @@ def load_areas(extra, base):
         for index in range(10):
             disk = base / f"lobatto-{index}" / "directed-area-and-integrated-mean-curvature-of-the-true-calibrated-sphere.json"
             row = json.loads(disk.read_text())
-            if row["angular_range"][0] != 0:
+            if row["angular_range"] != [0, 120]:
                 raise ValueError("expected a complete physical surface certificate")
             nodes[6 * index] = arb(row["area"])
     if sorted(nodes) != list(range(0, 55, 2)):
@@ -64,7 +64,7 @@ def main():
     for i, area in enumerate(areas):
         proxy = area.union(area + gap)
         value = abs(proxy - evaluate(pi * i / 27))
-        residual = residual.max(value)
+        residual = residual.union(value).upper()
     derivative = sum(k * abs(c) for k, c in enumerate(trial))
     enclosure = evaluate(pi / (2 * grid))
     for i in range(1, grid):
