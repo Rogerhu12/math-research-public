@@ -333,5 +333,6 @@
   "separate_every_direction_of_the_two_independently_moving_true_fifth_sphere_metric_frames": true,
   "support_fifth_sphere_world_chords_in_the_entire_open_material_cap": true,
   "release_later_signed_chords_after_the_returned_material_cover": true,
-  "signed_material_chord_parent_gain": 0.75
+  "signed_material_chord_parent_gain": 0.75,
+  "signed_material_chord_parent_member": "fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json"
 }
