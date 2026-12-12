@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e4ee2fc7381debefdc5a26c93828b2e9ea74cde1
+最近读过的提交：0e25765b6887852626e9d8df04c612d699fe6c91
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2425：An unsquared integral toric ideal and lossless moments at all regular angular conductors
-
-任意正则环类 $r$ 群商上，未平方真整数环类元生成的理想恰为通常单槽 Selmer 复形的 Pfaffian 理想乘其逆标号像。在任意精度临时增加高阶可逆辅助，用旧局部环的幂零过滤消除平方根歧义。原主部无限时所有正则 $q$ 的 $B_2(q)$ 被 $q-1$ 的完整 $r$ 部分整除。有限时存在且仅此时存在正则 $q$ 使该整除失败。[完整证明](results/R2425-an-unsquared-integral-toric-ideal-and-lossless-moments-at-all-regular-angular-conductors.md)。
-
 ### R2426：One strict two-variable mu component suffices for all anomalous inert denominators with a preprint input
 
 明确依赖 BHKO 预印本推论 1.7。只须原 CM 单槽两变量严格 $\mu=0$ 即可在全部增添 tame 导子的相关局部因子上证明等变行列式，推出惰性 $r$ 的全精度异常判据。用该输入，去掉小素数后 $B_2(q)/(q-1)$ 的完整分母素支撑正好为原主部有限者，无须数点。[完整证明](results/R2426-one-strict-two-variable-mu-component-suffices-for-all-anomalous-inert-denominators-with-a-preprint-input.md)。
+
+### R2427：A normal integral basis of ordinary local points gives the exact wild mixed primary length
+
+普通局部点正规整基使同源公式中研究处与复处指数抵消。真混合顶通常主部在 $K$ 上长度恒 $2s r^j$。$i>j$ 时全残余群在横向循环子群上自由，$i=j$ 时其余全部线性因子之积仍满射到原残余群。[完整证明](results/R2427-a-normal-integral-basis-of-ordinary-local-points-gives-the-exact-wild-mixed-primary-length.md)。
