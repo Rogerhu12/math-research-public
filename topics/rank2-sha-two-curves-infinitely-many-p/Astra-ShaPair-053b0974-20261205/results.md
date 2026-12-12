@@ -113,3 +113,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.908.** [A simultaneous divisibility law with carries for fixed algebraic CM Taylor coefficients](results/R57-908.md). 在两域同时惰性的复共轭素位，对每个 n≥1，v(c_(p+1)n)≥1−n+(r−1)(1+v(n))。归一余数全部由第一项和二项系数给出，出现进位再多一阶。
 
 - **R57.909.** [The full ordinary primary filtration in the fixed Taylor sequence](results/R57-909.md). u=1+v(n) 时，原 Ш[p^(2u)] 的对数半长加 u 不超过 n−1+v(c_(p+1)n)。归一余数的多项式次数由有限初等因子精确限制。
+
+- **R57.910.** [A square-root bound for the original residual Selmer groups on the simultaneous ramified set](results/R57-910.md). 分歧域两符号整基已得。R516 无穷集上每条原曲线 s₊≤2ν+2，负扭 s₋≤2ν+3，均为 O(√p log p)。完整形式点模 [p] 还被 T^max(s₊−1,s₋−1) 整除。
