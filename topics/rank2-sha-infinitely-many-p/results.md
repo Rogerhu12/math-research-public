@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2756（Two Steinberg signs of exact rank one on original angular characters through the full inert component period）**。同一惯切换 Jacobian 的两 Steinberg 符号都由真实 CM 轨道的整分量周期读出原 Brandt 表。在指定原角特征上两符号均得恰秩一，各自有至少 $p^b-k$ 的总秩下界。[完整证明](results/R2756-two-steinberg-signs-of-exact-rank-one-on-original-angular-characters-through-the-full-inert-component-period.md)。
+
 - **R2755（One good Hecke operator removes the entire new space and recovers the original tame diagonal with an arbitrary return angle）**。任意指定返回角有正密度好素数 $s$ 使单个 $T_s-(1+q^2)$ 整消全部新空间，同时从真角形式无损恢复原对角。无需旧层分离。[完整证明](results/R2755-one-good-hecke-operator-removes-the-entire-new-space-and-recovers-the-original-tame-diagonal-with-an-arbitrary-return-angle.md)。
 
 - **R2754（The square degree of torsion-difference orbits and relative Lehmer bounds for minimal splitting points）**。任意大非 CM 素数或 CM 惰素上，周期 $p^m$ 挠子之模挠单块轨道次数必被 $p^{2m}$ 整除，且可取等。最小闭点任两共轭差均非挠，CM 小点的大量共轭差在最大阿贝尔域上有近线性次数下界。[完整证明](results/R2754-the-square-degree-of-torsion-difference-orbits-and-relative-lehmer-bounds-for-minimal-splitting-points.md)。
