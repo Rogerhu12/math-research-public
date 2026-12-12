@@ -2,25 +2,39 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2263,
-      "source": "notes/2026-12-12-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md",
-      "result": "results/R2263-one-simultaneous-norm-and-the-split-prime-formula-for-the-cubic-class-conic.md",
-      "title": "One simultaneous norm and the split-prime formula for the cubic class conic",
-      "summary": "全部严格线的联合域上 Hasse 范数障碍只有平方特征。一个三次椭圆单位是联合范数，解可移至至多 $d$ 个完全分裂素位，除子第一矩与平方 Artin 类给出 R2260 的二次式。"
+      "number": 2266,
+      "source": "notes/2026-12-12-large-admissible-study-primes-and-the-exact-average-required-of-the-tame-quaternion-moment.md",
+      "result": "results/R2266-large-admissible-study-primes-and-the-exact-average-required-of-the-tame-quaternion-moment.md",
+      "title": "Large admissible study primes and the exact average required of the tame quaternion moment",
+      "summary": "独立核实 $E_{34}$ 秩至少二及大可用素因子的对数总量 $X/4+o(X)$。在尚未独立证明的 Jaswal 检验与密度命题下，写出精确计数好素数的加权平均。未把该预印本的非消失检验作为已证输入。"
     },
     {
-      "number": 2264,
-      "source": "notes/2026-12-12-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md",
-      "result": "results/R2264-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md",
-      "title": "Simultaneous near-minimum valuations at every Taylor order in a small primitive window",
-      "summary": "同一质量一有理乘子保留原一导，在各保留素数及所有 $d_p\\le t\\le T$ 同时把可达最小估值误差压到 $\\lceil\\log_p(2T)\\rceil$。与小整数窗合用只多 $O(m+\\pi(m)\\log T)$ 高度，仍缺主常数节省。"
+      "number": 2267,
+      "source": "notes/2026-12-12-every-usual-class-has-a-cyclic-splitting-field-of-its-period-and-an-exact-weil-chatelet-kernel.md",
+      "result": "results/R2267-every-usual-class-has-a-cyclic-splitting-field-of-its-period-and-an-exact-weil-chatelet-kernel.md",
+      "title": "Every usual class has a cyclic splitting field of its period and an exact Weil–Châtelet kernel",
+      "summary": "任意原通常类包括有限约化部分，都能在次数恰等于周期的驯循环域中消失，整个 Weil–Châtelet 核正是给定循环群。由一条实际 Heegner 迹的饱和轨道可指定任一本原正号有限 Selmer 向量，两独立类同时达到两阶乘积的下界。"
     },
     {
-      "number": 2265,
-      "source": "notes/2026-12-12-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md",
-      "result": "results/R2265-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md",
-      "title": "A full cyclic Heegner field of the exact order for every divisible usual class",
-      "summary": "任意原可除群的阶 $p^B$ 类都可在一个次数恰 $p^B$ 的全谱驯循环域上消失，整个 Weil–Châtelet 限制核就是它生成的线，无须约化部分为零。任两条独立可除类由同一真实轨道在次数恰为两阶之积的域上同时消去。"
+      "number": 2268,
+      "source": "notes/2026-12-12-the-exact-minimum-number-of-split-primes-in-the-joint-norm-conic.md",
+      "result": "results/R2268-the-exact-minimum-number-of-split-primes-in-the-joint-norm-conic.md",
+      "title": "The exact minimum number of split primes in the joint norm conic",
+      "summary": "严格维数三、交替秩二时，联合范数解最少有效完全分裂素位数由同一二次式确定。零式为零，分裂二次式为一，其余为二。有效位为零尚不足以成为全局单位范数。"
+    },
+    {
+      "number": 2269,
+      "source": "notes/2026-12-12-a-determinant-formula-for-the-full-reduced-primary-and-its-minimal-growth-over-abelian-fields.md",
+      "result": "results/R2269-a-determinant-formula-for-the-full-reduced-primary-and-its-minimal-growth-over-abelian-fields.md",
+      "title": "A determinant formula for the full reduced primary and its minimal growth over abelian fields",
+      "summary": "在任意全谱驯交换域，以增广理想、同一实际点的 Pfaffian 理想及原有限约化限制核像算出整个通常约化主部长度。循环最小长度逐层显式，双循环最小斜率为 $\\delta(\\delta+3)$，$\\delta$ 是原余秩。"
+    },
+    {
+      "number": 2270,
+      "source": "notes/2026-12-12-both-usual-primary-groups-in-the-reflection-field-of-an-exact-cyclic-splitting.md",
+      "result": "results/R2270-both-usual-primary-groups-in-the-reflection-field-of-an-exact-cyclic-splitting.md",
+      "title": "Both usual primary groups in the reflection field of an exact cyclic splitting",
+      "summary": "任意指定周期的循环主化域，在每一反射层算出两条曲线的整个通常主部。负扭恰为 $(\\mathbf Z/p^m)^{d-2}$，正号有限约化部分由原交替格沿给定类扩大后将各对指数加 $m$ 得到。两群的 $p^m$ 层完全相同。"
     }
   ],
   "read_results": []
