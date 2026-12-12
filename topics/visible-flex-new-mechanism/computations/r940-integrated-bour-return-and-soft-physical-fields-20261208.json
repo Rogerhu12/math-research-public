@@ -1,7 +1,7 @@
 {
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts",
-  "entry": "r940_move_the_migrated_terminal_tensor_peak_while_preserving_every_actual_signed_mark_and_diameter_witness_of_the_retained_quintic_torus.py",
-  "subject": "Correct the new actual late-time high tensile sites while pinning every exact physical endpoint witness",
+  "entry": "r940_change_the_true_initial_metric_of_the_accepted_terminal_torus_by_odd_gauss_supports_without_changing_its_initial_diameter.py",
+  "subject": "Change the attained true initial surface tensor at exactly the same diameter using odd Gauss supports on a newly certified focal collar",
   "programs": {
     "core.hpp": [
       "scripts/r940_enclose_the_spatial_curvature_of_the_complete_case_two_bour_spine_on_every_pitch_and_angle_rectangle.cpp",
@@ -175,9 +175,13 @@
       "@/r940_change_the_harmonic_improving_torus_by_physical_ridges_chosen_from_the_marked_periods_and_normalized_area_wave_responses.py",
       "34b7e46efe132292bf673a837f0ece4ace1cf726"
     ],
-    "r940_move_the_migrated_terminal_tensor_peak_while_preserving_every_actual_signed_mark_and_diameter_witness_of_the_retained_quintic_torus.py": [
+    "protected_terminal_world.py": [
       "@/r940_move_the_migrated_terminal_tensor_peak_while_preserving_every_actual_signed_mark_and_diameter_witness_of_the_retained_quintic_torus.py",
       "dbab5378e23f920a1def668cf2e664031283509f"
+    ],
+    "r940_change_the_true_initial_metric_of_the_accepted_terminal_torus_by_odd_gauss_supports_without_changing_its_initial_diameter.py": [
+      "@/r940_change_the_true_initial_metric_of_the_accepted_terminal_torus_by_odd_gauss_supports_without_changing_its_initial_diameter.py",
+      "562e0c6230691e189f00043f9f869f0328fc7edc"
     ]
   },
   "actual_finished_parent": {
