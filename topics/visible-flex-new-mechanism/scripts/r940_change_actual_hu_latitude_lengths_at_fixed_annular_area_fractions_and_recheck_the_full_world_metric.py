@@ -9,6 +9,8 @@ from scipy.interpolate import CubicHermiteSpline
 from scipy.optimize import linprog
 import r940_release_both_the_radial_coordinate_and_the_latitude_phase_on_the_attained_double_hu_cap_by_exact_velocity_cones as reg
 
+import r940_move_both_material_cap_sheets_using_the_two_directional_short_chord_windows_and_the_active_signed_rigid_witnesses as pair
+
 ang=reg.angular
 avg=ang.avg
 peaks=ang.aligned.angular.peaks
@@ -59,9 +61,11 @@ def restore(c,parent,make):
 
 def design(bank,c,nu):
     m=len(avg.TIME);n=len(next(iter(bank.values()))[3]);C=np.zeros((m,n))
-    metrics=[];laws=[];bias=[];lbias=[]
+    metrics=[];laws=[];bias=[];lbias=[];edges=[];ebias=[]
     for t,(r,z,ref,D,Z) in bank.items():
         a,b=avg.rows_at(bank,C,t,c['tube'],c['flag']);metrics.append(a);bias.append(b)
+        er,eb,_=pair.physical_edge_rows(ref,z,r,nu,D,c['tube'],avg.shared)
+        edges.append((avg.fitted.clock(float(t))[None,:,None]*er[:,None,:]).reshape(len(eb),-1));ebias.append(eb)
         v,L,g,dv,_=area_leaf_response(z,D,r,nu)
         v0,L0,_,_,der=area_leaf_response(ref,D[:1]*0.,r,nu)
         target_law=CubicHermiteSpline(v0,L0,der);target=target_law(v);tar_der=target_law(v,1)
@@ -81,13 +85,32 @@ def design(bank,c,nu):
         h=avg.fitted.clock(float(t));rows=(h[None,:,None]*loads[:,None,:]).reshape(len(v),-1)
         laws.extend([rows,-rows]);lbias.extend([err,-err])
     a=np.vstack(metrics);b=np.concatenate(bias);l=np.vstack(laws);lb=np.concatenate(lbias)
-    A=np.vstack([np.c_[a,-np.ones(len(a)),np.zeros(len(a))],np.c_[l,np.zeros(len(l)),-np.ones(len(l))]])
-    rhs=-np.r_[b,lb]
+    er=np.vstack(edges);eb=np.concatenate(ebias)
+    keep=pair.signed_loads(bank[1.][2],bank[1.][1],avg.shared);end_D=bank[1.][3]
+    def with_slack(rows,index):
+        tail=np.zeros((len(rows),4));tail[:,index]=-1.
+        return np.c_[rows,tail]
+    A=np.vstack([with_slack(a,0),with_slack(l,1),with_slack(er,2)])
+    rhs=-np.r_[b,lb,eb]
     step=[]
-    for weight in (.25,1.,4.):
-        sol=linprog(np.r_[np.zeros(m*n),1.,weight],A_ub=A,b_ub=rhs,
-                    bounds=[(0.,0.)]*n+[(-.068,.068)]*((m-1)*n)+[(0.,None),(0.,None)],method='highs')
-        if sol.success:step.append((weight,sol.x[:-2].reshape(m,n)))
+    for weight,priority in ((.25,2.),(1.,12.),(4.,30.)):
+        Ac=A.copy();bc=rhs.copy();trial=np.zeros((m,n))
+        for cut in range(14):
+            more=[];bounds=[]
+            for mark in keep:
+                f,g,_=pair.rigid_cut(mark,end_D,trial[-1])
+                floor=min(.8113,float(mark[-1])+.025)**2
+                row=np.zeros(m*n+4);row[(m-1)*n:m*n]=-g;row[-1]=-1.
+                more.append(row);bounds.append(f-floor)
+            da=np.array(more);db=np.array(bounds)
+            if cut and max(da@sol.x-db)<2e-9:break
+            Ac=np.vstack((Ac,da));bc=np.r_[bc,db]
+            sol=linprog(np.r_[np.zeros(m*n),1.,weight,8.,priority],A_ub=Ac,b_ub=bc,
+                        bounds=[(0.,0.)]*n+[(-.055,.055)]*((m-1)*n)+[(0.,None)]*4,method='highs')
+            if not sol.success:break
+            trial=sol.x[:-4].reshape(m,n)
+        if sol.success:step.append((weight,trial))
+
     return step
 
 
@@ -97,18 +120,20 @@ def run(c,parent,make,geom,saved):
     def sites(n):
         a=np.unique(np.r_[saved,reg.rad,np.linspace(.0017,1.059,n),.5*(reg.rad[:-1]+reg.rad[1:]),np.asarray(c['Plate'].SPANS).ravel()])
         return a[(a>.001)&(a<1.05995)]
+    coarse=sites(64);end,reference=world(coarse,64,111,1.)
+    centers=pair.adaptive_fields(reference,end,coarse,64,c['tube'],avg)
     def sample(t,r,nu,resolution):
-        z,ref=world(r,nu,resolution,float(t));D=directions(r,z,nu)
+        z,ref=world(r,nu,resolution,float(t));D=np.concatenate((directions(r,z,nu),pair.fields(r,nu,centers,avg)),axis=0)
         return (r,z,ref,D,np.broadcast_to(0.,D.shape))
     clock=np.array([0.,1.]) if not len(knots) else knots
     r=sites(64);work={float(t):sample(t,r,64,111) for t in clock};stepsets=design(work,c,64);del work
-    tests=[(0.,0.,np.zeros((len(avg.TIME),18)))]
+    tests=[(0.,0.,np.zeros((len(avg.TIME),18+len(centers))))]
     for w,d in stepsets:
         for gain in (.25,.65,1.):
             v=gain*d
             if not any(np.max(abs(v-x[2]))<1e-9 for x in tests):tests.append((w,gain,v))
     out=c['out']/'physical-hu-shape-with-corrected-lengths-at-matched-cumulative-areas.json'
-    obj=dict(parent_radial_gain=previous['gain'],radial_centers=np.linspace(.255,.875,9).tolist(),
+    obj=dict(chord_and_signed_world_disks=centers,parent_radial_gain=previous['gain'],radial_centers=np.linspace(.255,.875,9).tolist(),
              independent=[dict(pressure=w,gain=g,coefficients=v.tolist(),sections=[]) for w,g,v in tests])
     r=sites(106);n=192;times=np.unique(np.rint(steps*np.r_[clock,hot,np.linspace(0,1,9)]).astype(int))/steps
     for t in times:
@@ -121,11 +146,13 @@ def run(c,parent,make,geom,saved):
             before=reg.leaf_observations(b,r,n);after=reg.leaf_observations(Y,r,n)
             val['length_error_at_matched_area']=float(np.max(abs(np.array(after['length'])/before['length']-1)))
             val['annular_area_ratio']=after['annular_area']/before['annular_area']
+            val['opposed_material_chord_debts']=pair.edge_data(b,Y,r,n,c['tube'],avg.shared)[0]
             row['sections'].append(val)
         reg.save(out,obj)
     for row in obj['independent']:
         print('ACTUAL CHANGED HU CAP WITH LENGTH AT MATCHED AREA AND COMPLETE REGISTERED GRAM',row['gain'],
-              max(q['length_error_at_matched_area'] for q in row['sections']),peaks(row['sections']),row['sections'][-1]['signed'],flush=True)
+              max(q['length_error_at_matched_area'] for q in row['sections']),peaks(row['sections']),row['sections'][-1]['signed'],
+              np.max([q['opposed_material_chord_debts'] for q in row['sections']],axis=0),flush=True)
     return obj
 
 
