@@ -165,6 +165,10 @@
     {
       "id": 16605405483,
       "sha256": "5661fa805fc0316af707466a62a4f45cc60e633633478fc851ab0dbc71cd4a70"
+    },
+    {
+      "id": 16606401961,
+      "sha256": "84a24530ae250370fa015a81f5782a85ee67415c232341518b4e15b40a3d64fc"
     }
   ],
   "repair_broad_physical_sites": true,
@@ -297,9 +301,13 @@
     {
       "id": 16605405483,
       "sha256": "5661fa805fc0316af707466a62a4f45cc60e633633478fc851ab0dbc71cd4a70"
+    },
+    {
+      "id": 16606401961,
+      "sha256": "84a24530ae250370fa015a81f5782a85ee67415c232341518b4e15b40a3d64fc"
     }
   ],
-  "restored_environment_layers": 31,
+  "restored_environment_layers": 32,
   "full_latitude_model": "Two complete protected strips on the independently selected first nonzero local disk field",
   "physical_path_bridge": "Missing distances in the observed nearest-chord graph are bridged along the actual material path by short surface chords; missing upper bounds are omitted independently.",
   "associated_disk_loads_on_the_attained_fifth_sphere": true,
@@ -323,5 +331,6 @@
   "release_the_common_initial_metric_inside_the_true_hulls_of_all_fifth_sphere_sections": true,
   "release_local_chord_budgets_and_signed_first_jets_in_the_true_fifth_sphere": true,
   "separate_every_direction_of_the_two_independently_moving_true_fifth_sphere_metric_frames": true,
-  "support_fifth_sphere_world_chords_in_the_entire_open_material_cap": true
+  "support_fifth_sphere_world_chords_in_the_entire_open_material_cap": true,
+  "release_later_signed_chords_after_the_returned_material_cover": true
 }
