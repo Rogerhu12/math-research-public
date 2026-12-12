@@ -2,88 +2,88 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2418,
-      "source": "notes/2026-12-12-the-ordinary-anomalous-moment-and-the-two-reductions-of-actual-rational-points.md",
-      "result": "results/R2418-the-ordinary-anomalous-moment-and-the-two-reductions-of-actual-rational-points.md",
-      "title": "The ordinary anomalous moment and the two reductions of actual rational points",
-      "summary": "对所有大分裂 $r$，$a=v_r(q-1)$、$b=\\max\\{j:E[r^j]\\subset E(\\mathbf F_q)\\}>0$，$d$ 为两固定有理点模 $r^b$ 约化行列式赋值。令 $t$ 为原主部长度，可无穷。则 $\\min(v_r B_2,a,t+2b)=\\min(t+2d,a,t+2b)$。若约化满秩，读到原长度截至 $a$，无须正则辅助。"
+      "number": 2430,
+      "source": "notes/2026-12-12-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md",
+      "result": "results/R2430-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md",
+      "title": "The same integral scalar at every ordinary conductor including the anomalous ones",
+      "summary": "大分裂 $r$，任一好分裂 $q$，$a=v_r(q-1)>0$。同一单槽标量 $\\gamma_r^\\circ$ 在所有异常处仍给 $B_2(q)=\\gamma_r^\\circ\\alpha^{-1}((1-\\alpha)D_{\\rm mix}/r^e)^2\\bmod r^a$。用更深正则辅助先比较两个 Pfaffian 再降精度，不除非单位。全挠深度足够时右侧即两有理点约化行列式的平方乘同一常数。"
     },
     {
-      "number": 2419,
-      "source": "notes/2026-12-12-factoring-the-native-generator-gives-exact-division-above-the-native-depth-and-a-uniform-bound-on-the-diagonal.md",
-      "result": "results/R2419-factoring-the-native-generator-gives-exact-division-above-the-native-depth-and-a-uniform-bound-on-the-diagonal.md",
-      "title": "Factoring the native generator gives exact division above the native depth and a uniform bound on the diagonal",
-      "summary": "本征反圆分深 $j$、tame 深 $i\\ge j$ 时实际顶范数核被 $(\\sigma-1)^{r^j}$ 杀，长度至多 $2s r^j$。$i>j$ 时 $N_H=r$，$i=j$ 时 $rN_H=r^2$，损失与深度无关。"
+      "number": 2431,
+      "source": "notes/2026-12-12-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md",
+      "result": "results/R2431-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md",
+      "title": "The ordinary wild discriminant exactly cancels the Gauss factor in the genuine toric order",
+      "summary": "普通 wild 或混合原始环类周期 $\\Theta$ 非零时 $\\ell\\Sha(A/K)[r^\\infty]=2v_\\pi\\Theta$。恒有 $v_\\pi\\Theta\\ge s$ 且取等恰当原方向障碍可逆。纯本征普通射影的约化 $\\bar\\lambda\\ge s$，取等恰当本征首次障碍可逆。"
     },
     {
-      "number": 2420,
-      "source": "notes/2026-12-12-both-study-prime-types-and-the-forced-single-inert-rational-auxiliary-in-an-optimal-permanent-cm-test.md",
-      "result": "results/R2420-both-study-prime-types-and-the-forced-single-inert-rational-auxiliary-in-an-optimal-permanent-cm-test.md",
-      "title": "Both study-prime types and the forced single inert rational auxiliary in an optimal permanent CM test",
-      "summary": "普通及超奇研究处同测时，超奇处由分裂辅助成对给两条 $\\mathbf F_p$ 行，惰性辅助给单行。极小支撑与极小点数成本只在最大 $d$ 偶且某超奇 $d_p$ 奇时差一处。永久群全奇秩，有超奇处时必恰一个惰性辅助，其余全分裂。"
+      "number": 2432,
+      "source": "notes/2026-12-12-separating-original-selmer-reductions-from-entire-point-groups-up-to-the-projective-cm-degree.md",
+      "result": "results/R2432-separating-original-selmer-reductions-from-entire-point-groups-up-to-the-projective-cm-degree.md",
+      "title": "Separating original Selmer reductions from entire point groups up to the projective CM degree",
+      "summary": "有限多研究 $p$ 的整层上，将各 $K$-次数小于射影 CM 阶、正规包阶互素、有界判别式的全部域的实际点一起标零，仍能以条件密度 $\\prod(1-p^{-2})$ 同时读原类通常阶。次数等于门槛时只须排查真实射影域。"
     },
     {
-      "number": 2421,
-      "source": "notes/2026-12-12-an-integral-alternating-presentation-of-the-actual-angular-selmer-complex-over-every-regular-group-ring.md",
-      "result": "results/R2421-an-integral-alternating-presentation-of-the-actual-angular-selmer-complex-over-every-regular-group-ring.md",
-      "title": "An integral alternating presentation of the actual angular Selmer complex over every regular group ring",
-      "summary": "对任意正则有限反圆分环类 $r$ 群商，真实单 CM 槽通常 Selmer 复形在整个整群环上有 $s_r$ 阶交替极小方阵。由复共轭与 Poitou–Tate 对偶得转置链同构，再用一枚临时可逆一阶障碍保证交替化为单位行变换，最后投影删去该素数。真实标记行列式因此为单位乘 Pfaffian 平方，增广的非零块 Pfaffian 赋值为约化长度一半。"
+      "number": 2433,
+      "source": "notes/2026-12-12-the-exact-independent-denominator-laws-of-one-integer-quaternionic-moment-over-varying-auxiliary-primes.md",
+      "result": "results/R2433-the-exact-independent-denominator-laws-of-one-integer-quaternionic-moment-over-varying-auxiliary-primes.md",
+      "title": "The exact independent denominator laws of one integer quaternionic moment over varying auxiliary primes",
+      "summary": "同一有理整数 $B_2(q)$，在任给有限批充分大 $r$ 与深度 $a_r$ 的同时正则条件下，各截断赋值独立，分布精确为 $\\min(a_r,t_r+2Z_r)$，$t_r$ 为真主部长度（可无穷），$\\Pr(Z_r\\ge i)=r^{-i}$。单素检测率在所有分裂辅助中恰为 $\\beta_r r^{-t_r}$，$\\beta_r$ 明确。正则分母具有任意多不同素因子的正密度事件等价于目标。"
     },
     {
-      "number": 2422,
-      "source": "notes/2026-12-12-the-anomalous-transverse-selmer-group-and-the-exact-unit-test-for-the-integer-moment-at-both-types-of-study-primes.md",
-      "result": "results/R2422-the-anomalous-transverse-selmer-group-and-the-exact-unit-test-for-the-integer-moment-at-both-types-of-study-primes.md",
-      "title": "The anomalous transverse Selmer group and the exact unit test for the integer moment at both types of study primes",
-      "summary": "任一型大 $r$，异常好分裂 $q$ 上 $r\\nmid B_2(q)$ 当且仅当原通常 $r$ 主部为零且两有理点生成 $E(\\mathbf F_q)/r$。任一本原角的顶范数核有 $2v_\\pi\\Theta=4+\\ell\\Sha(A/K)[r^\\infty]$（值非零时），四来自两处 Tamagawa 数。改横截条件的残余 Selmer 群给 $v_\\pi\\Theta\\ge s+2-d$，$d$ 是原残余局部秩。无需惰性 $\\mu$ 消失输入。"
+      "number": 2434,
+      "source": "notes/2026-12-12-the-full-ordinary-denominator-law-without-deleting-anomalous-primes.md",
+      "result": "results/R2434-the-full-ordinary-denominator-law-without-deleting-anomalous-primes.md",
+      "title": "The full ordinary denominator law without deleting anomalous primes",
+      "summary": "不删异常辅助，固定大分裂 $r$，给定 $a=v_r(q-1)>0$ 后，$v_r B_2$ 截至 $a$ 的分布为 $\\min(a,t_r+2Z+2W)$，独立尾率 $r^{-j}$、$r^{-2j}/\\varphi(r^j)$。任给有限批独立。异常位只在一个共轭槽平移原始上链，故无相消；完整分母幂密度有显式五次因子。"
     },
     {
-      "number": 2423,
-      "source": "notes/2026-12-12-the-entire-reduced-primary-group-on-all-rectangles-of-a-deep-optimal-tame-pencil.md",
-      "result": "results/R2423-the-entire-reduced-primary-group-on-all-rectangles-of-a-deep-optimal-tame-pencil.md",
-      "title": "The entire reduced primary group on all rectangles of a deep optimal tame pencil",
-      "summary": "深双标记全最优塔中 $C_{r^j}\\times C_{r^i}$、$j\\le i$ 的反射域，旧长度增 $i+j$，各 $1\\le a\\le j$ 新增 $s(r-1)r^{a-1}$ 枚长度 $i+j-2a+1$ 的因子，$\\mathrm{res}\\,P_0=r^{i+j}P$，残余维数 $sr^j$。横向循环子群上残余群自由，原类是任意深全范数。"
+      "number": 2435,
+      "source": "notes/2026-12-12-one-pure-wild-sample-determines-the-entire-native-residual-tower-below-the-cyclotomic-threshold.md",
+      "result": "results/R2435-one-pure-wild-sample-determines-the-entire-native-residual-tower-below-the-cyclotomic-threshold.md",
+      "title": "One pure wild sample determines the entire native residual tower below the cyclotomic threshold",
+      "summary": "普通 $\\bar\\lambda$ 等于整个本征塔单槽残余 Selmer 维数，可同时无穷。单层 $v_n<\\varphi(r^n)+s-1$ 即使整塔残余停止增长且 $\\bar\\lambda=v_n$。"
     },
     {
-      "number": 2424,
-      "source": "notes/2026-12-12-an-unconditional-density-one-lower-scale-for-the-first-active-prime-and-for-two-simultaneous-cm-rows.md",
-      "result": "results/R2424-an-unconditional-density-one-lower-scale-for-the-first-active-prime-and-for-two-simultaneous-cm-rows.md",
-      "title": "An unconditional density-one lower scale for the first active prime and for two simultaneous CM rows",
-      "summary": "对 $X<p\\le2X$、$1\\le H\\le\\log X$，允许真实活动辅助 $\\ell\\le Hp$ 的研究 $p$ 数量及允许全活动双行分裂 $\\ell\\le Hp^2$ 的 $p$ 数量均 $\\ll_E HX/\\log^2X$。两个上界筛的奇异因子均平均有界，后一判别式统一为 $-3b^2$。"
+      "number": 2436,
+      "source": "notes/2026-12-12-one-projective-cm-field-at-the-first-layer-controls-the-ambiguity-from-all-prime-to-p-point-fields.md",
+      "result": "results/R2436-one-projective-cm-field-at-the-first-layer-controls-the-ambiguity-from-all-prime-to-p-point-fields.md",
+      "title": "One projective CM field at the first layer controls the ambiguity from all prime-to-p point fields",
+      "summary": "对任意次数与 $p$ 互素的正规标记域 $L$，标零全部实际点后的全整层原通常不可检测核，若不含射影域 $T$ 则为零，否则每一层严格等于 $T$ 第一层的同一群。大惰性处此群为零，大分裂处至多同一条 $\\mathbf F_p$ 线。"
     },
     {
-      "number": 2425,
-      "source": "notes/2026-12-12-an-unsquared-integral-toric-ideal-and-lossless-moments-at-all-regular-angular-conductors.md",
-      "result": "results/R2425-an-unsquared-integral-toric-ideal-and-lossless-moments-at-all-regular-angular-conductors.md",
-      "title": "An unsquared integral toric ideal and lossless moments at all regular angular conductors",
-      "summary": "任意正则环类 $r$ 群商上，未平方真整数环类元生成的理想恰为通常单槽 Selmer 复形的 Pfaffian 理想乘其逆标号像。在任意精度临时增加高阶可逆辅助，用旧局部环的幂零过滤消除平方根歧义。原主部无限时所有正则 $q$ 的 $B_2(q)$ 被 $q-1$ 的完整 $r$ 部分整除。有限时存在且仅此时存在正则 $q$ 使该整除失败。"
+      "number": 2437,
+      "source": "notes/2026-12-12-a-uniform-single-auxiliary-size-bound-for-the-truncated-orders-of-arbitrarily-many-original-primary-groups.md",
+      "result": "results/R2437-a-uniform-single-auxiliary-size-bound-for-the-truncated-orders-of-arbitrarily-many-original-primary-groups.md",
+      "title": "A uniform single-auxiliary size bound for the truncated orders of arbitrarily many original primary groups",
+      "summary": "任给有限批 $r$ 和深度 $a_r$，令 $N=\\prod r^{a_r}$。有同一正则 $q$ 满足 $\\log q\\ll_E\\prod r^4(r-1)\\log(2N)$，使同一真整数 $\\gcd(N,B_2(q))$ 恰为各原主部长度截到 $a_r$ 后的素幂积。只用固定点的模 $r$ 交换子，不含未知 Selmer 维数。所用 Frobenius 类相交的交换子群最低指数恰 $\\prod r^4(r-1)$。"
     },
     {
-      "number": 2426,
-      "source": "notes/2026-12-12-one-strict-two-variable-mu-component-suffices-for-all-anomalous-inert-denominators-with-a-preprint-input.md",
-      "result": "results/R2426-one-strict-two-variable-mu-component-suffices-for-all-anomalous-inert-denominators-with-a-preprint-input.md",
-      "title": "One strict two-variable mu component suffices for all anomalous inert denominators with a preprint input",
-      "summary": "明确依赖 BHKO 预印本推论 1.7。只须原 CM 单槽两变量严格 $\\mu=0$ 即可在全部增添 tame 导子的相关局部因子上证明等变行列式，推出惰性 $r$ 的全精度异常判据。用该输入，去掉小素数后 $B_2(q)/(q-1)$ 的完整分母素支撑正好为原主部有限者，无须数点。"
+      "number": 2438,
+      "source": "notes/2026-12-12-one-residual-translation-frame-gives-a-quadratic-radical-bound-for-simultaneous-ordinary-tests.md",
+      "result": "results/R2438-one-residual-translation-frame-gives-a-quadratic-radical-bound-for-simultaneous-ordinary-tests.md",
+      "title": "One residual translation frame gives a quadratic radical bound for simultaneous ordinary tests",
+      "summary": "有限批两型 $r$，分裂处深度任意、惰性处深度一，令 $N=\\prod r^{a_r}$、$R=\\mathrm{rad}(N)$。有同一好分裂 $q\\equiv1\\bmod N$ 使 $\\gcd(N,B_2(q))$ 恰为各原通常长度截断的乘积，且 $\\log q\\ll_E R^2\\log(2N)$。只用残余除点域，平移标记的最小交换指数为 $\\prod\\#(\\mathcal O_K/r)^\\times$。"
     },
     {
-      "number": 2427,
-      "source": "notes/2026-12-12-a-normal-integral-basis-of-ordinary-local-points-gives-the-exact-wild-mixed-primary-length.md",
-      "result": "results/R2427-a-normal-integral-basis-of-ordinary-local-points-gives-the-exact-wild-mixed-primary-length.md",
-      "title": "A normal integral basis of ordinary local points gives the exact wild mixed primary length",
-      "summary": "普通局部点正规整基使同源公式中研究处与复处指数抵消。真混合顶通常主部在 $K$ 上长度恒 $2s r^j$。$i>j$ 时全残余群在横向循环子群上自由，$i=j$ 时其余全部线性因子之积仍满射到原残余群。"
+      "number": 2439,
+      "source": "notes/2026-12-12-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md",
+      "result": "results/R2439-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md",
+      "title": "Three genuine mixed order-$r$ periods recover the original ordinary quadratic coefficient",
+      "summary": "任意正则 $q$，取三个具有共同导子 $qr^2$ 的非零混合斜率，$Y_3-2Y_2+Y_1\\ne0$ 当且仅当普通本征 $\\bar\\lambda=2$。真实联合首式在含本征坐标的所有正则支撑为 $c_r\\det D$。"
     },
     {
-      "number": 2428,
-      "source": "notes/2026-12-12-a-single-reduction-separates-an-original-selmer-class-from-all-points-over-quadratic-fields-of-bounded-discriminant.md",
-      "result": "results/R2428-a-single-reduction-separates-an-original-selmer-class-from-all-points-over-quadratic-fields-of-bounded-discriminant.md",
-      "title": "A single reduction separates an original Selmer class from all points over quadratic fields of bounded discriminant",
-      "summary": "任给 $B$ 及混合原 Selmer 有限层类，在所有判别式不超过 $B$ 的二次数域及其点的分裂相位中，每个通常像同时保持确切阶的密度为 $\\prod(1-p^{-2})\\ge1/\\zeta(2)$。所有单处均能用判别式一致有界的二次点模拟当且仅当通常像为零。有限多局部点总可由同一真虚二次点模拟。"
+      "number": 2440,
+      "source": "notes/2026-12-12-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md",
+      "result": "results/R2440-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md",
+      "title": "One ordinary coordinate detects the full original period after prime-to-p base change and the degree loss at arbitrary places",
+      "summary": "任意有限 $L/K$ 不必正规，$v=v_p([L:K])$。普通只令一侧点模为零保留原阶至少 $p^{a-v}$，在任意互素次域成功频率 $1-1/p$。惰性用线性和半线性两支及射影深度 $t\\le v+1$，保留阶至少 $p^{a-v-t}$。"
     },
     {
-      "number": 2429,
-      "source": "notes/2026-12-12-one-integral-point-pairing-scalar-for-every-quadratic-coefficient-of-the-true-quaternionic-sums.md",
-      "result": "results/R2429-one-integral-point-pairing-scalar-for-every-quadratic-coefficient-of-the-true-quaternionic-sums.md",
-      "title": "One integral point-pairing scalar for every quadratic coefficient of the true quaternionic sums",
-      "summary": "每个充分大 $r$ 和一对固定独立有理点有唯一 $\\gamma_r\\in\\mathbf Z_r$，赋值恰为原通常主部总长度，允许无穷。任意精度和所有正则支撑的归一真环类元二次项精确为 $\\gamma_r$ 乘真正点提升泛函的平方。对所有正则 $q$，$B_2(q)/(a_q-2)$ 模 $r^{v_r(q-1)}$ 由同一式给出。"
+      "number": 2441,
+      "source": "notes/2026-12-12-the-logarithmic-growth-exponent-of-the-mean-regular-denominator-counts-all-finite-usual-primary-groups.md",
+      "result": "results/R2441-the-logarithmic-growth-exponent-of-the-mean-regular-denominator-counts-all-finite-usual-primary-groups.md",
+      "title": "The logarithmic growth exponent of the mean regular denominator counts all finite usual primary groups",
+      "summary": "以 $M(X)$ 表至 $X$ 的好分裂辅助上 $B_2(q)/(q-1)$ 正则分母的平均。无条件 $\\lim\\log M(X)/\\log\\log X$ 恰为充分大研究素数中原通常主部有限者的个数，允许无穷。任意固定 $k$ 枚成功处给 $\\gg(\\log X)^k$ 下界，恰有 $k$ 枚时上界只多 $\\log\\log X$。"
     }
   ],
   "read_results": []
