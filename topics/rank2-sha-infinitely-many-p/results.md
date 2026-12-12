@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2688（The untrimmed angular product on a simultaneously cyclic positive-density family and the order-two test in every avoidance progression）**。两条固定 CM 曲线 $A,C$ 在同一分裂 $q$ 对所有大素数的循环约化筛与真实二阶治理条件相容。每个成功 $p$ 的任高深精确阶在全正则族仍具正密度。无穷命题等价于每个避开有限研究窗的相应进展中有该族 $q$ 使未截取的 $M(q)^2\ne1$。[完整证明](results/R2688-the-untrimmed-angular-product-on-a-simultaneously-cyclic-positive-density-family-and-the-order-two-test-in-every-avoidance-progression.md)。
+
 - **R2687（Sublinear mean logarithmic height relative to the full angular budget by two level large sieves）**。完整原 $Z_q^2$ 与 $E_9$ 范一提升在分裂 $q\in[X,2X]$ 的平均高度 $o(X\log X)$。固定导子 CM 包上 Waldspurger、Rankin 二次矩和对偶水平大筛将首档平均误差界至 $O(X^{1/2+\epsilon}/\sqrt\ell)$。固定正密度回避族亦成立。[完整证明](results/R2687-sublinear-mean-logarithmic-height-relative-to-the-full-angular-budget-by-two-level-large-sieves.md)。
 
 - **R2686（The exact natural density of every symmetric first lifting form at unrestricted silent prime conductors）**。充分大 $p$ 和深度 $n$，全部 $q\equiv1\bmod p^n$ 中静默且各忠实 $\Sha=(\mathbf F_p)^s$ 和点群稳定的精确相对自然密度为 $(1-p/(p^2-1))\prod_{j\le\lceil s/2\rceil}(1-p^{1-2j})$，一致趋一。定向静默处的首提升在全部对称型上严格等分布，无旧处分裂限制。精确密度 $P_RP_dP_f$ 同族上点、逆极限 Selmer 与自由增广核分层非退化，得真正正交整分解。[完整证明](results/R2686-the-exact-natural-density-of-every-symmetric-first-lifting-form-at-unrestricted-silent-prime-conductors.md)。
