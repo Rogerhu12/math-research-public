@@ -17,3 +17,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.860.** [The entire large-prime Sha of both rows as point quotients over one pair of locally finite extensions](results/R57-860.md). 在同一对扩张上，合成域点群模两单域点群之和的全部扭群正好是原 Ш 去掉固定有限集。两域线性无交，局部次数增长可任意慢。
 
 - **R57.861.** [Arbitrary simultaneous denominators of normalized traces over three fixed procyclic extensions if G1 fails](results/R57-861.md). 若 G1 失败，可取三个固定的扩张，使任两域的归一化迹整，三域饱和群的迹在每个大 p 同时实现指定分母和方向。给定固定有理点，还可同时解所有对角无分歧迹方程。
+
+- **R57.862.** [A subcritical index bound on both rows by comparison with one fixed Shimura curve](results/R57-862.md). R848 整族两行同时有 t≤(50/67+o(1))p，故 p 消去辅助簇在 K 上的通常主部。用两种高度的乘积和整余切比较得到真指数 2t。原主部首层仍可能非零。
