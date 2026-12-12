@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2702（Three fixed toric readings detect a primitive Tate–Shafarevich direction against rational points of every height）**。三虚二次反标记配范数一环面，连同两有理标记使各 $q$ 有三处真读数，按分裂型用 $q-1$ 或 $q+1$。前两行可逆时第三偏差在原 $T_p\Sha$ 到环面商的同态上均匀，原始方向有任意高度同一有理点匹配的条件自然密度为 $1/M$。几乎所有 $q$ 的 $\log_3 X\le M\le(\log X)^{1/100}$ 可用因子均无匹配。若仅有限个原主部有限，几乎每个 $q$ 在约 $\log_3 X$ 个增长素数检出此故障。[完整证明](results/R2702-three-fixed-toric-readings-detect-a-primitive-tate-shafarevich-direction-against-rational-points-of-every-height.md)。
+
 - **R2701（A single sequence of cyclic Taylor determinants for the entire split product and its exact complex defect）**。两固定度 $360$ 截面的互补 Taylor 系数在 $6h=q-1$ 逐一给全整权。固定次数插值给 $K$ 上一列循环行列式 $D_h$，旧射线上 $D_h\bmod\pi=Z_q$ 覆盖全部标签。复端 $1-|D_h|^2$ 双向等价于系数高阶循环差的平方和乘 $h$，且 $\ll\exp(-6h\log h+O(h))$。每个非零表上严格正，模 $q$ 恒为零。还须排除回避族上 $D_h^{720}\equiv1$，即另一方向的同余。[完整证明](results/R2701-a-single-sequence-of-cyclic-taylor-determinants-for-the-entire-split-product-and-its-exact-complex-defect.md)。
 
 - **R2700（The Brandt tangent product on Cerednik–Drinfeld components and a component class of exact minus-Euler order）**。切换 $q$ 的 Shimura 曲线双部 Brandt 图，势 $(f,-f)$ 的分量群阶 $k_q/\gcd(k_q,g_q)$，$k_q=q+1+a_q(B)$，$g_q$ 一致有界。旧 CM 顶点上真 $K_2$ 符号的非水平驯符号三次加权积恰为 $M(q)$，纯顶点配对恒零。深治理可令 $B[p^h]=-1$ 且 $p^{2h}\mid k_q$。[完整证明](results/R2700-the-brandt-tangent-product-on-cerednik-drinfeld-components-and-a-component-class-of-exact-minus-euler-order.md)。
