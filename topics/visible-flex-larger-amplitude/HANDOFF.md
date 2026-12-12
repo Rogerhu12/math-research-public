@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5f3828b70ade112cb77be4f065278da30a933404
+Latest README comparison: b89f40e4cd14fff8d533fee8e47628dca54611c6
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/06a56c77b90d072cd06014da3e4bbfc22dad474b/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -31,3 +31,5 @@ Latest README comparison: 5f3828b70ade112cb77be4f065278da30a933404
 [R2607](results/R2607-nine-original-material-and-time-pairs-remain-in-the-global-shared-null-test.md) R2151 原球的共同零向量检验由 170 个时空根缩到 9 个根、190 个明确子盒。已有 82,935/82,944 个根通过 R2571 的见证条件。
 
 [R2569](results/R2569-exact-angular-metric-from-three-dimensional-material-tangents.md) R2151 和 B 的双镜材料球可直接积分三维单位切向，使实际角度量严格等距，保住已对齐的整个极点二喷及接缝。给出径向、混合剩余误差的精确算式。
+
+[R2618](results/R2618-short-clock-nets-for-the-true-tangents-of-the-full-b-family.md) 26、38、62 段时间网格的 98 个不同区间已逐一严格包住物理切向的余项。对八次位置修正，每段至多 81 钟验 1 ppm，至多 149 钟验 .01 ppb，仍须做各钟空间上界。
