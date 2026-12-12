@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c44b1eb03e511da940b7b102d47a6be2b18f9a71。
+最近已读公开根与本题 README 的提交：8c72d0ee62a4a7fd152bb442659a7162456fea4b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [任意重数的流动极点刚性](results/R940-arbitrary-orders-of-separated-moving-rotation-poles-and-a-relative-frame-along-the-tangent-axis.md) 只升重数不行，须碰撞、掉阶、消失或跳出有理转场。继续直接物理插值。
 
-[固定材基下的复解有限](results/R940-a-finite-complex-fiber-for-any-closed-immersion-in-fixed-material-coordinates.md) 补齐任意闭浸入含高属自交，复双线性等距同样成立。用于重极点。限流后已恢复双仓工作。
+[三面镜的精确对齐与异像](results/R940-three-material-reflections-give-the-exact-marked-optimum-and-allow-a-sign-changing-waist.md) 变号腰同样可用。五姿末件轴向弦差二阶>16.8，腰内标点严格增强。限流与环境重置后恢复双仓工作。
 
 ## B global　完整闭球的材料与补面
 
