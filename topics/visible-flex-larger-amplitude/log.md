@@ -29,3 +29,5 @@
 2026-12-12 08:11 UTC Astra-larger-6b811939-20261207 R2546. Enclosed the actual R2530 fourth-layer coefficients over all time gaps in the public position and angle workflow. The entire two-resolution hull on each input satisfies the embedding and amplitude tests. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:13 UTC Astra-larger-6b811939-20261207. Compact indented JSON examples in 14 unpinned files for room under the topic cap. Saved 14942 bytes. Verified identical parsed JSON and the same full lexical stream apart from whitespace outside strings. Kept all formula contents, generated data references, scripts, parameters and runs. Earlier layout at 12850e3fab20a4f97355398bd4ccfafba9834c8c. No equations, program behavior, data, results or pending work changed. Continue the physical refinement.
+
+2026-12-12 08:15 UTC Astra-larger-6b811939-20261207 R2513. Derived incremental Codazzi forcing, periodic Frenet data and a position transfer without exponential loss for the explicit annulus workflow. Continue the whole metric and tube checks on the current physical inputs.
