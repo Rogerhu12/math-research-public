@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "R2119-an-unconditional-sparse-set-of-levels-for-moving-curves-of-superpolynomial-radical",
+  "summary": "令 L=log X，L≤B≤L^{3/2}/log L。对 X 至 2X 的实际异常素数，允许逐个重新选择原曲线、Cartan 域和全部极点，若正接触素数与真极点的总根基≤exp B，则这样的素数只有 O(X exp(−c L²/B)) 个。特别每个固定幂次界都有幂节省。用三次与一次 L 函数两种不同宽度的零点密度界。",
+  "gap": "这是异常素数的稀疏估计，仍然允许一列任意稀疏的反例，也没有覆盖根基过大者。",
+  "more": "对小于固定幂的原二次域判别式，用 Burgess 及筛法给惰性素数的调和质量下界，消除稀疏二次域的例外。",
+  "msg": "prove a uniform power saving for moving exceptional levels up to superpolynomial radical"
+ },
+ {
+  "slug": "R2119-subpower-exceptional-level-count-through-the-eight-root-e-discriminant-range",
+  "summary": "若 log 总根基≤(log X)²/(log log X)³ 且实际符号域判别式≤X^{8√e−δ}，则区间 [X,2X] 中有这类原反例的素数对每个 ε>0 只有 O_{δ,ε}(X^ε) 个。用 Burgess 消去所有小素数后的二次特征，直接得到接近 Hasse 阈值的惰性调和质量。域和曲线同时可变。",
+  "gap": "稀疏的坏对称平方表示仍未排除。若根基足够大或符号域判别式更大，还要克服不同的误差。",
+  "more": "研究是否可利用两条不同居中零点密度界和实际分母、类群条件限制单个异常层。",
+  "msg": "prove subpower level counts through the eight-root-e sign discriminant range"
+ },
+ {
+  "slug": "R2119-large-prime-divisors-of-the-moving-sign-field-from-iterated-character-differences",
+  "summary": "在 log 总根基≤(log X)²/(log log X)³ 内，允许实际域判别式到 X^{cδ log log X}。除 O_{ε,δ}(X^ε) 个素数外，原判别式要么有一个大于 X^{4√e−δ} 的素因子，要么至少有两个大于 X^{2√e−δ} 的素因子。结合总量界，判别式还要超过 X^{8√e−δ}。用随 X 增长的差分次数控制坏移位。",
+  "gap": "稀疏的例外表示和带有超大素因子的实际域仍然可能存在。每一枚这些大素因子都整除 j−1728 的奇正接触部分。",
+  "more": "进一步检验这些素因子与阶四局部型及原高度的强制关系，并研究能否用不同方向逼出真正的一致界。",
+  "msg": "force one very large or two large prime factors in moving Cartan fields by iterated differences"
+ },
+ {
+  "slug": "R2119-unimodular-initial-fourier-coefficients-for-the-actual-small-inertia-cubic-period",
+  "summary": "小惯性三次商的实际 Artin 导子 M<p 时，所有对应秩零系统张成的空间中，前 R=floor(sqrt((p−1)/M)) 个 Fourier 系数可同时任意指定为整数，所得形式及 Fricke 变换在 p 外整。使用每个导子 fn 的主类作为第 n 个坐标，允许 n 含 2、3、导子素数及重复素因子。",
+  "gap": "需要把该整格同时施于一枚实际真极点的同一完整标记，并验证所有低次项在全部共轭素理想上可合并。",
+  "more": "借助三色线和同一圆分理想，给所有真极点的总深度一个随 M 变化的上界。",
+  "msg": "interpolate integral initial Fourier coefficients in the actual small-inertia cubic rank-zero space"
+ },
+ {
+  "slug": "R2119-a-polynomial-denominator-bound-from-all-cubic-cusp-coefficients-at-once",
+  "summary": "在严格小惯性分支，M 为实际三次 Artin 导子，R=floor(sqrt((p−1)/M))≥1，则 log den(j)^{1/p}≤(p−1) log((p−2)(2p+2)/(9(p−1)))/(2R(R+1))≤M log p。全部真极点同时计入。类数一原非整点因此必须有 M≥(1/d−o(1)) log p/log log p，真实 CM 比较时可取 d=1。",
+  "gap": "该上界和超多项式下界已经排除类数一且实际三次导子固定的所有非整点。整点及无界导子仍要分开处理。",
+  "more": "将整点的线性根基界接到同一实际小惯性域，检验移动 CM 参考族及正接触未受限的分支。",
+  "msg": "bound the entire denominator by simultaneous initial coefficients at all cubic cusps"
+ },
+ {
+  "slug": "R2119-archimedean-elimination-with-many-cubic-frequencies-and-the-integral-discriminant-product",
+  "summary": "小惯性实际导子 M<p 时，原有理点复高度 O(p^{3/2}√M log p)。整点满足 M·|disc K|·log⁴(2|disc K|) ≫ p/log² p，特别 M≫√p/log³ p。不是挑选另一个复尖，而是保留同一尖上一半独立 Fourier 系数，逐个投掉较早行，在同一圆分范数中合计损失。",
+  "gap": "有分母时，复高度和全部极点估计仍须同原有限域及正接触算术结合。即使整点也允许 M 无界增长。",
+  "more": "合并类数与正接触限制，给全体小惯性原曲线一个实际导子增长定理，并检验 CM 参考族的完整排除。",
+  "msg": "bound the archimedean height at a single cubic cusp using many independent frequencies"
+ },
+ {
+  "slug": "R2119-growth-of-the-small-inertia-conductor-and-frey-mazur-for-moving-sextic-twists",
+  "summary": "所有小惯性原点都满足 M≥(1/4−o(1))log p/log log p。对 p≡2、5 mod 9 分别取 v_p(n)≡2、1 mod 3，B 为 6p 外 n 赋值非三倍的素数积。若 972B²≤(1−δ)log p/log log p，充分大 p 时 y²=x³+n 与任一有理椭圆曲线的模 p 同余必来自素于 p 次的有理同源。包括所有相应 p²、p 族和任意二次扭，不排除例外分母素数。",
+  "gap": "仍允许小惯性导子较大，或满惯性且没有上述三次特征的情形。二挠标记与 p 挠标记的联合字符有时仍可在 p 消去惯性。",
+  "more": "检验在同一个 Cartan 域与二挠符号域上的混合轨道，把上述插值推广到部分满惯性情形。",
+  "msg": "prove conductor escape and asymptotic Frey-Mazur for varying small-inertia sextic twists"
+ },
+ {
+  "slug": "R2119-a-power-lower-bound-for-every-small-inertia-conductor-at-arbitrary-rational-height",
+  "summary": "同一原点在复高度或分母占优两侧分别用二、三维周期。所有小惯性实际导子满足 M³D log³(2D) ≫ p/log³ p，因而 M≫p^{1/4}/log^{3/2} p，固定 K 得 M≫_K p^{1/3}/log p。上篇两族 Frey–Mazur 排除扩大到 B≤c p^{1/6}/√log p，整点可取 B≤c√p/log p。",
+  "gap": "还需把原判别式、三次导子和极点质量联系得更紧。大三次导子和一般满惯性仍在范围外。",
+  "more": "把两维和三维比较直接用于二挠与 p 挠的混合三次特征，并检查消去 p 惯性的分支。",
+  "msg": "force power growth of every small-inertia conductor by the same two and three period comparisons"
+ },
+ {
+  "slug": "R2119-binary-and-rotation-cubic-cancellation-with-all-true-pole-multiplicities",
+  "summary": "二挠 S₃ 域与 p 旋转三商共用 K 时，对任一个在 p 未歧的混合三次特征 θ 置 M=D fθ²。4M<p 时 log den(j)^{1/p} ≤ 2(p−1)log(p+1)/(R(R+1))，R=⌊√((p−1)/M)⌋−1。有限二线同时给单位，乘法二线的四倍项通过倒序递推全部回收。包括满惯性、两个三商独立及 θ 平凡。",
+  "gap": "即使混合导子有界也还须压低同一原点的复高度。该结论只假设共同二次域及混合字符在 p 未歧。",
+  "more": "在混合点的同一套整系数除子上做复周期消去，再从实际二挠和 p 挠惯性提取导子支撑。",
+  "msg": "control all pole depths after cancelling binary and rotation cubic ramification"
+ }
+]
