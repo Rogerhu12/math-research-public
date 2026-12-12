@@ -457,3 +457,5 @@
 - 2026-12-12 09:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [六层物的真测地扇与有号曲率](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md#a-joint-physical-and-geodesic-change-with-a-frozen-initial-target)，8个真实物步后初形不动，最坏独网两端对数由3.83308/2.95760降至3.21777/2.84846。四层初球.713全管的全局论证已由C独立核对。
 
 - 2026-12-12 09:12:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿局部联改](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#applying-physical-cubic-corrections-to-all-seventeen-closed-spheres) 独谱640→343→256 ppm、焦1.0057→.99366，腰标.896733。需全材、固定靶和十六隙。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 以接入锁中盘首层及新腰峰惩罚。
+
+- 2026-12-12 09:15:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [过零通量与实平段](results/R940-transport-and-signed-boundary-work-of-the-polar-response-across-a-change-of-type.md) 正帽边界功正且对称，系数行列式av⁴/J。通量穿零，平段可按入射一喷唯一显式推进。余匹配正负两段。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 以核十七姿的两层实修正和修改后的中姿。
