@@ -2,9 +2,7 @@
 
 **Theorem (proved).** Keep the hypotheses and notation of [the first wild height bound](R2119-height-and-quadratic-discriminants-in-the-wild-binary-switch.md), except that the restriction on $C$ is replaced by $C\le p^{1-\delta_0}$, for any fixed $\delta_0>0$. Thus $J$ is not a local cube at three, $3\nmid v_2(J)$, the binary sign $\delta$ is unramified at two, and the auxiliary quadratic character is $x=\delta\varepsilon_K$. Then, for every $\epsilon>0$,
 $$
- \log^+|J|\ll_{\epsilon,\delta_0} p^{4/3+\epsilon} C^{2/3},\qquad
- \log\operatorname{den}(J)\ll_{\epsilon,\delta_0}
-             p^\epsilon\big(p^{4/3}C^{2/3}+p^{5/3}C^{-2/3}\big).     \tag{1}
+               h(J)\ll_{\epsilon,\delta_0}p^{4/3+\epsilon}C^{2/3}.          \tag{1}
 $$
 In particular the full rational height has a fixed power saving below $p^2$. If $C\le p^{3/4-\delta_0}$ then $J$ is integral. More generally integrality holds throughout $C\le p^{1-\delta_0}$ on the density-one set $2^{\omega(p-1)}\le(\log p)/10$.
 
