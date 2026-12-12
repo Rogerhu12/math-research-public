@@ -424,3 +424,5 @@
 - R940 已证明 [T18的全时精确等面积厚球](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-complete-exactly-equal-area-thick-sphere-movie-from-one-sided-time-interpolation)以最高能量谐波非负性和18个全盘有向积分封全时面积增长。沿y镜铺10⁻⁶宽后逐时归一，真初径<2.988243、整管>.2988265，末态材料幅>.3002148D₀、无标距>1.86×10⁻⁷长度。单静靶<1220.002 ppm；原T18任重标则>14.5671159377 ppm。
 
 - R940 [两个完整闭环各用小于千分之一的后时形变清去真焦余盒](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md#completing-the-two-late-focal-intervals-in-two-different-physical-worlds)。全部435段闭合，初径、两种有向宏幅、去标距离和实际采样谱分别核价。
+
+- R940 已证明 [同权热耗与真接触平衡](results/R940-an-equilibrium-of-true-reach-contacts-at-smoothness-above-two-derivatives.md) 固定初g及六标，正下确界、左斜率有限则有C²,¹ᐟ³峰物，有限网对真逆管极值接触的平衡，总乘子≤R²(1+η)M，M任大于左斜率。续取热权趋零。
