@@ -25,3 +25,5 @@
 - [R2354](results/R2354-four-shared-initial-updates-and-a-persistent-polar-rim-peak.md) 四次全域联合设计的独立格最坏点全在末时盘外缘同一镜线。最低 .248671 ppb，仍须冻结后返验与几何转移。
 
 - [R2409](results/R2409-all-periodic-cell-stresses-and-the-cost-of-transverse-amplitude-transport.md) 双幅非零周期波的测度对偶完全分类，单线 Airy 势给出有限波长下小振幅过渡输运的主阶下界。
+
+- [R2413](results/R2413-the-transverse-transport-stress-prices-the-full-cubic-gram-coefficient-exactly.md) 两支 tent 应力精确提取全幅三阶传输误差，含核范数线价与面价、有限步五阶余量和过渡宽度下界。
