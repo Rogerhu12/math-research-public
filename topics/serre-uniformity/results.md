@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-exact-dyadic-logarithms-at-every-gaussian-reflection**](results/R2119-exact-dyadic-logarithms-at-every-gaussian-reflection.md) 已证明。固定 H′ 及任意阿贝尔条件，r≡−1 mod 2^t 的任一反射定向给同一个单位指数的余数精确均匀分布；已有二次符号后每多一位仍均分。固定二进盘给出的指数时，分裂型的全部 i 稳定标记也至多有 (p−1)/2^{t+1} 比例通过。
+
 - [**R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line**](results/R2119-the-first-wild-field-of-an-integral-source-is-the-reflected-unit-line.md) 已证明。整 j 的首个反圆分 p 次域只由 (K,p) 决定，无须 p 不除 h_K。在 K(ζ_p) 上其根式恰为普通单位的 ω ε_K 直线，在 p 处必须非零。因而 h_K=o(p³) 时同一 (K,p) 所有整 j 合计 O(p³)，与 p 类秩无关。
 
 - [**R2119-dyadic-interpolation-at-all-depths-by-ring-class-units**](results/R2119-dyadic-interpolation-at-all-depths-by-ring-class-units.md) 已证明。在二处三阶惯性盘，导子整除 2^m 的 2^m 个 CM 值决定 V(P) 模 2^{k+m}，故给出同一个单位指数的任意高精度余数。用三组二次域类数与单位即能再测第三项，含二阶项为偶的分支。
