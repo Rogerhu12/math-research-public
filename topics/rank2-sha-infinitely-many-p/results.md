@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2757（The anomalous local determinant and the complete horizontal scalar at every sufficiently large prime）**。在 $389\mathrm a1$ 的异常普通处保留局部点挠元，奇异余子式格精确为 $(p-a_p\sigma^{-1}+\sigma^{-2})O/p$。纤维积原像的差来自平坦不变量。故对每个充分大 $p$，无遗漏地有 $T_q=-2D_E\gamma_p R_q$、$L_{qr}=D_E\gamma_p[H_q,H_r]$ 及 $v_p\gamma_p=h_p$。固定曲线原模符号张量阶素支撑无穷与整个通常主部有限的素数无穷等价。[完整证明](results/R2757-the-anomalous-local-determinant-and-the-complete-horizontal-scalar-at-every-sufficiently-large-prime.md)。
+
 - **R2756（Two Steinberg signs of exact rank one on original angular characters through the full inert component period）**。同一惯切换 Jacobian 的两 Steinberg 符号都由真实 CM 轨道的整分量周期读出原 Brandt 表。在指定原角特征上两符号均得恰秩一，各自有至少 $p^b-k$ 的总秩下界。[完整证明](results/R2756-two-steinberg-signs-of-exact-rank-one-on-original-angular-characters-through-the-full-inert-component-period.md)。
 
 - **R2755（One good Hecke operator removes the entire new space and recovers the original tame diagonal with an arbitrary return angle）**。任意指定返回角有正密度好素数 $s$ 使单个 $T_s-(1+q^2)$ 整消全部新空间，同时从真角形式无损恢复原对角。无需旧层分离。[完整证明](results/R2755-one-good-hecke-operator-removes-the-entire-new-space-and-recovers-the-original-tame-diagonal-with-an-arbitrary-return-angle.md)。
