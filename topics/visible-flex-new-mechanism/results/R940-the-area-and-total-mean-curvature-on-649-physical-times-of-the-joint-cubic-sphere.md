@@ -444,3 +444,27 @@ Write \(D_b=D+2|w_0|\), let \(B_i\) and \(C_o\) be the minimum transferred inner
 The coarser independent T18 and JT54 estimates of the radius margin were +.00074941869 and −.00075845050. The largest algebraic residual of the five held outputs was below \(7.2\,10^{-14}\). This residual checks the solution of the five equations for the measured integrals. Quadrature and interpolation errors in the inputs remain separate. For T18 the clearance available to enclose all five functions is about \(7.49\,10^{-4}\) on this choice of widths and signed parallel. JT54 still needs a stronger tube estimate or different physical parameters for this five-quantity construction. Its single-quantity area correction has an independent certificate and budget.
 
 Run **49027373974**, job **150802989847**, artifact **16642251497**. [Physical input and five-quantity computation](https://github.com/Rogerhu12/math-research-public/actions/runs/49027373974)
+
+## A directed five-integral calculation with a single remaining physical input
+
+For T18 the area, total mean curvature and both vertical mirror perimeters have directed data at all 55 clocks of the symmetry half interval. Their physical input files are fixed independently of the horizontal perimeter. For every time write \(a_t=a_0+\Delta a\), \(b_t=B^{-1}a_t\). The numerically stable changes are
+\[
+ \Delta J=\Delta A-2b_0\cdot\Delta a-\Delta a\cdot B^{-1}\Delta a,
+ \qquad d-1=-\frac{\Delta J}{\sqrt{J_t}(\sqrt{J_t}+\sqrt{J_0})}.
+\]
+The initial data give \(0.33975394<J_0<0.33999185\). For the five lower bounds on the two parallel radii and three strip increments use \(f=s\,d+m(d\,b_{t,i}-b_{0,i})\), with \((s,m,i)=(.30075,-1,0),(.302,1,0),(0,-1,1),(0,-1,2),(0,-1,3)\) respectively. For fixed initial data its derivatives in the five physical quantities are
+\[
+ f_A=-d(s+m b_{t,i})/(2J_t),\qquad
+ f_{a_j}=-2b_{t,j} f_A+md(B^{-1})_{ij}.
+\]
+The certificate evaluates each \(f\) at the central time data in a cell, then bounds the increment using these derivatives on the entire data box. This preserves the contributions to \(d\) and \(b_t\) coming from the same physical integral. At 4,096 clock intervals the enclosures include the signed interpolation errors for the complete moment and mirror profiles. [Directed data](../computations/20261212-physical-t18-moment-and-meridian-intervals-for-the-five-integral-calibration.json) and [interval certificate](../scripts/r940_price_the_five_integral_calibration_on_correlated_physical_time_intervals.js)
+
+For an explicit sufficient window, supply \(|P_z(t)-P_z(0)|\le .0001000\), with \(P_z(0)\in[6.29107567656\pm10^{-10}]\). The horizontal-length-window option gives \(d\in(.99750981,1.00141285)\) and the following lower enclosures before adding the initial offsets.
+
+| Inner radius | Outer radius | Change in \(w_x\) | Change in \(w_y\) | Change in \(w_z\) |
+|---:|---:|---:|---:|---:|
+| .30029464717 | .30000460392 | −.00073466759 | −.00071263588 | −.00162216376 |
+
+Choose initial widths \((.000738,.000738,.001626)\) and signed initial parallel \(z_0=-.0011767\). All widths stay positive. The resulting initial diameter is below 2.989751 and the all-time symmetric radius exceeds .29911793. Both marked changes at the terminal time exceed \(0.3D_0+.00014295\). The endpoint volume difference exceeds .00001437. For its sign, the two terminal horizontal half-width increments are opposite and equal in magnitude to \(|P_x(0)-P_y(0)|/4\). The common normal offset has returned to its initial value. The initial cross-section difference exceeds 2.2569. The interval certificate includes the signed parallel correction, pairwise rectangle terms and triple insertion in the endpoint volume. These strict margins admit the small equivariant collar preparation and material smoothing described above.
+
+This sufficient window covers one scalar physical input. The independent 649-clock profile ranges from 6.29086920 to 6.29128945, so that direct window is too small for the sampled T18 values. The certificate also accepts the actual degree-36 cosine coefficients of the horizontal waist energy. In that mode the waist error is its energy-minus-length slack and variation over the clock cell. The full sign and time dependence of the energy enter the same five derivatives. The directed waist-energy input is needed to decide the actual five-integral motion at these thresholds.
