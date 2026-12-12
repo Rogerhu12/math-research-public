@@ -1,76 +1,8 @@
 # 尚未完成的 Serre 一致性问题
 
-[**R2119-the-period-polynomial-space-of-all-three-term-coordinate-symbol-identities**](results/R2119-the-period-polynomial-space-of-all-three-term-coordinate-symbol-identities.md) 已证明。坐标差的全部三项 Steinberg 关系，等价于浅层配对反对称多项式的三项和落在一条 Dickson 直线上。精确解空间维数为 ⌊(p+3)/4⌋−⌊(p+1)/6⌋−1，不能仅凭这些关系推出全消失。
+[**R2119-the-maximal-split-class-fields-of-one-point-in-the-infinite-torsion-tower**](results/R2119-the-maximal-split-class-fields-of-one-point-in-the-infinite-torsion-tower.md) 已证明。在完整无穷分点塔中精确求出 K(P_n)、Q(P_n) 及单横坐标域的最大处处未分歧且 p 全分裂阿贝尔商，含任意极点。整点时后两域每层均有阶 p^n 的循环商，前者另有阶 p^{min(n,h)} 的因子。
 
-形式解空间仍有 p/12 量级维数。尚不清楚实际超奇异特殊纤维给出哪些向量。 比较实际剩余向量与模符号并核验有限检验，另推进整塔内最大未分歧商。
-
-[**R2119-height-free-upper-bounds-for-the-three-small-primitive-angular-indices**](results/R2119-height-free-upper-bounds-for-the-three-small-primitive-angular-indices.md) 已证明。对 d=3,4,6 整除 p+1 的各层，实际精确阶角单位指数至多 O(p⁴ log²p)，常数不依赖高度、符号域及导子。反射负方向的基本单位高度至少为常数乘 H/(p log p)。
-
-小次数指数上界能把类数和实际高度联系起来，仍未排除大判别式的实际变化域。 把复相位的逼近和短向量相结合，去掉角次数有界假设。另核查第一层局部配对的剩余空间。
-
-[**R2119-the-rational-point-and-single-coordinate-fields-at-every-torsion-depth**](results/R2119-the-rational-point-and-single-coordinate-fields-at-every-torsion-depth.md) 已证明。在 Q(P_n)、Q(x(P_n)) 上，H_n 内 p 全分裂最大商均为阶 p^{max(0,n−h)} 的实圆分扩张，任意分母都处处未分歧。两域的最大绝对阿贝尔子域精确为 (K Q(μ_{p^{min(n,h)}}))⁺，且 K(P_n) 对 Q(P_n) 有限位未分歧。
-
-圆分商增长本身仍与单点域次数相容。更大的商可在整个无限分点塔中检出。同步时磁盘写满，保留改动、腾出空间后已恢复推送。 计算完整分点塔内的最大未分歧商，比较其随点的层数变化的转移映射。
-
-[**R2119-the-complete-first-level-local-symbol-obstruction-on-rational-good-disks**](results/R2119-the-complete-first-level-local-symbol-obstruction-on-rational-good-disks.md) 已证明。好或二次扭好超奇异行的首层坐标差比之间，所有有序 Hilbert 符号同时消失等价于全部互补零数字行列式消失。它们仅依赖有理特殊纤维。增设本题 Actions 工作流 serre-hurwitz-pair-272e.yml 检验联合零集。
-
-还未证明这些剩余常数可以排除哪些盘。数值检验只用于判断是否应更换输入，不能作为一致性证明。 比较同时消去和特殊纤维的自同构，继续单点域在 Q 上的精确下降。
-
-[**R2119-the-zero-digit-determinant-is-constant-on-every-rational-supersingular-disk**](results/R2119-the-zero-digit-determinant-is-constant-on-every-rational-supersingular-disk.md) 已证明。对每个互补偶权 a+b=p+1，G_bD_a−G_aD_b 模 p 只依赖原超奇异特殊纤维。在指定横切变形上，整个多项式严格等于常数加一个倍数的 t−t^p。单用形式导数会误判一阶提升的可见性。
-
-还不知各剩余常数同时为零是否限制超奇异模量。若自动为零，必须使用单点域的更高层数据。 把这些常数与实际 Hilbert 符号严格对应，在各剩余纤维比较它们的联合零集。
-
-[**R2119-the-all-depth-point-fields-and-their-exact-unramified-torsion-quotients**](results/R2119-the-all-depth-point-fields-and-their-exact-unramified-torsion-quotients.md) 已证明。在好或二次扭好约化行，K(P_n) 在 p 处对每个 n 只有一个素点。即便任意极点，完整分点扩张的最大未分歧商也可算出，类群在 n>h 时满射到阶 p^{n−h} 的圆分群和阶 p^{min(h,n−h,T−h)} 的平移群之积。整点的横向平移 Hilbert 检验延伸至任意 n。
-
-增长发生在不同单点域内，尚不产生矛盾。需比较这些域间的范数、极点支撑与同一超奇异提升。 从全深度域的扩张和范数恢复共同类，检查横向平移是否比第一层的形式恒等式给出更强限制。
-
-[**R2119-the-exact-rank-function-across-both-sides-of-the-tame-tower**](results/R2119-the-exact-rank-function-across-both-sides-of-the-tame-tower.md) 已证明。设 ℓ≥5、ℓ^a∣p+1、r 为原 K 的 ℓ 秩。各层反射固定子域与另一侧的 ℓ 秩由同一列 r 个整数在 (ℓ^j−1)/2 和 (ℓ^j+1)/2 截断求和，且两侧间有以原类群为核的正合列。每一新层的类数赋值增量又有两个量中较小者给出的下界。
-
-精确秩并不控制无关素数支撑的相对类数。仍要从实际坐标单位或同一曲线的全部层中得到额外限制。 研究零数字分量的互补深斜率是否有内在的非自动值，并转向所有深度的单点域。
-
-[**R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices**](results/R2119-squares-in-the-actual-dihedral-class-numbers-and-angular-unit-indices.md) 已证明。所有精确阶类数商均为整数，唯一可能分母是未分歧三次层的 3。D>4 且奇 d>3 整除 p+1 时，精确阶类数商和单位指数商都是完全平方，给出反射子域中的平方根及三次层的精确修正。
-
-反射公式仍允许大小相容的整数平方。还需从同一个旋转群的整表示中提取层间限制和实际全局上界。 求出反射子域在所有 ℓ 幂层的类群秩函数，并继续联立坐标差的两个局部读数。
-
-[**R2119-the-paired-class-groups-of-the-actual-tame-anticyclotomic-tower**](results/R2119-the-paired-class-groups-of-the-actual-tame-anticyclotomic-tower.md) 已证明。对每个 ℓ≥5、ℓ^a∣p+1，实际反圆分塔全部 ℓ 类群由同一反演不变方阵给出。设原域 K 的 ℓ 秩为 r，反射固定子域的类数每层至少新增 ℓ^r 因子，首层 ℓ 秩至少 r。
-
-增长仍取决于原 K 的类群，尤其允许 r=0。需把整层的反射固定类群和单位指数的关系同时读出。 确定反射两侧的整模及每层秩，比较所有奇阶的单位指数和类数平方公式。
-
-[**R2119-both-zero-digit-coordinates-and-the-divided-hurwitz-slope**](results/R2119-both-zero-digit-coordinates-and-the-divided-hurwitz-slope.md) 已证明。对每个偶 a=4,…,p−1，实际横坐标差比在 {a,pa} 的完整局部像是由 (−G_a/a, ((a−1)G_a+G_{pa})/(pa)−G_{p²−1+a}/(p²−1+a)) 约化给出的直线或零。保留三个系数的除 p 校正，亦适用于每个好超奇异提升。
-
-须确定主导项已固定时，第二项是否随全局可见的提升参数变化，以及与互补浅角色的斜率关系。 用同一提升下两个互补角色的深斜率比较全局单位局部化，并核查反圆分协调层的类群约束。
-
-[**R2119-the-divided-kronecker-boundary-and-all-positive-digit-angles**](results/R2119-the-divided-kronecker-boundary-and-all-positive-digit-angles.md) 已证明。建立 Cartier–Kronecker 在 q=p 的除 p 边界恒等式及其转置。由此两位数字均非零的所有非平凡非圆分偶权上，局部本原性与对偶同时成立，配对仍自动消去。
-
-剩下零数字轨道含两个不同深度，较深读数超出通常的模 p 展开。在整体类群上还需额外限制。 分离零数字轨道的第二读数和浅层的原始回返项，检查是否给出非自动斜率。
-
-[**R2119-the-fixed-angular-index-and-descent-of-the-original-ideal-classes**](results/R2119-the-fixed-angular-index-and-descent-of-the-original-ideal-classes.md) 已证明。每个坐标子域上，实际单位指数商的旋转不动部分在 ℓ≥5 时恒零，原 K 的 ℓ 类群恰等于上层不动类群。D>4 时连 2、3 也确定，单位指数商的不动部分至多有一个由 j 和 p 决定的三阶例外。
-
-三次例外须区分类群在三次层主化与 3 处有分歧。其余分量尚可承担全部下界。 把三次例外和原有严格惯性指数三的相对单位、类群公式联立，并补足局部互反边界。
-
-[**R2119-the-full-interior-rectangle-of-tate-dual-local-coordinate-ratios**](results/R2119-the-full-interior-rectangle-of-tate-dual-local-coordinate-ratios.md) 已证明。在好约化及二次扭好约化的每个超奇异提升，两个 p 进数字都在 2 到 p−2 的偶权上，坐标差比局部非零与 Tate 对偶权非零等价。给出完整读数和全局饱和推论，全部这些互补 Hilbert 符号自动平凡，含末行。
-
-内区互反检验自动消去，不能由它限制实际提升。尚需处理数字 0、1、p−1 及其它约化情形，并用真实类群的额外限制。 研究所有精确角指数在分歧次数素因子处的限制，并计算边界项的配对。
-
-[**R2119-the-dyadic-saving-in-the-joint-angular-defect**](results/R2119-the-dyadic-saving-in-the-joint-angular-defect.md) 已证明。在前一联合计数中剥离两个伯努利族强制的 2 幂，局部及全局饱和奇角的统一下界提高为 1.49p/log p。
-
-这给出非零角的下界，仍需检查它们对偶权上的同时相容条件。 先检验好约化的整个双权区间内，互反律产生的约束是否为形式恒等式。
-
-[**R2119-many-saturated-odd-angles-in-the-two-cm-comparison-rows**](results/R2119-many-saturated-odd-angles-in-the-two-cm-comparison-rows.md) 已证明。在两个 CM 比较行，至少 (½ log(π²/√D₀)−o(1))p/log p 个奇角同时局部及全局饱和，两行都可取常数 0.79。无需伯努利正则性。
-
-有许多饱和角仍允许全部必要的类数增长。须把非零局部化同其它必要同余联立。 以全部坐标差比间的局部 Hilbert 符号检测随提升变化的剩余限制。
-
-[**R2119-the-two-bernoulli-factors-of-the-actual-odd-angular-index**](results/R2119-the-two-bernoulli-factors-of-the-actual-odd-angular-index.md) 已证明。加性约化的两类 CM 比较行上，奇 j≥3 局部饱和当且仅当 B_{p−j} B_{j,ε₀} 模 p 非零。解析计算辅助 CM 曲线的圆分单位乘子，无需实际符号域等于比较域。
-
-局部读数能等同于辅助 CM 曲线，但仅从该读数不能推出实际符号域或曲线相同。 联立整个横坐标域的两重局部化读数，测试实际全局单位能否逐权满足。
-
-[**R2119-the-local-odd-angular-index-test-and-its-variation-on-supersingular-lifts**](results/R2119-the-local-odd-angular-index-test-and-its-variation-on-supersingular-lifts.md) 已证明。每个奇 j≥3 的实际角单位在 p 处饱和当且仅当 ℘ 展开的第 (p+1)j−2 项模 p 非零。给出随提升参数的精确多项式和次数界。其余加性约化行可直接用相应的 CM 方程作同一检验。
-
-局部零值仍有两种来源，全局指数或单位局部化退化。提升参数的平均不能代替实际点。 在整个横坐标域同时测试两个共轭权的局部化，寻找不依赖提升参数的非消失或反射障碍。
-
-[**R2119-first-cartan-exit-and-the-two-divided-classes-of-the-actual-pole-ideal**](results/R2119-first-cartan-exit-and-the-two-divided-classes-of-the-actual-pole-ideal.md) 已证明。横坐标差比值在 t²、t^{2p} 两权上模 p 非零当且仅当实际正规化子深度恰一，含任意极点、全部 p 处局部类型。深度至少二时，同一极点理想的重数还能同时除以 p 后在两权消失。整点情形相应最高阶指数至少被 p² 整除。
-
-深度一时两权必须都本原，却不迫使它们在 p 处非零。还需限制这些本地平凡的单位或虚单位方向。 用超奇异形式群求其余各权的精确本地读数，结合首退出与类群的反射条件。
+整塔内的大类群商随点域次数增长。须把各层范数转移或实际单位关系与新的局部约束结合。 求同一塔中范数和延拓的精确作用，并核查不依赖高度的角指数上界。
 
 ## 1. 对全部实际曲线给出全局排除
 
@@ -203,3 +135,5 @@ B2 已有[判别式下界](results/R2119-a-uniform-four-cycle-prime-and-discrimi
 [此前逐条记录和开放项索引](open-before-the-global-to-local-unit-quotient-is-free-on-the-entire-mixe-20261212.md)。
 
 [此前逐条记录和开放项索引](open-before-first-cartan-exit-and-the-two-divided-classes-of-the-actual--20261212.md)。
+
+[此前逐条记录和开放项索引](open-before-the-maximal-split-class-fields-of-one-point-in-the-infinite--20261212.md)。
