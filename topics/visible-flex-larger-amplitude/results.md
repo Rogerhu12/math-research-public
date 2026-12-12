@@ -55,3 +55,5 @@
 - [R2694](results/R2694-full-time-embedding-and-focal-reduction-for-the-three-time-grids-and-interior-polynomials.md) 证明三档时网、十三钟加层及 R2642 整时多项式运动全时嵌入和两位移，厚度只余局部曲率。
 
 - [R2698](results/R2698-one-common-initial-surface-crosses-the-late-clock-barrier-on-the-whole-sphere.md) 在 .972 原 B 末层真峰高于 .02295347 ppb，共同初面修正并重解后整球严格低于 1/152 ppb，分别使用各自固定度量。
+
+- [R2659](results/R2659-exact-elimination-of-world-rotations-and-convex-selection-over-all-times.md) 实三维位置的最优微旋转精确消元，整时钟凸选取余项及四钟实测。
