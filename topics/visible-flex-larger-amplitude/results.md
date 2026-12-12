@@ -45,3 +45,5 @@
 - [R2573](results/R2573-explicit-polar-height-shear-with-the-fixed-gauss-determinant.md) 在 R2151 的两极半径 .001 的环境球内给出显式校正，全部时刻严格满足固定初度量的极点 Darboux 行列式。全域误差保持 7.400849 ppb 以内，reach 大于 .33079。
 
 - [R2622](results/R2622-full-physical-linear-prices-of-the-common-initial-directions.md) 13 个 B 高档时刻在共同 129 个初面方向上的全空间线性代价已算齐。给出无需假设数值逆精确的联合对偶与差额公式。单时刻最优初面仍须联合选择。
+
+- [R2626](results/R2626-the-same-triple-knot-refinement-passes-two-whole-sphere-clocks.md) 在 $133/256$ 用 R2614 同一精化空间将 B 整球的真实最大误差由大于 .02870299 降到小于 $1/190$ ppb。两钟 $81/256,133/256$ 均已通过同一对精化空间的整球严格比较。
