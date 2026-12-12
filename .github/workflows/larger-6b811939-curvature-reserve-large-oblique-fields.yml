@@ -1,0 +1,211 @@
+name: Use the initial diameter and full normal-tube margin for larger physical position updates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-curvature-reserve-large-oblique-fields.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2243-common-initial-sphere
+          run-id: 48904160858
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > oblique.py <<'ROTATE'
+          from initial import (np,Path,hashlib,json,sys,H,B,F,D,J,S,CAP,body,action,INITIAL,POSITIVE,AUDIT_TIMES,cholesky,white_rows,white_gram)
+          
+          # A unit-norm-or-smaller linear change preserving the enclosing coordinate cube.
+          TILTS=((.15,.36,0,1,12,5),(.085,.52,0,2,15,8),(.05,.72,1,2,4,3),(.029,1.,0,1,4,3))
+          LIMITS=(11.6,300.,600.,800.,840.)
+          WIDE=np.array([60000.,20000.,800000.])
+          def maps(i,j,c,s):
+              out=[]
+              for sign in (-1,1):
+                  T=np.eye(3)
+                  T[i,i]=T[j,j]=c/(c+s);T[i,j]=sign*s/(c+s);T[j,i]=-sign*s/(c+s)
+                  out.append(T)
+              return out
+          
+          def tilted(x,w,h,matrices):
+              # Averaging the two input transformations preserves all original material mirrors.
+              mats=[]
+              for t in matrices:
+                  n,a=B.operators(x@t.T,w@t.T,h)
+                  mats.append(a)
+              return n,[[.5*(A+B0) for A,B0 in zip(p,q)] for p,q in zip(*mats)]
+          
+          def held(x,w,h,cc,mm):
+              return .5*sum(action(x@t.T,w@t.T,h,cc) for t in mm)
+          
+          import inspect
+          # Keep the output direction in the physical tangent frame. The two input
+          # directions follow the affine change of coordinates of the scalar basis.
+          source=inspect.getsource(H.cubproject)
+          assert source.count('projected(H,E[sl])')==1
+          source=source.replace('def cubproject(x,E,c,n,h):','def joint_projection(x,E,c,n,h,physical):')
+          source=source.replace("projected(H,E[sl])","np.einsum('mis,msjk,maj,mbk->miab',physical[sl],H,E[sl],E[sl],optimize=True)")
+          exec(source,globals())
+          
+          def extra_bound(ww,du,tensor,d,h,v,split,ells):
+              global_bound=2*d+d*d/1.e9
+              out=[]
+              for sl,ell in zip((slice(0,split),slice(split,None)),ells):
+                  node=H.relative_net(ww[sl],du[sl]);theta=H.tangential_norm(tensor[sl])
+                  curvature=2*3.024*global_bound
+                  first=node+ell*(curvature+2*(1+d/1.e9)*h)
+                  second=node+ell*(curvature+2*(theta+d*h/1.e9))+ell**2*(v+3*3.024*h)
+                  out.append(min(global_bound,first,second))
+              return max(out)
+          
+          def audit(part):
+              dims=[(103,77,83,.183),(139,97,113,.367),(259,193,223,.233),(241,171,173,.683)]
+              gx,gy,gq=J.coords(*dims[2]);cut=len(gx)*len(gq);span=np.max(np.diff(gq))
+              ells=[.500001*1.56*np.hypot(np.max(np.diff(gx)),span),.500001*3.09*S.geom.R*np.hypot(np.max(np.diff(gy)),span)]
+              get=body(dims);zero=get(0.)
+              frozen=Path('fixed-initial.npz')
+              assert hashlib.sha256(frozen.read_bytes()).hexdigest()=='98f6fe1d4ce1840294f170416443c57e5d495f914e6acf78f20becff0ea682ec'
+              with np.load(frozen,allow_pickle=False) as f:
+                  words=[f['c%d'%i] for i in range(len(INITIAL))]
+              shifts=[];frames=[]
+              for x,w,r0 in zero:
+                  u=sum(action(x,w,h,c) for (h,_),c in zip(INITIAL,words))
+                  shifts.append(r0+B.lin(w,u)+F.packed(u)/1.e9)
+                  frames.append(cholesky(w+u/1.e9))
+              results=[]
+              for it,t in enumerate(AUDIT_TIMES):
+                  if it%10!=part:continue
+                  if t==0.:
+                      results.append(dict(t=0.,base=0.,guarded=[[0.]*len(LIMITS) for _ in TILTS],raw=[0.]*len(TILTS)))
+                      continue
+                  H.BUDGET=CAP.copy()
+                  state=get(t);xs=[s[0] for s in state]
+                  ww=[white_rows(s[1],L) for s,L in zip(state,frames)]
+                  rr=[white_gram(s[2]-d,L) for s,d,L in zip(state,shifts,frames)]
+                  x=np.concatenate(xs[:2]);w=np.concatenate(ww[:2]);r=np.concatenate(rr[:2])
+                  split=len(xs[0]);spent=np.zeros(3);rho=max(0.,1.-256.*t)**2
+                  df=np.zeros_like(w);dh=np.zeros_like(ww[-1])
+                  if rho:
+                      df=rho*sum(action(x,w,h,c) for (h,_),c in zip(INITIAL,words))
+                      dh=rho*sum(action(xs[-1],ww[-1],h,c) for (h,_),c in zip(INITIAL,words))
+                  for h,share in POSITIVE:
+                      n,A=B.operators(x,w,h)
+                      target=r+B.lin(w,df)+F.packed(df)/1.e9
+                      cc,added,_=D.update(t,A,n,h,share,w+df/1.e9,target,split,spent)
+                      spent+=B.budget(cc,n,h);df+=(1.-rho)*added;del A
+                      dh+=(1.-rho)*action(xs[-1],ww[-1],h,cc)
+                  assert np.all(spent<=CAP*(1.+1.e-11))
+                  def read(d):
+                      return F.all_size(rr[-1]+B.lin(ww[-1],d)+F.packed(d)/1.e9)
+                  start=spent.copy();base=read(dh);pre=dh.copy()
+                  H.BUDGET=WIDE.copy()
+                  raw=[];guarded=[];alphas=[];bounds=[];extra=np.zeros_like(ww[2])
+                  unit=H.frame(ww[2]);tensor=np.zeros((len(unit),2,2,2));third=0.
+                  for h,share,i,j,co,si in TILTS:
+                      mm=maps(i,j,co,si)
+                      n,A=tilted(x,w,h,mm)
+                      target=r+B.lin(w,df)+F.packed(df)/1.e9
+                      cc,added,_=D.update(t,A,n,h,share,w+df/1.e9,target,split,spent)
+                      spent+=B.budget(cc,n,h);df+=(1.-rho)*added;del A
+                      dh+=(1.-rho)*held(xs[-1],ww[-1],h,cc,mm)
+                      extra+=(1.-rho)*held(xs[2],ww[2],h,cc,mm)
+                      for tm in mm:
+                          tensor+=.5*(1.-rho)*joint_projection(xs[2]@tm.T,unit@tm.T,cc,n,h,unit)
+                      third+=(1.-rho)*H.cubthird(cc,n,h)
+                      d,hess=(1.-rho)*np.maximum(0.,spent-start)[1:]
+                      gb=extra_bound(ww[2],extra,tensor,d,hess,third,cut,ells)
+                      bounds.append([gb,d,hess,third])
+                      aa=[(limit-8.0001)/max(limit-8.0001,gb+(d*d+8*d)/1.e9) for limit in LIMITS]
+                      assert min(aa)>0. and max(aa)<=1.
+                      alphas.append(aa);guarded.append([read(pre+alpha*(dh-pre)) for alpha in aa]);raw.append(read(dh))
+                  assert np.all(spent<=WIDE*(1.+1.e-11))
+                  results.append(dict(t=float(t),base=base,raw=raw,guarded=guarded,alpha=alphas,limits=LIMITS,bounds=bounds,budget=spent.tolist()))
+                  print('GUARDED_OBLIQUE',float(t),base,raw,guarded,alphas,flush=True)
+              out=Path('guarded-oblique-%d.json'%part)
+              out.write_text(json.dumps(results,separators=(',',':'))+'\n')
+              print('GUARDED_RESULT',part,len(results),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':audit(int(sys.argv[1]))
+          ROTATE
+          python -u oblique.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2271-guarded-oblique-${{ matrix.part }}
+          path: ${{ runner.temp }}/guarded-oblique-${{ matrix.part }}.json
