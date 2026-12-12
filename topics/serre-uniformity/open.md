@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-a-small-conductor-relation-among-actual-rotation-signs-at-transition**](results/R2119-a-small-conductor-relation-among-actual-rotation-signs-at-transition.md) 已证明。非立方 VT=P^(2+o(1)) 迫所有实际商域生成的群中有非平凡二次字符的导子 P^o(1)，允许无界秩。用三循环乘积作正下界，仅对非主项求和。
+
+该字符可能是多个实际符号的乘积或爱森斯坦符号。需控制其支撑中的小权字段。 排除全部质量集中在三个字段及小导子单字段，继续压缩允许的符号分布。
+
 [**R2119-products-of-three-cycle-primes-in-every-logarithmic-interval-above-the-cubic-threshold**](results/R2119-products-of-three-cycle-primes-in-every-logarithmic-interval-above-the-cubic-threshold.md) 已证明。任意非立方 j 的三循环素数平方自由乘积，在 T²≤H^u 的每个固定窗 (H^u,H^v) 都有固定正倒数质量，可删多项式支撑。用极限支撑最小元上的圆周加法。
 
 未控制这些乘积的所有商域符号。大导子频率可用 Burgess，小导子频率仍可能改变目标符号。 对八面体正级数剔除全部大导子扭，强迫小导子二次关系。
