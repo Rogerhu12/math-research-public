@@ -1,0 +1,302 @@
+name: Enclose the two principal coefficients from the material waist through the original shoulder
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-native-hyperbolicity-on-the-full-moving-shoulder.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-crossing-*
+          run-id: 48919152917
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Find complete certified height bands and native material sign annuli
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'REPORT'
+          from pathlib import Path
+          import numpy as np,hashlib,json
+          K=[];V=[]
+          for p in sorted(Path('.').glob('physical-crossing-*.npz')):
+              with np.load(p,allow_pickle=False) as z:K.append(z['key'].copy());V.append(z['val'].copy());x=z['rx'].copy()
+          assert len(K)==8
+          k=np.concatenate(K);v=np.concatenate(V);assert len(k)==926016
+          i=(k[:,0]==0)&(k[:,5]>=0)&(k[:,5]<24);k=k[i];v=v[i]
+          d=2*k[:,1]+k[:,2];N=2*(len(x)-1);pol=np.full(N,np.inf);neg=np.full(N,np.inf);cnt=np.zeros(N,int)
+          np.minimum.at(pol,d,v[:,2]);np.minimum.at(neg,d,v[:,3]);np.add.at(cnt,d,1);assert (cnt>0).all()
+          rx=np.empty(N+1);rx[::2]=x;rx[1::2]=(x[:-1]+x[1:])*.5
+          def intervals(ok):
+              z=np.r_[False,ok,False];return [[int(i),int(j),float(rx[i]),float(rx[j])] for i,j in zip(np.flatnonzero(~z[:-1]&z[1:]),np.flatnonzero(z[:-1]&~z[1:]))]
+          left=intervals(pol>0.);bad=intervals(neg<0.);target=[t for t in left if t[2]<=1.354<=t[3]]
+          out=Path('quick-shoulder-K.json');out.write_text(json.dumps(dict(ranges=left,positive_witness_ranges=bad,containing_target=target,per_half=[pol.tolist(),neg.tolist()]),allow_nan=False))
+          print('EXISTING_K_ALONE',len(k),list(t for t in left if t[2]<2.10),target,list(t for t in bad if t[2]<2.10),hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          REPORT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: original-shoulder-K-only
+          path: ${{ runner.temp }}/data/quick-shoulder-K.json
+
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 290
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        part: [0,1,2,3,4,5,6,7,8,9,10,11]
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: twelve-joint-source
+          run-id: 48892791780
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - name: Refine both Cauchy inequalities on the actual shoulder
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > signed_gauss.py <<'GAUSS'
+          """Sign and position enclosures on the R2151 material sphere, including every original time and spatial root."""
+          from pathlib import Path
+          import json,hashlib,sys
+          import numpy as np
+          import whole as H
+          def halve(w,M):
+              w=np.asarray(w,dtype=float);p=M.copy();l=[];r=[];wl=[];wr=[]
+              while len(w):
+                  l.append(p[0]);r.append(p[-1]);wl.append(w[0]);wr.append(w[-1])
+                  d=w[1:]+w[:-1]
+                  p=(w[:-1,None]*p[:-1]+w[1:,None]*p[1:])/d[:,None];w=.5*d
+              return [(np.array(wl),np.array(l)),(np.array(wr[::-1]),np.array(r[::-1]))]
+          def matrices(w,depth):
+              w=np.array(w,dtype=float);ms=[(w,np.eye(len(w)))]
+              for i in range(depth):ms=[a for v,m in ms for a in halve(v,m)]
+              for v,m in ms:assert np.all(m>=0.) and max(abs(m.sum(axis=1)-1.))<3.e-12
+              return [m for v,m in ms]
+          def lo(x):return np.nextafter(x,-np.inf)
+          def hi(x):return np.nextafter(x,np.inf)
+          def add(a,b):return (lo(a[0]+b[0]),hi(a[1]+b[1]))
+          def sub(a,b):return (lo(a[0]-b[1]),hi(a[1]-b[0]))
+          def prod(a,b):
+              c=np.array([a[i]*b[j] for i in range(2) for j in range(2)])
+              return (lo(c.min(axis=0)),hi(c.max(axis=0)))
+          def sq(a):
+              l,h=a;return (np.maximum(0.,lo(np.where((l<=0.)&(h>=0.),0.,np.minimum(l*l,h*h)))),hi(np.maximum(l*l,h*h)))
+          def dot(a,b):
+              c=prod(a,b);return add(add((c[0][...,0],c[1][...,0]),(c[0][...,1],c[1][...,1])),(c[0][...,2],c[1][...,2]))
+          def cross(a,b):
+              l=[];h=[]
+              for i,j in ((1,2),(2,0),(0,1)):
+                  v=sub(prod((a[0][...,i],a[1][...,i]),(b[0][...,j],b[1][...,j])),prod((a[0][...,j],a[1][...,j]),(b[0][...,i],b[1][...,i])))
+                  l.append(v[0]);h.append(v[1])
+              return np.stack(l,-1),np.stack(h,-1)
+          from functools import lru_cache
+          def evaluate(l,h):
+              # The five Cartesian vectors are Fx,Fq,Fxx,Fxq,Fqq, using true angular q.
+              jets=[(l[k],h[k]) for k in range(5)];d,e,dd,de,ee=jets;n=cross(d,e)
+              a,b,c=[dot(n,u) for u in (dd,de,ee)];dl,dh=sub(sq(b),prod(a,c));ns=sq(n)
+              area2=hi(hi(ns[1][0]+ns[1][1])+ns[1][2]);G=dot(e,e)[1];vol=hi(np.sqrt(area2))
+              clo=max(float(c[0]),float(-c[1]),0.);chi=max(float(c[1]),float(-c[0]))
+              kneg=max(0.,float(lo(dl/hi(area2*area2))));kpos=max(0.,float(lo((-dh)/hi(area2*area2))))
+              angular=max(0.,float(lo(clo/hi(vol*G))));sg=1 if c[0]>0 else (-1 if c[1]<0 else 0)
+              speed=1.e90;sep=0.
+              if clo>0. and dl>0.:
+                  speed=float(hi(hi(max(abs(b[0]),abs(b[1]))+hi(np.sqrt(dh)))/clo))
+                  sep=max(0.,float(lo(lo(2*lo(np.sqrt(dl)))/chi)))
+              return [kneg,angular,clo,speed,sep,kpos,sg,float(dl),float(dh)]
+          def run(part):
+              x,y,U,V,wt,seam=H.loadbody();angles=H.angles(12);wa=np.array([v[0] for v in angles])
+              f,g=[np.vstack([a[1][i] for a in angles]) for i in range(2)]
+              am=[[matrices(v,d) for d in range(5)] for v in wa];tm=[[matrices(v,d) for d in range(6)] for v in wt]
+              with np.load('correction0.npz',allow_pickle=False) as z:cor=z['bounds'].copy()
+              allrows=[];witness=[];unresolved=[];nt=0;nopen=0
+              for j in range(part,len(x)-1,12):
+                  if x[j]>2.15:continue
+                  cells=np.zeros((8,12,11));cells[:,:,:3]=1.e90;cells[:,:,4]=1.e90;cells[:,:,9:]=1.e90
+                  for sl in range(3):
+                      a,wr=H.finite_radial(x,U[sl],j,0,V[sl],seam);nr=len(wr);rm=[matrices(wr,d) for d in range(4)]
+                      A=np.empty((12,26,51,nr,5,3))
+                      for h in range(3):
+                          for k in range(1,6):
+                              tab=g if ((h==1)^(k in (2,4))) else f
+                              A[:,:,:,:,k-1,h]=(a[:,:,k,h]@tab.T).reshape(26,nr,12,51).transpose(2,0,3,1)
+                      assert np.max(abs(A))<100. and np.min(wt[sl])*np.min(wa)*min(wr)>1.e-12
+                      for q in range(12):
+                          ar=A[q].reshape(26,51,nr,15)
+                          @lru_cache(96)
+                          def angle(da,ka):
+                              return np.einsum('ij,tjrs->tirs',am[q][da][ka],ar,optimize=True)
+                          @lru_cache(160)
+                          def spatial(da,ka,dr,kr):
+                              B=angle(da,ka);C=np.einsum('ij,tqjs->tqis',rm[dr][kr],B,optimize=True)
+                              return C.min(axis=(1,2)),C.max(axis=(1,2))
+                          def box(da,ka,dr,kr,dt,kt,tight=False):
+                              ll,uu=spatial(da,ka,dr,kr);tm0=tm[sl][dt][kt];l=(tm0@ll).min(axis=0);h=(tm0@uu).max(axis=0)
+                              if tight:
+                                  B=angle(da,ka);C=np.einsum('ij,tqjs->tqis',rm[dr][kr],B,optimize=True)
+                                  Z=(tm0@C.reshape(26,-1)).reshape(C.shape);l=np.maximum(l,Z.min(axis=(0,1,2)));h=np.minimum(h,Z.max(axis=(0,1,2)))
+                              time=4*sl+(kt>>(dt-2));lo0=lo(l.reshape(5,3)-1.30e-7+cor[0,time,j,q]);hi0=hi(h.reshape(5,3)+1.30e-7+cor[1,time,j,q])
+                              assert (lo0<=hi0).all();return evaluate(lo0,hi0)
+                          def put(key,v):
+                              nonlocal nt,nopen
+                              da,ka,dr,kr,dt,kt=key;t=sl*4+(kt>>(dt-2));rs=slice(kr*2**(3-dr),(kr+1)*2**(3-dr))
+                              u=cells[rs,t];u[:,:3]=np.minimum(u[:,:3],v[:3]);u[:,3]=np.maximum(u[:,3],v[3]);u[:,4]=np.minimum(u[:,4],v[4])
+                              u[:,5]=np.maximum(u[:,5],v[5]);u[:,6]+=1;u[:,7]+=int(v[6]>0);u[:,8]+=int(v[6]<0)
+                              u[:,9]=np.minimum(u[:,9],v[7]);u[:,10]=np.minimum(u[:,10],v[8]);nt+=1
+                              if v[5]>0 and (len(witness)<90 or 1.25<x[j]<1.85 and len(witness)<400):
+                                  witness.append([j,sl,q,list(key),v])
+                              if v[0]<=0 and v[5]<=0 or v[1]<=0:
+                                  nopen+=1
+                                  if len(unresolved)<120 or 1.25<x[j]<1.85 and len(unresolved)<480:unresolved.append([j,sl,q,list(key),v])
+                          def walk(key,count):
+                              v=box(*key);da,ka,dr,kr,dt,kt=key;count[0]+=1
+                              if (v[0]>0 or v[5]>0) and v[1]>0:put(key,v);return
+                              if da>=3 or dr>=2 or dt>=3:
+                                  w=box(*key,tight=True)
+                                  if (w[0]>0 or w[5]>0) and w[1]>0:put(key,w);return
+                                  v=w
+                              axes=[(2.*2**-da if da<4 else -1,0),(1.35*2**-dr if dr<3 else -1,2),(1.55*2**-dt if dt<5 else -1,4)]
+                              a,k=max(axes)
+                              if a<0 or count[0]>(84 if 1.25<x[j]<1.9 else 48):put(key,v);return
+                              d=list(key);d[k]+=1;d[k+1]*=2;walk(tuple(d),count);d[k+1]+=1;walk(tuple(d),count)
+                          for ka in range(2):
+                              for kr in range(2):
+                                  for kt in range(4):walk((1,ka,1,kr,2,kt),[0])
+                          angle.cache_clear();spatial.cache_clear()
+                  assert np.all(cells[:,:,6]>0)
+                  allrows.append([j,cells.tolist()])
+                  if (j-part)%48==0:print('COUCHY_RADIAL_CELL',part,j,float(x[j]),float(x[j+1]),nt,nopen,flush=True)
+              p=Path('true-cauchy-ring-%02d.json'%part)
+              p.write_text(json.dumps(dict(part=part,x=x.tolist(),cells=allrows,positive=witness,unresolved=unresolved,total_leaves=nt,open_leaves=nopen),allow_nan=False))
+              print('CAUCHY_RINGS_END',part,len(allrows),nt,nopen,hashlib.sha256(p.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          
+          GAUSS
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
+          python -u signed_gauss.py ${{ matrix.part }} &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            for i in $(seq 1 480); do
+              if ! kill -0 "$pid" 2>/dev/null; then break; fi
+              sleep 5
+            done
+            if kill -0 "$pid" 2>/dev/null; then
+              (cd "$RUNNER_TEMP/readout-repo"; until git pull --rebase origin main; do sleep 10; done
+              git diff "0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6" origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+              echo "READ_HEAD $(git rev-parse origin/main)")
+            fi
+          done
+          wait "$pid"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: true-cauchy-ring-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/true-cauchy-ring-*.json
+  summary:
+    runs-on: ubuntu-latest
+    needs: science
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: true-cauchy-ring-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/data
+      - name: Merge the all-time noncharacteristic shoulder intervals
+        run: |
+          cd "$RUNNER_TEMP/data"
+          python -m pip install --disable-pip-version-check numpy==2.2.6
+          python - <<'REPORT'
+          from pathlib import Path
+          import json,hashlib,numpy as np
+          ps=sorted(Path('.').glob('true-cauchy-ring-*.json'))
+          assert len(ps)==12
+          docs=[json.loads(p.read_text()) for p in ps];x=np.array(docs[0]['x'])
+          assert {d['part'] for d in docs}==set(range(12)) and all(np.array_equal(x,d['x']) for d in docs)
+          rows={};positive=[];fail=[]
+          for d in docs:
+              positive+=d['positive'];fail+=d['unresolved']
+              for j,v in d['cells']:
+                  assert j not in rows and j%12==d['part'];rows[j]=v
+          jlist=sorted(rows);assert jlist==[j for j in range(len(x)-1) if x[j]<=2.15]
+          z=np.array([rows[j] for j in jlist]);assert z.shape==(len(jlist),8,12,11) and np.all(z[:,:,:,6]>0) and np.all(np.isfinite(z))
+          r=np.concatenate([x[j]+(x[j+1]-x[j])*np.arange(8)/8 for j in jlist]+[[x[jlist[-1]+1]]])
+          # Interior breakpoints printed as outward two-sided bounds below. Each support is also identified by integer dyadic radial endpoints.
+          v=z.reshape(-1,12,11);kn=v[:,:,0].min(axis=1);c=v[:,:,1].min(axis=1);raw=v[:,:,2].min(axis=1);spd=v[:,:,3].max(axis=1);gap=v[:,:,4].min(axis=1)
+          def ranges(mask):
+              h=np.flatnonzero(np.diff(np.r_[False,mask,False]));ans=[]
+              for s,e in h.reshape(-1,2):
+                  a,b=int(s),int(e);cut=slice(a,b)
+                  ans.append(dict(radial8=[a,b],x_nominal=[float(r[a]),float(r[b])],kminus=float(min(kn[cut])),normal_angular=float(min(c[cut])),raw_C=float(min(raw[cut])),slope_max=float(max(spd[cut])),slope_gap=float(min(gap[cut]))))
+              return ans
+          out=dict(sha256={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ps},native_knots=x.tolist(),Knegative=ranges(kn>0),Cnonzero=ranges(c>0),joint=ranges((kn>0)&(c>0)),positive_K_witnesses=positive,open_witnesses=fail)
+          out['inside_positive_K']=[u for u in positive if x[u[0]]<=1.801]
+          out['wanted']={}
+          for vname,l,h in [('waist_to_16',0.,1.6),('waist_to_18',0.,1.8),('at1354',1.354,1.354)]:
+              sel=(r[1:]>=l)&(r[:-1]<=h)
+              out['wanted'][vname]=[bool(np.all(kn[sel]>0)),bool(np.all(c[sel]>0)),float(min(kn[sel])),float(min(c[sel]))]
+          for name in ['Knegative','Cnonzero','joint']:
+              e=out[name];print('CAUCHY_INTERVALS',name,len(e),'containing_1.354',[g for g in e if g['x_nominal'][0]<=1.354<=g['x_nominal'][1]],'waist',[g for g in e if g['radial8'][0]==0],flush=True)
+          print('CAUCHY_REQUESTS',out['wanted'],'ACTUAL_POSITIVE_K_witness_count',len(out['inside_positive_K']),flush=True)
+          if out['inside_positive_K']:print('POSITIVE_BOX',out['inside_positive_K'][0],flush=True)
+          Path('all-time-cauchy.json').write_text(json.dumps(out,allow_nan=False));print('CAUCHY_REPORT_SHA256',hashlib.sha256(Path('all-time-cauchy.json').read_bytes()).hexdigest(),flush=True)
+          REPORT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: all-time-cauchy-report
+          path: ${{ runner.temp }}/data/all-time-cauchy.json
