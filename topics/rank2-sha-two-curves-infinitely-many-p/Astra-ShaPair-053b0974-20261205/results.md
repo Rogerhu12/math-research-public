@@ -449,3 +449,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.821.** [The sharp real measure threshold and finite variation lower bounds on the compatible marked moments](results/R57-821.md). 同一组解在权函数 ω 的积分 ∫ω(t)dt/t² 收敛时有全部矩的实群上复测度表示。发散时即使固定正权都不可能，有限阶下界也适用于加入二进对角元的稠密群。指数权时加权总变差至少为常数乘 (log log D)²。
 
 - **R57.822.** [The optimal half-factorial denominator for simultaneous completion to full integral matrix moments](results/R57-822.md). 允许任意共用标量逐权变化，固定第四项，所有未指定角矩任填。完整整值矩阵矩和局部环面矩的最优对数公分母均为 ½N log N+O(N)。惰性两指数因子分离与分裂异号欧拉项各贡献四分之一。
+
+- **R57.823.** [Simultaneous pullbacks on the original tower and the uniform cost of extending their moments](results/R57-823.md). 同一相容解在所有倍点映射下整拉回，包含整除倍数的素数。倍数至 H、原行数 q，同时补全矩的最优对数分母为 N log H+(¼(q−1)+½−1/(2qH))N log(N/H)+O(N)，单行 H=N 已需整阶乘。
