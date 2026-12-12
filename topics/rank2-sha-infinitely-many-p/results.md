@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2387（A countably atomic genuine toric measure on a quotient of unbounded exponent with arbitrarily precise integral Selmer tails）**。$s_r<r-1$ 时构造无界指数辅助商，归一化真周期测度在有限支撑坐标子群上可数原子，系数 $r$ 进趋零。任给递增精度 $P_n,m_n$ 实现全群环逐次同余模 $r^{P_n}$，第 $N$ 项起的尾塔到精度 $m_N$ 为整 Selmer 诱导。[完整证明](results/R2387-a-countably-atomic-genuine-toric-measure-on-a-quotient-of-unbounded-exponent-with-arbitrarily-precise-integral-selmer-tails.md)。
+
 - **R2386（Small point representatives over the original ground field from the Arakelov slopes of the actual Selmer coverings）**。每个通常 $n$-Selmer 升由自身域上的实际非挠点代表全 $[n]$-Kummer，域度至多 $n^2$，高度 $O_E(\log n)$。原类恰阶 $n$ 时可取度 $n$、高度 $O_E(n\log n)$。单 CM 同源在 $K$ 上可取度至多 $n$ 与对数高度。加权 Minkowski 给虚根高度 $n\log(\mathrm{rd}\,L)/2+O(n)$。[完整证明](results/R2386-small-point-representatives-over-the-original-ground-field-from-the-arakelov-slopes-of-the-actual-selmer-coverings.md)。
 
 - **R2385（Exact division of the full usual primary Selmer group across every successful tame step）**。成功循环层上通常 $r^\infty$ Selmer 与整个 $r$ 主 Sha 的限制均单射，像恰为上层的 $r$ 倍，核限制满射。上层有限商将下层每个非零初等因子长度加一，再补一阶因子，总数恰为 $d-c$，$c$ 为下层 Selmer 余秩。密度一原素数处可从任一短辅助域的约化有限商的 $r$ 秩精确读原余秩。[完整证明](results/R2385-exact-division-of-the-full-usual-primary-selmer-group-across-every-successful-tame-step.md)。
