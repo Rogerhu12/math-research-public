@@ -151,6 +151,7 @@ if(require.main===module){
  const result=certifyHuTerminalHeight(geometry,1800,160,69);
  if(!(result.metric<.786e-6 && result.allOrderedFootRatioUpper<.881 &&
       result.arcWidth[0]>.0689978 && result.nuLower>.99805))throw Error('terminal strip certificate failed');
- if(!(1-1/(result.J[0]*result.J[0])>4.e-6))throw Error('flat comparison unresolved');
+ const flatError=geometry.sub(geometry.one,geometry.div(geometry.one,geometry.sq(result.J)));
+ if(!(flatError[0]>4.e-6))throw Error('flat comparison unresolved');
  console.log(JSON.stringify(result));
 }
