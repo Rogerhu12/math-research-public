@@ -464,3 +464,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:48:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真实五姿联调](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md) 第九层与共同靶同步变动，97万脚约1.78035–1.83270 ppm，原八层同脚下估2.42252。待全域与时隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接入八层与实靶联合投影。
 
 - 2026-12-12 19:19:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿统一十层失步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-denser-uniform-tenth-field-misses-the-high-sites-in-the-five-pose-update) 116万脚仍约1.78035–1.83270 ppm，训表第一步1.738而另表1.992，全拒。续高点散脚，真平均角盒加密。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接入真实九层和五姿转角加密。
+
+- 2026-12-12 19:25:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[中央亦放开后的五姿](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-all-three-independent-immersions-at-the-tenth-level) 训表1.575，另表1.969 ppm，未接步。已改从原八层四向延伸腰距，保真中面。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接原八层和连续截距步。
