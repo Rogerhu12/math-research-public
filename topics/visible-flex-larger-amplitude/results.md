@@ -48,3 +48,5 @@
 - [R2654](results/R2654-whole-sphere-continuous-time-bound-at-the-largest-b-interior-peak.md) 固定 B 的 R2642 最坏第 8 段，全材料、方向和连续时间相对谱误差严格小于 .35 ppm，纠正过采样末频。
 
 - [R2581](results/R2581-fixed-initial-cubic-latitudes-and-a-finite-full-clock-gram-test.md) 原物三次角切向场全时全域角误差小于 1.65e−16，余项可用固定分母的有限多项式检验。
+
+- [R2643](results/R2643-whole-sphere-cartesian-seam-test-and-quantitative-joining.md) 整个球面三角剖分的边匹配用切向、法向、余法曲率计价，有限网格统一 C²,¹ 下总价 ε 给真实全域 Gram 误差 O(ε^{4/15})。
