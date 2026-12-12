@@ -1,0 +1,73 @@
+{
+  "order": 64,
+  "coarse": 3,
+  "fine": 5,
+  "norm_order": 45,
+  "work_times": 9,
+  "work_order": 33,
+  "audit_times": 17,
+  "audit_order": 59,
+  "graph_cut": 1.2,
+  "min_length": 3.7,
+  "bin": 0.09,
+  "bin_extremes": 8,
+  "per_bin": 16,
+  "anchors": 220,
+  "third_neighbors": 4,
+  "weights": [
+    [
+      0.37,
+      0.34,
+      0.29
+    ],
+    [
+      0.35,
+      0.28,
+      0.37
+    ],
+    [
+      0.44,
+      0.38,
+      0.18
+    ],
+    [
+      0.45,
+      0.25,
+      0.3
+    ],
+    [
+      0.3,
+      0.44,
+      0.26
+    ],
+    [
+      0.25,
+      0.25,
+      0.5
+    ]
+  ],
+  "search_penalties": [
+    0.12,
+    0.35,
+    0.7,
+    1.6,
+    3.5
+  ],
+  "penalty": 0.45,
+  "short_per_penalty": 6,
+  "max_mismatch": 0.025,
+  "route_fractions": [
+    0.27,
+    0.5,
+    0.73
+  ],
+  "width": 0.88,
+  "steps": 6,
+  "num_focal": 72,
+  "focal_ceiling": 0.988,
+  "macro_reserve": 0.025,
+  "trust": 0.018,
+  "total": 0.085,
+  "label_steps": 6,
+  "label_trust": 0.027
+}
