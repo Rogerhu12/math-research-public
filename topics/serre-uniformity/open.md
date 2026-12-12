@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-common-field-for-all-one-mod-four-coefficients-at-the-quadratic-transition**](results/R2119-one-common-field-for-all-one-mod-four-coefficients-at-the-quadratic-transition.md) 已证明。对 r≡1 mod 4，W(g)≪(rV)^(1/4+ε) 对一切固定 K_r 的符号成立。非立方 VT≤P^(2+b) 时每个该类 r≥TP^c 且共享唯一商域。
+
+余下至少两个宏观字段只含 3 mod 4 系数，其二次 Hecke 因子的判别式损失需进一步消去。 结合三模四的二面体正级数与补符号探针，并推导多场限制。
+
 [**R2119-dihedral-positive-series-for-all-signs-over-a-three-mod-four-field**](results/R2119-dihedral-positive-series-for-all-signs-over-a-three-mod-four-field.md) 已证明。任意 j、r≡3 mod 4、K 为该实际商域时，任意固定 K 的符号 g 的负层积满足 W(g)²≪rV D_K^(−1/4)(rV)^ε。取射影旋转满二部角与两个有理因子。
 
 仍需校正 K 本身的负号，或消除辅助系数成本，并说明导子增长如何给出绝对异常素界。 将同一不等式和原三次探针合用，并利用小导子负号及共同 CM 约化。
