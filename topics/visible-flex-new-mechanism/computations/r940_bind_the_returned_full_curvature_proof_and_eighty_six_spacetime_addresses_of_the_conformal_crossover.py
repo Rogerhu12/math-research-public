@@ -1,0 +1,3 @@
+PARENT=48968820952
+ARCHIVE='09e66938976e454da1f22ce9c67b4462adcd2fed40436830a5fb50b1b953d50d'
+PARTIAL='curvature_mass_and_complete_material_strain_of_the_physical_crossover_with_its_frozen_conformal_metric.json'
