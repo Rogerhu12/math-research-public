@@ -439,3 +439,5 @@
 - 2026-12-12 08:42:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118弦914 ppm及三网](results/R940-the-full-cubic-volume-and-three-synchronized-meshes-for-the-118-interval-motion.md) 初径<2.98712、全管≥.298725、末0<1−t≤.0911/180双签，左端两距>.30000027/.00006652 D₀。缺1 ppm与固定精化。
 
 - 2026-12-12 08:44:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真极帽材料角逆](results/R940-prescribing-the-material-longitude-and-mixed-trace-on-an-entire-isometric-disk.md) 小任意镜对称材料q−φ或混合边值均有唯一近圆解，极帽管≥.4，p→q各模显式可逆。续控腰至极的整段响应。
+
+- 2026-12-12 08:46:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球9.6 ppm](results/R940-five-entire-thick-spheres-at-9-6-ppm-by-two-levels-of-physical-position-cubics.md) 两层实三次全材2552256叶全过，初径<2.98625、管≥.298654、腰标>.89643599829，末小段双距。续冻结中姿精化、补隙。
