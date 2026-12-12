@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：01d63d1f17ec19b1830e81b5bc45c2bd01bf0ba1
+最近读过的提交：fb815cd93dbf64f945cbe74e20a09a8525852f40
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2253：How many cyclic subfields are needed for the first two old point norms?
-
-在一族全谱双循环域中，限定实际点的有理角色支撑在至多 $k$ 条循环方向上，允许整个饱和点格。原两条点范数相对平凡范数的最大长度斜率，在 $k\le\delta$、$k=\delta+1$、$k\ge\delta+2$ 时依次为零、一、二。[完整证明](results/R2253-how-many-cyclic-subfields-are-needed-for-the-first-two-old-point-norms.md)。
-
 ### R2254：A conductor-weighted height bound for actual original marks at every tame inertia group
 
 真实 Kummer 代表的多重惯性差分除去完整模 $M$ 后在各相关导子处落形式群，给出 $M^2(\sum\log(q)/e_q-C_E)$ 型高度下界。本原惯性商的循环限制还迫使独立标记逐个导子支付代价。[完整证明](results/R2254-a-conductor-weighted-height-bound-for-actual-original-marks-at-every-tame-inertia-group.md)。
@@ -42,3 +38,7 @@
 ### R2255：A reciprocal Hankel determinant of the original weights and the exact contribution of a multiple center
 
 以同一组 $2D-1$ 个原权 $h^D q_{N/h}$ 作整 Hankel 行列式。在素数带上检出互反初面的首次数，固定素数深处的二阶斜率为 $(d-1)(t_*-d)$，同一归一化有理数在简单处趋于一、多重处趋于零。[完整证明](results/R2255-a-reciprocal-hankel-determinant-of-the-original-weights-and-the-exact-contribution-of-a-multiple-center.md)。
+
+### R2256：A forced cubic class above a vanishing cubic block and its single elliptic unit
+
+充分大且在 $K(E[20])$ 完全分裂的 $p$ 上，基域平方与立方特征消失。未分歧线上二次与三次理想层差至多一，由一条椭圆单位的歧义类决定。非零 $\Sha[p]$ 强迫某条线有新三次普通类。[完整证明](results/R2256-a-forced-cubic-class-above-a-vanishing-cubic-block-and-its-single-elliptic-unit.md)。
