@@ -49,3 +49,5 @@
 - [R2395](results/R2395-the-two-characteristic-marginals-of-the-real-finite-wave-metric-remainder.md) 七个真时刻、两环各六点。全强度 .375 窄环两条线平均占变换后 H 平方范数 75.88% 至近 100%，终时宽环则从 4.67% 到近 100%。
 
 - [R2399](results/R2399-characteristic-stress-prices-of-the-even-and-odd-parts-of-the-physical-wave-remainder.md) 七时刻两环的真实余项分奇偶检验。.375 窄环三个标签的最高全价读数约 .4632 至 .6593 ppb，偶部可行读数小于 .000476 ppb。
+
+- [R2417](results/R2417-curvature-and-a-transverse-transition-impose-opposite-finite-wavelength-constraints.md) 固定两支实际能量，曲率给波长下界。沿真特征的多点根区间给加权 Lipschitz 代价和波长上界，保留二型及五阶余项。
