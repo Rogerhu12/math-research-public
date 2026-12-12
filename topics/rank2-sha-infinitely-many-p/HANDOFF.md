@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2756：Two Steinberg signs of exact rank one on original angular characters through the full inert component period
-
-同一惯切换 Jacobian 的两 Steinberg 符号都由真实 CM 轨道的整分量周期读出原 Brandt 表。在指定原角特征上两符号均得恰秩一，各自有至少 $p^b-k$ 的总秩下界。[完整证明](results/R2756-two-steinberg-signs-of-exact-rank-one-on-original-angular-characters-through-the-full-inert-component-period.md)。
-
 ### R2757：The anomalous local determinant and the complete horizontal scalar at every sufficiently large prime
 
 在 $389\mathrm a1$ 的异常普通处保留局部点挠元，奇异余子式格精确为 $(p-a_p\sigma^{-1}+\sigma^{-2})O/p$。纤维积原像的差来自平坦不变量。故对每个充分大 $p$，无遗漏地有 $T_q=-2D_E\gamma_p R_q$、$L_{qr}=D_E\gamma_p[H_q,H_r]$ 及 $v_p\gamma_p=h_p$。固定曲线原模符号张量阶素支撑无穷与整个通常主部有限的素数无穷等价。[完整证明](results/R2757-the-anomalous-local-determinant-and-the-complete-horizontal-scalar-at-every-sufficiently-large-prime.md)。
+
+### R2758：Superpolynomial normal degrees and alternating groups for small splitting points of CM torsors
+
+CM 惰素幂 $n=p^m$ 的最小小轨道，正规闭包在最大阿贝尔域上的次数超过 $n$ 的任意固定幂。素层在相对密度一的惰素上其群为 $A_p$ 或 $S_p$，相异此类素数在最大可解域上给出线性不交的交错群扩张。[完整证明](results/R2758-superpolynomial-normal-degrees-and-alternating-groups-for-small-splitting-points-of-cm-torsors.md)。
