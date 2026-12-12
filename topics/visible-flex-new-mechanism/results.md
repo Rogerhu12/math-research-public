@@ -487,3 +487,5 @@
 - The rolling integer-shift torus now has the complete fixed-metric window \(165/512<E\le171/512\). A distinct Cartesian jet correction kept the full rolling tube on the three-world projection. [Bounds and physical update](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-complete-fixed-metric-window-for-the-integer-shift-world).
 
 - [Full focal margin on the revised screw film](results/R940-the-changed-screw-meridian-has-a-two-sided-focal-margin-through-every-pitch-including-the-turning-latitudes.md) — Both signs throughout the entire analytic extension for R=.87. 90926 rectangles, all decided, including the true double zeros of the curvature polynomial.
+
+- [Opposite centers along short geodesics of the revised screw film](results/R940-short-intrinsic-paths-on-the-complete-curvature-controlled-extension-separate-opposite-signed-ball-centers.md) — Verified full focal radius >.92 on 253078 rectangles. On any complete bounded-curvature extension, intrinsic distance ≤r suffices to separate both opposite ball-center pairs of radius R≤r.

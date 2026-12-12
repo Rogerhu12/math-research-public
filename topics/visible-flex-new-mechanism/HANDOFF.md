@@ -40,6 +40,8 @@ The changed screw family with initial pitch −.245 and final 1.557 has common m
 
 [Full focal certificate](results/R940-the-changed-screw-meridian-has-a-two-sided-focal-margin-through-every-pitch-including-the-turning-latitudes.md) at R=.87 on the complete extension, 90926 real material–pitch rectangles, zero unresolved. Nonlocal balls remain.
 
+The complete extension now has strict focal radius >.92 and [both signs of center separation at intrinsic distance ≤.92](results/R940-short-intrinsic-paths-on-the-complete-curvature-controlled-extension-separate-opposite-signed-ball-centers.md).
+
 ## D cap　Bour 环面的共同度量
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773D₀。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
