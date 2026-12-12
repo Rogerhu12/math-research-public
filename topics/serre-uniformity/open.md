@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-integral-adelic-index-and-the-forced-ternary-row**](results/R2119-the-integral-adelic-index-and-the-forced-ternary-row.md) 已证明。整 j 的充分大异常曲线满足 [GL₂(Ẑ):G]=cPφ(P)，2≤c≤84。若 j 为立方，则 c 只能为 12、36、48，特别包括有异常素数 s>37 且 s≡1 mod3 的情形。这里 P 是全部大于 37 的非满素数按实际深度组成的乘积。
+
+该表留下最小指数以及 P=p 的可能性。非整分支仍有正亏格小层和多尖点，必须用原曲线额外条件控制。 对八层非裂标记给出显式分母幂与分歧素数限制，并研究能否应用统一的整数方程方法。
+
 [**R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors**](results/R2119-the-exact-adelic-index-up-to-a-finite-list-of-small-factors.md) 已证明。若非 CM 原曲线有一枚充分大非满素数，P 是所有大于 37 的非满素数按实际非裂深度组成的乘积，则完整 adelic 指数等于 c Pφ(P)，其中 2≤c≤504。给出必要的有限小因子表及全部大素局部像。每个大异常素数的局部像恰为达到的正规化子层的全逆像。
 
 整个问题中仍可有单个 p、P=p 的指数增长。局部分类将其精确化，尚未给出 P 的绝对上界。 把整点的 Siegel 限制加入指数分类，并研究分母支撑及单塔高阶角积分。
