@@ -1,5 +1,5 @@
 """Optimize two C2 material diffeomorphisms of the 9.6 ppm objects with the middle surface held fixed."""
-import json,sys
+import json,sys,hashlib
 from pathlib import Path
 import numpy as np
 from numba import njit
@@ -112,15 +112,43 @@ def freeze(tab,k,q):
 def main():
     c=json.loads(Path(sys.argv[1]).read_text());root=Path(sys.argv[2]);out=Path(sys.argv[3]);out.mkdir(parents=True,exist_ok=True)
     cfg=json.loads((root/'actual-fixed-nine-ppm-input.json').read_text());model=near.coefficients(root,cfg)
-    old=np.load(next(root.rglob('fixed-middle-0-*-registered-geodesics.npz')))
-    audit_vertices=old['vertices'];rad,az=c['material_grid']
+    fan_members=sorted(root.rglob('fixed-middle-*-1440-64-registered-geodesics.npz'))
+    if len(fan_members)!=2:raise ValueError('both finest true fan records are required')
+    old=np.load(fan_members[0]);audit_vertices=old['vertices'];rad,az=c['material_grid']
     train=np.vstack([sites(*c['fit_grid'],.373),audit_vertices]);check=sites(*c['audit_grid'],.713)
     K=maps(train,rad,az);A=maps(check,rad,az)
     center,k=near.tabulate(model,2,c['physical_panels']);target=freeze(center,k,train);other=freeze(center,k,check);del center
     record=[];states=[]
+    from scipy.optimize import root as solve
+    def arc_velocities(tab,k):
+        nodes,weights=np.polynomial.legendre.leggauss(20)
+        radial=((k[1:]+k[:-1])[:,None]+np.diff(k)[:,None]*nodes)/2
+        wu=(np.diff(k)[:,None]*weights/2).ravel()
+        h=np.pi/(2*(tab.shape[1]-1));phi=h*(np.arange(tab.shape[1]-1)[:,None]+(nodes+1)/2)
+        wa=np.tile(h*weights/2,tab.shape[1]-1)
+        return [(jets(tab,k,np.column_stack((radial.ravel(),np.full(radial.size,side))))[:,1],wu) for side in (0.,np.pi/2)]+[(jets(tab,k,np.column_stack((np.zeros(phi.size),phi.ravel())))[:,2],wa)]
+    def three_lengths(data,x):
+        result=[];rows=[]
+        for d,w in data:
+            V=d*np.exp(x)[None,:];speed=np.linalg.norm(V,axis=1);length=w@speed
+            rows.append((w[:,None]*V**2/speed[:,None]).sum(axis=0)/length)
+            result.append(length)
+        return np.array(result),np.array(rows)
+    center,k=near.tabulate(model,2,c['physical_panels'])
+    want=three_lengths(arc_velocities(center,k),np.zeros(3))[0];del center
     for pose in (0,1):
         surface,k=near.tabulate(model,pose,c['physical_panels']);sizes=[b[0].shape[1] for b in K];z=np.zeros(sum(sizes));bank=[set(),set()]
-        face=np.load(next(root.rglob(f'fixed-middle-{pose}-*-registered-geodesics.npz')))
+        curve=arc_velocities(surface,k)
+        def equation(x):
+            v,j=three_lengths(curve,x)
+            return np.log(v/want),j
+        fit=solve(equation,np.zeros(3),jac=True)
+        error=abs(equation(fit.x)[0]).max()
+        if not (error<2e-14 and abs(fit.x).max()<5e-5):raise ValueError('three physical arc roots did not close')
+        raw_baseline=geometry(surface,k,check,z,A)[0]
+        raw_spectrum=spectrum(raw_baseline,*other)[0]
+        surface*=np.exp(fit.x)[None,None,None,:,None]
+        face=np.load(fan_members[pose])
         raw=face[f'shift_{pose}']*1e6;oldmap=maps(audit_vertices,rad,az)
         # Keep this independently fitted fan proposal as a line-search candidate against the *actual whole metric*.
         init=[]
@@ -139,7 +167,9 @@ def main():
             history.append(step)
         audit0=extrema(np.zeros_like(z),A,check,other);audit1=extrema(z,A,check,other)
         row=dict(pose=[0,9][pose],steps=history,initial=base.tolist(),working=extrema(z,K,train,target).tolist(),
-                 audit_before=audit0.tolist(),audit_after=audit1.tolist(),peak_coefficient=float(np.max(abs(z))))
+                 audit_before=audit0.tolist(),audit_after=audit1.tolist(),peak_coefficient=float(np.max(abs(z))),
+                 raw_unsized_audit=[float(-raw_spectrum[:,0].min()),float(raw_spectrum[:,1].max())],
+                 physical_log_scales=fit.x.tolist(),three_arcs_residual=float(error),central_arcs=want.tolist())
         print('FROZEN CENTRAL METRIC AND GLOBALLY POSITIVE ACTUAL MATERIAL MAP',json.dumps(row),flush=True)
         record.append(row);states.append(z)
         np.savez_compressed(out/'positive-whole-material-maps-and-fixed-middle-reference.npz',coeff=states,
