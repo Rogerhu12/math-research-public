@@ -489,3 +489,5 @@
 - [Full focal margin on the revised screw film](results/R940-the-changed-screw-meridian-has-a-two-sided-focal-margin-through-every-pitch-including-the-turning-latitudes.md) — Both signs throughout the entire analytic extension for R=.87. 90926 rectangles, all decided, including the true double zeros of the curvature polynomial.
 
 - [Opposite centers along short geodesics of the revised screw film](results/R940-short-intrinsic-paths-on-the-complete-curvature-controlled-extension-separate-opposite-signed-ball-centers.md) — Verified full focal radius >.92 on 253078 rectangles. On any complete bounded-curvature extension, intrinsic distance ≤r suffices to separate both opposite ball-center pairs of radius R≤r.
+
+- R940 已证明 [同靶五姿九层全域](results/R940-ninth-level-five-entire-embeddings-strictly-below-2-648-ppm-on-the-unchanged-middle.md) 2.53768621<E₉<2.648<2.65885097<E₈ ppm，管≥.298654。原标任靶>1.26884，续改真物和时隙。

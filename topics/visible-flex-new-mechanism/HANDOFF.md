@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4288dcdd23660e0e36ce452e63b5193da431cd80。
+最近已读公开根与本题 README 的提交：99721f03d89591c71ff3dd6b2fb46820bf52b269。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　整盘真实共同度量
 
-[同靶五姿第九层](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#ninth-field-on-the-same-central-metric-as-the-eight-certified-levels) 176万脚2.66406→2.53769 ppm、焦<.99527；查全域是否真降过八层下界2.65885。
+[同靶五姿九层全域](results/R940-ninth-level-five-entire-embeddings-strictly-below-2-648-ppm-on-the-unchanged-middle.md) 2.53768621<E₉<2.648<2.65885097<E₈ ppm，管≥.298654。原标任靶>1.26884，续改真物和时隙。
 
 [五姿散脚极喷已修源](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#restoring-the-polar-basis-in-the-scattered-five-pose-test) 角格并集误覆径节点，旧试在入步前中断。九层约1.78–1.84 ppm仍为抽样，续原位重算。
 
