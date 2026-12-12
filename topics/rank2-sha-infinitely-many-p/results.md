@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2401（The genuine initial toric polynomial is the Selmer obstruction determinant on all deep split supports）**。密度一原素数，正则支撑中所有辅助满足 $r^2\mid t-1$ 时，实际归一环类元的 $s$ 次初形恰为通常 Selmer 一阶交替障碍矩阵的行列式乘同一非零常数，$s=\dim\operatorname{Sel}_r(E/\mathbf Q)$。任意正则支撑上均有一次 Pfaffian 因子。非零方向的精确比例和初形的全部平移不变量由此确定。[完整证明](results/R2401-the-genuine-initial-toric-polynomial-is-the-selmer-obstruction-determinant-on-all-deep-split-supports.md)。
+
 - **R2400（Minimum-discriminant CM fields attain the sharp universal splitting distance and the usual corank is its Hausdorff dimension doubled）**。最小判别式域共祖 $b$、深 $m$ 的分解型差异密度 $2p^{1-2b}(1-p^{-3(m-b)})/(p^3-1)$。同父值 $2/p^{2m}$ 达到同次数域的严格普适最小值。永久路径的分解差异超距空间的 Hausdorff 维数恰为原通常余秩的一半。[完整证明](results/R2400-minimum-discriminant-cm-fields-attain-the-sharp-universal-splitting-distance-and-the-usual-corank-is-its-hausdorff-dimension-doubled.md)。
 
 - **R2399（What the cyclic subfields see inside the composite of independent optimal tame extensions）**。全部非零线均最优的 $b$ 维合成域，原曲线离散 Selmer 相对长度恰为 $s(r^b-1)/(r-1)-bc$，循环子域像为 $\operatorname{span}(\ell\otimes U^{\perp D_\ell})$。$k=s/2$ 维有限域迹铅笔可达可见维数 $ks-c$（$s>c$）或零（$s=c$）。[完整证明](results/R2399-what-the-cyclic-subfields-see-inside-the-composite-of-independent-optimal-tame-extensions.md)。
