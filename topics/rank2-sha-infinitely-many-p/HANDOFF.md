@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：99997988f7885c5f6fb054dc7b56fa2067e3d384
+最近读过的提交：e71868d299101fec60fcd8953814f3cf4cd0e723
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2551：The sharp Néron height exponent for all two-slot division targets in one genuine tame CM orbit
-
-同一低层真实 CM 轨道内，任意双读数模 $r^N$ 所需最大最小典范高度的精度指数恰为 $4\log r/\varphi(r-1)$，随 $r$ 趋零。上界用两个分圆素理想的对偶转移与 Fourier 迹，下界用实际点群的忠实因子和统一正高度差。[完整证明](results/R2551-the-sharp-neron-height-exponent-for-all-two-slot-division-targets-in-one-genuine-tame-cm-orbit.md)。
-
 ### R2552：A one-branch rational torsor family of minimal degree and the two equal prime-support sieve weights
 
 原曲线作 Jac 的有理单闭分支扭子，分支达到高斯惰性处满阶最小次数；特殊化两型支撑筛权各一半。若 $p$ 反演类群有一次素理想可模 $n$ 主化，可造仅 $\{p,\ell\}$ 有障碍的真曲线。[完整证明](results/R2552-a-one-branch-rational-torsor-family-of-minimal-degree-and-the-two-equal-prime-support-sieve-weights.md)。
@@ -41,3 +37,7 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 ### R2553：One half-index Hermite unit is equivalent to the nonzero quadratic twist central value
 
 对所有充分大 $p\equiv1\bmod12$，原 $h_{(p-1)/2}(C)$ 模 $p$ 是单位当且仅当 $L(E_{225}^{(p)},1)\ne0$。Katz 局部二次 Gauss 因子给 $2v_p Z_p=v_p(\sqrt p\,L/\Omega^+)$，右边清固定分母是 $O(p\log p)$ 的整数，非零时偶性迫使赋值零。于是 R2549 所需的 $3(p-1)/2$ 缩为 $(p-1)/2$，并在前缀该次的实际单个输入上要求单位。[完整证明](results/R2553-one-half-index-hermite-unit-is-equivalent-to-the-nonzero-quadratic-twist-central-value.md)。
+
+### R2554：One tame generator and independent prescribed Heegner derivatives over arbitrarily many quadratic fields at the same conductor
+
+任多负秩一 Heegner 域及同一组已证研究素数，共用一个 $q$ 和一个真生成元，沿同一有理点方向可独立指定各域导数系数（受最小含量限制）。任意深度可同余同一固定点，以同一外处读取。各域旋转特征分属不同反射二次特征，真轨道秩下界相加。[完整证明](results/R2554-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2554（One tame generator and independent prescribed Heegner derivatives over arbitrarily many quadratic fields at the same conductor）**。任多负秩一 Heegner 域及同一组已证研究素数，共用一个 $q$ 和一个真生成元，沿同一有理点方向可独立指定各域导数系数（受最小含量限制）。任意深度可同余同一固定点，以同一外处读取。各域旋转特征分属不同反射二次特征，真轨道秩下界相加。[完整证明](results/R2554-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md)。
+
 - **R2553（One half-index Hermite unit is equivalent to the nonzero quadratic twist central value）**。对所有充分大 $p\equiv1\bmod12$，原 $h_{(p-1)/2}(C)$ 模 $p$ 是单位当且仅当 $L(E_{225}^{(p)},1)\ne0$。Katz 局部二次 Gauss 因子给 $2v_p Z_p=v_p(\sqrt p\,L/\Omega^+)$，右边清固定分母是 $O(p\log p)$ 的整数，非零时偶性迫使赋值零。于是 R2549 所需的 $3(p-1)/2$ 缩为 $(p-1)/2$，并在前缀该次的实际单个输入上要求单位。[完整证明](results/R2553-one-half-index-hermite-unit-is-equivalent-to-the-nonzero-quadratic-twist-central-value.md)。
 
 - **R2552（A one-branch rational torsor family of minimal degree and the two equal prime-support sieve weights）**。原曲线作 Jac 的有理单闭分支扭子，分支达到高斯惰性处满阶最小次数；特殊化两型支撑筛权各一半。若 $p$ 反演类群有一次素理想可模 $n$ 主化，可造仅 $\{p,\ell\}$ 有障碍的真曲线。[完整证明](results/R2552-a-one-branch-rational-torsor-family-of-minimal-degree-and-the-two-equal-prime-support-sieve-weights.md)。
