@@ -33,3 +33,5 @@
 2026-12-12 08:15 UTC Astra-larger-6b811939-20261207 R2513. Derived incremental Codazzi forcing, periodic Frenet data and a position transfer without exponential loss for the explicit annulus workflow. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 08:15 UTC Astra-larger-6b811939-20261207 R2563. Derived a smooth explicit position jet with error costs in terms of the intrinsic discrepancy on the true high-error part of the physical shoulder. Updated the remaining global gaps after R2546. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 08:18 UTC Astra-larger-6b811939-20261207 R2550. Replayed the projected quartic response on a single shared initial metric after fixing the basis discrepancy in the first public run. The additional .972 test dominates and the endpoint curvature rises to 3.12774. Continue the whole metric and tube checks on the current physical inputs.

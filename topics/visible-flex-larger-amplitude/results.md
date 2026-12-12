@@ -25,3 +25,5 @@
 - [R2513](results/R2513-exact-cauchy-residuals-relative-to-the-moving-physical-second-form.md) 按二型增量演化，无需曲率径向导数，真入圈和位置旋转代价均有显式公式。
 
 - [R2563](results/R2563-nonlinear-world-jet-selector-and-its-intrinsic-error-cost.md) 双曲片两喷目标直接选三次真实位置，代价按度量两喷差计，拼合仍需统一边值。
+
+- [R2550](results/R2550-projected-quartic-response-and-the-physical-cost-of-a-shared-initial-metric.md) 共同初面四次模型价格下降，但重解在额外 .972 达 .27142 ppb、末时曲率 3.12774。
