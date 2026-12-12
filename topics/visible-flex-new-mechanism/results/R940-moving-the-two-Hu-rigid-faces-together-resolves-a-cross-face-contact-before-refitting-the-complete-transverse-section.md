@@ -1,0 +1,46 @@
+# The transverse gap between two exact Hu faces constrains their shared rigid placement
+
+The unchanged near and far faces of the first widened Hu elbow already violate the radius requirement. Moving the far face gives a new complete transverse section on the full longitudinal strip. Both transition bands now need their own curvature correction.
+
+## A shared translation tested from intrinsic and extrinsic data
+
+Use the [exact open screw patch](./R940-the-positive-side-of-the-Hu-elbow-has-an-exact-variable-pitch-immersion-and-a-single-normal-tube-across-both-parabolic-meridians.md) on the far face and the evolving cylindrical patch on the near one. The material coordinates are longitudinal arclength `s∈[−.4,.4]` and the original closed meridian arclength `v`. The target metric is `J(v)² ds²+dv²`. Both rigid faces have that metric. Rotate the far face about the second world axis and add the single translation `h e₂`. All stations and both feet share this same translation.
+
+A positive-going geodesic across one transition has conserved `J² ds/dl=P`. For a pair of endpoint material stations solve for its longitudinal displacement by integrating `P/(J√(J²−P²))` in `v`. The length integral has integrand `J/√(J²−P²)`. This fixes both tangent directions `T₀,T₁` using the actual oriented endpoint derivatives. Any exact realization with reach at least `R=.270259` must satisfy, for every unit spatial direction `e`,
+
+\[
+ e\cdot(X_1-X_0+h e_2)\le
+ \int_0^L\cos\max\{0,\angle(e,T_0)-l/R,\angle(e,T_1)-(L-l)/R\}\,dl .
+\]
+
+The speed is one and the spatial acceleration of a material geodesic is bounded by the normal curvature. The endpoint tangents must themselves have spherical distance at most `L/R`. Before any transition is filled, the two ordered normal feet on each pair of rigid faces also require
+
+\[
+ |d+h e_2|^2\;\ge\;2R\,|N\cdot(d+h e_2)|.
+\]
+
+Each covector gives a half-line and each foot excludes at most two open intervals on the same translation axis. Their finite intersection uses the actual circles and open screw jets. [Reproducible window calculation](../scripts/r940_intersect_geodesic_endpoint_tangent_windows_and_both_oriented_far_feet_for_one_Hu_elbow_pose.js)
+
+For a first trial the immutable far band began after 91% of each curved meridian. Its terminal pitch and yaw were both .12. When the shift was zero, a rigid near/far ordered pair had ordinary contact ratio above 1.4559. Later full-strip changes of the transition alone cannot repair that pair. After seven physical Cartesian corrections, degree elevation, and two further fits of the oriented principal rates, one actual full-time candidate still showed a peak contact ratio of 1.46168, a focal ratio of 1.26402 and metric error .43178 on an independent mesh. This measurement used eleven times, thirteen longitudinal stations, 129 periodic meridian stations and 30,917,172 ordered noncoincident pairs.
+
+A second physical movie keeps a thinner but positive-width curved part on each side of the far straight face, starting after 97% of the curved meridian. Its pitch, yaw and translation are
+
+\[
+ p=.55t,\qquad \gamma=-.3t,\qquad h=-.27t-.09\sin(\pi t).
+\]
+
+With thirteen stations on each boundary, 196 support directions and sixteen sampled far meridians, the surviving translation intervals at the five times are as follows. Endpoints below are rounded values from numerical quadrature, not certified enclosures.
+
+| time | lower | upper | installed |
+|---|---:|---:|---:|
+| 0 | −.32649 | .02692 | 0 |
+| .25 | −.34613 | −.09190 | −.13114 |
+| .50 | −.35219 | −.20098 | −.225 |
+| .75 | −.36319 | −.25255 | −.26614 |
+| 1 | −.32003 | −.21808 | −.27 |
+
+## Physical return across both transitions
+
+The near seed sweeps the actual original meridian along the longitudinal cylinder with curvature `(1−t)k`. The far formula is extended separately along each open ramp and rotated and translated as above. Across the ramp the position interpolates these two actual spatial maps with `q³(10−15q+6q²)`, where `q` is the local material fraction. Its first two derivatives vanish at both seam endpoints. To this position add a vector-valued Bernstein polynomial, with its first and last three meridian control rows zero. The lower ramp receives the reflected field at `−s`. This gives a literal spatially C² periodic meridian for every time and the original field at zero. It fixes each face and its full two-jet throughout the motion. The surfaces have two longitudinal boundary circles; no exterior capping is implicit.
+
+The first correction on this new geometry uses degree seven longitudinally and thirteen transversely, with all three world components free. At the terminal pose it reduced the sampled spectral defect from 1.55 to .233, though the separate focal audit still gave 2.36. With the correction ramped over the actual movie, the same independent full-strip window gave .35258 for the three-Gram error, 2.45427 for the focal ratio and 2.24850 for the ordered contacts. The worst contact this time is within the lower transition near the near face, so internal two-jet freedom can move it. These finite errors remain above the required common-metric and reach windows. [Physical position, two-jet corrector and time audit](../scripts/r940_join_the_two_actual_Hu_elbow_faces_by_full_Cartesian_ramps_and_release_their_common_rigid_pose.js)
