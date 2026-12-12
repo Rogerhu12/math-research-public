@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2770：Sharp degrees above one fixed elliptic point through every level of a rational CM Selmer covering
-
-精确周期 $n=p^m$ 的原覆盖在每个 $t=p^a$ 低层都有目标点高至多 $(t/4)\log t+O(t)$，度恰 $t$。其上每个高层提升恰度 $n^2/t$。兼容塔可固定该点，所有次数达到源像次数下界，另有每个 $d=kn<n^2$ 的低高度构造。[完整证明](results/R2770-sharp-degrees-above-one-fixed-elliptic-point-through-every-level-of-a-rational-cm-selmer-covering.md)。
-
 ### R2771：An infinite triangular matrix of actual angular coefficients with every diagonal equal to the original coefficient
 
 在正密度研究素数上可同时用无穷多个强素数作行列，使真角系数阵下三角为零、主对角为 $c(t)$、上三角为 $-c(t)$，适用于事先给定的有限精度组。[完整证明](results/R2771-an-infinite-triangular-matrix-of-actual-angular-coefficients-with-every-diagonal-equal-to-the-original-coefficient.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2772：An empty-conductor Heegner class on the original curve and a lossless crossed finite-to-singular reciprocity law
 
 无角导子原 Heegner 转移给通常类 $b_\ell$，参考槽全零。任一符号模 $p$ 非零即原主部为零，反向则正密度切换素数使两符号均非零。[完整证明](results/R2772-an-empty-conductor-heegner-class-on-the-original-curve-and-a-lossless-crossed-finite-to-singular-reciprocity-law.md)。
+
+### R2773：One minimal-degree point of logarithmic height in the largest factor for many simultaneous split CM lifts
+
+任意多分裂素幂 $d_i=p_i^{a_i}$ 的单侧 CM 通常 lift，若各挠子阶恰 $d_i$，则同一非挠零迹点在恰 $\prod d_i$ 次域实现全部类，每对共轭差非挠。高度至多 $\frac12\log(\sum d_i^{1/2+1/(p_i-1)})+O_E(1)$，平方自由时和内可用 $\sum\sqrt{p_i}$。[完整证明](results/R2773-one-minimal-degree-point-of-logarithmic-height-in-the-largest-factor-for-many-simultaneous-split-cm-lifts.md)。
