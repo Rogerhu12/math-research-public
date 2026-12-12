@@ -418,3 +418,5 @@
 - R940 [十二个材料平移弦改变实际世界并定量缩小初径](results/R940-two-independently-shaped-physical-tori-keep-all-435-rolling-intervals-while-lowering-the-sampled-strain-on-one-conformal-metric.md#a-strictly-smaller-diameter-cap-for-a-physical-average-of-twelve-material-translations)。新435段闭环有414段承原物、21变段双足与焦全闭，双签>.30340035/.57204404D₀；同文给真谐坐标到试平标的显式线性位移界。
 
 - R940 已证明 [整时457](results/R940-a-closed-sphere-with-a-global-457-ppm-bound-on-108-cubic-time-spans.md) JT54全时空，D₀<2.98818、reach≥.298832，同刻两位移成立。原610靶，面积已排固定像达标，续改物理像。
+
+- R940 已证明 [T18的全时精确等面积厚球](results/R940-the-area-and-total-mean-curvature-on-649-physical-times-of-the-joint-cubic-sphere.md#a-complete-exactly-equal-area-thick-sphere-movie-from-one-sided-time-interpolation)以最高能量谐波非负性和18个全盘有向积分封全时面积增长。沿y镜铺10⁻⁶宽后逐时归一，真初径<2.988243、整管>.2988265，末态材料幅>.3002148D₀、无标距>1.86×10⁻⁷长度。单静靶<1220.002 ppm；原T18任重标则>14.5671159377 ppm。
