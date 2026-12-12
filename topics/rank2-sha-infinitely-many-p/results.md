@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2678（One silent prime prescribes the entire symmetric first lifting form and every faithful central valuation）**。固定秩二非 CM 曲线对每个大 $p$、任意深度 $n$ 与通常 $\operatorname{Sel}_p$ 上任意对称型，在正密度单一静默导子 $q$ 实现各阶迹核的首提升核为所定根基。非退化时全部忠实因子真实通常 $\Sha[p^\infty]=(\mathbf F_p)^s$、点无增长。密度一普通非异常 $p$ 上由 Kato 欧拉系整扭、旧顶点模 $\pi$ 乘数四、显式互反与 Poitou–Tate 给各非平凡 $p^i$ 阶中心值精确赋值 $s/\varphi(p^i)$。零秩 $p$-BSD 指数 $s$ 全在实际 $\Sha$，所有 Tamagawa 项为单位。[完整证明](results/R2678-one-silent-prime-prescribes-the-entire-symmetric-first-lifting-form-and-every-faithful-central-valuation.md)。
+
 - **R2677（The global square class three and a signed rational Gram root of the native Robert circulant）**。两固定曲线 $E_{225},E_{5625}$ 的每个普通野层，真实 Robert 自相关除以未稳定 Brandt 周期平方恒为 $3r_E^2$，$r_E$ 是固定有理数。用 $4p-a_p^2=3b_p^2$ 消去此平方类后，正谱矩阵有来自原整数轨道的显式有号有理 Gram 根。根的每项分母为 $p^{(n-2t)_+}$（固定整化后），Gram 每项为 $p^{(n-4t)_+}$，$t=v_p U'_p(0)$。[完整证明](results/R2677-the-global-square-class-three-and-a-signed-rational-gram-root-of-the-native-robert-circulant.md)。
 
 - **R2676（The complete companion Selmer group at a fully exceptional prime and the exact gluing of the two Heegner quotients）**。正密度新 $q$ 的 $B$ Frobenius 为 $1+p\bmod p^2$，旧点全标记。双半约化、局部范数与联合同源给出 $B(F')$ 整个通常主部为零，整点格分裂。真双源商本原与增广分支分别同余 $-\Theta,+\Theta$，分母障碍恰旧无平方理想模 $p$。深旧角轴全部原始与新非平凡混合角色有精确 $d/2$ 赋值与三项真非零。[完整证明](results/R2676-the-complete-companion-selmer-group-at-a-fully-exceptional-prime-and-the-exact-gluing-of-the-two-heegner-quotients.md)。
