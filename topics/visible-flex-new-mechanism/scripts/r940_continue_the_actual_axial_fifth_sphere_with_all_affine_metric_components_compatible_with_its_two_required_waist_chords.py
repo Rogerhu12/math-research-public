@@ -121,6 +121,7 @@ def run(world,first,middle,axis,grid,cylinder,contact,r,folder,times,score):
     obj['waist_bounds']=dict(initial=before.tolist(),terminal=after.tolist(),diameter_bound=Dcap,short=short,long=long,
                              certified_parent_slack_used=bool(slack is not None))
     obj['all_affine_terminal_floor']=separator.run(shape(1.,q),base,q,wa);save()
+    print('ANY TWO AFFINE FIFTH-SHAPES AND ANY COMMON METRIC',obj['all_affine_terminal_floor']['independently_free_initial_and_terminal_affines'].get('common_metric_error_floor'),flush=True)
     print('FIFTH SPECTRAL FLOOR WITHOUT ANY ENDPOINT CHORD CONDITIONS',
           obj['all_affine_terminal_floor']['all_affines_without_macro_constraints'].get('uniform_error_floor'),flush=True)
     print('THREE ACTUAL DIRECTIONS AND ALL TERMINAL AFFINE METRICS',obj['all_affine_terminal_floor'].get('uniform_error_floor'),
