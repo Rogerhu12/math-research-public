@@ -402,3 +402,5 @@
 - R940 已证明 [闭物内球初径](results/R940-even-the-centerline-jets-of-the-screw-at-zero-pitch-force-too-large-an-initial-closed-diameter.md) 零螺距原芯任窄仍迫reach/D₀<.099883，保指定外股<.09310。仅换回圈无效，须改旧芯或换初相。
 
 - [时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)。新物435段整管、17条复验，精确体积分开两个父及新旧物。
+
+- [A real compact inner-rolling body with a linked exterior cylinder throughout the revised screw motion](./results/R940-a-continuous-compact-inner-rolling-body-with-a-linked-exterior-cylinder-exists-throughout-the-revised-screw-motion.md) has initial diameter <8.654943 and an all-time linked passage of radius >.8718; 428 pitch intervals, 220 accepted leaves and zero unresolved. Its other exterior contacts and the free boundary metric remain open.

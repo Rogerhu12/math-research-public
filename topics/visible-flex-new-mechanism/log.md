@@ -414,3 +414,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 22:56 UTC B. [同一T18新物全时精确控四个积分量](results/R940-a-closed-thick-sphere-movie-holds-area-total-mean-curvature-and-both-vertical-mirror-perimeters-exactly.md)。55钟两条真实垂镜包围接36次重建，4096状态盒的唯一小平行根与三正插宽全过。初D<2.989587、R>.29921598，末双材幅>.8970684、体积差>.000329。另[截至1.555的真实螺带](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)整时两号焦及初相全双足已过，h=1.565五个真足已排闭补；C/D各独审。五量全时与完整共g仍缺。
 
 - 2026-12-12 21:58:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [闭物内球初径](results/R940-even-the-centerline-jets-of-the-screw-at-zero-pitch-force-too-large-an-initial-closed-diameter.md) 零螺距原芯任窄仍迫reach/D₀<.099883，保指定外股<.09310。仅换回圈无效，须改旧芯或换初相。
+
+- [A real compact inner-rolling body with a linked exterior cylinder throughout the revised screw motion](./results/R940-a-continuous-compact-inner-rolling-body-with-a-linked-exterior-cylinder-exists-throughout-the-revised-screw-motion.md) has initial diameter <8.654943 and an all-time linked passage of radius >.8718; 428 pitch intervals, 220 accepted leaves and zero unresolved. Its other exterior contacts and the free boundary metric remain open.
