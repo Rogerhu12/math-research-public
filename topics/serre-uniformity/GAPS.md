@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-a-swapped-even-theta-ratio-at-every-true-pole-and-at-infinity**](results/R2119-a-swapped-even-theta-ratio-at-every-true-pole-and-at-infinity.md) 已证明。交换自由轨道中最后两槽所得的偶 theta 比值在每个真极点都是单位。给定 E 的二挠环面直线时，四个匹配标记满足 v_q(R−1)=(n+1+l₁)(−v_q(j))/(2p)。无穷处高度至少 cp 时同样得到精确首项，允许短方向的模长不趋零。所有比值在原双切域内。
+
+须从不同深度的实际比值推出真正不同的潜在好约化支撑。还要区分其中的可分解约化与全分裂超椭圆约化。
+
 [**R2119-the-inertia-orbits-of-the-thirty-six-even-divisors**](results/R2119-the-inertia-orbits-of-the-thirty-six-even-divisors.md) 已证明。实际偶 theta 标记中 12 个稳定子平凡。整 j 时它们强制 (24+o(1))H 的总正质量只能来自 2、p、可分解纤维或在整个双切域全分裂的素数。另有 12 个同时排除 q>3 的 Cartan 分歧不可分解纤维。按六种标记写出分解群限制。上一条第四节统一为权八归一化，二进微分修正上界为 24。
 
 权重可落在相同素数的不同共轭位置。特别是可分解纤维的多个消失标记和高重数，仍可能承担要求的质量。全分裂条件不限制单个素数的重数。
