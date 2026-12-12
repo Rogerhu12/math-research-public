@@ -53,3 +53,5 @@
 - [R2202](results/R2202-one-affine-matrix-test-for-every-curvature-direction.md) gives a convex test for both Gram bounds, every normal curvature and the full tube near R2151. The lost curvature reserve is quadratic in the first and second derivative changes.
 
 - [R2120](results/R2120-a-value-tube-suffices-for-continuation-of-the-true-waist-cauchy-problem.md) proves that a separated characteristic value enclosure alone continues the actual smooth waist Cauchy solution. A weighted angular derivative cancels the apparent quadratic steepening, and an explicit residual inequality connects a trial field to the R2116 traction tolerance.
+
+- [R2223](results/R2223-three-genuine-time-refinements-of-spline-positions-on-the-same-complete-sphere.md) checks 9, 17, and 34 time nodes on 342 independent time probes of the fixed physical sphere. The peak is unchanged for the first pair, then falls to 1.539964880 ppb.
