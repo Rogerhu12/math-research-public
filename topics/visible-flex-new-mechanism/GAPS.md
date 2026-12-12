@@ -17,7 +17,7 @@
 
 [曲面面积与总均曲率的两个真实修正方向](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#two-real-shape-changes-control-total-area-and-integrated-mean-curvature-off-the-protected-neighborhood)可在保持三镜核心时精确实现足够小的整时双目标，导数来自真腰柱总转角与整球高斯–博内。另一件未插柱的真实118段三轴物，十二面荷细格把面积和总均曲率相对它自己初值的差收至约6.92/3.23 ppm，细格焦率3.36033已超目标半径的允许值，固定W两谱 .97872–1.03190。18个法向场分别作原弦内四次时间插值后，473钟独立重价的面积和总均曲误差为 .000091/.661 ppm，全谱 .99703949–1.00245764、归一焦峰 .993564。另54个法切场的加权更新未降独网全谱。全时管与完整共同谱待证。
 
-[沿三个镜面伸长](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#positive-separation-of-the-mirror-halves-preserves-the-entire-normal-tube)给可直接算的有限修正。每个非负半宽在镜处增加整柱/交点矩形，任意新增宽度都保全旧双侧法管。面积是三宽的二次式，总均曲率增量为各宽之和乘2π。对真实三弧周长可用单调二次根精确配两积分。237钟的正宽试验同时留下两个面积窗各约 .000010 的余量，实测初径2.98743474，同相标余约.0000954，要求的法管比原严界大 .00002252。精确两积分仍须整个时段的有向包络，初径上界、加厚法管和伸长镜弧的全张量须在同一新物支付。
+[全镜伸长与平行的五量正根](results/R940-a-physical-change-on-six-planar-vertices-and-twelve-cylindrical-edges-gives-a-common-flat-neighborhood-throughout-a-closed-thick-motion.md#one-square-root-matches-all-five-complete-sphere-quantities)同时保持三条镜线周长、面积和总均曲率。写四个一次量为 a，正文的常矩阵 B 给出 J=A−aᵀB⁻¹a；全电影 J 同号时，唯一正尺度 d=√(J₀/J)，另四个控制线性确定。须验证各宽非负、平行层和改后初径。实际初 J≈.31585340。单独正宽的237钟试验有面积窗各约 .000010，初径样本2.98743474、新需管比原严界高 .00002252。五量相同后，仍欠八面的完整共同度量。
 
 ## 正帽与跨型带如何接成整球
 
