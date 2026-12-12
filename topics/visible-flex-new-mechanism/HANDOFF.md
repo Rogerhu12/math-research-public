@@ -48,9 +48,9 @@
 
 ## C exact jet extension
 
-[第五球的局部凸弦与共同初张量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。局部非负弦半步的实际初张量变化 .20131820，独立三Gram .57032053，焦／普通／硬柱 1.07274958／1.05890784／1.01473131，角亏 .00260927。硬柱标与初直径上界保持。全方向两活切架法从该实物还原初面及全时系数。
+[第五球与可变初形](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。两切架全方向分离选第二个真实半步；其相对上一初形谱变化 .41789685，全三Gram .56975361，焦／普通／硬柱 1.07068239／1.05890784／1.01473131，角亏 .00260927。下步恢复同一半步，使用可达邻腰邻极的周期材料支撑真实弦，保初直径和硬端两喷。
 
-[双坡 Hu 新平行腿](results/R940-two-parallel-legged-Hu-cores-unroll-through-complete-isometric-planes-of-uniform-positive-reach-and-force-both-macro-distances.md)。整张材料平面沿全时严格共g、reach≥.31；升高后两刚签>.87476、像差>.231969，芯与硬侧的全部双测地延长检验已覆盖。旧圆芯的两标初切排共误≤.82093，原低腿摆位的软硬足排≤.34807。[完整闭球环境同伦](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)已有两实际全时闭嵌入、初径<2.70259、双签>.86918、像差>.231969；真子午足分别证曲率>2000/>5，必须换软环首二喷。并行保留由低腿旧全阵升阶的另一自由软环。
+[双坡 Hu 的平行腿](results/R940-two-parallel-legged-Hu-cores-unroll-through-complete-isometric-planes-of-uniform-positive-reach-and-force-both-macro-distances.md)有完整等距芯。提高摆位的3888参环末自由顶点比仍>1.0350、独立焦438488。[两个全闭嵌入同伦](results/R940-an-explicit-ambient-isotopy-closes-the-two-Hu-witness-disks-with-both-macroscopic-displacements-and-a-controlled-initial-diameter.md)初径<2.70259、双签>.86918、像差>.231969；真子午足曲率>2000或>5。欲过1ppm，负芯缘至硬圈任一初路须另绕>.13415235，曲率和共同径向弧长仍须同时补齐。
 
 ## D cap　Bour 环面的共同度量
 
