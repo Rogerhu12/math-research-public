@@ -20,6 +20,31 @@ def frame(model,t,n):
     orient=np.sign(np.einsum('ni,ni->n',np.cross(E[:,:,0],E[:,:,1]),n))
     N=np.cross(J[:,:,0],J[:,:,1])
     A=np.linalg.norm(N,axis=1)
+    # The old latitude clock's tabulated derivative can vanish at its exact chart poles.
+    # Differentiate its same complete position in an oriented Cartesian tangent plane there.
+    bad=(~np.isfinite(A)) | (A<1e-7) | (orient==0)
+    if bad.any():
+        ray=n[bad]
+        axis=np.eye(3)[np.argmin(abs(ray),axis=1)]
+        e=np.cross(axis,ray);e/=np.linalg.norm(e,axis=1)[:,None]
+        v=np.cross(ray,e)
+        jets=[]
+        for h in (6e-5,3e-5):
+            cols=[]
+            for tang in (e,v):
+                plus=disks.physical(model,t,np.cos(h)*ray+np.sin(h)*tang)[0]
+                minus=disks.physical(model,t,np.cos(h)*ray-np.sin(h)*tang)[0]
+                cols.append((plus-minus)/(2*h))
+            jets.append(np.stack(cols,axis=2))
+        discrepancy=np.max(abs(jets[1]-jets[0]))
+        if discrepancy>1e-4:
+            raise ValueError(('Cartesian polar position derivative did not resolve',t,discrepancy))
+        J[bad]=jets[1]
+        N[bad]=np.cross(J[bad,:,0],J[bad,:,1]);A[bad]=np.linalg.norm(N[bad],axis=1)
+        orient[bad]=1
+        print('ACTUAL CARTESIAN POLAR DIFFERENTIAL',t,np.sum(bad),discrepancy,np.min(A[bad]),flush=True)
+    if not np.all(A>1e-7):
+        raise ValueError(('singular physical area',t,float(np.min(A))))
     return X,J,N*(orient/A)[:,None],A
 
 
