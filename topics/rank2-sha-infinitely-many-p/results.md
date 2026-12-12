@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2287（The universal half-order bound for capitulation of the rank-one twist and its exact defect）**。任意全谱循环塔及 $1\le m<j$，负扭有限主部 $Z_m$ 的长度减去向上限制核长度的两倍至少为 $\delta m$，固定 $m$ 的全体塔上最小值恰为 $\delta m$。另有 $(\mathbf Z/p^m)^\delta$ 子商。无须指定三对角域，某层限制核阶平方等于全群阶，或某层指数小于 $p^m$，均等价于原主部有限。[完整证明](results/R2287-the-universal-half-order-bound-for-capitulation-of-the-rank-one-twist-and-its-exact-defect.md)。
+
 - **R2286（All elementary divisors and capitulation maps of the finite twist in the minimal cyclic towers）**。三对角域内每座循环塔的负扭整个有限主部为 $(\mathbf Z/p^m)^\delta\oplus\bigoplus_i(\mathbf Z/p^{\min(m,s_i)})^2$。在同一组坐标上给出所有限制与余限制。首层到顶层恰杀 $\#\{i:s_i<B\}$ 维，故有一座这种塔杀掉首层恰一半维数，当且仅当原通常主部有限。[完整证明](results/R2286-all-elementary-divisors-and-capitulation-maps-of-the-finite-twist-in-the-minimal-cyclic-towers.md)。
 
 - **R2285（Saturated adjacent denominators, strong exterior congruences and an optimal-depth filter on original weights）**。饱和真邻分母的外项由有限个真实 $D_d$ 控制，混合增量落到同符号强射线。$\log L\sim m\log m$ 可排除直至 $\exp((\log m)^2)$ 的外部好素数。用渐近最小正权的真三点比可完全滤出目标最大公因数，截断光滑分母的对数极限为二减去单零处权重。[完整证明](results/R2285-saturated-adjacent-denominators-strong-exterior-congruences-and-an-optimal-depth-filter-on-original-weights.md)。
