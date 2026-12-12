@@ -21,3 +21,5 @@
 - [R2662](results/R2662-whole-sphere-control-through-the-second-interior-peak.md) R2642 的第 13 段在全球面所有实际时刻和方向小于 .122 ppm，两个原高峰全段均过 1 ppm 检查。
 
 - [R2623](results/R2623-joint-cartesian-matching-of-three-nonlinear-cauchy-patches-of-the-actual-r2151-shoulder.md) 同一肩环三条发展带用完整物面三 Gram 共同拟合，仍须降低外带回接费用。
+
+- [R2631](results/R2631-four-proper-rigid-alignments-and-the-actual-cost-of-matching-physical-tangent-traces.md) 六钟四圈有向刚体旋转均减切向差，实际整带最大值仍未降到原带以下。
