@@ -1,0 +1,10 @@
+{
+  "times": 7,
+  "order": 64,
+  "latitude_nodes": 145,
+  "azimuth_nodes": 192,
+  "chunk": 4096,
+  "interval_nodes": 24,
+  "level": 3,
+  "fd": 0.000002
+}
