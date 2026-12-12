@@ -439,3 +439,5 @@
 - 2026-12-12 11:18:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。
 
 - 2026-12-12 11:20:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 [118实转角全域](results/R940-the-118-interval-sphere-with-exact-angular-arclength-at-every-time-and-two-exact-polar-disks.md) 冻结原混合g，真腰整时速度和三Gram完全相同，5789998叶证1460 ppm、D₀<2.98712、管≥.298725、双距；双极盘亦可精确同g保管.29872。续腰带。 共享的 arclength-oval-direct-physical-positions.yml 接入腰速区间证。
+
+- 2026-12-12 11:26:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。 共享的 arclength-oval-direct-physical-positions.yml 接整腰转率及轴变化检验。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d45d1fc1e9ae199b1a91d933246b807cc60cefbf。
+最近已读公开根与本题 README 的提交：c7e837dd6376f4a82665e76f29954d90822d6ede。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [非圆单物保真腰差](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-nonround-position-with-the-actual-axis-gap-constrained-throughout) 真差.8969，独谱.04851→.04150，焦2.830→1.105仍失守，另需真动片。
 
-[整宽实带穿变号](results/R940-the-full-wide-exact-belt-continues-across-zero-into-a-positive-shoulder-with-varying-curvature.md) 原解析腰保全宽.425，精确过整零圈再入K=.18+.008cos(4s/C)，整管和双签不失。新增宽仅存在，余接极。
+[实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
 
 [十六隙实五次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#quintic-time-fields-at-the-same-seventeen-whole-spheres) 原十七姿同g，独网三次717.66→五次255.72 ppm，焦1.03009和1.00130两隙失守。续密时和三次全域。
 

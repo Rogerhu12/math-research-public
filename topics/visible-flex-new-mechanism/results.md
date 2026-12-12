@@ -381,3 +381,5 @@
 - R940 已证明 [118实弦不限有限步真降](results/R940-every-finite-polynomial-update-of-the-118-interval-motion-still-admits-a-strict-fixed-metric-improvement.md) 原19混合g冻结，腰原函数独立排任何有限多项式物改的面积峰，每步可严格降全域误并保管>.29872与两距。尚欠总降量。
 
 - R940 已证明 [118实转角全域](results/R940-the-118-interval-sphere-with-exact-angular-arclength-at-every-time-and-two-exact-polar-disks.md) 冻结原混合g，真腰整时速度和三Gram完全相同，5789998叶证1460 ppm、D₀<2.98712、管≥.298725、双距；双极盘亦可精确同g保管.29872。续腰带。
+
+- R940 已证明 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
