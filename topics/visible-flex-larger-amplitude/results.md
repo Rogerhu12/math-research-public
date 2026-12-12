@@ -53,3 +53,5 @@
 - [R2254](results/R2254-elimination-of-finite-stresses-on-star-shaped-elliptic-caps-with-transverse-parabolic-boundaries.md) 不要求整帽是单图。正支撑、内部 K>0、边界 K 简零且零方向横穿时，含抛物边界集中在内的任意有限平衡应力消失。
 
 - [R2361](results/R2361-central-projection-transfers-the-cap-stress-test-beyond-a-hemisphere.md) 正交单图的两张凸投影盘受 Gauss–Bonnet 限制。换用透视单图，真实应力变成正倍数，仍适用 R2353、2357，可覆盖曲率积分 3π 的球帽。
+
+- [R2258](results/R2258-uniform-physical-realization-of-the-nonnegative-wave-cone-on-overlapping-saddle-charts.md) 把任意重叠的鞍区正波锥提升为全时全域的实际 C² 物面变分。先取平衡测度无法承载的公共切口，再分离求解，消去所有不同小室间的混波。
