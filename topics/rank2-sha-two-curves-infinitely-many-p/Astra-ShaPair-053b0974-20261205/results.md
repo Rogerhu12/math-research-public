@@ -239,3 +239,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.716.** [Every bounded valuation formula for a nonzero row combination must use a non-CM point](results/R57-716.md). 三进圆盘中所有可能的 CM 点均有非分歧极大局部阶。用局部四元数共轭和提升自同源的唯一性证明，即使容许所有虚二次域的 CM 点，仍不足以给两原权中任何非零组合的固定有界公式。
 
 - **R57.717.** [After the two norms, fixed functions still give the original ray elements and have independent non-CM divisors](results/R57-717.md). 加入完整三阶标记时，变号的两个圆盘位于同一个不可约剩余分支。利用四个固定高斯同源实现全部范数，证明所得两个函数在每个反复出现的分支上都有独立的非 CM 除子。
+
+- **R57.718.** [An exact asymptotic norm for the two exterior ray divisors, uniform in integral combinations](results/R57-718.md). 除每个倍区间有界个 L，任意整组合的外部理想绝对对数范数为 L log L 量级，主项是固定模曲线非尖点除子给出的范数。分子分母可分别计算。
