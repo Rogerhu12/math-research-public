@@ -765,6 +765,91 @@ def joint_movie(options,cfg,V,K,n,scale,report,weights,shared):
         print('ACTUAL JOINT FULL GRAM AND TWO MOMENTS',json.dumps(result),flush=True)
 
 
+def chord_interpolant(times,coefficients,index,h):
+    """Interpolate one physical chord without drawing time derivatives across its ends."""
+    take=(times>=index)&(times<=index+1)
+    nodes=times[take]-index;co=coefficients[take]
+    if len(nodes)<2 or nodes[0]!=0 or nodes[-1]!=1:
+        raise ValueError('incomplete physical chord knots')
+    answer=np.zeros(co.shape[1])
+    for k,x in enumerate(nodes):
+        w=1.
+        for j,y in enumerate(nodes):
+            if k!=j:w*=((h-y)/(x-y))
+        answer+=w*co[k]
+    return answer
+
+
+def continue_normal_moments(options,root,cfg,V,K,n,scale,report,weights,shared):
+    cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
+       top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
+    Q=np.asarray(weights.tolist(),dtype=float);half=len(Q)-1
+    targets=np.array([2.286170309431882,2.286170309431882,1.5932973804618084])
+    with np.load(root/'calibrated-moment-physical-0.npz',allow_pickle=False) as saved:
+        parent=saved['coefficients'].copy();parent_time=saved['chord_time'].copy()
+    if parent.shape!=(2*half+1,18) or not np.array_equal(2*parent_time,np.arange(2*half+1)):
+        raise ValueError('wrong true 18-field motion')
+    fit_times=None;fit=None
+    for level,(ng,na) in enumerate(options['moment_quadratures']):
+        model=sampled_area_model(cfg,V,K,n,scale,shared,options,ng,na)
+        T=np.einsum('ij,jab->iab',Q,model['waists']);mu=float(cfg['fraction']);m=(len(V)-1)//2
+        w=np.full(len(V),mu/(2*m));w[[0,-1]]*=.5;w[m]+=1-mu
+        dv=model['data'][:,1];da=model['data'][:,2]
+        model['reference_tensor']=[np.tensordot(w,np.sum(U*W,axis=-1),axes=(0,0))
+                                   for U,W in ((dv,dv),(dv,da),(da,da))]
+        del dv,da
+        P=(Q@model['data'].reshape(len(V),-1)).reshape((len(Q),)+model['data'].shape[1:])
+        del model['data']
+        def at(t,h):return actual_calibration((1-h)*P[t]+h*P[t+1],(1-h)*T[t]+h*T[t+1],
+                                     model['rv'],model['wa'],targets)[0]
+        target=integral_rows(at(0,0)[:6],model,False)[0]
+        base=[];movie=[];roots=[];times=[];fixed=[];fresh=[];kinds=[];norms=[]
+        grid=options['moment_steps_per_chord']*(2 if level else 1)
+        for i in range(half):
+            for k in range(grid+int(i==half-1)):
+                h=k/grid;stamp=i+h;F=at(i,h)
+                model['donors'],model['meta']=true_normal_controls(F,model)
+                F=F[:6];c=chord_interpolant(parent_time,parent,i,h)
+                def price(z):
+                    Y=F+np.tensordot(z,model['donors'],axes=(0,0))
+                    vals,_,g=integral_rows(Y,model,False)
+                    return Y,vals/target-1,g
+                Y,e,g=price(c);base.append([*e,*g]);anchor=c.copy()
+                if level:
+                    anchor=chord_interpolant(fit_times,fit,i,h);Y,e,g=price(anchor)
+                fixed_coeff=anchor.copy();sv=0.
+                for it in range(4):
+                    jac=mixed_diagonal_changes(Y,model)/target[:,None]
+                    if stamp==half:
+                        mats=jac.reshape(2,6,3);jac=((mats+mats[:,:,[1,0,2]])/2).reshape(2,18)
+                    sv=np.linalg.svd(jac,compute_uv=False)[-1]
+                    if max(abs(e))<5e-12:break
+                    step=jac.T@np.linalg.solve(jac@jac.T,-e)
+                    anchor+=step
+                    Y,e,g=price(anchor)
+                if max(abs(e))>2e-10 or min(g[2:4])<=0:
+                    raise ArithmeticError(('true moment correction',stamp,e.tolist(),g))
+                if not level:fixed_coeff=anchor.copy()
+                Y1,e1,g1=price(fixed_coeff)
+                movie.append([*e1,*g1]);roots.append([*e,*g]);times.append(stamp)
+                fixed.append(fixed_coeff.tolist());fresh.append(anchor.tolist());kinds.append(float(sv))
+                norms.append(float(max(abs(c-anchor))))
+        if not level:fit_times=np.array(times);fit=np.array(fixed)
+        def price_table(rows):
+            a=np.asarray(rows)
+            return dict(moment_residual=np.max(abs(a[:,:2]),axis=0).tolist(),
+                        focal=.298721*max(a[:,2]),support=min(a[:,5]),height=min(a[:,4]),
+                        low=min(a[:,6]),high=max(a[:,7]))
+        result=dict(level=level,grid=[ng,na],clocks=len(times),target=target.tolist(),
+                    independent_source_interpolant=price_table(base),continuous_new_field=price_table(movie),
+                    independently_solved_clocks=price_table(roots),minimum_root_singular=min(kinds),
+                    maximum_change_of_saved_coefficient=max(norms))
+        np.savez_compressed(report/f'continued-true-normal-moment-correction-{level}.npz',times=times,
+                   frozen=fixed,independent=fresh,old=base,changed=movie,roots=roots)
+        print('PHYSICAL CONTINUATION OF EIGHTEEN SAVED NORMAL FIELDS',json.dumps(result),flush=True)
+        (report/f'continued-true-normal-moment-price-{level}.json').write_text(json.dumps(result,indent=2)+'\n')
+
+
 def moment_fit(cfg0,cfg,V,K,n,scale,old,report,weights,shared):
     cfg.update(L=A(str(cfg['length'])),C=A(str(cfg['perimeter_scale'])),k0=A(1),
                top=max(2*cfg['modes']+1,4*cfg['seam_order'],2*n),mesh=[A(str(q)) for q in cfg['knots']])
@@ -952,6 +1037,8 @@ def main():
     if hashlib.sha256((root/spec['input']).read_bytes()).hexdigest()!=spec['sha']:raise ValueError('changed original surface')
     raw=np.load(root/spec['input']);V,Ks,K,n=arc.controls(cfg,raw);src.waist_k=Ks;scale=src.exact(raw['x'][0]).exp()
     old=json.loads((root/'certified-118-interval-three-arc-correction.json').read_text())
+    if cfg0.get('continued_moment_archive'):
+        return continue_normal_moments(cfg0,root,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('joint_moments'):
         return joint_movie(cfg0,cfg,V,K,n,scale,out,Matrix(arc.cardinal_rows(cfg)),np.asarray(Ks,dtype=float))
     if cfg0.get('parallel_moments'):
