@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：bdcfbbac384c341204b8c5bc678beae2edebc01a。
+最近读过 README 的提交：f68fee098aa11f08c7675a7ed6eee81517ca42a0。
 
 ## 近期已证明
+
+- [**R2119-a-power-lower-bound-for-the-surviving-principal-types-at-every-cusp-in-every-tame-characteristic**](results/R2119-a-power-lower-bound-for-the-surviving-principal-types-at-every-cusp-in-every-tame-characteristic.md) 已证明。对每个指定尖点和两种正规化子奇偶性，在任意特征不除 2p(p−1) 的剩余域中，主系首项非零的乘法角色数至少 ((p−1)/4)^{1/10}。加性 Fourier 后配对相位 y 与 1/y，用 1、7、10 三个次数得到纯倒数加性角色的偶和。故原非整点在 R1923 每条适用行都迫使至少常数倍 p^{1/10} 个角色的整个实际新空间中心消失。
 
 - [**R2119-the-cubic-ring-conductor-and-quadratic-separation-of-successive-prime-supports**](results/R2119-the-cubic-ring-conductor-and-quadratic-separation-of-successive-prime-supports.md) 已证明。原二挠符号域等于奇判别式 K 时，合格素数 q 的 Frobenius 在三次环类角色的奇导子 m 对应的阶中，故 4q≥|D_K|m²。除 p 外整个 m 必整除约化自同态环的导子，p 处若不足则由 Frobenius 标量补足。任一正深度 a 的同一轨道再碰另一分裂素数 r，必有 4r≥|D_K|m²q^{2a}，并给出 r 的严格同余和二挠分裂条件。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign**](results/R2119-infinitely-many-independent-actual-anti-invariant-cm-unit-values-with-positive-odd-binary-sign.md) 已证明。当原二挠符号域为奇判别式实二次域或符号平凡时，在带原完整二挠标记的有向模曲线上构造无穷多有理 CM 支撑函数，其反向比在原始 K 点处给出乘法独立的范数一元素。逐个选取完全分裂的普通约化素数，把原标记提升到典范 CM 点，并用环类域上的二挠奇偶性证明正反闭轨道不同。由交数矩阵保证每一个主关系在原点上都被检出。
 
-- [**R2119-a-local-square-test-for-a-real-conjugate-of-every-cm-point-on-the-actual-twist**](results/R2119-a-local-square-test-for-a-real-conjugate-of-every-cm-point-on-the-actual-twist.md) 已证明。实际反向扭曲的任一 CM 闭点有实嵌入，当且仅当每个水平素数的局部反交换共轭算子能取范数一。给出全深度的平方类公式，包含标记与 CM 代数部分重合及导子坏处。单素数幂层、给定阶且无额外单位时数出两类标记的精确比例。水平处有坏判别式的 CM 阶总能通过该处检验。
-
 ## 当前缺口和工作文件
 
-支撑的再次出现有二次间隔，但尚未证明有足够多首个素数，亦未控制对应函数在其他处的大小。
+这是同一剩余嵌入上的绝对下界。需要在变化二次扭下对失败的角色总数给出比它更小的解析上界。
 
-比较不同邻点间的同时接触，寻找能与高度下界相冲突的全局加法条件。
+用 Petersson 和 Poisson 在全部角角色上同时估算中心值一阶矩误差，目标将去 p 二次导子的二次窗口提高到严格超二次。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。本地部分克隆和远程稀疏检出交替使用，逐条提交并推送。
