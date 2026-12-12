@@ -416,3 +416,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 21:58:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [闭物内球初径](results/R940-even-the-centerline-jets-of-the-screw-at-zero-pitch-force-too-large-an-initial-closed-diameter.md) 零螺距原芯任窄仍迫reach/D₀<.099883，保指定外股<.09310。仅换回圈无效，须改旧芯或换初相。
 
 - [A real compact inner-rolling body with a linked exterior cylinder throughout the revised screw motion](./results/R940-a-continuous-compact-inner-rolling-body-with-a-linked-exterior-cylinder-exists-throughout-the-revised-screw-motion.md) has initial diameter <8.654943 and an all-time linked passage of radius >.8718; 428 pitch intervals, 220 accepted leaves and zero unresolved. Its other exterior contacts and the free boundary metric remain open.
+
+- 2026-12-12 22:06:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [重造两实姿后五姿全域2.418](results/R940-below-every-static-center-of-the-eighth-positions-by-moving-the-two-physical-blocks-at-five-times.md) 4714098叶过，五姿均靶严低于原八层任何靶2.42942802，管≥.298654。改靶另线，仍欠整时。 旧504角片算转速时区间未过，后用2520角片再按5040并结点。

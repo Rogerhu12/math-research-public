@@ -404,3 +404,5 @@
 - [时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)。新物435段整管、17条复验，精确体积分开两个父及新旧物。
 
 - [A real compact inner-rolling body with a linked exterior cylinder throughout the revised screw motion](./results/R940-a-continuous-compact-inner-rolling-body-with-a-linked-exterior-cylinder-exists-throughout-the-revised-screw-motion.md) has initial diameter <8.654943 and an all-time linked passage of radius >.8718; 428 pitch intervals, 220 accepted leaves and zero unresolved. Its other exterior contacts and the free boundary metric remain open.
+
+- R940 已证明 [重造两实姿后五姿全域2.418](results/R940-below-every-static-center-of-the-eighth-positions-by-moving-the-two-physical-blocks-at-five-times.md) 4714098叶过，五姿均靶严低于原八层任何靶2.42942802，管≥.298654。改靶另线，仍欠整时。
