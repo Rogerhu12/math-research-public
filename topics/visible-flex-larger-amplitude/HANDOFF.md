@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5156471604b39949a39f3c0cb04939cf71a311ee
+Latest README comparison: 3b98dffe793ef3ca03b2738b7372936cf03c907b
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/2e1225a2209e928c015ce73e44cd8021f2928e7e/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -27,3 +27,5 @@ Latest README comparison: 5156471604b39949a39f3c0cb04939cf71a311ee
 [R2579](results/R2579-possible-shared-null-vectors-in-170-original-material-and-time-cells.md) 原 82,944 个材料及时段原胞中只余 170 个可能有共同零向量，其中有 784 个子盒待核。
 
 [R2545](results/R2545-physical-parabolic-two-gram-development-and-the-single-radial-curvature-price.md) 定高水平投影满足正性条件时可在整环带精确实现角、混两项，径向度量价由一个曲率源控制。
+
+[R2549](results/R2549-common-native-polar-start-for-prescribed-height-development.md) 保持实际高度的双分量解在两个原材料极点唯一正规起步，有统一正半径。

@@ -49,3 +49,5 @@
 - [R2579](results/R2579-possible-shared-null-vectors-in-170-original-material-and-time-cells.md) 原 82,944 个材料及时段原胞中只余 170 个可能有共同零向量，其中有 784 个子盒待核。
 
 - [R2545](results/R2545-physical-parabolic-two-gram-development-and-the-single-radial-curvature-price.md) 定高水平投影满足正性条件时可在整环带精确实现角、混两项，径向度量价由一个曲率源控制。
+
+- [R2549](results/R2549-common-native-polar-start-for-prescribed-height-development.md) 保持实际高度的双分量解在两个原材料极点唯一正规起步，有统一正半径。
