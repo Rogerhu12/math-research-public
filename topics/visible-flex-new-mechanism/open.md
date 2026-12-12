@@ -24,7 +24,7 @@
 
 [九段邻时联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-single-moving-central-metric-and-a-coupled-clock-across-both-shoulders) 289时谱.00341760，焦1.371降至1.0571仍越界，初半径过。按全函数细分加内点。
 
-[掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。
+[掉阶消失时的轴线输运](results/R940-vanishing-rotation-poles-transport-the-extended-right-line-even-on-their-cancellation-set.md) 分离有理转动乘积的通用最高阶稠密非零仍刚；开片消失、轴线奇点或碰撞另查。 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。 [对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。
 
 整时直弦从联动新中心核全域，原中心的高模端点与正三次的整段加密各沿自己的冻结度量。变号腰查五个实姿及整条标记子午线，另用连续控制修复时间间隙。需同一族取得固定全度量整时谱≤1 ppm和冻结后加密、全域管及同刻双签。
 

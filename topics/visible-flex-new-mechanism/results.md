@@ -494,3 +494,5 @@
 - R940 已证明 [整时正定检验](results/R940-a-positive-reconstruction-of-all-time-tensor-and-normal-tube-inequalities-for-polynomial-positions.md) 十八次位置的谱、焦、柱可用36/54/72次充分式和非负权恢复，全等价式仅需至126次。待查实物。
 
 [六次球真实抛物折点与正曲率质量](results/R940-two-physical-sheets-over-one-gauss-disk-can-move-inside-the-unchanged-convex-hull-on-an-exact-linear-area-level.md#independent-physical-changes-at-refined-material-maxima-and-parabolic-folds)。另两次真实法图步同时降低闭圈比与冻结初张量误差；独立正负片在次高末足改善其局部应变。
+
+- R940 已证明 [对角镜接转动腰谐](results/R940-turning-the-first-waist-harmonic-through-a-single-diagonal-mirror-and-a-section-test.md) 任紧集镜截面只有有限等形类；中盘可留正弦首谐与非对角极曲率，解实物。
