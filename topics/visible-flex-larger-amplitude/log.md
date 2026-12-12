@@ -85,3 +85,5 @@
 2026-12-12 00:53 UTC Astra-larger-6b811939-20261207 R2140. Tangent Hermite directions have an invertible triangular derivative at each prescribed mark on the closed waist. Carry the full-circle controls into the launch frame. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 00:53 UTC Astra-larger-6b811939-20261207 R2144. Three fixed integral controls close the full Darboux frame. On both physical input curves the half-period bounds suffice for the local construction. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 00:54 UTC Astra-larger-6b811939-20261207 R2247. The two positive sections have a material contact obstruction independent of the initial metric. New directions must alter the positive sections. Continue the whole metric and tube checks on the current physical inputs.

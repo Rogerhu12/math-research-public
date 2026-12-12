@@ -89,3 +89,5 @@
 - [R2140](results/R2140-independent-angular-and-mixed-curvatures-on-closed-physical-waists.md) 两条新闭腰可在任意有限标点同时独立小改角向、混合第二形式，并维持解析等距领。
 
 - [R2144](results/R2144-three-explicit-corrections-close-full-circle-curvature-controls.md) 两条闭腰的完整曲率控制函数只需三个常数校正即可闭合，半周矩阵最小特征值 >.547，并有显式收缩条件。
+
+- [R2247](results/R2247-a-common-metric-obstruction-on-two-strictly-positive-time-sections.md) 正时刻 5/256 与 1/16 各自任选十二方向凸包的一点。对任意共同正度量，二者误差仍至少 .8575984181 ppb。
