@@ -299,3 +299,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.746.** [The pole orbits are cyclic CM quotients and give commuting Hecke traces with jets](results/R57-746.md). 第 h 圈极点恰为循环 p^(2h) 阶同源商，标记正规化后前 h 圈的两种迹就是同一权一 Hecke 和的点值与一阶导数。给出全部阶的误差及无碰撞范围 p>4Q² 内的跨素数交换同余。
 
 - **R57.747.** [The denominator of all minors of the two period equations](results/R57-747.md). 对全部阶数的子式给出统一分母估计。两行合用时全部子式的最小公分母对数为 N²/3+o(N²)，主项和单行一样，大分裂处还能精确算出首系数的最小赋值。
+
+- **R57.748.** [An input of minimum height for both equations, without a factorial term](results/R57-748.md). 两行共用一个高斯整多项式清除输出分母，保持初次障碍。在系数最大模的最小值对数中，分裂素数贡献两个显式素数和，成功惰性素数另计，误差 O(√N)，无阶乘项。
