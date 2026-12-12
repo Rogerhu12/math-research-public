@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：770c3e2c52bad3054aee159b6200e3ae4661d7cf。
+最近已读公开根与本题 README 的提交：31f3fb503985666f79b974b0fcacf955ec1ce9ae。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
+[同峰物真接触及曲率平衡](results/R940-vanishing-heat-weight-gives-a-nonzero-contact-stress-calibrated-by-the-limiting-immersion.md) 同初g、六标、双宏；正下确界则几乎处处R有C¹,¹峰物a.e.饱和，端点满支撑，焦测度无空间原子、以本体磨光二阶强均值校准，余接触皆真。续排该平衡。
 
 [65姿64短三次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#an-independent-repair-strictly-inside-the-fourth-subinterval) 保全部65姿及靶，采样峰128.473 ppm，原越焦子段1.000427降至.999136；整时空161严核中。
 

@@ -392,3 +392,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:01:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同权热耗与真接触平衡](results/R940-an-equilibrium-of-true-reach-contacts-at-smoothness-above-two-derivatives.md) 固定初g及六标，正下确界、左斜率有限则有C²,¹ᐟ³峰物，有限网对真逆管极值接触的平衡，总乘子≤R²(1+η)M，M任大于左斜率。续取热权趋零。
 
 [Hu 双弯肘闭球的正半径局部测球律](results/R940-a-macroscopically-moving-thick-Hu-sphere-keeps-the-law-of-all-pointed-embedded-balls-up-to-a-fixed-positive-radius.md)逐时保全部半径不超过 .002 的带真内距、面积和世界嵌入的指点球分布，D₀<2.679026、整管≥.270259、双签>.30570120D₀、去标>.19535831D₀。两负曲率区的全局间距改变，已排这对端像任意重注册 E≤16.66 ppm。
+
+- 2026-12-12 16:03:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同峰物真接触及曲率平衡](results/R940-vanishing-heat-weight-gives-a-nonzero-contact-stress-calibrated-by-the-limiting-immersion.md) 同初g、六标、双宏；正下确界则几乎处处R有C¹,¹峰物a.e.饱和，端点满支撑，焦测度无空间原子、以本体磨光二阶强均值校准，余接触皆真。续排该平衡。
