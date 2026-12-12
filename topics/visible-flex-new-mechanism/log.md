@@ -454,3 +454,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 19:52:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿共靶和实形同动](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#joint-comparison-tensor-and-nine-real-displacements-at-seventeen-times) 284784脚96.41降至59.253–59.281 ppm，R=.2988焦.99763。续全域中心及真实时隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 读取面积投影四层母。
 
 - 2026-12-12 20:13:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍相两号压力全尺度乘积下界](results/R940-the-product-of-the-two-focal-pressures-has-a-lower-bound-at-every-small-scale-on-the-saddle-phase.md) 另选仍双饱和的峰物，在a.e.鞍点对任δ>0，所有小r均有m₊m₋≥r^(6+δ)，各≥r^(4+δ)。长块版另论。
+
+- 2026-12-12 20:22:20 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定中面五层兼面积](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fifth-static-middle-correction-with-signed-area-matching-at-all-seventeen-times) 17姿另网谱93.168 ppm，最大面积差.012634 ppm转至11，初腰差.89645978，待整域。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 续同一四层母及独立面积求积。

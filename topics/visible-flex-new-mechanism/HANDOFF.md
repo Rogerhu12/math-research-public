@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ce94266a9659f183aa32b24a11762084d2b6eb45。
+最近已读公开根与本题 README 的提交：5cc65cb30f54cc9d545df4e88ebb1acd5061b609。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [整时457六网格](results/R940-two-simultaneous-displacement-bounds-and-six-meshes-for-the-108-span-motion.md) 108段同刻两证，t≈.99956336 材料>.30000000991D₀、无标>.00004250726D₀，中央无标>.0145689253D₀。续改真像。
 
-[81隙再加实场](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighty-one-spans-with-a-second-spatial-field-on-the-original-fixed-metric) 同T18靶三分检表355.41→311.72 ppm；第5隙2/9焦.999014越.9989护栏，九分中断。续修。
+[固定中面五层兼面积](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fifth-static-middle-correction-with-signed-area-matching-at-all-seventeen-times) 17姿另网谱93.168 ppm，最大面积差.012634 ppm转至11，初腰差.89645978，待整域。
 
 ## B global　完整闭球的材料与补面
 

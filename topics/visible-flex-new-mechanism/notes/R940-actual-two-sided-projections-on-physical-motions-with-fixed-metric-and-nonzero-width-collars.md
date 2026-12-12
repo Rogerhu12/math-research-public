@@ -403,3 +403,20 @@ Files carry-0.npz through carry-5.npz follow the rows. At radius $.298654$ every
 All ten steps were accepted on the independent 284,784-site table with multipliers 1,.67,.67,.67,.4,.67,.67,.14,.23,.4. The fitting table has 122,910 sites. Initial pair and eight-step upper prices are 96.3938959 and 96.4072843 ppm. Final pair, eight-step and 33-step prices are 59.2533503, 60.3356304 and 59.2804789. The largest pair price occurs at (.00252,.09478943351348514) on labels 4 and 2. The physical center increment has coefficient norm .00173023936 and its Gram shifts by 384.868524 ppm on this grid. Using the arithmetic average of the new Grams costs 102.725065 ppm. Largest focal product .997627817 at R=.2988, initial bounding radius 1.493209601 and intercept difference .896500137 on this table. Repricing the entire new center field and all intervening time gaps remains necessary. This does not establish refinement at one fixed target.
 
 archive 16635770485 SHA-256 5f3b2795f32aa0d2776aa2837d79e0e61a3b3076016629717b16bc07192499c4, local-0.npz SHA-256 6bd5a02233f7b258ea54cf7a483e1c4d127c1b0b460c61b18cc51c4724c56cdb.
+
+## Fifth static-middle correction with signed area matching at all seventeen times
+
+**Numerical evidence.** [160-angle area continuation](https://github.com/Rogerhu12/math-research-public/blob/0491e047fa55d64fbf7ae8a2490bc5e4917c235b/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0491e047fa55d64fbf7ae8a2490bc5e4917c235b/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49003565738. The actual parent is the preceding area-corrected 120-angle field (archive 16628278003). Use the first four position fields in the order 24,40,80,120, leaving the reference immersion unchanged. The fifth field adds 105 radial knots to the original list. The same projected area step also prices the absolute area discrepancy in step selection. On the 965,349-site check per representative the results against this one actual central metric are as follows. Area values are signed relative to the center by quadrature. These measurements do not certify its error.
+
+|label|spectrum ppm|area ppm|focal ratio at .2988|
+|---:|---:|---:|---:|
+|0|93.167967|0.00001683|0.9945615|
+|9|38.226806|0.00000589|0.9919825|
+|14|22.339186|-0.00001499|0.9922418|
+|4|42.474136|-0.00014546|0.9922406|
+|2|67.074417|-0.00047067|0.9928712|
+|6|24.950369|-0.00044574|0.9966564|
+|11|32.312576|0.01263348|0.9936418|
+|16|21.160684|-0.00008741|0.9938986|
+
+The maximum sampled spectrum is 93.167968 ppm. The largest absolute area discrepancy now occurs at label 11 and is about .012634 ppm. The initial radial maximum is 1.493217729 and the waist difference .896459782. The dominating area change at label 2 in the parent no longer limits the check. The limiting spectrum remains on the initial sphere, unlike the free comparison tensor experiment. archive 16636498906 SHA-256 505d41c87df8c1f04d9e76fa1518cbf1c4781ac003cb25cf7f75c3af45b141cd, local-0.npz SHA-256 0b64864a0596a0ba5acae18f226fccb25362360aafadc9d610c6b91d3c316b0d.
