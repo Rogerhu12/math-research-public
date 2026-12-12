@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2668：The original Selmer dimension as the codimension of two disjoint genuine Heegner reductions at one new prime
-
-新 $B[p^h]$ 全裂、旧环类全裂、三次标记非平凡的正密度 $q$，共轭纤维各同构于完整旧点格模 $p^h$。定向原点真约化分别落在单侧，给旧 $\Theta$ 理想的两份，交换源给全空间。每个充分大 $p$ 可令其真实剩余余维恰为原通常 Selmer 维数。[完整证明](results/R2668-the-original-selmer-dimension-as-the-codimension-of-two-disjoint-genuine-heegner-reductions-at-one-new-prime.md)。
-
 ### R2669：One original Robert value in the glued reference lattice and the entire ordinary central derivative
 
 所有大普通 $p$，第三、四野层的整相容性唯一校准三次根 $\xi$。秩零参考逐层加权增量和 $B_n$ 的真旋转格 $\mathcal L_n$ 中，单个原 Robert 值 $a_{n,A}\in(\sigma-1)^2\mathcal L_n$。它在二次至三次差分商（循环阶 $p^n$）的阶恰 $p^{(n-2v_p U'_p(0))_+}$，任一层非零即判原整个通常主部有限，反之亦然。[完整证明](results/R2669-one-original-robert-value-in-the-glued-reference-lattice-and-the-entire-ordinary-central-derivative.md)。
+
+### R2670：A cyclic tower of squarefree degrees with exact primary growth and simultaneous nonvanishing at every nonidentity character
+
+R2 固定非 CM 秩至少二曲线有单一全实阿贝尔塔，各层为不同 $p_j$ 的平方自由循环合成，所有非平凡有限字符中心值真非零。每个新 $p_j$ 阶角色与任意旧非平凡角色乘积的中心代数值在所有 $p_j$ 处为单位，本征轨道赋值 $\le\dim\operatorname{Sel}_{p_j}/(p_j-1)$。同一扩域使有限约化初等因子指数增一，模 $p_j$ Selmer 和真点不变。无限域上原整群单射，最大可除部分恰为原分量，研究素数全裂，域有 Northcott 性且各处局部度有限。[完整证明](results/R2670-a-cyclic-tower-of-squarefree-degrees-with-exact-primary-growth-and-simultaneous-nonvanishing-at-every-nonidentity-character.md)。
