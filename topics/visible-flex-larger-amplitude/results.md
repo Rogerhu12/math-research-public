@@ -25,3 +25,5 @@
 - [R2495](results/R2495-certified-intrinsic-ball-of-the-actual-gauss-compatible-cubic-shoulder.md) 原峰时刻的三次肩面在初度量内半径 .00444263146 的整球上误差严格低于 .008509080 ppb。
 
 - [R2499](results/R2499-all-projective-directions-of-263-actual-poses-at-the-triple-crossing.md) 263 时相全射影方向仅 R2483 三重根重合，34450 个通常配对均已隔开。
+
+- [R2507](results/R2507-directed-material-radii-for-finite-pose-characteristics.md) 263 时相全射影分离和三重横截保持在半宽 4.40887e−12 的材料方盒。
