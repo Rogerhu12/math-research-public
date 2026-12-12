@@ -295,3 +295,31 @@ The same surface quantities monitor nonconvex shapes. For example, for an additi
  M(D(X+sN))=M(DX)+sM(D S^2).
 \]
 The coefficient of \(s\) follows from the degree-one Gauss map; the positive parallel branch is required. This extension allows the axis ratios to change in a subsequent physical step. The one-root construction by itself matches the five global quantities; complete local metric control on the eight faces remains an independent requirement.
+
+
+## A volume witness at the terminal material displacement
+
+Let \(\Omega\) be the bounded region enclosed by one of these three-mirror spheres. Write \(A_i\) for the area of \(\Omega\) in mirror plane \(i\) and \(L_{ij}\) for its length on the line of intersection of planes \(i,j\). Each of the three lines meets the surface at just its two axis vertices, and the origin is interior. Under positive insertions \(w\) the enclosed volume is exactly
+\[
+ V(w)=V+2\sum_i A_iw_i+4\sum_{i<j}L_{ij}w_iw_j+8w_xw_yw_z .
+\]
+Indeed, collapse the inserted interval in each real coordinate to zero and translate its two exterior intervals back. The enclosed region agrees, up to a null boundary, with the inverse image of \(\Omega\). The one-dimensional pushforward of length is ordinary length plus \(2w_i\) times the unit point mass at zero. Expanding the product of the three measures gives the formula, including for a nonconvex bounded region.
+
+Suppose the two original endpoint images exchange the two horizontal axes, and let the initial positive horizontal intercepts be \(x_0>y_0\). The terminal intercept at the positive \(x\)-axis is \(x_T=y_0\). After adding the same positive widths throughout the movie, keep the two \(x\)-axis material vertices at the centers of their inserted intervals in the other coordinates. Their endpoint chord lengths differ by \(2(x_0-y_0)\), independently of both new widths. Thus the registered endpoint displacement remains at least \(x_0-y_0\) after **every** rigid alignment, including reflections.
+
+Consider the two constant choices \(w=(0,b,0)\) and \(w=(0,b,b)\). For each choice subtract initial enclosed volume from terminal volume. The difference of the two resulting differences is \(4b^2\Delta L_{yz}\), since \(\Delta A_z=0\). Here \(|\Delta L_{yz}|=2(x_0-y_0)\). At least one of the two movies therefore has a terminal volume gap of at least \(4b^2(x_0-y_0)\). Both movies inherit the entire old normal tube and increase either endpoint diameter by at most \(2\sqrt2\, b\). If the input has all five global quantities constant, both movies retain their constancy by the preceding finite identities. If its mirror edges have a common exact flat neighborhood, their new quarter lengths are still time-independent and the same strip coordinates give a common exact neighborhood.
+
+For the actual prepared 118-interval family one may take \(r=.29872095\), \(D_0<2.987209\) and \(x_0-y_0>.89704820\). Make the preparation on the first half, equivariantly under exchange at the midpoint, and reflect it onto the second half. The unique three-length diagonal correction respects that relation. Taking \(b=10^{-7}\) gives a genuine choice with
+\[
+ D_0'<2.987209283,\qquad
+ r>D_0'/10,\qquad
+ \delta_{\rm marked}>.3002964D_0',\qquad
+ |V_T'-V_0'|>3.58819\,10^{-14}.
+\]
+These two witnesses occur at the **terminal** time. The five-quantity correction from the preceding section is optional here; this conclusion uses the independently verified geometry of the prepared input. On a new five-quantity path the diameter and radius must first satisfy their own strict budgets.
+
+For an explicit unmarked bound, the initial and terminal spheres each lie in a centered ball of radius \(2.987209283/2\). The radius-\(r\) tube has volume \(2rA+8\pi r^3/3\) by the normal Jacobian, so the area of either endpoint is below 40.37. Also \(|M|\le A/r\). If two such spheres have Hausdorff distance \(\delta<r\) after a rigid alignment, their bounded sides lie in each other's outward \(\delta\)-parallel sets by the [signed-distance comparison](R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md). Hence
+\[
+ |V_T'-V_0'|\le A_{\max}\delta+|M|_{\max}\delta^2+4\pi\delta^3/3 .
+\]
+For \(\delta\le10^{-6}\) the right side is below \(41\delta\). Taking the infimum over rigid alignments gives \(\delta_E>8.7\,10^{-16}\).
