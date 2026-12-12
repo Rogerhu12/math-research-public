@@ -1,27 +1,27 @@
 {
- "title": "五姿原同靶第八层高分辨率实峰2.659 ppm并保双号焦",
+ "title": "固定十七姿中面继续到120角片，原物选网误差降至96.157ppm",
  "edits": [
   {
    "path": "notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md",
-   "text": "## Eighth projection on the fixed five-position target\n\n**Numerical evidence.** Keep the exact center of [the five-pose six-level proof](../results/R940-five-entire-spheres-at-3-65-ppm-after-a-third-strict-decrease-on-one-unchanged-metric.md) and continue from the seventh correction. Use the same two signed focal tests in the split projection on a new radial and angular tensor correction, now with 252 angular spans per quadrant, 148 additional radial knots relative to the original data and 357144 entries in the new packed vector, including the frozen block. On the selection grid of 2178540 sites per pose, reprice the parent and the update at precisely the same sites. The following results are rounded. Center and reflected copies follow by construction.\n\n|Independent pose|Parent peak ppm|New peak ppm|New focal ratio|\n|---:|---:|---:|---:|\n|0|2.904458|2.658851|0.9942151|\n|9|2.613327|2.362311|0.9960657|\n\nThe new initial radius on that set is 1.4930162534, the physical intercept difference is 0.89645169897 and the focal test uses radius 0.298654. A new spatial enclosure is needed to compare actual suprema. No whole-time conclusion is inferred.\n\n[Signed solve and re-evaluation](https://github.com/Rogerhu12/math-research-public/blob/c977ab6b1d4ccb50dd817b038ad6e6723e362575/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c977ab6b1d4ccb50dd817b038ad6e6723e362575/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48972927722, archive 16620390349 SHA-256 9560631988b61bbb7722407ebdf0d03299f2236c56da1a2d3c03b4080dcc57fe. Output local-0.npz SHA-256 1306aa3907310397c06a07b867117e7776503081f247afc8b3c9072ac833b948.",
+   "text": "## Fourth projection at seventeen times on the unaltered center\n\n**Numerical evidence.** Keep the exact center of [the seventeen-pose two-level proof](../results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) and continue from the third correction. Use the same two signed focal tests in the split projection on a new radial and angular tensor correction, now with 120 angular spans per quadrant, 60 additional radial knots relative to the original data and 308940 entries in the new packed vector, including the frozen block. On the selection grid of 588744 sites per pose, reprice the parent and the update at precisely the same sites. The following results are rounded. Center and reflected copies follow by construction.\n\n|Independent pose|Parent peak ppm|New peak ppm|New focal ratio|\n|---:|---:|---:|---:|\n|0|115.235223|96.156446|0.9947771|\n|9|50.660931|37.184376|0.9934681|\n|14|53.432582|31.762748|0.9963719|\n|4|64.628568|47.261555|0.9947372|\n|2|80.341806|76.463025|0.9943320|\n|6|52.149984|25.029855|0.9963847|\n|11|47.078807|32.000109|0.9949085|\n|16|37.391528|20.599278|0.9933370|\n\nThe new initial radius on that set is 1.4932138535, the physical intercept difference is 0.89648556132 and the focal test uses radius 0.2988. A new spatial enclosure is needed to compare actual suprema. No whole-time conclusion is inferred.\n\n[Signed solve and re-evaluation](https://github.com/Rogerhu12/math-research-public/blob/d88367f4327c20419b80f250f57f275729ad25db/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/d88367f4327c20419b80f250f57f275729ad25db/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48976809621, archive 16620128550 SHA-256 132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d. Output local-0.npz SHA-256 9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77.",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。",
+   "text": "[十七姿同中面四层](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-projection-at-seventeen-times-on-the-unaltered-center) 同网115.236→96.157 ppm，焦<.99639，腰差.8964855613。查108全域及补隙。",
    "op": "replace",
-   "old": "[七层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventh-correction-on-the-same-five-sphere-center) 同一选择网3.225→2.901 ppm、两动姿焦<.995，腰差.8964516174。续第八层和漏峰检查。"
+   "old": "[十七姿固定中面独改](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#a-third-projection-at-seventeen-times-on-the-fixed-sixteen-gap-reference) 原282 ppm的g，八个独立非中面均改，选择网256.194→115.563 ppm，焦<.996，腰差.896540106。续全域及补隙。"
   },
   {
    "path": "open.md",
-   "text": "正宽回接要同时检查内带谱和外带焦。 [八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [十七姿同中面四层](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-projection-at-seventeen-times-on-the-unaltered-center) 同网115.236→96.157 ppm，焦<.99639，腰差.8964855613。查108全域及补隙。",
    "op": "replace",
    "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-12 14:07:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八层五姿同中面](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighth-projection-on-the-fixed-five-position-target) 同网2.905→2.659 ppm，双号焦<.99607、腰差.896451699。查2.898全域。 已接 arclength-oval-direct-physical-positions.yml 的全域有向计算。",
+   "text": "- 2026-12-12 14:07:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿同中面四层](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-projection-at-seventeen-times-on-the-unaltered-center) 同网115.236→96.157 ppm，焦<.99639，腰差.8964855613。查108全域及补隙。 已接 arclength-oval-direct-physical-positions.yml 的全域有向计算。",
    "op": "append",
    "old": null
   }
