@@ -347,3 +347,5 @@
 - 2026-12-12 15:13 UTC B [正面积接触、内蕴焦曲率及中央内球](results/R940-an-intrinsic-focal-test-and-negative-gauss-mass-obstruct-almost-everywhere-saturation-of-a-thick-sphere.md)给闭球几乎处处法管饱和的必要条件。对径普通内足须 κmax≤1/(3r)，含半径r的中央内球且 r<H<5r 时必有正立体角的暴露焦足。实际度量的每个解析胞若有一个有向非零的二次、三次齐次结式，即可排此种饱和。
 
 - 2026-12-12 14:29:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真极限几乎处处饱和](results/R940-almost-every-point-of-a-critical-limit-must-saturate-curvature-or-have-an-actual-distinct-contact.md) 固定初靶和六标、双宏有余；几乎处处R∈(.298826,.298830)若正下确界，则某极限峰物a.e.真主率绝对值1/R或有实远足。待排饱和或实解。
+
+- 2026-12-12 14:31:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [此前三次时弦、真盘共同靶和有限点控制](notes/2026-12-12-finite-control-and-whole-time-cubics-before-the-tube-variation.md) 移出开口，保留当前管约束和继续同靶推进。
