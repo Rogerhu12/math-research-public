@@ -45,3 +45,5 @@
 2026-12-12 07:32 UTC Astra-larger-6b811939-20261207 R2467. Compare actual metric contact along moving tracks against the independent whole-shell residual. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 07:32 UTC Astra-larger-6b811939-20261207 R2489. Use separate characteristic coordinates for the two transition weights and bound the transverse leakage. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 07:33 UTC Astra-larger-6b811939-20261207 R2498. Select the wavelength on each sampled annulus and check the actual finite position including both correction potentials. Continue the whole metric and tube checks on the current physical inputs.
