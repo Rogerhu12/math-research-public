@@ -9,7 +9,7 @@ from math import comb
 from collections import Counter
 import sys,json,hashlib,time
 import numpy as np
-ctx.prec=154
+ctx.prec=210
 pi=A.pi()
 zero=A(0);one=A(1)
 unit=A(0,1)
@@ -126,188 +126,6 @@ def bernstein(cfg,vec,K):
         for H in coeff:result.extend((D*H).tolist())
     return Matrix(result)
 
-def grad(v,h):return [(b-a)*((len(v)-1)/h) for a,b in zip(v,v[1:])]
-def down(v,dv):
-    # v as Bernstein of degree d with value zero at the right end.
-    # Divide by 1-y on a final span of length dv.
-    n=len(v)-1
-    return [u*(n/((n-j)*dv)) for j,u in enumerate(v[:-1])]
-def elevate(v):
-    n=len(v)
-    return [v[0]]+[(v[i]*(n-i)+v[i-1]*i)*(one/n) for i in range(1,n)]+[v[-1]]
-def elevate_first(x):
-    # Replace u^2 (1-u)^3 by u^2 (1-u)^3 (1+d*u).
-    # x is already patched for d=0. At index 3 of degree six
-    # add the exact multiple of the second forward difference.
-    y=elevate(x)
-    delta=x[2]-2*x[1]+x[0]
-    rate=A(str(cfg["relief"]))
-    y[3]=y[3]-delta*(rate*taper/(2*(1-rate)))
-    return y
-def mulh(v,a,b):
-    n=len(v)
-    return [v[0]*a]+[(v[i]*(a*(n-i))+v[i-1]*(b*i))*(one/n) for i in range(1,n)]+[v[-1]*b]
-def times(p,q):
-    a=len(p)-1;b=len(q)-1
-    return [sum((p[i]*q[j-i])*(comb(a,i)*comb(b,j-i)) for i in range(max(0,j-b),min(j,a)+1))*(one/comb(a+b,j)) for j in range(a+b+1)]
-def zipadd(a,b):return [u+v for u,v in zip(a,b)]
-def zipsub(a,b):return [u-v for u,v in zip(a,b)]
-def dots(X,Y):
-    t=[times(x,y) for x,y in zip(X,Y)]
-    return zipadd(zipadd(*t[:2]),t[2])
-def make_field(M,k,cfg,last):
-    a=1-cfg["mesh"][k];b=1-cfg["mesh"][k+1]
-    dv=a-b;h=cfg["h"];L=cfg["L"];C=cfg["C"]
-    F=[[Poly(r) for r in M[18*k+6*j:18*k+6*(j+1)]] for j in range(3)]
-    if k==0:F=[elevate_first(x) for x in F]
-    dphi=lambda X:[p.derivative()*(one/h) for p in X]
-    out=[]
-    for x in F:
-        u=grad(x,dv)
-        v=dphi(x);p=grad(u,dv)
-        q=zipadd(mulh(grad(v,dv),a,b),v)
-        z=zipsub(dphi(v),mulh(u,a,b))
-        # Remove the angular connection terms before the polar
-        # factors. These identities use the exact prescribed polar jet.
-        if last:
-            v=down(v,dv)
-            q=down(down(q,dv),dv)
-            z=down(down(z,dv),dv)
-        out.append([x,[w*(one/L) for w in u],[w*(one/C) for w in v],[w*(one/L**2) for w in p],
-                    [w*(one/(L*C)) for w in q],[w*(one/C**2) for w in z]])
-    X,U,V,P,Q,D=[list(z) for z in zip(*out)]
-    g=[dots(U,U),dots(U,V),dots(V,V)]
-    all_fields=X+U+V+P+Q+D
-    if last:
-        all_fields+=[down(t,dv) for t in [X[0],X[1],U[2],V[2]]]
-    return all_fields,g
-
-def project(T):
-    return [[p(unit) for p in row] for row in T]
-
-def split(a):
-    L=[];R=[]
-    while a:
-        L.append(a[0]);R.append(a[-1]);a=[(x+y)/2 for x,y in zip(a,a[1:])]
-    return L,R[::-1]
-def bounds(T):
-    def interval(r):
-        v=r[0]
-        for q in r[1:]:v=v.union(q)
-        return v
-    return [interval(r) for r in T]
-
-def cross(x,y):
-    return [x[i-2]*y[i-1]-x[i-1]*y[i-2] for i in range(3)]
-def dot(x,y):return sum(a*b for a,b in zip(x,y))
-def pos(a,b,c):return a>0 and c>0 and a*c>b*b
-def hull(row):
-    x=row[0]
-    for r in row[1:]:x=x.union(r)
-    return x
-
-def triangle(a,b):
-    return [x.union(y) for x,y in zip(a,b)]
-
-def focal(cfg,u,v,G0,G1,GG,last,edge):
-    # Any x between endpoints has T(x) = V(x) cross U(x) quadratic.
-    # The mixed second derivative has one removable radial factor.
-    R=cfg["R1"]
-    X,U,V,P,Q,D=[u[i:i+3] for i in range(0,18,3)]
-    Y,I,J,Aa,B,C=[v[i:i+3] for i in range(0,18,3)]
-    if last:
-        Xh=triangle(u[18:20],v[18:20])
-        uz,vz=triangle(u[20:],v[20:])
-        s=triangle(U,I);t=triangle(V,J)
-        Nh=[t[1]*uz-vz*s[1],vz*s[0]-t[0]*uz]
-    else:
-        Xh=triangle(X[:2],Y[:2])
-        uz=U[2].union(I[2])
-        Nh=cross(triangle(V,J),triangle(U,I))[:2]
-        Q=[x/edge for x in Q];B=[x/edge for x in B]
-    if not uz>0:return "height"
-    g=[a.union(b).union((a+b-z)/2) for a,b,z in zip(G0,G1,GG)]
-    a,b,c=g
-    det=a*c-b*b
-    if not det>0:return "area"
-    area=det.sqrt()
-    if not area*dot(Nh,Xh)>R*dot(Nh,Nh):return "cylinder"
-    p=cross(V,U);r=cross(J,I)
-    m=zipadd(cross(V,I),cross(J,U))
-    def interval(f,y):
-        d=dot(p,f).union(dot(r,y))
-        d=d.union((dot(p,y)+dot(m,f))/3)
-        d=d.union((dot(r,f)+dot(m,y))/3)
-        return R*d
-    l=interval(P,Aa);k=interval(Q,B);n=interval(D,C)
-    for s in (1,-1):
-        if not pos(area*a+s*l,area*b+s*k,area*c+s*n):return "focal"
-    return "pass"
-
-def admissible(cfg,tensors,ng):
-    # The constant comparison and all correlated differences
-    # have already been formed in the common polynomial basis.
-    W=tensors[:3];x=tensors[3:6];y=tensors[6:9];d=tensors[9:12]
-    pad=[cfg["eps"]*z for z in W]
-    for term in (x,y):
-        for side in [1,-1]:
-            if not pos(*[p+side*q for p,q in zip(pad,term)]):return "node"
-    for h in range(ng):
-        u=A(h)/ng;v=A(h+1)/ng
-        mixed=[p+(one-(u+v)/2)*l+(u+v)*r/2-((u+v)/2-u*v)*a
-            for p,l,r,a in zip(pad,x,y,d)]
-        if not pos(*mixed):return "mixed"
-    return "pass"
-
-def time_test(cfg,u,v,G0,G1,GG,last,edge,left):
-    state=focal(cfg,u,v,G0,G1,GG,last,edge)
-    return state
-
-def prove(cfg,S,T,H,a,b,last,initial,depth,stop,counter):
-    raw=bounds(H)
-    state=admissible(cfg,raw,cfg["ng"])
-    if state=="pass":
-        u,v=bounds(S),bounds(T)
-        if initial and not raw[12]<cfg["radius"]**2:
-            state="radius"
-        else:
-            W=raw[:3]
-            state=time_test(cfg,u,v,zipadd(W,raw[3:6]),zipadd(W,raw[6:9]),raw[9:12],last,a.union(b),min(4,max(0,depth-1)))
-    if state=="pass":
-        counter["ok"]+=1
-        counter["depth"]=max(counter["depth"],depth)
-        return []
-    if depth>=stop:return [float(a),float(b),state]
-    mid=(a+b)/2
-    L=[list(zip(*(split(row) for row in rows))) for rows in [S,T,H]]
-    for i,(e,f) in enumerate([(a,mid),(mid,b)]):
-        fail=prove(cfg,L[0][i],L[1][i],L[2][i],e,f,last,initial,depth+1,stop,counter)
-        if fail:return fail
-    return []
-
-def cover(cfg,X,Y,H,a,b,last,initial,stats,L=zero-one,R=one,level=0):
-    interval=L.union(R)
-    def point(T):return [[p(interval) for p in row] for row in T]
-    count=Counter()
-    stop=min(cfg["depth"],7+level)
-    fail=prove(cfg,point(X),point(Y),point(H),a,b,last,initial,0,stop,count)
-    if not fail:
-        stats["ok"]+=count["ok"]
-        stats["depth"]=max(stats["depth"],count["depth"])
-        stats["resolution"]=max(stats["resolution"],level)
-        return []
-    if level>=cfg["max_angle"]:
-        stats[fail[-1]]+=1
-        return [float(L),float(R)]+fail
-    mid=(L+R)/2
-    return cover(cfg,X,Y,H,a,b,last,initial,stats,L,mid,level+1) or cover(cfg,X,Y,H,a,b,last,initial,stats,mid,R,level+1)
-
-def derivative_dist(X,Y):
-    du=[zipsub(a,b) for a,b in zip(X[3:6],Y[3:6])]
-    dv=[zipsub(a,b) for a,b in zip(X[6:9],Y[6:9])]
-    return [dots(du,du),dots(du,dv),dots(dv,dv)]
-
-
 def bycontrol(cfg,raw):
     a=raw["x"]
     p=len(cfg["knots"])-2
@@ -340,89 +158,125 @@ def bycontrol(cfg,raw):
     assert key==len(a)
     return [first,inner,center],shared,K,m
 
-def axis_value(A0,cfg,w,mark):
-    n=cfg["top"]
-    K=sum(waist_k)
-    C=cfg["C"]
-    def phase(i):
-        turn=one+sum(b*((-1)**(j*i)) for j,b in enumerate(w,1))
-        r=K*C/turn
-        def cos(t):return [one,zero,-one,zero][t%4]
-        def sin(t):return [zero,one,zero,-one][t%4]
-        vec=[mark[0] if i==0 else zero,mark[1] if i==1 else zero,
-             r if i==0 else zero,r if i==1 else zero,one]
-        for j in range(1,n+1):vec.extend([cos(i*j),sin(i*j)])
-        return [v[0] for v in (A0*Matrix([[x] for x in vec])).tolist()]
-    a,b=phase(0),phase(1)
-    def mid(u):
-        q=u
-        while len(q)>1:q=[(l+r)/2 for l,r in zip(q,q[1:])]
-        return q[0]
-    def section(i):
-        j=18*i
-        u=a[j:j+6];v=b[j+6:j+12]
-        dz=zipsub(a[j+12:j+18],b[j+12:j+18])
-        if i==0:u=elevate_first(u);v=elevate_first(v);dz=elevate_first(dz)
-        d=zipsub(u,v)
-        d2=zipadd(times(d,d),times(dz,dz))
-        return [u,v,d,dz,d2]
-    seq=[section(j) for j in range(len(cfg["mesh"])-1)]
-    # A floating ranking only selects the witness. The complete
-    # upper and lower comparisons use the original balls.
-    addr=None;top=-1.
-    def locate(j,pt,V,l,r,i):
-        nonlocal top,addr
-        g=mid(V[4])
-        if float(g)>top:
-            top=float(g);addr=(j,pt,(l+r)/2,[mid(x) for x in V])
-        if i<cfg["trial_depth"]:
-            if max(float(x) for x in V[4])<top-1.e-12:return
-            rows=[split(x) for x in V]
-            locate(j,2*pt,[x[0] for x in rows],l,(l+r)/2,i+1)
-            locate(j,2*pt+1,[x[1] for x in rows],(l+r)/2,r,i+1)
-    for i,z in enumerate(seq):locate(i,1,z,cfg["mesh"][i],cfg["mesh"][i+1],0)
-    j,pt,v,V=addr
-    lower=V[-1].sqrt()
-    assert V[0]>0 and V[1]>0 and lower>mark[0]-mark[1]
-    eps=A(str(cfg["mark_tolerance"]))
-    upper=lower+eps
-    count=0
-    def prove_bound(B,depth):
-        nonlocal count
-        if all(x<upper*upper for x in B):
-            count+=1;return
-        if depth>=50:raise ValueError("axis upper")
-        l,r=split(B)
-        prove_bound(l,depth+1);prove_bound(r,depth+1)
-    for row in seq:prove_bound(row[-1],0)
-    return dict(span=j,node=pt,radius=str(v),values=[str(x) for x in V],
-                waist=str(mark[0]-mark[1]),lower=str(lower),upper=str(upper),leaves=count)
-def process(section,angles_left,angles_right):
-    stats=Counter();fails=[]
-    d=cfg["mesh"]
-    assert len(d)>2
-    for j in selection[section::4]:
-        A0=(coeff[-1]*models[-1][1][j]).tolist()
-        center=[make_field(A0,k,cfg,k+2==len(d)) for k in range(1)]
-        for p in range(3):
-            if p==2:new=center
-            else:
-                mat=(coeff[p]*models[p][1][j]).tolist()
-                new=[make_field(mat,k,cfg,k+2==len(d)) for k in range(1)]
-            for k,((X,g),(_,W)) in enumerate(zip(new,center)):
-                a=one-d[k];b=one-d[k+1];last=k+2==len(d)
-                zeroG=[[Poly([zero]) for a in r] for r in g]
-                R=[zipsub(u,w) for u,w in zip(g,W)] if p!=2 else zeroG
-                H=W+R+R+zeroG
-                if p==0:H.append(dots(X[:3],X[:3]))
-                why=cover(cfg,X,X,H,a,b,last,p==0,stats)
-                if why:fails.append([j,p,k]+why)
-        stats["angles"]+=1
-        if j==angles_left or j%64==63:log("RANGE",lo=angles_left,j=j,counter=stats,seconds=time.monotonic()-begin)
-        if sum(v for key,v in stats.items() if key not in ["ok","depth","angles","resolution"])>cfg["stop_after"]:break
-    jobs_out.put((section,stats,fails))
+def jets(x):
+    out=[[] for _ in range(6)]
+    for i in range(3):
+        y=[Poly(t) for t in x[6*i:6*i+6]]
+        for k in range(6):
+            out[k].append(sum(y[t]*int((-1)**(k-t)*comb(5,k)*comb(k,t)) for t in range(k+1)))
+    return out
+
+def val(p,k):return p[k] if k<len(p) else zero
+def cut(q):return Poly([q[i] for i in range(min(tail+1,len(q)))])
+def dot(x,y):return cut(sum(a*b for a,b in zip(x,y)))
+def prime(q):return cut(q.derivative()*(one/cfg["h"]))
+def ds(x):return [prime(q) for q in x]
+def inverse(q):
+    a=[one/q[0]]
+    for i in range(1,tail+1):
+        a.append(-a[0]*sum(a[i-k]*val(q,k) for k in range(1,i+1)))
+    return Poly(a)
+
+def product(y,k,l):
+    # Order l in the indicated metric coefficient.
+    if k==0:return sum((i*(l+2-i))*dot(y[i],y[l+2-i]) for i in range(1,l+2) if max(i,l+2-i)<len(y))
+    if k==1:return sum(i*dot(y[i],ds(y[l+1-i])) for i in range(1,l+2) if max(i,l+1-i)<len(y))
+    return sum(dot(ds(y[i]),ds(y[l-i])) for i in range(l+1) if max(i,l-i)<len(y))
+
+def powers(k):
+    return [(0,k-1),(1,k-1),(2,k)]
+
+def snapshot(X):
+    h=cfg["h"]
+    return np.array([[[float(val(p,k)*([one,one/h,2/h**2][k])) for p in row] for k in range(3)] for row in X])
+
+def observe(X,u):
+    k=np.arange(len(X))
+    b=[np.column_stack([comb(int(l),j)*[1,1,2][j]*u**(l-j) if l>=j else 0.*u for l in k]) for j in range(3)]
+    # Return true derivatives in u and phi, separately.
+    return np.array([b[i]@X[:,j] for i,j in [(0,0),(1,0),(0,1),(2,0),(1,1),(0,2)]])
+
+def dotf(x,y):return np.sum(x*y,axis=-1)
+def gram(Y):return np.array([dotf(Y[1],Y[1]),dotf(Y[1],Y[2]),dotf(Y[2],Y[2])])
+def ratio(g,h):
+    a,b,c=g;x,y,z=h
+    d=a*c-b*b
+    p=x/a
+    q=(y-p*b)/np.sqrt(d)
+    r=(c*x+a*z-2*b*y)/(2*d)
+    return r,np.hypot(p-r,q)
+def measures(U,W):
+    g=gram(U)
+    m,h=ratio(gram(W),g)
+    err=np.abs(m-1.)+h
+    N=np.cross(U[2],U[1])
+    z=np.sqrt(dotf(N,N))
+    II=[float(cfg["R"])*dotf(N,a)/z for a in U[3:]]
+    m,h=ratio(g,II)
+    return np.array([err,np.abs(m)+h,np.sqrt(dotf(U[0]-W[0],U[0]-W[0]))])
+
+def reflected(v,n,m):
+    s=[one*(-1)**j for j in range(m+1)]
+    D=v[n+3:];p=len(cfg["mesh"])-2
+    w=p*(m+1)
+    assert len(D)==3*w
+    u=[a*(-1)**(j+1) for j,a in enumerate(v[:n])]
+    return u+[v[n],2*waist_log-v[n+1],zero]+[D[t*w+j]*s[j%(m+1)] for t in (1,0,2) for j in range(w)]
+
+def meanseries(Y,limit):
+    c=cfg["C"];ell=cfg["L"]*cfg["mesh"][1]
+    F=[y[:3].copy() for y in Y]
+    frames=[]
+    for y in Y:
+        t=[p*(one/c) for p in ds(y[0])]
+        n=[t[1],-t[0],Poly([zero])]
+        frames.append((t,n,inverse(dot(t,ds(n)))))
+    M=len(Y)
+    div=inverse(sum(cut(r*r) for _,_,r in frames))
+    for k in range(3,limit+1):
+        # Particular solution relative to the middle with zero kth term.
+        target=[product(F[2],i,j) for i,j in powers(k)]
+        known=[];zz=Poly([zero]);pp=Poly([zero]);rr=Poly([zero])
+        for i,(x,(t,n,r)) in enumerate(zip(F,frames)):
+            a,b,g=[T-product(x,d,l) for T,(d,l) in zip(target,powers(k))]
+            h=a*(one/(2*k*ell));p=b*(one/(k*c))
+            q=cut((g*(one/(2*c))-prime(p))*r)
+            v=[cut(p*t[j]+q*n[j]) for j in (0,1)]+[h]
+            known.append(v)
+            d=[o-u for o,u in zip(Y[i][k],v)] if k<len(Y[i]) else [-u for u in v]
+            zz+=d[2];pp+=dot(d,t);rr+=cut(dot(d,n)*r)
+        z=zz*(one/M);p=pp*(one/M);q=cut(div*rr)
+        for x,v,(t,n,r) in zip(F,known,frames):
+            x.append([cut(v[j]+p*t[j]+q*r*n[j]) for j in (0,1)]+[v[2]+z])
+        for i,j in powers(k):
+            G=product(F[2],i,j)
+            for x in F:
+                r=product(x,i,j)-G
+                for u in (0,1,2):
+                    assert val(r,u).contains(0), (k,i,j,u,str(val(r,u)))
+    return F
+
+def eased(A,B,w):
+    # Match B through order two at the transition start u=w and return
+    # to A through order two at u=1 with a quadratic Hermite data set.
+    # Evaluate derivatives in each angular order in the scaled variable r.
+    z=1.-w
+    delta=np.zeros((3,3,3))
+    for sign,E in ((1,B),(-1,A)):
+        for i in range(3):
+            for k in range(i,len(E)):
+                delta[i]+=sign*comb(k,i)*z**i*w**(k-i)*E[k]
+    # delta[2] is a Taylor coefficient, not the full derivative
+    c=np.array([[1,0,0,-10,15,-6],[0,1,0,-6,8,-3],[0,0,1,-3,3,-1]])
+    return np.einsum("ik,iab->kab",c,delta)
+def bridge(A,B,w,u):
+    C=eased(A,B,w)
+    t=observe(C,u)
+    for i,j in enumerate([0,1,0,2,1,0]):t[i]/=(1.-w)**j
+    return observe(A,w+(1.-w)*u)+t
+
 def main():
-    global cfg,coeff,models,waist_k,jobs_out,begin,taper,selection
+    global cfg,coeff,models,waist_k,jobs_out,begin
     import multiprocessing as mp
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
     p=Path(cfg["sources"][0]["input"])
@@ -439,56 +293,53 @@ def main():
     assert cfg["R1"]*5>cfg["radius"] and cfg["odd_terms"]==0
     assert all(row[n]>cfg["R1"] for row in V)
     begin=time.monotonic()
+    global waist_log
+    waist_log=K.log()/2
+    V=V+[reflected(v,n,cfg["modes"]) for v in V[:2]]
     coeff=[bernstein(cfg,v[n:],K) for v in V]
     nt=cfg["quadrant"];D=cfg["order"]
     cfg["h"]=pi/(4*nt)
     models=[angles(zero,v[:n],cfg["top"],2*nt,D,C) for v in V]
-    dx=models[0][0][0]
-    dy=angles(pi/2,V[0][:n],cfg["top"],2*nt,D,C)[0][1]
-    # A strict obstruction to the old first span at exactly v=0.
-    phi=A("0.995")
-    w=V[0][:n]
-    speed=one+sum(x*(2*i*phi).cos() for i,x in enumerate(w,1))
-    curvature=sum(x*(4*i*phi).cos() for i,x in enumerate(waist_k))
-    raw_focus=abs(curvature*C/speed)
-    v=A("0.409")
-    i=next(k for k in range(len(cfg["mesh"])-1) if cfg["mesh"][k]<v<cfg["mesh"][k+1])
-    assert i>0
-    u=(v-cfg["mesh"][i])/(cfg["mesh"][i+1]-cfg["mesh"][i])
-    A0=coeff[0]*models[0][1][157]
-    X=[sum(comb(5,l)*(1-u)**(5-l)*u**l*A0[18*i+6*j+l,0] for l in range(6)) for j in range(3)]
-    radius=dot(X,X).sqrt()
-    log("UNPATCHED",curvature=str(curvature),turn=str(speed),radial=str(raw_focus),radius=str(radius),
-        ratio=str(raw_focus*radius/5))
-    assert radius*raw_focus>5
-    for turn,d in enumerate(cfg["tapers"]):
-        taper=A(str(d))
-        selection=[241] if d==0 else list(range(nt))
-        axis=axis_value(coeff[0],cfg,V[0][:n],[dx,dy])
-        log("AXIAL",**axis)
-        f=out/(str(turn)+"-axis.json");f.write_text(json.dumps(axis))
-        log("AXIAL_DATA",sha=hashlib.sha256(f.read_bytes()).hexdigest())
-        assert nt%4==0
-        jobs_out=mp.get_context("fork").Queue()
-        children=[]
-        for k in range(4):
-            z=mp.get_context("fork").Process(target=process,args=(k,k*nt//4,(k+1)*nt//4))
-            z.start();children.append(z)
-        stats=Counter();fails=[];seen=set()
-        for _ in children:
-            k,badges,why=jobs_out.get(timeout=14000)
-            assert k not in seen
-            seen.add(k)
-            dep=badges.pop("depth",0);res=badges.pop("resolution",0);stats["resolution"]=max(stats["resolution"],res);stats.update(badges)
-            stats["depth"]=max(stats["depth"],dep)
-            fails+=why
-        for p in children:
-            p.join();assert p.exitcode==0
-        assert len(seen)==4 and stats["angles"]==len(selection)
-        result=dict(stats=dict(stats),bad=sorted(fails),quadrant=nt,limit=cfg["limit"])
-        dest=out/(str(turn)+"-disks.json");dest.write_text(json.dumps(result))
-        result.pop("bad")
-        log("ENTIRE_FIVE",taper=cfg["tapers"][turn],**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k) for j,p,k,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
-    
-        if not fails:break
+    C0=[Matrix(Q.tolist()[:18]) for Q in coeff]
+    global tail
+    tail=2*cfg["through"]+4
+    assert cfg["order"]>tail
+    peaks={}
+    def keep(k,val,j,u,a,pos):
+        ix=np.argmax(val)
+        v=float(val[ix])
+        if k not in peaks or peaks[k][0]<v:peaks[k]=[v,j,float(u[ix]),float(a),pos]
+    u=np.linspace(0.,1.,101)
+    for j in range(nt):
+        phi=(2*j+1)*cfg['h']
+        Y=[jets((m*model[1][j]).tolist()) for m,model in zip(C0,models)]
+        # Check the physical quarter-turn relation between mirrored disks
+        # directly at the opposite angular center.
+        mid=snapshot(Y[2])
+        for a,b in [(0,3),(1,4),(2,2)]:
+            T=snapshot(jets((C0[a]*models[a][1][nt-1-j]).tolist()))
+            S=snapshot(Y[b])
+            diff=T[:,:,[1,0,2]]*np.array([1.,-1.,1.])[None,:,None]-S
+            assert np.max(abs(diff))<2.e-9, (a,b,j,np.max(abs(diff)))
+        F=meanseries(Y,cfg["through"])
+        orig=[snapshot(y) for y in Y];new=[snapshot(x) for x in F]
+        for n0 in cfg["orders"]:
+            for w in cfg["widths"]:
+                M=[z[:n0+1] for z in new]
+                core=[observe(z,w*u) for z in M]
+                outer=[bridge(a,b,w,u) for a,b in zip(orig,M)]
+                for P,tag,U in [(core,"series",w*u),(outer,"return",w+(1.-w)*u)]:
+                    for i in [0,1,2]:
+                        Vv=P[i];O=observe(orig[i],U)
+                        g,f,dist=measures(Vv,P[2])
+                        for name,x in zip(["error","focus","difference","derivative","acceleration"],
+                            [g,f,np.linalg.norm(Vv[0]-O[0],axis=1),np.linalg.norm(Vv[1]-O[1],axis=1),np.linalg.norm(Vv[3]-O[3],axis=1)]):
+                            keep(f"{n0}_{w}_{tag}_{name}",x,j,U,phi,i)
+        if (j+1)%32==0:log("FRONT",covered=j+1,seconds=time.monotonic()-begin)
+    dest=out/"joint-front.json";dest.write_text(json.dumps(peaks))
+    log("JOINT_RECURRENCE",panels=nt,seconds=time.monotonic()-begin,sha=hashlib.sha256(dest.read_bytes()).hexdigest())
+    for width in cfg["widths"]:
+        for degree in cfg["orders"]:
+            h=f"{degree}_{width}_"
+            log("SHARED_JET",degree=degree,width=width,results={k[len(h):]:v for k,v in peaks.items() if k.startswith(h)})
 if __name__=="__main__":main()
