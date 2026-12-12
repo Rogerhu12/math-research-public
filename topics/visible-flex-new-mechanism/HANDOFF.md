@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：210e0516b85f1f852318bd51768e75fb3f5850ce。
+最近已读公开根与本题 README 的提交：3c97377b078ba41c8dcbff4c782ec3f1591823ea。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -28,7 +28,7 @@
 
 [66弦全域2095 ppm及三网格](results/R940-simultaneous-displacements-on-an-entire-final-interval-and-three-meshes-for-the-66-chord-motion.md) D₀<2.98804、整管≥.29887；0<1−t≤.0975/216全段双签，107957/108000两距>.3000666/.00006194 D₀。续整时定g加密。
 
-[时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
+[应力矩固定损失](results/R940-the-translated-hyperbolic-moment-is-onto-with-a-fixed-loss-of-ten-derivatives-away-from-the-waist.md) 真行波第十导原子沿两族传播，固定离腰条带 H^k 映满时间 H^(k+10)，速度矩失九阶。待真帽支及非线性余界。
 
 [实盘经速投影](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#hard-radial-projection-on-the-nineteen-real-controls) 径向离散误<3e−15，谱.002189，粗焦.982漏独检1.076，近v=.000074。改含腰求积。
 
