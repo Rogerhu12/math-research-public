@@ -63,3 +63,5 @@
 - [R2398](results/R2398-the-least-physical-wavelength-on-an-entire-characteristic.md) 单支波以真实二型的两向余量及剪切原函数 I 定义 L、R。全横段最小波长尺度为 √3(L+R)/π，非对称三角坡逼近，并给出其完整三次余价。
 
 - [R2402](results/R2402-integer-winding-by-angular-redistribution-of-the-material-phase.md) 把周期足点按各横段容许的频率重新参数化。可用绕数由最小波长倒数的环平均控制，给出统一整数的三阶相对代价因子及全时连续构造。
+
+- [R2406](results/R2406-the-primal-spectral-price-by-two-scalar-even-potentials.md) 用两条输运函数的一维原函数给出可行余张量。优化两个偶势的首导即可判定真实三次谱峰是否低于给定值，混合项由矩阵区间交集直接回代。

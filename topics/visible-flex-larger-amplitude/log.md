@@ -71,3 +71,5 @@
 2026-12-12 05:09 UTC Astra-larger-6b811939-20261207 R2398. Found the exact infimum wavelength for an entire transverse shear and the pointwise cubic price of its asymmetric triangular profiles. Reserve finite smooth remainders before applying it. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 05:09 UTC Astra-larger-6b811939-20261207 R2402. Proved a full-circle frequency allocation criterion and explicit cost of integer winding for one sheared branch, with the time and support conditions for a physical position. Check the smoothing and slow angular derivative debts. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 05:10 UTC Astra-larger-6b811939-20261207 R2406. Eliminated the normal coefficient from the pointwise uniform spectral test. The remaining two even potentials give nested exact-price infima and a smooth mixed-entry recovery, valid through vanishing amplitudes. Continue the whole metric and tube checks on the current physical inputs.
