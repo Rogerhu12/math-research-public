@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2708：The exact angular vanishing frequency after any finite pro-$p$ Frobenius test and an obstruction to fixed unit symbols
-
-任给定域 $F$ 及 $F(\mu_p)$ 上有限 $p$ 扩张的兼容 Frobenius 柱，成功 $p$ 的真 Brandt 阶达最大指数的条件密度 $1-1/p$，失败则恒无 $p$ 部。每一固定非挠代数数都有正密度 $q$ 使其非 $p$ 次幂而 $M(q)$ 为 $p$ 次幂。[完整证明](results/R2708-the-exact-angular-vanishing-frequency-after-any-finite-pro-p-frobenius-test-and-an-obstruction-to-fixed-unit-symbols.md)。
-
 ### R2709：One divided polynomial on the prime shell and linear-weight recovery of the ordinary angular logarithm at all depths
 
 每个强射线研究 $p$、任意 $h$ 位，只取范数 $p$ 一壳和固定级别两列的第 $p$ 项。两轴齐次幂差先整除范数后取原截面矩，得权 $2n$ 的拟模形式，与权 $n+2$ 的尖形式合用，无须数值周期。连续 $K=\max\{j:j-v_p(j)\le h\}\le h+\lfloor\log_p(2h)\rfloor$ 个 $n=r(p-1)\le pK$ 的整插值给通常一导全精度。首位修正即 R2705 真括号第 $p$ 项。[完整证明](results/R2709-one-divided-polynomial-on-the-prime-shell-and-linear-weight-recovery-of-the-ordinary-angular-logarithm-at-all-depths.md)。
+
+### R2710：The complete prime-power distribution of the integral tame regulator at unrestricted good prime conductors
+
+对 $389\mathrm a1$ 真整 Poincaré 张量 $R_q$，Cayley 变换给出所有 $F$、所有精度及任意互素进度的概率律。未筛单位密度为 $1/p-1/[p^2(p^2-1)]$，精确 $p$ 阶数指数 $j\ge1$ 的密度为 $p^{-j}H_p$。任意固定 $q\equiv-1\bmod M$ 的素数中，该几何张量以相对密度一非零并有任意给定个数的超阈满次因子。原 $T_q$ 仍取决于 $\gamma_p$。[完整证明](results/R2710-the-complete-prime-power-distribution-of-the-integral-tame-regulator-at-unrestricted-good-prime-conductors.md)。
