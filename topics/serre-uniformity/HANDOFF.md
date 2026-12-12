@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：63838c6d110128b7b00566b3a8ad432b647f6697。
+最近读过 README 的提交：81e367fc60c954966f4332bfb78783a8078df218。
 
 ## 近期已证明
+
+- [**R2119-transporting-a-deep-elliptic-projector-to-a-complex-graph-at-the-degree-primes**](results/R2119-transporting-a-deep-elliptic-projector-to-a-complex-graph-at-the-degree-primes.md) 已证明。在 q=2 或 p 处，原图主极化若在绝对深度 N>200(1+log_q(2p)) 上有椭圆投影，则它在原几何二挠上读出的平面必在同型复图中出现，标架和 p 算子均保留。先通过形式群把截断同态读到原 q 幂挠点，再用判别式校正二次代数在该处的格。特别该平面不能让不同行且不同列的两个自由标记同时为奇。
 
 - [**R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels**](results/R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels.md) 已证明。两个自由标记的重复标签不同且单独标签也不同，则在全部奇素数 q≠p 上共同正赋值总质量 O(p)，与 H 无关。共同消失只能在 q<2p 的超奇异乘积处，逐处乘 log q 至多 32 log(64p⁴)。深共同消失迫使一个椭圆投影的拉回矩阵各项在四元数代数内交换，从而两个标记不可能同时在该平面为奇。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-one-local-hyperelliptic-target-for-each-deep-excess-of-a-free-mark**](results/R2119-one-local-hyperelliptic-target-for-each-deep-excess-of-a-free-mark.md) 已证明。对每个自由标记，除总质量 O(δ_p H+p²√(H log p)+p⁴log p) 及二处外，其 2H 正质量由全分裂处的单个光滑超椭圆水平目标承担。每处目标的 Legendre 参数及 j 都在 Q_q 内。若约化是乘积，q 还必须属于预先固定的总对数 O(p² log p) 的集合。非最近目标及所有并列项用全体目标的两两高度控制。
 
-- [**R2119-the-exact-legendre-disk-factorization-and-a-common-vertical-bound**](results/R2119-the-exact-legendre-disk-factorization-and-a-common-vertical-bound.md) 已证明。在每个 q∤2p 的潜在好位置，按有序二挠 Legendre 坐标把单个归一化 theta 值的赋值精确分解为竖直重数与同圆盘各水平零点距离之和。最大竖直重数的总对数质量 O(p² log p)，用避开水平零点的二幂阶单位根控制。除去总 log q 为 O(p² log p) 的固定集合，乘积处任意两个正赋值相差至多绝对倍数。
-
 ## 当前缺口和工作文件
 
-二和 p 处需要把截断提升与原特征零图核比较。无穷处也需要定量逼近。O(p) 与最小可能高度仍同阶，且相同行或列的两标记在普通处可有共同质量。
+还要证明二进处很深的两个零值给出同一深的投影，且其对原二挠框架的作用保留。普通处相同行列可能有任意大共同项。
 
-在 p 处从足够深的截断椭圆投影读出原 p² 挠上的兼容矩阵，搬运到特征零 CM 格。在二处处理带标记乘积理想的整模型。
+在带三阶满标架的固定 Siegel 模空间上，以记录二挠截面的有限正规化和乘积的闭浸入处理二处，连同 p 处完成有限共同质量界。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
