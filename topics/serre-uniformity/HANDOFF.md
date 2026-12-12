@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：0a21fe3eeb139f524e5cbcc833f9a44112b26808。
+最近读过 README 的提交：8622a52ca2a0cf5020fe679fd67b45b3ea322beb。
 
 ## 近期已证明
+
+- [**R2119-proportional-angular-directions-cannot-annihilate-all-short-trilinear-forms**](results/R2119-proportional-angular-directions-cannot-annihilate-all-short-trilinear-forms.md) 已证明。对普通类群中一般的固定长行组，若每行方向由同一射影参数经有理分式线性变换给出且角度成比例，则正比例三元组上至少一条短整式沿该参数不恒零。由相对理想指数的联合计数及对角曲线三线性消失格的精确余体积证明。
 
 - [**R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block**](results/R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block.md) 已证明。在稠密理想表所选每组三行上，构造三条独立整三线性式，系数至多 D^{23/100+o(1)}，求值可除列范数（至多损失次幂可忽略因子），且至少一条在任意稠密子列不恒零。临界列指数 1/4 下，若增强模数指数超过 221/600，则这些式的全部求值总秩至多二次量级。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-uniform-control-at-arbitrarily-slowly-growing-ramified-primes-in-the-quartic-spectra**](results/R2119-uniform-control-at-arbitrarily-slowly-growing-ramified-primes-in-the-quartic-spectra.md) 已证明。对完整 2p 图和两种早期图，每个实际分歧 q>3 的可分解约化比例至多 O_ε(q^{−1/2+ε})，无 p 损失。即使 q 增长任意慢也趋零。故任意实际非主域反序列逐曲线都有 1−o(1) 的极化给普通接触、指定扭曲无限阶点及满二进平移。用转换后的五族三元型和 Duke 的一致估计。
 
-- [**R2119-the-full-two-adic-translation-of-the-rational-contact-over-all-original-torsion**](results/R2119-the-full-two-adic-translation-of-the-rational-contact-over-all-original-torsion.md) 已证明。若有 q>37 在原 Cartan 域分歧且 2p 图极化在 q 有不可分解特殊纤维，则原有理接触坐标在原 E 全部分点域上的二进 Kummer 平移恰为整个 T₂E。对一族互异合成扭曲，联合平移含指数由字符秩和绝对常数控制的整格。
-
 ## 当前缺口和工作文件
 
-每个三元组至少一条求值非零。总秩可能小于三次量级，须排除对其他三元组的依赖。即使改进理想表阈值，也要相应控制产生共值理想的迹样本。
+这是最高次方向成比例时的障碍。要把任意低秩图化到该情形、非比例角度或可插值分支，并在同一稠密子图上使用。
 
-在仿射依赖情形分析最高次系数，若角度同时成比例则用各类之间的最小理想距离限制对角曲线的消失格。
+用列素理想处的仿射关系插值处理非零分母。再将三行的最高次方向独立性提升为总秩下界。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

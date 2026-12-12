@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-proportional-angular-directions-cannot-annihilate-all-short-trilinear-forms**](results/R2119-proportional-angular-directions-cannot-annihilate-all-short-trilinear-forms.md) 已证明。对普通类群中一般的固定长行组，若每行方向由同一射影参数经有理分式线性变换给出且角度成比例，则正比例三元组上至少一条短整式沿该参数不恒零。由相对理想指数的联合计数及对角曲线三线性消失格的精确余体积证明。
+
+这是最高次方向成比例时的障碍。要把任意低秩图化到该情形、非比例角度或可插值分支，并在同一稠密子图上使用。 用列素理想处的仿射关系插值处理非零分母。再将三行的最高次方向独立性提升为总秩下界。
+
 [**R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block**](results/R2119-a-strict-quarter-power-saving-in-every-selected-trilinear-ideal-block.md) 已证明。在稠密理想表所选每组三行上，构造三条独立整三线性式，系数至多 D^{23/100+o(1)}，求值可除列范数（至多损失次幂可忽略因子），且至少一条在任意稠密子列不恒零。临界列指数 1/4 下，若增强模数指数超过 221/600，则这些式的全部求值总秩至多二次量级。
 
 每个三元组至少一条求值非零。总秩可能小于三次量级，须排除对其他三元组的依赖。即使改进理想表阈值，也要相应控制产生共值理想的迹样本。 在仿射依赖情形分析最高次系数，若角度同时成比例则用各类之间的最小理想距离限制对角曲线的消失格。
