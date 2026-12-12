@@ -261,3 +261,19 @@ The run used the original T18 position, first derivatives and second derivatives
 On the finest grid the largest RMS speeds through degrees 3, 5 and 8 were respectively $.0000366534$, $.0000479849$ and $.0000650840$. Through degree 12 the largest input Euclidean norm was $.0001321095$ and the maximum component error after applying the finite linear response was below $2.85\,10^{-19}$. Both scalar mean constraints were below $1.05\,10^{-19}$. The decrease of the minimum Gram eigenvalue with refinement matters for full-field recovery. The two conforming mixed-harmonic trial energies on that mesh reach about $1.0103943$ compared with the exact energy one. This result prices a first variation for a prepared microgeometry; it neither realizes a nonlinear deformation with these loads nor bounds the full true chart error at one ppm.
 
 Run **49024714237**, job **150794414473**, artifact **16641252228**. [Native report and archive](https://github.com/Rogerhu12/math-research-public/actions/runs/49024714237)
+
+### Prices for a common physical area density on successively finer harmonic squares
+
+At thirteen clocks \(t_j=(1-\cos(\pi j/36))/2,\ j=0,3,\ldots,36\), integrate the three actual normalized physical measures \(dA/A,\ P\,dA/A,\ Q\,dA/A\), where \(P=(1+K/c^2)/2,\ Q=H/c,\ c=1/.29896\). On each trial harmonic square distribute each measure to the four neighboring vertices with bilinear nonnegative weights that sum to one. Within a fixed square mesh, allow the shared target node masses to be a single convex combination of the thirteen measured area distributions. Each row below is the largest normal RMS price across the thirteen clocks, evaluated on the finest physical quadrature (88 radial by 64 angular cells with order 4). The transferred column uses the weights selected on the independent 64-by-48 physical mesh.
+
+| Square subdivisions per side | Initial density as target | Time-uniform average | Transferred choice | Choice on fine mesh |
+|---:|---:|---:|---:|---:|
+| 4 | .0000245341 | .0000133525 | .0000133307 | .0000131744 |
+| 8 | .0000412255 | .0000267639 | .0000225585 | .0000223542 |
+| 16 | .0000652514 | .0000415087 | .0000352590 | .0000352171 |
+| 24 | .0000750760 | .0000482319 | .0000414043 | .0000413190 |
+| 32 | .0000806197 | .0000521499 | .0000451031 | .0000450343 |
+
+All entries round upward. At the finest square resolution the minimum mixing denominator across clocks was .27760568. The initial target uses zero speed at the initial clock. A convex mixture can charge that clock and lower the worst price across all clocks. On this extracted finite problem the transferred choice lowers the peak by more than 44 percent. These are first-order prices of the prepared signed patches on the computed square charts. The table leaves open the error in the true harmonic registration, the continuum between clocks and the passage from the local linear cost to a closed modified movie.
+
+The same run independently enclosed both physical vertical mirror perimeters at all 55 requested T18 angle nodes. The rounded printed balls at those nodes lie in \((9.1668404,9.1680576)\); this is a discrete check on the original movie. Run **49026211594**, job **150799205806**, artifact **16641019248**. [Full output and meshes](https://github.com/Rogerhu12/math-research-public/actions/runs/49026211594)
