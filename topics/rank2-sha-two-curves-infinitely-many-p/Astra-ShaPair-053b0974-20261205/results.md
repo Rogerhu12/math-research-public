@@ -63,3 +63,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.883.** [Exact Frobenius reciprocity for the first surviving coefficients on the two inert rows](results/R57-883.md). 对所有大惰性 p，b_s=a_{s+1}^p=−i a_{s+1}。一个辅助分裂素数校准两组首个齐次项的全部比例。R882 的两组非中心值和满足 U₂=iW₂，首项非零问题合一。
 
 - **R57.884.** [Exact angular lengths and doubling at an inert prime](results/R57-884.md). 每个非零角和超过必需赋值的部分都是通常扭曲簇 Ш 的偶长度。第一位的 Ш[λ] 同构于完整原 Selmerₚ。全族至少 3p/16+s_p/2−o(p) 个高权中心系数模 p 非零。
+
+- **R57.885.** [An integral determinant over the full second wild layer and its recovery from the old function](results/R57-885.md). 野分歧次数 p² 的整个扩张上，极大理想给出局部通常商的一个自由基。原 A 行前 p² 项恢复同一整行列式模 p，所有阶 p 角色的通常长度均可读至 p−1，反循环商是单位乘 Pfaffian 平方。
