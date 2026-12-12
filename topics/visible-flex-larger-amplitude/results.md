@@ -31,3 +31,5 @@
 - [R2970](results/R2970-all-thirteen-and-a-thick-quartic.md) R2698 同一初面已将 13 钟同时接入四次严格下降的全程运动。另可在 [.697,.703125] 换成 reach>.3307 的真实四次修正，段内含端点共 13 个整球均小于 .00625 ppb。两种路径的全程误差分开。
 
 - [R2300](results/R2300-a-whole-movie-decrease-on-the-same-marked-R2151-sphere.md) 原 R2151 的同一固定初面，393 钟实物全时峰严格下降 >.08145695 ppb，保 reach 与端点。另一路全时 <2.01889939 ppb，厚度待核。
+
+- [R2974](results/R2974-three-joint-physical-refinements.md) 同一 X 在 1/3、17/48 与 31/48 三个实物钟的整球最大谱误差都从 >.02 严格降至 (1/110,.01) ppb。前者已与 31/48 接入同一嵌入运动。
