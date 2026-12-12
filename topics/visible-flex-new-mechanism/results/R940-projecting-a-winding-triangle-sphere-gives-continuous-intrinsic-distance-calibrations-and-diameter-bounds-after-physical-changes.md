@@ -62,3 +62,18 @@ A third time-dependent physical field was added at actual focal contacts. The ba
 The rigorous lower three-point displacement is \(2.166284728795\) for both rigid signs, and \(2.166284728795-0.3D_0>0.00776267890\) in the directed witness calculation. The true terminal chord exceeds \(7.51539090275\). Thus the unmarked Hausdorff distance over all rigid alignments is greater than \(0.16015870156\). The bridge that linearly interpolates each layer's endpoint normalization while keeping the third layer's Gaussian time factor has reach at least \(0.04290770880\) for the entire interval. The intermediate Steiner-normalized time sections have a separate finite curvature audit; neither statement certifies the required \(D_0/10\) tube. The \(0.00249\) lower metric bound above applies to the two-layer object. The three-layer positions require their own distance certificates.
 
 [Three-layer geometry controls](../computations/20261212-directed-parent-triangle-diameter-of-the-spherical-three-layer-focal-repair.json) and [directed diameter and marks](../scripts/r940_certify_the_new_initial_diameter_both_geometric_marks_and_three_layer_bridge_by_propagating_the_actual_parent_mesh.py). Native run 48946788218, artifact 16605710799, ZIP SHA-256 8392bd8c257f412fd5a9600a3b7e802c245ec4b0dced15da372416f13330128e.
+
+
+## The other two edges matter on the focal-repaired sphere
+
+Both independent meshes of the three-layer object have 20,482 faces. Their largest Hausdorff thickness bounds are \(0.009180520\) and \(0.021853104\); the smallest projected singular values exceed \(0.9527930251\) and \(0.9117683844\). The proved initial chord exceeds \(7.03119\), so the task reach implies that \(r=0.7025\) is available. Each of the following intervals uses its own directed full-surface scalar calibration and the actual route of that edge. Printed lower endpoints are rounded down and upper endpoints up.
+
+| marked edge | initial intrinsic interval | terminal intrinsic interval |
+|---|---:|---:|
+| 1–2 | [6.82437674, 7.01204572] | [6.68999229, 6.80693948] |
+| 1–3 | [3.35526520, 3.41336620] | [4.41550061, 4.49836485] |
+| 2–3 | [3.48152558, 3.60853384] | [3.60565514, 3.65414239] |
+
+Edge 1–2 already forces relative metric error greater than \(0.00255733709\). The reverse comparison on edge 1–3 forces error greater than **\(0.25183803075\)**. Edge 2–3 has overlapping intervals. Thus this fixed pair of physical endpoints cannot attain the required metric accuracy with these three material correspondences and the requisite tube. Its positive complete bridge, checked strict material amplitude and unmarked image separation remain valid. The six true distance intervals replace the earlier chord-window screen as inputs for changing the two physical shapes and selecting different triangles.
+
+[Physical controls](../computations/20261212-directed-all-three-intrinsic-sides-and-both-directions-of-the-focal-repaired-physical-sphere.json) and [six directed evaluations](../scripts/r940_enclose_all_three_intrinsic_sides_at_both_ends_of_the_three_layer_focal_repaired_sphere.py). Native run 48947071237, artifact 16605287371, ZIP SHA-256 49e2e80ed024523b6474d9427171da0597b538bb14bf3bed033d8a21438e56ae.
