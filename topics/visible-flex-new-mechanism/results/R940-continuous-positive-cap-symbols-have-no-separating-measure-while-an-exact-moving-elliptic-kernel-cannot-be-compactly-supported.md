@@ -39,3 +39,37 @@ The same bounds allow any fixed number of derivatives in \(b\), with constants d
 One integration by parts in the nonzero direction \(\xi\) bounds the oscillatory double-frequency term. Disjoint packets have no quadratic cross terms. Fixed finite coefficients in their positive combination are obtained by multiplying their amplitudes by square roots.
 
 In particular, to produce a quadratic change of size \(\delta\) with a **fixed finite list of normalized packets and weights**, take the multiplier \(\lambda\sqrt\delta\) and \(\lambda=\delta^{-\eta}\), \(0<\eta<1/2\). The second spatial derivatives cost \(O(\delta^{1/2-\eta})\). The common first-order equation leaks by \(O(\delta^{1/2+(m-1)\eta})\), and the error in the displayed quadratic averages is \(O(\delta^{1+\eta})\). The first exponent can be made larger than any given number by fixing \(m\) before sending \(\delta\) to zero. These are uniform estimates for the constant-coefficient family on the packet support. A quantitative full-cap correction also requires the true variable-coefficient equations, the higher variations of the actual equations, and uniform control of the weights and supports used for successive normalized defects. Density on the interval gives no bound on those weights as the target changes.
+
+## Variable coefficients and rotating elliptic axes
+
+The packet construction remains compactly supported for an actual variable-coefficient operator
+\(L_t=a_t^{ij}(x)\partial_{ij}+\beta_t^i(x)\partial_i+c_t(x)\).
+Use \(q_t(x)=a_t^{ij}(x)\xi_i\xi_j\) and
+\(B_t=2a_t^{ij}(x)\xi_i\partial_j+\beta_t^i(x)\xi_i\).
+Conjugation gives exactly the same three terms, including the unchanged zeroth-order term in \(L_t\). The recursion divides by \(q_t(x)\) at each step. The displayed estimates hold uniformly on the support when \(q_t\) is uniformly positive there and the finitely many required coefficient derivatives are bounded uniformly in \(t\). The leading averaged quadratic integrand now has the factor \(q_t(x)^{-2}\) inside the integral.
+
+At a fixed point, write the real positive binary quadratic form at slope \(s\) as \(a(t)((s-\mu(t))^2+\nu(t)^2)\), \(\nu>0\). When the two numerator directions span \((s-\mu)^2-\nu^2\) and \(2\nu(s-\mu)\), obtain, up to an invertible real two-by-two factor depending on \(t\), the complex kernel \((s-z)^{-2}\) with \(z=\mu+i\nu\). Suppose \(t\mapsto z\) describes a simple compact \(C^1\) arc \(\Gamma\) in the open upper half-plane. The cone of these complex kernels with real positive coefficients is dense in \(C(\Gamma,\mathbb C)\) over the reals.
+
+In fact, a separating real functional would yield a finite complex measure \(\mu\) on \(\Gamma\) with \(\operatorname{Re}\int(s-z)^{-2}d\mu(z)\ge0\) for all real \(s\). Integration over the real line forces equality. Add the reflected conjugate measure on the lower arc. The derivative of the Cauchy transform of this combined measure vanishes on the real line, hence throughout the connected complement of the two arcs. The transform tends to zero at infinity, so it vanishes there. The arcs have zero plane area and the Cauchy transform of a finite measure belongs locally to \(L^1\). Its distributional \(\bar\partial\) recovers the measure up to a nonzero constant; it must be zero. Restricting to the upper arc gives \(\mu=0\). A \(C^1\) simple closed loop behaves differently, since integrating the derivative kernel against the nonzero complex measure \(dz\) around the loop gives zero.
+
+## Positive weights with explicit cost on a whole complex shape arc
+
+The unit-direction kernel is \(K_\theta(z)=(\sin\theta-z\cos\theta)^{-2}\) for \(0\le\theta<\pi\), including the vertical slope. Write \(\zeta=(z-i)/(z+i)\), so \(\rho=\max_\Gamma|\zeta|<1\). Consider a complex polynomial \(P(\zeta)=\sum_{j=0}^d a_j\zeta^j\) approximating the actual transformed target so that \(4P(\zeta)/(z+i)^2\) has known uniform residual on \(\Gamma\). Define
+\[
+ M=2\sum_{j=0}^d |a_j|/(j+1),\qquad
+ w(\theta)=M+2\operatorname{Re}\sum_{j=0}^d
+ \frac{(-1)^j a_j}{j+1}e^{2i(j+1)\theta}.
+\]
+Then \(w\ge0\), its mass under \(d\theta/\pi\) is \(M\), and
+\[
+ \int_0^\pi w(\theta)K_\theta(z)\,\frac{d\theta}{\pi}
+    =\frac{4P(\zeta)}{(z+i)^2}.
+\]
+Indeed \(K_\theta(z)=4(z+i)^{-2}\sum_{j\ge0}(-1)^j(j+1)\zeta^j e^{-2i(j+1)\theta}\), absolutely and uniformly on the compact arc.
+
+There is an explicit finite implementation with these same nonnegative weights. Use \(N>2d+3\) equally spaced angles and their weights \(w(j\pi/N)/N\); their sum is exactly \(M\). Put \(k=N-d-2\). All kernel terms of degree less than \(k\) integrate exactly because the angular product has no nonzero frequency divisible by \(N\). The uniform quadrature error is at most
+\[
+ \frac{8M}{\min_\Gamma|z+i|^2}\,
+ \rho^k\left(\frac{k+1}{1-\rho}+\frac{\rho}{(1-\rho)^2}\right).
+\]
+Thus analytic or polynomially fitted residuals on a continuum of axes admit a finite positive packet budget with known total mass and uniform accuracy. To use this estimate in a physical correction one must also bound the fitting residual, the physical coefficients over each spatial support, the derivative cost after separating packets, and the nonlinear extrapolation. No global sphere or true cap is inferred from the symbol calculation alone.
