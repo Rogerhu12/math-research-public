@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2605（The difference of two actual trace indices is the real norm kernel length without a companion row condition）**。去掉 R2601 的伴点检测。令 $j_D$ 为 $D=A,C$ 两单迹在各 CM 槽的旋转含量之和（惯性计两次）。原迹非挠当且仅当交换迹非挠且实范数核通常 Selmer 余秩为 $p-1$，此时整个核主部长度 $j_A-j_C$。在短导子族等于两套真实剩余轨道长度之差（计两槽），相等即给原通常主部零。[完整证明](results/R2605-the-difference-of-two-actual-trace-indices-is-the-real-norm-kernel-length-without-a-companion-row-condition.md)。
+
 - **R2604（A nonzero central commutator of two genuine global point products at every large prime）**。两类充分大 $p$，固定 Poincaré 1-motive 及独立有理源 $P,Q$，有限函数表中同一函数在两源的真辅助 Frobenius 积，其中心交换子阶恰 $p^{e-w_p(U)-w_p(V)+2}$。源交换取逆，相等则为一。存在一对真实支撑上的带权中心同样大，尚需回到原角矩。[完整证明](results/R2604-a-nonzero-central-commutator-of-two-genuine-global-point-products-at-every-large-prime.md)。
 
 - **R2603（Minimal analytic rank for every primitive second wild layer at split and inert primes）**。两型充分大 $p$，任意相容驯角及导子 $p^3$ 原始阶 $p^2$ 野角，真实自对偶 CM Hecke 函数在中心皆达符号最小阶零或一。带对数截断逆引入一枚标记素数，临界角格线筛掉除至多两枚外的小素因子，并逐素幂控制重数。[完整证明](results/R2603-minimal-analytic-rank-for-every-primitive-second-wild-layer-at-split-and-inert-primes.md)。
