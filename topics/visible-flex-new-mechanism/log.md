@@ -366,3 +366,5 @@ B　十八次实物973钟的有号焦独网给内.301696、外.303580。单镜�
 - 2026-12-12 15:03:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
 
 - 2026-12-12 15:04:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[17姿四层余两父片](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#fourth-layer-on-seventeen-poses-leaves-two-parent-panels) 同靶 E₃>115.56282072、E₄>96.15644537 ppm，108全域余(173或174,2,39)两整片焦。续补。 实位工作流换为四层球算术及常时间核。
+
+B 2026-12-12 16:22 UTC。e51bf011闭球一主率a.e.绝对饱和、C²像及可微K推出圆球；838c1f35给精确R且全粗的三镜C¹,¹反例，可近5R圆球。二者经C/D独审，未向不同极值权转移假设。正K开域的C²,β内蕴靶给局部正则。b905548c完成C²,α真物的全球等面积、十二镜弧三Gram同图。48989186951完成W/G₀的三网曲率与结式定位，78c3e6b8。JT54全域457 ppm，初始材料仍有9.09648606 ppm无标面积阻碍，正在直接对两条实物校准五量。
