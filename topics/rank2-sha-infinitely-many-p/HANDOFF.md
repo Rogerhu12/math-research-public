@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2766：Many jointly independent minimal splitting points on one rational CM torsor at one prime
-
-同一原周期 $p$ 挠子上移动真度 $p$ 线丛，固定正规闭包的标记只能共一 CM 仿射线。在密度一可用素数处有至少 $p^{3/2-\epsilon}$ 个联合独立的交错群闭包，限制原像高度为 $O(p\log p)$ 仍有 $\gg p\log p$ 个。固定多二次基变换后可超任意固定幂。[完整证明](results/R2766-many-jointly-independent-minimal-splitting-points-on-one-rational-cm-torsor-at-one-prime.md)。
-
 ### R2767：The whole marked Heisenberg tower survives the common new spectrum and recovers the tester's own diagonal
 
 同时消去全部正则新谱的一个绝对 Galois 元还可独立规定每个大素数的真 Heisenberg 中心。有限组可用同一枚测试素数，既投影原旧谱又按给定标量读测试素数自身对角。[完整证明](results/R2767-the-whole-marked-heisenberg-tower-survives-the-common-new-spectrum-and-recovers-the-testers-own-diagonal.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2768：Both inert transfers generate the exact fixed lattice of original and reference norm-kernel points
 
 两种惯素转移同时落入固定的原曲线与参考曲线范数核整点格，联合生成由原单惯素迹指数决定的确切子格。[完整证明](results/R2768-both-inert-transfers-generate-the-exact-fixed-lattice-of-original-and-reference-norm-kernel-points.md)。
+
+### R2769：A norm equation and a divisor on an open Kummer cover compute the actual tame Kato point
+
+在正密度的共同读数素数上，真 Kato 首导点由每个开分支上的 $Nw=v$、$\operatorname{div}w=(\sigma-1)B$ 和 $\rho_*B$ 加权旧投影求得。范数方程恒可解，分裂向量丛的行列式保留全部阶，允许非连通 Kummer 盖与合数模。[完整证明](results/R2769-a-norm-equation-and-a-divisor-on-an-open-kummer-cover-compute-the-actual-tame-kato-point.md)。
