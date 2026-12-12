@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b3ebb738cc61f57d33419f102949aeb3278d502c
+最近读过的提交：f981bfeac1ab6661f3bf4b517d932d89f6ae85ed
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2582：Prescribing all quadratic Monsky nullities and isolating the original usual group over growing tame fields
-
-四素数有向图使多二次角色的纯二 Selmer 维数按任意 $f(0)=0$ 取 $2(1-f(x))$。取仅原点为零，得固定无限多二次域 $H_\infty$ 上整点不增，各奇 $p$ 通常主部的可除部分全来自原域。密度一 $p$ 可在共享分歧 $q$ 的整环类塔上消去可增长多二次组合的全部非平凡属主部，仍须界原分量。[完整证明](results/R2582-prescribing-all-quadratic-monsky-nullities-and-isolating-the-original-usual-group-over-growing-tame-fields.md)。
-
 ### R2583：One quadratically visible half-index reads both principal slopes up to a growing prime bound
 
 以 $p\pm1$ 的小公倍数与 Thorner–Zaman 界选择 $q=\exp(o(Y))$ 二次单位种子。$n=(q-1)/2$ 的同一原整数 $B_n$ 同时精确读全部 $p\le Y$ 两型中心斜率至预算深度，且 $q\nmid B_n$。若通常有限处只有有限枚，额外光滑因子中与小中央值 $b_q$ 互素部分已有 $\exp((1+o(1))Y)$，尚须上界。[完整证明](results/R2583-one-quadratically-visible-half-index-reads-both-principal-slopes-up-to-a-growing-prime-bound.md)。
+
+### R2584：A genuine two-point split auxiliary determinant for every sufficiently large inert study prime
+
+对一切充分大惰性 $p$ 及任 $e>C_p$，有普通 $q$ 全裂 $E[p^{2e}]$，两个独立真点中一点的整数倍 $[-p]^eP$ 的原生扭约化 $A$ 与另一点通常 Kummer 行 $B$ 满足 $v_p(\det(A,B))+v_p(w_q(P))\le C_p$。原处利用 Lubin–Tate、范数相容单位和迹零投影。[完整证明](results/R2584-a-genuine-two-point-split-auxiliary-determinant-for-every-sufficiently-large-inert-study-prime.md)。
