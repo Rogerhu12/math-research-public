@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2736：One fixed anticyclotomic tower and a common orbit parameter for arbitrary simultaneous split angular labels
-
-用同一固定反圆分环类塔和共同外 CM 轨道参数，在任意有限个切换素数独立实现规定的分裂角标记，两个 CM 取向按无序对使用。[完整证明](results/R2736-one-fixed-anticyclotomic-tower-and-a-common-orbit-parameter-for-arbitrary-simultaneous-split-angular-labels.md)。
-
 ### R2737：A unit Kato cofactor on unsieved tame group rings and the integral sum over all imprimitive faces
 
 任意多好驯素导子、非 CM 曲线非异常大素数，完整原群环上的 Kato 向量为全局余子式整倍，普通处倍数为单位。原始与补因子元素经所有非本原面的整范数和互相恢复，无须除以非单位欧拉因子。[完整证明](results/R2737-a-unit-kato-cofactor-on-unsieved-tame-group-rings-and-the-integral-sum-over-all-imprimitive-faces.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2738：Two independent integral elliptic-unit moments and their exact tame residues on one fixed curve
 
 固定秩三曲线阶六和阶三标记在两处分裂乘法素数处绝对 Kummer 赋值独立，窗口内各奇权均有两条原始积分矩，联合 Galois 像满双份直和。整批单三挠切线根域与全部通常模 $p$ Selmer 类的域相对除域严格线性不交。[完整证明](results/R2738-two-independent-integral-elliptic-unit-moments-and-their-exact-tame-residues-on-one-fixed-curve.md)。
+
+### R2739：One nonreal cubic auxiliary turns the original self-pairings into fully ramified quadratic angular moments
+
+一枚固定非实三次辅助角色将原自配对化为全分歧二次角矩，得六矩反演与可移除的欧拉因子。[完整证明](results/R2739-one-nonreal-cubic-auxiliary-turns-the-original-self-pairings-into-fully-ramified-quadratic-angular-moments.md)。
