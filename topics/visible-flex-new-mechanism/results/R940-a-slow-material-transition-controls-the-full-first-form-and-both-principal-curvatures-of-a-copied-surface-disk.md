@@ -1,0 +1,33 @@
+# Gluing a registered surface disk with control of its first form and both principal curvatures
+
+Consider a compact continuous family of regular \(C^2\) maps \(F_t\) on the same material coordinate neighborhood, with their two-jets continuous in space and time. Let \(Z=F_1\) be the template, and place the center at \(x=0\). Choose in each physical tangent plane the orthonormal frame obtained by Gram–Schmidt from the material derivatives in their order, followed by its oriented normal. In this moving frame and relative to the center, write \(F_t=(U_t,z_t)\). The matrix \(A_t=DU_t(0)\) is upper triangular with positive diagonal, \(Dz_t(0)=0\), and \(b_t=D^2z_t(0)\). Let \(B=A_1\) and \(S_t=A_t^{-T}b_t A_t^{-1}\). The eigenvalues of \(S_t\) are the two signed principal curvatures.
+
+For a common material cutoff \(c\in[0,1]\) define
+\[
+ G_t(c)=(1-c)A_t^TA_t+cB^TB,\qquad C_t(c)^TC_t(c)=G_t(c),
+ \quad C_t(c)\ \text{upper triangular with positive diagonal},
+\]
+\[
+ S_t(c)=(1-c)S_t+cS_1,\qquad H_t(c)=C_t(c)^TS_t(c)C_t(c).
+\]
+On the patch define actual physical position by its planar and normal coordinates
+\[
+ \begin{split}
+ P_t(x)&=C_t(c)x+(1-c)(U_t(x)-A_tx)+c(U_1(x)-Bx),\\
+ h_t(x)&=\tfrac12 x^TH_t(c)x
+ +(1-c)(z_t(x)-\tfrac12x^Tb_tx)+c(z_1(x)-\tfrac12x^Tb_1x).
+ \end{split}
+\]
+For \(c=1\) this installs the same entire template disk in each moving frame. For \(c=0\) the old physical surface and both jets are recovered. At the terminal time the entire patch, including its transition, agrees with \(Z\). All formulas are in one material chart.
+
+Take a \(C^2\) profile with constant plateaus, evaluated at \(\log(R/|x|)/L\) between radii \(R e^{-L}\) and \(R\). In the transition, \(|x||Dc|\le C/L\) and \(|x|^2|D^2c|\le C/L+C/L^2\). A smooth squared radius comparable to \(|x|^2\), with first derivative \(O(|x|)\) and bounded second derivative, has the same estimates, with correspondingly changed constants. Compact regularity gives a common positive lower bound for \(\sigma_{\min}(C_t(c))\) and uniform bounds for its first two derivatives in \(c\).
+
+Differentiation gives \(DP_t=C_t(c)+O(R+1/L)\), \(Dh_t=O(|x|)\), and \(D^2P_t=O(1+1/(L|x|))\). If \(\omega(R)\) is a common modulus of continuity for the original material Hessians, \(D^2h_t=H_t(c)+O(\omega(R)+1/L)\). In particular projection of the potentially large horizontal second derivative onto the true normal costs at most \(O(R+1/L)\), since the normal differs from the moving frame normal by \(O(|x|)\). The surface remains immersed for sufficiently small \(R\) and large \(L\). Its first form is \(G_t(c)+O(R+1/L)\). In the planar coordinates \(P_t\) its first form differs from the identity by \(O(R^2)\), and its shape operator differs from \(S_t(c)\) by \(O(R+\omega(R)+1/L)\), up to the corresponding orthonormal identification. These conclusions are uniform over time. In particular the transition's two signed principal curvatures obey the extremal eigenvalue bounds for the convex combination, up to that error. The same estimates hold at the plateaus by continuity.
+
+If \((1-\epsilon)A_0^TA_0\preceq A_t^TA_t\preceq(1+\epsilon)A_0^TA_0\), the same inequalities hold between \(G_t(c)\) and \(G_0(c)\) at every common \(c\). The construction therefore controls the full relative metric against the new induced initial metric on the transition as well as its principal curvatures. The lower singular-value bound is needed when converting additive errors to relative errors. No assertion about distant normal feet follows from the local inequalities alone. The radius and length define the actual physical object; varying them is a new construction. The material size of the exact core decreases as \(L\) increases.
+
+## The two centrally paired Hu caps
+
+The actual sixteen registered disks are retained from the finite positions with a changed initial metric. A subsequent finite-strength world supplies both the old initial cap and the physical time slices. The quadratic material radius includes \(|Z(x)-Z(0)|^2/.176^2\). For the finite tests, write the displayed position as \((1-c)F_t+c(F_t(0)+E_t v)\), with \(E_t\) the true orthonormal frame. The implementation evaluates the smooth divided differences of each Cholesky entry to obtain \(v\) even at zero cutoff. Replace \(v\) by a radial vector function that equals \(v\) for \(|v|\le .185\), has norm less than .215 throughout and is \(C^2\). The template radius is less than .176 wherever \(c>0\). Both the exact cores and the entire terminal surface are therefore retained. On sufficiently small patches the radial bound is inactive, so the local estimates above still apply. The actual initial centers have norm below 1.106977, and the previous soft portions have norm below 1.306977. Hence every new initial soft point has norm below 1.321977; the original rigid outer material is retained. The actual finite transition and its contacts require independent pricing at every selected width.
+
+[Physical reconstruction and complete finite measurements](../scripts/r940_glue_the_same_physical_hu_material_disks_by_interpolating_their_full_tangent_metrics_and_shape_operators.py).
