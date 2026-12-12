@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import numpy as np
 import normalized_gauss_support_metric_and_contact_windows as cones
+import mixed_support_separation_on_rear_and_front_rolling_centers as separation
 import fit_signed_gauss_supports_on_actual_separated_material_regions_and_price_both_complete_torus_metrics as old
 from returned_signed_support_torus_before_area_scale_release import ID,ZIP
 
@@ -204,6 +205,18 @@ def main():
     used=list(dict.fromkeys([0]+[k for k in select if k is not None]))
     ht=np.unique(np.r_[kn,ts[::7],ts[315],ts[-1],(np.arange(63)+.517)/63])
     _,_,_,_,lv=price(ht,idx[::8],base.model.fit.points((17,23)),(45,49),used,True)
+    # All mixed material pairs on the original separated-body stations, including pairs outside the search tube by a global support bound.
+    # This is a finite diagnostic for a conditional transfer whose requested old full reach is still open.
+    tested=list(dict.fromkeys([*used,*(rank(h,[k for k in fine if k],0)[:1])]))
+    cross={k:[] for k in tested}
+    for t in np.unique(np.r_[kn,ts[315]]):
+        ph=Phase(b,t,(51,57),16);_,_,_,P,_,_=ph.geometry((51,57))
+        X,_,n,_=ph.raw(W.gf.x,W.gf);num=len(b.axes)
+        for k in tested:
+            hcoef=P@(base.model.op.interpolate(t,kn,trials[k])/DEN)
+            state=separation.mixed_window(W.gf.x,X,n,b,ph.cover,hcoef[:num],radius)
+            cross[k].append(dict(time=float(t),**state))
+    S['old_center_mixed_region_windows']=cross
     S.update(finished=True,grids=[len(fine_t),len(W.q),len(W.gf.x),len(ht)],selection=select,metric=h.tolist(),geometry=g.tolist(),
              orientation=o.tolist(),scale=sc.tolist(),laws={k:dict(range=np.ptp(np.array(v)[:,:-1],axis=0).tolist(),terminal=(np.array(v[-1])[:-1]-v[0][:-1]).tolist(),
                                                            max_area_quadrature_gap=float(np.abs(np.array(v)[:,-1]).max()))

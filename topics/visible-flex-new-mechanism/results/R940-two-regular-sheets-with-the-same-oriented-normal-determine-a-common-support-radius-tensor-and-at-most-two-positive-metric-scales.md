@@ -85,3 +85,21 @@ $$
  [2.3+.7\cos v+(x+\sigma y)L\cos v][.7+(x+\sigma y)M].
 $$
 At $x=.007,\ y=-.024$ its 8192-node value was $1.60528924015$. The pure quadratic coefficient vanished at roundoff and the off-diagonal coefficient was $-.10854123325$. This tests the algebra. The Bour coefficients and geometric prices come from their own saved world.
+
+## Rolling balls for differently supported sheets
+
+Suppose the old compact oriented embedded surface has reach at least $R>0$. On each of finitely many protected material regions use a spherical support $f_p$ constant as a function choice on that region, with agreement in a neighborhood of the cuts. Its new contact point is $Y(p)=X(p)+f_p(N_p)N_p+\nabla f_p(N_p)$. Suppose $0<r\le R$ and all these functions satisfy $R I\pm(\operatorname{Hess}f_p+f_pI)\succeq rI$ on the sphere. For an ordered pair of old feet set
+$$
+ a=X(p)-RN_p,\qquad b=X(q)+RN_q,\qquad w=(b-a)/|b-a|.
+$$
+The old opposite open balls are disjoint, so $|b-a|\ge2R$. A sufficient condition for the new embedded surface to have reach at least $r$ is the following scalar test for every ordered pair:
+$$
+ |b-a|-2R\ \ge\ f_p(w)-f_q(w).
+$$
+In the two-region construction $f_p=h+\sigma_pk$, the common $h$ disappears. Same-region pairs already pass. If $\sigma_p\ne\sigma_q$, pairs with $|b-a|\ge 2R+2\|k\|_\infty$ also pass. The remaining condition is linear in $k$ and uses its value at a direction determined by the old world.
+
+Indeed put the body with support $R+f_p(u)$ at $a$ and the body with support $R-f_q(-u)$ at $b$. The curvature-radius hypotheses express both as Minkowski sums with the closed radius-$r$ ball. The support in direction $w$ of the first and in direction $-w$ of the second sum to $2R+f_p(w)-f_q(w)$. The test therefore separates their interiors by a plane perpendicular to $w$. At each $Y(p)$ the first body and its outer counterpart have contact at $N_p$ and $-N_p$ respectively. Their two inscribed radius-$r$ balls centered at $Y(p)\mp rN_p$ have disjoint interiors for all ordered pairs. The same argument applies throughout the straight coefficient homotopy $\theta f$, $0\le\theta\le1$. The tangent update along this homotopy is nonsingular because $\|C_f\|\le R-r<R$ and $\|S\|\le1/R$. Each local sheet stays outside its two open tangent balls: at any other foot its two convex bodies touch, so that foot cannot belong to the interior of an opposite body. This bounds both local principal curvatures by $1/r$.
+
+For completeness, two normal segments $Y(p)+sN_p=Y(q)+tN_q$ with $|s|,|t|<r$ would put an opposite pair of centers at distance less than $2r$ if $s\ne t$. At $s=t$ equality forces $N_p=N_q$ and $Y(p)=Y(q)$. Before a first loss of embeddedness the open normal tube is consequently injective. At a first collision of distinct material points the two open tube maps are local diffeomorphisms by the curvature bound. Their overlapping neighborhoods persist for nearby earlier times by local invertibility with a parameter, contradicting tube injectivity there. Compactness and local immersion exclude a first collision approaching the material diagonal. This proves embedding throughout and then the radius-$r$ reach bound. The usual tubular endpoint may be attained.
+
+A subsequent positive global scaling multiplies the resulting reach by that same scale. The finite driver measures the mixed separating-plane gap on the actual old center pairs inside the required search band. A numerical old gap and a finite set of directions do not certify the old full reach or the uniform spherical curvature-radius bounds.
