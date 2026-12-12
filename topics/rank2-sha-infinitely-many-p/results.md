@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2492（A deterministic height cutoff for all original finite Selmer depths from one Gaussian ray character）**。两高斯曲线共同的有限辅助集合，$d=p-1$（普通）或 $p^2-1$（惰性），至多 $Cd$ 个分裂素数 $\ell\le\exp(Cd\log p)$ 使全 $\mathrm{Sel}_p$ 同时单射，确定性检验全部真实下降层。假设 ERH 高度界可降至 $Cd^2\log^2p$。[完整证明](results/R2492-a-deterministic-height-cutoff-for-all-original-finite-selmer-depths-from-one-gaussian-ray-character.md)。
+
 - **R2491（Weak ramification at the original ordinary place in one cyclic character field and the strict ray class quotient）**。单字符域第 $j$ 层相对次数 $(r-1)r^{j-1}$，给完整惯性阶和严格理想类群商。未除二级类在原处 $\lambda_r=2$ 恰为弱分歧且导子平方，失败时全裂。唯一可能图关系仅来自原有理严格类。[完整证明](results/R2491-weak-ramification-at-the-original-ordinary-place-in-one-cyclic-character-field-and-the-strict-ray-class-quotient.md)。
 
 - **R2490（Prescribing the Hilbert traces on complete ramified ideal subgroups and boxes of split ideal translates）**。在同一极大 CM 域指定劈裂理想幂盒和全分歧理想子群的真一阶导数相位，完整 $AD$ 迹非零。可令 $[\mathrm{Cl}_F[2]:A]$ 一致有界，但剩余商仍至少 $|\mathrm{disc}F|^{1/2-o(1)}$。[完整证明](results/R2490-prescribing-the-hilbert-traces-on-complete-ramified-ideal-subgroups-and-boxes-of-split-ideal-translates.md)。
