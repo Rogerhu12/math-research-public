@@ -18,7 +18,7 @@ $$
 $$
 Store corrections at steps 1, 3 and 5. At time zero store zero identically in all cases. The corrected map is $A_t+B_jY_j(t)$ where $Y_j$ is the single cosine-node interpolant of the saved vectors at level $j$.
 
-| Level | Shoulder degree | Angular order | Disk count | Training grid | Time degree |
+|Level|Shoulder degree|Angular order|Disk count|Training grid|Time degree|
 |---:|---:|---:|---:|---|---:|
 |1|36|33|18|94,68,71|32|
 |2|47|45|25|114,81,83|64|
@@ -28,17 +28,17 @@ Store corrections at steps 1, 3 and 5. At time zero store zero identically in al
 
 For the ideal cosine interpolants the polynomial numerator argument in R2130 still uses degree $2(n+25)$ because $n\ge16$. The first spatial grid is $(157,103,111)$. The last spatial grid is $(227,151,163)$ at 83 uniform times plus the three computed peak times of the first test. The first two error columns are the oversampled value and the all-time estimate on the **first grid**. Curvature readings are sampled on that grid at the R2130 diagnostic nodes. The last column measures the largest second-derivative change from $A_t$, not from $P_t$.
 
-| Level | Steps | Sample ppm | Time formula ppm | Independent peak time | Independent ppm | Curvature | Second change |
+|Level|Steps|Sample ppm|Time formula ppm|Independent peak time|Independent ppm|Curvature|Second change|
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 1 | 0.583133995 | 0.589447970 | 0.2443006 | 0.584392577 | 3.010084 | 0.001251 |
-| 1 | 3 | 0.583233357 | 0.589548408 | 0.2443006 | 0.584243729 | 3.010084 | 0.001253 |
-| 1 | 5 | 0.738557663 | 0.757757285 | 0.4270169 | 0.737379353 | 3.010082 | 0.001266 |
-| 2 | 1 | 0.009782159 | 0.009873180 | 0.0140107 | 0.009811963 | 3.010099 | 0.001233 |
-| 2 | 3 | 0.009801883 | 0.009893127 | 0.0140954 | 0.009832628 | 3.010099 | 0.001233 |
-| 2 | 5 | 0.005940007 | 0.005995139 | 0.0135076 | 0.005937812 | 3.010107 | 0.001235 |
-| 3 | 1 | 0.004282877 | 0.004322931 | 0.0150319 | 0.004328507 | 3.010122 | 0.003303 |
-| 3 | 3 | 0.004288998 | 0.004329122 | 0.0150963 | 0.004338074 | 3.010122 | 0.003278 |
-| 3 | 5 | 0.002591017 | 0.002615271 | 0.0152254 | 0.002607810 | 3.010123 | 0.003291 |
+|1|1|0.583133995|0.589447970|0.2443006|0.584392577|3.010084|0.001251|
+|1|3|0.583233357|0.589548408|0.2443006|0.584243729|3.010084|0.001253|
+|1|5|0.738557663|0.757757285|0.4270169|0.737379353|3.010082|0.001266|
+|2|1|0.009782159|0.009873180|0.0140107|0.009811963|3.010099|0.001233|
+|2|3|0.009801883|0.009893127|0.0140954|0.009832628|3.010099|0.001233|
+|2|5|0.005940007|0.005995139|0.0135076|0.005937812|3.010107|0.001235|
+|3|1|0.004282877|0.004322931|0.0150319|0.004328507|3.010122|0.003303|
+|3|3|0.004288998|0.004329122|0.0150963|0.004338074|3.010122|0.003278|
+|3|5|0.002591017|0.002615271|0.0152254|0.002607810|3.010123|0.003291|
 
 The worst independent fine reading occurs near shoulder coordinate $1.3562973$, angle $.5139025$, at $t=.01522538$. The maxima at the actual training nodes for the five-step choices are .1904071, .0059725, .0025550 ppm. In the first level the off-node peak is several times larger. The analytic envelope is evaluated in floating point. The estimates do not include interval rounding, the spatial interpolation error, or the small deviations from ideal interpolation described below.
 

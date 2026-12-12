@@ -8,23 +8,23 @@ The run retained two newly accepted finite open prefixes before its final failur
 
 All calls used complete M96 / angular 1024 data, fixed core modes 1 through 3, free modes 4 through 96, the original 93-row principal normal projector, RMS tolerance `1e-6`, boundary tolerance `1e-11`, and mesh budget 900. No threshold was changed.
 
-| Attempt | End | Accepted | Nodes | Maximum collocation RMS | Maximum BC residual | Solver seconds |
-| --- | ---: | --- | ---: | ---: | ---: | ---: |
-| 00 | 0.996 | True | 430 | 5.45702302622e-07 | 3.46944695195e-18 | 65.053914 |
-| 03 | 0.9975 | True | 432 | 7.01923146597e-07 | 1.08420217249e-19 | 79.819132 |
-| 06 | 0.997875 | False | 688 | 1.03996492904e-05 | 8.67361737988e-19 | 817.300747 |
+|Attempt|End|Accepted|Nodes|Maximum collocation RMS|Maximum BC residual|Solver seconds|
+|---|---:|---|---:|---:|---:|---:|
+|00|0.996|True|430|5.45702302622e-07|3.46944695195e-18|65.053914|
+|03|0.9975|True|432|7.01923146597e-07|1.08420217249e-19|79.819132|
+|06|0.997875|False|688|1.03996492904e-05|8.67361737988e-19|817.300747|
 
 The actual attempt sequence is:
 
-| Attempt | Start | Duration | Outcome |
-| --- | ---: | ---: | --- |
-| 00 | 0.990 | 0.006 | Accepted finite BVP and physical quintic readout |
-| 01 | 0.996 | 0.006 | Taylor-predicted principal elliptic projector failed before Newton |
-| 02 | 0.996 | 0.003 | Same preparation guard failed before Newton |
-| 03 | 0.996 | 0.0015 | Accepted finite BVP and physical quintic readout |
-| 04 | 0.9975 | 0.0015 | Taylor-predicted principal elliptic projector failed before Newton |
-| 05 | 0.9975 | 0.00075 | Same preparation guard failed before Newton |
-| 06 | 0.9975 | 0.000375 | Preparation passed; actual nonlinear solve failed its RMS / mesh acceptance |
+|Attempt|Start|Duration|Outcome|
+|---|---:|---:|---|
+|00|0.990|0.006|Accepted finite BVP and physical quintic readout|
+|01|0.996|0.006|Taylor-predicted principal elliptic projector failed before Newton|
+|02|0.996|0.003|Same preparation guard failed before Newton|
+|03|0.996|0.0015|Accepted finite BVP and physical quintic readout|
+|04|0.9975|0.0015|Taylor-predicted principal elliptic projector failed before Newton|
+|05|0.9975|0.00075|Same preparation guard failed before Newton|
+|06|0.9975|0.000375|Preparation passed; actual nonlinear solve failed its RMS / mesh acceptance|
 
 Only the four preparation failures triggered step halving. Each reports the unchanged guard `Principal elliptic boundary requires strictly positive sampled det II and nonzero II_phi_phi`. The adaptive driver stopped on the final genuine nonlinear failure with phase `actual-solver-or-readout-not-accepted`, `accepted_stages=2`, `latest_accepted_end=0.9974999999999999`, `returncode=2`. It did not call the last file accepted or replace the accepted checkpoint by it.
 
@@ -32,10 +32,10 @@ Only the four preparation failures triggered step halving. Each reports the unch
 
 Both accepted outputs have the original physical quintic readouts at (angular, radial subdivision) `(1024,2)` and `(2048,4)`. These are sampled results, not continuous metric or embedded-surface certificates.
 
-| Accepted end | Material metric error, both levels | Curvature sample, fine level | Reflected prefix diameter sample | Exact complete-core lower bound for rho | Exact core gap enclosure |
-| --- | ---: | ---: | ---: | ---: | --- |
-| 0.996 | 4.605340642616085e-6 | 6.301227852244267 | 3.507786606875019 | > 0.162553786500455621371135 | (0.960001844711965818778851, 0.960001844711965818778852) |
-| 0.9975 | 8.086619004088469e-6 | 6.301149487839376 | 3.5096383977213543 | > 0.159219002481429886307628 | (0.960001948326721801244854, 0.960001948326721801244855) |
+|Accepted end|Material metric error, both levels|Curvature sample, fine level|Reflected prefix diameter sample|Exact complete-core lower bound for rho|Exact core gap enclosure|
+|---|---:|---:|---:|---:|---|
+|0.996|4.605340642616085e-6|6.301227852244267|3.507786606875019|> 0.162553786500455621371135|(0.960001844711965818778851, 0.960001844711965818778852)|
+|0.9975|8.086619004088469e-6|6.301149487839376|3.5096383977213543|> 0.159219002481429886307628|(0.960001948326721801244854, 0.960001948326721801244855)|
 
 The R237-style certificates use every one of the 96 binary64 core coefficients as exact rationals. Both certify the finite planar core's strict convexity, the material-circle diffeomorphism, and the axis witness gap. Neither certifies the continued prefix ball exclusion, a closed surface, reach, or the whole material metric.
 

@@ -31,26 +31,26 @@ In the positive and negative horizontal sectors take respectively $r,-1.5A$ at f
 
 | Section | $R,Z_0,H,c,B,b$ | $w$ | $D,M,K$ | Solver sizes |
 |---|---|---|---|---|
-| 0 | 1.10,1.38,.148,.30,.56,2.4 | .65 | 19,17,7 | 44,21,40 |
-| 1 | 1.19,1.29,.316,.49,.1,1.4 | .82 | 22,21,8 | 51,23,46 |
-| 2 | .99,1.55,.23,.57,.89,2.7 | .38 | 24,23,8 | 55,24,50 |
-| 3 | 1.30,1.23,.316,.25,−.14,3.3 | 1 | 23,21,10 | 55,26,48 |
+|0|1.10,1.38,.148,.30,.56,2.4|.65|19,17,7|44,21,40|
+|1|1.19,1.29,.316,.49,.1,1.4|.82|22,21,8|51,23,46|
+|2|.99,1.55,.23,.57,.89,2.7|.38|24,23,8|55,24,50|
+|3|1.30,1.23,.316,.25,−.14,3.3|1|23,21,10|55,26,48|
 
-| Section | Targets | Residual scales | Accepted steps |
+|Section|Targets|Residual scales|Accepted steps|
 |---|---|---|---|
-| 0 | .32,.49,.667 | .2,.025,.005 | 54,54,112 |
-| 1 | .653,.667,.667 | .23,.014,.0014 | 64,74,105 |
-| 2 | .43,.63,.667 | .16,.022,.0028 | 56,72,108 |
-| 3 | .58,.667,.667 | .17,.035,.003 | 65,78,115 |
+|0|.32,.49,.667|.2,.025,.005|54,54,112|
+|1|.653,.667,.667|.23,.014,.0014|64,74,105|
+|2|.43,.63,.667|.16,.022,.0028|56,72,108|
+|3|.58,.667,.667|.17,.035,.003|65,78,115|
 
 For the final audit use 361 shoulder and 191 disk radii with 768 full-circle angles each. The scaled centered tests at step $10^{-8}$ gave discrepancies below $2.21\,10^{-8}$ at the twelve stage starts. All four final measured quadratic margins exceeded .86 and the waist and rim matching discrepancies were below $3.2\,10^{-10}$.
 
 | Section | $d$ | $2\max\Vert P\Vert$ on grid | Ratio | Peak absolute curvature | Spectral Gram | Disk only |
 |---|---|---|---|---|---|---|
-| 0 | .172263 | 3.34717 | .051465 | 3.97149 | .042951 | .023527 |
-| 1 | .447370 | 3.43477 | .130248 | 4.07192 | .025919 | .008692 |
-| 2 | .476405 | 3.43047 | .138875 | 3.86858 | .036489 | .012779 |
-| 3 | .276357 | 3.34725 | .082562 | 4.08926 | .035644 | .035644 |
+|0|.172263|3.34717|.051465|3.97149|.042951|.023527|
+|1|.447370|3.43477|.130248|4.07192|.025919|.008692|
+|2|.476405|3.43047|.138875|3.86858|.036489|.012779|
+|3|.276357|3.34725|.082562|4.08926|.035644|.035644|
 
 The ratios use sampled radii and are not certificates. Even at the start, where sections 1 and 3 have ratios over .22, their spectral errors exceed .57. The large final errors occur on the shoulder for sections 0–2 and on the disk for section 3. These are failures of the specific fields with the design metric. There is no inference of a lower floor in other spatial classes.
 

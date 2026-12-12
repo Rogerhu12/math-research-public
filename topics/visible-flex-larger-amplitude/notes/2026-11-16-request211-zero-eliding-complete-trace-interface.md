@@ -16,7 +16,7 @@
 
 以下五件为实际运行/接线文本，加本接口共六件发布。前三个JSON/Python和request放题目 `computations/`；workflow放仓库 `.github/workflows/`；本接口放题目 `notes/`。所有单件小于100KB。临时 `publication-files.json` 仅交接身份表，不要求刊Git；展开的21份源码仅在Actions临时目录生成，本地review文本也不刊Git。
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
 | `root_20261116_zero_eliding_contracted_source_views.py` | 19034 | `846a5d0cad1b17edb43333e6e7e77076ccf2024c6a1168ab828c82889344ef40` |
 | `request211-zero-eliding-contracted-source-plan.json` | 81398 | `4d19708494cf1f33b8fcbe47053769b9fe7653d6cc33624a7e3126db77787fda` |
@@ -28,15 +28,15 @@
 
 来源集合按真实角色分开：
 
-| 集合 | 项数 | 本请求如何取得 |
+|集合|项数|本请求如何取得|
 |---|---:|---|
-| 原210公共源 | 143 | 全部原SHA逐项保留，真实公开工作树读取后复制 |
-| 新增R474两源 | 2 | 已刊原字节，直接复制，不生成视图 |
-| 本次新generator | 1 | 公开新源，自身份核对后复制 |
-| 原缺失递归依赖 | 1 | 原6817B源码，原字节复制并进入当前full112 PINS |
-| 原210历史视图 | 11 | 按原208公共base和原210字面计划重新生成，不向Git读取不存在的展开文件 |
-| 当前211视图 | 10 | 仍从原208公共base，按完整组合计划生成新名称和新SHA |
-| 合计 | 168 | 147公共＋21临时生成；互斥且并集恰等request.source_sha256 |
+|原210公共源|143|全部原SHA逐项保留，真实公开工作树读取后复制|
+|新增R474两源|2|已刊原字节，直接复制，不生成视图|
+|本次新generator|1|公开新源，自身份核对后复制|
+|原缺失递归依赖|1|原6817B源码，原字节复制并进入当前full112 PINS|
+|原210历史视图|11|按原208公共base和原210字面计划重新生成，不向Git读取不存在的展开文件|
+|当前211视图|10|仍从原208公共base，按完整组合计划生成新名称和新SHA|
+|合计|168|147公共＋21临时生成；互斥且并集恰等request.source_sha256|
 
 原208的140项、原195的127项、原145的115项及原210的154项都按原SHA保留；旧entry/client/hook/reader作为历史来源，不作为当前执行入口。新14项是4项公共源和10项生成视图；其中缺失模块早已公开，仅是本请求新纳入执行来源。
 
@@ -55,7 +55,7 @@ R471 variation `d4f2f32b61c084a67615ebb26b88b62c7d18de06056f09f5f68f86efa0f143e0
 
 已逐文本追随该文件三条直接import和两条函数内延迟import；下表五件都已在原210的143公共集合中，未重复新增或改字节：
 
-| 原依赖 | 原SHA256 |
+|原依赖|原SHA256|
 |---|---|
 | `geometry_20261114_lifted_modes_prepare.py` | `9a1ae018d71e38ff901c4b9156b23502a4efde44f812c1ff4e03323878b659db` |
 | `geometry_20261114_lifted_modes_profile.py` | `13cd479d91590a6ce7a82e6461d6cd2c1561d7303264680621e9cbe438b7cee5` |
@@ -99,7 +99,7 @@ python "$VISIBLE_PUBLIC_COMPUTATIONS/root_20261116_zero_eliding_contracted_sourc
 
 ### 4.1 当前十份真实临时视图
 
-| 当前输出文件 | bytes | 全文SHA256 |
+|当前输出文件|bytes|全文SHA256|
 |---|---:|---|
 | `geometry_20261116_original64_zero_eliding_contracted_finite_trace_loader.mjs` | 11829 | `9ca91d9f3efac6d944d81545b6ad89f1b33eb07a942598e35065319782243d13` |
 | `exact_20261116_original64_zero_eliding_contracted_finite_trace_tail_base.py` | 20305 | `b5595fde2d1dd61b996aa9a39ae40451e85db27f7effcb3981f016ff5123de24` |
@@ -116,7 +116,7 @@ python "$VISIBLE_PUBLIC_COMPUTATIONS/root_20261116_zero_eliding_contracted_sourc
 
 以下字节在新job内重新生成，仅保留历史闭包，不从Git读取这些文件，也不当当前入口：
 
-| 历史输出文件 | bytes | 原全文SHA256 |
+|历史输出文件|bytes|原全文SHA256|
 |---|---:|---|
 | `geometry_20261116_original64_zero_flux_contracted_finite_trace_flow.mjs` | 9463 | `800a1a5f3bed422ecb343284416cc143b8932c498d4e6f5dae788f65087fa1c2` |
 | `geometry_20261116_original64_zero_flux_contracted_finite_trace_loader.mjs` | 11289 | `fccf2c7c528a377300bba85dad976ae407ed4f0ec141ce1066ce52541ab92f61` |
@@ -150,24 +150,24 @@ R466仍是实际记录系数的名义变分收缩，不把原Gram等于名义因
 
 顺序为p1/p2/p3/theta1/theta2/theta3，前3活动、后3固定；lambda仍0.001；fresh-circle-low-three-linear仅是初猜，不是native anchor。原四输入、两frozen几何输入与78源码逐字恢复。原M96 accepted输入的已有用途不变，但不引入210被清理的状态、H、J或root tape。
 
-| 原合同 | 本次值/范围 |
+|原合同|本次值/范围|
 |---|---|
-| field/tail模式、角数 | 112 / 2048 |
-| 当前native状态/变分 | 226态，224列，两mean |
-| native迭代/每方向试探 | 32 / 10 |
-| native容差 | 原2e−9 |
-| 外full-DN | 原8轮、每轮17inner trials |
-| 完整RMS/BC门 | 原1e−6 / 1e−11 |
-| boundary FD | 原5e−5，原全部方向/步长/Richardson责任 |
-| max_nodes / jac_workers | 1200 / 2 |
-| material/physical angles | 4096 / 4096 |
-| Node heap | 6144 MiB输入 |
+|field/tail模式、角数|112 / 2048|
+|当前native状态/变分|226态，224列，两mean|
+|native迭代/每方向试探|32 / 10|
+|native容差|原2e−9|
+|外full-DN|原8轮、每轮17inner trials|
+|完整RMS/BC门|原1e−6 / 1e−11|
+|boundary FD|原5e−5，原全部方向/步长/Richardson责任|
+|max_nodes / jac_workers|1200 / 2|
+|material/physical angles|4096 / 4096|
+|Node heap|6144 MiB输入|
 | R273 | eta字面`1`，2 exact workers，最大factor bytes2147483648 |
-| 原R273行/节点块 | 129248行，577节点penalty块，全部224形状维 |
-| 科学总钟 | 18000秒；原剩余钟裁剪，不因fallback/新批重新开始 |
-| science step / job | 330 / 350分钟 |
-| 规则同步 | 原2700秒周期及真实README变化停止逻辑 |
-| 必要传输 | 一份ASCII正文≤90000B；超限返回70，非数学拒绝 |
+|原R273行/节点块|129248行，577节点penalty块，全部224形状维|
+|科学总钟|18000秒；原剩余钟裁剪，不因fallback/新批重新开始|
+|science step / job|330 / 350分钟|
+|规则同步|原2700秒周期及真实README变化停止逻辑|
+|必要传输|一份ASCII正文≤90000B；超限返回70，非数学拒绝|
 
 原H(s)路径含真实零请求、首正增量1/64、接受后倍增至最多1/4、最多64bootstrap请求及实际endpoint withJ。首个已确认正H原数学拒绝停止，不重复减半来掩盖；资源partial独立。endpoint仍必须付完整338×112返回、边界FD、full-DN与原物理audit。本请求不减少这些工作，也不以单局部计数替代完整J。
 

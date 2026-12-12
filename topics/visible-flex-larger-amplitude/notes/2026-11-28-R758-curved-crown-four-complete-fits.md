@@ -22,18 +22,18 @@ outer_locked保护上述准确外带，余下卷和真实中环带以三个空�
 
 ## 完整冻结源身份
 
-| 文件 | bytes | SHA-256 | Git blob |
+|文件|bytes|SHA-256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261126/r740_rolled_disk_seed.py | 10834 | b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f | 72ef28649a33d115ef9a646a581f61dc3f3ddece |
-| scripts/resume_20261126/r742_tilted_disk_two_jets.py | 9706 | 5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd | eacaa69d88eae15963aee90d948391abfb9c745a |
-| scripts/resume_20261126/r744_extruded_closed_two_jets.py | 10327 | 35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24 | 729efd888029dbaf9953617edfde81c0c7394fdd |
-| scripts/resume_20261126/r754_coherent_mirror_bowed_walls_two_jets.py | 9754 | aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96 | 0f20d4a812f5f3c32526277548fc641b75864ddd |
-| scripts/resume_20261126/r756_return_elbows_preloaded_exact_rolls.py | 8933 | 39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38 | 3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d |
-| scripts/resume_20261126/publish_r734_exact_conclusion.py | 10589 | a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc | c07d8a51f944dbacddabd127522d673174498839 |
-| scripts/resume_20261126/r758_curved_outer_collars_and_fixed_elliptical_crowns.py | 6352 | 54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf | c88481deaffb78453316a31bd6e607ca774226ab |
-| scripts/resume_20261126/solve_r758_curved_crown_middle_annuli.py | 15659 | cbdcfc3e9b6046a3a8e6905005b43f3762173ddf503521c86606ce5bc3694ee0 | 0ad76c742fbeb3314d6542d5f787db9161426e79 |
-| scripts/resume_20261126/run_r758_all_curved_crown_fits.py | 10756 | 840950f821bc0dba3dae9f688e28419aca076b63fad6cd233165d8cde3927ba6 | ffb5d54009ec359548bd3488f501757e5aa9838c |
-| .github/workflows/visible-larger-r758-curved-crown-physical-fits.yml | 3365 | 58ac4e8cdf7a228d237f036d09584c2e10cc20f1e960c23bbce4135257ac35b0 | 2603a5dcc434778fb8899aeddbc4724b544db5f0 |
+|scripts/resume_20261126/r740_rolled_disk_seed.py|10834|b812afa381e2775433710edb9cfa9bd54f0b1b892935c21f2f785675bb4d866f|72ef28649a33d115ef9a646a581f61dc3f3ddece|
+|scripts/resume_20261126/r742_tilted_disk_two_jets.py|9706|5088d1e5183b91f78d8fd1af056bd774ce6ef54b5c578277c3dc7ef04fe183bd|eacaa69d88eae15963aee90d948391abfb9c745a|
+|scripts/resume_20261126/r744_extruded_closed_two_jets.py|10327|35bb8a1612dd22a8e215a7682ead0c9836b26f3a6c6b525a876fff178a3d6c24|729efd888029dbaf9953617edfde81c0c7394fdd|
+|scripts/resume_20261126/r754_coherent_mirror_bowed_walls_two_jets.py|9754|aedac63cfc0ecab05108b7d1d8ea62d5fcc0ee48e3a60c09c6fe7214e829eb96|0f20d4a812f5f3c32526277548fc641b75864ddd|
+|scripts/resume_20261126/r756_return_elbows_preloaded_exact_rolls.py|8933|39e166b6482078f39dc8bd2ee360a7a42ec02650145c85f5ebd78d7e32ec5a38|3daf3aa1a455c8886cd7dd92ab2f3ff0f541883d|
+|scripts/resume_20261126/publish_r734_exact_conclusion.py|10589|a18fb8ef978c8220c5fa918ed25b348ac35b3d2b24758324bf73d51351a0b4dc|c07d8a51f944dbacddabd127522d673174498839|
+|scripts/resume_20261126/r758_curved_outer_collars_and_fixed_elliptical_crowns.py|6352|54554808a73d93149a297a7302093d0afcd0b8d433b2d119223a2a2792ff40bf|c88481deaffb78453316a31bd6e607ca774226ab|
+|scripts/resume_20261126/solve_r758_curved_crown_middle_annuli.py|15659|cbdcfc3e9b6046a3a8e6905005b43f3762173ddf503521c86606ce5bc3694ee0|0ad76c742fbeb3314d6542d5f787db9161426e79|
+|scripts/resume_20261126/run_r758_all_curved_crown_fits.py|10756|840950f821bc0dba3dae9f688e28419aca076b63fad6cd233165d8cde3927ba6|ffb5d54009ec359548bd3488f501757e5aa9838c|
+|.github/workflows/visible-larger-r758-curved-crown-physical-fits.yml|3365|58ac4e8cdf7a228d237f036d09584c2e10cc20f1e960c23bbce4135257ac35b0|2603a5dcc434778fb8899aeddbc4724b544db5f0|
 
 改课题外.github/workflows/visible-larger-r758-curved-crown-physical-fits.yml仅为上述完整公开拟合。与43/R759为不同固定初g，不交叉套用收敛、点或费用。
 
@@ -43,18 +43,18 @@ outer_locked保护上述准确外带，余下卷和真实中环带以三个空�
 
 下表严格指**最细层、最后 .90 相位**五图中的极值；不是所有相位的全局极值。末列亦是这一最后相位已跟踪的同材料标签新弦减初始内路径，不冒全相最大。
 
-| 分支 | 全图相对metric最大 | 绝对主曲率最大 | support最小 | 最后相位弦−初路径 |
+|分支|全图相对metric最大|绝对主曲率最大|support最小|最后相位弦−初路径|
 |---|---:|---:|---:|---:|
-| free_end-minus | 285796.9540400908 | 365884.7831464992 | -1.1786812363214672 | 0.1873282725610429 |
-| free_end-plus | 284554.8669837486 | 1936983.4623909844 | -1.140008486814578 | 0.1881877366051562 |
-| outer_locked-minus | 285860.51930999215 | 2837780.242041216 | -1.1691685646236643 | 0.18578064800999894 |
-| outer_locked-plus | 289108.2810397969 | 468579.16088923655 | -1.0211407774624415 | 0.1896315272978163 |
+|free_end-minus|285796.9540400908|365884.7831464992|-1.1786812363214672|0.1873282725610429|
+|free_end-plus|284554.8669837486|1936983.4623909844|-1.140008486814578|0.1881877366051562|
+|outer_locked-minus|285860.51930999215|2837780.242041216|-1.1691685646236643|0.18578064800999894|
+|outer_locked-plus|289108.2810397969|468579.16088923655|-1.0211407774624415|0.1896315272978163|
 
 四路初相独查的帽主曲率随三层为10950.031560603662、19673.31892362897、25510.895302883473；这些初相实际Gram约4e−14到6e−14，所有初相记录nearly_singular为0。故高曲率已在真实零相初场，不能以末相拟合未收敛解释。终最细中央free_end两支还有 .38874323571294667/.3670844035495142 的metric误差；锁外部两支中央约4.44e−16，但整卷和完整帽仍大误差。两内椭圆碗保持真实刚体同g，不能替整个帽。
 
 原全部三层、七相、十八中间相、五图的六列测量、每个系数数组全身份与三层完整路径记录均在以下小件，不在本note重复整份数表。原完整系数在同一runner，依原源码和参数重算；未另造新点替代。
 
-| 固定实际文件 | 字节 | SHA256 | Git blob |
+|固定实际文件|字节|SHA256|Git blob|
 |---|---:|---|---|
 | [r758-curved-crown-46156613563-1-index.json](https://github.com/Rogerhu12/math-research-public/blob/da7bed4972575f9b424af2ea2b4245cf75c693ad/topics/visible-flex-larger-amplitude/notes/r758-curved-crown-46156613563-1-index.json) | 3517 | `8661fefa4b0fa61fca1e4f5b019d8292783e948303aae02d954a2413a6957def` | `6c1ddb6a67f72e53eb5fe1d996d010f905591532` |
 | [r758-curved-crown-46156613563-1-free_end-minus.json](https://github.com/Rogerhu12/math-research-public/blob/da7bed4972575f9b424af2ea2b4245cf75c693ad/topics/visible-flex-larger-amplitude/notes/r758-curved-crown-46156613563-1-free_end-minus.json) | 47145 | `17db52158f42f871ff6908b7400cb642fe1643ac1f4e207ac8e7a19af1b22aa4` | `24610e8287242bac59fd251b15400b9695b6e58e` |

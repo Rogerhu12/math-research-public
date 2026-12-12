@@ -8,19 +8,19 @@
 
 ## 1. 实际运行与原件
 
-| 身份 | 原值 |
+|身份|原值|
 |---|---|
-| 公开运行 | [43664236768](https://github.com/Rogerhu12/math-research-public/actions/runs/43664236768) |
+|公开运行|[43664236768](https://github.com/Rogerhu12/math-research-public/actions/runs/43664236768)|
 | source commit | `f19737ecf545a351551e8a73b6e5435e66bfd1c0` |
 | job | `132659970694`，实际 success |
 | 原 artifact | `14141865813`，`visible-mainline-high109-43664236768-1` |
 | ZIP | 36,922,801 B；`c39178b549e88d8353026d286539280171909bb1781050ddba1b41954c7669a0` |
-| 完整解包 | 476 个原文件；37,001,002 B |
+|完整解包|476 个原文件；37,001,002 B|
 | 科学源码 | `exact_20261115_r259_high_core_two_end.py`，49,546 B；`f60db29ef0c235cc4d5d2fa2ffecd480dccc4d54b46aafe655a60ba88af7013f` |
 | 终态 phase | `bounded-diagnostic-completed-with-unresolved-high-intervals` |
 | `diagnostic_completed` | `true` |
 | `success` / `new_coupled_finite_acceptance` | `false` / `false` |
-| 原保存用时 | 29.672122171000005 s |
+|原保存用时|29.672122171000005 s|
 
 root 已唯一下载完整 ZIP，核 size/SHA、全部 ZIP CRC、路径安全和完成 marker。本次审计从该已解包原目录读出，未再次下载 ZIP。原报告中的 `success=false` 是没有宣称原非线性 BVP 成功；它与这次诊断已完整执行、工作流 success 不冲突。原 `exception`、`unsupported_scope`、`budget_exhaustion` 均为 null。
 
@@ -30,7 +30,7 @@ root 已唯一下载完整 ZIP，核 size/SHA、全部 ZIP CRC、路径安全和
 
 实际父 run 为 `43662193286`，source `11b5d25c436d84d734a73d4609092bde749daea5`。四个原父件在本次科学运行前完整保留，本文逐个 SHA/长度复核：
 
-| 父件 | 字节数 | SHA256 |
+|父件|字节数|SHA256|
 |---|---:|---|
 | `request78-input-and-source-identity.json` | 28,516 | `57a5d443b0f13193a385a40a13c5dc038dae768e97095074e08a6edca5fc5b58` |
 | `resonance-status.json` | 50,438 | `09031496410951afc018b223b921db111a43b3e0852592b87aafd5351b4f0c40` |
@@ -79,17 +79,17 @@ $$v_0=e_1,\qquad v_{i+1}=-\operatorname{adj}(R_i)L_iv_i,\qquad \det\mathcal A_j=
 
 这些精确运算已在 Actions 完成。本文读取它们的奇整数十六进制/二的幂见证和原布尔结论，未在本地再次递推或计算行列式。
 
-| 完整原记录 | 结果 |
+|完整原记录|结果|
 |---|---|
-| 已完成 exact 模式 | 112 / 112 |
-| 已完成自由高模式 | 109 / 109，模式 4–112 |
-| 高模完整两端矩阵非奇异 | 全部 true |
-| 高模单位入口映射存在 | 全部 true |
+|已完成 exact 模式|112 / 112|
+|已完成自由高模式|109 / 109，模式 4–112|
+|高模完整两端矩阵非奇异|全部 true|
+|高模单位入口映射存在|全部 true|
 | 高模 singularity 列表 | `[]` |
 | 高模 IVP elimination failure 列表 | `[]` |
-| 109×109 core Schur 非奇异（保存 cell 模型） | true |
-| 全部模式保存的单步右块行列式记录 | 78,176 条，原 singular-right-cell 列表均空 |
-| 浮点传播逆 / 浮点秩阈值 | 均未用于此判定 |
+|109×109 core Schur 非奇异（保存 cell 模型）|true|
+|全部模式保存的单步右块行列式记录|78,176 条，原 singular-right-cell 列表均空|
+|浮点传播逆 / 浮点秩阈值|均未用于此判定|
 
 完整 `finite-full-mode-schur.json.gz` 留下所有 112 模对应行。每行中的 unit-right-defect、inverse-diagonal map 和 flags 与该模独立 exact witness 逐值相同。该模型中左右低/高交叉块为零，高块对低三的 Schur 修正为零；全部高齐次内部场和自由高 core 的唯一解为零。**这个有限模型层面的条件已支付，不再只是“某个低三试探的高行残差为零”。**
 
@@ -101,15 +101,15 @@ $$v_0=e_1,\qquad v_{i+1}=-\operatorname{adj}(R_i)L_iv_i,\qquad \det\mathcal A_j=
 
 全部三个精度层的 shared-circle 包络均成功。各层都保存 699 个 node 和 698 个 midpoint 的完整 scalar、q、半径、平方根、margin 及 radius-cell 分母包络；本次未出现圆重建失败。
 
-| 原精度层 | 实际评价的模式 | 本层排除两端行列式零的模式 | 本层剩余未排零模式 |
+|原精度层|实际评价的模式|本层排除两端行列式零的模式|本层剩余未排零模式|
 |---|---|---|---|
-| 160 bits | 1–112，共 112 模 | 1、2、3 | 4–112，共 109 模 |
-| 320 bits | 4–112，共 109 模 | 4、5 | 6–112，共 107 模 |
-| 640 bits | 6–112，共 107 模 | 6、7、8、9 | 10–112，共 103 模 |
+|160 bits|1–112，共 112 模|1、2、3|4–112，共 109 模|
+|320 bits|4–112，共 109 模|4、5|6–112，共 107 模|
+|640 bits|6–112，共 107 模|6、7、8、9|10–112，共 103 模|
 
 全部 328 份逐模 Arb 报告均保存：`unit_inlet_map_certified_defined=true`、`unresolved_right_cell_indices=[]`、有限的 boundary projective numerator。最高层未解决的 103 模不是由于某个右 cell 尚未建立单位入口 chart，也不是由于 source/域/超时异常。其完整末端行列式包络仍包含零。原示例为：
 
-| 模式 / 最新精度 | 原完整两端行列式包络字符串 | 本模排零 |
+|模式 / 最新精度|原完整两端行列式包络字符串|本模排零|
 |---|---|---|
 | 4 / 320 | `[60015635.62818170207585660712137458159697 +/- 2.56e-33]` | true |
 | 9 / 640 | `[1.3834753e+20 +/- 5.05e+12]` | true |
@@ -141,19 +141,19 @@ mode 3: [316223.4753016554 +/- 2.85e-11]
 
 完整 [byte audit](2026-11-15-actual81-original-byte-audit.json) 和 [紧凑审计摘要](2026-11-15-actual81-byte-audit-summary.json) 已保存。本次实际检查范围为：
 
-| 对象 | 本次只读核对 |
+|对象|本次只读核对|
 |---|---|
-| 全部 476 原文件 | 路径/长度/SHA 文件清单；与 root 已核解包计数和 37,001,002 B 一致 |
-| 17 个 defining f64 数组 | 每个 gzip 文件长度/SHA/CRC、完整 raw 长度/SHA、dtype/order/shape；合计 10,188,696 raw B |
-| 其中 B/Bmid/L/R | 完整 112 模所有块保留，合计 10,010,112 raw B |
-| 112 个 exact-mode witness | 每件压缩 SHA/长度/CRC、完整 JSON、mode/node/频率/行序字段、每模 698 个右块记录；不重算见证 |
-| 完整有限 Schur 表 | 112 行及 109 个高解值；逐值对应所有独立 exact 原件 |
-| 328 个 Arb 模式与 3 个 circle | 所有原压缩文件 SHA/长度/CRC；全部原 JSON；history 请求序列、模式/精度及 latest 字段一致 |
-| 全部 large payload | 461 件，receipt 指向集合与目录实际集合完全一致，无遗漏或新增未绑定模式文件 |
-| 当前 source ledger | 69 个源码文件全部本地长度/SHA 对上本次原 identity；其中 11 个直接消费科学源独立对应 |
-| 父来源 | 68 项父 ledger 逐项保留核对；publisher 的历史/当前范围按原 binding 保留 |
+|全部 476 原文件|路径/长度/SHA 文件清单；与 root 已核解包计数和 37,001,002 B 一致|
+|17 个 defining f64 数组|每个 gzip 文件长度/SHA/CRC、完整 raw 长度/SHA、dtype/order/shape；合计 10,188,696 raw B|
+|其中 B/Bmid/L/R|完整 112 模所有块保留，合计 10,010,112 raw B|
+|112 个 exact-mode witness|每件压缩 SHA/长度/CRC、完整 JSON、mode/node/频率/行序字段、每模 698 个右块记录；不重算见证|
+|完整有限 Schur 表|112 行及 109 个高解值；逐值对应所有独立 exact 原件|
+|328 个 Arb 模式与 3 个 circle|所有原压缩文件 SHA/长度/CRC；全部原 JSON；history 请求序列、模式/精度及 latest 字段一致|
+|全部 large payload|461 件，receipt 指向集合与目录实际集合完全一致，无遗漏或新增未绑定模式文件|
+|当前 source ledger|69 个源码文件全部本地长度/SHA 对上本次原 identity；其中 11 个直接消费科学源独立对应|
+|父来源|68 项父 ledger 逐项保留核对；publisher 的历史/当前范围按原 binding 保留|
 | 父 circle 原数组 | 只将原 mesh、半径、均值高度逐值打包为 `<f8` 字节，三个 raw SHA 与保存 defining 数组一致 |
-| 模型身份 | 17 个原数组 descriptor 与 finite-model 全对应；按原 canonical JSON 元数据规则核回 model SHA |
+|模型身份|17 个原数组 descriptor 与 finite-model 全对应；按原 canonical JSON 元数据规则核回 model SHA|
 
 这里的字节核查没有重新证明 integer/Arb 运算本身。保存的精确 witness 与其 source/输入一起形成可复查证据；本文没有独立执行另一套 determinant 或区间实现。
 
@@ -171,7 +171,7 @@ mode 3: [316223.4753016554 +/- 2.85e-11]
 
 ## 8. 关键原件与审计身份
 
-| 文件 | 字节数 | SHA256 |
+|文件|字节数|SHA256|
 |---|---:|---|
 | 原 `high109-diagnostic/summary.json` | 5,319 | `86793b12206f247adb4328ec52ce5e040d5f234f0a4787d1716efaec1f1f0345` |
 | 原 `result.json.gz` | 163,089 | `bd7305b520f02ba963f66934ec016c5e606f07b67a9674d8cda4b78583720647` |

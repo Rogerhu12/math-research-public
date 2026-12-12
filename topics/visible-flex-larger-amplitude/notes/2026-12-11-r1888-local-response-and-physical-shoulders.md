@@ -38,26 +38,26 @@ The five condition discrepancies at the final physical inputs were respectively 
 
 Use the producers for the reparametrized meridian, direct physical potential, and joint shoulder, together with the R1880 sphere transport and the fixed Dirichlet cap. The retained producer files provide the three new physical optimizations and both directed rank stages. The original workflows record the immutable dependencies, native input artifact checks, and parameters. The direct family used DOP853 with relative tolerance $2\,10^{-11}$ in the fit and $2\,10^{-12}$ in the final evaluation. External outputs are identified here by their archive digest.
 
-| Run | Output | Archive | Bytes | SHA256 |
+|Run|Output|Archive|Bytes|SHA256|
 |---:|---|---:|---:|---|
-| 48777692113 | compensated-physical-meridian-1 | 16518833260 | 2998 | 6ce76934126440f691b0895b668b8a140a8c65ddd576506cb7448720d60beffb |
-| 48777692113 | compensated-physical-meridian-0 | 16518253793 | 2948 | fb97693b07485943f3357a59c0fb331eac38624286df76f09b2c052318531a8b |
-| 48778878533 | broad-physical-meridian-0 | 16518574355 | 3411 | 179d52b68c7972595d55469fd4dd6f4fed8f7ea8e2dd74fc5ba18fbdeef98e26 |
-| 48778878533 | broad-physical-meridian-1 | 16518149529 | 3439 | f44e0a790fb9baa1ab9b1b746dba765b89f11d05235451bd56befa536df3ef07 |
-| 48779971781 | coupled-broad-potential-spherical-shoulder-0 | 16521220545 | 4851 | dad46a51152ab238b07773f8812389833a21dfc070b995f0a5048c81a376c7e2 |
-| 48779971781 | coupled-broad-potential-spherical-shoulder-1 | 16520790939 | 4431 | 9c81e95d44ed656c1c984b7a575e42d6fdcfeedb2cc3698307e4c73e279b096e |
+|48777692113|compensated-physical-meridian-1|16518833260|2998|6ce76934126440f691b0895b668b8a140a8c65ddd576506cb7448720d60beffb|
+|48777692113|compensated-physical-meridian-0|16518253793|2948|fb97693b07485943f3357a59c0fb331eac38624286df76f09b2c052318531a8b|
+|48778878533|broad-physical-meridian-0|16518574355|3411|179d52b68c7972595d55469fd4dd6f4fed8f7ea8e2dd74fc5ba18fbdeef98e26|
+|48778878533|broad-physical-meridian-1|16518149529|3439|f44e0a790fb9baa1ab9b1b746dba765b89f11d05235451bd56befa536df3ef07|
+|48779971781|coupled-broad-potential-spherical-shoulder-0|16521220545|4851|dad46a51152ab238b07773f8812389833a21dfc070b995f0a5048c81a376c7e2|
+|48779971781|coupled-broad-potential-spherical-shoulder-1|16520790939|4431|9c81e95d44ed656c1c984b7a575e42d6fdcfeedb2cc3698307e4c73e279b096e|
 
 ## Directed fixed-boost impulse response
 
 Run 48781048090 used Python 3.12, python-flint 0.8.0 and SymPy 1.14.0. Use `local_fifth_rank.py` with `SECTION=0` through `6` and the R1736 `actual_endpoints.py` and R1600 `directed_geometry.py` modules. It restores the selected first R1736 potential before forming its Taylor coefficients. The first five outputs enclose the angular sums at the real boost knots. The final two enclose the angular and complex-boost contours. Place these original `fifth-control.json` results under `parts/0/` through `parts/6/` for `combine_fifth_rank.py`. It evaluated the interpolants on 128 closed boxes and reported zero unresolved boxes. All eight original jobs completed.
 
-| Output | Archive | Bytes | SHA256 |
+|Output|Archive|Bytes|SHA256|
 |---|---:|---:|---|
-| fixed-boost-response-0 | 16521617534 | 339 | 9ab5deb1510976903526d8bcb138bf9175cf2841238a622461383d5ffb7e97dd |
-| fixed-boost-response-1 | 16521315956 | 342 | 52c7e675d8b44cab58098bd37b3e6618803cd0f985c7c5a0b0cdfafe0f52a79d |
-| fixed-boost-response-2 | 16521657506 | 342 | 583f22c24cb8bac0d4f20f808cd1214647a3592a593cb0afcaf520bc457e0330 |
-| fixed-boost-response-3 | 16521916150 | 344 | 58943d8c3740cd9c315f9e9147848e1b35b2f9e4b8b3dee2d5be6283f70c463a |
-| fixed-boost-response-4 | 16520676381 | 342 | 8d4e8ca25198173ef967a2ea14c268cb0a6786f3440f70fd992b38c45278e968 |
-| fixed-boost-response-5 | 16521786150 | 366 | 036467b32b9ec5c08d0f3b12355cdf3c8a171cab6f559f9ad79e11ad0cf58000 |
-| fixed-boost-response-6 | 16521411065 | 360 | be830e94838c87489239720ac3b2cd13f37dfb9954251d151f8a7fa40635cc6f |
-| full-fifth-rank | 16520576608 | 4293 | 9a578dcc4009d49e1b10b14586ef274a7b4a3fb9c4ee1c9e477b5e6e4b7f0083 |
+|fixed-boost-response-0|16521617534|339|9ab5deb1510976903526d8bcb138bf9175cf2841238a622461383d5ffb7e97dd|
+|fixed-boost-response-1|16521315956|342|52c7e675d8b44cab58098bd37b3e6618803cd0f985c7c5a0b0cdfafe0f52a79d|
+|fixed-boost-response-2|16521657506|342|583f22c24cb8bac0d4f20f808cd1214647a3592a593cb0afcaf520bc457e0330|
+|fixed-boost-response-3|16521916150|344|58943d8c3740cd9c315f9e9147848e1b35b2f9e4b8b3dee2d5be6283f70c463a|
+|fixed-boost-response-4|16520676381|342|8d4e8ca25198173ef967a2ea14c268cb0a6786f3440f70fd992b38c45278e968|
+|fixed-boost-response-5|16521786150|366|036467b32b9ec5c08d0f3b12355cdf3c8a171cab6f559f9ad79e11ad0cf58000|
+|fixed-boost-response-6|16521411065|360|be830e94838c87489239720ac3b2cd13f37dfb9954251d151f8a7fa40635cc6f|
+|full-fifth-rank|16520576608|4293|9a578dcc4009d49e1b10b14586ef274a7b4a3fb9c4ee1c9e477b5e6e4b7f0083|

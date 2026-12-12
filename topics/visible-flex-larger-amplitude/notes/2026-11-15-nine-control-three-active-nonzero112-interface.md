@@ -18,20 +18,20 @@
 
 ## 2. 与807f的精确接线差异
 
-| 责任 | 原六控制入口 | 新九控制入口 |
+|责任|原六控制入口|新九控制入口|
 |---|---|---|
-| 实际 family | frozen six-control family 79464f9c… | frozen nine-control family 086572f9… |
-| 完整参数 | 6个实际数 | 9个实际数，前六次序保持 |
-| 固定形状索引 | [3,4,5] | [3,4,5,6,7,8] |
-| 固定 profile | OddCoefficientsFrozenProfile | ShapeCoefficientsFrozenProfile |
-| active 索引 | [0,1,2] | [0,1,2]，未改变 |
-| field/core/active维数 | 338+112+3=453 | 338+112+3=453，未改变 |
-| 分离边界行 | 左341、右112 | 左341、右112，未改变 |
-| recipe/status/source身份 | 六系数独立schema | 九系数独立schema，原v3/v4不重标 |
-| prepared/continuation | 原六完整字段 | own九schema、完整九系数及新family SHA |
-| 固定系数记录 | 三odd | 六shape整向量，并分别记录三odd和三quadratic |
-| 原FD/完整band/core主函数 | 原函数体 | 原函数体；只改新身份与固定向量变量名 |
-| 后续same-g | 需全部六系数冻结 | 需全部九系数冻结；当前仍非same-g |
+|实际 family|frozen six-control family 79464f9c…|frozen nine-control family 086572f9…|
+|完整参数|6个实际数|9个实际数，前六次序保持|
+|固定形状索引|[3,4,5]|[3,4,5,6,7,8]|
+|固定 profile|OddCoefficientsFrozenProfile|ShapeCoefficientsFrozenProfile|
+|active 索引|[0,1,2]|[0,1,2]，未改变|
+|field/core/active维数|338+112+3=453|338+112+3=453，未改变|
+|分离边界行|左341、右112|左341、右112，未改变|
+|recipe/status/source身份|六系数独立schema|九系数独立schema，原v3/v4不重标|
+|prepared/continuation|原六完整字段|own九schema、完整九系数及新family SHA|
+|固定系数记录|三odd|六shape整向量，并分别记录三odd和三quadratic|
+|原FD/完整band/core主函数|原函数体|原函数体；只改新身份与固定向量变量名|
+|后续same-g|需全部六系数冻结|需全部九系数冻结；当前仍非same-g|
 
 新源直接 PINS 保留旧20项，增加九family一项，共21。runtime仍核原 core.FROZEN_SOURCES、family.checked_sources 和全部实际消费源码；原六family保留为九family明确依赖，不删祖先来源。旧六入口807f是本次源码推导基线，不被冒作实际运行的当前producer。
 
@@ -92,27 +92,27 @@ FD通过后，把同一个live owner交给原完整band/full-DN入口。原每�
 
 原四输入和旧807f相同：
 
-| 输入 | SHA256 |
+|输入|SHA256|
 |---|---|
-| accepted96原输入 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| 原M112 prepared | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| 原T112零H anchor | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| 原T112 config | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+|accepted96原输入|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|原M112 prepared|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
+|原T112零H anchor|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+|原T112 config|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
 
 新recipe必需字段：
 
-| 字段 | 值合同 |
+|字段|值合同|
 |---|---|
-| schema | explicit-nine-control-three-active-nonzero112-recipe-v1 |
-| parameter_order | [p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3] |
-| active_parameter_indices | [0,1,2] |
-| frozen_parameter_indices | [3,4,5,6,7,8] |
-| initial_nine_parameters | 全部九个实际有限数，无默认值 |
-| lambda_target | 显式有限0<λ≤1，无默认值 |
-| initial_guess_kind | fresh-circle-low-three-linear或same-family-complete-field |
-| field_modes / field_angular_quadrature | 112 / 2048 |
-| source_input_sha256 | 上述四原件完整映射 |
-| continuation_sha256 | 仅真实own-schema完整场续接需要 |
+|schema|explicit-nine-control-three-active-nonzero112-recipe-v1|
+|parameter_order|[p1,p2,p3,theta1,theta2,theta3,eta1,eta2,eta3]|
+|active_parameter_indices|[0,1,2]|
+|frozen_parameter_indices|[3,4,5,6,7,8]|
+|initial_nine_parameters|全部九个实际有限数，无默认值|
+|lambda_target|显式有限0<λ≤1，无默认值|
+|initial_guess_kind|fresh-circle-low-three-linear或same-family-complete-field|
+|field_modes / field_angular_quadrature|112 / 2048|
+|source_input_sha256|上述四原件完整映射|
+|continuation_sha256|仅真实own-schema完整场续接需要|
 
 源码本身不做网络传输，也不创建请求。未来公开Actions先真实恢复原78source、两ready历史输入和四数学输入到本请求临时目录，然后可以执行：
 

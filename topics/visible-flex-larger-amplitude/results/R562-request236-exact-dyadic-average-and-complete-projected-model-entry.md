@@ -32,29 +32,29 @@ R550 的正式来源为 `bb4a03981babcf956e408930538941d54b2c547a`。准确复�
 
 ### 2.2 新 R561 三件
 
-| 角色 | 完整相对路径 | B | SHA256 |
+|角色|完整相对路径|B|SHA256|
 |---|---|---:|---|
-| header | computations/root_20261116_exact_dyadic_average.hpp | 6760 | e94b31dc091a8a727ab6f4808fb61e951cb892fc496120fe8312c82b7d71c0ac |
-| adapter | computations/root_20261116_exact_dyadic_average.py | 18526 | 9d954a23b1a8991c4aff38c1ffb6879229552cc9894ba70e7c3fb485fa928082 |
-| 数值源码计划 | notes/R561-normal-dyadic-average-complete-source-plan.json | 13708 | 5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7 |
+|header|computations/root_20261116_exact_dyadic_average.hpp|6760|e94b31dc091a8a727ab6f4808fb61e951cb892fc496120fe8312c82b7d71c0ac|
+|adapter|computations/root_20261116_exact_dyadic_average.py|18526|9d954a23b1a8991c4aff38c1ffb6879229552cc9894ba70e7c3fb485fa928082|
+|数值源码计划|notes/R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7|
 
 R561 的实际生成 include 为：
 
-| 角色 | basename | B | SHA256 |
+|角色|basename|B|SHA256|
 |---|---|---:|---|
-| primal | root_20261116_exact_dyadic_average_primal128.cpp | 26420 | 0e01b54b3b456711efd23ba94961eb669aef5394ab848e720fcf4a4ac64c854f |
-| trace | root_20261116_exact_dyadic_average_trace128.cpp | 35787 | 07b8fd4dd7d31b2728e0f74a3ed9c9e6653593376529c12d26cdb57d617b8dc5 |
+|primal|root_20261116_exact_dyadic_average_primal128.cpp|26420|0e01b54b3b456711efd23ba94961eb669aef5394ab848e720fcf4a4ac64c854f|
+|trace|root_20261116_exact_dyadic_average_trace128.cpp|35787|07b8fd4dd7d31b2728e0f74a3ed9c9e6653593376529c12d26cdb57d617b8dc5|
 
 这两件不是预存公共 Git 文件。R561 adapter 按实际 R550 include 全文、每处 before/after/count 和完整输出 SHA 构造它们；逆替换恢复完整原文的检查仅为已声明源码身份责任，不是数值对拍或新增科学门。
 
 ### 2.3 并集
 
-| 集合 | 公开源码 | 本 job 生成源码 | 总数 |
+|集合|公开源码|本 job 生成源码|总数|
 |---|---:|---:|---:|
-| 正式232完整祖先 | 351 | 51 | 402 |
-| R561 新 header/adapter 与两个 include | 2 | 2 | 4 |
-| 本次新生成器与十个 caller | 1 | 10 | 11 |
-| 实际236并集 | **354** | **63** | **417** |
+|正式232完整祖先|351|51|402|
+|R561 新 header/adapter 与两个 include|2|2|4|
+|本次新生成器与十个 caller|1|10|11|
+|实际236并集|**354**|**63**|**417**|
 
 原402项的每个 basename/SHA 均原样留在新请求 `source_sha256`；原51项也原样留在 `generated_source_sha256`。祖先生成源码不被误列为可从 Git 直接读取的公开源码。计划61个逐字补丁覆盖十个新 caller，各有完整原文身份、明确次数和完整结果身份。
 
@@ -62,12 +62,12 @@ R561 的实际生成 include 为：
 
 ### 2.4 本次四执行/入口件
 
-| 角色 | 路径 | B | SHA256 |
+|角色|路径|B|SHA256|
 |---|---|---:|---|
-| generator | root_20261116_live128_dyadic_projected_source_views.py | 37603 | 0f984347d801b3b8132b7814494b3f883f72ef1bd73d00aa15d01b767c2de85c |
-| plan | notes/r562-live128-dyadic-projected-model-complete-source-plan.json | 64999 | a72e2d5a225a977c6eec7d3f7d65066b102a405b1362af5b855d38495b8c4780 |
-| request | public-live128-root-dyadic-projected-model-original-full112-FD-fullDN-request.json | 97937 | 299cf5532e510c3629354347d1ba03aa57135077a1530b605867b0f71e08cb45 |
-| workflow | .github/workflows/visible-larger-public-live128-root-dyadic-projected-model-original-fullDN.yml | 23459 | b683e42765e1ca758ddf8d189fbb501057f733e5dcc920594a9e9878ea082b66 |
+|generator|root_20261116_live128_dyadic_projected_source_views.py|37603|0f984347d801b3b8132b7814494b3f883f72ef1bd73d00aa15d01b767c2de85c|
+|plan|notes/r562-live128-dyadic-projected-model-complete-source-plan.json|64999|a72e2d5a225a977c6eec7d3f7d65066b102a405b1362af5b855d38495b8c4780|
+|request|public-live128-root-dyadic-projected-model-original-full112-FD-fullDN-request.json|97937|299cf5532e510c3629354347d1ba03aa57135077a1530b605867b0f71e08cb45|
+|workflow|.github/workflows/visible-larger-public-live128-root-dyadic-projected-model-original-fullDN.yml|23459|b683e42765e1ca758ddf8d189fbb501057f733e5dcc920594a9e9878ea082b66|
 
 本文不把自己的 SHA 写入自身；其最终完整身份在发布提交及交接 manifest 中给出。manifest 仅用于交接，不新增为题内科学文件。
 
@@ -93,7 +93,7 @@ $$
 
 三个接点分别是：
 
-| 原路径 | 原第一乘积 | 原被替换第二乘法 | 保留的次序 |
+|原路径|原第一乘积|原被替换第二乘法|保留的次序|
 |---|---|---|---|
 | root_evaluate residual | `quad*cs[i]` | 与原 `invN` 相乘 | 原角 n、分量 i、原加法顺序 |
 | root_matrix Gram | `value*gc[k]` | 与原 `invN` 相乘 | 完整0…2M频率和原累加顺序 |
@@ -171,28 +171,28 @@ be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d
 
 ## 6. 十个新 caller 和不变的三个数学消费者
 
-| 角色 | 路径 | B | SHA256 |
+|角色|路径|B|SHA256|
 |---|---|---:|---|
-| owner | geometry_20261116_live128_dyadic_projected_same_call_owner.py | 25904 | 2b2070afb87813910f6422600a63c80d16c0f551897b2e23ab4b2b3497a80dbd |
-| system | exact_20261116_live128_dyadic_projected_current576_system.py | 29055 | fc56dd3988c4ea7f95a080383f5e110ce7d64e6610ad8872975f1cdc068e3c36 |
-| qr | exact_20261116_live128_dyadic_projected_current576_chain_qr.py | 21847 | 1137208df50318002518d569ce5de8f9477af44edd3013db496a4167f2edc674 |
-| pipeline | geometry_20261116_live128_dyadic_projected_call_pipeline.py | 43209 | 8b4b4e93aa37f3e60844f1a8b74950c86c96818438d7f66b37c7c9910187548e |
-| call | geometry_20261116_live128_dyadic_projected_current_call.mjs | 45399 | ce6b5c88bdc1af47da048c03fcf70457aeb05ec832094bc956f3ff633a088f89 |
-| worker | geometry_20261116_live128_dyadic_projected_worker.mjs | 8305 | 362ca026dcd26f491f4c584456f2aae58ed484c43b55b7ebec73d00c3d9b31c1 |
-| client | geometry_20261116_live128_dyadic_projected_tail_client.py | 37549 | 725d73de59d916f1131f31f6ce547145e93b5418e280824d767598bbe41195e9 |
-| fulldn | geometry_20261116_live128_dyadic_projected_original_full_dn.py | 43270 | 5bc2524395aac3fdc49113313b30453cc93f90cf4d6493d342792668fba84a6c |
-| runner | geometry_20261116_live128_dyadic_projected_owned_run.py | 39356 | 97e639c3f98f212fb78e3b8f3420063b17412bc3df39035b6b4e63f161e22764 |
-| reader | root_20261116_live128_dyadic_projected_necessary.py | 61330 | 3bda6213246c10163519c9067b85c570fe947f96411b97a459c406fabb95cee1 |
+|owner|geometry_20261116_live128_dyadic_projected_same_call_owner.py|25904|2b2070afb87813910f6422600a63c80d16c0f551897b2e23ab4b2b3497a80dbd|
+|system|exact_20261116_live128_dyadic_projected_current576_system.py|29055|fc56dd3988c4ea7f95a080383f5e110ce7d64e6610ad8872975f1cdc068e3c36|
+|qr|exact_20261116_live128_dyadic_projected_current576_chain_qr.py|21847|1137208df50318002518d569ce5de8f9477af44edd3013db496a4167f2edc674|
+|pipeline|geometry_20261116_live128_dyadic_projected_call_pipeline.py|43209|8b4b4e93aa37f3e60844f1a8b74950c86c96818438d7f66b37c7c9910187548e|
+|call|geometry_20261116_live128_dyadic_projected_current_call.mjs|45399|ce6b5c88bdc1af47da048c03fcf70457aeb05ec832094bc956f3ff633a088f89|
+|worker|geometry_20261116_live128_dyadic_projected_worker.mjs|8305|362ca026dcd26f491f4c584456f2aae58ed484c43b55b7ebec73d00c3d9b31c1|
+|client|geometry_20261116_live128_dyadic_projected_tail_client.py|37549|725d73de59d916f1131f31f6ce547145e93b5418e280824d767598bbe41195e9|
+|fulldn|geometry_20261116_live128_dyadic_projected_original_full_dn.py|43270|5bc2524395aac3fdc49113313b30453cc93f90cf4d6493d342792668fba84a6c|
+|runner|geometry_20261116_live128_dyadic_projected_owned_run.py|39356|97e639c3f98f212fb78e3b8f3420063b17412bc3df39035b6b4e63f161e22764|
+|reader|root_20261116_live128_dyadic_projected_necessary.py|61330|3bda6213246c10163519c9067b85c570fe947f96411b97a459c406fabb95cee1|
 
 计划为每件保存原R551完整basename、bytes、SHA，61处 before/after/count 及上述完整输出身份。新增文件中的旧完整 LIVE_SOURCE_PINS 仍留作祖先；新当前 tuple 明确追加。fullDN 的 CLIENT_NAME 指向新 client，旧 client 另以实际旧名/SHA保留。其余 loader、worker、pipeline、QR、system、runner、reader逐层绑定真新文件，不靠来源标签推定。
 
 三个未复制、未修改的 R534 数学消费者为：
 
-| 角色 | basename | B | SHA256 |
+|角色|basename|B|SHA256|
 |---|---|---:|---|
-| boundary | geometry_20261116_live128_projected_model_boundary128.cpp | 12844 | 0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9 |
-| components | geometry_20261116_live128_projected_model_final_components.py | 38561 | c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e |
-| assembly | geometry_20261116_live128_projected_model_response_assembly.py | 33269 | 863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a |
+|boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9|
+|components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e|
+|assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a|
 
 同一 Node 的实际 full state 一次 RN64 投影、同一 loaded DN 引擎中的576全阶段、完整列/双mean、准确64→128存储 lift、原边界/末端/独立audit、原响应组装次序全部沿正式232。历史 paired stage 来源仍保在417集合中；不据其存在声称本链调用了另一条旧数值路线。
 
@@ -211,21 +211,21 @@ B.same(current['same_call_complete128_value_components_and_explicit64_linear_mod
 
 实际63只给原prefix初猜及完整 port对象来源；实际91只给原failed73完整tail初猜。不得继承接受状态、旧响应、旧J、旧因子或旧fullDN结论。原六个输入含已接受prefix历史原件、actual63 warm及status、原112config和两原ready对象，仍以请求给出的完整历史commit/blob/bytes/SHA恢复；原78来源也仍按原恢复流程。
 
-| 原合同项目 | 本次保持值/责任 |
+|原合同项目|本次保持值/责任|
 |---|---|
-| 场/尾模式与 spacing | 112 / 112 / 2 |
-| tail阶段与节点 | 576 / 577 |
-| 每节点状态 | 224 |
-| 局部 RK 状态与方向 | 226 / 224，两个mean均保 |
-| 当前末端响应 | slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112，共338行 |
-| physical J | 完整混合338×112，未宣称全部解析 |
-| 原 owner 外圈/试步 | 32 / 10 |
-| 原 solve tolerance | 2e−9 |
-| FD | direct_boundary和separated_boundary各10方向，原3层step/2层Richardson |
-| 原 FD 相对阈值 | 5e−5，全部原适用 contraction |
-| 原 prefix inner试步/RMS/边界 | 17 / 1e−6 / 1e−11 |
-| 最终消费者 | 同当前H fresh audit，原全部physical RMS/domain/fullDN门 |
-| 原使用范围 | 有限prefix问题；不从本链推完整闭面/全域几何完成 |
+|场/尾模式与 spacing|112 / 112 / 2|
+|tail阶段与节点|576 / 577|
+|每节点状态|224|
+|局部 RK 状态与方向|226 / 224，两个mean均保|
+|当前末端响应|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112，共338行|
+|physical J|完整混合338×112，未宣称全部解析|
+|原 owner 外圈/试步|32 / 10|
+|原 solve tolerance|2e−9|
+|FD|direct_boundary和separated_boundary各10方向，原3层step/2层Richardson|
+|原 FD 相对阈值|5e−5，全部原适用 contraction|
+|原 prefix inner试步/RMS/边界|17 / 1e−6 / 1e−11|
+|最终消费者|同当前H fresh audit，原全部physical RMS/domain/fullDN门|
+|原使用范围|有限prefix问题；不从本链推完整闭面/全域几何完成|
 
 noJ 请求原本可能仍需要完整组件以返回规定physical量；本文不从“外部未索J”省略内部J、均值或predictor责任。原 same-H cache 只有实际本次完整 current call 之后才可使用。可选 predictor 失败仍沿原规则，不成为新增验收门。
 
@@ -233,23 +233,23 @@ noJ 请求原本可能仍需要完整组件以返回规定physical量；本文�
 
 ## 8. 原钟、上限、内存与磁盘
 
-| 项目 | 原值 |
+|项目|原值|
 |---|---:|
-| job timeout | 350 min |
-| science step | 320 min |
-| 一次科学总钟 | 19200 s |
-| 读回/清理预留 | 120 s |
-| owner cap / replay reserve | 6000 s / 1200 s |
-| stage cap | 8000 s |
-| boundary / endpoint cap | 600 s / 600 s |
-| audit cap | 1800 s |
-| 原threads | 4 |
-| Node heap | 6144 MiB |
-| 原jac/native workers | 2 / 2 |
-| 最大factor bytes | 2147483648 |
-| 原startup free storage | 68719476736 B |
-| 原free resource stop | 2147483648 B |
-| 原uncached protocol call最多声明数 | 18 |
+|job timeout|350 min|
+|science step|320 min|
+|一次科学总钟|19200 s|
+|读回/清理预留|120 s|
+|owner cap / replay reserve|6000 s / 1200 s|
+|stage cap|8000 s|
+|boundary / endpoint cap|600 s / 600 s|
+|audit cap|1800 s|
+|原threads|4|
+|Node heap|6144 MiB|
+|原jac/native workers|2 / 2|
+|最大factor bytes|2147483648|
+|原startup free storage|68719476736 B|
+|原free resource stop|2147483648 B|
+|原uncached protocol call最多声明数|18|
 
 原runtime还保 max_nodes=1200、material_angles=physical_angles=4096、outer_iterations=8、extension_step=0.005、taper_fraction=0.4、native_eta字面“1”。本次数值来源没有缩角、缩模式、缩阶段或缩列。
 
@@ -318,17 +318,17 @@ R561三path的join沿原stage index合并；last表示原聚合次序中的最�
 
 主要当前schema为：
 
-| 用途 | schema |
+|用途|schema|
 |---|---|
-| request | public-live128-root-dyadic-projected-model-original-full112-FD-fullDN-request-v1 |
-| source preparation | R562-root-dyadic-current-owner-projected-model-source-preparation-v1 |
-| source plan | R562-root-dyadic-current-owner-projected-model-complete-source-plan-v1 |
-| owner | R562-current-H-root-dyadic-owner128-before-projected-model-v1 |
-| client policy | R562-current-H-root-dyadic-live128-projected-model-client-policy-v1 |
-| current pipeline | R562-current-H-root-dyadic-live128-projected-model-call-pipeline-v1 |
-| original fullDN | R562-live128-root-dyadic-projected-model-actual63-H-original-FD-and-complete-fullDN-v1 |
-| owned run | R562-live128-root-dyadic-projected-model-original-full112-owned-procedure-v1 |
-| scientific necessary | R562-live128-root-dyadic-projected-model-original-full112-necessary-v1 |
+|request|public-live128-root-dyadic-projected-model-original-full112-FD-fullDN-request-v1|
+|source preparation|R562-root-dyadic-current-owner-projected-model-source-preparation-v1|
+|source plan|R562-root-dyadic-current-owner-projected-model-complete-source-plan-v1|
+|owner|R562-current-H-root-dyadic-owner128-before-projected-model-v1|
+|client policy|R562-current-H-root-dyadic-live128-projected-model-client-policy-v1|
+|current pipeline|R562-current-H-root-dyadic-live128-projected-model-call-pipeline-v1|
+|original fullDN|R562-live128-root-dyadic-projected-model-actual63-H-original-FD-and-complete-fullDN-v1|
+|owned run|R562-live128-root-dyadic-projected-model-original-full112-owned-procedure-v1|
+|scientific necessary|R562-live128-root-dyadic-projected-model-original-full112-necessary-v1|
 
 当前变量为：
 

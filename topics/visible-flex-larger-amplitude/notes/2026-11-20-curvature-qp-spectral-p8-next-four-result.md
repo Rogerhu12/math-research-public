@@ -15,17 +15,17 @@ failed actual Phi descent; none was accepted by a frozen quadratic proxy.
 The final field is ca3679b4, passes the implemented final known-point screen,
 and remains far from the README's continuous 1e-6 metric target.
 
-| Quantity | Input 8d7407 | Output ca3679 |
+|Quantity|Input 8d7407|Output ca3679|
 |---|---:|---:|
-| True normalized Phi | 1.9794928665089188e-7 | 1.907280008101566e-7 |
-| Maximum sampled Gram norm | 0.015773377107712205 | 0.01507268828896618 |
-| Old positive radial Jw | 0.2061976085003055 | 0.20417889354529722 |
-| Old mean Jw/(S·2048) | 4.2458748986518334e-5 | 4.204306952169127e-5 |
-| All raw quadratic sum | 765.6888688223185 | 754.4818009811452 |
-| Legacy raw quadratic sum | 191.53718633579336 | 188.73441998911667 |
-| Minimum sampled relative Gram determinant | 0.9804141816471336 | 0.9797826242389714 |
-| Current known-point 0.03·D_lb·K | 0.9919678809041862 | 0.9918324577164394 |
-| H | 1.8784136406728087 | 1.8782943995597212 |
+|True normalized Phi|1.9794928665089188e-7|1.907280008101566e-7|
+|Maximum sampled Gram norm|0.015773377107712205|0.01507268828896618|
+|Old positive radial Jw|0.2061976085003055|0.20417889354529722|
+|Old mean Jw/(S·2048)|4.2458748986518334e-5|4.204306952169127e-5|
+|All raw quadratic sum|765.6888688223185|754.4818009811452|
+|Legacy raw quadratic sum|191.53718633579336|188.73441998911667|
+|Minimum sampled relative Gram determinant|0.9804141816471336|0.9797826242389714|
+|Current known-point 0.03·D_lb·K|0.9919678809041862|0.9918324577164394|
+|H|1.8784136406728087|1.8782943995597212|
 
 The final highest known curvature is 8.071829876227618 at cell 191, u=0,
 phi=0.500779220047, s=0.4525. The largest known point radius yields
@@ -45,12 +45,12 @@ All four used the inherited mu=0.015440957971131026, retained after each
 accepted quarter step. Their accepted model ratios were 0.3349453373,
 0.2954036691, 0.3348619346, and 0.4318796553.
 
-| Direction | Phi after | Old Jw after | Max Gram after | Known product after |
+|Direction|Phi after|Old Jw after|Max Gram after|Known product after|
 |---|---:|---:|---:|---:|
-| 1 | 1.9246140534821014e-7 | 0.2032927779167936 | 0.014946068887904913 | 0.9919257636674127 |
-| 2 | 1.9136924935718143e-7 | 0.20444119341309772 | 0.015165435118286608 | 0.991885468441826 |
-| 3 | 1.909440575288122e-7 | 0.20388068086039704 | 0.015004478729667856 | 0.9918635373414683 |
-| 4 | 1.907280008101566e-7 | 0.20417889354529722 | 0.01507268828896618 | 0.9918324577164389 |
+|1|1.9246140534821014e-7|0.2032927779167936|0.014946068887904913|0.9919257636674127|
+|2|1.9136924935718143e-7|0.20444119341309772|0.015165435118286608|0.991885468441826|
+|3|1.909440575288122e-7|0.20388068086039704|0.015004478729667856|0.9918635373414683|
+|4|1.907280008101566e-7|0.20417889354529722|0.01507268828896618|0.9918324577164389|
 
 The accepted Phi decreases monotonically, while the sampled maximum moves
 slightly up and down. The first accepted field in this batch has its lowest
@@ -102,18 +102,18 @@ different object.
 
 ## 4. Exact artifacts
 
-| Item | SHA-256 |
+|Item|SHA-256|
 |---|---|
-| Unchanged executed v6 source | 1872298863d3d0309c74a35f4f93bdf1373528c5e28d3cfd0e6c4545f3be0ea0 |
-| Input bundle | 8d7407edf7587403ebec783d1c208888f78ef78b4079c719ad3c87dcfc50db59 |
-| Output bundle | ca3679b4d6401febdf89b222d253ae6ae88b0b3ab2cd7b4464185ae2d9c2c632 |
-| Complete result JSON | b4c59f2bc8c1c2a567768adb2fc5f492ec289a76c3d550a16de4954acf011cfc |
-| Output grid memory | c0e330c598b1ed593f0d2ee633d3459790b11c58d1200f91441f905a6d6289dd |
-| Output arbitrary memory | ff0c040de68a8cdc6de212fea8b4a3625d873329e1a7292fa5cc49ac4060691a |
-| Initial immutable witness manifest | 2dacff35a61b1d18c107083a6022a0440a9ac92faef3ae0d20c7db7738b110d0 |
-| Final immutable witness manifest | 7c07f3f39f609f0c3ff0b3b3b160e72a83df27be4f2da91b8605f6b87864974c |
-| Spectrum reader source | 1705bee9921b429152943f78065bc24f2b541898de71b5230d5deaa85ed1300c |
-| New spectrum JSON | f5bc461ecabbf84964b849196e1c3f7676b109b9913882b0dc6013cecd328962 |
+|Unchanged executed v6 source|1872298863d3d0309c74a35f4f93bdf1373528c5e28d3cfd0e6c4545f3be0ea0|
+|Input bundle|8d7407edf7587403ebec783d1c208888f78ef78b4079c719ad3c87dcfc50db59|
+|Output bundle|ca3679b4d6401febdf89b222d253ae6ae88b0b3ab2cd7b4464185ae2d9c2c632|
+|Complete result JSON|b4c59f2bc8c1c2a567768adb2fc5f492ec289a76c3d550a16de4954acf011cfc|
+|Output grid memory|c0e330c598b1ed593f0d2ee633d3459790b11c58d1200f91441f905a6d6289dd|
+|Output arbitrary memory|ff0c040de68a8cdc6de212fea8b4a3625d873329e1a7292fa5cc49ac4060691a|
+|Initial immutable witness manifest|2dacff35a61b1d18c107083a6022a0440a9ac92faef3ae0d20c7db7738b110d0|
+|Final immutable witness manifest|7c07f3f39f609f0c3ff0b3b3b160e72a83df27be4f2da91b8605f6b87864974c|
+|Spectrum reader source|1705bee9921b429152943f78065bc24f2b541898de71b5230d5deaa85ed1300c|
+|New spectrum JSON|f5bc461ecabbf84964b849196e1c3f7676b109b9913882b0dc6013cecd328962|
 
 The numerical run stem is `work/geometry_path/curvature-qp-spectral-p8-next-four`.
 The final location-only handoff contains 523 curvature points, 91 radius

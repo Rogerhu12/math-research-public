@@ -8,13 +8,13 @@
 
 两份终态官方日志各只取一次，直接解析JSON和字节身份，没有在本地运行任何模型、矩阵动作、范数、Fraction或区间算术：
 
-| 原件 | 字节数 | SHA256 |
+|原件|字节数|SHA256|
 |---|---:|---|
-| compute 原 job 日志 | 880993 | 9e8d037efcc0a276f0f1d996fa7932160f5333f45523cd6202280385f7c58deb |
-| report 原 job 日志 | 79872 | 0f36f07ab272d2cab25511871d79a91167999216cf608c7984f21b1b779130f9 |
-| BEGIN_VISIBLE150_SCALAR_SUMMARY 内原JSON，不含分隔LF | 37584 | 361d0c4f372fb666413886baad53550fc28cc3b76928a57810b695cf1509f65d |
-| 清理前 launcher/result.json 原规范JSON | 98517 | d1283b014dfbbaf2eb2d77217d24129f8bfc19f80896131c4720e9365ff2b6f2 |
-| exporter 编译器完整 stderr | 22236 | a4d909416a83364a318f8bb33a5a9bca472b04ce90077f5d5c0809a1debc9551 |
+|compute 原 job 日志|880993|9e8d037efcc0a276f0f1d996fa7932160f5333f45523cd6202280385f7c58deb|
+|report 原 job 日志|79872|0f36f07ab272d2cab25511871d79a91167999216cf608c7984f21b1b779130f9|
+|BEGIN_VISIBLE150_SCALAR_SUMMARY 内原JSON，不含分隔LF|37584|361d0c4f372fb666413886baad53550fc28cc3b76928a57810b695cf1509f65d|
+|清理前 launcher/result.json 原规范JSON|98517|d1283b014dfbbaf2eb2d77217d24129f8bfc19f80896131c4720e9365ff2b6f2|
+|exporter 编译器完整 stderr|22236|a4d909416a83364a318f8bb33a5a9bca472b04ce90077f5d5c0809a1debc9551|
 
 原 launcher/result.json 分为638个完整值成员与4个容器事件，共642条语义记录。读回保留原数字的JSON词法文本，逐成员检查原规范字节数和SHA，再重组整树；整树的98517字节及SHA与原文件记录一致。不是把二进制64或128数值重新求值后生成替代文件。576个原 packet cell 描述全部在该树中恢复；没有把这些描述冒充已存完整科学数组的独立再次检查。
 
@@ -35,21 +35,21 @@
 
 持久128 owner在自己的当前残差处另做一次R273。其固定chord矩阵身份为 ac980227832c8496f67fc908bf843b5391cbe411aef656212bcf128abc4b7896。完整行序保持 cut112、stage576×224、far112，共129248；节点577，列129248。该次实际记录为：
 
-| 原记录项 | 原值 |
+|原记录项|原值|
 |---|---|
-| eta CLI | 1 |
-| 完整QR次数 | 1153 |
-| 完整形成调用数 | 576 |
-| augmented rows | 258496 |
-| 罚项节点块 | 577 |
-| 纯常数行 | 129248 |
-| 因子及常数原字节数 | 464891392 |
-| QR elapsed_seconds | 6.450837740999987 |
-| 当前128右端转64后改变的项数 | 128969 |
-| 非零转零项数 | 0 |
-| 原sigma归一转换误差最大原显示 | 4.10665514535721833358792197700840237e-21 |
-| formed residual infinity原longdouble显示 | 9.685824747510231713e-11 |
-| full unpreconditioned model gradient L2原显示 | 1261309.1059448874298 |
+|eta CLI|1|
+|完整QR次数|1153|
+|完整形成调用数|576|
+|augmented rows|258496|
+|罚项节点块|577|
+|纯常数行|129248|
+|因子及常数原字节数|464891392|
+|QR elapsed_seconds|6.450837740999987|
+|当前128右端转64后改变的项数|128969|
+|非零转零项数|0|
+|原sigma归一转换误差最大原显示|4.10665514535721833358792197700840237e-21|
+|formed residual infinity原longdouble显示|9.685824747510231713e-11|
+|full unpreconditioned model gradient L2原显示|1261309.1059448874298|
 
 最后两项是原longdouble数值读数，不是R314/R325严格误差界。右端的近似QR转换未覆盖原128残差或状态。全577×224方向在128中按原sigma乘已解z64形成；原记录 different_from_R273_delta64_entries=129182，maximum_scaled_recovery_difference=6.21420740974797949698112574685574514e-28，nonzero128_from_zero64_recovery_entries=0。全方向.f128为2067968字节、SHA256 a2364e304467a1cd83d744430e66a8c623c69e789dbe72381e69deaa346e18a3。这里没有局部裁切、cut/far额外投影或状态回写64。
 
@@ -121,17 +121,17 @@
 
 以下原最终责任仍未付，均按实际false/null保留：
 
-| 责任 | actual150 |
+|责任|actual150|
 |---|---|
-| 所选字段的严格primal证书 | false，exporter未编译成功 |
-| 完整224形状列及6环境列证书 | false，230列均未运行 |
-| 上游RK误差、完整RK stage证书 | false |
-| 完整576 stage列、cut/stage/far129248严格导数 | false |
-| 112边界响应 | false |
-| mixed endpoint338×112灵敏度 | false |
-| 原C-based物理审计/原几何终检 | false |
-| fullDN完成或接受 | false |
-| native_accepted | false |
-| F真根外包、C=F_e、IEEE roundmap导数、动态分支稳定性 | 均未声称 |
+|所选字段的严格primal证书|false，exporter未编译成功|
+|完整224形状列及6环境列证书|false，230列均未运行|
+|上游RK误差、完整RK stage证书|false|
+|完整576 stage列、cut/stage/far129248严格导数|false|
+|112边界响应|false|
+|mixed endpoint338×112灵敏度|false|
+|原C-based物理审计/原几何终检|false|
+|fullDN完成或接受|false|
+|native_accepted|false|
+|F真根外包、C=F_e、IEEE roundmap导数、动态分支稳定性|均未声称|
 
 下一项有明确工程依据：独立版本保证条件运算符冒号与全局::quoted之间有词法分隔，并按实际exporter所需的operator统计结构显式资格化BatchStats。旧150/152来源保持原样；修复不更改原root/RHS、R273、224/226/means范围、严格证书公式、原阈值或最终验收门。真实新执行仍须重新形成fresh输入和持久状态，不能从本次已清理raw的hash恢复现场。R334的后置37-query诊断是独立任务，不以该编译问题为其新的数学门。

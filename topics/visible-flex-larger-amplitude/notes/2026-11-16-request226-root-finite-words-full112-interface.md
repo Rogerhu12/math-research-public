@@ -10,12 +10,12 @@
 
 全部相对topic，workflow除外。
 
-| 对象 | 路径 | bytes | SHA256 |
+|对象|路径|bytes|SHA256|
 |---|---|---:|---|
-| generator | computations/root_20261116_live128_root_words226_source_views.py | 30464 | 14a86c71268ccd017c6e85294c7af9b714c2234063c2ef1953caf35458bd6052 |
-| source plan | notes/r536-live128-root-words226-complete-source-plan.json | 62193 | 772e3da8b00d692672802b0e61f0e038b08b0014b03ad7e136f9cb312412ba69 |
-| request | computations/public-live128-root-words-original-full112-FD-fullDN-request.json | 71828 | 668518481e635c4832df3a5ab8a9709585d2358546904cee0eeab0df032e2c64 |
-| workflow（相对repo） | .github/workflows/visible-larger-public-live128-root-words-original-full112.yml | 18755 | 0d23754153779173dc6d4973ba06325896f193c0316f043cc10258cae4dd93c1 |
+|generator|computations/root_20261116_live128_root_words226_source_views.py|30464|14a86c71268ccd017c6e85294c7af9b714c2234063c2ef1953caf35458bd6052|
+|source plan|notes/r536-live128-root-words226-complete-source-plan.json|62193|772e3da8b00d692672802b0e61f0e038b08b0014b03ad7e136f9cb312412ba69|
+|request|computations/public-live128-root-words-original-full112-FD-fullDN-request.json|71828|668518481e635c4832df3a5ab8a9709585d2358546904cee0eeab0df032e2c64|
+|workflow（相对repo）|.github/workflows/visible-larger-public-live128-root-words-original-full112.yml|18755|0d23754153779173dc6d4973ba06325896f193c0316f043cc10258cae4dd93c1|
 
 证明与本接口一并刊出，展开的十一caller和两个R535 C++ view不刊Git。原R522三件仍由其已刊生成器实际形成。当前科学输入不是226专门缩小的fixture；完整原112链、所有原门和原资源scope保留。
 
@@ -23,21 +23,21 @@
 
 ## 2. 实际schema、命名与祖先边界
 
-| 角色 | 当前字面 |
+|角色|当前字面|
 |---|---|
-| request | public-live128-root-words-original-full112-FD-fullDN-request-v1 |
-| request_number | 226 |
-| namespace | visible-live128-root-words226 |
-| source preparation | R536-live128-root-words-source-view-preparation-v1 |
-| current policy | R536-current-H-live128-root-words-client-policy-v1 |
-| owner | R536-current-H-live128-root-words-owner-call-v1 |
-| pipeline | R536-current-H-live128-root-words-call-pipeline-v1 |
-| assembly | R536-current-H-live128-root-words-response-assembly-v1 |
-| runner | R536-live128-root-words-original-full112-owned-procedure-v1 |
-| fullDN | R536-live128-root-words-actual63-H-original-FD-and-complete-fullDN-v1 |
-| science necessary | R536-live128-root-words-original-full112-necessary-v1 |
-| source necessary | R536-live128-root-words-source-view-preparation-v1-necessary |
-| 原job clock | R493-original-full112-live128-job-deadline-v1 |
+|request|public-live128-root-words-original-full112-FD-fullDN-request-v1|
+|request_number|226|
+|namespace|visible-live128-root-words226|
+|source preparation|R536-live128-root-words-source-view-preparation-v1|
+|current policy|R536-current-H-live128-root-words-client-policy-v1|
+|owner|R536-current-H-live128-root-words-owner-call-v1|
+|pipeline|R536-current-H-live128-root-words-call-pipeline-v1|
+|assembly|R536-current-H-live128-root-words-response-assembly-v1|
+|runner|R536-live128-root-words-original-full112-owned-procedure-v1|
+|fullDN|R536-live128-root-words-actual63-H-original-FD-and-complete-fullDN-v1|
+|science necessary|R536-live128-root-words-original-full112-necessary-v1|
+|source necessary|R536-live128-root-words-source-view-preparation-v1-necessary|
+|原job clock|R493-original-full112-live128-job-deadline-v1|
 
 原225 request64734B/42fe3eff48338d540707c690d6aadd0cfdfeaa278a1145b1db885bea9df37285和plan55391B/6e8109e64bafb6e78428298ccc25a5b4d71df29c0b224b0ea20076da006dd1c6保字节，原R527_source_composition成员是明确祖先，不是本次producer。新R536_source_composition负责当前actual request/source/namespace。
 
@@ -79,13 +79,13 @@ readback输出RUNNER_TEMP/request226-source-necessary.json，frame BEGIN_REQUEST
 
 十一caller的全部完整身份见R536证明表及source plan。关键真实入口为：
 
-| 角色 | basename | bytes | SHA256 |
+|角色|basename|bytes|SHA256|
 |---|---|---:|---|
-| owner | geometry_20261116_live128_root_words226_same_call_owner.py | 21969 | 934e92b1d381e5c268346556327fb76147c20e73bb9b4b9ddb6ca91aad7ab3fb |
-| current_call | geometry_20261116_live128_root_words226_current_call.mjs | 36879 | aa05fa425b41382b0177772c21b8134040925fdca323e3aa35ab3473c414055c |
-| fullDN | geometry_20261116_live128_root_words226_original_full_dn.py | 37692 | 97bb244447ef809ed17cf73fe3dde75c440630e9d9441c3b188a73f7d7cd32bc |
-| runner | geometry_20261116_live128_root_words226_owned_run.py | 38985 | 8801c39604dfa6c7a6087886fffb3aefefdcf9f1a0c51152acbb6ff93793a0fd |
-| reader | root_20261116_live128_root_words226_necessary.py | 52189 | e90e3abd2e40ebd469bcd8d4dd7f221848c9926c91b86c8e2ee29235b1be864a |
+|owner|geometry_20261116_live128_root_words226_same_call_owner.py|21969|934e92b1d381e5c268346556327fb76147c20e73bb9b4b9ddb6ca91aad7ab3fb|
+|current_call|geometry_20261116_live128_root_words226_current_call.mjs|36879|aa05fa425b41382b0177772c21b8134040925fdca323e3aa35ab3473c414055c|
+|fullDN|geometry_20261116_live128_root_words226_original_full_dn.py|37692|97bb244447ef809ed17cf73fe3dde75c440630e9d9441c3b188a73f7d7cd32bc|
+|runner|geometry_20261116_live128_root_words226_owned_run.py|38985|8801c39604dfa6c7a6087886fffb3aefefdcf9f1a0c51152acbb6ff93793a0fd|
+|reader|root_20261116_live128_root_words226_necessary.py|52189|e90e3abd2e40ebd469bcd8d4dd7f221848c9926c91b86c8e2ee29235b1be864a|
 
 原R522三件operator29617/082d、stage12880/49a7、component33416/93ec保原字。新R535 source primal25230/3e1c、trace34950/2e12保已刊完整字节。所有源在同HERE实际存在后才进入原输入/科学流程；不能把未来generated view按普通Git文件抓取。
 
@@ -218,11 +218,11 @@ u_angular_rows_fallback
 
 每个真实call另读同目录owner-call-procedure.json，保文件存在/完整bytes/SHA/读取错误和选定过程身份、call/run/source/PID、返回、resource/error/traceback字段。三个明确新增成员按**实际存在性**读取：
 
-| 原成员 | 实际范围 |
+|原成员|实际范围|
 |---|---|
-| root_finite_word_cache_source_preparation | 当前source-views.json完整descriptor |
-| root_finite_word_cache_source_binding | actual_file descriptor与完整actual_binding |
-| root_finite_word_cache_compiler_installation | 原install_owner_compiler完整返回 |
+|root_finite_word_cache_source_preparation|当前source-views.json完整descriptor|
+|root_finite_word_cache_source_binding|actual_file descriptor与完整actual_binding|
+|root_finite_word_cache_compiler_installation|原install_owner_compiler完整返回|
 
 这三项初始null会保持null；不存在时输出中仍不存在，不制造空dict或默认false。保两项真实新过程旗original_persistent_main_solve_replay_source_unchanged、root_primal_uses_declared_R535_finite_word_source；不保留一个未经实际源支持的“原root数值体全字未改”声明。
 
@@ -242,16 +242,16 @@ current_call的actual_physical_source_input_binding descriptor作为原call-resu
 
 全body末尾新增R536_root_finite_word_cache_metadata，schema R536-complete-root-word-and-source-records-v1。仅以下八类字典可被具名引用；没有扫描/编码任意科学对象树。
 
-| catalogue | 唯一reference key | 实际上下文 |
+|catalogue|唯一reference key|实际上下文|
 |---|---|---|
-| root_statistics | R536_root_statistics_ref | 上述实际evaluation/current/final中的root_statistics |
-| root_finite_word_cache | R536_root_finite_word_cache_ref | root_statistics的同名原成员 |
-| owner_compilation | R536_owner_compilation_ref | actual_calls[*].owner.compilation |
-| root_cache_compile_binding | R536_root_cache_compile_binding_ref | 上行对象中的root_finite_word_cache_compilation_source_binding |
-| root_finite_word_cache_source_preparation | R536_root_cache_preparation_ref | actual owner-call-procedure对应字段 |
-| root_finite_word_cache_source_binding | R536_root_cache_source_binding_ref | actual owner-call-procedure对应字段 |
-| root_finite_word_cache_compiler_installation | R536_root_cache_installation_ref | actual owner-call-procedure对应字段 |
-| physical_source_input_binding | R536_physical_source_input_binding_ref | actual_calls[*].physical_source_input_binding.original_value |
+|root_statistics|R536_root_statistics_ref|上述实际evaluation/current/final中的root_statistics|
+|root_finite_word_cache|R536_root_finite_word_cache_ref|root_statistics的同名原成员|
+|owner_compilation|R536_owner_compilation_ref|actual_calls[*].owner.compilation|
+|root_cache_compile_binding|R536_root_cache_compile_binding_ref|上行对象中的root_finite_word_cache_compilation_source_binding|
+|root_finite_word_cache_source_preparation|R536_root_cache_preparation_ref|actual owner-call-procedure对应字段|
+|root_finite_word_cache_source_binding|R536_root_cache_source_binding_ref|actual owner-call-procedure对应字段|
+|root_finite_word_cache_compiler_installation|R536_root_cache_installation_ref|actual owner-call-procedure对应字段|
+|physical_source_input_binding|R536_physical_source_input_binding_ref|actual_calls[*].physical_source_input_binding.original_value|
 
 共享须对**完整原对象**核同一类型、全部键、逐数组顺序与每个完整值；不是选几个计数或仅SHA相等。bool/int/float区分，有限字值不舍入，±0区分，NaN不共享。源码JSON无IEEE NaN payload，仍沿旧safe_selected的非有限标量展示责任，不冒payload等价。
 

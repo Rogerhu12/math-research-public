@@ -15,9 +15,9 @@
 
 ## 304.2 真实运行、来源和读取范围
 
-| 项目 | 实际身份 |
+|项目|实际身份|
 |---|---|
-| Run | [43707070768](https://github.com/Rogerhu12/math-research-public/actions/runs/43707070768) |
+|Run|[43707070768](https://github.com/Rogerhu12/math-research-public/actions/runs/43707070768)|
 | Dispatch commit | `c1178bd2e17383a5a0f6bed1ec8fe1896704a528` |
 | Compute job | `132790329190`，completed/failure |
 | Report job | `132797941930`，completed/success |
@@ -41,7 +41,7 @@
 
 本次从历史提交 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复真实三件数据：
 
-| 输入 | Bytes | SHA256 |
+|输入|Bytes|SHA256|
 |---|---:|---|
 | 原 T112 config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
 | 原 calibration ready | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
@@ -55,19 +55,19 @@ $
 $
 及所有 $n\ge160$ 深尾根族。原 request 条件为：
 
-| 参数 | 原值 |
+|参数|原值|
 |---|---:|
-| precision_bits | 256 |
-| integral_absolute_bits | 96 |
-| integral_relative_bits | 80 |
-| analytic_guard_bits | 8 |
-| integral_evaluation_limit | 100000 |
-| value_width_bits | 24 |
-| max_depth | 48 |
-| query_depth | 12 |
-| max_panels | 200000 |
-| max_query_nodes | 200000 |
-| budget_seconds | 1800 |
+|precision_bits|256|
+|integral_absolute_bits|96|
+|integral_relative_bits|80|
+|analytic_guard_bits|8|
+|integral_evaluation_limit|100000|
+|value_width_bits|24|
+|max_depth|48|
+|query_depth|12|
+|max_panels|200000|
+|max_query_nodes|200000|
+|budget_seconds|1800|
 
 v2保原 C 实表达、piece/cap/flat/valley/weight/cut、自然外半径定义和全部六分量。没有48-selector树、旧数值 factory、ODE、shooting J、非线性尾或新的场调用；没有借 R26 的另一个数值证书。
 
@@ -75,13 +75,13 @@ v2保原 C 实表达、piece/cap/flat/valley/weight/cut、自然外半径定义�
 
 原事件依次输出159至6的154个完整 cell。以下只是原事件字面值：
 
-| original_cell | completed_pieces | elapsed_seconds |
+|original_cell|completed_pieces|elapsed_seconds|
 |---:|---:|---:|
-| 10 | 1350 | 53.149526570999996 |
-| 9 | 1359 | 55.69044660700001 |
-| 8 | 1368 | 58.088238969 |
-| 7 | 1377 | 60.132644019 |
-| 6 | 1386 | 1055.147580824 |
+|10|1350|53.149526570999996|
+|9|1359|55.69044660700001|
+|8|1368|58.088238969|
+|7|1377|60.132644019|
+|6|1386|1055.147580824|
 
 随后最后已记录 panel 是：
 
@@ -105,26 +105,26 @@ $
 
 本次不是“所有 Acb 调用都失败”。原56739个 component attempts中56738个已有有限 enclosure，fallback计数为0；一个调用在停止时没有正常完成记账。
 
-| 原计数 | 数值 |
+|原计数|数值|
 |---|---:|
-| integral_panels | 21334 |
-| inverse_cover_nodes | 0 |
-| rigorous_analytic_component_integrals | 56738 |
-| analytic_panels_attempted | 9457 |
-| analytic_components_attempted | 56739 |
-| analytic_components_finite | 56738 |
-| analytic_components_fallback | 0 |
-| legacy_whole_panel_gate_satisfied | 8993 |
-| legacy_gate_bypassed_for_cap | 103 |
-| legacy_gate_bypassed_for_derivative_sign | 361 |
-| analytic_cap_nonholomorphic_callbacks | 1949868 |
-| analytic_absolute_value_nonholomorphic_callbacks | 128169 |
-| real_range_failures | 9898 |
-| real_range_goal_passes | 1979 |
-| restored_six_goals_passes | 9375 |
-| subdivided_after_restored_goal_failure | 80 |
-| coarse_valid_panels_at_maximum_depth | 1 |
-| complete_accepted_panels | 11355 |
+|integral_panels|21334|
+|inverse_cover_nodes|0|
+|rigorous_analytic_component_integrals|56738|
+|analytic_panels_attempted|9457|
+|analytic_components_attempted|56739|
+|analytic_components_finite|56738|
+|analytic_components_fallback|0|
+|legacy_whole_panel_gate_satisfied|8993|
+|legacy_gate_bypassed_for_cap|103|
+|legacy_gate_bypassed_for_derivative_sign|361|
+|analytic_cap_nonholomorphic_callbacks|1949868|
+|analytic_absolute_value_nonholomorphic_callbacks|128169|
+|real_range_failures|9898|
+|real_range_goal_passes|1979|
+|restored_six_goals_passes|9375|
+|subdivided_after_restored_goal_failure|80|
+|coarse_valid_panels_at_maximum_depth|1|
+|complete_accepted_panels|11355|
 
 原六个 full-width goal 失败次数依顺序是
 $
@@ -134,7 +134,7 @@ $
 
 末 panel 的**积分前真实range乘长度**的六个工作目标都未达到。完整 dyadic endpoints 和 display 在14950B原摘要内；没有丢弃某个分量：
 
-| Component | 原 full-width display | 原 work-goal display |
+|Component|原 full-width display|原 work-goal display|
 |---|---|---|
 | A | `[1.095637132695220599536580356816160119918089089623451301558354487042379332706e-28 +/- 3.33e-104]` | `[6.311536690530211759506004283703134262699684464086215032311188512827739928975e-41 +/- 4.01e-117]` |
 | B | `[5.623468825535894870299569952970315749632320649858767142003966140470937233814e-39 +/- 3.34e-115]` | `[3.592949321332853317940924453543824816361685367359654954146870920005812152411e-43 +/- 1.09e-119]` |
@@ -191,7 +191,7 @@ returned a result with an exception set
 
 原 temporary ledgers 实际已写：
 
-| Ledger | Rows | Bytes | 原 SHA256 |
+|Ledger|Rows|Bytes|原 SHA256|
 |---|---:|---:|---|
 | six-primitive panels | 11355 | 203635746 | `b18481b01a51727c89373099531b2a5a8a36c19e96b0e8fe2b2fa910efec16cc` |
 | source radial panels | 11256 | 19930174 | `5b8d6b1749d32529b46de38ff3235442359e7831fe89bfd1b43695808af5defc` |

@@ -17,17 +17,17 @@ final actual Phi is 1.9794928665089188e-7 and its maximum sampled Gram norm
 is 0.015773377107712205. The final fixed/protected/current geometry screen
 passes at 0.9919678809041862 against the algorithmic margin 0.992.
 
-| Quantity | Input 0241 | Final 8d7407 |
+|Quantity|Input 0241|Final 8d7407|
 |---|---:|---:|
-| True normalized Phi | 2.0068202402652498e-6 | 1.9794928665089188e-7 |
-| Maximum sampled Gram operator norm | 0.024013578471355768 | 0.015773377107712205 |
-| Old positive radial quadratic Jw | 0.13368399851982452 | 0.2061976085003055 |
-| Old Jw/(S·2048) | 2.75272607570466e-5 | 4.2458748986518334e-5 |
-| All 7,377-stage raw quadratic sum | 608.2059957615014 | 765.6888688223185 |
-| Legacy raw quadratic sum | 152.17766336711398 | 191.53718633579336 |
-| Minimum sampled relative Gram determinant | 0.974207252946016 | 0.9804141816471336 |
-| Maximum known 0.03·D_lb·K | 0.9918941656379898 | 0.9919678809041862 |
-| H | 1.879857759511436 | 1.8784136406728087 |
+|True normalized Phi|2.0068202402652498e-6|1.9794928665089188e-7|
+|Maximum sampled Gram operator norm|0.024013578471355768|0.015773377107712205|
+|Old positive radial quadratic Jw|0.13368399851982452|0.2061976085003055|
+|Old Jw/(S·2048)|2.75272607570466e-5|4.2458748986518334e-5|
+|All 7,377-stage raw quadratic sum|608.2059957615014|765.6888688223185|
+|Legacy raw quadratic sum|152.17766336711398|191.53718633579336|
+|Minimum sampled relative Gram determinant|0.974207252946016|0.9804141816471336|
+|Maximum known 0.03·D_lb·K|0.9918941656379898|0.9919678809041862|
+|H|1.879857759511436|1.8784136406728087|
 
 The larger old Jw is a real tradeoff of the declared objective change. This
 run must not be registered as a Jw decrease. The raw sums are also distinct
@@ -52,14 +52,14 @@ criterion and does not certify nonlocal separation.
 
 ## 2. Every accepted direction
 
-| Direction | mu used | Accepted alpha | True Phi | Old Jw | Max Gram | Known-point product |
+|Direction|mu used|Accepted alpha|True Phi|Old Jw|Max Gram|Known-point product|
 |---|---:|---:|---:|---:|---:|---:|
-| 1 | 0.00024126496829892228 | 1/16 | 1.3170306829014683e-6 | 0.16679788234007115 | 0.022649172781959326 | 0.9914510955885104 |
-| 2 | 0.0009650598731956891 | 1/4 | 3.847144379978304e-7 | 0.22852694513382277 | 0.01771617646392043 | 0.9914874730471525 |
-| 3 | 0.0009650598731956891 | 1/2 | 3.0286150297284846e-7 | 0.20868489399459927 | 0.015589322517369055 | 0.9917069736261408 |
-| 4 | 0.0038602394927827566 | 1/4 | 2.111865993593961e-7 | 0.21069267114461881 | 0.015685208258343408 | 0.9917305965112653 |
-| 5 | 0.0038602394927827566 | 1/4 | 1.9833726938599657e-7 | 0.20490653641979334 | 0.01505069925252123 | 0.9917184613370704 |
-| 6 | 0.0038602394927827566 | 1/2 | 1.9794928665089188e-7 | 0.2061976085003055 | 0.015773377107712205 | 0.9919678809041846 |
+|1|0.00024126496829892228|1/16|1.3170306829014683e-6|0.16679788234007115|0.022649172781959326|0.9914510955885104|
+|2|0.0009650598731956891|1/4|3.847144379978304e-7|0.22852694513382277|0.01771617646392043|0.9914874730471525|
+|3|0.0009650598731956891|1/2|3.0286150297284846e-7|0.20868489399459927|0.015589322517369055|0.9917069736261408|
+|4|0.0038602394927827566|1/4|2.111865993593961e-7|0.21069267114461881|0.015685208258343408|0.9917305965112653|
+|5|0.0038602394927827566|1/4|1.9833726938599657e-7|0.20490653641979334|0.01505069925252123|0.9917184613370704|
+|6|0.0038602394927827566|1/2|1.9794928665089188e-7|0.2061976085003055|0.015773377107712205|0.9919678809041846|
 
 The fifth accepted field has the smallest sampled maximum in this batch;
 the sixth has lower Phi but a slightly larger maximum. The reported final
@@ -97,11 +97,11 @@ A new single whitened physical-direction check compares the separated
 coarse spectral matrix with the original complete operator derivative and
 the complex polynomial derivative of Phi:
 
-| New check | Actual relative difference |
+|New check|Actual relative difference|
 |---|---:|
-| Coarse spectral quadratic versus original full Jv | 1.353886639342194e-13 |
-| True Phi gradient versus complex polynomial derivative | 2.149749048458748e-14 |
-| Coarse true Phi versus actual complete operator | 2.5324628392496513e-15 |
+|Coarse spectral quadratic versus original full Jv|1.353886639342194e-13|
+|True Phi gradient versus complex polynomial derivative|2.149749048458748e-14|
+|Coarse true Phi versus actual complete operator|2.5324628392496513e-15|
 
 The predicted and independently computed Phi directional derivatives are
 -4.255359869518271e-6 and -4.255359869518179e-6. The corresponding mean
@@ -116,18 +116,18 @@ Phi decrease of 3.879827351046942e-10; it was not reported as convergence.
 
 ## 4. Frozen artifacts
 
-| Item | SHA-256 |
+|Item|SHA-256|
 |---|---|
-| Executed v6 source, 48,485 bytes | 1872298863d3d0309c74a35f4f93bdf1373528c5e28d3cfd0e6c4545f3be0ea0 |
-| Exact spectral block module | e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91 |
-| Input bundle | 0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023 |
-| Output bundle | 8d7407edf7587403ebec783d1c208888f78ef78b4079c719ad3c87dcfc50db59 |
-| Complete result JSON | 72a34f84f096972a112d59b023210cb5b10bc38719ceb0a63df4a111c075c133 |
-| Output grid-memory JSON | c0e330c598b1ed593f0d2ee633d3459790b11c58d1200f91441f905a6d6289dd |
-| Output arbitrary-memory JSON | 884cad870f8b69879bd66c00139dc401b99ebedb932d186b007e012c35a4646d |
-| Initial immutable geometry manifest | b00981e15137d35846a1c7c71acc58d533478ef51ca531b810853efc44fe3698 |
-| Exported final immutable geometry manifest | 2dacff35a61b1d18c107083a6022a0440a9ac92faef3ae0d20c7db7738b110d0 |
-| Same-scalar carrier | 71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112 |
+|Executed v6 source, 48,485 bytes|1872298863d3d0309c74a35f4f93bdf1373528c5e28d3cfd0e6c4545f3be0ea0|
+|Exact spectral block module|e83742c6f4237eca9d1593199209725d5f898e333f963d88873d5aaf79b0db91|
+|Input bundle|0241f7144f82b485350f684e999c8fb3fa71c94a942339da0bfa9f00bdb30023|
+|Output bundle|8d7407edf7587403ebec783d1c208888f78ef78b4079c719ad3c87dcfc50db59|
+|Complete result JSON|72a34f84f096972a112d59b023210cb5b10bc38719ceb0a63df4a111c075c133|
+|Output grid-memory JSON|c0e330c598b1ed593f0d2ee633d3459790b11c58d1200f91441f905a6d6289dd|
+|Output arbitrary-memory JSON|884cad870f8b69879bd66c00139dc401b99ebedb932d186b007e012c35a4646d|
+|Initial immutable geometry manifest|b00981e15137d35846a1c7c71acc58d533478ef51ca531b810853efc44fe3698|
+|Exported final immutable geometry manifest|2dacff35a61b1d18c107083a6022a0440a9ac92faef3ae0d20c7db7738b110d0|
+|Same-scalar carrier|71fdec7b9b471cc7e202a859e6907de256f8117f252798baaad794ccab918112|
 
 The run stem is `work/geometry_path/curvature-qp-spectral-p8-six-step`.
 Its final immutable handoff manifest contains 482 curvature locations,

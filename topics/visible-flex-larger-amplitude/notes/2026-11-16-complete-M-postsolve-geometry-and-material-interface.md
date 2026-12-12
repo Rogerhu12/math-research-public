@@ -18,54 +18,54 @@ R442 的20运行件已经原字节刊于22a454e3a4705fef552a1938beef655a8bd1ac53
 
 以下12件发布到 topics/visible-flex-larger-amplitude/computations/；完整当前字节均在独立工作目录 current-C-modes-postsolve-R451。
 
-| 角色 | 文件 | bytes | SHA256 |
+|角色|文件|bytes|SHA256|
 |---|---|---:|---|
-| prefixMetric | geometry_20261116_continuous_ten_M_prefix_metric.py | 32797 | 56a3a9fed5b52130199e0fd6d6d6d72d6d12a82fbbf9c248e77608e8bfd056be |
-| atlas | geometry_20261116_current_C_M_original_cuff_atlas.py | 29387 | 97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621 |
-| cut | geometry_20261116_current_C_M_accurate_cut_patch.py | 26078 | 747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492 |
-| cap | geometry_20261116_current_C_M_fixed_cap_balls.py | 23637 | 21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a |
-| metric | geometry_20261116_current_C_M_live_query_complete_metric.py | 55048 | fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47 |
-| reach | geometry_20261116_current_C_M_complete_reach_cover.py | 60459 | e69cf21c3800c8ca8b145ac0ea89233ed59571a6c51ca02a7078211b2d254210 |
-| block | geometry_20261116_current_C_M_complete_block_reach_cover.py | 45618 | 1915bc51508f2a2f8028594a8808fdeb902ea88782a161d94dae14da6b41340e |
-| held | geometry_20261116_current_C_M_held_and_rigidity_inputs.py | 53783 | 9c5615bbf8f0c895d75b84d7aed0f4297a10c3b0b624336d93bb37b150715c51 |
-| material | geometry_20261116_current_C_M_common_material_phase.py | 35335 | db7df14743f1f91dc507918e1676ee8198227a8f28c60d25fc55c83993af7fb7 |
-| postsolve | geometry_20261116_current_C_M_postsolve_geometry.py | 61527 | c5aeb8ba8cfd1aebeeaf4f0305006398fedbc3de868f9e74a78135129d548642 |
-| postHeld | geometry_20261116_current_C_M_postsolve_held.py | 43979 | 0020018c238f18f5afc9b9ac343d50b053a052bcc752d362e7f1bc1cd8b70647 |
-| reader | root_20261116_current_C_M_postsolve_necessary.py | 27197 | e48b7b2626d478efb1e591db462a49bbc5b50573547ced0ce6bd122b8d4445da |
+|prefixMetric|geometry_20261116_continuous_ten_M_prefix_metric.py|32797|56a3a9fed5b52130199e0fd6d6d6d72d6d12a82fbbf9c248e77608e8bfd056be|
+|atlas|geometry_20261116_current_C_M_original_cuff_atlas.py|29387|97e4a49f0a9913094dec5f78b173437028f553a5bf0aa36f0b0b9d53929a9621|
+|cut|geometry_20261116_current_C_M_accurate_cut_patch.py|26078|747b9d1f77b307529aeb65e3ad31e831b9f54238916bcae23fa578efd6a76492|
+|cap|geometry_20261116_current_C_M_fixed_cap_balls.py|23637|21f755aad5bb5616356005f575db76c1a6826b3a33197a14e1d6910aa069984a|
+|metric|geometry_20261116_current_C_M_live_query_complete_metric.py|55048|fc35c6408aacbf2131a89fbac37ca4ae98c1665d9fbdc4ba78a50a43ca7f3a47|
+|reach|geometry_20261116_current_C_M_complete_reach_cover.py|60459|e69cf21c3800c8ca8b145ac0ea89233ed59571a6c51ca02a7078211b2d254210|
+|block|geometry_20261116_current_C_M_complete_block_reach_cover.py|45618|1915bc51508f2a2f8028594a8808fdeb902ea88782a161d94dae14da6b41340e|
+|held|geometry_20261116_current_C_M_held_and_rigidity_inputs.py|53783|9c5615bbf8f0c895d75b84d7aed0f4297a10c3b0b624336d93bb37b150715c51|
+|material|geometry_20261116_current_C_M_common_material_phase.py|35335|db7df14743f1f91dc507918e1676ee8198227a8f28c60d25fc55c83993af7fb7|
+|postsolve|geometry_20261116_current_C_M_postsolve_geometry.py|61527|c5aeb8ba8cfd1aebeeaf4f0305006398fedbc3de868f9e74a78135129d548642|
+|postHeld|geometry_20261116_current_C_M_postsolve_held.py|43979|0020018c238f18f5afc9b9ac343d50b053a052bcc752d362e7f1bc1cd8b70647|
+|reader|root_20261116_current_C_M_postsolve_necessary.py|27197|e48b7b2626d478efb1e591db462a49bbc5b50573547ced0ce6bd122b8d4445da|
 
 下表是每份完整 diff 的实际原基线。prefixMetric 的旧源在 R441 中仍保持 R400 字节；atlas至held 是已刊 R441；postsolve/postHeld/reader 是已刊 R448；material 是已刊 R447。没有以未发表草稿为基线。
 
-| 角色 | 原文件 | bytes | SHA256 |
+|角色|原文件|bytes|SHA256|
 |---|---|---:|---|
-| prefixMetric | geometry_20261115_continuous_ten_frozen450_prefix_metric.py | 32761 | 011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84 |
-| atlas | geometry_20261116_current_C_resolution_original_cuff_atlas.py | 29116 | d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0 |
-| cut | geometry_20261116_current_C_resolution_accurate_cut_patch.py | 26070 | 8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52 |
-| cap | geometry_20261116_current_C_resolution_fixed_cap_balls.py | 23665 | ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364 |
-| metric | geometry_20261116_current_C_resolution_live_query_complete_metric.py | 55053 | fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b |
-| reach | geometry_20261116_current_C_resolution_complete_reach_cover.py | 60452 | 745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05 |
-| block | geometry_20261116_current_C_resolution_complete_block_reach_cover.py | 45582 | f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957 |
-| held | geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py | 53737 | 144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1 |
-| material | geometry_20261116_current_C_common_material_phase.py | 31871 | 305eaf50958788caa2a7d0174f361cb08d3cf47e08fd3a7c3f9b9c44292a4ab8 |
-| postsolve | geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py | 57405 | 64086e8dc283507442ab519f7fa139b748259948d2e9c5a419227363b33c67b8 |
-| postHeld | geometry_20261116_current_C_radial_resolution450_postsolve_held.py | 43989 | 8ffa2e6fe2f9e30f5c4aada0f9adcbb9af2e28152e0ce019291bda5bffffbbcb |
-| reader | root_20261116_current_C_radial_resolution450_postsolve_necessary.py | 27246 | a087f6b4fe1ace727c2867eab5d34a8915fec1a007996bb96ced8392d289c71f |
+|prefixMetric|geometry_20261115_continuous_ten_frozen450_prefix_metric.py|32761|011ca7db8f0f2d18450f6d85495209b79315d9c9a4fd2c3a066ada957b07de84|
+|atlas|geometry_20261116_current_C_resolution_original_cuff_atlas.py|29116|d0b03a367f3ece13b06949d5218a992e6ee3e9a41364499070d3f5f475a150a0|
+|cut|geometry_20261116_current_C_resolution_accurate_cut_patch.py|26070|8811f89c7395bb4aed1adabe6c6825c801e1e41a9d80d416b0a4746596ae9a52|
+|cap|geometry_20261116_current_C_resolution_fixed_cap_balls.py|23665|ca53bdc5c0cdd5764065301f0edb1259d083fdffa9f3d767a5a38b4a7cafe364|
+|metric|geometry_20261116_current_C_resolution_live_query_complete_metric.py|55053|fd263af28a7d55a7246a49283d367e420786f48f16556dd5a7d61406b1c8459b|
+|reach|geometry_20261116_current_C_resolution_complete_reach_cover.py|60452|745b245eddd27c10522012756a33bd842b3883d918845de49cc2cdacbeed1a05|
+|block|geometry_20261116_current_C_resolution_complete_block_reach_cover.py|45582|f27556bcfbeb72ac3ad7142bbc5089e1168fdc7966fe91757e1a201b7dbfe957|
+|held|geometry_20261116_current_C_resolution_held_and_rigidity_inputs.py|53737|144da57a9d55547fa3b85ccb43c0f4261db2e2dcb41e91094c8d3a16c9b7d7b1|
+|material|geometry_20261116_current_C_common_material_phase.py|31871|305eaf50958788caa2a7d0174f361cb08d3cf47e08fd3a7c3f9b9c44292a4ab8|
+|postsolve|geometry_20261116_current_C_radial_resolution450_postsolve_geometry.py|57405|64086e8dc283507442ab519f7fa139b748259948d2e9c5a419227363b33c67b8|
+|postHeld|geometry_20261116_current_C_radial_resolution450_postsolve_held.py|43989|8ffa2e6fe2f9e30f5c4aada0f9adcbb9af2e28152e0ce019291bda5bffffbbcb|
+|reader|root_20261116_current_C_radial_resolution450_postsolve_necessary.py|27246|a087f6b4fe1ace727c2867eab5d34a8915fec1a007996bb96ced8392d289c71f|
 
 每件都有 role-complete-baseline.diff。manifest 记录完整原/新 bytes/SHA、公路径、本地路径及 diff 身份；这些比较文件只是可重得的临时工作材料，不要求入 Git，也不成为运行或数学门。
 
 ## 3. 哪些数学本来通用，哪些确实改维度
 
-| 责任 | 实际处理 |
+|责任|实际处理|
 |---|---|
-| prefix 精确 Hermite | 原338换为实际3M+2；三nodal jet、全部六系数、M个core完整核形状；所有零模均值保 |
-| 材料 Phi | 原112换为实际M；准确 dyadic core 到 density/sine 的完整公式保留；原rho正下界不减 |
-| shared/radial | 直接使用R442109507cd/db1f6fd3/86a88a66，N/steps/完整FFT与576/577责任保，非只重标 |
-| cut target | 原R416三个准确C径向jet与全角复合不改；新M source tuple/target/CP字段真实绑定 |
-| 固定帽 | 原Cartesian图、全部markers、disk分区/六jet/球公式不改；新shared/atlas来源 |
-| metric | 原R251四严格测试、准确十族全支撑、prefix/尾/帽目标与全root计划不改；R426 live-query原provider复用 |
-| reach | 原R422 AA/CC/AC全集、两反射片、self/缝/全marker/法向与相位责任不改；R435整块与singleton frontier保 |
-| held | 原PrefixProofNodeAngles(field.M)、全prefix/尾/两帽/marker和O(3)责任不改；新实际field依赖 |
-| 公共材料 | 原R447首112 capture原样；当前图接受新完整M，准确实逆/六jet链式仍原公式 |
-| 编排 | 原五阶段、独立held、绝对钟和quiet保；新增真实R442 parent/schema/布局检查；不调用旧112科学入口 |
+|prefix 精确 Hermite|原338换为实际3M+2；三nodal jet、全部六系数、M个core完整核形状；所有零模均值保|
+|材料 Phi|原112换为实际M；准确 dyadic core 到 density/sine 的完整公式保留；原rho正下界不减|
+|shared/radial|直接使用R442109507cd/db1f6fd3/86a88a66，N/steps/完整FFT与576/577责任保，非只重标|
+|cut target|原R416三个准确C径向jet与全角复合不改；新M source tuple/target/CP字段真实绑定|
+|固定帽|原Cartesian图、全部markers、disk分区/六jet/球公式不改；新shared/atlas来源|
+|metric|原R251四严格测试、准确十族全支撑、prefix/尾/帽目标与全root计划不改；R426 live-query原provider复用|
+|reach|原R422 AA/CC/AC全集、两反射片、self/缝/全marker/法向与相位责任不改；R435整块与singleton frontier保|
+|held|原PrefixProofNodeAngles(field.M)、全prefix/尾/两帽/marker和O(3)责任不改；新实际field依赖|
+|公共材料|原R447首112 capture原样；当前图接受新完整M，准确实逆/六jet链式仍原公式|
+|编排|原五阶段、独立held、绝对钟和quiet保；新增真实R442 parent/schema/布局检查；不调用旧112科学入口|
 
 R442的完整求解尺寸仍是4M+2，物理3M+2、core M、native2M+2及两均值、M×2M far、(3M+2)×M endpoint。旧节点高模零只属于初猜。几何源不能因为初猜零就删新频率、core、native方向或角采样。
 
@@ -104,19 +104,19 @@ R442原native/求解完整 source-root 由真正 checkpoint/actual_runtime_sourc
 
 必需路径/身份字段：
 
-| 字段 | 必须指向 |
+|字段|必须指向|
 |---|---|
-| upstream_kind | 字面R442-complete-M |
-| namespace | 原owner已有RUNNER_TEMP内namespace；不得重建或改名字冒同现场 |
-| upstream_launch_directory | 当前真实R442 owner的输出目录 |
-| upstream_result_sha256 | 若给出，必须是该真实owner result原SHA；当前代码支持省略后读取真实文件 |
-| job_deadline / job_deadline_sha256 | 原193或joint203同一份实际deadline文件 |
-| geometry_directory | 当前M owner真实fresh采样result目录，逐receipt对上CP |
-| continuous_e_directory / continuous_e_result_sha256 | 当前CP/采样同一原C目录及result |
-| computations / proof_directory | 当前明确source closure与原proof真实路径 |
-| source_topic | 与R442输入tail_source_root相同的原runtime source-root |
-| first_shared_directory / first_shared_result_sha256 | 首次真实完整shared field/plan，不是自行合成construction |
-| out | namespace内新的独占兄弟目录；不能覆写原owner/场/C树 |
+|upstream_kind|字面R442-complete-M|
+|namespace|原owner已有RUNNER_TEMP内namespace；不得重建或改名字冒同现场|
+|upstream_launch_directory|当前真实R442 owner的输出目录|
+|upstream_result_sha256|若给出，必须是该真实owner result原SHA；当前代码支持省略后读取真实文件|
+|job_deadline / job_deadline_sha256|原193或joint203同一份实际deadline文件|
+|geometry_directory|当前M owner真实fresh采样result目录，逐receipt对上CP|
+|continuous_e_directory / continuous_e_result_sha256|当前CP/采样同一原C目录及result|
+|computations / proof_directory|当前明确source closure与原proof真实路径|
+|source_topic|与R442输入tail_source_root相同的原runtime source-root|
+|first_shared_directory / first_shared_result_sha256|首次真实完整shared field/plan，不是自行合成construction|
+|out|namespace内新的独占兄弟目录；不能覆写原owner/场/C树|
 
 current/fixed target、actual_resolution、全部10字、数组及native/final acceptance都取自真实CP，不由输入另塞一个宣称成功的布尔。新prefix/cut/shared会真正加载当前M的全数组。
 
@@ -177,13 +177,13 @@ K和tau保原准确有理文本，原全部曲率/距离/法向/local-path和相
 
 ## 6. 五个角色及实际完成语义
 
-| stage | 当前producer | 需要前项 |
+|stage|当前producer|需要前项|
 |---|---|---|
-| radial_replay | R442109507cd完整M/2means重放 | 实际R442接受和源绑定 |
-| original_cuff_atlas | 新97e4a49f原C cuff/准确target attachment | 相同实际CP；radial失败仍可独立返回atlas |
-| shared_field | R442db1f6fd3完整节点/系数 | radial与atlas的真实完整结果 |
-| metric | 新fc35c640同C live-query完整metric | 完整shared/atlas |
-| reach | 新1915bc51全block/singleton reach | 完整shared/atlas；不以metric通过为门 |
+|radial_replay|R442109507cd完整M/2means重放|实际R442接受和源绑定|
+|original_cuff_atlas|新97e4a49f原C cuff/准确target attachment|相同实际CP；radial失败仍可独立返回atlas|
+|shared_field|R442db1f6fd3完整节点/系数|radial与atlas的真实完整结果|
+|metric|新fc35c640同C live-query完整metric|完整shared/atlas|
+|reach|新1915bc51全block/singleton reach|完整shared/atlas；不以metric通过为门|
 
 procedure.json保五行started/status/原child exit/error/完整未访阶段。producer_completed仍按原已刊source合同处理真实completed/error等，不把编排退出0当math完成。
 
@@ -267,11 +267,11 @@ cell = material.evaluate_active_cell(
 
 当前图注册：
 
-| family | 实际source |
+|family|实际source|
 |---|---|
-| R416-original-resolution | 原28417b93 cut / 1c7a2e1c Saved / 6a5f949a shared |
-| R441-current-resolution | 原8811f89c cut / fb6e181c Saved / 1ceda9d3 shared |
-| R451-current-M | 新747b9d1f cut / 86a88a66 Saved / db1f6fd3 shared |
+|R416-original-resolution|原28417b93 cut / 1c7a2e1c Saved / 6a5f949a shared|
+|R441-current-resolution|原8811f89c cut / fb6e181c Saved / 1ceda9d3 shared|
+|R451-current-M|新747b9d1f cut / 86a88a66 Saved / db1f6fd3 shared|
 
 旧两branch仍要求完整原target identity相等。新M branch保同一实际R442全target/C/根族/DAG/十词，仅去已声明M表示字段。加载对象class module、源basename/SHA、实际binding和七元组owner关系都对应，不只看schema名称。
 

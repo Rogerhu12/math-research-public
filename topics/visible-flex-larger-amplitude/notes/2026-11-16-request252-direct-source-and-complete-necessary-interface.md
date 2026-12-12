@@ -8,13 +8,13 @@
 
 除.github外，以下路径均相对于topics/visible-flex-larger-amplitude。接口自身的最终bytes/SHA在发表manifest中给出，避免自引用循环。生成的数学caller全文只在实际Actions的真实computations目录形成，不作为公开新文件重复提交。
 
-| 作用 | 路径 | UTF-8 B | SHA-256 |
+|作用|路径|UTF-8 B|SHA-256|
 |---|---|---:|---|
-| 生成器 | computations/root_20261116_live128_direct_loop_source_views.py | 39322 | e528780ecc5556c4181d1cbe137f6e02140d978525702de8f99d71bb25bc4d58 |
-| 完整来源计划 | notes/r605-live128-direct-loop-source-complete-plan.json | 58151 | c64422f86312cb0784ea6235b22fe2c139eb60847c0fe4c08ddd5970cfb42d9b |
-| 公开小请求 | computations/public-live128-direct-loop-source-composition-request.json | 23556 | fdafd91e34f874ae97e298d8fbb3c715a5044de5195b3f4fe6e14f825e85eb1c |
-| 真实工作流 | .github/workflows/visible-larger-live128-direct-loop-source-full112.yml | 25758 | e6bb0ce06f73dfff755b3acc08a837362f40caa9baf824848c0a020fed4e8771 |
-| 完整条件证明 | results/R605-request252-direct-six-plan-source-and-complete-necessary-entry.md | 15947 | 348a90c193d5c3beafce08238587637cf19c567e1dba0ad46daaa6ac80f6ddf4 |
+|生成器|computations/root_20261116_live128_direct_loop_source_views.py|39322|e528780ecc5556c4181d1cbe137f6e02140d978525702de8f99d71bb25bc4d58|
+|完整来源计划|notes/r605-live128-direct-loop-source-complete-plan.json|58151|c64422f86312cb0784ea6235b22fe2c139eb60847c0fe4c08ddd5970cfb42d9b|
+|公开小请求|computations/public-live128-direct-loop-source-composition-request.json|23556|fdafd91e34f874ae97e298d8fbb3c715a5044de5195b3f4fe6e14f825e85eb1c|
+|真实工作流|.github/workflows/visible-larger-live128-direct-loop-source-full112.yml|25758|e6bb0ce06f73dfff755b3acc08a837362f40caa9baf824848c0a020fed4e8771|
+|完整条件证明|results/R605-request252-direct-six-plan-source-and-complete-necessary-entry.md|15947|348a90c193d5c3beafce08238587637cf19c567e1dba0ad46daaa6ac80f6ddf4|
 
 本次新增topic正文包括生成器、plan、小request、证明及本接口；workflow在.github。原R600/R604/R583组件已经独立发表，不重复存一份。literal计划内的before/after是作者源码合同，不是科学raw编码或预生成结果。
 
@@ -24,21 +24,21 @@
 
 ## 2　当前身份与实际目录
 
-| 对象 | 当前精确值 |
+|对象|当前精确值|
 |---|---|
-| outer schema | public-live128-direct-loop-source-composition-request-v1 |
-| current full request schema | public-live128-direct-loop-source-original-full112-FD-fullDN-request-v1 |
-| request_number | 252 |
-| namespace | visible-live128-direct-loop-source252 |
-| plan schema | R605-direct-loop-source-complete-source-plan-v1 |
-| 来源准备record schema | R604-direct-R583-original248-complete-source-preparation-v1 |
-| 来源necessary schema | 上项加-necessary-v1 |
-| science reader schema | R605-live128-direct-loop-source-original-full112-necessary-v1 |
-| 来源准备目录 | RUNNER_TEMP/request252-source-preparation |
-| 完整当前request | 上目录/current-request252.json |
-| 来源record / map | 上目录/source-views.json / complete-source-map.json |
-| 完整原R583绑定 | 上目录/R583/source-binding.json |
-| 实际桥接回执 | 上目录/R583/bridge-receipt.json |
+|outer schema|public-live128-direct-loop-source-composition-request-v1|
+|current full request schema|public-live128-direct-loop-source-original-full112-FD-fullDN-request-v1|
+|request_number|252|
+|namespace|visible-live128-direct-loop-source252|
+|plan schema|R605-direct-loop-source-complete-source-plan-v1|
+|来源准备record schema|R604-direct-R583-original248-complete-source-preparation-v1|
+|来源necessary schema|上项加-necessary-v1|
+|science reader schema|R605-live128-direct-loop-source-original-full112-necessary-v1|
+|来源准备目录|RUNNER_TEMP/request252-source-preparation|
+|完整当前request|上目录/current-request252.json|
+|来源record / map|上目录/source-views.json / complete-source-map.json|
+|完整原R583绑定|上目录/R583/source-binding.json|
+|实际桥接回执|上目录/R583/bridge-receipt.json|
 
 来源准备schema精确使用R604已声明的新作用域；它不表示request_number变成604。真正科学namespace与全部252角色独立。原248准备仍在其真实request248-source-preparation目录，作为本job来源祖先；不沿用其科学namespace。
 
@@ -50,44 +50,44 @@ HERE必须等于GITHUB_WORKSPACE/topics/visible-flex-larger-amplitude/computatio
 
 当前集合为471=368public+103generated。原248全部454保留；新增5public，两个原R583 includes与十个当前caller，共12generated。原91generated不删除或改字。新增public除当前generator外是：
 
-| basename | B | SHA-256 |
+|basename|B|SHA-256|
 |---|---:|---|
-| root_20261116_loop_rounding_observation.hpp | 4657 | 0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c |
-| root_20261116_loop_rounding_observation.py | 22648 | 0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e |
-| root_20261116_complete_six_layer_R583_source_relations.py | 17338 | 2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f |
-| root_20261116_R583_direct_source_bridge_and_complete_ancestry.py | 25170 | 95ed33dfce8d335a7a1881c8d0ab5f5bce07345707d2bddf38f14a8f5b4599e5 |
+|root_20261116_loop_rounding_observation.hpp|4657|0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c|
+|root_20261116_loop_rounding_observation.py|22648|0b769cc0558758ce2415c0374c3286bb8433d377286259821e9e588e5550635e|
+|root_20261116_complete_six_layer_R583_source_relations.py|17338|2a7c44446089d2136c096ffca73b8870a5b062f49f725515f5bafcb3fd40a77f|
+|root_20261116_R583_direct_source_bridge_and_complete_ancestry.py|25170|95ed33dfce8d335a7a1881c8d0ab5f5bce07345707d2bddf38f14a8f5b4599e5|
 
 R583原六参数plans作为明确source metadata完整绑定；它们不混作Python源码。原完整source集合、generated集合、输出顺序和literal替换计数都在当前plan及实际receipt内。
 
-| 原R583输出 | basename | B | SHA-256 |
+|原R583输出|basename|B|SHA-256|
 |---|---|---:|---|
-| primal | root_20261116_loop_rounding_observation_primal128.cpp | 28149 | dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76 |
-| trace | root_20261116_loop_rounding_observation_trace128.cpp | 36388 | 37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0 |
+|primal|root_20261116_loop_rounding_observation_primal128.cpp|28149|dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76|
+|trace|root_20261116_loop_rounding_observation_trace128.cpp|36388|37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0|
 
-| 当前角色 | 真正生成basename | B | SHA-256 |
+|当前角色|真正生成basename|B|SHA-256|
 |---|---|---:|---|
-| owner | geometry_20261116_live128_direct_loop_source_same_call_owner.py | 27047 | ed7ac3861aff9597782526eb9bf8ac66e77d0d2901f612e4f134f86e7eb832aa |
-| system | exact_20261116_live128_direct_loop_source_current576_system.py | 29059 | cdbd471cf3b2362c1a49f6fc53a3ce25a3982924cc802a9c01a72c11f7e2bfde |
-| qr | exact_20261116_live128_direct_loop_source_current576_chain_qr.py | 21849 | f0b6b3857fab3e1f8dc6823b8c1224d834a85c1d7a683aacf4d180f5aa084fd3 |
-| pipeline | geometry_20261116_live128_direct_loop_source_call_pipeline.py | 43247 | bd5ecca53f416e097d0a0b2573f17207f9e57be73c7a2c4de3322137310af38b |
-| call | geometry_20261116_live128_direct_loop_source_current_call.mjs | 45423 | d8d1fd026fd029bb8b052fc20a908fadcccd42ee90067ca618bd58170b978555 |
-| worker | geometry_20261116_live128_direct_loop_source_worker.mjs | 8318 | bbd7ece36f5376143351e707f058d809f8dbc2a3c023898fff01b2f1eab5da76 |
-| client | geometry_20261116_live128_direct_loop_source_tail_client.py | 41832 | 3fd866d310f1bd66c159e26555d61607814fb3cc8ed827ce234e624fbff828f9 |
-| fulldn | geometry_20261116_live128_direct_loop_source_original_full_dn.py | 48115 | 2114e16548191ca5ca880c40332f52042281409da9717c301e33ae0984317e2f |
-| runner | geometry_20261116_live128_direct_loop_source_owned_run.py | 39316 | 8737ac36d1370dff549d7ac8ed9e454e3a40c8b58f30455e497f40c78322c881 |
-| reader | root_20261116_live128_direct_loop_source_necessary.py | 67199 | 962177319479bf78133358e0d71f47aa0fdbaebc385956913f3a22c4185e36de |
+|owner|geometry_20261116_live128_direct_loop_source_same_call_owner.py|27047|ed7ac3861aff9597782526eb9bf8ac66e77d0d2901f612e4f134f86e7eb832aa|
+|system|exact_20261116_live128_direct_loop_source_current576_system.py|29059|cdbd471cf3b2362c1a49f6fc53a3ce25a3982924cc802a9c01a72c11f7e2bfde|
+|qr|exact_20261116_live128_direct_loop_source_current576_chain_qr.py|21849|f0b6b3857fab3e1f8dc6823b8c1224d834a85c1d7a683aacf4d180f5aa084fd3|
+|pipeline|geometry_20261116_live128_direct_loop_source_call_pipeline.py|43247|bd5ecca53f416e097d0a0b2573f17207f9e57be73c7a2c4de3322137310af38b|
+|call|geometry_20261116_live128_direct_loop_source_current_call.mjs|45423|d8d1fd026fd029bb8b052fc20a908fadcccd42ee90067ca618bd58170b978555|
+|worker|geometry_20261116_live128_direct_loop_source_worker.mjs|8318|bbd7ece36f5376143351e707f058d809f8dbc2a3c023898fff01b2f1eab5da76|
+|client|geometry_20261116_live128_direct_loop_source_tail_client.py|41832|3fd866d310f1bd66c159e26555d61607814fb3cc8ed827ce234e624fbff828f9|
+|fulldn|geometry_20261116_live128_direct_loop_source_original_full_dn.py|48115|2114e16548191ca5ca880c40332f52042281409da9717c301e33ae0984317e2f|
+|runner|geometry_20261116_live128_direct_loop_source_owned_run.py|39316|8737ac36d1370dff549d7ac8ed9e454e3a40c8b58f30455e497f40c78322c881|
+|reader|root_20261116_live128_direct_loop_source_necessary.py|67199|962177319479bf78133358e0d71f47aa0fdbaebc385956913f3a22c4185e36de|
 
 十角色依次产生。完整literal plan引用真实248/其祖先baselines，并验证before精确次数；生成输出写入实际HERE后再核完整bytes/SHA。它不是只替换报告名称。owner、system、QR、pipeline、call、worker、client、fullDN、runner、reader中相关路径/固定SHA/import/argv/schema全部真实级联。
 
 五祖先plans：
 
-| 角色 | 路径 | B | SHA-256 |
+|角色|路径|B|SHA-256|
 |---|---|---:|---|
-| synthesis | notes/R572-exact-root-synthesis-products-complete-source-plan.json | 14796 | 25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64 |
-| product | notes/R564-exact-lifted-factor-product-complete-source-plan.json | 13514 | cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a |
-| average | notes/R561-normal-dyadic-average-complete-source-plan.json | 13708 | 5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7 |
-| reuse | notes/R550-accepted-root-evaluation-complete-source-plan.json | 12303 | 14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457 |
-| word | notes/R535-native-root-finite-words-complete-source-plan.json | 10232 | f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b |
+|synthesis|notes/R572-exact-root-synthesis-products-complete-source-plan.json|14796|25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64|
+|product|notes/R564-exact-lifted-factor-product-complete-source-plan.json|13514|cd4c90cbfc9e48acdd06a692885121627355df477955104981713d248cafca4a|
+|average|notes/R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7|
+|reuse|notes/R550-accepted-root-evaluation-complete-source-plan.json|12303|14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457|
+|word|notes/R535-native-root-finite-words-complete-source-plan.json|10232|f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b|
 
 当前R583plan本身为notes/R583-loop-rounding-observation-complete-source-plan.json，24218B/9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1。实际安装只调用一次R583 installer；R572→R564→R561→R550→R535只形成来源，不逐层重复安装。完整24依赖和编译结果必须保留原实际receipt。
 
@@ -136,21 +136,21 @@ source_contract要求实际471。public部分为368，generated103；工作流�
 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6。
 原已修正R502/R508输入和ownership边界不倒退。
 
-| 布局 / 责任 | 原值 |
+|布局 / 责任|原值|
 |---|---|
-| field / tail modes | 112 / 112 |
-| spacing / depth | 2 / 576 |
-| 径向nodes | 577 |
-| shootingstate每node | 224 |
-| 局部RK态 | 226，含两mean |
-| 全stage方向 | 224 |
-| 同call输出 | 338 |
-| 当前物理J | 338×112 |
-| 338实际原顺序 | slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112 |
-| native solve tolerance | 2e−9 |
-| prefix RMS / boundary | 1e−6 / 1e−11 |
-| 原FD | 两组各10方向、3step层、2Richardson层、相对5e−5及所有适用contractions |
-| 最终责任 | 同当前H的fresh audit与原fullDN末门 |
+|field / tail modes|112 / 112|
+|spacing / depth|2 / 576|
+|径向nodes|577|
+|shootingstate每node|224|
+|局部RK态|226，含两mean|
+|全stage方向|224|
+|同call输出|338|
+|当前物理J|338×112|
+|338实际原顺序|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112|
+|native solve tolerance|2e−9|
+|prefix RMS / boundary|1e−6 / 1e−11|
+|原FD|两组各10方向、3step层、2Richardson层、相对5e−5及所有适用contractions|
+|最终责任|同当前H的fresh audit与原fullDN末门|
 
 projection64是原当前H线性模型来源，不能替代128native值和原审计。原338混合导数合同合法；不要求另造全解析338门。所有组件状态、均值、阶段敏感度和577node身份分别记录，不能把577×224资料叫作226状态布局。
 
@@ -172,20 +172,20 @@ R583四完整内循环的真实线程mode观察以及八路径17计数/full last
 
 原inputs恢复先于科学钟。run在原rule sync及第一次native工厂前建立唯一19200秒deadline；后续H、FD/fullDN、各子组件共同裁剩余。当前完整有限流程保原初始fullJ、R273、实际H/模型方向、试步、FD、fullDN、末审计与所有适用门。
 
-| 资源 | 原248且当前252相同 |
+|资源|原248且当前252相同|
 |---|---:|
-| job / science步骤 | 350 / 320分钟 |
-| 总科学秒 | 19200 |
-| ownercap | 12000 |
-| owner内replay预留 | 1200 |
-| 后继stagecap | 8000 |
-| boundary / endpoint | 各600 |
-| audit | 1800 |
-| readback/cleanup reserve | 120 |
-| factorcap | 19200 |
-| owner threads | 4 |
-| 开始空闲容量 | 68719476736B |
-| free stop | 2147483648B |
+|job / science步骤|350 / 320分钟|
+|总科学秒|19200|
+|ownercap|12000|
+|owner内replay预留|1200|
+|后继stagecap|8000|
+|boundary / endpoint|各600|
+|audit|1800|
+|readback/cleanup reserve|120|
+|factorcap|19200|
+|owner threads|4|
+|开始空闲容量|68719476736B|
+|free stop|2147483648B|
 
 stage8000属于后继，不能误称在owner前共同截断。replay1200包含在ownerallowance内，真实solve窗口还要裁同deadline。cap不能求和变成新总钟。原最大18次未缓存call和64GiB启动门都不是全部raw必fit的定理。科学起前的source准备和输入恢复仍计入job350分钟，不制造额外job时间。
 
@@ -225,10 +225,10 @@ metadata关系失败保原完整catalogues及完整R600_relation_error，未改�
 
 ## 10　帧、输出和真实transport
 
-| scope | 精确帧名，外加BEGIN_/END_ |
+|scope|精确帧名，外加BEGIN_/END_|
 |---|---|
-| source | REQUEST252_DIRECT_LOOP_SOURCE_SOURCE_NECESSARY |
-| science | REQUEST252_DIRECT_LOOP_SOURCE_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY |
+|source|REQUEST252_DIRECT_LOOP_SOURCE_SOURCE_NECESSARY|
+|science|REQUEST252_DIRECT_LOOP_SOURCE_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY|
 
 source帧中连续两个SOURCE是冻结generator与workflow使用的同一实际literal，不按读者习惯改名。compute及report逐字一致。
 

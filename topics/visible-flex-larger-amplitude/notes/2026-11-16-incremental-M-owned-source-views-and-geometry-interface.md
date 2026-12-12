@@ -10,32 +10,32 @@
 
 路径均为 `topics/visible-flex-larger-amplitude/computations/` 下的 basename。
 
-| role | basename | bytes | SHA256 | Git blob |
+|role|basename|bytes|SHA256|Git blob|
 |---|---|---:|---|---|
-| owner | geometry_20261116_current_C_incremental_M_owned_launch.py | 77960 | f372081797276ed3bc6c061f91febd97dfad70b742c34d10a9df5ae642a04078 | 9c44883dc7a536d0caaa70aa558986fefe29cf8a |
-| reader | root_20261116_current_C_incremental_M_necessary_readout.py | 33447 | 602c9abd38a3fa7a7fc590a964139a4f4bf8186403da208583e4472d712bae8e | 812327dbc99948ca613f53cae23252a740f64d71 |
-| material | geometry_20261116_current_C_incremental_M_common_material_phase.py | 38717 | 50bf2d04e5e4e505fad6f0ece5a896364bb94c25c9530d6a1e7c2ceef3aec923 | dfea5408a13f7efe02f4cf8c34b5084ded83a315 |
-| post | geometry_20261116_current_C_incremental_M_postsolve_geometry.py | 71729 | 480ed1ebc76e00bef781c309946773a5e03b3cea6fa9f000c81c462849c72563 | 549d1b3e3944b1a8d175a28ef5af4643925f83e9 |
-| postreader | root_20261116_current_C_incremental_M_postsolve_necessary.py | 27287 | 5d7bc6bfc7b057458a4b998f55d4bdd5592fb11d1cd10d50a76d33a350d39313 | 309440252b522800e13c12086f4b960e3f6a9f85 |
-| held | geometry_20261116_current_C_incremental_M_postsolve_held.py | 44030 | 07876025cad4b3548eb4593431f609db95a4c288b6d0a37dcfeeec24fb986951 | 53e8b4af37828e7d201da5988489d5adf0b414e1 |
-| generator | geometry_20261116_incremental_M_source_views.py | 42983 | 68ae7071a4e41beedc1dbaea65f14f60e5e0fe0793a1b7f2daaacfd73f9b7bf7 | 935569a5a0a0fe19de18b0103aa546d49d68b418 |
+|owner|geometry_20261116_current_C_incremental_M_owned_launch.py|77960|f372081797276ed3bc6c061f91febd97dfad70b742c34d10a9df5ae642a04078|9c44883dc7a536d0caaa70aa558986fefe29cf8a|
+|reader|root_20261116_current_C_incremental_M_necessary_readout.py|33447|602c9abd38a3fa7a7fc590a964139a4f4bf8186403da208583e4472d712bae8e|812327dbc99948ca613f53cae23252a740f64d71|
+|material|geometry_20261116_current_C_incremental_M_common_material_phase.py|38717|50bf2d04e5e4e505fad6f0ece5a896364bb94c25c9530d6a1e7c2ceef3aec923|dfea5408a13f7efe02f4cf8c34b5084ded83a315|
+|post|geometry_20261116_current_C_incremental_M_postsolve_geometry.py|71729|480ed1ebc76e00bef781c309946773a5e03b3cea6fa9f000c81c462849c72563|549d1b3e3944b1a8d175a28ef5af4643925f83e9|
+|postreader|root_20261116_current_C_incremental_M_postsolve_necessary.py|27287|5d7bc6bfc7b057458a4b998f55d4bdd5592fb11d1cd10d50a76d33a350d39313|309440252b522800e13c12086f4b960e3f6a9f85|
+|held|geometry_20261116_current_C_incremental_M_postsolve_held.py|44030|07876025cad4b3548eb4593431f609db95a4c288b6d0a37dcfeeec24fb986951|53e8b4af37828e7d201da5988489d5adf0b414e1|
+|generator|geometry_20261116_incremental_M_source_views.py|42983|68ae7071a4e41beedc1dbaea65f14f60e5e0fe0793a1b7f2daaacfd73f9b7bf7|935569a5a0a0fe19de18b0103aa546d49d68b418|
 
 条件证明的当前身份：15635 B / SHA256 `ae50023b7c29dc0f94afb8c34eecebddec1ae81684b80109b9b1b05a07f21b58`。接口本身的最终身份由 publication manifest 给出，不在自身正文循环嵌入。
 
 原 R463 两件保持已发表字节：
 
-| 角色 | basename | bytes | SHA256 |
+|角色|basename|bytes|SHA256|
 |---|---|---:|---|
-| driver | geometry_20261116_continuous_ten_incremental_M_refinement.py | 51265 | cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28 |
-| checkpoint | geometry_20261116_continuous_ten_incremental_M_checkpoint.py | 55236 | 7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39 |
+|driver|geometry_20261116_continuous_ten_incremental_M_refinement.py|51265|cf86639189e98e7fe5c99f6dfba566fac6dbfd3b142c17ea8b22df6bb039ce28|
+|checkpoint|geometry_20261116_continuous_ten_incremental_M_checkpoint.py|55236|7545962063692edc34bbbce9893b038a9f408383208f72ad28a5608440781e39|
 
 原 R462 三件保持已发表字节：
 
-| 角色 | basename | bytes | SHA256 |
+|角色|basename|bytes|SHA256|
 |---|---|---:|---|
-| union | geometry_20261116_current_C_incremental_M_far_union.py | 52848 | 5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46 |
-| worker | geometry_20261116_current_C_incremental_M_native_worker.mjs | 18663 | b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08 |
-| client | geometry_20261116_current_C_incremental_M_tail_client.py | 23746 | d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710 |
+|union|geometry_20261116_current_C_incremental_M_far_union.py|52848|5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46|
+|worker|geometry_20261116_current_C_incremental_M_native_worker.mjs|18663|b536850a32fb8c26f7bc7a06483a4d3823662ea2fd2a9235e77dbdca069b6b08|
+|client|geometry_20261116_current_C_incremental_M_tail_client.py|23746|d9db5098b8dbf8ebabb83fb25c060faaa0acf28dd9075654b550bdf07ac5a710|
 
 完整 source closure 沿各真实 `PINS`/`SOURCE_PINS` 与 R463 原递归 loader；不能仅下载这十二个可见 basename 就声称所有 runtime 已齐。原 R457、R442、R451、R456、R437/R452、原 78 源及真正 C/runtime 来源按实际调用保留。没有删除旧 pin 换成新同名 pin。
 
@@ -43,23 +43,23 @@
 
 下面全部是**新 basename**，不是待覆盖的旧文件。生成器包含每份完整基线 basename/bytes/SHA、所有有序字面替换及精确出现次数、新 bytes/SHA。完整替换表就是公开生成源码的正文；`source-view-map.json` 是同表的交接形式。
 
-| role | 新 basename | bytes | 新 SHA256 |
+|role|新 basename|bytes|新 SHA256|
 |---|---|---:|---|
-| saved | geometry_20261116_continuous_ten_incremental_M_saved_prefix.py | 19270 | 959b1a2b54fd0da8be14c2228d91ca1d1ef312966d6f4ba40be4bbeff4247ce9 |
-| radial | geometry_20261116_current_C_incremental_M_radial_readout.mjs | 24141 | 513494eb4569905d45e02326e388fec65e2e42b211ce8e30de31522618295bb9 |
-| shared | geometry_20261116_current_C_incremental_M_shared_field.py | 49511 | 55a1fb95b574651bac6458034b5f85c46180172189d7a8010758e786087a4c04 |
-| prefix | geometry_20261116_continuous_ten_incremental_M_prefix_metric.py | 32810 | fd74b6ad9dc1b6069b016dd7fce14e0c35215bc76b045682172e3e10522a7402 |
-| atlas | geometry_20261116_current_C_incremental_M_original_cuff_atlas.py | 29440 | 14f79dcc67488e9bda3c654ca308a59c3d8142eaaf6d350cc3c9277f8bc7b2e5 |
-| cut | geometry_20261116_current_C_incremental_M_accurate_cut_patch.py | 26131 | 8105c8148d221b5ba10bc332631c88764d620dc59d30936bbe1067b6a54228e2 |
-| caps | geometry_20261116_current_C_incremental_M_fixed_cap_balls.py | 23668 | 3f43b4bf5e3d4e3134904a772abbf36483e1470174a1df9a3657edf03fbfe811 |
-| metric | geometry_20261116_current_C_incremental_M_live_query_complete_metric.py | 55099 | 2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8 |
-| reach | geometry_20261116_current_C_incremental_M_complete_reach_cover.py | 60498 | 710719dca6ff474c3c73f378b9bba04fad3c5621c86487147d4fe715a47f6f61 |
-| block | geometry_20261116_current_C_incremental_M_complete_block_reach_cover.py | 45633 | afa18a5d303806e1a644186ce326644110f0e6a262b878d988b07b5712606ebe |
-| heldconsumer | geometry_20261116_current_C_incremental_M_held_and_rigidity_inputs.py | 53822 | 6d3e56b2f8ab636d03d829c7d9bd244cfd7bbf1db0e4cdda6c9329b064440cba |
-| nativeapi | root_20261116_current_C_incremental_M_native_necessary_api.py | 52328 | 4f1c2861a63ba50b6cc6bf3eed4ab2cc1b5fc0a3b7c7de6197b00fd0a810fdf4 |
-| phaseapi | root_20261116_continuous_ten_incremental_M_phase_readout.py | 19706 | dfda82d609716948994fae95089e8915027a1b0bb1ea59eb1290c213ec9480e6 |
-| evidence | geometry_20261116_incremental_M_fixed_target_metric_evidence.py | 62333 | 0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b |
-| display | geometry_20261116_current_C_incremental_M_multitime_display.py | 41727 | e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf |
+|saved|geometry_20261116_continuous_ten_incremental_M_saved_prefix.py|19270|959b1a2b54fd0da8be14c2228d91ca1d1ef312966d6f4ba40be4bbeff4247ce9|
+|radial|geometry_20261116_current_C_incremental_M_radial_readout.mjs|24141|513494eb4569905d45e02326e388fec65e2e42b211ce8e30de31522618295bb9|
+|shared|geometry_20261116_current_C_incremental_M_shared_field.py|49511|55a1fb95b574651bac6458034b5f85c46180172189d7a8010758e786087a4c04|
+|prefix|geometry_20261116_continuous_ten_incremental_M_prefix_metric.py|32810|fd74b6ad9dc1b6069b016dd7fce14e0c35215bc76b045682172e3e10522a7402|
+|atlas|geometry_20261116_current_C_incremental_M_original_cuff_atlas.py|29440|14f79dcc67488e9bda3c654ca308a59c3d8142eaaf6d350cc3c9277f8bc7b2e5|
+|cut|geometry_20261116_current_C_incremental_M_accurate_cut_patch.py|26131|8105c8148d221b5ba10bc332631c88764d620dc59d30936bbe1067b6a54228e2|
+|caps|geometry_20261116_current_C_incremental_M_fixed_cap_balls.py|23668|3f43b4bf5e3d4e3134904a772abbf36483e1470174a1df9a3657edf03fbfe811|
+|metric|geometry_20261116_current_C_incremental_M_live_query_complete_metric.py|55099|2592d09e9dc471679d4e6d8588a409c3a180132b3b478fc47fbeb1a9d91886f8|
+|reach|geometry_20261116_current_C_incremental_M_complete_reach_cover.py|60498|710719dca6ff474c3c73f378b9bba04fad3c5621c86487147d4fe715a47f6f61|
+|block|geometry_20261116_current_C_incremental_M_complete_block_reach_cover.py|45633|afa18a5d303806e1a644186ce326644110f0e6a262b878d988b07b5712606ebe|
+|heldconsumer|geometry_20261116_current_C_incremental_M_held_and_rigidity_inputs.py|53822|6d3e56b2f8ab636d03d829c7d9bd244cfd7bbf1db0e4cdda6c9329b064440cba|
+|nativeapi|root_20261116_current_C_incremental_M_native_necessary_api.py|52328|4f1c2861a63ba50b6cc6bf3eed4ab2cc1b5fc0a3b7c7de6197b00fd0a810fdf4|
+|phaseapi|root_20261116_continuous_ten_incremental_M_phase_readout.py|19706|dfda82d609716948994fae95089e8915027a1b0bb1ea59eb1290c213ec9480e6|
+|evidence|geometry_20261116_incremental_M_fixed_target_metric_evidence.py|62333|0eb5d8171664db099824698a8319e91a0324344b8d915032ebab932c29707f2b|
+|display|geometry_20261116_current_C_incremental_M_multitime_display.py|41727|e0b47bbfd355032bb433302425d09a4e6be0413107e20ac3d96e7c52586e88cf|
 
 前十一份原科学函数、数值式、循环与接受门保持原源，改变实际 CP/loader/source/schema 绑定及必要说明；native API/phase API 另加 union metadata 来源；最后 evidence/display 只加实际新 family 和材料来源，旧 family 保留。它们仍是新源码身份，不声称原 source byte 相同。
 
@@ -91,23 +91,23 @@ python -u "$COMP/geometry_20261116_current_C_incremental_M_owned_launch.py" \
 
 输入 schema `R464-current-C-incremental-M-owned-launch-v1-input-v1`。下列是字段合同，不是预填实际 run 的 recipe：
 
-| 字段 | 实际来源/含义 |
+|字段|实际来源/含义|
 |---|---|
-| namespace | 本新作业实际 RUNNER_TEMP 独占 namespace |
-| origin_launch_directory | original193、joint203 或 actual202205 的本作业真实 origin result 目录 |
-| parent_launch_directory | origin 本身，或真实 R431/R441/R456/旧 R442/R457/本 R464 accepted owner 目录 |
-| job_deadline / job_deadline_sha256 | origin 真正消费的同一原 deadline；逐 bytes/SHA 核同 |
-| computations | 同生成器/R463 HERE 的真实完整源码目录 |
-| accepted / accepted_sha256 | origin 真正消费的原构造输入，不是旧 accepted 数值状态的偷换 |
-| tail_config / tail_config_sha256 | origin 的**原 112 配置**；不能传当前 M 父配置替代 |
+|namespace|本新作业实际 RUNNER_TEMP 独占 namespace|
+|origin_launch_directory|original193、joint203 或 actual202205 的本作业真实 origin result 目录|
+|parent_launch_directory|origin 本身，或真实 R431/R441/R456/旧 R442/R457/本 R464 accepted owner 目录|
+|job_deadline / job_deadline_sha256|origin 真正消费的同一原 deadline；逐 bytes/SHA 核同|
+|computations|同生成器/R463 HERE 的真实完整源码目录|
+|accepted / accepted_sha256|origin 真正消费的原构造输入，不是旧 accepted 数值状态的偷换|
+|tail_config / tail_config_sha256|origin 的**原 112 配置**；不能传当前 M 父配置替代|
 | tail_source_root | origin command 的真实 `--tail-source-root` |
-| field_modes | 整数 M>112 且严格大于实际 parent.M |
-| max_nodes | 显式原初猜完整节点容量，至少 2；不是删除父节点的许可 |
-| refinement_factors | 恰四键，见下一节 |
-| deep | 恰十字段，原 C/deep 输入和显式精度 |
-| sampling | 原 cover/far/sampling 实件、两 proof、显式十四工作参数 |
-| resources | 恰六资源字段，均为原钟内上限 |
-| out | namespace 内新鲜 sibling，不能包含 origin/parent/input 或重用旧输出 |
+|field_modes|整数 M>112 且严格大于实际 parent.M|
+|max_nodes|显式原初猜完整节点容量，至少 2；不是删除父节点的许可|
+|refinement_factors|恰四键，见下一节|
+|deep|恰十字段，原 C/deep 输入和显式精度|
+|sampling|原 cover/far/sampling 实件、两 proof、显式十四工作参数|
+|resources|恰六资源字段，均为原钟内上限|
+|out|namespace 内新鲜 sibling，不能包含 origin/parent/input 或重用旧输出|
 
 四因子恰为 `field_and_native_angles`、`native_steps`、`material_angles`、`physical_angles`，均整数且至少 1。owner 先读取真实 parent 的 N/native quadrature/steps/material/physical，再乘因子。M128 接 R456×2 后 factor=1 的含义是保留 R456 的真实加密值，不是取旧原 112 的数值。
 
@@ -265,12 +265,12 @@ input 恰 `schema, postsolve_directory, postsolve_procedure_sha256, postsolve_in
 
 公共材料源 schema `R464-current-C-incremental-M-common-material-phase-v1`；真实 API 保 `bind_loaded_common_material`、`evaluate_active_cell(index, radial, angular, (t,t), lower, interval_bits=..., max_inverse_steps=...)`、`encode_active_cell`。新增键 **`R464-incremental-M`**；全部旧 family 仍按其原真实 tuple解释。
 
-| level 的真实来源 | evidence view 的 family | display view 的 family | 公共材料 family |
+|level 的真实来源|evidence view 的 family|display view 的 family|公共材料 family|
 |---|---|---|---|
-| 首原112准确场 | original112 | current112 | R416-original-resolution |
-| R456真实112加密场 | resolution112 | resolution112 | R441-current-resolution |
-| 原完整M场 | completeM | completeM | R451-current-M |
-| 真R463增量M场 | incrementalM | incrementalM | R464-incremental-M |
+|首原112准确场|original112|current112|R416-original-resolution|
+|R456真实112加密场|resolution112|resolution112|R441-current-resolution|
+|原完整M场|completeM|completeM|R451-current-M|
+|真R463增量M场|incrementalM|incrementalM|R464-incremental-M|
 
 每行的实际cut/shared/checkpoint仍由代码表精确绑定；family只是选择显式已注册来源，不是改数据schema。首B仍R437或R452真实完整112记录；不造首M材料record。
 
@@ -290,15 +290,15 @@ outer只在原完整读回与所有本轮必要读回成功、全部owner真的q
 
 ## 11. 完整差异和出版范围
 
-| role | 完整基线 | 完整 diff bytes | diff SHA256 |
+|role|完整基线|完整 diff bytes|diff SHA256|
 |---|---|---:|---|
-| owner | geometry_20261116_current_C_actual202_frozen_M_owned_launch.py | 40774 | 39e100277047a08ec7828e915a65821cf15f6c95cd135ec1ab3223255f1ea155 |
-| reader | root_20261116_current_C_actual202_frozen_M_necessary_readout.py | 11086 | f2085a3fc31433dc9c2765298b35c7a0da0e4dff52a5ddfc078538d704f953e3 |
-| material | geometry_20261116_current_C_actual202_M_common_material_phase.py | 1853 | 2d0fafe210c634df880cf6890856a3eae22b788f514cf8b454fa709f0db4898e |
-| post | geometry_20261116_current_C_actual202_M_postsolve_geometry.py | 12901 | 685f599146460d185d5501d4b8e3e3abf8816b1cf963821b87914f2ced9acebc |
-| postreader | root_20261116_current_C_actual202_M_postsolve_necessary.py | 3281 | 6a9b9379e642eb1bf867b9a9eff1e1eebdbbad4b9516b0de3d2e3c085a0072e3 |
-| held | geometry_20261116_current_C_actual202_M_postsolve_held.py | 8070 | 714bad04eb0c13d033b2cd5cda62ec963657f42e434851a4309760ce6b9db058 |
-| generator | /dev/null（新增生成器） | 43712 | 3009784bc88b102d0083008760ac6ae64c85c37e1b97f8d37fac96e8d973512c |
+|owner|geometry_20261116_current_C_actual202_frozen_M_owned_launch.py|40774|39e100277047a08ec7828e915a65821cf15f6c95cd135ec1ab3223255f1ea155|
+|reader|root_20261116_current_C_actual202_frozen_M_necessary_readout.py|11086|f2085a3fc31433dc9c2765298b35c7a0da0e4dff52a5ddfc078538d704f953e3|
+|material|geometry_20261116_current_C_actual202_M_common_material_phase.py|1853|2d0fafe210c634df880cf6890856a3eae22b788f514cf8b454fa709f0db4898e|
+|post|geometry_20261116_current_C_actual202_M_postsolve_geometry.py|12901|685f599146460d185d5501d4b8e3e3abf8816b1cf963821b87914f2ced9acebc|
+|postreader|root_20261116_current_C_actual202_M_postsolve_necessary.py|3281|6a9b9379e642eb1bf867b9a9eff1e1eebdbbad4b9516b0de3d2e3c085a0072e3|
+|held|geometry_20261116_current_C_actual202_M_postsolve_held.py|8070|714bad04eb0c13d033b2cd5cda62ec963657f42e434851a4309760ce6b9db058|
+|generator|/dev/null（新增生成器）|43712|3009784bc88b102d0083008760ac6ae64c85c37e1b97f8d37fac96e8d973512c|
 
 七源complete diff中，generator是独立新增完整源码；其15份视图的完整baseline diffs也提供在 `expanded-source-views/`。`final-current-labels.delta.diff` 单独说明最终当前R463/R464事件/文字及级联identity，与全部baseline diff一致。新held移除实际错配旧R451tuple是来源选择修复，未改held数学。
 

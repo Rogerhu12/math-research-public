@@ -17,24 +17,24 @@ R533正式发表head90624b88396cbc1becf0d66ad0bb7f1b033c1ca9。模块32027 B / 3
 
 前四件路径为本题computations/；workflow为仓库.github/workflows/。
 
-| basename | bytes | SHA-256 |
+|basename|bytes|SHA-256|
 |---|---:|---|
-| root_20261116_thirty_nine_semantic_relation_source_views.py | 8463 | ab2c184b45cc691053c04cb9194c7387d9bfb6e44aa94352260fe33dd5d5aa9a |
-| request228-necessary-semantic-relation-source-plan.json | 21319 | db50c66132dfc4a39320198f4161378c110bb57e5a39e07a8903b483669f59cd |
-| public-thirty-nine-semantic-relation-model-recipe.json | 49031 | 7b0b26140c4c93ca0b9d00d0cbfc5f2cc01dfcfe23b91ab65412812379720c07 |
-| public-thirty-nine-semantic-relation-batch-request.json | 31756 | 20cf5212f554cabdd6376b7a27ab9918757feb6df098a120b0922d85703d0e9a |
-| visible-larger-public-thirty-nine-semantic-relation-batches.yml | 21979 | 367be1ad09f0d1d8a50e0b199a475f998f196431b212f2ef29170e9b4503ed18 |
+|root_20261116_thirty_nine_semantic_relation_source_views.py|8463|ab2c184b45cc691053c04cb9194c7387d9bfb6e44aa94352260fe33dd5d5aa9a|
+|request228-necessary-semantic-relation-source-plan.json|21319|db50c66132dfc4a39320198f4161378c110bb57e5a39e07a8903b483669f59cd|
+|public-thirty-nine-semantic-relation-model-recipe.json|49031|7b0b26140c4c93ca0b9d00d0cbfc5f2cc01dfcfe23b91ab65412812379720c07|
+|public-thirty-nine-semantic-relation-batch-request.json|31756|20cf5212f554cabdd6376b7a27ab9918757feb6df098a120b0922d85703d0e9a|
+|visible-larger-public-thirty-nine-semantic-relation-batches.yml|21979|367be1ad09f0d1d8a50e0b199a475f998f196431b212f2ef29170e9b4503ed18|
 
 source生成只写以下六个真正新basename到原comp。它们的全文由plan产生，不另存Git展开源码、科学payload或差异档案。
 
-| 用途 | basename | bytes | SHA-256 |
+|用途|basename|bytes|SHA-256|
 |---|---|---:|---|
-| 历史，仅身份 | root_20261116_thirty_nine_context_chain_readout.py | 75610 | 3160c22d42abb1103ba1f1d3d71b172fbfe6d09cd938ecb7fac1bc5032ae11b5 |
-| 历史，仅身份 | geometry_20261116_thirty_nine_context_batches.py | 29658 | 3c2cdcd9cfa0d756413afb9b5b67edb81a81db3d1f69f4836f08be3c0e401ba3 |
-| 历史，仅身份 | root_20261116_thirty_nine_actual_role_chain_readout.py | 75639 | eabd68de700ba2409e59c5ccac3d7230075fe699c389774dde83755c533c4c3f |
-| 历史，仅身份 | geometry_20261116_thirty_nine_actual_role_batches.py | 29678 | f847b2dfbe28fe791726b66052d6fba4f080a2954be6a08e26309944a43d00b8 |
-| 当前，实际运行 | root_20261116_thirty_nine_semantic_relation_chain_readout.py | 75760 | bb02fb7b4ed02ac292f340cc9e2ce718938c56f8becfac8b3ced6997f0f99605 |
-| 当前，实际运行 | geometry_20261116_thirty_nine_semantic_relation_batches.py | 29708 | ea2d216a12da92b21768ca90a46f1100027322f16363523d77e644d5d1fd1bec |
+|历史，仅身份|root_20261116_thirty_nine_context_chain_readout.py|75610|3160c22d42abb1103ba1f1d3d71b172fbfe6d09cd938ecb7fac1bc5032ae11b5|
+|历史，仅身份|geometry_20261116_thirty_nine_context_batches.py|29658|3c2cdcd9cfa0d756413afb9b5b67edb81a81db3d1f69f4836f08be3c0e401ba3|
+|历史，仅身份|root_20261116_thirty_nine_actual_role_chain_readout.py|75639|eabd68de700ba2409e59c5ccac3d7230075fe699c389774dde83755c533c4c3f|
+|历史，仅身份|geometry_20261116_thirty_nine_actual_role_batches.py|29678|f847b2dfbe28fe791726b66052d6fba4f080a2954be6a08e26309944a43d00b8|
+|当前，实际运行|root_20261116_thirty_nine_semantic_relation_chain_readout.py|75760|bb02fb7b4ed02ac292f340cc9e2ce718938c56f8becfac8b3ced6997f0f99605|
+|当前，实际运行|geometry_20261116_thirty_nine_semantic_relation_batches.py|29708|ea2d216a12da92b21768ca90a46f1100027322f16363523d77e644d5d1fd1bec|
 
 原223的115 recipe source与独立worker合计116项全部保留；新recipe119项，加当前worker共120项。公共114、实际生成6。旧213/223的四view仅为了保原身份映射生成，不执行其main/readback；当前科学与读取只调用新228的两view。
 
@@ -42,21 +42,21 @@ source生成只写以下六个真正新basename到原comp。它们的全文由pl
 
 ## 3. schema 与来源环境
 
-| 合同层 | 当前准确值 |
+|合同层|当前准确值|
 |---|---|
-| request number | 228 |
-| request schema | thirty_nine-real-pair-semantic-relation-continuation-request-v1 |
-| recipe schema | actual98-thirty-nine-model-and-FD-semantic-relation-recipe-v1 |
-| generator schema | request228-original206-explicit-semantic-relation-source-views-v1 |
-| plan schema | request228-original206-necessary-semantic-relation-source-plan-v1 |
-| worker schema | thirty_nine-real-pair-semantic-relation-batches-v1 |
-| helper schema | actual98-thirty-nine-semantic-relation-necessary-source-and-scalar-support-v1 |
-| 新关系模块schema | R533-complete39-lossless-necessary-semantic-relations-v1 |
-| 新关系whole-chain format | R533-one-complete39-necessary-whole-chain-v1 |
-| 保原表示时的whole-chain format | request223-one-necessary-whole-chain-contexts-v1 |
-| 科学/owner前缀 | RUNNER_TEMP/visible-thirty-nine-228- |
-| rules目录 | RUNNER_TEMP/visible-thirty-nine-228-rules |
-| 来源回执目录 | RUNNER_TEMP/visible-source-views-thirty-nine-228 |
+|request number|228|
+|request schema|thirty_nine-real-pair-semantic-relation-continuation-request-v1|
+|recipe schema|actual98-thirty-nine-model-and-FD-semantic-relation-recipe-v1|
+|generator schema|request228-original206-explicit-semantic-relation-source-views-v1|
+|plan schema|request228-original206-necessary-semantic-relation-source-plan-v1|
+|worker schema|thirty_nine-real-pair-semantic-relation-batches-v1|
+|helper schema|actual98-thirty-nine-semantic-relation-necessary-source-and-scalar-support-v1|
+|新关系模块schema|R533-complete39-lossless-necessary-semantic-relations-v1|
+|新关系whole-chain format|R533-one-complete39-necessary-whole-chain-v1|
+|保原表示时的whole-chain format|request223-one-necessary-whole-chain-contexts-v1|
+|科学/owner前缀|RUNNER_TEMP/visible-thirty-nine-228-|
+|rules目录|RUNNER_TEMP/visible-thirty-nine-228-rules|
+|来源回执目录|RUNNER_TEMP/visible-source-views-thirty-nine-228|
 
 两个whole-chain format都合法。原f793的format字符串带223，本次保其真实源码；若新关系没有使整个对象严格缩小就保这份原格式。body内request=228、当前run/source/源SHA仍来自本次真实调用，不由format标签推旧223执行。不存在为了“格式必须更新”删值或拒绝原合法表示的条件。
 
@@ -112,32 +112,32 @@ python -u "$COMP/root_20261116_thirty_nine_semantic_relation_chain_readout.py" \
 
 ## 5. 初父、39模型和原预算
 
-| 原合同 | 当前保持 |
+|原合同|当前保持|
 |---|---|
-| 初父source | 918fdb11dbb7a424b6149b405e2c7fab3cc0c737 |
-| 初父run / artifact | 43677587785 / 14147700690 |
-| ZIP bytes / SHA | 809042943 / 9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a |
-| warm bytes / SHA | 4927052 / b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67 |
-| status bytes / SHA | 3379453 / b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff |
-| 三个控制 | 原实际每批求得；不预填旧223末值 |
-| 模型query | 原完整39，22 LEFT/16 MID/1 RIGHT |
-| 真新增RIGHT | interval459，fraction0.8273268353539885 |
-| 实际endpoint | 459、460、462至491，共32；26 intervals |
-| B local / C | 10819 / 4059 |
-| cover / actual front | 33节点11266 / 10928 |
-| free461 | 完整仿射QR消去及完整H恢复，无伪零B |
-| 最大pairs / 批间clock | 8 / 10500秒 |
-| iterations / damping | 1 / 270 |
-| LSMR / projection / dual sweeps | 各200 |
-| line search | 原17档 |
-| model / condensed / trial / recovery秒 | 1200 / 600 / 90 / 30 |
-| working rows / --angles / J workers | 512 / 4096 / 2 |
-| selected angle rows | 79872=39×2048 |
-| science step / job / always读取 | 175 / 195 / 10分钟 |
-| rules period | 2700秒 |
-| runtime | Python3.12.14、NumPy2.3.5、SciPy1.17.0 |
-| BLAS/OMP/MKL/NumExpr | 各1线程 |
-| whole-chain necessary | 一份≤90000 B，超限70 |
+|初父source|918fdb11dbb7a424b6149b405e2c7fab3cc0c737|
+|初父run / artifact|43677587785 / 14147700690|
+|ZIP bytes / SHA|809042943 / 9917774d965e86b0a8d46677a1f54c0fb23fc8fa61a67cbab998e7493d33151a|
+|warm bytes / SHA|4927052 / b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67|
+|status bytes / SHA|3379453 / b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff|
+|三个控制|原实际每批求得；不预填旧223末值|
+|模型query|原完整39，22 LEFT/16 MID/1 RIGHT|
+|真新增RIGHT|interval459，fraction0.8273268353539885|
+|实际endpoint|459、460、462至491，共32；26 intervals|
+|B local / C|10819 / 4059|
+|cover / actual front|33节点11266 / 10928|
+|free461|完整仿射QR消去及完整H恢复，无伪零B|
+|最大pairs / 批间clock|8 / 10500秒|
+|iterations / damping|1 / 270|
+|LSMR / projection / dual sweeps|各200|
+|line search|原17档|
+|model / condensed / trial / recovery秒|1200 / 600 / 90 / 30|
+|working rows / --angles / J workers|512 / 4096 / 2|
+|selected angle rows|79872=39×2048|
+|science step / job / always读取|175 / 195 / 10分钟|
+|rules period|2700秒|
+|runtime|Python3.12.14、NumPy2.3.5、SciPy1.17.0|
+|BLAS/OMP/MKL/NumExpr|各1线程|
+|whole-chain necessary|一份≤90000 B，超限70|
 
 初父原完整31 warm是一个进展初猜，原success和new_coupled_finite_acceptance均false；原39后继同样不据进展冒native/fullDN接受。本支native/fullDN调用范围仍false。批间clock在原inputs/public source恢复之后开始，只在批间检查；原science step timeout覆盖该step的实际恢复/模型/FD/读取，不是新总钟承诺。
 
@@ -157,18 +157,18 @@ R533的expand_selected是格式定义和明确可读逆操作，不在正常科�
 
 ## 7. 实际输出、大小单位及未返语义
 
-| 输出 | 真实事件/帧 |
+|输出|真实事件/帧|
 |---|---|
-| 来源完整正文 | BEGIN/END_REQUEST228_SOURCE_VIEWS_METADATA |
-| 正常完整整链 | BEGIN/END_REQUEST228_WHOLE_CHAIN_NECESSARY_SUMMARY |
-| always完整恢复 | BEGIN/END_REQUEST228_WHOLE_CHAIN_RECOVERY_NECESSARY_SUMMARY |
-| 全body身份 | request228_necessary_summary_identity |
-| 超限 | request228_necessary_summary_incomplete |
-| 无法形成/读取 | request228_readback_incomplete或原异常事件 |
-| 无存留科学目录 | request228_no_surviving_owned_payload |
-| own静止 | request228_actual_owner_quiescence |
-| 实际cleanup | request228_complete_chain_cleanup或逐件request228_owned_temporary_removed |
-| 跳过cleanup | request228_owned_cleanup_skipped |
+|来源完整正文|BEGIN/END_REQUEST228_SOURCE_VIEWS_METADATA|
+|正常完整整链|BEGIN/END_REQUEST228_WHOLE_CHAIN_NECESSARY_SUMMARY|
+|always完整恢复|BEGIN/END_REQUEST228_WHOLE_CHAIN_RECOVERY_NECESSARY_SUMMARY|
+|全body身份|request228_necessary_summary_identity|
+|超限|request228_necessary_summary_incomplete|
+|无法形成/读取|request228_readback_incomplete或原异常事件|
+|无存留科学目录|request228_no_surviving_owned_payload|
+|own静止|request228_actual_owner_quiescence|
+|实际cleanup|request228_complete_chain_cleanup或逐件request228_owned_temporary_removed|
+|跳过cleanup|request228_owned_cleanup_skipped|
 
 whole-chain用ASCII、sort_keys、compact separators、allow_nan=False和一个末LF；bytes/SHA保完整body，不能去LF后仍沿用同一身份。原scalar非finite token沿原selector的显式对象格式保留，不新增JSON NaN。
 

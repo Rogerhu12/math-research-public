@@ -13,17 +13,17 @@ Actual153 完成了本次声明 C 的 160×9 个有限片、六个 primitive、�
 
 原 native launcher 读到真实的 partial geometry 后返回 CurrentCGeometryUnpaid。其 actual_client_process_started=false、actual_client_exit=null，唯一协议请求索引 0 保留为 unstarted。因此，本次没有发生原 native 的 32 轮、十个 alpha、零响应、全 112 敏感度、338 端点响应或独立 finite audit；也没有任何原试步拒绝可供解释。
 
-| 项 | 本次实际身份 |
+|项|本次实际身份|
 |---|---|
-| source commit | 35690c7731f50e5124d2e722230eacbf8aee7a68 |
-| run | [43727856178](https://github.com/Rogerhu12/math-research-public/actions/runs/43727856178) |
-| compute job | 132853608396，conclusion=failure |
-| report job | 132872813297，conclusion=success |
-| request | computations/public-current-C-full112-native-request.json |
-| request bytes / SHA | 21082 / 230c47b8cba5213c73eb64737e24a8923b2323360901867aa327413a993de1b1 |
-| 显式零输入 recipe | current-C-native-zero112-recipe.json，6534 B / 5ace7ca3782e2a1578516c7e502a4ebf5d2c39cace1e7626dafd7f0518363ea8 |
-| compute 原日志 | 解码 UTF-8 文本 236170 B / ccf78c306f3bb3b34452dff69362beca9a1acc369a791ec27cb6921e7ff8eca2 |
-| report 原日志 | 解码 UTF-8 文本 178301 B / e22bd670eb84074d1d51dac4f2f91179188630f80500489f6c0987212be72229 |
+|source commit|35690c7731f50e5124d2e722230eacbf8aee7a68|
+|run|[43727856178](https://github.com/Rogerhu12/math-research-public/actions/runs/43727856178)|
+|compute job|132853608396，conclusion=failure|
+|report job|132872813297，conclusion=success|
+|request|computations/public-current-C-full112-native-request.json|
+|request bytes / SHA|21082 / 230c47b8cba5213c73eb64737e24a8923b2323360901867aa327413a993de1b1|
+|显式零输入 recipe|current-C-native-zero112-recipe.json，6534 B / 5ace7ca3782e2a1578516c7e502a4ebf5d2c39cace1e7626dafd7f0518363ea8|
+|compute 原日志|解码 UTF-8 文本 236170 B / ccf78c306f3bb3b34452dff69362beca9a1acc369a791ec27cb6921e7ff8eca2|
+|report 原日志|解码 UTF-8 文本 178301 B / e22bd670eb84074d1d51dac4f2f91179188630f80500489f6c0987212be72229|
 
 这里的日志 SHA 绑定工具返回的完整解码文本，包括其实际初始 BOM（如有）和换行；不是声称另已核 GitHub 传输 ZIP。原两日志各完整取一次，没有再取科学大 payload。报告中四个原块与 compute 对应块逐字相同。
 
@@ -35,11 +35,11 @@ Actual153 完成了本次声明 C 的 160×9 个有限片、六个 primitive、�
 
 三原输入由历史公共提交 8bd267107cc8710d371f3b62c02986655ac965b0 恢复原字节，未重新序列化：
 
-| 输入 | 原字节数 | 原 SHA256 |
+|输入|原字节数|原 SHA256|
 |---|---:|---|
-| T112-config.json，运行名 tail-config.json | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| 2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| 2026-11-13-strong-m28-recovered-full-audit-r1-ready.json | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+|T112-config.json，运行名 tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|2026-11-13-strong-m28-recovered-full-audit-r1-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
 
 config 原 Git blob 是 543d8364593985305438dda6a0c89b4b1a9c7ec5，另两件分别是 4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3、b6c44fe237750f13c8b10366f15525b481a74e09。原 source revision 是 869436630c99aa5a68afb55bd8877c826034d117。原 query 文件 original-stored-continuous-E144-queries.json 为 1303 B / 4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59；第一项是 config 原 cut 字词的点查询，第二项是完整自然域闭查询。
 
@@ -47,52 +47,52 @@ C 参数为 precision=256、absolute bits=96、relative bits=80、analytic guard
 
 采样/有限 far 参数由本次原 request 给出：
 
-| 参数 | 原值 |
+|参数|原值|
 |---|---:|
-| precision bits | 256 |
-| linear_budget_seconds | 1800 |
-| sampling_budget_seconds | 1800 |
-| max_panels | 200000 |
-| max_depth | 32 |
-| local_defect_bits | 12 |
-| panel_norm_limit | 1/2 |
-| taylor_terms | 24 |
-| max_geometry_cache_records | 65536 |
-| sample_max_nodes | 1000000 |
-| sample_inverse_depth | 24 |
-| sample_value_bits | 32 |
-| 原每段 steps | 12 |
+|precision bits|256|
+|linear_budget_seconds|1800|
+|sampling_budget_seconds|1800|
+|max_panels|200000|
+|max_depth|32|
+|local_defect_bits|12|
+|panel_norm_limit|1/2|
+|taylor_terms|24|
+|max_geometry_cache_records|65536|
+|sample_max_nodes|1000000|
+|sample_inverse_depth|24|
+|sample_value_bits|32|
+|原每段 steps|12|
 
 Python 3.12.14、python-flint 0.9.0、Node 24.22.1、NumPy 2.3.5、SciPy 1.17.0 是本请求的显式运行版本。原 job 上限 300 分钟，C 步 75、采样步 70、native 步 75、native 读回 20 分钟；native 整个显式一请求列表的 process budget=3600 秒、每线性 child=1800 秒。原 32 次非线性迭代与十次 line search 未改；本次没有进入这些循环。
 
 实际 source preflight 核 24 项，launcher 的 actual_source_closure 也保同一 24 项。本次读取把两处全表与 request 逐项对齐。完整来源如下；这张表是来源身份，不是各数学方法已实际调用的声明。
 
-| 源码 | 字节数 | SHA256 |
+|源码|字节数|SHA256|
 |---|---:|---|
-| geometry_20261115_stored_continuous_E_cover_v3.py | 89307 | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
-| geometry_20261115_stored_continuous_E_cover_v2.py | 77697 | 004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea |
-| geometry_20261115_stored_continuous_E_cover.py | 66415 | 9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed |
-| tail_frozen_geometry.mjs | 3198 | db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3 |
-| strong_frozen_calibration_factory.mjs | 14557 | 77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247 |
-| closure_bounded_point_cache.mjs | 1367 | 35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043 |
-| exact_20261114_closed_background.mjs | 5972 | be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b |
-| exact_20261114_public_resume.py | 13907 | 11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5 |
-| source-dependencies.json | 24057 | 7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941 |
-| root_20261114_current576_rules_runner.py | 32654 | 3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde |
-| geometry_20261115_stored_C_v3_cut_twojet_readout.py | 19023 | 1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed |
-| geometry_20261115_stored_continuous_C_far_graph.py | 16333 | fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a |
-| geometry_20261115_stored_C_finite_head_flux.py | 58317 | 4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d |
-| geometry_20261115_current_C_general_robin_native.mjs | 24004 | fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349 |
-| geometry_20261115_current_C_synchronous_linear_bridge.mjs | 20092 | 67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286 |
-| geometry_20261115_current_C_native_worker.mjs | 18173 | 173d82b09f0511346c1deedfd9b6563d1a0555b9a9e12636c0a6d842deebccce |
-| geometry_20261115_current_C_radial_sampling.py | 41983 | 1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812 |
-| exact_20261115_current_C_general_robin_chain.py | 28822 | 946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5 |
-| geometry_20261115_current_C_tail_client.py | 23068 | 8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616 |
-| geometry_20261115_current_C_native_launch.py | 14469 | faf11a8fbe3c9c43175be902b27a782cc295d7dba487bb15d0f90670399be13c |
-| root_20261115_current_C_native_scalar_readout.py | 29751 | 2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff |
-| exact_20261114_tail_capacity_loader.mjs | 4499 | 07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395 |
-| geometry_20261114_noj_matched_variational_engine.mjs | 8624 | f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9 |
-| exact_20261114_native_damped_chain_qr.py | 42340 | 9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33 |
+|geometry_20261115_stored_continuous_E_cover_v3.py|89307|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
+|geometry_20261115_stored_continuous_E_cover_v2.py|77697|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea|
+|geometry_20261115_stored_continuous_E_cover.py|66415|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed|
+|tail_frozen_geometry.mjs|3198|db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3|
+|strong_frozen_calibration_factory.mjs|14557|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247|
+|closure_bounded_point_cache.mjs|1367|35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043|
+|exact_20261114_closed_background.mjs|5972|be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b|
+|exact_20261114_public_resume.py|13907|11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5|
+|source-dependencies.json|24057|7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941|
+|root_20261114_current576_rules_runner.py|32654|3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde|
+|geometry_20261115_stored_C_v3_cut_twojet_readout.py|19023|1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed|
+|geometry_20261115_stored_continuous_C_far_graph.py|16333|fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a|
+|geometry_20261115_stored_C_finite_head_flux.py|58317|4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d|
+|geometry_20261115_current_C_general_robin_native.mjs|24004|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|
+|geometry_20261115_current_C_synchronous_linear_bridge.mjs|20092|67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286|
+|geometry_20261115_current_C_native_worker.mjs|18173|173d82b09f0511346c1deedfd9b6563d1a0555b9a9e12636c0a6d842deebccce|
+|geometry_20261115_current_C_radial_sampling.py|41983|1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812|
+|exact_20261115_current_C_general_robin_chain.py|28822|946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5|
+|geometry_20261115_current_C_tail_client.py|23068|8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616|
+|geometry_20261115_current_C_native_launch.py|14469|faf11a8fbe3c9c43175be902b27a782cc295d7dba487bb15d0f90670399be13c|
+|root_20261115_current_C_native_scalar_readout.py|29751|2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff|
+|exact_20261114_tail_capacity_loader.mjs|4499|07d45b95a970d38489c17142b9202ceeca648a549f76cecaba7c7036261fa395|
+|geometry_20261114_noj_matched_variational_engine.mjs|8624|f9b292c4c3f80d1d7b3030ea0350416746795377833661af8d3095e349a73ad9|
+|exact_20261114_native_damped_chain_qr.py|42340|9b951f9525966d243c602b304dc77d48c554afa2cc003eb65665f46f8db0ad33|
 
 ## 342.3 上游 C：全部 1440 片已付，whole 的工作精度未全付
 
@@ -124,13 +124,13 @@ C 未付 ledger 共 2889 行，原分类正好是 1 行 integral-panel 与 2888 
 
 主要原 ledger 身份为：
 
-| 上游件 | 字节 / 行数 | SHA256 |
+|上游件|字节 / 行数|SHA256|
 |---|---|---|
-| source-piece-index | 899790 B | f3df610600d867671224281d475d021206036ac788a4ac2350888de249dab5db |
-| six-primitive-panels | 1413363421 B / 74604 行 | d4057b1ed80620555f2398cccf6b99f790c782ef83c750d2b390df7aa9d2201b |
-| complete-source-radial-panels | 25513827 B / 14644 行 | da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59 |
-| query-closed-inverse-cover | 135986939 B / 74601 行 | 4af8c6c049a74276b6c565a0531db565a1c37972f54db044d7eb2b007c7ad7ac |
-| unpaid-complete-scope | 5839010 B / 2889 行 | 4b37d5255fded1d4b37766299e989633491f269c63d28895e2738e55921be2e0 |
+|source-piece-index|899790 B|f3df610600d867671224281d475d021206036ac788a4ac2350888de249dab5db|
+|six-primitive-panels|1413363421 B / 74604 行|d4057b1ed80620555f2398cccf6b99f790c782ef83c750d2b390df7aa9d2201b|
+|complete-source-radial-panels|25513827 B / 14644 行|da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59|
+|query-closed-inverse-cover|135986939 B / 74601 行|4af8c6c049a74276b6c565a0531db565a1c37972f54db044d7eb2b007c7ad7ac|
+|unpaid-complete-scope|5839010 B / 2889 行|4b37d5255fded1d4b37766299e989633491f269c63d28895e2738e55921be2e0|
 
 这些大阵没有被本地下载或重新做科学运算；本地读回是实际 producer/Actions reader 的原描述与原语义摘要。不能从这张身份表声称本地独立逐项复证全部积分。
 
@@ -141,7 +141,7 @@ $5404319552844595/18014398509481984$，没有换成名义十进制实数 3/10。
 
 实际只选中原 point span [0,1) 的一条 head leaf，三分量由同一完整原 leaf 流读出。下表中 lower/upper 均为所列整数乘相应 $2^e$；宽度也是原 reader 已生成的完整准确字词，此处没有重新相减。
 
-| 分量 | lower mantissa | upper mantissa | 端点 exponent | 原全宽 mantissa | 宽 exponent |
+|分量|lower mantissa|upper mantissa|端点 exponent|原全宽 mantissa|宽 exponent|
 |---|---:|---:|---:|---:|---:|
 | $E$ | 297036851754023534385 | 297036860731551973169 | -68 | 8977528438784 | -68 |
 | $E_r$ | -1377364570695686333 | -1377334639942752445 | -62 | 29930752933888 | -62 |
@@ -170,17 +170,17 @@ R312 原 deep producer 返回全部频率 2,4,…,224，all_complete112_deep_far
 
 下面是原 sampler 的完整九条 all_modes，顺序、accepted 数及 stream span 均直接抄原字段。每一行都保全根族，division_by_height_performed=false、exact_global_family_member_not_selected=true；每行 valid coarse panels=0。
 
-| 物理频率 | complete | accepted panels | accepted step rows | complete far-tube rows | error |
+|物理频率|complete|accepted panels|accepted step rows|complete far-tube rows|error|
 |---:|---|---:|---|---|---|
-| 2 | true | 14669 | [0, 14669) | [0, 1) | null |
-| 4 | true | 15325 | [14669, 29994) | [1, 2) | null |
-| 6 | true | 15879 | [29994, 45873) | [2, 3) | null |
-| 8 | true | 16359 | [45873, 62232) | [3, 4) | null |
-| 10 | true | 16804 | [62232, 79036) | [4, 5) | null |
-| 12 | true | 17165 | [79036, 96201) | [5, 6) | null |
-| 14 | true | 17564 | [96201, 113765) | [6, 7) | null |
-| 16 | true | 17919 | [113765, 131684) | [7, 8) | null |
-| 18 | false | 14672 | [131684, 146356) | [8, 8) | WorkStop |
+|2|true|14669|[0, 14669)|[0, 1)|null|
+|4|true|15325|[14669, 29994)|[1, 2)|null|
+|6|true|15879|[29994, 45873)|[2, 3)|null|
+|8|true|16359|[45873, 62232)|[3, 4)|null|
+|10|true|16804|[62232, 79036)|[4, 5)|null|
+|12|true|17165|[79036, 96201)|[5, 6)|null|
+|14|true|17564|[96201, 113765)|[6, 7)|null|
+|16|true|17919|[113765, 131684)|[7, 8)|null|
+|18|false|14672|[131684, 146356)|[8, 8)|WorkStop|
 
 原 event 的逐次累计 elapsed 字面值为 32.653944323999895、59.099234129999786、86.80410004399982、115.58641660199964、145.8014761669997、176.7846211379997、208.89291617699973、241.79564039699972、266.869012914 秒。整个 sampler result elapsed=270.86047294200034。
 
@@ -206,20 +206,20 @@ linear_phase_attempts 是原 OwnedBudget.attempt() 的 work-unit 计数；包含
 
 第一条 sampler unpaid 原记录全文保留了 frequency18 的现场：
 
-| 字段 | 原值 |
+|字段|原值|
 |---|---|
-| kind | current-physical-far-linear-column |
-| error.type | WorkStop |
-| 当前 original source panel row | 9616 |
-| 当前 source piece | 1339 |
-| 当前 subdivision depth | 0 |
-| 当前完整闭区间 | [3/512, 1/128] |
-| 随后 required 索引后缀 | [9617, 10387) |
-| required index 文件名 | required-source-panels.json |
-| last paid original row | 9615 |
-| last paid source piece / parameter | 1339 / 3/512 |
-| no_pending_sibling_or_required_mode_silently_discarded | true |
-| entire_two_coordinate_column_remains_unpaid | true |
+|kind|current-physical-far-linear-column|
+|error.type|WorkStop|
+|当前 original source panel row|9616|
+|当前 source piece|1339|
+|当前 subdivision depth|0|
+|当前完整闭区间|[3/512, 1/128]|
+|随后 required 索引后缀|[9617, 10387)|
+|required index 文件名|required-source-panels.json|
+|last paid original row|9615|
+|last paid source piece / parameter|1339 / 3/512|
+|no_pending_sibling_or_required_mode_silently_discarded|true|
+|entire_two_coordinate_column_remains_unpaid|true|
 
 原 complete_current_panel_stack_in_outward_order 恰好只有上表这一项，没有隐藏的截断 top-N。pending_description(required,index,stack) 的 stop 字段就是 len(required)；因此本次实际所需原 prefix index 为 10387 项。这来自原未付记录与冻结函数字段语义，不是用 accepted 子片数倒造 required panel 数。原 C 全径向源有 14644 行；本次只需到所选 far 的原 prefix，二者不能互换。
 
@@ -243,19 +243,19 @@ sampler result 为 37721 B / bb4ea11891ae5dccf91b6e059ea2fde64d6b7f12a7502eff1c9
 
 native launcher 的 actual result 为 6049 B / c441f5cc101843cafc1c933780fd89ad502ca70a17c5176cfb3d76db5ae4f5e7，schema 为 current-C-complete112-native-launch-result-v1。主要原字段为：
 
-| 字段 | 原值 |
+|字段|原值|
 |---|---|
-| actual geometry completed / ready | false / false |
-| actual client process started | false |
-| actual client exit | null |
-| completed | false |
-| explicit protocol request count | 1 |
-| complete unstarted native request indices | [0] |
-| elapsed seconds | 0.002528527000322356 |
-| error.type | CurrentCGeometryUnpaid |
-| error.message | Actual geometry source remains partial; no native data was fabricated |
-| full BVP or closed surface accepted | false |
-| infinite C nonlinear DN certified | false |
+|actual geometry completed / ready|false / false|
+|actual client process started|false|
+|actual client exit|null|
+|completed|false|
+|explicit protocol request count|1|
+|complete unstarted native request indices|[0]|
+|elapsed seconds|0.002528527000322356|
+|error.type|CurrentCGeometryUnpaid|
+|error.message|Actual geometry source remains partial; no native data was fabricated|
+|full BVP or closed surface accepted|false|
+|infinite C nonlinear DN certified|false|
 
 该 recipe 的唯一 H 来源是本请求明确规定的全部 112 个 positive-zero physical height。它没有旧状态/旧响应/J 父件，目标是新 C 自身零响应、完整 η=0 敏感度和请求的 finite audit。但“请求了”不等于“返回了”：原 +0H client 尚未发起，所以本次没有 actual response/J/338/audit；也没有任何实际非零 H、完整物理 BVP 或闭曲面。
 
@@ -273,28 +273,28 @@ Actions 原 native scalar reader 2f2386… 返回：
 
 sampler 原临时 ledgers：
 
-| 原 ledger | 字节数 | SHA256 |
+|原 ledger|字节数|SHA256|
 |---|---:|---|
-| coefficient-boxes | 43363635 | 71605715bce4d61a102ce17366481b17b44bbc12e7805bfffb630e08e7f2e00d |
-| complete-unpaid-scope | 2395 | 88f31a41aed30a478b0d672b8821cdcab75aafed9cdb9b8329b8d517690dd6be |
-| far-accepted-panels | 1032914122 | 6aad003d1997b67fb97281e720964150c71df31fa585c2280a17d4a71324a7a6 |
-| far-all-mode-rows | 41936 | 5b365ab30a01eca8a5dd8481b4e69ee8761ad6ec8a3a00c5bc40b2c8aed29087 |
-| far-complete-tubes | 10517 | e2fd504748eeada887086219ace15962196c88f9b1870786b477e0292917ace2 |
-| numeric-point-values-and-errors | 0 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
-| sample-inverse-leaves | 1783 | b33c3c1ac44bc2be06a9cf1566a60407455d53b44c9ad311b28d747fddb82717 |
+|coefficient-boxes|43363635|71605715bce4d61a102ce17366481b17b44bbc12e7805bfffb630e08e7f2e00d|
+|complete-unpaid-scope|2395|88f31a41aed30a478b0d672b8821cdcab75aafed9cdb9b8329b8d517690dd6be|
+|far-accepted-panels|1032914122|6aad003d1997b67fb97281e720964150c71df31fa585c2280a17d4a71324a7a6|
+|far-all-mode-rows|41936|5b365ab30a01eca8a5dd8481b4e69ee8761ad6ec8a3a00c5bc40b2c8aed29087|
+|far-complete-tubes|10517|e2fd504748eeada887086219ace15962196c88f9b1870786b477e0292917ace2|
+|numeric-point-values-and-errors|0|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855|
+|sample-inverse-leaves|1783|b33c3c1ac44bc2be06a9cf1566a60407455d53b44c9ad311b28d747fddb82717|
 
 far-all-mode-rows 原 9 行与 complete-unpaid-scope 原 2 行都由 Actions reader 逐非空行解析，末行都有 LF，unparsed list 均为空。far-accepted-panels 与 coefficient-boxes 的完整 SHA 身份不是另一个逐值独立数值审计；本地没有下载它们。
 
 原四个详细 native stdout 块和主摘要身份如下（均包括原 final LF）：
 
-| 原块 | 字节数 | SHA256 |
+|原块|字节数|SHA256|
 |---|---:|---|
-| SAMPLER_UNPAID_0000 | 1607 | 20fcd122bc442a5839c8b05b74d9f3ca05242226eb49474309cbb2cd70900fe3 |
-| SAMPLER_UNPAID_0001 | 1028 | 42ec5407fdf061bf2ab40312aecc33ce7524356e2e8218feb4090256ed8e042a |
-| SAMPLER | 10461 | 6784abf5a8fbf255313ce9614259e3d8baa2f8e3909abee6610b8164a588dbe2 |
-| LAUNCH | 6369 | 1534ed32c92b398ae615c67a8d52b17e4d293c4e9656bbab8808b1ad1446c2a0 |
-| NATIVE_SUMMARY | 1122 | 4dd37c210b292f60712da6bbfb115056dd6e479dd0f24269279223bb0c86e2cd |
-| 原 deep scalar | 7327 | aaa98da4932708f1ab18a11efec95aaf48f1e1dc93220b1afb889a2b4ef7f938 |
+|SAMPLER_UNPAID_0000|1607|20fcd122bc442a5839c8b05b74d9f3ca05242226eb49474309cbb2cd70900fe3|
+|SAMPLER_UNPAID_0001|1028|42ec5407fdf061bf2ab40312aecc33ce7524356e2e8218feb4090256ed8e042a|
+|SAMPLER|10461|6784abf5a8fbf255313ce9614259e3d8baa2f8e3909abee6610b8164a588dbe2|
+|LAUNCH|6369|1534ed32c92b398ae615c67a8d52b17e4d293c4e9656bbab8808b1ad1446c2a0|
+|NATIVE_SUMMARY|1122|4dd37c210b292f60712da6bbfb115056dd6e479dd0f24269279223bb0c86e2cd|
+|原 deep scalar|7327|aaa98da4932708f1ab18a11efec95aaf48f1e1dc93220b1afb889a2b4ef7f938|
 
 C scalar 单独是 26876 B / 91e8cb068eeeb969fe73e74d33c06cdab886391661e30c3638aae93ef7b38d99，其已声明 hash scope **不含分隔 LF**。不能混用两种换行约定。四个详细 native 块的实际 bytes/SHA 与原主索引逐项相同；C/cut/deep/native 四个 report 原块与 compute 原块逐字相同。
 

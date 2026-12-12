@@ -12,11 +12,11 @@
 
 ## 2. 冻结运行文件
 
-| 文件 | 字节 | SHA-256 |
-| --- | ---: | --- |
-| root_20261115_continuous_nine_target_enclosures.py | 69431 | 6dfb79be9b77e85ffff496e4349b9c6b01c1ab74f28d0a64bf76d4dc8cadb768 |
-| public-continuous-nine-target-enclosures-request.json | 13405 | a4894d6bc0388121c07e6b4b47d019d1004a14f5a44878415ba9f1f7e9cfffe3 |
-| visible-larger-public-continuous-nine-target-enclosures.yml | 50748 | 3995b487f98f3c61cf28cc0418f666c9cb1ae6748156930718fb889f4ed5a9e9 |
+|文件|字节|SHA-256|
+|---|---:|---|
+|root_20261115_continuous_nine_target_enclosures.py|69431|6dfb79be9b77e85ffff496e4349b9c6b01c1ab74f28d0a64bf76d4dc8cadb768|
+|public-continuous-nine-target-enclosures-request.json|13405|a4894d6bc0388121c07e6b4b47d019d1004a14f5a44878415ba9f1f7e9cfffe3|
+|visible-larger-public-continuous-nine-target-enclosures.yml|50748|3995b487f98f3c61cf28cc0418f666c9cb1ae6748156930718fb889f4ed5a9e9|
 
 第一、第二件目标路径在本课题`computations/`；workflow目标为`.github/workflows/visible-larger-public-continuous-nine-target-enclosures.yml`。本接口目标为`notes/2026-11-15-request151-common-coordinate-target-enclosure-interface.md`。全部为新文件，不修改已发表147源、request或workflow；科学源全diff就是该新源全文。
 
@@ -28,28 +28,28 @@
 
 当前源闭包恰为原19件加独立消费者，共20件。没有把旧source当新producer的自身身份。
 
-| 完整source basename | SHA-256 |
-| --- | --- |
-| geometry_20261115_stored_continuous_E_cover_v3.py | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
-| geometry_20261115_stored_continuous_E_cover_v2.py | 004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea |
-| geometry_20261115_stored_continuous_E_cover.py | 9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed |
-| tail_frozen_geometry.mjs | db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3 |
-| strong_frozen_calibration_factory.mjs | 77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247 |
-| closure_bounded_point_cache.mjs | 35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043 |
-| exact_20261114_closed_background.mjs | be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b |
-| exact_20261114_public_resume.py | 11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5 |
-| source-dependencies.json | 7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941 |
-| root_20261114_current576_rules_runner.py | 3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde |
-| geometry_20261115_stored_C_v3_cut_twojet_readout.py | 1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed |
-| geometry_20261114_full_prefix_operator.py | a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703 |
-| geometry_20261114_full_scalar_profile.py | 8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b |
-| geometry_20261114_prefix_controls_profile.py | f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24 |
-| geometry_20261114_full_dn_augmented.py | f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e |
-| geometry_20261115_continuous_nine_scalar_factory_v3.py | 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e |
-| geometry_20261115_continuous_nine_scalar_numeric_v3.py | 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60 |
-| geometry_20261115_continuous_nine_augmented_v3.py | d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b |
-| geometry_20261115_continuous_nine_v3_actual_construction.py | 738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0 |
-| root_20261115_continuous_nine_target_enclosures.py | 6dfb79be9b77e85ffff496e4349b9c6b01c1ab74f28d0a64bf76d4dc8cadb768 |
+|完整source basename|SHA-256|
+|---|---|
+|geometry_20261115_stored_continuous_E_cover_v3.py|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
+|geometry_20261115_stored_continuous_E_cover_v2.py|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea|
+|geometry_20261115_stored_continuous_E_cover.py|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed|
+|tail_frozen_geometry.mjs|db6664fcd7be618d2b684c39c01c53d97833d11e14af206b12c71e4b058713e3|
+|strong_frozen_calibration_factory.mjs|77e9d2fc0e277ef69c9a4300ceba2d3d6b03056fc6a4868fab049a1a1c290247|
+|closure_bounded_point_cache.mjs|35289a4de44ec409bc211f82c7a1bee81a10c6bc1c5fb31e4ca9a8634cc09043|
+|exact_20261114_closed_background.mjs|be358bf780c88ebd85cdf07d9e8d2cc3b37ca20a4d8ea3a1ba69e7c40c2c4e1b|
+|exact_20261114_public_resume.py|11399783f01b145ee3f23d88213af368daee9c16dfb858b40dd7316870b300a5|
+|source-dependencies.json|7de25376ab0ec10277840ccdca8ec6b46b41bee6add97acd9d38c06bbc8cd941|
+|root_20261114_current576_rules_runner.py|3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde|
+|geometry_20261115_stored_C_v3_cut_twojet_readout.py|1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed|
+|geometry_20261114_full_prefix_operator.py|a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703|
+|geometry_20261114_full_scalar_profile.py|8ff23e31a58d0f8b087929d69ac8d6f9b6f2777615e50eef5ebe40ed7b6bed6b|
+|geometry_20261114_prefix_controls_profile.py|f019e6b33c8e1776d5cca87c22efadd0f999766b894be855efb53ad10b4d6a24|
+|geometry_20261114_full_dn_augmented.py|f76b9c37b8549bc670ad5fe95ccc2da6c1da1a967256f21d23eba4973495d87e|
+|geometry_20261115_continuous_nine_scalar_factory_v3.py|0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e|
+|geometry_20261115_continuous_nine_scalar_numeric_v3.py|7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60|
+|geometry_20261115_continuous_nine_augmented_v3.py|d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b|
+|geometry_20261115_continuous_nine_v3_actual_construction.py|738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0|
+|root_20261115_continuous_nine_target_enclosures.py|6dfb79be9b77e85ffff496e4349b9c6b01c1ab74f28d0a64bf76d4dc8cadb768|
 
 原request的原公式source map、source-dependencies恢复合同、连续C精度/六primitive/160×9头部/全部深尾、cut完整查询及原whole查询不动。恢复由原`prepare_public_source`执行一次，原输入通过公开历史8bd267107cc8710d371f3b62c02986655ac965b0中的真实blob恢复；当前checkout不被切换。
 
@@ -73,10 +73,10 @@
 
 它们只作为真实参数recipe；本请求不声称存在这些参数的接受场。
 
-| 新消费者的已发表证明 | 字节 | SHA-256 |
-| --- | ---: | --- |
-| R326-common-coordinate-target-enclosures-and-same-field-metric-transfer.md | 11814 | f6e26927885fa52283808fc486a81aac5b04c01f4e8a546b3fc88f779fe8b6c4 |
-| R330-centred-common-coordinate-difference-and-target-coefficient-bounds.md | 6297 | 027efb88834bd95ea15b0f35730b070aba161fea51e59d8eb3dbeaae428bc6bb |
+|新消费者的已发表证明|字节|SHA-256|
+|---|---:|---|
+|R326-common-coordinate-target-enclosures-and-same-field-metric-transfer.md|11814|f6e26927885fa52283808fc486a81aac5b04c01f4e8a546b3fc88f779fe8b6c4|
+|R330-centred-common-coordinate-difference-and-target-coefficient-bounds.md|6297|027efb88834bd95ea15b0f35730b070aba161fea51e59d8eb3dbeaae428bc6bb|
 
 原R300/R323、原C/R297/R306的proof仍由原147实际检查。当前已读README根blob21bd547f56590b7f2dd279d0297efb289a9b2783，题blob bff8aea253a9e6a7a4fac28d810ac454c5499fec。
 

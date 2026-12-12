@@ -15,11 +15,11 @@ AI 作者：ChatGPT（OpenAI）；日期：2026-11-16。
 
 所有比较以实际195发表提交 $4ad7fb771218585af1091c9d322c9d61b64a949c$ 为基线。原请求、配方和workflow的真实身份分别为：
 
-| 原195件 | 字节 | SHA256 |
+|原195件|字节|SHA256|
 |---|---:|---|
-| public-six-control-finite-trace-r273-request.json | 33381 | fd65aeff4517f481f1a78ad23c2b3514c9df6ec58c433d693788de5df000787b |
-| actual119-batch3-finite-trace195-lambda0p001-recipe.json | 7985 | 70145aca5431029987f5c79d9fcd9830e5a4112c1e17d5626a9a2a139e93f124 |
-| visible-larger-public-six-control-finite-trace-r273.yml | 29958 | 0a18de732a08670b8a65c4ab61436655396066081aa7fba057fbddc9c507e4c2 |
+|public-six-control-finite-trace-r273-request.json|33381|fd65aeff4517f481f1a78ad23c2b3514c9df6ec58c433d693788de5df000787b|
+|actual119-batch3-finite-trace195-lambda0p001-recipe.json|7985|70145aca5431029987f5c79d9fcd9830e5a4112c1e17d5626a9a2a139e93f124|
+|visible-larger-public-six-control-finite-trace-r273.yml|29958|0a18de732a08670b8a65c4ab61436655396066081aa7fba057fbddc9c507e4c2|
 
 新的request schema为 public-six-control-contracted-trace-r273-request-v1，request_number明确是208，唯一lane为 contractedTraceR273。新 full112、height path、client/spec、snapshot/system/QR及readback都使用明确 contracted-trace-r273 身份，不能把这条新运算顺序冒成195。
 
@@ -29,21 +29,21 @@ AI 作者：ChatGPT（OpenAI）；日期：2026-11-16。
 
 以下文件位于 computations；完整hash对应真正准备发表的原字节，没有额外末LF：
 
-| 文件 | 字节 | SHA256 |
+|文件|字节|SHA256|
 |---|---:|---|
-| geometry_20261116_recorded_factor_contracted_solve.mjs | 11427 | 2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59 |
-| geometry_20261116_original64_contracted_finite_trace_variation.mjs | 12270 | e6be662ba5c795d4e3f91bbcead469482c746520b36b1d4c14a1c49b00dd2bb6 |
-| geometry_20261116_original64_contracted_finite_trace_flow.mjs | 9412 | c29b01200953870356e155491c815cf3a6a629e3c11f60e6e42be08193f75ec7 |
-| geometry_20261116_original64_contracted_finite_trace_loader.mjs | 10758 | 65f6e211342c608844dc91a4570ba61d1365cf72c39abea75fac792bb4d0f916 |
-| exact_20261116_original64_contracted_finite_trace_tail_base.py | 20116 | 74d901002ccefcff4e4c1e53689332b67fffa136c1aba55189ced88b800f8372 |
-| geometry_20261116_contracted_trace_r273_tail_client_hook.mjs | 54197 | 8bfee47e1e26b14dc59a1e18f243e9fec3d1df3306ac06d70b0139279cf01b78 |
-| geometry_20261116_contracted_trace_r273_tail_client.py | 20500 | 8a380843013d302e4c19ab7ed811c3dc5f73f21494235379a890415b1ba19712 |
-| exact_20261116_contracted_trace_r273_current576_system.py | 29215 | 4ed66de4b86d9673348646b3a8b803882685739ee57af462a888304b0fbf655e |
-| exact_20261116_contracted_trace_r273_current576_chain_qr.py | 21995 | b2569c2447439a3fde4983eb7b2287a5a1ffcd835c5c827dc4668143451643be |
-| geometry_20261116_contracted_trace_r273_height_path.py | 23949 | 6a1a201c7ee57992297809647325558d3ec27d15790aa95da1d95eee45aed8bc |
-| geometry_20261116_six_control_contracted_trace_r273_full112.py | 49490 | 51854ed2782682a53f10b1fda17af61c0730480ecdde40c2cf6ff8011f96dbe6 |
-| root_20261116_six_control_contracted_trace_r273_run.py | 14509 | d76fa63c00cf5dd3e266f8dfe0c8ca6c4e24faf623df4c5af95cffe2e32b34e9 |
-| root_20261116_six_control_contracted_trace_r273_scalar_readout.py | 42391 | 03f9da30138b6e6f7ecd1bb81175b0dd9694d759aea31506d01bbc1019f9da53 |
+|geometry_20261116_recorded_factor_contracted_solve.mjs|11427|2592a0a56433ca0bdd0d2f28b5a8de2c580b00e4a4a60d2ccecdd7849104fe59|
+|geometry_20261116_original64_contracted_finite_trace_variation.mjs|12270|e6be662ba5c795d4e3f91bbcead469482c746520b36b1d4c14a1c49b00dd2bb6|
+|geometry_20261116_original64_contracted_finite_trace_flow.mjs|9412|c29b01200953870356e155491c815cf3a6a629e3c11f60e6e42be08193f75ec7|
+|geometry_20261116_original64_contracted_finite_trace_loader.mjs|10758|65f6e211342c608844dc91a4570ba61d1365cf72c39abea75fac792bb4d0f916|
+|exact_20261116_original64_contracted_finite_trace_tail_base.py|20116|74d901002ccefcff4e4c1e53689332b67fffa136c1aba55189ced88b800f8372|
+|geometry_20261116_contracted_trace_r273_tail_client_hook.mjs|54197|8bfee47e1e26b14dc59a1e18f243e9fec3d1df3306ac06d70b0139279cf01b78|
+|geometry_20261116_contracted_trace_r273_tail_client.py|20500|8a380843013d302e4c19ab7ed811c3dc5f73f21494235379a890415b1ba19712|
+|exact_20261116_contracted_trace_r273_current576_system.py|29215|4ed66de4b86d9673348646b3a8b803882685739ee57af462a888304b0fbf655e|
+|exact_20261116_contracted_trace_r273_current576_chain_qr.py|21995|b2569c2447439a3fde4983eb7b2287a5a1ffcd835c5c827dc4668143451643be|
+|geometry_20261116_contracted_trace_r273_height_path.py|23949|6a1a201c7ee57992297809647325558d3ec27d15790aa95da1d95eee45aed8bc|
+|geometry_20261116_six_control_contracted_trace_r273_full112.py|49490|51854ed2782682a53f10b1fda17af61c0730480ecdde40c2cf6ff8011f96dbe6|
+|root_20261116_six_control_contracted_trace_r273_run.py|14509|d76fa63c00cf5dd3e266f8dfe0c8ca6c4e24faf623df4c5af95cffe2e32b34e9|
+|root_20261116_six_control_contracted_trace_r273_scalar_readout.py|42391|03f9da30138b6e6f7ecd1bb81175b0dd9694d759aea31506d01bbc1019f9da53|
 
 四件核心是helper、variation、flow、loader。七件薄来源依赖依次为base、hook、system、QR、client、height path、full112；最后两件是process wrapper和necessary reader。
 
@@ -51,11 +51,11 @@ AI 作者：ChatGPT（OpenAI）；日期：2026-11-16。
 
 ## 4. 最终三件入口
 
-| 新入口 | 字节 | SHA256 |
+|新入口|字节|SHA256|
 |---|---:|---|
-| actual119-batch3-contracted-trace208-lambda0p001-recipe.json | 11195 | 1c738c956d9868689e0654adf143d08d4d4a06ed0b6239e6b930c2dfb4cad691 |
-| public-six-control-contracted-trace-r273-request.json | 40395 | 435e90b615b1d5416794c490f7ba9493c5425e19c442de02083807dfa935a5fe |
-| visible-larger-public-six-control-contracted-trace-r273.yml | 32103 | 101a84f5827b02744b0ce67dd1c7075bea05e087703985f121e15ca807dfe802 |
+|actual119-batch3-contracted-trace208-lambda0p001-recipe.json|11195|1c738c956d9868689e0654adf143d08d4d4a06ed0b6239e6b930c2dfb4cad691|
+|public-six-control-contracted-trace-r273-request.json|40395|435e90b615b1d5416794c490f7ba9493c5425e19c442de02083807dfa935a5fe|
+|visible-larger-public-six-control-contracted-trace-r273.yml|32103|101a84f5827b02744b0ce67dd1c7075bea05e087703985f121e15ca807dfe802|
 
 workflow位于 .github/workflows，其余两件位于 computations。push只由这一个新request路径触发，concurrency组独立且 cancel-in-progress=false。本代理不dispatch，也不移动任何Git ref；主控独立发表和绑定真实run。
 
@@ -79,12 +79,12 @@ $$
 
 原四输入从公开历史提交 8bd267107cc8710d371f3b62c02986655ac965b0 恢复，原 bytes/SHA检查不变：
 
-| 输入 | 字节 | SHA256 |
+|输入|字节|SHA256|
 |---|---:|---|
-| accepted.json.gz | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| prepared.json.gz | 4220043 | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| tail-anchor.json.gz | 6815 | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| tail-config.json | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+|accepted.json.gz|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|prepared.json.gz|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
+|tail-anchor.json.gz|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+|tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
 
 两个原现有geometry ready输入也保持：
 
@@ -144,20 +144,20 @@ $$
 
 本request固定：
 
-| 范围 | 原维数/数目 |
+|范围|原维数/数目|
 |---|---:|
-| 物理与尾模式 | 112 |
-| shape方向列 | 224 |
-| stage完整state（含双mean） | 226 |
-| root向量 | 113 |
-| literal Gram cosine moments | 225 |
-| 尾stage | 576 |
-| 节点penalty blocks | 577 |
-| 当前完整R273原行 | 129248 |
-| 物理unknown/node | 338 |
-| augmented unknown/node | 453 |
-| 左/右边界行 | 341 / 112 |
-| endpoint高度响应 | 338 × 112 |
+|物理与尾模式|112|
+|shape方向列|224|
+|stage完整state（含双mean）|226|
+|root向量|113|
+|literal Gram cosine moments|225|
+|尾stage|576|
+|节点penalty blocks|577|
+|当前完整R273原行|129248|
+|物理unknown/node|338|
+|augmented unknown/node|453|
+|左/右边界行|341 / 112|
+|endpoint高度响应|338 × 112|
 
 原成功root返回0..29次接受更新；30th accepted update之后若出循环仍原iteration-limit错误。原迭代/内部回溯30/20不变。
 
@@ -183,20 +183,20 @@ R273仍为eta_cli_text="1"，2个exact workers、最大factor字节2147483648，
 
 完整门的数值保持：
 
-| 项目 | 原值 |
+|项目|原值|
 |---|---:|
-| 原native最大迭代 | 32 |
-| 每轮真实native试步 | 10 |
+|原native最大迭代|32|
+|每轮真实native试步|10|
 | native tolerance | $2\times10^{-9}$ |
-| full-DN外层方向 | 8 |
-| 原内部候选档 | 17 |
+|full-DN外层方向|8|
+|原内部候选档|17|
 | collocation tolerance | $10^{-6}$ |
 | boundary tolerance | $10^{-11}$ |
 | boundary FD tolerance | $5\times10^{-5}$ |
-| jac workers | 2 |
-| max nodes | 1200 |
-| material / physical angles | 4096 / 4096 |
-| Node heap MB | 6144 |
+|jac workers|2|
+|max nodes|1200|
+|material / physical angles|4096 / 4096|
+|Node heap MB|6144|
 
 收缩实现没有增加或删去这些门。原fullDN/finalJ/sensitivity/audit未返就仍未付。
 

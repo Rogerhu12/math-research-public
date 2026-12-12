@@ -9,10 +9,10 @@
 
 [实际run43801267782](https://github.com/Rogerhu12/math-research-public/actions/runs/43801267782) 在新source `1e05442404d3867fc09589a523e594202efde7c0` 执行了冻结205子合同，然后调用207新增精化编排。它不是旧205运行的恢复，也没有复用旧205数值结果。实际两个job为：
 
-| job | ID | 官方终态 |
+|job|ID|官方终态|
 |---|---:|---|
-| Original205 complete science then accepted mesh M128 and fixed-target evidence | 133081849462 | completed / failure |
-| Repeat exact bounded primary scopes without a scientific calculation | 133153849841 | completed / failure |
+|Original205 complete science then accepted mesh M128 and fixed-target evidence|133081849462|completed / failure|
+|Repeat exact bounded primary scopes without a scientific calculation|133153849841|completed / failure|
 
 本次实际完成了原C完整1440片有限头、全部六primitive与完整深族绑定；两个原查询均取得完整闭域粗包围，whole-domain查询的工作精度仍未完成。cut完整two-jet读取和全部112深远端行完成。在物理far传播阶段，所有 $m=2,4,\ldots,224$ 的完整不确定行族、单位取向行以及联合参数名义数值行全部返回。随后物理点采样以原工作数上限停止：完成3个unique point，尚有0个完整native field occurrence，未形成可供native启动的完整几何。
 
@@ -30,11 +30,11 @@
 
 三个207实际源为：
 
-| 作用 | 字节 | SHA-256 |
+|作用|字节|SHA-256|
 |---|---:|---|
-| geometry_20261116_request207_owned_roles.py | 17026 | 304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f |
-| geometry_20261116_request207_joint_refinement.py | 44927 | 76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8 |
-| root_20261116_request207_refinement_necessary.py | 33942 | 7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24 |
+|geometry_20261116_request207_owned_roles.py|17026|304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f|
+|geometry_20261116_request207_joint_refinement.py|44927|76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8|
+|root_20261116_request207_refinement_necessary.py|33942|7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24|
 
 本条参数是R449从实际202末十词的明确binary64投影得到的准确有理点。其新accurate-ten model recipe为3211B / `b02790e6c81082e6c548d9a990a26fd9e88f2ce6d2f18d14e31f4c9251c922a2`；actual202 finite-Gauss接受和原180域证明都未迁移为这个新准确模型的接受。实际构造也明确 `actual_native_calls=0`、`actual_shooting_J_calls=0`、`actual_nonlinear_trials=0`。
 
@@ -76,10 +76,10 @@ whole-natural-domain query保持从准确rCuff到自然积分外半径的完整�
 
 两次原domain pass必须分开：
 
-| 范围 | processed_nodes | passed_leaves | unresolved_terminal_leaves | unvisited_stack_entries | complete |
+|范围|processed_nodes|passed_leaves|unresolved_terminal_leaves|unvisited_stack_entries|complete|
 |---|---:|---:|---:|---:|---|
-| base_domain | 485 | 452 | 0 | 0 | true |
-| requested_parameter_domain | 20413 | 1810 | 8598 | 16 | false |
+|base_domain|485|452|0|0|true|
+|requested_parameter_domain|20413|1810|8598|16|false|
 
 base用时0.2666790060002313s；requested用时301.72603643999946s，原每pass300s合同下返回partial。full_current_ten_domain_certificate_complete=false，error=null。requested ledger289672352B / `a7d731f1f25f816c09f09d13ba255ad33240dd36c147ec628df9000db52b6b26`。
 
@@ -111,15 +111,15 @@ sampler实际source为 `32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9
 
 完成全far以后，physical-point sampling记录如下：
 
-| 原字段 | 实际值 |
+|原字段|实际值|
 |---|---:|
-| sampling_phase_attempts / actual_inverse_range_count | 1000000 |
-| actual_point_count | 3 |
-| actual_coarse_valid_point_leaves | 499929 |
-| complete_native_field_occurrences_done | 0 |
-| sampling phase actual_checks | 2000234 |
-| sampling phase actual_elapsed_seconds | 486.5222847770001 |
-| sampler elapsed_seconds | 8119.073682390999 |
+|sampling_phase_attempts / actual_inverse_range_count|1000000|
+|actual_point_count|3|
+|actual_coarse_valid_point_leaves|499929|
+|complete_native_field_occurrences_done|0|
+|sampling phase actual_checks|2000234|
+|sampling phase actual_elapsed_seconds|486.5222847770001|
+|sampler elapsed_seconds|8119.073682390999|
 
 原stop字段为kind `declared-phase-work-unit-limit-reached`，phase `C physical-point sampling`，actual_work_units=declared_work_units=1000000，stop时elapsed485.414287308s。实际phase秒上限1254.7567728890313尚未耗尽；最后存储观察free11824427008B大于原2147483648B reserve。不能把这次停止解释成wall、disk、README变化或far传播停止。
 
@@ -146,12 +146,12 @@ R452闭面编排本身正常return3，elapsed0.008842209999784245s，upstream_st
 
 207新增runner也正常return3，error=null、external_interruption=null，elapsed0.10999765400083561s，upstream_stop=`genuine-original205-contract-BVP-launch-not-returned`。全部实际未起角色为：
 
-| 层 | 未起角色 |
+|层|未起角色|
 |---|---|
-| 原场测量 | level0_measure |
-| R456新mesh层 | level1_solve、level1_geometry、level1_witness、level1_held、level1_measure |
-| M128层 | level2_solve、level2_geometry、level2_witness、level2_held、level2_measure |
-| 三层比较 | compare |
+|原场测量|level0_measure|
+|R456新mesh层|level1_solve、level1_geometry、level1_witness、level1_held、level1_measure|
+|M128层|level2_solve、level2_geometry、level2_witness、level2_held、level2_measure|
+|三层比较|compare|
 
 所以原t细分4/8/16没有执行；没有任何R459完整上包围、真实sup下降、上界改善或机器/solver metric floor结论。原R456/R457的条件实现和R458证明仍是已发表方法来源，本次未产生它们的数值后继。
 
@@ -159,20 +159,20 @@ R452闭面编排本身正常return3，elapsed0.008842209999784245s，upstream_st
 
 本会话只对终态两job各取一次官方GitHub connector日志。身份口径是**connector解码文本再按UTF-8编码**，不是声称取得HTTP原字节：
 
-| 日志 | 字节 | SHA-256 |
+|日志|字节|SHA-256|
 |---|---:|---|
-| compute133081849462 | 642079 | 52d99dbb566005d07ec78b05a22b06f81e9a9d418195b3f6a1b4aad230b2ba02 |
-| report133153849841 | 471692 | 540550ca17653fcf880141e546b2cd0caa418ce688b989439ea59f2630bb65f5 |
+|compute133081849462|642079|52d99dbb566005d07ec78b05a22b06f81e9a9d418195b3f6a1b4aad230b2ba02|
+|report133153849841|471692|540550ca17653fcf880141e546b2cd0caa418ce688b989439ea59f2630bb65f5|
 
 只在解析视图逐物理行去掉可证明的单行首BOM/timestamp前缀；原日志文本身份不变。下面五原primary及新增207必要body在compute/report逐字相等。各原文件含LF口径由原identity事件和body+LF核回；scalar原primary本身不含该LF。
 
-| 必要scope | 原字节 | 原SHA-256 |
+|必要scope|原字节|原SHA-256|
 |---|---:|---|
-| C scalar | 28644 | c424695e1a0bb891975bcbba59574a05f2bffa1678a81c5c0572e7ee3a37889c |
-| cut two-jet | 5830 | 98a498c9b8ffc01455c5c3762de0dbcb1af34faddc68c4be0d4ac08cb56037d0 |
-| deep far | 7327 | d6213ced2a07026ed24135923b3f1c3dfa569ae8d533964eb9a9788775b2176d |
-| construction | 40768 | 7c5988ffbc250cb289da7e1d7ab49ddfdde8f206570965da4859b817f1a1a21e |
-| original BVP | 54440 | 7b82f7893b655344a73871bbc0f9529bea4999b2300a14d46ea4b40b92377bc6 |
+|C scalar|28644|c424695e1a0bb891975bcbba59574a05f2bffa1678a81c5c0572e7ee3a37889c|
+|cut two-jet|5830|98a498c9b8ffc01455c5c3762de0dbcb1af34faddc68c4be0d4ac08cb56037d0|
+|deep far|7327|d6213ced2a07026ed24135923b3f1c3dfa569ae8d533964eb9a9788775b2176d|
+|construction|40768|7c5988ffbc250cb289da7e1d7ab49ddfdde8f206570965da4859b817f1a1a21e|
+|original BVP|54440|7b82f7893b655344a73871bbc0f9529bea4999b2300a14d46ea4b40b92377bc6|
 
 closed-postsolve原必要文件17593B / `2948f7d96eab18e37f20a54c10bf2f080c0f2e36fa3c17181d98ca8611799dca`；compute中的规则必要body85409B / `58ab2ae0d077f457233dc793c93fb98cc639f33661dc06e6d42a0668fed7cfc1`；207新增必要帧body15228B / `1e96c2f6e745d6db2e524cf844d4f7e0b964b92b8ae74849e16a2c8ee2df5239`。后两身份明确是帧body，不冒未验证的本地文件字节。
 

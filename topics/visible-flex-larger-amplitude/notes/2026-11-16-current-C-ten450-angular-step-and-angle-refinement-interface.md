@@ -18,26 +18,26 @@ R427/R431 是固定 N/steps 的径向 mesh 重求；本项从其真实求解与 
 
 完整运行文件长度/SHA及新旧对应列于本文末表；18个运行件、完整证明及本接口随本结论发布。完整逐字diff已由root读完；`publication-files.json`、text builder、`.diff`和本地检查清单只作暂存，不作为数学输入或必须发布的可重算数据。
 
-| 编号 | 新文件简称 | 实际作用与旧来源 |
+|编号|新文件简称|实际作用与旧来源|
 |---|---|---|
-| 1 | resolution checkpoint | 从 R400 的 43f writer/reader 派生，独立 schema，读取真实旧/新 parent，绑定实际 N/steps/两角，保存全部原数组和 full-DN 身份 |
-| 2 | angular-step refinement | 从 R427 的 70a 完整重求派生，固定全部十词；真实 sampler 家族、全 seed/fresh RHS、全450求解和新 writer |
-| 3 | resolution SavedPrefix | 从 1c7 派生，读取新检查点的实际 N，保所有 six jets、mean、DDY、材料角和原 R237 密度条件 |
-| 4 | resolution radial readout | 从 5cc 派生，Node 真实重放新 config/geometry/schedule 的完整径向数据 |
-| 5 | resolution shared field | 从 6a5 派生，完整实际 N 的 Fourier/DC/Nyquist/mean、R249、Hermite/shared B 和新七元组 |
+|1|resolution checkpoint|从 R400 的 43f writer/reader 派生，独立 schema，读取真实旧/新 parent，绑定实际 N/steps/两角，保存全部原数组和 full-DN 身份|
+|2|angular-step refinement|从 R427 的 70a 完整重求派生，固定全部十词；真实 sampler 家族、全 seed/fresh RHS、全450求解和新 writer|
+|3|resolution SavedPrefix|从 1c7 派生，读取新检查点的实际 N，保所有 six jets、mean、DDY、材料角和原 R237 密度条件|
+|4|resolution radial readout|从 5cc 派生，Node 真实重放新 config/geometry/schedule 的完整径向数据|
+|5|resolution shared field|从 6a5 派生，完整实际 N 的 Fourier/DC/Nyquist/mean、R249、Hermite/shared B 和新七元组|
 | 6 | resolution original cuff atlas | 从 02bb 的 R413 派生，原真实 `rCuff` 与 target/gluing 条件，独立新 plan/schema |
-| 7 | resolution accurate cut patch | 从已刊 R416 派生，同一真实 C/DAG 的实系数补片，原准确二阶/atlas责任不变 |
-| 8 | resolution fixed cap balls | 从最终 0ff1 的 R417 派生，保实际模块 class owner、两帽全部 marker、Cartesian six jets |
-| 9 | resolution live-query metric | 从 R426 的实际完整 consumer 派生，继续使用未改的 07fc 同 C 查询器、四 Loewner、闭 DFS |
-| 10 | resolution complete reach | 从 3ea1 的 R422 派生，保完整根 pair 与所有四门/逐叶 cuff 责任 |
-| 11 | resolution block reach | 从 e3fc 的 R435 派生，完整块组织；singleton 真实调用文件10 |
-| 12 | resolution held inputs | 从 c87b 的 R425 派生，完整反射全像、D、held/平面 germ 与全部未付地址 |
-| 13 | resolution owned launch | 从 R431 的 4375 owner 派生，两个实际 owned child：原 sampler，然后文件2；同一原绝对钟 |
-| 14 | resolution postsolve geometry | 从 R438 的 5bb2 派生，真实新 parent→五角色、完整 construction 冻结与同 clock |
-| 15 | resolution postsolve held | 从 R438 的 119e 派生，显式注册文件14的 source/schema/input 三元，原 R425 不变 |
-| 16 | resolution phase readout | 从原193 reader622f抽取的独立纯 metadata API，保原必要选择函数，只认新 writer schema |
-| 17 | resolution necessary readout | 从 R431 reader3949派生，原 actual family selector、采样/solver/FD/终态/异常的一份必要 JSON |
-| 18 | resolution postsolve necessary | 从 R438 reader5741派生，完整五角色与 block frontier/当前rank/原 unpaid 的一份必要 JSON |
+|7|resolution accurate cut patch|从已刊 R416 派生，同一真实 C/DAG 的实系数补片，原准确二阶/atlas责任不变|
+|8|resolution fixed cap balls|从最终 0ff1 的 R417 派生，保实际模块 class owner、两帽全部 marker、Cartesian six jets|
+|9|resolution live-query metric|从 R426 的实际完整 consumer 派生，继续使用未改的 07fc 同 C 查询器、四 Loewner、闭 DFS|
+|10|resolution complete reach|从 3ea1 的 R422 派生，保完整根 pair 与所有四门/逐叶 cuff 责任|
+|11|resolution block reach|从 e3fc 的 R435 派生，完整块组织；singleton 真实调用文件10|
+|12|resolution held inputs|从 c87b 的 R425 派生，完整反射全像、D、held/平面 germ 与全部未付地址|
+|13|resolution owned launch|从 R431 的 4375 owner 派生，两个实际 owned child：原 sampler，然后文件2；同一原绝对钟|
+|14|resolution postsolve geometry|从 R438 的 5bb2 派生，真实新 parent→五角色、完整 construction 冻结与同 clock|
+|15|resolution postsolve held|从 R438 的 119e 派生，显式注册文件14的 source/schema/input 三元，原 R425 不变|
+|16|resolution phase readout|从原193 reader622f抽取的独立纯 metadata API，保原必要选择函数，只认新 writer schema|
+|17|resolution necessary readout|从 R431 reader3949派生，原 actual family selector、采样/solver/FD/终态/异常的一份必要 JSON|
+|18|resolution postsolve necessary|从 R438 reader5741派生，完整五角色与 block frontier/当前rank/原 unpaid 的一份必要 JSON|
 
 没有修改已发表的原 193/203 driver、R437 construction helper、R438、原 C producer、原 native/bridge/QR、原 R426 query provider、原675 jet解释器或原a601矩阵判据。独立文件的 schema、source pin、loader 和调用者全部同步；不修改旧 module 全局后仍冒旧 source。
 
@@ -47,7 +47,7 @@ R427/R431 是固定 N/steps 的径向 mesh 重求；本项从其真实求解与 
 
 两个 origin 都必须在本 job 真正完成 design453→全参数冻结→真正 frozen450，原两阶段 status、全部原 gates、writer、native close/lease 与进程 quiet 均来自实际回执。
 
-| origin | driver SHA | launcher SHA | deadline schema |
+|origin|driver SHA|launcher SHA|deadline schema|
 |---|---|---|---|
 | 原193 | `11dd72f42ce955d341852dcc3637e1164e488810eff98c9204843109ba7c3db8` | `6ff21118040ad4006ae8170923996ee11e34163ce38fc460dd6aa23f972fcd66` | `request193-owned-job-science-deadline-v1` |
 | joint203 / R444 | `5400aa4a724b0403e6a89db2ea056f489dc336e685fa85e2ef1ef0fc51569592` | `cb05724bbedf71951524d187d242c1783d244bc729241ec91a91e0a9cf8f02d7` | `request203-owned-job-science-deadline-v1` |
@@ -69,7 +69,7 @@ python -u "$COMP/geometry_20261116_current_C_frozen450_resolution_owned_launch.p
 
 输入 schema 为 `R441-current-C-frozen450-angular-step-owned-launch-v1-input-v1`。必需顶层键：
 
-| 字段 | 真实含义 |
+|字段|真实含义|
 |---|---|
 | `namespace` | 原193或203已经创建的临时 namespace，必须是 `RUNNER_TEMP` 真子目录 |
 | `origin_launch_directory` | 原真实两阶段 launcher 输出目录 |
@@ -295,7 +295,7 @@ reader与owner均**不删除raw**。失败、未回收、未必要读回或70时
 
 <!-- R441_FINAL_SOURCE_TABLE -->
 
-| 新运行文件 | bytes | SHA256 | 原来源 SHA256 |
+|新运行文件|bytes|SHA256|原来源 SHA256|
 |---|---:|---|---|
 | `geometry_20261116_continuous_ten_resolution_checkpoint.py` | 43561 | `bf7dedd2135e3f6b54bc806a17064428111b502b6ddb8572ec66a883b1ce34ad` | `43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae` |
 | `geometry_20261116_continuous_ten_frozen450_angular_step_refinement.py` | 43518 | `bf1f8d2dda15584791147f97dc6f313435c16d080acaa49ef418c2df06d503b3` | `70a5709d6bca4bf124a029ebcc33fae31407c3214c5164a867a8de9f37d53928` |

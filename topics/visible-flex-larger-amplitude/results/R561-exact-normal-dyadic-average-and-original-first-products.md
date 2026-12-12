@@ -89,11 +89,11 @@ $$
 
 本条以已刊R550两个完整源视图为基线；R550本身以R535原有限词及未改原persistent owner为祖先。生成器不修改这些基线，只在Actions生成两个有新basename、完整SHA的派生源。
 
-| 原真实位置 | 原项 | 新helper统计路径 | 保持内容 |
+|原真实位置|原项|新helper统计路径|保持内容|
 |---|---|---|---|
-| root_evaluate residual角积分 | quad*cs[i]*invN | root_residual | 全N、全J、原n/i次序、同一个quad/cs、原residual += |
-| root_matrix Gram角积分 | value*gc[k]*invN | root_gram | 全N、k=0..2M、原bm/B构造及原求解 |
-| primal rhs flux角积分 | f*sn[j]*invN | primal_flux | 全N、全M、原n/j次序及后续完整rhs/mean |
+|root_evaluate residual角积分|quad*cs[i]*invN|root_residual|全N、全J、原n/i次序、同一个quad/cs、原residual +=|
+|root_matrix Gram角积分|value*gc[k]*invN|root_gram|全N、k=0..2M、原bm/B构造及原求解|
+|primal rhs flux角积分|f*sn[j]*invN|primal_flux|全N、全M、原n/j次序及后续完整rhs/mean|
 
 每一函数仍按原表达式计算invN。每次原函数调用仅多一个R561DyadicScale标量对象；它包含原inverse、整数shift和三个资格布尔值，不分配向量、表或跨调用存储。helper仍逐项调用，不减少n、i、k、j范围。原第一乘积分别是quad*cs[i]、value*gc[k]、f*sn[j]，没有用cached实数值替代。
 
@@ -118,18 +118,18 @@ R550同root accepted完整RootEval的下一iterate一次消费继续存在；R56
 
 新RootStats成员为r561_average，序列化键为exact_dyadic_angular_average，schema为R561-exact-normal-dyadic-angular-average-v1。对象完整包含root_residual、root_gram、primal_flux三条实际路径。每路径下列十个无符号计数全部返回，不能只取“加速命中”子集：
 
-| 字段 | 准确含义 |
+|字段|准确含义|
 |---|---|
-| terms | 本helper收到一个实际已经形成的首乘积 |
-| exact_normal | 使用准确normal指数移动 |
-| exact_signed_zero | 返回实际原带符号零 |
-| original_multiply | 真执行原第二乘法 |
-| fallback_layout | 原word表示资格不支持 |
-| fallback_count | 实际N不是正二的幂 |
-| fallback_inverse | 原inverse实际字词不匹配 |
-| fallback_nonfinite | 首乘积非有限 |
-| fallback_subnormal | 首乘积为非零subnormal |
-| fallback_normal_to_subnormal | normal首乘积指数不足以保证normal结果 |
+|terms|本helper收到一个实际已经形成的首乘积|
+|exact_normal|使用准确normal指数移动|
+|exact_signed_zero|返回实际原带符号零|
+|original_multiply|真执行原第二乘法|
+|fallback_layout|原word表示资格不支持|
+|fallback_count|实际N不是正二的幂|
+|fallback_inverse|原inverse实际字词不匹配|
+|fallback_nonfinite|首乘积非有限|
+|fallback_subnormal|首乘积为非零subnormal|
+|fallback_normal_to_subnormal|normal首乘积指数不足以保证normal结果|
 
 每条路径还有last_present及完整last。last含phase、angle_zero_based、index_zero_based、positive_dyadic_shift、original_product_biased_exponent；不适用的整数以null返回，无实际项时last为null，不伪造第0项。刚收到首乘积即记录该事实；完成资格分支时用实际分支phase更新。不会因未来会执行某分支而提前补计数。
 
@@ -143,18 +143,18 @@ join沿原stage index顺序合并，last只从实际last_present的路径更新�
 
 本条发布三件完整可执行来源及本证明，不发布展开C++或可再生科学raw。三个公开文件身份如下。
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| computations/root_20261116_exact_dyadic_average.hpp | 6760 | e94b31dc091a8a727ab6f4808fb61e951cb892fc496120fe8312c82b7d71c0ac |
-| computations/root_20261116_exact_dyadic_average.py | 18526 | 9d954a23b1a8991c4aff38c1ffb6879229552cc9894ba70e7c3fb485fa928082 |
-| notes/R561-normal-dyadic-average-complete-source-plan.json | 13708 | 5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7 |
+|computations/root_20261116_exact_dyadic_average.hpp|6760|e94b31dc091a8a727ab6f4808fb61e951cb892fc496120fe8312c82b7d71c0ac|
+|computations/root_20261116_exact_dyadic_average.py|18526|9d954a23b1a8991c4aff38c1ffb6879229552cc9894ba70e7c3fb485fa928082|
+|notes/R561-normal-dyadic-average-complete-source-plan.json|13708|5667d987ea5b7387bb0c4f6c61d86cd9ea94035299da91d3c7889fb1cde5f5a7|
 
 完整计划包含每条old/new/count=1字面替换及全前后bytes/SHA，不是只列若干hash的空接口。两个输出的完整身份为：
 
-| 角色 | 仅Actions生成的basename | bytes | SHA256 | literal数 |
+|角色|仅Actions生成的basename|bytes|SHA256|literal数|
 |---|---|---:|---|---:|
-| primal | root_20261116_exact_dyadic_average_primal128.cpp | 26420 | 0e01b54b3b456711efd23ba94961eb669aef5394ab848e720fcf4a4ac64c854f | 12 |
-| trace | root_20261116_exact_dyadic_average_trace128.cpp | 35787 | 07b8fd4dd7d31b2728e0f74a3ed9c9e6653593376529c12d26cdb57d617b8dc5 | 4 |
+|primal|root_20261116_exact_dyadic_average_primal128.cpp|26420|0e01b54b3b456711efd23ba94961eb669aef5394ab848e720fcf4a4ac64c854f|12|
+|trace|root_20261116_exact_dyadic_average_trace128.cpp|35787|07b8fd4dd7d31b2728e0f74a3ed9c9e6653593376529c12d26cdb57d617b8dc5|4|
 
 实际基线分别为R550 primal25794 B/40e89e28adc36848cf0d28b466e219065e10bdf8b37145d5e18326a6cd5eb6e1，trace35565 B/822488bd3ca682478939baa7df047aa614218b6724e448f01705e10c9225eb71。R550 header7311 B/8610fdd602ca3cea28a0d28af254e1929e954d7762161cc4887af5a097190f26，adapter16634 B/66c2ff0d0b29c41cef00cc6a77764e4e168d2885c52b3f56c2abd961fad8f97c，完整plan12303 B/14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457。R535完整plan10232 B/f3b7900f0e670441404c707dce2144241ee9b72581c5999dd8ce95b91764607b及其全部实际祖先由真正R550接口继续验证，不由本条简写取代。
 
@@ -239,10 +239,10 @@ R535/R550在此只作为已经实际生成的来源祖先；真正的编译安�
 
 在未改原persistent owner全文中，以唯一def compile_owner开始及其后原下一个def边界提取完整函数：
 
-| 函数 | bytes | SHA256 |
+|函数|bytes|SHA256|
 |---|---:|---|
-| 原compile_owner | 3860 | be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d |
-| R561完整派生compile_owner | 6256 | 97e534367318ae3f16e3d24b0628cc603ca99c0cbb7e6b830db6d59e6a5afc03 |
+|原compile_owner|3860|be019045058f4616f98b07e19c0d8d3901e979ce2b1ba7d4259c65fcae4ae46d|
+|R561完整派生compile_owner|6256|97e534367318ae3f16e3d24b0628cc603ca99c0cbb7e6b830db6d59e6a5afc03|
 
 计划中四条完整old/new/count=1变更依次正向并全逆恢复原函数。它们只增加完整依赖绑定、诚实标注当前trace来源、改写完整编译receipt；不删掉原完整evaluate observer、原行处理、原原子输出或任何科学调用。
 

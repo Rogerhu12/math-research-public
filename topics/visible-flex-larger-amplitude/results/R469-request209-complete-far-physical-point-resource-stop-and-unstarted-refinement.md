@@ -22,15 +22,15 @@ candidate binding 因这个真实未完成 geometry 没有形成新 native confi
 
 两份原日志各仅取一次，包含原逐行时间戳与 BOM 的 UTF-8 字节身份如下。解析时每行只先剥一个行首 BOM、再剥原 Actions 时间戳；原字节身份没有规范化。
 
-| job | 原日志字节 | SHA-256 | 物理行（含末空行） |
-| --- | --- | --- | --- |
+|job|原日志字节|SHA-256|物理行（含末空行）|
+|---|---|---|---|
 | 133095582437 | 657616 | `5284f0288a355e5dcc25af57c04c426b7b8a0164416edfd4f521efb3691ca32f` | 2278 |
 | 133141870659 | 520289 | `44c870a638002147801c0af62a221c573bde527310d70b13b896d2f7f0cad190` | 170 |
 
 原 compute 的 13 个完整 BEGIN/END 文档均可解析。report 重印 5 个主摘要及 1 个 refinement 摘要；这 6 份正文分别与 compute 的对应正文逐字相同。下表采用原单 JSON 文本加一个 LF 的字节身份，正好与原 GITHUB_OUTPUT / necessary file 身份相符；不把无 LF 文本的 SHA 混用。
 
-| 实际必要 scope | 字节（含 LF） | SHA-256 |
-| --- | --- | --- |
+|实际必要 scope|字节（含 LF）|SHA-256|
+|---|---|---|
 | C完整摘要 | 37546 | `fdb4347837a7b82573240c6ba21207c1f00874fc773540c07eeb7c43f0e0cfbd` |
 | 原cut完整2jet | 5831 | `8c0d15639bd1e1b1f4aa95236cf19a3183895bf0edad672e3db6fe8506735acb` |
 | 原deep112 | 7327 | `ae88044a0963aea0fb1541339ad071d03d9a7fa279eb9b90d3fff88e5b3fee5b` |
@@ -64,8 +64,8 @@ actual180 旧所选文件的恢复也真实完成，恢复后的 recipe/definiti
 
 原 actual202 词序列的既有必要身份为 553B / `ba7d7fe3c7fd2599bb7f06863c117b11c6c9f4feb255a160de13023e22129369`。本次实际投影与准确新参数如下：
 
-| 参数序号（0-based） | 本次 binary64 LE word | 准确 dyadic |
-| --- | --- | --- |
+|参数序号（0-based）|本次 binary64 LE word|准确 dyadic|
+|---|---|---|
 | 0 | `70d4d382283dd33f` | `338454297525575/1125899906842624` |
 | 1 | `eb6be9a3c3fbcd3f` | `8439592011787243/36028797018963968` |
 | 2 | `68376dbcf387d53f` | `757556927375085/2251799813685248` |
@@ -87,22 +87,22 @@ actual180 旧所选文件的恢复也真实完成，恢复后的 recipe/definiti
 
 所有1440有限原分片、完整原深端族与全六primitive均保留。原finite joins/protected join/模型族条件为true，error=null。没有重新选择无穷根，没有重标旧有限 selector，也没有改变原 cut/warp。
 
-| 原计数/状态 | 实际值 |
-| --- | --- |
-| integral_panels | 121832 |
-| inverse_cover_nodes | 200000 |
-| rigorous_analytic_component_integrals | 307101 |
-| complete_original_pieces | 1440 |
-| full_finite_head_complete | true |
-| all_requested_closed_query_bounds_complete | true |
-| numerical_work_resolution_complete | false |
+|原计数/状态|实际值|
+|---|---|
+|integral_panels|121832|
+|inverse_cover_nodes|200000|
+|rigorous_analytic_component_integrals|307101|
+|complete_original_pieces|1440|
+|full_finite_head_complete|true|
+|all_requested_closed_query_bounds_complete|true|
+|numerical_work_resolution_complete|false|
 | unvisited_source_piece_suffix | `null` |
 | unvisited_query_suffix | `null` |
 
 完整自然外端原显示为 `[0.30000000000000715908123386 +/- 6.75e-27]`；相对原 binary cut 的差为 `[7.1701834641e-15 +/- 1.01e-26]`。这里保留原向外包围显示，不把显示小数当准确端点。
 
-| 六primitive次序 | finite head 原显示 | deep+head 原显示 |
-| --- | --- | --- |
+|六primitive次序|finite head 原显示|deep+head 原显示|
+|---|---|---|
 | A | `[0.153108624575236913660813795 +/- 6.04e-28]` | `[0.153108624575236913660813795 +/- 6.04e-28]` |
 | B | `[0.0006007753386900131932393033 +/- 6.76e-29]` | `[0.0006007753386900131932393033 +/- 6.76e-29]` |
 | sqrtE_A | `[0.155428043739402048155120789 +/- 5.82e-28]` | `[0.155428043739402048155120789 +/- 5.82e-28]` |
@@ -118,8 +118,8 @@ cut-point query 是原准确 binary radius `5404319552844595/18014398509481984` 
 
 原 cut reader `1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed` 的结果为5685B / `0beb6e178204badf90efb315b21eae07a7ba0dc5ed617a617f8d6f60c9066525`。全部原点query叶进入 hull，selected_leaf_count=1、head=1、unmet_count=0，point_twojet_enclosure_complete=true。以下每端点为“整数乘2的指数”的原准确 dyadic，不从显示值反推：
 
-| 量 | lower mantissa | lower exponent | upper mantissa | upper exponent |
-| --- | --- | --- | --- | --- |
+|量|lower mantissa|lower exponent|upper mantissa|upper exponent|
+|---|---|---|---|---|
 | E | `297036851754023534385` | -68 | `297036860731551973169` | -68 |
 | E_r | `-1377364570695686333` | -62 | `-1377334639942752445` | -62 |
 | E_rr | `-18506607869532518095` | -57 | `3541147354781501745` | -57 |
@@ -128,10 +128,10 @@ whole-query 的工作目标未全部付清，与该单点的合法三盒完整�
 
 准确 factory 原72c来源实际写出379215B定义 / `5cd9cc4109941af60ab5e1616b5975fca29bdb293492d0caab6a521ead8ff4a3`；原factory result20086B / `263a8b324f062a490732d3a32ead954409f831cebd7ffcc349b00f99eaf2436d`。原11项 construction_conditions 全true，nonempty_family_conditions_paid=true，cut_interval_midpoint_used_as_model_coefficient=false。
 
-| 域检查 | complete | passed leaves | processed nodes | terminal未决 | 未访stack | elapsed seconds |
-| --- | --- | --- | --- | --- | --- | --- |
-| 无控制base | true | 452 | 485 | 0 | 0 | 0.16215500999987853 |
-| 本次完整十词 | false | 1810 | 24552 | 10669 | 13 | 301.27539886500017 |
+|域检查|complete|passed leaves|processed nodes|terminal未决|未访stack|elapsed seconds|
+|---|---|---|---|---|---|---|
+|无控制base|true|452|485|0|0|0.16215500999987853|
+|本次完整十词|false|1810|24552|10669|13|301.27539886500017|
 
 base ledger341626B / `44404058eeda65e217cafcb865a793b5e10d17c1b78b53ccb36128d4d775f024`；完整十词域ledger353177827B / `787112ef138b8c4ca1ca952d2c4c7e50027f24863611344ffe0a466b66c8fb73`。原完整十参数域是固定这些词、对原允许C叶盒/全部pieces的充分区间检查，不是活动参数搜索。full_current_ten_domain_certificate_complete=false；原flag不作为新BVP接受前门。其未决不能冒域反证，也不能借旧180/actual202的成功将其填成true。
 
@@ -163,8 +163,8 @@ joint nominal row源 `24c7681c75d5615bcfbfa7b14cdf0155a858bf09578f856433313408b6
 
 原一般far JSON为1307673B / `cba30c2d929c9c7d1c13076391cbe399c07525841df9d70d5b9fc566036992da`。下表是原完整流的实际身份和读取范围：
 
-| 原流 | bytes | rows | SHA-256 | 原reader范围 |
-| --- | --- | --- | --- | --- |
+|原流|bytes|rows|SHA-256|原reader范围|
+|---|---|---|---|---|
 | coefficient-boxes | 30287519 | 15459 | `ad8a0124cbcadc61c47925975d72820578c8224dccd5a1bb910a71b426bde5c5` | byte identity and line count only |
 | complete-unpaid-scope | 2740 | 2 | `5d92947277b33117db4c61c573493b30cf2ae9c5867669f336a2b67f32cbff68` | all original rows parsed in Actions |
 | far-accepted-panels | 95028240860 | 1604049 | `cf70aa257381b6945a0d715d65d26b5846adb0cc122d4db88881c99f53543022` | byte identity and line count only |
@@ -182,9 +182,9 @@ mode/tube/leaf/selection流在Actions完整解析；系数、accepted-panel、co
 
 原grid为577 nodes/576 stages、每stage原steps=12及其实际原schedule，rawNode=[0,72,144,216,288,360,432,504,576]。原生成使用实际log径向网格，所有实际RK4中点/端点词和audit词在field plan中枚举，原sourcepiece分区没有被冒充新grid。
 
-| phase | 实际work units | 声明work cap | 实际elapsed s | 实际被裁time cap s | stop |
-| --- | --- | --- | --- | --- | --- |
-| 全112finite far | 2044754 | 25000000 | 4677.433387661 | 11118.817061954074 | null |
+|phase|实际work units|声明work cap|实际elapsed s|实际被裁time cap s|stop|
+|---|---|---|---|---|---|
+|全112finite far|2044754|25000000|4677.433387661|11118.817061954074|null|
 | physical-point | 1000000 | 1000000 | 270.6135328909995 | 1389.8521327442593 | `declared-phase-work-unit-limit-reached` |
 
 原request最大linear14400s/sampling1800s经实际owner startup剩余量裁到上表；phase计时排除binding/runtime setup。采样stop记录自己的elapsed为270.0338575979995s，完成写回资源receipt时为270.6135328909995s；两者是不同原记录时点。sampler总elapsed4950.863431288s。不能把差值当另一段已证科学计时。

@@ -14,12 +14,12 @@
 
 五个完整粗初值 legacy-free-pose、omega-free-pose、plateau-free-pose、omega-shortened-cap、plateau-shortened-cap，全部先运行；每个有2个时间区间。按实际返回score选本次自己的候选，随后在同g/同全相位做4、8、16区间三层真正精化，模式按原名嵌套延拓，不删除旧变量。
 
-| 层 | 空间mesh | 独立check | roll径向/turn/角 | 正相位每结maxiter | 射线/独立射线 | 积分步/独立RK4步 | 材料图角/径向 |
+|层|空间mesh|独立check|roll径向/turn/角|正相位每结maxiter|射线/独立射线|积分步/独立RK4步|材料图角/径向|
 |---|---|---|---|---:|---|---|---|
-| 五粗 |27/11/8/7|69/21/15/13|2/2/3|52|23/59|72/143|3/3|
-| 细1 |35/13/10/9|77/25/17/15|4/3/5|64|39/81|104/207|5/5|
-| 细2 |49/17/12/11|103/33/21/19|6/5/7|76|57/111|144/287|7/7|
-| 细3 |65/21/16/14|127/41/27/23|9/7/9|92|79/149|200/399|10/9|
+|五粗|27/11/8/7|69/21/15/13|2/2/3|52|23/59|72/143|3/3|
+|细1|35/13/10/9|77/25/17/15|4/3/5|64|39/81|104/207|5/5|
+|细2|49/17/12/11|103/33/21/19|6/5/7|76|57/111|144/287|7/7|
+|细3|65/21/16/14|127/41/27/23|9/7/9|92|79/149|200/399|10/9|
 
 积分节点另含所有真实材料结，独立射线加原完整profile特殊点。L-BFGS-B maxls24/maxcor15/ftol2e−12/gtol2e−8；全部权重、防护参数、原design值、原regularizer及map_ridge3e−8详完整参数文件，不另缩预算。每层保自己的完整点、材料图、相位向量和其原SHA；有限返回分别作为独立科学文档，原NPZ仅runner。
 
@@ -35,18 +35,18 @@
 
 公开ubuntu-latest/4核/16GB，Python3.12.14、numpy2.3.5、scipy1.17.0、jax/jaxlib0.7.1，CPU64bit；job原360分钟，不加科学子进程时限。8秒观察、120秒实际小结、2700秒真实pull/rebase和双README差异，NFF立即普通整合再推。原stage的独立完整小结和同点全几何index保各自身份；不把完整大raw切段送工具，不复制原数组。触发后的实际run/job/PID/源提交/完整输出仅按实际回填。
 
-| 文件 | bytes | SHA-256 | Git blob |
+|文件|bytes|SHA-256|Git blob|
 |---|---:|---|---|
-| scripts/resume_20261128/bent_fermi_phase.py | 14734 | ba9e886c66bc27496691e165a94aeba6880a0862c07badb5c21b64ba76949f04 | e1f8516635134e1dc4f9445eeab0f4063df36362 |
-| scripts/resume_20261128/bent_fermi_shoot.py | 12275 | a519f608e85af861f127a82cda83598f597b1d3aec2d4821ccafd5d9b0e5976a | 6bb423228bd887fee1671b30779ebdde0eadea7d |
-| scripts/resume_20261128/bent_fermi_reconstruct.py | 4577 | a229a2cbe57ac6e81849e7cf8e09c5f7f1a1e56ee7086b838ab394b17a350a71 | 74960d6231d0ddf52380aa048fd15ad7c2e5fb81 |
-| computations/bent-fermi-phase-design-v1.json | 5563 | 91841eaf65693afc11708c99033c0e994999148074e2ef9a2ed014369c4f6b9a | 34ac203f94a50a350cad509c6be8c49272cdfdb4 |
-| scripts/resume_20261128/closed_body_mesh_terminal.py | 16874 | fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197 | e86f09bfd360b67abfe8075f0a1b6bf0dace7279 |
-| scripts/resume_20261128/closed_body_mesh_geometry.py | 8315 | eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050 | 23ce25eeb6c3ca89667537152fe59c59a5c2d1a1 |
-| scripts/resume_20261128/observe_bent_fermi_search.py | 17083 | 4ea6d5226fd2b4f104fa5be61b7aaf4b1a1f3951bafc95ed3c2f5a2985b59c05 | e86c0c23a922a9327bfd2aa54b25cb37197aa000 |
-| .github/workflows/visible-larger-run42-bent-fermi-phase.yml | 4289 | 5e40980212e6e3da111ef086f261e4d2ac725e28542ae15ec9625a385426683d | 7c39728e5f5e36a9138a2f6d6961d65a2f179645 |
-| computations/run42-bent-fermi-phase-request.json | 21109 | 4f02c9835550989c340881be7316b42455fdb1ec9fe97da5c6dac1647c4ca924 | e1afd0b7878abfdaa982aeef36e681de787cf4ef |
-| computations/run42-complete-bent-fermi-source-and-launch-delivery.json | 21168 | 2e472ba8b101f19dbeedd5d5b7d25f5154959d5c9c0475b365485cfb82c0baa2 | 3a4adc34c6434f0900dd66305b814854f2b95fd6 |
+|scripts/resume_20261128/bent_fermi_phase.py|14734|ba9e886c66bc27496691e165a94aeba6880a0862c07badb5c21b64ba76949f04|e1f8516635134e1dc4f9445eeab0f4063df36362|
+|scripts/resume_20261128/bent_fermi_shoot.py|12275|a519f608e85af861f127a82cda83598f597b1d3aec2d4821ccafd5d9b0e5976a|6bb423228bd887fee1671b30779ebdde0eadea7d|
+|scripts/resume_20261128/bent_fermi_reconstruct.py|4577|a229a2cbe57ac6e81849e7cf8e09c5f7f1a1e56ee7086b838ab394b17a350a71|74960d6231d0ddf52380aa048fd15ad7c2e5fb81|
+|computations/bent-fermi-phase-design-v1.json|5563|91841eaf65693afc11708c99033c0e994999148074e2ef9a2ed014369c4f6b9a|34ac203f94a50a350cad509c6be8c49272cdfdb4|
+|scripts/resume_20261128/closed_body_mesh_terminal.py|16874|fca64a1a1b16822b39f7c4bc12bb559f394eb88f81da932fbaa13c161914d197|e86f09bfd360b67abfe8075f0a1b6bf0dace7279|
+|scripts/resume_20261128/closed_body_mesh_geometry.py|8315|eadff92d30352db738e8642f3fcad051661d6a48a3628c22101a58967f1b0050|23ce25eeb6c3ca89667537152fe59c59a5c2d1a1|
+|scripts/resume_20261128/observe_bent_fermi_search.py|17083|4ea6d5226fd2b4f104fa5be61b7aaf4b1a1f3951bafc95ed3c2f5a2985b59c05|e86c0c23a922a9327bfd2aa54b25cb37197aa000|
+|.github/workflows/visible-larger-run42-bent-fermi-phase.yml|4289|5e40980212e6e3da111ef086f261e4d2ac725e28542ae15ec9625a385426683d|7c39728e5f5e36a9138a2f6d6961d65a2f179645|
+|computations/run42-bent-fermi-phase-request.json|21109|4f02c9835550989c340881be7316b42455fdb1ec9fe97da5c6dac1647c4ca924|e1afd0b7878abfdaa982aeef36e681de787cf4ef|
+|computations/run42-complete-bent-fermi-source-and-launch-delivery.json|21168|2e472ba8b101f19dbeedd5d5b7d25f5154959d5c9c0475b365485cfb82c0baa2|3a4adc34c6434f0900dd66305b814854f2b95fd6|
 
 十二份完整物理父源、原3控制辅助和每项具体身份已列在完整request与manifest；本次普通推同时保留这些原输入。课题外改动 .github/workflows/visible-larger-run42-bent-fermi-phase.yml 仅用于这个完整公开科学任务。未读取任何本地数值结果作为科学结论。
 
@@ -60,8 +60,8 @@
 
 11件以下原文固定于[9a986dc2fbeac56f4c60412533b25a617dcc9435](https://github.com/Rogerhu12/math-research-public/tree/9a986dc2fbeac56f4c60412533b25a617dcc9435/topics/visible-flex-larger-amplitude/notes)，每件ROOT取全文并核bytes/SHA256/Git。每阶段非零系数、两端地图、全部phase与原标量/几何原报告完整；根§15下大系数和mesh原数据留runner，由已刊完整源码与配置复现。
 
-| 原返回文件 | bytes | SHA256 | Git blob |
-| --- | ---: | --- | --- |
+|原返回文件|bytes|SHA256|Git blob|
+|---|---:|---|---|
 | run42-bent-fermi-phase-46154734602-1.json | 23860 | `4bb46b8af62dee9745b9c1520a30a1293727e742ffb8237848fd647cb283d20a` | `cda9997deb5f376a5673e57997b36a00500fc3be` |
 | run42-bent-fermi-phase-46154734602-1-summary.json | 34456 | `ad6a114bc1893112013b2e97e2ed270780ddb82bacf7590e2c0b7b6dfc729ab0` | `9b64cc6dae30fb1a886d7db12aeba87deb098e3d` |
 | run42-bent-fermi-phase-46154734602-1-geometry.json | 32169 | `5261da5cd71562f5dea439ea4fa21507c472713389885189233cbff78693814c` | `ca80dd7ecfb8fa848075c37f8f1e344a58128dc1` |
@@ -76,8 +76,8 @@
 
 五粗按原组合score选择stage2的plateau-free-pose；不是挑metric较好的一列后换点。三个精化均继承这个设计及同一R752固定g。
 
-| stage / 设计 | 原阶段真Gram最大值 | 原score | 完整closed point SHA256 |
-| --- | ---: | ---: | --- |
+|stage / 设计|原阶段真Gram最大值|原score|完整closed point SHA256|
+|---|---:|---:|---|
 | 0 / legacy-free-pose | 5.350542178002616 | 52.37697896486424 | `a8f7a9783b861949f8d67b2b8a4dd47cb2afc1eecac955b54c657e9eecbb21b7` |
 | 1 / omega-free-pose | 6.71581625468438 | 61.35462059943555 | `c5bd845d07050216dc2c89f2b6a97c59e9da85e5654f97a63b3d0b374d79034a` |
 | 2 / plateau-free-pose | 5.521912344450496 | 39.401841960712545 | `9be050186a9e70780390a11d43c63d05ef303de7de1c57956202c4054c04f84f` |
@@ -113,22 +113,22 @@ phase字词SHA256
 
 69相有限采样得到：
 
-| 指标 | 返回值 | 对应phase（弧度） |
-| --- | ---: | ---: |
-| 最大相对Gram算子误差 | 22.878516670227697 | 1.550049556649225 |
-| 最大主曲率绝对值 | 430.2217929459707 | 1.227184630308513 |
-| 最大有序逆法向弦 | 247.02386578153778 | .39269908169872414 |
-| 最大网格直径 | 3.226941527327707 | 0 |
-| 记录的有限mesh Hausdorff lower量最大值 | 1.6226316663581404 | 1.227184630308513 |
+|指标|返回值|对应phase（弧度）|
+|---|---:|---:|
+|最大相对Gram算子误差|22.878516670227697|1.550049556649225|
+|最大主曲率绝对值|430.2217929459707|1.227184630308513|
+|最大有序逆法向弦|247.02386578153778|.39269908169872414|
+|最大网格直径|3.226941527327707|0|
+|记录的有限mesh Hausdorff lower量最大值|1.6226316663581404|1.227184630308513|
 | 顶点Hausdorff最大值 | 1.8378116152456638 | $\pi/2$ |
-| 最大接缝六jet差 | 5.40258286761305e−15 | .2737775411283715 |
+|最大接缝六jet差|5.40258286761305e−15|.2737775411283715|
 
 这里22.8785与阶段24.8333使用不同检查网格，保持各自原范围，不挑较小值称全域上界。有限网格体积从2.743265648791911至2.9592153033143305，中心极体积矩从2.743924468939552至2.9617252266520273；这些有限测量不是连续体积/刚体商距证明。possible-extra-contact与zero-area-triangle采样计数均0也不构成连续嵌入证。
 
 七份原压缩PLY全部包含整闭面而非切片；原PLY大小885930或885942B，均低于5MB，下面给每份原压缩文件的完整身份。其解压后PLY/顶点字词SHA256及69份逐相几何JSON的完整身份均在上述geometry原报告保留，无重新采样替换。
 
-| phase（弧度） | 原gzip bytes | 原gzip SHA256 |
-| --- | ---: | --- |
+|phase（弧度）|原gzip bytes|原gzip SHA256|
+|---|---:|---|
 | 0 | 261153 | `c294eb8b1a7133b091149aa6df5781361957c0515b4f726db4aa6ebcd5badd80` |
 | 0.2617993877991494 | 493172 | `c9d74b8e57052b06937f7d13c9d3e88d4f5c96ade8c366e749a6d7f8e18c4bf7` |
 | 0.5235987755982988 | 496122 | `d4c89ee967382cda07365c75e3094bc8d4aa3996a651ebdf6916dd244136b2a3` |

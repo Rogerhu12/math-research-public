@@ -27,7 +27,7 @@
 
 路径相对于题目目录，唯一工作流路径相对于仓库根。接口本身的身份由发布交接清单给出，避免自引用 SHA。
 
-| 角色 | 路径 | bytes | SHA256 |
+|角色|路径|bytes|SHA256|
 |---|---|---:|---|
 | composition | `computations/root_20261116_request220_sampling_refinement_composition.py` | 47343 | `f3e8ce8ebdfdd7df7f2ccd78da7c203f185de3f9c17403e0fb489e2f5cf18fca` |
 | owner | `computations/geometry_20261116_request220_owned_roles.py` | 25670 | `4afc01350bbaa239556f3b3edab6260b727e772df3b04351e357b0831149efc3` |
@@ -102,14 +102,14 @@ prepare 写 actual202-coast-base-accurate-ten-model-recipe.json；binding 在真
 
 六层依次为：
 
-| 层 | 生成数 | 实际临时结果路径（相对 base） | 作用 |
+|层|生成数|实际临时结果路径（相对 base）|作用|
 |---|---:|---|---|
-| R464 | 15 | source-views/source-view-result.json | 原 union-M 当前场/消费者来源 |
-| R483 | 5 | source-views-coast483/result.json | 准确 coast 包围源 |
-| R487 | 13 | source-views-coast216/result.json | 原216 coast消费者组合 |
-| R496 | 49 | source-views-native496/result.json | 真三层 noJ caller/worker/client/config/CP与必要计数 |
-| R498/R499 的218组合 | 51 | source-views-gzip218/result.json | 完整压缩存储/消费者、原必要表示与相关源级联 |
-| 本次 R503 政策组合 | 46 | source-views-coast-base220/result.json | 新初点、实际 source tuple、R507当前语法修复与全部传递调用者 |
+|R464|15|source-views/source-view-result.json|原 union-M 当前场/消费者来源|
+|R483|5|source-views-coast483/result.json|准确 coast 包围源|
+|R487|13|source-views-coast216/result.json|原216 coast消费者组合|
+|R496|49|source-views-native496/result.json|真三层 noJ caller/worker/client/config/CP与必要计数|
+|R498/R499 的218组合|51|source-views-gzip218/result.json|完整压缩存储/消费者、原必要表示与相关源级联|
+|本次 R503 政策组合|46|source-views-coast-base220/result.json|新初点、实际 source tuple、R507当前语法修复与全部传递调用者|
 
 新计划含124个可读 literal patch、364次明确应用。每个 view 保 baseline 的file/bytes/SHA、每个 before/after/精确count、最终 output 的file/bytes/SHA。当前52角色中46件改变、6件完整复用实际218字节。源计划不是原科学表的压缩或分包；它只说明源码的文字变化，输出展开源码仅在 Actions 临时存在。
 
@@ -205,24 +205,24 @@ candidate独立必要帧为 BEGIN_R503_CANDIDATE_NECESSARY / END_R503_CANDIDATE_
 
 ### 8.1 原单钟与首链
 
-| 合同 | 本次值或来源 |
+|合同|本次值或来源|
 |---|---|
-| GitHub job最大时长 | 360分钟 |
-| 原namespace科学计划 | 18900秒，自首次namespace建立起 |
-| 所有必要读回余量 | 2700秒，不能每层重开 |
-| namespace | visible-current-C-actual202-ten450-closed-geometry205 |
-| 原deadline schema | request205-owned-job-science-deadline-v1 |
-| 首BVP共享上限 | 7200秒，453和450合计；再按实际原截止裁剪 |
-| 首BVP启动free门 | 34359738368 bytes |
-| 科学运行free资源停止 | 2147483648 bytes |
-| node heap / J workers | 6144 MiB / 2 |
-| 原native | 32轮、10 trials、2e-9 |
-| 原fullDN | 8 outer / 17 inner；FD5e-5；RMS1e-6；BC1e-11；原fresh末J与audit |
-| factory域 | 2 pass，每pass300秒；maxcells65536；depth32 |
-| sampling原linear/point预算 | 14400 / 1800秒 |
-| sampling给以后BVP的显式startup预留 | 3600秒 |
-| inverse工作策略 | depth2、value32、maxwork1000000、cache65536；原steps12起点 |
-| 原C预算 | 3600秒，完整原C源/原四件与全部根族合同保留 |
+|GitHub job最大时长|360分钟|
+|原namespace科学计划|18900秒，自首次namespace建立起|
+|所有必要读回余量|2700秒，不能每层重开|
+|namespace|visible-current-C-actual202-ten450-closed-geometry205|
+|原deadline schema|request205-owned-job-science-deadline-v1|
+|首BVP共享上限|7200秒，453和450合计；再按实际原截止裁剪|
+|首BVP启动free门|34359738368 bytes|
+|科学运行free资源停止|2147483648 bytes|
+|node heap / J workers|6144 MiB / 2|
+|原native|32轮、10 trials、2e-9|
+|原fullDN|8 outer / 17 inner；FD5e-5；RMS1e-6；BC1e-11；原fresh末J与audit|
+|factory域|2 pass，每pass300秒；maxcells65536；depth32|
+|sampling原linear/point预算|14400 / 1800秒|
+|sampling给以后BVP的显式startup预留|3600秒|
+|inverse工作策略|depth2、value32、maxwork1000000、cache65536；原steps12起点|
+|原C预算|3600秒，完整原C源/原四件与全部根族合同保留|
 
 sampling startup在实际rules启动后，对原linear/point以相同比例 min(1,max(0,remaining-3600)/16200)裁剪。7200 BVP最大值和原实际剩余截止不变。此资源分配是明确原203/205合同，不是本次bind之后追加修改，也不声明足够到达全部终态。
 
@@ -234,18 +234,18 @@ sampling startup在实际rules启动后，对原linear/point以相同比例 min(
 
 所有以下值均为在原剩余钟内的上限，不能求和后当成新增总钟：
 
-| 角色 | cap / 参数 |
+|角色|cap / 参数|
 |---|---|
-| 新父容量 | max_nodes2400；不丢种子/节点来凑容量 |
-| 后继start/live free | 8589934592 / 2147483648 bytes |
-| child shutdown reserve | 30秒 |
-| terminal measurement + close reserve | 900秒 |
-| 五因子sampling / fresh450 | 900 / 7200秒 |
-| M deep / sampling / BVP | 300 / 12000 / 7200秒 |
-| 每场radial / atlas / shared / metric / reach | 600 / 120 / 300 / 600 / 600秒 |
-| witness / held | 120 / 300秒 |
-| 每场测量 / 比较 | 300 / 120秒 |
-| 每场显示 | 120秒 |
+|新父容量|max_nodes2400；不丢种子/节点来凑容量|
+|后继start/live free|8589934592 / 2147483648 bytes|
+|child shutdown reserve|30秒|
+|terminal measurement + close reserve|900秒|
+|五因子sampling / fresh450|900 / 7200秒|
+|M deep / sampling / BVP|300 / 12000 / 7200秒|
+|每场radial / atlas / shared / metric / reach|600 / 120 / 300 / 600 / 600秒|
+|witness / held|120 / 300秒|
+|每场测量 / 比较|300 / 120秒|
+|每场显示|120秒|
 
 R459测量interval_bits256、sqrt_bits128、initial_angular_depth2、max_depth20、max_cells100000、max_inverse_steps80、max_phase_query_cells100000、widthgoal1/100000000、referenceeta1/1000000。原准确target、全域误差和实际材料t查询保留；不将跨级C²或严格界分离另设成solver通过门。t subdivision为4、8、16，四个common witness为prefix coordinate1/2、q0或1/4、上下两支。只有实际精确API返回的值/包围可解释其成功与未付。
 

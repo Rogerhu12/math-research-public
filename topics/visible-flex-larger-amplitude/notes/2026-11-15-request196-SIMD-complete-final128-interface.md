@@ -14,16 +14,16 @@
 
 本次新增发布九件；下表 SHA256 均为完整 UTF-8 原文，文件带其实际末 LF。所有路径除 workflow 外均在 topics/visible-flex-larger-amplitude 下。
 
-| 角色 / 路径 | bytes | SHA256 |
+|角色 / 路径|bytes|SHA256|
 |---|---:|---|
-| computations/geometry_20261115_native_simd_digit_operator_trace128.hpp | 29035 | b183eeecf4f3009bf202dd0f465c8d4fdb17d8cc0ce14bb90d1ed5e6ecf485ac |
-| computations/geometry_20261115_native_simd_digit_operator_stage128.cpp | 12670 | b6537c6ce86754a6a2a75eb928e543a7083fa2311eb70a4764066f2a70dda91a |
-| computations/geometry_20261115_native_simd_digit_operator_final128.py | 29167 | 9a860d42f47881d23bd8a19042aa6614f596363c7a4ac39ffd4e301907fecbab |
-| computations/geometry_20261115_native_simd_digit_operator_final128_same_job.py | 38340 | a3a879a1a57a36f278941dd06a513a46d66a2b7ef61b30d0730b30cc99c537f7 |
-| computations/geometry_20261115_native_simd_digit_operator_final128_bridge.mjs | 15787 | cb6ae99b241f2f2d3e5640364287378dc61ff174432a75deb5fa9edc840e2344 |
-| computations/root_20261115_native_simd_digit128_necessary.py | 37020 | a1106a6a3f6530d149ee21a38e90a6b271f55ee3738b4548bac3017b4c8995dd |
-| computations/public-native-simd-digit-final128-request.json | 61089 | cf914ce6affdeb5fa457113c9e28e62868398bd002577bfa3f6bb992c140c080 |
-| .github/workflows/visible-larger-public-native-simd-digit-final128.yml | 29968 | fd48ee6c5524d83ac2dd5af35dc706a655bb795690e5a00808a3513b9559bfe8 |
+|computations/geometry_20261115_native_simd_digit_operator_trace128.hpp|29035|b183eeecf4f3009bf202dd0f465c8d4fdb17d8cc0ce14bb90d1ed5e6ecf485ac|
+|computations/geometry_20261115_native_simd_digit_operator_stage128.cpp|12670|b6537c6ce86754a6a2a75eb928e543a7083fa2311eb70a4764066f2a70dda91a|
+|computations/geometry_20261115_native_simd_digit_operator_final128.py|29167|9a860d42f47881d23bd8a19042aa6614f596363c7a4ac39ffd4e301907fecbab|
+|computations/geometry_20261115_native_simd_digit_operator_final128_same_job.py|38340|a3a879a1a57a36f278941dd06a513a46d66a2b7ef61b30d0730b30cc99c537f7|
+|computations/geometry_20261115_native_simd_digit_operator_final128_bridge.mjs|15787|cb6ae99b241f2f2d3e5640364287378dc61ff174432a75deb5fa9edc840e2344|
+|computations/root_20261115_native_simd_digit128_necessary.py|37020|a1106a6a3f6530d149ee21a38e90a6b271f55ee3738b4548bac3017b4c8995dd|
+|computations/public-native-simd-digit-final128-request.json|61089|cf914ce6affdeb5fa457113c9e28e62868398bd002577bfa3f6bb992c140c080|
+|.github/workflows/visible-larger-public-native-simd-digit-final128.yml|29968|fd48ee6c5524d83ac2dd5af35dc706a655bb795690e5a00808a3513b9559bfe8|
 
 第九件是本接口。与请求192逐文件完整差异同时交付；它们是源码差异，不是科学输出或本地数值检验。
 
@@ -61,14 +61,14 @@ request196.source_sha256 完整保留那 77 个 basename/SHA 对，未替换任�
 
 新 workflow 只在 main 的新 computations/public-native-simd-digit-final128-request.json 变化时由 push 触发。job key 为 nativesimddigitfinal128，独立 concurrency group，cancel-in-progress=false。没有 dispatch、PR或未来run号写入配方。
 
-| 对象 | 独立 schema |
+|对象|独立 schema|
 |---|---|
-| request | public-native-persistent128-simd-digit-final-components-request-v1 |
-| same-job helper | native-persistent128-simd-digit-same-job-final-components-procedure-v1 |
-| component launcher | native-persistent128-simd-digit-contracted-trace-final-components-launch-v1 |
-| stage report | native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1 |
-| 必要摘要 | native-simd-digit128-complete-chain-necessary-readback-v1 |
-| 临时编译绑定 | native128-simd_digit-operator-compiler-input-v1 |
+|request|public-native-persistent128-simd-digit-final-components-request-v1|
+|same-job helper|native-persistent128-simd-digit-same-job-final-components-procedure-v1|
+|component launcher|native-persistent128-simd-digit-contracted-trace-final-components-launch-v1|
+|stage report|native-persistent128-complete-simd-dyadic-recorded-stage-maps-v1|
+|必要摘要|native-simd-digit128-complete-chain-necessary-readback-v1|
+|临时编译绑定|native128-simd_digit-operator-compiler-input-v1|
 
 request 的 exact_digit_implementation 结构键保留，表示仍然执行完整 R405 exact-digit 政策；其实际 entry/header/stage/reader、各schema已明确为新196，新增 SIMD_kernel 与 complete_signed_partial_implementation，不混用旧source标签。
 
@@ -141,24 +141,24 @@ R414证明只保障符合合同且完成的原字词dot正确性；它不证明�
 
 ## 6. 原科学与墙钟预算
 
-| 项目 | 本请求原值 |
+|项目|本请求原值|
 |---|---:|
-| 原native最大方向 / 每方向trial | 32 / 10 |
-| eta / solve tolerance | 1 / 2e-9 |
-| 完整原残差行数 | 129248 |
-| 原shape / complete态维数 | 224 / 226 |
-| stage / input nodes | 576 / 577 |
-| native factor workers / max factor bytes | 2 / 2147483648 |
-| owner线程 | 4 |
-| 全科学绝对预算（含fresh64/QR/编译） | 19200 s |
-| 末必要读回与清理保留 | 120 s |
-| owner请求上限 | 6000 s |
-| owner内部独立replay保留 | 1200 s |
-| stages / boundary / endpoint / audit科学上限 | 8000 / 600 / 600 / 1800 s |
-| 四组件额外allocation | 345 / 720 / 345 / 345 s |
-| 组件内部清理读回 / process grace | 30 / 15 s |
-| science step / wholejob | 330 / 350 min |
-| 原规则同步周期 | 2700 s |
+|原native最大方向 / 每方向trial|32 / 10|
+|eta / solve tolerance|1 / 2e-9|
+|完整原残差行数|129248|
+|原shape / complete态维数|224 / 226|
+|stage / input nodes|576 / 577|
+|native factor workers / max factor bytes|2 / 2147483648|
+|owner线程|4|
+|全科学绝对预算（含fresh64/QR/编译）|19200 s|
+|末必要读回与清理保留|120 s|
+|owner请求上限|6000 s|
+|owner内部独立replay保留|1200 s|
+|stages / boundary / endpoint / audit科学上限|8000 / 600 / 600 / 1800 s|
+|四组件额外allocation|345 / 720 / 345 / 345 s|
+|组件内部清理读回 / process grace|30 / 15 s|
+|science step / wholejob|330 / 350 min|
+|原规则同步周期|2700 s|
 
 component额外allocation是上限，不承诺在其中编译或科学完成。原父绝对deadline、audit保留、fresh64/prebridge计费、owner动态截短都继续按原函数执行，没有把上表各上限当可相加后重置的预算。进程树超时仍由原受管pid/starttime/组生命周期处理；资源结束与数学拒绝分开。
 

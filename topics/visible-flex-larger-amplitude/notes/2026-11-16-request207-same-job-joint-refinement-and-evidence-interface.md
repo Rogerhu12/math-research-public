@@ -7,18 +7,18 @@
 
 新运行源位于 `topics/visible-flex-larger-amplitude/computations/`：
 
-| 文件 | 字节 | SHA256 |
+|文件|字节|SHA256|
 |---|---:|---|
-| geometry_20261116_request207_owned_roles.py | 17026 | 304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f |
-| geometry_20261116_request207_joint_refinement.py | 44927 | 76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8 |
-| root_20261116_request207_refinement_necessary.py | 33942 | 7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24 |
+|geometry_20261116_request207_owned_roles.py|17026|304eaa41b3b9c0e1eab4e71678720f336cbd1a5e7f47ceb9ef1b6e8d2b0ddc5f|
+|geometry_20261116_request207_joint_refinement.py|44927|76881ec3ad75c7d33ef2ea70cafbf12cf73dcb9273f137187f73a975368f4ea8|
+|root_20261116_request207_refinement_necessary.py|33942|7902848f2aac3abb880ae604aa81f7f87bdd68b7b25f6a39dd0ffa92152dde24|
 
 新入口：
 
-| 位置 | 字节 | SHA256 |
+|位置|字节|SHA256|
 |---|---:|---|
-| notes/current-C-actual202-joint-refinement207-request.json | 21956 | c798f376a63d552c12ff56b51fba8f11ed46bba4d858ec95df2838cfe3575015 |
-| .github/workflows/visible-current-C-actual202-joint-refinement207.yml | 98422 | 37f426a26c97f637fae74cdcf185fb3ef5fc5025114a7b852613f9417673627e |
+|notes/current-C-actual202-joint-refinement207-request.json|21956|c798f376a63d552c12ff56b51fba8f11ed46bba4d858ec95df2838cfe3575015|
+|.github/workflows/visible-current-C-actual202-joint-refinement207.yml|98422|37f426a26c97f637fae74cdcf185fb3ef5fc5025114a7b852613f9417673627e|
 
 工作流基线为正式 request205 的 `visible-current-C-actual202-accurate-ten-closed-geometry205.yml`，95760 B / `726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36`。原子子请求为正式 `notes/current-C-actual202-accurate-ten-closed-geometry205-request.json`，97406 B / `06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4`。不使用目录中的早期205草稿。
 
@@ -46,19 +46,19 @@
 
 原startup记录与原BVP实际deadline均保 `request205-owned-job-science-deadline-v1`：从实际namespace创建时起18900秒science及2700秒读回reserve。原205早期阶段沿原工作流既有计时责任，本件不伪称它们因此获得新的统一硬终止机制。新增角色则全部由同一个原绝对science终点裁剩余量；metadata读回只用原读回终点，不新开时钟。
 
-| 新角色 | 显式最大预算，秒 | 另有限制 |
+|新角色|显式最大预算，秒|另有限制|
 |---|---:|---|
-| R456采样及configure | 900 | 原owner将configure扣同一采样allowance |
-| R456完整450 | 7200 | 原owner及外层均裁实际剩余 |
-| M128 deep | 300 | 真完整128及适用性范围，未付不补 |
-| M128完整far采样 | 12000 | 不是更长job，原linear/point14400/1800按实际available同比裁 |
-| M128完整BVP | 7200 | 保完整原阶段/门 |
-| 每级radial/cuff/shared/metric/reach | 600/120/300/600/600 | 每子阶段原owned过程，外层再裁 |
-| 每级witness / held | 120 / 300 | 独立于metric/reach完成 |
-| 每级R459measurement | 300 | 内外同钟，缺B只本角色未付 |
-| R459compare | 120 | 原已返回结果的真实元数据/区间比较 |
-| 末测量与关闭reserve | 900 | 已在18900内，从普通新science allowance扣除 |
-| 每次child关闭reserve | 30 | 不超过实际原终点；外部中断时限更短 |
+|R456采样及configure|900|原owner将configure扣同一采样allowance|
+|R456完整450|7200|原owner及外层均裁实际剩余|
+|M128 deep|300|真完整128及适用性范围，未付不补|
+|M128完整far采样|12000|不是更长job，原linear/point14400/1800按实际available同比裁|
+|M128完整BVP|7200|保完整原阶段/门|
+|每级radial/cuff/shared/metric/reach|600/120/300/600/600|每子阶段原owned过程，外层再裁|
+|每级witness / held|120 / 300|独立于metric/reach完成|
+|每级R459measurement|300|内外同钟，缺B只本角色未付|
+|R459compare|120|原已返回结果的真实元数据/区间比较|
+|末测量与关闭reserve|900|已在18900内，从普通新science allowance扣除|
+|每次child关闭reserve|30|不超过实际原终点；外部中断时限更短|
 
 各上限不能相加解释为额外运行时长。M采样采用12000的上限，是避免主动设定一个已低于实际197局部完整far耗时的过短上限；没有据此预测M128能完成，也没有假定新M速度。所有现有C、首次BVP、首次闭面、安装、来源读取和规则同步都已经消费同一namespace时间。实际只可能完成0、1或2个新级；每个未起角色及原因完整记录。
 
@@ -138,20 +138,20 @@ R459的early bind异常可以不产result；外层保原exit/stderr、角色未�
 
 原基目录内新增：
 
-| 路径 | 实际用途 |
+|路径|实际用途|
 |---|---|
-| refinement207-request.json | 原新外请求完整字节 |
-| refinement207-rule-owner/ | rules父启动和实际返回 |
-| refinement207-run-owner/ | 实际独占run PID/session/start-time |
-| refinement207-rules/ | 原3b8规则元数据 |
-| request207-entry.stdout.log / stderr.log | 实际新entry完整原流 |
-| refinement207/result.json | 十二角色与原来源的实际编排记录 |
-| refinement207/levelN-solve/ | 真R456或M owner及新CP |
-| refinement207/levelN-geometry/ | 本场5stage输出 |
-| refinement207/levelN-witness/、levelN-held/ | 本场真实witness及独立held |
-| refinement207/levelN-measurement/、comparison/ | 原R459结果和必要summary |
-| refinement207-readback/ | metadata子读者、单attempted/body、原错误 |
-| refinement207-readback-complete.json | 仅实际完整读回且quiet后写 |
+|refinement207-request.json|原新外请求完整字节|
+|refinement207-rule-owner/|rules父启动和实际返回|
+|refinement207-run-owner/|实际独占run PID/session/start-time|
+|refinement207-rules/|原3b8规则元数据|
+|request207-entry.stdout.log / stderr.log|实际新entry完整原流|
+|refinement207/result.json|十二角色与原来源的实际编排记录|
+|refinement207/levelN-solve/|真R456或M owner及新CP|
+|refinement207/levelN-geometry/|本场5stage输出|
+|refinement207/levelN-witness/、levelN-held/|本场真实witness及独立held|
+|refinement207/levelN-measurement/、comparison/|原R459结果和必要summary|
+|refinement207-readback/|metadata子读者、单attempted/body、原错误|
+|refinement207-readback-complete.json|仅实际完整读回且quiet后写|
 
 原205清理正文被搬为新reader `cleanup` 正常CLI，保原C、cut、construction、far、BVP、rules、closed七个实际outcome/marker和原BVP静止；再加新读回outcome、同run/source的新marker、同一摘要身份以及三处新owner最终quiet。只删除该唯一临时namespace。任何缺件、未知scope、读回失败或溢出都明确skip，raw仅留到runner销毁，不冒可跨run续接。
 

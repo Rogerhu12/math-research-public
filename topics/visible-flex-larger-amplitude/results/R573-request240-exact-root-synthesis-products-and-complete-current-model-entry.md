@@ -18,8 +18,8 @@
 
 下表列最终生成器、完整来源计划、完整请求和工作流。证明自身最终 bytes/SHA 由交接 manifest 记录，避免自引用；manifest 仅用于传递，不是新的科学输入。
 
-| 交付件 | 完整 bytes | SHA-256 |
-| --- | --- | --- |
+|交付件|完整 bytes|SHA-256|
+|---|---|---|
 | `root_20261116_live128_synthesis_product_projected_source_views.py` | 38611 | `3bb1084dfb44d675db8f186b138c5fb68ac6da9a1978f25c013e2bc5609f9cf2` |
 | `notes/r573-live128-synthesis-product-projected-model-complete-source-plan.json` | 82812 | `85fdec3e86821a8a6f85828bbf399347fbd7c3d57e97ab2ad1404561945974ed` |
 | `public-live128-root-synthesis-product-projected-model-original-full112-FD-fullDN-request.json` | 97177 | `e4ad6178a06d2cf270f3469c4cbcce4747c8876e7c95c50f829be58c9f6c437a` |
@@ -30,8 +30,8 @@
 
 R572 执行源和两件实际 include 的独立身份如下。两件 include 由公开 Actions 从完整 plan 生成；不把它们假作已在 Git 的公开文件。
 
-| R572 来源 | bytes | SHA-256 |
-| --- | --- | --- |
+|R572 来源|bytes|SHA-256|
+|---|---|---|
 | `root_20261116_exact_root_synthesis_products.hpp` | 2380 | `a715367b67448c85c6ff180ad24f915334f188751df5d3a2adca5ed3535e5f9a` |
 | `root_20261116_exact_root_synthesis_products.py` | 20999 | `cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf` |
 | `notes/R572-exact-root-synthesis-products-complete-source-plan.json` | 14796 | `25e8a39b5c8beaaa0b8b049d79f0e5d278622aa4f62e156fcd50cfceb50f1a64` |
@@ -45,21 +45,21 @@ R572 原 compiler 插口仍是 geometry_20261115_native_persistent128.py，43371
 
 来源集合是可审查的有限明确集合：
 
-| 集合 | public | generated | 总数 |
-| --- | ---: | ---: | ---: |
-| 完整原237 | 357 | 75 | 432 |
-| R572 新 header/adapter | 2 | 0 | 2 |
-| 本条生成器 | 1 | 0 | 1 |
-| 本条十 caller | 0 | 10 | 10 |
-| R572 两 include | 0 | 2 | 2 |
-| 当前完整并集 | 360 | 87 | 447 |
+|集合|public|generated|总数|
+|---|---:|---:|---:|
+|完整原237|357|75|432|
+|R572 新 header/adapter|2|0|2|
+|本条生成器|1|0|1|
+|本条十 caller|0|10|10|
+|R572 两 include|0|2|2|
+|当前完整并集|360|87|447|
 
 原432每个 basename→完整SHA逐值保持，不删除被当前链替代的历史源。原75个生成文件仍由真正祖先生成器在本 job 重建，不从公共 Git fetch一个不存在的生成文件，也不只把计数当递归导入完整性证明。
 
 十个 caller 的每个 baseline、完整 before/after 字面、准确 occurrence count、输出 bytes/SHA 都在本条 plan。总61条文字替换，完整展开364421 B仅在 Actions。逆序替换能恢复每个完整冻结 baseline；这是有限字节计划的声明，不是新增科学测试或原门。client/fullDN 的旧来源更新块完整保留，再追加当前来源，旧 pin 不因新名字而消失。
 
-| 真实角色 | 生成文件 | bytes | SHA-256 | 完整 literal 数 |
-| --- | --- | --- | --- | --- |
+|真实角色|生成文件|bytes|SHA-256|完整 literal 数|
+|---|---|---|---|---|
 | owner | `geometry_20261116_live128_synthesis_product_projected_same_call_owner.py` | 26666 | `2af373696034e49f61e6dcc49707e668ed60d600b5a4f9dbf0d71d85cd24ad17` | 9 |
 | system | `exact_20261116_live128_synthesis_product_projected_current576_system.py` | 29077 | `b196cd850f00bfba64a3bda44f129cc2c290fb73bd5da54db4bdf15da495df14` | 1 |
 | qr | `exact_20261116_live128_synthesis_product_projected_current576_chain_qr.py` | 21858 | `ae98a05e6b68c17b56a966710760fee27ca4a613e3c3396dbe8f75580870cd7f` | 1 |
@@ -76,8 +76,8 @@ R572 原 compiler 插口仍是 geometry_20261115_native_persistent128.py，43371
 
 实际 schema：
 
-| 用途 | 实际 schema |
-| --- | --- |
+|用途|实际 schema|
+|---|---|
 | request | `public-live128-root-synthesis-product-projected-model-original-full112-FD-fullDN-request-v1` |
 | source preparation | `R573-root-synthesis-product-current-owner-projected-model-source-preparation-v1` |
 | source plan | `R573-root-synthesis-product-current-owner-projected-model-complete-source-plan-v1` |
@@ -122,13 +122,13 @@ R572的直接安装拒绝先有 R564/R561/R550/R535 hook的scope；祖先 prepar
 
 五个新增调用点保如下原词、条件与地址：
 
-| 统计 path | 原分支 | 本次真实左操作数 | 本次真实右操作数 |
-| --- | --- | --- | --- |
-| fixed_fallback_P | !fixed_used | momentum[j] | sn[j] |
-| fixed_fallback_Pt | !fixed_used | pt[j+1] | cs[j+1] |
-| L | 原每个mode | L[j+1] | cs[j+1] |
-| evaluation_u_words | u_used | u_words[j] | sn[j] |
-| evaluation_u_fallback | !u_used | (-m*L[j+1]+(m*m-1)*momentum[j]) | sn[j] |
+|统计 path|原分支|本次真实左操作数|本次真实右操作数|
+|---|---|---|---|
+|fixed_fallback_P|!fixed_used|momentum[j]|sn[j]|
+|fixed_fallback_Pt|!fixed_used|pt[j+1]|cs[j+1]|
+|L|原每个mode|L[j+1]|cs[j+1]|
+|evaluation_u_words|u_used|u_words[j]|sn[j]|
+|evaluation_u_fallback|!u_used|(-m*L[j+1]+(m*m-1)*momentum[j])|sn[j]|
 
 最后一行仍先按原括号和原运算次序算完整左表达式，再对其本次结果字与sn[j]调用helper。没有将 \(-mL+(m^2-1)p\) 展开、交换加法，或以理论恒等式代替literal表。Pt的频率因子已在原pt[j+1]中按原式形成，R572不再次归并它。
 
@@ -194,8 +194,8 @@ same_call_complete128_value_components_and_explicit64_linear_model_required
 
 以下八对象逐值与完整237同；表中身份采用普通JSON.stringify紧凑UTF-8（不加LF）仅用于本条元数据核对，实际原请求和大输入各自仍按原完整文件身份恢复。
 
-| 原对象 | 紧凑 UTF-8 JSON bytes | SHA-256 | 与完整237同对象 |
-| --- | --- | --- | --- |
+|原对象|紧凑 UTF-8 JSON bytes|SHA-256|与完整237同对象|
+|---|---|---|---|
 | `original_inputs` | 2406 | `f4f19b6929cee42f694e2539b5bcd8f91b44db57f1081dc207cb09d26fb4edb7` | true |
 | `actual63` | 567 | `917036e46adcf1bd6bbad0a140875bf13cab53c9b45bb1efb46f7e11ca0e43cb` | true |
 | `actual91_artifact` | 406 | `86e1820e3c8c575f010427737e8456d0225601784929f0cd79451c28dcf62d58` | true |
@@ -218,21 +218,21 @@ lanes仍唯一 live128-original-full112，没有换连续C/十参数/闭面目�
 
 原资源如下，均直接保在请求的runtime/live_call_resources/resources对象：
 
-| 项目 | 原值 |
-| --- | ---: |
-| job timeout | 350 min |
-| science step与总科学钟 | 320 min / 19200 s |
-| reader/cleanup reserve | 120 s |
-| owner cap / fresh replay reserve | 6000 s / 1200 s |
-| stage / boundary / endpoint / audit cap | 8000 / 600 / 600 / 1800 s |
-| owner threads | 4 |
-| 启动最小free | 68719476736 B |
-| 科学资源stop free | 2147483648 B |
-| 原outer iterations | 8 |
-| 原推导最大uncached call数 | 18 |
-| node heap / jac workers | 6144 MiB / 2 |
-| max_nodes / material / physical angles | 1200 / 4096 / 4096 |
-| 原extension_step / taper_fraction | 0.005 / 0.4 |
+|项目|原值|
+|---|---:|
+|job timeout|350 min|
+|science step与总科学钟|320 min / 19200 s|
+|reader/cleanup reserve|120 s|
+|owner cap / fresh replay reserve|6000 s / 1200 s|
+|stage / boundary / endpoint / audit cap|8000 / 600 / 600 / 1800 s|
+|owner threads|4|
+|启动最小free|68719476736 B|
+|科学资源stop free|2147483648 B|
+|原outer iterations|8|
+|原推导最大uncached call数|18|
+|node heap / jac workers|6144 MiB / 2|
+|max_nodes / material / physical angles|1200 / 4096 / 4096|
+|原extension_step / taper_fraction|0.005 / 0.4|
 
 原depth576、nodes577、tail112、spacing2、224state/方向、226local含双mean及338×112全部保。原native exact workers2、最大factor2147483648B与native_eta="1"保。
 

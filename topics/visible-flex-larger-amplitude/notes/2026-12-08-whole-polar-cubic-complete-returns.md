@@ -42,45 +42,45 @@ The source graph was recovered after the runtime replacement from its immutable 
 
 All names in the following tables are relative to computations/reverse_6b811939. These are pure algorithms, fixed independent inputs and source identities; no generated mesh or fitted numerical array is committed. The note preserves the entire preceding receipt, including failed and nonconverged original checks. Root's independent reruns cover exactly the three complete budgets identified above.
 
-| New source | Bytes | Git blob |
+|New source|Bytes|Git blob|
 |---|---:|---|
-| c2_tangent_cubic_corrected.js | 2221 | 98fff56a0e732ef61a0af159acee3ce4defa985b |
-| c2_tangent_cubic_branch.js | 1897 | cec697e031f1cc94f43792c2e04aa4520303ee10 |
-| c2_tangent_whole_cubic.js | 3692 | 6a4c8e1f44696690eb8bf35995e070bd72b3aa99 |
-| c2_tangent_meridian.js | 1308 | b38dae67d122e3627df2e592ac21b0dbfc652d55 |
-| c2_tangent_second_transfer.js | 2488 | 1ebf51378c067cd3ae22a515ea77c900a10d89bd |
-| c2_tangent_robin.js | 2486 | 94735a9e8619013bde2a4322524ceac0f66beaef |
-| c2_cap_tangent_field.js | 7469 | d39fd8b9ef30381ab116ab2621c3df495d6b6ca3 |
-| c2_cap_tangent_common_rings.js | 7395 | 3ecdb33c701acdba2e546fb963104bb4bd092a65 |
-| c2_exact_caps_r1436_clock_fit.js | 6550 | 8dcf521eda7aea5c90664231b5852cd38cd32a40 |
-| c2_exact_caps_r1436_clock_jets.js | 2459 | 5a32ba57f5f103a77f4c4ea716d577d68fde782d |
-| c2_exact_caps_r1436_arc_world.js | 5880 | 5ceff44e764de488a6c479a29a32545205c8927a |
-| c2_exact_caps_r1436_unit_bridge.js | 4855 | 41746e78cb366811522985a0d9e9be5e850b48df |
-| c2_exact_caps_r1436_axis_movie.js | 4205 | 76157b29e0b171a58ffb07eb018371e8dd4727ea |
-| c2_exact_caps_r1436_meridians.js | 4145 | c05a1eee6cf7827402f3301bfc1e62b72341da25 |
-| c2_exact_caps_r1436_donor.js | 1987 | 3f47a390ee96e97407a7fe3060b5b9349e2c2679 |
-| minkowski_fermi.js | 4039 | 3085ebaac06feec740e35141e21a91a2abad5b40 |
-| centered_minkowski_cap.js | 3545 | 8605a80011b57b2a30a4bee4b47b2dff6df42954 |
-| common_minkowski_metric.js | 2123 | 65af7c67b4581aff57a1a1ab0704b7561557a353 |
-| c2_tangent_physical_return.js | 2923 | ef221092ef64a58f5d66fa401d12c426fd09ddff |
-| c2_cap_tangent_fermi.js | 4526 | 87e7860739525a6afb7ed7fa82b3c54a2b59339b |
-| c2_cap_tangent_front_audit.js | 2904 | 4e438a2504f33265940e7eece4ea78ffb3874722 |
-| c2_tangent_cubic_cost.js | 1800 | f77ba6f6a7820111d77c7f87b6056e210e04f5b1 |
-| c2_tangent_real_cap_return.js | 2181 | 7387e4fdec7b1c55170eca664e1dbf666b342bf3 |
-| c2_tangent_real_positive_cap.js | 3993 | b4f4c15926fbcb91a7dbc85531c73eb599a82197 |
+|c2_tangent_cubic_corrected.js|2221|98fff56a0e732ef61a0af159acee3ce4defa985b|
+|c2_tangent_cubic_branch.js|1897|cec697e031f1cc94f43792c2e04aa4520303ee10|
+|c2_tangent_whole_cubic.js|3692|6a4c8e1f44696690eb8bf35995e070bd72b3aa99|
+|c2_tangent_meridian.js|1308|b38dae67d122e3627df2e592ac21b0dbfc652d55|
+|c2_tangent_second_transfer.js|2488|1ebf51378c067cd3ae22a515ea77c900a10d89bd|
+|c2_tangent_robin.js|2486|94735a9e8619013bde2a4322524ceac0f66beaef|
+|c2_cap_tangent_field.js|7469|d39fd8b9ef30381ab116ab2621c3df495d6b6ca3|
+|c2_cap_tangent_common_rings.js|7395|3ecdb33c701acdba2e546fb963104bb4bd092a65|
+|c2_exact_caps_r1436_clock_fit.js|6550|8dcf521eda7aea5c90664231b5852cd38cd32a40|
+|c2_exact_caps_r1436_clock_jets.js|2459|5a32ba57f5f103a77f4c4ea716d577d68fde782d|
+|c2_exact_caps_r1436_arc_world.js|5880|5ceff44e764de488a6c479a29a32545205c8927a|
+|c2_exact_caps_r1436_unit_bridge.js|4855|41746e78cb366811522985a0d9e9be5e850b48df|
+|c2_exact_caps_r1436_axis_movie.js|4205|76157b29e0b171a58ffb07eb018371e8dd4727ea|
+|c2_exact_caps_r1436_meridians.js|4145|c05a1eee6cf7827402f3301bfc1e62b72341da25|
+|c2_exact_caps_r1436_donor.js|1987|3f47a390ee96e97407a7fe3060b5b9349e2c2679|
+|minkowski_fermi.js|4039|3085ebaac06feec740e35141e21a91a2abad5b40|
+|centered_minkowski_cap.js|3545|8605a80011b57b2a30a4bee4b47b2dff6df42954|
+|common_minkowski_metric.js|2123|65af7c67b4581aff57a1a1ab0704b7561557a353|
+|c2_tangent_physical_return.js|2923|ef221092ef64a58f5d66fa401d12c426fd09ddff|
+|c2_cap_tangent_fermi.js|4526|87e7860739525a6afb7ed7fa82b3c54a2b59339b|
+|c2_cap_tangent_front_audit.js|2904|4e438a2504f33265940e7eece4ea78ffb3874722|
+|c2_tangent_cubic_cost.js|1800|f77ba6f6a7820111d77c7f87b6056e210e04f5b1|
+|c2_tangent_real_cap_return.js|2181|7387e4fdec7b1c55170eca664e1dbf666b342bf3|
+|c2_tangent_real_positive_cap.js|3993|b4f4c15926fbcb91a7dbc85531c73eb599a82197|
 
-| Existing main parent | Bytes | Git blob |
+|Existing main parent|Bytes|Git blob|
 |---|---:|---|
-| c2_polarized_full_kernel.js | 4766 | 6f0e0dc7b4c624406ae1c4b09de80beda2a94438 |
-| c2_polarized_linear.js | 5365 | 777b2f4f88085e0e5b65d4171ce4013c6ab8bc3f |
-| c2_polarized_signed_axis.js | 5852 | ba63f2c88f5bc7879a224a5dac0e72863be39bb0 |
-| c3_active_cold.js | 2822 | d8a0738f5aaef8a458e1aa08f07d273e033d2134 |
-| c3_active.js | 11105 | bff5283fb44555e6b54cc9dbe0ef9f27e67e8767 |
-| quadfast.js | 3767 | 45ef688b28014ad2d2b8d484c2b5676602a803f1 |
-| quadcheck.js | 3246 | fca47a4a0b9cafcedbe35f425eba1bc361105a5e |
-| c3_transfer.js | 4099 | 4009f0c01b76eb5266c43386dd7d099ec5983952 |
-| r389_cap_tangent.js | 9466 | 80128e99cedd93f604fdf86e5c69ccd5ab56b903 |
-| r389_receiver_core.js | 2742 | 355ca08255b835eff922e124cfc0f035774772ef |
-| circle_front/explicit_flexible_cap.js | 3548 | c5fb0a0fb7fa089783117d55f21fb9fd248020dc |
+|c2_polarized_full_kernel.js|4766|6f0e0dc7b4c624406ae1c4b09de80beda2a94438|
+|c2_polarized_linear.js|5365|777b2f4f88085e0e5b65d4171ce4013c6ab8bc3f|
+|c2_polarized_signed_axis.js|5852|ba63f2c88f5bc7879a224a5dac0e72863be39bb0|
+|c3_active_cold.js|2822|d8a0738f5aaef8a458e1aa08f07d273e033d2134|
+|c3_active.js|11105|bff5283fb44555e6b54cc9dbe0ef9f27e67e8767|
+|quadfast.js|3767|45ef688b28014ad2d2b8d484c2b5676602a803f1|
+|quadcheck.js|3246|fca47a4a0b9cafcedbe35f425eba1bc361105a5e|
+|c3_transfer.js|4099|4009f0c01b76eb5266c43386dd7d099ec5983952|
+|r389_cap_tangent.js|9466|80128e99cedd93f604fdf86e5c69ccd5ab56b903|
+|r389_receiver_core.js|2742|355ca08255b835eff922e124cfc0f035774772ef|
+|circle_front/explicit_flexible_cap.js|3548|c5fb0a0fb7fa089783117d55f21fb9fd248020dc|
 
 Whole source packets retaining the other original branches are0df4aae4369981458235fe7f2a0da2442afcc62b(56668B),d38f749c59ad4c537654434b374094a19f1e4177(68998B),5b0eef3a61d88c292b146d200d50994e9103df1e(43728B),38c0cd10dec39cd24abd8d300b906d59fac67c1a(67039B),178cf32c34c675da209fd007404f59cb396a8d6c(39232B). Every broader source/budget responsibility in those receipts remains; publishing this closed dependency graph retires none of them. The later whole-disk changes in6cc2a00cccba059e6d3a1e3c1481c9822e77b1fd and7770bbe738ac0cf3b9857ba9dd183c0c3d5a0cf2 are different inputs under continuing review.

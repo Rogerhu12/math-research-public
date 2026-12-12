@@ -17,22 +17,22 @@
 
 公开源仍是普通小文本，每件小于100000字节。只有以下两个完整source view在本次Actions原computations目录中产生；它们不另作为Git文件发布。
 
-| 文件 | 字节 | SHA256 |
-| --- | ---: | --- |
-| root_20261116_thirty_nine_necessary_contexts.py | 20813 | 689517df7b70b839112f9ba9ab7daf8d6144decd72c89215a22c35ab9c5f8b7c |
-| root_20261116_thirty_nine_context_source_views.py | 8157 | b9887b2549772546380f55e1d85209f00dc373d8f03bca767d7df759003c12fd |
-| request213-necessary-context-source-plan.json | 5652 | 5cd405f3a8ef58bc27019fadd8036d7f293a76fbea1ddd31e095ed652637cf85 |
-| public-thirty-nine-context-model-recipe.json | 40583 | f2176b25a75166d99101c8b41672100a22562fc669e7919669da5a553351473f |
-| public-thirty-nine-context-batch-request.json | 22988 | bb4005b4d7e314f0c3de466e10ffb7b7c43a32140750fea3970992af0ff26729 |
-| visible-larger-public-thirty-nine-context-batches.yml | 19127 | c0543ec810a1982b8c1fe3a5fb19195b7de6285b64426aac5b71a24889967767 |
-| R479-complete39-fixed-semantic-context-readback.md | 16363 | 31a25a19695f76e40c3b015ecd8755caeb96ed6b74fab6768404c370f86788fe |
+|文件|字节|SHA256|
+|---|---:|---|
+|root_20261116_thirty_nine_necessary_contexts.py|20813|689517df7b70b839112f9ba9ab7daf8d6144decd72c89215a22c35ab9c5f8b7c|
+|root_20261116_thirty_nine_context_source_views.py|8157|b9887b2549772546380f55e1d85209f00dc373d8f03bca767d7df759003c12fd|
+|request213-necessary-context-source-plan.json|5652|5cd405f3a8ef58bc27019fadd8036d7f293a76fbea1ddd31e095ed652637cf85|
+|public-thirty-nine-context-model-recipe.json|40583|f2176b25a75166d99101c8b41672100a22562fc669e7919669da5a553351473f|
+|public-thirty-nine-context-batch-request.json|22988|bb4005b4d7e314f0c3de466e10ffb7b7c43a32140750fea3970992af0ff26729|
+|visible-larger-public-thirty-nine-context-batches.yml|19127|c0543ec810a1982b8c1fe3a5fb19195b7de6285b64426aac5b71a24889967767|
+|R479-complete39-fixed-semantic-context-readback.md|16363|31a25a19695f76e40c3b015ecd8755caeb96ed6b74fab6768404c370f86788fe|
 
 两份生成件是：
 
-| 实际Actions生成件 | 字节 | SHA256 |
-| --- | ---: | --- |
-| root_20261116_thirty_nine_context_chain_readout.py | 75610 | 3160c22d42abb1103ba1f1d3d71b172fbfe6d09cd938ecb7fac1bc5032ae11b5 |
-| geometry_20261116_thirty_nine_context_batches.py | 29658 | 3c2cdcd9cfa0d756413afb9b5b67edb81a81db3d1f69f4836f08be3c0e401ba3 |
+|实际Actions生成件|字节|SHA256|
+|---|---:|---|
+|root_20261116_thirty_nine_context_chain_readout.py|75610|3160c22d42abb1103ba1f1d3d71b172fbfe6d09cd938ecb7fac1bc5032ae11b5|
+|geometry_20261116_thirty_nine_context_batches.py|29658|3c2cdcd9cfa0d756413afb9b5b67edb81a81db3d1f69f4836f08be3c0e401ba3|
 
 formatter和生成器是新增正常源码。source plan只是明确旧字面、替换次数、原源/完整生成源身份，不是科学payload或大JSON编码。plan有两个views：helper15项字面替换、worker12项字面替换。
 
@@ -102,16 +102,16 @@ source-generation成功后还可能遇到原source/schema/规则绑定错误；�
 
 ## 5. 当前schema、文件名和帧
 
-| 角色 | 实际声明 |
-| --- | --- |
-| 外层request | thirty_nine-real-pair-context-continuation-request-v1；request=213 |
-| model/source recipe | actual98-thirty-nine-model-and-FD-context-recipe-v1；request=213 |
-| 生成器 | request213-original206-explicit-necessary-source-views-v1 |
-| source plan | request213-original206-necessary-context-source-plan-v1 |
-| 实际worker | thirty_nine-real-pair-context-batches-v1 |
-| 实际helper | actual98-thirty-nine-context-necessary-source-and-scalar-support-v1 |
-| formatter | R479-complete39-fixed-semantic-context-composition-v1 |
-| 最终单份必要文档 | request213-one-necessary-whole-chain-contexts-v1 |
+|角色|实际声明|
+|---|---|
+|外层request|thirty_nine-real-pair-context-continuation-request-v1；request=213|
+|model/source recipe|actual98-thirty-nine-model-and-FD-context-recipe-v1；request=213|
+|生成器|request213-original206-explicit-necessary-source-views-v1|
+|source plan|request213-original206-necessary-context-source-plan-v1|
+|实际worker|thirty_nine-real-pair-context-batches-v1|
+|实际helper|actual98-thirty-nine-context-necessary-source-and-scalar-support-v1|
+|formatter|R479-complete39-fixed-semantic-context-composition-v1|
+|最终单份必要文档|request213-one-necessary-whole-chain-contexts-v1|
 
 当前request文件是public-thirty-nine-context-batch-request.json，当前recipe是public-thirty-nine-context-model-recipe.json。原owner验证函数现在真实读取这份request以及新worker/helper完整SHA，不沿用旧206当前文件名。
 
@@ -165,23 +165,23 @@ python -u geometry_20261116_thirty_nine_context_batches.py
 
 原预算和方法：
 
-| 项目 | 当前实际值/范围 |
-| --- | --- |
-| 最大model/FD pairs | 8；不保证全部完成 |
-| chain budget | 10500秒；恢复输入和公开source后开始的原批间钟 |
-| 单原model | 1次原iteration；1200秒 |
-| condensed | 600秒 |
-| trial/recovery reserve | 90/30秒 |
-| 原线搜索上限 | 17档 |
-| damping | 270 |
-| LSMR/projection/dual sweeps | 原200/200/200 |
-| 最大working rows | 原512 |
-| 角数/J workers | 原4096/2 |
-| 线程环境 | 原BLAS/OMP/MKL/NumExpr均1 |
-| 科学step | 原175分钟，覆盖恢复和FD调用 |
-| 整job | 原195分钟 |
-| always必要读回step | 原10分钟 |
-| Python/NumPy/SciPy | 原3.12.14/2.3.5/1.17.0 |
+|项目|当前实际值/范围|
+|---|---|
+|最大model/FD pairs|8；不保证全部完成|
+|chain budget|10500秒；恢复输入和公开source后开始的原批间钟|
+|单原model|1次原iteration；1200秒|
+|condensed|600秒|
+|trial/recovery reserve|90/30秒|
+|原线搜索上限|17档|
+|damping|270|
+|LSMR/projection/dual sweeps|原200/200/200|
+|最大working rows|原512|
+|角数/J workers|原4096/2|
+|线程环境|原BLAS/OMP/MKL/NumExpr均1|
+|科学step|原175分钟，覆盖恢复和FD调用|
+|整job|原195分钟|
+|always必要读回step|原10分钟|
+|Python/NumPy/SciPy|原3.12.14/2.3.5/1.17.0|
 
 原8批过程中，下一批仍只能消费本job上一原model真实产出的pair，并在原freshFD完整返回且原implementation_check_passed、prepared SHA、complete_current_warm_boundary_FD_actually_recomputed条件满足后使用。
 

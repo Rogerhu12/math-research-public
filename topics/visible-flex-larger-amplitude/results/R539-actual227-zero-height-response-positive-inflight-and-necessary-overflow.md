@@ -10,10 +10,10 @@
 
 官方 [run 43860144962](https://github.com/Rogerhu12/math-research-public/actions/runs/43860144962) 是 `workflow_dispatch`、attempt 1、main，实际 source/head 都是 `5b5dd03b0d69c8a059282b963b7192679fd43f67`。workflow id 为 `420058779`，文件为 `.github/workflows/visible-larger-public-complete576-parallel-cellflow-full112.yml`。官方 `created_at` 与 `run_started_at` 都是 **11:42:44Z**，`updated_at` 是 **16:44:10Z**；终态 `completed/failure`。本次以官方字段为准，不把先前行政 POST 的客户端接收时刻当作科学起点。
 
-| 对象 | 实际身份 | 终态与范围 |
-| --- | --- | --- |
-| compute job | [133274517805](https://github.com/Rogerhu12/math-research-public/actions/runs/43860144962/job/133274517805) | failure；科学步骤 12 返回 124，必要读回步骤 13 返回 70 |
-| report job | [133451649161](https://github.com/Rogerhu12/math-research-public/actions/runs/43860144962/job/133451649161) | success；逐字输出那一份 1494 B 不完整必要 frame |
+|对象|实际身份|终态与范围|
+|---|---|---|
+|compute job|[133274517805](https://github.com/Rogerhu12/math-research-public/actions/runs/43860144962/job/133274517805)|failure；科学步骤 12 返回 124，必要读回步骤 13 返回 70|
+|report job|[133451649161](https://github.com/Rogerhu12/math-research-public/actions/runs/43860144962/job/133451649161)|success；逐字输出那一份 1494 B 不完整必要 frame|
 | 外层 request227 | `public-complete576-parallel-cellflow-full112-request.json` | 19994 B / `56c985a5513e9c403fb9a31f03e1a5982267684293e4b925c181d1f8d5246504` |
 | 不变的内部 request224 | `public-six-control-input-support-contracted-trace-r273-request.json` | 88551 B / `6aa2f23f2e92f326ea2bf17b58f084c28580f5a44420c8cf47816597e9e5b980` |
 | 内部原配方 | `actual119-batch3-input-support-contracted-trace224-lambda0p001-recipe.json` | 21539 B / `0c9fa04642835dd37f9da5aeb03a35abae4be4e75283c3e2203a73dcec6544ea` |
@@ -22,8 +22,8 @@
 
 16:45:15 UTC 的官方 jobs 元数据确认上述终态后，指定读者各取两 job 日志一次，随后只分段读取自身缓存，直到两份全文都已读完。没有取运行中日志，也没有为本文再请求任一日志。连接器返回的是解码后的日志文本；对该文本重新 UTF-8 编码所得身份如下，**不冒称 HTTP 原始压缩响应字节**：
 
-| 连接器解码文本 | UTF-8 字节 | SHA-256 |
-| --- | ---: | --- |
+|连接器解码文本|UTF-8 字节|SHA-256|
+|---|---:|---|
 | compute 全文 | 208291 | `df0acdc1fb2341a845f29a86cb17239d074e6edd630d091bae8a6feaf6fce97e` |
 | report 全文 | 9833 | `f7f1784b5767469466e5c0ba33e92fdfef591530a7951a6c0f4917fe2c9b0a5a` |
 
@@ -50,8 +50,8 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 四个公共执行源仍为 R531 的原字节：
 
-| 来源 | 字节 | SHA-256 |
-| --- | ---: | --- |
+|来源|字节|SHA-256|
+|---|---:|---|
 | `geometry_20261116_complete576_parallel_cellflow.mjs` | 21284 | `9434c8f003b19745446fbc798f12efc464719474bad3385553cff3368be225aa` |
 | `geometry_20261116_complete576_cellflow_pool.mjs` | 29074 | `ab6dff37f021cee82ace600ebc1e48ce32285f41a7a1f18b6f891aecff86369c` |
 | `root_20261116_parallel_cellflow_necessary.py` | 20373 | `da99e600bbfb4fd557890dae335c59135a00f2ad179b8050b9f5018cf0080c95` |
@@ -59,8 +59,8 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 八个实际派生来源在原 source receipt、launch 和 cleanup 事件中都保持同一身份：
 
-| 实际文件 | 字节 | SHA-256 |
-| --- | ---: | --- |
+|实际文件|字节|SHA-256|
+|---|---:|---|
 | `exact_20261116_parallel_input_support_contracted_trace_r273_current576_system.py` | 29888 | `1b51c672277ab1e0919bb00392bfc2634e36e7e64caa58b43d62d6781ca3385a` |
 | `exact_20261116_parallel_input_support_contracted_trace_r273_current576_chain_qr.py` | 22153 | `9b20fab094c12c471f8c61a968a0dde0249ee1a1e71c30cdd2bb88a46bfc1b42` |
 | `geometry_20261116_parallel_input_support_contracted_trace_r273_tail_client_hook.mjs` | 60059 | `6911a4b3224dc5b726d435f3b44e4127c05e8d8a15f6cdaccaf8872c932234ba` |
@@ -78,8 +78,8 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 11:43:38.7188878Z 的输入恢复事件绑定固定历史 commit `8bd267107cc8710d371f3b62c02986655ac965b0` 下的四个数学输入与两个 native geometry 输入：
 
-| 题内原路径 | 字节 | SHA-256 | Git blob |
-| --- | ---: | --- | --- |
+|题内原路径|字节|SHA-256|Git blob|
+|---|---:|---|---|
 | `notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz` | 2614352 | `b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff` | `6a9dfda743c464af6ae1190208e7157fa66df30f` |
 | `notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz` | 4220043 | `0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714` | `d3aadef529d767c8facc26c399f458e903014512` |
 | `notes/public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz` | 6815 | `e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51` | `5b7093c4f088c738e1d074fcea851f631782ee31` |
@@ -113,18 +113,18 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 11:44:19.4956221Z 的 `request224_height_path_request_started` 是 native call 1：
 
-| 字段 | 原值 |
-| --- | --- |
-| request_index / native_call | 1 / 1 |
-| proposed_s / previous_converged_s / proposed_increment | 0.0 / null / 0.0 |
+|字段|原值|
+|---|---|
+|request_index / native_call|1 / 1|
+|proposed_s / previous_converged_s / proposed_increment|0.0 / null / 0.0|
 | H 形状 / dtype / order | [112] / `<f8` / C |
 | H 字节 / SHA-256 | 896 / `d54f02b97ed5bc2a642756268b41d4b8f7a077e73224e1580d22436834a14db5` |
-| negative_zero_columns | [] |
-| requested_jacobian / requested_audit | false / false |
-| exact_H_star_copy / zero_request | false / true |
-| original_client_calls_before | 0 |
-| remaining_wall_clock_seconds | 17979.775758082 |
-| 起始 response_observed / accepted / original_full_DN_accepted | false / false / false |
+|negative_zero_columns|[]|
+|requested_jacobian / requested_audit|false / false|
+|exact_H_star_copy / zero_request|false / true|
+|original_client_calls_before|0|
+|remaining_wall_clock_seconds|17979.775758082|
+|起始 response_observed / accepted / original_full_DN_accepted|false / false / false|
 
 11:47:21.7389172Z 的 returned 事件确认该调用实际完成。它的 `phase=original-native-converged`、`accepted=true`、`response_observed=true`、`original_client_calls_after=1`。这里的 accepted 仅是原 height path 对这次 native response 的接受，原字段 `original_full_DN_accepted=false` 没有改变。
 
@@ -142,8 +142,8 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 本次保存但未在必要 frame 展开的大对象身份为：
 
-| 对象 | 字节 | SHA-256 |
-| --- | ---: | --- |
+|对象|字节|SHA-256|
+|---|---:|---|
 | `full-DN/true-tail_0001.json.gz` | 10238 | `c132fa0bb99fe0c27cfed260c70935d354d92704da411ac8d05bd73efc5ab85d` |
 | `height-path/request-001-trace.jsonl` | 1400 | `603b53fc3e1a5cdd1d1c3245eac56ae3872d5516ba81bdc2fbac73bc4b6b0f41` |
 | 原 source 对象 canonical JSON | 16623 | `19977370b5df3e642ec6a193ee7422fc340d36d68d8307eb2906a523bd30a317` |
@@ -151,22 +151,22 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 这里确实返回了该调用的全部六条 trace 事件、零条 trial 与 `original_trial_slice=null`；不是通过另取 raw 获得：
 
-| 原 trace 时间 UTC | 事件 | 原返回内容 |
-| --- | --- | --- |
-| 11:44:19.496 | request | call 1，jacobian=false，audit=false |
+|原 trace 时间 UTC|事件|原返回内容|
+|---|---|---|
+|11:44:19.496|request|call 1，jacobian=false，audit=false|
 | 11:44:19.501 | original_r273_current576_request_context | request.json 3405 B / `8137d77d2abebc417dfa8f1923c35f8812b848eb145aa9bb6c63fd94530e0d6b`；cold initialization、live predictor、fallback 保留；worker_last_not_assigned=true，seed_assigned=false |
-| 11:44:19.521 | compact_storage_gc_before_solve | 真实同 call 的 GC 前后字段，详下表 |
-| 11:47:15.357 | iteration | iteration=0，elapsed_ms=175861，norm=0，minA=1，minD=1 |
-| 11:47:21.710 | tangent_predictor_ready | maxChartCondition=385639393697279100000 |
-| 11:47:21.713 | response | elapsed_ms=182216，converged=true，residual=0，maxChartCondition=0 |
+|11:44:19.521|compact_storage_gc_before_solve|真实同 call 的 GC 前后字段，详下表|
+|11:47:15.357|iteration|iteration=0，elapsed_ms=175861，norm=0，minA=1，minD=1|
+|11:47:21.710|tangent_predictor_ready|maxChartCondition=385639393697279100000|
+|11:47:21.713|response|elapsed_ms=182216，converged=true，residual=0，maxChartCondition=0|
 
-| GC 字段 | before | after |
-| --- | ---: | ---: |
-| rss | 588046336 | 587800576 |
-| heapTotal | 116187136 | 105439232 |
-| heapUsed | 109387976 | 79843504 |
-| external | 258212725 | 258212725 |
-| arrayBuffers | 255829746 | 254203921 |
+|GC 字段|before|after|
+|---|---:|---:|
+|rss|588046336|587800576|
+|heapTotal|116187136|105439232|
+|heapUsed|109387976|79843504|
+|external|258212725|258212725|
+|arrayBuffers|255829746|254203921|
 
 原 `existing_failure_context` 在本次成功零高 response 后仍按其来源返回：iteration count 1、trial count 0、warm events []、located trial failures []、`cold_first_complete_withJ_evaluate_did_not_return_by_pinned_source=false`；原 outer failure 不提供 stage radius/angle/D/S/A 的标志为 true；原 target fill 没有 DSA throw 的来源限定为 true。它还明确 `only_original_core_correction_call_replaced=true`、`separate_finite_trace_tangent_and_noJ_matched_withJ_flow=true`、原 root primal 算术/决策保留、原 local implicit product J 已由该独立 finite-trace 接口替换、observer 不改原 trial 决策、`original_evaluate_and_ten_trial_bodies_retained=false`、`actual_R531_withJ_stage_dispatch_and_original_n_reduction=true`、`original_ten_trial_body_retained=true`、`floating_point_cause_or_global_resolution_limit_claimed=false`。这些字段的真假有各自源级范围，不把历史名字解释成新增数学结论。
 
@@ -176,31 +176,31 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 11:47:21.7401752Z 返回了 native call 2 的 started 事件，原值全部如下：
 
-| 字段 | 原值 |
-| --- | --- |
-| request_index / native_call / phase | 2 / 2 / request-in-flight |
-| proposed_s / previous_converged_s / proposed_increment | 0.015625 / 0.0 / 0.015625 |
+|字段|原值|
+|---|---|
+|request_index / native_call / phase|2 / 2 / request-in-flight|
+|proposed_s / previous_converged_s / proposed_increment|0.015625 / 0.0 / 0.015625|
 | H 形状 / dtype / order / 字节 | [112] / `<f8` / C / 896 |
 | H SHA-256 | `fb6da818e40bcdaa0bc57ceb9a86d5ae2845132054389a2eac73ea866283a032` |
-| negative_zero_columns | [] |
-| requested_jacobian / requested_audit | false / false |
-| exact_H_star_copy / zero_request | false / false |
-| original_client_calls_before | 1 |
-| remaining_wall_clock_seconds | 17797.533166877998 |
-| accepted / response_observed / original_full_DN_accepted | false / false / false |
+|negative_zero_columns|[]|
+|requested_jacobian / requested_audit|false / false|
+|exact_H_star_copy / zero_request|false / false|
+|original_client_calls_before|1|
+|remaining_wall_clock_seconds|17797.533166877998|
+|accepted / response_observed / original_full_DN_accepted|false / false / false|
 
 在两份实际返回日志中，没有第二次 `request224_height_path_request_returned`。这里的 started 行标志是当时状态；本文不把它当成整个未返 summary 的终态统计。本次没有取回正高 residual、各 iteration/J 次数、trial 表、每 worker 最后 cell、当前 max/min 或某个数值 exception。没有证据把第二次在途调用归因为 D/S/A 失败、NaN、源错、内存越界、线搜索拒绝或特定 worker。
 
 16:43:59.7641074Z 的实际 process-return 事件为：
 
-| 字段 | 原值 |
-| --- | --- |
-| phase | wall-clock-budget-partial |
-| returncode | 124 |
-| budget_exhausted | true |
-| external_signal | null |
+|字段|原值|
+|---|---|
+|phase|wall-clock-budget-partial|
+|returncode|124|
+|budget_exhausted|true|
+|external_signal|null|
 | process_status_sha256 | `cf13278b6a702edea020ea61c456be507a3014189bb28ac0063f0f8647358309` |
-| scientific_acceptance_not_inferred_from_process_status | true |
+|scientific_acceptance_not_inferred_from_process_status|true|
 
 1494 B frame 进一步真实返回 `scientific_wall_clock_seconds=18000`、`scientific_child_returncode=-15`、`wrapper_returncode=124`、`elapsed_seconds=18000.49249517`、`owned_group_quiescent_after_return=true`。科学 shell 随后明确 exit 124。这里是已有原科学钟耗尽的资源停止，不能改称完整原数学门失败，也不能用 124 普遍替代所有 run 的原因。
 
@@ -215,8 +215,8 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 完整返回的七次实际规则同步为：
 
-| round | 事件 UTC | origin_main_read | published_commit |
-| --- | --- | --- | --- |
+|round|事件 UTC|origin_main_read|published_commit|
+|---|---|---|---|
 | 0 | 2026-11-16T11:43:59.1089215Z | `dc326ad44f71296d4a069648030c25f4256ceabf` | `82bab15dbf13f167cd1347cddf68b689ecc24403` |
 | 1 | 2026-11-16T12:29:02.3351277Z | `ef81c2183582bb82f6cf50c8fdbaa71df306a082` | `cf83d456d8a828b405190f73bb28e0f871e8ecc0` |
 | 2 | 2026-11-16T13:14:05.6055189Z | `0482c61d2596a709b7aed3e08de698df66b4d603` | `7923ab9aacaae8546076bb8cb7f4c7aca4b22eb0` |
@@ -235,8 +235,8 @@ compute 日志内大量文字是 runner 打印的 shell/Python 源码。本文�
 
 compute 的唯一 frame 是 `BEGIN_R531_PARALLEL_COMPLETE576_NECESSARY_SUMMARY` 到相应 END，实际打印时刻 16:44:00.8823528Z–16:44:00.8837795Z。report 逐字转发同一个 body。作者仅对这两份已缓存文本作 frame 提取与 UTF-8 哈希，二者 **逐字相同**：
 
-| 对象 | 字节（不含最终 LF） | SHA-256 | 实际可读性 |
-| --- | ---: | --- | --- |
+|对象|字节（不含最终 LF）|SHA-256|实际可读性|
+|---|---:|---|---|
 | 全必要投影 | 211682 | `d7dc116ca43fc0a6f121939db00eae3ebb756ee3cc1060d5f43aea65eafe8fa2` | 只有身份返回，完整正文未返 |
 | 唯一 fallback frame | 1494 | `825c1edaea948489859fc9692ddb1669ac51d4fc42ec6e0ac0a9fcc682fccb7b` | compute/report 全文返回且逐字相同 |
 

@@ -19,24 +19,24 @@ $|\partial_s(RF_{0,v})-\partial_v(RF_{0,s})|/\sqrt{\det g_0}$。秩低于1e−12
 
 R765常比2+2轨在中央K>17.2，已严格排除课题厚度；它仍作为原第四个全域对照执行一次，**不进入两组精化赢家**。已证明低峰强位移的是bounded2+3/.78支：中央K<8.84、held>.705；全卷过渡/帽领/全法管仍未付。其他参数的表现由各自真实结果判断。R761 tube初猜的完整厚度证明只适用于未修正的R761场。
 
-| 七个原设计 | 组 | 帽机制 | 转角幅 | rise/fall | 内缩 |
-| --- | --- | --- | ---: | --- | --- |
-| ratio-bounded-78-cut23 | ratio | ratio | 0.78 | 2 / 3 | 0.23 |
-| ratio-bounded-79-cut30 | ratio | ratio | 0.79 | 2 / 3 | 0.3 |
-| ratio-bounded-84-fall4 | ratio | ratio | 0.84 | 2 / 4 | 0.24 |
-| ratio-constant-2-2-curvature-control | curvature-control | ratio | 0.78 | 2 / 2 | 0.23 |
-| translated-rim-23 | reference | translated | 0.78 | 2 / 2 | 0.23 |
-| developed-rim-22 | reference | developed | 0.78 | 2 / 2 | 0.32 |
-| tube-safe-78 | reference | tube | 0.78 | 2 / 2 | 原tube |
+|七个原设计|组|帽机制|转角幅|rise/fall|内缩|
+|---|---|---|---:|---|---|
+|ratio-bounded-78-cut23|ratio|ratio|0.78|2 / 3|0.23|
+|ratio-bounded-79-cut30|ratio|ratio|0.79|2 / 3|0.3|
+|ratio-bounded-84-fall4|ratio|ratio|0.84|2 / 4|0.24|
+|ratio-constant-2-2-curvature-control|curvature-control|ratio|0.78|2 / 2|0.23|
+|translated-rim-23|reference|translated|0.78|2 / 2|0.23|
+|developed-rim-22|reference|developed|0.78|2 / 2|0.32|
+|tube-safe-78|reference|tube|0.78|2 / 2|原tube|
 
 ratio三粗与reference三粗各按真实原score独立选一个，分别完整4/8/16精化；总13阶段。中间失败不取消剩余原计划，两个末点分别作相同g的完整独立导出。
 
-| 层 | 时间区间 | 训练四维网格 | 独立四维网格 | 两完整block×polar步数 | 原弦对数 | roll/rim/cell阶 |
-| --- | ---: | --- | --- | --- | ---: | --- |
-| coarse-whole | 2 | 25/9/8/7 | 51/15/12/12 | 2×4 | 1536 | 3/4/1 |
-| same-g-1 | 4 | 35/13/10/10 | 67/21/16/15 | 2×5 | 2048 | 5/6/1 |
-| same-g-2 | 8 | 49/17/13/12 | 91/29/20/18 | 2×6 | 3072 | 7/8/2 |
-| same-g-3 | 16 | 65/21/16/15 | 121/39/26/22 | 2×7 | 4096 | 9/11/3 |
+|层|时间区间|训练四维网格|独立四维网格|两完整block×polar步数|原弦对数|roll/rim/cell阶|
+|---|---:|---|---|---|---:|---|
+|coarse-whole|2|25/9/8/7|51/15/12/12|2×4|1536|3/4/1|
+|same-g-1|4|35/13/10/10|67/21/16/15|2×5|2048|5/6/1|
+|same-g-2|8|49/17/13/12|91/29/20/18|2×6|3072|7/8/2|
+|same-g-3|16|65/21/16/15|121/39/26/22|2×7|4096|9/11/3|
 
 四维网格顺序为profile/cylinder/end/cap。全部真剖面胞边、窄/宽过渡点、原延迟卷的小物理转弯边、两帽真实非平凸起及极图标签均额外加入；原名义数不是只取几个示范点。每层所有正结点及时间中点参与联合求解。独立验证末层是原65相；终导出与七要求时刻取并集，以实际返回数为准。
 
@@ -46,8 +46,8 @@ ratio三粗与reference三粗各按真实原score独立选一个，分别完整4
 
 科学输入共26：22个实import+main/params+两export。实际R765最终源10078B/SHA256 `830196cc391625c15ec6ad0b70b0e3daca5d43020fdd4e51e79d149583812fb5`，包括它的真实 `bent_shared_rim_fields` 材料逆依赖。全部22父科学源、4控制父与这次8新件的完整paths/bytes/SHA256/Git在 [完整request](../computations/run45-coframe-phase-request.json) 和 [完整manifest](../computations/run45-complete-coframe-source-and-launch-delivery.json) 对齐；ROOT逐项比对26科学输入、22实际import字典与argv一致。
 
-| 本次完整文件 | bytes | SHA256 | Git blob |
-| --- | ---: | --- | --- |
+|本次完整文件|bytes|SHA256|Git blob|
+|---|---:|---|---|
 | scripts/resume_20261128/bent_coframe_phase.py | 15218 | `5dc4268d1164fa7d0467ce0ae607f2e044dc0f82287cd955bd5ca50f83eb1821` | `8cdc16dfe24e43f23721d32a0d60810dfe1e412e` |
 | scripts/resume_20261128/bent_coframe_fields.py | 8362 | `7e94f3c1c6f9e1fecec09fe04db53d8da732532b0886b6d90b0294403310b4a8` | `de032849b6faf9e68a4c4d0e04361f3ca459c24e` |
 | scripts/resume_20261128/bent_coframe_system.py | 7526 | `150de2c0f65668609813df43193ea09d44543919996e095507d85c9f544316bc` | `2c31e97d3988302f79170cf3c321ee1c66d7def2` |
@@ -77,7 +77,7 @@ python -u scripts/resume_20261128/bent_coframe_phase.py
 
 以下固定于 `1bfa1b4d6126ca5f5884005d0b86ae00abcd631e` 的前四个自然返回粗阶段，均完成原两个block×四次物理极分解步；每次真实线搜索记录及物理/旋转/重叠检查留原件。三低峰支及已经数学排厚的常比例对照不能混为同族胜出者。
 
-| 设计 | 真闭物理点 | 独立relative Gram最大值 | 最大绝对主曲率 | 有序逆法弦 |
+|设计|真闭物理点|独立relative Gram最大值|最大绝对主曲率|有序逆法弦|
 |---|---|---:|---:|---:|
 | ratio-bounded-78-cut23 | `64f480fad00ec6d1d91b9af682bb71e47b23778e630334fd8618e96e06328541` | 357643687044138000 | 5882593.262852671 | 13632.010191324724 |
 | ratio-bounded-79-cut30 | `07f10119f1902ca8f23f52fbe9bd41dfbe603feb8703c51f554c5ccd8ce0a59b` | 359304039626596740 | 204738.91903404417 | 13787.509830562174 |
@@ -94,7 +94,7 @@ python -u scripts/resume_20261128/bent_coframe_phase.py
 
 全部完整命令、26个实际输入、物理场/NPZ/系数点身份、八步真实merit、全独查值/缺项可由以下固定原件恢复；raw只留runner，不重复入Git。
 
-| notes下原件（固定提交同上） | 字节 | SHA256 | Git blob |
+|notes下原件（固定提交同上）|字节|SHA256|Git blob|
 |---|---:|---|---|
 | `run45-coframe-phase-46163490136-1.json` | 26321 | `29371b20e860f34dc53d0f6dfb11f3a73b2edeba8d326930d8fed34965923f20` | `9532c945862ef11b38b39f3856a310a1568b5519` |
 | `run45-coframe-phase-46163490136-1-stage-00-return.json` | 14069 | `e090d5fbadb45cacccc4df0b3e98728a264fed01cedeb4fb98b828fed1e1b1d0` | `22f971565eafaca47184ea1c48c9fcca31b7f16d` |

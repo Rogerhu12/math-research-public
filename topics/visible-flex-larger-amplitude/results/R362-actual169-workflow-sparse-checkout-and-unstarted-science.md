@@ -16,23 +16,23 @@
 
 公开运行：[run 43739904996](https://github.com/Rogerhu12/math-research-public/actions/runs/43739904996)。
 
-| 对象 | 实际身份 |
+|对象|实际身份|
 |---|---|
-| Repository | Rogerhu12/math-research-public |
-| Dispatch source | 82fe6b4bcf593a103d3af63d68f7277c77c0eda8 |
-| Workflow | .github/workflows/visible-larger-public-current-C-projective-full453-physical-DN.yml |
-| Compute job | 132890537050，completed / failure |
-| Report job | 132891095792，completed / failure |
-| 原 request | 35286 B；2db89139012a1bdb7fdc6b07ea7f46f11eb3409531de81b34f897d4f1e08561b |
-| 原 recipe | 9940 B；f8f6b353458f04052940a05bbe28d28c48b0050f631f76f813267924a31d4765 |
-| 原 workflow | 86237 B；e62e93d60f87c48c8005aba2b1bb2c0b900e2594832a32f6981d516a7b46559c |
+|Repository|Rogerhu12/math-research-public|
+|Dispatch source|82fe6b4bcf593a103d3af63d68f7277c77c0eda8|
+|Workflow|.github/workflows/visible-larger-public-current-C-projective-full453-physical-DN.yml|
+|Compute job|132890537050，completed / failure|
+|Report job|132891095792，completed / failure|
+|原 request|35286 B；2db89139012a1bdb7fdc6b07ea7f46f11eb3409531de81b34f897d4f1e08561b|
+|原 recipe|9940 B；f8f6b353458f04052940a05bbe28d28c48b0050f631f76f813267924a31d4765|
+|原 workflow|86237 B；e62e93d60f87c48c8005aba2b1bb2c0b900e2594832a32f6981d516a7b46559c|
 
 本次通过官方 job-log 接口分别完整取得两个已完成 job 的解码日志，各仅一次。读回没有下载科学大包，没有重跑任何数学函数。
 
-| 已完整读回对象 | 返回 UTF-8 字节数 | SHA256 |
+|已完整读回对象|返回 UTF-8 字节数|SHA256|
 |---|---:|---|
-| Compute 解码日志 | 168013 | 46c237a7387f291dfbce72e9225214755ce69cd99d47260ec13d4441404c0dee |
-| Report 解码日志 | 9594 | c35b80f44a25b66497dd7ce348401d0189a6cad7a15f4f86fedaf70208daaea2 |
+|Compute 解码日志|168013|46c237a7387f291dfbce72e9225214755ce69cd99d47260ec13d4441404c0dee|
+|Report 解码日志|9594|c35b80f44a25b66497dd7ce348401d0189a6cad7a15f4f86fedaf70208daaea2|
 
 这些 SHA 描述接口实际返回的解码 UTF-8 文本，保留返回文本中的 BOM、换行和日志前缀，不是 ZIP、原临时科学数组或独立下载 artifact 的 SHA。全部原错误栈、always 读回、规则同步和清理输出均已读；没有以日志摘要代替未产生的科学数组。
 
@@ -58,25 +58,25 @@
 
 ## 362.4 原步骤逐项结局
 
-| 实际步骤 | 原结局 | 已付范围 |
+|实际步骤|原结局|已付范围|
 |---|---|---|
-| 1–7 setup、checkout、namespace、Python、Node、依赖、容量 | success | 工程环境及容量原读数 |
-| 8 58 源、recipe、规则与工作流源码自检 | failure | 在自身 YAML 读取处停止；整体 preflight 未完成 |
-| 9 五个原数学输入及完整 453 seed 恢复 | skipped | 没有本次恢复证据 |
-| 10 原公开 source subset 恢复 | skipped | 没有本次恢复证据 |
-| 11 原连续 C 完整 cover | skipped | 没有 C 结果、query 或 primitive |
-| 12 原 point-query 全 leaf / cut 两 jet 读回 | failure | 缺临时 dispatch-request |
-| 13 R323 窗口、准确目标及数值 profile 构造 | failure | owner 执行入口缺 request，构造器未 exec |
-| 14 已存在构造 metadata 读回 | success | 明确 primary unavailable、没有现存构造 metadata |
-| 15 全深端行 | failure | 缺临时 dispatch-request |
-| 16 物理半径采样与 projective far 行 | failure | 缺临时 dispatch-request |
-| 17 当前 H、FD、完整 BVP、fresh audit | failure | 缺临时 dispatch-request，BVP launcher 未进入 |
-| 18 C 原 metadata / pending 读回 | success | 明确 compute skipped、全部 producer 输出 null |
-| 19 原深端行读回 | failure | 缺临时 dispatch-request |
-| 20 全 BVP/native/FD/trial/failure 读回 | failure | 缺临时 dispatch-request，无科学输出可读 |
-| 21 规则、资源、owner 与原失败文本读回 | success | 11 份实际原文件；read errors 为空 |
-| 22 有条件清理 | success | 成功记录 cleanup skipped；没有主动删未读目录 |
-| Report 的五 primary 复述 | failure | 成功复述两个 unavailable primary，传播 compute failure 后 exit 2 |
+|1–7 setup、checkout、namespace、Python、Node、依赖、容量|success|工程环境及容量原读数|
+|8 58 源、recipe、规则与工作流源码自检|failure|在自身 YAML 读取处停止；整体 preflight 未完成|
+|9 五个原数学输入及完整 453 seed 恢复|skipped|没有本次恢复证据|
+|10 原公开 source subset 恢复|skipped|没有本次恢复证据|
+|11 原连续 C 完整 cover|skipped|没有 C 结果、query 或 primitive|
+|12 原 point-query 全 leaf / cut 两 jet 读回|failure|缺临时 dispatch-request|
+|13 R323 窗口、准确目标及数值 profile 构造|failure|owner 执行入口缺 request，构造器未 exec|
+|14 已存在构造 metadata 读回|success|明确 primary unavailable、没有现存构造 metadata|
+|15 全深端行|failure|缺临时 dispatch-request|
+|16 物理半径采样与 projective far 行|failure|缺临时 dispatch-request|
+|17 当前 H、FD、完整 BVP、fresh audit|failure|缺临时 dispatch-request，BVP launcher 未进入|
+|18 C 原 metadata / pending 读回|success|明确 compute skipped、全部 producer 输出 null|
+|19 原深端行读回|failure|缺临时 dispatch-request|
+|20 全 BVP/native/FD/trial/failure 读回|failure|缺临时 dispatch-request，无科学输出可读|
+|21 规则、资源、owner 与原失败文本读回|success|11 份实际原文件；read errors 为空|
+|22 有条件清理|success|成功记录 cleanup skipped；没有主动删未读目录|
+|Report 的五 primary 复述|failure|成功复述两个 unavailable primary，传播 compute failure 后 exit 2|
 
 在第 13 步，原规则 runner 确实建立了 owner 进程并同步规则。其被标为 science 的独占子组运行的是执行适配入口；该入口在自己的第 68 行读取 request_raw 时就失败，尚未 exec 任何数学 producer。因此不能把这个进程标签解释成科学已经开始。
 
@@ -86,13 +86,13 @@
 
 容量步骤原样输出：
 
-| 项目 | 字节 |
+|项目|字节|
 |---|---:|
-| 磁盘总量 | 154993672192 |
-| 整理前 used / free | 62972731392 / 92004163584 |
-| 整理后 used / free | 44371611648 / 110605283328 |
-| startup minimum | 34359738368 |
-| live free reserve | 2147483648 |
+|磁盘总量|154993672192|
+|整理前 used / free|62972731392 / 92004163584|
+|整理后 used / free|44371611648 / 110605283328|
+|startup minimum|34359738368|
+|live free reserve|2147483648|
 
 原记录明确 full_multi_call_capacity_not_guaranteed=true，原迭代和容差不变。本次第一错误发生在读取一个源码文件，与该容量检查无关；这些余量也不构成完整后续多调用必完成的保证。
 
@@ -110,10 +110,10 @@
 
 Report 原样复述并核对两个已生成的小摘要：
 
-| primary | 字节数 | SHA256 |
+|primary|字节数|SHA256|
 |---|---:|---|
-| scalar_summary | 485 | 4f70ad453a4dc917a5fa18a75ec95db5a50d212e91a5feb855d8d71fbe18acac |
-| construction_summary | 438 | b9484116aab0ae7587872046a8c9e3b129a36f2147b63ff31d2136fb97bdcefa |
+|scalar_summary|485|4f70ad453a4dc917a5fa18a75ec95db5a50d212e91a5feb855d8d71fbe18acac|
+|construction_summary|438|b9484116aab0ae7587872046a8c9e3b129a36f2147b63ff31d2136fb97bdcefa|
 
 C 摘要的 schema 为 request169-original-continuous-E-actual-scalar-summary-v1，compute_step_outcome 为 skipped；source_result、query_results、complete_unpaid_scope 均为 null。这里 null 表示 producer 未产生结果，不表示覆盖为空、域反证或误差为零。
 

@@ -10,13 +10,13 @@ Seven amplitudes are traversed in both orders using both $12/7$ and $19/12$ radi
 
 | $\alpha$ | Forward fine Gram | Backward fine Gram | Forward fine strong scalar residual | Forward fine waist height range |
 |---:|---:|---:|---:|---:|
-| 0.332 | 4.8234e-9 | 4.8234e-9 | 1.1292e-15 | 9.4430e-11 |
-| 0.32 | 0.027673 | 0.027673 | 0.033768 | 0.0071428 |
-| 0.28 | 0.080297 | 0.080297 | 0.14386 | 0.018913 |
-| 0.2 | 0.073578 | 0.073577 | 0.18837 | 0.022350 |
-| 0.12 | 0.059938 | 0.059941 | 0.13838 | 0.015637 |
-| 0.04 | 0.042799 | 0.042799 | 0.13012 | 0.0058977 |
-| 0 | 0.034488 | 0.034488 | 0.11670 | 0.0010718 |
+|0.332|4.8234e-9|4.8234e-9|1.1292e-15|9.4430e-11|
+|0.32|0.027673|0.027673|0.033768|0.0071428|
+|0.28|0.080297|0.080297|0.14386|0.018913|
+|0.2|0.073578|0.073577|0.18837|0.022350|
+|0.12|0.059938|0.059941|0.13838|0.015637|
+|0.04|0.042799|0.042799|0.13012|0.0058977|
+|0|0.034488|0.034488|0.11670|0.0010718|
 
 The smaller basis gave terminal Gram $.115102$ on both traversals. The two refined terminal values agree near $.03449$. The known true initial control is at $4.83\cdot10^{-9}$. Every changed state misses one ppm in this budget.
 
@@ -26,13 +26,13 @@ The smaller basis gave terminal Gram $.115102$ on both traversals. The two refin
 
 | $\alpha$ | Quadratic world Gram | Cubic world Gram | Quadratic strong scalar residual | Cubic strong scalar residual |
 |---:|---:|---:|---:|---:|
-| 0.332 | 4.8234e-9 | 4.8234e-9 | 9.6053e-16 | 8.5050e-16 |
-| 0.32 | 0.15144 | 1.6068 | 1.6438 | 2.7652 |
-| 0.28 | 0.81383 | guard | 4.8209 | 20.271 |
-| 0.2 | 2.8039 | 4.1670 | 20.504 | 8.8534 |
-| 0.12 | 5.0534 | 2.7190 | 44.035 | 9.1756 |
-| 0.04 | 6.5182 | 12.968 | 62.991 | 27.595 |
-| 0 | 6.7078 | 14.991 | 65.364 | 31.655 |
+|0.332|4.8234e-9|4.8234e-9|9.6053e-16|8.5050e-16|
+|0.32|0.15144|1.6068|1.6438|2.7652|
+|0.28|0.81383|guard|4.8209|20.271|
+|0.2|2.8039|4.1670|20.504|8.8534|
+|0.12|5.0534|2.7190|44.035|9.1756|
+|0.04|6.5182|12.968|62.991|27.595|
+|0|6.7078|14.991|65.364|31.655|
 
 The cubic $.28$ field loses positive radial support in both direct developments. All 14 original stages returned. They do not provide a physical fixed-metric path.
 
@@ -40,7 +40,7 @@ The cubic $.28$ field loses positive radial support in both direct developments.
 
 Only source, parameter and output identities are kept in the topic. The authoritative original run artifacts contain the numerical arrays.
 
-| Native job | Output JSON SHA-256 | Output NPZ SHA-256 |
+|Native job|Output JSON SHA-256|Output NPZ SHA-256|
 |---|---|---|
 | 149449107227 | `9b5361250e1a872f989cfc505ec27bf342a41d9552fa2241aebe34893033247e` | `e2719818ce5a87464a4487a9f93fcd3a91120ef81da5874f2eebd9bcc1c17280` |
 | 149449107832 | `142f8e621fea7f4707c0c56b565dffa09117d21c0f9548e7b03c4998eff33244` | `8785ccb2a40cf93f6c0f4f0a91cd169c6371a156fa30ca461299b629fa4602ac` |

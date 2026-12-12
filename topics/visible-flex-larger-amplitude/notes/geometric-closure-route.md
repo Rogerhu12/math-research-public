@@ -32,17 +32,17 @@
 
 关键映射如下。
 
-| 来源 | 可以复用的内容 | 不能随文件名一起继承的结论 |
+|来源|可以复用的内容|不能随文件名一起继承的结论|
 |---|---|---|
-| smooth-unrippled [R6：固定无限背景上的实际 XYZ、C² 圆领闭合](../../smooth-unrippled-twist-flex/results/R6-fixed-metric-c2-collar-closure.md) | 同一背景上的完整端点 Hermite 公式；所有混合/角向两-jet；度量、完整向量 Darboux、局部曲率和嵌套投影预算 | 端点小不推出公共外域 C² Cauchy，不推出无限非线性解或全局 reach |
-| large-amplitude [R16](../../large-amplitude-twist-flex/results/R16-periodic-development-and-metric-error.md) | 实际周期平面发展；完整 Darboux/curl/均值/平移 period 的误差公式 | 单独 height 准确、Φ≈1 或一圈闭合不等于实际二维等距发展；一般非零残差 C² 还要额外条件 |
-| large-amplitude [R20](../../large-amplitude-twist-flex/results/R20-mild-r64-c2-single-tail.md) | 其字面深源上的完整偶 π 周期 Fourier、完整均值、C² 单尾和受限 18 参数族 | 不是当前不同源的任意浅切口 Dirichlet-to-Neumann 图，不替当前有限改造头做全频非线性延拓 |
-| large-amplitude [R28](../../large-amplitude-twist-flex/results/R28-fixed-deep-background-c2-cuff.md) | 当前 default 深源校准根存在/定位及旋转背景的 C² 平极限公式 | 不是非轴对称高度的收敛证明；有限 warp 的新归一和候选数值常数仍须单独核实 |
-| large-amplitude [R31](../../large-amplitude-twist-flex/results/R31-fixed-background-cartesian-tail-taper.md) | 已有真实 Cartesian 源及其全深部强范数下，同一背景上的可消失误差 taper | 固定 taper 的误差再小，也不消除固定 Fourier 或有限 DN 缺陷 |
+|smooth-unrippled [R6：固定无限背景上的实际 XYZ、C² 圆领闭合](../../smooth-unrippled-twist-flex/results/R6-fixed-metric-c2-collar-closure.md)|同一背景上的完整端点 Hermite 公式；所有混合/角向两-jet；度量、完整向量 Darboux、局部曲率和嵌套投影预算|端点小不推出公共外域 C² Cauchy，不推出无限非线性解或全局 reach|
+|large-amplitude [R16](../../large-amplitude-twist-flex/results/R16-periodic-development-and-metric-error.md)|实际周期平面发展；完整 Darboux/curl/均值/平移 period 的误差公式|单独 height 准确、Φ≈1 或一圈闭合不等于实际二维等距发展；一般非零残差 C² 还要额外条件|
+|large-amplitude [R20](../../large-amplitude-twist-flex/results/R20-mild-r64-c2-single-tail.md)|其字面深源上的完整偶 π 周期 Fourier、完整均值、C² 单尾和受限 18 参数族|不是当前不同源的任意浅切口 Dirichlet-to-Neumann 图，不替当前有限改造头做全频非线性延拓|
+|large-amplitude [R28](../../large-amplitude-twist-flex/results/R28-fixed-deep-background-c2-cuff.md)|当前 default 深源校准根存在/定位及旋转背景的 C² 平极限公式|不是非轴对称高度的收敛证明；有限 warp 的新归一和候选数值常数仍须单独核实|
+|large-amplitude [R31](../../large-amplitude-twist-flex/results/R31-fixed-background-cartesian-tail-taper.md)|已有真实 Cartesian 源及其全深部强范数下，同一背景上的可消失误差 taper|固定 taper 的误差再小，也不消除固定 Fourier 或有限 DN 缺陷|
 | visible [R15](../../visible-flexible-closed-surface/results/R15-weighted-inner-background-and-collar-bounds.md) | 固定背景与 Hermite 预算的调用方式 | 原 `curvatureBound=6`、cuff>0.14 的具体证明不能原数值复制到当前 K8、cuff≈0.05 |
-| swarm [R520](../../continuous-flexibility-swarm/results/R520-actual-newton-zero-height-closed-flexibility.md) | 在它自己选定的 metric/参数上存在某个精确 C² 闭族 | 不是当前冻结 metric 的边界求解器，不提供当前幅度、直径或 reach 比例 |
-| swarm [R78 extract](../../continuous-flexibility-swarm/agent-work/914b-final-height/R78-explicit-caps-phase-activation-extract.md) | 真实 round collar 上的固定帽与全相位作用；不要求额外第三阶正则性 | 它的径向/高度分离和外绕帽几何不是当前 neck 的分离证书 |
-| 本题 [R8](../results/R8-fixed-cap-curvature-markers.md)、[R9](../results/R9-cylindrical-graph-global-embedding.md)、[R10](../results/R10-height-two-jet-cartesian-seam.md)、[R11](../results/R11-exact-all-phase-normal-chord-reduction.md) | 四标记、全局圆柱图条件、Cartesian seam 唯一性和连续相位 normal-chord 消元 | 必须分别支付全曲率、全局空间条件和真实完整高度两-jet，不能由点云替代 |
+|swarm [R520](../../continuous-flexibility-swarm/results/R520-actual-newton-zero-height-closed-flexibility.md)|在它自己选定的 metric/参数上存在某个精确 C² 闭族|不是当前冻结 metric 的边界求解器，不提供当前幅度、直径或 reach 比例|
+|swarm [R78 extract](../../continuous-flexibility-swarm/agent-work/914b-final-height/R78-explicit-caps-phase-activation-extract.md)|真实 round collar 上的固定帽与全相位作用；不要求额外第三阶正则性|它的径向/高度分离和外绕帽几何不是当前 neck 的分离证书|
+|本题 [R8](../results/R8-fixed-cap-curvature-markers.md)、[R9](../results/R9-cylindrical-graph-global-embedding.md)、[R10](../results/R10-height-two-jet-cartesian-seam.md)、[R11](../results/R11-exact-all-phase-normal-chord-reduction.md)|四标记、全局圆柱图条件、Cartesian seam 唯一性和连续相位 normal-chord 消元|必须分别支付全曲率、全局空间条件和真实完整高度两-jet，不能由点云替代|
 
 原课题 [infinite-tail applicability audit](../../visible-flexible-closed-surface/notes/2026-11-09-audit-infinite-tail-applicability.md) 的有限源/全频/延拓区分在这里仍适用。当前 m2 已消除了该报告讨论的 C3 频率不相容，但以下源和边界条件差别没有随之消失。
 
@@ -110,13 +110,13 @@ $$
 
 实际数字为
 
-| 量 | 数值 |
+|量|数值|
 |---|---:|
-| prefix cut mean | 1.8355891452338908 |
-| tail cut mean correction | −5.77167462123×10⁻¹⁰ |
+|prefix cut mean|1.8355891452338908|
+|tail cut mean correction|−5.77167462123×10⁻¹⁰|
 | 一次常数偏移 $H_c$ | 1.8355891446567234 |
-| 背景从 cuff 到 cut 的高度 | 0.022684311165528714 |
-| 上平帽高度 | 1.858273455822252 |
+|背景从 cuff 到 cut 的高度|0.022684311165528714|
+|上平帽高度|1.858273455822252|
 
 物理 cut 保存为 `0.30000000000000004`，参数字符串中的 `rCut=0.3` 与它相差一 ulp；本装配保留实际端点，未静默改半径。用
 
@@ -189,17 +189,17 @@ $$
 
 ### 5.1 显式表示的空间样本
 
-| 对象 / 诊断 | 数值 | 范围 |
+|对象 / 诊断|数值|范围|
 |---|---:|---|
-| finite tail exporter 的 metric operator defect | 1.4210×10⁻¹¹ | 全导出跨中的指定 fractions × 64 angles |
-| exporter 完整 XYZ Darboux 矩阵 Frobenius norm | 3.4859×10⁻⁶ | 对二阶表示敏感；不是 cut 误差，也不是 metric norm |
-| exporter actual principal curvature | 7.99426 | 同一有限图的样本 |
-| prefix 归一化 metric entry 最大误差 | 1.1033×10⁻¹⁰ | mesh rings × 96；算子范数可用其两倍放宽 |
-| prefix actual principal curvature | 8.05870 | 同一 mesh 空间样本 |
-| tail / collar mesh metric entry 最大误差 | 8.4333×10⁻¹³ / 4.4409×10⁻¹⁶ | 稀疏 mesh 环；不覆盖所有薄胞元 |
+|finite tail exporter 的 metric operator defect|1.4210×10⁻¹¹|全导出跨中的指定 fractions × 64 angles|
+|exporter 完整 XYZ Darboux 矩阵 Frobenius norm|3.4859×10⁻⁶|对二阶表示敏感；不是 cut 误差，也不是 metric norm|
+|exporter actual principal curvature|7.99426|同一有限图的样本|
+|prefix 归一化 metric entry 最大误差|1.1033×10⁻¹⁰|mesh rings × 96；算子范数可用其两倍放宽|
+|prefix actual principal curvature|8.05870|同一 mesh 空间样本|
+|tail / collar mesh metric entry 最大误差|8.4333×10⁻¹³ / 4.4409×10⁻¹⁶|稀疏 mesh 环；不覆盖所有薄胞元|
 | prefix $\beta_\theta$ / upward J 最小值 | 0.997220 / 0.0717699 | 样本 |
 | tail $\beta_\theta$ / inward J 最小值 | 0.999999958 / 2.0623×10⁻⁸ | 样本；tail 径向方向已转换为向 cuff |
-| cuff 的 J | 0 | 真实平极限；这里应接 R6 投影/固定盘论证，不能要求 R9 的严格 J 在平盘继续成立 |
+|cuff 的 J|0|真实平极限；这里应接 R6 投影/固定盘论证，不能要求 R9 的严格 J 在平盘继续成立|
 
 每个 PLY 有 53,090 顶点、106,176 三角面；Euler 特征为 2，每边恰两面，没有零面积三角面。gzip 文件分别为 `839089`、`876733`、`845828` B，解压后均 `2707821` B。**水密拓扑不等于空间无自交证明。**
 
@@ -269,12 +269,12 @@ $$
 
 本轮 source cache 共 87 个小文件，由 root 从同一 pinned commit 提取。新接口没有改动原课题文件。核心入口为：
 
-| 本题 helper | 固定来源/功能 |
+|本题 helper|固定来源/功能|
 |---|---|
 | [geometric-tail-integrated-export.mjs](../computations/geometric-tail-integrated-export.mjs) | 读取 `visible/scripts/db6f-tail-increment-export-v2.mjs`，逐项检查并替换 C3 格；接 `78718-tail-fourier-root-split-engine.mjs`；记录实际新增引擎 hashes |
 | [geometric-tail-background-samples.mjs](../computations/geometric-tail-background-samples.mjs) | `closing_weighted_tail.mjs` + `closing_recalibrated_tail.mjs` 的同源原函数，不使用原候选写死的 alpha 或曲率证书 |
 | [geometric-tail-collar-budget.py](../computations/geometric-tail-collar-budget.py) | 原 `db6f_tail_integrated.py` 读取器 + smooth-unrippled/R6；直接用本图 endpoint binary 系数作有理计算 |
-| [geometric-closed-assembly.py](../computations/geometric-closed-assembly.py) | 本题 SavedPrefix、原 integrated-tail reader、完整材料角/均值/两jet、R8 固定帽、root R11 接口 |
+|[geometric-closed-assembly.py](../computations/geometric-closed-assembly.py)|本题 SavedPrefix、原 integrated-tail reader、完整材料角/均值/两jet、R8 固定帽、root R11 接口|
 
 还需要 source 中的 `950f-tail-subdivision.mjs`、完整 split-flux/physical-jet/relative-development 引擎链，以及 `f6tail_relative_spatial_jets.mjs`、`f6tail_relative_development.mjs`。它们的路径和 SHA256 在 tail manifest 和 adapter metadata 中。原 `db6f-export-closed-mesh.py` 对原 whole-map certificate 有防串图绑定，不能移除检查后冒充当前候选的证书；这里使用新的数值装配 helper，明确不继承该认证状态。
 

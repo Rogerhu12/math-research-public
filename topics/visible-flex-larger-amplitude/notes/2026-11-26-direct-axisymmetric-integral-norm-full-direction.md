@@ -22,24 +22,24 @@
 
 本次仍使用Run03b实际准备输出：
 
-| 对象 | 已实际绑定身份 |
+|对象|已实际绑定身份|
 |---|---|
-| reference.npz | 0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1 |
-| fixed scalar g | 6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb |
-| 原完整direct-SO3 model | 9d4ccb16efe9a0c0f5b077c0e8919e76d1d04b06e669588b32e2de78c92f0258 |
-| 原第3步完整报告 | 989740cd8408c317b4540c3efa82b6ab35de269dcb200932f4d1d19d370773d1 |
-| 原第17步完整报告 | cd1af889cb1b4f6fb71c6100ddebd7e5ccdadcd04ae5fe1df457f6279507017a |
+|reference.npz|0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1|
+|fixed scalar g|6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb|
+|原完整direct-SO3 model|9d4ccb16efe9a0c0f5b077c0e8919e76d1d04b06e669588b32e2de78c92f0258|
+|原第3步完整报告|989740cd8408c317b4540c3efa82b6ab35de269dcb200932f4d1d19d370773d1|
+|原第17步完整报告|cd1af889cb1b4f6fb71c6100ddebd7e5ccdadcd04ae5fe1df457f6279507017a|
 
 数值输入路径保持axisymmetric-R690-reference-v2-first/{reference.npz,report.json,observations.npz}，node/scalar输入保持fullclosed_solver/data/{fullclosed-hold-warm.json,pulse-a5-complete-base.json.gz}。所有实际文件仍由原launcher和driver重新绑定；本说明不代替这些运行时核查。
 
-| 原完整源码 | SHA256 |
+|原完整源码|SHA256|
 |---|---|
-| fullclosed_axisymmetric_so3_qp.py | 606e00485be3625378916cfa66f6da1803b82005ba14959610bb1a4be7cfb1f9 |
-| launch_axisymmetric_so3_actions.py | a94263f037dfa8535b11cf44fa93b6a4cd6df7dee1a6be35f2ea14f5abaa2690 |
-| read_axisymmetric_so3_report.py | 6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb |
-| so3_axisymmetric_meridian_operator.py | 7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf |
-| so3_axisymmetric_meridian_geometry.py | 2240a1f68021991a85c502ed3cf67c82f6bac6e1e4e10b3b3286eab120d4f229 |
-| so3_axisymmetric_reference.py | 4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3 |
+|fullclosed_axisymmetric_so3_qp.py|606e00485be3625378916cfa66f6da1803b82005ba14959610bb1a4be7cfb1f9|
+|launch_axisymmetric_so3_actions.py|a94263f037dfa8535b11cf44fa93b6a4cd6df7dee1a6be35f2ea14f5abaa2690|
+|read_axisymmetric_so3_report.py|6d54cbba7ff998bc98b0f39c6a26ae33c16957fb0b9dc0fffced1037212455eb|
+|so3_axisymmetric_meridian_operator.py|7f26ff35d115d6bfd748a7382e7b3eb159221cd0b12823bee8fa867dee123aaf|
+|so3_axisymmetric_meridian_geometry.py|2240a1f68021991a85c502ed3cf67c82f6bac6e1e4e10b3b3286eab120d4f229|
+|so3_axisymmetric_reference.py|4e65577dc6b17ff4cd8256583eb9adf8b32d31deb84beb8b7ccc400e626205b3|
 
 原闭合源码表的所有其余行也保持原样；没有以新路径冒用旧函数身份。
 
@@ -96,26 +96,26 @@ R696角向新表示在本说明编写时仍未返回，本ready不假填其pendi
 
 第一步执行原完整launcher，fresh输出axisymmetric-so3-integral-norm-first；第二步执行原完整6d54 reader，fresh输出postprocess/axisymmetric-so3-integral-norm-first-readout.json。
 
-| 参数 | 明确值 |
+|参数|明确值|
 |---|---|
-| 物理初点 | 无restart；真实q.initial，保原参考H，不另改H |
-| norm / ell / angular transition | integral / 0.05 / 24 |
-| metric directions / maxiter | 1 / 64 |
-| restoration directions / maxiter | 4 / 64 |
-| 新metric / restoration damping | 0.01 / 0.01 |
-| 同损失 | p4、epsilon0.001、scale0.05、centered标量 |
-| N / stage block / angle block | 2048 / 64 / 8 |
-| 工作径向积分阶数 / panels | 8 / 128 |
-| 逆图工作迭代 / 容差 | 18 / 2e-12 |
-| 线程 | 4 |
-| QP atol / rtol / feasibility / rank | 0 / 1e-6 / 2e-11 / 2e-12 |
-| 原几何选择预算 / block columns / active band | 192 / 32768 / 0.025 |
-| ray trial上限 | 15 |
-| reach ratio / 原安全系数 | 0.03 / 0.992 |
-| marked D / witness L / H floor | 4.2 / 0.9 / 1.01 |
-| amplitude top radius / distance | 2 / 4 |
-| legacy fraction | 0.5 |
-| solver数值target | 1e-9，不是完成证书 |
+|物理初点|无restart；真实q.initial，保原参考H，不另改H|
+|norm / ell / angular transition|integral / 0.05 / 24|
+|metric directions / maxiter|1 / 64|
+|restoration directions / maxiter|4 / 64|
+|新metric / restoration damping|0.01 / 0.01|
+|同损失|p4、epsilon0.001、scale0.05、centered标量|
+|N / stage block / angle block|2048 / 64 / 8|
+|工作径向积分阶数 / panels|8 / 128|
+|逆图工作迭代 / 容差|18 / 2e-12|
+|线程|4|
+|QP atol / rtol / feasibility / rank|0 / 1e-6 / 2e-11 / 2e-12|
+|原几何选择预算 / block columns / active band|192 / 32768 / 0.025|
+|ray trial上限|15|
+|reach ratio / 原安全系数|0.03 / 0.992|
+|marked D / witness L / H floor|4.2 / 0.9 / 1.01|
+|amplitude top radius / distance|2 / 4|
+|legacy fraction|0.5|
+|solver数值target|1e-9，不是完成证书|
 
 使用的Phase I仍是原606公共slack算法和原真实物理验收；没有偷带normalized-parent 0f的内缩修订。初点是否通过所有新增历史位置必须真实重读，不能引用第3步旧初点有限通过结果。若恢复预算结束仍有真实g>0，则如实返回并继续处理，不称该点可行，也不把slack下降称几何通过。
 

@@ -16,13 +16,13 @@
 
 当前直接源码基线是 [R573/request240](R573-request240-exact-root-synthesis-products-and-complete-current-model-entry.md)：
 
-| 来源 | bytes | SHA256 |
+|来源|bytes|SHA256|
 |---|---:|---|
-| 来源生成器 | 38611 | 3bb1084dfb44d675db8f186b138c5fb68ac6da9a1978f25c013e2bc5609f9cf2 |
-| 当前必要 reader | 63394 | e48c769418ffac56a2e931cbee4bc4474ad2067007e561c2aaa49f9a4291701b |
-| 当前 root adapter | 20999 | cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf |
-| 当前 root primal | 27592 | 8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a |
-| 当前 root trace | 36252 | 138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb |
+|来源生成器|38611|3bb1084dfb44d675db8f186b138c5fb68ac6da9a1978f25c013e2bc5609f9cf2|
+|当前必要 reader|63394|e48c769418ffac56a2e931cbee4bc4474ad2067007e561c2aaa49f9a4291701b|
+|当前 root adapter|20999|cdc734c9b704ffa77f46b32054cff1dbae4df10e91f6be66f4ddeb53a4237fcf|
+|当前 root primal|27592|8952e5a65a04e918d00ef990a1355ba3c1912284dfc2c482d8f861aa896b660a|
+|当前 root trace|36252|138c6aaaba86628befd71b398bd2d393e661cb4abdab7781d6ef1ba0bebe05bb|
 
 这些基线已刊，当前R573 run仍独立冻结；本件不推断其未来结果。新的真实调用链另由R589/request246支付。本件没有新 run 或新父。
 
@@ -41,15 +41,15 @@
 
 源中 FAMILIES 是封闭的名称集合。来源域只允许：
 
-| 族 | 被表示的原对象 |
+|族|被表示的原对象|
 |---|---|
-| source_binding | 五代R535/R550/R561/R564/R572实际binding及其installed schema |
-| verified_source_identity | 与当前完整已核source map相符的原file/bytes/SHA三字段 |
-| source_run_context | 已识别binding内的原run对象 |
-| source_inventory_rows | 四代已定义的完整ordered source inventory记录 |
-| source_literal_change_rows | 四代已定义的完整ordered literal change记录 |
-| source_identity_catalogue | 四代完整具名source catalogue定义 |
-| source_literal_sha256 | 上一行内唯一明确literal_sha256_values列的原字符串 |
+|source_binding|五代R535/R550/R561/R564/R572实际binding及其installed schema|
+|verified_source_identity|与当前完整已核source map相符的原file/bytes/SHA三字段|
+|source_run_context|已识别binding内的原run对象|
+|source_inventory_rows|四代已定义的完整ordered source inventory记录|
+|source_literal_change_rows|四代已定义的完整ordered literal change记录|
+|source_identity_catalogue|四代完整具名source catalogue定义|
+|source_literal_sha256|上一行内唯一明确literal_sha256_values列的原字符串|
 
 另有 owner compilation、physical source input两个既有具名来源族。统计域只允许R550/R561/R564/R572各自的完整section、path、last。没有用于一般数值数组、任意科学对象或任意字符串的字典编码族。
 
@@ -137,16 +137,16 @@ installed记录的actual_compile_not_yet_called也按原值保。任何来源表
 
 R573的RootWordMetadata已有八个明确catalogue：
 
-| 名称 | 本件处理 |
+|名称|本件处理|
 |---|---|
-| root_statistics | 只处理下节四个实际成员，其他完整保 |
-| root_finite_word_cache | 保原R535整个对象和原外层表 |
-| owner_compilation | 完整具名记录及严格source identities |
-| root_cache_compile_binding | 五代实际binding识别 |
-| root_finite_word_cache_source_preparation | 同上；不造compile完成 |
-| root_finite_word_cache_source_binding | 同上 |
-| root_finite_word_cache_compiler_installation | 同上；installed责任保 |
-| physical_source_input_binding | 完整具名来源记录；非source身份原样保 |
+|root_statistics|只处理下节四个实际成员，其他完整保|
+|root_finite_word_cache|保原R535整个对象和原外层表|
+|owner_compilation|完整具名记录及严格source identities|
+|root_cache_compile_binding|五代实际binding识别|
+|root_finite_word_cache_source_preparation|同上；不造compile完成|
+|root_finite_word_cache_source_binding|同上|
+|root_finite_word_cache_compiler_installation|同上；installed责任保|
+|physical_source_input_binding|完整具名来源记录；非source身份原样保|
 
 未来未知catalogue完整保为原值。每个原catalogue仍保其既有原索引序及R573引用语义；本件不重新编号原owner记录、evaluation、trial、stage或实际call。
 
@@ -156,12 +156,12 @@ R573的RootWordMetadata已有八个明确catalogue：
 
 直接从当前primal及四个已刊header的真实serializer取以下名称：
 
-| RootStats成员 | schema族 | 实际paths |
+|RootStats成员|schema族|实际paths|
 |---|---|---|
-| root_accepted_evaluation_reuse | R550 | primal、trace_variation |
-| exact_dyadic_angular_average | R561 | root_residual、root_gram、primal_flux |
-| exact_lifted_factor_product | R564 | root_residual、root_gram、primal_flux |
-| exact_root_synthesis_products | R572 | fixed_fallback_P、fixed_fallback_Pt、L、evaluation_u_words、evaluation_u_fallback |
+|root_accepted_evaluation_reuse|R550|primal、trace_variation|
+|exact_dyadic_angular_average|R561|root_residual、root_gram、primal_flux|
+|exact_lifted_factor_product|R564|root_residual、root_gram、primal_flux|
+|exact_root_synthesis_products|R572|fixed_fallback_P、fixed_fallback_Pt、L、evaluation_u_words、evaluation_u_fallback|
 
 每个section须匹配其真实完整schema，才处理上述path。未匹配schema、未出现path、present null、其他原类型都保原值。对实际dict path，完整原key进入path关系；其last若为dict，完整未知key也进入last关系。last_present与last=null仍原样保，不由计数推填。
 

@@ -18,15 +18,15 @@ R556本身只有helper和一个sampler生成view，不能因此声称完整产�
 
 以下是本件直接运行或构造的七个公开文件。完整路径、CLI和生成角色表见[接口](../notes/2026-11-16-request234-two-worker-complete-chain-interface.md)。
 
-| 作用 | 文件简称 | bytes | SHA-256 |
+|作用|文件简称|bytes|SHA-256|
 |---|---|---:|---|
-| 必要范围选择 | root_20261116_current_C_two_worker_necessary_scope.py | 14198 | 0130048a2914a81a5c4d2ec745c86f264f0ce58c3c3ec21c4e62c500872a331c |
-| 完整来源组合 | root_20261116_request234_sampling_refinement_composition.py | 72408 | 5e479b163fdcea7c7af1b70c69541af4bac48223dde05201342930c20eab77b2 |
-| 唯一起点/真实工作副本 | root_20261116_request234_actual_source_entry.py | 35666 | 2adeaa1bb3a0467505a411e9110924aac85d10cf68be3c4f54090716abe2f7a3 |
-| 57消费者文字计划 | r557-current-C-two-worker-complete-consumer-source-plan.json | 81824 | 1c0bf991e80212dd902dc68e83bfe73be460c36e029f6e66fad22d76bae83a77 |
-| 六metadata文字计划 | request234-complete-two-worker-metadata-source-plan.json | 12594 | c946d8308732e35458bd49c91c83af64aef16c8e53bf2a2bb503b5749646ba14 |
-| 当前outer request | current-C-two-worker-complete-refinement234-request.json | 50294 | 9f98873fccd2557e282266998c0d9aa5d390f0a8124439e43560ac928c54bd15 |
-| 当前workflow | visible-current-C-two-worker-complete-refinement234.yml | 91702 | b564699b028e280f6f27154b61b4e34b97a18fed5f86a906f6fdd81ef4183e47 |
+|必要范围选择|root_20261116_current_C_two_worker_necessary_scope.py|14198|0130048a2914a81a5c4d2ec745c86f264f0ce58c3c3ec21c4e62c500872a331c|
+|完整来源组合|root_20261116_request234_sampling_refinement_composition.py|72408|5e479b163fdcea7c7af1b70c69541af4bac48223dde05201342930c20eab77b2|
+|唯一起点/真实工作副本|root_20261116_request234_actual_source_entry.py|35666|2adeaa1bb3a0467505a411e9110924aac85d10cf68be3c4f54090716abe2f7a3|
+|57消费者文字计划|r557-current-C-two-worker-complete-consumer-source-plan.json|81824|1c0bf991e80212dd902dc68e83bfe73be460c36e029f6e66fad22d76bae83a77|
+|六metadata文字计划|request234-complete-two-worker-metadata-source-plan.json|12594|c946d8308732e35458bd49c91c83af64aef16c8e53bf2a2bb503b5749646ba14|
+|当前outer request|current-C-two-worker-complete-refinement234-request.json|50294|9f98873fccd2557e282266998c0d9aa5d390f0a8124439e43560ac928c54bd15|
+|当前workflow|visible-current-C-two-worker-complete-refinement234.yml|91702|b564699b028e280f6f27154b61b4e34b97a18fed5f86a906f6fdd81ef4183e47|
 
 R556实际helper50793/563022ef9b22ef547ebb800d0689ef4530345f5a728216f47b2239cb1c3eb5c8和sampler计划9553/2373f6d3e574f8730a751b84cba2c83c73ff98b8100e0c114414c1adc8e7b9a8另已公开。其实际sampler view为73294/c90137cdb2da1159338838a68c04156dc24046d306798c1cada8da85df624f69；该view由公开文字计划在Actions中生成，不当作Git中的独立源文件下载。
 
@@ -38,20 +38,20 @@ R556实际helper50793/563022ef9b22ef547ebb800d0689ef4530345f5a728216f47b2239cb1c
 
 新生成序列的每层都保真实generator、完整plan、输出身份、实际错误和未完成地址：
 
-| 索引 | 已有或新增层 | 输出数 |
+|索引|已有或新增层|输出数|
 |---:|---|---:|
-| 0 | 原R464基础union来源 | 15 |
-| 1 | 原R483 coast range来源 | 5 |
-| 2 | 原216外层来源 | 13 |
-| 3 | 原R496 native来源 | 49 |
-| 4 | 原gzip完整调用来源 | 51 |
-| 5 | 原R503 coast-base来源 | 46 |
-| 6 | R559真实引擎生成历史8及当前49 | 57 |
-| 7 | 原230六metadata | 6 |
-| 8 | 原235六metadata | 6 |
-| 9 | R556首sampler | 1 |
-| 10 | R557完整当前消费者 | 57 |
-| 11 | 当前234六metadata | 6 |
+|0|原R464基础union来源|15|
+|1|原R483 coast range来源|5|
+|2|原216外层来源|13|
+|3|原R496 native来源|49|
+|4|原gzip完整调用来源|51|
+|5|原R503 coast-base来源|46|
+|6|R559真实引擎生成历史8及当前49|57|
+|7|原230六metadata|6|
+|8|原235六metadata|6|
+|9|R556首sampler|1|
+|10|R557完整当前消费者|57|
+|11|当前234六metadata|6|
 
 前九层248项不改。后三层64项有独立basename，不能覆盖旧源或与基线重名。故实际生成数为312。公开源由原297加七个新文件成为304，总数616。七个新增公开源是R556 helper/plan、本件scope helper/consumer plan/metadata plan/composer/entry；outer request和workflow是独立完整入口文件，不虚增为science source pin。
 

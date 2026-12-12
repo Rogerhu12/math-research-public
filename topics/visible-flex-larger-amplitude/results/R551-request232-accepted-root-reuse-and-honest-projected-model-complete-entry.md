@@ -15,8 +15,8 @@
 
 固定公开来源为 `05ae500a2aa98784fe05f6b4b8b3fcf2424f9d59`。其三件是：
 
-| 角色 | 原路径 | bytes | SHA-256 |
-| --- | --- | ---: | --- |
+|角色|原路径|bytes|SHA-256|
+|---|---|---:|---|
 | 完整请求 | `computations/public-live128-root-cached-projected-model-original-full112-FD-fullDN-request.json` | 95286 | `f70f24d223f018c0c551a4437455d9491f491334a260d5bce30d93822d6a5b66` |
 | 工作流 | `.github/workflows/visible-larger-public-live128-root-cached-projected-model-original-fullDN.yml` | 23014 | `f1d3070182f5ea83c670edf8e1f4aaf3126de2e1f671dbbeaa07e3479025a57f` |
 | 原完整接口 | `results/R548-request231-cached-owner-and-same-DN-model-complete-entry.md` | 26027 | `fd1b49f6e3a096a5a171213b664c72b2eb9c0b1228182a00c43920071aa0cad8` |
@@ -27,8 +27,8 @@
 
 ### 1.2 R550 原执行件
 
-| 角色 | 原真实 basename / metadata path | bytes | SHA-256 |
-| --- | --- | ---: | --- |
+|角色|原真实 basename / metadata path|bytes|SHA-256|
+|---|---|---:|---|
 | 完整 RootEval 复用 header | `root_20261116_accepted_root_evaluation_reuse.hpp` | 7311 | `8610fdd602ca3cea28a0d28af254e1929e954d7762161cc4887af5a097190f26` |
 | 原 compiler 接点 adapter | `root_20261116_accepted_root_evaluation_reuse.py` | 16634 | `66c2ff0d0b29c41cef00cc6a77764e4e168d2885c52b3f56c2abd961fad8f97c` |
 | 完整 literal source plan | `notes/R550-accepted-root-evaluation-complete-source-plan.json` | 12303 | `14b5c02071359276be2988dc273d6864df3d61e728df10df5b1bddc498134457` |
@@ -41,8 +41,8 @@ R550 继续绑定 R535：原 header 7102 bytes / `6706eae670bf5746eb42d194bd456d
 
 以下三件仍逐字原样：
 
-| 角色 | basename | bytes | SHA-256 |
-| --- | --- | ---: | --- |
+|角色|basename|bytes|SHA-256|
+|---|---|---:|---|
 | boundary | `geometry_20261116_live128_projected_model_boundary128.cpp` | 12844 | `0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9` |
 | components | `geometry_20261116_live128_projected_model_final_components.py` | 38561 | `c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e` |
 | assembly | `geometry_20261116_live128_projected_model_response_assembly.py` | 33269 | `863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a` |
@@ -53,14 +53,14 @@ R550 继续绑定 R535：原 header 7102 bytes / `6706eae670bf5746eb42d194bd456d
 
 ### 2.1 数量是显式集合的基数
 
-| 集合 | public | generated | complete |
-| --- | ---: | ---: | ---: |
-| 固定 request231 全部原来源 | 348 | 39 | 387 |
-| 新 R550 header 与 adapter | 2 | 0 | 2 |
-| 新 R551 generator | 1 | 0 | 1 |
-| 新 R550 primal/trace include | 0 | 2 | 2 |
-| 新 R551 十 caller views | 0 | 10 | 10 |
-| 本请求实际声明并集 | **351** | **51** | **402** |
+|集合|public|generated|complete|
+|---|---:|---:|---:|
+|固定 request231 全部原来源|348|39|387|
+|新 R550 header 与 adapter|2|0|2|
+|新 R551 generator|1|0|1|
+|新 R550 primal/trace include|0|2|2|
+|新 R551 十 caller views|0|10|10|
+|本请求实际声明并集|**351**|**51**|**402**|
 
 新 `source_sha256` 完整保留原 387 个 name→SHA；新 `generated_source_sha256` 完整保留原 39 个 generated 条目，再加真实 12 个新输出。名字分别存在，不覆盖旧文件。计数来自字面 map 并集；不宣称它自动证明任意未来动态 import 的递归闭包。
 
@@ -95,8 +95,8 @@ R547 child 在当前准备记录中保真实 `actual_source_receipt`、command/e
 
 ### 2.3 两个新实际 include
 
-| 角色 | 真实输出 basename | bytes | SHA-256 |
-| --- | --- | ---: | --- |
+|角色|真实输出 basename|bytes|SHA-256|
+|---|---|---:|---|
 | primal | `root_20261116_accepted_root_evaluation_reuse_primal128.cpp` | 25794 | `40e89e28adc36848cf0d28b466e219065e10bdf8b37145d5e18326a6cd5eb6e1` |
 | trace | `root_20261116_accepted_root_evaluation_reuse_trace128.cpp` | 35565 | `822488bd3ca682478939baa7df047aa614218b6724e448f01705e10c9225eb71` |
 
@@ -106,8 +106,8 @@ R547 child 在当前准备记录中保真实 `actual_source_receipt`、command/e
 
 ### 3.1 输出完整身份
 
-| 角色 | 新 basename | bytes | SHA-256 |
-| --- | --- | ---: | --- |
+|角色|新 basename|bytes|SHA-256|
+|---|---|---:|---|
 | owner | `geometry_20261116_live128_reused_projected_same_call_owner.py` | 25821 | `ea354ba982e6904fc43e552f1d75e2171130e0d4c04e4a1a2c2aaf67d392923c` |
 | system | `exact_20261116_live128_reused_projected_current576_system.py` | 29055 | `8cc721f1f8b555176c9b815c266e695c8d59de8b36e136e094ae0b29d223262d` |
 | qr | `exact_20261116_live128_reused_projected_current576_chain_qr.py` | 21847 | `ca4673949b9e30ff44761271f67dc927c2b8e916b8e73f6f2ff556aa780832f3` |
@@ -193,15 +193,15 @@ R550 的持久对象仅为当前一次 root 调用中的一个完整已接受 `R
 
 本入口保以下原范围：
 
-| 对象 | 保留内容 |
-| --- | --- |
-| 模式、网格和状态 | field_modes=tail_modes=112，spacing=2，depth=576，577个节点，每节点224状态 |
-| 局部切向 | 每段完整226×224，全部224方向，两均值行与原 port/cusp/求和次序 |
-| 当前 owner | 原32×10 outer solve/trials，solve_tolerance=2e−9；完整128值与独立fresh replay仍为接受依据 |
-| 完整物理输出 | 原顺序 slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112；全338×112 |
-| FD | direct/separated 两组，各10方向，原3步长层、2 Richardson层、相对门5e−5及全部适用收缩检查 |
-| 原前缀与末门 | 原17 inner trials、RMS1e−6、boundary1e−11、完整物理/domain门与同当前H fresh final audit |
-| 原模型边界 | 一次RN64完整状态的同DN projected64模型，准确lift到128存储；不称投影点已接受，不称全338解析J |
+|对象|保留内容|
+|---|---|
+|模式、网格和状态|field_modes=tail_modes=112，spacing=2，depth=576，577个节点，每节点224状态|
+|局部切向|每段完整226×224，全部224方向，两均值行与原 port/cusp/求和次序|
+|当前 owner|原32×10 outer solve/trials，solve_tolerance=2e−9；完整128值与独立fresh replay仍为接受依据|
+|完整物理输出|原顺序 slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112；全338×112|
+|FD|direct/separated 两组，各10方向，原3步长层、2 Richardson层、相对门5e−5及全部适用收缩检查|
+|原前缀与末门|原17 inner trials、RMS1e−6、boundary1e−11、完整物理/domain门与同当前H fresh final audit|
+|原模型边界|一次RN64完整状态的同DN projected64模型，准确lift到128存储；不称投影点已接受，不称全338解析J|
 
 这些参数是固定原 request231 的值，本文没有替换新的阈值、符号、初点或维数。原 finite-prefix 任务仍不等于完整闭面证明。
 
@@ -217,21 +217,21 @@ R550 的持久对象仅为当前一次 root 调用中的一个完整已接受 `R
 
 ### 6.2 唯一科学钟与各上限
 
-| 项 | 原值 |
-| --- | ---: |
-| compute job timeout | 350分钟 |
-| science step / 唯一 total scientific time | 320分钟 / 19200秒 |
-| readback/cleanup reserve | 120秒 |
-| 每call owner cap | 6000秒 |
-| fresh replay reserve cap | 1200秒 |
-| 完整stage cap | 8000秒 |
-| boundary cap | 600秒 |
-| endpoint cap | 600秒 |
-| 独立audit cap | 1800秒 |
-| owner threads | 4 |
-| startup minimum free | 68719476736 bytes |
-| running free-byte resource stop | 2147483648 bytes |
-| 原 outer loop 最大未缓存protocol calls | 18 |
+|项|原值|
+|---|---:|
+|compute job timeout|350分钟|
+|science step / 唯一 total scientific time|320分钟 / 19200秒|
+|readback/cleanup reserve|120秒|
+|每call owner cap|6000秒|
+|fresh replay reserve cap|1200秒|
+|完整stage cap|8000秒|
+|boundary cap|600秒|
+|endpoint cap|600秒|
+|独立audit cap|1800秒|
+|owner threads|4|
+|startup minimum free|68719476736 bytes|
+|running free-byte resource stop|2147483648 bytes|
+|原 outer loop 最大未缓存protocol calls|18|
 
 各 cap 是同一个真实绝对截止下的上限，不相加生成新科学钟。新H也不重启19200秒。原 source/input恢复仍在原科学起点之前；原 runner 在 rule sync 与第一个 native factory 前建立 `R493-original-full112-live128-job-deadline-v1`。本文保持该既有时钟合同，不把 source-only child 称科学执行，不通过重复prepare给后面的owner续时。
 
@@ -396,8 +396,8 @@ END_REQUEST232_REUSED_PROJECTED_MODEL_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY
 
 ### 10.1 本次四执行/配置件
 
-| 路径 | bytes | SHA-256 |
-| --- | ---: | --- |
+|路径|bytes|SHA-256|
+|---|---:|---|
 | `computations/root_20261116_live128_reused_projected_source_views.py` | 37196 | `c501c85b7ec9fe44b7d5642c49025dea57862b9bb482e656425a282c8eb86f10` |
 | `notes/r551-live128-root-reused-projected-model-complete-source-plan.json` | 77676 | `06acd58ff29dd4dee359341711174ae10897843984347833511be8faac82d124` |
 | `computations/public-live128-root-reused-projected-model-original-full112-FD-fullDN-request.json` | 91119 | `1e1b37ac0184eea4111989cb080214fa734cabd7f8f16b1cf859bd9cec494fd5` |

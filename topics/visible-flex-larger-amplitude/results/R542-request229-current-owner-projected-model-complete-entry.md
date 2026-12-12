@@ -4,10 +4,10 @@
 
 本次两个执行文件为：
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| computations/public-live128-projected-model-original-full112-FD-fullDN-request.json | 79743 | 934dee4bfe60ebae9432f3ceccf439af7d535f50a17307833ba6ca9d545d5c14 |
-| .github/workflows/visible-larger-public-live128-projected-model-original-fullDN.yml | 22634 | cc348afea167ed4f3e7086a786068ee6f0ba435f58f9c1a26fbe73a5db6ff9e9 |
+|computations/public-live128-projected-model-original-full112-FD-fullDN-request.json|79743|934dee4bfe60ebae9432f3ceccf439af7d535f50a17307833ba6ca9d545d5c14|
+|.github/workflows/visible-larger-public-live128-projected-model-original-fullDN.yml|22634|cc348afea167ed4f3e7086a786068ee6f0ba435f58f9c1a26fbe73a5db6ff9e9|
 
 workflow 路径相对于仓库根；request 路径相对于 topics/visible-flex-larger-amplitude。完整manifest与差异是交接元数据，不再作为Git中的重复源码。当前没有本入口的实际run、source head、owner末点、模型或接受数据；真实dispatch之后才能补登记。
 
@@ -35,16 +35,16 @@ R534完整plan固定：
 
 准确数量为：
 
-| 来源类别 | 数量 |
+|来源类别|数量|
 |---|---:|
-| 原225 public | 342 |
-| 原225 generated | 14 |
-| 新R532 public库 | 2 |
-| R534 public generator | 1 |
-| R534新generated views | 13 |
-| 总source_sha256集合 | 372 |
-| 当前public合计 | 345 |
-| 当前generated合计 | 27 |
+|原225 public|342|
+|原225 generated|14|
+|新R532 public库|2|
+|R534 public generator|1|
+|R534新generated views|13|
+|总source_sha256集合|372|
+|当前public合计|345|
+|当前generated合计|27|
 
 新workflow在生成之后读取真实source-views.json及其complete-source-map.json实际文件，核原receipt bytes/SHA、同run和complete/error，再逐对象比较整个sources/generated_sources与本次request。没有在生成前核尚不存在的新view。
 
@@ -60,18 +60,18 @@ R534完整plan固定：
 
 其最终来源均由R534完整plan及本次372map同时绑定，完整13件表见[已交R534接口](../notes/2026-11-16-current-owner128-same-DN-projected-model-complete-interface.md)。本次没有在workflow内猴补这些源或另写一套模型。
 
-| 项目 | 本次实际值 |
+|项目|本次实际值|
 |---|---|
-| request schema | public-live128-projected-model-original-full112-FD-fullDN-request-v1 |
-| request_number | 229 |
-| namespace | visible-live128-projected-model229 |
-| runner schema | R534-live128-projected-model-original-full112-owned-procedure-v1 |
-| fullDN schema | R534-live128-projected-model-actual63-H-original-FD-and-complete-fullDN-v1 |
-| client policy | R534-current-H-live128-projected-model-client-policy-v1 |
-| science necessary schema | R534-live128-projected-model-original-full112-necessary-v1 |
-| 原deadline schema | R493-original-full112-live128-job-deadline-v1 |
-| source preparation schema | R534-current-owner-projected-model-source-preparation-v1 |
-| source necessary schema | R534-current-owner-projected-model-source-preparation-v1-necessary-v1 |
+|request schema|public-live128-projected-model-original-full112-FD-fullDN-request-v1|
+|request_number|229|
+|namespace|visible-live128-projected-model229|
+|runner schema|R534-live128-projected-model-original-full112-owned-procedure-v1|
+|fullDN schema|R534-live128-projected-model-actual63-H-original-FD-and-complete-fullDN-v1|
+|client policy|R534-current-H-live128-projected-model-client-policy-v1|
+|science necessary schema|R534-live128-projected-model-original-full112-necessary-v1|
+|原deadline schema|R493-original-full112-live128-job-deadline-v1|
+|source preparation schema|R534-current-owner-projected-model-source-preparation-v1|
+|source necessary schema|R534-current-owner-projected-model-source-preparation-v1-necessary-v1|
 
 旧225原source contract和arithmetic全文以明确的inherited祖先对象保存。当前arithmetic明确声明用新完整projected64模型及准确lift；旧R522 paired-stage源仍在来源表，但本次不会先执行旧post stage再执行新模型。
 
@@ -95,19 +95,19 @@ workflow只有workflow_dispatch，没有push path触发。根发布后只作一�
 
 compute job原350分钟、science step320分钟保持。具体相序如下：
 
-| 顺序 | 真实工作 | 是否科学 |
+|顺序|真实工作|是否科学|
 |---|---|---|
-| 1 | 固定checkout动作、只checkout所需README/computations及六份source plans | 否 |
-| 2 | 建立当前路径环境变量，不创建科学receipt/clock | 否 |
-| 3–5 | 原Python/Node及固定numpy/scipy/g++运行环境 | 否 |
-| 6 | 调R534真实source prepare，包括完整225祖先和13新view | 否 |
-| 7 | 真实372来源与27生成集合绑定，原Python/Node语法检查 | 仅原Actions语法范围 |
-| 8 | 原64GiB启动容量合同；只按原清单删除闲置runner SDK | 否，不删科学 |
-| 9 | 新runner.prepare恢复全部原输入/source/initial guess | 否 |
-| 10 | 新runner.run建立原唯一19200钟并执行完整科学链 | 是 |
-| 11 | always读取完整source preparation必要范围 | 否 |
-| 12 | always运行当前science necessary，实际quiet和全部选择 | 只必要读回 |
-| 13 | 仅完整source/science必要均真且原runner再证quiet时清理 | 原资源scope |
+|1|固定checkout动作、只checkout所需README/computations及六份source plans|否|
+|2|建立当前路径环境变量，不创建科学receipt/clock|否|
+|3–5|原Python/Node及固定numpy/scipy/g++运行环境|否|
+|6|调R534真实source prepare，包括完整225祖先和13新view|否|
+|7|真实372来源与27生成集合绑定，原Python/Node语法检查|仅原Actions语法范围|
+|8|原64GiB启动容量合同；只按原清单删除闲置runner SDK|否，不删科学|
+|9|新runner.prepare恢复全部原输入/source/initial guess|否|
+|10|新runner.run建立原唯一19200钟并执行完整科学链|是|
+|11|always读取完整source preparation必要范围|否|
+|12|always运行当前science necessary，实际quiet和全部选择|只必要读回|
+|13|仅完整source/science必要均真且原runner再证quiet时清理|原资源scope|
 
 原语法检查只在Actions内执行。当前没有本地import/compile/AST、独审fixture或科学预跑。该步骤沿原225预检范围，不新增一个数值接受门。无C++科学编译发生在source-only步骤中；实际科学编译仍归原程序和原钟。
 
@@ -150,10 +150,10 @@ R534 source generator只输出必要文件路径/identity和complete布尔，不
 
 science necessary亦真实读文件，核当前229schema/number/run/requestSHA，再转发同一正文。两个路径不重复解释或重算科学值。输出携带各自完整bytes/SHA，report重建唯一末LF后逐字核回。
 
-| scope | compute/report实际frame |
+|scope|compute/report实际frame|
 |---|---|
-| source preparation | BEGIN_R534_PROJECTED_MODEL_SOURCE_PREPARATION_NECESSARY / END_R534_PROJECTED_MODEL_SOURCE_PREPARATION_NECESSARY |
-| science | BEGIN_REQUEST229_PROJECTED_MODEL_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY / 对应END |
+|source preparation|BEGIN_R534_PROJECTED_MODEL_SOURCE_PREPARATION_NECESSARY / END_R534_PROJECTED_MODEL_SOURCE_PREPARATION_NECESSARY|
+|science|BEGIN_REQUEST229_PROJECTED_MODEL_LIVE128_ORIGINAL_FULLDN_NECESSARY_SUMMARY / 对应END|
 
 source正文没有request_number字段；report按真实source schema、plan、coreplan、run核，不能沿旧225 reader虚构该字段。science正文有实际request_number229及requestSHA。
 

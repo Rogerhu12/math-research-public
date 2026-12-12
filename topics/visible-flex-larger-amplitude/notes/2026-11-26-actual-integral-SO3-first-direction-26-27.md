@@ -10,38 +10,38 @@
 
 参数与范数定义见[完整首方向说明](2026-11-26-direct-axisymmetric-integral-norm-full-direction.md)；采用same fixed g、原完整q.initial、明确的新integral坐标及mu=0.01，保全部四个已返回地点来源。没有用旧jet-sum checkpoint绕过原范数守卫，也没有把相同的阻尼数字冒作两范数下等价的正则化。
 
-| 身份 | 实际完整SHA256 |
+|身份|实际完整SHA256|
 |---|---|
-| reference | 0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1 |
-| scalar目标 | 6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb |
-| 原direct model | 9d4ccb16efe9a0c0f5b077c0e8919e76d1d04b06e669588b32e2de78c92f0258 |
-| carrier | b0257d9e03da36a422eab4e424942d38ccf817ac40ceb3b42be4378b1260966f |
-| 新integral norm | c06a7abc532243cc3faee0b123a4d5c7f6c109527e426dc764b1205af528c8d9 |
-| 实际band | ba5017bbbf9e8b63a63541ca39ef6636e6f691064f5aff1b81d5e9519e00b10e |
-| 实际factor | 9c04393e73929625c76514bb3b78572e949b78dddcfcfa504163484e23e22d2a |
-| equilibration | 044bdec037398e505ae5a4d9626ee24ee06b8f3c8141e44405548684ddb57be3 |
+|reference|0f0424cc7403d0ffbca22490fc9d0bc154c52c356278a800553528e77fc386c1|
+|scalar目标|6ffc1f7fc1e6196318dc27da22b6c9ffda3ee64e81223a4c815f6348cf5baebb|
+|原direct model|9d4ccb16efe9a0c0f5b077c0e8919e76d1d04b06e669588b32e2de78c92f0258|
+|carrier|b0257d9e03da36a422eab4e424942d38ccf817ac40ceb3b42be4378b1260966f|
+|新integral norm|c06a7abc532243cc3faee0b123a4d5c7f6c109527e426dc764b1205af528c8d9|
+|实际band|ba5017bbbf9e8b63a63541ca39ef6636e6f691064f5aff1b81d5e9519e00b10e|
+|实际factor|9c04393e73929625c76514bb3b78572e949b78dddcfcfa504163484e23e22d2a|
+|equilibration|044bdec037398e505ae5a4d9626ee24ee06b8f3c8141e44405548684ddb57be3|
 
 norm schema为complete-SO3-radial-H2-positive-whitening-v1，kind=integral，完整Gauss order=6、bandwidth=5。实际维数M160、J923、N2048，全部1333370自由量、45324288完整metric行，未删core、H、旋转或mean/cross责任。
 
-| runner完整输出 | 字节 | SHA256 |
+|runner完整输出|字节|SHA256|
 |---|---:|---|
-| axisymmetric-so3-integral-norm-first/report.json | 10073112 | cfe87f69a731e65abfddedfc6635ffb93af90b4fff44bee162d1f9774cd6621a |
-| initial-new-field.npz | 10720288 | 81b3dd28c7c0398c1bf87a8d60e92b45d1c879e778bca96d617e4260a175bb83 |
-| final.npz | 10720288 | 655d29f2734b00bce0097cbb16f64d3b0a33a1774ba463f285917679686427c0 |
-| axisymmetric-so3-integral-norm-first-command.json | 10691 | ac33906ed3c8af7e9b35e78ba8b1cb8675125011c43107cf9da2f7a45a6d594c |
-| 第27步完整pure readout | 40440 | 1ca66f2e65a5f0512d50aee0e83e5fab7f3c77fde7ca1e0ef93dba929b5741f0 |
+|axisymmetric-so3-integral-norm-first/report.json|10073112|cfe87f69a731e65abfddedfc6635ffb93af90b4fff44bee162d1f9774cd6621a|
+|initial-new-field.npz|10720288|81b3dd28c7c0398c1bf87a8d60e92b45d1c879e778bca96d617e4260a175bb83|
+|final.npz|10720288|655d29f2734b00bce0097cbb16f64d3b0a33a1774ba463f285917679686427c0|
+|axisymmetric-so3-integral-norm-first-command.json|10691|ac33906ed3c8af7e9b35e78ba8b1cb8675125011c43107cf9da2f7a45a6d594c|
+|第27步完整pure readout|40440|1ca66f2e65a5f0512d50aee0e83e5fab7f3c77fde7ca1e0ef93dba929b5741f0|
 
 这些大报告、字段文件和工作行都只在runner；本条只保必要标量和完整来源。新initial文件有自己的范数/身份记录，不能仅由其文件SHA不同推断原q.initial物理自由值发生改变，也不由此冒称两个完整文件逐字相同。
 
 ## 2. 真正首末读数
 
-| 量 | 初始 | 最终 |
+|量|初始|最终|
 |---|---:|---:|
-| max relative Gram | 0.5170375580125983 | 0.5063653325054447 |
-| 完整同Phi | 213.89131075534186 | 197.58457993534574 |
-| 全有限物理最大g | -0.024430047350427198 | -0.0246162690033348 |
-| curvature永久位置 | 1709 | 1757 |
-| radius永久位置 | 1709 | 1715 |
+|max relative Gram|0.5170375580125983|0.5063653325054447|
+|完整同Phi|213.89131075534186|197.58457993534574|
+|全有限物理最大g|-0.024430047350427198|-0.0246162690033348|
+|curvature永久位置|1709|1757|
+|radius永久位置|1709|1715|
 
 原pure reader实际返回同Phi改变 **-16.30673081999612**。实际1个metric方向接受，0个restoration方向；最终两mu仍0.01。所有永久位置和全部曲率分支均重读，final_feasible=true。stop_reason是declared_metric_direction_budget，metric_certified、geometry_certified与accepted_isometry均为false。
 
@@ -55,13 +55,13 @@ norm schema为complete-SO3-radial-H2-positive-whitening-v1，kind=integral，完
 
 QP耗时1522.7005101089999秒，QP区间J=67、Jtranspose=68。实际回溯仅5次：
 
-| alpha | 同Phi下降 | 全几何已读 | 实际positive g | 接受 |
+|alpha|同Phi下降|全几何已读|实际positive g|接受|
 |---:|---|---|---:|---|
-| 1.0 | false | false | null | false |
-| 0.5 | false | false | null | false |
-| 0.25 | true | true | 1.5516891584872368 | false |
-| 0.125 | true | true | 0.2485949195432704 | false |
-| 0.0625 | true | true | 0.0 | true |
+|1.0|false|false|null|false|
+|0.5|false|false|null|false|
+|0.25|true|true|1.5516891584872368|false|
+|0.125|true|true|0.2485949195432704|false|
+|0.0625|true|true|0.0|true|
 
 各trial的actual_read_error均为null。前两次在Phi门被拒绝，没有实际全几何值；不能填造其K或将null补零。中间两次虽下降仍被实际物理g拒绝；当前紧凑返回没有分别列其全部家族或最坏地址，本条不猜某一个家族。最后positive g为0只是非负违反量；完整末最大g确为前节所列负数。
 

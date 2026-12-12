@@ -19,12 +19,12 @@ The first actual parent is recorded in
 
 ## Frozen source identities
 
-| Independent source | Bytes | SHA-256 |
-| --- | ---: | --- |
-| geometry_20261114_condensed_local_inequality_qp.py | 17551 | ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173 |
-| geometry_20261114_condensed_projection_warm.py | 28324 | 5d398d3d702e0fd93af3777504fc1d4e918110c7e5f0683601eac5d21c49914a |
-| geometry_20261114_condensed_projection_response.py | 2600 | 461b0d48068dba6cfcb62974c1e8f16889b1bd8ca5bd4b86e1bf6a3e09ac83b8 |
-| root_20261114_complete_local_qp_condensation.py | 40393 | 84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b |
+|Independent source|Bytes|SHA-256|
+|---|---:|---|
+|geometry_20261114_condensed_local_inequality_qp.py|17551|ea93b88df867bd2d365bb783963ad4455d652057252384c2eecba899433e2173|
+|geometry_20261114_condensed_projection_warm.py|28324|5d398d3d702e0fd93af3777504fc1d4e918110c7e5f0683601eac5d21c49914a|
+|geometry_20261114_condensed_projection_response.py|2600|461b0d48068dba6cfcb62974c1e8f16889b1bd8ca5bd4b86e1bf6a3e09ac83b8|
+|root_20261114_complete_local_qp_condensation.py|40393|84792d912120058c19c90097c5de7ded6f82ffea8aba61a8ac34c3eb961cac0b|
 
 The original complete block QR remains
 **596356c06f710869b3bc26931ddaa87d66fe892bcf7920a25b42453b66bfa722**.
@@ -43,10 +43,10 @@ not an extra research acceptance gate.
 
 The first parent pair is the preserved request42 output:
 
-| Input | SHA-256 |
-| --- | --- |
-| warm-001.json.gz | 3dd623e90edb97ff113bebddd09445d64b916626a8fb1821fd35e69beabdc317 |
-| driver-status.json | 26272c6ca8e1a5ba1db2bb96cc749dca74cddc025bcd1a5a9864f149d4a16d04 |
+|Input|SHA-256|
+|---|---|
+|warm-001.json.gz|3dd623e90edb97ff113bebddd09445d64b916626a8fb1821fd35e69beabdc317|
+|driver-status.json|26272c6ca8e1a5ba1db2bb96cc749dca74cddc025bcd1a5a9864f149d4a16d04|
 
 They occur under
 [the original request42 output](public-actions-43623850723-1-twelvequeryqr/twelve-query-qr-warm).
@@ -217,19 +217,19 @@ complete readback follows that original source's policy.
 
 The first planned values are:
 
-| Budget or algorithm parameter | Value |
-| --- | ---: |
-| Overall original warm budget | 1200 seconds |
-| Condensation/local-QP candidate budget | 600 seconds |
-| Original trial and preservation reserve | 90 seconds |
-| Complete recovery start reserve | 30 seconds |
-| Maximum local working rows | 256 |
-| Local dual sweeps per working stage | 200 |
-| Original LSMR limit | 200 |
-| Original baseline C sweeps | 200 |
-| Original nonlinear trial levels | 17 |
-| Original model count | 1 |
-| Lambda | 270 |
+|Budget or algorithm parameter|Value|
+|---|---:|
+|Overall original warm budget|1200 seconds|
+|Condensation/local-QP candidate budget|600 seconds|
+|Original trial and preservation reserve|90 seconds|
+|Complete recovery start reserve|30 seconds|
+|Maximum local working rows|256|
+|Local dual sweeps per working stage|200|
+|Original LSMR limit|200|
+|Original baseline C sweeps|200|
+|Original nonlinear trial levels|17|
+|Original model count|1|
+|Lambda|270|
 
 The original C direction is retained before attempting the new
 candidate. A declared factorization, condensation, local numerical, or
@@ -294,14 +294,14 @@ to the current ledger.
 
 Additional outputs include:
 
-| Output | Meaning |
-| --- | --- |
-| condensed-live-model-binding.json | The original A object/weights/g/B/parent identities used by the new module |
-| condensed-QP-result.json.gz | Complete original computed metadata and references to preserved arrays |
-| condensed-array-manifest.json | Every actual array part and original byte hash |
-| condensed-versus-C-comparison.json | Actual same-full-objective selection, posterior, and fallback status |
-| condensed-QP-summary.json | Small scalar/metadata summary; complete arrays and histories remain in the result |
-| condensed-root directory, when requested | Raw local root/affine/gradient/center/recovery evidence and library reports |
+|Output|Meaning|
+|---|---|
+|condensed-live-model-binding.json|The original A object/weights/g/B/parent identities used by the new module|
+|condensed-QP-result.json.gz|Complete original computed metadata and references to preserved arrays|
+|condensed-array-manifest.json|Every actual array part and original byte hash|
+|condensed-versus-C-comparison.json|Actual same-full-objective selection, posterior, and fallback status|
+|condensed-QP-summary.json|Small scalar/metadata summary; complete arrays and histories remain in the result|
+|condensed-root directory, when requested|Raw local root/affine/gradient/center/recovery evidence and library reports|
 
 The optional raw local-root files can exceed the repository's individual
 file-publication limit. They stay in the complete Actions artifact and

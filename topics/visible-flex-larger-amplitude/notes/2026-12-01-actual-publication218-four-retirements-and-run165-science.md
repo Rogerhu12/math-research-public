@@ -8,16 +8,16 @@ The sole root publication used control e787201dc29325e719f62fbef868198698b6bc59,
 
 Each item performed a real partial-clone CLI pull --rebase and immediately checked both READMEs. Their actual Git identities remained 7995ed481ede27c17bd5bc67b80604612403a328 and ae89a2f979b9505f32f3c8fe44a30b97d63e249e. The read rule17 diff was already recorded; no API metadata observation is called a pull. Successful ordinary commits are:
 
-| Item | Actual main commit | Successful attempt | Topic before (B) | Topic after (B) |
+|Item|Actual main commit|Successful attempt|Topic before (B)|Topic after (B)|
 |---|---|---:|---:|---:|
-| NAV218 | a50de75f65dd94105ce23e2d9c8996bb0dee2bff | 1 | 199892249 | 199891232 |
-| R1288 | 8a89c42d3f5b9f66519e5adad139c6c9a34d1220 | 1 | 199891232 | 199909798 |
-| RET105 | 302be12a4e9792ece16da249d89e84972b15d14a | 3 | 199909798 | 199871198 |
-| RET108 | 6b06d2e4776421c12a6f317f94f7874c557b376c | 3 | 199871198 | 199828591 |
-| RET109 | 06de3cda1da35d0a9e2f9e4b88516aa5e1af1421 | 1 | 199828591 | 199775359 |
-| RET124 | 7769446520e0bcbc78f8c67e8dbe757dd1452140 | 1 | 199775359 | 199653072 |
-| SCIENCE165 | 2d1ef93eab63b63fc9ae9751b0b72ac724137d1b | 1 | 199653072 | 199802256 |
-| ACTUAL216217 | f891c7902af445af9078741e9f7059aad08155e6 | 1 | 199802256 | 199814455 |
+|NAV218|a50de75f65dd94105ce23e2d9c8996bb0dee2bff|1|199892249|199891232|
+|R1288|8a89c42d3f5b9f66519e5adad139c6c9a34d1220|1|199891232|199909798|
+|RET105|302be12a4e9792ece16da249d89e84972b15d14a|3|199909798|199871198|
+|RET108|6b06d2e4776421c12a6f317f94f7874c557b376c|3|199871198|199828591|
+|RET109|06de3cda1da35d0a9e2f9e4b88516aa5e1af1421|1|199828591|199775359|
+|RET124|7769446520e0bcbc78f8c67e8dbe757dd1452140|1|199775359|199653072|
+|SCIENCE165|2d1ef93eab63b63fc9ae9751b0b72ac724137d1b|1|199653072|199802256|
+|ACTUAL216217|f891c7902af445af9078741e9f7059aad08155e6|1|199802256|199814455|
 
 RET105 and RET108 each had two actual non-fast-forward rejections. Each rejection was followed immediately by a real pull --rebase, immediate dual-README verification, preservation of current upstream work and another ordinary push. The successful commits above are distinct from the rejected candidates. Other six items succeeded on their first attempt. The full publication's observed topic count changed from 199892249 to 199814455; intermediate concurrent main changes retain their own identities in the complete event list below.
 
@@ -25,12 +25,12 @@ RET105 and RET108 each had two actual non-fast-forward rejections. Each rejectio
 
 Only the six original ended report copies named in their four manifests were retired. Run124's overall run was cancelled: only its three independently completed jobs qualified; its unknown standard-forward report remains. Every original scientific conclusion, complete generating source, whole parameter set, independent actual input, active parent and exact historical report identity remains recoverable through the retained recipes. The source and consumer qualification includes the separately reviewed new Run165 source packet; it is not asserted that the earlier bounded review of Runs105--164 already included a later input. No scientific recomputation, fixture, or new gate was imposed.
 
-| Run | Original copies (B) | Complete recipes (B) | Actual receipt (B) | Direct net (B) | Whole-topic actual reduction (B) |
+|Run|Original copies (B)|Complete recipes (B)|Actual receipt (B)|Direct net (B)|Whole-topic actual reduction (B)|
 |---|---:|---:|---:|---:|---:|
-| 105 | 62146 | 19590 | 2885 | 39671 | 38600 |
-| 108 | 66472 | 19913 | 2881 | 43678 | 42607 |
-| 109 | 77487 | 20299 | 2885 | 54303 | 53232 |
-| 124 | 151302 | 23909 | 3617 | 123776 | 122287 |
+|105|62146|19590|2885|39671|38600|
+|108|66472|19913|2881|43678|42607|
+|109|77487|20299|2885|54303|53232|
+|124|151302|23909|3617|123776|122287|
 
 The four direct nets total 261428 bytes; their separate whole-topic reductions total 256726 bytes after their real navigation edits. The previously recorded 194, 205 and 157 retirements are not counted again. The planned 10000-byte allowance per receipt was only an upper bound; the table uses the complete actual receipts.
 

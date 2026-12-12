@@ -6,10 +6,10 @@
 
 ## 1. 完整交付与唯一入口
 
-| 角色 | 路径 | UTF-8 字节 | SHA256 |
+|角色|路径|UTF-8 字节|SHA256|
 |---|---|---:|---|
-| 新源 | computations/geometry_20261116_actual_prefix_R601_metric_transport.py | 31602 | 4b49ea2a80ef8215d04fda4d607f6bb288a31728c927e0beddbec56f1da6d4fe |
-| 数学与来源证明 | results/R610-actual-prefix-anchor-and-R601-relative-metric-transport.md | 20682 | cab5c2e3cee0abc91acd1e4c641d05320566a8090110914b7b04a3334412f4c8 |
+|新源|computations/geometry_20261116_actual_prefix_R601_metric_transport.py|31602|4b49ea2a80ef8215d04fda4d607f6bb288a31728c927e0beddbec56f1da6d4fe|
+|数学与来源证明|results/R610-actual-prefix-anchor-and-R601-relative-metric-transport.md|20682|cab5c2e3cee0abc91acd1e4c641d05320566a8090110914b7b04a3334412f4c8|
 
 源 schema 为 R610-actual-prefix-anchor-and-R601-relative-metric-transport-v1。唯一公开构造入口为：
 
@@ -42,12 +42,12 @@ observer.summary(
 
 构造首先要求 GITHUB_ACTIONS=true、GITHUB_REPOSITORY=Rogerhu12/math-research-public。源码自己的 HERE、各实际模块路径和全部文件 SHA 都取自该公开 checkout 的 computations；不能把复制来的同名对象或另一个运行的 summary 传入。
 
-| 原对象 | 完整源字节/SHA256 | 真实约束 |
+|原对象|完整源字节/SHA256|真实约束|
 |---|---|---|
-| R601 | 23113 / 12450be1cbdd289b69f74535d98fa42586506709244ed066b338c98cd494490d | geometry_20261116_actual_analytic_saved_RHS_C1_defect.py 的真实类与模块 |
-| Active | 33310 / 675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b | geometry_20261115_shared_active_interval_balls.py 的原完整 prefix 方法 |
-| metric kernel | 35473 / a601e5b5dca3c7d87ea7b78a4eb0cebf0b7884d9d4663570f262d6cda578ed17 | geometry_20261115_shared_field_relative_metric.py 的实际模块 |
-| 保存场原材料内核 | 16911 / 51eab8cdc878e22ad2c57bab129b1ef31463799596fcc40399fd8b0714ccbea0 | geometry_20261114_large_core_saved_prefix.py，仍在实际 loader 已核来源闭包内 |
+|R601|23113 / 12450be1cbdd289b69f74535d98fa42586506709244ed066b338c98cd494490d|geometry_20261116_actual_analytic_saved_RHS_C1_defect.py 的真实类与模块|
+|Active|33310 / 675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|geometry_20261115_shared_active_interval_balls.py 的原完整 prefix 方法|
+|metric kernel|35473 / a601e5b5dca3c7d87ea7b78a4eb0cebf0b7884d9d4663570f262d6cda578ed17|geometry_20261115_shared_field_relative_metric.py 的实际模块|
+|保存场原材料内核|16911 / 51eab8cdc878e22ad2c57bab129b1ef31463799596fcc40399fd8b0714ccbea0|geometry_20261114_large_core_saved_prefix.py，仍在实际 loader 已核来源闭包内|
 
 R601 的 tubes、field、current、saved、api、check、M、N、sqrt_bits 原对象直接复用。其中 saved 是 R596 的已绑定完整缺陷观察对象；field.saved 才是实际保存场 loader。两个层次不可混用。R610 核 tubes.field、saved.field、current.field 是同一个 field，核 saved.check、tubes.budget_check 与 R601.check 是同一个 callable。
 
@@ -73,15 +73,15 @@ describe 返回完整 binding 的深拷贝及准确有理值的字符串表示�
 
 对 prefix terminal，retire 要求：
 
-| 检查 | 含义 |
+|检查|含义|
 |---|---|
-| retired/split/terminal 与 R553 当前 committed/split/terminal 相等 | 立即跟随同一原 retirement，拒绝跳过或重复 |
-| R553 last_observed_address 等于当前 cell | 同一个实际 cell |
-| diagnostic schema/cell 正确且 available=true | 当前完整可用诊断 |
-| scalar_box.actual_same_target_return 是原同次 context | 不从第二次目标求值或旧缓存借半径 |
-| context 原 numeric s 区间等于 cell.radial | 同一完整闭径向域 |
-| context.radius 等于 scalar_box.A 且 A 下界正 | 同一次半径外包与正分母 |
-| cell 在实际 prefix piece 两闭端点内 | 不混片、不把尾部当当前前缀 |
+|retired/split/terminal 与 R553 当前 committed/split/terminal 相等|立即跟随同一原 retirement，拒绝跳过或重复|
+|R553 last_observed_address 等于当前 cell|同一个实际 cell|
+|diagnostic schema/cell 正确且 available=true|当前完整可用诊断|
+|scalar_box.actual_same_target_return 是原同次 context|不从第二次目标求值或旧缓存借半径|
+|context 原 numeric s 区间等于 cell.radial|同一完整闭径向域|
+|context.radius 等于 scalar_box.A 且 A 下界正|同一次半径外包与正分母|
+|cell 在实际 prefix piece 两闭端点内|不混片、不把尾部当当前前缀|
 
 每一条返回记录都有原 cell/decision/index、完整 diagnostic identity、paid、入口候选状态、完整 reasons/error。每个原 ledger 行保该完整短记录。组件只另存计数、滚动 SHA、首末 unpaid；必要正文不冒原所有 ledger 行已逐条传回。
 
@@ -105,14 +105,14 @@ rho 下界取当前 field.rho_lower，并核与当前 field.saved.rho_lower_exac
 
 完整返回 actual_complete_anchor 包含：
 
-| 字段组 | 返回内容 |
+|字段组|返回内容|
 |---|---|
-| 原字节/维度 | 首节点词数、core词数、两组 SHA、全部模式残差 rows 的 identity |
-| 实际残差和 | r0-1、B_r、B_t_without_radius_difference、B_t、B_z |
-| 完整材料 | full_material_density_lower/upper |
-| 准确目标 | actual_entry_radius_enclosure、max abs(1-A0)、候选数、首末 witness |
-| 向外锚 | 平方和、向外 sqrt、complete_entry_relative_angular_length_error_upper |
-| 范围标记 | core-entry_r、各z模式、A0均未假设相等或为零；原BC打印值未代替准确值 |
+|原字节/维度|首节点词数、core词数、两组 SHA、全部模式残差 rows 的 identity|
+|实际残差和|r0-1、B_r、B_t_without_radius_difference、B_t、B_z|
+|完整材料|full_material_density_lower/upper|
+|准确目标|actual_entry_radius_enclosure、max abs(1-A0)、候选数、首末 witness|
+|向外锚|平方和、向外 sqrt、complete_entry_relative_angular_length_error_upper|
+|范围标记|core-entry_r、各z模式、A0均未假设相等或为零；原BC打印值未代替准确值|
 
 逐模式量及完整推导见证明§5。代码不查询新角网格，不缩模式，不删除两 mean，不作第二次 DFT/FFT，也不调用新的 field six jets。其锚为
 
@@ -153,18 +153,18 @@ complete_prefix_unprojected_physical_RHS_world_phi_derivative_upper
 
 最终完整 bound 的核心字段为：
 
-| 返回字段 | 形成式或责任 |
+|返回字段|形成式或责任|
 |---|---|
-| complete_unprojected_RHS_C0_upper / complete_unprojected_RHS_world_phi_C1_upper | 同一实际 R601 的 B0/B1 |
-| complete_relative_radial_defect_upper | 向上 B0/mu_lower |
-| complete_abs_angular_length_radial_derivative_upper | 向上 B1/(A_lower*rho_lower) |
-| actual_numeric_prefix_radial_length | 原完整 L_numeric |
-| complete_radial_transport_integral_upper | 向上 L_numeric 乘上行输运率 |
-| complete_relative_angular_length_error_upper | 向上 q0 加完整径向积分 |
-| normalized_Gram_absolute_entry_upper | a=2delta+delta²、b=delta(1+q)、c=2q+q²，逐步向上 |
-| complete_prefix_relative_Gram_operator_upper | 向上 (a+c+sqrt((a-c)²+4b²))/2 |
-| actual_complete_anchor / actual_R553_complete_positive_domain_lower | 全部实际锚和正分母 |
-| actual_R601_complete_bound_identity / actual_complete_original_cell_ledger | 同一次原输入与完整覆盖责任 |
+|complete_unprojected_RHS_C0_upper / complete_unprojected_RHS_world_phi_C1_upper|同一实际 R601 的 B0/B1|
+|complete_relative_radial_defect_upper|向上 B0/mu_lower|
+|complete_abs_angular_length_radial_derivative_upper|向上 B1/(A_lower*rho_lower)|
+|actual_numeric_prefix_radial_length|原完整 L_numeric|
+|complete_radial_transport_integral_upper|向上 L_numeric 乘上行输运率|
+|complete_relative_angular_length_error_upper|向上 q0 加完整径向积分|
+|normalized_Gram_absolute_entry_upper|a=2delta+delta²、b=delta(1+q)、c=2q+q²，逐步向上|
+|complete_prefix_relative_Gram_operator_upper|向上 (a+c+sqrt((a-c)²+4b²))/2|
+|actual_complete_anchor / actual_R553_complete_positive_domain_lower|全部实际锚和正分母|
+|actual_R601_complete_bound_identity / actual_complete_original_cell_ledger|同一次原输入与完整覆盖责任|
 
 sqrt 使用实际 R601.api 中原 R521 的 sqrt_bounds；其余向上用同一 R580 relative_dyadic_bounds 的上端点。每步形成前调用同一原 check，逐模式形成也用它。没有新容差、额外 q<1 门或取最小值覆盖原 metric 结果的逻辑。
 

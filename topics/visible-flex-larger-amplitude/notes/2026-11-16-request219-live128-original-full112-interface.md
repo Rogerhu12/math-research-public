@@ -25,31 +25,31 @@
 
 所有16运行源均小于100KB，合计376388B；数学C++展开、source diff与交接manifest不是额外Git发表件。334项完整pin位于request的 `source_sha256`，包括原组件、原full112消费者与actual63完整producer/import祖先。历史pin不表示该历史实验入口被执行。
 
-| # | 文件 | bytes | SHA-256 | 实际作用 |
+|#|文件|bytes|SHA-256|实际作用|
 |---:|---|---:|---|---|
-| 1 | [exact_20261116_binary128_live_response_projection.py](../computations/exact_20261116_binary128_live_response_projection.py) | 19902 | b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e | 准确 binary128 word/hex → binary64，一次 RN-even |
-| 2 | [geometry_20261116_native128_live_scalar_source.py](../computations/geometry_20261116_native128_live_scalar_source.py) | 15897 | 06a257765276863a487c1b2db6a13990c0dd6ec7dca4bc5422eda4af63d3bb2b | 委托原 qualified C++，增加13/9 raw scalar出口 |
-| 3 | [geometry_20261116_live128_actual91_seed.py](../computations/geometry_20261116_live128_actual91_seed.py) | 9131 | 219f5f8b26af05c17e596a1534e1fe5390c72ecb895de3b5606505525b8e429a | 全 actual91 failed73 artifact绑定，仅初猜 |
-| 4 | [geometry_20261116_live128_final_components.py](../computations/geometry_20261116_live128_final_components.py) | 32027 | 2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866 | 同call四组件launcher独立来源view |
-| 5 | [geometry_20261116_live128_response_assembly.py](../computations/geometry_20261116_live128_response_assembly.py) | 28584 | 08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb | 完整组件与投影 → 原 normal response |
-| 6 | [geometry_20261116_live128_same_call_owner.py](../computations/geometry_20261116_live128_same_call_owner.py) | 18850 | 5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5 | 原持久128 owner工程view、same-call/deadline |
-| 7 | [exact_20261116_live128_current576_system.py](../computations/exact_20261116_live128_current576_system.py) | 28975 | e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2 | 当前完整withJ十数组与R273来源绑定 |
-| 8 | [exact_20261116_live128_current576_chain_qr.py](../computations/exact_20261116_live128_current576_chain_qr.py) | 21830 | faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49 | 原完整R273 chain QR数学体 |
-| 9 | [geometry_20261116_live128_current_call.mjs](../computations/geometry_20261116_live128_current_call.mjs) | 34356 | c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21 | 每次真实H捕获、literal/physical packet及同步call |
-| 10 | [geometry_20261116_live128_call_pipeline.py](../computations/geometry_20261116_live128_call_pipeline.py) | 19240 | 137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8 | clock/factor/solve-response三真实phase |
-| 11 | [geometry_20261116_live128_worker.mjs](../computations/geometry_20261116_live128_worker.mjs) | 8167 | 8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72 | 原36cf协议view、原warm与verbatim响应 |
-| 12 | [geometry_20261116_live128_owned_process.py](../computations/geometry_20261116_live128_owned_process.py) | 9068 | 1516306f3ead5a5e8b54f389da172ef9544298b13ccf659c390cb874d26ed6a7 | pid/start-time/session/group及真实quiet |
-| 13 | [geometry_20261116_live128_tail_client.py](../computations/geometry_20261116_live128_tail_client.py) | 30316 | 9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894 | 原1cdf solve正文、newlive构造/close |
-| 14 | [geometry_20261116_live128_original_full_dn.py](../computations/geometry_20261116_live128_original_full_dn.py) | 35318 | 63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e | 原7ba actual63→FD→fullDN数学体 |
-| 15 | [geometry_20261116_live128_original_fullDN_owned_run.py](../computations/geometry_20261116_live128_original_fullDN_owned_run.py) | 29477 | 64126513260ad2790b9a5561a6536f43a1eadfde3313b0f20e19236bcb8c13a7 | 恢复原输入、一个19200钟、原rules与owned生命周期 |
-| 16 | [root_20261116_live128_original_fullDN_necessary.py](../computations/root_20261116_live128_original_fullDN_necessary.py) | 35250 | a585f94bede489a1849e4776cac6909c6d0aad248102a1ac1fcccd8e56563888 | 单90KB必要返回、完整错误/未付范围 |
+|1|[exact_20261116_binary128_live_response_projection.py](../computations/exact_20261116_binary128_live_response_projection.py)|19902|b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e|准确 binary128 word/hex → binary64，一次 RN-even|
+|2|[geometry_20261116_native128_live_scalar_source.py](../computations/geometry_20261116_native128_live_scalar_source.py)|15897|06a257765276863a487c1b2db6a13990c0dd6ec7dca4bc5422eda4af63d3bb2b|委托原 qualified C++，增加13/9 raw scalar出口|
+|3|[geometry_20261116_live128_actual91_seed.py](../computations/geometry_20261116_live128_actual91_seed.py)|9131|219f5f8b26af05c17e596a1534e1fe5390c72ecb895de3b5606505525b8e429a|全 actual91 failed73 artifact绑定，仅初猜|
+|4|[geometry_20261116_live128_final_components.py](../computations/geometry_20261116_live128_final_components.py)|32027|2369787d7454c4f3d0e9f91cbf4f82327f73046bc637c6180361bff877d0b866|同call四组件launcher独立来源view|
+|5|[geometry_20261116_live128_response_assembly.py](../computations/geometry_20261116_live128_response_assembly.py)|28584|08d48b55934e5306258d70a26aa8f8f57c89f71b45f6175b777ab46405cd43eb|完整组件与投影 → 原 normal response|
+|6|[geometry_20261116_live128_same_call_owner.py](../computations/geometry_20261116_live128_same_call_owner.py)|18850|5c1d4908fe6cca3917ef8ad6ed6269251e29b99efbb81e54b91b4f43391fc3b5|原持久128 owner工程view、same-call/deadline|
+|7|[exact_20261116_live128_current576_system.py](../computations/exact_20261116_live128_current576_system.py)|28975|e37b13457b9dd9cbd0e918a2bf98988b5027b49fad5c54ffd824016dd2efa7c2|当前完整withJ十数组与R273来源绑定|
+|8|[exact_20261116_live128_current576_chain_qr.py](../computations/exact_20261116_live128_current576_chain_qr.py)|21830|faac8b013b9151ba92760962d4303c847301a9057834e7230ab37ea6d0c04b49|原完整R273 chain QR数学体|
+|9|[geometry_20261116_live128_current_call.mjs](../computations/geometry_20261116_live128_current_call.mjs)|34356|c20af799243d35a045c9c5be7900fbd19bb8b391acb9efb26fe9c5265566cd21|每次真实H捕获、literal/physical packet及同步call|
+|10|[geometry_20261116_live128_call_pipeline.py](../computations/geometry_20261116_live128_call_pipeline.py)|19240|137cc95996dca1d876640fb81e4fd3290d41e32e9b23027cb29d103b5cb0eda8|clock/factor/solve-response三真实phase|
+|11|[geometry_20261116_live128_worker.mjs](../computations/geometry_20261116_live128_worker.mjs)|8167|8cc51b3e1a1c232c8b5769ef1cfc39261deb7aba84d0b8365b62cbf88c270b72|原36cf协议view、原warm与verbatim响应|
+|12|[geometry_20261116_live128_owned_process.py](../computations/geometry_20261116_live128_owned_process.py)|9068|1516306f3ead5a5e8b54f389da172ef9544298b13ccf659c390cb874d26ed6a7|pid/start-time/session/group及真实quiet|
+|13|[geometry_20261116_live128_tail_client.py](../computations/geometry_20261116_live128_tail_client.py)|30316|9f32e5ddd376016e51f678d9f0328727e63d8aacb5c4583046dc705949cc1894|原1cdf solve正文、newlive构造/close|
+|14|[geometry_20261116_live128_original_full_dn.py](../computations/geometry_20261116_live128_original_full_dn.py)|35318|63bbbefcfda8ae5761be314da743afc5291ad1a83749cf6d554003d429f5508e|原7ba actual63→FD→fullDN数学体|
+|15|[geometry_20261116_live128_original_fullDN_owned_run.py](../computations/geometry_20261116_live128_original_fullDN_owned_run.py)|29477|64126513260ad2790b9a5561a6536f43a1eadfde3313b0f20e19236bcb8c13a7|恢复原输入、一个19200钟、原rules与owned生命周期|
+|16|[root_20261116_live128_original_fullDN_necessary.py](../computations/root_20261116_live128_original_fullDN_necessary.py)|35250|a585f94bede489a1849e4776cac6909c6d0aad248102a1ac1fcccd8e56563888|单90KB必要返回、完整错误/未付范围|
 
 入口：
 
-| 文件 | bytes | SHA-256 |
+|文件|bytes|SHA-256|
 |---|---:|---|
-| [public-live128-original-full112-FD-fullDN-request.json](../computations/public-live128-original-full112-FD-fullDN-request.json) | 52615 | 1c9400110f65f5930f833142a85a48ce389df7f652c385fd2435676c369b251b |
-| [.github/workflows/visible-larger-public-live128-original-fullDN.yml](../../../.github/workflows/visible-larger-public-live128-original-fullDN.yml) | 13262 | a32461ef6a9da97213391eebfa63ae1250573c5ee2909471b5281506ade133e5 |
+|[public-live128-original-full112-FD-fullDN-request.json](../computations/public-live128-original-full112-FD-fullDN-request.json)|52615|1c9400110f65f5930f833142a85a48ce389df7f652c385fd2435676c369b251b|
+|[.github/workflows/visible-larger-public-live128-original-fullDN.yml](../../../.github/workflows/visible-larger-public-live128-original-fullDN.yml)|13262|a32461ef6a9da97213391eebfa63ae1250573c5ee2909471b5281506ade133e5|
 
 相对原7ba模板的变化均是本条明确的真实来源、live响应、预算共享、生命周期和必要读回。原fullDN的profile/physical boundary/FD/full_argv数学体保留。没有把原context的source字符串改成旧源SHA后仍执行新函数。
 
@@ -57,15 +57,15 @@
 
 六份输入仅在Actions通过固定历史commit/path/blob恢复。历史commit固定为 `8bd267107cc8710d371f3b62c02986655ac965b0`。完整path和Git blob在request逐项给出；下面只列必要角色和原内容身份。
 
-| 角色 | 实际字节 | SHA-256 |
+|角色|实际字节|SHA-256|
 |---|---:|---|
-| 原accepted96 gzip | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| actual63 warm-001 gzip | 4799943 | 6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a |
-| actual63 status gzip | 231286 | 6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005 |
-| 上行解压后的原status | 1810333 | 8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46 |
-| T112 config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| frozen ledger ready | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| frozen stored ready | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+|原accepted96 gzip|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|actual63 warm-001 gzip|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a|
+|actual63 status gzip|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005|
+|上行解压后的原status|1810333|8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46|
+|T112 config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|frozen ledger ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|frozen stored ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
 
 actual63 run43646179305，原source `db6d728f30ee2d0c9ea62c96c622d8d85d2354b2`。status只解压，不重序列化后冒原SHA。原warm中的 `/complete_scalar_profile/complete_original_port` 全对象写入一个**新**临时port transport，记录其新的真实身份；不伪称这就是某个旧port文件的字节。
 
@@ -126,22 +126,22 @@ noJ接口也是真当前H。此实现可能为物理readout形成完整stage和e
 
 原prefix/fullDN参数：
 
-| 参数 | 值/范围 |
+|参数|值/范围|
 |---|---|
-| field/tail M；spacing | 112；2 |
-| 原角quadrature与warm N | 2048 |
-| material / physical test angles | 4096 / 4096 |
-| 原node heap | 6144MiB |
-| jac_workers | 2 |
-| fullDN max_nodes | 1200 |
-| outer_iterations | 8 |
-| extension_step / taper_fraction | 0.005 / 0.4 |
-| R273 eta / exact_workers / factor bytes cap | 字符串"1" / 2 / 2147483648 |
-| 原owner | 32方向 × 10trial，tol2e−9 |
-| affine FD | 2×10方向；3层；2 Richardson；5e−5及原收缩 |
-| prefix inner Newton | 原17trial |
-| 原RMS / boundary门 | 1e−6 / 1e−11 |
-| 原最终native与物理audit | 真正fresh执行，全原责任 |
+|field/tail M；spacing|112；2|
+|原角quadrature与warm N|2048|
+|material / physical test angles|4096 / 4096|
+|原node heap|6144MiB|
+|jac_workers|2|
+|fullDN max_nodes|1200|
+|outer_iterations|8|
+|extension_step / taper_fraction|0.005 / 0.4|
+|R273 eta / exact_workers / factor bytes cap|字符串"1" / 2 / 2147483648|
+|原owner|32方向 × 10trial，tol2e−9|
+|affine FD|2×10方向；3层；2 Richardson；5e−5及原收缩|
+|prefix inner Newton|原17trial|
+|原RMS / boundary门|1e−6 / 1e−11|
+|原最终native与物理audit|真正fresh执行，全原责任|
 
 初始current H由实际whole field计算，不是额外控制配方。原affine boundary、constant-core/parameter漂移、physical RMS、原域、二阶mean接缝和final cut audit都保留。最终finite-fullDN接受也不等于闭面目标完成。
 
@@ -149,17 +149,17 @@ noJ接口也是真当前H。此实现可能为物理readout形成完整stage和e
 
 选择原7ba的350分钟job、320分钟science。source/input恢复在科学钟开始前；一次19200秒科学钟开始在原rules初次同步及第一次native factory之前。所有未来H共用它。
 
-| 资源 | 声明 |
+|资源|声明|
 |---|---:|
-| 全科学绝对钟 | 19200秒一次 |
-| 最后关闭/读回reserve | 120秒 |
-| R273 factor process上限 | 19200秒，按剩余裁切 |
-| owner / fresh replay | 6000 / 1200秒 |
-| stage / boundary / endpoint / audit science cap | 8000 / 600 / 600 / 1800秒 |
-| component threads | 4 |
-| 初始临时可用空间计划 | 64GiB |
-| 运行中free空间停止值 | 2GiB |
-| 原outer最多未缓存协议调用 | 1+2×8+1=18 |
+|全科学绝对钟|19200秒一次|
+|最后关闭/读回reserve|120秒|
+|R273 factor process上限|19200秒，按剩余裁切|
+|owner / fresh replay|6000 / 1200秒|
+|stage / boundary / endpoint / audit science cap|8000 / 600 / 600 / 1800秒|
+|component threads|4|
+|初始临时可用空间计划|64GiB|
+|运行中free空间停止值|2GiB|
+|原outer最多未缓存协议调用|1+2×8+1=18|
 
 组件仍保原binding/compile/readback等开销和audit预留，实际allocations写原receipt。上述是上限，**不是每call拥有新19200秒**，也不是阶段可同时各用其上限。资源不足时保存真正pending/error；不改变数值接受阈值，不保证第一call或18call必能完成。
 

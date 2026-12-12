@@ -10,8 +10,8 @@
 
 本次独立实验把原物理点逆像工作的 `sample_inverse_depth` 从24明确改为2，保留原32bit工作目标、全部物理点计划、完整C/root族、全部112 far频率及原BVP/末门。真实采样现在返回：
 
-| 原字段 | 本次实际值 |
-| --- | ---: |
+|原字段|本次实际值|
+|---|---:|
 | `completed` | true |
 | `native_geometry_ready` | true |
 | `complete_unique_sample_points` / `actual_point_count` | 13850 |
@@ -44,8 +44,8 @@ candidate binding 随后真实形成当前native配置、完整十参BVP配方�
 
 完整原日志包括原逐行时间戳和BOM。解析只在每物理行去掉一个行首BOM及原时间戳；下表原SHA未做此规范化。
 
-| job | 原日志字节 | SHA256 | 物理行数，含末空行 |
-| --- | ---: | --- | ---: |
+|job|原日志字节|SHA256|物理行数，含末空行|
+|---|---:|---|---:|
 | compute133111042532 | 614288 | `94841c2226c8a654a71e1f33f01bb62fa5c79b067b2976b6dedf56b11b37fa63` | 2290 |
 | report133152030600 | 343336 | `bc30aafaeb4a1ec5eabd2b62082fcf86b726d22d8c378295b2b9ebbc85a5c91d` | 122 |
 
@@ -53,8 +53,8 @@ compute原日志从05:29:22.4143501Z开始，末系统警告时间07:24:02.10354
 
 下表按原reader/step output的实际字节口径。**C主摘要无末LF；另五项含一个末LF。** 没有把两种口径混用。
 
-| 必要scope | 实际字节口径 | 字节 | SHA256 |
-| --- | --- | ---: | --- |
+|必要scope|实际字节口径|字节|SHA256|
+|---|---|---:|---|
 | C完整主摘要 | 无末LF | 37550 | `45b12518f49538ce5b7f3b3e0c53182677fb2b31b675deb548776b806de5a6b1` |
 | 原cut完整2jet | 含末LF | 5831 | `7c74328ef9568d04d420799caf1d2e23aca0332b4cc7d8c58e89a40e2b2e05c4` |
 | 原deep112必要 | 含末LF | 7327 | `d54fbe210a912adce8feeffebd83cb26454e9e3ddcbb01384af27334d074c67e` |
@@ -93,8 +93,8 @@ report原 `request205_report_transport_scope.errors=[]`；它因compute/BVP的�
 
 本次真正调用的必要reader为：
 
-| 用途 | 文件 | SHA256 |
-| --- | --- | --- |
+|用途|文件|SHA256|
+|---|---|---|
 | 新完整point/stack基础reader | `root_20261116_current_C_sampling_scope_necessary_readout.py` | `47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2` |
 | actual202双phase外层reader | `root_20261116_actual202_sampling_scope_two_phase_necessary_readout.py` | `6e40dc6365246113d8abc07110582a030b4930195070a71ba08e9872a11bb1e7` |
 
@@ -106,8 +106,8 @@ report原 `request205_report_transport_scope.errors=[]`；它因compute/BVP的�
 
 原五输入从公开历史 `8bd267107cc8710d371f3b62c02986655ac965b0` 恢复并逐字核对：
 
-| 原输入 | 字节 | SHA256 |
-| --- | ---: | --- |
+|原输入|字节|SHA256|
+|---|---:|---|
 | calibration ledger-ready | 109004 | `563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6` |
 | tail-config | 2161 | `01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5` |
 | stored-ready | 29774 | `c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d` |
@@ -149,17 +149,17 @@ C源仍为f12f完整v3，实际参数为：
 
 两query的实际范围：
 
-| query | 合法闭域完成 | 工作分辨率 | 原leaf span | 原refined_nodes |
-| --- | --- | --- | --- | ---: |
-| 原binary cut点 | true | true | [0,1) | 5 |
-| 原完整自然径向域 | true | false | [1,108625) | 93979 |
+|query|合法闭域完成|工作分辨率|原leaf span|原refined_nodes|
+|---|---|---|---|---:|
+|原binary cut点|true|true|[0,1)|5|
+|原完整自然径向域|true|false|[1,108625)|93979|
 
 whole-query原停止文为 `Declared inverse-cover node resource budget reached`，保2609个有效coarse片段；`complete_unpaid_scope`只含2609个 `query-resolution` 原行，无未访source或query后缀。首条原工作未决是source_piece1400、original_cell4、segment5、闭参数区间 `[54365/65536,108731/131072]`，inverse_refinement_depth8，`entire_possible_inverse_fragment_included=true`。这不是丢失准确域或把C包围判为错误。
 
 原C完整临时result为32114B / `2d0b1c47cdb960f880e196672f27651db34ee2c32f1c5f2bd5c5e04535b8746a`，input binding为25648B / `9a399e28c321807bf7b6e3989e289e216b52ab92bd919cc3303f9a79d1b9cbc5`。完整原账身份：
 
-| 原账 | 行数 | 字节 | SHA256 |
-| --- | ---: | ---: | --- |
+|原账|行数|字节|SHA256|
+|---|---:|---:|---|
 | six-primitive-panels | 108628 | 2079629833 | `30336b8ac29623428e33182f88745124d70b2e3d7f510b403ccedea4d17ce873` |
 | complete-source-radial-panels | 14644 | 25513827 | `da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59` |
 | query-closed-inverse-cover | 108625 | 197572200 | `98188fa682e374923673639b3a57a2d9bc436cc29b96537677313b7385cf443d` |
@@ -169,8 +169,8 @@ whole-query原停止文为 `Declared inverse-cover node resource budget reached`
 
 原cut仍为字词 `333333333333d33f`，准确有理值 $5404319552844595/18014398509481984$。cut reader完整读取唯一head叶，span[0,1)，没有新增导数宽度门。原三个闭盒如下，数值写作“整数乘二幂”；没有取中点替代准确C：
 
-| 量 | lower | upper | exact full width |
-| --- | --- | --- | --- |
+|量|lower|upper|exact full width|
+|---|---|---|---|
 | $E$ | $297036851754023534385\,2^{-68}$ | $297036860731551973169\,2^{-68}$ | $8977528438784\,2^{-68}$ |
 | $E_r$ | $-1377364570695686333\,2^{-62}$ | $-1377334639942752445\,2^{-62}$ | $29930752933888\,2^{-62}$ |
 | $E_{rr}$ | $-18506607869532518095\,2^{-57}$ | $3541147354781501745\,2^{-57}$ | $22047755224314019840\,2^{-57}$ |
@@ -185,8 +185,8 @@ whole-query原停止文为 `Declared inverse-cover node resource budget reached`
 
 本次全部十个投影行的 `original_rational_exactly_represented=false`；精确投影差由原candidate记录返回，没有声称旧十个Decimal50有理数逐字等于binary64。当前准确新点与词为：
 
-| 参数 | 当前准确dyadic | 原binary64 LE字 |
-| --- | --- | --- |
+|参数|当前准确dyadic|原binary64 LE字|
+|---|---|---|
 | p1 | 338454297525575/1125899906842624 | `70d4d382283dd33f` |
 | p2 | 8439592011787243/36028797018963968 | `eb6be9a3c3fbcd3f` |
 | p3 | 757556927375085/2251799813685248 | `68376dbcf387d53f` |
@@ -202,16 +202,16 @@ whole-query原停止文为 `Declared inverse-cover node resource budget reached`
 
 真正72c factory使用本次C/cut盒，形成准确definition379215B / `5d26b26ac20cadb6df74fa87768a28bb400bedd6e1dcc2d13ae26fc077b043be`，result20079B / `81ce7e86094961fa96d13dff4acb3855889c9a83ec355d81fb5a6eea750a3a1f`。11个原严格构造条件全部true，base域452叶/485节点完整，base耗时0.17589542799987612s。当前全部十参数固定点的域检查：
 
-| 原字段 | 实际值 |
-| --- | ---: |
-| complete | false |
-| elapsed_seconds | 301.421962075 |
-| processed_nodes | 29090 |
-| passed_leaves | 1810 |
-| unresolved_terminal_leaves | 12937 |
-| unvisited_stack_entries | 15 |
-| all_parameter_values_retained | true |
-| closed_coverage_kept | true |
+|原字段|实际值|
+|---|---:|
+|complete|false|
+|elapsed_seconds|301.421962075|
+|processed_nodes|29090|
+|passed_leaves|1810|
+|unresolved_terminal_leaves|12937|
+|unvisited_stack_entries|15|
+|all_parameter_values_retained|true|
+|closed_coverage_kept|true|
 
 原域账422724564B / `83c05b465a0b8bc3ea8a4fa993a7380f4687fdc671f39cd96c60316c0a3b5f10`，没有在chat逐叶搬运。该域工作未决没有成为新的BVP入口拒绝门，也不能改写为当前准确十族全域通过。
 
@@ -237,17 +237,17 @@ R312深端源fe667不变，全部物理频率 $m=2,4,\ldots,224$ 的112行完成
 
 本次有限far总工作单元2044754，accepted-panel与commit各1604049行。线性phase真实资源receipt：
 
-| 原字段 | 实际值 |
-| --- | ---: |
-| actual_elapsed_seconds | 3941.4238297730003 |
-| declared_seconds，原owner实际裁剪后 | 11523.894858678183 |
-| declared_work_units | 25000000 |
-| actual_work_units | 2044754 |
-| actual_checks | 4053992 |
-| storage_observations | 15836 |
-| free_bytes_reserve | 2147483648 |
-| phase_finished | true |
-| stop | null |
+|原字段|实际值|
+|---|---:|
+|actual_elapsed_seconds|3941.4238297730003|
+|declared_seconds，原owner实际裁剪后|11523.894858678183|
+|declared_work_units|25000000|
+|actual_work_units|2044754|
+|actual_checks|4053992|
+|storage_observations|15836|
+|free_bytes_reserve|2147483648|
+|phase_finished|true|
+|stop|null|
 
 这是phase计时；原绑定/runtime setup明确不包含在该phase时钟中。它没有耗尽25M工作单元，没有发生该phase时间或2GiB存储stop。
 
@@ -259,24 +259,24 @@ R312深端源fe667不变，全部物理频率 $m=2,4,\ldots,224$ 的112行完成
 
 采样phase原receipt：
 
-| 原字段 | 实际值 |
-| --- | ---: |
-| actual_elapsed_seconds | 123.74473656800001 |
-| declared_seconds，实际裁剪后 | 1440.4868573347728 |
-| declared_work_units | 1000000 |
-| actual_work_units | 65102 |
-| actual_checks | 149930 |
-| storage_observations | 587 |
-| free_bytes_reserve | 2147483648 |
-| phase_finished | true |
-| stop | null |
+|原字段|实际值|
+|---|---:|
+|actual_elapsed_seconds|123.74473656800001|
+|declared_seconds，实际裁剪后|1440.4868573347728|
+|declared_work_units|1000000|
+|actual_work_units|65102|
+|actual_checks|149930|
+|storage_observations|587|
+|free_bytes_reserve|2147483648|
+|phase_finished|true|
+|stop|null|
 
 原sampler总elapsed为4067.62586181s。两phase原elapsed不是“总数中所有工作”的新归因；不把其差值另解释成已测瓶颈。
 
 四个原数组全部completed，格式都是little-endian binary64、C顺序：
 
-| 数组 | shape | 字节 | SHA256 |
-| --- | --- | ---: | --- |
+|数组|shape|字节|SHA256|
+|---|---|---:|---|
 | 完整general far矩阵 | [112,224] | 200704 | `4ee672099c3cbc80ecee6107bbc798daada012ead3b14bee40f4d41da6e8e958` |
 | full-stage field geometry | [576,28,5] | 645120 | `17954e62c456f8cb46185aabef4c9fa8694bfb15498a54cb2968eb55c9b1a43b` |
 | node mu | [577] | 4616 | `3a18a8ec7ce41ce9e008909b113a433874236b3626955cce0b1f150d0a942841` |
@@ -290,8 +290,8 @@ sampler result44568B / `d09e7e9e92ba0efcd6e1fac22da66ac0b7162b0fa3712cde0daf6ae8
 
 原sampler的完整stream身份如下。成功coefficient、panel、commit与point-values流只有全字节hash/行数被reader核，没有把每行数值独立重审；其他标明“逐行”的流确实在Actions中全部解析。
 
-| stream | 行数 | 字节 | SHA256 | 原读取范围 |
-| --- | ---: | ---: | --- | --- |
+|stream|行数|字节|SHA256|原读取范围|
+|---|---:|---:|---|---|
 | coefficient-boxes | 15459 | 30287462 | `8932f8ca1f5071a08879f237989fcafee7754168cab647714b7d199bf794118c` | byte/hash/count |
 | far-accepted-panels | 1604049 | 95028212980 | `aba486e649d354a61857e03de6927a300ed1373b34bc41676c36025354af177c` | byte/hash/count |
 | far-panel-commits | 1604049 | 798985781 | `930f254763d71b2420cefe91a96cf7ce1b86b9a83b9e9b50adaef59512f10853` | byte/hash/count |
@@ -311,8 +311,8 @@ sampler result44568B / `d09e7e9e92ba0efcd6e1fac22da66ac0b7162b0fa3712cde0daf6ae8
 
 candidate绑定此前确已成功：
 
-| 真实对象 | 字节 | SHA256 |
-| --- | ---: | --- |
+|真实对象|字节|SHA256|
+|---|---:|---|
 | 当前native client配置 | 5960 | `35cf554efe92e8df9a01eb7db1538c2f94dd88235b2c868b16ad9063c59cd1a3` |
 | 实际candidate binding | 22195 | `8253baf69e1cc2c07fdf83750c356ab3adb38ed89caf037d9b01f1202f59796f` |
 | 实际BVP输入result | 6756 | `d7311928861fe33fa6e790b09f1f3734de4082445f499b990db1398695d33a82` |
@@ -353,16 +353,16 @@ BVP必要reader实际记录：5个JSON文档、0个native日志、4个显式遗�
 
 原七必要步骤与212组成读回分别是：
 
-| 必要责任 | 本次实际结果 |
-| --- | --- |
-| C | 步骤22 success，完整必要JSON已返 |
-| cut | 步骤13 success，完整必要JSON已返 |
-| construction/candidate | 步骤18 success，完整必要JSON已返 |
-| deep far | 步骤23 success，完整必要JSON已返 |
-| sampler / 双BVP | 步骤24 success，R477新schema完整必要已返 |
-| closed/held及其资源scope | 步骤21 success，真实not-started metadata已返 |
-| 原规则/资源scope | 步骤25 failure，94138B超限，正文未返，marker未写 |
-| 212完整composition终态读取 | 同步骤25中排在前项之后；前项exit70，故该调用未执行 |
+|必要责任|本次实际结果|
+|---|---|
+|C|步骤22 success，完整必要JSON已返|
+|cut|步骤13 success，完整必要JSON已返|
+|construction/candidate|步骤18 success，完整必要JSON已返|
+|deep far|步骤23 success，完整必要JSON已返|
+|sampler / 双BVP|步骤24 success，R477新schema完整必要已返|
+|closed/held及其资源scope|步骤21 success，真实not-started metadata已返|
+|原规则/资源scope|步骤25 failure，94138B超限，正文未返，marker未写|
+|212完整composition终态读取|同步骤25中排在前项之后；前项exit70，故该调用未执行|
 
 实际cleanup步骤26程序运行成功，但检查原步骤outcomes时读到 `RULES_READBACK_OUTCOME=failure`，打印：
 

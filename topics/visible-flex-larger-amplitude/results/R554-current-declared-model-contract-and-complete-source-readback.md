@@ -67,22 +67,22 @@ R549 同时真实显示：原 R547 源准备 complete=true/exit0，但原 source
 
 所有九份输出都由完整计划明确给定，不靠正则猜函数、不在运行时猴补已刊模块全局，也不把修改后模块冒原SHA。原源码在新map中仍各占自己的名字；新caller必须通过其真实新引用被调用。
 
-| 项目 | 数量 |
+|项目|数量|
 |---|---:|
-| 原231 public | 348 |
-| 原231 generated | 39 |
-| 原完整祖先集合 | 387 |
-| 新public generator | 1 |
-| 新caller views | 9 |
-| 当前public | 349 |
-| 当前generated | 48 |
-| 当前完整声明集合 | 397 |
+|原231 public|348|
+|原231 generated|39|
+|原完整祖先集合|387|
+|新public generator|1|
+|新caller views|9|
+|当前public|349|
+|当前generated|48|
+|当前完整声明集合|397|
 
 397是这个已明确组合的完整声明集合，不是对任意动态import图的自动发现或任意未来源的泛化保证。原历史metadata plans在topic notes单独以完整bytes/SHA绑定，不把它们当.py/.mjs执行源码计数。
 
 ## 554.4 九个真实新caller
 
-| role | 本次新 basename | bytes | SHA256 |
+|role|本次新 basename|bytes|SHA256|
 |---|---|---:|---|
 | system | `exact_20261116_live128_declared_model_request_current576_system.py` | 29067 | `84de243ca9aedde1d8c5d64a6232a6afc184e3f6409d8ef0de988971160a630c` |
 | qr | `exact_20261116_live128_declared_model_request_current576_chain_qr.py` | 21853 | `50983fd5cff70ab88fb8fdc0724cb2c71b974e78a41e872e95a83f5089bbdbe7` |
@@ -110,7 +110,7 @@ system的声明字段修订后，QR绑定新system；pipeline绑定新system/QR�
 
 以下R534子件原字保留：
 
-| 子件 | bytes | SHA256 |
+|子件|bytes|SHA256|
 |---|---:|---|
 | `geometry_20261116_live128_projected_model_boundary128.cpp` | 12844 | `0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9` |
 | `geometry_20261116_live128_projected_model_final_components.py` | 38561 | `c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e` |
@@ -226,34 +226,34 @@ scientific reader仍用原同namespace PID/startticks/uid/pgid/sid、registered 
 
 request233直接完整保留冻结231的以下JSON对象：`original_inputs`、`actual63`、`actual91_artifact`、`runtime`、`live_call_resources`、`resources`、`original_scientific_contract`。它们没有改变任何原值；source-map与明确来源元数据另列。
 
-| 项目 | 本次仍使用的原值 |
+|项目|本次仍使用的原值|
 |---|---|
-| field / tail modes | 112 /112 |
-| spacing / depth / radial nodes | 2 /576 /577 |
-| shootingstate / localstate | 224 /226，含完整两mean |
-| stage direction count | 全224 |
-| output jets | slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112，共338 |
-| physicalJ | 完整338×112的原mixed导数合同 |
-| original owner iterations / trials | 32 /10 |
-| solve tolerance | 2e-9 |
-| affineFD | direct_boundary与separated_boundary各10方向、3层原步长、2层Richardson |
-| FD相对阈值 | 0.00005，并保全部原适用contraction |
-| prefix inner trials | 17 |
-| prefix RMS / BC容差 | 0.000001 /1e-11 |
-| outer iterations / max_nodes | 8 /1200 |
-| material / physical angles | 4096 /4096 |
-| node heap | 6144 MiB |
-| jac workers / native exact workers | 2 /2 |
-| extension_step / taper_fraction | 0.005 /0.4 |
+|field / tail modes|112 /112|
+|spacing / depth / radial nodes|2 /576 /577|
+|shootingstate / localstate|224 /226，含完整两mean|
+|stage direction count|全224|
+|output jets|slope112、second112、meanSlopeCorrection1、meanSecondCorrection1、height112，共338|
+|physicalJ|完整338×112的原mixed导数合同|
+|original owner iterations / trials|32 /10|
+|solve tolerance|2e-9|
+|affineFD|direct_boundary与separated_boundary各10方向、3层原步长、2层Richardson|
+|FD相对阈值|0.00005，并保全部原适用contraction|
+|prefix inner trials|17|
+|prefix RMS / BC容差|0.000001 /1e-11|
+|outer iterations / max_nodes|8 /1200|
+|material / physical angles|4096 /4096|
+|node heap|6144 MiB|
+|jac workers / native exact workers|2 /2|
+|extension_step / taper_fraction|0.005 /0.4|
 | native_eta | 字符串 `"1"` |
-| native max factor bytes | 2147483648 |
-| maximum original uncached calls | 18，非预算保证 |
-| science总钟 / cleanup reserve | 19200 /120秒 |
-| owner / replay reserve | 6000 /1200秒 |
-| stage / boundary / endpoint / audit | 8000 /600 /600 /1800秒 |
-| owner threads | 4 |
-| science step / job | 320 /350分钟 |
-| startup free门 / running free stop | 68719476736 /2147483648 B |
+|native max factor bytes|2147483648|
+|maximum original uncached calls|18，非预算保证|
+|science总钟 / cleanup reserve|19200 /120秒|
+|owner / replay reserve|6000 /1200秒|
+|stage / boundary / endpoint / audit|8000 /600 /600 /1800秒|
+|owner threads|4|
+|science step / job|320 /350分钟|
+|startup free门 / running free stop|68719476736 /2147483648 B|
 
 所有每call cap仍受同一实际绝对总钟裁剪，不为新H、stage或model重开钟。source准备与初始输入恢复在原science clock前；真正规则同步与首次native factory前开原总钟。原规则runner周期2700秒，实际README变化停止语义不改。这里保留预算，不声称声明资源必能完成所有18calls。
 
@@ -323,7 +323,7 @@ PYTHONPATH="$COMP" python -u "$COMP/geometry_20261116_live128_declared_model_req
 
 ## 554.12 当前schema与直接callee
 
-| role | 实际schema或namespace |
+|role|实际schema或namespace|
 |---|---|
 | owner | `R547-current-H-root-cached-owner128-before-projected-model-v1` |
 | components | `R534-current-H-owner-projected64-model-components-v1` |
@@ -383,7 +383,7 @@ concurrency group为独立 `visible-larger-live128-declared-model-request233`，
 
 以下四个执行/来源文件均是本次完整原件：
 
-| repo内位置 | bytes | SHA256 |
+|repo内位置|bytes|SHA256|
 |---|---:|---|
 | `topics/visible-flex-larger-amplitude/computations/root_20261116_live128_declared_model_request_source_views.py` | 32840 | `543b1d271a7e98cb72babb8a83ebe805ac2f98f72162703283ea3fa3fed56c70` |
 | `topics/visible-flex-larger-amplitude/notes/r554-live128-declared-model-request-complete-source-plan.json` | 61341 | `abe66ecc6d25f870bec2b96a4e429c67d110a54e3f5a377feee7e8331f0903e0` |

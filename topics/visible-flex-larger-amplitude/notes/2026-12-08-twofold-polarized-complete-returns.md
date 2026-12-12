@@ -26,7 +26,7 @@ The values above are V8 evaluations of the declared finite algorithms. Transient
 
 All paths below are in `computations/reverse_6b811939`. The direct external parent `c3_active_cold.js` supplies the finite-cloud diameter and loads five further existing modules; the complete verified external closure is listed below. The numeric ODE shooting and floating-point scans are finite diagnostics. The source recipes build each distinct mother afresh. The endpoint marked set has four orbit points and one pole.
 
-| Cold command | Local dependencies including the entry | UTF-8 bytes |
+|Cold command|Local dependencies including the entry|UTF-8 bytes|
 |---|---:|---:|
 | `node c2_polarized_joint_prices.js` | 14 | 54595 |
 | `node c2_polarized_real_radius_case.js` | 11 | 48008 |
@@ -35,45 +35,45 @@ All paths below are in `computations/reverse_6b811939`. The direct external pare
 
 `c2_polarized_refined_exchange.js` is a callable module for the four independent nested-basis tests. `c2_polarized_final_dense.js` reconstructs the whole earlier mother and performs the denser audit. To run the later, twelve-parameter mother and the full 36/144/432 design searches with no prior run state, use `node c2_polarized_shape_study.js --design`. The joint 12-parameter, three-equation audit is a separate process on a fixed physical amplitude, `node c2_polarized_joint_prices.js`.
 
-| JS file | UTF-8 bytes |
+|JS file|UTF-8 bytes|
 |---|---:|
-| c2_polarized_amplitude_cubic.js | 3962 |
-| c2_polarized_amplitude_mother.js | 1905 |
-| c2_polarized_amplitude_price.js | 3456 |
-| c2_polarized_amplitude_quartic.js | 3926 |
-| c2_polarized_amplitude_root.js | 2368 |
-| c2_polarized_amplitude_root_case.js | 1382 |
-| c2_polarized_continuation.js | 6221 |
-| c2_polarized_continuation_case.js | 2343 |
-| c2_polarized_continuous_case.js | 1473 |
-| c2_polarized_cubic_fit.js | 5999 |
-| c2_polarized_cubic_guard.js | 3800 |
-| c2_polarized_cubic_radial.js | 1494 |
-| c2_polarized_curve_family.js | 3147 |
-| c2_polarized_fifth_prices.js | 1458 |
-| c2_polarized_final_dense.js | 712 |
-| c2_polarized_final_movie.js | 1026 |
-| c2_polarized_full_kernel.js | 4766 |
-| c2_polarized_fulltime_envelope.js | 3632 |
-| c2_polarized_fulltime_exchange.js | 1823 |
-| c2_polarized_guard_movie.js | 2129 |
-| c2_polarized_joint_prices.js | 4004 |
-| c2_polarized_linear.js | 5365 |
-| c2_polarized_nested_basis.js | 1490 |
-| c2_polarized_poles.js | 1521 |
-| c2_polarized_quadratic_rotation.js | 4099 |
-| c2_polarized_radius.js | 5335 |
-| c2_polarized_radius_closed.js | 6471 |
-| c2_polarized_radius_world.js | 3893 |
-| c2_polarized_real_radius_case.js | 1091 |
-| c2_polarized_refined_exchange.js | 2006 |
-| c2_polarized_rotation_design.js | 1360 |
-| c2_polarized_rotation_mother.js | 1219 |
-| c2_polarized_rotation_price.js | 1510 |
-| c2_polarized_shape_study.js | 2585 |
-| c2_polarized_signed_axis.js | 5852 |
-| c2_polarized_time_curvature.js | 3061 |
-| c2_polarized_trust_exchange.js | 1936 |
+|c2_polarized_amplitude_cubic.js|3962|
+|c2_polarized_amplitude_mother.js|1905|
+|c2_polarized_amplitude_price.js|3456|
+|c2_polarized_amplitude_quartic.js|3926|
+|c2_polarized_amplitude_root.js|2368|
+|c2_polarized_amplitude_root_case.js|1382|
+|c2_polarized_continuation.js|6221|
+|c2_polarized_continuation_case.js|2343|
+|c2_polarized_continuous_case.js|1473|
+|c2_polarized_cubic_fit.js|5999|
+|c2_polarized_cubic_guard.js|3800|
+|c2_polarized_cubic_radial.js|1494|
+|c2_polarized_curve_family.js|3147|
+|c2_polarized_fifth_prices.js|1458|
+|c2_polarized_final_dense.js|712|
+|c2_polarized_final_movie.js|1026|
+|c2_polarized_full_kernel.js|4766|
+|c2_polarized_fulltime_envelope.js|3632|
+|c2_polarized_fulltime_exchange.js|1823|
+|c2_polarized_guard_movie.js|2129|
+|c2_polarized_joint_prices.js|4004|
+|c2_polarized_linear.js|5365|
+|c2_polarized_nested_basis.js|1490|
+|c2_polarized_poles.js|1521|
+|c2_polarized_quadratic_rotation.js|4099|
+|c2_polarized_radius.js|5335|
+|c2_polarized_radius_closed.js|6471|
+|c2_polarized_radius_world.js|3893|
+|c2_polarized_real_radius_case.js|1091|
+|c2_polarized_refined_exchange.js|2006|
+|c2_polarized_rotation_design.js|1360|
+|c2_polarized_rotation_mother.js|1219|
+|c2_polarized_rotation_price.js|1510|
+|c2_polarized_shape_study.js|2585|
+|c2_polarized_signed_axis.js|5852|
+|c2_polarized_time_curvature.js|3061|
+|c2_polarized_trust_exchange.js|1936|
 
 Total distinct source bytes 109820. Numeric solutions, sampled coordinates and execution arrays are reproducible outputs.
 
@@ -87,7 +87,7 @@ In the subsequent simultaneous 12-column Gauss–Newton search the amplitude sta
 
 At immutable main tree `1a153953b044a654169dd8ac56db1dfd0fa7423f`, root independently fetched all 37 source blobs, checked every declared byte count and Git identity, parsed all modules, and loaded all 43 modules through 152 actual require edges without external packages, data files, network access, or prior run state. The four local closure counts and byte totals in the table above match independently. The six additional files already on main are:
 
-| Existing file | UTF-8 bytes | Git blob |
+|Existing file|UTF-8 bytes|Git blob|
 |---|---:|---|
 | `c3_active_cold.js` | 2822 | `d8a0738f5aaef8a458e1aa08f07d273e033d2134` |
 | `c3_active.js` | 11105 | `bff5283fb44555e6b54cc9dbe0ef9f27e67e8767` |

@@ -17,24 +17,24 @@ R569 的 Q 与同次 literal cubic 比较仍须其真实 capture caller；本库
 
 ## 2　正式文件与固定依赖
 
-| 角色 | repo-relative path（均在 topic 内） | bytes | SHA256 |
+|角色|repo-relative path（均在 topic 内）|bytes|SHA256|
 |---|---|---:|---|
-| 新库 | computations/geometry_20261116_same_evaluation_full_angle_projection_defect.py | 24673 | d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7 |
-| 完整证明 | results/R575-complete-cylindrical-projection-tail-and-alias-defect.md | 19690 | d5d6a045fb72fe00e90864e957942219aed30877d65459f0e8d27b1c1a077aba |
-| 本接口 | notes/2026-11-16-same-evaluation-full-angle-projection-defect-interface.md | 以最终 manifest 为准 | 以最终 manifest 为准 |
+|新库|computations/geometry_20261116_same_evaluation_full_angle_projection_defect.py|24673|d2cfc1e35509486dd77f5f2ae4aecba3c0527b2e16b910be69540a73f3c2d6b7|
+|完整证明|results/R575-complete-cylindrical-projection-tail-and-alias-defect.md|19690|d5d6a045fb72fe00e90864e957942219aed30877d65459f0e8d27b1c1a077aba|
+|本接口|notes/2026-11-16-same-evaluation-full-angle-projection-defect-interface.md|以最终 manifest 为准|以最终 manifest 为准|
 
 现有实际运行依赖：
 
-| 固定文件 | bytes | SHA256 | 使用方式 |
+|固定文件|bytes|SHA256|使用方式|
 |---|---:|---|---|
-| geometry_20261116_actual_prefix_coefficient_tube_majorants.py | 24412 | 81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b | 当前实际 R553 活对象；不另创建一份场 |
-| geometry_20261116_finite_frenet_tube_residual_majorants.py | 18782 | 4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad | 通过该活对象实际加载的原 R521 API |
-| geometry_20261115_shared_active_interval_balls.py | 33310 | 675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b | R553 原 binding 已核实际 prefix_coefficients 的定义模块 |
-| alternative-outward-probe.py | 7708 | cf163a5c42cff95137a78eefda058b6a18f5f226b4261b686a42e645f4002fcb | 准确网格/布局/reference 的原源码身份 |
-| geometry_20261114_r225_outward_probe.py | 7542 | 64a3fd482f6ee01f4d149971dff1212b2c2ca3bdb00f1b733c7b119b458bab5f | 实际继承和 N 范围 |
-| geometry_20261114_r225_high_core_bvp.py | 18350 | e12916dcf30dd2088ad59d2059647c8a03bed446aeee693b88f423730fa5a530 | 原完整 BatchedFlow reference |
-| geometry_20261114_r225_free_core_bvp.py | 23914 | a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08 | BatchedFFTFlow 实际 synthesis/projection normalization |
-| geometry_20261114_fft_frenet.py | 2143 | 973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401 | 原 even-grid 与 retained-below-Nyquist 合同 |
+|geometry_20261116_actual_prefix_coefficient_tube_majorants.py|24412|81d33e7135eeba50b7d0b372d82cbcd656f0da34cf3f2691792f865e2dada96b|当前实际 R553 活对象；不另创建一份场|
+|geometry_20261116_finite_frenet_tube_residual_majorants.py|18782|4217bf9a30ade1934c473146131067de2ff778ea62bc0b7811b55356a7cd71ad|通过该活对象实际加载的原 R521 API|
+|geometry_20261115_shared_active_interval_balls.py|33310|675ab8dffaaa86dd7a760dba8502d03d83f04fed15e88224c13da35a4151514b|R553 原 binding 已核实际 prefix_coefficients 的定义模块|
+|alternative-outward-probe.py|7708|cf163a5c42cff95137a78eefda058b6a18f5f226b4261b686a42e645f4002fcb|准确网格/布局/reference 的原源码身份|
+|geometry_20261114_r225_outward_probe.py|7542|64a3fd482f6ee01f4d149971dff1212b2c2ca3bdb00f1b733c7b119b458bab5f|实际继承和 N 范围|
+|geometry_20261114_r225_high_core_bvp.py|18350|e12916dcf30dd2088ad59d2059647c8a03bed446aeee693b88f423730fa5a530|原完整 BatchedFlow reference|
+|geometry_20261114_r225_free_core_bvp.py|23914|a1e5486a3b5bfa4e8a52923335e7d7cb507f372c399cf6aaa72bde58fa1f8b08|BatchedFFTFlow 实际 synthesis/projection normalization|
+|geometry_20261114_fft_frenet.py|2143|973898fcea1e8706d0ff9f87bbe72cde3576bc0055149af0a2e2058b144ac401|原 even-grid 与 retained-below-Nyquist 合同|
 
 这些 reference 文件的存在与 SHA 绑定只是准确参考定义的来源责任；它不是 FFT 舍入误差证书。
 新库读取当前 computations 同目录中的这些固定原文件。
@@ -107,15 +107,15 @@ cell 使用原完整 dict；本库深拷原完整地址，不只选 piece index�
 
 消费的真实原字段为：
 
-| 原R553路径 | R575用途 |
+|原R553路径|R575用途|
 |---|---|
-| coefficient_tube.complete_coefficient_box | 全3M+2列的实际准确区间；完整角一、二阶方向界 |
-| coefficient_tube.radial/prefix_span/field_modes/physical_size | 当前闭径向片/实际维数绑定 |
-| angular_box.angular/d/e/frequencies | 同一个完整闭角单元、d/e零阶包围 |
-| scalar_box.A/mu/nu | 同一次准确scalar范围 |
-| scalar_box.actual_same_target_return | 来源身份，不另查target |
-| joint_invariants.P/W | 同一完整独立盒的正域下界 |
-| available/reasons/error | 原未付原样分责，不转成功 |
+|coefficient_tube.complete_coefficient_box|全3M+2列的实际准确区间；完整角一、二阶方向界|
+|coefficient_tube.radial/prefix_span/field_modes/physical_size|当前闭径向片/实际维数绑定|
+|angular_box.angular/d/e/frequencies|同一个完整闭角单元、d/e零阶包围|
+|scalar_box.A/mu/nu|同一次准确scalar范围|
+|scalar_box.actual_same_target_return|来源身份，不另查target|
+|joint_invariants.P/W|同一完整独立盒的正域下界|
+|available/reasons/error|原未付原样分责，不转成功|
 
 R575 不重做 coefficient Bernstein 或 interval trig，不调用 evaluate/target/refine，不重扫域。
 它对完整系数绝对上界作有限和，通过原 R521.norm_upper 转成完整三向量范数。
@@ -181,18 +181,18 @@ R575-same-evaluation-complete-angle-projection-defect-v1-necessary
 
 主要字段：
 
-| 字段 | 准确含义 |
+|字段|准确含义|
 |---|---|
-| complete_prefix_physical_angle_projection_bound | 全原prefix/全物理角条件是否完成 |
-| global_prefix_exact_reference_projection_bound | 完成时的完整准确参考尾+alias界；未完成为null |
-| global_prefix_V_rot_phi_upper | 完成时原全域一阶角界 |
-| global_prefix_positive_P_lower | 完成时同域最小正P |
-| observed_paid_leaf_extrema | 无论完成与否的真实已观察局部极值；明确partial时非global |
-| observed/committed/split/terminal/paid/unpaid计数 | 和实际原退休关系，不用统计代替覆盖 |
-| first_unpaid_terminal/last_unpaid_terminal | 原具体错误和地址 |
-| complete_original_cell_ledger | 同一个完整临时账本identity |
-| original_coverage_object_in_same_result | 指向原结果中的coverage，当前frontier及未访根不改 |
-| phase_scope/unpaid | 相位有效范围和仍未支付的原科学责任 |
+|complete_prefix_physical_angle_projection_bound|全原prefix/全物理角条件是否完成|
+|global_prefix_exact_reference_projection_bound|完成时的完整准确参考尾+alias界；未完成为null|
+|global_prefix_V_rot_phi_upper|完成时原全域一阶角界|
+|global_prefix_positive_P_lower|完成时同域最小正P|
+|observed_paid_leaf_extrema|无论完成与否的真实已观察局部极值；明确partial时非global|
+|observed/committed/split/terminal/paid/unpaid计数|和实际原退休关系，不用统计代替覆盖|
+|first_unpaid_terminal/last_unpaid_terminal|原具体错误和地址|
+|complete_original_cell_ledger|同一个完整临时账本identity|
+|original_coverage_object_in_same_result|指向原结果中的coverage，当前frontier及未访根不改|
+|phase_scope/unpaid|相位有效范围和仍未支付的原科学责任|
 
 不得把global字段null解释为零，不得把observed max当作complete upper。
 完整ledger行没有在这份必要摘要中全部返回；接口明确保原件身份和原必要选择责任。

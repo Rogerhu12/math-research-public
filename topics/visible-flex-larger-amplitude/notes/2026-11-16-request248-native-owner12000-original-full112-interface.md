@@ -27,22 +27,22 @@
 
 ### 2.1 正式源、计划、请求与工作流
 
-| 角色 | 路径 | bytes | SHA256 |
+|角色|路径|bytes|SHA256|
 |---|---|---:|---|
-| source-only generator | computations/root_20261116_live128_extended_owner_budget_source_views.py | 26239 | 9f852d3576372d25712f5276771dc9ac51fe1a97c4b8fdc700fd470d5a2ee5ee |
-| 两view完整计划 | notes/r593-live128-extended-owner-budget-complete-source-plan.json | 10168 | 4d7cee7c4d51c5415a5e22a10f3e21b6f00ab045a84260a484299b7426417229 |
-| public outer request | computations/public-live128-extended-owner-budget-composition-request.json | 8964 | 002265d96fc7dedaa4500708b8a028f3ccb660eef55c21528325555e3b9e2cc8 |
-| 实际248 workflow | .github/workflows/visible-larger-live128-extended-owner-budget-full112.yml | 25123 | 816602819938396a3a7607cbbb8b4012da9cfd1b8f7b8cb65589e486f06e6019 |
-| R593条件证明 | results/R593-one-clock-native-owner-resource-window-and-existing-continuation.md | 17694 | d69be064a185ee79ab505c332d2fdc6ec9ec86266887bfaad800c82a4782318f |
+|source-only generator|computations/root_20261116_live128_extended_owner_budget_source_views.py|26239|9f852d3576372d25712f5276771dc9ac51fe1a97c4b8fdc700fd470d5a2ee5ee|
+|两view完整计划|notes/r593-live128-extended-owner-budget-complete-source-plan.json|10168|4d7cee7c4d51c5415a5e22a10f3e21b6f00ab045a84260a484299b7426417229|
+|public outer request|computations/public-live128-extended-owner-budget-composition-request.json|8964|002265d96fc7dedaa4500708b8a028f3ccb660eef55c21528325555e3b9e2cc8|
+|实际248 workflow|.github/workflows/visible-larger-live128-extended-owner-budget-full112.yml|25123|816602819938396a3a7607cbbb8b4012da9cfd1b8f7b8cb65589e486f06e6019|
+|R593条件证明|results/R593-one-clock-native-owner-resource-window-and-existing-continuation.md|17694|d69be064a185ee79ab505c332d2fdc6ec9ec86266887bfaad800c82a4782318f|
 
 本接口自身的最终bytes/SHA在发表manifest中；不在正文自引用自身hash。每个正式单件均小于100000B，主树不保存可再生展开view或diff。
 
 ### 2.2 仅在Actions当前computations中形成的两view
 
-| 角色 | basename | bytes | SHA256 |
+|角色|basename|bytes|SHA256|
 |---|---|---:|---|
-| owned runtime | geometry_20261116_live128_extended_owner_budget_owned_run.py | 39341 | 17dd19a19f762efff98f9f096aedac9d278190e007272ea885834bd33382b67c |
-| necessary reader | root_20261116_live128_extended_owner_budget_necessary.py | 65727 | 13ae34ff4201026d1655c94db1d6ae4ad6e9cc3819ab04577e0ae78f301de3b4 |
+|owned runtime|geometry_20261116_live128_extended_owner_budget_owned_run.py|39341|17dd19a19f762efff98f9f096aedac9d278190e007272ea885834bd33382b67c|
+|necessary reader|root_20261116_live128_extended_owner_budget_necessary.py|65727|13ae34ff4201026d1655c94db1d6ae4ad6e9cc3819ab04577e0ae78f301de3b4|
 
 对应baseline是原R589 runtime39330/457a1ca8f575f2192664b0e5583b0bb3672d3b4dce4c6d56ec0e17844dc6b3a6与reader65528/e210adeaa8925ffa3daa5e2287808098f6be3ad553c398914341fc96714357eb。plan逐项保存完整before/after/count、baseline bytes/SHA和最终output bytes/SHA；不是抽样片段或不能还原的摘要。
 
@@ -60,18 +60,18 @@ $454=363\text{个公开源}+91\text{个真实生成源}$。
 
 ## 3. Schema、目录与实际身份
 
-| 对象 | 精确值 |
+|对象|精确值|
 |---|---|
-| 外层request schema | public-live128-extended-owner-budget-composition-request-v1 |
-| 外层request number | 248 |
-| 实际临时fullrequest schema | public-live128-extended-owner-budget-original-full112-FD-fullDN-request-v1 |
-| source plan schema | R593-live128-extended-owner-budget-complete-source-plan-v1 |
-| source preparation schema | R593-live128-extended-owner-budget-complete-source-preparation-v1 |
-| owned procedure schema | R593-live128-extended-owner-budget-original-full112-owned-procedure-v1 |
-| scientific necessary schema | R593-live128-extended-owner-budget-original-full112-necessary-v1 |
-| 唯一science namespace | visible-live128-extended-owner-budget248 |
-| source-preparation目录 | request248-source-preparation |
-| 原绝对clock schema | R493-original-full112-live128-job-deadline-v1 |
+|外层request schema|public-live128-extended-owner-budget-composition-request-v1|
+|外层request number|248|
+|实际临时fullrequest schema|public-live128-extended-owner-budget-original-full112-FD-fullDN-request-v1|
+|source plan schema|R593-live128-extended-owner-budget-complete-source-plan-v1|
+|source preparation schema|R593-live128-extended-owner-budget-complete-source-preparation-v1|
+|owned procedure schema|R593-live128-extended-owner-budget-original-full112-owned-procedure-v1|
+|scientific necessary schema|R593-live128-extended-owner-budget-original-full112-necessary-v1|
+|唯一science namespace|visible-live128-extended-owner-budget248|
+|source-preparation目录|request248-source-preparation|
+|原绝对clock schema|R493-original-full112-live128-job-deadline-v1|
 
 当前source-preparation目录位于RUNNER_TEMP，独立于科学namespace。实际完整current request为其中的current-request248.json；它是本job元数据，不入Git。真实 bytes/SHA记录在source-views.json的current_request，并写入：
 
@@ -109,21 +109,21 @@ source generator先完整核outer、plan、父request及父generator。父genera
 
 ## 5. 精确资源政策
 
-| 层或角色 | 原请求值 | 当前请求值 | 实际限制 |
+|层或角色|原请求值|当前请求值|实际限制|
 |---|---:|---:|---|
-| 全job科学钟 | 19200s | 19200s | 原同一绝对monotonic deadline |
-| science step | 320min | 320min | 原GitHub step timeout |
-| workflow job | 350min | 350min | 原GitHub job timeout |
-| 最终读回/清理reserve | 120s | 120s | 原科学截止前保留 |
-| 单call owner cap | 6000s | 12000s | 实际min(请求cap,同钟剩余−audit allowance−330) |
-| replay reserve | 1200s | 1200s | 在实际owner窗口内扣除，较小窗口沿原公式裁剪 |
-| 全stage模型science cap | 8000s | 8000s | owner/replay返回之后才开始，继续同钟裁剪 |
-| boundary science cap | 600s | 600s | 同钟裁剪与原720s编译/回收allowance |
-| endpoint science cap | 600s | 600s | 同钟裁剪与原345s编译/回收allowance |
-| requested audit science cap | 1800s | 1800s | 原独立audit优先reserve2145s |
-| R273 factor cap | 19200s | 19200s | 原实际同钟remaining−30裁剪 |
-| owner threads | 4 | 4 | 原完整owner线程合同 |
-| exact workers | 2 | 2 | 原完整R273配置 |
+|全job科学钟|19200s|19200s|原同一绝对monotonic deadline|
+|science step|320min|320min|原GitHub step timeout|
+|workflow job|350min|350min|原GitHub job timeout|
+|最终读回/清理reserve|120s|120s|原科学截止前保留|
+|单call owner cap|6000s|12000s|实际min(请求cap,同钟剩余−audit allowance−330)|
+|replay reserve|1200s|1200s|在实际owner窗口内扣除，较小窗口沿原公式裁剪|
+|全stage模型science cap|8000s|8000s|owner/replay返回之后才开始，继续同钟裁剪|
+|boundary science cap|600s|600s|同钟裁剪与原720s编译/回收allowance|
+|endpoint science cap|600s|600s|同钟裁剪与原345s编译/回收allowance|
+|requested audit science cap|1800s|1800s|原独立audit优先reserve2145s|
+|R273 factor cap|19200s|19200s|原实际同钟remaining−30裁剪|
+|owner threads|4|4|原完整owner线程合同|
+|exact workers|2|2|原完整R273配置|
 
 6000→12000不把8000stage移到owner之前，也不让两者共同形成更早的min。原owner的solve_until仍先扣实际replay reserve；在全局余量足够时，原4800秒上界变为10800秒上界，实际编译/来源安装等工作继续消耗该窗口。
 
@@ -224,13 +224,13 @@ source正文是来源/生成过程这一独立责任；science正文是原实际
 
 本次具体增加：
 
-| 当前必要字段 | 真实来源 | 含义 |
+|当前必要字段|真实来源|含义|
 |---|---|---|
-| R593_resource_strategy | actual currentrequest | 原/新cap和完整明确来源 |
-| requested_live_call_resources | actual currentrequest | 真实请求资源对象 |
-| actual_calls[*].owner.root_finite_word_cache_source_records.actual_procedure.actual_resource_allocation | 本call owner-call-procedure.json原字段 | 实际remaining、requested、actual_owner_seconds、actual_replay_reserve及audit allowance |
-| 原actual_stage_window | 原model-phase/window.json | 实际projection/fullstage/lift窗口与同钟 |
-| 原actual_post_components | 原post-components.json | 各role实际science/total cap、未起原因、错误与inputs |
+|R593_resource_strategy|actual currentrequest|原/新cap和完整明确来源|
+|requested_live_call_resources|actual currentrequest|真实请求资源对象|
+|actual_calls[*].owner.root_finite_word_cache_source_records.actual_procedure.actual_resource_allocation|本call owner-call-procedure.json原字段|实际remaining、requested、actual_owner_seconds、actual_replay_reserve及audit allowance|
+|原actual_stage_window|原model-phase/window.json|实际projection/fullstage/lift窗口与同钟|
+|原actual_post_components|原post-components.json|各role实际science/total cap、未起原因、错误与inputs|
 
 若对应原对象不存在，不填actual12000、不据request推已执行，不以count代替未返内容。source与science超限均原70/necessary_readback_complete=false；保本job完整对象与真实identity，不截断成功，不抬90K，不公开上传raw。
 

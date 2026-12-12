@@ -22,8 +22,8 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 官方实际身份如下：
 
-| 项目 | 实际值 |
-| --- | --- |
+|项目|实际值|
+|---|---|
 | 仓库 | `Rogerhu12/math-research-public` |
 | 正式入口 / 实际 head | `9f2b9a45d39c22ea979b5a1c4870d26d13de7d5a` |
 | run | `43867442383` |
@@ -37,8 +37,8 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 唯一指定读者在两 job terminal 后分别取得各一次官方日志，保留完整原返回字符串，再从解析视图逐物理行去单个已识别的行首 BOM / timestamp 前缀；没有重取原日志。下面的身份是**连接器返回 decoded 日志字符串再 UTF-8 编码的身份**，不冒称 GitHub HTTP 原始响应字节：
 
-| 原日志 | bytes | SHA256 |
-| --- | ---: | --- |
+|原日志|bytes|SHA256|
+|---|---:|---|
 | compute | 169564 | `62d1c91c8255320e538e44ae88ac5cef17ca8d2968dbb372df3e234bf25fa88b` |
 | report | 20478 | `3175b5a1cc432feacda19ebbbb0b61a3ef5ba5280c4ce3afc396b096762d45e8` |
 
@@ -46,8 +46,8 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 本次五个正式运行文件的身份为：
 
-| 正式文件 | bytes | SHA256 |
-| --- | ---: | --- |
+|正式文件|bytes|SHA256|
+|---|---:|---|
 | `root_20261116_request230_sampling_refinement_composition.py` | 60360 | `8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19` |
 | `root_20261116_request230_actual_source_entry.py` | 32822 | `12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4` |
 | `request230-complete-binding-metadata-source-plan.json` | 85503 | `b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b` |
@@ -62,8 +62,8 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 完整来源准备必要帧保留了该原对象全文。重要实际身份如下；这些是本 job 真实形成文件的 bytes/SHA，不是预填的某个 JavaScript 数词投影：
 
-| 实际原件 | bytes | SHA256 |
-| --- | ---: | --- |
+|实际原件|bytes|SHA256|
+|---|---:|---|
 | source-binding230/result.json | 7176 | `db0e4435d2005b9c3fa28c6f624d76a3187bcb2502b8e4008ba02e8a8ac211e9` |
 | namespace-start.json | 702 | `9ac2cad45e1086ec32357d522dfcf8efc873b84bb88dd5f4eaa93c1e183a56e2` |
 | 实际 current inner request | 100869 | `0561c387d959033ff484d2ef4e5e1b3040cd6a914a5ff6186a25f8374899706d` |
@@ -81,13 +81,13 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 12:34:05.4722698Z 的真实启动容量事件为：
 
-| 项目 | bytes |
-| --- | ---: |
-| 磁盘 total | 154993672192 |
-| 初次 used / free | 63069773824 / 91907121152 |
-| 清理预装环境后 used / free | 44468715520 / 110508179456 |
-| 原 minimum startup | 34359738368 |
-| 原 live free reserve | 2147483648 |
+|项目|bytes|
+|---|---:|
+|磁盘 total|154993672192|
+|初次 used / free|63069773824 / 91907121152|
+|清理预装环境后 used / free|44468715520 / 110508179456|
+|原 minimum startup|34359738368|
+|原 live free reserve|2147483648|
 
 原事件明确 `full_multi_call_capacity_not_guaranteed=true`。本次中止并非这里的 32 GiB startup 条件；也不能据启动 free 值保证后继完整多调用容量。
 
@@ -103,16 +103,16 @@ ValueError: The actual source generator did not complete: R544-complete-current-
 
 正式 composer 的 `materialize` 先逐项核全部 actual public SHA，再按顺序调用每个 pinned metadata generator。每次返回之后记录 stdout/stderr 身份并要求 `status == 0`，才进入下一轮。因此由已到达 index 6，可结合真实控制流得到：本次前六个 generator 调用确实各返回 0；这不是仅由列表预期推定。层次为：
 
-| 索引 | 原来源层 | 该层声明 output 数 | 本次证据范围 |
-| --- | --- | ---: | --- |
-| 0 | R464 union source views | 15 | 先行调用返回 0；完整单层结果全文未在本次日志返回 |
-| 1 | R483 coast metric views | 5 | 同上 |
-| 2 | R487 coast/union consumers | 13 | 同上 |
-| 3 | R496 zero-linear views | 49 | 同上 |
-| 4 | R498 gzip 及消费者 | 51 | 同上 |
-| 5 | R503 coast-base 政策/真实修复 source-only 计划 | 46 | 同上 |
-| 6 | R544：历史217八源＋当前49源 | 57 | 当前调用非零；父事件返回，内部完成前沿未完整返回 |
-| 7 | 当前六个 metadata caller/reader | 6 | 未进入成功调用；所需新 reader 文件实际不存在 |
+|索引|原来源层|该层声明 output 数|本次证据范围|
+|---|---|---:|---|
+|0|R464 union source views|15|先行调用返回 0；完整单层结果全文未在本次日志返回|
+|1|R483 coast metric views|5|同上|
+|2|R487 coast/union consumers|13|同上|
+|3|R496 zero-linear views|49|同上|
+|4|R498 gzip 及消费者|51|同上|
+|5|R503 coast-base 政策/真实修复 source-only 计划|46|同上|
+|6|R544：历史217八源＋当前49源|57|当前调用非零；父事件返回，内部完成前沿未完整返回|
+|7|当前六个 metadata caller/reader|6|未进入成功调用；所需新 reader 文件实际不存在|
 
 前六层计数是合同值；本篇没有把各层未返回的完整 receipt 当作已经逐字读过。全部 generation 成功后才执行的 `materialization_receipt(..., require_complete=True)` 与完整 535 绑定未到达。第 7 层内部又有“历史217生成”和“当前49 frozen literal engine”子层；本次父日志不能确定其内部最后成功角色，不能填入 0、8、49 或 57 作为实际完成数量。
 
@@ -132,8 +132,8 @@ FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp
 
 另有三个当前生成源码的缺失被原日志直接确认：
 
-| 实际 consumer | compute 原行 | 实际行为 |
-| --- | ---: | --- |
+|实际 consumer|compute 原行|实际行为|
+|---|---:|---|
 | `root_20261116_request230_refinement_necessary.py` | 1462 | Python 无法打开文件，exit 2 |
 | `root_20261116_request230_same_C_composition.py` | 1527 | 同 C composition readback 无法装载，exit 2 |
 | `root_20261116_request230_same_C_necessary.py` | 1556 | 同 C necessary 无法装载，exit 2 |
@@ -143,23 +143,23 @@ FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp
 
 官方 step 状态和实际范围为：
 
-| compute step | 官方状态 | 原记录支持的范围 |
-| --- | --- | --- |
-| 1–7 | success | checkout、单钟入口形成、runtime 安装、容量事件 |
-| 8 | failure | 上述 generation index 6 非零 |
-| 9–11 | skipped | 同 C preflight、全部 535 绑定、八同 C 源登记未执行 |
-| 12–15 | skipped | 原 inputs/source/selection 恢复与完整原 C 生产未执行 |
-| 16–24 | failure | 包装器缺 dispatch；没有 cut/factory/deep/far/native/closed 子结果 |
-| 25 | success | 返回 C 未启动的 485 B 说明 |
-| 26–27 | failure | deep/BVP 读回包装器缺 dispatch |
-| 28 | success | 旧 owner 范围规则/资源 4478 B 正文 |
-| 29–31 | skipped | 同 C 重算首场、mesh/M、后继同 C measurement 均未执行 |
-| 32 | failure | composition 读回缺 dispatch，没有完整关系表正文 |
-| 33 | failure | 当前 refinement reader 文件缺失 |
-| 34 | success | 完整入口准备 8665 B 正文 |
-| 35–36 | failure | 当前同 C composition/necessary 文件缺失 |
-| 37 | failure | 当前清理入口文件缺失 |
-| post checkout | success | Actions 的 checkout 后处理；不等于 namespace 科学清理 |
+|compute step|官方状态|原记录支持的范围|
+|---|---|---|
+|1–7|success|checkout、单钟入口形成、runtime 安装、容量事件|
+|8|failure|上述 generation index 6 非零|
+|9–11|skipped|同 C preflight、全部 535 绑定、八同 C 源登记未执行|
+|12–15|skipped|原 inputs/source/selection 恢复与完整原 C 生产未执行|
+|16–24|failure|包装器缺 dispatch；没有 cut/factory/deep/far/native/closed 子结果|
+|25|success|返回 C 未启动的 485 B 说明|
+|26–27|failure|deep/BVP 读回包装器缺 dispatch|
+|28|success|旧 owner 范围规则/资源 4478 B 正文|
+|29–31|skipped|同 C 重算首场、mesh/M、后继同 C measurement 均未执行|
+|32|failure|composition 读回缺 dispatch，没有完整关系表正文|
+|33|failure|当前 refinement reader 文件缺失|
+|34|success|完整入口准备 8665 B 正文|
+|35–36|failure|当前同 C composition/necessary 文件缺失|
+|37|failure|当前清理入口文件缺失|
+|post checkout|success|Actions 的 checkout 后处理；不等于 namespace 科学清理|
 
 因此此次未付的是整个科学后缀：完整 C 查询/原 root 族包围、实际 cut、全部十参数域、112 deep 和 finite far、全部径向 sample/occurrence、当前配置、full453/450、全部原 FD/final/σ/native 责任、三层闭场 geometry/held、同 C 新 head/leaf/query、mesh/M 精化、多 $t$ 见证与比较、临时显示。本次没有任何可继承的 accepted field、J、误差下降、metric floor、同一场证书或末参数。原2400/7200等不同内部阶段上限没有被实际用作本次停止原因；原绝对钟也没有在此次记录中耗尽。
 
@@ -167,8 +167,8 @@ FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/_temp
 
 compute 中实际无 ANSI 的必要帧为：
 
-| BEGIN 帧名 | body bytes | SHA256 |
-| --- | ---: | --- |
+|BEGIN 帧名|body bytes|SHA256|
+|---|---:|---|
 | BEGIN_REQUEST205_ACTUAL_CONTINUOUS_E_SCALAR_SUMMARY | 485 | `4b367745038508df79bba50d6fc2e31dc5c03d4f17996bca37fb97c9d5b178c0` |
 | BEGIN_REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY | 4478 | `7ec4b30ccebad6bea823aca40474733d8ffadfc6732cb22eac22d4ae6bf2e54c` |
 | BEGIN_REQUEST230_ACTUAL_SOURCE_BINDING_NECESSARY | 8665 | `d2c9c08f7b9edfda3d5fc509f66fb949de16de0f624ca3633a9140e26d7771a1` |

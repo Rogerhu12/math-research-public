@@ -10,11 +10,11 @@ Set `DUAL_WORD=primary`. Job **149493927560** uses 9 Gauss nodes in each of 13 r
 
 | Degree | Scalars | Strong $L^2$ | Strong sup | $A_z$ sup | First weak eigenvalue | Refined matrix discrepancy |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4 | 6 | 6.04627 | 6.43091 | 2.83385 | -0.717186 | 6.88e-13 |
-| 8 | 15 | 3.66675 | 3.06366 | 4.62213 | -0.772508 | 6.45e-12 |
-| 12 | 28 | 2.97110 | 2.93906 | 7.87560 | -0.892513 | 2.60e-11 |
-| 20 | 66 | 1.85617 | 3.55475 | 20.4345 | -1.06871 | 1.44e-9 |
-| 28 | 120 | 1.37789 | 3.56386 | 38.5514 | -1.14001 | 0.00000365 |
+|4|6|6.04627|6.43091|2.83385|-0.717186|6.88e-13|
+|8|15|3.66675|3.06366|4.62213|-0.772508|6.45e-12|
+|12|28|2.97110|2.93906|7.87560|-0.892513|2.60e-11|
+|20|66|1.85617|3.55475|20.4345|-1.06871|1.44e-9|
+|28|120|1.37789|3.56386|38.5514|-1.14001|0.00000365|
 
 ### Increased resolution
 
@@ -22,12 +22,12 @@ Set `DUAL_WORD=higher`. Job **149493926882** uses $12/155$ and $16/185$ radial/a
 
 | Degree | Scalars | Strong $L^2$ | Strong sup | $A_z$ sup | First weak eigenvalue | Refined matrix discrepancy |
 |---:|---:|---:|---:|---:|---:|---:|
-| 4 | 6 | 6.04627 | 6.43681 | 2.83392 | -0.717186 | 8.42e-13 |
-| 8 | 15 | 3.66675 | 3.06417 | 4.62252 | -0.772508 | 7.57e-12 |
-| 12 | 28 | 2.97110 | 2.94015 | 7.87710 | -0.892513 | 6.55e-11 |
-| 20 | 66 | 1.85617 | 3.55769 | 20.4453 | -1.06871 | 9.25e-10 |
-| 28 | 120 | 1.37789 | 3.56883 | 38.5890 | -1.14001 | 3.19e-9 |
-| 36 | 190 | 1.10017 | 2.92742 | 56.4744 | -1.21499 | 2.59e-7 |
-| 44 | 276 | 0.892391 | 1.76636 | 69.8238 | -1.24930 | 0.0000695 |
+|4|6|6.04627|6.43681|2.83392|-0.717186|8.42e-13|
+|8|15|3.66675|3.06417|4.62252|-0.772508|7.57e-12|
+|12|28|2.97110|2.94015|7.87710|-0.892513|6.55e-11|
+|20|66|1.85617|3.55769|20.4453|-1.06871|9.25e-10|
+|28|120|1.37789|3.56883|38.5890|-1.14001|3.19e-9|
+|36|190|1.10017|2.92742|56.4744|-1.21499|2.59e-7|
+|44|276|0.892391|1.76636|69.8238|-1.24930|0.0000695|
 
 At degree 44 the coarse weak matrix differs from the independent matrix by $1.906$ in the largest entry, while the refined strong identity discrepancy is $6.96\cdot10^{-5}$ and the normalized candidate's complete residual has supremum $1.767$. Both the missing spatially uniform control and the growth of $A_z$ matter for any proposed integrated branch. The separate analytic calibration body in [the proof](../results/R1647-the-global-polar-dual-bending-operator-and-a-thick-sphere-with-compatible-modes.md) has a different fixed metric.

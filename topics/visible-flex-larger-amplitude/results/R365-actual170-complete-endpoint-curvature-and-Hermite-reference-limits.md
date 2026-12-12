@@ -19,16 +19,16 @@ actual170 从真实 actual98 父对独立重建一次原 37 查询模型，并�
 
 ## 365.2 真实公开身份与原参数
 
-| 对象 | 实际身份 |
+|对象|实际身份|
 |---|---|
-| Actions run | [43741803578](https://github.com/Rogerhu12/math-research-public/actions/runs/43741803578) |
-| 固定科学 source | bf1880f8c2e0381223bf29fd50ffb6e205afc75b |
-| 唯一 job | 132896377831，original37-and-R354-reference |
-| 官方终态 | 原模型/FD、独立诊断、读回、清理全部 success |
-| 原 job log UTF8 | 4443980 B；SHA256 429a69f20aecbe99dbffe13c72168243bebc4b716da000c3300c03570fb4df71 |
-| 原模型父 run/source | 43677587785 / 918fdb11dbb7a424b6149b405e2c7fab3cc0c737 |
-| 原父 warm | 4927052 B；b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67 |
-| 原父 status | 3379453 B；b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff |
+|Actions run|[43741803578](https://github.com/Rogerhu12/math-research-public/actions/runs/43741803578)|
+|固定科学 source|bf1880f8c2e0381223bf29fd50ffb6e205afc75b|
+|唯一 job|132896377831，original37-and-R354-reference|
+|官方终态|原模型/FD、独立诊断、读回、清理全部 success|
+|原 job log UTF8|4443980 B；SHA256 429a69f20aecbe99dbffe13c72168243bebc4b716da000c3300c03570fb4df71|
+|原模型父 run/source|43677587785 / 918fdb11dbb7a424b6149b405e2c7fab3cc0c737|
+|原父 warm|4927052 B；b59f40c003bf924f3f3c10aa6783425a606b3e395fd86311cbba159b835feb67|
+|原父 status|3379453 B；b7ad389fad867fecf85edc4313145980d6e8686f207acf781ff6a050e7eae6ff|
 
 实际启动输出核100个源码pin与3个参数文件：原90源、原批次worker1件、保留158/166来源6件、新capture/consumer/samejob3件。原三参数和历史来源没有由删失 warm 的SHA反造。
 
@@ -42,10 +42,10 @@ actual170 从真实 actual98 父对独立重建一次原 37 查询模型，并�
 
 | 原trial | $\alpha$ | 原结果及实际失域范围 | 原线性 $\beta^2$ 最小值 |
 |---:|---:|---|---:|
-| 0 | 1 | 拒绝；选中LEFT463–469、LEFT486、MID487存在负角；原midpoint487 RHS非有限 | 0.00042441358125799855 |
-| 1 | 0.5 | 拒绝；LEFT464有12负角，MID471有4负角；原midpoint471 RHS非有限 | 0.0006366194677895898 |
-| 2 | 0.25 | 最近拒绝；LEFT464有4负角，MID471有8负角；原midpoint471 RHS非有限 | 0.0007427224110553854 |
-| 3 | 0.125 | 接受；37查询所有负角/非有限角计数为0，原两套698点RMS检查全通过 | 0.0007957738826882832 |
+|0|1|拒绝；选中LEFT463–469、LEFT486、MID487存在负角；原midpoint487 RHS非有限|0.00042441358125799855|
+|1|0.5|拒绝；LEFT464有12负角，MID471有4负角；原midpoint471 RHS非有限|0.0006366194677895898|
+|2|0.25|最近拒绝；LEFT464有4负角，MID471有8负角；原midpoint471 RHS非有限|0.0007427224110553854|
+|3|0.125|接受；37查询所有负角/非有限角计数为0，原两套698点RMS检查全通过|0.0007957738826882832|
 
 最近拒绝的完整原定位：
 
@@ -65,12 +65,12 @@ actual170 从真实 actual98 父对独立重建一次原 37 查询模型，并�
 
 消费者实际source为 exact_20261115_R354_thirty_seven_endpoint_remainder.py，SHA25684af1e250b8a52d9b1691dd5dbeea4ff674ee79949fd72737e16c3f1b2fa018a。它沿已核原正sin的t投影；未使用先前负sin审稿。实际capture为74fc383db1b00c564ccab9709b1de5f500674914a5efef83997960c867950c4c，samejob为46f85ccec569533d8d7652d94b059dc9c8d49e926408f68dd131002ef5c71cbd。
 
-| 责任 | 实际完整范围 | 原结果 |
+|责任|实际完整范围|原结果|
 |---|---|---|
-| 原控制调用配对 | 实际74个原返回，37查询全部station及explicit scalar-control身份匹配；所有额外observer调用保留 | complete |
-| 原端点变体 | node463–491的29个实际变体；同节点只有J/P/b/C全words相同才复用，保全部来源 | 29/29 |
-| 准确端点投影 | 每变体2048个准确有限角、完整338物理行、112core和3control零RHS行，mean行0与225保留 | 29/29完整 |
-| 原J/P字面作用 | 每变体全338物理列与3参数列，准确dyadic求和，完整453输出 | 29/29完整 |
+|原控制调用配对|实际74个原返回，37查询全部station及explicit scalar-control身份匹配；所有额外observer调用保留|complete|
+|原端点变体|node463–491的29个实际变体；同节点只有J/P/b/C全words相同才复用，保全部来源|29/29|
+|准确端点投影|每变体2048个准确有限角、完整338物理行、112core和3control零RHS行，mean行0与225保留|29/29完整|
+|原J/P字面作用|每变体全338物理列与3参数列，准确dyadic求和，完整453输出|29/29完整|
 | Hermite形成差 | 37查询的全部453分量 $\delta H_0,\delta H_1$，保两个mean及常数状态 | 37/37完整 |
 | 端点闭段域/二阶界 | $j=0,\ldots,16$，每组区间 $[0,2^{-j}]$；493组各2048角 | 全493组严格域通过，338二阶界均可用 |
 | Hermite末点差 | 37查询×17个准确末点 $2^{-j}$，完整453分量 | 全629组available |
@@ -114,16 +114,16 @@ $$
 
 完整原输入绑定已由Actions支付，原报告列307个实际packet；complete-input-binding.json.gz为179523B/8dfe8a8c5edf4a4349dc53233bba3b8c4a9ae220308330d1d9faed07ceb7032c，解压字节1089447/a9fc011504410badf1e8ea10085feb21d9be66774152068cee9fe91cea1dce8b。原完整方向236036维，其coefficient raw SHA23f95dc5a91e3e2909cc6dc3978bbabc4f35536c183f7890b3f82184a89f85b8；没有从Bz反造输入或再次缩放。
 
-| 原对象 | 字节数 | 原SHA256 |
+|原对象|字节数|原SHA256|
 |---|---:|---|
-| model-000.json | 814465 | adb752961d4c00d550bf7113255ffbbf4442444cf2f3cc42c8c553fcac302f43 |
-| 新driver-status.json | 3647516 | dd9675db4ef02dbbd7f2d0e0ebe70e849c180c670fa4a97c8ff78847e0108be5 |
-| 新warm-001.json.gz | 4943007 | 97b8195276ee82afb29cf769c95b7e7a72b24725120039fc7e6bfa6d5facd705 |
-| response-check.json | 2839006 | ff00921bdba13a4f27186425d56f2e2f959f4f36151255492e02048d272285ae |
-| 独立diagnostic result.json原文件 | 2742622 | 486a0b5eb977c24b9a18c5585bc2de0668beb68a049a3620747c642cbf40e7bb |
-| 同result解析后sorted ASCII+LF | 2742622 | b745038d23a1bec84768616acf7fc8ad30044486063410f670a323f3550fcf18 |
-| 原小diagnostic summary的canonical ASCII+LF | 1340 | 2d98ab83ec46dcd459b6110fa34b3efba8582036728d3c684cbd23085036d779 |
-| 原完整model/FD摘要canonical ASCII+LF | 442609 | 3b09f70a7427e6c3193e89fc75d99acdc13d7f8d0760fee3dfc539f13c3accc9 |
+|model-000.json|814465|adb752961d4c00d550bf7113255ffbbf4442444cf2f3cc42c8c553fcac302f43|
+|新driver-status.json|3647516|dd9675db4ef02dbbd7f2d0e0ebe70e849c180c670fa4a97c8ff78847e0108be5|
+|新warm-001.json.gz|4943007|97b8195276ee82afb29cf769c95b7e7a72b24725120039fc7e6bfa6d5facd705|
+|response-check.json|2839006|ff00921bdba13a4f27186425d56f2e2f959f4f36151255492e02048d272285ae|
+|独立diagnostic result.json原文件|2742622|486a0b5eb977c24b9a18c5585bc2de0668beb68a049a3620747c642cbf40e7bb|
+|同result解析后sorted ASCII+LF|2742622|b745038d23a1bec84768616acf7fc8ad30044486063410f670a323f3550fcf18|
+|原小diagnostic summary的canonical ASCII+LF|1340|2d98ab83ec46dcd459b6110fa34b3efba8582036728d3c684cbd23085036d779|
+|原完整model/FD摘要canonical ASCII+LF|442609|3b09f70a7427e6c3193e89fc75d99acdc13d7f8d0760fee3dfc539f13c3accc9|
 
 原文件SHA与排序后语义SHA分列，不能互相冒充。唯一官方joblog在本次读取后，8个实际语义document和1230个member各自的canonical长度/SHA已用原数字词法核回；模型摘要两处同身份，pipeline两处同身份。只做JSON/字节工作，没有从它们再计算新的科学量。
 

@@ -10,16 +10,16 @@
 
 实际身份：
 
-| 项目 | 原值 |
+|项目|原值|
 |---|---|
-| run | 43713195661 |
-| source commit | 242c1f0251c57f56f19e67b88b2e4dc4d5cac614 |
-| compute job | 132809057379，SUCCESS |
-| report job | 132824948760，SUCCESS |
-| 原规则同步 | 原3b8规则监控，2700秒周期；已读根21bd547f…、课题bff8aea… |
-| 独立完整summary | 38230 B，SHA256 7a66911e9eb93ddaa9f5a6f77b811f47766ed81fce3ca416fd447dd6cea39334 |
-| compute解码日志文本 | 240426 B，SHA256 6feccfa56486efcb007cd209525b51542bfbce1ee4249ed9935798c8c31e23dc |
-| report解码日志文本 | 81188 B，SHA256 5f5318a6320e94323e1587137a5a61cc4f5316dcf8477252c81bf2cc7757e6cd |
+|run|43713195661|
+|source commit|242c1f0251c57f56f19e67b88b2e4dc4d5cac614|
+|compute job|132809057379，SUCCESS|
+|report job|132824948760，SUCCESS|
+|原规则同步|原3b8规则监控，2700秒周期；已读根21bd547f…、课题bff8aea…|
+|独立完整summary|38230 B，SHA256 7a66911e9eb93ddaa9f5a6f77b811f47766ed81fce3ca416fd447dd6cea39334|
+|compute解码日志文本|240426 B，SHA256 6feccfa56486efcb007cd209525b51542bfbce1ee4249ed9935798c8c31e23dc|
+|report解码日志文本|81188 B，SHA256 5f5318a6320e94323e1587137a5a61cc4f5316dcf8477252c81bf2cc7757e6cd|
 
 日志文本身份包含GitHub返回的起始BOM和LF；summary身份不含帧分隔LF。已从compute的 persistent128_final 事件提取完整内嵌summary，并与独立report的 BEGIN_VISIBLE140_SCALAR_SUMMARY 帧作逐字比较，两者相同。这里没有本地重算范数、矩阵、方向、误差或任何科学量。
 
@@ -31,16 +31,16 @@
 
 本轮fresh snapshot结果SHA为 c2ffc87c1aa4362ceb7bf8aae3e9f28f5ba26d8a312f69101a72942150dce485。完整576×224×224当前64位J的raw SHA为 1f5e3cfd7d7fec8c127841c3c859b43ed4264e55c7bf7805e84f4dae73b453d4；scales为 ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc。它在128迭代中只作为固定近似chord矩阵，原报告 fixed64_chord_not_current128_DF=true，绝不称当前128有限root映射的一致Jacobian。
 
-| 本轮原输入/对象 | SHA256 |
+|本轮原输入/对象|SHA256|
 |---|---|
-| original-scales | ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc |
-| physical-height | c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f |
-| cut-target | e2ea4563e7afc7d993db2ebc29ef63a1d853355c9d1ceeaf10f296b84391a14d |
-| original-far-graph | 395804bb32582680dd544c6278862f51919c7598b3a1a526f1194f18deffda54 |
-| full packet，10348368 B | 1c9df6b2aa203d526eee11fe443ebcb474584c677b76ed3901b6a0f6c1f37aa8 |
-| packet binding，3669 B | b61b5ac62b5e9745f8627337aabf8880debf841a04727be08d5a0a4854ad7911 |
-| fresh64 R273 delta | 4bb396b069f5c32a3d77a08531ad2cdefbd3ece7fd8f63c56baed84f13976ce6 |
-| current128 chord模型身份 | de08810d97ffdfb671201d97a176c18b88df815e8d50fdfa3fbf7fd567dc997e |
+|original-scales|ecbfd55d5f1dde8f8918818a257f9f2b7638344395d253d7c0844ff407abfecc|
+|physical-height|c35972d038321acf6db273248189b1e1d2527aa6eb2b323d37fcde4da448682f|
+|cut-target|e2ea4563e7afc7d993db2ebc29ef63a1d853355c9d1ceeaf10f296b84391a14d|
+|original-far-graph|395804bb32582680dd544c6278862f51919c7598b3a1a526f1194f18deffda54|
+|full packet，10348368 B|1c9df6b2aa203d526eee11fe443ebcb474584c677b76ed3901b6a0f6c1f37aa8|
+|packet binding，3669 B|b61b5ac62b5e9745f8627337aabf8880debf841a04727be08d5a0a4854ad7911|
+|fresh64 R273 delta|4bb396b069f5c32a3d77a08531ad2cdefbd3ece7fd8f63c56baed84f13976ce6|
+|current128 chord模型身份|de08810d97ffdfb671201d97a176c18b88df815e8d50fdfa3fbf7fd567dc997e|
 
 packet保6943个原子RK步、20829次原binary64 geometry取值、2048角点及全部112模态、224形状量、226完整态。geometry/table只把原literal binary64 words准确提升到binary128，不重校准标量profile。packet writer声明不调用root/RHS/J；此项是已冻结源码责任，不能冒成连续几何或误差证书。
 
@@ -67,13 +67,13 @@ fallback为4.99999999999999969748484640969905465e-12。没有改成refined root 
 
 原longdouble模型读数如下，仅为该有限形成模型的数值读回，非外向证书：
 
-| 原字段 | 原字面值 |
+|原字段|原字面值|
 |---|---|
-| formed_residual_infinity_norm | 9.685824747510231713e-11 |
-| formed_residual_two_norm | 1.130568575521336125e-10 |
-| factor_triangular_residual_infinity | 1.0667321179483844895e-20 |
-| full_unpreconditioned_model_gradient_two_norm | 1261309.1059448874298 |
-| formed_energy_minus_factor_energy | 3.4966828013055790077e-33 |
+|formed_residual_infinity_norm|9.685824747510231713e-11|
+|formed_residual_two_norm|1.130568575521336125e-10|
+|factor_triangular_residual_infinity|1.0667321179483844895e-20|
+|full_unpreconditioned_model_gradient_two_norm|1261309.1059448874298|
+|formed_energy_minus_factor_energy|3.4966828013055790077e-33|
 
 全部577×224方向在128中由原sigma乘实际求出的z64形成。129182项与原R273的delta64恢复不同；最大scaled recovery差为6.21420740974797949698112574685574514e-28；非零128来自零64恢复项0。这里也没有cut/far投影或额外接受门。
 
@@ -95,13 +95,13 @@ binary128 = 0x1.a9fcb11a67aa9fdf970095730bcp-34。
 - norm、worst row、mean_height_sum与末owner逐字相同；
 - 27772 root、904 Newton、fallback0、maximum_iterations1，failed_stages=[]。
 
-| 当前末态/回放对象 | bytes | SHA256 |
+|当前末态/回放对象|bytes|SHA256|
 |---|---:|---|
-| final-state.f128 | 2067968 | e0f20c36d59ac200796a03441e7b5604224e3add414361a11cc6ff3586dffba2 |
-| final-residual.f128 | 2067968 | 18cfb3face9b286513f624003984d318bc6b6c735ed803a3cbffde15dc6be39b |
-| independent-residual.f128 | 2067968 | 18cfb3face9b286513f624003984d318bc6b6c735ed803a3cbffde15dc6be39b |
-| final-stage-full-output.f128 | 2082816 | 13195bbb4249c47b158399c36d173de0fc8bfc80e3b9f5ad98ed1411ff715f9e |
-| independent-stage-full-output.f128 | 2082816 | 13195bbb4249c47b158399c36d173de0fc8bfc80e3b9f5ad98ed1411ff715f9e |
+|final-state.f128|2067968|e0f20c36d59ac200796a03441e7b5604224e3add414361a11cc6ff3586dffba2|
+|final-residual.f128|2067968|18cfb3face9b286513f624003984d318bc6b6c735ed803a3cbffde15dc6be39b|
+|independent-residual.f128|2067968|18cfb3face9b286513f624003984d318bc6b6c735ed803a3cbffde15dc6be39b|
+|final-stage-full-output.f128|2082816|13195bbb4249c47b158399c36d173de0fc8bfc80e3b9f5ad98ed1411ff715f9e|
+|independent-stage-full-output.f128|2082816|13195bbb4249c47b158399c36d173de0fc8bfc80e3b9f5ad98ed1411ff715f9e|
 
 这些是Actions原文件的实际SHA/比较结论。本地没有这些raw的独立重审，也没有从hash伪恢复它们。按规则15，原raw在同job消费者结束后清理；后继须按同源同序fresh重做，不能声称已保留可续的128现场。
 
@@ -109,12 +109,12 @@ binary128 = 0x1.a9fcb11a67aa9fdf970095730bcp-34。
 
 清理前hook确实执行，取得实际末state与precleanup-owner-summary。owner handoff为110602 B/SHA93db244d32cac5e3c6003425363db22aa6e0b35c26bcd712956241a1f7e28f94；输入当前state就是上表e0f20c…，没有旧64J或旧audit改标签。
 
-| 组件 | 实际动作 | 原错误/范围 |
+|组件|实际动作|原错误/范围|
 |---|---|---|
-| stage576×224 | g++启动并return1，0.7160745859996496秒 | ValueError('Actual new stage compilation returned')；scientific_command=null |
-| boundary112 | 未启动 | complete-current-mathematical-input-not-produced；缺stages |
-| endpoint338×112 | 未启动 | complete-current-mathematical-input-not-produced；缺boundary |
-| 独立audit | g++启动并return1，0.7158958459999667秒 | ValueError('Actual component compilation failed')；scientific_command=null |
+|stage576×224|g++启动并return1，0.7160745859996496秒|ValueError('Actual new stage compilation returned')；scientific_command=null|
+|boundary112|未启动|complete-current-mathematical-input-not-produced；缺stages|
+|endpoint338×112|未启动|complete-current-mathematical-input-not-produced；缺boundary|
+|独立audit|g++启动并return1，0.7158958459999667秒|ValueError('Actual component compilation failed')；scientific_command=null|
 
 因此没有任何本轮224列全stage报告、112边界解、338×112输出或7488query物理审计值可供引用。physical packet已生成（6943 audit原子步、7488查询），仅证明输入写出，不代表audit运行。
 

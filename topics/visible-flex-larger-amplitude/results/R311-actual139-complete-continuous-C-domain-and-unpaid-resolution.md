@@ -13,18 +13,18 @@ actual139已完成原160胞元、每胞元9段的全部1440片。有限头的六
 
 实际原字段为：
 
-| 字段 | 原值 |
+|字段|原值|
 |---|---|
-| complete_original_pieces | 1440 |
-| original_piece_count | 1440 |
-| full_finite_head_complete | true |
-| declared_continuous_model_family_conditions_proved | true |
-| all_requested_closed_query_bounds_complete | true |
-| continuous_convention_C_query_enclosures_complete | true |
-| numerical_work_resolution_complete | false |
-| unvisited_source_piece_suffix | null |
-| unvisited_query_suffix | null |
-| error | null |
+|complete_original_pieces|1440|
+|original_piece_count|1440|
+|full_finite_head_complete|true|
+|declared_continuous_model_family_conditions_proved|true|
+|all_requested_closed_query_bounds_complete|true|
+|continuous_convention_C_query_enclosures_complete|true|
+|numerical_work_resolution_complete|false|
+|unvisited_source_piece_suffix|null|
+|unvisited_query_suffix|null|
+|error|null|
 
 这里两个完成结论不可混淆：**全部原源及整个闭查询已有合法区间包围**；**不是每个查询叶都达到了请求的窄度**。原程序在时间预算结束后保留了已有父片粗包围，完整覆盖剩余反像范围，未删除闭端点或未决分支。因此分辨率false不等于domain失败；反过来，domain完成也不等于 $10^{-6}$ 相对metric标准已通过。
 
@@ -43,26 +43,26 @@ actual139已完成原160胞元、每胞元9段的全部1440片。有限头的六
 
 ## 311.2 真实运行、日志和摘要身份
 
-| 项目 | 实际身份 |
+|项目|实际身份|
 |---|---|
-| request | 139 |
-| run | 43710988676 |
-| dispatch source | 431ec67492ab99b63b42a9a1d962bea0a2cdaf0b |
-| compute job | 132802263809 |
-| report job | 132810057213 |
-| compute全部steps | success |
-| report全部steps | success |
-| 原science_returncode / wrapper_returncode | 0 / 0 |
-| 原entry elapsed_seconds | 1800.8219652040002 |
+|request|139|
+|run|43710988676|
+|dispatch source|431ec67492ab99b63b42a9a1d962bea0a2cdaf0b|
+|compute job|132802263809|
+|report job|132810057213|
+|compute全部steps|success|
+|report全部steps|success|
+|原science_returncode / wrapper_returncode|0 / 0|
+|原entry elapsed_seconds|1800.8219652040002|
 
 公开运行：[Actions run43710988676](https://github.com/Rogerhu12/math-research-public/actions/runs/43710988676)。
 
 本次亲读两份完整官方job-log工具返回文本。按其返回字符串直接UTF8编码、保留BOM和原时间戳的身份为：
 
-| 原decoded log | UTF8 bytes | SHA256 |
+|原decoded log|UTF8 bytes|SHA256|
 |---|---:|---|
-| compute132802263809 | 132991 | 65adf3d0d44cd3c767beb850bd278699b777f8275b152e05f03886a3cbb1f10d |
-| report132810057213 | 56628 | 96023447d90383e3455effd31dc6e6685ad5117acfb8e3da99aa4e6b943f07ef |
+|compute132802263809|132991|65adf3d0d44cd3c767beb850bd278699b777f8275b152e05f03886a3cbb1f10d|
+|report132810057213|56628|96023447d90383e3455effd31dc6e6685ad5117acfb8e3da99aa4e6b943f07ef|
 
 这是**工具实际返回的decoded日志文本**身份，不冒原GitHub ZIP或服务器字节流身份。
 
@@ -80,38 +80,38 @@ actual139已完成原160胞元、每胞元9段的全部1440片。有限头的六
 
 科学源保留的先前来源为：
 
-| 原来源 | bytes | SHA256 |
+|原来源|bytes|SHA256|
 |---|---:|---|
-| geometry_20261115_stored_continuous_E_cover.py | 66415 | 9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed |
-| geometry_20261115_stored_continuous_E_cover_v2.py | 77697 | 004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea |
+|geometry_20261115_stored_continuous_E_cover.py|66415|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed|
+|geometry_20261115_stored_continuous_E_cover_v2.py|77697|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea|
 
 原request SHA为3c210929e574d912014ed47f5ca7b09e14139f920d3fe7f8e1747d5e8fde9257；原whole-domain查询recipe为782 B/4fa2baa15518ee5045d4a21305ff3f727ef594f966e8a95f9bc6f89eaac3b979。没有将全域查询偷换成只查已完成区间的局部请求。
 
 三个实际输入从同一历史commit 8bd267107cc8710d371f3b62c02986655ac965b0恢复，日志完整记录原blob、大小和SHA：
 
-| 原输入 | bytes | SHA256 |
+|原输入|bytes|SHA256|
 |---|---:|---|
-| 原T112 config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| 原calibration ledger ready | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| 原stored reference ready | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+|原T112 config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|原calibration ledger ready|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|原stored reference ready|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
 
 原blob依次为543d8364593985305438dda6a0c89b4b1a9c7ec5、4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3、b6c44fe237750f13c8b10366f15525b481a74e09。运行没有重写这些原输入，也没有读取实际已接受tail/field。
 
 科学参数保持原预算：
 
-| 参数 | 原值 |
+|参数|原值|
 |---|---:|
-| precision_bits | 256 |
-| integral_absolute_bits | 96 |
-| integral_relative_bits | 80 |
-| analytic_guard_bits | 8 |
-| integral_evaluation_limit | 100000 |
-| value_width_bits | 24 |
-| max_depth | 48 |
-| query_depth | 12 |
-| max_panels | 200000 |
-| max_query_nodes | 200000 |
-| budget_seconds | 1800 |
+|precision_bits|256|
+|integral_absolute_bits|96|
+|integral_relative_bits|80|
+|analytic_guard_bits|8|
+|integral_evaluation_limit|100000|
+|value_width_bits|24|
+|max_depth|48|
+|query_depth|12|
+|max_panels|200000|
+|max_query_nodes|200000|
+|budget_seconds|1800|
 
 runtime原记录是Python3.12.14、python-flint0.9.0。原global warp、rCut和连续模型未重归一，六primitive完整保留。guard bits仍只作工作余量，决定窄度的是恢复原单位后的完整全宽检查。
 
@@ -132,26 +132,26 @@ runtime原记录是Python3.12.14、python-flint0.9.0。原global warp、rCut和�
 
 最后几个原cell-complete事件直接为：
 
-| original_cell | completed_pieces | 原elapsed_seconds |
+|original_cell|completed_pieces|原elapsed_seconds|
 |---:|---:|---:|
-| 4 | 1404 | 632.650424259 |
-| 3 | 1413 | 702.348087773 |
-| 2 | 1422 | 1144.057027115 |
-| 1 | 1431 | 1236.88933447 |
-| 0 | 1440 | 1552.8056291300002 |
+|4|1404|632.650424259|
+|3|1413|702.348087773|
+|2|1422|1144.057027115|
+|1|1431|1236.88933447|
+|0|1440|1552.8056291300002|
 
 这说明整有限头在原总预算内先完成，后续才在逆像查询细分中耗尽时间。最后预算现场不能被倒写成“source cell4以前没有完成”。
 
 原有限头六primitive显示值如下，次序完全沿源SIX_NAMES。此处复制原Arb display用于读数；严格身份和界值是实际result内的dyadic lower/upper，不是重新解析显示十进制当准确常数。
 
-| primitive | 原finite_head显示 |
+|primitive|原finite_head显示|
 |---|---|
-| A | [0.153108624575236913660813795 +/- 6.04e-28] |
-| B | [0.0006007753386900131932393033 +/- 6.76e-29] |
-| sqrtE_A | [0.155428043739402048155120789 +/- 5.82e-28] |
-| sqrtE_B | [0.0006038258763311991045034738 +/- 8.20e-29] |
-| w_A | [0.0193506687326223318482260558 +/- 2.49e-29] |
-| w_B | [2.06702624761192542912554e-5 +/- 7.14e-29] |
+|A|[0.153108624575236913660813795 +/- 6.04e-28]|
+|B|[0.0006007753386900131932393033 +/- 6.76e-29]|
+|sqrtE_A|[0.155428043739402048155120789 +/- 5.82e-28]|
+|sqrtE_B|[0.0006038258763311991045034738 +/- 8.20e-29]|
+|w_A|[0.0193506687326223318482260558 +/- 2.49e-29]|
+|w_B|[2.06702624761192542912554e-5 +/- 7.14e-29]|
 
 full_deep_plus_head_all_six_primitives也六项完整。其display与上表相同，但部分dyadic端点不同；不能因为显示位数相同就把deep contribution认作准确零或把两组原字节视为相同。
 
@@ -182,12 +182,12 @@ $$
 
 原deep_cover报告同时包含全部n≥160和准确cuff，all_original_root_choices=true。原显示为：
 
-| 量 | 原display |
+|量|原display|
 |---|---|
-| deep E | [1.000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.75e-77] |
-| deep E_r | [+/- 3.22e-84] |
-| deep E_rr | [+/- 0.0446] |
-| deep radial_right | [0.04999999999999998889776975374843459576368331909179723053517628596091414439645 +/- 4.30e-78] |
+|deep E|[1.000000000000000000000000000000000000000000000000000000000000000000000000000 +/- 4.75e-77]|
+|deep E_r|[+/- 3.22e-84]|
+|deep E_rr|[+/- 0.0446]|
+|deep radial_right|[0.04999999999999998889776975374843459576368331909179723053517628596091414439645 +/- 4.30e-78]|
 
 这些是同一根族的统一包围；尤其不能把最后二阶宽界看成已经选择某个实际根或某一函数的点导数。准确cuff值来自R286的结构证明，而非把上述小区间舍入成0或1。
 
@@ -228,10 +228,10 @@ Partial inverse-cover primitive: Declared wall-clock resource budget reached
 
 完整原unpaid账有2901行：
 
-| 原kind | 行数 |
+|原kind|行数|
 |---|---:|
-| integral-panel | 1 |
-| query-resolution | 2900 |
+|integral-panel|1|
+|query-resolution|2900|
 
 唯一integral-panel来自**反像查询细分**：
 
@@ -250,29 +250,29 @@ Partial inverse-cover primitive: Declared wall-clock resource budget reached
 
 实际诊断计数直接为：
 
-| 原计数 | 值 |
+|原计数|值|
 |---|---:|
-| integral_panels | 79366 |
-| inverse_cover_nodes | 114780 |
-| rigorous_analytic_component_integrals | 179685 |
-| endpoint_panels_considered | 64399 |
-| endpoint_panels_proved | 63493 |
-| endpoint_components_enclosed | 190479 |
-| endpoint_components_work_goal_met | 190479 |
-| endpoint_panels_cross_possible_cap_branches | 306 |
-| endpoint_zero_derivative_panels | 31 |
-| endpoint_whole_derivative_sign_unresolved | 894 |
-| endpoint_chi_transition_panels_kept | 12 |
-| endpoint_range_fallbacks | 0 |
-| analytic_components_skipped_by_existing_complete_goal | 181150 |
-| analytic_components_attempted / finite | 179686 / 179685 |
-| analytic_components_fallback | 0 |
-| analytic_cap_nonholomorphic_callbacks | 1542770 |
-| analytic_absolute_value_nonholomorphic_callbacks | 643742 |
-| real_range_failures | 12988 |
-| real_range_goal_passes | 1979 |
-| complete_accepted_panels | 66161 |
-| coarse_valid_panels_at_maximum_depth | 3 |
+|integral_panels|79366|
+|inverse_cover_nodes|114780|
+|rigorous_analytic_component_integrals|179685|
+|endpoint_panels_considered|64399|
+|endpoint_panels_proved|63493|
+|endpoint_components_enclosed|190479|
+|endpoint_components_work_goal_met|190479|
+|endpoint_panels_cross_possible_cap_branches|306|
+|endpoint_zero_derivative_panels|31|
+|endpoint_whole_derivative_sign_unresolved|894|
+|endpoint_chi_transition_panels_kept|12|
+|endpoint_range_fallbacks|0|
+|analytic_components_skipped_by_existing_complete_goal|181150|
+|analytic_components_attempted / finite|179686 / 179685|
+|analytic_components_fallback|0|
+|analytic_cap_nonholomorphic_callbacks|1542770|
+|analytic_absolute_value_nonholomorphic_callbacks|643742|
+|real_range_failures|12988|
+|real_range_goal_passes|1979|
+|complete_accepted_panels|66161|
+|coarse_valid_panels_at_maximum_depth|3|
 
 原六分量failed_component_full_width_goals为[96,99,96,102,77,126]，顺序仍A、B、sqrtE_A、sqrtE_B、w_A、w_B。此计数包含工作中的尝试失败，不表示这些分量最终缺失；三个达到最大深度的panel仍保合法粗包围。
 
@@ -282,12 +282,12 @@ Partial inverse-cover primitive: Declared wall-clock resource budget reached
 
 原producer记录以下完整临时账身份：
 
-| 账 | rows | bytes | SHA256 |
+|账|rows|bytes|SHA256|
 |---|---:|---:|---|
-| six-primitive-panels.jsonl | 66161 | 1247798976 | 18a57c5b2992888cc74b507de9315f90b99dde829c23393036f7161a38fae0b9 |
-| complete-source-radial-panels.jsonl | 14644 | 25513827 | da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59 |
-| query-closed-inverse-cover.jsonl | 66162 | 120666610 | d60140b9f25c734c7e308ef6c4ffb38158c600f5d110fd490bf08e8513999f06 |
-| unpaid-complete-scope.jsonl | 2901 | 5863254 | 814215533e8b9216cab653e64e091f10e1df26817864af43c55f2235b36e979b |
+|six-primitive-panels.jsonl|66161|1247798976|18a57c5b2992888cc74b507de9315f90b99dde829c23393036f7161a38fae0b9|
+|complete-source-radial-panels.jsonl|14644|25513827|da2ba4cb44ad3276b147cff40fe978de9a40966780586a7efb62fc986d853a59|
+|query-closed-inverse-cover.jsonl|66162|120666610|d60140b9f25c734c7e308ef6c4ffb38158c600f5d110fd490bf08e8513999f06|
+|unpaid-complete-scope.jsonl|2901|5863254|814215533e8b9216cab653e64e091f10e1df26817864af43c55f2235b36e979b|
 
 source-piece-index.json为899790 B/f3df610600d867671224281d475d021206036ac788a4ac2350888de249dab5db。query-plan.json为378 B/e749933cfaab55d23d2895fd70d1d404977e46d1af4f3bd986fc7c3137f406ff。
 

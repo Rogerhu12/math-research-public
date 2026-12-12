@@ -10,20 +10,20 @@ The nonlinear calculation fixes the full material second form and plane on the s
 
 The independent physical calculation integrates the meridional Gauss–Weingarten system and differentiates the Cartesian positions over all 128 sampled material angles on 650 radial RK4 steps per disk. The columns give the north parameter, maximum nonconstant Gauss residual on the fitted grid, sampled southern relative Gram error, largest single-pose position or frame seam error, sampled whole-data diameter, actual Cartesian curvature times this diameter, and the seven-label separation divided by that diameter.
 
-| b₀ | Fitted Gauss | Southern Gram | Seam | D | C D | Seven labels / D |
+|b₀|Fitted Gauss|Southern Gram|Seam|D|C D|Seven labels / D|
 |---:|---:|---:|---:|---:|---:|---:|
-| 0 | 7.727e-14 | 0.00001618 | 0.00001334 | 4.09537 | 10.3307 | 0.0000 |
-| 0.0001 | 0.000004045 | 0.00001469 | 0.00001148 | 4.09515 | 10.3371 | 0.00020967 |
-| 0.0004 | 0.00006419 | 0.00009184 | 0.00009613 | 4.09668 | 10.3486 | 0.00083836 |
-| 0.001 | 0.0003830 | 0.0005776 | 0.0004231 | 4.10259 | 10.5018 | 0.0020929 |
-| 0.0025 | 0.001864 | 0.004368 | 0.003363 | 4.11357 | 11.6652 | 0.0052180 |
-| 0.005 | 0.006084 | 0.02456 | 0.01915 | 4.13666 | 15.0555 | 0.010377 |
-| 0.01 | 0.01061 | 0.04005 | 0.05333 | 4.16809 | 22.9898 | 0.020587 |
-| 0.02 | 0.05300 | 0.1282 | 0.1048 | 4.33464 | 37.3155 | 0.039518 |
-| 0.04 | 0.1386 | 0.7758 | 0.4950 | 4.99273 | 43.0979 | 0.068119 |
-| 0.06 | 0.1870 | 8.483 | 1.653 | 6.00829 | 29160.9 | 0.083921 |
-| 0.08 | 0.3536 | 18.02 | 2.399 | 7.04936 | 1.66576e+7 | 0.093911 |
-| 0.1 | 0.7601 | 16.21 | 2.514 | 7.08968 | 8.28692e+6 | 0.11459 |
+|0|7.727e-14|0.00001618|0.00001334|4.09537|10.3307|0.0000|
+|0.0001|0.000004045|0.00001469|0.00001148|4.09515|10.3371|0.00020967|
+|0.0004|0.00006419|0.00009184|0.00009613|4.09668|10.3486|0.00083836|
+|0.001|0.0003830|0.0005776|0.0004231|4.10259|10.5018|0.0020929|
+|0.0025|0.001864|0.004368|0.003363|4.11357|11.6652|0.0052180|
+|0.005|0.006084|0.02456|0.01915|4.13666|15.0555|0.010377|
+|0.01|0.01061|0.04005|0.05333|4.16809|22.9898|0.020587|
+|0.02|0.05300|0.1282|0.1048|4.33464|37.3155|0.039518|
+|0.04|0.1386|0.7758|0.4950|4.99273|43.0979|0.068119|
+|0.06|0.1870|8.483|1.653|6.00829|29160.9|0.083921|
+|0.08|0.3536|18.02|2.399|7.04936|1.66576e+7|0.093911|
+|0.1|0.7601|16.21|2.514|7.08968|8.28692e+6|0.11459|
 
 The zero-amplitude continuum is exactly rotational. Its finite Cartesian development measures the baseline integration error. At .1 the southern minimum area factor was .00220167, the northern Gram error was 1.0271e−11, and the two incoming second forms agreed with their prescribed boundary data within 2.1e−15. The position seam of 2.5144 and the whole-southern Gram error of 16.2094 rule out this particular reconstruction. The maximum sampled ratio in this calculation is .11459. This continuation varies the metric with b₀. It gives no fixed-metric refinement, closed embedding, reach bound, or image-change realization.
 

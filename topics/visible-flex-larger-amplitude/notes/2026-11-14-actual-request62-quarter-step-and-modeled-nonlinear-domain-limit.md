@@ -43,12 +43,12 @@ completed successfully at 21:36:20Z.
 
 Its complete original artifact is:
 
-| Field | Value |
+|Field|Value|
 |---|---|
-| Artifact ID | 14132473712 |
-| Artifact name | visible-followup-condensedqp-43642866864-1 |
-| ZIP bytes | 492837872 |
-| Complete ZIP SHA-256 | 220ad8c51a147942b663cd9196f009ecc976d1ff270b0348e494e08cf5e90730 |
+|Artifact ID|14132473712|
+|Artifact name|visible-followup-condensedqp-43642866864-1|
+|ZIP bytes|492837872|
+|Complete ZIP SHA-256|220ad8c51a147942b663cd9196f009ecc976d1ff270b0348e494e08cf5e90730|
 
 The local executor became unavailable before the original payload could
 be independently read. The repository then ran
@@ -79,12 +79,12 @@ by the reader inside public Actions.
 Actual62 consumed the actual60 warm/status pair, retaining its complete
 producer subtree:
 
-| File | Original bytes | SHA-256 |
+|File|Original bytes|SHA-256|
 |---|---:|---|
-| Parent60 warm-001.json.gz | 4783279 | bc7cadbc17f17832785ace32b011136fd43c04147d450d557730de0f05d40a23 |
-| Parent60 original decoded driver-status.json | 1577692 | 5b419af7340777328184d7699cf1a4de539cd608c889f6e4f81fe549b253a922 |
-| Actual62 warm-001.json.gz | 4792420 | dffaa532026e07357d5115089d968c1be4472c44d9a5f5da25ebcb3e2291ac73 |
-| Actual62 original driver-status.json | 1466059 | 4f8239522cef511aca6721ddc9c4541cc9d4e65db3e7260d277b090ad226c054 |
+|Parent60 warm-001.json.gz|4783279|bc7cadbc17f17832785ace32b011136fd43c04147d450d557730de0f05d40a23|
+|Parent60 original decoded driver-status.json|1577692|5b419af7340777328184d7699cf1a4de539cd608c889f6e4f81fe549b253a922|
+|Actual62 warm-001.json.gz|4792420|dffaa532026e07357d5115089d968c1be4472c44d9a5f5da25ebcb3e2291ac73|
+|Actual62 original driver-status.json|1466059|4f8239522cef511aca6721ddc9c4541cc9d4e65db3e7260d277b090ad226c054|
 
 The public status is transparently compressed as driver-status.json.gz,
 185444 bytes. A consumer must restore the original decoded JSON bytes
@@ -143,12 +143,12 @@ not changes to the metric or scientific tolerances.
 
 The exact frozen new source identities are:
 
-| Source suffix after geometry_20261114_eighteen_query_ | SHA-256 |
+|Source suffix after geometry_20261114_eighteen_query_|SHA-256|
 |---|---|
-| domain_operator.py | ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051 |
-| condensed_warm.py | b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335 |
-| condensed_response.py | 5885daeced8a8961f7f12d259ed5479683e7fd8dc2cccb8a2873ac9424918c9e |
-| collocation_observer_warm.py | 6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca |
+|domain_operator.py|ec43c049542f523e1c4f2b1956c07a9216497eb066a8f6f22ceddd8f11e2c051|
+|condensed_warm.py|b9f7d9150c57cff485f5f891881870095fc91f7a58fd40f63544e6bb9c3ef335|
+|condensed_response.py|5885daeced8a8961f7f12d259ed5479683e7fd8dc2cccb8a2873ac9424918c9e|
+|collocation_observer_warm.py|6ad75ce4b350aee4ae52afe2c6045f50d657931419ef7c4b46d0758db3acd1ca|
 
 The original seventeen-query sources were not edited.
 
@@ -163,17 +163,17 @@ The model rebuilt the row weights at the actual60 parent. Its merit
 reported merit under different frozen weights. Within this model the
 weights remained fixed for every candidate and actual trial.
 
-| Original saved quantity | Value |
+|Original saved quantity|Value|
 |---|---:|
-| C candidate objective | 43.917035679229286 |
-| Selected complete-H objective | 43.64341286514907 |
-| Selected full-model directional derivative | -0.5405228323279256 |
-| Selected damped-model decrease | 0.2743113044216137 |
-| Squared weighted-J action | 0.19046811240977124 |
-| Damping penalty | 0.3419549434028526 |
-| Scaled direction L2 | 0.002165811617933064 |
-| Maximum coefficient-direction component | 0.0001649381341284789 |
-| Complete helper time | 203.00800287099997 seconds |
+|C candidate objective|43.917035679229286|
+|Selected complete-H objective|43.64341286514907|
+|Selected full-model directional derivative|-0.5405228323279256|
+|Selected damped-model decrease|0.2743113044216137|
+|Squared weighted-J action|0.19046811240977124|
+|Damping penalty|0.3419549434028526|
+|Scaled direction L2|0.002165811617933064|
+|Maximum coefficient-direction component|0.0001649381341284789|
+|Complete helper time|203.00800287099997 seconds|
 
 The original ray's feasibility factor was 0.00007756802984917421.
 The C projected candidate required a factor0.0018866320051641294.
@@ -186,14 +186,14 @@ The local algorithm stopped at its declared maximum512 working rows.
 This literal stop reason does not by itself establish a significant
 remaining optimization error. The last unrepaired local report recorded:
 
-| Original last local diagnostic | Value |
+|Original last local diagnostic|Value|
 |---|---:|
-| Minimum complete linear slack | -1.523364767663793e-13 |
-| Negative slack count | 330 |
-| Local stationarity L2 | 2.968993722025584e-11 |
-| Maximum relative violation | 1.036147658402838e-11 |
-| Worst relative row | 20480: left-RMS480, angle0 |
-| Local radial factor | 0.9999999999895146 |
+|Minimum complete linear slack|-1.523364767663793e-13|
+|Negative slack count|330|
+|Local stationarity L2|2.968993722025584e-11|
+|Maximum relative violation|1.036147658402838e-11|
+|Worst relative row|20480: left-RMS480, angle0|
+|Local radial factor|0.9999999999895146|
 
 After the conditional recovery and original global safeguards, all36864
 linear rows were actually rechecked and feasible. The final minimum
@@ -220,20 +220,20 @@ to discard the linear term.
 
 The saved recovery reported:
 
-| Original recovery diagnostic | Value |
+|Original recovery diagnostic|Value|
 |---|---:|
-| Original complete-H residual L2 | 4.629913664541267e-10 |
-| Original relative residual L2 | 8.368944418108379e-16 |
-| Actual recovered local mismatch L2 | 3.124287559677896e-17 |
-| Actual recovered local mismatch Linf | 8.448306615914392e-18 |
-| Exterior gradient L2 | 4.6299098694220246e-10 |
-| Same-vector supplied/frozen original A discrepancy | 0 |
-| Same-vector supplied/frozen original AT discrepancy | 0 |
-| Complete outside recovery calls | 1 |
-| Completed reverse fronts | 215 |
-| Local inverse calls | 512 |
-| Condensation elapsed time | 11.68241817400002 seconds |
-| Maximum reported RSS | 4140136 KiB |
+|Original complete-H residual L2|4.629913664541267e-10|
+|Original relative residual L2|8.368944418108379e-16|
+|Actual recovered local mismatch L2|3.124287559677896e-17|
+|Actual recovered local mismatch Linf|8.448306615914392e-18|
+|Exterior gradient L2|4.6299098694220246e-10|
+|Same-vector supplied/frozen original A discrepancy|0|
+|Same-vector supplied/frozen original AT discrepancy|0|
+|Complete outside recovery calls|1|
+|Completed reverse fronts|215|
+|Local inverse calls|512|
+|Condensation elapsed time|11.68241817400002 seconds|
+|Maximum reported RSS|4140136 KiB|
 
 The complete original factor input identity field remains null. Its
 serialized hash beginning74234e98 is the hash of null, not a unique
@@ -250,11 +250,11 @@ as described below.
 
 Only three of the available seventeen backtracking levels were used.
 
-| Original alpha | Node failures | Midpoint failures | Actual disposition |
+|Original alpha|Node failures|Midpoint failures|Actual disposition|
 |---|---:|---:|---|
-| 1 | 0 | 6 | Nonfinite original midpoint RHS; rejected |
-| 1/2 | 0 | 3 | Nonfinite original midpoint RHS; rejected |
-| 1/4 | 0 | 0 | Actual merit decrease and both original RMS grids pass; warm saved |
+|1|0|6|Nonfinite original midpoint RHS; rejected|
+|1/2|0|3|Nonfinite original midpoint RHS; rejected|
+|1/4|0|0|Actual merit decrease and both original RMS grids pass; warm saved|
 
 The first trial's saved midpoint payloads are for473,475,477,480,481
 and484. The nearest rejected half-step has the complete original
@@ -265,18 +265,18 @@ acceptance.
 For the accepted quarter-step the original predictor and actual merit
 were:
 
-| Quantity | Original recorded value |
+|Quantity|Original recorded value|
 |---|---:|
-| Predicted unregularized merit reduction | 0.12917857956917606 |
-| Actual fixed-weight merit | 43.80252837065667 |
-| Actual merit reduction | 0.11519579891400156 |
-| Actual-to-predicted ratio | 0.8917561974918092 |
-| Original complete boundary maximum | 3.316280272939375e-8 |
-| Left residual maximum | 0 |
-| Constant-state collocation maximum | 0 |
-| Uniform-phi rho minimum,4096 angles | 0.16604058243274977 |
-| Left RMS query invalid count | 0 of698 |
-| Right RMS query invalid count | 0 of698 |
+|Predicted unregularized merit reduction|0.12917857956917606|
+|Actual fixed-weight merit|43.80252837065667|
+|Actual merit reduction|0.11519579891400156|
+|Actual-to-predicted ratio|0.8917561974918092|
+|Original complete boundary maximum|3.316280272939375e-8|
+|Left residual maximum|0|
+|Constant-state collocation maximum|0|
+|Uniform-phi rho minimum,4096 angles|0.16604058243274977|
+|Left RMS query invalid count|0 of698|
+|Right RMS query invalid count|0 of698|
 
 The midpoint and collocation observers only read original returned arrays.
 The original trial RHS and boundary were actually recomputed by the
@@ -290,13 +290,13 @@ saved linear beta_squared minimum was0.0013933873306170574 and the
 reserve-slack minimum was0.0004644624435497513. Nevertheless the actual
 nonlinear selected-angle readout and original midpoint observer recorded:
 
-| Query | In the eighteen-grid model? | Actual minimum beta_squared | Angle index | Negative angles |
+|Query|In the eighteen-grid model?|Actual minimum beta_squared|Angle index|Negative angles|
 |---|---|---:|---:|---:|
-| left-RMS467 | Yes | -0.48061380876825943 | 959 | 12 |
-| left-RMS481 | Yes | -0.03707108422934646 | 136 | 12 |
-| collocation-midpoint473 | Yes | -0.1048827240301029 | 840 | 4 |
-| collocation-midpoint480 | No | -0.05814982016564274 | 850 | 8 |
-| collocation-midpoint484 | No | -0.024666697749615718 | 1014 | 10 |
+|left-RMS467|Yes|-0.48061380876825943|959|12|
+|left-RMS481|Yes|-0.03707108422934646|136|12|
+|collocation-midpoint473|Yes|-0.1048827240301029|840|4|
+|collocation-midpoint480|No|-0.05814982016564274|850|8|
+|collocation-midpoint484|No|-0.024666697749615718|1014|10|
 
 The complete midpoint observer identifies its original finite middle
 input, nonfinite original RHS, scalar jets, full2048 beta_squared array
@@ -319,26 +319,26 @@ legal point from which the same finite model can be relinearized.
 Every one of the following original2048-angle readouts was finite and
 had zero negative or zero values at the accepted trial:
 
-| Kind | Interval | Original minimum beta_squared |
+|Kind|Interval|Original minimum beta_squared|
 |---|---:|---:|
-| left-RMS | 467 | 0.17940635479350298 |
-| left-RMS | 468 | 0.26217580925306017 |
-| left-RMS | 469 | 0.209509143359501 |
-| left-RMS | 470 | 0.07900183598116395 |
-| left-RMS | 471 | 0.02231736911629867 |
-| left-RMS | 472 | 0.09050515623852695 |
-| left-RMS | 473 | 0.1876375999652229 |
-| left-RMS | 475 | 0.09810143596020304 |
-| left-RMS | 477 | 0.08158325859750593 |
-| left-RMS | 479 | 0.10293559460356738 |
-| left-RMS | 480 | 0.0035361741049907414 |
-| left-RMS | 481 | 0.055395361632205264 |
-| left-RMS | 482 | 0.001565707110774861 |
-| collocation-midpoint | 473 | 0.013938780512129156 |
-| collocation-midpoint | 475 | 0.08175839477884994 |
-| collocation-midpoint | 477 | 0.22095706548887606 |
-| collocation-midpoint | 481 | 0.010657357999858341 |
-| collocation-midpoint | 482 | 0.22514766829667932 |
+|left-RMS|467|0.17940635479350298|
+|left-RMS|468|0.26217580925306017|
+|left-RMS|469|0.209509143359501|
+|left-RMS|470|0.07900183598116395|
+|left-RMS|471|0.02231736911629867|
+|left-RMS|472|0.09050515623852695|
+|left-RMS|473|0.1876375999652229|
+|left-RMS|475|0.09810143596020304|
+|left-RMS|477|0.08158325859750593|
+|left-RMS|479|0.10293559460356738|
+|left-RMS|480|0.0035361741049907414|
+|left-RMS|481|0.055395361632205264|
+|left-RMS|482|0.001565707110774861|
+|collocation-midpoint|473|0.013938780512129156|
+|collocation-midpoint|475|0.08175839477884994|
+|collocation-midpoint|477|0.22095706548887606|
+|collocation-midpoint|481|0.010657357999858341|
+|collocation-midpoint|482|0.22514766829667932|
 
 These finite grids are implementation observations. They are not a
 continuous-angle or all-station certificate.
@@ -380,14 +380,14 @@ The original
 [full-angle operator check](public-actions-43642866864-1-condensedqp/eighteen-condensed-warm/full-angle-operator-check.json)
 reported:
 
-| Existing check | Original value |
+|Existing check|Original value|
 |---|---:|
-| Maximum normwise adjoint error | 2.638723456721148e-18 |
-| Maximum local/full action difference | 0 |
-| Maximum original complex-chain relative error | 8.621267538415976e-13 |
-| Actual supplied direction checked | true |
-| Second complete Jacobian constructed | false |
-| Native tail called | false |
+|Maximum normwise adjoint error|2.638723456721148e-18|
+|Maximum local/full action difference|0|
+|Maximum original complex-chain relative error|8.621267538415976e-13|
+|Actual supplied direction checked|true|
+|Second complete Jacobian constructed|false|
+|Native tail called|false|
 
 The separate original complete-collocation complex check reported
 8.673617379884035e-19. Its explicitly recorded scope is only all free
@@ -416,17 +416,17 @@ It used the unchanged full-artifact transport pinned in its interface.
 
 The actual Actions audit completed these declared scopes:
 
-| Completed byte scope | Count |
+|Completed byte scope|Count|
 |---|---:|
-| Domain NPZ files | 163 |
-| Domain NPY arrays | 1052 |
-| Condensed NPZ files | 93 |
-| Full condensed array references | 42 |
-| Unique complete condensed arrays | 38 |
-| Exported condensed-root/recovery raw files | 14 |
-| Total exported root/recovery raw bytes | 276059680 |
-| Consumed source files with actual SHA verification | 53 |
-| Source claims unavailable in the receipt checkout | 0 |
+|Domain NPZ files|163|
+|Domain NPY arrays|1052|
+|Condensed NPZ files|93|
+|Full condensed array references|42|
+|Unique complete condensed arrays|38|
+|Exported condensed-root/recovery raw files|14|
+|Total exported root/recovery raw bytes|276059680|
+|Consumed source files with actual SHA verification|53|
+|Source claims unavailable in the receipt checkout|0|
 
 All eighteen complete B/Gamma/Pi byte groups and the complete original
 margin vector were assembled in their recorded order and checked against
@@ -450,11 +450,11 @@ in the same readback artifact.
 
 The published bounded readouts have exact identities:
 
-| Report | Bytes | SHA-256 |
+|Report|Bytes|SHA-256|
 |---|---:|---|
-| actual62-readback.json | 89402 | 07671a9b0d963e7c7bd92636db530ee73937d831d9b01b00b91b32a738ad0a0d |
-| actual62-original-FD.json | 11914 | b341870f1a782e015bdebfb2b6ea51241e3a87017e2a10b2fb54893374d644a6 |
-| actual62-original-QP-scalars.json | 16929 | 1f4d338277e41af00537c312293c50d29e6e3b09b74059748df89d977cbd5c9d |
+|actual62-readback.json|89402|07671a9b0d963e7c7bd92636db530ee73937d831d9b01b00b91b32a738ad0a0d|
+|actual62-original-FD.json|11914|b341870f1a782e015bdebfb2b6ea51241e3a87017e2a10b2fb54893374d644a6|
+|actual62-original-QP-scalars.json|16929|1f4d338277e41af00537c312293c50d29e6e3b09b74059748df89d977cbd5c9d|
 
 The separate actual62-original-trials.json is142157 bytes and is not
 a sub100KB connector text. Future retrieval must not fetch it wholesale

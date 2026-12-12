@@ -6,11 +6,11 @@
 
 ## 1. 唯一新增执行源与复用来源
 
-| 角色 | 题内路径 | bytes / SHA-256 |
-| --- | --- | --- |
-| 新工厂 | computations/geometry_20261116_current_DN_input_support_fourier_product_flow.mjs | 5625 / f37bee075251957649c9ee5dc25582fac5c17fc3d3b804219cb537abf35f24f0 |
-| 原 R523 helper，直接使用且不复制 | computations/geometry_20261116_finite_trace_actual_input_support_linear.mjs | 6246 / e16be66d2a7ab528a31cb643702864c6fae493bbfc3059f6c18419d9dec485f3 |
-| 本次完整证明 | results/R602-current-DN-existing-sharing-and-actual-input-support-products.md | 19151 / 0c4ec094607fc5bf5e0404480bbe07636520ef24dcaf67fd52a7531c8efe1900 |
+|角色|题内路径|bytes / SHA-256|
+|---|---|---|
+|新工厂|computations/geometry_20261116_current_DN_input_support_fourier_product_flow.mjs|5625 / f37bee075251957649c9ee5dc25582fac5c17fc3d3b804219cb537abf35f24f0|
+|原 R523 helper，直接使用且不复制|computations/geometry_20261116_finite_trace_actual_input_support_linear.mjs|6246 / e16be66d2a7ab528a31cb643702864c6fae493bbfc3059f6c18419d9dec485f3|
+|本次完整证明|results/R602-current-DN-existing-sharing-and-actual-input-support-products.md|19151 / 0c4ec094607fc5bf5e0404480bbe07636520ef24dcaf67fd52a7531c8efe1900|
 
 新文件是同签名的真实 factory。它保持原 Fourier-product 局部 J，不包含 R466/R471 的有限 root-trace variation。R523 的 9504 B 另一份 flow 不是本源的依赖；仅其中已单独发表的 6246 B helper 被复用。原 717ac 的 integrationGrid 和完整 RK4 表达式是当前 flow 的数学来源。
 
@@ -28,13 +28,13 @@
 
 模块按真实路径读取并核下列依赖后才 dynamic import 原 factory 和 integrationGrid：
 
-| 依赖 | 相对于其真实根的位置 | bytes | SHA-256 |
-| --- | --- | ---: | --- |
-| 原 factory | VISIBLE_FLEX_SOURCE_TOPIC/scripts/78718-tail-fourier-root-split-engine.mjs | 2045 | a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372 |
-| 原 flow 祖先 | VISIBLE_FLEX_SOURCE_TOPIC/scripts/78718-tail-fourier-product-flow.mjs | 2400 | 717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f |
-| 原 local J | VISIBLE_FLEX_SOURCE_TOPIC/scripts/78718-tail-fourier-product-jacobian.mjs | 3948 | 205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25 |
-| 原 grid | VISIBLE_FLEX_SOURCE_ROOT/topics/large-amplitude-twist-flex/scripts/f6tail_cusp_grid.mjs | 1805 | b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f |
-| helper | 当前模块相邻的 R523 helper | 6246 | e16be66d2a7ab528a31cb643702864c6fae493bbfc3059f6c18419d9dec485f3 |
+|依赖|相对于其真实根的位置|bytes|SHA-256|
+|---|---|---:|---|
+|原 factory|VISIBLE_FLEX_SOURCE_TOPIC/scripts/78718-tail-fourier-root-split-engine.mjs|2045|a47df10fcde701c6c657b496d003dbe837eecfca4a51abaf40d6f7c387049372|
+|原 flow 祖先|VISIBLE_FLEX_SOURCE_TOPIC/scripts/78718-tail-fourier-product-flow.mjs|2400|717ac5c64bd8d72391912b46125e3c1815b63173f41df34c7a944b18857d574f|
+|原 local J|VISIBLE_FLEX_SOURCE_TOPIC/scripts/78718-tail-fourier-product-jacobian.mjs|3948|205b28dbde3b43392ef8ad0a915e9f4265264f4663b5bc2a0ea34421516cfd25|
+|原 grid|VISIBLE_FLEX_SOURCE_ROOT/topics/large-amplitude-twist-flex/scripts/f6tail_cusp_grid.mjs|1805|b12f3626413262daf1eef6be87bf7ad27813295bd2b84e166dcb9ed6c612736f|
+|helper|当前模块相邻的 R523 helper|6246|e16be66d2a7ab528a31cb643702864c6fae493bbfc3059f6c18419d9dec485f3|
 
 新源在 module load 记录自身完整 identity，schema 是
 `R602-original-Fourier-product-current-DN-actual-input-support-v1-actual-source-binding`。
@@ -119,32 +119,32 @@ qualification 只决定哪段等价实现，不是新的数学接受门。整个
 
 工厂真实返回三个新增字段：
 
-| 字段 | 对象与用途 |
-| --- | --- |
-| linearEvaluation | 固定 R602 schema 字符串，说明这个乘积实现的来源 |
-| linearInputSupportStatistics | 每个实际 engine 独立的新 R523 统计对象 |
-| linearInputSupportSourceBinding | module load 实际读出的当前/祖先/helper/grid 身份与限定声明 |
+|字段|对象与用途|
+|---|---|
+|linearEvaluation|固定 R602 schema 字符串，说明这个乘积实现的来源|
+|linearInputSupportStatistics|每个实际 engine 独立的新 R523 统计对象|
+|linearInputSupportSourceBinding|module load 实际读出的当前/祖先/helper/grid 身份与限定声明|
 
 原 `statistics` 对象不替换不重置。它继续属于原 root/split/RHS 的统计，不能把新乘积省略条数解释成原 root 数量减少。不同 engine 的新统计也不可只用一个总数遮掉其最后未完成位置。
 
 新统计完整 schema 为 `original64-finite-input-row-support-linear-v1`。必要 reader 必须真选全部下列14个整数计数：
 
-| 计数 | 语义 |
-| --- | --- |
-| calls_started | 输出分配完成后进入 helper 的次数 |
-| calls_completed | helper 正常返回次数 |
-| finite_input_calls | 全部实际 A/被用 T 资格检查通过次数 |
-| original_complete_loop_calls | 实际执行原非有限 fallback 的次数 |
-| actual_A_entries_checked | 真已读 A 项数 |
-| actual_used_T_entries_checked | 真已读 T 前 K² 项数 |
-| zero_j_terms_skipped | 真零 Aij 的整 j 段数 |
-| scalar_products_skipped | 两种实际零输入所省乘积数 |
-| retained_j_terms_completed | 完整保留 support 段返回数 |
-| actual_nonzero_T_words_indexed | 真已索引非零 T 字数 |
-| actual_zero_T_words_seen | 真已见零 T 字数 |
-| T_rows_indexed | 完整索引的 T 行数 |
-| zero_T_products_skipped_after_nonzero_A | 非零 A 段内实际零 T 项数 |
-| retained_scalar_products_completed | 完整返回段中的保留乘积数 |
+|计数|语义|
+|---|---|
+|calls_started|输出分配完成后进入 helper 的次数|
+|calls_completed|helper 正常返回次数|
+|finite_input_calls|全部实际 A/被用 T 资格检查通过次数|
+|original_complete_loop_calls|实际执行原非有限 fallback 的次数|
+|actual_A_entries_checked|真已读 A 项数|
+|actual_used_T_entries_checked|真已读 T 前 K² 项数|
+|zero_j_terms_skipped|真零 Aij 的整 j 段数|
+|scalar_products_skipped|两种实际零输入所省乘积数|
+|retained_j_terms_completed|完整保留 support 段返回数|
+|actual_nonzero_T_words_indexed|真已索引非零 T 字数|
+|actual_zero_T_words_seen|真已见零 T 字数|
+|T_rows_indexed|完整索引的 T 行数|
+|zero_T_products_skipped_after_nonzero_A|非零 A 段内实际零 T 项数|
+|retained_scalar_products_completed|完整返回段中的保留乘积数|
 
 同一对象中的 `fallback_reason_counts`、完整 `last_observation`、全部原 scope 布尔也必须原样保留。只拣14数而丢这些字段不是本接口的完整读回。
 

@@ -8,18 +8,18 @@
 
 actual219 没有进入 live128 科学步骤。准备阶段先在 frozen ledger-ready 的字节与 SHA 检查处失败；随后必要读回因过宽的进程归属扫描而未能证明 quiet；最后 cleanup 的 shell heredoc 存在实际语法错误。三件事分别记录，不能用后二者覆盖第一个输入错误，也不能把它们解释为原有限问题、binary128 方法或 fullDN 的数值拒绝。
 
-| 项目 | 原记录 |
+|项目|原记录|
 |---|---|
-| 仓库 | Rogerhu12/math-research-public |
-| 实际 source/main | f0c787340f29734e17c9428ba7588e2a58ae665e |
-| run / attempt | 43832887523 / 1 |
-| 触发 | workflow_dispatch，main |
-| 创建 | 2026-11-16T08:38:35Z |
-| workflow_id | 419898247 |
-| compute | 133182240807，completed / failure |
-| report | 133182459836，completed / success |
-| request | public-live128-original-full112-FD-fullDN-request.json，52615 B / 1c9400110f65f5930f833142a85a48ce389df7f652c385fd2435676c369b251b |
-| 原必要对象 | 2101 B / 074caaa8dfed72b2b3e304950829128711d34e8aa18e03b5ff8ad33b1b802dee，包含末尾一个 LF |
+|仓库|Rogerhu12/math-research-public|
+|实际 source/main|f0c787340f29734e17c9428ba7588e2a58ae665e|
+|run / attempt|43832887523 / 1|
+|触发|workflow_dispatch，main|
+|创建|2026-11-16T08:38:35Z|
+|workflow_id|419898247|
+|compute|133182240807，completed / failure|
+|report|133182459836，completed / success|
+|request|public-live128-original-full112-FD-fullDN-request.json，52615 B / 1c9400110f65f5930f833142a85a48ce389df7f652c385fd2435676c369b251b|
+|原必要对象|2101 B / 074caaa8dfed72b2b3e304950829128711d34e8aa18e03b5ff8ad33b1b802dee，包含末尾一个 LF|
 
 官方入口：[run43832887523](https://github.com/Rogerhu12/math-research-public/actions/runs/43832887523)，[compute133182240807](https://github.com/Rogerhu12/math-research-public/actions/runs/43832887523/job/133182240807)，[report133182459836](https://github.com/Rogerhu12/math-research-public/actions/runs/43832887523/job/133182459836)。
 
@@ -29,11 +29,11 @@ compute 的 source binding、普通 Python/Node 语法及容量步骤已成功�
 
 两份 job 日志各只通过官方 connector 获取一次。以下 SHA 适用于工具返回的完整已解码文本重新编码为 UTF-8 的字节；不冒称 GitHub HTTP 压缩流或重定向响应的原字节身份。
 
-| 完整工具返回文本 | UTF-8 bytes | SHA256 |
+|完整工具返回文本|UTF-8 bytes|SHA256|
 |---|---:|---|
-| compute133182240807 | 53633 | af8494a95d16967000e82d9695b8beb3ed5ed0805814c4fbdbc99c4b8d11be66 |
-| report133182459836 | 9164 | 889a463e3d46c70cd02aa8b60548f658fe6eeba0587e15f5d8d7ce80260d1c11 |
-| compute/report 中的同一必要 JSON，含一个 LF | 2101 | 074caaa8dfed72b2b3e304950829128711d34e8aa18e03b5ff8ad33b1b802dee |
+|compute133182240807|53633|af8494a95d16967000e82d9695b8beb3ed5ed0805814c4fbdbc99c4b8d11be66|
+|report133182459836|9164|889a463e3d46c70cd02aa8b60548f658fe6eeba0587e15f5d8d7ce80260d1c11|
+|compute/report 中的同一必要 JSON，含一个 LF|2101|074caaa8dfed72b2b3e304950829128711d34e8aa18e03b5ff8ad33b1b802dee|
 
 解析视图只对每个物理行处理已识别的行首单个 BOM 和锚定的时间前缀；没有改变留存的原日志文本。两 job 的必要 JSON 按上述字节口径完全相同。未拆包、未从某个 SHA 还原不存在的科学正文，也未第二次下载日志。
 
@@ -45,13 +45,13 @@ compute 日志首末时间为 08:38:39.3086353Z 与 08:39:03.7816937Z；report �
 
 08:38:59.3066710Z 的 request219_declared_capacity 记录：
 
-| 字段 | 原值 |
+|字段|原值|
 |---|---:|
-| total | 154993672192 |
-| used | 62957744128 |
-| free，before 和 after 相同 | 92019150848 |
-| minimum_free_bytes_at_start | 68719476736 |
-| maximum_uncached_protocol_calls | 18 |
+|total|154993672192|
+|used|62957744128|
+|free，before 和 after 相同|92019150848|
+|minimum_free_bytes_at_start|68719476736|
+|maximum_uncached_protocol_calls|18|
 
 unused_ephemeral_runner_SDKs_removed 为空；scientific_payload_deleted=false。原 all_possible_calls_fit_not_proved=true，original320_minute_clock_not_started_yet=true。故本次不是已到19200秒科学预算、磁盘阈值或二进制精度上限后停止；容量记录也没有保证最多18次调用都能完成。
 
@@ -82,14 +82,14 @@ actual219 request，以及 R501 原接口的 ledger-ready 表项，误写了以�
 
 差异是前一个值在 eda 后遗漏了一个 e；正确片段是 edae34。不是另一个 ready 文件、另一个 root 选择、重新生成的数据或输入升级。
 
-| 原输入身份 | 不变内容 |
+|原输入身份|不变内容|
 |---|---|
-| 环境键 | VISIBLE_FLEX_FROZEN_LEDGER_READY |
-| 路径 | topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json |
-| historical commit | 8bd267107cc8710d371f3b62c02986655ac965b0 |
-| Git blob | 4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3 |
-| bytes | 109004 |
-| 正确 SHA256 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
+|环境键|VISIBLE_FLEX_FROZEN_LEDGER_READY|
+|路径|topics/visible-flex-larger-amplitude/notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json|
+|historical commit|8bd267107cc8710d371f3b62c02986655ac965b0|
+|Git blob|4fa8a8a7ae5d482cd0eaf35790db85201bbac4a3|
+|bytes|109004|
+|正确 SHA256|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
 
 此处正确 SHA 的来源是原204及原208的 frozen_geometry_inputs.files 中既有完整记录，本次实际日志没有打印所取 raw 的 SHA。不能把原合同的正确值伪称此次 guard 输出的实测值；不过63字符字符串不可能等于 sha256.hexdigest() 的64字符输出，所以所示错误字段本身足以解释这次检查必然不能通过。
 
@@ -154,20 +154,20 @@ actual219 request，以及 R501 原接口的 ledger-ready 表项，误写了以�
 
 下表中的“未开始”依据官方第10步 skipped 和上述准备控制流，而不是据 native=false 反推某个数值不等式失败。
 
-| 原责任 | actual219 已付范围 |
+|原责任|actual219 已付范围|
 |---|---|
-| 当前 H 原 noJ/primal 求解和实际选中 root trace | 未开始 |
-| 同 H 的完整 J、R273 方向、原线搜索与32×10责任 | 未开始 |
-| live128 同 call 实际形成及 binary128 状态/两 mean | 未开始 |
-| 每局部226状态、完整224方向 | 未开始 |
-| 全576 stage 敏感度与577径向节点资料 | 未开始；二者不与226状态布局混用 |
-| 完整112 boundary response | 未开始 |
-| 完整338×112 response/J，原合法混合导数合同 | 未开始 |
-| 13项 cut 标量与9项 fresh audit | 未开始 |
-| 单次响应的 binary128 → 实际 binary64 协议投影、原有限检查 | 未开始 |
-| 原全部 FD groups、方向、层及收缩判据 | 未开始 |
-| 原 fullDN 域、RMS、边界、原 Newton/全部实际 trial | 未开始 |
-| 当前完整 accepted/final 及最终 fresh audit | 未开始 |
+|当前 H 原 noJ/primal 求解和实际选中 root trace|未开始|
+|同 H 的完整 J、R273 方向、原线搜索与32×10责任|未开始|
+|live128 同 call 实际形成及 binary128 状态/两 mean|未开始|
+|每局部226状态、完整224方向|未开始|
+|全576 stage 敏感度与577径向节点资料|未开始；二者不与226状态布局混用|
+|完整112 boundary response|未开始|
+|完整338×112 response/J，原合法混合导数合同|未开始|
+|13项 cut 标量与9项 fresh audit|未开始|
+|单次响应的 binary128 → 实际 binary64 协议投影、原有限检查|未开始|
+|原全部 FD groups、方向、层及收缩判据|未开始|
+|原 fullDN 域、RMS、边界、原 Newton/全部实际 trial|未开始|
+|当前完整 accepted/final 及最终 fresh audit|未开始|
 
 没有原生 native success、fullDN accept、精确目标根、连续 C 结论或数值反例。原19200秒科学钟未启动；不存在“本次用完320分钟”的解释。14件数学/协议源的预定作用范围仍由 R501 和 [R493](R493-current-H-live128-response-projection-and-original-fullDN-interface.md) 条件说明，本次未将其数值执行付清。
 

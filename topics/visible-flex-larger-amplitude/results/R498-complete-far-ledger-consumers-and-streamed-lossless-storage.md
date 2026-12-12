@@ -21,20 +21,20 @@ request212 的浅逆采样确实完成全部 112 个 far 族、112 条联合 nom
 
 以下均为已刊源码的文字核对；没有导入或运行这些模块。
 
-| 实际入口 | 实际读取或写入 | 与大 prepared 账的关系 |
+|实际入口|实际读取或写入|与大 prepared 账的关系|
 |---|---|---|
-| f12f 的 Journal.add/finish | 对原 canonical(value) 写一行并 flush；累计原字节 SHA、长度、行数；最后 fsync/close | 32b0 原账本的真实明文 writer |
-| 32b0 的 point_column | 先写 prepared panel，再写候选 tube，最后写 commit；commit 之后才安装 next_state/coverage/hull | prepared 与 commit 的索引及事务次序必须保留 |
-| 32b0 的 main | 建十条 Journal，完整传播后形成 general-row JSON、geometry.json 和四个 f64le 数组 | 全部账本 descriptor 留在 result.detailed_ledgers |
-| 47d7 的 sampler_readback/line_stream | 对 prepared、commit、coefficient 等完整读字节和行数；对 modes/candidates/coverage/unpaid/numeric selection 另解析所需行 | prepared/commit 的读回没有逐值再证明，但原完整字节身份仍实际核验 |
-| c71d 的 bind_current_native | 实际 config、sampler result、完整 C 绑定和 geometry JSON | 不读取 prepared 行的数值正文 |
-| d015 的 loadGeometry | sampler result、geometry JSON、node_radii/node_mu/field_geometry/far_matrix 四完整数组 | 完整 nonlinear/root/RK/means/J/audit 的数值输入来自这些实数组与真实 runtime；未解析 prepared 账 |
-| 02e1 的 TailClient 与 fae2 owner | 真 config/source closure、由 worker 装入的几何和实际当前 H | 不将 prepared 行当作 native 数值输入 |
-| 43f 的 native_context/Checkpoint | 真 geometry result/JSON、实际 client/owner、source closure、最终响应/FD/final/audit | checkpoint 不复制完整几何 payload，也没有把 prepared 行读成有限场 |
-| 5cc 的 radial bind/produce | 真 accepted450、实际 final native/config、再次调用真实 worker.loadGeometry | 径向重放的上述输入仍需保留；没有读取 prepared 行 |
-| 6a5 的 shared prepare/load_shared_bundle | 真 radial 节点、accepted prefix、plan/B/assembly 和完整来源 | 不从原 far prepared 账直接构造 shared 场 |
-| 5f14 的 bind_original_far/bound_stream | REUSED_LEDGER_NAMES 的每一完整文件均按原 bytes/rows/SHA 实读；prepared 取 selected=False | **这是仍存在的后继真实消费者，不能直接删除** |
-| 5da13 的 bind_old/readback | 调用 5f14 的完整旧112绑定；另真读原 far inverse span；新 mode 账也由 bound_stream 读回 | 增 M 的 union 仍继承全部旧 prepared/commit 来源责任 |
+|f12f 的 Journal.add/finish|对原 canonical(value) 写一行并 flush；累计原字节 SHA、长度、行数；最后 fsync/close|32b0 原账本的真实明文 writer|
+|32b0 的 point_column|先写 prepared panel，再写候选 tube，最后写 commit；commit 之后才安装 next_state/coverage/hull|prepared 与 commit 的索引及事务次序必须保留|
+|32b0 的 main|建十条 Journal，完整传播后形成 general-row JSON、geometry.json 和四个 f64le 数组|全部账本 descriptor 留在 result.detailed_ledgers|
+|47d7 的 sampler_readback/line_stream|对 prepared、commit、coefficient 等完整读字节和行数；对 modes/candidates/coverage/unpaid/numeric selection 另解析所需行|prepared/commit 的读回没有逐值再证明，但原完整字节身份仍实际核验|
+|c71d 的 bind_current_native|实际 config、sampler result、完整 C 绑定和 geometry JSON|不读取 prepared 行的数值正文|
+|d015 的 loadGeometry|sampler result、geometry JSON、node_radii/node_mu/field_geometry/far_matrix 四完整数组|完整 nonlinear/root/RK/means/J/audit 的数值输入来自这些实数组与真实 runtime；未解析 prepared 账|
+|02e1 的 TailClient 与 fae2 owner|真 config/source closure、由 worker 装入的几何和实际当前 H|不将 prepared 行当作 native 数值输入|
+|43f 的 native_context/Checkpoint|真 geometry result/JSON、实际 client/owner、source closure、最终响应/FD/final/audit|checkpoint 不复制完整几何 payload，也没有把 prepared 行读成有限场|
+|5cc 的 radial bind/produce|真 accepted450、实际 final native/config、再次调用真实 worker.loadGeometry|径向重放的上述输入仍需保留；没有读取 prepared 行|
+|6a5 的 shared prepare/load_shared_bundle|真 radial 节点、accepted prefix、plan/B/assembly 和完整来源|不从原 far prepared 账直接构造 shared 场|
+|5f14 的 bind_original_far/bound_stream|REUSED_LEDGER_NAMES 的每一完整文件均按原 bytes/rows/SHA 实读；prepared 取 selected=False|**这是仍存在的后继真实消费者，不能直接删除**|
+|5da13 的 bind_old/readback|调用 5f14 的完整旧112绑定；另真读原 far inverse span；新 mode 账也由 bound_stream 读回|增 M 的 union 仍继承全部旧 prepared/commit 来源责任|
 
 这里的“不读取 prepared 数值正文”不等于“后续可以删除文件”。5f14 明确列出 far-all-mode-rows、far-complete-tubes、far-inverse-leaf-coverage、far-panel-commits、far-accepted-panels、coefficient-boxes、sample-inverse-leaves；joint 来源还包括 numeric-far-row-selection。它对每一项实际调用 bound_stream。
 
@@ -123,12 +123,12 @@ stored SHA 不冒原 decoded SHA，decoded SHA 不冒原磁盘文件 SHA。Pytho
 
 本次精确 literal 合同基于原32b0、原47d7及 R496 已冻结49视图中的两个实际输出。每条 replacement 有完整 before/after/count；预览文字身份可复核，但不代表 request218 最终 source closure 已生成。
 
-| 角色 | 精确变化 |
+|角色|精确变化|
 |---|---|
-| 首个 joint sampler | 只有 far-accepted-panels 选 GzipJSONLJournal，传原 B.canonical，level=1；其余九账本、所有 JSON/四数组、完整采样计划不改 |
-| 同 far sampler | 显式登记新的首 sampler 来源；bound_stream 调新完整 stored/decoded reader；原 source/mode/span/mu/matrix 条件和新 grid 科学正文不改 |
-| incremental-M union | 原112仍经上述完整绑定；只有 new-mode-accepted-panels 选新 writer，传原 S.B.canonical；新 M deep、真实新增 modes、新 grid/native 全责任不改 |
-| 首 sampler 必要 reader | 实际登记新首 sampler/helper，保原全部选择；对 encoded stream 追加 decoded 期望比较 |
+|首个 joint sampler|只有 far-accepted-panels 选 GzipJSONLJournal，传原 B.canonical，level=1；其余九账本、所有 JSON/四数组、完整采样计划不改|
+|同 far sampler|显式登记新的首 sampler 来源；bound_stream 调新完整 stored/decoded reader；原 source/mode/span/mu/matrix 条件和新 grid 科学正文不改|
+|incremental-M union|原112仍经上述完整绑定；只有 new-mode-accepted-panels 选新 writer，传原 S.B.canonical；新 M deep、真实新增 modes、新 grid/native 全责任不改|
+|首 sampler 必要 reader|实际登记新首 sampler/helper，保原全部选择；对 encoded stream 追加 decoded 期望比较|
 
 同 far 的“本次生成”账本仍是 coefficient-boxes、sample-inverse-leaves、numeric-point-values-and-errors、complete-unpaid-scope，保持明文。它的 readback 保存原复用账本完整 descriptor 和已付完整核验来源。union 的 readback 原本就对每条本次 ledger 调 R.bound_stream，因此新 mode 的 gzip 也由同一新 decoder 全读，不借旧 M API 或只靠首个47d7替它付账。
 
@@ -172,20 +172,20 @@ R498 不猴补已刊32b0、5f14、5da13或 R496 模块全局。它提供新 help
 
 主要已核原件：
 
-| 原件 | bytes | SHA-256 |
+|原件|bytes|SHA-256|
 |---|---:|---|
-| geometry_20261115_stored_continuous_E_cover_v3.py | 89307 | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
-| geometry_20261115_current_C_pruefer_joint_radial_sampling.py | 69702 | 32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4 |
-| root_20261116_current_C_sampling_scope_necessary_readout.py | 55606 | 47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2 |
-| geometry_20261116_current_C_same_far_registered_resampling.py | 50459 | 5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5 |
-| geometry_20261116_current_C_incremental_M_far_union.py | 52848 | 5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46 |
-| geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py | 20657 | 227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7 |
-| geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py | 64245 | c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d |
-| geometry_20261115_current_C_pruefer_joint_native_worker.mjs | 18377 | d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a |
-| geometry_20261115_current_C_pruefer_joint_tail_client.py | 23164 | 02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1 |
-| geometry_20261115_current_C_general_robin_native.mjs | 24004 | fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349 |
-| geometry_20261115_continuous_ten_frozen450_checkpoint.py | 36989 | 43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae |
-| geometry_20261115_current_C_ten450_radial_readout.mjs | 23039 | 5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568 |
-| geometry_20261115_current_C_ten450_shared_field.py | 48583 | 6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3 |
+|geometry_20261115_stored_continuous_E_cover_v3.py|89307|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
+|geometry_20261115_current_C_pruefer_joint_radial_sampling.py|69702|32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4|
+|root_20261116_current_C_sampling_scope_necessary_readout.py|55606|47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2|
+|geometry_20261116_current_C_same_far_registered_resampling.py|50459|5f14be90b0e5ae36ee624ece930d46fa1205eee0efcc6e2a97decca15e7011d5|
+|geometry_20261116_current_C_incremental_M_far_union.py|52848|5da13c5f94c59be9f002f906a373d5320ed64d0ac0254af1746a1e5c8ce13c46|
+|geometry_20261116_actual202_accurate_ten_full453_frozen450_launch.py|20657|227ef601ad910cb424f115cf93f8bb55e56dc74be5bb451839dab06f0ce627c7|
+|geometry_20261115_current_C_pruefer_joint_full453_physical_dn.py|64245|c71d616936cf33e43965906c7cc99face01d06a12433420474b688b8d76b946d|
+|geometry_20261115_current_C_pruefer_joint_native_worker.mjs|18377|d015a52c126b26a749ed1dfd60d613fdf09c54826a9465c7e38824d41bda6e4a|
+|geometry_20261115_current_C_pruefer_joint_tail_client.py|23164|02e1645248ef01ffff10a50c2198194fafd40709254816408e1b9944e1cd0ae1|
+|geometry_20261115_current_C_general_robin_native.mjs|24004|fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|
+|geometry_20261115_continuous_ten_frozen450_checkpoint.py|36989|43f217d1722b9420fad4ba2f507467dda2e28e0a0b61c38adf8db013840e8dae|
+|geometry_20261115_current_C_ten450_radial_readout.mjs|23039|5cc3134ed58aed45efea012219aa2e889624c47b41d5ee9f558da231806ab568|
+|geometry_20261115_current_C_ten450_shared_field.py|48583|6a5f949a0422d0a4794c270140a777af1b2e2f7c73f99ef99e0601fdc634d6f3|
 
 以上源只按原文件读取、查函数及调用链；本文表示等价只依赖完整原字节与解码语义，不重复原 R347/R357/R380/R442/R450/R462 的数学定理。新 source-plan 的完整字面应用和身份由文本运算形成，未运行新源码、import、AST、compile、科学计算、fixture或额外审计。没有实际 accepted450、压缩后新 free数、BVP启动或218执行结果。

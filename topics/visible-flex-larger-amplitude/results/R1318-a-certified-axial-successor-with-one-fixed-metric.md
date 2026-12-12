@@ -82,10 +82,10 @@ $$
 这里 N 是实际有向面积法向，两个曲率矩阵为
 \(|N|C\,I\pm II_N\)，\(C=3.89207\)。消费者用直接区间和中心均值包共同证明各叶严格正；真实原帽及全相位移动小标的解析支持、曲率和半径条件在 packet 生产时以有理数重新检查。没有把 2396 的管证移植给 c92f。
 
-| 本次完整核 | 径片 | 检验盒 | 正叶 | 最大深度 | 最小正下界 |
+|本次完整核|径片|检验盒|正叶|最大深度|最小正下界|
 |---|---:|---:|---:|---:|---:|
-| 直径 | 158/158 | 42290 | 41369 | 7 | 2.009705653299584e−8 |
-| 曲率及支持 | 158/158 | 346890 | 193669 | 13 | 9.737484087297242e−79 |
+|直径|158/158|42290|41369|7|2.009705653299584e−8|
+|曲率及支持|158/158|346890|193669|13|9.737484087297242e−79|
 
 根独立解析全部 158+158 行，核序号完整、无重复遗漏、每行 ok=1 且下界有限正，并核全文件哈希。直径下界用原真实对称点对在 native t=.375418427508、角胞坐标 12.02 处的有向见证；平方半径余量 >2.6538987614621586e−5。所有肩片和两帽/小标给上界 2.56925。
 
@@ -108,12 +108,12 @@ $$
 
 这些峰都按**固定目标 g**归一化。旧 score 已做 \(|\lambda/(1+\lambda)|\) 转换，不再二次换算；优化模型中的固定物理框架也没有被冒认为全域最终误差。
 
-| 完整物理/材料网 | 2396 原父 | 真 c92f |
+|完整物理/材料网|2396 原父|真 c92f|
 |---|---:|---:|
-| 4886×253 | .00388128035571647 | .0038759512206063083 |
-| 4880×253 | .00388128035571647 | .003878107556671034 |
-| 519×247 | .003885304477098047 | .003882864230268982 |
-| 778×370 | .003885396224935039 | .0038829146913633367 |
+|4886×253|.00388128035571647|.0038759512206063083|
+|4880×253|.00388128035571647|.003878107556671034|
+|519×247|.003885304477098047|.003882864230268982|
+|778×370|.003885396224935039|.0038829146913633367|
 
 两种独立流式六字段计算差 ≤3.469446951953614e−18。8 个实际材料点×24 相位直接求真实逆图后的固定 g 峰为 .003792376523731848，目标张量协变回查误差 1.8284286133714543e−12；这 192 个点不覆盖全部时空。真实新物面有限几何报告 \(\kappa D=9.999434168575908\)、最小法弦比上界 .10003239822631949；严格厚度使用第三节的连续证书，不能使用这些采样代替。
 
@@ -130,29 +130,29 @@ g++ -O2 -std=c++17 -ffp-contract=off -I. c9e73f4a_cartesian_bound.cpp -o cart-ch
 
 ### 完整源码身份
 
-| 源码 | B | SHA-256 |
+|源码|B|SHA-256|
 |---|---:|---|
-| c9e73f4a_axial_columns.py | 5869 | 25bebcca03763a0bf57da215b229592eee32de94ff5f6f1c70d204b3b8f42334 |
-| c9e73f4a_axial_matrix.py | 16295 | a6a26c530899ff8a1a3bb1501ac188356968545b7a0f6bc8609f75a62b1c8935 |
-| c9e73f4a_axial_material.py | 6554 | 39f36537f2cbb5cbcd4e4d58bb0218c8e30b0bdd597446dd5f86cd1640f43927 |
-| c9e73f4a_cartesian_packet.py | 8958 | 8f8dd935ebd2c584c9af6612bdc090a0f317c3af145ebb7700f4ec725097903f |
-| c9e73f4a_cartesian_bound.cpp | 8593 | f5cf6868ebfe743b1606ed888a63987b66a7c3add198753d3c52d2dae5847f2c |
+|c9e73f4a_axial_columns.py|5869|25bebcca03763a0bf57da215b229592eee32de94ff5f6f1c70d204b3b8f42334|
+|c9e73f4a_axial_matrix.py|16295|a6a26c530899ff8a1a3bb1501ac188356968545b7a0f6bc8609f75a62b1c8935|
+|c9e73f4a_axial_material.py|6554|39f36537f2cbb5cbcd4e4d58bb0218c8e30b0bdd597446dd5f86cd1640f43927|
+|c9e73f4a_cartesian_packet.py|8958|8f8dd935ebd2c584c9af6612bdc090a0f317c3af145ebb7700f4ec725097903f|
+|c9e73f4a_cartesian_bound.cpp|8593|f5cf6868ebfe743b1606ed888a63987b66a7c3add198753d3c52d2dae5847f2c|
 
 ### 本地实际生成物身份
 
-| 实际生成物 | B | SHA-256 |
+|实际生成物|B|SHA-256|
 |---|---:|---|
-| axial-direction-0.npz | 3564 | 1d5fe24cee52390292278f47bcd48b433a27540037b288b8c4aa697357a19297 |
-| axial-direction-1.npz | 3583 | 1761f3884e589fbf5fa94142c3385c4aa802c1284a362d8edd5bedaa0b36663d |
-| axial-local.npz | 92024 | c92f8219ab802784820c7435cbaa29d72149994f7423da6f017bc915169354d3 |
-| axial-cartesian.npz | 1387 | 14afb1fb22428c96618e7f8e58ee60ff8a7419d2964173e8c2816ec47197816e |
-| physical.packet | 6417351 | 2fdabef894cbf3a4d1cf703fcb543b68fb0448d565aaa89499106d725012ed2a |
-| axial-packet.jsonl | 748 | 053edba477ef79438b8da201b2c50bcb24e2a9221dfa3d8bd636b99dea8d985d |
-| axial-D.log | 13789 | 9c10c2feba60101bf406bc982b92dc0d3d48e103b6381f4291a5dfe111cebcda |
-| axial-tube.log | 13660 | e1604bd1871b9013126b20cd0ed7b50cb1a97e3b242785d46ae9a3f0c5eb4ed7 |
-| axial-chart-tight.jsonl | 1665 | c8d0e5626217bf952cda035e7f90ccb4628dbcf0b16eed514f63696e72610d02 |
-| fast-replay.jsonl | 5399 | 636ff41ff01b6b32f4ad48c327d37546910296cbbb23e876005336529b3500b9 |
-| holdout-replay.jsonl | 3770 | 35e463587200f8c79129a0e400bbdb2b0124fbdaabe1dfcd57cda04c75b23e67 |
+|axial-direction-0.npz|3564|1d5fe24cee52390292278f47bcd48b433a27540037b288b8c4aa697357a19297|
+|axial-direction-1.npz|3583|1761f3884e589fbf5fa94142c3385c4aa802c1284a362d8edd5bedaa0b36663d|
+|axial-local.npz|92024|c92f8219ab802784820c7435cbaa29d72149994f7423da6f017bc915169354d3|
+|axial-cartesian.npz|1387|14afb1fb22428c96618e7f8e58ee60ff8a7419d2964173e8c2816ec47197816e|
+|physical.packet|6417351|2fdabef894cbf3a4d1cf703fcb543b68fb0448d565aaa89499106d725012ed2a|
+|axial-packet.jsonl|748|053edba477ef79438b8da201b2c50bcb24e2a9221dfa3d8bd636b99dea8d985d|
+|axial-D.log|13789|9c10c2feba60101bf406bc982b92dc0d3d48e103b6381f4291a5dfe111cebcda|
+|axial-tube.log|13660|e1604bd1871b9013126b20cd0ed7b50cb1a97e3b242785d46ae9a3f0c5eb4ed7|
+|axial-chart-tight.jsonl|1665|c8d0e5626217bf952cda035e7f90ccb4628dbcf0b16eed514f63696e72610d02|
+|fast-replay.jsonl|5399|636ff41ff01b6b32f4ad48c327d37546910296cbbb23e876005336529b3500b9|
+|holdout-replay.jsonl|3770|35e463587200f8c79129a0e400bbdb2b0124fbdaabe1dfcd57cda04c75b23e67|
 
 生成物只由工件承载，Git 保留完整可重生源、参数与身份。全域 Gram 的有向消费正在对这个确切实体补做；后继若再改变 X 或 P，必须分别更新相应证书。本课题仍未完成。
 
@@ -179,18 +179,18 @@ g++ -O2 -std=c++17 -ffp-contract=off -I. c9e73f4a_cartesian_bound.cpp -o cart-ch
 
 正式新物面的158+158全有向行全部ok=1。D核42290盒、41369叶、深7、最小余量2.220105502815928e−8；tube核346890盒、193669叶、深13、最小余量9.737484087297242e−79。同样得到2.56921<D<2.56925、reach≥.256926。完整956×256新P核给v_t>0.671498954328874、θ_u>0.7816521466411229、det>0.6384562889693823，独立168×6真实字段探针零逃逸。第二至四节的证明遂直接适用于这个正式新实体；这不是借父态的几何界。
 
-| 正式完整输出 | SHA-256 |
+|正式完整输出|SHA-256|
 |---|---|
-| axial-direction-0.npz | 1d5fe24cee52390292278f47bcd48b433a27540037b288b8c4aa697357a19297 |
-| axial-local.npz | 36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4 |
-| diameter.log | 3fe93ac94a02ffab0eca6f24d8a02860fec61ea771a7e5987e1ae6bb722992d7 |
-| axial-cartesian.npz | 8b3392ada77bbd309ac270aa874a21efb2e6cbfa4e01d9d8b62a540aa7d5f09e |
-| inputs.json | 9adc8a01ba96f529de3ee25c1fd1dbda2cd9be5050fd49b4910b951f710c669b |
-| axial-direction-1.npz | a14b33b1742ec8483df5f30f3b7f98f7e866321a9d38f7477bffc1c2918c061d |
-| physical.packet | b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8 |
-| material.jsonl | c919f070ed6b8968913f249fc48c1515c7cc467200e13b21ebc1a6c03e69edf3 |
-| tube.log | d32ad2490343b68c8840c6ae876728942b46f9833b987cc6d680aa31e213df02 |
-| axial.jsonl | edfcbc545b90f41a0e383d96a7592ec6716920688a7d5682dd9053db553addea |
-| packet.json | ee70bf2a2e8ca0de1e35f75f0919cf1c163a2fe813ac62483725abfd25c4a10d |
+|axial-direction-0.npz|1d5fe24cee52390292278f47bcd48b433a27540037b288b8c4aa697357a19297|
+|axial-local.npz|36750e879a751e72c6698c4e9f72d7c977f43e82fd3ce83161bcb3a15105c7e4|
+|diameter.log|3fe93ac94a02ffab0eca6f24d8a02860fec61ea771a7e5987e1ae6bb722992d7|
+|axial-cartesian.npz|8b3392ada77bbd309ac270aa874a21efb2e6cbfa4e01d9d8b62a540aa7d5f09e|
+|inputs.json|9adc8a01ba96f529de3ee25c1fd1dbda2cd9be5050fd49b4910b951f710c669b|
+|axial-direction-1.npz|a14b33b1742ec8483df5f30f3b7f98f7e866321a9d38f7477bffc1c2918c061d|
+|physical.packet|b07b5e4b694c74483e8fd8164204d5076d7e2ed206c0dc0eac87471c7c6c6eb8|
+|material.jsonl|c919f070ed6b8968913f249fc48c1515c7cc467200e13b21ebc1a6c03e69edf3|
+|tube.log|d32ad2490343b68c8840c6ae876728942b46f9833b987cc6d680aa31e213df02|
+|axial.jsonl|edfcbc545b90f41a0e383d96a7592ec6716920688a7d5682dd9053db553addea|
+|packet.json|ee70bf2a2e8ca0de1e35f75f0919cf1c163a2fe813ac62483725abfd25c4a10d|
 
 本页第五节的源哈希表固定对应6d11114561771e93d6a38c0e66a7afc72ef0670d。后续通用Cartesian消费者仅加可重用入口宏与load模式，旧默认完整读包、几何命令和全部数学表达式逐字保持。新全域Gram任务将以上述正式3675、8b33及b07b5整文件为唯一输入，不再重跑本正式求解。

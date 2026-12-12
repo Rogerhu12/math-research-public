@@ -15,39 +15,39 @@ compute 和 report 均为 failure；七份必要读回及原 quiet／cleanup 步
 
 ## 2. 唯一实际身份及读取边界
 
-| 项目 | 实际值 |
+|项目|实际值|
 |---|---|
-| repository | Rogerhu12/math-research-public |
-| source commit | e17aef55b9cc4d3f53054d2b79c853ff395d1227 |
-| run / attempt | 43796116341 / 1 |
-| created | 2026-11-16T03:06:19Z |
-| compute job | 133065195355，failure |
-| report job | 133108834041，failure |
-| request | notes/current-C-actual202-accurate-ten-closed-geometry205-request.json；97,406 B；06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4 |
-| workflow | .github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml；95,760 B；726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36 |
+|repository|Rogerhu12/math-research-public|
+|source commit|e17aef55b9cc4d3f53054d2b79c853ff395d1227|
+|run / attempt|43796116341 / 1|
+|created|2026-11-16T03:06:19Z|
+|compute job|133065195355，failure|
+|report job|133108834041，failure|
+|request|notes/current-C-actual202-accurate-ten-closed-geometry205-request.json；97,406 B；06ae0670329d38b77448ef43f54021da3c5eb2575e9e7a290cec6b2968c1f6c4|
+|workflow|.github/workflows/visible-current-C-actual202-accurate-ten-closed-geometry205.yml；95,760 B；726d97e1aada5d34ddfa949753ce59c6909122d3de8c39bd5a2160fdb8712c36|
 
 [实际 run](https://github.com/Rogerhu12/math-research-public/actions/runs/43796116341)；[冻结 source](https://github.com/Rogerhu12/math-research-public/tree/e17aef55b9cc4d3f53054d2b79c853ff395d1227)。
 
 两个原日志各读取一次。连接器返回解码字符串，本地只做运输前缀识别、文本／JSON 选择和身份核对，没有导入科学模块或重算区间、ODE、J、FD、BVP。
 
-| 日志 | 返回文本重新编码为 UTF-8 后的字节数 / SHA-256 |
+|日志|返回文本重新编码为 UTF-8 后的字节数 / SHA-256|
 |---|---|
-| compute | 630,882 / 09e735505d79c9aa6047bc9286c79c0543d818bc101f13a75a251dc376f6b570 |
-| report | 302,008 / 502d947a9b729d0c376a47cccc1b1a035267e5c0b9dcea94a2efaff67d83779a |
+|compute|630,882 / 09e735505d79c9aa6047bc9286c79c0543d818bc101f13a75a251dc376f6b570|
+|report|302,008 / 502d947a9b729d0c376a47cccc1b1a035267e5c0b9dcea94a2efaff67d83779a|
 
 这两个身份**不是 HTTP 原始字节身份**。compute 有 2,243 个物理行、2,221 个时间前缀；report 有 115 个物理行、114 个时间前缀；各仅首行有 BOM。仅按物理行剥除可选行首 BOM 与严格锚定的 GitHub UTC 时间前缀，未改变 JSON 正文。原返回字符串保留。
 
 下列 SHA 均对应 BEGIN/END 之间的单份原必要正文，不含分隔 LF。每份小于 90,000 B。S1–S5 在 compute 与 report 中的**完整正文字符串逐字相等**；S6–S7 从 compute 完整读取。
 
-| 标号 / 原帧 | 字节数 | SHA-256 |
+|标号 / 原帧|字节数|SHA-256|
 |---|---:|---|
-| S1 REQUEST205_ACTUAL_CONTINUOUS_E_SCALAR_SUMMARY | 37546 | 5ae2bb329801bf38160d05481560c01e4f39f0edbf523388f88ecfbcc4f9c337 |
-| S2 REQUEST144_ORIGINAL_C_CUT_TWOJET_SUMMARY | 5830 | 881ffee8e2a5118d1a99c4f441b784ee49ec8c362720628ddd5eedc3790fd5d8 |
-| S3 REQUEST205_ACTUAL_DEEP_FAR_SUMMARY | 7325 | 95b5d8b0c1e0d8df2a2dbb0dc0d51a3521625033161b1e26b416a004c732d917 |
-| S4 REQUEST205_ACTUAL202_TEN_CONSTRUCTION_NECESSARY | 40776 | ae3f91823c48d134343212175787efb9417e58922b9a9e1cc3b9960cbae4a36a |
-| S5 REQUEST205_ACTUAL202_TEN_TWO_PHASE_NECESSARY | 54436 | 5a7122513ac5c469be9d9761009033e72d87edaf914c16dd046f68e9110d8d89 |
-| S6 REQUEST205_CLOSED_POSTSOLVE_METADATA | 17585 | c52b1951dab749b3bcd9f44a2dd76846f829b66437ef776ef1ae9ba8370e1ec7 |
-| S7 REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY | 79021 | 96b2e76a729a60e1a95f8a296ecde57d1ff067ffb0415a7f3701baa9cfdc08db |
+|S1 REQUEST205_ACTUAL_CONTINUOUS_E_SCALAR_SUMMARY|37546|5ae2bb329801bf38160d05481560c01e4f39f0edbf523388f88ecfbcc4f9c337|
+|S2 REQUEST144_ORIGINAL_C_CUT_TWOJET_SUMMARY|5830|881ffee8e2a5118d1a99c4f441b784ee49ec8c362720628ddd5eedc3790fd5d8|
+|S3 REQUEST205_ACTUAL_DEEP_FAR_SUMMARY|7325|95b5d8b0c1e0d8df2a2dbb0dc0d51a3521625033161b1e26b416a004c732d917|
+|S4 REQUEST205_ACTUAL202_TEN_CONSTRUCTION_NECESSARY|40776|ae3f91823c48d134343212175787efb9417e58922b9a9e1cc3b9960cbae4a36a|
+|S5 REQUEST205_ACTUAL202_TEN_TWO_PHASE_NECESSARY|54436|5a7122513ac5c469be9d9761009033e72d87edaf914c16dd046f68e9110d8d89|
+|S6 REQUEST205_CLOSED_POSTSOLVE_METADATA|17585|c52b1951dab749b3bcd9f44a2dd76846f829b66437ef776ef1ae9ba8370e1ec7|
+|S7 REQUEST205_NECESSARY_RULE_RESOURCE_SUMMARY|79021|96b2e76a729a60e1a95f8a296ecde57d1ff067ffb0415a7f3701baa9cfdc08db|
 
 已读范围包括七正文、全部 112 个 mode 标量记录、112 个数字行选择记录、两个必要未付记录、七角色以及全部返回规则／资源元数据。原成功 tube、全区间矩阵、全部积分／逆像叶与大 raw 树没有逐值搬入对话；它们的实际读取／解析范围和身份按原 reader 字段保留。本文只刊必要研究结论、参数、来源和 SHA，不重刊这些可重算表。
 
@@ -57,18 +57,18 @@ compute 和 report 均为 failure；七份必要读回及原 quiet／cleanup 步
 
 冻结 [R449 adapter](../computations/geometry_20261116_actual202_accurate_ten_candidate.py) 在本次 Actions 中投影为下列 binary64 数字词，并将每个实际 binary64 的准确有理值作为新连续十族参数。各原 Decimal50 有理数均不与其投影有理数严格相等；原完整有符号投影差额已读，定义为 $Q(\mathrm{binary64})-\mathrm{original}$。没有将旧 finite-Gauss 函数、残差、J、FD、接受状态或连续度量证书移入当前族。[S4]
 
-| 坐标 | 实际 binary64 显示 | 新准确有理词 |
+|坐标|实际 binary64 显示|新准确有理词|
 |---|---|---|
-| p1 | 0.3006078031169812 | 338454297525575/1125899906842624 |
-| p2 | 0.23424573424821857 | 8439592011787243/36028797018963968 |
-| p3 | 0.33642285729444277 | 757556927375085/2251799813685248 |
-| theta1 | -0.07685867368645391 | -2769125553396035/36028797018963968 |
-| theta2 | -0.012619205139983169 | -3637238244232963/288230376151711744 |
-| theta3 | 0.9310248137664635 | 8385926008702661/9007199254740992 |
-| eta1 | 1.0602392679563761 | 4774893172091903/4503599627370496 |
-| eta2 | 0.482964410161822 | 2175078337637993/4503599627370496 |
-| eta3 | 0.9805969361117931 | 8832431992147443/9007199254740992 |
-| xi | 1.0371023093913518 | 4670693574119973/4503599627370496 |
+|p1|0.3006078031169812|338454297525575/1125899906842624|
+|p2|0.23424573424821857|8439592011787243/36028797018963968|
+|p3|0.33642285729444277|757556927375085/2251799813685248|
+|theta1|-0.07685867368645391|-2769125553396035/36028797018963968|
+|theta2|-0.012619205139983169|-3637238244232963/288230376151711744|
+|theta3|0.9310248137664635|8385926008702661/9007199254740992|
+|eta1|1.0602392679563761|4774893172091903/4503599627370496|
+|eta2|0.482964410161822|2175078337637993/4503599627370496|
+|eta3|0.9805969361117931|8832431992147443/9007199254740992|
+|xi|1.0371023093913518|4670693574119973/4503599627370496|
 
 prepare 阶段 exit=0、exception=null、native calls=0。实际 candidate point 为 8,531 B／2fef001d53722b53bf622e4cddf70d327ce47df7612434d56f59b3b683c2fd5b；新 model recipe 为 3,211 B／b02790e6c81082e6c548d9a990a26fd9e88f2ce6d2f18d14e31f4c9251c922a2。
 
@@ -80,15 +80,15 @@ prepare 阶段 exit=0、exception=null、native calls=0。实际 candidate point
 
 本次 factory 为 geometry_20261115_continuous_ten_fixed_power_scalar_factory_v3.py，46,691 B／72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682。其原数学与预算未改。[S4]
 
-| 原字段 | actual205 |
+|原字段|actual205|
 |---|---|
-| exact_model_definition_created | true |
-| construction_conditions.all_strict_conditions_proved | true |
-| nonempty_family_conditions_paid | true |
-| full_current_ten_domain_certificate_complete | **false** |
-| error / factory return | null / 0 |
-| model_definition | 379,215 B／1b1e0d0755d40468f353ef644dc36492a65cb1c7671e832b58968b15c20b24b9 |
-| factory result | 20,085 B／b00133407a5f2e3ed87920c7d4cc621da1aec1b88e7f3fc13d1d12fa9a9e29b9 |
+|exact_model_definition_created|true|
+|construction_conditions.all_strict_conditions_proved|true|
+|nonempty_family_conditions_paid|true|
+|full_current_ten_domain_certificate_complete|**false**|
+|error / factory return|null / 0|
+|model_definition|379,215 B／1b1e0d0755d40468f353ef644dc36492a65cb1c7671e832b58968b15c20b24b9|
+|factory result|20,085 B／b00133407a5f2e3ed87920c7d4cc621da1aec1b88e7f3fc13d1d12fa9a9e29b9|
 
 controls-off 的 base_domain 在 0.16624391699997432 s 内返回 complete=true：485 个 processed nodes、452 个 passed leaves、0 个终端未决、0 个未访。账本 341,626 B／44404058eeda65e217cafcb865a793b5e10d17c1b78b53ccb36128d4d775f024。它只支付对应基底／非空族的充分构造责任。
 
@@ -98,12 +98,12 @@ controls-off 的 base_domain 在 0.16624391699997432 s 内返回 complete=true�
 
 下表完整保留 S4 返回的闭区间地址。reader 只在原 endpoint 字符串准确相同处合并相邻地址，所有共端点均保留；没有重新估算科学界。
 
-| 类别 | piece | 原名称／闭 local 区间 | 原条数 | 返回的原 depth 集合 |
+|类别|piece|原名称／闭 local 区间|原条数|返回的原 depth 集合|
 |---|---:|---|---:|---|
-| 终端未决 | 416 | negative-speed-coast；[729496873/2147483648, 364751085/1073741824] | 10594 | [32] |
-| 未访 | 416 | [364751085/1073741824, 1] | 14 | [31,29,26,22,21,20,18,16,13,8,5,3,1] |
-| 未访 | 417 | [0,1] | 1 | [0] |
-| 未访 | 418 | [0,1] | 1 | [0] |
+|终端未决|416|negative-speed-coast；[729496873/2147483648, 364751085/1073741824]|10594|[32]|
+|未访|416|[364751085/1073741824, 1]|14|[31,29,26,22,21,20,18,16,13,8,5,3,1]|
+|未访|417|[0,1]|1|[0]|
+|未访|418|[0,1]|1|[0]|
 
 原完整 a/ap/app 逐叶界没有被必要摘要导出。原 sufficient-certificate 判定失败，可能包含未隔开的有效性；**不能由 complete=false 或终端未决计数证明这些点严格不合法**。同样不能用返回的局部极值包围或 base_domain=true 声称完整十域已过。上表是实际域检查责任，不应与 §7 中物理点采样未返回的逆像地址混同。
 
@@ -139,10 +139,10 @@ S1 的原 producer 为 f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f4
 
 两个闭查询的**有效包围均完整**；全查询 numerical_work_resolution_complete=false。具体：
 
-| 查询 | 有效闭域包围 | 工作分辨率 | 原未付 |
+|查询|有效闭域包围|工作分辨率|原未付|
 |---|---|---|---|
-| 原 cut point | complete | complete | 0；5 refined nodes，1 head leaf |
-| whole-natural-domain | complete | false | 93979 refined nodes；2609 query-resolution fragments；原 inverse-cover node budget reached |
+|原 cut point|complete|complete|0；5 refined nodes，1 head leaf|
+|whole-natural-domain|complete|false|93979 refined nodes；2609 query-resolution fragments；原 inverse-cover node budget reached|
 
 原 stop 字符串为 “Declared inverse-cover node resource budget reached”。全部 2,609 项都是 query-resolution 责任，不是遗漏 query 或 source suffix；原 unvisited_query_suffix 与 unvisited_source_piece_suffix 为空。对应未付账本 5,209,016 B／9964a6e6c2c9d16badaac70709c5fd428bca21a5bae0466df5360f40fe2f6a3a。粗但有效的闭包围没有因工作分辨率未达而丢弃。
 
@@ -170,11 +170,11 @@ S3 完整 112 个偶频率 m=2,4,…,224 的 deep far 行已包围，unpaid_mode
 
 必要例子仅保原已读数字词：
 
-| mode | 原实际 Q | 原实际 Pi |
+|mode|原实际 Q|原实际 Pi|
 |---:|---|---|
-| 2 | -0.9999999998277826 | 0.000018558951890992953 |
-| 4 | 0.9773555604602079 | 0.2116036588471787 |
-| 224 | 0.9999999999168174 | -0.00001289826718382189 |
+|2|-0.9999999998277826|0.000018558951890992953|
+|4|0.9773555604602079|0.2116036588471787|
+|224|0.9999999999168174|-0.00001289826718382189|
 
 完整 nominal-row ledger 为 1,025,756 B／00ca3154b4ef0edc3c788e5dedac0fb26ac0046760670a91e6d1bdd94ee6c180。完整 general-far JSON 为 1,307,673 B／cba30c2d929c9c7d1c13076391cbe399c07525841df9d70d5b9fc566036992da。全部 112 原行的读取／配对声明来自原 reader；本文不重算单位范数，也不将 nominal 参数盒中心宣称为某个统一准确 C 实现。完整不确定族与到数字词的误差账本仍是其责任。
 
@@ -188,13 +188,13 @@ S3 完整 112 个偶频率 m=2,4,…,224 的 deep far 行已包围，unpaid_mode
 
 ### 7.3 真正停止是点阶段 work-unit limit
 
-| 原字段 | linear phase | physical-point sampling phase |
+|原字段|linear phase|physical-point sampling phase|
 |---|---:|---:|
-| elapsed_seconds | 4705.123924623 | 272.1988946870006 |
-| actual attempts / work units | 2044754 | 1000000 |
-| resource checks | 4053992 | 2000234 |
-| 原本 job 裁定时间上限 | 11116.349047978718 | 1389.5436309973397 |
-| work-unit 上限 | 25000000 | 1000000 |
+|elapsed_seconds|4705.123924623|272.1988946870006|
+|actual attempts / work units|2044754|1000000|
+|resource checks|4053992|2000234|
+|原本 job 裁定时间上限|11116.349047978718|1389.5436309973397|
+|work-unit 上限|25000000|1000000|
 
 sampler 总 elapsed=4980.186752515。点阶段捕获的原停止为 WorkStop，message=declared-phase-work-unit-limit-reached，phase=current-C-physical-point-sampling，停止记录内 elapsed=271.5671995570001。阶段最终 receipt 的 elapsed 与停止瞬间字段各自保留，不混为一个值。
 
@@ -265,14 +265,14 @@ report 把五原主摘要逐字返回，errors=[]，最后按 frozen workflow �
 
 冻结 request 的完整源表和原五输入身份决定这次重生；本报告不复制该表。主要实际切点如下：
 
-| 来源 | 完整 SHA-256 | 作用 |
+|来源|完整 SHA-256|作用|
 |---|---|---|
-| R449 candidate | ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38 | 202字词→新准确十点；实际 prepare |
-| continuous ten factory | 72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682 | 实际新DAG、两次原域检查 |
-| actual202 pipeline | baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba | construction／原native前提／binding控制流 |
-| original C producer | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df | 原完整C与闭query |
-| joint physical sampler | 32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4 | 原112far、joint数字行、物理点工作 |
-| two-phase necessary reader | 80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f | 本次未起453/450与原采样必要范围 |
+|R449 candidate|ee3675ce3465930f2ce32283a468f5fad464639ca6ccda6352f027f00f0c6c38|202字词→新准确十点；实际 prepare|
+|continuous ten factory|72c4635e9fe89a88ea5c899369d3fc1cd87c3556e25e1023b7e6066141697682|实际新DAG、两次原域检查|
+|actual202 pipeline|baa207cc4902ea029b7be21fac7f4a0f878a4075bca733f6a76108a656a076ba|construction／原native前提／binding控制流|
+|original C producer|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|原完整C与闭query|
+|joint physical sampler|32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4|原112far、joint数字行、物理点工作|
+|two-phase necessary reader|80c26207dea0d393a102dabba9f1e5ed9580460cc40876d2668975ae9499af1f|本次未起453/450与原采样必要范围|
 
 范围论证如下。S4 的 actual factory身份和实际 recipe／definition收据，将 §4 的域记录绑定到 §3 的新准确十点；原 factory return逻辑证明 complete=false本身不产生这里的error。S5 保存 physical sampler 的 actualresult／源身份、原WorkStop和两个native-ready字段；原pipeline条件据此唯一解释binding未启动，再由实际missing BVP recipe和S6缺upstream result解释下游未起。S7的原角色收据、七读回success与quiet／cleanup事件完整支持生命周期结论。五个双处出现的主正文逐字相等，只支付运输与选择一致性；它不加强任何数学条件。
 

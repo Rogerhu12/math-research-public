@@ -18,13 +18,13 @@ R490已返回的首因是实际launcher传了旧client路径，而实际driver�
 
 路径均相对仓库。两个Python源位于 topics/visible-flex-larger-amplitude/computations；两个JSON位于同主题notes；workflow位于 .github/workflows。
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| root_20261116_request230_sampling_refinement_composition.py | 60360 | 8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19 |
-| root_20261116_request230_actual_source_entry.py | 32822 | 12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4 |
-| request230-complete-binding-metadata-source-plan.json | 85503 | b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b |
-| current-C-actual-source-bound-complete-refinement230-request.json | 35731 | f96cff4dce95c5b7fb744ab6b3d4049fc0b432c2edef14c53c29b6ef5fc3793e |
-| visible-current-C-actual-source-bound-refinement230.yml | 86918 | 3cae42ef9f7137b9b555068ed9ddd8cf705850dafe5faeb8185bf70d0c915b12 |
+|root_20261116_request230_sampling_refinement_composition.py|60360|8366daf6f6773526385a4530c844d0a6d51ed3fd7229f84c1c8c26bdbeb88c19|
+|root_20261116_request230_actual_source_entry.py|32822|12cb094f0b91039efd54eaf56426da4e0ba5ec6d046eeb2b9a3f69768a7f1cb4|
+|request230-complete-binding-metadata-source-plan.json|85503|b35d109844eee3e0d185da6a9267178fc16816fabdcf19c7d010ad0ef3f4226b|
+|current-C-actual-source-bound-complete-refinement230-request.json|35731|f96cff4dce95c5b7fb744ab6b3d4049fc0b432c2edef14c53c29b6ef5fc3793e|
+|visible-current-C-actual-source-bound-refinement230.yml|86918|3cae42ef9f7137b9b555068ed9ddd8cf705850dafe5faeb8185bf70d0c915b12|
 
 完整metadata计划仅85503字节，workflow86918字节；各件均小于100000字节。现场完整current-inner/derived205是临时metadata结果，不作为超限公开源拆分存放。
 
@@ -34,14 +34,14 @@ R490已返回的首因是实际launcher传了旧client路径，而实际driver�
 
 以下全部由完整六视图plan，在实际Actions、真实computations中通过原R496 literal engine形成。表中内容是预声明的输出字节合同；真正存在和完成仍以本次生成receipt为准。
 
-| role | 实际新 basename | bytes | SHA256 |
+|role|实际新 basename|bytes|SHA256|
 |---|---|---:|---|
-| owner | geometry_20261116_request230_owned_roles.py | 25734 | cca79077948bd22cf4ede943b45682ae1bf981fc780211d2b68abe45c71955f4 |
-| runner | geometry_20261116_request230_joint_refinement.py | 48824 | 4eaf68ca42d5f744c683afa1c26616b24da3425a60048c1f5a3ee943f5ded203 |
-| reader | root_20261116_request230_refinement_necessary.py | 44534 | 1cb8c6c540ef5c4e4b0db9c610aaf07d0675ab632de4fdc342ca19ab46826085 |
-| same_composer | root_20261116_request230_same_C_composition.py | 29444 | 306e1f561b52af0451fc1fdd5f0533ba2e22004867829766c2d8262fbcd6593d |
-| same_runner | geometry_20261116_request230_same_C_refinement.py | 45658 | 5302b22d8b445f5daa98898283e2e313d76f69df45c90058070f2b6779821bf8 |
-| same_reader | root_20261116_request230_same_C_necessary.py | 35746 | 6dec7feacaa08bc077fa0d45be88d4e0106bb3cab3ac84fdf0e3f0f24433892e |
+|owner|geometry_20261116_request230_owned_roles.py|25734|cca79077948bd22cf4ede943b45682ae1bf981fc780211d2b68abe45c71955f4|
+|runner|geometry_20261116_request230_joint_refinement.py|48824|4eaf68ca42d5f744c683afa1c26616b24da3425a60048c1f5a3ee943f5ded203|
+|reader|root_20261116_request230_refinement_necessary.py|44534|1cb8c6c540ef5c4e4b0db9c610aaf07d0675ab632de4fdc342ca19ab46826085|
+|same_composer|root_20261116_request230_same_C_composition.py|29444|306e1f561b52af0451fc1fdd5f0533ba2e22004867829766c2d8262fbcd6593d|
+|same_runner|geometry_20261116_request230_same_C_refinement.py|45658|5302b22d8b445f5daa98898283e2e313d76f69df45c90058070f2b6779821bf8|
+|same_reader|root_20261116_request230_same_C_necessary.py|35746|6dec7feacaa08bc077fa0d45be88d4e0106bb3cab3ac84fdf0e3f0f24433892e|
 
 新owner/runner/reader来自原220三个真实公开caller；same-C composer/runner/reader来自原217三个真实公开caller。原文件完全保留。每个patch有完整before/after与准确次数，全部输出逐完整bytes/SHA绑定；没有改变callee的路径检查或在import之后替换全局。
 
@@ -51,16 +51,16 @@ R490已返回的首因是实际launcher传了旧client路径，而实际driver�
 
 这些文件属于R54449个current输出，不是第九层重复生成。
 
-| role | basename | bytes | SHA256 |
+|role|basename|bytes|SHA256|
 |---|---|---:|---|
-| head | geometry_20261116_request230_same_C_full_head.py | 42314 | a46fb5c36dc0304dbd71e6ddf054b72551a08d2116e36f0453c9f02b546f6739 |
-| leaf | geometry_20261116_request230_same_C_leaf_target_cut.py | 35531 | ffc7e77bff220b1b046cd831bd99eddc5aa4e586eb4a09afab3c9705331c494d |
-| bridge | geometry_20261116_request230_same_C_metric_family.py | 12376 | 2db28f661562836dbe253130c01b7975881c07958f686a7df418c6377ece05d6 |
-| tail | geometry_20261116_request230_same_C_tail_queries.py | 29686 | 613a4054d84347f1bd367919dfb1fb174655b4ef54929d754e7537b74117a4cc |
-| metric0 | geometry_20261116_request230_same_C_original112_metric.py | 57273 | 486fbd45dd419c8b430a972b974b018df725e8c184aef42f9566c5964a4b9eba |
-| metric1 | geometry_20261116_request230_same_C_resolution112_metric.py | 57300 | fd020ca0e92e4c6d8dadaca495255fdf74498a5824137f2788f9bcb78c83edc6 |
-| metric2 | geometry_20261116_request230_same_C_incremental_M_metric.py | 57465 | de2683e5f9a3f5dbf76881f7429c6631c1a493bf00881a47160b6dc7feb1e8b7 |
-| evidence | geometry_20261116_request230_same_C_metric_evidence.py | 65329 | a95af2e6c240ef920a6fb8cd730f82812acb2d6e4a28d76a4cfe9a5e0c3039d6 |
+|head|geometry_20261116_request230_same_C_full_head.py|42314|a46fb5c36dc0304dbd71e6ddf054b72551a08d2116e36f0453c9f02b546f6739|
+|leaf|geometry_20261116_request230_same_C_leaf_target_cut.py|35531|ffc7e77bff220b1b046cd831bd99eddc5aa4e586eb4a09afab3c9705331c494d|
+|bridge|geometry_20261116_request230_same_C_metric_family.py|12376|2db28f661562836dbe253130c01b7975881c07958f686a7df418c6377ece05d6|
+|tail|geometry_20261116_request230_same_C_tail_queries.py|29686|613a4054d84347f1bd367919dfb1fb174655b4ef54929d754e7537b74117a4cc|
+|metric0|geometry_20261116_request230_same_C_original112_metric.py|57273|486fbd45dd419c8b430a972b974b018df725e8c184aef42f9566c5964a4b9eba|
+|metric1|geometry_20261116_request230_same_C_resolution112_metric.py|57300|fd020ca0e92e4c6d8dadaca495255fdf74498a5824137f2788f9bcb78c83edc6|
+|metric2|geometry_20261116_request230_same_C_incremental_M_metric.py|57465|de2683e5f9a3f5dbf76881f7429c6631c1a493bf00881a47160b6dc7feb1e8b7|
+|evidence|geometry_20261116_request230_same_C_metric_evidence.py|65329|a95af2e6c240ef920a6fb8cd730f82812acb2d6e4a28d76a4cfe9a5e0c3039d6|
 
 调用family保持original112、resolution112、incrementalM。三层metric各有独立source/schema；所有measurement与compare沿同一当前evidence源和schema。leaf/cut、tail query及完整准确目标来源不以原scalar midpoint替代。
 
@@ -130,15 +130,15 @@ request_number为230。entry、R544全plan、metadata6全plan、原217全plan、
 
 实际声明集合：
 
-| 分类 | 数量 |
+|分类|数量|
 |---|---:|
-| 完整公开来源 | 293 |
-| 原六层生成来源 | 179 |
-| 原217八个完整生成来源 | 8 |
-| R544当前生成来源 | 49 |
-| 当前metadata调用源 | 6 |
-| 总实际生成来源 | 242 |
-| 全部声明来源 | 535 |
+|完整公开来源|293|
+|原六层生成来源|179|
+|原217八个完整生成来源|8|
+|R544当前生成来源|49|
+|当前metadata调用源|6|
+|总实际生成来源|242|
+|全部声明来源|535|
 
 原217473项祖先全部保留，不替换其SHA。新公开14项与原222279项构成293项，生成文件与公开文件名不交叉。所有计划是普通明确JSON source，不能因其扩展名把它传入只允许Python/JS的required_public_sources列表。
 
@@ -208,19 +208,19 @@ same-C composer的操作为bind、preflight、prepare、readback、cleanup，统
 
 ## 9. 科学阶段与实际call责任
 
-| 阶段 | 实际对象与保留责任 |
+|阶段|实际对象与保留责任|
 |---|---|
-| 原五字节输入/source恢复 | 原config、calibration ledger、stored reference、accepted、complete seed；不以旧hash恢复已删raw |
-| selected180恢复 | 原准确selected recipe/definition同实际input绑定；R503候选政策保持 |
-| 完整连续E与cut | 原1440/six、原query plan、全部实际自然域与完整cut two-jet |
-| accurate-ten factory | 原准确C/root族/全部pieces/十项，严格域谓词不改 |
-| deep112/far sampling | 全112 root族、全实angle/lift、完整unit row、真实physical point；depth2/value32/1M原work |
-| 原full453→450 | 当前修正launcher→真实client→当前legacy/driver，原J/FD/native/acceptance/final都真执行 |
-| 首closed field | 当前closed ENTRY/真实policy/原fullgeometry/held与完整读回 |
-| same-C first槽 | 真首shared后重新完整head/cut并对首field metric/measure |
-| 原联合精化 | same-far五因子2，再M128保真实新mesh，旧112far与新增mode联合，全部新native/J/full450 |
-| 后继closed/held/measurement/display | 每个真accepted场重新生成/消费其原全范围；无accepted场则该级未起 |
-| same-C successors槽 | 对真level1/2分别metric/measure，再同源compare |
+|原五字节输入/source恢复|原config、calibration ledger、stored reference、accepted、complete seed；不以旧hash恢复已删raw|
+|selected180恢复|原准确selected recipe/definition同实际input绑定；R503候选政策保持|
+|完整连续E与cut|原1440/six、原query plan、全部实际自然域与完整cut two-jet|
+|accurate-ten factory|原准确C/root族/全部pieces/十项，严格域谓词不改|
+|deep112/far sampling|全112 root族、全实angle/lift、完整unit row、真实physical point；depth2/value32/1M原work|
+|原full453→450|当前修正launcher→真实client→当前legacy/driver，原J/FD/native/acceptance/final都真执行|
+|首closed field|当前closed ENTRY/真实policy/原fullgeometry/held与完整读回|
+|same-C first槽|真首shared后重新完整head/cut并对首field metric/measure|
+|原联合精化|same-far五因子2，再M128保真实新mesh，旧112far与新增mode联合，全部新native/J/full450|
+|后继closed/held/measurement/display|每个真accepted场重新生成/消费其原全范围；无accepted场则该级未起|
+|same-C successors槽|对真level1/2分别metric/measure，再同源compare|
 
 上表给执行责任，不预言每级能在一个原钟内完成。原同C第一B或accepted场缺失时，相关role诚实未付；不会增加solver新前门。
 
@@ -239,21 +239,21 @@ same-C composer的操作为bind、preflight、prepare、readback、cleanup，统
 
 当前入口不选择新科学参数。原same_C_work逐对象与冻结217相等；完整execution/refinement_work逐对象与repaired222相等。核心值列出供实际读者定位：
 
-| 工作 | 原合同 |
+|工作|原合同|
 |---|---|
-| namespace science/readback | 18900 / 2700 秒 |
-| job | 360 分钟 |
-| startup free space | 34359738368 bytes |
-| live reserve | 2147483648 bytes |
-| 首sampling未来BVP预留 | 3600 秒 |
-| 完整BVP process cap | 7200 秒 |
-| head完整phase | 1800 秒：1650 head、120 cut readout、30 shutdown |
-| 单metric cap | 240 秒 |
-| 单measure cap | 300 秒 |
-| compare cap | 120 秒 |
-| 末measurement/close预留 | 900 秒 |
-| 同C measurement t subdivisions | 4、8、16 |
-| actual all-three-level inverse depth | 2，原value32/1M work不变 |
+|namespace science/readback|18900 / 2700 秒|
+|job|360 分钟|
+|startup free space|34359738368 bytes|
+|live reserve|2147483648 bytes|
+|首sampling未来BVP预留|3600 秒|
+|完整BVP process cap|7200 秒|
+|head完整phase|1800 秒：1650 head、120 cut readout、30 shutdown|
+|单metric cap|240 秒|
+|单measure cap|300 秒|
+|compare cap|120 秒|
+|末measurement/close预留|900 秒|
+|同C measurement t subdivisions|4、8、16|
+|actual all-three-level inverse depth|2，原value32/1M work不变|
 
 M/sampling各原phase cap及原因子、max_nodes完整保在原refinement_work；没有为新source准备重新加总cap。所有实际stage cap裁同一个deadline剩余。原32GiB门不调低，gzip流和其stored/decoded双身份照原实际source使用；没有无依据承诺磁盘足够。
 
@@ -265,13 +265,13 @@ M/sampling各原phase cap及原因子、max_nodes完整保在原refinement_work�
 
 新增或显式变更的scope：
 
-| scope | frame（BEGIN/END共同词干） | 关键原件/marker |
+|scope|frame（BEGIN/END共同词干）|关键原件/marker|
 |---|---|---|
-| source entry | REQUEST230_ACTUAL_SOURCE_BINDING_NECESSARY | source-binding230/result.json；request230-source-binding-readback-complete.json |
-| 完整source composition | REQUEST230_SOURCE_COMPOSITION_NECESSARY | request220-composition.json原件；request230-composition-necessary-summary.json必要体；request220-composition-readback-complete.json |
-| 联合精化必要体 | REQUEST230_REFINEMENT_NECESSARY | 内部refinement220结果与原完整pending；refinement220-readback-complete.json |
-| 同C来源注册 | REQUEST230_SAME_C_SOURCE_COMPOSITION_NECESSARY | same-C230-source-views/result.json；same-C230-composition-readback/readback-complete.json |
-| 同C完整必要主scope | REQUEST230_SAME_C_COMPLETE_NECESSARY | same-C230-readback/summary.json、readback-complete.json |
+|source entry|REQUEST230_ACTUAL_SOURCE_BINDING_NECESSARY|source-binding230/result.json；request230-source-binding-readback-complete.json|
+|完整source composition|REQUEST230_SOURCE_COMPOSITION_NECESSARY|request220-composition.json原件；request230-composition-necessary-summary.json必要体；request220-composition-readback-complete.json|
+|联合精化必要体|REQUEST230_REFINEMENT_NECESSARY|内部refinement220结果与原完整pending；refinement220-readback-complete.json|
+|同C来源注册|REQUEST230_SAME_C_SOURCE_COMPOSITION_NECESSARY|same-C230-source-views/result.json；same-C230-composition-readback/readback-complete.json|
+|同C完整必要主scope|REQUEST230_SAME_C_COMPLETE_NECESSARY|same-C230-readback/summary.json、readback-complete.json|
 
 当前composition marker schema为 request230-current-C-actual-source-composition-v1-readback-complete。它同时保完整原file identity与实际selected-body identity；新reader/cleanup按这两个真实对象分别核，不将一个SHA代替另一个。
 

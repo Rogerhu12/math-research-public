@@ -8,13 +8,13 @@
 
 ## 1. 发表件与真实生成件
 
-| 角色 | 文件 | bytes | SHA256 |
+|角色|文件|bytes|SHA256|
 |---|---|---:|---|
-| 实际两worker helper | computations/geometry_20261116_current_C_two_worker_far_propagation.py | 50793 | 563022ef9b22ef547ebb800d0689ef4530345f5a728216f47b2239cb1c3eb5c8 |
-| 普通文字单view计划 | notes/r556-current-C-two-worker-complete112-source-plan.json | 9553 | 2373f6d3e574f8730a751b84cba2c83c73ff98b8100e0c114414c1adc8e7b9a8 |
-| Actions生成sampler，展开稿不入Git | geometry_20261116_current_C_two_worker_joint_gzip_radial_sampling.py | 73294 | c90137cdb2da1159338838a68c04156dc24046d306798c1cada8da85df624f69 |
-| 原生成baseline，不改 | geometry_20261116_current_C_joint_gzip_radial_sampling.py | 71361 | 21032e3c4fef44b022a7d91394ff0269dcfd3f94f8ee1a9cab9a0696b2530eb6 |
-| 复用公开literal engine，不复制 | computations/root_20261116_current_C_zero_linear_source_views.py | 11895 | 4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4 |
+|实际两worker helper|computations/geometry_20261116_current_C_two_worker_far_propagation.py|50793|563022ef9b22ef547ebb800d0689ef4530345f5a728216f47b2239cb1c3eb5c8|
+|普通文字单view计划|notes/r556-current-C-two-worker-complete112-source-plan.json|9553|2373f6d3e574f8730a751b84cba2c83c73ff98b8100e0c114414c1adc8e7b9a8|
+|Actions生成sampler，展开稿不入Git|geometry_20261116_current_C_two_worker_joint_gzip_radial_sampling.py|73294|c90137cdb2da1159338838a68c04156dc24046d306798c1cada8da85df624f69|
+|原生成baseline，不改|geometry_20261116_current_C_joint_gzip_radial_sampling.py|71361|21032e3c4fef44b022a7d91394ff0269dcfd3f94f8ee1a9cab9a0696b2530eb6|
+|复用公开literal engine，不复制|computations/root_20261116_current_C_zero_linear_source_views.py|11895|4d4c507edd571b67655fd2e66fb4bcfa173b1239928443831a81a925c4869ec4|
 
 完整证明和本接口另作两篇正式文稿；manifest中的展开sampler和diff仅用于完整文本交接，不是额外Git科学源或数据档案。所有新发表文件均小于100KB。
 
@@ -56,28 +56,28 @@ python "$VISIBLE_COMPUTATIONS/root_20261116_current_C_zero_linear_source_views.p
 
 新sampler仍由原main(argv)调用，没有新的workers参数或默认增预算。worker数固定2，原M112/K224/576stage不改。
 
-| 参数 | 本次作用与保持范围 |
+|参数|本次作用与保持范围|
 |---|---|
-| --cover-directory、--cover-result-sha256 | 本job真实完整C目录/结果；原input binding/query/core/root语义照旧 |
-| --far-directory、--far-result-sha256 | 本job原完整112 deep far；不拿某个成功mode子集替代 |
-| --code-directory | 原真实runtime source目录，原F/B/N检查照旧 |
-| --proof、--unit-row-proof | 原R380实角与R357单位行文件及原SHA检查 |
-| --out | 全新独占实际sampler输出目录 |
-| --precision-bits | 原默认256；本helper只显式继承传入的实际值 |
-| --representative-max-precision-bits | 原默认4096；全112之后的原联合代表路径不改 |
-| --linear-budget-seconds | 必填，原现场裁剪后的传播cap，所有worker/搬运共用一只原started |
-| --sampling-budget-seconds | 必填，原物理采样cap，已用采样时间不重置 |
-| --max-panels | 原默认25000000，两个worker合计一份attempt限额 |
-| --free-bytes-reserve | 原默认2147483648；实际caller传入值原样，观测整个独占out的真实disk |
-| --max-depth | 原默认32，所有原候选/分裂责任保留 |
-| --local-defect-bits | 原默认12，仅原工作目标 |
-| --panel-norm-limit | 原默认1/4，原正值/上界检查不变 |
-| --taylor-terms | 原默认24，原完整余项不变 |
-| --max-geometry-cache-records | 原默认65536，两worker的LRU上限分别ceil/2、floor/2，合计不增 |
-| --sample-max-nodes | parser原默认200000；当前完整入口若传1000000则保该显式实值 |
-| --sample-inverse-depth | parser原默认24；当前浅inverse入口的显式2仍由完整caller原样传入 |
-| --sample-value-bits | 原默认32，不降低 |
-| --steps | 必填，原真实径向field plan和全部采样保持 |
+|--cover-directory、--cover-result-sha256|本job真实完整C目录/结果；原input binding/query/core/root语义照旧|
+|--far-directory、--far-result-sha256|本job原完整112 deep far；不拿某个成功mode子集替代|
+|--code-directory|原真实runtime source目录，原F/B/N检查照旧|
+|--proof、--unit-row-proof|原R380实角与R357单位行文件及原SHA检查|
+|--out|全新独占实际sampler输出目录|
+|--precision-bits|原默认256；本helper只显式继承传入的实际值|
+|--representative-max-precision-bits|原默认4096；全112之后的原联合代表路径不改|
+|--linear-budget-seconds|必填，原现场裁剪后的传播cap，所有worker/搬运共用一只原started|
+|--sampling-budget-seconds|必填，原物理采样cap，已用采样时间不重置|
+|--max-panels|原默认25000000，两个worker合计一份attempt限额|
+|--free-bytes-reserve|原默认2147483648；实际caller传入值原样，观测整个独占out的真实disk|
+|--max-depth|原默认32，所有原候选/分裂责任保留|
+|--local-defect-bits|原默认12，仅原工作目标|
+|--panel-norm-limit|原默认1/4，原正值/上界检查不变|
+|--taylor-terms|原默认24，原完整余项不变|
+|--max-geometry-cache-records|原默认65536，两worker的LRU上限分别ceil/2、floor/2，合计不增|
+|--sample-max-nodes|parser原默认200000；当前完整入口若传1000000则保该显式实值|
+|--sample-inverse-depth|parser原默认24；当前浅inverse入口的显式2仍由完整caller原样传入|
+|--sample-value-bits|原默认32，不降低|
+|--steps|必填，原真实径向field plan和全部采样保持|
 
 这张表区分parser默认与真实request实际参数。R556不把当前来源的depth2或1M改回旧默认，也不自行给未来request选择新的cap。首完整453→450、R456五factor、union M、metric/t/held等参数不是此helper的输入，仍归原完整caller。
 
@@ -160,15 +160,15 @@ far-accepted-panels按原完整gzip成员解码，对唯一coefficient_row整数
 
 每个mode有独立新鲜目录parallel-mode-spools/mode-i。已创建/已科学进入/已返回/已全局提交是不同状态。
 
-| 事件或文件 | 准确含义 |
+|事件或文件|准确含义|
 |---|---|
-| child-identity.json | 子进程实际pid/ppid/pgid/sid/startticks及当前helper |
-| parent-registration.json | 父实际读到同组孩子并登记；之后才发gate许可 |
-| scientific-entry.json | 已到原point_column调用边界，不等于任何panel完成 |
-| mode-result.json | 原mode返回、内部球传输、完整私有ledger身份、错误/finalization errors |
-| parent-close.json | 实际退出/是否reaped/所发signal/unknown与登记错误 |
-| mode-i-global-commit.json | 六流及mode行完整传输后真实外层commit |
-| parallel-mode-spools/result.json | 完整调度/模式进展/所有权/资源与归并scope |
+|child-identity.json|子进程实际pid/ppid/pgid/sid/startticks及当前helper|
+|parent-registration.json|父实际读到同组孩子并登记；之后才发gate许可|
+|scientific-entry.json|已到原point_column调用边界，不等于任何panel完成|
+|mode-result.json|原mode返回、内部球传输、完整私有ledger身份、错误/finalization errors|
+|parent-close.json|实际退出/是否reaped/所发signal/unknown与登记错误|
+|mode-i-global-commit.json|六流及mode行完整传输后真实外层commit|
+|parallel-mode-spools/result.json|完整调度/模式进展/所有权/资源与归并scope|
 
 子进程不创建新session/group。父只能对同pid/startticks/pgid/sid仍吻合的已登记孩子发SIGTERM/SIGKILL；未知或不可读保unknown。实际Process.join用于本父创建的孩子，不能把扫描到的外部同uid进程误认作自己的后代。尚未登记的孩子在poll gate期间仍看原stop/clock；父登记失败不让它永远等待或先科学执行。
 
@@ -193,15 +193,15 @@ mode_tasks完整保每个真实模式的ownership、实际return/control消息�
 
 新增顶层字段：
 
-| 字段 | 用途 |
+|字段|用途|
 |---|---|
-| actual_two_worker_source | helper真实file/bytes/SHA |
-| original_serial_sampler_source_sha256 | 未修改祖先21032 |
-| actual_mode_parallelism | 上节完整真实调度记录 |
-| actual_far_mode_row_scope | 标明actual_far_modes_attempted现为原序全局提交返回行 |
-| actual_far_worker_started_modes | 实际子进程启动集合 |
-| actual_far_worker_entry_modes | 实际有完整确认的科学入口集合 |
-| actual_started_uncommitted_far_modes | 已启动但未globally committed集合 |
+|actual_two_worker_source|helper真实file/bytes/SHA|
+|original_serial_sampler_source_sha256|未修改祖先21032|
+|actual_mode_parallelism|上节完整真实调度记录|
+|actual_far_mode_row_scope|标明actual_far_modes_attempted现为原序全局提交返回行|
+|actual_far_worker_started_modes|实际子进程启动集合|
+|actual_far_worker_entry_modes|实际有完整确认的科学入口集合|
+|actual_started_uncommitted_far_modes|已启动但未globally committed集合|
 
 原actual_far_modes_completed、complete_factorized_far_modes、complete_unit_far_row_modes、actual_not_started_far_modes、linear_phase_attempts/resource_receipt及sampling_phase_resource_receipt仍保。unstarted集合不能再用len(global rows)推导，因为同一波的后一mode可能已实际运行而未提交；新sampler使用helper的真实集合。
 

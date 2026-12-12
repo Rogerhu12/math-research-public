@@ -16,38 +16,38 @@
 
 ## 2. 冻结运行件及来源范围
 
-| 文件 | 原字节数 | SHA-256 |
+|文件|原字节数|SHA-256|
 |---|---:|---|
-| geometry_20261115_current_C_full453_physical_dn.py | 62101 | ea68a0036d096fb06785fe8f43c1c3263ef0b3baf110d7af6b2b90767bc2397b |
-| geometry_20261115_current_C_full453_launch.py | 19169 | 1feac6d53bf211de2c9bce78929d2f586e02b3a59d4ca037590e3a2a4aa33ea9 |
-| root_20261115_current_C_full453_scalar_readout.py | 18307 | c0aa52af6669d3226566280b40a836843645e289220ec2f0f21f535090e5f665 |
-| current-C-full453-physical-DN159-recipe.json | 9160 | 950c61771b9af555f0ea60826c6b3c8a91758068f271a321304ce23d6c09915c |
-| public-current-C-full453-physical-DN-request.json | 31594 | c75cda0ca309d29a37faa1f8ea3e4f9bc8df128ab01c3b64549cf94013c71d0b |
-| visible-larger-public-current-C-full453-physical-DN.yml | 58403 | 8e3349181590b7d3ad0d98cb09b812b11ea63e8fb7a1d0d32a6bb8cdaca341f8 |
+|geometry_20261115_current_C_full453_physical_dn.py|62101|ea68a0036d096fb06785fe8f43c1c3263ef0b3baf110d7af6b2b90767bc2397b|
+|geometry_20261115_current_C_full453_launch.py|19169|1feac6d53bf211de2c9bce78929d2f586e02b3a59d4ca037590e3a2a4aa33ea9|
+|root_20261115_current_C_full453_scalar_readout.py|18307|c0aa52af6669d3226566280b40a836843645e289220ec2f0f21f535090e5f665|
+|current-C-full453-physical-DN159-recipe.json|9160|950c61771b9af555f0ea60826c6b3c8a91758068f271a321304ce23d6c09915c|
+|public-current-C-full453-physical-DN-request.json|31594|c75cda0ca309d29a37faa1f8ea3e4f9bc8df128ab01c3b64549cf94013c71d0b|
+|visible-larger-public-current-C-full453-physical-DN.yml|58403|8e3349181590b7d3ad0d98cb09b812b11ea63e8fb7a1d0d32a6bb8cdaca341f8|
 
 前三文件和 recipe/request 位于 computations；工作流位于根 .github/workflows。request 保留57个直接文件的完整 SHA 表；各原模块的完整依赖闭包仍由其原 checked_sources / FROZEN_SOURCES 在实际入口逐文件检查。57是直接派发 pin 数，不冒整个传递依赖闭包的文件总数。
 
 关键现有对象：
 
-| 责任 | 原冻结文件 / SHA |
+|责任|原冻结文件 / SHA|
 |---|---|
-| C 的准确连续约定 | geometry_20261115_stored_continuous_E_cover_v3.py / f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
-| 深端全112图 | geometry_20261115_stored_continuous_C_far_graph.py / fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a |
-| 受证双坐标传播核 | geometry_20261115_stored_C_finite_head_flux.py / 4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d |
-| 原147明确 R323 构造 | geometry_20261115_continuous_nine_v3_actual_construction.py / 738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0 |
-| 准确九控制 factory v3 | geometry_20261115_continuous_nine_scalar_factory_v3.py / 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e |
-| 九控制数值 profile v3 | geometry_20261115_continuous_nine_scalar_numeric_v3.py / 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60 |
-| 当前完整物理 RHS 适配 | geometry_20261115_continuous_nine_augmented_v3.py / d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b |
-| 当前 profile/BVP 同源 binder | geometry_20261115_continuous_C_full112_binding.py / c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952 |
-| 实际物理半径与远端行 sampler | geometry_20261115_current_C_radial_sampling.py / 1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812 |
-| 完整非线性 owner | geometry_20261115_current_C_general_robin_native.mjs / fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349 |
-| 同步线性桥 | geometry_20261115_current_C_synchronous_linear_bridge.mjs / 67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286 |
-| general-Robin QR / 全112 RHS | exact_20261115_current_C_general_robin_chain.py / 946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5 |
-| 当前 live client | geometry_20261115_current_C_tail_client.py / 8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616 |
-| 冻结完整原生 scalar reader | root_20261115_current_C_native_scalar_readout.py / 2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff |
-| 原 complete full-DN main | geometry_20261114_full_dn_solve.py / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162 |
-| 原 complete band 后端 | geometry_20261114_lifted_modes_banded_full_dn.py / 390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4 |
-| 原物理角边界 | geometry_20261114_physical_test_boundary.py / 3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681 |
+|C 的准确连续约定|geometry_20261115_stored_continuous_E_cover_v3.py / f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
+|深端全112图|geometry_20261115_stored_continuous_C_far_graph.py / fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a|
+|受证双坐标传播核|geometry_20261115_stored_C_finite_head_flux.py / 4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d|
+|原147明确 R323 构造|geometry_20261115_continuous_nine_v3_actual_construction.py / 738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0|
+|准确九控制 factory v3|geometry_20261115_continuous_nine_scalar_factory_v3.py / 0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e|
+|九控制数值 profile v3|geometry_20261115_continuous_nine_scalar_numeric_v3.py / 7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60|
+|当前完整物理 RHS 适配|geometry_20261115_continuous_nine_augmented_v3.py / d86f6fdf3cf59df3d45c907c655fe54ab830180facd27b7402e649b2e14d151b|
+|当前 profile/BVP 同源 binder|geometry_20261115_continuous_C_full112_binding.py / c0bda3350b30b9659c326112eaf8f411d0bb6f825a7a3f81fcc6c7502ed3f952|
+|实际物理半径与远端行 sampler|geometry_20261115_current_C_radial_sampling.py / 1dec587d72d4c9c9805fd090951df49d751755a4334645d2f410d18c2287e812|
+|完整非线性 owner|geometry_20261115_current_C_general_robin_native.mjs / fae2cb0fface7eadcc955fe09a07e9b59a7df8cd692bccc6cdf826c691eb8349|
+|同步线性桥|geometry_20261115_current_C_synchronous_linear_bridge.mjs / 67e3b23c9e5306764db3d6b8e0392eb8f59d4b63bfb671a0703fe33b2146c286|
+|general-Robin QR / 全112 RHS|exact_20261115_current_C_general_robin_chain.py / 946251656306a6cbe137513e12bac305c7758e5ec7306995a63314bd0f400bb5|
+|当前 live client|geometry_20261115_current_C_tail_client.py / 8c7bd23a2eb3be5d4b739483973912b273ca3f2282fc52b312e1c4bdf53c5616|
+|冻结完整原生 scalar reader|root_20261115_current_C_native_scalar_readout.py / 2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff|
+|原 complete full-DN main|geometry_20261114_full_dn_solve.py / c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|
+|原 complete band 后端|geometry_20261114_lifted_modes_banded_full_dn.py / 390387db4700f64302b76ee684f9a810a611c57c6617eb67d4597a9fa18905c4|
+|原物理角边界|geometry_20261114_physical_test_boundary.py / 3975eb0daf8941516962a46d33efef614aa1f9759a979165e7cc0f83a2838681|
 
 完整 prior implementation 来源还包括独立九控制 full112 的 00e4d2c3413cfa6c1df915b9d85050bf375ab88c04e8756149d4ea0533ef3bd8。其实际 target 及 tail 被本入口明确替换；它原接口中仅属于旧 finite 标量/旧 anchor 的标签不继承。
 
@@ -55,13 +55,13 @@
 
 所有历史数据只在本次 Actions 临时目录恢复一次，原字节从普通历史提交 8bd267107cc8710d371f3b62c02986655ac965b0 读取。当前 main 不重新存这些可重算数据，不创建 artifact 或 Release。
 
-| 角色 | 原路径（topic 内） | 字节数 | SHA-256 |
+|角色|原路径（topic 内）|字节数|SHA-256|
 |---|---|---:|---|
-| 原完整物理配置 | notes/public-actions-43588155190-1-prepare112/T112-config.json | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| 原 calibration ready | notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| 原 stored ready | notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
-| accepted96 core 来源 | notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| 全453初猜 | notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz | 4220043 | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
+|原完整物理配置|notes/public-actions-43588155190-1-prepare112/T112-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|原 calibration ready|notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|原 stored ready|notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
+|accepted96 core 来源|notes/public-actions-43580643038-1-free3/stage-00/actual.json.gz|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|全453初猜|notes/public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
 
 最后一件的 Git blob 是 d3aadef529d767c8facc26c399f458e903014512。源侧只读已付的小 driver-status.json 和 publication.json，并未通过 connector 读取其4.2MB payload。该原小状态 77991 B / 6ddba15ee29868bf8ed26bde840aec7eb9ab210869163092b7733d5257d072c6，明确写入：
 
@@ -103,15 +103,15 @@ $$
 
 状态布局、各原有限角规则和门：
 
-| 内容 | 原值 |
+|内容|原值|
 |---|---:|
-| field modes / native modes | 112 / 112 |
-| 物理行 / core 行 / active scalar 行 | 338 / 112 / 3 |
-| 总维数 / 左右边界行 | 453 / 341+112 |
-| 物理 RHS 角求积 | 2048 |
-| MaterialTrace / physical boundary 角数 | 4096 / 4096 |
-| inner 原试步 / outer 原上限 | 17 / 8 |
-| 原最大 mesh 节点 | 1200 |
+|field modes / native modes|112 / 112|
+|物理行 / core 行 / active scalar 行|338 / 112 / 3|
+|总维数 / 左右边界行|453 / 341+112|
+|物理 RHS 角求积|2048|
+|MaterialTrace / physical boundary 角数|4096 / 4096|
+|inner 原试步 / outer 原上限|17 / 8|
+|原最大 mesh 节点|1200|
 | collocation 与最终 frozen physical RMS | $10^{-6}$ |
 | 原边界容差 | $10^{-11}$ |
 | 原 FD 阈值 | $5\cdot10^{-5}$ |
@@ -220,16 +220,16 @@ python -u root_20261115_current_C_full453_scalar_readout.py
 
 主要分阶段资源：
 
-| 阶段 | 资源 |
+|阶段|资源|
 |---|---|
-| f12f C 重建 | 3600秒 source budget；step75分钟 |
-| cut 两jet原读回 | step10分钟 |
-| 原 R323 / factory / 两域 pass | step20分钟；原每pass300秒 |
-| 原完整112 deep | step5分钟 |
-| sampler | linear1800秒、sampling1800秒；step70分钟 |
-| full BVP live过程 | 实际不超过7200秒及job science剩余；step135分钟 |
-| 全 BVP/native/linear读回 | step30分钟 |
-| 原 C/far/construction/rules 读回 | always，随后独占清理 |
+|f12f C 重建|3600秒 source budget；step75分钟|
+|cut 两jet原读回|step10分钟|
+|原 R323 / factory / 两域 pass|step20分钟；原每pass300秒|
+|原完整112 deep|step5分钟|
+|sampler|linear1800秒、sampling1800秒；step70分钟|
+|full BVP live过程|实际不超过7200秒及job science剩余；step135分钟|
+|全 BVP/native/linear读回|step30分钟|
+|原 C/far/construction/rules 读回|always，随后独占清理|
 
 这些是资源限制，不修改原迭代次数、每次 trial 列表或原数学容差。没有承诺任何18-call路径一定能在360分钟内完成。
 

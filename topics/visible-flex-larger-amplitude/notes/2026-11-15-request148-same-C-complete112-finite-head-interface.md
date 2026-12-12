@@ -16,11 +16,11 @@
 
 ## 2. 冻结运行件
 
-| 运行件 | 字节 | SHA-256 |
-| --- | ---: | --- |
-| geometry_20261115_stored_C_finite_head_flux.py | 58317 | 4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d |
-| public-stored-C-finite-head-request.json | 14655 | 7b184233b7214308ad270360c8873535a1d9b1e5ba1756541ebfc9efe117bb20 |
-| visible-larger-public-stored-C-finite-head.yml | 48392 | 9f6e48b4fd37f6a3df5e738f8af34c8226579680a6ffc919d54a0fd6dc66053e |
+|运行件|字节|SHA-256|
+|---|---:|---|
+|geometry_20261115_stored_C_finite_head_flux.py|58317|4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d|
+|public-stored-C-finite-head-request.json|14655|7b184233b7214308ad270360c8873535a1d9b1e5ba1756541ebfc9efe117bb20|
+|visible-larger-public-stored-C-finite-head.yml|48392|9f6e48b4fd37f6a3df5e738f8af34c8226579680a6ffc919d54a0fd6dc66053e|
 
 前两件位于 topics/visible-flex-larger-amplitude/computations/；工作流位于 .github/workflows/。唯一新 push trigger 是 computations/public-stored-C-finite-head-request.json。并发组独立为 visible-larger-public-stored-C-finite-head，cancel-in-progress=false；不修改或重触发原 144/147 工作流。
 
@@ -30,13 +30,13 @@
 
 原 144 的 11 件执行 pin 保持，增加原深端源与新有限头源后是 13 件。全部完整 SHA 在请求 JSON 中，不从 basename 猜 producer：
 
-| 直接执行或绑定的原源 | 字节 | SHA-256 |
-| --- | ---: | --- |
-| geometry_20261115_stored_continuous_E_cover_v3.py | 89307 | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
-| geometry_20261115_stored_continuous_E_cover_v2.py | 77697 | 004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea |
-| geometry_20261115_stored_continuous_E_cover.py | 66415 | 9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed |
-| geometry_20261115_stored_C_v3_cut_twojet_readout.py | 19023 | 1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed |
-| geometry_20261115_stored_continuous_C_far_graph.py | 16333 | fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a |
+|直接执行或绑定的原源|字节|SHA-256|
+|---|---:|---|
+|geometry_20261115_stored_continuous_E_cover_v3.py|89307|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
+|geometry_20261115_stored_continuous_E_cover_v2.py|77697|004010b681aa35635e15b229a3e5b78602b3ec480a631a761e42f6c7d563b6ea|
+|geometry_20261115_stored_continuous_E_cover.py|66415|9aa0da45027afa37ca329eab73e5e93e788f2bbafb908b9e8c2960f537a427ed|
+|geometry_20261115_stored_C_v3_cut_twojet_readout.py|19023|1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed|
+|geometry_20261115_stored_continuous_C_far_graph.py|16333|fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a|
 
 其余 7 件是原四个 runtime mjs、public_resume、source-dependencies.json 和原 rules runner。原 9 份 formula source 的逐文件 pin 与原 restore revision 869436630c99aa5a68afb55bd8877c826034d117 同时保持。它们的完整名字与 SHA 留在唯一请求文件的 source_sha256/original_formula_source_sha256；没有把新增传播算法登记成原背景公式。
 
@@ -46,11 +46,11 @@
 
 历史恢复 ref 仍是 8bd267107cc8710d371f3b62c02986655ac965b0，仅取原三件，原 bytes 不重序列化：
 
-| 角色 / 临时 basename | 原路径（topic 下） | 字节 / SHA-256 |
-| --- | --- | --- |
-| config / tail-config.json | notes/public-actions-43588155190-1-prepare112/T112-config.json | 2161 / 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| ledger / ledger-ready.json | notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json | 109004 / 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| stored / stored-ready.json | notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json | 29774 / c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+|角色 / 临时 basename|原路径（topic 下）|字节 / SHA-256|
+|---|---|---|
+|config / tail-config.json|notes/public-actions-43588155190-1-prepare112/T112-config.json|2161 / 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|ledger / ledger-ready.json|notes/2026-11-12-closure-scaled-endpoint-q003-m8-d12-f225-exclusive-ready.json|109004 / 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|stored / stored-ready.json|notes/2026-11-13-strong-m28-recovered-full-audit-r1-ready.json|29774 / c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
 
 原 query recipe 不复制改名：computations/original-stored-continuous-E144-queries.json，1303 B / 4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59。先原 binary config cut 点，再完整自然域；两端闭。原 numeric 0.3 的 binary64 字与 config 的 rCut 逐字相同，精确有理数是 5404319552844595/18014398509481984；不以精确 3/10、自然外半径中点或名义半径重归一。
 
@@ -115,16 +115,16 @@ $$
 
 默认新线性参数：
 
-| 参数 | 明确值 | 范围 |
-| --- | ---: | --- |
-| precision_bits | 256 | 原严谨运行时精度 |
-| budget_seconds | 1800 | 新线性阶段内部预算 |
-| max_panels | 200000 | 所有模态共享的新 panel-attempt 预算 |
-| max_depth | 32 | 新线性 dyadic 细分深度 |
-| local_defect_bits | 12 | 工作宽度目标，不是 BVP/metric 接受线 |
-| panel_norm_limit | 1/2 | 闭 exponential 局部工作控制 |
-| taylor_terms | 24 | 有完整余项；不是截断后当精确 |
-| max_geometry_cache_records | 65536 | LRU 性能上限，不删科学覆盖 |
+|参数|明确值|范围|
+|---|---:|---|
+|precision_bits|256|原严谨运行时精度|
+|budget_seconds|1800|新线性阶段内部预算|
+|max_panels|200000|所有模态共享的新 panel-attempt 预算|
+|max_depth|32|新线性 dyadic 细分深度|
+|local_defect_bits|12|工作宽度目标，不是 BVP/metric 接受线|
+|panel_norm_limit|1/2|闭 exponential 局部工作控制|
+|taylor_terms|24|有完整余项；不是截断后当精确|
+|max_geometry_cache_records|65536|LRU 性能上限，不删科学覆盖|
 
 LRU 仅避免重复同一实际几何范围，驱逐后可重新形成；不把缓存命中当责任证明，也不改变 source 阵或原式。
 
@@ -213,17 +213,17 @@ R286-original-stored-continuous-model-convention-C-v1
 
 普通 result/input-binding 逐 descriptor 绑定完整来源、原 query plan/result、原 C 共同核心、runtime、work参数、全 source/inverse/far streams。全部数值原件只在 owned 临时目录。
 
-| 临时文件 | 完整责任 |
-| --- | --- |
-| result.json | 主结果及所有112模式集合、分母/商/错误/实际范围 |
-| input-binding.json | 两 actual result、完整共同 C 身份、输入 SHA、原 point 责任 |
-| required-source-panels.json | 必需原 source 前缀、各闭端与明确非必需后缀 |
+|临时文件|完整责任|
+|---|---|
+|result.json|主结果及所有112模式集合、分母/商/错误/实际范围|
+|input-binding.json|两 actual result、完整共同 C 身份、输入 SHA、原 point 责任|
+|required-source-panels.json|必需原 source 前缀、各闭端与明确非必需后缀|
 | large-arrays/actual-closed-coefficient-boxes.jsonl | 每个实际范围形成的 $R,w,D,q$ 与源 panel/参数身份 |
-| large-arrays/complete-accepted-panel-tubes.jsonl | 每步原两坐标、二幂 frame、矩阵范围、Taylor/Duhamel、整 tube |
+|large-arrays/complete-accepted-panel-tubes.jsonl|每步原两坐标、二幂 frame、矩阵范围、Taylor/Duhamel、整 tube|
 | large-arrays/all-actual-cut-tube-contributions.jsonl | 每个 leaf/step 闭交及恢复同归一化的物理 $(u,k)$ |
-| large-arrays/complete112-mode-status-and-columns.jsonl | 完整112行，未开始模式也保范围 |
-| large-arrays/complete-unpaid-scope.jsonl | 当前整 stack、后续 prefix/modes、分母等未付 |
-| large-arrays/complete112-linear-cut-DN-diagonal.json | 仅实际全部112商已计算时存在 |
+|large-arrays/complete112-mode-status-and-columns.jsonl|完整112行，未开始模式也保范围|
+|large-arrays/complete-unpaid-scope.jsonl|当前整 stack、后续 prefix/modes、分母等未付|
+|large-arrays/complete112-linear-cut-DN-diagonal.json|仅实际全部112商已计算时存在|
 
 detailed_ledgers 中的对应键为 coefficients、accepted_panels、cut_tube_contributions、complete112_mode_status_and_columns、complete_unpaid_scope。完整 descriptor 包 file/bytes/SHA/rows；不会以几个 worst 行代替完整覆盖。
 

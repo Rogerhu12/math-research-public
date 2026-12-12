@@ -12,10 +12,10 @@ R478真实212中，depth2全部物理点/字段返回，BVP在原磁盘门停下
 
 ## 2. 正式文件与身份
 
-| 文件 | bytes | SHA-256 |
+|文件|bytes|SHA-256|
 |---|---:|---|
-| computations/geometry_20261116_complete_jsonl_gzip_storage.py | 15744 | d07d1844aaf54b5aaea550a1c0d8aea63b9306f9ce44f66bd0b1e18aa3e40089 |
-| computations/r498-complete-ledger-gzip-core-source-plan.json | 16786 | eb4925e33fe4cc98001dd0cfbb2fc472c5c2e00b94c9cabd10f384b6eb7851f3 |
+|computations/geometry_20261116_complete_jsonl_gzip_storage.py|15744|d07d1844aaf54b5aaea550a1c0d8aea63b9306f9ce44f66bd0b1e18aa3e40089|
+|computations/r498-complete-ledger-gzip-core-source-plan.json|16786|eb4925e33fe4cc98001dd0cfbb2fc472c5c2e00b94c9cabd10f384b6eb7851f3|
 
 source-plan的schema为R498-complete-temporary-gzip-core-source-view-contract-v1。其R496基线是原77274 B/e1bef5ad7727107014c9a4c494b22fd066a2866b7f5d97eb8dc1a424b0268360完整计划。它对其中真实生成的same/union两文件作追加，没有重写那49条定义。
 
@@ -35,23 +35,23 @@ source-plan的schema为R498-complete-temporary-gzip-core-source-view-contract-v1
 
 ### 四个实际基线
 
-| 角色 | 基线file | bytes / SHA-256 |
+|角色|基线file|bytes / SHA-256|
 |---|---|---|
-| first sampler | geometry_20261115_current_C_pruefer_joint_radial_sampling.py | 69702 / 32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4 |
-| same-far | geometry_20261116_current_C_zero_linear_same_far_resampling.py | 51367 / 5cb69b92c1cdf1d95b613f62d260b5dbbf9f95169d984f78999d3cf17b3d8c2a |
-| union | geometry_20261116_current_C_zero_linear_incremental_M_far_union.py | 53547 / 7d1aaa9504fd8fe2722ab58a5e1cf1b53e152c921848f9030c27144fc10fcf72 |
-| BASE reader | root_20261116_current_C_sampling_scope_necessary_readout.py | 55606 / 47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2 |
+|first sampler|geometry_20261115_current_C_pruefer_joint_radial_sampling.py|69702 / 32b0b7e2b02f54f5086b6c9485c1f63bce4702c3a690fed49bbc78d9d690d5f4|
+|same-far|geometry_20261116_current_C_zero_linear_same_far_resampling.py|51367 / 5cb69b92c1cdf1d95b613f62d260b5dbbf9f95169d984f78999d3cf17b3d8c2a|
+|union|geometry_20261116_current_C_zero_linear_incremental_M_far_union.py|53547 / 7d1aaa9504fd8fe2722ab58a5e1cf1b53e152c921848f9030c27144fc10fcf72|
+|BASE reader|root_20261116_current_C_sampling_scope_necessary_readout.py|55606 / 47d7ec771331f417dffb783a79e02d1ae9720e9ad0a699a72c37cf3031718cb2|
 
 same/union两基线已在本次按原77274计划逐条literal count恢复，完整bytes/SHA同该计划所记。这里只做文本恢复与字节哈希，没有import、执行或AST。
 
 ### 四个追加预览
 
-| 角色 | 新预览file | bytes / SHA-256 |
+|角色|新预览file|bytes / SHA-256|
 |---|---|---|
-| first sampler | geometry_20261116_current_C_joint_gzip_radial_sampling.py | 71361 / 21032e3c4fef44b022a7d91394ff0269dcfd3f94f8ee1a9cab9a0696b2530eb6 |
-| same-far | geometry_20261116_current_C_zero_linear_same_far_gzip_resampling.py | 52092 / 2abf6d20b2e1904b68daae07dd35a86a695a13fe4e87d8edf11353d207618012 |
-| union | geometry_20261116_current_C_zero_linear_incremental_M_gzip_far_union.py | 55405 / 349bc8af3b428bd54610efb53d73359000c26644b551a4331052d86b48e765b2 |
-| BASE reader | root_20261116_current_C_gzip_sampling_scope_necessary_readout.py | 57097 / 47a1c4438a2f1d66733daf46f10da2cbb0f65c4912822e0e42402033d05a4149 |
+|first sampler|geometry_20261116_current_C_joint_gzip_radial_sampling.py|71361 / 21032e3c4fef44b022a7d91394ff0269dcfd3f94f8ee1a9cab9a0696b2530eb6|
+|same-far|geometry_20261116_current_C_zero_linear_same_far_gzip_resampling.py|52092 / 2abf6d20b2e1904b68daae07dd35a86a695a13fe4e87d8edf11353d207618012|
+|union|geometry_20261116_current_C_zero_linear_incremental_M_gzip_far_union.py|55405 / 349bc8af3b428bd54610efb53d73359000c26644b551a4331052d86b48e765b2|
+|BASE reader|root_20261116_current_C_gzip_sampling_scope_necessary_readout.py|57097 / 47a1c4438a2f1d66733daf46f10da2cbb0f65c4912822e0e42402033d05a4149|
 
 原科学行/结果schema保留，以便同一次原传入行的canonical bytes完全不因日志格式变化；新storage.schema独立。实际producer的basename/source_sha256必为新文件，不能仍说运行原32b0或旧R496输出。这个来源区别贯穿新config及原所有核对者。
 
@@ -83,23 +83,23 @@ journal.rows仍指已成功写成的原行数。内部journal.bytes/hash仍是�
 
 ### 4.2 descriptor的精确意义
 
-| 字段 | 意义 |
+|字段|意义|
 |---|---|
-| file | 相对实际producer root的.gz路径 |
-| bytes | 实际写出的全部gzip物理字节数 |
-| sha256 | 实际物理gzip完整字节SHA |
-| rows | 已完整写成的原JSONL逻辑行数 |
-| decoded.bytes | 完整原canonical行串总字节数 |
-| decoded.sha256 | 完整原canonical行串SHA |
-| decoded.rows | 同一个原逻辑行数 |
-| storage.schema | R498-complete-canonical-JSONL-gzip-members-storage-v1 |
-| storage.encoding | concatenated-gzip-members-one-original-JSONL-row-per-member |
-| storage.compression_level | 实际明确level |
-| storage.complete_encoded_stream | 当前物理表示是否完整，不等价于完整mode科学成功 |
-| storage.complete_member_count | 完整成功member数 |
-| storage.incomplete_member | 若实际写入失败，则原行地址/双bytes与SHA/实际写入前缀/异常；否则null |
-| storage.python_version / zlib_compile_version / zlib_runtime_version | 实际格式实现来源 |
-| storage.gzip_mtime | 0 |
+|file|相对实际producer root的.gz路径|
+|bytes|实际写出的全部gzip物理字节数|
+|sha256|实际物理gzip完整字节SHA|
+|rows|已完整写成的原JSONL逻辑行数|
+|decoded.bytes|完整原canonical行串总字节数|
+|decoded.sha256|完整原canonical行串SHA|
+|decoded.rows|同一个原逻辑行数|
+|storage.schema|R498-complete-canonical-JSONL-gzip-members-storage-v1|
+|storage.encoding|concatenated-gzip-members-one-original-JSONL-row-per-member|
+|storage.compression_level|实际明确level|
+|storage.complete_encoded_stream|当前物理表示是否完整，不等价于完整mode科学成功|
+|storage.complete_member_count|完整成功member数|
+|storage.incomplete_member|若实际写入失败，则原行地址/双bytes与SHA/实际写入前缀/异常；否则null|
+|storage.python_version / zlib_compile_version / zlib_runtime_version|实际格式实现来源|
+|storage.gzip_mtime|0|
 
 部分mode可以留下一个“文件表示本身完整”的前缀；其科学未付仍由原pending/mode/result指出。不能看到storage.complete_encoded_stream=true就把mode或全部field标成功。
 
@@ -174,12 +174,12 @@ R496生成的union明确调用上述新same-far名字/实际SHA。先完整绑�
 
 ## 6. 外层读回不能走错分支
 
-| 实际阶段 | 完整原流读取入口 | 保留到外层的关键对象 |
+|实际阶段|完整原流读取入口|保留到外层的关键对象|
 |---|---|---|
-| first sampler | 新BASE.sampler_readback→line_stream→verify_decoded_readback | 原complete_necessary_unpaid、全部原stream双身份、实际field/arrays、true/false状态 |
-| R456 same-far | 新same.bind_original_far→新bound_stream；随后其原readback | same_original_far_family_reuse、original_reused_ledger_identities、完整新unpaid |
-| R462 union | 新union.bind_old→新same；新union.readback→新same.bound_stream | 原112完整绑定、新M完整mode/unpaid、complete_generated_ledger_identities |
-| R464外围M必要 | 真正调用新union的原readback；保存actual_new_sampling完整结构 | actual_original_R462_readback_exit、original_result_identity、original_necessary_identity、complete_original_necessary_scope等，不能误按旧sample.original扁平挑字段 |
+|first sampler|新BASE.sampler_readback→line_stream→verify_decoded_readback|原complete_necessary_unpaid、全部原stream双身份、实际field/arrays、true/false状态|
+|R456 same-far|新same.bind_original_far→新bound_stream；随后其原readback|same_original_far_family_reuse、original_reused_ledger_identities、完整新unpaid|
+|R462 union|新union.bind_old→新same；新union.readback→新same.bound_stream|原112完整绑定、新M完整mode/unpaid、complete_generated_ledger_identities|
+|R464外围M必要|真正调用新union的原readback；保存actual_new_sampling完整结构|actual_original_R462_readback_exit、original_result_identity、original_necessary_identity、complete_original_necessary_scope等，不能误按旧sample.original扁平挑字段|
 
 后两阶段并不依赖首个BASE替它们核gzip。它们拥有各自真实完整调用。若218生成的某个原M/native辅助reader还有独立文件扫描，则必须按真实调用路径显式适配或确认只读原数值数组；不能仅把它的source label改名就当来源闭合。
 

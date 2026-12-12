@@ -24,12 +24,12 @@ The complete pinned inventory has zero .pdf/.png/.jpg/.svg entries and zero
 .jpeg/.gif/.webp entries. The selector no longer treats the former four suffixes
 as deletable raw data. No paper or image is presumed regenerable from its name.
 
-| Original metadata scope | Files | Stored bytes |
+|Original metadata scope|Files|Stored bytes|
 |---|---:|---:|
-| Complete notes tree | 14551 | 2789284775 |
-| Files directly in notes | 9277 | 1475463721 |
-| 129 public-actions directories | 4834 | 1258921680 |
-| Remaining 60 notes directories | 440 | 54899374 |
+|Complete notes tree|14551|2789284775|
+|Files directly in notes|9277|1475463721|
+|129 public-actions directories|4834|1258921680|
+|Remaining 60 notes directories|440|54899374|
 
 Deleting only public-actions would leave the large flat notes payloads.
 The selector therefore runs over the entire pinned notes tree.
@@ -39,18 +39,18 @@ The selector therefore runs over the entire pinned notes tree.
 Order matters. Code/conclusions, named identity records and parameters are
 recognized before compressed/raw outputs. Unknown JSON is retained.
 
-| Decision/category | Files | Bytes |
+|Decision/category|Files|Bytes|
 |---|---:|---:|
-| Keep Markdown/code/conclusions | 1181 | 10217498 |
-| Keep named identity/manifest metadata | 1166 | 37106467 |
-| Keep named parameters/config/intent/profile | 984 | 19430454 |
-| Keep unknown entries | 3036 | 80601992 |
-| Delete numeric/compressed regenerable payloads | 4519 | 2519384365 |
-| Delete explicitly named computational JSON outputs | 1287 | 33268761 |
-| Delete generated logs/JSONL/text outputs | 722 | 7575227 |
-| Delete other public-actions JSON outputs | 1656 | 81700011 |
-| **Total pinned deletion** | **8184** | **2641928364** |
-| **Pinned notes remaining** | **6367** | **147356411** |
+|Keep Markdown/code/conclusions|1181|10217498|
+|Keep named identity/manifest metadata|1166|37106467|
+|Keep named parameters/config/intent/profile|984|19430454|
+|Keep unknown entries|3036|80601992|
+|Delete numeric/compressed regenerable payloads|4519|2519384365|
+|Delete explicitly named computational JSON outputs|1287|33268761|
+|Delete generated logs/JSONL/text outputs|722|7575227|
+|Delete other public-actions JSON outputs|1656|81700011|
+|**Total pinned deletion**|**8184**|**2641928364**|
+|**Pinned notes remaining**|**6367**|**147356411**|
 
 The already provided computation/results metadata is 18109660 and 2540068
 bytes respectively. With the other root Markdown this first pass projects
@@ -141,13 +141,13 @@ previous bytes/SHA-256. The later105/106 literal-recipe path does not need an
 old parent-status payload in main. This cleanup does not add a new cache or
 rename an old computed result as fresh.
 
-| Original role | Notes-relative path | Disposition |
+|Original role|Notes-relative path|Disposition|
 |---|---|---|
-| Accepted96 | public-actions-43580643038-1-free3/stage-00/actual.json.gz | Historical byte-pinned bootstrap |
-| Prepared112 | public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz | Historical byte-pinned bootstrap |
-| Zero T112 anchor | public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz | Historical byte-pinned bootstrap |
-| T112 parameters | public-actions-43588155190-1-prepare112/T112-config.json | Retained in main |
-| Actual99 parent used by101 | public-actions-43677789194-1-smallcoreresonance/small-core-inexact-p3-restoration/inexact-p3-restoration-status.json | Historical byte-pinned bootstrap; later literal recipe does not need it |
+|Accepted96|public-actions-43580643038-1-free3/stage-00/actual.json.gz|Historical byte-pinned bootstrap|
+|Prepared112|public-actions-43588155190-1-prepare112/preparation112/prepared.json.gz|Historical byte-pinned bootstrap|
+|Zero T112 anchor|public-actions-43592195185-1-coupling112banded/full-DN112/outer-00-anchor-tail.json.gz|Historical byte-pinned bootstrap|
+|T112 parameters|public-actions-43588155190-1-prepare112/T112-config.json|Retained in main|
+|Actual99 parent used by101|public-actions-43677789194-1-smallcoreresonance/small-core-inexact-p3-restoration/inexact-p3-restoration-status.json|Historical byte-pinned bootstrap; later literal recipe does not need it|
 
 The script carries all five exact sizes and previously verified SHA-256 values,
 and checks their metadata OIDs/sizes against the pinned inventory. It does not

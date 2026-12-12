@@ -6,11 +6,11 @@
 
 Use [R2122](R2122-separated-spatial-refinement-at-the-unchanged-initial-form.md) for the separated position basis and [R2118](R2118-one-ppm-on-a-single-thick-closed-motion.md) for the fixed position $P_t$ and exact $g=P_0^*e$. For every row below, $D$ is the shoulder degree, $M$ the last angular mode, $K$ the number of weighted Jacobi modes per disk frequency. The next three columns give the actual counts of training nodes in the shoulder, disk and first quadrant. The final column is the degree of one polynomial on $[0,1]$.
 
-| Level | D | M | K | shoulder | disk | angle | n |
+|Level|D|M|K|shoulder|disk|angle|n|
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 29 | 27 | 15 | 66 | 46 | 47 | 32 |
-| 2 | 39 | 37 | 20 | 88 | 60 | 65 | 64 |
-| 3 | 52 | 51 | 28 | 118 | 82 | 85 | 96 |
+|1|29|27|15|66|46|47|32|
+|2|39|37|20|88|60|65|64|
+|3|52|51|28|118|82|85|96|
 
 Let $B$ denote the linear position basis, including the homogeneous reflection, seam and polar conditions. At $t_i=(1-\cos(i\pi/n))/2$ start with $A=P_{t_i}$ and zero coefficients. Whiten the Gram residual by the same pointwise initial frame throughout and store the entries as $(S_{11},\sqrt2 S_{12},S_{22})=r$. Let $J$ be the differential in position coefficients. For a step with parameters $(p,h,\mu)$ define pointwise weights
 $$
@@ -39,17 +39,17 @@ under the affine cosine coordinate on the slab. At the samples $|f_i|\le E(C-\de
 
 The common temporal test is on $(157,103,111)$ spatial nodes in the preceding convention. The two Gram columns for this test are the largest oversampled reading and the preceding all-time formula, both in ppm and evaluated in ordinary floating point. The independent column is the measured peak at $(227,151,163)$ using 83 equally spaced times and the three slab peak times. The recorded time is from that second test. Curvature and second-derivative change are maxima on the first grid at every fourth degree-$d$ node and the slab ends. The latter is the largest Euclidean change in one of the three stored second-derivative vectors, in physical polar frames on the cap.
 
-| Level | Steps | Sample ppm | Time formula ppm | Time of independent peak | Independent ppm | Curvature | Second derivative change |
+|Level|Steps|Sample ppm|Time formula ppm|Time of independent peak|Independent ppm|Curvature|Second derivative change|
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 1 | 0.6668260 | 0.6735273 | 0.975610 | 0.6638849 | 3.014286 | 0.018927 |
-| 1 | 3 | 0.6665069 | 0.6732050 | 0.975610 | 0.6636190 | 3.014286 | 0.018999 |
-| 1 | 6 | 0.5647946 | 0.5716288 | 0.668474 | 0.5660643 | 3.014286 | 0.020042 |
-| 2 | 1 | 0.3723092 | 0.3760303 | 0.029640 | 0.3736669 | 3.014286 | 0.055913 |
-| 2 | 3 | 0.3727092 | 0.3764362 | 0.029758 | 0.3740739 | 3.014286 | 0.056320 |
-| 2 | 6 | 0.2083398 | 0.2104408 | 0.031812 | 0.2096763 | 3.014286 | 0.072086 |
-| 3 | 1 | 0.2493902 | 0.2565462 | 0.392958 | 0.2515670 | 3.014286 | 0.149766 |
-| 3 | 3 | 0.2550081 | 0.2624064 | 0.389064 | 0.2575639 | 3.014312 | 0.150899 |
-| 3 | 6 | 0.1277989 | 0.1313871 | 0.400346 | 0.1305493 | 3.015397 | 0.156860 |
+|1|1|0.6668260|0.6735273|0.975610|0.6638849|3.014286|0.018927|
+|1|3|0.6665069|0.6732050|0.975610|0.6636190|3.014286|0.018999|
+|1|6|0.5647946|0.5716288|0.668474|0.5660643|3.014286|0.020042|
+|2|1|0.3723092|0.3760303|0.029640|0.3736669|3.014286|0.055913|
+|2|3|0.3727092|0.3764362|0.029758|0.3740739|3.014286|0.056320|
+|2|6|0.2083398|0.2104408|0.031812|0.2096763|3.014286|0.072086|
+|3|1|0.2493902|0.2565462|0.392958|0.2515670|3.014286|0.149766|
+|3|3|0.2550081|0.2624064|0.389064|0.2575639|3.014312|0.150899|
+|3|6|0.1277989|0.1313871|0.400346|0.1305493|3.015397|0.156860|
 
 Refining the three discretizations together gives a decrease at each of the three saved stages. Taking more steps at a single resolution does not guarantee monotonicity. In particular the fine independent reading grows between steps 1 and 3. The increasing second derivatives leave a real compactness and tube issue. Neither embeddings nor reach of these new full-step families follow by invoking the original certificate.
 

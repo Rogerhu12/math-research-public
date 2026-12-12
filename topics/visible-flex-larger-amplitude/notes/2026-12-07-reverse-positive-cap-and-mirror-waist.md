@@ -6,7 +6,7 @@ This numerical search chooses the positive disk's mixed second form and develops
 
 Run Node.js in the directory containing the following four UTF-8 sources. The script uses no third-party packages, checkpoints or generated input.
 
-| File | Bytes | SHA-256 | Responsibility |
+|File|Bytes|SHA-256|Responsibility|
 |---|---:|---|---|
 | `r389_receiver_cold.js` | 1923 | `79c99a08ac6851be6ad3e7fe369c0b19a26db990ab5537306483f8630f756dee` | Input word and continuation driver |
 | `r389_receiver_core.js` | 2742 | `d9f8e84958d8cf827d9b85f752575f5dccc7028a6937947c592b7f2a06304523` | Fourier differentiation, projection, Bernstein metric, small linear solve |
@@ -39,12 +39,12 @@ In the numerical surface, a quintic vector correction on the last .07 of approac
 
 At each sampled material point the audit computes the operator norm of the Gram error relative to the selected metric. It recovers the normal from Cartesian first derivatives and both principal curvatures from the generalized eigenvalues of the Cartesian second and first forms. The diameter column uses twice the largest centered radius over the sampled rings, using the half-turn and planar mirror. The material column uses the full-Euclidean eight-orbit formula of R1372 at a single quarter phase. The maximum over sampled rings gives a label witness. The minimum signed support uses the same center throughout.
 
-| First polar mixed mode | Fitted W | Max full waist mixed on solve grid | Eight-label ratio | Cap Gram | Shoulder Gram | Largest sampled curvature × centered diameter |
+|First polar mixed mode|Fitted W|Max full waist mixed on solve grid|Eight-label ratio|Cap Gram|Shoulder Gram|Largest sampled curvature × centered diameter|
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.03 | 0.4383039577 | 1.16478e-9 | 0.00688641 | 7.55456e-9 | 2.82238e-5 | 6.7165484 |
-| 0.20 | 0.4383663166 | 1.11764e-4 | 0.04596172 | 6.41561e-8 | 1.91425e-4 | 7.1286652 |
-| 0.38 | 0.4385384609 | 2.60623e-3 | 0.08809582 | 1.53791e-6 | 3.52870e-4 | 7.5741895 |
-| 0.54 | 0.4387788372 | 2.24522e-2 | 0.12713158 | 1.64246e-5 | 6.33836e-4 | 9.5221156 |
+|0.03|0.4383039577|1.16478e-9|0.00688641|7.55456e-9|2.82238e-5|6.7165484|
+|0.20|0.4383663166|1.11764e-4|0.04596172|6.41561e-8|1.91425e-4|7.1286652|
+|0.38|0.4385384609|2.60623e-3|0.08809582|1.53791e-6|3.52870e-4|7.5741895|
+|0.54|0.4387788372|2.24522e-2|0.12713158|1.64246e-5|6.33836e-4|9.5221156|
 
 The final fitted width is exactly `0.4387788372200505`. The final fitted cap coefficients are `[0.54, 0.16476404853195908, 0.06934921895220654, 0.030744605342200013, 0.018196673005384745]`. The five retained waist equations have maximum absolute residual 1.52438470e-12. On the finer evaluation the full waist mixed maximum is 0.0210676497 and the normalized total hoop turn is 0.999999676610. The common waist plane is at height 1.3570830225. The three waist jet corrections have peak norms `[1.19489485e-5, 7.95569665e-4, 2.67601489e-4]`. The cap normal second-jet correction peaks at 0.0097885753.
 
@@ -65,12 +65,12 @@ The J=5 job used the original command above, and reproduces all four native obse
 node r389_receiver_cold.js --j 9 --n 256 --nr 17 --steps 240 --amp 0.03,0.20,0.38,0.54 --worldQ 512 --worldSteps 800 --worldNr 21 --capSteps 300
 ~~~
 
-| Amplitude | Fitted W | Whole waist mixed, finer evaluation | Material witness / sampled diameter | Cap Gram | Shoulder Gram | Sampled C D |
+|Amplitude|Fitted W|Whole waist mixed, finer evaluation|Material witness / sampled diameter|Cap Gram|Shoulder Gram|Sampled C D|
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.03000000000 | 0.4383584260 | 3.929533771e-8 | 0.006887229472 | 6.756063360e-11 | 2.446478636e-7 | 6.715435441 |
-| 0.2000000000 | 0.4384196480 | 0.000001293139670 | 0.04594919010 | 6.100819393e-10 | 0.000001631392086 | 7.130164331 |
-| 0.3800000000 | 0.4385850870 | 0.0001760150223 | 0.08809777704 | 5.331457326e-8 | 0.000003664892313 | 7.571728439 |
-| 0.5400000000 | 0.4388231214 | 0.003661052794 | 0.1270833625 | 0.000002240299403 | 0.00004928008876 | 8.570708487 |
+|0.03000000000|0.4383584260|3.929533771e-8|0.006887229472|6.756063360e-11|2.446478636e-7|6.715435441|
+|0.2000000000|0.4384196480|0.000001293139670|0.04594919010|6.100819393e-10|0.000001631392086|7.130164331|
+|0.3800000000|0.4385850870|0.0001760150223|0.08809777704|5.331457326e-8|0.000003664892313|7.571728439|
+|0.5400000000|0.4388231214|0.003661052794|0.1270833625|0.000002240299403|0.00004928008876|8.570708487|
 
 Its final full independent design has W=0.43882312138799917 and positive-cap mixed coefficients
 ~~~json
@@ -88,15 +88,15 @@ node r389_receiver_cold.js --j 13 --n 512 --nr 21 --steps 480 --amp 0.03,0.20,0.
 
 Only seven complete stages returned. The eighth amplitude .86 triggered the actual positive-hoop/curvature guard at the first cap-to-waist evaluation, and the process ended with exit1. It is not a completed eight-stage chain.
 
-| Amplitude | Fitted W | Whole waist mixed, finer evaluation | Material witness / sampled diameter | Cap Gram | Shoulder Gram | Sampled C D |
+|Amplitude|Fitted W|Whole waist mixed, finer evaluation|Material witness / sampled diameter|Cap Gram|Shoulder Gram|Sampled C D|
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.03000000000 | 0.4383589234 | 1.378256748e-9 | 0.006886622783 | 9.066339738e-12 | 8.806253005e-9 | 6.683366664 |
-| 0.2000000000 | 0.4384201214 | 1.066118705e-8 | 0.04595176697 | 9.349159723e-12 | 6.028024080e-8 | 7.114731047 |
-| 0.3800000000 | 0.4385854850 | 0.00001417875179 | 0.08809186293 | 2.541615585e-9 | 1.349636671e-7 | 7.578201903 |
-| 0.5400000000 | 0.4388230079 | 0.001517354464 | 0.1271064779 | 1.929042754e-7 | 0.000005299111068 | 8.684662033 |
-| 0.6400000000 | 0.4390219517 | 0.02264594215 | 0.1526065173 | 5.701468480e-7 | 0.0001034647770 | 12.62260233 |
-| 0.7200000000 | 0.4392430954 | 0.09564702634 | 0.1738794936 | 0.000003523203409 | 0.0007347684588 | 23.27171655 |
-| 0.8000000000 | 0.4395904816 | 0.6021829467 | 0.1962577998 | 0.00001805547217 | 0.1058768665 | 576.0169905 |
+|0.03000000000|0.4383589234|1.378256748e-9|0.006886622783|9.066339738e-12|8.806253005e-9|6.683366664|
+|0.2000000000|0.4384201214|1.066118705e-8|0.04595176697|9.349159723e-12|6.028024080e-8|7.114731047|
+|0.3800000000|0.4385854850|0.00001417875179|0.08809186293|2.541615585e-9|1.349636671e-7|7.578201903|
+|0.5400000000|0.4388230079|0.001517354464|0.1271064779|1.929042754e-7|0.000005299111068|8.684662033|
+|0.6400000000|0.4390219517|0.02264594215|0.1526065173|5.701468480e-7|0.0001034647770|12.62260233|
+|0.7200000000|0.4392430954|0.09564702634|0.1738794936|0.000003523203409|0.0007347684588|23.27171655|
+|0.8000000000|0.4395904816|0.6021829467|0.1962577998|0.00001805547217|0.1058768665|576.0169905|
 
 At .80 the retained thirteen-mode Newton residual was below 3.2e-10, but the complete mixed function was .11943415297792433 on the solve grid and .6021829466524162 on the finer world evaluation. The finer total normalized hoop turn was .9894083829136799, the shoulder Gram was .105876866544032 and its actual curvature maximum was 204.910603197797. These whole-function and actual-coordinate tests reject that finite projected solve as an accurate closed isometric surface. The last actually returned design, useful only as a failed test input, has W=0.43959048164844017 and mixed coefficients
 ~~~json
@@ -117,14 +117,14 @@ node r389_receiver_cold.js --j 17 --n 1024 --nr 25 --steps 640 --amp 0.03,0.20,0
 
 Exactly six stages returned. The initial evaluation for .80 triggered the positive-hoop/curvature guard and the process exited1 at14:20:35 UTC; .86 was not evaluated. The three-file partial artifact16068942411 has ZIP bytes4732 and SHA256 dfbbe26c1e275eadee6a08d4941f92bd2984c43f23810fa668edd21ff06d4009.
 
-| Amplitude | W | Whole finer waist mixed | Material ratio | Cap Gram | Shoulder Gram | Sampled C D |
+|Amplitude|W|Whole finer waist mixed|Material ratio|Cap Gram|Shoulder Gram|Sampled C D|
 |---:|---:|---:|---:|---:|---:|---:|
-| 0.030000000000 | 0.43835890621 | 9.2838006171e-11 | 0.0068866229722 | 9.1667811574e-12 | 1.7385926496e-10 | 6.6833665024 |
-| 0.20000000000 | 0.43842010426 | 2.3335202767e-10 | 0.045951768338 | 9.2470741468e-12 | 1.4242940314e-9 | 7.1147308737 |
-| 0.38000000000 | 0.43858546858 | 6.3258537316e-7 | 0.088091842318 | 1.2273811031e-10 | 4.6086557903e-9 | 7.5782011332 |
-| 0.54000000000 | 0.43882287331 | 0.00063204883100 | 0.12711156316 | 1.9491716130e-8 | 7.7660426384e-7 | 8.7368459331 |
-| 0.64000000000 | 0.43901574382 | 0.0061931627179 | 0.15264033471 | 3.3740861111e-7 | 0.000011211390520 | 12.746584078 |
-| 0.72000000000 | 0.43921113291 | 0.059575519132 | 0.17394352639 | 0.0000013167996352 | 0.00033058819760 | 21.114468692 |
+|0.030000000000|0.43835890621|9.2838006171e-11|0.0068866229722|9.1667811574e-12|1.7385926496e-10|6.6833665024|
+|0.20000000000|0.43842010426|2.3335202767e-10|0.045951768338|9.2470741468e-12|1.4242940314e-9|7.1147308737|
+|0.38000000000|0.43858546858|6.3258537316e-7|0.088091842318|1.2273811031e-10|4.6086557903e-9|7.5782011332|
+|0.54000000000|0.43882287331|0.00063204883100|0.12711156316|1.9491716130e-8|7.7660426384e-7|8.7368459331|
+|0.64000000000|0.43901574382|0.0061931627179|0.15264033471|3.3740861111e-7|0.000011211390520|12.746584078|
+|0.72000000000|0.43921113291|0.059575519132|0.17394352639|0.0000013167996352|0.00033058819760|21.114468692|
 
 At .64 and .72, the retained Newton residual also failed to reach the requested stopping level: its final Euclidean norms were 1.9486239465617617e-6 and 1.4270095518837572e-5. These are not projected zeros. For .54, all seventeen retained rows have magnitude below2.45e-10, while the whole sampled mixed tail is .0006320488309979811. The actual sampled cap/shoulder principal curvatures are2.844428467535535/3.1045132062502785 and the three waist correction peaks are[9.978909254471091e-9,.000010968876881719668,.0000023055590679684745]. The cap second-jet correction is .000023787446447431915. Its sampled shoulder Gram 7.766042638417384e-7 is below1ppm, but this single sampled corrected surface has only .12711156316426056D material witness and a nonzero seam-correction defect. It is not the topic solution.
 

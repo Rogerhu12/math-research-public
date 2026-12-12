@@ -8,18 +8,18 @@ Request162 的第一次运行在原 rules runner 的 argparse 阶段终止。新
 
 因此，本次没有新的六 primitive、cut jet、112 深尾行、射影 panel、cut 候选或 DN 值。不能把这个工程失败写成 R347 的失败、资源耗尽、分母包含零、共振、非线性拒绝或原课题完成。
 
-| 对象 | 实际身份 |
+|对象|实际身份|
 |---|---|
-| Repository | Rogerhu12/math-research-public |
-| Run | 43735722483 |
-| Source commit | d23db7eba55d73bafcb6f2c8d7f82d87f1d85b3c |
-| Workflow | .github/workflows/visible-larger-public-stored-C-projective-head.yml |
-| Run created | 2026-11-15 16:29:10 UTC |
-| Compute job | 132877793292；failure |
-| Report job | 132878305607；success |
-| Dispatch request | public-stored-C-projective-head-request.json |
-| Request bytes / SHA256 | 20703 / 5b002d6fe786c29e96313129690d7510f9e3e572c1a8b43b88fad01e4de0be18 |
-| Actual workflow bytes / SHA256 | 74330 / c9e30f35238e30d307a6253dc1079b9d296bc83d404dcd6c85aa83becc50af08 |
+|Repository|Rogerhu12/math-research-public|
+|Run|43735722483|
+|Source commit|d23db7eba55d73bafcb6f2c8d7f82d87f1d85b3c|
+|Workflow|.github/workflows/visible-larger-public-stored-C-projective-head.yml|
+|Run created|2026-11-15 16:29:10 UTC|
+|Compute job|132877793292；failure|
+|Report job|132878305607；success|
+|Dispatch request|public-stored-C-projective-head-request.json|
+|Request bytes / SHA256|20703 / 5b002d6fe786c29e96313129690d7510f9e3e572c1a8b43b88fad01e4de0be18|
+|Actual workflow bytes / SHA256|74330 / c9e30f35238e30d307a6253dc1079b9d296bc83d404dcd6c85aa83becc50af08|
 
 官方定位：[run](https://github.com/Rogerhu12/math-research-public/actions/runs/43735722483)、[compute](https://github.com/Rogerhu12/math-research-public/actions/runs/43735722483/job/132877793292)、[report](https://github.com/Rogerhu12/math-research-public/actions/runs/43735722483/job/132878305607)。来源文件和配方都以这个实际 source commit 为准；后继修补不能反写为本次已执行。
 
@@ -45,15 +45,15 @@ Request162 的第一次运行在原 rules runner 的 argparse 阶段终止。新
 
 原来源事件列出的 16 个名称/SHA 与本次 request 中的 source_sha256 逐项一致。本地读回只比较这些原文本、字节和摘要；没有运行科学源。关键新旧来源如下：
 
-| 来源 | Bytes | SHA256 |
+|来源|Bytes|SHA256|
 |---|---:|---|
-| geometry_20261115_stored_continuous_E_cover_v3.py | 89307 | f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df |
-| geometry_20261115_stored_continuous_C_far_graph.py | 16333 | fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a |
-| geometry_20261115_stored_C_finite_head_flux.py | 58317 | 4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d |
-| geometry_20261115_stored_C_finite_head_projective.py | 77731 | 5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216 |
-| root_20261115_projective_head_scalar_readout.py | 19995 | befe77fc70e67260b475073adfa749ebce6e727c956703c7cbc79afe8389e9c3 |
-| root_20261115_current_C_native_scalar_readout.py | 29751 | 2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff |
-| root_20261114_current576_rules_runner.py | 32654 | 3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde |
+|geometry_20261115_stored_continuous_E_cover_v3.py|89307|f12f747041783dbb54b16ac2bdb0c3aeeade93e6bc7f276bde9dd81f424df7df|
+|geometry_20261115_stored_continuous_C_far_graph.py|16333|fe66789e7d94ab014662250e90642ab7fda3084b39c00b93836459220b33bb2a|
+|geometry_20261115_stored_C_finite_head_flux.py|58317|4531b5b35093fa9c0010f9fdbd6700dcf4b099c076b5a3d69d20ccafda8af87d|
+|geometry_20261115_stored_C_finite_head_projective.py|77731|5440e2e0457b360120c180a2531e3db899d8534cf6366183fd68d111ede18216|
+|root_20261115_projective_head_scalar_readout.py|19995|befe77fc70e67260b475073adfa749ebce6e727c956703c7cbc79afe8389e9c3|
+|root_20261115_current_C_native_scalar_readout.py|29751|2f2386afab07e5acc9b6ec155f782cb1ba1c8df5a879607effd5985c151784ff|
+|root_20261114_current576_rules_runner.py|32654|3b8b6dd5eb5df373ffa14525f02e1a0376bafc2da91ce564631f771752e2afde|
 
 实际查询文件 original-stored-continuous-E144-queries.json 是 1303 B，SHA256 为 4e59c69fae54045e100180e2d7576b848423a503394ff0b4dd87f6e219b7fd59。它仍要求原 config 的 binary cut 点与 whole natural domain，两者都没有在此次执行中产生科学结果。
 
@@ -79,17 +79,17 @@ Request162 的第一次运行在原 rules runner 的 argparse 阶段终止。新
 
 ## 355.4 真实步骤 success 与科学未启动的区别
 
-| 原步骤 | Actions outcome | 原实际含义 |
+|原步骤|Actions outcome|原实际含义|
 |---|---|---|
-| 10：C cover | failure | rules argparse exit 2；C 未启动 |
-| 11：cut two-jet readout | success | 原 C result 不存在；输出 unavailable 事件 |
-| 12：deep far | failure | 同一 argv 错误；deep 未启动 |
-| 13：projective propagation | success | 缺 C/deep 输入，诚实条件退出；driver 未启动 |
-| 14：C scalar readback | success | 输出完整缺件范围及进程身份 |
-| 15：deep scalar readback | success | 输出完整缺件范围及进程身份 |
-| 16：projective/rules readback | success | 完整读取已存在的工程记录；0 mode/0 ledger |
-| 17：conditional cleanup | success | 已读完现存范围且原进程静止，删除独占临时根 |
-| report job | success | 重复原小摘要与 unavailable 范围；没有科学重算 |
+|10：C cover|failure|rules argparse exit 2；C 未启动|
+|11：cut two-jet readout|success|原 C result 不存在；输出 unavailable 事件|
+|12：deep far|failure|同一 argv 错误；deep 未启动|
+|13：projective propagation|success|缺 C/deep 输入，诚实条件退出；driver 未启动|
+|14：C scalar readback|success|输出完整缺件范围及进程身份|
+|15：deep scalar readback|success|输出完整缺件范围及进程身份|
+|16：projective/rules readback|success|完整读取已存在的工程记录；0 mode/0 ledger|
+|17：conditional cleanup|success|已读完现存范围且原进程静止，删除独占临时根|
+|report job|success|重复原小摘要与 unavailable 范围；没有科学重算|
 
 线性步骤的原事件名是 request162_finite_head_actual_input_unavailable。因此 report 的 linear_step_outcome="success" 不能解释成射影传播成功。原 reader 自身明确 reader_success_is_not_scientific_success=true。
 
@@ -133,13 +133,13 @@ C parent 的原身份为 PID 3240、start_ticks 11576、PGID 2163；far parent �
 
 原已存在的五件工程文档全部读取：
 
-| 文件 | Bytes | SHA256 |
+|文件|Bytes|SHA256|
 |---|---:|---|
-| C-parent-launch.json | 423 | 66e2c8207f9ee0c83dc0f3f03abfab8a3ee95187d0f103493e507a8d3bc32b6a |
-| C-parent-return.json | 420 | bc1c779ce9319ef971f37636745dcc9ef2d0e6fc705e5b68970f29cf0f939c6c |
-| far-parent-launch.json | 425 | 5ad0d386a604a592064d049d40ee11861bee0fa64d5644c105d5f48205f984de |
-| far-parent-return.json | 421 | 93e8396e9cf2a6007dd73f8560321d53c3efd42daec93fe79ef816006ab98df9 |
-| quiescence-before-complete-readback.json | 1271 | bb9c2806b5d60a357aac46d1c06334e52bdfc4d681c2b8a24b04fadedc000662 |
+|C-parent-launch.json|423|66e2c8207f9ee0c83dc0f3f03abfab8a3ee95187d0f103493e507a8d3bc32b6a|
+|C-parent-return.json|420|bc1c779ce9319ef971f37636745dcc9ef2d0e6fc705e5b68970f29cf0f939c6c|
+|far-parent-launch.json|425|5ad0d386a604a592064d049d40ee11861bee0fa64d5644c105d5f48205f984de|
+|far-parent-return.json|421|93e8396e9cf2a6007dd73f8560321d53c3efd42daec93fe79ef816006ab98df9|
+|quiescence-before-complete-readback.json|1271|bb9c2806b5d60a357aac46d1c06334e52bdfc4d681c2b8a24b04fadedc000662|
 
 complete-readback-index.json 为 3060 B，SHA256 d24e31957413315389e1810884980a7aacc2d3a03fc0a2eaaecf7dffe93671fb。它记录完整已读范围、没有原最终结果、0 modes/ledgers，以及八个实际 semantic 输出块的身份。这八个块的原 bytes/SHA 均由此次日志读取逐块核对一致，没有重新求值任何科学对象。
 
@@ -151,10 +151,10 @@ complete-readback-index.json 为 3060 B，SHA256 d24e31957413315389e1810884980a7
 
 两份完整 job log 均由同一读取者各取一次；没有另取二进制 artifact。下列 SHA 针对工具返回的完整 decoded UTF-8 文本原字节，含其实际 BOM/换行，不是远端 zip：
 
-| 原日志 | Bytes | SHA256 |
+|原日志|Bytes|SHA256|
 |---|---:|---|
-| compute 132877793292 | 163741 | 6ab7a689e0da9485967a992e01954e24a1382c28a58944da1f0263ff69e5b862 |
-| report 132878305607 | 31095 | f00763f3c1d16a6b8fd2b75bfa272f9cdeca392f2407cd269e565bb763c82bb1 |
+|compute 132877793292|163741|6ab7a689e0da9485967a992e01954e24a1382c28a58944da1f0263ff69e5b862|
+|report 132878305607|31095|f00763f3c1d16a6b8fd2b75bfa272f9cdeca392f2407cd269e565bb763c82bb1|
 
 原 C 输出 identity 记 1838 B / 90aaf26c77c43eb38708021a12571e768340fda0c2963ceceb1457a995fe5a02；其完整 JSON 文本不含额外 LF。deep 摘要为 1693 B / 91f5060fc428d0ec9c8b6af3a5d593c10f42e61ab8eddceef2bf0040bf55e489。projective 小摘要为 838 B / 77a626829900104e83e298874c0cbf9451078b569021bab374c972ad0143da21。report 中 C/deep/projective 三份原 JSON body 与 compute 对应 body 逐字相同。cut 是明确 unavailable 的独立输出，不伪称某个不存在的 producer 包已读回。
 

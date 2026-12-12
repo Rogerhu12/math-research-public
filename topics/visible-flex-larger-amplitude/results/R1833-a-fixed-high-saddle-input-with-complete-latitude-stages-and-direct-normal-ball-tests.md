@@ -96,18 +96,18 @@ At all nine port checks the value discrepancy stayed below 5.56e-17 and the posi
 
 Both prescribed iteration stages completed. The first performed 45 iterations in 51 evaluations. The second performed 65 iterations in 135 evaluations. Each retained its own independent nine-phase spatial validation.
 
-| Quantity | Reference, five phases | First fine return | Second fine return |
+|Quantity|Reference, five phases|First fine return|Second fine return|
 |---|---|---|---|
-| Angular samples | 65 | 131 | 195 |
-| Transverse rows | 27 | 47 | 63 |
-| Maximum whitened Gram residual | 3.312596 | 7.356604 | 7.999985 |
-| Maximum absolute finite-difference principal curvature | 44.665911 | 8809.575177 | 511666.286931 |
-| Sampled initial diameter | 9.524974 | 9.815444 | 9.894114 |
-| Sampled initial enclosing radius | 4.935296 | 4.974376 | 4.992240 |
-| Minimum signed support | .352183 | -2.750360 | -7.824251 |
-| Minimum sampled area density | .313596 | .175539 | .232230 |
-| Minimum sampled inverse-clock derivative | .200377 | .114997 | .126656 |
-| Largest complete sampled radius-.997 ball intrusion | .982710 | .968784 | .985955 |
+|Angular samples|65|131|195|
+|Transverse rows|27|47|63|
+|Maximum whitened Gram residual|3.312596|7.356604|7.999985|
+|Maximum absolute finite-difference principal curvature|44.665911|8809.575177|511666.286931|
+|Sampled initial diameter|9.524974|9.815444|9.894114|
+|Sampled initial enclosing radius|4.935296|4.974376|4.992240|
+|Minimum signed support|.352183|-2.750360|-7.824251|
+|Minimum sampled area density|.313596|.175539|.232230|
+|Minimum sampled inverse-clock derivative|.200377|.114997|.126656|
+|Largest complete sampled radius-.997 ball intrusion|.982710|.968784|.985955|
 
 The final three relative material-row maxima are 9663407.112670, 1456816.868678 and 258394.663833. The final boundary-row maxima remain below 1.03e-15. This distinction is decisive. Both hard interfaces remain registered while the free common metric fails by large margins.
 
@@ -123,14 +123,14 @@ The successful native trigger is 509802a12ff12533b6c9fcd1a489fe26ca806ea3, run 4
 
 Artifact 16499749351, spatial-high-latitude-104, has 118,840 bytes. Its ZIP SHA256 is 891c7743ee5fb809b04b91f89ac3739d4a0fd4ce8c68323b57463dabaaa91004. An independent native artifact read in run 48746434838, job 149851107828, confirmed both iteration counts and the saved file identities.
 
-| File | Bytes | SHA256 |
+|File|Bytes|SHA256|
 |---|---|---|
-| high_budget_ledger.json | 884 | 05faeefaf1e75862efb32a4acf9edd1acb9b29af2bb3f0b4d575bf152f406cf6 |
-| high_reference_seed.npz | 6667 | de1b4e7a65c03a126542a48fac7039b3cd7baacc30545c1faa83e1250af129fe |
-| high_latest_0.npz | 7310 | 4e7f025f5b8dc6d0f525d6984605304ead4363ca139a1a14edb36251bb1813bc |
-| high_latest_1.npz | 7383 | 376302920f1d3e333a75084060cc0ab03417efdcad2fd13f8ba2cc7cf48b61c6 |
-| high_latitude_states.npz | 13219 | 1c5f799a4894c8fc4aa85b87ac272f24ede5aac2b25718918201fe96dd528b85 |
-| high_latitude_results.json | 35334 | b1ed09807543a4dfb8b86387c64f79f35a4a347bd2c6df467db24777e36c5393 |
+|high_budget_ledger.json|884|05faeefaf1e75862efb32a4acf9edd1acb9b29af2bb3f0b4d575bf152f406cf6|
+|high_reference_seed.npz|6667|de1b4e7a65c03a126542a48fac7039b3cd7baacc30545c1faa83e1250af129fe|
+|high_latest_0.npz|7310|4e7f025f5b8dc6d0f525d6984605304ead4363ca139a1a14edb36251bb1813bc|
+|high_latest_1.npz|7383|376302920f1d3e333a75084060cc0ab03417efdcad2fd13f8ba2cc7cf48b61c6|
+|high_latitude_states.npz|13219|1c5f799a4894c8fc4aa85b87ac272f24ede5aac2b25718918201fe96dd528b85|
+|high_latitude_results.json|35334|b1ed09807543a4dfb8b86387c64f79f35a4a347bd2c6df467db24777e36c5393|
 
 The first high launcher at run 48741421227 stopped at C++ compilation because the embedded source reader contained its enclosing raw-literal delimiter. The repaired launcher changed the outer delimiter. The Python sources and both registered budgets were unchanged. The original low-height run 48728672811, artifact 16493007504, remains an unexecuted low-height optimization following its failed preflight. The two high-input stages are the actual execution of those carried iteration budgets.
 

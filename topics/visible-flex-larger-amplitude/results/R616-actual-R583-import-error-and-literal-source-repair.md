@@ -16,31 +16,31 @@
 
 ## 616.2 新诊断的实际身份和完整回读
 
-| 项目 | 实际值 |
+|项目|实际值|
 |---|---|
-| 仓库 | Rogerhu12/math-research-public |
-| 诊断run | 43921640781 |
-| 诊断head | ce45c6d5182e0aeefd4eb28ec6ab96d1dafa2e6b |
-| job | 133490187970，completed/success |
-| workflow | .github/workflows/visible-flex-actual252-source-causal-diagnosis.yml |
-| workflow完整字节/SHA256 | 9170 / b640d125cf3526ad2f6b5cb1120fa1faec1a4e3ed9d984e85944ea695f06c611 |
-| 实际Python | 3.12.14，原请求指定版本 |
-| 原源码prepare实际退出 | 2 |
-| 诊断自身error | null |
-| 完整诊断正文 | 17868 / 847960a37deed0f0d021bef098aa1b10cecbd0ea7b5b615a41b49ec80eb16889 |
-| 行政job完整log | 51460 / ab7811e201f49d27d5986898e28c3f430396f0bddc6b5bb3a4395320d06c2a30 |
+|仓库|Rogerhu12/math-research-public|
+|诊断run|43921640781|
+|诊断head|ce45c6d5182e0aeefd4eb28ec6ab96d1dafa2e6b|
+|job|133490187970，completed/success|
+|workflow|.github/workflows/visible-flex-actual252-source-causal-diagnosis.yml|
+|workflow完整字节/SHA256|9170 / b640d125cf3526ad2f6b5cb1120fa1faec1a4e3ed9d984e85944ea695f06c611|
+|实际Python|3.12.14，原请求指定版本|
+|原源码prepare实际退出|2|
+|诊断自身error|null|
+|完整诊断正文|17868 / 847960a37deed0f0d021bef098aa1b10cecbd0ea7b5b615a41b49ec80eb16889|
+|行政job完整log|51460 / ab7811e201f49d27d5986898e28c3f430396f0bddc6b5bb3a4395320d06c2a30|
 
 [实际诊断run](https://github.com/Rogerhu12/math-research-public/actions/runs/43921640781)的source workflow保在该固定行政head。它只做部分稀疏checkout和本课题来源准备，没有写main或派发科学。根与课题README在诊断中按已读21bd547f56590b7f2dd279d0297efb289a9b2783、bff8aea253a9e6a7a4fac28d810ac454c5499fec逐字身份核过。
 
 根端只在终态读取一次这个小于100KB的行政log，并取得完整17868字节正文；没有再取原252两log。正文中的unreturned_files为空；两个缺失文件明确列在absent_files，不以“不存在”补成空JSON或成功。
 
-| 实际完整取得的独立文件 | 字节数 | SHA256 |
+|实际完整取得的独立文件|字节数|SHA256|
 |---|---:|---|
-| 外层prepare stdout | 1050 | 3aea7e4586b8223778a9c336a638760278e205c05e8ab992ffe3e5ae3a487807 |
-| 外层prepare stderr | 0 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
-| 当前source-views.json | 9038 | 1a2b5772c099ffd021bdff10e456e4a170424a52a4744f033e06b3323c90dc23 |
-| 原R583-prepare.stdout.log | 2006 | 6cac2f457b5699d892e966916a335b9514a38067672e714f5aaf4a4ed682870b |
-| 原R583-prepare.stderr.log | 0 | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 |
+|外层prepare stdout|1050|3aea7e4586b8223778a9c336a638760278e205c05e8ab992ffe3e5ae3a487807|
+|外层prepare stderr|0|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855|
+|当前source-views.json|9038|1a2b5772c099ffd021bdff10e456e4a170424a52a4744f033e06b3323c90dc23|
+|原R583-prepare.stdout.log|2006|6cac2f457b5699d892e966916a335b9514a38067672e714f5aaf4a4ed682870b|
+|原R583-prepare.stderr.log|0|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855|
 
 这些实际原文本只作为本次读取证据，没有上传Git blob、main、Release或artifact。本文和配套literal plan是作者结论与源码描述，不是原输出归档。
 
@@ -87,10 +87,10 @@ require(Path(name).name == name and name not in (".", "..),
 
 ## 616.6 两份新源码及完整字面来源
 
-| 角色 | 新文件 | 字节数 | SHA256 |
+|角色|新文件|字节数|SHA256|
 |---|---|---:|---|
-| 修复adapter | computations/root_20261116_loop_rounding_observation_source_literal.py | 22649 | 8067ed32b24b98e5aeedeac8390d4c0356eef3a0676423fc14384a91c4533d4d |
-| 当前bridge | computations/root_20261116_R583_literal_source_bridge_and_complete_ancestry.py | 25399 | 8c2d2cec95964170651d2db9ae435fbc21b4579976646203329245c9a3530cea |
+|修复adapter|computations/root_20261116_loop_rounding_observation_source_literal.py|22649|8067ed32b24b98e5aeedeac8390d4c0356eef3a0676423fc14384a91c4533d4d|
+|当前bridge|computations/root_20261116_R583_literal_source_bridge_and_complete_ancestry.py|25399|8c2d2cec95964170651d2db9ae435fbc21b4579976646203329245c9a3530cea|
 
 完整原文身份、每个old/new/count、输出全文身份和明确逆保在[字面来源plan](../notes/r616-R583-literal-repair-complete-source-plan.json)。原固定来源head为af8930100294bcf4d52430343e1e33932e2565f0；它同时含实际旧R583与R604完整文件。plan不是替换原六份runtime plan的新数学输入，而是作者源码的可复现文字构造。
 
@@ -117,21 +117,21 @@ require(Path(name).name == name and name not in (".", "..),
 
 修复adapter的PLAN_SHA仍是原完整R583计划24218字节、SHA256 9e1ac431926c76e0e77858695e2d1772e07eb58dcaba1211f2c9eca7328af0f1。六个实参按原次序：
 
-| 次序 | 原完整plan路径（topic相对） |
+|次序|原完整plan路径（topic相对）|
 |---:|---|
-| 1 | notes/R583-loop-rounding-observation-complete-source-plan.json |
-| 2 | notes/R572-exact-root-synthesis-products-complete-source-plan.json |
-| 3 | notes/R564-exact-lifted-factor-product-complete-source-plan.json |
-| 4 | notes/R561-normal-dyadic-average-complete-source-plan.json |
-| 5 | notes/R550-accepted-root-evaluation-complete-source-plan.json |
-| 6 | notes/R535-native-root-finite-words-complete-source-plan.json |
+|1|notes/R583-loop-rounding-observation-complete-source-plan.json|
+|2|notes/R572-exact-root-synthesis-products-complete-source-plan.json|
+|3|notes/R564-exact-lifted-factor-product-complete-source-plan.json|
+|4|notes/R561-normal-dyadic-average-complete-source-plan.json|
+|5|notes/R550-accepted-root-evaluation-complete-source-plan.json|
+|6|notes/R535-native-root-finite-words-complete-source-plan.json|
 
 所有plan继续由实际原producer按完整bytes/SHA读取。原header为4657字节、SHA256 0bc58ed32c05efc5bd2833ef0f0faf61b1093db2676f7bc993198318b4acef9c。预期两份C++输出仍为：
 
-| 角色 | 原basename | 字节数 | SHA256 |
+|角色|原basename|字节数|SHA256|
 |---|---|---:|---|
-| primal | root_20261116_loop_rounding_observation_primal128.cpp | 28149 | dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76 |
-| trace | root_20261116_loop_rounding_observation_trace128.cpp | 36388 | 37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0 |
+|primal|root_20261116_loop_rounding_observation_primal128.cpp|28149|dc8a2394379d6d8ca4187aff2979b5a31b17d07af39e5b566224bab26eeebe76|
+|trace|root_20261116_loop_rounding_observation_trace128.cpp|36388|37e54b0483727dc1c579474239764b1c2beca0af7f0dd64a04911ef5cdd0e4c0|
 
 本次没有改原四个完整内循环的mode观察、原product资格与fallback、完整累加次序、任何RootStats、原源kernel/formula。R583原数值条件证明仍带“实际thread mode在该loop内保持”等明确前提；修复Python引号不支付这个前提、不消除非有限后备、不提供提速或owner接受证据。
 

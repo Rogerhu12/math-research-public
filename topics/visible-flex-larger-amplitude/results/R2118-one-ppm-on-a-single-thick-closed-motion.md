@@ -34,10 +34,10 @@ On the first quadrant use $q=2\arctan u$, with twelve equal subintervals of $[0,
 
 | Section | Roots | Leaves | Depth | Lower determinant of $L$ | Lower multiplied Schur determinant | Support surplus above | Unresolved |
 |---|---|---|---|---|---|---|---|
-| 0 | 5184 | 5372 | 4 | .04241 | .00000125 | .1323 | 0 |
-| 1 | 5184 | 5337 | 3 | .04238 | .00000230 | .1323 | 0 |
-| 2 | 5184 | 5333 | 3 | .04238 | .00000177 | .1323 | 0 |
-| 3 | 5184 | 5368 | 6 | .04240 | .00000236 | .1323 | 0 |
+|0|5184|5372|4|.04241|.00000125|.1323|0|
+|1|5184|5337|3|.04238|.00000230|.1323|0|
+|2|5184|5333|3|.04238|.00000177|.1323|0|
+|3|5184|5368|6|.04240|.00000236|.1323|0|
 
 Squared tilt is below .115 and squared initial radius below 2.73130. For the radius conclusion it already suffices that the slightly weaker threshold in the test passed. R2034 bounds both absolute principal curvatures by $k$ and gives positive weighted support for every signed offset with $|s|\le\rho$. Since $\rho k<1$, each offset is immersed. Projection along the flow of $W$ to the unit sphere is a local diffeomorphism and hence a one-sheeted covering. At fixed projected point the flow coordinate increases with the offset, by the positive normal component of the flow velocity. Thus offsets are mutually disjoint embeddings and any point of distance less than $\rho$ has a unique nearest point.
 
@@ -73,14 +73,14 @@ Require both diagonals positive and determinant greater than $10^{-19}$. If need
 
 Sections take both charts by radial cell index modulo six. Counts include all three time intervals. The last column counts unresolved cell-interval pairs. No early exits occurred.
 
-| Section | Cell-interval pairs | Time tree visits including parents | Max depth | Upper trace | Unresolved |
+|Section|Cell-interval pairs|Time tree visits including parents|Max depth|Upper trace|Unresolved|
 |---|---|---|---|---|---|
-| 0 | 291 | 3761549 | 1 | 8.9890 | 0 |
-| 1 | 291 | 3773247 | 1 | 9.4560 | 0 |
-| 2 | 288 | 3726946 | 1 | 7.6130 | 0 |
-| 3 | 288 | 3727396 | 1 | 7.8917 | 0 |
-| 4 | 285 | 3694545 | 1 | 8.2108 | 0 |
-| 5 | 285 | 3694319 | 1 | 8.5752 | 0 |
+|0|291|3761549|1|8.9890|0|
+|1|291|3773247|1|9.4560|0|
+|2|288|3726946|1|7.6130|0|
+|3|288|3727396|1|7.8917|0|
+|4|285|3694545|1|8.2108|0|
+|5|285|3694319|1|8.5752|0|
 
 Here are the rounding bounds. The rational radial coefficients for each derivative component have absolute sum below 18.001 by the check on the converted values. The angular sine and cosine evaluations are checked with Arb at 128 bits to within $10^{-15}$. With 60 steps per path for the 26 terms the coordinate error is below $2\cdot10^{-13}$. Computed magnitudes are below 12, giving dot product error below $2\cdot10^{-11}$. Binomials are exact by the integer recurrence through order 50, whose intermediate integer products are below $6.4\cdot10^{15}$. Each normalization sum has at most 26 positive terms, and the control has at most $26\cdot8$ ordered terms. Including both weight ratios and the final accumulation, a factor of $350u_0/(1-350u_0)$ on the sum of absolute weighted products, below 433, gives total Gram entry error below $6\cdot10^{-11}$. Hence $T$ is an upper trace bound. The relative error of $W_k$ is below $50u_0$.
 

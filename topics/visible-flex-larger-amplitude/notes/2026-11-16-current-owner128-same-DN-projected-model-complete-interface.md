@@ -8,12 +8,12 @@
 
 仓库为 Rogerhu12/math-research-public。下面路径均相对于 topics/visible-flex-larger-amplitude。源码生成器及两份 literal plan 是执行来源；证明和本接口是责任说明。临时 publication-files.json 与完整 diff 仅用于交接，未把展开的13件源码重复刊入 Git。
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| computations/root_20261116_live128_projected_model_source_views.py | 18862 | 990c14b8a11ee2443d880fdbf9aa819640ebe9dd2bd2a64217fb92bd1eed5eee |
-| notes/r534-live128-projected-model-core-source-plan.json | 72022 | 826aabbd34c2282bdaa4b8298a79bb92b90dc8758134b309f665d863301a4648 |
-| notes/r534-live128-projected-model-complete-source-plan.json | 83541 | def126fd8ae7159fd1a4709aea0e33fe1a50222556329dbb68cea8188cd7a9a7 |
-| results/R534-current-owner128-same-DN-complete64-model-and-original-gates.md | 21178 | 0385911c6a6ced17bdf23ff45d6ebe90f23e033e6cdf38640c03b244928a2760 |
+|computations/root_20261116_live128_projected_model_source_views.py|18862|990c14b8a11ee2443d880fdbf9aa819640ebe9dd2bd2a64217fb92bd1eed5eee|
+|notes/r534-live128-projected-model-core-source-plan.json|72022|826aabbd34c2282bdaa4b8298a79bb92b90dc8758134b309f665d863301a4648|
+|notes/r534-live128-projected-model-complete-source-plan.json|83541|def126fd8ae7159fd1a4709aea0e33fe1a50222556329dbb68cea8188cd7a9a7|
+|results/R534-current-owner128-same-DN-complete64-model-and-original-gates.md|21178|0385911c6a6ced17bdf23ff45d6ebe90f23e033e6cdf38640c03b244928a2760|
 
 本接口自身完整身份由同次最终 manifest 记录，不在正文中循环嵌入自身 SHA。
 
@@ -29,10 +29,10 @@ core plan 含 boundary/owner/components/assembly/current_call 五个角色。com
 
 本节新增两件 R532 原字库：
 
-| 文件 | bytes | SHA256 |
+|文件|bytes|SHA256|
 |---|---:|---|
-| geometry_20261116_live128_projected_stage_binding.py | 25000 | fab3790936e6516bd39f445a2fc8384196cb1479405a10588f9007d821751cbf |
-| geometry_20261116_live128_same_dn_projected_stages.mjs | 32316 | 2279a605df5ee41c5400c658018722fd52e6add40ee35ff38dbca1a31b2bb76a |
+|geometry_20261116_live128_projected_stage_binding.py|25000|fab3790936e6516bd39f445a2fc8384196cb1479405a10588f9007d821751cbf|
+|geometry_20261116_live128_same_dn_projected_stages.mjs|32316|2279a605df5ee41c5400c658018722fd52e6add40ee35ff38dbca1a31b2bb76a|
 
 它们已随 R532 正式发布于 5c851c142b2eed951c3469caefb3e494e0d20ec7。其依赖 exact_20261116_binary128_live_response_projection.py / b2336bcf56ba294efd1ba19e02b5d9acaedebb6eb669489fa1d869be7259626e 保原字节。
 
@@ -42,21 +42,21 @@ core plan 含 boundary/owner/components/assembly/current_call 五个角色。com
 
 下面全部位于真实 computations，作为 plan 的输出存在；它们的最终字节已按文本替换形成。当前没有本地导入、AST、编译、fixture 或科学试跑。
 
-| 角色 | 新 basename | bytes | 完整 SHA256 |
+|角色|新 basename|bytes|完整 SHA256|
 |---|---|---:|---|
-| boundary | geometry_20261116_live128_projected_model_boundary128.cpp | 12844 | 0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9 |
-| owner | geometry_20261116_live128_projected_model_same_call_owner.py | 22514 | 9b4f8281eb1e713ffea90a7f858dbb1c445b648b1cba1e13f9e8b876f23138d0 |
-| components | geometry_20261116_live128_projected_model_final_components.py | 38561 | c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e |
-| assembly | geometry_20261116_live128_projected_model_response_assembly.py | 33269 | 863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a |
-| system | exact_20261116_live128_projected_model_current576_system.py | 29007 | 9e3d86e0d37a6097c8d8fb37c6242a2c02be088562c8d0aa62acb40bdcb61355 |
-| qr | exact_20261116_live128_projected_model_current576_chain_qr.py | 21846 | 2f11cfe808ac30228328680ef830d000c6f0d2e0ecc2c4f19415e94bdc69c405 |
-| pipeline | geometry_20261116_live128_projected_model_call_pipeline.py | 43162 | 2a62b302cdcab4d68b27a4fbdc430269e00cc6735c22e562d74177aaee5e0962 |
-| call | geometry_20261116_live128_projected_model_current_call.mjs | 45370 | 9c177171efb859cfc6fe617370ac838fa387bcfc9b042bd66fcc4db071159689 |
-| worker | geometry_20261116_live128_projected_model_worker.mjs | 8306 | 47da77fb4639b4c97bbe96f85500eff36f94270acc90b51aca195d33ab7dbe58 |
-| client | geometry_20261116_live128_projected_model_tail_client.py | 33640 | 5c17157a392d7e713e2817697b73aa15b803182efe8df10936e910711f68d5af |
-| fulldn | geometry_20261116_live128_projected_model_original_full_dn.py | 38909 | 46329929f49011ba1aec4af7a4c03e67ce6a11faa46d9c040df4f5f12d76db92 |
-| runner | geometry_20261116_live128_projected_model_owned_run.py | 39295 | 10880b3313c289484d4d96413af8a5b5dd561170752e87caba7081094b6b3c6c |
-| reader | root_20261116_live128_projected_model_necessary.py | 49013 | 57f88e68f607f2f22f746840b4b53d42c87ef46cd219efa42ab5a050f0f0d8ab |
+|boundary|geometry_20261116_live128_projected_model_boundary128.cpp|12844|0364ea5cc8173f40dbe7a375fbca798987dcd75b4f67b90470c638352ae8ecb9|
+|owner|geometry_20261116_live128_projected_model_same_call_owner.py|22514|9b4f8281eb1e713ffea90a7f858dbb1c445b648b1cba1e13f9e8b876f23138d0|
+|components|geometry_20261116_live128_projected_model_final_components.py|38561|c4b3a5eb05fc4d4ae6767c2c08f75ea38a5a5538366fcd3264ff59cec17bb04e|
+|assembly|geometry_20261116_live128_projected_model_response_assembly.py|33269|863790de6c0c2020d79150ac99134b2a8ee74592cc42669127ca7df296a0f21a|
+|system|exact_20261116_live128_projected_model_current576_system.py|29007|9e3d86e0d37a6097c8d8fb37c6242a2c02be088562c8d0aa62acb40bdcb61355|
+|qr|exact_20261116_live128_projected_model_current576_chain_qr.py|21846|2f11cfe808ac30228328680ef830d000c6f0d2e0ecc2c4f19415e94bdc69c405|
+|pipeline|geometry_20261116_live128_projected_model_call_pipeline.py|43162|2a62b302cdcab4d68b27a4fbdc430269e00cc6735c22e562d74177aaee5e0962|
+|call|geometry_20261116_live128_projected_model_current_call.mjs|45370|9c177171efb859cfc6fe617370ac838fa387bcfc9b042bd66fcc4db071159689|
+|worker|geometry_20261116_live128_projected_model_worker.mjs|8306|47da77fb4639b4c97bbe96f85500eff36f94270acc90b51aca195d33ab7dbe58|
+|client|geometry_20261116_live128_projected_model_tail_client.py|33640|5c17157a392d7e713e2817697b73aa15b803182efe8df10936e910711f68d5af|
+|fulldn|geometry_20261116_live128_projected_model_original_full_dn.py|38909|46329929f49011ba1aec4af7a4c03e67ce6a11faa46d9c040df4f5f12d76db92|
+|runner|geometry_20261116_live128_projected_model_owned_run.py|39295|10880b3313c289484d4d96413af8a5b5dd561170752e87caba7081094b6b3c6c|
+|reader|root_20261116_live128_projected_model_necessary.py|49013|57f88e68f607f2f22f746840b4b53d42c87ef46cd219efa42ab5a050f0f0d8ab|
 
 所有当前 caller 的实际 name/pin 在生成计划中级联。旧源继续保留为祖先，不能用来源清单中仍有旧名来推断旧 caller 仍被调用。当前 physical boundary 只有来源/schema/标记变化，原 c218 数值主体保留；原 R515 物理缓存组件仍用于 endpoint/audit。
 
@@ -88,22 +88,22 @@ readback 输出 RUNNER_TEMP/request229-source-preparation-necessary.json；frame
 
 ## 5. 新 schema 与真实进程角色
 
-| 角色 | schema/namespace |
+|角色|schema/namespace|
 |---|---|
-| owner | R534-current-H-owner128-before-projected-model-v1 |
-| components | R534-current-H-owner-projected64-model-components-v1 |
-| stage | R534-current-owner-projected64-exact-lifted-stage-model-v1 |
-| boundary | R534-current-owner-projected64-model-boundary128-v1 |
-| assembly | R534-current-H-live128-projected-model-response-assembly-v1 |
-| pipeline | R534-current-H-live128-projected-model-call-pipeline-v1 |
-| pipeline_input | R534-current-H-live128-projected-model-call-pipeline-input-v1 |
-| policy | R534-current-H-live128-projected-model-client-policy-v1 |
-| runner | R534-live128-projected-model-original-full112-owned-procedure-v1 |
-| reader | R534-live128-projected-model-original-full112-necessary-v1 |
-| request | public-live128-projected-model-original-full112-FD-fullDN-request-v1 |
-| fulldn | R534-live128-projected-model-actual63-H-original-FD-and-complete-fullDN-v1 |
-| namespace | visible-live128-projected-model229 |
-| window | R534-current-owner-projected-model-stage-clock-v1 |
+|owner|R534-current-H-owner128-before-projected-model-v1|
+|components|R534-current-H-owner-projected64-model-components-v1|
+|stage|R534-current-owner-projected64-exact-lifted-stage-model-v1|
+|boundary|R534-current-owner-projected64-model-boundary128-v1|
+|assembly|R534-current-H-live128-projected-model-response-assembly-v1|
+|pipeline|R534-current-H-live128-projected-model-call-pipeline-v1|
+|pipeline_input|R534-current-H-live128-projected-model-call-pipeline-input-v1|
+|policy|R534-current-H-live128-projected-model-client-policy-v1|
+|runner|R534-live128-projected-model-original-full112-owned-procedure-v1|
+|reader|R534-live128-projected-model-original-full112-necessary-v1|
+|request|public-live128-projected-model-original-full112-FD-fullDN-request-v1|
+|fulldn|R534-live128-projected-model-actual63-H-original-FD-and-complete-fullDN-v1|
+|namespace|visible-live128-projected-model229|
+|window|R534-current-owner-projected-model-stage-clock-v1|
 
 worker 的真实 ready 标记为：
 
@@ -146,14 +146,14 @@ worker 的真实 ready 标记为：
 
 本组合继承以下真实输入身份，均从原固定 commit 8bd267107cc8710d371f3b62c02986655ac965b0 按原 bytes/SHA 恢复。表中是 runtime 文件名，不将新名字误标为原 Git path；原完整 path/blob 在冻结225请求的 original_inputs 中保留。
 
-| 角色 | runtime basename | stored bytes | SHA256 |
+|角色|runtime basename|stored bytes|SHA256|
 |---|---|---:|---|
-| accepted | historical-accepted-prefix.json.gz | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| warm | actual63-warm-001.json.gz | 4799943 | 6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a |
-| warm_status | actual63-driver-status.json.gz | 231286 | 6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005 |
-| tail_config | original112-tail-config.json | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
-| frozen_ledger_ready | frozen-ledger-ready.json | 109004 | 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6 |
-| frozen_stored_ready | frozen-stored-ready.json | 29774 | c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d |
+|accepted|historical-accepted-prefix.json.gz|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|warm|actual63-warm-001.json.gz|4799943|6934054f06c42ab20bc0401133d91bffe9cf90ca4b8f42c14524091d15f82b0a|
+|warm_status|actual63-driver-status.json.gz|231286|6443fce5e818ff20fd36075f6038ee60630d0b77e8ed2304d41e4d072ea6a005|
+|tail_config|original112-tail-config.json|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
+|frozen_ledger_ready|frozen-ledger-ready.json|109004|563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6|
+|frozen_stored_ready|frozen-stored-ready.json|29774|c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d|
 
 actual63 原run为43646179305/source db6d728f30ee2d0c9ea62c96c622d8d85d2354b2。解压 status 必须仍是1810333 bytes / 8785231faf9785c29dffc37bf4415d235d4dbb78d249a06f7cdbe658aef76f46，原 JSON bytes 不重新序列化。原完整 port 从 warm 中的 /complete_scalar_profile/complete_original_port 真读取后写成一个明确的新 transport 文件，不冒历史 port-file SHA。
 
@@ -199,16 +199,16 @@ prepare 真恢复原输入及原来源，写 ownership.json/preparation.json，�
 
 一个当前 worker session 仍由新 TailClient 和原真实 DN 创建。其 createLive128Session(dn,zero,cfg,live,splitIntegrationInterval) 使用原 loaded engine，不另造一个仅有相同配置名称的 DN。
 
-| 实际阶段 | 调用者与主要真实文件 | 语义 |
+|实际阶段|调用者与主要真实文件|语义|
 |---|---|---|
-| current snapshot / factor | call、system、QR，snapshot/result 与原全部数组 | 原当前 H 和实际初猜，所有576/224，非历史完成响应 |
-| literal/physical packet | 原61e2/824b exporter，call/literal-packet、physical-packet | 原 packet 数值与实际函数/配置来源 |
-| owner | pipeline mode owner，新 owner --input/--input-sha256 | 原128 solve/replay，真实 deferred handoff |
-| projection | pipeline mode project-state，R532 bind_and_project | 完整577×224一次RN64 |
-| stages | 同 Node 调 R532 produce | 原dn全部576个真实226×224局部模型 |
-| lift | pipeline mode lift-model，新组件 stages | 有限64字准确嵌入128完整格式 |
-| post | pipeline mode post-response，新组件 boundary/endpoint/audit | 原完整数值后处理，模型来源独立命名 |
-| response | 新 assembly，再原 client/fullDN | 原128权威值、完整338响应和原所有接受条件 |
+|current snapshot / factor|call、system、QR，snapshot/result 与原全部数组|原当前 H 和实际初猜，所有576/224，非历史完成响应|
+|literal/physical packet|原61e2/824b exporter，call/literal-packet、physical-packet|原 packet 数值与实际函数/配置来源|
+|owner|pipeline mode owner，新 owner --input/--input-sha256|原128 solve/replay，真实 deferred handoff|
+|projection|pipeline mode project-state，R532 bind_and_project|完整577×224一次RN64|
+|stages|同 Node 调 R532 produce|原dn全部576个真实226×224局部模型|
+|lift|pipeline mode lift-model，新组件 stages|有限64字准确嵌入128完整格式|
+|post|pipeline mode post-response，新组件 boundary/endpoint/audit|原完整数值后处理，模型来源独立命名|
+|response|新 assembly，再原 client/fullDN|原128权威值、完整338响应和原所有接受条件|
 
 pipeline 的命令行统一是 --input 实际JSON --input-sha256 实际SHA。INPUT_SCHEMA 为 R534-current-H-live128-projected-model-call-pipeline-input-v1；允许的 mode 恰为 clock、factor、owner、project-state、model-clock、guard、lift-model、post-response。每次真实 invocation 名独立，结果文件为 pipeline-<invocation>-result.json；错误、部分和真实 returncode 都保。
 
@@ -263,21 +263,21 @@ sourceReceipts 改成这五个真副本的 relative basename和bytes/SHA。824b�
 
 沿原完整合同：
 
-| 项目 | 原实际限制/意义 |
+|项目|原实际限制/意义|
 |---|---|
-| job timeout | 350分钟 |
-| science total | 320分钟，19200秒，原钟唯一 |
-| 全体readback/cleanup reserve | 120秒 |
-| factor cap | 19200秒，仍裁原剩余 |
-| owner cap | 6000秒 |
-| independent fresh replay reserve | 1200秒 |
-| stage model cap | 8000秒，由投影、flow、lift共同消费 |
-| boundary / endpoint cap | 各600秒 |
-| audit cap | 1800秒，实际请求才保留 |
-| 原component线程 | 4 |
-| 启动free空间 | 68719476736 bytes |
-| 运行free空间资源停 | 2147483648 bytes |
-| 原最大uncached协议call | 18，完整outer真实决定 |
+|job timeout|350分钟|
+|science total|320分钟，19200秒，原钟唯一|
+|全体readback/cleanup reserve|120秒|
+|factor cap|19200秒，仍裁原剩余|
+|owner cap|6000秒|
+|independent fresh replay reserve|1200秒|
+|stage model cap|8000秒，由投影、flow、lift共同消费|
+|boundary / endpoint cap|各600秒|
+|audit cap|1800秒，实际请求才保留|
+|原component线程|4|
+|启动free空间|68719476736 bytes|
+|运行free空间资源停|2147483648 bytes|
+|原最大uncached协议call|18，完整outer真实决定|
 
 模型窗口实际记录 requested_stage_science_seconds_cap、actual_science_seconds_cap、science_deadline_monotonic_ns、phase_deadline_monotonic_ns、原预留和所有输入receipt。原stage overhead与原audit345附加费用用于从原剩余时间裁实际窗口，不能将这些费用当额外8000。guard监控的是原裁定hard边界，并以实际进程身份执行关闭；段间/投影前后同时检查science边界。
 
@@ -320,9 +320,9 @@ source-preparation metadata目录与科学namespace分开，generator不负责�
 
 临时交接给出五件public目标的完整bytes/SHA/blob，以及13个展开view身份。两份完整源码差异均只用于全文来源审阅，不重复刊expanded源码：
 
-| 临时diff | bytes | SHA256 | 范围 |
+|临时diff|bytes|SHA256|范围|
 |---|---:|---|---|
-| core source diff | 76698 | c80abadcf0c7d4e2a28e8827fb7f23f9d4ff02c6b18589a2ae06b24212544ed3 | 五个core角色 |
-| callers source diff | 92095 | 58007f80abc045a9bbc2659591209079480c9ae87a0f206250b5b3b51c757286 | 八个完整caller/reader角色 |
+|core source diff|76698|c80abadcf0c7d4e2a28e8827fb7f23f9d4ff02c6b18589a2ae06b24212544ed3|五个core角色|
+|callers source diff|92095|58007f80abc045a9bbc2659591209079480c9ae87a0f206250b5b3b51c757286|八个完整caller/reader角色|
 
 这两份diff对应最终990c/826a/def1及本表全部13SHA；若未来有实际bug修订，必须单独记录delta并级联真实身份，不能在运行时悄改源码全局仍冒本版本。

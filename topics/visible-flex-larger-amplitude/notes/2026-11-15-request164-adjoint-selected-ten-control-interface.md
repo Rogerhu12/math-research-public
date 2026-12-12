@@ -27,12 +27,12 @@
 
 原四输入从公开历史 commit 8bd267107cc8710d371f3b62c02986655ac965b0 逐 size/SHA 恢复到 RUNNER_TEMP：
 
-| 输入 | 原字节数 | SHA256 |
-| --- | ---: | --- |
-| accepted | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| prepared | 4220043 | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| tail_anchor | 6815 | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| tail_config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+|输入|原字节数|SHA256|
+|---|---:|---|
+|accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|prepared|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
+|tail_anchor|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+|tail_config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
 
 输入相对路径完整保留于 request.inputs；恢复不把数据重新提交 main。另按原 exact_20261114_public_resume.prepare_public_source 恢复 original78 源到独占临时 cache。所有 source pins 在执行前逐字核对。
 
@@ -157,14 +157,14 @@ runtime 沿原 Python 3.12.14、numpy 2.3.5、scipy 1.17.0、python-flint 0.9.0�
 
 资源和数学预算分列：
 
-| 层 | 明确限制与责任 |
-| --- | --- |
-| producer | status 建立后的 2400 s deadline；逐候选、真实 trial、helper cells 检查；原信号 handler 写 partial |
-| whole child | 从启动含 imports/setup 起 2400 s；为长 FD block 提供明确外部 wall boundary |
-| termination | SIGTERM 后 90 s 原 checkpoint 宽限，仍未退出才 kill |
-| reader | 300 s metadata-only；另 30 s 退出宽限 |
-| Actions science step | 50 min |
-| compute job | 65 min；独立 report job 10 min |
+|层|明确限制与责任|
+|---|---|
+|producer|status 建立后的 2400 s deadline；逐候选、真实 trial、helper cells 检查；原信号 handler 写 partial|
+|whole child|从启动含 imports/setup 起 2400 s；为长 FD block 提供明确外部 wall boundary|
+|termination|SIGTERM 后 90 s 原 checkpoint 宽限，仍未退出才 kill|
+|reader|300 s metadata-only；另 30 s 退出宽限|
+|Actions science step|50 min|
+|compute job|65 min；独立 report job 10 min|
 
 whole-child 时间包括前置 source/输入绑定，故可能早于 producer 自身 checkpoint clock；两者都明示在 request.resource_contract。没有把等待当成 Armijo 拒绝，也不把 budget partial 当六候选不能下降。
 
@@ -218,16 +218,16 @@ required key/shape 检查只定义“当前读回 complete”含义，不改变�
 
 除 .github/workflows 一项外，下表路径相对 topics/visible-flex-larger-amplitude/。每份均小于 100 KB；这里只保源码/参数/接口对象，未改变任何 ref。
 
-| 文件 | B | SHA256 | Git blob |
-| --- | ---: | --- | --- |
-| computations/geometry_20261115_adjoint_selected_ten_control_family.py | 18392 | 09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016 | 8f567085c2ffa94718c0095b3da57d2f14ba5980 |
-| computations/geometry_20261115_adjoint_selected_ten_decimal_model.py | 10479 | 8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7 | 9dbe4849f8b01b8c89790e4e903e8432c7593a40 |
-| computations/geometry_20261115_adjoint_selected_ten_control_recipe.py | 35469 | 9da7ebacbf40ff65733d518169c028a82f9060770c62ab89562b29f87793a782 | c98e69d4d1c124faeede187e44ebe9122281b9e8 |
-| computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py | 28130 | fd01706a6f2c7aa8559ebfdce11a94a60e9c1382648c7c6b152e0dbff85f6fe2 | 597c6a071739fac88195c96c2ea932dff8fd830d |
-| computations/geometry_20261115_adjoint_selected_ten_control_temporary.py | 19031 | 573d323a6a22be4735e08d8eb9a956eb844b46f7f7408b6323941eefe878cff5 | f4cc69a953508cd62c2bcead3f2e44b0891d5f1d |
-| computations/adjoint-selected-ten-control-actual157-parameters.json | 7483 | 76a93aa076d0a55781fdb3228a895b25583591b269fa5a866ea8068392946820 | c7e101c1fecca01b4a91d81aef3d688a79c57601 |
-| computations/public-adjoint-selected-ten-control-request.json | 40956 | 9c9d27d1c52caaed9f863dad12a5e5db38a3d26e749e7133dc562d469f6e3d5f | 04fc84123973a3a93b7b938a0d9eef9655010333 |
-| .github/workflows/visible-larger-public-adjoint-selected-ten-control.yml | 20752 | 4bf554950117ac67b4a9abfae90b1a9fe7a035cdecc0f8138ddb7df406a71abb | 276f85e795baba01a7d2b84bde924b4bc2ba0e11 |
+|文件|B|SHA256|Git blob|
+|---|---:|---|---|
+|computations/geometry_20261115_adjoint_selected_ten_control_family.py|18392|09240b33b82be3f595e82df05d93b309baefd6eeb74f1c34ba3a095cb2548016|8f567085c2ffa94718c0095b3da57d2f14ba5980|
+|computations/geometry_20261115_adjoint_selected_ten_decimal_model.py|10479|8cb8352b76be0770ab565de3b24907faa302a86a75660b9f5ffaa9a23cc6a9b7|9dbe4849f8b01b8c89790e4e903e8432c7593a40|
+|computations/geometry_20261115_adjoint_selected_ten_control_recipe.py|35469|9da7ebacbf40ff65733d518169c028a82f9060770c62ab89562b29f87793a782|c98e69d4d1c124faeede187e44ebe9122281b9e8|
+|computations/root_20261115_adjoint_selected_ten_control_scalar_readout.py|28130|fd01706a6f2c7aa8559ebfdce11a94a60e9c1382648c7c6b152e0dbff85f6fe2|597c6a071739fac88195c96c2ea932dff8fd830d|
+|computations/geometry_20261115_adjoint_selected_ten_control_temporary.py|19031|573d323a6a22be4735e08d8eb9a956eb844b46f7f7408b6323941eefe878cff5|f4cc69a953508cd62c2bcead3f2e44b0891d5f1d|
+|computations/adjoint-selected-ten-control-actual157-parameters.json|7483|76a93aa076d0a55781fdb3228a895b25583591b269fa5a866ea8068392946820|c7e101c1fecca01b4a91d81aef3d688a79c57601|
+|computations/public-adjoint-selected-ten-control-request.json|40956|9c9d27d1c52caaed9f863dad12a5e5db38a3d26e749e7133dc562d469f6e3d5f|04fc84123973a3a93b7b938a0d9eef9655010333|
+|.github/workflows/visible-larger-public-adjoint-selected-ten-control.yml|20752|4bf554950117ac67b4a9abfae90b1a9fe7a035cdecc0f8138ddb7df406a71abb|276f85e795baba01a7d2b84bde924b4bc2ba0e11|
 
 R351 helper 仍为已发布的 35,419 B / 12a95d40929cc7799761e56c33eadc9e5fbe16fa3eacf0d0be94c56ea3452b0f，不修改。
 

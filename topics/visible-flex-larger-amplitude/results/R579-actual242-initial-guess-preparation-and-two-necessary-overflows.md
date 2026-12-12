@@ -12,10 +12,10 @@ actual242已经终态。原计算job返回failure，原report job返回success�
 
 两份独立必要scope分别遇到原90000 B上限：
 
-| scope | 原完整已选对象 bytes | 原完整对象 SHA256 | 实际返回描述 bytes | 返回描述 SHA256 | 原reader exit |
+|scope|原完整已选对象 bytes|原完整对象 SHA256|实际返回描述 bytes|返回描述 SHA256|原reader exit|
 |---|---:|---|---:|---|---:|
-| source | 477592 | 38eb133cb04623d3c030b50d940e06c390b2c25eab07c46993521d5673111363 | 1661 | 3832ae28aa23ae69a4cbaa88f6fd2f2b7cd0814665428993dbb06939a745a9d6 | 70 |
-| science | 156637 | 5a136f1526dd0561e1f9f45571c8e69a99fd7fd904c24715d6d439d6c0149491 | 1002 | fade7f5c4573f55ba807949cb277c7159bee732ab99b3ccd280d6781e3e2f577 | 70 |
+|source|477592|38eb133cb04623d3c030b50d940e06c390b2c25eab07c46993521d5673111363|1661|3832ae28aa23ae69a4cbaa88f6fd2f2b7cd0814665428993dbb06939a745a9d6|70|
+|science|156637|5a136f1526dd0561e1f9f45571c8e69a99fd7fd904c24715d6d439d6c0149491|1002|fade7f5c4573f55ba807949cb277c7159bee732ab99b3ccd280d6781e3e2f577|70|
 
 两份描述均明确necessary_readback_complete=false、cleanup_permitted=false。原cleanup事件明确removed=false，原因是source或science必要scope未完整返回。原90000 B、70及禁止不完整读回后清理的合同没有降低。
 
@@ -25,16 +25,16 @@ actual242已经终态。原计算job返回failure，原report job返回success�
 
 本次完整入口来自[R578](R578-original98-three-scalar-initial-guess-and-fresh-current-H-fullDN.md)及[request242接口](../notes/2026-11-16-request242-original98-three-scalar-current-H-fullDN-interface.md)。正式执行源为：
 
-| 项 | 实际值 |
+|项|实际值|
 |---|---|
-| repository | Rogerhu12/math-research-public |
-| science run | 43900562629 |
-| event / branch / attempt | workflow_dispatch / main / 1 |
-| actual source/head | c3e91b762a6536a9820cf87e4dd1a9e898d88d62 |
-| workflow id | 420305625 |
-| workflow path | .github/workflows/visible-larger-actual98-three-scalar-live128-full112.yml |
-| compute job | 133415703033，completed/failure |
-| report job | 133491512913，completed/success |
+|repository|Rogerhu12/math-research-public|
+|science run|43900562629|
+|event / branch / attempt|workflow_dispatch / main / 1|
+|actual source/head|c3e91b762a6536a9820cf87e4dd1a9e898d88d62|
+|workflow id|420305625|
+|workflow path|.github/workflows/visible-larger-actual98-three-scalar-live128-full112.yml|
+|compute job|133415703033，completed/failure|
+|report job|133491512913，completed/success|
 
 可直接定位[原科学run](https://github.com/Rogerhu12/math-research-public/actions/runs/43900562629)、[计算job](https://github.com/Rogerhu12/math-research-public/actions/runs/43900562629/job/133415703033)与[原report job](https://github.com/Rogerhu12/math-research-public/actions/runs/43900562629/job/133491512913)。
 
@@ -56,18 +56,18 @@ actual242已经终态。原计算job返回failure，原report job返回success�
 
 正式行政workflow为.github/workflows/visible-flex-actual242-complete-scopes-once.yml，9017 B / 041d147a50da5ae242809797af93ba0de69fb7bdc0eb13c4a470d5c8ada2d55e。它先完整绑定以下标准库作者源码，再读取固定原run/head/workflow/两job/conclusion：
 
-| 作用 | bytes | SHA256 |
+|作用|bytes|SHA256|
 |---|---:|---|
-| 原完整帧、运行JSON及定位错误块解析 | 12219 | 364e83a8314d2830e84769bed0600b26da1810ad455e837c8fd3ff1e33f19626 |
-| 一次原log读取与完整scope运输 | 18309 | e1d2e5d54987440784898aaaad083e092fb0941fb976c8527903ccfb316f20fc |
-| actual242固定配置 | 791 | d781f6dd6fa577f220425a655322988da237b184dfde904e7822cace7e015299 |
+|原完整帧、运行JSON及定位错误块解析|12219|364e83a8314d2830e84769bed0600b26da1810ad455e837c8fd3ff1e33f19626|
+|一次原log读取与完整scope运输|18309|e1d2e5d54987440784898aaaad083e092fb0941fb976c8527903ccfb316f20fc|
+|actual242固定配置|791|d781f6dd6fa577f220425a655322988da237b184dfde904e7822cace7e015299|
 
 原日志身份由该实际collector返回，不能把它们叫作本地重新取得的原文件：
 
-| 原job | 原完整log bytes | 原完整log SHA256 | 原log endpoint请求次数 |
+|原job|原完整log bytes|原完整log SHA256|原log endpoint请求次数|
 |---|---:|---|---:|
-| compute133415703033 | 76890 | 660493fded810bb8af600699dd9b353efdfb7e28aaf290f2ea6c8df014c1509e | 1 |
-| report133491512913 | 17007 | fb6645c45e43b62a3b8960e98b10cf283a8b41e3c2d1560d219accc1ec7f286f | 1 |
+|compute133415703033|76890|660493fded810bb8af600699dd9b353efdfb7e28aaf290f2ea6c8df014c1509e|1|
+|report133491512913|17007|fb6645c45e43b62a3b8960e98b10cf283a8b41e3c2d1560d219accc1ec7f286f|1|
 
 解析去除的是原GitHub时间戳和实际frame脚手架；每份payload保完整可见字节及行尾。未知完整帧仍保留，缺END或冲突只记实际地址/identity，不补正文。GitHub的Run/Pre/Post命令echo不冒实际runtime；其它未知runtime group不会被一概丢弃。帧外实际event/schema JSON整行及可定位error块独立保留。
 
@@ -83,22 +83,22 @@ actual242已经终态。原计算job返回failure，原report job返回success�
 
 下表C指原compute job133415703033，R指原report job133491512913。地址是原完整log中的1起始行号；同字重复的全部原地址仍保留。表中身份属于完整原log payload。
 
-| slot | 实际语义 | 原位置 | bytes | SHA256 |
+|slot|实际语义|原位置|bytes|SHA256|
 |---|---|---|---:|---|
-| p00 | source 必要超限描述（两个原 job 同字） | C:666–668；R:68–70 | 1661 | 3832ae28aa23ae69a4cbaa88f6fd2f2b7cd0814665428993dbb06939a745a9d6 |
-| p01 | science 必要超限描述（两个原 job 同字） | C:742–744；R:107–109 | 1002 | fade7f5c4573f55ba807949cb277c7159bee732ab99b3ccd280d6781e3e2f577 |
-| p02 | 实际 process exit 1 错误行 | C:593–593 | 45 | 3a28f07b323815bf8fa8f61a8aa6f3cc8fad741a57851968d4ebf1d07d776067 |
-| p03 | 实际 process exit 70 错误行（两处同字） | C:670–670；C:746–746 | 46 | 46864f92b909f2eb8bb20f57bd99ce1428aaac6a869b9120c4c885636118c8a5 |
-| p04 | 完整 source preparation 返回 | C:414–414 | 311 | 8e7acd9999c9089b07573f3ddd9125f148107692d57546e1a6fc05c54efaec49 |
-| p05 | 当前457项来源与真实请求绑定 | C:483–483 | 441 | 8a619e25a6bc8bd81538adfc2c3ba0b0c2ab2e8039a7147d94fc938ec644a431 |
-| p06 | 原启动容量实况 | C:530–530 | 452 | 67a2b83f99ceaa292c7dc278ea46cfd8786240efdb24e5ab348609b33810b238 |
-| p07 | 原输入准备返回 | C:558–558 | 303 | 209967f46198022ad84395cf213fb2b7d96e932644de120c55f864d495007076 |
-| p08 | 实际科学/规则返回和外层静止 | C:592–592 | 406 | d2a719b00b6da0449d8d10378bebeab573824f13a0648b54b7e515bc003459c3 |
-| p09 | source transport 返回70 | C:669–669 | 253 | b3f57f062df6e7f668853e52fd0bfacf797d24aacff4dbc38dd001bd48f69923 |
-| p10 | science transport 返回70 | C:745–745 | 246 | ecad39a08a39acd169852f03d61ea30836c2349253fb52ce641a32ba05b7e51f |
-| p11 | 原 namespace 未删除 | C:784–784 | 296 | 8e7d06bc00a57b0aea0e58e83fee29f48852f4f61d8e45eef89214304ffba829 |
-| p12 | report 重复 source 身份 | R:71–71 | 205 | bf182bf420ff9bd19fdb4aae395be7389c466b1726061a164cbe28ddee0dcb01 |
-| p13 | report 重复 science 身份 | R:110–110 | 218 | 2ed2fc5c1b51ad0798fef6a5c3ce57bafbed03da2fe2dac7c7d902c3f3d51f12 |
+|p00|source 必要超限描述（两个原 job 同字）|C:666–668；R:68–70|1661|3832ae28aa23ae69a4cbaa88f6fd2f2b7cd0814665428993dbb06939a745a9d6|
+|p01|science 必要超限描述（两个原 job 同字）|C:742–744；R:107–109|1002|fade7f5c4573f55ba807949cb277c7159bee732ab99b3ccd280d6781e3e2f577|
+|p02|实际 process exit 1 错误行|C:593–593|45|3a28f07b323815bf8fa8f61a8aa6f3cc8fad741a57851968d4ebf1d07d776067|
+|p03|实际 process exit 70 错误行（两处同字）|C:670–670；C:746–746|46|46864f92b909f2eb8bb20f57bd99ce1428aaac6a869b9120c4c885636118c8a5|
+|p04|完整 source preparation 返回|C:414–414|311|8e7acd9999c9089b07573f3ddd9125f148107692d57546e1a6fc05c54efaec49|
+|p05|当前457项来源与真实请求绑定|C:483–483|441|8a619e25a6bc8bd81538adfc2c3ba0b0c2ab2e8039a7147d94fc938ec644a431|
+|p06|原启动容量实况|C:530–530|452|67a2b83f99ceaa292c7dc278ea46cfd8786240efdb24e5ab348609b33810b238|
+|p07|原输入准备返回|C:558–558|303|209967f46198022ad84395cf213fb2b7d96e932644de120c55f864d495007076|
+|p08|实际科学/规则返回和外层静止|C:592–592|406|d2a719b00b6da0449d8d10378bebeab573824f13a0648b54b7e515bc003459c3|
+|p09|source transport 返回70|C:669–669|253|b3f57f062df6e7f668853e52fd0bfacf797d24aacff4dbc38dd001bd48f69923|
+|p10|science transport 返回70|C:745–745|246|ecad39a08a39acd169852f03d61ea30836c2349253fb52ce641a32ba05b7e51f|
+|p11|原 namespace 未删除|C:784–784|296|8e7d06bc00a57b0aea0e58e83fee29f48852f4f61d8e45eef89214304ffba829|
+|p12|report 重复 source 身份|R:71–71|205|bf182bf420ff9bd19fdb4aae395be7389c466b1726061a164cbe28ddee0dcb01|
+|p13|report 重复 science 身份|R:110–110|218|2ed2fc5c1b51ad0798fef6a5c3ce57bafbed03da2fe2dac7c7d902c3f3d51f12|
 
 没有其它未返回的已提取scope；同时也没有额外Traceback或内部native错误正文出现在所选原log中。两个runner error块只确认process exit 1和exit 70，不能由此推得原科学异常类型或原未返回的子进程错误。
 
@@ -126,13 +126,13 @@ R578原输入设计是actual98的完整prefix warm/status、原78源码、原91�
 
 request242_declared_capacity的before与after完全相同：
 
-| 字段 | 实际值 |
+|字段|实际值|
 |---|---:|
-| total | 154993672192 B |
-| used | 62963699712 B |
-| free | 92013195264 B |
-| minimum_free_bytes_at_start | 68719476736 B |
-| maximum_uncached_protocol_calls | 18 |
+|total|154993672192 B|
+|used|62963699712 B|
+|free|92013195264 B|
+|minimum_free_bytes_at_start|68719476736 B|
+|maximum_uncached_protocol_calls|18|
 
 unused_ephemeral_runner_SDKs_removed=[]；scientific_payload_deleted=false；all_possible_calls_fit_not_proved=true；该准备时点original320_minute_clock_not_started_yet=true。因此原64GiB启动容量条件当时已满足，但没有“全部18个调用一定装得下”的结论，也没有因此删除科学payload。
 
@@ -140,16 +140,16 @@ unused_ephemeral_runner_SDKs_removed=[]；scientific_payload_deleted=false；all
 
 官方步骤时间只确认外层顺序：
 
-| step | 实际开始UTC | 实际结束UTC | 原结论 |
+|step|实际开始UTC|实际结束UTC|原结论|
 |---|---|---|---|
-| 7：451祖先与3新view准备 | 15:49:46 | 15:49:51 | success |
-| 8：457实际source绑定/原语法 | 15:49:51 | 15:49:54 | success |
-| 9：原启动容量 | 15:49:54 | 15:49:54 | success |
-| 10：原输入恢复准备 | 15:49:54 | 15:50:25 | success |
-| 11：新初猜/current-H科学路径 | 15:50:25 | 17:47:14 | failure |
-| 12：source必要读回 | 17:47:14 | 17:47:16 | failure |
-| 13：science必要读回 | 17:47:16 | 17:47:17 | failure |
-| 14：原清理判定 | 17:47:17 | 17:47:17 | success |
+|7：451祖先与3新view准备|15:49:46|15:49:51|success|
+|8：457实际source绑定/原语法|15:49:51|15:49:54|success|
+|9：原启动容量|15:49:54|15:49:54|success|
+|10：原输入恢复准备|15:49:54|15:50:25|success|
+|11：新初猜/current-H科学路径|15:50:25|17:47:14|failure|
+|12：source必要读回|17:47:14|17:47:16|failure|
+|13：science必要读回|17:47:16|17:47:17|failure|
+|14：原清理判定|17:47:17|17:47:17|success|
 
 科学step时长不是任何一个native owner、replay、stage、audit或FD的原内部时间表。不能据这段时间猜测调用次数、内部停止点或任何未知残差。末step success仅表示原清理判定正常返回，实际removed值仍是false。
 
@@ -170,16 +170,16 @@ request242_actual_science_return完整返回以下值：
 
 特别区分以下责任：
 
-| 责任 | 本次可知范围 |
+|责任|本次可知范围|
 |---|---|
-| 新初猜参数安装 | 原方法与声明值明确；实际初始化receipt及words未返 |
-| 新453行RHS及true_height | 原真实调用接线保留；本次开始/返回/数值未返 |
-| 第一次native/current-H model/J | 是否开始、是否完成、调用次数和停止原因均未返 |
-| 后继新的H、原缓存/上一状态初猜 | 本次使用轨迹未返 |
-| 原affine boundary FD | 是否执行、原档位及误差未返 |
-| 原fullDN入口与完整求解 | 是否进入、各trial/接受/拒绝/最终范围未返 |
-| fresh最终native/audit/fullJ门 | 没有返回其通过或失败记录 |
-| 准确连续C/完整闭面 | 不属于该有限新初猜入口已支付结论，本条不外推 |
+|新初猜参数安装|原方法与声明值明确；实际初始化receipt及words未返|
+|新453行RHS及true_height|原真实调用接线保留；本次开始/返回/数值未返|
+|第一次native/current-H model/J|是否开始、是否完成、调用次数和停止原因均未返|
+|后继新的H、原缓存/上一状态初猜|本次使用轨迹未返|
+|原affine boundary FD|是否执行、原档位及误差未返|
+|原fullDN入口与完整求解|是否进入、各trial/接受/拒绝/最终范围未返|
+|fresh最终native/audit/fullJ门|没有返回其通过或失败记录|
+|准确连续C/完整闭面|不属于该有限新初猜入口已支付结论，本条不外推|
 
 表中“未返”不能改写为“未起”或“失败”。唯一实际科学返回1并不定位上述哪一环。本条也没有把原report的success当作这些量的成功。
 
@@ -221,24 +221,24 @@ removed=false；namespace=/home/runner/work/_temp/visible-actual98-three-scalar-
 
 以下每份log均为本次行政run43924716100的实际已完成job，作者只取得一次。payload本身保在本次会话内存用于阅读，不上传为Git对象或archive。下面是行政log身份，不是原科学数值文件身份。
 
-| slot | 行政job | log bytes | log SHA256 |
+|slot|行政job|log bytes|log SHA256|
 |---|---:|---:|---|
-| collector | 133500998892 | 8562 | a2c425852276b74cf25c6f9f2112b034c85fe12d5864d8b26490236a69145f91 |
-| meta | 133501102595 | 30924 | 5ad28a3b37595e18e264edd65236aab3aadad8f740a9ddf714fcc56968bcac31 |
-| p00 | 133501101869 | 8101 | 5b4028de011bfafbcce4b65227d50c6aa195c5b4505c27d28af6b427922b462b |
-| p01 | 133501102067 | 7440 | 7ceb95f61894832c212698862e3eaf60d8a60d4d98d7222c12bbbe120fb3e8d5 |
-| p02 | 133501102305 | 6474 | f610bff40e50e2ad4ecc88cbe5a9e080edaf525d28dd8419c0298193be04e180 |
-| p03 | 133501101895 | 6483 | 3d9d7c0a3cb3c9271cff9681c82fece85099376e016b72bf4f86cb7d55727667 |
-| p04 | 133501101831 | 6741 | d9560ce098d9ba3c2243f4abb071e127c9cf61bf13c06f4d774d6981e2672fdb |
-| p05 | 133501101794 | 6868 | 1bfd88ad5fa22e67d3e87e396e4afe1be013b0d5345c4fe77b0a537bbb53b19a |
-| p06 | 133501101817 | 6882 | b74d0abda00763bb7609b5088bbc64caa5f61b78dd9a787acbe810da1504be66 |
-| p07 | 133501101954 | 6735 | a8ed09c827af0dd22c42ecaf462cd6fd392ca03d73e30b007667208e3e56d3e1 |
-| p08 | 133501101947 | 6835 | d3f082f9aabcda40b535bd57749d2fbdf3f73567d4fa212291cff36b18e54298 |
-| p09 | 133501101877 | 6680 | 3301cb485a9f138d13d88c5593d491a61fa40a4eef5d1114bd53b0a16ac472d7 |
-| p10 | 133501101972 | 6685 | 150dc165248ad8f1786fcaf7388425baae036330d5691f5f071cf3d472d106f4 |
-| p11 | 133501101856 | 6728 | ddcc366b2b27082a6d215eb1e5aa321822d4b68ddc4200e302f2386e0c9c5864 |
-| p12 | 133501102051 | 6637 | 4ad945c4790e0a976dbb62fb66f562ede9d08ae6f250e9699d1cadbbc90a4100 |
-| p13 | 133501104939 | 6647 | ff589e1c00d2b4bcce2538c7777ba4473c8704642aa9fe7c2a27ea70855ce66d |
+|collector|133500998892|8562|a2c425852276b74cf25c6f9f2112b034c85fe12d5864d8b26490236a69145f91|
+|meta|133501102595|30924|5ad28a3b37595e18e264edd65236aab3aadad8f740a9ddf714fcc56968bcac31|
+|p00|133501101869|8101|5b4028de011bfafbcce4b65227d50c6aa195c5b4505c27d28af6b427922b462b|
+|p01|133501102067|7440|7ceb95f61894832c212698862e3eaf60d8a60d4d98d7222c12bbbe120fb3e8d5|
+|p02|133501102305|6474|f610bff40e50e2ad4ecc88cbe5a9e080edaf525d28dd8419c0298193be04e180|
+|p03|133501101895|6483|3d9d7c0a3cb3c9271cff9681c82fece85099376e016b72bf4f86cb7d55727667|
+|p04|133501101831|6741|d9560ce098d9ba3c2243f4abb071e127c9cf61bf13c06f4d774d6981e2672fdb|
+|p05|133501101794|6868|1bfd88ad5fa22e67d3e87e396e4afe1be013b0d5345c4fe77b0a537bbb53b19a|
+|p06|133501101817|6882|b74d0abda00763bb7609b5088bbc64caa5f61b78dd9a787acbe810da1504be66|
+|p07|133501101954|6735|a8ed09c827af0dd22c42ecaf462cd6fd392ca03d73e30b007667208e3e56d3e1|
+|p08|133501101947|6835|d3f082f9aabcda40b535bd57749d2fbdf3f73567d4fa212291cff36b18e54298|
+|p09|133501101877|6680|3301cb485a9f138d13d88c5593d491a61fa40a4eef5d1114bd53b0a16ac472d7|
+|p10|133501101972|6685|150dc165248ad8f1786fcaf7388425baae036330d5691f5f071cf3d472d106f4|
+|p11|133501101856|6728|ddcc366b2b27082a6d215eb1e5aa321822d4b68ddc4200e302f2386e0c9c5864|
+|p12|133501102051|6637|4ad945c4790e0a976dbb62fb66f562ede9d08ae6f250e9699d1cadbbc90a4100|
+|p13|133501104939|6647|ff589e1c00d2b4bcce2538c7777ba4473c8704642aa9fe7c2a27ea70855ce66d|
 
 原14payload合计5885 B；加完整inventory24513 B后，均在各自独立短report中按完整字节交付。本条没有把两项原超限body拆成这14个部分：p00/p01仍只是原1661/1002 B描述，其他项是本来独立的实际runtime事件和runner错误。
 

@@ -21,17 +21,17 @@
 
 设本条原有限问题的模式数M=112，Q/Π形状维数K=224，stage数d=576，完整局部状态维数K+2=226。原spacing、角数、步数、cusp分段、cut/far、几何和字面系数均按真正配置绑定。
 
-| 实际对象 | 完整布局与作用 |
+|实际对象|完整布局与作用|
 |---|---|
-| 持久射击节点X | 577个节点，每节点224词：112个Q与112个Π。原final-state.f128属于此布局 |
-| 每stage的局部RK状态 | 完整226词：前224个形状变量及两个mean累积量。每stage由相应节点状态加原零mean初值进入 |
-| 初次原64评价的形状J | 576个224×224矩阵，是当前H、当前初猜处原evaluate实际返回的模型系数 |
-| 最终128 stage方向 | 每stage保全部224个形状输入方向，各方向返回完整226行；两个mean行必须保留。不是把输入方向数改为226 |
-| 完整高度响应 | 全577节点的224×112响应，另保各stage两个mean输出的112方向贡献 |
-| 基础端点jets | 338行，顺序为slope[112]、second[112]、meanSlopeCorrection、meanSecondCorrection、height[112] |
-| 完整端点J | 338×112，列为声明的物理cut高度方向；原混合解析/差分行范围不减 |
-| 全非线性残差 | cut112、576×224 stage行、far112，共129248行 |
-| 独立最终audit | 原全部stage、query、完整角行及query后的实际primal advance；不能用端点J替代 |
+|持久射击节点X|577个节点，每节点224词：112个Q与112个Π。原final-state.f128属于此布局|
+|每stage的局部RK状态|完整226词：前224个形状变量及两个mean累积量。每stage由相应节点状态加原零mean初值进入|
+|初次原64评价的形状J|576个224×224矩阵，是当前H、当前初猜处原evaluate实际返回的模型系数|
+|最终128 stage方向|每stage保全部224个形状输入方向，各方向返回完整226行；两个mean行必须保留。不是把输入方向数改为226|
+|完整高度响应|全577节点的224×112响应，另保各stage两个mean输出的112方向贡献|
+|基础端点jets|338行，顺序为slope[112]、second[112]、meanSlopeCorrection、meanSecondCorrection、height[112]|
+|完整端点J|338×112，列为声明的物理cut高度方向；原混合解析/差分行范围不减|
+|全非线性残差|cut112、576×224 stage行、far112，共129248行|
+|独立最终audit|原全部stage、query、完整角行及query后的实际primal advance；不能用端点J替代|
 
 特别地，577×224是节点状态资料，不是“577个完整226状态”。两个mean并非被删掉；它们在每stage完整226输出、方向及最终物理读出中承担原来的责任。[S1、S5–S7]
 
@@ -162,21 +162,21 @@ audit的完整aggregate已有实际Q变量，可直接保存原8个原协议scal
 
 以下是新正常响应必须真正组装的字段，不是由summary推测的目标形状。
 
-| 原消费字段 | 同call的真实来源与处理 |
+|原消费字段|同call的真实来源与处理|
 |---|---|
-| residual | owner final完整norm的准确word，经P；保128原词与原below-tolerance记录 |
-| converged / failed | 当前求解与请求内容真实返回；不拷贝旧probe的实验flag |
-| jets.slope / second / height | endpoint的cut-original-program-jets.f128，按第2节完整行序切片后P |
-| 两个meanCorrection | 同一338基础rows的两个标量，分别P |
-| meanSlope / meanSecond及cut字段 | 第5.3节同次新增scalar word输出，经P；不在client重组另一公式 |
-| heightJetJacobian | complete-mixed-cut-J.f128完整338×112，经P、原row-major展开 |
-| heightJetJacobianMethod | 明确原first-slope/meanSlope trace与其余原symmetric行；不沿用全部解析文字 |
-| audit | 当前audit=True时的同state完整原audit与实际source；原有限采样范围、错误与覆盖保留 |
-| checkpoint.states | 本call577×224实际末state的明确P投影；128原件独立保留 |
-| checkpoint.cutHeight | 本次实际输入H；不是从返回height反解 |
-| checkpoint.parameters / rawNode / rawStates | 实际当前原配置与索引；rawStates是原rawNode对真实节点的选择，不是另一次求解 |
-| history / progress | 本次128owner真实方向、全部原trial、接受、失败、资源停止；不填成旧64迭代历史 |
-| 算术与输入receipt | 当前H、两packet、首次模型、末state、replay、组件、投影source和实际返回payload的完整身份 |
+|residual|owner final完整norm的准确word，经P；保128原词与原below-tolerance记录|
+|converged / failed|当前求解与请求内容真实返回；不拷贝旧probe的实验flag|
+|jets.slope / second / height|endpoint的cut-original-program-jets.f128，按第2节完整行序切片后P|
+|两个meanCorrection|同一338基础rows的两个标量，分别P|
+|meanSlope / meanSecond及cut字段|第5.3节同次新增scalar word输出，经P；不在client重组另一公式|
+|heightJetJacobian|complete-mixed-cut-J.f128完整338×112，经P、原row-major展开|
+|heightJetJacobianMethod|明确原first-slope/meanSlope trace与其余原symmetric行；不沿用全部解析文字|
+|audit|当前audit=True时的同state完整原audit与实际source；原有限采样范围、错误与覆盖保留|
+|checkpoint.states|本call577×224实际末state的明确P投影；128原件独立保留|
+|checkpoint.cutHeight|本次实际输入H；不是从返回height反解|
+|checkpoint.parameters / rawNode / rawStates|实际当前原配置与索引；rawStates是原rawNode对真实节点的选择，不是另一次求解|
+|history / progress|本次128owner真实方向、全部原trial、接受、失败、资源停止；不填成旧64迭代历史|
+|算术与输入receipt|当前H、两packet、首次模型、末state、replay、组件、投影source和实际返回payload的完整身份|
 
 原TailClient会把实际返回写入本job记录，再检查完整finite、形状、原residual与请求项。新client应保这个顺序和原异常语义；构造阶段ready的source/backend元数据须独立声明，不能伪装成旧 `fourier-root-and-product-moments-v1` 的逐词执行。
 
@@ -186,13 +186,13 @@ audit的完整aggregate已有实际Q变量，可直接保存原8个原协议scal
 
 本节给出完整可实施的source分工，不把尚未写出的模块列为已发表文件。
 
-| 新的最小作用点 | 具体变化 | 保持的既有数学与责任 |
+|新的最小作用点|具体变化|保持的既有数学与责任|
 |---|---|---|
-| live worker/entry | 新ready身份；每个真实H走公开evaluate和新bridge；正常返回本callpayload；不经过3788的旧J覆盖层 | 原物理构造、root/flow对象、当前H/warm定义、完整配置及原失败 |
-| current capture/bridge视图 | 从f13b捕获与完整R273路径提取实际输入形成；用新entry源证明替代“唯一correction替换”声明；去旧fixed-H/call1限制 | 原十数组、全部cut/stage/far、原方向系统/QR/eta，snapshot不额外求RHS |
-| per-call128 owner组合 | 每call完整新packet/model/out；复用原767a/7789及实际四组件数学；编译产物可只读共享，状态/模型不能跨H冒用 | 原32方向、十档、2e-9字面、root停止/物理域、独立replay与完整原未访 |
-| scalar-export source view与assembler | 第5节raw标量、P及第6节完整payload；新的算术/schema/byte identities | 原338混合J、C-based physical program、完整226/mean、audit原schedule |
-| 显式Python client/112入口来源视图 | 新source/ready绑定，保原solve检查与同一owner；让557f实际调用它 | 原actual_boundary_fd、original_full_solve、c6a/完整banded正文及最终cut |
+|live worker/entry|新ready身份；每个真实H走公开evaluate和新bridge；正常返回本callpayload；不经过3788的旧J覆盖层|原物理构造、root/flow对象、当前H/warm定义、完整配置及原失败|
+|current capture/bridge视图|从f13b捕获与完整R273路径提取实际输入形成；用新entry源证明替代“唯一correction替换”声明；去旧fixed-H/call1限制|原十数组、全部cut/stage/far、原方向系统/QR/eta，snapshot不额外求RHS|
+|per-call128 owner组合|每call完整新packet/model/out；复用原767a/7789及实际四组件数学；编译产物可只读共享，状态/模型不能跨H冒用|原32方向、十档、2e-9字面、root停止/物理域、独立replay与完整原未访|
+|scalar-export source view与assembler|第5节raw标量、P及第6节完整payload；新的算术/schema/byte identities|原338混合J、C-based physical program、完整226/mean、audit原schedule|
+|显式Python client/112入口来源视图|新source/ready绑定，保原solve检查与同一owner；让557f实际调用它|原actual_boundary_fd、original_full_solve、c6a/完整banded正文及最终cut|
 
 前三项可由小的确定source generator和已声明的唯一literal替换形成新basename；每个base完整SHA、替换次数、生成源实际SHA、实际HERE及传递依赖都要真实绑定。不复制一个巨大私有目录来隐藏未绑定依赖，也不通过修改旧module的全局变量或假报 `__file__` 越过来源检查。旧研究入口的fixed actual91条件原样保留；新入口的适用H必须由真实参数接线决定。
 
@@ -228,23 +228,23 @@ audit的完整aggregate已有实际Q变量，可直接保存原8个原协议scal
 
 本表列本次纸面/源码读取的固定字节。数值正文均未执行；原fullDN详细门已经在R491逐源列出。相同basename的其他稿不能代替这些身份。
 
-| 标识 | 固定文件/真实作用点 | SHA-256 |
+|标识|固定文件/真实作用点|SHA-256|
 |---|---|---|
-| S1 | [78718-tail-tangent-core.mjs](../../visible-flexible-closed-surface/scripts/78718-tail-tangent-core.mjs)：公开evaluate/initial、内部scaleFor、solve前置break、cutJets/J/audit | ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3 |
-| S2 | [geometry_20261115_native_word_first_current576_solve.py](../computations/geometry_20261115_native_word_first_current576_solve.py)：固定原H/父来源 | 69c9a8d5cccfcfdcdda35c475b089609c789747803a7b363a17fb67c5bae28d0 |
-| S3 | [geometry_20261115_original_r273_tail_client_hook.mjs](../computations/geometry_20261115_original_r273_tail_client_hook.mjs)：当前十数组/QR及correction唯一替换 | f13b0a0d3f7e6d3487f0eda92dc9e76117137ee106c9f33471e762e35c9106e0 |
-| S4 | [geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs](../computations/geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs)：单call1、原64受控停止 | 718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471 |
-| S5a | [geometry_20261115_native_persistent128.py](../computations/geometry_20261115_native_persistent128.py)：FixedFresh64Model、当前owner/replay | 767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322 |
-| S5b | [geometry_20261115_native_persistent128.cpp](../computations/geometry_20261115_native_persistent128.cpp)：实际128状态、全残差/226输出 | 7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd |
-| S6a | [geometry_20261115_native_trace_variation128_bridge.mjs](../computations/geometry_20261115_native_trace_variation128_bridge.mjs)：generic currentIdentity与原packet writer | 61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7 |
-| S6b | [geometry_20261115_native_final128_packet.mjs](../computations/geometry_20261115_native_final128_packet.mjs)：同call物理packet/原schedule | 824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2 |
-| S7a | [geometry_20261115_native_physical_final128.cpp](../computations/geometry_20261115_native_physical_final128.cpp)：基础338、完整混合J、实际scalar/audit | a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415 |
-| S7b | [geometry_20261115_native_final128_components.py](../computations/geometry_20261115_native_final128_components.py)：同state/owner/call/run绑定 | ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045 |
-| S7c | [geometry_20261116_native_simd_stats_qualified_final128.py](../computations/geometry_20261116_native_simd_stats_qualified_final128.py)：当前qualified四组件launch | e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f |
-| S8a | [tail_frozen_worker.mjs](../computations/tail_frozen_worker.mjs)：sourceSolve后原64 slope覆盖 | 3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054 |
-| S8b | [exact_20261114_true_tail_client.py](../computations/exact_20261114_true_tail_client.py)：ready/solve/cache/原finite门 | 1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09 |
-| S9 | [geometry_20261115_six_control_height_continuation_full112.py](../computations/geometry_20261115_six_control_height_continuation_full112.py)：SharedNativeClient、actual_boundary_fd、original_full_solve | 557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21 |
-| S10 | [geometry_20261114_full_dn_solve.py](../computations/geometry_20261114_full_dn_solve.py)：原完整消费者正文 | c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162 |
+|S1|[78718-tail-tangent-core.mjs](../../visible-flexible-closed-surface/scripts/78718-tail-tangent-core.mjs)：公开evaluate/initial、内部scaleFor、solve前置break、cutJets/J/audit|ac2fc99923962d1ee63257a3d118a1bccd25ed1aca64c4fd10460e675c3295b3|
+|S2|[geometry_20261115_native_word_first_current576_solve.py](../computations/geometry_20261115_native_word_first_current576_solve.py)：固定原H/父来源|69c9a8d5cccfcfdcdda35c475b089609c789747803a7b363a17fb67c5bae28d0|
+|S3|[geometry_20261115_original_r273_tail_client_hook.mjs](../computations/geometry_20261115_original_r273_tail_client_hook.mjs)：当前十数组/QR及correction唯一替换|f13b0a0d3f7e6d3487f0eda92dc9e76117137ee106c9f33471e762e35c9106e0|
+|S4|[geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs](../computations/geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs)：单call1、原64受控停止|718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471|
+|S5a|[geometry_20261115_native_persistent128.py](../computations/geometry_20261115_native_persistent128.py)：FixedFresh64Model、当前owner/replay|767a4c4b329779fd200e6ec6f674ab62db9f6a65984628299d1f2241f83dd322|
+|S5b|[geometry_20261115_native_persistent128.cpp](../computations/geometry_20261115_native_persistent128.cpp)：实际128状态、全残差/226输出|7789007e4213af539146353ac48bbedc2d8e611e3fb76538d2a96b616643f7fd|
+|S6a|[geometry_20261115_native_trace_variation128_bridge.mjs](../computations/geometry_20261115_native_trace_variation128_bridge.mjs)：generic currentIdentity与原packet writer|61e21ded03f1569c7d05742d3059553d1f3830c52a62643fd64883bc821c83a7|
+|S6b|[geometry_20261115_native_final128_packet.mjs](../computations/geometry_20261115_native_final128_packet.mjs)：同call物理packet/原schedule|824b7440d2604e828df4326b1cef1b1bf332d203eeb7e81968704d2febdcd7c2|
+|S7a|[geometry_20261115_native_physical_final128.cpp](../computations/geometry_20261115_native_physical_final128.cpp)：基础338、完整混合J、实际scalar/audit|a0904ea0ea632da9e9c58f7b75b5ce2440a89e7b54916f44bfc84a27905b8415|
+|S7b|[geometry_20261115_native_final128_components.py](../computations/geometry_20261115_native_final128_components.py)：同state/owner/call/run绑定|ddbe1a49cb18cf363c5e1144d3b49484225b0cc8756154a1cfbdec8a18443045|
+|S7c|[geometry_20261116_native_simd_stats_qualified_final128.py](../computations/geometry_20261116_native_simd_stats_qualified_final128.py)：当前qualified四组件launch|e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f|
+|S8a|[tail_frozen_worker.mjs](../computations/tail_frozen_worker.mjs)：sourceSolve后原64 slope覆盖|3788050920ea7a585b03d1f86b33efef262b3169b9d8907e07abff5e3d382054|
+|S8b|[exact_20261114_true_tail_client.py](../computations/exact_20261114_true_tail_client.py)：ready/solve/cache/原finite门|1cdf0e14ae3f71dd57a8c0ab3036f11943929860296153ca7886e20e7b445a09|
+|S9|[geometry_20261115_six_control_height_continuation_full112.py](../computations/geometry_20261115_six_control_height_continuation_full112.py)：SharedNativeClient、actual_boundary_fd、original_full_solve|557f3aab83116c1d8eef83e4c83306e8058749ccdb56b2ec8808effd2e16bf21|
+|S10|[geometry_20261114_full_dn_solve.py](../computations/geometry_20261114_full_dn_solve.py)：原完整消费者正文|c6a1f4d8025508ee49fe9324b3401440a2de88329d0b78ef0d0814860c2d3162|
 
 R273两核心分别为3557608524becae2bbf1c2100af12c865082329efccbd5078008cb2c8591c101（current576 system）与d5d9874242499df7a79fe4411a420de0cfe8464c64c80dd9c18ec501d226a296（chain QR）。后继选择复用这些数学体时仍须完整来源闭包，而非只列本节几个文件。
 

@@ -8,18 +8,18 @@
 
 ## 328.1 实际来源及读回身份
 
-| 项目 | 原实际身份 |
-| --- | --- |
-| request | 17398 B；4b6f78bb25e0d87354e2ad786637fc9e4db5c7c34774d3cad4716638552ba707 |
-| 独立构造 wrapper | 20377 B；738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0 |
-| v3 accurate factory | 42270 B；0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e |
-| numerical profile | 22469 B；7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60 |
-| 原 shared-jet core kernel | 40466 B；a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703 |
-| compute 解码日志 | 455002 B；dfda299cd8f5f18db562f497d8fb7f80cb760700b78768fc8ab22ca940cdc303 |
-| report 解码日志 | 254278 B；19da9d4f63c4e924951e54c44f5baa4f8b65cbd36f7314b0b410e874ba4bc718 |
-| 原 C 完整读回摘要，不含分隔 LF | 27508 B；91e375ab2e8fc749847b14114a231241327135819644755603a0cd88ff3415bc |
-| cut 摘要，含原 LF | 5830 B；ef508448fd7f713cfd3ddcc526e6dfe5dfff38cd320ec7dbbde96959d7f07fe2 |
-| 构造摘要，含原 LF | 27194 B；c581727c2097e723ead529013c33ef2b48c787d7ce8704ee075f57b1f950f5b9 |
+|项目|原实际身份|
+|---|---|
+|request|17398 B；4b6f78bb25e0d87354e2ad786637fc9e4db5c7c34774d3cad4716638552ba707|
+|独立构造 wrapper|20377 B；738dd352cf62fbd47eb80e867ac441b7d0c179074cbee93fb8dd6528ba0d4cb0|
+|v3 accurate factory|42270 B；0d89370df95c6063cb336182d87137705d5e4ddb87625a3fb1b58b35695a621e|
+|numerical profile|22469 B；7cfab12ebb8bf4a948336e7c605ea096a9597be43a4582f166f9067850ea4b60|
+|原 shared-jet core kernel|40466 B；a9a25d96eeb286d9f2214f997c992e50e42f6e6ec2bc59c136a183febe2a0703|
+|compute 解码日志|455002 B；dfda299cd8f5f18db562f497d8fb7f80cb760700b78768fc8ab22ca940cdc303|
+|report 解码日志|254278 B；19da9d4f63c4e924951e54c44f5baa4f8b65cbd36f7314b0b410e874ba4bc718|
+|原 C 完整读回摘要，不含分隔 LF|27508 B；91e375ab2e8fc749847b14114a231241327135819644755603a0cd88ff3415bc|
+|cut 摘要，含原 LF|5830 B；ef508448fd7f713cfd3ddcc526e6dfe5dfff38cd320ec7dbbde96959d7f07fe2|
+|构造摘要，含原 LF|27194 B；c581727c2097e723ead529013c33ef2b48c787d7ce8704ee075f57b1f950f5b9|
 
 三个正式摘要在 compute 与 report 的原 JSON 行逐字相同；构造摘要在 compute 的 always 读回中也逐字相同。两份解码 job 日志身份包含工具返回的初始 BOM 和全部换行，不冒原服务 ZIP 身份。
 
@@ -33,17 +33,17 @@
 
 完整 finite head 和全 deep+head 的六 primitive 已付；1440 source pieces 完成。原查询两项均有合法闭域包含，原work-width只对cut点完整；whole查询仍未付部分宽度。没有 source/query 后缀被省略。
 
-| 原返回项 | 实际原值 |
-| --- | --- |
-| E producer elapsed | 1800.9043813389999 s |
-| cut 查询叶范围 | [0,1)，1个head叶；5次 refinement |
-| cut E work-resolution | true |
-| whole 查询叶范围 | [1,75014) |
-| whole refined nodes | 60368 |
-| whole unresolved-resolution fragments | 2887 |
-| 完整 unpaid rows | 2888＝2887 query-resolution＋1 late integral-panel |
-| source/query 未访问后缀 | 均 null |
-| producer error | null |
+|原返回项|实际原值|
+|---|---|
+|E producer elapsed|1800.9043813389999 s|
+|cut 查询叶范围|[0,1)，1个head叶；5次 refinement|
+|cut E work-resolution|true|
+|whole 查询叶范围|[1,75014)|
+|whole refined nodes|60368|
+|whole unresolved-resolution fragments|2887|
+|完整 unpaid rows|2888＝2887 query-resolution＋1 late integral-panel|
+|source/query 未访问后缀|均 null|
+|producer error|null|
 
 晚期未付积分是 whole inverse-query 的原 piece1398/cell4/segment3/depth0，完整闭参数区间 [7903/32768,63225/262144]；实际停止分量 B，捕获 ResourceStop 后按原支持机制以 ValueError 传递。它发生在完整初始六 primitive 已完成之后，不冒缺失初始 source piece，也不写成数学域失败。原 A/sqrtE_A/w_A 完整端点包围与剩余原工作宽目标照原记录保留。
 
@@ -53,11 +53,11 @@ cut reader仍1c39b242224824b361cbe5d28ea838b7e4824f5506a05302c662f045f735aeed，
 
 全部cut叶共同给出的准确 dyadic 端点如下；它们与 [R322](R322-actual144-original-cut-twojet-and-complete-domain.md) 的对应数值逐字一致，但本轮文件、运行和完整 whole 覆盖身份不同：
 
-| 量 | lower mantissa | upper mantissa | 共同二幂指数 | 原 full-width mantissa |
-| --- | ---: | ---: | ---: | ---: |
-| E | 297036851754023534385 | 297036860731551973169 | −68 | 8977528438784 |
-| E_r | −1377364570695686333 | −1377334639942752445 | −62 | 29930752933888 |
-| E_rr | −18506607869532518095 | 3541147354781501745 | −57 | 22047755224314019840 |
+|量|lower mantissa|upper mantissa|共同二幂指数|原 full-width mantissa|
+|---|---:|---:|---:|---:|
+|E|297036851754023534385|297036860731551973169|−68|8977528438784|
+|E_r|−1377364570695686333|−1377334639942752445|−62|29930752933888|
+|E_rr|−18506607869532518095|3541147354781501745|−57|22047755224314019840|
 
 原cut域/work完整，不把 E_rr 的宽盒改成额外接受门，也没有把中点认作准确叶值。自然外半径与 nominal binary cut 的差仍由原 display [7.1701834641e−15 +/-1.01e−26] 包含，未平移cut或warp。
 
@@ -113,15 +113,15 @@ recipe真实1835 B/3a63455d9812abca1ef4e5dac9fdc71db63ed53162fc59090350f74b843fe
 
 两个原prove_domain pass保相同最大65536节点、depth32和每pass300s；原源没有改变。结果如下：
 
-| 责任 | 未加控制基底 | 实际原九参数 |
-| --- | ---: | ---: |
-| complete | true | false |
-| all_parameter_values_retained | false | true |
-| passed_leaves | 452 | 1735 |
-| processed_nodes | 485 | 28596 |
-| unresolved_terminal_leaves | 0 | 12766 |
-| unvisited_stack_entries | 0 | 13 |
-| elapsed_seconds | 0.14156015200001093 | 301.4390672699999 |
+|责任|未加控制基底|实际原九参数|
+|---|---:|---:|
+|complete|true|false|
+|all_parameter_values_retained|false|true|
+|passed_leaves|452|1735|
+|processed_nodes|485|28596|
+|unresolved_terminal_leaves|0|12766|
+|unvisited_stack_entries|0|13|
+|elapsed_seconds|0.14156015200001093|301.4390672699999|
 
 基底完整 ledger 为342064 B/6b1f1b4fa45e367da81285f7cc50fad1e02f3263f54e04b9952142623ad2b5d6。原九参数 ledger 为416060793 B/f3e8fe52ef2fe120b2ab650a23e27866c70cb7dcf55702b67fed390fed715411。前者只说明准确基底的整个所请求前缀满足原a>0、|a_s|<1；不能把它冒作给定非零九参数的域。
 
@@ -137,34 +137,34 @@ recipe真实1835 B/3a63455d9812abca1ef4e5dac9fdc71db63ed53162fc59090350f74b843fe
 
 数值编译所用叶中点及原word：
 
-| 叶 | 原display值 | float64le |
-| --- | ---: | --- |
-| E0 | 1.0064000151459218 | 23eefbe6361af03f |
-| E1 | −0.29866508687182997 | 9993242b541dd3bf |
-| E2 | −51.92187136748508 | ce3b87e1fff549c0 |
+|叶|原display值|float64le|
+|---|---:|---|
+|E0|1.0064000151459218|23eefbe6361af03f|
+|E1|−0.29866508687182997|9993242b541dd3bf|
+|E2|−51.92187136748508|ce3b87e1fff549c0|
 
 这些三个字面数未证明由一个共同真实尾根选择实现。数值编译 SHA为4519328ceeaeda10894b73721501cf6fa9bc137505ae78eebfa361f34723bf50；完整specification为270229 B/8d7c8cbee15b8081703caf60f0a926acf6db4bd94d6ae02db7f64619fed8c035。
 
 完整418个相邻分片接缝从8段、152147 B/4c6cfc68b571ccfbf21ea6a6a9f846469cba5ad3c87f873fc446ff76e743efba逐字重建。下标依次0..417，left/right分别j和j+1，无缺项。对原六个word串只做字节比较，核原numerical_jet_words_identical标志一致：
 
-| 比较 | 完整418项中的原字结果 |
-| --- | ---: |
-| 三jet全部逐字相同 | 207 |
-| 至少一个jet word不同 | 211 |
-| a word不同 | 0 |
-| a_s word不同 | 99 |
-| a_ss word不同 | 146 |
+|比较|完整418项中的原字结果|
+|---|---:|
+|三jet全部逐字相同|207|
+|至少一个jet word不同|211|
+|a word不同|0|
+|a_s word不同|99|
+|a_ss word不同|146|
 
 这些数目允许交叠，不把99+146当作独立接缝数。相同的有限a字不能证明准确实多项式严格C0；不同的有限导数字也不单独证明准确实解释不C1，因为两侧计算的舍入序列不同。准确C²由准确表达式/接缝定理承担；数值函数相对准确目标仍需自己的包含证书。
 
 靠近新四段的完整原记录如下。每个括号按a/a_s/a_ss，保原little-endian字串而不在本地作科学转换：
 
-| left→right | 公共station字 | 左jet words | 右jet words |
-| --- | --- | --- | --- |
-| 414→415 | ae47e17a14aeef3f | 301fce7b6baaf23f / 6a1e7168a1e8d63f / 6bb9601dba1400c0 | 301fce7b6baaf23f / 6b1e7168a1e8d63f / 6bb9601dba1400c0 |
-| 415→416 | ae47e17a14b6ef3f | 6b72f79522aaf23f / fbffffffffffdfbf / 0000000000546a3d | 6b72f79522aaf23f / 000000000000e0bf / 0000000000000000 |
-| 416→417 | a13ac387dac70540 | d626b2b3343fd33f / 000000000000e0bf / 0000000000000000 | d626b2b3343fd33f / 000000000000e0bf / 0000000000000000 |
-| 417→418 | a13ac387dac90540 | fd8ead2c3b33d33f / a6baa8bae9e5efbf / 0080647fe4e0c23f | fd8ead2c3b33d33f / a7baa8bae9e5efbf / e33c647fe4e0c23f |
+|left→right|公共station字|左jet words|右jet words|
+|---|---|---|---|
+|414→415|ae47e17a14aeef3f|301fce7b6baaf23f / 6a1e7168a1e8d63f / 6bb9601dba1400c0|301fce7b6baaf23f / 6b1e7168a1e8d63f / 6bb9601dba1400c0|
+|415→416|ae47e17a14b6ef3f|6b72f79522aaf23f / fbffffffffffdfbf / 0000000000546a3d|6b72f79522aaf23f / 000000000000e0bf / 0000000000000000|
+|416→417|a13ac387dac70540|d626b2b3343fd33f / 000000000000e0bf / 0000000000000000|d626b2b3343fd33f / 000000000000e0bf / 0000000000000000|
+|417→418|a13ac387dac90540|fd8ead2c3b33d33f / a6baa8bae9e5efbf / 0080647fe4e0c23f|fd8ead2c3b33d33f / a7baa8bae9e5efbf / e33c647fe4e0c23f|
 
 完整source、width与seam语义值的重建没有执行profile、积分、ODE、QR或任何科学计算。实际科学都由本公开库Actions完成。
 

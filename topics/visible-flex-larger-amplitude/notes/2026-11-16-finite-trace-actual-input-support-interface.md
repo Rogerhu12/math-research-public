@@ -6,7 +6,7 @@
 
 ## 1. 发布文件和来源
 
-| 路径（topic 内） | bytes | SHA-256 |
+|路径（topic 内）|bytes|SHA-256|
 |---|---:|---|
 | `computations/geometry_20261116_finite_trace_actual_input_support_linear.mjs` | 6246 | `e16be66d2a7ab528a31cb643702864c6fae493bbfc3059f6c18419d9dec485f3` |
 | `computations/geometry_20261116_original64_input_support_finite_trace_flow.mjs` | 9504 | `14c691bec5ca228495027185ed642730d90d17ce65467ac76662c9407cd7d960` |
@@ -80,11 +80,11 @@ dt[i*Kdim+k]+=z*T[j*Kdim+k];
 
 [R523 证明](../results/R523-actual-tangent-row-support-and-complete-linear-products.md) 给出三个局部正常返回承诺：
 
-| 实际分支 | 已证明的返回语义 |
+|实际分支|已证明的返回语义|
 |---|---|
-| 任一被用输入非有限 | 执行原完整三循环，保原输入及全部行列 |
-| 所有被用输入有限，最终某槽有限 | 该输出槽与原完整乘积的 binary64 词相同 |
-| 所有被用输入有限，最终某槽非有限 | 正无穷、负无穷、NaN 分类相同；不声明 NaN raw payload 相同 |
+|任一被用输入非有限|执行原完整三循环，保原输入及全部行列|
+|所有被用输入有限，最终某槽有限|该输出槽与原完整乘积的 binary64 词相同|
+|所有被用输入有限，最终某槽非有限|正无穷、负无穷、NaN 分类相同；不声明 NaN raw payload 相同|
 
 正负零都可被选为省略项，但原正零累计器在有限阶段不会变成负零。非零输入所形成的下溢乘积仍执行；有限输入所形成的乘积/加法溢出也仍执行。这里没有假设“输入有限，所以全部中间量有限”。
 
@@ -110,15 +110,15 @@ export function createOriginal64InputSupportFiniteTraceVariationalEngine(
 
 相对 R474 的完整文字差异只含下表；原完整数学函数正文没有其它编辑。
 
-| 位置 | 原 R474 | 新 R523 |
+|位置|原 R474|新 R523|
 |---|---|---|
-| 来源注释 | R474 finite linear | R523 actual T-row support |
-| helper import | completeZeroElidingLinear / newZeroCoefficientLinearStatistics | completeInputSupportLinear / newInputSupportLinearStatistics |
-| 导出工厂 | createOriginal64ZeroElidingFiniteTraceVariationalEngine | createOriginal64InputSupportFiniteTraceVariationalEngine |
-| 统计初始化 | linear_zero_elision | linear_input_support |
-| 私有 linear | 原 helper 调用 | 新 helper 调用 |
-| 两处 implementation 字符串 | zero-eliding | input-support |
-| 范围文字 | R474 finite zero elision | R523 actual finite T-row support |
+|来源注释|R474 finite linear|R523 actual T-row support|
+|helper import|completeZeroElidingLinear / newZeroCoefficientLinearStatistics|completeInputSupportLinear / newInputSupportLinearStatistics|
+|导出工厂|createOriginal64ZeroElidingFiniteTraceVariationalEngine|createOriginal64InputSupportFiniteTraceVariationalEngine|
+|统计初始化|linear_zero_elision|linear_input_support|
+|私有 linear|原 helper 调用|新 helper 调用|
+|两处 implementation 字符串|zero-eliding|input-support|
+|范围文字|R474 finite zero elision|R523 actual finite T-row support|
 
 `copiedOriginalRoot`、`rhsWithJacobian`、`field`、`fromCaptured`、`oneOriginalStep`、observer、完整普通/cusp 调度保原字节。尤其每个原步骤仍先执行全部四次实际 no-J root/RHS、形成 nextState，再在其复制现场形成完整 Aa/Ab/Ac/Ad，随后用原 RK 表达式传播 ta/tb/tc/td 和 nextTangent。原完整两 mean、端口缩放和上游/下游全部列不变。
 
@@ -126,22 +126,22 @@ export function createOriginal64InputSupportFiniteTraceVariationalEngine(
 
 新统计 schema 为 `original64-finite-input-row-support-linear-v1`，共十四个数值计数。它们只反映实际调用和已到达语句，不由输入名称或假设的块结构预填。
 
-| 字段 | 真实含义 |
+|字段|真实含义|
 |---|---|
-| calls_started | 已完成原输出分配、进入 helper 记录的调用数 |
-| calls_completed | helper 正常 return 数，不表示输出有限 |
-| finite_input_calls | 实际 A 与被用 T 全部有限、进入合格分支数 |
-| original_complete_loop_calls | 已选原完整 fallback 的调用数 |
-| actual_A_entries_checked | 实际检查过的 A 项数 |
-| actual_used_T_entries_checked | 实际检查过的 T 前 K 行项数，含发现非有限的项 |
-| zero_j_terms_skipped | 实际已选择并完成的零 A 段数 |
-| scalar_products_skipped | 零 A 段的 K 项，加已完成非零 A 段内零 T 项 |
-| retained_j_terms_completed | 合格分支中整个保留段已完成数，含实际空支撑段 |
-| actual_nonzero_T_words_indexed | 资格扫描中实际有限非零 T 词的地址数 |
-| actual_zero_T_words_seen | 资格扫描中实际有限零 T 词数 |
-| T_rows_indexed | 已完整扫描且写完末偏移的 T 行数 |
-| zero_T_products_skipped_after_nonzero_A | 已完成非零 A 段内，实际省去的零 T 项数 |
-| retained_scalar_products_completed | 已完整返回的支撑内层段中的保留乘积数 |
+|calls_started|已完成原输出分配、进入 helper 记录的调用数|
+|calls_completed|helper 正常 return 数，不表示输出有限|
+|finite_input_calls|实际 A 与被用 T 全部有限、进入合格分支数|
+|original_complete_loop_calls|已选原完整 fallback 的调用数|
+|actual_A_entries_checked|实际检查过的 A 项数|
+|actual_used_T_entries_checked|实际检查过的 T 前 K 行项数，含发现非有限的项|
+|zero_j_terms_skipped|实际已选择并完成的零 A 段数|
+|scalar_products_skipped|零 A 段的 K 项，加已完成非零 A 段内零 T 项|
+|retained_j_terms_completed|合格分支中整个保留段已完成数，含实际空支撑段|
+|actual_nonzero_T_words_indexed|资格扫描中实际有限非零 T 词的地址数|
+|actual_zero_T_words_seen|资格扫描中实际有限零 T 词数|
+|T_rows_indexed|已完整扫描且写完末偏移的 T 行数|
+|zero_T_products_skipped_after_nonzero_A|已完成非零 A 段内，实际省去的零 T 项数|
+|retained_scalar_products_completed|已完整返回的支撑内层段中的保留乘积数|
 
 T 的两个词计数和完整行计数也可能来自后来遇到非有限项的部分扫描；不能把它们全解释成成功快路径的支撑量。后两个乘积计数只在整段内层循环正常返回之后增加，故中断时不假造部分完成 k。
 

@@ -8,11 +8,11 @@
 
 本次正式运行源是三个小文件：
 
-| 路径 | bytes | SHA-256 |
+|路径|bytes|SHA-256|
 |---|---:|---|
-| computations/geometry_20261116_same_C_recomputed_fixed_query_consumer.py | 7655 | 0cda42f08ae866c9c002fd396240399a9e2193378f44cd8939e26e7af45e6b4c |
-| computations/root_20261116_same_C_recomputed_tail_metric_source_views.py | 9454 | 3c282629dbad2c9b77c8245f84a801570b143a8ebe4619a8c4033b3664cc6789 |
-| computations/r504-same-C-recomputed-tail-metric-source-plan.json | 38102 | 34436dfc5a6317a79b4a3b86673112b26888baaf3ccc1e7c0376acf3c34e69c3 |
+|computations/geometry_20261116_same_C_recomputed_fixed_query_consumer.py|7655|0cda42f08ae866c9c002fd396240399a9e2193378f44cd8939e26e7af45e6b4c|
+|computations/root_20261116_same_C_recomputed_tail_metric_source_views.py|9454|3c282629dbad2c9b77c8245f84a801570b143a8ebe4619a8c4033b3664cc6789|
+|computations/r504-same-C-recomputed-tail-metric-source-plan.json|38102|34436dfc5a6317a79b4a3b86673112b26888baaf3ccc1e7c0376acf3c34e69c3|
 
 展开的六个程序仅按完整计划在实际Actions computations下生成。它们每件小于100000 B；不把原算法五万字无改动正文复制到Git。完整plan本身保存每条before/after/count和旧/新全文身份，是本次完整差异，不是哈希替代被修改片段。
 
@@ -31,39 +31,39 @@ generator沿原R495 metadata generator，只换明确新schema/frame/plan角色�
 
 ### 七件实际生成依赖
 
-| 文件 | bytes | SHA-256 |
+|文件|bytes|SHA-256|
 |---|---:|---|
-| geometry_20261116_same_C_refined_metric_family_bridge.py | 12303 | 06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74 |
-| geometry_20261116_same_C_refined_leaf_target_and_cut.py | 35549 | a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7 |
-| geometry_20261116_complete_coast_bernstein_enclosures.py | 18291 | 3730c62b5c1a40fb594c9a2d9ed95a523a9134f12eb0b8def59c764d79e3edae |
-| geometry_20261116_same_C_refined_head_tail_queries.py | 29687 | 2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580 |
-| geometry_20261116_same_C_recomputed_fixed_query_consumer.py | 7655 | 0cda42f08ae866c9c002fd396240399a9e2193378f44cd8939e26e7af45e6b4c |
-| geometry_20261115_current_C_ten_live_query_complete_metric.py | 55040 | 77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892 |
-| geometry_20261115_same_job_C_live_query_provider.py | 31603 | 07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9 |
+|geometry_20261116_same_C_refined_metric_family_bridge.py|12303|06656a5ed8bd020d7ab476ed9790f8fc9e4e75d3e7f61ef9c9cc1fb765ddfc74|
+|geometry_20261116_same_C_refined_leaf_target_and_cut.py|35549|a7b1bd9d64db43986b5718d664dc6209227cd89a0cd9fb490e8dc6f9f4482aa7|
+|geometry_20261116_complete_coast_bernstein_enclosures.py|18291|3730c62b5c1a40fb594c9a2d9ed95a523a9134f12eb0b8def59c764d79e3edae|
+|geometry_20261116_same_C_refined_head_tail_queries.py|29687|2ab6b97fc77c520ed8b888d31a766d9e4e744fb40dc8af46dfd4d287f015b580|
+|geometry_20261116_same_C_recomputed_fixed_query_consumer.py|7655|0cda42f08ae866c9c002fd396240399a9e2193378f44cd8939e26e7af45e6b4c|
+|geometry_20261115_current_C_ten_live_query_complete_metric.py|55040|77be1d98c7401c4d0962adae7b824fd22c66b3a0127885b080859edc0f4a7892|
+|geometry_20261115_same_job_C_live_query_provider.py|31603|07fc4e41a6318c43a6e03313356df4df7538ccd5ea110406434b2e420c09bcd9|
 
 这些是generator对直接helper的文字绑定；R489原provider、f12f及其全部祖先、当前field/CP/material源也必须按R495/R500真实传递闭包存在。七件表不替代科学closure。
 
 ### 六个精确baseline
 
-| role | R495实际basename | bytes / SHA-256 |
+|role|R495实际basename|bytes / SHA-256|
 |---|---|---|
-| fixed_original112 | geometry_20261116_refined_C_original112_fixed_metric.py | 52120 / c8729d2e07cb398c80c02d7aab6f5f7efb78d9607542fd17979720671552e110 |
-| live_original112 | geometry_20261116_refined_C_original112_live_metric.py | 57022 / 927ed104fa2d94a45531d42f5b5ab1927760e1ea832c4a038980968083c3c8ed |
-| live_resolution112 | geometry_20261116_refined_C_resolution112_live_metric.py | 57053 / 596bbacba0002351684960c21c0e2351e2c2e506482b9204cb9633fa29beaad1 |
-| live_completeM | geometry_20261116_refined_C_complete_M_live_metric.py | 57000 / b434a1032466ed2c40fc34cda7c8144008a068f654a5136989b102980681118f |
-| live_incrementalM | geometry_20261116_refined_C_incremental_M_live_metric.py | 57066 / 9933f4c76c33a8459ae3af11505682bcc0063a6ae2e6bd96b8296da6b0baf260 |
-| evidence | geometry_20261116_refined_C_fixed_target_metric_evidence.py | 64481 / ec52160b75526cf645fbca71858169c35d249941757d5483440020ac3ba8278d |
+|fixed_original112|geometry_20261116_refined_C_original112_fixed_metric.py|52120 / c8729d2e07cb398c80c02d7aab6f5f7efb78d9607542fd17979720671552e110|
+|live_original112|geometry_20261116_refined_C_original112_live_metric.py|57022 / 927ed104fa2d94a45531d42f5b5ab1927760e1ea832c4a038980968083c3c8ed|
+|live_resolution112|geometry_20261116_refined_C_resolution112_live_metric.py|57053 / 596bbacba0002351684960c21c0e2351e2c2e506482b9204cb9633fa29beaad1|
+|live_completeM|geometry_20261116_refined_C_complete_M_live_metric.py|57000 / b434a1032466ed2c40fc34cda7c8144008a068f654a5136989b102980681118f|
+|live_incrementalM|geometry_20261116_refined_C_incremental_M_live_metric.py|57066 / 9933f4c76c33a8459ae3af11505682bcc0063a6ae2e6bd96b8296da6b0baf260|
+|evidence|geometry_20261116_refined_C_fixed_target_metric_evidence.py|64481 / ec52160b75526cf645fbca71858169c35d249941757d5483440020ac3ba8278d|
 
 ### 六个精确新输出
 
-| role | 新basename | bytes | SHA-256 |
+|role|新basename|bytes|SHA-256|
 |---|---|---:|---|
-| fixed_original112 | geometry_20261116_recomputed_C_original112_fixed_metric.py | 52454 | 09c1bc45da87a299985368a4f6f3193a2b1cd48cbd42f4605b33e99319512a9b |
-| live_original112 | geometry_20261116_recomputed_C_original112_live_metric.py | 57288 | 7d47d97fcc1bdbedb5900c7b0eaf6f33713ad40713313173c8b96313d5beed10 |
-| live_resolution112 | geometry_20261116_recomputed_C_resolution112_live_metric.py | 57315 | 0bea4d3d69de45ff319f9e8e7e672cd83aaa89e77836c81b9c97a36cf8be5c89 |
-| live_completeM | geometry_20261116_recomputed_C_complete_M_live_metric.py | 57270 | f2fff4a5c72c61b147e007e301eef71d8c4c617355b75d12a5e705fc334e77fc |
-| live_incrementalM | geometry_20261116_recomputed_C_incremental_M_live_metric.py | 57330 | f9645484c3809bf08759ede6c49781336288e9313553f03f00ff3f1884a57d2d |
-| evidence | geometry_20261116_recomputed_C_fixed_target_metric_evidence.py | 65229 | 18a96d962da2fc3010e0b52144030a72e506bb6860fed7a953d94ac65b8e4a32 |
+|fixed_original112|geometry_20261116_recomputed_C_original112_fixed_metric.py|52454|09c1bc45da87a299985368a4f6f3193a2b1cd48cbd42f4605b33e99319512a9b|
+|live_original112|geometry_20261116_recomputed_C_original112_live_metric.py|57288|7d47d97fcc1bdbedb5900c7b0eaf6f33713ad40713313173c8b96313d5beed10|
+|live_resolution112|geometry_20261116_recomputed_C_resolution112_live_metric.py|57315|0bea4d3d69de45ff319f9e8e7e672cd83aaa89e77836c81b9c97a36cf8be5c89|
+|live_completeM|geometry_20261116_recomputed_C_complete_M_live_metric.py|57270|f2fff4a5c72c61b147e007e301eef71d8c4c617355b75d12a5e705fc334e77fc|
+|live_incrementalM|geometry_20261116_recomputed_C_incremental_M_live_metric.py|57330|f9645484c3809bf08759ede6c49781336288e9313553f03f00ff3f1884a57d2d|
+|evidence|geometry_20261116_recomputed_C_fixed_target_metric_evidence.py|65229|18a96d962da2fc3010e0b52144030a72e506bb6860fed7a953d94ac65b8e4a32|
 
 这些SHA来自对全部原文本逐literal count应用后的完整字节身份；没有执行生成的科学函数、AST或compile。实际Actions仍先核输入字节并再核真正写出的输出，不能以本地预览身份替代实际生成结果。
 
@@ -93,14 +93,14 @@ END_R504_RECOMPUTED_C_TAIL_METRIC_SOURCE_VIEWS
 
 ## 4. 六个实际科学schema与frame
 
-| role | source/result schema | compute中的必要frame |
+|role|source/result schema|compute中的必要frame|
 |---|---|---|
-| fixed_original112 | R504-same-C-recomputed-original112-fixed-query-complete-metric-v1 | BEGIN_R504_FIXED_ORIGINAL112_RECOMPUTED_C_METRIC / END_R504_FIXED_ORIGINAL112_RECOMPUTED_C_METRIC |
-| live_original112 | R504-same-C-recomputed-original112-live-query-complete-metric-v1 | BEGIN_R504_LIVE_ORIGINAL112_RECOMPUTED_C_METRIC / END_R504_LIVE_ORIGINAL112_RECOMPUTED_C_METRIC |
-| live_resolution112 | R504-same-C-recomputed-resolution112-live-query-complete-metric-v1 | BEGIN_R504_LIVE_RESOLUTION112_RECOMPUTED_C_METRIC / END_R504_LIVE_RESOLUTION112_RECOMPUTED_C_METRIC |
-| live_completeM | R504-same-C-recomputed-complete-M-live-query-complete-metric-v1 | BEGIN_R504_LIVE_COMPLETEM_RECOMPUTED_C_METRIC / END_R504_LIVE_COMPLETEM_RECOMPUTED_C_METRIC |
-| live_incrementalM | R504-same-C-recomputed-incremental-M-live-query-complete-metric-v1 | BEGIN_R504_LIVE_INCREMENTALM_RECOMPUTED_C_METRIC / END_R504_LIVE_INCREMENTALM_RECOMPUTED_C_METRIC |
-| evidence | R504-same-accurate-closed-target-recomputed-C-metric-evidence-v1 | BEGIN_R504_RECOMPUTED_C_FIXED_TARGET_EVIDENCE / END_R504_RECOMPUTED_C_FIXED_TARGET_EVIDENCE |
+|fixed_original112|R504-same-C-recomputed-original112-fixed-query-complete-metric-v1|BEGIN_R504_FIXED_ORIGINAL112_RECOMPUTED_C_METRIC / END_R504_FIXED_ORIGINAL112_RECOMPUTED_C_METRIC|
+|live_original112|R504-same-C-recomputed-original112-live-query-complete-metric-v1|BEGIN_R504_LIVE_ORIGINAL112_RECOMPUTED_C_METRIC / END_R504_LIVE_ORIGINAL112_RECOMPUTED_C_METRIC|
+|live_resolution112|R504-same-C-recomputed-resolution112-live-query-complete-metric-v1|BEGIN_R504_LIVE_RESOLUTION112_RECOMPUTED_C_METRIC / END_R504_LIVE_RESOLUTION112_RECOMPUTED_C_METRIC|
+|live_completeM|R504-same-C-recomputed-complete-M-live-query-complete-metric-v1|BEGIN_R504_LIVE_COMPLETEM_RECOMPUTED_C_METRIC / END_R504_LIVE_COMPLETEM_RECOMPUTED_C_METRIC|
+|live_incrementalM|R504-same-C-recomputed-incremental-M-live-query-complete-metric-v1|BEGIN_R504_LIVE_INCREMENTALM_RECOMPUTED_C_METRIC / END_R504_LIVE_INCREMENTALM_RECOMPUTED_C_METRIC|
+|evidence|R504-same-accurate-closed-target-recomputed-C-metric-evidence-v1|BEGIN_R504_RECOMPUTED_C_FIXED_TARGET_EVIDENCE / END_R504_RECOMPUTED_C_FIXED_TARGET_EVIDENCE|
 
 前五个metric的必要schema是source schema加-necessary-summary。evidence的measure result就是其source schema；measure input加-measure-input-v1，series input加-compare-input-v1，series result加-actual-series-v1。这些均是新source的实际schema，不用旧R495标签冒新路径。
 

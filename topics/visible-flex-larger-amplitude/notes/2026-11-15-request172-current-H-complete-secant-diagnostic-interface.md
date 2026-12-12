@@ -16,25 +16,25 @@
 
 下表 SHA256 均针对真实完整 UTF‑8 文件字节，包括文件末 LF。九份新源码独立命名；原 145 的 115 个源 pin 逐项保留，总计 124，原数学源不覆写。
 
-| 角色 | 文件 | 字节 | SHA256 |
+|角色|文件|字节|SHA256|
 |---|---|---:|---|
-| system | [exact_20261115_current_H_secant576_system.py](../computations/exact_20261115_current_H_secant576_system.py) | 28933 | 9933e75ab4a07e920f8784e36eae93345c3735cf11b5a90f86d0eaef3073f25e |
-| qr | [exact_20261115_current_H_secant576_chain_qr.py](../computations/exact_20261115_current_H_secant576_chain_qr.py) | 21973 | 0cc45afa1cec2f73d53e370cf8be7cd75a7ba9a1b6025da4724e2b2d0bde9036 |
-| hook | [geometry_20261115_current_H_secant_tail_client_hook.mjs](../computations/geometry_20261115_current_H_secant_tail_client_hook.mjs) | 65124 | 3f9feb2b0897f2da555780c74f5ca46fc76eb59e2e904d958a7195eb18e618ac |
-| client | [geometry_20261115_current_H_secant_tail_client.py](../computations/geometry_20261115_current_H_secant_tail_client.py) | 20766 | d76785f533de468b4b7eebbad160120fdc85be2138b4281388fc1f81269d2ad8 |
-| consumer | [exact_20261115_current_H_secant_decomposition.py](../computations/exact_20261115_current_H_secant_decomposition.py) | 34129 | 0eef38715c408048021c5a2a3b9402ca6970ca3759ee9e1b9959c311e19c36a3 |
-| height | [geometry_20261115_current_H_secant_height_path.py](../computations/geometry_20261115_current_H_secant_height_path.py) | 23764 | b1a202c543ae9d25288ce8f28e164d33517b586bd04332a2cd34fc3f5819753e |
-| driver | [geometry_20261115_six_control_current_H_secant_full112.py](../computations/geometry_20261115_six_control_current_H_secant_full112.py) | 47148 | 7a6b9d0784e358b2f38bfbcdaddeabf32701f36b66b34769f7d51543bff0b5f1 |
-| launch | [root_20261115_current_H_secant_run.py](../computations/root_20261115_current_H_secant_run.py) | 13807 | 442ab034d513285e054356fe5cc499aca544d303e51888aac0461f6c3bc02480 |
-| reader | [root_20261115_current_H_secant_scalar_readout.py](../computations/root_20261115_current_H_secant_scalar_readout.py) | 37271 | 0cb0dea52ef00bb924afcd47145ab49c627efec36ee59c6c9e3d8710dfcbcc11 |
+|system|[exact_20261115_current_H_secant576_system.py](../computations/exact_20261115_current_H_secant576_system.py)|28933|9933e75ab4a07e920f8784e36eae93345c3735cf11b5a90f86d0eaef3073f25e|
+|qr|[exact_20261115_current_H_secant576_chain_qr.py](../computations/exact_20261115_current_H_secant576_chain_qr.py)|21973|0cc45afa1cec2f73d53e370cf8be7cd75a7ba9a1b6025da4724e2b2d0bde9036|
+|hook|[geometry_20261115_current_H_secant_tail_client_hook.mjs](../computations/geometry_20261115_current_H_secant_tail_client_hook.mjs)|65124|3f9feb2b0897f2da555780c74f5ca46fc76eb59e2e904d958a7195eb18e618ac|
+|client|[geometry_20261115_current_H_secant_tail_client.py](../computations/geometry_20261115_current_H_secant_tail_client.py)|20766|d76785f533de468b4b7eebbad160120fdc85be2138b4281388fc1f81269d2ad8|
+|consumer|[exact_20261115_current_H_secant_decomposition.py](../computations/exact_20261115_current_H_secant_decomposition.py)|34129|0eef38715c408048021c5a2a3b9402ca6970ca3759ee9e1b9959c311e19c36a3|
+|height|[geometry_20261115_current_H_secant_height_path.py](../computations/geometry_20261115_current_H_secant_height_path.py)|23764|b1a202c543ae9d25288ce8f28e164d33517b586bd04332a2cd34fc3f5819753e|
+|driver|[geometry_20261115_six_control_current_H_secant_full112.py](../computations/geometry_20261115_six_control_current_H_secant_full112.py)|47148|7a6b9d0784e358b2f38bfbcdaddeabf32701f36b66b34769f7d51543bff0b5f1|
+|launch|[root_20261115_current_H_secant_run.py](../computations/root_20261115_current_H_secant_run.py)|13807|442ab034d513285e054356fe5cc499aca544d303e51888aac0461f6c3bc02480|
+|reader|[root_20261115_current_H_secant_scalar_readout.py](../computations/root_20261115_current_H_secant_scalar_readout.py)|37271|0cb0dea52ef00bb924afcd47145ab49c627efec36ee59c6c9e3d8710dfcbcc11|
 
 运行件：
 
-| 角色 | 文件 | 字节 | SHA256 |
+|角色|文件|字节|SHA256|
 |---|---|---:|---|
-| recipe | [actual119-batch3-current-H-secant172-lambda0p001-recipe.json](../computations/actual119-batch3-current-H-secant172-lambda0p001-recipe.json) | 8030 | 52841cec83b89d34e882e6db4731eec89e77bf6fcbf2e617856a77f6b4eb0e26 |
-| request | [public-six-control-current-H-secant-request.json](../computations/public-six-control-current-H-secant-request.json) | 32271 | e6971124f64840a1806a15719c2c8e23a72eedec80b0b6408228e008d62e4f5e |
-| workflow | [visible-larger-public-current-H-secant.yml](../../../.github/workflows/visible-larger-public-current-H-secant.yml) | 29786 | 568e076381718ca66d29b42caf34074c0c256efc2eb19ed31e4f52193aa4a5cf |
+|recipe|[actual119-batch3-current-H-secant172-lambda0p001-recipe.json](../computations/actual119-batch3-current-H-secant172-lambda0p001-recipe.json)|8030|52841cec83b89d34e882e6db4731eec89e77bf6fcbf2e617856a77f6b4eb0e26|
+|request|[public-six-control-current-H-secant-request.json](../computations/public-six-control-current-H-secant-request.json)|32271|e6971124f64840a1806a15719c2c8e23a72eedec80b0b6408228e008d62e4f5e|
+|workflow|[visible-larger-public-current-H-secant.yml](../../../.github/workflows/visible-larger-public-current-H-secant.yml)|29786|568e076381718ca66d29b42caf34074c0c256efc2eb19ed31e4f52193aa4a5cf|
 
 R360 原证明为 13761 字节，SHA256 f11d3084cc2d2d651d1c61dbe1ce9dd35a195e2cde4b4535e12f522d2d998ad7，原公开提交 4260114d9c1196881d11ad1433278fc0df3a1e54。工作流显式 sparse 取出该证明并核原字节，不能只凭请求里一句 proof 名称通过。
 
@@ -59,12 +59,12 @@ $$
 
 四数学输入从历史提交 8bd267107cc8710d371f3b62c02986655ac965b0 的真实 blob 恢复到本 job 独占临时目录，逐原字节核验：
 
-| 原输入 | 字节 | SHA256 | 当前作用 |
+|原输入|字节|SHA256|当前作用|
 |---|---:|---|---|
-| accepted | 2614352 | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff | 原构造与来源输入 |
-| prepared | 4220043 | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 | 原完整初猜构造输入 |
-| tail_anchor | 6815 | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 | 仅原初猜资料，不是本次 H 响应/J |
-| tail_config | 2161 | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 | 原 112 模、spacing 2、2048 角、32/10/2e−9 配置 |
+|accepted|2614352|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|原构造与来源输入|
+|prepared|4220043|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|原完整初猜构造输入|
+|tail_anchor|6815|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|仅原初猜资料，不是本次 H 响应/J|
+|tail_config|2161|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|原 112 模、spacing 2、2048 角、32/10/2e−9 配置|
 
 另恢复原 ledger-ready 109004 字节 / 563a99973230a7f15d1c1ba8537edae34bc02158a0cfff90160d37f57e3ab2f6，以及 stored-ready 29774 字节 / c1c44f2384845c25d2dcb0ec7127934fa46b54aa74613efcd6f9f6bcf0eb541d。请求保真实历史路径与 Git blob；两者经原环境变量交给真实旧冻结几何消费者，不自行重造。
 
@@ -133,7 +133,7 @@ $$
 
 全行顺序不抽样：
 
-| 区块 | 行数 | global 行号与矩阵作用 |
+|区块|行数|global 行号与矩阵作用|
 |---|---:|---|
 | cut | 112 | 0…111；$q_{0,Q}$ |
 | stage n=0…575 | 每块 224 | $112+224n+j$；$-q_n+J_nq_{n+1}$ |
@@ -149,15 +149,15 @@ $$
 
 每个真实请求、迭代及观察对象有独立目录，不复用上轮文件名承载当前数组。核心小 schema 为：
 
-| 对象 | schema |
+|对象|schema|
 |---|---|
-| 当前诊断模型 | current-H-secanted-model-input-v1 |
-| 实际状态输入 | current-H-actual-state-input-v1 |
-| 实际 noJ 返回 | current-H-actual-noJ-observation-v1 |
-| 原十档循环观察 | current-H-actual-ten-trial-loop-observation-v1 |
-| 准确分解总结果 | current-H-complete-original576-secant-decomposition-v1 |
-| 单个实际 trial 分解 | current-H-one-observed-trial-exact-decomposition-v1 |
-| 最终小读回 | request172-current-H-necessary-secant-scalar-readback-v2 |
+|当前诊断模型|current-H-secanted-model-input-v1|
+|实际状态输入|current-H-actual-state-input-v1|
+|实际 noJ 返回|current-H-actual-noJ-observation-v1|
+|原十档循环观察|current-H-actual-ten-trial-loop-observation-v1|
+|准确分解总结果|current-H-complete-original576-secant-decomposition-v1|
+|单个实际 trial 分解|current-H-one-observed-trial-exact-decomposition-v1|
+|最终小读回|request172-current-H-necessary-secant-scalar-readback-v2|
 
 其中 secanted 是当前冻结字段字面，不是另一个未实现 schema。model 绑定实际 snapshot/result、当前 QR result、完整 current-state SHA、当前矩阵 SHA、H/target/sigma、来源和 R360 SHA。
 

@@ -51,11 +51,11 @@ The already completed independent 8192-cell interval mark calculation is retaine
 
 The root independently executed all three unchanged original half-period Gauss–Codazzi/Cartesian budgets, amplitude.000006, physical depth.11,24 recorded radial intervals, with the fullπ material half-circle and actual half-turn return. The algorithms enforce no reflection about either planar axis. Every original budget completed naturally in V8; these are not native-run claims.
 
-| angular half-period nodes | radial steps | actual Gram diagnostic | actual sampled C | form C | minimum hoop normal curvature | curvature determinant gap | departure from angular reflection | frame departure |
+|angular half-period nodes|radial steps|actual Gram diagnostic|actual sampled C|form C|minimum hoop normal curvature|curvature determinant gap|departure from angular reflection|frame departure|
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1024 | 800 | 0.00006162932166876235 | 5.0000000225202905 | 5 | 0.2846539864796167 | 0.05949911011173539 | 0.042195233288968126 | 3.896596104668859e-7 |
-| 2048 | 1600 | 0.000039042692041309224 | 6.3701825206282345 | 5 | 0.2846702475773353 | 0.213976937321298 | 0.04224165458320428 | 3.8965961191017584e-7 |
-| 4096 | 3200 | 0.0000028725035442125267 | 5.000000000393796 | 5 | 0.2846703663029996 | 0.020941723806253004 | 0.0422416544660722 | 3.89659614907778e-7 |
+|1024|800|0.00006162932166876235|5.0000000225202905|5|0.2846539864796167|0.05949911011173539|0.042195233288968126|3.896596104668859e-7|
+|2048|1600|0.000039042692041309224|6.3701825206282345|5|0.2846702475773353|0.213976937321298|0.04224165458320428|3.8965961191017584e-7|
+|4096|3200|0.0000028725035442125267|5.000000000393796|5|0.2846703663029996|0.020941723806253004|0.0422416544660722|3.89659614907778e-7|
 
 The intermediate grid's C6.37018 and larger determinant error are retained. These finite derivatives do not certify the analytic curvature bound or the closed-body error target; the exact SG construction and the proof above supply the stated local theorem. No interval whole-body normal-tube check is claimed. In particular, the finest numerical Gram diagnostic still exceeds1ppm and is not counted as a completed global representation.
 
@@ -63,20 +63,20 @@ The intermediate grid's C6.37018 and larger determinant error are retained. Thes
 
 The two new modules are the actual files from pure packet081e619ee714f72d976a3872745b0874cbfa21aa. The mark reader is from b80a1bc4d3bf51fd2a5ef3e9a1485c9d65cf8eb9. All regular imports used by the root are listed here; existing main parents remain at their original paths.
 
-| path relative to computations/reverse_6b811939/circle_front | UTF-8 bytes | Git blob |
+|path relative to computations/reverse_6b811939/circle_front|UTF-8 bytes|Git blob|
 |---|---:|---|
-| weak_variable_cylinder.js | 3840 | 8096090441b37c5715486f294f84b183610be466 |
-| weak_verified_strip.js | 10328 | 6ce95cce54a7ebc46666cc461bc0ff7537be80e0 |
-| weak_asymmetric_true_waist.js | 2006 | 028690607133f75fbd671c14b69c867869700d2b |
-| weak_asymmetric_signed_belt.js | 3623 | 36f132759a8f2cb2fd84f9b28fef8f6424eefd5b |
-| coherent_d2_strip.js | 1651 | 1952f0e8fa10df55db95c8875ee61a3f4a69cdb1 |
-| weak_variable_cold_boundary.js | 5511 | 18ac0b9c33d4028e6a4a96557de5236083998e30 |
-| explicit_flexible_cap.js | 3548 | c5fb0a0fb7fa089783117d55f21fb9fd248020dc |
-| weak_variable_smooth_radius.js | 1572 | 2cb5fe744de2c3e3c3dae5f957236502e5a7d6d5 |
-| material.js | 2226 | 3dae1e742b36aeed43f4f2c11417cf76e9ab3b4f |
-| hard_prefix.js | 1842 | d68fa3105c61711428618d4c275f09b63dd90c3e |
-| ../r389_receiver_core.js | 2742 | 355ca08255b835eff922e124cfc0f035774772ef |
-| weak_one_radian_mark.js | 719 | 5e05bb6ea5cc940dd6f04af70b82feea9b9090c8 |
+|weak_variable_cylinder.js|3840|8096090441b37c5715486f294f84b183610be466|
+|weak_verified_strip.js|10328|6ce95cce54a7ebc46666cc461bc0ff7537be80e0|
+|weak_asymmetric_true_waist.js|2006|028690607133f75fbd671c14b69c867869700d2b|
+|weak_asymmetric_signed_belt.js|3623|36f132759a8f2cb2fd84f9b28fef8f6424eefd5b|
+|coherent_d2_strip.js|1651|1952f0e8fa10df55db95c8875ee61a3f4a69cdb1|
+|weak_variable_cold_boundary.js|5511|18ac0b9c33d4028e6a4a96557de5236083998e30|
+|explicit_flexible_cap.js|3548|c5fb0a0fb7fa089783117d55f21fb9fd248020dc|
+|weak_variable_smooth_radius.js|1572|2cb5fe744de2c3e3c3dae5f957236502e5a7d6d5|
+|material.js|2226|3dae1e742b36aeed43f4f2c11417cf76e9ab3b4f|
+|hard_prefix.js|1842|d68fa3105c61711428618d4c275f09b63dd90c3e|
+|../r389_receiver_core.js|2742|355ca08255b835eff922e124cfc0f035774772ef|
+|weak_one_radian_mark.js|719|5e05bb6ea5cc940dd6f04af70b82feea9b9090c8|
 
 The mark reader additionally uses the already reviewed weak_focal_cells.js; its8192-cell result predates this application. The unchanged numerical entry points are `weak_asymmetric_true_waist.bound()` and `weak_asymmetric_signed_belt.run(.000006,Q,steps,.11,24,false)` at the three declared grids. The literal physical algorithms reconstruct their own fields; no generated field or fitted control arrays are stored.
 

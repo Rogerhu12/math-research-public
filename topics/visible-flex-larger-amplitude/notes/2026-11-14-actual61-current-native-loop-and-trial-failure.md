@@ -22,12 +22,12 @@
 
 下表全部数值来自原 `native_trace.jsonl`、`native_trials.jsonl` 及桥的原摘要，不是本地重新算范数。迭代编号从 0 起。
 
-| 原 iteration | 当前 fresh with-J 的原范数 | 原 no-J 试步结局 | 接受步长 | 接受时原 no-J 范数 |
+|原 iteration|当前 fresh with-J 的原范数|原 no-J 试步结局|接受步长|接受时原 no-J 范数|
 |---|---:|---|---:|---:|
-| 0 | 0.00018359565445185818 | 第 0 个试步接受 | 1 | 0.00016781299431962708 |
-| 1 | 0.00016781299431962708 | 第 0 个试步接受 | 1 | 0.00008541616009257574 |
-| 2 | 0.00010439752900203701 | 前 4 个拒绝，第 4 个接受 | 0.0625 | 0.000103579366549043 |
-| 3 | 0.00007952539043101878 | 原十个全部拒绝 | 无 | 无 |
+|0|0.00018359565445185818|第 0 个试步接受|1|0.00016781299431962708|
+|1|0.00016781299431962708|第 0 个试步接受|1|0.00008541616009257574|
+|2|0.00010439752900203701|前 4 个拒绝，第 4 个接受|0.0625|0.000103579366549043|
+|3|0.00007952539043101878|原十个全部拒绝|无|无|
 
 特别是 actual59 的原 no-J 接受范数 `0.0001289424025918576`，与本次对同一 raw 状态第一次 fresh with-J 返回的 `0.00018359565445185818` 不相同。本轮也出现同样现象：iteration 1 接受的 no-J 范数，与下一轮 fresh with-J 范数不同；iteration 2 接受的 no-J 范数，与最后一轮 fresh with-J 范数也不同。
 
@@ -37,24 +37,24 @@
 
 原 iteration 3 的 baseNorm 恒为 `0.00007952539043101878`。以下十行均实际调用原 no-J evaluate 并返回完整 trialNorm，然后由原严格下降条件拒绝。
 
-| trial | 原步长 | 实际 trialNorm | 原分类 |
+|trial|原步长|实际 trialNorm|原分类|
 |---|---:|---:|---|
-| 0 | 1 | 0.00014334206176455237 | residual-not-decreasing |
-| 1 | 0.5 | 0.00024610326586060134 | residual-not-decreasing |
-| 2 | 0.25 | 0.00015302135233630825 | residual-not-decreasing |
-| 3 | 0.125 | 0.00014538746789703744 | residual-not-decreasing |
-| 4 | 0.0625 | 0.0000959704557361986 | residual-not-decreasing |
-| 5 | 0.03125 | 0.0001043157127567376 | residual-not-decreasing |
-| 6 | 0.015625 | 0.0001043157127567376 | residual-not-decreasing |
-| 7 | 0.0078125 | 0.000103579366549043 | residual-not-decreasing |
-| 8 | 0.00390625 | 0.000103579366549043 | residual-not-decreasing |
-| 9 | 0.001953125 | 0.000103579366549043 | residual-not-decreasing |
+|0|1|0.00014334206176455237|residual-not-decreasing|
+|1|0.5|0.00024610326586060134|residual-not-decreasing|
+|2|0.25|0.00015302135233630825|residual-not-decreasing|
+|3|0.125|0.00014538746789703744|residual-not-decreasing|
+|4|0.0625|0.0000959704557361986|residual-not-decreasing|
+|5|0.03125|0.0001043157127567376|residual-not-decreasing|
+|6|0.015625|0.0001043157127567376|residual-not-decreasing|
+|7|0.0078125|0.000103579366549043|residual-not-decreasing|
+|8|0.00390625|0.000103579366549043|residual-not-decreasing|
+|9|0.001953125|0.000103579366549043|residual-not-decreasing|
 
 最后三个 no-J trialNorm 与上轮已接受 no-J 范数相同，是实际浮点读数事实；不能仅凭标量相等断言三个完整试步状态相同、方向为零，或定位发生了哪一项舍入。最后当前 with-J 返回 `minA=0.9999999999759498,minD=0.9999999999999858`；这些是守卫读数，不是求解器条件数或残差精度界。
 
 ## 4. 四个真正当前状态的身份
 
-| iteration | 当前状态 raw SHA256 | snapshot result SHA256 |
+|iteration|当前状态 raw SHA256|snapshot result SHA256|
 |---|---|---|
 | 0 | `384de298d6274ef7a6f5bdbc4e6cf6ef9dee5fb9bffd020b7b60001463940e03` | `8414a098f9bbd87b373b50e9579c04d9c1af11f9c31a5c613c7db29452ed86d2` |
 | 1 | `78bd3880951910c473fa42b03bd87165b123e0339d4ced343f11e3ffb153caee` | `b49f483cf0e392850b220a93f843240ff5a7ace2a7b55910f2d7bea70bc350db` |
@@ -67,7 +67,7 @@
 
 以下原件来自已公开目录 [public-actions-43645948199-1-current576native](public-actions-43645948199-1-current576native/)。本地只将公开 UTF-8 原文逐字保存、核字节数及 SHA；没有通过连接器传二进制。
 
-| 相对文件 | 字节数 | SHA256 |
+|相对文件|字节数|SHA256|
 |---|---:|---|
 | `native-current576-damped/result.json` | 6891 | `b8754cc3c6f9635bd2f37da56d39811c2c8ef5442aa7947df89078cb416715ef` |
 | `native-current576-damped/current-correction-summary.json` | 12691 | `f75e96707b7af6f191777145108c646c9aa863082b882dbdfc5b15e316bceeed` |

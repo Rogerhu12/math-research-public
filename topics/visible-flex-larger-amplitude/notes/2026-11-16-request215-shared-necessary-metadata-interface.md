@@ -10,22 +10,22 @@ publication-files.json 是本次临时交付清单，供唯一发布者按准确
 
 下表中的computations、results、notes均相对于 topics/visible-flex-larger-amplitude；workflow位于仓库根的.github/workflows。源码直接基线是已发表204的93335 reader，完整diff附于同目录。5件均小于100KB。
 
-| 发布位置 | bytes | SHA256 |
+|发布位置|bytes|SHA256|
 |---|---:|---|
-| computations/root_20261116_native_simd_shared_metadata_necessary.py | 46653 | d2f2b000310f3e04f3a60e51e74000bcf32516ac50b1f1fac97a4534c06d028b |
-| results/R485-fixed-semantic-sharing-of-native128-necessary-metadata.md | 11765 | 936a5403b61cd318b7589610d47d0ca9a4c1f25d834aa367ad37c99453946fc5 |
-| computations/public-native-simd-shared-metadata-final128-request.json | 84775 | 2bceb3ea2e955e6e69293b718e7ad5b4ad05542190cf6b8bfd3f3f03b7ea0437 |
-| .github/workflows/visible-larger-public-native-simd-shared-metadata-final128.yml | 31916 | 7bf02c8bf75a273783c13f978079fb79b5bbae52a37d32905e808c36979bc984 |
+|computations/root_20261116_native_simd_shared_metadata_necessary.py|46653|d2f2b000310f3e04f3a60e51e74000bcf32516ac50b1f1fac97a4534c06d028b|
+|results/R485-fixed-semantic-sharing-of-native128-necessary-metadata.md|11765|936a5403b61cd318b7589610d47d0ca9a4c1f25d834aa367ad37c99453946fc5|
+|computations/public-native-simd-shared-metadata-final128-request.json|84775|2bceb3ea2e955e6e69293b718e7ad5b4ad05542190cf6b8bfd3f3f03b7ea0437|
+|.github/workflows/visible-larger-public-native-simd-shared-metadata-final128.yml|31916|7bf02c8bf75a273783c13f978079fb79b5bbae52a37d32905e808c36979bc984|
 
 本文为第五件 notes/2026-11-16-request215-shared-necessary-metadata-interface.md，其自身准确身份在外部publication-files.json，避免自引用hash。建议先发表reader／R485／本文，再由唯一发布者发表request与workflow，令正式push触发独立215。没有另加独审、fixture或本地短跑。
 
 固定204来源为189579b508930d99d9c2dbc481967fd972766919：
 
-| 旧件 | bytes | SHA256 |
+|旧件|bytes|SHA256|
 |---|---:|---|
-| root_20261116_native_simd_stats_qualified128_necessary.py | 37574 | 93335c21f6129b1f7ae5c62b2ae7db5e90039fcb30ccfdef1a3951985cb24ee7 |
-| public-native-simd-stats-qualified-final128-request.json | 76649 | 7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871 |
-| visible-larger-public-native-simd-stats-qualified-final128.yml | 31909 | b5854ae59730074bd2f634c011fec64d39e5c77498e0b9f537534dd117d07ce0 |
+|root_20261116_native_simd_stats_qualified128_necessary.py|37574|93335c21f6129b1f7ae5c62b2ae7db5e90039fcb30ccfdef1a3951985cb24ee7|
+|public-native-simd-stats-qualified-final128-request.json|76649|7e6f600e76ea5023c63e98fe0a3899e0eb532d7d65f672a59f5bc4411e9bd871|
+|visible-larger-public-native-simd-stats-qualified-final128.yml|31909|b5854ae59730074bd2f634c011fec64d39e5c77498e0b9f537534dd117d07ce0|
 
 旧204源文件不改。新request保所有原94 source_sha256名字与值，额外加入新reader一个，实际并集95。independent_new_source_count=1、total_source_count=95；原204的5／94及更早199的7／84均明确留在历史字段，不作为当前计数。未把request、proof、workflow算进运行source列表。
 
@@ -41,12 +41,12 @@ R446文件21458 B／96d5775cc6aaf0c5a5ad1b0be3d55b27b1975690fd4c56ca651f70438f78
 
 以下四件是当前215真正调用的冻结204活动来源，不是改名复制的新变体：
 
-| 角色 | basename | SHA256 |
+|角色|basename|SHA256|
 |---|---|---|
-| stage translation unit | geometry_20261116_native_simd_stats_qualified_stage128.cpp | eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e |
-| component launcher | geometry_20261116_native_simd_stats_qualified_final128.py | e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f |
-| same-job helper | geometry_20261116_native_simd_stats_qualified_final128_same_job.py | 8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c |
-| Node bridge | geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs | 718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471 |
+|stage translation unit|geometry_20261116_native_simd_stats_qualified_stage128.cpp|eca87efc267d692e401d2ed49904d3d8e73cc16cad12eb3ae24042328f81025e|
+|component launcher|geometry_20261116_native_simd_stats_qualified_final128.py|e5c85e6bf5e864de39b0675f997c716466ead0dd158a6c22b73c714257e7433f|
+|same-job helper|geometry_20261116_native_simd_stats_qualified_final128_same_job.py|8855ef79037bf552f44bd926e92ff5b2874fa17e8e35e1773c6344b71fd2c37c|
+|Node bridge|geometry_20261116_native_simd_stats_qualified_final128_bridge.mjs|718f1c475b4722eaddeae9eb5bf610c438f2a0c221a7e26e10850fbf00126471|
 
 完整request仍保f82三调用限定header、R445单Stats类型限定stage、R405／R414全部bit与SIMD核，以及原noJ／root／QR／RK／boundary／endpoint／audit源。没有改名义L与原C关系、没有三角恒等式替代literal表、没有删224列或两mean、没有改原误差／finite失败路径。
 
@@ -112,16 +112,16 @@ parsed／encoded／unique_pairs／original_canonical、ordinary、actual_error�
 
 只考虑如下实际语义关系，且两侧完整canonical字节相等、引用正文更短时采用：
 
-| 重复位置 | 同JSON目标 |
+|重复位置|同JSON目标|
 |---|---|
-| components[k].actual_parent_return.summary | components[k].original_summary |
-| actual_parent_return.temporary_file_manifest | components[k].original_fields.temporary_file_manifest |
-| actual_parent_return.temporary_file_count | components[k].original_fields.temporary_file_count |
-| actual_parent_return.temporary_total_bytes | components[k].original_fields.temporary_total_bytes |
-| actual_parent_return.component_budget | components[k].original_fields.budget |
-| post_owner_component_lifecycle.actual_final_state | owner.original_selected_fields.final_state128 |
-| post_owner_component_lifecycle.actual_packet | owner.original_selected_fields.input_packet |
-| post_owner_component_lifecycle.actual_packet_binding | owner.original_selected_fields.packet_binding |
+|components[k].actual_parent_return.summary|components[k].original_summary|
+|actual_parent_return.temporary_file_manifest|components[k].original_fields.temporary_file_manifest|
+|actual_parent_return.temporary_file_count|components[k].original_fields.temporary_file_count|
+|actual_parent_return.temporary_total_bytes|components[k].original_fields.temporary_total_bytes|
+|actual_parent_return.component_budget|components[k].original_fields.budget|
+|post_owner_component_lifecycle.actual_final_state|owner.original_selected_fields.final_state128|
+|post_owner_component_lifecycle.actual_packet|owner.original_selected_fields.input_packet|
+|post_owner_component_lifecycle.actual_packet_binding|owner.original_selected_fields.packet_binding|
 
 引用使用原same_necessary_metadata_at形式及被替换原值canonical bytes／SHA，目标不由header组移走。原exact_metadata_references仍在新固定处理之后运行；引用按其JSON指针解析，不是异步另取正文，也不是把数字编码成压缩字符串。R485命题485.2只为这些实际同值selected对象支付可逆性。
 
@@ -139,11 +139,11 @@ parsed／encoded／unique_pairs／original_canonical、ordinary、actual_error�
 
 三个RUNNER_TEMP子目录：
 
-| 用途 | 新basename |
+|用途|新basename|
 |---|---|
-| VISIBLE_OUT | visible-native-simd-shared-metadata-final215 |
-| VISIBLE_PARENT91 | actual91-shared-metadata-final215-parent |
-| 原78source恢复树 | native-simd-shared-metadata-final215-public-original-source |
+|VISIBLE_OUT|visible-native-simd-shared-metadata-final215|
+|VISIBLE_PARENT91|actual91-shared-metadata-final215-parent|
+|原78source恢复树|native-simd-shared-metadata-final215-public-original-source|
 
 活动helper仍把本次原科学工作放在VISIBLE_OUT/native-simd_stats_qualified_digit-final128-owned-work；probe放native-work；close在VISIBLE_OUT/native204-child-close.json。此处同一个新VISIBLE_OUT的父子路径由原helper构造，不指向旧204目录。
 
@@ -177,18 +177,18 @@ geometry_20261116_native_simd_stats_qualified_final128_same_job.py
 
 预算与门：
 
-| 项目 | 原值 |
+|项目|原值|
 |---|---|
-| 全科学绝对钟 | 19200 s |
-| owner／fresh replay reserve | 6000／1200 s |
-| component科学cap | stages8000、boundary600、endpoint600、audit1800 s |
-| 对应overhead上限 | 345、720、345、345 s |
-| cleanup/readback reserve | 120 s |
-| 原threads | 4 |
-| owner计划与容差 | 32方向×10trial、2e-9 |
-| rules周期 | 2700 s |
-| science step／job上限 | 330／350 min |
-| 原heap／workers／factor cap | 6144 MiB／2／2147483648 B |
+|全科学绝对钟|19200 s|
+|owner／fresh replay reserve|6000／1200 s|
+|component科学cap|stages8000、boundary600、endpoint600、audit1800 s|
+|对应overhead上限|345、720、345、345 s|
+|cleanup/readback reserve|120 s|
+|原threads|4|
+|owner计划与容差|32方向×10trial、2e-9|
+|rules周期|2700 s|
+|science step／job上限|330／350 min|
+|原heap／workers／factor cap|6144 MiB／2／2147483648 B|
 
 各cap仍受真实remaining clock裁剪，不能加和当额外时间。构造、fresh64 J/R273、导出、编译、owner/replay及全部组件仍同一个原绝对deadline。没有为读回再重开科学钟，budget用完也不是数学拒绝。
 

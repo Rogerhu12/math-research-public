@@ -32,14 +32,14 @@ candidate.
 
 The actual parent is request40:
 
-| Input | SHA-256 |
-| --- | --- |
-| Parent warm | c62a7f12db331993698ed7e5d9086193d8e43d399dbd98adb2b869430e19aeda |
-| Paired parent status | 30f19320351f37344c5e75c6dd8614707f26692c7888c2d0eafcdb532f24d359 |
-| Original prepared 699-node source | 0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714 |
-| Original accepted M96 source | b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff |
-| Actual T112 zero-height response/J | e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51 |
-| Actual T112 configuration | 01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5 |
+|Input|SHA-256|
+|---|---|
+|Parent warm|c62a7f12db331993698ed7e5d9086193d8e43d399dbd98adb2b869430e19aeda|
+|Paired parent status|30f19320351f37344c5e75c6dd8614707f26692c7888c2d0eafcdb532f24d359|
+|Original prepared 699-node source|0f94dd88b4ad43a58694e25c8dded46cddcf96939abae1dc21416adb50042714|
+|Original accepted M96 source|b4d2b98abc1da2dd149ca28e83ea17963a0d2a50b3c454baabc92f6229b412ff|
+|Actual T112 zero-height response/J|e788a28deca2720f1b530c0f60a9301578cc83398b8fbf8aa451df25f320ba51|
+|Actual T112 configuration|01930f3bcb365d77f7e7959b021b95e7c38a3f5c8d05671747ec6359349454c5|
 
 The entry remains geometry_20261114_twelve_query_qr_projection_warm.py,
 SHA-256 **4b768828f754f75d760980d596f198984e92f5ceac79832123c74e42985a5c67**.
@@ -52,15 +52,15 @@ nonlinear acceptance threshold is assigned to this continuation.
 
 The preserved new outputs are:
 
-| Output, relative to the public output directory | Bytes | SHA-256 |
-| --- | ---: | --- |
-| twelve-query-qr-warm/warm-001.json.gz | 4740550 | 3dd623e90edb97ff113bebddd09445d64b916626a8fb1821fd35e69beabdc317 |
-| twelve-query-qr-warm/driver-status.json | 528261 | 26272c6ca8e1a5ba1db2bb96cc749dca74cddc025bcd1a5a9864f149d4a16d04 |
-| twelve-query-qr-warm/model-000.json | 246935 | fe7523e69982312d339d0bf0b99626cb266ff6cb5b1b7dae648a2c1afdb47f17 |
-| physical-response/response-check.json | 321173 | 346a4f6a193b682f747c96dfb4408c62c17d4c4db850e8700717475d10db22d4 |
-| twelve-query-qr-warm/full-H-result.json.gz | 1328308 | 0e57a7c02c2f1ceb85538ae5e0b33db532ac2139b17caf730ed90c1926a29884 |
-| twelve-query-qr-warm/full-H-versus-C-comparison.json | 13430 | 5fc48cd7068d8b0b6f2f5e61bf673131ed6ed50195cac12cc7c957433db2a008 |
-| twelve-query-qr-warm/full-H-final-selected-evidence.json | 13013 | aa8f3da16825c34c3ae1492f6e890bad0bd593b427784e247c122dc7a427d79b |
+|Output, relative to the public output directory|Bytes|SHA-256|
+|---|---:|---|
+|twelve-query-qr-warm/warm-001.json.gz|4740550|3dd623e90edb97ff113bebddd09445d64b916626a8fb1821fd35e69beabdc317|
+|twelve-query-qr-warm/driver-status.json|528261|26272c6ca8e1a5ba1db2bb96cc749dca74cddc025bcd1a5a9864f149d4a16d04|
+|twelve-query-qr-warm/model-000.json|246935|fe7523e69982312d339d0bf0b99626cb266ff6cb5b1b7dae648a2c1afdb47f17|
+|physical-response/response-check.json|321173|346a4f6a193b682f747c96dfb4408c62c17d4c4db850e8700717475d10db22d4|
+|twelve-query-qr-warm/full-H-result.json.gz|1328308|0e57a7c02c2f1ceb85538ae5e0b33db532ac2139b17caf730ed90c1926a29884|
+|twelve-query-qr-warm/full-H-versus-C-comparison.json|13430|5fc48cd7068d8b0b6f2f5e61bf673131ed6ed50195cac12cc7c957433db2a008|
+|twelve-query-qr-warm/full-H-final-selected-evidence.json|13013|aa8f3da16825c34c3ae1492f6e890bad0bd593b427784e247c122dc7a427d79b|
 
 These are preserved producer/publication identities. Listing them is not
 a claim that this connector-only review independently hashed the large
@@ -89,13 +89,13 @@ queries at intervals 470, 471, 472, 473, 475, 477, 479, 480, and 481,
 and original collocation midpoints at 473, 475, and 477. Every query
 contains all 2048 original physical-angle samples.
 
-| Quantity in this one fixed model | Baseline C candidate | Selected complete-H candidate |
-| --- | ---: | ---: |
-| Damped objective | 44.28320644526789 | **44.27662694608533** |
-| Actual original directional derivative | -0.0020154585881280774 | **-0.008625583545194881** |
-| Damped model decrease | 0.0020120665597697326 | **0.008591565742343087** |
-| Final reserve-slack minimum | 8.465450562766819e-16 | **3.3584246494910985e-15** |
-| Final negative-slack count | 0 | 0 |
+|Quantity in this one fixed model|Baseline C candidate|Selected complete-H candidate|
+|---|---:|---:|
+|Damped objective|44.28320644526789|**44.27662694608533**|
+|Actual original directional derivative|-0.0020154585881280774|**-0.008625583545194881**|
+|Damped model decrease|0.0020120665597697326|**0.008591565742343087**|
+|Final reserve-slack minimum|8.465450562766819e-16|**3.3584246494910985e-15**|
+|Final negative-slack count|0|0|
 
 The helper was attempted, completed, and produced a usable direction.
 Its recorded complete action counts are A **212**, AT **105**, B **181**,
@@ -136,12 +136,12 @@ The independent exact-refinement reader fetched the two small original
 reports 000 and 032. The first is the center inverse (solve index 1);
 the last is solve index 33 for original B row **15317**.
 
-| Readout | Report 000 | Report 032 |
-| --- | ---: | ---: |
-| Original H residual L2 | 7.001149895483071e-10 | 1.2879118613795623e-10 |
-| Original H residual relative value | 6.996961997768729e-16 | 4.643556735686165e-16 |
-| Same-vector supplied/frozen A difference | 0 | 0 |
-| Same-vector supplied/frozen AT difference | 0 | 0 |
+|Readout|Report 000|Report 032|
+|---|---:|---:|
+|Original H residual L2|7.001149895483071e-10|1.2879118613795623e-10|
+|Original H residual relative value|6.996961997768729e-16|4.643556735686165e-16|
+|Same-vector supplied/frozen A difference|0|0|
+|Same-vector supplied/frozen AT difference|0|0|
 
 Both bind the stated QR/entry sources, actual40 parent pair, lambda 270,
 no extra column preconditioner, and one complete linearization. Their four
@@ -156,21 +156,21 @@ The first actual trial, alpha **1**, was accepted. Its unregularized
 predicted reduction was **0.008609889186131986**. Re-evaluation of the
 original nonlinear residual gave:
 
-| Readout | Actual value |
-| --- | ---: |
-| Current fixed-weight merit before | 44.28521851182767 |
-| Current fixed-weight merit after | 44.27560683679009 |
-| Actual decrease | **0.009611675037582756** |
-| Actual/predicted ratio | **1.116352932052175** |
-| Node domain failures | 0 |
-| Midpoint domain failures | 0 |
-| Original left RMS invalid queries | 0 of 698 |
-| Original right RMS invalid queries | 0 of 698 |
-| Original uniform-phi rho minimum | 0.16604058243275 |
-| Raw physical collocation maximum | **0.007110297531831894** |
-| Complete physical-angle boundary maximum | **7.934223734010612e-08** |
-| Left-boundary residual maximum | 0 |
-| Constant-state collocation maximum | 0 |
+|Readout|Actual value|
+|---|---:|
+|Current fixed-weight merit before|44.28521851182767|
+|Current fixed-weight merit after|44.27560683679009|
+|Actual decrease|**0.009611675037582756**|
+|Actual/predicted ratio|**1.116352932052175**|
+|Node domain failures|0|
+|Midpoint domain failures|0|
+|Original left RMS invalid queries|0 of 698|
+|Original right RMS invalid queries|0 of 698|
+|Original uniform-phi rho minimum|0.16604058243275|
+|Raw physical collocation maximum|**0.007110297531831894**|
+|Complete physical-angle boundary maximum|**7.934223734010612e-08**|
+|Left-boundary residual maximum|0|
+|Constant-state collocation maximum|0|
 
 Before the step, the physical maximum was **0.0071103080271700675**
 and the boundary maximum **7.997334910447051e-08**. These raw maxima
@@ -183,20 +183,20 @@ flow/Jacobian or alter the returned finite decision or residual bytes.
 The actual nonlinear midpoint construction and all original query checks
 remain in the trial evaluation.
 
-| Query kind | Interval | Original minimum beta-squared | Angle index |
-| --- | ---: | ---: | ---: |
-| Left RMS | 470 | 0.11865918481579207 | 0 |
-| Left RMS | 471 | 0.033511042449148376 | 0 |
-| Left RMS | 472 | 0.13633518160395597 | 0 |
-| Left RMS | 473 | 0.2821212589136618 | 87 |
-| Left RMS | 475 | 0.14744340949894275 | 22 |
-| Left RMS | 477 | 0.12204271364191199 | 970 |
-| Left RMS | 479 | 0.15435216827418097 | 991 |
-| Left RMS | 480 | 0.005372927139519534 | 0 |
-| Left RMS | 481 | 0.08276776836676403 | 11 |
-| Collocation midpoint | 473 | 0.0208697930947076 | 54 |
-| Collocation midpoint | 475 | 0.12324908677998947 | 22 |
-| Collocation midpoint | 477 | 0.33396148452879737 | 970 |
+|Query kind|Interval|Original minimum beta-squared|Angle index|
+|---|---:|---:|---:|
+|Left RMS|470|0.11865918481579207|0|
+|Left RMS|471|0.033511042449148376|0|
+|Left RMS|472|0.13633518160395597|0|
+|Left RMS|473|0.2821212589136618|87|
+|Left RMS|475|0.14744340949894275|22|
+|Left RMS|477|0.12204271364191199|970|
+|Left RMS|479|0.15435216827418097|991|
+|Left RMS|480|0.005372927139519534|0|
+|Left RMS|481|0.08276776836676403|11|
+|Collocation midpoint|473|0.0208697930947076|54|
+|Collocation midpoint|475|0.12324908677998947|22|
+|Collocation midpoint|477|0.33396148452879737|970|
 
 The left RMS fraction is the original **0.17267316464601146**.
 Midpoint entries use the actual collocation midpoint, not that fraction.
