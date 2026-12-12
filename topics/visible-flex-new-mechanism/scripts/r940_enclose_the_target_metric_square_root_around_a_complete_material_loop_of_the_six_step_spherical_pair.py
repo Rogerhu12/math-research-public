@@ -60,9 +60,12 @@ class Loop:
         self.radius=dy(rad);self.si=self.radius.sin();self.cs=self.radius.cos()
         self.e=normalize(av(vec));self.scale=sc;self.offset=off
         self.axes=A([av(x) for x in seed['axes']]);self.co=[av(x) for x in seed['physical'][:2]]
-        field=seed['field'];self.cc=[A([av(row) for row in x]) for x in field[:2]]
-        m=A([av(row) for row in seed['material'][0]])
-        self.cc[1][:len(m)]+=m
+        field=seed['field'].copy();m=seed['material'][0]
+        # Cover both the exact sum and the binary64 sum defining the certified material endpoint.
+        self.cc=[A([av(row) for row in x]) for x in field[:2]]
+        rounded=field[1,:len(m)]+m
+        for i in range(len(m)):
+            for j in range(3):self.cc[1][i,j]=(self.cc[1][i,j]+dy(float(m[i,j]))).union(dy(float(rounded[i,j])))
         self.bank=angular.polynomials(math.isqrt(len(self.cc[0]))-1)
     def value(self,angle):
         si,cs=angle.sin(),angle.cos();P=self.b*cs+self.c*si;v=-self.b*si+self.c*cs
