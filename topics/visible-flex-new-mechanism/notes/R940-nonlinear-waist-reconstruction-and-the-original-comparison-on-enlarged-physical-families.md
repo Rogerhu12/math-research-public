@@ -23,3 +23,21 @@ The stages below use one reference disk each. The reference and its tensor can m
 Maximum of the best relative directional gradient discrepancies 2.381834e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.204099757,-0.283339046,0.314262894,0.149194189,-0.0741471947,-0.0179884364,0.0775117093)$. The smallest sampled divided area is 0.53170690. Finite stages give neither an all-time path nor a reach bound.
 
 The new waist curvature changes sign. The largest focal sample on the last test is still greater than one despite training peaks below one. Continue directly from the last saved state with smoothed activation of the constraints and extra shoulder samples.
+
+## A smooth activation on the five shared disks
+
+**Numerical evidence.** Resume the final five positions of the preceding calculation. Extend the radial grid at the missed focal sites and use $\frac12(x+\sqrt{x^2+h^2})$ on the two focal sides and principal strain excesses. Retain the first harmonic at position 9. The reference and the seven shared quantities move in all blocks.
+
+Use [script](https://github.com/Rogerhu12/math-research-public/blob/e00865c870442c850c60ad517aefaffe3323ab84/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/e00865c870442c850c60ad517aefaffe3323ab84/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48903501550. Input annulus/pivot-1.npz SHA-256 44a892cef976002bfc20f7b3703ad868f39079c40e94ab7b7ae7d0f6c6a901b0 from archive 16584638237 SHA-256 3b5d11c227974e6ff21d2323211dc9a992efd2077a3af93fe950f200fbca822d. Output archive 16586360028 SHA-256 901d38a1916471c5334e2ed4c0c51e1440e27cf3ed04ba65f0d60a38cb251e65. pivot-0.npz SHA-256 20ae7c805ee5b0e38e755d569b0259f3eda72f534e42dc67694951c4581578fd, pivot-1.npz SHA-256 735f6a3d2f238b3a062204ec4e6a5f5ac472de3418ef29ed5556bdb2817221ee. 
+
+The stages below use one reference disk each. The reference and its tensor can move between stages. The first line uses the input. These are independent checks at 243 angles and 21 radial sites per span. Focal checks use 0.29872. The last two columns apply only to position zero.
+
+|stage|worst index|peak relative Gram|$v$|$\phi$|focal index|focal ratio|$v$|$\phi$|radius|half-chord gap|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|input|9|0.0014361896|0.15337440|0.23575632|9|1.005711|0.009986286|0.000000|1.493288626|0.8974139625|
+|0|9|0.00062977559|0.029258286|0.19013153|18|1.001782|0.02087733|0.03370368|1.493099202|0.8977967569|
+|1|9|0.00058104432|0.029258286|0.19013153|0|0.9888067|0.09268860|0.3335237|1.493081611|0.8977955788|
+
+Maximum of the best relative directional gradient discrepancies 8.446273e-9. Final shared data, in the order of the waist coefficients followed by the log square root of the polar determinant, are $(0.357296772,-0.530891646,0.411549619,0.166644779,-0.151706375,0.0276197068,0.351906300)$. The smallest sampled divided area is 0.31884932. Finite stages give neither an all-time path nor a reach bound.
+
+On the final audit the minimum divided vertical speed is above .08173, the minimum cylindrical margin above .17372, the focal maximum below .989 and the ratio of the sampled half-chord change to twice the initial sampled radius above .3006. The first step here is still missing a focal check between sites, with an independent peak over one. The second has no such sampled excess. The initial maximum of distance to the origin lies near $(.412626,.659415)$, while the worst tensor site for position 9 is close to the seam at $(.029258,.190132)$. The largest error on the five disks is about 581 ppm. This is a different comparison tensor from the 37-disk chord test. For a continuum one must price the true maps between the poses. For spatial resolution insert interior knots with the physical spline unchanged and enlarge the angle spaces as well.

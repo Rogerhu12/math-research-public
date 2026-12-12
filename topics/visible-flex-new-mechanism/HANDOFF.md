@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bd2e11296088ede43f6adfb8b38a5ece3fcbf9df。
+最近已读公开根与本题 README 的提交：4f98e0f690ed28c4b804db09a4e4e57adc1add30。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [联解后冻结三十七盘](notes/R940-the-frozen-physical-center-on-enlarged-real-disks-and-full-spatial-time-tests.md#refitting-the-physical-chords-while-preserving-the-linked-center) 145钟独谱.00272357、焦.99131、初半径1.492824，现检查试管.29866和全时谱.002848。
 
-[共同腰曲率与极点行列式联解](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-free-common-curvature-function-and-five-physical-positions) 五姿独谱.002722→.001437，焦1.00429。续光滑罚和肩点。
+[五姿光滑罚](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#a-smooth-activation-on-the-five-shared-disks) 独网谱.00058105，焦.98881，半径1.493082，腰差.897795。加十二径结点、四腰谐并另接真连续插值。
 
 [0.81ppm与整时开腰带](results/R940-the-thick-area-motion-has-an-open-strip-with-exact-full-metric-for-the-entire-time-interval.md) 同一闭球D₀<2.98、全程管≥.298，两末材签>.89981294492且异像，双端全谱和全时面积误<.81ppm，腰带开集整时全谱精确。也可在中途用非平面腰，两帽剪切待解。
 
