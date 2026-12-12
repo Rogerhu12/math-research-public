@@ -333,3 +333,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.763.** [An integral equation for several rotations and the exact index of its image at inert primes](results/R57-763.md). 把固定代数输入 g 写成多个整旋转差分之和，要求原像常数为零。只需这些旋转共同稠密生成，至 N 次所需乘 p 的最小幂次就是 max(0,⌊N/(p+1)⌋−e)。无须假设任何固定旋转非 Wieferich。
 
 - **R57.764.** [The square of one integral difference ideal at both types of primes, with sharp growing jet indices](results/R57-764.md). 取 m=p−χ₋₄(p)。在 mp^j 次截断中，两行 g 进入同一个二次差分整像所需的最小 p 幂次各为 max(0,p^j+j−e)。全级数落在该像内恰等价于原通常主部无限。分裂处给出精确 Euler 修正。
+
+- **R57.765.** [One zero-constant image with the same exact index at every degree for both splitting types](results/R57-765.md). 在分裂处给未知数加第一圈零迹条件后，两类素数的一次差分整像在任意 N 次截断均有原输入指数 max(0,⌊N/m⌋−e)。该条件在 m 的每个倍次只加一位。已证明任意合格前缀能逐次延长。
