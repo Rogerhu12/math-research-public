@@ -1,0 +1,9 @@
+[
+ {
+  "slug": "R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module",
+  "summary": "p≡3 模四、主系列标号为非平凡奇阶。若其平方特征及逆特征的两个显式模二有限和都非零且平方特征在二处非平凡，4p² 符号型每个该标号恰有一条模二可约的复特征线。直接用 Weierstrass 横坐标构造两个常数项，以 Hasse 正合列控制整个主分量。",
+  "gap": "还需在能检测原点的主系列阶上找到足够多这样的标号，或把一个这样的标号与同一原点处的大秩下界直接相交。",
+  "more": "计算两个二元和的乘积在乘法群上的反变换，给出可核实的高阶双非零条件，再用于任意奇二次导子的实际非整原点。",
+  "msg": "Count the entire reducible primary component by two binary character sums"
+ }
+]
