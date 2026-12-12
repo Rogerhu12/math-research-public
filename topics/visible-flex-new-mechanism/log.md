@@ -395,3 +395,5 @@
 - 2026-12-12 05:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两姿球面应力、共渐近方向与时间重根](results/R940-simultaneous-asymptotic-directions-locate-the-loss-of-ellipticity-for-a-common-spherical-metric.md)。无共同渐近给两姿全局满射；精确同g混号球每对必有共渐近，每个光滑时刻至少一个方向兼零法率时间导。
 
 - 2026-12-12 05:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [保同一极开片跨有限阶负曲率的唯一性](results/R940-two-coincident-polar-caps-cannot-separate-across-an-ordinary-finite-order-negative-curvature-birth.md)。完整纬圈法率不零、阶p≤2(j−2)时Cʲ等距解不能在过渡后分离。
+
+- 2026-12-12 05:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [渐近方向的一次真实C²小变形](results/R940-a-short-metric-correction-in-an-asymptotic-covector-square-can-be-made-small-in-two-physical-derivatives.md)。令幅δ，频率δ^(−3/4)，则正度量补量阶δ²，余O(δ^(5/2))，物理C²代价O(δ^(1/4))。原样迭代存在已量化的频率损失。
