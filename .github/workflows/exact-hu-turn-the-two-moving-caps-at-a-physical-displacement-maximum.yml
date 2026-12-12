@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: 66e2574b1c46d7b32ce023de2f99aa73f2a02a80
+          ref: b5c5f388563edb7a5a75a8137bd439efd04950ad
           fetch-depth: 1
           filter: blob:none
           persist-credentials: false
@@ -50,6 +50,7 @@ jobs:
             /topics/visible-flex-new-mechanism/scripts/r940_replace_the_incompatible_initial_and_terminal_hu_cores_by_bending_one_complete_material_disk_with_its_true_waist.py
             /topics/visible-flex-new-mechanism/scripts/r940_certify_one_whole_isometric_hu_bending_disk_with_both_macro_distances_and_all_core_and_hard_rolling_contacts.py
             /topics/visible-flex-new-mechanism/scripts/r940_fit_the_entire_free_Hu_annulus_between_two_separated_isometric_bending_disks_and_its_true_fixed_outer_side.py
+            /topics/visible-flex-new-mechanism/scripts/r940_unroll_two_parallel_leg_Hu_cores_through_complete_isometric_ruled_planes_with_a_uniform_normal_tube.py
             /topics/visible-flex-new-mechanism/scripts/r940_eliminate_every_free_hu_annular_vertex_by_an_equilibrated_exact_three_coordinate_chord_network.py
             /topics/visible-flex-new-mechanism/scripts/r940_change_actual_hu_latitude_lengths_at_fixed_annular_area_fractions_and_recheck_the_full_world_metric.py
             /topics/visible-flex-new-mechanism/scripts/r940_move_both_material_cap_sheets_using_the_two_directional_short_chord_windows_and_the_active_signed_rigid_witnesses.py
@@ -214,6 +215,9 @@ jobs:
           fetch_zip "repos/${{ github.repository }}/actions/artifacts/16602204205/zip" actual-bending-disk-pair.zip
           echo '50d01545fa191e7019e233e351e6f7608484cd55e839cb2234907d6aba849fa1  actual-bending-disk-pair.zip' | sha256sum -c -
           python -m zipfile -e actual-bending-disk-pair.zip actual-pose/attained-bending-caps
+          fetch_zip "repos/${{ github.repository }}/actions/artifacts/16603465635/zip" returned-macro-annulus.zip
+          echo '8fa6c42bfa56909116caff5afe8f301c5f211c68dceea131df470e93676286eb  returned-macro-annulus.zip' | sha256sum -c -
+          python -m zipfile -e returned-macro-annulus.zip actual-pose/attained-macro-annulus
           mkdir -p data/saved data/net
           python -m zipfile -e net.zip data/net
           python -m zipfile -e layers.zip data/saved
@@ -221,14 +225,14 @@ jobs:
           python -m zipfile -e states.zip data/parent
           python -m zipfile -e radial.zip data/radial
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.2.6 scipy==1.15.3 clarabel==0.11.1
-      - name: Fit every free annular control between the macro-certified disks and the returned true outer Hu cap
+      - name: Fit the new parallel-leg disks to the returned true outer cap with the initial chord stresses and required rolling supports
         run: |
           cd topics/visible-flex-new-mechanism/scripts
           python r940_fit_the_entire_free_Hu_annulus_between_two_separated_isometric_bending_disks_and_its_true_fixed_outer_side.py r940_install_the_actual_nonrigid_radial_velocity_of_complete_hu_latitudes_inside_the_two_moving_plate_sphere.py r940_continue_two_priceable_physical_angular_fields_to_finite_amplitude_on_the_closed_high_excess_hu_sphere.py r940_match_both_true_flat_angular_lines_across_the_large_excess_inner_lobe_and_the_retained_compact_core.py r940_integrate_one_radial_position_through_both_true_flat_ports_and_the_entire_closed_hu_cap.py r940_retain_the_inner_two_natural_lines_and_match_a_new_outer_high_curvature_lobe_of_the_closed_hu_sphere.py r940_continue_the_saved_finite_hu_world_on_a_new_outer_lobe_with_both_true_common_metric_windows.py r940_bind_both_independent_phases_of_an_attained_hu_cap_to_one_strictly_thick_closed_physical_motion.py r940_open_the_complete_chiral_circle_fields_of_the_attained_hu_world_and_its_full_registered_mean_tensor.py r940_reconstruct_nonplanar_hu_latitudes_by_their_exact_closed_normalized_tangent_field_and_arclength_density.py r940_couple_genuine_spatial_hu_latitude_fields_and_one_complete_radial_material_phase_on_each_disk.py r940_move_both_real_hu_inner_plates_across_three_complete_annuli_and_price_the_frozen_metric_area_and_total_mean_curvature.py "$GITHUB_WORKSPACE/data/parent" "$GITHUB_WORKSPACE/data/physical" "$GITHUB_WORKSPACE/data/radial" "$GITHUB_WORKSPACE/results" "$GITHUB_WORKSPACE/actual-pose"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: both-macro-disks-and-the-physical-Hu-transition-annulus-${{ github.run_id }}
+          name: parallel-leg-Hu-disks-and-the-changed-physical-annulus-${{ github.run_id }}
           path: results
           if-no-files-found: error
           retention-days: 30
