@@ -86,3 +86,17 @@ give $h\preceq G_u\preceq M h$ everywhere, including the bent shoulders and both
 In this scaled motion the actual terminal marked chord exceeds **5.05610636**, $\delta_{\rm mat}>.71105994D_0$ for both signs, and $\delta_E>.45709907D_0$. The scale and the chosen curvature law specify one complete continuous family, so each inequality refers to the same material map, fixed metric and initial diameter. Achieving one part per million remains open.
 
 The source exposes `--complete-proof` for the all-domain calculation and `--complete-world` for the explicit two-jets of both caps, the whole annulus, and the ordered cross-pair audit.
+
+## A full motion with spectral error below .155300 and marked displacement above .301488 of its initial diameter
+
+Use the same long, rounded capsule, the same initial material coordinates, and curvature \(c\kappa_0(s)\). Let \(c=1-.416t\) on the full time interval. Set \(d=.584\), \(M=2.827\), \(B=M/[1+d(M-1)]\), and use the actual world scale \(\sigma(c)^2=M/[1+c(M-1)]\). This is a nonconstant continuous physical motion of the entire embedded sphere. Since \(\sigma\ge1\), it inherits the all-time two-sided rolling radius \(R=.270259\). Its unscaled initial diameter is below 2.641370409.
+
+For \(z=-\kappa_0x\) on the bent part choose a fixed tensor \(h\) with longitudinal entry \((1+z)(1+dz)\), the original transverse entry and zero cross entry. On the straight and rounded caps take the initial metric. These agree across their common seams. Put \(g=(1+B)h/2\). Setting \(y=(1-d)z/(1+dz)\) and \(\tau=(c-d)/(1-d)\) gives \(0\le y\le B-1\), \(1+cz=(1+dz)(1+\tau y)\), and \(\sigma^2=B/[1+\tau(B-1)]\). The preceding pointwise inequalities with \(M\) replaced by \(B\) now give \(h\preceq G_t\preceq B h\) everywhere. The error against this one fixed \(g\) is at most \((B-1)/(B+1)<.155299749\). Smoothing the static tensor costs arbitrarily little inside the stated .155300 bound.
+
+Use the same two marked material points for the entire movie. At both cap signs choose the rounded station whose true turn is \(\theta=1.3\) and the registered meridian point corresponding to the flat side \(x=0\) with outward section normal in the positive \(x\) direction. The correspondence is independent of \(c\), since the section and the registered rounding functions \(A,B_{\rm ax}\) are fixed. By reflection the exact unscaled half-chord equals
+\[
+ C_x(c)+(.94+B_{\rm ax})\cos(c\phi)+A\sin(c\phi), \qquad \phi=k(.4+.004).
+\]
+Here \(C_x(c)\) is the centerline's first coordinate at the end of the taper. The circular part gives \(\sin(.4kc)/(kc)\). The remaining taper contributes between \(.008\cos(c\phi)\) and \(.008\cos(.4kc)\). Integrating the positive excess \(1-r_*\theta'\) through the rounding gives \(r_*(1-\cos\theta)\le A\le r_*(1-\cos\theta)+.0002\) and \(r_*\sin\theta\le B_{\rm ax}\le r_*\sin\theta+.0002\).
+
+The outward interval evaluation at the two actual endpoints gives an initial half-chord below .813687818 and a scaled terminal half-chord above 1.610030232. Every Euclidean rigid motion has maximum discrepancy on these two marks at least the increase of their half-chord. Every rigid placement of the initial surface has diameter below 2.641370409, giving the corresponding unmarked Hausdorff bound from the final chord. Hence \(\delta_{\rm mat}>.30148835D_0\) for both signs and \(\delta_E>.10954352D_0\). The verifier option `--truncated-proof` computes the directed bounds. Geometry and both displacements hold for the same embeddings and the same globally priced static tensor.
