@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4fd963fb9179539b255eba5f94e289ac55e9d11e
+最近读过的提交：71c89dcc820c370f49e54d6cad1beb86f608410f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2409 两型正则周期最低赋值为 $s_r$。R2413–29 真整环类�
 
 ## 新增数学结论
 
-### R2449：Full-depth divisibility of the ordinary integer moment with no regularity test on the auxiliary prime
-
-分裂研究素数 $r$ 不再要求 $r\nmid\#E(\mathbf F_q)$。对所有好分裂 $q$，在整范数元的商上实际四元数环类元生成混合 Pfaffian 与逆像乘积的理想。若原通常主部无限，则 $r^{v_r(q-1)}\mid B_2(q)$。因此只从 $q-1$ 与 $B_2(q)$ 的最大公因数就能无损读出哪些大分裂处成功。[完整证明](results/R2449-full-depth-divisibility-of-the-ordinary-integer-moment-with-no-regularity-test-on-the-auxiliary-prime.md)。
-
 ### R2450：A logarithmically sharpened three-quarter bound for the entire auxiliary primary on a positive proportion of split conductors
 
 正比例分裂辅助 $q$，$r=P^+(q-1)>q^\beta$，$2/3<\beta<0.6759$。真辅助 $\Sha(B/\mathbf Q)[r^\infty]$ 初等维数 $w$ 满足 $s_r\le w\le(r-1)(\log q-\log\log q+O(1))/(2\log r)<0.74(r-1)$（取 $\beta=0.6758$）。可令每个保留研究素数同时有幂次多个不同辅助。[完整证明](results/R2450-a-logarithmically-sharpened-three-quarter-bound-for-the-entire-auxiliary-primary-on-a-positive-proportion-of-split-conductors.md)。
+
+### R2451：An integral CM Fourier reader of controlled canonical height and at most two global divisions
+
+在固定 CM 椭圆幂上以 $O(\sqrt r)$ 锯齿整系数取真点读原普通二次项，Fourier 乘子 $O(r\log r)$，典范高度 $O(r^2\log^3r)$。强分裂射线上除每二倍区间 $O(\log\log x)$ 个可能例外，此点非挠且在整个 $F^{\rm ab}$ 不被所选素元三次整除。[完整证明](results/R2451-an-integral-cm-fourier-reader-of-controlled-canonical-height-and-at-most-two-global-divisions.md)。
