@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-linear-irreducible-singular-support-on-a-single-odd-principal-type-at-a-true-pole**](results/R2119-linear-irreducible-singular-support-on-a-single-odd-principal-type-at-a-true-pole.md) 已证明。非整 j、固定二处分歧域、p≡3 模四，实际奇二次导子在任一满足双有限和条件且阶 ≥p^ε 的单个主系列标号上必须击中 ≫K p 条模二不可约特征线。无需 q 模 p 的小阶例外，允许所有 q≡±1 模 p。一般标号的失效维数也有同一下界，含可约部分。
+
+结论仍需找到适合的单个标号，并排除实际真极点全部落在不可约系统的小密度集合中。非整性在此处用于消去共同好系统。 对二元和的乘法自相关取二及五的平移差，构造能保证该标号的素数层，并估计实际奇二次导子必须命中的不可约小集合。
+
 [**R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module**](results/R2119-one-reducible-line-from-two-binary-sums-in-the-dyadic-sign-module.md) 已证明。p≡3 模四、主系列标号为非平凡奇阶。若其平方特征及逆特征的两个显式模二有限和都非零且平方特征在二处非平凡，4p² 符号型每个该标号恰有一条模二可约的复特征线。直接用 Weierstrass 横坐标构造两个常数项，以 Hasse 正合列控制整个主分量。
 
 还需在能检测原点的主系列阶上找到足够多这样的标号，或把一个这样的标号与同一原点处的大秩下界直接相交。 计算两个二元和的乘积在乘法群上的反变换，给出可核实的高阶双非零条件，再用于任意奇二次导子的实际非整原点。
