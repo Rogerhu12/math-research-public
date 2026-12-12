@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：57454e54498e1c6c73cdd482ba9a7397c59a183c
+最近读过的提交：30c36556d6e75e99aaa8535bf22851dc45935319
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -28,10 +28,10 @@
 
 ## 新增数学结论
 
-### R2193：Moving one named conductor while retaining a genuine trace axis
-
-保持真实轴不动，任换其遗漏导子时可独立指定真 trace 点整个 $R/P$ 约化数组的任一单位多项式，以及让零 $P$-Kummer 的旧点仍有精确 $P$ 阶约化。互反固定另一端真正交叉值的阶。标准 Euler 系混合迹的约化是下层总迹，一处零惰性范数就使之零。[完整证明](results/R2193-moving-one-named-conductor-while-retaining-a-genuine-trace-axis.md)。
-
 ### R2192：Elliptic Kummer classes in finite unipotent groupoids of punctured curves
 
 任意数域、椭圆曲线及素数，有限族开曲线的有限幂幺群胚中，下降到该算术作用的 $H^1(k,V_pE)$ 均为有理点 Kummer，条件包括亏格至多三、超椭圆、椭圆积 Jacobian 或指定余维二对应。开曲线边界项经广义 Jacobian 与 cusp Kummer 后由外导子关系消去。[完整证明](results/R2192-elliptic-kummer-classes-in-finite-unipotent-groupoids-of-punctured-curves.md)。
+
+### R2194：One projective slope for both reduction types and simultaneous linear precision at a fixed step
+
+同一有理 Hermite 比率的两权差商在惰性与普通处都读原一导。普通参考质量赋值为 $0$ 或 $1$，无需二项除数的折叠行只需总重 $O(mW)$，19 行列式精确阶保持。固定步长 $W$ 后平移 $s$ 个正权作整数外推，单个非零有理数在各处同时达 $s v_p(W)+v_p((a+s)!/a!)$ 位，最大权仅 $2sW$。[完整证明](results/R2194-one-projective-slope-for-both-reduction-types-and-simultaneous-linear-precision-at-a-fixed-step.md)。
