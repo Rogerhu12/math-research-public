@@ -13,8 +13,9 @@ def states(t):
     def smooth(x):
         y=float(np.clip(x,0.,1.))
         return y**3*(10+y*(-15+6*y))
-    lift=smooth(2*t);alpha=1.-smooth(2*t-1.)
-    return alpha,.915+.135*lift
+    lift=smooth(3*t);alpha=1.-smooth(3*t-1.)
+    rotation=(np.pi/2)*smooth(3*t-2.)
+    return alpha,.915+.135*lift,rotation
 
 
 def curve(p,alpha):
@@ -35,18 +36,19 @@ def curve(p,alpha):
 
 
 def coordinates(px,yy,t,frame):
-    alpha,h=states(t)
-    X,Y,phi,_=curve(px,alpha)
-    position=np.c_[X,Y-.5*alpha,h+yy]@frame.T
-    normal=np.c_[np.sin(phi),-np.cos(phi),np.zeros(len(px))]@frame.T
+    alpha,h,beta=states(t)
+    X,Y,phi,_=curve(px,alpha);sb,cb=np.sin(beta),np.cos(beta)
+    position=np.c_[X,Y-.5*alpha+sb*yy,h+cb*yy]@frame.T
+    normal=np.c_[cb*np.sin(phi),-cb*np.cos(phi),sb*np.cos(phi)]@frame.T
     return position,normal
 
 
 def disk(mat,t,frame):
-    p=float(old.LAM)*mat[:,:,0];q=float(mu)*mat[:,:,1];alpha,h=states(t)
+    p=float(old.LAM)*mat[:,:,0];q=float(mu)*mat[:,:,1];alpha,h,beta=states(t)
     X,Y,phi,curv=curve(p[0],alpha);cs,sn=np.cos(phi),np.sin(phi)
     z=np.zeros((*p.shape,3));z[0,:,0]=X;z[0,:,1]=Y-.5*alpha
-    z[:,:,2]=q;z[0,:,2]+=h;z[1:,:,0]=p[1:]*cs;z[1:,:,1]=p[1:]*sn
+    z[:,:,2]=np.cos(beta)*q;z[0,:,2]+=h;z[1:,:,0]=p[1:]*cs;z[1:,:,1]=p[1:]*sn
+    z[:,:,1]+=np.sin(beta)*q
     for i,(j,k) in enumerate(((1,1),(1,2),(2,2)),3):
         z[i,:,0]-=curv*sn*p[j]*p[k];z[i,:,1]+=curv*cs*p[j]*p[k]
     return z@frame.T
