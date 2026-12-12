@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c873fa0fe1ef31ef28cc228680b2f37580eea6f7。
+最近已读公开根与本题 README 的提交：fae3f87cced85368dec8079636902bd8eb69275c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -30,7 +30,7 @@
 
 [过零通量与实平段](results/R940-transport-and-signed-boundary-work-of-the-polar-response-across-a-change-of-type.md) 正帽边界功正且对称，系数行列式av⁴/J。通量穿零，平段可按入射一喷唯一显式推进。余匹配正负两段。
 
-[多姿共靶接帽](results/R940-simultaneous-positive-disks-with-full-height-and-all-but-finitely-many-normal-data.md) 同正曲率异二喷附近可给全高及除有限维外的法导。投影闭合消常数，余(N−1)(N−2)/2标量。续扰动内部消余项、接实外环。
+[有限任意多姿全接帽](results/R940-completing-any-finite-set-of-near-parabolic-collars-by-one-positive-metric.md) 任意固定N个互异正二喷同κ附近，真外环一套度量边喷即可同时接盘。紧支二次项双号，分支撑求正规零。待构外环和整时控制。
 
 [实带非线性逆](results/R940-one-explicit-nonlinear-belt-control-for-exact-removal-of-the-phase-residual.md) 小H⁵⁴功精确可给，C⁸静张量。给初闭增广支后仅需按已算单条序列接帽，仍须构成初支与可接性。
 
