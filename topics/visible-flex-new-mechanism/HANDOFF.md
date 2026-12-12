@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：23fac476a347f501bcef94fc868006ad55fd058c。
+最近已读公开根与本题 README 的提交：5dd9a4f107feda032002aa21fe664b5c4090c98d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [由单线两时到全靶的尖锐界](results/R940-the-sharp-price-of-using-only-two-time-tangent-tests-for-a-whole-registered-motion.md) 只要全物全时任线两时≤.773459 ppm即有光滑共同靶<1 ppm。近临界可用六行列式消方向，续改物。
 
-[全部短触球心一维零测](results/R940-all-short-contact-centers-of-the-pressure-peak-have-zero-length.md) 所有非对径双触球的球心集H¹=0，两签且不要求实际载荷。续以此检验可测分相。
+[任意BV选签即球片](results/R940-no-locally-finite-perimeter-choice-of-curvature-sign-on-a-nonround-pressure-patch.md) 局部有限周长集上同号极率a.e.迫两率同号同值。多边形共面积在无内点相内也给正长度重心投影，违短触零长。
 
 [56段整片161](results/R940-fifty-six-joined-cubics-on-one-metric-at-161-ppm-over-the-whole-central-eight-ninths.md) [1/18,17/18]全材全时同一17姿靶，2486204824叶全过，管≥.298648。待首尾八段、再降至1及固定精化。
 

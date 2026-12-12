@@ -449,3 +449,5 @@
 - R940 已证明 [全部短触球心一维零测](results/R940-all-short-contact-centers-of-the-pressure-peak-have-zero-length.md) 所有非对径双触球的球心集H¹=0，两签且不要求实际载荷。续以此检验可测分相。
 
 - R940 已证明 [56段整片161](results/R940-fifty-six-joined-cubics-on-one-metric-at-161-ppm-over-the-whole-central-eight-ninths.md) [1/18,17/18]全材全时同一17姿靶，2486204824叶全过，管≥.298648。待首尾八段、再降至1及固定精化。
+
+- R940 已证明 [任意BV选签即球片](results/R940-no-locally-finite-perimeter-choice-of-curvature-sign-on-a-nonround-pressure-patch.md) 局部有限周长集上同号极率a.e.迫两率同号同值。多边形共面积在无内点相内也给正长度重心投影，违短触零长。
