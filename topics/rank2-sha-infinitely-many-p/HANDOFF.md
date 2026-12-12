@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b8eb46ff4c9b2b9c12e5aaa18f628a040958ce1f
+最近读过的提交：8d1f0c91139ef90e13f2af6f9894a947a43c65ea
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2525：A power-saving classical weight cutoff for the entire inert Hilbert test by four rational phases
-
-$p,q\equiv11\bmod120,\ p\mid q+1,\ q\le p^C$。两个固定平方类的四个 CRT 根至少一个允许短惯素倍增，使完整非零惰性域导数保真降到指标 $O(pq\,p^{-2\delta})$。任意 $\delta<1/24$，固定水平 $16N$、权 $O(pq\,p^{-\delta})$ 即检出所有此类模 $p$ 非零，$q\ge p^2$ 时可取 $\delta<1/12$。[完整证明](results/R2525-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md)。
-
 ### R2526：The old forward two-isogeny operator and the trace-fifteen shell for every maximal Heegner field
 
 以层 $6075$ 上的旧有向二步 $2$-同源段及生成元 $(\pm15+\sqrt{-d})/2$，范数 $(d+225)/4$。原处 $p$ 只增至对数精度即可强迫真迹 $\pm15$，由基本判别式得极大性。一项固定正向 $U_2$ 幂乘良 Hecke 壳精确读出完整 Hilbert 陪集。[完整证明](results/R2526-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md)。
+
+### R2527：One fixed adelic commutator is visible on the actual Mordell–Weil Bocksteins and invisible to every ordinary angular point
+
+同一对全局 Galois 元的交换子使所有大研究素数上真点与对偶严格点组合的辅助 Bockstein 非零，可在任意有限组以一枚共同辅助素数实现。但该交换子在全部原普通角一阶点及环面探针上为零。另有单个全局元在所有强分裂处全深读 $D_r$ 与混合高度。[完整证明](results/R2527-one-fixed-adelic-commutator-is-visible-on-the-actual-mordell-weil-bocksteins-and-invisible-to-every-ordinary-angular-point.md)。

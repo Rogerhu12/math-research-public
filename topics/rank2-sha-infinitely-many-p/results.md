@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2527（One fixed adelic commutator is visible on the actual Mordell–Weil Bocksteins and invisible to every ordinary angular point）**。同一对全局 Galois 元的交换子使所有大研究素数上真点与对偶严格点组合的辅助 Bockstein 非零，可在任意有限组以一枚共同辅助素数实现。但该交换子在全部原普通角一阶点及环面探针上为零。另有单个全局元在所有强分裂处全深读 $D_r$ 与混合高度。[完整证明](results/R2527-one-fixed-adelic-commutator-is-visible-on-the-actual-mordell-weil-bocksteins-and-invisible-to-every-ordinary-angular-point.md)。
+
 - **R2526（The old forward two-isogeny operator and the trace-fifteen shell for every maximal Heegner field）**。以层 $6075$ 上的旧有向二步 $2$-同源段及生成元 $(\pm15+\sqrt{-d})/2$，范数 $(d+225)/4$。原处 $p$ 只增至对数精度即可强迫真迹 $\pm15$，由基本判别式得极大性。一项固定正向 $U_2$ 幂乘良 Hecke 壳精确读出完整 Hilbert 陪集。[完整证明](results/R2526-the-old-forward-two-isogeny-operator-and-the-trace-fifteen-shell-for-every-maximal-heegner-field.md)。
 
 - **R2525（A power-saving classical weight cutoff for the entire inert Hilbert test by four rational phases）**。$p,q\equiv11\bmod120,\ p\mid q+1,\ q\le p^C$。两个固定平方类的四个 CRT 根至少一个允许短惯素倍增，使完整非零惰性域导数保真降到指标 $O(pq\,p^{-2\delta})$。任意 $\delta<1/24$，固定水平 $16N$、权 $O(pq\,p^{-\delta})$ 即检出所有此类模 $p$ 非零，$q\ge p^2$ 时可取 $\delta<1/12$。[完整证明](results/R2525-a-power-saving-classical-weight-cutoff-for-the-entire-inert-hilbert-test-by-four-rational-phases.md)。
