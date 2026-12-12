@@ -37,3 +37,5 @@
 - [R2597](results/R2597-one-scalar-per-antipodal-meridian-closes-both-physical-poles.md) 每条对跖半子午线只需一个总长标量即可在原两极固定时精确配准，位置改动小于 4.4e−5，配准保持整像。
 
 - [R2730](results/R2730-separate-strict-decreases-on-each-of-the-two-interior-slabs.md) 第 8 和第 13 时段各自的全时真峰值均连续两次严格下降。第 13 段的十六次实物在一个肩点超过 25.18 ppb，改钟后全段低于 20。
+
+- [R2288](results/R2288-a-strict-full-sphere-metric-improvement-at-every-clock-of-an-early-physical-interval.md) 原初面七姿态六次运动在 .01522538 至 5/256 的每个时刻，整球误差均从高于 2.41775 降至低于 2.38010 ppb。
