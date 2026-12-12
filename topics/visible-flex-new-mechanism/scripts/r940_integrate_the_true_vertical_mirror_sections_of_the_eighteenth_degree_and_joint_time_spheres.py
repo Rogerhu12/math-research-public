@@ -70,7 +70,27 @@ def run(options, root, out):
     member = root / item['input']
     assert hashlib.sha256(member.read_bytes()).hexdigest() == item['sha']
     raw = np.load(member, allow_pickle=False)
-    if options['joint_time_sections'].get('directed_full_disk'):
+    joint=options['joint_time_sections']
+    if joint.get('area_extrema_archive'):
+        import copy
+        sample=joint['area_extrema_archive']
+        count=sample['temporal_subdivisions']
+        request=joint['directed_full_disk']
+        with np.load(root/sample['member'],allow_pickle=False) as record:
+            table=record['records'];times=record['time']
+            assert len(table)==54*count+1 and np.all(np.diff(times)>0)
+            indices=[int(np.argmin(table[:,0])),int(np.argmax(table[:,0]))]
+            assert indices[0]!=indices[1]
+            for label,index in zip(('minimum','maximum'),indices):
+                first=min(index//count,53);num=index-count*first
+                selected=copy.deepcopy(options)
+                selected['joint_time_sections']['directed_full_disk'].update(
+                    time_interval=first,time_fraction=[num,count])
+                destination=out/label;destination.mkdir(exist_ok=True)
+                print('PHYSICAL AREA CLOCK SELECTED',label,first,num,count,times[index],table[index,0],flush=True)
+                directed_full_disk(selected,root,destination,copy.deepcopy(cfg),raw)
+        return
+    if joint.get('directed_full_disk'):
         return directed_full_disk(options,root,out,cfg,raw)
     if options['joint_time_sections'].get('physical_integrals'):
         return sampled_integrals(options,root,out,cfg,raw)
