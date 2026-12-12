@@ -273,3 +273,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.733.** [An all-digit inert reduction for the apolar denominator and both original rows](results/R57-733.md). 每个惰性 p 和任意权 m=(p+1)t+e 都有显式带二项式因子的三行矩阵递推。t 与 pt+1 相加无进位的中心指标（含所有纯幂）与普通指标共用两个非零有理投影，逐素数精确读取原导数。
 
 - **R57.734.** [Simultaneous prime powers in one fixed divisor transform, with independent new prime divisors](results/R57-734.md). 两个固定高斯乘积的同一除数变换，在任意有限组分裂素数同时保留有界损失的野主部信息。任意指定深度积 M 上，每个可逆商类有多项式大小的指标，两个原行的 2φ(M) 个有理范数模每个奇素数次幂都独立。
+
+- **R57.735.** [Identification and individual two-sided bounds of the common apolar denominator](results/R57-735.md). 共同有理分母 N_m 恰为 (m+1)!κ^m 乘 ψ^{2m+2} 在 m+2 的 L 值与固定底值之比。逐项正规化值在 log^{−7} 和 log 之间，给出两原有理投影的指数界。
