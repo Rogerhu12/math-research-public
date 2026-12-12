@@ -31,3 +31,5 @@
 - [R2670](results/R2670-power-penalties-on-the-eigenvalues-of-the-full-material-metric.md) 同一第四层用谱函数二阶权重，早钟两套独立网峰小于 9e−12，.972 和末时峰反升。
 
 - [R2674](results/R2674-minimax-cost-at-all-thirty-eight-physical-clocks.md) 全 38 钟共用初面线性二次型最坏价由 2.134723 降到 1.462089 个 1e−11 单位，单独压十三钟会损害其他时刻。
+
+- [R2635](results/R2635-directed-whole-time-cauchy-circle-gram-derivatives.md) 全时整圈 x=1/4 三分量 Gram 的 36 个带符号导数包络。
