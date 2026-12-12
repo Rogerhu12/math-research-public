@@ -89,7 +89,7 @@ function certifyThePreviousRigidFacePair(){
    const contact=div(mul(mul(TWO,rad),neg(signed)),v.reduce((a,q)=>add(a,square(q)),ZERO));
    if(contact[0]<best)best=contact[0];
   }
-  if(best<=rat(137,100)[1])throw Error('ordinary contact lower bound');
+  if(best<=rat(1399,1000)[1])throw Error('ordinary contact lower bound');
   return {fixedFaceRatioLower:Number(best)/Number(unit),farHelixStation:-4/15,nearStraightStation:-2/5,boxes:80};
 }
 module.exports=findHuRigidFaceShiftWindows;
