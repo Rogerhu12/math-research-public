@@ -337,3 +337,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.765.** [One zero-constant image with the same exact index at every degree for both splitting types](results/R57-765.md). 在分裂处给未知数加第一圈零迹条件后，两类素数的一次差分整像在任意 N 次截断均有原输入指数 max(0,⌊N/m⌋−e)。该条件在 m 的每个倍次只加一位。已证明任意合格前缀能逐次延长。
 
 - **R57.766.** [Two disjoint towers of rotations with short simultaneous relations in every weight](results/R57-766.md). 构造两组固定旋转，除 5 外辅助素因子完全分离。每组前 O(log² N) 个标签在每个好素数处实现上述精确一次差分指数，至少一组无需删列。各权的核由大小至多固定指数的整向量张成。
+
+- **R57.767.** [Fixed analytic decompositions with exponential heights and identically vanishing rotated sums](results/R57-767.md). 若 G1 失败，在原多项式和固定模函数两种坐标下，两行都能分解为逐组旋转和恒零的解析级数。至 n 次只涉及 O(log² n) 项，同一个解的全部系数由 D^n 清分母且复大小至多 C^n。两组互不重叠的辅助素数使逆推也成立。
