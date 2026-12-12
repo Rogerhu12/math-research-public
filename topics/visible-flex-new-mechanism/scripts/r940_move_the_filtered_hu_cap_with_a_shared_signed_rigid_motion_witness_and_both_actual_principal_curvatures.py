@@ -26,10 +26,10 @@ def recover(parent,make,rad):
     chosen=min(candidates,key=score)
     base,tags,knots,_=angular.recover(parent,make,rad)
     width,turn,amp,inner,outer=chosen['parameters']
-    def world(n,nu,r,times):
+    def world(n,nu,r,times,first=1.):
         z,r=base(n,nu,r,times);w=angular.weight(r,inner,outer)
         for t,y in z.items():
-            z[t]=angular.combine(y,angular.difference(y,r,nu,width,turn),r,nu,w,amp)
+            z[t]=angular.combine(y,angular.difference(y,r,nu,width,turn),r,nu,w,amp*(first+(1-first)*t*t*(3-2*t)))
         return z,r
     return world,tags,knots,chosen
 
@@ -187,7 +187,7 @@ def select(A,b,kind,x,y,D,trust,penalty):
         for sg in (1,-1):
             abc=whole_pose.coefficients(x,y,sg);ids=whole_pose.select_bank(abc,.34)
             witness,_,_=whole_pose.solve_pose(abc,ids,.40)
-            poses[sg]=[np.zeros(3),witness,*np.eye(3)*.20,*(-np.eye(3)*.20)]
+            poses[sg]=[np.zeros(3),witness,*(np.eye(3)*.20),*(-np.eye(3)*.20)]
     for iteration in range(8 if poses else 20):
         extra=[];bounds=[]
         for sg,w in zip((1,-1),ws):
@@ -222,8 +222,19 @@ def run(settings,parent,make,geom,saved):
     hot=[max(chosen['sections'],key=lambda row:row[k])['t'] for k in ('gram','focal','ordinary','opposite','rim')]
     times=np.unique(np.r_[0.,.25,.5,.75,1.,hot])
     rwork=np.unique(np.r_[saved,centers,ranges,np.linspace(.002,1.058,61)])
-    z,r=world(119,64,rwork,times)
-    payload={'parent':chosen['parameters'],'fields':ps,'fits':[],'independent':[]}
+    evaluated=[]
+    for gain in (0.,.32,.70,1.):
+        z,r=world(111,64,rwork,[0.,.5,1.],gain)
+        pre=[]
+        for t,Z in z.items():
+            rr=disks.measures(Z,z[0.],r,64,rad,flag,t==1.);rr['t']=float(t);pre.append(rr)
+        pk=angular.peaks(pre);gap=max(0.,pre[-1]['forced']-pre[0]['positive_area'])
+        merit=np.log1p(pk['gram'])+.5*np.log1p(pk['focal'])+.25*np.log1p(pk['ordinary'])+5*max(0.,.810777-min(pre[-1]['signed']))+4.0*gap
+        evaluated.append(dict(gain=gain,sections=pre,merit=float(merit)))
+        print('ACTUAL INITIAL HU FILTER RELEASE',gain,pk,pre[0]['positive_area'],pre[-1]['signed'],flush=True)
+    first=min(evaluated,key=lambda row:row['merit'])['gain']
+    z,r=world(119,64,rwork,times,first)
+    payload={'parent':chosen['parameters'],'initial_gain':first,'initial_worlds':evaluated,'fields':ps,'fits':[],'independent':[]}
     out=settings['out']/'hu-signed-rigid-witness-and-full-shape-on-the-attained-angular-world.json'
     def save():
         tmp=out.with_suffix('.partial');tmp.write_text(json.dumps(payload,separators=(',',':')));tmp.replace(out)
@@ -252,7 +263,7 @@ def run(settings,parent,make,geom,saved):
         selected.append(max(nonzero,key=lambda u:min(u['sections'][-1]['signed']))['coefficients'])
     rt=np.unique(np.r_[saved,centers,ranges,np.linspace(.00107,1.059,103)])
     ft=np.unique(np.r_[times,knots,.43*knots[:-1]+.57*knots[1:]])
-    z,r=world(203,192,rt,ft)
+    z,r=world(203,192,rt,ft,first)
     for co in dict.fromkeys(map(tuple,selected)):
         rows=audit(z,r,192,co)
         end=build(z[1.],r,192,1.,ps,co)
