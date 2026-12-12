@@ -43,3 +43,5 @@
 - [R2601](results/R2601-two-fixed-reference-meridian-steps-give-full-time-radial-gram-error-below-double-precision.md) 原整球同初面两次三维位置积分，全时径向相对误差低于 2.5e−18，另两项有有限时间检验法。
 
 - [R2734](results/R2734-the-terminal-fine-sphere-and-a-physical-neighborhood-with-the-full-tube.md) R2634 固定 B 末态已证厚度。给出可供继续降误差时使用的三维位置和两阶导数扰动余量，仍保嵌入、末态厚度及位移。
+
+- [R2738](results/R2738-three-joint-refinements-on-the-two-fixed-regions-of-largest-interior-error.md) 相同 B 初面和两个固定原时段，三层径角时间同步加密，八次时间实物持出峰依次为 566.449、321.786、.782 ppb 以下。线性、二次、四次也逐层实测下降，尚非全程上界。
