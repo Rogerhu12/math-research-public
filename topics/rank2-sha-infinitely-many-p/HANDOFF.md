@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2680：Unbounded exceptional inertia with full companion Sha vanishing and exact denominator at every depth
-
-任意新惯性 $H=C_{p^h}$，由全范数核 $J[\sigma-1]=B[p^h]$ 与真约化差同长，得到整个 $B(F')$ 通常主部为零，整点格分裂。两点有理商精确整胶合障碍等于 $\Theta\bmod p^h$，若模 $p$ 非零则分母恰 $p^h$。深旧轴在全部非平凡新阶读出 $d/2$。[完整证明](results/R2680-unbounded-exceptional-inertia-with-full-companion-sha-vanishing-and-exact-denominator-at-every-depth.md)。
-
 ### R2681：One bounded coefficient-nine table is a rationally calibrated square root of the actual mixed Robert spectrum
 
 固定 $E_9$ 三次标记有界整表的居中真环类和 $T_i$ 给 $X_\eta=qT_i(\eta)^2$，正有理 $q$ 与 $p,i$ 无关。取反对称整数坐标再解一次循环差，所得有理矩阵每项分母恰 $p^{(n-t)_+}$，$t=v_p U_{225}'(0)$。经固定有理比例与 Frobenius 标度，其 Gram 恰为选定非负混合谱，所有项分母均 $p^{(n-2t)_+}$。[完整证明](results/R2681-one-bounded-coefficient-nine-table-is-a-rationally-calibrated-square-root-of-the-actual-mixed-robert-spectrum.md)。
+
+### R2682：The entire augmentation kernel is free at each depth and recovers the original finite elementary divisors
+
+单一静默 $q$ 的真分次域不借助解析或普通假设，原 $\Sha$ 限制像为 $p^i$ 倍全群，有限指数各增 $i$、可除群原封嵌入。整增广迹核全主群恰 $(\mathbf Z/p^i)^s$，迹即约化，各忠实群即其底 $p$ 扭。$g-1$ 的核为原模 $p^i$ Selmer，Smith 形恢复有限基本因子，$g-g^{-1}$ 反对称整自对偶给相容完美对称配对，$g$ 正交。[完整证明](results/R2682-the-entire-augmentation-kernel-is-free-at-each-depth-and-recovers-the-original-finite-elementary-divisors.md)。
