@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2402（The optimal simultaneous unramified local degree of one small point representing classes at many study primes）**。同一实际小点表示混合 $n$ 全部通常 lift，所有研究处的正规闭包同时无分歧。对窄区间中 $t$ 个不同素数之积及 $d=n^j$，每个研究处的正规剩余次数同时达 $jt$，多地差异下界迫使此值最优，保留全对称群、高度及判别式界。[完整证明](results/R2402-the-optimal-simultaneous-unramified-local-degree-of-one-small-point-representing-classes-at-many-study-primes.md)。
+
 - **R2401（The genuine initial toric polynomial is the Selmer obstruction determinant on all deep split supports）**。密度一原素数，正则支撑中所有辅助满足 $r^2\mid t-1$ 时，实际归一环类元的 $s$ 次初形恰为通常 Selmer 一阶交替障碍矩阵的行列式乘同一非零常数，$s=\dim\operatorname{Sel}_r(E/\mathbf Q)$。任意正则支撑上均有一次 Pfaffian 因子。非零方向的精确比例和初形的全部平移不变量由此确定。[完整证明](results/R2401-the-genuine-initial-toric-polynomial-is-the-selmer-obstruction-determinant-on-all-deep-split-supports.md)。
 
 - **R2400（Minimum-discriminant CM fields attain the sharp universal splitting distance and the usual corank is its Hausdorff dimension doubled）**。最小判别式域共祖 $b$、深 $m$ 的分解型差异密度 $2p^{1-2b}(1-p^{-3(m-b)})/(p^3-1)$。同父值 $2/p^{2m}$ 达到同次数域的严格普适最小值。永久路径的分解差异超距空间的 Hausdorff 维数恰为原通常余秩的一半。[完整证明](results/R2400-minimum-discriminant-cm-fields-attain-the-sharp-universal-splitting-distance-and-the-usual-corank-is-its-hausdorff-dimension-doubled.md)。
