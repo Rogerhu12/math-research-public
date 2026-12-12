@@ -1,0 +1,23 @@
+{
+  "quad": 96,
+  "starts": [
+    0.999755859375,
+    0.9990234375
+  ],
+  "normal_halfwidths": [
+    0.001953125,
+    0.0078125,
+    0.015625
+  ],
+  "subdivisions": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "moment_grid": 48,
+  "normal_fan": 32,
+  "requested_radius": 0.709976457
+}
