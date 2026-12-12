@@ -1,5 +1,9 @@
 # Serre 一致性的全局剩余缺口
 
+[**R2119-component-pairings-force-common-support-at-every-inertia-label**](results/R2119-component-pairings-force-common-support-at-every-inertia-label.md) 已证明。两组原有理除子的超奇异列施加次数理想一次和三次后，模 s 加权配对秩 r 迫使每个允许 s 幂惯性阶的每个标号上都有至少 r 个共同的特征零系统。由 Grothendieck 配对与正交商消挠，包含全部二部及 s=3。
+
+共同支撑现可由具体加权 Brandt 配对检测；任意两列的配对秩仍可能为零。须对实际有理点和选定 CM 迹给出下界。
+
 [**R2119-the-full-principal-row-of-an-old-steinberg-times-a-cuspidal-type**](results/R2119-the-full-principal-row-of-an-old-steinberg-times-a-cuspidal-type.md) 已证明。原八面体权一乘积在 p 处由旧 Steinberg 与深度零尖点型投到主系时，所有非零频率且和非零的系数都是平移范数圆和。若角色阶大于 p−1，则有同一 p 上素位使它们全为单位，模 p 化为一个纯幂。包括所有本原中心角色的延拓。
 
 p 处第一行不会在任何本原中心角色上单独消失，但共同坏素处的投影及实际标记的非零仍须同时保证。
