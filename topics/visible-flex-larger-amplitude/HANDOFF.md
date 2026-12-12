@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5ec7b0a753757366d38857781de4e7391bfe9fcd
+Latest README comparison: aba387257ebb34d3b8adc35aa042fd15948f205c
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -65,3 +65,5 @@ Latest README comparison: 5ec7b0a753757366d38857781de4e7391bfe9fcd
 [R2974](results/R2974-three-joint-physical-refinements.md) 同一 X 在 1/3、17/48 与 31/48 三个实物钟的整球最大谱误差都从 >.02 严格降至 (1/110,.01) ppb。前者已与 31/48 接入同一嵌入运动。
 
 [两难钟的有号分解](notes/2026-12-12-quadratic-cost-of-hard-positive-time-responses.md) 70C 的镜腰新峰主要来自真实三维位移平方，两个时刻分别约 4.57、3.00 ppb。
+
+[R2978](results/R2978-reach-first-half.md) B 的连续 reach >.3307 已全盖 [0,1/2]、[.622,2/3] 与 [.735,1]。

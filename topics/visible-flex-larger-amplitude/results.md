@@ -33,3 +33,5 @@
 - [R2300](results/R2300-a-whole-movie-decrease-on-the-same-marked-R2151-sphere.md) 原 R2151 的同一固定初面，393 钟实物全时峰严格下降 >.08145695 ppb，保 reach 与端点。另一路全时 <2.01889939 ppb，厚度待核。
 
 - [R2974](results/R2974-three-joint-physical-refinements.md) 同一 X 在 1/3、17/48 与 31/48 三个实物钟的整球最大谱误差都从 >.02 严格降至 (1/110,.01) ppb。前者已与 31/48 接入同一嵌入运动。
+
+- [R2978](results/R2978-reach-first-half.md) B 的连续 reach >.3307 已全盖 [0,1/2]、[.622,2/3] 与 [.735,1]。
