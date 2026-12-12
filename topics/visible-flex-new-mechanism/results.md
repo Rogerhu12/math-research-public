@@ -447,3 +447,5 @@
 - R940 已证明 [稠缝也排变心弧族](results/R940-no-positive-measure-family-of-contact-arcs-with-moving-centers-even-across-dense-gaps.md) 正测度横参紧集上的双Lip真接触圆弧族，球心导a.e.为零。将振荡移给仅支于该集的导数，避开全部补隙。
 
 - R940 已证明 [全部短触球心一维零测](results/R940-all-short-contact-centers-of-the-pressure-peak-have-zero-length.md) 所有非对径双触球的球心集H¹=0，两签且不要求实际载荷。续以此检验可测分相。
+
+- R940 已证明 [56段整片161](results/R940-fifty-six-joined-cubics-on-one-metric-at-161-ppm-over-the-whole-central-eight-ninths.md) [1/18,17/18]全材全时同一17姿靶，2486204824叶全过，管≥.298648。待首尾八段、再降至1及固定精化。
