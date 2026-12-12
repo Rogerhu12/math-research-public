@@ -42,3 +42,21 @@ where \(\widetilde\chi\) uses radii \([.333,.875]\). The map preserves \(|x-O|\)
 More generally the separated pair continues as a \(C^2\) spatial isotopy after the initial turn. For any compact embedded completion of the two initial patches there is an ambient continuation carrying this completion along with them. Indeed, after a time change flattening the joins, the explicit patch velocities are continuous in time with two continuous derivatives in space on slightly extended parameter rectangles. Around each material point the surface is a graph along a fixed transverse vector and its two material parameters can be recovered locally with \(C^2\) regularity. Extend the prescribed velocity constantly in that transverse coordinate. A finite partition of unity on the moving patch images preserves the velocity on each image, and the positive uniform cross-patch gap permits disjoint neighborhoods for the two extensions. A compactly supported ambient velocity field so obtained has a \(C^2\) flow; uniqueness carries every prescribed material point to the stated position. A specific metric error and the required magnitude of reach on the connecting world surface still require estimates on the extension.
 
 [Complete initial placement and its material two-jets](../scripts/r940_place_both_narrower_Hu_cores_and_build_the_complete_physical_shoulder_between_them.js)
+
+## A thick closed completion is ruled out at the end of this particular rigid turn
+
+Immediately after the quarter turn and before opening the near face, take the two marks on the upper wing with \((s,u)=(-2/5,.0589)\) and \((-2/9,.86B)\). They belong to the two protected patches. Let \(e\) be their unit chord direction and let \(a_i=|N_i\cdot e|\).
+
+For any completed compact embedded surface with reach at least \(r\), a unit-speed minimizing geodesic between these marks has ambient curvature at most \(1/r\). Its angle with \(e\) starts at least \(\beta_0=\arcsin a_0\) and ends at least \(\beta_1=\arcsin a_1\). From each end this angle can decrease at speed at most \(1/r\). If the chord \(d\) exceeds \(\pi r\), the intervals of lengths \(r\beta_0,r\beta_1\) from the endpoints are disjoint. Integrating \(1-e\cdot\dot\gamma\) on them gives
+\[
+  d_{\rm new}\ \ge\ d+r(\arcsin a_0-a_0+\arcsin a_1-a_1).
+\]
+This uses the geodesic on the entire completion, including any possible shortcut through the longitudinal end caps.
+
+At zero pitch the two initial marks on the far shell at \(s=\pm.4\) and \(u=.86B\) already have chord exceeding 1.68302567. Hence every completion that satisfies its own \(D_0/10\) reach requirement has reach greater than .16. At the selected middle time the actual new chord exceeds 1.04366280, and \(a_0>.25726492,\ a_1>.88445250\). With \(r=.16\) this gives \(d_{\rm new}>1.07626939\).
+
+For the initial comparison, subdivide the upper material shoulder between the selected depths into 4,000 equal cells. Give longitudinal increments proportional to positive integers \({\rm round}(65536/J_i^2)\), summing exactly to \(8/45\) after rational normalization. Here \(J_i\) is the directed upper bound for the changed radius factor on that cell, obtained from the unmodified monotone profile with its certified shift. The speed \(H\) in the transverse coordinate is at most one. Summing the square roots of the squared cell widths and squared upper longitudinal lengths gives \(d_{\rm initial}<1.05523478\). The checker bounds the endpoint normals from the meridian tangent, and uses 32 positive terms of the power series for \(\arcsin a-a\).
+
+It follows that any closed completion containing this middle placement has relative spectral error greater than **.0402645** against its initial metric and greater than **.0197349** when both endpoint tensors may be compared to an arbitrary common metric. Thus the full-time cross-patch normal separation proved above coexists with a finite obstruction to filling the intervening region at the required reach and metric. The obstruction identifies a specific intermediate placement for the construction to change.
+
+[Directed endpoint normals, initial diameter and short material path](../scripts/r940_bound_the_intrinsic_cost_of_the_two_endpoint_normals_of_the_Hu_quarter_turn.js)
