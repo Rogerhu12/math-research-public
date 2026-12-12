@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：e6553c25a2d50dcb852f2880cf9885570a208b93。
+最近读过 README 的提交：b1a5b9708758ac59cd184fff1e988167d7ad5278。
 
 ## 近期已证明
+
+- [**R2119-the-full-supersingular-relation-for-tame-isogeny-targets**](results/R2119-the-full-supersingular-relation-for-tame-isogeny-targets.md) 已证明。原曲线上实际点的任意素于 p 的同源靶点差，在同一 p 处专化得到 B⁰ 模 p−1 再除以 (12/w_x) 的 Hecke 映射。由正则模型各链解出精确关系，适用于分歧的单个靶点，不乘局部次数，模 2 给出整个 B⁰/2 作为分量目标。
 
 - [**R2119-no-new-torsion-in-any-full-projective-auxiliary-tower**](results/R2119-no-new-torsion-in-any-full-projective-auxiliary-tower.md) 已证明。任意满射影辅助素数 r≥5 的全部幂次射影域之合成上，原 Jacobian 无任何新增挠点。对任一满足好素数 Eichler–Shimura 关系的有理模 Jacobian 或商，挠点至多降到行列式二次域合成。用行列式一的对合与幺幂元分别处理奇部与二部。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-simultaneous-separation-from-all-rational-supersingular-vertices**](results/R2119-simultaneous-separation-from-all-rational-supersingular-vertices.md) 已证明。每个有理超奇异起点 x，固定 ℓ=101 或 103，每个 q 在 cp^{1/8} 到两倍之间，有一个终点在 T_{ℓq}[x] 中系数恰为 w_x，且在任一别的有理起点或别的 1、ℓ、q′、ℓq′ 级均无贡献。将跨起点碰撞同源与 Frobenius 共轭比较，迫使小自同态交换。
 
-- [**R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion**](results/R2119-the-three-primary-eisenstein-exponent-and-all-odd-rational-torsion.md) 已证明。3 主部指数和循环性也准确落到有理尖点子群，故原 J_ns⁺(p) 的全部奇数阶有理扭点均来自尖点。由权二 Hasse 不变量和相反留数排除最高一层，降一层后在 étale 钻石覆盖上控制指数，并在特征三处理野分歧稳定子。
-
 ## 当前缺口和工作文件
 
-退化到多二次域之后，坏约化辅助素数上的扭曲挠点仍可能存在；原 Jacobian 已无这一损失。
+单层能否覆盖全部分量取决于该层同源路径终点的生成性。单个有理点的有理 Hecke 轨道未必覆盖。
 
-将无新增挠点与 p 处正则模型结合，对实际除法塔每个深层的自由 Hecke 支持做整体下界。
+对辅助素数幂塔每层的同父子群差证明整生成，并把分量 Hecke 像提升到该层实际自由支撑。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。

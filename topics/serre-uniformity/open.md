@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-the-full-supersingular-relation-for-tame-isogeny-targets**](results/R2119-the-full-supersingular-relation-for-tame-isogeny-targets.md) 已证明。原曲线上实际点的任意素于 p 的同源靶点差，在同一 p 处专化得到 B⁰ 模 p−1 再除以 (12/w_x) 的 Hecke 映射。由正则模型各链解出精确关系，适用于分歧的单个靶点，不乘局部次数，模 2 给出整个 B⁰/2 作为分量目标。
+
+单层能否覆盖全部分量取决于该层同源路径终点的生成性。单个有理点的有理 Hecke 轨道未必覆盖。 对辅助素数幂塔每层的同父子群差证明整生成，并把分量 Hecke 像提升到该层实际自由支撑。
+
 [**R2119-no-new-torsion-in-any-full-projective-auxiliary-tower**](results/R2119-no-new-torsion-in-any-full-projective-auxiliary-tower.md) 已证明。任意满射影辅助素数 r≥5 的全部幂次射影域之合成上，原 Jacobian 无任何新增挠点。对任一满足好素数 Eichler–Shimura 关系的有理模 Jacobian 或商，挠点至多降到行列式二次域合成。用行列式一的对合与幺幂元分别处理奇部与二部。
 
 退化到多二次域之后，坏约化辅助素数上的扭曲挠点仍可能存在；原 Jacobian 已无这一损失。 将无新增挠点与 p 处正则模型结合，对实际除法塔每个深层的自由 Hecke 支持做整体下界。
