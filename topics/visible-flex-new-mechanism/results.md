@@ -396,3 +396,5 @@
 - R940 已证明 [62短段及两同刻位移](results/R940-sixty-two-joined-segments-including-the-two-simultaneous-displacement-tests-at-161-ppm.md) 除(3,4)/72及反射，整域161 ppm、管≥.298648，1−.032887/72时材>.30000102474D₀且无标>.0000369372585D₀。待接两隙。
 
 - [Both entire initial and terminal circles of the new screw band](./results/R940-both-entire-endpoint-material-circles-of-the-revised-screw-band-pass-the-ordinary-and-opposite-ball-conditions.md) pass all `.87` ordinary and opposite-ball conditions on a common positive width. Of 205120 cell pairs at each endpoint only the terminal 84 needed subdivision, and all 336 children closed.
+
+- [全时共面积、总均曲及两垂镜周的厚闭球](results/R940-a-closed-thick-sphere-movie-holds-area-total-mean-curvature-and-both-vertical-mirror-perimeters-exactly.md)在同物全控四量；初径<2.989587、管>.29921598，同一末相双材幅>.8970684、体积差>.000329。[第一截短螺带的全初相双侧法球](results/R940-the-truncated-exact-screw-keeps-both-terminal-marks-and-the-whole-two-sided-focal-window.md)在R=.905、h≤1.555保两材幅和整时焦窗；h=1.565的五足共法严格反证另见其链接。
