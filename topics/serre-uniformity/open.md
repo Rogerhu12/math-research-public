@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-conditional-multilinear-independence-on-the-short-prime-ideal-table**](results/R2119-conditional-multilinear-independence-on-the-short-prime-ideal-table.md) 已证明。在短素理想列上，每个固定行数可实现三者之一：所有多重仿射积独立、模数指数至多 A−β、或在有限参数上线性化后各组三行的最高次系数秩可相加。最后一种的主方向同时通过两个指定角度。用第二组基底先除去素范数公因子。
+
+把主方向按角度成比例关系分组，再用角度秩及对角消失格给三次总秩下界，和二次上界相撞。 合成短理想列上的无条件严格幂节省，再检验所需大分裂素数的迹输入可否同期降到新指数。
+
 [**R2119-the-full-column-exponent-from-high-order-interpolation-at-the-ideal-of-each-column**](results/R2119-the-full-column-exponent-from-high-order-interpolation-at-the-ideal-of-each-column.md) 已证明。在短理想列的仿射依赖分支，若每列有范数至少 D^σ 的可用因子，则增强模数指数至多 A−σ，A 为行坐标上界指数。用 d 次齐次式在列理想处消去到 d−r−1 阶，同时保留模 P 的高阶行列式整除，所得节省与固定参数个数 r 无关。
 
 剩余仿射关系的分母可能在整列素理想上退化。此时主方向本身同时经过两个指定角度，需跨三元组使用已得消失格和秩估计。 证明固定参数下的条件多重线性独立，统一处理行对本身独立、可插值、退化角度三种分支。
