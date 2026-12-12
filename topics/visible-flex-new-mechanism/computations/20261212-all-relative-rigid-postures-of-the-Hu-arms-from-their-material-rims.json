@@ -1,0 +1,199 @@
+{
+  "initialReference": "Two spatial arms of 03130070c4171411a6e27d371c57c9d925c144e7 at t=0",
+  "epsilon": 0.000001,
+  "lowestRollingRadiusUsed": 0.2669,
+  "relativeEndpointPose": "SO(3) and unrestricted translation; no mirror required",
+  "generalHalfChordUpper": 1.716,
+  "twoMarkedPointsInitialHalfChord": [
+    0.92081946903,
+    0.92201947
+  ],
+  "mirrorHalfChordUpper": 1.7,
+  "totals": {
+    "count": 25696,
+    "empty": 88,
+    "cover": 12764,
+    "translations": 3677489,
+    "remaining": 0
+  },
+  "arbitrary": [
+    {
+      "part": 0,
+      "parts": 8,
+      "count": 3579,
+      "empty": 24,
+      "cover": 1766,
+      "translations": 522673,
+      "depth": 16,
+      "remaining": 0
+    },
+    {
+      "part": 1,
+      "parts": 8,
+      "count": 2111,
+      "empty": 0,
+      "cover": 1056,
+      "translations": 442912,
+      "depth": 11,
+      "remaining": 0
+    },
+    {
+      "part": 2,
+      "parts": 8,
+      "count": 2139,
+      "empty": 0,
+      "cover": 1070,
+      "translations": 494990,
+      "depth": 12,
+      "remaining": 0
+    },
+    {
+      "part": 3,
+      "parts": 8,
+      "count": 5727,
+      "empty": 20,
+      "cover": 2844,
+      "translations": 755065,
+      "depth": 19,
+      "remaining": 0
+    },
+    {
+      "part": 4,
+      "parts": 8,
+      "count": 4683,
+      "empty": 20,
+      "cover": 2322,
+      "translations": 526119,
+      "depth": 19,
+      "remaining": 0
+    },
+    {
+      "part": 5,
+      "parts": 8,
+      "count": 2047,
+      "empty": 0,
+      "cover": 1024,
+      "translations": 232600,
+      "depth": 10,
+      "remaining": 0
+    },
+    {
+      "part": 6,
+      "parts": 8,
+      "count": 2067,
+      "empty": 0,
+      "cover": 1034,
+      "translations": 236778,
+      "depth": 11,
+      "remaining": 0
+    },
+    {
+      "part": 7,
+      "parts": 8,
+      "count": 3343,
+      "empty": 24,
+      "cover": 1648,
+      "translations": 466352,
+      "depth": 16,
+      "remaining": 0
+    }
+  ],
+  "mirror": [
+    {
+      "part": 0,
+      "parts": 8,
+      "count": 4299,
+      "empty": 1802,
+      "closed": 348,
+      "depth": 19,
+      "upper": 1.6999373058757394,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 1,
+      "parts": 8,
+      "count": 687,
+      "empty": 340,
+      "closed": 4,
+      "depth": 10,
+      "upper": 1.5736721124992852,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 2,
+      "parts": 8,
+      "count": 687,
+      "empty": 340,
+      "closed": 4,
+      "depth": 10,
+      "upper": 1.5930827748818936,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 3,
+      "parts": 8,
+      "count": 7087,
+      "empty": 2914,
+      "closed": 630,
+      "depth": 22,
+      "upper": 1.6998520302199034,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 4,
+      "parts": 8,
+      "count": 7083,
+      "empty": 2914,
+      "closed": 628,
+      "depth": 22,
+      "upper": 1.6998520299573099,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 5,
+      "parts": 8,
+      "count": 687,
+      "empty": 340,
+      "closed": 4,
+      "depth": 10,
+      "upper": 1.593082775414232,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 6,
+      "parts": 8,
+      "count": 687,
+      "empty": 340,
+      "closed": 4,
+      "depth": 10,
+      "upper": 1.5736721126010231,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    },
+    {
+      "part": 7,
+      "parts": 8,
+      "count": 4291,
+      "empty": 1796,
+      "closed": 350,
+      "depth": 19,
+      "upper": 1.699937305993729,
+      "remaining": 0,
+      "diameterLower": 2.669243434529,
+      "initialPolarHalfLower": 0.9208194690333286
+    }
+  ]
+}
