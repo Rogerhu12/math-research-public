@@ -413,3 +413,5 @@
 - 2026-12-12 10:27:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五闭球7.48 ppm](results/R940-five-whole-spheres-at-7-48-ppm-retaining-the-entire-previous-central-metric.md) 保9.6 ppm原中物及整g，4664980叶全过，D₀<2.986228、管≥.298654、腰差>.89645109378，近末双距。续真峰下降、加密及补隙。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 读取带精确标距约束的单球径规资料。
 
 - 2026-12-12 10:21:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[非圆单物自由径规](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#a-radial-metric-solve-on-the-nonround-member-of-the-five-control-disks) 双速度和两极曲率皆放开，独谱1.370→.0471，焦1.050，腰差.88784不足。需加物理约束及独立动片。 三次连续核原始240角的逐项转角区间跨零，已调整工作流恢复三输入并在区间中心先合各阶导再定余。
+
+- 2026-12-12 10:43:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整时全边界变化](results/R940-continuous-time-boundary-control-by-actual-changes-of-one-metric-on-a-small-interior-patch.md) 真正盘一小片上复根随时为单弧，则任满足三个平面闭合线性式的全时边法导方向均可用单一内部g改动的真实整时解以任意相对精度实现。缺统一步长与实外环。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 以接两极值方向投影、旧物真点和十七姿第三层联改。

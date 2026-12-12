@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：9c368c0955e308aa0c83bcc4a76e69675cff33d1。
+最近已读公开根与本题 README 的提交：81f28ba32f709edc14a3ade6823149cb7f792871。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [实弦整腰精确速](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#two-exact-speed-corrections-leaving-the-physical-meridian-acceleration-alone) 491时独谱1048 ppm、焦.99077，消去6.29焦失败。续用时间二阶余做连续界、接整带。
 
-[无镜偏极整时盘](results/R940-exact-hermite-contact-on-an-off-axis-positive-patch-using-the-complete-planar-holonomy.md) 正二型复根为正则单弧即任有限重时喷可全接。边界平面转角与双平移消全部仿射项，余紧支双号。需实外环及整时统一控制。
+[整时全边界变化](results/R940-continuous-time-boundary-control-by-actual-changes-of-one-metric-on-a-small-interior-patch.md) 真正盘一小片上复根随时为单弧，则任满足三个平面闭合线性式的全时边法导方向均可用单一内部g改动的真实整时解以任意相对精度实现。缺统一步长与实外环。
 
 [整时补缝的二次尺度](results/R940-a-quadratic-scale-error-for-the-entire-closed-join-from-the-normal-trace-and-uniform-analytic-time-decay.md) 实外环给全闭误≤Cδ²‖e‖。固定解析边值和近模度量，N个接触含重数即≤Cδ²qᴺ，q<1。余固定外环和无界阶同一小球。
 

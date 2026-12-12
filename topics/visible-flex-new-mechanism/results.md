@@ -362,3 +362,5 @@
 - R940 已证明 [无镜偏极整时盘](results/R940-exact-hermite-contact-on-an-off-axis-positive-patch-using-the-complete-planar-holonomy.md) 正二型复根为正则单弧即任有限重时喷可全接。边界平面转角与双平移消全部仿射项，余紧支双号。需实外环及整时统一控制。
 
 - R940 已证明 [五闭球7.48 ppm](results/R940-five-whole-spheres-at-7-48-ppm-retaining-the-entire-previous-central-metric.md) 保9.6 ppm原中物及整g，4664980叶全过，D₀<2.986228、管≥.298654、腰差>.89645109378，近末双距。续真峰下降、加密及补隙。
+
+- R940 已证明 [整时全边界变化](results/R940-continuous-time-boundary-control-by-actual-changes-of-one-metric-on-a-small-interior-patch.md) 真正盘一小片上复根随时为单弧，则任满足三个平面闭合线性式的全时边法导方向均可用单一内部g改动的真实整时解以任意相对精度实现。缺统一步长与实外环。
