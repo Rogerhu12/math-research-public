@@ -31,3 +31,5 @@
 - [R2675](results/R2675-physical-projection-onto-spectral-balls-reduces-both-late-peaks-of-the-original-b-sphere.md) 原 B 允许切向的谱球投影使两套持出网都低于 R2695 法图下界，尚未降至目标。
 
 - [R2790](results/R2790-reach-over-the-first-two-closed-time-intervals-of-the-continuous-b-homotopy.md) R2742 各条实物路径在整个 [0,.015225383132953851] 均已严格通过厚度，比初时单球结论扩展到两个连续闭时间段。
+
+- [R2794](results/R2794-strict-joint-refinement-through-the-entire-late-peak-on-three-embedded-paths.md) [5/8,2/3] 的三次网格真峰依次 >566.448、(321.785,520)、(.78190,8.90) ppb。38 段路径的全时嵌入及位移也通过。
