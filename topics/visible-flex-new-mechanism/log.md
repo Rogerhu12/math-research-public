@@ -346,3 +346,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 16:58:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[81隙再加实场](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#eighty-one-spans-with-a-second-spatial-field-on-the-original-fixed-metric) 同T18靶三分检表355.41→311.72 ppm；第5隙2/9焦.999014越.9989护栏，九分中断。续修。 更新 .github/workflows/arclength-oval-direct-physical-positions.yml 接续原81隙。
 
 - [椭圆真球任两端重标仍须误差>3400 ppm；移动扭率球的未标内蕴时间钟](results/R940-unmarked-intrinsic-separations-for-the-elliptic-bridge-and-the-travelling-torsion-sphere.md) 初.29真测球面积/π>.09111869734而全可容末球<.09109546081；另一真球沿K极小弧的可识别长度从.00601084增至.39911792，任两不同相不等距。
+
+- 2026-12-12 17:02:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [受力峰物的全部局部刚体对称](results/R940-any-continuous-local-rigid-symmetry-on-the-charged-sphere-forces-a-round-piece.md) 任何非零连续刚体对称开片必为半径R球片。横切投影无需活动线连续，可排两号两线密换的粗螺面。

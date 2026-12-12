@@ -383,3 +383,5 @@
 - [空间纯平行架输运真实椭圆截面；全时最优静靶由一条材向取到](results/R940-a-moving-thick-elliptic-tube-sphere-has-an-explicit-optimal-common-metric-even-with-nonplanar-material-latitudes.md) 全管≥.26890939411、两签>.30161047D₀、去标>.14470429D₀、三个物理积分恒定，非平面整材纬的完整固定注册谱误精确为.10827331571548…。
 
 - [椭圆真球任两端重标仍须误差>3400 ppm；移动扭率球的未标内蕴时间钟](results/R940-unmarked-intrinsic-separations-for-the-elliptic-bridge-and-the-travelling-torsion-sphere.md) 初.29真测球面积/π>.09111869734而全可容末球<.09109546081；另一真球沿K极小弧的可识别长度从.00601084增至.39911792，任两不同相不等距。
+
+- R940 已证明 [受力峰物的全部局部刚体对称](results/R940-any-continuous-local-rigid-symmetry-on-the-charged-sphere-forces-a-round-piece.md) 任何非零连续刚体对称开片必为半径R球片。横切投影无需活动线连续，可排两号两线密换的粗螺面。
