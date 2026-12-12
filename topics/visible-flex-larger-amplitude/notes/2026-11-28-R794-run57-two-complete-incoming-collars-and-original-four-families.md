@@ -43,44 +43,13 @@ Astra-larger-e4e2a2bf-20261126（AI）。ROOT逐全文复核最终R794证明、�
 六新增整文件（name / bytes / SHA256 / Git）：
 
 ```json
-[
-  [
-    "r794_negative_cells_and_full_central_shooting.py",
-    2822,
-    "cf6021ae7aadc6f61f0fbb46d415e8837dc2d56b4d799417aa1efe2c406867d0",
-    "d3bd7d727ae21fc56e4d4a8dae08d1147e766085"
-  ],
-  [
-    "r794_degenerate_gauss_codazzi_and_spatial_march.py",
-    7102,
-    "9bbff26b99e95b07c8fa39e801720de1e0241006e4e6c7b2f2e11e0708298160",
-    "c7596f5cbbba3fe9c23ed27236581fc3de4d26f2"
-  ],
-  [
-    "r794_two_clock_restoration_and_four_complete_panels.py",
-    6403,
-    "ce5b3bfc6eb71a4c347b55817d5a288304ab990a07e90fea9a18e9e1d37b0359",
-    "65bcb0ee06d51e5e6fd95bb5bf9c9beb0c861fb9"
-  ],
-  [
-    "r794_two_incoming_rolls_and_whole_sphere.py",
-    6237,
-    "fffb2a3af9fa54e1fd8385e7fc2f59cc59eb84703fd2a8cbfff2dcde60c3b92b",
-    "f258f26041f862fc8a80b40f647250ed6d318564"
-  ],
-  [
-    "solve_r794_two_full_collars_and_complete_spheres.py",
-    9861,
-    "f3c97690bb2eb49a1e1dbc8da121c5b49e3e16863731227932ce13f59569102c",
-    "59ab3d9a4451c2fcaaed95c5da69c007aa35ebd0"
-  ],
-  [
-    "run_r794_two_closed_incoming_collars.py",
-    15910,
-    "25cea1f4845950fe9d6dfaeb17e143a67535ba1cb9d3e54da85108af49affe45",
-    "efcfc381666d9b8c646712858f07d9ea261e117e"
-  ]
-]
+[["r794_negative_cells_and_full_central_shooting.py",2822,"cf6021ae7aadc6f61f0fbb46d415e8837dc2d56b4d799417aa1efe2c406867d0",
+"d3bd7d727ae21fc56e4d4a8dae08d1147e766085"],["r794_degenerate_gauss_codazzi_and_spatial_march.py",7102,"9bbff26b99e95b07c8fa39e801720de1e0241006e4e6c7b2f2e11e0708298160",
+"c7596f5cbbba3fe9c23ed27236581fc3de4d26f2"],["r794_two_clock_restoration_and_four_complete_panels.py",6403,"ce5b3bfc6eb71a4c347b55817d5a288304ab990a07e90fea9a18e9e1d37b0359",
+"65bcb0ee06d51e5e6fd95bb5bf9c9beb0c861fb9"],["r794_two_incoming_rolls_and_whole_sphere.py",6237,"fffb2a3af9fa54e1fd8385e7fc2f59cc59eb84703fd2a8cbfff2dcde60c3b92b",
+"f258f26041f862fc8a80b40f647250ed6d318564"],["solve_r794_two_full_collars_and_complete_spheres.py",9861,"f3c97690bb2eb49a1e1dbc8da121c5b49e3e16863731227932ce13f59569102c",
+"59ab3d9a4451c2fcaaed95c5da69c007aa35ebd0"],["run_r794_two_closed_incoming_collars.py",15910,"25cea1f4845950fe9d6dfaeb17e143a67535ba1cb9d3e54da85108af49affe45",
+"efcfc381666d9b8c646712858f07d9ea261e117e"]]
 ```
 
 ROOT全读38源后确认32父与R792最后登记相同，六新源、证明与工作流和最终清单相同。未重跑已登记父结论，未删除任何原55输入。全闭同g≤1e−6的宏观族、全t真实reach、商距、连续几何和同参联合精化仍待支付；本项完成后继续其它open任务。

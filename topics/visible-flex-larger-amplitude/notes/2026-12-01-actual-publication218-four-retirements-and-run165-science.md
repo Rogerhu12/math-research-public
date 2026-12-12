@@ -37,52 +37,15 @@ The four direct nets total 261428 bytes; their separate whole-topic reductions t
 Complete current receipt identities:
 
 ```json
-[
-  {
-    "run": "105",
-    "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run105-completed-reports-actual-retirement-receipt.json",
-    "bytes": 2885,
-    "git_blob_sha": "830dbc3ef127fbccfde5db1ee1bfd7c30f77821a",
-    "sha256": "b79fb96764e35f9196e99fbad492064cdbd8d62060bd11538715769d45d6338b",
-    "gross": 62146,
-    "recipe": 19590,
-    "direct_net": 39671,
-    "whole_topic_net": 38600
-  },
-  {
-    "run": "108",
-    "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run108-completed-reports-actual-retirement-receipt.json",
-    "bytes": 2881,
-    "git_blob_sha": "b3ac28d63d0890a1d6ae4e7c09776314c79b5482",
-    "sha256": "51ad7250ab8b692cfe98a7accda41d1afcee47971d779d6c7469e930e0b5862a",
-    "gross": 66472,
-    "recipe": 19913,
-    "direct_net": 43678,
-    "whole_topic_net": 42607
-  },
-  {
-    "run": "109",
-    "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run109-completed-reports-actual-retirement-receipt.json",
-    "bytes": 2885,
-    "git_blob_sha": "ed58be3338a9c2dab15e31ce7fa05116a7e310a9",
-    "sha256": "de7de79d2039dc4b0615d50ba041444c244ba6ea9b3f8a8520b7559a4b170567",
-    "gross": 77487,
-    "recipe": 20299,
-    "direct_net": 54303,
-    "whole_topic_net": 53232
-  },
-  {
-    "run": "124",
-    "path": "topics/visible-flex-larger-amplitude/notes/2026-12-01-run124-completed-reports-actual-retirement-receipt.json",
-    "bytes": 3617,
-    "git_blob_sha": "e35f0ea061232d3fc6b64a61f70c8e526d2f0dbf",
-    "sha256": "6b2c44b3bbd888789783e5e962165659d4362bb2619003a734e1d80eef2649fd",
-    "gross": 151302,
-    "recipe": 23909,
-    "direct_net": 123776,
-    "whole_topic_net": 122287
-  }
-]
+[{"run":"105","path":"topics/visible-flex-larger-amplitude/notes/2026-12-01-run105-completed-reports-actual-retirement-receipt.json",
+"bytes":2885,"git_blob_sha":"830dbc3ef127fbccfde5db1ee1bfd7c30f77821a","sha256":"b79fb96764e35f9196e99fbad492064cdbd8d62060bd11538715769d45d6338b",
+"gross":62146,"recipe":19590,"direct_net":39671,"whole_topic_net":38600},{"run":"108","path":"topics/visible-flex-larger-amplitude/notes/2026-12-01-run108-completed-reports-actual-retirement-receipt.json",
+"bytes":2881,"git_blob_sha":"b3ac28d63d0890a1d6ae4e7c09776314c79b5482","sha256":"51ad7250ab8b692cfe98a7accda41d1afcee47971d779d6c7469e930e0b5862a",
+"gross":66472,"recipe":19913,"direct_net":43678,"whole_topic_net":42607},{"run":"109","path":"topics/visible-flex-larger-amplitude/notes/2026-12-01-run109-completed-reports-actual-retirement-receipt.json",
+"bytes":2885,"git_blob_sha":"ed58be3338a9c2dab15e31ce7fa05116a7e310a9","sha256":"de7de79d2039dc4b0615d50ba041444c244ba6ea9b3f8a8520b7559a4b170567",
+"gross":77487,"recipe":20299,"direct_net":54303,"whole_topic_net":53232},{"run":"124","path":"topics/visible-flex-larger-amplitude/notes/2026-12-01-run124-completed-reports-actual-retirement-receipt.json",
+"bytes":3617,"git_blob_sha":"e35f0ea061232d3fc6b64a61f70c8e526d2f0dbf","sha256":"6b2c44b3bbd888789783e5e962165659d4362bb2619003a734e1d80eef2649fd",
+"gross":151302,"recipe":23909,"direct_net":123776,"whole_topic_net":122287}]
 ```
 
 ## Published original Run165 source, not an observed numerical result
@@ -96,324 +59,54 @@ R1288's complete proof was published independently at the actual commit in the t
 ## Exact actual publication and README-pull event records
 
 ```json
-[
-  {
-    "event": "readme_after_true_pull",
-    "item": "NAV218",
-    "attempt": 1,
-    "head": "fd45e2019fe3839732129a50775bab6ce6ce94a2",
-    "utc": "2026-12-01T17:24:45.216073+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "NAV218",
-    "source": "a50de75f65dd94105ce23e2d9c8996bb0dee2bff",
-    "parent": "fd45e2019fe3839732129a50775bab6ce6ce94a2",
-    "attempt": 1,
-    "pull_utc": "2026-12-01T17:24:45.216073+00:00",
-    "topic_before": 199892249,
-    "topic_after": 199891232,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "R1288",
-    "attempt": 1,
-    "head": "a50de75f65dd94105ce23e2d9c8996bb0dee2bff",
-    "utc": "2026-12-01T17:24:51.008402+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "R1288",
-    "source": "8a89c42d3f5b9f66519e5adad139c6c9a34d1220",
-    "parent": "a50de75f65dd94105ce23e2d9c8996bb0dee2bff",
-    "attempt": 1,
-    "pull_utc": "2026-12-01T17:24:51.008402+00:00",
-    "topic_before": 199891232,
-    "topic_after": 199909798,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET105",
-    "attempt": 1,
-    "head": "8a89c42d3f5b9f66519e5adad139c6c9a34d1220",
-    "utc": "2026-12-01T17:24:56.048373+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "non_fast_forward",
-    "item": "RET105",
-    "candidate": "8955fdbaa5374b7d7e8947f071b4a3bf8ebae1dc",
-    "attempt": 1
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET105",
-    "attempt": 2,
-    "head": "1552142873009291aa747ac66d02cbf3b39bc8a8",
-    "utc": "2026-12-01T17:25:17.125500+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "non_fast_forward",
-    "item": "RET105",
-    "candidate": "cc853a9e82d314b2914791563cbffb8fc61f5bac",
-    "attempt": 2
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET105",
-    "attempt": 3,
-    "head": "6db3e09fa54311d7cbbeeded22c9764e5b4c5ea4",
-    "utc": "2026-12-01T17:25:23.753729+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "RET105",
-    "source": "302be12a4e9792ece16da249d89e84972b15d14a",
-    "parent": "6db3e09fa54311d7cbbeeded22c9764e5b4c5ea4",
-    "attempt": 3,
-    "pull_utc": "2026-12-01T17:25:23.753729+00:00",
-    "topic_before": 199909798,
-    "topic_after": 199871198,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET108",
-    "attempt": 1,
-    "head": "302be12a4e9792ece16da249d89e84972b15d14a",
-    "utc": "2026-12-01T17:25:32.404676+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "non_fast_forward",
-    "item": "RET108",
-    "candidate": "852d15dccda55ab6ed623c6bba36c23cef5f0bc3",
-    "attempt": 1
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET108",
-    "attempt": 2,
-    "head": "7ba3e79b834ef26443715b4721ff731a1cd84a66",
-    "utc": "2026-12-01T17:25:40.934666+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "non_fast_forward",
-    "item": "RET108",
-    "candidate": "f9b38834f55bea543657a7dbc575d2a462bd3c82",
-    "attempt": 2
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET108",
-    "attempt": 3,
-    "head": "48e770c2f120b38cd875d8f95b917a206ce009d3",
-    "utc": "2026-12-01T17:25:47.222575+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "RET108",
-    "source": "6b06d2e4776421c12a6f317f94f7874c557b376c",
-    "parent": "48e770c2f120b38cd875d8f95b917a206ce009d3",
-    "attempt": 3,
-    "pull_utc": "2026-12-01T17:25:47.222575+00:00",
-    "topic_before": 199871198,
-    "topic_after": 199828591,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET109",
-    "attempt": 1,
-    "head": "6b06d2e4776421c12a6f317f94f7874c557b376c",
-    "utc": "2026-12-01T17:25:55.254628+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "RET109",
-    "source": "06de3cda1da35d0a9e2f9e4b88516aa5e1af1421",
-    "parent": "6b06d2e4776421c12a6f317f94f7874c557b376c",
-    "attempt": 1,
-    "pull_utc": "2026-12-01T17:25:55.254628+00:00",
-    "topic_before": 199828591,
-    "topic_after": 199775359,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "RET124",
-    "attempt": 1,
-    "head": "06de3cda1da35d0a9e2f9e4b88516aa5e1af1421",
-    "utc": "2026-12-01T17:26:06.404518+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "RET124",
-    "source": "7769446520e0bcbc78f8c67e8dbe757dd1452140",
-    "parent": "06de3cda1da35d0a9e2f9e4b88516aa5e1af1421",
-    "attempt": 1,
-    "pull_utc": "2026-12-01T17:26:06.404518+00:00",
-    "topic_before": 199775359,
-    "topic_after": 199653072,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "SCIENCE165",
-    "attempt": 1,
-    "head": "7769446520e0bcbc78f8c67e8dbe757dd1452140",
-    "utc": "2026-12-01T17:26:21.225274+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "SCIENCE165",
-    "source": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
-    "parent": "7769446520e0bcbc78f8c67e8dbe757dd1452140",
-    "attempt": 1,
-    "pull_utc": "2026-12-01T17:26:21.225274+00:00",
-    "topic_before": 199653072,
-    "topic_after": 199802256,
-    "run": "46702678863"
-  },
-  {
-    "event": "readme_after_true_pull",
-    "item": "ACTUAL216217",
-    "attempt": 1,
-    "head": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
-    "utc": "2026-12-01T17:26:26.529548+00:00",
-    "reads": {
-      "README.md": {
-        "git": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "unchanged": true
-      },
-      "topics/visible-flex-larger-amplitude/README.md": {
-        "git": "ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
-        "unchanged": true
-      }
-    }
-  },
-  {
-    "event": "published",
-    "item": "ACTUAL216217",
-    "source": "f891c7902af445af9078741e9f7059aad08155e6",
-    "parent": "2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
-    "attempt": 1,
-    "pull_utc": "2026-12-01T17:26:26.529548+00:00",
-    "topic_before": 199802256,
-    "topic_after": 199814455,
-    "run": "46702678863"
-  }
-]
+[{"event":"readme_after_true_pull","item":"NAV218","attempt":1,"head":"fd45e2019fe3839732129a50775bab6ce6ce94a2","utc":"2026-12-01T17:24:45.216073+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"published","item":"NAV218","source":"a50de75f65dd94105ce23e2d9c8996bb0dee2bff","parent":"fd45e2019fe3839732129a50775bab6ce6ce94a2",
+"attempt":1,"pull_utc":"2026-12-01T17:24:45.216073+00:00","topic_before":199892249,"topic_after":199891232,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"R1288","attempt":1,"head":"a50de75f65dd94105ce23e2d9c8996bb0dee2bff","utc":"2026-12-01T17:24:51.008402+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"published","item":"R1288","source":"8a89c42d3f5b9f66519e5adad139c6c9a34d1220","parent":"a50de75f65dd94105ce23e2d9c8996bb0dee2bff",
+"attempt":1,"pull_utc":"2026-12-01T17:24:51.008402+00:00","topic_before":199891232,"topic_after":199909798,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"RET105","attempt":1,"head":"8a89c42d3f5b9f66519e5adad139c6c9a34d1220","utc":"2026-12-01T17:24:56.048373+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"non_fast_forward","item":"RET105","candidate":"8955fdbaa5374b7d7e8947f071b4a3bf8ebae1dc",
+"attempt":1},{"event":"readme_after_true_pull","item":"RET105","attempt":2,"head":"1552142873009291aa747ac66d02cbf3b39bc8a8",
+"utc":"2026-12-01T17:25:17.125500+00:00","reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},
+"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","unchanged":true}}},
+{"event":"non_fast_forward","item":"RET105","candidate":"cc853a9e82d314b2914791563cbffb8fc61f5bac","attempt":2},{"event":"readme_after_true_pull",
+"item":"RET105","attempt":3,"head":"6db3e09fa54311d7cbbeeded22c9764e5b4c5ea4","utc":"2026-12-01T17:25:23.753729+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"published","item":"RET105","source":"302be12a4e9792ece16da249d89e84972b15d14a","parent":"6db3e09fa54311d7cbbeeded22c9764e5b4c5ea4",
+"attempt":3,"pull_utc":"2026-12-01T17:25:23.753729+00:00","topic_before":199909798,"topic_after":199871198,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"RET108","attempt":1,"head":"302be12a4e9792ece16da249d89e84972b15d14a","utc":"2026-12-01T17:25:32.404676+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"non_fast_forward","item":"RET108","candidate":"852d15dccda55ab6ed623c6bba36c23cef5f0bc3",
+"attempt":1},{"event":"readme_after_true_pull","item":"RET108","attempt":2,"head":"7ba3e79b834ef26443715b4721ff731a1cd84a66",
+"utc":"2026-12-01T17:25:40.934666+00:00","reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},
+"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","unchanged":true}}},
+{"event":"non_fast_forward","item":"RET108","candidate":"f9b38834f55bea543657a7dbc575d2a462bd3c82","attempt":2},{"event":"readme_after_true_pull",
+"item":"RET108","attempt":3,"head":"48e770c2f120b38cd875d8f95b917a206ce009d3","utc":"2026-12-01T17:25:47.222575+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"published","item":"RET108","source":"6b06d2e4776421c12a6f317f94f7874c557b376c","parent":"48e770c2f120b38cd875d8f95b917a206ce009d3",
+"attempt":3,"pull_utc":"2026-12-01T17:25:47.222575+00:00","topic_before":199871198,"topic_after":199828591,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"RET109","attempt":1,"head":"6b06d2e4776421c12a6f317f94f7874c557b376c","utc":"2026-12-01T17:25:55.254628+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"published","item":"RET109","source":"06de3cda1da35d0a9e2f9e4b88516aa5e1af1421","parent":"6b06d2e4776421c12a6f317f94f7874c557b376c",
+"attempt":1,"pull_utc":"2026-12-01T17:25:55.254628+00:00","topic_before":199828591,"topic_after":199775359,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"RET124","attempt":1,"head":"06de3cda1da35d0a9e2f9e4b88516aa5e1af1421","utc":"2026-12-01T17:26:06.404518+00:00",
+"reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e",
+"unchanged":true}}},{"event":"published","item":"RET124","source":"7769446520e0bcbc78f8c67e8dbe757dd1452140","parent":"06de3cda1da35d0a9e2f9e4b88516aa5e1af1421",
+"attempt":1,"pull_utc":"2026-12-01T17:26:06.404518+00:00","topic_before":199775359,"topic_after":199653072,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"SCIENCE165","attempt":1,"head":"7769446520e0bcbc78f8c67e8dbe757dd1452140",
+"utc":"2026-12-01T17:26:21.225274+00:00","reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},
+"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","unchanged":true}}},
+{"event":"published","item":"SCIENCE165","source":"2d1ef93eab63b63fc9ae9751b0b72ac724137d1b","parent":"7769446520e0bcbc78f8c67e8dbe757dd1452140",
+"attempt":1,"pull_utc":"2026-12-01T17:26:21.225274+00:00","topic_before":199653072,"topic_after":199802256,"run":"46702678863"},
+{"event":"readme_after_true_pull","item":"ACTUAL216217","attempt":1,"head":"2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+"utc":"2026-12-01T17:26:26.529548+00:00","reads":{"README.md":{"git":"7995ed481ede27c17bd5bc67b80604612403a328","unchanged":true},
+"topics/visible-flex-larger-amplitude/README.md":{"git":"ae89a2f979b9505f32f3c8fe44a30b97d63e249e","unchanged":true}}},
+{"event":"published","item":"ACTUAL216217","source":"f891c7902af445af9078741e9f7059aad08155e6","parent":"2d1ef93eab63b63fc9ae9751b0b72ac724137d1b",
+"attempt":1,"pull_utc":"2026-12-01T17:26:26.529548+00:00","topic_before":199802256,"topic_after":199814455,"run":"46702678863"}]
 ```
 
 The original Runs159/160/163/164 and the new constructive proof work continue. No wrapper success, ordinary commit, source identity, artifact upload, local comparison surface or conditional certificate pays the missing full common-metric movie.
