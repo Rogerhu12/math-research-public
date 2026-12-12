@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8e744343f72d2f2d877735829542eece86ce0aa1。
+最近已读公开根与本题 README 的提交：aeb4dd900af53b34fb0bc9431ddeee3d90e977ba。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [六十五实姿逐短弦重接](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#independent-short-cubic-corrections-between-actual-quarter-positions) 32短三次全时采样峰128.458 ppm，唯0–2第四短隙焦达1.000210，保65实姿续修。
 
-[有界像代价给真二阶振幅及轴焦价格](results/R940-a-bounded-heat-cost-controls-spatial-curvature-oscillation-and-probes-the-true-axes.md) 沿均曲流可积D，D有界即给C²,¹ᐟ³。六轴热探针有单侧速界。待取正下确界的光滑临界物并续实解。
+[整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
 
 [精确C²路径的有限判据](results/R940-exact-motions-and-exact-connected-sets-from-two-different-finite-position-tests.md) 固定g和R，稀网链各级通过⇔C¹,¹精确连通集；加空间二阶系数振幅及各尺度遍历块数⇔C²真运动。等号可留，待实链。
 

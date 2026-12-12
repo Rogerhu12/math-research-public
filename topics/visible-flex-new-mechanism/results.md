@@ -399,3 +399,5 @@
 - R940 已证明 [有界像代价给真二阶振幅及轴焦价格](results/R940-a-bounded-heat-cost-controls-spatial-curvature-oscillation-and-probes-the-true-axes.md) 沿均曲流可积D，D有界即给C²,¹ᐟ³。六轴热探针有单侧速界。待取正下确界的光滑临界物并续实解。
 
 [Hu 初环径向平滑后的精确双片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)在同一新初度量上实现整长近片与远侧变直纹可展片的全时精确等距，近肩各 .072，半径 .270259 的初环全足和运动两片全足闭合。远片最坏比 <.915371，片间距 >.54202741。补环两层实际末态有限谱误 .255668、焦比 1.164081、普通足比 1.159251；两帽与全环仍待构造。
+
+- R940 已证明 [整带逼峰物C²紧及六轴均真自由](results/R940-a-whole-band-of-near-maximal-poses-has-C2-compactness-and-six-free-axis-neighborhoods.md) 新有界权、同初g和双宏。a.e.R若下确界正，降管O(s)后误距最优O(s)的所有姿态可取C²极限，六轴邻有真管余。需控热项变分；不能混用另一权饱和。
