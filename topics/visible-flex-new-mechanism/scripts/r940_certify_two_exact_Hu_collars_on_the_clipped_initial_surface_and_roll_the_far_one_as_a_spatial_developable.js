@@ -170,17 +170,31 @@ function certifyHuSpatialRulings(g,profile,prior,E=2){
   spatialRollingRatio:ratio[1],extraHorizontalShift:horizontalDelta[1],lateSeparation:last[0],wholeTimeSeparation:Math.min(first[0],last[0])};
 }
 
-function certify(){
+
+function certifyOriginalTerminalTravel(g,profile,far,spatial){
+ const {I,Q,one,k,pi,sub,add,mul,div,sq}=g,p=profile(g,4000,4,10,97,true),r=Q(270259,1000000);
+ const oldRadius=div(sub(p.J[p.J.length-1],one),k);
+ const projection=sub(add(oldRadius,Q(304,1000)),I(far.farPlateauShiftUpper+spatial.extraHorizontalShift+1.e-14));
+ // Far normal differs from the planar normal by <.007854, hence by <.009 radians.
+ const angleSum=sub(pi,Q(9,1000)),loss=mul(r,sub(angleSum,I(2))),length=sub(mul(Q(97,100),p.B),Q(72,1000));
+ const ratio=sq(div(add(I(projection[0]),loss),length)),reach=div(sub(length,I(projection[0])),sub(angleSum,I(2)));
+ if(projection[0]<=mul(pi,r)[1]||sub(ratio,one)[0]<=.049||div(sub(ratio,one),add(ratio,one))[0]<=.024)throw Error('terminal end-normal obstruction was lost');
+ return {horizontalProjectionLower:projection[0],availableMaterialLengthUpper:length[1],curvatureTurningCostLower:loss[0],fixedInitialErrorLower:sub(ratio,one)[0],freeCommonErrorLower:div(sub(ratio,one),add(ratio,one))[0],exactReachUpper:reach[1]};
+}
+function certify(repositioned=false){
  const g=geometry(100,0,true),mixed=certifyHuFullInitialMeridian(g),near=certifyHuNearInitialClipping(g),far=proveHuFarClipAndRadiusShift(g,profile);
  function clippedProfile(g,N,...args){
   const full=profile(g,N,...args),J=full.J.slice(),loss=[g.Q(101,2000000)[0],far.farPlateauShiftUpper];
   J[N]=g.sub(J[N],g.mul(g.k,loss));return {...full,J,Jedge:J[N]};
  }
- const comparison=certifyHuAngularBackAndNear(g,clippedProfile,[1520,2207,45,-304],150,120);
+ const comparison=repositioned
+  ?certifyHuAngularBackAndNear(g,clippedProfile,[1520,550,0,-160],200,160,{exactFlatNear:true,transientMagnitude:g.Q(13,100)})
+  :certifyHuAngularBackAndNear(g,clippedProfile,[1520,2207,45,-304],150,120);
  const oblique=certifyHuObliqueBack(g,clippedProfile,comparison),rulings=certifyHuSpatialRulings(g,clippedProfile,comparison);
- return {mixed,near,far,comparison,oblique,rulings,exactJointMetricOnBothPatches:true};
+ return {mixed,near,far,comparison,oblique,rulings,exactJointMetricOnBothPatches:true,...(repositioned?{}:{terminalTravel:certifyOriginalTerminalTravel(g,profile,far,rulings)})};
 }
 const parameters={angles:[1.520,2.207,.045],shift:-.304,transient:-.26,sphericalLift:.002,obliqueAngle:0};
+const correctedPlacement={angles:[1.520,.550,0],shift:-.160,transient:-.130,sphericalLift:.002,obliqueAngle:0};
 function actual(t,pa=parameters){
  const {base,bal,initial,seed,J}=parent.loadHuTransitionWorld(),clipped=makeHuDoublePlateauInitial(base,initial);
  const u=Math.min(1,t/.8),empty=[0,0,0,0,0,0],old=[{t:0,pose:empty},{t:1,pose:empty}],fresh=[{clock:0,pose:empty},{clock:1,pose:empty}];
@@ -188,17 +202,16 @@ function actual(t,pa=parameters){
  const gauge=(s,v)=>{const p=clipped(v);return {J:p.J,vs:0,vz:1/p.H,w:v,ws:0,wv:1,wss:0,wsv:0,wvv:0};};
  return {base,seed,clipped,J,film,gauge};
 }
-module.exports={certify,actual,parameters,makeHuDoublePlateauInitial,makeHuObliqueDevelopedBack,makeHuTorsionBack};
+module.exports={certify,actual,parameters,correctedPlacement,makeHuDoublePlateauInitial,makeHuObliqueDevelopedBack,makeHuTorsionBack};
 if(require.main===module){
  if(process.argv[2]==='--world'){
-  const t=Number(process.argv[3]??1),a=actual(t);let f=a.film;
+  const t=Number(process.argv[3]??1),data=process.argv[4]?JSON.parse(require('fs').readFileSync(process.argv[4],'utf8')):null,a=actual(t,data?.parameters??parameters);let f=a.film;
   if(process.argv[4]){
-   const data=JSON.parse(require('fs').readFileSync(process.argv[4],'utf8'));
    for(const l of data.physicalLayers||[]){
     const rows=l.weights,j=rows.findIndex(v=>v[0]>=t),lo=rows[Math.max(0,j-1)],hi=rows[j],w=j===0?hi[1]:lo[1]+(t-lo[0])*(hi[1]-lo[1])/(hi[0]-lo[0]);
     if(w)f=applyHuTransitionWorld(a.base,f,a.gauge,a.J.bernsteinJets,l.options,l.controls.map(v=>w*v));
    }
   }
   console.log(JSON.stringify(priceHuSectionAt(a.base,a.seed,f,a.gauge,t,167,19)));
- }else console.log(JSON.stringify(certify()));
+ }else console.log(JSON.stringify(certify(process.argv[2]==='--repositioned')));
 }
