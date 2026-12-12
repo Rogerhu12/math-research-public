@@ -32,10 +32,10 @@ R2593–2621 单惯真迹即整 Pfaffian 向量，最低含量 $s_p/2-1$。R2571
 
 ## 新增数学结论
 
-### R2610：Simultaneous nonvanishing of two moving Euler or Bernoulli residues and the full quartic cyclotomic class group
-
-任意固定多二次 $H$，正密度 $p\equiv1\bmod16$，$H$ 与第 $p$ 圆分域的四次子域之合成全 $p$ 类群为零，$E_{(p-1)/4},E_{3(p-1)/4}$ 同时模 $p$ 非零。另有正密度 $p\equiv5\bmod8$ 使 $B_{(p+3)/4},B_{(3p+1)/4}$ 同时非零。真高斯双轴四次底只可能为零或混合共轭 $(\mathbf Z/p)^2$。[完整证明](results/R2610-simultaneous-nonvanishing-of-two-moving-euler-or-bernoulli-residues-and-the-full-quartic-cyclotomic-class-group.md)。
-
 ### R2611：First wild vanishing forces every nontrivial angular character in a fixed exterior unramified class group
 
 原一次野轨若零，固定分裂 $\ell\ge7$，$M=K(E[\lambda])$，$D/K$ 为导子 $p^2$ 次数 $p$ 原环类层。$\mathrm{Cl}_S(MD)/\ell$ 指定 CM 角包含 $C_p$ 整个增广表示，维至少 $p-1$，可令 $2,3,5,\ell,p$ 上所有处全分裂。充分大失败 $p$ 的相应不分歧 $\ell$ 塔无限。[完整证明](results/R2611-first-wild-vanishing-forces-every-nontrivial-angular-character-in-a-fixed-exterior-unramified-class-group.md)。
+
+### R2612：The exact old Eisenstein function and its Robert smoothing in a nonzero two-source center
+
+对 $E_{225}$ 可直接取旧 $648$ 次 $G=B(1/x^3)$ 或其原 $(11)$ 平滑，保留完整 $90$ 标记，给两源中心精确阶。用单侧差消旧极点并主化两组留数。若两源均改为固定挠点，所有大 $p$ 的真实辅助积行全消。[完整证明](results/R2612-the-exact-old-eisenstein-function-and-its-robert-smoothing-in-a-nonzero-two-source-center.md)。
