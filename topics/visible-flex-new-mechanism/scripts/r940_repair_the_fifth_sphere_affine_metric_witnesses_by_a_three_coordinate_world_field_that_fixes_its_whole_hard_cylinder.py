@@ -148,12 +148,12 @@ def save(path,obj):
     tmp.write_text(json.dumps(obj,separators=(',',':')));tmp.replace(path)
 
 
-def run(world0,first,middle,axis,affine_report,grid,cylinder,contact,r,folder,times,score):
+def run(world0,first,middle,axis,affine_report,grid,cylinder,contact,r,folder,times,score,parent_cap="1.06-slack"):
     base,_,_=affine.restore(world0,first,middle,axis,score);obj=json.loads(Path(affine_report).read_text())
     keys=('gram','focal','ordinary','cylinder','all_angle_deficit','hard_focal')
     # Fix the actual full-affine state with the lower registered spectrum
     # and the two endpoint witnesses evaluated using their available slack.
-    parent=next(x for x in obj['independent'] if x['focal_cap']=='1.06-slack'
+    parent=next(x for x in obj['independent'] if x['focal_cap']==parent_cap
                 and x['rows'] and x['rows'][0]['t']==0. and x['rows'][-1]['t']==1.)
     knots=np.array(parent['knots']);co=np.array(parent['symmetric_metric'])
     def orig(t,q):return base(t,q)@np.linalg.cholesky(affine.matrix(affine.interpolate(t,knots,co)))
