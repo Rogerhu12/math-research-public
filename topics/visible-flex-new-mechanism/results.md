@@ -343,3 +343,5 @@
 - R940 已证明 [双曲实带含边界reach](results/R940-a-fixed-wide-hyperbolic-belt-with-reach-including-the-edges-and-an-initial-rolling-ball-budget.md) 同五腰换K=−.064²，半宽.425精确全时、管.29869、D₀<2.978、同刻双签。半宽.36初内切球全入1.49，接变号帽。
 
 - R940 已证明 [整时跨抛物纬至正帽](results/R940-the-entire-moving-hyperbolic-belt-enters-a-nonconstant-positive-curvature-region-and-can-turn-inwards.md) 半宽.36实带接K=.228+.012cos4φ，两侧含边全管、初滚球<1.49。另一固定负K还严得全圈p<0、Q向内。需续到正则极点。
+
+- R940 已证明 [整球标量方程](results/R940-two-scalar-fields-and-one-polynomial-gauss-equation-on-the-whole-material-sphere.md) 三镜下给共形因子与各时平均曲率，两次球谐标量逆严解Codazzi，Gauss为一个多项式残差，腰线转角给H线性迹。解实物。
