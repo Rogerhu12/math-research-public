@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 892b691d84fc9e60e9091c16d0d170db1941fea6
+Latest README comparison: 320ccf0dae8300654b71c1ba1f95296a623989b1
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -27,3 +27,5 @@ Latest README comparison: 892b691d84fc9e60e9091c16d0d170db1941fea6
 [R2910](results/R2910-simultaneous-gram-majorants.md) 同一物理初面联立任意多正钟，每点每钟两条至多五阶的矩阵不等式即包住全部方向。对完整提升空间的凸二次上界，额外代价迹最小，最坏方向至多两倍最优。
 
 [R2914](results/R2914-optimal-directional-gram-price.md) 将 R2910 的两倍损失消去。一个至多 24 阶的半定规划给出所有实际参数和切向下的最小最坏代价，同时保留真实共同初面。
+
+[R2918](results/R2918-terminal-arc-lower-witnesses.md) R2698 末段两档全实物的真峰下界和最高档中钟下界。原 .986 位置即使任择公共度量仍须 >.01802648 ppb，需改位置。
