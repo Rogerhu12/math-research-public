@@ -47,3 +47,5 @@
 - [R2866](results/R2866-rational-time-on-both-second-mesh-peaks.md) 第二空间档的两峰区同时由八次改成 32 次正分母，整区最大谱误差分别从 $>37.9289,321.785$ 降至 $<10,14.1$ ppb。
 
 - [R2811](results/R2811-finite-distance-constraints-for-thick-fixed-metric-refinement.md) 给出固定度量下达到任意小误差的全局连通分量判据。R2151 整条路径统一满足所有内距至少 $.00375$ 的弦约束。
+
+- [R2870](results/R2870-sparse-chord-constraints.md) R2811 全对判据可化为每层 $O(N)$ 个二次不等式，短弦只检验一个收缩尺度。原整球运动对 $3\le k\le265$ 所有这样的系统同时过关。

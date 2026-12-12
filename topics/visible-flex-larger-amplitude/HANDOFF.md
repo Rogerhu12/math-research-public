@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7f89acf5628facb6b5d64e512ebf317953ca05a0
+Latest README comparison: f5ef92ebffa1ddee7ebf37eb039e896d09b53530
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -13,6 +13,8 @@ Latest README comparison: 7f89acf5628facb6b5d64e512ebf317953ca05a0
 **Fixed B refinement.** R2246 section 3, R2354 section 1 and R2426 section 2 on R2151 define the initial metric in R2506. R2822 proves four strict time decreases on intervals 8 and 13 from quadratic to R2682. R2742 covers embedding and amplitude. R2790, R2814 and R2826 establish several continuous reach slabs. R2838 proves two joint radial, angular and temporal decreases on [1/3,3/8] and [5/8,2/3], ending below 9.86 ppb. R2866 on the middle mesh gives 10 and 14.1 ppb on the same two regions. Check all remaining times in 48963797912, 48975627174, 48975752595 and 48980356348. R2718 and R2671 have eleven passing positive clocks on B. R2695 requires other than a pure normal graph at .972 and 1. R2707 tests actual tangent changes. R2296 excludes the final quarter for the original R2151 peak.
 
 **Changed input.** Keep R2698 and R2798 separate. R2846 proves all thirteen positive clocks below .01 ppb on this one input. R2854 covers both outer intervals. Verify intervening times and successive refinements on the same metric. R2802 fails at 31/48 and other additional clocks. For changed inputs use R2842 and 48983298886 on the most restrictive twelve-clock subset. R2862 的两套五帧网格分别对应 R2742 与 R2818，公开 run 48984405195。
+
+**全局连通性。** R2811、R2870 将保持固定度量的任意小误差问题转到所有尺度上的弦约束与初始连通分量。R2151 的实物达到 k=265，尚须向更细尺度延拓。21 钟松开腰标记的公共初面试算 48988892081，真实二次响应 48989162696，改后初面的正负上界与真峰检验 48989378499。
 
 **Other open routes.** For the original metric R2551 and R2579 reduce the possible persistent characteristic set. The three signed windows, global time projections R2591 and R2595, exact tilted disk R1028, ring development R2537 and R2541, common cap/shoulder and the flat-band constructions must each be checked at the actual full amplitude. R2208 solves the mirrors and R2256 the area. Eight interiors remain. R2565 allows a nonrigid change of prescribed principal curvatures at both exact poles. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -31,3 +33,5 @@ Latest README comparison: 7f89acf5628facb6b5d64e512ebf317953ca05a0
 [R2866](results/R2866-rational-time-on-both-second-mesh-peaks.md) 第二空间档的两峰区同时由八次改成 32 次正分母，整区最大谱误差分别从 $>37.9289,321.785$ 降至 $<10,14.1$ ppb。
 
 [R2811](results/R2811-finite-distance-constraints-for-thick-fixed-metric-refinement.md) 给出固定度量下达到任意小误差的全局连通分量判据。R2151 整条路径统一满足所有内距至少 $.00375$ 的弦约束。
+
+[R2870](results/R2870-sparse-chord-constraints.md) R2811 全对判据可化为每层 $O(N)$ 个二次不等式，短弦只检验一个收缩尺度。原整球运动对 $3\le k\le265$ 所有这样的系统同时过关。
