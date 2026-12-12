@@ -52,7 +52,7 @@
 
 [第五球硬柱内外真实位置场](results/R940-a-thin-rolling-spherical-shell-bounds-all-unknown-ray-radii-in-the-joint-fifth-sphere-metric.md#保护整个硬侧壁而同时释放它内外的空间场) 继续同一.2初面。双活动结网四分之一步独谱.579130不变，焦1.11468→1.10882、普通1.06379→1.05875、硬柱1.02110→1.01785。两硬弦和初径仍保，已接此末场释放硬侧壁以内的帽足。
 
-[双坡胡帽的共度量与端标](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#用初端有厚度的反足三角网覆盖全部未知材料) 强物47真标迫初末管<.233383/.031292；须动至少一标>.0628101。缓物12个共负曲率芯虽可转主轴，盘外原切窗仍给终时谱>2.22243880。反足初网投影和两端方差给整球宏上界，已接同一物实价。
+[双坡胡帽的真实端标与共度量](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#双坡缓帽的整球材料位移上界与必须改变的具体两足) 强物47标迫初末管<.233383/.031292。缓物字面97×192网：真双管与共g迫指定末时整材位移≤.744895；一对跨帽软标迫四端至少一足须动>.05628426。已按该对的完整幅度窗重建两张活动大芯，独核中时。
 
 ## D cap　Bour 环面的共同度量
 
