@@ -2,88 +2,67 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2430,
-      "source": "notes/2026-12-12-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md",
-      "result": "results/R2430-the-same-integral-scalar-at-every-ordinary-conductor-including-the-anomalous-ones.md",
-      "title": "The same integral scalar at every ordinary conductor including the anomalous ones",
-      "summary": "大分裂 $r$，任一好分裂 $q$，$a=v_r(q-1)>0$。同一单槽标量 $\\gamma_r^\\circ$ 在所有异常处仍给 $B_2(q)=\\gamma_r^\\circ\\alpha^{-1}((1-\\alpha)D_{\\rm mix}/r^e)^2\\bmod r^a$。用更深正则辅助先比较两个 Pfaffian 再降精度，不除非单位。全挠深度足够时右侧即两有理点约化行列式的平方乘同一常数。"
+      "number": 2442,
+      "source": "notes/2026-12-12-power-saving-fourier-moments-of-the-actual-central-values-on-large-prime-order-angular-orbits.md",
+      "result": "results/R2442-power-saving-fourier-moments-of-the-actual-central-values-on-large-prime-order-angular-orbits.md",
+      "title": "Power-saving Fourier moments of the actual central values on large prime-order angular orbits",
+      "summary": "取 $2/3<\\beta<0.6759$。除去幂次少数 $q\\asymp X$，每个 $r=P^+(q-1)>X^\\beta$ 的分裂辅助，原角阶 $r$ 的真实非平凡中心值在所有 $|u|\\le X^\\delta$ 原始 Eisenstein 频率上的均值同时为 $2L^{(30)}(1,\\varepsilon_K)\\psi(u)/N(u)+O(X^{-\\delta})$。短方向以小阶乘积、长方向以指数 $q$ 格排除；给真实 Euler 角的 Poisson 分布和正比例素数。"
     },
     {
-      "number": 2431,
-      "source": "notes/2026-12-12-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md",
-      "result": "results/R2431-the-ordinary-wild-discriminant-exactly-cancels-the-gauss-factor-in-the-genuine-toric-order.md",
-      "title": "The ordinary wild discriminant exactly cancels the Gauss factor in the genuine toric order",
-      "summary": "普通 wild 或混合原始环类周期 $\\Theta$ 非零时 $\\ell\\Sha(A/K)[r^\\infty]=2v_\\pi\\Theta$。恒有 $v_\\pi\\Theta\\ge s$ 且取等恰当原方向障碍可逆。纯本征普通射影的约化 $\\bar\\lambda\\ge s$，取等恰当本征首次障碍可逆。"
+      "number": 2443,
+      "source": "notes/2026-12-12-the-native-wild-period-paired-with-its-inverse-and-a-fixed-weight-test-for-ordinary-degree-two.md",
+      "result": "results/R2443-the-native-wild-period-paired-with-its-inverse-and-a-fixed-weight-test-for-ordinary-degree-two.md",
+      "title": "The native wild period paired with its inverse and a fixed-weight test for ordinary degree two",
+      "summary": "普通真 $\\Theta\\Theta^*=c_rK_0K_0^*$ 在单位圆盘恒等。用 BHKO 的 $\\mu$ 消失可得 $\\lambda_\\Theta=\\lambda_{\\rm Katz}=2\\lambda_{\\rm unary}$。任一固定正 $k$ 的 Teich 修正临界 Katz 值赋值恰为 $2(1+v_r k)$ 等价于 $\\lambda=2$。"
     },
     {
-      "number": 2432,
-      "source": "notes/2026-12-12-separating-original-selmer-reductions-from-entire-point-groups-up-to-the-projective-cm-degree.md",
-      "result": "results/R2432-separating-original-selmer-reductions-from-entire-point-groups-up-to-the-projective-cm-degree.md",
-      "title": "Separating original Selmer reductions from entire point groups up to the projective CM degree",
-      "summary": "有限多研究 $p$ 的整层上，将各 $K$-次数小于射影 CM 阶、正规包阶互素、有界判别式的全部域的实际点一起标零，仍能以条件密度 $\\prod(1-p^{-2})$ 同时读原类通常阶。次数等于门槛时只须排查真实射影域。"
+      "number": 2444,
+      "source": "notes/2026-12-12-the-ordinary-original-period-is-the-exact-minimum-degree-of-a-placewise-point-realization.md",
+      "result": "results/R2444-the-ordinary-original-period-is-the-exact-minimum-degree-of-a-placewise-point-realization.md",
+      "title": "The ordinary original period is the exact minimum degree of a placewise point realization",
+      "summary": "任意 $L/K$ 的普通单槽，单侧实际点标零后原评价为通常主部的全对偶，局部模实际点阶的最大值恰为受限通常阶。几乎所有度一位可由逐处任择 $L$ 点实现等价于在 $L$ 主化，原阶 $p^a$ 类所需最低相对次数正好 $p^a$。"
     },
     {
-      "number": 2433,
-      "source": "notes/2026-12-12-the-exact-independent-denominator-laws-of-one-integer-quaternionic-moment-over-varying-auxiliary-primes.md",
-      "result": "results/R2433-the-exact-independent-denominator-laws-of-one-integer-quaternionic-moment-over-varying-auxiliary-primes.md",
-      "title": "The exact independent denominator laws of one integer quaternionic moment over varying auxiliary primes",
-      "summary": "同一有理整数 $B_2(q)$，在任给有限批充分大 $r$ 与深度 $a_r$ 的同时正则条件下，各截断赋值独立，分布精确为 $\\min(a_r,t_r+2Z_r)$，$t_r$ 为真主部长度（可无穷），$\\Pr(Z_r\\ge i)=r^{-i}$。单素检测率在所有分裂辅助中恰为 $\\beta_r r^{-t_r}$，$\\beta_r$ 明确。正则分母具有任意多不同素因子的正密度事件等价于目标。"
+      "number": 2445,
+      "source": "notes/2026-12-12-a-strict-and-a-relaxed-place-give-an-integral-pfaffian-modulo-the-full-tame-norm-even-at-anomalous-conductors.md",
+      "result": "results/R2445-a-strict-and-a-relaxed-place-give-an-integral-pfaffian-modulo-the-full-tame-norm-even-at-anomalous-conductors.md",
+      "title": "A strict and a relaxed place give an integral Pfaffian modulo the full tame norm even at anomalous conductors",
+      "summary": "对充分大的分裂研究素数 $r$，允许 $r\\mid\\#E(\\mathbf F_q)$ 的分裂辅助 $q$。一侧严格、共轭侧放宽给真正交替方阵，增广核秩为原余秩，残余阶至少原 Selmer 维数。商去 $q$ 的整范数元后，原标记 CM 元为此 Pfaffian 平方乘单位。用分裂处等变主猜想及局部锥行列式，未除异常欧拉因子。"
     },
     {
-      "number": 2434,
-      "source": "notes/2026-12-12-the-full-ordinary-denominator-law-without-deleting-anomalous-primes.md",
-      "result": "results/R2434-the-full-ordinary-denominator-law-without-deleting-anomalous-primes.md",
-      "title": "The full ordinary denominator law without deleting anomalous primes",
-      "summary": "不删异常辅助，固定大分裂 $r$，给定 $a=v_r(q-1)>0$ 后，$v_r B_2$ 截至 $a$ 的分布为 $\\min(a,t_r+2Z+2W)$，独立尾率 $r^{-j}$、$r^{-2j}/\\varphi(r^j)$。任给有限批独立。异常位只在一个共轭槽平移原始上链，故无相消；完整分母幂密度有显式五次因子。"
+      "number": 2446,
+      "source": "notes/2026-12-12-joint-fractional-moments-of-opposite-tame-central-values-and-logarithmic-decay-of-the-true-toric-mean.md",
+      "result": "results/R2446-joint-fractional-moments-of-opposite-tame-central-values-and-logarithmic-decay-of-the-true-toric-mean.md",
+      "title": "Joint fractional moments of opposite tame central values and logarithmic decay of the true toric mean",
+      "summary": "正比例大素阶辅助上，原 CM 角及逆角中心值的联合分数矩 $\\mathbb E L_\\chi^u L_{\\chi^{-1}}^v\\ll(\\log q)^{-(u+v-u^2-v^2)/2}$，$u,v\\ge0,\\ u+v\\le1$。实际未平均四元数周期的平均绝对值 $\\ll\\sqrt q(\\log q)^{-1/4}$，中心值几何平均 $\\ll(\\log q)^{-1/2}$。用正多项式同时控制两个相反转角。"
     },
     {
-      "number": 2435,
-      "source": "notes/2026-12-12-one-pure-wild-sample-determines-the-entire-native-residual-tower-below-the-cyclotomic-threshold.md",
-      "result": "results/R2435-one-pure-wild-sample-determines-the-entire-native-residual-tower-below-the-cyclotomic-threshold.md",
-      "title": "One pure wild sample determines the entire native residual tower below the cyclotomic threshold",
-      "summary": "普通 $\\bar\\lambda$ 等于整个本征塔单槽残余 Selmer 维数，可同时无穷。单层 $v_n<\\varphi(r^n)+s-1$ 即使整塔残余停止增长且 $\\bar\\lambda=v_n$。"
+      "number": 2447,
+      "source": "notes/2026-12-12-a-first-derivative-fourier-test-at-formal-r-torsion-with-small-eisenstein-coefficients.md",
+      "result": "results/R2447-a-first-derivative-fourier-test-at-formal-r-torsion-with-small-eisenstein-coefficients.md",
+      "title": "A first-derivative Fourier test at formal $r$-torsion with small Eisenstein coefficients",
+      "summary": "普通未移位分支的固定一阶形式导数在实际 $r$ 阶扭点的 Fourier 和之 $\\pi$ 赋值为 $2(r-1)-1$ 当且仅当 $\\lambda=2$。权可替以绝对值不超过 $r/\\sqrt3$ 的 Eisenstein 整数，所有平移同时通过该判据。"
     },
     {
-      "number": 2436,
-      "source": "notes/2026-12-12-one-projective-cm-field-at-the-first-layer-controls-the-ambiguity-from-all-prime-to-p-point-fields.md",
-      "result": "results/R2436-one-projective-cm-field-at-the-first-layer-controls-the-ambiguity-from-all-prime-to-p-point-fields.md",
-      "title": "One projective CM field at the first layer controls the ambiguity from all prime-to-p point fields",
-      "summary": "对任意次数与 $p$ 互素的正规标记域 $L$，标零全部实际点后的全整层原通常不可检测核，若不含射影域 $T$ 则为零，否则每一层严格等于 $T$ 第一层的同一群。大惰性处此群为零，大分裂处至多同一条 $\\mathbf F_p$ 线。"
+      "number": 2448,
+      "source": "notes/2026-12-12-tracing-every-point-field-to-its-actual-cyclic-projective-division-intersection.md",
+      "result": "results/R2448-tracing-every-point-field-to-its-actual-cyclic-projective-division-intersection.md",
+      "title": "Tracing every point field to its actual cyclic projective division intersection",
+      "summary": "任意有限非正规 $L$，令 $S=L\\cap T_m$，则 $[L:S]X_m(L)\\subset X_m(S)\\subset X_m(L)$。自身次数互素即可无损压到第一层，惰性全零，普通至多固定一维。旧惰性反循环塔实际主化长度给 $v_p([L:K])\\ge2a/3-O_p(1)$。"
     },
     {
-      "number": 2437,
-      "source": "notes/2026-12-12-a-uniform-single-auxiliary-size-bound-for-the-truncated-orders-of-arbitrarily-many-original-primary-groups.md",
-      "result": "results/R2437-a-uniform-single-auxiliary-size-bound-for-the-truncated-orders-of-arbitrarily-many-original-primary-groups.md",
-      "title": "A uniform single-auxiliary size bound for the truncated orders of arbitrarily many original primary groups",
-      "summary": "任给有限批 $r$ 和深度 $a_r$，令 $N=\\prod r^{a_r}$。有同一正则 $q$ 满足 $\\log q\\ll_E\\prod r^4(r-1)\\log(2N)$，使同一真整数 $\\gcd(N,B_2(q))$ 恰为各原主部长度截到 $a_r$ 后的素幂积。只用固定点的模 $r$ 交换子，不含未知 Selmer 维数。所用 Frobenius 类相交的交换子群最低指数恰 $\\prod r^4(r-1)$。"
+      "number": 2449,
+      "source": "notes/2026-12-12-full-depth-divisibility-of-the-ordinary-integer-moment-with-no-regularity-test-on-the-auxiliary-prime.md",
+      "result": "results/R2449-full-depth-divisibility-of-the-ordinary-integer-moment-with-no-regularity-test-on-the-auxiliary-prime.md",
+      "title": "Full-depth divisibility of the ordinary integer moment with no regularity test on the auxiliary prime",
+      "summary": "分裂研究素数 $r$ 不再要求 $r\\nmid\\#E(\\mathbf F_q)$。对所有好分裂 $q$，在整范数元的商上实际四元数环类元生成混合 Pfaffian 与逆像乘积的理想。若原通常主部无限，则 $r^{v_r(q-1)}\\mid B_2(q)$。因此只从 $q-1$ 与 $B_2(q)$ 的最大公因数就能无损读出哪些大分裂处成功。"
     },
     {
-      "number": 2438,
-      "source": "notes/2026-12-12-one-residual-translation-frame-gives-a-quadratic-radical-bound-for-simultaneous-ordinary-tests.md",
-      "result": "results/R2438-one-residual-translation-frame-gives-a-quadratic-radical-bound-for-simultaneous-ordinary-tests.md",
-      "title": "One residual translation frame gives a quadratic radical bound for simultaneous ordinary tests",
-      "summary": "有限批两型 $r$，分裂处深度任意、惰性处深度一，令 $N=\\prod r^{a_r}$、$R=\\mathrm{rad}(N)$。有同一好分裂 $q\\equiv1\\bmod N$ 使 $\\gcd(N,B_2(q))$ 恰为各原通常长度截断的乘积，且 $\\log q\\ll_E R^2\\log(2N)$。只用残余除点域，平移标记的最小交换指数为 $\\prod\\#(\\mathcal O_K/r)^\\times$。"
-    },
-    {
-      "number": 2439,
-      "source": "notes/2026-12-12-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md",
-      "result": "results/R2439-three-genuine-mixed-order-r-periods-recover-the-original-ordinary-quadratic-coefficient.md",
-      "title": "Three genuine mixed order-$r$ periods recover the original ordinary quadratic coefficient",
-      "summary": "任意正则 $q$，取三个具有共同导子 $qr^2$ 的非零混合斜率，$Y_3-2Y_2+Y_1\\ne0$ 当且仅当普通本征 $\\bar\\lambda=2$。真实联合首式在含本征坐标的所有正则支撑为 $c_r\\det D$。"
-    },
-    {
-      "number": 2440,
-      "source": "notes/2026-12-12-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md",
-      "result": "results/R2440-one-ordinary-coordinate-detects-the-full-original-period-after-prime-to-p-base-change-and-the-degree-loss-at-arbitrary-places.md",
-      "title": "One ordinary coordinate detects the full original period after prime-to-p base change and the degree loss at arbitrary places",
-      "summary": "任意有限 $L/K$ 不必正规，$v=v_p([L:K])$。普通只令一侧点模为零保留原阶至少 $p^{a-v}$，在任意互素次域成功频率 $1-1/p$。惰性用线性和半线性两支及射影深度 $t\\le v+1$，保留阶至少 $p^{a-v-t}$。"
-    },
-    {
-      "number": 2441,
-      "source": "notes/2026-12-12-the-logarithmic-growth-exponent-of-the-mean-regular-denominator-counts-all-finite-usual-primary-groups.md",
-      "result": "results/R2441-the-logarithmic-growth-exponent-of-the-mean-regular-denominator-counts-all-finite-usual-primary-groups.md",
-      "title": "The logarithmic growth exponent of the mean regular denominator counts all finite usual primary groups",
-      "summary": "以 $M(X)$ 表至 $X$ 的好分裂辅助上 $B_2(q)/(q-1)$ 正则分母的平均。无条件 $\\lim\\log M(X)/\\log\\log X$ 恰为充分大研究素数中原通常主部有限者的个数，允许无穷。任意固定 $k$ 枚成功处给 $\\gg(\\log X)^k$ 下界，恰有 $k$ 枚时上界只多 $\\log\\log X$。"
+      "number": 2450,
+      "source": "notes/2026-12-12-a-logarithmically-sharpened-three-quarter-bound-for-the-entire-auxiliary-primary-on-a-positive-proportion-of-split-conductors.md",
+      "result": "results/R2450-a-logarithmically-sharpened-three-quarter-bound-for-the-entire-auxiliary-primary-on-a-positive-proportion-of-split-conductors.md",
+      "title": "A logarithmically sharpened three-quarter bound for the entire auxiliary primary on a positive proportion of split conductors",
+      "summary": "正比例分裂辅助 $q$，$r=P^+(q-1)>q^\\beta$，$2/3<\\beta<0.6759$。真辅助 $\\Sha(B/\\mathbf Q)[r^\\infty]$ 初等维数 $w$ 满足 $s_r\\le w\\le(r-1)(\\log q-\\log\\log q+O(1))/(2\\log r)<0.74(r-1)$（取 $\\beta=0.6758$）。可令每个保留研究素数同时有幂次多个不同辅助。"
     }
   ],
   "read_results": []
