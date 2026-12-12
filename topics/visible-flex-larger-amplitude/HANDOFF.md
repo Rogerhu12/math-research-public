@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b37a26a3adca5021696a991eb381017cb05fce34
+Latest README comparison: cb5a2f5eebeadea1f4301a531228a8caf6fe3a0b
 
 终端重连后重新部分克隆并拉取，已恢复逐条提交。
 
@@ -59,3 +59,5 @@ Latest README comparison: b37a26a3adca5021696a991eb381017cb05fce34
 [R2819](results/R2819-one-whole-time-motion-passes-the-sparse-shell-systems-through-level-289.md) 同一 R2151 全时运动通过 R2870 第 3 至 289 级，三段下弦阈值 .003438764、.002616714、.002376743。
 
 [R2902](results/R2902-convex-hull-of-double-contacts.md) 固定初度量或消去参考度量后，若每一正时刻两号同点饱和的像共线，则有全时严格一阶下降。一般障碍须承载于各时刻双饱和像的凸包。
+
+[R2906](results/R2906-double-contact-at-zero-mean-curvature.md) 固定度量无严格一阶下降时，某正钟两号同点饱和必含开片，或在零平均曲率处有正长度且两饱和方向均渐近。只须检验这个更小集合。
