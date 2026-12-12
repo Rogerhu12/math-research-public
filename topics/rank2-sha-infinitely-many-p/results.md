@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2737（A unit Kato cofactor on unsieved tame group rings and the integral sum over all imprimitive faces）**。任意多好驯素导子、非 CM 曲线非异常大素数，完整原群环上的 Kato 向量为全局余子式整倍，普通处倍数为单位。原始与补因子元素经所有非本原面的整范数和互相恢复，无须除以非单位欧拉因子。[完整证明](results/R2737-a-unit-kato-cofactor-on-unsieved-tame-group-rings-and-the-integral-sum-over-all-imprimitive-faces.md)。
+
 - **R2736（One fixed anticyclotomic tower and a common orbit parameter for arbitrary simultaneous split angular labels）**。用同一固定反圆分环类塔和共同外 CM 轨道参数，在任意有限个切换素数独立实现规定的分裂角标记，两个 CM 取向按无序对使用。[完整证明](results/R2736-one-fixed-anticyclotomic-tower-and-a-common-orbit-parameter-for-arbitrary-simultaneous-split-angular-labels.md)。
 
 - **R2735（Independent specialization of the original diagonal and all high-rank starred exterior directions at every tame depth）**。任意 $t^h$ 深度，杀去全部短方向后，可同时任取外部 Kummer 坐标和独立的原对角 $z c(t)$。[完整证明](results/R2735-independent-specialization-of-the-original-diagonal-and-all-high-rank-starred-exterior-directions-at-every-tame-depth.md)。
