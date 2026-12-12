@@ -309,3 +309,25 @@ One explicit nonaffine family follows on this same torus. Choose a fixed unit wo
 The smooth world map expands the volume Jacobian everywhere when \(b>0\), so at every such time the enclosed volume strictly increases. Its least length multiplier is at least one. On the relevant convex hull its largest differential norm is at most \(1+b\) and its Hessian norm at most \(b/L\). For an old chord \(d\), subtract the new tangent image of its old tangential projection. The absolute new normal component is at most \(((1+b)/R+b/L)|d|^2/2\) by Taylor's theorem and the old two-sided rolling test. The new chord length is at least \(|d|\). Hence the new radius is at least \(R/[1+b(1+R/L)]\ge R/(1+2b)\). Its loss is smaller than \(9.64\cdot10^{-10}\), which the certified diameter margin covers. The unchanged two endpoints retain their original signed and unmarked motion witnesses at the original initial diameter. The material maps remain piecewise polynomial in the spatial variables at each time. The spectral comparison with the single frozen target satisfies \(G\preceq G_b\preceq(1+b)^2G\) pointwise. A tighter maximum error for this deformation requires a separate estimate.
 
 The physical inputs are the third selected projection in run 49003355192 and the harmonic initial diameter in run 49004006878. Their source files, parameter artifacts and original directed checks are identified above.
+
+## Matching all second spatial derivatives of the frozen Gram at a material point
+
+At any genuine material site let \(h\) denote the intended local metric, for example \((1-\eta)G+\eta g_*\) in the raw frame. Once \(U_i\cdot U_j=h_{ij}\), let \(A_{ij}=\Gamma^k_{ij}(h)U_k\). The scalar
+\[
+ h_{12,12}-\frac{h_{11,22}+h_{22,11}}2
+   +|A_{12}|^2-A_{11}\cdot A_{22}=K_h\det h
+\]
+is determined entirely by the two-jet of \(h\). For a prospective rolling radius \(r\), a second form \(b\) with both absolute principal curvatures at most \(1/r\) and \(\det b=K_h\det h\) exists exactly when \(r^2|K_h|\le1\). In the transported orthonormal frame of the old principal directions one may choose the closest admissible pair. For nonzero \(p=r^2K_h\) write it in dimensionless units as \((s x,s\,\mathrm{sgn}(p)|p|/x)\), with \(s=\pm1\) and \(|p|\le x\le1\). For a given sign and old dimensionless curvatures \((k_1,k_2)\), check both interval ends and the real interior roots of
+\[
+ x^4-sk_1x^3+s\,\mathrm{sgn}(p)k_2|p|x-|p|^2=0.
+\]
+For \(p=0\) take either zero principal value and clip the other. With this choice set \(H_{ij}=A_{ij}+b_{ij}N\).
+
+There are eight tangential components of the four symmetric Cartesian third derivatives \(Z_{ijk}\). They obey nine linear equations, one for each pair \(i\le j,\ k\le l\),
+\[
+ \langle Z_{ikl},U_j\rangle+\langle U_i,Z_{jkl}\rangle
+ =h_{ij,kl}-H_{ik}\cdot H_{jl}-H_{il}\cdot H_{jk}.
+\]
+The repeated use of \(Z_{112}\) and \(Z_{122}\) leaves exactly the scalar compatibility above. For example in normal coordinates the tangential coefficients are \(\partial_k\Gamma^l_{ij}-b_{ij}b_k^{\,l}\). Their full symmetry is the Gauss equation. The four normal third derivatives are free. Thus this prescription matches all three Gram entries and their complete spatial two-jet at the center, including the target intrinsic curvature. A \(C^3\) Cartesian polynomial germ with those jets is obtained by its Taylor polynomial.
+
+The physical implementation compares this prescription and the previous curvature-preserving prescription on the same selected three-world movie. It fits ten compact scalar control fields per material center to the value, the two first derivatives, the three second derivatives and the four third derivatives. Within each material spline cell a six-point one-sided derivative of a degree-five polynomial gives its derivative exactly before floating-point roundoff. The two mixed third derivatives are checked by independent orders of differentiation. Finite differences of the actual target field supply the trial metric two-jet. The program tests the resulting integer Cartesian world for the full signed geometry of every changed interval. This local prescription alone gives no estimate for the error in a transition region.

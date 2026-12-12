@@ -8,6 +8,7 @@ import time
 import numpy as np
 from flint import ctx
 import actual_three_world_matrix_projection as parent
+import physical_cubic_metric_jets as cubic
 from three_world_input import REPORT,PARAMETERS,RUN,ZIP
 from returned_integer_shift_window import OUT as SHIFT_WINDOW
 
@@ -214,6 +215,10 @@ def main():
     def save():(o/OUT).write_text(json.dumps(data))
     save()
     raw=json.loads((p/law.parent.OUT).read_text());cert=law.parent.certified;cert.DEN=d;law.DEN=d
+    def patches_for(order,centers,width,strength):
+        if order==3:
+            return [cubic.control_patch(k,centers[k],K,d,width,strength,rho,white,cap,parent) for k in nodes]
+        return [control_patch(k,centers[k],K,d,width,strength,rho,white) for k in nodes]
     bank=[]
     for width in (.045,.075,.105):
         centers={}
@@ -226,11 +231,14 @@ def main():
                 if len(sites)>=4:break
             centers[k]=sites
         if not any(centers.values()):continue
-        for strength in (.12,.04,.012,.004):
+        proposals=[(2,v) for v in (.12,.04,.012,.004)]
+        if width>=.075:
+            proposals.extend((3,v) for v in (.04,.012,.004))
+        for order,strength in proposals:
             try:
-                patches=[control_patch(k,centers[k],K,d,width,strength,rho,white) for k in nodes]
+                patches=patches_for(order,centers,width,strength)
             except (np.linalg.LinAlgError, ArithmeticError) as exc:
-                data['rejected_fields'].append(dict(width=width,strength=strength,reason=str(exc)))
+                data['rejected_fields'].append(dict(order=order,width=width,strength=strength,reason=str(exc)))
                 save()
                 continue
             Y,initial_scale=apply(K,d,nodes,patches,cap,initial_upper)
@@ -238,15 +246,15 @@ def main():
             if not ep['valid']:continue
             val=parent.sample(Y,d,fine,W,times,rho)
             idx=len(data['candidates'])
-            info=dict(width=width,strength=strength,centers=centers,initial_scale=str(initial_scale),spectrum=val,endpoint=ep)
+            info=dict(order=order,width=width,strength=strength,centers=centers,initial_scale=str(initial_scale),spectrum=val,endpoint=ep)
             data['candidates'].append(info);save()
-            print('true metric-jet repair and activated curvature-preserving tangent planes',idx,width,strength,val,flush=True)
+            print('actual material metric-jet correction',idx,order,width,strength,val,flush=True)
             if val['peak']<base['peak']-1.e-9:bank.append((val['peak'],idx))
     cert.prepare()
     stop=int(os.environ['BOUR_SCIENCE_START'])+308*60
     for _,idx in sorted(bank):
         info=data['candidates'][idx];width=info['width'];strength=info['strength'];centers=info['centers']
-        patches=[control_patch(k,centers[k],K,d,width,strength,rho,white) for k in nodes]
+        patches=patches_for(info['order'],centers,width,strength)
         Y,scale=apply(K,d,nodes,patches,cap,initial_upper)
         if str(scale)!=info['initial_scale']:raise ValueError('different corrected initial body')
         ch=[k for k in nodes if not np.array_equal(Y[k],K[k])]
