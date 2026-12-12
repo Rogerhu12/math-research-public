@@ -108,6 +108,39 @@ def endpoint_rows(S,data,cap):
 def exact_ep(data,cap,x):
     q=unflatten(np.array([F(int(i),UNIT) for i in x[-1,:6]],dtype=object))
     return signed.endpoint_window(data,q+np.eye(3,dtype=int).astype(object),cap)
+def marked_periods(Traw, P, shape):
+    from harm_world import Periods
+    val,V=np.linalg.eigh(P)
+    if min(val)<=0:raise ValueError('nonpositive terminal spatial form')
+    A=(V*np.sqrt(val))@V.T;T=Traw@A
+    ph=Periods(T.reshape(*shape,2,3))
+    H=ph.H;det=np.sqrt(np.linalg.det(H));rho=ph.density;area=rho.mean()
+    value=np.array([np.log(H[0,0]/det),H[0,1]/det,np.log(area)])
+    a=np.diag([1/H[0,0],0.])-.5*np.linalg.inv(H)
+    b=np.array([[0.,.5],[.5,0.]])/det-.5*value[1]*np.linalg.inv(H)
+    loads=[]
+    for c in (a,b):
+        m=ph.D@c@ph.D.swapaxes(-1,-2)
+        loads.append(.5*np.einsum('...ij,...ij->...',m,ph.C)[...,None,None]*ph.inverse-rho[...,None,None]*(ph.inverse@m@ph.inverse))
+    loads.append(.5*(rho/area)[...,None,None]*ph.inverse)
+    traw=Traw.reshape(*shape,2,3);jac=[]
+    for L in loads:
+        m=(traw.swapaxes(-1,-2)@L@traw).mean(axis=(0,1))
+        jac.append([(1 if i==j else 2)*m[i,j] for i,j in IJ])
+    return value,np.array(jac),float(max(ph.stats))
+
+def period_choice(M,b,bounds,peak,coeff,target,raw,shape):
+    base,jac,_=marked_periods(raw,np.eye(3)+unflatten(coeff[-1,:6]),shape)
+    rows=[];rhs=[]
+    for a in range(3):
+        for sign in (-1,1):
+            z=np.zeros(M.shape[1]+1);z[-9:-3]=sign*jac[a];z[-1]=-1.
+            rows.append(z);rhs.append(sign*(-base[a]+target[a]+jac[a]@coeff[-1,:6]))
+    block=sparse.vstack([sparse.hstack([M,sparse.csr_matrix((M.shape[0],1))]),sparse.csr_matrix(rows)],format='csr')
+    obj=np.r_[np.zeros(M.shape[1]),1.]
+    sol=linprog(obj,A_ub=block,b_ub=np.r_[b,rhs],bounds=bounds+[(0.,peak+1.e-6),(0.,2.)],method='highs')
+    return sol.x[:-2].reshape(coeff.shape) if sol.success else None
+
 def main():
     ctx.prec=196;signed.check_algebra();p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     oldrec=json.loads((p/REPORT).read_text());selected=json.loads((p/MOVE_REPORT).read_text());row=oldrec['trials'][oldrec['selected']]
@@ -118,6 +151,7 @@ def main():
         if not np.array_equal(new['nodes'],old.NODES) or not np.array_equal(new['physical_axes'],old.AXES) or not np.array_equal(new['material_shape'],old.SHAPE) or not np.array_equal(new['clock'],tau) or int(new['unit'])!=old.UNIT or field.shape!=(19,121) or field.dtype.kind!='i':raise ValueError('different common-endpoint material chart')
     chart_lip=old.proof(field)
     if [chart_lip,old.UNIT]!=selected['positive_chart_exact'] or chart_lip>=old.UNIT:raise ValueError('noncertified material registration')
+    print('actual fine-grid donor and accepted physical chart',selected['fine_donor'],selected['accepted'][selected['selected']],selected['image_anisotropy_on_knots'],flush=True)
     cap=F(*row['endpoint']['D_rational']);law.parent.certified.DEN=d;law.DEN=d
     orig=json.loads((p/law.parent.OUT).read_text());marks,wit=small_witnesses(K,cap,orig)
     data=signed.marked_endpoint_data(law.parent.certified,K[0],K[-1],wit)
@@ -126,6 +160,16 @@ def main():
         B=center_world(t,field)
         x[j,:6]=[B[a,b] for a,b in IJ];x[j,6]=np.linalg.eigvalsh(B)[-1]/2
     def W(q):return target(q,ref,rd,pr[0]/8,pr[1]/pr[2],f,fd)
+    intrinsic_shape=(47,53);pq=law.grid(intrinsic_shape,.293)
+    rawT=law.Basis(pq,*law.SH,1).jets(K[-1]/d)[:,1:3]
+    frame_target=np.linalg.inv(W(pq));flatT=np.concatenate([frame_target,np.zeros((len(pq),2,1))],axis=2)
+    target_periods=marked_periods(flatT,np.eye(3),intrinsic_shape)[0]
+    base_h,der,_=marked_periods(rawT,np.eye(3),intrinsic_shape)
+    direction=np.array([.7,-.4,.2,.3,-.6,.45]);dh=2.e-5
+    hp=marked_periods(rawT,np.eye(3)+dh*unflatten(direction),intrinsic_shape)[0]
+    hm=marked_periods(rawT,np.eye(3)-dh*unflatten(direction),intrinsic_shape)[0]
+    fd_error=float(np.max(abs((hp-hm)/(2*dh)-der@direction)))
+    if fd_error>3.e-6:raise ArithmeticError(('marked periodic energy and area derivative',fd_error))
     sites=np.asarray([a[2] for a in selected['accepted'][selected['selected']]['fine']['arg']])
     train=np.vstack([EARLY,sites,law.grid((41,43),.319),law.grid((37,41),.547)])
     check=np.vstack([train,law.grid((61,67),.911)])
@@ -133,7 +177,7 @@ def main():
     tc=np.unique(np.r_[times,np.arange(0,436,3),np.arange(.5,435,7)])
     T=list(build_frames(K,d,field,train,W(train),times));C=list(build_frames(K,d,field,check,W(check),tc))
     base=accum(C,x,check);held=x.copy();current=base['peak'];S=RowSet();endpoint_rows(S,data,cap);cone_rows(S,x)
-    report=dict(finished=False,parent=SELECTED_RUN,archive=SELECTED_ZIP,source_control=sha,chart_lip=[chart_lip,old.UNIT],witness=wit,initial=base,steps=[],accepted=[],selected=None)
+    report=dict(finished=False,parent=SELECTED_RUN,archive=SELECTED_ZIP,source_control=sha,chart_lip=[chart_lip,old.UNIT],witness=wit,initial=base,terminal_period_target=target_periods.tolist(),terminal_initial_periods=base_h.tolist(),period_directional_error=fd_error,steps=[],accepted=[],selected=None)
     def save():(o/OUT).write_text(json.dumps(report))
     save();accepted=[]
     for it,trust in enumerate((.025,.045,.065,.09,.11,.15)):
@@ -155,7 +199,8 @@ def main():
         # If the minmax optimum has a free terminal face, move on that face as a second objective.
         M,b=S.matrix();terminal=np.zeros(x.size+1);terminal[-8:-5]=[-1.,-.7,-.4]
         alt=linprog(terminal,A_ub=M,b_ub=b,bounds=bounds+[(0.,float(fit.fun)+1.e-6)],method='highs') if fit.success else None
-        bank=[proposal]+([alt.x[:-1].reshape(x.shape)] if alt is not None and alt.success else [])
+        hp=period_choice(M,b,bounds,float(fit.fun),x,target_periods,rawT,intrinsic_shape) if fit.success else None
+        bank=[proposal]+([alt.x[:-1].reshape(x.shape)] if alt is not None and alt.success else [])+([hp] if hp is not None else [])
         chosen=None
         for mode,v in enumerate(bank):
             for gain in (1.,.5,.25):
@@ -165,10 +210,12 @@ def main():
                 if not ep['valid']:continue
                 val=accum(C,z/UNIT,check)
                 rec=dict(iteration=it,mode=mode,gain=gain,spectral=val,endpoint=ep,terminal=z[-1].tolist())
+                actual_h,_,residual=marked_periods(rawT,np.eye(3)+unflatten(z[-1,:6]/UNIT),intrinsic_shape)
+                rec.update(terminal_periods=actual_h.tolist(),terminal_period_error=float(np.max(abs(actual_h-target_periods))),poisson_residual=residual)
                 report['steps'].append(rec);save()
                 if val['peak']<current-1.e-9 and (chosen is None or val['peak']<chosen[0]):chosen=(val['peak'],z,val,ep)
         if chosen is None:continue
-        current,z,val,ep=chosen;x=z/UNIT;accepted.append(z.copy());report['accepted'].append(dict(iteration=it,spectral=val,endpoint=ep));save()
+        current,z,val,ep=chosen;x=z/UNIT;accepted.append(z.copy());report['accepted'].append(dict(iteration=it,spectral=val,endpoint=ep,terminal_periods=marked_periods(rawT,np.eye(3)+unflatten(z[-1,:6]/UNIT),intrinsic_shape)[0].tolist()));save()
         print('independently changed terminal image, exact motion brackets and full sampled spectrum',it,current,ep,flush=True)
     if accepted:
         q=np.vstack([check,law.grid((71,73),.219),law.grid((49,51),.561)])
@@ -183,6 +230,12 @@ def main():
         for a in out:a['peak']=max(1-a['lower'],a['upper']-1)
         report['fine_donor']=out[0]
         for i,a in enumerate(out[1:]):report['accepted'][i]['fine']=a
+        pf=(71,79);pq=law.grid(pf,.691);rawf=law.Basis(pq,*law.SH,1).jets(K[-1]/d)[:,1:3]
+        nf=np.linalg.inv(W(pq));ft=marked_periods(np.concatenate((nf,np.zeros((len(pq),2,1))),axis=2),np.eye(3),pf)[0]
+        report['fine_terminal_period_target']=ft.tolist();report['fine_terminal_donor']=marked_periods(rawf,np.eye(3),pf)[0].tolist()
+        for i,z in enumerate(accepted):
+            val,_,pres=marked_periods(rawf,np.eye(3)+unflatten(z[-1,:6]/UNIT),pf)
+            report['accepted'][i]['fine_terminal_periods']=val.tolist();report['accepted'][i]['fine_terminal_period_residual']=pres
         i=min(range(len(accepted)),key=lambda i:out[i+1]['peak'])
         if out[i+1]['peak']<out[0]['peak']-1.e-9:
             z=accepted[i];report['selected']=i
