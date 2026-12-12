@@ -31,3 +31,29 @@ Worst best relative directional derivative difference 2.33406772e-9. The maximum
 |20, 28, 21|4190|0.280059697|0.280061499|0.0266839575|0.141539899|0.986301691|23.9092963|1.44328993e-15|
 
 Worst best relative directional derivative difference 1.68405786e-9. The three maximum discrepancies of the actual transverse waist curvature from the eight-frequency law are .000203953, .000260422 and .000333959. These are higher modes. The last minimum turn sample is .0879524. The last marked opposite half-chord difference from integrating the derived turn is .89779562. The peak Gauss error is on the initial pose near $r=.0154985,\phi=0$. Relative to the input the RMS decreases from .1053061 to .0266840, the greatest absolute radial integral from .4254983 to .1415399. The remaining error is significant. The metric and waist both changed, so the computation gives no fixed-parameter convergence test. Use the actual last fields to evaluate the two-sided metric and six endpoint defects.
+
+## Half-meridian physical metrics and all six joining errors
+
+**Numerical evidence.** Use the [signed defect integrals](../results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md). To avoid differencing physical positions or approximating their angle derivatives, express $w,v$ in their own transported orthonormal frame. With $A$ the radial frame matrix for unit meridian speed, the column vectors $u=U^t w,z=U^t v$ solve
+$$
+ u_r=-Au+P e_3,\qquad z_r=-Az+u\times e_2 .
+$$
+These two equations follow by differentiating the orthogonal change of basis. Start at zero independently from each end. At the midpoint, equality of the six local components is equivalent to the terminal test. In detail the zero data at the pole integrate backwards by this same system, and uniqueness gives zero terminal components for the waist solution exactly when the two solutions agree at the midpoint. No ambient frame rotation needs to be estimated to evaluate these components.
+
+The source builds a fourth-order Runge–Kutta evaluator and the exact reverse derivatives of its discrete updates, charging the squared differences at the middle and the full two-by-two relative Gram on each half. No Gram is claimed for a splice across a positive mismatch. The fit uses 56 steps on each side. The independent check uses 112, a larger spatial grid and 55 half-clock samples.
+
+[script](https://github.com/Rogerhu12/math-research-public/blob/6cb685f83364d3de509bae7b77cabeff15454cab/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/6cb685f83364d3de509bae7b77cabeff15454cab/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48930691355. Input annulus/moment-2.npz SHA-256 4fa5340eb999326875070112e125029e33a98886461c081c58e2d862838633ea, archive 16597683424 SHA-256 920f078e07e6e83a220da2b5245e674f048a2ee43b1438ff22782a0cb18454be. Output archive 16597334272 SHA-256 3a1e2a325ad6dfcffc2ebdf6272ea167bd4f6210d55fcd1253c7e9e57a19f9b1. moment-0.npz SHA-256 76e5b927a1cf17ca8e17fdb034820ee0c15c36e58405889203b424fe5e10bdc4, moment-1.npz SHA-256 79ff792fb1ca5f17543286ae394cfb8cdca40cdc51bf09eaeb6c8ac68c8c8779. 
+
+|basis sizes|variables|peak Gauss error|peak polynomial|RMS of Gauss|absolute radial integral|max focus|area|turn moments|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|20, 28, 21|4190|0.649385023|0.649382581|0.0483323616|0.220831342|0.996076566|23.9406833|1.33226763e-15|
+|22, 31, 23|5062|0.850205830|0.850205235|0.0687420541|0.373741989|0.985685955|23.9478287|1.44328993e-15|
+
+Worst best relative directional derivative difference 5.24696951e-8. The input working maxima were .1361551 in the angular frame defect, .0940994 in the second vector mismatch, and .200152 in the two separate position metrics. The two independent enlarged samples gave
+
+|output|frame mismatch|second vector mismatch|max relative Gram on the halves|normal component divided by $a$|
+|---:|---:|---:|---:|---:|
+|0|.01213038|.00727094|.03019666|.00479211|
+|1|.00579398|.00386952|.01502240|.00269600|
+
+The last metric peak occurs near $(t,\phi)=(.09259259,.04665732)$. The marked sample is .89779559. The smaller signed position defects coexist with larger pointwise Gauss residuals. The new calculations still leave a substantial mismatch and the proposed focal values in the first table are for the prescribed form. Actual curvatures require the reconstructed derivatives. The next step is to control the full physical continuation and the residual together.
