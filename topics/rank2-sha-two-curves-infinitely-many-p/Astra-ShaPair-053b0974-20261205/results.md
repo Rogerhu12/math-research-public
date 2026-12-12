@@ -405,3 +405,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.799.** [Which characters pay for the actual elliptic denominator at a nongenerating rotation?](results/R57-799.md). 对固定或变动角给出所有角色的分母公式。主对数深度一时逐阶精确，更深时有统一误差界。分裂非平凡项取最大跳跃，惰性项取累积赋值，平凡项单独读通常主部。
 
 - **R57.800.** [The full factorial-square cost survives erasing the central obstruction and every bounded local index](results/R57-800.md). 固定任意多个横向角和阶界，只保留它们在局部商中同时超过阶界的素数，公分母仍达到 R798 下界。非平凡角色与主对数深度已可承担全部下界，且有大素数尾下界。
+
+- **R57.801.** [Two fixed integral substitutions with no large-prime obstruction, retaining both usual primary tests](results/R57-801.md). 用二元除幂格及标记向量 (1,i)，同一对整代换的余核在两类素数检出原指数。超过次数加一的素数不参与，且不依赖任何原根或主对数深度假设。
