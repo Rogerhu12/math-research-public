@@ -1,0 +1,236 @@
+name: Larger four interacting saddle sectors
+on:
+  push:
+    branches: [larger-6b811939-physical-886]
+    paths: [.github/workflows/larger-6b811939-spatial-four-fans-1661.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  science:
+    runs-on: ubuntu-latest
+    timeout-minutes: 290
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - { part: 1, source_run: 48964417710 }
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16587483860
+          merge-multiple: true
+          run-id: 48902020911
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-tile
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16595668723
+          merge-multiple: true
+          run-id: 48922288809
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-stairs
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16601326007
+          merge-multiple: true
+          run-id: 48929410407
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-adapt
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 0
+        with:
+          artifact-ids: 16604669077
+          merge-multiple: true
+          run-id: 48943802191
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-previous
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 0
+        with:
+          artifact-ids: 16610290937
+          merge-multiple: true
+          run-id: 48954924037
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-fine
+      - uses: actions/download-artifact@v4
+        if: matrix.part == 1
+        with:
+          artifact-ids: 16609797856
+          merge-multiple: true
+          run-id: 48949350509
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/B-chrono
+      - name: Restore only the exact upstream real-position basis evaluator
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          rev=efb352828529bdd7b284df2c529ab2d27a0fe1b9
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-streamed-native-hermite-and-exact-quadratic-restoration.yml" > source.yml
+          python - <<'BMODEL'
+          from pathlib import Path
+          import ast,textwrap
+          body=textwrap.dedent(Path('source.yml').read_text().split("cat > coupled.py <<'INLINE_PROGRAM'\n")[1].split('\n          INLINE_PROGRAM\n')[0])
+          tree=ast.parse(body);lines=body.splitlines()
+          lookup={v.name:v for v in tree.body if hasattr(v,'name')}
+          def source(name):
+              n=lookup[name]
+              if name!='Band':return '\n'.join(lines[n.lineno-1:n.end_lineno])
+              return '\n'.join(lines[n.lineno-1:next(v.end_lineno for v in n.body if getattr(v,'name','')=='real')])
+          Path('bmodel.py').write_text('import numpy as np\nfrom scipy.sparse import csr_matrix\nfrom scipy.interpolate import BSpline\n'+'\n'.join(source(k) for k in ('spline','geom_knots','rawbasis','Band'))+'\n')
+          BMODEL
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-scalar-angle-${{ matrix.part }}
+          run-id: ${{ matrix.source_run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/scalar
+      - name: Verify the true spatial Hessian, principal curvatures and joins of the selected physical B candidate
+        env:
+          PART: ${{ matrix.part }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          rev=39d42e8f158826e14f1a44ccbd19cde0a4f7294d
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > xyz-workflow.yml
+          python - <<'READ_SOURCE'
+          from pathlib import Path
+          import textwrap
+          w=Path('xyz-workflow.yml').read_text()
+          code=w.split("cat > actual_cauchy.py <<'COMPARE'\n",1)[1].split('\n          COMPARE\n',1)[0]
+          old="paths=['tile','stairs','adapt','previous','fine'] if part==0 else ['tile','stairs','adapt','chrono']"
+          new="paths=['B-tile','B-stairs','B-adapt','B-previous','B-fine'] if part==0 else ['B-tile','B-stairs','B-adapt','B-chrono']"
+          assert code.count(old)==1
+          Path('projection.py').write_text(textwrap.dedent(code.replace(old,new))+'\n')
+          READ_SOURCE
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          rev1=1ad322b77aea5a2f08f24588cf920801ebf1c692
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev1"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev1:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > scalar.yml
+          python - <<'SCALAR_SOURCE'
+          from pathlib import Path
+          import textwrap
+          s=Path('scalar.yml').read_text().split("cat > signed_scalar.py <<'SCALAR'\n",1)[1].split("\n          SCALAR\n",1)[0]
+          Path('signed_scalar.py').write_text(textwrap.dedent(s)+'\n')
+          SCALAR_SOURCE
+          cat > whole_c2.py <<'CURVATURE'
+          """Price complete Cartesian first and second jets on the accepted B inputs."""
+          from pathlib import Path
+          import hashlib,json,sys
+          import numpy as np
+          import projection as P
+          import signed_scalar as C
+          
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          
+          def values(F,F0,rr,q,ds,d,states):
+              k=P.source_frame(rr,q,F,F0,ds,bool(d));D,_,labels,alias,th,den=C.field(k)
+              s,sp,spp=P.material_coordinate(rr,bool(d))
+              for name,mode in states.items():
+                  if mode is None:
+                      mat=np.zeros((len(rr),len(labels)));dr=mat.copy();dd=mat.copy()
+                      if name=='fixed-initial cubic':mat[:,0]=1.
+                  else:
+                      cut,co=mode;b,bp,bpp=C.spl(cut,s)
+                      mat=b@co;dr=sp[:,None]*(bp@co);dd=sp[:,None]**2*(bpp@co)+spp[:,None]*(bp@co)
+                  comb=lambda f,a:np.einsum('rqkh,rk->rqh',f,a)
+                  v=comb(D[0],mat);vx=comb(D[1],mat)+comb(D[0],dr);vxx=comb(D[2],mat)+2*comb(D[1],dr)+comb(D[0],dd)
+                  m=k['m'];dq=lambda v,n:P.fourier_shift(v,m,0.,n)
+                  vq=dq(v,1);vxq=dq(vx,1);vqq=dq(v,2)
+                  if d:
+                      ok=rr>0;rad=rr[ok,None,None]
+                      vq[ok]/=rad;vxq[ok]=(vxq[ok]-vq[ok])/rad;vqq[ok]=(vqq[ok]/rad+vx[ok])/rad
+                      if np.any(~ok):
+                          vq[~ok]=dq(vx,1)[~ok];vxq[~ok]=0.;vqq[~ok]=0.
+                  J=np.stack((v,vx,vq,vxx,vxq,vqq),axis=2)
+                  yield name,J,alias
+          
+          def data(F,F0,J):
+              tr=P.transpose;U=F[:,:,1:3];target=F0[:,:,1:3];delta=J[:,:,1:3];err=U-target
+              raw=err@tr(target)+target@tr(err)+err@tr(err)
+              rank=target@tr(target);W=np.linalg.inv(np.linalg.cholesky(rank))
+              x=W@(raw+delta@tr(U)+U@tr(delta)+delta@tr(delta))@tr(W);gerr=np.max(abs(np.linalg.eigvalsh(x)),axis=-1)*1.e9
+              actual=F+J;tangent=actual[:,:,1:3];g=tangent@tr(tangent);w=np.linalg.inv(np.linalg.cholesky(g))
+              normal=np.cross(tangent[:,:,0],tangent[:,:,1]);normal/=np.linalg.norm(normal,axis=-1)[...,None]
+              h=np.einsum('...ij,...j->...i',actual[:,:,3:],normal)[:,:,[0,1,1,2]].reshape(g.shape)
+              k=np.max(abs(np.linalg.eigvalsh(w@h@tr(w))),axis=-1)
+              df=np.sqrt(np.sum(delta*delta,axis=(-2,-1)));a,b,c=np.moveaxis(J[:,:,3:],2,0)
+              dd=np.sqrt(np.sum(a*a+2*b*b+c*c,axis=-1))
+              return gerr,k,df,dd,np.min(np.linalg.eigvalsh(g),axis=-1)**.5,(x*x).sum(axis=(-2,-1))*1.e18
+          
+          def record(Y,tag):
+              for nm,mode in Y.items():
+                  for d in (0,1):mode[d]=dict(K=0.,G=0.,d=0.,dd=0.,sigma=1.e6,atK=None,atG=None,fro=0.,n=0)
+              return Y
+          
+          def run(part):
+              ts,ref=P.load_B(part);t=ts[0];folder=Path('scalar')
+              jp=folder/('physical-scalar-angle-%d.json'%part);report=json.loads(jp.read_text())
+              pp=folder/('physical-scalar-angle-%d.npz'%part);assert sha(pp)==report['control_sha'] and report['t']==t
+              with np.load(pp) as f:
+                  ds=f['ds'];S={'raw':None,'fixed-initial cubic':None}
+                  for i in range(3):S['fit%d'%len(f[str(i)+'knots'])]=(f[str(i)+'knots'],f[str(i)+'physical'])
+              actual={n:S[n] for n in dict.fromkeys(('raw','fixed-initial cubic',report['best_new']))}
+              out=[];joins=[];axes=[]
+              for lev,n,shift,frac in ((0,1664,0.,.257),(1,1856,.387,.641)):
+                  q=2*np.pi*(np.arange(n)+shift)/n;ix=np.flatnonzero(q<=np.pi/2+1.e-15);Y=record({k:{} for k in actual},lev);joint={};ends={}
+                  for d in (0,1):
+                      knots=np.unique(np.r_[P.S.yk if d else P.S.xk,P.BWORDS[3]['yk' if d else 'xk'],P.BWORDS[4]['y' if d else 'x'] if part==0 else []])
+                      rs=np.unique(np.r_[knots,knots[:-1]+frac*np.diff(knots)])
+                      # Include independent near-seam and near-pole points resolvable in this native chart.
+                      edge=rs[-1];rs=np.unique(np.r_[rs,edge*(1-np.array([1.e-8,1.e-6,1.e-4])),edge*np.array([1.e-7,2.e-6,1.e-4])])
+                      for rr in np.array_split(rs,max(1,(len(rs)+6)//7)):
+                          F,F0=P.mixed_geom(rr,q,t,bool(d))
+                          for nm,J,alias in values(F,F0,rr,q,ds,d,actual):
+                              z=Y[nm][d];G,K,A,B,sig,fro=data(F[:,ix],F0[:,ix],J[:,ix])
+                              i,j=np.unravel_index(K.argmax(),K.shape);u,v=np.unravel_index(G.argmax(),G.shape)
+                              if K[i,j]>z['K']:z['K']=float(K[i,j]);z['atK']=[float(rr[i]),float(q[ix[j]])]
+                              if G[u,v]>z['G']:z['G']=float(G[u,v]);z['atG']=[float(rr[u]),float(q[ix[v]])]
+                              z['d']=max(z['d'],float(A.max()));z['dd']=max(z['dd'],float(B.max()));z['sigma']=min(z['sigma'],float(sig.min()))
+                              z['fro']+=float(fro.sum());z['n']+=int(fro.size)
+                              if rr[0]==0:
+                                  j=J[0];ends[(d,nm)]=[float(abs(j[:,0,2]).max()),float(abs(j[:,1,:2]).max()),float(abs(j[:,3:,2]).max()),float(np.max(abs(j[:,0]))),float(np.max(abs(j[:,3:])))]
+                              if rr[-1]==edge:joint[(d,nm)]=(J[-1]+F[-1]).copy()
+                  for nm in actual:
+                      for d in (0,1):Y[nm][d]['rms']=float(np.sqrt(Y[nm][d].pop('fro')/Y[nm][d]['n']))
+                      sk=joint[0,nm];dk=joint[1,nm];R=P.S.geom.R;a,b=P.S.seam
+                      j0,jr,jq,jrr,jrq,jqq=np.moveaxis(dk,1,0)
+                      real=np.stack((j0,a*jr,R*jq,a*a*jrr+b*jr,a*(R*jrq+jq),R*R*jqq-R*jr),axis=1)
+                      joins.append([lev,nm,np.max(abs(sk-real),axis=(0,2)).tolist()])
+                      axes.append([lev,nm,ends[(0,nm)],ends[(1,nm)]])
+                  out.append(Y);print('TRUE_B_SCALAR_C2_WHOLE_SURFACE',part,lev,Y,joins[-len(actual):],flush=True)
+              p=Path('scalar-real-c2-%d.json'%part);p.write_text(json.dumps(dict(part=part,t=t,source=sha(jp),coeff=sha(pp),best=report['best_new'],whole=out,joins=joins,axes=axes),allow_nan=False)+'\n')
+              print('TRUE_B_FINAL_TWOCURVATURE',part,sha(p),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          CURVATURE
+          export OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 PYTHONFAULTHANDLER=1
+          python -u whole_c2.py "$PART"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalar-real-c2-${{ matrix.part }}
+          path: ${{ runner.temp }}/data/scalar-real-c2-*
