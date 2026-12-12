@@ -40,7 +40,7 @@
 
 [第五球固定初度量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)保原35层。从真实柱足三坐标系数取1/16，同网谱误 .570753→.570217、焦 1.079586→1.074450、普通足 1.063427→1.062347、柱足 1.011757→1.011119。1/8 焦 1.235019；继续用该拒足修形。
 
-[Hu 完整闭球](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)初径 <2.641370409、全时双侧 reach ≥.270259。保留 .584 倍终弯率，固定完整静张量的全时全材谱误 <.155300，两签材标位移 >.30148835D₀，去标 >.10954352D₀。1 ppm 尚缺。另一路[非柱直纹背片](results/R940-one-nonexpanding-initial-Hu-surface-admits-exact-common-metrics-on-both-moving-patches-with-a-noncylindrical-far-developable.md)的末补环独网谱误 .266750、焦 1.160240、普通足 1.140889，整管尚缺。
+[Hu 闭球四个积分](results/R940-one-closed-rolling-Hu-motion-with-both-endpoint-displacements-preserves-area-and-integrated-mean-curvature-on-every-longitudinal-slice.md)以中性线与成对正负弯腿，使面积、总平均曲率和正负 Gauss 质量各自全时精确守恒。自身 D₀<2.641370409，整管 ≥.270259，两签 >.30098526D₀、无标 >.07751552D₀，固定整谱误 <.348546。另一[缩放物](results/R940-both-ends-of-the-warped-Hu-annulus-admit-a-closed-initial-sphere-with-the-required-diameter-relative-reach.md)整谱误 <.155300，但其两端真实总面积已迫任配准误差 >.07681343。
 
 ## D cap　Bour 环面的共同度量
 
