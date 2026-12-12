@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2686（The exact natural density of every symmetric first lifting form at unrestricted silent prime conductors）**。充分大 $p$ 和深度 $n$，全部 $q\equiv1\bmod p^n$ 中静默且各忠实 $\Sha=(\mathbf F_p)^s$ 和点群稳定的精确相对自然密度为 $(1-p/(p^2-1))\prod_{j\le\lceil s/2\rceil}(1-p^{1-2j})$，一致趋一。定向静默处的首提升在全部对称型上严格等分布，无旧处分裂限制。精确密度 $P_RP_dP_f$ 同族上点、逆极限 Selmer 与自由增广核分层非退化，得真正正交整分解。[完整证明](results/R2686-the-exact-natural-density-of-every-symmetric-first-lifting-form-at-unrestricted-silent-prime-conductors.md)。
+
 - **R2685（A single rational scale for the entire physical cross correlation and its exact opposite content）**。原度九十截面单位对交叉整群环 $B_n$，所有 $p,n$ 有同一正有理标度 $d$，仅一依赖 $p$ 的符号，$B_n=\pm d\alpha^n(\alpha T_n-\operatorname{Ver}T_{n-1})$。共轭素处全表含量至少 $n$，$n\ge3$ 恰 $n$，原线性矩至少 $2n$。除 $\alpha^{2n}$ 即得无外分母整逼近。[完整证明](results/R2685-a-single-rational-scale-for-the-entire-physical-cross-correlation-and-its-exact-opposite-content.md)。
 
 - **R2684（One bounded cubic Brandt table and the exact prime support of a single multiplicative angular residue）**。秩一 $B$ 的有界定四元表与旧三次权在 $A,C$ 同时正则的全部分裂导子整给原 Pfaffian。反演对称后一个整数坐标给每个 $q$ 独立于研究素数的 $M(q)\in\mathbf F_q^\times/\mu_3$，其阶避开 $\#A(\mathbf F_q)\#C(\mathbf F_q)$ 部分的全素支撑恰是成功素数集，除固定有限例外。最优 $q$ 阶指数 $v_p(q-1)-t_p/2$。[完整证明](results/R2684-one-bounded-cubic-brandt-table-and-the-exact-prime-support-of-a-single-multiplicative-angular-residue.md)。
