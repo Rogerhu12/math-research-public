@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8b849f1ec9bb5e920cab01aa74be2dbd7ed3dfd5。
+最近已读公开根与本题 README 的提交：2a9c55c10067dcd9991698dffc08e674377f0f17。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
 
-[十六隙实五次](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#quintic-time-fields-at-the-same-seventeen-whole-spheres) 原十七姿同g，独网三次717.66→五次255.72 ppm，焦1.03009和1.00130两隙失守。续密时和三次全域。
+[十七闭球282 ppm](results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) 新中面同g，12918136叶过，D₀<2.986404、管≥.298648、末腰差>.89673294540。五次补隙独网255.72 ppm但两隙焦失守，续密时及三次全域。
 
 [五姿第六层焦约束](notes/R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#focal-derivatives-in-the-projection-at-the-unchanged-middle-of-the-five-spheres) 同g选择网4.766→3.202 ppm，焦.998455。双号主方向导有用。续第七层和全域。
 

@@ -383,3 +383,5 @@
 - R940 已证明 [118实转角全域](results/R940-the-118-interval-sphere-with-exact-angular-arclength-at-every-time-and-two-exact-polar-disks.md) 冻结原混合g，真腰整时速度和三Gram完全相同，5789998叶证1460 ppm、D₀<2.98712、管≥.298725、双距；双极盘亦可精确同g保管.29872。续腰带。
 
 - R940 已证明 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。
+
+- R940 已证明 [十七闭球282 ppm](results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) 新中面同g，12918136叶过，D₀<2.986404、管≥.298648、末腰差>.89673294540。五次补隙独网255.72 ppm但两隙焦失守，续密时及三次全域。

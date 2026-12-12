@@ -12,7 +12,7 @@
 
 [此前的实腰与共同球面](notes/R940-earlier-moving-waist-choices-before-the-six-integral-and-nine-position-tests.md)。五个姿态已证116 ppm。整球标量式须以实位验算非径向帽，离散实盘须接整段时间。
 
-正宽回接要同时检查内带谱和外带焦。 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。 [此前的固定靶实弦、两极响应与时隙](notes/2026-12-12-initial-boundary-control-and-the-first-continuous-physical-bridges.md)
+正宽回接要同时检查内带谱和外带焦。 [十七闭球282 ppm](results/R940-seventeen-complete-spheres-at-282-ppm-with-the-corrected-middle-metric.md) 新中面同g，12918136叶过，D₀<2.986404、管≥.298648、末腰差>.89673294540。五次补隙独网255.72 ppm但两隙焦失守，续密时及三次全域。 [实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。 [此前的固定靶实弦、两极响应与时隙](notes/2026-12-12-initial-boundary-control-and-the-first-continuous-physical-bridges.md)
 
 五姿同中面和十七姿同中面是两个不同的g。前者须证明间隙中真实进度，后者须在同一全时间域继续降峰。118段曲腰实物已可在腰和两极精确，尚欠两环的固定精化。
 
