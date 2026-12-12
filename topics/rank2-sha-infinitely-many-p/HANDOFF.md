@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2715：The exact logarithmic power in the mean height of the original angular values on every exterior progression
-
-一切固定外部进数用同一个 $\beta=(2+\sqrt3)/6$，原高度均值介于常数倍 $X/\log^{1-\beta}X$ 与 $X(\log\log X)^\beta/\log^{1-\beta}X$ 之间。强制活跃补槽阶六，含仅有 $F_2$ 的情形，在固定 $A\ell$ 壳用惯性障碍和二素差同时实现实际赋值。[完整证明](results/R2715-the-exact-logarithmic-power-in-the-mean-height-of-the-original-angular-values-on-every-exterior-progression.md)。
-
 ### R2716：A fixed unary theta section and the full residue precision of the divided companion point
 
 固定 $360$ 次椭圆 theta 截面的真 Weyl 角和在任意 $A,C$ 正则分裂积上与有界 Brandt 表和原 Pfaffian 同理想，含 $B$ 异常。固定 $\eta_0(\operatorname{Frob}_q)\ne1$ 后 R2712 真除点差到整 $h$ 位等于单位乘原一阶矩。原通常主部有限当且仅当某个差非零，有限则 $h>t_p/2$ 的最优条件频率 $1-1/p$。[完整证明](results/R2716-a-fixed-unary-theta-section-and-the-full-residue-precision-of-the-divided-companion-point.md)。
+
+### R2717：One classical cusp form of linear weight for every ordinary precision and the minimum total degree at short depth
+
+每个充分大分裂 $p$、任意精度 $H$，一条固定级别权 $2+(2R+K)(p-1)$ 的经典尖形式全展开同余于原对数乘普通稳定形式及 Hasse 幂。$K=H+O(\log_p(H+1))$，$R$ 为处理非单位的截断指数。整形式的截断含量恰为 $\min(H,v_p U'_p(0))$。$H\le p-2$ 时总次数 $H+2$ 在任意单位输入且含双轴因子的多项式中最优。[完整证明](results/R2717-one-classical-cusp-form-of-linear-weight-for-every-ordinary-precision-and-the-minimum-total-degree-at-short-depth.md)。
