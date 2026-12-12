@@ -461,3 +461,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.827.** [Optimal simultaneous top lattice growth, with a smaller exponent at the elliptic edge](results/R57-827.md). 设 b=(r−n)/2，单个标记顶格最优张成向量的对数长度为 (3r/4−n²/(4r))(log(r+1)+log(b+1))/2+O(r)，端点 n=r 仅四分之一阶乘。相容整解达到此上界并保留 R820 变宽方向界。
 
 - **R57.828.** [Convergent ordinary integral elliptic series for the full two-mark system, with exact inversion at every good prime](results/R57-828.md). 两范数的二项式基逐阶取整同时消除两个阶乘。若 G1 失败，所有权给同一组收敛三元整级数，整行方向的右端均为多项式，基本方向就是原 f。三方向各取其一及全部整值插入可恢复原整格。
+
+- **R57.829.** [Algebraic sources on the full dyadic orbit and a sharp degree threshold for the simultaneous frame](results/R57-829.md). 对任意 ε>0 可使两行所有二进有理方向上的右端同时代数。整行方向上的次数至多 d(1+ε) 倍两范数乘积，基本条带无修正。一个固定的这种标架在两范数都增长时必有正比例额外次数。
