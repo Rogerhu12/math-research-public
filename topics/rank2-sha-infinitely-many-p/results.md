@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2331（Finite-order split-prime phases and logarithmic moment bounds for the original theta energy）**。原能量固定射线 Hecke 角色和全部有限处相位范数。每个固定主权及有限赋值进度，$0<s<1$ 分数矩上界 $(\log X)^{-s(1-s)/2}$，有理 $q>1$ 矩下界 $(\log X)^{q(q-1)/2}$。[完整证明](results/R2331-finite-order-split-prime-phases-and-logarithmic-moment-bounds-for-the-original-theta-energy.md)。
+
 - **R2330（An integral conductor bound for ray capitulation in high-order marked fields and descent to the pure root field）**。阶 $p^m$ 标记首权射线主化核前 $h$ 个 Smith 指数和至多 $\sum_k\min(h,b_{m,k})$。$h$ 条自由原类至少留 $\sum_k(h-b_{m,k})_+$ 射线长度。除末端有界层外亏格整格已固定，主化等价于纯度标记域的一次根在指定野标量扩张射线主化。[完整证明](results/R2330-an-integral-conductor-bound-for-ray-capitulation-in-high-order-marked-fields-and-descent-to-the-pure-root-field.md)。
 
 - **R2329（Minimum-degree hyperelliptic splitting of a usual class with prescribed fiber and visibility in the Jacobian）**。阶 $n=p^e$ 的通常类可在次数恰 $n$ 的几何连通超椭圆盖 $C\to E$ 消去，属至多 $2n-2$。可指定任一非分支二次纤维有原剩余域的提升，或指定原点上有两个有理点。特征方程由扭秩 $n$ 丛的秩二极部给出。$E[p]$ 不可约时 $E$ 真嵌入 $J_C$，原类在该 Jacobian 中可见。[完整证明](results/R2329-minimum-degree-hyperelliptic-splitting-of-a-usual-class-with-prescribed-fiber-and-visibility-in-the-jacobian.md)。
