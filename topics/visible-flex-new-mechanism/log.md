@@ -367,3 +367,5 @@
 - 2026-12-12 04:28:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[非径向整球实算](notes/R940-polynomial-gauss-fields-on-the-entire-moving-three-mirror-sphere.md#turning-the-metric-with-longitude-in-the-full-polynomial-fit) Gauss峰.28006、RMS .026684，腰高频误.000334、末标.8977956。接六分量。
 
 - 2026-12-12 04:24:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[共形球双经线](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#reconstructing-both-actual-planar-traces-in-the-whole-sphere-fit) 原极高2.38，实改后滚球需1.50319、焦1.0259。须全经度计实位。
+
+- 2026-12-12 04:47:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。

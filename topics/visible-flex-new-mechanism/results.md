@@ -376,3 +376,5 @@
 - [双坡缓帽整端网与真实反足的必要改量](results/R940-a-slow-material-transition-controls-the-full-first-form-and-both-principal-curvatures-of-a-copied-surface-disk.md#双坡缓帽的整球材料位移上界与必须改变的具体两足)。指定末时在全部材料点上至多 .744894274；两端保持同g和所需厚度时，另一对首末真标至少一足须改变 .0562842679。
 
 - R940 已证明 [实位六积分](results/R940-six-signed-integrals-test-the-pole-frame-and-the-actual-transported-metric.md) ∫Pn及∫PZ×n零等价单向同极且架合，度量谱有精确式；法误仅二次。可价二重原函数并验实位管。
+
+- R940 已证明 [连续中段十二弦](results/R940-twelve-full-moving-chords-about-the-middle-sphere-and-four-remote-positions-at-868-ppm.md) 同四远姿共868 ppm，管≥.29869，中心至半段尾标>.01302661，远端标>.89778909，缺连接。
