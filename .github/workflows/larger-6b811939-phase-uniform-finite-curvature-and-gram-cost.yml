@@ -1,0 +1,384 @@
+name: Measure the all-phase physical curvature and Gram costs at finer common-wave scales
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/larger-6b811939-phase-uniform-finite-curvature-and-gram-cost.yml]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        part: [0,1,2,3]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 280
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - name: Pull the public rules and restore the pinned R2265 geometry code
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          fourier_commit=e16a1c0f873d3a21cd4b42745a579ce096ab440d
+          cubic_commit=b2426d60c870d65419c8aa3a48b858fc502202d8
+          hessian_commit=9d415e4b95ff8f86a4a14a73e57378d25f8ced46
+          directional_commit=c70448686ab6172f1f5917b185a1b3647a2c4884
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$fourier_commit" "$cubic_commit" "$hessian_commit" "$directional_commit"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$fourier_commit:.github/workflows/larger-6b811939-continuous-spatial-fourier-updates.yml" > r2195.yml
+          git -C rules-main show "$cubic_commit:.github/workflows/larger-6b811939-continuous-cubic-world-fields.yml" > r2199.yml
+          git -C rules-main show "$hessian_commit:.github/workflows/larger-6b811939-projected-hessian-material-net.yml" > r2211.yml
+          git -C rules-main show "$directional_commit:.github/workflows/larger-6b811939-directional-gram-reweighted-cubic.yml" > r2215.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          s=Path('r2195.yml').read_text().split("<<'WORLD'\n",1)[1].split("\n          WORLD",1)[0]
+          Path('smooth_world_update.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2199.yml').read_text().split("<<'CUBIC'\n",1)[1].split("\n          CUBIC",1)[0]
+          Path('spatial_cubic.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2211.yml').read_text().split("<<'HESS'\n",1)[1].split("\n          HESS",1)[0]
+          Path('projected_hessian.py').write_text(textwrap.dedent(s)+'\n')
+          s=Path('r2215.yml').read_text().split("<<'DIRECTION'\n",1)[1].split("\n          DIRECTION",1)[0]
+          Path('directional.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16573371695
+          run-id: 48884905410
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: r2195-nonaffine-*
+          run-id: 48892142824
+          github-token: ${{ github.token }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/fourier
+      - uses: actions/download-artifact@v4
+        with:
+          name: r2279-schur-initial
+          run-id: 48911111472
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - name: Compare three actual refinements with the same new initial metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > cone_metric.py <<'CONE'
+          import numpy as np
+          from initial import F
+          
+          def pack(a,b,c):
+              return np.stack([a,F.SQ*b,c],axis=-1)
+          
+          def asymptotic(form,detg):
+              m=np.empty((len(form),2,2));m[:,0,0]=form[:,0];m[:,1,1]=form[:,2]
+              m[:,0,1]=m[:,1,0]=form[:,1]/F.SQ
+              lam,v=np.linalg.eigh(m);a,b=lam.T
+              active=(a*b/detg < -1.e-7)&(a < -1.e-8)&(b > 1.e-8)
+              ua=np.sqrt(np.maximum(0.,-a));ub=np.sqrt(np.maximum(0.,b))
+              den=np.hypot(ua,ub);den[~active]=1.
+              p=ua[:,None]*v[:,:,0]/den[:,None];q=ub[:,None]*v[:,:,1]/den[:,None]
+              def rank(z):return pack(z[:,0]**2,z[:,0]*z[:,1],z[:,1]**2)
+              return active,rank(p+q),rank(p-q)
+          
+          def project(r,cone,subgradient=False):
+              active,P,M=cone
+              # A trace-zero residual is optimal whenever the starting trace is negative.
+              tr=r[:,0]+r[:,2];tau=np.where(active,np.maximum(-tr,0.),0.)
+              D=P-M;norm=np.sum(D*D,axis=1);v=r+tau[:,None]*M
+              a=np.clip(-np.sum(v*D,axis=1)/np.maximum(norm,1.e-300),0.,tau)
+              b=tau-a;out=v+a[:,None]*D
+              size=F.sizes(out)
+              if not subgradient:return out,size,a,b
+              # Positive/negative eigenprojector when the local increments stay zero.
+              delta=r[:,0]-r[:,2];mix=F.SQ*r[:,1];rad=np.hypot(delta,mix)
+              cs=delta/np.maximum(rad,1.e-300);sn=mix/np.maximum(rad,1.e-300)
+              sg=np.where(tr>=0,1.,-1.)
+              Y=pack(.5*(sg+cs),.5*sn,.5*(sg-cs))
+              paid=(tau>0)&(size>0)
+              Z=out[paid]/(2*size[paid,None])
+              C=np.where((a[paid]>=tau[paid])[:,None],P[paid],M[paid])
+              h=np.sum(Z*C,axis=1);Z[:,0]-=h;Z[:,2]-=h
+              Y[paid]=Z;Y[size<1.e-15]=0.
+              return out,size,a,b,Y
+          CONE
+          cat > finite.py <<'WAVES'
+          """Finite-scale common material waves on compact shoulder charts, including slow first harmonics."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          from scipy.interpolate import RectBivariateSpline
+          from initial import C,J,S,F
+          TIMES=np.array([0.,.015225383132953851,5/256,6/256,.125,.2730435313490123,.51953125,.7566990905482439,1.])
+          HS=(.018,.008,.0035,.0015)
+          def getgeom(x,q,L,curve):
+              co=(x,np.array([.61]),q);op=S.operators(co,L,59,32);out=[]
+              for t in TIMES:
+                  jj=(op.baseline(t)+op.real(curve(t)))[:-1]
+                  dr=jj[:,:,[1,2],:];nr=np.cross(dr[:,:,0],dr[:,:,1]);nr/=np.linalg.norm(nr,axis=-1)[...,None]
+                  g=dr@dr.swapaxes(-1,-2);b=np.einsum('...vi,...i->...v',jj[:,:,3:6],nr)
+                  ii=np.stack([b[...,0],b[...,1],b[...,1],b[...,2]],axis=-1).reshape(*b.shape[:-1],2,2)
+                  out.append((jj,dr,nr,g,ii))
+              return out
+          def dot(r,s):return np.einsum('...i,...i->...',r,s)
+          def quad(h,v):return np.einsum('i,...ij,j->...',v,h,v)
+          def lift(dr,invg,eta):return np.einsum('...ia,...ij,...j->...a',dr,invg,eta)
+          def data_center(it,L,curve):
+              if it==0:return np.array([S.X*.5*(1-np.cos(np.pi*84.621/185)),np.pi*5.621/310]),np.array([.065,.043])
+              if it==1:return np.array([1.3563,.5139]),np.array([.075,.082])
+              if it==2:return np.array([.89,.72]),np.array([.09,.085])
+              x=np.linspace(.08,S.X-.08,81);q=np.linspace(.10,1.47,61)
+              geometries=getgeom(x,q,L,curve)
+              ks=np.stack([np.linalg.det(gg[4])/np.linalg.det(gg[3]) for gg in geometries])
+              low=ks.min(axis=0);i,j=np.unravel_index(np.argmax(low),low.shape)
+              return np.array([x[i],q[j]]),np.array([.054,.064])
+          def pol(u,order):
+              p=np.polynomial.Polynomial([1.,0.,-1.])**6
+              return p.deriv(order)(u)
+          def bump(x,q,c,w,ox=0,oq=0):
+              return np.stack([pol((x-c[0])/w[0],ox+i)[:,None]*pol((q-c[1])/w[1],oq+j)[None,:]/(w[0]**(ox+i)*w[1]**(oq+j)) for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
+          def product(P,Q):
+              a,b,c,d,e,f=P;g,h,i,j,k,l=Q
+              return np.stack((a*g,b*g+a*h,c*g+a*i,d*g+2*b*h+a*j,e*g+b*i+c*h+a*k,f*g+2*c*i+a*l))
+          def splines(v,x,q):
+              return [RectBivariateSpline(x,q,v[:,:,k],kx=3,ky=3,s=0.) for k in range(3)]
+          def vector(sp,x,q,i=0,j=0):return np.stack([s(x,q,dx=i,dy=j) for s in sp],axis=-1)
+          def fields(geom,x,q,xi):
+              v=np.array([-xi[1],xi[0]]);l=xi/(xi@xi);i0=geom[0][4];h0=quad(i0,v);models=[]
+              for jj,dr,n,g,ii in geom:
+                  iv=np.linalg.inv(g);den=quad(ii,v);ratio=h0/den
+                  H=ratio[...,None,None]*ii-i0
+                  eta=-2*np.einsum('i,...ij->...j',l,H)+quad(H,l)[...,None]*xi
+                  T=lift(dr,iv,eta);tf=splines(T,x,q)
+                  ux=vector(tf,x,q,1,0);uq=vector(tf,x,q,0,1);ts=np.stack((ux,uq),axis=2)
+                  Z=dr@ts.swapaxes(-1,-2);M0=-(Z+Z.swapaxes(-1,-2))
+                  slow=[]
+                  for M in (M0,-(eta[...,None]*np.array([1.,0.])+np.array([1.,0.])[:,None]*eta[...,None,:]),
+                              -(eta[...,None]*np.array([0.,1.])+np.array([0.,1.])[:,None]*eta[...,None,:])):
+                      z=-quad(M,v)/(2*den);H2=M+2*z[...,None,None]*ii
+                      cov=np.einsum('i,...ij->...j',l,H2)-.5*quad(H2,l)[...,None]*xi
+                      slow.append((splines(z[...,None]*n,x,q),splines(lift(dr,iv,cov),x,q)))
+                  V=ratio[...,None]**2*lift(dr,iv,np.broadcast_to(xi,(*g.shape[:2],2)))
+                  models.append((splines(ratio[...,None]*n,x,q),tf,splines(V,x,q),slow))
+              return models
+          def frame_norm(M,G):
+              x=np.linalg.cholesky(G);iv=np.linalg.inv(x)
+              T=iv@M@iv.swapaxes(-1,-2)
+              return .5*abs(T[...,0,0]+T[...,1,1])+np.hypot(.5*(T[...,0,0]-T[...,1,1]),T[...,0,1])
+          def select(geom,x,q,c,w):
+              g0=geom[0][3];i0=geom[0][4];ix=len(x)//2;iq=len(q)//2
+              B=bump(x,q,c,w)[0];best=None;allmin=0.
+              R=np.stack([(z[3]-g0)*1.e9 for z in geom[1:]])
+              for theta in np.arange(36)*np.pi/36:
+                  xi=np.array([np.cos(theta),np.sin(theta)]);xi/=np.sqrt(xi@np.linalg.inv(g0[ix,iq])@xi)
+                  v=np.array([-xi[1],xi[0]]);v/=np.linalg.norm(v)
+                  den=np.stack([quad(z[4],v) for z in geom]);h=quad(i0,v)
+                  if np.any(abs(den)<.055) or np.any(den*h<=0):continue
+                  r=den[0]/den
+                  if np.max(abs(r))>5 or np.min(abs(r))<.2:continue
+                  sig=(r[1:]**2-1)*B**2
+                  J0=sig[...,None,None]*np.outer(xi,xi)
+                  # Fixed spatial chart, one scalar energy shared by all positive times.
+                  iv=np.linalg.inv(np.linalg.cholesky(g0));Q=iv@J0@iv.swapaxes(-1,-2);E=iv@R@iv.swapaxes(-1,-2)
+                  y=float(np.clip(-np.sum(Q*E)/(np.sum(Q*Q)+1.e-30),0.,300000.))
+                  weight=.01+B**2
+                  score=float(np.sum(weight*frame_norm(R+y*J0,g0)**2)/np.sum(weight)/len(R))
+                  if best is None or score<best[0]:best=(score,xi.copy(),y,float(np.min(abs(den))),float(np.max(abs(r*r-1))))
+              return best
+          def evalmodel(model,x,q,c,w):
+              jets=lambda s:np.stack([vector(s,x,q,i,j) for i,j in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))])
+              b=bump(x,q,c,w)[...,None];bb=product(b,b)
+              n,t,v,slow=model
+              basic=[product(b,jets(n)),product(b,jets(t)),product(bb,jets(v))]
+              u=0.;p=0.
+              for (ofx,ofq),(sp,sv) in zip(((0,0),(1,0),(0,1)),slow):
+                  e=bump(x,q,c,w,ofx,ofq)[...,None]
+                  u+=product(e,jets(sp));p+=product(e,jets(sv))
+              return (*basic,u,p)
+          def phase(theta,k,xi,cos=False):
+              x,y=xi*k;z=np.cos(theta) if cos else np.sin(theta);p=-np.sin(theta) if cos else np.cos(theta)
+              return np.stack([z,x*p,y*p,-x*x*z,-x*y*z,-y*y*z])[...,None]
+          def disp(m,theta,h,a,xi,slow):
+              n,t,v,u,p=m
+              si=phase(theta,1/h,xi);co=phase(theta,1/h,xi,True);double=phase(2*theta,2/h,xi)
+              q=h*a*product(n,si)+h*h*a*product(t,co)-h*a*a/8*product(v,double)
+              if slow:q+=h*h*a*product(u,co)+h**3*a*product(p,si)
+              return q
+          def physical(geo,d):
+              jj,dr,n,g,ii=geo
+              dj=d[1:3].transpose(1,2,0,3);new=dr+dj
+              b=dr@dj.swapaxes(-1,-2);inc=b+b.swapaxes(-1,-2)+dj@dj.swapaxes(-1,-2)
+              nn=np.cross(new[:,:,0],new[:,:,1]);nn/=np.linalg.norm(nn,axis=-1)[...,None]
+              adds=d[3:6].transpose(1,2,0,3);bb=np.einsum('...ki,...i->...k',jj[:,:,3:6]+adds,nn)
+              gg=g+inc;det=np.linalg.det(gg)
+              H=(gg[...,1,1]*bb[...,0]-2*gg[...,0,1]*bb[...,1]+gg[...,0,0]*bb[...,2])/(2*det)
+              K=(bb[...,0]*bb[...,2]-bb[...,1]**2)/det
+              return inc,gg,float(np.max(abs(H)+np.sqrt(np.maximum(0.,H*H-K))))
+          def run(it):
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko);L=J.repaired(L,59,32)
+              center,width=data_center(it,L,curve)
+              def axes(n,m):return center[0]+width[0]*np.linspace(-1,1,n),center[1]+width[1]*np.linspace(-1,1,m)
+              fx,fq=axes(39,37);train=getgeom(fx,fq,L,curve);selected=select(train,fx,fq,center,width)
+              if selected is None:
+                  print('NO_SAFE_PHASE',it,center.tolist(),flush=True)
+                  Path('finite-%d.json'%it).write_text(json.dumps(dict(center=center.tolist(),safe=False))+'\n');return
+              _,xi,y,den,contrast=selected;model=fields(train,fx,fq,xi)
+              x,q=axes(137,113);at=getgeom(x,q,L,curve);B=bump(x,q,center,width)[0]
+              ready=[evalmodel(m,x,q,center,width) for m in model];v=np.array([-xi[1],xi[0]]);i0=at[0][4]
+              held_den=np.stack([quad(z[4],v)/(v@v) for z in at]);held_margin=float(np.min(abs(held_den)))
+              if held_margin<.05 or np.any(held_den*held_den[0]<=0.):
+                  record=dict(center=center.tolist(),xi=xi.tolist(),safe=False,held_margin=held_margin)
+                  Path('finite-%d.json'%it).write_text(json.dumps(record)+'\n')
+                  print('NO_HELD_PHASE',it,held_margin,flush=True);return
+              ratio=[quad(i0,v)/quad(z[4],v) for z in at];g0=at[0][3]
+              raw=max(float(np.max(frame_norm((s[3]-g0)*1.e9,g0))) for s in at)
+              basephase=xi[0]*(x-center[0])[:,None]+xi[1]*(q-center[1])[None,:]
+              energies=np.unique(np.r_[np.clip(y,1.,300000.),30.,300.]);rows=[]
+              for energy in energies:
+                  amp=np.sqrt(2*energy*1.e-9)
+                  for h in HS:
+                      for corrected in (False,True):
+                          peak=remainder=curv=move=0.;idealpeak=0.
+                          for shift in (0.,np.pi/4):
+                              phase0=basephase/h+shift
+                              z0=disp(ready[0],phase0,h,amp,xi,corrected);iinit,newg0,cc=physical(at[0],z0)
+                              curv=max(curv,cc)
+                              for j in range(1,len(at)):
+                                  dz=disp(ready[j],phase0,h,amp,xi,corrected)
+                                  inc,gg,k=physical(at[j],dz);curv=max(curv,k);move=max(move,float(np.max(np.linalg.norm(dz[0],axis=-1))))
+                                  prem=(at[j][3]-g0)*1.e9;delta=(inc-iinit)*1.e9
+                                  ideal=energy*(B*B*(ratio[j]**2-1))[...,None,None]*np.outer(xi,xi)
+                                  peak=max(peak,float(frame_norm(prem+delta,newg0).max()))
+                                  remainder=max(remainder,float(frame_norm(delta-ideal,newg0).max()))
+                                  idealpeak=max(idealpeak,float(frame_norm(prem+ideal,newg0).max()))
+                          rows.append([float(energy),h,corrected,peak,idealpeak,remainder,curv,move])
+                          print('FINITE_WAVE',it,rows[-1],flush=True)
+              report=dict(times=TIMES.tolist(),center=center.tolist(),width=width.tolist(),xi=xi.tolist(),fitted_energy=y,
+                          transverse_margin=den,held_margin=held_margin,ratio_contrast=contrast,baseline_ppb=raw,rows=rows)
+              out=Path('finite-%d.json'%it);out.write_text(json.dumps(report,separators=(',',':'))+'\n')
+              print('FINITE_DONE',it,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          WAVES
+          cat > costs.py <<'COSTS'
+          """Curvature-aware finite common-wave scales with a phase envelope at every checked material point."""
+          import hashlib,json,sys
+          from pathlib import Path
+          import numpy as np
+          import finite as D
+          from initial import C,J,S
+          PH=17;VIRTUAL=96
+          HS=.0015/2.**np.arange(7)
+          ENERGY=(.01,.1,1.,30.)
+          def packed(m):return np.stack((m[...,0,0],np.sqrt(2.)*m[...,0,1],m[...,1,1]),axis=-1)
+          def spec(v):
+              a,b,c=np.moveaxis(v,-1,0)
+              return .5*abs(a+c)+np.hypot(.5*(a-c),b/np.sqrt(2.))
+          def angles(a,degree):
+              z=np.fft.rfft(a,axis=0)/PH;z[degree+1:]=0.
+              return np.fft.irfft(z,n=VIRTUAL,axis=0)*VIRTUAL
+          g4=1/np.cos(4*np.pi/VIRTUAL);g6=1/np.cos(6*np.pi/VIRTUAL)
+          def bases(geo,iv):
+              jj,dr,n,g,ii=geo;w=iv@dr;H=jj[:,:,3:6]
+              def hframe(dd):
+                  # Transform the three tensor entries, separately for each world component.
+                  a=iv[...,0,0,None];b=iv[...,1,0,None];c=iv[...,1,1,None]
+                  return np.stack((a*a*dd[:,:,0],a*b*dd[:,:,0]+a*c*dd[:,:,1],
+                               b*b*dd[:,:,0]+2*b*c*dd[:,:,1]+c*c*dd[:,:,2]),axis=2)
+              hw=hframe(H)
+              nn=np.cross(w[:,:,0],w[:,:,1]);B0=np.einsum('...i,...ki->...k',nn,hw);B0[...,1]*=np.sqrt(2.)
+              gb=packed(iv@g@iv.swapaxes(-1,-2))
+              return w,hw,hframe,gb,B0
+          def tensors(b,d,iv):
+              w,hw,hframe,g0,B0=b;u=iv@d[1:3].transpose(1,2,0,3)
+              z=w@u.swapaxes(-1,-2);inc=packed(z+z.swapaxes(-1,-2)+u@u.swapaxes(-1,-2))
+              dn=np.cross(w[:,:,0],u[:,:,1])+np.cross(u[:,:,0],w[:,:,1])+np.cross(u[:,:,0],u[:,:,1])
+              nn=np.cross(w[:,:,0]+u[:,:,0],w[:,:,1]+u[:,:,1]);dh=hframe(d[3:6].transpose(1,2,0,3))
+              bp=np.einsum('...i,...ki->...k',dn,hw)+np.einsum('...i,...ki->...k',nn,dh)
+              bp[...,1]*=np.sqrt(2.)
+              return inc,bp
+          def virtual(b,m,iv,h,amp,xi):
+              zero=np.zeros(iv.shape[:2]);g=[];f=[]
+              # Samples of the degree-four Gram and degree-six unnormalized second form.
+              for iz in range(PH):
+                  d=D.disp(m,zero+2*np.pi*iz/PH,h,amp,xi,True)
+                  u,v=tensors(b,d,iv);g.append(u);f.append(v)
+              return angles(np.stack(g),4),angles(np.stack(f),6)
+          def run(part):
+              L,curve=C.previous();S.L0=J.repaired(S.L0,S.d,S.k);S.Lo=J.repaired(S.Lo,S.Do,S.Ko);L=J.repaired(L,59,32)
+              c,w=D.data_center(part,L,curve)
+              def grid(n,m):return c[0]+w[0]*np.linspace(-1,1,n),c[1]+w[1]*np.linspace(-1,1,m)
+              # Freeze the carrier chosen by the original R2315 construction grid.
+              xx,qq=grid(39,37);gg=D.getgeom(xx,qq,L,curve);choice=D.select(gg,xx,qq,c,w)
+              assert choice is not None;_,xi,_,_,_=choice
+              model=D.fields(gg,xx,qq,xi)
+              x,q=grid(59,53);states=D.getgeom(x,q,L,curve);g0=states[0][3];iv=np.linalg.inv(np.linalg.cholesky(g0))
+              bs=[bases(st,iv) for st in states];M=[D.evalmodel(m,x,q,c,w) for m in model]
+              band=D.bump(x,q,c,w)[0];v=np.array([-xi[1],xi[0]]);bt=D.quad(states[0][4],v)
+              rat=np.stack([bt/D.quad(z[4],v) for z in states]);X=iv@np.outer(xi,xi)@iv.swapaxes(-1,-2)
+              X=packed(X);baseline=[packed(iv@((z[3]-g0)*1.e9)@iv.swapaxes(-1,-2)) for z in states]
+              zphase=xi[0]*(x[:,None]-c[0])+xi[1]*(q[None,:]-c[1]);rows=[]
+              for e in ENERGY:
+                  amp=np.sqrt(2*e*1.e-9)
+                  for h in HS:
+                      initial,uj=virtual(bs[0],M[0],iv,h,amp,xi);refcap=g4*spec(initial).max(axis=0)
+                      assert refcap.max()<.2
+                      initreal=[tensors(bs[0],D.disp(M[0],zphase/h+shift,h,amp,xi,True),iv)[0] for shift in (0.,np.pi/4)]
+                      peak=rem=realrem=realpeak=curv=actualcurv=ideal_peak=0.
+                      for k,(b,m) in enumerate(zip(bs,M)):
+                          if k:inc,du=virtual(b,m,iv,h,amp,xi)
+                          else:inc,du=initial,uj
+                          gbase=b[3]-np.array([1.,0.,1.]);gd=spec(gbase)+g4*spec(inc).max(axis=0)
+                          assert gd.max()<.2
+                          B0=b[4];bu=np.minimum(g6*spec(B0+du).max(axis=0),spec(B0)+g6*spec(du).max(axis=0))
+                          curv=max(curv,float(np.max(bu/(1-gd)**2)))
+                          if not k:continue
+                          diff=(inc-initial)*1.e9
+                          target=e*(band*band*(rat[k]**2-1))[...,None]*X
+                          rem=max(rem,float(np.max(g4*spec(diff-target).max(axis=0)/(1-refcap))))
+                          peak=max(peak,float(np.max(g4*spec(baseline[k]+diff).max(axis=0)/(1-refcap))))
+                          ideal_peak=max(ideal_peak,float(spec(baseline[k]+target).max()))
+                          for j,s in enumerate((0.,np.pi/4)):
+                              d=D.disp(m,zphase/h+s,h,amp,xi,True);g,gb,cur=D.physical(states[k],d);actualcurv=max(actualcurv,cur)
+                              real=tensors(b,d,iv)[0];change=(real-initreal[j])*1.e9
+                              realrem=max(realrem,float(np.max(spec(change-target)/(1-refcap))))
+                              realpeak=max(realpeak,float(np.max(spec(baseline[k]+change)/(1-refcap))))
+                      row=dict(e=e,h=float(h),ideal=ideal_peak,phase_total=peak,phase_remainder=rem,phase_curvature=curv,
+                               actual_total=realpeak,actual_remainder=realrem,actual_curvature=actualcurv)
+                      rows.append(row);print('SCALE_PHASE',part,json.dumps(row,separators=(',',':')),flush=True)
+              out=Path('phase-scale-%d.json'%part)
+              out.write_text(json.dumps(dict(patch=part,xi=xi.tolist(),center=c.tolist(),width=w.tolist(),phases=VIRTUAL,rows=rows),separators=(',',':'))+'\n')
+              print('SCALE_DONE',part,hashlib.sha256(out.read_bytes()).hexdigest(),flush=True)
+          if __name__=='__main__':run(int(sys.argv[1]))
+          COSTS
+          python -u costs.py ${{ matrix.part }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r2331-finite-phase-envelope-${{ matrix.part }}
+          path: ${{ runner.temp }}/phase-scale-${{ matrix.part }}.json
