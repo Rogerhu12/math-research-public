@@ -1,0 +1,78 @@
+name: Close the remaining signed normal cells of the six-step p64 sphere
+on:
+  push:
+    paths:
+      - topics/visible-flex-new-mechanism/computations/20261212-close-the-remaining-signed-normal-cells-of-the-six-step-p64-sphere.json
+permissions:
+  contents: read
+  actions: read
+jobs:
+  geometry:
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        world: [six_p64]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml
+            /topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py
+            /topics/visible-flex-new-mechanism/computations/20261212-close-the-remaining-signed-normal-cells-of-the-six-step-p64-sphere.json
+      - name: Restore the common scientific source paths
+        run: |
+          python - <<'PY' | git sparse-checkout set --no-cone --stdin
+          from pathlib import Path
+          manifest='.github/workflows/r940-targeted-continuous-contact-cell-refinement-for-the-seven-step-sphere.yaml'
+          paths={line.strip() for line in Path(manifest).read_text().splitlines() if line.strip().startswith('/topics/visible-flex-new-mechanism/')}
+          paths.update(["/topics/visible-flex-new-mechanism/scripts/r940_enclose_the_real_first_variation_integrals_and_second_time_derivatives_of_the_quartic_spherical_steiner_offsets.py",'/'+manifest,'/topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py','/topics/visible-flex-new-mechanism/computations/20261212-close-the-remaining-signed-normal-cells-of-the-six-step-p64-sphere.json'])
+          print('\n'.join(sorted(paths)))
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical and directed arithmetic
+        run: |
+          python -m pip install --only-binary=:all: numpy scipy numba python-flint
+      - name: Restore the same physical coefficients and the still unresolved addresses
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCENE: ${{ matrix.world }}
+        run: |
+          set -eu
+          restore() {
+            id="$1"
+            expected="$2"
+            path="$3"
+            mkdir -p "$path"
+            temp="$(mktemp)"
+            for delay in 0 75 150 300 600 900 1200 1800; do
+              sleep "$delay"
+              if gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/$id/zip" > "$temp"; then
+                echo "$expected  $temp" | sha256sum -c -
+                unzip -q "$temp" -d "$path"
+                rm -f "$temp"
+                return 0
+              fi
+            done
+            rm -f "$temp"
+            return 1
+          }
+          restore 16511705355 d752eed45fc44d6cb89f8c891364c83f0b47aa60eab28a5b7f4947c4172a325a parent/sections
+          restore 16513111265 81ea23dc816e7a93e85fc47385816f5371c1a766f1f2b9e7573cf12b39a94e7d parent/balanced
+          cfg="topics/visible-flex-new-mechanism/computations/20261212-close-the-remaining-signed-normal-cells-of-the-six-step-p64-sphere.json"
+          read -r old_id old_sha next_id next_sha < <(python -c 'import json,os,sys; q=json.load(open(sys.argv[1]))[os.environ["SCENE"]]; print(*q["physical_archive"],*q["retained_archive"])' "$cfg")
+          restore "$old_id" "$old_sha" parent/previous
+          if [ "$next_id" != 0 ]; then
+            restore "$next_id" "$next_sha" parent/correlated
+          fi
+      - name: Prove the coupled physical interval bounds
+        run: OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u topics/visible-flex-new-mechanism/scripts/r940_certify_the_remaining_spherical_tube_cells_with_correlated_second_order_physical_parallel_offsets.py topics/visible-flex-new-mechanism/computations/20261212-close-the-remaining-signed-normal-cells-of-the-six-step-p64-sphere.json parent report ${{ matrix.world }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: true-focal-witnesses-and-refined-signed-contact-cells-${{ matrix.world }}
+          path: report/
