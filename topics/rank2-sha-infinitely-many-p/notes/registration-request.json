@@ -2,60 +2,60 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2546,
-      "source": "notes/2026-12-12-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md",
-      "result": "results/R2546-square-root-many-independent-complete-heegner-witnesses-with-private-ramified-primes-and-all-three-local-splitting-types.md",
-      "title": "Square-root many independent complete Heegner witnesses with private ramified primes and all three local splitting types",
-      "summary": "从任一赋值 $v<m$ 的完整非零种子，可保有限旧局部分歧与单位平方类，得到判别式 $\\le X$ 的 $\\gg\\sqrt X/\\log X$ 个线性不交见证，各有私有分歧素 $L\\asymp\\sqrt X$ 且赋值 $\\le v$。由半整权系数下界、导子范数排有限平方类，再用 $U(L)-(a_L-1)V(L)$ 与 Sturm 界。亦有同一无限列上所有有限三值分裂表。"
+      "number": 2554,
+      "source": "notes/2026-12-12-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md",
+      "result": "results/R2554-one-tame-generator-and-independent-prescribed-heegner-derivatives-over-arbitrarily-many-quadratic-fields-at-the-same-conductor.md",
+      "title": "One tame generator and independent prescribed Heegner derivatives over arbitrarily many quadratic fields at the same conductor",
+      "summary": "任多负秩一 Heegner 域及同一组已证研究素数，共用一个 $q$ 和一个真生成元，沿同一有理点方向可独立指定各域导数系数（受最小含量限制）。任意深度可同余同一固定点，以同一外处读取。各域旋转特征分属不同反射二次特征，真轨道秩下界相加。"
     },
     {
-      "number": 2547,
-      "source": "notes/2026-12-12-one-unweighted-tame-cm-orbit-realizes-all-genuine-division-digits-with-height-independent-of-the-study-prime-apart-from-its-logarithm.md",
-      "result": "results/R2547-one-unweighted-tame-cm-orbit-realizes-all-genuine-division-digits-with-height-independent-of-the-study-prime-apart-from-its-logarithm.md",
-      "title": "One unweighted tame CM orbit realizes all genuine division digits with height independent of the study prime apart from its logarithm",
-      "summary": "固定非分歧态射的每个原始未加权 CM 点同时给两个单位，tame 共轭读数为 Teich 双曲线。六项覆盖第一位，长度至多九的真群环算子同时给两分量同一一阶进位。任意精度 $N$ 可由高度 $O_f(81^N\\log r)$ 的真实点实现，固定 $q$ 进图与全部 $r$ 进目标有稠密乘积闭包。"
+      "number": 2555,
+      "source": "notes/2026-12-12-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md",
+      "result": "results/R2555-three-unweighted-level-36-cm-points-realize-every-first-digit-pair-with-simultaneous-x-height-at-most-one-half-the-prime-budget.md",
+      "title": "Three unweighted level-36 CM points realize every first-digit pair with simultaneous x-height at most one half the prime budget",
+      "summary": "固定非分歧态射到 $X_0(36)$ 的每个裸 CM 点主高度为 $(\\log r)/12$。乘法角色和、典范高度核的正 Fourier 系数和 Hecke 迹使任有限组真实双槽首位能以每素数至多三个裸点实现，实际 $x$ 高度至多 $(1/2+o(1))\\sum\\log r$。"
     },
     {
-      "number": 2548,
-      "source": "notes/2026-12-12-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md",
-      "result": "results/R2548-a-fixed-jacobian-local-global-theorem-for-twisted-elliptic-normal-curves-with-one-extra-place.md",
-      "title": "A fixed-Jacobian local-global theorem for twisted elliptic normal curves with one extra place",
-      "summary": "任意固定 $E/\\mathbf Q$ 含 CM，$n$ 仅含充分大素因子，度 $n$ 的中心单代数中有指定 Jac 的扭椭圆正规曲线当且仅当每处 $\\operatorname{ord}[A]_v\\mid\\exp(E(\\mathbf Q_v)/n)$。给一个共同辅助素的逼近及完整常数核、指数。"
+      "number": 2556,
+      "source": "notes/2026-12-12-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md",
+      "result": "results/R2556-one-ideal-in-a-field-of-degree-twice-the-totient-constructs-every-ordinary-two-place-singular-value.md",
+      "title": "One ideal in a field of degree twice the totient constructs every ordinary two-place singular value",
+      "summary": "普通 $n=p^e$ 的度 $2\\varphi(n)$ 一侧除点域中，惰性 $\\ell$ 单个二次素理想的 $\\bar\\psi$ 专化类为零等价原曲线有 $n$ 阶扭子仅 $\\{p,\\ell\\}$ 支撑且在 $\\ell$ 本原。群阶 $np^{b_n}|\\Sha[n]|$，须将增长率压至三以下。"
     },
     {
-      "number": 2549,
-      "source": "notes/2026-12-12-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md",
-      "result": "results/R2549-two-ordinary-hermite-moments-force-new-independent-rotation-primes-and-infinitely-many-natural-boundaries.md",
-      "title": "Two ordinary Hermite moments force new independent rotation primes and infinitely many natural boundaries",
-      "summary": "在密度 $1/32$ 的正二次扭种子 $p$，真普通二次矩 $Z_p$ 满足 $0\\le v_p Z_p\\le1$。用连通阶 $p$ 扭点的等度传输、共用纤维及全分歧得上界。$s=(p-1)/2$ 时 $(3\\Omega^s h_s-\\Omega^{3s}h_{3s})/2$ 模 $p^2$ 即此非零矩。故前缀至 $3s$ 必有一枚方向在 $p$ 收缩或为非平方。单个相容解的活动角范数平方类秩无穷，并有无限线性独立输入的每个非零有限组合都以单位圆为自然边界。"
+      "number": 2557,
+      "source": "notes/2026-12-12-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md",
+      "result": "results/R2557-the-two-cyclic-factors-of-the-integral-orbit-modulo-squared-rotations-and-the-exact-untwisted-remainder.md",
+      "title": "The two cyclic factors of the integral orbit modulo squared rotations and the exact untwisted remainder",
+      "summary": "用 $8N+1$ 枚整算子给平方旋转商和原截面的整轨道。分裂 $p$ 上该轨道精确分为两循环项，长度 $(e_p(N)-t_p)_+$ 与 $\\mathbf1_{p\\equiv1\\bmod12,\\ h_{(p-1)/2}\\ {\\rm unit}}\\sum_{j\\ {\\rm odd},\\,j(p-1)\\le2N}(1+v_p j)$。后一项无截断损失，其整体对数至少 $(1/32+o(1))N\\log N$。扣去此项恢复全体分裂原群，非循环支撑读同时非零。"
     },
     {
-      "number": 2550,
-      "source": "notes/2026-12-12-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md",
-      "result": "results/R2550-one-integral-heegner-derivative-realizing-every-rational-point-direction-at-all-known-ordinary-study-primes-below-thirty-thousand.md",
-      "title": "One integral Heegner derivative realizing every rational point direction at all known ordinary study primes below thirty thousand",
-      "summary": "秩二曲线 $y^2=x^3-17x$ 上，三万以下全部好普通 $p$ 共用一个 $F$、一个真环类导子 $q$ 及生成元。给定深度 $A_p>g_p$ 和本原方向 $u_p$，正密度 $q$ 使 $v_p(q+1)=A_p$ 且完整 $Y_q\\equiv B u_p\\bmod p^{A_p}$，固定 $B=\\prod p^{g_p}$。外处可预选以忠实读取整个正平面，真轨道秩至少 $\\sum(p^{A_p-g_p}-1)$。"
+      "number": 2558,
+      "source": "notes/2026-12-12-the-order-of-both-usual-primary-groups-from-one-finite-heegner-reading-and-rank-one-twists-of-bounded-primary-order.md",
+      "result": "results/R2558-the-order-of-both-usual-primary-groups-from-one-finite-heegner-reading-and-rank-one-twists-of-bounded-primary-order.md",
+      "title": "The order of both usual primary groups from one finite Heegner reading and rank-one twists of bounded primary order",
+      "summary": "任一好分裂 $p>3$，深 $k$ 真单导子读数阶至少 $p^e$ 则 $\\ell\\mathrm{Sel}_{p^b}(E/F)\\le3b+2(k-e)$（$b\\ge k$），正负两曲线通常主群阶积至多 $p^{2(k-e)}$，负扭解析秩一且整个 Sha 有限。已证有限组共用 $q,\\lambda$，每个研究素数有 $\\gg\\sqrt X/\\log X$ 个私有分歧标记的此类扭曲。"
     },
     {
-      "number": 2551,
-      "source": "notes/2026-12-12-the-sharp-neron-height-exponent-for-all-two-slot-division-targets-in-one-genuine-tame-cm-orbit.md",
-      "result": "results/R2551-the-sharp-neron-height-exponent-for-all-two-slot-division-targets-in-one-genuine-tame-cm-orbit.md",
-      "title": "The sharp Néron height exponent for all two-slot division targets in one genuine tame CM orbit",
-      "summary": "同一低层真实 CM 轨道内，任意双读数模 $r^N$ 所需最大最小典范高度的精度指数恰为 $4\\log r/\\varphi(r-1)$，随 $r$ 趋零。上界用两个分圆素理想的对偶转移与 Fourier 迹，下界用实际点群的忠实因子和统一正高度差。"
+      "number": 2559,
+      "source": "notes/2026-12-12-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md",
+      "result": "results/R2559-canonical-inert-division-realizes-every-genuine-adelic-digit-limit-at-vanishing-height-with-an-exact-degree-and-residue-cost.md",
+      "title": "Canonical inert division realizes every genuine adelic digit limit at vanishing height with an exact degree and residue cost",
+      "summary": "固定惯性 $\\ell$ 及两生成群，其固定域内以 $\\ell^k$ 除点实现任意真实双槽研究读数的逐坐标极限，高度趋零，两标记外嵌入同时趋原点。若 $M=F(P)$ 且 $e$ 为 $P$ 在 $M$ 的可除深度，相对次数恰 $\\ell^{2(k-e)_+}$，次数乘高度最终为正常数，恰一个共轭留在原剩余域。"
     },
     {
-      "number": 2552,
-      "source": "notes/2026-12-12-a-one-branch-rational-torsor-family-of-minimal-degree-and-the-two-equal-prime-support-sieve-weights.md",
-      "result": "results/R2552-a-one-branch-rational-torsor-family-of-minimal-degree-and-the-two-equal-prime-support-sieve-weights.md",
-      "title": "A one-branch rational torsor family of minimal degree and the two equal prime-support sieve weights",
-      "summary": "原曲线作 Jac 的有理单闭分支扭子，分支达到高斯惰性处满阶最小次数；特殊化两型支撑筛权各一半。若 $p$ 反演类群有一次素理想可模 $n$ 主化，可造仅 $\\{p,\\ell\\}$ 有障碍的真曲线。"
+      "number": 2560,
+      "source": "notes/2026-12-12-prescribed-cm-torsion-reductions-of-indivisible-formal-depth-at-split-primitive-divisors.md",
+      "result": "results/R2560-prescribed-cm-torsion-reductions-of-indivisible-formal-depth-at-split-primitive-divisors.md",
+      "title": "Prescribed CM torsion reductions of indivisible formal depth at split primitive divisors",
+      "summary": "对 $E_{225},G_{137},G_{219}$、固定真点 $P$、$h\\ge2$，每个充分大分裂 $r=\\pi\\bar\\pi$ 及任择一根均有普通 $q$ 拆尽固定阿贝尔标记，$[\\pi]P$ 约化为预设满 CM 扭点，$\\operatorname{ord}(P\\bmod q)=mr$ 且 $h$ 不整除旧点的局部深度。利用只测单扭点的 Faltings 覆盖，可指定任意多个不同扭阶。"
     },
     {
-      "number": 2553,
-      "source": "notes/2026-12-12-one-half-index-hermite-unit-is-equivalent-to-the-nonzero-quadratic-twist-central-value.md",
-      "result": "results/R2553-one-half-index-hermite-unit-is-equivalent-to-the-nonzero-quadratic-twist-central-value.md",
-      "title": "One half-index Hermite unit is equivalent to the nonzero quadratic twist central value",
-      "summary": "对所有充分大 $p\\equiv1\\bmod12$，原 $h_{(p-1)/2}(C)$ 模 $p$ 是单位当且仅当 $L(E_{225}^{(p)},1)\\ne0$。Katz 局部二次 Gauss 因子给 $2v_p Z_p=v_p(\\sqrt p\\,L/\\Omega^+)$，右边清固定分母是 $O(p\\log p)$ 的整数，非零时偶性迫使赋值零。于是 R2549 所需的 $3(p-1)/2$ 缩为 $(p-1)/2$，并在前缀该次的实际单个输入上要求单位。"
+      "number": 2561,
+      "source": "notes/2026-12-12-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md",
+      "result": "results/R2561-three-quarters-of-the-split-angular-modulus-with-trivial-entire-quadratic-selmer-components.md",
+      "title": "Three quarters of the split angular modulus with trivial entire quadratic Selmer components",
+      "summary": "在密度 $1/32$ 的 $\\mathcal P_+$ 内相对几乎所有 $q$，$q-1$ 有平方自由正则因子 $D\\ge q^{3/4-o(1)}$，素因子均大于任意预定对数幂。每个 $r\\mid D$ 上同一整数环类轨道的二次特征平移为全 $r$ 群环单位，全部阶 $2r^j$ 角中心值非零，扭曲在整个环类 $r$ 子域的通常 $r^\\infty$ Selmer 群为零。"
     }
   ],
   "read_results": []
