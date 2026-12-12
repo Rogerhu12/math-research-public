@@ -49,3 +49,5 @@
 - [R2589](results/R2589-exact-fixed-metric-speed-on-every-complete-physical-meridian.md) 原整球全时各子午弧元严格吻合，竖向方程唯一小解，位置改动小于 1.5 微单位。
 
 - [R2690](results/R2690-lowering-the-physical-penalty-and-refitting-the-native-knot-fields.md) 31/48 真位置放松正则后加原生三重结点，峰 .30834→.11519 ppb，后一步均方根反升。
+
+- [R2655](results/R2655-integrating-orthonormal-cartesian-frames-in-two-nested-whole-sphere-position-spaces.md) 四钟全物面正交切框投回位置，.972 降至 .829585 ppb，实测环流仍非零。
