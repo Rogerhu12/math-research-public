@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：8db536c615bda105ca96d784cc76f7d06dab04ad
+最近读过的提交：1ea1008c45fcb26023221acf3349ded2d31942b9
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,6 @@
 
 ## 新增数学结论
 
-### R2264：Simultaneous near-minimum valuations at every Taylor order in a small primitive window
-
-同一质量一有理乘子保留原一导，在各保留素数及所有 $d_p\le t\le T$ 同时把可达最小估值误差压到 $\lceil\log_p(2T)\rceil$。与小整数窗合用只多 $O(m+\pi(m)\log T)$ 高度，仍缺主常数节省。[完整证明](results/R2264-simultaneous-near-minimum-valuations-at-every-taylor-order-in-a-small-primitive-window.md)。
-
 ### R2265：A full cyclic Heegner field of the exact order for every divisible usual class
 
 任意原可除群的阶 $p^B$ 类都可在一个次数恰 $p^B$ 的全谱驯循环域上消失，整个 Weil–Châtelet 限制核就是它生成的线，无须约化部分为零。任两条独立可除类由同一真实轨道在次数恰为两阶之积的域上同时消去。[完整证明](results/R2265-a-full-cyclic-heegner-field-of-the-exact-order-for-every-divisible-usual-class.md)。
@@ -42,3 +38,7 @@
 ### R2266：Large admissible study primes and the exact average required of the tame quaternion moment
 
 独立核实 $E_{34}$ 秩至少二及大可用素因子的对数总量 $X/4+o(X)$。在尚未独立证明的 Jaswal 检验与密度命题下，写出精确计数好素数的加权平均。未把该预印本的非消失检验作为已证输入。[完整证明](results/R2266-large-admissible-study-primes-and-the-exact-average-required-of-the-tame-quaternion-moment.md)。
+
+### R2267：Every usual class has a cyclic splitting field of its period and an exact Weil–Châtelet kernel
+
+任意原通常类包括有限约化部分，都能在次数恰等于周期的驯循环域中消失，整个 Weil–Châtelet 核正是给定循环群。由一条实际 Heegner 迹的饱和轨道可指定任一本原正号有限 Selmer 向量，两独立类同时达到两阶乘积的下界。[完整证明](results/R2267-every-usual-class-has-a-cyclic-splitting-field-of-its-period-and-an-exact-weil-chatelet-kernel.md)。
