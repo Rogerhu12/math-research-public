@@ -178,3 +178,32 @@ Indeed the axial map on the old tangent plane has Gram \(I+(k^2-1)V\otimes V\). 
 The independent normal-field experiment uses six meridional supports and three angular supports. Its actual positions are \(X+\sum c_j f_jN_X\), where each \(f_j\) vanishes on neighborhoods of the three mirrors. The marked arc curves and their three calibrated lengths are unchanged. The first two derivatives of \(N_X\) are calculated from the real first three derivatives of the interior position field. This gives both new fundamental forms. In a weighted least-squares step the two moment gradients impose the desired changes, while the three components of the complete fixed-reference Gram penalize excess strain. Independent focal and global-flow samples veto proposed steps on the working grid.
 
 At 119 working times the maximum relative deviations of area and integrated mean curvature from their initial values were .344 and .212 ppm. After fixing those material coefficients and linearly interpolating in chord time, the 237-clock finer recomputation gave 6.942 and 4.423 ppm. These are sampled residuals in the two integrals. The independent generalized eigenvalues over the full physical faces range from .9970508726 to 1.0024395047. The sampled maximum of \(.298721|\kappa|\) is .99467937, with positive sampled height derivative and horizontal flow. The 18 fields retain the three arcs and greatly reduce the sampled full-tensor cost of the axial parallel correction. A continuous whole-tube certificate and a whole-surface one-ppm estimate are still needed for this new movie. The [run](https://github.com/Rogerhu12/math-research-public/actions/runs/48969312529) stored its two quadratures, physical coefficients and evaluation times in artifact 16615058477, SHA-256 a77c013d94dfe77e4a310b81c4a5c774299ac40c6e18edf3667bb1a655e3f7ab.
+
+
+## Positive separation of the mirror halves preserves the entire normal tube
+
+Let \(S\) be one of the closed three-mirror spheres above, with its actual cylindrical collars and planar neighborhoods at the six double intersections. Write \(C_i=S\cap\{x_i=0\}\) and \(P_i=\operatorname{length} C_i\). Each \(C_i\) is a single simple closed curve. Every pair of mirror planes meets \(S\) in exactly two points. For \(s_i\ge0\), translate each open octant by \((\operatorname{sgn}(x_i)s_i)_{i=1}^3\). Fill a cut along a single mirror by its product with \([-s_i,s_i]\). At a double cut fill the rectangle with those two factors. The origin lies inside the enclosed body, so there is no triple cut on \(S\). The old cylindrical and planar collars match the added pieces to second order. Collapsing each inserted coordinate interval recovers the original labeled point. Local cylinder and plane coordinates give an embedded closed sphere, including when a width is zero. For widths and input depending continuously on time one obtains a fixed material sphere with a continuous \(C^2\) movie. In each original collar stretch a smaller central interval using a smooth strictly increasing function, smoothly equal to translation at its outer edges. Combine the two coordinate stretches on the flat rectangles.
+
+**The new sphere has reach at least any common old radius \(r\), for all nonnegative widths.** At an original point \(p\), applying the two signed tangent-ball inequalities to its reflection in the \(i\)-th plane gives \(|p_i|\ge r|N_i(p)|\) when \(p_i\ne0\). For \(p_i=0\) reflection equivariance of the exterior normal gives \(N_i(p)=0\). The new normal at a point projecting to \(p\) is still \(N(p)\). For any two new points write their chord as \(d+\delta\), where \(d=q-p\) joins the original projections. Coordinatewise \(d_i\delta_i\ge0\). If \(\delta_i\ne0\) and \(p_i\ne0\), then \(q_i\) is zero or has the other sign, so \(|d_i|\ge|p_i|\ge r|N_i(p)|\). Inserting this into the old inequality gives
+\[
+ |d+\delta|^2\ge |d|^2+2r\sum_i|\delta_i N_i(p)|
+               \ge 2r|(d+\delta)\cdot N(p)|.
+\]
+This includes pairs in the same inserted fiber: their entire difference is perpendicular to \(N(p)\). The two-foot characterization gives the assertion.
+
+Write \(A\) for total area and \(M=\int\operatorname{tr}(dN)\,dA/2\). Cylinders and rectangles give the exact finite formulas
+\[
+ A(s)=A+2\sum_iP_i s_i+8\sum_{i<j}s_i s_j,\qquad
+ M(s)=M+2\pi\sum_i s_i .
+\]
+The two rectangles at each pair of mirrors each have area \(4s_i s_j\). Along a full cylindrical strip the signed plane curvature integrates to \(2\pi\). Equivalently, with \(f_i=\operatorname{sgn}(X_i)N_i\), integration of \(\Delta_g X_i=-\operatorname{tr}(dN)N_i\) over the positive half gives \(\int f_i\operatorname{tr}(dN)\,dA=2P_i\). The signed Gauss area gives \(\int f_iK\,dA=2\pi\): on the positive half use \(n_i\,d\sigma=\tfrac12d(n\times dn)_i\) and the unit turning number of the oriented mirror curve. The two integral identities apply to the original smooth mirror sphere as well.
+
+For the real calibrated lengths \(P_x=P_y=P_L\) and \(P_z=P_S<P_L\). At any time set \(\mu=(M_*-M)/(2\pi)\). With \(s_x=s_y=u,\ s_z=\mu-2u\), and \(0\le u\le\mu/2\),
+\[
+ A(s)-A=2P_S\mu+[4(P_L-P_S)+16\mu]u-24u^2 .
+\]
+For \(0\le\mu<(P_L-P_S)/2\), the right hand side is strictly increasing. A prescribed pair \(A_*,M_*\) thus has a continuous nonnegative choice of all three widths whenever
+\[
+ 2P_S\mu\le A_*-A\le 2P_L\mu+2\mu^2 .
+\]
+Strict inequalities can absorb sufficiently small changes of the physical spheres during collar preparation. This construction gives exactly both integrals and preserves the old global tube. The new initial diameter is \(2\max_{p\in S_0}\sqrt{\sum_i(|p_i|+s_i(0))^2}\). Its relation to \(10r\), the late marked displacements, and the cost of re-registering the longer mirror arcs have to be priced on the resulting motion. The initial diameter bound for the unexpanded family does not certify them.
