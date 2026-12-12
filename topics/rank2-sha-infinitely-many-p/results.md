@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2500（One-place Gaussian point realization and the necessary reduction index and height of any common obstruction）**。单个高斯地方可给两条曲线全深度检验。任何局部失败的研究素数集强制 $T=\prod p^{t_p}$ 整除约化指数，真点秩四给 $\ell\gg T\log^2(2T)$。指定共同槽的八个独立点给 $\ell\gg T\log^4(2T)$。[完整证明](results/R2500-one-place-gaussian-point-realization-and-the-necessary-reduction-index-and-height-of-any-common-obstruction.md)。
+
 - **R2499（One exterior prime reads the genuine ordinary central derivative to every prescribed precision）**。真实稳定 CM 塔的中心积分一阶项由预定射线类中一个一次素数的有限域真点平移和给出，有限研究窗全部精度可共用。任一高位非零即全主部有限，单 $r$ 时 $\log q\ll_F(r-1)r^{2n-1}(n+1)\log r$。[完整证明](results/R2499-one-exterior-prime-reads-the-genuine-ordinary-central-derivative-to-every-prescribed-precision.md)。
 
 - **R2498（The full first Heegner derivative as one harmonic quadratic ternary theta series at the study prime itself）**。研究素数 $p$ 对辅助域惰性且 $p\nmid\#E(\mathbf F_{p^2})$ 时，权 $7/2$ 的完整 Hilbert 读数扩展到普通非异常情形。超奇异 Cartan 标记至少 $1-2/(p-1)$ 有非零斜率，各给每个第一层读数无穷多个极大 CM 实现。[完整证明](results/R2498-the-full-first-heegner-derivative-as-one-harmonic-quadratic-ternary-theta-series-at-the-study-prime-itself.md)。
