@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2318（Low translation degrees recover the residual Selmer group up to one scalar in a strict marked field）**。严格标记度 $p$ 域的一次平移分量为完整剩余 Selmer 对一个局部单位标量的核，维 $2+\dim\Sha[p]-\operatorname{rk}\lambda$，维至多二则整个通常主部为零。到 $B=\sqrt p/(\log p)^a$ 的中间次数无新分量，各次真单位商由范数亏损及主化核计数。[完整证明](results/R2318-low-translation-degrees-recover-the-residual-selmer-group-up-to-one-scalar-in-a-strict-marked-field.md)。
+
 - **R2317（The integral relative zero-cycle of a Sha torsor, its norm kernel and universal incidence）**。周期 $p^e$ 的通常类在对称幂 Abel 泛纤维上给相对零循环。对任意带点光滑射影曲线，首项归一的范数商嵌入描述实循环，至 Rost 杯的核被 $p^{e-1}$ 杀死。标记循环在挠子万有除子对应下整系数恒零，未假定高指数约化范数猜想。[完整证明](results/R2317-the-integral-relative-zero-cycle-of-a-sha-torsor-its-norm-kernel-and-universal-incidence.md)。
 
 - **R2316（Dividing the generic K3 cycle on curve covers forces a Prym congruence with an explicit height bound）**。任意常数不变盖 $C\to T$ 上若实际 K3 循环可 $p^{e+s}$ 除，$f^*$ 与整个有理 Hom 格的 Rosati 配对可 $p^s$ 除。格内容不足时强迫 $E[p^{s-t}]$ 嵌入同源部与正交余因子之交，联合受同一 Jacobian 显式高度约束。属一盖必有 $p^{2s}\mid\deg f$。[完整证明](results/R2316-dividing-the-generic-k3-cycle-on-curve-covers-forces-a-prym-congruence-with-an-explicit-height-bound.md)。
