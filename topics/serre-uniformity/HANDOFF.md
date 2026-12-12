@@ -2,9 +2,11 @@
 
 目标是证明所有非 CM 有理椭圆曲线存在统一的异常素数绝对上界，或构造严格的无界反例族。两者均未完成。剩下非分裂 Cartan 正规化子，必须同时处理整与非整 j、任意实际旋转域及单个任大异常素数。
 
-最近读过 README 的提交：07ff91aa4bb03e92fb73e279c06c69745612ccad。
+最近读过 README 的提交：1d90593872635f0997ae11bfbf4ea3589c2b5ccb。
 
 ## 近期已证明
+
+- [**R2119-the-first-two-coefficients-of-the-norm-one-free-product-recover-the-polarization**](results/R2119-the-first-two-coefficients-of-the-norm-one-free-product-recover-the-polarization.md) 已证明。每个真极点上，六个自由交换比值之积 U₅ 的剩余值有精确阶 p，且 v_q(U₅^p−1)=−v_q(j)/p。U₅+U₅⁻¹ 的剩余值与下一系数可恢复极化的两个奇范数，从而分离全部保留极化。故非整原点有 p^{1/2+o(1)} 个不同的有理迹，均来自同一实际 K 的非挠范数一元素。
 
 - [**R2119-the-only-possible-auxiliary-twist-is-at-five-and-the-common-rotation-class-test**](results/R2119-the-only-possible-auxiliary-twist-is-at-five-and-the-common-rotation-class-test.md) 已证明。原素 p_*≡1 mod4 时，辅助正规化子的三种剩余符号中 L=λ、ℓ≡3 mod4 不可能；L=ελ、ℓ≡1 mod4 仅余 5，且 p_*≡5 mod12、5 在 K 惰性、v₅(j)≥4 且为 1 mod3。同号而 ℓ≡3 mod4 时强制相应环类群有指定的 2^{v₂(ℓ+1)} 阶循环商及分歧理想值。故有理立方 j 在原层超过四分之一次幂时只余同号三挠。
 
@@ -20,12 +22,10 @@
 
 - [**R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels**](results/R2119-a-linear-common-mass-bound-for-free-marks-with-different-repeated-and-singleton-labels.md) 已证明。两个自由标记的重复标签不同且单独标签也不同，则在全部奇素数 q≠p 上共同正赋值总质量 O(p)，与 H 无关。共同消失只能在 q<2p 的超奇异乘积处，逐处乘 log q 至多 32 log(64p⁴)。深共同消失迫使一个椭圆投影的拉回矩阵各项在四元数代数内交换，从而两个标记不可能同时在该平面为奇。
 
-- [**R2119-two-independent-oriented-functions-supported-only-at-non-cm-hyperelliptic-points**](results/R2119-two-independent-oriented-functions-supported-only-at-non-cm-hyperelliptic-points.md) 已证明。取两组偶标记在所有二阶标架上的交换比值之积，得到原定向曲线上两个乘法独立的有理函数。它们在每个 CM 点及尖点均为单位，两除子的支集互不相交，各有约 p² 次且全为非 CM 光滑超椭圆目标。原有理点处取值在 K 内范数一，非单位处必在 K 分裂。
-
 ## 当前缺口和工作文件
 
-尚可能没有小辅助正规化子。同号分支允许变化的高类数域，五层的局部扭曲在实际局部表示中也可能发生。所得界仍依赖判别式。
+不同迹不能直接保证乘法独立。首项只需一条模 p 线性关系就会消去，次项关系还可能在给定的 q 上碰撞。整原点须用真正的椭圆级数。
 
-用原五层有理参数、二挠判别式和辅助符号同时限制五层扭曲。在几何方向继续处理同一行或列的局部消失。
+把次项关系转为共同二项根和的稀疏同余。利用所有真极点作相位计数，并考察整原点的实解析对应。
 
 全局仍须同时处理整与非整 j、变化的实际 Cartan 域和单个任大素数。变化类群、共同商上的整点比较及全部极点深度是当前缺口。全局准确命题见 [GAPS.md](GAPS.md)，具体分支见 [open.md](open.md)，证明索引见 [results.md](results.md)。终端中断时用远程稀疏检出推送，现已恢复本地部分克隆。
