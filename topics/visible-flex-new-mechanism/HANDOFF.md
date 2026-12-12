@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：19f772c97181cda64184cb1fb446148df31c97d2。
+最近已读公开根与本题 README 的提交：41079710e207381bfe0355066e5a036b3dd8355f。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [半周校正](results/R940-correct-half-turn-enclosures-for-the-end-disks-and-the-full-thick-paths.md) 重算12组，端球7.5/3.25/.81及对应管、面积与整时6270/4540/2848 ppm均已证。2848同球D₀<2.98624、管≥.29866，t=431/432标>.8960395135、去标>.0004764096。
 
-[同一中心的非匀物理弦](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#nonuniform-physical-chords-chosen-in-a-single-orthonormal-frame) 66整弦、48848材点，谱.00198690、中控损失.00200476、焦.989646；已接连续全域验算。
+[66弦全时2095 ppm](results/R940-the-full-thick-sphere-at-2095-ppm-on-sixty-six-physical-time-intervals.md) 23075331叶无余，D₀<2.98804、整管≥.29887。末1/8640两签>.8976613且除有限时去标正。续全域压谱和固定g精化。
 
 [时间二分校正](results/R940-one-linear-correction-per-clock-doubling-and-a-frozen-limiting-metric.md) 一阶修正费可损近一阶时网，二阶只须可和；给固定g尾价及极限整管。待实证逐层预算。
 

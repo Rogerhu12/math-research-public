@@ -406,3 +406,5 @@
 - R940 [第五球的有限局部凸弦与变化的初张量](results/R940-locally-budgeted-real-surface-chords-move-the-initial-fifth-sphere-and-test-its-full-metric.md)。实际四分之一步同时降低完整谱和三类几何峰。空间盒给全时凸包控制，有限两侧谱换到同一实际初形。
 
 - R940 已证明 [十七姿跨隙](results/R940-quadratic-and-cubic-position-bridges-for-the-seventeen-real-waists.md) 每隙任单条二次位置桥在原g上均超1 ppm。三次实腰全隙<.01177 ppm，余帽的奇偶矩阵联解。
+
+- R940 已证明 [66弦全时2095 ppm](results/R940-the-full-thick-sphere-at-2095-ppm-on-sixty-six-physical-time-intervals.md) 23075331叶无余，D₀<2.98804、整管≥.29887。末1/8640两签>.8976613且除有限时去标正。续全域压谱和固定g精化。
