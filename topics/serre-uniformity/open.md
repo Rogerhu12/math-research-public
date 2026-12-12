@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-half-power-residual-mordell-rank-at-every-height-by-formal-division**](results/R2119-half-power-residual-mordell-rank-at-every-height-by-formal-division.md) 已证明。任意高度及任意极点集，实际标记的伴随曲线上的有理三分点在立方扭直和与共同根式域中均有 ≥p^{1/2−o(1)} 的模 p 秩。有限处占优时用小参数修改，在固定 μ 内保留全部点数的 1/2−o(1)；实处占优时对任意多项式规模独立子集保留同比例。
+
+所证秩分布在可变立方扭上，未给出同一有理曲线上不可容纳的下界。需要利用共同三下降类及其分歧来限制这些扭。 检查反不变点的 Cardano 类是否固定，追踪每个新扭素数在原二挠中的分裂；继续普通三椭圆积计数。
+
 [**R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles**](results/R2119-a-small-rational-change-forcing-mordell-inertia-at-all-true-poles.md) 已证明。非整 j 时每组 μ 只用一个高度 ≤2H/p 的有理参数修改三个标记的表达式，使每个真极点上新判别式阶为 (6b+g)d+2·1_{6|gd}，永不被六整除。仍有原二挠、判别式平方类及有理三分点，且全部有理 p 分点在好模型上强制落入形式群。
 
 修改仅对新伴随曲线改变惯性，不能据此断言原三分点有相同的剩余行为。须把局部限制转为不损失合成域次数的秩估计。 用共同固定模型上的短整数组合和典范高度平均，证明所有高度上的模 p 秩。
