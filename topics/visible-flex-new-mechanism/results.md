@@ -365,3 +365,5 @@
 - R940 [改形下的正Gauss质量与实际双矩归正](results/R940-antipodal-normal-multiplicity-gives-the-full-range-of-positive-gauss-mass-under-physical-linear-changes.md) 给出对极重数的完整范围；两步球所需条件数>1.31523，17钟根与33钟真几何分别检验。[完整补盘的正材图](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#one-monotone-scalar-inverse-on-each-complete-complementary-disk)可在两极、跨缝和全盘同用，剩余剪切须在改形中控制。
 
 - R940 已证明 [非径向帽保整带](results/R940-exact-waist-projection-for-longitude-dependent-polynomial-and-smooth-cap-metrics.md) 反积h可保跨号带实边。多项式a一次逐模相除锁定，光滑a收缩<1/2。须降Gauss且验实管。
+
+- R940 已证明 [一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。

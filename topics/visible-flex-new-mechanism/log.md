@@ -349,3 +349,5 @@
 - 2026-12-12 04:02:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[球上硬解转角](notes/R940-varying-the-reference-and-the-normal-velocity-of-real-closed-disks-through-the-nearby-poses.md#solving-the-equatorial-period-before-fitting-gauss) 103时周期误9e−15内、末层Gauss峰.09659，面积37.676待限。
 
 - 2026-12-12 04:06:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非径向帽保整带](results/R940-exact-waist-projection-for-longitude-dependent-polynomial-and-smooth-cap-metrics.md) 反积h可保跨号带实边。多项式a一次逐模相除锁定，光滑a收缩<1/2。须降Gauss且验实管。
+
+- 2026-12-12 04:08:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [一般三镜球严接实腰](results/R940-the-exact-moving-waist-in-any-three-mirror-metric-by-one-linear-radial-integral-equation.md) 无等长经线假设。线性径向积分加极部收缩严解Codazzi，余P=XY−abh²+pᵣ+dₛ。
