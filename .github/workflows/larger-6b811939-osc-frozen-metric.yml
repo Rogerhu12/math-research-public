@@ -1,4 +1,4 @@
-name: Enclose Gaussian curvature on the fixed initial physical cap
+name: Bound true waist principal radii with a nonnegative pointwise eigenvalue radius
 on:
   push:
     branches: [larger-6b811939-osc-frozen-word0-metric]
@@ -7,226 +7,255 @@ permissions:
   contents: read
   actions: read
 jobs:
-  polar:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [30, 32]
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 240
     env:
-      OPENBLAS_NUM_THREADS: '2'
-      OMP_NUM_THREADS: '2'
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PHYSICAL_SHA: 7c1a6e89ea71e968785f77f6037b421e261f02ac978c691e7471488c80d1e390
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      LAST_READ: 25312e49c69b02c046c18b6d880963ce55140d6f
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
     steps:
-      - name: Pull main and read the governing README differences
-        shell: bash
-        run: |
-          set -euo pipefail
-          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
-          cd "$RUNNER_TEMP/readout-repo"
-          until git pull --rebase origin main; do sleep 10; done
-          baseline=25312e49c69b02c046c18b6d880963ce55140d6f
-          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
-          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
-          git diff "$baseline" origin/main -- "${rules[@]}"
-          echo "READ_HEAD $(git rev-parse origin/main)"
-          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - uses: actions/download-artifact@v4
-        with:
-          name: new-fit-input
-          run-id: 48899753979
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/data
-      - name: Enclose Gaussian curvature on the exact original physical cap
+      - name: Partial pull, compare all three rules, and restore exact source
         shell: bash
         run: |
           set -euo pipefail
-          cd "$RUNNER_TEMP/data"
-          cat > capsign.py <<'CAPSIGN'
-          """Exact frozen initial polar surface, with sampled component map and outward-rounded sign boxes."""
-          import json, math
-          from functools import lru_cache
-          from fractions import Fraction as F
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import pathlib,json,os
+          rules={"README.md":"1e181a8a138367316f92707e3a5cd37fff8ce84c","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path in rules:
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin a1c4f270894a104e87c19379f30bddcac8bb375f
+          git -C source show a1c4f270894a104e87c19379f30bddcac8bb375f:topics/visible-flex-larger-amplitude/scripts/r1600/directed_geometry.py > directed_geometry.py
+          test "$(git hash-object directed_geometry.py)" = "599883ee447ad5cc1875674d2ee712b32bc98396"
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 535e5befde9951b516aec5aa8d0aaa277bb2fe8c
+          git -C source show 535e5befde9951b516aec5aa8d0aaa277bb2fe8c:topics/visible-flex-larger-amplitude/scripts/r1736/selected-endpoint-certificate.json > selected.json
+          test "$(git hash-object selected.json)" = "955068b2feaae8c500e1cb375d900f0c0fdadb8d"
+          python - <<'PY'
+          import pathlib,json
+          pathlib.Path("actual_endpoints.py").write_text(json.loads(pathlib.Path("selected.json").read_text())["actual_endpoints.py"])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin d83609125f4b526bbc8e148a1a96908921fe013d
+          git -C source show d83609125f4b526bbc8e148a1a96908921fe013d:topics/visible-flex-larger-amplitude/scripts/r1836/directed-intermediate-shape-source.json > ring.json
+          test "$(git hash-object ring.json)" = "f878c3826981e0648a2284cc72efe46b6e441d82"
+          python - <<'PY'
+          import json,pathlib
+          pathlib.Path('directed_interior_ring.py').write_text(json.load(open('ring.json'))['directed_interior_ring.py'])
+          PY
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin 7bd0620a2562b616f9df2310295a8157801748c2
+          git -C source show 7bd0620a2562b616f9df2310295a8157801748c2:topics/visible-flex-larger-amplitude/scripts/r1878/polar_barrier.py > polar_barrier.py
+          test "$(git hash-object polar_barrier.py)" = "6517e0d22311fc22322f54f7f4bd02a28281aeb2"
+          cat > barrier-candidate.json <<'CAPDATA'
+          {"degree":3,"modes":10,"rows":[{"index":24,"time":"0x1.3c10eaca8ab4ep-2","controls":["0x0.0p+0","0x1.5cc075775b3f7p-7","0x1.bc89464d88ee0p-8","0x1.9cdca0061f2f4p-10","0x0.0p+0","0x1.8afaf67492cd1p-17","0x1.0dc5ee88557dap-19","0x1.ac5dfdc795488p-22","0x0.0p+0","-0x1.4144e12d7b60ep-59","-0x1.a781a3870ae86p-60","-0x1.7b20e448f16a0p-63","0x0.0p+0","-0x1.5b01099b26e81p-14","0x1.c296a7b5116d5p-13","0x1.2537f34007f44p-13","0x0.0p+0","0x1.0c7f8594a9912p-60","0x1.b4d8a8539dabcp-61","0x1.0416160e48a4ap-61","0x0.0p+0","0x1.65b69079e764ap-25","0x1.59d917eba062cp-26","0x1.1a077f38ef906p-26","0x0.0p+0","0x1.b60672313c82dp-61","0x1.2f0eb5916a51dp-61","0x1.07817730b3f43p-62","0x0.0p+0","0x1.bd4ff1b0971f6p-10","0x1.8a183b2f29cb2p-11","0x1.c13d30f23dcbep-13","0x0.0p+0","-0x1.5794ce6444374p-60","-0x1.335fd117f0a30p-62","-0x1.3e0ce8c0cd3b8p-63","0x0.0p+0","0x1.656245db70526p-21","0x1.3860b736d83f5p-22","0x1.607d8e05c4726p-24","0x0.0p+0","0x1.b6d1653013978p-58","0x1.803e12bf18bb7p-60","0x1.8da0a16e44632p-63","0x0.0p+0","-0x1.34e2923a48b58p-16","0x1.4bd6ef01ba82ep-17","0x1.49d4c68a6e9b9p-17","0x0.0p+0","0x1.91e0538566376p-59","0x1.5ae15bb511247p-60","0x1.a5a7fa4441268p-65","0x0.0p+0","0x1.07350d4bd4d56p-23","0x1.b9e23f377e18dp-25","0x1.fd346ef919c62p-27","0x0.0p+0","-0x1.a86ff30aaeb0dp-58","-0x1.89310f7febcd8p-60","-0x1.fc652ef136ff4p-63","0x0.0p+0","0x1.a2b5b9250f8f9p-17","0x1.477dbe5e32248p-17","0x1.f14b520caf76dp-19","0x0.0p+0","0x1.98b742e8c8f7dp-59","0x1.210ea9b5929cbp-59","0x1.76806560df5b1p-61","0x0.0p+0","0x1.7889d2164ae12p-28","0x1.a8a92b53548efp-28","0x1.43537c23f289cp-29","0x0.0p+0","-0x1.f4e86319e7c73p-59","-0x1.0fba569d1e672p-63","-0x1.485cc3ace2c4dp-65","0x0.0p+0","-0x1.6995d144837ffp-20","-0x1.a620056a00b23p-22","0x1.eebe9ba1d0a9dp-26","0x0.0p+0","-0x1.a1697f94a76bbp-59","-0x1.7a4280e7b1640p-64","-0x1.e5a4d0f6a7ee0p-64"]},{"index":26,"time":"0x1.6b5fce895307ep-2","controls":["0x0.0p+0","0x1.2b8a573bb05cap-7","0x1.a0b4288aaeaf3p-8","0x1.85ed633879cc1p-10","0x1.b0391c87b2b35p-11","-0x1.26b6d2eb23ef2p-16","-0x1.30994bacf6dcap-20","0x1.2eafcb17467a6p-21","0x1.1588aa70029c0p-48","0x1.eed4f91b378aap-53","0x1.0988c5be29ec9p-56","0x1.38b88accdc66ap-60","0x1.e01d75306730ep-9","-0x1.a1b46f5a547f6p-10","-0x1.95515f48787dap-14","0x1.30b6a0d2fabe7p-14","-0x1.29015dc789e57p-44","0x1.d474bc6935ec0p-46","0x1.34c407c525a52p-48","0x1.251379c38a951p-51","-0x1.bfbccbcc8b32cp-13","0x1.9f84075d4a835p-13","0x1.461942ced85a6p-15","0x1.c11e21e45f693p-18","0x1.d171fcf2c3a52p-49","-0x1.c429a5583550cp-49","-0x1.671d5e5fe6609p-51","-0x1.e5ef2e689e958p-54","-0x1.e46c536bf0beap-10","0x1.33289fcd2ffc4p-8","0x1.6f9bff3e1e852p-10","0x1.613f1857547f7p-12","0x1.54769e8e20ae7p-46","-0x1.01a0b8670dcabp-45","-0x1.a6645a68d786cp-48","-0x1.342418371e945p-50","0x1.4d0358181d4e3p-15","-0x1.54d78a2fa0f27p-14","-0x1.0d665ae86ad50p-16","-0x1.70a36d244d028p-19","-0x1.728a1df9ddc8ap-50","0x1.9214d0fa49f0cp-49","0x1.5561c958a3479p-51","0x1.fee33159778dap-54","0x1.a6719b34ec28ap-12","-0x1.252177caebec1p-10","-0x1.cf149c169b410p-13","-0x1.1462bfc0147dfp-15","-0x1.0c5d3b08b2e48p-48","0x1.60ba4e353afd7p-47","0x1.1440ffede3925p-49","0x1.65c3d1a9aea6ep-52","-0x1.b6cdccd9517d9p-18","0x1.3bb9c95e1566cp-16","0x1.aaefc6645ffe2p-19","0x1.a4d57541e4a61p-22","0x1.5415d1b1b3789p-52","-0x1.092d6746c826bp-50","-0x1.9afd186a98587p-53","-0x1.1843f5254c931p-55","-0x1.dc0f2e2c46469p-15","0x1.c0372e0af2308p-13","0x1.8acdeea78ab84p-15","0x1.2e74cea665003p-17","0x1.4bbc3c6d10b70p-51","-0x1.f0914f810a8bfp-50","-0x1.0ad498ff510a2p-52","-0x1.dd3447770c2c7p-57","-0x1.5cf15f50d052dp-19","0x1.1c25b9df8a005p-16","0x1.4860df51ef2d4p-18","0x1.47c5e86e81cf3p-20","0x1.cf72d0bb88208p-54","-0x1.740b9eaf60221p-51","-0x1.a831dd44dc026p-53","-0x1.a9a7f44eb888bp-55","-0x1.df37a14797720p-17","0x1.c7e955c2a8d14p-14","0x1.0d5f8405a605bp-15","0x1.1632b7c5490fep-17","0x1.58c7b60873740p-52","-0x1.405776a658f09p-49","-0x1.72c59592d1edep-51","-0x1.703ab0f74b359p-53"]},{"index":28,"time":"0x1.9c1d1f0e5967dp-2","controls":["0x0.0p+0","0x1.0730e902dfca0p-7","0x1.8f2118bc248a3p-8","0x1.783f1e6e74b75p-10","-0x1.d4b6fd72d8daep-14","0x1.18ef71bb6dd44p-16","0x1.8f10fdaec49fap-19","0x1.22f8a836787b1p-21","0x1.93dcf49882eb4p-48","0x1.2da77e01bd358p-54","0x1.6fcb0356b7fe0p-55","0x1.e767386b992afp-57","0x1.c1c38a56bc6aap-8","-0x1.7b77a00d2d969p-9","-0x1.a9cab22f5594bp-12","-0x1.e678c2e3000f5p-20","0x1.6a2bb20547697p-46","-0x1.15d6cd7037c16p-47","-0x1.857357c364317p-50","-0x1.a5d5b9c816698p-53","0x1.33880c8670ba2p-16","-0x1.06ebe4ca356f4p-16","-0x1.7c063a2834aa5p-19","-0x1.c7dee09790dcep-22","-0x1.70bafaa7c6d90p-54","0x1.485e1b63b85c3p-55","-0x1.982fc3f70adc2p-58","-0x1.ec58cd1129caap-59","-0x1.7ab26630bd3cap-9","0x1.a43dc97ae9a00p-8","0x1.d48c105bfbee3p-10","0x1.ae4ed49577b10p-12","-0x1.c3592c4741d1ap-49","0x1.45339a0d6de4ep-48","0x1.045c5c031612ep-50","0x1.77e87dca16425p-53","0x1.5f70eb71f6d10p-20","-0x1.df2bcf682de77p-19","-0x1.ac90b5b8b3d26p-21","-0x1.475979fc4d116p-23","0x1.33be1a1adadf7p-54","-0x1.22a5b16916df4p-53","-0x1.7bdc817d55f83p-56","-0x1.8973bbf86a119p-59","0x1.741136e4a9f5ap-11","-0x1.0690f42dbfc8dp-9","-0x1.b8d1180f0b6efp-12","-0x1.33f3f610b086bp-14","0x1.5874c6b465f50p-53","-0x1.4c765d779b377p-53","0x1.1d35b8ade0aebp-55","0x1.99a44b96f6449p-56","-0x1.77ad77ecd2d9ep-19","0x1.68e7c308fa6b8p-17","0x1.657b35688d328p-19","0x1.3fc95d6362817p-21","-0x1.30b6998329c77p-54","0x1.09d2478ca2296p-52","0x1.e80b8cd83c272p-55","0x1.8f9ca16ae510bp-57","-0x1.5345c13ce894cp-13","0x1.5123046896e7cp-11","0x1.2f4f890fd8f7fp-13","0x1.e2a2a77f48f1ep-16","0x1.9ec38f3d8e14ep-52","-0x1.ff0ed142c9958p-50","-0x1.12701944db560p-51","-0x1.06b5fe113001cp-53","-0x1.f6386d19d26f0p-21","0x1.6f649b5fc4a02p-18","0x1.8f95c5a37b65ep-20","0x1.83d49473c1f97p-22","-0x1.f851565db8b0cp-56","0x1.637028c22fc78p-53","0x1.7f8f1df5039eep-55","0x1.6d5a519efe769p-57","-0x1.62c8e66d186b6p-14","0x1.2f265bcb01b11p-11","0x1.4f600f3d86835p-13","0x1.47994c166b089p-15","0x1.0f4ee5e0d23aap-53","-0x1.955c760639bd3p-51","-0x1.9903ee32853c4p-53","-0x1.7b6b8e3a0651bp-55"]},{"index":30,"time":"0x1.cdd0b287ac979p-2","controls":["0x0.0p+0","0x1.ed87bf92db567p-6","0x1.cbca586343fd1p-7","0x1.98be832e1af69p-9","-0x1.a3d1f8ac63cd1p-6","0x1.a0da81006187fp-12","0x1.5dc64dea4b7fap-14","0x1.e54b688c64effp-18","-0x1.0b2c5f232e409p-16","-0x1.e367e0803af5bp-26","-0x1.8b1685c2a28cep-24","-0x1.56a1619ba394dp-25","0x1.1a8b210abc650p-9","-0x1.836ea7ab907aep-11","0x1.a312a99e4d4d6p-13","0x1.1166a397a9875p-13","0x1.a62aef7e09282p-21","-0x1.0a5a710b5998fp-22","-0x1.4ed1399e2e21bp-25","-0x1.b4dc8d814bc99p-30","-0x1.8f54b0ad76468p-10","0x1.3c25f6d65fbcfp-10","0x1.92dbdf4db961ap-13","0x1.21fccc32aa590p-16","0x1.fae99558ef4b8p-22","-0x1.438abab3d5d09p-23","0x1.2b0d73a27ebeep-25","0x1.31f6b58a52a3dp-26","-0x1.5bb54ff93126dp-8","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.357990e74b23cp-25","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.ee7123535048ap-11","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.14c8b57de905fp-25","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.bccc8fb62ff1ep-13","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.540ccb5a47bc8p-26","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.55495b65a73a6p-15","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.2ab091097c319p-25","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.428e05a1e5e4cp-14","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.1e55c949bd16bp-27","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.4024ae0489f6ap-15","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.65ce02cd8ccf3p-27","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.114889bc73513p-13","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.c0ee226bb8d6ep-28","0x0.0p+0","0x0.0p+0","0x0.0p+0"]},{"index":32,"time":"0x1.fffffffffffffp-2","controls":["0x0.0p+0","0x1.eb9b15c01bcf2p-6","0x1.ccdcd3ffe098cp-7","0x1.9a85ba114f169p-9","-0x1.92e6fc4cef54cp-7","0x1.a15e52d500af4p-14","-0x1.125e258e69701p-16","-0x1.015513de68f86p-16","0x1.9eb94056fe80ap-41","-0x1.967c809436a10p-48","0x1.c0d59a138ed76p-51","0x1.d6a4a4d623edfp-51","-0x1.9ab1ede4216edp-13","0x1.f6f1db3c9363ep-15","0x1.aabd5bfe6b948p-20","-0x1.1038a8304709ep-19","-0x1.9c40d31121062p-48","0x1.9bdef1a19e54ap-51","-0x1.fdd4e4e3f336ap-54","-0x1.7e3bf59a9fc0ep-54","-0x1.7571b74188c0bp-11","0x1.f91ee41915aa6p-12","0x1.83ce346f503ebp-15","-0x1.12e0e58c076bap-19","-0x1.68867517c5835p-45","0x1.e5ef4325d8c88p-46","0x1.6bebc1ee41ba4p-49","-0x1.68b362d2a01c6p-53","-0x1.5591195efa4bfp-8","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.cf3f8edd321a5p-53","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.675b0bb53b919p-13","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.df9b8a3acb101p-47","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.f52f4295e2a04p-18","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.77f273394dd5cp-52","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.a10c8f6f3840cp-17","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.a5aed13a0fe56p-51","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.ebfd0143523c0p-18","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.52e193fdf26bdp-56","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.39d4e9cb06792p-19","0x0.0p+0","0x0.0p+0","0x0.0p+0","-0x1.8adf48b67b212p-52","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.e81362b70c8f9p-21","0x0.0p+0","0x0.0p+0","0x0.0p+0","0x1.6baf874eb4ee1p-54","0x0.0p+0","0x0.0p+0","0x0.0p+0"]},{"index":34,"time":"0x1.1917a6bc29b43p-1","controls":["0x0.0p+0","0x1.e15953d51bfe2p-8","0x1.86b50e46df263p-8","0x1.723522254d824p-10","0x1.c343ea985d5f0p-14","0x1.55e937e3d1717p-22","-0x1.0feccee8ba658p-19","-0x1.23bcb9e602ae7p-22","0x1.8d4e48189650ap-53","-0x1.e8aee18d63e06p-57","-0x1.4174e80393d3cp-58","-0x1.0ff3ed8f235cep-60","-0x1.3f157b31b6727p-7","0x1.07763ed0673eap-8","0x1.60d4471bc0b57p-11","0x1.1a545a3337946p-14","-0x1.38f0eb94d5cf2p-49","0x1.ea6df220ddab9p-51","0x1.4501313085e8dp-53","0x1.3faea3bd579d4p-56","0x1.5ba30c69a6f62p-14","-0x1.53c87d62b2455p-14","-0x1.f74537cda7da4p-17","-0x1.2bfe2c2b43783p-19","0x1.87f41590f0a31p-53","-0x1.b5c0865094f86p-53","-0x1.9b5d5f80fc37cp-55","-0x1.2a84b63b5b43bp-57","-0x1.0df5d7a6bd6fcp-8","0x1.13781b4c4d000p-7","0x1.258575e075510p-9","0x1.06080f007f1ecp-11","-0x1.4c24f033cb7a7p-50","0x1.00ebd63521552p-49","0x1.b563c0716b91cp-52","0x1.4aac06c12ffe4p-54","0x1.e868d56d257bfp-15","-0x1.0a49e74ef34f6p-13","-0x1.ca3201bc678c0p-16","-0x1.5cf1637f9a4c9p-18","0x1.0e5763006ce54p-53","-0x1.29910a9a50260p-52","-0x1.eca05ab73f9e1p-55","-0x1.6d711b229da13p-57","-0x1.60dc97c94b129p-11","0x1.e4ddbc8fec29fp-10","0x1.8f33339836c21p-12","0x1.122bf123ed3e7p-14","-0x1.5d756d8b18c17p-53","0x1.bb398c2d3645bp-52","0x1.4ab98e104cd98p-54","0x1.8cd4d8d980140p-57","0x1.0adb1a4bb5f21p-17","-0x1.81dd132e41707p-16","-0x1.0d9cbb1d9e26ap-18","-0x1.2c9bcc825595ap-21","0x1.868cdf174798fp-53","-0x1.6a644601c1bc3p-51","-0x1.5a12103e0247dp-53","-0x1.2eea358852a97p-55","-0x1.8d44f1543cc83p-14","0x1.55f6336627e43p-12","0x1.0ecda16260516p-14","0x1.5b9ea3e142888p-17","0x1.1d5f4b2ff984fp-55","-0x1.c4d7474f43b2dp-53","-0x1.1819eb5720421p-54","-0x1.28c476b94ec9ap-56","-0x1.9c754cfee47a4p-18","0x1.38247defcd52fp-15","0x1.57be2bccef6eap-17","0x1.4cd1249ac6a93p-19","-0x1.a70c560bfab5ap-55","0x1.3abd534433ca9p-52","0x1.5f99a8e79a02cp-54","0x1.52057fc297f3bp-56","0x1.5084e39a4334fp-14","-0x1.2177d3ab893fcp-11","-0x1.4005b14936437p-13","-0x1.364d65be560b7p-15","0x1.db176ab1e8002p-56","-0x1.a2b1fa36469dep-53","-0x1.c21626837924ap-55","-0x1.aa73020790c41p-57"]},{"index":36,"time":"0x1.31f17078d34c1p-1","controls":["0x0.0p+0","0x1.0701a8f7d198fp-7","0x1.8dfe723f36d96p-8","0x1.76ff1146b39abp-10","0x1.78be858d0e15cp-11","0x1.ca702467ee62bp-16","0x1.66bb5e0fc480ep-18","0x1.63b48c5f8a968p-20","0x1.957368e83121ep-47","-0x1.9082931807614p-52","-0x1.44628aba3e72dp-53","-0x1.2d7546e0d28b4p-55","-0x1.da0cbe8b53677p-8","0x1.8ade8f2e69a61p-9","0x1.b8bac722f1a5fp-12","0x1.4d25affc405eap-19","0x1.495313adffcb0p-51","-0x1.65493d707013cp-52","0x1.1ebbe22738fedp-54","0x1.5186e7e088d6bp-55","-0x1.1afa34494d95cp-13","0x1.14dc44807fcd4p-13","0x1.da5b2967a34f9p-16","0x1.61a5b783631f4p-18","-0x1.dd6f7054be2ffp-52","0x1.893625dba8e9cp-52","0x1.b22ce2b833e38p-54","0x1.be12ae18da30fp-56","-0x1.75d40962d17b5p-9","0x1.9f16b63c7c17dp-8","0x1.d0ef33802196fp-10","0x1.ace1479b8463cp-12","0x1.37f1a63724caep-48","-0x1.ed32552e9e6dfp-48","-0x1.b0e3556dee822p-50","-0x1.50a5496852ba8p-52","-0x1.2c0380ef66bfap-16","0x1.41cd4c55463bdp-15","0x1.124081dddd44ep-17","0x1.a069b95d98896p-20","0x1.296b269e33ffcp-50","-0x1.560ea2afb8051p-49","-0x1.39c0be6dd5aabp-51","-0x1.fdc934fbbfe82p-54","-0x1.fb5b3c64df511p-12","0x1.5a4be97b95f54p-10","0x1.12ead333e3d56p-12","0x1.56db55cb30975p-15","0x1.1a25a7ed3e729p-54","0x1.0b42a30a06791p-54","0x1.727ef5a532c25p-54","0x1.23a1456af954ep-55","-0x1.99a00734d076cp-19","0x1.266181e4ea817p-17","0x1.a01391c95d337p-20","0x1.b49706c328748p-23","0x1.da2bee5e988f5p-53","-0x1.84451b4f76d28p-51","-0x1.432d084a9d8ecp-53","-0x1.eaa2046658466p-56","-0x1.7702eeca4e20ap-15","0x1.2884b646609abp-13","0x1.b80f1dbbccae4p-16","0x1.db936bf1e923dp-19","0x1.775e4233bf441p-53","-0x1.6fe0856229750p-51","-0x1.3ebce696d5843p-53","-0x1.e53dc749d2315p-56","0x1.aa5b6b69d3043p-20","-0x1.5448bc73ebf5cp-17","-0x1.8261833afb306p-19","-0x1.7e15f0f313825p-21","-0x1.5f22804079b65p-53","0x1.f689396ab5a39p-51","0x1.0ad3b6cca22b5p-52","0x1.fc8e5dfdebecfp-55","0x1.3a3d90a182231p-16","-0x1.2fc886294c625p-13","-0x1.66601f9b1e863p-15","-0x1.6c79ba3eccff0p-17","-0x1.11083543892dfp-55","0x1.28834da978e0ap-52","0x1.7a6dfe89afc23p-54","0x1.91d1c82dacf99p-56"]},{"index":38,"time":"0x1.4a5018bb567c0p-1","controls":["0x0.0p+0","0x1.2bbcd27e8f912p-7","0x1.a077a0977ab19p-8","0x1.85b30cebdb9e4p-10","-0x1.5ed0bbe81f0a6p-16","0x1.2c55aa8e82dcep-17","0x1.826135ab49c72p-22","0x1.5a0707e1b7a96p-23","-0x1.76848d7ee5576p-51","0x1.f40618a738c94p-56","0x1.141dfdb17c74ap-56","0x1.115ca5e50a6cap-58","-0x1.fe267750d3aefp-9","0x1.b97d4be269619p-10","0x1.efd66d1c1b871p-14","-0x1.1e8f2ec576115p-14","0x1.b143455351e8fp-48","-0x1.561a90fed6422p-49","-0x1.b4638b2abb127p-52","-0x1.83c393caced6ap-55","-0x1.dbd5f628c0662p-18","0x1.71c8d1f3b0b34p-18","0x1.6e98d9e9cd7aep-20","0x1.4c1bd242ba004p-22","0x1.5ccb5f80a13d7p-53","-0x1.3cb5aced46166p-53","-0x1.05ab41626ed51p-55","-0x1.640a8db9f21d6p-58","-0x1.ce0e8b22a8637p-10","0x1.2a867fa41a85ep-8","0x1.67696ab93f4a2p-10","0x1.5a2b51f50b39ap-12","0x1.1aceaed6cc473p-49","-0x1.aeb3fdc33eff7p-49","-0x1.629f4a30dcb04p-51","-0x1.025c4e26dde68p-53","-0x1.887a7f1caf025p-23","0x1.002dc501f25ffp-21","0x1.ac16f2f1860f5p-23","0x1.2291abf6fe27ap-24","-0x1.66daf147836c0p-60","0x1.33678084036e7p-56","0x1.1fe800aa46996p-58","0x1.7b5efbfc5ea68p-61","-0x1.f36123a4650c3p-12","0x1.6261be41dae9bp-10","0x1.21ae9140180fap-12","0x1.74e65f298880fp-15","0x1.0ffc1b071f981p-51","-0x1.705b5253a67c7p-50","-0x1.2b7957e336c1dp-52","-0x1.9f4cb57162ca2p-55","0x1.e5dcea524db2ep-24","-0x1.02e3186320324p-22","0x1.e20edd44e14e7p-27","0x1.241fe675c748ep-26","-0x1.2889cf6890b44p-54","0x1.1494e5f239433p-52","0x1.0923ffe6bd6bdp-54","0x1.ad215d3b9931cp-57","-0x1.00e184824207ep-13","0x1.07a3b1947aef0p-11","0x1.e7185ceacb1e0p-14","0x1.8ffd842408ce6p-16","0x1.155ae64196fadp-53","-0x1.ff04c94424798p-52","-0x1.9098e78b56276p-54","-0x1.1737093354aabp-56","0x1.68fbdbacdd615p-24","-0x1.b7d892f0129c0p-22","-0x1.8d1037bc0577ep-24","-0x1.511ce373836f7p-26","0x1.1ddc82b679334p-56","-0x1.baec62b2bf76dp-54","-0x1.d87d9835263cdp-56","-0x1.cf35ceb502429p-58","0x1.aaa1b27abeda9p-16","-0x1.8df2a6246b9c3p-13","-0x1.d50e39756c869p-15","-0x1.e5e561a4f2348p-17","-0x1.c7df0ab80c218p-55","0x1.a784ccfb7baa2p-52","0x1.f0cb8e2094ebep-54","0x1.fa4a959153b44p-56"]},{"index":40,"time":"0x1.61f78a9abaa58p-1","controls":["0x0.0p+0","0x1.5cc06b8eedc9bp-7","0x1.bc893a9d914b7p-8","0x1.9cdc967ae3c77p-10","0x0.0p+0","0x1.0d27761df8c5bp-17","0x1.090c04cc951b1p-21","0x1.16a59c2826c0cp-22","0x0.0p+0","0x1.7e1b67f41fd82p-59","0x1.cf234f8b1c6a0p-64","0x1.d57768dd85500p-66","0x0.0p+0","0x1.5aed600526672p-14","-0x1.c29d8ac33d2aep-13","-0x1.2539f4d5dad3bp-13","0x0.0p+0","0x1.c5a1ed6aad020p-59","0x1.ea2b7a564dfcap-59","0x1.9774e49f2de79p-60","0x0.0p+0","-0x1.bb273e5f9fe25p-21","0x1.40bb7c8f247b0p-25","0x1.a067285930253p-25","0x0.0p+0","-0x1.c8dadc3f00e60p-60","-0x1.8522febfc732ap-61","0x1.62e6cf79baaeep-63","0x0.0p+0","0x1.bd4fedbb8f072p-10","0x1.8a184c4cbccefp-11","0x1.c13d5d6f18d3ap-13","0x0.0p+0","-0x1.e999bced278fbp-58","-0x1.d7c7b86bad5aep-59","-0x1.0d18b8888374fp-61","0x0.0p+0","0x1.a9dbd12df268bp-23","0x1.884d9132e2c8dp-24","0x1.369f7ae7382cap-25","0x0.0p+0","0x1.39cb8bfc63880p-60","-0x1.2ea6d1db19d9ap-60","-0x1.2dbebfebf339dp-60","0x0.0p+0","0x1.34dcbf428dc66p-16","-0x1.4bdcf974305f8p-17","-0x1.49d6b45f8f03bp-17","0x0.0p+0","-0x1.8453bd76ed4bap-62","-0x1.b913e5d4570e8p-61","-0x1.04fa94332ba16p-62","0x0.0p+0","0x1.bbd220d9c3d50p-24","0x1.fc07054613ab8p-25","0x1.5592638d29225p-26","0x0.0p+0","-0x1.51759ecc80f9cp-63","0x1.df1a27e235299p-60","-0x1.7fa37220da097p-61","0x0.0p+0","0x1.a2b52d887d1f5p-17","0x1.477deb8db8528p-17","0x1.f14c0cd11dc37p-19","0x0.0p+0","-0x1.7b5c1ed1d2267p-62","-0x1.dcd6b70e2d7aap-62","-0x1.60dc2bcac3ffbp-61","0x0.0p+0","-0x1.1a17401e506efp-29","-0x1.c6155a273217cp-29","-0x1.e101da9b7a6f4p-30","0x0.0p+0","-0x1.9374a8ebd7a42p-58","-0x1.a4bb53465f616p-60","-0x1.64543469763c0p-62","0x0.0p+0","0x1.699645466a043p-20","0x1.a61df577de456p-22","-0x1.eed29e30487d0p-26","0x0.0p+0","-0x1.ef69668713380p-64","0x1.e01a5d179ad28p-60","0x1.541ccc1895866p-61"]}]}
+          CAPDATA
+          cat > directed_rim.py <<'RIM'
+          """Directed turning of every physical corrected polar boundary, for the whole balancing bracket."""
+          import os,json
           from pathlib import Path
-          import numpy as np
-          from flint import arb,ctx
-          from scipy.ndimage import label
-          import fixed_local as S
-          import three as V
-
-          ctx.prec=256
-          def af(x):
-              x=F(x)
-              return arb(x.numerator)/x.denominator
-          def box(a,b):
-              return af(a).union(af(b))
-          def d(v,w): return sum(a*b for a,b in zip(v,w))
-          def cross(v,w):return [v[1]*w[2]-v[2]*w[1],v[2]*w[0]-v[0]*w[2],v[0]*w[1]-v[1]*w[0]]
-          def bfloat(x):return F.from_float(float(x))
-          R=bfloat(S.geom.R)
-          knots=tuple(map(bfloat,S.yk))
-          zero=F(0)
-          def base(i,h,m):
-              p=S.V0[0,0,:, :,m,h]
-              a,b,c=map(bfloat,p[i])
-              j,k,l=map(bfloat,p[i+1])
-              H=knots[i+1]-knots[i]
-              b*=H;c*=H*H/2
-              j=j-a-b-c;k=k*H-b-2*c;l=l*H*H/2-c
-              return [a,b,c,10*j-4*k+l,-15*j+7*k-2*l,6*j-3*k+l]
-          def table():
-              out={}
-              for h,sl in enumerate(S.sep(S.L0)):
-                  modes=list(S.modes(S.L0,h))
-                  for m,word in zip(modes,np.split(S.zinit[sl],len(modes))):
-                      M=S.L0[m][S.d+1:]
-                      coeff=[sum(bfloat(a)*bfloat(b) for a,b in zip(row,word)) for row in M]
-                      g=[zero]*(m+2*(len(coeff)-1)+1)
-                      for j,a in enumerate(coeff):
-                          for k in range(j+1):
-                              c=a*math.comb(j,k)*math.comb(j+m,j-k)
-                              for l in range(j-k+1):
-                                  g[m+2*(k+l)]+=c*math.comb(j-k,l)*(-1)**(j-k-l)
-                      out[h,m]=g
-              return out
-          global_poly=table()
-          def polynomial(p,x):
-              a=arb(0)
-              for c in reversed(p):a=a*x+c
-              return a
-          def shift(p,c):
-              q=[arb(0)]*len(p)
-              for k,a in enumerate(p):
-                  pw=arb(a)
-                  for j in range(k,-1,-1):
-                      q[j]+=pw*math.comb(k,j)
-                      pw*=c
-              return q
-          def times(p,d,scale=1):
-              return [p[k]*math.prod(range(k+1-d,k+1))*scale for k in range(d,len(p))]
-          def divide_r(p,d,mult):
-              assert all(mult(k)*v==0 for k,v in enumerate(p[:d]))
-              return [mult(k)*p[k] for k in range(d,len(p))]
-          @lru_cache(None)
-          def polys(i,h,m):
-              H=knots[i+1]-knots[i];L=knots[i]
-              correction=global_poly.get((h,m),[])
-              # At the pole use the exact pole identities before division by radius.
-              # Elsewhere make ONE expansion of the actual combined position about the
-              # native midpoint. The interval argument for all subsequent refinements
-              # stays in [-1/2,1/2] of that small native strip.
-              g=[af(t) for t in correction]
-              if i==0:
-                  raw=base(i,h,m);q=[af(v) for v in raw]+[arb(0)]*max(len(g)-len(raw),0)
-                  for k,v in enumerate(g):q[k]+=v*af(H/R)**k
-                  inv=af(1/H);inv2=inv*inv
-                  rows=[
-                    times(q,1,inv),
-                    [v*inv for v in divide_r(q,1,lambda k:int(m!=0))],
-                    times(q,2,inv2),
-                    [v*inv2 for v in divide_r(q,2,lambda k:(k-1) if m else 0)],
-                    [v*inv2 for v in divide_r(q,2,lambda k:k-m*m)]]
-                  return [[*shift(p,af(F(1,2)))] for p in rows]
-              q=shift([af(t) for t in base(i,h,m)],af(F(1,2)))
-              gp=shift(g,af((L+H/2)/R));s=af(H/R)
-              q.extend([arb(0)]*max(0,len(gp)-len(q)))
-              for j,v in enumerate(gp):q[j]+=v*s**j
-              return [q,times(q,1,af(1/H)),times(q,2,af(1/(H*H)))]
-          @lru_cache(None)
-          def radial(i,zl,zu):
-              H=knots[i+1]-knots[i]
-              z=box(zl-F(1,2),zu-F(1,2));r=box(knots[i]+zl*H,knots[i]+zu*H)
-              out=[]
-              for h in range(3):
-                  for m in range(0 if h==2 else 1,26,2):
-                      ps=[polynomial(p,z) for p in polys(i,h,m)]
-                      if i==0:rows=ps
-                      else:
-                          p,ds,du=ps;q=p/r
-                          rows=[ds,q,du,(ds-q)/r,(ds-m*m*q)/r]
-                      out.append((h,m,rows))
-              return out
-          @lru_cache(None)
-          def angular(ql,qu):
-              q=box(ql,qu)*arb.pi()
-              return [[(q*m).cos(),(q*m).sin()] for m in range(26)]
-          def proofbox(i,zl,zu,ql,qu):
-              trig=angular(ql,qu);J=[[arb(0) for h in range(3)] for k in range(5)]
-              for h,m,rows in radial(i,zl,zu):
-                  c,s=trig[m];f,g=(s,m*c) if h==1 else (c,-m*s)
-                  for v,w,row in zip(rows,(f,g,f,g,f),J):row[h]+=v*w
-              n=cross(J[0],J[1]);det=d(n,n)
-              u,v,w=[d(n,t) for t in J[2:]]
-              return (u*w-v*v)/(det*det) if det>0 else arb(0).union(arb(0,100000))
-          def scan():
-              yy=np.linspace(0,1,385);q=np.linspace(0,np.pi/2,257)
-              L,curve,_,_=V.geometry()
-              parts=[]
-              for a in range(0,len(yy),16):
-                  y=yy[a:a+16]
-                  O=S.operators((np.array([0.]),y,q),L,59,32)
-                  B=(O.baseline(0)+O.real(curve(0)))[1:]
-                  A=np.cross(B[:,:,1],B[:,:,2])
-                  T=[np.sum(A*B[:,:,j],axis=-1) for j in (3,4,5)]
-                  parts.append((T[0]*T[2]-T[1]*T[1])/np.sum(A*A,axis=-1)**2)
-              K=np.concatenate(parts);ii,jj=np.unravel_index(K.argmin(),K.shape)
-              pos=np.unravel_index(K.argmax(),K.shape)
-              negative=(K<0);lab,n=label(negative);comps=[]
-              for k in range(1,n+1):
-                  i,j=np.where(lab==k);jj0=int(np.argmin(K[i,j]))
-                  comps.append(dict(pixels=len(i),yn=[float(yy[i.min()]),float(yy[i.max()])],
-                      q_over_pi=[float(j.min()/512),float(j.max()/512)],minimum=[int(i[jj0]),int(j[jj0]),float(K[i[jj0],j[jj0]])]))
-              negative_rows=np.where(negative.any(axis=1))[0];first=int(negative_rows[0]) if len(negative_rows) else 384
-              info=dict(minimum=[int(ii),int(jj),float(K[ii,jj])],maximum=[int(pos[0]),int(pos[1]),float(K[pos])],
-                  elliptic_rim_quantiles=np.quantile(K[-1],[0,.1,.5,.9,1]).tolist(),components=comps,
-                  radius_angular_extrema=[[float(yy[k]),float(K[k].min()),float(K[k].max())] for k in range(0,385,12)])
-              print('CAP_SIGN_MAP',json.dumps(info),flush=True)
-              np.savez_compressed('polar-sign-grid.npz',y=yy,q=q,K=K)
-              return info,first
-          def certify():
-              info,first=scan()
-              samples=[(info['minimum'][0],info['minimum'][1]),(info['maximum'][0],info['maximum'][1]),(0,0),(384,0),(384,256)]
-              for c in info['components']:samples.append(tuple(c['minimum'][:2]))
-              signs=[]
-              for k,j in dict.fromkeys(samples):
-                  r=R*F(k,384);i=min(len(knots)-2,max(i for i in range(len(knots)) if knots[i]<=r))
-                  z=(r-knots[i])/(knots[i+1]-knots[i])
-                  val=proofbox(i,z,z,F(j,512),F(j,512))
-                  assert val.rel_accuracy_bits()>60
-                  signs.append(dict(y=str(F(k,384)),q_pi=str(F(j,512)),K=str(val)))
-              print('CAP_SIGN_EXACT_MARKS',json.dumps(signs),flush=True)
-              # Target the largest sixteenth strictly below the first sampled saddle
-              # with a spare sixteenth, then certify the entire central closed disk.
-              ymax=F(max(0,first//24-1),16)
-              leaves=0;unresolved=[];glo=math.inf;ghi=-math.inf
-              def check(i,zl,zu,al,au,depth):
-                  nonlocal leaves,glo,ghi
-                  k=proofbox(i,zl,zu,al,au)
-                  if k>0:
-                      leaves+=1;glo=min(glo,float(k.lower()));ghi=max(ghi,float(k.upper()));return
-                  if depth==8:
-                      unresolved.append((i,str(zl),str(zu),str(al),str(au)));return
-                  if depth%2==0:
-                      mid=(al+au)/2;check(i,zl,zu,al,mid,depth+1);check(i,zl,zu,mid,au,depth+1)
+          from fractions import Fraction
+          import directed_interior_ring as b
+          from directed_interior_ring import A,g,one,zero,sq,dot,minus,times
+          def exact(value):
+              z=Fraction.from_float(float.fromhex(value))
+              return A(z.numerator)/A(z.denominator)
+          def blend(u):
+              if u==0:return zero
+              if u==1:return one
+              return one/(one+(one/u-one/(one-u)).exp())
+          def main():
+              cand=json.loads(Path('barrier-candidate.json').read_text())
+              labels=[(m,p,j) for m in range(cand['modes']+1) for p in range(2 if m else 1)
+                      for j in range(-1,cand['degree'])]
+              rows={}
+              for r in cand['rows']:
+                  rows[r['index']]=(exact(r['time']),[exact(v) for tag,v in zip(labels,r['controls']) if tag[-1]==-1])
+              st=(one,zero,zero);dx=one/640
+              for i in range(2048):st,_=g.march(*st,i*dx,dx)
+              data=b.field_at(st,A(16)/5);part=int(os.environ['SECTION']);j=24+2*part
+              t0,C0=rows[j];t1,C1=rows[j+2];delta=[v-u for u,v in zip(C0,C1)]
+              minima=[A(10)]*3;total=0;deep=0
+              def check(qa,qb,ua,ub,dp):
+                  nonlocal total,deep,minima
+                  q=g.hull(qa,qb);u=g.hull(ua,ub);t=t0+u*(t1-t0);s=g.hull(blend(ua),blend(ub))
+                  h=b.harmonics(q);U,M=b.point(data,h,1,0);V,W=b.point(data,h,0,1);VV,WW=b.point(data,h,0,2)
+                  v=b.length(V);T=times(one/v,V);D=b.normal(minus(U,times(dot(U,T),T)));vq=dot(T,VV)
+                  kg=dot(VV,D)/sq(v);den=(one-A(6)/25*t*(one-t)).sqrt()
+                  q1=(V[2]+t*(W[2]-V[2]))/den;q2=(VV[2]+t*(WW[2]-VV[2]))/den
+                  k=1
+                  for m in range(1,cand['modes']+1):
+                      co=(m*q).cos();si=(m*q).sin()
+                      ca=C0[k]+s*delta[k];cb=C0[k+1]+s*delta[k+1]
+                      q1+=m*(-ca*si+cb*co);q2-=m*m*(ca*co+cb*si);k+=2
+                  zs=q1/v;zss=(q2-vq*zs)/sq(v)
+                  gap=one-sq(zs);vals=(kg,gap,kg*gap-abs(zss))
+                  if all(x>0 for x in vals):
+                      minima=[min(a,g.lo(z)) for a,z in zip(minima,vals)];deep=max(deep,dp);total+=1;return
+                  if dp>=14:raise ValueError(('continuous rim box',part,str(qa),str(qb),str(ua),str(ub),list(map(str,vals))))
+                  if dp%3!=2:
+                      pm=(qa+qb)/2;check(qa,pm,ua,ub,dp+1);check(pm,qb,ua,ub,dp+1)
                   else:
-                      mid=(zl+zu)/2;check(i,zl,mid,al,au,depth+1);check(i,mid,zu,al,au,depth+1)
-              for i in range(len(knots)-1):
-                  if knots[i]>=ymax*R:break
-                  zu=min(F(1),(ymax*R-knots[i])/(knots[i+1]-knots[i]))
-                  for j in range(32):check(i,F(0),zu,F(j,64),F(j+1,64),0)
-                  if i%20==0: print('CAP_SIGN_CONTINUOUS_STRIP',i,leaves,len(unresolved),flush=True)
-                  radial.cache_clear()
-              central=dict(radius=str(ymax),proved_leaves=leaves,unresolved=len(unresolved),unresolved_examples=unresolved[:6],lower=glo,upper=ghi)
-              print('CAP_SIGN_CONTINUOUS_DISK',json.dumps(central),flush=True)
-              Path('polar-sign.json').write_text(json.dumps(dict(sampled=info,marks=signs,central=central)))
-          if __name__=='__main__':certify()
-          CAPSIGN
-          python -m py_compile capsign.py
-          pip --disable-pip-version-check --quiet install numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
-          python -u capsign.py
+                      pm=(ua+ub)/2;check(qa,qb,ua,pm,dp+1);check(qa,qb,pm,ub,dp+1)
+              N=256;D=8
+              for k in range(N):
+                  for h in range(D):
+                      check(2*A.pi()*k/N,2*A.pi()*(k+1)/N,A(h)/D,A(h+1)/D,0)
+              report={'interval':[j,j+2],'angular_period':'full','boxes':total,'extra_depth':deep,
+                      'lower_bounds':list(map(str,minima))}
+              print('DIRECTED_MOVING_CAP_RIM',json.dumps(report),flush=True)
+              Path('directed-rim.json').write_text(json.dumps(report))
+          if __name__=='__main__':main()
+          RIM
+          cat > strict_flux.py <<'CONTROL'
+          """Enclose the full physical waist tensors for an infinite-dimensional box of centrally symmetric spatial controls."""
+          import json,os
+          from pathlib import Path
+          from directed_rim import A,g,b,one,zero,sq,dot,exact
+
+          def main(selected=False):
+              idx=int(os.environ['SECTION'])
+              rec=next(r for r in json.loads(Path('physical-waist-repair.json').read_text()) if r.get('nq')==768)
+              if selected:rec=json.loads(Path('selected-spatial.json').read_text())
+              values=list(map(exact,rec['waist']));a=values[:8];height=values[8:] or [zero]*8
+              scale=list(map(exact,rec['normalizers']))
+              t=exact(next(r for r in json.loads(Path('flux-coefficients.json').read_text()) if r['index']==idx)['time'])
+              data=b.field_at((one,zero,zero),zero)
+              def jets(q):
+                  hr=b.harmonics(q);V=b.point(data,hr,0,1);Q=b.point(data,hr,0,2);J=b.point(data,hr,0,3)
+                  h=[];dh=[]
+                  for v,u,j in zip(V,Q,J):
+                      h2=sq(v[0])+sq(v[1]);r=(v[0]*u[1]-v[1]*u[0])/h2
+                      rq=(v[0]*j[1]-v[1]*j[0]-2*r*(v[0]*u[0]+v[1]*u[1]))/h2
+                      h.append(r);dh.append(rq)
+                  bv=bq=zero
+                  for j in range(4):
+                      k=2*(j+1);cs=(k*q).cos();sn=(k*q).sin()
+                      aa=a[2*j]/scale[2*j];bb=a[2*j+1]/scale[2*j+1]
+                      bv+=aa*cs+bb*sn;bq+=k*(-aa*sn+bb*cs)
+                  return V[0],Q[0],J[0],h,dh,bv,bq
+              total=16384;dq=2*A.pi()/total
+              S2=S3=DB=DDB=zero
+              for j in range(total):
+                  _,_,_,h,_,bv,_=jets(g.hull(j*dq,(j+1)*dq))
+                  delta=h[1]-h[0];dd=sq(delta);S2+=dd;S3+=dd*delta;DB+=delta*bv;DDB+=dd*bv
+              beta=DB/S2;alpha=(DDB-beta*S3)/S2
+              budgets=[(zero,zero),(A(1)/400,A(1)/400),(A(1)/100,A(1)/100),(A(1)/40,A(1)/40),(A(1)/20,A(1)/20)]
+              summary=[[A(10),A(10),zero,zero,zero,zero,0] for _ in budgets]
+              n=16384;dq=2*A.pi()/n
+              for j in range(n):
+                  q=g.hull(j*dq,(j+1)*dq)
+                  V,Q,J,h,dh,bv,bq=jets(q)
+                  v=b.length(V);v1=dot(V,Q)/v;v2=(dot(Q,Q)+dot(V,J)-sq(v1))/v
+                  kg,kg1,_,_,K=b.circle(data,q)[4:]
+                  delta=h[1]-h[0];d1=dh[1]-dh[0];blend=t+bv-alpha-beta*delta
+                  r0=h[0]+blend*delta;rq0=dh[0]+blend*d1+(bq-beta*d1)*delta
+                  U=b.point(data,b.harmonics(q),1,0)[0]
+                  aa=dot(U,V)/v;bb=b.length(b.cross(U,V))/v
+                  wh=wq=wqq=zero
+                  for k in range(1,8,2):
+                      co=(k*q).cos();si=(k*q).sin();ca=height[k-1];cb=height[k]
+                      wave=ca*co+cb*si
+                      wh+=wave/(k*k);wq+=(-ca*si+cb*co)/k;wqq-=wave
+                  for i,(rw,rh) in enumerate(budgets):
+                      z=summary[i]
+                      if z[-1]:continue
+                      ew=g.hull(-rw,rw);eh=g.hull(-rh,rh)
+                      s=(V[2]+wh+ew)/v;s1=(Q[2]+wq+ew-s*v1)/v;s2=(J[2]+wqq+ew-s*v2-2*s1*v1)/v
+                      if not one-sq(s)>0:z[-1]=j+1;continue
+                      c=(one-sq(s)).sqrt();c1=-s*s1/c;rate=r0+eh;rateq=rq0+eh
+                      p=c*rate/v;l=s1/(c*v);k2=sq(p)+sq(l);gap=k2-sq(kg)
+                      if not gap>0:z[-1]=j+1;continue
+                      kn=-gap.sqrt();sinp=(p*kg+l*kn)/k2;cosp=(l*kg-p*kn)/k2
+                      ps=(c1*rate+c*rateq-p*v1)/sq(v);ls=(s2/c-s1*c1/sq(c)-l*v1)/sq(v)
+                      tau=s*rate/v+(kg1/v-ps*sinp-ls*cosp)/kn
+                      ell=(K+sq(tau))/kn
+                      radius2=g.absolute((kn-ell)/2)**2+g.absolute(tau)**2
+                      cur=g.absolute((kn+ell)/2)+g.hi(radius2).sqrt()
+                      if not cur.is_finite():raise ArithmeticError(('waist metric or curvature',idx,j,i,*map(str,[kn,ell,tau,p,l,k2,kg1,K,bb,radius2])))
+                      mixed=v*(aa*kn+bb*tau)
+                      z[0]=min(z[0],g.lo(gap));z[1]=min(z[1],g.lo(v*c));z[2]=max(z[2],g.hi(cur))
+                      z[3]=max(z[3],g.hi(abs(tau)));z[4]=max(z[4],g.hi(abs(mixed)));z[5]=max(z[5],g.lo(abs(mixed)))
+              out=[dict(index=idx,selected=selected,radius_vertical=str(rw),radius_heading=str(rh),min_kn_square=str(z[0]),
+                        min_horizontal_speed=str(z[1]),max_principal=str(z[2]),max_torsion=str(z[3]),max_mixed=str(z[4]),
+                        attained_mixed_lower=str(z[5]),first_undecided=z[-1],cells=n) for (rw,rh),z in zip(budgets,summary)]
+              Path('physical-spatial-waist-box-'+str(int(selected))+'.json').write_text(json.dumps(out));print('DIRECTED_SPATIAL_WAIST_BOX',json.dumps(out),flush=True)
+          if __name__=='__main__':
+              main(False)
+              main(True)
+          CONTROL
+          python -m py_compile directed_rim.py strict_flux.py
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3
+      - name: Restore the accepted central spatial candidate
+        run: |
+          if [ "$SECTION" = 30 ]; then
+            id=16588457037
+            hash=53f8ae79e6bd2a7bf3cbbb049eefc793824dd586ee422edd9e2b5d486ec5863a
+          else
+            id=16588898091
+            hash=39a3fb9f0686fe0ec2793ec7545ae7d4f3c21bd68d24f7bd2d9d586d3b0fdb3a
+          fi
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip > selected-spatial.zip
+          echo "$hash  selected-spatial.zip" | sha256sum -c -
+          unzip -p selected-spatial.zip joint-waist-cap.json > selected-spatial.json
+      - name: Restore both signed comparison and test field arrays
+        run: |
+          set -euo pipefail
+          if [ "$SECTION" = 30 ]; then id=16584839414; digest=17b6045b4f88af25dad65c9a2ba9bfe65e54581e269680484f031829f6fb443d; else id=16585336481; digest=e4e2a6e3b985d60bad0548059df7ff4d6524bac4ff78ddee7b585ad3577f1ae0; fi
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip > controls.zip
+          echo "$digest  controls.zip" | sha256sum -c -
+          unzip -p controls.zip physical-waist-repair.json > physical-waist-repair.json
+          gh api /repos/$GITHUB_REPOSITORY/actions/artifacts/16577930847/zip > comparison.zip
+          echo '08d069af1b7b60e080d10849f6e8f485e3c7a71b5b5cc70f19b8971bd4ad7dbc  comparison.zip' | sha256sum -c -
+          unzip -p comparison.zip flux-coefficients.json > flux-coefficients.json
+      - name: Directed full-circle integration on the actual metric
+        run: |
+          python - <<'PY'
+          import subprocess
+          p=subprocess.Popen(['python','-u','strict_flux.py'])
+          while True:
+              try: rc=p.wait(timeout=3000);break
+              except subprocess.TimeoutExpired: subprocess.run(['python','read_rules.py'],check=True)
+          raise SystemExit(rc)
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fixed-cap-Gaussian-sign
-          path: |
-            ${{ runner.temp }}/data/polar-sign*
+          name: exact-heading-controlled-waist-${{ matrix.part }}
+          path: physical-spatial-waist-box-*.json
           retention-days: 30
