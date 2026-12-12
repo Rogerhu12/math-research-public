@@ -55,3 +55,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.879.** [Linear-degree extractions on both inert Coleman rows](results/R57-879.md). 两行的第二、三项同时由 p² 量级降到固定函数的 2p、3p 附近，原 Ш[p] 非零强制四项全消。四次约束的末项也降至 4p−1 次，须扣除一个固定留数。
 
 - **R57.880.** [Exponential denominators and a single hypergeometric sum at the moving prime](results/R57-880.md). 两个原曲线各有固定有理序列，首 N 项公分母至多 exp(O(N))，每个充分大的下标均非零。惰性 p=4n+3 时第 n 项在 p 上整，其分子不被 p 整除即证原 Ш[p]=0。
+
+- **R57.881.** [One extra order in both splitting types, the quintic restriction and an automatic zero](results/R57-881.md). 对所有大 p，第一行在 X(X+π)(π,X)^(s−1) 中。原主部无限强制五次项成比例 1、15、50、60、24。R880 序列的移动素数整除恒成立，不能用它的普通非零推出 G1。
