@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 21e2c898e66734bc761dc448c5bf5a8a72c9d9de
+Latest README comparison: 76f27b0f514e6b2442d74692eb8fca0e01de1384
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/ea6803585e468f7f732b01c1905698d4fe8495be/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30795, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric. The first three measured errors are .737379353, .005937812, .002607810 ppm. The direct R2146 fourth interpolation regressed. [R2167](results/R2167-continuous-selection-restores-the-fourth-fixed-metric-refinement-on-a-separate-grid.md) reaches .001681571 ppm on an independent grid. R2171 and R2257 certify the whole fourth-level convex family at .869 ppm and reach .3308. R2265 measured .001560152 ppm at 519 times. R2178 shows that four clocks are insufficient for a new initial design. Use the full eight-block R2162 matrix when solving all sections. R2238 realizes interacting characteristic waves. R2250 absorbs signed strain on a transverse saddle annulus, with a rigid translation on each side. Test the true annuli and solve the remaining upper and lower regions on their full domains. The immediate goal is whole-interval refinement to around 1e-11 with the reference held fixed. Keep new initial designs separate. The independent R2080 exact repaired cap still requires a full shoulder and global checks. [Global gaps](GAPS-Astra-larger-6b811939-20261207.md).
 
@@ -45,3 +45,5 @@ Latest README comparison: 21e2c898e66734bc761dc448c5bf5a8a72c9d9de
 [R2188](results/R2188-four-physical-refinements-of-the-two-remaining-gram-entries-on-the-fixed-angular-isometric-shoulders.md) 三时刻角度量精确的实物肩上四次加密均有改进，早段两钟至 2.425832、2.296895 ppb，半时仍为 30.417341 ppb。
 
 [R2347](results/R2347-the-complete-one-clock-cone-of-arbitrarily-many-common-waves.md) 理想共相位波在一时刻的闭锥只需按四次式的奇重实根计数，给出精确谱距。
+
+[R2393](results/R2393-the-complete-physical-initial-sphere-has-no-flat-point.md) 全初面至少一个主曲率绝对值大于 .00298043，肩部大于 .13444826，覆盖两极和所有缝。

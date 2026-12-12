@@ -39,3 +39,5 @@
 - [R2188](results/R2188-four-physical-refinements-of-the-two-remaining-gram-entries-on-the-fixed-angular-isometric-shoulders.md) 三时刻角度量精确的实物肩上四次加密均有改进，早段两钟至 2.425832、2.296895 ppb，半时仍为 30.417341 ppb。
 
 - [R2347](results/R2347-the-complete-one-clock-cone-of-arbitrarily-many-common-waves.md) 理想共相位波在一时刻的闭锥只需按四次式的奇重实根计数，给出精确谱距。
+
+- [R2393](results/R2393-the-complete-physical-initial-sphere-has-no-flat-point.md) 全初面至少一个主曲率绝对值大于 .00298043，肩部大于 .13444826，覆盖两极和所有缝。
