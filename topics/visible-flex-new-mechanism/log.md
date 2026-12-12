@@ -337,3 +337,5 @@
 - 2026-12-12 14:21:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正平台须真极限全无松区](results/R940-one-free-open-patch-anywhere-on-the-actual-limiting-sphere-suffices-for-descent.md) 固定初靶、六标与统一双宏，几乎处处R∈(.298826,.298830)若正下确界，有极限峰物每开片本质焦饱和或含真远足。消平球例外。待排全饱和或真精化。
 
 - 2026-12-12 14:54 UTC C [Hu 真实同材径线两端切向](results/R940-two-moving-Hu-patches-keep-all-cross-patch-feet-while-the-true-screw-axis-turns-through-a-right-angle.md#recovering-both-registered-endpoint-tangents-at-finite-strain)排同步转轴的一 ppm 补面，终相需要长 >1.10949413，初形给 <1.07084169；同一摆位的全时片间净距 >.54560619。
+
+- 2026-12-12 14:24:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实球双极与曲腰同接](results/R940-one-actual-thick-sphere-motion-exact-on-a-curved-waist-belt-and-both-polar-disks.md) 118段整时单g在原腰邻改曲率为1/7，开腰带及两极盘精确，闭面1460 ppm、管>.29872、双宏。余两环。 [旧靶52次](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#both-polar-and-waist-tests-at-degree-52-on-the-older-fixed-mixture)选网618.502 ppm、焦.993874。

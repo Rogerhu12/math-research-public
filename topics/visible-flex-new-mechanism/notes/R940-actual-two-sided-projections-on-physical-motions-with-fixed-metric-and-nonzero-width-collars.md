@@ -235,3 +235,17 @@ The new initial radius on that set is 1.4930162534, the physical intercept diffe
 The new initial radius on that set is 1.4932138535, the physical intercept difference is 0.89648556132 and the focal test uses radius 0.2988. A new spatial enclosure is needed to compare actual suprema. No whole-time conclusion is inferred.
 
 [Signed solve and re-evaluation](https://github.com/Rogerhu12/math-research-public/blob/d88367f4327c20419b80f250f57f275729ad25db/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/d88367f4327c20419b80f250f57f275729ad25db/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48976809621, archive 16620128550 SHA-256 132c44cc279ee8ffecd83669fb6b069736f2e7ea57d98bac9105504a8fed0d5d. Output local-0.npz SHA-256 9fc656368ca501aac102a496956fbac899ac980b30d701db7304a7bba2089a77.
+
+## Both polar and waist tests at degree 52 on the older fixed mixture
+
+**Numerical evidence.** Starting at the [degree-44 output](./R940-getting-an-entire-closed-motion-in-one-conformal-class-from-the-five-control-disk-data.md#keeping-the-same-mixture-through-degree-44-with-a-separate-polar-angle-and-time-test-on-the-waist), leave the .31 mixture of the original nineteen controls and the waist data unchanged. This is the reference of the 118-interval construction, distinct from the newer mixture used for the 610 ppm estimate. Include a second dedicated polar sampling term in the spatial and temporal adjoint in addition to the separate waist grid. Compare the two updates on the same new grid including 231 angular subdivisions and 14 sites per evaluation span. The first update worsens the metric peak despite improving the polar focal maximum.
+
+| Time degree | Modes per coordinate | Metric peak ppm | Focal ratio | Initial radius |
+|---:|---:|---:|---:|---:|
+|44 input|26|630.990748|.99376928|1.49335576|
+|44 revised|26|632.722670|.99292601|1.49340001|
+|52|29|618.501940|.99387394|1.49340209|
+
+The final extra waist and polar terms give sampled peaks of 520.351 and 464.159 ppm respectively. The larger full-grid peak has migrated to the initial time and radial coordinate .04662511, with polar-angle coordinate .18359957. The initial intercept difference remains .897072724489. The slight increase of the focal maximum remains below one on this grid at radius .298772. This still needs the exact dependent jet reconstruction for rigorous use; the improvement is much smaller than that obtained from the fixed new nineteen-control mixture with a local time-dependent spline.
+
+[Polar and waist solve](https://github.com/Rogerhu12/math-research-public/blob/18453b3c16d9e54e2869ec1217272e71ba3cc133/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/18453b3c16d9e54e2869ec1217272e71ba3cc133/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48962231976, archive 16621615366 SHA-256 a2d22ad03682c1832471c5fdb84df0ea4a3a7b063a19be88b87a27c89dfb595b. The two output SHA-256 values for degree-0.npz and degree-1.npz are 9365de91b97589d5c89f3f5ff407bf53baa6246bf22ed806b3776b5a1df40c4c and ee1f4ded3a8740811d028938dedab749c02bdc2dcbb94c9dfe9ab1598fa13373.
