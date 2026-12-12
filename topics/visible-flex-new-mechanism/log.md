@@ -303,3 +303,5 @@
 - 2026-12-12 13:16:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 较早的初弦腰钟和闭球结果与日志分卷，缩合热重标及两极控制入口。续真中点间隙检查及十八次同靶。
 
 - 2026-12-12 13:17:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十八次实隙中点](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#real-midpoint-corrections-on-the-degree-eighteen-motion) 中点全≤305.798 ppm焦<.993557，隙内1161.19 ppm焦1.05711。转共步。 使用 arclength-oval-direct-physical-positions.yml 接通真实中心与双输入。
+
+- 2026-12-12 13:21:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [线性约束重建整族](results/R940-a-linear-number-of-constraints-for-a-thick-material-motion-at-quadratic-strain-accuracy.md) 每姿O(h⁻²)点和约束，局部三次及√h远网保O(h²)谱、R−O(h)管。严格余C²精确族直接过。待实同靶链。

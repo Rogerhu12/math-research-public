@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：806032147a98e1fd455cabf502c9506366f53740。
+最近已读公开根与本题 README 的提交：a63c253dc2770ae0684a85c0bf35befbed9916e4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [十八次实隙中点](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#real-midpoint-corrections-on-the-degree-eighteen-motion) 中点全≤305.798 ppm焦<.993557，隙内1161.19 ppm焦1.05711。转共步。
 
-[保原像与轴标的真连隙](results/R940-real-time-linking-with-the-original-knot-images-and-only-quadratic-loss-in-both-reach-and-strain.md) 同g误E且对应位差d≤E²，管≥R−d/2、全时误≤E+O(E²)，各原像及有限轴标不变，可全定中面。待有效常数与同g细链。
+[线性约束重建整族](results/R940-a-linear-number-of-constraints-for-a-thick-material-motion-at-quadratic-strain-accuracy.md) 每姿O(h⁻²)点和约束，局部三次及√h远网保O(h²)谱、R−O(h)管。严格余C²精确族直接过。待实同靶链。
 
 [纯三维点距重建真实运动](results/R940-constructing-a-thick-C2-motion-from-finite-three-dimensional-distance-inequalities-with-no-derivative-data.md) 固定C¹,¹度量和R，仅h⁶网两两弦距窗，直接得全时谱O(h²)、管≥R−O(h)。多段一阶矩取回锋利1/R。待同靶网连通和数值常数。
 
