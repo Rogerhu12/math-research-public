@@ -1,0 +1,16 @@
+[
+ {
+  "slug": "R2119-a-power-lower-bound-for-the-surviving-principal-types-at-every-cusp-in-every-tame-characteristic",
+  "summary": "对每个指定尖点和两种正规化子奇偶性，在任意特征不除 2p(p−1) 的剩余域中，主系首项非零的乘法角色数至少 ((p−1)/4)^{1/10}。加性 Fourier 后配对相位 y 与 1/y，用 1、7、10 三个次数得到纯倒数加性角色的偶和。故原非整点在 R1923 每条适用行都迫使至少常数倍 p^{1/10} 个角色的整个实际新空间中心消失。",
+  "gap": "这是同一剩余嵌入上的绝对下界。需要在变化二次扭下对失败的角色总数给出比它更小的解析上界。",
+  "more": "用 Petersson 和 Poisson 在全部角角色上同时估算中心值一阶矩误差，目标将去 p 二次导子的二次窗口提高到严格超二次。",
+  "msg": "force a power of surviving principal types at every fixed cusp in every tame characteristic"
+ },
+ {
+  "slug": "R2119-a-uniform-fourth-root-of-surviving-cusp-types-by-two-representations-of-a-phase",
+  "summary": "对两种奇偶性都把逐尖逐素的首项非零角色数下界提高到 p 的四次根。用两个不同分解表示同一相位并相减，直接得到纯加性相位和纯倒数相位的差。偶支再作一次消元，奇支把两个奇偶的 Gauss 和关系送入二次倍乘公式。所有论证在固定剩余域进行。",
+  "gap": "这使原非整点至少强迫常数倍 p 的四次根个角特征具有整块消失，尚须把这个下界与变化导子的中心值上界结合。",
+  "more": "对完成和作角特征均方控制，争取在去 p 导子低于 p 的 9/4 次幂的范围内排除非整点。",
+  "msg": "raise the characteristic-independent cusp support exponent to one fourth by paired phase decompositions"
+ }
+]
