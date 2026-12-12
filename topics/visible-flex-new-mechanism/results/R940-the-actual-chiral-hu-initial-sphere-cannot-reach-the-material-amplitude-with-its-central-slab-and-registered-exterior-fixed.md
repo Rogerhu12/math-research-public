@@ -534,3 +534,14 @@ Let \(T=Z-Z(p_i)\) and \(U_t=F_t-F_t(p_i)\) on one disjoint patch. For an actual
 For \(w=\chi\in[0,1]\), the profile \(w+\eta w(1-w)\) with \(|\eta|\leq1\) is monotone and fixes both plateaus with their two-jets. For each candidate profile the rotation problem is exact. The actual correction uses rotation vectors of length at most .72 relative to the original frame. These vectors and the profile coefficients are interpolated between a finite set of time knots, with zero correction at the terminal time. This defines a continuous physical motion even when the minimizing rotation on an untested time slice would be nonunique. Throughout the open copied disk the initial and later tensors coincide. The transition requires its own full metric and two-sided geometry measurements. The initial norm bound of the preceding section holds for every such rotation and profile.
 
 [Continuous physical pose and transition fit](../scripts/r940_select_continuous_rigid_poses_and_transition_profiles_for_the_returned_shared_hu_material_disks.py).
+
+### Positive material Gauss area supplied by a copied disk
+
+Let \(D_i\) be a closed material disk inside a copied open core, \(p_i\) an interior point, and \(Z\) the retained terminal immersion. Choose an oriented orthonormal frame \((e_1,e_2,n_0)\). In the plane with coordinates \(x,y\), intersect the half spaces
+\[
+ v\cdot(Z(q)-Z(p_i))>0\quad(q\in\partial D_i),\qquad
+ v\cdot N_Z(q)>0\quad(q\in D_i),\qquad v=n_0+xe_1+ye_2 .
+\]
+Every \(v/|v|\) in this region occurs as an oriented normal at an interior minimum of \(v\cdot Z\). At a regular value of the Gauss map the second form there is positive definite. Sard's theorem and the area formula therefore bound the positive-definite material Gauss mass from below by the spherical area of the region. The argument requires positive normal orientation throughout the disk and a strict boundary support gap. It allows saddle points elsewhere in that disk. Each core is a rigid copy at every time. Its certified contribution is time independent, and contributions on disjoint material disks add even if their spherical normal regions overlap.
+
+For example, if the \(n_0\) boundary gap is \(b>0\), its perpendicular chords have norm at most \(R\), and \(n_0\cdot N_Z\ge\gamma>0\) throughout the disk, every spherical cap of radius \(\alpha<\min\{\arctan(b/R),\arcsin\gamma\}\) centered at \(n_0\) contributes \(2\pi(1-\cos\alpha)\). Individual boundary directions can give a larger polygon. On a bounded direction set \(|v|\le B\), a bound \(M\) for the second coordinate derivative of the boundary position gives a between-endpoint support loss at most \(BM\Delta^2/8\) on a coordinate interval of length \(\Delta\). A bound for the normal derivatives similarly covers the interior orientation tests. The exploratory implementation reports its sampled polygons separately from these continuous inequalities.
