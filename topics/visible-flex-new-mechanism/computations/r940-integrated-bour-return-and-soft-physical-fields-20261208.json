@@ -1,5 +1,5 @@
 {
-  "entry": "r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py",
+  "entry": "r940_couple_the_two_new_closed_tori_to_a_single_finer_static_metric_and_include_the_early_material_point_omitted_by_regular_spectral_samples.py",
   "programs": {
     "continue_from_the_accepted_three_sixteenths.py": [
       "@/r940_continue_the_third_accepted_physical_and_material_torus_step_using_its_recorded_direction_and_fixed_gram_tensor.py",
@@ -1917,32 +1917,24 @@
       "@/r940_bind_the_two_separately_accepted_435_span_tori_produced_by_scalar_knot_clocks_and_full_spatial_gain_fields.py",
       "318f340b60476fb1bfd2ebba963b0df135c8b176"
     ],
-    "r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py": [
-      "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
-      "0694c5e41610d51236cd4c5c0366ead82b4e4aec"
-    ],
-    "selected_harmonic_and_unfinished_matrix_runs.py": [
-      "@/r940_bind_the_harmonic_shape_half_step_and_the_two_late_unresolved_slabs_of_the_nine_matrix_bank.py",
-      "4cb43ad70c00f8db1ca152f857d2627bb3be8938"
-    ],
-    "halfdensity_shape_loads.py": [
-      "@/r940_change_the_two_fully_rolling_tori_using_the_harmonic_area_halfdensity_spectrum_and_its_actual_periodic_poisson_shape_derivatives.py",
-      "0694c5e41610d51236cd4c5c0366ead82b4e4aec"
-    ],
-    "r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py": [
-      "@/r940_change_the_selected_fully_rolling_harmonic_torus_by_resolving_four_anchored_flat_density_bands_on_its_actual_material_chart.py",
-      "a74edf2c9fb30a5666f22e6c186529f1637c47d9"
+    "r940_couple_the_two_new_closed_tori_to_a_single_finer_static_metric_and_include_the_early_material_point_omitted_by_regular_spectral_samples.py": [
+      "@/r940_couple_the_two_new_closed_tori_to_a_single_finer_static_metric_and_include_the_early_material_point_omitted_by_regular_spectral_samples.py",
+      "c03ff57a698453859afa50226cad3c6f03a7fea1"
     ]
   },
   "previous": [
     16608483279,
     "c75d3f28135f43fcd478dcdb51ff431db07835d9b5ceff8f788ccf3a0818ec13"
   ],
-  "subject": "Actual marked flat density bands and two adjoints changing the retained harmonic torus on a fixed material metric",
+  "subject": "Jointly change the two newly retained physical tori and the refined static metric at the verified early spectral foot",
   "additional_previous": [
     [
-      16621292180,
-      "6e3df2e4458b1f1ac5f4b0a7954f5ef4739348c3647d5d094a57a3270bb34bac"
+      16620710144,
+      "ecc251f1d553474c0fb6837bf71af52b295939d1881489b95e3cacd99c32f2cb"
+    ],
+    [
+      16620290222,
+      "6c98a1c2292415813b4a4ed79b908ce12da310bc5ba2348b07354db1fd6cc4fb"
     ]
   ],
   "restore_members": [],
@@ -1951,9 +1943,13 @@
       "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json": "independent_dyadic_quintic_reconstruction_and_true_full_slab_geometry_of_the_repaired_terminal_support_torus.json",
       "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz": "dyadic_quintic_control_movie_sampled_from_the_genuine_repaired_registered_support_torus.npz"
     },
-    "16621292180": [
-      "true_normal_harmonic_and_area_loads_against_the_frozen_conformal_metric_on_the_complete_rolling_patch_torus.json",
-      "actual_torus_controls_after_coupling_intrinsic_period_pressure_to_two_spectral_and_two_ball_signs.npz"
+    "16620710144": [
+      "spatially_independent_physical_blends_of_the_accepted_patch_and_fourier_tori_on_their_frozen_tensor.json",
+      "retained_rolling_torus_after_spatial_blending_of_patch_and_fourier_displacements.npz"
+    ],
+    "16620290222": [
+      "new_physical_clock_for_the_cartesian_patches_across_the_entire_conformal_crossover.json",
+      "actual_retained_cartesian_patches_with_independent_gain_at_every_physical_knot.npz"
     ]
   },
   "common_source_directory": "topics/visible-flex-new-mechanism/scripts"

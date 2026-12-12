@@ -64,7 +64,7 @@ def main():
     ctx.prec=194;p=Path('previous');o=Path('world');o.mkdir(exist_ok=True)
     a=json.loads((p/REPORT).read_text());b=json.loads((p/NEWREPORT).read_text());raw=json.loads((p/law.parent.OUT).read_text())
     if not a['finished'] or not b['finished'] or (a['selected'],b['selected'])!=(0,0):raise ValueError('the two actual selected bodies are required')
-    rows=[a['trials'][0],b['trials'][2]]
+    rows=[record['trials'][record['selected']] for record in (a,b)]
     if any(not row['endpoint']['valid'] or set(row['tube']['certified_slabs'])!=set(range(435)) or row['tube']['remaining_box_counts']!=[0,0] for row in rows):raise ValueError('incomplete donor geometry')
     with np.load(p/PARAMETERS,allow_pickle=False) as A,np.load(p/NEWPAR,allow_pickle=False) as B:
         for n in ('clock','reference_controls','spatial_denominator','reference_spatial_denominator','log_metric','log_metric_denominator','initial_product'):
