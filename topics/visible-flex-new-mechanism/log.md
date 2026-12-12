@@ -406,3 +406,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 21:26:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 [62短段及两同刻位移](results/R940-sixty-two-joined-segments-including-the-two-simultaneous-displacement-tests-at-161-ppm.md) 除(3,4)/72及反射，整域161 ppm、管≥.298648，1−.032887/72时材>.30000102474D₀且无标>.0000369372585D₀。待接两隙。 首四段带末段替换的原生核验含两个焦余胞，仅用前三段。
 
 - [Both entire initial and terminal circles of the new screw band](./results/R940-both-entire-endpoint-material-circles-of-the-revised-screw-band-pass-the-ordinary-and-opposite-ball-conditions.md) pass all `.87` ordinary and opposite-ball conditions on a common positive width. Of 205120 cell pairs at each endpoint only the terminal 84 needed subdivision, and all 336 children closed.
+
+- 2026-12-12 21:29:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[八层同靶四路实续步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#four-attempts-to-continue-the-five-position-metric-at-a-prescribed-waist-speed) 硬腰差一阶和二三阶校正，4–16小步仅付所需腰差.207%–.930%，焦逼.99758。需联动离散姿。 .github/workflows/arclength-oval-direct-physical-positions.yml 接入八层实形及三次钟输出。

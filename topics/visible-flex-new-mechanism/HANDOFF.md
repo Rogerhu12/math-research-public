@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d69ea64e068e8371bbb6c2c74c40f37ba730ce6e。
+最近已读公开根与本题 README 的提交：e06de3674b3af8561d199d9651166826274663f7。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [鞍相两号压力全尺度乘积下界](results/R940-the-product-of-the-two-focal-pressures-has-a-lower-bound-at-every-small-scale-on-the-saddle-phase.md) 另选仍双饱和的峰物，在a.e.鞍点对任δ>0，所有小r均有m₊m₋≥r^(6+δ)，各≥r^(4+δ)。长块版另论。
 
-[共同度量消去全部射线](results/R940-eliminating-every-tangent-direction-from-the-common-metric-test-and-recovering-the-center.md) 成对过后，每两对不相容姿仅余六行列式一条不等式，含等号并可反求靶。另[原靶81隙修复](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#repair-of-the-transient-curvature-excess-on-the-eighty-one-time-intervals) 十二分检表303.323 ppm，焦.99630。
+[八层同靶四路实续步](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#four-attempts-to-continue-the-five-position-metric-at-a-prescribed-waist-speed) 硬腰差一阶和二三阶校正，4–16小步仅付所需腰差.207%–.930%，焦逼.99758。需联动离散姿。
 
 [七网与首短三次体积](results/R940-the-first-short-cubic-has-a-positive-volume-slope-and-seven-synchronized-meshes.md) 以s=72(1−t)≤.032887，体积增量>.07877518s，材差>.3000000059D₀，嵌入时无标>.0011217sD₀。中面无标>.0149872958D₀。
 
