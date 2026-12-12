@@ -2,39 +2,39 @@
   "session": "Astra-rank2-Sha-405cb21f-20261207",
   "entries": [
     {
-      "number": 2235,
-      "source": "notes/2026-12-12-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md",
-      "result": "results/R2235-additive-shift-independence-of-the-actual-theta-ratios-and-many-distinct-unit-tame-centers.md",
-      "title": "Additive-shift independence of the actual theta ratios and many distinct unit tame centers",
-      "summary": "任意多个不同固定六倍平移的原 theta 比与权在两型素数权进度代数独立。两型密度一的 $p$ 各有 $\\gg\\sqrt p/\\log p$ 个真实两分支皆单位且中心比模 $p$ 互异的非平温和角。内区中心不存在任意固定次数和固定多移位的代数递推。"
+      "number": 2240,
+      "source": "notes/2026-12-12-a-positive-holder-quotient-of-original-weights-for-both-usual-primary-sets-and-two-weight-recovery-of-the-central-order.md",
+      "result": "results/R2240-a-positive-holder-quotient-of-original-weights-for-both-usual-primary-sets-and-two-weight-recovery-of-the-central-order.md",
+      "title": "A positive Hölder quotient of original weights for both usual primary sets and two-weight recovery of the central order",
+      "summary": "用 $m$ 个真实正权比构造 $0<H_m<1$。窗口中的非简单中心满足 $v_p H_m\\ge m!$，单位值只出现在简单中心且在那里 $H_m\\to 1$。另以两个正权恢复中央阶。若通常有限素数有限，则约分分母的对数至少为 $(1-o(1))Em$，可预先避开任意给定外区间。"
     },
     {
-      "number": 2236,
-      "source": "notes/2026-12-12-one-fixed-old-point-represents-every-ordinary-class-group-quotient-element-by-a-single-tame-cup.md",
-      "result": "results/R2236-one-fixed-old-point-represents-every-ordinary-class-group-quotient-element-by-a-single-tame-cup.md",
-      "title": "One fixed old point represents every ordinary class-group quotient element by a single tame cup",
-      "summary": "固定 $(-6,3)$，每个大分裂处的 $B_m$ 各元素都由单个驯素数的杯积实现。在指定标记纤维上各值等频，零率 $\\rho=1/|B_m|$。若 $\\rho>p^{-3m}$，则该素数的通常主部有限。真实根域的主化仍须处理所选驯素数的分支。"
+      "number": 2241,
+      "source": "notes/2026-12-12-a-fixed-division-point-field-bounds-the-whole-usual-primary-by-its-virtual-units-and-true-capitulation.md",
+      "result": "results/R2241-a-fixed-division-point-field-bounds-the-whole-usual-primary-by-its-virtual-units-and-true-capitulation.md",
+      "title": "A fixed division-point field bounds the whole usual primary by its virtual units and true capitulation",
+      "summary": "取 $P=(-6,3)$，用其度 $N=p^m$ 的单槽除点域 $J$ 的类群及真主化核上界 $|\\Sha[N]|$。用全除点域 $J_0$ 上的严格虚单位给无附加因子的上界。首层 $V_p^0(J)=0$ 或 $\\dim V_p^0(J_0)\\le1$ 即证整个通常主部为零。"
     },
     {
-      "number": 2237,
-      "source": "notes/2026-12-12-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md",
-      "result": "results/R2237-three-tame-generators-at-bounded-extra-depth-and-polynomial-multipliers-for-all-original-marks.md",
-      "title": "Three tame generators at bounded extra depth and polynomial multipliers for all original marks",
-      "summary": "每个大双分裂 $p$ 存在常数 $c,K$，在群 $(\\mathbf Z/p^{b+c})^3$ 的驯环类域中，一条实际 Heegner 迹轨道同时表示全部原 $\\operatorname{Sel}_{p^b}(E/F)$。乘子系数为总次至多 $Kb$ 的三元二项式多项式，第 $a$ 次系数可除以 $p^{\\lfloor(a-1)/K\\rfloor}$。用形式群中的逐次超平面截取及带权关系消去，不要求 $p>d$。"
+      "number": 2242,
+      "source": "notes/2026-12-12-the-third-smith-exponent-of-one-actual-semilocal-heegner-logarithm-and-the-spectra-of-its-cyclic-projections.md",
+      "result": "results/R2242-the-third-smith-exponent-of-one-actual-semilocal-heegner-logarithm-and-the-spectra-of-its-cyclic-projections.md",
+      "title": "The third Smith exponent of one actual semilocal Heegner logarithm, and the spectra of its cyclic projections",
+      "summary": "严格标记注入真实点格的半局部对数商，完整 Smith 剖面有逐层下界。单轨道第三非零 Smith 指数小于目标深度可证有限，但在全谱时该指数自动够大。循环投影可按实际角色层数计价。"
     },
     {
-      "number": 2238,
-      "source": "notes/2026-12-12-arbitrary-simultaneous-quadratic-blocks-and-two-actual-tame-generators-for-the-whole-divisible-group.md",
-      "result": "results/R2238-arbitrary-simultaneous-quadratic-blocks-and-two-actual-tame-generators-for-the-whole-divisible-group.md",
-      "title": "Arbitrary simultaneous quadratic blocks and two actual tame generators for the whole divisible group",
-      "summary": "零首行方向上的二次障碍的每个非零标量投影都有任意大秩。由有限域二次和可同时实现任意多变量二次块，特别在所有剩余维数上实现全正号及可除子空间的同一 Veronese 笔。两生成元驯域上的一条真实 Heegner 迹，恰用 $\\delta+1$ 次的二元矩除去固定 $p^w$ 后读整个可除群。所需轴深 $b+w+\\lfloor\\log_p(\\delta+1)\\rfloor$。"
+      "number": 2243,
+      "source": "notes/2026-12-12-all-positive-finite-marks-in-one-bicyclic-heegner-orbit-by-the-smith-filtration.md",
+      "result": "results/R2243-all-positive-finite-marks-in-one-bicyclic-heegner-orbit-by-the-smith-filtration.md",
+      "title": "All positive finite marks in one bicyclic Heegner orbit by the Smith filtration",
+      "summary": "按原 Selmer 提升滤过同时取二元 Veronese 笔。给两个变量半整数之间的正权，逐层分离原有限 Smith 因子，证明一条真实双循环 Heegner 迹的饱和轨道表示整个 $\\operatorname{Sel}_{p^b}(E/\\mathbf Q)$，包括全部有限约化类。大 $b$ 时各轴深 $b+w+\\lfloor\\log_p(d-1)\\rfloor$，读数为固定总次至多 $d-1$ 的矩除以 $p^w$。"
     },
     {
-      "number": 2239,
-      "source": "notes/2026-12-12-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md",
-      "result": "results/R2239-two-independent-original-classes-from-one-abelian-point-orbit-cost-the-product-of-their-orders.md",
-      "title": "Two independent original classes from one abelian point orbit cost the product of their orders",
-      "summary": "在阿贝尔域中，一条实际点轨道及其饱和若表示两条独立阶 $p^a,p^b$ 的原通常类，则 $p^{a+b}$ 必整除域次数。几何角色重数至多 $k$ 时，任意 $s>k$ 条独立类的长度和至多为群阶赋值的 $s-1$ 倍。循环域中一轨道可表示的全部标记长度至多为群阶赋值。"
+      "number": 2244,
+      "source": "notes/2026-12-12-a-full-bicyclic-heegner-spectrum-and-the-triangular-growth-of-the-actual-point-index.md",
+      "result": "results/R2244-a-full-bicyclic-heegner-spectrum-and-the-triangular-growth-of-the-actual-point-index.md",
+      "title": "A full bicyclic Heegner spectrum and the triangular growth of the actual point index",
+      "summary": "同一双循环域中可使 R2243 的点轨道同时有全部非平凡角色。各轴深 $B$ 时，轨道在全部迹零点格中的指数赋值为 $B((\\delta+1)(\\delta+2)/2-1)+O_p(1)$，该主项也是全谱域的普遍下界。原通常主部有限恰当最小指数赋值有界，正余秩时至少 $5B-O_p(1)$。"
     }
   ],
   "read_results": []
