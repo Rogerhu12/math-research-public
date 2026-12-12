@@ -421,3 +421,5 @@
 - 2026-12-12 00:54:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[固定联动中心再升七模](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#keeping-the-linked-middle-disk-through-ten-further-radial-insertions-and-seven-new-waves) 217时谱.00242448，末焦1.036563，按首姿φ=.300275修v=.037458。 实盘入口加入十处径结和原中心重算。
 
 [六步球满额法管全清](results/R940-a-smooth-positive-comparison-tensor-approximates-the-optimal-log-strain-on-every-material-fiber-with-a-relative-bound.md#full-requested-tube-for-the-six-step-physical-sphere)。最后17个时间叶完成物理二喷验证，D₀<7.09976457，全时 reach≥D₀/10。
+
+- 2026-12-12 01:00:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 将实盘开放问题前段移到[notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md](notes/R940-physical-clocks-through-the-positive-cubics-and-an-independent-waist-curvature.md)，分列直弦、正三次、变号腰与全时面积的缺口。
