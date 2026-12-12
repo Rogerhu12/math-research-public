@@ -2,6 +2,8 @@
 
 [闭球的极化三阶检验和测度应力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)给全钟一致误差的线性对偶。任联合压力静边际为零，两连接矩为零，奇异空间边际处各时须同一渐近方向；横越渐近方向的公共失秩曲线无荷。若两姿两二型和两个连接差张成三维，用共同材料一形式即能在该处显式修正几何的一阶差。实际闭帽尚须消余下体压力、控逆常数和二次余。原半宽.425厚双曲带已有[固定十阶损失的全钟应力矩右逆](results/R940-the-translated-hyperbolic-moment-is-onto-with-a-fixed-loss-of-ten-derivatives-away-from-the-waist.md)，并已[真解增广带](results/R940-an-actual-full-width-augmented-annulus-and-a-pressure-potential-at-fixed-waist-time.md)，尚须两帽边界响应与闭球联解。
 
+[四层闭球九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)同物D₀≤7.127999783、初reach≥.713、末相两号>2.46153834/2.47243470、去标>.19346304。整时管>.02888726，尚欠整时.1D₀。另件五层球D₀<7.270541262、两号>2.46006641/2.47069632、去标>.11121369；332个测地扇细网五姿整谱[.02164,19.25156]，全管另欠。
+
 [真测地三角的三边与有号曲率积分](results/R940-three-geodesic-sides-and-the-difference-of-the-actual-radial-curvatures-control-the-whole-spherical-material-triangle.md)从各姿自己的径向Jacobi场恢复整张三Gram。短凸片上普通高斯曲率差可给显式相对谱界；也可只界两条有号径向原函数和对边Dirichlet原函数，从而保留高频抵消。整圈共享边按真弧长接，实际三角划分、连续钟和每个全片的实界仍需验证。
 
 [118段闭球全时914 ppm](results/R940-a-complete-thick-sphere-motion-on-118-affine-intervals-at-914-ppm.md)已在同一物全时严证D₀<2.98712、管≥.298725。当前仍须到1 ppm及冻结输入精化。
