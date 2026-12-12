@@ -81,3 +81,5 @@
 - [R2483](results/R2483-directed-spatial-brackets-for-three-genuine-characteristic-clocks.md) 原面同一材料线元三处单根均已隔离，三对 Poisson 括号严格非零。
 
 - [R2503](results/R2503-a-local-joint-metric-right-inverse-at-a-finite-multiple-characteristic-crossing.md) 有限多个简单特征两两 Poisson 括号非零时，任意重数仍有局部半阶右逆，含 R2483 真实三重射线。
+
+- [R2244](results/R2244-exact-area-at-every-material-point-with-a-quadratic-bound-on-the-mean-metric-excess.md) 保持六个标记和全时厚度，逐点精确面积配准后，球均半迹超额受原谱误差平方控制。
