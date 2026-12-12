@@ -37,7 +37,7 @@ Indeed the local kernel for forgetting a new prime is the residue-unit group of 
 Write $x(D)=[D-(\deg D)c]$ modulo torsion, for a geometric cusp $c$. Work first with rational coefficients. For each $S$,
 $$
  (-2)^{|S|}x(D_S)=
- \sum_{U\subseteq S}
+ \sum_{U\subseteq S}(-1)^{|S|-|U|}
         \prod_{r\in S\setminus U}
           \big(T_r-d_r\chi_U(r)\big)\,x(Z_U),\qquad
                       d_r=1+\chi_K(r).                            \tag{4}
