@@ -259,3 +259,36 @@ For the new 81 spans evaluate the former correction at $t_i=(1-\cos(i\pi/162))/2
 At 730 time slices, still 155661 sites per slice, the sampled maximum is 347.165787 ppm at $t=.0379722223$ near radius .433316 and angle 1.039324. The initial intercept difference is .897110298, sampled radius 1.493526603. The maximum focal ratio .997644284 lies on the initial pose near radius .08663 and angle .2421152. This location is separated from the present material obstruction. The height and cylinder indicators retain sampled margins above .127 and .162. The focal margin shrank considerably, so the next update must control it. No continuous bound follows from this table.
 
 [Second joint solve](https://github.com/Rogerhu12/math-research-public/blob/db6cc82a77d75f704b474b18f8ae2e7e07189175/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/db6cc82a77d75f704b474b18f8ae2e7e07189175/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48979827372. Output `tangent-0.npz` SHA-256 e3097620df0897d016b629196eb07b9eb9050b19de7025f8fc03981539abb3d1, archive 16622070166 SHA-256 3553271b088698ad2ad0faa148b10fa9945bc1fa6acb72b55ac66a0bbd7ecd22.
+
+## Independent short cubic corrections between actual quarter positions
+
+**Numerical evidence.** Connect each neighboring pair $X,Y$ among the 65 already corrected whole poses by its physical straight chord $L(t)$. On each first-half quarter gap compute a fresh position correction $M$ at the chord midpoint, then start the two third-point solves from $(8/9)M$. With resulting corrections $A,B$ put
+$$
+ P(t)=L(t)+4t(1-t)(U+(2t-1)V),\quad
+ U=9(A+B)/16,\quad V=27(B-A)/16 .
+$$
+These are new physical vectors on the grid with 80 angular intervals, 16548 columns. All endpoint corrections vanish, all spans use the same middle metric. Use the true inherited quarter positions, including the earlier cubic control terms. Also test $L(t)+4t(1-t)M$. Each short gap is sampled at $j/14$, $0\le j\le14$, with 269360 material sites. Here $R=.298648$. Per old half-gap the worst errors in ppm and largest absolute focal ratios are as follows.
+
+| interval | chord ppm | quadratic ppm | quadratic focal | cubic ppm | cubic focal |
+|---|---:|---:|---:|---:|---:|
+| 0–2 | 1751.060 | 128.458 | 1.0011426 | 128.458 | 1.0002091 |
+| 2–4 | 726.663 | 91.419 | 1.0004864 | 83.958 | 0.9951982 |
+| 11–14 | 1201.054 | 100.654 | 0.9953766 | 60.085 | 0.9950027 |
+| 9–11 | 1457.463 | 140.467 | 0.9965979 | 67.566 | 0.9950027 |
+| 4–6 | 471.627 | 68.641 | 0.9938913 | 65.308 | 0.9938913 |
+| 16–18 | 1652.625 | 56.783 | 0.9915130 | 38.452 | 0.9915130 |
+| 14–16 | 1311.048 | 65.165 | 0.9931884 | 54.232 | 0.9981883 |
+| 6–9 | 424.920 | 77.361 | 0.9956670 | 71.551 | 0.9938913 |
+
+All sampled height and cylinder tests have margins above .009 and .019 respectively in the cubic family. The only sampled cubic focal failure is in the first old gap. Its worst point is in the fourth short gap at local time $1/7$, radius .073 and angle 1.54417266. The global worst sampled strain in the cubic family is at the shared three-quarter pose in that old gap. The marked waist difference is still .8965401057568. A local repair to the fourth short gap need not perturb the other 31 short gaps or the 65 actual positions. These are selection tests, without full interval coverage yet.
+
+[Short cubic solves](https://github.com/Rogerhu12/math-research-public/blob/c3b6e5d384c77c291b1d00b4ded57640c2103b70/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/c3b6e5d384c77c291b1d00b4ded57640c2103b70/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 48980876759, archive 16622131412 SHA-256 a8d11ffbabd1fce24ea5c53b3ce4e3d02ffb09e4345b115c36d2f8d4c8ef148c. Files short-0.npz through short-7.npz have SHA-256 in table order
+
+- 0 cc7c7497f6efa73a1d60fb4bcd813ace03d8018bcac810f506b497d2ee1c2671
+- 1 b86b8136a31ca3d41fcfab2bcc3a29a43cd829bf589c1668d070dd8cab6d9198
+- 2 04cc06985a3ba2fefe47960d39698267b65e276fc1dc51cabff0360a1289c366
+- 3 bfd48acf256ef7029094021a4eef89e4b2113bf9683769f7c8df1ba6b6258709
+- 4 9f808954aa5eec513ed175086b4391f262c0234a85591507fcf06268b61d7868
+- 5 e793d564a4d727f71a64c5f33b2edd878f2dede602a25c25a496a112859b4c5d
+- 6 eee063d58283b567ebfc15e76181987bf804d0d4fd12c26a0aa24f63c362b0f4
+- 7 d8ce430d54349ddedce8d02b125b01271c03919c5d0e97c34f3e3748b2f783b8
