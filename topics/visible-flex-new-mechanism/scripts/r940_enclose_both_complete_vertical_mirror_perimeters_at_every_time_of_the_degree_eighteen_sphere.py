@@ -63,9 +63,93 @@ def time_range(values):
     return [str((lo-error).lower()), str((hi+error).upper())]
 
 
+
+def four_quantity_prices(root, out, data):
+    """Use the saved physical integral table only. Each candidate changes the actual image."""
+    import numpy as np
+    records = {}
+    guard = 1e-7
+    for member in data['members']:
+        with np.load(root/member, allow_pickle=False) as saved:
+            half = saved['records'][:, :5]
+            times = saved['time']
+        assert half.shape == (325,5) and abs(times[0]) < 1e-14 and abs(times[-1]-.5) < 1e-14
+        reflected = half[-2::-1].copy()
+        reflected[:,[2,3]] = reflected[:,[3,2]]
+        A0, M, px, py, pz = np.vstack((half,reflected)).T
+        P = np.column_stack((px,py,pz))
+        total = M/(2*np.pi)
+        eta = np.column_stack((total-px/4, total-py/4, (px+py)/4-total))
+        Z = P.sum(axis=1)-4*M/np.pi
+        C = A0-2*(P*eta).sum(axis=1)+4*(total*total-(eta*eta).sum(axis=1))
+        family = member.split('-')[0]
+        D, R, gap, section_difference = {
+            'T18':(2.98824,.29902,.897115241073,2.2569),
+            'JT54':(2.98818,.298832,.897112540319,2.2549)
+        }[family]
+        terminal_transfer=(py[0]-px[0])/4
+        best = None
+        accepted = 0
+        for bz in np.linspace(0,.003,1201):
+            hz = bz+eta[0,2]
+            target = C[0]+2*hz*Z[0]
+            discriminant = hz*hz*Z*Z+C*target
+            if np.min(discriminant)<=0 or target<=0:
+                continue
+            scale = target/(hz*Z+np.sqrt(discriminant))
+            if min(scale)<=0 or np.max(np.abs(scale[[0,-1]]-1))>1e-10:
+                continue
+            shifts = eta[0]-scale[:,None]*eta
+            if bz+np.min(shifts[:,2])<guard:
+                continue
+            base = np.maximum(guard,guard-np.min(shifts,axis=0))
+            base[2] = bz
+            # A fixed extra x or y strip keeps area and the other three quantities.
+            # Select the cheaper sign that ensures a nonzero terminal volume witness.
+            mismatch = base[0]+terminal_transfer-base[1]
+            if abs(mismatch)<1e-6:
+                alternative=base.copy()
+                alternative[0]+=1e-6-mismatch
+                other=base.copy()
+                other[1]+=1e-6+mismatch
+                base=alternative if np.dot(alternative,alternative)<np.dot(other,other) else other
+            widths = base+shifts
+            final_area = scale**2*A0+2*scale*(P*widths).sum(axis=1)
+            final_area += 4*(widths.sum(axis=1)**2-(widths*widths).sum(axis=1))
+            final_mean = scale*M+2*np.pi*widths.sum(axis=1)
+            final_px = scale*px+4*(widths[:,1]+widths[:,2])
+            final_py = scale*py+4*(widths[:,0]+widths[:,2])
+            residual = max(np.ptp(q) for q in (final_area,final_mean,final_px,final_py))
+            if residual>1e-10 or np.min(widths)<guard-1e-11:
+                raise AssertionError('physical positive widths or four integral identities')
+            diameter = D+2*np.linalg.norm(base)
+            tube = R*np.min(scale)
+            motion = gap-terminal_transfer
+            volume = abs(base[0]+terminal_transfer-base[1])*(
+                2*section_difference-12*abs(terminal_transfer)-12*bz-8*bz*abs(terminal_transfer))
+            margin = min(tube-diameter/10, motion-.3*diameter)
+            if margin>0:
+                accepted+=1
+            if best is None or margin>best['minimum_clearance']:
+                best=dict(minimum_clearance=float(margin),own_diameter_upper=float(diameter),
+                          minimum_transferred_radius=float(tube),terminal_marked_lower=float(motion),
+                          terminal_volume_separation=float(volume),
+                          initial_widths=base.tolist(),signed_width_ranges=np.column_stack((widths.min(axis=0),widths.max(axis=0))).tolist(),
+                          scale_range=[float(np.min(scale)),float(np.max(scale))],
+                          derivative_lower=float(2*np.min(C*scale+hz*Z)),four_errors_below=float(residual))
+        if best is None:
+            raise ValueError('no admissible positive four-quantity root')
+        best.update(whole_clocks=649,positive_clearance_candidates=accepted,physical_reference=family,finite_quadrature=True)
+        records[member] = best
+        print('ACTUAL FOUR INTEGRALS BY POSITIVE SPATIAL WIDTHS AND SCALE',member,json.dumps(best),flush=True)
+    (out/'four-constant-integrals-by-positive-widths-at-649-physical-times.json').write_text(json.dumps(records,indent=2)+'\n')
+
+
 def run(options, root, out, cfg, raw):
     ctx.prec = options['precision']
     settings = options['joint_time_sections']['all_time_mirror_perimeters']
+    if 'area_extrema_archive' in options['joint_time_sections']:
+        four_quantity_prices(root,out,options['joint_time_sections']['area_extrema_archive'])
     depth = int(settings['curve_subdivisions'])
     assert 4 <= depth <= 10
     poses, shared, curvature, waist_variables = arc.controls(cfg, raw)
