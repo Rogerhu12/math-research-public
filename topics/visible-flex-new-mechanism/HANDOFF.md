@@ -44,7 +44,7 @@
 
 [四层闭球九个正材料图](results/R940-projecting-finite-landmark-distance-images-recovers-a-single-global-material-clock-and-bounds-its-full-metric.md)同物D₀≤7.127999783、首末各1/1024时段reach≥.713、末相两号>2.46153834/2.47243470、去标>.19346304。整时管>.02888726，尚欠整时.1D₀。另件五层球D₀<7.270541262、两号>2.46006641/2.47069632、去标>.11121369；332个测地扇细网五姿整谱[.02164,19.25156]，全管另欠。
 
-[真厚两步球的固定二标](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#two-original-marks-suffice-for-both-rigid-signs)迫共同误>.11772；三层物换标后的反向内距迫误>.251838。[全钟测度压力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)已控厚带矩，尚须真闭帽响应、全域度量和固定精化。[三镜网](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)可匹配全三Gram；须补八个真盘与全时闭合。 [全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
+[真厚两步球的固定二标](results/R940-one-fixed-material-annulus-through-all-the-macro-marks-can-be-made-common-to-arbitrary-precision-at-every-physical-time.md#two-original-marks-suffice-for-both-rigid-signs)迫共同误>.11772；三层物换标后的反向内距迫误>.251838。[全钟测度压力](results/R940-the-polarized-third-variation-of-total-mean-curvature-tests-every-bending-of-a-closed-sphere.md)已控厚带矩，尚须真闭帽响应、全域度量和固定精化。[五姿三镜标定](results/R940-positive-diagonal-world-scales-match-both-whole-mirror-meridians-and-the-marked-equator-to-the-fixed-middle-sphere.md)真初径<2.986252、管>.2986535、末两签>.8964344，三镜网精确同g，八面及时间待接。 [全局缺口](GAPS.md)，[此前摘要](https://github.com/Rogerhu12/math-research-public/blob/f49ebb878d/topics/visible-flex-new-mechanism/HANDOFF.md)。
 
 ## C exact jet extension
 
