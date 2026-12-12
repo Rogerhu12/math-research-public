@@ -61,3 +61,5 @@ R57.1–213 见[最初索引](results-through-R57-213.md)，R57.214–371 见[�
 - **R57.882.** [The entire inert angular orbit and fixed Kronecker theta coefficients](results/R57-882.md). 所有大惰性 p，j≡1 mod 4 的整族至少 p/8+s_p−o(p) 个固定高权中心系数模 p 非零，扣掉非本原时另有更精细上界。两条原 Coleman 行给出延至 p−3 阶的非中心值约束。
 
 - **R57.883.** [Exact Frobenius reciprocity for the first surviving coefficients on the two inert rows](results/R57-883.md). 对所有大惰性 p，b_s=a_{s+1}^p=−i a_{s+1}。一个辅助分裂素数校准两组首个齐次项的全部比例。R882 的两组非中心值和满足 U₂=iW₂，首项非零问题合一。
+
+- **R57.884.** [Exact angular lengths and doubling at an inert prime](results/R57-884.md). 每个非零角和超过必需赋值的部分都是通常扭曲簇 Ш 的偶长度。第一位的 Ш[λ] 同构于完整原 Selmerₚ。全族至少 3p/16+s_p/2−o(p) 个高权中心系数模 p 非零。
