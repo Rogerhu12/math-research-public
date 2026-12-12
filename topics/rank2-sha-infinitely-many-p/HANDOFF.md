@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：e44a0c5b268774b348c260d8ccadd25ea39b5e59
+最近读过的提交：0dd2fb3c61a1b097f9fe29a6e39939bc2ddf69ce
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391、R2409 所有大素数 $r$ 正则周期的最小赋值为 $s_r$，等价�
 
 ## 新增数学结论
 
-### R2405：The joint prime distribution of the actual minimal toric orders on one auxiliary conductor
-
-任取有限批符合密度一假设的原素数 $r$，在同一正则辅助素数 $t$ 满足每个 $r^2\mid t-1$ 的条件下，实际环类周期达到最小赋值 $s_r$ 的事件彼此独立，概率各为 $\prod_{i\le s_r/2}(1-r^{1-2i})$。可再固定任意相容线性 CM、同余及旧处分裂数据。每个 $r$ 的单素实际最低赋值有相对密度至少 $1-r/(r^2-1)$。[完整证明](results/R2405-the-joint-prime-distribution-of-the-actual-minimal-toric-orders-on-one-auxiliary-conductor.md)。
-
 ### R2406：The height cost of complete splitting at every study prime for one point on a mixed Selmer covering
 
 混合通常 lift 的同一 $S_d$ 点域可在全部 $p\mid n$ 全分裂。令 $W=\sum \log p/(\#E(\mathbf F_p)(1-1/p))$，$H=\hat h(Q)/\deg\pi$，则最小 $H$ 在 $W/2$ 与 $W$ 间，误差 $O((t+1)\log d/d)$。所造原域另有 $\log\mathrm{rd}(D)\le dH+O((t+1)\log d)$。[完整证明](results/R2406-the-height-cost-of-complete-splitting-at-every-study-prime-for-one-point-on-a-mixed-selmer-covering.md)。
+
+### R2407：Two independent optimal auxiliaries lift every original residual Selmer class as an actual first difference
+
+合成域 $I^2$ 湮灭的残余 Selmer 模去原群后为 $\ker(\sum D_i:S^b\to S^*)$。两最优方向上任意原类 $x$ 都能同时实现 $\tau_1 y=x,\ \tau_2y=-D_2^{-1}D_1x$，另给各有限高度及离散极限的全体一阶差分张量。[完整证明](results/R2407-two-independent-optimal-auxiliaries-lift-every-original-residual-selmer-class-as-an-actual-first-difference.md)。
