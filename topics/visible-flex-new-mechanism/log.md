@@ -448,3 +448,5 @@ B 16:32 UTC。d95f14f2把绝对焦饱和由一主率推广到任意严格厚光�
 - 2026-12-12 21:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两侧滚球心的最优梯度延拓与二阶矩闭补门](results/R940-the-two-signed-center-sets-have-an-optimal-gradient-extension-and-their-second-moments-constrain-every-closed-tube.md)给任意两组有向旧足的必要不等式。两个正宽平盘可通过所有逐对球心检验而严格违反群体门。原螺带同法弦还迫合格闭补初径至少8。
 
 - [Changed screw meridian and inward-ball hull](results/R940-a-changed-screw-meridian-fits-its-initial-inward-rolling-balls-below-the-closed-diameter-budget.md) — Real new strip, common metric exact throughout, inward hull diameter <9.111183 at r=.92 and endpoint SO(3)/reversed discrepancies >2.86771522/2.92508282. All-time closed filling remains open.
+
+- [Two genuinely nonhelical common-metric collars](results/R940-two-exact-boundary-collars-of-the-new-screw-meridian-can-leave-its-screw-symmetry.md) — All 12288 material-time boxes on the new meridian have negative Gauss curvature and a noncharacteristic boundary. The resulting two exterior collars admit independent changes with no local one-parameter symmetry.

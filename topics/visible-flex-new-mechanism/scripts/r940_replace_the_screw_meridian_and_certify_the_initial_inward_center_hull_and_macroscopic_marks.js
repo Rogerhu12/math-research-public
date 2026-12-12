@@ -76,6 +76,7 @@ function certifyChangedMeridian(N=1024, phases=128) {
   for(const [lo,hi,count,core] of [[neg(pi),coreLo,N,false],[coreLo,coreHi,N/4,true],[coreHi,pi,N,false]]){
     for(let k=0;k<count;k++){let a=add(lo,mul(sub(hi,lo),Q(k,count))),b=add(lo,mul(sub(hi,lo),Q(k+1,count)));intervals.push({d:evaluate([a[0],b[1]]),core});}
   }
+  for(const box of intervals)if(box.core&&box.d.jp[0]<=0)throw Error('core derivative sign');
   for(let t=0;t<phases;t++){
     const h2=sq(times(H,[Q(t,phases)[0],Q(t+1,phases)[1]])),
       cmp=Math.max(...hints.map(p=>profile(p,h2)[0]));
@@ -87,6 +88,7 @@ function certifyChangedMeridian(N=1024, phases=128) {
   }
   // Tightens the maximizer enclosure at the terminal pitch for the true finite witnesses.
   const lastH=sq(H);let a=-.5,b=.25;
+  if(!(logFirst(evaluate(I(a)),lastH)[0]>0&&logFirst(evaluate(I(b)),lastH)[1]<0))throw Error('terminal root bracket');
   for(let k=0;k<48;k++){let m=(a+b)/2,der=logFirst(evaluate(I(m)),lastH);if(der[0]>0)a=m;else if(der[1]<0)b=m;else break;}
   const terminalPeak=[a,b],omega=root(profile(evaluate(terminalPeak),lastH));
   // Directly enclose all pairs of inward centers, optimizing the independent two s values.
@@ -109,7 +111,7 @@ function certifyChangedMeridian(N=1024, phases=128) {
   }
   return {maxSecond,worstExternal,minLeft,maxRight,unresolved,terminalPeak,omega,
     inwardCenterDiameter:root([0,diameterSquared])[1],initialSurfaceDiameter:root([0,oldSquared])[1],canonicalPair,
-    defined:unresolved===0&&minLeft>0&&maxRight<0,analytic: {evaluate,profile,logFirst},g:{I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig},H};
+    defined:unresolved===0&&minLeft>0&&maxRight<0,analytic: {evaluate,profile,logFirst,logSecond},g:{I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig},H};
 }
 
 function certifyNewEndpointMarks(base, N=49152){
