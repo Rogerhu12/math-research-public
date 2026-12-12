@@ -162,9 +162,58 @@ def four_quantity_prices(root, out, data):
     (out/'four-constant-integrals-by-positive-widths-at-649-physical-times.json').write_text(json.dumps(records,indent=2)+'\n')
 
 
+
+def true_waist_energy_matrix(root,out,cfg,raw):
+    """Price the true horizontal waist by the scalar products of its 19 tangents."""
+    poses, _, _, count = arc.controls(cfg,raw)
+    if len(poses) != 19 or count < 1:
+        raise ValueError('unexpected physical waist controls')
+    turn = [row[:count] for row in poses]
+    period = 2*A.pi()*A(str(cfg['perimeter_scale']))*position.exact(raw['x'][0]).exp()
+    strip = A(1)/32
+    samples = 2048
+    growth = max(sum(abs(a-b)*(2*(k+1)*strip).sinh()/(2*(k+1))
+                     for k,(a,b) in enumerate(zip(t0,t1))).upper() for t0 in turn for t1 in turn)
+    remainder = (2*growth.exp()/((samples*strip).exp()-1)).upper()
+    cs,sn = [],[]
+    for j in range(samples):
+        phi = 2*A.pi()*j/samples
+        basis = [((2*(k+1))*phi).sin()/(2*(k+1)) for k in range(count)]
+        alpha = [sum(a*b for a,b in zip(row,basis)) for row in turn]
+        cs.append([a.cos() for a in alpha]);sn.append([a.sin() for a in alpha])
+    cmat,smat=Matrix(cs),Matrix(sn)
+    dots = (cmat.transpose()*cmat+smat.transpose()*smat)/samples
+    for i in range(19):
+        for j in range(19):
+            dots[i,j] = (dots[i,j]+A(0,remainder)) if i!=j else A(1)
+    values=[]
+    for j in range(37):
+        clock=A.pi()*j/36
+        w=Matrix([[A(1 if i in (0,18) else 2)/18 *
+                   sum((A('.5') if k in (0,18) else A(1))*(k*clock).cos()*
+                       (A.pi()*k*i/18).cos() for k in range(19))] for i in range(19)])
+        values.append(period*((w.transpose()*dots*w)[0,0]-1)/2)
+    coeff=[]
+    for k in range(37):
+        coeff.append(A(1 if k in (0,36) else 2)/36 *
+                     sum((A('.5') if j in (0,36) else A(1))*(A.pi()*k*j/36).cos()*v
+                         for j,v in enumerate(values)))
+    if not values[0].contains(0) or not (growth.is_finite() and remainder < A('1e-19')):
+        raise ArithmeticError('waist energy reconstruction failed')
+    # A symmetric tensor window at the waist bounds |speed_t/speed_0-1|.
+    # At time zero its norm is exactly constant. Hence Q-P has one sign.
+    e=A('.000610'); ratio=((1+e)/(1-e)).sqrt()
+    slack=(period*(ratio-1)**2/2).upper()
+    result=dict(period=str(period),q_minus_p_slack=str(slack),matrix_entry_error=str(remainder),
+                cosine_coefficients=[str(x) for x in coeff])
+    (out/'actual-horizontal-waist-energy-time-coefficients.json').write_text(json.dumps(result,indent=2)+'\\n')
+    print('TRUE T18 HORIZONTAL WAIST ENERGY COSINE COEFFICIENTS',json.dumps(result),flush=True)
+
 def run(options, root, out, cfg, raw):
     ctx.prec = options['precision']
     settings = options['joint_time_sections']['all_time_mirror_perimeters']
+    if settings.get('true_waist_energy_matrix'):
+        return true_waist_energy_matrix(root,out,cfg,raw)
     if settings.get('five_quantity_only'):
         return five_quantity_prices(root,out,options['joint_time_sections']['area_extrema_archive'])
     if 'area_extrema_archive' in options['joint_time_sections']:
