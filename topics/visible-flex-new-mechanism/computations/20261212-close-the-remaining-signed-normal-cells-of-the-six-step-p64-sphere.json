@@ -2,20 +2,20 @@
   "six_p64": {
     "pieces": 32,
     "time_depth": 2,
-    "levels": 2,
+    "levels": 3,
     "batch": 16000,
     "real_moment_grid": 80,
     "endpoint_transfer_already_enclosed": true,
     "start_at_the_actual_retained_grid": true,
-    "probe_retained_focal_points": 0,
-    "old_remaining": 2939,
+    "probe_retained_focal_points": 96,
+    "old_remaining": 3688,
     "physical_archive": [
       16582677104,
       "138f70d7d320ae6776c20a694b5459f54a2b048ac96506e164e666ff3abde61d"
     ],
     "retained_archive": [
-      16585632882,
-      "973975f6f4331ca3ea8b1305faa6b6638c410a8a186d1d1b4e362b3b88b41687"
+      16586955188,
+      "6fb0fd3beb422602f2f0b5c11ebec1b5a1a6bb633e7b635a1906e99da63cce9a"
     ],
     "previous_correlated": true
   }
