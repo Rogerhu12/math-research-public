@@ -317,3 +317,5 @@
 - R940 已证明 [同刻体积差和三份真网格](results/R940-a-specified-common-witness-time-and-three-material-meshes-on-the-linked-disk-path.md) t=431/432标差>.8960395135、代数体积增>.0117691382；若初管.29866且嵌入则异像差>.0004764096。整时证在复查。
 
 - R940 已证明 [真实变号腰与原定二元度量](results/R940-the-sign-changing-waist-has-a-uniform-exact-annulus-for-the-prescribed-central-disk-metric.md) 横向二喷乘.948，指定修后中盘g，整时同宽精确厚环、D₀<2.98、材差>.897且异像。要接闭帽。
+
+- R940 已证明 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。

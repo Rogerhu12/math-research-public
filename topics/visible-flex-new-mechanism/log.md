@@ -471,3 +471,5 @@
 - 2026-12-12 02:03:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[三次实插值加极峰](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#correcting-the-interior-polar-contact-of-the-thirty-seven-position-cubic) 217时谱.002240、焦1.00752转至v=.18937。 查中纬极值。
 
 - 2026-12-12 02:07:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 [原五姿首跨真腰越界](notes/R940-nonlinear-waist-reconstruction-and-the-original-comparison-on-enlarged-physical-families.md#the-nonremovable-focal-contact-in-the-first-quintic-span) 13/17阶均余12焦；.298685×横向曲率>1.027。检查首跨物理修正和补盘。
+
+- 2026-12-12 02:10:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五实腰的解析钟](results/R940-an-analytic-clock-through-the-five-turns-with-two-uniform-curvature-bounds-and-exact-jet-interpolation.md) 普通四次会使q<−.5229；固定首谐线性，另七维可无约束插值，保全时腰两焦及任意相容时喷。 接实物三阶切支与连续补盘。
