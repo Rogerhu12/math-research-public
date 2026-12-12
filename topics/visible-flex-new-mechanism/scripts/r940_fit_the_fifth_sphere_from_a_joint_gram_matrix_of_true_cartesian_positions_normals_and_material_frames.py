@@ -848,7 +848,15 @@ def advance_initial_ellipsoid(initial_world,grid,cylinder,r,output,hpath,gpath,t
                                                                     prices=list(directory.rglob('fully-separated-paired-variable-fifth-sphere-metric-frames.json'))
                                                                     if len(prices)!=1:raise ValueError('the six complete paired-frame world candidates are required')
                                                                     paired=prices[0]
-                                                                return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'paired-speed-local-hull',merit,local_report=latest[0],paired_report=paired)
+                                                                signed_report=None
+                                                                signed_gain=None
+                                                                if config.get('release_later_signed_chords_after_the_returned_material_cover'):
+                                                                    name='fifth-sphere-true-world-chords-on-the-entire-material-cap-after-the-paired-frame-half-step.json'
+                                                                    candidates=list(directory.rglob(name))
+                                                                    if len(candidates)!=1:raise ValueError(f'expected one {name} in {directory}, found {candidates}')
+                                                                    signed_report=candidates[0]
+                                                                    signed_gain=config['signed_material_chord_parent_gain']
+                                                                return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'paired-speed-local-hull',merit,local_report=latest[0],paired_report=paired,signed_report=signed_report,signed_parent_gain=signed_gain)
                                                             return local_hulls.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],restored[0],grid,contact,r,out/'new-local-hull-chord-budgets',merit)
                                                         return hull_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],layers[0],grid,contact,r,out/'convex-hull-sections-and-common-initial-metric',merit)
                                                     return rim_fields.run(parent,trials[0],runs[0],applied[0],aff[0],physical[0],induced[0],attained[0],moved[0],grid,contact,r,out/'interior-exterior-waist-fields',merit)
