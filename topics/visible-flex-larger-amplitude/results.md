@@ -67,3 +67,5 @@
 - [R2477](results/R2477-all-time-transverse-material-annulus.md) 原面 x 在 [.273232,1.056029] 内整环全时两支都满足 dx(v)dz(v)>1/16。
 
 - [R2463](results/R2463-four-common-characteristic-times-forced-by-the-native-tile-poses.md) R2246 第 3 组两处肩带材料线元均强制任意连续延拓至少四次成为渐近线元。
+
+- [R2240](results/R2240-the-exact-waist-circumference-and-its-transverse-second-length-variation-coexist-on-one-thick-closed-motion.md) 腰周度量和横向平行圈长度二阶变分同时精确，标定面全时 reach>.33077493。
