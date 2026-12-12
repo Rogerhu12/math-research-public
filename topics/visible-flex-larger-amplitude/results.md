@@ -23,3 +23,5 @@
 - [R2954](results/R2954-free-normals-by-dual-inequalities.md) 原 R2151 不必冻结新法向。全时存在性的一个充分条件仅需核范数积分；反例在归一化后曲率乘数总量 <4×10⁻⁶，且与原极标架配对的亏损 <8.68×10⁻⁹。
 
 - [R2958](results/R2958-joint-initial-strict-at-31-over-48.md) 以同一 w,M 联立初面为准，31/48 整球从 >1/35 ppb 降至 (1/110,.01) ppb。可接上保持幅度的全时嵌入，其他钟、整时误差及厚度仍待。
+
+- [R2962](results/R2962-a-support-alternative-for-whole-movie-descent.md) 初面固定时，若在每个正钟有一点在所有双接触切面内侧、各同号重根接触切面外侧，则全程峰可严格下降。允许整片双接触与奇异应力。
