@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：fa1c3148b054addbe7aaf003fbb173d276d98278
+最近读过的提交：69c93ff733b306842feea3e32f1adb2366304d56
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。其他已付固定例在 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -31,10 +31,10 @@ R2391–2429 两型正则周期最低赋值 $s_r$，得无损 Pfaffian 理想与
 
 ## 新增数学结论
 
-### R2540：Sharp-period genus-one splitting of an explicit two-place cyclic algebra on every old-point candidate
-
-高斯两曲线固定双点及分裂环面扩张，对真点筛出的惰性 $\ell$，显式循环除代数由亏格一曲线劈开，常数 Brauer 核无多余，period=index 为真点所迫最小值，有同度闭点及正规模型。尚需去掉一个对双点不可见的支撑处。[完整证明](results/R2540-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md)。
-
 ### R2541：A natural boundary at the critical radius from finite ordinary tests of increasing length
 
 在每个分裂 $p$ 仅取一个有限首格检验长度 $J_p$，可预先一次选定。对全局整的 $A=Uf(X)$，若在开单位盘全纯并通过几乎所有这些有限检验，则只要能穿过圆周任何一小段作解析延拓，就必为原 $C$ 的倍数。用增大共形半径、首非零整系数及代数分支有限迹检验，亦适用于有限 $K$ 线性组合。[完整证明](results/R2541-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md)。
+
+### R2542：The full native ring-class orbit lattice and every primitive study-power character from a complete unit Heegner derivative
+
+完整单位读数使含全部 Hilbert $p$ 部分的双惯性范数商饱和嵌入实际 Heegner 点群，两惯性均非平凡的每个 $p$ 幂角色皆有非零点与非零 $L'$。读数赋值 $v<m$ 时，两惯性全部消失的阶数层数之和至多 $v$，共同角色核阶至多 $p^v$；可先取任意与惯性乘积交平凡的子群范数。[完整证明](results/R2542-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md)。

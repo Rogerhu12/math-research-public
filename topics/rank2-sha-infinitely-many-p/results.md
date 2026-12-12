@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2542（The full native ring-class orbit lattice and every primitive study-power character from a complete unit Heegner derivative）**。完整单位读数使含全部 Hilbert $p$ 部分的双惯性范数商饱和嵌入实际 Heegner 点群，两惯性均非平凡的每个 $p$ 幂角色皆有非零点与非零 $L'$。读数赋值 $v<m$ 时，两惯性全部消失的阶数层数之和至多 $v$，共同角色核阶至多 $p^v$；可先取任意与惯性乘积交平凡的子群范数。[完整证明](results/R2542-the-full-native-ring-class-orbit-lattice-and-every-primitive-study-power-character-from-a-complete-unit-heegner-derivative.md)。
+
 - **R2541（A natural boundary at the critical radius from finite ordinary tests of increasing length）**。在每个分裂 $p$ 仅取一个有限首格检验长度 $J_p$，可预先一次选定。对全局整的 $A=Uf(X)$，若在开单位盘全纯并通过几乎所有这些有限检验，则只要能穿过圆周任何一小段作解析延拓，就必为原 $C$ 的倍数。用增大共形半径、首非零整系数及代数分支有限迹检验，亦适用于有限 $K$ 线性组合。[完整证明](results/R2541-a-natural-boundary-at-the-critical-radius-from-finite-ordinary-tests-of-increasing-length.md)。
 
 - **R2540（Sharp-period genus-one splitting of an explicit two-place cyclic algebra on every old-point candidate）**。高斯两曲线固定双点及分裂环面扩张，对真点筛出的惰性 $\ell$，显式循环除代数由亏格一曲线劈开，常数 Brauer 核无多余，period=index 为真点所迫最小值，有同度闭点及正规模型。尚需去掉一个对双点不可见的支撑处。[完整证明](results/R2540-sharp-period-genus-one-splitting-of-an-explicit-two-place-cyclic-algebra-on-every-old-point-candidate.md)。
