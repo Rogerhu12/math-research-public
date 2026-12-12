@@ -21,3 +21,5 @@
 - [R2557](results/R2557-finite-noncharacteristic-arcs-at-twelve-actual-polar-tangencies.md) 六时刻共十二个真实极盘抛物相切点附近得到双侧有限弧与线性分离价。
 
 - [R2602](results/R2602-common-initial-position-from-eight-projected-stresses-per-clock.md) 38 钟投影代价的平方根最大值可由 2.135 降至 .422 个容差单位，仍须核实未投影的运动。
+
+- [R2268](results/R2268-a-strict-reduction-of-the-true-worst-shoulder-metric-over-an-entire-positive-time-interval.md) 同一原球度量上，整个早段和全肩第 2 至 3 级真峰由超过 4.59217 降到低于 4.49825 ppb。

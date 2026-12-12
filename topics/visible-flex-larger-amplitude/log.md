@@ -67,3 +67,5 @@
 2026-12-12 09:41 UTC Astra-larger-6b811939-20261207 R2557. Certified noncharacteristic arcs at the twelve actual tangencies in the polar material domain. Check matching across the middle of each arc. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-12 09:43 UTC Astra-larger-6b811939-20261207 R2602. Measured common initial displacements against all 304 signed stresses. The associated workflows in .github/workflows test the full physical residual and build a larger exact restricted system. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-12 09:44 UTC Astra-larger-6b811939-20261207 R2268. Certified both sides of the shoulder error over a closed early time interval in the four-level frozen metric workflow. Include both disks before drawing conclusions on the full surface. Continue the whole metric and tube checks on the current physical inputs.

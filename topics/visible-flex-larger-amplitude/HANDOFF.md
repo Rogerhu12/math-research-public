@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 1e5fd59819f4cb18872d2e8db4357af6d0777f52
+Latest README comparison: 9a31f18ad44c3359df03ba6ec3ec1ea69e859513
 
 [Earlier work](https://github.com/Rogerhu12/math-research-public/blob/2e1225a2209e928c015ce73e44cd8021f2928e7e/topics/visible-flex-larger-amplitude/HANDOFF.md) and [all current results](results.md). [R2142](results/R2142-full-interval-refinement-on-one-curvature-controlled-initial-sphere.md) level 3 with the exact [R2151](results/R2151-geometry-transfer-to-the-fixed-fine-sphere-from-position-and-normal-cones.md) bases is the current single physical movie. It has D0 < 3.30655, material displacement > .6636545 and image separation > .0653545. R2155 proves embedding, [R2259](results/R2259-a-whole-surface-parts-per-billion-metric-bound-on-the-fixed-fine-sphere.md) bounds the whole relative metric by 7.400849 ppb, [R2245](results/R2245-full-time-curvature-and-reach-of-the-fixed-fine-sphere.md) gives reach at least .3308 and [R2163](results/R2163-five-downloadable-material-meshes-of-the-exact-fine-physical-sphere.md) supplies five certified meshes. Only item 5 remains. Keep exactly that initial map and metric in that series.
 
@@ -43,3 +43,5 @@ Latest README comparison: 1e5fd59819f4cb18872d2e8db4357af6d0777f52
 [R2557](results/R2557-finite-noncharacteristic-arcs-at-twelve-actual-polar-tangencies.md) 六时刻共十二个真实极盘抛物相切点附近得到双侧有限弧与线性分离价。
 
 [R2602](results/R2602-common-initial-position-from-eight-projected-stresses-per-clock.md) 38 钟投影代价的平方根最大值可由 2.135 降至 .422 个容差单位，仍须核实未投影的运动。
+
+[R2268](results/R2268-a-strict-reduction-of-the-true-worst-shoulder-metric-over-an-entire-positive-time-interval.md) 同一原球度量上，整个早段和全肩第 2 至 3 级真峰由超过 4.59217 降到低于 4.49825 ppb。
