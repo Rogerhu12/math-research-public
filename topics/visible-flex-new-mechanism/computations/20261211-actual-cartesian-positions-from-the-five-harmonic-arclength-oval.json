@@ -5,7 +5,7 @@
  "start_K": -0.25,
  "pole_curvature": 1.4904758947841807,
  "length": 2.285732426255858,
- "R": 0.298732,
+ "R": 0.298743,
  "knots": [
   0,
   0.008,
@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Integrate all four geometric scalars and their six ambient polynomial corrections on each full reflected disk. Prove a quantitative right inverse, including expansion of the central representative, with an exact scale conversion.",
+ "continuation": "Verify all seventeen actual poses with the physically displaced middle as the only metric. The new native radial inclusion keeps each pose only once, preserving the exact paired polynomial Gram difference, the immersion and cylinder margins, both curvatures, and the initial radius.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -84,7 +84,7 @@
  "first_motion": 0,
  "start_eta": 0,
  "modes": 27,
- "outer": 1.493612,
+ "outer": 1.49358,
  "speed_knots": [
   0,
   0.032,
@@ -183,15 +183,15 @@
   16
  ],
  "fit": [],
- "limit": 0.000072,
+ "limit": 0.000074,
  "ng": 1,
- "quadrant": 240,
+ "quadrant": 480,
  "depth": 19,
  "max_angle": 13,
- "order": 17,
+ "order": 16,
  "trial_depth": 22,
  "mark_tolerance": 1e-10,
- "stop_after": 16,
+ "stop_after": 25,
  "waist": 12,
  "point_pressure": 112,
  "introduce": false,
@@ -415,18 +415,5 @@
    0.986
   ]
  },
- "full": 241,
- "witnesses": [
-  [
-   0.3058039993,
-   0.7577865092155
-  ],
-  [
-   0.239743997,
-   0.6381360007
-  ]
- ],
- "method": 12,
- "positive": "five-term Taylor enclosure of the turning rate from the panel center",
- "lines_only": false
+ "full": 241
 }
