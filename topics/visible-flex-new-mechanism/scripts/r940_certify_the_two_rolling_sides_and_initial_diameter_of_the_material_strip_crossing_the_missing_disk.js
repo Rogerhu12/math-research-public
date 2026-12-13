@@ -2,10 +2,10 @@
 const {phaseCells,makeSharedLatitudeTable,certifiedBase}=require('./r940_check_the_complete_nonlocal_ordinary_and_opposite_rolling_balls_of_the_revised_screw_meridian.js');
 const {controls}=require('./r940_keep_a_straight_exterior_channel_through_a_real_compact_inner_rolling_body_over_every_revised_screw_pitch.js');
 
-function checkStrip(b,table,nb,keep,diameter=false){
+function checkStrip(b,table,nb,keep,diameter=false,region=[321,335,620]){
  const {I,Q,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=b.g;
- const {cells,midpoints,om,h,dt}=table,F=cells.length,R=Q(87,100),S=Q(62,100);
- const first=321*F/384,last=335*F/384;
+ const {cells,midpoints,om,h,dt}=table,F=cells.length,R=Q(87,100),S=Q(region[2],1000);
+ const first=region[0]*F/384,last=region[1]*F/384;
  if(!Number.isInteger(first)||!Number.isInteger(last))throw Error('invalid strip grid');
  const near=sq(Q(92,100))[0],stationaryNear=sq(mul(pi,Q(92,100)))[0],wall=sq(scale(R,2))[1],D2=sq(Q(690,100))[0];
  const absv=a=>Math.max(Math.abs(a[0]),Math.abs(a[1])),dot=(p,q)=>add(add(mul(p[0],q[0]),mul(p[1],q[1])),mul(p[2],q[2]));
@@ -89,9 +89,9 @@ function stripCells(b,cfg,lo,hi,F,subdivision){
 }
 
 
-function projectedStrip(t,g,F,nb){
+function projectedStrip(t,g,F,nb,region=[321,335,620]){
  const {I,Q,add,sub,mul,trig}=g;
- const w0=321*F/384,w1=335*F/384,S=Q(62,100);
+ const w0=region[0]*F/384,w1=region[1]*F/384,S=Q(region[2],1000);
  const world=[],midpoints=[];
  for(let k=0;k<nb;k++){
    const s=[mul(S,Q(k,nb))[0],mul(S,Q(k+1,nb))[1]],arg=mul(t.H.om,s),c=trig(arg,true),n=trig(arg,false),dz=mul(t.H.h,s);
@@ -105,13 +105,13 @@ function projectedStrip(t,g,F,nb){
  return {world,midpoints,anchor:t.anchor,dt:t.dt};
 }
 
-function checkPoles(F=768,subdivision=16,nb=32){
+function checkPoles(F=768,subdivision=16,nb=32,region=[321,335,620]){
  const {relativeTongueTable}=require('./r940_attach_a_positive_width_material_arm_with_six_terminal_rigid_motion_controls_to_the_revised_screw.js');
  const {positiveSector,negativeSector}=require('./r940_bound_one_connected_rigid_disk_outside_a_single_angular_gap_on_the_two_pole_screw_handle.js');
  const {base,cfg}=certifiedBase(),b=makeSharedLatitudeTable(base,F,subdivision),{Q}=base.g,positive=positiveSector(base),negative=negativeSector(base,true);
  const {checkTable}=require('./r940_fit_a_solid_connected_rolling_center_core_between_the_two_polar_disks_on_the_screw_motion.js');
  const box=(lo,hi,initial)=>{
-   const t=relativeTongueTable(b,cfg,lo,hi,F,subdivision,121,192),strip=projectedStrip(t,base.g,F,nb),core=checkTable(base,strip,initial);
+   const t=relativeTongueTable(b,cfg,lo,hi,F,subdivision,121,192),strip=projectedStrip(t,base.g,F,nb,region),core=checkTable(base,strip,initial);
    return [positive.test(strip,initial),negative.test(strip,initial),{bad:core.bad,worst:core.best,worstD:Math.max(...core.best),count:strip.world.length*4}];
  };
  const first=box(...Q(-245,1000),true),rows=[];
@@ -179,6 +179,66 @@ function fixedMarksAndArea(){
  return {marks,area:mul(area,d),negative:mul(negative,d)};
 }
 
-if(require.main===module){const z=verifyBlocks();const p=checkPoles(),marks=fixedMarksAndArea();console.log(JSON.stringify({z,p,marks}));if(z.initial.unresolved||z.rows.some(v=>v.unresolved))throw Error('missing material pairs');}
-module.exports={checkStrip,refine,stripCells,projectedStrip,checkPoles,verifyBlocks,fixedMarksAndArea};
 
+
+const regions=[[311,314,664],[314,315,683],[315,316,701],[316,317,718],[317,318,734],[318,319,754],[319,320,772],[320,321,789],[321,348,805]];
+function verifyWide(first,last,single=null){
+ const {base,cfg}=certifiedBase(),{Q}=base.g,geom=new Map(),rows=[];
+ function table(F,lo,hi){if(!geom.has(F))geom.set(F,makeSharedLatitudeTable(base,F,16));return stripCells(geom.get(F),cfg,lo,hi,F,16);}
+ function cover(a,b,diameter){
+   const row={a,b,diameter,unresolved:0,visits:0,n:0,maxF:0,examples:[]};
+   function visit(k,n,level,keep){
+     const lo=Q(a*n+(b-a)*k,1000*n)[0],hi=Q(a*n+(b-a)*(k+1),1000*n)[1],F=384*2**level,nb=8*2**level,t=table(F,lo,hi);
+     row.n++;row.maxF=Math.max(row.maxF,F);
+     const bad=regions.map((region,j)=>{if(keep&&!keep[j].length)return [];
+       const q=checkStrip(base,t,nb,keep?keep[j]:undefined,diameter,region);row.visits+=q.visits;return q.bad;});
+     if(bad.every(q=>q.length===0))return;
+     const width=(b-a)/n,goal=hi<.65?12:hi<1.26?5:hi<1.46?2:1;
+     if(width>goal&&((level===0&&width>goal*3)||level>=1)){visit(2*k,2*n,level,bad);visit(2*k+1,2*n,level,bad);return;}
+     if(level<3){visit(k,n,level+1,bad.map(q=>refine(q,2,nb)));return;}
+     if(b>a&&width>.25){visit(2*k,2*n,level,bad);visit(2*k+1,2*n,level,bad);return;}
+     for(let j=0;j<bad.length;j++){row.unresolved+=bad[j].length;if(bad[j].length&&row.examples.length<6)row.examples.push([lo,hi,F,nb,j,bad[j][0]]);}
+   }
+   visit(0,1,0,null);return row;
+ }
+ if(single!==null)return cover(single,single,false);
+ const initial=first===0?cover(-245,-245,true):null;
+ for(let i=first;i<Math.min(last,controls.length-1);i++){
+   const a=controls[i].h,b=controls[i+1].h,n=Math.ceil((b-a)/(b<650?70:b<1260?35:b<1460?15:8));
+   let block={a,b,n:0,visits:0,unresolved:0,maxF:0,examples:[]};for(let k=0;k<n;k++){
+     const q=cover(a+Math.floor((b-a)*k/n),a+Math.floor((b-a)*(k+1)/n),false);
+     for(const key of ['n','visits','unresolved'])block[key]+=q[key];
+     block.maxF=Math.max(block.maxF,q.maxF);block.examples.push(...q.examples.slice(0,2));
+   }
+   rows.push(block);if(typeof notify==='function')notify(block);
+ }
+ return {initial,rows};
+}
+
+module.exports={regions,checkStrip,refine,stripCells,projectedStrip,checkPoles,verifyBlocks,verifyWide,fixedMarksAndArea};
+
+
+function profileArea(){
+ const {base}=certifiedBase(),{Q,pi,zero,add,sub,mul,div,neg,scale,root}=base.g,n=256,knots=[[312,645],[314,660],[316,697],[318,730],[320,768],[322,800],[345,800],[347,790]];
+ const dw=mul(pi,Q(4,384*n));let area=zero,negative=zero,positive=zero,minK=Infinity,maxK=-Infinity;
+ for(let j=1;j<knots.length;j++){
+  const [a,lo]=knots[j-1],[b,hi]=knots[j],nt=(b-a)*n,den=1000*nt;
+  for(let i=0;i<nt;i++){
+   const w=mul(pi,Q(4*(a*n+i),384*n)),v=base.analytic.evaluate([w[0],add(w,dw)[1]]);
+   const h0=Q((lo-2)*nt+(hi-lo)*i,den),h1=Q((lo-2)*nt+(hi-lo)*(i+1),den),height=[Math.min(h0[0],h1[0]),Math.max(h0[1],h1[1])];
+   const dA=mul(height,mul(dw,mul(v.j,root(v.K))));
+   const K=neg(div(sub(v.jpp,div(mul(v.jp,v.Kp),scale(v.K,2))),mul(v.j,v.K)));
+   area=add(area,dA);negative=add(negative,mul(dA,[Math.max(0,-K[1]),Math.max(0,-K[0])]));positive=add(positive,mul(dA,[Math.max(0,K[0]),Math.max(0,K[1])]));minK=Math.min(minK,K[0]);maxK=Math.max(maxK,K[1]);
+  }
+ }
+ return {area,negative,positive,minK,maxK};
+}
+if(require.main===module){
+ const broad=process.argv[2]==='profile';
+ const proof=broad?verifyWide(0,controls.length-1):verifyBlocks();
+ const poles=broad?checkPoles(768,16,32,[311,348,805]):checkPoles();
+ const area=broad?profileArea():fixedMarksAndArea();
+ console.log(JSON.stringify({proof,poles,area}));
+ if(proof.initial.unresolved||proof.rows.some(row=>row.unresolved))throw Error('unresolved material pairs');
+}
+module.exports.profileArea=profileArea;
