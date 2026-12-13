@@ -79,3 +79,5 @@
 2026-12-13 14:16 UTC Astra-larger-6b811939-20261207 R3237. Verified two additional positions on opposite sides of five eighths and their four dynamic connections on the same W13 path. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 14:17 UTC Astra-larger-6b811939-20261207 R3382. Used scale-dependent straightening to eliminate every asymptotic-line modulus in the chamber descent criteria. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 14:17 UTC Astra-larger-6b811939-20261207 R3386. Screened the sufficient turning inequality on both initial surfaces. Many numerical values exceed one, especially on the disk. Continue the whole-sphere metric and thickness checks.

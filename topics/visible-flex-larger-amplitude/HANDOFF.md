@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5a7e1446085e0c2896f695b49d97176ae77f2074
+Latest README comparison: 9a625d172524bd71f8d038f55298c4036d0d95b0
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -65,3 +65,5 @@ Latest README comparison: 5a7e1446085e0c2896f695b49d97176ae77f2074
 [R3237](results/R3237-two-accurate-positions-around-five-eighths.md) R2698 新增 .62434375 和 .6266875 附近达标闭弧，共二十六姿，接入段均 <8.28 ppb。
 
 [R3382](results/R3382-straighten-null-directions-before-averaging.md) 负曲区平衡势改用渐近线坐标局部平均，三种分室下降判据均无需负曲区半阶模。
+
+[曲率零线的数值检查](notes/2026-12-13-screen-the-intrinsic-ratio.md) R3374 的内蕴充分条件在两初面均有比值超过 1 的数值迹象，R3378 不需要它。
