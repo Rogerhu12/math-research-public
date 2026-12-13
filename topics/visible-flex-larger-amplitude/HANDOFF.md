@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 2f23763b13ff80757e9bc591685982db9193c0a8
+Latest README comparison: f5216862bf29002b4b28cd61c5a66e94f2fdc609
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
-正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面 R3227 第六次整程真峰下降。R3275 收紧至 1.20<E<1.348765 ppb，除 9、13 段外均 <.84。R3246 给末两档加 5/8，十四姿中十二姿达标，末档 <1.424。R2698 另一初面保二十二姿，R3177、R3185 两条完整闭弧达标，R3218 整程 <20.18 ppb。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
+正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面 R3227 第六次整程真峰下降。R3275 收紧至 1.20<E<1.348765 ppb，除 9、13 段外均 <.84。R3246 给末两档加 5/8，十四姿中十二姿达标，末档 <1.424。R2698 另一初面保二十二姿，R3193 中央达标闭弧覆盖 [.692272,.71906249]，R3185 另有一弧达标，R3218 整程 <20.18 ppb。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
 
 [R3222](results/R3222-intrinsic-flatness-at-an-attached-bend.md) 在解析片内，光滑极限主动线的第一弯点只能在退化临界零曲率点。负曲率有理三角片只需有限阶。
 
@@ -55,3 +55,5 @@ Latest README comparison: 2f23763b13ff80757e9bc591685982db9193c0a8
 [R3189](results/R3189-one-accurate-arc-through-the-next-midpoint.md) R2698 上整段 [.6968020049151551,m+2⁻³⁴] 达标，m≈.7190625，新八次弧 <.00906157 ppb。二十二钟保原图二十张，另两张随新弧。
 
 [R3254](results/R3254-two-more-whole-sphere-crossings-and-four-strict-failures.md) 29/48 与 5/8 均从第三档超标严格降至第四档达标，另四钟给出超标真下界。
+
+[R3193](results/R3193-autonomous-thick-left-arc.md) R2698 固定球的整面达标闭弧左延至 .6922718674957288，右端仍过 .71906249，两腰标半距严格下降 >.01768。保二十二姿、三档同步加密与整程几何，末档全时 <20.18 ppb。

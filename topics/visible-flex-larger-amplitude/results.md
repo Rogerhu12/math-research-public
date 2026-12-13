@@ -65,3 +65,5 @@
 - [R3189](results/R3189-one-accurate-arc-through-the-next-midpoint.md) R2698 上整段 [.6968020049151551,m+2⁻³⁴] 达标，m≈.7190625，新八次弧 <.00906157 ppb。二十二钟保原图二十张，另两张随新弧。
 
 - [R3254](results/R3254-two-more-whole-sphere-crossings-and-four-strict-failures.md) 29/48 与 5/8 均从第三档超标严格降至第四档达标，另四钟给出超标真下界。
+
+- [R3193](results/R3193-autonomous-thick-left-arc.md) R2698 固定球的整面达标闭弧左延至 .6922718674957288，右端仍过 .71906249，两腰标半距严格下降 >.01768。保二十二姿、三档同步加密与整程几何，末档全时 <20.18 ppb。
