@@ -1,5 +1,7 @@
 # Serre uniformity 已证明结果
 
+- [**R2119-simultaneous-trace-zero-lifts-through-complete-odd-towers**](results/R2119-simultaneous-trace-zero-lifts-through-complete-odd-towers.md) 已证明。一处实际四次惯性在辅助域和一批奇系数旋转域上均消失时，任一同时外号元素可保持辅助值、全部剩余矩阵和圆分角色，同时在所有选定完整塔上迹为零。故立方奇退化支不能仅靠加深三幂强迫非零迹
+
 - [**R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold**](results/R2119-a-central-twist-of-the-ternary-action-at-the-two-determinant-threshold.md) 已证明。双行列式退化的立方 J 分支，辅助号为偶时三旋转域判别式必超任意幂。为奇且该域多项式大时，其角色只能是 λδ_r，r 是选中三模四系数且有真实四次惯性。中心扭保留全部分母
 
 - [**R2119-both-ordinary-branches-force-the-full-elementary-ray-quotient**](results/R2119-both-ordinary-branches-force-the-full-elementary-ray-quotient.md) 已证明。相同坏素数须在 H 的模 4p 射线类群全部相关初等二商分裂，秩恰为 2r_a。用连接二挠到 Lie 的同构穿过非约化 Hecke 环，两个分支的惯性限制给满 H¹
