@@ -1,4 +1,3 @@
-# Spatial and temporal proof pass in a fresh Python process.
 """Certify all real affine and cubic time parameters at once on the closed control spheres."""
 from flint import arb as A,arb_mat as Matrix,arb_poly as Poly,ctx
 from pathlib import Path
@@ -276,6 +275,7 @@ def local_coefficients(cfg,scale,extra=False):
     layers=[]
     for j,st in enumerate(cfg["corrections"]):
         if extra and j!=extra:continue
+        if not extra and j==3:continue
         knots=sorted(set(cfg["knots"]+st["add"]))
         m=st["angular"]
         assert cfg["quadrant"]%m==0
@@ -293,16 +293,29 @@ def local_coefficients(cfg,scale,extra=False):
                 if extra==1:
                     x=read("port-%d.npz"%a,cfg["arcfiles"][a])
                     L.extend(np.split(x,2))
-                else:
+                elif extra==2:
                     z=read("quarters-%d.npz"%l,cfg["subfiles"][l])
-                    data=read("ports-repaired.npz" if l==0 else "short-%d.npz"%l,cfg["shortfiles"][l])
                     assert len(z)==5 and not z[0].any() and not z[4].any()
-                    assert len(data)==4
-                    if not l and "replace" in cfg:
-                        data[3,1:]=read("fourth-0.npz",cfg["replace"])
                     L.extend(z[1:4])
-                    for vector in data:
-                        L.extend(vector[1:])
+                else:
+                    cfg["gridtime"]=[]
+                    for w in range(4):
+                        f=Path("link-%d.npz"%w)
+                        co=read(f,cfg["linkfiles"][w])
+                        with np.load(f,allow_pickle=False) as dat:
+                            assert int(dat["w"])==w
+                            t=dat["t"]
+                            assert t[0]==0 and t[-1]==1 and np.min(np.diff(t))>0.
+                            assert len(t)==len(co)
+                            cfg["gridtime"].append([exact(x) for x in t])
+                        if w:
+                            assert np.array_equal(L[-1],co[0])
+                            L.extend(co[1:])
+                        else:
+                            size=operators(knots,m,True)[0].shape[1]
+                            assert np.array_equal(u["level3"][size:size+len(co[0])],co[0])
+                            L.extend(co)
+                    assert not L[-1].any()
             v=np.concatenate(L)
         else:
             v=u['level'+str(j)]
@@ -348,11 +361,6 @@ def axis_increment(p,s):
         W=basis3(v,t,k)
         x+=sum(W[k+q]*C[p][k][6*s,q] for q in range(4))
     return x
-def reflected(M):
-    # Reflect the angular parameter and exchange the horizontal axes.
-    return [[(-v if i%2 else v) for i,v in enumerate(M[k+6 if k%18<6 else k-6 if k%18<12 else k])] for k in range(len(M))]
-
-
 csrc=r'''
 #include <cmath>
 #include <algorithm>
@@ -396,7 +404,7 @@ struct Sym{double a,b,c;};
 struct B{I a,b,c;};
 inline double mid(I x){return .5*(x.l+x.h);}
 #include <vector>
-constexpr int steps=56,size=33*(1+steps*7);
+constexpr int steps=43,size=33*(1+steps*3);
 inline B mean(B x,B y){return {(x.a+y.a)*.5,(x.b+y.b)*.5,(x.c+y.c)*.5};}
 struct Block{
   I eps;
@@ -432,17 +440,17 @@ struct Block{
     if(p>radius){radius=p;target=x;who=arc;}
   }
   bool continuous(const B* p,int level){
-     bool L=both(p[0]),R=both(p[6]);
-     if(!L||!R){if(!L)record(p[0]);if(!R)record(p[6]);return false;}
+     bool L=both(p[0]),R=both(p[2]);
+     if(!L||!R){if(!L)record(p[0]);if(!R)record(p[2]);return false;}
      int j=1;
-     while(j<6&&both(p[j]))j++;
-     if(j==6){count[2]=max(count[2],(long long)level);return true;}
+     while(j<2&&both(p[j]))j++;
+     if(j==2){count[2]=max(count[2],(long long)level);return true;}
      if(level>=9){record(p[j]);return false;}
-     B f[7],g[7],temp[7];
-     for(int k=0;k<7;k++)temp[k]=p[k];
-     for(int k=0;k<7;k++){
-       f[k]=temp[0];g[6-k]=temp[6-k];
-       for(int i=0;i<6-k;i++)temp[i]=mean(temp[i],temp[i+1]);
+     B f[3],g[3],temp[3];
+     for(int k=0;k<3;k++)temp[k]=p[k];
+     for(int k=0;k<3;k++){
+       f[k]=temp[0];g[2-k]=temp[2-k];
+       for(int i=0;i<2-k;i++)temp[i]=mean(temp[i],temp[i+1]);
      }
      return continuous(f,level+1)&&continuous(g,level+1);
   }
@@ -451,8 +459,8 @@ struct Block{
     W=read(0);a=mid(W.a);b=mid(W.b);c=mid(W.c);
     if(a<=0.||c<=0.||a*c<=b*b||!pos(W.a,W.b,W.c))return false;
     u=std::sqrt(a);q=b/u;z=std::sqrt(c-q*q);
-    B H[steps][7];
-    for(int k=0;k<steps;k++)for(int j=0;j<7;j++)H[k][j]=read(1+7*k+j);
+    B H[steps][3];
+    for(int k=0;k<steps;k++)for(int j=0;j<3;j++)H[k][j]=read(1+3*k+j);
     Y={0.,0.,0.};
     for(int trial=0;trial<1;trial++){
        double d=Y.a+Y.b,f=Y.a-Y.b;
@@ -515,30 +523,22 @@ def uniform(v):
     assert 1<=len(v)<=11
     while len(v)<11:v=elevate(v)
     return v
-def controls(X,Y,U,V):
-    def curve(f,g,a,b,sgn):
-        return [[(2*p+q+4*(w+sgn*z))*(one/3) for p,q,w,z in zip(r,s,u,v)] for r,s,u,v in zip(f,g,a,b)]
-    return [X,curve(X,Y,U,V,-1),curve(Y,X,U,V,1),Y]
-def bridgegram(F,W,g0,g1):
-    # Interpolate the degree-six polynomial exactly on seven distinct
-    # time arguments. Subtract the reference in the spatial basis.
-    def difference(P):return [zipsub(x,w) for x,w in zip(P,W)]
-    samples=[difference(g0)]
-    for weights in evaluation:
-        UV=[[sum(F[j][k][m]*weights[j] for j in range(4)) for m in range(len(F[0][k]))] for k in range(3,9)]
-        U=UV[:3];V=UV[3:]
-        samples.append(difference([dots(U,U),dots(U,V),dots(V,V)]))
-    samples.append(difference(g1))
-    out=samples[0][:]
-    for row in inverse[1:6]:
-        for k in range(3):out.append([sum(samples[j][k][m]*row[j] for j in range(7)) for m in range(len(W[k]))])
-    return out+samples[6]
 def prepare():
-    global enclose,inverse,evaluation
+    global enclose
     enclose=kernel()
-    def B(x,n):return [comb(n,j)*x**j*(one-x)**(n-j) for j in range(n+1)]
-    inverse=Matrix([B(A(j)/6,6) if 0<j<6 else [A(int(j==k)) for k in range(7)] for j in range(7)]).inv().tolist()
-    evaluation=[B(A(j)/6,3) for j in range(1,6)]
+def metric(F):
+    U,V=F[3:6],F[6:9]
+    return [dots(U,U),dots(U,V),dots(V,V)]
+def lincomb(X,Y,D,t):
+    return [[(1-t)*x+t*y+d for x,y,d in zip(r,s,w)] for r,s,w in zip(X,Y,D)]
+def gram(P,Q,W,G,H):
+    # Middle Bernstein coefficient of affine-time Gram.
+    delta=[zipsub(b,a) for a,b in zip(P,Q)]
+    q=metric(delta)
+    a=[zipsub(b,c) for b,c in zip(G,W)]
+    b=[zipsub(d,c) for d,c in zip(H,W)]
+    mid=[[(u+v-w)*(one/2) for u,v,w in zip(x,y,z)] for x,y,z in zip(a,b,q)]
+    return a+mid+b
 def panels(j,p,which,n):
     m,C=which
     nt=cfg['quadrant'];q=j*m//nt
@@ -551,7 +551,35 @@ def combine(X,Y,A0,B0,D,t):
     U=4*t*(1-t);V=U*(2*t-1)
     return [[(1-t)*x+t*y+U*a+V*b+d for x,y,a,b,d in zip(r,s,g,h,w)]
             for r,s,g,h,w in zip(X,Y,A0,B0,D)]
-
+def push_vertex(j,k,node,end,choice):
+    # Unitless spatial controls, before the common scale.
+    i=[32,41].index(node)
+    mid=[4,12][i]
+    assert mid-2<=j<mid+2
+    w=cfg["bumps"][choice]
+    r=w["knots"]
+    assert r[0]<=k<r[-1]
+    l=max(a for a in range(4) if r[a]<=k)
+    times=[A(-3),A(-2),A(-1)]+[cfg["mesh"][h] for h in r]+[one,2*one,3*one]
+    d=cfg["mesh"][k];b=cfg["mesh"][k+1]
+    U=[A(2*a+1)/12 for a in range(6)]
+    L=Matrix([[comb(5,j)*v**j*(1-v)**(5-j) for j in range(6)] for v in U]).inv()
+    Y=L*Matrix([[basis3(d+(b-d)*v,times,l)[3]] for v in U])
+    s=Poly([A(j-mid)+one/2,one/2])
+    if j<mid:s=-s
+    weight=(Poly([A(2)])-s)**3
+    if j in (mid-1,mid):weight=weight-4*(Poly([one])-s)**3
+    weight=weight*(A(str(w["amp"][i]))/6)
+    field={}
+    for a,n in enumerate(cfg["directions"][i]):
+        for p in range(6):
+            q=weight*(Y[p,0]*A(str(n)))
+            field[k*18+6*a+p]=[q[m] for m in range(4)]
+    m=make_field(field_rows(field,k),k,cfg,False,False)[0]
+    return [zipadd(r,x) for r,x in zip(end,m)]
+def field_rows(field,k):
+    data=[None]*(k*18)
+    return data+[field[k*18+a] for a in range(18)]
 def jets(B,k,compute=False):
     U=cfg['mesh'];dv=U[k+1]-U[k]
     X=[[Poly(r) for r in B[18*k+6*i:18*k+6*(i+1)]] for i in range(3)]
@@ -566,7 +594,7 @@ def metric(F):
     return [dots(U,U),dots(U,V),dots(V,V)]
 def check(v,k,j,stats,record):
     flat=[p for row in v for p in uniform(row)]
-    assert len(flat)==33*(1+56*7)
+    assert len(flat)==33*(1+43*3)
     accepted=0
     def solve(x,y,depth):
         nonlocal accepted
@@ -597,43 +625,38 @@ def process(section,angles_left,angles_right):
     ids=cfg["ids"][1:]+[18]
     active=list(range(cfg["first"],cfg["last"]))
     needed=set([18]+sum([cfg['pairs'][i] for i in active],[]))
-    def panel(j,rev):
-        transform=reflected if rev else (lambda a:a)
-        poses={i:transform(full_panel(p,j)) for p,i in enumerate(ids) if i in needed}
-        extra=[]
-        for key in range(len(active)):
-            extra.append([transform(M) for M in panels(j,key,ports,2)+panels(j,key,shorts,11)])
-        return poses,extra
-    for j in range(section,cfg["quadrant"]//2,4):
-        start= time.monotonic()
-        sets=[panel(j,False),panel(cfg['quadrant']-j-1,True)]
+    for j in range(angles_left,angles_right):
+        def fields(M,compute=True):
+            return [jets(M,k,compute) for k in range(len(d)-1)]
+        posed={i:fields(full_panel(p,j)) for p,i in enumerate(ids) if i in needed}
+        U,V=[fields(M,False) for M in panels(j,0,ports,2)]
+        aux=[fields(M,False) for M in panels(j,0,shorts,3)]
+        verts=[fields(M,False) for M in panels(j,0,lines,len(lines[1]))]
         for k in range(len(d)-1):
-            W=jets(sets[0][0][18],k,True)[1]
-            rows=W[:]
-            for pose,extra in sets:
-                posed={i:jets(M,k,True) for i,M in pose.items()}
-                for key,p in enumerate(active):
-                    i,r=cfg["pairs"][p]
-                    U,V,*aux=[jets(M,k)[0] for M in extra[key]]
-                    X,g=posed[i];Y,h=posed[r]
-                    first,mat=X,g
-                    for w in range(4):
-                        if w==3:last,tensor=Y,h
-                        else:
-                            last=combine(X,Y,U,V,aux[w],A(w+1)/4)
-                            tensor=metric(last)
-                        F=controls(first,last,aux[3+2*w],aux[4+2*w])
-                        rows+=bridgegram(F,W,mat,tensor)
-                        first,mat=last,tensor
-            ok,idx=check(rows,k,j,stats,fails)
-            stats["worst"+str(idx)]+=1
-            if not ok:
-                stats["missing"]+=1
-                if len(fails)<5:log("MISS",example=fails[-1])
+            X,g=posed[0][k];Y,h=posed[2][k];W=posed[18][k][1]
+            A0=U[k][0];B0=V[k][0]
+            first=X
+            counter=0
+            start=lincomb(X,Y,verts[0][k][0],zero)
+            mat=metric(start)
+            data=W[:]
+            for w in range(4):
+                finish=Y if w==3 else combine(X,Y,A0,B0,aux[w][k][0],A(w+1)/4)
+                for t in cfg['gridtime'][w][1:]:
+                    counter+=1
+                    end=lincomb(first,finish,verts[counter][k][0],t)
+                    if 13<=k<17 and (counter==32 and 2<=j<6 or counter==41 and 10<=j<14):
+                        end=push_vertex(j,k,counter,end,0)
+                    tensor=metric(end)
+                    data+=gram(start,end,W,mat,tensor)
+                    start,mat=end,tensor
+                first=finish
+            assert len(verts)==counter+1==44
+            passed,mode=check(data,k,j,stats,fails)
+            stats["worst"+str(mode) if passed else "failed"]+=1
             stats["cells"]+=1
         stats["angles"]+=1
-        del sets
-        if j%12==section:log("HARD",j=j,stats=dict(stats),panel=time.monotonic()-start,elapsed=time.monotonic()-begin)
+        if j%12==section:log("SWEEP",j=j,counter=stats,seconds=time.monotonic()-begin)
         if len(fails)>cfg["stop_after"]:break
     jobs_out.put((section,stats,fails))
 def watched(*args):
@@ -644,7 +667,7 @@ def watched(*args):
         jobs_out.put((args[0],None,None))
         raise
 def main():
-    global cfg,coeff,models,waist_k,jobs_out,begin,layers,ports,shorts,bounds
+    global bounds,cfg,coeff,models,waist_k,jobs_out,begin,layers,ports,shorts,lines
     prepare()
     import multiprocessing as mp
     cfg=json.loads(Path(sys.argv[1]).read_text());out=Path(sys.argv[2]);out.mkdir(exist_ok=True)
@@ -673,11 +696,14 @@ def main():
     layers=local_coefficients(cfg,scale)
     ports=local_coefficients(cfg,scale,1)
     shorts=local_coefficients(cfg,scale,2)
+    lines=local_coefficients(cfg,scale,3)
+    layers.append(lines)
     dx+=axis_increment(0,0);dy+=axis_increment(0,1)
+    layers.pop()
     log("PATCH_WAIST",scale=str(scale),x=str(dx*scale),y=str(dy*scale),gap=str((dx-dy)*scale),spans=len(cfg['mesh'])-1)
-
-    bounds=[native_data([A(v)/1000000,A(0)/1000000]) for v in cfg['ppm']]
-    assert nt%8==0 and cfg['first']==1 and cfg['last']==8
+    assert dx-dy>cfg["radius"]*3/5
+    bounds=[native_data([A(v)/1000000,zero]) for v in cfg["ppm"]]
+    assert nt==240 and cfg["first"]==0 and cfg["last"]==1
     jobs_out=mp.get_context("fork").Queue()
     children=[]
     for k in range(4):
@@ -685,7 +711,7 @@ def main():
         z.start();children.append(z)
     stats=Counter();fails=[];seen=set()
     for _ in children:
-        k,badges,why=jobs_out.get(timeout=18200)
+        k,badges,why=jobs_out.get(timeout=20000)
         if badges is None:
             for p in children:p.terminate()
             raise AssertionError(k)
@@ -699,7 +725,8 @@ def main():
         p.join();assert p.exitcode==0
     assert len(seen)==4
     result=dict(first=cfg["first"],last=cfg["last"],stats=dict(stats),bad=sorted(fails),quadrant=nt,ppm=cfg["ppm"])
-    dest=out/"clock.json";dest.write_text(json.dumps(result))
+    dest=out/"disks.json";dest.write_text(json.dumps(result))
     result.pop("bad")
-    log("STATIC_CLOCK",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k,w) for j,p,k,w,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
+
+    log("CHORD_CLOCK",**result,examples=sorted(fails)[:8],ranges=sorted(set((p,k,w) for j,p,k,w,*u in fails))[:50],sha=hashlib.sha256(dest.read_bytes()).hexdigest(),seconds=time.monotonic()-begin)
 if __name__=="__main__":main()
