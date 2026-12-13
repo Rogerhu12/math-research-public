@@ -1,0 +1,481 @@
+name: Bound the geometry-safe full motion on 6272 refined time intervals using signed whole-sphere prices
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-subdivide-the-geometry-safe-393-blend-clock-with-directed-root-prices.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-time-signed-scale
+          run-id: 48960814943
+          github-token: ${{ github.token }}
+          path: scale
+      - uses: actions/download-artifact@v4
+        with:
+          name: global-high-clock-cover
+          run-id: 48965908886
+          github-token: ${{ github.token }}
+          path: cover
+      - uses: actions/download-artifact@v4
+        with:
+          name: explicit-signed-time-clearance
+          run-id: 48973941298
+          github-token: ${{ github.token }}
+          path: signed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: movie
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-near-*
+          run-id: 48985260262
+          github-token: ${{ github.token }}
+          path: near
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole393-true-native-geometry
+          run-id: 48985324151
+          github-token: ${{ github.token }}
+          path: geometry
+      - uses: actions/download-artifact@v4
+        with:
+          name: whole393-true-differential
+          run-id: 48977807956
+          github-token: ${{ github.token }}
+          path: coarse
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical-native-time393-*
+          run-id: 48997755090
+          github-token: ${{ github.token }}
+          path: signedtime
+      - uses: actions/download-artifact@v4
+        with:
+          name: physical-early-common-contact
+          run-id: 48979550675
+          github-token: ${{ github.token }}
+          path: hard
+      - uses: actions/download-artifact@v4
+        with:
+          name: common-scaled-envelope
+          run-id: 48977667362
+          github-token: ${{ github.token }}
+          path: optimal
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          github-token: ${{ github.token }}
+          path: geocells
+      - uses: actions/download-artifact@v4
+        with:
+          name: all-time-geometric-step-for-four-real-fields
+          run-id: 48968686027
+          github-token: ${{ github.token }}
+          path: connection
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-far-*
+          run-id: 48985260262
+          github-token: ${{ github.token }}
+          path: far
+      - uses: actions/download-artifact@v4
+        with:
+          name: rootwise-physical-393-curvature
+          run-id: 49042834457
+          github-token: ${{ github.token }}
+          path: .
+      - uses: actions/download-artifact@v4
+        with:
+          name: optimized-nested-197-and-393-witnesses
+          run-id: 48995238459
+          github-token: ${{ github.token }}
+          path: point
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16647831930,16647450307,16646164647
+          run-id: 49040615146
+          github-token: ${{ github.token }}
+          path: tensor
+      - name: Optimize shared shape and similarity on every temporal subcell
+        run: |
+          python -m pip install --quiet python-flint==0.8.0 numpy==2.2.6
+          cat > blend393.py <<'REAL'
+          import hashlib,json,math,bisect
+          from fractions import Fraction as F
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          ctx.prec=224
+          def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+          def verified(path,hash):
+              p=Path(path);assert sha(p)==hash
+              return json.loads(p.read_text())
+          def up(v):return math.nextafter(float(v),math.inf)
+          def down(v):return math.nextafter(float(v),-math.inf)
+          D=F('4.33733415');B=F('2.6171193955');T=F('2.58');EPS=F(18,2**40);N=3840;PPB=10**9
+          doc=verified('hard/actual-early-common-clock-contact.json','a6deb0187aaae31262b74a08190551e6757c8f846b85e58a249718ef0ab028fa');assert F(doc['best'][0])>B
+          st=verified('signed/finite-physical-maximum-clearance.json','af29f9cef1ec5b2b97d8db0b7cc91a3e7f3e272570455e6062296aedd089d4b7')
+          cover=verified('cover/global-peak-clock-cover.json','7c5fe8f1305b066c246b85d4c347b66992e7ddfd95d13f1808a49142492bd6ad')['slabs']
+          original=verified('scale/global-signed-scale.json','bf0a03c17a8158060fce338ee1b17936f56a5475ca6ac6af8639ea9fcb4ace84')['rows']
+          contact=verified('point/optimized-material-197-393-contacts.json','1d1759e31d6375acb982bdf9530935ed1af71e9c148d518e731f25ff4bc533ff');B=F('2.6201420158089');assert F(contact['true_lower'][0])>B
+          movie=Path('movie/canonical-physical-393.npz');assert sha(movie)=='f8d90c0571abd83b687a54009efb7496c28731dbfc262269b6e1b46d6f056a39'
+          kn=np.load(movie)['fine_knots'];A=st['squared_scale_nodes'];pad=st['angular_denominator']//N
+          nodes=[k for k,v in A];values=[v for k,v in A]
+          def at(k):
+              if k==nodes[-1]:return values[-1]
+              j=bisect.bisect_right(nodes,k)-1
+              return values[j]+F(k-nodes[j],nodes[j+1]-nodes[j])*(values[j+1]-values[j])
+          def clip(z,m):return (max(-m,z[0]),min(m,z[1]))
+          def price(z,lo,hi):return max(PPB-lo*(PPB+z[0]),hi*(PPB+z[1])-PPB)
+          drift=400*arb('4.33733415')*arb.pi()/(N*pad)
+          eps=arb(18)/2**40
+          assert eps*(1-arb('4.33733415e-9'))*10**9>arb('.0163709') and arb('2.58')+drift+eps*(1+arb('4.33733415e-9'))*10**9<arb('2.6171193955')-arb('.0163709')
+          delta=F('.0163709');signed_small=[[],[]];scale_boxes=[[],[]];us=[];ls=[];p0=[];p1=[]
+          for sl in range(3):
+              ta,tb=[arb(0),arb(1)/4,arb(3)/4,arb(1)][sl:sl+2];ct=[ta+(tb-ta)*(1-(arb.pi()*i/N).cos())/2 for i in range(N+1)]
+              caps=[[any(a<=j<b for a,b in cover[sl]['bands'][sg]['integers']) for j in range(192)] for sg in (0,1)]
+              dark=st['slabs'][sl]['remaining']
+              for ix in range(N):
+                  j=sl*N+ix;k=(j*pad,(j+1)*pad);start,end=map(lambda x:bisect.bisect_left(nodes,x),k)
+                  ts=[at(k[0]),at(k[1])]+values[start:end]
+                  lower,upper=1+EPS*min(ts),1+EPS*max(ts);sig=[F(original[sl]['lo'][ix//3])*PPB,F(original[sl]['hi'][ix//3])*PPB]
+                  if not caps[0][ix//20]:sig[0]=max(sig[0],-T)
+                  if not caps[1][ix//20]:sig[1]=min(sig[1],T)
+                  absolute=price(clip(sig,D),lower,upper)
+                  # The clipped scale bound is (1+EPS)-Lipschitz in the unknown original extremum.
+                  relative=price(clip(sig,B),lower,upper)+EPS*(D-B)
+                  isdark=any(a<=ix<b for a,b in dark)
+                  def each(z,lo,hi):return [PPB-lo*(PPB+z[0]),hi*(PPB+z[1])-PPB]
+                  sr=each(clip(sig,B),lower,upper);sa=each(clip(sig,D),lower,upper)
+                  p1.append(min(absolute,D-(0 if isdark else delta)))
+                  p0.append(min(absolute,relative,B-(0 if isdark else delta)))
+                  scale_boxes[0].append((lower,upper))
+                  signed_small[0].append([min(p0[-1],v+EPS*(D-B)) for v in sr]+[min(p1[-1],v) for v in sa])
+                  ls.append(down(ct[ix].lower()));us.append(up(ct[ix+1].upper()))
+          op=verified('optimal/common-node-global-scale.json','77b75d8d93fb60239eabc008499843aa3dcc7e3d1df3926c02ac04bf394482d3');Dopt=op['D'];Opt=op['scale_numerators'];eps2=max(abs(F(w,Dopt)) for w in Opt)
+          assert len(Opt)==3*N+1 and len(op['prices'])==3*N
+          v0=[];v1=[]
+          for sl in range(3):
+              caps=[[any(a<=j<b for a,b in cover[sl]['bands'][sg]['integers']) for j in range(192)] for sg in (0,1)]
+              for ix in range(N):
+                  j=sl*N+ix;lo=1+F(min(Opt[j:j+2]),Dopt);hi=1+F(max(Opt[j:j+2]),Dopt)
+                  sig=[F(original[sl]['lo'][ix//3])*PPB,F(original[sl]['hi'][ix//3])*PPB]
+                  if not caps[0][ix//20]:sig[0]=max(sig[0],-T)
+                  if not caps[1][ix//20]:sig[1]=min(sig[1],T)
+                  ab=F(op['prices'][j]);v1.append(ab);v0.append(min(ab,price(clip(sig,B),lo,hi)+eps2*(D-B)))
+                  sr=each(clip(sig,B),lo,hi);sa=each(clip(sig,D),lo,hi)
+                  scale_boxes[1].append((lo,hi))
+                  signed_small[1].append([min(v0[-1],v+eps2*(D-B)) for v in sr]+[min(v1[-1],v) for v in sa])
+          signed_old=[[],[]];alpha_boxes=[[],[]]
+          c0=[];c1=[];opt0=[];opt1=[]
+          for a,b in zip(kn,kn[1:]):
+              i=bisect.bisect_left(us,float(a));j=bisect.bisect_right(ls,float(b));assert i<j
+              for dd,rows in zip(alpha_boxes,scale_boxes):dd.append((min(v[0] for v in rows[i:j]),max(v[1] for v in rows[i:j])))
+              for ds,rows in zip(signed_old,signed_small):ds.append([max(v[h] for v in rows[i:j]) for h in range(4)])
+              c0.append(max(p0[i:j]));c1.append(max(p1[i:j]));opt0.append(max(v0[i:j]));opt1.append(max(v1[i:j]))
+          clips=sorted(Path('near').rglob('physical-393-near-*.json'))
+          if Path('far').is_dir():clips+=sorted(Path('far').rglob('physical-393-far-*.json'))
+          assert len(clips) in (32,64)
+          C=[json.loads(f.read_text()) for f in clips];assert len({c['common'] for c in C})==1
+          fresh={};exp={}
+          for f in sorted(Path('tensor').rglob('prolonged-tensor393-*.json')):
+              z=json.loads(f.read_text());sd,p=z['chart'],z['part'];assert (sd,p) not in exp
+              originals=sorted(sha(v) for v in clips if json.loads(v.read_text())['chart']==sd and json.loads(v.read_text())['part']==p)
+              assert sorted(z['source'])==originals
+              exp[sd,p]=sha(f)
+              for rec in z['new']:
+                  for j,pf in rec['proof'].items():fresh[sd,rec['i'],int(j)]=pf
+          assert len(exp)==3 and fresh
+          H={};J={};polysigned={}
+          for scope in ('near','far'):
+              group=[z for z,f in zip(C,clips) if ('-'+scope+'-') in f.name]
+              if not group:continue
+              assert len(group)==32 and len({tuple(v['tracked']) for v in group})==1
+              for s in (0,1):
+                  g=[z for z in group if z['chart']==s]
+                  assert len(g)==16 and {v['i'] for z in g for v in z['rows']}==set(range(g[0]['total']))
+              for v in group:
+                  for r in v['rows']:
+                      for i,sgn,h in zip(v['tracked'],r['signed'],r['prices']):
+                          pf=fresh.get((v['chart'],r['i'],i))
+                          if pf is not None:h=min(h,pf[0]);sgn=[min(a,b) for a,b in zip(sgn,pf[1])]
+                          polysigned[i]=[max(a,F(b)) for a,b in zip(polysigned.get(i,[F(0),F(0)]),sgn)]
+                          H[i]=max(H.get(i,F(0)),F(h));J[i]=max(J.get(i,F(0)),F(r['update_relative_first']))
+          fresh=sorted([[s,j,h] for (s,j),h in exp.items()])
+          assert set(H)==set(range(392))
+          Gp=Path('geometry/393-true-native-common-geometry.json');geometry=json.loads(Gp.read_text());maxeps=max(EPS,eps2);smax=F(*geometry['scale'])*(1-maxeps)
+          reach=(1-maxeps)*min(F('.3308'),1/F('3.02424'));assert reach>F('.330655')
+          errs={}
+          pc=next(Path('coarse').rglob('whole393-true-differential.json'));coarse=json.loads(pc.read_text())
+          for v in coarse['rows']:errs[v['i']]=F(v['e'])
+          sg=sorted(Path('signedtime').rglob('physical-time-remainder-*.json'))
+          assert len(sg)==6
+          ep={};signed_by_chart={}
+          for s in sg:
+              z=json.loads(s.read_text());assert z['source']['native393-basis.npz']
+              for a in z['rows']:
+                  ep.setdefault(a['i'],[]).append(F(a['relative']));signed_by_chart[a['i'],z['part']%2]=a
+          assert set(ep)==set(errs)==set(range(392)) and all(len(a)==2 for a in ep.values())
+          E={k:min(errs[k],max(ep[k])) if k in ep else errs[k] for k in H}
+          # True clock plus the same frozen correction avoids any second-spatial-derivative charge from time interpolation.
+          priceP={i:H[i]+PPB*E[i]*(2*(1+H[i]/PPB)+E[i]) for i in H}
+          cov={i:PPB*(J[i]+maxeps*(1+D/PPB))**2 for i in H}
+          upper={i:priceP[i]+cov[i] for i in H}
+          unit=2**34
+          def opt(j):
+              if j in (0,392) or j-1 not in H or j not in H:return 0
+              left,right=j-1,j;maxnum=int(smax*unit)
+              slope=[upper[k]-c0[k] for k in (left,right)]
+              choices={0,maxnum}
+              if slope[0]!=slope[1]:
+                  v=(c0[right]-c0[left])/(slope[0]-slope[1]);u=math.floor(v*unit)
+                  choices|={max(0,min(maxnum,w)) for w in (u,u+1)}
+              return min(choices,key=lambda n:(max(c0[k]+F(n,unit)*sl for k,sl in zip((left,right),slope)),n))
+          weights=[opt(i) for i in range(393)]
+          def segment(i,old):
+              if i not in H:
+                  assert max(weights[i:i+2])==0;return old
+              l,r=sorted(F(w,unit) for w in weights[i:i+2]);choices=[l,r];b=priceP[i]-old+cov[i]
+              if cov[i]:choices.append(max(l,min(r,b/(2*cov[i]))))
+              return max(old+s*(b-s*cov[i]) for s in choices)
+          rel=[segment(i,c0[i]) for i in range(392)];ab=[segment(i,c1[i]) for i in range(392)]
+          out=dict(guaranteed_new_absolute_upper_ppb=up(max(ab)),guaranteed_whole_decrease_ppb=down(B-max(rel)),old_strict_floor_ppb=down(B),reach_lower=down(reach),diameter_upper=3.30655)
+          out.update(dict(weights=weights,denominator=unit,old_squared_scale_epsilon=[18,2**40],all392_absolute=[up(v) for v in ab],all392_relative=[up(v) for v in rel],new_shape_scale=[smax.numerator,smax.denominator],direct_maximum=max(map(up,H.values())),native_plus_field_maximum=max(map(up,priceP.values())),max_update_covariance_ppb=max(map(up,cov.values())),worst=list(sorted(range(392),key=lambda i:rel[i],reverse=True)[:8]),inputs=[sha(f) for f in clips+sg+[pc,Gp]],geometry=geometry))
+          from itertools import combinations
+          pair=PPB*((eps2+EPS)*(1+D/PPB))**2
+          def lines(j,kind):
+              q=[]
+              for k in (j-1,j):
+                  if not 0<=k<392:continue
+                  for old,new,off in ((c0[k],opt0[k],kind[0]),(c1[k],opt1[k],kind[1])):
+                      if off is None:continue
+                      q.append((old+off,new-old,(upper.get(k,old)-old)))
+              return q
+          def choose3(j,kind):
+              S=(int(min(capsafe[j-1],capsafe[j])*unit) if j not in (0,392) and j-1 in H and j in H else 0)
+              cap=F(S,unit);planes=lines(j,kind)
+              # Coordinates b and s weight the optimized scalar sphere and the true corrected sphere.
+              # Every exact epigraph minimum is at a feasible vertex from domain faces and equal-price lines.
+              eq=[(1,0,0),(0,1,0),(0,1,cap),(1,1,1)]
+              for a,d in combinations(planes,2):eq.append((a[1]-d[1],a[2]-d[2],d[0]-a[0]))
+              pairs={(0,0),(unit,0),(0,S),(unit-S,S)}
+              for (a,b,c),(d,e,f) in combinations(eq,2):
+                  den=a*e-b*d
+                  if not den:continue
+                  u=F(c*e-b*f,den);v=F(a*f-c*d,den)
+                  if u<0 or v<0 or v>cap or u+v>1:continue
+                  uu=math.floor(u*unit);vv=math.floor(v*unit)
+                  for k in (uu,uu+1):
+                      for h in (vv,vv+1):
+                          if k>=0 and 0<=h<=S and k+h<=unit:pairs.add((k,h))
+              return min(pairs,key=lambda p:(max(z[0]+(p[0]*z[1]+p[1]*z[2])/unit for z in planes),p[1],p[0]))
+          def bound3(i,wt,old,extra):
+              ww=wt[i:i+2]
+              def cost(u):
+                  b,s=[(ww[0][h]+(ww[1][h]-ww[0][h])*u)/unit for h in (0,1)];a=1-s-b
+                  return a*old+b*extra+s*priceP.get(i,0)+s*(1-s)*cov.get(i,0)+a*b*pair
+              p,q,r=[cost(F(v,2)) for v in (0,1,2)];aa=2*(r-2*q+p);bb=r-p-aa
+              if aa<0:
+                  h=-bb/(2*aa)
+                  if 0<h<1:return max(p,r,cost(h))
+              return max(p,r)
+          capsafe={i:smax for i in H};vv=[]
+          for label,kind in [('absolute',(None,F(0))),('relative',(F(0),None)),('balanced',(F(0),F(0))),('tilted',(F(0),F('-.03')))]:
+              wt=[choose3(j,kind) for j in range(393)];assert all(s<=int(smax*unit) for b,s in wt) and wt[0][1]==wt[-1][1]==0
+              a=[bound3(k,wt,c1[k],opt1[k]) for k in range(392)];rr=[bound3(k,wt,c0[k],opt0[k]) for k in range(392)]
+              vv.append(dict(choice=label,weights=wt,absolute_upper_ppb=up(max(a)),decrease_ppb=down(B-max(rr)),worst_absolute=int(max(range(392),key=lambda k:a[k])),worst_relative=int(max(range(392),key=lambda k:rr[k]))))
+          out['two_scales_and_actual_field']=vv;out['second_scale_source']='77b75d8d93fb60239eabc008499843aa3dcc7e3d1df3926c02ac04bf394482d3';out['scalar_pair_covariance_ppb']=up(pair)
+          print('THREE_POSITION_ENTIRE_WORLD_PRICES',[(v['choice'],v['absolute_upper_ppb'],v['decrease_ppb']) for v in vv],flush=True)
+          gsrc=sorted(Path('geocells').rglob('geometric393-*.json'));assert len(gsrc)==8
+          assert sorted(sha(p) for p in gsrc)==sorted(geometry['source'])
+          cells=[[v for p in gsrc for z in [json.loads(p.read_text())] if z['disk']==side for v in z['records']] for side in (0,1)]
+          native=verified('connection/whole-time-true-field-step.json','ad4fae4f07a66f0b3a8018adae9736086b7870f133eee5a3c75acb729689e939')['native_cells']
+          length=F('1.555')*(max(F(v['r'][1]) for v in cells[0])+F('3.142'))+F('3.085')*max(F(v['r'][1]) for v in cells[1])
+          # Walk first on the waist from the common marked longitude, then along the material meridian.
+          # Translating F_poly-F to vanish at this point preserves the Gram, the spatial Hessian and curvature.
+          sides=[]
+          for d,ss in enumerate(cells):
+              sides.append(dict(maxB=max(map(F,native[d])),maxcov=max(F(v['max_covariant_hessian']) for v in ss),maxc=max(F(v['max_relative_first']) for v in ss),maxp=max(F(v['max_position']) for v in ss),maxf=max(F(v['max_flat_first']) for v in ss)))
+          sqcap={}
+          for i in H:
+              if i not in ep:
+                  sqcap[i]=F(0);continue
+              geomlim=[]
+              for sd,sig in enumerate((F('.22777'),F('.86250'))):
+                  rr=signed_by_chart[i,sd];z=sides[sd];f=F('2.45')*F(rr['first']);h=F('3.465')*F(rr['second']);c=f/sig
+                  geomlim.append((z['maxc']+c,z['maxcov']+(h+c*z['maxB'])/sig**2,z['maxp']+E[i]*length,z['maxf']+f))
+              lo=0;hi=2**28
+              while lo<hi:
+                  m=(lo+hi+1)//2;s=F(m,2**28)
+                  if all(s*c<1 and F('3.0229')+s*h<F('3.02424')*(1-s*c)**2 and s*p<F('.001') and s*f<F('.008') for c,h,p,f in geomlim):lo=m
+                  else:hi=m-1
+              sqcap[i]=(1-maxeps)*F(lo,2**28)
+          pp=priceP.copy();cc=cov.copy();sbase={k:smax for k in H}
+          cq={i:PPB*(J[i]+E[i]+maxeps*(1+D/PPB))**2 for i in H}
+          roots=verified('rootwise-physical-393-safety.json','3ee28cc5591d13b1d5929b1d2741d14fce698935368b55ee7aff093b30952dab')
+          assert len(roots['rows'])==392 and [a['i'] for a in roots['rows']]==list(range(392))
+          for i in H:
+              rt=roots['rows'][i];sbase[i]=max(sbase[i],(1-maxeps)*F(rt['native_step'],roots['den']))
+              sqcap[i]=max(sqcap[i],(1-maxeps)*F(rt['polynomial_step'],roots['den']))
+          out['rootwise_geometry_source']=sha(Path('rootwise-physical-393-safety.json'))
+          def solve_variant(label,mask):
+              for i in H:
+                  priceP[i]=H[i] if i in mask else pp[i];cov[i]=cq[i] if i in mask else cc[i]
+                  capsafe[i]=sqcap[i] if i in mask else sbase[i];upper[i]=priceP[i]+cov[i]
+              res=[]
+              for tag,kind in [('absolute',(None,F(0))),('relative',(F(0),None)),('balanced',(F(0),F(0)))]:
+                  wt=[choose3(j,kind) for j in range(393)]
+                  a=[bound3(k,wt,c1[k],opt1[k]) for k in range(392)];rr=[bound3(k,wt,c0[k],opt0[k]) for k in range(392)]
+                  res.append(dict(choice=tag,weights=wt,absolute_upper_ppb=up(max(a)),decrease_ppb=down(B-max(rr)),worst_absolute=int(max(range(392),key=lambda k:a[k])),worst_relative=int(max(range(392),key=lambda k:rr[k]))))
+              print('POLYNOMIAL_OR_TRUE_WHOLE_SPHERES',label,[(v['absolute_upper_ppb'],v['decrease_ppb']) for v in res],flush=True)
+              return dict(polynomial_intervals=sorted(mask),results=res)
+          adaptive={i for i in ep if sqcap[i]*max(F(0),min(c0[i],opt0[i])-H[i]-cq[i])>=sbase[i]*max(F(0),min(c0[i],opt0[i])-pp[i]-cc[i])}
+          out['spatially_exact_join_at_every_clock']={key:solve_variant(key,g) for key,g in [('all_early_polynomial',set(ep)),('adaptive',adaptive)]}
+          out['polynomial_safety_steps']={k:[v.numerator,v.denominator] for k,v in sqcap.items()};out['length_upper']=up(length);out['second_derivative_sources']=[sha(f) for f in gsrc]
+          # The covariance of a convex combination of actual tangent frames is negative semidefinite.
+          # Its norm prices only contraction. One additional common squared similarity is chosen at each true knot.
+          stepden=2**30;deltaunit=2**55;lim=F(8);pairs=range(65)
+          def signed_run(baseline,mask,criterion):
+              sc=signed_old[baseline];safe={i:(sqcap[i] if i in mask else sbase[i]) for i in H}
+              hh={i:[v+(0 if i in mask else pp[i]-H[i]) for v in polysigned[i]] for i in H}
+              jj={i:(cq[i] if i in mask else cc[i]) for i in H}
+              slopes=[(0,1)] if criterion=='relative' else ([(2,3)] if criterion=='absolute' else [(0,1),(2,3)])
+              def values(i,s,side,off):
+                  u=sc[i][off+side]
+                  if not s:return u
+                  h=hh[i][side];return (1-s)*u+s*h+(s*(1-s)*jj[i] if side==0 else 0)
+              def choose(j):
+                  if j in (0,392):return (0,0)
+                  ix=(j-1,j);maxs=int(min(safe.get(k,F(0)) for k in ix)*stepden)
+                  best=None
+                  for n in sorted({v*maxs//64 for v in pairs}):
+                      s=F(n,stepden);neg=max(values(i,s,0,a) for i in ix for a,_ in slopes);pos=max(values(i,s,1,a) for i in ix for a,_ in slopes)
+                      d=max(-lim,min(lim,(neg-pos)/2));k=round(d*deltaunit/PPB);d=F(k*PPB,deltaunit)
+                      # The exact quadratic check below prices every point between knots.
+                      val=max(neg-d,pos+d);c=(val,n,abs(k),k)
+                      if best is None or c<best:best=c
+                  return (best[1],best[3])
+              wt=[choose(i) for i in range(393)]
+              def bound(i,off):
+                  vv=wt[i:i+2];ss=[F(v[0],stepden) for v in vv];ds=[F(v[1],deltaunit) for v in vv]
+                  assert max(ss)<=safe.get(i,0) and max(map(abs,ds))<=F(9,PPB)
+                  def point(t,side):
+                      s=ss[0]+t*(ss[1]-ss[0]);d=ds[0]+t*(ds[1]-ds[0])
+                      return values(i,s,side,off)+(PPB*d if side else -PPB*d)
+                  out=[]
+                  for side in (0,1):
+                      p,q,r=[point(F(a,2),side) for a in range(3)];m=max(p,r)
+                      b=2*(r-2*q+p);a=r-p-b
+                      if b<0 and 0<-a/(2*b)<1:m=max(m,point(-a/(2*b),side))
+                      out.append(m)
+                  # The signed correction after applying 1+d is d times the true already blended residual.
+                  # Relative certificates compare with the fixed unknown M; the true absolute norm in this product suffices.
+                  delt=max(map(abs,ds));oldnorm=max(sc[i][2:]);newnorm=max(hh.get(i,[F(0),F(0)]))
+                  norm=max(oldnorm,newnorm) + (jj.get(i,F(0))/4 if any(ss) else F(0))
+                  return max(out)+delt*norm
+              ab=[bound(i,2) for i in range(392)];rr=[bound(i,0) for i in range(392)]
+              return dict(absolute=up(max(ab)),decrease=down(B-max(rr)),worst_absolute=int(np.argmax(ab)),worst_relative=int(np.argmax(rr)),weights=wt,baseline=baseline,criterion=criterion,polynomial_intervals=sorted(mask))
+          runs=[]
+          for src in (0,1):
+              for key,mask in [('early_polynomial',set(ep)),('native',set()),('adaptive',adaptive)]:
+                  for objective in ('relative','absolute'):
+                      runs.append(signed_run(src,mask,objective))
+          out['signed_scale_after_physical_step']=dict(records=runs,step_denominator=stepden,squared_scale_denominator=deltaunit,reach_lower=down((1-F(9,PPB))*reach),signed_price_sources=[sha(x) for x in clips])
+          assert (1-F(9,PPB))*reach>F('.330655')
+          print('SIGNED_SCALE_AFTER_TRUE_POSITION',[(r['baseline'],r['criterion'],r['absolute'],r['decrease']) for r in runs],flush=True)
+          def subdivide(baseline,sub,criterion):
+              # Refine only the coefficient clock. The underlying fixed-g path and all of its physical time stamps are kept.
+              cuts=[F(float(kn[0]))]
+              for a,b in zip(kn,kn[1:]):
+                  A,B0=F(float(a)),F(float(b))
+                  cuts.extend(A+(B0-A)*j/sub for j in range(1,sub+1))
+              rows=[];safe=[];qs=[];hs=[]
+              for j,(a,b) in enumerate(zip(cuts,cuts[1:])):
+                  left=bisect.bisect_left(us,math.nextafter(float(a),-math.inf))
+                  right=bisect.bisect_right(ls,math.nextafter(float(b),math.inf))
+                  assert left<right
+                  ix=j//sub
+                  rows.append([max(r[h] for r in signed_small[baseline][left:right]) for h in range(4)])
+                  hs.append(polysigned[ix]);safe.append(sqcap[ix]);qs.append(cq[ix])
+              wt=[(0,0)]
+              sides=(0,1) if criterion=='relative' else (2,3)
+              for j in range(1,len(cuts)-1):
+                  ix=(j-1,j);top=int(min(safe[k] for k in ix)*stepden)
+                  # The finite search chooses actual integers only. Every attained bound below uses exact rational arithmetic.
+                  best=None
+                  for n in sorted({h*top//128 for h in range(129)}):
+                      s=n/stepden
+                      a0=max((1-s)*float(rows[k][sides[0]])+s*float(hs[k][0])+s*(1-s)*float(qs[k]) for k in ix)
+                      a1=max((1-s)*float(rows[k][sides[1]])+s*float(hs[k][1]) for k in ix)
+                      d=max(-8.,min(8.,(a0-a1)/2));l=round(d*deltaunit/PPB)
+                      item=(max(a0-l*PPB/deltaunit,a1+l*PPB/deltaunit),n,l)
+                      if best is None or item<best:best=item
+                  wt.append(best[1:])
+              wt.append((0,0))
+              def verify(j,off):
+                  s0,d0=wt[j];s1,d1=wt[j+1];assert max(s0,s1)<=safe[j]*stepden
+                  a,b=F(s0,stepden),F(s1,stepden)
+                  d,e=F(d0,deltaunit),F(d1,deltaunit)
+                  assert max(abs(d),abs(e))<=F(9,PPB)
+                  def domain(u,sg):
+                      f=a+u*(b-a);r=d+u*(e-d)
+                      return (1-f)*rows[j][off+sg]+f*hs[j][sg]+((f*(1-f)*qs[j]-PPB*r) if sg==0 else PPB*r)
+                  vals=[]
+                  for side in (0,1):
+                      p,q,r=[domain(F(h,2),side) for h in range(3)]
+                      h0=2*(r-2*q+p);h1=r-p-h0;v=max(p,r)
+                      if h0<0 and 0<-h1/(2*h0)<1:v=max(v,domain(-h1/(2*h0),side))
+                      vals.append(v)
+                  # The post-composition by sqrt(1+d) costs d times the absolute, pre-scaled error in the product term.
+                  norm=max(max(rows[j][2:]),max(hs[j]))+qs[j]/4
+                  return max(vals)+max(abs(d),abs(e))*norm
+              ab=[verify(j,2) for j in range(len(rows))];re=[verify(j,0) for j in range(len(rows))]
+              out=dict(baseline=baseline,objective=criterion,subintervals_per_393_interval=sub,absolute=up(max(ab)),decrease=down(B-max(re)),worst_abs=int(np.argmax(ab)),worst_relative=int(np.argmax(re)),weights=wt)
+              print('NATIVE_SUBCLOCK_FULL_SPHERE',baseline,sub,criterion,out['absolute'],out['decrease'],flush=True)
+              return out
+          
+          substates=[subdivide(i,n,goal) for i in (0,1) for n in (1,8,16) for goal in ('relative','absolute')]
+          out['tighten_signed']={'frozen':fresh,'exact_original_floor':down(B),'rootwise':sha(Path('rootwise-physical-393-safety.json')),'substeps':substates}
+          f=Path('whole-time-genuine-393-position-descent.json');f.write_text(json.dumps(out,separators=(',',':'))+'\n')
+          print('TRUE_ENTIRE_393_POSITION_STEP',out['guaranteed_whole_decrease_ppb'],out['guaranteed_new_absolute_upper_ppb'],out['native_plus_field_maximum'],out['max_update_covariance_ppb'],out['new_shape_scale'],out['worst'],sha(f),flush=True)
+          REAL
+          python -u blend393.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: entire-certified-393-subclock-physical-motion
+          path: |
+            whole-time-genuine-393-position-descent.json
+            blend393.py
+            root_curv393.py
+            rootwise-physical-393-safety.json
