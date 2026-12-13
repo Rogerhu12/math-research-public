@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [四镜经线等长的常负腰真闭球](results/R940-equal-meridian-lengths-on-all-four-mirrors-of-a-thick-sphere-with-the-exact-negative-waist.md)。全时 D<2.908、reach≥.291，双材标>.882、去标正。含过零与正领的整腰及极盘精确同 g；四镜经等长、总均曲固定、逐点等面积，移动镜线上三 Gram 全合。余两过渡环。
 - [常负曲率宽腰与滚心支撑](results/R940-a-constant-negative-waist-with-four-long-geodesic-mirrors-and-a-supported-curve-of-inward-centers.md)。整 |ℓ|≤.332 在同一精确 g，双半弦差>.8833。8192×4001 波方程含舍入，.292 内心全对支持过 753+951 块，|Y|+.292<1.453。能过零至正肩，待付两帽。
 - [解析腰与两凹极盘同一真闭球](results/R940-the-analytic-waist-and-two-dimpled-polar-disks-share-one-closed-thick-motion-with-only-two-transition-annuli-unmatched.md)。D₀∈[2.837,2.838)，整时 reach≥.284，末径<2.8342、双材标>.858。整 .62 腰及两整极同度量，各极真有开负区；余两过渡环仍须改实物并付共同 g。
 
