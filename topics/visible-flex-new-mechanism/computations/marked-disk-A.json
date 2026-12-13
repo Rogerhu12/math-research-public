@@ -1,34 +1,30 @@
 {
- "title": "记十二层首检重新发现十一层漏峰及保终检的改步，接在严证十层标对之后",
+ "title": "登记43条实弦全时严验中的八个剩余焦盒",
  "edits": [
   {
    "path": "notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md",
-   "text": "## The 280-sector knots expose a missed ray in the eleven-level result\n\n**Numerical evidence.** [First evaluation at the twelfth level](https://github.com/Rogerhu12/math-research-public/blob/fac49bcff5e3ce3e000e63fb2974838ce98c5807/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/fac49bcff5e3ce3e000e63fb2974838ce98c5807/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49052824232. Restore exactly the eleven previous tensors and add the zero field on the new grid. On 2,435,328 feet, the pair 9 and 36 at $v=.111827$, angular fraction $846/5040$ of a quadrant, gives 1.48095206 ppm as a lower estimate for the free-center error. Eight center sweeps give 1.49476672 ppm from above on this sample. The initial height and cylinder diagnostics pass. At label 9, $v=.00725$ and fraction $54/5040$, the focal modulus times $.298654$ is .99959096996. Both new angular indices are knots of the 280-sector grid absent from the earlier union. Thus the earlier 1.02652 ppm sample cannot be used for the whole surface.\n\nThe latter point exceeds the search guard .99945. The initialization assigned an infinite score and the assertion stopped the solve before any new displacement, with no output archive. The [resumed calculation](https://github.com/Rogerhu12/math-research-public/blob/f7e73c7c71555ccc91e3159197657ff5f23df131/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) keeps the radius and reporting guard, allows a finite penalized cost at this start and adds twelve radial knots at the two newly detected peaks.",
+   "text": "## Eight surviving focal boxes on the 43-chord first interval\n\n**Numerical evidence with interval tests.** [The 43 true affine chords](https://github.com/Rogerhu12/math-research-public/blob/9f9719d3898f56d4c37b9b38c5575c4ab24d11ad/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/9f9719d3898f56d4c37b9b38c5575c4ab24d11ad/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49033511807, archive 16652446827 SHA-256 815ccbd7887a339baf1d14709acb8bbaa9adc328442107e86c8792d81493ced9, disks.json SHA-256 81b6693004a3a11192058b1c3fc164926175d73a142c999e237b30d04ce2d380. The time motion on each link is affine. The Gram residual has three Bernstein controls, its middle one equal to half the sum of the endpoints minus half the metric of the chord difference. Use the old third-level middle at label 18. The initial endpoint has the fourth adjustment. At angular count 240, 102 radial panels and 43 links, all 24,480 initial radius checks pass at 1.49384. The two intercepts differ by more than .89648556. The verifier returned 8,923,859,662 positive leaves with eight undecided original cells for the joint spectral and rolling test at 108 ppm and radius .2988.\n\n|Angular panel (from zero)|Radial panels|Links (from zero)|First undecided test|\n|---|---|---|---|\n|3|14 and 15|31 and 32|focal|\n|11|14 and 15|40 and 41|focal|\n\nBoth groups straddle normalized radius .019. Each search stops at the first failed descendant, so the full original cells need to be covered again. A failure here gives no actual curvature lower bound. [The reduced-radius calculation](https://github.com/Rogerhu12/math-research-public/blob/f5624b7f15625babaec982f009f2de9b4bce542e/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) keeps the same shape and checks exactly those cells, as well as the shared endpoint curvatures. Its radius .298769 still exceeds 1.49384/5. No positive full-interval conclusion at either radius yet.",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[十一层在新增角结点漏峰](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-280-sector-knots-expose-a-missed-ray-in-the-eleven-level-result) .111827、846/5040脚9与36下估1.480952 ppm，9号焦.999591超搜索护栏，十二层零步停。保终检改罚再动三实位。",
+   "text": "[43实弦全域余八焦盒](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#eight-surviving-focal-boxes-on-the-43-chord-first-interval) 首隙108 ppm和.2988管共89.238亿叶过，余 .019 两侧、角3和11，须补四条弦中的8整胞。",
    "op": "replace",
-   "old": "[十层9及36真下界](results/R940-the-tenth-moving-five-positions-need-more-than-1-29500537-ppm-even-on-one-directional-test.md) 原标任靶>1.29500537 ppm。十一层171万脚1.01896–1.02652，续10081角、径结直接取端及十二层。"
+   "old": "[重造两实姿后五姿全域2.418](results/R940-below-every-static-center-of-the-eighth-positions-by-moving-the-two-physical-blocks-at-five-times.md) 4714098叶过，五姿均靶严低于原八层任何靶2.42942802，管≥.298654。改靶另线，仍欠整时。"
   },
   {
    "path": "open.md",
-   "text": "正宽回接要同时检查内带谱和外带焦。 [十一层在新增角结点漏峰](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-280-sector-knots-expose-a-missed-ray-in-the-eleven-level-result) .111827、846/5040脚9与36下估1.480952 ppm，9号焦.999591超搜索护栏，十二层零步停。保终检改罚再动三实位。",
+   "text": "正宽回接要同时检查内带谱和外带焦。 [43实弦全域余八焦盒](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#eight-surviving-focal-boxes-on-the-43-chord-first-interval) 首隙108 ppm和.2988管共89.238亿叶过，余 .019 两侧、角3和11，须补四条弦中的8整胞。",
    "op": "replace",
    "old": "正宽回接要同时检查内带谱和外带焦。"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 02:35:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十一层在新增角结点漏峰](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-280-sector-knots-expose-a-missed-ray-in-the-eleven-level-result) .111827、846/5040脚9与36下估1.480952 ppm，9号焦.999591超搜索护栏，十二层零步停。保终检改罚再动三实位。 ",
+   "text": "- 2026-12-13 02:44:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[43实弦全域余八焦盒](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#eight-surviving-focal-boxes-on-the-43-chord-first-interval) 首隙108 ppm和.2988管共89.238亿叶过，余 .019 两侧、角3和11，须补四条弦中的8整胞。 改 .github/workflows/arclength-oval-direct-physical-positions.yml 取43条实际弦系数重构连续时间。",
    "op": "append",
    "old": null
   }
  ],
- "predecessors": [
-  "333ca04a2776e0c9a99425e7d2ec8943730869c8",
-  "06b76266d1f41381bc668052180fd224b16a1278",
-  "39f395ce738ba8291dc19759c9591f755bb6453f"
- ]
+ "predecessors": []
 }
