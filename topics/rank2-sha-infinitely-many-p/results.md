@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3190（The entire native Selmer group in a self-adjoint isogeny kernel of a rank-zero reflection variety）**。全部大分裂处，任意 $e>j\ge1$，原反射域 $F_k$ 的通常 $p^{e-j}$-Selmer 群同时等于同一有理秩零迹核簇的有限通常群在自伴旋转下的核。逐处范数给原局部条件，单步整环上为交替双份。[完整证明](results/R3190-the-entire-native-selmer-group-in-a-self-adjoint-isogeny-kernel-of-a-rank-zero-reflection-variety.md)。
+
 - **R3189（The exact inner Newton polygon and local fields of the zeros of a single fixed fourth inverse on the original curve）**。取固定倍乘二的四次差分逆的平凡驯投影。原中心阶 $d<4$ 等价于第一扭半径内有无穷零；此时每个充分晚的圈 $v=1/e+(4-d)/(e^2p^r)$ 上恰有 $e^2p^r$ 个单零，给出各圈的一或两个 Galois 轨道及精确分歧和剩余次数。无本原根限制。[完整证明](results/R3189-the-exact-inner-newton-polygon-and-local-fields-of-the-zeros-of-a-single-fixed-fourth-inverse-on-the-original-curve.md)。
 
 - **R3188（A fixed 3-depletion splits both genuine ordinary modular quotients into CM elliptic powers with uniformly bounded isogeny exponent）**。固定去三投影把两条真正普通模商在次数 $O((p-1)^2)$ 的阿贝尔域上分解为 CM 椭圆幂，同源核指数一致有界。[完整证明](results/R3188-a-fixed-degree-three-depletion-splits-both-genuine-ordinary-modular-quotients-into-cm-elliptic-powers-with-uniformly-bounded-isogeny-exponent.md)。
