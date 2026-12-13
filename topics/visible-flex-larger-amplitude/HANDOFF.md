@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 53f096f77d876fd0a38652e70c292ffdcf23aaa2
+Latest README comparison: 58747735a068f879fa26eca157ba716192e90a2d
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -51,3 +51,5 @@ Latest README comparison: 53f096f77d876fd0a38652e70c292ffdcf23aaa2
 [R2308](results/R2308-a-single-certified-position-step-drops-the-marked-whole-movie-error-by-more-than-03687-ppb.md) 同一 R2151 初面和度量上，393 钟整程统一步长 19/30，使真实最大误差下降 >.3687 ppb 至 <2.882 ppb。全时 reach>.330655，两项位移仍达标。
 
 [R3050](results/R3050-the-entire-38-interval-physical-refinement.md) B 的完整 38 段（全段原有内部修正）使全时真峰由 >566.448 降至 (321.785,520) ppb。只把其中两段换成 R2866 有理位置，全时真峰再降至 <31 ppb。
+
+[R3054](results/R3054-two-five-step-chains-on-the-same-thirteen-marked-sphere.md) R2698 同一十三钟初面改变量 <3.532×10⁻⁹，投影费 <21.41 ppb。两次联合加密在内的五次全时真峰下降至 <62.42 ppb，时间加密另一路五降至 <37.62 ppb。
