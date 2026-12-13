@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f7e0cd41a3a5b119b3c8794f71aa49ad31f49c2d
+Latest README comparison: 3c9cc16b4d026a2a00ecbacbf148cd0354681b59
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -45,3 +45,5 @@ Latest README comparison: f7e0cd41a3a5b119b3c8794f71aa49ad31f49c2d
 [R3042](results/R3042-joint-whole-time-refinement-through-thirteen-accurate-positions.md) R2698 同一初面，固定十三个正钟精确物面，两个主峰区同步加密使整球全程真峰由 >1279 经 (224.94,616.85) 降至 <168.85 ppb。可同时把短弧由二次升至四次。
 
 [R2959](results/R2959-a-third-physical-octic-on-both-original-b-pressure-intervals.md) 原 B 的 [5/8,2/3] 两段新实物在同一初面、三端姿下，有理本体整段真峰 <.60577 ppb，较未改七场下降 >.17575 ppb。全段 reach>.3307。
+
+[R3046](results/R3046-a-thick-full-motion-retaining-the-complete-improved-late-b-interval.md) 同一 B 初面，在全部 [5/8,2/3] 保留 R2959 的 <.60577 ppb 实物，向外过渡。整球整时域 reach>.3307，误差 <36.7 ppb，原幅度和五帧不变。

@@ -35,3 +35,5 @@
 - [R3042](results/R3042-joint-whole-time-refinement-through-thirteen-accurate-positions.md) R2698 同一初面，固定十三个正钟精确物面，两个主峰区同步加密使整球全程真峰由 >1279 经 (224.94,616.85) 降至 <168.85 ppb。可同时把短弧由二次升至四次。
 
 - [R2959](results/R2959-a-third-physical-octic-on-both-original-b-pressure-intervals.md) 原 B 的 [5/8,2/3] 两段新实物在同一初面、三端姿下，有理本体整段真峰 <.60577 ppb，较未改七场下降 >.17575 ppb。全段 reach>.3307。
+
+- [R3046](results/R3046-a-thick-full-motion-retaining-the-complete-improved-late-b-interval.md) 同一 B 初面，在全部 [5/8,2/3] 保留 R2959 的 <.60577 ppb 实物，向外过渡。整球整时域 reach>.3307，误差 <36.7 ppb，原幅度和五帧不变。
