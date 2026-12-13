@@ -32,6 +32,10 @@
 
 ## C exact jet extension
 
+当前推进平方根角势的真实空间片接续。旧常负宽腰正帽和手性正径帽已排，更早路线见 open.md C。
+
+[平方根角势精确混型极盘](results/R940-an-exact-angular-square-root-disk-crosses-from-negative-to-positive-curvature-with-a-whole-rolling-tube.md)。非环境真角作用，解析极点双主率 1,−.05，整r≤.5由负过零到整正纬，K_t>.234，reach≥1/1.46；含无穷角模和非实平方根分点。单支振荡量严格增，须换接续。
+
 当前推进变形空间经线的副法向流。常负宽腰正帽和手性正径帽已排；更早路线见 open.md C。
 
 [空间刚扫与弯经线副法向流](results/R940-spatial-rigid-sweeps-and-sliding-closed-geodesics-force-ambient-motion-but-flexing-meridians-give-a-binormal-flow.md)。任意非直空间经线逐标刚扫只能环境刚动。闭测地经线任滑标同像合同样只剩环境刚动。变经改用定速副法向流三式，含挠率过零与双周期。
