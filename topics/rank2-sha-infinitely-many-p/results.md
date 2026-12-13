@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2873（The complete first-angle fiber has a weight-two realization entirely new at the square of that conductor）**。对首角作完整加权而固定第二角的一条纤维，权重只要总和与单位元值皆零，真实权二形式向两侧 Borel 的迹都恒零，故各系统在 $q$ 的导子指数恰二。首导子全矩 $W$ 以 $3W$ 为系数和，第二导子的水平项在完整二元矩消去；短族可保原对数模 $p$ 并使 $v_p(W)\le1$。[完整证明](results/R2873-the-complete-first-angle-fiber-has-a-weight-two-realization-entirely-new-at-the-square-of-that-conductor.md)。
+
 - **R2872（The exact canonical-branch correction to the original split angular product and a positive quadratic Brandt reading of the same correction）**。原分裂角乘积在真 CM 普通盘有固定函数比表示。改分子产生真实非属支修正，既有正的二次 Brandt 主项，亦可同时给指定正则主角满阶；同改标准分母时修正精确消去。[完整证明](results/R2872-the-exact-canonical-branch-correction-to-the-original-split-angular-product-and-a-positive-quadratic-brandt-reading-of-the-same-correction.md)。
 
 - **R2871（One positive five-shell product at every cofactor on an active native ray and a simultaneous global transform）**。非强活跃射线上的任意互素余因子，五壳正乘积取重数 $1,2,3,2,1$ 再加倍，虽单项可有赋值，乘积已在两处为单位；其驯角为三层之和，普通对数给出原一导的显式倍数。[完整证明](results/R2871-one-positive-five-shell-product-at-every-cofactor-on-an-active-native-ray-and-a-simultaneous-global-transform.md)。
