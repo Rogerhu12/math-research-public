@@ -542,3 +542,5 @@
 - 2026-12-13 14:03 UTC. A fourth iterate removes all unknown boundary conformal clocks and prices an opposite quarter turn on any stationary thick annulus. On the true long two-turn carrier, a one-ppm terminal repair must move the image a uniform positive Hausdorff distance modulo all rigid motions. [Proof](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md).
 
 - 2026-12-13 14:03:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[双模五组曲率初筛](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 同时算直径及混合曲率，分离负带最佳样本线性预测.16014D，角率几乎用满。续多带真实闭合。
+
+- 2026-12-13 14:04:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 [单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。

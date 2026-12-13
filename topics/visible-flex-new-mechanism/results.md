@@ -414,3 +414,5 @@
 - R940 已证明 [双模真变像](results/R940-genuine-two-mode-motions-with-a-common-metric-and-two-simultaneous-material-gains.md) 二四任意非零首幅全时同g，D<2.01管>.230。等幅小e半程材>4.767|e|，全程>2.266|e|，像≥cΔt。续实幅。
 
 - [四次迭代的转圈门与实际末像分离](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md)。任静止厚闭像的两硬边若在各自钟上作相反四分之一转，环的四次提升相差两个整圈；直径级硬盘强迫共同误差>1.069%。在β=.37的真初载体上，任1 ppm末补的物理Haus距必须>.04（原坐标），模所有刚动也有统一正下界。因而此初形的合格末补一旦实现即在末时同具双宏。
+
+- R940 已证明 [单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。
