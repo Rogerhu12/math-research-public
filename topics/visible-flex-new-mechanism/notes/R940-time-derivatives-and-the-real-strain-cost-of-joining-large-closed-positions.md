@@ -322,3 +322,14 @@ On path 1 the final twelve-mode waist coefficients start with $-.72631069,-.0737
 * ray-0.json SHA-256 aa9465af51e41d0614974db48e02124fbb396296e1d9329d3b7837f135825ec9.
 * ray-1.json SHA-256 34955793a86ee94ea80bf4d92a2fd7d32f28ac95a07236d97e45053557c46552.
 * ray-2.json SHA-256 b10c53acd5c7bf210a8315941fe1872ec5f25f8958a10245b1ceaa3b59044a77.
+
+## A fourteenth level selected from small cells of the three independent positions
+
+**Numerical evidence.** [Physical redistribution and point selection](https://github.com/Rogerhu12/math-research-public/blob/a3980d1189773eb771060057ab05c2a87db20b35/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a3980d1189773eb771060057ab05c2a87db20b35/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49130479271, archive 16684697377 SHA-256 09e653e5b8fb321ab5278a141d909a76e93613ae57d65528c125f796a1d45a36. The thirteenth-level input is the local-0.npz with SHA-256 f993885b2cf41b9bec279236436b1b9565cd63dded9d4984e62912458e85b95c. The archive actually read is 16681557913 SHA-256 9beb85947fe046a15e76405d58ca73bc36cadf38b1e6a1dff0d518a2a029dfd1 as in the workflow. Use the workflow for the archive identity. It supersedes the older archive number in the parameter metadata. The new local-0.npz SHA-256 is 575aa6be8931cfb682035eb5857137fe47b17019cb093c012eea5aa39bd184cc.
+
+The cell selection uses thirteen meridian offsets on the union of the radial partitions and the paired azimuths on a 10080 subdivision of the quadrant. Retain the largest previous price in each 8-angle block, reinforce high-price blocks by halves, include focal peaks, two angular strata per row, and the axes. This includes the missed thirteenth-level region. Add 178923 position unknowns on 168 angular spans across the middle and both asymmetric poses, with their exchanged images defined by symmetry. The actual common metric center is recomputed as the positions change.
+
+* On the 1231682 selected sites the initial 22-step sampled price is 1.05766775 ppm. The new 60-step sampled price is 0.95290703 ppm with pair lower test 0.94971712 ppm. The former is the CENTER_EVAL bound and differs from the averaged optimization score. Using the simple mean instead gives 1.50773813 ppm on this same updated field.
+* The sampled first radius is 1.49301527 and the gap is 0.89645173. Against radius parameter .298654 the highest sampled focal product is .99584640. The pole-regularized height and cylindrical tests have positive sampled margins.
+
+The selected set depends on the **previous** field. The spatial supremum of the new field, a single frozen target under further refinement, and the intervening movie are all still open. The next physical level changes the angular scale and samples the cells again.
