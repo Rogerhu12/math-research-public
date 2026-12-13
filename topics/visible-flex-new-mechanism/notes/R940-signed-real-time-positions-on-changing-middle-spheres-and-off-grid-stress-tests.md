@@ -204,3 +204,18 @@ Numerical evidence, [solver](https://github.com/Rogerhu12/math-research-public/b
 |164|4|0.64884640|0.001677515|1.271228|f9975d4d9a2b72f5a39ca37f791ad0065b3f82d924c4b3989835c16b0135674d|
 
 The two errors on the final grid improve over the direct gap interpolation experiment, with the different gap targets indicated above. Both still exceed 970 ppm and fail the focal test. No continuation between the two branches follows. The two groups of anchors differ enough that merely interpolating the change of shape at the known stations is inadequate for this fit. Continue with all positions free to move.
+
+## Seeking an intrinsic circle action directly from a wide fifteen-layer physical endpoint
+
+**Numerical evidence, unsuccessful.** [Latitude fit](https://github.com/Rogerhu12/math-research-public/blob/269cfe2ab6c0b1163179099fb0a98cc0c6a2f00d/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/269cfe2ab6c0b1163179099fb0a98cc0c6a2f00d/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49151388114, archive 16691519506 SHA-256 c342c8707d34a8ab462f40d2956d56fc31a007eb5d45eadc711201d762fc319c. Take the first wide pose with fifteen position corrections. In its actual coordinates take a diagonal metric whose squared speeds are the angular averages of the two squared speeds on each latitude. This would make every angular translation a material isometry in the exact zero-residual case. It could then supply the large marked motion with a small additional changing part needed to move the image. This ansatz also requires checking a marking under rigid alignment.
+
+Fit both squared speeds per sampled latitude alongside a full three-component regular Cartesian correction in each of three successive spaces. Penalize focal overshoot and loss of the axis gap normalized by twice the centered radius. The following are dimensionless, including the error column, on the sampled grids. The ratio measures the available axis asymmetry. No reach or actual motion is inferred.
+
+| Angular order | Peak | Axis gap / twice radius | Focal product for 0.1 times twice radius | Output SHA-256 |
+| --- | --- | --- | --- | --- |
+| Start | 1.3587883 | .3002151 | .995427 | Input |
+| 64 | 0.4029629 | 0.2925999 | 4.784392 | a2af5e8000e08b9cf16525a1b7558eb3ba052d80d5ceeb590238897d25e55115 |
+| 112 | 0.5493467 | 0.2959336 | 2.756779 | c3f7fb48b9a87f9ecc61bb6881f4fa4978f73e1220b2924489026822fb9b83d4 |
+| 125 | 0.5578254 | 0.2969953 | 2.000750 | f56fc7cea2eef46567dde96f787a53c51d4f9a65dd7f73258223b4b42d54566e |
+
+Even the last correction has about twice the allowable focal product while the angular variation remains macroscopic. Angular averaging of these coordinates is a poor starting point. The small simultaneous residuals of the five positions exploit a genuinely angular target.
