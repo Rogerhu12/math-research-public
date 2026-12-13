@@ -51,7 +51,7 @@ jobs:
           echo 'e78a14a5646914ec71dbfbfd685e11c8b918650ad3c71596169b5345ff00be19  previous.zip' | sha256sum -c -
           unzip -p previous.zip 'local-0.npz' > 'annulus/local-0.npz'
           printf '%s  %s\n' 'cf80568159958aa2f18aeebb2bb4ac0f736d21a25fe82d5809617f6c932f3858' 'annulus/local-0.npz' | sha256sum -c -
-      - name: Verify the sixteenth physical map on each disk and the new tiny obstruction in fifteen
+      - name: Verify the cylinder criterion, the entire normal tube and the first diameter
         run: python 'topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py' 'topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json' reports
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
