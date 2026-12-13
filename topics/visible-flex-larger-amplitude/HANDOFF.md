@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a774fc268051f3ef67eb555bb56a59980256d6bf
+Latest README comparison: aec230b44ba6dfb834b1d3eb9b12dc1847645a21
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
