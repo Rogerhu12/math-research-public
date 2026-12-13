@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3119（Over the actual tame division field the holomorphic CM point has no formal torsion ambiguity and an exact local division index）**。真驯分点域的全纯 CM 形式点没有形式挠歧义；在积分模比较指标 $e_p$ 外恰另可除 $p^{v_p(S_p)}$，末次除点的参数赋值为 $1/(p-1)$。[完整证明](results/R3119-over-the-actual-tame-division-field-the-holomorphic-cm-point-has-no-formal-torsion-ambiguity-and-an-exact-local-division-index.md)。
+
 - **R3118（Minimal tame ramification with prescribed Hilbert classes in the point-stable cyclic growth theorem）**。承 R2666、R2674 的逐层增长，在每个充分大全像 $p$、任意深度的同一塔中同时达到忠实残余 Selmer 为零所需最少的 $\lceil s/2\rceil$ 个驯分歧处、指定 Hilbert 类及相应忠实零分支；直接证明整层通常 Selmer 的群作用平凡，含超奇异情形。[完整证明](results/R3118-every-old-finite-tate-shafarevich-elementary-divisor-gains-one-exponent-per-layer-in-a-single-tame-cyclic-tower.md)。
 
 - **R3117（Counting metabelian fields with one local radical recovers the usual primary without a prescribed global character）**。在 $K=\mathbf Q(\sqrt{-3})$ 数 $p^b$ 次域，闭包亚阿贝尔，旧处经固定根式扩张后不分歧且在二处驯，单侧研究处在极大不分歧底上为纯根式域。不指定全局特征。在 $e_p=0$ 族，数目恰 $p^b|\Sha[p^b]|+c(p)$，$0\le c(p)\le26$ 为低秩扭曲的固定贡献。[完整证明](results/R3117-counting-metabelian-fields-with-one-local-radical-recovers-the-usual-primary-without-a-prescribed-global-character.md)。
