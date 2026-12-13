@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2984（The full ideal of integral corrections to the one-sided Artin period product and a height lower bound for tests of arbitrary support）**。单侧 Artin 乘积在分歧导子处的整修正格由每个真正通常主部的长度精确给出。任意支撑的非常数整检验若消除极，其中心化二范数至少为 $\gg q^{3/4}(\log q)^{1/4}$。[完整证明](results/R2984-the-full-ideal-of-integral-corrections-to-the-one-sided-artin-period-product-and-a-height-lower-bound-for-tests-of-arbitrary-support.md)。
+
 - **R2983（A two-conductor algebraicity test for the original wild derivative in the fully labelled third CM layer）**。两个不同辅助导子上，任取各一个首边标号，第三下降层一导除以 Hecke 一导均代数等价于原一导为零。非零时至多例外一个导子。[完整证明](results/R2983-a-two-conductor-algebraicity-test-for-the-original-wild-derivative-in-the-fully-labelled-third-cm-layer.md)。
 
 - **R2982（All eight native cubic characters of the ordinary division field and the nonatomic relative class number distribution）**。对相对密度一的普通分裂素数，原生最大初等三次子域的整个通常理想 $p$ 类群为零。固定正密度射线内除密度零例外，八个指定非平凡三次权在全部双野层均为零。[完整证明](results/R2982-all-eight-native-cubic-characters-of-the-ordinary-division-field-and-the-nonatomic-relative-class-number-distribution.md)。
