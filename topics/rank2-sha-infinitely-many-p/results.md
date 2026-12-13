@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2941（The entire inert-zero space at level three times a squarefree product is cuspidal and dual to the even angular algebra）**。固定旧水平三，在任意分裂平方自由辅助水平上无需剩余局部化。令全部惯性 Hecke 为零且坏处 $U=1$，全部全纯权一解自动尖点化，远处代数恰为角代数的偶部。两个互分裂素数时仅有前述两条截面。[完整证明](results/R2941-the-entire-inert-zero-space-at-level-three-times-a-squarefree-product-is-cuspidal-and-dual-to-the-even-angular-algebra.md)。
+
 - **R2940（The old projection of the mixed edge lift recovers the original first moment at a fixed place, and a square-root lower bound for genuine new-space annihilators）**。真混合边提升在一个固定处的旧投影恢复原首矩；别处分离纯新空间的 Hecke 消去子需要至少平方根量级的指标。[完整证明](results/R2940-the-old-projection-of-the-mixed-edge-lift-recovers-the-original-first-moment-at-a-fixed-place-and-a-square-root-lower-bound-for-genuine-new-space-annihilators.md)。
 
 - **R2939（One characteristic-zero lift of all tame first readings and a single conjugate prime ideal clearing its CM denominators）**。一个整 Fourier 系数的平方水平特征零新形式同时提升全部允许角阶的一导，局部 Fricke 正号。固定水平 CM 旧测试的取值只须清一个共轭素理想的分母。[完整证明](results/R2939-one-characteristic-zero-lift-of-all-tame-first-readings-and-a-single-conjugate-prime-ideal-clearing-its-cm-denominators.md)。
