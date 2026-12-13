@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：dc7c91254b3c4ea9b6108ab689443942d5b729ef。
+最近已读公开根与本题 README 的提交：47533244f1ea8d8067a4cbc4940ea09eae2c3c9b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -50,4 +50,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[斜柱肩切向输运门](results/R940-tangent-transport-rules-out-the-sloping-cylinder-to-sphere-data-at-one-ppm.md) 末斜界下.004宽锁向即排原真初靶1 ppm，四边平均逼.3001019≤.2954772。续换肩。
+[定角迟弯与整双端帽](results/R940-delaying-a-fixed-turn-with-both-whole-terminal-caps-and-all-spatial-tests.md) 双臂各迟0至2.20，D₀<9.953、管>1、材>3.014、像>1.643。双端帽、中筒和低带同靶且任路付两端法角，另负墙>43.93。余四侧盘。
