@@ -1,0 +1,42 @@
+# Convex feasibility for a complete moving material meridian on the thick screw
+
+A complete planar meridian can change its convex profile while retaining an exactly isometric open cylindrical collar. The two rolling-center tests against the old material reduce to intersections of planar convex sets and elementary separations. The actual moving screw excludes *every* outward convex meridian at the station \(w_0/(4\pi)=106/192\) throughout \(1.555\le h\le1.557\) at the design radius \(R=.87\). This exclusion uses two other material points and the two intervening paths of actual inward centers. The convex test also applies at other stations where this exclusion does not hold.
+
+## A center test for a deformable crosscut
+
+Let \(P\) be a foot on the old orientable surface with unit exterior normal \(N\). Choose a unit vector \(E\perp N\) and work in the plane through \(P\) orthogonal to \(E\). Write \(B\) for its unit disk. A convex compact set \(K\) and a number \(a>R\) specify a meridian \(\Gamma=\partial(K+aB)\). For the anchor and its exterior normal to agree with the old data, require \(P-aN\in K\) and \(h_K(N)=(P-aN)\cdot N\). Its two sets of normal centers are exactly \(\partial(K+(a-R)B)\) and \(\partial(K+(a+R)B)\).
+
+For each actual old inward center use \(l=a+R\). For each actual old outward center use \(l=a-R\). Project the center orthogonally to the meridian plane, obtaining \(x\) and signed height \(z\). If \(|z|\ge2R\), that center satisfies the full distance test. If \(|z|<2R\), put \(s=\sqrt{4R^2-z^2}\). The complete meridian passes the test at this center precisely when
+\[
+  d_K(x)\le l-s\quad\hbox{or}\quad d_K(x)\ge l+s,
+  \qquad d_K(x)=\max_{|u|=1}\big(x\cdot u-h_K(u)\big).
+\]
+Indeed \(d_K\) is the signed distance to a convex body, including its inward distances. For a lower-dimensional \(K\) the same formula is its ordinary distance. The signed distance to \(K+lB\) equals \(d_K-l\) by the support formula, so the least squared distance from the old center to the opposite new centers is \(z^2+(d_K-l)^2\). On each connected component of the old centers in the open slab one of the two alternatives holds throughout. For a nonzero cylinder half-width \(b\), replace \(|z|\) in this test by \((|z|-b)_+\). That elimination is exact for the rectangular product with axis interval \([-b,b]\). At a shared foot the physical pieces to retain and the common tangent seam still have to be selected.
+
+Fix the branch on each slab component. A first-branch condition \(d_K(x)\le c\) means that \(K\) intersects the closed disk of radius \(c\) about \(x\) when \(c\ge0\). When \(c<0\), it means that \(K\) contains the entire disk of radius \(-c\) about \(x\). For a second-branch condition choose a unit separating direction \(u\). It requires the half-plane bound \(h_K(u)\le x\cdot u-l-s\). Take the intersection \(H\) of these half-planes, the anchor support half-plane and any prescribed convex upper bound on \(K\). It must contain the anchor, contain each required disk, and intersect each disk for which a witness point is required. These conditions are also sufficient for the chosen branches and directions. Select one point in each intersected disk and take the closed convex hull of the selected points, the anchor and the mandatory disks. For a compact family of old feet all these sets can be confined to one sufficiently large closed ball. This provides a finite-dimensional convex feasibility test for any finite sample once the branches and directions are fixed. It includes exact constraints from the whole new meridian at each sampled old center.
+
+For example, an initial inward-center diameter bound \(D_{\rm in}\) against a given old inward center imposes a convex upper bound. Require \(|z|\le D_{\rm in}\) and intersect \(H\) with the disk centered at \(x\) of radius \(\sqrt{D_{\rm in}^2-z^2}-(a-R)\), which must be nonnegative. This is exact because the farthest distance to \(K+(a-R)B\) in the plane is the farthest distance to \(K\) plus \(a-R\). The diameter of the new inward-center set itself is \(\operatorname{diam}(K)+2(a-R)\).
+
+If two admissible planar convex bodies meet the same branch and separator conditions, their Minkowski interpolates also satisfy them. For each disk requiring a point take the interpolates of its two witness points. The perimeter of the meridian varies affinely under this interpolation, by the planar support formula
+\[
+  |\Gamma|=2\pi a+\int_0^{2\pi} h_K((\cos\theta,\sin\theta))\,d\theta .
+\]
+Thus two continuous choices bracketing the desired common length with a positive separation between their lengths give a continuous profile of exactly that length. On smooth profiles of that common length, use the oriented arclength \(u\) based at \(P\). In every pose the collar \(C_t(u)+vE_t\) then has the exact material metric \(du^2+dv^2\). These conclusions require the anchor and the old/new seam to share their prescribed jets before using the collar in a closed surface. The convex construction alone can give planar \(C^{1,1}\) parallel curves. When \(\operatorname{inrad}(K)+a<2R\) the entire open meridian disk is covered by the open inward balls centered on \(\partial(K+(a-R)B)\). Outside that inner core use distance less than \(R\) to its boundary. Inside the core use its inradius \(\operatorname{inrad}(K)+a-R<R\), as follows again from the support formula.
+
+## Two true old paths exclude arbitrary convex profiles at one real station
+
+This necessary test applies even at \(a=R\) and to every closed \(C^2\) convex planar meridian of curvature at most \(1/R\), with exterior normal agreeing at its anchor. The interior rolling disks yield its convex representation as \(K_0+RB\). Equivalently its outer parallel is \(K_0+2RB\); \(C=P-RN\) lies on the support plane of \(K_0\) with outer normal \(N\). The representation follows also by subtracting \(R\) from its support function: the curvature-radius measure of a plane convex curve with the given curvature bound dominates \(R\,d\theta\). Straight segments add nonnegative atoms.
+
+Let \(q\) be another old inward center joined to \(C\) by a path of such centers in the open \(2R\)-slab about this meridian plane. The anchor corresponds to the inside branch for the outer parallel. With \(d=q-C,\ p=d\cdot N,\ z=d\cdot E\), support in direction \(N\) gives
+\[
+       p+\sqrt{4R^2-z^2}\le2R.
+\]
+In particular, if \(0<p<2R\),
+\[
+      E^\top\{d_Td_T^\top -p(4R-p)I\}E\ge0,
+\]
+where \(d_T\) is the component in the old tangent plane. This requirement only needs the path of original inward centers. If it holds for several terminal centers, it holds for every convex combination of their two-by-two matrices.
+
+Use the [second revised screw](R940-a-new-initial-screw-phase-and-meridian-fit-the-inward-hull-and-marked-displacement-after-the-four-ball-obstruction.md) with its actual world formula and the anchored material line \(s=0\). The [verification script](../scripts/r940_screen_all_convex_material_meridians_at_one_screw_station_by_two_true_inward_center_paths.js) uses exactly the original inward centers \(X-.87N\). It takes 3,072 latitude cells, 24 directed integration subintervals per cell, and two pitch boxes \([1.555,1.556]\), \([1.556,1.557]\). The two other feet are the midpoints of material latitude cells 1,460 and 1,848. The whole interval of intervening original inward centers is tested against the anchor at \(106/192\) of one turn, in the true tangent frame \(V=X_w/|X_w|,\ U=V\times N\). Throughout both pitch boxes their projection onto every candidate \(E\) has absolute value at most **1.736119**, strictly below 1.74. The two terminal normal heights belong to \([.72140,.76288]\) and \([.29196,.29916]\).
+
+Weight the first terminal matrix by \(59/100\) and the second by \(41/100\). On both pitch boxes the first diagonal entry of \(M+.05I\) is less than \(-.12066\), and its determinant is greater than **.01062**. Hence \(E^\top M E<-.05\) for every unit meridian axis in the tangent plane. This proves the claimed exclusion. The computation uses the original screw feet even when additional polar panels are present. It imposes no planarity on the rest of a potential closing surface, and no rigidity, symmetry, frequency or perimeter requirement on the excluded convex meridian family.

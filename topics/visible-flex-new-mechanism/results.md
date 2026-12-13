@@ -316,3 +316,5 @@
 - 已证明 [同g低曲尾桥](results/R940-one-common-negative-metric-joins-the-two-actual-walls-across-the-rounded-ellipse-with-over-1-15-of-travel.md) 动站真开领接原两墙，内竖外任小斜入，单带管>1，站3.69足距增>1.15。续整屋顶管和补盘。
 
 - 已证明 [四钟两节实跨桥](results/R940-two-live-transverse-metric-bridges-across-a-closed-four-clock-sphere-with-a-true-moving-wall-on-each-side.md) Δx>1.012及2.029，D₀<9.95，管>1，材>3.041，像>1.14，面积形、体积、总均曲守。共g上下桥及两墙，缝轴率变>.22，足距可变。续六盘。
+
+* [凸经圈的平面可行域与原螺106/192站的两足障碍](results/R940-convex-feasibility-for-a-complete-moving-material-meridian-and-a-two-foot-exclusion-on-the-actual-screw.md)，有向覆盖整个末螺距小区间，任凸纬形适用。
