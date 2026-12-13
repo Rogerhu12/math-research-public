@@ -320,3 +320,5 @@
 * [凸经圈的平面可行域与原螺106/192站的两足障碍](results/R940-convex-feasibility-for-a-complete-moving-material-meridian-and-a-two-foot-exclusion-on-the-actual-screw.md)，有向覆盖整个末螺距小区间，任凸纬形适用。
 
 - R940 已证明 [经圆重配四整环](results/R940-four-complete-rigid-meridional-annuli-on-a-moving-tilted-waist-through-a-round-member.md) 闭环面初径<2.625、管>.263，整负腰和四条整子午带精确同g，硬标材>.89，像变，9216格严证整时。余四盘。
+
+- 已证明 [双桥中央短路](results/R940-the-opposite-live-bridges-require-a-longer-central-disk-even-after-releasing-all-high-end-labels.md) 四钟实桥间初路<8.94、末高标距>9.766，放开两头仍须改中央盘或节。续单桥。
