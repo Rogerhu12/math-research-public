@@ -9,3 +9,5 @@
 - [R3446](results/R3446-the-entire-early-window-on-the-62-piece-b-grid.md) B 细网早峰全域 <.737 ppb。仅改晚峰后全程 <1.131，去末段 <.737。
 
 - [R3352](results/R3352-a-wider-cartesian-band-and-three-whole-sphere-knot-tests.md) 原球旧全时峰 >1.36595682。第 27 钟降到 <1.101，第 19 钟 <1.107633，可与 R3348 同时接回。
+
+- [R3450](results/R3450-a-filtered-norming-inequality-and-a-third-strict-whole-motion-drop.md) 62 段原运动 >.78190，换晚两段后全时 <.7805 ppb。以四组滤波值约束整条末段，第三次全时真降。
