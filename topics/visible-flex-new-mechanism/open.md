@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[移动 U 上下两条真同 g 跨墙带](results/R940-two-complete-isometric-transverse-crossings-of-the-moving-U-with-both-rolling-ball-signs.md)。全环与双横带同 g 并严过两号，内外角差 .95，各长 8.0373。D初<9.980，材>3.059，像>.805。余四盘已闭嵌，管和 g 待接。 纵向两端主要用平座。续保真管闭补，扩横带数及站域。
+
 [扭弯测地带的双号球](results/R940-logarithmic-switches-preserve-both-rolling-ball-signs-on-a-twisting-geodesic-strip.md)。非负 a 分支可连同两号球严格分离一起保留。脉端及混项换号用对数过渡，控制全短段 k 平均振荡。 续合实际空间弯。
 
 [空间测地线同时真扭真弯](results/R940-turning-and-twisting-a-whole-geodesic-strip-with-prescribed-end-frames-at-unit-curvature-cost.md)。$a≥0,a²+m²<B²$ 非直三架族可做同 g 正宽鞍带，精确两端位姿，保曲率、管严余。异号可用两半圆盘定权和。 续将 U 两点横接实际做成，查变框纵向曲率和真反号。
