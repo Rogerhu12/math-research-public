@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：291af407219735d6b2c614bb9657d04500fef493。
+最近已读公开根与本题 README 的提交：d1ed764a01e0f103e5ffba4e44590f04d9bb362c。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -52,4 +52,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[贯通盘双向内距](results/R940-the-true-initial-distance-passes-both-chord-tests-on-an-entire-connected-disk-from-one-radial-tip-to-the-other.md) q=.63 初真G₀在整盘全时过上下两弦门，材>3.052、像>.487。续扩壁与余盘。
+[双端整帽贯通](results/R940-both-entire-terminal-caps-of-the-long-arms-pass-the-true-initial-distance-test-with-a-negative-band-before-each-cylinder.md) x≥6.61 满柱和半球各面积>10.73 留同g连盘，真初d₀全时两弦门均过。改近臂内肩短路。

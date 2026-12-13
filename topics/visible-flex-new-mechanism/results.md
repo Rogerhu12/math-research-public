@@ -398,3 +398,5 @@
 - R940 已证明 [零长度临界集](results/R940-zero-length-contact-sets-including-distant-double-normals-do-not-hold-the-floor.md) 允许远双法线和任意聚集。若初径与双位移严余且单姿接触集H¹零、两号可分，冻结精化下确界零。正底须找长接触或混号。
 
 - R940 已证明 [整焦线释放](results/R940-a-focal-arc-cannot-carry-the-required-second-derivative-pressure.md) 极限像局部C²，远接触零长、焦集局部非渐近弧至多漏零长，且无双极率整弧时同样可降。续去焦集形状条件。
+
+- 已证明 [双端整帽贯通](results/R940-both-entire-terminal-caps-of-the-long-arms-pass-the-true-initial-distance-test-with-a-negative-band-before-each-cylinder.md) x≥6.61 满柱和半球各面积>10.73 留同g连盘，真初d₀全时两弦门均过。改近臂内肩短路。
