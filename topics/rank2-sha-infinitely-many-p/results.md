@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3164（The first finite character detected by the original ordinary CM measure gives the exact physical denominator slope for every rotation）**。任意非挠普通单位旋转的一阶逆，若原测度上首个不消且旋转取一的有限角色导子为 $p^k$，则分母斜率精确为 $1/\varphi(p^k)$。无此角色时全整。[完整证明](results/R3164-the-first-finite-character-detected-by-the-original-ordinary-cm-measure-gives-the-exact-physical-denominator-slope-for-every-rotation.md)。
+
 - **R3163（Normalizing the actual rank-zero block costs no primary order and the original Selmer dual is integrally free over the integers）**。强射线秩零块正规化不损失通常主部阶，反圆分对偶 $X$ 在 $\mathbf Z_p$ 上自由秩为逆支 Katz 次数 $d$。在 $p^a\ge d$ 的指定层真块主部为 $(\mathbf Z/p^m)^d$。[完整证明](results/R3163-normalizing-the-actual-rank-zero-block-costs-no-primary-order-and-the-original-selmer-dual-is-integrally-free-over-the-integers.md)。
 
 - **R3162（Honest simultaneous point norms from the product of the ordinary wild towers and complete local surjectivity at short inert primes over one fixed old field）**。固定阿贝尔旧域上的任意多个独立 CM 点差，是几乎所有分裂素数的野塔复合域内每个有限子域的真整范数。几乎所有研究素均有许多短惰素令旧域起每层局部点满。共同范数再迹到 $K$ 为挠。[完整证明](results/R3162-honest-simultaneous-point-norms-from-the-product-of-the-ordinary-wild-towers-and-complete-local-surjectivity-at-short-inert-primes-over-one-fixed-old-field.md)。
