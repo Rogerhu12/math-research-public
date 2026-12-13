@@ -518,3 +518,5 @@
 - 2026-12-13 13:42:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
 
 - 2026-12-13 13:44:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰精确变像](results/R940-exact-image-change-on-a-thick-sphere-with-an-elliptic-equator.md) 固定小e≠0得同g全时D<2.13、管>.218、材>1.774|e|sin(πΔt/2)、像≥cΔt。离腰截面取负环230/512。续大幅。
+
+- 2026-12-13 13:45:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰解析证明与两条实位试算](notes/2026-12-13-1345-a-planar-geodesic-with-two-interior-turns.md)。归并 A 的整球检验，续大幅。
