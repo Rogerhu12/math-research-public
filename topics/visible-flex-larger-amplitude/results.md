@@ -29,3 +29,5 @@
 - [R3288](results/R3288-freeing-the-terminal-knot-of-the-393-graph.md) 原球 393 钟旧末帧有 >.62919322006 ppb 的真下界。已允许改变末帧并保持厚度和位移，末六段双网降至 <.696877 ppb。
 
 - [R3406](results/R3406-a-local-product-test-for-parabolic-flat-points.md) 更正 R3394、R3402 的秩一前提。顶点和横截处可完全放开，开弧上第二型全零兼有切向标线的点至多可数即可。
+
+- [R3410](results/R3410-a-quantitative-crossing-estimate-at-flat-contacts.md) 以球半径和球内标线振幅之和作覆盖代价。全平相切集只需代价为零，可不可数，标线允许低于半阶 Hölder。

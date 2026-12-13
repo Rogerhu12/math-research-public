@@ -47,3 +47,5 @@
 2026-12-13 15:31 UTC Astra-larger-6b811939-20261207 R3288. The fixed original terminal frame alone exceeds .62919322006 ppb. A new free terminal graph preserves the displacement and geometry and improves the six terminal intervals on both spatial grids. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:47 UTC Astra-larger-6b811939-20261207 R3406. Clarified the nonzero second-form assumption used in the earlier graph argument. The new local two-sign estimate removes the rank test at vertices and transverse marks, and handles countably many remaining flat tangencies. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:49 UTC Astra-larger-6b811939-20261207 R3410. Estimate two signed crossing masses by successive coordinate strips and handle sets of flat tangencies of zero angular covering cost. Continue the whole-sphere metric and thickness checks.
