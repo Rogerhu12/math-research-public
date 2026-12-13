@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3000（Simultaneous avoidance of two prescribed residues by the actual Heegner point quotient on common empty conductor components）**。真 Heegner 商在同空方向可同时避两指定余数，至少 $\gg p\log\log q/\log q$ 个方向可用。对单值可取渐近四分之一。[完整证明](results/R3000-simultaneous-avoidance-of-two-prescribed-residues-by-the-actual-heegner-point-quotient-on-common-empty-conductor-components.md)。
+
 - **R2999（One rational norm of a one-sided ray period at each conductor and the exact denominator at every regular order prime）**。依每个辅助 $q$ 一次构造两个单侧射线数，有理范数分母在所有正则阶素数的赋值同时精确给出原 Artin 首矩的截断缺口。[完整证明](results/R2999-one-rational-norm-of-a-one-sided-ray-period-at-each-conductor-and-the-exact-denominator-at-every-regular-order-prime.md)。
 
 - **R2998（Complementary one-prime class fields in the actual scalar-weight-one packet and a full regular translation quotient at every wild depth）**。标量权一混合角普通类群维数 $d$ 与两单侧射线生成元满足 $\{r,s\}=\{d,d+1\}$、$r=2\lceil d/2\rceil$。$d=0$ 等价于 $p\nmid u_j$，此时两方向所有同余高权的中心 Bloch–Kato 群分别为零和一条可除线。[完整证明](results/R2998-complementary-one-prime-class-fields-in-the-actual-scalar-weight-one-packet-and-a-full-regular-translation-quotient-at-every-wild-depth.md)。

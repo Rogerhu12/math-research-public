@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2999：One rational norm of a one-sided ray period at each conductor and the exact denominator at every regular order prime
 
 依每个辅助 $q$ 一次构造两个单侧射线数，有理范数分母在所有正则阶素数的赋值同时精确给出原 Artin 首矩的截断缺口。[完整证明](results/R2999-one-rational-norm-of-a-one-sided-ray-period-at-each-conductor-and-the-exact-denominator-at-every-regular-order-prime.md)。
+
+### R3000：Simultaneous avoidance of two prescribed residues by the actual Heegner point quotient on common empty conductor components
+
+真 Heegner 商在同空方向可同时避两指定余数，至少 $\gg p\log\log q/\log q$ 个方向可用。对单值可取渐近四分之一。[完整证明](results/R3000-simultaneous-avoidance-of-two-prescribed-residues-by-the-actual-heegner-point-quotient-on-common-empty-conductor-components.md)。
