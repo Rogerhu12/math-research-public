@@ -77,3 +77,5 @@
 - [R3328](results/R3328-balancing-after-the-fifteen-cartesian-intervals.md) 原球同步修正后只动两钟的比例，整程 <1.405704399 ppb。
 
 - [R3344](results/R3344-sharpening-the-unchanged-exterior-of-the-cartesian-correction.md) 原球 393 钟修正后，整程 <1.380495 ppb，调两钟后 <1.380489366。
+
+- [R3348](results/R3348-a-strict-decrease-of-both-the-global-and-terminal-errors.md) 原球末态严格降至 <.628306，末段接回，整程 <1.380489366 ppb。
