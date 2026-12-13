@@ -34,13 +34,13 @@
 
 当前做真闭球扩大材幅。
 
+[鞍腰射击与全角移双直径](notes/R940-shooting-an-alternating-height-waist-and-scanning-the-whole-shift-by-parallel-diameters.md)。数值首仰角 −.032，16 模固定至 22 模，整极误 1.51e−8，联缝停在 3.76e−8。采样两直径同得 .1121，腰高差仅 .03092，幅比 .0142、厚比 .1133。
+
 [全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。
 
 [镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。
 
 [四分之一转并上下反射的奇腰共振](results/R940-a-waist-resonance-with-alternating-heights-and-two-arithmetic-gaps-on-a-thick-Airy-sphere.md)。已证 D<7.95、reach≥.90，腰实解析偶，唯一 j=2 虚变对两轴腰高反号。γ=π/√8，光滑化的两相位和全高模 Green 估计均保。
-
-[平腰双对点大幅所容负带](results/R940-a-negative-belt-length-limit-for-the-two-opposed-waist-markers-on-a-mirror-sphere.md)。三镜平腰若两半宽差≥.3D、reach≥.1D，负腰首段弧长 s* 必有 √|K₀| s*<√(2/7)，故余弦首相<.491，另含精细判别。
 
 ## D cap　Bour 环面的共同度量
 

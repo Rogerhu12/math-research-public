@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[鞍腰射击与全角移双直径](notes/R940-shooting-an-alternating-height-waist-and-scanning-the-whole-shift-by-parallel-diameters.md)。数值首仰角 −.032，16 模固定至 22 模，整极误 1.51e−8，联缝停在 3.76e−8。采样两直径同得 .1121，腰高差仅 .03092，幅比 .0142、厚比 .1133。 续多翼和重振幅分支。
+
 [全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。 续真球固定参数精测。
 
 [镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。 续奇腰各纬射击和振幅优化。
