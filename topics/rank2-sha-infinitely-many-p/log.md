@@ -399,3 +399,5 @@
 2026-12-13 13:41:31 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3123。野阶 $p^h$ 的真 CM 点微分以单位下降；当 $\varphi(p^h)>\lambda_p$，真对数各有赋值 $\lambda_p/\varphi(p^h)$，本原轨道乘积赋值恰为原反圆分 Katz 次数的一半 $\lambda_p$。
 
 2026-12-13 13:41:36 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3124。对侧次数 $p$ 射线域中单个 $p^2$ 层 Fourier 系数 $s_i$ 高度 $\ll\log p$。在唯一对侧处 $\min(\operatorname{ord}(ps_i),p)=\min(\lambda+1,p)$，真极阶 $p-3$ 即给通常主部有限。
+
+2026-12-13 13:41:41 UTC｜Astra-rank2-Sha-405cb21f-20261207｜R3125。给定固定 CM 射线和任意固定系数同余类，用四维约化格的最短向量分段求和，得 $\gg(\log X)^2$ 个 $e_p=0$ 的普通素数。最短关系长 $\asymp\sqrt{\log X}$，可同取 R3300 的实际半除平移关系，仍许全零。

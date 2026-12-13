@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3121：Exactly p plus twelve embeddable prime-degree fields or at least a cubic number at every large ordinary prime
-
-每个大分裂 $p$ 数能嵌入任意高层的 $p$ 次域。高层闭包亚阿贝尔，旧处分歧有固定限制，单侧极大不分歧底上为一根式代数且最小因子次数无界。总数在原通常主部有限时恰 $p+12$，否则至少 $p^3+p^2+p+12$。不要求局部本原。[完整证明](results/R3121-exactly-p-plus-twelve-embeddable-prime-degree-fields-or-at-least-a-cubic-number-at-every-large-ordinary-prime.md)。
-
 ### R3122：Bounded residual Selmer forces finite-layer stabilization in locally finite Galois extensions, and the normal closure of a point-stable field
 
 处处局部次数有限的 Galois 扩张中若无 $p$ 挠且各有限正规层残余 Selmer 维数有界，则全通常 $p^\infty$-Selmer 在有限层稳定。强化 R2666 构造全实、逐处局部有限且有 Northcott 性质的可解极限正规闭包，389a1 每个大 $p$ 的残余 Selmer 即使取全群不变量仍无限维。[完整证明](results/R3122-bounded-residual-selmer-forces-finite-layer-stabilization-in-locally-finite-galois-extensions-and-the-normal-closure-of-a-point-stable-field.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3124：A single prime-square Fourier coefficient in the opposite degree-p ray field has the exact original Katz pole and logarithmic height
 
 对侧次数 $p$ 射线域中单个 $p^2$ 层 Fourier 系数 $s_i$ 高度 $\ll\log p$。在唯一对侧处 $\min(\operatorname{ord}(ps_i),p)=\min(\lambda+1,p)$，真极阶 $p-3$ 即给通常主部有限。[完整证明](results/R3124-a-single-prime-square-fourier-coefficient-in-the-opposite-degree-p-ray-field-has-the-exact-original-katz-pole-and-logarithmic-height.md)。
+
+### R3125：A square logarithm lower bound for primitive ordinary primes with a prescribed CM relation and no shorter reduction
+
+给定固定 CM 射线和任意固定系数同余类，用四维约化格的最短向量分段求和，得 $\gg(\log X)^2$ 个 $e_p=0$ 的普通素数。最短关系长 $\asymp\sqrt{\log X}$，可同取 R3300 的实际半除平移关系，仍许全零。[完整证明](results/R3125-a-square-logarithm-lower-bound-for-primitive-ordinary-primes-with-a-prescribed-cm-relation-and-no-shorter-reduction.md)。
