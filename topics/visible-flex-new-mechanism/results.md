@@ -373,3 +373,5 @@
 - R940 已证明 [任大静态球转真变像](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md) 两种对称皆可，原帽无须粗糙准备。通过单球线性检验即在任意小极区改靶，真同g全时保留任意严格材幅和厚度余量。续静态球。
 
 - 已证明 [调和标架排末产品](results/R940-a-conformal-frame-excludes-the-terminal-product-in-the-delayed-turn-at-one-ppm.md) 三测地边强制平均余量>.809、1 ppm上界<.75。延迟弯道须改末直初形或其边界。
+
+- R940 已证明 [光滑极点已足](results/R940-smooth-polar-backgrounds-suffice-for-the-large-image-changing-theorem.md) 初始极曲率可解析。实域先放极比，径向修正加入非零分数项，重固定后全相位变像。续光滑大球。
