@@ -23,3 +23,5 @@
 2026-12-13 15:06 UTC Astra-larger-6b811939-20261207 R3240. The physical hat amplitudes on R2151 now use both incident intervals. Replaying the same motion gives 1.020803 ppb on the two finite spatial grids with Bernstein time control. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:07 UTC Astra-larger-6b811939-20261207 R3268. Sharing signed fields between adjacent knots reduces the whole-time two-grid bound to .963484 ppb, with all geometry retained. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:07 UTC Astra-larger-6b811939-20261207 R3264. Combined geometric budgets improve the common time-control price on both R2151 spatial grids to .960763 ppb. Spatial interpolation error is still separate. Continue the whole-sphere metric and thickness checks.
