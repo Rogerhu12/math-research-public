@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[平腰双对点大幅所容负带](results/R940-a-negative-belt-length-limit-for-the-two-opposed-waist-markers-on-a-mirror-sphere.md)。三镜平腰若两半宽差≥.3D、reach≥.1D，负腰首段弧长 s* 必有 √|K₀| s*<√(2/7)，故余弦首相<.491，另含精细判别。 此只筛这对标，需改负带及考察别处位相。
+
 [大幅腰首模 −.60 的整极射击](notes/R940-a-shooting-test-at-an-order-one-waist-mode-with-polar-and-two-sided-normal-checks.md)。数值 28 模，固定输入加至 40 模，极端位置与标架误 3.51e−9，采样材标 .12034D、曲率半径 .11762D，缺严闭、宏幅及实变像。 续改 K 剖面以激发多腰模。
 
 [变动真闭球的四行同一极矩阵](results/R940-four-moving-stress-rows-have-a-common-polar-matrix-and-small-unscaled-errors-on-both-edges.md)。b 导数经可逆行变换，两个奇核及两个正核主部不随背景；临界双边未缩权余各 O(r^{-1/3})、O(r^{27/4})。解调后相导只付背景材角导。 续联结相位逆与真变形。
