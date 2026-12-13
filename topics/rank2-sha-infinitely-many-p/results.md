@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3005（The complete module of tame-equivariant formal maps over the prime field and the integral ordinary quotient）**。素域上全体驯等变形式映射精确分解为整数自同态线与真实参考约化映射生成的自由岩泽模。原约化映射的坐标是完整 $V/T$，故仅用两条约化映射即能恢复全部整系数。除去目标轨道和自同态线后秩为 $\lambda_p-1$，旋转行列式读一导。[完整证明](results/R3005-the-complete-module-of-tame-equivariant-formal-maps-over-the-prime-field-and-the-integral-ordinary-quotient.md)。
+
 - **R3004（Archimedean separation of the two true Heegner sources and residue avoidance for arbitrary small integral angular functions）**。同角中心值的谱测度渐近分离。真点商可同时避开两枚随角变化、全共轭小于给定对数幂的整模型。[完整证明](results/R3004-archimedean-separation-of-the-two-true-heegner-sources-and-residue-avoidance-for-arbitrary-small-integral-angular-functions.md)。
 
 - **R3003（The exact tame slopes of the single old Artin CM label after one-sided Gaussian transfer and a pole at only one conductor place）**。单个 Artin 标签在导子处的 Gauss 变换给精确两侧斜率。单侧射线原函数在分歧端有真极，另一端整。[完整证明](results/R3003-the-exact-tame-slopes-of-the-single-old-artin-cm-label-after-one-sided-gaussian-transfer-and-a-pole-at-only-one-conductor-place.md)。
