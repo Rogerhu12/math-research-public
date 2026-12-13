@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2837：Simultaneous residual independence at every deep primitive angle and exact residue conductor of the tame moments
-
-固定研究素数及任意分裂驯标记，在另一分裂塔每个足够深的本原角上，所有角系数连同任定有限平移及低阶扭同时剩余线性无关。每个非零检验含首矩均生成完整剩余塔层。[完整证明](results/R2837-simultaneous-residual-independence-at-every-deep-primitive-angle-and-exact-residue-conductor-of-the-tame-moments.md)。
-
 ### R2838：Pure prime-power subfields of the adelic torsion field and a two-layer bound for Weil–Châtelet capitulation
 
 固定非 CM 曲线，全扭点域的纯 $p$ 次幂子域均阿贝尔。圆分 $p$ 次幂阶本原扭在导子 $p^r$、$r\ge4$ 一致非零，野塔整个 Weil–Châtelet 主化核指数至多 $p^2$。[完整证明](results/R2838-pure-prime-power-subfields-of-the-adelic-torsion-field-and-a-two-layer-bound-for-weil-chatelet-capitulation.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2839：Native multiples have full rational span on every finite exterior projection and uniformly control all bounded-support functionals
 
 真倍数在每个有限外素赋值投影满有理秩，消去倍数的平方根加权绝对可和泛函也消全表。给定支撑数时有统一整倍数结论。[完整证明](results/R2839-native-multiples-have-full-rational-span-on-every-finite-exterior-projection-and-uniformly-control-all-bounded-support-functionals.md)。
+
+### R2840：One study-place localization row and the lower central groups of an actual unramified class field in the tame tower
+
+一行函数给出惯性与普通处严格核。在实际非分歧类域上，下中心列第 $j+1$ 项为 $z^jV$，原有限因子产生无界幂零类。[完整证明](results/R2840-one-study-place-localization-row-and-the-lower-central-groups-of-an-actual-unramified-class-field-in-the-tame-tower.md)。
