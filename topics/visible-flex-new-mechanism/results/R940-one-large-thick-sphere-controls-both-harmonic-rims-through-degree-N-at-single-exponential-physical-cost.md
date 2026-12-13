@@ -24,7 +24,7 @@ During the whole movie the modified drum moves rigidly. The same local chart and
 
 ## An interior estimate for the physical adjoint
 
-In the true cylinder \(w=s+i\theta\), \(0\le s\le I_t\), the [normal-response identity](R940-one-physical-macroscopic-two-disk-sphere-controls-all-finite-harmonic-rim-data-on-its-free-annulus.md) pairs any dual vector with a holomorphic quadratic differential \(q=f(w)\,dw^2\). Its imaginary coefficient has the two signed Fourier data as boundary values, with matching means, and the real mean records the modulus weight. Fix the harmless constants associated with the circumference \(2\pi\). For a unit dual vector,
+In the true cylinder \(w=s+i\theta\), \(0\le s\le I_t\), the [normal-response identity](R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md) pairs any dual vector with a holomorphic quadratic differential \(q=f(w)\,dw^2\). Its imaginary coefficient has the two signed Fourier data as boundary values, with matching means, and the real mean records the modulus weight. Fix the harmless constants associated with the circumference \(2\pi\). For a unit dual vector,
 \[
  c\ \le\ \sup_{[0,I_t]\times S^1}|f|\ \le\ C\sqrt{N+1},
  \qquad f(w)=\sum_{j=-N}^{N} a_j e^{jw}.                              \tag{2}

@@ -8,7 +8,7 @@ The constants are independent of \(N\) and time. The linear right inverse into \
 
 ## Which measurements a full physical cylinder supplies
 
-In the [physical adjoint identity](R940-one-physical-macroscopic-two-disk-sphere-controls-all-finite-harmonic-rim-data-on-its-free-annulus.md) let the dual Fourier data and modulus have combined Euclidean norm one. In the current true conformal cylinder \(w=s+i\theta\), write the resulting quadratic differential \(q=f(w)dw^2\). Put \(n=N+1\). The two actual rim data and the real mean of \(f\) determine the dual, hence \(\sup|f|\ge c_1>0\). From the finite Fourier formula with hyperbolic-sine factors one has
+In the [physical adjoint identity](R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md) let the dual Fourier data and modulus have combined Euclidean norm one. In the current true conformal cylinder \(w=s+i\theta\), write the resulting quadratic differential \(q=f(w)dw^2\). Put \(n=N+1\). The two actual rim data and the real mean of \(f\) determine the dual, hence \(\sup|f|\ge c_1>0\). From the finite Fourier formula with hyperbolic-sine factors one has
 \[
  \sup_{\rm cyl}|\partial_w^j f|\le C_j n^{j+1/2}, \qquad
  \sup_{\delta\le s\le I_t-\delta}|\partial_w^j f|\le C_{\delta,j}
