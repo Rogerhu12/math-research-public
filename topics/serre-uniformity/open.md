@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-split-trace-zero-sparsity-beyond-every-fixed-power-of-the-attained-level**](results/R2119-split-trace-zero-sparsity-beyond-every-fixed-power-of-the-attained-level.md) 已证明。单个或同域多层 N 在 log D≤(2a−ε) log X log N/loglog N 时，X^a 至 X^b 的分裂真零迹素数倒数和节省对数幂。判别式可超过任意固定幂。
+
+同域分裂零迹已在超多项式判别式范围稀疏，仍需识别迫使它们出现的全局输入 把增长次乘法估计用于两个判别式的大公因子，比较实际商号乘积与异常素数
+
 [**R2119-ordinary-primes-with-a-prescribed-moving-frobenius-field**](results/R2119-ordinary-primes-with-a-prescribed-moving-frobenius-field.md) 已证明。实际 Cartan 层增长且判别式为多项式时，普通素数具有任一指定不同 Frobenius 域的倒数质量趋零，层≥Y^δ 时有幂节省，可同时排除小判别式域。含潜在好与 K 惰支。
 
 尚无普通 Frobenius 域必须频繁很小的反向估计，单个大分歧素数仍可负担整个导子 在短区间同时限制普通域的类群和分歧支撑，尝试用指定实际 CM 约化与单个大素数形成矛盾
