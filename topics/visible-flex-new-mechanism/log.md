@@ -214,3 +214,5 @@
 - 2026-12-13. [同一真初靶、同一真闭像电影，仅三道任薄平环带承受全部谱误](results/R940-three-flat-transition-annuli-carry-all-gram-error-on-one-fixed-thick-sphere-with-large-motion-and-changing-images.md)。初径<3.12943、管>.318、末材>.3141D₀、去标正量与细化无关。整材面积精确，任有限次对数谱矩趋零、Gram的p<1/2次矩趋零；原环端框在1/2次矩已有非零下界。
 
 - 2026-12-13 20:34:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[四缺口十六短弧](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 基姿32.651ppm，新增三内点后中段全时采样价74.794，焦乘1.01193，外段362.481。续联合约束真实弧。
+
+- 2026-12-13 20:36:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 [球面三重应力](results/R940-on-a-sphere-the-two-peak-pressures-and-their-mixed-moment-can-vanish-only-with-oriented-cancellation.md) 严余量正底须有三条空间线逼双峰、镜上分叉或碰撞、或同线两向原像的缩放凸包交。无需C¹极限，容两线合流。续测有向峰。
