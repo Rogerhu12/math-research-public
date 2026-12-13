@@ -411,3 +411,5 @@
 - R940 已证明 [平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
 
 - R940 已证明 [鞍腰自动转移](results/R940-a-nonplanar-waist-with-the-quarter-turn-exchange-also-transfers-without-a-kernel-test.md) 上下交换且物理腰角二型正时亦免核和光程导数，实腰返回角2γ−π/2。续找高差静母。
+
+- [任意凸形水平纬的鞍环不能翻高后以两个竖移刚盘重封同一闭球](results/R940-a-height-reversing-saddle-neck-with-convex-horizontal-sections-cannot-slide-two-rigid-caps-through-each-other.md)。各方向支撑随高度凸，在相反法上同时取极小的截纬迫一族竖切面贯穿全环；真实主截圈反高前后总转角差4π，而两刚盘钉住嵌套深度和曲线符号。四个真支撑尖点可在整圈、两完整水平口、R=1.03、初径<9.209863和内球凸壳径<10.016271的同一负曲环实现，其两刚盘闭补仍被切片排除。
