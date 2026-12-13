@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三镜平腰两主子午的最小转角差](results/R940-a-minimum-turning-angle-gap-for-a-large-displacement-on-the-planar-waist.md)。单负腰后正帽，腰两轴半宽差 $\ge3r$ 迫最大转角差 $>.62336$ 弧度。若抛物纬第一象限 $m\le0$，负带还须 $\int(r^{-1}-r|K|)ds>.62336$。
 - [二三混合全阶形式支与极轴偏移](results/R940-even-and-odd-waist-resonances-and-their-quadratic-displacement-of-the-polar-axis.md)。$D<5.926$、管 $>.987$，仅二三次共振，保两镜。腰角均心与极心连线二阶横漂系数在 $(.0408,.0417)$。
 - [固定厚母的实时间幅八阶喷](results/R940-three-simultaneous-waist-amplitude-equations-and-an-eighth-order-fixed-metric-jet.md)。$D<4.553$、管 $>.56$，同时消三、五、七阶二模阻碍，三行导数可逆，误 $O(e^9)$。
 - [固定厚母的实时间幅六阶喷](results/R940-a-sixth-order-change-of-signed-waist-amplitude-on-one-thick-smooth-closed-sphere.md)。$D<3.661$、管 $>.39$，同时消三、五阶二模阻碍，定靶误 $O(e^7)$，第四谐波系数 $C e^2+O(e^3)$，$1.003<C<1.007$。
