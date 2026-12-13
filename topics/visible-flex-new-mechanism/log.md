@@ -508,3 +508,5 @@
 - 2026-12-13 13:36:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰真嵌入](results/R940-genuine-thick-spheres-with-positive-physical-waist-and-a-separated-negative-belt.md) 两口算术与单二频共振下，正腰与两条分离负带得真闭球。极异性非零，固定小e材≥2|e|/3−O(e²)。续实母与变像。
 
 - 2026-12-13 13:38 UTC. Recorded the offset separating disk on the actual southern ellipsoid. A connected set of opposite centers must pass through its unoccupied center region. The radius-to-diameter requirement closes that region by angle .87, and when the two hard orientations are kept, a pair already collides at .55. Both estimates have strict margins under the real disk preparations. [Proof](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md).
+
+- 2026-12-13 13:39:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两口光程](results/R940-optical-variation-with-two-independent-parabolic-angles.md) 物理单位射击的正特征平均变化=2eC+o(e)，C∈(3.05775,3.05776)，可用光程换真腰幅。续四行。
