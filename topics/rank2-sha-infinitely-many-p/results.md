@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3112（One norm-coherent global elliptic unit on the first tame and anticyclotomic tower reads the full original Katz lambda）**。在第一驯层与反圆分塔的合成中，只用一列范数相容的真整体椭圆单位，在深层读取原 Katz 的完整 $\lambda$。[完整证明](results/R3112-one-norm-coherent-global-elliptic-unit-on-the-first-tame-and-anticyclotomic-tower-reads-the-full-original-katz-lambda.md)。
+
 - **R3111（The tame Gauss descent of the one-level Heegner differential and the exact fractional valuation of its original CM logarithm）**。唯一新驯层的 CM 微分乘驯 Gauss 和后下降到不分歧底，原对数和赋值恰加 $1/(p-1)$，最小值等价于真一阶系数为单位。[完整证明](results/R3111-the-tame-gauss-descent-of-the-one-level-heegner-differential-and-the-exact-fractional-valuation-of-its-original-cm-logarithm.md)。
 
 - **R3110（The ramified-prime unit characters generate the whole Hilbert class field and distinguish every bounded family of classes）**。相对密度一的允许判别式素数上，原曲线同一 $p$ 的未分歧单位角色分离任意有界多条移动理想类，生成整个 Hilbert 类域及有界子群商。[完整证明](results/R3110-the-ramified-prime-unit-characters-generate-the-whole-hilbert-class-field-and-distinguish-every-bounded-family-of-classes.md)。
