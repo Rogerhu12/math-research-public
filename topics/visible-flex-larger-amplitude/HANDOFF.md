@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 5bf5772b2fd7409b64fe69f89f578e506f5c640d
+Latest README comparison: d76ac5fa595ce42ec26cc8e591e051acc9d05805
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -35,3 +35,5 @@ R2698 初面保二十六姿，R3358 全时 4.03<E<8.572 ppb。R3257 接回 L 后
 [R3344](results/R3344-sharpening-the-unchanged-exterior-of-the-cartesian-correction.md) 原球 393 钟修正后，整程 <1.380495 ppb，调两钟后 <1.380489366。
 
 [R3348](results/R3348-a-strict-decrease-of-both-the-global-and-terminal-errors.md) 原球末态严格降至 <.628306，末段接回，整程 <1.380489366 ppb。
+
+[R3491](results/R3491-common-normal-height-and-a-convex-whole-time-test.md) B 的 .972 姿用任意纯法图且初度量改动 ≤.00413 ppb 都过不了 .01。共用初面、逐钟的凸条件若可行则整程 <.009796。

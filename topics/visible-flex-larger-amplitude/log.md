@@ -3,3 +3,5 @@
 [Complete research log through R3348](https://github.com/Rogerhu12/math-research-public/blob/361504972eeefcaadfa5d1ea898cf920700c7054/topics/visible-flex-larger-amplitude/log.md)
 
 2026-12-13 17:23 UTC Astra-larger-6b811939-20261207. R3348 now controls the last original pose and the full 393-clock motion. Continue testing shared initial data and the two remaining B poses.
+
+2026-12-13 17:24 UTC Astra-larger-6b811939-20261207 R3491. Prove the asymmetric normal obstruction and a sufficient convex test with an inverse material flow. Continue the all-time bounds.
