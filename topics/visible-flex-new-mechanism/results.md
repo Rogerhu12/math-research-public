@@ -296,3 +296,5 @@
 - 已证明 [内壁整半帽真等距](results/R940-a-common-closed-distance-region-of-area-over-42-and-the-terminal-wall-after-releasing-the-high-rim.md) 放开高标后内壁与两内半帽 |y|≤1.23 面积>42.87，任两点闭距逐时固定且全最短线留区。初末直至端周带±.05全短线可搬。续余盖。
 
 - R940 已证明 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。
+
+- 已证明 [变高罩母线](results/R940-flat-face-propagation-and-the-cost-of-cutting-both-rulings-on-a-variable-height-inward-arm.md) 正宽平墙传到肩脚后，u=2.30..3.44 的πb肩横测地任坡度均不足；非单次ppm排除。续改竖墙或截面。
