@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: fdf566f54b28e89ce2a5f0c850a119fce77db6cb
+Latest README comparison: 80f11cb56a818dcc964b3a79729e5353cf6d353c
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -57,3 +57,5 @@ Latest README comparison: fdf566f54b28e89ce2a5f0c850a119fce77db6cb
 [R3310](results/R3310-sixteen-on-the-last-b-pair.md) 19/48 的第四档姿态接入末两级，十六处共同邻域中十四达标。保全时厚度和末档真实峰值。
 
 [R3209](results/R3209-four-more-sextic-arcs-on-w13.md) 达标弧左端延至 .6798893852589063，腰标半距严格降逾 .03113，保二十四姿与全时厚度。
+
+[R3314](results/R3314-physical-moving-piece-on-w13.md) 在二十四姿原运动上保全时厚度，将 [.856,.916] 含两端达标姿态改至 4.03–7.80 ppb，给出全域移动位移的二阶界与接入费。
