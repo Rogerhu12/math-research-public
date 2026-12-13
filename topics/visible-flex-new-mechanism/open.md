@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[整椭球端全频真非线性解](results/R940-an-exact-nonlinear-boundary-map-on-the-entire-ellipsoidal-cap-with-all-even-frequencies.md)。共振转面正端输入加权≤.030，收缩<.51，极点二模真非圆，率<3.06。近参考接合只余一列非零偶模，均值由闭架自动相同。 续负带和锥段非线性传递，逼解整列。
+
 [厚转面整球的全阶形式分支](results/R940-one-formal-branch-to-all-orders-breaks-ambient-rotation-on-the-thick-sphere-with-the-isolated-second-mode.md)。锥长各阶解唯一阻碍，二模破环境旋转，角向度量到任意阶不变，含真两极。未证定幅收敛。 续估计阶增长，实际大幅与非恒像形变仍需补。
 
 [厚转面的唯一偶模共振](results/R940-a-thick-sphere-with-one-transverse-waist-resonance-and-a-uniform-gap-for-every-higher-even-mode.md)。x=∫dz/R²，f=1/R，D=切向模/R，f″=Bf、D″=m²BD。D₀<2.80、管≥.35，三镜 m=2 横截，全部更高偶频相隔>5e−6。 续全阶共振核消除，非线性收敛与大幅仍待证。
