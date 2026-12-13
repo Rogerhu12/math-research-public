@@ -318,3 +318,5 @@
 - 已证明 [四钟两节实跨桥](results/R940-two-live-transverse-metric-bridges-across-a-closed-four-clock-sphere-with-a-true-moving-wall-on-each-side.md) Δx>1.012及2.029，D₀<9.95，管>1，材>3.041，像>1.14，面积形、体积、总均曲守。共g上下桥及两墙，缝轴率变>.22，足距可变。续六盘。
 
 * [凸经圈的平面可行域与原螺106/192站的两足障碍](results/R940-convex-feasibility-for-a-complete-moving-material-meridian-and-a-two-foot-exclusion-on-the-actual-screw.md)，有向覆盖整个末螺距小区间，任凸纬形适用。
+
+- R940 已证明 [经圆重配四整环](results/R940-four-complete-rigid-meridional-annuli-on-a-moving-tilted-waist-through-a-round-member.md) 闭环面初径<2.625、管>.263，整负腰和四条整子午带精确同g，硬标材>.89，像变，9216格严证整时。余四盘。
