@@ -362,3 +362,5 @@
 - 2026-12-13 23:05:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [闭合斜鞍线](results/R940-the-exceptional-saturation-forces-a-closed-oblique-saddle-curve-and-linked-frenet-equations.md) 光滑无双足的正管价迫闭合双饱和线处处斜交，球心两闭线互为曲率中心、扭率同号积1/(4r²)，球上链数零。
 
 - 2026-12-13 23:06:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双侧叶恒平行体积](results/R940-two-lateral-plates-pay-all-three-parallel-volume-coefficients-on-the-pinched-strip-with-two-long-arms.md) q=.63 长杆添两圆拱，C¹,¹满管闭球保两实尖与整帽，三量全时恒。续C²接轴与同靶。
+
+- 2026-12-13 23:10:24 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同面积长臂真球](results/R940-all-parallel-volumes-the-whole-area-form-and-the-exact-tip-to-tip-disk-on-one-smooth-long-arm-sphere.md) q=.63 全域面积形式与A/M/V恒，C²管>1、D₀<9.9304、材>3.052、像>.487，精确贯通盘含两整帽。余补盘去剪。
