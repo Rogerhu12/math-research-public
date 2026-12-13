@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 141d2c76e86f62654a443a636c4eb6f9a286cf56
+Latest README comparison: 357d8334228cb5d8a1785d240fc5eaafb9ea2d69
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -43,3 +43,5 @@ Latest README comparison: 141d2c76e86f62654a443a636c4eb6f9a286cf56
 [R3358](results/R3358-full-moving-displacement-through-twenty-four-positions.md) R2698 保二十四姿和 R3217 达标弧。动态位移整球整时真峰在 $(4.03,8.572)$ ppb，全程 reach $>.3307$。
 
 [R3370](results/R3370-a-two-scale-test-across-transverse-parabolic-arcs.md) 以抛物核线横截零曲率弧替代标线的半阶模。用两尺度平衡势排除零曲率带的正集中项。
+
+[末两钟压力试验](notes/2026-12-13-terminal-log-determinant-tests.md) R2707 上增加 64、76 角槽后训练量仍超标，两独立网回放均变差。
