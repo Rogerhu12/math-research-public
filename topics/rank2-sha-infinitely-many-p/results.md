@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3172（A single ordinary smoothing and summable inert radius loss still force the full archimedean Gevrey order of a genuine CM pole）**。普通处仅一次整平滑，惯性处允许可求和的半径损失，仍迫使真正的 CM 极点的 Hurwitz 矩有至少一阶的复 Gevrey 增长。[完整证明](results/R3172-a-single-ordinary-smoothing-and-summable-inert-radius-loss-still-force-the-full-archimedean-gevrey-order-of-a-genuine-cm-pole.md)。
+
 - **R3171（The second wild layer already detects every rational primary thickness in the opposite rank-one Sha tower）**。逆权秩一沙群塔从第二野层起单个平移算子已读出全部 $p$ 幂过滤。相应局部像与底层被 $p$ 杀的子群维数在全范围恒定。[完整证明](results/R3171-the-second-wild-layer-already-detects-every-rational-primary-thickness-in-the-opposite-rank-one-sha-tower.md)。
 
 - **R3170（A finite-index subgroup of the rational Mordell–Weil group consists of actual norms from every mixed flag field at a positive density of ordinary primes）**。同一非 CM 模点的整 Hecke 轨在普通非异常处迹系数公因子为 $\gcd(a_p,p+1)$。在其等于一的正密度集上，混合旗域的每个有限子域均以真点范数覆盖同一有限指标有理子格。[完整证明](results/R3170-a-finite-index-subgroup-of-the-rational-mordell-weil-group-consists-of-actual-norms-from-every-mixed-flag-field-at-a-positive-density-of-ordinary-primes.md)。
