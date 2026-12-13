@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2945：Every regular squarefree level at old level three and the exact minimum for the original horizontal CM functional
-
-去掉三次与交叉角标限制。在所有正则的 $s$ 素一次水平上，旧水平三的指定整个全纯权一解空间，取原秩二水平 CM 测试后，最低赋值精确为 $\min(a,2E_{k-\min(k,\lfloor s/2\rfloor)})$。最少非零素因子数为通常 Selmer 余秩，最少单位素因子数为其剩余维数。[完整证明](results/R2945-every-regular-squarefree-level-at-old-level-three-and-the-exact-minimum-for-the-original-horizontal-cm-functional.md)。
-
 ### R2946：The full reflection quotient and an unramified integral Heisenberg tower from three fixed CM point marks
 
 精确计算全 Selmer 对称中心在反射素集的完整商。三个固定 CM 点标记中，每个充分大惯性素数都有一枚实现各深度相容的未分歧 Heisenberg 塔，且在研究位、旧坏处和所有反射辅助素数处完全分裂。[完整证明](results/R2946-the-full-reflection-quotient-and-an-unramified-integral-heisenberg-tower-from-three-fixed-cm-point-marks.md)。
+
+### R2947：Exact Hasse poles of the genuine angular weight-one forms on one fixed old modular curve
+
+在导子素数自身的特征下，全体奇角权形式嵌入固定旧模曲线的亚纯权一空间，给出在超奇异除子上精确的 Hasse 极阶过滤及原整数读数的约化。[完整证明](results/R2947-exact-hasse-poles-of-the-genuine-angular-weight-one-forms-on-one-fixed-old-modular-curve.md)。
