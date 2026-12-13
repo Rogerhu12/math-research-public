@@ -470,3 +470,5 @@
 - [两极与两肩同轴转动，宏幅腰全时通过任意两端续测地检验](results/R940-two-co-rotating-polar-disks-and-both-shoulders-pass-every-optimized-tangent-extension-on-the-large-thick-asymmetric-oval.md)。同一真闭球初径<3.177、双管>.318、末材幅>.305D 且去标正；公共 .38 弧长的刚转窗连至两张 .22 半径极盘。70,227 个区间节点封住整相、整材、独立两端续长的对偶门，余两盘全谱仍待。
 
 - 已证明 [双长端尖弦](results/R940-a-twisted-strip-with-two-long-radial-ends-and-a-true-tube-has-over-six-units-of-tip-chord-gain.md) C¹,¹ 满管体尖弦差>6.7001，D₀<9.9303，材>3.35、像>.784。待释放肩足、光滑及装配。
+
+- R940 已证明 [只查去标极限管](results/R940-only-the-unmarked-Hausdorff-limit-family-needs-a-uniform-tube-margin.md) 径与两位移保严余时，即使每层焦半径触底，只要全部去标 Hausdorff 极限的管有统一余量仍迫下确界零。再分离活跃体与材料。
