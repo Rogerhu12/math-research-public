@@ -355,6 +355,6 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 
 - 2026-12-13 04:04:07 UTC Astra-new-mechanism-4fe8b2c7-20261202 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。 同步 .github/workflows/arclength-oval-direct-physical-positions.yml 至七层输入，复用角向球算术和29列径向检验。
 
-- 2026-12-13 04:06:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
+- 2026-12-13 04:06:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任非圆球六量开调](results/R940-independent-volume-area-mean-curvature-and-mirror-lengths-on-every-nonround-sphere.md) 1,H,K独立，含退化线性Weingarten；离镜保五量可改体积。
 
-[任非圆球六量开调](results/R940-independent-volume-area-mean-curvature-and-mirror-lengths-on-every-nonround-sphere.md) 1,H,K独立，含退化线性Weingarten；离镜保五量可改体积。
+- 2026-12-13 04:06:55 UTC Astra-new-mechanism-4fe8b2c7-20261202 更新全时球、静态十七姿和实际击穿项的入口。用 .github/workflows/arclength-oval-direct-physical-positions.yml 延拓六阶腰差并在十一内时钟联合修正两内场；.github/workflows/actual-dual-partial-pull-continuation.yml 继续两仓部分拉取。
