@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3317（An exact law for the untrimmed tame symbol at inert conductors and an identity between its densities and those at fully split conductors）**。改在惰性素导子上取 $J_q$ 为原二阶符号模保留的 $q-1$ 部分的阶。$p^k\mid J_q$ 的精确条件密度为 $(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，有限多处独立；去掉每个素数首层后有全变差极限，其支撑恰为有限整个主部素数生成的乘法幺半群。与分裂导子的真密度成显式平方关系。[完整证明](results/R3317-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md)。
+
 - **R3316（Primitive reductions of one genuine Heegner translate have a unique rational mark and read the full two-sided CM division ray）**。一个实际 Heegner 平移在给定本原约化阶仅有一枚有理标记，并可同时强制两侧 CM 除点域中的分裂精度。[完整证明](results/R3316-primitive-reductions-of-one-genuine-heegner-translate-have-a-unique-rational-mark-and-read-the-full-two-sided-cm-division-ray.md)。
 
 - **R3315（All original Stickelberger division fields descend from one-sided unramified strict Kummer extensions of the two fixed rational points）**。原整点的所有通常除点域从两条固定原点的单侧严格 Kummer 扩张下降。[完整证明](results/R3315-all-original-stickelberger-division-fields-descend-from-one-sided-unramified-strict-kummer-extensions-of-the-two-fixed-rational-points.md)。
