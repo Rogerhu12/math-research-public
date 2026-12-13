@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2911（Near-full residue support in the genuine critical exterior sum and a single native cofactor whose entire sum always vanishes）**。真双差角的外素和在临界深度已有近乎全体的剩余支撑；原余因子读普通导数，另一个固定原生余因子的总和却在每层恒零。[完整证明](results/R2911-near-full-residue-support-in-the-genuine-critical-exterior-sum-and-a-single-native-cofactor-whose-entire-sum-always-vanishes.md)。
+
 - **R2910（Actual minimal torsor splitting fields with an unramified augmentation extension over a quartic field）**。固定秩三曲线任一实际通常阶 $n=p^a$ 类都产生无穷多相互线性无交的全实最小主化域，可指定有限批惰性素数。正规闭包群 $S_n$，符号域至多 $4n+1$ 个分歧素数。一个四次底域上得到处处未分歧的完美群扩张，次数至少 $2^{n-1}n!/2$。[完整证明](results/R2910-actual-minimal-torsor-splitting-fields-with-an-unramified-augmentation-extension-over-a-quartic-field.md)。
 
 - **R2909（One nonliftable weight-one class at first-power level gives the original horizontal derivative with exact precision）**。三次 Frobenius 平凡时，一侧两支取差在一次水平下降为权一尖点形式。两个迹全零，Fricke 负号，整上同调障碍恰为 $p^a$ 阶。其单个水平 CM 取值在两型所有充分大研究素数处无损读原一导，最低赋值 $\min(a,v)$ 正密度可达。[完整证明](results/R2909-one-nonliftable-weight-one-class-at-first-power-level-gives-the-original-horizontal-derivative-with-exact-precision.md)。
