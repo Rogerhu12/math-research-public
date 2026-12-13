@@ -234,3 +234,5 @@
 - 2026-12-13 15:01:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 将双桥中央短路至精确变像闭球的索引移入 notes/20261213-R940-results-from-bridge-length-to-changing-spheres.md，保留原文和相对链接。继续大球转移。
 
 - 2026-12-13 15:03 UTC, global route. On the prepared macroscopic single sphere both entire analytic harmonic rim angles and the modulus have genuine simultaneous local physical control, preserving a common positive pair of intact cylindrical collars. [Exact all-mode construction](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md).
+
+- 2026-12-13 15:03:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [空间逆自动补极观测](results/R940-completing-the-polar-observations-from-the-spatial-inverse-alone.md) 外控可自消，正区跨椭圆延拓保独立；缺极列由环上二型读出，正则喷缺项用环位移积分补齐。空间控制数不增。续光滑预备。

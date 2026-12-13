@@ -340,3 +340,5 @@
 - 已证明 [整中柱负环](results/R940-the-entire-middle-cylinder-is-one-moving-hyperbolic-annulus-on-the-raised-wall-sphere.md) .20宽周长>13.94中柱替为等距常负K闭环，真双宏、管、三积及全硬标法价保留。余四盘。
 
 - [同一大幅闭球可精确处方两端完整解析谐钟及模数](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md)。两枚真硬盘外保统一正宽圆柱邻，单一固定复角带上足小的整函数变化可在全时由实际光滑闭体实现。中央盘调模数及一行加权均差，新柱壳的调和Cauchy延拓逐次消去全余；真实全域势的二变界配反射，余满足eⱼ₊₁≤C2¹⁴ʲeⱼ²。可在正长初时段将两初谐钟及模数全部锁住而两硬帽相对转动。跨整个半周角及内区因子尚另付。
+
+- R940 已证明 [空间逆自动补极观测](results/R940-completing-the-polar-observations-from-the-spatial-inverse-alone.md) 外控可自消，正区跨椭圆延拓保独立；缺极列由环上二型读出，正则喷缺项用环位移积分补齐。空间控制数不增。续光滑预备。
