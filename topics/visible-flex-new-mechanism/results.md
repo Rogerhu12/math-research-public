@@ -359,3 +359,5 @@
 - [整圈对三极及两实压缩盘](results/R940-the-second-convex-meridian-clears-all-three-poles-and-its-compression-disk-stays-on-one-side-of-the-first.md)全时严证两号.87及盘内部分离。余原螺线与新圈全时全纬。
 
 - [首末两个非零钟窗内整旧螺线](results/R940-the-entire-old-screw-and-the-second-convex-meridian-pass-both-center-tests-on-two-positive-pitch-windows.md)对第二闭经圈全周的两号0余，同一凸芯钟和同一实物。
+
+- R940 已证明 [截面双转动](results/R940-paying-for-both-kinds-of-normal-turning-in-a-chord-section.md) 同付法向两分量，变宽负侧迫>2900 ppm、正侧独立>135 ppm；负侧k≥2.70仍>190 ppm。改行程和截面。

@@ -266,3 +266,5 @@
 - 2026-12-13 09:45:17 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿补六位](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 九层弦起步另添三层仍467–12145 ppm；六焦均超，首段两峰内移至.094及.123。改全三姿梯度。
 
 - 2026-12-13 09:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [首末两个非零钟窗内整旧螺线](results/R940-the-entire-old-screw-and-the-second-convex-meridian-pass-both-center-tests-on-two-positive-pitch-windows.md)。继续中间全钟、两正宽接头。
+
+- 2026-12-13 09:50:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 [截面双转动](results/R940-paying-for-both-kinds-of-normal-turning-in-a-chord-section.md) 同付法向两分量，变宽负侧迫>2900 ppm、正侧独立>135 ppm；负侧k≥2.70仍>190 ppm。改行程和截面。
