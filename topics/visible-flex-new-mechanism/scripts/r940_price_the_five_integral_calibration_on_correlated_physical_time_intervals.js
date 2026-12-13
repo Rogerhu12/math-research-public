@@ -7,6 +7,8 @@ function div(a,b){if(b[0]<=0&&b[1]>=0)throw Error('division by zero');return mul
 function sqrt(x){if(x[0]<=0)throw Error('nonpositive square root');const a=bounds(Math.sqrt(x[0]),Math.sqrt(x[1]));if(a[0]*a[0]*(1+1e-15)>=x[0]||a[1]*a[1]*(1-1e-15)<=x[1])throw Error('square-root audit');return a;}
 const pt=x=>[x,x],zero=pt(0),one=pt(1),scale=(x,a)=>mul(x,pt(a)),pi=[3.1415926535897927,3.1415926535897936],abs=x=>Math.max(-x[0],x[1]),sum=x=>x.reduce(add,zero),dot=(x,y)=>sum(x.map((v,k)=>mul(v,y[k])));
 function ball(s){
+ const centered=s.match(/^\[\+\/- ([+\-\d.e]+)\]$/i);
+ if(centered)return [bounds(0),bounds(Math.abs(Number(centered[1])))];
  const m=s.match(/^\[([+\-\d.e]+) \+\/- ([+\-\d.e]+)\]$/i);
  if(!m){if(/^[\-+\d.e]+$/i.test(s))return [bounds(Number(s)),bounds(0)];throw Error('incomplete physical ball '+s);}
  return [bounds(Number(m[1])),bounds(Math.abs(Number(m[2])))];
@@ -95,7 +97,7 @@ if(require.main===module){
    // Enclose the true length change directly under the stated separate hypothesis.
    data.waist={period:'[6.29107567656 +/- 1e-10]',q_minus_p_slack:'[0.000100000001 +/- 1e-12]',
                cosine_coefficients:Array(37).fill('[0 +/- 1e-14]')};
- } else {
+ } else if(process.argv[2]) {
    const raw=fs.readFileSync(process.argv[2],'utf8').trim().replace(/\\n$/,'');
    data.waist=JSON.parse(raw);
  }
