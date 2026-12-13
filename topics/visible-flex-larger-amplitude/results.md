@@ -31,3 +31,5 @@
 - [R3273](results/R3273-a-continuous-interval-through-the-third-position.md) R2698 的另一弧通至 .62903125，半距降 >.00473167。
 
 - [R3396](results/R3396-a-further-strict-descent-on-the-entire-393-clock.md) R2151 的 393 钟全程降至 <1.095098034 ppb，真降 >.0534339。
+
+- [R3412](results/R3412-time-subdivision-and-one-common-displacement-field.md) R2151 的 393 钟全时 <1.076529687 ppb，再真降 >.0098714。复制同一个位移场有伸长障碍。
