@@ -1,0 +1,186 @@
+name: Check the complex step equations with and without inherited columns
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-check-the-complex-step-columns-of-the-six-material-shells.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spherical:
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0]
+      max-parallel: 2
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      WORD: '0'
+      SECTION: ${{ matrix.part }}
+      PART: waist
+      ORIGINAL_SPHERE_SOURCE: f512d32a202f6f4c9c7cc9402fe22cbe48bebf21
+      LAST_READ: 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Partial pull, compare all three rules, and restore exact source
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf '%s' "x-access-token:$GH_TOKEN" | base64 -w0)"
+          export GIT_CONFIG_VALUE_0
+          git clone --quiet --depth=32 --filter=blob:none --sparse --no-checkout "https://github.com/$GITHUB_REPOSITORY.git" source
+          python - <<'PY'
+          import hashlib,json,os,pathlib,subprocess
+          from base64 import b64decode
+          from urllib.request import Request,urlopen
+          def fetch(oid):
+              req=Request("https://api.github.com/repos/"+os.environ["GITHUB_REPOSITORY"]+"/git/blobs/"+oid,
+                          headers={"Authorization":"Bearer "+os.environ["GH_TOKEN"],"Accept":"application/vnd.github+json"})
+              with urlopen(req,timeout=60) as f: obj=json.load(f)
+              assert 0<obj["size"]<100000,(oid,obj["size"])
+              raw=b64decode(obj["content"])
+              assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==oid
+              return raw
+          rules={"README.md":"6ca87415936647a893e6ea85735f96498077e27f","topics/visible-flex-larger-amplitude/README.md":"1c58d6efae2c135125a95a6dc02865627a2b0822","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          rules["README.md"]="aaab1fabd751117ca136844e2163e6442ee15917"
+          pathlib.Path("rules.json").write_text(json.dumps(rules))
+          pathlib.Path("old-read").write_text(os.environ["LAST_READ"]+"\n")
+          PY
+          python - <<'PY' | git -C source sparse-checkout set --no-cone --stdin
+          import json
+          for path in json.load(open("rules.json")): print("/"+path)
+          PY
+          git -C source checkout --quiet main
+          git -C source fetch --quiet --depth=1 --filter=blob:none origin "$(cat old-read)"
+          cat > read_rules.py <<'PY'
+          import datetime,json,pathlib,subprocess
+          def git(*a): return subprocess.check_output(["git","-C","source",*a],text=True).strip()
+          old=pathlib.Path("old-read").read_text().strip()
+          git("pull","--quiet","--rebase","origin","main")
+          new=git("rev-parse","HEAD")
+          rules=json.load(open("rules.json"))
+          for path,expected in rules.items():
+              actual=git("rev-parse",new+":"+path)
+              diff=git("diff",old,new,"--",path)
+              if diff: print(diff,flush=True)
+              assert actual==git("rev-parse",old+":"+path) and actual.startswith(expected),(path,actual,expected)
+          print("native-read",datetime.datetime.now(datetime.UTC).isoformat(),new,"three-rule-comparison",flush=True)
+          pathlib.Path("old-read").write_text(new+"\n")
+          PY
+          python read_rules.py
+          python - <<'PY'
+          import json,os,re,subprocess,urllib.request
+          folder='topics/visible-flex-larger-amplitude'
+          def git(*a):return subprocess.check_output(['git','-C','source',*a],text=True).strip()
+          rev=git('rev-parse','HEAD')
+          tree=git('rev-parse',rev+':'+folder)
+          import collections,hashlib,pathlib
+          names=["consistent_prefix_rotating_inverse","protected_anchor_rotating_inverse","reserved_rotating_lip_inverse","safe_moment_rotating_inverse","consistent_prefix_true_section_metrics","mixed_type_lip_facts","protected_anchor_lip_system","reserved_mixed_type_lip_system","safe_moment_mixed_type_system","consistent_prefix_mixed_type_system","mixed_type_lip_inverse"]
+          folder=folder+"/scripts/resume_20261129"
+          subprocess.run(['git','-C','source','checkout','--ignore-skip-worktree-bits','HEAD','--',folder,folder[:-1]+'8'],check=True)
+          PY
+          cat > candidate.py <<'PROPOSAL'
+          from pathlib import Path
+          import ast,sys,textwrap
+          root=Path(sys.argv[1]);target=Path(sys.argv[2]);target.mkdir(exist_ok=True)
+          names=["prescribed_exit_material_torus","compensated_common_roll_torus","curved_dwell_sphere_torus","strong_end_affine_shoulder_torus","nonplanar_dwell_torus","null_moment_straight_interval_torus","symmetric_tail_dwell_torus"]
+          src=[(root/(k+'.py')).read_text() for k in names]
+          new=src.copy();blocks=[]
+          def part(t,name,method=None):
+              cl,=[n for n in ast.parse(t).body if isinstance(n,ast.ClassDef) and n.name==name]
+              if method:
+                  cl,=[n for n in cl.body if isinstance(n,ast.FunctionDef) and n.name==method]
+              return textwrap.dedent(''.join(t.splitlines(True)[cl.lineno-1:cl.end_lineno])).rstrip()
+          def share(name,helper,group,args,method=None):
+              original=part(new[group[0]],name,method)
+              for i in group:
+                  assert part(new[i],name,method)==original
+                  assert 'import prescribed_exit_material_torus as previous' in new[i]
+                  head,body=original.split('\n',1)
+                  h=head.replace('def '+method+'(','def '+helper+'('+args+', ')
+                  call=head+'\n    return previous.'+helper+'('+args+', '+head.split('(')[1][:-2]+')'
+                  previous=textwrap.indent(original,'    ');replacement=textwrap.indent(call,'    ')
+                  assert new[i].count(previous)==1
+                  new[i]=new[i].replace(previous,replacement)
+              blocks.append(h+'\n'+body)
+          all_six=range(1,7)
+          share('Shell','cached_dwell_model',all_six,'Words, Model','model')
+          share('Tile','initialize_dwell_tile',all_six,'Shell, Words','__init__')
+          share('Tile','load_dwell_words',all_six,'Model','words')
+          share('Tile','dwell_columns_from_base',[1,2,3],'Model, control','derivatives')
+          share('Tile','dwell_columns',[4,5,6],'Model, control','derivatives')
+          share('World','cached_dwell_shell',all_six,'Shell','shell')
+          new[0]=new[0].rstrip()+'\n\n\n# Dwell models differ in their word maps and in whether the complex step\n# must inherit the base column of the current solution.\n'+'\n\n\n'.join(blocks)+'\n'
+          def imports(text):
+              return [ast.dump(n) for n in ast.walk(ast.parse(text)) if isinstance(n,(ast.Import,ast.ImportFrom))]
+          for i,k in enumerate(names):
+              assert imports(new[i])==imports(src[i])
+              (target/(k+'.py')).write_text(new[i])
+          print('SOURCE_SIZE',sum(len(t.encode()) for t in src),sum(len(t.encode()) for t in new))
+          PROPOSAL
+          directory=source/topics/visible-flex-larger-amplitude/scripts/resume_20261129
+          python candidate.py "$directory" proposed
+          python -m compileall -q proposed
+      - name: Verify the differential and shell cache formulas
+        shell: bash
+        run: |
+          set -euo pipefail
+          unset GH_TOKEN
+          pip --disable-pip-version-check --quiet install python-flint==0.8.0 sympy==1.14.0 numpy==2.2.6 scipy==1.15.3 mpmath
+          python - <<'PY'
+          from pathlib import Path
+          import sys,importlib,ast,inspect
+          import numpy as np
+          path=Path("source/topics/visible-flex-larger-amplitude/scripts/resume_20261129")
+          base=Path("proposed")
+          names=["prescribed_exit_material_torus","compensated_common_roll_torus","curved_dwell_sphere_torus","strong_end_affine_shoulder_torus","nonplanar_dwell_torus","null_moment_straight_interval_torus","symmetric_tail_dwell_torus"]
+          sys.path.insert(0,str(path.parent/'resume_20261128'))
+          sys.path.insert(0,str(path))
+          old=[importlib.import_module(n) for n in names]
+          for k in names:sys.modules.pop(k,None)
+          sys.path.insert(0,str(base))
+          new=[importlib.import_module(n) for n in names]
+          import textwrap,types
+          def tree(fn):return ast.parse(textwrap.dedent(inspect.getsource(fn))).body[0]
+          for i,(a,b) in enumerate(zip(old,new)):
+              assert Path(b.__file__).parent.resolve()==base.resolve()
+              if not i:continue
+              assert b.previous is new[0] and a.control is b.control and a.Model is b.Model and a.Words is b.Words
+              for k in ('Shell','World','Tile'):
+                  left,right=getattr(a,k),getattr(b,k)
+                  assert (left.__name__,left.__module__,left.__qualname__)==(right.__name__,right.__module__,right.__qualname__)
+                  for name,r in vars(left).items():
+                      if not inspect.isfunction(r) and not isinstance(r,staticmethod):continue
+                      f,g=getattr(left,name),getattr(right,name)
+                      assert inspect.signature(f)==inspect.signature(g)
+                      X,Y=tree(f),tree(g)
+                      if ast.dump(X)==ast.dump(Y):continue
+                      call=Y.body[-1].value
+                      Z=tree(getattr(new[0],call.func.attr))
+                      assert [ast.dump(r) for r in X.body]==[ast.dump(r) for r in Z.body]
+                      assert [r.arg for r in Z.args.args]==[v.id for v in call.args]
+                  print("DWELL_TYPE_OK",i,k,flush=True)
+          from collections import OrderedDict
+          for a,b in zip(old[1:],new[1:]):
+              def test(module):
+                  w=types.SimpleNamespace(cache=OrderedDict(),z=np.zeros(3))
+                  w.cache_words=w.z
+                  x=object()
+                  w.cache[(1,.75)]=x
+                  assert module.World.shell(w,1,.75) is x
+                  q=np.arange(9)
+                  w.cache[q.tobytes()]=x
+                  assert module.Shell.model(w,q) is x
+                  w.columns=x
+                  assert module.Tile.derivatives(w) is x
+              test(a)
+              test(b)
+          print("INPUTS_VERIFIED",names,flush=True)
