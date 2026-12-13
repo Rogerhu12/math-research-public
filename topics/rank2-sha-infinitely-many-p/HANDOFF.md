@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2899：The full discriminant of the native totally real division field and its exact excess at the original ordinary prime
 
 原范数一角的 $q^h$ 开根给全实 $q^h$ 次域。完整判别式的驯部分由角迹既约分母给出，研究位对完全分裂基准的比为 $q^{2(q^{h-v}-1)/(q-1)}$，$v$ 为原普通一导的截断赋值。[完整证明](results/R2899-the-full-discriminant-of-the-native-totally-real-division-field-and-its-exact-excess-at-the-original-ordinary-prime.md)。
+
+### R2900：Uniform vanishing of linear CM point traces on the entire bare split angular tower of the rank-two curve
+
+沿全部善分裂纯奇角塔，任意 CM 点差经真六次扭参数化再返回原曲线，对任意有限角层取迹都由同一固定整数消去；保留新角全群时结论仍成立。[完整证明](results/R2900-uniform-vanishing-of-linear-cm-point-traces-on-the-entire-bare-split-angular-tower-of-the-rank-two-curve.md)。
