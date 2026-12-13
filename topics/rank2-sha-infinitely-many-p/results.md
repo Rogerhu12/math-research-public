@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3083（One fixed sequence of holomorphic harmonic theta periods with half-factorial height detects the native ordinary derivative at every depth）**。一个固定的全纯调和 theta 周期序列，高度至多 $\tfrac12s\log(s+1)+O(s+1)$，在 $2E(p-1)\mid s$ 的权上以阈值 $2v_p(s)+2$ 检测普通一导的所有精度。[完整证明](results/R3083-one-fixed-sequence-of-holomorphic-harmonic-theta-periods-with-half-factorial-height-detects-the-native-ordinary-derivative-at-every-depth.md)。
+
 - **R3082（Two complementary prime-twist classes for 389a1 with a clean ramified axis and opposite parities of all local breaks）**。$389\mathrm a1$ 有两类各密度 $1/32$ 的素数 $q,p$。三伴随扭的二下降同时全零，固定 $q$ 后除密度零外三者整个研究 $p$ 主 Selmer 同时为零，两轴惯性全满，正深度混合导子指数恰 $\max(2n+1,2m)$。[完整证明](results/R3082-two-complementary-prime-twist-classes-for-389a1-with-a-clean-ramified-axis-and-opposite-parities-of-all-local-breaks.md)。
 
 - **R3081（The original integer point formula and the full global orbit square for every sufficiently large split prime）**。去掉旧射线条件。对每个充分大分裂素数、每层，固定 $E_{225}$ 的真整点轨道指数平方等于整个伴随通常主部的阶。普通整数第一矩模 $p^b$ 的阶均为 $p^{(b-e_p-\ell\Sha[p^\infty]/2)_+}$，在极大阿贝尔域保持。[完整证明](results/R3081-the-original-integer-point-formula-and-the-full-global-orbit-square-for-every-sufficiently-large-split-prime.md)。
