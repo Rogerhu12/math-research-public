@@ -487,3 +487,5 @@
 - R940 已证明 [每标常数条边](results/R940-bounded-degree-chord-tests-and-one-remote-partner-per-material-site.md) 有界度近邻四次弦差加每标一个远搭档，去法向变量仍等价。局部线性重构给整球O(h²)误和有界Hessian。续实物离散延拓。
 
 - R940 已证明 [冻结首末86段106 ppm](results/R940-the-repaired-first-and-last-43-pieces-are-within-106-ppm-of-the-frozen-middle.md) 同一真142段中球，首末整时整材已严至106 ppm，原全程128 ppm。续合56短三次段。
+
+- 已证明 [长臂贯通盘](results/R940-one-fixed-disk-from-tip-to-tip-of-the-long-radial-arms-with-a-saddle-strip-through-the-pinched-core.md) 真C²球R>1、D₀<9.9304，材>3.349、像>.784，同g一盘连两尖。续宽臂全硬弦和余盘。
