@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3127（The exact interchange of the two original Selmer conditions at every inverse-weight wild character）**。强射线上的所有逆权野特征有同一剩余 Selmer 子空间，维数为 $s_A+\delta_p$，$\delta_p=\pm1$ 由原定位决定；全纯角色通常沙群的一阶维数是 $s_A-1+\delta_p$。[完整证明](results/R3127-the-exact-interchange-of-the-two-original-selmer-conditions-at-every-inverse-weight-wild-character.md)。
+
 - **R3126（The optimal dimension of an index-square space on prescribed tame support and its injection into usual cyclic Tate–Shafarevich）**。任意 $m\ge2$ 个所选完全分裂良处上构造 $2m-2$ 维 WC 空间，非零类加原 $\Sha[p]$ 后仍指数 $p^2$。此维数最优；一个循环 $p$ 次域即让它单射进通常 $\Sha[p]^G$，与原主部像零交。[完整证明](results/R3126-the-optimal-dimension-of-an-index-square-space-on-prescribed-tame-support-and-its-injection-into-usual-cyclic-tate-shafarevich.md)。
 
 - **R3125（A square logarithm lower bound for primitive ordinary primes with a prescribed CM relation and no shorter reduction）**。给定固定 CM 射线和任意固定系数同余类，用四维约化格的最短向量分段求和，得 $\gg(\log X)^2$ 个 $e_p=0$ 的普通素数。最短关系长 $\asymp\sqrt{\log X}$，可同取 R3300 的实际半除平移关系，仍许全零。[完整证明](results/R3125-a-square-logarithm-lower-bound-for-primitive-ordinary-primes-with-a-prescribed-cm-relation-and-no-shorter-reduction.md)。

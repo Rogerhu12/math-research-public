@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3123：A unit wild descent differential and an exact primitive-orbit norm for the ordinary point logarithms at every large depth
-
-野阶 $p^h$ 的真 CM 点微分以单位下降；当 $\varphi(p^h)>\lambda_p$，真对数各有赋值 $\lambda_p/\varphi(p^h)$，本原轨道乘积赋值恰为原反圆分 Katz 次数的一半 $\lambda_p$。[完整证明](results/R3123-a-unit-wild-descent-differential-and-an-exact-primitive-orbit-norm-for-the-ordinary-point-logarithms-at-every-large-depth.md)。
-
 ### R3124：A single prime-square Fourier coefficient in the opposite degree-p ray field has the exact original Katz pole and logarithmic height
 
 对侧次数 $p$ 射线域中单个 $p^2$ 层 Fourier 系数 $s_i$ 高度 $\ll\log p$。在唯一对侧处 $\min(\operatorname{ord}(ps_i),p)=\min(\lambda+1,p)$，真极阶 $p-3$ 即给通常主部有限。[完整证明](results/R3124-a-single-prime-square-fourier-coefficient-in-the-opposite-degree-p-ray-field-has-the-exact-original-katz-pole-and-logarithmic-height.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3126：The optimal dimension of an index-square space on prescribed tame support and its injection into usual cyclic Tate–Shafarevich
 
 任意 $m\ge2$ 个所选完全分裂良处上构造 $2m-2$ 维 WC 空间，非零类加原 $\Sha[p]$ 后仍指数 $p^2$。此维数最优；一个循环 $p$ 次域即让它单射进通常 $\Sha[p]^G$，与原主部像零交。[完整证明](results/R3126-the-optimal-dimension-of-an-index-square-space-on-prescribed-tame-support-and-its-injection-into-usual-cyclic-tate-shafarevich.md)。
+
+### R3127：The exact interchange of the two original Selmer conditions at every inverse-weight wild character
+
+强射线上的所有逆权野特征有同一剩余 Selmer 子空间，维数为 $s_A+\delta_p$，$\delta_p=\pm1$ 由原定位决定；全纯角色通常沙群的一阶维数是 $s_A-1+\delta_p$。[完整证明](results/R3127-the-exact-interchange-of-the-two-original-selmer-conditions-at-every-inverse-weight-wild-character.md)。
