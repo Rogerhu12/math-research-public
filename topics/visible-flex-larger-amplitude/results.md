@@ -31,3 +31,5 @@
 - [R3299](results/R3299-fifteen-retained-b-intervals.md) B 未改十五段与第 21 段整面全时均 <.578582 ppb，第 10、11 段各 >.364248，附十五段肩部双边界。
 
 - [R3274](results/R3274-no-force-on-seams-and-parabolic-curves.md) R3194 各固定输入已排除拼接与全平点的共同力。空间 C² 预紧、几何余量及归一化误差 C⁰ 预紧时，极限双接触集无内点即有小误差统一比例下降；起步阈值与持续性待证。
+
+- [R3278](results/R3278-fifteen-poses-on-b.md) 29/48 整面达标姿态接入 B 七档且各档真峰不变，末两档共同十五姿中十三达标。两窗联合序列也保留这个位置。
