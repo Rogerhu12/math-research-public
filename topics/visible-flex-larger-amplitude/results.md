@@ -21,3 +21,5 @@
 - [R3359](results/R3359-fifteen-poses-without-increasing-the-true-peak.md) 5/8 全部接入区 <.711，B 末两级十五姿版末档真峰等于未改版，1.20 至 1.348765 ppb，真降 >1.754729。
 
 - [R3363](results/R3363-fifteen-live-supports-without-dilations.md) 末两级十五处均不用缩放，末级 5/8 接入区 <.556，所有接入区 <.56156 ppb，整程真峰不变。
+
+- [R3232](results/R3232-gradient-square-and-height-controls.md) 原初面十六套平均法图任意半步凸组合保全时厚度，1/7 步整面全时 <965 ppb。
