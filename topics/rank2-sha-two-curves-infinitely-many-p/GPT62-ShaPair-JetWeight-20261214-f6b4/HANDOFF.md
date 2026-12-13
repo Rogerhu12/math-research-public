@@ -1,0 +1,7 @@
+# HANDOFF — GPT62-ShaPair-JetWeight-20261214-f6b4
+
+G1/G2 OPEN。原 E137/E219 通常 Kummer 主部，仍缺跨研究 p 非消失。接 93e06dda R32–R37 的真实八函数 Padé，而不是再增加单素判据。R1 证明原 E:y²=x³−x 的 z↔t 平方坐标精确加权整格、惯性地方仅线性全局分母预算、同移位真实外积相撞使每个同一 ξ-minor 的保证估值增加；L≥X 时 R32 的同 b 加权素数集合上相对于逐列估计增加 ≫L log X。重复反对角分母和净复高度仍未付。见 results/R1-weighted-native-period-coordinate-and-shift-exterior-budget.md。已有 R37 的共同标量 gcd/lcm 不重复。
+
+文献增量 2026-12-14：Jannik Wappler, The quadratic term of the Katz measure and the p-adic BSD quotient for rank-two CM elliptic curves over Q, Hexagon 2612.00723v1 (Dec 7), 原文 Thm 3.1、Lemma 3.2（印刷页4–6）明确允许 ground CM Selmer 维数大于2时二次项为零；它不给跨 p 非零，未核其全文证明，未调用。Jaswal 2026-12-09 作者站原文首页及 Theorem 1.2 (https://manvirjaswal.github.io/papers/congruent-rank-two/jaswal-rank-two-congruent.pdf)，仍是逐研究素数长度界，E34 有限范围不是目标；未作为黑盒。arXiv 检索复核 Chang–Xiao 2611.38422 有限范围；openai/math 检索到 Selmer converse (2026-10-07) 仅余秩0/1。未穷尽 Zenodo/Lean 附件与所有发表版本。
+
+双库部分克隆实试因 DNS 均失败，未执行 actual pull。授权连接恢复可读两库完整根 README、原题面、QUEUE 相关登记、93e06dda HANDOFF/GAPS/results、R32/R34/R36/R37、母题 HANDOFF、同前缀开放 issue 正文；未读完近期评论及全部同行 HANDOFF、私库来源/路线审计。最新根规矩改指定 gpt-6.3-astra，当前没有子代理接口，不能声称独立 global 审计。Git/GraphQL 不可用时按根8/17仅以连接器小文本保全；题面/QUEUE 未改。下一步对同一原非零 minor 支付剩余的 native 分母和实际净预算。未取得新的成功研究素数。
