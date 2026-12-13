@@ -35,6 +35,8 @@
 
 ## C exact jet extension
 
+[长引七组实标与连续中切向](results/R940-seven-critical-transverse-chords-admit-one-length-each-and-simultaneous-midpoint-direction-witnesses-through-the-entire-motion.md)。每对一个固定长度，每时一架同时覆盖倾角±.12；604 锚含原两代排除标，升级积分仍严格有余。 是必要测试，仍需八张补盘的共同 g。
+
 [六成直引段与反向斜缝](results/R940-longer-flat-leads-on-the-two-pole-meridians-close-four-diagonal-strips-past-a-direction-reversal.md)。12,288 时盒，20,550,032 全局签访，闭接在斜向折返后仍严嵌入。八孔球同 g，初 D<9.4，滚心 .944，双宏>2.89/.20。 续强中切向的全时材料弦与八孔补面。
 
 [改角版四斜缝与接头积分](results/R940-a-revised-oblique-four-strip-motion-with-different-angles-and-an-integrated-bound-for-neighboring-bends.md)。25 行导引，6144 时盒，10404190 访。八孔球共同 g，初径<9.4，两宏>2.89/.20，异号滚心 .944。 续全时短弦与八孔补面。

@@ -32,15 +32,15 @@
 
 ## C exact jet extension
 
-当前验长直引段四斜缝的全时材料弦与八孔补面。
+当前将长引横向接点扩到实测地和补盘，保八孔球真两签。
+
+[长引七组实标与连续中切向](results/R940-seven-critical-transverse-chords-admit-one-length-each-and-simultaneous-midpoint-direction-witnesses-through-the-entire-motion.md)。每对一个固定长度，每时一架同时覆盖倾角±.12；604 锚含原两代排除标，升级积分仍严格有余。
 
 [六成直引段与反向斜缝](results/R940-longer-flat-leads-on-the-two-pole-meridians-close-four-diagonal-strips-past-a-direction-reversal.md)。12,288 时盒，20,550,032 全局签访，闭接在斜向折返后仍严嵌入。八孔球同 g，初 D<9.4，滚心 .944，双宏>2.89/.20。
 
 [改角版四斜缝与接头积分](results/R940-a-revised-oblique-four-strip-motion-with-different-angles-and-an-integrated-bound-for-neighboring-bends.md)。25 行导引，6144 时盒，10404190 访。八孔球共同 g，初径<9.4，两宏>2.89/.20，异号滚心 .944。
 
 [四斜缝全局异号滚心](results/R940-a-global-two-sided-rolling-ball-check-on-all-four-nine-bend-strips-and-the-connected-two-pole-surface.md)。R=.944，6145姿、10685696访，八孔球全程任两足异号中心距≥1.888。原物另有短弦障碍，续改初末相对位置。
-
-[两极四臂横向实接](results/R940-four-diagonal-transverse-strips-close-exactly-through-the-entire-opening-of-the-two-pole-meridians.md)。6144 时盒隐函数严证四条正宽斜缝，各半九弯。初 D<9.4，δmat>2.89、δE>.20、主率<1.015；全时 C² 嵌入共 g，八孔球。
 
 ## D cap　Bour 环面的共同度量
 
