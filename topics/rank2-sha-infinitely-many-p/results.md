@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2968（One local Artin period detects the usual primary at a positive-density set of inert study primes, with arbitrarily long unchanged Fourier prefixes）**。单边 Artin 周期和对偶的乘积在完整群环给出原表平方。在正密度的惯性研究位，一个局部周期即可检测有限性，而任意长的固定傅里叶前缀不能判定首个可能非零项。[完整证明](results/R2968-one-local-artin-period-detects-the-usual-primary-at-a-positive-density-set-of-inert-study-primes-with-arbitrarily-long-unchanged-fourier-prefixes.md)。
+
 - **R2967（A single complex theta dilation for all old CM weights and its exact degree scale）**。单次数旧复乘轨道的真正正权读数与度九十截面由一个固定复伸缩相接，没有周期符号，伸缩尺度由旧同源次数确定。[完整证明](results/R2967-a-single-complex-theta-dilation-for-all-old-cm-weights-and-its-exact-degree-scale.md)。
 
 - **R2966（Cubic prime values give a p-rational quadratic auxiliary point field, principal squares over p, and the whole unshifted Selmer theta group）**。二元三次素值分别给两型无穷多个研究素数。此时辅助二次域判别式 $O(p^{4/3})$，两个研究素理想平方显式主化，固定多二次基变换后仍无 $p$ 类群。未分歧标记群保全至全部深度，不需加深。[完整证明](results/R2966-cubic-prime-values-give-a-p-rational-quadratic-auxiliary-point-field-principal-squares-over-p-and-the-whole-unshifted-selmer-theta-group.md)。

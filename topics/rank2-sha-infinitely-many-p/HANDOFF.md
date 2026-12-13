@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2965：An exact linking test for extra localized torsion and a bound from the conjugates of a single prime generator
-
-两条真实权一扭截面的连接配对精确给出整个局部化扭群的第二层。其长度由标记素理想生成元的五个共轭留数的一个二次读数控制，单位即排除全部多余扭。一个矩阵非零条件还迫使全扭群仅有一对相同的循环因子。[完整证明](results/R2965-an-exact-linking-test-for-extra-localized-torsion-and-a-bound-from-the-conjugates-of-a-single-prime-generator.md)。
-
 ### R2966：Cubic prime values give a p-rational quadratic auxiliary point field, principal squares over p, and the whole unshifted Selmer theta group
 
 二元三次素值分别给两型无穷多个研究素数。此时辅助二次域判别式 $O(p^{4/3})$，两个研究素理想平方显式主化，固定多二次基变换后仍无 $p$ 类群。未分歧标记群保全至全部深度，不需加深。[完整证明](results/R2966-cubic-prime-values-give-a-p-rational-quadratic-auxiliary-point-field-principal-squares-over-p-and-the-whole-unshifted-selmer-theta-group.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2967：A single complex theta dilation for all old CM weights and its exact degree scale
 
 单次数旧复乘轨道的真正正权读数与度九十截面由一个固定复伸缩相接，没有周期符号，伸缩尺度由旧同源次数确定。[完整证明](results/R2967-a-single-complex-theta-dilation-for-all-old-cm-weights-and-its-exact-degree-scale.md)。
+
+### R2968：One local Artin period detects the usual primary at a positive-density set of inert study primes, with arbitrarily long unchanged Fourier prefixes
+
+单边 Artin 周期和对偶的乘积在完整群环给出原表平方。在正密度的惯性研究位，一个局部周期即可检测有限性，而任意长的固定傅里叶前缀不能判定首个可能非零项。[完整证明](results/R2968-one-local-artin-period-detects-the-usual-primary-at-a-positive-density-set-of-inert-study-primes-with-arbitrarily-long-unchanged-fourier-prefixes.md)。
