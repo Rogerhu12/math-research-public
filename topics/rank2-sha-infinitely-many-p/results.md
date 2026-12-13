@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2989（Two integral formal maps on the original connected division tower and the exact local quotient for the entire usual primary）**。两条整形式映射给连通除法域上的实际局部点。扣除恰长 $b$ 的形式扭群后，参考点的轨道生成整个指定对数格。再除去 $s/\gamma-1$ 与目标点得长 $\min(b,t_p)$ 的循环商，某层长小于 $b$ 等价于通常主部有限。[完整证明](results/R2989-two-integral-formal-maps-on-the-original-connected-division-tower-and-the-exact-local-quotient-for-the-entire-usual-primary.md)。
+
 - **R2988（Opposite conductor poles for two CM curves, four simultaneously empty character components and the exact relative index of two Heegner point lattices）**。两曲线分歧导子处的通常分量长度之差恰读两个 Heegner 格的相对指数。大素因子导子族上可同时取四个指定通常分量为空。[完整证明](results/R2988-opposite-conductor-poles-for-two-cm-curves-four-simultaneously-empty-character-components-and-the-exact-relative-index-of-two-heegner-point-lattices.md)。
 
 - **R2987（One Eisenstein CM denominator identifies the genuine wild table with the actual Heegner point quotient up to its original augmentation）**。在正则分裂辅助导子，第一下降层的完整 Artin 表除以 Eisenstein 表精确恢复原点商至增广常数。第三层的归一化真导数只在平凡角色上另有显式修正。[完整证明](results/R2987-one-eisenstein-cm-denominator-identifies-the-genuine-wild-table-with-the-actual-heegner-point-quotient-up-to-its-original-augmentation.md)。
