@@ -280,10 +280,10 @@ def run(options,root,out):
     initial_area=A("[23.548822658 +/- 8.98e-10]")
     AW=initial_area.upper()/(1-e)
     gap=AW*e**2/(2*(1-e))
-    total=lo-initial+A(0,1)*(e*spread_bound+gap)
+    total=lo-initial+A(0,1)*(2*e*spread_bound+gap)
     Araw=initial_area+total
     normalized_min=(initial_area.lower()/Araw.upper()).sqrt()
-    report=dict(all_raw_area=str(Araw),raw_area_change=str(total),static_weight_error=str(e*spread_bound),
+    report=dict(all_raw_area=str(Araw),raw_area_change=str(total),static_weight_error=str(2*e*spread_bound),
       conductivity_spread_integral_upper=str(spread_bound),
       raw_normalized_tube_lower=str((A(".298832")*normalized_min).lower()),
       physical_input='JT54 full 108-span 457 ppm spatial tensor; 54 forward spans and exact complement symmetry')
@@ -393,7 +393,9 @@ def run_short_movie(options, root, out):
             records=[json.loads((dest/f'section-{i}.json').read_text()) for i in range(4)]
             assert sum(z['angles'] for z in records)==cfg['quadrant']
             spread=(factor*sum(A(z['spread']) for z in records)).upper()
-            budget=(e*spread+fixed_area.upper()*e**2/(2*(1-e))).upper()
+            gap=fixed_area.upper()*e**2/(2*(1-e))
+            budget=(2*e*spread+gap).upper()
+            target_budget=(e*spread+gap).upper()
             for n,p in enumerate(range(first,last)):
                 assert p not in all_bounds
                 left,right=cfg['pairs'][p]
@@ -403,7 +405,8 @@ def run_short_movie(options, root, out):
                     raw=time_bound(row)
                     from_left=anchor[left]+(raw-rows[0][0])+A(0,budget)
                     from_right=anchor[right]+(raw-rows[-1][-1])+A(0,budget)
-                    span_bounds.append(from_left.intersection(from_right))
+                    from_target=fixed_area+raw+A(0,target_budget)
+                    span_bounds.append(from_left.intersection(from_right).intersection(from_target))
                 all_bounds[p]=[str(v) for v in span_bounds]
                 print('TRUE SHORT CUBICS',p,left,right,all_bounds[p],str(spread),flush=True)
     finally:
