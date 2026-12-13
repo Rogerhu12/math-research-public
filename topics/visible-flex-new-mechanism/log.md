@@ -308,3 +308,5 @@
 - 2026-12-13 10:38:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿336角新实场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 41678988项抽核，配对下界1.354309 ppm，焦.998873，最紧对改v=.102893角489。续280及315层离格核。
 
 - 2026-12-13 10:39:15 UTC B [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)的有向面积矩把全时两环升至南>22.1290、北>34.2538、共>56.3828。
+
+- 2026-12-13 10:41:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限姿局部微分逆](results/R940-a-support-preserving-differential-inverse-for-the-metric-differences-of-any-finite-list-of-poses.md) 固定负带g准备，任意n姿的2n条渐近线分开处，全部度量差的导数有不扩支持的右逆；同一准备遍及整带。续穿越重向点解整闭缝。

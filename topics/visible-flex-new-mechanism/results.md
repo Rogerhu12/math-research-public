@@ -395,3 +395,5 @@
 - R940 已证明 [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)在.866管时南环>18.2970、北环>23.2096、共>41.5066；覆盖整钟790访407叶。 按同一三极柄材料两环定向与实际极盘计。
 
 - R940 已证明 [两侧各自必付的Gauss方向](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md)的有向面积矩把全时两环升至南>22.1290、北>34.2538、共>56.3828。
+
+- R940 已证明 [任有限姿局部微分逆](results/R940-a-support-preserving-differential-inverse-for-the-metric-differences-of-any-finite-list-of-poses.md) 固定负带g准备，任意n姿的2n条渐近线分开处，全部度量差的导数有不扩支持的右逆；同一准备遍及整带。续穿越重向点解整闭缝。
