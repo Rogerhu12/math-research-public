@@ -6,8 +6,8 @@ from recovered_geometric_volume import primes
 import exact_quintic_volume as quadrature
 
 
-def moments(net,den,prime=65521):
-    """Return oriented volume, three first moments, and the trace of the raw second moment."""
+def moments(net,den,prime=65521,*,diagonal=False):
+    """Return oriented volume, three first moments, and either the trace or three diagonal raw second moments."""
     if not 25<prime<2**29 or den%prime==0:raise ValueError('unsupported moment modulus or coordinate denominator')
     a=np.asarray(net)
     if a.ndim!=3 or a.shape[-1]!=3 or a.dtype.kind not in 'iu':raise ValueError('expected a physical integer torus net')
@@ -19,7 +19,7 @@ def moments(net,den,prime=65521):
         b0=[quadrature.basis(i,0) for i in range(25)]
         b1=[quadrature.basis(i,1) for i in range(25)]
         a=(a%prime).astype(np.int64)
-        total=[0]*5
+        total=[0]*(7 if diagonal else 5)
         for i,wi in enumerate(weights):
             base=quadrature.combine(a,b0[i],0);dx=quadrature.combine(a,b1[i],0)
             for j,wj in enumerate(weights):
@@ -29,12 +29,17 @@ def moments(net,den,prime=65521):
                 det=(x*cross).sum(axis=2)%prime
                 v0=int(det.sum(dtype=np.int64))
                 m=((x*det[:,:,None])%prime).sum(axis=(0,1),dtype=np.int64)
-                squared=(x*x).sum(axis=2)%prime
-                trace=int(((squared*det)%prime).sum(dtype=np.int64))
-                values=[v0,*map(int,m),trace]
+                if diagonal:
+                    squared=x*x%prime
+                    second=((squared*det[:,:,None])%prime).sum(axis=(0,1),dtype=np.int64)
+                    values=[v0,*map(int,m),*map(int,second)]
+                else:
+                    squared=(x*x).sum(axis=2)%prime
+                    trace=int(((squared*det)%prime).sum(dtype=np.int64))
+                    values=[v0,*map(int,m),trace]
                 for k,v in enumerate(values):
                     total[k]=(total[k]+wi*wj*v)%prime
-        degrees=(3,4,4,4,5)
+        degrees=(3,4,4,4,5,5,5) if diagonal else (3,4,4,4,5)
         return [v*pow(k*(den%prime)**k,-1,prime)%prime for v,k in zip(total,degrees)]
     finally:
         quadrature.PRIME,quadrature.DEGREE=old
@@ -61,17 +66,19 @@ def validate():
     trace=-8*(4*before[-1]+4*sum(int(c)*m for c,m in zip(shift,original))+int(shift@shift)*v)%p
     if before!=[14947,0,0,54246,45312] or after!=[-8*v%p,*first,trace]:raise ArithmeticError('physical moment similarity calibration failed')
 
-def exact_enclosed_moments(net,den,old):
+def exact_enclosed_moments(net,den,old,*,diagonal=False):
     """Uniquely reconstruct all moments of a certified closed embedded physical surface."""
     q=60*(14400*den)**5*lcm(*range(1,26))**2
     widths=[F(int(net[:,:,k].max())-int(net[:,:,k].min()),den) for k in range(3)]
     absolute=[F(max(abs(int(net[:,:,k].min())),abs(int(net[:,:,k].max()))),den) for k in range(3)]
     volume=prod(widths)
-    limits=[q*volume*u for u in (F(1),*absolute,sum(v*v for v in absolute))]
-    values=[0]*5;modulus=1;ledger=[]
+    second=[v*v for v in absolute] if diagonal else [sum(v*v for v in absolute)]
+    limits=[q*volume*u for u in (F(1),*absolute,*second)]
+    if len(old)!=len(limits):raise ValueError('different initial moment modulus')
+    values=[0]*len(limits);modulus=1;ledger=[]
     for p in primes():
         if q%p==0:continue
-        residues=old if p==65521 else moments(net,den,p)
+        residues=old if p==65521 else moments(net,den,p,diagonal=diagonal)
         ledger.append([p,residues])
         if modulus>2*max(limits):
             true=[x-modulus if x>modulus//2 else x for x in values]
