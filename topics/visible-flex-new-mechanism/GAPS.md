@@ -6,6 +6,8 @@
 
 ## 目前最接近的闭球
 
+[离腰四标联动的精确厚闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md)。固定小 e、d 均非零时，非平面材料测地腰与两个极区同属一个真 C² 闭嵌入、同一静靶。全姿直径<7.95、reach≥.88；任 s<t 有材距>1.16|e|sin(π(t−s)/2)、像距≥cₑ|d|(t−s)。三成材幅仍须在有管的同一实物上放大。
+
 [任两时像不全等的精确厚闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md)。固定小 e≠0 与固定小 d≠0 后，全时真 C² 闭嵌严格诱导同一 g_d。全姿直径<4.4、reach≥.53，任 s<t 有材距>.52|e|(t−s)、像距≥c|d|(t−s)。尚缺该同一精确电影上的三成材幅。
 
 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md)与[任固定正极二型的极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md)已接入[大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md)。仍须在达标振幅的具体背景上避开共振并验证有限核。
