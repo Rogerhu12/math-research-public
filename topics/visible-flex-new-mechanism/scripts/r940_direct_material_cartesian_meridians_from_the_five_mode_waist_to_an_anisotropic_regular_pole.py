@@ -592,7 +592,7 @@ def diagnose(N,A,K):
            waistRange=[float(min(c)),float(max(c))],watch=cost(P),edge=float(max(marks)) if len(marks) else 0.,steps=errs(P,Z[j+1],mult))
     for flag,clock in enumerate((s,w)):
         if min(np.diff(clock))<=0:continue
-        for order in [1,3,5]:
+        for order in ([1,3,5] if len(Z)>5 else [1,3,4]):
             from scipy.interpolate import make_interp_spline
             fun=make_interp_spline(clock,np.eye(len(Z)),k=order)
             for j in range(m-1):
@@ -606,6 +606,50 @@ def diagnose(N,A,K):
                 r=max(vals,key=lambda x:x[0])
                 log('SPLINE',n=len(s),j=s[j].item(),clock=flag,order=order,peak=r,focus=max(v[4] for v in vals),worstRms=max(v[1] for v in vals))
     return mult
+
+def velocity_probe(N,A,cfg,n,trial,offset):
+    knots=sorted(set(cfg['knots']+list(np.linspace(0.,1.,n+1)) + list(np.linspace(0.,.31,n//3+1))))
+    shapes=(len(N.v),len(N.phi))
+    st=dict(knots=knots,angular=n)
+    obj=object.__new__(Sheet);obj.N=N;obj.ids=[0]
+    maps=obj.basis(st,True)[0]
+    mark=maps[0][0][0]-maps[0][1][len(N.phi)-1]
+    X=A[18];more=np.array(N.v)<.32
+    shape=shapes
+    R=.0
+    mask0=(np.arange(shape[0])%3==0)[:,None]
+    mask=(mask0 & (np.arange(shape[1])%2==0)[None,:]).ravel()
+    if n>70:mask=((np.arange(shape[0])%3!=2)[:,None] & (np.arange(shape[1])%4!=1)[None,:]).ravel()
+    for j,w in enumerate([.001,1.,1.,.00009,.00018,.00009]):
+        for P in maps[j]:R=R+w*(P.T@P)
+    for i in trial:
+        F=A[i]
+        mult=create(N,F)
+        a,b,c=mult
+        U,V=whiten(F,mult)
+        def row(u,v):
+            xy=list(a*u+b*v)+list(c*v)
+            D=sum(P.multiply(s.ravel()[:,None]) for P,s in zip(maps[1]+maps[2],xy)).tocsr()
+            D.eliminate_zeros()
+            return D
+        Q=np.zeros_like(U)
+        B=[row(2*U,Q),row(np.sqrt(2.)*V,np.sqrt(2.)*U),row(Q,2*V)]
+        H=sum(D[mask].T@D[mask] for D in B)
+        for mu in [3e-7,2e-10,1e-13]:
+            solve=factor(H+R*mu+sp.eye(H.shape[0],format="csr")*1.e-13)
+            V0=solve(mark.toarray().ravel())
+            V0=V0/float((mark@V0)[0])
+            e=np.stack([(D@V0).reshape(shape) for D in B])
+            cost=normop(e)
+            V=one_apply(maps,V0,shape)
+            slope=np.sqrt(normop(quad(*whiten(V,mult))))
+            p,q=np.unravel_index(np.argmax(cost),shape)
+            rms=lambda x: float(np.sqrt((x*x).mean()))
+            log('TANGENT',n=n,case=offset,j=i,mu=mu,train=rms(cost.ravel()[mask]),rms=rms(cost),peak=cost[p,q],
+                arg=[N.v[p],N.phi[q]],inner=rms(cost[more]),outer=rms(cost[~more]),motion=float(np.sqrt(dot(V[0],V[0])).max()),
+                jet=float(slope.max()),memory=memory())
+            del solve
+        del H,B
 
 def main():
     study=json.loads(Path(sys.argv[1]).read_text())
@@ -621,6 +665,8 @@ def main():
         N,Z=build(cfg,study)
         mult=diagnose(N,Z,study["points"])
         A.append(Z)
+        for n in study['resolve']:
+            velocity_probe(N,Z,cfg,n,[0,9,18],len(Z))
     for i in sorted(A[-1]):
         log("FIVE_VS_SEVENTEEN",j=i,compare=errs(A[1][i],A[0][i],mult),gap=gap(A[1][i])-gap(A[0][i]))
     dst=out/'temporal.json'
