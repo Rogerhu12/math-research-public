@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2813（Each Artin period generates the native integral ideal at both types of study prime by a generic Pfaffian）**。两型全部大研究素数、任意标记素积上，分别有 $(P)=(P^*)=([2]T)$。任一系数处的单份权一周期首导某层非零即充要，有限时任深可达通常半长。证明用普遍 Pf 的几何不可约性及旧群环的有限长商下降。[完整证明](results/R2813-each-artin-period-generates-the-native-integral-ideal-at-both-types-of-study-prime-by-a-generic-pfaffian.md)。
+
 - **R2812（All denominators of the iterated norm-zero inverses of one true Heegner point on a mixed split orbit）**。每个混合分裂轨道上真 Heegner 点的各阶范数零逆分母都有确式。其最终增长斜率及截距读首个非零角层和赋值。[完整证明](results/R2812-all-denominators-of-the-iterated-norm-zero-inverses-of-one-true-heegner-point-on-a-mixed-split-orbit.md)。
 
 - **R2811（A discriminant of the tame degeneracy branches removes all long shells from the original self reading）**。退化映射的判别式把原自读数所需的全部好壳下标压到 $O_N(q)$，只余固定有限集合的校正。[完整证明](results/R2811-a-discriminant-of-the-tame-degeneracy-branches-removes-all-long-shells-from-the-original-self-reading.md)。
