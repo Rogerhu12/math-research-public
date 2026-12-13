@@ -220,3 +220,5 @@
 - 2026-12-13 20:39:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [底面两标短路](results/R940-the-lower-diagonal-is-too-short-on-the-initial-box-even-for-a-travelling-twist.md) 行波初<6.963末弦>9.290，等速初<6.33末弦>8.921。初壁及两标容.1、管≥.97仍排10%。须改初壁或放开III。
 
 - 2026-12-13 20:44:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [七标四元数证书](results/R940-seven-labels-suffice-after-releasing-all-eight-upper-and-lower-corner-labels.md) 仅四侧加两下中点一上中点，容.002仍材>.304D、像>.0023。释放八角，续查七标内距。
+
+- 2026-12-13 20:45:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [真物横翼](results/R940-physical-width-wings-at-prescribed-interior-stations-of-the-twisted-sphere-with-one-free-disk.md) 任有限预选内站可伸出与总格数无关的两侧共g刚翼，连接十二标，余一盘。需换低壁增加内距。
