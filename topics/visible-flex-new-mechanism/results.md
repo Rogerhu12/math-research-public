@@ -344,3 +344,5 @@
 - R940 已证明 [空间逆自动补极观测](results/R940-completing-the-polar-observations-from-the-spatial-inverse-alone.md) 外控可自消，正区跨椭圆延拓保独立；缺极列由环上二型读出，正则喷缺项用环位移积分补齐。空间控制数不增。续光滑预备。
 
 - R940 已证明 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
+
+- 已证明 [整高真转号](results/R940-an-exact-change-of-sign-on-a-fixed-height-hyperbolic-wall.md) 任给正高、任短轴段，−kμ→kμ真跨零，K=−μ²恒，整高两头常值、内区无直线，μ足小。续升墙环接。
