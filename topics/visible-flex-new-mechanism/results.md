@@ -347,3 +347,5 @@
 - R940 已证明 [鞍腰改极与免三阶](results/R940-preparing-the-true-saddle-waist-and-removing-the-waist-variable-by-the-optical-row.md) 保负光长，动带可解析，正带双枝和分数极点并立。固定光程消腰幅时新增强迫趋零。续四行极应力。
 
 - 已证明 [斜柱肩切向输运门](results/R940-tangent-transport-rules-out-the-sloping-cylinder-to-sphere-data-at-one-ppm.md) 末斜界下.004宽锁向即排原真初靶1 ppm，四边平均逼.3001019≤.2954772。续换肩。
+
+- R940 已证明 [鞍腰四独立行](results/R940-four-independent-stress-rows-for-the-alternating-height-geometry.md) 真解光程消幅后余强迫两行在极正则且独立，另两行极二型有独立奇部。任有限非零频与两偶均值同控。续全相位。
