@@ -426,3 +426,5 @@
 - R940 已证明 [第五极观测](results/R940-a-fifth-polar-observation-from-a-quadratic-regular-jet.md) 中心零且二喷非零的正则应力在δ+2阶为Θ(μ^m m^−δ)，偶均值因子a(a+1)μ²(1−μ²)²。续五行。
 
 - R940 已证明 [五行相位迭代](results/R940-five-moving-phase-rows-with-one-additional-quadratic-polar-jet.md) 第五行权173P/24，高出P/24吸收时变二喷，三偶均值和高频同控。续两环真变像。
+
+- [两张真实返环的共形模数、两端谐角及内域面积必须同步](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md)。β=.37 大盘配对在 1 ppm 下，真环宽差和两端谐角均值差都须小于 0.000004241，两圈非恒角位移合计均方根小于 0.00000368 弧度；可先用少数谐模筛真实外形，再用同一谐扩展注册检验形变。

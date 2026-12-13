@@ -172,3 +172,5 @@
 - 2026-12-13 14:12:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五行相位迭代](results/R940-five-moving-phase-rows-with-one-additional-quadratic-polar-jet.md) 第五行权173P/24，高出P/24吸收时变二喷，三偶均值和高频同控。续两环真变像。
 
 - 2026-12-13 14:12:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 转存整球到四行变像前段日志和[双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)，续双带。
+
+- 2026-12-13 14:13:34 UTC Global route. Certified the full two-boundary Dirichlet cost and the normalized physical area transport on the actual long Airy candidate. [Proof](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md).
