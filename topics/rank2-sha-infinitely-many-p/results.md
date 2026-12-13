@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2929（Recovering all elementary lengths when every two first-power levels have lost their mixed term）**。即使全部有向交叉角标都为一，每对一次水平的混合项全损，成对代入 $t_i,-t_i$ 后仍恢复原通常群全体初等长度。若半维 $2\le k<p$，该族整个权一空间使原水平主部为单位的最少素因子数恰为 $2k$。[完整证明](results/R2929-recovering-all-elementary-lengths-when-every-two-first-power-levels-have-lost-their-mixed-term.md)。
+
 - **R2928（The original two-prime moment on fixed projective lines and full rank on its genuinely weighted edges）**。在固定射影线上用有理函数和水平标记逐项表示原两素混合矩，真加权边上得满秩。[完整证明](results/R2928-the-original-two-prime-moment-on-fixed-projective-lines-and-full-rank-on-its-genuinely-weighted-edges.md)。
 
 - **R2927（Square-root rank of the actual same-sign Steinberg tangent on two sets of parallel norm-prime arrows）**。同号增广计算中的真实 Steinberg 一阶交叉配对在两组平行素范数箭头上至少有常数乘 $\sqrt q$ 个单位初等因子，两个符号均成立。[完整证明](results/R2927-square-root-rank-of-the-actual-same-sign-steinberg-tangent-on-two-sets-of-parallel-norm-prime-arrows.md)。
