@@ -1,35 +1,30 @@
 {
- "title": "Record the unresolved tenth-layer rolling and center boxes before a direct exact extremum test",
+ "title": "登记斜周期环面的有限角均曲率共振刚性与无限模逆方程",
  "edits": [
   {
-   "path": "notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md",
-   "text": "## The tenth moving middle does not yet have a continuous certificate at 1.369 ppm\n\nNumerical evidence and unsuccessful test. Use [the five-position moving-center checker](https://github.com/Rogerhu12/math-research-public/blob/949a097cab2b59923b858fe3bf9e04fefed70edf/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/949a097cab2b59923b858fe3bf9e04fefed70edf/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49042127432. The output disks.json has SHA-256 269920c15f3b70ce9b5b8d6d938a14f24fd79990075704f35e39cef6df8dbf63, archive 16650945723 SHA-256 ee62c9689b3e683360879779f9e61cf60ae69a7a92529d25090d894e5583af15. The input is the tenth coupled correction, without the additional 240-interval field. The direct pair line in this run uses labels 9 and 27 at $v=.0221328$, angle $270\\pi/10080$, where it gives only .79011428 ppm. The important pair at that foot uses 36 as the second label.\n\nThe common-form test over each rectangle tries the true mean of the five Gram tensors first. It then computes a constant shift in the two-coordinate symmetric matrix by cyclic spectral projection at the midpoint in Cholesky coordinates. The rounded candidate is put back into the original coordinates and both matrix inequalities are checked using ball arithmetic on the entire rectangle. The midpoint pseudoinverse or the convergence of the projection is never assumed. The geometry check is independent of that choice. After 436 angular pieces the early stop fired, with 145850 direct and 142201 shifted comparison leaves, 3181320 geometric leaves, 70 unresolved comparison entries and 10 unresolved focus entries. Counts of passes here include recursive partial attempts. There is no full-domain conclusion. The first focus boxes are around radial knots .011 and .0123 on label 9, with angular indices around 86 and 122 in units of $\\pi/10080$. The first comparison failures include left indices 306 and 352. The unresolved entries alone give no lower bounds.\n\nThe next test processes every angle on the grid of 10080 intervals, including both mirrors, at eleven locations per radial span on the union of both knot lists. It extracts actual extremizers separately on the tenth and eleventh moving positions before evaluating their exact two-form ratios and principal magnitudes. This distinguishes a genuine obstruction requiring changed positions from excess width in the enclosures.",
+   "path": "results.md",
+   "text": "- [斜周期环面的均曲率共振与无限模逆构造](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 已证有限角均曲率必环境旋转；自由高模重建仅留零均角方程、零点和双刚姿周期。",
    "op": "append",
    "old": null
   },
   {
    "path": "HANDOFF.md",
-   "text": "[真中面十一层171万脚1.01896–1.02652](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 十层1.369全域70靶10焦未决；转10081角逐足找峰和十二层联动。",
+   "text": "[斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。",
    "op": "replace",
-   "old": "[五姿真中面十一层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 新脚十层≥1.35840 ppm。十一层171万脚1.01896–1.02652 ppm，管焦.99601，9及36在v=.330612紧。续十二层和接时。"
+   "old": "[8号半密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#the-eighth-half-density-torus-satisfies-the-whole-surface-error-bound-3371024)对同一靶有 .32726264495<E≤337/1024=.3291015625，原形E>.33748661233。37个原余盒全部补闭。"
   },
   {
    "path": "open.md",
-   "text": "正宽回接要同时检查内带谱和外带焦。 [真中面十一层171万脚1.01896–1.02652](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 十层1.369全域70靶10焦未决；转10081角逐足找峰和十二层联动。",
+   "text": "## D cap　Bour 闭环的全局共同度量\n\n[斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。",
    "op": "replace",
-   "old": "正宽回接要同时检查内带谱和外带焦。"
+   "old": "## D cap　Bour 闭环的全局共同度量"
   },
   {
    "path": "log.md",
-   "text": "- 2026-12-13 01:57:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[真中面十一层171万脚1.01896–1.02652](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#the-eleventh-coupled-correction-moves-the-active-mirror-foot-out-of-the-waist-layer) 十层1.369全域70靶10焦未决；转10081角逐足找峰和十二层联动。 修改 .github/workflows/arclength-oval-direct-physical-positions.yml 恢复真档并为十、十一层定点球算。",
+   "text": "- 2026-12-13 01:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。",
    "op": "append",
    "old": null
   }
  ],
- "predecessors": [
-  "75c8d891cc4033c818684e45bcd19a04416bdd67",
-  "52a0456c8d9a8ea2b69e84d15b0de846a2ef7ee8",
-  "19b4592a6996a1cc6c4f5566d61f967edfe2b2db",
-  "333ca04a2776e0c9a99425e7d2ec8943730869c8"
- ]
+ "predecessors": []
 }
