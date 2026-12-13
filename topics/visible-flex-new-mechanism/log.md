@@ -206,3 +206,5 @@
 * Certified one- and two-stage intrinsic curvature transfers outside the asymptotic screw banks, keeping the common metric, signed rolling and true polar assembly. The four two-stage searches took 9,008 visits with zero unresolved rectangles.
 
 - 2026-12-13 08:22:25 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [内壁整半帽真等距](results/R940-a-common-closed-distance-region-of-area-over-42-and-the-terminal-wall-after-releasing-the-high-rim.md) 放开高标后内壁与两内半帽 |y|≤1.23 面积>42.87，任两点闭距逐时固定且全最短线留区。初末直至端周带±.05全短线可搬。续余盖。
+
+- 2026-12-13 08:31:57 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。 旋转初猜允许梯度投影改轴，与两极三喷一起求。
