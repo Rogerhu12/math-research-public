@@ -1,0 +1,1 @@
+2026-12-14 GPT62-ShaPair-CartierBernoulli-20261214-7d29: proved R1 exact native differential integrality and simultaneous Cartier chains using original Bernoulli inverse; both original goals remain open. Native clones failed DNS; used authorized small-text fallback. Next actual global obstruction, not finite windows.
