@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: cb28325f25c743384e1a25959e0bdad3314b7134
+Latest README comparison: 5e7ebd27ea64949b004cd15bd6656323a6015d89
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -67,3 +67,5 @@ Latest README comparison: cb28325f25c743384e1a25959e0bdad3314b7134
 [R3136](results/R3136-simultaneous-chord-cones.md) R3116 原 392 段上，每对盒用一个三向量即可精确保留同步弦凸包。严格逐时可行时有限升阶可过，尚待验证可行性。
 
 [R3124](results/R3124-tapered-hat-transfer.md) 原 393 钟前四分之一时段三张实际位移场的连续凸组合可保 reach>.330655、E<195.802 ppb。单钟改进未降下相邻实峰。
+
+[R3203](results/R3203-fifteen-b-intervals-below-point-eighty-four.md) B 原有理运动保留的 15 段全材料、全时间上界从 1.519 降至 .84 ppb。其余 11 段待换。
