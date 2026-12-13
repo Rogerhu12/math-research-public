@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2815：A multilevel branch discriminant and one bounded Hecke array for the genuine diagonals at several moving conductors
-
-同一好 Hecke 数组处理多个移动导子。多层退化分支判别式给全部好下标上界 $\lceil(I/6)\prod q_i(q_i+1)/(q_i-1)\rceil$。[完整证明](results/R2815-a-multilevel-branch-discriminant-and-one-bounded-hecke-array-for-the-genuine-diagonals-at-several-moving-conductors.md)。
-
 ### R2816：One mixed split Heegner point reads all original primary elementary divisors at any prescribed finite set of primes
 
 同一混合分裂域中一个 Heegner 点的迭代范数零逆，在任意有限组研究素数同时读原通常可除余秩及有限初等因子。[完整证明](results/R2816-one-mixed-split-heegner-point-reads-all-original-primary-elementary-divisors-at-any-prescribed-finite-set-of-primes.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2817：A linear identity in characteristic zero between the bare horizontal Artin theta values and the downward Brandt table
 
 未扭环面上的裸权一 theta 水平值乘 $\bar b_q$ 后，在每个正则 $p$ 角群环中逐系数等于固定常数乘半反转平移的向下 Brandt 表，符号仅依赖 $p$。多导子只需显式加回缺槽 $(q-1)b_q/q$。[完整证明](results/R2817-a-linear-identity-in-characteristic-zero-between-the-bare-horizontal-artin-theta-values-and-the-downward-brandt-table.md)。
+
+### R2818：One mixed division point and a density-one growing interval of completely split primes in the class-group bound
+
+混合单点域同时覆盖全部指定通常截断群，密度一组研究素数可剔除所有 $\ell\le X(\log\log X)^{1-\epsilon}$ 素理想类。虚单位整代表的根各嵌入绝对值 $\ll\sqrt{\operatorname{rd}}$。[完整证明](results/R2818-one-mixed-division-point-and-a-density-one-growing-interval-of-completely-split-primes-in-the-class-group-bound.md)。
