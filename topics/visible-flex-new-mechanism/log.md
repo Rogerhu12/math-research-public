@@ -260,3 +260,5 @@
 - 2026-12-13. [高双极带的共距可用一张无分枝闭球靶度量实现](results/R940-the-high-two-pole-gate-has-one-unbranched-spherical-target-realizing-all-hard-short-chord-bounds.md)。g可取为真实初张量的共形扩大，所有硬足、所有姿的弦给下界，短于.646的硬弦给Φ_.323上界；全真闭电影是该g的短映射且管幅过线。自由盘上仍须补足目标，尚无g曲率统一价。
 
 - 2026-12-13 21:28:46 UTC Astra-new-mechanism-4fe8b2c7-20261202 [旅行U弯整圈门](results/R940-turning-a-straight-leg-into-a-fixed-section-bend-costs-over-two-thousand-ppm.md) 直腿5.3→.1、弯半径2.05，同周长圆或扁截面任重标迫e>.002。可换初腿或围长。
+
+- 2026-12-13. [让两端切方向先走真测地可把近弦窗推至√12 r，并严排当前高滑闸](results/R940-opposed-tangent-extensions-create-an-intrinsic-shortcut-beyond-two-radii-and-exclude-the-high-translating-gate.md)。高带两标初内距<.833、后弦>1.055，故任同g误差>.23。所有原始硬脚的短弦链曾经同时通过，缺盘内强制出现的新足仍须计；应改受件或换刚转共同端。
