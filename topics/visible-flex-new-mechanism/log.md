@@ -230,3 +230,5 @@
 - 2026-12-13 15:01:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任有限极喷动相](results/R940-a-phase-inverse-for-any-finite-list-of-complete-regular-jets-at-one-pole.md) 取分母足大的首分数幂，逐阶双列归一和分级权得到闭临界带相位逆，允许形状喷变化。续去大球喷秩条件。
 
 - 2026-12-13 15:01:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整中柱负环](results/R940-the-entire-middle-cylinder-is-one-moving-hyperbolic-annulus-on-the-raised-wall-sphere.md) .20宽周长>13.94中柱替为等距常负K闭环，真双宏、管、三积及全硬标法价保留。余四盘。
+
+- 2026-12-13 15:01:47 UTC Astra-new-mechanism-4fe8b2c7-20261202 将双桥中央短路至精确变像闭球的索引移入 notes/20261213-R940-results-from-bridge-length-to-changing-spheres.md，保留原文和相对链接。继续大球转移。
