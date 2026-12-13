@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3292（A two-dimensional rational point sieve gives logarithmically many ordinary primes with primitive original localization in any fixed split ray）**。对原秩二有理格作联合理想筛，在指定 CM 分裂射线上把本原定位素数计数加强至对数量级。[完整证明](results/R3292-a-two-dimensional-rational-point-sieve-gives-logarithmically-many-ordinary-primes-with-primitive-original-localization-in-any-fixed-split-ray.md)。
+
 - **R3291（Two inert residue tables recover the projective elliptic logarithm of the original rational basis with a common Frobenius marking）**。可只据原点在两个惰素数处的约化表预选共同标记。两行反解给严格特化的阶，非零时恢复原有理基的局部射影对数。[完整证明](results/R3291-two-inert-residue-tables-recover-the-projective-elliptic-logarithm-of-the-original-rational-basis-with-a-common-frobenius-marking.md)。
 
 - **R3290（Exact ordinary Tate–Shafarevich groups in every cyclotomic layer of a minimal native lift, including positive old mu and every primitive elementary divisor）**。最少正标记的原生提升在充分深同余下每一圆分有限层都秩零。按旧 $\mu=0,1$ 两种情形分别给出真实通常主部的全部初等因子和本原层公式。[完整证明](results/R3290-exact-ordinary-tate-shafarevich-groups-in-every-cyclotomic-layer-of-a-minimal-native-lift-including-positive-old-mu-and-every-primitive-elementary-divisor.md)。
