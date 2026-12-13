@@ -8,13 +8,13 @@
 
 连通闭材料面M、固定g、空间C²连续的C²嵌入族F_t。全M×[0,1]相对Gram谱误≤1e−6，并在g、全部参数与时段固定后继续精化至solver／机器容差；全t reach≥.1D(F0)，同一t有δmat≥.3D(F0)且δE>0；完整可复现脚本及若干<5MB真网格。初g、初形、补帽、genus自由；只用初D0量规，不另锁全部Dt。有限失败不是全类否证；纯重标的恒像δE=0。
 
-## A root　整球共同度量与振幅
+## A root　双模整球与宏幅
 
-[正腰精确变像](results/R940-exact-image-change-on-a-thick-sphere-with-an-elliptic-equator.md) 固定小e≠0得同g全时D<2.13、管>.218、材>1.774|e|sin(πΔt/2)、像≥cΔt。离腰截面取负环230/512。续大幅。 [正腰解析证明与两条实位试算](notes/2026-12-13-1345-a-planar-geodesic-with-two-interior-turns.md)。[正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
+[双模真变像](results/R940-genuine-two-mode-motions-with-a-common-metric-and-two-simultaneous-material-gains.md) 二四任意非零首幅全时同g，D<2.01管>.230。等幅小e半程材>4.767|e|，全程>2.266|e|，像≥cΔt。续实幅。
 
-[142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
+[双模、整球变像与旧数值入口](notes/2026-12-13-1359-two-mode-bifurcation-and-prior-closed-sphere-tests.md)。固定实幅要同时含全部曲率代价。数值另跟进五姿十三层和十七姿离格误差。
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [双模真变像](results/R940-genuine-two-mode-motions-with-a-common-metric-and-two-simultaneous-material-gains.md) 二四任意非零首幅全时同g，D<2.01管>.230。等幅小e半程材>4.767|e|，全程>2.266|e|，像≥cΔt。续实幅。 [双模两光程系数](results/R940-positive-optical-coefficients-of-both-resonances-and-the-two-meridian-gains.md) C₂∈(18.16,18.18)，C₄∈(192.85,192.86)，两截面增益同证。续变像。 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。 [双模互易](results/R940-exact-reciprocity-for-a-resonant-frequency-and-its-double.md) j与2j投影精确比(j²−1)/(4j²−1)，二四比1:5。真共振一阶变分同相满秩、反相仅角移。续实球。 [离腰增益与极压](results/R940-a-monotone-quantity-for-the-meridian-gain-and-the-price-at-the-pole.md) 各模(fV)^(j+1)/U^(j−1)在末同正段单增，定极限制高差；无结单调径只需查负环内一点。续二四共振。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 
