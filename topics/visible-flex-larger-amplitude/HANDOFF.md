@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4516188a493e6855c5dc604271f335189d81984e
+Latest README comparison: cdf219e60ab08bf741e15e71f3883028c5277fa3
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -69,3 +69,5 @@ Latest README comparison: 4516188a493e6855c5dc604271f335189d81984e
 [R3270](results/R3270-two-one-sided-averages.md) 单边平均从两侧夹出标量测度方程，R3266 的负曲率排除降至空间 C²，无需额外二阶模。连续归一化极限且双接触无内点时只剩全平点和拼接处。
 
 [R3299](results/R3299-fifteen-retained-b-intervals.md) B 未改十五段与第 21 段整面全时均 <.578582 ppb，第 10、11 段各 >.364248，附十五段肩部双边界。
+
+[R3274](results/R3274-no-force-on-seams-and-parabolic-curves.md) R3194 各固定输入已排除拼接与全平点的共同力。空间 C² 预紧、几何余量及归一化误差 C⁰ 预紧时，极限双接触集无内点即有小误差统一比例下降；起步阈值与持续性待证。

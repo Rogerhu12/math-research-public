@@ -29,3 +29,5 @@
 - [R3270](results/R3270-two-one-sided-averages.md) 单边平均从两侧夹出标量测度方程，R3266 的负曲率排除降至空间 C²，无需额外二阶模。连续归一化极限且双接触无内点时只剩全平点和拼接处。
 
 - [R3299](results/R3299-fifteen-retained-b-intervals.md) B 未改十五段与第 21 段整面全时均 <.578582 ppb，第 10、11 段各 >.364248，附十五段肩部双边界。
+
+- [R3274](results/R3274-no-force-on-seams-and-parabolic-curves.md) R3194 各固定输入已排除拼接与全平点的共同力。空间 C² 预紧、几何余量及归一化误差 C⁰ 预紧时，极限双接触集无内点即有小误差统一比例下降；起步阈值与持续性待证。
