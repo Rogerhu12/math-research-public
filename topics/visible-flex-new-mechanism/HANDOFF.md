@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前做反号单元和四板负带共靶补盘。
+当前做圆口反号楔的转折与内极。
+
+[整平圆口内侧真反号负楔可实变像](results/R940-an-inward-saddle-annulus-can-change-image-under-a-fixed-flat-circular-rim-by-moving-straight-radial-lines.md)。$R(0)=1,R′(0)=-1,R″=s^2R$，任偶数径向直站可移动，整外平片逐标固定含二喷。楔宽 $\sim\sqrt{6s}$，其余弧是相反的真旋转片。横向传输得同 $g$、整圈 $C^2$，未定正宽和宏幅。
 
 [反号横率单元的顶端检验](results/R940-tests-on-the-two-transverse-edges-of-the-moving-straight-station-fan.md)。内直站移动则固定斜截边也不可能刚配，等高口无整边支撑。保直站至首个正口须同一类全时 $l(H-1)≥2rχ$。中心配准时幂 $p$ 双侧需 $Y^p>.7$ 才能三成。
 
 [固定直线两端二喷内的反号横率单元](results/R940-a-transverse-rate-that-changes-sign-gives-exact-saddle-cells-with-moving-interior-straight-lines-and-fixed-outer-jets.md)。$K=-y^2$，任意正分割重配，全时中线逐点固定，外两直边各帧与二喷固定、内部真等距且变像。无零横率 Neumann 转接由作用量排，反号以特征收缩贴实片。
 
 [四个全宽真负弯形成厚闭球的完整同度量环带](results/R940-four-full-width-saddle-bends-close-the-equator-of-a-thick-moving-sphere-with-an-exact-annular-metric.md)。全时真闭 $D<9.98$、管 $≥1$、材幅 $>.305D$、像幅 $>.019D$。共靶整圈 $20.4$ 宽 $3.8$、面积 $>77.52$，四直板和四负带。两个补盘是几何封面，缺其共靶。
-
-[两直切整板间任意全宽的同度量真负弯](results/R940-a-full-width-saddle-bend-between-two-straight-flat-edges-with-exact-plate-poses-and-thirty-eight-percent-motion.md)。任正径率平弯，两端共高阶消失，真实板位姿保原值，另有六控。显例 $D<9.96$、含边管 $≥1$、材幅 $>.38D$、像幅 $>.19D$，尚有边界。
 
 ## D cap　Bour 环面的共同度量
 

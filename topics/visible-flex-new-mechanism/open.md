@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[整平圆口内侧真反号负楔可实变像](results/R940-an-inward-saddle-annulus-can-change-image-under-a-fixed-flat-circular-rim-by-moving-straight-radial-lines.md)。$R(0)=1,R′(0)=-1,R″=s^2R$，任偶数径向直站可移动，整外平片逐标固定含二喷。楔宽 $\sim\sqrt{6s}$，其余弧是相反的真旋转片。横向传输得同 $g$、整圈 $C^2$，未定正宽和宏幅。 与外鞍领禁令方向相反。待延到真实内极。
+
 [反号横率单元的顶端检验](results/R940-tests-on-the-two-transverse-edges-of-the-moving-straight-station-fan.md)。内直站移动则固定斜截边也不可能刚配，等高口无整边支撑。保直站至首个正口须同一类全时 $l(H-1)≥2rχ$。中心配准时幂 $p$ 双侧需 $Y^p>.7$ 才能三成。 改为提前放开内站，或过渡曲率变号。
 
 [固定直线两端二喷内的反号横率单元](results/R940-a-transverse-rate-that-changes-sign-gives-exact-saddle-cells-with-moving-interior-straight-lines-and-fixed-outer-jets.md)。$K=-y^2$，任意正分割重配，全时中线逐点固定，外两直边各帧与二喷固定、内部真等距且变像。无零横率 Neumann 转接由作用量排，反号以特征收缩贴实片。 两条纵边仍自由。
