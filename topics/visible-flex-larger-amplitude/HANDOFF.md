@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 4774685d668cccb6423942b2577d41471db9c5c9
+Latest README comparison: 3018542e12167f4dc14b942bea982b604687a3ef
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -27,3 +27,5 @@ Latest README comparison: 4774685d668cccb6423942b2577d41471db9c5c9
 [R3192](results/R3192-projected-active-band.md) 原面十四步两方案全时整面 <119.656 ppb，持出峰未降。
 
 [R3201](results/R3201-extended-central-quartic.md) R2698 达标弧延至 .723046875+2⁻³⁴，半距下降 >.02030，保二十二姿及整程和全弧严格下降。
+
+[R3294](results/R3294-two-late-replacements.md) B 七级与两窗序列同时换入 R2707 末两姿，整程峰保留，.972 低于 1/66、1 低于 1/82，仍均超标。
