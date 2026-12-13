@@ -43,3 +43,5 @@
 - [R3290](results/R3290-open-double-patches-and-single-lines.md) R3274 另一判据允许双接触有内点。分区支撑下每号全投影仅一线、线方向模 o(√h) 且双线正交即足。
 
 - [R3192](results/R3192-projected-active-band.md) 原面十四步两方案全时整面 <119.656 ppb，持出峰未降。
+
+- [R3201](results/R3201-extended-central-quartic.md) R2698 达标弧延至 .723046875+2⁻³⁴，半距下降 >.02030，保二十二姿及整程和全弧严格下降。
