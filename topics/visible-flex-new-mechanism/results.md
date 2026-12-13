@@ -458,3 +458,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [首43段全过108 ppm](results/R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) 只改第32、41实位，64整胞全换，初径<2.98768管.2988、初腰差>.89648556。续同靶中段和像量。
 
 - 已证明 [D 双极反序两端精确](results/R940-two-reversing-polar-profiles-on-a-closed-thick-sphere-with-exactly-isometric-endpoints.md) 新闭球D₀<9.985、管≥1.001、像>1.16、材>3.002或4.020，两端逐点共g；中程直标谱<.0651或.261，另有等面积与四盘外精确。
+
+- R940 已证明 [负带整时段六量非线性实解](results/R940-actual-nonlinear-control-of-continuous-pose-paths-on-the-moving-negative-belt.md) 任刻附近有限材角可指定实际位置和标架的整段小C⁴⁴⁰路径；单一C³⁰控制，保入口与厚闭载体。余连续材缝及外回接。
