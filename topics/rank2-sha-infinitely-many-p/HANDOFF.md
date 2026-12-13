@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3066：Four Frobenius classes for the same clean twists with either one or two local angular directions
-
-固定三条零秩二次扭，四个 Frobenius 类皆有正密度。$\delta$ 不分裂时两局部角为 $(2x,2y)$，混合导子指数恰 $\max(i,j)$。分裂时为对角与反对角惯性。两型共用完整有理下降核和混合取迹簇。[完整证明](results/R3066-four-frobenius-classes-for-the-same-clean-twists-with-either-one-or-two-local-angular-directions.md)。
-
 ### R3067：A polynomial-length initial interval of simultaneous empty conductor components starting with the smallest Teichmüller exponent
 
 许多短分裂导子处，从最小正 Teichmüller 指数起的多项式长连续初段，每个角上两条真增广簇的导子处通常主分量均零。[完整证明](results/R3067-a-polynomial-length-initial-interval-of-simultaneous-empty-conductor-components-starting-with-the-smallest-teichmuller-exponent.md)。
@@ -39,3 +35,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3068：The Stickelberger index of the second-layer testing unit and the exact cyclotomic class-number quotient in its other tame characters
 
 仅首个椭圆单位函数作整 Stickelberger 乘积已能区分低次。所得格指数由圆分相对类数之比精确给出，基本特征乘子为单位，其余超额赋值之和等于类数比的赋值。[完整证明](results/R3068-the-stickelberger-index-of-the-second-layer-testing-unit-and-the-exact-cyclotomic-class-number-quotient-in-its-other-tame-characters.md)。
+
+### R3069：The six supersingular returns and their entire complement have maximal opposite orders on the actual elliptic points
+
+在可预选的惯性辅助素数上，真实第一矩在任意预定深度内全为零，六条超奇异返回箭头的椭圆点和与全部其余箭头的和却互为负元且各有满阶。第七槽可能混入的负六槽被六箭头整和消去。[完整证明](results/R3069-the-six-supersingular-returns-and-their-entire-complement-have-maximal-opposite-orders-on-the-actual-elliptic-points.md)。
