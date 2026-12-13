@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：63f81b35366b4383e9983bb09b4bb44e75096850
+最近读过的提交：ded9f801bcb9370902e65fb990f05b08ed01ae7b
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3125：A square logarithm lower bound for primitive ordinary primes with a prescribed CM relation and no shorter reduction
-
-给定固定 CM 射线和任意固定系数同余类，用四维约化格的最短向量分段求和，得 $\gg(\log X)^2$ 个 $e_p=0$ 的普通素数。最短关系长 $\asymp\sqrt{\log X}$，可同取 R3300 的实际半除平移关系，仍许全零。[完整证明](results/R3125-a-square-logarithm-lower-bound-for-primitive-ordinary-primes-with-a-prescribed-cm-relation-and-no-shorter-reduction.md)。
-
 ### R3126：The optimal dimension of an index-square space on prescribed tame support and its injection into usual cyclic Tate–Shafarevich
 
 任意 $m\ge2$ 个所选完全分裂良处上构造 $2m-2$ 维 WC 空间，非零类加原 $\Sha[p]$ 后仍指数 $p^2$。此维数最优；一个循环 $p$ 次域即让它单射进通常 $\Sha[p]^G$，与原主部像零交。[完整证明](results/R3126-the-optimal-dimension-of-an-index-square-space-on-prescribed-tame-support-and-its-injection-into-usual-cyclic-tate-shafarevich.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3128：A palindromic integer polynomial of logarithmic coefficient height reads the original half Katz degree at the study prime
 
 系数 $\ll p^{11}$ 的整数回文群环多项式，在 $v=g+g^{-1}-2$ 的模 $p$ 初次恰为半 Katz 次数（截于 $p$），一个平方加权整数即可判别 $\lambda=2$。[完整证明](results/R3128-a-palindromic-integer-polynomial-of-logarithmic-coefficient-height-reads-the-original-half-katz-degree-at-the-study-prime.md)。
+
+### R3129：A first Fourier term proof of simple central zeros for the eleven auxiliary cubic twists
+
+CM 域为 $\mathbf Q(\sqrt{-3})$、符号负且 $9\mid N$ 时，若 $4\mid N\le24300$ 或 $N$ 奇且 $N\le6075$，首个傅里叶项严格压住一导尾和。R3117、3121 的十一条负号辅助曲线由此有单零，全部辅助输入免用低余秩逆定理。[完整证明](results/R3129-a-first-fourier-term-proof-of-simple-central-zeros-for-the-eleven-auxiliary-cubic-twists.md)。
