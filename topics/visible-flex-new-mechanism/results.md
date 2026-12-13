@@ -351,3 +351,5 @@
 - [四缸真共钟大幅闭球](results/R940-one-large-thick-sphere-passes-both-entire-harmonic-clock-tests-but-a-hard-middle-circle-excludes-every-one-ppm-registration.md)与[不限帽和圈标的全局重登记上界](results/R940-arbitrary-one-ppm-registrations-of-the-entire-four-cylinder-sphere-cannot-retain-its-large-marked-motion.md)。初径<9.67，整管>1，原标材幅>3.11、同刻像差正。两坐标速度、A/M/V、全外环实际模数与双端完整真钟均恒，真实中圈相对双帽转π。保中圈与外圈的任登记误差>.6895；撤中圈标后真全共形登记<0.01ppm，同时任意整闭球共同1ppm登记（连两帽亦任意）均迫材幅<1.25。近极对的两段斜经与中线绕数给同一世界刚配。
 
 - 已证明 [同一常负K双整圈](results/R940-one-hyperbolic-metric-through-both-complete-crossing-geodesics-and-all-four-moving-walls.md) 连通域穿整赤道、两终帽、两内±1与中横闭环，面积>32.8。二正交交点、主率窗、独立双臂、全价、真宏管三积同在。每个直角双边域总K=π，续四盘。
+
+- R940 已证明 [变号双向延拓](results/R940-a-positive-collar-detects-the-whole-unbordered-geometric-kernel-through-any-number-of-simple-turns.md) 光滑场以能量和奇权估计跨过任多简单变号圈。末正带任开段可张成全部余核，另一段可分开全核。续仅光程检验。
