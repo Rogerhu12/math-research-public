@@ -39,10 +39,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3316：Primitive reductions of one genuine Heegner translate have a unique rational mark and read the full two-sided CM division ray
-
-一个实际 Heegner 平移在给定本原约化阶仅有一枚有理标记，并可同时强制两侧 CM 除点域中的分裂精度。[完整证明](results/R3316-primitive-reductions-of-one-genuine-heegner-translate-have-a-unique-rational-mark-and-read-the-full-two-sided-cm-division-ray.md)。
-
 ### R3317：An exact law for the untrimmed tame symbol at inert conductors and an identity between its densities and those at fully split conductors
 
 改在惰性素导子上取 $J_q$ 为原二阶符号模保留的 $q-1$ 部分的阶。$p^k\mid J_q$ 的精确条件密度为 $(1+p^{-2})(1-p^{-5})^{-1}p^{-t_p-k}$，有限多处独立；去掉每个素数首层后有全变差极限，其支撑恰为有限整个主部素数生成的乘法幺半群。与分裂导子的真密度成显式平方关系。[完整证明](results/R3317-an-exact-law-for-the-untrimmed-tame-symbol-at-inert-conductors-and-an-identity-between-its-densities-and-those-at-fully-split-conductors.md)。
@@ -54,3 +50,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3319：One cyclotomic Miller product of the original graph and two fixed rational point values give the same unramified Kummer radical
 
 原图上的一个圆分 Miller 乘积和两条固定有理点的函数值给同一未分歧 Kummer 根式，控制参考值所需的域、局部幂及高度。[完整证明](results/R3319-one-cyclotomic-miller-product-of-the-original-graph-and-two-fixed-rational-point-values-give-the-same-unramified-kummer-radical.md)。
+
+### R3320：The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm
+
+原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。

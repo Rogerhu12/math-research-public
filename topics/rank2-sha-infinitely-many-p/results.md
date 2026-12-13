@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3320（The full local division of the original Stickelberger point and the exact denominator digits left by the primitive torsion norm）**。原整点在研究位局部全可除，在全域的可除性仍是真问题。原始扭点范数给余下的精确分母位。[完整证明](results/R3320-the-full-local-division-of-the-original-stickelberger-point-and-the-exact-denominator-digits-left-by-the-primitive-torsion-norm.md)。
+
 - **R3319（One cyclotomic Miller product of the original graph and two fixed rational point values give the same unramified Kummer radical）**。原图上的一个圆分 Miller 乘积和两条固定有理点的函数值给同一未分歧 Kummer 根式，控制参考值所需的域、局部幂及高度。[完整证明](results/R3319-one-cyclotomic-miller-product-of-the-original-graph-and-two-fixed-rational-point-values-give-the-same-unramified-kummer-radical.md)。
 
 - **R3318（One fully split prime transfers the original residual Tate–Shafarevich group throughout the two-sided ray family and an Euler product counts all study primes simultaneously）**。在完全分裂的单素数，两点张成时双满阶射线扭的通常残余群恰为原 Sha[p] 的标量扩张。CM 射线筛把独立性推到全体研究素数，给出未扭原群为零的真中心命中率乘积。[完整证明](results/R3318-one-fully-split-prime-transfers-the-original-residual-tate-shafarevich-group-throughout-the-two-sided-ray-family-and-an-euler-product-counts-all-study-primes-simultaneously.md)。
