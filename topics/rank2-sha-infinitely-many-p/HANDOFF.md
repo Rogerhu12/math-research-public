@@ -28,10 +28,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3043：A fixed comparison prime recovers all original angular coefficients with one integral denominator for every conductor
-
-一枚固定比较素数的两个水平标记给原角表上的两个平方差算子。有限平移整组合恢复 $(\ell-1)^3$ 倍全表，分母与导子和精度无关。[完整证明](results/R3043-a-fixed-comparison-prime-recovers-all-original-angular-coefficients-with-one-integral-denominator-for-every-conductor.md)。
-
 ### R3044：The original one-sided isogeny quotient has residue degree divisible by the study prime at every point off the two diagonals
 
 单侧表的同源比在两条对角线上恒一，短族其余每处剩余次数被研究素数整除，故对应差同时为单位。[完整证明](results/R3044-the-original-one-sided-isogeny-quotient-has-residue-degree-divisible-by-the-study-prime-at-every-point-off-the-two-diagonals.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3047：The complete original angular derivative as a difference of two horizontal values of a rational Dirichlet logarithmic twist
 
 有限旧元素满足幂剩余条件时，完整第一边角矩模 $p^b$ 为有理 Dirichlet 对数扭的两个水平值之差的固定旧组合。[完整证明](results/R3047-the-complete-original-angular-derivative-as-a-difference-of-two-horizontal-values-of-a-rational-dirichlet-logarithmic-twist.md)。
+
+### R3048：Pairwise products of original CM trace conjugates span the entire residue field and one Galois difference realizes the original additive frame
+
+短导子上单侧真迹共轭的两两乘积张满整个剩余域，任意非零权三重迹矩阵秩至少 $p-2u$，并以单个 Galois 差恢复原加法标架。[完整证明](results/R3048-pairwise-products-of-original-cm-trace-conjugates-span-the-entire-residue-field-and-one-galois-difference-realizes-the-original-additive-frame.md)。
