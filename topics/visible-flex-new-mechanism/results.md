@@ -406,3 +406,5 @@
 - R940 已证明 [原142段真降峰](results/R940-physical-descent-at-the-original-fixed-metric-on-the-actual-142-piece-motion.md) 十七腰与五腰两组内均独立。原g与中心不改可任有限次严格降全时峰，保三成和全管。缺定量。
 
 - 已证明 [长弯两墙全横带](results/R940-a-full-transverse-band-across-the-onset-of-the-real-turn-on-both-walls-of-the-long-bend.md) 双墙净转>.096εδ，沿长延至1.5δ，|y|≥1.88静。远两盘未闭。
+
+- R940 已证明 [十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。

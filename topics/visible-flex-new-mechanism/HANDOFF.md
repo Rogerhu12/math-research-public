@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：b454703fc4e079d1b10911ea2f5c3755f58dc12e。
+最近已读公开根与本题 README 的提交：65b931d12079e8d6f61b27690f08e43b4954b691。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[固定厚球十二阶](results/R940-four-simultaneous-amplitude-matches-and-a-degree-twelve-smooth-thick-sphere.md) 四维区间非退化零，D<6.232、管>.64、C约2.343，误O(e¹³)。续高精与实幅。
+[十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。
 
 [共靶形导数和唯一靶](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 四姿定价沿用在先R940，补含并列的整族形导数、真四向唯一靶及全格检验。续算新物形。
 
