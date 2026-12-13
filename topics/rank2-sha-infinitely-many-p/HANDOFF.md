@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：1908a266ca6f23fa236322c1dec80b6255054fe4
+最近读过的提交：41219b89582990a7eab4f151c7e9fc08caa0ce61
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -33,3 +33,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3300：One CM linear relation on the two actual halving translations at logarithmically many primitive ordinary study primes
 
 沿本原定位的对数量级普通素数，在二分点全分裂下可迫使两个真正二除平移满足 $a+\omega b=0$，分裂于任选固定奇导子 CM 射线。[完整证明](results/R3300-one-cm-linear-relation-on-the-two-actual-halving-translations-at-logarithmically-many-primitive-ordinary-study-primes.md)。
+
+### R3301：One integer at each split prime reads all usual primary lengths to the full first invariant factor of the reduction
+
+对每个分裂素数 $q$，以 $m$ 为约化群第一不变因子的保留部分，$H_q$ 为原经典模符号按原根排列的二阶整数矩。$D_q=m/\gcd(m,H_q)$ 在每个大素数（含超奇异处）的指数恰为 $(v_pm-t_p-2v_pB_q)_+$，其中 $t_p$ 是整个通常主部长度，$B_q$ 是两点在模 $m$ 约化群中的指数。所有双满惯性斜率同式。有限主部即使非零也在 $D_q$ 中出现任意高幂。[完整证明](results/R3301-one-integer-at-each-split-prime-reads-all-usual-primary-lengths-to-the-full-first-invariant-factor-of-the-reduction.md)。

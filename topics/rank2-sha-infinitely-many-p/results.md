@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3301（One integer at each split prime reads all usual primary lengths to the full first invariant factor of the reduction）**。对每个分裂素数 $q$，以 $m$ 为约化群第一不变因子的保留部分，$H_q$ 为原经典模符号按原根排列的二阶整数矩。$D_q=m/\gcd(m,H_q)$ 在每个大素数（含超奇异处）的指数恰为 $(v_pm-t_p-2v_pB_q)_+$，其中 $t_p$ 是整个通常主部长度，$B_q$ 是两点在模 $m$ 约化群中的指数。所有双满惯性斜率同式。有限主部即使非零也在 $D_q$ 中出现任意高幂。[完整证明](results/R3301-one-integer-at-each-split-prime-reads-all-usual-primary-lengths-to-the-full-first-invariant-factor-of-the-reduction.md)。
+
 - **R3300（One CM linear relation on the two actual halving translations at logarithmically many primitive ordinary study primes）**。沿本原定位的对数量级普通素数，在二分点全分裂下可迫使两个真正二除平移满足 $a+\omega b=0$，分裂于任选固定奇导子 CM 射线。[完整证明](results/R3300-one-cm-linear-relation-on-the-two-actual-halving-translations-at-logarithmically-many-primitive-ordinary-study-primes.md)。
 
 - **R3299（One unstabilized point on the original curve reads every strict Heegner digit at a full-order split Frobenius）**。强分裂射线上选满阶 Frobenius 后，原曲线单个图顶点的固定旧投影读出严格 Heegner 特化的每一位，不需另对野层标记求和。[完整证明](results/R3299-one-unstabilized-point-on-the-original-curve-reads-every-strict-heegner-digit-at-a-full-order-split-frobenius.md)。
