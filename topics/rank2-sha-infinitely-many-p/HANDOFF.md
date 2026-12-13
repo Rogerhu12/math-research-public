@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3093：The two quadratic halves of the actual graph have identical division fields at the study places and a global intersection of exact degree
-
-密度 $1/64$ 族的两个平方类半和给两条循环除点塔，在 $\pi$ 同域全分歧，$\bar\pi$ 全裂。单侧下降上跳点为 $1,3,\ldots,2b-1$，全局交次数恰 $p^{\min(b,k_p)}$；无限塔相同恰当原通常主部无限。[完整证明](results/R3093-the-two-quadratic-halves-of-the-actual-graph-have-identical-division-fields-at-the-study-places-and-a-global-intersection-of-exact-degree.md)。
-
 ### R3094：A unit genus period on the fixed 389 Brandt set and finitely many mixed central zeros over the ramified quadratic field
 
 固定 $389\mathrm a1$ 的整 Brandt 属周期为研究 $p$ 单位。伴随扭在分歧二次域两轴无零，混合有限字符仅有限例外，最大仅 $p$ 分歧 pro-$p$ 塔中任意有限层的通常 Selmer 全零。[完整证明](results/R3094-a-unit-genus-period-on-the-fixed-389-brandt-set-and-finitely-many-mixed-central-zeros-over-the-ramified-quadratic-field.md)。
@@ -45,3 +41,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3096：A single old elliptic-unit reference descends the opposite-ray ratio and every primitive ratio is transcendental
 
 在 $K(A[11])$ 完全分裂的普通处，单个固定旧椭圆单位使反侧测度商下降至 $\mathbf Z_p[[Y]]$。剩余商非有理，每个本原野字符处的值超越。[完整证明](results/R3096-a-single-old-elliptic-unit-reference-descends-the-opposite-ray-ratio-and-every-primitive-ratio-is-transcendental.md)。
+
+### R3097：The entire usual primary at every precision from two consecutive conductor counts and one completion of a cyclic field
+
+取单侧域上指定作用的循环 $p^b$ 次扩张，记导子指数 $2b,2b+1$ 的域数为 $a_b,c_b$，指定一个局部域的重数为 $j_b$。则 $|\Sha[p^b]|=j_b^2/(p^b\max(a_b,c_b))$，某层 $j_b<p^{2b}$ 即等价于通常主部有限。[完整证明](results/R3097-the-entire-usual-primary-at-every-precision-from-two-consecutive-conductor-counts-and-one-completion-of-a-cyclic-field.md)。

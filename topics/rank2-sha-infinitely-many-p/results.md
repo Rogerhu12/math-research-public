@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3097（The entire usual primary at every precision from two consecutive conductor counts and one completion of a cyclic field）**。取单侧域上指定作用的循环 $p^b$ 次扩张，记导子指数 $2b,2b+1$ 的域数为 $a_b,c_b$，指定一个局部域的重数为 $j_b$。则 $|\Sha[p^b]|=j_b^2/(p^b\max(a_b,c_b))$，某层 $j_b<p^{2b}$ 即等价于通常主部有限。[完整证明](results/R3097-the-entire-usual-primary-at-every-precision-from-two-consecutive-conductor-counts-and-one-completion-of-a-cyclic-field.md)。
+
 - **R3096（A single old elliptic-unit reference descends the opposite-ray ratio and every primitive ratio is transcendental）**。在 $K(A[11])$ 完全分裂的普通处，单个固定旧椭圆单位使反侧测度商下降至 $\mathbf Z_p[[Y]]$。剩余商非有理，每个本原野字符处的值超越。[完整证明](results/R3096-a-single-old-elliptic-unit-reference-descends-the-opposite-ray-ratio-and-every-primitive-ratio-is-transcendental.md)。
 
 - **R3095（The unit Eisenstein factor removes the entire opposite weight and gives the same valuation for every primitive CM point logarithm）**。原 Eisenstein 周期为二变量单位，和真 Artin 周期的商完全消掉反侧权。各真本原权二 CM 点的指定对数和有相同赋值。[完整证明](results/R3095-the-unit-eisenstein-factor-removes-the-entire-opposite-weight-and-gives-the-same-valuation-for-every-primitive-cm-point-logarithm.md)。
