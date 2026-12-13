@@ -347,3 +347,5 @@
 - R940 已证明 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
 - 已证明 [整高真转号](results/R940-an-exact-change-of-sign-on-a-fixed-height-hyperbolic-wall.md) 任给正高、任短轴段，−kμ→kμ真跨零，K=−μ²恒，整高两头常值、内区无直线，μ足小。续升墙环接。
+
+- [四缸真共钟大幅闭球](results/R940-one-large-thick-sphere-passes-both-entire-harmonic-clock-tests-but-a-hard-middle-circle-excludes-every-one-ppm-registration.md)与[不限帽和圈标的全局重登记上界](results/R940-arbitrary-one-ppm-registrations-of-the-entire-four-cylinder-sphere-cannot-retain-its-large-marked-motion.md)。初径<9.67，整管>1，原标材幅>3.11、同刻像差正。两坐标速度、A/M/V、全外环实际模数与双端完整真钟均恒，真实中圈相对双帽转π。保中圈与外圈的任登记误差>.6895；撤中圈标后真全共形登记<0.01ppm，同时任意整闭球共同1ppm登记（连两帽亦任意）均迫材幅<1.25。近极对的两段斜经与中线绕数给同一世界刚配。

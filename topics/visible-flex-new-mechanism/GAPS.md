@@ -20,6 +20,8 @@
 
 [同一大幅闭球可精确处方两端完整解析谐钟及模数](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md)。两枚真硬盘外保统一正宽圆柱邻，单一固定复角带上足小的整函数变化可在全时由实际光滑闭体实现。中央盘调模数及一行加权均差，新柱壳的调和Cauchy延拓逐次消去全余；真实全域势的二变界配反射，余满足eⱼ₊₁≤C2¹⁴ʲeⱼ²。可在正长初时段将两初谐钟及模数全部锁住而两硬帽相对转动。跨整个半周角及内区因子尚另付。
 
+[四缸真共钟大幅闭球](results/R940-one-large-thick-sphere-passes-both-entire-harmonic-clock-tests-but-a-hard-middle-circle-excludes-every-one-ppm-registration.md)与[不限帽和圈标的全局重登记上界](results/R940-arbitrary-one-ppm-registrations-of-the-entire-four-cylinder-sphere-cannot-retain-its-large-marked-motion.md)。初径<9.67，整管>1，原标材幅>3.11、同刻像差正。两坐标速度、A/M/V、全外环实际模数与双端完整真钟均恒，真实中圈相对双帽转π。保中圈与外圈的任登记误差>.6895；撤中圈标后真全共形登记<0.01ppm，同时任意整闭球共同1ppm登记（连两帽亦任意）均迫材幅<1.25。近极对的两段斜经与中线绕数给同一世界刚配。
+
 [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。[真实底盘的首出圈绕行](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md)另排β=.37版及一切邻近初度量的0.27%误差；两实盘再用须改初返路或末足。

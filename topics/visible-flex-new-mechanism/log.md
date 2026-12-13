@@ -240,3 +240,5 @@
 - 2026-12-13 15:05:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
 - 2026-12-13 15:06:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [整高真转号](results/R940-an-exact-change-of-sign-on-a-fixed-height-hyperbolic-wall.md) 任给正高、任短轴段，−kμ→kμ真跨零，K=−μ²恒，整高两头常值、内区无直线，μ足小。续升墙环接。
+
+- 2026-12-13 15:07:44 UTC, global route. The new four-cylinder closed physical sphere has both full outer harmonic clocks and the modulus exactly fixed, tiny unmarked-registration tensor error, and large marked motion on its original labels. Every one-ppm registration, even changing the polar disks and all rings, loses the marked threshold. [Motion](results/R940-one-large-thick-sphere-passes-both-entire-harmonic-clock-tests-but-a-hard-middle-circle-excludes-every-one-ppm-registration.md), [unrestricted proof](results/R940-arbitrary-one-ppm-registrations-of-the-entire-four-cylinder-sphere-cannot-retain-its-large-marked-motion.md).
