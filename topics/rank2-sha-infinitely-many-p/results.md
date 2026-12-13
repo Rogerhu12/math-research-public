@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2792（One mixed-order Heegner orbit with identical Brandt-weighted height matrices and finite usual groups on all but a sublinear part）**。同一混合阶 Heegner 轨道在两固定 Brandt 权下的全部 Galois 高度矩阵恰成固定比例。除次线性多个角色外通常群有限。[完整证明](results/R2792-one-mixed-order-heegner-orbit-with-identical-brandt-weighted-height-matrices-and-finite-usual-groups-on-all-but-a-sublinear-part.md)。
+
 - **R2791（Five integer sums of linearly bounded Hecke indices and a common rational projector with controlled height）**。用线性大小的好素及其平方作指标，五个共用整系数 Hecke 和可同时分离整个移动窗上所有 $t\ge X^{2/5+\varepsilon}$ 的合格新旧系统，并给出投影高度控制。[完整证明](results/R2791-five-integer-sums-of-linearly-bounded-hecke-indices-and-a-common-rational-projector-with-controlled-height.md)。
 
 - **R2790（Exponentially many independent minimal point fields at every height budget on one elliptic covering）**。同一奇数阶通常覆盖和同一线丛，在 $H\ge C_E n\log n$ 的真像高度预算内有 $\log N\ge (1-O(1/n))H-O_E(n\log n)$ 的独立 $S_n$ 最小点域下界。固定正规闭包内以全重数约化控制短点数。[完整证明](results/R2790-exponentially-many-independent-minimal-point-fields-at-every-height-budget-on-one-elliptic-covering.md)。
