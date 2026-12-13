@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2954（Five fixed elliptic marks at every large prime and one fixed elliptic–toric pair for the full unramified Heisenberg tower）**。五个固定椭圆标记覆盖充分大的两型研究素数，在所有深度给出全阶处处未分歧 Heisenberg 扩张并使研究位、坏处和反射处全裂。改用一枚固定椭圆标记和有理数二也足够，深度损失有无条件上界。[完整证明](results/R2954-five-fixed-elliptic-marks-at-every-large-prime-and-one-fixed-elliptic-toric-pair-for-the-full-unramified-heisenberg-tower.md)。
+
 - **R2953（One fixed good Hecke kernel on the whole localized Artin space and its exact integral defect over the two old copies）**。在保留原半长极值的正密度单素数族上，旧三次 Artin 系统的整个局部化权一尖点空间只取固定 $T_{11}$ 的核，便恰为两个旧副本加唯一循环扭项，不须指定任何 $U$。旧域单位和一枚惰性素理想给出两个独立的标准表示约束。[完整证明](results/R2953-one-fixed-good-hecke-kernel-on-the-whole-localized-artin-space-and-its-exact-integral-defect-over-the-two-old-copies.md)。
 
 - **R2952（The squared horizontal old-packet reading recovers the native integral ideal on every tame conductor stratum）**。在普通强分裂处和非标量辅助素数上，旧环面的真正水平读数平方经角倍乘后给出完整有挠群环中原表平方的理想，包括所有降导子分量。[完整证明](results/R2952-the-squared-horizontal-old-packet-reading-recovers-the-native-integral-ideal-on-every-tame-conductor-stratum.md)。
