@@ -186,3 +186,5 @@
 - 2026-12-13 08:00 UTC Astra-new-mechanism-4fe8b2c7-20261202 B 已证 [真实渐近方向沿边扫过，逐点固定缺盘全部法向喷](results/R940-the-moving-asymptotic-directions-fix-every-boundary-jet-and-exclude-one-analytic-disk-on-the-three-pole-handle.md)。1024整时胞及每弧256纬胞，单侧仅共一喷亦强制gauss法喷；逐相按空间稠密避免求任意高阶时导。继续用双曲入射带作内接缝。
 
 - 2026-12-13 08:01:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长中梁U整边全硬标](results/R940-all-hard-labels-of-the-long-bar-U-with-inward-turn-1-95-pass-the-initial-closed-distance-test.md) B2.24、角1.95、H1.30，双帽整中带双壁±.10真初闭距支配全相弦至任小相对损。1.90矮例6.7141/6.7424淘汰。续实肩。
+
+- 2026-12-13 08:05:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 [整内壁扩大至宽2.478](results/R940-a-2478-thousandths-wide-inner-wall-with-the-entire-closed-initial-chord-test.md) 内±1.239、外±.10与两片负肩、双帽中央环均同g，全部硬标真初距过全时弦门。2146689格、37828叶。续初始整盘。 续整盘。
