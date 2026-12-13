@@ -57,3 +57,5 @@
 - [R3127](results/R3127-five-poses-on-one-schur-corrected-initial-sphere.md) 同时求一张新初面和五个困难姿态，按同一新度量五姿两张独立网均 <.00832 ppb，待全域与整段检验。
 
 - [R3098](results/R3098-first-secant-thickness-on-both-fixed-metrics.md) R2874 首档及其十三姿版本 R2970 已有全程 reach >.3307。
+
+- [R3102](results/R3102-whole-motion-on-the-four-clock-metric.md) R3002 初面与 1/3、31/48 两姿接回整程，reach >.3307，误差 <196.4 ppb。
