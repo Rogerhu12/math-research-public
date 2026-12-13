@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2950：Ten extra point directions with the original division resolvent and the exact original marked discriminant after one cubic base change
 
 固定三次基变换后有至少 $n^{10}$ 个度 $n=p^{2a}$ 的真除点域，正规线性域、指定原标记判别式、所有可能分歧处局部代数相同。非原成员均不下降。实三次版本有 $n^5$ 个。[完整证明](results/R2950-ten-extra-point-directions-with-the-original-division-resolvent-and-the-exact-original-marked-discriminant-after-one-cubic-base-change.md)。
+
+### R2951：All-precision old CM jets and the exact conductor valuation of each genuine horizontal reading
+
+导子自身的水平复乘取值，在保留的导子上赋值恰为两个真实增广簇对应主群长度的半和，并有任意精度的旧复乘展开。[完整证明](results/R2951-all-precision-old-cm-jets-and-the-exact-conductor-valuation-of-each-genuine-horizontal-reading.md)。
