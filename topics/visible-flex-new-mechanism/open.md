@@ -35,6 +35,8 @@
 
 ## C exact jet extension
 
+[全部72弯的可控真负带](results/R940-every-bend-of-the-opening-surface-carries-a-saddle-with-independent-six-dimensional-pose-control-on-arbitrarily-many-islands.md)。固定 m≠0、仿射 k 有非零斜率时任意子区间只调 k 已满端位六秩。保八孔球共同 g、异号管与两宏，各带可同时放任意有限个独立小位姿的刚性鞍片。 续负带跨口相连与八盘闭补。
+
 [长引七组实标与连续中切向](results/R940-seven-critical-transverse-chords-admit-one-length-each-and-simultaneous-midpoint-direction-witnesses-through-the-entire-motion.md)。每对一个固定长度，每时一架同时覆盖倾角±.12；604 锚含原两代排除标，升级积分仍严格有余。 是必要测试，仍需八张补盘的共同 g。
 
 [六成直引段与反向斜缝](results/R940-longer-flat-leads-on-the-two-pole-meridians-close-four-diagonal-strips-past-a-direction-reversal.md)。12,288 时盒，20,550,032 全局签访，闭接在斜向折返后仍严嵌入。八孔球同 g，初 D<9.4，滚心 .944，双宏>2.89/.20。 续强中切向的全时材料弦与八孔补面。
