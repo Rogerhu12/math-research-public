@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2838（Pure prime-power subfields of the adelic torsion field and a two-layer bound for Weil–Châtelet capitulation）**。固定非 CM 曲线，全扭点域的纯 $p$ 次幂子域均阿贝尔。圆分 $p$ 次幂阶本原扭在导子 $p^r$、$r\ge4$ 一致非零，野塔整个 Weil–Châtelet 主化核指数至多 $p^2$。[完整证明](results/R2838-pure-prime-power-subfields-of-the-adelic-torsion-field-and-a-two-layer-bound-for-weil-chatelet-capitulation.md)。
+
 - **R2837（Simultaneous residual independence at every deep primitive angle and exact residue conductor of the tame moments）**。固定研究素数及任意分裂驯标记，在另一分裂塔每个足够深的本原角上，所有角系数连同任定有限平移及低阶扭同时剩余线性无关。每个非零检验含首矩均生成完整剩余塔层。[完整证明](results/R2837-simultaneous-residual-independence-at-every-deep-primitive-angle-and-exact-residue-conductor-of-the-tame-moments.md)。
 
 - **R2836（The exact smallest one-prime strict kernel and the cumulative elementary lengths of the original finite primary）**。一个分裂有理探针的真严格核最小群型由原通常群的累积初等长度显式给出，可对任意有限组研究素数与深度同时取到。[完整证明](results/R2836-the-exact-smallest-one-prime-strict-kernel-and-the-cumulative-elementary-lengths-of-the-original-finite-primary.md)。
