@@ -53,3 +53,5 @@
 - [R3302](results/R3302-fifteen-positions-along-the-refinement.md) B 末两级保共同十五姿，任意时变混合均全厚，任意正常权从前级严格降峰，末级 <1.406 ppb。
 
 - [R3196](results/R3196-inverse-meridian-and-complete-active-price.md) 原面含旧峰的五条肩带全向真降 >.050099 ppb，另有四条肩带、七条盘带含极点与拼接验证。
+
+- [R3200](results/R3200-quadratic-accuracy-and-minimax-position-fit.md) 原面十四步凸组合由二次误差控制，整程 <104.655 ppb，持出峰高于 R3192。

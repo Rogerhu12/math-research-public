@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b8033548589409aa140737ddb5eb97c1735cbd52
+Latest README comparison: 198310a7278c2b433d61f1aa809bee248b3b0294
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/04293ebe3bf2613426b19ab738e96b02f4840fe8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: b8033548589409aa140737ddb5eb97c1735cbd52
 [R3302](results/R3302-fifteen-positions-along-the-refinement.md) B 末两级保共同十五姿，任意时变混合均全厚，任意正常权从前级严格降峰，末级 <1.406 ppb。
 
 [R3196](results/R3196-inverse-meridian-and-complete-active-price.md) 原面含旧峰的五条肩带全向真降 >.050099 ppb，另有四条肩带、七条盘带含极点与拼接验证。
+
+[R3200](results/R3200-quadratic-accuracy-and-minimax-position-fit.md) 原面十四步凸组合由二次误差控制，整程 <104.655 ppb，持出峰高于 R3192。
