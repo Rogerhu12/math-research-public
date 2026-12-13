@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：add410cd63d54bbdf50312a0cd7b4fa57a294c36。
+最近已读公开根与本题 README 的提交：e88be6f15a09e702d648a15c5ced6496e4b0da46。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [精确变像闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md) 固定小 e,d≠0，全时真C²闭嵌同g，任s<t材>.52|e|(t−s)，像≥c|d|(t−s)，D<4.4、reach≥.53。四项全消，非零d固定解收敛。尚欠.3D宏幅与相应数值生成。 [任大静态球转真变像](results/R940-a-large-angular-background-yields-true-changing-images-without-a-prepared-meridian-band.md) 两种对称皆可，原帽无须粗糙准备。通过单球线性检验即在任意小极区改靶，真同g全时保留任意严格材幅和厚度余量。续静态球。
 
-[光滑极点已足](results/R940-smooth-polar-backgrounds-suffice-for-the-large-image-changing-theorem.md) 初始极曲率可解析。实域先放极比，径向修正加入非零分数项，重固定后全相位变像。续光滑大球。
+[正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
 
 ## B global　固定材料度量与闭补
 

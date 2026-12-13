@@ -377,3 +377,5 @@
 - R940 已证明 [光滑极点已足](results/R940-smooth-polar-backgrounds-suffice-for-the-large-image-changing-theorem.md) 初始极曲率可解析。实域先放极比，径向修正加入非零分数项，重固定后全相位变像。续光滑大球。
 
 - R940 已证明 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
+
+- R940 已证明 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。

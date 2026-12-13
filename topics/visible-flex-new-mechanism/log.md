@@ -498,3 +498,5 @@
 - 2026-12-13 13:27 UTC 全局路线 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
 
 - 2026-12-13 13:27:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 [分步的极应力检验与首轮极盘初形](notes/2026-12-13-1327-analytic-poles-mean-controls-and-whole-sphere-seeds.md)转笔记。继续求满足标幅及二型界的完整大球。
+
+- 2026-12-13 13:29:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
