@@ -61,3 +61,5 @@
 - [R3426](results/R3426-centering-the-five-position-joins.md) R3127 初面五姿运动全时真峰从 >410 降至 <368.022 ppb，保留 R3267 达标整弧。
 
 - [R3320](results/R3320-whole-sphere-cartesian-test-at-the-free-terminal-position.md) 原球旧末态 P392 真峰 >.74525380 ppb，笛卡尔位移兼缩放后末态 <.74216，全段另待证。
+
+- [R3430](results/R3430-changing-the-initial-and-terminal-positions-on-b.md) B 允许初面度量改动 .025 ppb 仍有四次真降，.0035 ppb 仍有六次。给出只用一喷和端点 reach 的 .01 ppb 初始连接。
