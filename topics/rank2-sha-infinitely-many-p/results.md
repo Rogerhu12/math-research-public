@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3120（Sharp linear height for the first anticyclotomic norm unit and quadratic height for its global Fermat quotient）**。强旧射线上反圆分范数单位 $\epsilon_2$ 的对数高度恰 $\asymp p$，$V_2=\epsilon_2^p/\epsilon_1$ 与全局 Fermat 商 $(V_2-1)/p$ 均恰 $\asymp p^2$。[完整证明](results/R3120-sharp-linear-height-for-the-first-anticyclotomic-norm-unit-and-quadratic-height-for-its-global-fermat-quotient.md)。
+
 - **R3119（Over the actual tame division field the holomorphic CM point has no formal torsion ambiguity and an exact local division index）**。真驯分点域的全纯 CM 形式点没有形式挠歧义；在积分模比较指标 $e_p$ 外恰另可除 $p^{v_p(S_p)}$，末次除点的参数赋值为 $1/(p-1)$。[完整证明](results/R3119-over-the-actual-tame-division-field-the-holomorphic-cm-point-has-no-formal-torsion-ambiguity-and-an-exact-local-division-index.md)。
 
 - **R3118（Minimal tame ramification with prescribed Hilbert classes in the point-stable cyclic growth theorem）**。承 R2666、R2674 的逐层增长，在每个充分大全像 $p$、任意深度的同一塔中同时达到忠实残余 Selmer 为零所需最少的 $\lceil s/2\rceil$ 个驯分歧处、指定 Hilbert 类及相应忠实零分支；直接证明整层通常 Selmer 的群作用平凡，含超奇异情形。[完整证明](results/R3118-every-old-finite-tate-shafarevich-elementary-divisor-gains-one-exponent-per-layer-in-a-single-tame-cyclic-tower.md)。
