@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3165（Prescribing arbitrary fixed entries of the true tame table independently of its formal jet）**。给任意固定 $n,l$，在一条正密度射线上以单个旧有理函数 $J$ 同时任意指定 R3161 未清分母表的前 $n$ 项为 $1,\pi,\bar\pi,\pi^2$ 的任意 $K$ 线性组合，且独立给出原点任意 $l$ 阶无常数喷射。可得前段完全相同、指定特征赋值却相差至少一的两表。[完整证明](results/R3165-prescribing-arbitrary-fixed-entries-of-the-true-tame-table-independently-of-its-formal-jet.md)。
+
 - **R3164（The first finite character detected by the original ordinary CM measure gives the exact physical denominator slope for every rotation）**。任意非挠普通单位旋转的一阶逆，若原测度上首个不消且旋转取一的有限角色导子为 $p^k$，则分母斜率精确为 $1/\varphi(p^k)$。无此角色时全整。[完整证明](results/R3164-the-first-finite-character-detected-by-the-original-ordinary-cm-measure-gives-the-exact-physical-denominator-slope-for-every-rotation.md)。
 
 - **R3163（Normalizing the actual rank-zero block costs no primary order and the original Selmer dual is integrally free over the integers）**。强射线秩零块正规化不损失通常主部阶，反圆分对偶 $X$ 在 $\mathbf Z_p$ 上自由秩为逆支 Katz 次数 $d$。在 $p^a\ge d$ 的指定层真块主部为 $(\mathbf Z/p^m)^d$。[完整证明](results/R3163-normalizing-the-actual-rank-zero-block-costs-no-primary-order-and-the-original-selmer-dual-is-integrally-free-over-the-integers.md)。
