@@ -49,3 +49,5 @@
 - [R3181](results/R3181-a-twenty-second-accurate-position.md) R2698 又加第 22 个达标姿态和 2⁻⁵¹ 邻域，保全时厚度和 20.18 ppb，未连续接通至 .697。
 
 - [R3275](results/R3275-six-global-decreases-at-a-smaller-final-price.md) B 的原版与十三姿版整程均有 1.20<M<1.348765 ppb，原版第六降 >1.754729 ppb。
+
+- [R3188](results/R3188-material-normal-and-tangent-graph.md) 393 钟实物法图，内部十三段的第三张网时间控制价 <.714253 ppb，未动的 27 号钟约 1.360305，待整域验证。

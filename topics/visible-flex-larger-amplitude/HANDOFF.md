@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: fde7229184317beb80ddac122ab614ab448db5a7
+Latest README comparison: 44450ee5fa1c97992d1a40e1b39c0ab91f7dfdfe
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -37,3 +37,5 @@ Latest README comparison: fde7229184317beb80ddac122ab614ab448db5a7
 [两长窗插值](notes/2026-12-13-b-two-window-quintic-hermite.md) 第 9 段持出价降至约 .164 ppb，另七段各低于 .1；仍需固定外端。
 
 [R3275](results/R3275-six-global-decreases-at-a-smaller-final-price.md) B 的原版与十三姿版整程均有 1.20<M<1.348765 ppb，原版第六降 >1.754729 ppb。
+
+[R3188](results/R3188-material-normal-and-tangent-graph.md) 393 钟实物法图，内部十三段的第三张网时间控制价 <.714253 ppb，未动的 27 号钟约 1.360305，待整域验证。
