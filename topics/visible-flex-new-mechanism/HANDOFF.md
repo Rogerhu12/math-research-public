@@ -30,6 +30,8 @@
 
 ## C exact jet extension
 
+[镜经切线截距迫 G≥7、F≥6，双碰合真达 7,10](results/R940-a-planar-meridian-forces-pole-degrees-at-least-seven-and-six-and-the-same-waist-can-reach-seven-and-ten.md)。η/x 对 z/x 的二导与 G 横分量同号。强镜截距<1，沿镜必再过零。任有限 d 对齐后同物可置 4d−1,4d+2，完整正帽共 g 仍欠。
+
 [强镜中心弧与 Jacobi 比较](results/R940-a-jacobi-bound-from-the-inward-center-length-and-a-longer-four-mirror-closure-passing-it.md)。原同极度 3,6 的物理帽经长约 1.77329、内心弧余 <.00054，不能径向配准。新增对称支撑点后实长 1.7840–1.7847 过整族比较，保原腰、极、全管和双标，余两过渡环。
 
 [解析闭球的角有理 II 必随环境旋转](results/R940-rational-angular-second-forms-on-an-analytic-killing-sphere-force-ambient-rotation.md)。仅开柱联合解析、逐纬有理，无需统一次数。任阶非实角极速度 v′=−(J′/J)v(1+v²)，双端与实轴禁带排尽活动极、常极和顶傅里叶模。
