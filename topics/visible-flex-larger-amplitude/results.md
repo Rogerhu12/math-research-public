@@ -51,3 +51,5 @@
 - [R3169](results/R3169-eighteen-accurate-maps-on-the-full-joint-refinement.md) R2698 上新增三处半宽 $2^{-34}$ 的达标邻域。十八姿在整程 <21.80 ppb 版与三档联合加密版中都保留，后者四个域各降两次。
 
 - [R3173](results/R3173-twenty-one.md) 同一 R2698 初面新增三处达标闭域，二十一姿和中央弧同保四域两降。
+
+- [R3167、R3219](notes/2026-12-13-inner-right-schur-cubics.md) 新五姿初面的右内段两种三次运动在两张独立网达标，待整域证明。
