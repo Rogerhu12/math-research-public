@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3e1ff3c18dc21af04ddb1ab669c94594b9cff2d5。
+最近已读公开根与本题 README 的提交：7b6325e0885c4253ec028e422173057786100ccd。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。
 
-[任阶有理标架全刚](results/R940-rational-material-frame-rigidity-for-arbitrary-pole-orders-without-collisions.md) 无碰撞定阶、任亏格，以守恒测度取闭测地叶，单个复旋转消去叶上全部极阶，闭合矛盾。续碰撞和消极。
+[任改输入的有限时秩门](results/R940-a-uniform-rank-test-on-separated-observations-even-when-the-metric-and-surface-vary.md) 保向2^r+1个等材幅级，在足够小应变时任逐姿去刚，第r+1个位置Gram特征值有统一正下界。可换M、g与全部空间基。
 
 [六层三镜长与面积全积分](results/R940-integrated-mirror-lengths-force-over-fourteen-ppm-after-the-area-solve.md) 保镜任重标与任g>14.98815 ppm，逐姿任换三镜仍>10.2769。六列逆界38.60，续七层真积分。
 

@@ -382,3 +382,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 03:15:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任亏格有理标架全刚](results/R940-the-outermost-pole-eliminates-rational-frame-motions-in-every-genus.md) 对每点任多无碰撞简单动极，最外值邻近的闭测地叶消去本极，其余极不能隔断到实轴的周期恒等式。续变阶、重极和碰撞。
 
 - 2026-12-13 03:17:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任阶有理标架全刚](results/R940-rational-material-frame-rigidity-for-arbitrary-pole-orders-without-collisions.md) 无碰撞定阶、任亏格，以守恒测度取闭测地叶，单个复旋转消去叶上全部极阶，闭合矛盾。续碰撞和消极。
+
+- 2026-12-13 03:22:02 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任改输入的有限时秩门](results/R940-a-uniform-rank-test-on-separated-observations-even-when-the-metric-and-surface-vary.md) 保向2^r+1个等材幅级，在足够小应变时任逐姿去刚，第r+1个位置Gram特征值有统一正下界。可换M、g与全部空间基。
