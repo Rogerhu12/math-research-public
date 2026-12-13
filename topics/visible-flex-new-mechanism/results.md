@@ -382,3 +382,5 @@
 - R940 已证明 [极高独立](results/R940-lifting-the-poles-by-an-order-one-amount-in-the-differential-with-vanishing-exterior-cost.md) 缩圈径向加载，极外一阶位移趋零而极点法移趋∫w/s除2√detA。续整径。
 
 - R940 已证明 [腰标极高与盖标同调](results/R940-independent-control-of-the-waist-positive-cap-positions-and-polar-height-on-the-same-sphere.md) 双轴、任有限腰标、外正盖任有限点和极距同时独立。线性可同时逼近分离的正盘。续整径。
+
+- 已证明 [初外壁通量](results/R940-transport-of-the-tangent-planes-rules-out-the-initial-outer-product-of-the-two-turn-sphere-at-one-ppm.md) 双正弯球硬标过端法价，切面通量>.00619超过1 ppm预算.00533。仅锁原初g、高度.10及两中带标。续改初盖。
