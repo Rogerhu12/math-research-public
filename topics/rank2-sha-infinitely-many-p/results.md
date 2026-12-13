@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2827（A rational classical form attains the full sum of raising depths at every Fourier index and forces each singly new stratum）**。在同一水平由有理经典尖点形式的每个 Fourier 系数达到各弱升层深度之和，且须涉及每个单新分层。[完整证明](results/R2827-a-rational-classical-form-attains-the-full-sum-of-raising-depths-at-every-fourier-index-and-forces-each-singly-new-stratum.md)。
+
 - **R2826（Arbitrary splitting intervals for the complete usual group in a pure torsion field at additive extra depth）**。固定秩二有二挠曲线的纯 $p^b$ 挠除域在删去所有 $v_p(\#E(\mathbf F_\ell))\le b-m$ 良处等标记后，通常类群仍满射 $(\mathbf Z/p^m\oplus\Sha[p^m])^2$。显式给非阿贝尔中心的全裂阈值。[完整证明](results/R2826-arbitrary-splitting-intervals-for-the-complete-usual-group-in-a-pure-torsion-field-at-additive-extra-depth.md)。
 
 - **R2825（Primitive unit values above arbitrary split angular markings even when the exterior prime divides the marking order）**。任意固定分裂标记上再添第三分裂素数，每个充分深纯野层都有一条本原角使原向下表在外素数处为单位。允许外素数整除原标记阶，不需正则性，按最高层纤维差分和 CM 点联合等分布证明。[完整证明](results/R2825-primitive-unit-values-above-arbitrary-split-angular-markings-even-when-the-exterior-prime-divides-the-marking-order.md)。
