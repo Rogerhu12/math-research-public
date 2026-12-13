@@ -1,10 +1,12 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d40838dd6655f436b4e8cc045225e275d0e0a667
+最近读过的提交：8b3c8de9648f6ef113988faffb27e69257e1ecd3
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 当前直接入口
+
+R3249–57 普通处有[精确二步迹](notes/2026-12-13-a-weight-four-eigenvalue-for-the-exact-frobenius-trace-and-recovery-of-the-entire-ordinary-angular-obstruction-from-arbitrarily-sparse-cartier-extractions.md) $T^2 dV=c\,dV$，$a_{p^2n}\equiv c a_n\bmod p^{1+v_p(n)}$。任意稀疏的 Cartier 抽取乃至归一极限经反向真迹都恢复 $h+\min(h,t_p)$。待在无穷多个 $p$ 各找一个 $h$ 使之小于 $2h$。R3198、3202、3206、3210、3214 把通常 $\Sha[p^a]$ 单独实现为双 Steinberg 正号新形式的截断 Selmer，仍须压低其长度。R3472–88、3675–87 真二阶有 $\gg\sqrt p$ 个非零驯角；可用固定低次源、短同源路及两个纯伴随，仍须平凡角。
 
 R3241 原 $H$ 换周期坐标即为代数函数乘第一周期平方根。R3245 [原函数的初始整性](notes/2026-12-13-the-first-denominator-of-the-actual-period-primitive-is-quadratic-at-inert-primes.md)在惯性 $p$ 恰到 $p(p+1)-1$ 次。置 $h=(p-5)/2$，须无穷多处使 $[t^h]\mathcal U/(LPq)$ 为单位。所有原函数共振项的分子都在首段模 $p$ 消失，所需的是除 $p$ 后首项与低项之和。R3194 一枚小 Hecke 多项式给真实双射线整基，同余阶商给原 $p^a$-Selmer。R3464 完整加性余类就是反侧单点值，R3659 一次整迹保留原所有位，R3663 反侧全方阵有精确互易性，原中心仍缺。
 
@@ -26,7 +28,7 @@ R3157 须截断三阶矩超过任一对数幂。R3161–65 的一导整数非零
 
 R3053–81 原点余类阶为 $p^{(b-k_p)_+}$，$k_p$ 为有理点定位指标加原主部半长，R3113–25 各射线有无穷多处定位指标零。R3117–29 数可嵌入域。所有大分裂 $p$ 上，嵌入域数 $B_1$ 恰 $p+12$ 当且仅当整个通常主部有限，否则至少 $p^3+p^2+p+12$。须无穷多处 $B_1<p^3$。R3133 绝对判别式计数 $U(p)$ 只差上界，$p\le U(p)<p^3$ 够。R3137–53 真实余类在次数与高度均为对数幂、全本原约化的密度指数为三（有限）或四（无限），须无穷多处取三。R3316–28 须原平移单素不全裂 $K(A[p^{2b}])$，有向单标的完整乘积也恒盲。
 
-R3085、3089 多数标架非零，原极点零仍未证。R3038–46、3093 密度 $1/64$ 双中心单位族中各半除点塔交次数 $p^{\min(b,k_p)}$。R3097–3109 要同一完成重数 $j_b<p^{2b}$ 或单次命中数无界。限流及断线期间暂存证明，恢复后补推。R3300–56 须属二提升数远大于 $p^{2/3}$。R3082–3102 须平凡支。
+R3085–3109 多数标架非零，须证原标记。断线、限流时暂存证明，恢复后补推。
 
 - 置 $A=C$，$K=\mathbf Q(\sqrt{-3})$。R1944 用秩零 $R_+=R$，在两型研究素数及所有深度以原二元矩生成通常群的第零 Fitting 理想。须无穷多处原矩非零。
 - R1996–2351 的原曲线惯性端点、路径点下降、射线扭、反圆分饱和、点与群作用、主化指数和准周期相消见问题页及索引。
@@ -35,18 +37,6 @@ R3085、3089 多数标架非零，原极点零仍未证。R3038–46、3093 密�
 R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–Tate 和类群路线见问题页及索引。
 
 ## 新增数学结论
-
-### R3198：Many short ordinary reduction primes detecting every small marked point and reversing the usual local condition in a bounded wild layer
-
-每个大尺度上有 $\gg X^\theta/\log X$ 个研究素数，各有多项式多个小普通约化素数，反圆分 Frobenius 深度相同且有界。它们同时检测原两点的小系数盒；底层放松无增，高层全部上方处的放松增量精确算出。[完整证明](results/R3198-many-short-ordinary-reduction-primes-detecting-every-small-marked-point-and-reversing-the-usual-local-condition-in-a-bounded-wild-layer.md)。
-
-### R3199：The whole original ordinary derivative in the integral orbit lattice of a second fixed classical weight-one form
-
-两固定古典权一形式的同层驯和满足原 Mellin 商的整群环关系，实际参考轨道格自由秩一，在此格读取特征零原导。[完整证明](results/R3199-the-whole-original-ordinary-derivative-in-the-integral-orbit-lattice-of-a-second-fixed-classical-weight-one-form.md)。
-
-### R3200：Short global diamond lifts realize the exact ordinary primary index as the content of one point logarithm in the undifferenced reference lattice
-
-短菱形算子在原环类域给实际非挠点组。于未差分的参考对数格，其标记对数截至 $2b$ 的含量恰 $b+\min(b,t_p)$。[完整证明](results/R3200-short-global-diamond-lifts-realize-the-exact-ordinary-primary-index-as-the-content-of-one-point-logarithm-in-the-undifferenced-reference-lattice.md)。
 
 ### R3201：A single rational diagonal inverse of optimal Gevrey order one half with exactly the original jet denominators
 
