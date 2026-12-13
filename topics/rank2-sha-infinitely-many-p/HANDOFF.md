@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d4f9bc11334aad51d9abfab625fc7957aef4c833
+最近读过的提交：c8111e4c32d4569d3a92c134a496c927551b2e1a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -30,10 +30,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3075：Polynomially many distinct conductor residues of the unmodified real Heegner quotient on its initial empty components
-
-许多短导子的同时空初段上，固定同余进程的真实相邻点商比两两不同。原实 Heegner 商的导子剩余值数和有理域次数均有幂次下界。[完整证明](results/R3075-polynomially-many-distinct-conductor-residues-of-the-unmodified-real-heegner-quotient-on-its-initial-empty-components.md)。
-
 ### R3076：One global unit modulo $p$ at a single deep division point determines the characteristic-zero original Taylor jet to arbitrary precision
 
 单枚深层连通挠点上一枚整体单位模有理素数的剩余值，确定原单侧测度任意系数精度与前至多 $p-1$ 个 Taylor 系数。[完整证明](results/R3076-one-global-unit-modulo-p-at-a-single-deep-division-point-determines-the-characteristic-zero-original-taylor-jet-to-arbitrary-precision.md)。
@@ -41,3 +37,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3077：The direct ordinary Heegner logarithm generates the half-Katz ideal on every sufficiently large split prime without an old ray
 
 所有充分大分裂素数上，直接普通 Heegner 点在完整局部比值域点格中的坐标平方生成原 Katz 理想。实际 Frobenius 生成元令旧特征平凡，逐层标架指数为 $\bar\pi^{2i}$，不再要求旧射线完全分裂。[完整证明](results/R3077-the-direct-ordinary-heegner-logarithm-generates-the-half-katz-ideal-on-every-sufficiently-large-split-prime-without-an-old-ray.md)。
+
+### R3078：The zero layers form an initial interval in ramified prime-conductor toric towers, and the clean companion has no zero layer
+
+研究素数分歧且底判别式为 $O(p)$ 的定号塔，真周期测度 $\mu=0$。精确阶 $p^n$ 的中心非零等价于 $\lambda_\Theta<\varphi(p^n)$，零层只能是初段。伴随扭曲在第一轴所有层中心均非零。[完整证明](results/R3078-the-zero-layers-form-an-initial-interval-in-ramified-prime-conductor-toric-towers-and-the-clean-companion-has-no-zero-layer.md)。
