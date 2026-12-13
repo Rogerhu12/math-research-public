@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：6aaa6b1efe406fd73b71d93f982045e442ec5f83。
+最近已读公开根与本题 README 的提交：51cfd3400eaba2e004fcf58ff98d19150183f748。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [非对称变宽实物](results/R940-an-asymmetric-return-with-four-broad-flat-crossings-on-a-tapered-ribbon.md) 负侧.034收至.003，正.012，四整环接负腰，初径<2.650，管>.265，材>.83，像正。原三对均过。续整时全硬标和四盘。
 
-[首43段全过108 ppm](results/R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) 只改第32、41实位，64整胞全换，初径<2.98768管.2988、初腰差>.89648556。续同靶中段和像量。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+[五姿补六位](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md.md) 九层弦起步另添三层仍467–12145 ppm；六焦均超，首段两峰内移至.094及.123。改全三姿梯度。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 ## B global　固定材料度量与闭补
 

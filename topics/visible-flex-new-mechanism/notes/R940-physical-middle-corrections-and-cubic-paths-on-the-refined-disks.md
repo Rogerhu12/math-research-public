@@ -266,3 +266,18 @@ All four have a curvature failure between fitted marks. The four univariate fits
 | output | 60 | .95346622 | .95630563 | .995999991 |
 
 Use CENTER_EVAL, with a pointwise common tensor relative to the inherited middle, accounting for the denominator by its worst norm 1.157667 ppm. The tight pair is now 9 and 36 at axial .0082961, angle zero. The three largest focal products per independent position occur respectively at radial .02319, .033, .06353688. Sampled initial radius 1.493015953 rounded up, waist half-chord difference above .89645173. The common tensor on this grid has no interpolation or fixed-refinement guarantee. In particular do not transfer this value to angular gaps, unsampled radial stations, or missing times. The next audit includes the entire 10080 lattice, additional interior radial stations and the previous failing sites.
+
+## Six intermediate positions from the chords of the nine-field five-pose data
+
+**Numerical evidence, unsuccessful transfer.** [Fit between the actual material images](https://github.com/Rogerhu12/math-research-public/blob/a7b040cdb30f0b7315aedda56c1e16d6580de8dd/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a7b040cdb30f0b7315aedda56c1e16d6580de8dd/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49077763844, archive 16667787182 SHA-256 cdd4af3995d2cc4ceec150630fb6a05b94fd73f516013e1085c434956baccff2, within-five-2.npz SHA-256 e445351454daaedcf6743f9189c321fc4f69f27d67e9eaa7ed1cd0a6f93f286a. The two intervals use the corrected poses 0, 9 and 18 in 36ths. Keep the central target physical disk fixed. Start with the two arithmetic midpoints, correct them, and start the quarter points with half the midpoint correction added to their own affine interpolants. No other material movie supplies a pose. Retain all Cartesian displacements and refine with respectively 40, 80 and 120 angular intervals. Sites per evaluation on the fundamental quadrant 531024. The following table gives sampled maximum relative errors in ppm after each layer and final maximum scaled principal curvature at radius .298654.
+
+| label in 144ths | 40 | 80 | 120 | curvature product |
+|---|---|---|---|---|
+| 18 | 8752.04 | 7232.64 | 7201.46 | 1.3012716 |
+| 9 | 18079.33 | 13003.01 | 12144.78 | 1.2376896 |
+| 27 | 1473.92 | 935.54 | 899.81 | 1.0498519 |
+| 54 | 1871.22 | 1041.76 | 860.73 | 1.1035503 |
+| 45 | 1311.93 | 695.18 | 467.35 | 1.0665145 |
+| 63 | 1414.81 | 950.52 | 736.18 | 1.0489871 |
+
+The two uncorrected midpoints start at 110113 and 147449 ppm. The best final metric estimate over the six positions still exceeds 467 ppm and all six have focal violations at actual test sites in floating point. In the first interval the two worst poses have their curvature peaks at axial .093781 and .1228, away from the seam itself. This tests one initialization and refinement. The independent rotation-based initialization uses gradients from all three poses and changes polar jets as well.
