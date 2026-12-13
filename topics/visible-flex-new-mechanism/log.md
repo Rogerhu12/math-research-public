@@ -372,3 +372,5 @@
 - 2026-12-13 11:40:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [负曲率整盘独立边弧](results/R940-independent-space-motions-and-Cauchy-data-on-whole-arcs-of-a-deep-negatively-curved-disk.md) 固定g全时到3.65，横投影分离的各弧可独立改两二型量及六维起位，整邻域可各作真刚动。管>1、D₀<9.95、材>3.04像正，任等距返过双宏。续对边。
 
 - 2026-12-13 11:42 UTC [深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。 对应前盘真实物理钟和余环宽度均取原闭母。
+
+- 2026-12-13 11:44:01 UTC Astra-new-mechanism-4fe8b2c7-20261202 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
