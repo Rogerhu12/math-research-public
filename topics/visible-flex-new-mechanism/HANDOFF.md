@@ -34,13 +34,13 @@
 
 当前做真闭球扩大材幅。
 
+[四分之一转并上下反射的奇腰共振](results/R940-a-waist-resonance-with-alternating-heights-and-two-arithmetic-gaps-on-a-thick-Airy-sphere.md)。已证 D<7.95、reach≥.90，腰实解析偶，唯一 j=2 虚变对两轴腰高反号。γ=π/√8，光滑化的两相位和全高模 Green 估计均保。
+
 [平腰双对点大幅所容负带](results/R940-a-negative-belt-length-limit-for-the-two-opposed-waist-markers-on-a-mirror-sphere.md)。三镜平腰若两半宽差≥.3D、reach≥.1D，负腰首段弧长 s* 必有 √|K₀| s*<√(2/7)，故余弦首相<.491，另含精细判别。
 
 [大幅腰首模 −.60 的整极射击](notes/R940-a-shooting-test-at-an-order-one-waist-mode-with-polar-and-two-sided-normal-checks.md)。数值 28 模，固定输入加至 40 模，极端位置与标架误 3.51e−9，采样材标 .12034D、曲率半径 .11762D，缺严闭、宏幅及实变像。
 
 [变动真闭球的四行同一极矩阵](results/R940-four-moving-stress-rows-have-a-common-polar-matrix-and-small-unscaled-errors-on-both-edges.md)。b 导数经可逆行变换，两个奇核及两个正核主部不随背景；临界双边未缩权余各 O(r^{-1/3})、O(r^{27/4})。解调后相导只付背景材角导。
-
-[变动背景的极端复带余项](results/R940-polar-expansions-uniform-on-the-closed-critical-strip-for-varying-metrics-and-codazzi-stresses.md)。在退化复角 W 上用 Cauchy 核作 Laurent 减项，真实齐次系数可提到闭临界带；正则应力余 r^{27/4}、奇应力余 r^{−1/3}。
 
 ## D cap　Bour 环面的共同度量
 

@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [四分之一转并上下反射的奇腰共振](results/R940-a-waist-resonance-with-alternating-heights-and-two-arithmetic-gaps-on-a-thick-Airy-sphere.md)。已证 D<7.95、reach≥.90，腰实解析偶，唯一 j=2 虚变对两轴腰高反号。γ=π/√8，光滑化的两相位和全高模 Green 估计均保。
 - [平腰双对点大幅所容负带](results/R940-a-negative-belt-length-limit-for-the-two-opposed-waist-markers-on-a-mirror-sphere.md)。三镜平腰若两半宽差≥.3D、reach≥.1D，负腰首段弧长 s* 必有 √|K₀| s*<√(2/7)，故余弦首相<.491，另含精细判别。
 - [两正交深盘与整圈刚环的真非凸闭壳](results/R940-a-closed-nonconvex-carrier-with-two-perpendicular-bending-disks-and-a-complete-fixed-metric-middle-annulus.md)。半径3.64、2.75整折盘和面积>5的整周刚环共一材度量；全闭球初径<9.933、管>1，单对硬标材>3.03、晚邻像正。该壳两余环初合有<5.10短路，末同标弦>9.599，需改其一。
 - [两张真折盘单对标迫材>3.23](results/R940-a-convex-thick-carrier-with-two-bending-disks-whose-marks-alone-move-over-three-diametric-tenths.md)。平行反置半径3.64与2.52，得真光滑凸闭球，初径<9.965、管>1，任晚邻有像正。相同硬摆位若求共g，即使任不凸接合，初同侧外延测地令内距<2.325、末弦>7.04，故误差>80%。
