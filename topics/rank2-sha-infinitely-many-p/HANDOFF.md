@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：c9d31c46684e6e88163310ff21ac53911c59c6f1
+最近读过的提交：396f0159af626e9bff3889578c1da4732285675a
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,14 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3278：The first two full congruence depths on the entire Steinberg sign cube and separation of its true branches by preassigned good inert primes
-
-全惰升层每个符号的真好迹在两倍同余深度内有显式低次展开。预给小惰好素数即可在第一个新位分离全部真实符号。[完整证明](results/R3278-the-first-two-full-congruence-depths-on-the-entire-steinberg-sign-cube-and-separation-of-its-true-branches-by-preassigned-good-inert-primes.md)。
-
-### R3279：The global residual Selmer lines of the two genuine Heegner socles and an inert-prime test against the original rational points
-
-两真 Heegner 行的最高非零野差分给出原全局剩余 Selmer 线。惰素数处可与原有理点进行比较。[完整证明](results/R3279-the-global-residual-selmer-lines-of-the-two-genuine-heegner-socles-and-an-inert-prime-test-against-the-original-rational-points.md)。
-
 ### R3280：A finite set of mutually compatible split primes forces integral divisibility of all higher mixed derivatives of the original points
 
 有限多个兼容分裂辅助素数足以强迫原真点的所有更高混合导数整除。[完整证明](results/R3280-a-finite-set-of-mutually-compatible-split-primes-forces-integral-divisibility-of-all-higher-mixed-derivatives-of-the-original-points.md)。
@@ -53,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3281：One prime in a fixed integral Hecke operator presents the whole cyclic winding test simultaneously at arbitrary depth
 
 一个固定整数 Hecke 多项式只代入一枚可变良素数 $t$，其幂在原格上精确代替任意重所有旧 Hecke 差的像之和。所有竞争分量上它都是单位，在各标记线上可独立指定任意有限精度。可取同一 $t$ 兼顾有限多个惰素互异的共同升层。[完整证明](results/R3281-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md)。
+
+### R3282：The exact denominator of every individual native sign projector in the good Hecke algebra, all higher Walsh divisibilities, and effective joint Galois independence
+
+$m=2h$ 个标记的符号立方上，每一真单支好 Hecke 投影及全导理想的精确分母都是 $p^{ha}$。证明高阶 Walsh 整除和联合 Galois 像的有效主同余深度。[完整证明](results/R3282-the-exact-denominator-of-every-individual-native-sign-projector-in-the-good-hecke-algebra-all-higher-walsh-divisibilities-and-effective-joint-galois-independence.md)。
