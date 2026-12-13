@@ -1166,6 +1166,7 @@ def analyze(parameters,targets):
             if key=='pair':pair(*site_info[1:])
             elif key.startswith("focus"):focus(*site_info[1:])
         if n>=12:
+            pair("0.0052",0,9,36)
             pair("0.11228300000000001",1689,36,9)
             focus("0.0123",246,9)
         if n==10:
