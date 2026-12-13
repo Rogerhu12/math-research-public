@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3308（A uniform two-point denominator gcd bound on the original CM curve from the independently checked four-term height inequality）**。以所引四坐标 sharp higher abc 为输入，在原曲线上得随底域变化的两点分母最大公因子上界；固定有限秩群中例外由有限多个点及椭圆子群平移覆盖。[完整证明](results/R3308-a-uniform-two-point-denominator-gcd-bound-on-the-original-cm-curve-from-the-independently-checked-four-term-height-inequality.md)。
+
 - **R3307（The density of zero reductions of the original graph vertices detects the entire usual primary and the exact central multiplicity）**。对一个真正图顶点在指定分裂 Frobenius 开集上的零约化求密度。某一固定子开集的零约化密度为 O(p⁻ᵇ) 当且仅当原整个通常主部有限。[完整证明](results/R3307-the-density-of-zero-reductions-of-the-original-graph-vertices-detects-the-entire-usual-primary-and-the-exact-central-multiplicity.md)。
 
 - **R3306（Exact mixed CM central valuations on the four marked definite vertices, their residual relation and propagation of a minimal pair）**。四定正顶点的 CM 周期用另一辅助环类 Fourier 单位和纯反圆分精确赋值双向校准。六条互补边在模极大理想下只占二维，任一整对双最小迫使另一整对最小并消去原 Sha[p]。[完整证明](results/R3306-exact-mixed-cm-central-valuations-on-the-four-marked-definite-vertices-their-residual-relation-and-propagation-of-a-minimal-pair.md)。

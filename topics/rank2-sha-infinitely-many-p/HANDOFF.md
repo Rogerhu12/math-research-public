@@ -53,3 +53,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3307：The density of zero reductions of the original graph vertices detects the entire usual primary and the exact central multiplicity
 
 对一个真正图顶点在指定分裂 Frobenius 开集上的零约化求密度。某一固定子开集的零约化密度为 O(p⁻ᵇ) 当且仅当原整个通常主部有限。[完整证明](results/R3307-the-density-of-zero-reductions-of-the-original-graph-vertices-detects-the-entire-usual-primary-and-the-exact-central-multiplicity.md)。
+
+### R3308：A uniform two-point denominator gcd bound on the original CM curve from the independently checked four-term height inequality
+
+以所引四坐标 sharp higher abc 为输入，在原曲线上得随底域变化的两点分母最大公因子上界；固定有限秩群中例外由有限多个点及椭圆子群平移覆盖。[完整证明](results/R3308-a-uniform-two-point-denominator-gcd-bound-on-the-original-cm-curve-from-the-independently-checked-four-term-height-inequality.md)。
