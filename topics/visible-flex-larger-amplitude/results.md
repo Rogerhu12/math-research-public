@@ -15,3 +15,5 @@
 - [R3010](results/R3010-full-geometry-and-metric-transfer-on-the-joint-sphere.md) R2958 初面及 1/3、31/48 两个精确至求解容差的姿态已入同一整球全时运动，reach>.3307，度量误差 <.417 ppm。
 
 - [R3014](results/R3014-four-joint-refinements-and-initial-curvature.md) R3002 同一更新后初面再过 .972，全域四钟各由 >1/35 降至 <1/166 ppb，初面两侧曲率已证。 断连期间已续推，现已重连。
+
+- [R3018](results/R3018-strict-refinement-of-the-interior-pressure-sphere.md) 五钟共同初面上，.6378843750000001 处整球真峰从 >1/35 降至 (.01,.0125) ppb。仍有严格超标点。
