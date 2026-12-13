@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2829（One scalar for all split conductors including mixed orders, wild powers and singular deletions）**。裸水平权一读数与向下 Brandt 表的固定标度等式延至所有大素数支撑的混合角、任意分裂导子幂，包括不正则删除。逐次去最小阶素数，导子与阶同素时用 $p-1$ 条首次回边。[完整证明](results/R2829-one-scalar-for-all-split-conductors-including-mixed-orders-wild-powers-and-singular-deletions.md)。
+
 - **R2828（Two actual Heegner point quotients and the exact asymptotic index of their equivariant images in the finite auxiliary group）**。$t$ 份真 Heegner 点商映入有限范数核群的最小等变余长斜率显式。特别两份时斜率恰为原通常可除余秩。[完整证明](results/R2828-two-actual-heegner-point-quotients-and-the-exact-asymptotic-index-of-their-equivariant-images-in-the-finite-auxiliary-group.md)。
 
 - **R2827（A rational classical form attains the full sum of raising depths at every Fourier index and forces each singly new stratum）**。在同一水平由有理经典尖点形式的每个 Fourier 系数达到各弱升层深度之和，且须涉及每个单新分层。[完整证明](results/R2827-a-rational-classical-form-attains-the-full-sum-of-raising-depths-at-every-fourier-index-and-forces-each-singly-new-stratum.md)。
