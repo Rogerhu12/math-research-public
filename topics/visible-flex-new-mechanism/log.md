@@ -348,3 +348,5 @@
 - 2026-12-13 11:13:33 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真闭Airy球全偶模应力](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md) 固定非零小e，在正区任子带用无时gᵥᵥ可独立赋角移应力的任意零均π周期三角多项式，源与模无串扰。续全时破对称递推和价。
 
 - 2026-12-13 11:15:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全相位正去标检验](results/R940-an-invisible-stress-moment-with-a-uniform-first-order-unmarked-displacement-test.md) 两正区挑二模静靶，旋移应力全零而非李导数；若有相位协变一变分，则任两时无标≥c|δ|Δt、材>.52|e|Δt。续解变分和递推。
+
+- 2026-12-13 11:18:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同真球全阶与全模](results/R940-all-strip-orders-and-all-even-stress-harmonics-at-one-fixed-nonzero-amplitude.md) 一条光滑剖面，统一e₀，固定任0<|e|≤e₀，Airy解在条带内全阶且正区任子带每个正偶模应力均非零。续固定背景破对称至全阶。

@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：81cd9bf6e3fa23c185fc9452121bbcce306ec03b。
+最近已读公开根与本题 README 的提交：c52e0cda56efc12e0944867665f5a8f99278cf18。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -20,7 +20,7 @@
 
 [五姿336角新实场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 41678988项抽核，配对下界1.354309 ppm，焦.998873，最紧对改v=.102893角489。续280及315层离格核。
 
-[真闭Airy球全偶模应力](results/R940-every-even-harmonic-of-the-rotational-bending-stress-on-one-closed-Airy-sphere.md) 固定非零小e，在正区任子带用无时gᵥᵥ可独立赋角移应力的任意零均π周期三角多项式，源与模无串扰。续全时破对称递推和价。
+[同真球全阶与全模](results/R940-all-strip-orders-and-all-even-stress-harmonics-at-one-fixed-nonzero-amplitude.md) 一条光滑剖面，统一e₀，固定任0<|e|≤e₀，Airy解在条带内全阶且正区任子带每个正偶模应力均非零。续固定背景破对称至全阶。
 
 [全相位正去标检验](results/R940-an-invisible-stress-moment-with-a-uniform-first-order-unmarked-displacement-test.md) 两正区挑二模静靶，旋移应力全零而非李导数；若有相位协变一变分，则任两时无标≥c|δ|Δt、材>.52|e|Δt。续解变分和递推。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
