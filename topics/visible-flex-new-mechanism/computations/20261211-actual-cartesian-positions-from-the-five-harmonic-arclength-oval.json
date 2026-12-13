@@ -69,7 +69,7 @@
   0.958,
   1
  ],
- "continuation": "Certify the actual reference area by a complete radial subdivision and bound the material inverse frame.",
+ "continuation": "Integrate the polynomial of reference half traces and bound the variable reference cofactor by the certified whole-arc spectral radius.",
  "perimeter_scale": 1.0477,
  "arclength_modes": [
   1.2862,
@@ -601,7 +601,7 @@
   106,
   108
  ],
- "subdiv": 12,
+ "subdiv": 16,
  "certified": 106,
  "degree": 2,
  "budgets": [
