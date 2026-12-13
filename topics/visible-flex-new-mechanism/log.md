@@ -544,3 +544,5 @@
 - 2026-12-13 19:44:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [十四层五姿全材](results/R940-a-common-metric-on-the-entire-material-sphere-for-five-fourteenth-level-positions.md) 258984面板给共同光滑g误<1.20 ppm。续十五层及连续时间。
 
 - 2026-12-13 19:45:14 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[实端改纬圈g](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 十五层首姿联拟后剩.558，焦积2.001，轴比.297。续角变g。
+
+- 2026-12-13 19:45:40 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿四隙](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 实三次24次升阶采点界125至278 ppm，焦全超。续分隙改中点。

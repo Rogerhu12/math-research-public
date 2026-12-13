@@ -219,3 +219,18 @@ Fit both squared speeds per sampled latitude alongside a full three-component re
 | 125 | 0.5578254 | 0.2969953 | 2.000750 | f56fc7cea2eef46567dde96f787a53c51d4f9a65dd7f73258223b4b42d54566e |
 
 Even the last correction has about twice the allowable focal product while the angular variation remains macroscopic. Angular averaging of these coordinates is a poor starting point. The small simultaneous residuals of the five positions exploit a genuinely angular target.
+
+## Joint spatial fit of the two cubic fields at four long gaps of the seventeen-position movie
+
+**Numerical evidence, unsuccessful.** [Cubic position fitter](https://github.com/Rogerhu12/math-research-public/blob/a4086abff830db2bd2e0883144394b4616a17faa/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/a4086abff830db2bd2e0883144394b4616a17faa/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49151962899, archive 16692393456 SHA-256 fa291942cb609ef8e4728452685c1caf2b7795ea6b266ea61180812b66fb71d3. Use the 17-position fit including its polar fields. Recompute a common angular target at 135408 sites on the working grid. The endpoint family now costs 32.65078 ppm by the comparison below. Use $X=(1-t)A+tB+4t(1-t)(U+(2t-1)V)$. Both free fields are regular Cartesian fields in the same material coordinates. Fit them simultaneously with the same target at .104, .273, .5, .727 and .896, including a reweighted metric term, curvature guard and second-order correction.
+
+In central orthonormal coordinates the trial target is $I+T$. Divide the maximum operator norm of the degree-six time Bernstein controls of $dX^T dX-I-T$ by $1-\max\|T\|$. Degree elevation to 12 and 24 successively sharpens this continuous-time bound at the sampled material points. These floating calculations have no rounding allowance. The other two columns sample the unadjusted operator norm at the 39 internal fortieths in ppm, and the focal product there for radius .298699.
+
+| Gap | Degree 6 | 12 | 24 | Interior ppm | Focal | Field pair SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 16 to 18 | 208.434 | 141.976 | 125.143 | 117.207 | 1.009623 | 48c4c4a131adc77cc74e67a92e59e7c4e65fc1aa1f0660eb0501991da661771a |
+| 9 to 11 | 582.767 | 281.274 | 236.493 | 207.668 | 1.057719 | 36f4e5112e4c90eb5fd936131c50bec3c4ebbc7c1b3b42d86257deac51eb42f9 |
+| 2 to 4 | 298.653 | 146.242 | 137.024 | 129.791 | 1.036250 | b6dc4235fd5eee9358243c8e884518ad6193f202f93667bd5c389f18ea167df0 |
+| 0 to 2 | 792.374 | 331.838 | 277.275 | 243.600 | 1.058575 | 1ff81e11cc1eaabc8364d185efe033c3a523d953306844da86f6e3cb96c75c5a |
+
+The fit misses the focal threshold in all four gaps. The long first interval has the largest Gram excursion. A design using additional movable intermediate positions and short arcs can redistribute both costs.
