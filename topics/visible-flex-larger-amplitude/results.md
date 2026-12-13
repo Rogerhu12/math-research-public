@@ -41,3 +41,5 @@
 - [R3134](results/R3134-eight-changed-b-positions-on-the-full-refinement.md) B 初面保留 R2874 五次全程严格下降，同时改动 R3107 两障碍姿态及另六姿。末档全程 reach>.3307，误差 <16.2 ppb。
 
 - [R3138](results/R3138-single-filter-norming-for-the-physical-grams.md) R3203 原网重新采集一组中心二差修正值即可使径角延拓系数 <1.013，含盘图分母。旧的原值峰不能直接套用。
+
+- [R3142](results/R3142-uniform-similarity-obstruction-at-two-joint-inputs.md) R2958 与 R3002 上直接沿用原 B 标签的 Y_R，逐时任意相似变换后仍处处在时间上超过 316.05 ppb。达标所需附加导数至少 1.58×10⁻⁷。
