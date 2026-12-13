@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3235（Every wild residue class of the original ordinary quotient and relative normal bases from one deep central value）**。真普通商在各野余类上的 Mellin 变换代数独立。任意固定的层差下，一枚充分深的本原中心商生成相对正规基。[完整证明](results/R3235-every-wild-residue-class-of-the-original-ordinary-quotient-and-relative-normal-bases-from-one-deep-central-value.md)。
+
 - **R3234（The minimum absolute central-value valuation of genuine Steinberg lifts is the entire original truncated Selmer length）**。固定原曲线在每个大分裂处，$a>\mu_E$ 时全正 Steinberg 真提升的绝对中心值赋值最小为 $\ell S_a=2a+\ell\Sha[p^a]$。按 $p^{a-1}S_a$ 的维数取新增素数给出实际达到者。[完整证明](results/R3234-the-minimum-absolute-central-value-valuation-of-genuine-steinberg-lifts-is-the-entire-original-truncated-selmer-length.md)。
 
 - **R3233（The maximal order index of one Chebyshev field and a sharp obstruction from everywhere unramified small units）**。一条整 Chebyshev 多项式的全整环指数精确扣除外素后给出 $R_j=O(1/j)$，其 $j$ 次方根极限等于一当且仅当固定曲线满足目标。另有全次数、处处不分歧且次数上全裂的单位根式，绝对高仅 $\asymp\log m/m$，故一般高度障碍不足。[完整证明](results/R3233-the-maximal-order-index-of-one-chebyshev-field-and-a-sharp-obstruction-from-everywhere-unramified-small-units.md)。
