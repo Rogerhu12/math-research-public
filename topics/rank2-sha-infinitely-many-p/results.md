@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3289（A uniform integral intersection of eight and a real lower bound for the simultaneous resolvents on growing levels）**。在共同层 $q,r\equiv-1\bmod13d$，逐一计算尖点闭合的两次交叉及内部六次交叉，得 $|\langle W,Y(1/13)\rangle|=8$。加固定的 $16$ 或 $32$ 倍奇符号后，同时在所有指定原生直线上为单位，交数仍为 $8\bmod16$ 且一致有界。尖点 Fourier 估计给 $|zI_t(z)-h_M|\ll t\log M/z$；可在保留精确两两最大公因数时强迫整个分母 $\gg t^2/n$。仍须在指定素数上证明分母非平凡。[完整证明](results/R3289-a-uniform-integral-intersection-of-eight-and-a-real-lower-bound-for-the-simultaneous-resolvents-on-growing-levels.md)。
+
 - **R3288（Primitive rational localization on infinitely many ordinary primes splitting in any fixed CM ray class field）**。使用仓库内整数根基不等式的证明与 CM 理想筛，在任一固定完全分裂射线上给出至少根号对数量级的原有理点本原定位素数。[完整证明](results/R3288-primitive-rational-localization-on-infinitely-many-ordinary-primes-splitting-in-any-fixed-cm-ray-class-field.md)。
 
 - **R3287（Preselecting one inert prime from two original rational points detects the exact order of every genuine Heegner digit）**。只据原两点的有限读数与当地对数比，可预选一枚惰素数测定各个真实 Heegner 位的精确阶。[完整证明](results/R3287-preselecting-one-inert-prime-from-two-original-rational-points-detects-the-exact-order-of-every-genuine-heegner-digit.md)。
