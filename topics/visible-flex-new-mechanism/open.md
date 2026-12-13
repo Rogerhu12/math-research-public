@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[真双足的凸势乘子](results/R940-convex-center-potentials-localize-pressure-even-for-accumulating-double-feet.md)。Gσ 的双足归一凸差在磨光后总 O(η²)，匹配球心一二差皆消，故两球心伴式可含任意密集小弦跳跃。纯号区实际单足集合无压、无外载。 续多心跳与单率。
+
 [严格率处只认真反径双足载荷](results/R940-only-antipodal-contact-mass-can-load-the-strict-curvature-part-of-a-limit-image.md)。允许任意小真双触稠密聚集。面积典型 |rB|<1 处短压 o(t⁴)，外力恰由反径两端边际面积密度给出；对面真率 σrk≥−1/3。 续单率饱和、多重中心。
 
 [共同压处真四阶对数余](results/R940-a-quadratic-saddle-with-fourth-order-logarithmic-remainder-at-almost-every-point-of-common-pressure.md)。μ 两号共同部分几乎处处的整面切图为二次鞍加 O(r⁴log^{1+ε})，轴即两压方向。好点间法向三阶、主架二阶平移余。 续位置源项。
