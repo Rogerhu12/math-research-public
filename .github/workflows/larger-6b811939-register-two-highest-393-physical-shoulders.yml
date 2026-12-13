@@ -72,7 +72,7 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/data"
           rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
-          path=.github/workflows/larger-6b811939-register-two-highest-393-physical-shoulders.yml
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
           git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
           git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
           python - <<'RESTORE'
