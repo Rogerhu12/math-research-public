@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3080（A nearly sharp short jet of the fixed elliptic unit detects the original characteristic-zero coefficients at every precision）**。原固定单位在单枚深层挠点，只取 $(4p-2)p^{a-1}$ 位参数展开，即恢复模 $p^a$ 的前四个真系数。一般整测度的足够精度几乎最优。[完整证明](results/R3080-a-nearly-sharp-short-jet-of-the-fixed-elliptic-unit-detects-the-original-characteristic-zero-coefficients-at-every-precision.md)。
+
 - **R3079（The genuine ordinary derivative is the fixed old CM period of the difference of the two irregular CM Hida tangents）**。原普通一导是两条在同一权一 Artin 形式处相交的 CM Hida 族之切向差取旧 CM 周期，再乘显式非零因子。[完整证明](results/R3079-the-genuine-ordinary-derivative-is-the-fixed-old-cm-period-of-the-difference-of-the-two-irregular-cm-hida-tangents.md)。
 
 - **R3078（The zero layers form an initial interval in ramified prime-conductor toric towers, and the clean companion has no zero layer）**。研究素数分歧且底判别式为 $O(p)$ 的定号塔，真周期测度 $\mu=0$。精确阶 $p^n$ 的中心非零等价于 $\lambda_\Theta<\varphi(p^n)$，零层只能是初段。伴随扭曲在第一轴所有层中心均非零。[完整证明](results/R3078-the-zero-layers-form-an-initial-interval-in-ramified-prime-conductor-toric-towers-and-the-clean-companion-has-no-zero-layer.md)。
