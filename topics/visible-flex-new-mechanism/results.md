@@ -379,3 +379,5 @@
 - R940 已证明 [两积分支十二小刚盘](results/R940-twelve-local-rigid-disks-still-give-both-changes-on-the-equal-integral-twist.md) 随a,k改标记位置，容.0002给D初<9.8，材>.302D且像>.00094。续接负带、整盘面积和光滑化。
 
 - 已证明 [真横链连十二标](results/R940-a-transverse-chain-of-true-moving-arcs-joins-the-two-rigid-caps-and-all-twelve-marks-on-the-twisted-sphere.md) 六鞍真弧每格跨1.35δ，正宽铰回程与两硬帽全标同g，初径<9.80310，管≥1，材>.3054D，像>.004。余一个开盘。
+
+- R940 已证明 [全材保面积真纵带](results/R940-a-single-material-area-form-and-total-curvature-through-a-twisting-sphere-with-a-whole-exact-strip.md) D初<9.8、管≥1、材>.302D、像>.00094；整球同面积形式及恒总均曲，纵带与十二小盘共g。余区仍有剪切和中间姿短路。

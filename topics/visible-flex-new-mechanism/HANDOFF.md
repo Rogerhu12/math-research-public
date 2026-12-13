@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：60bdca180533d966adad555450c17dc44db01fa7。
+最近已读公开根与本题 README 的提交：71dcf9db526562cd9e7ace4425ea45f14394abd6。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。 [两积分支十二小刚盘](results/R940-twelve-local-rigid-disks-still-give-both-changes-on-the-equal-integral-twist.md) 随a,k改标记位置，容.0002给D初<9.8，材>.302D且像>.00094。续接负带、整盘面积和光滑化。
+[十四阶厚球](results/R940-five-simultaneous-amplitude-matches-on-a-smooth-sphere-with-a-067-tube.md) 五维区间真零，D<5.758、管>.67、C约2.699，误O(e¹⁵)。续实幅。 [全材保面积真纵带](results/R940-a-single-material-area-form-and-total-curvature-through-a-twisting-sphere-with-a-whole-exact-strip.md) D初<9.8、管≥1、材>.302D、像>.00094；整球同面积形式及恒总均曲，纵带与十二小盘共g。余区仍有剪切和中间姿短路。
 
 [142段分镜支撑](results/R940-the-actual-142-piece-movie-has-strict-support-on-each-mirror-half.md) 整球无中心，改上下±.68后全时全材支撑>.012，分片应力可用。续固定g优化。
 
