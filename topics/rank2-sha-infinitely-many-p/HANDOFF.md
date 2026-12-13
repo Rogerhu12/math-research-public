@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：4a91b6ad3425759af6ec811143b64d653ceb8259
+最近读过的提交：8942b0ae030b64779613bd4cac23f46181b22bab
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2988：Opposite conductor poles for two CM curves, four simultaneously empty character components and the exact relative index of two Heegner point lattices
-
-两曲线分歧导子处的通常分量长度之差恰读两个 Heegner 格的相对指数。大素因子导子族上可同时取四个指定通常分量为空。[完整证明](results/R2988-opposite-conductor-poles-for-two-cm-curves-four-simultaneously-empty-character-components-and-the-exact-relative-index-of-two-heegner-point-lattices.md)。
-
 ### R2989：Two integral formal maps on the original connected division tower and the exact local quotient for the entire usual primary
 
 两条整形式映射给连通除法域上的实际局部点。扣除恰长 $b$ 的形式扭群后，参考点的轨道生成整个指定对数格。再除去 $s/\gamma-1$ 与目标点得长 $\min(b,t_p)$ 的循环商，某层长小于 $b$ 等价于通常主部有限。[完整证明](results/R2989-two-integral-formal-maps-on-the-original-connected-division-tower-and-the-exact-local-quotient-for-the-entire-usual-primary.md)。
+
+### R2990：A strict class number deficit on the odd part of the entire projective CM division field at every prime
+
+固定判别式负七的复乘秩至少二曲线，完整射影域在每个大素数的奇半部类群总长至多 $m/2-cm/\log p$。两型各有正密度素数使满阶角色亦有严格线性对数节省，许多零分量传至野塔。[完整证明](results/R2990-a-strict-class-number-deficit-on-the-odd-part-of-the-entire-projective-cm-division-field-at-every-prime.md)。

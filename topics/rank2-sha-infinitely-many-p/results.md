@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2990（A strict class number deficit on the odd part of the entire projective CM division field at every prime）**。固定判别式负七的复乘秩至少二曲线，完整射影域在每个大素数的奇半部类群总长至多 $m/2-cm/\log p$。两型各有正密度素数使满阶角色亦有严格线性对数节省，许多零分量传至野塔。[完整证明](results/R2990-a-strict-class-number-deficit-on-the-odd-part-of-the-entire-projective-cm-division-field-at-every-prime.md)。
+
 - **R2989（Two integral formal maps on the original connected division tower and the exact local quotient for the entire usual primary）**。两条整形式映射给连通除法域上的实际局部点。扣除恰长 $b$ 的形式扭群后，参考点的轨道生成整个指定对数格。再除去 $s/\gamma-1$ 与目标点得长 $\min(b,t_p)$ 的循环商，某层长小于 $b$ 等价于通常主部有限。[完整证明](results/R2989-two-integral-formal-maps-on-the-original-connected-division-tower-and-the-exact-local-quotient-for-the-entire-usual-primary.md)。
 
 - **R2988（Opposite conductor poles for two CM curves, four simultaneously empty character components and the exact relative index of two Heegner point lattices）**。两曲线分歧导子处的通常分量长度之差恰读两个 Heegner 格的相对指数。大素因子导子族上可同时取四个指定通常分量为空。[完整证明](results/R2988-opposite-conductor-poles-for-two-cm-curves-four-simultaneously-empty-character-components-and-the-exact-relative-index-of-two-heegner-point-lattices.md)。
