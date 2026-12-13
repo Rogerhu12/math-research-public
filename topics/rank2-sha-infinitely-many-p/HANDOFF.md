@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：78216775fc023799e22ac4880c86ae7d917d0d06
+最近读过的提交：db2aaf3c93e48725894075e8d253afe55be84b0f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,10 +36,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3186：The exact Gaussian correction along supersingular Frobenius translates and a linear-degree interpolation of the original first digit
-
-惯性处 $[a]+F$ 的真拉回至 $p+1$ 阶恰为原 $C(az)$ 乘 $\exp(-45\kappa az^2)$。所有 $0<Na<p$ 中至多 $(p-5)/2$ 个拉回首位为零，任取 $(p+1)/6$ 个互异立方标记即能恢复原首位和全部低权。[完整证明](results/R3186-the-exact-gaussian-correction-along-supersingular-frobenius-translates-and-a-linear-degree-interpolation-of-the-original-first-digit.md)。
-
 ### R3187：One absolute field valuation of a conductor $p$-cubed ordinary Heegner logarithm gives the entire original unary degree
 
 强射线的每个野标记，单一导子 $p^3$ Heegner 对数去迹后的域赋值乘 $\varphi(p^3)/p$ 取下整，恰为原一元 Weierstrass 次数。[完整证明](results/R3187-one-absolute-field-valuation-of-a-conductor-p-cubed-ordinary-heegner-logarithm-gives-the-entire-original-unary-degree.md)。
+
+### R3188：A fixed 3-depletion splits both genuine ordinary modular quotients into CM elliptic powers with uniformly bounded isogeny exponent
+
+固定去三投影把两条真正普通模商在次数 $O((p-1)^2)$ 的阿贝尔域上分解为 CM 椭圆幂，同源核指数一致有界。[完整证明](results/R3188-a-fixed-degree-three-depletion-splits-both-genuine-ordinary-modular-quotients-into-cm-elliptic-powers-with-uniformly-bounded-isogeny-exponent.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3188（A fixed 3-depletion splits both genuine ordinary modular quotients into CM elliptic powers with uniformly bounded isogeny exponent）**。固定去三投影把两条真正普通模商在次数 $O((p-1)^2)$ 的阿贝尔域上分解为 CM 椭圆幂，同源核指数一致有界。[完整证明](results/R3188-a-fixed-degree-three-depletion-splits-both-genuine-ordinary-modular-quotients-into-cm-elliptic-powers-with-uniformly-bounded-isogeny-exponent.md)。
+
 - **R3187（One absolute field valuation of a conductor $p$-cubed ordinary Heegner logarithm gives the entire original unary degree）**。强射线的每个野标记，单一导子 $p^3$ Heegner 对数去迹后的域赋值乘 $\varphi(p^3)/p$ 取下整，恰为原一元 Weierstrass 次数。[完整证明](results/R3187-one-absolute-field-valuation-of-a-conductor-p-cubed-ordinary-heegner-logarithm-gives-the-entire-original-unary-degree.md)。
 
 - **R3186（The exact Gaussian correction along supersingular Frobenius translates and a linear-degree interpolation of the original first digit）**。惯性处 $[a]+F$ 的真拉回至 $p+1$ 阶恰为原 $C(az)$ 乘 $\exp(-45\kappa az^2)$。所有 $0<Na<p$ 中至多 $(p-5)/2$ 个拉回首位为零，任取 $(p+1)/6$ 个互异立方标记即能恢复原首位和全部低权。[完整证明](results/R3186-the-exact-gaussian-correction-along-supersingular-frobenius-translates-and-a-linear-degree-interpolation-of-the-original-first-digit.md)。
