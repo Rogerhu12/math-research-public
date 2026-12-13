@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：dfe86ce131b6cdf1b924e24c39bf89920e7b623b。
+最近已读公开根与本题 README 的提交：12d83eb931804e259fd54449dc8faae20f5dea73。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [17姿全域74与四量精确](results/R940-seventeen-whole-thick-positions-with-four-exact-integrals-and-both-displacements.md) 七层29261358叶过；面积三镜精确版84.001 ppm，管>.1000074D₀，末材>.3000204D₀、去标正。续五量和全时。
 
-[17姿导数限步](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 第八层26.98万变量、60万足共谱抽样40.4102–40.4620 ppm，焦.994510。与前160角方案比较需同网离结点。 同母120角全网二阶正则43.5465–43.5509 ppm、焦.996152。 [十七姿四十积分差](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 总均曲差异网抽样5.8251→.10964 ppm，谱65.16161，焦.995550。续高阶分区积分和实修。
+[八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [十七姿四十积分差](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 总均曲差异网抽样5.8251→.10964 ppm，谱65.16161，焦.995550。续高阶分区积分和实修。
 
 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。
 

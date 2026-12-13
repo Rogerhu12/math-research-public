@@ -12,7 +12,7 @@
 
 [此前的实腰与共同球面](notes/R940-earlier-moving-waist-choices-before-the-six-integral-and-nine-position-tests.md)。五个姿态已证116 ppm。整球标量式须以实位验算非径向帽，离散实盘须接整段时间。
 
-[上盖与斜缝记录](notes/2026-12-13-0726-open-budgets-and-position-changes.md)。正宽回接要同时检查内带谱和外带焦。 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。 [上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。 [首隙换六层靶](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 前十链抽样<71 ppm，后14个顶点越焦、第36链中点569.93 ppm。须双向约束或少改中面。
+[上盖与斜缝记录](notes/2026-12-13-0726-open-budgets-and-position-changes.md)。正宽回接要同时检查内带谱和外带焦。 [八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。 [上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。 [首隙换六层靶](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 前十链抽样<71 ppm，后14个顶点越焦、第36链中点569.93 ppm。须双向约束或少改中面。
 
 [从实腰到全时局域负带](notes/2026-12-13-0646-open-sphere-corrections-and-patches.md)。闭球已有全域全时161 ppm，第六层首个时间隙全过108 ppm。后继须把首隙同一中心与新中段统一，逐时降谱且保管。17姿的变中心、五姿的高频场和全时161 ppm是不同的物与靶，须在一个冻结靶上接通并继续精化。
 
