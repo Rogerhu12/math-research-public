@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[两扭帽间正宽整带及并联负带](results/R940-the-two-twisting-caps-are-joined-by-a-whole-strip-of-fixed-metric-with-independently-turning-stations-and-parallel-saddle-bands.md)。两帽含十二标与全长竖带同一真 $g$，独调任意多整平座。整球 $D_0<9.80310$，管 $≥1$，材 $>.3054D_0$，像 $>.004$，余一盘待补。 另可任多并联带在特定负弯内部独动，两帽同，增加任窄横隙。续余盘。
+
 [四负弯使纵轴平座真转且轴距不变](results/R940-four-saddle-pulses-turn-a-flat-seat-around-a-longitudinal-axis-without-changing-its-axial-position.md)。每格轴长 $ε$，实际转角 $ωε$，$|ω|≤.20$，$K=-64d^6/H$，全宽 $2c_0ε$，曲率 $<.80$，管 $≥1$。六个归一末端方程无余。 纵测地长度 $ε+O(ε^3)$ 不变，允许逐格独立转角。接回真扭盒并求余盘。
 
 [只保最初正则水平圈仍分居平行平面就全刚](results/R940-preserving-only-the-regular-horizontal-circles-as-parallel-planar-levels-forces-a-rigid-motion.md)。各圈高度可各变，角标自由，临界层不预设。平面转数锁每圈高度导数，平开块以 Hessian 行列式及粗边截断消去。 试扭盒须使一段平行圈在真实三维中脱离该材料分层。
