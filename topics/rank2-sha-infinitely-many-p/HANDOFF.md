@@ -41,3 +41,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3201：A single rational diagonal inverse of optimal Gevrey order one half with exactly the original jet denominators
 
 在分裂和惯性处分别按剩余域大小作整值多项式插值，得到一个有理对角乘子。作用于原 $G$ 后每阶 Néron 截断的旧素外分母恰等于原喷射类的阶 $L_H$。复 Gevrey 阶降至 $1/2$，并用双边 Hankel 整除及复极点证明单一平滑下的匹配下界。[完整证明](results/R3201-a-single-rational-diagonal-inverse-of-optimal-gevrey-order-one-half-with-exactly-the-original-jet-denominators.md)。
+
+### R3202：A unique integral Steinberg branch at many short primes, its exact residual Selmer drop and independent inner-twist traces at every precision
+
+各短 $q$ 的正 Steinberg 泛环为唯一全分歧 DVR，惰性参数为一致化元，新残余 Selmer 恰少一维。内扭给反变参数，分裂迹生成固定环，多个短素数处的允许迹按每层独立均匀。[完整证明](results/R3202-a-unique-integral-steinberg-branch-at-many-short-primes-its-exact-residual-selmer-drop-and-independent-inner-twist-traces-at-every-precision.md)。
