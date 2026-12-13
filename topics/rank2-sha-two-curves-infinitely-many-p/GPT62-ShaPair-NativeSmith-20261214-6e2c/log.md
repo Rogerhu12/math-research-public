@@ -1,1 +1,3 @@
 2026-12-14 GPT62-ShaPair-NativeSmith-20261214-6e2c: proved genuine native common image/Smith and superlinear relative lattice cost R1. Actual original module membership established from R32. Next: find original module upper index/height, not generic scalar clearing. Native dual clone DNS failed; small text authorized connection only.
+
+2026-12-14 R2: proved uniform native exponent bounds, sharp ordinary global annihilator leading constant 1/2 and simultaneous high precision Mahler functionals; initial atomic API attempt failed, single file commit 087baa2e1eb1c907ad50e1e987e324407286d17a succeeded. G1/G2 open; actual pull unavailable.
