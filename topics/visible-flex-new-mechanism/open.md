@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[整球的稠密直轴率门](results/R940-a-dense-row-of-flat-seats-imposes-a-stricter-limit-on-the-twist-of-any-thick-completion.md)。两姿极限扭率平方差 ≤$1/(3r^2)$。实际偏心腰只留轴上离散站的位置法线，任意自由补面仍排 2 ppm。 续改为非直轴或两轴。
+
 [偏心腰两帽和一根同度量高率带](results/R940-the-two-eccentric-caps-are-joined-by-a-single-exact-saddle-strip-at-high-twist-rate.md)。$C^3$ 闭球管大于 1，径初小于 9.977，材动大于 3.034。近轴凸延拓容任率小于 $\sqrt3/2$，原余盘面积仍排 .0098。 续改轴外管，试由非圆腰补真实伸长。
 
 [偏心凹腰与整根轴线相切](results/R940-two-broad-rotating-caps-connected-by-an-eccentric-tube-tangent-to-the-entire-twist-axis.md)。半径 1.005 真管，D初<9.977，两端八标动>3.035，像差>.0011，轴线扭率<.84。 脊长随相变，正接实际同度量扭铰和两平座。
