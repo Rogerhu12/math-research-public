@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：8b79fc5445ab1073cd869f0426f5fdc9d85d2e9e。
+最近已读公开根与本题 README 的提交：e2716302d5cd7a65f7c2de5db8d55d2ea5ed0ba4。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -54,6 +54,6 @@
 
 [锚定密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-certified-27438192-error-on-the-complete-marked-density-world)对同一固定共形靶有 .32474994010<E≤2743/8192=.3348388671875；直接形父真下界>.33484460257。435段全管≥.258575411，初径≤2.58575411，双签>.30869280987/.57707921473D₀、去标>.19078187773世界长度（>.07378191027D₀）。靶满足r²|K|<.999964711、全正曲率积分>17.79542737。
 
-[8号半密度环面](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#the-eighth-half-density-torus-satisfies-the-whole-surface-error-bound-3371024)对同一靶有 .32726264495<E≤337/1024=.3291015625，原形E>.33748661233。37个原余盒全部补闭。
+[斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[时空矩阵改形与精确围体积](results/R940-critical-chords-and-time-dependent-physical-scales-of-two-genuinely-rolling-quintic-tori.md#a-spatial-matrix-transfer-changes-the-enclosed-volume-of-a-certified-rolling-torus)逐段复验17条、承继418条。两真父第285结点及新物与直接父第9结点的绝对围体积精确不同；新物同靶独网.316943，双签>.30930785/.57783886D₀。[整数移位及矩阵弦两物](results/R940-a-continuum-of-distinct-rolling-torus-movies-in-one-certified-material-metric-window.md#a-second-pair-of-whole-domain-certified-movies-differs-throughout-the-complete-first-interval)同靶均165/512<E≤171/512，整个首边刚姿距离>.0000958(1−t)，0≤t<1。[等体积、等质心的第八环面族](results/R940-independent-changes-of-a-closed-torus-at-fixed-enclosed-volume-and-centroid-survive-all-rigid-motions-and-similarities.md)在同一时刻可经任意相似严格区分，435段原靶E<.329102，首末不动；任意有限N个独立谐矩时间荷可在任小误差余量内实现。1 ppm与机器精度未达。
+[D 全部硬片每对材点全时共弦长窗](results/R940-common-whole-motion-chord-intervals-on-all-the-prescribed-pieces-of-the-bending-arm-torus.md) 外腰对四臂155438盒，r=1.001，极限活跃平方余>10⁻¹²，可取充分小正磨宽；续切向及八盘。

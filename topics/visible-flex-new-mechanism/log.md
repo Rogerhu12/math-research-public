@@ -312,3 +312,25 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 01:39:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 [精确负腰已达正曲真极](results/R940-an-exact-positive-curvature-pole-and-more-than-15-27-units-of-return-area-on-the-same-moving-handle.md) 同一厚单孔环面负侧整极邻域，回片面积>15.27、球片∫K>4.016；938610访全过，双价.87、初D<8.655、材>.3D₀。仍余角口及长边。
 
 - 2026-12-13 01:47:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [两真极同置](results/R940-two-genuine-polar-disks-on-the-same-exactly-isometric-thick-punctured-torus.md) 同一厚单孔环面折轴回片面积>21.98、∫K₊>6.865；539136全距比较、9216初径比较过，双价.87、初D<8.655、材>.3D₀。尚须补长边及角隙。
+
+- 2026-12-13 01:59:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
+
+- 2026-12-13 02:10:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 数值证据 [非凸旋转母线双射击](notes/2026-12-13-two-angular-equations-on-a-new-nonconvex-meridian-and-the-mean-geometry-of-its-torus.md) 单一母线二角模一喷与四角模二喷，4096步根在独立双网残差2.68e−10，裸环面采样管径比.10048773。待证根、整管和非零振幅。
+
+- 2026-12-13 02:18:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [单个四次分隔曲线给双射击环面全管](results/R940-a-single-quartic-separates-all-normal-graphs-of-the-new-nonconvex-generating-curve-through-the-coupled-shooting-box.md) 仅内偏置一层的严格分隔即得整个双号法管，三参整盒D<11.852、reach≥1.187，667叶。 [同一厚环面二、四角谐波耦合严解](results/R940-a-validated-second-and-fourth-angular-return-on-one-thick-nonconvex-torus.md) 10⁻¹¹ 三维盒内唯一匹配，真 C² 物位移二阶度量无角依赖，外腰真一喷>15。 裸环D<11.852、reach≥1.187。续高阶、整管与非零幅。
+
+- 2026-12-13 02:19:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双射击环面材一阶、无标二阶与三阶相容](results/R940-first-and-second-order-marked-and-unmarked-motion-on-the-shot-torus-and-the-next-angular-mean-condition.md) 真全管小幅族材差>30ε、去标>15ε²，谱误O(ε³)；同相二喷增益的三阶均量不合，换实物。
+
+- 2026-12-13 02:27:06 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双腰真实幅度代价](results/R940-the-waist-amplitude-cost-on-the-shot-torus-and-a-required-length-for-a-radial-material-opening.md) 本二阶物因内外腰法弦必 ε<.001，δmat<.004D。换外腰轴长标必须周长≥1.2√5D。
+
+- 2026-12-13 02:29:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长外腰双环带与两整经线](results/R940-a-longer-outer-waist-and-two-whole-material-meridians-on-a-smooth-thick-torus-opening-past-three-tenths.md) 新光滑闭环全时 D₀≤9.966，管≥1.003，末材>.3039D₀、去标>.1132D₀。两开环带和两整经线同一初g逐点精确。两肩全域g、冻结精化仍欠。
+
+- 2026-12-13 02:37:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [四开圆柱同一精确度量与四盘补面](results/R940-four-open-common-metric-cylinders-on-a-smooth-thick-torus-leave-four-disk-fillings-and-a-transverse-length-price.md) 新闭环保大幅全管，两实经线加宽至 .06，与双腰全开带同一精确g，余四盘。初填任跨>5.26，末填真弧<3.50，须换填面。
+
+- 2026-12-13 02:39:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [双腰四经六个开圆柱同一真g](results/R940-two-waist-and-four-complete-meridian-cylinders-have-one-exact-metric-and-all-rolling-ball-tests-through-a-large-torus-opening.md) 换两端与全过程，原冲突横弧现全时固定>6.05，新增两全经带，六带全部双号法球与端幅。保初径的八盘补面仍欠。
+
+- 2026-12-13 02:48:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [六开圆柱任双墙高的固定边界距离](results/R940-the-two-material-distance-tests-on-the-six-torus-cylinders-rule-out-every-choice-of-the-two-wall-heights.md) 保两腰、矩形转角与原径任意八盘补面，外近标和内邻经端切向距离迫共同误差>.002。正改物理线型。
+
+- 2026-12-13 03:06:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 固定内壁、两整肩环与四根外凹斜顶动臂](results/R940-a-rigid-inner-wall-two-fixed-shoulders-and-four-full-bending-arms-with-common-distances-through-a-large-torus-opening.md) 联合实管1.001、初径<9.966、标>3.014；内区与任同轴两臂全时共距离，短弦余外腰对动臂，续补八盘。
+
+- 2026-12-13 03:19:51 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 全部硬片每对材点全时共弦长窗](results/R940-common-whole-motion-chord-intervals-on-all-the-prescribed-pieces-of-the-bending-arm-torus.md) 外腰对四臂155438盒，r=1.001，极限活跃平方余>10⁻¹²，可取充分小正磨宽；续切向及八盘。
