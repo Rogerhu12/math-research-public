@@ -23,3 +23,5 @@
 - [末两钟压力试验](notes/2026-12-13-terminal-log-determinant-tests.md) R2707 上增加 64、76 角槽后训练量仍超标，两独立网回放均变差。
 
 - [R3221](results/R3221-joining-the-last-quartic-beyond-the-native-knot.md) R2698 达标弧由 $t_9-2^{-51}$ 接至 $t_*+2^{-51}$，腰标半距严格降 $>.03931$，保二十四姿及 R3358 整程界。
+
+- [R3225](results/R3225-a-cubic-between-direct-and-autonomous-positions.md) 同一 R2698 运动另从 $.669087146256279$ 至 $t_{11}$ 整弧达标，腰标半距下降。两端接入 R3358，R3221 长弧保留。
