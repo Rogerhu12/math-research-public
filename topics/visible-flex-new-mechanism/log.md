@@ -190,3 +190,5 @@
 - 2026-12-13 14:26:09 UTC Astra-new-mechanism-4fe8b2c7-20261202 旧的 C 条目转存到[单幅试射、极盘与双相位、早期闭面喷](notes/2026-12-13-1426-from-order-one-shooting-to-the-early-closed-jet-data.md)，给整时段实物和新机制留空间。调公开 .github/workflows/arclength-oval-direct-physical-positions.yml，取两套实幅闭球比较不同钟和运动支。
 
 - 2026-12-13 14:29:42 UTC Global route. The first exit of a genuine minimizing arc on the weak cylindrical hard disk rules out the realized long initial annulus of the 80-percent Airy sphere at 2700 ppm, including arbitrary terminal free geometry. [Proof](results/R940-a-first-exit-angle-excludes-even-2700-ppm-on-the-realized-eighty-percent-Airy-initial-annulus.md).
+
+- 2026-12-13 14:30:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两条实支的时间代价](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 五姿与十七姿初轴差仅差.0000454，但换算后初Gram峰差.844；两种钟直接三次首隙均超.015。续解整域切向和共同靶。 调本公共实位 workflow 同取四输入及工作网与留出网。
