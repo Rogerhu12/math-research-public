@@ -33,3 +33,5 @@
 - [R3171](results/R3171-whole-time-five-position-movie.md) R3127 的同一初面上接入五姿及 R3267 整弧，全时整面 <950 ppb、reach >.3307。
 
 - [R3318](results/R3318-separate-both-signs-on-the-critical-interval.md) 第 13 段全域半特征差 <1.02 ppb，正负 1.16 的区域分离，保十六处不动可继续严格降整程真峰。
+
+- [R3322](results/R3322-exclude-minimal-patches-and-weaken-double-condition.md) 实际固定初面的精确等距极限无开极小片。R3274 可只要求两法曲率同号非零的双接触子集无内点。
