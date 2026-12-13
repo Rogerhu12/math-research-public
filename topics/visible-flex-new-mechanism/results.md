@@ -444,3 +444,5 @@
 - R940 已证明 [全相位正去标检验](results/R940-an-invisible-stress-moment-with-a-uniform-first-order-unmarked-displacement-test.md) 两正区挑二模静靶，旋移应力全零而非李导数；若有相位协变一变分，则任两时无标≥c|δ|Δt、材>.52|e|Δt。续解变分和递推。
 
 - R940 已证明 [同真球全阶与全模](results/R940-all-strip-orders-and-all-even-stress-harmonics-at-one-fixed-nonzero-amplitude.md) 一条光滑剖面，统一e₀，固定任0<|e|≤e₀，Airy解在条带内全阶且正区任子带每个正偶模应力均非零。续固定背景破对称至全阶。
+
+- R940 已证明 [固定背景全时全阶变形](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md) 固定小e，单一闭球族gδ的全时全域误差对δ平坦（任N为O(|δ|ᴺ)），任两时像≥c|δ|Δt、材>.52|e|Δt，管≥.53、D<4.4。待固定非零δ及大幅。

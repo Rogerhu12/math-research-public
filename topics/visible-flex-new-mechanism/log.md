@@ -352,3 +352,5 @@
 - 2026-12-13 11:18:31 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同真球全阶与全模](results/R940-all-strip-orders-and-all-even-stress-harmonics-at-one-fixed-nonzero-amplitude.md) 一条光滑剖面，统一e₀，固定任0<|e|≤e₀，Airy解在条带内全阶且正区任子带每个正偶模应力均非零。续固定背景破对称至全阶。
 
 - 2026-12-13 11:22 UTC 独立核过正区六项消元，[精确 Airy 闭球上静态材控的逐频协同与能量](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)。正曲率层的双分支应力经六个独立有理三角项分离，每个非零偶频均可独立配置有限组相容荷；无限频的实际最小能量由正定径向 Gram 矩阵给定。 另给有限接触闭球固定振幅时的解析余量判据和首级 Hermite 插值代价。
+
+- 2026-12-13 11:21:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [固定背景全时全阶变形](results/R940-one-all-orders-deformation-changing-the-images-around-a-fixed-exact-angular-motion.md) 固定小e，单一闭球族gδ的全时全域误差对δ平坦（任N为O(|δ|ᴺ)），任两时像≥c|δ|Δt、材>.52|e|Δt，管≥.53、D<4.4。待固定非零δ及大幅。
