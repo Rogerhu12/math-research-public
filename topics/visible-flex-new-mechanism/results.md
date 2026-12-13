@@ -311,3 +311,5 @@
 - R940 已证明 [全时段固定入口](results/R940-resetting-the-asymptotic-directions-for-independent-fixed-entrance-control-through-the-entire-movie.md) 任有限角先重置二型，原位置架不变，整圈入口固定后单一g实控各出口位置架整段[0,1]。全管双宏在，余回带。
 
 - R940 已证明 [全时固定入口空间喷](results/R940-all-finite-spatial-jets-at-selected-exits-for-every-time-with-one-prepared-entrance.md) 任有限角同时精配至m+2阶，半径r开片付谱O(r^{m+3})、C²代价O(r^{m+1})。仍欠整回带。
+
+- 已证明 [同g低曲尾桥](results/R940-one-common-negative-metric-joins-the-two-actual-walls-across-the-rounded-ellipse-with-over-1-15-of-travel.md) 动站真开领接原两墙，内竖外任小斜入，单带管>1，站3.69足距增>1.15。续整屋顶管和补盘。

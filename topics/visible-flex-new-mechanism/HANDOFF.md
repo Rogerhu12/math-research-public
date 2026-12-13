@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：e7ab9d9e04b881c9a4e93aa4119317db15047d59。
+最近已读公开根与本题 README 的提交：9c293379c3f89e178b597af74f7c2a416a1a35b9。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[低曲椭圆尾](results/R940-a-rounded-elliptical-U-with-no-active-straight-tail-and-actual-framed-geodesics-at-every-station.md) 动站两肩初K异号，管>1、初径<9.94、材>3.019像>1.29、三积分守。1050625格付d<3.44扭<1.23，真长双端全架测地带逐站有。续同g整联。
+[同g低曲尾桥](results/R940-one-common-negative-metric-joins-the-two-actual-walls-across-the-rounded-ellipse-with-over-1-15-of-travel.md) 动站真开领接原两墙，内竖外任小斜入，单带管>1，站3.69足距增>1.15。续整屋顶管和补盘。
