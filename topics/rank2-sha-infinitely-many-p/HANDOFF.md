@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3281：One prime in a fixed integral Hecke operator presents the whole cyclic winding test simultaneously at arbitrary depth
-
-一个固定整数 Hecke 多项式只代入一枚可变良素数 $t$，其幂在原格上精确代替任意重所有旧 Hecke 差的像之和。所有竞争分量上它都是单位，在各标记线上可独立指定任意有限精度。可取同一 $t$ 兼顾有限多个惰素互异的共同升层。[完整证明](results/R3281-one-prime-in-a-fixed-integral-hecke-operator-presents-the-whole-cyclic-winding-test-simultaneously-at-arbitrary-depth.md)。
-
 ### R3282：The exact denominator of every individual native sign projector in the good Hecke algebra, all higher Walsh divisibilities, and effective joint Galois independence
 
 $m=2h$ 个标记的符号立方上，每一真单支好 Hecke 投影及全导理想的精确分母都是 $p^{ha}$。证明高阶 Walsh 整除和联合 Galois 像的有效主同余深度。[完整证明](results/R3282-the-exact-denominator-of-every-individual-native-sign-projector-in-the-good-hecke-algebra-all-higher-walsh-divisibilities-and-effective-joint-galois-independence.md)。
@@ -49,3 +45,7 @@ $m=2h$ 个标记的符号立方上，每一真单支好 Hecke 投影及全导理
 ### R3283：The characteristic-zero strict class on the original curve and an inert finite-field criterion for finiteness of the entire usual primary
 
 严格特化给原曲线上的特征零类，可由惯性处有限域比较检验整个通常主部有限性。[完整证明](results/R3283-the-characteristic-zero-strict-class-on-the-original-curve-and-an-inert-finite-field-criterion-for-finiteness-of-the-entire-usual-primary.md)。
+
+### R3284：The opposite part of a true inert derivative is the unique ramified class of one fixed weight-four form at every study precision
+
+一个真正惰性导数的相反分量在各个研究精度下实现为同一个固定权四形式的唯一指定分歧类。[完整证明](results/R3284-the-opposite-part-of-a-true-inert-derivative-is-the-unique-ramified-class-of-one-fixed-weight-four-form-at-every-study-precision.md)。
