@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3057（Direct points on the fixed coefficient-225 curve generate the specified global Heegner orbit at every wild depth）**。固定四元数曲线到原 $E_{225}$ 的直接 Heegner 点按原驯角投影并普通稳定化后，与指定归一全局点系相差同一个岩泽单位。全部野层的整轨道完全相同，故原曲线上的直接点本身给出每层指数平方及通常主部的全局判据。[完整证明](results/R3057-direct-points-on-the-fixed-coefficient-225-curve-generate-the-specified-global-heegner-orbit-at-every-wild-depth.md)。
+
 - **R3056（The full character module of the elliptic units whose common translation derivative recovers the original one-sided period）**。两条固定椭圆函数的对数导给原单侧行。角平移差生成一群真实整体单位，有理模由六次旋转及全范数两项给出精确表示。[完整证明](results/R3056-the-full-character-module-of-the-elliptic-units-whose-common-translation-derivative-recovers-the-original-one-sided-period.md)。
 
 - **R3055（One completely horizontal marked CM curve and one rational Dirichlet twist realize the whole undepleted Artin table）**。在单条完全水平标记 CM 曲线上，以同一个有理 Dirichlet 扭与一个 Gauss 因子实现未去项的整个原 Artin 第一边表，保留每个核标签和旧标。[完整证明](results/R3055-one-completely-horizontal-marked-cm-curve-and-one-rational-dirichlet-twist-realize-the-whole-undepleted-artin-table.md)。
