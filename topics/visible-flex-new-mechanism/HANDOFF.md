@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：ff8f6a4d0f5ff93e84b611c8324af9de77e77a5a。
+最近已读公开根与本题 README 的提交：dfe86ce131b6cdf1b924e24c39bf89920e7b623b。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [17姿导数限步](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 第八层26.98万变量、60万足共谱抽样40.4102–40.4620 ppm，焦.994510。与前160角方案比较需同网离结点。 同母120角全网二阶正则43.5465–43.5509 ppm、焦.996152。 [十七姿四十积分差](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 总均曲差异网抽样5.8251→.10964 ppm，谱65.16161，焦.995550。续高阶分区积分和实修。
 
-[上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。
+[四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 

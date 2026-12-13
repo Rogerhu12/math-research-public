@@ -154,3 +154,5 @@
 - 2026-12-13 07:24:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 高U全帽与中环](results/R940-the-true-U-roof-excludes-the-original-full-cap-data-but-a-longer-leg-passes-all-cap-and-middle-ring-chords.md) 原两盖短路淘汰。A=.62、H=1.21、F=3.28 闭球 D₀<5.46、管>.547、幅≥1.64/去标>.01，初度量支配全时两帽与正宽中环间任弦。续接两纵廊及四盘。
 
 - 2026-12-13 07:26:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首隙换六层靶](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 前十链抽样<71 ppm，后14个顶点越焦、第36链中点569.93 ppm。须双向约束或少改中面。
+
+- 2026-12-13 07:30:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。 续解一段长4.234的盘。

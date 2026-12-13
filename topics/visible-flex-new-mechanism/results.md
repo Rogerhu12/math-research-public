@@ -251,3 +251,5 @@
 - R940 已证明 [上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。
 
 - 已证明 [D 高U全帽与中环](results/R940-the-true-U-roof-excludes-the-original-full-cap-data-but-a-longer-leg-passes-all-cap-and-middle-ring-chords.md) 原两盖短路淘汰。A=.62、H=1.21、F=3.28 闭球 D₀<5.46、管>.547、幅≥1.64/去标>.01，初度量支配全时两帽与正宽中环间任弦。续接两纵廊及四盘。
+
+- R940 已证明 [四个独立单弧度短节](results/R940-four-independent-copies-of-one-translating-radian-sleeve-with-only-local-normal-tests.md) 整球初径<9.79、管>1、材>3.058、像>1.21，三整横环双帽双壁精确。任四钟只需一节上盘和三项平面管检验。
