@@ -420,3 +420,7 @@
 - R940 已证明 [64段全时全材154 ppm](results/R940-the-entire-sixty-four-piece-path-at-154-ppm-by-a-degree-nine-time-test.md) 同一g及七网，九次时间控制共1059657436叶，D₀<2.986448，管≥.298655，1−.032887/72时材>.30000102474D₀、无标>.0000369372585D₀。续改轨迹并作固定输入精化。
 
 [带任意阶振幅误差的连续厚球](results/R940-a-continuous-thick-sphere-motion-through-arbitrarily-many-exact-poses-with-any-prescribed-amplitude-order.md)给出任意有限精确姿，另将[64段等面积实物](results/R940-exact-area-on-all-sixty-four-short-sphere-cubics-at-less-than-17065-ppm.md#the-154-ppm-certificate-on-the-same-positions)的全时谱上界收至163.649 ppm、半径提高至>.29865405986。
+
+- R940 已证明 [任意有限多真闭等距球](results/R940-arbitrarily-many-pairwise-noncongruent-exact-embeddings-of-a-single-thick-sphere-metric.md) 任n可造一个g有n个两两不全等C²闭球嵌入，直径<2.80、管≥.34，偶n对姿材>.90e、像正。e须小且依n，非连续族。续消n依赖和增幅。
+
+[只改径向喷，时间可合流](results/R940-radial-metric-jets-alone-kill-the-stresses-including-coalescent-time-derivatives.md) 固定自由角喷，单靠轴对称g的高阶径向项即能消任有限姿和任有限阶时间喷应力。用径向控制的一列高幂导出整芽的合流插值。续整球多时高阶。
