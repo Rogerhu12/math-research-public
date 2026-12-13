@@ -37,3 +37,5 @@
 - [R3234](results/R3234-thirteen-positions-through-the-sixth-global-drop.md) B 的七档整程同时保留十三姿，十一姿及其邻域达标。末档同步加密后仍有 1.20<M<1.496067 ppb，全时 reach>.3307。
 
 - [R3238](results/R3238-thick-terminal-refinement-with-twenty-one-prescribed-maps.md) R2698 的二十一姿加密另在整个 [.972,1] 保两端、真峰从 >3.471223 降至 <.409 ppb，已证中档内部厚度。
+
+- [R3199](results/R3199-larger-certified-rational-drop-on-the-late-B-interval.md) B 初面 [5/8,2/3] 有理本体真峰从 >.55265660 降至 <.54547573 ppb，实降 >.00718087 ppb。

@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: df44562a641b2c864c1c28d7d9ebbbdfec0d671d
+Latest README comparison: 4db289dd34392b3a21276734722bcaaeafe76e20
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -87,3 +87,5 @@ Latest README comparison: df44562a641b2c864c1c28d7d9ebbbdfec0d671d
 [R3238](results/R3238-thick-terminal-refinement-with-twenty-one-prescribed-maps.md) R2698 的二十一姿加密另在整个 [.972,1] 保两端、真峰从 >3.471223 降至 <.409 ppb，已证中档内部厚度。
 
 [十八段延拓](notes/2026-12-13-eighteen-free-steps.md) 两张持出网的全时控制价均低于 .009627 ppb，未证整面与左接缝。
+
+[R3199](results/R3199-larger-certified-rational-drop-on-the-late-B-interval.md) B 初面 [5/8,2/3] 有理本体真峰从 >.55265660 降至 <.54547573 ppb，实降 >.00718087 ppb。
