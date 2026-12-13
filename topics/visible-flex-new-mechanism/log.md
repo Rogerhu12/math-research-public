@@ -470,3 +470,5 @@
 - 2026-12-13 13:07:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[大端姿投影](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原端改等纬最小二乘仍.07635、焦1.36。续从等纬真射击初形推大。
 
 - 2026-12-13 13:10:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 两个小振幅变像定理并列留在交接，分步证明与未闭合的数值门转入[笔记](notes/2026-12-13-1310-the-moving-sphere-and-the-two-nonlinear-inverse-proofs.md)。续改变整个纬圈族与不同时间的中间实位。
+
+- 2026-12-13 13:12:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。

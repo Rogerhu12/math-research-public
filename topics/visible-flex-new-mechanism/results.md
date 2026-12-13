@@ -355,3 +355,5 @@
 - R940 已证明 [非平腰精确变像闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md) 固定小e,d≠0全时同g，D<7.95，管≥.88，异时像≥c|d|Δt，离腰四标材>1.16|e| sin(πΔt/2)。仍欠.3D及达标脚本。
 
 - R940 已证明 [十七姿内标2](results/R940-pointwise-certificates-on-the-seventeen-position-physical-fields-at-seven-and-eight-levels.md) 新7、8场任靶至少50.6496、41.8716 ppm，标2在v=.0153的管上限.296820、.297014。续变动场。
+
+- R940 已证明 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。
