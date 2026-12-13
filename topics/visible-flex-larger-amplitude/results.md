@@ -47,3 +47,5 @@
 - [R3177](results/R3177-joint-refinements-to-solver-accuracy-on-the-core.md) R2698 的 R3165 整条闭弧已同步加密至达标，核心存在唯一阈值且之前严格降峰；整程峰也连降两次，保二十一姿。
 
 - [R3181](results/R3181-a-twenty-second-accurate-position.md) R2698 又加第 22 个达标姿态和 2⁻⁵¹ 邻域，保全时厚度和 20.18 ppb，未连续接通至 .697。
+
+- [R3275](results/R3275-six-global-decreases-at-a-smaller-final-price.md) B 的原版与十三姿版整程均有 1.20<M<1.348765 ppb，原版第六降 >1.754729 ppb。
