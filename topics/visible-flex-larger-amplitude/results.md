@@ -43,3 +43,5 @@
 - [R3382](results/R3382-straighten-null-directions-before-averaging.md) 负曲区平衡势改用渐近线坐标局部平均，三种分室下降判据均无需负曲区半阶模。
 
 - [曲率零线的数值检查](notes/2026-12-13-screen-the-intrinsic-ratio.md) R3374 的内蕴充分条件在两初面均有比值超过 1 的数值迹象，R3378 不需要它。
+
+- [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
