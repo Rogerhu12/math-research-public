@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：7c896c2ecd8488abf98c8e2be3defbe1f6a88699。
+最近已读公开根与本题 README 的提交：a6b7b6624a3c53d215be8a62b51d3b0a3136f722。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [十七姿近最优靶](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 第十一层全姿自由，采样33.033→27.376 ppm，9与2下价27.3728。续移动真弧。
 
-[十七姿冻结中球](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同g峰63.603→58.740→55.562→53.331 ppm，最差从9转2。续细化极方向和实位置。 [任意分叉下降](results/R940-smoothing-the-material-test-allows-arbitrary-branching-of-spatial-peak-lines.md) 双峰邻域上峰对齐，极限图对称微分≥l且迹离2l，镜上两号各一且异线，则严余量正底不可能。免C¹极限与线数限制。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[十七姿冻结中球](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同g峰63.603→58.740→55.562→53.331 ppm，最差从9转2。续细化极方向和实位置。 [去掉全部镜线例外](results/R940-tangential-squares-through-a-mirror-remove-the-wall-exception-in-the-sphere-tests.md) 反向双矩、任意分叉判据均免镜面测试，法向格点配对给切平方。续排压双饱和。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 
