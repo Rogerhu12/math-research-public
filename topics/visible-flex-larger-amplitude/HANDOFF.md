@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 7f01fb78b21dfa7e833ed2d0ba2ac453ae86b731
+Latest README comparison: 6f7ccde12c80f41e3610ddbb08e06adcd3e101a6
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -59,3 +59,5 @@ Latest README comparison: 7f01fb78b21dfa7e833ed2d0ba2ac453ae86b731
 [R3206](results/R3206-all-thirteen-native-b-positions.md) B 的十三个 R2718 原位姿已在两序列同时接入，十个达标，六档真峰不变，联合三档全厚。
 
 [R3210](results/R3210-straight-entry-into-an-asymptotic-arc.md) R3202 第二种障碍必须沿同一条轨道从重根直达双接触后才弯曲，第一弯点平均曲率和活动测地曲率俱零。
+
+[R3179](results/R3179-eleven-interval-geometry-and-the-old-peak.md) B 十一段同时加密，整程及任意时间混合全厚。原峰段第 13 段严格下降 >1.6074 ppb 至 <1.496067 ppb，余十段待验。
