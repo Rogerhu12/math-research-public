@@ -416,3 +416,5 @@
 - R940 已证明 [停滞必有直测地桥](results/R940-a-saturated-straight-geodesic-must-join-the-two-types-of-contact.md) 星形C²球同靶应力迫一条真空间直段既为靶测地又连两种接触，长≥2e/L。续实物检验。
 
 - R940 已证明 [限制真实度量一导](results/R940-the-saturated-chord-alternative-with-only-bounded-first-derivatives-of-the-material-tensors.md) 星形最优列保严几何余量且∇A有界，正极限迫C¹,¹极姿有连接两饱和的直测地段。续定量。
+
+- 已证明 [平唇间真动直特征](results/R940-a-moving-straight-characteristic-between-two-fixed-mirrors-at-a-flat-material-lip.md) p≥3退化负带一侧整平直唇及静领，镜间任移站。续装长弯实壳。
