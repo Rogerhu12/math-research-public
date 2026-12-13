@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3094（A unit genus period on the fixed 389 Brandt set and finitely many mixed central zeros over the ramified quadratic field）**。固定 $389\mathrm a1$ 的整 Brandt 属周期为研究 $p$ 单位。伴随扭在分歧二次域两轴无零，混合有限字符仅有限例外，最大仅 $p$ 分歧 pro-$p$ 塔中任意有限层的通常 Selmer 全零。[完整证明](results/R3094-a-unit-genus-period-on-the-fixed-389-brandt-set-and-finitely-many-mixed-central-zeros-over-the-ramified-quadratic-field.md)。
+
 - **R3093（The two quadratic halves of the actual graph have identical division fields at the study places and a global intersection of exact degree）**。密度 $1/64$ 族的两个平方类半和给两条循环除点塔，在 $\pi$ 同域全分歧，$\bar\pi$ 全裂。单侧下降上跳点为 $1,3,\ldots,2b-1$，全局交次数恰 $p^{\min(b,k_p)}$；无限塔相同恰当原通常主部无限。[完整证明](results/R3093-the-two-quadratic-halves-of-the-actual-graph-have-identical-division-fields-at-the-study-places-and-a-global-intersection-of-exact-degree.md)。
 
 - **R3092（Unit mu and an effective finite level for the genuine opposite ordinary ray at fixed connected inverse weight）**。固定连通逆权的反侧普通真射线，在所有平凡于 $\mu_6$ 的驯分量上 $\mu=0$，平凡支有 $n\le(1/6+o(1))p$ 使 $\lambda<p^{n-1}$。[完整证明](results/R3092-unit-mu-and-an-effective-finite-level-for-the-genuine-opposite-ordinary-ray-at-fixed-connected-inverse-weight.md)。
