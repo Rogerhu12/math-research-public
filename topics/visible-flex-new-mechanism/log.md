@@ -348,3 +348,5 @@
 - 2026-12-13 22:53:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零一阶管价](results/R940-releasing-an-entire-normal-tube-at-zero-first-order-metric-price.md) 极限像无双触球，临界处C³且双饱和零长，则整管可抬2σ而谱和位置仅费任意εσ。无谱线、标记正则或焦集大小要求。
 
 - 2026-12-13 22:55:12 UTC Astra-new-mechanism-4fe8b2c7-20261202 [自由正管起点](results/R940-fixed-middle-and-all-observations-at-arbitrary-accuracy-with-a-free-positive-tube.md) 真中球固定g、定双观测和统一严余，任意精度可由嵌入多项式电影实现，管仅逐件正。用于转变处的管价，不能代替达标管。
+
+- 2026-12-13 22:56:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [正管变价](results/R940-a-positive-floor-forces-a-singular-or-multiply-supported-image-at-a-positive-radius.md) 正误差底迫某正半径变价列有坏极限像，余三类为真双触、临界失C³、双率大集。已免端量严余、谱方向、加密时模。
