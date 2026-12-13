@@ -152,3 +152,5 @@
 - 2026-12-13 07:24:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [上盖转向预算](results/R940-charging-the-conormal-turn-along-a-material-diagonal-through-the-U-roof.md) 测地线法向同转价，1 ppm 仍强制原初盖 A=.62 两组 τ>.450、.475。取较窄壁并重做初上盖。 续推进整体上盖。
 
 - 2026-12-13 07:24:36 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 高U全帽与中环](results/R940-the-true-U-roof-excludes-the-original-full-cap-data-but-a-longer-leg-passes-all-cap-and-middle-ring-chords.md) 原两盖短路淘汰。A=.62、H=1.21、F=3.28 闭球 D₀<5.46、管>.547、幅≥1.64/去标>.01，初度量支配全时两帽与正宽中环间任弦。续接两纵廊及四盘。
+
+- 2026-12-13 07:26:52 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[首隙换六层靶](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 前十链抽样<71 ppm，后14个顶点越焦、第36链中点569.93 ppm。须双向约束或少改中面。

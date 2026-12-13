@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：96a7d9a767d9e42ed699819c2e29e0deadf9ddea。
+最近已读公开根与本题 README 的提交：4d2e6345f2a1fe637049b93d8b0965fe9d6ec456。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [整弧全时真接合](results/R940-exact-full-time-attachment-on-arbitrarily-many-open-arcs-of-one-negative-annulus.md) 任意多个分离开片全时独立给，原负环同g、两侧真接合；两转轴消元给六维满秩，允许两边响应，仍欠外回带。 [固定全入口任阶接片](results/R940-time-jets-of-every-finite-order-on-open-exit-patches-with-the-full-entrance-fixed.md) 任有限时刻正宽片的物位和任意有限阶时间导数可同一g精确指定，局部误差 O(|Δt|^(d+1))，常数待控。
 
-[首43段全过108 ppm](results/R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) 只改第32、41实位，64整胞全换，初径<2.98768管.2988、初腰差>.89648556。续同靶中段和像量。
+[首43段全过108 ppm](results/R940-the-complete-43-link-gap-at-108-ppm-after-two-physical-vertex-changes.md) 只改第32、41实位，64整胞全换，初径<2.98768管.2988、初腰差>.89648556。续同靶中段和像量。 [首隙换六层靶](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 前十链抽样<71 ppm，后14个顶点越焦、第36链中点569.93 ppm。须双向约束或少改中面。
 
 ## B global　固定材料度量与闭补
 
