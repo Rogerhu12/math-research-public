@@ -39,3 +39,5 @@
 - [R3130](results/R3130-curvature-tests-on-every-final-subsegment.md) 沿 R3114 饱和直线段，每个终段都有带符号的高斯曲率积分约束，整段有严格定量缺口。
 
 - [R3134](results/R3134-eight-changed-b-positions-on-the-full-refinement.md) B 初面保留 R2874 五次全程严格下降，同时改动 R3107 两障碍姿态及另六姿。末档全程 reach>.3307，误差 <16.2 ppb。
+
+- [R3138](results/R3138-single-filter-norming-for-the-physical-grams.md) R3203 原网重新采集一组中心二差修正值即可使径角延拓系数 <1.013，含盘图分母。旧的原值峰不能直接套用。
