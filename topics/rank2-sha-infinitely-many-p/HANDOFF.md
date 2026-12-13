@@ -1,10 +1,12 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：435542ee6c2c45c2c27113a8837693d2ecdd9411
+最近读过的提交：5c2a4bb3139e8932815bbce342bf4cb3ea145b8f
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
 ## 当前直接入口
+
+R3229 由[原九十次截面的单项导数](notes/2026-12-13-a-single-real-quadratic-unit-detects-both-usual-primary-sets-by-all-the-ramification-of-one-cyclic-extension.md)构造实二次单位及次数 $m=\prod_{p<j}p^{2v_p(j!)+1}$ 的循环扩张（仅取保留素数）。其全部相对分歧都在 $m$ 上，分解群等于惯性群，阶为 $p^{(1+v_p(j!)-t_p)_+}$。无穷多个通常主部有限等价于这些扩张的分歧素数个数无界。R3225 的普通根式判别式超额须次指数衰减。R3182 有限整范数见证的次数代价可达下界。R3635–39 有原反侧纯极插值的精确 Smith 因子和旧单位行，R3440 实际相位有本原外素，仍须连接未平移的原角一导。
 
 R3221 [有理二项式](notes/2026-12-13-one-irreducible-family-of-rational-binomials-reads-the-native-contacts-simultaneously-at-all-ordinary-primes.md)在同一权读出每个 $p-1\mid k$ 的大分裂素数处的原接触。须无穷多处使 $Z_k$ 不是局部 $p^{4v_p(k)+3}$ 次幂，允许 $k$ 变化。R3213–17 整权原尺度根均在半径四十五外，固定代数曲线只中有限个整权标记点。R3209 任意整矩修正不能把逆改成整函数。
 
@@ -36,10 +38,6 @@ R2391–2449 正则周期最低赋值见问题页。R2461 原维数有正下对�
 R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R2625–41 两型三生成域一条点轨道实现全部通常核。$n=p^m,s_p=2k+2\le p+1$，单槽轨道余群自由秩 $\sum j^2$，其不变群长 $\min(m,t_p/2)$，须界增长。R2680 须余维二。R2684–2752 回避族须有 $M(q)^2\ne1$。R2691–2955 须自身一导非零。R2813–3499 须控一导。R2841–3284 须扭群指定分量非零。R3014 另给混合导子。R2714–26 须破相消，R2746–2809 须造同域低点，R2814–3074 须界类群。389a1 上 R2678–2710、2721–69 同标量，Kato 首导由除子给出。须每 $4\mid M$ 有 $q\equiv-1\bmod M$ 原张量非零。R2631–55、2661–89 原 Robert 格、$E_9$ 三次表、度九十交叉和同标度。模 $p^a$ 角阶 $p^{a+1}$ 的平方理想读一导全精度，须某层无二阶增广平方根。R2696、2645–57 同表恢复整轴全谱。R2665 首野层上实范数核秩 $2\lambda_p$ 于 $\mathbf Z/p^h$，其旋转不变群须某层满长项仅二。
 
 ## 新增数学结论
-
-### R3184：A Mahler measure removes the ordinary inverse's accumulating local poles and gives an exact complex natural boundary
-
-稀疏 Mahler 矩保留原普通竖直四阶判据，并使端点附近各素数的无极半径损失可求和。相应有理系数特化以复单位圆为自然边界。[完整证明](results/R3184-a-mahler-measure-removes-the-ordinary-inverses-accumulating-local-poles-and-gives-an-exact-complex-natural-boundary.md)。
 
 ### R3185：Independent point evaluations over the bounded parameter field and survival of the central order under arbitrary polynomial combinations
 
