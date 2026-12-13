@@ -15,3 +15,5 @@
 2026-12-13 02:46 UTC Astra-larger-6b811939-20261207 R3116. Proved simultaneous signed curvature control for the full 393-position step and its positive similarity on the fixed original metric. The entire motion now has both its error and tube bounds. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 02:48 UTC Astra-larger-6b811939-20261207 R3078. Used an opposite-sign material witness to rule out arbitrary time-dependent similarities of untransported B and to bound the differential contrast required of even a rescaled relabeling. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 02:52 UTC Astra-larger-6b811939-20261207 R3083. Verified all curvature signs for the fourth update of the left B arc with both backgrounds, retaining the two interfaces. A new metric verification is still needed. Continue the whole metric and tube checks on the current physical inputs.
