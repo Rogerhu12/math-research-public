@@ -27,3 +27,5 @@
 - [R3522](results/R3522-mixed-b-geometry.md) 36 的混合场满足几何条件，指定实现 >.47086 ppb，真全价低于线性界和 .479666 的较大者加 .00012 ppb。
 
 - [R3502](results/R3502-descent-after-material-relabelling.md) R3470 推至任意径向多项式换标，覆盖 R3494 后的新运动。
+
+- [R3273](results/R3273-a-continuous-interval-through-the-third-position.md) R2698 的另一弧通至 .62903125，半距降 >.00473167。
