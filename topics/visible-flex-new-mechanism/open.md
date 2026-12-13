@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[整半球真配任意前 N 频及指数尾闭合](results/R940-the-full-half-sphere-exactly-matches-any-first-N-waist-modes-and-closes-with-an-exponential-tail.md)。未截 PDE，|e|≤c N^−1.1，实腰前 N 频全闭。整球修在固定赤领，谱≤C|e|exp(−N)，管≥.34，材≥.90|e|。同阶系数相容。 目前像恒、容幅随 N 缩。续控特征相位以求固定输入。
+
 [一整半球非线性精确解](results/R940-a-whole-nonlinear-isometric-half-sphere-and-the-single-waist-equation-with-sharp-linear-order.md)。真实闭北半球直到赤道，任小解析输入，收缩<.46，固定 g 真非环境二模。闭反射只差一列 Q 腰值，零输入导数除共振外精确 −1/10 阶。 续非零输入实解式(6)，及定幅收敛。
 
 [整正盘和直锥真接](results/R940-a-nonlinear-solution-from-the-flat-cone-through-the-parabolic-ramp-and-the-entire-ellipsoidal-pole.md)。沿核传角，非线性解贯穿直锥、全抛物坡直到椭球极。任偶模加权和≤.0014，收缩<.48，口部混项与角项比增一阶。 续式(12)负带传回及两列谱与角配准。
