@@ -10,7 +10,7 @@
 
 ## A root　大幅静母和实际整条运动
 
-续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 保持原142段全时与三成物理余量，同时重拟整段时间多项式，避免只校准结点。[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [零均曲支撑凸包](results/R940-the-support-hull-at-zero-mean-curvature-in-the-absence-of-two-sign-interior.md) 无双饱和开片时两号共同支撑两法曲皆零、无限多点，其凸包包住全应力。续实物上查。 [分镜线与实物优化的记录](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+续调深极盘或非平腰整球的两轴射影和高度差，核查冻结后的整球误差与同一实物的全时法管。 [弯曲渐近弧必带直纹条](results/R940-a-curved-asymptotic-arc-with-an-orthogonally-ruled-strip-at-a-stalled-peak.md) 无双饱和开片时最远支撑点任近有H=0渐近弧，向其主法方向出一整饱和直纹条并有Jacobi曲率价。续用实物。 保持原142段全时与三成物理余量，同时重拟整段时间多项式，避免只校准结点。[十七姿再拟](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 620256点32.53751 ppm，峰转站2与11在.1782649，材比采样.30019。续换实基和钟。 [零均曲支撑凸包](results/R940-the-support-hull-at-zero-mean-curvature-in-the-absence-of-two-sign-interior.md) 无双饱和开片时两号共同支撑两法曲皆零、无限多点，其凸包包住全应力。续实物上查。 [分镜线与实物优化的记录](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 ## B global：有向大幅变腰与两帽的全局延拓
 

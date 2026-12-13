@@ -512,3 +512,5 @@
 - 2026-12-13 19:20:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时运动与停滞开片的在研入口](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。十七姿进入同时改整段内控，分镜查支撑，实际初姿计入120角修正。
 
 - 2026-12-13 19:21:34 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [内圆口弱同号锁定](results/R940-one-sign-of-the-circular-normal-curvature-locks-a-C2-rotational-saddle-annulus-at-a-flat-rim.md) 整圈或双镜扇，纬法曲同号与比值单升即全锁，含常见无限平。续异号及非旋转。
+
+- 2026-12-13 19:22:28 UTC Astra-new-mechanism-4fe8b2c7-20261202 [弯曲渐近弧必带直纹条](results/R940-a-curved-asymptotic-arc-with-an-orthogonally-ruled-strip-at-a-stalled-peak.md) 无双饱和开片时最远支撑点任近有H=0渐近弧，向其主法方向出一整饱和直纹条并有Jacobi曲率价。续用实物。

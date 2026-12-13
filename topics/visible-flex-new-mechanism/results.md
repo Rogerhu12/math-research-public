@@ -301,3 +301,5 @@
 - R940 已证明 [原首姿真支撑](results/R940-three-stations-of-the-long-movie-have-no-star-center.md#the-actual-linked-initial-position-and-a-necessary-separation-of-the-mirror-centers) 加首点120角修正后−.169152278，整半球各有余b的中心须相距>.33830455+2b。续全时分验。
 
 - 已证明 [内圆口弱同号锁定](results/R940-one-sign-of-the-circular-normal-curvature-locks-a-C2-rotational-saddle-annulus-at-a-flat-rim.md) 整圈或双镜扇，纬法曲同号与比值单升即全锁，含常见无限平。续异号及非旋转。
+
+- R940 已证明 [弯曲渐近弧必带直纹条](results/R940-a-curved-asymptotic-arc-with-an-orthogonally-ruled-strip-at-a-stalled-peak.md) 无双饱和开片时最远支撑点任近有H=0渐近弧，向其主法方向出一整饱和直纹条并有Jacobi曲率价。续用实物。
