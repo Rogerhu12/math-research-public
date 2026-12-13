@@ -396,3 +396,5 @@
 - R940 已证明 [任阶实物坐标](results/R940-explicit-inhomogeneous-position-equations-through-every-fixed-order-on-the-closed-resonant-sphere.md) 每个共振频一条闭合积分，非共振和均值直解，极端至多对数即平滑。续三段变密和二阶实幅。
 
 - 已证明 [凹高新球](results/R940-a-concave-end-taper-and-65-units-of-one-hyperbolic-metric-on-the-two-turn-sphere.md) 凹高芯板保轴管，双弯球初径<9.964、管>1、材>3.022、像>1.517。共负度量面积>65.1，双端整帽及三积分保留。余四盘。
+
+- R940 已证明 [十三层离格](results/R940-two-of-the-five-thirteenth-level-positions-require-more-than-one-ppm-at-a-new-interior-point.md) 五姿9与0在v=.1575035、q=7942迫一切共靶峰>1.05766658 ppm。续每小格选峰实改。
