@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3cf56af408b93962baba84bc8560d5d9aca9b640
+Latest README comparison: 970a3a699c91f8e1e70570276da9000d9b61faf5
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -75,3 +75,5 @@ Latest README comparison: 3cf56af408b93962baba84bc8560d5d9aca9b640
 [R3070](results/R3070-two-interior-pressure-positions.md) R3018 同一五钟初面左内峰第五档整球严格降至 (1/132,.01) ppb，右峰 R3034 同时过线。
 
 [R3085](results/R3085-extended-arc-in-the-whole-thick-motion.md) W13 的整段 R2641 连同两端接合纳入 R3054 全程十钟厚运动，扩展段 <.01 ppb，整程 <37.62 ppb。
+
+[R3100](results/R3100-finite-time-and-material-program.md) R3092 严格可行情形等价于加密后各闭段独立的有限线性规划严格可行，待实算。

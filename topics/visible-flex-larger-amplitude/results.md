@@ -23,3 +23,5 @@
 - [R3070](results/R3070-two-interior-pressure-positions.md) R3018 同一五钟初面左内峰第五档整球严格降至 (1/132,.01) ppb，右峰 R3034 同时过线。
 
 - [R3085](results/R3085-extended-arc-in-the-whole-thick-motion.md) W13 的整段 R2641 连同两端接合纳入 R3054 全程十钟厚运动，扩展段 <.01 ppb，整程 <37.62 ppb。
+
+- [R3100](results/R3100-finite-time-and-material-program.md) R3092 严格可行情形等价于加密后各闭段独立的有限线性规划严格可行，待实算。
