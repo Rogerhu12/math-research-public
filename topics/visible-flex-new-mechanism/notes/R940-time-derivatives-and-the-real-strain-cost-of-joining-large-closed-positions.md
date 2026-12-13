@@ -119,3 +119,24 @@ SHA-256 for the individual new fields
 - step-14.npz d649541cc5eb90e53f3df9918e6e9d09926b1f9a126f31305a1cd1118d83a86c
 - step-4.npz 50e5a1906c4710715977c98c3abdce5cc6f7ffe4682e5a63cf9457d9e4b0c486
 - step-11.npz d1a517e5598f6a61d1cf8cdea4459a7302964dbf5edbd724f18cd7744b815737
+
+## Quintic coordinate corrections to the fine shooting input
+
+**Numerical evidence.** Use [the whole-sphere quintic solver](https://github.com/Rogerhu12/math-research-public/blob/73e3b72c84a5cd3ee8c56e039fbb2a8f89dbff22/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/73e3b72c84a5cd3ee8c56e039fbb2a8f89dbff22/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49123827441, archive 16680541455 SHA-256 b4c551ee291af53e01c22583ec09472fd76c83d7b66d36d35c941f27b25a3ce7. The same two Node scripts now generate the fine starting sphere. Use 49 meridian and 44 quadrant intervals, degree five in each variable. At the waist and both angular axes extend coefficients by the required signed reflections. Clamp the meridian end at the pole and set the last three coefficients to zero. Thus the radial remainder vanishes through its second derivative, while third and higher derivatives at that end are free. The four polar parameters are as above. A function of polar radius vanishing cubically with bounded scaled angular derivatives through order two extends with zero Cartesian two-jet, so the added fields retain the regularity at the poles.
+
+At 147 by 133 sites use the same two measured functions and scaled derivatives as for the corrected 38-interval test. Here the results from selected blocks are
+
+| field | marked ratio | focal radius / diameter | support | minimum squared meridian speed | rms ppm | peak ppm |
+|---|---|---|---|---|---|---|
+|0|0.153975|0.100347|0.345736|0.972351|1.46088|38.4982|
+|1|0.155465|0.100340|0.344214|0.811093|1.46660|36.8109|
+|2|0.155299|0.100291|0.342108|0.708264|0.935365|22.6037|
+|3|0.154454|0.100310|0.341629|0.669023|0.462838|8.18343|
+|4|0.158774|0.100311|0.338499|0.702371|3.61015|51.5624|
+|6|0.155443|0.100302|0.333481|0.520542|0.803247|13.2540|
+|7|0.160479|0.100095|0.330031|0.484193|5.78262|60.0741|
+|8|0.165051|0.100170|0.326494|0.351486|20.7526|155.102|
+|9|0.161391|0.0998794|0.320458|0.131507|7.04103|76.3812|
+|10|0.156116|0.100313|0.315750|0.00607667|1.38937|13.0629|
+
+The best peak comes from position-3.npz SHA-256 ce14876e5acd7a40012cc1af643e900dae5a164f9d9d3f80cf6c9c80db637da1. At the larger amplitude of position-8.npz, SHA-256 0e4b508b5bc693eb0761c466c1f329c6f47d3b164827efcdeb854ef20c934f5c, the sampled focal radius is again adequate but the metric peak is over 150 ppm. At the terminal position-10.npz SHA-256 c80920dce160c421a259059e2096f3905821625c700c3f9d3c2aa9d158d60171 the squared meridian speed drops below .0061. The last decrease in the cost uses severe compression of the meridian coordinate. The largest deviation in fields 3, 6 and 10 occurs at the waist near the first axis. These results motivate the denser angular knots there, a floor on meridian speed and evaluation with new sites. Neither a continuous check nor a genuine change of unmarked image has been made here.

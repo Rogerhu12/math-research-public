@@ -224,3 +224,5 @@
 - 2026-12-13 14:54:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [实析环的直段判据](results/R940-a-straight-segment-in-the-geodesic-development-of-an-analytic-oval.md) 平椭圆型正曲率实析腰的常负K环，任处有直段必初足f′=0且2f″=f(f²+μ²)。双特征初标积解析演化无需一致解析半径，可同时排极小曲率纵边。续中央柱及余盘。
 
 - 2026-12-13 14:56 UTC, global route. On a single prepared large thick closed sphere all true boundary clock modes through N and the modulus have physical right inverses with a fixed-disk exponential price and a full-collar polynomial price. The two unchanged collars for the polynomial construction have width of order N⁻². [Disk](results/R940-one-large-thick-sphere-controls-both-harmonic-rims-through-degree-N-at-single-exponential-physical-cost.md), [collars](results/R940-measuring-two-complete-free-collars-prices-both-harmonic-rims-at-polynomial-cost-on-a-large-closed-sphere.md).
+
+- 2026-12-13 14:56:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五次坐标形修](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 整母.15445D处采样8.184 ppm、曲率半径.10031D，腰第一轴敏感。续独立格。
