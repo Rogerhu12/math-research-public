@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 147cbc63e88d44e673905080c99de8f994bf279b
+Latest README comparison: dd7246ee557a82a4178c6bb7295432778f70abb0
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -65,3 +65,5 @@ Latest README comparison: 147cbc63e88d44e673905080c99de8f994bf279b
 [末段三内点联解](notes/2026-12-13-tail-joint-repair.md) 允许初面变化后五姿和十六姿低频重拟合两网的峰仍超过 .029 ppb，出现在末端。
 
 [R3164](results/R3164-exact-convex-tests-on-the-moving-chord.md) 原 393 钟全强度位置每对材料点可用两个小型半正定块精确验整条移动弦，含等号情形。
+
+[R3166](results/R3166-tighter-whole-time-prices-on-two-fixed-inputs.md) B 原有理运动和八姿版整程均 <12.19 ppb，R2698 十四姿版整程 <21.80 ppb，后者最后一步真峰下降 >10.03 ppb。

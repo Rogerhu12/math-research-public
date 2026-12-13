@@ -19,3 +19,5 @@
 - [R3157](results/R3157-two-extensions-of-the-same-physical-quartic.md) R2698 中央达标闭弧扩至 [.6968020049151551,.7033229950848449]，新增两侧各 <.007885 ppb，接回保十四姿及 R3162 整程界。
 
 - [R3164](results/R3164-exact-convex-tests-on-the-moving-chord.md) 原 393 钟全强度位置每对材料点可用两个小型半正定块精确验整条移动弦，含等号情形。
+
+- [R3166](results/R3166-tighter-whole-time-prices-on-two-fixed-inputs.md) B 原有理运动和八姿版整程均 <12.19 ppb，R2698 十四姿版整程 <21.80 ppb，后者最后一步真峰下降 >10.03 ppb。
