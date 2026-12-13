@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[变宽 U 板同时保面积形式、逐点 K 和全部非零 K 区度量](results/R940-a-travelling-U-with-a-wider-turn-preserves-area-curvature-and-the-metric-near-every-nonflat-point.md)。D初<9.947，管>1，材>3.105，像>2.164。整圈宽 1 壁亦同 g，余平区仍有短路。 腿周长<8.48，弯周长>10.60。续扩弯的柔性肩，需动非零 K 区和壁。
+
 [直轴率差的七倍界](results/R940-a-sharp-weighted-Hessian-inequality-lowers-the-dense-axis-twist-threshold-to-one-over-root-seven.md)。加权 Hessian 最佳常数 14，迫 $7\max ω^2−6\min ω^2≤r^{-2}$。 续低率肩接合。
 
 [整球的稠密直轴率门](results/R940-a-dense-row-of-flat-seats-imposes-a-stricter-limit-on-the-twist-of-any-thick-completion.md)。两姿极限扭率平方差 ≤$1/(3r^2)$。实际偏心腰只留轴上离散站的位置法线，任意自由补面仍排 2 ppm。 续改为非直轴或两轴。
