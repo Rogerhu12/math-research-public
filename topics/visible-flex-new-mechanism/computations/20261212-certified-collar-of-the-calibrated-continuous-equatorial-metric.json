@@ -1,47 +1,5 @@
 {
-  "precision": 168,
-  "angular_order": 15,
-  "quadrant": 120,
-  "joint_time_sections": {
-    "true_cartesian_area_loads": {
-      "direct_green_worlds": {
-        "grid": 144,
-        "alpha": 0.035
-      },
-      "world_order": 4,
-      "derivative_budget": 0.0001,
-      "green_directions": 12,
-      "clocks": [
-        0,
-        6,
-        12,
-        18,
-        24,
-        30,
-        36
-      ],
-      "meshes": [
-        [
-          30,
-          22,
-          3
-        ],
-        [
-          44,
-          34,
-          4
-        ]
-      ],
-      "green_cutoffs": [
-        [
-          160,
-          0.041666666666666664
-        ],
-        [
-          288,
-          0.025
-        ]
-      ]
-    }
-  }
+  "precision": 184,
+  "fixed_seventeen_area": true,
+  "description": "Integrate the seventeen frozen physical nodes of the 161 ppm movie with its own three correction levels."
 }
