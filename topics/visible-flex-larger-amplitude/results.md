@@ -39,3 +39,5 @@
 - [R3172](results/R3172-polynomial-gradient-semidefinite-prices.md) 393 钟真实移动弦容许变梯度，用 $n+1$ 个标量层的矩阵检验，成对高度误差至多 $25/n^2$ 纳单位。
 
 - [R3176](results/R3176-two-sided-time-approximation.md) 给出 393 钟有限切向字典的整球整时上下界，时间差为显式 $O(1/N)$，不依赖极小标签间距。
+
+- [R3182](results/R3182-eleven-fixed-b-positions-on-three-joint-levels.md) B 上十一姿原位保留，九个整球达标，三档联合加密在整程和两窗各降两次且全厚；另一时间序列六档真实峰值不变。
