@@ -47,3 +47,5 @@
 - [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 由固定初面曲率消去极限直母线。归一化应变预紧、支撑和结式条件下，充分小峰值可统一按比例下降，迭代不变性待证。
 
 - [R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
+
+- [R3169](results/R3169-eighteen-accurate-maps-on-the-full-joint-refinement.md) R2698 上新增三处半宽 $2^{-34}$ 的达标邻域。十八姿在整程 <21.80 ppb 版与三档联合加密版中都保留，后者四个域各降两次。

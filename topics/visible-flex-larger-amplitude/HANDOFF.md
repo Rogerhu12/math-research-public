@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 451b2b19ddbc87a13965d24331164fbe6d23e616
+Latest README comparison: eaf9c7fb25154888c145fda1980896c57f42ee30
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
-终端重连后重新部分克隆并恢复提交。R2151 的原球用 R2245、R2292、R2163 和 393 钟 R2300。物理初面必须在每个精化序列中固定。B 初面 R2506 的全程时间精化 R2874 已到 16.2 ppb，联立两高区 R2838、全时曲率 R2978。R2698 另一初面已过十三钟并有 R2970 四次短桥；全段误差核查 run 49000813154。R2958 新初面 w,M 已达三钟，R2974。仍需同一度量上整球全时降到 .01 ppb 并保持厚度和位移，见缺口清单。
+正在压低全材料全时间的真实峰值，目标 .01 ppb。各序列保持自己的同一初面、度量、材料标号和时域。R2151 原球五帧网格 R2163，R3116 的 393 钟整程 <2.01889939 ppb。B 初面五次严格降峰至 <12.19 ppb，R3182 的九个达标时刻和两窗三档加密已同步，继续接入 11 段改进。R2698 另一初面保十五姿和 R3165 达标弧，整程 <21.80 ppb，核查 R3143 动态位移与新接缝。R3002 四姿、R3018 及 R3127 五姿的度量互异，不混计。详见缺口清单。
 
 [R3166](results/R3166-tighter-whole-time-prices-on-two-fixed-inputs.md) B 原有理运动和八姿版整程均 <12.19 ppb，R2698 十四姿版整程 <21.80 ppb，后者最后一步真峰下降 >10.03 ppb。
 
@@ -37,3 +37,5 @@ Latest README comparison: 451b2b19ddbc87a13965d24331164fbe6d23e616
 [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 由固定初面曲率消去极限直母线。归一化应变预紧、支撑和结式条件下，充分小峰值可统一按比例下降，迭代不变性待证。
 
 [R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
+
+[R3169](results/R3169-eighteen-accurate-maps-on-the-full-joint-refinement.md) R2698 上新增三处半宽 $2^{-34}$ 的达标邻域。十八姿在整程 <21.80 ppb 版与三档联合加密版中都保留，后者四个域各降两次。
