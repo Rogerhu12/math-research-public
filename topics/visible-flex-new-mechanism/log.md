@@ -438,3 +438,5 @@
 - 2026-12-13 18:03:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [共靶行列式公式](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 任紧姿集两两半正定外每两对仅一标量，免搜方向和拟心。真四向活跃时显式唯一靶。续实面。
 
 - 2026-12-13 18:03:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[升腰四支](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 最高腰.054013，扁球全扫.110304，焦过者至.0828542且仍106 ppm。续改轮廓。
+
+- 2026-12-13 18:35:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [共靶形导数和唯一靶](results/R940-a-common-metric-by-pairwise-determinants-and-one-scalar-test-per-two-pairs.md) 四姿定价沿用在先R940，补含并列的整族形导数、真四向唯一靶及全格检验。续算新物形。 发现早先同一行列式判据，已归回原证，移去重复部分。
