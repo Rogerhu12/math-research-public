@@ -194,3 +194,5 @@
 - 2026-12-13 14:30:23 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两条实支的时间代价](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 五姿与十七姿初轴差仅差.0000454，但换算后初Gram峰差.844；两种钟直接三次首隙均超.015。续解整域切向和共同靶。 调本公共实位 workflow 同取四输入及工作网与留出网。
 
 - 2026-12-13 14:33:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两实支定极切向](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 单位轴差速度，136阶十七姿中央选取速度场全采样应变率峰.000711，五姿中央.01925。续自由极与弦中点。 更新实位 workflow 检验每个样条区间。
+
+- 2026-12-13 14:36:48 UTC Global route. A physically closed two-step sphere keeps all longitudinal line elements, both true macroscopic motions and the entire normal tube; the angular loss is independently bounded for arbitrary free-annulus registrations. [Proof](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md).
