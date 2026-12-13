@@ -260,3 +260,5 @@
 - R940 已证明 [三极实柄原负岸加宽的公共平片](results/R940-a-fixed-flat-region-of-area-over-008735-on-the-thick-moving-three-pole-handle.md)对原螺带纬504–514给出固定平度量新材料面积>.08735、Fermi高度趋近.158。143个真时间区间证全柄两号滚球半径.87，初径<8.6578。其余整张补盘的材料和法管仍须与该柄统一。
 
 - R940 已证明 [四节定谷新初盖](results/R940-a-longitudinal-valley-on-the-core-of-four-equal-sleeves-and-a-two-sided-rolling-rule-for-its-thickening.md) 单侧曲率判据保底片管2.015，沿弧增>.37，厚球D₀<9.89管>1、材>3.002、像>1.39。底片同g，壳双壁整环双帽同g，面积形体积总均曲同守；余式(2)。
+
+- 已证明 [高U四边全硬标](results/R940-all-four-hard-sides-of-one-raised-U-quarter-pass-the-full-initial-distance-test-through-every-phase.md) A=.62、H=1.21、F=3.28，整帽中带及双壁±.01初闭距支配任相弦至任小相对损，理想无损。续上盖共g。
