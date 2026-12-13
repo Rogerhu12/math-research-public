@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3193（Exact Cartier expansion of the genuine fourth inverse and the common degree-p residual field of all its possible leading terms）**。原四次逆的校正系数抽取有精确收敛的 Cartier 展开，首指数 $d_p-4$，无穷多个特征值实际出现。两次 Euler 导数后的所有可能首项模 $p$ 生成同一个次数 $p$ 的函数域，满足 $V(1-V)^{p-1}=-a_pX$ 的是其原生成元。[完整证明](results/R3193-exact-cartier-expansion-of-the-genuine-fourth-inverse-and-the-common-degree-p-residual-field-of-all-its-possible-leading-terms.md)。
+
 - **R3192（Both ordinary Heegner rows admit prime-to-$p$ isogenies over one fixed old field with polynomial normalized degree）**。两条实际普通 Heegner 模商在同一固定旧射线域上有素于 $p$ 的双向同源，归一化次数均为 $O(p^{14})$。[完整证明](results/R3192-both-ordinary-heegner-rows-admit-prime-to-p-isogenies-over-one-fixed-old-field-with-polynomial-normalized-degree.md)。
 
 - **R3191（One projective number from two fixed algebraic weight-one forms has the exact original primary degree as its ramification order）**。两固定古典权一形式在同一代数同源上给一个射影数。导子 $p^3$ 时其赋值乘 $p^2$ 精确为 $m+\lceil m/(p-1)\rceil$，$m$ 为原一元次数。[完整证明](results/R3191-one-projective-number-from-two-fixed-algebraic-weight-one-forms-has-the-exact-original-primary-degree-as-its-ramification-order.md)。
