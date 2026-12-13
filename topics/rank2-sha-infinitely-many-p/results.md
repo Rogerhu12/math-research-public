@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3226（The exact usual and unrestricted capitulation on every native layer in each point direction, with a single elementary extension killing the entire native socle）**。沿每条所选真点方向，整个 Weil–Châtelet 群的主化核与通常主化核长分别为 $m-d_i$ 与 $\min(b_i,m)-d_i$。固定的驯基变换在无穷原生塔上主化全部 $\Sha[p]$。[完整证明](results/R3226-the-exact-usual-and-unrestricted-capitulation-on-every-native-layer-in-each-point-direction-with-a-single-elementary-extension-killing-the-entire-native-socle.md)。
+
 - **R3225（The wild inertia and absolute discriminant of small radicals of the native ordinary moments）**。取阶乘权的真有理矩根式，根高至多 $m^{-1/2+o(1)}$，仿射群全满。绝对域判别式在次数各素因子的超额精确给出相对野惯性阶。归一超额为 $O(j^{-3})$，其 $j$ 次方根极限恰为 $d_p<4$ 各处 $p^{-d_p/(p-1)}$ 的上确界。[完整证明](results/R3225-the-wild-inertia-and-absolute-discriminant-of-small-radicals-of-the-native-ordinary-moments.md)。
 
 - **R3224（Six actual supersingular returns on the fixed quaternionic curve give a nonzero original angular digit at every depth）**。在指定惰辅助素数列和固定标记下，原四元数曲线的超奇异中心有恰六条给定次数的循环返回，算出它们对每层标架的真角作用。[完整证明](results/R3224-six-actual-supersingular-returns-on-the-fixed-quaternionic-curve-give-a-nonzero-original-angular-digit-at-every-depth.md)。
