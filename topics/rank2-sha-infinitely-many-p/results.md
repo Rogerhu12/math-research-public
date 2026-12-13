@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2999（One rational norm of a one-sided ray period at each conductor and the exact denominator at every regular order prime）**。依每个辅助 $q$ 一次构造两个单侧射线数，有理范数分母在所有正则阶素数的赋值同时精确给出原 Artin 首矩的截断缺口。[完整证明](results/R2999-one-rational-norm-of-a-one-sided-ray-period-at-each-conductor-and-the-exact-denominator-at-every-regular-order-prime.md)。
+
 - **R2998（Complementary one-prime class fields in the actual scalar-weight-one packet and a full regular translation quotient at every wild depth）**。标量权一混合角普通类群维数 $d$ 与两单侧射线生成元满足 $\{r,s\}=\{d,d+1\}$、$r=2\lceil d/2\rceil$。$d=0$ 等价于 $p\nmid u_j$，此时两方向所有同余高权的中心 Bloch–Kato 群分别为零和一条可除线。[完整证明](results/R2998-complementary-one-prime-class-fields-in-the-actual-scalar-weight-one-packet-and-a-full-regular-translation-quotient-at-every-wild-depth.md)。
 
 - **R2997（The exact transferred Kummer symbol on every base element and a single unramified division-by-difference field）**。原局部扩张中所有底域单位均为范数，互反作用精确等于 $v_p(a)(p-1)(\gamma^{p^{b-1}}-1)U_A'(0)/\pi^b$ 作用于连通生成元。差分方程全部解生成同一非分歧域，次数 $p^{(b-t_p)_+}$。[完整证明](results/R2997-the-exact-transferred-kummer-symbol-on-every-base-element-and-a-single-unramified-division-by-difference-field.md)。
