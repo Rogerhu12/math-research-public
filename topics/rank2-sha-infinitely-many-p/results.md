@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3189（The exact inner Newton polygon and local fields of the zeros of a single fixed fourth inverse on the original curve）**。取固定倍乘二的四次差分逆的平凡驯投影。原中心阶 $d<4$ 等价于第一扭半径内有无穷零；此时每个充分晚的圈 $v=1/e+(4-d)/(e^2p^r)$ 上恰有 $e^2p^r$ 个单零，给出各圈的一或两个 Galois 轨道及精确分歧和剩余次数。无本原根限制。[完整证明](results/R3189-the-exact-inner-newton-polygon-and-local-fields-of-the-zeros-of-a-single-fixed-fourth-inverse-on-the-original-curve.md)。
+
 - **R3188（A fixed 3-depletion splits both genuine ordinary modular quotients into CM elliptic powers with uniformly bounded isogeny exponent）**。固定去三投影把两条真正普通模商在次数 $O((p-1)^2)$ 的阿贝尔域上分解为 CM 椭圆幂，同源核指数一致有界。[完整证明](results/R3188-a-fixed-degree-three-depletion-splits-both-genuine-ordinary-modular-quotients-into-cm-elliptic-powers-with-uniformly-bounded-isogeny-exponent.md)。
 
 - **R3187（One absolute field valuation of a conductor $p$-cubed ordinary Heegner logarithm gives the entire original unary degree）**。强射线的每个野标记，单一导子 $p^3$ Heegner 对数去迹后的域赋值乘 $\varphi(p^3)/p$ 取下整，恰为原一元 Weierstrass 次数。[完整证明](results/R3187-one-absolute-field-valuation-of-a-conductor-p-cubed-ordinary-heegner-logarithm-gives-the-entire-original-unary-degree.md)。
