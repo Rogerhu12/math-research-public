@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：bfb6ffd7ab9d901d0c35cba84c7512f94de2a390。
+最近已读公开根与本题 README 的提交：2dc408acfb0a19a488e37408f5f1f53a60724431。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -12,7 +12,7 @@
 
 [五姿真中面十层联动](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#releasing-the-middle-embedding-at-the-tenth-adaptive-correction) 131万脚1.29500–1.29616 ppm，管焦.99661，两时下估取9及36。续近腰与时隙。
 
-[首大隙43条真弦](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#forty-three-actual-chords-connecting-the-fourth-initial-embedding-to-the-third-second-label) 在同中面靶新升39个内姿，首隙四分的弦原达1781 ppm，现抽样最大100.616、焦.997654，须过全域。
+[17姿六层动靶](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#seventeen-real-positions-with-a-sixth-field-and-a-free-comparison-form) 真实中面和八代表同动，抽样46.5345–46.6790 ppm、焦.999597。须补角结和时隙。
 
 [真偏管含原弧](results/R940-a-variable-axis-return-through-an-entire-old-arc-with-all-mixed-rolling-tests.md) ±.005整圈同法含旧弧，旧全脚双价≥1.74，93叶。整圈/原弧分别宽.0098/.0063共靶<.96 ppm，交点双固标>27000 ppm，须移切或改形。
 
