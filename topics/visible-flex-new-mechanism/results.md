@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [三成对径见证迫二、四谐波](results/R940-the-second-and-fourth-speed-harmonics-required-for-a-thirty-percent-waist.md)。凸平腰按短轴外法起算，正交两径达标须 $C_2>.894,C_4>.418$，当前第四项 $-.049803$ 须变号。
 - [全角移只算每纬两种直径](results/R940-the-whole-shift-amplitude-between-two-diameters-on-each-material-parallel.md)。每纬 (水平半径,高) 的合格点对给真实时相的材距下界，反转材料角的三维曲线直径给整时上界。
 - [镜球角移材距的最优刚配](results/R940-sharp-rigid-registration-of-the-mirror-sphere-and-a-circle-test-at-any-shift.md)。平腰四分之一转全局对齐精确，鞍腰合标在同号高处可取全弦，任角在阈内只须验一个圆周角。
 - [四分之一转并上下反射的奇腰共振](results/R940-a-waist-resonance-with-alternating-heights-and-two-arithmetic-gaps-on-a-thick-Airy-sphere.md)。已证 D<7.95、reach≥.90，腰实解析偶，唯一 j=2 虚变对两轴腰高反号。γ=π/√8，光滑化的两相位和全高模 Green 估计均保。
