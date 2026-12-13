@@ -396,3 +396,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 05:16:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 共面积元及整圈加宽](results/R940-a-complete-wider-circumferential-crossing-on-the-closed-torus-with-fixed-material-area.md) 高.238整腰同g，连片共g>94.91，双K变率、正交换弯及管径标保。58644676宽域胞、2134886面积高格。余八盘剪切。
 
 - 2026-12-13 05:20:54 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双向Goursat真交角](results/R940-an-exact-two-way-crossing-for-perpendicular-goursat-and-translation-bends.md) 两边正交换弯，第四角正K。闭方块边.32全时精确g、双号.14。续真周期。
+
+- 2026-12-13 05:21:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [D 真实腰臂弦另迫误>.0015](results/R940-a-projected-length-deficit-across-the-transverse-corner-of-the-wide-belt-torus.md) 同面积元、.238宽整腰及共g>94.91保，盘内重标无效，续换圆角。
