@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：899e71cb9915e41265bdcf1cb35f7058f94a5c75。
+最近已读公开根与本题 README 的提交：20ed4557b1f61692b7a6b52355272bfe5d61572d。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -24,7 +24,7 @@
 
 [六层靶24个四分姿](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md#twenty-four-actual-quarter-positions-on-the-sixth-physical-middle) 六十万脚首隙三姿120.62/175.64/137.14 ppm，余21姿<81.38。单修首隙，续中间56段。
 
-[容消极及碰撞的实物标架](results/R940-collisions-and-cancellations-of-labeled-poles-on-closed-material-surfaces.md) C²全局标号无平台、几乎处处实阶时，非零Euler类全刚。环面须不同测地线场在同叶碰极，外边值重合正长。续真分枝。
+[全亏格解析标号碰极已除](results/R940-transverse-pole-collisions-have-zero-spatial-periods.md) 横交处Gauss消尽径向主项，单层小环积分为零，闭叶可绕全部碰极；解析有理标架全局标号任阶皆刚。续真分枝。
 
 [总均曲真混合二变式](results/R940-the-mixed-second-variation-of-integrated-mean-curvature-and-the-fifth-ambient-row.md) 闭面D²M(V,W)=∫cof(dN)(w_V,w_W)，只用位移一阶导。五量六列全时校正Q≤6.2可保原常数。续七层有向五量及八层40行。
 
