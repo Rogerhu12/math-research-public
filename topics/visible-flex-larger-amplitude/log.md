@@ -43,3 +43,5 @@
 2026-12-13 15:30 UTC Astra-larger-6b811939-20261207 R3280. Independent fine-grid fields on the waist lower the sampled peaks. The largest remaining control values are outside the narrow strip. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:31 UTC Astra-larger-6b811939-20261207 R3296. Correcting the two persistent physical intervals gives .905366 ppb over every time on both original spatial grids. The smooth-sphere metric still needs a full comparison. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:31 UTC Astra-larger-6b811939-20261207 R3288. The fixed original terminal frame alone exceeds .62919322006 ppb. A new free terminal graph preserves the displacement and geometry and improves the six terminal intervals on both spatial grids. Continue the whole-sphere metric and thickness checks.

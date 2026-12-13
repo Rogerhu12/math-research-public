@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: a7e24f85a9187540a70e0c5785f580e146a9ba73
+Latest README comparison: 48d288a842d6ced3419097e74ab7c861e78ea89e
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3423 段外 .3949<E<.495002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3362 新外运动 <2.217 ppb 待厚度及接合。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3423 段外 .3949<E<.495002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3362 新外运动 <2.217 ppb 待厚度及接合。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3296、R3288 新图双网整时 <.905366，旧末态 >.62919322006。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
 
@@ -45,3 +45,5 @@ Latest README comparison: a7e24f85a9187540a70e0c5785f580e146a9ba73
 [R3280](results/R3280-a-second-spatial-scale-at-the-waist.md) 原球腰部另加一层细网，保前一轮几何，整程双网直接取样 <.947105 ppb，最紧处仍在细化带外。
 
 [R3296](results/R3296-two-plateau-tangents-in-the-marked-motion.md) 原球第 174、178 段两端共用各自修正，392 段全时在两张空间网上均 <.905366 ppb，连续空间待证。
+
+[R3288](results/R3288-freeing-the-terminal-knot-of-the-393-graph.md) 原球 393 钟旧末帧有 >.62919322006 ppb 的真下界。已允许改变末帧并保持厚度和位移，末六段双网降至 <.696877 ppb。

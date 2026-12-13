@@ -25,3 +25,5 @@
 - [R3280](results/R3280-a-second-spatial-scale-at-the-waist.md) 原球腰部另加一层细网，保前一轮几何，整程双网直接取样 <.947105 ppb，最紧处仍在细化带外。
 
 - [R3296](results/R3296-two-plateau-tangents-in-the-marked-motion.md) 原球第 174、178 段两端共用各自修正，392 段全时在两张空间网上均 <.905366 ppb，连续空间待证。
+
+- [R3288](results/R3288-freeing-the-terminal-knot-of-the-393-graph.md) 原球 393 钟旧末帧有 >.62919322006 ppb 的真下界。已允许改变末帧并保持厚度和位移，末六段双网降至 <.696877 ppb。
