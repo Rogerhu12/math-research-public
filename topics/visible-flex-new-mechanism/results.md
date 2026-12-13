@@ -404,3 +404,5 @@
 - R940 已证明 [光程有限阶必解退化](results/R940-optical-stationarity-cannot-persist-to-every-order-on-a-planar-negative-waist.md) 平腰光程修正若全阶不见腰线，局部脉冲迫所有带权曲率半径偶矩不变，矛盾。续转真整球。
 
 - 已证明 [外高全程](results/R940-the-entire-raised-middle-to-outer-rim-test-across-the-tapered-shoulder.md) 凹高球中切到外高.70，四盘任初程及全相端法角预算足，含越斜尾往返和旧通量站。续查余配对。
+
+- R940 已证明 [真静母去退化](results/R940-moving-an-optically-stationary-planar-sphere-to-a-true-static-background-with-an-invertible-exterior-border.md) 平腰的有限阶腰响应经径向逼近在真实球上非零，以一枚极盖列或少一规范替代子午修正。续统一观测阶数。
