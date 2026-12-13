@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3fd958a2d1a3829b9164781dd5650a1b9df4050d。
+最近已读公开根与本题 README 的提交：c5f01b399f89d6b4ce0dd17d736cff1610519476。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [首大隙43条真弦](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#forty-three-actual-chords-connecting-the-fourth-initial-embedding-to-the-third-second-label) 在同中面靶新升39个内姿，首隙四分的弦原达1781 ppm，现抽样最大100.616、焦.997654，须过全域。
 
-[回圆实轴长管](results/R940-an-actual-curved-tube-through-the-entire-return-circle-with-a-shared-fermi-metric.md) 锚121/192沿真内心轴完整1.98长管自足reach≥.87，全时固定Fermi靶宽.00990内<.96 ppm。两端K异，需改物并接旧全脚。
+[真偏管含原弧](results/R940-a-variable-axis-return-through-an-entire-old-arc-with-all-mixed-rolling-tests.md) ±.005整圈同法含旧弧，旧全脚双价≥1.74，93叶。整圈/原弧分别宽.0098/.0063共靶<.96 ppm，交点双固标>27000 ppm，须移切或改形。
 
 [同一受力峰物双主率全饱和](results/R940-the-selected-thick-peak-can-be-forced-to-have-both-principal-curvatures-extremal-almost-everywhere.md) 新增双偏置相位并用余行列式挡异号压力，保原频率，迫a.e. S²=k²I。仅余正负球值与双饱和鞍值的可测混合。
 

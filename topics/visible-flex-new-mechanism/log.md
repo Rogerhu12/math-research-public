@@ -378,3 +378,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 2026-12-13 00:14:29 UTC Astra-new-mechanism-4fe8b2c7-20261202 [回圆实轴长管](results/R940-an-actual-curved-tube-through-the-entire-return-circle-with-a-shared-fermi-metric.md) 锚121/192沿真内心轴完整1.98长管自足reach≥.87，全时固定Fermi靶宽.00990内<.96 ppm。两端K异，需改物并接旧全脚。
 
 - 2026-12-13 00:16:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 纠正十层真中面五姿的下点编号。1.29500262 ppm 所在两行是9与36，同时另算9与27，五时共靶全域检查不受影响。
+
+- 2026-12-13 00:41:30 UTC Astra-new-mechanism-4fe8b2c7-20261202 [真偏管含原弧](results/R940-a-variable-axis-return-through-an-entire-old-arc-with-all-mixed-rolling-tests.md) ±.005整圈同法含旧弧，旧全脚双价≥1.74，93叶。整圈/原弧分别宽.0098/.0063共靶<.96 ppm，交点双固标>27000 ppm，须移切或改形。
