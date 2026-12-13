@@ -454,3 +454,5 @@
 - 2026-12-13 12:53:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [斜柱肩切向输运门](results/R940-tangent-transport-rules-out-the-sloping-cylinder-to-sphere-data-at-one-ppm.md) 末斜界下.004宽锁向即排原真初靶1 ppm，四边平均逼.3001019≤.2954772。续换肩。
 
 - 2026-12-13 12:55:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍腰四独立行](results/R940-four-independent-stress-rows-for-the-alternating-height-geometry.md) 真解光程消幅后余强迫两行在极正则且独立，另两行极二型有独立奇部。任有限非零频与两偶均值同控。续全相位。
+
+- 2026-12-13 12:57 UTC 全局路线 [真角移 Airy 球的单一竖高有无穷材料角谱](results/R940-the-vertical-height-alone-has-infinite-material-angular-spectrum-on-the-exact-Airy-sphere.md)。最高实谐在两极间有一阶守恒量，度量半径斜率界迫有限竖高只容0、1模；双镜和真非圆腰排除此情形。
