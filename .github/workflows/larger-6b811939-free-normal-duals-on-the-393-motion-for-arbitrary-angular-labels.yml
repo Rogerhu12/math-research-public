@@ -1,0 +1,357 @@
+name: True moving Gram duals with free normal heights and arbitrary angular coefficients
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-free-normal-duals-on-the-393-motion-for-arbitrary-angular-labels.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  dual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - name: Check the governing files and restore the verified 320-bit point evaluator
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/rules-main"
+          cd "$RUNNER_TEMP/rules-main"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          geometry=402d25ef1f3f441aeca79dd6e201d8ffb8d7ab81
+          contacts=0e73548f5b84ad27852cb30aba9c541c0dce5ec3
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline" "$geometry" "$contacts"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          cd "$RUNNER_TEMP"
+          git -C rules-main show "$geometry:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2265.yml
+          git -C rules-main show "$contacts:.github/workflows/larger-6b811939-spatial-four-fans-1661.yml" > r2261.yml
+          python3 - <<'RESTORE'
+          import re,textwrap
+          from pathlib import Path
+          source=Path('r2265.yml').read_text()
+          for m in re.finditer(r"^          cat > (\w+\.py) <<'(\w+)'\n(.*?)^          \2$",source,re.M|re.S):
+              name,terminator,body=m.groups()
+              assert name in ('fixed_local.py','curved.py','timecurv.py','adaptive.py','continuous.py','joined.py')
+              Path(name).write_text(textwrap.dedent(body))
+          assert all(Path(n+'.py').is_file() for n in ('fixed_local','curved','timecurv','adaptive','continuous','joined'))
+          source=Path('r2261.yml').read_text()
+          for n,t in [('contactbase.py','LOCKED_CONTACT'),('price.py','EXACT_SPLINE_PRICE')]:
+              z=source.split("cat > "+n+" <<'"+t+"'\n",1)[1].split("\n          "+t,1)[0]
+              Path(n).write_text(textwrap.dedent(z)+'\n')
+          RESTORE
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48884905410
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 48881650974
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/witness
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/source393
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/seed393
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/base393
+      - name: Propose and rigorously reprice free height duals on three true physical meridians
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          python -m pip install --disable-pip-version-check numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > meridian_dual.py <<'EXACT'
+          import hashlib,inspect,json,sys
+          from pathlib import Path
+          import numpy as np
+          from flint import arb,ctx
+          import contactbase as E
+          import price as P
+          import fixed_local as S
+          import curved as C
+          from timecurv import repaired
+          
+          def old():
+              s=inspect.getsource(E.jet_old)
+              a='total=arb(0)';b='total+=ex(u)*d*ang+ex(v)*p*der';assert s.count(a)==s.count(b)==1
+              s=s.replace(a,'total=[arb(0)]*5')
+              ind=next(l for l in s.splitlines() if b in l).split(b)[0]
+              n=['dd=sum(j*(j-1)*c*s**(j-2) for j,c in enumerate(co) if j>=2)/(h*h)',
+                 'for n,vv in enumerate((d*ang,p*der,dd*ang,d*der,-m*m*p*ang)):total[n]+=vv']
+              s=s.replace(b,('\n'+ind).join(n))
+              env=E.__dict__.copy();exec(s,env)
+              return env['jet_old']
+          def series(raw,x,q):
+              X=E.ex(S.X);r=2*E.ex(x)/X-1;T=[arb(1),r];D=[arb(0),arb(1)];DD=[arb(0),arb(0)]
+              for k in range(2,75):
+                  DD.append(4*D[-1]+2*r*DD[-1]-DD[-2]);D.append(2*T[-1]+2*r*D[-1]-D[-2]);T.append(2*r*T[-1]-T[-2])
+              out=[]
+              for h,fields in enumerate(raw):
+                  sums=[arb(0)]*5
+                  for m,c in fields.items():
+                      arg=E.ex(q)*m
+                      sn,cs=arg.sin(),arg.cos()
+                      a,b=(sn,m*cs) if h==1 else (cs,-m*sn)
+                      p=E.dot(c,T);d=2/X*E.dot(c,D);dd=4/(X*X)*E.dot(c,DD)
+                      for i,z in enumerate((d*a,p*b,dd*a,d*b,-m*m*p*a)):sums[i]+=z
+                  out.append(sums)
+              return out
+          def sumjets(jet,coeff,x,q,t):
+              a=jet(t,x,q,0.,0.)
+              for row in coeff[:3]:
+                  b=series(row,x,q);a=[[x+y for x,y in zip(i,j)] for i,j in zip(a,b)]
+              u,v,uu,uv,vv=map(list,zip(*a))
+              return [u,v,uu,uv,vv]
+          def basis(x,k,j):
+              v={j:(arb(1),arb(0),arb(0))}
+              for d in (1,2,3):
+                  v1={}
+                  for i in range(j-d,j+1):
+                      p,g,b=arb(0),arb(0),arb(0)
+                      for ix,l,r,sg in ((i,i,i+d,1),(i+1,i+1,i+d+1,-1)):
+                          if ix not in v or k[r]==k[l]:continue
+                          h=k[r]-k[l];s=(x-k[l] if sg==1 else k[r]-x)/h
+                          y,z,w=v[ix];p+=s*y;g+=s*z+sg*y/h;b+=s*w+2*sg*z/h
+                      v1[i]=(p,g,b)
+                  v=v1
+              return list(v.values())
+          def cut(x,w):
+              z=E.ex(x);h=E.ex(w)
+              if z>=h:return (arb(0),)*3
+              s=z/h
+              return (1-s**3*(10-15*s+6*s*s),-30*s*s*(1-s)**2/h,-60*s*(1-s)*(1-2*s)/h**2)
+          def add(a,b):return [[v+w for v,w in zip(l,r)] for l,r in zip(a,b)]
+          def plus(x,y,s,t):return [s*a+t*b for a,b in zip(x,y)]
+          def dot(x,y):return sum(a*b for a,b in zip(x,y))
+          def length(x):return dot(x,x).sqrt()
+          def cross(x,y):return [x[i-2]*y[i-1]-x[i-1]*y[i-2] for i in range(3)]
+          def iso(f):return [(f[0]+f[2])/2,(f[0]-f[2])/2,f[1]]
+          def geometry(X,Y):
+              z=arb(0);one=arb(1);h=length(X[0]);A=one/h
+              e1=plus(X[0],X[1],A,z)
+              d=dot(e1,X[1])
+              tmp=plus(X[0],X[1],-d*A,one)
+              C=one/length(tmp);B=-C*d*A
+              e2=plus(X[0],X[1],B,C)
+              wx=dot(e2,X[2])/h;wq=dot(e2,X[3])/h
+              w1=A*wx;w2=B*wx+C*wq
+              limit=100*length(X[1])+20*abs(wq)
+              F=plus(Y[0],Y[1],A,z);G=plus(Y[0],Y[1],B,C)
+              n=cross(F,G)
+              residual=iso([(dot(F,F)-1)*10**9,dot(F,G)*10**9,(dot(G,G)-1)*10**9])
+              xx,xq,qq=[dot(n,u) for u in Y[2:]]
+              m,s,t=iso([A*A*xx,A*(B*xx+C*xq),B*B*xx+2*B*C*xq+C*C*qq])
+              # Unknowns u,v,u_x,v_x,u_q,v_q in the orthonormal shoulder frame.
+              columns=list(map(iso,[[z,-w1,-2*w2],[2*w1,w2,z],[-2*A,-B,z],[z,-A,-2*B],[z,-C,z],[z,z,-2*C]]))
+              candidates=[]
+              for i in range(6):
+                  u=(arb.pi()*i/6).cos();v=(arb.pi()*i/6).sin()
+                  a=-s*u-t*v
+                  if not abs(m)>arb('1e-20'):continue
+                  den=abs(a) if abs(a)>abs(m) else abs(m)
+                  candidates.append([a/den,m*u/den,m*v/den])
+              q=s*s+t*t
+              if q>arb('1e-25'):
+                  r=q.sqrt()
+                  candidates.append([z,-t/r,s/r])
+                  if q>m*m:
+                      for e in (1,-1):
+                          f=e*(q-m*m).sqrt()
+                          candidates.append([one,(-m*s-t*f)/q,(-m*t+s*f)/q])
+              if not candidates:return [],limit
+              rows=[]
+              for w in candidates:
+                  # Normalize by an Arb-checked upper bound, preserving exact orthogonality.
+                  w=[v/(one+arb('1e-16')) for v in w]
+                  assert abs(w[0])<1 and w[1]**2+w[2]**2<1
+                  assert abs(dot(w,[m,s,t]))<arb('1e-18')
+                  rows.append([dot(w,b) for b in [residual]+columns])
+              return rows,limit
+          
+          def cardinal(xs,k):
+              ids=[]
+              for j in range(k):
+                  target=xs[0]+(xs[-1]-xs[0])*(1.-np.cos(np.pi*(j+.5)/k))*.5
+                  ids.append(next(int(i) for i in np.argsort(abs(np.array(xs)-target)) if i not in ids))
+              ids.sort()
+              assert len(ids)==k
+              x=list(map(E.ex,xs))
+              poles=[x[i] for i in ids]
+              w=[]
+              for i,x0 in enumerate(poles):
+                  y=arb(1)
+                  for j,z in enumerate(poles):
+                      if i!=j:y*=x0-z
+                  w.append(arb(1)/y)
+              rows=[]
+              for h,y in enumerate(x):
+                  if h in ids:
+                      j=ids.index(h)
+                      B=[arb(int(i==j)) for i in range(k)]
+                      D=[w[i]/(w[j]*(y-poles[i])) if i!=j else arb(0) for i in range(k)]
+                      D[j]=-sum(D)
+                  else:
+                      A=[u/(y-z) for u,z in zip(w,poles)]
+                      s=sum(A);B=[v/s for v in A]
+                      g=sum(v/(y-z) for v,z in zip(B,poles))
+                      D=[v*(g-1/(y-z)) for v,z in zip(B,poles)]
+                  rows.append((B,D))
+              return rows,ids
+          def solve(xs,data,k):
+              from scipy.optimize import linprog
+              card,ids=cardinal(xs,k)
+              limits=[arb(20)]*(2*k)+[data[j][1] for j in ids]*2
+              def onerow(j,i):
+                  y=data[j][0][i]
+                  r,a,b,c,d,e,f=y;B,D=card[j]
+                  return [r]+[a*u+c*v for u,v in zip(B,D)]+[b*u+d*v for u,v in zip(B,D)]+[e*u for u in B]+[f*u for u in B]
+              keys=[(j,i) for j,row in enumerate(data) for i in range(len(row[0]))]
+              assert keys
+              A=np.array([[float(u.mid()) for u in onerow(j,i)] for j,i in keys])
+              assert np.isfinite(A).all()
+              if not np.any(abs(A[:,0])>0):return None
+              M=np.vstack((A,-A))
+              scale=np.maximum(np.max(abs(M[:,1:]),axis=0),.01)
+              H=np.column_stack((M[:,1:]/scale,-np.ones(len(M))))
+              radius=np.array([float(z.mid()) for z in limits])*scale
+              result=linprog(np.r_[np.zeros(k*4),1.],A_ub=H,b_ub=-M[:,0],bounds=[(-v,v) for v in radius]+[(0,None)],method='highs-ds',
+                             options=dict(primal_feasibility_tolerance=1e-9,dual_feasibility_tolerance=1e-9,time_limit=160))
+              if not result.success:
+                  print('DUAL_PROPOSAL_INCOMPLETE',k,result.message,flush=True)
+                  return None
+              weights=np.rint(-result.ineqlin.marginals*2.**48).astype(np.int64)
+              cert=[];sums=[arb(0)]*(1+4*k);weight=0
+              for index in np.flatnonzero(weights>0):
+                  sign=1 if index<len(keys) else -1
+                  j,i=keys[index%len(keys)]
+                  m=int(weights[index]);cert.append([j,i,sign*m]);weight+=m
+                  sums=[u+sign*m*v for u,v in zip(sums,onerow(j,i))]
+              if not weight:return None
+              total=sums[0]/weight
+              loss=sum(abs(z)*h for z,h in zip(sums[1:],limits))/weight
+              value=total-loss
+              def lo(x):return float(np.nextafter(float(x.lower()),-np.inf))
+              def hi(x):return float(np.nextafter(float(x.upper()),np.inf))
+              check=[k-1,len(keys),len(cert),float(result.fun),lo(value),lo(total),hi(loss)]
+              print('ARBITRARY_ANGULAR_FREE_HEIGHT_DUAL',check,flush=True)
+              return dict(summary=check,ids=ids,cert=cert)
+          def main():
+              ctx.prec=320
+              def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+              book=Path('source393/native393-book.json');assert sha(book)=='ce10445a6300445eec3996514c54239dde9d178516ca5d2310789b525a3910fb';sbook=json.loads(book.read_text())
+              data=np.load('source393/native393-basis.npz');aa=np.load('source393/native393-anchor.npz')['waist'];seed=np.load('seed393/secant-movie-3.npz');upper=np.load('base393/canonical-physical-393.npz')
+              for f in ['native393-anchor.npz','native393-basis.npz']:assert sha('source393/'+f)==sbook['sha'][f]
+              assert sha('seed393/secant-movie-3.npz')==sbook['seed'] and sha('base393/canonical-physical-393.npz')==sbook['controls']
+              kn=data['time'];stamps=data['stamps'];ms=data['m'];ns=data['n'];raw=[seed['feedback'].swapaxes(1,2),upper['stage1'],upper['stage2']]
+              def index(t):return int(np.searchsorted(kn,t,side="right")-1)
+              def end(f,j):
+                  if not j:return np.zeros_like(f[0])
+                  if len(f)==393:return f[j]
+                  k,r=divmod(j,2)
+                  if not r:return f[k]
+                  s=(kn[j]-kn[j-1])/(kn[j+1]-kn[j-1]);return (1-s)*f[k]+s*f[k+1]
+              def combine(y,z,u):return (1-u)*E.ex(y)+u*E.ex(z)
+              def corr(t,x,q,lev):
+                  j=index(t);stride=2 if lev in (1,2) else 1;ix=(j//stride)*stride;ix1=ix+stride;u=(E.ex(t)-E.ex(kn[ix]))/(E.ex(kn[ix1])-E.ex(kn[ix]));ret=[];z=E.ex(x);q0=E.ex(q)
+                  v=[[arb(0) for _ in range(3)] for j in range(5)]
+                  cc,dc,dd=cut(x,.24);A0,A1=aa[ix],aa[ix1]
+                  for ax in range(3):
+                      for m in range(int(ax!=2),129,2):
+                          h,dh=(m*q0).cos(),-m*(m*q0).sin()
+                          if ax==1:h,dh=(m*q0).sin(),m*(m*q0).cos()
+                          p=combine(A0[0,ax,m],A1[0,ax,m],u);d=combine(A0[1,ax,m],A1[1,ax,m],u)
+                          v[0][ax]+=(dc*p+(cc+z*dc)*d)*h;v[1][ax]+=cc*(p+z*d)*dh
+                          v[2][ax]+=(dd*(p+z*d)+2*dc*d)*h
+                          v[3][ax]+=(dc*p+(cc+z*dc)*d)*dh
+                          v[4][ax]-=int(m)**2*cc*(p+z*d)*h
+                  ret.append(v)
+                  cc,dc,dd=cut(x,.12)
+                  for it,(f,mm) in enumerate(zip(raw[:lev],ms[:lev])):
+                      k=data['sk%d'%it];j=int(np.searchsorted(k,x,side='right')-1);B=basis(z,list(map(E.ex,k)),j)
+                      c,d=end(f,ix),end(f,ix1);v=[[arb(0) for _ in range(3)] for j in range(5)];k0=0
+                      for ax in range(3):
+                          for m in range(int(ax!=2),2*mm+1,2):
+                              co=[combine(i,l,u) for i,l in zip(c[k0,j-3:j+1],d[k0,j-3:j+1])];k0+=1
+                              vv=sum(p*a for a,(p,g,w) in zip(co,B));gg=sum(g*a for a,(p,g,w) in zip(co,B))
+                              h,dh=(m*q0).cos(),-m*(m*q0).sin()
+                              if ax==1:h,dh=(m*q0).sin(),m*(m*q0).cos()
+                              v[0][ax]+=((1-cc)*gg-dc*vv)*h;v[1][ax]+=(1-cc)*vv*dh
+                              yy=sum(w*a for a,(p,g,w) in zip(co,B))
+                              v[2][ax]+=((1-cc)*yy-2*dc*gg-dd*vv)*h
+                              v[3][ax]+=((1-cc)*gg-dc*vv)*dh
+                              v[4][ax]-=int(m)**2*(1-cc)*vv*h
+                      ret.append(v)
+                  return ret
+              t=float(kn[19]);assert t==.0133805901580126
+              states=E.exact_coefficients([0.,t],*P.model());jet=old()
+              def point(x,q):
+                  R=sumjets(jet,states[0],x,q,0.)
+                  Y=sumjets(jet,states[1],x,q,t)
+                  for block in corr(t,x,q,3):Y=add(Y,block)
+                  return geometry(R,Y)
+              records=[];out=Path('fullstep-meridian-duals.json')
+              for q,anchor in [(.2610577919340639,.023134275446070218),(.31812581186426714,.3289757352496021),(.742334294570137,1.7700566316172364)]:
+                  cache={}
+                  for a,b,n,degrees in [(0.,3.2,200,(0,1,3,5,9,15,23,31,47,63,95)),(max(0.,anchor-.16),min(3.2,anchor+.16),96,(3,5,9,15,23,31)),(max(0.,anchor-.032),anchor+.032,64,(3,5,9,15))]:
+                      xs=sorted(set(map(float,np.r_[a+(b-a)*.5*(1.-np.cos(np.pi*(np.arange(n)+.5)/n)),anchor])))
+                      print('FULLSTEP_ORIGINAL_SHOULDER',a,b,n,q,flush=True)
+                      for x in xs:
+                          if x not in cache:cache[x]=point(x,q)
+                      material=[cache[x] for x in xs]
+                      checks=[]
+                      for d in degrees:
+                          result=solve(xs,material,d+1)
+                          if result:checks.append(result)
+                      records.append(dict(q=q,a=a,b=b,xs=xs,rows=checks))
+                      out.write_text(json.dumps(dict(t=t,source=sha(book),cases=records),separators=(',',':'))+'\n')
+              print('FINAL_ORIGINAL_UPPER_MERIDIAN_DUAL',sha(out),len(records),[[[r['summary'][0],r['summary'][4]] for r in c['rows']] for c in records],flush=True)
+          if __name__=='__main__':main()
+          EXACT
+          python -m py_compile meridian_dual.py
+          python -u meridian_dual.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/rules-main"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: original-393-free-height-dual-support
+          path: |
+            ${{ runner.temp }}/fullstep-meridian-duals.json
+            ${{ runner.temp }}/meridian_dual.py
