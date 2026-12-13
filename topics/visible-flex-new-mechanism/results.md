@@ -279,3 +279,5 @@
 - [正曲宏腰的两盘有跨姿面积与整球法向余项](results/R940-the-two-caps-of-the-positive-belt-need-more-area-than-the-closed-convex-extension-provides.md)。任何1ppm同靶闭补要求各姿面积>10.89327；两个固定极的实凸壳可取中相面积<10.37541，任意外盘注册仍有>2.43%全谱误差。
 
 - R940 已证明 [直段曲率代价](results/R940-the-curvature-cost-of-a-saturated-straight-geodesic-at-positive-limiting-error.md) C²停滞段从标量端出发须任近有σ(Kg−r²KA)<0，伸长差至多二次量。续较弱正则及宏幅。
+
+- 已证明 [长弯两墙动直线与同靶出口](results/R940-two-flat-entries-with-moving-straight-lines-and-a-common-exit-around-the-long-bend.md) 两站.60→.30，面积>90、三积分及宏管过，整平口内活动线跨C³。续两远盘。

@@ -482,3 +482,5 @@
 - 2026-12-13 18:55:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[五姿直接插空](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 先固定十五层五姿，按轴差四次插值再真拟两中点，误差仍.00152与.00418且焦越界。改从十七姿运输。
 
 - 2026-12-13 18:59:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 [直段曲率代价](results/R940-the-curvature-cost-of-a-saturated-straight-geodesic-at-positive-limiting-error.md) C²停滞段从标量端出发须任近有σ(Kg−r²KA)<0，伸长差至多二次量。续较弱正则及宏幅。
+
+- 2026-12-13 18:59:13 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长弯两墙动直线与同靶出口](results/R940-two-flat-entries-with-moving-straight-lines-and-a-common-exit-around-the-long-bend.md) 两站.60→.30，面积>90、三积分及宏管过，整平口内活动线跨C³。续两远盘。
