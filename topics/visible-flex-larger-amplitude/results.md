@@ -35,3 +35,5 @@
 - [R3278](results/R3278-fifteen-poses-on-b.md) 29/48 整面达标姿态接入 B 七档且各档真峰不变，末两档共同十五姿中十三达标。两窗联合序列也保留这个位置。
 
 - [R3282](results/R3282-thick-quartic-on-both-spheres.md) 补齐 Y₄ 全时厚度。B 十四姿及 R2698 二十二姿两序列均得到 1、2、4、16、R 五档全时厚度与四次严格降峰，后者每档保两条达标闭弧。
+
+- [R3286](results/R3286-a-fourth-map-at-nineteen-over-forty-eight.md) B 的 19/48 在同一参考度量下由 >.03722759 降至 <1/101 ppb，第四档全域曲率符号已过，待验连接。

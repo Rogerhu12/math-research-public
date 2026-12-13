@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 66def239bec67ade053150b1b30859712de703d5
+Latest README comparison: d51487f8f267b869b1a3f548ed15030dfded0647
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -75,3 +75,5 @@ Latest README comparison: 66def239bec67ade053150b1b30859712de703d5
 [R3278](results/R3278-fifteen-poses-on-b.md) 29/48 整面达标姿态接入 B 七档且各档真峰不变，末两档共同十五姿中十三达标。两窗联合序列也保留这个位置。
 
 [R3282](results/R3282-thick-quartic-on-both-spheres.md) 补齐 Y₄ 全时厚度。B 十四姿及 R2698 二十二姿两序列均得到 1、2、4、16、R 五档全时厚度与四次严格降峰，后者每档保两条达标闭弧。
+
+[R3286](results/R3286-a-fourth-map-at-nineteen-over-forty-eight.md) B 的 19/48 在同一参考度量下由 >.03722759 降至 <1/101 ppb，第四档全域曲率符号已过，待验连接。
