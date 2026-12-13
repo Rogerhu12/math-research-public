@@ -345,3 +345,5 @@
 - R940 已证明 [测地法转方差界](results/R940-weighted-normal-turning-along-a-geodesic-and-a-third-comparison-for-the-flat-spine-tube.md) .012等宽版第三对(σ=.21,v=−.17)迫误差>2400 ppm。改负侧宽，保留平脊正宽与硬标。
 
 - 三极柄[同一经圈与扫球宽舌](results/R940-the-closed-convex-meridian-clears-the-entire-sweeping-tongue-of-the-three-pole-handle.md)整时全材两号过，初态对原圈和宽舌内心径<6.54291652。
+
+- R940 已证明 [非对称脊径包](results/R940-asymmetric-room-at-the-core-and-a-longer-short-arc-test-for-the-rounded-tube.md) 允许负.034、正.015，若带及边曲率<1.854则芯管≥.533、初芯径<2.115。续变宽实带。
