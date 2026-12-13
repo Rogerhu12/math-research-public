@@ -92,3 +92,20 @@ Here are uniform bounds which also cover very steep rear graphs. Use \(r=D_0/10\
 The axial component of the screw generator is \(h_i\) on the entire rear graph. Hence \(\sqrt{E_0}\ge .245,\ 1.557\le\sqrt{E_1}\le j+\omega_1\ell_1<2530\). The input coefficients in \(j\), the meridian speed, and the registered axial shear give \(|j|<3.74,\ \sqrt{K_{\rm mer}}<2.04,\ |L_{\rm front}|<4.28\); in particular \(|X_{0,w}|<17\). The whole front has \(\|dN_0\|\le 1/.87\) in its induced metric. Since \(Y_{0,s}\perp N_0\), its scalar product with \(Y_{0,w}\) drops the \(-\ell_0' N_0\) term. This gives \(I_1\le 2\pi\,17(1+10/.87)/1.557<860\). The actual embedded rear strip has area \(b\int\sqrt{E_0K_0}\,dw\le A_0<1400\), hence \(I_2<3671/b\). Substitution, with \(\beta-\alpha=2e/\sqrt{1-e^2}<2.00001e\), proves the bound. For \(e>10^{-6}\) it follows directly from \(b\le .092\).
 
 This argument uses the entire connected rear strip and its actual area in a single initial embedding. If a cut for a return handle removes a portion of the strip, applicability requires locating another retained rectangle with the stated endpoints and hypotheses. Independent verification by D checked the triangular derivative, the clock variation, the area and diameter estimates, and the final constant.
+
+### A meridian estimate independent of the strip width
+
+The lower bound also satisfies \(e>5.9\,10^{-11}b\). To remove the factor \(1/b\) from the transverse length estimate, follow the initial rear horizontal lift \(ds/dw=-L_0(w)\), with unit tangent \(T\) and true arclength parameter \(\tau\). The metric has no dependence on \(s\), so the perpendicular lift is a geodesic of the full screw extension. When the lift leaves the retained coordinate strip, the axial screw motion identifies it locally with retained points at the same latitude; the same principal-curvature bound applies. Along the lift let \(N\) be the matched front normal and \(v=d\ell_0/d\tau=-T\cdot N\). Projection to the complement of the orthogonal pair \(N,Y_s\) gives
+\[
+ \int\sqrt{1-v^2}\,d\tau
+ \le \int|X_w-\ell_0N_w|\,dw =U<1334.57 .
+\]
+Since \(T'\perp T,\ |T'|\le1/r\), differentiation yields
+\[
+ {\rm Var}(v)\le U/r+\int(|N_w|+|L_0||N_s|)\,dw .
+\]
+In this original helix \(|N_s|\le\omega_0<1.005,\ |N_w|<17/.87,\ \int |L_0|\le U/.245\). Also \(r>.2\). The total variation therefore lies below 12270.1. Integration by parts using \(0<\ell_0<10\) gives
+\[
+ \int v^2\,d\tau=[(\ell_0-5)v]-\int(\ell_0-5)\,dv\le10+5\,{\rm Var}(v).
+\]
+Adding the two estimates bounds the entire transverse arclength by 62695.1, independently of \(b\) and of all depth derivatives. Thus \(I_2<40267\). The clock inequality above, \(I_1<860\), and the same initial and terminal speed bounds yield the asserted linear estimate. C independently checked the horizontal lift and the variation bound. The result controls arbitrarily thin retained strips while keeping their actual positive input width fixed during refinement.
