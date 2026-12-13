@@ -36,6 +36,8 @@
 
 ## C exact jet extension
 
+[扩大双极与第二平坦回环共存](results/R940-both-rigid-polar-disks-and-a-second-exact-flat-return-on-one-thick-screw-surface.md)。刚盘面积 >23.84、正 Gauss 量 >7.82，23 螺距叶，第二回环中心至首轴及肘线 >4.27242、>3.81858。整时同一精确度量、双号滚心 .87、初径 <8.6578、双材标。仍须补两自由边。
+
 [两条精确平坦回环](results/R940-two-disjoint-flat-annuli-on-one-exactly-isometric-thick-two-boundary-screw.md)。第一站 121π/48 斜切正宽柱口，第二站 π/192 螺向接平口后转 81° 至 .88 体育场。属一双边，整时同一精确度量、双号滚心 .87、初径 <8.655，双材标。两个内压缩盘互离，待补两张外盘。
 
 The [two moving rigid meridians](results/R940-two-disjoint-complete-meridians-divide-the-moving-thick-screw-into-two-disk-filling-problems.md) and [their spherical and saddle panels](results/R940-oppositely-curved-rigid-panels-and-flat-edge-extensions-on-the-two-disk-screw-surface.md) give a genus-one two-boundary surface with initial D<8.655, R=.87 and any positive common-metric tolerance. The rigid panels add area >2.62 and integrated K of both signs (>.64 and >2.38 in magnitude). Four developable strips extend >7.1986 of actual edge length. Original rolling took 14,360,428 visits (49036682817); two handles took 83 and 288 leaves; all wings took 861 leaves plus 118 for the exterior line. Two thin closed disk fillings meet the whole metric and both macros, but their reach is at most half their spacing. Two thick fillings remain open. The six-control arm and both convex compression disks survive.
