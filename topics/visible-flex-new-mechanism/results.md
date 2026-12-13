@@ -400,3 +400,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - 已证明 [D 可双向弯曲斜壁的真闭环面](results/R940-a-full-curved-face-parameter-on-a-closed-rolling-torus-with-the-wide-material-crossings.md) 新增斜壁参数，全58644676胞交叠整锥管，参数区贯穿路径留>89.35共g、双标整管。余八盘g与面积方程。
 
 - R940 已证明 [物理中面仅比位置，保全标](results/R940-true-labels-from-positions-alone-with-effective-whole-time-error-on-a-physical-target.md) 无导数比较，全时谱≤E+20u+152(E+7u)²、管≥R(1−u/2)，u=位差/R。足找C⁰连通合格姿集。
+
+- 已证明 [D 整环逐时逐点同面积元](results/R940-a-fixed-area-form-at-every-material-point-of-the-closed-large-motion-torus.md) 实改八盘，4313时间格828395高格夹值，相对体积流统一行列式。保D₀<9.996、全管≥1.0005、两位移>3.003/1.046及真同g>89.35。八盘余剪切。
