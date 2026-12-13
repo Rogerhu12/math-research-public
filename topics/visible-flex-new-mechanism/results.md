@@ -363,3 +363,5 @@
 - R940 已证明 [奇异行全频定号](results/R940-the-singular-polar-pair-separates-at-every-mode-including-a-radial-mean-test.md) 任意0<μ<1，首个分数项在每个非负频非零，含均值；真极盘独控两偶均值。续放宽准备条件。
 
 - 已证明 [定角迟弯与整双端帽](results/R940-delaying-a-fixed-turn-with-both-whole-terminal-caps-and-all-spatial-tests.md) 双臂各迟0至2.20，D₀<9.953、管>1、材>3.014、像>1.643。双端帽、中筒和低带同靶且任路付两端法角，另负墙>43.93。余四侧盘。
+
+- R940 已证明 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。

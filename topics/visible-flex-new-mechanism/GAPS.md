@@ -12,7 +12,7 @@
 
 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md)与[任固定正极二型的极盘](results/R940-a-small-elliptical-polar-disk-gives-the-required-return-for-any-fixed-positive-pole-tensor.md)已接入[大背景整球四行核检验](results/R940-a-four-row-kernel-test-for-a-large-closed-background.md)。仍须在达标振幅的具体背景上避开共振并验证有限核。
 
-[整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。
+[整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。
 
 [单动深盘和整刚顶盖的六标下界](results/R940-a-single-moving-hairpin-and-a-rigid-upper-disk-force-a-379-unit-marked-displacement-on-a-thick-sphere.md)。整闭初径<9.96、全管>1，同一姿六硬标排任刚动至3.79以上，晚邻像正。全部顶盖与一完整平柱环共同刚动，只余一条返环；本体初短路<4.32、末同标高度差>6.61。改用双转盘时，原两条<.40短桥另排任非凸平面末柱截线与任角钟的8.5%误差。 [单刚顶盖的长负曲率公靶返环](results/R940-a-long-negatively-curved-return-metric-with-full-injectivity-on-the-sphere-with-one-moving-hairpin.md) 环长12.4、整靶面积<425、|K|≤1、inj≥π，两硬片本征距离和全部硬标二点弦管界均保。 须在长环的两端真位置与二型之间作整时同靶嵌入。
 

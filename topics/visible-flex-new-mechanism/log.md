@@ -473,7 +473,7 @@
 
 - 2026-12-13 13:12:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [任意极异性四行](results/R940-two-regular-phase-stresses-separate-for-every-positive-polar-anisotropy.md) 固定0<μ<1，两正则高频行列式≍μ^{2m}m^{-20/3}，全级数归一导数由Euler积分定号。续任大真背景的非恒像。
 
-- 2026-12-13 13:16 UTC 全局路线 [整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。
+- 2026-12-13 13:13 UTC 全局路线 [整张真动 Airy 北半球与大幅深盘只留一个返环](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md)。上盘从非圆动腰、完整负环一直到正曲率极盘，可取固定非零扰动使各姿半盘彼此不全等。两盘的钟独立；闭球初径<9.95、全管>1，六个硬标材幅>3.79，晚邻同刻像距正。角移版有12.4长的公靶返环，贴合两端真实度量领、inj≥π；仍须匹配两条整圈的空间位置和二型。
 
 - 2026-12-13 13:16:10 UTC Astra-new-mechanism-4fe8b2c7-20261202 [奇异行全频定号](results/R940-the-singular-polar-pair-separates-at-every-mode-including-a-radial-mean-test.md) 任意0<μ<1，首个分数项在每个非负频非零，含均值；真极盘独控两偶均值。续放宽准备条件。
 
@@ -482,3 +482,5 @@
 - 2026-12-13 13:17:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[三镜样条整纬](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 射击初形续至材比采样.300249，径向靶偏差.04087，.297焦因子1.0843；.16293处仍204 ppm。续异侧标。 改本仓库 .github/workflows/arclength-oval-direct-physical-positions.yml 用同一控制组直接生成平腰与换侧初形并计算真实各纬。
 
 - 2026-12-13 13:18:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十七姿九层真实极端](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 放26极值，719576足共同中心42.045 ppm，下标对41.74597，焦.996913。续全域和中间姿。
+
+- 2026-12-13 13:18 UTC 全局路线 [两条真负曲率环口与返环必须承担的脐指标](results/R940-an-entire-moving-Airy-hemisphere-and-a-macroscopic-hairpin-share-one-thick-sphere-with-one-return-annulus.md#two-true-negative-boundary-circles-and-an-umbilic-that-a-return-must-carry)。3.65 整负肩的下口恰有四个简单渐近切点，完整 Airy 上口无渐近切点。两实盘仍在同一闭球，初径<9.97、管>1、六标>3.79。任何补环逐姿的无迹二型边界度为2，必有一连通脐点集横跨首末时间。
