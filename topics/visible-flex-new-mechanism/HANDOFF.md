@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4ced2fa76825f68a49f68cc4534b72f0a59fb5f8。
+最近已读公开根与本题 README 的提交：cc58a9db64bb816f1d0e3195e2e1914cd8706f47。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
 
-[46.679试姿真管比不足](results/R940-true-initial-reach-ratio-below-0-099963402-and-two-fixed-middle-pair-tests.md) 六层非中央首姿reach/D₀<.099963402；另一条固定中五姿十、十一层任g>1.75741668、1.40484129 ppm。续七层后实位修正。
+[只比一喷的全时投影桥](results/R940-an-entire-thick-time-link-with-quadratic-losses-using-only-jumps-of-positions-and-differentials.md) 两真姿管.298732、谱.8 ppm且位置跳≤.00008、导数跳≤.00046时，整桥<.96 ppm、管.29873197。续造实链。
 
 [43弦两共结真越焦](results/R940-two-actual-interior-vertices-of-the-43-chord-gap-exceed-the-reduced-curvature-limit.md) v=.019、结32和41，管分别<.298367765和.297392152，须改两实位。
 

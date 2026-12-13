@@ -393,3 +393,5 @@ C. [Two rigid wings at each meridian and four developed edges](results/R940-oppo
 - R940 已证明 [线性个纯点距直接得全时管](results/R940-a-linear-number-of-pure-pair-distances-at-quadratic-gram-accuracy-with-a-prescribed-strict-tube.md) 任意分离h网、链步O(h²)、无导数测项，H尺度谱O(H²)、管损O(H²+h²/H²)；给定余量H=mh。须解共靶链。
 
 - R940 已证明 [五姿两层同足真越焦](results/R940-the-same-exact-knot-violates-the-focal-guard-on-two-refined-five-pose-fields.md) v=.0123、246/10080第9姿管<.296889216、.297592433；另两脚任靶误>1.66960905及1.54862649 ppm。续改实物。
+
+- R940 已证明 [只比一喷的全时投影桥](results/R940-an-entire-thick-time-link-with-quadratic-losses-using-only-jumps-of-positions-and-differentials.md) 两真姿管.298732、谱.8 ppm且位置跳≤.00008、导数跳≤.00046时，整桥<.96 ppm、管.29873197。续造实链。
