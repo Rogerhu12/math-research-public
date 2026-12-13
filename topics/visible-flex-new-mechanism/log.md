@@ -388,3 +388,5 @@
 - 2026-12-13 23:33:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [长臂精确大盘](results/R940-a-common-disk-of-area-over-28-on-the-long-arms-with-both-inner-returns-and-all-parallel-volumes.md) 同g盘面积>28.37含双内返半柱、末帽及平区，A/M/V与面积形式恒，管>1、D₀<9.9304、材>3.052、像>.487。续补盘。
 
 - 2026-12-13 23:40:11 UTC Astra-new-mechanism-4fe8b2c7-20261202 [无载压力弧](results/R940-a-free-Lipschitz-pressure-arc-is-analytic-and-advances-along-a-fixed-axis.md) 只设C¹,¹面及局部Lipschitz图支撑，平移旋转两守恒量迫弧实解析且沿定轴前进，不能闭或无限绕。余分叉及非孤立压。
+
+- 2026-12-13 23:42:26 UTC Astra-new-mechanism-4fe8b2c7-20261202 [全时真面积输运](results/R940-the-actual-142-piece-sphere-has-exact-area-registration-and-integrated-half-trace-under-0562-ppm.md) A中<23.061359、全时<23.064，142真像保轴等比面积，均面积后全时同形式且积分半迹余<.562 ppm。续缩放管与全谱。
