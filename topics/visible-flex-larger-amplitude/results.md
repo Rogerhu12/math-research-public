@@ -47,3 +47,5 @@
 - [R3418](results/R3418-all-thirty-eight-intervals-of-the-uncut-physical-refinement.md) B 全部 38 段 R3050 的 V 已证整时 reach >.3307，完整 26 至 38 钟同时加密的真峰由 (566.448,931) 降到 (321.785,520) ppb。
 
 - [R3459](results/R3459-sharper-arithmetic-on-the-existing-whole-motion-grids.md) B 二十姿末三级原实物的第 13 段外真峰夹在 (.4077,.485002) ppb，第 8 段 (.4077,.467)。缩小两张图的算术费用。
+
+- [R3316](results/R3316-axial-393-motion-with-the-refined-terminal-graph-in-marked-labels.md) 原球三轴版与 R3300 末态合并，重建十一帧。旧肩峰实降，腰部另有 >.51913476 ppb 的真实下界。

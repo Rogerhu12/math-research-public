@@ -4,11 +4,11 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: b735f96d4185048014b944bdb7a89ceda621e3bd
+Latest README comparison: 49aa6ce434de858f113df9cd57768c9f43038b40
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
-唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3459 段外 .4077<E<.485002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3249 用 R3362 新外运动接合后全程 <2.315 ppb，待外段厚度。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3272 三轴方案双网整时 <.857169，旧末态 >.62919322006。R3002、R3018、R3127 各自的度量互异，见缺口清单。
+唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3398 十二级十一次全时真峰下降，末级 .52694479<E<.54547573 ppb，仅第 13 段达此峰，R3459 段外 .4077<E<.485002。R3387 末七级共享二十个运动邻域，十八处达标，R3334 [.697,.703125] 整段达标，.972 和 1 仍超标。R2698 另一初面保二十六姿，R3358 动态位移版整程 4.03<E<8.572 ppb。R3249 用 R3362 新外运动接合后全程 <2.315 ppb，待外段厚度。R3237 新增 5/8 两侧的达标邻域，R3241 接通 [.669087146256279,(t_*+9/4)/4+2^-53]，腰标半距严格下降 >.05096。R3431 新五帧取代 B 旧网格。R2151 原球网格 R2163，R3184 的 393 钟 <1.508408 ppb，局部修正兼缩放 <1.491365 ppb。R3272 三轴方案双网整时 <.857169，旧末态 >.62919322006。R3316 十一帧，R3300 末态仍 >.51913476。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
 [R3260](results/R3260-polarizing-both-derivative-squares-on-four-physical-graphs.md) 原球 19、191 钟本身双网改善，右、左邻段各有一项仍不变，须联合相邻系数。
 
@@ -67,3 +67,5 @@ Latest README comparison: b735f96d4185048014b944bdb7a89ceda621e3bd
 [R3418](results/R3418-all-thirty-eight-intervals-of-the-uncut-physical-refinement.md) B 全部 38 段 R3050 的 V 已证整时 reach >.3307，完整 26 至 38 钟同时加密的真峰由 (566.448,931) 降到 (321.785,520) ppb。
 
 [R3459](results/R3459-sharper-arithmetic-on-the-existing-whole-motion-grids.md) B 二十姿末三级原实物的第 13 段外真峰夹在 (.4077,.485002) ppb，第 8 段 (.4077,.467)。缩小两张图的算术费用。
+
+[R3316](results/R3316-axial-393-motion-with-the-refined-terminal-graph-in-marked-labels.md) 原球三轴版与 R3300 末态合并，重建十一帧。旧肩峰实降，腰部另有 >.51913476 ppb 的真实下界。
