@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3ad7979b486928ea4ecd92d9c03a24b9f04cbc6c
+Latest README comparison: 153ef444cf54dbc4e1e074ac803115b05e219881
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -34,7 +34,7 @@ Latest README comparison: 3ad7979b486928ea4ecd92d9c03a24b9f04cbc6c
 
 [R3165](results/R3165-continuous-extension-through-the-right-knot.md) R2698 的全材料达标闭弧延至 $.7084375+2^{-44}$，整弧腰半距严格下降，保留十五姿、全程厚度与 21.80 ppb 上界。
 
-[R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 由固定初面曲率消去极限直母线。归一化应变预紧、支撑和结式条件下，充分小峰值可统一按比例下降，迭代不变性待证。
+[R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 在预紧、支撑、结式及 R3202 弯弧排除下，充分小的全时峰值可统一按比例下降。
 
 [R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
 
@@ -44,7 +44,7 @@ Latest README comparison: 3ad7979b486928ea4ecd92d9c03a24b9f04cbc6c
 
 [R3167、R3219](notes/2026-12-13-inner-right-schur-cubics.md) 新五姿初面的右内段两种三次运动在两张独立网达标，待整域证明。
 
-[R3190](results/R3190-mirror-centers.md) R3154 和 R3186 可以逐闭镜区独立选支撑点，包含镜面奇异应力。
+[R3190](results/R3190-mirror-centers.md) 可逐闭镜区独立选支撑点，其余条件保留 R3202 的修正。
 
 [R3198](results/R3198-twenty-ppb-relabel.md) R2698 二十一姿全程降至 <20.18 ppb，原达标区间、位移和全程厚度都保留。
 
@@ -53,3 +53,5 @@ Latest README comparison: 3ad7979b486928ea4ecd92d9c03a24b9f04cbc6c
 [左侧九格](notes/2026-12-13-left-window-holdouts.md) R2698 中央达标弧向左做分段试验，独立两网均 <.009914 ppb。
 
 [R3163](results/R3163-five-poses-on-one-schur-reference.md) R3127 同一初面五个指定正钟全部整球 <1/108 ppb，尚须接合。
+
+[R3202](results/R3202-singular-transverse-force.md) 修正 R3154、R3158、R3186、R3190。横向跳变若产生奇异力，则双接触集有整段零平均曲率弯弧。

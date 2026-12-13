@@ -10,9 +10,9 @@
 
 - [R3019](results/R3019-fourth-left-update-on-the-unchanged-b-sphere.md) 原 B 的 [5/8,2/3] 有理整段真峰从 >.54822608 降到 <.54684 ppb，正步混合皆严格下降且保全程厚度。
 
-- [R3154](results/R3154-positive-area-of-straight-contact-rays.md) R3114 的共同支撑条件下，若严格降峰受阻，则从双接触到同号重根的饱和直线段必须覆盖正面积。
+- [R3154](results/R3154-positive-area-of-straight-contact-rays.md) R3202 修正后，若无两法曲率皆零的活动弯弧，受阻时须有正面积的饱和直线段族。
 
-- [R3158](results/R3158-initial-jacobi-test-and-curvature-reversal.md) R3154 的正横测度族满足固定初度量的 Jacobi 端值条件，移动曲率由二次式给出，两曲率的加权差必须反号。
+- [R3158](results/R3158-initial-jacobi-test-and-curvature-reversal.md) 正面积支的 Jacobi 端值与曲率反号检验，适用条件见 R3202。
 
 - [R3162](results/R3162-whole-movie-price-below-25-81-with-fourteen-accurate-positions.md) 在 R2698 初面重标材料后，十四姿、末段和中央达标弧可同时保留，整程厚度不变，误差上界降至 25.81 ppb。
 
@@ -44,7 +44,7 @@
 
 - [R3165](results/R3165-continuous-extension-through-the-right-knot.md) R2698 的全材料达标闭弧延至 $.7084375+2^{-44}$，整弧腰半距严格下降，保留十五姿、全程厚度与 21.80 ppb 上界。
 
-- [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 由固定初面曲率消去极限直母线。归一化应变预紧、支撑和结式条件下，充分小峰值可统一按比例下降，迭代不变性待证。
+- [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 在预紧、支撑、结式及 R3202 弯弧排除下，充分小的全时峰值可统一按比例下降。
 
 - [R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
 
@@ -54,10 +54,12 @@
 
 - [R3167、R3219](notes/2026-12-13-inner-right-schur-cubics.md) 新五姿初面的右内段两种三次运动在两张独立网达标，待整域证明。
 
-- [R3190](results/R3190-mirror-centers.md) R3154 和 R3186 可以逐闭镜区独立选支撑点，包含镜面奇异应力。
+- [R3190](results/R3190-mirror-centers.md) 可逐闭镜区独立选支撑点，其余条件保留 R3202 的修正。
 
 - [R3198](results/R3198-twenty-ppb-relabel.md) R2698 二十一姿全程降至 <20.18 ppb，原达标区间、位移和全程厚度都保留。
 
 - [R3150](results/R3150-signed-variance-on-the-four-clock-sphere.md) 同一 R3002 初面全程上界从 196.4 降至 81.96 ppb，保四钟邻域和厚度。
 
 - [R3163](results/R3163-five-poses-on-one-schur-reference.md) R3127 同一初面五个指定正钟全部整球 <1/108 ppb，尚须接合。
+
+- [R3202](results/R3202-singular-transverse-force.md) 修正 R3154、R3158、R3186、R3190。横向跳变若产生奇异力，则双接触集有整段零平均曲率弯弧。

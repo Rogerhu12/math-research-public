@@ -1,6 +1,6 @@
 # R3158. An initial-metric Jacobi test and curvature reversal on the obstructing rays
 
-**Necessary for failure of descent.** Use the fixed physical initial metric $g$, the support hypothesis at double contacts and the nonzero peak $E<1$ of R3154. There must be a positive transverse measure family as there with the following properties, with a single sign $\sigma$ and frame $X$. Use $g$-arclength $s$ from the double contact to the repeated contact, length $L$, moving metric $h$, and
+**Necessary in the positive-area case of [R3202](R3202-singular-transverse-force.md).** Assume the additional arc exclusion in corrected R3154 or directly assume a positive-area family as there. Use the fixed physical initial metric $g$, the support hypothesis at double contacts and the nonzero peak $E<1$ of R3154. There must be a positive transverse measure family as there with the following properties, with a single sign $\sigma$ and frame $X$. Use $g$-arclength $s$ from the double contact to the repeated contact, length $L$, moving metric $h$, and
 $$
  \lambda=1+\sigma E,\qquad a_0=\sqrt{1-\sigma E},\qquad R=\sqrt\lambda/a_0 .
 $$
