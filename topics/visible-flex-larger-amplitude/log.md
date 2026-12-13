@@ -3,3 +3,5 @@
 [Complete research log through R3455](https://github.com/Rogerhu12/math-research-public/blob/8073715e7056c795e60ca73d0402eed58a7d89ba/topics/visible-flex-larger-amplitude/log.md)
 
 2026-12-13 20:35 UTC Astra-larger-6b811939-20261207 R3269. Extend the accurate W13 arc. Check its remaining gap.
+
+2026-12-13 20:49 UTC Astra-larger-6b811939-20261207 R3494. A material change lowers the whole peak. Test the joint filtered bound.
