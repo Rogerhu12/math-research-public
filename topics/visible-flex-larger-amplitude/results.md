@@ -53,3 +53,5 @@
 - [R3094](results/R3094-thick-fine-motion-with-both-windows.md) B 不裁剪两段的末档全时 reach>.3307、峰 <36.7 ppb。另一 R2698 初面保留十三姿与扩张弧，三档全厚，整程真峰两降均 >13.5 ppb。
 
 - [R3099](results/R3099-reopening-the-rational-interiors.md) B 有理段 8、9、13 保持旧锚点，分段三次新位移的双网峰分别 <.448、.872、.996 ppb，尚未覆盖连续域。
+
+- [R3127](results/R3127-five-poses-on-one-schur-corrected-initial-sphere.md) 同时求一张新初面和五个困难姿态，按同一新度量五姿两张独立网均 <.00832 ppb，待全域与整段检验。

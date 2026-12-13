@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: c67d45e2bb2364cb21dcb034a35d4e14acecd919
+Latest README comparison: 37d217f94eff365b29096f37988e205e84954f57
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -47,3 +47,5 @@ Latest README comparison: c67d45e2bb2364cb21dcb034a35d4e14acecd919
 [R3094](results/R3094-thick-fine-motion-with-both-windows.md) B 不裁剪两段的末档全时 reach>.3307、峰 <36.7 ppb。另一 R2698 初面保留十三姿与扩张弧，三档全厚，整程真峰两降均 >13.5 ppb。
 
 [R3099](results/R3099-reopening-the-rational-interiors.md) B 有理段 8、9、13 保持旧锚点，分段三次新位移的双网峰分别 <.448、.872、.996 ppb，尚未覆盖连续域。
+
+[R3127](results/R3127-five-poses-on-one-schur-corrected-initial-sphere.md) 同时求一张新初面和五个困难姿态，按同一新度量五姿两张独立网均 <.00832 ppb，待全域与整段检验。
