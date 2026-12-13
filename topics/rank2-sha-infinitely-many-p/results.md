@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2825（Primitive unit values above arbitrary split angular markings even when the exterior prime divides the marking order）**。任意固定分裂标记上再添第三分裂素数，每个充分深纯野层都有一条本原角使原向下表在外素数处为单位。允许外素数整除原标记阶，不需正则性，按最高层纤维差分和 CM 点联合等分布证明。[完整证明](results/R2825-primitive-unit-values-above-arbitrary-split-angular-markings-even-when-the-exterior-prime-divides-the-marking-order.md)。
+
 - **R2824（Integral slope summands for the true rotation on full tame Selmer groups and finite norm-kernel groups）**。真旋转在同一整格按有限初等因子斜率、原可除余秩与点秩分解。全驯 Selmer 与有限范数核群分别给出 $W/p^jZW$ 和 $W/p^jW$。[完整证明](results/R2824-integral-slope-summands-for-the-true-rotation-on-full-tame-selmer-groups-and-finite-norm-kernel-groups.md)。
 
 - **R2823（Independent genuine mixed angular values on every squarefree subset even with zero self readings at arbitrary study primes）**。任意预定的大研究素数序列与精度下，可以让所有真自身标量均零，同时独立指定每个非空既往平方自由子集在新行的混合指标。[完整证明](results/R2823-independent-genuine-mixed-angular-values-on-every-squarefree-subset-even-with-zero-self-readings-at-arbitrary-study-primes.md)。
