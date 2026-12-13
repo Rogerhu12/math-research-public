@@ -55,3 +55,5 @@
 - [R3279](results/R3279-nine-decreases-through-a-refined-intermediate-arc.md) B 在 Y_* 与 U 之间插入整程峰值 (.9559,1.148224) 的实物加密，总计九次全时真峰严格下降，末五级保十七个指定姿态。
 
 - [R3213](results/R3213-third-verified-quartic-after-the-midpoint.md) R2698 同一初面达标弧已延至 .731015625+2^-34，腰标半距沿整弧严格下降 >.03374，保二十四姿和全时厚度。
+
+- [R3204](results/R3204-simultaneous-activation-over-the-393-clock.md) 原球 393 钟同时解九十一处，半步两空间网的全钟控制价 <1.038971 ppb。尚需整面和光滑映射检验。
