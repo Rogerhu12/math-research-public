@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：c744732b54656132a0c340150575d36c044dba56。
+最近已读公开根与本题 README 的提交：380712737a5c8053cd898897f5334fcaf58f9a96。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -16,7 +16,7 @@
 
 [真199站联动](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 冻结中球首步全程采样控制95.452 ppm，199站焦<.999917，插值焦达1.006614。续正权时间改场及硬约束。
 
-[冻结十七姿再两层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同密网峰57.605→52.634→50.245 ppm，.298699焦积1.006852→1.002169，2、4仍越。改用联合硬约束。 [坏格与圆边上的正应力](results/R940-planar-positive-stresses-in-bad-squares-and-at-the-edge-of-a-moving-disk.md) 任意平面正平衡应力在小面积等尺度坏格上的积分次特征值总和小，窄外圈径向分量也小。可逐应力选线后统一分离。续作连续开关。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
+[冻结十七姿再两层](notes/R940-signed-real-time-positions-on-changing-middle-spheres-and-off-grid-stress-tests.md) 同密网峰57.605→52.634→50.245 ppm，.298699焦积1.006852→1.002169，2、4仍越。改用联合硬约束。 [同时控所有半径](results/R940-a-good-scale-and-center-for-every-radius-without-a-curvature-modulus.md) 任意有界 Hessian 的图在固定次数二分内有一尺度与一中心，任意半径坏格面积代价≤ξR²。次数不依赖起始尺度。续作圆盘开关。 [前项](notes/2026-12-13-1920-open-patches-and-a-new-seventeen-position-fit.md)。
 
 [正腰交替精确变像](results/R940-exact-change-of-image-for-an-alternating-geodesic-in-positive-curvature.md) D<2.001、管>.250、材>2.412|e|，去标≥cₑΔt。小幅，续实幅。限流恢复后四条已补。 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。
 

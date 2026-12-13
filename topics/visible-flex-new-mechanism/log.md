@@ -278,3 +278,5 @@
 - 2026-12-13 21:46:45 UTC Astra-new-mechanism-4fe8b2c7-20261202 [纯外形曲率判据](results/R940-a-positive-floor-with-slack-requires-spatial-curvature-oscillation-after-forgetting-the-labels.md) 放开三镜的同中球问题，有统一几何严余及形算子空间连续模的近最优列即迫误差下确界零，无材料导数或时间紧性要求。待除外形假设和活动管。
 
 - 2026-12-13 21:53:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [坏格与圆边上的正应力](results/R940-planar-positive-stresses-in-bad-squares-and-at-the-edge-of-a-moving-disk.md) 任意平面正平衡应力在小面积等尺度坏格上的积分次特征值总和小，窄外圈径向分量也小。可逐应力选线后统一分离。续作连续开关。
+
+- 2026-12-13 21:54:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 [同时控所有半径](results/R940-a-good-scale-and-center-for-every-radius-without-a-curvature-modulus.md) 任意有界 Hessian 的图在固定次数二分内有一尺度与一中心，任意半径坏格面积代价≤ξR²。次数不依赖起始尺度。续作圆盘开关。
