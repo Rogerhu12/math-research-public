@@ -1,3 +1,126 @@
 {
- "decimals": 92
+ "m": 34,
+ "h": 44,
+ "sub": 3,
+ "level": "fine",
+ "source": [
+  "topics/visible-flex-new-mechanism/scripts/r940_interpolate_the_large_planar_waist_as_a_C2_map_of_the_whole_material_sphere.js",
+  "topics/visible-flex-new-mechanism/scripts/r940_match_the_positive_ramp_and_pole_and_export_the_fifteen_percent_sphere.js"
+ ],
+ "weights": [
+  0.003,
+  1,
+  1,
+  0.00007,
+  0.00014,
+  0.00007
+ ],
+ "schedule": [
+  [
+   0.14,
+   0.015,
+   0.000002,
+   24
+  ],
+  [
+   0.175,
+   0.025,
+   0.000005,
+   40
+  ],
+  [
+   0.215,
+   0.024,
+   0.000008,
+   34
+  ],
+  [
+   0.27,
+   0.024,
+   0.000005,
+   35
+  ],
+  [
+   0.31,
+   0.02,
+   0.000002,
+   26
+  ],
+  [
+   0.3,
+   0.004,
+   3e-8,
+   25
+  ],
+  [
+   0.3,
+   0.0007,
+   2e-10,
+   28
+  ],
+  [
+   0.295,
+   0.00013,
+   3e-11,
+   20
+  ]
+ ],
+ "normalization": "angular reference distance (1-v), waist radius 1",
+ "cap": [
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ],
+  [
+   0,
+   0.04,
+   2.3
+  ]
+ ],
+ "soft": 0.0016,
+ "points": [
+  [
+   0.245,
+   0
+  ],
+  [
+   0.395,
+   0
+  ],
+  [
+   0.285,
+   0.28
+  ]
+ ]
 }
