@@ -1,13 +1,5 @@
 # 完整旧保全JSON的纯词法空白整理
 
-本页记载2026-11-28的历史排版操作。2026-12-08只收拢重复协议；整份原说明和完整命令由末尾固定链接保留，各科学状态仍按原时间解释。
+[历史说明和复原步骤全文](https://github.com/Rogerhu12/math-research-public/blob/1b7348827da9e454325ccf1d99127b590859520b/topics/visible-flex-larger-amplitude/notes/2026-11-28-complete-retention-json-lexical-format.md)记录了历史 JSON 的排版范围和原字节恢复方式。另见[初版说明](https://github.com/Rogerhu12/math-research-public/blob/be6684134952b6e97362d8b801c29481af0cbb37/topics/visible-flex-larger-amplitude/notes/2026-11-28-complete-retention-json-lexical-format.md)。
 
-本批只改87份已刊保全元数据JSON的排版。原文件均小于100000字节，原完整身份固定在提交 f687c963cbc899e211a3d083c12b2f1b7e322d4d。所有字符串内容、转义、数字字面（含可能的负零和大整数）、键序、数组序及标点保持；只删字符串外的ASCII空格、tab、CR和LF，再保一个末尾LF。没有先解析数字再序列化，也没有去字段、用选定值替原对象、编码科学raw或移动目录。未变的89份不写回，四份byte-delta文件也未纳入。
-
-完整文件映射见 [总表](../computations/complete-retention-json-lexical-format-delivery.json)。其中每项有原完整bytes/SHA256/Git blob及当前完整bytes/SHA256/Git blob；所有原非空白字符的序列保留。原87份合计 3744100 字节，当前合计 3175068 字节，仅这些原文件释放569032字节；新增总表/本文/完整再生器的费用另计，不能把569032冒作净额。
-
-旧保全记录内的脚本、输入、输出、原参数、run、SHA及失败/未知仍按它们原来的时间和对象解释。本批不把历史SHA递归换成当前SHA，不把已结束运行、旧字段或旧文件字节改写成新的观测。JSON值完全不变，旧文件内记载的原身份也完全不变。
-
-科学源、活跃request/queue、当前数值参数文件、raw、原接受场、参考输入、所有证明与Markdown结论均没有进入本批。只有已登记87个保全元数据路径改排版，不扩展到同目录其他文件。当前运行仍按原源码和原参数继续；本次的目的只是保留完整记录并使后续完整求解包能在原200MB限制内出版。
-
-[完整原说明、命令和身份记录](https://github.com/Rogerhu12/math-research-public/blob/be6684134952b6e97362d8b801c29481af0cbb37/topics/visible-flex-larger-amplitude/notes/2026-11-28-complete-retention-json-lexical-format.md)
+- [complete-retention-json-lexical-format-delivery.json](../computations/complete-retention-json-lexical-format-delivery.json)
