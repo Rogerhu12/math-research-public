@@ -430,3 +430,5 @@
 - 2026-12-13 17:48:39 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [跨腰有号高度](results/R940-signed-height-across-the-alternating-waist-under-all-rigid-alignments.md) 正反配准共用一标量，保异侧高度与三维差；小交替真球得等式。续直接升腰。 早期交替球等30条汇入分索引。
 
 - 2026-12-13 17:53:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[四支正腰续算](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 40次复算焦比皆<.1，最高同侧标比.11226。改用异侧轴高。
+
+- 2026-12-13 17:57:08 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[十五层五姿](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 在.16041875重见旧峰1.15896，1289666点实改后.946603 ppm。续全材料与加姿。
