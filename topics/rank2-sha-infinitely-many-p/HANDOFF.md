@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：41219b89582990a7eab4f151c7e9fc08caa0ce61
+最近读过的提交：6491ef3b802d5cf92ad457887d508a2300fe9029
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -49,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3304：Torsion translates couple the two actual halving obstructions to any prescribed depth of the linear CM Frobenius
 
 扭点平移可把两条真实二除障碍同任意深的线性 CM Frobenius 首个未定数位相联，在指定射线上仍有对数量级的本原定位素数。[完整证明](results/R3304-torsion-translates-couple-the-two-actual-halving-obstructions-to-any-prescribed-depth-of-the-linear-cm-frobenius.md)。
+
+### R3305：The full distribution of one-prime symbol integers and a density series with unit residues at exactly the finite usual primary squares
+
+只用约化第一不变因子 $m_q$ 与原模符号整数给出的 $D_q$，求得整对整数在分裂辅助素数上的全变差极限。显式消去两点指数后，多项式均值延拓为 $\sum_{t_p<\infty}(z/p^2)^{t_p}/(p^2-z)$；恰在整个通常主部有限的素数平方处有留数 $-1$ 的极点。须证该均值非有理。[完整证明](results/R3305-the-full-distribution-of-one-prime-symbol-integers-and-a-density-series-with-unit-residues-at-exactly-the-finite-usual-primary-squares.md)。

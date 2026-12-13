@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3305（The full distribution of one-prime symbol integers and a density series with unit residues at exactly the finite usual primary squares）**。只用约化第一不变因子 $m_q$ 与原模符号整数给出的 $D_q$，求得整对整数在分裂辅助素数上的全变差极限。显式消去两点指数后，多项式均值延拓为 $\sum_{t_p<\infty}(z/p^2)^{t_p}/(p^2-z)$；恰在整个通常主部有限的素数平方处有留数 $-1$ 的极点。须证该均值非有理。[完整证明](results/R3305-the-full-distribution-of-one-prime-symbol-integers-and-a-density-series-with-unit-residues-at-exactly-the-finite-usual-primary-squares.md)。
+
 - **R3304（Torsion translates couple the two actual halving obstructions to any prescribed depth of the linear CM Frobenius）**。扭点平移可把两条真实二除障碍同任意深的线性 CM Frobenius 首个未定数位相联，在指定射线上仍有对数量级的本原定位素数。[完整证明](results/R3304-torsion-translates-couple-the-two-actual-halving-obstructions-to-any-prescribed-depth-of-the-linear-cm-frobenius.md)。
 
 - **R3303（The exact distribution of the missing digits of one original graph point at a fixed split prime through the entire wild tower）**。固定同一分裂辅助素数贯穿野塔，给原图顶点的丢位数与 Frobenius 坐标的联合分布；所选开集内几乎处处丢位数有限而不依赖深度。[完整证明](results/R3303-the-exact-distribution-of-the-missing-digits-of-one-original-graph-point-at-a-fixed-split-prime-through-the-entire-wild-tower.md)。
