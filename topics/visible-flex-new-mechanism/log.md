@@ -252,3 +252,5 @@
 - 2026-12-13 15:12:35 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [同一常负K双整圈](results/R940-one-hyperbolic-metric-through-both-complete-crossing-geodesics-and-all-four-moving-walls.md) 连通域穿整赤道、两终帽、两内±1与中横闭环，面积>32.8。二正交交点、主率窗、独立双臂、全价、真宏管三积同在。每个直角双边域总K=π，续四盘。
 
 - 2026-12-13 15:13:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [变号双向延拓](results/R940-a-positive-collar-detects-the-whole-unbordered-geometric-kernel-through-any-number-of-simple-turns.md) 光滑场以能量和奇权估计跨过任多简单变号圈。末正带任开段可张成全部余核，另一段可分开全核。续仅光程检验。
+
+- 2026-12-13 15:14:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[外加密静母](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 143232点.155108D时峰.75504 ppm，焦半径.100359D，未证域内且角移恒像。续非平腰和再扩幅。 非平鞍腰星形余量版碰子午速度下限，改弧长。
