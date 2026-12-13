@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[对径纵圈离开薄层的定量条件](results/R940-opposite-longitudes-on-a-thick-meridian-action-torus-must-escape-position-or-normal-flattening.md)。内压缩角轨的零剪切角齐环面，管 $r=D/10$，任对径纵圈有一点 $|z|>.015r$ 或 $|N_z|>.1$。 若恰共面，则某直段须 $\int\sqrt{-K}\,ds>2.62$；负带有限时某非空有号光长和属 $\pi\mathbb Z$。
+
 [过支撑点的纵向测地圈长](results/R940-a-longitudinal-geodesic-through-a-support-point-needs-more-than-nine-reach-radii.md)。管 $r$ 上与有界侧压缩圈横交奇次的真闭测地圈，若经过支撑点，则长 $>9.01r$。 含斜周期时必 $L^2+Ld_\gamma^2/\int R^{-2}>(9.01r)^2$。
 
 [压缩经向镜面双圈的周长差](results/R940-a-mirror-across-the-compressing-circles-of-a-thick-torus-forces-a-twenty-percent-perimeter-gap.md)。管 $r=D/10$，内压缩经圈横切的真世界镜迫两条纵圈嵌套，内周至多外周 .8，故距角向无关靶误至少 $9/41$。 无镜正交零剪切同靶时，对径纵圈齐处 $.12r$ 薄层不能投影嵌套。

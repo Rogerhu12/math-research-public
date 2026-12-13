@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [对径纵圈离开薄层的定量条件](results/R940-opposite-longitudes-on-a-thick-meridian-action-torus-must-escape-position-or-normal-flattening.md)。内压缩角轨的零剪切角齐环面，管 $r=D/10$，任对径纵圈有一点 $|z|>.015r$ 或 $|N_z|>.1$。
 - [过支撑点的纵向测地圈长](results/R940-a-longitudinal-geodesic-through-a-support-point-needs-more-than-nine-reach-radii.md)。管 $r$ 上与有界侧压缩圈横交奇次的真闭测地圈，若经过支撑点，则长 $>9.01r$。
 - [压缩经向镜面双圈的周长差](results/R940-a-mirror-across-the-compressing-circles-of-a-thick-torus-forces-a-twenty-percent-perimeter-gap.md)。管 $r=D/10$，内压缩经圈横切的真世界镜迫两条纵圈嵌套，内周至多外周 .8，故距角向无关靶误至少 $9/41$。
 - [内在圆环面全频闭合门](results/R940-a-quantitative-all-frequency-closure-test-for-meridian-orbits-of-a-Killing-torus.md)。$r=D/10$，轨线平均法曲率定号，最短轨长≤$2\pi\,1.9r$（横截压缩盘情形放到 $2\pi\,2.78r$），某轨须 $\operatorname{Var}n+\langle m^2\rangle>(.22\langle n\rangle)^2$。
