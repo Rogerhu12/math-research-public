@@ -5,3 +5,5 @@
 ## 新增结论
 
 - [R3491](results/R3491-common-normal-height-and-a-convex-whole-time-test.md) B 的 .972 姿用任意纯法图且初度量改动 ≤.00413 ppb 都过不了 .01。共用初面、逐钟的凸条件若可行则整程 <.009796。
+
+- [R3446](results/R3446-the-entire-early-window-on-the-62-piece-b-grid.md) B 细网早峰全域 <.737 ppb。仅改晚峰后全程 <1.131，去末段 <.737。
