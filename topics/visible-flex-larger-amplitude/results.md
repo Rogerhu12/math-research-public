@@ -1,60 +1,6 @@
 # 结论索引
 
-[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/6d39a82c7a847c6e5ec83c521426baa4ec7e901f/topics/visible-flex-larger-amplitude/results.md). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.
-
-- [R3152](results/R3152-nonlinear-ambient-composition.md) 393 钟整程交替采用单轨道非线性复合及低次位置修正后仍可严格续降。只重复原环境位移不保证单调。
-
-- [R3153](results/R3153-accurate-neighborhood-at-three-quarters.md) R2698 同一初面加 3/4 和两根 2⁻²¹ 接弦，保留十三姿、全程厚度，中心半宽 2⁻⁴⁹ 内全部达标。
-
-- [R3128](results/R3128-common-tube-for-both-native-clocks.md) 197 与 393 钟四族任意时变凸混合保全程厚度，原面至细钟两型的混合按步长严格降峰。
-
-- [R3019](results/R3019-fourth-left-update-on-the-unchanged-b-sphere.md) 原 B 的 [5/8,2/3] 有理整段真峰从 >.54822608 降到 <.54684 ppb，正步混合皆严格下降且保全程厚度。
-
-- [R3154](results/R3154-positive-area-of-straight-contact-rays.md) R3202 修正后，若无两法曲率皆零的活动弯弧，受阻时须有正面积的饱和直线段族。
-
-- [R3158](results/R3158-initial-jacobi-test-and-curvature-reversal.md) 正面积支的 Jacobi 端值与曲率反号检验，适用条件见 R3202。
-
-- [R3162](results/R3162-whole-movie-price-below-25-81-with-fourteen-accurate-positions.md) 在 R2698 初面重标材料后，十四姿、末段和中央达标弧可同时保留，整程厚度不变，误差上界降至 25.81 ppb。
-
-- [R3157](results/R3157-two-extensions-of-the-same-physical-quartic.md) R2698 中央达标闭弧扩至 [.6968020049151551,.7033229950848449]，新增两侧各 <.007885 ppb，接回保十四姿及 R3162 整程界。
-
-- [R3164](results/R3164-exact-convex-tests-on-the-moving-chord.md) 原 393 钟全强度位置每对材料点可用两个小型半正定块精确验整条移动弦，含等号情形。
-
-- [R3166](results/R3166-tighter-whole-time-prices-on-two-fixed-inputs.md) B 原有理运动和八姿版整程均 <12.19 ppb，R2698 十四姿版整程 <21.80 ppb，后者最后一步真峰下降 >10.03 ppb。
-
-- [R3161](results/R3161-fifteen-accurate-positions-and-a-midpoint-neighborhood.md) 在同一 R2698 初面上保留十五姿、R3157、R3153 和末段，新增右中点半宽 2⁻³⁴ 达标邻域，整程仍 <21.80 ppb。
-
-- [R3170](results/R3170-fifteen-interval-drops-and-a-relabeling-witness.md) R2698 的十五段各有 >2.83 ppb 的真峰下降，未替换时刻仍逐时超 4.69 ppb，继续精化须对准有号差。
-
-- [R3174](results/R3174-moving-displacement-price-on-the-late-interval.md) R2698 初面另一条随时间变化的位移在 [.856,.916] 真峰介于 4.03 和 7.80 ppb，逐时比未传输版低 >121.65 ppb。
-
-- [R3178](results/R3178-two-thick-joint-refinements-with-fifteen-marked-positions.md) B 和 R2698 各有三档全程保厚的联合加密。后者同十五姿，整程和三个完整闭区间各自连续两次严格降峰，末档整程 <44 ppb。
-
-- [R3108](results/R3108-static-separation.md) 消去角变量并实测 393 钟的物理校正，最密网仍有 1.812546 ppb。
-
-- [R3140](results/R3140-entire-meridian-hats.md) 两钟整张极盘校正后全程厚度达标，三段持出网 1.450951 ppb。
-
-- [R3168](results/R3168-dense-radial-knots.md) 197 和 393 钟在固定快速衰减预算下容许稠密径向断点，得统一正下降率，尚无数值速率。
-
-- [R3172](results/R3172-polynomial-gradient-semidefinite-prices.md) 393 钟真实移动弦容许变梯度，用 $n+1$ 个标量层的矩阵检验，成对高度误差至多 $25/n^2$ 纳单位。
-
-- [R3176](results/R3176-two-sided-time-approximation.md) 给出 393 钟有限切向字典的整球整时上下界，时间差为显式 $O(1/N)$，不依赖极小标签间距。
-
-- [R3182](results/R3182-eleven-fixed-b-positions-on-three-joint-levels.md) B 上十一姿原位保留，九个整球达标，三档联合加密在整程和两窗各降两次且全厚；另一时间序列六档真实峰值不变。
-
-- [R3165](results/R3165-continuous-extension-through-the-right-knot.md) R2698 的全材料达标闭弧延至 $.7084375+2^{-44}$，整弧腰半距严格下降，保留十五姿、全程厚度与 21.80 ppb 上界。
-
-- [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 在预紧、支撑、结式及 R3202 弯弧排除下，充分小的全时峰值可统一按比例下降。
-
-- [R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
-
-- [R3169](results/R3169-eighteen-accurate-maps-on-the-full-joint-refinement.md) R2698 上新增三处半宽 $2^{-34}$ 的达标邻域。十八姿在整程 <21.80 ppb 版与三档联合加密版中都保留，后者四个域各降两次。
-
-- [R3173](results/R3173-twenty-one.md) 同一 R2698 初面新增三处达标闭域，二十一姿和中央弧同保四域两降。
-
-- [R3167、R3219](notes/2026-12-13-inner-right-schur-cubics.md) 新五姿初面的右内段两种三次运动在两张独立网达标，待整域证明。
-
-- [R3190](results/R3190-mirror-centers.md) 可逐闭镜区独立选支撑点，其余条件保留 R3202 的修正。
+[Complete prior index](https://github.com/Rogerhu12/math-research-public/blob/29d9be5b5a99e4ea655f8846389f69f6486225bd/topics/visible-flex-larger-amplitude/results.md). All results remain at their original paths. See the [question](README.md), [current research](HANDOFF.md) and [open problems](open.md). Recent entries are repeated below.
 
 - [R3198](results/R3198-twenty-ppb-relabel.md) R2698 二十一姿全程降至 <20.18 ppb，原达标区间、位移和全程厚度都保留。
 
@@ -71,3 +17,5 @@
 - [R3179](results/R3179-eleven-interval-geometry-and-the-old-peak.md) B 十一段同时加密，整程及任意时间混合全厚。原峰段第 13 段严格下降 >1.6074 ppb 至 <1.496067 ppb，余十段待验。
 
 - [R3214](results/R3214-intrinsic-bending-law.md) 精确极限在负曲率弯弧满足 $\sqrt{-k}\,g$ 测地线律，第一弯点排除正则零曲率。
+
+- [R3218](results/R3218-remove-the-two-late-dilations.md) B 十三姿与 R2698 二十一姿的联合加密末档整程峰值分别严格降逾 15.04、5.64 ppb，现 <12.19、20.18 ppb。

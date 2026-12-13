@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ba9214ccf25442c8e38e555cc2d5139b017347d7
+Latest README comparison: fabb6bfc14e730c73b01eaaf81a0ec797dd3cf8f
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -63,3 +63,5 @@ Latest README comparison: ba9214ccf25442c8e38e555cc2d5139b017347d7
 [R3179](results/R3179-eleven-interval-geometry-and-the-old-peak.md) B 十一段同时加密，整程及任意时间混合全厚。原峰段第 13 段严格下降 >1.6074 ppb 至 <1.496067 ppb，余十段待验。
 
 [R3214](results/R3214-intrinsic-bending-law.md) 精确极限在负曲率弯弧满足 $\sqrt{-k}\,g$ 测地线律，第一弯点排除正则零曲率。
+
+[R3218](results/R3218-remove-the-two-late-dilations.md) B 十三姿与 R2698 二十一姿的联合加密末档整程峰值分别严格降逾 15.04、5.64 ppb，现 <12.19、20.18 ppb。
