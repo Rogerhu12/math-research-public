@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：49d8e26cefda2f22d2deb4f89a1cd85e112b991d。
+最近已读公开根与本题 README 的提交：00513b2246fe1f9be4d81fbcce6d831ec11d42f5。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,7 @@
 
 [未配准中面到单一g](results/R940-one-fixed-metric-from-unmarked-physical-targets-with-sharp-first-order-transfer-price.md) 位集合距/R=e≤1/2，移标长对数代价≤e+e³/(6−6e²)，一阶尖锐。整列0.9 ppm加换靶尾和≤4.9e−8即守1 ppm；待实证尾和。
 
-[五姿另十二层](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 2536800足共谱.9534662–.9563057 ppm，焦.996000；9/36足v=.0082961角0。仅网点；续全10081角审查和补时。
+[五姿336角新实场](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 41678988项抽核，配对下界1.354309 ppm，焦.998873，最紧对改v=.102893角489。续280及315层离格核。
 
 [五环整时加权法转](results/R940-the-weighted-geodesic-normal-test-on-five-entire-annuli-of-the-gentle-return.md) 全部两标过任意次测地法变迭代，原混合比<.889，腰腰<.943。余截面与四盘。
 

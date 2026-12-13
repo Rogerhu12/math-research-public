@@ -297,3 +297,17 @@ The two uncorrected midpoints start at 110113 and 147449 ppm. The best final met
 | 6 to 9 | 67.69827 | 0.996990722 | 456c0cea35a78a8b0551109f39db49cdf6dabe3a5daf89eec78af58fe1ecb687 |
 
 Of six independent starting positions of the cubic fields with sampled focus above one, five are corrected below one. The remaining violation is on the second piece of the gap from 9 to 11, local time 1/18, radial label .0198, angle .13744467859455345, product 1.0021925065. The worst metric ratio is 85.96184 ppm rounded up, on the second piece from 4 to 6 at local time 5/36. All sampled height and cylinder tests remain strictly negative. The peak in focus falls between the first two times of the linearized fit. Add early interior inequalities on this particular cubic before checking between the lattice sites.
+
+## Checking the corrections across all inherited knot sets
+
+**Numerical evidence.** [Whole 10080 angular grid and restricted physical updates](https://github.com/Rogerhu12/math-research-public/blob/4e78f1de485e5254a9f291386e7d33d0504e8cc8/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/4e78f1de485e5254a9f291386e7d33d0504e8cc8/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49078087484, archive 16668919654 SHA-256 19db73a83d9590a0616e924e3b4db9f015bfe4415986833bd8b1f429f43eaa8c, local-0.npz SHA-256 636bbc46b284945ceeadc3b7546efc7921f69926afd8427a1a6ad18d795e04a1. Keep the eleven layers and add a separate twelfth with 336 angular intervals. Use the full union of old and new radial knots. The two wide scans count both members of each reflected pair on the half grid, including the duplicated middle column. The three independent positions supply five with exchange. The focus column uses .298654.
+
+|Stage|Entries per pose|Pair lower ppm|Chosen upper ppm|Focus|
+|---|---:|---:|---:|---:|
+|Incoming, nine radial offsets|28854684|1.54867648|1.58301929|1.00356719|
+|After 16 updates, restricted table|1162962|1.33140495|1.33151412|.99887299|
+|Same output, thirteen radial offsets|41678988|1.35430923|1.41678759|.99887299|
+
+The broad table uses three center iterations. Its price is in the frame normalized by the middle field, before dividing by the common center's least relative eigenvalue. The restricted table uses 36 and includes its denominator. The independent pair obstruction moves from radial .11230966 at angular index 1689 to .102893 at index 489. The final broad center peak is at .17172 and 2470. The peak focus is at .0123 and 246 both times. This run changes the actual field only on columns selected by support and pressure. It improves the wide check and does not reach one ppm even at the tested pairs. This field differs from both the 280 and 315 branches.
+
+The separate 17-position interval witness search in run 49082592569 stopped at the first scan because the interval polynomial projector hid the two-argument spectral projector. The corrected checks give the interval routine a separate name and write the scan before evaluating the selected witnesses.
