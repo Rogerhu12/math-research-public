@@ -310,3 +310,5 @@
 - R940 已证明 [改靶同五量](results/R940-recentering-one-integral-and-using-the-null-direction-on-seventeen-closed-positions.md) 只移积分平均曲率目标−.0442229150444 ppm，精确同五量后十七姿<89.966 ppm、管>.1000145D₀、材>.3000190D₀。全自由89.794 ppm。续整时。
 
 - R940 已证明 [大系数整带降有限维](results/R940-the-large-coefficient-Airy-system-has-only-a-finite-obstruction-off-one-shifted-arithmetic-set.md) 二次无理光长比，一个均值积分移开离散共振即可，双奇偶、任大低阶项与有界出射回传。续大背景、有限核和一致估计。
+
+- R940 已证明 [任大椭圆端](results/R940-the-positive-strip-can-have-arbitrary-elliptic-coefficients.md) 整带只需正定及边界主反射模≤1，谱移与指标零不变。续真盘与一致界。
