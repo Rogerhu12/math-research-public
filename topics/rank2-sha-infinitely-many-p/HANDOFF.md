@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：7b77c6acc9ee0666bde68587cc976c351a7364cf
+最近读过的提交：b60ab2d057077aeb38c22d171a19c7258dcdee2d
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -45,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3238：Simultaneous rank-one modular visibility over the rationals of the entire original usual Sha at any finite depth
 
 指定的整个原截群初等基在同层的单负号秩一模因子上由有理点逐项实现。通过同源粘合得固定曲线闭嵌入，使通常群的核恰为原 $\Sha[p^a]$。[完整证明](results/R3238-simultaneous-rank-one-modular-visibility-over-the-rationals-of-the-entire-original-usual-sha-at-any-finite-depth.md)。
+
+### R3239：The inverse ordinary point quotient is transcendental over all positive angular tests and the stable primitive field index is odd
+
+在所有正角检验生成的亚纯函数域上，负向真商超越，未取商的两种反向行线性独立。[完整证明](results/R3239-the-inverse-ordinary-point-quotient-is-transcendental-over-all-positive-angular-tests-and-the-stable-primitive-field-index-is-odd.md)。
