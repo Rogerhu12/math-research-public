@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 63f057678ff9e59c21d4bc5b4e4a430075f7257c
+Latest README comparison: fd5950272501a6edfad71c576b39ffbeb8d72952
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -37,3 +37,5 @@ Latest README comparison: 63f057678ff9e59c21d4bc5b4e4a430075f7257c
 [R3138](results/R3138-single-filter-norming-for-the-physical-grams.md) R3203 原网重新采集一组中心二差修正值即可使径角延拓系数 <1.013，含盘图分母。旧的原值峰不能直接套用。
 
 [R3142](results/R3142-uniform-similarity-obstruction-at-two-joint-inputs.md) R2958 与 R3002 上直接沿用原 B 标签的 Y_R，逐时任意相似变换后仍处处在时间上超过 316.05 ppb。达标所需附加导数至少 1.58×10⁻⁷。
+
+[R3120](results/R3120-compact-world-control.md) 原 393 钟整程在紧支撑环境位移的共同预算下保持 reach>.330655。单个修正仍留下相邻高点。

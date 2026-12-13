@@ -43,3 +43,5 @@
 - [R3138](results/R3138-single-filter-norming-for-the-physical-grams.md) R3203 原网重新采集一组中心二差修正值即可使径角延拓系数 <1.013，含盘图分母。旧的原值峰不能直接套用。
 
 - [R3142](results/R3142-uniform-similarity-obstruction-at-two-joint-inputs.md) R2958 与 R3002 上直接沿用原 B 标签的 Y_R，逐时任意相似变换后仍处处在时间上超过 316.05 ppb。达标所需附加导数至少 1.58×10⁻⁷。
+
+- [R3120](results/R3120-compact-world-control.md) 原 393 钟整程在紧支撑环境位移的共同预算下保持 reach>.330655。单个修正仍留下相邻高点。
