@@ -37,10 +37,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3178：Primitive integral norms in any prescribed ordinary wild tower after one base change disjoint from the entire soluble closure
-
-可预先指定原反圆分塔或混合塔。一次与整个可解闭包不交的基变换即给出各层全部原有理方向的整范数及正则模，保持原可解层的挠点、根点与 Kummer 群。纯野塔第 $e$ 层有限见证的次数必被 $p^{e-1}$ 整除，首层本原值非零时须被 $p^e$ 整除。[完整证明](results/R3178-primitive-integral-norms-in-any-prescribed-ordinary-wild-tower-after-one-base-change-disjoint-from-the-entire-soluble-closure.md)。
-
 ### R3179：The tame normalized trace of every individual deep ordinary Heegner logarithm and its exact linear growth rate
 
 单个野标签的普通 Heegner 对数和，经归一取迹得到同一非零逆权值。赋值一致为 $1-b+O_p(1)$，沿每条相容路径偏移最终稳定。[完整证明](results/R3179-the-tame-normalized-trace-of-every-individual-deep-ordinary-heegner-logarithm-and-its-exact-linear-growth-rate.md)。
+
+### R3180：A balanced pair of quadratic rotations specializes the exact ordinary fourth-order test to the fourth Euler primitive of the original elliptic function
+
+两种二次旋转的几何平均在 $p\equiv7\bmod12$ 精确检验普通四阶消失，其他大素竖直整。在参数一特化为原函数的四次 Euler 原函数乘 $4^{-4}$。[完整证明](results/R3180-a-balanced-pair-of-quadratic-rotations-specializes-the-exact-ordinary-fourth-order-test-to-the-fourth-euler-primitive-of-the-original-elliptic-function.md)。
