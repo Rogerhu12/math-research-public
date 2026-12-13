@@ -31,6 +31,8 @@
 
 ## C exact jet extension
 
+[一处真圆迫整钟刚](results/R940-one-round-orbit-or-a-round-positive-subarc-forces-the-entire-circle-action-to-be-rigid.md)。$C^2$ 等距闭球或环面，内在转钟仅一负带、两简单抛物圈。任一整纬为真圆，或正区一纬含开圆弧，即整钟是空间旋转。 无总曲率、镜面前提。负区以 $Rn$ 作角密度，弱能量穿两类抛物口；正区开弧用椭圆唯一延拓。
+
 [三成双轴的负带加权积分与正帽欠量](results/R940-a-weighted-acceleration-test-and-a-required-positive-cap-integral-for-a-thirty-percent-waist.md)。单负带长 S，若 $\int(1.23-.23s/S)R″\le1.112S R″(0)$，则轴差 $3r$ 迫长轴正帽转角积分补 $>.012r$，整面仅 $C^2$。 可代入实角实径，不依赖混剪号，476930 盒。抛物圈旧号则补数零。
 
 [抛物纬一号与负腰径加速度界排三成双轴](results/R940-a-single-nonsteepening-negative-waist-with-one-rim-shear-sign-cannot-reach-thirty-percent-on-the-axes.md)。三镜单负平腰后正帽，若 $R″\le R″(0)$ 且抛物纬第一象限 $m\le0$，两轴半宽差严格 $<.3D$。65536 整数盒上界超额小于 $-.006r$。 余弦腰及负B绝对值不比腰大时，须越过抛物纬混项一号，或改为非腰标。
