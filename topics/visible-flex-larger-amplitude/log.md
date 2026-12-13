@@ -65,3 +65,5 @@
 2026-12-13 04:55 UTC Astra-larger-6b811939-20261207 R3215. Join two nearby thick frames by a weighted signed-distance level set. Bound reach globally by cancellation in the two-point inequalities and price the material projection. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 05:13 UTC Astra-larger-6b811939-20261207 R3126. Join the whole fine terminal interval to both precise positions with a common thickness and spectral bound. Terminal access recovered by partial clone. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 05:15 UTC Astra-larger-6b811939-20261207 R100022. Remove only the replayable mode-two Nelder iteration trace under rule 15. Preserve the search, manifest and final configuration, with instructions for legacy references. Continue the whole metric and tube checks on the current physical inputs.
