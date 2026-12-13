@@ -1,0 +1,527 @@
+name: Solve the physical inverse coordinates and implicit height and price their actual tangent pairs on the original movie
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: ['.github/workflows/larger-6b811939-solve-and-replay-both-true-physical-inverse-and-height-fields-on-the-original-movie.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      OPENBLAS_CORETYPE: 'Haswell'
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - name: Pull main and read the governing README differences
+        shell: bash
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-fit-input
+          run-id: 48899753979
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-secant-movie-3
+          run-id: 48946298906
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          name: canonical-393-physical-position-movie
+          run-id: 48971977412
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-393-closed-basis
+          run-id: 48976802459
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          cat > material393.py <<'MATERIAL'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          
+          import numpy as np
+          from scipy.interpolate import BSpline
+          from scipy.optimize import linprog
+          
+          import minimax as M
+          
+          
+          PPB = 1.e9
+          WIDTH = 2.95
+          EXACT_CENTERS = [(0.023188143078557245, .2630912411596668),
+                           (.3182210240038477, .3182404505891057),
+                           (1.7449465856776434, .7284312019939514)]
+          
+          
+          def digest(p):
+              return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+          
+          from functools import lru_cache
+          @lru_cache(maxsize=1)
+          def assets():
+              root = Path('../compiled')
+              book = json.loads((root/'native393-book.json').read_text())
+              assert all(digest(root/p) == d for p,d in book['sha'].items())
+              seed = Path('seed/secant-movie-3.npz')
+              positions = Path('../upper/canonical-physical-393.npz')
+              assert digest(seed) == book['seed'] and digest(positions) == book['controls']
+              d = dict(np.load(root/'native393-basis.npz'))
+              clocks = d['time']
+              data = np.load(positions)
+              low = np.load(seed)
+              ctrl = (low['feedback'].swapaxes(1,2), data['stage1'], data['stage2'])
+              L,curve,_,_=M.V.geometry()
+              return book,d,ctrl,dict(np.load(root/'native393-anchor.npz')),L,curve,M.FullSurface(L,curve,0.)
+
+          def frozen(index):
+              book,d,ctrl,af,L,curve,initial=assets()
+              clocks=d['time'];t=float(clocks[index])
+              j = index//2
+              def row(z):
+                  if len(z) == 393:
+                      return z[index]
+                  if index%2:
+                      s = (t-clocks[index-1])/(clocks[index+1]-clocks[index-1])
+                      return (1-s)*z[j]+s*z[j+1]
+                  return z[j]
+              fields=[]
+              for i,z in enumerate(ctrl):
+                  n,m=int(d['n'][i]),int(d['m'][i])
+                  c = row(z)
+                  k=d['sk%d'%i]
+                  assert len(k)==n+4 and c.shape==(3*m+1,n)
+                  fields.append((BSpline(k,c.T,3),m))
+              return fields,af['waist'][index],t
+          def material_correction(x,q,fields,anchor):
+              n=len(x);u,ux,uxx=M.cutoff(x,.24)
+              modes=np.arange(129);arg=q[:,None]*modes[None,:]
+              f=np.cos(arg);s=np.sin(arg)
+              out=np.empty((n,6,3))
+              for a in range(3):
+                  h,hq=(s,modes*f) if a==1 else (f,-modes*s)
+                  hqq=-modes**2*h
+                  A,D=anchor[:,a]
+                  z=h@A+x*(h@D);zq=hq@A+x*(hq@D)
+                  out[:,:,a]=np.stack((u*z,ux*z+u*(h@D),u*zq,uxx*z+2*ux*(h@D),
+                                      ux*zq+u*(hq@D),u*(hqq@A+x*(hqq@D))),axis=1)
+              b,bx,bxx=M.cutoff(x,.12);w,wx,wxx=1-b,-bx,-bxx
+              for spline,m in fields:
+                  h,waves=M.harmonic(q,m);c,cp,cpp=[spline(x,j) for j in range(3)]
+                  for a in range(3):
+                      v=h==a
+                      for k,(cx,harm) in enumerate(((c,waves[0]),(cp,waves[0]),(c,waves[1]),
+                                                    (cpp,waves[0]),(cp,waves[1]),(c,waves[2]))):
+                          word=np.sum(cx[:,v]*harm[:,v],axis=1)
+                          out[:,k,a]+=w*word
+                          if k==0:
+                              out[:,1,a]+=wx*word;out[:,3,a]+=wxx*word
+                          elif k==1:
+                              out[:,3,a]+=2*wx*word
+                          elif k==2:
+                              out[:,4,a]+=wx*word
+              return out
+          
+          def pullback_prices(I,Y,J=None):
+              d=Y[:,1:3]
+              if J is not None:d=J.swapaxes(1,2)@d
+              i=I[:,1:3];dl=d-i
+              G=dl@d.swapaxes(1,2)+i@dl.swapaxes(1,2)
+              W=np.linalg.inv(np.linalg.cholesky(i@i.swapaxes(1,2)))
+              R=W@G@W.swapaxes(1,2)*PPB
+              return (R+R.swapaxes(1,2))*.5,W
+          
+          def eigen(z):
+              a,b,c=z.T;mid=(a+c)/2;gap=np.hypot((a-c)/2,b)
+              largest=mid>=0
+              angle=.5*np.arctan2(2*b,a-c)+np.where(largest,0,np.pi/2)
+              return np.abs(mid)+gap,angle,np.where(largest,1.,-1.)
+          
+          from scipy.interpolate import BPoly
+          from scipy.sparse import csr_matrix,diags,vstack
+          from scipy.sparse.linalg import splu
+
+          
+          class ClosedPose:
+              def __init__(self,k):
+                  book,pack,ctrl,af,L,curve,self.I=assets()
+                  fields,anchor,t=frozen(k);self.P=M.FullSurface(L,curve,t)
+                  self.fields,self.anc=fields,anchor
+                  self.t=t;self.k=k;self.positive=True
+                  self.rk=pack['cap_knots'];self.af=af['aff'][k]
+                  self.aff=BPoly.from_derivatives(self.rk,pack['affcap'])
+                  self.caps=[]
+                  for j,(sp,m) in enumerate(fields):
+                      b=pack['cap%d'%j].copy()
+                      for index,jet in book['exact_cap_rim'][j]:
+                          b[-1,:,index]=[v/w for v,w in jet]
+                      self.caps.append((BPoly.from_derivatives(self.rk,b@sp.c),m))
+              def evaluate(self,s,q,grid=None):
+                  s=np.asarray(s);q=np.asarray(q);out=[]
+                  for j in range(0,len(s),320):
+                      ss=s[j:j+320];qq=q[j:j+320];u=self.P(ss,qq) if grid is None else grid[j:j+320].copy()
+                      mask=ss<=M.S.X
+                      if mask.any():u[mask]+=material_correction(ss[mask],qq[mask],self.fields,self.anc)
+                      if not mask.all():
+                          a=~mask;x,ds,dds=M.meridian_radius(ss[a]);x=np.clip(x,0.,self.rk[-1]);v=u[a].copy()
+                          b0,b1,b2=[self.aff(x,nu=h) for h in range(3)]
+                          df=b1*ds;ddf=b2*ds*ds+b1*dds
+                          d=v*b0[:,None,None];d[:,1]+=df[:,None]*v[:,0];d[:,3]+=2*df[:,None]*v[:,1]+ddf[:,None]*v[:,0];d[:,4]+=df[:,None]*v[:,2]
+                          v+=d*self.af
+                          for poly,m in self.caps:
+                              h,w=M.harmonic(qq[a],m);co,cp,cpp=[poly(x,nu=d) for d in range(3)]
+                              cs=cp*ds[:,None];css=cpp*ds[:,None]**2+cp*dds[:,None]
+                              for ii in range(3):
+                                  ids=h==ii
+                                  for row,(z,tr) in enumerate(((co,w[0]),(cs,w[0]),(co,w[1]),(css,w[0]),(cs,w[1]),(co,w[2]))):
+                                      v[:,row,ii]+=np.einsum('ij,ij->i',z[:,ids],tr[:,ids])
+                          u[a]=v
+                      out.append(u)
+                  return np.concatenate(out)
+              def grid(self,s,q):
+                  xx,qq=np.meshgrid(s,q,indexing='ij')
+                  return self.evaluate(xx.ravel(),qq.ravel()).reshape(len(s),len(q),6,3)
+          
+          def transpose(x):return np.swapaxes(x,-1,-2)
+          
+          def geometry(ref,Y):
+              U=ref[:,1:3];dy=Y[:,1:3];W=np.linalg.inv(np.linalg.cholesky(U@transpose(U)));T=W@dy;H=dy-U
+              r=W@(H@transpose(dy)+U@transpose(H))@transpose(W)
+              return W,T,r[:,[0,0,1],[0,1,1]]*PPB
+          
+          from scipy.spatial import cKDTree
+          def metric_data(I,Y,J=None):
+              W,T,R=geometry(I,Y)
+              n=np.cross(Y[:,1],Y[:,2]);n/=np.linalg.norm(n,axis=1)[:,None]
+              b=-2*np.einsum('nki,ni->nk',Y[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
+              if J is not None:
+                  H,_=pullback_prices(I,Y,J)
+                  R=H[:,[0,0,1],[0,1,1]]
+                  b=transpose(J)@b@J
+              B=W@b@transpose(W)
+              return R,B[:,[0,0,1],[0,1,1]],W,T
+
+          def samples(n,m,h):
+              xx=1.6*(1-np.cos(np.pi*(np.arange(n)+h)/n))
+              q0=np.pi/4*(1-np.cos(np.pi*(np.arange(m)+1-h)/m))
+              caps=M.S.X+(M.END-M.S.X)*(np.arange(n//3)+h)/(n//3)
+              points=np.array(EXACT_CENTERS+[(1.3428695083325066,.5106676715947231),(1.7578591820328242,.7337013809772567)])
+              x=np.unique(np.r_[0.,xx,M.S.X,caps,M.END-.00018,points[:,0]])
+              q=np.unique(np.r_[0.,q0,np.pi/2,points[:,1]])
+              return x,q
+
+          from itertools import product
+          from copy import copy
+
+          def waves():
+              base=[v for v in product(range(4),repeat=3) if sum(v)<=3]
+              g=np.random.default_rng(3092)
+              low=1.95*np.array(base)
+              high=np.vstack([k*np.eye(3) for k in (8.,17.,38.,85.)])
+              oblique=g.integers(1,18,size=(9,3)).astype(float)
+              L=np.vstack((low,high,oblique))
+              tv=[(j,k) for k in L[1:] for j in range(3) if k[j] and (np.max(k)<8. or np.count_nonzero(k)==1)]
+              tv.extend((j%3,k) for j,k in enumerate(oblique))
+              axes,K=zip(*tv);axes=np.array(axes);K=np.array(K)
+              n=len(K);m=len(L)
+              costs=np.zeros((4,n+m));costs[0,:n]=4+np.linalg.norm(K,axis=1)
+              costs[1,n:]=1.;costs[2,n:]=np.linalg.norm(L,axis=1)
+              costs[3,n:]=costs[2,n:]**2
+              return axes,K,L,costs,np.array([78.,28.,96.,38000.])
+
+          AX,WS,HS,COST,LIMIT=waves()
+          N=len(AX)
+          WAVE_DIM=COST.shape[1]
+
+          def trig_values(Y,K,axis=None,grad=True):
+              arg=Y[:,None]*K
+              A=np.cos(arg);B=-np.sin(arg)
+              if axis is not None:
+                  z=np.arange(len(axis))
+                  A[:,z,axis],B[:,z,axis]=(-B[:,z,axis],A[:,z,axis])
+              values=A.prod(axis=2)
+              if not grad:return values
+              for i in range(3):B[:,:,i]*=K[:,i]*A[:,:,(i+1)%3]*A[:,:,(i+2)%3]
+              return values,B
+
+          def normal(d):
+              n=np.cross(d[:,0],d[:,1]);return n/np.linalg.norm(n,axis=1)[:,None]
+
+          def second(Y,n):
+              return np.einsum('nkj,nj->nk',Y[:,3:],n)[:,[0,1,1,2]].reshape(-1,2,2)
+
+          def fixed_columns(I):
+              W,E,_=geometry(I,I);n=normal(E)
+              b=W@second(I,n)@transpose(W)
+              J=[]
+              for j in range(0,len(I),1024):
+                  s=slice(j,j+1024);f,d=trig_values(I[s,0],WS,AX)
+                  gradients=E[s]@transpose(d)
+                  A=E[s][:,:,AX][:,:,None,:]*gradients[:,None,:,:]+b[s,:,:,None]*(n[s][:,AX]*f)[:,None,None,:]
+                  J.append((-A-A.swapaxes(1,2))[:,[0,0,1],[0,1,1]])
+              return np.concatenate(J)
+
+          def model(model0,x,q):
+              return M.row_grid(model0,x,q).reshape(-1,6,3)
+
+          def gram_design(I,Y,cols):
+              R,B,_,_=metric_data(I,Y)
+              H=trig_values(Y[:,0],HS,grad=False)
+              return R,np.concatenate([cols,B[:,:,None]*H[:,None]],axis=2)
+
+          def fit(R,J,x,q,start=None):
+              n=J.shape[2];v=np.zeros(n) if start is None else start.copy()
+              def eval_at(v):return R+np.einsum('nij,j->ni',J,v)
+              cost=lambda E:eigen(E)[0]
+              z=eval_at(v);score=float(cost(z).max())
+              best=v.copy();rows=[];lower=[];history=[]
+              cell=np.minimum(18,(x*4).astype(int))*10+np.minimum(9,(q*6.3).astype(int))
+              def add(E,number,regions):
+                  p,a,s=eigen(E)
+                  ids=np.argpartition(p,-number)[-number:]
+                  if regions:
+                      order=np.lexsort((-p,cell));u=cell[order];ids=np.unique(np.r_[ids,order[np.r_[True,u[1:]!=u[:-1]]]])
+                  d=s[ids,None]*np.column_stack((np.cos(a[ids])**2,np.sin(2*a[ids]),np.sin(a[ids])**2))
+                  rows.append(np.einsum('ni,nij->nj',d,J[ids]))
+                  lower.append(-np.einsum('ni,ni->n',d,R[ids]))
+              add(z,70,True)
+              for it in range(23):
+                  A=np.concatenate(rows)
+                  cons=np.vstack((np.column_stack((A,-A,-np.ones(len(A)))),np.column_stack((COST,COST,np.zeros(len(COST))))))
+                  obj=np.r_[np.ones(2*n)*2.e-7,1.]
+                  sol=linprog(obj,A_ub=cons,b_ub=np.r_[np.concatenate(lower),LIMIT],bounds=(0,None),method='highs')
+                  if not sol.success:
+                      print('LP_STOP_AT_LAST_FEASIBLE',sol.message,flush=True);break
+                  w=sol.x[:n]-sol.x[n:-1];z1=eval_at(w)
+                  candidates=[]
+                  for h in (1.,.7,.45,.25,.12,.06,.03,.015,.006,.002,.0006,.00015,.00003,0.):
+                      value=float(cost(z+h*(z1-z)).max());candidates.append((value,h))
+                  val,h=min(candidates);v=v+h*(w-v);z=eval_at(v)
+                  if val<score:best=v.copy();score=val
+                  history.append([len(A),float(sol.x[-1]),score,h])
+                  if score-sol.x[-1]<.0002:break
+                  add(z1,42,it%6==5);add(z,26,False)
+              best=np.rint(best*2.**32)/2.**32
+              assert np.all(COST@abs(best)<LIMIT+1.e-4)
+              return best,history
+
+          def mixed_native(models,w):
+              # Interpolate the full underlying Fourier model, using the stored physical
+              # stamps for the seven coefficient evaluations on this clock interval.
+              def combine(seq):
+                  return seq[0]+sum(r*(z-seq[0]) for r,z in zip(w[1:],seq[1:]))
+              M0=copy(models[0]);H=copy(models[0].shoulder)
+              H.rows=[combine([z.shoulder.rows[h] for z in models]) for h in range(3)]
+              H.base=combine([z.shoulder.base for z in models])
+              M0.shoulder=H;M0.coeff=combine([z.coeff for z in models])
+              M0.disk=combine([z.disk for z in models])
+              return M0
+
+          @lru_cache(maxsize=4)
+          def pose(k):
+              return ClosedPose(k)
+
+          @lru_cache(maxsize=2)
+          def stamps(k):
+              _,pack,ctrl,af,L,curve,_=assets()
+              return [M.FullSurface(L,curve,float(t)) for t in pack['stamps'][k]]
+
+          def time_body(k,u):
+              _,pack,ctrl,af,L,curve,_=assets();a,b=pack['time'][k:k+2]
+              T=M.FullSurface(L,curve,float(a+u*(b-a)))
+              nodes=.5*(1-np.cos(np.pi*np.arange(7)/6));nodes[[0,-1]]=0.,1.
+              w=[np.prod([(u-z)/(h-z) for i,z in enumerate(nodes) if i!=j]) for j,h in enumerate(nodes)]
+              return T,mixed_native(stamps(k),w)
+
+          S=19/30
+
+          class Mesh:
+              def __init__(self,n,m,h,design=False):
+                  x,q=samples(n,m,h)
+                  self.x=x;self.q=q
+                  self.a,self.b=[z.ravel() for z in np.meshgrid(x,q,indexing='ij')]
+                  self.initial=assets()[-1]
+                  self.I=model(self.initial,x,q)
+                  if design:self.cols=fixed_columns(self.I)
+              @lru_cache(maxsize=6)
+              def knot(self,k):
+                  Y=pose(k);X=model(Y.P,self.x,self.q)
+                  Z=Y.evaluate(self.a,self.b,X);return X,Z-X
+              def frame(self,k,u):
+                  X,C=self.knot(k)
+                  if not u:return X+S*C
+                  _,D=self.knot(k+1);true,poly=time_body(k,u)
+                  A=model(true,self.x,self.q);B=model(poly,self.x,self.q)
+                  return A+S*((B-A)+(1-u)*C+u*D)
+
+          def dot(u,v):return np.einsum('ni,ni->n',u,v)
+
+          def tangent(I,W,E,v):
+              n=normal(E);dn=-(W@second(I,n)@transpose(W))@E
+              M0=np.zeros((len(I),3));M1=np.zeros_like(E)
+              f,g=trig_values(I[:,0],WS,AX)
+              for j in range(3):
+                  ix=AX==j;M0[:,j]=f[:,ix]@v[ix];M1[:,:,j]=np.einsum('nki,ni->nk',E,np.einsum('nai,a->ni',g[:,ix],v[ix]))
+              a=dot(M0,n);b=np.einsum('nki,ni->nk',M1,n)+np.einsum('nki,ni->nk',dn,M0)
+              return M0-a[:,None]*n,M1-b[:,:,None]*n[:,None]-a[:,None,None]*dn
+
+          def projection(initial,I,X,Q,W,E,v):
+              V,dV=tangent(I,W,E,v/PPB)
+              U=I[:,0]+V;x=X.copy();q=Q.copy()
+              for it in range(3):
+                  Z=I if it==0 else initial(x,q)
+                  U0=U-Z[:,0];D=Z[:,1:3]
+                  hess=D@transpose(D)-second(Z,U0)
+                  inv=np.linalg.inv(hess)
+                  grad=np.einsum('nki,ni->nk',D,U0)
+                  if it==2:break
+                  delta=np.einsum('nij,nj->ni',inv,grad)
+                  x=np.clip(x+delta[:,0],0.,M.END);q=np.clip(q+delta[:,1],0.,np.pi/2)
+              exact=(E+dV)@transpose(D)@inv@D
+              prices=-(E@transpose(dV)+dV@transpose(E))*PPB
+              return Z[:,0],exact,prices,float(np.max(abs(grad))),float(np.max(np.linalg.norm(dV,axis=(1,2))))
+
+          def ray(Y,W,z):
+              T=W@Y[:,1:3];n=normal(T);g=T@transpose(T)
+              dn=-(W@second(Y,n)@transpose(W))@np.linalg.inv(g)@T
+              f=trig_values(Y[:,0],HS,grad=False)@z/PPB;h=f.copy()
+              for it in range(3):
+                  world=Y[:,0]+h[:,None]*n
+                  field,D=trig_values(world,HS)
+                  value=field@z/PPB
+                  if it==2:break
+                  h=value
+              a=np.einsum('nki,k->ni',D,z)/PPB
+              U=T+h[:,None,None]*dn
+              dh=np.einsum('nki,ni->nk',U,a)/(1-dot(a,n))[:,None]
+              priced=(T@transpose(dn)+dn@transpose(T))*(f*PPB)[:,None,None]
+              return world,U+dh[:,:,None]*n[:,None],priced,float(np.max(abs(value-h)))
+
+          def physical(mesh,Y,ctrl):
+              I=mesh.I;old=[];actual=[];linear=[];quality=np.zeros(7)
+              for j in range(0,len(I),320):
+                  s=slice(j,j+320);F=I[s];V=Y[s]
+                  W,E,_=geometry(F,F)
+                  A,D,R,err,norm=projection(mesh.initial,F,mesh.a[s],mesh.b[s],W,E,ctrl[:N])
+                  B,U,K,err2=ray(V,W,ctrl[N:])
+                  orig,_=pullback_prices(F,V)
+                  a=U-D;L=np.linalg.inv(np.linalg.cholesky(D@transpose(D)))
+                  HH=L@(a@transpose(U)+D@transpose(a))@transpose(L)*PPB
+                  H=(HH+transpose(HH))*.5
+                  prediction=orig+K+R
+                  raw,exact,est=[eigen(M0[:,[0,0,1],[0,1,1]])[0] for M0 in (orig,H,prediction)]
+                  old.append(raw);actual.append(exact);linear.append(est)
+                  quality=np.maximum(quality,[err,err2,norm,np.max(abs(est-exact)),np.max(np.linalg.norm(A-F[:,0],axis=1)),np.max(np.linalg.norm(B-V[:,0],axis=1)),float(np.max(abs(H-prediction)))])
+              raw=np.concatenate(old);true=np.concatenate(actual);pred=np.concatenate(linear)
+              def at(p):
+                  i=int(np.argmax(p))
+                  return [float(p[i]),float(mesh.a[i]),float(mesh.b[i])]
+              return dict(base=at(raw),true=at(true),forecast=at(pred),diagnostic=quality.tolist(),rms=float(np.sqrt(np.mean(true**2))),disk=float(np.max(true[mesh.a>=M.S.X])),waist=float(np.max(true[mesh.a==0.])))
+
+          def main():
+              _,pack,ctrl,af,L,curve,ref=assets();ts=pack['time']
+              lo,hi=[int(np.argmin(abs(ts-t))) for t in (.0133805901580126,.014759841956455619)]
+              assert lo>0 and hi<392
+              monitor=Mesh(77,38,.376);coarse=[];scores=np.zeros(393)
+              # Recompute the unmodified 19/30 path over every interval before choosing
+              # where to activate new fields. Every unselected clock keeps zero controls.
+              for k in range(393):
+                  for u in ((0.,.5) if k<392 else (0.,)):
+                      Y=monitor.frame(k,u);H,_=pullback_prices(monitor.I,Y)
+                      p,ang,sign=eigen(H[:,[0,0,1],[0,1,1]]);i=int(np.argmax(p));val=float(p[i])
+                      scores[k]=max(scores[k],val)
+                      if u:scores[k+1]=max(scores[k+1],val)
+                      coarse.append([k,u,val,float(monitor.a[i]),float(monitor.b[i])])
+                  if k%20==0:print('SCAN_REAL_393',k,coarse[-1],flush=True)
+              active=sorted(set(range(lo,hi+1))|set(map(int,np.argsort(-scores[1:-1])[:8]+1)))
+              train=Mesh(197,92,.421,True)
+              coeff=np.zeros((393,WAVE_DIM));fits=[]
+              for k in active:
+                  Y=train.frame(k,0.);R,J=gram_design(train.I,Y,train.cols)
+                  v,h=fit(R,J,train.a,train.b);coeff[k]=v
+                  fits.append(dict(k=k,history=h,peak=float(np.max(eigen(R)[0])),budget=(COST@abs(v)).tolist()))
+                  print('JOINT_INVERSE_AND_IMPLICIT_FIT',k,ts[k],h[-1:] or ['zero'],fits[-1]['budget'],flush=True)
+              support=sorted(set(active)|{k-1 for k in active})
+              postscan=[]
+              for k,u,p0,_,_ in coarse:
+                  v=coeff[k] if u==0 else (1-u)*coeff[k]+u*coeff[k+1]
+                  p1=physical(monitor,monitor.frame(k,u),v)['true'][0] if np.any(v) else p0
+                  postscan.append([k,u,p1])
+              print('ENTIRE_785_FRAME_POSTSCAN',max(r[2] for r in coarse),max(r[2] for r in postscan),flush=True)
+              held=[]
+              for lev,n,m,h,U in [(1,243,112,.831,(0.,.263,.5,.787)),(2,389,183,.236,(0.,.5))]:
+                  mesh=Mesh(n,m,h)
+                  for k in support:
+                      for u in U:
+                          Y=mesh.frame(k,u);v=(1-u)*coeff[k]+u*coeff[k+1]
+                          info=physical(mesh,Y,v)
+                          info.update(level=lev,k=k,u=u)
+                          held.append(info)
+                          print('INVERSE_AND_LEVEL_SET_PHYSICAL',lev,k,u,info,flush=True)
+              npz=Path('physical-level-coordinates.npz')
+              np.savez_compressed(npz,time=ts,coeff=coeff,axes=AX,wave=WS,height=HS)
+              result=dict(active=active,support=support,coarse=coarse,postscan=postscan,fits=fits,held=held,archive=digest(npz))
+              out=Path('physical-level-coordinates.json');out.write_text(json.dumps(result,separators=(',',':'))+'\n')
+              print('INVERSE_PHYSICAL_REAL_HEIGHT',max(r[2] for r in coarse),[[max(r[key][0] for r in held if r['level']==j) for key in ('base','true')] for j in (1,2)],digest(out),flush=True)
+          if __name__=='__main__':main()
+          MATERIAL
+          python -m py_compile material393.py
+          python -u material393.py &
+          child=$!
+          while kill -0 "$child" 2>/dev/null; do
+            for j in $(seq 1 250); do
+              if ! kill -0 "$child" 2>/dev/null; then break; fi
+              sleep 9
+            done
+            if kill -0 "$child" 2>/dev/null; then
+              (
+                cd "$RUNNER_TEMP/readout-repo"
+                until git pull --rebase origin main; do sleep 10; done
+                git diff --exit-code 0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6 origin/main -- README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md
+                echo "READ_HEAD $(git rev-parse origin/main)"
+              )
+            fi
+          done
+          wait "$child"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: physical-ambient-level-and-inverse
+          path: |
+            ${{ runner.temp }}/data/physical-level-coordinates.*
+            ${{ runner.temp }}/data/material393.py
