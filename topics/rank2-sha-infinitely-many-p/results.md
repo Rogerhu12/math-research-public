@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3038（The prescribed halfway conjugate has zero entire usual Sha and is the full local point lattice through every wild layer）**。对 $p\equiv1\bmod12$ 且 $L(A^{(p)},1)\ne0$ 的大素数（含密度 $1/32$），指定半移角色每层通常主部为零，整点轨道给全部局部格。原曲线野层到添 $\sqrt p$ 的通常 Selmer 与主部限制为同构。[完整证明](results/R3038-the-prescribed-halfway-conjugate-has-zero-entire-usual-sha-and-is-the-full-local-point-lattice-through-every-wild-layer.md)。
+
 - **R3037（Exact separation of the global Heegner index and localization, including the entire finite capitulation correction）**。目标整点塔的迹逆限在参考坐标中恰为 $(g)$，原商精确分解 $V=gh$、$T\mid g$。以有限余格 $C_*$ 同时恢复每层全局点指数、定位指数和整个主部的主化核。全局剩余轨道缺损为 $\lambda(h)+\dim C_*/p$。[完整证明](results/R3037-exact-separation-of-the-global-heegner-index-and-localization-including-the-entire-finite-capitulation-correction.md)。
 
 - **R3036（The exact symplectic Fourier self-duality of the original elliptic function and its unit at every nonzero additive frequency）**。原有理椭圆函数在完整加法挠点网格上有显式辛 Fourier 自对偶。短导子族每个非零频率在研究素数处为单位，卷积在加法增广分量上可逆。[完整证明](results/R3036-the-exact-symplectic-fourier-self-duality-of-the-original-elliptic-function-and-its-unit-at-every-nonzero-additive-frequency.md)。
