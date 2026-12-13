@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2865（Arbitrary independent physical pair values at every large study prime while both axes vanish and the complete mixed sum retains its law）**。固定任意 $h$，对两型全部充分大 $p$ 及每层，可任意指定 $h$ 对相反方向的位置及各对真实读数，两个通常一阶障碍全零，完整二元矩仍有 $\min(a,v+\nu_a Z)$ 的精确条件律。不同新素处的 Steinberg 分量分别提供满迹变化，利用完美群与可解控制域分离。[完整证明](results/R2865-arbitrary-independent-physical-pair-values-at-every-large-study-prime-while-both-axes-vanish-and-the-complete-mixed-sum-retains-its-law.md)。
+
 - **R2864（A fixed non-genus CM reading fails the first local norm test on a positive-density Frobenius class and its reflections generate almost linear tame obstruction）**。固定非属支 CM 比值在一个正密度 Frobenius 类的首个驯层已非局部范数。取足够大的固定辅助素数，反射比值生成的剩余群在该类几乎处处超过 $p^{1-\epsilon}$，与整球变换给出的全局范数区分开。[完整证明](results/R2864-a-fixed-non-genus-cm-reading-fails-the-first-local-norm-test-on-a-positive-density-frobenius-class-and-its-reflections-generate-almost-linear-tame-obstruction.md)。
 
 - **R2863（The nonstrong native prime layer of the fixed global sequence and an unbounded rank of rational correction factors）**。对非强旧型的分裂素壳，真实复合读数分解出正有理范数修正。固定一个旧型即有任意多乘法独立的修正因子，模大素数次幂亦独立，未修正的非零读数可完全来自这些因子。[完整证明](results/R2863-the-nonstrong-native-prime-layer-of-the-fixed-global-sequence-and-an-unbounded-rank-of-rational-correction-factors.md)。
