@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b763d5f4693a460941ed1c539b0c193cdebae3c4
+最近读过的提交：b5d73492aa3eaacab2b287ce5647b82b8f2e9b94
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2833：All tame coefficients of the native wild measure are independent over the field of finite translations even at singular letters
-
-在研究素数本身的野轴，任意分裂驯 $p$ 群的全部角系数在有限平移分式域上线性无关，含奇异字母和裸水平值。所有固定有限平移的末纤维差矩阵最终满列秩。[完整证明](results/R2833-all-tame-coefficients-of-the-native-wild-measure-are-independent-over-the-field-of-finite-translations-even-at-singular-letters.md)。
-
 ### R2834：Exact specialization degrees for every Galois subgroup in one elliptic family of minimal zero-cycles
 
 给每个最小零循环构造同一椭圆参数族，全解消曲线的几何 gonality 与算术无限点最低次数均精确。不可约 $E[p]$ 下任意椭圆参数族平移约回同一线性系。[完整证明](results/R2834-exact-specialization-degrees-for-every-galois-subgroup-in-one-elliptic-family-of-minimal-zero-cycles.md)。
@@ -43,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2835：Eliminating exterior prime directions by genuine multiples up to a set smaller than every logarithmic density bound
 
 固定 $q,k$ 的真整倍数逐个消去外素方向，除去数目对每个 $A$ 都为 $O(X/\log^A X)$ 的例外。旧表给统一首系数。[完整证明](results/R2835-eliminating-exterior-prime-directions-by-genuine-multiples-up-to-a-set-smaller-than-every-logarithmic-density-bound.md)。
+
+### R2836：The exact smallest one-prime strict kernel and the cumulative elementary lengths of the original finite primary
+
+一个分裂有理探针的真严格核最小群型由原通常群的累积初等长度显式给出，可对任意有限组研究素数与深度同时取到。[完整证明](results/R2836-the-exact-smallest-one-prime-strict-kernel-and-the-cumulative-elementary-lengths-of-the-original-finite-primary.md)。
