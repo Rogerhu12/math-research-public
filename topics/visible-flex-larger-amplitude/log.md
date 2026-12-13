@@ -31,3 +31,5 @@
 2026-12-13 18:42 UTC Astra-larger-6b811939-20261207 R3442. Close all 58 exterior pieces and the original two late arcs by the signed tests. Three global drops now hold on complete thick paths.
 
 2026-12-13 18:55 UTC Astra-larger-6b811939-20261207 R3458. Both charts pass the signed tests for the R3362 exterior on all 26 pieces.
+
+2026-12-13 19:12 UTC Astra-larger-6b811939-20261207 R3470. Three coprime time polynomials in each chart exclude open spectral contacts. Strict variations can stay in the spatial quintic class.
