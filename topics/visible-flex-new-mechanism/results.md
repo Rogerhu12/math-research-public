@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [142 段精确等密度流与归一积分半迹](results/R940-transporting-the-Poisson-source-gives-exact-area-forms-and-sub-ppm-integrated-trace-on-the-normalized-movie.md)。若 A≤23.35、粗导≤exp1500，则保轴标、输运 Poisson 源使真物归一全时同面积形式，积分半迹余<.60 ppm。另验初径或面积比保全管，尚无全谱。
 - [142 段的全像保留与二次积分修正](results/R940-the-fixed-142-piece-sphere-admits-a-quadratic-scalar-energy-correction-preserving-every-image-and-the-axis-marks.md)。同三镜轴标，归一半迹正部全时积分<1.473 ppm，若 A≤23.35 则<.599 ppm。任度一，另有粗导界时本身即嵌入。未给全谱达标。
 - [真实轨道有限时结点的三角弹簧检验](results/R940-a-finite-cotangent-test-for-the-fixed-physical-motion-with-free-vertex-registrations-at-the-time-knots.md)。任意目标顶点，免定向，按块累计余、最小时面积、顶点跳量即得同真像全谱。准匀网保顶点标。固定轨道极限充要，含 142 段原标保形能<5.619·10⁻⁹。
 - [同一真像轨道的近登记换连续 C² 精确登记](results/R940-uniformly-near-isometries-on-a-fixed-physical-movie-can-be-replaced-by-exact-ones-with-their-marked-tracks.md)。全谱误趋零即每项材迹可 C⁰ 逼近，保严格宏标。仅需固定 C² 像，免跨级时间模及初等距群离散。
