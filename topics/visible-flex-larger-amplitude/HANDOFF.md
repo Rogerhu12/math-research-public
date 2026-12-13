@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 6f80616267e46c35efce99c8bd6e95f2b27cf3c0
+Latest README comparison: ad4dc8bd039e37fb7c3a721a2ef63cb4f84d4843
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4608c4be6b84ba75dda2d398227b287fb888e1ef/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -29,3 +29,5 @@ Latest README comparison: 6f80616267e46c35efce99c8bd6e95f2b27cf3c0
 [R3112](results/R3112-exact-bounded-height-interpolation.md) R3088 的有界高度插值改为含梯度的充要条件，可精确转为锥约束并与 R3104 的连续时间检验合并。
 
 [R3071](results/R3071-fixed-material-direction-through-the-whole-motion.md) R2698 和 R3018 度量下分别有全时同方向欠长。R3074 同一初面整时真峰比未传输的有理版本低超过 115.179 ppb。
+
+[R3116](results/R3116-full-strength-sector-reach.md) R2151 同度量 393 钟满步与居中相似体已过全程 reach>.33066，真峰比原运动下降 >.60124 ppb，整面整时 <2.01889939 ppb。

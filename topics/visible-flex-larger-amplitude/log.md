@@ -79,3 +79,5 @@
 2026-12-13 02:32 UTC Astra-larger-6b811939-20261207 R3112. Established a lossless bounded height interpolation criterion and an equivalent conic test for simultaneous chords within any ball. Continue the whole metric and tube checks on the current physical inputs.
 
 2026-12-13 02:36 UTC Astra-larger-6b811939-20261207 R3071. Propagated two physical directional witnesses through all time, obtaining a lower bound on the correction and a strict peak decrease on one fixed metric. Continue the whole metric and tube checks on the current physical inputs.
+
+2026-12-13 02:46 UTC Astra-larger-6b811939-20261207 R3116. Proved simultaneous signed curvature control for the full 393-position step and its positive similarity on the fixed original metric. The entire motion now has both its error and tube bounds. Continue the whole metric and tube checks on the current physical inputs.
