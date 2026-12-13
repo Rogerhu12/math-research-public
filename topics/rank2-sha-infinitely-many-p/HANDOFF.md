@@ -32,14 +32,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R2866：The complete usual group in a class field of one twisted division point and a totally real abelian field
-
-固定负六扭点 $(-6,36)$，以虚二次类域论将紧障碍压为一维。通常 $\Sha[p^m]$ 整层是次数 $p^{2b}\varphi(p^b)$ 的单扭点与实阿贝尔域合成域的普通类群之商；$b=m+j$ 时可令至 $2p^{j+1}-4p^{(j+1)/2}$ 的素数全分裂。[完整证明](results/R2866-the-complete-usual-group-in-a-class-field-of-one-twisted-division-point-and-a-totally-real-abelian-field.md)。
-
-### R2867：A calibration-free six-shell ordinary derivative on an active nonstrong ray
-
-在非强活跃旧型上，连续两组三壳的对数相减，消去有理范数修正及高层校正，模 $l^{r-1}$ 读出原普通一导的显式倍数。驯角每第三层无需修正。[完整证明](results/R2867-a-calibration-free-six-shell-ordinary-derivative-on-an-active-nonstrong-ray.md)。
-
 ### R2868：Full Kummer rank of fixed non-genus CM readings over the entire field unramified at one prime, with independent calibration in the original split angle
 
 非属支固定 CM 比值的 $w$ 个平移在所有于 $w$ 未分歧扩张的合成域之上，仍在每个充分大素数处有满秩 $w-1$ 的 Kummer 像；原正则角上的像群几乎处处有接近一次幂的阶下界。[完整证明](results/R2868-full-kummer-rank-of-fixed-non-genus-cm-readings-over-the-entire-field-unramified-at-one-prime-with-independent-calibration-in-the-original-split-angle.md)。
+
+### R2869：At short first conductors all but one of arbitrarily many fixed unit pairs admit independent second-prime values
+
+在 $p=P^+(q-1)>X^\theta,\ \theta>2/3$ 的保留短族，除 $o(X/\log X)$ 项外，任意预定数目的固定方向对可同时给出互异非零位置与首导子单位；其中至多舍弃一对，其余在第二枚对合素数上可独立指定真值，完整和仍服从原条件律。关键先以两新部的行列式消去共同水平分母，再用平方根界。[完整证明](results/R2869-at-short-first-conductors-all-but-one-of-arbitrarily-many-fixed-unit-pairs-admit-independent-second-prime-values.md)。

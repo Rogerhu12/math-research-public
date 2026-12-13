@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2869（At short first conductors all but one of arbitrarily many fixed unit pairs admit independent second-prime values）**。在 $p=P^+(q-1)>X^\theta,\ \theta>2/3$ 的保留短族，除 $o(X/\log X)$ 项外，任意预定数目的固定方向对可同时给出互异非零位置与首导子单位；其中至多舍弃一对，其余在第二枚对合素数上可独立指定真值，完整和仍服从原条件律。关键先以两新部的行列式消去共同水平分母，再用平方根界。[完整证明](results/R2869-at-short-first-conductors-all-but-one-of-arbitrarily-many-fixed-unit-pairs-admit-independent-second-prime-values.md)。
+
 - **R2868（Full Kummer rank of fixed non-genus CM readings over the entire field unramified at one prime, with independent calibration in the original split angle）**。非属支固定 CM 比值的 $w$ 个平移在所有于 $w$ 未分歧扩张的合成域之上，仍在每个充分大素数处有满秩 $w-1$ 的 Kummer 像；原正则角上的像群几乎处处有接近一次幂的阶下界。[完整证明](results/R2868-full-kummer-rank-of-fixed-non-genus-cm-readings-over-the-entire-field-unramified-at-one-prime-with-independent-calibration-in-the-original-split-angle.md)。
 
 - **R2867（A calibration-free six-shell ordinary derivative on an active nonstrong ray）**。在非强活跃旧型上，连续两组三壳的对数相减，消去有理范数修正及高层校正，模 $l^{r-1}$ 读出原普通一导的显式倍数。驯角每第三层无需修正。[完整证明](results/R2867-a-calibration-free-six-shell-ordinary-derivative-on-an-active-nonstrong-ray.md)。
