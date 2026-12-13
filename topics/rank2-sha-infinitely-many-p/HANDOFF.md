@@ -37,10 +37,10 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3176：The geometric average has a complex slit continuation but true horizontal poles approach its factorial specialization at every prime
-
-几何平均逆在复平面有割线延拓，但每个有限素处均有真实横向极点趋向阶乘特化。[完整证明](results/R3176-the-geometric-average-has-a-complex-slit-continuation-but-true-horizontal-poles-approach-its-factorial-specialization-at-every-prime.md)。
-
 ### R3177：Differential independence of all mixed prime inverses and the precise local pole filtration of the original source
 
 原 $G$ 在任意多个不同 CM 素理想处的各种混合差分逆，经部分分式去掉平凡关系后，在全部同源函数域加 $z$ 上微分代数独立。各生成元模 $p^2$ 本原时，带 Laurent 分子 $P$ 的混合逆在 Néron 参数整，当且仅当总深度减 $P$ 沿真对数方向的阶不超过原中心阶。[完整证明](results/R3177-differential-independence-of-all-mixed-prime-inverses-and-the-precise-local-pole-filtration-of-the-original-source.md)。
+
+### R3178：Primitive integral norms in any prescribed ordinary wild tower after one base change disjoint from the entire soluble closure
+
+可预先指定原反圆分塔或混合塔。一次与整个可解闭包不交的基变换即给出各层全部原有理方向的整范数及正则模，保持原可解层的挠点、根点与 Kummer 群。纯野塔第 $e$ 层有限见证的次数必被 $p^{e-1}$ 整除，首层本原值非零时须被 $p^e$ 整除。[完整证明](results/R3178-primitive-integral-norms-in-any-prescribed-ordinary-wild-tower-after-one-base-change-disjoint-from-the-entire-soluble-closure.md)。
