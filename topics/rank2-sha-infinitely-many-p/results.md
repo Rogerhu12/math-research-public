@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2879（One rational Euler exponential with the tame order removed at every strong prime simultaneously）**。固定一个系数及倒数系数皆有界的有理 Euler 级数，在所有强素处同时消去驯角；普通一导估值 $\tau_q$ 有限时首个非整下标恰为 $q^{\tau_q+2}$，无限则全整。正比例外素上有独立的收敛半径损失。[完整证明](results/R2879-one-rational-euler-exponential-with-the-tame-order-removed-at-every-strong-prime-simultaneously.md)。
+
 - **R2878（The Bockstein of a tame genus character raises the orders of all strict usual factors in one degree-$p^{2m}$ field）**。逆标记在多个辅助素位分别吸收显式属特征的 Bockstein，若严格群为 $\bigoplus\mathbf Z/p^{a_i}$，则相对次数 $p^{2m}$ 的单域普通类群可商出 $\bigoplus\mathbf Z/p^{m+a_i}$。新增深度由各射线属特征的低位见证。[完整证明](results/R2878-the-bockstein-of-a-tame-genus-character-raises-the-orders-of-all-strict-usual-factors-in-one-degree-p-to-the-two-m-field.md)。
 
 - **R2877（A uniform nonzero cusp coefficient of the actual square-level new form for the first angular logarithm）**。对原首角完整对数权的 $q^2$ 新形式，只要首导子 Artin 表在特征零非零，所有充分大 $p\mid q-1$ 均有同一连通分支上有界正下标的尖点系数为单位。两种标记轴消除固定小整数的幂剩余例外，真实模形式的平移张成维数至少 $(q-1)/2$，尚须在指定 CM 点控制取值。[完整证明](results/R2877-a-uniform-nonzero-cusp-coefficient-of-the-actual-square-level-new-form-for-the-first-angular-logarithm.md)。
