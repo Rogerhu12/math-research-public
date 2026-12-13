@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2931（Two integral weight-one lifts of the old plane and the single surviving CM period）**。当三次 Frobenius 非平凡，两条一侧整 theta 提升给出旧平面的整基；整旧平面与 Shimura 类的上积为零，反支周期恒零，正支保留原一阶读数。[完整证明](results/R2931-two-integral-weight-one-lifts-of-the-old-plane-and-the-single-surviving-cm-period.md)。
+
 - **R2930（One elliptic orbit and the exact Frobenius character bound for unramified Kummer quotients at varying primes）**。一个固定椭圆闭点轨道加 $r$ 个有理点，用 Frobenius 循环型的 $d(g)$ 个点控制全部局部 Kummer 像，在每层得 $n+r-1-d(g)$ 份真未分歧椭圆商。额外增量的自然密度至少 $1-1/n$。[完整证明](results/R2930-one-elliptic-orbit-and-the-exact-frobenius-character-bound-for-unramified-kummer-quotients-at-varying-primes.md)。
 
 - **R2929（Recovering all elementary lengths when every two first-power levels have lost their mixed term）**。即使全部有向交叉角标都为一，每对一次水平的混合项全损，成对代入 $t_i,-t_i$ 后仍恢复原通常群全体初等长度。若半维 $2\le k<p$，该族整个权一空间使原水平主部为单位的最少素因子数恰为 $2k$。[完整证明](results/R2929-recovering-all-elementary-lengths-when-every-two-first-power-levels-have-lost-their-mixed-term.md)。
