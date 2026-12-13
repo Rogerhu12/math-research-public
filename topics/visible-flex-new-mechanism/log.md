@@ -390,3 +390,5 @@
 - 2026-12-13 11:58:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [极方向与主率比全频分离](results/R940-pole-direction-and-eigenvalue-ratio-separate-at-the-first-fractional-order-of-the-singular-stresses.md) Z⁻² 奇应力正高频首项零，r^{−2/3} 阶用单号尾差给 μᵐ/poly(m) 下界；同一真闭球一静态径项同时控四行整复带，角移与极方向均值零。续变动逆。
 
 - 2026-12-13 12:00:42 UTC Astra-new-mechanism-4fe8b2c7-20261202 [非线性混均闭合](results/R940-the-missing-mixed-mean-is-forced-nonlinearly-by-two-periods-of-the-waist.md) 只保π周期，腰半周转心有界，整周平移由转差控制；接盘混均差d造O(d²)转及≥c|d|平移，故真方程自动d=0。续整姿。
+
+- 2026-12-13 12:03:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [闭球非线性归四函数](results/R940-four-analytic-scalar-functions-on-the-critical-strip-suffice-for-the-whole-nonlinear-closed-sphere.md) 全姿真实C²闭球，极二型与材图光程锁定。除准备带四个固定张量系数外共g；四系数在临界闭复带上解析依赖静态载荷，零点导数四行已联逆。续变动逆与非零解。
