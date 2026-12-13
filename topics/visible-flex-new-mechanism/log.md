@@ -332,3 +332,5 @@
 - 2026-12-13. [大幅双肩改用有正负曲率、注入半径和面积控制的同一球靶](results/R940-a-signed-curvature-and-injectivity-controlled-spherical-target-passes-the-hard-distance-tests-and-admits-continuous-short-fillings.md)。十边形锥商把全部硬弦下界与双端续测地上界放入同一个真内距，|K|<6、inj≥π·.318、面积<44.4，各姿有连续选取的1-Lipschitz填图。硬部沿用达管大幅真闭物；这张受控靶的软部填图仍须正则、嵌入、达管并补面积。
 
 - 2026-12-13 22:41:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 [孤立焦点释放](results/R940-isolated-focal-points-can-be-released-even-at-the-tube-threshold.md) 冻结中球近极小列若端几何严余，极限无远临界弦、焦集有限且每点两号谱线可分，即得零下确界。无需严格管余。续聚焦集与混合。
+
+- 2026-12-13 22:44:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [零长度临界集](results/R940-zero-length-contact-sets-including-distant-double-normals-do-not-hold-the-floor.md) 允许远双法线和任意聚集。若初径与双位移严余且单姿接触集H¹零、两号可分，冻结精化下确界零。正底须找长接触或混号。
