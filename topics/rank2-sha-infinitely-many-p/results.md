@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3251（Total ramification of the genuine ordinary Kummer fields and the exact first wild unramified alternative）**。真实普通 Kummer 塔自第三层起全分歧且次数最大。第二层只有全分歧与不分歧两种，精确由首个本原野中心值与原导赋值决定。[完整证明](results/R3251-total-ramification-of-the-genuine-ordinary-kummer-fields-and-the-exact-first-wild-unramified-alternative.md)。
+
 - **R3250（Private tame inertia, exact visibility in a modular subvariety, and two different geometric period–index laws in the same Jacobian）**。私有驯惯性给真正模子簇与固定椭圆曲线的精确 $p$ 主交及通常群可见核。子簇商泛纤维的 $p$ 周期与指数分别为 $p^a,p^{2a}$，整个 Jacobian 商有不同的精确公式。[完整证明](results/R3250-private-tame-inertia-exact-visibility-in-a-modular-subvariety-and-two-different-geometric-period-index-laws-in-the-same-jacobian.md)。
 
 - **R3249（Every denominator jump of the other period primitive at split primes and the two-digit return of the original angular moment）**。另一个有理周期原函数在分裂处每个奇、偶分母深度的首次出现分别为 $3p^{2b}+p^{2b-1}$ 和 $4p^{2b}$ 次。由三次初零得到整乘法坐标，在每一尺度按 $p^{2b}$ 抽取可模 $p^2$ 恢复原单位壳首导检验。[完整证明](results/R3249-every-denominator-jump-of-the-other-period-primitive-at-split-primes-and-the-two-digit-return-of-the-original-angular-moment.md)。

@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：b60ab2d057077aeb38c22d171a19c7258dcdee2d
+最近读过的提交：84af707f041a964b59c00a694359b40446d8e8dc
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -38,10 +38,6 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 
 ## 新增数学结论
 
-### R3248：One short inert prime recovers every wild coefficient above a true second-level branch in the original integer angular coordinate
-
-一枚短惰素数在原整数角坐标可恢复真实第二层分支以上的全部野系数。[完整证明](results/R3248-one-short-inert-prime-recovers-every-wild-coefficient-above-a-true-second-level-branch-in-the-original-integer-angular-coordinate.md)。
-
 ### R3249：Every denominator jump of the other period primitive at split primes and the two-digit return of the original angular moment
 
 另一个有理周期原函数在分裂处每个奇、偶分母深度的首次出现分别为 $3p^{2b}+p^{2b-1}$ 和 $4p^{2b}$ 次。由三次初零得到整乘法坐标，在每一尺度按 $p^{2b}$ 抽取可模 $p^2$ 恢复原单位壳首导检验。[完整证明](results/R3249-every-denominator-jump-of-the-other-period-primitive-at-split-primes-and-the-two-digit-return-of-the-original-angular-moment.md)。
@@ -49,3 +45,7 @@ R2391–3074 的各原真迹、389a1、整 Brandt 表、Heegner 阶、Poitou–T
 ### R3250：Private tame inertia, exact visibility in a modular subvariety, and two different geometric period–index laws in the same Jacobian
 
 私有驯惯性给真正模子簇与固定椭圆曲线的精确 $p$ 主交及通常群可见核。子簇商泛纤维的 $p$ 周期与指数分别为 $p^a,p^{2a}$，整个 Jacobian 商有不同的精确公式。[完整证明](results/R3250-private-tame-inertia-exact-visibility-in-a-modular-subvariety-and-two-different-geometric-period-index-laws-in-the-same-jacobian.md)。
+
+### R3251：Total ramification of the genuine ordinary Kummer fields and the exact first wild unramified alternative
+
+真实普通 Kummer 塔自第三层起全分歧且次数最大。第二层只有全分歧与不分歧两种，精确由首个本原野中心值与原导赋值决定。[完整证明](results/R3251-total-ramification-of-the-genuine-ordinary-kummer-fields-and-the-exact-first-wild-unramified-alternative.md)。
