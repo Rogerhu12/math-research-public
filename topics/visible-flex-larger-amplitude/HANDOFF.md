@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ed913f95cdeb16b651c5eaf9d229199564300da7
+Latest README comparison: 880ec38d8e0fbd6d80dacc4b063b598353b94e82
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/3a6fd04498c5da7ebdd71a9e0acdc4bb277c24bc/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -51,3 +51,5 @@ R2698 初面保二十七姿，R3358 全时 4.03<E<8.572 ppb。R3265 接回 L 后
 [R3261](results/R3261-through-both-reverse-positions-on-one-accurate-interval.md) R2698 在 [.622,.6266875] 整球整弧 <.01 ppb，标记半距严格降 >.00315514。可接至 R3257。
 
 [R3265](results/R3265-a-twenty-seventh-accurate-position-and-passage-through-three-quarters.md) R2698 已有二十七个指定正时刻达标，主弧贯通至 .75，标记半距降 >.05333。全程 <2.217 ppb。
+
+[R3454](results/R3454-isolate-the-two-remaining-peaks-on-the-refined-b-motion.md) 改晚峰的 62 段运动为 .52842466<M<.693 ppb，真峰只在 20 或 36。末段 .412<E<.493。
