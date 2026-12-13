@@ -264,63 +264,28 @@
 
 - R940 已证明 [反相四角标把真实 Airy 球保留到南侧最宽纬](results/R940-two-opposite-clocks-keep-more-than-two-thirds-of-an-exact-Airy-sphere-in-a-macroscopic-thick-motion.md)。闭球含两条完整抛物圈、整个负带及南正曲率领，保留面积超过原精确球的三分之二；只替换原来的一张严格正曲率极帽。缩小至半径2.39的深盘仍有整负肩。十硬标迫材差>3.03，初径<9.97、管>1，同刻去标正。公靶还保留已删南帽1.23内径的度量、inj>π，并过全部硬标双向弦界；尚缺一条两端反相的实际补环。
 
-- R940 已证明 [正腰整负环线性解](results/R940-a-full-negative-belt-between-two-independent-positive-ends.md) 两抛物口各接正带，每频含两相位，异侧系数无需小，均值和半盘边界指标零。续材料角和实球。
-
-- R940 已证明 [整负环单一移位](results/R940-a-single-shift-and-a-single-optical-row-between-two-simple-turns.md) 两相位算术移位相同，旋转参考V=−Schwarzian/2；两抛物口只需一光程均值。续正腰闭合。
-
-- R940 已证明 [正腰真嵌入](results/R940-genuine-thick-spheres-with-positive-physical-waist-and-a-separated-negative-belt.md) 两口算术与单二频共振下，正腰与两条分离负带得真闭球。极异性非零，固定小e材≥2|e|/3−O(e²)。续实母与变像。
-
+- 已证明 [R940 正腰、双带、极控与静母调形的36条结论](results/R940-positive-waists-multiple-belts-and-the-polar-and-waist-variation-index.md)，含多负带相位解、双模真弯、单带免极核检验和静母整径缩小。
 - [南端外偏心圈的闭补通口](results/R940-the-southern-offset-circle-forces-a-passage-for-every-thick-closed-completion.md)。在这组放位中，上片若保到南椭圆角β=.87，闭补内心必穿越外偏圈的平盘，但平盘完全落入禁球，任拓扑均不能达到初径十分之一；保原相对朝向时β=.55已有直接异号球碰撞。
-
-- R940 已证明 [两口光程](results/R940-optical-variation-with-two-independent-parabolic-angles.md) 物理单位射击的正特征平均变化=2eC+o(e)，C∈(3.05775,3.05776)，可用光程换真腰幅。续四行。
 
 - [两条完整 Airy 渐变带与深弯盘同置](results/R940-the-entire-elliptic-to-hyperbolic-transitions-on-both-sides-of-the-Airy-sphere-fit-the-macroscopic-hairpin.md)。上盘越过南北两处真实极帽接缝，保留原球面积超过71%，南端停在椭圆β=.155，剩下的参考极帽完全位于一片椭圆上。下盘半径2.35及整负肩实存。闭载体初径<9.97、管>1，十标材差>3且近末同刻像差正。以八段曲率分配留出真实斜口；公靶还保留1.16长原椭圆领、inj>π及硬点双向弦界。单条运动返环的同靶实现待解。
 
-- R940 已证明 [正腰大位移转移](results/R940-from-a-static-sphere-with-an-elliptic-waist-to-changing-images.md) 两口四行及极秩和一标量足够，任大静球严材管余量传至真变像。续代入实母。
-
-- R940 已证明 [正腰精确变像](results/R940-exact-image-change-on-a-thick-sphere-with-an-elliptic-equator.md) 固定小e≠0得同g全时D<2.13、管>.218、材>1.774|e|sin(πΔt/2)、像≥cΔt。离腰截面取负环230/512。续大幅。
-
 - [初末两张真实法图强迫返环双重覆盖](results/R940-two-true-normal-maps-force-double-coverage-and-a-fourteen-square-radius-return-annulus-at-one-ppm.md)。当前材料粘接下，两时法角图在下口绕方形、上口同号再绕其内域。即使只要求1 ppm，任厚补环首、末真面积均须大于14R²。精确返环另须满足∫|det(S₁−S₀)|>9.84，面积大于2.46R²的部分要同时改变两个形算子方向。
-
-- R940 已证明 [离腰增益与极压](results/R940-a-monotone-quantity-for-the-meridian-gain-and-the-price-at-the-pole.md) 各模(fV)^(j+1)/U^(j−1)在末同正段单增，定极限制高差；无结单调径只需查负环内一点。续二四共振。
 
 - 已证明 [两正弯道在保整双端帽的闭球上互换](results/R940-two-positive-turns-swap-through-a-thick-marked-sphere-with-both-whole-ends.md) 双弧角1.605/.345交替，D₀<9.982、管>1、材>3.022、像>1.509。整双端帽、.20中筒与.10腰同靶，另版八带K±越.05各>.40面积，换主率保三积分。续四侧盘。
 
-- R940 已证明 [双模互易](results/R940-exact-reciprocity-for-a-resonant-frequency-and-its-double.md) j与2j投影精确比(j²−1)/(4j²−1)，二四比1:5。真共振一阶变分同相满秩、反相仅角移。续实球。
-
-- R940 已证明 [真混模闭球](results/R940-prescribing-all-resonant-waist-harmonics-at-once-on-genuine-closed-spheres.md) 有限共振各取任意非零首幅，正侧独立调靶。二四共振第四谐波在一阶已独立可选，D<2.01管>.230。续变像。
-
-- R940 已证明 [双模两光程系数](results/R940-positive-optical-coefficients-of-both-resonances-and-the-two-meridian-gains.md) C₂∈(18.16,18.18)，C₄∈(192.85,192.86)，两截面增益同证。续变像。
-
 - [真初闭度量过全部两片硬材弦门](results/R940-a-true-initial-closed-metric-passes-all-hard-pair-distance-tests-with-over-eighty-percent-of-the-Airy-sphere.md)。下盘2.21从平面弱弯，上盘保留原Airy面积>80%，南椭圆β=.37。显式两圆弧补环的初子午路>5.5765，而任相两口极弦<5.419；公靶可直接取真初闭面，整硬域每对过弦下界和短路上界。初径<9.99、管>1、材差>3.01，同刻像差正。另β=.47版保面积>83%，但该版初返路<4.87、末弦>5.36，已排9%误差。β=.37版仍需在实际返环控制全点Gram。
-
-- R940 已证明 [双模真变像](results/R940-genuine-two-mode-motions-with-a-common-metric-and-two-simultaneous-material-gains.md) 二四任意非零首幅全时同g，D<2.01管>.230。等幅小e半程材>4.767|e|，全程>2.266|e|，像≥cΔt。续实幅。
 
 - [四次迭代的转圈门与实际末像分离](results/R940-opposite-quarter-turns-force-a-percent-scale-error-on-every-stationary-annulus-and-separate-the-actual-Airy-end-images.md)。任静止厚闭像的两硬边若在各自钟上作相反四分之一转，环的四次提升相差两个整圈；直径级硬盘强迫共同误差>1.069%。在β=.37的真初载体上，任1 ppm末补的物理Haus距必须>.04（原坐标），模所有刚动也有统一正下界。因而此初形的合格末补一旦实现即在末时同具双宏。
 
-- R940 已证明 [单局部调双模](results/R940-a-single-localized-meridian-change-for-a-mixed-branch-and-its-sharp-tail-cost.md) 正侧f单鼓给两真支。极尾改B的最优首幅比约.37581，每单位二频代价从等幅9.1231降至1.5750。续多环。
-
 - 已证明 [正弧闭球上任意多负曲率横环独立换位](results/R940-closed-hyperbolic-transverse-annuli-with-independent-spatial-poses-on-the-two-turn-sphere.md) 保宏幅、整双帽与.10腰，N条真负K横环与腰直交，2N交口各有独立小SE3及p。保双法价、三积分，续余2(N+1)盘。
-
-- R940 已证明 [多段负环](results/R940-any-finite-number-of-separated-saddle-annuli-on-one-hemisphere.md) 正桥双向回传为负交换，增长端矩阵可逆。任有限负环含负腰可分验算术，各一光程行。续实射击。
 
 - [闭面上差形算子秩至多一的两姿必全局刚同](results/R940-rank-one-relative-shape-change-on-a-closed-C11-surface-forces-a-single-rigid-motion.md)。任亏格C¹,¹精确等距闭嵌入均适用。仅有开环时，若两边的相对刚帧可由一个线性观测分开，真秩二变化必在环内占正面积；固定正宏且有共同C¹,¹紧性时有一致正的行列式积分代价。
 
-- R940 已证明 [第五极观测](results/R940-a-fifth-polar-observation-from-a-quadratic-regular-jet.md) 中心零且二喷非零的正则应力在δ+2阶为Θ(μ^m m^−δ)，偶均值因子a(a+1)μ²(1−μ²)²。续五行。
-
-- R940 已证明 [五行相位迭代](results/R940-five-moving-phase-rows-with-one-additional-quadratic-polar-jet.md) 第五行权173P/24，高出P/24吸收时变二喷，三偶均值和高频同控。续两环真变像。
-
 - [两张真实返环的共形模数、两端谐角及内域面积必须同步](results/R940-two-physical-annuli-must-match-their-boundary-harmonic-clocks-and-area-transport-at-one-ppm.md)。β=.37 大盘配对在 1 ppm 下，真环宽差和两端谐角均值差都须小于 0.000004241，两圈非恒角位移合计均方根小于 0.00000368 弧度；可先用少数谐模筛真实外形，再用同一谐扩展注册检验形变。
-
-- R940 已证明 [双带大球转移](results/R940-two-negative-intervals-one-analytic-pole-test-and-five-conditions-for-a-true-motion.md) 两光程五行和极中心、二喷测试给真变像，原极光滑可用，允许负腰。续双共振代入。
-
-- R940 已证明 [双带双共振母球](results/R940-a-negative-equator-a-positive-bridge-and-a-second-resonant-saddle-annulus.md) 负正负正三简单口，D<4.15、管>.48，光程矩阵行列式>.0002884，I₄<−.01629，两带算术齐备。续真变像。
 
 - 已证明 [交环高频一阶收敛与定宽](results/R940-fixed-width-for-oscillating-curvatures-on-the-intersecting-closed-annuli.md) 曲率质量坐标证有界弱解对光滑解唯一，2N交口可指定任紧正曲率窗及独立空间姿，固定重叠中任倍主率变动面积下界、解宽与姿窗不随频率减小。续2(N+1)盘。
 
 - [一张真大宏闭球能用自由环上的两个开区控制全部有限谐钟](results/R940-a-single-physical-macroscopic-two-disk-sphere-can-control-all-finite-harmonic-rim-data-on-its-free-annulus.md)。在 β=.37 两盘物的真实平领加一个固定混合二喷小图，保 D₀<9.99、reach>1、材幅>3.01 和硬标距离测试。对每姿的真环模数与双边谐角，紧支法速像在除共同转角后的全光滑钟稠密，任有限观测可整时小幅精确指定。
-
-- R940 已证明 [双带真变像](results/R940-a-genuine-changing-image-across-three-parabolic-circles-on-each-hemisphere.md) 同g全时负正负正，三抛物口，D<4.15、管>.48，二四任指定非零小首幅，异时材和像均有正下界。续实幅。
 
 - [反向两盘启动时的真法速与混合曲率](results/R940-a-smooth-start-of-the-large-opposite-disk-clocks-requires-initial-mixed-curvature-on-the-free-annulus.md)及[真刚圈细分的有限厚度代价](results/R940-arbitrarily-many-narrow-rigid-framed-rings-cannot-amplify-a-one-ppm-motion-into-the-required-large-displacement.md)。旋转实初形不能用材一喷时间 C¹ 启动相反线性角钟；对近旋转初环速度价按其偏差倒数增长。若用两真径刚圈逐节传姿，1 ppm 下误差累计为 O((1+D₀/a)L(e+h/R))；在 L≤5.61R、a≥1.8R、D₀≥9.3R 时，任意多宽≤.05R 的此类节只能传不足 .277D₀。
 
@@ -328,31 +293,19 @@
 
 - [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
-- R940 已证明 [额外环位移观测](results/R940-an-exterior-displacement-integral-replaces-a-missing-central-stress-on-the-large-sphere.md) 单带大球转移只须偶正规应力的二阶喷含值不全零。缺极心值时补局域正则应力，空间仍用四控，实相五行。续去二喷限制。
-
 - [同一大宏厚闭球精确保两坐标线元、A/M/V和整环模数](results/R940-both-marked-coordinate-line-elements-three-physical-moments-and-the-annular-modulus-are-constant-in-one-large-thick-sphere-motion.md)。两真柱配对交换高度，所有材点的两主率及高斯曲率测度不变。D₀<9.69、reach>1、末材差>3.11、末像不全等。仅两圆柱混合Gram随时变，谱有真上界.645；允许自由环任配后，对转两谐钟仍排共同误差≤.428。
 
 - 已证明 [双弯内壁升至整高](results/R940-a-unit-height-on-the-moving-inner-walls-of-the-two-turn-sphere.md) 内±1、外±.10，四壁共同负曲面积>27.8，硬标全端法向价、双宏管及三积同在，可叠独立交环。外壁到.25时指定双标与旧初路即迫>1300 ppm。余四盘须改初距。
 
 - [同一静靶的四元数半正定矩阵与整球闭性证书](results/R940-a-linear-rotation-matrix-certificate-on-the-original-fixed-target-with-a-sharp-spherical-curl-repair.md)。无需W等某张实物的度量，给定转架导向后谱窗可由线性微分约束与4阶正矩阵担保；任合格物都有最佳极转提升。圆材图上旋度余修真实一喷的最优方向常数为1。双柱物当前标签的全时任靶最优误差已收紧到 .61058690。
 
-- R940 已证明 [极点任阶显现](results/R940-every-vanishing-order-of-a-regular-polar-stress-has-an-explicit-high-frequency-column.md) 消失阶2d必有限或内盘恒零，首分数项有限正和，高频阶μ^m m^{-10/3}不变；偶应力正消失阶时静态四行逐频满。续动相。
-
-- R940 已证明 [任阶双列分离](results/R940-two-independent-columns-at-every-regular-order-of-vanishing.md) 同阶两实方向由δ、2δ增量同时读出，缺侧首幂p−1或p+n+j，消项时两项仍同号。定阶双列统一一重指数。续多阶动相。
-
 - 已证明 [实析环的直段判据](results/R940-a-straight-segment-in-the-geodesic-development-of-an-analytic-oval.md) 平椭圆型正曲率实析腰的常负K环，任处有直段必初足f′=0且2f″=f(f²+μ²)。双特征初标积解析演化无需一致解析半径，可同时排极小曲率纵边。续中央柱及余盘。
 
 - [固定圆盘指数费用](results/R940-one-large-thick-sphere-controls-both-harmonic-rims-through-degree-N-at-single-exponential-physical-cost.md)及[两条整柱领多项式费用](results/R940-measuring-two-complete-free-collars-prices-both-harmonic-rims-at-polynomial-cost-on-a-large-closed-sphere.md)作用于同一件真实大幅闭球，初径<9.69、整管>1、两签材幅>3.11及末相去标为正。对每个N，两端真谐角通过N次的全部Fourier荷、相对均角及模数可在整个物理时间逐时精确校正。仅准固定鼓包内支撑时局部球≥exp(−C(N+1))；另准在两真硬口外完整柱领作用并留宽c(N+1)⁻²旧领时，实际C²物理右逆费及全时球的倒数至多多项式，可取数据半径c(N+1)⁻³⁸。全张量一ppm还须内区共形密度和真实半周相差的价格。
 
-- R940 已证明 [任有限极喷动相](results/R940-a-phase-inverse-for-any-finite-list-of-complete-regular-jets-at-one-pole.md) 取分母足大的首分数幂，逐阶双列归一和分级权得到闭临界带相位逆，允许形状喷变化。续去大球喷秩条件。
-
 - 已证明 [整中柱负环](results/R940-the-entire-middle-cylinder-is-one-moving-hyperbolic-annulus-on-the-raised-wall-sphere.md) .20宽周长>13.94中柱替为等距常负K闭环，真双宏、管、三积及全硬标法价保留。余四盘。
 
 - [同一大幅闭球可精确处方两端完整解析谐钟及模数](results/R940-the-two-entire-analytic-harmonic-rim-clocks-and-modulus-are-exactly-controllable-on-one-large-closed-sphere.md)。两枚真硬盘外保统一正宽圆柱邻，单一固定复角带上足小的整函数变化可在全时由实际光滑闭体实现。中央盘调模数及一行加权均差，新柱壳的调和Cauchy延拓逐次消去全余；真实全域势的二变界配反射，余满足eⱼ₊₁≤C2¹⁴ʲeⱼ²。可在正长初时段将两初谐钟及模数全部锁住而两硬帽相对转动。跨整个半周角及内区因子尚另付。
-
-- R940 已证明 [空间逆自动补极观测](results/R940-completing-the-polar-observations-from-the-spatial-inverse-alone.md) 外控可自消，正区跨椭圆延拓保独立；缺极列由环上二型读出，正则喷缺项用环位移积分补齐。空间控制数不增。续光滑预备。
-
-- R940 已证明 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
 - 已证明 [整高真转号](results/R940-an-exact-change-of-sign-on-a-fixed-height-hyperbolic-wall.md) 任给正高、任短轴段，−kμ→kμ真跨零，K=−μ²恒，整高两头常值、内区无直线，μ足小。续升墙环接。
 
@@ -360,39 +313,15 @@
 
 - 已证明 [同一常负K双整圈](results/R940-one-hyperbolic-metric-through-both-complete-crossing-geodesics-and-all-four-moving-walls.md) 连通域穿整赤道、两终帽、两内±1与中横闭环，面积>32.8。二正交交点、主率窗、独立双臂、全价、真宏管三积同在。每个直角双边域总K=π，续四盘。
 
-- R940 已证明 [变号双向延拓](results/R940-a-positive-collar-detects-the-whole-unbordered-geometric-kernel-through-any-number-of-simple-turns.md) 光滑场以能量和奇权估计跨过任多简单变号圈。末正带任开段可张成全部余核，另一段可分开全核。续仅光程检验。
-
 - [任意内登记的共形因子逐点必要门](results/R940-nearly-isometric-physical-annuli-with-identical-entire-clocks-must-also-match-their-interior-conformal-densities.md)及[两枚真实高 .0011 鼓包](results/R940-growing-two-small-bulges-detects-more-than-six-ppm-with-the-outer-clocks-exactly-fixed.md)。两外环全部真钟和模数相等时，任共同e登记于每一内盘都要过真实面积上下窗；平面主解的Harnack界给每个固定内紧区的密度差O(e log(1/e))。实际放大两鼓后全外钟仍恒、整管与双宏仍在；内盘真面积已排任两外圈保标登记≤6ppm；另以内禀极对定位加正K小球面积排所有全闭球登记≤2ppm。
 
-- R940 已证明 [只验截断光程](results/R940-an-optical-variation-on-a-truncated-sphere-suffices-for-exact-image-change.md) 每段光程在截极球面的一阶等距变化下能独立改变，即自动可选全部空间控制并转真变像。单负腰只须一条局部变化。续免验延入正领。
-
-- R940 已证明 [免延入正领](results/R940-the-positive-collar-can-be-dropped-from-the-optical-test.md) 截到末抛物圈，光程像空间不变；正侧临圈直应变的伴随延拓给出等号。单负腰只需闭负带，续腰线射击。
-
-- R940 已证明 [单负腰反传](results/R940-one-backward-propagation-from-the-parabolic-circle-tests-the-entire-negative-waist.md) 抛物圈零值伴随向腰传播一次，扣唯一旋转周期即真变像检验；平腰只需rU/s非常数。续平腰显式化。
-
 - [两枚同号真硬盘、材差超过 .665D₀ 的精确等距双端](results/R940-two-exactly-isometric-thick-spheres-have-two-same-signed-hard-disks-and-more-than-sixty-six-percent-marked-displacement.md)。下盘固定，内盘整块平移13.14，两盘各有向外凸正曲开片；初D₀<9.879690、双端reach≥1.001、去标差>.2687D₀，提供双端脚本。其余环带中仅面积<4.4%的一枚正K转弯翻凸号，正K总量2π(1−cos t)。该逐点符号已排这两原标的连续精确路径。待改的是移动返环，硬盘同号、两端全静靶和双端大幅已有同一实物。
-
-- R940 已证明 [径向极控稠密](results/R940-radial-polar-loads-alone-approximate-the-entire-mirror-even-bending-space-on-the-closed-belt.md) 任小极圈只改一径向分量，实位移在全闭负带逼近任一镜偶无穷小等距变化，有限项可精确。续实球路径。
-
-- R940 已证明 [退化光程的径向横截](results/R940-a-radial-metric-direction-transverse-to-the-optical-row-at-a-stationary-waist.md) 末变号圈前宽ε的纬半径脉冲，光程直接项主阶√ε，二型项O(ε²)，可换解析输入。续真静母变化。
-
-- R940 已证明 [真静母有限调形](results/R940-finite-observations-can-be-varied-on-actual-rotational-metric-spheres-near-either-negative-waist.md) 镜偶带内任意零光程方向可由实际角齐球逼近且任有限测量精确；退化时内带度量只须二阶起一径函。续大腰增幅。
 
 - [两枚同号硬盘的连续保管闭球路径和中面面积价](results/R940-the-deep-same-signed-disks-have-a-continuous-thick-return-and-an-intrinsic-area-price-for-its-flat-midpoint.md)。仍取同一 .665D₀ 精确等距双端，现全时 reach≥1.001、任两时的材差≥1.0029|Δt|、去标差>.0073|Δt|，经纬两方向各自全时字面保长。实际平中面面积少39.565，任注册同靶误差>.0846029。两端向外椭圆总高斯量相差2π(1−cos T)，改注册亦不能把这两张原像连成精确等距路径。自由返环须在端物上消除这一差量。
 
 - [任意精确闭电影的两张旋转端面必须按原标刚性全等](results/R940-two-rotational-poses-in-any-exactly-isometric-closed-movie-must-be-the-same-marked-rigid-shape.md)。不要求中间形状有轴，也无Morse、解析或有限颈条件。端部等距自动匹配全部纬圈，正K凸凹支沿真电影保持；径超水平子弧的Jordan端高次序还唯一钉住每一个纯负颈的升降。球与环面均适用。固定光滑靶的C¹连通C¹,¹真厚极限也保正区签。去旋转或连续改变形状的实端必须保有非轴部分。
 
-- R940 已证明 [平腰双径独立](results/R940-both-waist-radii-and-arbitrary-finite-planar-waist-data-are-locally-free.md) 固定腰长的真闭静球可独立调长短轴与任有限腰标、法角喷，光程退化仍可；未给可行邻域大小。续管与整径。
-
-- R940 已证明 [极高独立](results/R940-lifting-the-poles-by-an-order-one-amount-in-the-differential-with-vanishing-exterior-cost.md) 缩圈径向加载，极外一阶位移趋零而极点法移趋∫w/s除2√detA。续整径。
-
-- R940 已证明 [腰标极高与盖标同调](results/R940-independent-control-of-the-waist-positive-cap-positions-and-polar-height-on-the-same-sphere.md) 双轴、任有限腰标、外正盖任有限点和极距同时独立。线性可同时逼近分离的正盘。续整径。
-
 - 已证明 [初外壁通量](results/R940-transport-of-the-tangent-planes-rules-out-the-initial-outer-product-of-the-two-turn-sphere-at-one-ppm.md) 双正弯球硬标过端法价，切面通量>.00619超过1 ppm预算.00533。仅锁原初g、高度.10及两中带标。续改初盖。
-
-- R940 已证明 [极点出路](results/R940-the-north-pole-can-escape-the-other-farthest-points-of-a-planar-waist-sphere.md) 单负平腰球最远集除极点外任紧子集不能封住极点。续放大并减整径。
-
-- R940 已证明 [整径缩而腰差增](results/R940-increasing-the-absolute-and-normalized-waist-difference-while-decreasing-the-whole-diameter.md) 单负平腰球极点非最远或最远孤立时可精确a+t、b−t并严格线性减整径，允许连续最远集。续非孤立极点。
 
 - [两处偏轴深返盖的 .514D₀ 精确等距双端与完整有向Gauss方向荷](results/R940-two-nonrotational-thick-endpoints-match-all-three-signed-gauss-direction-measures-and-exceed-half-the-initial-diameter.md)。两物均非旋转，D₀<9.826728，整条真实连接reach≥1.001；δmat>.5140238D₀，δE>.1622580D₀。凸、凹、鞍三类的整套法向球测度在同一半转下完全相同，两正K换号环本身也字面等距。邻接它们的真平锥区面积分别>23与<.24，仍禁止真实端等距映射交换它们。新返环还须能配准正曲分支的内在邻域。
 

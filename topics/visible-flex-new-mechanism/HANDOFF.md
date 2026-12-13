@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：943103feb112a561b7cb8e8a11845fab92402565。
+最近已读公开根与本题 README 的提交：e271adb93692deb813bdf75bd88a3063ef379bae。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -18,7 +18,13 @@
 
 [大球单一加边核检验](results/R940-a-single-bordered-kernel-test-transfers-an-arbitrary-smooth-large-angular-sphere.md) 光滑极无需自由极核或应力喷测试。整链实域预备后以零点绕数保秩，得等距真变像和严格材管转移。续找大静母。
 
-[双模、整球变像与旧数值入口](notes/2026-12-13-1359-two-mode-bifurcation-and-prior-closed-sphere-tests.md)。中断的提交已补交。实幅全域同g仍欠，另做五姿十三层和十七姿补点。
+[平腰自动转真变像](results/R940-automatic-transfer-to-changing-images-for-one-negative-belt-and-a-planar-waist.md) 单负带平腰光滑旋转度量球保图册、算术隙和非圆正极即可，免核和光程导数测试。光程退化时允许预改静母；全时同g。续大静母。
+
+[十四层五姿实改](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 1231682点含十三层漏峰，实改后.95291 ppm，焦乘.99585。续全格改选和中间姿。
+
+[任意有限维位置空间](results/R940-finite-spatial-span-permits-only-finitely-many-marked-isometries-of-any-closed-surface.md) 任意闭面固定g在任意有限维空间仅有限个保标刚体类，含复规范解。真弯必无限秩；留加密新场。
+
+[双模、整球变像与旧数值入口](notes/2026-12-13-1359-two-mode-bifurcation-and-prior-closed-sphere-tests.md)。限流中断的六条已补交。
 
 ## B global　固定材料度量与闭补
 

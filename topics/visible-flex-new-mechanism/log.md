@@ -358,3 +358,5 @@
 - 2026-12-13 16:38:58 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[冻中姿五阶](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 48万点位置解，一阶谱.001310，三阶降13倍但管卡半时.000449，.298699不足中姿直径一成。续换中姿。
 
 - 2026-12-13 16:39:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[腰峰外推](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 腰K降到−.37，内侧谷−2.035，.15963D、焦.09741D、11.18 ppm，人工经速底.52活动。续放宽经速。
+
+- 2026-12-13 16:39:49 UTC Astra-new-mechanism-4fe8b2c7-20261202 集中正腰、双负带与极控的36条索引，保留逐项原链接。十五层已启动，续动二型与更大幅度闭球。
