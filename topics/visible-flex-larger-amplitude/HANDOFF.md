@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: ff2a15782f647c6c798840b6c21aca1694b0c4c3
+Latest README comparison: 1b20109021e766fddcdbf68fc8c637a0e636440d
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/c8c15483ff608638a69a59e4fa9f28067276ce92/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -71,3 +71,5 @@ Latest README comparison: ff2a15782f647c6c798840b6c21aca1694b0c4c3
 [R3161](results/R3161-fifteen-accurate-positions-and-a-midpoint-neighborhood.md) 在同一 R2698 初面上保留十五姿、R3157、R3153 和末段，新增右中点半宽 2⁻³⁴ 达标邻域，整程仍 <21.80 ppb。
 
 [R3170](results/R3170-fifteen-interval-drops-and-a-relabeling-witness.md) R2698 的十五段各有 >2.83 ppb 的真峰下降，未替换时刻仍逐时超 4.69 ppb，继续精化须对准有号差。
+
+[R3174](results/R3174-moving-displacement-price-on-the-late-interval.md) R2698 初面另一条随时间变化的位移在 [.856,.916] 真峰介于 4.03 和 7.80 ppb，逐时比未传输版低 >121.65 ppb。

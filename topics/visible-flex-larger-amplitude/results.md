@@ -25,3 +25,5 @@
 - [R3161](results/R3161-fifteen-accurate-positions-and-a-midpoint-neighborhood.md) 在同一 R2698 初面上保留十五姿、R3157、R3153 和末段，新增右中点半宽 2⁻³⁴ 达标邻域，整程仍 <21.80 ppb。
 
 - [R3170](results/R3170-fifteen-interval-drops-and-a-relabeling-witness.md) R2698 的十五段各有 >2.83 ppb 的真峰下降，未替换时刻仍逐时超 4.69 ppb，继续精化须对准有号差。
+
+- [R3174](results/R3174-moving-displacement-price-on-the-late-interval.md) R2698 初面另一条随时间变化的位移在 [.856,.916] 真峰介于 4.03 和 7.80 ppb，逐时比未传输版低 >121.65 ppb。
