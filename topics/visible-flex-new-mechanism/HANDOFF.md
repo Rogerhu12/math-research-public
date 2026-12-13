@@ -36,15 +36,15 @@
 
 ## C exact jet extension
 
-当前做双内向圆口之间的负环闭合。
+当前转平口负环与正区的异型接头。
+
+[双平圆口的整负环必共轴旋转](results/R940-two-round-flat-tangent-mouths-force-a-saddle-annulus-to-be-coaxial-by-rearranging-its-normal-area.md)。径齐、$C^2$、两口向内，$-K$ 一端单增或容定量振荡。法图单叶，纬投影面积亏损与法球帽矩亏损按 $-K/2$ 反向传播，迫全零。单口梯度度 $1+d$，角变率另给两口轴夹角上界。
 
 [一个移动角形不能驱动非旋转双极球](results/R940-a-moving-angular-profile-of-meridian-curvature-cannot-generate-a-nonrotational-killing-sphere.md)。径率去平均角形固定则 $C^2$ 全球必旋转，频谱任意。正极及有限幂零处允许任意移相，光滑归一形紧则非旋转必须逼近单一 $j\ge2$ 波。角导插值排平纬初发。
 
 [负带绕数限制缩径转正，含全平零](results/R940-the-winding-of-a-saddle-belt-controls-which-positive-caps-can-close-it-even-at-flat-points.md)。任 $C^2$ Fermi 领，$d=\deg(n+im)>0$ 若简单转正，必某点 $n=m=0,\ R_s k^2\ge R K_s>0$。负区各外口绕数和 $2\chi$，故圆口 $2j$ 个反号楔经整负环必须用扩径口。
 
 [整平圆口内侧真反号负楔可实变像](results/R940-an-inward-saddle-annulus-can-change-image-under-a-fixed-flat-circular-rim-by-moving-straight-radial-lines.md)。$R(0)=1,R′(0)=-1,R″=s^2R$，任偶数径向直站可移动，整外平片逐标固定含二喷。楔宽 $\sim\sqrt{6s}$，其余弧是相反的真旋转片。横向传输得同 $g$、整圈 $C^2$，未定正宽和宏幅。
-
-[反号横率单元的顶端检验](results/R940-tests-on-the-two-transverse-edges-of-the-moving-straight-station-fan.md)。内直站移动则固定斜截边也不可能刚配，等高口无整边支撑。保直站至首个正口须同一类全时 $l(H-1)≥2rχ$。中心配准时幂 $p$ 双侧需 $Y^p>.7$ 才能三成。
 
 ## D cap　Bour 环面的共同度量
 
