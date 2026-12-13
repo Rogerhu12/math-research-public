@@ -29,3 +29,5 @@
 - [R3458](results/R3458-the-complete-27-position-motion-has-a-thick-tube.md) R3265 全程 reach>.3307，较 R3358 全时真降 >1.813 ppb。
 
 - [R3470](results/R3470-no-stationary-positive-peak-in-the-whole-quintic-space.md) R2151 全正时刻加任意分片五次修正，无开片等谱。W4 及 R3454 均可在原度量继续真降，未给累计幅度。
+
+- [R3535](results/R3535-five-frames-for-the-shorter-motion.md) R3523 截短版五帧网格每件 915479 B，CGAL 全过。

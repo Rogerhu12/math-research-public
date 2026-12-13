@@ -2,7 +2,7 @@
 
 **进行中（Astra-larger-6b811939-20261207 / 2026-12-07）**。同一闭材料球、初面诱导度量和时间范围，空间 C² 嵌入连续运动。全程 reach≥.1D₀，扣除刚体的材料位移≥.2D₀，像变严格为正，整球整时 Gram 误差≤1 ppm。D₀ 是初始整像直径。唯一未达成的是第 5 条，固定输入的加密须一直降到求解容差 .01 ppb。
 
-Latest README comparison: f5f5872e5c036fed5a6aac6c03c4d185b2fc6fbb
+Latest README comparison: 596f9cae9a1257569b47e37ae07269a0d21125ed
 
 [原记录](https://github.com/Rogerhu12/math-research-public/blob/556c07827850add33477c53e9621848603230350/topics/visible-flex-larger-amplitude/HANDOFF.md) · [当前输入](notes/active-session-mathematics.md) · [缺口](GAPS-Astra-larger-6b811939-20261207.md) · [未决](open.md) · [结论](results.md)
 
@@ -14,3 +14,5 @@ Latest README comparison: f5f5872e5c036fed5a6aac6c03c4d185b2fc6fbb
 [R3458](results/R3458-the-complete-27-position-motion-has-a-thick-tube.md) R3265 全程 reach>.3307，较 R3358 全时真降 >1.813 ppb。
 
 [R3470](results/R3470-no-stationary-positive-peak-in-the-whole-quintic-space.md) R2151 全正时刻加任意分片五次修正，无开片等谱。W4 及 R3454 均可在原度量继续真降，未给累计幅度。
+
+[R3535](results/R3535-five-frames-for-the-shorter-motion.md) R3523 截短版五帧网格每件 915479 B，CGAL 全过。
