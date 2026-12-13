@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：900c28def5ab9d647c85ff8762e624ac5fa3ea6f。
+最近已读公开根与本题 README 的提交：7beed45221908c81cf2d753d6040384892a91190。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,9 @@
 
 [接近半周独立双边](results/R940-independent-opposite-arcs-over-arbitrarily-close-to-half-the-rim-of-a-single-saddle-disk.md) 同一严格负盘全时两向解，成对同投影弧任配二型和六维整姿，合计占周长>1/2−δ。真闭球两盘同g面积>128.95，管>1、D₀<9.95、材>3.04像正。续余环。
 
-[非平腰精确变像闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md) 固定小e,d≠0全时同g，D<7.95，管≥.88，异时像≥c|d|Δt，离腰四标材>1.16|e| sin(πΔt/2)。仍欠.3D及达标脚本。 [大端姿投影](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原端改等纬最小二乘仍.07635、焦1.36。续从等纬真射击初形推大。
+[非平腰精确变像闭球](results/R940-an-exact-image-changing-thick-sphere-with-alternating-heights-on-a-material-geodesic.md) 固定小e,d≠0全时同g，D<7.95，管≥.88，异时像≥c|d|Δt，离腰四标材>1.16|e| sin(πΔt/2)。仍欠.3D及达标脚本。
+
+[精确变像闭球](results/R940-an-exact-image-changing-continuous-isometric-motion-of-one-thick-Airy-sphere.md) 固定小 e,d≠0，全时真C²闭嵌同g，任s<t材>.52|e|(t−s)，像≥c|d|(t−s)，D<4.4、reach≥.53。四项全消，非零d固定解收敛。尚欠.3D宏幅与相应数值生成。 [大端姿投影](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原端改等纬最小二乘仍.07635、焦1.36。续从等纬真射击初形推大。
 
 ## B global　固定材料度量与闭补
 

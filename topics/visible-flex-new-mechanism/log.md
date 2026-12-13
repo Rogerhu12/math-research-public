@@ -468,3 +468,5 @@
 - 2026-12-13 13:07:16 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[旋转初值加极端自由](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 五姿间六缺姿三层后首中点仍12970 ppm，须调共同靶。
 
 - 2026-12-13 13:07:37 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[大端姿投影](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 原端改等纬最小二乘仍.07635、焦1.36。续从等纬真射击初形推大。
+
+- 2026-12-13 13:10:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 两个小振幅变像定理并列留在交接，分步证明与未闭合的数值门转入[笔记](notes/2026-12-13-1310-the-moving-sphere-and-the-two-nonlinear-inverse-proofs.md)。续改变整个纬圈族与不同时间的中间实位。
