@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [一张 C² 厚球的全阶实幅喷](results/R940-one-C2-thick-rotation-sphere-with-a-real-third-waist-mode-integrable-to-every-formal-order.md)。基频三，平极积负层；同一 $g$、全部阶，$D<2.56$、管 $>.34$，Borel 实曲线材幅 $≥a/4-O(a^3)$、像幅 $≥a/8-o(a)$。误差对幅平坦，无固定幅收敛。
 - [任意预定有限阶的实幅同度量喷](results/R940-every-prescribed-order-of-the-real-waist-amplitude-on-a-smooth-thick-sphere-of-diameter-below-275.md)。每阶各自 $D<2.75$、管 $>.28$，在任深极帽加负层，调第 $2k$ 模近共振消第 $2k-1$ 阶，前级方程保秩。阶间可换母，尚无固定幅收敛。
 - [任高谐波实幅互易](results/R940-reciprocity-at-every-higher-harmonic-of-the-signed-waist-amplitude.md)。二模与 $2k$ 同共振，$e^k$ 在 $2k$ 的不合量与新增高模返 $e^{2k-1}$ 的二模导数，按两端齐次配对后以 $3/(4k^2-1)$ 为比。
 - [一处真圆穿任多正负带](results/R940-one-round-orbit-propagates-across-every-simple-change-of-curvature-on-a-C2-closed-surface.md)。$C^2$ 闭球或斜环面，任多简单变号口，或 $|R′|<1$ 的单调缓接零与平段。单个圆纬或正区圆弧使整角钟成为空间旋转。
