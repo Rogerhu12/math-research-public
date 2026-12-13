@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3230（A primitive global point over the full multilevel trace order realizes each prescribed original prime-power Selmer direction on every deep wild layer）**。每条指定的原 $p^a$ 方向由深层顶 $a$ 步迹核的真原始点实现。实际点格在多层整阶上自由秩一，所取主部为零。两个独立标记同时成为真迹的相对复合次数下界 $p^{2a}$ 可达。[完整证明](results/R3230-a-primitive-global-point-over-the-full-multilevel-trace-order-realizes-each-prescribed-original-prime-power-selmer-direction-on-every-deep-wild-layer.md)。
+
 - **R3229（A single real quadratic unit detects both usual primary sets by all the ramification of one cyclic extension）**。单个原 theta 阶乘权导数构造实二次单位。在其域合圆分域上取 $m$ 次根得次数恰 $m$ 的循环扩张，外处全不分歧，次数各素因子的分解群等于惯性群、阶恰 $p^{(1+v_p(j!)-t_p)_+}$。分歧素数个数单调趋于两型整个通常主部有限的素数总数。[完整证明](results/R3229-a-single-real-quadratic-unit-detects-both-usual-primary-sets-by-all-the-ramification-of-one-cyclic-extension.md)。
 
 - **R3228（Every nonzero fixed-curve Hecke reading propagates with its specified flag test to at least a fourth root of the supersingular centers）**。固定曲线上在 CM 中心非零的 Hecke 读数将同一指定检验沿短路传到至少 $\gg q^{1/4}$ 个不同的超奇异中心。常数与标架深度和系数特征无关。[完整证明](results/R3228-every-nonzero-fixed-curve-hecke-reading-propagates-with-its-specified-flag-test-to-at-least-a-fourth-root-of-the-supersingular-centers.md)。
