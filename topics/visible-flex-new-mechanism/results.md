@@ -290,3 +290,5 @@
 - R940 已证明 [换初盖](results/R940-a-raised-input-preserving-all-hard-chords-with-a-strict-intrinsic-gain-on-the-diagnosed-diagonal.md) 抬高.023守原整内壁与硬弦、管宏及三积分，第二对真初距>D+.0013，任中点至少一端平方改>600ppm。仍欠新角价和盘。
 
 * [Exact independently controlled planar ends at finitely many prescribed stations on all four swept arcs](results/R940-exact-flat-ports-with-independent-terminal-poses-on-all-four-asymptotic-arcs-of-the-three-pole-screw.md).
+
+- 已证明 [内壁整半帽真等距](results/R940-a-common-closed-distance-region-of-area-over-42-and-the-terminal-wall-after-releasing-the-high-rim.md) 放开高标后内壁与两内半帽 |y|≤1.23 面积>42.87，任两点闭距逐时固定且全最短线留区。初末直至端周带±.05全短线可搬。续余盖。
