@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [真非旋转厚闭球与连续精确角移](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)。任意足够小固定 e≠0，整球精确共 g，D<4.4、reach≥.54、材>.52|e|。同 g 另有非全等旋转嵌入。连续角移像恒，未达宏幅。
 - [真 Airy 半球及极帽的微分拟逆](results/R940-an-approximate-differential-inverse-for-the-actual-Airy-sphere-with-a-scalar-residual.md)。负侧未知材图，正侧另加平滑二型，极端整盘无截频。添一标量Ω与真腰幅，反演差仅原残差一阶乘修正。变正侧剖面使 Ω 对幅首导变号。
 - [Airy伴变量、均值和极区扰动联逆](results/R940-the-coupled-Airy-inverse-including-the-mean-resonance-and-elliptic-side-terms.md)。正侧主项差在抛物纬消三阶即可，j²G由t³吸收。添第2频一标量源及真腰幅标，允许极区低范数小、任固定高阶的耦合终算子。
 - [双小分母同时有界的厚 Airy 闭球](results/R940-a-thick-Airy-sphere-with-two-simultaneous-arithmetic-gaps-and-a-bounded-geometric-Green-operator.md)。2γ/π=(√89−9)/2，线性过零再接极，直径<4.4、reach≥.55。两方程均有全频 c/j 缺，唯一第2模横穿。几何 Green 算子 L² 无损且正侧指数衰减。

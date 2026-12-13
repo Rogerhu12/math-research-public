@@ -37,6 +37,8 @@
 
 ## C exact jet extension
 
+[真非旋转厚闭球与连续精确角移](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)。任意足够小固定 e≠0，整球精确共 g，D<4.4、reach≥.54、材>.52|e|。同 g 另有非全等旋转嵌入。连续角移像恒，未达宏幅。 拟逆(9)正侧两系数已修正。续考察材破对称模及全角去标。
+
 [真 Airy 半球及极帽的微分拟逆](results/R940-an-approximate-differential-inverse-for-the-actual-Airy-sphere-with-a-scalar-residual.md)。负侧未知材图，正侧另加平滑二型，极端整盘无截频。添一标量Ω与真腰幅，反演差仅原残差一阶乘修正。变正侧剖面使 Ω 对幅首导变号。 续平滑牛顿迭代及固定非零幅的极限。
 
 [Airy伴变量、均值和极区扰动联逆](results/R940-the-coupled-Airy-inverse-including-the-mean-resonance-and-elliptic-side-terms.md)。正侧主项差在抛物纬消三阶即可，j²G由t³吸收。添第2频一标量源及真腰幅标，允许极区低范数小、任固定高阶的耦合终算子。 续在真实材图及正侧自由二型实现之。

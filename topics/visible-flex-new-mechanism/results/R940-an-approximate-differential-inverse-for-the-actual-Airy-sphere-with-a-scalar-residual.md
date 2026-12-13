@@ -109,7 +109,7 @@ $$
 $$
 Thus the first equation for the geometric part is $p_t=q_z+a p+b q+F$. In the second, move the extra scalar forcing to the right after solving for $q_t$. It enters as $+\delta\Omega\,S\sin(2z)$. Besides the terms $-t p_z+t b p-a q+H$ the exact right side contains
 $$
-    W_z+\Gamma^t_{zz}(t E p-I q)
+    W_z+\Gamma^t_{zz}(t I p-E q)
            -(h_z/4+\Gamma^t_{tz})W+P_2p+P_1q .                           \tag{9}
 $$
 In these formulas $F$ is the specified first variation of (4) minus its direct terms, divided by $s$, and $H$ is the negative of the corresponding second difference divided by $s$. Use the direct variation of $s$ in the direct terms, retaining $\delta\Omega$ separately as stated. The subscripts on $P_i$ here index the two Codazzi rows, not Fourier coefficients.
