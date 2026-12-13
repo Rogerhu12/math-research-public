@@ -30,10 +30,6 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 
 ## 新增数学结论
 
-### R3304：Torsion translates couple the two actual halving obstructions to any prescribed depth of the linear CM Frobenius
-
-扭点平移可把两条真实二除障碍同任意深的线性 CM Frobenius 首个未定数位相联，在指定射线上仍有对数量级的本原定位素数。[完整证明](results/R3304-torsion-translates-couple-the-two-actual-halving-obstructions-to-any-prescribed-depth-of-the-linear-cm-frobenius.md)。
-
 ### R3305：The full distribution of one-prime symbol integers and a density series with unit residues at exactly the finite usual primary squares
 
 只用约化第一不变因子 $m_q$ 与原模符号整数给出的 $D_q$，求得整对整数在分裂辅助素数上的全变差极限。显式消去两点指数后，多项式均值延拓为 $\sum_{t_p<\infty}(z/p^2)^{t_p}/(p^2-z)$；恰在整个通常主部有限的素数平方处有留数 $-1$ 的极点。须证该均值非有理。[完整证明](results/R3305-the-full-distribution-of-one-prime-symbol-integers-and-a-density-series-with-unit-residues-at-exactly-the-finite-usual-primary-squares.md)。
@@ -53,3 +49,7 @@ R3205 在 $E_1$ 的九十次原截面上构造了[单一有理级数](notes/2026
 ### R3309：One common integral scalar for the actual prime-conductor second symbols and the squared Weil pairings at all identity Frobenius primes
 
 在所有 Frobenius 为恒等的单素数导子及全部深度，真实二阶整数模符号等于一个只依赖 $p$ 的整标量乘两条约化 Kummer 平移之 Weil 配对离散对数的平方。借同一更高精度正则导子比较不同非正则层的单位常数，标量赋值为整个通常主部长度。尚须排除该标量在几乎所有 $p$ 上为零。[完整证明](results/R3309-one-common-integral-scalar-for-the-actual-prime-conductor-second-symbols-and-the-squared-weil-pairings-at-all-identity-frobenius-primes.md)。
+
+### R3310：The exact single CM Selmer length, the least number of inert marks attaining the local lower bound and the density of the true two-prime minima
+
+一枚真实 CM 中心扣除各惰标记的分量长后，余量乘分歧指数等于完整通常长度。达到基线的最少标记数等于原残余 Selmer 维数，双惰标记达到时两条残余行恰张成且原 Sha[p] 为零。[完整证明](results/R3310-the-exact-single-cm-selmer-length-the-least-number-of-inert-marks-attaining-the-local-lower-bound-and-the-density-of-the-true-two-prime-minima.md)。
