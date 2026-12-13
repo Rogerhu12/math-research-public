@@ -49,3 +49,5 @@
 - [R3231](results/R3231-eight-strict-global-decreases-with-sixteen-positions-on-b.md) B 上换第 13、9 段，整程真峰再两降至 (.844,.948890)、(.625,.796) ppb。保十六处共同时段和 R3334 整弧，已更正并重算肩接缝。
 
 - [R3338](results/R3338-octic-thickness-and-six-thick-transported-levels.md) Y8 全时厚度通过。B 的九级全程及 R2698 保二十四姿的六级全程均保 reach >.3307，各相邻级真峰严格下降。
+
+- [R3342](results/R3342-seventeen-neighborhoods-across-the-refined-boundary.md) B 在 2/3 从 >.03778555 换到 <1/101 ppb，九级整程峰值均不变。末四级共同十七个运动邻域中十五达标。
