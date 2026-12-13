@@ -260,3 +260,5 @@
 - 2026-12-13 15:14:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[两隙逐步改形](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿0–2、9–11中点锁焦后峰8971、5860 ppm。先前联合峰36.224 ppm仍优。续换初物或联合路径。
 
 - 2026-12-13 15:16:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 [只验截断光程](results/R940-an-optical-variation-on-a-truncated-sphere-suffices-for-exact-image-change.md) 每段光程在截极球面的一阶等距变化下能独立改变，即自动可选全部空间控制并转真变像。单负腰只须一条局部变化。续免验延入正领。
+
+- 2026-12-13 15:17:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 压缩 open 的 A 段，移双带至截断光程入口入 notes/2026-12-13-1516-from-two-belts-to-the-truncated-optical-test.md，续末变号圈内的光程测试。
