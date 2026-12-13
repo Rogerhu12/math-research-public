@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2810（A small central radical over one Weil coordinate in the prescribed rational Heisenberg field）**。预指定有理 Heisenberg 域的中心可由一条 Weil 坐标上的根生成，根高 $O_E(\log n)$。单位情形，原歧义理想的范数经小标量校正后在 $p$ 外为 $n$ 次理想幂。[完整证明](results/R2810-a-small-central-radical-over-one-weil-coordinate-in-the-prescribed-rational-heisenberg-field.md)。
+
 - **R2809（Many distinct minimal fields at the quarter-height threshold with simultaneous discriminant and new-point gaps）**。固定有界幂次 $n=p^a$ 的有理 CM 非零通常类（周期 $n$），在像高 $\frac14 n\log n+O_E(n)$ 和根判别式 $O_E(n)$ 同时成立时仍有指数多个独立最小点域，每域所有新椭圆点高度 $\gg_\epsilon n^{-\epsilon}$。[完整证明](results/R2809-many-distinct-minimal-fields-at-the-quarter-height-threshold-with-simultaneous-discriminant-and-new-point-gaps.md)。
 
 - **R2808（One signed identity of actual Heegner points on every mixed conductor in an infinite tower）**。在无限混合塔所有混合导子上，真 Heegner 点的关系共有一个符号、相容平移与固定整清分母，含低导子角色的整 Euler 修正。[完整证明](results/R2808-one-signed-identity-of-actual-heegner-points-on-every-mixed-conductor-in-an-infinite-tower.md)。
