@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2851（Forward angles on genuine native rows separated by the reverse power residue of the same prime direction）**。按外素逆向幂剩余分三类后，真整倍数的正向角表仍满有理秩，尾段正负调和质量均发散。[完整证明](results/R2851-forward-angles-on-genuine-native-rows-separated-by-the-reverse-power-residue-of-the-same-prime-direction.md)。
+
 - **R2850（Exact local splitting in the full two-step class extension at the same division depth as the linear quotient）**。非 CM 的实际二步类域在 $F_{m+j}$ 同步全裂至 $2p^{j+1}-4p^{(j+1)/2}$。剩余非半单处全裂，半单例外及真实全裂率用两组初等因子精确求出。[完整证明](results/R2850-exact-local-splitting-in-the-full-two-step-class-extension-at-the-same-division-depth-as-the-linear-quotient.md)。
 
 - **R2849（All elementary lengths from squarefree mixed moments with every single-axis obstruction zero）**。把二步幂零域条件用在全部较低精度，清去交替矩阵的整组一次项。单列素数所有偶前缀的无重复混合矩最低赋值为通常初等长度的截断部分和。最短见非零的偶长度恰为二加原可除余秩。[完整证明](results/R2849-all-elementary-lengths-from-squarefree-mixed-moments-with-every-single-axis-obstruction-zero.md)。
