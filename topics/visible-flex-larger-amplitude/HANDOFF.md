@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: f5216862bf29002b4b28cd61c5a66e94f2fdc609
+Latest README comparison: 510e31c63554fcb67ce274216178088c30ea937d
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/e5fe157ee4ab0d39cd6bbcbbc3712e00c24f1e88/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -57,3 +57,5 @@ Latest README comparison: f5216862bf29002b4b28cd61c5a66e94f2fdc609
 [R3254](results/R3254-two-more-whole-sphere-crossings-and-four-strict-failures.md) 29/48 与 5/8 均从第三档超标严格降至第四档达标，另四钟给出超标真下界。
 
 [R3193](results/R3193-autonomous-thick-left-arc.md) R2698 固定球的整面达标闭弧左延至 .6922718674957288，右端仍过 .71906249，两腰标半距严格下降 >.01768。保二十二姿、三档同步加密与整程几何，末档全时 <20.18 ppb。
+
+[R3262](results/R3262-common-force-and-normal-curvature.md) 近峰双接触只需每号一线且横截。共同力只能在两法曲率同号非零区的内点闭包或同时为零处；该余集可用不同投影逐块排除。
