@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [双压放大每向至多一线](results/R940-a-pressure-magnification-has-at-most-one-line-of-each-characteristic-direction.md)。压力两号可比，任二次增长记录放大仅能是两特征方向各至多一条常密度整直线。二喷亏长段平均给横向非负首一二次式，零点唯一。
 - [双压邻域的局部二次亏](results/R940-a-local-quadratic-bound-for-the-saddle-deficit-around-mutually-dominating-pressures.md)。两号可比时以 |H|≤1+K 和局部 Newton 核迭代得任多项式增长爆破的亏测度满足 ν(B)σ(B)≤Cr⁴Σ cⱼν(8·32ʲ B)，系数超几何衰减。
 - [两中心图的四次门](results/R940-the-two-rolling-centers-and-a-fourth-order-comparison-of-opposite-pressures.md)。无真双足时两球心上有混合伴随二阶式。若 |a−b′|²−4≥κ|b−b′|⁴，则 μ₊≤(C/κ)μ₋，双向四次门迫两号同零集且纯奇异，任一侧比一致发散即两消。
 - [异号焦压无共同面积](results/R940-opposite-focal-pressures-have-no-common-area-part-on-a-C11-limit-surface.md)。任正管 C¹,¹ 面在每小盘有 ∫(1+r²K)≥cρ⁴/r²；环境压力方程使焦压平均亏 O(ρ²)，两尺度密度论证排除双号共同绝连续部分。
