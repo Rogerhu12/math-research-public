@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3236（Prescribed inert Kolyvagin lines separate the six supersingular returns individually and the old frame forces a second inert zero）**。任意指定的惰 Kolyvagin 线组中恰有六个同步六根标记可使指定次数返回，每个仅一次，旧标架还强迫另一惰零。[完整证明](results/R3236-prescribed-inert-kolyvagin-lines-separate-the-six-supersingular-returns-individually-and-the-old-frame-forces-a-second-inert-zero.md)。
+
 - **R3235（Every wild residue class of the original ordinary quotient and relative normal bases from one deep central value）**。真普通商在各野余类上的 Mellin 变换代数独立。任意固定的层差下，一枚充分深的本原中心商生成相对正规基。[完整证明](results/R3235-every-wild-residue-class-of-the-original-ordinary-quotient-and-relative-normal-bases-from-one-deep-central-value.md)。
 
 - **R3234（The minimum absolute central-value valuation of genuine Steinberg lifts is the entire original truncated Selmer length）**。固定原曲线在每个大分裂处，$a>\mu_E$ 时全正 Steinberg 真提升的绝对中心值赋值最小为 $\ell S_a=2a+\ell\Sha[p^a]$。按 $p^{a-1}S_a$ 的维数取新增素数给出实际达到者。[完整证明](results/R3234-the-minimum-absolute-central-value-valuation-of-genuine-steinberg-lifts-is-the-entire-original-truncated-selmer-length.md)。
