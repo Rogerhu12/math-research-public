@@ -27,6 +27,8 @@
 
 ## C exact jet extension
 
+[异号焦压无共同面积](results/R940-opposite-focal-pressures-have-no-common-area-part-on-a-C11-limit-surface.md)。任正管 C¹,¹ 面在每小盘有 ∫(1+r²K)≥cρ⁴/r²；环境压力方程使焦压平均亏 O(ρ²)，两尺度密度论证排除双号共同绝连续部分。 续消奇异公共压。
+
 [极限坏集正面积](results/R940-a-positive-floor-forces-positive-area-of-double-contacts-or-opposite-saturation-in-the-limit-family.md)。固定中球若有正误差底，积分变管问题的任意准极小列在某个极限像上必有统一正面积的真双触闭包或同姿异号相撞点。过渡亏管用双球开回补，切向仅付投影二阶。 续去正面积粗饱和。
 
 [142 段精确等密度流与归一积分半迹](results/R940-transporting-the-Poisson-source-gives-exact-area-forms-and-sub-ppm-integrated-trace-on-the-normalized-movie.md)。若 A≤23.35、粗导≤exp1500，则保轴标、输运 Poisson 源使真物归一全时同面积形式，积分半迹余<.60 ppm。另验初径或面积比保全管，尚无全谱。 续实值与降低点谱。
