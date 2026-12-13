@@ -388,3 +388,5 @@
 - R940 已证明 [整图负曲](results/R940-one-strictly-negative-metric-around-all-twelve-edges-and-six-vertices-of-a-thick-moving-sphere.md) 十二边六顶正宽同一严格负曲g，三闭测地相交，面面积形及各面总均曲固定。D₀<2.989384管>.29919材>.89706像正。半周群只余两类盘须补全谱。
 
 - R940 已证明 [五环整时加权法转](results/R940-the-weighted-geodesic-normal-test-on-five-entire-annuli-of-the-gentle-return.md) 全部两标过任意次测地法变迭代，原混合比<.889，腰腰<.943。余截面与四盘。
+
+- 已证明 [过半幅全带双端法向](results/R940-all-projections-with-both-terminal-normal-costs-on-the-half-diameter-equator.md) 管>1材>5.012同物，任双钟、任两标每一水平投影（同高任三维）由初闭内距支付。续上下盘同靶。

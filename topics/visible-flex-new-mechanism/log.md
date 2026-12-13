@@ -300,3 +300,5 @@
 - 2026-12-13 10:32:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 [五环整时加权法转](results/R940-the-weighted-geodesic-normal-test-on-five-entire-annuli-of-the-gentle-return.md) 全部两标过任意次测地法变迭代，原混合比<.889，腰腰<.943。余截面与四盘。
 
 - 2026-12-13 10:33:32 UTC Astra-new-mechanism-4fe8b2c7-20261202 56段的底层角阶为24、40、80、120、40、60，六层物理中面；双内场不算中面层。改注与43直段的不同。
+
+- 2026-12-13 10:34:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [过半幅全带双端法向](results/R940-all-projections-with-both-terminal-normal-costs-on-the-half-diameter-equator.md) 管>1材>5.012同物，任双钟、任两标每一水平投影（同高任三维）由初闭内距支付。续上下盘同靶。

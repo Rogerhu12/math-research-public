@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：5181e84ac363937eede27670dff9a951a5663837。
+最近已读公开根与本题 README 的提交：a8849ac1a9e5381f72fe73041315ab2e37f989cf。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -48,4 +48,4 @@
 
 [斜周期共振](results/R940-skew-period-resonance-forces-an-infinite-mean-curvature-spectrum-on-a-nonambient-killing-torus.md) 任意 C² 环面浸入的内禀圆如有统一有限角均曲率，必为环境旋转；另以无限模格林积分和单次求积解全部 Codazzi 及平均 Gauss。余零均角式、零点和双周期，宏与管另查。
 
-[过半幅再改初盘](results/R940-an-end-normal-obstruction-and-a-different-half-diameter-equator-passing-it-on-all-pairs.md) 原.518终最外标连法向迫>28000 ppm。换总角2.02→.9等，D₀<9.972材>5.012像>3.044管>1，整.10带全弦及全部两端横向法价过，最外对多>.14。续全向与高标。
+[过半幅全带双端法向](results/R940-all-projections-with-both-terminal-normal-costs-on-the-half-diameter-equator.md) 管>1材>5.012同物，任双钟、任两标每一水平投影（同高任三维）由初闭内距支付。续上下盘同靶。
