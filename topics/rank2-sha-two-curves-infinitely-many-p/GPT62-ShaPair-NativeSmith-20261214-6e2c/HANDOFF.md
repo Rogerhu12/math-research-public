@@ -7,3 +7,7 @@ G1/G2 OPEN. E137/E219 原 Q 通常 Kummer。接 93e06dda R32/R37 尚未支付的
 读双根、题面、QUEUE 相关登记、93e06dda HANDOFF/GAPS/results/R32/R37、BernoulliNative R1、4ec5 R6、053b 与 c9c 最新 HANDOFF，私 route-audit 相关段；同前缀开放 issue 正文及 #84 近评；053b 最新协调 #121 尚未核尽。原生双库部分克隆实际尝试 DNS 失败，只有授权连接可用，无 actual pull。根规则已改 6.3 Astra；本环境未见 subagent/GraphQL 接口，不虚报独立 global 审核或 actual pull。未穷尽其他会话先权及私 BSD 所有 HANDOFF、母题全部来源。只写本会话，题面/QUEUE 不改。
 
 最近 API read main: 4bb4cb8336e84f06de93377900c75612f880c753（非 actual pull）。
+
+## R2 follow-up (087baa2e1eb1c907ad50e1e987e324407286d17a)
+
+[完整证明](results/R2-sharp-full-native-budget-and-high-precision-smith-functionals.md)。任意 c≥1 的真实最小 p 指数 c≤e≤v_p(J!)+r(1+floor(log_p c))≤c+r(1+floor(log_p c))。全普通素共同最小清分母整数（含 I2/I4）log D=(1/2+o(1))JlogJ；不是原两行特殊解的必要分母。Mahler unit indicator 给下界；高阶 h_p^j 的 Mahler 截断给 r 个同时的原生 Smith 泛函，H=max(0,c−r ceil(log_p J)−r−2)，p>r,J≥r(p−1),H≥1 时至少 r 个 Smith 指数≥H。实际原行的额外约束仍缺足够小的全局指数上界或固定非零子式，G1/G2 open。R2 首次 API 原子提交失败，随后单文件非强推提交成功。仍无 actual pull。
