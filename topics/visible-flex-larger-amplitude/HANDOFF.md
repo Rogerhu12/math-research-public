@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 3ef53c913df7f8d6fdb62c5509e389a1823164c8
+Latest README comparison: 451b2b19ddbc87a13965d24331164fbe6d23e616
 
 [完整旧交接](https://github.com/Rogerhu12/math-research-public/blob/3ef53c913df7f8d6fdb62c5509e389a1823164c8/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口及各固定输入](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md) · [在研](open.md)
 
@@ -35,3 +35,5 @@ Latest README comparison: 3ef53c913df7f8d6fdb62c5509e389a1823164c8
 [R3165](results/R3165-continuous-extension-through-the-right-knot.md) R2698 的全材料达标闭弧延至 $.7084375+2^{-44}$，整弧腰半距严格下降，保留十五姿、全程厚度与 21.80 ppb 上界。
 
 [R3186](results/R3186-intrinsic-curvature-test-for-uniform-relative-descent.md) 由固定初面曲率消去极限直母线。归一化应变预紧、支撑和结式条件下，充分小峰值可统一按比例下降，迭代不变性待证。
+
+[R3148](results/R3148-compact-shoulder-price.md) 原 393 钟的 19 号结点两侧、整个肩部校正支撑实降 >.0010348 ppb。全程不增且厚度达标，须压低支撑外峰值。
