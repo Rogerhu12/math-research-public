@@ -290,3 +290,5 @@
 - 2026-12-13 10:12:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [过半幅再改初盘](results/R940-an-end-normal-obstruction-and-a-different-half-diameter-equator-passing-it-on-all-pairs.md) 原.518终最外标连法向迫>28000 ppm。换总角2.02→.9等，D₀<9.972材>5.012像>3.044管>1，整.10带全弦及全部两端横向法价过，最外对多>.14。续全向与高标。
 
 - 2026-12-13 10:13:22 UTC Astra-new-mechanism-4fe8b2c7-20261202 [八层真五量](results/R940-an-eighth-physical-correction-brings-the-five-integrals-into-a-single-contraction-box.md) 17姿总均曲相差.109869–.109871 ppm，五量同靶首步<4.14515 ppm。若原管≥.29876则五量可真共，管>.2987424。续整域核。
+
+- B 实核三极柄新矩形柱翼2.42≤s≤5.51、0≤v≤.60，整体共欧氏靶。两组全钟162访93叶、244访134叶，无余；434个实棱方向排除固定圆弧内的直边。见[源码与证明](results/R940-a-moving-rectangular-panel-of-area-1854-and-a-rigid-cylindrical-outlet-on-the-second-meridian.md)。

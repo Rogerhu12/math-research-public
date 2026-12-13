@@ -22,7 +22,9 @@ function certifyPair(A,B,upper,cut,allowUpwardMotion=false){
  go(A,B);return {visits,pending,bound:Math.sqrt(val)*1e-6,example};
 }
 
-function checker(angles=256,oldDegrees=1) {
+function checker(angles=256,oldDegrees=1,panelSpecification=null) {
+ const [startAngle,endAngle,widthMilli]=panelSpecification??[70,220,600];
+ if(!(0<startAngle&&startAngle<endAngle&&endAngle<360&&Number.isSafeInteger(widthMilli)&&widthMilli>=0))throw Error("invalid panel range");
  const {base,cfg}=certifiedBase(),g=base.g;
  const {I,Q,one,zero,pi,add,sub,mul,div,scale,sq,root,trig}=g;
  const R=Q(87,100),a=Q(9,10),sine=trig(div(pi,I(60)),false),cosine=trig(div(pi,I(60)),true);
@@ -41,7 +43,10 @@ function checker(angles=256,oldDegrees=1) {
  for(let j=0;j<angles;j++){const t=mul(pi,[Q(2*j,angles)[0],Q(2*j+2,angles)[1]]),sn=trig(t,false),cs=trig(t,true),heads=[];
   const mid=mul(pi,Q(2*j+1,angles)),ms=trig(mid,false),mc=trig(mid,true),delta=mul(pi,[-Q(1,angles)[1],Q(1,angles)[1]]);
   for(let i=0;i<nc.length;i++){const verts=nc[i];
-   const possible=verts.filter((p,k)=>[verts[(k+1)%verts.length],verts[(k+verts.length-1)%verts.length]].every(q=>add(scale(sn,p[0]-q[0]),scale(cs,p[1]-q[1]))[1]>=0));
+   const possible=verts.filter((p,k)=>{
+    const tests=panelSpecification?verts:[verts[(k+1)%verts.length],verts[(k+verts.length-1)%verts.length]];
+    return tests.every(q=>add(scale(sn,p[0]-q[0]),scale(cs,p[1]-q[1]))[1]>=0);
+   });
    if(!possible.length)throw Error('empty exposed set');
    const coords=possible.map(p=>[sub(scale(mc,p[0]),scale(ms,p[1])),add(scale(ms,p[0]),scale(mc,p[1]))]);
    heads.push([0,1].map(k=>mul(factors[i],[Math.min(...coords.map(p=>p[k][0])),Math.max(...coords.map(p=>p[k][1]))])));
@@ -94,23 +99,29 @@ function checker(angles=256,oldDegrees=1) {
   const j=records.findIndex((v,i)=>lo>=(i?records[i-1].last:0)*den&&hi<=(i+1<records.length?records[i+1].first:24)*den);
   if(j<0)throw Error('split at a profile knot');return [j,j,zero];
  }
- function run(lo,hi,den,steps=700,initial=false){
+ function run(lo,hi,den,steps=700,initial=false,panel=false){
   const H=timeRange(lo,hi,den),pose=relative(H,steps),[ia,ib,t]=active(lo,hi,den),result=[[],[]],waist=[initial?0:Infinity,initial?0:Infinity],cap=[initial?0:Infinity,initial?0:Infinity];let count=0;
   if(!initial&&[...pose.C,...pose.e,...pose.N].some(v=>v[1]-v[0]>.16))return {pending:1};
-  for(const d of initial?[0]:[0,1])for(const cell of cells){const rad=add(a,scale(R,d?1:-1)),vv=cell.heads[ia].map((v,j)=>ia===ib?v:add(mul(sub(one,t),v),mul(t,cell.heads[ib][j])));
+  const axis=panel?cross(pose.N,pose.e):null;
+  for(const d of initial?[0]:[0,1])for(const [index,cell] of cells.entries()){
+   if(panel&&(index*360>=endAngle*angles||(index+1)*360<=startAngle*angles))continue;
+   const rad=add(a,scale(R,d?1:-1)),vv=cell.heads[ia].map((v,j)=>ia===ib?v:add(mul(sub(one,t),v),mul(t,cell.heads[ib][j])));
    const xx=add(vv[0],mul(rad,cell.sn)),yy=add(vv[1],mul(rad,cell.cs));
    const split=(z,n)=>Array.from({length:n},(_,i)=>[z[0]+(z[1]-z[0])*i/n-1e-12,z[0]+(z[1]-z[0])*(i+1)/n+1e-12]);
    const e=pose.e.map((v,j)=>sub(mul(cell.mc,v),mul(cell.ms,pose.N[j]))),n=pose.N.map((v,j)=>add(mul(cell.mc,v),mul(cell.ms,pose.e[j])));
    for(const x of split(xx,Math.max(1,Math.ceil((xx[1]-xx[0])/.025))))for(const y of split(yy,Math.max(1,Math.ceil((yy[1]-yy[0])/.025)))){
-    const box=pose.C.map((v,j)=>add(v,add(mul(x,e[j]),mul(y,n[j]))));
+    for(let k=0;k<(panel?12:1);k++){
+    const z=panel?[Q(k*widthMilli,12000)[0],Q((k+1)*widthMilli,12000)[1]]:zero;
+    const box=pose.C.map((v,j)=>add(add(v,add(mul(x,e[j]),mul(y,n[j]))),panel?mul(z,axis[j]):zero));
     const radial=root(add(sq(box[1]),sq(box[2]))),oldR=add(one,scale(R,initial||d?-1:1));
     const waistD=root(add(sq(box[0]),sq(initial?add(radial,oldR):sub(radial,oldR))));
     waist[d]=initial?Math.max(waist[d],waistD[1]):Math.min(waist[d],waistD[0]);
     result[d].push(integerBox(box,[ia,ib,count++]));const bound=hem.compare(box,d?1:-1,initial);
     cap[d]=initial?Math.max(cap[d],bound):Math.min(cap[d],bound);
+    }
    }
   }
-  if(initial){cap[0]=0;for(const v of nc[0]){const p=pose.C.map((c,j)=>add(c,add(mul(pose.e[j],mul(factors[0],I(v[0]))),mul(pose.N[j],mul(factors[0],I(v[1]))))));cap[0]=Math.max(cap[0],hem.compare(p,-1,true,sub(a,R)));}}
+  if(initial&&!panel){cap[0]=0;for(const v of nc[0]){const p=pose.C.map((c,j)=>add(c,add(mul(pose.e[j],mul(factors[0],I(v[0]))),mul(pose.N[j],mul(factors[0],I(v[1]))))));cap[0]=Math.max(cap[0],hem.compare(p,-1,true,sub(a,R)));}}
   const stats=(initial?[0]:[0,1]).map(d=>certifyPair(tree(result[d]),fixed[initial?0:1-d],initial,initial?6917700:1740010,false));
   return {lo,hi,den,steps,initial,stats,cap,waist,pending:(initial?Number(waist[0]>=6.9177):Number(Math.min(...waist)<=1.74001))+stats.reduce((s,t)=>s+t.pending,0)+(initial?Number(cap[0]>=6.9177):Number(Math.min(...cap)<=1.74001)),count};
  }
@@ -142,7 +153,85 @@ function checker(angles=256,oldDegrees=1) {
   const sum=r=>add(scale(flux,2),mul(r,gain));
   return {group,area,axisDot:axis[0],flux,separation,gain,areaAt866:sum(Q(866,1000)),areaAt830:sum(Q(83,100))};
  }
- return {run,diskSeparation,referenceFlux};
+
+ function materialArcLimits(){
+  const anglesAt=[startAngle,endAngle];
+  return nc.map((points,i)=>anglesAt.map((angle,b)=>{
+   const theta=mul(pi,Q(angle,180)),sn=trig(theta,false),cs=trig(theta,true);
+   let arc=add(mul(a,theta),scale(factors[i],Math.max(...points.filter(p=>p[1]===0).map(p=>p[0]))));
+   for(let j=0;j<points.length;j++){
+    const p=points[j],q=points[(j+1)%points.length],dx=q[0]-p[0],dy=q[1]-p[1];
+    // For a counterclockwise polygon (dy,-dx) is the exterior edge normal.
+    if(dy===0&&dx<0)continue;
+    const topHalf=dy>0||(dy===0&&dx>0);
+    const before=add(scale(sn,-dx),scale(cs,-dy));
+    let use;
+    if(angle<180){if(!topHalf)continue;use=b===0?before[1]>=0:before[0]>0;}
+    else{if(topHalf)use=true;else use=b===0?before[1]>=0:before[0]>0;}
+    if(use)arc=add(arc,mul(factors[i],root(I(dx*dx+dy*dy))));
+   }
+   return arc;
+  }));
+ }
+
+ function rigidArcLimits(){
+  const edgeLists=nc.map((poly,j)=>poly.map((p,k)=>{
+   const q=poly[(k+1)%poly.length],dx=q[0]-p[0],dy=q[1]-p[1];
+   return {x:dy,y:-dx,length:mul(factors[j],root(I(dx*dx+dy*dy)))};
+  }).filter(n=>!(n.x===0&&n.y>0)));
+  function half(n){return n.x>0?0:1;}
+  function cmp(a,b){
+   if(half(a)!==half(b))return half(a)-half(b);
+   const gap=a.x*b.y-a.y*b.x;
+   if(!Number.isSafeInteger(gap))throw Error('direction order');
+   return Math.sign(gap);
+  }
+  function angle(n){
+   if(n.x===0)return pi;
+   const approx=Math.atan2(n.x,n.y),positive=approx>0?approx:approx+2*Math.PI,den=10**7;
+   const j=Math.round(positive*den/(2*Math.PI)),lo=mul(pi,Q(2*(j-2),den)),hi=mul(pi,Q(2*(j+2),den));
+   const test=x=>sub(scale(trig(x,true),n.x),scale(trig(x,false),n.y));
+   const align=x=>add(scale(trig(x,false),n.x),scale(trig(x,true),n.y));
+   if(lo[0]<0||hi[1]>scale(pi,2)[0]||test(lo)[0]<=0||test(hi)[1]>=0||align(lo)[0]<=0||align(hi)[0]<=0)throw Error('angle enclosure');
+   return [lo[0],hi[1]];
+  }
+  function range(j,n,theta){
+   let a0=add(mul(a,theta),scale(factors[j],Math.max(...nc[j].filter(p=>p[1]===0).map(p=>p[0])))),extra=zero;
+   for(const v of edgeLists[j]){const d=cmp(v,n);if(d<0)a0=add(a0,v.length);else if(d===0)extra=add(extra,v.length);}
+   return [a0[0],add(a0,extra)[1]];
+  }
+  const gaps=[[2.45,3.28],[3.38,3.46]].map(x=>({target:x,left:-Infinity,right:Infinity}));
+  let count=0;
+  for(let j=0;j+1<edgeLists.length;j++)for(const n of [...edgeLists[j],...edgeLists[j+1]]){
+   const theta=angle(n),b=[range(j,n,theta),range(j+1,n,theta)],l=Math.min(b[0][0],b[1][0]),u=Math.max(b[0][1],b[1][1]);
+   for(const o of gaps){
+    if(u<o.target[0])o.left=Math.max(o.left,u);
+    else if(l>o.target[1])o.right=Math.min(o.right,l);
+    else throw Error('straight core edge in reserved arclength');
+   }
+   count++;
+  }
+  return {count,gaps};
+ }
+
+ function panelCenterBoxes(lo,hi,den,initial){
+  const [ia,ib,t]=active(lo,hi,den),out=[[],[]];
+  for(let j=0;j<cells.length;j++){
+   if(j*360>=endAngle*angles||(j+1)*360<=startAngle*angles)continue;
+   const cell=cells[j];
+   const head=cell.heads[ia].map((v,i)=>ia===ib?v:add(v,mul(t,sub(cell.heads[ib][i],v))));
+   for(const d of initial?[0]:[0,1]){
+    const rad=add(a,scale(R,d?1:-1)),xx=add(head[0],mul(rad,cell.sn)),yy=add(head[1],mul(rad,cell.cs));
+    const split=z=>{const n=Math.max(1,Math.ceil((z[1]-z[0])/.03));return Array.from({length:n},(_,i)=>[z[0]+(z[1]-z[0])*i/n-1e-12,z[0]+(z[1]-z[0])*(i+1)/n+1e-12]);};
+    for(const x of split(xx))for(const y of split(yy)){
+     out[d].push(integerBox([add(mul(cell.mc,x),mul(cell.ms,y)),sub(mul(cell.mc,y),mul(cell.ms,x)),[0,Q(widthMilli,1000)[1]]],[j,d]));
+    }
+   }
+  }
+  return out;
+ }
+
+ return {run,diskSeparation,referenceFlux,materialArcLimits,panelCenterBoxes,rigidArcLimits};
 }
 
 function coverGroup(group,maxDepth=12,steps=900,check=checker()){
@@ -186,4 +275,4 @@ if(require.main===module){
  const input=process.argv[2],out=input==='disks'?allCompressionDisks():input==='flux'?[0,24].map(x=>checker(512,1).referenceFlux(x)):coverGroup(Number(input));
  console.log(JSON.stringify(out));
 }
-module.exports={checker,coverGroup,allCompressionDisks};
+module.exports={checker,coverGroup,allCompressionDisks,certifyPair};
