@@ -14,29 +14,29 @@ function localTongueFrame(b,cfg,H,w){
  return {up,zp,r,n,L:j.L,T:linear(a,rk),D:linear(div(rk,speed),neg(div(a,speed))),Np:linear(neg(add(mul(a,q),mul(rk,m))),neg(add(mul(a,m),mul(rk,l))))};
 }
 // Integrate from the attachment latitude in the two directions, retaining correlated relative poses.
-function relativeTongueTable(b,cfg,hLower,hUpper,F=384,subdivision=32){
- const {Q,I,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=b.g,{extrema}=b.analytic,N=F*subdivision,dt=div(scale(pi,4),I(N)),index=73*F/96;
- if(!Number.isSafeInteger(index)||F%2)throw Error('missing anchor or period half');
- const lo=Math.max(0,hLower,-hUpper),hi=Math.max(Math.abs(hLower),Math.abs(hUpper)),p=extrema(I(lo)),q=extrema(I(hi)),H={h:[hLower,hUpper],h2:sq([hLower,hUpper]),om:[p.omega[0],q.omega[1]],peak:[q.peak[0],p.peak[1]]},anchor=localTongueFrame(b,cfg,H,scale(dt,index*subdivision)),R=Q(87,100),cells=new Array(F);let absPose=null;
+function relativeTongueTable(b,cfg,hLower,hUpper,F=384,subdivision=32,anchorNumerator=73,anchorDenominator=96){
+ const {Q,I,one,zero,pi,add,sub,neg,mul,div,sq,scale,root,trig}=b.g,{extrema}=b.analytic,N=F*subdivision,dt=div(scale(pi,4),I(N)),index=anchorNumerator*F/anchorDenominator;
+ if(!Number.isSafeInteger(index)||F%2||!Number.isSafeInteger(subdivision)||subdivision<2||subdivision%2)throw Error('missing anchor, period half, or quadrature midpoint');
+ const lo=Math.max(0,hLower,-hUpper),hi=Math.max(Math.abs(hLower),Math.abs(hUpper)),p=extrema(I(lo)),q=extrema(I(hi)),H={h:[hLower,hUpper],h2:sq([hLower,hUpper]),om:[p.omega[0],q.omega[1]],peak:[q.peak[0],p.peak[1]]},anchor=localTongueFrame(b,cfg,H,scale(dt,index*subdivision)),R=Q(87,100),cells=new Array(F),midpoints=new Array(F);let absPose=null;
  const hull=(a,b)=>[Math.min(a[0],b[0]),Math.max(a[1],b[1])];
  function full(x,phase,z){
   const cs=trig(phase,true),sn=trig(phase,false),rot=v=>[sub(mul(cs,v[0]),mul(sn,v[1])),add(mul(sn,v[0]),mul(cs,v[1])),v[2]],v=[zero,R,neg(R)].map(t=>rot([add(x.r,mul(t,x.n[0])),mul(t,x.n[1]),add(z,mul(t,x.n[2]))]));
-  return {v,T:rot(x.T),N:rot(x.n),Np:rot(x.Np),D:rot(x.D)};
+  return {v,phase,T:rot(x.T),N:rot(x.n),Np:rot(x.Np),D:rot(x.D)};
  }
  const anch=full(anchor,zero,zero);
  for(const side of [-1,1]){
   let U=zero,Z=zero;
   for(let k=0;k<F/2;k++){
-   const idx=(index+(side>0?k:-1-k)+F)%F,first=idx*subdivision;let ub=U,zb=Z;
+   const idx=(index+(side>0?k:-1-k)+F)%F,first=idx*subdivision;let ub=U,zb=Z,um,zm;
    for(let ii=0;ii<subdivision;ii++){
     const i=first+(side>0?ii:subdivision-1-ii),u=scale(dt,i),v=scale(dt,i+1),a=localTongueFrame(b,cfg,H,[u[0],v[1]]),step=side>0?dt:neg(dt);
-    U=add(U,mul(step,a.up));Z=add(Z,mul(step,a.zp));ub=hull(ub,U);zb=hull(zb,Z);
+    U=add(U,mul(step,a.up));Z=add(Z,mul(step,a.zp));ub=hull(ub,U);zb=hull(zb,Z);if(ii+1===subdivision/2){um=U;zm=Z;}
    }
    if(side>0&&idx===F-1){const delta=sub(anchor.L,U);absPose={angle:mul(H.om,delta),z:sub(mul(H.h,delta),Z)};}
-   const u=scale(dt,first),v=scale(dt,first+subdivision),x=localTongueFrame(b,cfg,H,[u[0],v[1]]),t=add(sub(x.L,anchor.L),ub);cells[idx]=full(x,mul(H.om,t),add(zb,mul(H.h,t)));
+   const u=scale(dt,first),v=scale(dt,first+subdivision),x=localTongueFrame(b,cfg,H,[u[0],v[1]]),t=add(sub(x.L,anchor.L),ub);cells[idx]=full(x,mul(H.om,t),add(zb,mul(H.h,t)));const center=localTongueFrame(b,cfg,H,scale(dt,first+subdivision/2)),mt=add(sub(center.L,anchor.L),um);midpoints[idx]=full(center,mul(H.om,mt),add(zm,mul(H.h,mt)));
   }
  }
- if(!absPose)throw Error("missing initial phase crossing");return {world:cells,anchor:anch,absPose};
+ if(!absPose)throw Error("missing initial phase crossing");return {world:cells,midpoints,anchor:anch,absPose,H,dt:scale(dt,subdivision)};
 }
 
 function priceTrueTongue(b,table){
