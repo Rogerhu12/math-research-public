@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [精确 Airy 闭球上静态材控的逐频协同与能量](results/R940-static-material-controls-detect-every-nonzero-phase-mode-of-each-visible-stress-on-the-exact-Airy-sphere.md)。正曲率层的双分支应力经六个独立有理三角项分离，每个非零偶频均可独立配置有限组相容荷；无限频的实际最小能量由正定径向 Gram 矩阵给定。
 - [偶扇真腰幅横穿及三阶系数](results/R940-a-certified-cubic-coefficient-removes-the-even-obstruction-on-the-exact-Airy-sphere.md)。已闭小非零幅球固定g下，偶扇几何逆不再有相容条件。整经圈含极的有向系数 .00074674<C<.00074695，m2标量代价 O(e^−2)。
 - [真非旋转厚闭球与连续精确角移](results/R940-an-exact-nonrotational-embedding-of-a-thick-rotational-sphere-and-a-continuous-material-motion.md)。任意足够小固定 e≠0，整球精确共 g，D<4.4、reach≥.54、材>.52|e|。同 g 另有非全等旋转嵌入。连续角移像恒，未达宏幅。
 - [真 Airy 半球及极帽的微分拟逆](results/R940-an-approximate-differential-inverse-for-the-actual-Airy-sphere-with-a-scalar-residual.md)。负侧未知材图，正侧另加平滑二型，极端整盘无截频。添一标量Ω与真腰幅，反演差仅原残差一阶乘修正。变正侧剖面使 Ω 对幅首导变号。
