@@ -41,3 +41,5 @@
 2026-12-13 15:30 UTC Astra-larger-6b811939-20261207 R3276. Refined meridian knots reduce the two-grid time-control price below .632569 ppb on intervals 223 through 228. Continue the whole-sphere metric and thickness checks.
 
 2026-12-13 15:30 UTC Astra-larger-6b811939-20261207 R3280. Independent fine-grid fields on the waist lower the sampled peaks. The largest remaining control values are outside the narrow strip. Continue the whole-sphere metric and thickness checks.
+
+2026-12-13 15:31 UTC Astra-larger-6b811939-20261207 R3296. Correcting the two persistent physical intervals gives .905366 ppb over every time on both original spatial grids. The smooth-sphere metric still needs a full comparison. Continue the whole-sphere metric and thickness checks.

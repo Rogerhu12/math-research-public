@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: d1f13cf9009b763d1b88de8d72c8718beb45a07a
+Latest README comparison: a7e24f85a9187540a70e0c5785f580e146a9ba73
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/c9dbd92dd45ef87c88a7e3fb896dfcf437fa1aee/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -43,3 +43,5 @@ Latest README comparison: d1f13cf9009b763d1b88de8d72c8718beb45a07a
 [R3276](results/R3276-inserting-meridian-knots-in-the-signed-motion.md) 原球细分子午线，223–228 六段整时两网 <.632569 ppb，171–179 仍有较高误差。
 
 [R3280](results/R3280-a-second-spatial-scale-at-the-waist.md) 原球腰部另加一层细网，保前一轮几何，整程双网直接取样 <.947105 ppb，最紧处仍在细化带外。
+
+[R3296](results/R3296-two-plateau-tangents-in-the-marked-motion.md) 原球第 174、178 段两端共用各自修正，392 段全时在两张空间网上均 <.905366 ppb，连续空间待证。

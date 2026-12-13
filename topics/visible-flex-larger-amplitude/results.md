@@ -23,3 +23,5 @@
 - [R3276](results/R3276-inserting-meridian-knots-in-the-signed-motion.md) 原球细分子午线，223–228 六段整时两网 <.632569 ppb，171–179 仍有较高误差。
 
 - [R3280](results/R3280-a-second-spatial-scale-at-the-waist.md) 原球腰部另加一层细网，保前一轮几何，整程双网直接取样 <.947105 ppb，最紧处仍在细化带外。
+
+- [R3296](results/R3296-two-plateau-tangents-in-the-marked-motion.md) 原球第 174、178 段两端共用各自修正，392 段全时在两张空间网上均 <.905366 ppb，连续空间待证。
