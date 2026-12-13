@@ -4,13 +4,13 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 9ae241261f423581fccffc9b1aa7fe8e0846dba5
+Latest README comparison: 141d2c76e86f62654a443a636c4eb6f9a286cf56
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/4a39b88ba6fbb37a307a4a80499e4afbc0344ae3/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
 唯一未完成项是第 5 条。各序列分别固定初面、度量、材料和时域，目标整球整时 .01 ppb。B 初面 R3231、R3279 十级九次真峰下降，R3338 全时厚度齐，末档 .625<E<.796 ppb。R3342 末五级共同十七个运动邻域中十五达标，R3334 [.697,.703125] 整段达标，.972、1 仍超标。R2698 另一初面保二十四姿，R3217 中央达标闭弧覆盖 [.675907,.731015625]，R3185 另有一弧达标，R3358 动态位移版整程 4.03<E<8.572 ppb。R2151 原球网格 R2163，R3116 的 393 钟 <2.01889939 ppb。R3002、R3018、R3127 各自的度量互异，见缺口清单。
 
-终端重连期间按远端改动接续，数值验证仍在公开 Actions 运行。
+
 
 [R3244](results/R3244-independent-signed-positions-heights-and-labels.md) 原球早段三十位置、十四法高、十四标号可分组按独立符号组合，保全程厚度，度量检验降至分段 31 或 19 次。
 

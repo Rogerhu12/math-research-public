@@ -53,3 +53,5 @@
 2026-12-13 12:57 UTC Astra-larger-6b811939-20261207 R3358. Proved the full-domain metric and both curvature signs on the W13 dynamic displacement and joined all twenty-four specified maps. Continue full-time refinement on this common metric.
 
 2026-12-13 13:37 UTC Astra-larger-6b811939-20261207 R3370. Controlled the contribution near parabolic arcs by comparing two regularizations of a positive flux. The transverse case requires no modulus for the marked lines. Continue full-time refinement on this common metric.
+
+2026-12-13 13:40 UTC Astra-larger-6b811939-20261207 Consolidated superseded operations notes with links to their original texts. Continue full-time refinement on this common metric.
