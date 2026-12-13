@@ -39,3 +39,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R2797：A joint height determinant for independent rational usual classes over one arbitrary splitting field
 
 独立的 $s$ 条有理通常类在同一域 $D$ 有点时，若 $n^2\nmid[D:k]$，则中心高度的 CM 行列式 $\gg n^{2s}[Dk^{\rm ab}:k^{\rm ab}]^{-1-\epsilon}$。两条同取最小域时至少一高 $\gg n^{3/2-\epsilon}$。[完整证明](results/R2797-a-joint-height-determinant-for-independent-rational-usual-classes-over-one-arbitrary-splitting-field.md)。
+
+### R2798：Logarithmic-height solutions of both norm equations between the original Weil coordinates
+
+原 Weil 坐标同一对代表有双向范数解，各高 $O_E(\log(2n))$。单位解的缺口为强歧义理想类。[完整证明](results/R2798-logarithmic-height-solutions-of-both-norm-equations-between-the-original-weil-coordinates.md)。
