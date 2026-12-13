@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3072（One physical elliptic-unit logarithm generates the integral primitive cyclotomic reading at every wild depth）**。单枚真实椭圆单位对数在每个野深度给原测度的整本原读数，使用一条驯投影和固定坐标标量。[完整证明](results/R3072-one-physical-elliptic-unit-logarithm-generates-the-integral-primitive-cyclotomic-reading-at-every-wild-depth.md)。
+
 - **R3071（The original ordinary wild derivative is the weight derivative of the same fixed old Artin CM form that reads the tame spectrum）**。同一条固定旧 Artin 形式在原 CM 点的普通权导数检测整个通常主部有限。其与平凡角参考值的商在原整测度上恢复共同目标的真实点商。[完整证明](results/R3071-the-original-ordinary-wild-derivative-is-the-weight-derivative-of-the-same-fixed-old-artin-cm-form-that-reads-the-tame-spectrum.md)。
 
 - **R3070（Arbitrarily many independent reflection towers for the same two curves with every proper product Selmer-zero）**。固定两曲线与一个无限初等多二次扩张，非平凡二次扭中心均非零。任意偶维取反射塔，真子塔全部通常 Selmer 为零，整塔的联合核为原有限精度下降。在密度一的普通处可令维数趋于无穷。[完整证明](results/R3070-arbitrarily-many-independent-reflection-towers-for-the-same-two-curves-with-every-proper-product-selmer-zero.md)。
