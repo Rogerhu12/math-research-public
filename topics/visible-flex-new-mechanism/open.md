@@ -29,6 +29,8 @@
 
 ## C exact jet extension
 
+[压缩经向镜面双圈的周长差](results/R940-a-mirror-across-the-compressing-circles-of-a-thick-torus-forces-a-twenty-percent-perimeter-gap.md)。管 $r=D/10$，内压缩经圈横切的真世界镜迫两条纵圈嵌套，内周至多外周 .8，故距角向无关靶误至少 $9/41$。 无镜正交零剪切同靶时，对径纵圈齐处 $.12r$ 薄层不能投影嵌套。
+
 [内在圆环面全频闭合门](results/R940-a-quantitative-all-frequency-closure-test-for-meridian-orbits-of-a-Killing-torus.md)。$r=D/10$，轨线平均法曲率定号，最短轨长≤$2\pi\,1.9r$（横截压缩盘情形放到 $2\pi\,2.78r$），某轨须 $\operatorname{Var}n+\langle m^2\rangle>(.22\langle n\rangle)^2$。 斜周期不限，面积方向导数有二次界。
 
 [双鞍带正桥全域联射](notes/R940-two-independent-waist-harmonics-and-a-positive-region-between-two-saddle-belts-in-the-whole-sphere-shot.md)。平腰直接固定 $c_1=-.53,c_2=.075$ 后调两带宽，幅约 $.09514D$，另一组 $-.4,.1$ 留厚较高，细网采样 Gram 仍约 $4.83\cdot10^{-5}$。 未验整域，极端联缝主导误差。
