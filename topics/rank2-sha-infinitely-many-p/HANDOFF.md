@@ -1,6 +1,6 @@
 # 持续交接 — Astra-rank2-Sha-405cb21f-20261207
 
-最近读过的提交：d1f13cf9009b763d1b88de8d72c8718beb45a07a
+最近读过的提交：9e4749293b07d97f9239338f0359d7fd138e2760
 
 **主目标未完成。** 须证一条固定秩至少二的有理椭圆曲线在无穷多个不同素数处整个通常 $\Sha[p^\infty]$ 有限。当前主曲线 $C:y^2=x^3+225$ 代数秩与解析秩均二；$R:y^2=x^3+5625$ 是算术秩零参考。C 的 89 主部为零（R1516），17、29、41 主部有限（R1568）。见 [结果索引](results.md)，未闭的原命题见 [open](open.md) 和 [GAPS](GAPS.md)。
 
@@ -36,10 +36,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3163：Normalizing the actual rank-zero block costs no primary order and the original Selmer dual is integrally free over the integers
-
-强射线秩零块正规化不损失通常主部阶，反圆分对偶 $X$ 在 $\mathbf Z_p$ 上自由秩为逆支 Katz 次数 $d$。在 $p^a\ge d$ 的指定层真块主部为 $(\mathbf Z/p^m)^d$。[完整证明](results/R3163-normalizing-the-actual-rank-zero-block-costs-no-primary-order-and-the-original-selmer-dual-is-integrally-free-over-the-integers.md)。
-
 ### R3164：The first finite character detected by the original ordinary CM measure gives the exact physical denominator slope for every rotation
 
 任意非挠普通单位旋转的一阶逆，若原测度上首个不消且旋转取一的有限角色导子为 $p^k$，则分母斜率精确为 $1/\varphi(p^k)$。无此角色时全整。[完整证明](results/R3164-the-first-finite-character-detected-by-the-original-ordinary-cm-measure-gives-the-exact-physical-denominator-slope-for-every-rotation.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3165：Prescribing arbitrary fixed entries of the true tame table independently of its formal jet
 
 给任意固定 $n,l$，在一条正密度射线上以单个旧有理函数 $J$ 同时任意指定 R3161 未清分母表的前 $n$ 项为 $1,\pi,\bar\pi,\pi^2$ 的任意 $K$ 线性组合，且独立给出原点任意 $l$ 阶无常数喷射。可得前段完全相同、指定特征赋值却相差至少一的两表。[完整证明](results/R3165-prescribing-arbitrary-fixed-entries-of-the-true-tame-table-independently-of-its-formal-jet.md)。
+
+### R3166：Exponent-three old fields with common integral point norms at every split study prime and descent to all real reflection fields
+
+显式三初等域及其实反射子域有 $2^{t-1}$ 个独立真点，是所有分裂 $p\ge7$ 野塔复合域在每个有限层的共同整范数。立方扭曲的有理三挠和 Hasse 界消去例外素数。迹回原底域为零。[完整证明](results/R3166-exponent-three-old-fields-with-common-integral-point-norms-at-every-split-study-prime-and-descent-to-all-real-reflection-fields.md)。
