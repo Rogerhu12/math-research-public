@@ -254,3 +254,5 @@
 - 2026-12-13 15:13:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [变号双向延拓](results/R940-a-positive-collar-detects-the-whole-unbordered-geometric-kernel-through-any-number-of-simple-turns.md) 光滑场以能量和奇权估计跨过任多简单变号圈。末正带任开段可张成全部余核，另一段可分开全核。续仅光程检验。
 
 - 2026-12-13 15:14:21 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[外加密静母](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 143232点.155108D时峰.75504 ppm，焦半径.100359D，未证域内且角移恒像。续非平腰和再扩幅。 非平鞍腰星形余量版碰子午速度下限，改弧长。
+
+- 2026-12-13 15:14:49 UTC, global route. A principal Beltrami comparison controls true interior annulus densities pointwise under arbitrary rim-preserving registration. The physically enlarged pair of bulges gives an explicit six-ppm obstruction at the same exact outer clocks, and a two-ppm obstruction to every registration of the full closed sphere. [Interior comparison](results/R940-nearly-isometric-physical-annuli-with-identical-entire-clocks-must-also-match-their-interior-conformal-densities.md), [physical test](results/R940-growing-two-small-bulges-detects-more-than-six-ppm-with-the-outer-clocks-exactly-fixed.md).

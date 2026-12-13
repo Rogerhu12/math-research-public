@@ -353,3 +353,5 @@
 - 已证明 [同一常负K双整圈](results/R940-one-hyperbolic-metric-through-both-complete-crossing-geodesics-and-all-four-moving-walls.md) 连通域穿整赤道、两终帽、两内±1与中横闭环，面积>32.8。二正交交点、主率窗、独立双臂、全价、真宏管三积同在。每个直角双边域总K=π，续四盘。
 
 - R940 已证明 [变号双向延拓](results/R940-a-positive-collar-detects-the-whole-unbordered-geometric-kernel-through-any-number-of-simple-turns.md) 光滑场以能量和奇权估计跨过任多简单变号圈。末正带任开段可张成全部余核，另一段可分开全核。续仅光程检验。
+
+- [任意内登记的共形因子逐点必要门](results/R940-nearly-isometric-physical-annuli-with-identical-entire-clocks-must-also-match-their-interior-conformal-densities.md)及[两枚真实高 .0011 鼓包](results/R940-growing-two-small-bulges-detects-more-than-six-ppm-with-the-outer-clocks-exactly-fixed.md)。两外环全部真钟和模数相等时，任共同e登记于每一内盘都要过真实面积上下窗；平面主解的Harnack界给每个固定内紧区的密度差O(e log(1/e))。实际放大两鼓后全外钟仍恒、整管与双宏仍在；内盘真面积已排任两外圈保标登记≤6ppm；另以内禀极对定位加正K小球面积排所有全闭球登记≤2ppm。
