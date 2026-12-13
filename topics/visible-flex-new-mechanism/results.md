@@ -416,3 +416,5 @@
 - [任意凸形水平纬的鞍环不能翻高后以两个竖移刚盘重封同一闭球](results/R940-a-height-reversing-saddle-neck-with-convex-horizontal-sections-cannot-slide-two-rigid-caps-through-each-other.md)。各方向支撑随高度凸，在相反法上同时取极小的截纬迫一族竖切面贯穿全环；真实主截圈反高前后总转角差4π，而两刚盘钉住嵌套深度和曲线符号。四个真支撑尖点可在整圈、两完整水平口、R=1.03、初径<9.209863和内球凸壳径<10.016271的同一负曲环实现，其两刚盘闭补仍被切片排除。
 
 - R940 已证明 [双极率同降](results/R940-decreasing-both-polar-curvatures-with-vanishing-effect-on-the-exterior.md) 真静球极内改变中心K，腰标和极距不动，极外代价趋零；两主率导数皆严格负。续焦点与整径。
+
+- R940 已证明 [材管同增](results/R940-simultaneous-ascent-of-marked-ratio-and-normalized-reach-at-a-planar-static-sphere.md) 平腰球最远点、正帽活动点有限且最远点非瓶颈足时，腰差、归一腰差和归一管半径均线性增大，不须管余量；负带活动集任意。续放宽活动集。

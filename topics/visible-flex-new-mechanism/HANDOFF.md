@@ -2,13 +2,13 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：61078313a730dbd5ef49fb8d880c9e583e09c27c。
+最近已读公开根与本题 README 的提交：fe5d2123434f2234fcbfef40202542c30212fef0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
 ## A root　同一真实闭球
 
-[双极率同降](results/R940-decreasing-both-polar-curvatures-with-vanishing-effect-on-the-exterior.md) 真静球极内改变中心K，腰标和极距不动，极外代价趋零；两主率导数皆严格负。续焦点与整径。
+[材管同增](results/R940-simultaneous-ascent-of-marked-ratio-and-normalized-reach-at-a-planar-static-sphere.md) 平腰球最远点、正帽活动点有限且最远点非瓶颈足时，腰差、归一腰差和归一管半径均线性增大，不须管余量；负带活动集任意。续放宽活动集。
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 

@@ -324,3 +324,5 @@
 - 2026-12-13 UTC · Global route. Proved a section-turning obstruction for every convex-level saddle return with two axially sliding caps, and priced a true horizontal-lipped four-cusp annulus through the enclosure-diameter test. [Proof](results/R940-a-height-reversing-saddle-neck-with-convex-horizontal-sections-cannot-slide-two-rigid-caps-through-each-other.md).
 
 - 2026-12-13 16:12:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双极率同降](results/R940-decreasing-both-polar-curvatures-with-vanishing-effect-on-the-exterior.md) 真静球极内改变中心K，腰标和极距不动，极外代价趋零；两主率导数皆严格负。续焦点与整径。
+
+- 2026-12-13 16:14:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 [材管同增](results/R940-simultaneous-ascent-of-marked-ratio-and-normalized-reach-at-a-planar-static-sphere.md) 平腰球最远点、正帽活动点有限且最远点非瓶颈足时，腰差、归一腰差和归一管半径均线性增大，不须管余量；负带活动集任意。续放宽活动集。
