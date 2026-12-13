@@ -1,0 +1,522 @@
+name: Two more physical collars and a joint fit against one movable initial metric
+on:
+  push:
+    branches: [larger-6b811939-physical-1049]
+    paths: [.github/workflows/larger-6b811939-solve-both-hot-collars-and-the-common-initial-direction-family.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  polar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 38
+    env:
+      CHART: 0
+      OPENBLAS_CORETYPE: Haswell
+      OPENBLAS_NUM_THREADS: 2
+      OMP_NUM_THREADS: 2
+    steps:
+      - name: Pull main and read the governing README differences
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth=1 --filter=blob:none --sparse --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$RUNNER_TEMP/readout-repo"
+          cd "$RUNNER_TEMP/readout-repo"
+          until git pull --rebase origin main; do sleep 10; done
+          baseline=0bd40d8db01e8bcc2cd0ecfaa69795d6d343ffc6
+          git fetch --quiet --depth=1 --filter=blob:none origin "$baseline"
+          rules=(README.md topics/visible-flex-larger-amplitude/README.md topics/visible-flexible-closed-surface/README.md)
+          git diff --exit-code "$baseline" origin/main -- "${rules[@]}"
+          echo "READ_HEAD $(git rev-parse origin/main)"
+          echo "READ_UTC $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: new-fit-input
+          run-id: 48899753979
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: actual-secant-movie-3
+          run-id: 48946298906
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/data/seed
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: canonical-393-physical-position-movie
+          run-id: 48971977412
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/upper
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-393-closed-basis
+          run-id: 48976802459
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/compiled
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spatial-fourth-195-*
+          run-id: 48881638158
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/curv
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: whole-native-197-gram-*
+          run-id: 49073264300
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: closed393-*-*-*
+          run-id: 48985260262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-prolonged-393-*
+          run-id: 49040615146
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: geometric-middle-197-*
+          run-id: 49062628275
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/archive
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: precision-393-exterior-*
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: all-393-signed-and-variance-reduction
+          run-id: 49118422933
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/prior
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sharper-exterior-393-*
+          run-id: 49133562262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/second
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: balanced-393-full-exterior
+          run-id: 49133562262
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/second
+      - uses: actions/download-artifact@v4
+        with:
+          name: closed-393-outside-9-32
+          run-id: 49139314805
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/outside
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: outside-signs-393-*
+          run-id: 49139314805
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/marks
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: trimmed-signs-393-*
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/trimmed
+      - uses: actions/download-artifact@v4
+        with:
+          name: sharper-stitched-393
+          run-id: 49142145579
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/stitched
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: physical393-geometry-*
+          run-id: 48985324151
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/oldgeo
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: entire-polar-393-transfer
+          run-id: 49068234558
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/collar
+      - uses: actions/download-artifact@v4
+        with:
+          name: product-19-393
+          run-id: 49141460955
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/parent
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wide-graph-repriced-393
+          run-id: 49107033615
+          merge-multiple: true
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/tube
+      - uses: actions/download-artifact@v4
+        with:
+          name: twenty-three-actual-intervals
+          run-id: 49139314878
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/pilot
+      - uses: actions/download-artifact@v4
+        with:
+          name: enclosed-393-eighths
+          run-id: 49159240939
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/eighths
+      - uses: actions/download-artifact@v4
+        with:
+          name: closed-393-159-more
+          run-id: 49169553207
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/latest
+      - name: Restore the immutable whole-sphere evaluator for physical time stepping
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          cd "$RUNNER_TEMP/data"
+          rev=91818e69d566ef0311d66fa72cbace7b492cd2b4
+          path=.github/workflows/larger-6b811939-osc-'frozen-metric.yml'
+          git -C "$RUNNER_TEMP/readout-repo" fetch --quiet --depth=1 --filter=blob:none origin "$rev"
+          git -C "$RUNNER_TEMP/readout-repo" show "$rev:$path" > native.yml
+          python - <<'RESTORE'
+          import textwrap
+          from pathlib import Path
+          s=Path('native.yml').read_text().split("cat > minimax.py <<'SPHERE'\n",1)[1].split('\n          SPHERE\n',1)[0]
+          Path('minimax.py').write_text(textwrap.dedent(s)+'\n')
+          RESTORE
+          python -m pip install --quiet numpy==2.2.6 scipy==1.15.3 python-flint==0.8.0
+          python - <<'MATERIAL'
+          from pathlib import Path
+          import hashlib
+          a=Path('../parent/terminal.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(a.encode()).hexdigest()=='f33872fbe11925af22f38e853372f2e73f06cff376be9a12f506a3fa3cb1c790'
+          a=a[:a.index('def main():')]
+          p=a.index('def cert(v,k,h,n):')
+          a=a[:p]+'def cert(v,k):\n    table=vector_bounds(v)*(1.+1.e-10)+1.e-7\n'+a[a.index('    results=[]',p):]
+          a=a.replace('count=121','count=7')
+          assert 'count=7' in a
+          compile(a,'material.py','exec')
+          Path('material.py').write_text(a)
+          MATERIAL
+          cp ../compiled/native393.py native393.py
+          cp ../eighths/collect.py collect.py
+          cat > fit.py <<'FIT'
+          from material import *
+          import sys
+          center=int(sys.argv[1]);adjust=float(sys.argv[2])
+          D=7
+          xk,qk=partition(2)
+          cut=float(xk[D+2])
+          def make(phase):
+              m=Mesh.__new__(Mesh)
+              x,q=grid(2,3,phase,False)
+              m.x=np.unique(np.r_[x[x<=cut],.02294873548735502,.022969536292948563,.02296028220170392,x[-1]])
+              m.q=np.unique(np.r_[q,np.pi*np.r_[5:14,39:47]/768])
+              m.a,m.b=[v.ravel() for v in np.meshgrid(m.x,m.q,indexing='ij')]
+              m.initial=assets()[-1]
+              m.I=model(m.initial,m.x,m.q)
+              return m
+          class Local:
+              def __init__(self,m,k):
+                  P=Graph(m,k);cols=[]
+                  for i in range(3):
+                      n,_=expand(list(map(ex,qk)),i==1,i==0)
+                      cols.extend(range(P.offset[i],P.offset[i]+D*n))
+                  self.mask=m.a<cut*.93
+                  self.k=k;self.P=P;self.cols=np.array(cols)
+                  self.H=P.H[self.cols,:][:,self.cols]
+              def full(self,v):
+                  x=np.zeros(self.P.H.shape[0]);x[self.cols]=v
+                  return x
+              def price(self,v):return self.P.price(self.full(v))[self.mask]+adjust*np.array([1.,0.,1.])
+              def square(self,v):return self.P.square(self.full(v))[self.mask]
+              def jacobian(self,v):return [q[self.mask,:][:,self.cols] for q in self.P.jacobian(self.full(v))]
+          def fit():
+              read_caps(next(Path('../tube').rglob('additional-caps.json')),'c9bac847d731db94c85fea1eaa1ecaee477a5b19a72e6df8b7e4a50ed3c24209',False)
+              time=assets()[1]['time']
+              layers=set(t for j in range(center-2,center+3) for t in coverage(time,j))
+              print('CONTACT_LAYER',cut,sorted(layers),time[center-3],time[center+3],flush=True)
+              m=make(.43);n=make(.87);G=Local(m,center)
+              fractions=[0.,.5,.875,1.,.875,.5,0.]
+              checks=[Graph(n,k) for k in range(center-2,center+3)]
+              def monitor(z):
+                  return [float(peak(Q.price(f*z)[n.a<=cut]+adjust*np.array([1.,0.,1.])).max()) for f,Q in zip(fractions[1:-1],checks)]
+              y=np.zeros(G.H.shape[0])
+              print('BEFORE_CONTACT',monitor(G.full(y)),flush=True)
+              options=[]
+              for j,penalty in [(1,250.),(1,2500.)]:
+                  G.H=G.P.H[G.cols,:][:,G.cols]*penalty
+                  trial,report=step(G,y,j,steps=65)
+                  t=G.full(trial)
+                  scale,doc=cert(t,center)
+                  assert layers=={v['layer'] for v in doc}
+                  for h in (1.,.875,.75,.5,.375,.25,.125):
+                      z=t*scale*h
+                      costs=monitor(z)
+                      score=max(costs)+.35*max(costs[1:-1])
+                      options.append((score,j,h,z,costs))
+                  print('CONTACT_TRIAL',j,scale,doc[0]['test'],options[-7][-1],flush=True)
+              for score,j,h,z,costs in sorted(options,key=lambda o:o[:3]):
+                  s,proof=cert(z,center)
+                  if s==1.:break
+              assert s==1.
+              print('FINAL_CONTACT',j,h,costs,proof[0]['test'],flush=True)
+              assert (z!=0).any()
+              np.savez_compressed('radial-contact.npz',v=z,x=xk,q=qk,weights=np.array(fractions),cut=cut)
+              Path('radial-geometry.json').write_text(json.dumps(dict(cut=cut,cert=proof,contacts=costs,source=digest('radial-contact.npz')),separators=(',',':'),allow_nan=False)+'\n')
+              print('GEOMETRY_DONE',digest('radial-contact.npz'),digest('radial-geometry.json'),flush=True)
+          if __name__=="__main__":fit()
+          FIT
+          cat > make_close.py <<'CHECK'
+          from pathlib import Path
+          import hashlib
+          s=Path('../pilot/fifteen.py').read_text().rstrip()+'\n'
+          assert hashlib.sha256(s.encode()).hexdigest()=='eca8c6f0062c829a0cb37872ce1937fca23479c7a4bb2b7353e1927f574e0b10'
+          s=s[:s.index('def support():')]+r'''def support():
+              dat=np.load('radial-contact.npz')
+              v=dat['v'];x=dat['x'];co=[v]*24;scales=list(map(ex,dat['weights']))+[arb(0)]*17
+              assert len(scales)==24 and scales[0]==0 and scales[6]==0 and ex(dat['cut'].item())==ex(x[9])
+              assert all(0<=q<=1 for q in scales)
+          '''+s[s.index('    M=Inverse(x)',s.index('def support():')):]
+          s=s.replace('            fields.append(np.array([[nearest(s*t*ex(a[j,k])','            assert not a[7:].any()\n            fields.append(np.array([[nearest(s*t*ex(a[j,k])')
+          s=s.replace('            polar.extend(nearest(ex(j)','            assert not v[off:off+ct].any()\n            polar.extend(nearest(ex(j)')
+          s=s.replace('TAU=1.17','TAU=.881').replace('TARGET=1.1705','TARGET=.886')
+          s=s.replace('NT=7','NT=16').replace('modal(U,(6,dr,DQ))','modal(U,(12,dr,DQ))')
+          s=s.replace('assert np.max(slabs[9:32])==0','assert not disk').replace('assert (slabs[9:32]==0).all()','assert not disk')
+          s=s.replace('range(9,32)','range(187,193)').replace('it-9','it-187').replace('it-8','it-186').replace('[9:33]','[187:211]')
+          s=s.replace('def P(j):return ar_nodes(None,j,disk,0)','def P(j,sl=0):return ar_nodes(None,j,disk,sl)')
+          s=s.replace('        for it in range(187,193):\n            base=splitdot(A,T[it].T)',r'''        for it in range(187,193):
+                      sl=int(slabs[it])
+                      A=body_matrices(P(jm,sl),Cnative,tab,disk,l==0)
+                      AE=error_body(P(jm,sl),Cnative,tab,disk,l==0)
+                      base=splitdot(A,T[it].T)''')
+          s=s[:s.index('    probes=[')]+r'''    assert len(parts)==800
+              todo=[j for j,(l,r,*_) in enumerate(parts) if l<hat[0].x[9]]
+              assert todo==list(range(len(todo))) and parts[todo[-1]][1]==hat[0].x[9]
+              record=[]
+              for j in todo:
+                  r=radial(*parts[j]);assert len(r[3])==6
+                  record.append(r)
+                  print('SPATIAL_COVER',j,r[:2],max((max(v[0]),k) for k,v in enumerate(r[3],187)),flush=True)
+              prices=[np.max([r[3][k][0] for r in record],axis=0).tolist() for k in range(6)]
+              f=Path('closed-contact.json')
+              f.write_text(json.dumps(dict(table=prices,rows=record,source=sha('radial-contact.npz')),separators=(',',':'),allow_nan=False)+'\n')
+              print('CONTACT_CLOSED',prices,sha(f),flush=True)
+          if __name__=='__main__':run()
+          '''
+          import sys
+          center=int(sys.argv[1])
+          s=s.replace('range(187,193)','range(%d,%d)'%(center-3,center+3)).replace('it-187','it-%d'%(center-3)).replace('it-186','it-%d'%(center-4)).replace('[187:211]','[%d:%d]'%(center-3,center+21)).replace('r[3],187','r[3],%d'%(center-3))
+          assert 'P(jm,sl)' in s and 'assert not a[7:]' in s and 'assert not v[off:off+ct]' in s and 'modal(U,(12,dr,DQ))' in s
+          compile(s,'close.py','exec')
+          Path('close.py').write_text(s)
+          CHECK
+          for k in 175 225; do
+            bias=.062
+            if [ "$k" = 225 ]; then bias=.16; fi
+            python -u fit.py "$k" "$bias"
+            python -u make_close.py "$k"
+            python -u close.py
+            mkdir "position-$k"
+            mv radial-contact.npz radial-geometry.json closed-contact.json close.py "position-$k/"
+          done
+          python -u - <<'REDUCE'
+          from pathlib import Path
+          import hashlib
+          def sha(f):return hashlib.sha256(Path(f).read_bytes()).hexdigest()
+          p=Path('../eighths/refine.py');s=p.read_text().rstrip()+'\n'
+          assert hashlib.sha256(s.encode()).hexdigest()=='2bf9c6ad9af7f686630a59e577c42141101aeb96e2711dceae6a499495336bf5'
+          Path('prior.py').write_text(s[:s.index('rows,selected=choose()')])
+          from prior import F,solve,choose,doc,json
+          f=Path('../eighths/fine-clock.json')
+          assert sha(f)=='b228a21de20e066028e9e413d3f0b2c125e0ae58ab0c8a8cc9ce8aa87ef5d920'
+          z=json.loads(f.read_text());rows,selected=choose()
+          f=Path('../latest/merged-clock.json')
+          assert sha(f)=='e053da8b627bf65364c200ed1fa5250c3b7554a36439afc80ac7eafc067f86d1'
+          current=json.loads(f.read_text())
+          patches=[{(d,i,int(t)):ans for d,i,r,p in doc['pressure'] for t,ans in p.items()} for doc in (z,current)]
+          assert set(patches[0])==set(selected) and len(patches[1])==159
+          regions={};claims={};records={}
+          for center in (175,225):
+              name='position-%d/'%center
+              local=json.loads(Path(name+'closed-contact.json').read_text())
+              geom=json.loads(Path(name+'radial-geometry.json').read_text())
+              assert local['source']==geom['source']==sha(name+'radial-contact.npz')
+              assert local['rows'][0][0]==0. and local['rows'][-1][1]==geom['cut']
+              claims[center]=[local['source'],sha(name+'radial-geometry.json'),sha(name+'closed-contact.json')]
+              regions[center]=[]
+              for t in range(center-3,center+3):
+                  old=current['table'][t]
+                  bins=[[] for _ in range(8)]
+                  for (d,i),info in rows.items():
+                      a,b=info['signed'][t];r=info['r']
+                      assert not info.get('extra',0.)
+                      ref=[patch[d,i,t] for patch in patches if (d,i,t) in patch]
+                      for j in range(8):
+                          x=min([a]+[u[j][0] for u in ref]);y=min([b]+[u[j][1] for u in ref])
+                          bins[j].append([x,y,d,i,r[1]])
+                  assert old==[[max(q) for q in list(zip(*g))[:2]] for g in bins]
+                  out=[]
+                  for j,g in enumerate(bins):
+                      pair=[max(line[h] for line in g if line[2] or line[4]>geom['cut']) for h in (0,1)]
+                      out.append([max(a,b) for a,b in zip(pair,local['table'][t-center+3])])
+                  regions[center].append(out)
+                  print('AFTER_LOCAL',t,[max(q) for q in zip(*out)],flush=True)
+          results=[]
+          for word in ([],[175],[225],[175,225]):
+              table=current['table'].copy()
+              for center in word:table[center-3:center+3]=regions[center]
+              flat=[[F(x),F(y)] if t<9 or t>=32 else [F(0),F(0)] for t,g in enumerate(table) for x,y in g]
+              new=solve(flat)
+              limits=[]
+              for j in range(len(flat)+1):
+                  a,b=[max(g) for g in zip(*flat[max(0,j-1):j+1],strict=True)]
+                  m=max(a,b) if j in (0,392*8) or 9*8<=j<=32*8 else 10**9*(a+b)/(2*10**9+b-a)
+                  limits.append((float(m),j,float(a),float(b)))
+              print('JOINT_PAIR',word,new['upper'],sorted(limits,reverse=True)[:3],flush=True)
+              results.append((new['upper'],sum(new['pieces']),word,new,table))
+          _,_,choice,solution,table=min(results,key=lambda o:o[:3])
+          p=Path('both-changes.json')
+          p.write_text(json.dumps(dict(choice=choice,full=solution,table=table,claims=claims,regions=regions),separators=(',',':'),allow_nan=False)+'\n')
+          print('JOINT_CHOICE',choice,solution['upper'],solution['count'],solution['maxnum'],sha(p),flush=True)
+          REDUCE
+          cat > sweep.py <<'FAMILY'
+          from fit import *
+          import gc
+          from scipy.sparse import hstack,vstack,block_diag,csr_matrix
+          def axes(U):return U[..., [0,1,1,2]].reshape(U.shape[:-1]+(2,2))
+          def arr3(F):return F[..., [0,0,1],[0,1,1]]
+          def transpose(F):return F.swapaxes(-1,-2)
+          # Independent exploration of a wider joint family, without using the exploratory fit in the upper certificate.
+          events=[19,31,35,175,177,190,221,225,389]
+          class Word:
+              def __init__(self,m,k,n=None):
+                  P=Product(m,k,n)
+                  self.normal=P.normal
+                  cols=[]
+                  for i in range(3):
+                      side,_=expand(list(map(ex,qk)),i==1,i==0)
+                      cols.extend(range(P.offset[i],P.offset[i]+D*side))
+                  ix=np.r_[np.array(cols),np.arange(P.offset[-1],P.H.shape[0])]
+                  self.H=P.H[ix,:][:,ix]
+                  self.R=P.R;self.T=P.T
+                  self.mass=P.columns
+                  self.rows=[]
+                  for i in range(3):
+                      lead=sum(v<P.offset[i] for v in cols)
+                      span=sum(P.offset[i]<=v<P.offset[i+1] for v in cols)
+                      tail=len(cols)-lead-span
+                      def blank(n):return csr_matrix((len(self.R),n))
+                      self.rows.append([hstack((blank(lead),A[:,:span],blank(tail),B),format='csr')
+                               for A,B in zip(P.ops[i],P.tensor[i],strict=True)])
+                  assert self.rows[0][0].shape[1]==len(ix)
+              def grad(self,x):
+                  return np.stack([np.stack([A@x for A in pair],axis=-1) for pair in self.rows],axis=-1)
+              def price(self,x):
+                  U=self.grad(x)
+                  return self.R+arr3(self.T@transpose(U)+U@transpose(self.T)+U@transpose(U)/PPB)
+              def square(self,x):
+                  U=self.grad(x)
+                  return arr3(U@transpose(U))/PPB
+              def jacobian(self,x):
+                  Y=self.T+self.grad(x)/PPB
+                  def term(a,b):return sum(G[a].multiply(Y[:,b,i,None]) for i,G in enumerate(self.rows))
+                  return [(term(a,b)+term(b,a)).tocsr() for a,b in ((0,0),(0,1),(1,1))]
+          class Together:
+              def __init__(self,m,B,free):
+                  self.model=B;self.free=free
+                  self.k=-1-int(free)
+                  self.H=block_diag([x.H for x in B[1-int(free):]],format='csr')
+                  self.live=m.a<.94*cut
+                  self.n=B[0].H.shape[0]
+              def blocks(self,x):
+                  z=x.reshape(-1,self.n)
+                  return z if self.free else np.vstack((np.zeros((1,self.n)),z))
+              def relative(self,x,name):
+                  frames=[getattr(B,name)(v)[self.live] for B,v in zip(self.model,self.blocks(x),strict=True)]
+                  return np.concatenate([u-frames[0] for u in frames[1:]])
+              def price(self,x):return self.relative(x,'price')
+              def square(self,x):return self.relative(x,'square')
+              def jacobian(self,x):
+                  blocks=[ [q[self.live,:] for q in B.jacobian(v)] for B,v in zip(self.model,self.blocks(x),strict=True)]
+                  def part(i):
+                      t=block_diag([B[i] for B in blocks[1:]],format='csr')
+                      if self.free:t=hstack((vstack([-blocks[0][i]]*len(events)),t),format='csr')
+                      return t
+                  return [part(i) for i in range(3)]
+          def mesh(phase,n):
+              m=Mesh.__new__(Mesh)
+              x,q=grid(2,n,phase,False)
+              m.x=np.unique(np.r_[x[x<=cut],.02294873548735502,.022969536292948563,.02296028220170392,x[-1]])
+              m.q=np.unique(np.r_[q,np.pi*np.r_[5:14,39:47]/768])
+              m.a,m.b=[v.ravel() for v in np.meshgrid(m.x,m.q,indexing='ij')]
+              m.initial=assets()[-1]
+              m.I=model(m.initial,m.x,m.q)
+              return m
+          def run_joint():
+              m=mesh(.43,1);n=mesh(.83,3)
+              B=[Word(m,k) for k in [0]+events]
+              info={}
+              for free in (False,True):
+                  G=Together(m,B,free)
+                  y=np.zeros(G.H.shape[0])
+                  print('WIDER_SYSTEM',free,G.H.shape,len(m.a),len(n.a),flush=True)
+                  for stage in range(2):
+                      z,rep=step(G,y,stage,steps=65)
+                      y+=z
+                      if abs(z).max()<1.e-6:break
+                  train=float(peak(G.price(y)).max())
+                  coeff=G.blocks(y)
+                  tested=[]
+                  for i,(b,k,v) in enumerate(zip(B,[0]+events,coeff,strict=True)):
+                      V=Word(n,k,b.normal)
+                      p=V.price(v);del V
+                      if i==0:
+                          ini=p
+                          w=np.linalg.inv(np.linalg.cholesky(np.eye(2)+axes(ini)/PPB))
+                          continue
+                      true=peak(arr3(w@axes(p-ini)@transpose(w)))
+                      old=peak(Word(n,k,b.normal).R)
+                      tested.append([k,float(old[n.a<=cut].max()),float(true[n.a<=cut].max()),float(true[n.a<.94*cut].max()),float(true[n.a<.045].max())])
+                  print('WIDER_NONLINEAR_CHECK',free,train,float(abs(coeff).max()),tested,flush=True)
+                  np.savez_compressed('wider-%d.npz'%int(free),corrections=coeff,normals=np.stack([z.normal for z in B]),events=np.array([0]+events),x=xk,q=qk)
+                  info[str(free)]=dict(train=train,check=tested)
+                  Path('wider.json').write_text(json.dumps(info,allow_nan=False)+'\n')
+                  del G;gc.collect()
+          run_joint()
+          FAMILY
+          python -u sweep.py 0 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: two-cartesian-collars-393
+          path: |
+            ${{ runner.temp }}/data/position-*
+            ${{ runner.temp }}/data/fit.py
+            ${{ runner.temp }}/data/make_close.py
+            ${{ runner.temp }}/data/sweep.py
+            ${{ runner.temp }}/data/both-changes.json
+            ${{ runner.temp }}/data/wider*
