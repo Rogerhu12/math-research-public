@@ -4,7 +4,7 @@
 
 [Current inputs and paid budgets](notes/active-session-mathematics.md) · [Open problems](open.md)
 
-Latest README comparison: 58747735a068f879fa26eca157ba716192e90a2d
+Latest README comparison: 2ac6ed2e2f8afb55913bee5ed82fadb69d3c2b8b
 
 [旧交接](https://github.com/Rogerhu12/math-research-public/blob/57543c4586e59faec6a2c41ddd4c1432cedc246e/topics/visible-flex-larger-amplitude/HANDOFF.md) · [全部缺口](GAPS-Astra-larger-6b811939-20261207.md) · [结论](results.md)
 
@@ -53,3 +53,5 @@ Latest README comparison: 58747735a068f879fa26eca157ba716192e90a2d
 [R3050](results/R3050-the-entire-38-interval-physical-refinement.md) B 的完整 38 段（全段原有内部修正）使全时真峰由 >566.448 降至 (321.785,520) ppb。只把其中两段换成 R2866 有理位置，全时真峰再降至 <31 ppb。
 
 [R3054](results/R3054-two-five-step-chains-on-the-same-thirteen-marked-sphere.md) R2698 同一十三钟初面改变量 <3.532×10⁻⁹，投影费 <21.41 ppb。两次联合加密在内的五次全时真峰下降至 <62.42 ppb，时间加密另一路五降至 <37.62 ppb。
+
+[R3058](results/R3058-six-samples-and-signed-cost.md) 以六点距离代替积分，R2698 的投影代价逐方向等于有号法高乘二倍法曲率，余项小于 .0001 ppb。
