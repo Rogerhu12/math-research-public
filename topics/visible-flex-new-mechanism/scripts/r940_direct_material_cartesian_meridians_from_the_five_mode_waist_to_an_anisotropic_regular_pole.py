@@ -799,7 +799,7 @@ def locations(D,F,k,cfg):
 
 def measure(M,Y,first):
     d=M.price(1,Y)
-    v=[d[k][0] for k in ("peak","focus","height","cylinder","rms")]
+    v=[d[k][0] for k in ("peak","focus","height","cylinder")]+[d["rms"]]
     return v+[d['radius'][0] if first else 0.,.6*d['radius'][0]-d['gap'] if first else -100.]
 
 def solve(M,Y,first,cfg,stage,index):
