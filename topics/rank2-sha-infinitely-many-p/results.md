@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3012（Two arbitrary conductor residues cannot cover the real Heegner quotient and the original Selmer dimension increases its residual spread）**。任意事后选取的两个射影残数无法覆盖实 Heegner 商。原 Selmer 维数给避免比例另一个正项。[完整证明](results/R3012-two-arbitrary-conductor-residues-cannot-cover-the-real-heegner-quotient-and-the-original-selmer-dimension-increases-its-residual-spread.md)。
+
 - **R3011（The mixed old CM correlation on each fixed algebraic slope is a fixed weight-two cuspidal Hecke trace）**。每个固定代数斜率上的真实权一混合相关，均是固定有限组权二尖点形式在变导子处的 Hecke 迹。[完整证明](results/R3011-the-mixed-old-cm-correlation-on-each-fixed-algebraic-slope-is-a-fixed-weight-two-cuspidal-hecke-trace.md)。
 
 - **R3010（Free integral orbits of direct Heegner points and exact descent of usual Sha at half the faithful coefficient primes through every wild layer）**。固定原曲线的直接 Heegner 轨道在每个充分大分裂处、每方向至少半数减 $o(1)$ 的忠实系数位，同时生成全部野层的整点格。相应主部全塔无主化，未指定原标记位。[完整证明](results/R3010-free-integral-orbits-of-direct-heegner-points-and-exact-descent-of-usual-sha-at-half-the-faithful-coefficient-primes-through-every-wild-layer.md)。
