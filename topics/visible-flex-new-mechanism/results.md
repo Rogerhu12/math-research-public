@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [穿 U 脊的任意空间路径](results/R940-the-wide-U-must-release-its-core-or-enter-the-central-gap-even-with-two-marks.md)。前件全弦虽过，真内距仍迫误>.027。只保末两点且避 .90 中孔及半宽 2.4 真芯的单位邻域也迫>.004。
 - [较短双腿的全路径弦检验](results/R940-every-path-between-two-marked-points-of-a-wide-U-passes-the-chord-test-in-every-other-pose.md)。D初<9.980，管>1，材>3.059，像>1.413。变号整环宽 .60，任意两材两相所有源路均长于或等于目标弦，出领多 .03。
 - [变号整环贯通移动 U 板的两条拐线](results/R940-a-full-isometric-annulus-through-both-inflections-of-a-travelling-U.md)。整宽 3.2 真同 g，无开平片，内鞍外正。D初<9.978，管>1，材>3.046，像>1.825。原壁全留有短路，宽 .90 的直腿跨墙弦检验有 .346 余。
 - [变宽 U 板同时保面积形式、逐点 K 和全部非零 K 区度量](results/R940-a-travelling-U-with-a-wider-turn-preserves-area-curvature-and-the-metric-near-every-nonflat-point.md)。D初<9.947，管>1，材>3.105，像>2.164。整圈宽 1 壁亦同 g，余平区仍有短路。
