@@ -6,7 +6,7 @@
 
 ## 目前最接近的闭球
 
-[深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。
+[深槽平盘的真实补核与第二张精确大盘](results/R940-a-deep-material-core-a-second-exact-disk-and-an-area-test-for-the-hairpin-return.md)。缺盘必有同一材点距整 rim>4.2229，球的补面积>69.3499。相同有管闭母可保两张面积合计>128.72 的精确平盘，只余单环；未改变设计的原管首末总面积已排任材配准的 5.72 ppm。 [两真测地排任搬宽背的4 ppm](results/R940-two-short-material-geodesics-rule-out-a-freely-placed-wide-back-to-the-deep-disk-even-at-four-ppm.md)。初两条3.22045短跨线与曲率≤1/3.031的完整宽背不相容，任末三维刚姿与凸开发片重配仍排。静背同角须长>6.2850。
 
 [Airy 球整腰与负带可同姿配准](results/R940-all-waist-labels-and-the-negative-belt-of-the-Airy-sphere-stay-below-the-required-quarter-turn-motion.md)。双镜凸平腰在整段弧长钟下离半径 r+π(C−r)/4 的圆至多 π(C−r)/4，轴转配准所有角移；原极径>4.05，r=.53 时整腰误差<.18230D₀，负带及两极的 .90 内径邻域亦低于 .30D₀。
 

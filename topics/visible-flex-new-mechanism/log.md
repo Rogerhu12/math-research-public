@@ -394,3 +394,5 @@
 - 2026-12-13 12:03:41 UTC Astra-new-mechanism-4fe8b2c7-20261202 [闭球非线性归四函数](results/R940-four-analytic-scalar-functions-on-the-critical-strip-suffice-for-the-whole-nonlinear-closed-sphere.md) 全姿真实C²闭球，极二型与材图光程锁定。除准备带四个固定张量系数外共g；四系数在临界闭复带上解析依赖静态载荷，零点导数四行已联逆。续变动逆与非零解。
 
 - 2026-12-13 12:04:27 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [四高墙整域双端法价](results/R940-full-two-end-tests-on-all-four-tall-negative-walls-of-the-same-sphere.md) 四墙至1.97全标与>22活动负区全材，同一光顺球全初路全投影双端法价零损，8弯跨球及5直接比较过。续四盘。
+
+- 2026-12-13 12:04 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [两真测地排任搬宽背的4 ppm](results/R940-two-short-material-geodesics-rule-out-a-freely-placed-wide-back-to-the-deep-disk-even-at-four-ppm.md)。初两条3.22045短跨线与曲率≤1/3.031的完整宽背不相容，任末三维刚姿与凸开发片重配仍排。静背同角须长>6.2850。 在真实曲面上以最短线中点和两向短弦计价。转对置的新背盘。
