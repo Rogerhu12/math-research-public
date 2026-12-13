@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：d4f9bc11334aad51d9abfab625fc7957aef4c833。
+最近已读公开根与本题 README 的提交：1eb9fdccd0c67588cd08d7c2fbc0ba1bce313660。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [整球多时任阶精确等距喷](results/R940-exact-common-metric-contact-to-arbitrary-orders-at-any-finite-set-of-times-on-thick-closed-spheres.md) 任给tᵢ,rᵢ,P，同一g闭球路径误≤Ceᴾ∏|t−tᵢ|ʳⁱ，指定时等距至rᵢ−1阶。整时速度法向非刚，任两时像不同、材>.90e|Δt|，管≥.34、D₀<2.80。续固定振幅与增幅。
 
-[56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 六层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+[全时整圈稠密控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md) 新闭球D₀<2.95、管>.300、材>.90403、像正。负带只改同一无时标量gᵥᵥ，入口全固定，出口响应在全角×全时C∞稠密，任时变刚动δ可真接至o(δ)。续定幅和两盘。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 ## B global　固定材料度量与闭补
 

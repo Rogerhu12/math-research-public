@@ -433,3 +433,5 @@
 - 已证明 [末测地四标](results/R940-a-terminal-geodesic-excludes-the-joint-central-comparison-at-160-ppm-using-four-marks.md) 172ff8cf整中央网络虽全过，保初g、末四喷和管.9989仍迫>160 ppm。改初盘或四喷。
 
 [第四球对两补环的面积成本](results/R940-the-two-annuli-of-the-three-pole-handle-have-distinct-mandatory-gauss-directions.md#area-forced-by-the-fourth-spherical-panel)在初姿给>58.3671。
+
+- R940 已证明 [全时整圈稠密控制](results/R940-dense-simultaneous-control-of-an-entire-exit-circle-for-all-times-on-a-large-moving-belt.md) 新闭球D₀<2.95、管>.300、材>.90403、像正。负带只改同一无时标量gᵥᵥ，入口全固定，出口响应在全角×全时C∞稠密，任时变刚动δ可真接至o(δ)。续定幅和两盘。
