@@ -200,3 +200,5 @@
 - 2026-12-13 14:38:43 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[放开极点速度](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十七姿第9号单位轴差速度全网应变率峰.021→.00167，极高速度约−.0946，中姿仍约.00071。续极高联动与实幅。 公共实位 workflow 切换到八个弦中点和整球双径函的计算。
 
 - 2026-12-13 14:42:38 UTC Astra-new-mechanism-4fe8b2c7-20261202 [额外环位移观测](results/R940-an-exterior-displacement-integral-replaces-a-missing-central-stress-on-the-large-sphere.md) 单带大球转移只须偶正规应力的二阶喷含值不全零。缺极心值时补局域正则应力，空间仍用四控，实相五行。续去二喷限制。
+
+- 2026-12-13 14:43:07 UTC Global route. Paired physical cylinders preserve both marked directional spectra, all three global moments, the actual annulus modulus and local ball distributions through a strict macroscopic sphere motion. [Proof](results/R940-both-marked-coordinate-line-elements-three-physical-moments-and-the-annular-modulus-are-constant-in-one-large-thick-sphere-motion.md).

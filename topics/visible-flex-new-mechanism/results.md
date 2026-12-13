@@ -447,3 +447,5 @@
 - [整闭厚球全时精确保全部材料子午线元和分半真弦](results/R940-one-closed-thick-sphere-preserves-every-meridian-line-element-during-both-large-motions.md)。两刚盖反向转，实体初径<9.85、全管>1、同期材差>3.11、去标>1.49；147456有向盒过整时两主率。此物各真缝和纵线已全部接回，周向还须另改：现材标共同误差≥5/6，即使任意重配自由环仍≥25/47。
 
 - R940 已证明 [额外环位移观测](results/R940-an-exterior-displacement-integral-replaces-a-missing-central-stress-on-the-large-sphere.md) 单带大球转移只须偶正规应力的二阶喷含值不全零。缺极心值时补局域正则应力，空间仍用四控，实相五行。续去二喷限制。
+
+- [同一大宏厚闭球精确保两坐标线元、A/M/V和整环模数](results/R940-both-marked-coordinate-line-elements-three-physical-moments-and-the-annular-modulus-are-constant-in-one-large-thick-sphere-motion.md)。两真柱配对交换高度，所有材点的两主率及高斯曲率测度不变。D₀<9.69、reach>1、末材差>3.11、末像不全等。仅两圆柱混合Gram随时变，谱有真上界.645；允许自由环任配后，对转两谐钟仍排共同误差≤.428。
