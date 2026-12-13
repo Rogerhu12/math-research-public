@@ -32,10 +32,6 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 
 ## 新增数学结论
 
-### R3134：Exact character valuations for prescribed finite primary growth on one abelian field with the original Mordell–Weil group
-
-每个 $p^j$ 忠实层特值赋值为 $(s+2\nu_j)/\varphi(p^j)$。在同一个全实阿贝尔 Northcott 域对无穷多个素数同时指定新增的有限直和因子，保持全部旧点和最大可除部分，所有非平凡有限角色中心值非零。[完整证明](results/R3134-exact-character-valuations-for-prescribed-finite-primary-growth-on-one-abelian-field-with-the-original-mordell-weil-group.md)。
-
 ### R3135：The exact size of the liftable inverse-weight subgroup of usual Sha in every anticyclotomic layer
 
 在反圆分 $p^n$ 层取逆权角色的可提升通常沙群子群，真阶为 $p^{2b_m-2m}|\operatorname{Sel}_{p^m}(A/\mathbf Q)|$，$m=n+1$。其中 $b_m$ 是原定位指标。[完整证明](results/R3135-the-exact-size-of-the-liftable-inverse-weight-subgroup-of-usual-sha-in-every-anticyclotomic-layer.md)。
@@ -47,3 +43,7 @@ R2593–2621 单惯真迹最低含量 $s_p/2-1$。R2571–79 须两迹等长。R
 ### R3137：Subpower height representatives for every reduction in a growing split multiquadratic group on the original curve
 
 固定 $L$ 及原点群，在 $\asymp\sqrt{\log q}$ 个全裂辅助二次域加点。除 $O_B(X/\log^B X)$ 个外素外，每个原模 $N$ 类中每种可实现的约化均有高度 $\le N^2\exp(C\sqrt{\log q})$ 的代表，保持全部奇阶原类。[完整证明](results/R3137-subpower-height-representatives-for-every-reduction-in-a-growing-split-multiquadratic-group-on-the-original-curve.md)。
+
+### R3138：A half-linear bound on the entire original residual Selmer dimension from the first tame character at small prime conductors
+
+非 CM 曲线在 $q-1=ph$ 的真忠实特值非零时，整体忠实特化长度和原残余维数均不超过 $(p-1)(1/2+\log_p(C_E h\log(2q)))$。连同文内指明的 PD(1) 预印本输入，可在正下对数密度处对有限条曲线同时取半线性界；该密度推论依赖该输入。[完整证明](results/R3138-a-half-linear-bound-on-the-entire-original-residual-selmer-dimension-from-the-first-tame-character-at-small-prime-conductors.md)。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3138（A half-linear bound on the entire original residual Selmer dimension from the first tame character at small prime conductors）**。非 CM 曲线在 $q-1=ph$ 的真忠实特值非零时，整体忠实特化长度和原残余维数均不超过 $(p-1)(1/2+\log_p(C_E h\log(2q)))$。连同文内指明的 PD(1) 预印本输入，可在正下对数密度处对有限条曲线同时取半线性界；该密度推论依赖该输入。[完整证明](results/R3138-a-half-linear-bound-on-the-entire-original-residual-selmer-dimension-from-the-first-tame-character-at-small-prime-conductors.md)。
+
 - **R3137（Subpower height representatives for every reduction in a growing split multiquadratic group on the original curve）**。固定 $L$ 及原点群，在 $\asymp\sqrt{\log q}$ 个全裂辅助二次域加点。除 $O_B(X/\log^B X)$ 个外素外，每个原模 $N$ 类中每种可实现的约化均有高度 $\le N^2\exp(C\sqrt{\log q})$ 的代表，保持全部奇阶原类。[完整证明](results/R3137-subpower-height-representatives-for-every-reduction-in-a-growing-split-multiquadratic-group-on-the-original-curve.md)。
 
 - **R3136（Positive weights of short tame order bound the full original Katz multiplicity on a density-one set and recover every inverse point digit）**。用短驯阶正权控制原 Katz 中心重数，强旧射线内相对密度一处上界 $(1/2+o(1))\varphi(p-1)$，可同时恢复真逆权点的任意固定精度。[完整证明](results/R3136-positive-weights-of-short-tame-order-bound-the-full-original-katz-multiplicity-on-a-density-one-set-and-recover-every-inverse-point-digit.md)。
