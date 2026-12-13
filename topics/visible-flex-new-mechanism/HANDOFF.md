@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：154bb1e96c4c292c6d5b825bb8d4448123fb3bfa。
+最近已读公开根与本题 README 的提交：c92dad5a367333252cddb6d4f3be1a26ac91a1e0。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -22,7 +22,7 @@
 
 [五环整时加权法转](results/R940-the-weighted-geodesic-normal-test-on-five-entire-annuli-of-the-gentle-return.md) 全部两标过任意次测地法变迭代，原混合比<.889，腰腰<.943。余截面与四盘。
 
-[56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 七层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
+[56短段密角](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 六层同中面，799552足、段37时，峰85.96184 ppm，焦仍两段交换对超，9→11第二段1/18为1.00219251。续加早段时刻。 [首隙四短三次](notes/R940-physical-middle-corrections-and-cubic-paths-on-the-refined-disks.md) 8个三分点焦≤.99530，4条曲线内部都越焦，最高1.39459。续11时共修。
 
 ## B global　固定材料度量与闭补
 
