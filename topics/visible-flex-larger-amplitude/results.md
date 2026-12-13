@@ -17,3 +17,5 @@
 - [R3423](results/R3423-bound-the-b-exterior-below-half-a-ppb.md) 原运动不动，补验第 8 段肩的 32 胞后，R3398 末三档在第 13 段外的真实峰在 (.3949,.495002) ppb。
 
 - [R3245](results/R3245-small-variances-at-six-physical-attachments.md) R2698 两个逆向姿态的四处接缝实测方差允许中心改为 1.5。新外运动若达 2.217 ppb 且过厚度，六接 <2.315 ppb。
+
+- [R3362](results/R3362-transfer-metric-increments-on-the-full-material-sphere.md) R2698 固定初面用 209 钟两场差全时移植，度量增量差 <.591 ppb，移到 Y_* 的新外运动 <2.217 ppb。尚须绝对厚度与全接缝。
