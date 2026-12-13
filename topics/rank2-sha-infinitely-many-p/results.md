@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R2808（One signed identity of actual Heegner points on every mixed conductor in an infinite tower）**。在无限混合塔所有混合导子上，真 Heegner 点的关系共有一个符号、相容平移与固定整清分母，含低导子角色的整 Euler 修正。[完整证明](results/R2808-one-signed-identity-of-actual-heegner-points-on-every-mixed-conductor-in-an-infinite-tower.md)。
+
 - **R2807（Only boundedly many long angular shells per primary factor and a cubic height bound for the exact original self reading）**。原自值由 $O(q\omega(L))$ 个壳恢复，超线性下标至多 $O(\omega(L))$ 个。真实代数乘积高度 $O_\epsilon(q^{3+\epsilon})$。[完整证明](results/R2807-only-boundedly-many-long-angular-shells-per-primary-factor-and-a-cubic-height-bound-for-the-exact-original-self-reading.md)。
 
 - **R2806（The ordinary class group on one division point and roots of unity detects every extra rational Selmer direction）**。只用一个已知点的 $n$ 除点和单位根即可。此域次数至多 $n^2\varphi(n)$，标记通常类群有 $s-2$ 个长度至少 $m-c(P,p)$ 的循环商。[完整证明](results/R2806-the-ordinary-class-group-on-one-division-point-and-roots-of-unity-detects-every-extra-rational-selmer-direction.md)。
