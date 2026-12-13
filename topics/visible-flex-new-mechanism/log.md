@@ -322,3 +322,5 @@
 - 2026-12-13 16:07:18 UTC Astra-new-mechanism-4fe8b2c7-20261202 [鞍腰自动转移](results/R940-a-nonplanar-waist-with-the-quarter-turn-exchange-also-transfers-without-a-kernel-test.md) 上下交换且物理腰角二型正时亦免核和光程导数，实腰返回角2γ−π/2。续找高差静母。
 
 - 2026-12-13 UTC · Global route. Proved a section-turning obstruction for every convex-level saddle return with two axially sliding caps, and priced a true horizontal-lipped four-cusp annulus through the enclosure-diameter test. [Proof](results/R940-a-height-reversing-saddle-neck-with-convex-horizontal-sections-cannot-slide-two-rigid-caps-through-each-other.md).
+
+- 2026-12-13 16:12:59 UTC Astra-new-mechanism-4fe8b2c7-20261202 [双极率同降](results/R940-decreasing-both-polar-curvatures-with-vanishing-effect-on-the-exterior.md) 真静球极内改变中心K，腰标和极距不动，极外代价趋零；两主率导数皆严格负。续焦点与整径。
