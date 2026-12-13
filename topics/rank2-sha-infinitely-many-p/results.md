@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3019（Genuine newforms on a fixed physical CM slope and unit readings at short conductors for many distinct order primes）**。固定斜率的混合相关有真新权二形式。在短导子族有 $\gg X^{3/5}/\log X$ 个不同大阶素数，使固定斜率读数为单位且标签生成阶素商。仍须在商上加满纤维。[完整证明](results/R3019-genuine-newforms-on-a-fixed-physical-cm-slope-and-unit-readings-at-short-conductors-for-many-distinct-order-primes.md)。
+
 - **R3018（Maximal order of every singly punctured original Stickelberger point and the full seventh moment on all wild layers）**。原 $E_{225}$ 未稳定化图点的第七整数矩及第一矩删去任一顶点后的和，在全部深度模 $p^b$ 有满阶。每个单点删除保留整个群环轨道。完整第一矩的第七分量精确相消。[完整证明](results/R3018-maximal-order-of-every-singly-punctured-original-stickelberger-point-and-the-full-seventh-moment-on-all-wild-layers.md)。
 
 - **R3017（Equality of the full local division towers and the exact delay for every pair of finite division depths）**。固定连通层，加入全部连通扭点再取任意深度除法，两行轨道的无限域完全相同。有限层包含的最小深度差和全部相对指数由逆权商的移位整矩阵给出，其全部正初等因子由最初两层决定。[完整证明](results/R3017-equality-of-the-full-local-division-towers-and-the-exact-delay-for-every-pair-of-finite-division-depths.md)。
