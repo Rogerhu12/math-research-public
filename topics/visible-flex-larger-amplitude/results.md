@@ -25,3 +25,5 @@
 - [R3221](results/R3221-joining-the-last-quartic-beyond-the-native-knot.md) R2698 达标弧由 $t_9-2^{-51}$ 接至 $t_*+2^{-51}$，腰标半距严格降 $>.03931$，保二十四姿及 R3358 整程界。
 
 - [R3225](results/R3225-a-cubic-between-direct-and-autonomous-positions.md) 同一 R2698 运动另从 $.669087146256279$ 至 $t_{11}$ 整弧达标，腰标半距下降。两端接入 R3358，R3221 长弧保留。
+
+- [R3228](results/R3228-simultaneous-tube-on-the-wider-motion.md) 原球 393 钟中九十个非零姿全程保厚，34 个全步、56 个缩步；双网控制量约 1.052866 ppb。
