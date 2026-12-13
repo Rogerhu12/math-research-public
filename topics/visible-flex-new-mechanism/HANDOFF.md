@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：fde242ea11af9ad1feff95960b03e63295329cff。
+最近已读公开根与本题 README 的提交：e622ac0d84a829b187e5c48fe73e162382b0f697。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -26,7 +26,7 @@
 
 [七网与首短三次体积](results/R940-the-first-short-cubic-has-a-positive-volume-slope-and-seven-synchronized-meshes.md) 以s=72(1−t)≤.032887，体积增量>.07877518s，材差>.3000000059D₀，嵌入时无标>.0011217sD₀。中面无标>.0149872958D₀。
 
-[17姿中面同动兼八面积](notes/R940-actual-two-sided-projections-on-physical-motions-with-fixed-metric-and-nonzero-width-collars.md#moving-the-middle-for-seventeen-shapes-under-eight-area-equalities) 真中面作靶，另网峰65.553 ppm，最大面积差.01579，初腰差.89620994。待全域及各跨隙。
+[17姿真实面积](results/R940-complete-area-integrals-for-the-seventeen-physical-maps-after-the-coupled-area-solve.md) 全积分相对中面差<.02022 ppm，最坏为4及反相，标量等面积校正代价<.020221 ppm。待同物谱和全时。
 
 ## B global　固定材料度量与闭补
 
