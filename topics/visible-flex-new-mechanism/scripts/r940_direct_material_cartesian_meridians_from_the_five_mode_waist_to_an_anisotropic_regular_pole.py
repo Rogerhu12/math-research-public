@@ -542,7 +542,7 @@ class Dual:
         foci=[];grad=[]
         w=.004
         for sign,J in [(1.,kh),(-1.,kl)]:
-            hit=sign*J>.981
+            hit=sign*J>.957
             if not hit.any():continue
             hh=hit.ravel()
             theta=.5*np.arctan2(np.sqrt(2.)*m[hit],(l-n)[hit])
@@ -651,121 +651,112 @@ def main():
         assert list(q["pair"])==[i,r]
         coeff=q['x']
         assert not coeff[0].any() and not coeff[4].any()
-        if j==0:
-            log("FIRST_GAP_SEPARATE",j=j)
-            continue
-        src=Path(f"short-{j}.npz")
-        assert hashlib.sha256(src.read_bytes()).hexdigest()==cfg["shortfiles"][j]
-        controls=np.load(src,allow_pickle=False)
-        assert list(controls["pair"])==[i,r]
-        ab=controls["x"][:,1:3]
-        def quarter(l):
-            t=nodes[l]
-            shift=np.zeros(check.n)
-            if l and l<n:
-                ix=3*j+l-1
-                file=Path(f"center-{ix}.npz")
-                assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg['centerfiles'][ix]
-                q0=np.load(file,allow_pickle=False)
-                assert list(q0["pair"])==[i,r] and int(q0["label"])==l
-                shift=q0['x']
-            return [pose(p,t)+Q[p](coeff[l])+D.apply(shift) for p,D in enumerate((train,check))]
-        file=Path(f"inner-{j}.npz")
-        assert hashlib.sha256(file.read_bytes()).hexdigest()==cfg["innerfiles"][j-1]
-        aux=np.load(file,allow_pickle=False)
-        assert list(aux["pair"])==[i,r]
-        inner=aux["x"].copy()
-        left=quarter(0)
-        for l in range(n):
-            right=quarter(l+1)
-            ou,ov=ab[l]
-            base=[(Q[p](ou),Q[p](ov)) for p in [0,1]]
-            def curve(p,t,U,V):
-                a,b=base[p]
-                return (1.-t)*left[p]+t*right[p]+4*t*(1.-t)*((a+U)+(2*t-1.)*(b+V))
-            def scan(u,v,count):
-                U=check.apply(u);V=check.apply(v)
-                record={}
-                for tick in range(count+1):
-                    t=tick/count
-                    q=check.price(1,curve(1,t,U,V))
-                    for key in ["peak","height","cylinder","focus"]:
-                        b=q[key]
-                        if key not in record or b[0]>record[key][0]:record[key]=[b[0],t,*b[1:]]
-                return record
-            def score_row(p):
-                return (max(0.,p["peak"][0]-.000078)+.0021*max(0.,p["focus"][0]-.99625)+
-                     .014*max(0.,p["focus"][0]-.9991)+.006*max(0.,p["height"][0]+.009,p["cylinder"][0]+.015))
-            def norm(E):
-                a,b,c=E
-                return .5*(abs(a+c)+np.sqrt((a-c)**2+2*b*b))
-            def lift_pair(M,t):
-                p=4*t*(1.-t)
-                return sp.hstack([p*(1.-t)*M,p*t*M],format='csr')
-            def step(u,v,regular,mu,guard,goal,epochs):
-                U=train.apply(u);V=train.apply(v)
-                curvature=[];metric=[[],[],[]];limits=[];force=[]
-                reg=[]
-                for tick in range(1,12):
-                    t=tick/12.
-                    Y=curve(0,t,U,V)
-                    H,B,e,W,h,w=train.normal(1,Y)
-                    if tick in (3,9):
-                        reg.append(regular*H+mu*train.reg+sp.eye(train.n,format="csr")*1.e-14)
-                    curvature.append(lift_pair(W,t));limits.append(w*guard-h)
-                    amp=norm(e).ravel()
-                    hot=np.flatnonzero(amp>goal*.765)
-                    cap=cfg["cap"]
-                    if len(hot)>cap:hot=np.argpartition(amp,-cap)[-cap:]
-                    force.append(e.reshape(3,-1)[:,hot])
-                    for a,row in enumerate(B):metric[a].append(lift_pair(row[hot],t))
-                    del W,B,H
-                M=sp.vstack(curvature,format="csr")
-                bound=np.concatenate(limits)
-                E=np.concatenate(force,axis=1)
-                G=[sp.vstack(rows,format="csr") for rows in metric]
-                del metric,curvature,limits,force
-                H=sp.block_diag(reg,format="csr")+M.T@M
-                for P in G:H+=P.T@P
-                solve=factor(H)
-                del H,reg
-                T=M.T.tocsr();Z=[P.T.tocsr() for P in G]
-                y=np.zeros_like(bound);z=E.copy()
-                for epoch in range(epochs):
-                    h=np.minimum(y,bound)
-                    p=project(z,goal)
-                    d=solve(T@(2*h-y)+sum(P@q for P,q in zip(Z,2*p-z-E)))
-                    y+=1.64*(M@d-h)
-                    e=E+np.asarray([P@d for P in G])
-                    z+=1.64*(e-p)
-                log("PAIR_LINEAR",j=j,l=l,nmetric=E.shape[1],nfocal=len(bound),
-                    gap=float(np.max(M@d-bound,initial=0.)/w),max_error=float(norm(e).max(initial=0.)),
-                    memory=memory(),seconds=time.monotonic()-started)
-                return np.split(d,2)
-            u,v=inner[l].copy()
-            info=scan(u,v,24)
-            log("PAIR_START",j=j,l=l,report=info,seconds=time.monotonic()-started)
-            for z,params in enumerate(cfg["pairsteps"]):
-                if info["peak"][0]<.000084 and info["focus"][0]<.99855:break
-                a,b=step(u,v,*params)
-                best=score_row(info);selected=None
-                for alpha in [1.,.615,.34,.166]:
-                    p=u+.5*alpha*(a+b)
-                    q=v+.5*alpha*(b-a)
-                    trial=scan(p,q,12)
-                    if score_row(trial)<best:
-                        full=scan(p,q,24)
-                        if score_row(full)<best:
-                            selected=p,q,full,alpha
-                            best=score_row(full)
-                            if best<.7*score_row(info) or alpha==1.:break
-                if selected is not None:
-                    u,v,info,alpha=selected
-                    log("PAIR_GAIN",j=j,l=l,z=z,alpha=alpha,report=info,seconds=time.monotonic()-started)
-            inner[l]=np.stack([u,v])
-            log("PAIR_END",j=j,l=l,report=scan(u,v,36),memory=memory(),seconds=time.monotonic()-started)
-            left=right
-        dst=out/f"paired-{j}.npz"
-        np.savez_compressed(dst,pair=[i,r],x=inner)
-        log("PAIR_FILE",j=j,pair=[i,r],sha=hashlib.sha256(dst.read_bytes()).hexdigest(),memory=memory(),seconds=time.monotonic()-started)
+        assert j==0 and [i,r]==[0,2]
+        def original_port(l):
+            return [pose(p,l/4.)+Q[p](coeff[l]) for p in (0,1)]
+        low=original_port(0)
+        origin=None;ticks=[];vertices=[]
+        for w in range(4):
+            src=Path(f"link-{w}.npz")
+            assert hashlib.sha256(src.read_bytes()).hexdigest()==cfg['linkfiles'][w]
+            dat=np.load(src,allow_pickle=False)
+            assert w==int(dat["w"])
+            xi=dat["x"];times=dat["t"]
+            assert times[0]==0 and times[-1]==1 and (np.diff(times)>0.).all()
+            if w==0:
+                origin=xi[0].copy()
+            else:assert np.array_equal(xi[0],last)
+            last=xi[-1].copy()
+            for t,v in zip(times,xi):
+                if w and not t:continue
+                x=(w+t)*.25
+                ticks.append(x)
+                vertices.append(v-(1.-x)*origin)
+        assert not np.any(vertices[-1]) and not np.any(vertices[0])
+        assert len(vertices)==44
+        def unshifted(k,p):
+            t=ticks[k]*4
+            w=min(int(t),3)
+            a=t-w
+            return (1.-a)*L[w][p]+a*L[w+1][p]
+        def position(k,x,p):
+            return unshifted(k,p)+(train if p==0 else check).apply(x)
+        L=[low]+[original_port(l) for l in range(1,5)]
+        def chord(A,B):
+            result={}
+            for t in np.linspace(0.,1.,cfg["samples"]+1):
+                F=(1.-t)*A+t*B
+                q=check.price(1,F)
+                for key in ["peak","height","cylinder","focus"]:
+                    v=q[key]
+                    if key not in result or v[0]>result[key][0]:result[key]=[v[0],float(t),*v[1:]]
+            return result
+        def allowance(difference):
+            u,v=whiten(difference,train.mult)
+            a,b,c=quad(u,v)
+            return .5*(a+c+np.sqrt((a-c)**2+2*b*b))
+        def objective(q):
+            return q['peak'][0]+.0056*max(q['focus'][0]-.99625,0.)+.025*max(0.,q['focus'][0]-.999)
+        def check_vertex(Y):
+            return check.price(1,Y)
+        previous=[position(0,vertices[0],z) for z in (0,1)]
+        drift=np.zeros(train.n);derivative=drift.copy()
+        answer=[vertices[0].copy()]
+        for k in range(1,len(ticks)):
+            t=ticks[k]
+            if k<len(ticks)-1:
+                nextPos=position(k+1,vertices[k+1],0)
+                F0=unshifted(k,0);G0=unshifted(k,1)
+                x=vertices[k].copy()
+                G=G0+check.apply(x);old=check_vertex(G)
+                log("FRESH_CHORD",k=k,t=t,peak=old['peak'],focus=old['focus'],seconds=time.monotonic()-started)
+                if k>1:
+                    for d in [drift+derivative*min(1.2,(t-ticks[k-1])/(ticks[k-1]-ticks[k-2])),drift,.63*drift]:
+                        try:
+                            Y=G0+check.apply(vertices[k]+d)
+                            q=check_vertex(Y)
+                        except ValueError:continue
+                        if objective(q)<objective(old):
+                            x=vertices[k]+d;old=q;G=Y
+                F=F0+train.apply(x)
+                for cycle,(mu,ratio,nsteps) in enumerate(cfg["solveSteps"]):
+                    if old['focus'][0]<.9968 and old['peak'][0]<.000069:break
+                    balance=max(.000057,min(.00012,ratio*old["peak"][0]))
+                    cost=np.maximum(allowance(F-previous[0]),allowance(nextPos+train.apply(x-vertices[k])-F))
+                    # Center the eigenvalue window above zero to allow the negative
+                    # chord term -t(1-t) times the differential jump Gram.
+                    allowance0=np.minimum(balance*.32,cost*.126)
+                    center=np.stack([allowance0,np.zeros_like(allowance0),allowance0])
+                    driver=Local(train,1,F,mu)
+                    for step in range(nsteps):
+                        driver.step(center+project(driver.z-center,balance-allowance0),.9931,1.67)
+                    a=driver.d;b=driver.lift(train);del driver
+                    value=objective(old);winner=None
+                    for scale in (1.,.61,.34,.18,.091,.038,.013):
+                        change=scale*a+scale**2*b
+                        test2=G+check.apply(change)
+                        q=check_vertex(test2)
+                        if objective(q)<value:
+                            value=objective(q)
+                            winner=q,change,test2,scale
+                            if scale==1. or value<.82*objective(old):break
+                        elif winner is not None:break
+                    if winner is not None:
+                        old,change,G,alpha=winner
+                        F+=train.apply(change);x+=change
+                        log("VERTEX_GAIN",k=k,cycle=cycle,scale=alpha,peak=old['peak'],focus=old['focus'],seconds=time.monotonic()-started)
+                correction=x-vertices[k]
+                derivative=correction-drift;drift=correction
+            else:
+                x=vertices[-1];F=position(k,x,0);G=position(k,x,1)
+                old=check_vertex(G)
+            answer.append(x.copy())
+            z=chord(previous[1],G)
+            log("TRUE_LINK",k=k,t=t,node=old,report=z,memory=memory(),seconds=time.monotonic()-started)
+            previous=[F,G]
+            if k in [10,20,30,43]:
+                dst=out/f"chain-{k}.npz"
+                np.savez_compressed(dst,x=np.stack(answer),t=np.array(ticks[:len(answer)]))
+                log("CHAIN_FILE",k=k,sha=hashlib.sha256(dst.read_bytes()).hexdigest(),seconds=time.monotonic()-started)
+        break
 if __name__=="__main__":main()
