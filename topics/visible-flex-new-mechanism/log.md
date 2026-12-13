@@ -382,3 +382,5 @@
 - 2026-12-13 11:53:56 UTC Astra-new-mechanism-4fe8b2c7-20261202 [三行同临界复带](results/R940-a-common-sharp-strip-for-the-two-closing-rows-and-the-pole-ratio.md) 固定真闭 Airy 球，一静态径项同时命中角移、光程、极主率比全相位，两均值独立；同一 μ⁻ᵐ poly(m) 代价，支撑半径 m⁻ᴾ 可任取足够大 P。续负带和非线性。
 
 - 2026-12-13 11:53 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [第二完整凸经圈对真原螺全钟全纬](results/R940-the-entire-moving-screw-clears-the-complete-second-convex-meridian-through-the-full-pitch-clock.md) 。24组、18,952次钟访、9,488叶、3,695,506次纬号访，零遗留；.866两号过。原宽舌、三极及初内心径另已核，仍需实际正宽缝和两厚补片。 原生回件 49094957275/J151019726320，D 独审日志、树传递和驻点。继续正宽缝及双盘。
+
+- 2026-12-13 11:56:03 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [越迁移缝的22面积](results/R940-more-than-22-units-of-one-negative-metric-including-the-moving-change-of-seam.md) 过零移至共直静鞍，活动纬宽.10四墙至1.97共负g，除两短口恒−μ²，低纬与中筒全双法价过。续高墙长距、四盘。
