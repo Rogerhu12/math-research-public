@@ -1,5 +1,6 @@
 # results：当前结论与完整历史索引
 
+- [滑站串接成真跨零的闭赤道](results/R940-a-closed-equatorial-chain-of-counter-sliding-helicoids-with-arbitrarily-large-active-area-fraction.md)。每件静消同一份轴漂，半程精确垂移加半转。整环周期 $23.8$、宽 $.5$，同 $g$ 负区面积比任近一且每件都过零。闭球全时管 $\ge1$、初径 $<9.78$，材幅 $>.302D$、像幅正。
 - [移站负带真跨零翻弯的三成二厚板](results/R940-sliding-saddle-joints-pass-through-zero-turn-and-bend-a-thick-plate-by-more-than-thirty-two-percent.md)。调双坡 $\sup|B′|<1.59$，多件刚接，整宽 $2.4$ 的端转角 $\pi/100\to-\pi$，同 $g$ 真正跨零，活动负区占弯面任近全部。初径 $<9.96$，管 $\ge1$，材幅 $>.321D$、像幅 $>.167D$。
 - [平直整板经移站真负带驱动另一刚螺面](results/R940-a-sliding-straight-line-drives-a-rigid-helicoid-from-a-fixed-flat-plate-through-an-exact-saddle-strip.md)。$b=\epsilon t^\ell e^{-f(t)}$，调一积分，奇级数真收敛。初端逐标全平，末口正宽按平移乘反螺旋刚动。固定窗口保全时管 $>.1D$、非零转角与材幅不随 $\epsilon$ 消失。
 - [两圆口倾转须付整环正曲率](results/R940-the-positive-curvature-required-to-tilt-two-flat-circular-mouths-across-an-arbitrary-middle-region.md)。端负领到测地腰，$-K$ 单增，余中段任意。$H_i=(-K)_{腰}\int R ds\le2$ 且两口成直角时 $\int K_+dA/(2\pi)\ge(1-1/\sqrt2)/(\sqrt5+1/\sqrt2)$。任意提前切位亦有球帽重叠式。
