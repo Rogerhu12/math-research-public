@@ -418,3 +418,5 @@
 - R940 已证明 [双极率同降](results/R940-decreasing-both-polar-curvatures-with-vanishing-effect-on-the-exterior.md) 真静球极内改变中心K，腰标和极距不动，极外代价趋零；两主率导数皆严格负。续焦点与整径。
 
 - R940 已证明 [材管同增](results/R940-simultaneous-ascent-of-marked-ratio-and-normalized-reach-at-a-planar-static-sphere.md) 平腰球最远点、正帽活动点有限且最远点非瓶颈足时，腰差、归一腰差和归一管半径均线性增大，不须管余量；负带活动集任意。续放宽活动集。
+
+- 已证明 [双弯全墙平滑可展翼](results/R940-switching-smoothly-to-ruled-wings-on-over-76-units-of-the-two-turn-sphere.md) 渐低闭球守管宏、三积分，连通同g面积>146.5，含65.1负曲及>76.1光顺可展翼。新高标与余四盘共g待接。
