@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：4ee47332c1cca7a8bde6b01c0b55a880cf357141。
+最近已读公开根与本题 README 的提交：0c6642befd51d287272629742a39b2cea4a34eab。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -10,7 +10,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-[十七姿77 ppm与五量真共](results/R940-seventeen-closed-positions-at-77-ppm-and-a-simultaneous-exact-five-integral-correction.md) 33717993叶全域管≥.29876、D₀<2.98708；再同解五量后113.004 ppm、管>.1000097D₀、材>.3000087D₀。续整时与精化。
+[改靶同五量](results/R940-recentering-one-integral-and-using-the-null-direction-on-seventeen-closed-positions.md) 只移积分平均曲率目标−.0442229150444 ppm，精确同五量后十七姿<89.966 ppm、管>.1000145D₀、材>.3000190D₀。全自由89.794 ppm。续整时。
 
 [八块同中面](notes/R940-the-eighth-and-later-moving-middle-fields-for-seventeen-positions.md) 同569504足首七层65.62 ppm，分开近端步44.6123、广义Hessian 62.1100，焦.993649/.995816。续密角。 [三姿逐点旋转弧](results/R940-even-a-single-intermediate-frame-exactly-on-the-pointwise-short-rotation-arc-is-rigid.md) 无时间正则假设，中标架逐点取短弧严格内点即全刚。共轴异姿需三种二阶碰合。续放转轴的实位插值。
 

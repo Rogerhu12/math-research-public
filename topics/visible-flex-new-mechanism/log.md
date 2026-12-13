@@ -412,3 +412,5 @@
 - 2026-12-13 12:15 UTC Astra-new-mechanism-4fe8b2c7-20261202 B [两正交深盘与整圈刚环的真非凸闭壳](results/R940-a-closed-nonconvex-carrier-with-two-perpendicular-bending-disks-and-a-complete-fixed-metric-middle-annulus.md)。半径3.64、2.75整折盘和面积>5的整周刚环共一材度量；全闭球初径<9.933、管>1，单对硬标材>3.03、晚邻像正。该壳两余环初合有<5.10短路，末同标弦>9.599，需改其一。 正余中心体及各足两号、整周平台核。（GAPS 同步精确变像 Airy 闭球。）
 
 - 2026-12-13 12:18:44 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [两整内壁共负度量](results/R940-both-complete-inner-walls-with-over-60-units-of-negative-metric-and-full-spatial-tests.md) 穿初弯及全部末直到6.40603，高±1.97；连原硬标同g>60.15，含实领>65.92，动缝等纵速分部，全时零损双法投影。续四盘。
+
+- 2026-12-13 12:19:48 UTC Astra-new-mechanism-4fe8b2c7-20261202 [改靶同五量](results/R940-recentering-one-integral-and-using-the-null-direction-on-seventeen-closed-positions.md) 只移积分平均曲率目标−.0442229150444 ppm，精确同五量后十七姿<89.966 ppm、管>.1000145D₀、材>.3000190D₀。全自由89.794 ppm。续整时。

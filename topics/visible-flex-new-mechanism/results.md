@@ -305,3 +305,5 @@
 - R940 已证明 [十七姿77 ppm与五量真共](results/R940-seventeen-closed-positions-at-77-ppm-and-a-simultaneous-exact-five-integral-correction.md) 33717993叶全域管≥.29876、D₀<2.98708；再同解五量后113.004 ppm、管>.1000097D₀、材>.3000087D₀。续整时与精化。
 
 - 已证明 [两整内壁共负度量](results/R940-both-complete-inner-walls-with-over-60-units-of-negative-metric-and-full-spatial-tests.md) 穿初弯及全部末直到6.40603，高±1.97；连原硬标同g>60.15，含实领>65.92，动缝等纵速分部，全时零损双法投影。续四盘。
+
+- R940 已证明 [改靶同五量](results/R940-recentering-one-integral-and-using-the-null-direction-on-seventeen-closed-positions.md) 只移积分平均曲率目标−.0442229150444 ppm，精确同五量后十七姿<89.966 ppm、管>.1000145D₀、材>.3000190D₀。全自由89.794 ppm。续整时。
