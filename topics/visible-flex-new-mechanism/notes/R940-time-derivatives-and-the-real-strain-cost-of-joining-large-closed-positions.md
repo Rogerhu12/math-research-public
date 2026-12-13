@@ -356,3 +356,27 @@ The best half-interval in this comparison is choice 3. It gives first metric coe
 The density-doubled holdout uses 96396 points. In block 0 the normalized axis difference is .1526805, local focal ratio .1004221 and peak distortion 5.674 ppm. In block 3 the most negative waist value is already reduced in magnitude to .72552, with the new shoulder trough at meridian fraction .03851 and curvature -2.0210. This gives .160490, but focal .097400 and 99.27 ppm. Blocks 4 through 13 give no acceptable move. With the curvature penalty switched off at block 14 the fit recovers to 11.181 ppm with axis ratio .159629 and focal .097408, still missing both limits. The innermost meridian squared-speed inequality is active at .52000000058 and is an imposed coordinate constraint in this search. The waist curvature now lies between -.37051 and -.34714, with an interior trough -2.03475 at .02422. Relaxing meridian parametrization and using arclength variables directly are alternatives to keeping the artificial lower bound.
 
 The final position-14.npz SHA-256 is 9aec3e58c970a0e2cb9b1519b09fa406a86110ec8e4c7d033584377ca89c79ba. These are static rotational-tensor tests only.
+
+## Nine-degree compatibility at the block limit from the true eighth-order branch
+
+**Numerical evidence.** [Twelve-cell continuation](https://github.com/Rogerhu12/math-research-public/blob/0a6754e3d7e36068591de01a07522c0fda30ea99/topics/visible-flex-new-mechanism/scripts/r940_direct_material_cartesian_meridians_from_the_five_mode_waist_to_an_anisotropic_regular_pole.py) and [parameters](https://github.com/Rogerhu12/math-research-public/blob/0a6754e3d7e36068591de01a07522c0fda30ea99/topics/visible-flex-new-mechanism/computations/20261211-actual-cartesian-positions-from-the-five-harmonic-arclength-oval.json) in run 49136733026, archive 16685642949 SHA-256 9f7b4bca7a2a448f4e430d6134329a1f9a3ad5142df07e3e8e832ed183c5c769. Use the [fixed eighth-order proof](../results/R940-a-fixed-thick-sphere-with-a-genuine-change-of-amplitude-through-degree-eight.md) for notation and the required distinction between the discontinuous limit and a real smoothed metric. The four starting points on the seventh-order zero locus split the same three successive signed phases into 2, 4 and 6 subintervals. In every trial the first rate and the last phase correct the fifth and seventh compatibility equations, with the linear and cubic equations solved by the tail rate and common dilation. The remaining rates and phases move along a chosen direction. Probe changes of sign of the ninth order and re-solve the lower rows along the crossing, excluding steep fourth coefficient jumps and testing the curvature after each move.
+
+There were thirteen detected near-zeros in the four tracks of the 84-trial search, including 12 with the sampled local focal ratio above .1. These are detections, without any claim of distinctness or rigorous existence. Representative final evaluations use Taylor length 32.
+
+| track | trial | row in output | diameter | local ratio | fourth coefficient | ninth residual | eleventh |
+|---|---|---|---|---|---|---|---|
+| 3 | 13 | 13 | 5.243981 | 0.1349596 | 3.822508 | -1.045858e-7 | 0.2222079 |
+| 2 | 13 | 13 | 5.472862 | 0.1250704 | 3.639173 | -1.556960e-8 | 0.08597870 |
+| 1 | 13 | 13 | 5.748418 | 0.1049518 | 3.759202 | -3.324211e-8 | 0.06635835 |
+| 2 | 28 | 29 | 4.979781 | 0.1186842 | 5.576883 | -4.024656e-10 | 0.7789365 |
+| 2 | 33 | 35 | 3.955260 | 0.1020386 | 6.939043 | -6.472582e-9 | 26.02292 |
+| 0 | 38 | 38 | 3.901814 | 0.1043534 | 8.480482 | 0.000002801816 | 39.91902 |
+| 1 | 61 | 63 | 5.602443 | 0.1067518 | 4.484503 | 3.296563e-11 | 0.1239580 |
+| 2 | 80 | 84 | 4.658379 | 0.1309824 | 6.534470 | 2.657288e-10 | 1.995739 |
+
+The ninth residual is markedly reduced, but **all thirteen** next residuals are positive, from .06635 to 68.12. A promising well-separated thickness case is trial 13 on track 3. It decreases predominantly the signed rate in subinterval 7, numbered from zero, and the terminal pole limits the sampled focal radius. Neither continuity of curvature at the jumps nor simultaneous zero at the next order has been established by the search. The next tests are interval enclosure of a three-variable crossing, smoothing, and a second physical direction independent of these continuations.
+
+- high0.json SHA-256 1270d293871b52997ff88093e3fc470f7d5541f93f9e3de7d1abc358afd42a71.
+- high3.json SHA-256 0e64da3e6681e7d298312282b505040728fb34bda8b92b1dec9efa35cd0a4d98.
+- high1.json SHA-256 b2cebc86e7bbde473b0136df6d9ee3943034cef896a2e78af6e9a69c0b9e17ca.
+- high2.json SHA-256 3e8902acd9b166ce052f593d73dc1deeacd433991055126544bc8c79fc35d709.

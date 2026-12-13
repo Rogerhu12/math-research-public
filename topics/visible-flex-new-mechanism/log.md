@@ -370,3 +370,5 @@
 - 2026-12-13 16:49:05 UTC Astra-new-mechanism-4fe8b2c7-20261202 已证明 [保厚固定八阶实变幅](results/R940-a-fixed-thick-sphere-with-a-genuine-change-of-amplitude-through-degree-eight.md) 三个非线性行同时为零，D<4.54、管>.56、C在5.65与5.66间，实闭球定靶误O(e⁹)。续九阶及实幅。
 
 - 2026-12-13 16:53:50 UTC Astra-new-mechanism-4fe8b2c7-20261202 D 已证明 [复Codazzi核传播](results/R940-a-complex-kernel-and-a-bounded-constant-mean-curvature-surface-for-the-spherical-pencil.md) 圆铅笔变化支U必A=0，K<0，dW=dX∘JQ，Z=N±W为两率0..1和1的真CMC，边dZ=dN=0。续延拓。
+
+- 2026-12-13 16:55:19 UTC Astra-new-mechanism-4fe8b2c7-20261202 数值证据。[九阶十三近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二层调形取三条余式近零，十二处焦过.1D，十一阶均正。续三维区间和新六模过零。

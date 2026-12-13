@@ -2,7 +2,7 @@
 
 **进行中：完整固定g闭族仍欠。** 已被周期能量排除的固定环面不续同类重标，需改变物理像族或绕开该下界的适用假设。
 
-最近已读公开根与本题 README 的提交：3da5c04aac1050540fac5762faedfdd4799c5c1f。
+最近已读公开根与本题 README 的提交：73cf74d414e7c5d9d846980b756b7c62ebf89e10。
 
 验收：同一连通闭M，全t C²嵌入且空间C²连续；一个固定g全M×t相对Gram误≤1e−6，冻结全部参数/g/时段后精化至solver/机器；全t reach≥.1D0，同t δmat≥.3D0且δE>0；真mesh各<5MB且可复现。初g/形/genus自由，只初D0量规。有限失败≠全类no-go；恒像δE0；C⁰谱近不推K近；C¹,¹精确极限≠C²解。
 
@@ -14,7 +14,7 @@
 
 [142段全时全材148 ppm](results/R940-a-complete-142-piece-closed-motion-at-148-ppm-with-marked-change-above-0-3000607.md) 真43线段换首隙重接28三次，另729108160叶过，D₀<2.98768、管≥.298773；末邻几乎处处材>.3000607D₀且像正。续新物和冻结精化。
 
-[腰峰外推](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 腰K降到−.37，内侧谷−2.035，.15963D、焦.09741D、11.18 ppm，人工经速底.52活动。续放宽经速。
+[九阶十三近零](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 十二层调形取三条余式近零，十二处焦过.1D，十一阶均正。续三维区间和新六模过零。
 
 [冻中姿五阶](notes/R940-time-derivatives-and-the-real-strain-cost-of-joining-large-closed-positions.md) 48万点位置解，一阶谱.001310，三阶降13倍但管卡半时.000449，.298699不足中姿直径一成。续换中姿。 [双负带五行与曲率初筛](notes/2026-12-13-1413-curvature-filter-and-two-negative-regions.md)。
 
