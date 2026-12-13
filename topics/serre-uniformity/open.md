@@ -1,5 +1,9 @@
 # 尚未完成的 Serre 一致性问题
 
+[**R2119-one-calibration-for-all-dyadic-sources-in-the-conductor-two-block**](results/R2119-one-calibration-for-all-dyadic-sources-in-the-conductor-two-block.md) 已证明。p≡7 mod 8 在 2 扭好超奇异，若严格类为零，导子二块的全部三列必按 eχ(a) 比例变化，高斯点全零。至多 log₃h 个 CM 迹即可统一校准
+
+相邻两列是否真带来独立约束须在同一个 2 进特殊纤维上验证 取权一 theta 形式沿整提升的一阶项，直接在模四上比较各列
+
 [**R2119-simultaneous-support-of-a-small-value-on-actual-coefficient-pairs**](results/R2119-simultaneous-support-of-a-small-value-on-actual-coefficient-pairs.md) 已证明。有实际偶号 λ=χ₁χ₂、Wλ≥X^ν 且 Dλ 多项式时，每个多项式系数对的两行列式正核必须包含小归一化值的角色。两域各有两系数即无此退化，一域有两系数则另一域被钉住
 
 单一系数原型仍允许辅助号乘积趋零，须结合导子端点 将两端点与惯性相容性合用，并检查二进分块校准的独立性
