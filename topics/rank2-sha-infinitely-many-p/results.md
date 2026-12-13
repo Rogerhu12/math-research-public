@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-405cb21f-20261207）
 
+- **R3014（One mixed graph on the original curve retains every prime-power denominator through all conductors on an infinite set）**。固定 $E_{225}$ 上一个混合图的整数加权点在 $p^b\parallel N$ 处损失恰为其他素因子的显式迹因子赋值之和。可递归选无穷素数集，使任意混合导子、任意幂次同时零损失。[完整证明](results/R3014-one-mixed-graph-on-the-original-curve-retains-every-prime-power-denominator-through-all-conductors-on-an-infinite-set.md)。
+
 - **R3013（The universal reference normal closure, its surviving center and the exact unramified part of the original normal closure）**。参考正规闭包是驯作用平凡且底域单位全为范数的最大指定指数扩张。其相对中心限制到目标闭包的阶为 $p^{(b-t)_+}$。目标单域全分歧，闭包的剩余次数却为 $p^{b-\min(1+r,t-r)}$，其中 $r$ 记录首野层零值。[完整证明](results/R3013-the-universal-reference-normal-closure-its-surviving-center-and-the-exact-unramified-part-of-the-original-normal-closure.md)。
 
 - **R3012（Two arbitrary conductor residues cannot cover the real Heegner quotient and the original Selmer dimension increases its residual spread）**。任意事后选取的两个射影残数无法覆盖实 Heegner 商。原 Selmer 维数给避免比例另一个正项。[完整证明](results/R3012-two-arbitrary-conductor-residues-cannot-cover-the-real-heegner-quotient-and-the-original-selmer-dimension-increases-its-residual-spread.md)。
